@@ -47,7 +47,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Is MLXHub worth installing for local AI on an iPhone or iPad?',
         answer:
-          'Yes, if you have an iPhone or iPad on iOS 26 with an A14 or M1 chip or newer and want offline chat, optionally with a LAN endpoint or multi-device model splitting. RAM only decides which models fit. Skip it if you need open source, Android, or a free LAN server: the code is not public, and per the developer the server and mesh are paid Plus features. Locally AI and Private Mind are simpler on-device alternatives.',
+          'Yes, if you have an iPhone or iPad on iOS 26 with an A14 or M1 chip or newer and want offline chat, optionally with a LAN endpoint or multi-device model splitting. RAM only decides which models fit. Skip it if you need open source, Android, or a free LAN server: the code is not public, and per the developer the server and mesh are paid Plus features. Per their listings, Locally AI and Private Mind are simpler on-device alternatives.',
         bullets: [
           'Free download with in-app purchases: Plus at $6.99 per month, $44.99 per year or $229.99 lifetime (US App Store, read 22 December 2026).',
           'Per the developer, chat is unlimited on the free tier, with up to two downloaded models; the server, tools, skills and mesh need Plus.',
@@ -135,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Attribute': 'Platform', 'MLXHub': 'iOS, iPadOS (26.0+)' },
           { 'Attribute': 'Price', 'MLXHub': 'Free, in-app purchases' },
           { 'Attribute': 'License', 'MLXHub': 'Closed source' },
-          { 'Attribute': 'Runs fully offline', 'MLXHub': 'Yes, after a model is downloaded' },
+          { 'Attribute': 'Works offline', 'MLXHub': 'Chat works offline once a model is downloaded' },
           { 'Attribute': 'In-app model downloads', 'MLXHub': 'Yes, from Hugging Face' },
           { 'Attribute': 'Image input', 'MLXHub': 'Yes, vision-language models' },
           { 'Attribute': 'Local API server', 'MLXHub': 'Yes, OpenAI-compatible on your LAN' },
@@ -143,14 +143,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Attribute': 'Image generation', 'MLXHub': 'Yes, 512 px free, up to 1280 px with Plus' },
           { 'Attribute': 'Apple on-device model', 'MLXHub': 'Yes, on Apple Intelligence devices' },
         ],
-        note: 'Attributes follow the mobile-chat comparison used in the Local LLM Software Directory. They come from the App Store listing and official site, which do not cover every feature.',
+        note: 'Attributes follow the mobile-chat comparison used in the Local LLM Software Directory. They come from the App Store listing and official site, which do not cover every feature. Model downloads, web search, the LAN server and the mesh need a network connection or other devices.',
       },
       whatIsMlxhub: {
         id: 'what-is-mlxhub',
         title: 'What MLXHub Is',
         content: [
           '**MLXHub is an on-device model runner first and a chat client second.** The listing pitches "private offline chat & tools" and says it lets you "run supported larger models and serve chat and embeddings across your local network". The official site says it is built natively in Swift on mlx-swift, Apple\'s MLX framework for Apple silicon.',
-          'It is published by Juan Colilla, with the copyright line "DreamFoundries EU". Do not confuse it with [mlxhub.ai](https://mlxhub.ai/), a separate macOS-only app by a different developer that shares the name. The listing shows version 2.4.1 released on 22 December 2026 as the latest update (first release: 14 July 2026).',
+          'It is published by Juan Colilla, with the copyright line "DreamFoundries EU". Do not confuse it with [mlxhub.ai](https://mlxhub.ai/), a separate app that describes itself as a free macOS download and names a different builder. The listing shows version 2.4.1 released on 22 December 2026 as the latest update (first release: 14 July 2026).',
           'This review draws on the App Store listing and the official site only. It does not include hands-on testing, so speed, stability and answer quality are not rated here.',
         ],
       },
@@ -198,13 +198,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Web search.** An optional tool; the privacy policy says the query text goes to DuckDuckGo, or to 360 Search if you select it.',
           '**Optional benchmark.** The site describes a benchmark whose result can feed a public ranking stored in Apple CloudKit; read the privacy policy before publishing a result.',
           '**New in 2.4.1 (22 December 2026).** The App Store release notes list more compatible models (including more Gemma 4 versions and MiniCPM5 MoE), smoother streaming, clearer tool cards, download-error fixes and, for some of the largest models, running on devices where they do not fit entirely in memory. They also say the local server now supports tool calls. These are release-note statements; this review has not tested them.',
+          '**New in 2.4.0 (7 December 2026).** The App Store version history describes using an external SSD to keep models that do not fit on the device, rotating or editing the server\'s API key, refined Tailscale support including remote meshes that share inference across devices, and several stability fixes. It also says MLXHub will no longer be available on the App Store in mainland China and that the app explains what this means for purchases. These are release-note statements; this review has not tested them.',
         ],
       },
       lanAndDistributed: {
         id: 'lan-and-distributed',
         title: 'LAN Server and Distributed Inference',
         content: [
-          '**The LAN server turns your device into a small OpenAI- and Ollama-compatible endpoint.** According to the official site (read 22 December 2026) it offers OpenAI-style routes (/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models) and Ollama-style routes (/api/chat, /api/generate, /api/embed, /api/tags), listens on port 8080 by default, announces itself through Bonjour and serves a web chat page to any browser on the same network. An API key is optional, only local-network connections are answered, and the server runs only while MLXHub is open in the foreground. The 2.4.1 release notes add tool-call support to the server.',
+          '**The LAN server turns your device into a small OpenAI- and Ollama-compatible endpoint.** According to the official site (read 22 December 2026) it offers OpenAI-style routes (/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models) and Ollama-style routes (/api/chat, /api/generate, /api/embed, /api/tags), listens on port 8080 by default, announces itself through Bonjour and serves a web chat page to any browser on the same network. According to the privacy policy, an API key you generate in the app can optionally protect the server; only local-network connections are answered, and the server runs only while MLXHub is open in the foreground. The 2.4.1 release notes add tool-call support to the server.',
           '**Distributed inference pools several of your own devices.** One device hosts and the others join, each taking a slice of the model\'s layers, so a model that none of them fits alone can load. The site says the devices are paired and the traffic encrypted, and that nothing leaves the network. Throughput over Wi-Fi is not published, so expect it to be slower than a single device that fits the model.',
           '**Both the LAN server and mesh creation are paid features.** The developer says the advanced features need a Plus purchase, while anyone can use the app without paying, for example as a stand-in when a cloud assistant is down or on a plane.',
         ],
@@ -214,7 +215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Device Requirements',
         content: [
           '**MLXHub requires iOS or iPadOS 26.0 or later and a device with an A14 or M1 chip or newer.** RAM only decides which models you can run. The App Store listing also shows macOS 26.0 (Apple M1 or later) and visionOS 26.0 availability for the same app, without describing a separate desktop version.',
-          'RAM is still the practical limit for model size. Apple enforces stricter app memory limits on iPhone than on iPad, so larger models fit more often on an iPad. The site warns that a model that does not fit can occasionally still be downloaded, and that the app tries to stop it loading before iOS shuts the app down, without a guarantee.',
+          'RAM is still the practical limit for model size. According to the official site FAQ, Apple enforces stricter app memory limits on iPhone than on iPad, so larger models fit more often on an iPad. The site warns that a model that does not fit can occasionally still be downloaded, and that the app tries to stop it loading before iOS shuts the app down, without a guarantee.',
         ],
       },
       privacy: {
@@ -222,8 +223,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pricing and Privacy',
         content: [
           '**MLXHub is a free download, with MLXHub Plus listed at $6.99 per month, $44.99 per year and $229.99 lifetime (US App Store, read 22 December 2026).** According to the official site FAQ, Plus adds the LAN server, hosting a model across devices, Skills, tools that change data and larger images (up to 1280 px; 512 px is free). On 19 October 2026 the developer also named more than two downloaded models, themes and icons and all future features, and said the free tier allows unlimited chat with up to two downloaded models; the current site does not repeat those points, so check the in-app paywall before relying on one. Models download free from Hugging Face, with no per-token fees.',
-          'The LAN Server can also be bought on its own for $34.49; the developer said on 19 October 2026 that this amount is credited toward the lifetime purchase, and the listing shows a second lifetime price of $195.99 (against $229.99). Prices come from the US storefront; other storefronts show other amounts.',
-          '**Privacy, according to the developer\'s policy dated 9 November 2026 (version 2.3.1):** inference runs on the device and no MLXHub account is required. Pseudonymous analytics and diagnostics are on by default at the Anonymous level; Settings offers Off, Anonymous and Extended, and Off sends nothing. They use a persistent random identifier, which is also used for purchase entitlements through RevenueCat, and the analytics provider PostHog (EU) infers an approximate location from the IP address. The policy says conversation content, prompts, answers, memories and tool inputs and results are never part of analytics, and that no advertising identifier is used. Optional features contact other services: Hugging Face and ModelScope for downloads, DuckDuckGo or 360 Search for web search, Apple services, and Kickstart Exchange, named for a banner shown only if no purchase has been made.',
+          'The LAN Server can also be bought on its own for $34.49; the developer said on 19 October 2026 that this amount is credited toward the lifetime purchase, and the listing shows a second lifetime price of $195.99 (against $229.99). Prices come from the US storefront; other storefronts show other amounts, and prices can change.',
+          '**Privacy, according to the developer\'s policy dated 9 November 2026 (version 2.3.1):** inference runs on the device and no MLXHub account is required. Pseudonymous analytics and diagnostics are on by default at the Anonymous level; Settings offers Off, Anonymous and Extended, and Off stops analytics from being sent (purchase processing still contacts RevenueCat). They use a persistent random identifier, which is also used for purchase entitlements through RevenueCat, and the analytics provider PostHog (EU) infers an approximate location from the IP address. The policy says conversation content, prompts, answers, memories and tool inputs and results are never part of analytics, and that no advertising identifier is used. Optional features contact other services: Hugging Face and ModelScope for downloads, DuckDuckGo or 360 Search for web search, Apple services, and Kickstart Exchange, named for a banner shown only if no purchase has been made.',
           'The app is closed source and this review did not inspect network traffic, so the privacy claims are the developer\'s own. If you enable the LAN server, the data on it is as private as your Wi-Fi network.',
         ],
       },
@@ -291,7 +292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Platforms': 'iOS, Mac',
             'Price and license': 'Free download, closed source',
             'Model source': 'In-app model catalog',
-            'Key difference': 'Simpler chat; LM Link reaches models on your computer',
+            'Key difference': 'Simpler per listing; LM Link preview per ifun.de',
           },
           {
             'App': '[Private Mind](/power-local-llm/private-mind-review)',
@@ -315,7 +316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'Open source, llama.cpp-based, cross-platform',
           },
         ],
-        note: 'Platform, price, and feature details for third-party apps change frequently. Verify current specifics on each app\'s own listing before deciding.',
+        note: 'Platform, price, and feature details for third-party apps change frequently. Verify current specifics on each app\'s own listing before deciding. LM Link is described by ifun.de (June 2026) as a preview feature for reaching models on your computer; check Locally AI\'s listing for its current status. "Simpler" follows each app\'s own listing.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -354,7 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Who makes MLXHub?',
-            a: 'Juan Colilla, with the copyright line "DreamFoundries EU". The mlxhub.ai app is a different, macOS-only product.',
+            a: 'Juan Colilla, with the copyright line "DreamFoundries EU". The mlxhub.ai app is a different product; its own site describes it as a macOS app.',
           },
           {
             q: 'Does MLXHub send my chats anywhere?',
@@ -374,7 +375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does the MLXHub server keep running in the background?',
-            a: 'According to the official site it runs only while MLXHub is open in the foreground, so other apps can reach it only while the app is open. It answers local-network connections only, and an API key is optional.',
+            a: 'According to the official site it runs only while MLXHub is open in the foreground, so other apps can reach it only while the app is open. It answers local-network connections only; per the privacy policy, an API key generated in the app can optionally protect it.',
           },
           {
             q: 'Can MLXHub use Apple\'s on-device model?',
@@ -398,7 +399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MLXHub: Local AI & LLM Server on the App Store](https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144) — version 2.4.1, release date, release notes, price, size, ratings and developer, read 22 December 2026.',
           '[MLXHub official site](https://mlxhub.app) — feature descriptions, LAN server routes, Plus details and FAQ, read 22 December 2026.',
           '[MLXHub privacy policy](https://mlxhub.app/privacy) — analytics, identifier, third parties and web search; dated 9 November 2026 (version 2.3.1).',
-          'Developer comment and corrections from Juan Colilla (DreamFoundries), received 2026-10-19 — Plus features, device requirements, 2.3.0 pricing and the From the Maker text.',
+          'Developer comment and corrections from Juan Colilla (DreamFoundries), received 19 October 2026 — Plus features, device requirements, 2.3.0 pricing and the From the Maker text.',
           '[dev.to: iPhone runtime comparison (MLX Swift, llama.cpp, LiteRT-LM, Core ML)](https://dev.to/john-rocky/on-device-llm-on-iphone-which-runtime-is-fastest-mlx-vs-llamacpp-vs-litert-lm-vs-coreml-1b42) — third-party runtime benchmark on a single device.',
           '[ifun.de: LM Link in Locally AI](https://www.ifun.de/lm-studio-mit-iphone-app-lokale-ki-modelle-jetzt-auch-unterwegs-nutzen-281073/) — German report on LM Link in Locally AI, 5 June 2026.',
         ],
@@ -459,7 +460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Lohnt sich MLXHub für lokale KI auf dem iPhone oder iPad?',
         answer:
-          'Ja, wenn Sie ein iPhone oder iPad unter iOS 26 mit A14- oder M1-Chip oder neuer haben und Offline-Chat nutzen möchten, optional mit LAN-Endpunkt oder Modellaufteilung auf mehrere Geräte. Der RAM entscheidet nur darüber, welche Modelle passen. Verzichten Sie darauf, wenn Sie Open Source, Android oder einen kostenlosen LAN-Server brauchen: Der Code ist nicht öffentlich, und laut Entwickler sind Server und Mesh kostenpflichtige Plus-Funktionen. Locally AI und Private Mind sind einfachere On-Device-Alternativen.',
+          'Ja, wenn Sie ein iPhone oder iPad unter iOS 26 mit A14- oder M1-Chip oder neuer haben und Offline-Chat nutzen möchten, optional mit LAN-Endpunkt oder Modellaufteilung auf mehrere Geräte. Der RAM entscheidet nur darüber, welche Modelle passen. Verzichten Sie darauf, wenn Sie Open Source, Android oder einen kostenlosen LAN-Server brauchen: Der Code ist nicht öffentlich, und laut Entwickler sind Server und Mesh kostenpflichtige Plus-Funktionen. Laut ihren Einträgen sind Locally AI und Private Mind einfachere On-Device-Alternativen.',
         bullets: [
           'Kostenloser Download mit In-App-Käufen: Plus für 5,99 € pro Monat, 39,99 € pro Jahr oder 199,99 € einmalig (deutscher App Store, gelesen am 22. Dezember 2026).',
           'Laut Entwickler ist der Chat in der kostenlosen Stufe unbegrenzt, mit bis zu zwei heruntergeladenen Modellen; Server, Tools, Skills und Mesh erfordern Plus.',
@@ -547,7 +548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Merkmal': 'Plattform', 'MLXHub': 'iOS, iPadOS (26.0+)' },
           { 'Merkmal': 'Preis', 'MLXHub': 'Kostenlos, In-App-Käufe' },
           { 'Merkmal': 'Lizenz', 'MLXHub': 'Closed Source' },
-          { 'Merkmal': 'Läuft vollständig offline', 'MLXHub': 'Ja, nach dem Modell-Download' },
+          { 'Merkmal': 'Offline nutzbar', 'MLXHub': 'Chat offline, sobald ein Modell geladen ist' },
           { 'Merkmal': 'Modell-Downloads in der App', 'MLXHub': 'Ja, von Hugging Face' },
           { 'Merkmal': 'Bildeingabe', 'MLXHub': 'Ja, Vision-Language-Modelle' },
           { 'Merkmal': 'Lokaler API-Server', 'MLXHub': 'Ja, OpenAI-kompatibel im LAN' },
@@ -555,14 +556,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Merkmal': 'Bildgenerierung', 'MLXHub': 'Ja, 512 px gratis, bis 1280 px mit Plus' },
           { 'Merkmal': 'Apples On-Device-Modell', 'MLXHub': 'Ja, auf Geräten mit Apple Intelligence' },
         ],
-        note: 'Die Merkmale folgen dem Vergleichsschema für mobile Chat-Apps im Verzeichnis lokaler LLM-Software. Sie stammen aus dem App-Store-Eintrag und der offiziellen Website, die nicht jede Funktion abdecken.',
+        note: 'Die Merkmale folgen dem Vergleichsschema für mobile Chat-Apps im Verzeichnis lokaler LLM-Software. Sie stammen aus dem App-Store-Eintrag und der offiziellen Website, die nicht jede Funktion abdecken. Modell-Downloads, Websuche, LAN-Server und Mesh benötigen eine Netzwerkverbindung oder weitere Geräte.',
       },
       whatIsMlxhub: {
         id: 'what-is-mlxhub',
         title: 'Was MLXHub ist',
         content: [
           '**MLXHub ist zuerst ein Modell-Runner auf dem Gerät und erst in zweiter Linie ein Chat-Client.** Der englischsprachige Eintrag wirbt mit „private offline chat & tools" und sagt, die App lasse Sie „run supported larger models and serve chat and embeddings across your local network" (Zitate aus dem englischen Eintrag). Laut offizieller Website ist sie nativ in Swift auf mlx-swift gebaut, Apples MLX-Framework für Apple silicon.',
-          'Veröffentlicht wird sie von Juan Colilla, mit dem Copyright-Vermerk „DreamFoundries EU". Verwechseln Sie sie nicht mit [mlxhub.ai](https://mlxhub.ai/), einer separaten, nur für macOS verfügbaren App eines anderen Entwicklers, die denselben Namen trägt. Der Eintrag zeigt Version 2.4.1 vom 22. Dezember 2026 als jüngstes Update (Erstveröffentlichung: 14. Juli 2026).',
+          'Veröffentlicht wird sie von Juan Colilla, mit dem Copyright-Vermerk „DreamFoundries EU". Verwechseln Sie sie nicht mit [mlxhub.ai](https://mlxhub.ai/), einer separaten App, die sich selbst als kostenloser macOS-Download beschreibt und einen anderen Entwickler nennt. Der Eintrag zeigt Version 2.4.1 vom 22. Dezember 2026 als jüngstes Update (Erstveröffentlichung: 14. Juli 2026).',
           'Diese Rezension stützt sich ausschließlich auf den App-Store-Eintrag und die offizielle Website. Praktische Tests sind nicht enthalten, daher werden Geschwindigkeit, Stabilität und Antwortqualität hier nicht bewertet.',
         ],
       },
@@ -610,13 +611,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Websuche.** Ein optionales Werkzeug; laut Datenschutzerklärung geht der Suchtext an DuckDuckGo oder, wenn Sie es auswählen, an 360 Search.',
           '**Optionaler Benchmark.** Die Website beschreibt einen Benchmark, dessen Ergebnis in eine öffentliche Rangliste über Apple CloudKit eingehen kann; lesen Sie vor dem Veröffentlichen eines Ergebnisses die Datenschutzerklärung.',
           '**Neu in 2.4.1 (22. Dezember 2026).** Die Release Notes im App Store nennen mehr kompatible Modelle (darunter weitere Gemma-4-Versionen und MiniCPM5 MoE), flüssigeres Streaming, klarere Tool-Karten, Korrekturen bei Download-Fehlern und, für einige der größten Modelle, den Betrieb auf Geräten, in deren Speicher sie nicht vollständig passen. Außerdem unterstützt der lokale Server nun Tool-Aufrufe. Das sind Angaben aus den Release Notes; diese Rezension hat sie nicht getestet.',
+          '**Neu in 2.4.0 (7. Dezember 2026).** Der Versionsverlauf im App Store nennt die Nutzung einer externen SSD für Modelle, die nicht auf das Gerät passen, das Rotieren oder Bearbeiten des API-Schlüssels des Servers, verfeinerte Tailscale-Unterstützung samt entfernten Meshes, die die Inferenz auf mehrere Geräte verteilen, sowie mehrere Stabilitätskorrekturen. Außerdem heißt es dort, MLXHub werde im App Store in Festlandchina nicht mehr verfügbar sein, und die App erkläre, was das für Käufe bedeutet. Das sind Angaben aus den Release Notes; diese Rezension hat sie nicht getestet.',
         ],
       },
       lanAndDistributed: {
         id: 'lan-and-distributed',
         title: 'LAN-Server und verteilte Inferenz',
         content: [
-          '**Der LAN-Server macht Ihr Gerät zu einem kleinen OpenAI- und Ollama-kompatiblen Endpunkt.** Laut offizieller Website (gelesen am 22. Dezember 2026) bietet er OpenAI-Routen (/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models) und Ollama-Routen (/api/chat, /api/generate, /api/embed, /api/tags), lauscht standardmäßig auf Port 8080, meldet sich per Bonjour und liefert jedem Browser im selben Netzwerk eine Web-Chat-Seite. Ein API-Schlüssel ist optional, beantwortet werden nur Verbindungen aus dem lokalen Netzwerk, und der Server läuft nur, solange MLXHub im Vordergrund geöffnet ist. Die Release Notes von 2.4.1 nennen Unterstützung für Tool-Aufrufe im Server.',
+          '**Der LAN-Server macht Ihr Gerät zu einem kleinen OpenAI- und Ollama-kompatiblen Endpunkt.** Laut offizieller Website (gelesen am 22. Dezember 2026) bietet er OpenAI-Routen (/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models) und Ollama-Routen (/api/chat, /api/generate, /api/embed, /api/tags), lauscht standardmäßig auf Port 8080, meldet sich per Bonjour und liefert jedem Browser im selben Netzwerk eine Web-Chat-Seite. Laut Datenschutzerklärung lässt sich der Server optional mit einem in der App erzeugten API-Schlüssel schützen; beantwortet werden nur Verbindungen aus dem lokalen Netzwerk, und der Server läuft nur, solange MLXHub im Vordergrund geöffnet ist. Die Release Notes von 2.4.1 nennen Unterstützung für Tool-Aufrufe im Server.',
           '**Verteilte Inferenz bündelt mehrere Ihrer eigenen Geräte.** Ein Gerät fungiert als Host, die anderen schließen sich an und übernehmen jeweils einen Teil der Modellschichten, sodass sich ein Modell laden lässt, das auf keines davon allein passt. Die Website nennt die Geräte gekoppelt und den Datenverkehr verschlüsselt und gibt an, dass nichts das Netzwerk verlässt. Der Durchsatz über WLAN ist nicht veröffentlicht; rechnen Sie daher damit, dass es langsamer ist als auf einem einzelnen Gerät, auf das das Modell passt.',
           '**LAN-Server und Mesh-Erstellung sind kostenpflichtige Funktionen.** Der Entwickler sagt, die erweiterten Funktionen erfordern einen Plus-Kauf, während sich die App ohne Zahlung nutzen lässt, etwa als Ersatz, wenn ein Cloud-Assistent ausfällt oder im Flugzeug.',
         ],
@@ -626,7 +628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Geräteanforderungen',
         content: [
           '**MLXHub setzt iOS oder iPadOS 26.0 oder neuer und ein Gerät mit A14- oder M1-Chip oder neuer voraus.** Der RAM entscheidet nur darüber, welche Modelle Sie ausführen können. Der App-Store-Eintrag zeigt für dieselbe App außerdem die Verfügbarkeit für macOS 26.0 (Apple M1 oder neuer) und visionOS 26.0, ohne eine eigene Desktop-Version zu beschreiben.',
-          'Der RAM bleibt die praktische Grenze für die Modellgröße. Apple setzt auf dem iPhone strengere Speichergrenzen für Apps durch als auf dem iPad, daher passen größere Modelle häufiger auf ein iPad. Die Website warnt, dass sich ein Modell, das nicht passt, mitunter dennoch herunterladen lässt, und dass die App versucht, das Laden zu verhindern, bevor iOS die App beendet, ohne dass dies garantiert ist.',
+          'Der RAM bleibt die praktische Grenze für die Modellgröße. Laut FAQ der offiziellen Website setzt Apple auf dem iPhone strengere Speichergrenzen für Apps durch als auf dem iPad, daher passen größere Modelle häufiger auf ein iPad. Die Website warnt, dass sich ein Modell, das nicht passt, mitunter dennoch herunterladen lässt, und dass die App versucht, das Laden zu verhindern, bevor iOS die App beendet, ohne dass dies garantiert ist.',
         ],
       },
       privacy: {
@@ -634,8 +636,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preise und Datenschutz',
         content: [
           '**MLXHub lässt sich kostenlos laden; MLXHub Plus kostet laut deutschem App Store 5,99 € pro Monat, 39,99 € pro Jahr und 199,99 € einmalig (gelesen am 22. Dezember 2026).** Laut FAQ der offiziellen Website schaltet Plus den LAN-Server, das Hosten eines Modells über mehrere Geräte, Skills, Werkzeuge, die Daten verändern, und größere Bilder (bis 1280 px; 512 px sind kostenlos) frei. Der Entwickler nannte am 19. Oktober 2026 zusätzlich mehr als zwei heruntergeladene Modelle, Themes und Icons sowie alle künftigen Funktionen und sagte, die kostenlose Stufe erlaube unbegrenzten Chat mit bis zu zwei heruntergeladenen Modellen; die aktuelle Website wiederholt das nicht, prüfen Sie also die Paywall in der App, bevor Sie sich auf einen dieser Punkte verlassen. Modelle laden Sie kostenlos von Hugging Face, ohne Gebühren pro Token.',
-          'Den LAN-Server gibt es auch einzeln für 29,99 €; der Entwickler sagte am 19. Oktober 2026, dieser Betrag werde auf den Lifetime-Kauf angerechnet, und der Eintrag zeigt einen zweiten Lifetime-Preis von 169,99 € (statt 199,99 €). Die Preise stammen aus dem deutschen App Store; andere Länder zeigen andere Beträge.',
-          '**Datenschutz laut Richtlinie des Entwicklers vom 9. November 2026 (Version 2.3.1):** Die Inferenz läuft auf dem Gerät, ein MLXHub-Konto ist nicht nötig. Pseudonyme Analyse- und Diagnosedaten sind standardmäßig auf der Stufe „Anonym“ eingeschaltet; in den Einstellungen gibt es Aus, Anonym und Erweitert, und „Aus“ sendet nichts. Dabei kommt eine dauerhafte Zufallskennung zum Einsatz, die auch für die Kaufberechtigungen über RevenueCat dient, und der Analysedienst PostHog (EU) schätzt aus der IP-Adresse einen ungefähren Standort. Laut Richtlinie gehören Gesprächsinhalte, Prompts, Antworten, Erinnerungen sowie Ein- und Ausgaben von Werkzeugen nie zu den Analysedaten, und es wird keine Werbe-ID verwendet. Optionale Funktionen kontaktieren weitere Dienste: Hugging Face und ModelScope für Downloads, DuckDuckGo oder 360 Search für die Websuche, Apple-Dienste und Kickstart Exchange, genannt für ein Banner, das nur ohne bisherigen Kauf erscheint.',
+          'Den LAN-Server gibt es auch einzeln für 29,99 €; der Entwickler sagte am 19. Oktober 2026, dieser Betrag werde auf den Lifetime-Kauf angerechnet, und der Eintrag zeigt einen zweiten Lifetime-Preis von 169,99 € (statt 199,99 €). Die Preise stammen aus dem deutschen App Store; andere Länder zeigen andere Beträge, und Preise können sich ändern.',
+          '**Datenschutz laut Richtlinie des Entwicklers vom 9. November 2026 (Version 2.3.1):** Die Inferenz läuft auf dem Gerät, ein MLXHub-Konto ist nicht nötig. Pseudonyme Analyse- und Diagnosedaten sind standardmäßig auf der Stufe „Anonym“ eingeschaltet; in den Einstellungen gibt es Aus, Anonym und Erweitert, und „Aus“ stoppt das Senden von Analysedaten (der Kaufabgleich läuft weiter). Dabei kommt eine dauerhafte Zufallskennung zum Einsatz, die auch für die Kaufberechtigungen über RevenueCat dient, und der Analysedienst PostHog (EU) schätzt aus der IP-Adresse einen ungefähren Standort. Laut Richtlinie gehören Gesprächsinhalte, Prompts, Antworten, Erinnerungen sowie Ein- und Ausgaben von Werkzeugen nie zu den Analysedaten, und es wird keine Werbe-ID verwendet. Optionale Funktionen kontaktieren weitere Dienste: Hugging Face und ModelScope für Downloads, DuckDuckGo oder 360 Search für die Websuche, Apple-Dienste und Kickstart Exchange, genannt für ein Banner, das nur ohne bisherigen Kauf erscheint.',
           'Die App ist nicht quelloffen, und diese Rezension hat den Netzwerkverkehr nicht untersucht, die Datenschutzangaben stammen also vom Entwickler selbst. Wenn Sie den LAN-Server aktivieren, sind die Daten darauf nur so privat wie Ihr WLAN.',
         ],
       },
@@ -703,7 +705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plattformen': 'iOS, Mac',
             'Preis und Lizenz': 'Gratis laden, Closed Source',
             'Modellquelle': 'Modellkatalog in der App',
-            'Wichtigster Unterschied': 'Einfacherer Chat; LM Link erreicht Modelle auf Ihrem Rechner',
+            'Wichtigster Unterschied': 'Einfacher laut Eintrag; LM Link: Vorschau (ifun.de)',
           },
           {
             'App': '[Private Mind](/de/power-local-llm/private-mind-review)',
@@ -727,7 +729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wichtigster Unterschied': 'Quelloffen, auf llama.cpp basierend, plattformübergreifend',
           },
         ],
-        note: 'Angaben zu Plattformen, Preisen und Funktionen von Apps Dritter ändern sich häufig. Prüfen Sie die aktuellen Details im jeweiligen App-Eintrag, bevor Sie sich entscheiden.',
+        note: 'Angaben zu Plattformen, Preisen und Funktionen von Apps Dritter ändern sich häufig. Prüfen Sie die aktuellen Details im jeweiligen App-Eintrag, bevor Sie sich entscheiden. LM Link wird von ifun.de (Juni 2026) als Vorschaufunktion für den Zugriff auf Modelle auf Ihrem Rechner beschrieben; den aktuellen Stand zeigt der Eintrag von Locally AI. „Einfacher“ folgt dem jeweiligen Eintrag der App.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -766,7 +768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wer entwickelt MLXHub?',
-            a: 'Juan Colilla, mit dem Copyright-Vermerk „DreamFoundries EU". Die App mlxhub.ai ist ein anderes, nur für macOS verfügbares Produkt.',
+            a: 'Juan Colilla, mit dem Copyright-Vermerk „DreamFoundries EU". Die App mlxhub.ai ist ein anderes Produkt; ihre eigene Website beschreibt sie als macOS-App.',
           },
           {
             q: 'Sendet MLXHub meine Chats irgendwohin?',
@@ -786,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Läuft der MLXHub-Server im Hintergrund weiter?',
-            a: 'Laut offizieller Website läuft er nur, solange MLXHub im Vordergrund geöffnet ist; andere Apps erreichen ihn also nur bei geöffneter App. Er beantwortet nur Verbindungen aus dem lokalen Netzwerk, ein API-Schlüssel ist optional.',
+            a: 'Laut offizieller Website läuft er nur, solange MLXHub im Vordergrund geöffnet ist; andere Apps erreichen ihn also nur bei geöffneter App. Er beantwortet nur Verbindungen aus dem lokalen Netzwerk; laut Datenschutzerklärung kann ein in der App erzeugter API-Schlüssel ihn optional schützen.',
           },
           {
             q: 'Kann MLXHub Apples On-Device-Modell nutzen?',
@@ -810,8 +812,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MLXHub: Local AI & LLM Server im App Store](https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144) — Version 2.4.1, Veröffentlichungsdatum, Release Notes, Preis, Größe, Bewertungen und Entwickler, gelesen am 22. Dezember 2026.',
           '[Offizielle Website von MLXHub](https://mlxhub.app) — Funktionsbeschreibungen, LAN-Server-Routen, Plus-Details und FAQ, gelesen am 22. Dezember 2026.',
           '[Datenschutzerklärung von MLXHub](https://mlxhub.app/privacy) — Analyse, Kennung, Drittanbieter und Websuche; datiert auf den 9. November 2026 (Version 2.3.1).',
-          'Kommentar und Korrekturen von Juan Colilla (DreamFoundries), erhalten am 2026-10-19 — Plus-Funktionen, Geräteanforderungen, Preise in 2.3.0 und der Text „Vom Entwickler".',
-          '[MLXHub im deutschen App Store](https://apps.apple.com/de/app/mlxhub-lokale-ki-llm-server/id6766485144) — Preise in Euro, gelesen am 22. Dezember 2026.',
+          'Kommentar und Korrekturen von Juan Colilla (DreamFoundries), erhalten am 19. Oktober 2026 — Plus-Funktionen, Geräteanforderungen, Preise in 2.3.0 und der Text „Vom Entwickler".',
+          '[MLXHub im deutschen App Store](https://apps.apple.com/de/app/id6766485144) — Preise in Euro, gelesen am 22. Dezember 2026.',
           '[dev.to: iPhone runtime comparison (MLX Swift, llama.cpp, LiteRT-LM, Core ML)](https://dev.to/john-rocky/on-device-llm-on-iphone-which-runtime-is-fastest-mlx-vs-llamacpp-vs-litert-lm-vs-coreml-1b42) — Laufzeit-Benchmark eines Dritten auf einem einzelnen Gerät (englisch).',
           '[ifun.de: LM Link in Locally AI](https://www.ifun.de/lm-studio-mit-iphone-app-lokale-ki-modelle-jetzt-auch-unterwegs-nutzen-281073/) — Bericht zu LM Link in Locally AI, 5. Juni 2026.',
         ],
@@ -872,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'MLXHub vaut-elle d\'être installée pour l\'IA locale sur iPhone ou iPad ?',
         answer:
-          'Oui, si vous avez un iPhone ou un iPad sous iOS 26 avec une puce A14 ou M1 (ou plus récente) et que vous voulez un chat hors ligne, avec en option un point d\'accès LAN ou la répartition de modèle entre appareils. La RAM détermine seulement quels modèles tiennent. Passez votre chemin si vous avez besoin d\'open source, d\'Android ou d\'un serveur LAN gratuit : le code n\'est pas public et, selon le développeur, le serveur et le maillage (mesh) sont des fonctionnalités payantes de Plus. Locally AI et Private Mind sont des alternatives plus simples sur l\'appareil.',
+          'Oui, si vous avez un iPhone ou un iPad sous iOS 26 avec une puce A14 ou M1 (ou plus récente) et que vous voulez un chat hors ligne, avec en option un point d\'accès LAN ou la répartition de modèle entre appareils. La RAM détermine seulement quels modèles tiennent. Passez votre chemin si vous avez besoin d\'open source, d\'Android ou d\'un serveur LAN gratuit : le code n\'est pas public et, selon le développeur, le serveur et le maillage (mesh) sont des fonctionnalités payantes de Plus. D\'après leurs fiches, Locally AI et Private Mind sont des alternatives plus simples sur l\'appareil.',
         bullets: [
           'Téléchargement gratuit avec achats intégrés : Plus à 5,99 € par mois, 39,99 € par an ou 199,99 € à vie (App Store français, lu le 22 décembre 2026).',
           'Selon le développeur, le chat est illimité dans la version gratuite, avec jusqu\'à deux modèles téléchargés ; le serveur, les outils, les compétences et le maillage (mesh) nécessitent Plus.',
@@ -960,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Attribut': 'Plateforme', 'MLXHub': 'iOS, iPadOS (26.0+)' },
           { 'Attribut': 'Prix', 'MLXHub': 'Gratuit, achats intégrés' },
           { 'Attribut': 'Licence', 'MLXHub': 'Code source fermé' },
-          { 'Attribut': 'Fonctionne hors ligne', 'MLXHub': 'Oui, une fois un modèle téléchargé' },
+          { 'Attribut': 'Fonctionne hors ligne', 'MLXHub': 'Chat hors ligne une fois un modèle téléchargé' },
           { 'Attribut': 'Téléchargement de modèles', 'MLXHub': 'Oui, depuis Hugging Face' },
           { 'Attribut': 'Entrée d\'images', 'MLXHub': 'Oui, modèles vision-langage' },
           { 'Attribut': 'Serveur d\'API local', 'MLXHub': 'Oui, compatible OpenAI sur votre LAN' },
@@ -968,14 +970,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Attribut': 'Génération d\'images', 'MLXHub': 'Oui, 512 px gratuit, 1280 px avec Plus' },
           { 'Attribut': 'Modèle Apple sur l\'appareil', 'MLXHub': 'Oui, sur les appareils Apple Intelligence' },
         ],
-        note: 'Les attributs suivent la comparaison des applications de chat mobiles utilisée dans le répertoire des logiciels LLM locaux. Ils proviennent de la fiche App Store et du site officiel, qui ne couvrent pas toutes les fonctionnalités.',
+        note: 'Les attributs suivent la comparaison des applications de chat mobiles utilisée dans le répertoire des logiciels LLM locaux. Ils proviennent de la fiche App Store et du site officiel, qui ne couvrent pas toutes les fonctionnalités. Les téléchargements de modèles, la recherche web, le serveur LAN et le mesh exigent une connexion réseau ou d\'autres appareils.',
       },
       whatIsMlxhub: {
         id: 'what-is-mlxhub',
         title: 'Ce qu\'est MLXHub',
         content: [
           '**MLXHub est d\'abord un exécuteur de modèles sur l\'appareil, et ensuite seulement un client de chat.** La fiche (citations traduites de l\'anglais) met en avant un « chat privé hors ligne et des outils » et dit qu\'elle permet d\'« exécuter des modèles plus gros pris en charge et de servir le chat et les embeddings sur votre réseau local ». Le site officiel indique qu\'elle est développée nativement en Swift sur mlx-swift, le framework MLX d\'Apple pour Apple silicon.',
-          'Elle est publiée par Juan Colilla, avec la mention de copyright « DreamFoundries EU ». Ne la confondez pas avec [mlxhub.ai](https://mlxhub.ai/), une application distincte réservée à macOS, d\'un autre développeur, qui porte le même nom. La fiche indique la version 2.4.1 du 22 décembre 2026 comme dernière mise à jour (première sortie : 14 juillet 2026).',
+          'Elle est publiée par Juan Colilla, avec la mention de copyright « DreamFoundries EU ». Ne la confondez pas avec [mlxhub.ai](https://mlxhub.ai/), une application distincte qui se présente comme un téléchargement macOS gratuit et nomme un autre développeur. La fiche indique la version 2.4.1 du 22 décembre 2026 comme dernière mise à jour (première sortie : 14 juillet 2026).',
           'Cet avis s\'appuie uniquement sur la fiche App Store et le site officiel. Il n\'inclut pas de tests pratiques ; la vitesse, la stabilité et la qualité des réponses ne sont donc pas évaluées ici.',
         ],
       },
@@ -1023,13 +1025,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Recherche web.** Outil optionnel ; selon la politique de confidentialité, le texte de la requête part chez DuckDuckGo, ou chez 360 Search si vous le choisissez.',
           '**Benchmark optionnel.** Le site décrit un benchmark dont le résultat peut alimenter un classement public stocké dans Apple CloudKit ; lisez la politique de confidentialité avant de publier un résultat.',
           '**Nouveautés de la 2.4.1 (22 décembre 2026).** Les notes de version de l\'App Store citent davantage de modèles compatibles (dont d\'autres versions de Gemma 4 et MiniCPM5 MoE), un streaming plus fluide, des cartes d\'outils plus claires, des corrections d\'erreurs de téléchargement et, pour certains des plus gros modèles, un fonctionnement sur des appareils où ils ne tiennent pas entièrement en mémoire. Elles précisent aussi que le serveur local prend désormais en charge les appels d\'outils. Ce sont des déclarations des notes de version ; cet avis ne les a pas testées.',
+          '**Nouveautés de la 2.4.0 (7 décembre 2026).** L\'historique des versions de l\'App Store décrit l\'usage d\'un SSD externe pour conserver les modèles qui ne tiennent pas sur l\'appareil, la rotation ou la modification de la clé API du serveur, une prise en charge de Tailscale affinée, avec des meshes distants qui répartissent l\'inférence entre appareils, et plusieurs correctifs de stabilité. Il indique aussi que MLXHub ne sera plus disponible sur l\'App Store en Chine continentale et que l\'application explique ce que cela signifie pour les achats. Ce sont des déclarations des notes de version ; cet avis ne les a pas testées.',
         ],
       },
       lanAndDistributed: {
         id: 'lan-and-distributed',
         title: 'Serveur LAN et inférence distribuée',
         content: [
-          '**Le serveur LAN transforme votre appareil en petit point d\'accès compatible OpenAI et Ollama.** Selon le site officiel (lu le 22 décembre 2026), il propose des routes de type OpenAI (/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models) et de type Ollama (/api/chat, /api/generate, /api/embed, /api/tags), écoute par défaut sur le port 8080, s\'annonce via Bonjour et sert une page de chat web à tout navigateur du même réseau. Une clé API est optionnelle, seules les connexions du réseau local reçoivent une réponse, et le serveur ne tourne que tant que MLXHub est ouverte au premier plan. Les notes de version de la 2.4.1 ajoutent la prise en charge des appels d\'outils sur le serveur.',
+          '**Le serveur LAN transforme votre appareil en petit point d\'accès compatible OpenAI et Ollama.** Selon le site officiel (lu le 22 décembre 2026), il propose des routes de type OpenAI (/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models) et de type Ollama (/api/chat, /api/generate, /api/embed, /api/tags), écoute par défaut sur le port 8080, s\'annonce via Bonjour et sert une page de chat web à tout navigateur du même réseau. Selon la politique de confidentialité, une clé API générée dans l\'application peut protéger le serveur en option ; seules les connexions du réseau local reçoivent une réponse, et le serveur ne tourne que tant que MLXHub est ouverte au premier plan. Les notes de version de la 2.4.1 ajoutent la prise en charge des appels d\'outils sur le serveur.',
           '**L\'inférence distribuée met en commun plusieurs de vos propres appareils.** Un appareil héberge et les autres le rejoignent, chacun prenant une tranche des couches du modèle, de sorte qu\'un modèle qu\'aucun ne peut contenir seul peut se charger. Le site indique que les appareils sont appairés et le trafic chiffré, et que rien ne quitte le réseau. Le débit sur Wi-Fi n\'est pas publié ; attendez-vous donc à un fonctionnement plus lent que sur un seul appareil capable de contenir le modèle.',
           '**Le serveur LAN et la création d\'un maillage (mesh) sont des fonctionnalités payantes.** Le développeur indique que les fonctionnalités avancées nécessitent un achat Plus, tandis que tout le monde peut utiliser l\'application sans payer, par exemple en remplacement quand un assistant cloud est en panne ou en avion.',
         ],
@@ -1039,7 +1042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Configuration requise',
         content: [
           '**MLXHub exige iOS ou iPadOS 26.0 ou ultérieur et un appareil doté d\'une puce A14 ou M1, ou plus récente.** La RAM détermine seulement quels modèles vous pouvez exécuter. La fiche App Store indique aussi une disponibilité pour macOS 26.0 (Apple M1 ou ultérieur) et visionOS 26.0 pour la même application, sans décrire de version de bureau distincte.',
-          'La RAM reste la limite pratique pour la taille des modèles. Apple impose des limites de mémoire par application plus strictes sur l\'iPhone que sur l\'iPad ; les modèles plus gros tiennent donc plus souvent sur un iPad. Le site prévient qu\'un modèle qui ne tient pas peut parfois être téléchargé quand même, et que l\'application tente d\'en empêcher le chargement avant qu\'iOS ne ferme l\'application, sans garantie.',
+          'La RAM reste la limite pratique pour la taille des modèles. D\'après la FAQ du site officiel, Apple impose des limites de mémoire par application plus strictes sur l\'iPhone que sur l\'iPad ; les modèles plus gros tiennent donc plus souvent sur un iPad. Le site prévient qu\'un modèle qui ne tient pas peut parfois être téléchargé quand même, et que l\'application tente d\'en empêcher le chargement avant qu\'iOS ne ferme l\'application, sans garantie.',
         ],
       },
       privacy: {
@@ -1047,8 +1050,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Tarifs et confidentialité',
         content: [
           '**MLXHub se télécharge gratuitement, avec MLXHub Plus listé à 5,99 € par mois, 39,99 € par an et 199,99 € à vie (App Store français, lu le 22 décembre 2026).** D\'après la FAQ du site officiel, Plus ajoute le serveur LAN, l\'hébergement d\'un modèle sur plusieurs appareils, les Skills, les outils qui modifient des données et des images plus grandes (jusqu\'à 1280 px ; 512 px est gratuit). Le 19 octobre 2026, le développeur a aussi cité plus de deux modèles téléchargés, les thèmes et icônes et toutes les fonctions futures, et a dit que la version gratuite permet un chat illimité avec jusqu\'à deux modèles téléchargés ; le site actuel ne répète pas ces points, vérifiez donc le paywall dans l\'application avant de vous y fier. Les modèles se téléchargent gratuitement depuis Hugging Face, sans frais par token.',
-          'Le serveur LAN peut aussi s\'acheter seul pour 29,99 € ; le développeur a indiqué le 19 octobre 2026 que ce montant est déduit de l\'achat à vie, et la fiche affiche un second prix à vie de 169,99 € (au lieu de 199,99 €). Les prix viennent de l\'App Store français ; les autres pays affichent d\'autres montants.',
-          '**Confidentialité, selon la politique du développeur datée du 9 novembre 2026 (version 2.3.1) :** l\'inférence tourne sur l\'appareil et aucun compte MLXHub n\'est requis. Des statistiques et diagnostics pseudonymisés sont activés par défaut au niveau Anonyme ; les Réglages proposent Désactivé, Anonyme et Étendu, et Désactivé n\'envoie rien. Un identifiant aléatoire persistant est utilisé, aussi pour les droits d\'achat via RevenueCat, et le service d\'analyse PostHog (UE) déduit une localisation approximative de l\'adresse IP. La politique indique que le contenu des conversations, les prompts, les réponses, les souvenirs et les entrées et résultats d\'outils ne font jamais partie des statistiques, et qu\'aucun identifiant publicitaire n\'est utilisé. Des fonctions optionnelles contactent d\'autres services : Hugging Face et ModelScope pour les téléchargements, DuckDuckGo ou 360 Search pour la recherche web, des services Apple, et Kickstart Exchange, cité pour une bannière affichée seulement si aucun achat n\'a été fait.',
+          'Le serveur LAN peut aussi s\'acheter seul pour 29,99 € ; le développeur a indiqué le 19 octobre 2026 que ce montant est déduit de l\'achat à vie, et la fiche affiche un second prix à vie de 169,99 € (au lieu de 199,99 €). Les prix viennent de l\'App Store français ; les autres pays affichent d\'autres montants, et les prix peuvent changer.',
+          '**Confidentialité, selon la politique du développeur datée du 9 novembre 2026 (version 2.3.1) :** l\'inférence tourne sur l\'appareil et aucun compte MLXHub n\'est requis. Des statistiques et diagnostics pseudonymisés sont activés par défaut au niveau Anonyme ; les Réglages proposent Désactivé, Anonyme et Étendu, et Désactivé arrête l\'envoi des statistiques (le traitement des achats contacte toujours RevenueCat). Un identifiant aléatoire persistant est utilisé, aussi pour les droits d\'achat via RevenueCat, et le service d\'analyse PostHog (UE) déduit une localisation approximative de l\'adresse IP. La politique indique que le contenu des conversations, les prompts, les réponses, les souvenirs et les entrées et résultats d\'outils ne font jamais partie des statistiques, et qu\'aucun identifiant publicitaire n\'est utilisé. Des fonctions optionnelles contactent d\'autres services : Hugging Face et ModelScope pour les téléchargements, DuckDuckGo ou 360 Search pour la recherche web, des services Apple, et Kickstart Exchange, cité pour une bannière affichée seulement si aucun achat n\'a été fait.',
           'L\'application est à code source fermé et cet avis n\'a pas inspecté le trafic réseau ; les affirmations de confidentialité sont donc celles du développeur. Si vous activez le serveur LAN, les données qui y transitent sont aussi privées que votre réseau Wi-Fi.',
         ],
       },
@@ -1116,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plateformes': 'iOS, Mac',
             'Prix et licence': 'Gratuit, code fermé',
             'Source des modèles': 'Catalogue de modèles intégré',
-            'Différence clé': 'Chat plus simple ; LM Link joint les modèles de votre PC',
+            'Différence clé': 'Plus simple (fiche) ; LM Link : préversion (ifun.de)',
           },
           {
             'Application': '[Private Mind](/fr/power-local-llm/private-mind-review)',
@@ -1140,7 +1143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence clé': 'Open source, basé sur llama.cpp, multiplateforme',
           },
         ],
-        note: 'Les détails de plateforme, de prix et de fonctionnalités des applications tierces changent fréquemment. Vérifiez les spécificités actuelles sur la fiche de chaque application avant de décider.',
+        note: 'Les détails de plateforme, de prix et de fonctionnalités des applications tierces changent fréquemment. Vérifiez les spécificités actuelles sur la fiche de chaque application avant de décider. ifun.de (juin 2026) décrit LM Link comme une fonction en préversion pour accéder aux modèles de votre ordinateur ; la fiche de Locally AI indique son état actuel. « Plus simple » suit la fiche de chaque application.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -1179,7 +1182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qui développe MLXHub ?',
-            a: 'Juan Colilla, avec la mention de copyright « DreamFoundries EU ». L\'application mlxhub.ai est un produit différent, réservé à macOS.',
+            a: 'Juan Colilla, avec la mention de copyright « DreamFoundries EU ». L\\\'application mlxhub.ai est un produit différent ; son propre site la présente comme une application macOS.',
           },
           {
             q: 'MLXHub envoie-t-elle mes conversations quelque part ?',
@@ -1199,7 +1202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Le serveur de MLXHub reste-t-il actif en arrière-plan ?',
-            a: 'Selon le site officiel, il ne tourne que tant que MLXHub est ouverte au premier plan ; d\'autres applications ne l\'atteignent donc que lorsque l\'application est ouverte. Il ne répond qu\'aux connexions du réseau local, et une clé API est optionnelle.',
+            a: 'Selon le site officiel, il ne tourne que tant que MLXHub est ouverte au premier plan ; d\'autres applications ne l\'atteignent donc que lorsque l\'application est ouverte. Il ne répond qu\'aux connexions du réseau local ; selon la politique de confidentialité, une clé API générée dans l\'application peut le protéger en option.',
           },
           {
             q: 'MLXHub peut-il utiliser le modèle embarqué d\'Apple ?',
@@ -1223,8 +1226,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MLXHub : Local AI & LLM Server sur l\'App Store](https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144) — version 2.4.1, date de sortie, notes de version, prix, taille, notes et développeur, lus le 22 décembre 2026.',
           '[Site officiel de MLXHub](https://mlxhub.app) — descriptions des fonctions, routes du serveur LAN, détails de Plus et FAQ, lus le 22 décembre 2026.',
           '[Politique de confidentialité de MLXHub](https://mlxhub.app/privacy) — statistiques, identifiant, tiers et recherche web ; datée du 9 novembre 2026 (version 2.3.1).',
-          'Commentaire et corrections du développeur Juan Colilla (DreamFoundries), reçus le 2026-10-19 — fonctionnalités Plus, configuration requise, tarifs de la 2.3.0 et texte « Le mot du développeur ».',
-          '[MLXHub sur l\'App Store français](https://apps.apple.com/fr/app/mlxhub-ia-locale-serveur-llm/id6766485144) — prix en euros, lus le 22 décembre 2026.',
+          'Commentaire et corrections du développeur Juan Colilla (DreamFoundries), reçus le 19 octobre 2026 — fonctionnalités Plus, configuration requise, tarifs de la 2.3.0 et texte « Le mot du développeur ».',
+          '[MLXHub sur l\'App Store français](https://apps.apple.com/fr/app/id6766485144) — prix en euros, lus le 22 décembre 2026.',
           '[dev.to: iPhone runtime comparison (MLX Swift, llama.cpp, LiteRT-LM, Core ML)](https://dev.to/john-rocky/on-device-llm-on-iphone-which-runtime-is-fastest-mlx-vs-llamacpp-vs-litert-lm-vs-coreml-1b42) — benchmark de runtime d\'un tiers sur un seul appareil (en anglais).',
           '[ifun.de: LM Link in Locally AI](https://www.ifun.de/lm-studio-mit-iphone-app-lokale-ki-modelle-jetzt-auch-unterwegs-nutzen-281073/) — article en allemand sur LM Link dans Locally AI, 5 juin 2026.',
         ],
@@ -1373,7 +1376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'プラットフォーム', 'MLXHub': 'iOS、iPadOS(26.0以降)' },
           { '項目': '価格', 'MLXHub': '無料、アプリ内課金あり' },
           { '項目': 'ライセンス', 'MLXHub': 'クローズドソース' },
-          { '項目': '完全オフラインで動作', 'MLXHub': '可、モデルのダウンロード後' },
+          { '項目': 'オフライン動作', 'MLXHub': 'モデルのダウンロード後はチャットがオフラインで可能' },
           { '項目': 'アプリ内モデルダウンロード', 'MLXHub': '可、Hugging Faceから' },
           { '項目': '画像入力', 'MLXHub': '可、ビジョン言語モデル' },
           { '項目': 'ローカルAPIサーバー', 'MLXHub': '可、LAN上のOpenAI互換' },
@@ -1381,14 +1384,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': '画像生成', 'MLXHub': 'あり。512 pxは無料、Plusで最大1280 px' },
           { '項目': 'Appleのオンデバイスモデル', 'MLXHub': 'あり。Apple Intelligence対応端末' },
         ],
-        note: '各項目は、ローカルLLMソフトウェアディレクトリで使われているモバイルチャットの比較基準に沿っています。内容はApp Storeの掲載情報と公式サイトに基づいており、すべての機能が網羅されているわけではありません。',
+        note: '各項目は、ローカルLLMソフトウェアディレクトリで使われているモバイルチャットの比較基準に沿っています。内容はApp Storeの掲載情報と公式サイトに基づいており、すべての機能が網羅されているわけではありません。モデルのダウンロード、Web検索、LANサーバー、メッシュにはネットワーク接続や他の端末が必要です。',
       },
       whatIsMlxhub: {
         id: 'what-is-mlxhub',
         title: 'MLXHubとは',
         content: [
           '**MLXHubはモデル実行環境が第一で、チャットクライアントは第二の役割です。** 掲載情報(英語)は「private offline chat & tools」(プライベートなオフラインチャットとツール)をうたい、「run supported larger models and serve chat and embeddings across your local network」(対応する大きなモデルを実行し、ローカルネットワーク全体にチャットと埋め込みを提供する)ことができると説明しています。いずれも英語の掲載文の引用で、日本語訳は参考訳です。公式サイトによれば、Apple siliconのためのAppleのMLXフレームワークであるmlx-swiftの上に、Swiftでネイティブに構築されています。',
-          '公開者はJuan Colilla氏で、著作権表示は「DreamFoundries EU」です。同じ名前を持つ、別の開発者によるmacOS専用の別アプリ[mlxhub.ai](https://mlxhub.ai/)と混同しないでください。掲載情報には、最新のアップデートとして2026年12月22日公開のバージョン2.4.1が表示されています(初回リリース:2026年7月14日)。',
+          '公開者はJuan Colilla氏で、著作権表示は「DreamFoundries EU」です。自らをmacOS向けの無料ダウンロードと説明し、別の制作者を挙げている別アプリ[mlxhub.ai](https://mlxhub.ai/)と混同しないでください。掲載情報には、最新のアップデートとして2026年12月22日公開のバージョン2.4.1が表示されています(初回リリース:2026年7月14日)。',
           '本レビューはApp Storeの掲載情報と公式サイトのみに基づいています。実機テストは含まれていないため、速度、安定性、回答品質は評価していません。',
         ],
       },
@@ -1436,13 +1439,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Web検索。** 任意のツールです。プライバシーポリシーによると、検索文はDuckDuckGoに送られ、選択した場合は360 Searchに送られます。',
           '**任意のベンチマーク。** 公式サイトによると、ベンチマークの結果はApple CloudKitに保存される公開ランキングに反映される場合があります。結果を公開する前にプライバシーポリシーを確認してください。',
           '**2.4.1の新機能(2026年12月22日)。** App Storeのリリースノートには、対応モデルの追加(Gemma 4の各バージョンやMiniCPM5 MoEなど)、より滑らかなストリーミング、分かりやすいツールカード、ダウンロードエラーの修正、最大級のモデルの一部をメモリに収まりきらない端末でも動かせることが記載されています。ローカルサーバーがツール呼び出しに対応したとも書かれています。いずれもリリースノートの記述であり、本レビューでは検証していません。',
+          '**2.4.0の新機能(2026年12月7日)。** App Storeのバージョン履歴には、端末に収まらないモデルを外付けSSDに保管できること、サーバーのAPIキーのローテーションや編集、複数端末で推論を分担するリモートメッシュを含むTailscale対応の改善、いくつかの安定性の修正が記載されています。また、MLXHubは中国本土のApp Storeでは提供されなくなり、購入への影響はアプリ内で説明されるとも書かれています。いずれもリリースノートの記述であり、本レビューでは検証していません。',
         ],
       },
       lanAndDistributed: {
         id: 'lan-and-distributed',
         title: 'LANサーバーと分散推論',
         content: [
-          '**LANサーバーは、端末を小さなOpenAI・Ollama互換のエンドポイントにします。** 公式サイト(2026年12月22日確認)によると、OpenAI形式のルート(/v1/chat/completions、/v1/completions、/v1/embeddings、/v1/rerank、/v1/images/generations、/v1/models)とOllama形式のルート(/api/chat、/api/generate、/api/embed、/api/tags)に対応し、既定ではポート8080で待ち受け、Bonjourで自分を公開し、同じネットワーク上のブラウザにWebチャットページを提供します。APIキーは任意で、応答するのはローカルネットワークからの接続のみ、サーバーはMLXHubがフォアグラウンドで開いている間だけ動作します。2.4.1のリリースノートでは、サーバーのツール呼び出し対応が加わったとされています。',
+          '**LANサーバーは、端末を小さなOpenAI・Ollama互換のエンドポイントにします。** 公式サイト(2026年12月22日確認)によると、OpenAI形式のルート(/v1/chat/completions、/v1/completions、/v1/embeddings、/v1/rerank、/v1/images/generations、/v1/models)とOllama形式のルート(/api/chat、/api/generate、/api/embed、/api/tags)に対応し、既定ではポート8080で待ち受け、Bonjourで自分を公開し、同じネットワーク上のブラウザにWebチャットページを提供します。プライバシーポリシーによると、アプリ内で生成したAPIキーでサーバーを任意に保護でき、応答するのはローカルネットワークからの接続のみ、サーバーはMLXHubがフォアグラウンドで開いている間だけ動作します。2.4.1のリリースノートでは、サーバーのツール呼び出し対応が加わったとされています。',
           '**分散推論は、自分の複数の端末をまとめます。** 1台がホストになり、他の端末が参加して、それぞれがモデルのレイヤーの一部を受け持つため、どの端末単体でも載らないモデルを読み込めます。サイトによれば、端末はペアリングされ、通信は暗号化され、ネットワークの外には何も出ません。Wi-Fi経由のスループットは公開されていないため、モデルが載る1台の端末より遅くなると考えてください。',
           '**LANサーバーとメッシュの作成は、どちらも有料機能です。** 開発者によると、高度な機能にはPlusの購入が必要ですが、課金しなくてもアプリは使えます。たとえば、クラウドのアシスタントが落ちているときの代替や、機内での利用です。',
         ],
@@ -1452,7 +1456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '必要な端末要件',
         content: [
           '**MLXHubには、iOSまたはiPadOS 26.0以降と、A14またはM1以降のチップを搭載した端末が必要です。** RAMはどのモデルを動かせるかを左右するだけです。App Storeの掲載情報には、同じアプリがmacOS 26.0(Apple M1以降)とvisionOS 26.0でも利用可能と表示されていますが、別のデスクトップ版についての説明はありません。',
-          'モデルサイズの実質的な限界は、今もRAMです。Appleはアプリのメモリ上限をiPhoneの方がiPadより厳しく設定しているため、大きなモデルはiPadの方が載りやすくなります。サイトは、載らないモデルでもダウンロードできてしまうことがあり、iOSがアプリを終了させる前にアプリが読み込みを止めようとするが、保証はないと警告しています。',
+          'モデルサイズの実質的な限界は、今もRAMです。公式サイトのFAQによると、Appleはアプリのメモリ上限をiPhoneの方がiPadより厳しく設定しているため、大きなモデルはiPadの方が載りやすくなります。サイトは、載らないモデルでもダウンロードできてしまうことがあり、iOSがアプリを終了させる前にアプリが読み込みを止めようとするが、保証はないと警告しています。',
         ],
       },
       privacy: {
@@ -1460,8 +1464,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '料金とプライバシー',
         content: [
           '**MLXHubはダウンロード無料で、MLXHub Plusは日本のApp Storeで月額¥800、年額¥5,000、買い切り¥25,000と記載されています(2026年12月22日確認)。** 公式サイトのFAQによると、PlusではLANサーバー、複数端末でのモデルのホスト、スキル、データを変更するツール、より大きな画像(最大1280 px、512 pxは無料)が使えます。開発者は2026年10月19日に、さらに3つ以上のモデルのダウンロード、テーマとアイコン、今後のすべての機能も挙げ、無料版ではダウンロードしたモデル2つまでチャットが無制限だと述べました。現在のサイトにはこれらの記載がないため、頼りにする前にアプリ内のペイウォールで確認してください。モデルはHugging Faceから無料でダウンロードでき、トークン単位の料金はありません。',
-          'LANサーバーは単体でも¥3,780で購入できます。開発者は2026年10月19日に、この金額は買い切りに充当されると述べており、掲載情報には¥25,000とは別に¥21,000の買い切り価格も表示されています。価格は日本のApp Storeのもので、他の国のストアでは金額が異なります。',
-          '**プライバシー(開発者のポリシー、2026年11月9日付け、バージョン2.3.1):** 推論は端末上で行われ、MLXHubのアカウントは不要です。仮名化された分析・診断データは既定で「匿名」レベルでオンになっており、設定ではオフ・匿名・拡張から選べ、オフにすると何も送信されません。永続的なランダム識別子が使われ、これはRevenueCat経由の購入権限にも使われます。分析サービスのPostHog(EU)はIPアドレスからおおよその位置を推定します。ポリシーによると、会話の内容、プロンプト、回答、メモリ、ツールの入力と結果は分析に含まれず、広告用識別子も使われません。任意の機能は他のサービスに接続します。ダウンロードにはHugging FaceとModelScope、Web検索にはDuckDuckGoまたは360 Search、Appleのサービス、そして購入履歴がない場合にだけ表示されるバナーのためにKickstart Exchangeが挙げられています。',
+          'LANサーバーは単体でも¥3,780で購入できます。開発者は2026年10月19日に、この金額は買い切りに充当されると述べており、掲載情報には¥25,000とは別に¥21,000の買い切り価格も表示されています。価格は日本のApp Storeのもので、他の国のストアでは金額が異なり、価格は変更されることがあります。',
+          '**プライバシー(開発者のポリシー、2026年11月9日付け、バージョン2.3.1):** 推論は端末上で行われ、MLXHubのアカウントは不要です。仮名化された分析・診断データは既定で「匿名」レベルでオンになっており、設定ではオフ・匿名・拡張から選べ、オフにすると分析データは送信されなくなります(購入処理ではRevenueCatへの通信が続きます)。永続的なランダム識別子が使われ、これはRevenueCat経由の購入権限にも使われます。分析サービスのPostHog(EU)はIPアドレスからおおよその位置を推定します。ポリシーによると、会話の内容、プロンプト、回答、メモリ、ツールの入力と結果は分析に含まれず、広告用識別子も使われません。任意の機能は他のサービスに接続します。ダウンロードにはHugging FaceとModelScope、Web検索にはDuckDuckGoまたは360 Search、Appleのサービス、そして購入履歴がない場合にだけ表示されるバナーのためにKickstart Exchangeが挙げられています。',
           'アプリはクローズドソースであり、本レビューではネットワーク通信を検査していないため、プライバシーに関する記述は開発者自身によるものです。LANサーバーを有効にした場合、そこを流れるデータのプライバシーはWi-Fiネットワークの安全性次第です。',
         ],
       },
@@ -1529,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'プラットフォーム': 'iOS、Mac',
             '価格とライセンス': 'ダウンロード無料、クローズドソース',
             'モデルの接続元': 'アプリ内のモデルカタログ',
-            '主な違い': 'より簡単なチャット。LM Linkで手元のPCのモデルに接続',
+            '主な違い': 'より簡単(掲載情報)。LM Linkはプレビュー(ifun.de)',
           },
           {
             'アプリ': '[Private Mind](/ja/power-local-llm/private-mind-review)',
@@ -1553,7 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': 'オープンソースでllama.cppベース、クロスプラットフォーム',
           },
         ],
-        note: 'サードパーティアプリのプラットフォーム、価格、機能の詳細は頻繁に変更されます。決定前に各アプリ自体の掲載情報で現在の詳細を確認してください。',
+        note: 'サードパーティアプリのプラットフォーム、価格、機能の詳細は頻繁に変更されます。決定前に各アプリ自体の掲載情報で現在の詳細を確認してください。LM Linkについては、ifun.de(2026年6月)がパソコン上のモデルに接続するプレビュー機能と説明しています。現在の状況はLocally AIの掲載情報で確認してください。「より簡単」という比較は各アプリの掲載情報に基づきます。',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -1592,7 +1596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MLXHubを開発しているのは誰ですか?',
-            a: 'Juan Colilla氏で、著作権表示は「DreamFoundries EU」です。mlxhub.aiのアプリは、macOS専用の別の製品です。',
+            a: 'Juan Colilla氏で、著作権表示は「DreamFoundries EU」です。mlxhub.aiのアプリは別の製品で、そのサイトではmacOSアプリと説明されています。',
           },
           {
             q: 'MLXHubはチャットをどこかに送信しますか?',
@@ -1612,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MLXHubのサーバーはバックグラウンドでも動き続けますか?',
-            a: '公式サイトによると、MLXHubがフォアグラウンドで開いている間だけ動作します。そのため他のアプリから使えるのはアプリを開いている間だけです。応答するのはローカルネットワークからの接続のみで、APIキーは任意です。',
+            a: '公式サイトによると、MLXHubがフォアグラウンドで開いている間だけ動作します。そのため他のアプリから使えるのはアプリを開いている間だけです。応答するのはローカルネットワークからの接続のみで、プライバシーポリシーによると、アプリ内で生成したAPIキーで任意に保護できます。',
           },
           {
             q: 'MLXHubはAppleのオンデバイスモデルを使えますか?',
@@ -1636,8 +1640,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App StoreのMLXHub: Local AI & LLM Server](https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144) — バージョン2.4.1、公開日、リリースノート、価格、サイズ、評価、開発者(2026年12月22日確認)。',
           '[MLXHub公式サイト](https://mlxhub.app) — 機能の説明、LANサーバーのルート、Plusの詳細、FAQ(2026年12月22日確認)。',
           '[MLXHubのプライバシーポリシー](https://mlxhub.app/privacy) — 分析、識別子、第三者、Web検索。2026年11月9日付け(バージョン2.3.1)。',
-          'DreamFoundriesのJuan Colilla氏からのコメントと訂正(2026-10-19受領) — Plusの機能、端末要件、2.3.0の価格、「開発者から」の本文。',
-          '[日本のApp StoreのMLXHub](https://apps.apple.com/jp/app/mlxhub-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%ABai%E3%83%81%E3%83%A3%E3%83%83%E3%83%88/id6766485144) — 円建ての価格(2026年12月22日確認)。',
+          'DreamFoundriesのJuan Colilla氏からのコメントと訂正(2026年10月19日受領) — Plusの機能、端末要件、2.3.0の価格、「開発者から」の本文。',
+          '[日本のApp StoreのMLXHub](https://apps.apple.com/jp/app/id6766485144) — 円建ての価格(2026年12月22日確認)。',
           '[dev.to: iPhone runtime comparison (MLX Swift, llama.cpp, LiteRT-LM, Core ML)](https://dev.to/john-rocky/on-device-llm-on-iphone-which-runtime-is-fastest-mlx-vs-llamacpp-vs-litert-lm-vs-coreml-1b42) — 第三者による単一端末でのランタイムのベンチマーク(英語)。',
           '[ifun.de: LM Link in Locally AI](https://www.ifun.de/lm-studio-mit-iphone-app-lokale-ki-modelle-jetzt-auch-unterwegs-nutzen-281073/) — Locally AIのLM Linkに関するドイツ語の記事、2026年6月5日。',
         ],
@@ -1698,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '想在iPhone或iPad上使用本地AI，MLXHub值得安装吗？',
         answer:
-          '如果您有运行iOS 26、搭载A14或M1及更新芯片的iPhone或iPad，并且想要离线聊天，还可选用局域网端点或多设备模型拆分，那么值得。内存只决定能装下哪些模型。如果您需要开源、Android版本，或免费的局域网服务器，则可以跳过：代码并未公开，且据开发者称，服务器和mesh是付费的Plus功能。Locally AI和Private Mind是更简单的设备端替代方案。',
+          '如果您有运行iOS 26、搭载A14或M1及更新芯片的iPhone或iPad，并且想要离线聊天，还可选用局域网端点或多设备模型拆分，那么值得。内存只决定能装下哪些模型。如果您需要开源、Android版本，或免费的局域网服务器，则可以跳过：代码并未公开，且据开发者称，服务器和mesh是付费的Plus功能。据其页面介绍，Locally AI和Private Mind是更简单的设备端替代方案。',
         bullets: [
           '免费下载，含应用内购买：Plus为每月$6.99、每年$44.99，或$229.99买断（美国App Store，2026年12月22日查看）。',
           '据开发者称，免费版聊天不限次数，最多下载两个模型；服务器、工具、技能和mesh需要Plus。',
@@ -1786,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '属性': '平台', 'MLXHub': 'iOS、iPadOS（26.0+）' },
           { '属性': '价格', 'MLXHub': '免费，含应用内购买' },
           { '属性': '许可证', 'MLXHub': '闭源' },
-          { '属性': '完全离线运行', 'MLXHub': '是，模型下载完成后' },
+          { '属性': '离线使用', 'MLXHub': '下载模型后聊天可离线使用' },
           { '属性': '应用内下载模型', 'MLXHub': '是，来自Hugging Face' },
           { '属性': '图像输入', 'MLXHub': '是，视觉语言模型' },
           { '属性': '本地API服务器', 'MLXHub': '是，局域网内兼容OpenAI' },
@@ -1794,14 +1798,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '属性': '图像生成', 'MLXHub': '支持，512 px免费，Plus最高1280 px' },
           { '属性': 'Apple设备端模型', 'MLXHub': '支持，限Apple Intelligence设备' },
         ],
-        note: '各属性沿用本地LLM软件目录中使用的移动端聊天对比项。它们来自App Store页面和官方网站，而这些来源并未涵盖所有功能。',
+        note: '各属性沿用本地LLM软件目录中使用的移动端聊天对比项。它们来自App Store页面和官方网站，而这些来源并未涵盖所有功能。模型下载、网页搜索、局域网服务器和mesh需要网络连接或其他设备。',
       },
       whatIsMlxhub: {
         id: 'what-is-mlxhub',
         title: 'MLXHub是什么',
         content: [
           '**MLXHub首先是设备端模型运行器，其次才是聊天客户端。** 应用页面的宣传语是英文原文“private offline chat & tools”（私密离线聊天与工具），并称可让您“run supported larger models and serve chat and embeddings across your local network”（运行受支持的较大模型，并在本地网络中提供聊天和嵌入服务）。以上两句均引自英文页面。官方网站称它以Swift原生构建，基于mlx-swift，即苹果面向Apple silicon的MLX框架。',
-          '它由Juan Colilla发布，版权声明为“DreamFoundries EU”。请不要把它与[mlxhub.ai](https://mlxhub.ai/)混淆，后者是另一位开发者推出的仅限macOS的应用，只是名称相同。页面显示最新更新为2026年12月22日发布的2.4.1版本（首次发布：2026年7月14日）。',
+          '它由Juan Colilla发布，版权声明为“DreamFoundries EU”。请不要把它与[mlxhub.ai](https://mlxhub.ai/)混淆，后者自称是免费的macOS下载应用，并标注了另一位制作者。页面显示最新更新为2026年12月22日发布的2.4.1版本（首次发布：2026年7月14日）。',
           '本评测仅依据App Store页面和官方网站撰写，不包含实际测试，因此这里不对速度、稳定性和回答质量进行评价。',
         ],
       },
@@ -1849,13 +1853,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**网页搜索。** 可选工具；据隐私政策，查询文本会发送给DuckDuckGo，若您选择则发送给360 Search。',
           '**可选基准测试。** 官网介绍了一项基准测试，其结果可能进入存储在Apple CloudKit中的公开排名；发布结果前请阅读隐私政策。',
           '**2.4.1新增（2026年12月22日）。** App Store更新说明列出了更多兼容模型（包括更多Gemma 4版本和MiniCPM5 MoE）、更流畅的流式输出、更清晰的工具卡片、下载错误修复，以及让部分最大的模型在内存装不下的设备上也能运行。更新说明还称本地服务器现已支持工具调用。这些是更新说明中的表述，本评测未测试。',
+          '**2.4.0新增（2026年12月7日）。** App Store版本历史提到：可用外接SSD存放设备装不下的模型，可轮换或编辑服务器的API密钥，改进了Tailscale支持（包括在多台设备间分担推理的远程mesh），以及若干稳定性修复。其中还称，MLXHub将不再在中国大陆App Store上架，应用内会说明这对购买意味着什么。这些是更新说明中的表述，本评测未测试。',
         ],
       },
       lanAndDistributed: {
         id: 'lan-and-distributed',
         title: '局域网服务器与分布式推理',
         content: [
-          '**局域网服务器可把您的设备变成一个小型的OpenAI和Ollama兼容端点。** 据官方网站（2026年12月22日查看），它提供OpenAI风格路由（/v1/chat/completions、/v1/completions、/v1/embeddings、/v1/rerank、/v1/images/generations、/v1/models）和Ollama风格路由（/api/chat、/api/generate、/api/embed、/api/tags），默认监听8080端口，通过Bonjour自我公布，并向同一网络中的任何浏览器提供网页聊天页面。API密钥为可选项，仅响应本地网络的连接，且服务器仅在MLXHub于前台打开时运行。2.4.1的更新说明称服务器新增了工具调用支持。',
+          '**局域网服务器可把您的设备变成一个小型的OpenAI和Ollama兼容端点。** 据官方网站（2026年12月22日查看），它提供OpenAI风格路由（/v1/chat/completions、/v1/completions、/v1/embeddings、/v1/rerank、/v1/images/generations、/v1/models）和Ollama风格路由（/api/chat、/api/generate、/api/embed、/api/tags），默认监听8080端口，通过Bonjour自我公布，并向同一网络中的任何浏览器提供网页聊天页面。据隐私政策，可选用在应用内生成的API密钥保护服务器，且仅响应本地网络的连接，且服务器仅在MLXHub于前台打开时运行。2.4.1的更新说明称服务器新增了工具调用支持。',
           '**分布式推理可把您自己的多台设备组合在一起。** 一台设备作为主机，其他设备加入，各自承担模型的一部分层，因此单台设备都装不下的模型也能加载。网站称设备之间需要配对且流量经过加密，数据不会离开该网络。Wi-Fi下的吞吐量没有公布，因此请预期它会比一台能完整装下该模型的单设备更慢。',
           '**局域网服务器和mesh创建都是付费功能。** 开发者称高级功能需要购买Plus，而任何人都可以不付费使用该应用，例如在云端助手宕机时或在飞机上作为备用。',
         ],
@@ -1865,7 +1870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '设备要求',
         content: [
           '**MLXHub需要iOS或iPadOS 26.0或更高版本，以及搭载A14或M1及更新芯片的设备。** 内存只决定您能运行哪些模型。App Store页面还显示同一应用提供macOS 26.0（Apple M1或更新芯片）和visionOS 26.0版本，但没有描述单独的桌面版。',
-          '内存仍然是模型大小的实际上限。苹果对iPhone上应用的内存限制比iPad更严格，因此较大的模型在iPad上更常能装下。网站警告说，装不下的模型有时仍可能被下载下来，应用会在iOS强制关闭应用之前设法阻止其加载，但不作保证。',
+          '内存仍然是模型大小的实际上限。据官方网站FAQ，苹果对iPhone上应用的内存限制比iPad更严格，因此较大的模型在iPad上更常能装下。网站警告说，装不下的模型有时仍可能被下载下来，应用会在iOS强制关闭应用之前设法阻止其加载，但不作保证。',
         ],
       },
       privacy: {
@@ -1873,8 +1878,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '定价与隐私',
         content: [
           '**MLXHub免费下载，MLXHub Plus在美国App Store列为每月$6.99、每年$44.99和$229.99买断（2026年12月22日查看）。** 据官方网站FAQ，Plus增加了局域网服务器、跨设备托管模型、技能、会修改数据的工具和更大的图像（最高1280 px；512 px免费）。开发者于2026年10月19日还提到超过两个的已下载模型、主题和图标以及未来的所有功能，并称免费版聊天不限次数，最多下载两个模型；当前网站没有重复这些说法，因此在依赖其中某一项之前，请先在应用内查看付费墙。模型从Hugging Face免费下载，无按token计费。',
-          '局域网服务器也可单独购买，价格为$34.49；开发者于2026年10月19日称这笔金额会抵扣买断价，页面还显示了$195.99的第二个买断价格（对比$229.99）。价格来自美国商店，其他国家或地区的商店显示的金额不同。',
-          '**隐私，依据开发者2026年11月9日的政策（版本2.3.1）：** 推理在设备上运行，无需MLXHub账号。匿名化的分析与诊断数据默认以“匿名”级别开启；设置中有关闭、匿名和扩展三档，选择关闭则不发送任何内容。应用使用一个持久的随机标识符，同一标识符也用于通过RevenueCat管理购买权益，分析服务PostHog（欧盟）会根据IP地址推断大致位置。政策称对话内容、提示词、回答、记忆以及工具的输入和结果从不包含在分析中，也不使用广告标识符。可选功能会联系其他服务：下载使用Hugging Face和ModelScope，网页搜索使用DuckDuckGo或360 Search，另有Apple服务，以及仅在尚未购买时显示横幅的Kickstart Exchange。',
+          '局域网服务器也可单独购买，价格为$34.49；开发者于2026年10月19日称这笔金额会抵扣买断价，页面还显示了$195.99的第二个买断价格（对比$229.99）。价格来自美国商店，其他国家或地区的商店显示的金额不同，价格也可能变化。',
+          '**隐私，依据开发者2026年11月9日的政策（版本2.3.1）：** 推理在设备上运行，无需MLXHub账号。假名化（带持久随机标识符）的分析与诊断数据默认以“匿名”级别开启；设置中有关闭、匿名和扩展三档，选择关闭则停止发送分析数据（购买处理仍会联系RevenueCat）。应用使用一个持久的随机标识符，同一标识符也用于通过RevenueCat管理购买权益，分析服务PostHog（欧盟）会根据IP地址推断大致位置。政策称对话内容、提示词、回答、记忆以及工具的输入和结果从不包含在分析中，也不使用广告标识符。可选功能会联系其他服务：下载使用Hugging Face和ModelScope，网页搜索使用DuckDuckGo或360 Search，另有Apple服务，以及仅在尚未购买时显示横幅的Kickstart Exchange。',
           '该应用是闭源的，本评测没有检查网络流量，因此隐私方面的说法来自开发者自己。如果您启用局域网服务器，其中数据的私密程度取决于您的Wi-Fi网络。',
         ],
       },
@@ -1942,7 +1947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '平台': 'iOS、Mac',
             '价格与许可证': '免费下载，闭源',
             '模型来源': '应用内模型目录',
-            '主要区别': '聊天更简单；LM Link可连接您电脑上的模型',
+            '主要区别': '页面称更简单；LM Link为预览功能（ifun.de）',
           },
           {
             '应用': '[Private Mind](/zh/power-local-llm/private-mind-review)',
@@ -1966,7 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主要区别': '开源，基于llama.cpp，跨平台',
           },
         ],
-        note: '第三方应用的平台、价格和功能细节经常变化。做决定前，请在各应用自己的页面上核实最新信息。',
+        note: '第三方应用的平台、价格和功能细节经常变化。做决定前，请在各应用自己的页面上核实最新信息。关于LM Link，ifun.de（2026年6月）称其为用于连接您电脑上模型的预览功能；当前状态请以Locally AI的页面为准。“更简单”的比较依据各应用自己的页面。',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2005,11 +2010,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MLXHub是谁开发的？',
-            a: 'Juan Colilla，版权声明为“DreamFoundries EU”。mlxhub.ai应用是另一款仅限macOS的不同产品。',
+            a: 'Juan Colilla，版权声明为“DreamFoundries EU”。mlxhub.ai应用是另一款产品，其自家网站称其为macOS应用。',
           },
           {
             q: 'MLXHub会把我的聊天内容发送到别处吗？',
-            a: '网站称推理在设备上运行。据隐私政策（2026年11月9日），匿名化的分析和诊断数据默认开启，可在设置中关闭；政策称对话内容从不包含在内。若您使用网页搜索，查询文本会发送给DuckDuckGo或360 Search。',
+            a: '网站称推理在设备上运行。据隐私政策（2026年11月9日），假名化（带持久随机标识符）的分析和诊断数据默认开启，可在设置中关闭；政策称对话内容从不包含在内。若您使用网页搜索，查询文本会发送给DuckDuckGo或360 Search。',
           },
           {
             q: 'MLXHub能在Android上使用吗？',
@@ -2025,7 +2030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MLXHub的服务器会在后台持续运行吗？',
-            a: '据官方网站，它仅在MLXHub于前台打开时运行，因此其他应用只有在该应用打开时才能访问它。它只响应本地网络的连接，API密钥为可选项。',
+            a: '据官方网站，它仅在MLXHub于前台打开时运行，因此其他应用只有在该应用打开时才能访问它。它只响应本地网络的连接；据隐私政策，可选用在应用内生成的API密钥保护它。',
           },
           {
             q: 'MLXHub能使用Apple的设备端模型吗？',
@@ -2049,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App Store上的MLXHub: Local AI & LLM Server](https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144) — 版本2.4.1、发布日期、更新说明、价格、大小、评分和开发者，2026年12月22日查看。',
           '[MLXHub官方网站](https://mlxhub.app) — 功能说明、局域网服务器路由、Plus详情和FAQ，2026年12月22日查看。',
           '[MLXHub隐私政策](https://mlxhub.app/privacy) — 分析、标识符、第三方和网页搜索；日期为2026年11月9日（版本2.3.1）。',
-          '开发者Juan Colilla（DreamFoundries）的评论与更正，2026-10-19收到 — Plus功能、设备要求、2.3.0定价以及“开发者的话”文本。',
+          '开发者Juan Colilla（DreamFoundries）的评论与更正，2026年10月19日收到 — Plus功能、设备要求、2.3.0定价以及“开发者的话”文本。',
           '[dev.to: iPhone runtime comparison (MLX Swift, llama.cpp, LiteRT-LM, Core ML)](https://dev.to/john-rocky/on-device-llm-on-iphone-which-runtime-is-fastest-mlx-vs-llamacpp-vs-litert-lm-vs-coreml-1b42) — 第三方在单台设备上的运行时基准测试（英文）。',
           '[ifun.de: LM Link in Locally AI](https://www.ifun.de/lm-studio-mit-iphone-app-lokale-ki-modelle-jetzt-auch-unterwegs-nutzen-281073/) — 德语报道，介绍Locally AI中的LM Link，2026年6月5日。',
         ],
@@ -2110,7 +2115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Vale la pena instalar MLXHub para IA local en un iPhone o iPad?',
         answer:
-          'Sí, si tienes un iPhone o iPad con iOS 26 y un chip A14 o M1 o más reciente, y quieres chat sin conexión, opcionalmente con un endpoint LAN o reparto de modelos entre dispositivos. La RAM solo decide qué modelos caben. Descártala si necesitas código abierto, Android o un servidor LAN gratuito: el código no es público y, según el desarrollador, el servidor y el mesh son funciones de pago de Plus. Locally AI y Private Mind son alternativas más sencillas en el dispositivo.',
+          'Sí, si tienes un iPhone o iPad con iOS 26 y un chip A14 o M1 o más reciente, y quieres chat sin conexión, opcionalmente con un endpoint LAN o reparto de modelos entre dispositivos. La RAM solo decide qué modelos caben. Descártala si necesitas código abierto, Android o un servidor LAN gratuito: el código no es público y, según el desarrollador, el servidor y el mesh son funciones de pago de Plus. Según sus fichas, Locally AI y Private Mind son alternativas más sencillas en el dispositivo.',
         bullets: [
           'Descarga gratuita con compras dentro de la app: Plus a 5,99 € al mes, 39,99 € al año o 199,99 € de por vida (App Store de España, leído el 22 de diciembre de 2026).',
           'Según el desarrollador, el chat es ilimitado en el nivel gratuito, con hasta dos modelos descargados; el servidor, las herramientas, las skills y el mesh requieren Plus.',
@@ -2198,7 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Atributo': 'Plataforma', 'MLXHub': 'iOS, iPadOS (26.0+)' },
           { 'Atributo': 'Precio', 'MLXHub': 'Gratis, compras dentro de la app' },
           { 'Atributo': 'Licencia', 'MLXHub': 'Código cerrado' },
-          { 'Atributo': 'Funciona totalmente offline', 'MLXHub': 'Sí, tras descargar un modelo' },
+          { 'Atributo': 'Funciona sin conexión', 'MLXHub': 'Chat sin conexión tras descargar un modelo' },
           { 'Atributo': 'Descarga de modelos en la app', 'MLXHub': 'Sí, desde Hugging Face' },
           { 'Atributo': 'Entrada de imágenes', 'MLXHub': 'Sí, modelos de visión y lenguaje' },
           { 'Atributo': 'Servidor de API local', 'MLXHub': 'Sí, compatible con OpenAI en tu LAN' },
@@ -2206,14 +2211,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Atributo': 'Generación de imágenes', 'MLXHub': 'Sí, 512 px gratis, hasta 1280 px con Plus' },
           { 'Atributo': 'Modelo local de Apple', 'MLXHub': 'Sí, en dispositivos con Apple Intelligence' },
         ],
-        note: 'Los atributos siguen la comparación de chats móviles usada en el directorio de software LLM local. Proceden de la ficha de la App Store y del sitio oficial, que no cubren todas las funciones.',
+        note: 'Los atributos siguen la comparación de chats móviles usada en el directorio de software LLM local. Proceden de la ficha de la App Store y del sitio oficial, que no cubren todas las funciones. Las descargas de modelos, la búsqueda web, el servidor LAN y el mesh necesitan conexión de red u otros dispositivos.',
       },
       whatIsMlxhub: {
         id: 'what-is-mlxhub',
         title: 'Qué es MLXHub',
         content: [
           '**MLXHub es primero un ejecutor de modelos en el dispositivo y, en segundo lugar, un cliente de chat.** La ficha lo presenta como «private offline chat & tools» (chat y herramientas privados sin conexión; cita de la ficha en inglés) y dice que permite «run supported larger models and serve chat and embeddings across your local network» (ejecutar modelos grandes compatibles y servir chat y embeddings por tu red local; cita de la ficha en inglés). El sitio oficial indica que está creada de forma nativa en Swift sobre mlx-swift, el framework MLX de Apple para Apple silicon.',
-          'La publica Juan Colilla, con la línea de copyright «DreamFoundries EU». No la confundas con [mlxhub.ai](https://mlxhub.ai/), una app distinta solo para macOS, de otro desarrollador, que comparte el nombre. La ficha muestra la versión 2.4.1 del 22 de diciembre de 2026 como última actualización (primera publicación: 14 de julio de 2026).',
+          'La publica Juan Colilla, con la línea de copyright «DreamFoundries EU». No la confundas con [mlxhub.ai](https://mlxhub.ai/), una app distinta que se describe a sí misma como una descarga gratuita para macOS y nombra a otro desarrollador. La ficha muestra la versión 2.4.1 del 22 de diciembre de 2026 como última actualización (primera publicación: 14 de julio de 2026).',
           'Esta reseña se basa únicamente en la ficha de la App Store y el sitio oficial. No incluye pruebas prácticas, por lo que aquí no se valoran la velocidad, la estabilidad ni la calidad de las respuestas.',
         ],
       },
@@ -2261,13 +2266,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Búsqueda web.** Herramienta opcional; según la política de privacidad, el texto de la consulta va a DuckDuckGo, o a 360 Search si lo eliges.',
           '**Benchmark opcional.** El sitio describe un benchmark cuyo resultado puede alimentar una clasificación pública almacenada en Apple CloudKit; lee la política de privacidad antes de publicar un resultado.',
           '**Novedades de la 2.4.1 (22 de diciembre de 2026).** Las notas de la versión en la App Store citan más modelos compatibles (incluidas más versiones de Gemma 4 y MiniCPM5 MoE), un streaming más fluido, tarjetas de herramientas más claras, correcciones de errores de descarga y, para algunos de los modelos más grandes, funcionamiento en dispositivos donde no caben por completo en memoria. También dicen que el servidor local ahora admite llamadas a herramientas. Son afirmaciones de las notas de la versión; esta reseña no las ha probado.',
+          '**Novedades de la 2.4.0 (7 de diciembre de 2026).** El historial de versiones de la App Store describe el uso de un SSD externo para guardar modelos que no caben en el dispositivo, la rotación o edición de la clave de API del servidor, un soporte de Tailscale más refinado, con meshes remotos que reparten la inferencia entre dispositivos, y varias correcciones de estabilidad. También dice que MLXHub dejará de estar disponible en la App Store de la China continental y que la app explica qué significa eso para las compras. Son afirmaciones de las notas de la versión; esta reseña no las ha probado.',
         ],
       },
       lanAndDistributed: {
         id: 'lan-and-distributed',
         title: 'Servidor LAN e inferencia distribuida',
         content: [
-          '**El servidor LAN convierte tu dispositivo en un pequeño endpoint compatible con OpenAI y Ollama.** Según el sitio oficial (leído el 22 de diciembre de 2026), ofrece rutas al estilo OpenAI (/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models) y al estilo Ollama (/api/chat, /api/generate, /api/embed, /api/tags), escucha por defecto en el puerto 8080, se anuncia mediante Bonjour y sirve una página de chat web a cualquier navegador de la misma red. La clave de API es opcional, solo se responde a conexiones de la red local y el servidor funciona únicamente mientras MLXHub está abierta en primer plano. Las notas de la 2.4.1 añaden compatibilidad con llamadas a herramientas en el servidor.',
+          '**El servidor LAN convierte tu dispositivo en un pequeño endpoint compatible con OpenAI y Ollama.** Según el sitio oficial (leído el 22 de diciembre de 2026), ofrece rutas al estilo OpenAI (/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models) y al estilo Ollama (/api/chat, /api/generate, /api/embed, /api/tags), escucha por defecto en el puerto 8080, se anuncia mediante Bonjour y sirve una página de chat web a cualquier navegador de la misma red. Según la política de privacidad, el servidor puede protegerse opcionalmente con una clave de API generada en la app; solo se responde a conexiones de la red local y el servidor funciona únicamente mientras MLXHub está abierta en primer plano. Las notas de la 2.4.1 añaden compatibilidad con llamadas a herramientas en el servidor.',
           '**La inferencia distribuida combina varios de tus propios dispositivos.** Uno actúa de anfitrión y los demás se unen, cada uno con una parte de las capas del modelo, de modo que puede cargarse un modelo que ninguno admite por sí solo. El sitio indica que los dispositivos se emparejan y el tráfico va cifrado, y que nada sale de la red. No se publica el rendimiento por Wi-Fi, así que cabe esperar que sea más lento que un solo dispositivo al que el modelo le quepa.',
           '**Tanto el servidor LAN como la creación de un mesh son funciones de pago.** El desarrollador indica que las funciones avanzadas requieren una compra de Plus, mientras que cualquiera puede usar la app sin pagar, por ejemplo como respaldo cuando un asistente en la nube no funciona o en un avión.',
         ],
@@ -2277,7 +2283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Requisitos del dispositivo',
         content: [
           '**MLXHub requiere iOS o iPadOS 26.0 o posterior y un dispositivo con un chip A14 o M1, o más reciente.** La RAM solo decide qué modelos puedes ejecutar. La ficha de la App Store muestra además disponibilidad de la misma app para macOS 26.0 (Apple M1 o posterior) y visionOS 26.0, sin describir una versión de escritorio aparte.',
-          'La RAM sigue siendo el límite práctico del tamaño del modelo. Apple impone límites de memoria más estrictos a las apps en iPhone que en iPad, así que los modelos grandes caben más a menudo en un iPad. El sitio advierte de que a veces puede descargarse un modelo que no cabe, y de que la app intenta impedir que se cargue antes de que iOS cierre la app, sin garantía.',
+          'La RAM sigue siendo el límite práctico del tamaño del modelo. Según las preguntas frecuentes del sitio oficial, Apple impone límites de memoria más estrictos a las apps en iPhone que en iPad, así que los modelos grandes caben más a menudo en un iPad. El sitio advierte de que a veces puede descargarse un modelo que no cabe, y de que la app intenta impedir que se cargue antes de que iOS cierre la app, sin garantía.',
         ],
       },
       privacy: {
@@ -2285,8 +2291,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Precios y privacidad',
         content: [
           '**MLXHub se descarga gratis, con MLXHub Plus a 5,99 € al mes, 39,99 € al año y 199,99 € de por vida (App Store de España, leído el 22 de diciembre de 2026).** Según las preguntas frecuentes del sitio oficial, Plus añade el servidor LAN, alojar un modelo entre dispositivos, Skills, herramientas que cambian datos e imágenes más grandes (hasta 1280 px; 512 px es gratis). El 19 de octubre de 2026 el desarrollador nombró además más de dos modelos descargados, temas e iconos y todas las funciones futuras, y dijo que el nivel gratuito permite chat ilimitado con hasta dos modelos descargados; el sitio actual no repite esos puntos, así que revisa el muro de pago en la app antes de contar con alguno. Los modelos se descargan gratis desde Hugging Face, sin tarifas por token.',
-          'El servidor LAN también puede comprarse por separado por 29,99 €; el desarrollador dijo el 19 de octubre de 2026 que ese importe se descuenta de la compra de por vida, y la ficha muestra un segundo precio de por vida de 169,99 € (frente a 199,99 €). Los precios proceden del App Store de España; otras tiendas muestran otros importes.',
-          '**Privacidad, según la política del desarrollador fechada el 9 de noviembre de 2026 (versión 2.3.1):** la inferencia se ejecuta en el dispositivo y no hace falta una cuenta de MLXHub. Las analíticas y diagnósticos seudónimos están activados por defecto en el nivel Anónimo; Ajustes ofrece Desactivado, Anónimo y Ampliado, y Desactivado no envía nada. Se usa un identificador aleatorio persistente, que también sirve para los derechos de compra mediante RevenueCat, y el proveedor de analítica PostHog (UE) deduce una ubicación aproximada de la dirección IP. La política dice que el contenido de las conversaciones, los prompts, las respuestas, las memorias y las entradas y resultados de herramientas nunca forman parte de la analítica, y que no se usa identificador publicitario. Las funciones opcionales contactan con otros servicios: Hugging Face y ModelScope para descargas, DuckDuckGo o 360 Search para la búsqueda web, servicios de Apple y Kickstart Exchange, nombrado para un banner que solo aparece si no se ha hecho ninguna compra.',
+          'El servidor LAN también puede comprarse por separado por 29,99 €; el desarrollador dijo el 19 de octubre de 2026 que ese importe se descuenta de la compra de por vida, y la ficha muestra un segundo precio de por vida de 169,99 € (frente a 199,99 €). Los precios proceden del App Store de España; otras tiendas muestran otros importes, y los precios pueden cambiar.',
+          '**Privacidad, según la política del desarrollador fechada el 9 de noviembre de 2026 (versión 2.3.1):** la inferencia se ejecuta en el dispositivo y no hace falta una cuenta de MLXHub. Las analíticas y diagnósticos seudónimos están activados por defecto en el nivel Anónimo; Ajustes ofrece Desactivado, Anónimo y Ampliado, y Desactivado detiene el envío de analíticas (el procesamiento de compras sigue contactando con RevenueCat). Se usa un identificador aleatorio persistente, que también sirve para los derechos de compra mediante RevenueCat, y el proveedor de analítica PostHog (UE) deduce una ubicación aproximada de la dirección IP. La política dice que el contenido de las conversaciones, los prompts, las respuestas, las memorias y las entradas y resultados de herramientas nunca forman parte de la analítica, y que no se usa identificador publicitario. Las funciones opcionales contactan con otros servicios: Hugging Face y ModelScope para descargas, DuckDuckGo o 360 Search para la búsqueda web, servicios de Apple y Kickstart Exchange, nombrado para un banner que solo aparece si no se ha hecho ninguna compra.',
           'La app es de código cerrado y esta reseña no inspeccionó el tráfico de red, así que las afirmaciones de privacidad son del propio desarrollador. Si activas el servidor LAN, los datos que pasan por él son tan privados como tu red Wi-Fi.',
         ],
       },
@@ -2354,7 +2360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plataformas': 'iOS, Mac',
             'Precio y licencia': 'Descarga gratuita, código cerrado',
             'Origen de los modelos': 'Catálogo de modelos en la app',
-            'Diferencia clave': 'Chat más simple; LM Link llega a modelos de tu equipo',
+            'Diferencia clave': 'Más simple (ficha); LM Link: vista previa (ifun.de)',
           },
           {
             'App': '[Private Mind](/es/power-local-llm/private-mind-review)',
@@ -2378,7 +2384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia clave': 'Código abierto, basada en llama.cpp, multiplataforma',
           },
         ],
-        note: 'Los detalles de plataforma, precio y funciones de apps de terceros cambian con frecuencia. Verifica los detalles actuales en la ficha propia de cada app antes de decidir.',
+        note: 'Los detalles de plataforma, precio y funciones de apps de terceros cambian con frecuencia. Verifica los detalles actuales en la ficha propia de cada app antes de decidir. ifun.de (junio de 2026) describe LM Link como una función en vista previa para acceder a modelos de tu equipo; la ficha de Locally AI indica su estado actual. «Más simple» sigue la ficha de cada app.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2417,7 +2423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Quién desarrolla MLXHub?',
-            a: 'Juan Colilla, con la línea de copyright «DreamFoundries EU». La app mlxhub.ai es un producto distinto, solo para macOS.',
+            a: 'Juan Colilla, con la línea de copyright «DreamFoundries EU». La app mlxhub.ai es un producto distinto; su propio sitio la describe como una app para macOS.',
           },
           {
             q: '¿Envía MLXHub mis chats a algún sitio?',
@@ -2437,7 +2443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Sigue funcionando el servidor de MLXHub en segundo plano?',
-            a: 'Según el sitio oficial, solo funciona mientras MLXHub está abierta en primer plano, así que otras apps solo llegan a él con la app abierta. Responde únicamente a conexiones de la red local y la clave de API es opcional.',
+            a: 'Según el sitio oficial, solo funciona mientras MLXHub está abierta en primer plano, así que otras apps solo llegan a él con la app abierta. Responde únicamente a conexiones de la red local; según la política de privacidad, puede protegerse opcionalmente con una clave de API generada en la app.',
           },
           {
             q: '¿Puede MLXHub usar el modelo en el dispositivo de Apple?',
@@ -2461,8 +2467,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MLXHub: Local AI & LLM Server en la App Store](https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144) — versión 2.4.1, fecha de publicación, notas de la versión, precio, tamaño, valoraciones y desarrollador, leídos el 22 de diciembre de 2026.',
           '[Sitio oficial de MLXHub](https://mlxhub.app) — descripciones de funciones, rutas del servidor LAN, detalles de Plus y preguntas frecuentes, leídos el 22 de diciembre de 2026.',
           '[Política de privacidad de MLXHub](https://mlxhub.app/privacy) — analíticas, identificador, terceros y búsqueda web; fechada el 9 de noviembre de 2026 (versión 2.3.1).',
-          'Comentario y correcciones del desarrollador Juan Colilla (DreamFoundries), recibidos el 2026-10-19 — funciones de Plus, requisitos del dispositivo, precios de la 2.3.0 y el texto de Del creador.',
-          '[MLXHub en el App Store de España](https://apps.apple.com/es/app/mlxhub-ia-local-servidor-llm/id6766485144) — precios en euros, leídos el 22 de diciembre de 2026.',
+          'Comentario y correcciones del desarrollador Juan Colilla (DreamFoundries), recibidos el 19 de octubre de 2026 — funciones de Plus, requisitos del dispositivo, precios de la 2.3.0 y el texto de Del creador.',
+          '[MLXHub en el App Store de España](https://apps.apple.com/es/app/id6766485144) — precios en euros, leídos el 22 de diciembre de 2026.',
           '[dev.to: iPhone runtime comparison (MLX Swift, llama.cpp, LiteRT-LM, Core ML)](https://dev.to/john-rocky/on-device-llm-on-iphone-which-runtime-is-fastest-mlx-vs-llamacpp-vs-litert-lm-vs-coreml-1b42) — benchmark de runtime de terceros en un solo dispositivo (en inglés).',
           '[ifun.de: LM Link in Locally AI](https://www.ifun.de/lm-studio-mit-iphone-app-lokale-ki-modelle-jetzt-auch-unterwegs-nutzen-281073/) — artículo en alemán sobre LM Link en Locally AI, 5 de junio de 2026.',
         ],
@@ -2523,7 +2529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Vale a pena instalar o MLXHub para IA local em um iPhone ou iPad?',
         answer:
-          'Sim, se você tem um iPhone ou iPad no iOS 26 com chip A14 ou M1 ou mais novo e quer chat offline, opcionalmente com um endpoint na LAN ou a divisão de modelos entre dispositivos. A RAM só define quais modelos cabem. Não vale a pena se você precisa de código aberto, de Android ou de um servidor LAN gratuito: o código não é público e, segundo o desenvolvedor, o servidor e a malha são recursos pagos do Plus. O Locally AI e o Private Mind são alternativas mais simples no dispositivo.',
+          'Sim, se você tem um iPhone ou iPad no iOS 26 com chip A14 ou M1 ou mais novo e quer chat offline, opcionalmente com um endpoint na LAN ou a divisão de modelos entre dispositivos. A RAM só define quais modelos cabem. Não vale a pena se você precisa de código aberto, de Android ou de um servidor LAN gratuito: o código não é público e, segundo o desenvolvedor, o servidor e a malha são recursos pagos do Plus. Segundo as fichas deles, o Locally AI e o Private Mind são alternativas mais simples no dispositivo.',
         bullets: [
           'Download gratuito com compras no aplicativo: Plus por R$ 24,90 por mês, R$ 149,90 por ano ou R$ 799,90 vitalício (App Store do Brasil, lida em 22 de dezembro de 2026).',
           'Segundo o desenvolvedor, o chat é ilimitado no plano gratuito, com até dois modelos baixados; servidor, ferramentas, skills e malha exigem o Plus.',
@@ -2611,7 +2617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Atributo': 'Plataforma', 'MLXHub': 'iOS, iPadOS (26.0+)' },
           { 'Atributo': 'Preço', 'MLXHub': 'Gratuito, compras no app' },
           { 'Atributo': 'Licença', 'MLXHub': 'Código fechado' },
-          { 'Atributo': 'Funciona totalmente offline', 'MLXHub': 'Sim, após baixar um modelo' },
+          { 'Atributo': 'Funciona offline', 'MLXHub': 'Chat offline após baixar um modelo' },
           { 'Atributo': 'Download de modelos no app', 'MLXHub': 'Sim, do Hugging Face' },
           { 'Atributo': 'Entrada de imagens', 'MLXHub': 'Sim, modelos de visão e linguagem' },
           { 'Atributo': 'Servidor de API local', 'MLXHub': 'Sim, compatível com a OpenAI na LAN' },
@@ -2619,14 +2625,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Atributo': 'Geração de imagens', 'MLXHub': 'Sim, 512 px grátis, até 1280 px com Plus' },
           { 'Atributo': 'Modelo local da Apple', 'MLXHub': 'Sim, em aparelhos com Apple Intelligence' },
         ],
-        note: 'Os atributos seguem a comparação de chat para celular usada no Diretório de Software de LLM Local. Eles vêm da ficha da App Store e do site oficial, que não cobrem todos os recursos.',
+        note: 'Os atributos seguem a comparação de chat para celular usada no Diretório de Software de LLM Local. Eles vêm da ficha da App Store e do site oficial, que não cobrem todos os recursos. Downloads de modelos, busca na web, servidor LAN e malha precisam de conexão de rede ou de outros aparelhos.',
       },
       whatIsMlxhub: {
         id: 'what-is-mlxhub',
         title: 'O que é o MLXHub',
         content: [
           '**O MLXHub é primeiro um executor de modelos no dispositivo e só depois um cliente de chat.** A ficha anuncia "private offline chat & tools" (chat e ferramentas privados e offline) e diz que ele permite "run supported larger models and serve chat and embeddings across your local network" (executar modelos maiores compatíveis e servir chat e embeddings pela sua rede local); ambas as frases são citações da ficha em inglês. O site oficial diz que ele é construído nativamente em Swift sobre o mlx-swift, o framework MLX da Apple para Apple silicon.',
-          'Ele é publicado por Juan Colilla, com a linha de copyright "DreamFoundries EU". Não o confunda com o [mlxhub.ai](https://mlxhub.ai/), um aplicativo separado, só para macOS, de outro desenvolvedor, que tem o mesmo nome. A ficha mostra a versão 2.4.1 de 22 de dezembro de 2026 como a atualização mais recente (primeiro lançamento: 14 de julho de 2026).',
+          'Ele é publicado por Juan Colilla, com a linha de copyright "DreamFoundries EU". Não o confunda com o [mlxhub.ai](https://mlxhub.ai/), um aplicativo separado que se descreve como um download gratuito para macOS e cita outro desenvolvedor. A ficha mostra a versão 2.4.1 de 22 de dezembro de 2026 como a atualização mais recente (primeiro lançamento: 14 de julho de 2026).',
           'Esta análise se baseia apenas na ficha da App Store e no site oficial. Ela não inclui testes práticos, por isso velocidade, estabilidade e qualidade das respostas não são avaliadas aqui.',
         ],
       },
@@ -2674,13 +2680,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Busca na web.** Ferramenta opcional; segundo a política de privacidade, o texto da consulta vai para o DuckDuckGo, ou para o 360 Search se você o escolher.',
           '**Benchmark opcional.** O site descreve um benchmark cujo resultado pode alimentar um ranking público armazenado no Apple CloudKit; leia a política de privacidade antes de publicar um resultado.',
           '**Novidades da 2.4.1 (22 de dezembro de 2026).** As notas de versão da App Store citam mais modelos compatíveis (incluindo mais versões do Gemma 4 e o MiniCPM5 MoE), streaming mais fluido, cartões de ferramentas mais claros, correções de erros de download e, para alguns dos maiores modelos, execução em aparelhos onde eles não cabem inteiros na memória. Elas também dizem que o servidor local agora aceita chamadas de ferramentas. São declarações das notas de versão; esta análise não as testou.',
+          '**Novidades da 2.4.0 (7 de dezembro de 2026).** O histórico de versões da App Store descreve o uso de um SSD externo para guardar modelos que não cabem no aparelho, a rotação ou edição da chave de API do servidor, um suporte refinado ao Tailscale, com malhas remotas que dividem a inferência entre dispositivos, e várias correções de estabilidade. Também diz que o MLXHub deixará de estar disponível na App Store da China continental e que o app explica o que isso significa para as compras. São declarações das notas de versão; esta análise não as testou.',
         ],
       },
       lanAndDistributed: {
         id: 'lan-and-distributed',
         title: 'Servidor LAN e inferência distribuída',
         content: [
-          '**O servidor LAN transforma o seu aparelho em um pequeno endpoint compatível com OpenAI e Ollama.** Segundo o site oficial (lido em 22 de dezembro de 2026), ele oferece rotas no estilo OpenAI (/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models) e no estilo Ollama (/api/chat, /api/generate, /api/embed, /api/tags), escuta por padrão na porta 8080, se anuncia via Bonjour e serve uma página de chat web para qualquer navegador na mesma rede. A chave de API é opcional, só conexões da rede local são respondidas e o servidor funciona apenas enquanto o MLXHub está aberto em primeiro plano. As notas da 2.4.1 acrescentam suporte a chamadas de ferramentas no servidor.',
+          '**O servidor LAN transforma o seu aparelho em um pequeno endpoint compatível com OpenAI e Ollama.** Segundo o site oficial (lido em 22 de dezembro de 2026), ele oferece rotas no estilo OpenAI (/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models) e no estilo Ollama (/api/chat, /api/generate, /api/embed, /api/tags), escuta por padrão na porta 8080, se anuncia via Bonjour e serve uma página de chat web para qualquer navegador na mesma rede. Segundo a política de privacidade, o servidor pode ser protegido opcionalmente por uma chave de API gerada no app; só conexões da rede local são respondidas e o servidor funciona apenas enquanto o MLXHub está aberto em primeiro plano. As notas da 2.4.1 acrescentam suporte a chamadas de ferramentas no servidor.',
           '**A inferência distribuída reúne vários dos seus próprios dispositivos.** Um aparelho hospeda e os outros se juntam, cada um assumindo uma parte das camadas do modelo, de modo que um modelo que nenhum deles comporta sozinho pode ser carregado. O site diz que os dispositivos são pareados e o tráfego é criptografado, e que nada sai da rede. A taxa de transferência pelo Wi-Fi não é publicada, então espere algo mais lento do que um único aparelho que comporte o modelo.',
           '**O servidor LAN e a criação de malha são recursos pagos.** O desenvolvedor diz que os recursos avançados exigem uma compra do Plus, enquanto qualquer pessoa pode usar o aplicativo sem pagar, por exemplo como substituto quando um assistente na nuvem está fora do ar ou num avião.',
         ],
@@ -2690,7 +2697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Requisitos do aparelho',
         content: [
           '**O MLXHub exige iOS ou iPadOS 26.0 ou posterior e um aparelho com chip A14 ou M1, ou mais novo.** A RAM só define quais modelos você consegue executar. A ficha da App Store também mostra disponibilidade para macOS 26.0 (Apple M1 ou posterior) e visionOS 26.0 para o mesmo aplicativo, sem descrever uma versão de desktop separada.',
-          'A RAM ainda é o limite prático para o tamanho do modelo. A Apple impõe limites de memória por aplicativo mais rígidos no iPhone do que no iPad, então modelos maiores cabem com mais frequência em um iPad. O site avisa que um modelo que não cabe pode, às vezes, ainda ser baixado, e que o app tenta impedir o carregamento antes que o iOS encerre o aplicativo, sem garantia.',
+          'A RAM ainda é o limite prático para o tamanho do modelo. Segundo as perguntas frequentes do site oficial, a Apple impõe limites de memória por aplicativo mais rígidos no iPhone do que no iPad, então modelos maiores cabem com mais frequência em um iPad. O site avisa que um modelo que não cabe pode, às vezes, ainda ser baixado, e que o app tenta impedir o carregamento antes que o iOS encerre o aplicativo, sem garantia.',
         ],
       },
       privacy: {
@@ -2698,8 +2705,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preços e privacidade',
         content: [
           '**O MLXHub é gratuito para baixar, com o MLXHub Plus listado a R$ 24,90 por mês, R$ 149,90 por ano e R$ 799,90 vitalício (App Store do Brasil, lida em 22 de dezembro de 2026).** Segundo as perguntas frequentes do site oficial, o Plus adiciona o servidor LAN, a hospedagem de um modelo entre dispositivos, Skills, ferramentas que alteram dados e imagens maiores (até 1280 px; 512 px é grátis). Em 19 de outubro de 2026 o desenvolvedor também citou mais de dois modelos baixados, temas e ícones e todos os recursos futuros, e disse que o plano gratuito permite chat ilimitado com até dois modelos baixados; o site atual não repete esses pontos, então confira a tela de assinatura no aplicativo antes de contar com algum deles. Os modelos são baixados gratuitamente do Hugging Face, sem cobrança por token.',
-          'O servidor LAN também pode ser comprado separadamente por R$ 119,90; o desenvolvedor disse em 19 de outubro de 2026 que esse valor é abatido da compra vitalícia, e a ficha mostra um segundo preço vitalício de R$ 679,90 (em vez de R$ 799,90). Os preços vêm da App Store do Brasil; outras lojas mostram outros valores.',
-          '**Privacidade, segundo a política do desenvolvedor datada de 9 de novembro de 2026 (versão 2.3.1):** a inferência roda no aparelho e não é preciso ter conta no MLXHub. Análises e diagnósticos pseudônimos vêm ativados por padrão no nível Anônimo; Ajustes oferece Desligado, Anônimo e Estendido, e Desligado não envia nada. Usa-se um identificador aleatório persistente, também usado para os direitos de compra via RevenueCat, e o provedor de análise PostHog (UE) deduz uma localização aproximada pelo endereço IP. A política diz que o conteúdo das conversas, os prompts, as respostas, as memórias e as entradas e resultados de ferramentas nunca fazem parte da análise, e que nenhum identificador de publicidade é usado. Recursos opcionais contatam outros serviços: Hugging Face e ModelScope para downloads, DuckDuckGo ou 360 Search para a busca na web, serviços da Apple e Kickstart Exchange, citado para um banner exibido apenas se nenhuma compra foi feita.',
+          'O servidor LAN também pode ser comprado separadamente por R$ 119,90; o desenvolvedor disse em 19 de outubro de 2026 que esse valor é abatido da compra vitalícia, e a ficha mostra um segundo preço vitalício de R$ 679,90 (em vez de R$ 799,90). Os preços vêm da App Store do Brasil; outras lojas mostram outros valores, e os preços podem mudar.',
+          '**Privacidade, segundo a política do desenvolvedor datada de 9 de novembro de 2026 (versão 2.3.1):** a inferência roda no aparelho e não é preciso ter conta no MLXHub. Análises e diagnósticos pseudônimos vêm ativados por padrão no nível Anônimo; Ajustes oferece Desligado, Anônimo e Estendido, e Desligado interrompe o envio de análises (o processamento de compras continua contatando o RevenueCat). Usa-se um identificador aleatório persistente, também usado para os direitos de compra via RevenueCat, e o provedor de análise PostHog (UE) deduz uma localização aproximada pelo endereço IP. A política diz que o conteúdo das conversas, os prompts, as respostas, as memórias e as entradas e resultados de ferramentas nunca fazem parte da análise, e que nenhum identificador de publicidade é usado. Recursos opcionais contatam outros serviços: Hugging Face e ModelScope para downloads, DuckDuckGo ou 360 Search para a busca na web, serviços da Apple e Kickstart Exchange, citado para um banner exibido apenas se nenhuma compra foi feita.',
           'O aplicativo é de código fechado e esta análise não inspecionou o tráfego de rede, então as afirmações de privacidade são do próprio desenvolvedor. Se você ativar o servidor LAN, os dados nele são tão privados quanto a sua rede Wi-Fi.',
         ],
       },
@@ -2767,7 +2774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plataformas': 'iOS, Mac',
             'Preço e licença': 'Download gratuito, código fechado',
             'Fonte de modelos': 'Catálogo de modelos no app',
-            'Diferença-chave': 'Chat mais simples; LM Link acessa modelos do seu PC',
+            'Diferença-chave': 'Mais simples (ficha); LM Link: prévia (ifun.de)',
           },
           {
             'Aplicativo': '[Private Mind](/pt/power-local-llm/private-mind-review)',
@@ -2791,7 +2798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença-chave': 'Código aberto, baseado em llama.cpp, multiplataforma',
           },
         ],
-        note: 'Os detalhes de plataforma, preço e recursos de aplicativos de terceiros mudam com frequência. Verifique os detalhes atuais na ficha de cada aplicativo antes de decidir.',
+        note: 'Os detalhes de plataforma, preço e recursos de aplicativos de terceiros mudam com frequência. Verifique os detalhes atuais na ficha de cada aplicativo antes de decidir. O ifun.de (junho de 2026) descreve o LM Link como um recurso em prévia para acessar modelos do seu computador; a ficha do Locally AI mostra o estado atual. "Mais simples" segue a ficha de cada app.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2830,7 +2837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quem faz o MLXHub?',
-            a: 'Juan Colilla, com a linha de copyright "DreamFoundries EU". O app mlxhub.ai é um produto diferente, só para macOS.',
+            a: 'Juan Colilla, com a linha de copyright "DreamFoundries EU". O app mlxhub.ai é um produto diferente; o próprio site o descreve como um app para macOS.',
           },
           {
             q: 'O MLXHub envia as minhas conversas para algum lugar?',
@@ -2850,7 +2857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O servidor do MLXHub continua rodando em segundo plano?',
-            a: 'Segundo o site oficial, ele só funciona enquanto o MLXHub está aberto em primeiro plano, então outros aplicativos só o alcançam com o app aberto. Ele responde apenas a conexões da rede local, e a chave de API é opcional.',
+            a: 'Segundo o site oficial, ele só funciona enquanto o MLXHub está aberto em primeiro plano, então outros aplicativos só o alcançam com o app aberto. Ele responde apenas a conexões da rede local; segundo a política de privacidade, pode ser protegido opcionalmente por uma chave de API gerada no app.',
           },
           {
             q: 'O MLXHub pode usar o modelo no dispositivo da Apple?',
@@ -2874,8 +2881,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MLXHub: Local AI & LLM Server na App Store](https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144) — versão 2.4.1, data de lançamento, notas de versão, preço, tamanho, avaliações e desenvolvedor, lidos em 22 de dezembro de 2026.',
           '[Site oficial do MLXHub](https://mlxhub.app) — descrições de recursos, rotas do servidor LAN, detalhes do Plus e perguntas frequentes, lidos em 22 de dezembro de 2026.',
           '[Política de privacidade do MLXHub](https://mlxhub.app/privacy) — análise, identificador, terceiros e busca na web; datada de 9 de novembro de 2026 (versão 2.3.1).',
-          'Comentário e correções do desenvolvedor Juan Colilla (DreamFoundries), recebidos em 2026-10-19 — recursos do Plus, requisitos de aparelho, preços da 2.3.0 e o texto de Palavra do desenvolvedor.',
-          '[MLXHub na App Store do Brasil](https://apps.apple.com/br/app/mlxhub-ia-local-servidor-llm/id6766485144) — preços em reais, lidos em 22 de dezembro de 2026.',
+          'Comentário e correções do desenvolvedor Juan Colilla (DreamFoundries), recebidos em 19 de outubro de 2026 — recursos do Plus, requisitos de aparelho, preços da 2.3.0 e o texto de Palavra do desenvolvedor.',
+          '[MLXHub na App Store do Brasil](https://apps.apple.com/br/app/id6766485144) — preços em reais, lidos em 22 de dezembro de 2026.',
           '[dev.to: iPhone runtime comparison (MLX Swift, llama.cpp, LiteRT-LM, Core ML)](https://dev.to/john-rocky/on-device-llm-on-iphone-which-runtime-is-fastest-mlx-vs-llamacpp-vs-litert-lm-vs-coreml-1b42) — benchmark de runtime de terceiros em um único aparelho (em inglês).',
           '[ifun.de: LM Link in Locally AI](https://www.ifun.de/lm-studio-mit-iphone-app-lokale-ki-modelle-jetzt-auch-unterwegs-nutzen-281073/) — reportagem em alemão sobre o LM Link no Locally AI, 5 de junho de 2026.',
         ],
@@ -2936,7 +2943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل يستحق MLXHub التثبيت لتشغيل الذكاء الاصطناعي محليًا على الآيفون أو الآيباد؟',
         answer:
-          'نعم، إذا كان لديك آيفون أو آيباد بنظام iOS 26 ومعالج A14 أو M1 أو أحدث، وتريد دردشة دون إنترنت، مع خيار نقطة وصول على الشبكة المحلية أو تقسيم النموذج على عدة أجهزة. الذاكرة العشوائية تحدد فقط أي النماذج يتسع. تجاوزه إذا كنت تحتاج إلى مصدر مفتوح أو أندرويد أو خادم شبكة محلية مجاني: الشيفرة غير متاحة، وبحسب المطوّر فإن الخادم والشبكة المتعددة الأجهزة (mesh) من ميزات Plus المدفوعة. يظل Locally AI وPrivate Mind بديلين أبسط يعملان على الجهاز.',
+          'نعم، إذا كان لديك آيفون أو آيباد بنظام iOS 26 ومعالج A14 أو M1 أو أحدث، وتريد دردشة دون إنترنت، مع خيار نقطة وصول على الشبكة المحلية أو تقسيم النموذج على عدة أجهزة. الذاكرة العشوائية تحدد فقط أي النماذج يتسع. تجاوزه إذا كنت تحتاج إلى مصدر مفتوح أو أندرويد أو خادم شبكة محلية مجاني: الشيفرة غير متاحة، وبحسب المطوّر فإن الخادم والشبكة المتعددة الأجهزة (mesh) من ميزات Plus المدفوعة. وبحسب صفحتيهما، يظل Locally AI وPrivate Mind بديلين أبسط يعملان على الجهاز.',
         bullets: [
           'تنزيل مجاني مع مشتريات داخل التطبيق: Plus بسعر $6.99 شهريًا أو $44.99 سنويًا أو $229.99 مدى الحياة (متجر App Store الأمريكي، اطُّلع عليه في 22 ديسمبر 2026).',
           'بحسب المطوّر، الدردشة غير محدودة في الطبقة المجانية مع نموذجين منزَّلين على الأكثر؛ أما الخادم والأدوات والمهارات والشبكة المتعددة الأجهزة (mesh) فتتطلب Plus.',
@@ -3024,7 +3031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخاصية': 'المنصة', 'MLXHub': 'iOS وiPadOS (26.0+)' },
           { 'الخاصية': 'السعر', 'MLXHub': 'مجاني، مع مشتريات داخل التطبيق' },
           { 'الخاصية': 'الترخيص', 'MLXHub': 'مغلق المصدر' },
-          { 'الخاصية': 'يعمل دون إنترنت بالكامل', 'MLXHub': 'نعم، بعد تنزيل النموذج' },
+          { 'الخاصية': 'يعمل دون إنترنت', 'MLXHub': 'الدردشة دون إنترنت بعد تنزيل نموذج' },
           { 'الخاصية': 'تنزيل النماذج داخل التطبيق', 'MLXHub': 'نعم، من Hugging Face' },
           { 'الخاصية': 'إدخال الصور', 'MLXHub': 'نعم، نماذج الرؤية واللغة' },
           { 'الخاصية': 'خادم API محلي', 'MLXHub': 'نعم، متوافق مع OpenAI على شبكتك' },
@@ -3032,14 +3039,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخاصية': 'توليد الصور', 'MLXHub': 'نعم، 512 px مجانًا وحتى 1280 px مع Plus' },
           { 'الخاصية': 'نموذج Apple على الجهاز', 'MLXHub': 'نعم، على أجهزة Apple Intelligence' },
         ],
-        note: 'تتبع الخصائص مقارنة تطبيقات الدردشة على الجوال المعتمدة في دليل برمجيات LLM المحلية. وهي مستمدة من صفحة App Store والموقع الرسمي، اللذين لا يغطيان كل ميزة.',
+        note: 'تتبع الخصائص مقارنة تطبيقات الدردشة على الجوال المعتمدة في دليل برمجيات LLM المحلية. وهي مستمدة من صفحة App Store والموقع الرسمي، اللذين لا يغطيان كل ميزة. تتطلب تنزيلات النماذج والبحث على الويب وخادم الشبكة المحلية والشبكة المتعددة الأجهزة اتصال شبكة أو أجهزة أخرى.',
       },
       whatIsMlxhub: {
         id: 'what-is-mlxhub',
         title: 'ما هو MLXHub',
         content: [
           '**MLXHub مشغّل نماذج على الجهاز أولًا وعميل دردشة ثانيًا.** تقدّمه الصفحة بعبارة "private offline chat & tools" (دردشة خاصة دون إنترنت وأدوات)، وتقول إنه يتيح لك "run supported larger models and serve chat and embeddings across your local network" (تشغيل النماذج الأكبر المدعومة وخدمة الدردشة والتضمينات عبر شبكتك المحلية)؛ والعبارتان مقتبستان من الصفحة الإنجليزية. ويذكر الموقع الرسمي أنه مبني أصليًا بلغة Swift على mlx-swift، وهو إطار MLX من Apple لمعالجات Apple silicon.',
-          'ينشره Juan Colilla، وسطر حقوق النشر فيه "DreamFoundries EU" (اقتباس من الصفحة). لا تخلطه بـ [mlxhub.ai](https://mlxhub.ai/)، وهو تطبيق منفصل لنظام macOS فقط من مطوّر مختلف ويحمل الاسم نفسه. تعرض الصفحة الإصدار 2.4.1 الصادر في 22 ديسمبر 2026 بوصفه أحدث تحديث (أول إصدار: 14 يوليو 2026).',
+          'ينشره Juan Colilla، وسطر حقوق النشر فيه "DreamFoundries EU" (اقتباس من الصفحة). لا تخلطه بـ [mlxhub.ai](https://mlxhub.ai/)، وهو تطبيق منفصل يصف نفسه بأنه تنزيل مجاني لنظام macOS ويذكر مطوّرًا مختلفًا. تعرض الصفحة الإصدار 2.4.1 الصادر في 22 ديسمبر 2026 بوصفه أحدث تحديث (أول إصدار: 14 يوليو 2026).',
           'تعتمد هذه المراجعة على صفحة App Store والموقع الرسمي وحدهما. ولا تتضمن اختبارًا عمليًا، لذا لا تُقيَّم هنا السرعة ولا الاستقرار ولا جودة الإجابات.',
         ],
       },
@@ -3087,13 +3094,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**البحث على الويب.** أداة اختيارية؛ وبحسب سياسة الخصوصية يُرسل نص الاستعلام إلى DuckDuckGo، أو إلى 360 Search إذا اخترته.',
           '**اختبار أداء اختياري.** يصف الموقع اختبار أداء قد تدخل نتيجته في ترتيب علني مخزَّن في Apple CloudKit؛ اقرأ سياسة الخصوصية قبل نشر أي نتيجة.',
           '**الجديد في 2.4.1 (22 ديسمبر 2026).** تذكر ملاحظات الإصدار في App Store مزيدًا من النماذج المتوافقة (منها إصدارات إضافية من Gemma 4 وMiniCPM5 MoE)، وبثًا أكثر سلاسة، وبطاقات أدوات أوضح، وإصلاحات لأخطاء التنزيل، وتشغيل بعض أكبر النماذج على أجهزة لا تتسع ذاكرتها لها بالكامل. وتقول أيضًا إن الخادم المحلي صار يدعم استدعاء الأدوات. هذه عبارات من ملاحظات الإصدار؛ ولم تختبرها هذه المراجعة.',
+          '**الجديد في 2.4.0 (7 ديسمبر 2026).** يذكر سجل إصدارات App Store إمكانية استخدام قرص SSD خارجي لحفظ النماذج التي لا تتسع على الجهاز، وتدوير مفتاح API الخاص بالخادم أو تعديله، ودعمًا محسّنًا لـ Tailscale يشمل شبكات mesh بعيدة تقسّم الاستدلال بين الأجهزة، إضافة إلى عدة إصلاحات للاستقرار. ويقول أيضًا إن MLXHub لن يظل متاحًا على App Store في البر الرئيسي للصين وإن التطبيق يشرح ما يعنيه ذلك للمشتريات. هذه عبارات من ملاحظات الإصدار؛ ولم تختبرها هذه المراجعة.',
         ],
       },
       lanAndDistributed: {
         id: 'lan-and-distributed',
         title: 'خادم الشبكة المحلية والاستدلال الموزّع',
         content: [
-          '**يحوّل خادم الشبكة المحلية جهازك إلى نقطة وصول صغيرة متوافقة مع OpenAI وOllama.** وبحسب الموقع الرسمي (اطُّلع عليه في 22 ديسمبر 2026) يقدّم مسارات على نمط OpenAI (/v1/chat/completions و/v1/completions و/v1/embeddings و/v1/rerank و/v1/images/generations و/v1/models) ومسارات على نمط Ollama (/api/chat و/api/generate و/api/embed و/api/tags)، ويستمع افتراضيًا على المنفذ 8080، ويعلن عن نفسه عبر Bonjour، ويقدّم صفحة دردشة ويب لأي متصفح على الشبكة نفسها. مفتاح API اختياري، ولا يُستجاب إلا لاتصالات الشبكة المحلية، ولا يعمل الخادم إلا أثناء فتح MLXHub في المقدمة. وتضيف ملاحظات 2.4.1 دعم استدعاء الأدوات في الخادم.',
+          '**يحوّل خادم الشبكة المحلية جهازك إلى نقطة وصول صغيرة متوافقة مع OpenAI وOllama.** وبحسب الموقع الرسمي (اطُّلع عليه في 22 ديسمبر 2026) يقدّم مسارات على نمط OpenAI (/v1/chat/completions و/v1/completions و/v1/embeddings و/v1/rerank و/v1/images/generations و/v1/models) ومسارات على نمط Ollama (/api/chat و/api/generate و/api/embed و/api/tags)، ويستمع افتراضيًا على المنفذ 8080، ويعلن عن نفسه عبر Bonjour، ويقدّم صفحة دردشة ويب لأي متصفح على الشبكة نفسها. وبحسب سياسة الخصوصية يمكن حماية الخادم اختياريًا بمفتاح API تُنشئه داخل التطبيق، ولا يُستجاب إلا لاتصالات الشبكة المحلية، ولا يعمل الخادم إلا أثناء فتح MLXHub في المقدمة. وتضيف ملاحظات 2.4.1 دعم استدعاء الأدوات في الخادم.',
           '**يجمع الاستدلال الموزّع عدة أجهزة تملكها.** يستضيف أحد الأجهزة النموذج وتنضم الأجهزة الأخرى، ويتولى كل منها شريحة من طبقات النموذج، فيمكن تحميل نموذج لا يتسع له أي منها وحده. ويقول الموقع إن الأجهزة تُقرن وإن حركة البيانات مشفّرة وإن شيئًا لا يغادر الشبكة. ولم يُنشر معدل الإنتاجية عبر Wi-Fi، فتوقّع أن يكون أبطأ من جهاز واحد يتسع للنموذج.',
           '**خادم الشبكة المحلية وإنشاء الشبكة المتعددة الأجهزة (mesh) كلاهما من الميزات المدفوعة.** يقول المطوّر إن الميزات المتقدمة تتطلب شراء Plus، بينما يستطيع أي شخص استخدام التطبيق دون دفع، مثلًا بديلًا عندما يتعطل مساعد سحابي أو أثناء رحلة جوية.',
         ],
@@ -3103,7 +3111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'متطلبات الجهاز',
         content: [
           '**يتطلب MLXHub الإصدار 26.0 أو أحدث من iOS أو iPadOS، وجهازًا بمعالج A14 أو M1 أو أحدث.** الذاكرة العشوائية تحدد فقط أي النماذج يمكنك تشغيلها. وتُظهر صفحة App Store أيضًا توفر التطبيق نفسه على macOS 26.0 (معالج Apple M1 أو أحدث) وvisionOS 26.0، دون وصف إصدار منفصل لسطح المكتب.',
-          'تظل الذاكرة العشوائية الحد العملي لحجم النموذج. تفرض Apple حدودًا أشد لذاكرة التطبيقات على الآيفون مما على الآيباد، لذا تتسع النماذج الأكبر على الآيباد في كثير من الأحيان. ويحذّر الموقع من أن نموذجًا لا يتسع قد يجري تنزيله أحيانًا مع ذلك، وأن التطبيق يحاول منع تحميله قبل أن يغلق iOS التطبيق، دون ضمان.',
+          'تظل الذاكرة العشوائية الحد العملي لحجم النموذج. بحسب الأسئلة الشائعة في الموقع الرسمي، تفرض Apple حدودًا أشد لذاكرة التطبيقات على الآيفون مما على الآيباد، لذا تتسع النماذج الأكبر على الآيباد في كثير من الأحيان. ويحذّر الموقع من أن نموذجًا لا يتسع قد يجري تنزيله أحيانًا مع ذلك، وأن التطبيق يحاول منع تحميله قبل أن يغلق iOS التطبيق، دون ضمان.',
         ],
       },
       privacy: {
@@ -3111,8 +3119,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسعار والخصوصية',
         content: [
           '**تنزيل MLXHub مجاني، ويُدرج MLXHub Plus بسعر $6.99 شهريًا و$44.99 سنويًا و$229.99 مدى الحياة (متجر App Store الأمريكي، اطُّلع عليه في 22 ديسمبر 2026).** وبحسب الأسئلة الشائعة في الموقع الرسمي، يضيف Plus خادم الشبكة المحلية واستضافة نموذج على عدة أجهزة والمهارات والأدوات التي تغيّر البيانات وصورًا أكبر (حتى 1280 px؛ و512 px مجانًا). وذكر المطوّر في 19 أكتوبر 2026 أيضًا أكثر من نموذجين منزَّلين والسمات والأيقونات وكل الميزات المستقبلية، وقال إن الطبقة المجانية تتيح دردشة غير محدودة مع نموذجين منزَّلين على الأكثر؛ ولا يكرر الموقع الحالي هذه النقاط، فتحقق من شاشة الدفع في التطبيق قبل الاعتماد على أي منها. تُنزَّل النماذج مجانًا من Hugging Face، دون رسوم لكل رمز (token).',
-          'ويمكن أيضًا شراء خادم الشبكة المحلية منفصلًا بسعر $34.49؛ وقال المطوّر في 19 أكتوبر 2026 إن هذا المبلغ يُحتسب ضمن الشراء مدى الحياة، وتعرض الصفحة سعرًا ثانيًا مدى الحياة هو $195.99 (مقابل $229.99). الأسعار من المتجر الأمريكي؛ وتعرض المتاجر الأخرى مبالغ مختلفة.',
-          '**الخصوصية بحسب سياسة المطوّر المؤرخة في 9 نوفمبر 2026 (الإصدار 2.3.1):** يجري الاستدلال على الجهاز ولا يلزم حساب في MLXHub. تكون التحليلات والتشخيصات المجهولة الهوية (بمعرّف مستعار) مفعّلة افتراضيًا بمستوى «مجهول»؛ وتتيح الإعدادات اختيار إيقاف أو مجهول أو موسّع، وخيار الإيقاف لا يرسل شيئًا. ويُستخدم معرّف عشوائي دائم يُستخدم أيضًا لاستحقاقات الشراء عبر RevenueCat، وتستنتج خدمة التحليلات PostHog (في الاتحاد الأوروبي) موقعًا تقريبيًا من عنوان IP. وتقول السياسة إن محتوى المحادثات والأوامر والإجابات والذكريات ومدخلات الأدوات ونتائجها لا تدخل أبدًا في التحليلات، وإنه لا يُستخدم معرّف إعلاني. وتتصل الميزات الاختيارية بخدمات أخرى: Hugging Face وModelScope للتنزيل، وDuckDuckGo أو 360 Search للبحث على الويب، وخدمات Apple، وKickstart Exchange المذكورة للافتة تظهر فقط إذا لم يُجرَ أي شراء.',
+          'ويمكن أيضًا شراء خادم الشبكة المحلية منفصلًا بسعر $34.49؛ وقال المطوّر في 19 أكتوبر 2026 إن هذا المبلغ يُحتسب ضمن الشراء مدى الحياة، وتعرض الصفحة سعرًا ثانيًا مدى الحياة هو $195.99 (مقابل $229.99). الأسعار من المتجر الأمريكي؛ وتعرض المتاجر الأخرى مبالغ مختلفة، وقد تتغير الأسعار.',
+          '**الخصوصية بحسب سياسة المطوّر المؤرخة في 9 نوفمبر 2026 (الإصدار 2.3.1):** يجري الاستدلال على الجهاز ولا يلزم حساب في MLXHub. تكون التحليلات والتشخيصات بمعرّف مستعار مفعّلة افتراضيًا بمستوى «مجهول»؛ وتتيح الإعدادات اختيار إيقاف أو مجهول أو موسّع، وخيار الإيقاف يوقف إرسال بيانات التحليلات (وتظل معالجة المشتريات تتصل بـ RevenueCat). ويُستخدم معرّف عشوائي دائم يُستخدم أيضًا لاستحقاقات الشراء عبر RevenueCat، وتستنتج خدمة التحليلات PostHog (في الاتحاد الأوروبي) موقعًا تقريبيًا من عنوان IP. وتقول السياسة إن محتوى المحادثات والأوامر والإجابات والذكريات ومدخلات الأدوات ونتائجها لا تدخل أبدًا في التحليلات، وإنه لا يُستخدم معرّف إعلاني. وتتصل الميزات الاختيارية بخدمات أخرى: Hugging Face وModelScope للتنزيل، وDuckDuckGo أو 360 Search للبحث على الويب، وخدمات Apple، وKickstart Exchange المذكورة للافتة تظهر فقط إذا لم يُجرَ أي شراء.',
           'التطبيق مغلق المصدر ولم تفحص هذه المراجعة حركة الشبكة، لذا فإن ادعاءات الخصوصية هي ادعاءات المطوّر نفسه. وإذا فعّلت خادم الشبكة المحلية فإن البيانات المارة عليه خاصة بقدر خصوصية شبكة Wi-Fi لديك.',
         ],
       },
@@ -3180,7 +3188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'المنصات': 'iOS، ماك',
             'السعر والترخيص': 'تنزيل مجاني، مغلق المصدر',
             'مصدر النموذج': 'كتالوج نماذج داخل التطبيق',
-            'الفرق الرئيسي': 'دردشة أبسط؛ وLM Link يصل لنماذج حاسوبك',
+            'الفرق الرئيسي': 'أبسط بحسب صفحته؛ LM Link معاينة (ifun.de)',
           },
           {
             'التطبيق': '[Private Mind](/ar/power-local-llm/private-mind-review)',
@@ -3204,7 +3212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الرئيسي': 'مفتوح المصدر، قائم على llama.cpp، متعدد المنصات',
           },
         ],
-        note: 'تتغير تفاصيل المنصة والسعر والميزات للتطبيقات الخارجية بشكل متكرر. تحقق من التفاصيل الحالية على صفحة كل تطبيق قبل اتخاذ القرار.',
+        note: 'تتغير تفاصيل المنصة والسعر والميزات للتطبيقات الخارجية بشكل متكرر. تحقق من التفاصيل الحالية على صفحة كل تطبيق قبل اتخاذ القرار. يصف ifun.de (يونيو 2026) LM Link بأنه ميزة معاينة للوصول إلى نماذج حاسوبك؛ وتبيّن صفحة Locally AI حالته الحالية. وتستند مقارنة البساطة إلى صفحة كل تطبيق.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -3243,11 +3251,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'من يطوّر MLXHub؟',
-            a: 'Juan Colilla، وسطر حقوق النشر "DreamFoundries EU". أما تطبيق mlxhub.ai فمنتج مختلف لنظام macOS فقط.',
+            a: 'Juan Colilla، وسطر حقوق النشر "DreamFoundries EU". أما تطبيق mlxhub.ai فمنتج مختلف، يصفه موقعه نفسه بأنه تطبيق لنظام macOS.',
           },
           {
             q: 'هل يرسل MLXHub محادثاتي إلى أي مكان؟',
-            a: 'يقول الموقع إن الاستدلال يجري على الجهاز. وبحسب سياسة الخصوصية (9 نوفمبر 2026) تكون التحليلات والتشخيصات المجهولة الهوية مفعّلة افتراضيًا ويمكن إيقافها من الإعدادات؛ وتقول السياسة إن محتوى المحادثات لا يدخل فيها أبدًا. أما البحث على الويب، إن استخدمته، فيُرسل نص الاستعلام إلى DuckDuckGo أو 360 Search.',
+            a: 'يقول الموقع إن الاستدلال يجري على الجهاز. وبحسب سياسة الخصوصية (9 نوفمبر 2026) تكون التحليلات والتشخيصات بمعرّف مستعار مفعّلة افتراضيًا ويمكن إيقافها من الإعدادات؛ وتقول السياسة إن محتوى المحادثات لا يدخل فيها أبدًا. أما البحث على الويب، إن استخدمته، فيُرسل نص الاستعلام إلى DuckDuckGo أو 360 Search.',
           },
           {
             q: 'هل يعمل MLXHub على أندرويد؟',
@@ -3263,7 +3271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يستمر خادم MLXHub في العمل في الخلفية؟',
-            a: 'بحسب الموقع الرسمي لا يعمل إلا أثناء فتح MLXHub في المقدمة، فلا تصل إليه التطبيقات الأخرى إلا والتطبيق مفتوح. ولا يستجيب إلا لاتصالات الشبكة المحلية، ومفتاح API اختياري.',
+            a: 'بحسب الموقع الرسمي لا يعمل إلا أثناء فتح MLXHub في المقدمة، فلا تصل إليه التطبيقات الأخرى إلا والتطبيق مفتوح. ولا يستجيب إلا لاتصالات الشبكة المحلية؛ وبحسب سياسة الخصوصية يمكن حمايته اختياريًا بمفتاح API يُنشأ داخل التطبيق.',
           },
           {
             q: 'هل يستطيع MLXHub استخدام نموذج Apple الذي يعمل على الجهاز؟',
@@ -3287,7 +3295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MLXHub: Local AI & LLM Server على App Store](https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144) — الإصدار 2.4.1 وتاريخ الإصدار وملاحظات الإصدار والسعر والحجم والتقييمات والمطوّر، اطُّلع عليها في 22 ديسمبر 2026.',
           '[الموقع الرسمي لـ MLXHub](https://mlxhub.app) — وصف الميزات ومسارات خادم الشبكة المحلية وتفاصيل Plus والأسئلة الشائعة، اطُّلع عليها في 22 ديسمبر 2026.',
           '[سياسة خصوصية MLXHub](https://mlxhub.app/privacy) — التحليلات والمعرّف والأطراف الثالثة والبحث على الويب؛ مؤرخة في 9 نوفمبر 2026 (الإصدار 2.3.1).',
-          'تعليق المطوّر Juan Colilla (DreamFoundries) وتصويباته، استُلمت في 2026-10-19 — ميزات Plus ومتطلبات الجهاز وأسعار 2.3.0 ونص «من المطوّر».',
+          'تعليق المطوّر Juan Colilla (DreamFoundries) وتصويباته، استُلمت في 19 أكتوبر 2026 — ميزات Plus ومتطلبات الجهاز وأسعار 2.3.0 ونص «من المطوّر».',
           '[dev.to: iPhone runtime comparison (MLX Swift, llama.cpp, LiteRT-LM, Core ML)](https://dev.to/john-rocky/on-device-llm-on-iphone-which-runtime-is-fastest-mlx-vs-llamacpp-vs-litert-lm-vs-coreml-1b42) — اختبار أداء لبيئة التشغيل من طرف ثالث على جهاز واحد (بالإنجليزية).',
           '[ifun.de: LM Link in Locally AI](https://www.ifun.de/lm-studio-mit-iphone-app-lokale-ki-modelle-jetzt-auch-unterwegs-nutzen-281073/) — تقرير بالألمانية عن LM Link في Locally AI، 5 يونيو 2026.',
         ],
@@ -3348,7 +3356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '아이폰이나 아이패드에서 로컬 AI를 쓰려면 MLXHub를 설치할 가치가 있나요?',
         answer:
-          '네, A14 또는 M1 이상 칩을 탑재하고 iOS 26을 쓰는 아이폰이나 아이패드가 있고, 오프라인 채팅을 원하며 필요하면 LAN 엔드포인트나 다중 기기 모델 분할도 쓰고 싶다면 그렇습니다. RAM은 어떤 모델이 들어가는지만 결정합니다. 오픈소스, 안드로이드, 또는 무료 LAN 서버가 필요하다면 건너뛰세요. 코드가 공개되어 있지 않고, 개발자에 따르면 서버와 메시는 유료 Plus 기능입니다. Locally AI와 Private Mind는 더 단순한 온디바이스 대안입니다.',
+          '네, A14 또는 M1 이상 칩을 탑재하고 iOS 26을 쓰는 아이폰이나 아이패드가 있고, 오프라인 채팅을 원하며 필요하면 LAN 엔드포인트나 다중 기기 모델 분할도 쓰고 싶다면 그렇습니다. RAM은 어떤 모델이 들어가는지만 결정합니다. 오픈소스, 안드로이드, 또는 무료 LAN 서버가 필요하다면 건너뛰세요. 코드가 공개되어 있지 않고, 개발자에 따르면 서버와 메시는 유료 Plus 기능입니다. 각 목록에 따르면 Locally AI와 Private Mind는 더 단순한 온디바이스 대안입니다.',
         bullets: [
           '앱 내 구매가 있는 무료 다운로드: 한국 App Store(2026년 12월 22일 확인)에서 Plus는 월 ₩7,700, 연 ₩49,000, 평생 ₩229,000.',
           '개발자에 따르면 무료 이용 범위에서는 내려받은 모델 최대 두 개로 채팅이 제한 없고, 서버, 도구, 스킬, 메시는 Plus가 필요함.',
@@ -3436,7 +3444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '플랫폼', 'MLXHub': 'iOS, iPadOS(26.0 이상)' },
           { '항목': '가격', 'MLXHub': '무료, 앱 내 구매' },
           { '항목': '라이선스', 'MLXHub': '비공개 소스' },
-          { '항목': '완전 오프라인 실행', 'MLXHub': '예, 모델을 내려받은 후' },
+          { '항목': '오프라인 사용', 'MLXHub': '모델 내려받은 후 채팅은 오프라인 가능' },
           { '항목': '앱 내 모델 다운로드', 'MLXHub': '예, Hugging Face에서' },
           { '항목': '이미지 입력', 'MLXHub': '예, 비전-언어 모델' },
           { '항목': '로컬 API 서버', 'MLXHub': '예, LAN에서 OpenAI 호환' },
@@ -3444,14 +3452,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '이미지 생성', 'MLXHub': '예, 512px 무료, Plus는 최대 1280px' },
           { '항목': 'Apple 온디바이스 모델', 'MLXHub': '예, Apple Intelligence 기기에서' },
         ],
-        note: '항목은 로컬 LLM 소프트웨어 디렉터리에서 사용하는 모바일 채팅 비교 기준을 따릅니다. App Store 목록과 공식 사이트를 근거로 하며, 두 곳이 모든 기능을 다루지는 않습니다.',
+        note: '항목은 로컬 LLM 소프트웨어 디렉터리에서 사용하는 모바일 채팅 비교 기준을 따릅니다. App Store 목록과 공식 사이트를 근거로 하며, 두 곳이 모든 기능을 다루지는 않습니다. 모델 내려받기, 웹 검색, LAN 서버, 메시에는 네트워크 연결이나 다른 기기가 필요합니다.',
       },
       whatIsMlxhub: {
         id: 'what-is-mlxhub',
         title: 'MLXHub란 무엇인가',
         content: [
           '**MLXHub는 무엇보다 온디바이스 모델 실행기이고, 채팅 클라이언트는 그다음입니다.** 목록의 소개 문구는 "private offline chat & tools"이며, "run supported larger models and serve chat and embeddings across your local network"라고 설명합니다(둘 다 영어 목록의 원문 인용). 공식 사이트는 Apple silicon용 Apple의 MLX 프레임워크인 mlx-swift 위에서 Swift로 네이티브하게 만들었다고 밝힙니다.',
-          '개발자 Juan Colilla가 배포하며 저작권 표기는 "DreamFoundries EU"입니다. 이름이 같지만 다른 개발자가 만든 macOS 전용 앱 [mlxhub.ai](https://mlxhub.ai/)와 혼동하지 마세요. 목록에는 가장 최근 업데이트로 2026년 12월 22일에 나온 2.4.1 버전이 표시되어 있습니다(최초 출시: 2026년 7월 14일).',
+          '개발자 Juan Colilla가 배포하며 저작권 표기는 "DreamFoundries EU"입니다. 스스로 macOS용 무료 다운로드라고 소개하며 다른 제작자를 밝히는 별개의 앱 [mlxhub.ai](https://mlxhub.ai/)와 혼동하지 마세요. 목록에는 가장 최근 업데이트로 2026년 12월 22일에 나온 2.4.1 버전이 표시되어 있습니다(최초 출시: 2026년 7월 14일).',
           '이 리뷰는 App Store 목록과 공식 사이트에만 근거합니다. 직접 테스트한 내용은 포함하지 않으므로 속도, 안정성, 답변 품질은 평가하지 않았습니다.',
         ],
       },
@@ -3499,13 +3507,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**웹 검색.** 선택 사항인 도구입니다. 개인정보 처리방침에 따르면 검색어 텍스트는 DuckDuckGo로 전송되며, 선택하면 360 Search로 전송됩니다.',
           '**선택형 벤치마크.** 공식 사이트에 따르면 벤치마크 결과는 Apple CloudKit에 저장되는 공개 순위에 반영될 수 있습니다. 결과를 게시하기 전에 개인정보 처리방침을 읽어 보세요.',
           '**2.4.1 신규(2026년 12월 22일).** App Store 릴리스 노트에는 더 많은 호환 모델(Gemma 4 추가 버전과 MiniCPM5 MoE 포함), 더 부드러운 스트리밍, 더 알아보기 쉬운 도구 카드, 다운로드 오류 수정, 그리고 가장 큰 모델 일부를 메모리에 다 들어가지 않는 기기에서도 실행하는 기능이 적혀 있습니다. 로컬 서버가 이제 도구 호출을 지원한다고도 밝힙니다. 모두 릴리스 노트의 설명이며 이 리뷰에서는 테스트하지 않았습니다.',
+          '**2.4.0 신규(2026년 12월 7일).** App Store 버전 기록에는 기기에 들어가지 않는 모델을 외장 SSD에 보관하는 기능, 서버 API 키의 교체·편집, 기기 간에 추론을 나누는 원격 메시를 포함한 Tailscale 지원 개선, 여러 안정성 수정이 적혀 있습니다. 또 MLXHub가 중국 본토 App Store에서는 더 이상 제공되지 않으며 구매에 어떤 영향이 있는지는 앱에서 안내한다고 밝힙니다. 모두 릴리스 노트의 설명이며 이 리뷰에서는 테스트하지 않았습니다.',
         ],
       },
       lanAndDistributed: {
         id: 'lan-and-distributed',
         title: 'LAN 서버와 분산 추론',
         content: [
-          '**LAN 서버는 기기를 작은 OpenAI·Ollama 호환 엔드포인트로 바꿔 줍니다.** 공식 사이트(2026년 12월 22일 확인)에 따르면 OpenAI 방식 경로(/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models)와 Ollama 방식 경로(/api/chat, /api/generate, /api/embed, /api/tags)를 제공하고, 기본적으로 8080 포트에서 대기하며, Bonjour로 자신을 알리고, 같은 네트워크의 모든 브라우저에 웹 채팅 페이지를 제공합니다. API 키는 선택 사항이고, 로컬 네트워크의 연결에만 응답하며, 서버는 MLXHub가 포그라운드에서 열려 있는 동안에만 실행됩니다. 2.4.1 릴리스 노트에는 서버의 도구 호출 지원이 추가되었다고 나와 있습니다.',
+          '**LAN 서버는 기기를 작은 OpenAI·Ollama 호환 엔드포인트로 바꿔 줍니다.** 공식 사이트(2026년 12월 22일 확인)에 따르면 OpenAI 방식 경로(/v1/chat/completions, /v1/completions, /v1/embeddings, /v1/rerank, /v1/images/generations, /v1/models)와 Ollama 방식 경로(/api/chat, /api/generate, /api/embed, /api/tags)를 제공하고, 기본적으로 8080 포트에서 대기하며, Bonjour로 자신을 알리고, 같은 네트워크의 모든 브라우저에 웹 채팅 페이지를 제공합니다. 개인정보 처리방침에 따르면 앱에서 생성한 API 키로 서버를 선택적으로 보호할 수 있고, 로컬 네트워크의 연결에만 응답하며, 서버는 MLXHub가 포그라운드에서 열려 있는 동안에만 실행됩니다. 2.4.1 릴리스 노트에는 서버의 도구 호출 지원이 추가되었다고 나와 있습니다.',
           '**분산 추론은 사용자 소유의 여러 기기를 묶습니다.** 한 기기가 호스트가 되고 나머지가 참여해 각각 모델 레이어의 일부를 맡으므로, 한 기기로는 올릴 수 없는 모델도 불러올 수 있습니다. 사이트는 기기가 페어링되고 통신이 암호화되며 네트워크 밖으로 아무것도 나가지 않는다고 밝힙니다. Wi-Fi에서의 처리 속도는 공개되어 있지 않으므로, 모델이 들어가는 기기 한 대보다는 느릴 것으로 예상하세요.',
           '**LAN 서버와 메시 생성은 모두 유료 기능입니다.** 개발자는 고급 기능에는 Plus 구매가 필요하지만, 클라우드 어시스턴트가 중단되었을 때의 대용품이나 비행기 안에서처럼 결제 없이도 누구나 앱을 쓸 수 있다고 밝힙니다.',
         ],
@@ -3515,7 +3524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '기기 요구 사항',
         content: [
           '**MLXHub에는 iOS 또는 iPadOS 26.0 이상과 A14 또는 M1 이상 칩을 탑재한 기기가 필요합니다.** RAM은 실행할 수 있는 모델만 결정합니다. App Store 목록에는 같은 앱이 macOS 26.0(Apple M1 이상)과 visionOS 26.0에서도 제공된다고 표시되지만, 별도의 데스크톱 버전은 설명되어 있지 않습니다.',
-          '모델 크기의 실질적인 한계는 여전히 RAM입니다. Apple은 아이폰에 아이패드보다 더 엄격한 앱 메모리 제한을 적용하므로, 더 큰 모델은 아이패드에서 들어가는 경우가 더 많습니다. 사이트는 기기에 맞지 않는 모델도 간혹 내려받아질 수 있다고 경고하며, iOS가 앱을 종료하기 전에 앱이 모델 로드를 막으려 하지만 보장되지는 않는다고 밝힙니다.',
+          '모델 크기의 실질적인 한계는 여전히 RAM입니다. 공식 사이트 FAQ에 따르면 Apple은 아이폰에 아이패드보다 더 엄격한 앱 메모리 제한을 적용하므로, 더 큰 모델은 아이패드에서 들어가는 경우가 더 많습니다. 사이트는 기기에 맞지 않는 모델도 간혹 내려받아질 수 있다고 경고하며, iOS가 앱을 종료하기 전에 앱이 모델 로드를 막으려 하지만 보장되지는 않는다고 밝힙니다.',
         ],
       },
       privacy: {
@@ -3523,8 +3532,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '가격 및 개인정보 보호',
         content: [
           '**MLXHub는 내려받기가 무료이며, MLXHub Plus는 한국 App Store에서 월 ₩7,700, 연 ₩49,000, 평생 구매 ₩229,000로 표시되어 있습니다(2026년 12월 22일 확인).** 공식 사이트 FAQ에 따르면 Plus는 LAN 서버, 여러 기기에 걸친 모델 호스팅, 스킬, 데이터를 바꾸는 도구, 더 큰 이미지(최대 1280px, 512px는 무료)를 추가합니다. 개발자는 2026년 10월 19일에 내려받은 모델 두 개 초과, 테마와 아이콘, 앞으로의 모든 기능도 언급했고 무료 이용 범위에서는 내려받은 모델 최대 두 개로 채팅이 제한 없다고 밝혔습니다. 현재 사이트에는 이 내용이 반복되어 있지 않으므로, 어느 하나에 의존하기 전에 앱 안의 결제 화면을 확인하세요. 모델은 Hugging Face에서 무료로 내려받으며 토큰당 요금은 없습니다.',
-          'LAN 서버는 ₩34,500에 단독으로도 구매할 수 있습니다. 개발자는 2026년 10월 19일에 이 금액이 평생 구매에 반영된다고 밝혔고, 목록에는 ₩229,000과 별도로 ₩194,000의 두 번째 평생 가격도 표시됩니다. 가격은 한국 App Store 기준이며 다른 국가의 스토어는 금액이 다릅니다.',
-          '**개인정보: 2026년 11월 9일 날짜의 개발자 정책(버전 2.3.1) 기준.** 추론은 기기에서 실행되며 MLXHub 계정은 필요 없습니다. 가명 처리된 분석·진단 데이터는 기본적으로 ‘익명’ 수준으로 켜져 있고, 설정에서 끔·익명·확장 중에서 고를 수 있으며 ‘끔’은 아무것도 전송하지 않습니다. 지속적인 임의 식별자가 사용되며 이는 RevenueCat을 통한 구매 권한에도 쓰이고, 분석 서비스 PostHog(EU)는 IP 주소로 대략적인 위치를 추정합니다. 정책은 대화 내용, 프롬프트, 답변, 메모리, 도구의 입력과 결과가 분석에 포함되지 않으며 광고 식별자도 사용하지 않는다고 밝힙니다. 선택 기능은 다른 서비스와 통신합니다. 다운로드에는 Hugging Face와 ModelScope, 웹 검색에는 DuckDuckGo 또는 360 Search, Apple 서비스, 그리고 구매 이력이 없을 때만 표시되는 배너를 위한 Kickstart Exchange가 언급됩니다.',
+          'LAN 서버는 ₩34,500에 단독으로도 구매할 수 있습니다. 개발자는 2026년 10월 19일에 이 금액이 평생 구매에 반영된다고 밝혔고, 목록에는 ₩229,000과 별도로 ₩194,000의 두 번째 평생 가격도 표시됩니다. 가격은 한국 App Store 기준이며 다른 국가의 스토어는 금액이 다르며 가격은 바뀔 수 있습니다.',
+          '**개인정보: 2026년 11월 9일 날짜의 개발자 정책(버전 2.3.1) 기준.** 추론은 기기에서 실행되며 MLXHub 계정은 필요 없습니다. 가명 처리된 분석·진단 데이터는 기본적으로 ‘익명’ 수준으로 켜져 있고, 설정에서 끔·익명·확장 중에서 고를 수 있으며 ‘끔’은 분석 데이터 전송을 중단합니다(구매 처리는 계속 RevenueCat과 통신합니다). 지속적인 임의 식별자가 사용되며 이는 RevenueCat을 통한 구매 권한에도 쓰이고, 분석 서비스 PostHog(EU)는 IP 주소로 대략적인 위치를 추정합니다. 정책은 대화 내용, 프롬프트, 답변, 메모리, 도구의 입력과 결과가 분석에 포함되지 않으며 광고 식별자도 사용하지 않는다고 밝힙니다. 선택 기능은 다른 서비스와 통신합니다. 다운로드에는 Hugging Face와 ModelScope, 웹 검색에는 DuckDuckGo 또는 360 Search, Apple 서비스, 그리고 구매 이력이 없을 때만 표시되는 배너를 위한 Kickstart Exchange가 언급됩니다.',
           '앱은 비공개 소스이고 이 리뷰에서는 네트워크 트래픽을 검사하지 않았으므로, 개인정보 보호에 관한 내용은 개발자 본인의 설명입니다. LAN 서버를 켜면 그 위의 데이터는 Wi-Fi 네트워크만큼만 비공개입니다.',
         ],
       },
@@ -3592,7 +3601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '플랫폼': 'iOS, Mac',
             '가격 및 라이선스': '무료 다운로드, 비공개 소스',
             '모델 소스': '앱 내 모델 카탈로그',
-            '핵심 차이점': '더 단순한 채팅. LM Link로 내 컴퓨터 모델에 접속',
+            '핵심 차이점': '목록상 더 단순. LM Link는 미리보기(ifun.de)',
           },
           {
             '앱': '[Private Mind](/ko/power-local-llm/private-mind-review)',
@@ -3616,7 +3625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이점': '오픈소스, llama.cpp 기반, 크로스 플랫폼',
           },
         ],
-        note: '타사 앱의 플랫폼, 가격, 기능 세부 사항은 자주 변경됩니다. 결정하기 전에 각 앱 자체의 목록에서 현재 세부 정보를 확인하세요.',
+        note: '타사 앱의 플랫폼, 가격, 기능 세부 사항은 자주 변경됩니다. 결정하기 전에 각 앱 자체의 목록에서 현재 세부 정보를 확인하세요. ifun.de(2026년 6월)는 LM Link를 내 컴퓨터의 모델에 접속하는 미리보기 기능으로 설명합니다. 현재 상태는 Locally AI 목록에서 확인하세요. 「더 단순함」이라는 비교는 각 앱의 목록을 따릅니다.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -3655,7 +3664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MLXHub는 누가 만드나요?',
-            a: 'Juan Colilla이며 저작권 표기는 "DreamFoundries EU"입니다. mlxhub.ai 앱은 macOS 전용인 별개의 제품입니다.',
+            a: 'Juan Colilla이며 저작권 표기는 "DreamFoundries EU"입니다. mlxhub.ai 앱은 별개의 제품이며, 해당 사이트는 이를 macOS 앱으로 소개합니다.',
           },
           {
             q: 'MLXHub는 내 채팅을 어딘가로 보내나요?',
@@ -3675,7 +3684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MLXHub 서버는 백그라운드에서도 계속 실행되나요?',
-            a: '공식 사이트에 따르면 MLXHub가 포그라운드에서 열려 있는 동안에만 실행되므로, 다른 앱은 이 앱이 열려 있을 때만 접속할 수 있습니다. 로컬 네트워크의 연결에만 응답하며 API 키는 선택 사항입니다.',
+            a: '공식 사이트에 따르면 MLXHub가 포그라운드에서 열려 있는 동안에만 실행되므로, 다른 앱은 이 앱이 열려 있을 때만 접속할 수 있습니다. 로컬 네트워크의 연결에만 응답하며, 개인정보 처리방침에 따르면 앱에서 생성한 API 키로 선택적으로 보호할 수 있습니다.',
           },
           {
             q: 'MLXHub가 Apple의 온디바이스 모델을 쓸 수 있나요?',
@@ -3699,8 +3708,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App Store의 MLXHub: Local AI & LLM Server](https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144) — 버전 2.4.1, 출시일, 릴리스 노트, 가격, 크기, 평점, 개발자(2026년 12월 22일 확인).',
           '[MLXHub 공식 사이트](https://mlxhub.app) — 기능 설명, LAN 서버 경로, Plus 세부 내용, FAQ(2026년 12월 22일 확인).',
           '[MLXHub 개인정보 처리방침](https://mlxhub.app/privacy) — 분석, 식별자, 제3자, 웹 검색. 2026년 11월 9일 날짜(버전 2.3.1).',
-          '개발자 Juan Colilla(DreamFoundries)의 코멘트와 정정 사항, 2026-10-19 수신 — Plus 기능, 기기 요구 사항, 2.3.0 가격, 개발자의 말 본문.',
-          '[한국 App Store의 MLXHub](https://apps.apple.com/kr/app/mlxhub-ia-local-servidor-llm/id6766485144) — 원화 가격(2026년 12월 22일 확인).',
+          '개발자 Juan Colilla(DreamFoundries)의 코멘트와 정정 사항, 2026년 10월 19일 수신 — Plus 기능, 기기 요구 사항, 2.3.0 가격, 개발자의 말 본문.',
+          '[한국 App Store의 MLXHub](https://apps.apple.com/kr/app/id6766485144) — 원화 가격(2026년 12월 22일 확인).',
           '[dev.to: iPhone runtime comparison (MLX Swift, llama.cpp, LiteRT-LM, Core ML)](https://dev.to/john-rocky/on-device-llm-on-iphone-which-runtime-is-fastest-mlx-vs-llamacpp-vs-litert-lm-vs-coreml-1b42) — 제3자가 단일 기기에서 측정한 런타임 벤치마크(영어).',
           '[ifun.de: LM Link in Locally AI](https://www.ifun.de/lm-studio-mit-iphone-app-lokale-ki-modelle-jetzt-auch-unterwegs-nutzen-281073/) — Locally AI의 LM Link를 다룬 독일어 기사, 2026년 6월 5일.',
         ],
