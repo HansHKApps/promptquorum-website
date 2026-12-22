@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: 'Best Quantization for 6 GB VRAM: Which Level Fits?',
     dateModified: '2026-12-22',
     seoTitle: 'Best LLM Quantization for 6 GB VRAM: How to Choose',
-    metaDescription: 'Q4_K_M should fit 8B LLMs on 6 GB VRAM by calculation: a 4.9–5.0 GB file plus a 4k KV cache. Q5_K_M is tight; Q6_K and Q8_0 do not fit. Quality cost.',
+    metaDescription: 'Q4_K_M should fit 8B LLMs on 6 GB VRAM by calculation: a 4.9–5.0 GB file plus 4k KV cache. Q5_K_M is tight; Q6_K and Q8_0 do not fit. Quality cost shown.',
     publishDate: '2026-05-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
@@ -162,7 +162,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Is Q4_K_M or Q4_K_S better for 6 GB VRAM?',
-            a: 'Q4_K_M. In the llama.cpp table for Llama 3.1 8B, Q4_K_S is 4.36 GiB and Q4_K_M is 4.58 GiB, a difference of 0.22 GiB. Q4_K_M already fits 6 GB with a 4k context, so Q4_K_S is only worth considering if you need that last bit of memory.',
+            a: 'Q4_K_M. In the llama.cpp table for Llama 3.1 8B, Q4_K_S is 4.36 GiB and Q4_K_M is 4.58 GiB, a difference of 0.22 GiB. Q4_K_M already fits 6 GB with a 4k context by calculation, so Q4_K_S is only worth considering if you need that last bit of memory.',
           },
           {
             q: 'Should I use Q5_K_M instead of Q4_K_M at 6 GB VRAM?',
