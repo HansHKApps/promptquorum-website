@@ -42,6 +42,7 @@ import { app as app_open_felix } from './apps/open-felix'
 import { app as app_osaurus } from './apps/osaurus'
 import { app as app_bobe } from './apps/bobe'
 import { app as app_voxa } from './apps/voxa'
+import { app as app_voxtmini } from './apps/voxtmini'
 import { app as app_jarvis } from './apps/jarvis'
 import { app as app_open_webui } from './apps/open-webui'
 import { app as app_librechat } from './apps/librechat'
@@ -189,6 +190,7 @@ import { app as app_docsgpt } from './apps/docsgpt'
 import { app as app_notely_voice } from './apps/notely-voice'
 import { app as app_voiceink } from './apps/voiceink'
 import { app as app_macparakeet } from './apps/macparakeet'
+import { app as app_dicta_actnow } from './apps/dicta-actnow'
 import { app as app_murmure } from './apps/murmure'
 import { app as app_voicetypr } from './apps/voicetypr'
 import { app as app_smart_second_brain } from './apps/smart-second-brain'
@@ -255,6 +257,7 @@ import { app as app_sprich } from './apps/sprich'
 import { app as app_weesper_neon_flow } from './apps/weesper-neon-flow'
 import { app as app_whispy } from './apps/whispy'
 import { app as app_pixafind } from './apps/pixafind'
+import { app as app_refto } from './apps/refto'
 import { app as app_rin_chat } from './apps/rin-chat'
 import { app as app_sablate } from './apps/sablate'
 import { app as app_cocoindex } from './apps/cocoindex'
@@ -569,6 +572,7 @@ export const localAiApps: ToolRecord[] = [
   app_osaurus,
   app_bobe,
   app_voxa,
+  app_voxtmini,
   app_jarvis,
   app_open_webui,
   app_librechat,
@@ -959,6 +963,7 @@ export const localAiApps: ToolRecord[] = [
   app_notely_voice,
   app_voiceink,
   app_macparakeet,
+  app_dicta_actnow,
   app_murmure,
   app_voicetypr,
   app_smart_second_brain,
@@ -1025,6 +1030,7 @@ export const localAiApps: ToolRecord[] = [
   app_weesper_neon_flow,
   app_whispy,
   app_pixafind,
+  app_refto,
   app_rin_chat,
   app_sablate,
   app_cocoindex,

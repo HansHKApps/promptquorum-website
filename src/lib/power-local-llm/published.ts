@@ -813,6 +813,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'weesper-neon-flow-review',
   'whispy-review',
   'pixafind-review',
+  'refto-review',
   'rin-chat-review',
   'sablate-review',
 
@@ -896,8 +897,10 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'notely-voice-review',
   'voiceink-review',
   'macparakeet-review',
+  'dicta-actnow-review',
   'murmure-review',
   'voicetypr-review',
+  'voxtmini-review',
   'smart-second-brain-review',
   'openchatcut-review',
   'miosub-review',
