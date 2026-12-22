@@ -908,6 +908,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'grist-review',
   'silverbullet-review',
   'netron-review',
+  'turnstone-review',
   'docmost-review',
   'kiln-review',
   'pygpt-review',

@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 505 listed projects."
+          "title": "The 14 categories of the directory, covering 506 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11476,6 +11476,24 @@
       "images": []
     },
     "netron-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "turnstone-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
@@ -18391,7 +18409,7 @@
       "images": []
     },
     "ollamaVsVllmVsTgi": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
