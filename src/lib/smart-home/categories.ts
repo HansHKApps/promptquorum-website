@@ -110,7 +110,7 @@ export const SMART_HOME_CATEGORIES: SmartHomeCategory[] = [
       'local-small-language-models-smart-home',
       'radar-presence-sensing-no-camera',
       'reducing-llm-hallucinations-home-automation',
-      'sensor-fusion-smart-home-2027',
+      'sensor-fusion-smart-home',
       'home-digital-twin-explained',
     ],
   },

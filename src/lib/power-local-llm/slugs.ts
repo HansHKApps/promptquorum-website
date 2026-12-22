@@ -816,4 +816,10 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'remynd-review':                            'remynd-review',
   'rowboat-review':                           'rowboat-review',
   'pyvideotrans-review':                      'pyvideotrans-review',
+  'weknora-review': 'weknora-review',
+  'pandawiki-review': 'pandawiki-review',
+  'notediscovery-review': 'notediscovery-review',
+  'brave-leo-review': 'brave-leo-review',
+  'qwenpaw-review': 'qwenpaw-review',
+  'lobsterai-review': 'lobsterai-review',
 }

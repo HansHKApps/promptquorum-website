@@ -172,6 +172,9 @@ import { app as app_weesper_transcribe } from './apps/weesper-transcribe'
 import { app as app_wafflenote } from './apps/wafflenote'
 import { app as app_thunai_edge } from './apps/thunai-edge'
 import { app as app_loyal_ai } from './apps/loyal-ai'
+import { app as app_brave_leo } from './apps/brave-leo'
+import { app as app_qwenpaw } from './apps/qwenpaw'
+import { app as app_lobsterai } from './apps/lobsterai'
 import { app as app_vostlinx } from './apps/vostlinx'
 import { app as app_outlier } from './apps/outlier'
 import { app as app_readanydoc } from './apps/readanydoc'
@@ -541,6 +544,9 @@ import { app as app_pr_agent } from './apps/pr-agent'
 import { app as app_openqodex } from './apps/openqodex'
 import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
+import { app as app_weknora } from './apps/weknora'
+import { app as app_pandawiki } from './apps/pandawiki'
+import { app as app_notediscovery } from './apps/notediscovery'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -950,6 +956,9 @@ export const localAiApps: ToolRecord[] = [
   app_wafflenote,
   app_thunai_edge,
   app_loyal_ai,
+  app_brave_leo,
+  app_qwenpaw,
+  app_lobsterai,
   app_vostlinx,
   app_outlier,
   app_readanydoc,
@@ -1072,6 +1081,9 @@ export const localAiApps: ToolRecord[] = [
   app_openqodex,
   app_fabric,
   app_bolt_diy,
+  app_weknora,
+  app_pandawiki,
+  app_notediscovery,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

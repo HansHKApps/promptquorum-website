@@ -22,9 +22,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
-      'local-ai-trend-2027-frontier-desktop-ai',
-      'local-ai-trend-2027-hybrid-local-cloud-routing',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-frontier-desktop-ai',
+      'local-ai-trend-hybrid-local-cloud-routing',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -64,7 +64,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'nas-category-shift',
         title: 'How Far Has the NAS Category Moved Toward Local AI?',
         content: [
-          '<strong>The NAS category is moving toward local AI, but unevenly: some vendors ship an assistant, some ship a GPU server, and the always-on indexing layer is still in beta.</strong> The idea behind this trend is that a device already running around the clock for backup and file sharing is the natural place to keep a private AI knowledge base current. This is Part 7 of 10 in PromptQuorum\'s Local AI Trends 2027 series. It connects to Part 8, <a href="/prompt-bites/local-ai-trend-2027-local-agentic-ai">local agentic AI</a>, which needs a memory source an agent can query between sessions, and to Part 4, <a href="/prompt-bites/local-ai-trend-2027-private-rag">private RAG</a>, which needs a continuously updated index to retrieve from.',
+          '<strong>The NAS category is moving toward local AI, but unevenly: some vendors ship an assistant, some ship a GPU server, and the always-on indexing layer is still in beta.</strong> The idea behind this trend is that a device already running around the clock for backup and file sharing is the natural place to keep a private AI knowledge base current. This is Part 7 of 10 in PromptQuorum\'s Local AI Trends 2027 series. It connects to Part 8, <a href="/prompt-bites/local-ai-trend-local-agentic-ai">local agentic AI</a>, which needs a memory source an agent can query between sessions, and to Part 4, <a href="/prompt-bites/local-ai-trend-2027-private-rag">private RAG</a>, which needs a continuously updated index to retrieve from.',
           'PromptQuorum\'s forecast, not a vendor commitment: that NAS devices get dedicated NPU headroom and a stable software layer that indexes files continuously by default.',
         ],
       },
@@ -83,7 +83,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'What Does an Always-On AI Memory Layer Look Like, and How Close Is It?',
         content: [
           '<strong>In this model, the NAS runs a lightweight background service that continuously embeds new and changed files into a private vector index, so a local LLM always has an up-to-date knowledge base to query without a separate machine staying on to build that index.</strong> Keeping a RAG index current typically means a script or service running on a workstation or dedicated server every time files change; on a NAS, that job runs on hardware that is already powered on around the clock, so the incremental cost is mostly software.',
-          'Synology\'s Drive AI Search beta is the clearest step toward this so far, because it uses on-device embedding models to power search. UGREEN\'s assistant, by contrast, was reviewed without background pre-crawling of directories. That supports the two series trends above: an agent following Part 8\'s <a href="/prompt-bites/local-ai-trend-2027-local-agentic-ai">local agentic AI</a> pattern gets long-term memory it can query across sessions, a setup following Part 4\'s <a href="/prompt-bites/local-ai-trend-2027-private-rag">private RAG</a> pattern gets a retrieval index that stays current, and Part 9, <a href="/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">data sovereignty and compliance</a>, benefits as long as indexing and the model both run locally and no cloud option is switched on. QNAP describes automatic background indexing on its GPU-equipped business NAS, a vendor claim we found no independent confirmation of.',
+          'Synology\'s Drive AI Search beta is the clearest step toward this so far, because it uses on-device embedding models to power search. UGREEN\'s assistant, by contrast, was reviewed without background pre-crawling of directories. That supports the two series trends above: an agent following Part 8\'s <a href="/prompt-bites/local-ai-trend-local-agentic-ai">local agentic AI</a> pattern gets long-term memory it can query across sessions, a setup following Part 4\'s <a href="/prompt-bites/local-ai-trend-2027-private-rag">private RAG</a> pattern gets a retrieval index that stays current, and Part 9, <a href="/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">data sovereignty and compliance</a>, benefits as long as indexing and the model both run locally and no cloud option is switched on. QNAP describes automatic background indexing on its GPU-equipped business NAS, a vendor claim we found no independent confirmation of.',
           'The tradeoff is added load on the NAS itself — background embedding jobs compete with file serving and backup for CPU, GPU or NPU cycles. Synology\'s beta requires a GPU-equipped model, and QNAP\'s approach adds a discrete GPU, which suggests general-purpose NAS CPUs are not yet enough on their own.',
         ],
       },
@@ -100,7 +100,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Where Should You Look for NAS Hardware to Buy Today?',
         content: [
           '<strong>This article tracks where the NAS category stands on local AI, not which box to buy right now — for current hardware recommendations, specs, and RAID setup guidance, see PromptQuorum\'s existing buying guides: <a href="/power-local-llm/best-nas-storage-local-ai-models-2026">Best NAS and Storage for Local AI Models</a> and <a href="/local-llms/best-nas-storage-local-llm">Best NAS and Storage for Local LLMs</a>.</strong>',
-          'Specific vendor models and prices in the NAS market age quickly, which is exactly why those two guides exist as living buying references rather than being folded into this piece. If you\'re deciding what to purchase for model storage, RAID redundancy, or backup strategy, start there; treat this article as context for how the category is evolving around whatever hardware you buy. This piece also pairs with Part 6, <a href="/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing">hybrid local-cloud routing</a>, for setups that want the NAS memory layer to stay local while occasionally routing heavier inference to the cloud.',
+          'Specific vendor models and prices in the NAS market age quickly, which is exactly why those two guides exist as living buying references rather than being folded into this piece. If you\'re deciding what to purchase for model storage, RAID redundancy, or backup strategy, start there; treat this article as context for how the category is evolving around whatever hardware you buy. This piece also pairs with Part 6, <a href="/prompt-bites/local-ai-trend-hybrid-local-cloud-routing">hybrid local-cloud routing</a>, for setups that want the NAS memory layer to stay local while occasionally routing heavier inference to the cloud.',
         ],
       },
       faq: {
@@ -167,9 +167,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
-      'local-ai-trend-2027-frontier-desktop-ai',
-      'local-ai-trend-2027-hybrid-local-cloud-routing',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-frontier-desktop-ai',
+      'local-ai-trend-hybrid-local-cloud-routing',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -209,7 +209,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'nas-category-shift',
         title: 'Wie weit ist die NAS-Kategorie Richtung lokale KI gekommen?',
         content: [
-          '<strong>Die NAS-Kategorie bewegt sich in Richtung lokaler KI, aber ungleichmäßig: Manche Hersteller liefern einen Assistenten, manche einen GPU-Server, und die ständig laufende Indexierungsebene ist noch in der Beta.</strong> Die Idee hinter diesem Trend: Ein Gerät, das ohnehin rund um die Uhr für Backup und Dateifreigabe läuft, ist der naheliegende Ort, um eine private KI-Wissensbasis aktuell zu halten. Dies ist Teil 7 von 10 der Local-AI-Trends-2027-Serie von PromptQuorum. Er hängt mit Teil 8 zusammen, <a href="/de/prompt-bites/local-ai-trend-2027-local-agentic-ai">lokale agentische KI</a>, die eine Gedächtnisquelle braucht, die ein Agent zwischen Sitzungen abfragen kann, und mit Teil 4, <a href="/de/prompt-bites/local-ai-trend-2027-private-rag">privates RAG</a>, das einen kontinuierlich aktualisierten Index zum Abrufen braucht.',
+          '<strong>Die NAS-Kategorie bewegt sich in Richtung lokaler KI, aber ungleichmäßig: Manche Hersteller liefern einen Assistenten, manche einen GPU-Server, und die ständig laufende Indexierungsebene ist noch in der Beta.</strong> Die Idee hinter diesem Trend: Ein Gerät, das ohnehin rund um die Uhr für Backup und Dateifreigabe läuft, ist der naheliegende Ort, um eine private KI-Wissensbasis aktuell zu halten. Dies ist Teil 7 von 10 der Local-AI-Trends-2027-Serie von PromptQuorum. Er hängt mit Teil 8 zusammen, <a href="/de/prompt-bites/local-ai-trend-local-agentic-ai">lokale agentische KI</a>, die eine Gedächtnisquelle braucht, die ein Agent zwischen Sitzungen abfragen kann, und mit Teil 4, <a href="/de/prompt-bites/local-ai-trend-2027-private-rag">privates RAG</a>, das einen kontinuierlich aktualisierten Index zum Abrufen braucht.',
           'Prognose von PromptQuorum, keine Herstellerzusage: dass NAS-Geräte eigene NPU-Reserven und eine stabile Softwareebene erhalten, die Dateien standardmäßig kontinuierlich indexiert.',
         ],
       },
@@ -229,7 +229,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Wie sieht eine ständig aktive KI-Gedächtnisebene aus, und wie nah sind wir daran?',
         content: [
           '<strong>In diesem Modell betreibt das NAS einen schlanken Hintergrunddienst, der neue und geänderte Dateien kontinuierlich in einen privaten Vektorindex einbettet, sodass ein lokales LLM stets eine aktuelle Wissensbasis abfragen kann, ohne dass eine separate Maschine läuft, um diesen Index aufzubauen.</strong> Einen RAG-Index aktuell zu halten bedeutet meist, dass bei jeder Dateiänderung ein Skript oder Dienst auf einer Workstation oder einem dedizierten Server läuft; auf einem NAS läuft diese Aufgabe auf Hardware, die ohnehin rund um die Uhr eingeschaltet ist — die zusätzlichen Kosten liegen also vor allem in der Software.',
-          'Synologys Beta der KI-Suche in Drive ist bisher der deutlichste Schritt in diese Richtung, weil sie Embedding-Modelle auf dem Gerät für die Suche nutzt. Der Assistent von UGREEN wurde dagegen ohne Vorab-Durchsuchen von Verzeichnissen im Hintergrund getestet. Das stützt die beiden oben genannten Serientrends: Ein Agent nach dem Muster aus Teil 8 (<a href="/de/prompt-bites/local-ai-trend-2027-local-agentic-ai">lokale agentische KI</a>) erhält ein Langzeitgedächtnis, das er über Sitzungen hinweg abfragen kann, ein Setup nach dem Muster aus Teil 4 (<a href="/de/prompt-bites/local-ai-trend-2027-private-rag">privates RAG</a>) erhält einen Retrieval-Index, der aktuell bleibt, und Teil 9, <a href="/de/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">Datenhoheit und Compliance</a>, profitiert, solange Indexierung und Modell lokal laufen und keine Cloud-Option eingeschaltet ist. QNAP beschreibt eine automatische Hintergrund-Indexierung auf seinen Business-NAS mit GPU, eine Herstellerangabe, für die wir keine unabhängige Bestätigung gefunden haben.',
+          'Synologys Beta der KI-Suche in Drive ist bisher der deutlichste Schritt in diese Richtung, weil sie Embedding-Modelle auf dem Gerät für die Suche nutzt. Der Assistent von UGREEN wurde dagegen ohne Vorab-Durchsuchen von Verzeichnissen im Hintergrund getestet. Das stützt die beiden oben genannten Serientrends: Ein Agent nach dem Muster aus Teil 8 (<a href="/de/prompt-bites/local-ai-trend-local-agentic-ai">lokale agentische KI</a>) erhält ein Langzeitgedächtnis, das er über Sitzungen hinweg abfragen kann, ein Setup nach dem Muster aus Teil 4 (<a href="/de/prompt-bites/local-ai-trend-2027-private-rag">privates RAG</a>) erhält einen Retrieval-Index, der aktuell bleibt, und Teil 9, <a href="/de/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">Datenhoheit und Compliance</a>, profitiert, solange Indexierung und Modell lokal laufen und keine Cloud-Option eingeschaltet ist. QNAP beschreibt eine automatische Hintergrund-Indexierung auf seinen Business-NAS mit GPU, eine Herstellerangabe, für die wir keine unabhängige Bestätigung gefunden haben.',
           'Der Kompromiss ist zusätzliche Last auf dem NAS selbst — Hintergrund-Embedding-Jobs konkurrieren mit Dateiauslieferung und Backup um CPU-, GPU- oder NPU-Zyklen. Synologys Beta setzt ein Modell mit GPU voraus, und QNAPs Ansatz ergänzt eine dedizierte GPU, was darauf hindeutet, dass Allzweck-CPUs in NAS-Geräten allein noch nicht ausreichen.',
         ],
       },
@@ -246,7 +246,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Wo finden Sie heute die richtige NAS-Hardware zum Kaufen?',
         content: [
           '<strong>Dieser Artikel zeigt, wo die NAS-Kategorie bei lokaler KI steht, nicht welche Box Sie jetzt kaufen sollten — aktuelle Hardware-Empfehlungen, Spezifikationen und RAID-Einrichtung finden Sie in den bestehenden Kaufratgebern von PromptQuorum: <a href="/de/power-local-llm/best-nas-storage-local-ai-models-2026">NAS und Speicher für lokale KI-Modelle 2026: Kaufberatung</a> und <a href="/de/local-llms/best-nas-storage-local-llm">Bestes NAS und Speicher für lokale KI-Modelle</a>.</strong>',
-          'Konkrete Herstellermodelle und Preise im NAS-Markt veralten schnell — genau deshalb existieren diese beiden Ratgeber als lebende Kaufreferenzen und wurden nicht in diesen Artikel eingearbeitet. Wenn Sie entscheiden müssen, was Sie für Modellspeicher, RAID-Redundanz oder Backup-Strategie kaufen, beginnen Sie dort; betrachten Sie diesen Artikel als Kontext dafür, wie sich die Kategorie um die Hardware herum entwickelt, die Sie kaufen. Dieser Beitrag passt auch zu Teil 6, <a href="/de/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing">hybridem Lokal-Cloud-Routing</a>, für Setups, bei denen die NAS-Gedächtnisebene lokal bleiben soll, während gelegentlich schwerere Inferenz in die Cloud ausgelagert wird.',
+          'Konkrete Herstellermodelle und Preise im NAS-Markt veralten schnell — genau deshalb existieren diese beiden Ratgeber als lebende Kaufreferenzen und wurden nicht in diesen Artikel eingearbeitet. Wenn Sie entscheiden müssen, was Sie für Modellspeicher, RAID-Redundanz oder Backup-Strategie kaufen, beginnen Sie dort; betrachten Sie diesen Artikel als Kontext dafür, wie sich die Kategorie um die Hardware herum entwickelt, die Sie kaufen. Dieser Beitrag passt auch zu Teil 6, <a href="/de/prompt-bites/local-ai-trend-hybrid-local-cloud-routing">hybridem Lokal-Cloud-Routing</a>, für Setups, bei denen die NAS-Gedächtnisebene lokal bleiben soll, während gelegentlich schwerere Inferenz in die Cloud ausgelagert wird.',
         ],
       },
       faq: {
@@ -317,9 +317,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
-      'local-ai-trend-2027-frontier-desktop-ai',
-      'local-ai-trend-2027-hybrid-local-cloud-routing',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-frontier-desktop-ai',
+      'local-ai-trend-hybrid-local-cloud-routing',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'nas-category-shift',
         title: 'Jusqu\'où la catégorie NAS a-t-elle avancé vers l\'IA locale ?',
         content: [
-          '<strong>La catégorie NAS avance vers l\'IA locale, mais de façon inégale : certains fabricants livrent un assistant, d\'autres un serveur GPU, et la couche d\'indexation permanente est encore en bêta.</strong> L\'idée de cette tendance : un appareil déjà allumé en permanence pour la sauvegarde et le partage de fichiers est l\'endroit naturel pour garder à jour une base de connaissances IA privée. Voici la partie 7 sur 10 de la série Local AI Trends 2027 de PromptQuorum. Elle se relie à la partie 8, l\'<a href="/fr/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agentique locale</a>, qui a besoin d\'une source de mémoire qu\'un agent peut interroger entre les sessions, et à la partie 4, le <a href="/fr/prompt-bites/local-ai-trend-2027-private-rag">RAG privé</a>, qui a besoin d\'un index mis à jour en continu.',
+          '<strong>La catégorie NAS avance vers l\'IA locale, mais de façon inégale : certains fabricants livrent un assistant, d\'autres un serveur GPU, et la couche d\'indexation permanente est encore en bêta.</strong> L\'idée de cette tendance : un appareil déjà allumé en permanence pour la sauvegarde et le partage de fichiers est l\'endroit naturel pour garder à jour une base de connaissances IA privée. Voici la partie 7 sur 10 de la série Local AI Trends 2027 de PromptQuorum. Elle se relie à la partie 8, l\'<a href="/fr/prompt-bites/local-ai-trend-local-agentic-ai">IA agentique locale</a>, qui a besoin d\'une source de mémoire qu\'un agent peut interroger entre les sessions, et à la partie 4, le <a href="/fr/prompt-bites/local-ai-trend-2027-private-rag">RAG privé</a>, qui a besoin d\'un index mis à jour en continu.',
           'Prévision de PromptQuorum, et non un engagement des fabricants : que les NAS reçoivent une marge NPU dédiée et une couche logicielle stable qui indexe les fichiers en continu par défaut.',
         ],
       },
@@ -378,7 +378,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'À quoi ressemble une couche de mémoire IA permanente, et en sommes-nous proches ?',
         content: [
           '<strong>Dans ce modèle, le NAS exécute un service léger en arrière-plan qui intègre en continu les fichiers nouveaux et modifiés dans un index vectoriel privé, de sorte qu\'un LLM local dispose toujours d\'une base de connaissances à jour à interroger, sans qu\'une machine distincte reste allumée pour construire cet index.</strong> Garder un index RAG à jour suppose en général un script ou un service tournant sur un poste de travail ou un serveur dédié à chaque modification de fichiers ; sur un NAS, cette tâche s\'exécute sur un matériel déjà allumé en permanence, donc le coût supplémentaire est surtout logiciel.',
-          'La bêta de la recherche IA de Synology Drive est pour l\'instant le pas le plus net dans cette direction, car elle utilise des modèles d\'embedding sur l\'appareil pour alimenter la recherche. L\'assistant d\'UGREEN, lui, a été testé sans exploration préalable des dossiers en arrière-plan. Cela soutient les deux tendances de la série citées plus haut : un agent suivant le schéma de la partie 8 (<a href="/fr/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agentique locale</a>) obtient une mémoire à long terme interrogeable d\'une session à l\'autre, une configuration suivant le schéma de la partie 4 (<a href="/fr/prompt-bites/local-ai-trend-2027-private-rag">RAG privé</a>) obtient un index de recherche qui reste à jour, et la partie 9, <a href="/fr/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">souveraineté des données et conformité</a>, y gagne tant que l\'indexation et le modèle s\'exécutent localement et qu\'aucune option cloud n\'est activée. QNAP décrit une indexation automatique en arrière-plan sur ses NAS professionnels avec GPU, une affirmation du fabricant pour laquelle nous n\'avons trouvé aucune confirmation indépendante.',
+          'La bêta de la recherche IA de Synology Drive est pour l\'instant le pas le plus net dans cette direction, car elle utilise des modèles d\'embedding sur l\'appareil pour alimenter la recherche. L\'assistant d\'UGREEN, lui, a été testé sans exploration préalable des dossiers en arrière-plan. Cela soutient les deux tendances de la série citées plus haut : un agent suivant le schéma de la partie 8 (<a href="/fr/prompt-bites/local-ai-trend-local-agentic-ai">IA agentique locale</a>) obtient une mémoire à long terme interrogeable d\'une session à l\'autre, une configuration suivant le schéma de la partie 4 (<a href="/fr/prompt-bites/local-ai-trend-2027-private-rag">RAG privé</a>) obtient un index de recherche qui reste à jour, et la partie 9, <a href="/fr/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">souveraineté des données et conformité</a>, y gagne tant que l\'indexation et le modèle s\'exécutent localement et qu\'aucune option cloud n\'est activée. QNAP décrit une indexation automatique en arrière-plan sur ses NAS professionnels avec GPU, une affirmation du fabricant pour laquelle nous n\'avons trouvé aucune confirmation indépendante.',
           'Le compromis est une charge supplémentaire sur le NAS lui-même — les tâches d\'embedding en arrière-plan se disputent les cycles de CPU, de GPU ou de NPU avec le service de fichiers et la sauvegarde. La bêta de Synology exige un modèle équipé d\'un GPU, et l\'approche de QNAP ajoute un GPU dédié, ce qui laisse penser que les CPU généralistes des NAS ne suffisent pas encore à eux seuls.',
         ],
       },
@@ -395,7 +395,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Où trouver le matériel NAS à acheter aujourd\'hui ?',
         content: [
           '<strong>Cet article fait le point sur la catégorie NAS face à l\'IA locale, pas sur le boîtier à acheter maintenant — pour les recommandations matérielles actuelles, les spécifications et la configuration RAID, consultez les guides d\'achat existants de PromptQuorum : <a href="/fr/power-local-llm/best-nas-storage-local-ai-models-2026">Best NAS and Storage for Local AI Models</a> et <a href="/fr/local-llms/best-nas-storage-local-llm">Best NAS and Storage for Local LLMs</a>.</strong>',
-          'Les modèles et les prix des fabricants sur le marché des NAS vieillissent vite — c\'est précisément pourquoi ces deux guides existent comme références d\'achat vivantes plutôt que d\'être intégrés ici. Si vous devez choisir ce que vous achetez pour le stockage de modèles, la redondance RAID ou la stratégie de sauvegarde, commencez par là ; considérez cet article comme le contexte de l\'évolution de la catégorie autour du matériel que vous achetez. Cet article se combine aussi avec la partie 6, le <a href="/fr/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing">routage hybride local-cloud</a>, pour les configurations où la couche de mémoire du NAS reste locale tout en envoyant parfois les inférences plus lourdes vers le cloud.',
+          'Les modèles et les prix des fabricants sur le marché des NAS vieillissent vite — c\'est précisément pourquoi ces deux guides existent comme références d\'achat vivantes plutôt que d\'être intégrés ici. Si vous devez choisir ce que vous achetez pour le stockage de modèles, la redondance RAID ou la stratégie de sauvegarde, commencez par là ; considérez cet article comme le contexte de l\'évolution de la catégorie autour du matériel que vous achetez. Cet article se combine aussi avec la partie 6, le <a href="/fr/prompt-bites/local-ai-trend-hybrid-local-cloud-routing">routage hybride local-cloud</a>, pour les configurations où la couche de mémoire du NAS reste locale tout en envoyant parfois les inférences plus lourdes vers le cloud.',
         ],
       },
       faq: {
@@ -462,9 +462,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
-      'local-ai-trend-2027-frontier-desktop-ai',
-      'local-ai-trend-2027-hybrid-local-cloud-routing',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-frontier-desktop-ai',
+      'local-ai-trend-hybrid-local-cloud-routing',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -504,7 +504,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'nas-category-shift',
         title: 'NASカテゴリはローカルAIにどこまで近づいたのですか?',
         content: [
-          '<strong>NASカテゴリはローカルAIへ向かっていますが、進み方にはばらつきがあります。アシスタントを出荷するメーカー、GPUサーバーを出荷するメーカーがあり、常時稼働のインデックス層はまだベータ段階です。</strong>このトレンドの考え方は、バックアップやファイル共有のためにすでに24時間稼働しているデバイスが、プライベートAI知識ベースを最新に保つ場所として自然だというものです。これはPromptQuorumのLocal AI Trends 2027シリーズ全10回の第7回です。エージェントがセッション間で参照できるメモリ源を必要とする第8回の<a href="/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai">ローカルエージェント型AI</a>と、継続的に更新される検索用インデックスを必要とする第4回の<a href="/ja/prompt-bites/local-ai-trend-2027-private-rag">プライベートRAG</a>につながっています。',
+          '<strong>NASカテゴリはローカルAIへ向かっていますが、進み方にはばらつきがあります。アシスタントを出荷するメーカー、GPUサーバーを出荷するメーカーがあり、常時稼働のインデックス層はまだベータ段階です。</strong>このトレンドの考え方は、バックアップやファイル共有のためにすでに24時間稼働しているデバイスが、プライベートAI知識ベースを最新に保つ場所として自然だというものです。これはPromptQuorumのLocal AI Trends 2027シリーズ全10回の第7回です。エージェントがセッション間で参照できるメモリ源を必要とする第8回の<a href="/ja/prompt-bites/local-ai-trend-local-agentic-ai">ローカルエージェント型AI</a>と、継続的に更新される検索用インデックスを必要とする第4回の<a href="/ja/prompt-bites/local-ai-trend-2027-private-rag">プライベートRAG</a>につながっています。',
           'PromptQuorumの予測(メーカーの約束ではありません)は、NASに専用のNPU余力と、ファイルを標準で継続的にインデックス化する安定したソフトウェア層が備わるというものです。',
         ],
       },
@@ -524,7 +524,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '常時稼働のAIメモリ層とはどのようなもので、どこまで近づいていますか?',
         content: [
           '<strong>このモデルでは、NASが軽量なバックグラウンドサービスを動かし、新規・変更されたファイルをプライベートなベクトルインデックスに継続的に埋め込むことで、ローカルLLMが常に最新の知識ベースを参照でき、インデックス構築のために別のマシンを稼働させ続ける必要がなくなります。</strong>RAGインデックスを最新に保つには、通常、ファイルが変わるたびにワークステーションや専用サーバーでスクリプトやサービスを動かす必要があります。NASなら、すでに24時間稼働しているハードウェア上で実行できるため、追加コストは主にソフトウェアです。',
-          'SynologyのDrive向けAI検索ベータは、これまでのところこの方向への最も明確な一歩です。検索のためにデバイス上の埋め込みモデルを使うからです。一方、UGREENのアシスタントは、ディレクトリのバックグラウンド先行クロールなしでレビューされています。これは上記の2つのシリーズトレンドを裏付けます。第8回の<a href="/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai">ローカルエージェント型AI</a>のパターンに沿うエージェントはセッションをまたいで参照できる長期記憶を得られ、第4回の<a href="/ja/prompt-bites/local-ai-trend-2027-private-rag">プライベートRAG</a>のパターンに沿う構成は最新に保たれる検索インデックスを得られます。第9回の<a href="/ja/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">データ主権とコンプライアンス</a>にも、インデックス作成とモデルの両方をローカルで実行し、クラウドのオプションを有効にしない限り利点があります。QNAPはGPU搭載の法人向けNASでの自動バックグラウンド・インデックス作成を説明していますが、これはメーカーの主張で、独立した確認は見つかりませんでした。',
+          'SynologyのDrive向けAI検索ベータは、これまでのところこの方向への最も明確な一歩です。検索のためにデバイス上の埋め込みモデルを使うからです。一方、UGREENのアシスタントは、ディレクトリのバックグラウンド先行クロールなしでレビューされています。これは上記の2つのシリーズトレンドを裏付けます。第8回の<a href="/ja/prompt-bites/local-ai-trend-local-agentic-ai">ローカルエージェント型AI</a>のパターンに沿うエージェントはセッションをまたいで参照できる長期記憶を得られ、第4回の<a href="/ja/prompt-bites/local-ai-trend-2027-private-rag">プライベートRAG</a>のパターンに沿う構成は最新に保たれる検索インデックスを得られます。第9回の<a href="/ja/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">データ主権とコンプライアンス</a>にも、インデックス作成とモデルの両方をローカルで実行し、クラウドのオプションを有効にしない限り利点があります。QNAPはGPU搭載の法人向けNASでの自動バックグラウンド・インデックス作成を説明していますが、これはメーカーの主張で、独立した確認は見つかりませんでした。',
           'トレードオフは、NAS自体への負荷が増えることです。バックグラウンドの埋め込みジョブは、ファイル配信やバックアップとCPU、GPU、NPUのサイクルを奪い合います。SynologyのベータはGPU搭載モデルを必要とし、QNAPのアプローチは専用GPUを追加します。これは、汎用のNAS用CPUだけではまだ足りないことを示唆しています。',
         ],
       },
@@ -542,7 +542,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '今購入するNASハードウェアはどこで探せばよいですか?',
         content: [
           '<strong>この記事はNASカテゴリのローカルAIに関する現状を扱うもので、今どの機種を買うべきかは扱いません。最新のハードウェア推奨、仕様、RAID構成については、PromptQuorumの既存の購入ガイドを参照してください:<a href="/ja/power-local-llm/best-nas-storage-local-ai-models-2026">ローカルAIモデル向けのNASとストレージ 2026：購入ガイド</a>と<a href="/ja/local-llms/best-nas-storage-local-llm">ローカルAIモデル向けベストNASとストレージ</a>。</strong>',
-          'NAS市場のメーカー別モデルや価格は急速に古くなります。そのため、この2つのガイドは本記事に組み込まず、常に更新される購入リファレンスとして存在しています。モデル保存、RAID冗長化、バックアップ戦略のために何を購入するか決める場合は、まずそちらを参照してください。この記事は、購入するハードウェアを取り巻くカテゴリの進化を把握するための背景情報としてお使いください。この記事は、NASのメモリ層をローカルに保ちつつ、重い推論をときどきクラウドへ振り分けたい構成向けの第6回<a href="/ja/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing">ハイブリッド・ローカルクラウドルーティング</a>とも組み合わせて読めます。',
+          'NAS市場のメーカー別モデルや価格は急速に古くなります。そのため、この2つのガイドは本記事に組み込まず、常に更新される購入リファレンスとして存在しています。モデル保存、RAID冗長化、バックアップ戦略のために何を購入するか決める場合は、まずそちらを参照してください。この記事は、購入するハードウェアを取り巻くカテゴリの進化を把握するための背景情報としてお使いください。この記事は、NASのメモリ層をローカルに保ちつつ、重い推論をときどきクラウドへ振り分けたい構成向けの第6回<a href="/ja/prompt-bites/local-ai-trend-hybrid-local-cloud-routing">ハイブリッド・ローカルクラウドルーティング</a>とも組み合わせて読めます。',
         ],
       },
       faq: {
@@ -609,9 +609,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
-      'local-ai-trend-2027-frontier-desktop-ai',
-      'local-ai-trend-2027-hybrid-local-cloud-routing',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-frontier-desktop-ai',
+      'local-ai-trend-hybrid-local-cloud-routing',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -651,7 +651,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'nas-category-shift',
         title: 'NAS品类在本地AI方向上走了多远?',
         content: [
-          '<strong>NAS品类正在朝本地AI方向发展,但进展并不均衡:有的厂商提供助手,有的提供GPU服务器,而常驻运行的索引层仍处于测试阶段。</strong>这一趋势的思路是:一台为了备份和文件共享而本来就全天运行的设备,是保持私有AI知识库最新的天然场所。这是PromptQuorum“本地AI趋势2027”系列(共10篇)的第7篇。它与第8篇<a href="/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai">本地智能体AI</a>相关联,后者需要一个智能体可在会话之间查询的记忆来源;也与第4篇<a href="/zh/prompt-bites/local-ai-trend-2027-private-rag">私有RAG</a>相关联,后者需要持续更新的检索索引。',
+          '<strong>NAS品类正在朝本地AI方向发展,但进展并不均衡:有的厂商提供助手,有的提供GPU服务器,而常驻运行的索引层仍处于测试阶段。</strong>这一趋势的思路是:一台为了备份和文件共享而本来就全天运行的设备,是保持私有AI知识库最新的天然场所。这是PromptQuorum“本地AI趋势2027”系列(共10篇)的第7篇。它与第8篇<a href="/zh/prompt-bites/local-ai-trend-local-agentic-ai">本地智能体AI</a>相关联,后者需要一个智能体可在会话之间查询的记忆来源;也与第4篇<a href="/zh/prompt-bites/local-ai-trend-2027-private-rag">私有RAG</a>相关联,后者需要持续更新的检索索引。',
           '以下是PromptQuorum的预测，并非厂商承诺:NAS将获得专用的NPU余量,以及默认持续为文件建立索引的稳定软件层。',
         ],
       },
@@ -670,7 +670,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '常驻运行的AI记忆层是什么样子,我们离它有多近?',
         content: [
           '<strong>在这一模型中,NAS运行一个轻量的后台服务,持续把新增和修改的文件嵌入到私有向量索引中,使本地LLM始终有最新的知识库可查询,而无需另一台机器保持开机来构建索引。</strong>要让RAG索引保持最新,通常意味着每当文件变化时都要在工作站或专用服务器上运行脚本或服务;而在NAS上,这项任务运行在本来就全天开机的硬件上,因此额外成本主要在软件。',
-          'Synology的Drive AI搜索测试版是迄今朝这个方向迈出的最明确一步,因为它用设备上的嵌入模型来支持搜索。相比之下,UGREEN的助手在评测中没有后台预先抓取目录的功能。这支持了上文提到的两个系列趋势:遵循第8篇<a href="/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai">本地智能体AI</a>模式的智能体可获得跨会话查询的长期记忆;遵循第4篇<a href="/zh/prompt-bites/local-ai-trend-2027-private-rag">私有RAG</a>模式的方案可获得始终保持最新的检索索引;第9篇<a href="/zh/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">数据主权与合规</a>也因此受益,前提是索引和模型都在本地运行，且未开启任何云端选项。QNAP称其配备GPU的商用NAS可自动进行后台索引，这是厂商说法，我们未找到独立证实。',
+          'Synology的Drive AI搜索测试版是迄今朝这个方向迈出的最明确一步,因为它用设备上的嵌入模型来支持搜索。相比之下,UGREEN的助手在评测中没有后台预先抓取目录的功能。这支持了上文提到的两个系列趋势:遵循第8篇<a href="/zh/prompt-bites/local-ai-trend-local-agentic-ai">本地智能体AI</a>模式的智能体可获得跨会话查询的长期记忆;遵循第4篇<a href="/zh/prompt-bites/local-ai-trend-2027-private-rag">私有RAG</a>模式的方案可获得始终保持最新的检索索引;第9篇<a href="/zh/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">数据主权与合规</a>也因此受益,前提是索引和模型都在本地运行，且未开启任何云端选项。QNAP称其配备GPU的商用NAS可自动进行后台索引，这是厂商说法，我们未找到独立证实。',
           '代价是NAS自身负载增加——后台嵌入任务要与文件服务和备份争抢CPU、GPU或NPU周期。Synology的测试版需要配备GPU的型号,QNAP的方案则增加了独立GPU,这表明通用NAS处理器单靠自身还不够。',
         ],
       },
@@ -687,7 +687,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '今天应该去哪里找NAS硬件来购买?',
         content: [
           '<strong>本文跟踪的是NAS品类在本地AI方面的现状,而不是现在该买哪一台——有关当前的硬件推荐、规格和RAID设置,请参阅PromptQuorum现有的选购指南:<a href="/zh/power-local-llm/best-nas-storage-local-ai-models-2026">Best NAS and Storage for Local AI Models</a>和<a href="/zh/local-llms/best-nas-storage-local-llm">Best NAS and Storage for Local LLMs</a>。</strong>',
-          'NAS市场中具体的厂商型号和价格过时很快,这正是这两篇指南作为持续更新的选购参考而存在、没有并入本文的原因。如果你要决定为模型存储、RAID冗余或备份策略购买什么,请先看那里;把本文当作你所购买硬件周围品类如何演进的背景即可。本文还可与第6篇<a href="/zh/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing">本地与云端混合路由</a>搭配阅读,适合希望让NAS记忆层留在本地、同时偶尔把较重的推理交给云端的方案。',
+          'NAS市场中具体的厂商型号和价格过时很快,这正是这两篇指南作为持续更新的选购参考而存在、没有并入本文的原因。如果你要决定为模型存储、RAID冗余或备份策略购买什么,请先看那里;把本文当作你所购买硬件周围品类如何演进的背景即可。本文还可与第6篇<a href="/zh/prompt-bites/local-ai-trend-hybrid-local-cloud-routing">本地与云端混合路由</a>搭配阅读,适合希望让NAS记忆层留在本地、同时偶尔把较重的推理交给云端的方案。',
         ],
       },
       faq: {
@@ -754,9 +754,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
-      'local-ai-trend-2027-frontier-desktop-ai',
-      'local-ai-trend-2027-hybrid-local-cloud-routing',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-frontier-desktop-ai',
+      'local-ai-trend-hybrid-local-cloud-routing',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -796,7 +796,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'nas-category-shift',
         title: '¿Hasta dónde ha avanzado la categoría NAS hacia la IA local?',
         content: [
-          '<strong>La categoría NAS avanza hacia la IA local, pero de forma desigual: unos fabricantes entregan un asistente, otros un servidor con GPU, y la capa de indexación siempre activa sigue en beta.</strong> La idea detrás de esta tendencia es que un dispositivo que ya funciona las 24 horas para copias de seguridad y uso compartido de archivos es el lugar natural para mantener al día una base de conocimiento de IA privada. Esta es la parte 7 de 10 de la serie Local AI Trends 2027 de PromptQuorum. Se conecta con la parte 8, <a href="/es/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agéntica local</a>, que necesita una fuente de memoria que un agente pueda consultar entre sesiones, y con la parte 4, <a href="/es/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>, que necesita un índice actualizado de forma continua del que recuperar información.',
+          '<strong>La categoría NAS avanza hacia la IA local, pero de forma desigual: unos fabricantes entregan un asistente, otros un servidor con GPU, y la capa de indexación siempre activa sigue en beta.</strong> La idea detrás de esta tendencia es que un dispositivo que ya funciona las 24 horas para copias de seguridad y uso compartido de archivos es el lugar natural para mantener al día una base de conocimiento de IA privada. Esta es la parte 7 de 10 de la serie Local AI Trends 2027 de PromptQuorum. Se conecta con la parte 8, <a href="/es/prompt-bites/local-ai-trend-local-agentic-ai">IA agéntica local</a>, que necesita una fuente de memoria que un agente pueda consultar entre sesiones, y con la parte 4, <a href="/es/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>, que necesita un índice actualizado de forma continua del que recuperar información.',
           'Previsión de PromptQuorum, no un compromiso de los fabricantes: los NAS recibirán margen de NPU dedicado y una capa de software estable que indexará los archivos de forma continua por defecto.',
         ],
       },
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '¿Cómo es una capa de memoria de IA siempre activa y cuánto falta?',
         content: [
           '<strong>En este modelo, el NAS ejecuta un servicio ligero en segundo plano que incorpora de forma continua los archivos nuevos y modificados a un índice vectorial privado, de modo que un LLM local siempre dispone de una base de conocimiento actualizada sin que otra máquina permanezca encendida para construir ese índice.</strong> Mantener al día un índice RAG suele implicar un script o servicio en una estación de trabajo o un servidor dedicado cada vez que cambian los archivos; en un NAS, esa tarea se ejecuta en hardware que ya está encendido las 24 horas, así que el coste adicional es sobre todo de software.',
-          'La beta de búsqueda con IA de Synology Drive es hasta ahora el paso más claro en esta dirección, porque usa modelos de embeddings en el propio equipo para la búsqueda. El asistente de UGREEN, en cambio, se analizó sin rastreo previo de carpetas en segundo plano. Esto respalda las dos tendencias de la serie mencionadas arriba: un agente que sigue el patrón de la parte 8 (<a href="/es/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agéntica local</a>) obtiene memoria a largo plazo que puede consultar entre sesiones, una configuración que sigue el patrón de la parte 4 (<a href="/es/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>) obtiene un índice de recuperación que se mantiene actualizado, y la parte 9, <a href="/es/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberanía de datos y cumplimiento normativo</a>, se beneficia siempre que la indexación y el modelo se ejecuten en local y no haya ninguna opción en la nube activada. QNAP describe indexación automática en segundo plano en sus NAS empresariales con GPU, una afirmación del fabricante para la que no encontramos confirmación independiente.',
+          'La beta de búsqueda con IA de Synology Drive es hasta ahora el paso más claro en esta dirección, porque usa modelos de embeddings en el propio equipo para la búsqueda. El asistente de UGREEN, en cambio, se analizó sin rastreo previo de carpetas en segundo plano. Esto respalda las dos tendencias de la serie mencionadas arriba: un agente que sigue el patrón de la parte 8 (<a href="/es/prompt-bites/local-ai-trend-local-agentic-ai">IA agéntica local</a>) obtiene memoria a largo plazo que puede consultar entre sesiones, una configuración que sigue el patrón de la parte 4 (<a href="/es/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>) obtiene un índice de recuperación que se mantiene actualizado, y la parte 9, <a href="/es/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberanía de datos y cumplimiento normativo</a>, se beneficia siempre que la indexación y el modelo se ejecuten en local y no haya ninguna opción en la nube activada. QNAP describe indexación automática en segundo plano en sus NAS empresariales con GPU, una afirmación del fabricante para la que no encontramos confirmación independiente.',
           'La contrapartida es una carga adicional en el propio NAS: las tareas de embeddings en segundo plano compiten con el servicio de archivos y las copias de seguridad por ciclos de CPU, GPU o NPU. La beta de Synology requiere un modelo con GPU, y el enfoque de QNAP añade una GPU dedicada, lo que sugiere que las CPU de uso general de los NAS aún no bastan por sí solas.',
         ],
       },
@@ -832,7 +832,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '¿Dónde buscar hardware NAS para comprar hoy?',
         content: [
           '<strong>Este artículo sigue el estado de la categoría NAS en IA local, no qué equipo comprar ahora — para recomendaciones de hardware actuales, especificaciones y configuración RAID, consulta las guías de compra existentes de PromptQuorum: <a href="/es/power-local-llm/best-nas-storage-local-ai-models-2026">Best NAS and Storage for Local AI Models</a> y <a href="/es/local-llms/best-nas-storage-local-llm">Best NAS and Storage for Local LLMs</a>.</strong>',
-          'Los modelos y precios concretos de los fabricantes en el mercado de NAS envejecen rápido, y por eso esas dos guías existen como referencias de compra vivas en lugar de integrarse en este artículo. Si estás decidiendo qué comprar para almacenar modelos, redundancia RAID o estrategia de copias de seguridad, empieza por ahí; considera este artículo como contexto de cómo evoluciona la categoría en torno al hardware que compres. Este texto también se combina con la parte 6, <a href="/es/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing">enrutamiento híbrido local-nube</a>, para configuraciones que quieren que la capa de memoria del NAS siga siendo local y que a veces envían la inferencia más pesada a la nube.',
+          'Los modelos y precios concretos de los fabricantes en el mercado de NAS envejecen rápido, y por eso esas dos guías existen como referencias de compra vivas en lugar de integrarse en este artículo. Si estás decidiendo qué comprar para almacenar modelos, redundancia RAID o estrategia de copias de seguridad, empieza por ahí; considera este artículo como contexto de cómo evoluciona la categoría en torno al hardware que compres. Este texto también se combina con la parte 6, <a href="/es/prompt-bites/local-ai-trend-hybrid-local-cloud-routing">enrutamiento híbrido local-nube</a>, para configuraciones que quieren que la capa de memoria del NAS siga siendo local y que a veces envían la inferencia más pesada a la nube.',
         ],
       },
       faq: {
@@ -899,9 +899,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
-      'local-ai-trend-2027-frontier-desktop-ai',
-      'local-ai-trend-2027-hybrid-local-cloud-routing',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-frontier-desktop-ai',
+      'local-ai-trend-hybrid-local-cloud-routing',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -941,7 +941,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'nas-category-shift',
         title: 'Até onde a categoria NAS avançou rumo à IA local?',
         content: [
-          '<strong>A categoria NAS avança rumo à IA local, mas de forma desigual: alguns fabricantes entregam um assistente, outros um servidor com GPU, e a camada de indexação sempre ativa ainda está em beta.</strong> A ideia por trás dessa tendência é que um dispositivo que já fica ligado o dia todo para backup e compartilhamento de arquivos é o lugar natural para manter atualizada uma base de conhecimento de IA privada. Esta é a parte 7 de 10 da série Local AI Trends 2027 da PromptQuorum. Ela se conecta à parte 8, <a href="/pt/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agêntica local</a>, que precisa de uma fonte de memória que um agente possa consultar entre sessões, e à parte 4, <a href="/pt/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>, que precisa de um índice atualizado continuamente para recuperar informações.',
+          '<strong>A categoria NAS avança rumo à IA local, mas de forma desigual: alguns fabricantes entregam um assistente, outros um servidor com GPU, e a camada de indexação sempre ativa ainda está em beta.</strong> A ideia por trás dessa tendência é que um dispositivo que já fica ligado o dia todo para backup e compartilhamento de arquivos é o lugar natural para manter atualizada uma base de conhecimento de IA privada. Esta é a parte 7 de 10 da série Local AI Trends 2027 da PromptQuorum. Ela se conecta à parte 8, <a href="/pt/prompt-bites/local-ai-trend-local-agentic-ai">IA agêntica local</a>, que precisa de uma fonte de memória que um agente possa consultar entre sessões, e à parte 4, <a href="/pt/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>, que precisa de um índice atualizado continuamente para recuperar informações.',
           'Previsão da PromptQuorum, não um compromisso dos fabricantes: os NAS ganharão folga dedicada de NPU e uma camada de software estável que indexará arquivos continuamente por padrão.',
         ],
       },
@@ -960,7 +960,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Como é uma camada de memória de IA sempre ativa e quão perto estamos?',
         content: [
           '<strong>Nesse modelo, o NAS executa um serviço leve em segundo plano que incorpora continuamente arquivos novos e alterados a um índice vetorial privado, de modo que um LLM local sempre tem uma base de conhecimento atualizada para consultar, sem que outra máquina fique ligada para construir esse índice.</strong> Manter um índice RAG atualizado normalmente significa um script ou serviço rodando em uma estação de trabalho ou servidor dedicado sempre que os arquivos mudam; em um NAS, essa tarefa roda em um hardware que já fica ligado o dia todo, então o custo adicional é principalmente de software.',
-          'O beta da busca com IA do Synology Drive é, até agora, o passo mais claro nessa direção, porque usa modelos de embeddings no próprio equipamento para alimentar a busca. O assistente da UGREEN, por outro lado, foi analisado sem varredura prévia de pastas em segundo plano. Isso apoia as duas tendências da série citadas acima: um agente que segue o padrão da parte 8 (<a href="/pt/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agêntica local</a>) ganha memória de longo prazo que pode consultar entre sessões, uma configuração que segue o padrão da parte 4 (<a href="/pt/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>) ganha um índice de recuperação que continua atualizado, e a parte 9, <a href="/pt/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberania de dados e conformidade</a>, se beneficia desde que a indexação e o modelo rodem localmente e nenhuma opção na nuvem esteja ativada. A QNAP descreve indexação automática em segundo plano em seus NAS corporativos com GPU, uma afirmação do fabricante para a qual não encontramos confirmação independente.',
+          'O beta da busca com IA do Synology Drive é, até agora, o passo mais claro nessa direção, porque usa modelos de embeddings no próprio equipamento para alimentar a busca. O assistente da UGREEN, por outro lado, foi analisado sem varredura prévia de pastas em segundo plano. Isso apoia as duas tendências da série citadas acima: um agente que segue o padrão da parte 8 (<a href="/pt/prompt-bites/local-ai-trend-local-agentic-ai">IA agêntica local</a>) ganha memória de longo prazo que pode consultar entre sessões, uma configuração que segue o padrão da parte 4 (<a href="/pt/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>) ganha um índice de recuperação que continua atualizado, e a parte 9, <a href="/pt/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberania de dados e conformidade</a>, se beneficia desde que a indexação e o modelo rodem localmente e nenhuma opção na nuvem esteja ativada. A QNAP descreve indexação automática em segundo plano em seus NAS corporativos com GPU, uma afirmação do fabricante para a qual não encontramos confirmação independente.',
           'A contrapartida é carga adicional no próprio NAS: tarefas de embeddings em segundo plano competem com o serviço de arquivos e o backup por ciclos de CPU, GPU ou NPU. O beta da Synology exige um modelo com GPU, e a abordagem da QNAP adiciona uma GPU dedicada, o que sugere que as CPUs de uso geral dos NAS ainda não bastam sozinhas.',
         ],
       },
@@ -977,7 +977,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Onde procurar hardware de NAS para comprar hoje?',
         content: [
           '<strong>Este artigo acompanha o estado da categoria NAS em IA local, não qual equipamento comprar agora — para recomendações de hardware atuais, especificações e configuração de RAID, veja os guias de compra existentes da PromptQuorum: <a href="/pt/power-local-llm/best-nas-storage-local-ai-models-2026">Best NAS and Storage for Local AI Models</a> e <a href="/pt/local-llms/best-nas-storage-local-llm">Best NAS and Storage for Local LLMs</a>.</strong>',
-          'Modelos e preços específicos de fabricantes no mercado de NAS envelhecem rápido, e é justamente por isso que esses dois guias existem como referências de compra vivas em vez de serem incorporados a este artigo. Se você está decidindo o que comprar para armazenamento de modelos, redundância RAID ou estratégia de backup, comece por lá; use este artigo como contexto de como a categoria evolui em torno do hardware que você comprar. Este texto também se combina com a parte 6, <a href="/pt/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing">roteamento híbrido local-nuvem</a>, para configurações que querem manter a camada de memória do NAS local e, de vez em quando, enviar a inferência mais pesada para a nuvem.',
+          'Modelos e preços específicos de fabricantes no mercado de NAS envelhecem rápido, e é justamente por isso que esses dois guias existem como referências de compra vivas em vez de serem incorporados a este artigo. Se você está decidindo o que comprar para armazenamento de modelos, redundância RAID ou estratégia de backup, comece por lá; use este artigo como contexto de como a categoria evolui em torno do hardware que você comprar. Este texto também se combina com a parte 6, <a href="/pt/prompt-bites/local-ai-trend-hybrid-local-cloud-routing">roteamento híbrido local-nuvem</a>, para configurações que querem manter a camada de memória do NAS local e, de vez em quando, enviar a inferência mais pesada para a nuvem.',
         ],
       },
       faq: {
@@ -1044,9 +1044,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
-      'local-ai-trend-2027-frontier-desktop-ai',
-      'local-ai-trend-2027-hybrid-local-cloud-routing',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-frontier-desktop-ai',
+      'local-ai-trend-hybrid-local-cloud-routing',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -1086,7 +1086,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'nas-category-shift',
         title: 'إلى أي مدى تقدمت فئة NAS نحو الذكاء الاصطناعي المحلي؟',
         content: [
-          '<strong>تتجه فئة NAS نحو الذكاء الاصطناعي المحلي لكن بوتيرة متفاوتة: بعض الشركات تشحن مساعداً، وبعضها يشحن خادم GPU، وطبقة الفهرسة الدائمة لا تزال تجريبية.</strong> فكرة هذا الاتجاه أن الجهاز الذي يعمل أصلاً على مدار الساعة للنسخ الاحتياطي ومشاركة الملفات هو المكان الطبيعي للحفاظ على قاعدة معرفة خاصة محدّثة للذكاء الاصطناعي. هذا هو الجزء 7 من 10 من سلسلة Local AI Trends 2027 من PromptQuorum. وهو يرتبط بالجزء 8، <a href="/ar/prompt-bites/local-ai-trend-2027-local-agentic-ai">الذكاء الاصطناعي الوكيل المحلي</a>، الذي يحتاج إلى مصدر ذاكرة يستطيع الوكيل الاستعلام عنه بين الجلسات، وبالجزء 4، <a href="/ar/prompt-bites/local-ai-trend-2027-private-rag">RAG الخاص</a>، الذي يحتاج إلى فهرس يُحدَّث باستمرار للاسترجاع منه.',
+          '<strong>تتجه فئة NAS نحو الذكاء الاصطناعي المحلي لكن بوتيرة متفاوتة: بعض الشركات تشحن مساعداً، وبعضها يشحن خادم GPU، وطبقة الفهرسة الدائمة لا تزال تجريبية.</strong> فكرة هذا الاتجاه أن الجهاز الذي يعمل أصلاً على مدار الساعة للنسخ الاحتياطي ومشاركة الملفات هو المكان الطبيعي للحفاظ على قاعدة معرفة خاصة محدّثة للذكاء الاصطناعي. هذا هو الجزء 7 من 10 من سلسلة Local AI Trends 2027 من PromptQuorum. وهو يرتبط بالجزء 8، <a href="/ar/prompt-bites/local-ai-trend-local-agentic-ai">الذكاء الاصطناعي الوكيل المحلي</a>، الذي يحتاج إلى مصدر ذاكرة يستطيع الوكيل الاستعلام عنه بين الجلسات، وبالجزء 4، <a href="/ar/prompt-bites/local-ai-trend-2027-private-rag">RAG الخاص</a>، الذي يحتاج إلى فهرس يُحدَّث باستمرار للاسترجاع منه.',
           'توقّع PromptQuorum، وليس التزاماً من الشركات المصنّعة، هو أن تحصل أجهزة NAS على هامش NPU مخصص وطبقة برمجية مستقرة تفهرس الملفات باستمرار افتراضياً.',
         ],
       },
@@ -1105,7 +1105,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'كيف تبدو طبقة ذاكرة الذكاء الاصطناعي الدائمة، وما مدى قربنا منها؟',
         content: [
           '<strong>في هذا النموذج يشغّل NAS خدمة خلفية خفيفة تضمّن الملفات الجديدة والمعدّلة باستمرار في فهرس متجهات خاص، بحيث يجد نموذج LLM المحلي دائماً قاعدة معرفة محدّثة للاستعلام عنها، دون الحاجة إلى جهاز منفصل يظل قيد التشغيل لبناء هذا الفهرس.</strong> يعني إبقاء فهرس RAG محدّثاً عادةً تشغيل سكربت أو خدمة على محطة عمل أو خادم مخصص كلما تغيرت الملفات؛ أما على NAS فتعمل هذه المهمة على عتاد يعمل أصلاً على مدار الساعة، فتكون التكلفة الإضافية في الغالب برمجية.',
-          'تُعد النسخة التجريبية من بحث الذكاء الاصطناعي في Synology Drive أوضح خطوة في هذا الاتجاه حتى الآن، لأنها تستخدم نماذج تضمين على الجهاز لدعم البحث. أما مساعد UGREEN فقد جرت مراجعته دون مسح مسبق للمجلدات في الخلفية. وهذا يدعم اتجاهَي السلسلة المذكورين أعلاه: الوكيل الذي يتبع نمط الجزء 8 (<a href="/ar/prompt-bites/local-ai-trend-2027-local-agentic-ai">الذكاء الاصطناعي الوكيل المحلي</a>) يحصل على ذاكرة طويلة المدى يستعلم عنها عبر الجلسات، والإعداد الذي يتبع نمط الجزء 4 (<a href="/ar/prompt-bites/local-ai-trend-2027-private-rag">RAG الخاص</a>) يحصل على فهرس استرجاع يبقى محدّثاً، ويستفيد الجزء 9، <a href="/ar/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">سيادة البيانات والامتثال</a>، طالما أن الفهرسة والنموذج يعملان محلياً ولم يُفعَّل أي خيار سحابي. تصف QNAP فهرسة تلقائية في الخلفية على أجهزتها المهنية المزودة بـ GPU، وهو ادعاء من الشركة لم نجد له تأكيداً مستقلاً.',
+          'تُعد النسخة التجريبية من بحث الذكاء الاصطناعي في Synology Drive أوضح خطوة في هذا الاتجاه حتى الآن، لأنها تستخدم نماذج تضمين على الجهاز لدعم البحث. أما مساعد UGREEN فقد جرت مراجعته دون مسح مسبق للمجلدات في الخلفية. وهذا يدعم اتجاهَي السلسلة المذكورين أعلاه: الوكيل الذي يتبع نمط الجزء 8 (<a href="/ar/prompt-bites/local-ai-trend-local-agentic-ai">الذكاء الاصطناعي الوكيل المحلي</a>) يحصل على ذاكرة طويلة المدى يستعلم عنها عبر الجلسات، والإعداد الذي يتبع نمط الجزء 4 (<a href="/ar/prompt-bites/local-ai-trend-2027-private-rag">RAG الخاص</a>) يحصل على فهرس استرجاع يبقى محدّثاً، ويستفيد الجزء 9، <a href="/ar/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">سيادة البيانات والامتثال</a>، طالما أن الفهرسة والنموذج يعملان محلياً ولم يُفعَّل أي خيار سحابي. تصف QNAP فهرسة تلقائية في الخلفية على أجهزتها المهنية المزودة بـ GPU، وهو ادعاء من الشركة لم نجد له تأكيداً مستقلاً.',
           'المقابل هو حمل إضافي على NAS نفسه — فمهام التضمين في الخلفية تنافس خدمة الملفات والنسخ الاحتياطي على دورات CPU أو GPU أو NPU. تتطلب النسخة التجريبية من Synology طرازاً مزوداً بـ GPU، ويضيف نهج QNAP معالج رسوميات مخصصاً، مما يوحي بأن معالجات NAS العامة الأغراض لا تكفي وحدها بعد.',
         ],
       },
@@ -1122,7 +1122,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'أين تجد عتاد NAS للشراء اليوم؟',
         content: [
           '<strong>يتتبع هذا المقال وضع فئة NAS في الذكاء الاصطناعي المحلي، لا الجهاز الذي ينبغي شراؤه الآن — للاطلاع على توصيات العتاد الحالية والمواصفات وإعداد RAID، راجع أدلة الشراء الحالية من PromptQuorum: <a href="/ar/power-local-llm/best-nas-storage-local-ai-models-2026">Best NAS and Storage for Local AI Models</a> و<a href="/ar/local-llms/best-nas-storage-local-llm">Best NAS and Storage for Local LLMs</a>.</strong>',
-          'تتقادم موديلات الشركات المحددة وأسعارها في سوق NAS بسرعة، ولهذا السبب تحديداً توجد هذه الأدلة كمراجع شراء حيّة بدلاً من دمجها في هذا المقال. إذا كنت تقرر ما تشتريه لتخزين النماذج أو التكرار عبر RAID أو استراتيجية النسخ الاحتياطي، فابدأ من هناك؛ واعتبر هذا المقال سياقاً لكيفية تطور الفئة حول العتاد الذي تشتريه. ويتكامل هذا المقال أيضاً مع الجزء 6، <a href="/ar/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing">التوجيه الهجين بين المحلي والسحابة</a>، للإعدادات التي تريد إبقاء طبقة ذاكرة NAS محلية مع توجيه الاستدلال الأثقل أحياناً إلى السحابة.',
+          'تتقادم موديلات الشركات المحددة وأسعارها في سوق NAS بسرعة، ولهذا السبب تحديداً توجد هذه الأدلة كمراجع شراء حيّة بدلاً من دمجها في هذا المقال. إذا كنت تقرر ما تشتريه لتخزين النماذج أو التكرار عبر RAID أو استراتيجية النسخ الاحتياطي، فابدأ من هناك؛ واعتبر هذا المقال سياقاً لكيفية تطور الفئة حول العتاد الذي تشتريه. ويتكامل هذا المقال أيضاً مع الجزء 6، <a href="/ar/prompt-bites/local-ai-trend-hybrid-local-cloud-routing">التوجيه الهجين بين المحلي والسحابة</a>، للإعدادات التي تريد إبقاء طبقة ذاكرة NAS محلية مع توجيه الاستدلال الأثقل أحياناً إلى السحابة.',
         ],
       },
       faq: {
@@ -1189,9 +1189,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
-      'local-ai-trend-2027-frontier-desktop-ai',
-      'local-ai-trend-2027-hybrid-local-cloud-routing',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-frontier-desktop-ai',
+      'local-ai-trend-hybrid-local-cloud-routing',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -1231,7 +1231,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'nas-category-shift',
         title: 'NAS 카테고리는 로컬 AI 쪽으로 얼마나 나아갔나요?',
         content: [
-          '<strong>NAS 카테고리는 로컬 AI 쪽으로 움직이고 있지만 속도는 고르지 않습니다. 어시스턴트를 출시하는 업체도 있고 GPU 서버를 출시하는 업체도 있으며, 상시 가동 인덱싱 계층은 아직 베타 단계입니다.</strong> 이 트렌드의 발상은 백업과 파일 공유를 위해 이미 24시간 가동되는 기기가 프라이빗 AI 지식 베이스를 최신 상태로 유지하기에 자연스러운 장소라는 것입니다. 이 글은 PromptQuorum의 Local AI Trends 2027 시리즈 10부 중 7부입니다. 에이전트가 세션 사이에 조회할 수 있는 메모리 소스가 필요한 8부 <a href="/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai">로컬 에이전틱 AI</a>, 그리고 지속적으로 갱신되는 검색용 인덱스가 필요한 4부 <a href="/ko/prompt-bites/local-ai-trend-2027-private-rag">프라이빗 RAG</a>와 연결됩니다.',
+          '<strong>NAS 카테고리는 로컬 AI 쪽으로 움직이고 있지만 속도는 고르지 않습니다. 어시스턴트를 출시하는 업체도 있고 GPU 서버를 출시하는 업체도 있으며, 상시 가동 인덱싱 계층은 아직 베타 단계입니다.</strong> 이 트렌드의 발상은 백업과 파일 공유를 위해 이미 24시간 가동되는 기기가 프라이빗 AI 지식 베이스를 최신 상태로 유지하기에 자연스러운 장소라는 것입니다. 이 글은 PromptQuorum의 Local AI Trends 2027 시리즈 10부 중 7부입니다. 에이전트가 세션 사이에 조회할 수 있는 메모리 소스가 필요한 8부 <a href="/ko/prompt-bites/local-ai-trend-local-agentic-ai">로컬 에이전틱 AI</a>, 그리고 지속적으로 갱신되는 검색용 인덱스가 필요한 4부 <a href="/ko/prompt-bites/local-ai-trend-2027-private-rag">프라이빗 RAG</a>와 연결됩니다.',
           'PromptQuorum의 전망이며 제조사의 약속은 아닙니다. NAS가 전용 NPU 여력과, 기본적으로 파일을 지속 인덱싱하는 안정적인 소프트웨어 계층을 갖추게 될 것으로 봅니다.',
         ],
       },
@@ -1251,7 +1251,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '상시 가동 AI 메모리 계층은 어떤 모습이며, 얼마나 가까워졌나요?',
         content: [
           '<strong>이 모델에서 NAS는 새로 생기거나 변경된 파일을 프라이빗 벡터 인덱스에 지속적으로 임베딩하는 경량 백그라운드 서비스를 실행하므로, 로컬 LLM은 이 인덱스를 만들기 위해 별도의 기기를 켜 둘 필요 없이 항상 최신 지식 베이스를 조회할 수 있습니다.</strong> RAG 인덱스를 최신 상태로 유지하려면 보통 파일이 바뀔 때마다 워크스테이션이나 전용 서버에서 스크립트나 서비스를 실행해야 합니다. NAS에서는 이 작업이 이미 24시간 켜져 있는 하드웨어에서 실행되므로 추가 비용은 대부분 소프트웨어입니다.',
-          'Synology의 Drive AI 검색 베타는 기기 내 임베딩 모델로 검색을 구동하므로, 지금까지 이 방향에서 가장 분명한 진전입니다. 반면 UGREEN의 어시스턴트는 디렉터리 백그라운드 사전 크롤링 없이 리뷰되었습니다. 이는 위의 두 시리즈 트렌드를 뒷받침합니다. 8부(<a href="/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai">로컬 에이전틱 AI</a>)의 패턴을 따르는 에이전트는 세션을 넘어 조회할 수 있는 장기 기억을 얻고, 4부(<a href="/ko/prompt-bites/local-ai-trend-2027-private-rag">프라이빗 RAG</a>)의 패턴을 따르는 환경은 최신 상태를 유지하는 검색 인덱스를 얻으며, 9부(<a href="/ko/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">데이터 주권과 컴플라이언스</a>)도 인덱싱과 모델이 모두 로컬에서 실행되고 클라우드 옵션이 켜져 있지 않은 한 이점을 얻습니다. QNAP은 GPU 탑재 업무용 NAS의 자동 백그라운드 인덱싱을 설명하지만, 이는 제조사 주장이며 독립적인 확인은 찾지 못했습니다.',
+          'Synology의 Drive AI 검색 베타는 기기 내 임베딩 모델로 검색을 구동하므로, 지금까지 이 방향에서 가장 분명한 진전입니다. 반면 UGREEN의 어시스턴트는 디렉터리 백그라운드 사전 크롤링 없이 리뷰되었습니다. 이는 위의 두 시리즈 트렌드를 뒷받침합니다. 8부(<a href="/ko/prompt-bites/local-ai-trend-local-agentic-ai">로컬 에이전틱 AI</a>)의 패턴을 따르는 에이전트는 세션을 넘어 조회할 수 있는 장기 기억을 얻고, 4부(<a href="/ko/prompt-bites/local-ai-trend-2027-private-rag">프라이빗 RAG</a>)의 패턴을 따르는 환경은 최신 상태를 유지하는 검색 인덱스를 얻으며, 9부(<a href="/ko/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">데이터 주권과 컴플라이언스</a>)도 인덱싱과 모델이 모두 로컬에서 실행되고 클라우드 옵션이 켜져 있지 않은 한 이점을 얻습니다. QNAP은 GPU 탑재 업무용 NAS의 자동 백그라운드 인덱싱을 설명하지만, 이는 제조사 주장이며 독립적인 확인은 찾지 못했습니다.',
           '대가는 NAS 자체의 부하 증가입니다. 백그라운드 임베딩 작업은 파일 제공 및 백업과 CPU, GPU, NPU 사이클을 두고 경쟁합니다. Synology의 베타는 GPU 탑재 모델이 필요하고 QNAP의 접근 방식은 별도 GPU를 추가하는데, 이는 범용 NAS CPU만으로는 아직 충분하지 않다는 점을 시사합니다.',
         ],
       },
@@ -1268,7 +1268,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '오늘 구매할 NAS 하드웨어는 어디에서 찾아야 하나요?',
         content: [
           '<strong>이 글은 NAS 카테고리의 로컬 AI 현황을 다루며, 지금 어떤 기기를 사야 하는지는 다루지 않습니다. 현재의 하드웨어 추천, 사양, RAID 설정은 PromptQuorum의 기존 구매 가이드를 참고하세요: <a href="/ko/power-local-llm/best-nas-storage-local-ai-models-2026">2026년 로컬 AI 모델을 위한 NAS 및 스토리지: 구매 가이드</a>와 <a href="/ko/local-llms/best-nas-storage-local-llm">로컬 AI 모델을 위한 최고의 NAS 및 스토리지</a>.</strong>',
-          'NAS 시장의 업체별 모델과 가격은 빠르게 낡기 때문에, 이 두 가이드는 이 글에 포함하지 않고 계속 갱신되는 구매 참고 자료로 따로 존재합니다. 모델 저장, RAID 이중화, 백업 전략을 위해 무엇을 살지 결정한다면 먼저 그곳을 보세요. 이 글은 구매하는 하드웨어를 둘러싼 카테고리가 어떻게 발전하는지 파악하는 배경으로 활용하시면 됩니다. 이 글은 NAS 메모리 계층은 로컬에 두되 무거운 추론은 가끔 클라우드로 보내려는 환경을 위한 6부 <a href="/ko/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing">하이브리드 로컬-클라우드 라우팅</a>과도 함께 읽을 수 있습니다.',
+          'NAS 시장의 업체별 모델과 가격은 빠르게 낡기 때문에, 이 두 가이드는 이 글에 포함하지 않고 계속 갱신되는 구매 참고 자료로 따로 존재합니다. 모델 저장, RAID 이중화, 백업 전략을 위해 무엇을 살지 결정한다면 먼저 그곳을 보세요. 이 글은 구매하는 하드웨어를 둘러싼 카테고리가 어떻게 발전하는지 파악하는 배경으로 활용하시면 됩니다. 이 글은 NAS 메모리 계층은 로컬에 두되 무거운 추론은 가끔 클라우드로 보내려는 환경을 위한 6부 <a href="/ko/prompt-bites/local-ai-trend-hybrid-local-cloud-routing">하이브리드 로컬-클라우드 라우팅</a>과도 함께 읽을 수 있습니다.',
         ],
       },
       faq: {
