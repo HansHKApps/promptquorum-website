@@ -36,5 +36,5 @@ export const app: ToolRecord = {
   reviewSlug: 'idefics-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { multiImage: true },
-  lastVerifiedDate: '2026-10-19', // Verified against HuggingFace model cards for idefics-80b, idefics2-8b, and Idefics3-8B-Llama3 — see /power-local-llm/idefics-review
+  lastVerifiedDate: '2026-12-22', // HuggingFace model cards for idefics-80b, idefics2-8b and Idefics3-8B-Llama3 read 2026-12-22 — see /power-local-llm/idefics-review. lastUpstreamUpdate stays unset on purpose (model-weight repo; Idefics3 repo last changed 2024-12-02, a model-card edit).
 }
