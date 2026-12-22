@@ -126070,5 +126070,188 @@
       "period": "2026-09-24..2026-12-22 (90d, page+query)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "693f4f2f-8524-481c-b659-b6b82e9755f4",
+    "slug": "/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:17:18.366Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "Dec-22 refresh: exposure framed as safety boundary, fewer than 25 entities",
+        "new": "Dec-22 refresh: two AI tool sets, lock/cover exposure defaults, debug view, leaderboard + preprint evidence, sources"
+      }
+    ],
+    "reason": "Full refresh batch 3: wrong/outdated claims replaced (25-entity guideline, experimental option, exposure as safety boundary), Device control vs Home Assistant tool sets, evidence section, sources section; EN title and meta unchanged (generic queries, topic mismatch)",
+    "queries": [
+      "how to reduce hallucinations in llm",
+      "reduce llm hallucinations",
+      "how to handle hallucinations in llm",
+      "reducing llm hallucinations",
+      "llm hallucination control"
+    ],
+    "baseline": {
+      "position": 21.25,
+      "impressions": 323,
+      "clicks": 1,
+      "ctr": 0.0030959752321981426,
+      "period": "2026-09-24..2026-12-22 (90d, page)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "28b422ec-e8aa-4e89-9cb3-a16af33225d2",
+    "slug": "/de/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:17:18.493Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LLM-Halluzinationen in der Hausautomation reduzieren (2026)",
+        "new": "LLM-Halluzinationen in der Hausautomation senken (2026)"
+      }
+    ],
+    "reason": "Batch 3: de title over budget (59 to 55), data-free review (about 20 impressions in 90d, below the 30 needed)",
+    "queries": [
+      "llm-halluzinationen",
+      "ki halluzinationsfrei"
+    ],
+    "baseline": {
+      "position": 21,
+      "impressions": 20,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d, page+query, top query position)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "77063e73-b093-4b87-a033-4c8e69c89e00",
+    "slug": "/fr/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:17:18.620Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "...et les corrections de grounding qui marchent.",
+        "new": "...et les corrections qui marchent."
+      }
+    ],
+    "reason": "Batch 3: fr metaDescription over budget (168 to 155), data-free review (2 impressions, site: query only)",
+    "queries": [
+      "none (no real queries)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "542a0829-c42f-4a15-a63a-5b0db3dc86ce",
+    "slug": "/es/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:17:18.749Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "...el dispositivo equivocado o inventa entidades, y las correcciones de grounding que funcionan.",
+        "new": "...el dispositivo erroneo o inventa entidades, y que correcciones funcionan."
+      }
+    ],
+    "reason": "Batch 3: es metaDescription over budget (172 to 152), data-free review (7 impressions in 28d, no visible queries)",
+    "queries": [
+      "none (no visible queries)"
+    ],
+    "baseline": {
+      "position": 5,
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-25..2026-12-22 (28d, page)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "35072f12-0df1-4da0-80ea-c8a9ccf3b6c4",
+    "slug": "/pt/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:17:18.877Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Reduzindo alucinações de LLM na automação residencial (2026)",
+        "new": "Reduzir alucinações de LLM na automação residencial (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "...e as correções de grounding que funcionam.",
+        "new": "...e as correções que funcionam."
+      }
+    ],
+    "reason": "Batch 3: pt title over budget (60 to 58) and meta over budget (158 to 145), data-free review (7 impressions in 28d)",
+    "queries": [
+      "teste de alucinacao em llms"
+    ],
+    "baseline": {
+      "position": 28,
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-25..2026-12-22 (28d, page)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c768e8a1-93ab-4c87-a23d-df7b1445bc89",
+    "slug": "/zh/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:17:19.003Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "减少家庭自动化中的LLM幻觉（2026年）",
+        "new": "在家庭自动化中减少LLM幻觉的实用对策（2026年）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "如何减少Home Assistant中的LLM幻觉：为什么AI会触发错误的设备或凭空捏造实体，以及真正有效的锚定对策。",
+        "new": "如何减少Home Assistant中的LLM幻觉：为什么AI会触发错误的设备或凭空捏造实体，以及有效的锚定对策，包括限定工具集、少开放实体和执行前检查状态。"
+      }
+    ],
+    "reason": "Batch 3: zh title (21 to 26) and meta (59 to 79) under budget, data-free review (0 impressions)",
+    "queries": [
+      "none (no impressions)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "46529a8d-19a1-4962-9b2d-1c5d6630b27e",
+    "slug": "/ko/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:17:19.133Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "홈 자동화에서 LLM 환각 줄이기 (2026)",
+        "new": "홈 자동화에서 LLM 환각을 줄이는 방법 (2026)"
+      }
+    ],
+    "reason": "Batch 3: ko title under budget (25 to 29), data-free review (0 impressions)",
+    "queries": [
+      "none (no impressions)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d)"
+    },
+    "deployedAt": null
   }
 ]
