@@ -170,6 +170,7 @@ import { app as app_aiko } from './apps/aiko'
 import { app as app_weesper_transcribe } from './apps/weesper-transcribe'
 import { app as app_wafflenote } from './apps/wafflenote'
 import { app as app_thunai_edge } from './apps/thunai-edge'
+import { app as app_loyal_ai } from './apps/loyal-ai'
 import { app as app_vostlinx } from './apps/vostlinx'
 import { app as app_outlier } from './apps/outlier'
 import { app as app_readanydoc } from './apps/readanydoc'
@@ -939,6 +940,7 @@ export const localAiApps: ToolRecord[] = [
   app_weesper_transcribe,
   app_wafflenote,
   app_thunai_edge,
+  app_loyal_ai,
   app_vostlinx,
   app_outlier,
   app_readanydoc,

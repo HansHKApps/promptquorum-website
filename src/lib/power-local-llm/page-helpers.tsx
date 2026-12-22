@@ -1437,6 +1437,7 @@ const HUB_THEMES: Array<{
       'meetini-review',
       'wafflenote-review',
       'thunai-edge-review',
+      'loyal-ai-review',
       'lyonesse-review',
       'willow-inference-server-review',
       'ultimate-vocal-remover-review',
