@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -126758,5 +126758,35 @@
       "t14": "2027-01-05",
       "t28": "2027-01-19"
     }
+  },
+  {
+    "id": "27fde0f1-d7fa-43bd-a95b-4e2530274945",
+    "slug": "/power-local-llm/local-ai-image-generation-vs-cloud",
+    "date": "2026-12-22T23:54:58.334Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Run FLUX, SD 3.5 and Qwen-Image free on your own GPU, or use Adobe Firefly and getimg.ai in the cloud. VRAM, licenses and fine print compared.",
+        "new": "Compare FLUX, SD 3.5, Qwen-Image and Z-Image Turbo on your own GPU with Adobe Firefly and getimg.ai in the cloud: VRAM, licenses and prices."
+      }
+    ],
+    "reason": "batch4 full refresh 2026-12-23: Qwen-Image-2.1 licence correction, Z-Image Turbo, prices with read dates, interfaces and break-even sections, 9 new heroes, meta rewrites for KO/JA/ES/DE query coverage",
+    "queries": [
+      "로컬 ai 이미지 생성",
+      "로컬 이미지 생성 ai",
+      "로컬 ai 이미지 생성 모델",
+      "flux ai ローカル",
+      "画像生成ai ローカル 比較",
+      "hay algun modelo local para generacion de imagenes",
+      "flux lokal"
+    ],
+    "baseline": {
+      "position": 5.5,
+      "impressions": 5680,
+      "clicks": 113,
+      "ctr": 0.0199,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

@@ -873,7 +873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Qwen-Image ist ein lokales Spitzenmodell für Bilder unter der freizügigen Apache-2.0-Lizenz, mit starker Textwiedergabe.** Der Apache-2.0-Text nennt keine Umsatzgrenze. Qwen-Image-2.1 (September 2026) ist anders: Seine Lizenz, gelesen am 23.12.2026, erlaubt nur die nicht-kommerzielle Nutzung.',
+          '**Qwen-Image ist ein lokales Bildmodell unter Apache 2.0 mit starker Textwiedergabe.** Der Lizenztext nennt keine Umsatzgrenze; die Lizenz von Qwen-Image-2.1 (gelesen am 23.12.2026) erlaubt nur nicht-kommerzielle Nutzung.',
           '**Die Lizenz von FLUX ist je nach Variante unterschiedlich.** FLUX.1 schnell steht unter Apache 2.0 (kommerzielle Nutzung im Rahmen der Lizenzbedingungen erlaubt); FLUX.1/2 dev und Kontext nutzen die nicht-kommerzielle Lizenz von Black Forest Labs — für die kommerzielle Nutzung des Modells selbst ist eine kostenpflichtige Lizenz erforderlich, während der Lizenztext von FLUX.1 [dev] die kommerzielle Nutzung erzeugter Ausgaben unter Bedingungen erlaubt.',
           '**Stable Diffusion 3.5 hat das umfangreichste lokale Ökosystem** (LoRAs, ControlNets, Tutorials), deckelt die kostenlose kommerzielle Nutzung mit seiner Community License aber bei 1 Million US-Dollar Jahresumsatz.',
           '**8 GB VRAM decken den Großteil des lokalen Angebots ab.** Bilder brauchen deutlich weniger Hardware als Video — eine GPU, die bei der Videogenerierung an ihre Grenzen kommt, bewältigt die meisten Bildmodelle problemlos.',
@@ -1475,7 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Sí — sin problemas. FLUX.1 schnell, SD 3.5, SDXL y Qwen-Image cuantizado funcionan todos con 8GB. Las imágenes son mucho más ligeras que el vídeo; esta es la mayor diferencia respecto a la comparativa de vídeo de PromptQuorum.',
           },
           {
-            q: '¿Hay algún modelo local para generar imágenes que pueda descargar y usar con mi GPU?',
+            q: '¿Hay algún modelo local para generación de imágenes que pueda bajar y usar con mi GPU?',
             a: 'Sí. Qwen-Image, FLUX.1 schnell, Stable Diffusion 3.5 y Z-Image Turbo se descargan de sus repositorios oficiales en Hugging Face y se ejecutan en una interfaz local como ComfyUI. Con 8GB de VRAM funcionan FLUX.1 schnell, SD 3.5, SDXL y Qwen-Image cuantizado (GGUF); la ficha de Z-Image Turbo habla de dispositivos de consumo de 16GB. Las licencias difieren, así que revisa la de cada modelo antes de un uso comercial.',
           },
           {
@@ -1656,7 +1656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Qwen-Image est un modèle d’image local haut de gamme sous licence permissive Apache 2.0, avec un rendu de texte solide.** Le texte Apache 2.0 ne fixe pas de plafond de revenus. Qwen-Image-2.1 (septembre 2026) est différent : sa licence, lue le 23/12/2026, n’autorise que l’usage non commercial.',
+          '**Qwen-Image est un modèle d’image local sous licence Apache 2.0, au rendu de texte solide.** Le texte ne fixe pas de plafond de revenus ; la licence de Qwen-Image-2.1 (lue le 23/12/2026) n’autorise que l’usage non commercial.',
           '**La licence de FLUX varie selon la variante.** FLUX.1 schnell est Apache 2.0 (usage commercial permis dans les conditions de cette licence) ; FLUX.1/2 dev et Kontext utilisent la licence non commerciale de Black Forest Labs — l’usage commercial du modèle lui-même exige une licence payante, tandis que le texte de la licence FLUX.1 [dev] autorise sous conditions l’usage commercial des sorties générées.',
           '**Stable Diffusion 3.5 dispose de l’écosystème local le plus riche** (LoRAs, ControlNets, tutoriels), mais sa Community License plafonne l’usage commercial gratuit à 1 M$ de revenus annuels.',
           '**8 Go de VRAM couvrent l’essentiel du menu local.** Les images demandent bien moins de matériel que la vidéo — un GPU qui peine sur la génération vidéo gère la plupart des modèles d’image sans difficulté.',
@@ -2347,7 +2347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '오픈 이미지 모델은 이제 소비자용 GPU에서도 무리 없이 실행됩니다. FLUX, Stable Diffusion 3.5, Qwen-Image는 구독료나 이미지당 비용 없이 로컬에서 이미지를 생성합니다. 클라우드 서비스는 이러한 설정 과정 대신 브라우저 기반 워크플로우와 상업적 안전성 보장, 하드웨어 요구사항 없음을 제공합니다. 이 가이드는 주요 로컬 모델 계열을 라이선스 조건, VRAM 요구사항, 실제 사용 사례를 기준으로 비교한 후, 대부분의 비교 글에서 생략하는 라이선스 세부 조항과 가격 정보를 포함해 비용을 지불할 가치가 있는 두 가지 클라우드 서비스를 살펴봅니다.',
     metaDescription:
-      'FLUX, SD 3.5, Qwen-Image, Z-Image Turbo를 내 GPU에서 실행하거나 Adobe Firefly 같은 클라우드를 씁니다. VRAM, 라이선스, 가격을 비교합니다.',
+      '로컬 AI 그림 생성 모델 추천: FLUX, SD 3.5, Qwen-Image를 내 GPU에서 실행할 때와 Adobe Firefly 클라우드를 VRAM, 라이선스, 가격으로 비교합니다.',
     twitterDescription:
       '2026년 로컬 AI 이미지 생성: FLUX, SD 3.5, Qwen-Image를 라이선스, VRAM, 품질 기준으로 비교하고, Adobe Firefly 같은 클라우드 서비스가 더 나은 선택이 되는 경우도 살펴봅니다.',
     audience:
@@ -2811,7 +2811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**O Qwen-Image é um modelo local de imagem de ponta sob a licença permissiva Apache 2.0, com renderização de texto sólida.** O texto Apache 2.0 não fixa limite de receita. O Qwen-Image-2.1 (setembro de 2026) é diferente: sua licença, lida em 23/12/2026, permite apenas uso não comercial.',
+          '**O Qwen-Image é um modelo local de imagem sob a licença Apache 2.0, com renderização de texto sólida.** O texto não fixa limite de receita; a licença do Qwen-Image-2.1 (lida em 23/12/2026) permite apenas uso não comercial.',
           '**A licença do FLUX é dividida por variante.** O FLUX.1 schnell é Apache 2.0 (uso comercial permitido dentro das condições dessa licença); o FLUX.1/2 dev e o Kontext usam a licença não comercial da Black Forest Labs — usar o próprio modelo comercialmente exige uma licença paga, enquanto o texto da licença do FLUX.1 [dev] permite, sob condições, o uso comercial das saídas geradas.',
           '**O Stable Diffusion 3.5 tem o ecossistema local mais profundo** (LoRAs, ControlNets, tutoriais), mas sua Community License limita o uso comercial gratuito a $1 milhão de receita anual.',
           '**8GB de VRAM cobre a maior parte do cardápio local.** Imagens precisam de muito menos hardware que vídeo — uma GPU que sofre com geração de vídeo lida com a maioria dos modelos de imagem sem dificuldade.',
