@@ -1348,6 +1348,7 @@ const HUB_THEMES: Array<{
       'affine-review',
       'qownnotes-review',
       'grist-review',
+      'kelivo-review',
       '5ire-review',
       'kangaroo-review',
       'codepilot-review',
