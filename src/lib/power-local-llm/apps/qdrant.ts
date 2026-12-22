@@ -7,15 +7,15 @@ export const app: ToolRecord = {
   slug: 'qdrant',
   name: 'Qdrant',
   categories: ['vector-databases'],
-  interfaces: ['cli', 'library', 'web'], // ships a built-in web dashboard for collection browsing alongside its API/SDKs, verified 2026-09-18
-  locality: 'local', // fully self-hostable OSS under Apache-2.0; Qdrant Cloud is a separate managed offering, verified 2026-09-18
+  interfaces: ['cli', 'library', 'web'], // ships a built-in web dashboard for collection browsing alongside its API/SDKs, read on 2026-09-18
+  locality: 'local', // fully self-hostable OSS under Apache-2.0; Qdrant Cloud is a separate managed offering, read on 2026-09-18
   platforms: ['selfhosted'], // researched 2026-11-01 — github.com/qdrant/qdrant: `docker run qdrant/qdrant`; arm64/Raspberry Pi support not confirmed from a primary page, so rpi is not set
   worksWith: ['LangChain', 'LlamaIndex'],
   engine: 'library',
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true },
-  stars: 35383, // github.com/qdrant/qdrant, verified 2026-09-18
+  stars: 36142, // github.com/qdrant/qdrant, read from GitHub's public API on 2026-12-22
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['build', 'docs'],
@@ -32,7 +32,7 @@ export const app: ToolRecord = {
     ar: 'قاعدة بيانات متجهة ومحرك بحث مفتوح المصدر وعالي الأداء، مخصص للاسترجاع القائم على التضمينات وتطبيقات RAG',
     ko: '임베딩 기반 검색과 RAG를 위한 고성능 오픈소스 벡터 데이터베이스 및 검색 엔진',
   },
-  // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
+  // Comparison attributes: each value read from the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { dockerDeploy: true, hybridSearch: true, metadataFilter: true, clustered: true, managedCloud: true },
   lastVerifiedDate: '2026-12-12',
   lastUpstreamUpdate: '2026-12-01', // GitHub release v1.20.3, read 2026-12-12
