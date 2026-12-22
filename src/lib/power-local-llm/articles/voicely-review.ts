@@ -236,7 +236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           "Function": "Update checks",
-          "Where it runs": "voicely.de"
+          "Where it runs": "[voicely.de](https://www.voicely.de)"
         },
         {
           "Function": "Model downloads",
@@ -568,7 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           "Funktion": "Updateprüfung",
-          "Wo sie läuft": "voicely.de"
+          "Wo sie läuft": "[voicely.de](https://www.voicely.de)"
         },
         {
           "Funktion": "Modell-Download",
@@ -900,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           "Función": "Comprobación de actualizaciones",
-          "Dónde se ejecuta": "voicely.de"
+          "Dónde se ejecuta": "[voicely.de](https://www.voicely.de)"
         },
         {
           "Función": "Descarga de modelos",
@@ -1232,7 +1232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           "Fonction": "Recherche de mises à jour",
-          "Lieu d’exécution": "voicely.de"
+          "Lieu d’exécution": "[voicely.de](https://www.voicely.de)"
         },
         {
           "Fonction": "Téléchargement des modèles",
@@ -1564,7 +1564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           "機能": "更新確認",
-          "処理場所": "voicely.de"
+          "処理場所": "[voicely.de](https://www.voicely.de)"
         },
         {
           "機能": "モデルのダウンロード",
@@ -1896,7 +1896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           "功能": "更新检查",
-          "运行位置": "voicely.de"
+          "运行位置": "[voicely.de](https://www.voicely.de)"
         },
         {
           "功能": "模型下载",
@@ -2228,7 +2228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           "Função": "Busca de atualizações",
-          "Onde roda": "voicely.de"
+          "Onde roda": "[voicely.de](https://www.voicely.de)"
         },
         {
           "Função": "Download de modelos",
@@ -2342,7 +2342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "title": "مراجعة Voicely: إملاء مع وضع خصوصية محلي",
   "seoTitle": "مراجعة Voicely: إملاء صوتي مع وضع خصوصية محلي وبدائل",
   "intro": "يكتب Voicely ما تقوله في أي حقل نصي على Mac وWindows. يعمل افتراضيًا عبر السحابة، وتضيف خطة Pro وضع خصوصية على الجهاز. توضح هذه المراجعة إلى أين يذهب صوتك وكم يكلف وما البدائل.",
-  "metaDescription": "مراجعة Voicely: إملاء لأجهزة Mac وWindows، سحابي افتراضيًا مع وضع خصوصية محلي في خطة Pro. تدفق البيانات والسعر والقيود والبدائل المحلية.",
+  "metaDescription": "مراجعة Voicely: إملاء لأجهزة Mac وWindows، سحابي افتراضيًا مع وضع خصوصية محلي في خطة Pro. تدفق البيانات والسعر والقيود والبدائل المحلية المتاحة.",
   "twitterDescription": "مراجعة Voicely: إملاء سحابي افتراضيًا ووضع خصوصية محلي في Pro. راجعنا المصادر ولم نختبره بأنفسنا.",
   "audience": "مستخدمو Mac وWindows الذين يريدون الإملاء في أي تطبيق ومعرفة ما يعمل على أجهزتهم.",
   "readTime": "3 دقائق للقراءة",
@@ -2560,7 +2560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           "الوظيفة": "التحقق من التحديثات",
-          "مكان التنفيذ": "voicely.de"
+          "مكان التنفيذ": "[voicely.de](https://www.voicely.de)"
         },
         {
           "الوظيفة": "تنزيل النماذج",
@@ -2892,7 +2892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           "기능": "업데이트 확인",
-          "실행 위치": "voicely.de"
+          "실행 위치": "[voicely.de](https://www.voicely.de)"
         },
         {
           "기능": "모델 다운로드",
