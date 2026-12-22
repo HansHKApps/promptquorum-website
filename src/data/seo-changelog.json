@@ -126534,5 +126534,29 @@
       "period": "2026-09-24 to 2026-12-22 (90d, EN)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "e59e7f6f-70cb-482b-a0ad-3f0b6ca30ae6",
+    "slug": "/power-local-llm/iimagine-desktop-review",
+    "date": "2026-12-22T19:29:59.003Z",
+    "fields": [
+      {
+        "field": "leadAnswerBlock",
+        "old": "IIMAGINE Desktop (version 0.1.2, released 31 August 2026) is an open-source desktop chat app ... treats cloud providers as optional",
+        "new": "IIMAGINE Desktop 0.1.2 (released 31 August 2026) ... GitHub shows no update since, so it may be unmaintained"
+      }
+    ],
+    "reason": "Full refresh: GitHub re-read 2026-12-22, stale-update warning (113 days), hedged unconfirmed claims, read-form dates, DE/FR titles and heroes without Test wording",
+    "queries": [
+      "iimagine"
+    ],
+    "baseline": {
+      "position": 9.54,
+      "impressions": 201,
+      "clicks": 1,
+      "ctr": 0.004975124378109453,
+      "period": "90d to 2026-12-22"
+    },
+    "deployedAt": null
   }
 ]
