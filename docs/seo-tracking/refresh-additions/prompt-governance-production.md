@@ -1,0 +1,414 @@
+
+## 2026-12-22 (vs origin/main)
+- 2026-12-22 — EU AI Act timeline changes (Regulation (EU) 2026/1744) read in secondary legal summaries; Promptfoo/OpenAI announcement, PromptHub, Braintrust and Langfuse pricing and features, Langfuse caching documentation and OWASP LLM07 read on 22 December 2026
+- Prompt governance for production: 3 roles, 3 review gates, rollback, audit trail and platform options, with pointers to NIST AI RMF and the EU AI Act.
+- Prompt governance for production: 3 roles, 3 review gates, rollback, audit trail and platform options, with pointers to NIST AI RMF and the EU AI Act.
+- prompt governance platform
+- prompt governance software
+- Version the whole prompt bundle, not only the text: model identifier, decoding settings, tool descriptions and retrieval settings can change outputs on their own
+- A governed prompt is more than its text. Store the model identifier, decoding settings such as temperature and top-p, tool descriptions and retrieval settings in the same version record, because a change to any of them can alter outputs while the prompt text stays identical.
+- Prompt governance is narrower than AI governance. It covers the instructions given to a deployed model; program-level AI governance (policies, risk committees, model inventories) sets the frame inside which prompt governance operates.
+- Gate 3 — Security scan: check for injection vectors, jailbreak susceptibility, and sensitive data leakage. For internal-only prompts with no user input, this gate can be simplified to a checklist review. For prompts that process user input, run automated injection tests. Also scan the prompt text fo
+- Scale how deep each gate goes to the risk, not whether it is recorded. Give each prompt a risk tier when it is registered: user-facing, regulated or action-triggering prompts take all gates in full; low-risk internal prompts can take a lighter path (for example Gate 1 plus one peer check). Write the
+- Check how fast a rollback reaches running instances. Registries are often read through a client-side cache: the Langfuse documentation gives a default cache TTL of 60 seconds and serves the stale copy while it refreshes in the background, so instances can keep the old prompt briefly after the label 
+- Attach the prompt version identifier to every logged model call or trace, so a bad output can be traced to the exact version that produced it. Trace logs can contain personal data, so apply your data-protection and retention rules to the log store as well.
+- PromptHub: prompt management with version control, branch-based deployment, and pipelines that run evaluators on every commit or merge. Free plan; paid plans start at $12/month (Pro) and $20/user/month (Team) on monthly billing. Its pricing page does not list approval workflows or an audit log, so p
+- Langfuse: open-source LLM engineering platform with prompt versioning and labels such as production. The free Hobby cloud plan includes prompt versioning; protected labels, which restrict who can move the production label, need the Pro plan with the Teams add-on or Enterprise. Its pricing page lists
+- Braintrust: evaluation platform with CI/CD integration. Runs automated quality tests on every PR. The Starter plan is free; Pro is $249/month and adds role-based access control and environments. Best for teams that already run automated prompt tests. Its documentation describes a GitHub Action for r
+- Plan details and prices above were read from the vendor pages listed in Sources on 22 December 2026. Vendors change them, so check the current page before you buy.
+- What should be versioned together with a prompt?
+- Version the prompt text together with the model identifier, decoding settings such as temperature and top-p, tool descriptions and retrieval settings, because a change to any of them can alter outputs while the text stays the same. One version record per combination lets a rollback restore a consist
+- What should an enterprise prompt governance platform provide?
+- Check five controls against the plan you would buy: immutable version history, protected production labels or approval rules, role-based access with single sign-on, automated tests on every change, and an exportable audit log. Vendors differ: the Langfuse pricing page lists audit logs as Enterprise-
+- Langfuse — Documentation: Prompt Caching
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — Documentation: Run Evals in CI
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — Änderungen im Zeitplan der EU-KI-Verordnung (Verordnung (EU) 2026/1744) in juristischen Zusammenfassungen gelesen; Promptfoo/OpenAI-Ankündigung, Preise und Funktionen von PromptHub, Braintrust und Langfuse, Langfuse-Caching-Dokumentation und OWASP LLM07 am 22. Dezember 2026 gelesen
+- Prompt-Governance in Produktion: 3 Rollen, 3 Review-Gates, Rollback, Audit-Trail und Plattformen, mit Hinweisen zu NIST AI RMF und EU AI Act.
+- **Prompt-Governance ist das System aus Rollen, Review-Gates und Deployment-Regeln, das steuert, welche Prompts in Produktion live gehen.** Ohne sie ändern sich Prompts lautlos, ohne Genehmigungsspur und Rollback-Pfad.
+- Prompt-Governance in Produktion: 3 Rollen, 3 Review-Gates, Rollback, Audit-Trail und Plattformen, mit Hinweisen zu NIST AI RMF und EU AI Act.
+- Versionieren Sie das gesamte Prompt-Paket, nicht nur den Text: Modellkennung, Decoding-Einstellungen, Tool-Beschreibungen und Retrieval-Einstellungen können die Ausgaben allein verändern
+- Ein Prompt unter Governance besteht aus mehr als seinem Text. Legen Sie Modellkennung, Decoding-Einstellungen wie Temperature und Top-p, Tool-Beschreibungen und Retrieval-Einstellungen im selben Versionseintrag ab, denn jede dieser Änderungen kann die Ausgaben verändern, während der Prompt-Text iden
+- Prompt-Governance ist enger gefasst als KI-Governance. Sie betrifft die Anweisungen an ein produktiv eingesetztes Modell; KI-Governance auf Programmebene (Richtlinien, Risikogremien, Modellinventare) setzt den Rahmen, in dem Prompt-Governance arbeitet.
+- Gate 3 — Sicherheitsscan: Auf Injection-Vektoren, Jailbreak-Anfälligkeit und Abfluss sensibler Daten prüfen. Für rein interne Prompts ohne Nutzereingabe genügt eine vereinfachte Checklisten-Prüfung. Für Prompts, die Nutzereingaben verarbeiten, führen Sie automatisierte Injection-Tests durch. Prüfen 
+- Richten Sie die Tiefe jedes Gates am Risiko aus, nicht danach, ob es protokolliert wird. Weisen Sie jedem Prompt bei der Registrierung eine Risikostufe zu: nutzernahe, regulierte oder aktionsauslösende Prompts durchlaufen alle Gates vollständig; risikoarme interne Prompts können einen leichteren Weg
+- Prüfen Sie, wie schnell ein Rollback bei laufenden Instanzen ankommt. Registries werden oft über einen clientseitigen Cache gelesen: Die Langfuse-Dokumentation nennt eine Standard-TTL von 60 Sekunden und liefert die veraltete Kopie aus, während sie im Hintergrund aktualisiert wird; Instanzen können 
+- Hängen Sie die Versionskennung des Prompts an jeden protokollierten Modellaufruf oder Trace, damit sich eine schlechte Ausgabe auf die exakte Version zurückführen lässt. Trace-Protokolle können personenbezogene Daten enthalten; wenden Sie Ihre Datenschutz- und Aufbewahrungsregeln deshalb auch auf de
+- PromptHub: Prompt-Management mit Versionskontrolle, branchbasiertem Deployment und Pipelines, die bei jedem Commit oder Merge Evaluatoren ausführen. Kostenloser Tarif; kostenpflichtige Tarife ab 12 $/Monat (Pro) und 20 $/Nutzer/Monat (Team) bei monatlicher Abrechnung. Die Preisseite nennt weder Frei
+- Langfuse: Open-Source-Plattform für LLM-Engineering mit Prompt-Versionierung und Labels wie production. Der kostenlose Hobby-Cloud-Tarif enthält Prompt-Versionierung; geschützte Labels, die einschränken, wer das production-Label verschieben darf, erfordern den Pro-Tarif mit dem Teams-Add-on oder Ent
+- Braintrust: Evaluierungsplattform mit CI/CD-Integration. Führt bei jedem PR automatisierte Qualitätstests durch. Der Starter-Tarif ist kostenlos; Pro kostet 249 $/Monat und ergänzt rollenbasierte Zugriffskontrolle und Umgebungen. Am besten für Teams, die bereits automatisierte Prompt-Tests betreiben
+- Tarifdetails und Preise oben wurden am 22. Dezember 2026 auf den in den Quellen genannten Anbieterseiten gelesen. Anbieter ändern sie; prüfen Sie die aktuelle Seite vor dem Kauf.
+- Was sollte zusammen mit einem Prompt versioniert werden?
+- Versionieren Sie den Prompt-Text gemeinsam mit Modellkennung, Decoding-Einstellungen wie Temperature und Top-p, Tool-Beschreibungen und Retrieval-Einstellungen, denn jede dieser Änderungen kann die Ausgaben verändern, obwohl der Text gleich bleibt. Ein Versionseintrag pro Kombination stellt bei eine
+- Was sollte eine Enterprise-Plattform für Prompt-Governance bieten?
+- Prüfen Sie fünf Kontrollen gegen den Tarif, den Sie kaufen würden: unveränderlicher Versionsverlauf, geschützte Production-Labels oder Freigaberegeln, rollenbasierter Zugriff mit Single Sign-on, automatisierte Tests bei jeder Änderung und ein exportierbares Audit-Log. Die Anbieter unterscheiden sich
+- Langfuse — Dokumentation: Prompt-Caching
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — Dokumentation: Evals in der CI
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — Cambios del calendario de la Ley de IA de la UE (Reglamento (UE) 2026/1744) leídos en resúmenes jurídicos secundarios; anuncio de Promptfoo/OpenAI, precios y funciones de PromptHub, Braintrust y Langfuse, documentación de caché de Langfuse y OWASP LLM07 leídos el 22 de diciembre de 2026
+- Gobernanza de prompts en producción: 3 roles, 3 gates de revisión, rollback, auditoría y plataformas, con referencias a NIST AI RMF y a la Ley de IA.
+- **La gobernanza de prompts es el conjunto de roles, gates de revisión y reglas de despliegue que controla qué prompts se ponen en vivo en producción.** Sin ella, los prompts cambian en silencio y sin ruta de rollback.
+- Gobernanza de prompts en producción: 3 roles, 3 gates de revisión, rollback, auditoría y plataformas, con referencias a NIST AI RMF y a la Ley de IA.
+- Versione el paquete completo del prompt, no solo el texto: el identificador del modelo, los ajustes de decodificación, las descripciones de herramientas y los ajustes de recuperación pueden cambiar las salidas por sí solos
+- Un prompt gobernado es más que su texto. Guarde en el mismo registro de versión el identificador del modelo, los ajustes de decodificación (como temperature y top-p), las descripciones de herramientas y los ajustes de recuperación, porque un cambio en cualquiera de ellos puede alterar las salidas au
+- La gobernanza de prompts es más acotada que la gobernanza de la IA. Abarca las instrucciones que recibe un modelo desplegado; la gobernanza de IA a nivel de programa (políticas, comités de riesgo, inventarios de modelos) fija el marco en el que opera.
+- Gate 3 — Escaneo de seguridad: compruebe vectores de injection, susceptibilidad a jailbreak y filtración de datos sensibles. En prompts solo internos y sin entrada de usuario, este gate puede simplificarse a una revisión con lista de verificación. En prompts que procesan entrada de usuario, ejecute 
+- Ajuste la profundidad de cada gate al riesgo, no si se registra o no. Asigne un nivel de riesgo a cada prompt al registrarlo: los prompts de cara al usuario, regulados o que desencadenan acciones pasan todos los gates completos; los prompts internos de bajo riesgo pueden seguir una vía más ligera (p
+- Compruebe con qué rapidez llega un rollback a las instancias en ejecución. Los registros suelen leerse a través de una caché del lado del cliente: la documentación de Langfuse indica un TTL predeterminado de 60 segundos y sirve la copia obsoleta mientras se actualiza en segundo plano, de modo que la
+- Adjunte el identificador de versión del prompt a cada llamada al modelo o traza registrada, para poder rastrear una mala salida hasta la versión exacta que la produjo. Los logs de trazas pueden contener datos personales, así que aplique también sus reglas de protección de datos y de conservación al 
+- PromptHub: gestión de prompts con control de versiones, despliegue basado en ramas y pipelines que ejecutan evaluadores en cada commit o merge. Plan gratuito; los planes de pago empiezan en $12/mes (Pro) y $20/usuario/mes (Team) con facturación mensual. Su página de precios no menciona flujos de apr
+- Langfuse: plataforma de ingeniería de LLM de código abierto con versionado de prompts y etiquetas como production. El plan Hobby gratuito en la nube incluye el versionado de prompts; las etiquetas protegidas, que restringen quién puede mover la etiqueta production, requieren el plan Pro con el compl
+- Braintrust: plataforma de evaluación con integración CI/CD. Ejecuta pruebas de calidad automatizadas en cada PR. El plan Starter es gratuito; Pro cuesta $249/mes y añade control de acceso basado en roles y entornos. Es la opción más adecuada para equipos que ya ejecutan pruebas automatizadas de prom
+- Los detalles de planes y los precios anteriores se leyeron el 22 de diciembre de 2026 en las páginas de los proveedores indicadas en Fuentes. Los proveedores los cambian; consulte la página vigente antes de comprar.
+- ¿Qué debe versionarse junto con un prompt?
+- Versione el texto del prompt junto con el identificador del modelo, los ajustes de decodificación como temperature y top-p, las descripciones de herramientas y los ajustes de recuperación, porque un cambio en cualquiera puede alterar las salidas aunque el texto no cambie. Un registro de versión por 
+- ¿Qué debe ofrecer una plataforma empresarial de gobernanza de prompts?
+- Compare cinco controles con el plan que compraría: historial de versiones inmutable, etiquetas de producción protegidas o reglas de aprobación, acceso basado en roles con inicio de sesión único, pruebas automáticas en cada cambio y un log de auditoría exportable. Los proveedores difieren: la página 
+- Langfuse — Documentación: caché de prompts
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — Documentación: evals en CI
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — Mudanças no cronograma da Lei de IA da UE (Regulamento (UE) 2026/1744) lidas em resumos jurídicos secundários; anúncio do Promptfoo/OpenAI, preços e recursos de PromptHub, Braintrust e Langfuse, documentação de cache do Langfuse e OWASP LLM07 lidos em 22 de dezembro de 2026
+- Governança de prompts em produção: 3 papéis, 3 gates de revisão, rollback, auditoria e plataformas, com referências ao NIST AI RMF e à Lei de IA da UE.
+- **A governança de prompts é o conjunto de papéis, gates de revisão e regras de implantação que controla quais prompts entram em produção.** Sem ela, os prompts mudam em silêncio e sem caminho de rollback.
+- Governança de prompts em produção: 3 papéis, 3 gates de revisão, rollback, auditoria e plataformas, com referências ao NIST AI RMF e à Lei de IA da UE.
+- Versione o pacote completo do prompt, não só o texto: identificador do modelo, parâmetros de decodificação, descrições de ferramentas e configurações de recuperação podem mudar as saídas por si só
+- Um prompt governado é mais do que o seu texto. Guarde no mesmo registro de versão o identificador do modelo, os parâmetros de decodificação (como temperature e top-p), as descrições de ferramentas e as configurações de recuperação, porque a mudança em qualquer um deles pode alterar as saídas mesmo c
+- A governança de prompts é mais restrita que a governança de IA. Ela cobre as instruções dadas a um modelo em produção; a governança de IA no nível do programa (políticas, comitês de risco, inventários de modelos) define o quadro em que a governança de prompts opera.
+- Gate 3 — Varredura de segurança: verifique vetores de injection, suscetibilidade a jailbreak e vazamento de dados sensíveis. Para prompts apenas internos, sem entrada do usuário, este gate pode ser simplificado para uma revisão por lista de verificação. Para prompts que processam entrada do usuário,
+- Ajuste a profundidade de cada gate ao risco, não o fato de ele ser registrado. Atribua um nível de risco a cada prompt ao registrá-lo: prompts voltados ao usuário, regulados ou que disparam ações passam por todos os gates por completo; prompts internos de baixo risco podem seguir um caminho mais lev
+- Verifique com que rapidez um rollback chega às instâncias em execução. Os registros costumam ser lidos por um cache no lado do cliente: a documentação do Langfuse informa um TTL padrão de 60 segundos e entrega a cópia desatualizada enquanto atualiza em segundo plano, então as instâncias podem manter
+- Anexe o identificador de versão do prompt a cada chamada ao modelo ou trace registrado, para rastrear uma saída ruim até a versão exata que a gerou. Os logs de trace podem conter dados pessoais; aplique também suas regras de proteção de dados e de retenção ao armazenamento de logs.
+- PromptHub: gerenciamento de prompts com controle de versões, implantação baseada em branches e pipelines que executam avaliadores a cada commit ou merge. Plano gratuito; planos pagos a partir de $12/mês (Pro) e $20/usuário/mês (Team) na cobrança mensal. A página de preços não lista fluxos de aprovaç
+- Langfuse: plataforma open source de engenharia de LLMs com versionamento de prompts e rótulos como production. O plano gratuito Hobby na nuvem inclui versionamento de prompts; rótulos protegidos, que restringem quem pode mover o rótulo production, exigem o plano Pro com o complemento Teams ou o Ente
+- Braintrust: plataforma de avaliação com integração CI/CD. Executa testes de qualidade automatizados em cada PR. O plano Starter é gratuito; o Pro custa $249/mês e acrescenta controle de acesso por papel e ambientes. Ideal para equipes que já executam testes automatizados de prompts. A documentação d
+- Os detalhes de planos e os preços acima foram lidos em 22 de dezembro de 2026 nas páginas dos fornecedores indicadas em Fontes. Os fornecedores os alteram; confira a página atual antes de comprar.
+- O que deve ser versionado junto com um prompt?
+- Versione o texto do prompt junto com o identificador do modelo, os parâmetros de decodificação como temperature e top-p, as descrições de ferramentas e as configurações de recuperação, porque a mudança em qualquer um deles pode alterar as saídas mesmo que o texto não mude. Um registro de versão por 
+- O que uma plataforma corporativa de governança de prompts deve oferecer?
+- Compare cinco controles com o plano que você compraria: histórico de versões imutável, rótulos de produção protegidos ou regras de aprovação, acesso por papéis com login único, testes automáticos a cada alteração e um log de auditoria exportável. Os fornecedores diferem: a página de preços do Langfu
+- Langfuse — Documentação: cache de prompts
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — Documentação: evals no CI
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — Changements du calendrier de l\'AI Act de l\'UE (règlement (UE) 2026/1744) lus dans des synthèses juridiques secondaires ; annonce Promptfoo/OpenAI, tarifs et fonctions de PromptHub, Braintrust et Langfuse, documentation du cache Langfuse et OWASP LLM07 lus le 22 décembre 2026
+- Gouvernance des prompts en production : 3 rôles, 3 gates de revue, rollback, piste d\'audit et plateformes, avec des repères sur le NIST AI RMF et l\'AI Act.
+- **La gouvernance des prompts regroupe les rôles, gates de révision et règles de déploiement qui contrôlent quels prompts passent en production.** Sans elle, les prompts changent en silence, sans trace ni rollback.
+- Gouvernance des prompts en production : 3 rôles, 3 gates de revue, rollback, piste d\'audit et plateformes, avec des repères sur le NIST AI RMF et l\'AI Act.
+- Versionnez l\'ensemble du prompt, pas seulement le texte : identifiant du modèle, paramètres de décodage, descriptions d\'outils et réglages de récupération peuvent à eux seuls changer les sorties
+- Un prompt gouverné ne se résume pas à son texte. Conservez dans le même enregistrement de version l\'identifiant du modèle, les paramètres de décodage (comme la temperature et le top-p), les descriptions d\'outils et les réglages de récupération, car la modification de l\'un d\'eux peut changer les 
+- La gouvernance des prompts est plus étroite que la gouvernance de l\'IA. Elle porte sur les instructions données à un modèle déployé ; la gouvernance de l\'IA au niveau du programme (politiques, comités de risques, inventaires de modèles) fixe le cadre dans lequel elle s\'exerce.
+- Gate 3 — Scan de sécurité : vérifiez les vecteurs d\'injection, la susceptibilité aux jailbreaks et les fuites de données sensibles. Pour les prompts internes sans saisie utilisateur, ce gate peut se réduire à une revue par checklist. Pour les prompts qui traitent des saisies utilisateur, lancez des
+- Adaptez la profondeur de chaque gate au risque, pas le fait de la consigner. Attribuez un niveau de risque à chaque prompt lors de son enregistrement : les prompts exposés aux utilisateurs, réglementés ou déclenchant des actions passent tous les gates en entier ; les prompts internes à faible risque
+- Vérifiez à quelle vitesse un rollback atteint les instances en cours d\'exécution. Les registres sont souvent lus via un cache côté client : la documentation de Langfuse indique un TTL par défaut de 60 secondes et renvoie la copie périmée pendant l\'actualisation en arrière-plan ; les instances peuv
+- Joignez l\'identifiant de version du prompt à chaque appel au modèle ou trace journalisé, afin de remonter d\'une mauvaise sortie à la version exacte qui l\'a produite. Les journaux de traces peuvent contenir des données personnelles ; appliquez aussi vos règles de protection des données et de conse
+- PromptHub : gestion des prompts avec contrôle de version, déploiement par branches et pipelines qui exécutent des évaluateurs à chaque commit ou merge. Formule gratuite ; formules payantes à partir de $12/mois (Pro) et $20/utilisateur/mois (Team) en facturation mensuelle. Sa page de tarifs ne mentio
+- Langfuse : plateforme open source d\'ingénierie LLM avec versioning des prompts et labels comme production. La formule cloud gratuite Hobby inclut le versioning des prompts ; les labels protégés, qui limitent qui peut déplacer le label production, nécessitent la formule Pro avec l\'option Teams ou E
+- Braintrust : plateforme d\'évaluation avec intégration CI/CD. Exécute des tests qualité automatisés à chaque PR. La formule Starter est gratuite ; Pro coûte $249/mois et ajoute le contrôle d\'accès par rôle et les environnements. Idéal pour les équipes qui exécutent déjà des tests de prompts automat
+- Les détails des formules et les tarifs ci-dessus ont été lus le 22 décembre 2026 sur les pages des éditeurs listées dans Sources. Les éditeurs les modifient ; consultez la page actuelle avant d\'acheter.
+- Que faut-il versionner avec un prompt ?
+- Versionnez le texte du prompt avec l\'identifiant du modèle, les paramètres de décodage comme la temperature et le top-p, les descriptions d\'outils et les réglages de récupération, car la modification de l\'un d\'eux peut changer les sorties alors que le texte reste le même. Un enregistrement de ve
+- Que doit offrir une plateforme d\'entreprise de gouvernance des prompts ?
+- Comparez cinq contrôles à la formule que vous achèteriez : historique de versions immuable, labels de production protégés ou règles d\'approbation, accès par rôles avec authentification unique, tests automatisés à chaque modification et journal d\'audit exportable. Les éditeurs diffèrent : la page d
+- Langfuse — Documentation : cache des prompts
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — Documentation : evals en CI
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — EU AI Actのスケジュール変更（規則（EU）2026/1744）は二次的な法務解説で読み取り、Promptfoo／OpenAIの発表、PromptHub・Braintrust・Langfuseの料金と機能、Langfuseのキャッシュ文書、OWASP LLM07は2026年12月22日に読み取った
+- 本番Promptガバナンスの実践：3つの役割、3つのレビューゲート、ロールバック、監査証跡、プラットフォーム選び。NIST AI RMFとEU AI Actへの参照付き。
+- 本番Promptガバナンスの実践：3つの役割、3つのレビューゲート、ロールバック、監査証跡、プラットフォーム選び。NIST AI RMFとEU AI Actへの参照付き。
+- Promptガバナンスは、3つの役割（作成者・レビュアー・承認者）、3つの必須レビューゲート、ロールバック手順によって、どのPromptが本番環境に到達するかを制御します。Promptは静かに失敗するため、ガバナンスが、その可視性を加えます。必要になる前にバージョン管理とロールバックを整えてください。準備があればロールバックは5分未満、なければ数時間かかります。
+- Promptは静かに失敗する。ガバナンスはデプロイ前後の可視性をもたらす
+- Promptのテキストだけでなく一式をバージョン管理する：モデル識別子、デコード設定、ツール説明、検索設定の変更だけでも出力は変わりうる
+- ガバナンス対象のPromptは、テキストだけではありません。モデル識別子、デコード設定（temperatureやtop-pなど）、ツール説明、検索設定を同じバージョン記録に保存してください。これらのどれが変わってもPromptテキストが同じまま出力が変わることがあるためです。
+- Promptガバナンスは、AIガバナンスより範囲が狭い概念です。対象は本番のモデルに与える指示であり、方針・リスク委員会・モデル台帳などプログラム全体のAIガバナンスが、その枠組みを定めます。
+- ゲート3 — セキュリティスキャン：インジェクションの経路、ジェイルブレイクへの脆弱性、機密データの漏洩を確認します。ユーザー入力のない社内専用Promptでは、このゲートはチェックリストによるレビューに簡略化できます。ユーザー入力を処理するPromptでは、自動インジェクションテストを実行します。さらに、Promptのテキストに認証情報や個人データが含まれていないかも確認します。OWASPのシステムプロンプト漏えい（LLM07:2025）の項目は、認証情報や接続文字列をシステムプロンプトに入れないよう勧めています。
+- ゲートの深さはリスクに合わせ、記録の有無は変えません。Promptを登録するときにリスク階層を割り当てます。ユーザー向け、規制対象、または操作を引き起こすPromptはすべてのゲートを完全に通し、リスクの低い社内Promptは軽い経路（例：ゲート1とピアチェック1回）にできます。階層と割り当てた人を変更履歴に残します。国内の例として、[株式会社renueの実践ガイド](https://renue.co.jp/blog/prompt-management-versioning-evaluation-pipeline-team-guide-2026)（2026年9月16日公開、2026年12月22
+- ロールバックが稼働中のインスタンスに届くまでの時間を確認してください。レジストリはクライアント側キャッシュ経由で読まれることが多く、Langfuseのドキュメントは既定のキャッシュTTLを60秒とし、バックグラウンドで更新する間は古いコピーを返すと説明しています。そのため、ラベルを動かした直後はインスタンスが古いPromptをしばらく使い続けることがあります（ドキュメントは2026年12月22日に読み取った）。インシデントを閉じる前に、各インスタンスが実際に配信しているバージョンを確認してください。
+- ログに記録するすべてのモデル呼び出しやトレースにPromptのバージョン識別子を付けると、不具合のある出力を、それを生成した正確なバージョンまでたどれます。トレースログには個人データが含まれることがあるため、データ保護と保存期間のルールをログの保管先にも適用してください。
+- PromptHub：バージョン管理、ブランチ単位のデプロイ、コミットやマージのたびに評価器を実行するパイプラインを備えたPrompt管理。無料プランあり。有料プランは月額課金でPro月額$12、Team 1ユーザーあたり月額$20から。料金ページには承認ワークフローや監査ログの記載がないため、サインオフにはGitのレビューを併用してください。Teamプランにはチームとユーザーの権限が記載されています。
+- Langfuse：Promptのバージョン管理とproductionなどのラベルを備えたオープンソースのLLMエンジニアリングプラットフォーム。無料のHobbyクラウドプランにPromptのバージョン管理が含まれます。productionラベルを動かせる人を制限する保護ラベルには、TeamsアドオンつきのProプランまたはEnterpriseが必要です。料金ページでは、監査ログはEnterpriseのみとされています。
+- Braintrust：CI/CD統合を備えた評価プラットフォーム。すべてのPRで自動品質テストを実行します。Starterプランは無料、Proは月額$249で、ロールベースのアクセス制御と環境が加わります。すでにPromptの自動テストを運用しているチームに向いています。ドキュメントには、CIでevalを実行するGitHub Actionの説明があります。
+- 上記のプラン内容と料金は、出典に挙げたベンダーのページから2026年12月22日に読み取ったものです。ベンダーは変更することがあるため、購入前に最新のページを確認してください。
+- Promptと一緒に何をバージョン管理すべきですか？
+- Promptテキストと合わせて、モデル識別子、temperatureやtop-pなどのデコード設定、ツール説明、検索設定をバージョン管理します。どれが変わってもテキストが同じまま出力が変わることがあるためです。組み合わせごとに1つのバージョン記録を持つと、ロールバックで整合した状態に戻せます。
+- エンタープライズ向けのPromptガバナンスプラットフォームには何が必要ですか？
+- 購入予定のプランで、次の5つの統制を確認してください：変更不可のバージョン履歴、保護されたproductionラベルまたは承認ルール、シングルサインオン付きのロールベースアクセス、変更ごとの自動テスト、エクスポート可能な監査ログ。ベンダーごとに異なり、Langfuseの料金ページでは監査ログはEnterpriseのみ、保護ラベルはTeamsアドオンつきProまたはEnterpriseとされ、PromptHubの料金ページには承認ワークフローも監査ログも記載がありません（2026年12月22日に読み取った）。
+- Langfuse — ドキュメント：プロンプトキャッシュ
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — ドキュメント：CIでのeval実行
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — تغييرات الجدول الزمني لقانون الذكاء الاصطناعي الأوروبي (اللائحة (EU) 2026/1744) قُرئت في ملخصات قانونية ثانوية؛ وإعلان Promptfoo/OpenAI وأسعار وميزات PromptHub وBraintrust وLangfuse ووثائق التخزين المؤقت في Langfuse وOWASP LLM07 قُرئت في 22 ديسمبر 2026
+- حوكمة التعليمات في الإنتاج: 3 أدوار و3 بوابات مراجعة والتراجع وسجل التدقيق والمنصات، مع إشارات إلى NIST AI RMF وقانون الذكاء الاصطناعي الأوروبي.
+- قانون الذكاء الاصطناعي الأوروبي: التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) تسري ابتداءً من 2 ديسمبر 2027 (اللائحة (EU) 2026/1744)؛ ويبقى التوثيق وإمكانية التتبع من المتطلبات الأساسية
+- حوكمة التعليمات في الإنتاج: 3 أدوار و3 بوابات مراجعة والتراجع وسجل التدقيق والمنصات، مع إشارات إلى NIST AI RMF وقانون الذكاء الاصطناعي الأوروبي.
+- أصدِر نسخاً لحزمة التعليمة كاملة لا للنص وحده: معرّف النموذج وإعدادات فك الترميز ووصف الأدوات وإعدادات الاسترجاع قد تغيّر المخرجات بمفردها
+- التعليمة الخاضعة للحوكمة أكثر من نصها. احفظ معرّف النموذج وإعدادات فك الترميز (مثل temperature وtop-p) ووصف الأدوات وإعدادات الاسترجاع في سجل الإصدار نفسه، لأن تغيير أي منها قد يغيّر المخرجات بينما يبقى نص التعليمة كما هو.
+- حوكمة التعليمات أضيق من حوكمة الذكاء الاصطناعي. فهي تغطي التعليمات الموجّهة إلى نموذج منشور؛ أما حوكمة الذكاء الاصطناعي على مستوى البرنامج (السياسات ولجان المخاطر وجرد النماذج) فتضع الإطار الذي تعمل ضمنه.
+- البوابة 3 — فحص الأمان: تحقق من متجهات الحقن، والقابلية للتحايل على القيود، وتسرب البيانات الحساسة. في التعليمات الداخلية فقط التي لا تتلقى إدخالاً من المستخدم يمكن تبسيط هذه البوابة إلى مراجعة بقائمة تحقق. وفي التعليمات التي تعالج إدخال المستخدم، شغِّل اختبارات حقن آلية. افحص نص التعليمة أيضاً بحثا
+- اجعل عمق كل بوابة متناسباً مع الخطر، لا قرار تسجيلها. عيّن مستوى خطر لكل تعليمة عند تسجيلها: التعليمات الموجهة للمستخدمين أو الخاضعة للتنظيم أو المحفِّزة لإجراءات تمر بكل البوابات كاملة؛ أما التعليمات الداخلية منخفضة الخطر فيمكن أن تسلك مساراً أخف (مثل البوابة 1 مع مراجعة نظير واحدة). دوّن المستوى و
+- تحقق من سرعة وصول التراجع إلى المثيلات العاملة. تُقرأ السجلات غالباً عبر ذاكرة تخزين مؤقت لدى العميل: تذكر وثائق Langfuse مدة صلاحية افتراضية قدرها 60 ثانية وتقدّم النسخة القديمة أثناء تحديثها في الخلفية، لذا قد تحتفظ المثيلات بالتعليمة القديمة لوقت قصير بعد نقل الوسم (الوثائق قُرئت في 22 ديسمبر 202
+- أرفق معرّف إصدار التعليمة بكل استدعاء للنموذج أو تتبّع مسجَّل، ليمكن تتبّع المخرجات السيئة إلى الإصدار الدقيق الذي أنتجها. قد تحتوي سجلات التتبّع على بيانات شخصية، لذا طبّق قواعد حماية البيانات والاحتفاظ لديك على مخزن السجلات أيضاً.
+- PromptHub: إدارة التعليمات مع التحكم في الإصدارات والنشر القائم على الفروع وخطوط معالجة تشغّل المقيّمات عند كل إيداع أو دمج. خطة مجانية؛ تبدأ الخطط المدفوعة من $12 شهرياً (Pro) و$20 للمستخدم شهرياً (Team) عند الفوترة الشهرية. لا تذكر صفحة الأسعار لديهم سير عمل للموافقات ولا سجل تدقيق، لذا اقرنه بمرا
+- Langfuse: منصة مفتوحة المصدر لهندسة LLM مع إصدارات للتعليمات ووسوم مثل production. تتضمن الخطة السحابية المجانية Hobby إصدارات التعليمات؛ أما الوسوم المحمية، التي تقيّد من يستطيع نقل وسم production، فتتطلب خطة Pro مع الإضافة Teams أو خطة Enterprise. تدرج صفحة الأسعار لديهم سجلات التدقيق في Enterpris
+- Braintrust: منصة تقييم مع تكامل CI/CD. تشغّل اختبارات جودة آلية عند كل طلب دمج. خطة Starter مجانية؛ وخطة Pro بسعر $249 شهرياً وتضيف التحكم في الوصول القائم على الأدوار والبيئات. الأفضل للفرق التي تشغّل اختبارات تعليمات آلية بالفعل. تصف وثائقهم إجراء GitHub Action لتشغيل التقييمات في التكامل المستمر.
+- قُرئت تفاصيل الخطط والأسعار أعلاه في صفحات الموردين المذكورة في المصادر بتاريخ 22 ديسمبر 2026. قد يغيّرها الموردون، فراجع الصفحة الحالية قبل الشراء.
+- ما الذي ينبغي أن يُدار بالإصدارات مع التعليمة؟
+- أصدِر نسخاً لنص التعليمة مع معرّف النموذج وإعدادات فك الترميز مثل temperature وtop-p ووصف الأدوات وإعدادات الاسترجاع، لأن تغيير أي منها قد يغيّر المخرجات بينما يبقى النص ثابتاً. سجل إصدار واحد لكل مجموعة يجعل التراجع يعيد حالة متسقة.
+- ماذا ينبغي أن توفّر منصة حوكمة التعليمات للمؤسسات؟
+- قارن خمسة ضوابط بالخطة التي تنوي شراءها: سجل إصدارات غير قابل للتعديل، ووسوم إنتاج محمية أو قواعد موافقة، وتحكم في الوصول بالأدوار مع تسجيل دخول موحّد، واختبارات آلية عند كل تغيير، وسجل تدقيق قابل للتصدير. يختلف الموردون: تدرج صفحة أسعار Langfuse سجلات التدقيق في Enterprise فقط والوسوم المحمية في Pr
+- Langfuse — الوثائق: التخزين المؤقت للتعليمات
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — الوثائق: تشغيل التقييمات في التكامل المستمر
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — 欧盟AI法案时间表调整（条例（EU）2026/1744）读取自二手法律解读；Promptfoo/OpenAI公告、PromptHub、Braintrust和Langfuse的价格与功能、Langfuse缓存文档以及OWASP LLM07均于2026年12月22日读取
+- 生产环境Prompt治理：角色、审查门控与平台工具
+- 生产环境Prompt治理实践：3个角色、3道审查门控、回滚流程、审计记录与平台选择，并附NIST AI RMF和欧盟AI法案的参考说明与链接。
+- 生产环境Prompt治理实践：3个角色、3道审查门控、回滚流程、审计记录与平台选择，并附NIST AI RMF和欧盟AI法案的参考说明与链接。
+- 对完整的Prompt组合做版本管理，而不只是文本：模型标识、解码设置、工具描述和检索设置的变化本身就可能改变输出
+- 受治理的Prompt不只是它的文本。请把模型标识、解码设置（如temperature和top-p）、工具描述和检索设置保存在同一条版本记录中，因为其中任何一项变化，都可能在Prompt文本完全不变时改变输出。
+- Prompt治理的范围比AI治理更窄。它管的是给已部署模型的指令；而项目层面的AI治理（政策、风险委员会、模型清单）则划定Prompt治理运作的框架。
+- 门控3 — 安全扫描：检查注入向量、越狱易感性和敏感数据泄露。对没有用户输入的纯内部Prompt，该门控可简化为清单审查。对处理用户输入的Prompt，应运行自动化注入测试。另外，还要检查Prompt文本中是否含有凭据和个人数据：OWASP关于系统提示词泄露的条目（LLM07:2025）建议不要把凭据或连接字符串放进系统提示词。
+- 门控的深度应与风险匹配，而不是决定是否记录。登记Prompt时为其指定风险层级：面向用户、受监管或会触发操作的Prompt要完整通过所有门控；低风险的内部Prompt可走较轻的路径（例如门控1加一次同行检查）。把层级和指定人写入变更日志。
+- 请确认回滚多快能传到正在运行的实例。注册表通常经由客户端缓存读取：Langfuse文档给出的默认缓存TTL为60秒，并在后台刷新时先返回过期副本，因此标签移动后，实例可能短暂继续使用旧Prompt（文档于2026年12月22日读取）。关闭事件前，请确认每个实例实际提供的是哪个版本。
+- 把Prompt的版本标识附加到每一次记录的模型调用或追踪上，这样就能把一次糟糕的输出追溯到产生它的确切版本。追踪日志可能包含个人数据，因此也要把你的数据保护和保留规则应用到日志存储上。
+- PromptHub：提供版本控制、基于分支的部署，以及在每次提交或合并时运行评估器的流水线的Prompt管理工具。提供免费方案；付费方案按月计费，Pro为$12/月，Team为$20/用户/月。其定价页面未列出审批工作流或审计日志，因此签字环节请搭配Git审查。Team方案列出了团队和用户权限。
+- Langfuse：开源的LLM工程平台，支持Prompt版本管理和production等标签。免费的Hobby云方案包含Prompt版本管理；用于限制谁能移动production标签的受保护标签，需要带Teams附加包的Pro方案或Enterprise方案。其定价页面把审计日志列为仅限Enterprise。
+- Braintrust：具有CI/CD集成的评估平台。在每个PR上运行自动质量测试。Starter方案免费；Pro为$249/月，并增加基于角色的访问控制和环境。最适合已经在运行自动化Prompt测试的团队。其文档介绍了在CI中运行eval的GitHub Action。
+- 上文的方案细节和价格于2026年12月22日读取自“来源”中列出的厂商页面。厂商可能调整，购买前请查看最新页面。
+- 请把Prompt文本与模型标识、temperature和top-p等解码设置、工具描述和检索设置一起做版本管理，因为其中任何一项变化都可能在文本不变时改变输出。每种组合保存一条版本记录，回滚时就能恢复到一致的状态。
+- 请对照你打算购买的方案核对五项控制：不可变的版本历史、受保护的production标签或审批规则、带单点登录的基于角色的访问、每次变更的自动化测试，以及可导出的审计日志。各厂商不同：Langfuse定价页面把审计日志列为仅限Enterprise，受保护标签在带Teams附加包的Pro或Enterprise中提供；PromptHub定价页面既未列出审批工作流，也未列出审计日志（2026年12月22日读取）。
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — 文档：在CI中运行eval
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — EU AI Act 일정 변경(Regulation (EU) 2026/1744)은 2차 법률 해설에서 읽었고, Promptfoo/OpenAI 발표, PromptHub·Braintrust·Langfuse의 가격과 기능, Langfuse 캐시 문서, OWASP LLM07은 2026년 12월 22일에 읽음
+- 프롬프트 거버넌스: 역할, 검토 게이트와 도구 선택
+- 프로덕션 프롬프트 거버넌스: 3개 역할, 3개 검토 게이트, 롤백, 감사 추적, 플랫폼 선택. NIST AI RMF와 EU AI Act 참고 정보 포함.
+- 프로덕션 프롬프트 거버넌스: 3개 역할, 3개 검토 게이트, 롤백, 감사 추적, 플랫폼 선택. NIST AI RMF와 EU AI Act 참고 정보 포함.
+- 텍스트만이 아니라 프롬프트 전체 묶음을 버전 관리하십시오. 모델 식별자, 디코딩 설정, 도구 설명, 검색 설정만 바뀌어도 출력이 달라질 수 있습니다
+- 거버넌스 대상 프롬프트는 텍스트가 전부가 아닙니다. 모델 식별자, 디코딩 설정(temperature, top-p 등), 도구 설명, 검색 설정을 같은 버전 기록에 저장하십시오. 이 중 하나만 바뀌어도 프롬프트 텍스트가 같은 채로 출력이 달라질 수 있기 때문입니다.
+- 프롬프트 거버넌스는 AI 거버넌스보다 범위가 좁습니다. 배포된 모델에 주는 지시를 다루며, 정책·위험 위원회·모델 목록 같은 프로그램 차원의 AI 거버넌스가 그 틀을 정합니다.
+- 게이트 3 — 보안 스캔: 인젝션 경로, 탈옥 취약성, 민감한 데이터 유출을 점검합니다. 사용자 입력이 없는 내부 전용 프롬프트는 이 게이트를 체크리스트 검토로 간소화할 수 있습니다. 사용자 입력을 처리하는 프롬프트는 자동화 인젝션 테스트를 실행하십시오. 프롬프트 텍스트에 자격 증명과 개인 데이터가 들어 있지 않은지도 점검하십시오. OWASP의 시스템 프롬프트 유출 항목(LLM07:2025)은 자격 증명이나 연결 문자열을 시스템 프롬프트에 넣지 말라고 권고합니다.
+- 게이트의 깊이를 위험도에 맞추되, 기록 여부는 바꾸지 마십시오. 프롬프트를 등록할 때 위험 등급을 지정합니다. 사용자 대면, 규제 대상 또는 동작을 일으키는 프롬프트는 모든 게이트를 온전히 거치고, 위험이 낮은 내부 프롬프트는 더 가벼운 경로(예: 게이트 1과 동료 검토 1회)를 택할 수 있습니다. 등급과 지정한 사람을 변경 로그에 남기십시오. 국내 사례로, [삼성SDS 인사이트 리포트](https://www.samsungsds.com/kr/insights/prompt-governance-is-the-new-data-governan
+- 롤백이 실행 중인 인스턴스에 얼마나 빨리 반영되는지 확인하십시오. 레지스트리는 흔히 클라이언트 측 캐시를 거쳐 읽힙니다. Langfuse 문서는 기본 캐시 TTL을 60초로 밝히고 있으며, 백그라운드에서 갱신하는 동안 오래된 사본을 반환하므로 레이블을 옮긴 직후에도 인스턴스가 잠시 이전 프롬프트를 쓸 수 있습니다(문서는 2026년 12월 22일에 읽음). 인시던트를 종료하기 전에 각 인스턴스가 실제로 제공하는 버전을 확인하십시오.
+- 기록하는 모든 모델 호출이나 트레이스에 프롬프트 버전 식별자를 붙이면, 잘못된 출력을 그것을 만든 정확한 버전까지 추적할 수 있습니다. 트레이스 로그에는 개인 데이터가 들어 있을 수 있으므로 데이터 보호와 보관 규칙을 로그 저장소에도 적용하십시오.
+- PromptHub: 버전 관리, 브랜치 기반 배포, 모든 커밋이나 병합마다 평가자를 실행하는 파이프라인을 갖춘 프롬프트 관리. 무료 요금제가 있으며, 유료 요금제는 월 결제 기준 월 $12(Pro)와 사용자당 월 $20(Team)부터입니다. 요금 페이지에는 승인 워크플로나 감사 로그가 나와 있지 않으므로, 서명은 Git 검토와 함께 운영하십시오. Team 요금제에는 팀 및 사용자 권한이 나와 있습니다.
+- Langfuse: 프롬프트 버전 관리와 production 같은 레이블을 제공하는 오픈소스 LLM 엔지니어링 플랫폼. 무료 Hobby 클라우드 요금제에 프롬프트 버전 관리가 포함됩니다. production 레이블을 옮길 수 있는 사람을 제한하는 보호된 레이블은 Teams 애드온이 있는 Pro 요금제 또는 Enterprise가 필요합니다. 요금 페이지에서는 감사 로그가 Enterprise 전용으로 표시되어 있습니다.
+- Braintrust: CI/CD 통합을 갖춘 평가 플랫폼. 모든 PR에서 자동화 품질 테스트를 실행합니다. Starter 요금제는 무료이고, Pro는 월 $249이며 역할 기반 접근 제어와 환경이 추가됩니다. 이미 자동화 프롬프트 테스트를 운영하는 팀에 적합합니다. 문서에는 CI에서 eval을 실행하는 GitHub Action이 설명되어 있습니다.
+- 위의 요금제 세부 내용과 가격은 2026년 12월 22일에 출처에 나열된 각 벤더 페이지에서 읽은 것입니다. 벤더가 변경할 수 있으므로 구매 전에 최신 페이지를 확인하십시오.
+- 프롬프트와 함께 무엇을 버전 관리해야 합니까?
+- 프롬프트 텍스트와 함께 모델 식별자, temperature·top-p 같은 디코딩 설정, 도구 설명, 검색 설정을 버전 관리하십시오. 이 중 하나만 바뀌어도 텍스트가 같은 채로 출력이 달라질 수 있습니다. 조합마다 버전 기록을 하나씩 두면 롤백 때 일관된 상태가 복원됩니다.
+- 기업용 프롬프트 거버넌스 플랫폼은 무엇을 제공해야 합니까?
+- 구매하려는 요금제에서 다섯 가지 통제를 확인하십시오. 변경 불가능한 버전 이력, 보호된 production 레이블 또는 승인 규칙, 싱글 사인온을 갖춘 역할 기반 접근, 변경마다 실행되는 자동 테스트, 내보낼 수 있는 감사 로그입니다. 벤더마다 다릅니다. Langfuse 요금 페이지는 감사 로그를 Enterprise 전용으로, 보호된 레이블을 Teams 애드온이 있는 Pro 또는 Enterprise로 표시하며, PromptHub 요금 페이지에는 승인 워크플로도 감사 로그도 나와 있지 않습니다(2026년 12월 22일에 읽음).
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — 문서: CI에서 eval 실행
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+
+## 2026-12-22 (vs origin/main)
+- 2026-12-22 — EU AI Act timeline changes (Regulation (EU) 2026/1744) read in secondary legal summaries; Promptfoo/OpenAI announcement, PromptHub, Braintrust and Langfuse pricing and features, Langfuse caching documentation and OWASP LLM07 read on 22 December 2026
+- Prompt governance for production: 3 roles, 3 review gates, rollback, audit trail and platform options, with pointers to NIST AI RMF and the EU AI Act.
+- Prompt governance for production: 3 roles, 3 review gates, rollback, audit trail and platform options, with pointers to NIST AI RMF and the EU AI Act.
+- prompt governance platform
+- prompt governance software
+- Version the whole prompt bundle, not only the text: model identifier, decoding settings, tool descriptions and retrieval settings can change outputs on their own
+- A governed prompt is more than its text. Store the model identifier, decoding settings such as temperature and top-p, tool descriptions and retrieval settings in the same version record, because a change to any of them can alter outputs while the prompt text stays identical.
+- Prompt governance is narrower than AI governance. It covers the instructions given to a deployed model; program-level AI governance (policies, risk committees, model inventories) sets the frame inside which prompt governance operates.
+- Gate 3 — Security scan: check for injection vectors, jailbreak susceptibility, and sensitive data leakage. For internal-only prompts with no user input, this gate can be simplified to a checklist review. For prompts that process user input, run automated injection tests. Also scan the prompt text fo
+- Scale how deep each gate goes to the risk, not whether it is recorded. Give each prompt a risk tier when it is registered: user-facing, regulated or action-triggering prompts take all gates in full; low-risk internal prompts can take a lighter path (for example Gate 1 plus one peer check). Write the
+- Check how fast a rollback reaches running instances. Registries are often read through a client-side cache: the Langfuse documentation gives a default cache TTL of 60 seconds and serves the stale copy while it refreshes in the background, so instances can keep the old prompt briefly after the label 
+- Attach the prompt version identifier to every logged model call or trace, so a bad output can be traced to the exact version that produced it. Trace logs can contain personal data, so apply your data-protection and retention rules to the log store as well.
+- PromptHub: prompt management with version control, branch-based deployment, and pipelines that run evaluators on every commit or merge. Free plan; paid plans start at $12/month (Pro) and $20/user/month (Team) on monthly billing. Its pricing page does not list approval workflows or an audit log, so p
+- Langfuse: open-source LLM engineering platform with prompt versioning and labels such as production. The free Hobby cloud plan includes prompt versioning; protected labels, which restrict who can move the production label, need the Pro plan with the Teams add-on or Enterprise. Its pricing page lists
+- Braintrust: evaluation platform with CI/CD integration. Runs automated quality tests on every PR. The Starter plan is free; Pro is $249/month and adds role-based access control and environments. Best for teams that already run automated prompt tests. Its documentation describes a GitHub Action for r
+- Plan details and prices above were read from the vendor pages listed in Sources on 22 December 2026. Vendors change them, so check the current page before you buy.
+- What should be versioned together with a prompt?
+- Version the prompt text together with the model identifier, decoding settings such as temperature and top-p, tool descriptions and retrieval settings, because a change to any of them can alter outputs while the text stays the same. One version record per combination lets a rollback restore a consist
+- What should an enterprise prompt governance platform provide?
+- Check five controls against the plan you would buy: immutable version history, protected production labels or approval rules, role-based access with single sign-on, automated tests on every change, and an exportable audit log. Vendors differ: the Langfuse pricing page lists audit logs as Enterprise-
+- Langfuse — Documentation: Prompt Caching
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — Documentation: Run Evals in CI
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — Änderungen im Zeitplan der EU-KI-Verordnung (Verordnung (EU) 2026/1744) in juristischen Zusammenfassungen gelesen; Promptfoo/OpenAI-Ankündigung, Preise und Funktionen von PromptHub, Braintrust und Langfuse, Langfuse-Caching-Dokumentation und OWASP LLM07 am 22. Dezember 2026 gelesen
+- Prompt-Governance in Produktion: 3 Rollen, 3 Review-Gates, Rollback, Audit-Trail und Plattformen, mit Hinweisen zu NIST AI RMF und EU AI Act.
+- **Prompt-Governance ist das System aus Rollen, Review-Gates und Deployment-Regeln, das steuert, welche Prompts in Produktion live gehen.** Ohne sie ändern sich Prompts lautlos, ohne Genehmigungsspur und Rollback-Pfad.
+- Prompt-Governance in Produktion: 3 Rollen, 3 Review-Gates, Rollback, Audit-Trail und Plattformen, mit Hinweisen zu NIST AI RMF und EU AI Act.
+- Versionieren Sie das gesamte Prompt-Paket, nicht nur den Text: Modellkennung, Decoding-Einstellungen, Tool-Beschreibungen und Retrieval-Einstellungen können die Ausgaben allein verändern
+- Ein Prompt unter Governance besteht aus mehr als seinem Text. Legen Sie Modellkennung, Decoding-Einstellungen wie Temperature und Top-p, Tool-Beschreibungen und Retrieval-Einstellungen im selben Versionseintrag ab, denn jede dieser Änderungen kann die Ausgaben verändern, während der Prompt-Text iden
+- Prompt-Governance ist enger gefasst als KI-Governance. Sie betrifft die Anweisungen an ein produktiv eingesetztes Modell; KI-Governance auf Programmebene (Richtlinien, Risikogremien, Modellinventare) setzt den Rahmen, in dem Prompt-Governance arbeitet.
+- Gate 3 — Sicherheitsscan: Auf Injection-Vektoren, Jailbreak-Anfälligkeit und Abfluss sensibler Daten prüfen. Für rein interne Prompts ohne Nutzereingabe genügt eine vereinfachte Checklisten-Prüfung. Für Prompts, die Nutzereingaben verarbeiten, führen Sie automatisierte Injection-Tests durch. Prüfen 
+- Richten Sie die Tiefe jedes Gates am Risiko aus, nicht danach, ob es protokolliert wird. Weisen Sie jedem Prompt bei der Registrierung eine Risikostufe zu: nutzernahe, regulierte oder aktionsauslösende Prompts durchlaufen alle Gates vollständig; risikoarme interne Prompts können einen leichteren Weg
+- Prüfen Sie, wie schnell ein Rollback bei laufenden Instanzen ankommt. Registries werden oft über einen clientseitigen Cache gelesen: Die Langfuse-Dokumentation nennt eine Standard-TTL von 60 Sekunden und liefert die veraltete Kopie aus, während sie im Hintergrund aktualisiert wird; Instanzen können 
+- Hängen Sie die Versionskennung des Prompts an jeden protokollierten Modellaufruf oder Trace, damit sich eine schlechte Ausgabe auf die exakte Version zurückführen lässt. Trace-Protokolle können personenbezogene Daten enthalten; wenden Sie Ihre Datenschutz- und Aufbewahrungsregeln deshalb auch auf de
+- PromptHub: Prompt-Management mit Versionskontrolle, branchbasiertem Deployment und Pipelines, die bei jedem Commit oder Merge Evaluatoren ausführen. Kostenloser Tarif; kostenpflichtige Tarife ab 12 $/Monat (Pro) und 20 $/Nutzer/Monat (Team) bei monatlicher Abrechnung. Die Preisseite nennt weder Frei
+- Langfuse: Open-Source-Plattform für LLM-Engineering mit Prompt-Versionierung und Labels wie production. Der kostenlose Hobby-Cloud-Tarif enthält Prompt-Versionierung; geschützte Labels, die einschränken, wer das production-Label verschieben darf, erfordern den Pro-Tarif mit dem Teams-Add-on oder Ent
+- Braintrust: Evaluierungsplattform mit CI/CD-Integration. Führt bei jedem PR automatisierte Qualitätstests durch. Der Starter-Tarif ist kostenlos; Pro kostet 249 $/Monat und ergänzt rollenbasierte Zugriffskontrolle und Umgebungen. Am besten für Teams, die bereits automatisierte Prompt-Tests betreiben
+- Tarifdetails und Preise oben wurden am 22. Dezember 2026 auf den in den Quellen genannten Anbieterseiten gelesen. Anbieter ändern sie; prüfen Sie die aktuelle Seite vor dem Kauf.
+- Was sollte zusammen mit einem Prompt versioniert werden?
+- Versionieren Sie den Prompt-Text gemeinsam mit Modellkennung, Decoding-Einstellungen wie Temperature und Top-p, Tool-Beschreibungen und Retrieval-Einstellungen, denn jede dieser Änderungen kann die Ausgaben verändern, obwohl der Text gleich bleibt. Ein Versionseintrag pro Kombination stellt bei eine
+- Was sollte eine Enterprise-Plattform für Prompt-Governance bieten?
+- Prüfen Sie fünf Kontrollen gegen den Tarif, den Sie kaufen würden: unveränderlicher Versionsverlauf, geschützte Production-Labels oder Freigaberegeln, rollenbasierter Zugriff mit Single Sign-on, automatisierte Tests bei jeder Änderung und ein exportierbares Audit-Log. Die Anbieter unterscheiden sich
+- Langfuse — Dokumentation: Prompt-Caching
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — Dokumentation: Evals in der CI
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — Cambios del calendario de la Ley de IA de la UE (Reglamento (UE) 2026/1744) leídos en resúmenes jurídicos secundarios; anuncio de Promptfoo/OpenAI, precios y funciones de PromptHub, Braintrust y Langfuse, documentación de caché de Langfuse y OWASP LLM07 leídos el 22 de diciembre de 2026
+- Gobernanza de prompts en producción: 3 roles, 3 gates de revisión, rollback, auditoría y plataformas, con referencias a NIST AI RMF y a la Ley de IA.
+- **La gobernanza de prompts es el conjunto de roles, gates de revisión y reglas de despliegue que controla qué prompts se ponen en vivo en producción.** Sin ella, los prompts cambian en silencio y sin ruta de rollback.
+- Gobernanza de prompts en producción: 3 roles, 3 gates de revisión, rollback, auditoría y plataformas, con referencias a NIST AI RMF y a la Ley de IA.
+- Versione el paquete completo del prompt, no solo el texto: el identificador del modelo, los ajustes de decodificación, las descripciones de herramientas y los ajustes de recuperación pueden cambiar las salidas por sí solos
+- Un prompt gobernado es más que su texto. Guarde en el mismo registro de versión el identificador del modelo, los ajustes de decodificación (como temperature y top-p), las descripciones de herramientas y los ajustes de recuperación, porque un cambio en cualquiera de ellos puede alterar las salidas au
+- La gobernanza de prompts es más acotada que la gobernanza de la IA. Abarca las instrucciones que recibe un modelo desplegado; la gobernanza de IA a nivel de programa (políticas, comités de riesgo, inventarios de modelos) fija el marco en el que opera.
+- Gate 3 — Escaneo de seguridad: compruebe vectores de injection, susceptibilidad a jailbreak y filtración de datos sensibles. En prompts solo internos y sin entrada de usuario, este gate puede simplificarse a una revisión con lista de verificación. En prompts que procesan entrada de usuario, ejecute 
+- Ajuste la profundidad de cada gate al riesgo, no si se registra o no. Asigne un nivel de riesgo a cada prompt al registrarlo: los prompts de cara al usuario, regulados o que desencadenan acciones pasan todos los gates completos; los prompts internos de bajo riesgo pueden seguir una vía más ligera (p
+- Compruebe con qué rapidez llega un rollback a las instancias en ejecución. Los registros suelen leerse a través de una caché del lado del cliente: la documentación de Langfuse indica un TTL predeterminado de 60 segundos y sirve la copia obsoleta mientras se actualiza en segundo plano, de modo que la
+- Adjunte el identificador de versión del prompt a cada llamada al modelo o traza registrada, para poder rastrear una mala salida hasta la versión exacta que la produjo. Los logs de trazas pueden contener datos personales, así que aplique también sus reglas de protección de datos y de conservación al 
+- PromptHub: gestión de prompts con control de versiones, despliegue basado en ramas y pipelines que ejecutan evaluadores en cada commit o merge. Plan gratuito; los planes de pago empiezan en $12/mes (Pro) y $20/usuario/mes (Team) con facturación mensual. Su página de precios no menciona flujos de apr
+- Langfuse: plataforma de ingeniería de LLM de código abierto con versionado de prompts y etiquetas como production. El plan Hobby gratuito en la nube incluye el versionado de prompts; las etiquetas protegidas, que restringen quién puede mover la etiqueta production, requieren el plan Pro con el compl
+- Braintrust: plataforma de evaluación con integración CI/CD. Ejecuta pruebas de calidad automatizadas en cada PR. El plan Starter es gratuito; Pro cuesta $249/mes y añade control de acceso basado en roles y entornos. Es la opción más adecuada para equipos que ya ejecutan pruebas automatizadas de prom
+- Los detalles de planes y los precios anteriores se leyeron el 22 de diciembre de 2026 en las páginas de los proveedores indicadas en Fuentes. Los proveedores los cambian; consulte la página vigente antes de comprar.
+- ¿Qué debe versionarse junto con un prompt?
+- Versione el texto del prompt junto con el identificador del modelo, los ajustes de decodificación como temperature y top-p, las descripciones de herramientas y los ajustes de recuperación, porque un cambio en cualquiera puede alterar las salidas aunque el texto no cambie. Un registro de versión por 
+- ¿Qué debe ofrecer una plataforma empresarial de gobernanza de prompts?
+- Compare cinco controles con el plan que compraría: historial de versiones inmutable, etiquetas de producción protegidas o reglas de aprobación, acceso basado en roles con inicio de sesión único, pruebas automáticas en cada cambio y un log de auditoría exportable. Los proveedores difieren: la página 
+- Langfuse — Documentación: caché de prompts
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — Documentación: evals en CI
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — Mudanças no cronograma da Lei de IA da UE (Regulamento (UE) 2026/1744) lidas em resumos jurídicos secundários; anúncio do Promptfoo/OpenAI, preços e recursos de PromptHub, Braintrust e Langfuse, documentação de cache do Langfuse e OWASP LLM07 lidos em 22 de dezembro de 2026
+- Governança de prompts em produção: 3 papéis, 3 gates de revisão, rollback, auditoria e plataformas, com referências ao NIST AI RMF e à Lei de IA da UE.
+- **A governança de prompts é o conjunto de papéis, gates de revisão e regras de implantação que controla quais prompts entram em produção.** Sem ela, os prompts mudam em silêncio e sem caminho de rollback.
+- Governança de prompts em produção: 3 papéis, 3 gates de revisão, rollback, auditoria e plataformas, com referências ao NIST AI RMF e à Lei de IA da UE.
+- Versione o pacote completo do prompt, não só o texto: identificador do modelo, parâmetros de decodificação, descrições de ferramentas e configurações de recuperação podem mudar as saídas por si só
+- Um prompt governado é mais do que o seu texto. Guarde no mesmo registro de versão o identificador do modelo, os parâmetros de decodificação (como temperature e top-p), as descrições de ferramentas e as configurações de recuperação, porque a mudança em qualquer um deles pode alterar as saídas mesmo c
+- A governança de prompts é mais restrita que a governança de IA. Ela cobre as instruções dadas a um modelo em produção; a governança de IA no nível do programa (políticas, comitês de risco, inventários de modelos) define o quadro em que a governança de prompts opera.
+- Gate 3 — Varredura de segurança: verifique vetores de injection, suscetibilidade a jailbreak e vazamento de dados sensíveis. Para prompts apenas internos, sem entrada do usuário, este gate pode ser simplificado para uma revisão por lista de verificação. Para prompts que processam entrada do usuário,
+- Ajuste a profundidade de cada gate ao risco, não o fato de ele ser registrado. Atribua um nível de risco a cada prompt ao registrá-lo: prompts voltados ao usuário, regulados ou que disparam ações passam por todos os gates por completo; prompts internos de baixo risco podem seguir um caminho mais lev
+- Verifique com que rapidez um rollback chega às instâncias em execução. Os registros costumam ser lidos por um cache no lado do cliente: a documentação do Langfuse informa um TTL padrão de 60 segundos e entrega a cópia desatualizada enquanto atualiza em segundo plano, então as instâncias podem manter
+- Anexe o identificador de versão do prompt a cada chamada ao modelo ou trace registrado, para rastrear uma saída ruim até a versão exata que a gerou. Os logs de trace podem conter dados pessoais; aplique também suas regras de proteção de dados e de retenção ao armazenamento de logs.
+- PromptHub: gerenciamento de prompts com controle de versões, implantação baseada em branches e pipelines que executam avaliadores a cada commit ou merge. Plano gratuito; planos pagos a partir de $12/mês (Pro) e $20/usuário/mês (Team) na cobrança mensal. A página de preços não lista fluxos de aprovaç
+- Langfuse: plataforma open source de engenharia de LLMs com versionamento de prompts e rótulos como production. O plano gratuito Hobby na nuvem inclui versionamento de prompts; rótulos protegidos, que restringem quem pode mover o rótulo production, exigem o plano Pro com o complemento Teams ou o Ente
+- Braintrust: plataforma de avaliação com integração CI/CD. Executa testes de qualidade automatizados em cada PR. O plano Starter é gratuito; o Pro custa $249/mês e acrescenta controle de acesso por papel e ambientes. Ideal para equipes que já executam testes automatizados de prompts. A documentação d
+- Os detalhes de planos e os preços acima foram lidos em 22 de dezembro de 2026 nas páginas dos fornecedores indicadas em Fontes. Os fornecedores os alteram; confira a página atual antes de comprar.
+- O que deve ser versionado junto com um prompt?
+- Versione o texto do prompt junto com o identificador do modelo, os parâmetros de decodificação como temperature e top-p, as descrições de ferramentas e as configurações de recuperação, porque a mudança em qualquer um deles pode alterar as saídas mesmo que o texto não mude. Um registro de versão por 
+- O que uma plataforma corporativa de governança de prompts deve oferecer?
+- Compare cinco controles com o plano que você compraria: histórico de versões imutável, rótulos de produção protegidos ou regras de aprovação, acesso por papéis com login único, testes automáticos a cada alteração e um log de auditoria exportável. Os fornecedores diferem: a página de preços do Langfu
+- Langfuse — Documentação: cache de prompts
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — Documentação: evals no CI
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — Changements du calendrier de l\'AI Act de l\'UE (règlement (UE) 2026/1744) lus dans des synthèses juridiques secondaires ; annonce Promptfoo/OpenAI, tarifs et fonctions de PromptHub, Braintrust et Langfuse, documentation du cache Langfuse et OWASP LLM07 lus le 22 décembre 2026
+- Gouvernance des prompts en production : 3 rôles, 3 gates de revue, rollback, piste d\'audit et plateformes, avec des repères sur le NIST AI RMF et l\'AI Act.
+- **La gouvernance des prompts regroupe les rôles, gates de révision et règles de déploiement qui contrôlent quels prompts passent en production.** Sans elle, les prompts changent en silence, sans trace ni rollback.
+- Gouvernance des prompts en production : 3 rôles, 3 gates de revue, rollback, piste d\'audit et plateformes, avec des repères sur le NIST AI RMF et l\'AI Act.
+- Versionnez l\'ensemble du prompt, pas seulement le texte : identifiant du modèle, paramètres de décodage, descriptions d\'outils et réglages de récupération peuvent à eux seuls changer les sorties
+- Un prompt gouverné ne se résume pas à son texte. Conservez dans le même enregistrement de version l\'identifiant du modèle, les paramètres de décodage (comme la temperature et le top-p), les descriptions d\'outils et les réglages de récupération, car la modification de l\'un d\'eux peut changer les 
+- La gouvernance des prompts est plus étroite que la gouvernance de l\'IA. Elle porte sur les instructions données à un modèle déployé ; la gouvernance de l\'IA au niveau du programme (politiques, comités de risques, inventaires de modèles) fixe le cadre dans lequel elle s\'exerce.
+- Gate 3 — Scan de sécurité : vérifiez les vecteurs d\'injection, la susceptibilité aux jailbreaks et les fuites de données sensibles. Pour les prompts internes sans saisie utilisateur, ce gate peut se réduire à une revue par checklist. Pour les prompts qui traitent des saisies utilisateur, lancez des
+- Adaptez la profondeur de chaque gate au risque, pas le fait de la consigner. Attribuez un niveau de risque à chaque prompt lors de son enregistrement : les prompts exposés aux utilisateurs, réglementés ou déclenchant des actions passent tous les gates en entier ; les prompts internes à faible risque
+- Vérifiez à quelle vitesse un rollback atteint les instances en cours d\'exécution. Les registres sont souvent lus via un cache côté client : la documentation de Langfuse indique un TTL par défaut de 60 secondes et renvoie la copie périmée pendant l\'actualisation en arrière-plan ; les instances peuv
+- Joignez l\'identifiant de version du prompt à chaque appel au modèle ou trace journalisé, afin de remonter d\'une mauvaise sortie à la version exacte qui l\'a produite. Les journaux de traces peuvent contenir des données personnelles ; appliquez aussi vos règles de protection des données et de conse
+- PromptHub : gestion des prompts avec contrôle de version, déploiement par branches et pipelines qui exécutent des évaluateurs à chaque commit ou merge. Formule gratuite ; formules payantes à partir de $12/mois (Pro) et $20/utilisateur/mois (Team) en facturation mensuelle. Sa page de tarifs ne mentio
+- Langfuse : plateforme open source d\'ingénierie LLM avec versioning des prompts et labels comme production. La formule cloud gratuite Hobby inclut le versioning des prompts ; les labels protégés, qui limitent qui peut déplacer le label production, nécessitent la formule Pro avec l\'option Teams ou E
+- Braintrust : plateforme d\'évaluation avec intégration CI/CD. Exécute des tests qualité automatisés à chaque PR. La formule Starter est gratuite ; Pro coûte $249/mois et ajoute le contrôle d\'accès par rôle et les environnements. Idéal pour les équipes qui exécutent déjà des tests de prompts automat
+- Les détails des formules et les tarifs ci-dessus ont été lus le 22 décembre 2026 sur les pages des éditeurs listées dans Sources. Les éditeurs les modifient ; consultez la page actuelle avant d\'acheter.
+- Que faut-il versionner avec un prompt ?
+- Versionnez le texte du prompt avec l\'identifiant du modèle, les paramètres de décodage comme la temperature et le top-p, les descriptions d\'outils et les réglages de récupération, car la modification de l\'un d\'eux peut changer les sorties alors que le texte reste le même. Un enregistrement de ve
+- Que doit offrir une plateforme d\'entreprise de gouvernance des prompts ?
+- Comparez cinq contrôles à la formule que vous achèteriez : historique de versions immuable, labels de production protégés ou règles d\'approbation, accès par rôles avec authentification unique, tests automatisés à chaque modification et journal d\'audit exportable. Les éditeurs diffèrent : la page d
+- Langfuse — Documentation : cache des prompts
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — Documentation : evals en CI
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — EU AI Actのスケジュール変更（規則（EU）2026/1744）は二次的な法務解説で読み取り、Promptfoo／OpenAIの発表、PromptHub・Braintrust・Langfuseの料金と機能、Langfuseのキャッシュ文書、OWASP LLM07は2026年12月22日に読み取った
+- 本番Promptガバナンスの実践：3つの役割、3つのレビューゲート、ロールバック、監査証跡、プラットフォーム選び。NIST AI RMFとEU AI Actへの参照付き。
+- 本番Promptガバナンスの実践：3つの役割、3つのレビューゲート、ロールバック、監査証跡、プラットフォーム選び。NIST AI RMFとEU AI Actへの参照付き。
+- Promptガバナンスは、3つの役割（作成者・レビュアー・承認者）、3つの必須レビューゲート、ロールバック手順によって、どのPromptが本番環境に到達するかを制御します。Promptは静かに失敗するため、ガバナンスが、その可視性を加えます。必要になる前にバージョン管理とロールバックを整えてください。準備があればロールバックは5分未満、なければ数時間かかります。
+- Promptは静かに失敗する。ガバナンスはデプロイ前後の可視性をもたらす
+- Promptのテキストだけでなく一式をバージョン管理する：モデル識別子、デコード設定、ツール説明、検索設定の変更だけでも出力は変わりうる
+- ガバナンス対象のPromptは、テキストだけではありません。モデル識別子、デコード設定（temperatureやtop-pなど）、ツール説明、検索設定を同じバージョン記録に保存してください。これらのどれが変わってもPromptテキストが同じまま出力が変わることがあるためです。
+- Promptガバナンスは、AIガバナンスより範囲が狭い概念です。対象は本番のモデルに与える指示であり、方針・リスク委員会・モデル台帳などプログラム全体のAIガバナンスが、その枠組みを定めます。
+- ゲート3 — セキュリティスキャン：インジェクションの経路、ジェイルブレイクへの脆弱性、機密データの漏洩を確認します。ユーザー入力のない社内専用Promptでは、このゲートはチェックリストによるレビューに簡略化できます。ユーザー入力を処理するPromptでは、自動インジェクションテストを実行します。さらに、Promptのテキストに認証情報や個人データが含まれていないかも確認します。OWASPのシステムプロンプト漏えい（LLM07:2025）の項目は、認証情報や接続文字列をシステムプロンプトに入れないよう勧めています。
+- ゲートの深さはリスクに合わせ、記録の有無は変えません。Promptを登録するときにリスク階層を割り当てます。ユーザー向け、規制対象、または操作を引き起こすPromptはすべてのゲートを完全に通し、リスクの低い社内Promptは軽い経路（例：ゲート1とピアチェック1回）にできます。階層と割り当てた人を変更履歴に残します。国内の例として、[株式会社renueの実践ガイド](https://renue.co.jp/blog/prompt-management-versioning-evaluation-pipeline-team-guide-2026)（2026年9月16日公開、2026年12月22
+- ロールバックが稼働中のインスタンスに届くまでの時間を確認してください。レジストリはクライアント側キャッシュ経由で読まれることが多く、Langfuseのドキュメントは既定のキャッシュTTLを60秒とし、バックグラウンドで更新する間は古いコピーを返すと説明しています。そのため、ラベルを動かした直後はインスタンスが古いPromptをしばらく使い続けることがあります（ドキュメントは2026年12月22日に読み取った）。インシデントを閉じる前に、各インスタンスが実際に配信しているバージョンを確認してください。
+- ログに記録するすべてのモデル呼び出しやトレースにPromptのバージョン識別子を付けると、不具合のある出力を、それを生成した正確なバージョンまでたどれます。トレースログには個人データが含まれることがあるため、データ保護と保存期間のルールをログの保管先にも適用してください。
+- PromptHub：バージョン管理、ブランチ単位のデプロイ、コミットやマージのたびに評価器を実行するパイプラインを備えたPrompt管理。無料プランあり。有料プランは月額課金でPro月額$12、Team 1ユーザーあたり月額$20から。料金ページには承認ワークフローや監査ログの記載がないため、サインオフにはGitのレビューを併用してください。Teamプランにはチームとユーザーの権限が記載されています。
+- Langfuse：Promptのバージョン管理とproductionなどのラベルを備えたオープンソースのLLMエンジニアリングプラットフォーム。無料のHobbyクラウドプランにPromptのバージョン管理が含まれます。productionラベルを動かせる人を制限する保護ラベルには、TeamsアドオンつきのProプランまたはEnterpriseが必要です。料金ページでは、監査ログはEnterpriseのみとされています。
+- Braintrust：CI/CD統合を備えた評価プラットフォーム。すべてのPRで自動品質テストを実行します。Starterプランは無料、Proは月額$249で、ロールベースのアクセス制御と環境が加わります。すでにPromptの自動テストを運用しているチームに向いています。ドキュメントには、CIでevalを実行するGitHub Actionの説明があります。
+- 上記のプラン内容と料金は、出典に挙げたベンダーのページから2026年12月22日に読み取ったものです。ベンダーは変更することがあるため、購入前に最新のページを確認してください。
+- Promptと一緒に何をバージョン管理すべきですか？
+- Promptテキストと合わせて、モデル識別子、temperatureやtop-pなどのデコード設定、ツール説明、検索設定をバージョン管理します。どれが変わってもテキストが同じまま出力が変わることがあるためです。組み合わせごとに1つのバージョン記録を持つと、ロールバックで整合した状態に戻せます。
+- エンタープライズ向けのPromptガバナンスプラットフォームには何が必要ですか？
+- 購入予定のプランで、次の5つの統制を確認してください：変更不可のバージョン履歴、保護されたproductionラベルまたは承認ルール、シングルサインオン付きのロールベースアクセス、変更ごとの自動テスト、エクスポート可能な監査ログ。ベンダーごとに異なり、Langfuseの料金ページでは監査ログはEnterpriseのみ、保護ラベルはTeamsアドオンつきProまたはEnterpriseとされ、PromptHubの料金ページには承認ワークフローも監査ログも記載がありません（2026年12月22日に読み取った）。
+- Langfuse — ドキュメント：プロンプトキャッシュ
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — ドキュメント：CIでのeval実行
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — تغييرات الجدول الزمني لقانون الذكاء الاصطناعي الأوروبي (اللائحة (EU) 2026/1744) قُرئت في ملخصات قانونية ثانوية؛ وإعلان Promptfoo/OpenAI وأسعار وميزات PromptHub وBraintrust وLangfuse ووثائق التخزين المؤقت في Langfuse وOWASP LLM07 قُرئت في 22 ديسمبر 2026
+- حوكمة التعليمات في الإنتاج: 3 أدوار و3 بوابات مراجعة والتراجع وسجل التدقيق والمنصات، مع إشارات إلى NIST AI RMF وقانون الذكاء الاصطناعي الأوروبي.
+- قانون الذكاء الاصطناعي الأوروبي: التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) تسري ابتداءً من 2 ديسمبر 2027 (اللائحة (EU) 2026/1744)؛ ويبقى التوثيق وإمكانية التتبع من المتطلبات الأساسية
+- حوكمة التعليمات في الإنتاج: 3 أدوار و3 بوابات مراجعة والتراجع وسجل التدقيق والمنصات، مع إشارات إلى NIST AI RMF وقانون الذكاء الاصطناعي الأوروبي.
+- أصدِر نسخاً لحزمة التعليمة كاملة لا للنص وحده: معرّف النموذج وإعدادات فك الترميز ووصف الأدوات وإعدادات الاسترجاع قد تغيّر المخرجات بمفردها
+- التعليمة الخاضعة للحوكمة أكثر من نصها. احفظ معرّف النموذج وإعدادات فك الترميز (مثل temperature وtop-p) ووصف الأدوات وإعدادات الاسترجاع في سجل الإصدار نفسه، لأن تغيير أي منها قد يغيّر المخرجات بينما يبقى نص التعليمة كما هو.
+- حوكمة التعليمات أضيق من حوكمة الذكاء الاصطناعي. فهي تغطي التعليمات الموجّهة إلى نموذج منشور؛ أما حوكمة الذكاء الاصطناعي على مستوى البرنامج (السياسات ولجان المخاطر وجرد النماذج) فتضع الإطار الذي تعمل ضمنه.
+- البوابة 3 — فحص الأمان: تحقق من متجهات الحقن، والقابلية للتحايل على القيود، وتسرب البيانات الحساسة. في التعليمات الداخلية فقط التي لا تتلقى إدخالاً من المستخدم يمكن تبسيط هذه البوابة إلى مراجعة بقائمة تحقق. وفي التعليمات التي تعالج إدخال المستخدم، شغِّل اختبارات حقن آلية. افحص نص التعليمة أيضاً بحثا
+- اجعل عمق كل بوابة متناسباً مع الخطر، لا قرار تسجيلها. عيّن مستوى خطر لكل تعليمة عند تسجيلها: التعليمات الموجهة للمستخدمين أو الخاضعة للتنظيم أو المحفِّزة لإجراءات تمر بكل البوابات كاملة؛ أما التعليمات الداخلية منخفضة الخطر فيمكن أن تسلك مساراً أخف (مثل البوابة 1 مع مراجعة نظير واحدة). دوّن المستوى و
+- تحقق من سرعة وصول التراجع إلى المثيلات العاملة. تُقرأ السجلات غالباً عبر ذاكرة تخزين مؤقت لدى العميل: تذكر وثائق Langfuse مدة صلاحية افتراضية قدرها 60 ثانية وتقدّم النسخة القديمة أثناء تحديثها في الخلفية، لذا قد تحتفظ المثيلات بالتعليمة القديمة لوقت قصير بعد نقل الوسم (الوثائق قُرئت في 22 ديسمبر 202
+- أرفق معرّف إصدار التعليمة بكل استدعاء للنموذج أو تتبّع مسجَّل، ليمكن تتبّع المخرجات السيئة إلى الإصدار الدقيق الذي أنتجها. قد تحتوي سجلات التتبّع على بيانات شخصية، لذا طبّق قواعد حماية البيانات والاحتفاظ لديك على مخزن السجلات أيضاً.
+- PromptHub: إدارة التعليمات مع التحكم في الإصدارات والنشر القائم على الفروع وخطوط معالجة تشغّل المقيّمات عند كل إيداع أو دمج. خطة مجانية؛ تبدأ الخطط المدفوعة من $12 شهرياً (Pro) و$20 للمستخدم شهرياً (Team) عند الفوترة الشهرية. لا تذكر صفحة الأسعار لديهم سير عمل للموافقات ولا سجل تدقيق، لذا اقرنه بمرا
+- Langfuse: منصة مفتوحة المصدر لهندسة LLM مع إصدارات للتعليمات ووسوم مثل production. تتضمن الخطة السحابية المجانية Hobby إصدارات التعليمات؛ أما الوسوم المحمية، التي تقيّد من يستطيع نقل وسم production، فتتطلب خطة Pro مع الإضافة Teams أو خطة Enterprise. تدرج صفحة الأسعار لديهم سجلات التدقيق في Enterpris
+- Braintrust: منصة تقييم مع تكامل CI/CD. تشغّل اختبارات جودة آلية عند كل طلب دمج. خطة Starter مجانية؛ وخطة Pro بسعر $249 شهرياً وتضيف التحكم في الوصول القائم على الأدوار والبيئات. الأفضل للفرق التي تشغّل اختبارات تعليمات آلية بالفعل. تصف وثائقهم إجراء GitHub Action لتشغيل التقييمات في التكامل المستمر.
+- قُرئت تفاصيل الخطط والأسعار أعلاه في صفحات الموردين المذكورة في المصادر بتاريخ 22 ديسمبر 2026. قد يغيّرها الموردون، فراجع الصفحة الحالية قبل الشراء.
+- ما الذي ينبغي أن يُدار بالإصدارات مع التعليمة؟
+- أصدِر نسخاً لنص التعليمة مع معرّف النموذج وإعدادات فك الترميز مثل temperature وtop-p ووصف الأدوات وإعدادات الاسترجاع، لأن تغيير أي منها قد يغيّر المخرجات بينما يبقى النص ثابتاً. سجل إصدار واحد لكل مجموعة يجعل التراجع يعيد حالة متسقة.
+- ماذا ينبغي أن توفّر منصة حوكمة التعليمات للمؤسسات؟
+- قارن خمسة ضوابط بالخطة التي تنوي شراءها: سجل إصدارات غير قابل للتعديل، ووسوم إنتاج محمية أو قواعد موافقة، وتحكم في الوصول بالأدوار مع تسجيل دخول موحّد، واختبارات آلية عند كل تغيير، وسجل تدقيق قابل للتصدير. يختلف الموردون: تدرج صفحة أسعار Langfuse سجلات التدقيق في Enterprise فقط والوسوم المحمية في Pr
+- Langfuse — الوثائق: التخزين المؤقت للتعليمات
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — الوثائق: تشغيل التقييمات في التكامل المستمر
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — 欧盟AI法案时间表调整（条例（EU）2026/1744）读取自二手法律解读；Promptfoo/OpenAI公告、PromptHub、Braintrust和Langfuse的价格与功能、Langfuse缓存文档以及OWASP LLM07均于2026年12月22日读取
+- 生产环境Prompt治理：角色、审查门控与平台工具
+- 生产环境Prompt治理实践：3个角色、3道审查门控、回滚流程、审计记录与平台选择，并附NIST AI RMF和欧盟AI法案的参考说明与链接。
+- 生产环境Prompt治理实践：3个角色、3道审查门控、回滚流程、审计记录与平台选择，并附NIST AI RMF和欧盟AI法案的参考说明与链接。
+- 对完整的Prompt组合做版本管理，而不只是文本：模型标识、解码设置、工具描述和检索设置的变化本身就可能改变输出
+- 受治理的Prompt不只是它的文本。请把模型标识、解码设置（如temperature和top-p）、工具描述和检索设置保存在同一条版本记录中，因为其中任何一项变化，都可能在Prompt文本完全不变时改变输出。
+- Prompt治理的范围比AI治理更窄。它管的是给已部署模型的指令；而项目层面的AI治理（政策、风险委员会、模型清单）则划定Prompt治理运作的框架。
+- 门控3 — 安全扫描：检查注入向量、越狱易感性和敏感数据泄露。对没有用户输入的纯内部Prompt，该门控可简化为清单审查。对处理用户输入的Prompt，应运行自动化注入测试。另外，还要检查Prompt文本中是否含有凭据和个人数据：OWASP关于系统提示词泄露的条目（LLM07:2025）建议不要把凭据或连接字符串放进系统提示词。
+- 门控的深度应与风险匹配，而不是决定是否记录。登记Prompt时为其指定风险层级：面向用户、受监管或会触发操作的Prompt要完整通过所有门控；低风险的内部Prompt可走较轻的路径（例如门控1加一次同行检查）。把层级和指定人写入变更日志。
+- 请确认回滚多快能传到正在运行的实例。注册表通常经由客户端缓存读取：Langfuse文档给出的默认缓存TTL为60秒，并在后台刷新时先返回过期副本，因此标签移动后，实例可能短暂继续使用旧Prompt（文档于2026年12月22日读取）。关闭事件前，请确认每个实例实际提供的是哪个版本。
+- 把Prompt的版本标识附加到每一次记录的模型调用或追踪上，这样就能把一次糟糕的输出追溯到产生它的确切版本。追踪日志可能包含个人数据，因此也要把你的数据保护和保留规则应用到日志存储上。
+- PromptHub：提供版本控制、基于分支的部署，以及在每次提交或合并时运行评估器的流水线的Prompt管理工具。提供免费方案；付费方案按月计费，Pro为$12/月，Team为$20/用户/月。其定价页面未列出审批工作流或审计日志，因此签字环节请搭配Git审查。Team方案列出了团队和用户权限。
+- Langfuse：开源的LLM工程平台，支持Prompt版本管理和production等标签。免费的Hobby云方案包含Prompt版本管理；用于限制谁能移动production标签的受保护标签，需要带Teams附加包的Pro方案或Enterprise方案。其定价页面把审计日志列为仅限Enterprise。
+- Braintrust：具有CI/CD集成的评估平台。在每个PR上运行自动质量测试。Starter方案免费；Pro为$249/月，并增加基于角色的访问控制和环境。最适合已经在运行自动化Prompt测试的团队。其文档介绍了在CI中运行eval的GitHub Action。
+- 上文的方案细节和价格于2026年12月22日读取自“来源”中列出的厂商页面。厂商可能调整，购买前请查看最新页面。
+- 请把Prompt文本与模型标识、temperature和top-p等解码设置、工具描述和检索设置一起做版本管理，因为其中任何一项变化都可能在文本不变时改变输出。每种组合保存一条版本记录，回滚时就能恢复到一致的状态。
+- 请对照你打算购买的方案核对五项控制：不可变的版本历史、受保护的production标签或审批规则、带单点登录的基于角色的访问、每次变更的自动化测试，以及可导出的审计日志。各厂商不同：Langfuse定价页面把审计日志列为仅限Enterprise，受保护标签在带Teams附加包的Pro或Enterprise中提供；PromptHub定价页面既未列出审批工作流，也未列出审计日志（2026年12月22日读取）。
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — 文档：在CI中运行eval
+- https://www.braintrust.dev/docs/evaluate/run-in-ci
+- 2026-12-22 — EU AI Act 일정 변경(Regulation (EU) 2026/1744)은 2차 법률 해설에서 읽었고, Promptfoo/OpenAI 발표, PromptHub·Braintrust·Langfuse의 가격과 기능, Langfuse 캐시 문서, OWASP LLM07은 2026년 12월 22일에 읽음
+- 프롬프트 거버넌스: 역할, 검토 게이트와 도구 선택
+- 프로덕션 프롬프트 거버넌스: 3개 역할, 3개 검토 게이트, 롤백, 감사 추적, 플랫폼 선택. NIST AI RMF와 EU AI Act 참고 정보 포함.
+- 프로덕션 프롬프트 거버넌스: 3개 역할, 3개 검토 게이트, 롤백, 감사 추적, 플랫폼 선택. NIST AI RMF와 EU AI Act 참고 정보 포함.
+- 텍스트만이 아니라 프롬프트 전체 묶음을 버전 관리하십시오. 모델 식별자, 디코딩 설정, 도구 설명, 검색 설정만 바뀌어도 출력이 달라질 수 있습니다
+- 거버넌스 대상 프롬프트는 텍스트가 전부가 아닙니다. 모델 식별자, 디코딩 설정(temperature, top-p 등), 도구 설명, 검색 설정을 같은 버전 기록에 저장하십시오. 이 중 하나만 바뀌어도 프롬프트 텍스트가 같은 채로 출력이 달라질 수 있기 때문입니다.
+- 프롬프트 거버넌스는 AI 거버넌스보다 범위가 좁습니다. 배포된 모델에 주는 지시를 다루며, 정책·위험 위원회·모델 목록 같은 프로그램 차원의 AI 거버넌스가 그 틀을 정합니다.
+- 게이트 3 — 보안 스캔: 인젝션 경로, 탈옥 취약성, 민감한 데이터 유출을 점검합니다. 사용자 입력이 없는 내부 전용 프롬프트는 이 게이트를 체크리스트 검토로 간소화할 수 있습니다. 사용자 입력을 처리하는 프롬프트는 자동화 인젝션 테스트를 실행하십시오. 프롬프트 텍스트에 자격 증명과 개인 데이터가 들어 있지 않은지도 점검하십시오. OWASP의 시스템 프롬프트 유출 항목(LLM07:2025)은 자격 증명이나 연결 문자열을 시스템 프롬프트에 넣지 말라고 권고합니다.
+- 게이트의 깊이를 위험도에 맞추되, 기록 여부는 바꾸지 마십시오. 프롬프트를 등록할 때 위험 등급을 지정합니다. 사용자 대면, 규제 대상 또는 동작을 일으키는 프롬프트는 모든 게이트를 온전히 거치고, 위험이 낮은 내부 프롬프트는 더 가벼운 경로(예: 게이트 1과 동료 검토 1회)를 택할 수 있습니다. 등급과 지정한 사람을 변경 로그에 남기십시오. 국내 사례로, [삼성SDS 인사이트 리포트](https://www.samsungsds.com/kr/insights/prompt-governance-is-the-new-data-governan
+- 롤백이 실행 중인 인스턴스에 얼마나 빨리 반영되는지 확인하십시오. 레지스트리는 흔히 클라이언트 측 캐시를 거쳐 읽힙니다. Langfuse 문서는 기본 캐시 TTL을 60초로 밝히고 있으며, 백그라운드에서 갱신하는 동안 오래된 사본을 반환하므로 레이블을 옮긴 직후에도 인스턴스가 잠시 이전 프롬프트를 쓸 수 있습니다(문서는 2026년 12월 22일에 읽음). 인시던트를 종료하기 전에 각 인스턴스가 실제로 제공하는 버전을 확인하십시오.
+- 기록하는 모든 모델 호출이나 트레이스에 프롬프트 버전 식별자를 붙이면, 잘못된 출력을 그것을 만든 정확한 버전까지 추적할 수 있습니다. 트레이스 로그에는 개인 데이터가 들어 있을 수 있으므로 데이터 보호와 보관 규칙을 로그 저장소에도 적용하십시오.
+- PromptHub: 버전 관리, 브랜치 기반 배포, 모든 커밋이나 병합마다 평가자를 실행하는 파이프라인을 갖춘 프롬프트 관리. 무료 요금제가 있으며, 유료 요금제는 월 결제 기준 월 $12(Pro)와 사용자당 월 $20(Team)부터입니다. 요금 페이지에는 승인 워크플로나 감사 로그가 나와 있지 않으므로, 서명은 Git 검토와 함께 운영하십시오. Team 요금제에는 팀 및 사용자 권한이 나와 있습니다.
+- Langfuse: 프롬프트 버전 관리와 production 같은 레이블을 제공하는 오픈소스 LLM 엔지니어링 플랫폼. 무료 Hobby 클라우드 요금제에 프롬프트 버전 관리가 포함됩니다. production 레이블을 옮길 수 있는 사람을 제한하는 보호된 레이블은 Teams 애드온이 있는 Pro 요금제 또는 Enterprise가 필요합니다. 요금 페이지에서는 감사 로그가 Enterprise 전용으로 표시되어 있습니다.
+- Braintrust: CI/CD 통합을 갖춘 평가 플랫폼. 모든 PR에서 자동화 품질 테스트를 실행합니다. Starter 요금제는 무료이고, Pro는 월 $249이며 역할 기반 접근 제어와 환경이 추가됩니다. 이미 자동화 프롬프트 테스트를 운영하는 팀에 적합합니다. 문서에는 CI에서 eval을 실행하는 GitHub Action이 설명되어 있습니다.
+- 위의 요금제 세부 내용과 가격은 2026년 12월 22일에 출처에 나열된 각 벤더 페이지에서 읽은 것입니다. 벤더가 변경할 수 있으므로 구매 전에 최신 페이지를 확인하십시오.
+- 프롬프트와 함께 무엇을 버전 관리해야 합니까?
+- 프롬프트 텍스트와 함께 모델 식별자, temperature·top-p 같은 디코딩 설정, 도구 설명, 검색 설정을 버전 관리하십시오. 이 중 하나만 바뀌어도 텍스트가 같은 채로 출력이 달라질 수 있습니다. 조합마다 버전 기록을 하나씩 두면 롤백 때 일관된 상태가 복원됩니다.
+- 기업용 프롬프트 거버넌스 플랫폼은 무엇을 제공해야 합니까?
+- 구매하려는 요금제에서 다섯 가지 통제를 확인하십시오. 변경 불가능한 버전 이력, 보호된 production 레이블 또는 승인 규칙, 싱글 사인온을 갖춘 역할 기반 접근, 변경마다 실행되는 자동 테스트, 내보낼 수 있는 감사 로그입니다. 벤더마다 다릅니다. Langfuse 요금 페이지는 감사 로그를 Enterprise 전용으로, 보호된 레이블을 Teams 애드온이 있는 Pro 또는 Enterprise로 표시하며, PromptHub 요금 페이지에는 승인 워크플로도 감사 로그도 나와 있지 않습니다(2026년 12월 22일에 읽음).
+- https://langfuse.com/docs/prompt-management/features/caching
+- Braintrust — 문서: CI에서 eval 실행
+- https://www.braintrust.dev/docs/evaluate/run-in-ci

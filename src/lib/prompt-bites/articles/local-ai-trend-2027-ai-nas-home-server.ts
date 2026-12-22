@@ -20,7 +20,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: [
       'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
-      'local-ai-trend-2027-small-language-models',
+      'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
@@ -165,7 +165,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: [
       'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
-      'local-ai-trend-2027-small-language-models',
+      'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
@@ -315,7 +315,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: [
       'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
-      'local-ai-trend-2027-small-language-models',
+      'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
@@ -460,7 +460,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: [
       'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
-      'local-ai-trend-2027-small-language-models',
+      'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
@@ -607,7 +607,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: [
       'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
-      'local-ai-trend-2027-small-language-models',
+      'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
@@ -752,7 +752,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: [
       'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
-      'local-ai-trend-2027-small-language-models',
+      'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
@@ -897,7 +897,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: [
       'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
-      'local-ai-trend-2027-small-language-models',
+      'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
@@ -1042,7 +1042,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: [
       'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
-      'local-ai-trend-2027-small-language-models',
+      'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
@@ -1187,7 +1187,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: [
       'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
-      'local-ai-trend-2027-small-language-models',
+      'local-ai-trend-small-language-models',
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
