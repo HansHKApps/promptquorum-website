@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -125445,6 +125445,30 @@
     ],
     "reason": "Year removed from H1 and FAQ heading; static list of all tools",
     "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "6552f680-b4f9-4a06-8c65-ae0f6e06f79c",
+    "slug": "balcony-solar/balcony-solar-payback-worth-it",
+    "date": "2026-12-22T06:23:35.984Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+leadAnswerBlock+priceTrend (9 locales)",
+        "old": "meta 140-215 chars, lead 113 words, OPIS 0.108 Sept 22",
+        "new": "meta in budget, lead 42-52 words, OPIS 0.109 Dec 15"
+      }
+    ],
+    "queries": [
+      "balkonkraftwerk preisanstieg 2026",
+      "balkonkraftwerk 2026"
+    ],
+    "baseline": {
+      "position": 41,
+      "impressions": 21,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-25..2026-12-22 (EN page, 28d; DE queries 90d)"
+    },
     "deployedAt": null
   }
 ]

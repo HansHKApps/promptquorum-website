@@ -68,7 +68,7 @@ export const BALCONY_SOLAR_CATEGORIES: BalconySolarCategory[] = [
     articleSlugs: [
       'ecoflow-vs-anker-vs-zendure-balcony-solar',
       'do-you-need-a-battery-balcony-solar',
-      'balcony-solar-payback-worth-it-2026',
+      'balcony-solar-payback-worth-it',
       'balcony-solar-not-producing-power-fixes',
       // Company profiles + market pillars — Phase 1 scaffold (noindex until authorized, see published.ts)
       'balcony-solar-industry-overview',
