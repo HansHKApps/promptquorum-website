@@ -56,7 +56,7 @@ export const SMART_HOME_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'local-smart-home-energy-management',
   'matter-solar-inverter-heat-pump-integration',
   'home-assistant-energy-dashboard-guide',
-  'home-as-energy-microgrid-2027',
+  'home-as-energy-microgrid',
   // Category 6 — 2027 Protocols & Regulation
   'matter-1-6-explained',
   'thread-14-wifi-7-routers-guide',

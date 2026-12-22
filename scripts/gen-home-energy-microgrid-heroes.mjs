@@ -9,7 +9,7 @@ import sharp from 'sharp'
 const PORT = process.argv[2] || '3432'
 const BASE = `http://localhost:${PORT}`
 const IMAGES_DIR = path.join(process.cwd(), 'public', 'images')
-const ARTICLE = path.join(process.cwd(), 'src', 'lib', 'smart-home', 'articles', 'home-as-energy-microgrid-2027.ts')
+const ARTICLE = path.join(process.cwd(), 'src', 'lib', 'smart-home', 'articles', 'home-as-energy-microgrid.ts')
 const LANGS = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']
 
 const FOOTER = {

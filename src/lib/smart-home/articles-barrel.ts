@@ -52,7 +52,7 @@ import { article as a_minisforum_um890_pro_local_ai_review } from './articles/mi
 import { article as a_local_smart_home_energy_management } from './articles/local-smart-home-energy-management'
 import { article as a_matter_solar_inverter_heat_pump_integration } from './articles/matter-solar-inverter-heat-pump-integration'
 import { article as a_home_assistant_energy_dashboard_guide } from './articles/home-assistant-energy-dashboard-guide'
-import { article as a_home_as_energy_microgrid_2027 } from './articles/home-as-energy-microgrid-2027'
+import { article as a_home_as_energy_microgrid } from './articles/home-as-energy-microgrid'
 // Category 6 — 2027 Protocols & Regulation (SH-30–33)
 import { article as a_matter_1_6_explained } from './articles/matter-1-6-explained'
 import { article as a_thread_14_wifi_7_routers_guide } from './articles/thread-14-wifi-7-routers-guide'
@@ -113,7 +113,7 @@ export const smartHomeContent: Record<string, Partial<Record<Language, LLMArticl
   'local-smart-home-energy-management':     a_local_smart_home_energy_management,
   'matter-solar-inverter-heat-pump-integration':  a_matter_solar_inverter_heat_pump_integration,
   'home-assistant-energy-dashboard-guide':        a_home_assistant_energy_dashboard_guide,
-  'home-as-energy-microgrid-2027':                a_home_as_energy_microgrid_2027,
+  'home-as-energy-microgrid':                     a_home_as_energy_microgrid,
   // Category 6 — 2027 Protocols & Regulation
   'matter-1-6-explained':                a_matter_1_6_explained,
   'thread-14-wifi-7-routers-guide':      a_thread_14_wifi_7_routers_guide,
