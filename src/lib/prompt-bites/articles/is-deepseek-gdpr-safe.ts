@@ -661,12 +661,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Resta uma pergunta em aberto para o DeepSeek local: os dados de treinamento. A PromptQuorum não encontrou uma descrição completa, publicada pelo DeepSeek, dos dados usados para treinar esses modelos. Em ambientes de alta garantia (saúde, jurídico, governo), isso pode ser relevante mesmo em implantação local. As fichas de Qwen e Llama trazem informações sobre dados de treinamento com níveis variados de detalhe; compare-as para o seu caso.',
           'Esta página traz informações gerais baseadas em fontes públicas (por exemplo, a [política de privacidade do DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versão de 10 de fevereiro de 2026, e as publicações de autoridades citadas aqui, consultadas em 22 de dezembro de 2026) e não constitui aconselhamento jurídico. A tabela de riscos é uma avaliação editorial da PromptQuorum, não um ranking de uma autoridade de proteção de dados. As afirmações sobre autoridades descrevem o que elas publicaram nas datas indicadas; podem existir decisões posteriores. Peça ao seu encarregado de proteção de dados ou a um advogado que avalie o seu caso concreto.',
         ],
-        columns: ['Implantação', 'Risco para PromptQuorum', 'Motivo', 'Ação recomendada'],
+        columns: ['Implantação', 'Risco (PromptQuorum)', 'Motivo', 'Ação recomendada'],
         rows: [
-          { 'Implantação': 'DeepSeek app / web / API', 'Risco para PromptQuorum': 'Muito alto', 'Motivo': 'Dados na China segundo a política; sem adequação', 'Ação recomendada': 'Obter aval do DPO ou jurídico antes' },
-          { 'Implantação': 'DeepSeek local (pesos abertos)', 'Risco para PromptQuorum': 'Baixo', 'Motivo': 'Sem transferência ao DeepSeek; licença na ficha', 'Ação recomendada': 'Aceitável; dados de treino não totalmente públicos' },
-          { 'Implantação': 'Qwen local', 'Risco para PromptQuorum': 'Baixo', 'Motivo': 'Sem transferência à Alibaba; licença na ficha', 'Ação recomendada': 'Adequado para uso com dados sensíveis' },
-          { 'Implantação': 'Claude / OpenAI API', 'Risco para PromptQuorum': 'Médio', 'Motivo': 'Provedor dos EUA; região UE reduz, não elimina', 'Ação recomendada': 'DPA, base de transferência; região UE se houver' },
+          { 'Implantação': 'DeepSeek app / web / API', 'Risco (PromptQuorum)': 'Muito alto', 'Motivo': 'Dados na China segundo a política; sem adequação', 'Ação recomendada': 'Obter aval do DPO ou jurídico antes' },
+          { 'Implantação': 'DeepSeek local (pesos abertos)', 'Risco (PromptQuorum)': 'Baixo', 'Motivo': 'Sem transferência ao DeepSeek; licença na ficha', 'Ação recomendada': 'Aceitável; dados de treino não totalmente públicos' },
+          { 'Implantação': 'Qwen local', 'Risco (PromptQuorum)': 'Baixo', 'Motivo': 'Sem transferência à Alibaba; licença na ficha', 'Ação recomendada': 'Adequado para uso com dados sensíveis' },
+          { 'Implantação': 'Claude / OpenAI API', 'Risco (PromptQuorum)': 'Médio', 'Motivo': 'Provedor dos EUA; região UE reduz, não elimina', 'Ação recomendada': 'DPA, base de transferência; região UE se houver' },
         ],
       },
       faq: {
@@ -1072,7 +1072,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'EU 밖의 당국도 DeepSeek에 조치를 취했습니까?',
-            a: '네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하지만 위원회는 독립 법인으로 기술한 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능을 추가하고 한국어 처리방침을 위원회에 제출했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www.korea.kr/briefing/policyBriefingView.do?newsId=156686001), [보도자료, 영어](https://pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2819)). 일본 개인정보보호위원회는 2025년 2월 3일(2025년 3월 5일 갱신) DeepSeek가 취득한 개인정보 등의 데이터가 중국 소재 서버에 저장되며 중국 법령이 적용된다고 안내했습니다([안내, 일본어](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)). 이 기관들은 GDPR이 아니라 각자의 국내법을 적용합니다.',
+            a: '네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다(DeepSeek는 이 업체를 바이트댄스 계열사라고 설명했으나 위원회 영문 보도자료는 독립 법인이라고 밝힙니다). DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능을 추가하고 한국어 처리방침을 위원회에 제출했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www.korea.kr/briefing/policyBriefingView.do?newsId=156686001), [보도자료, 영어](https://pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2819)). 일본 개인정보보호위원회는 2025년 2월 3일(2025년 3월 5일 갱신) DeepSeek가 취득한 개인정보 등의 데이터가 중국 소재 서버에 저장되며 중국 법령이 적용된다고 안내했습니다([안내, 일본어](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)). 이 기관들은 GDPR이 아니라 각자의 국내법을 적용합니다.',
           },
           {
             q: 'DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?',
