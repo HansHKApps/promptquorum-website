@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 523 listed projects."
+          "title": "The 14 categories of the directory, covering 524 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -12609,6 +12609,24 @@
       ],
       "images": []
     },
+    "refto-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "rin-chat-review": {
       "dateModified": "2026-11-22",
       "lastFactChecked": null,
@@ -12718,7 +12736,7 @@
       "images": []
     },
     "nutrient-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -14536,7 +14554,7 @@
       "images": []
     },
     "local-operator-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -19399,7 +19417,7 @@
       "images": []
     },
     "localAiTrend2027SmallLanguageModels": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,

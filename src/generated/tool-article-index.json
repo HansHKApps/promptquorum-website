@@ -19846,7 +19846,7 @@
         "slug": "nutrient-review",
         "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
         "url": "/power-local-llm/nutrient-review",
-        "dateModified": "2026-11-17",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -19905,6 +19905,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "nutrient-review",
+        "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
+        "url": "/power-local-llm/nutrient-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
@@ -19917,14 +19925,6 @@
         "title": "OpenRAG Review: Open-Source Agentic RAG Platform",
         "url": "/power-local-llm/openrag-review",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nutrient-review",
-        "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
-        "url": "/power-local-llm/nutrient-review",
-        "dateModified": "2026-11-17",
         "tier": "about"
       },
       {
@@ -19999,6 +19999,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "nutrient-review",
+        "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
+        "url": "/power-local-llm/nutrient-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "docling-review",
         "title": "Docling Review: Open-Source PDF and Document Parser for RAG",
         "url": "/power-local-llm/docling-review",
@@ -20027,14 +20035,6 @@
         "title": "FableCut Review: The Browser Video Editor AI Agents Can Drive",
         "url": "/power-local-llm/fablecut-review",
         "dateModified": "2026-11-18",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nutrient-review",
-        "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
-        "url": "/power-local-llm/nutrient-review",
-        "dateModified": "2026-11-17",
         "tier": "mentioned"
       },
       {
