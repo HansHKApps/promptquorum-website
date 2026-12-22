@@ -3380,7 +3380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/local-llm-email-and-calendar-automation-overview-hero-ko.webp',
     title: '로컬 LLM으로 이메일·캘린더 자동화: 클라우드 API 없이 처리하기 (2026)',
-    seoTitle: '로컬 AI 이메일·캘린더 자동화 2026',
+    seoTitle: '로컬 AI 이메일·캘린더 자동화: Ollama 2026',
     intro:
       '로컬 LLM은 이메일 답장 초안 작성, 받은 편지함 요약, 회의 안건 생성, 캘린더 이벤트 분류를 클라우드 API에 메시지를 전송하지 않고 수행할 수 있습니다. 이 가이드는 실용적인 아키텍처를 다룹니다. Ollama를 활용한 로컬 IMAP 자동화, 로컬 AI 플러그인이 포함된 오픈소스 이메일 클라이언트, 그리고 통신 데이터를 자신의 기기에서 유지하기 위한 개인정보 보호 기초 사항입니다.',
     metaDescription:
