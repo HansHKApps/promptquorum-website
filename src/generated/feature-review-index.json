@@ -2004,6 +2004,11 @@
     "urlSlug": "wafflenote-review",
     "url": "/power-local-llm/wafflenote-review"
   },
+  "thunai-edge": {
+    "cluster": "power-local-llm",
+    "urlSlug": "thunai-edge-review",
+    "url": "/power-local-llm/thunai-edge-review"
+  },
   "vostlinx": {
     "cluster": "power-local-llm",
     "urlSlug": "vostlinx-review",
