@@ -125498,5 +125498,38 @@
       "period": "28d 2026-11-25 to 2026-12-22 (EN page)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "a6a9cc6f-59c4-449b-b65a-bfcf60dc36a8",
+    "slug": "/power-local-llm/self-hosted-ai-starter-kit-review",
+    "date": "2026-12-22T07:17:00.664Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "What n8n's Self-hosted AI Starter Kit bundles (n8n, Ollama, Qdrant, PostgreSQL), how to install it, what its demo does, and n8n's testing-only note.",
+        "new": "What the n8n AI starter kit bundles (n8n, Ollama, Qdrant, PostgreSQL), how to install it, its testing-only status and the unmerged v2 branch."
+      },
+      {
+        "field": "faq",
+        "old": "12 FAQs",
+        "new": "15 FAQs (+ where is the kit on GitHub, how to update and back up, is there a v2)"
+      }
+    ],
+    "reason": "Full-depth refresh 2026-12-22: GSC top query 'n8n ai starter kit' (175 impressions in 90d, position 12, 0 clicks) and 'self hosted ai starter kit github' (11 impressions, position 6.4, no heading with 'github') -> meta description now carries the exact phrase 'n8n AI starter kit' and the unmerged v2 branch; added FAQs for GitHub location, updating/backup and the v2 branch (15 FAQs, was 12); new v2 section",
+    "queries": [
+      "n8n ai starter kit",
+      "self hosted ai starter kit",
+      "self hosted ai starter kit github",
+      "n8n self hosted ai starter kit",
+      "n8n starter kit"
+    ],
+    "baseline": {
+      "position": 13.61,
+      "impressions": 528,
+      "clicks": 3,
+      "ctr": 0.005681818181818182,
+      "period": "2026-11-25..2026-12-22 (28d)"
+    },
+    "deployedAt": null
   }
 ]
