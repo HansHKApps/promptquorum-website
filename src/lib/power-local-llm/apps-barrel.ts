@@ -214,6 +214,7 @@ import { app as app_localbrief } from './apps/localbrief'
 import { app as app_vegaflow } from './apps/vegaflow'
 import { app as app_localdive } from './apps/localdive'
 import { app as app_dux } from './apps/dux'
+import { app as app_media_search } from './apps/media-search'
 import { app as app_arden } from './apps/arden'
 import { app as app_openflowkit } from './apps/openflowkit'
 import { app as app_kiln } from './apps/kiln'
@@ -978,6 +979,7 @@ export const localAiApps: ToolRecord[] = [
   app_vegaflow,
   app_localdive,
   app_dux,
+  app_media_search,
   app_arden,
   app_openflowkit,
   app_kiln,

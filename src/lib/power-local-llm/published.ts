@@ -919,6 +919,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'localbrief-review',
   'vegaflow-review',
   'localdive-review',
+  'media-search-review',
   'arden-review',
   'dux-review',
   'openflowkit-review',

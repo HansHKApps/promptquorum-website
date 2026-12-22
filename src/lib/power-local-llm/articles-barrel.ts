@@ -109,6 +109,7 @@ import { article as a_localbrief_review } from './articles/localbrief-review'
 import { article as a_vegaflow_review } from './articles/vegaflow-review'
 import { article as a_localdive_review } from './articles/localdive-review'
 import { article as a_dux_review } from './articles/dux-review'
+import { article as a_media_search_review } from './articles/media-search-review'
 import { article as a_arden_review } from './articles/arden-review'
 import { article as a_openflowkit_review } from './articles/openflowkit-review'
 import { article as a_kiln_review } from './articles/kiln-review'
@@ -1001,6 +1002,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'vegaflow-review': a_vegaflow_review,
   'localdive-review': a_localdive_review,
   'dux-review': a_dux_review,
+  'media-search-review': a_media_search_review,
   'arden-review': a_arden_review,
   'openflowkit-review': a_openflowkit_review,
   'kiln-review': a_kiln_review,

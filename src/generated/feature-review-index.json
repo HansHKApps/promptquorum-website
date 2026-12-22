@@ -2229,6 +2229,11 @@
     "urlSlug": "dux-review",
     "url": "/power-local-llm/dux-review"
   },
+  "media-search": {
+    "cluster": "power-local-llm",
+    "urlSlug": "media-search-review",
+    "url": "/power-local-llm/media-search-review"
+  },
   "arden": {
     "cluster": "power-local-llm",
     "urlSlug": "arden-review",

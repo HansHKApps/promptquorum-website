@@ -266,6 +266,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'localbrief': 'localbrief',
   'vegaflow': 'vegaflow',
   'localdive': 'localdive',
+  'media-search': 'media-search',
   'arden': 'arden',
   'dux': 'dux',
   'openflowkit': 'openflowkit',
