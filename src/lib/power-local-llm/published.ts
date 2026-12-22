@@ -898,6 +898,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'smartsub-review',
   'note-companion-review',
   'appflowy-review',
+  'notegen-review',
   'airunner-review',
   'orcah-studio-review',
   'affine-review',
