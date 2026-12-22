@@ -86,6 +86,7 @@ import { article as a_murmure_review } from './articles/murmure-review'
 import { article as a_voicetypr_review } from './articles/voicetypr-review'
 import { article as a_note_companion_review } from './articles/note-companion-review'
 import { article as a_appflowy_review } from './articles/appflowy-review'
+import { article as a_orcah_studio_review } from './articles/orcah-studio-review'
 import { article as a_affine_review } from './articles/affine-review'
 import { article as a_grist_review } from './articles/grist-review'
 import { article as a_row_bot_review } from './articles/row-bot-review'
@@ -943,6 +944,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'voicetypr-review': a_voicetypr_review,
   'note-companion-review': a_note_companion_review,
   'appflowy-review': a_appflowy_review,
+  'orcah-studio-review': a_orcah_studio_review,
   'affine-review': a_affine_review,
   'grist-review': a_grist_review,
   'row-bot-review': a_row_bot_review,

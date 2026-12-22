@@ -2109,6 +2109,11 @@
     "urlSlug": "appflowy-review",
     "url": "/power-local-llm/appflowy-review"
   },
+  "orcah-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "orcah-studio-review",
+    "url": "/power-local-llm/orcah-studio-review"
+  },
   "affine": {
     "cluster": "power-local-llm",
     "urlSlug": "affine-review",

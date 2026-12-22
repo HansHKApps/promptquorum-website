@@ -1337,6 +1337,7 @@ const HUB_THEMES: Array<{
       'voicetypr-review',
       'note-companion-review',
       'appflowy-review',
+      'orcah-studio-review',
       'affine-review',
       'grist-review',
       'row-bot-review',
