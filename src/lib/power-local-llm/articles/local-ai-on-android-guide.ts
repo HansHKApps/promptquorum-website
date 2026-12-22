@@ -381,7 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             ],
           },
           {
-            title: `Free consumer apps, closed source`,
+            title: `Free consumer apps, closed or no public source found`,
             list: [
               `[KernelAI](/power-local-llm/kernelai-review): downloads open models (53, from 112 MB to 3.11 GB per the maker) and runs them through llama.cpp, with documents and vision. Limit: closed source from a single publisher, so claims rest on its own pages.`,
               `[MemoryAI](/power-local-llm/memoryai-review): runs models through llama.cpp and Google LiteRT, with document Q&A, an editable Agent Memory, hands-free voice and a PIN-locked Kid Mode. Limit: closed source, one independent developer.`,
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
           { type: 'tip', text: `Install two apps, not ten: one open-source GGUF runner for choice (PocketPal AI or Maid) and Google AI Edge Gallery for Gemma-family models. Add others only for a job they do better.` },
-          { type: 'warning', text: `Several apps above are new, closed source and reviewed from listings only. Their feature lists are the makers' claims; PromptQuorum's reviews say which were not tested hands-on.` },
+          { type: 'warning', text: `Several apps above have no public source found and are reviewed from listings only. Their feature lists are the makers' claims; PromptQuorum's reviews say which were not tested hands-on.` },
         ],
       },
       visionCamera: {
@@ -1327,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             ],
           },
           {
-            title: `Kostenlose Verbraucher-Apps, Closed Source`,
+            title: `Kostenlose Verbraucher-Apps, Closed Source oder ohne auffindbaren Quellcode`,
             list: [
               `[KernelAI](/de/power-local-llm/kernelai-review): lädt offene Modelle herunter (53, von 112 MB bis 3,11 GB laut Hersteller) und führt sie über llama.cpp aus, mit Dokumenten und Vision. Grenze: Closed Source von einem einzelnen Herausgeber, die Aussagen beruhen also auf seinen eigenen Seiten.`,
               `[MemoryAI](/de/power-local-llm/memoryai-review): führt Modelle über llama.cpp und Google LiteRT aus, mit Dokumentenfragen, einem editierbaren Agent Memory, freihändiger Sprache und einem PIN-gesperrten Kindermodus. Grenze: Closed Source, ein einzelner unabhängiger Entwickler.`,
@@ -1358,7 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
           { type: 'tip', text: `Installieren Sie zwei Apps, nicht zehn: einen Open-Source-GGUF-Runner für die Auswahl (PocketPal AI oder Maid) und Google AI Edge Gallery für Modelle der Gemma-Familie. Ergänzen Sie weitere nur für eine Aufgabe, die sie besser erledigen.` },
-          { type: 'warning', text: `Mehrere der Apps oben sind neu, Closed Source und nur anhand von Einträgen geprüft. Ihre Funktionslisten sind Aussagen der Hersteller; die Reviews von PromptQuorum sagen, welche nicht praktisch getestet wurden.` },
+          { type: 'warning', text: `Mehrere der Apps oben haben keinen auffindbaren öffentlichen Quellcode und wurden nur anhand von Einträgen geprüft. Ihre Funktionslisten sind Aussagen der Hersteller; die Reviews von PromptQuorum sagen, welche nicht praktisch getestet wurden.` },
         ],
       },
       visionCamera: {
@@ -2273,7 +2273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             ],
           },
           {
-            title: `Applications grand public gratuites, à code fermé`,
+            title: `Applications grand public gratuites, à code fermé ou sans code public trouvé`,
             list: [
               `[KernelAI](/fr/power-local-llm/kernelai-review) : télécharge des modèles ouverts (53, de 112 MB à 3.11 GB selon l'éditeur) et les exécute via llama.cpp, avec documents et vision. Limite : code fermé d'un seul éditeur, donc les affirmations reposent sur ses propres pages.`,
               `[MemoryAI](/fr/power-local-llm/memoryai-review) : exécute des modèles via llama.cpp et Google LiteRT, avec questions sur documents, une Agent Memory modifiable, voix mains libres et un Kid Mode protégé par PIN. Limite : code fermé, un seul développeur indépendant.`,
@@ -2304,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
           { type: 'tip', text: `Installez deux applications, pas dix : un lanceur GGUF open source pour le choix (PocketPal AI ou Maid) et Google AI Edge Gallery pour les modèles de la famille Gemma. N'en ajoutez d'autres que pour une tâche qu'elles font mieux.` },
-          { type: 'warning', text: `Plusieurs applications ci-dessus sont récentes, à code fermé et examinées uniquement d'après leurs fiches. Leurs listes de fonctions sont les affirmations des éditeurs ; les revues de PromptQuorum indiquent lesquelles n'ont pas été testées en conditions réelles.` },
+          { type: 'warning', text: `Plusieurs applications ci-dessus n'ont pas de code source public trouvé et ont été examinées uniquement d'après leurs fiches. Leurs listes de fonctions sont les affirmations des éditeurs ; les revues de PromptQuorum indiquent lesquelles n'ont pas été testées en conditions réelles.` },
         ],
       },
       visionCamera: {
@@ -3219,7 +3219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             ],
           },
           {
-            title: `無料のコンシューマー向けアプリ（クローズドソース）`,
+            title: `無料のコンシューマー向けアプリ（クローズドソース、または公開ソースなし）`,
             list: [
               `[KernelAI](/ja/power-local-llm/kernelai-review)：オープンモデルをダウンロードし（開発元によると53個、112 MB〜3.11 GB）、llama.cpp経由で動かします。文書と画像にも対応します。限界：単一の公開元によるクローズドソースのため、主張はそのアプリ自身のページに依拠しています。`,
               `[MemoryAI](/ja/power-local-llm/memoryai-review)：llama.cppとGoogle LiteRT経由でモデルを動かし、文書への質問、編集可能なAgent Memory、ハンズフリーの音声、PINロック付きのキッズモードを備えます。限界：クローズドソースで、個人の開発者1名です。`,
@@ -3250,7 +3250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
           { type: 'tip', text: `入れるのは10個ではなく2つにしましょう。選択肢の広さのためのオープンソースのGGUFランナー（PocketPal AIまたはMaid）と、Gemmaファミリーのモデル向けのGoogle AI Edge Galleryです。他のアプリは、そのアプリのほうが得意な用途がある場合にだけ追加してください。` },
-          { type: 'warning', text: `上のアプリのいくつかは新しく、クローズドソースで、掲載情報だけをもとにレビューしています。機能一覧は開発元の主張です。どれを実機で検証していないかは、PromptQuorumのレビューに明記されています。` },
+          { type: 'warning', text: `上のアプリのいくつかは公開ソースが見つからず、掲載情報だけをもとにレビューしています。機能一覧は開発元の主張です。どれを実機で検証していないかは、PromptQuorumのレビューに明記されています。` },
         ],
       },
       visionCamera: {
@@ -4165,7 +4165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             ],
           },
           {
-            title: `免费的消费级应用，闭源`,
+            title: `免费的消费级应用，闭源或未找到公开源代码`,
             list: [
               `[KernelAI](/zh/power-local-llm/kernelai-review)：下载开放模型（据开发者称共53个，大小从 112 MB 到 3.11 GB），并通过 llama.cpp 运行，支持文档和视觉。局限：由单一发布者提供的闭源应用，所以相关说法依据的是它自己的页面。`,
               `[MemoryAI](/zh/power-local-llm/memoryai-review)：通过 llama.cpp 和 Google LiteRT 运行模型，带有文档问答、可编辑的 Agent Memory、免提语音和 PIN 锁定的儿童模式。局限：闭源，只有一位独立开发者。`,
@@ -4196,7 +4196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
           { type: 'tip', text: `装两款应用，而不是十款：一款用于挑选模型的开源 GGUF 运行器（PocketPal AI 或 Maid），再加上用于 Gemma 系列模型的 Google AI Edge Gallery。只有在某项任务上更出色时，才再添加其他应用。` },
-          { type: 'warning', text: `上面有若干应用是新应用、闭源，且只依据应用商店页面审阅。它们的功能列表是开发者的说法；PromptQuorum 的评测会说明哪些没有经过上手测试。` },
+          { type: 'warning', text: `上面有若干应用未找到公开源代码，且只依据应用商店页面审阅。它们的功能列表是开发者的说法；PromptQuorum 的评测会说明哪些没有经过上手测试。` },
         ],
       },
       visionCamera: {
@@ -5111,7 +5111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             ],
           },
           {
-            title: `Apps gratuitas para el consumidor, de código cerrado`,
+            title: `Apps gratuitas para el consumidor, de código cerrado o sin código público localizado`,
             list: [
               `[KernelAI](/es/power-local-llm/kernelai-review): descarga modelos abiertos (53, de 112 MB a 3.11 GB según el fabricante) y los ejecuta mediante llama.cpp, con documentos y visión. Límite: código cerrado de un único editor, así que las afirmaciones se apoyan en sus propias páginas.`,
               `[MemoryAI](/es/power-local-llm/memoryai-review): ejecuta modelos mediante llama.cpp y Google LiteRT, con preguntas sobre documentos, una Agent Memory editable, voz manos libres y un Kid Mode protegido con PIN. Límite: código cerrado, un desarrollador independiente.`,
@@ -5142,7 +5142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
           { type: 'tip', text: `Instala dos apps, no diez: un ejecutor de GGUF de código abierto para tener elección (PocketPal AI o Maid) y Google AI Edge Gallery para los modelos de la familia Gemma. Añade otras solo para una tarea que hagan mejor.` },
-          { type: 'warning', text: `Varias apps anteriores son nuevas, de código cerrado y se reseñaron solo a partir de sus fichas. Sus listas de funciones son afirmaciones de los fabricantes; las reseñas de PromptQuorum indican cuáles no se probaron en la práctica.` },
+          { type: 'warning', text: `Varias apps anteriores no tienen código público localizado y se reseñaron solo a partir de sus fichas. Sus listas de funciones son afirmaciones de los fabricantes; las reseñas de PromptQuorum indican cuáles no se probaron en la práctica.` },
         ],
       },
       visionCamera: {
@@ -6057,7 +6057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             ],
           },
           {
-            title: `Apps gratuitos para o consumidor, de código fechado`,
+            title: `Apps gratuitos para o consumidor, de código fechado ou sem código público encontrado`,
             list: [
               `[KernelAI](/pt/power-local-llm/kernelai-review): baixa modelos abertos (53, de 112 MB a 3.11 GB, segundo o desenvolvedor) e os executa pelo llama.cpp, com documentos e visão. Limite: código fechado de um único publicador, então as alegações se baseiam nas próprias páginas dele.`,
               `[MemoryAI](/pt/power-local-llm/memoryai-review): executa modelos pelo llama.cpp e pelo Google LiteRT, com perguntas sobre documentos, uma Agent Memory editável, voz com mãos livres e um Modo Infantil protegido por PIN. Limite: código fechado, um único desenvolvedor independente.`,
@@ -6088,7 +6088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
           { type: 'tip', text: `Instale dois apps, não dez: um executor GGUF de código aberto para ter escolha (PocketPal AI ou Maid) e o Google AI Edge Gallery para modelos da família Gemma. Acrescente outros só para uma tarefa que façam melhor.` },
-          { type: 'warning', text: `Vários dos apps acima são novos, de código fechado e analisados apenas a partir das páginas das lojas. As listas de recursos são alegações dos desenvolvedores; as análises do PromptQuorum dizem quais não foram testadas na prática.` },
+          { type: 'warning', text: `Vários dos apps acima não têm código público encontrado e foram analisados apenas a partir das páginas das lojas. As listas de recursos são alegações dos desenvolvedores; as análises do PromptQuorum dizem quais não foram testadas na prática.` },
         ],
       },
       visionCamera: {
@@ -7003,7 +7003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             ],
           },
           {
-            title: `تطبيقات استهلاكية مجانية، مغلقة المصدر`,
+            title: `تطبيقات استهلاكية مجانية، مغلقة المصدر أو لم يُعثر لها على شيفرة عامة`,
             list: [
               `[KernelAI](/ar/power-local-llm/kernelai-review): ينزّل نماذج مفتوحة (53 نموذجاً، من 112 MB إلى 3.11 غيغابايت بحسب الشركة المطورة) ويشغّلها عبر llama.cpp، مع المستندات والرؤية. الحد: مغلق المصدر من ناشر واحد، فتستند الادعاءات إلى صفحاته الخاصة.`,
               `[MemoryAI](/ar/power-local-llm/memoryai-review): يشغّل النماذج عبر llama.cpp وGoogle LiteRT، مع أسئلة المستندات وذاكرة وكيل قابلة للتعديل وصوت دون استخدام اليدين ووضع أطفال مقفل برمز PIN. الحد: مغلق المصدر، ومطوّر مستقل واحد.`,
@@ -7034,7 +7034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
           { type: 'tip', text: `ثبّت تطبيقين لا عشرة: مشغّل GGUF واحداً مفتوح المصدر للاختيار (PocketPal AI أو Maid) وGoogle AI Edge Gallery لنماذج عائلة Gemma. أضف غيرهما فقط لمهمة يؤديها أفضل.` },
-          { type: 'warning', text: `عدة تطبيقات أعلاه جديدة ومغلقة المصدر وراجعناها من صفحاتها فقط. قوائم ميزاتها ادعاءات الشركات المطورة؛ وتذكر مراجعات PromptQuorum أيها لم يُختبر عملياً.` },
+          { type: 'warning', text: `عدة تطبيقات أعلاه لم يُعثر لها على شيفرة مصدرية عامة وراجعناها من صفحاتها فقط. قوائم ميزاتها ادعاءات الشركات المطورة؛ وتذكر مراجعات PromptQuorum أيها لم يُختبر عملياً.` },
         ],
       },
       visionCamera: {
@@ -7949,7 +7949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             ],
           },
           {
-            title: `무료 소비자용 앱, 클로즈드 소스`,
+            title: `무료 소비자용 앱, 클로즈드 소스 또는 공개 소스 미확인`,
             list: [
               `[KernelAI](/ko/power-local-llm/kernelai-review): 개발사에 따르면 오픈 모델 53개(112 MB에서 3.11 GB)를 내려받아 llama.cpp로 실행하며 문서와 비전을 지원합니다. 한계: 단일 게시자의 클로즈드 소스이므로 주장은 자사 페이지에 근거합니다.`,
               `[MemoryAI](/ko/power-local-llm/memoryai-review): llama.cpp와 Google LiteRT로 모델을 실행하며 문서 Q&A, 편집 가능한 Agent Memory, 핸즈프리 음성, PIN 잠금 키즈 모드를 갖췄습니다. 한계: 클로즈드 소스이며 독립 개발자 한 명입니다.`,
@@ -7980,7 +7980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
           { type: 'tip', text: `앱은 열 개가 아니라 두 개만 설치하십시오. 선택폭을 위한 오픈소스 GGUF 러너 하나(PocketPal AI 또는 Maid)와 Gemma 계열 모델용 Google AI Edge Gallery입니다. 다른 앱은 그 앱이 더 잘하는 작업이 있을 때만 추가하십시오.` },
-          { type: 'warning', text: `위의 여러 앱은 신생이고, 클로즈드 소스이며, 설명 페이지만으로 검토했습니다. 기능 목록은 개발사의 주장이며, 직접 테스트하지 않은 앱은 PromptQuorum 리뷰에 명시되어 있습니다.` },
+          { type: 'warning', text: `위의 여러 앱은 공개 소스가 확인되지 않으며, 설명 페이지만으로 검토했습니다. 기능 목록은 개발사의 주장이며, 직접 테스트하지 않은 앱은 PromptQuorum 리뷰에 명시되어 있습니다.` },
         ],
       },
       visionCamera: {

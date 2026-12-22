@@ -513,7 +513,7 @@ snippetBlocks: [
           '**Models:** Seven built-in models plus a pasted GGUF link; downloads come from Hugging Face by default. The inference engine is not named.',
           '**Local API:** An optional OpenAI-compatible API on port 11434, off by default and without authentication.',
           '**Price and update:** Free install, no ads per the description. Version 1.0, updated 11 September 2026 (102 days before 22 December 2026, so it may be unmaintained), Android 7.0+ (64-bit), 1K+ installs.',
-          '**Privacy and licence:** The Play Data safety card says "No data collected", but the privacy policy says Firebase Analytics records anonymous events, and its contact address is a placeholder (SUPPORT@EXAMPLE.COM). Closed source.',
+          '**Privacy and licence:** The Play Data safety card says "No data collected", but the privacy policy says Firebase Analytics records anonymous events, and its contact address is a placeholder (SUPPORT@EXAMPLE.COM). No public source repository found.',
           '**Install path:** Google Play Store.',
         ],
         callouts: [
@@ -1277,7 +1277,7 @@ snippetBlocks: [
           '**Modelle:** Sieben integrierte Modelle plus ein eingefügter GGUF-Link; Downloads kommen standardmäßig von Hugging Face. Die Inferenz-Engine wird nicht genannt.',
           '**Lokale API:** Eine optionale OpenAI-kompatible API auf Port 11434, standardmäßig aus und ohne Authentifizierung.',
           '**Preis und Update:** Kostenlos installierbar, laut Beschreibung ohne Werbung. Version 1.0, aktualisiert am 11. September 2026 (102 Tage vor dem 22. Dezember 2026, daher möglicherweise nicht mehr gepflegt), Android 7.0+ (64 Bit), über 1.000 Installationen.',
-          '**Datenschutz und Lizenz:** Die Data-Safety-Karte in Play sagt „Keine Daten erhoben“, die Datenschutzerklärung nennt jedoch anonyme Ereignisse über Firebase Analytics, und ihre Kontaktadresse ist ein Platzhalter (SUPPORT@EXAMPLE.COM). Closed Source.',
+          '**Datenschutz und Lizenz:** Die Data-Safety-Karte in Play sagt „Keine Daten erhoben“, die Datenschutzerklärung nennt jedoch anonyme Ereignisse über Firebase Analytics, und ihre Kontaktadresse ist ein Platzhalter (SUPPORT@EXAMPLE.COM). Kein öffentliches Quellcode-Repository gefunden.',
           '**Installation:** Google Play Store.',
         ],
         callouts: [
@@ -2064,7 +2064,7 @@ snippetBlocks: [
           '**Modèles :** sept modèles intégrés et un lien GGUF à coller ; les téléchargements viennent de Hugging Face par défaut. Le moteur d\'inférence n\'est pas nommé.',
           '**API locale :** une API optionnelle compatible OpenAI sur le port 11434, désactivée par défaut et sans authentification.',
           '**Prix et mise à jour :** installation gratuite, sans publicité selon la description. Version 1.0, mise à jour le 11 septembre 2026 (102 jours avant le 22 décembre 2026, donc peut-être plus maintenue), Android 7.0+ (64 bits), plus de 1 000 installations.',
-          '**Confidentialité et licence :** la fiche Sécurité des données de Play dit « Aucune donnée collectée », mais la politique de confidentialité indique que Firebase Analytics enregistre des événements anonymes, et son adresse de contact est un texte provisoire (SUPPORT@EXAMPLE.COM). Code fermé.',
+          '**Confidentialité et licence :** la fiche Sécurité des données de Play dit « Aucune donnée collectée », mais la politique de confidentialité indique que Firebase Analytics enregistre des événements anonymes, et son adresse de contact est un texte provisoire (SUPPORT@EXAMPLE.COM). Aucun dépôt de code public trouvé.',
           '**Installation :** Google Play Store.',
         ],
         callouts: [
@@ -2832,7 +2832,7 @@ snippetBlocks: [
           '**モデル:** 内蔵モデルが7つあり、GGUFのリンクを貼り付けることもできます。ダウンロードは既定でHugging Faceから行われます。推論エンジンは明記されていません。',
           '**ローカルAPI:** ポート11434のOpenAI互換APIを任意で使えます。既定ではオフで、認証はありません。',
           '**価格と更新:** インストールは無料で、説明によれば広告なし。バージョン1.0、2026年9月11日更新(2026年12月22日の102日前で、メンテナンスが終了している可能性があります)、Android 7.0以降(64ビット)、1,000回以上インストール。',
-          '**プライバシーとライセンス:** Playのデータセーフティは「データは収集されません」ですが、プライバシーポリシーではFirebase Analyticsが匿名のイベントを記録するとされ、連絡先のアドレスはプレースホルダー(SUPPORT@EXAMPLE.COM)です。クローズドソースです。',
+          '**プライバシーとライセンス:** Playのデータセーフティは「データは収集されません」ですが、プライバシーポリシーではFirebase Analyticsが匿名のイベントを記録するとされ、連絡先のアドレスはプレースホルダー(SUPPORT@EXAMPLE.COM)です。公開ソースのリポジトリは見つかっていません。',
           '**入手方法:** Google Playストア。',
         ],
         callouts: [
@@ -3617,7 +3617,7 @@ snippetBlocks: [
           '**模型:** 内置七个模型,也可粘贴 GGUF 链接;下载默认来自 Hugging Face。未说明推理引擎。',
           '**本地 API:** 可选的兼容 OpenAI 的 API,端口 11434,默认关闭且无认证。',
           '**价格与更新:** 免费安装,据描述无广告。版本 1.0,2026 年 9 月 11 日更新(距 2026 年 12 月 22 日已 102 天,可能已无人维护),需要 Android 7.0 及以上(64 位),安装量 1K+。',
-          '**隐私与许可:** Play 的数据安全卡片写着“未收集数据”,但隐私政策称 Firebase Analytics 会记录匿名事件,且其联系邮箱是占位符(SUPPORT@EXAMPLE.COM)。闭源。',
+          '**隐私与许可:** Play 的数据安全卡片写着“未收集数据”,但隐私政策称 Firebase Analytics 会记录匿名事件,且其联系邮箱是占位符(SUPPORT@EXAMPLE.COM)。未找到公开源代码仓库。',
           '**安装方式:** Google Play 商店。',
         ],
         callouts: [
@@ -4079,7 +4079,7 @@ snippetBlocks: [
             'App': '[On Device LLM](/es/power-local-llm/on-device-llm-review)',
             'Tokens/seg (S25 Ultra, Phi-4 Mini)': 'No medido',
             'Soporte NPU': 'No probado',
-            'Ideal para': 'Chat sin conexión sencillo (sin cambios desde 11 sep 2026)',
+            'Ideal para': 'Chat sin conexión (sin actualizaciones desde 11 sep 2026)',
           },
         ],
         callouts: [
@@ -4381,7 +4381,7 @@ snippetBlocks: [
           '**Modelos:** siete modelos integrados y un enlace GGUF que se puede pegar; las descargas vienen de Hugging Face por defecto. No se nombra el motor de inferencia.',
           '**API local:** una API opcional compatible con OpenAI en el puerto 11434, desactivada por defecto y sin autenticación.',
           '**Precio y actualización:** instalación gratuita, sin anuncios según la descripción. Versión 1.0, actualizada el 11 de septiembre de 2026 (102 días antes del 22 de diciembre de 2026, por lo que podría estar sin mantenimiento), Android 7.0+ (64 bits), más de 1000 instalaciones.',
-          '**Privacidad y licencia:** la ficha de seguridad de los datos de Play dice «No se recopilan datos», pero la política de privacidad indica que Firebase Analytics registra eventos anónimos, y su dirección de contacto es un marcador (SUPPORT@EXAMPLE.COM). Código cerrado.',
+          '**Privacidad y licencia:** la ficha de seguridad de los datos de Play dice «No se recopilan datos», pero la política de privacidad indica que Firebase Analytics registra eventos anónimos, y su dirección de contacto es un marcador (SUPPORT@EXAMPLE.COM). No se encontró un repositorio de código público.',
           '**Instalación:** Google Play Store.',
         ],
         callouts: [
@@ -5145,7 +5145,7 @@ snippetBlocks: [
           '**Modelos:** sete modelos integrados e um link GGUF colável; os downloads vêm do Hugging Face por padrão. O motor de inferência não é citado.',
           '**API local:** uma API opcional compatível com OpenAI na porta 11434, desativada por padrão e sem autenticação.',
           '**Preço e atualização:** instalação gratuita, sem anúncios segundo a descrição. Versão 1.0, atualizada em 11 de setembro de 2026 (102 dias antes de 22 de dezembro de 2026, então pode estar sem manutenção), Android 7.0+ (64 bits), mais de 1.000 instalações.',
-          '**Privacidade e licença:** o cartão de segurança dos dados do Play diz “Nenhum dado coletado”, mas a política de privacidade diz que o Firebase Analytics registra eventos anônimos, e o endereço de contato dela é um texto provisório (SUPPORT@EXAMPLE.COM). Código fechado.',
+          '**Privacidade e licença:** o cartão de segurança dos dados do Play diz “Nenhum dado coletado”, mas a política de privacidade diz que o Firebase Analytics registra eventos anônimos, e o endereço de contato dela é um texto provisório (SUPPORT@EXAMPLE.COM). Nenhum repositório de código público foi encontrado.',
           '**Instalação:** Google Play Store.',
         ],
         callouts: [
@@ -5909,7 +5909,7 @@ snippetBlocks: [
           '**النماذج:** سبعة نماذج مدمجة مع إمكانية لصق رابط GGUF؛ وتأتي التنزيلات افتراضياً من Hugging Face. لا يُذكر محرك الاستدلال.',
           '**API المحلي:** API اختياري متوافق مع OpenAI على المنفذ 11434، معطّل افتراضياً وبلا مصادقة.',
           '**السعر والتحديث:** تثبيت مجاني وبلا إعلانات بحسب الوصف. الإصدار 1.0، حُدّث في 11 سبتمبر 2026 (قبل 102 يوماً من 22 ديسمبر 2026، فقد يكون غير مدعوم)، أندرويد 7.0 أو أحدث (64 بت)، وأكثر من 1000 تثبيت.',
-          '**الخصوصية والترخيص:** تقول بطاقة أمان البيانات في Play «لا تُجمع بيانات»، لكن سياسة الخصوصية تذكر أن Firebase Analytics يسجّل أحداثاً مجهولة، وعنوان التواصل فيها نص مؤقت (SUPPORT@EXAMPLE.COM). مغلق المصدر.',
+          '**الخصوصية والترخيص:** تقول بطاقة أمان البيانات في Play «لا تُجمع بيانات»، لكن سياسة الخصوصية تذكر أن Firebase Analytics يسجّل أحداثاً مجهولة، وعنوان التواصل فيها نص مؤقت (SUPPORT@EXAMPLE.COM). لم يُعثر على مستودع شيفرة عام.',
           '**طريقة التثبيت:** متجر Google Play.',
         ],
         callouts: [
@@ -6677,7 +6677,7 @@ snippetBlocks: [
           '**모델:** 내장 모델 7개와 붙여 넣을 수 있는 GGUF 링크를 지원하며, 다운로드는 기본적으로 Hugging Face에서 받습니다. 추론 엔진은 명시되어 있지 않습니다.',
           '**로컬 API:** 포트 11434의 선택형 OpenAI 호환 API로, 기본값은 꺼짐이며 인증이 없습니다.',
           '**가격과 업데이트:** 설치는 무료이며 설명에 따르면 광고가 없습니다. 버전 1.0, 2026년 9월 11일 업데이트(2026년 12월 22일 기준 102일 전이라 유지보수가 중단되었을 수 있음), Android 7.0 이상(64비트), 설치 1,000회 이상.',
-          '**개인정보와 라이선스:** Play 데이터 보안 카드는 「수집된 데이터 없음」이라고 하지만, 개인정보 처리방침은 Firebase Analytics가 익명 이벤트를 기록한다고 하며 연락처 주소는 자리 표시자(SUPPORT@EXAMPLE.COM)입니다. 클로즈드 소스입니다.',
+          '**개인정보와 라이선스:** Play 데이터 보안 카드는 「수집된 데이터 없음」이라고 하지만, 개인정보 처리방침은 Firebase Analytics가 익명 이벤트를 기록한다고 하며 연락처 주소는 자리 표시자(SUPPORT@EXAMPLE.COM)입니다. 공개 소스 저장소는 확인되지 않았습니다.',
           '**설치 경로:** Google Play 스토어.',
         ],
         callouts: [

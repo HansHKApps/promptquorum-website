@@ -58,7 +58,7 @@ export const app: ToolRecord = {
     version: '1.0',
     versionSourceUrl: 'https://play.google.com/store/apps/details?id=com.ondevicellm',
   },
-  verdict: 'Worth a look for Android users who want a free, account-less offline chat app with a GGUF import and a local API, as long as they accept a closed-source, 1K+-install project from a single developer that has had no update since 2026-09-11.',
+  verdict: 'Worth a look for Android users who want a free, account-less offline chat app with a GGUF import and a local API, as long as they accept a 1K+-install project with no public source repository found, from a single developer that has had no update since 2026-09-11.',
   lastVerifiedDate: '2026-12-22',
   lastUpstreamUpdate: '2026-09-11', // Google Play "Updated on Sep 11, 2026" (version 1.0)
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.ondevicellm',
