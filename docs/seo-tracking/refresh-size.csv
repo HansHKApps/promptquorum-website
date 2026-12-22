@@ -1457,6 +1457,8 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/prompt-bites/local-ai-trend-cloud-subsidy-collapse,2023,4020,2298,301,113.6,14.9,1,1c9b2bd3a,6f5608fcb
 2026-12-22,batch3,/power-local-llm/libredb-studio-review,2270,3705,1656,221,73.0,9.7,1,0bc01fdd1,ef8e62048
 2026-12-22,batch3,/prompt-bites/how-much-ram-for-7b-model,1175,2255,1699,619,144.6,52.7,1,0bc01fdd1,7efa81e1c
+2026-12-22,batch3,/prompt-bites/local-ai-trend-small-language-models,1629,2575,1077,131,66.1,8.0,1,87ba6ade2,ac8a6ac91
 2026-12-22,batch3,/power-local-llm/local-operator-review,2446,3178,1310,578,53.6,23.6,1,89bf051b0,d3380fec3
 2026-12-22,batch3,/power-local-llm/localmindai-review,2165,2807,761,119,35.2,5.5,1,89bf051b0,4b175091d
 2026-12-22,batch3,/prompt-engineering/prompt-governance-in-production,3321,3854,557,24,16.8,0.7,1,dbb2cdc03,9ea82dc31
+2026-12-22,batch3,/power-local-llm/nutrient-review,2757,3461,883,179,32.0,6.5,1,dbb2cdc03,8f74e4d6f

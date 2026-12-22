@@ -133,7 +133,7 @@ import { article as isBalconySolarLegalNewYork } from './articles/is-balcony-sol
 // Local AI Trends 2027 — 10-part series
 import { article as localAiTrend2027CloudSubsidyCollapse } from './articles/local-ai-trend-cloud-subsidy-collapse'
 import { article as localAiTrend2027AiPcNpuNormalization } from './articles/local-ai-trend-2027-ai-pc-npu-normalization'
-import { article as localAiTrend2027SmallLanguageModels } from './articles/local-ai-trend-2027-small-language-models'
+import { article as localAiTrend2027SmallLanguageModels } from './articles/local-ai-trend-small-language-models'
 import { article as localAiTrend2027PrivateRag } from './articles/local-ai-trend-2027-private-rag'
 import { article as localAiTrend2027FrontierDesktopAi } from './articles/local-ai-trend-2027-frontier-desktop-ai'
 import { article as localAiTrend2027HybridLocalCloudRouting } from './articles/local-ai-trend-2027-hybrid-local-cloud-routing'
