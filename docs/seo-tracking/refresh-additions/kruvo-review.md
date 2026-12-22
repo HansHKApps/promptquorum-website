@@ -11,7 +11,7 @@
 - A 64-bit Windows 10 22H2 or Windows 11 PC, a Mac on macOS 13.5 or newer, or an x86_64 Linux PC (glibc 2.35+ and WebKitGTK 4.1), plus a model: a supported provider API key or Ollama on suitable hardware. Model costs are separate.
 - What the Sources Leave Open
 - Kruvo is a Windows, macOS and Linux desktop app that lets a model you choose work in a folder and in connected tools, with approval rules and a local audit trail.
-- Maintenance: GitHub shows releases from 0.3.0 on 18 September to 0.3.16 on 13 November 2026 (Linux packages added 14 November), 38 days before PromptQuorum read the pages on 22 December 2026, so no stale-project warning applies.
+- Maintenance: GitHub shows releases from 0.3.0 on 18 September to 0.3.16 on 13 November 2026 (Linux packages added 14 November), so no stale-project warning applies.
 - Versions: the download page, changelog, home page and GitHub "Latest" release all list 0.3.16; the site\'s screenshots and computer-use guide refer to a 0.3.4 app.
 - Signing: Windows installers are not code-signed, Mac builds are not notarised and Linux packages are not GPG-signed; SHA-256 checksums are published.
 - Basis: the maker\'s site, release notes and GitHub, read on 22 December 2026, with no hands-on testing.
@@ -56,6 +56,7 @@
 - [OpenWork Review](/power-local-llm/openwork-review) — an open-source desktop app in which AI agents work on your own files.
 - [Rowboat Review](/power-local-llm/rowboat-review) — an open-source AI coworker that keeps a local knowledge graph.
 - Kruvo review: a local-first Windows, macOS and Linux desktop AI coworker with approval rules. Version 0.3.16, requirements, plans and what the sources leave unconfirmed.
+- Windows, Mac and Linux users evaluating a desktop AI agent app
 - Kruvo-Rezension: KI-Kollege für Windows, Mac, Linux
 - Kruvo ist eine Desktop-App für Windows, macOS und Linux von BexoCORP, die laut eigenen Angaben in einem gewählten Ordner mit Ihrem eigenen API-Schlüssel eines Modellanbieters oder mit Ollama arbeitet, sich mit Werkzeugen wie GitHub, Slack und Gmail verbindet und vor sensiblen Aktionen um Freigabe bi
 - Kruvo-Rezension: KI-Kollege für Windows, macOS und Linux, arbeitet im Ordner mit eigenem API-Schlüssel oder Ollama, fragt vorher. Preis, offene Punkte.
@@ -67,7 +68,7 @@
 - Einen 64-Bit-PC mit Windows 10 22H2 oder Windows 11, einen Mac mit macOS 13.5 oder neuer oder einen x86_64-Linux-PC (glibc 2.35+ und WebKitGTK 4.1) sowie ein Modell: einen unterstützten API-Schlüssel eines Anbieters oder Ollama auf geeigneter Hardware. Modellkosten fallen separat an.
 - Was die Quellen offenlassen
 - Kruvo ist eine Desktop-App für Windows, macOS und Linux, in der ein von Ihnen gewähltes Modell in einem Ordner und in verbundenen Werkzeugen arbeitet, mit Freigaberegeln und lokalem Prüfprotokoll.
-- Pflege: GitHub zeigt Releases von 0.3.0 (18. September) bis 0.3.16 (13. November 2026, Linux-Pakete 14. November), 38 Tage vor dem Lesen am 22. Dezember 2026; eine Warnung vor veralteten Projekten entfällt.
+- Pflege: GitHub zeigt Releases von 0.3.0 (18. September) bis 0.3.16 (13. November 2026, Linux-Pakete 14. November); eine Warnung vor veralteten Projekten entfällt.
 - Versionen: Download-Seite, Changelog, Startseite und das „Latest“-Release auf GitHub nennen alle 0.3.16; die Screenshots und die Anleitung zur Computernutzung auf der Website beziehen sich auf eine App 0.3.4.
 - Signierung: Windows-Installer sind nicht codesigniert, Mac-Builds nicht notarisiert und Linux-Pakete nicht GPG-signiert; SHA-256-Prüfsummen werden veröffentlicht.
 - Grundlage: Website, Versionshinweise und GitHub des Herstellers, gelesen am 22. Dezember 2026, ohne eigenen Test.
@@ -121,7 +122,7 @@
 - Un PC de 64 bits con Windows 10 22H2 o Windows 11, un Mac con macOS 13.5 o posterior, o un PC Linux x86_64 (glibc 2.35+ y WebKitGTK 4.1), además de un modelo: una clave API de un proveedor compatible u Ollama en un equipo adecuado. Los costes del modelo van aparte.
 - Lo que las fuentes dejan abierto
 - Kruvo es una aplicación de escritorio para Windows, macOS y Linux en la que un modelo que tú eliges trabaja en una carpeta y en herramientas conectadas, con reglas de aprobación y un registro de auditoría local.
-- Mantenimiento: GitHub muestra versiones de la 0.3.0 (18 de septiembre) a la 0.3.16 (13 de noviembre de 2026; Linux, 14 de noviembre), 38 días antes de la lectura del 22 de diciembre de 2026; no se aplica aviso de proyecto abandonado.
+- Mantenimiento: GitHub muestra versiones de la 0.3.0 (18 de septiembre) a la 0.3.16 (13 de noviembre de 2026; Linux, 14 de noviembre); no se aplica aviso de proyecto abandonado.
 - Versiones: la página de descarga, el registro de cambios, la página de inicio y la versión «Latest» de GitHub indican la 0.3.16; las capturas y la guía de uso del ordenador del sitio se refieren a una aplicación 0.3.4.
 - Firma: los instaladores de Windows no están firmados, las compilaciones de Mac no están notarizadas y los paquetes de Linux no están firmados con GPG; se publican sumas SHA-256.
 - Base: el sitio, las notas de versión y GitHub del fabricante, leídos el 22 de diciembre de 2026, sin prueba práctica.
@@ -136,6 +137,7 @@
 - .dmg 157,6 MB (Apple Silicon) o 161,6 MB (Intel)
 - AppImage 224,4 MB; .deb 160,3 MB; .rpm 160,5 MB
 - Las fuentes no dan cifras de RAM ni de disco; un modelo de Ollama necesita un «equipo adecuado» para su propio tamaño. En Linux, según la página de descarga, no están disponibles la entrada de voz, el mantener activo el equipo ni el control de aplicaciones de escritorio. El uso del modelo lo factura
+- 15 € al mes o 144 € al año
 - Leído en la página de precios el 22 de diciembre de 2026, con precios en euros según el sitio. La página dice que la aplicación local tiene las mismas capacidades en los cuatro planes, que los niveles de pago cubren conexiones gestionadas y licencias de equipo, y que no hay compra de autoservicio ni
 - **Equipos y varios ordenadores.** Desde la 0.3.16: varios compañeros por ordenador, equipos con responsables de hasta cuatro niveles y planes que asignan pasos a ordenadores con la misma cuenta. Cada plan, y cada elemento para otro ordenador, se ejecuta solo tras tu aprobación.
 - Los modelos alojados y los servicios conectados reciben los datos necesarios para sus peticiones, y las capturas de pantalla del trabajo en el navegador van a tu proveedor de modelos. Con los relés opcionales de Slack y GitHub, Kruvo Cloud procesa el contenido de los mensajes en tránsito y guarda el
@@ -177,7 +179,7 @@
 - Un PC 64 bits sous Windows 10 22H2 ou Windows 11, un Mac sous macOS 13.5 ou plus récent, ou un PC Linux x86_64 (glibc 2.35+ et WebKitGTK 4.1), plus un modèle : une clé API de fournisseur prise en charge ou Ollama sur un matériel adapté. Les coûts du modèle sont à part.
 - Ce que les sources laissent ouvert
 - Kruvo est une application de bureau pour Windows, macOS et Linux où un modèle de votre choix travaille dans un dossier et des outils connectés, avec des règles d’approbation et un journal d’audit local.
-- Maintenance : GitHub affiche des versions de la 0.3.0 le 18 septembre à la 0.3.16 le 13 novembre 2026 (paquets Linux ajoutés le 14 novembre), soit 38 jours avant la lecture des pages par PromptQuorum le 22 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique donc.
+- Maintenance : GitHub affiche des versions de la 0.3.0 le 18 septembre à la 0.3.16 le 13 novembre 2026 (paquets Linux ajoutés le 14 novembre) ; aucun avertissement de projet abandonné ne s’applique donc.
 - Versions : la page de téléchargement, le journal des modifications, la page d’accueil et la version « Latest » de GitHub indiquent toutes la 0.3.16 ; les captures et le guide d’usage de l’ordinateur du site renvoient à une application 0.3.4.
 - Signature : les installateurs Windows ne sont pas signés, les builds Mac ne sont pas notariés et les paquets Linux ne sont pas signés GPG ; des sommes SHA-256 sont publiées.
 - Base : le site, les notes de version et GitHub de l’éditeur, lus le 22 décembre 2026, sans test pratique.
@@ -188,9 +190,9 @@
 - Version lue : 0.3.16, indiquée par la page de téléchargement, le journal des modifications, la page d’accueil et la version « Latest » de GitHub. La page de téléchargement date les fichiers Windows et Mac du 13 novembre 2026 et les fichiers Linux du 14 novembre 2026 (lue le 22 décembre 2026). Le « 0
 - **Kruvo exige Windows 10 22H2 ou Windows 11 (64 bits), macOS 13.5 ou plus récent, ou Linux x86_64 avec glibc 2.35+ et WebKitGTK 4.1, et un modèle : une clé API de fournisseur prise en charge ou Ollama.**
 - x86_64, glibc 2.35+, WebKitGTK 4.1 (Ubuntu 22.04+)
-- .exe 96,5 MB ; .msi 124,3 MB
-- .dmg 157,6 MB (Apple Silicon) ou 161,6 MB (Intel)
-- AppImage 224,4 MB ; .deb 160,3 MB ; .rpm 160,5 MB
+- .exe 96,5 Mo ; .msi 124,3 Mo
+- .dmg 157,6 Mo (Apple Silicon) ou 161,6 Mo (Intel)
+- AppImage 224,4 Mo ; .deb 160,3 Mo ; .rpm 160,5 Mo
 - Les sources ne donnent aucun chiffre de RAM ni de disque ; un modèle Ollama demande un « matériel adapté » à sa propre taille. Sous Linux, la page de téléchargement indique que la saisie vocale, le maintien en éveil et le contrôle des applications de bureau ne sont pas disponibles. L’usage du modèle
 - Relevé sur la page des tarifs le 22 décembre 2026, prix en euros selon le site. La page indique que l’application locale offre les mêmes capacités dans les quatre offres, que les niveaux payants couvrent des connexions gérées et des licences d’équipe, et qu’il n’y a ni paiement en libre-service ni e
 - **Équipes et plusieurs ordinateurs.** Depuis la 0.3.16 : plusieurs collègues par ordinateur, des équipes avec des responsables sur quatre niveaux au plus et des plans qui attribuent des étapes à des ordinateurs connectés au même compte. Chaque plan, et chaque élément destiné à un autre ordinateur, n
@@ -233,10 +235,8 @@
 - Windows PC, Mac (macOS 13.5+) or Linux x86_64 PC
 - **Kruvo（バージョン0.3.16、2026年11月13日公開）は、無料で始められるクローズドソースのWindows・macOS・Linux向けデスクトップアプリで、提供元によると、選んだフォルダで自分のモデル提供元のキーまたはOllamaを使って作業し、機微な操作の前に確認します。** このレビューの動作とプライバシーに関する記述はすべて提供元のページとリリースノートに基づいており、PromptQuorumはインストールも検証もしていません。
 - 64ビット版のWindows 10 22H2またはWindows 11、macOS 13.5以降のMac、またはx86_64のLinux PC（glibc 2.35以降とWebKitGTK 4.1）に加えて、モデルが必要です。対応するモデル提供元のAPIキー、または適切なハードウェア上のOllamaを使います。モデルの利用料は別です。
-- コンピューター操作（監督下のChromeまたはEdge、許可されたWindowsアプリ）は初期設定でオフで、サイトやアプリごとの同意が必要です。
-- 予定されたローカル自動化と、TelegramやSlackからの依頼は、Kruvoの起動中のみ動作します。
 - Kruvoは、自分で選んだモデルがフォルダと連携ツールで作業するWindows・macOS・Linux向けデスクトップアプリで、承認ルールとローカルの監査記録を備えています。
-- メンテナンス：GitHubには9月18日の0.3.0から2026年11月13日の0.3.16までのリリースがあり（Linuxパッケージは11月14日に追加）、PromptQuorumがページを読み取った2026年12月22日の38日前なので、プロジェクト停止の警告は該当しません。
+- メンテナンス：GitHubには9月18日の0.3.0から2026年11月13日の0.3.16までのリリースがあり（Linuxパッケージは11月14日に追加）、プロジェクト停止の警告は該当しません。
 - ライセンス：クローズドソース。リリース用リポジトリは、製品のソースがプライベートリポジトリにあると説明しています。
 - バージョン：ダウンロードページ、変更履歴、トップページ、GitHubの「Latest」リリースはいずれも0.3.16と記載。サイトのスクリーンショットとコンピューター操作ガイドは0.3.4のアプリを指します。
 - 署名：Windowsのインストーラーはコード署名なし、Macのビルドは公証なし、LinuxパッケージはGPG署名なしです。SHA-256チェックサムは公開されています。
@@ -253,16 +253,10 @@
 - AppImage 224.4 MB、.deb 160.3 MB、.rpm 160.5 MB
 - 情報源にRAMやディスクの数値はなく、Ollamaのモデルにはそのサイズに応じた「適切なハードウェア」が必要とされています。ダウンロードページによると、Linuxでは音声入力、スリープ防止、デスクトップアプリの操作は使えません。モデルの利用料は提供元が請求し、Kruvoのプランとは別です。
 - 2026年12月22日に料金ページから読み取りました。価格はサイトの表示に従いユーロです。ページによると、ローカルアプリの機能は4プランすべてで同じで、有料階層は管理型接続とチームライセンスを対象とし、セルフサービスの購入手続きや試用の約束はありません。Kruvoにはモデル提供元のクレジットは含まれません。
-- **承認ルールと監査。** 権限ポリシー、常設ルール、どのモードでも下げられないハードフロア、機密を伏せたローカルの監査記録。
-- **コネクター。** GitHub、Slack、Gmail、Outlook、カレンダー、Notion、Jira、Linear、HubSpot、MCP。手動で設定し、PaxHelmとTalqivoはMCP経由で接続します。
-- **コンピューター操作。** Kruvo専用プロファイルまたは拡張機能経由のChromeやEdge、許可されたWindowsアプリでの監督下の作業。一時停止・引き継ぎ・停止の操作があります。
 - **チームと複数のコンピューター。** 0.3.16以降：1台に複数のコワーカー、最大4階層のマネージャー付きチーム、同じアカウントでサインインしたコンピューターに手順を割り当てるプラン。各プランと、別のコンピューター宛ての各項目は、承認した後にのみ実行されます。
-- ホスト型モデルや連携サービスには、リクエストに必要なデータが送られ、ブラウザー作業中のスクリーンショットはモデル提供元に送られます。任意のSlack・GitHubリレーを使うと、Kruvo Cloudがメッセージ内容を転送中に処理し、アカウント・プラン・請求の状態と仲介されたOAuthトークンを保存します。ローカルの会話・ファイル・モデルのキーは自動ではアップロードされません。 PromptQuorumは2026年12月22日にポリシーを読み取りました。ポリシーはバージョン0.3.16より前のもので、トップページはコンピューター間の作業では手順と結果がKruvo Cloudのリレーを通ると説明
+- ホスト型モデルや連携サービスには、リクエストに必要なデータが送られ、ブラウザー作業中のスクリーンショットはモデル提供元に送られます。任意のSlack・GitHubリレーを使うと、Kruvo Cloudがメッセージ内容を転送中に処理し、アカウント・プラン・請求の状態と仲介されたOAuthトークンを保存します。ポリシーによると、ローカルの会話・ファイル・モデルのキーは自動ではアップロードされません。 PromptQuorumは2026年12月22日にポリシーを読み取りました。ポリシーはバージョン0.3.16より前のもので、トップページはコンピューター間の作業では手順と結果がKruvo Cloudの
 - **自分のAPIキーまたはOllamaを持つWindows・Mac・Linuxユーザー**で、ファイルや連携ツールで作業するエージェントが欲しい人。
-- **実行前の承認が欲しい人**で、ローカルの監査記録も求める人。
-- **実際の品質と速度。** PromptQuorumはKruvoを動かしておらず、情報源にもベンチマークはありません。
 - **コードとライセンス。** ソースはプライベートで、リリース用リポジトリにライセンスも示されていないため、コードは確認できません。利用規約は、ソフトウェアは「owned or licensed by Kruvo unless an included component states otherwise in its accompanying license」と述べています。
-- **プライバシーの主張。** ローカル保存とテレメトリに関する記述は、ネットワーク通信と照らし合わせていません。
 - **コンピューター間のチーム。** 0.3.16のノートは、本番リレーを通した2台のコンピューターでの実運用はまだ認定されていないと述べています。PromptQuorumはチーム機能もリレーも検証していません。
 - **会社の情報。** Kruvoのプライバシーポリシーと利用規約は、法人名・住所・国を示していません。Kruvoのフッターには「Part of BexoCORP」とあり、bexocorp.comはチームがポルトガルのポルトにいると述べていますが、法人名は示していません。
 - **iPhoneとiPad。** 0.3.13のノートはTestFlightのiPhone/iPadアプリとの互換性に触れていますが、読み取ったWebサイトのページにモバイルアプリの記載はなく、PromptQuorumも検証していません。
@@ -270,7 +264,6 @@
 - AIエージェントが自分のファイルで作業するオープンソースのデスクトップアプリ
 - [Rowboat](/ja/power-local-llm/rowboat-review)
 - ローカルのMarkdown知識グラフを保つオープンソースのAIコワーカー
-- 初期設定では使えません。モデルが必要で、APIキーを使う場合はリクエストがその提供元に送られます。Ollamaでローカルモデルを動かせば、モデルへのリクエストは自分のコンピューターにとどまりますが、コネクターや更新の確認はネットワークを使います。
 - ダウンロードページ、変更履歴、トップページ、GitHubの「Latest」リリースはいずれも0.3.16（2026年11月13日、Linuxのファイルは11月14日に追加）と記載しています。サイトのスクリーンショットとコンピューター操作ガイドは0.3.4のアプリを指すため、インストールするビルドのリリースノートを確認してください。
 - ダウンロードページによると、バージョン0.3.16にはx86_64のAppImage・.deb・.rpmがあり、glibc 2.35以降とWebKitGTK 4.1が必要です。音声入力、スリープ防止、デスクトップアプリの操作は使えません。パッケージはGPG署名がないため、ページはSHA-256チェックサムの検証を案内しています。PromptQuorumはインストールしていません。
 - 提供元によると、0.3.16以降は、同じKruvoアカウントでサインインしたコンピューターが、別のコンピューター上のコワーカーに手順を割り当てるプランを共有でき、手順と結果はKruvo Cloudのリレーを通ります。各プランは承認した後にのみ実行されます。リリースノートは、本番リレーを通した2台での実運用はまだ認定されていないと述べています。
@@ -294,7 +287,7 @@
 - Um PC de 64 bits com Windows 10 22H2 ou Windows 11, um Mac com macOS 13.5 ou mais recente, ou um PC Linux x86_64 (glibc 2.35+ e WebKitGTK 4.1), além de um modelo: uma chave de API de um provedor compatível ou o Ollama em hardware adequado. Os custos do modelo são à parte.
 - O que as fontes deixam em aberto
 - O Kruvo é um app de desktop para Windows, macOS e Linux em que um modelo que você escolhe trabalha em uma pasta e em ferramentas conectadas, com regras de aprovação e registro de auditoria local.
-- Manutenção: o GitHub mostra versões da 0.3.0 em 18 de setembro até a 0.3.16 em 13 de novembro de 2026 (pacotes para Linux acrescentados em 14 de novembro), 38 dias antes de a PromptQuorum ler as páginas em 22 de dezembro de 2026; por isso nenhum aviso de projeto abandonado se aplica.
+- Manutenção: o GitHub mostra versões da 0.3.0 em 18 de setembro até a 0.3.16 em 13 de novembro de 2026 (pacotes para Linux acrescentados em 14 de novembro); por isso nenhum aviso de projeto abandonado se aplica.
 - Versões: a página de download, o registro de alterações, a página inicial e o release “Latest” do GitHub listam a 0.3.16; as capturas de tela e o guia de uso do computador do site citam um app 0.3.4.
 - Assinatura: os instaladores do Windows não têm assinatura de código, os builds do Mac não são notarizados e os pacotes do Linux não têm assinatura GPG; somas SHA-256 são publicadas.
 - Base: site, notas de versão e GitHub do fabricante, lidos em 22 de dezembro de 2026, sem teste prático.
@@ -350,7 +343,7 @@
 - **Kruvo (0.3.16، 13 نوفمبر 2026) تطبيق مكتبي مغلق المصدر ومجاني للبدء لأنظمة Windows وmacOS وLinux، يعمل بحسب الجهة المطوّرة في مجلد تختاره بمفتاح مزوّدك أو Ollama ويسأل قبل الإجراءات الحساسة.** كل الأقوال من الجهة المطوّرة؛ ولم تختبره PromptQuorum.
 - جهاز Windows 10 22H2 أو Windows 11 بنظام 64 بت، أو جهاز Mac بنظام macOS 13.5 أو أحدث، أو جهاز Linux بمعمارية x86_64 (مع glibc 2.35+ وWebKitGTK 4.1)، إضافةً إلى نموذج: مفتاح API من مزوّد مدعوم أو Ollama على عتاد مناسب. تكاليف النموذج منفصلة.
 - Kruvo تطبيق مكتبي لأنظمة Windows وmacOS وLinux يعمل فيه نموذج تختاره داخل مجلد وفي أدوات متصلة، مع قواعد موافقة وسجل تدقيق محلي.
-- الصيانة: يعرض GitHub إصدارات من 0.3.0 في 18 سبتمبر إلى 0.3.16 في 13 نوفمبر 2026 (أُضيفت حزم Linux في 14 نوفمبر)، أي قبل 38 يوماً من قراءة PromptQuorum للصفحات في 22 ديسمبر 2026، ولذلك لا ينطبق تحذير المشروع المتوقف.
+- الصيانة: يعرض GitHub إصدارات من 0.3.0 في 18 سبتمبر إلى 0.3.16 في 13 نوفمبر 2026 (أُضيفت حزم Linux في 14 نوفمبر)، ولذلك لا ينطبق تحذير المشروع المتوقف.
 - الإصدارات: تذكر صفحة التنزيل وسجل التغييرات والصفحة الرئيسية وإصدار «Latest» على GitHub جميعها الإصدار 0.3.16؛ وتشير لقطات الشاشة ودليل استخدام الحاسوب في الموقع إلى تطبيق 0.3.4.
 - التوقيع: مثبّتات Windows غير موقّعة برمجياً وإصدارات Mac غير موثّقة (notarised) وحزم Linux غير موقّعة بـ GPG، وتُنشر قيم SHA-256 للتحقق.
 - الأساس: موقع الجهة المطوّرة وملاحظات الإصدار وGitHub، قُرئت في 22 ديسمبر 2026 دون اختبار عملي.
@@ -367,7 +360,7 @@
 - لا تذكر المصادر أرقاماً للذاكرة أو القرص؛ ويحتاج نموذج Ollama إلى «عتاد مناسب» لحجمه. وبحسب صفحة التنزيل لا تتوفر على Linux ميزات الإدخال الصوتي ومنع السكون والتحكم في تطبيقات سطح المكتب. ويحاسب المزوّد على استخدام النموذج وهو منفصل عن أي باقة من Kruvo.
 - قُرئت من صفحة الأسعار في 22 ديسمبر 2026، والأسعار باليورو كما يعرضها الموقع. تقول الصفحة إن للتطبيق المحلي القدرات نفسها في الباقات الأربع، وإن المستويات المدفوعة تغطي الاتصالات المُدارة وتراخيص الفرق، وإنه لا يوجد شراء ذاتي ولا تجربة موعودة. ولا يتضمن Kruvo أرصدة من مزوّدي النماذج.
 - **الفرق وعدة حواسيب.** منذ 0.3.16: عدة زملاء لكل حاسوب، وفرق بمديرين حتى أربعة مستويات، وخطط تسند الخطوات إلى حواسيب مسجَّلة بالحساب نفسه. وكل خطة، وكل بند موجَّه إلى حاسوب آخر، لا يُنفَّذ إلا بعد موافقتك.
-- تتلقى النماذج المستضافة والخدمات المتصلة البيانات اللازمة لطلباتها، وتذهب لقطات الشاشة المأخوذة أثناء العمل في المتصفح إلى مزوّد النموذج الذي تختاره. وعند استخدام مرحّلَي Slack وGitHub الاختياريين تعالج Kruvo Cloud محتوى الرسائل أثناء النقل وتخزّن حالة الحساب والباقة والفوترة ورموز OAuth الوسيطة. أم
+- تتلقى النماذج المستضافة والخدمات المتصلة البيانات اللازمة لطلباتها، وتذهب لقطات الشاشة المأخوذة أثناء العمل في المتصفح إلى مزوّد النموذج الذي تختاره. وعند استخدام مرحّلَي Slack وGitHub الاختياريين تعالج Kruvo Cloud محتوى الرسائل أثناء النقل وتخزّن حالة الحساب والباقة والفوترة ورموز OAuth الوسيطة. وب
 - **مستخدمو Windows وMac وLinux الذين لديهم مفتاح API خاص بهم أو Ollama** ويريدون وكيلاً يعمل في الملفات والأدوات المتصلة.
 - **الشفرة والترخيص.** الشفرة المصدرية خاصة ولا يعرض مستودع الإصدارات ترخيصاً، فلا يمكن فحص الشفرة؛ وتقول الشروط إن البرنامج «owned or licensed by Kruvo unless an included component states otherwise in its accompanying license».
 - **الفرق بين الحواسيب.** تقول ملاحظات 0.3.16 إن تشغيلاً فعلياً عبر حاسوبين من خلال مرحّل الإنتاج لم يُعتمد بعد؛ ولم تختبر PromptQuorum الفرق ولا المرحّل.
@@ -401,7 +394,7 @@
 - **Kruvo（0.3.16 版，发布于 2026 年 11 月 13 日）是一款可免费起步的闭源 Windows、macOS 和 Linux 桌面应用，据厂商介绍，它使用你自己的服务商密钥或 Ollama，在你选定的文件夹中工作，并在敏感操作前先询问。** 本评测中关于行为和隐私的说法全部来自厂商自己的页面和发行说明；PromptQuorum 没有安装或测试过它。
 - 一台 64 位 Windows 10 22H2 或 Windows 11 电脑、一台运行 macOS 13.5 及以上版本的 Mac，或一台 x86_64 Linux 电脑（glibc 2.35+ 与 WebKitGTK 4.1），再加上一个模型：受支持的服务商 API 密钥，或在合适硬件上运行的 Ollama。模型费用另计。
 - Kruvo 是一款 Windows、macOS 和 Linux 桌面应用，由你选择的模型在文件夹和已连接的工具中工作，配有审批规则和本地审计记录。
-- 维护情况：GitHub 显示从 9 月 18 日的 0.3.0 到 2026 年 11 月 13 日的 0.3.16 均有发布（Linux 安装包于 11 月 14 日加入），距 PromptQuorum 于 2026 年 12 月 22 日阅读页面时为 38 天，因此不适用“项目停更”警告。
+- 维护情况：GitHub 显示从 9 月 18 日的 0.3.0 到 2026 年 11 月 13 日的 0.3.16 均有发布（Linux 安装包于 11 月 14 日加入），因此不适用“项目停更”警告。
 - 版本：下载页、更新日志、首页和 GitHub 的 “Latest” 发布均列出 0.3.16；网站的截图和电脑操作指南则提到 0.3.4 版应用。
 - 签名：Windows 安装包未做代码签名，Mac 构建未经公证，Linux 安装包未做 GPG 签名；厂商公布了 SHA-256 校验值。
 - 依据：厂商网站、发行说明和 GitHub，阅读于 2026 年 12 月 22 日，未做实际测试。
@@ -411,7 +404,7 @@
 - [下载页面](https://kruvo.ai/zh/download)
 - Linux x86_64（.AppImage、.deb、.rpm）
 - [下载页面](https://kruvo.ai/zh/download)
-- [kruvo.ai](https://kruvo.ai/zh)
+- [kruvo.ai](https://kruvo.ai/zh/)
 - [kruvo.ai/zh/privacy](https://kruvo.ai/zh/privacy)
 - 评测版本：0.3.16，下载页、更新日志、首页和 GitHub 的 “Latest” 发布均列出该版本。下载页将 Windows 和 Mac 文件标注为 2026 年 11 月 13 日，Linux 文件标注为 2026 年 11 月 14 日（阅读于 2026 年 12 月 22 日）。网站上的 “0.3.4” 指制作其截图和电脑操作指南所用的应用版本。Windows 安装包未做代码签名，Mac 构建未经公证，Linux 安装包未做 GPG 签名，因此 Windows SmartScreen 和 macOS Gatekeeper 会发出警告；厂商公布 SHA-256 校验值，并提示先校验文件
 - **Kruvo 需要 Windows 10 22H2 或 Windows 11（64 位）、macOS 13.5 及以上版本，或带 glibc 2.35+ 与 WebKitGTK 4.1 的 x86_64 Linux，并需要一个模型：受支持的服务商 API 密钥或 Ollama。**
@@ -422,7 +415,7 @@
 - 来源未给出内存或磁盘数字；Ollama 模型需要与其自身大小相匹配的“合适硬件”。据下载页，Linux 版不提供语音输入、保持唤醒和桌面应用控制。模型用量由服务商计费，与任何 Kruvo 套餐无关。
 - 读取自定价页面，时间为 2026 年 12 月 22 日，价格按网站所示为欧元。页面称本地应用的功能在四个套餐中相同，付费档位涵盖托管连接和团队许可，且没有自助结账，也不承诺试用。Kruvo 不包含服务商额度。
 - **团队与多台电脑。** 自 0.3.16 起：每台电脑可有多位同事，团队最多四层管理关系，计划可把步骤分配给登录同一账户的电脑。每项计划以及分配给另一台电脑的每个事项，都只在你批准后才运行。
-- 托管模型和已连接的服务会收到其请求所需的数据，浏览器操作期间的截图会发送给你的模型服务商。使用可选的 Slack 和 GitHub 中继时，Kruvo Cloud 会在传输途中处理消息内容，并保存账户、套餐和账单状态以及代理的 OAuth 令牌。本地对话、文件和模型密钥不会自动上传。 PromptQuorum 于 2026 年 12 月 22 日阅读了该政策。它早于 0.3.16 版；首页称跨电脑工作时，步骤和结果会经过 Kruvo Cloud 中继，扩展页面则称截图不会被遮盖。
+- 托管模型和已连接的服务会收到其请求所需的数据，浏览器操作期间的截图会发送给你的模型服务商。使用可选的 Slack 和 GitHub 中继时，Kruvo Cloud 会在传输途中处理消息内容，并保存账户、套餐和账单状态以及代理的 OAuth 令牌。据该政策，本地对话、文件和模型密钥不会自动上传。 PromptQuorum 于 2026 年 12 月 22 日阅读了该政策。它早于 0.3.16 版；首页称跨电脑工作时，步骤和结果会经过 Kruvo Cloud 中继，扩展页面则称截图不会被遮盖。
 - **拥有自己的 API 密钥或 Ollama 的 Windows、Mac 和 Linux 用户**，想要一个能在文件和已连接工具中工作的智能体。
 - **代码与许可证。** 源代码为私有，发布仓库也未显示许可证，因此无法检查代码；条款称软件“owned or licensed by Kruvo unless an included component states otherwise in its accompanying license”。
 - **跨电脑团队。** 0.3.16 的说明称，经生产中继的两台电脑实机运行尚未通过验证；PromptQuorum 没有测试团队功能或中继。
@@ -437,7 +430,7 @@
 - 据定价页面，本地应用在 Free 套餐中免费，且四个套餐中的功能相同；Pro、Team 和 Enterprise 是需咨询的服务档位（欧元标价见定价部分）。模型用量由你的服务商另行计费，或改用 Ollama 运行。
 - 0.3.13 的说明称该构建与 TestFlight 上的 iPhone/iPad 应用兼容，而 2026 年 12 月 22 日阅读的网站页面没有提到移动应用（一处截图说明写有 “not a mobile app”）。PromptQuorum 没有测试 TestFlight 应用。
 - Kruvo 是一款可免费起步的桌面智能体，据厂商介绍，它把对话、密钥和审计记录保留在你的电脑上，在你选定的文件夹中工作，并在敏感操作前先询问，使用你自己的 API 密钥或 Ollama。它最近一次上游更新是 2026 年 11 月 14 日（0.3.16 版，新增 Linux 安装包和同事团队），厂商公布了 SHA-256 校验值，隐私政策的日期为 2026 年 10 月 3 日。不足之处是：闭源、安装包未做代码签名、公证或 GPG 签名、发布历史从 2026 年 9 月 18 日才开始、隐私政策早于跨电脑中继、Kruvo 页面未写明法律实体或国家，且所有关于行为和隐私的说法都来自厂商。它适合
-- [Kruvo 官方网站](https://kruvo.ai/zh) — 首页、下载、定价、文档、安全、扩展、演进和用例页面，阅读于 2026 年 12 月 22 日。
+- [Kruvo 官方网站](https://kruvo.ai/zh/) — 首页、下载、定价、文档、安全、扩展、演进和用例页面，阅读于 2026 年 12 月 22 日。
 - [Kruvo 更新日志](https://kruvo.ai/zh/changelog)、[隐私政策](https://kruvo.ai/zh/privacy)和[条款](https://kruvo.ai/zh/terms) — 截至 0.3.16 的发行说明、数据处理、云中继和许可措辞，阅读于 2026 年 12 月 22 日。
 - [GitHub 上的 Kruvo 发布](https://github.com/pvaz/kruvo-releases/releases) — 0.3.0 至 0.3.16 的发布日期、文件和说明，以及源代码为私有的声明，阅读于 2026 年 12 月 22 日。
 - [BexoCORP](https://bexocorp.com) — Kruvo 页脚所列的母公司；称其团队位于葡萄牙波尔图（阅读于 2026 年 12 月 22 日）。
@@ -452,9 +445,8 @@
 - Windows PC, Mac (macOS 13.5+) or Linux x86_64 PC
 - **Kruvo(0.3.16 버전, 2026년 11월 13일 공개)는 무료로 시작할 수 있는 비공개 소스 Windows·macOS·Linux 데스크톱 앱으로, 제작사에 따르면 직접 마련한 제공업체 키 또는 Ollama로 선택한 폴더에서 작업하고 민감한 작업 전에 먼저 묻습니다.** 이 리뷰의 동작 및 개인정보 관련 설명은 모두 제작사의 페이지와 릴리스 노트에서 가져온 것이며, PromptQuorum은 설치하거나 테스트하지 않았습니다.
 - 64비트 Windows 10 22H2 또는 Windows 11 PC, macOS 13.5 이상의 Mac, 또는 x86_64 Linux PC(glibc 2.35 이상과 WebKitGTK 4.1)에 더해 모델이 필요합니다. 지원되는 제공업체 API 키, 또는 적합한 하드웨어에서 실행하는 Ollama를 씁니다. 모델 비용은 별도입니다.
-- 컴퓨터 사용(감독 하의 Chrome 또는 Edge, 허용한 Windows 앱)은 기본적으로 꺼져 있고 사이트나 앱마다 동의가 필요합니다.
 - Kruvo는 직접 고른 모델이 폴더와 연결된 도구에서 작업하는 Windows·macOS·Linux 데스크톱 앱으로, 승인 규칙과 로컬 감사 기록을 갖추고 있습니다.
-- 유지보수: GitHub에는 9월 18일의 0.3.0부터 2026년 11월 13일의 0.3.16까지 릴리스가 있으며(Linux 패키지는 11월 14일 추가), PromptQuorum이 페이지를 읽은 2026년 12월 22일보다 38일 전이므로 프로젝트 중단 경고는 해당하지 않습니다.
+- 유지보수: GitHub에는 9월 18일의 0.3.0부터 2026년 11월 13일의 0.3.16까지 릴리스가 있으며(Linux 패키지는 11월 14일 추가), 프로젝트 중단 경고는 해당하지 않습니다.
 - 라이선스: 비공개 소스이며, 릴리스 저장소는 제품 소스가 비공개 저장소에 있다고 밝힙니다.
 - 버전: 다운로드 페이지, 변경 내역, 홈페이지, GitHub의 "Latest" 릴리스가 모두 0.3.16으로 표기합니다. 사이트의 스크린샷과 컴퓨터 사용 가이드는 0.3.4 앱을 가리킵니다.
 - 서명: Windows 설치 파일은 코드 서명이 없고, Mac 빌드는 공증되지 않았으며, Linux 패키지는 GPG 서명이 없습니다. SHA-256 체크섬은 공개되어 있습니다.
@@ -472,7 +464,7 @@
 - 출처에는 RAM이나 디스크 수치가 없으며, Ollama 모델에는 그 크기에 맞는 "적합한 하드웨어"가 필요하다고 되어 있습니다. 다운로드 페이지에 따르면 Linux에서는 음성 입력, 절전 방지, 데스크톱 앱 제어를 쓸 수 없습니다. 모델 사용료는 제공업체가 청구하며 Kruvo 요금제와는 별도입니다.
 - 2026년 12월 22일에 요금 페이지에서 읽었으며, 가격은 사이트 표시대로 유로입니다. 페이지에 따르면 로컬 앱 기능은 네 요금제 모두 같고, 유료 등급은 관리형 연결과 팀 라이선스를 다루며, 셀프서비스 결제나 체험 약속은 없습니다. Kruvo에는 제공업체 크레딧이 포함되어 있지 않습니다.
 - **팀과 여러 컴퓨터.** 0.3.16부터 컴퓨터 한 대에 여러 동료, 최대 4단계 관리자가 있는 팀, 같은 계정으로 로그인한 컴퓨터에 단계를 배정하는 계획이 있습니다. 각 계획과 다른 컴퓨터로 보내는 각 항목은 승인한 뒤에만 실행됩니다.
-- 호스팅 모델과 연결된 서비스는 요청에 필요한 데이터를 받으며, 브라우저 작업 중 찍은 스크린샷은 모델 제공업체로 전송됩니다. 선택 사항인 Slack·GitHub 릴레이를 쓰면 Kruvo Cloud가 전송 중인 메시지 내용을 처리하고 계정·요금제·청구 상태와 중개된 OAuth 토큰을 저장합니다. 로컬 대화, 파일, 모델 키는 자동으로 업로드되지 않습니다. PromptQuorum은 2026년 12월 22일에 이 방침을 읽었습니다. 방침은 0.3.16 버전보다 앞선 것이며, 홈페이지는 컴퓨터 사이의 작업에서 단계와 결과가 Kruvo Cl
+- 호스팅 모델과 연결된 서비스는 요청에 필요한 데이터를 받으며, 브라우저 작업 중 찍은 스크린샷은 모델 제공업체로 전송됩니다. 선택 사항인 Slack·GitHub 릴레이를 쓰면 Kruvo Cloud가 전송 중인 메시지 내용을 처리하고 계정·요금제·청구 상태와 중개된 OAuth 토큰을 저장합니다. 방침에 따르면 로컬 대화, 파일, 모델 키는 자동으로 업로드되지 않습니다. PromptQuorum은 2026년 12월 22일에 이 방침을 읽었습니다. 방침은 0.3.16 버전보다 앞선 것이며, 홈페이지는 컴퓨터 사이의 작업에서 단계와 결과가 
 - **직접 API 키나 Ollama를 가진 Windows·Mac·Linux 사용자**로, 파일과 연결된 도구에서 일하는 에이전트를 원하는 분.
 - **코드와 라이선스.** 소스가 비공개이고 릴리스 저장소에 라이선스도 표시되어 있지 않아 코드를 확인할 수 없습니다. 이용 약관은 소프트웨어가 "owned or licensed by Kruvo unless an included component states otherwise in its accompanying license"라고 밝힙니다.
 - **컴퓨터 간 팀.** 0.3.16 노트는 운영 릴레이를 거친 두 컴퓨터의 실제 실행이 아직 인증되지 않았다고 밝힙니다. PromptQuorum은 팀 기능도 릴레이도 테스트하지 않았습니다.
@@ -482,8 +474,6 @@
 - AI 에이전트가 내 파일에서 작업하는 오픈 소스 데스크톱 앱
 - [Rowboat](/ko/power-local-llm/rowboat-review)
 - 로컬 Markdown 지식 그래프를 유지하는 오픈 소스 AI 동료
-- 기본적으로는 쓸 수 없습니다. 모델이 필요하고, API 키를 쓰면 요청이 해당 제공업체로 전송됩니다. Ollama로 로컬 모델을 실행하면 모델 요청은 내 컴퓨터에 머물지만, 커넥터와 업데이트 확인은 여전히 네트워크를 사용합니다.
-- 제작사에 따르면 하드 플로어 작업에는 사람의 승인이 필요하며, 민감하다고 분류된 컴퓨터 작업은 어떤 모드에서든 데스크톱 앱에서 승인해야 합니다. 그 밖의 도구는 사용자가 정한 권한 정책과 상시 규칙을 따릅니다.
 - 다운로드 페이지, 변경 내역, 홈페이지, GitHub의 "Latest" 릴리스가 모두 0.3.16(2026년 11월 13일, Linux 파일은 11월 14일 추가)으로 표기합니다. 사이트의 스크린샷과 컴퓨터 사용 가이드는 0.3.4 앱을 가리키므로, 설치하는 빌드의 릴리스 노트를 확인하십시오.
 - 다운로드 페이지에 따르면 0.3.16에는 x86_64용 AppImage, .deb, .rpm 패키지가 있으며 glibc 2.35 이상과 WebKitGTK 4.1이 필요합니다. 음성 입력, 절전 방지, 데스크톱 앱 제어는 쓸 수 없습니다. 패키지에는 GPG 서명이 없어 페이지는 SHA-256 체크섬을 검증하라고 안내합니다. PromptQuorum은 설치하지 않았습니다.
 - 제작사에 따르면 0.3.16부터 같은 Kruvo 계정으로 로그인한 컴퓨터가 다른 컴퓨터의 동료에게 단계를 배정하는 계획을 공유할 수 있으며, 단계와 결과는 Kruvo Cloud 릴레이를 거칩니다. 각 계획은 승인한 뒤에만 실행됩니다. 릴리스 노트는 운영 릴레이를 거친 두 컴퓨터의 실제 실행이 아직 인증되지 않았다고 밝힙니다.

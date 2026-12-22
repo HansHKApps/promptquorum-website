@@ -127,7 +127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          'Maintenance: GitHub shows releases from 0.3.0 on 18 September to 0.3.16 on 13 November 2026 (Linux packages added 14 November), 38 days before PromptQuorum read the pages on 22 December 2026, so no stale-project warning applies.',
+          'Maintenance: GitHub shows releases from 0.3.0 on 18 September to 0.3.16 on 13 November 2026 (Linux packages added 14 November), so no stale-project warning applies.',
           'License: closed source; the release repository says the product source is kept in a private repository.',
           'Versions: the download page, changelog, home page and GitHub "Latest" release all list 0.3.16; the site\'s screenshots and computer-use guide refer to a 0.3.4 app.',
           'Signing: Windows installers are not code-signed, Mac builds are not notarised and Linux packages are not GPG-signed; SHA-256 checksums are published.',
@@ -280,7 +280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy and Data Flow',
         content: [
           '**The privacy policy (dated 3 October 2026) says conversations, audit records, connector tokens and model keys stay on your computer and deliverables stay in the workspace you selected.** It lists three things sent to Kruvo services: standard HTTP data for update checks, licence id, plan and app version for paid-plan validation, and content-free product events only when telemetry is enabled.',
-          'Hosted models and connected services receive the data needed for their requests, and screenshots taken during browser work go to your model provider. With optional Slack and GitHub relays, Kruvo Cloud processes message content in transit and stores account, plan and billing state and brokered OAuth tokens. Local conversations, files and model keys are not automatically uploaded. PromptQuorum read the policy on 22 December 2026. It predates version 0.3.16; the home page says that for work across computers the steps and results pass through the Kruvo Cloud relay, and the extension page says screenshots are not masked.'
+          'Hosted models and connected services receive the data needed for their requests, and screenshots taken during browser work go to your model provider. With optional Slack and GitHub relays, Kruvo Cloud processes message content in transit and stores account, plan and billing state and brokered OAuth tokens. Per the policy, local conversations, files and model keys are not automatically uploaded. PromptQuorum read the policy on 22 December 2026. It predates version 0.3.16; the home page says that for work across computers the steps and results pass through the Kruvo Cloud relay, and the extension page says screenshots are not masked.'
         ],
         callouts: [
           {
@@ -439,7 +439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       proficiencyLevel: 'Intermediate',
       audience: {
         '@type': 'Audience',
-        audienceType: 'Windows and Mac users evaluating a desktop AI agent app'
+        audienceType: 'Windows, Mac and Linux users evaluating a desktop AI agent app'
       },
       about: [
         {
@@ -602,7 +602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          'Pflege: GitHub zeigt Releases von 0.3.0 (18. September) bis 0.3.16 (13. November 2026, Linux-Pakete 14. November), 38 Tage vor dem Lesen am 22. Dezember 2026; eine Warnung vor veralteten Projekten entfällt.',
+          'Pflege: GitHub zeigt Releases von 0.3.0 (18. September) bis 0.3.16 (13. November 2026, Linux-Pakete 14. November); eine Warnung vor veralteten Projekten entfällt.',
           'Lizenz: Closed Source; laut Release-Repository liegt der Produktquellcode in einem privaten Repository.',
           'Versionen: Download-Seite, Changelog, Startseite und das „Latest“-Release auf GitHub nennen alle 0.3.16; die Screenshots und die Anleitung zur Computernutzung auf der Website beziehen sich auf eine App 0.3.4.',
           'Signierung: Windows-Installer sind nicht codesigniert, Mac-Builds nicht notarisiert und Linux-Pakete nicht GPG-signiert; SHA-256-Prüfsummen werden veröffentlicht.',
@@ -755,7 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz und Datenfluss',
         content: [
           '**Laut Datenschutzerklärung (zuletzt aktualisiert am 3. Oktober 2026) bleiben Unterhaltungen, Prüfprotokolle, Konnektor-Tokens und Modellschlüssel auf Ihrem Computer, und Arbeitsergebnisse bleiben im gewählten Arbeitsbereich.** Sie nennt drei Dinge, die an Kruvo-Dienste gehen: übliche HTTP-Daten für Update-Prüfungen, Lizenz-ID, Tarif und App-Version zur Validierung bezahlter Tarife sowie inhaltsfreie Produktereignisse nur bei aktivierter Telemetrie.',
-          'Gehostete Modelle und verbundene Dienste erhalten die für ihre Anfragen nötigen Daten, und Screenshots bei Browser-Arbeit gehen an Ihren Modellanbieter. Bei den optionalen Slack- und GitHub-Relays verarbeitet Kruvo Cloud Nachrichteninhalte im Transit und speichert Konto-, Tarif- und Abrechnungsstatus sowie vermittelte OAuth-Tokens. Lokale Unterhaltungen, Dateien und Modellschlüssel werden nicht automatisch hochgeladen. PromptQuorum hat die Erklärung am 22. Dezember 2026 gelesen. Sie ist älter als Version 0.3.16; laut Startseite laufen bei der Arbeit über mehrere Computer die Schritte und Ergebnisse über das Kruvo-Cloud-Relay, und laut Erweiterungsseite sind Screenshots nicht maskiert.'
+          'Gehostete Modelle und verbundene Dienste erhalten die für ihre Anfragen nötigen Daten, und Screenshots bei Browser-Arbeit gehen an Ihren Modellanbieter. Bei den optionalen Slack- und GitHub-Relays verarbeitet Kruvo Cloud Nachrichteninhalte im Transit und speichert Konto-, Tarif- und Abrechnungsstatus sowie vermittelte OAuth-Tokens. Laut Erklärung werden lokale Unterhaltungen, Dateien und Modellschlüssel nicht automatisch hochgeladen. PromptQuorum hat die Erklärung am 22. Dezember 2026 gelesen. Sie ist älter als Version 0.3.16; laut Startseite laufen bei der Arbeit über mehrere Computer die Schritte und Ergebnisse über das Kruvo-Cloud-Relay, und laut Erweiterungsseite sind Screenshots nicht maskiert.'
         ],
         callouts: [
           {
@@ -1009,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          'Mantenimiento: GitHub muestra versiones de la 0.3.0 (18 de septiembre) a la 0.3.16 (13 de noviembre de 2026; Linux, 14 de noviembre), 38 días antes de la lectura del 22 de diciembre de 2026; no se aplica aviso de proyecto abandonado.',
+          'Mantenimiento: GitHub muestra versiones de la 0.3.0 (18 de septiembre) a la 0.3.16 (13 de noviembre de 2026; Linux, 14 de noviembre); no se aplica aviso de proyecto abandonado.',
           'Licencia: código cerrado; el repositorio de versiones indica que el código fuente del producto está en un repositorio privado.',
           'Versiones: la página de descarga, el registro de cambios, la página de inicio y la versión «Latest» de GitHub indican la 0.3.16; las capturas y la guía de uso del ordenador del sitio se refieren a una aplicación 0.3.4.',
           'Firma: los instaladores de Windows no están firmados, las compilaciones de Mac no están notarizadas y los paquetes de Linux no están firmados con GPG; se publican sumas SHA-256.',
@@ -1114,7 +1114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Precio',
         content: [
-          '**El plan Free cuesta €0 e incluye la aplicación local completa; Pro, Team y Enterprise son niveles de servicio que se acuerdan por contacto.**'
+          '**El plan Free cuesta 0 € e incluye la aplicación local completa; Pro, Team y Enterprise son niveles de servicio que se acuerdan por contacto.**'
         ],
         columns: [
           'Plan',
@@ -1123,15 +1123,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Plan: 'Free',
-            Precio: '€0, sin cuenta de Kruvo'
+            Precio: '0 €, sin cuenta de Kruvo'
           },
           {
             Plan: 'Pro',
-            Precio: '€15 al mes o €144 al año'
+            Precio: '15 € al mes o 144 € al año'
           },
           {
             Plan: 'Team',
-            Precio: '€29 por usuario al mes, mínimo 3'
+            Precio: '29 € por usuario al mes, mínimo 3'
           },
           {
             Plan: 'Enterprise',
@@ -1162,7 +1162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad y flujo de datos',
         content: [
           '**La política de privacidad (actualizada por última vez el 3 de octubre de 2026) dice que las conversaciones, los registros de auditoría, los tokens de conectores y las claves de modelos permanecen en tu ordenador y que los entregables quedan en el espacio de trabajo elegido.** Enumera tres cosas que se envían a los servicios de Kruvo: datos HTTP estándar para comprobar actualizaciones, el identificador de licencia, el plan y la versión de la aplicación para validar los planes de pago, y eventos de producto sin contenido solo si la telemetría está activada.',
-          'Los modelos alojados y los servicios conectados reciben los datos necesarios para sus peticiones, y las capturas de pantalla del trabajo en el navegador van a tu proveedor de modelos. Con los relés opcionales de Slack y GitHub, Kruvo Cloud procesa el contenido de los mensajes en tránsito y guarda el estado de cuenta, plan y facturación y tokens OAuth intermediados. Las conversaciones, archivos y claves de modelos locales no se suben automáticamente. PromptQuorum leyó la política el 22 de diciembre de 2026. Es anterior a la versión 0.3.16; según la página de inicio, en el trabajo entre ordenadores los pasos y los resultados pasan por el relé de Kruvo Cloud, y según la página de la extensión las capturas de pantalla no se enmascaran.'
+          'Los modelos alojados y los servicios conectados reciben los datos necesarios para sus peticiones, y las capturas de pantalla del trabajo en el navegador van a tu proveedor de modelos. Con los relés opcionales de Slack y GitHub, Kruvo Cloud procesa el contenido de los mensajes en tránsito y guarda el estado de cuenta, plan y facturación y tokens OAuth intermediados. Según la política, las conversaciones, archivos y claves de modelos locales no se suben automáticamente. PromptQuorum leyó la política el 22 de diciembre de 2026. Es anterior a la versión 0.3.16; según la página de inicio, en el trabajo entre ordenadores los pasos y los resultados pasan por el relé de Kruvo Cloud, y según la página de la extensión las capturas de pantalla no se enmascaran.'
         ],
         callouts: [
           {
@@ -1416,7 +1416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          'Maintenance : GitHub affiche des versions de la 0.3.0 le 18 septembre à la 0.3.16 le 13 novembre 2026 (paquets Linux ajoutés le 14 novembre), soit 38 jours avant la lecture des pages par PromptQuorum le 22 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique donc.',
+          'Maintenance : GitHub affiche des versions de la 0.3.0 le 18 septembre à la 0.3.16 le 13 novembre 2026 (paquets Linux ajoutés le 14 novembre) ; aucun avertissement de projet abandonné ne s’applique donc.',
           'Licence : code fermé ; le dépôt des versions indique que le code source du produit est conservé dans un dépôt privé.',
           'Versions : la page de téléchargement, le journal des modifications, la page d’accueil et la version « Latest » de GitHub indiquent toutes la 0.3.16 ; les captures et le guide d’usage de l’ordinateur du site renvoient à une application 0.3.4.',
           'Signature : les installateurs Windows ne sont pas signés, les builds Mac ne sont pas notariés et les paquets Linux ne sont pas signés GPG ; des sommes SHA-256 sont publiées.',
@@ -1504,15 +1504,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Élément': 'Téléchargement Windows',
-            'Selon les sources': '.exe 96,5 MB ; .msi 124,3 MB'
+            'Selon les sources': '.exe 96,5 Mo ; .msi 124,3 Mo'
           },
           {
             'Élément': 'Téléchargement Mac',
-            'Selon les sources': '.dmg 157,6 MB (Apple Silicon) ou 161,6 MB (Intel)'
+            'Selon les sources': '.dmg 157,6 Mo (Apple Silicon) ou 161,6 Mo (Intel)'
           },
           {
             'Élément': 'Téléchargement Linux',
-            'Selon les sources': 'AppImage 224,4 MB ; .deb 160,3 MB ; .rpm 160,5 MB'
+            'Selon les sources': 'AppImage 224,4 Mo ; .deb 160,3 Mo ; .rpm 160,5 Mo'
           }
         ],
         note: 'Les sources ne donnent aucun chiffre de RAM ni de disque ; un modèle Ollama demande un « matériel adapté » à sa propre taille. Sous Linux, la page de téléchargement indique que la saisie vocale, le maintien en éveil et le contrôle des applications de bureau ne sont pas disponibles. L’usage du modèle est facturé par le fournisseur et reste distinct de toute offre Kruvo.'
@@ -1569,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité et flux de données',
         content: [
           '**La politique de confidentialité (dernière mise à jour le 3 octobre 2026) indique que les conversations, les journaux d’audit, les jetons de connecteurs et les clés de modèles restent sur votre ordinateur, et que les livrables restent dans l’espace de travail choisi.** Elle cite trois éléments envoyés aux services Kruvo : des données HTTP standard pour les vérifications de mise à jour, l’identifiant de licence, l’offre et la version de l’application pour valider les offres payantes, et des événements produit sans contenu uniquement si la télémétrie est activée.',
-          'Les modèles hébergés et les services connectés reçoivent les données nécessaires à leurs requêtes, et les captures d’écran prises pendant le travail dans le navigateur vont à votre fournisseur de modèles. Avec les relais Slack et GitHub facultatifs, Kruvo Cloud traite le contenu des messages en transit et conserve l’état du compte, de l’offre et de la facturation ainsi que des jetons OAuth intermédiés. Les conversations, fichiers et clés de modèles locaux ne sont pas envoyés automatiquement. PromptQuorum a lu la politique le 22 décembre 2026. Elle est antérieure à la version 0.3.16 ; selon la page d’accueil, pour le travail entre ordinateurs, les étapes et les résultats transitent par le relais Kruvo Cloud, et selon la page de l’extension, les captures d’écran ne sont pas masquées.'
+          'Les modèles hébergés et les services connectés reçoivent les données nécessaires à leurs requêtes, et les captures d’écran prises pendant le travail dans le navigateur vont à votre fournisseur de modèles. Avec les relais Slack et GitHub facultatifs, Kruvo Cloud traite le contenu des messages en transit et conserve l’état du compte, de l’offre et de la facturation ainsi que des jetons OAuth intermédiés. Selon la politique, les conversations, fichiers et clés de modèles locaux ne sont pas envoyés automatiquement. PromptQuorum a lu la politique le 22 décembre 2026. Elle est antérieure à la version 0.3.16 ; selon la page d’accueil, pour le travail entre ordinateurs, les étapes et les résultats transitent par le relais Kruvo Cloud, et selon la page de l’extension, les captures d’écran ne sont pas masquées.'
         ],
         callouts: [
           {
@@ -1742,9 +1742,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: '64ビット版のWindows 10 22H2またはWindows 11、macOS 13.5以降のMac、またはx86_64のLinux PC（glibc 2.35以降とWebKitGTK 4.1）に加えて、モデルが必要です。対応するモデル提供元のAPIキー、または適切なハードウェア上のOllamaを使います。モデルの利用料は別です。',
         bullets: [
           '提供元によると、承認カードにツール・対象・理由が表示され、ハードフロア操作には人間の判断が必要です。',
-          'コンピューター操作（監督下のChromeまたはEdge、許可されたWindowsアプリ）は初期設定でオフで、サイトやアプリごとの同意が必要です。',
+          'コンピューター操作（監督付きのChromeまたはEdge、許可したWindowsアプリ）は初期状態でオフで、サイトやアプリごとの同意が必要です。',
           'Workモードはツール付きでフォルダ内を作業し、Chatモードはツールなしで回答します。',
-          '予定されたローカル自動化と、TelegramやSlackからの依頼は、Kruvoの起動中のみ動作します。'
+          '予定されたローカル自動化とTelegramまたはSlack経由の依頼は、Kruvoが起動している間だけ動きます。'
         ],
         updatedDate: '2026-12'
       }
@@ -1823,7 +1823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          'メンテナンス：GitHubには9月18日の0.3.0から2026年11月13日の0.3.16までのリリースがあり（Linuxパッケージは11月14日に追加）、PromptQuorumがページを読み取った2026年12月22日の38日前なので、プロジェクト停止の警告は該当しません。',
+          'メンテナンス：GitHubには9月18日の0.3.0から2026年11月13日の0.3.16までのリリースがあり（Linuxパッケージは11月14日に追加）、プロジェクト停止の警告は該当しません。',
           'ライセンス：クローズドソース。リリース用リポジトリは、製品のソースがプライベートリポジトリにあると説明しています。',
           'バージョン：ダウンロードページ、変更履歴、トップページ、GitHubの「Latest」リリースはいずれも0.3.16と記載。サイトのスクリーンショットとコンピューター操作ガイドは0.3.4のアプリを指します。',
           '署名：Windowsのインストーラーはコード署名なし、Macのビルドは公証なし、LinuxパッケージはGPG署名なしです。SHA-256チェックサムは公開されています。',
@@ -1961,10 +1961,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**以下の項目はすべて提供元のページまたはリリースノートによるものです。**'
         ],
         items: [
-          '**承認ルールと監査。** 権限ポリシー、常設ルール、どのモードでも下げられないハードフロア、機密を伏せたローカルの監査記録。',
+          '**承認ルールと監査。** 権限ポリシー、常設ルール、どのモードでも下げられないハードフロア、機密情報をマスクするローカルの監査記録。',
           '**モデル。** OpenAI、Anthropic、Gemini、Mistral、DeepSeek、Kimi、Qwen、xAI、またはOllama。',
-          '**コネクター。** GitHub、Slack、Gmail、Outlook、カレンダー、Notion、Jira、Linear、HubSpot、MCP。手動で設定し、PaxHelmとTalqivoはMCP経由で接続します。',
-          '**コンピューター操作。** Kruvo専用プロファイルまたは拡張機能経由のChromeやEdge、許可されたWindowsアプリでの監督下の作業。一時停止・引き継ぎ・停止の操作があります。',
+          '**コネクター。** GitHub、Slack、Gmail、Outlook、カレンダー、Notion、Jira、Linear、HubSpot、MCPを手動で設定。PaxHelmとTalqivoはMCPで接続。',
+          '**コンピューター操作。** KruvoのChrome／Edge専用プロファイルまたは拡張機能経由の監督付き作業と、許可したWindowsアプリでの操作。一時停止・引き継ぎ・停止の操作あり。',
           '**リモート依頼と自動化。** TelegramまたはSlack経由の依頼と対象の承認、および自分で承認できずブラウザーツールも使えない、予定されたローカル自動化。',
           '**チームと複数のコンピューター。** 0.3.16以降：1台に複数のコワーカー、最大4階層のマネージャー付きチーム、同じアカウントでサインインしたコンピューターに手順を割り当てるプラン。各プランと、別のコンピューター宛ての各項目は、承認した後にのみ実行されます。',
           '**作業の整理。** プロジェクト、タスクリスト、ローカルメモリ、組み込みのローカルコワーカー。',
@@ -1976,7 +1976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシーとデータの流れ',
         content: [
           '**プライバシーポリシー（最終更新2026年10月3日）によると、会話・監査記録・コネクターのトークン・モデルのキーはお使いのコンピューターに残り、成果物は選択したワークスペースに保存されます。** Kruvoのサービスへ送られるのは、更新確認のための標準的なHTTPデータ、有料プランの検証に使うライセンスID・プラン・アプリのバージョン、そしてテレメトリーを有効にした場合のみの内容を含まない製品イベントの3つです。',
-          'ホスト型モデルや連携サービスには、リクエストに必要なデータが送られ、ブラウザー作業中のスクリーンショットはモデル提供元に送られます。任意のSlack・GitHubリレーを使うと、Kruvo Cloudがメッセージ内容を転送中に処理し、アカウント・プラン・請求の状態と仲介されたOAuthトークンを保存します。ローカルの会話・ファイル・モデルのキーは自動ではアップロードされません。 PromptQuorumは2026年12月22日にポリシーを読み取りました。ポリシーはバージョン0.3.16より前のもので、トップページはコンピューター間の作業では手順と結果がKruvo Cloudのリレーを通ると説明し、拡張機能のページはスクリーンショットがマスクされないと説明しています。'
+          'ホスト型モデルや連携サービスには、リクエストに必要なデータが送られ、ブラウザー作業中のスクリーンショットはモデル提供元に送られます。任意のSlack・GitHubリレーを使うと、Kruvo Cloudがメッセージ内容を転送中に処理し、アカウント・プラン・請求の状態と仲介されたOAuthトークンを保存します。ポリシーによると、ローカルの会話・ファイル・モデルのキーは自動ではアップロードされません。 PromptQuorumは2026年12月22日にポリシーを読み取りました。ポリシーはバージョン0.3.16より前のもので、トップページはコンピューター間の作業では手順と結果がKruvo Cloudのリレーを通ると説明し、拡張機能のページはスクリーンショットがマスクされないと説明しています。'
         ],
         callouts: [
           {
@@ -1990,7 +1990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '向いている人',
         items: [
           '**自分のAPIキーまたはOllamaを持つWindows・Mac・Linuxユーザー**で、ファイルや連携ツールで作業するエージェントが欲しい人。',
-          '**実行前の承認が欲しい人**で、ローカルの監査記録も求める人。',
+          '**操作の前に承認したい人**で、ローカルの監査記録も欲しい人。',
           '**無料でローカルから始めたい人**で、Kruvoアカウントを作りたくない人。'
         ]
       },
@@ -1998,9 +1998,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '情報源が明らかにしていない点',
         items: [
-          '**実際の品質と速度。** PromptQuorumはKruvoを動かしておらず、情報源にもベンチマークはありません。',
+          '**実際の品質と速度。** PromptQuorumはKruvoを実行しておらず、情報源にもベンチマークはありません。',
           '**コードとライセンス。** ソースはプライベートで、リリース用リポジトリにライセンスも示されていないため、コードは確認できません。利用規約は、ソフトウェアは「owned or licensed by Kruvo unless an included component states otherwise in its accompanying license」と述べています。',
-          '**プライバシーの主張。** ローカル保存とテレメトリに関する記述は、ネットワーク通信と照らし合わせていません。',
+          '**プライバシーの記述。** ローカル保存とテレメトリーに関する説明は、ネットワーク通信と照合していません。',
           '**コンピューター間のチーム。** 0.3.16のノートは、本番リレーを通した2台のコンピューターでの実運用はまだ認定されていないと述べています。PromptQuorumはチーム機能もリレーも検証していません。',
           '**会社の情報。** Kruvoのプライバシーポリシーと利用規約は、法人名・住所・国を示していません。Kruvoのフッターには「Part of BexoCORP」とあり、bexocorp.comはチームがポルトガルのポルトにいると述べていますが、法人名は示していません。',
           '**iPhoneとiPad。** 0.3.13のノートはTestFlightのiPhone/iPadアプリとの互換性に触れていますが、読み取ったWebサイトのページにモバイルアプリの記載はなく、PromptQuorumも検証していません。'
@@ -2055,11 +2055,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           {
-            q: 'Kruvoはオフラインで使えますか？',
-            a: '初期設定では使えません。モデルが必要で、APIキーを使う場合はリクエストがその提供元に送られます。Ollamaでローカルモデルを動かせば、モデルへのリクエストは自分のコンピューターにとどまりますが、コネクターや更新の確認はネットワークを使います。'
+            q: 'Kruvoはオフラインで動きますか？',
+            a: '初期状態では動きません。モデルが必要で、APIキーを使うとリクエストはその提供元に送られます。Ollamaでローカルモデルを動かせば、モデルへのリクエストはお使いのコンピューター内に留まりますが、コネクターと更新確認は引き続きネットワークを使います。'
           },
           {
-            q: 'Kruvoは確認なしで動けますか？',
+            q: 'Kruvoは確認なしに操作できますか？',
             a: '提供元によると、ハードフロア操作は人間の承認が必要で、機微と分類されたコンピューター操作は、どのモードでもデスクトップアプリでの承認が必要です。それ以外のツールは、設定した権限ポリシーと常設ルールに従います。'
           },
           {
@@ -2230,7 +2230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          'Manutenção: o GitHub mostra versões da 0.3.0 em 18 de setembro até a 0.3.16 em 13 de novembro de 2026 (pacotes para Linux acrescentados em 14 de novembro), 38 dias antes de a PromptQuorum ler as páginas em 22 de dezembro de 2026; por isso nenhum aviso de projeto abandonado se aplica.',
+          'Manutenção: o GitHub mostra versões da 0.3.0 em 18 de setembro até a 0.3.16 em 13 de novembro de 2026 (pacotes para Linux acrescentados em 14 de novembro); por isso nenhum aviso de projeto abandonado se aplica.',
           'Licença: código fechado; o repositório de versões diz que o código-fonte do produto fica em um repositório privado.',
           'Versões: a página de download, o registro de alterações, a página inicial e o release “Latest” do GitHub listam a 0.3.16; as capturas de tela e o guia de uso do computador do site citam um app 0.3.4.',
           'Assinatura: os instaladores do Windows não têm assinatura de código, os builds do Mac não são notarizados e os pacotes do Linux não têm assinatura GPG; somas SHA-256 são publicadas.',
@@ -2383,7 +2383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade e fluxo de dados',
         content: [
           '**A política de privacidade (atualizada pela última vez em 3 de outubro de 2026) diz que conversas, registros de auditoria, tokens de conectores e chaves de modelos ficam no seu computador e que as entregas ficam no espaço de trabalho escolhido.** Ela lista três coisas enviadas aos serviços do Kruvo: dados HTTP padrão para verificar atualizações, ID da licença, plano e versão do app para validar planos pagos, e eventos de produto sem conteúdo apenas quando a telemetria está ativada.',
-          'Modelos hospedados e serviços conectados recebem os dados necessários para suas solicitações, e as capturas de tela do trabalho no navegador vão para o seu provedor de modelos. Com os relés opcionais de Slack e GitHub, o Kruvo Cloud processa o conteúdo das mensagens em trânsito e guarda o estado da conta, do plano e da cobrança e tokens OAuth intermediados. Conversas, arquivos e chaves de modelos locais não são enviados automaticamente. A PromptQuorum leu a política em 22 de dezembro de 2026. Ela é anterior à versão 0.3.16; segundo a página inicial, no trabalho entre computadores as etapas e os resultados passam pelo relé do Kruvo Cloud, e segundo a página da extensão as capturas de tela não são mascaradas.'
+          'Modelos hospedados e serviços conectados recebem os dados necessários para suas solicitações, e as capturas de tela do trabalho no navegador vão para o seu provedor de modelos. Com os relés opcionais de Slack e GitHub, o Kruvo Cloud processa o conteúdo das mensagens em trânsito e guarda o estado da conta, do plano e da cobrança e tokens OAuth intermediados. Segundo a política, conversas, arquivos e chaves de modelos locais não são enviados automaticamente. A PromptQuorum leu a política em 22 de dezembro de 2026. Ela é anterior à versão 0.3.16; segundo a página inicial, no trabalho entre computadores as etapas e os resultados passam pelo relé do Kruvo Cloud, e segundo a página da extensão as capturas de tela não são mascaradas.'
         ],
         callouts: [
           {
@@ -2637,7 +2637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          'الصيانة: يعرض GitHub إصدارات من 0.3.0 في 18 سبتمبر إلى 0.3.16 في 13 نوفمبر 2026 (أُضيفت حزم Linux في 14 نوفمبر)، أي قبل 38 يوماً من قراءة PromptQuorum للصفحات في 22 ديسمبر 2026، ولذلك لا ينطبق تحذير المشروع المتوقف.',
+          'الصيانة: يعرض GitHub إصدارات من 0.3.0 في 18 سبتمبر إلى 0.3.16 في 13 نوفمبر 2026 (أُضيفت حزم Linux في 14 نوفمبر)، ولذلك لا ينطبق تحذير المشروع المتوقف.',
           'الترخيص: مغلق المصدر؛ ويذكر مستودع الإصدارات أن شفرة المنتج المصدرية محفوظة في مستودع خاص.',
           'الإصدارات: تذكر صفحة التنزيل وسجل التغييرات والصفحة الرئيسية وإصدار «Latest» على GitHub جميعها الإصدار 0.3.16؛ وتشير لقطات الشاشة ودليل استخدام الحاسوب في الموقع إلى تطبيق 0.3.4.',
           'التوقيع: مثبّتات Windows غير موقّعة برمجياً وإصدارات Mac غير موثّقة (notarised) وحزم Linux غير موقّعة بـ GPG، وتُنشر قيم SHA-256 للتحقق.',
@@ -2790,7 +2790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية وتدفق البيانات',
         content: [
           '**تقول سياسة الخصوصية (آخر تحديث في 3 أكتوبر 2026) إن المحادثات وسجلات التدقيق ورموز الموصّلات ومفاتيح النماذج تبقى على حاسوبك، وإن المخرجات تبقى في مساحة العمل التي اخترتها.** وتذكر ثلاثة أشياء تُرسل إلى خدمات Kruvo: بيانات HTTP القياسية لفحص التحديثات، ومعرّف الترخيص والباقة وإصدار التطبيق للتحقق من الباقات المدفوعة، وأحداث منتج بلا محتوى فقط عند تفعيل القياس عن بُعد.',
-          'تتلقى النماذج المستضافة والخدمات المتصلة البيانات اللازمة لطلباتها، وتذهب لقطات الشاشة المأخوذة أثناء العمل في المتصفح إلى مزوّد النموذج الذي تختاره. وعند استخدام مرحّلَي Slack وGitHub الاختياريين تعالج Kruvo Cloud محتوى الرسائل أثناء النقل وتخزّن حالة الحساب والباقة والفوترة ورموز OAuth الوسيطة. أما المحادثات والملفات ومفاتيح النماذج المحلية فلا تُرفع تلقائياً. قرأت PromptQuorum السياسة في 22 ديسمبر 2026. وهي أقدم من الإصدار 0.3.16؛ وتقول الصفحة الرئيسية إن الخطوات والنتائج في العمل بين الحواسيب تمر عبر مرحّل Kruvo Cloud، وتقول صفحة الإضافة إن لقطات الشاشة غير مقنّعة.'
+          'تتلقى النماذج المستضافة والخدمات المتصلة البيانات اللازمة لطلباتها، وتذهب لقطات الشاشة المأخوذة أثناء العمل في المتصفح إلى مزوّد النموذج الذي تختاره. وعند استخدام مرحّلَي Slack وGitHub الاختياريين تعالج Kruvo Cloud محتوى الرسائل أثناء النقل وتخزّن حالة الحساب والباقة والفوترة ورموز OAuth الوسيطة. وبحسب السياسة، لا تُرفع المحادثات والملفات ومفاتيح النماذج المحلية تلقائياً. قرأت PromptQuorum السياسة في 22 ديسمبر 2026. وهي أقدم من الإصدار 0.3.16؛ وتقول الصفحة الرئيسية إن الخطوات والنتائج في العمل بين الحواسيب تمر عبر مرحّل Kruvo Cloud، وتقول صفحة الإضافة إن لقطات الشاشة غير مقنّعة.'
         ],
         callouts: [
           {
@@ -3044,7 +3044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          '维护情况：GitHub 显示从 9 月 18 日的 0.3.0 到 2026 年 11 月 13 日的 0.3.16 均有发布（Linux 安装包于 11 月 14 日加入），距 PromptQuorum 于 2026 年 12 月 22 日阅读页面时为 38 天，因此不适用“项目停更”警告。',
+          '维护情况：GitHub 显示从 9 月 18 日的 0.3.0 到 2026 年 11 月 13 日的 0.3.16 均有发布（Linux 安装包于 11 月 14 日加入），因此不适用“项目停更”警告。',
           '许可证：闭源；发布仓库说明产品源代码保存在私有仓库中。',
           '版本：下载页、更新日志、首页和 GitHub 的 “Latest” 发布均列出 0.3.16；网站的截图和电脑操作指南则提到 0.3.4 版应用。',
           '签名：Windows 安装包未做代码签名，Mac 构建未经公证，Linux 安装包未做 GPG 签名；厂商公布了 SHA-256 校验值。',
@@ -3090,7 +3090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '渠道': '官方网站',
-            '链接': '[kruvo.ai](https://kruvo.ai/zh)'
+            '链接': '[kruvo.ai](https://kruvo.ai/zh/)'
           },
           {
             '渠道': '隐私政策',
@@ -3197,7 +3197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私与数据流向',
         content: [
           '**隐私政策（最后更新于 2026 年 10 月 3 日）称，对话、审计记录、连接器令牌和模型密钥保存在你的电脑上，交付成果保存在你选定的工作区。** 政策列出发送到 Kruvo 服务的三类内容：用于检查更新的标准 HTTP 数据；用于验证付费套餐的许可证 ID、套餐和应用版本；以及仅在启用遥测时发送的不含内容的产品事件。',
-          '托管模型和已连接的服务会收到其请求所需的数据，浏览器操作期间的截图会发送给你的模型服务商。使用可选的 Slack 和 GitHub 中继时，Kruvo Cloud 会在传输途中处理消息内容，并保存账户、套餐和账单状态以及代理的 OAuth 令牌。本地对话、文件和模型密钥不会自动上传。 PromptQuorum 于 2026 年 12 月 22 日阅读了该政策。它早于 0.3.16 版；首页称跨电脑工作时，步骤和结果会经过 Kruvo Cloud 中继，扩展页面则称截图不会被遮盖。'
+          '托管模型和已连接的服务会收到其请求所需的数据，浏览器操作期间的截图会发送给你的模型服务商。使用可选的 Slack 和 GitHub 中继时，Kruvo Cloud 会在传输途中处理消息内容，并保存账户、套餐和账单状态以及代理的 OAuth 令牌。据该政策，本地对话、文件和模型密钥不会自动上传。 PromptQuorum 于 2026 年 12 月 22 日阅读了该政策。它早于 0.3.16 版；首页称跨电脑工作时，步骤和结果会经过 Kruvo Cloud 中继，扩展页面则称截图不会被遮盖。'
         ],
         callouts: [
           {
@@ -3314,7 +3314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[Kruvo 官方网站](https://kruvo.ai/zh) — 首页、下载、定价、文档、安全、扩展、演进和用例页面，阅读于 2026 年 12 月 22 日。',
+          '[Kruvo 官方网站](https://kruvo.ai/zh/) — 首页、下载、定价、文档、安全、扩展、演进和用例页面，阅读于 2026 年 12 月 22 日。',
           '[Kruvo 更新日志](https://kruvo.ai/zh/changelog)、[隐私政策](https://kruvo.ai/zh/privacy)和[条款](https://kruvo.ai/zh/terms) — 截至 0.3.16 的发行说明、数据处理、云中继和许可措辞，阅读于 2026 年 12 月 22 日。',
           '[GitHub 上的 Kruvo 发布](https://github.com/pvaz/kruvo-releases/releases) — 0.3.0 至 0.3.16 的发布日期、文件和说明，以及源代码为私有的声明，阅读于 2026 年 12 月 22 日。',
           '[BexoCORP](https://bexocorp.com) — Kruvo 页脚所列的母公司；称其团队位于葡萄牙波尔图（阅读于 2026 年 12 月 22 日）。'
@@ -3370,7 +3370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: '64비트 Windows 10 22H2 또는 Windows 11 PC, macOS 13.5 이상의 Mac, 또는 x86_64 Linux PC(glibc 2.35 이상과 WebKitGTK 4.1)에 더해 모델이 필요합니다. 지원되는 제공업체 API 키, 또는 적합한 하드웨어에서 실행하는 Ollama를 씁니다. 모델 비용은 별도입니다.',
         bullets: [
           '제작사에 따르면 승인 카드에 도구·대상·이유가 표시되며, 하드 플로어 작업에는 사람의 결정이 필요합니다.',
-          '컴퓨터 사용(감독 하의 Chrome 또는 Edge, 허용한 Windows 앱)은 기본적으로 꺼져 있고 사이트나 앱마다 동의가 필요합니다.',
+          '컴퓨터 사용(감독 하의 Chrome 또는 Edge, 허용한 Windows 앱)은 기본적으로 꺼져 있으며 사이트나 앱마다 동의가 필요합니다.',
           'Work 모드는 도구와 함께 폴더에서 실행되고, Chat 모드는 도구 없이 답합니다.',
           '예약된 로컬 자동화와 Telegram 또는 Slack 요청은 Kruvo가 실행 중일 때만 동작합니다.'
         ],
@@ -3451,7 +3451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          '유지보수: GitHub에는 9월 18일의 0.3.0부터 2026년 11월 13일의 0.3.16까지 릴리스가 있으며(Linux 패키지는 11월 14일 추가), PromptQuorum이 페이지를 읽은 2026년 12월 22일보다 38일 전이므로 프로젝트 중단 경고는 해당하지 않습니다.',
+          '유지보수: GitHub에는 9월 18일의 0.3.0부터 2026년 11월 13일의 0.3.16까지 릴리스가 있으며(Linux 패키지는 11월 14일 추가), 프로젝트 중단 경고는 해당하지 않습니다.',
           '라이선스: 비공개 소스이며, 릴리스 저장소는 제품 소스가 비공개 저장소에 있다고 밝힙니다.',
           '버전: 다운로드 페이지, 변경 내역, 홈페이지, GitHub의 "Latest" 릴리스가 모두 0.3.16으로 표기합니다. 사이트의 스크린샷과 컴퓨터 사용 가이드는 0.3.4 앱을 가리킵니다.',
           '서명: Windows 설치 파일은 코드 서명이 없고, Mac 빌드는 공증되지 않았으며, Linux 패키지는 GPG 서명이 없습니다. SHA-256 체크섬은 공개되어 있습니다.',
@@ -3496,7 +3496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '링크': '[다운로드 페이지](https://kruvo.ai/download)'
           },
           {
-            '경로': '공식 웹사이트',
+            '경로': '웹사이트',
             '링크': '[kruvo.ai](https://kruvo.ai)'
           },
           {
@@ -3604,7 +3604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보 보호와 데이터 흐름',
         content: [
           '**개인정보 처리방침(최종 갱신 2026년 10월 3일)에 따르면 대화, 감사 기록, 커넥터 토큰, 모델 키는 사용자의 컴퓨터에 남고 결과물은 선택한 작업 공간에 저장됩니다.** Kruvo 서비스로 전송되는 것은 세 가지입니다. 업데이트 확인을 위한 표준 HTTP 데이터, 유료 요금제 검증을 위한 라이선스 ID·요금제·앱 버전, 그리고 텔레메트리를 켠 경우에만 보내는 내용 없는 제품 이벤트입니다.',
-          '호스팅 모델과 연결된 서비스는 요청에 필요한 데이터를 받으며, 브라우저 작업 중 찍은 스크린샷은 모델 제공업체로 전송됩니다. 선택 사항인 Slack·GitHub 릴레이를 쓰면 Kruvo Cloud가 전송 중인 메시지 내용을 처리하고 계정·요금제·청구 상태와 중개된 OAuth 토큰을 저장합니다. 로컬 대화, 파일, 모델 키는 자동으로 업로드되지 않습니다. PromptQuorum은 2026년 12월 22일에 이 방침을 읽었습니다. 방침은 0.3.16 버전보다 앞선 것이며, 홈페이지는 컴퓨터 사이의 작업에서 단계와 결과가 Kruvo Cloud 릴레이를 거친다고 설명하고, 확장 프로그램 페이지는 스크린샷이 가려지지 않는다고 설명합니다.'
+          '호스팅 모델과 연결된 서비스는 요청에 필요한 데이터를 받으며, 브라우저 작업 중 찍은 스크린샷은 모델 제공업체로 전송됩니다. 선택 사항인 Slack·GitHub 릴레이를 쓰면 Kruvo Cloud가 전송 중인 메시지 내용을 처리하고 계정·요금제·청구 상태와 중개된 OAuth 토큰을 저장합니다. 방침에 따르면 로컬 대화, 파일, 모델 키는 자동으로 업로드되지 않습니다. PromptQuorum은 2026년 12월 22일에 이 방침을 읽었습니다. 방침은 0.3.16 버전보다 앞선 것이며, 홈페이지는 컴퓨터 사이의 작업에서 단계와 결과가 Kruvo Cloud 릴레이를 거친다고 설명하고, 확장 프로그램 페이지는 스크린샷이 가려지지 않는다고 설명합니다.'
         ],
         callouts: [
           {
@@ -3683,12 +3683,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           {
-            q: 'Kruvo는 오프라인에서 쓸 수 있나요?',
-            a: '기본적으로는 쓸 수 없습니다. 모델이 필요하고, API 키를 쓰면 요청이 해당 제공업체로 전송됩니다. Ollama로 로컬 모델을 실행하면 모델 요청은 내 컴퓨터에 머물지만, 커넥터와 업데이트 확인은 여전히 네트워크를 사용합니다.'
+            q: 'Kruvo는 오프라인에서 작동합니까?',
+            a: '기본적으로는 아닙니다. 모델이 필요하며 API 키를 쓰면 요청이 해당 제공업체로 전송됩니다. Ollama로 로컬 모델을 실행하면 모델 요청은 컴퓨터 안에 머물지만, 커넥터와 업데이트 확인은 계속 네트워크를 사용합니다.'
           },
           {
-            q: 'Kruvo가 묻지 않고 행동할 수 있나요?',
-            a: '제작사에 따르면 하드 플로어 작업에는 사람의 승인이 필요하며, 민감하다고 분류된 컴퓨터 작업은 어떤 모드에서든 데스크톱 앱에서 승인해야 합니다. 그 밖의 도구는 사용자가 정한 권한 정책과 상시 규칙을 따릅니다.'
+            q: 'Kruvo가 묻지 않고 실행할 수 있습니까?',
+            a: '제작사에 따르면 하드 플로어 작업은 사람의 승인이 필요하고, 민감한 것으로 분류된 컴퓨터 작업은 어떤 모드에서든 데스크톱 앱에서 승인해야 합니다. 그 밖의 도구는 사용자가 설정한 권한 정책과 상시 규칙을 따릅니다.'
           },
           {
             q: '현재 버전은 무엇인가요?',
@@ -3707,7 +3707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '요금 페이지에 따르면 로컬 앱은 Free 요금제에서 무료이며 기능은 네 요금제 모두 같습니다. Pro, Team, Enterprise는 문의로 협의하는 서비스 등급입니다(유로 표시 가격은 요금 항목 참조). 모델 사용료는 제공업체가 별도로 청구하거나 Ollama로 실행합니다.'
           },
           {
-            q: 'iPhone 앱이 있나요?',
+            q: 'iPhone 앱이 있습니까?',
             a: '0.3.13 노트는 이 빌드가 TestFlight의 iPhone/iPad 앱과 호환된다고 밝히지만, 2026년 12월 22일에 읽은 웹사이트 페이지에는 모바일 앱이 언급되어 있지 않습니다(스크린샷 설명에는 "not a mobile app"이라고 되어 있습니다). PromptQuorum은 TestFlight 앱을 테스트하지 않았습니다.'
           }
         ]
