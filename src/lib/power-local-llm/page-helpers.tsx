@@ -1250,6 +1250,7 @@ const HUB_THEMES: Array<{
       'solair-ai-review',
       'oriveo-review',
       'ollitert-review',
+      'lekh-ai-review',
       'swiftlm-review',
     ],
   },
