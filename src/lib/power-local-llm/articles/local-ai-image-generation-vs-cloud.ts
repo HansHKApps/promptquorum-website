@@ -2149,18 +2149,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-08-21',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-05-20',
-    last_full_refresh: '2026-11-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
+    last_full_refresh: '2026-12-23',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/local-ai-image-generation-vs-cloud-hero-ko.webp',
     title: '로컬 AI 이미지는 무료입니다. 클라우드 AI 이미지는 즉각적입니다. 선택은 GPU가 결정합니다.',
-    seoTitle: '로컬 AI 이미지 2026: FLUX vs SD 3.5',
+    seoTitle: '로컬 AI 이미지 생성 모델 2026: FLUX vs SD 3.5',
     intro:
       '오픈 이미지 모델은 이제 소비자용 GPU에서도 무리 없이 실행됩니다. FLUX, Stable Diffusion 3.5, Qwen-Image는 구독료나 이미지당 비용 없이 로컬에서 이미지를 생성합니다. 클라우드 서비스는 이러한 설정 과정 대신 브라우저 기반 워크플로우와 상업적 안전성 보장, 하드웨어 요구사항 없음을 제공합니다. 이 가이드는 주요 로컬 모델 계열을 라이선스 조건, VRAM 요구사항, 실제 사용 사례를 기준으로 비교한 후, 대부분의 비교 글에서 생략하는 라이선스 세부 조항과 가격 정보를 포함해 비용을 지불할 가치가 있는 두 가지 클라우드 서비스를 살펴봅니다.',
     metaDescription:
-      'FLUX, SD 3.5, Qwen-Image는 내 GPU에서 무료로 실행하고, Adobe Firefly와 getimg.ai는 클라우드에서 씁니다. VRAM, 라이선스, 세부 조항을 비교합니다.',
+      'FLUX, SD 3.5, Qwen-Image, Z-Image Turbo를 내 GPU에서 실행하거나 Adobe Firefly 같은 클라우드를 씁니다. VRAM, 라이선스, 가격을 비교합니다.',
     twitterDescription:
       '2026년 로컬 AI 이미지 생성: FLUX, SD 3.5, Qwen-Image를 라이선스, VRAM, 품질 기준으로 비교하고, Adobe Firefly 같은 클라우드 서비스가 더 나은 선택이 되는 경우도 살펴봅니다.',
     audience:
@@ -2190,10 +2190,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'FLUX.2 klein 4B',
       'FLUX 3 Image Klein',
       'Qwen-Image-2512',
+      'Z-Image Turbo',
+      'Qwen-Image-2.1',
     ],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'RTX 3060', 'RTX 3090', 'RTX 4090'],
     leadAnswerBlock:
-      '**GPU가 8GB 이상인 대부분의 사용자에게는 Qwen-Image가 좋은 로컬 시작점입니다** — Apache 2.0 라이선스이며, 매출 상한이나 지역 제한이 없고, 이미지 내 텍스트 렌더링 성능이 뛰어납니다. **FLUX.1 schnell은 가장 빠르고 가벼우며(역시 Apache 2.0), FLUX.1/2 dev와 Kontext는 모델을 상업적으로 사용하려면 Black Forest Labs의 유료 라이선스가 필요합니다** — 이러한 변형 모델에서는 오픈 웨이트가 곧 상업적으로 무료라는 의미는 아닙니다. **Stable Diffusion 3.5는 LoRA 및 스타일 생태계가 가장 방대하지만, 무료 상업적 이용은 연간 매출 100만 달러까지로 제한됩니다.** GPU가 없거나 클라이언트 작업에 상업적으로 안전한 학습 데이터 보장이 필요하다면, Adobe Firefly와 같은 클라우드 서비스가 더 실용적인 선택입니다.',
+      '**Qwen-Image와 FLUX.1 schnell(둘 다 Apache 2.0)은 GPU 8GB 이상에서 시작하기 좋은 선택지이며, FLUX dev, 매출 100만 달러를 넘는 SD 3.5, Qwen-Image-2.1은 PromptQuorum이 2026년 12월 23일에 읽은 라이선스에서 상업적 이용에 제한이 있습니다. GPU가 없다면 Adobe Firefly 같은 클라우드 서비스가 맞습니다.**',
     quickAnswerTop: {
       ko: {
         question: 'AI 이미지를 로컬에서 생성해야 할까요, 클라우드 서비스를 이용해야 할까요?',
@@ -2203,10 +2205,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'VRAM 8GB 미만 → 클라우드 서비스가 실용적인 선택입니다. 다만 이미지는 영상보다 훨씬 적은 하드웨어를 필요로 합니다.',
           'VRAM 8GB → FLUX.1 schnell, Stable Diffusion 3.5, SDXL, Qwen-Image(GGUF 양자화) — 로컬 메뉴 대부분이 이미 이 사양에서 실행됩니다.',
           'VRAM 12–16GB → FLUX.1 dev와 Kontext(비상업적 라이선스), 더 높은 정밀도의 Qwen-Image.',
-          '매출 100만 달러 이상에서 상업적 이용이 필요한 경우 → 선택하기 전에 FLUX dev/Kontext의 비상업적 라이선스와 SD 3.5의 100만 달러 상한을 확인하십시오. Qwen-Image와 FLUX schnell에는 이러한 제한이 없습니다.',
+          '매출 100만 달러 이상에서 상업적 이용이 필요한 경우 → 선택하기 전에 FLUX dev/Kontext의 비상업적 라이선스와 SD 3.5의 100만 달러 상한을 확인하십시오. Qwen-Image와 FLUX schnell의 Apache 2.0 본문에는 매출 상한이 없지만, Qwen-Image-2.1은 연구 또는 평가 목적으로만 쓸 수 있습니다.',
           '이미지 안에 읽을 수 있는 텍스트가 필요한 경우 → 로컬에서는 Qwen-Image를 먼저 시도하십시오(개발사는 강한 텍스트 렌더링을 보고합니다).',
         ],
-        updatedDate: '2026-08-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2220,10 +2222,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '새로운 릴리스', anchor: '#newer-releases' },
       { label: '하드웨어 관문', anchor: '#hardware-gate' },
       { label: "DIY의 현실: '무료'가 요구하는 것", anchor: '#diy-reality' },
+      { label: 'ComfyUI와 다른 인터페이스 다섯 가지', anchor: '#interfaces' },
       { label: 'AI 이미지가 실제로 유용한 분야', anchor: '#use-cases' },
       { label: '클라우드의 문: 고려할 만한 두 가지 서비스', anchor: '#cloud-door' },
       { label: 'Adobe Firefly', anchor: '#adobe-firefly' },
       { label: 'getimg.ai', anchor: '#getimg-ai' },
+      { label: '구독료와의 손익분기', anchor: '#volume-cost' },
       { label: '클라우드냐 로컬이냐: 당신의 문은 어디입니까?', anchor: '#decision-guide' },
       { label: '실제 작동 영상 보기', anchor: '#video-roundup' },
       { label: '자주 묻는 질문', anchor: '#faq' },
@@ -2236,19 +2240,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Qwen-Image는 관대한 Apache 2.0 라이선스로 제공되며 텍스트 렌더링이 뛰어난 최상위 로컬 이미지 모델입니다.** 매출 상한도, 지역 제외도 없습니다 — 이미지 안에서 읽을 수 있고 철자가 정확한 텍스트를 렌더링하는 데 있어 유력한 로컬 선택지입니다.',
-          "**FLUX의 라이선스는 변형 모델별로 다릅니다.** FLUX.1 schnell은 Apache 2.0(상업적 이용 제한 없음)이며, FLUX.1/2 dev와 Kontext는 Black Forest Labs의 비상업적 라이선스를 사용합니다 — 모델 자체를 상업적으로 이용하려면 유료 라이선스가 필요하지만, FLUX.1 [dev] 라이선스 본문은 조건부로 생성 결과물의 상업적 이용을 허용합니다.",
+          '**Qwen-Image는 관대한 Apache 2.0 라이선스로 제공되며 텍스트 렌더링이 뛰어난 최상위 로컬 이미지 모델입니다.** Apache 2.0 본문에는 매출 상한이 없습니다. 2026년 9월의 Qwen-Image-2.1은 다릅니다. 2026년 12월 23일에 읽은 라이선스는 비상업적 사용만 허용합니다.',
+          "**FLUX의 라이선스는 변형 모델별로 다릅니다.** FLUX.1 schnell은 Apache 2.0(해당 라이선스 조건 안에서 상업적 이용 가능)이며, FLUX.1/2 dev와 Kontext는 Black Forest Labs의 비상업적 라이선스를 사용합니다 — 모델 자체를 상업적으로 이용하려면 유료 라이선스가 필요하지만, FLUX.1 [dev] 라이선스 본문은 조건부로 생성 결과물의 상업적 이용을 허용합니다.",
           '**Stable Diffusion 3.5는 가장 방대한 로컬 생태계**(LoRA, ControlNet, 튜토리얼)를 갖추고 있지만, Community License는 무료 상업적 이용을 연간 매출 100만 달러까지로 제한합니다.',
           '**VRAM 8GB로 로컬 메뉴 대부분을 실행할 수 있습니다.** 이미지는 영상보다 훨씬 적은 하드웨어를 필요로 합니다 — 영상 생성에서 버거워하는 GPU도 대부분의 이미지 모델은 무리 없이 처리합니다.',
           '**PromptQuorum은 이 글에 나오는 어떤 서비스와도 제휴 관계가 없습니다.** 모든 링크는 수수료를 발생시키지 않는 일반 참고 링크이며, 서비스의 우수성과는 무관합니다.',
-          '**프라이버시에는 공짜가 없습니다.** Ideogram 같은 일부 무료 티어는 생성한 이미지를 공개할 수 있습니다(최신 약관을 확인하십시오). 반면 로컬 생성은 기본적으로 비공개입니다.',
+          '**프라이버시는 플랜에 따라 다릅니다.** 2026년 12월 23일에 읽은 Ideogram 플랜 페이지는 비공개 생성을 유료 Plus 플랜 기능으로 표시합니다. 반면 로컬 생성은 기본적으로 비공개입니다.',
         ],
       },
       marketContext: {
         id: 'market-context',
         title: '2026년이 로컬 이미지의 전환점이 된 이유',
         content:
-          '오픈 이미지 모델은 격차를 좁혔을 뿐 아니라, 일부 영역에서는 앞서 나가고 있습니다. 2026년 5월 MIT 라이선스로 공개된 80억 파라미터 모델 HiDream-O1은 Artificial Analysis의 text-to-image 아레나에서 자신보다 훨씬 큰 경쟁 모델들을 상대로 최상위 오픈 웨이트 모델 반열에 올랐습니다. Alibaba의 Qwen-Image는 이미지 안의 텍스트를 읽기 쉽게 잘 렌더링합니다. 그리고 Qwen-Image-Edit, FLUX Kontext와 같은 편집 모델은 이제 평범한 언어로 된 지시만으로 기존 사진 속 객체, 배경, 텍스트를 로컬에서 무료로 바꿀 수 있습니다.\n\n클라우드 쪽에도 2026년 나름의 이야기가 있습니다. 시장은 소수의 진지한 경쟁자들 중심으로 재편되었고, 진입 가격은 월 $8-10 수준까지 낮아졌으며, 상업적으로 안전한 학습 데이터는 비즈니스 사용자에게 실질적인 차별화 요소가 되었습니다. 두 선택지 모두 실제로 훌륭합니다. 문제는 어느 쪽이 당신에게 맞느냐입니다 — 그리고 영상과 달리, 이미지의 하드웨어 기준은 훨씬 낮아서 로컬이라는 선택지가 훨씬 더 많은 사람에게 현실적입니다.',
+          '오픈 이미지 모델은 격차를 좁혔을 뿐 아니라, 일부 영역에서는 앞서 나가고 있습니다. 2026년 5월 MIT 라이선스로 공개된 80억 파라미터 모델 HiDream-O1은 Artificial Analysis의 text-to-image 아레나에서 자신보다 훨씬 큰 경쟁 모델들을 상대로 최상위 오픈 웨이트 모델 반열에 올랐습니다. Alibaba의 Qwen-Image는 이미지 안의 텍스트를 읽기 쉽게 잘 렌더링합니다. 그리고 Qwen-Image-Edit, FLUX Kontext와 같은 편집 모델은 이제 평범한 언어로 된 지시만으로 기존 사진 속 객체, 배경, 텍스트를 로컬에서 무료로 바꿀 수 있습니다.\n\n클라우드 쪽에도 2026년 나름의 이야기가 있습니다. 시장은 소수의 진지한 경쟁자들 중심으로 재편되었고, 유료 진입 플랜은 월 $10 안팎에서 시작하며(2026년 12월 23일에 읽은 한국 가격으로 Adobe Firefly Standard는 월 ₩15,200, 부가세 포함), 상업적으로 안전한 학습 데이터는 비즈니스 사용자에게 실질적인 차별화 요소가 되었습니다. 두 선택지 모두 실제로 훌륭합니다. 문제는 어느 쪽이 당신에게 맞느냐입니다 — 그리고 영상과 달리, 이미지의 하드웨어 기준은 훨씬 낮아서 로컬이라는 선택지가 훨씬 더 많은 사람에게 현실적입니다.',
       },
       localModels: {
         id: 'local-models',
@@ -2263,7 +2267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '계열': 'FLUX(Black Forest Labs)', '라이선스': '분리형 — schnell은 Apache 2.0, dev/Kontext는 유료 라이선스 없이는 비상업적', 'VRAM': '8GB(schnell)~24GB(FLUX.2 dev)', '주요 특징': '사실적 이미지 품질의 기준; Kontext는 로컬 편집을 선도' },
           { '계열': 'Stable Diffusion 3.5 + SDXL(Stability AI)', '라이선스': 'Stability Community License — 매출 100만 달러 미만은 무료', 'VRAM': '8–12GB', '주요 특징': '가장 방대한 로컬 LoRA/ControlNet 생태계' },
-          { '계열': 'Qwen-Image(Alibaba)', '라이선스': 'Apache 2.0 — 관대함', 'VRAM': '8GB(GGUF)~24GB(풀 정밀도)', '주요 특징': '이미지 내 텍스트 렌더링에 강점' },
+          { '계열': 'Qwen-Image(Alibaba)', '라이선스': 'Apache 2.0(Qwen-Image, -2512)', 'VRAM': '8GB(GGUF)~24GB(풀 정밀도)', '주요 특징': '이미지 내 텍스트 렌더링에 강점' },
         ],
         note:
           "이러한 모델은 반드시 아래에 링크된 공식 저장소에서만 다운로드하십시오 — 서드파티 '무료 다운로드' 사이트는 무엇이 들어 있는지 알 수 없는 방식으로 모델을 재포장해서 배포합니다.",
@@ -2272,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'flux',
         title: 'FLUX(Black Forest Labs) — 사실적 이미지 품질의 기준, 등급별 라이선스',
         content:
-          "FLUX 계열은 진지한 로컬 이미지 작업의 기본 선택지입니다. FLUX.2 [dev](320억 파라미터)는 최대 10장의 참조 이미지를 결합하면서도 캐릭터, 제품, 스타일의 일관성을 유지해, 사실적 이미지 품질과 고해상도에서 선두를 달립니다. FLUX.1 [schnell]은 VRAM 8GB만으로도 1–4단계 만에 고품질 이미지를 생성합니다. FLUX.1 Kontext는 기존 이미지를 편집하는 로컬 모델 중 선두주자입니다.\n\n**라이선스 — 이 부분은 주의 깊게 읽으십시오: 계열 전체가 나뉘어 있습니다.** FLUX.1 [schnell]은 Apache 2.0으로, 상업적 이용을 포함해 제한이 없습니다. FLUX.1/2 [dev]와 Kontext는 Black Forest Labs의 비상업적 라이선스를 사용합니다 — 모델 자체를 상업용 제품이나 서비스에 사용하려면 BFL로부터 유료 라이선스를 취득해야 합니다. FLUX.1 [dev]의 경우 라이선스 본문(v1.1.1)은 조건(콘텐츠 필터링 또는 검토, 법적으로 요구되는 경우 AI 사용 표시)을 충족하면 생성 결과물을 상업적 목적을 포함해 어떤 목적으로든 사용할 수 있다고 별도로 규정합니다. FLUX.2 [dev]와 Kontext의 라이선스는 직접 확인하십시오. 여기서 '오픈 웨이트'는 '상업적으로 문제없음'을 의미하지 않습니다.\n\n하드웨어: 8GB(schnell), 12–16GB(dev/Kontext), 24GB(FLUX.2 dev, GGUF Q4).",
+          "FLUX 계열은 진지한 로컬 이미지 작업의 기본 선택지입니다. FLUX.2 [dev](320억 파라미터)는 최대 10장의 참조 이미지를 결합하면서도 캐릭터, 제품, 스타일의 일관성을 유지해, 사실적 이미지 품질과 고해상도에서 선두를 달립니다. FLUX.1 [schnell]은 VRAM 8GB만으로도 1–4단계 만에 고품질 이미지를 생성합니다. FLUX.1 Kontext는 기존 이미지를 편집하는 로컬 모델 중 선두주자입니다.\n\n**라이선스 — 이 부분은 주의 깊게 읽으십시오: 계열 전체가 나뉘어 있습니다.** FLUX.1 [schnell]은 Apache 2.0으로, 라이선스 조건 안에서 상업적 이용이 가능합니다. FLUX.1/2 [dev]와 Kontext는 Black Forest Labs의 비상업적 라이선스를 사용합니다 — 모델 자체를 상업용 제품이나 서비스에 사용하려면 BFL로부터 유료 라이선스를 취득해야 합니다. FLUX.1 [dev]의 경우 라이선스 본문(v1.1.1)은 조건(콘텐츠 필터링 또는 검토, 법적으로 요구되는 경우 AI 사용 표시)을 충족하면 생성 결과물을 상업적 목적을 포함해 어떤 목적으로든 사용할 수 있다고 별도로 규정합니다. FLUX.2 [dev]와 Kontext의 라이선스는 직접 확인하십시오. 여기서 '오픈 웨이트'는 '상업적으로 문제없음'을 의미하지 않습니다.\n\n하드웨어: 8GB(schnell), 12–16GB(dev/Kontext), 24GB(FLUX.2 dev, GGUF Q4).",
         affiliateLinks: [
           { url: 'https://huggingface.co/black-forest-labs/FLUX.1-schnell', productName: 'FLUX.1 schnell on Hugging Face', productCategory: 'image-model', label: 'FLUX.1 schnell on Hugging Face' },
           { url: 'https://huggingface.co/black-forest-labs/FLUX.2-dev', productName: 'FLUX.2 dev on Hugging Face', productCategory: 'image-model', label: 'FLUX.2 dev on Hugging Face' },
@@ -2291,8 +2295,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-image',
         title: 'Qwen-Image(Alibaba) — Apache 2.0 라이선스에 텍스트 렌더링이 강점',
         content:
-          'Alibaba는 2025년 8월 Qwen-Image(200억 파라미터)를 Apache 2.0 라이선스로 오픈소스화했습니다 — 매출 기준도, 비상업적 조항도, 지역 제한 장치도 없습니다. 이 모델의 특기는 대부분의 모델이 여전히 어려워하는 부분입니다: 이미지 안에서 여러 언어로 읽을 수 있고 철자가 정확한 텍스트입니다. 포스터, 표지판, 인포그래픽, 헤드라인이 들어간 썸네일 — 바로 이 모델이 적합합니다.\n\n보너스: Qwen-Image-Edit은 기존 사진에 정밀한 프롬프트 기반 편집을 수행합니다 — 객체의 색상을 바꾸거나, 배경을 교체하거나, 텍스트를 수정하면서도 나머지는 그대로 보존합니다.\n\n하드웨어: 8GB(GGUF 양자화)~24GB(풀 정밀도). 라이선스: Apache 2.0 — 관대하지만 상업적 이용 전에 라이선스 본문을 확인하십시오.',
+          'Alibaba는 2025년 8월 Qwen-Image(200억 파라미터)를 Apache 2.0 라이선스로 오픈소스화했습니다. 이 라이선스 본문에는 매출 기준도 비상업적 조항도 없습니다. 이 모델의 특기는 대부분의 모델이 여전히 어려워하는 부분입니다: 이미지 안에서 여러 언어로 읽을 수 있고 철자가 정확한 텍스트입니다. 포스터, 표지판, 인포그래픽, 헤드라인이 들어간 썸네일은 개발사가 내세우는 용도입니다.\n\n보너스: Qwen-Image-Edit은 기존 사진에 정밀한 프롬프트 기반 편집을 수행합니다 — 객체의 색상을 바꾸거나, 배경을 교체하거나, 텍스트를 수정하면서도 나머지는 그대로 보존합니다.\n\n하드웨어: 8GB(GGUF 양자화)~24GB(풀 정밀도). 라이선스: Apache 2.0 — 관대하지만 상업적 이용 전에 라이선스 본문을 확인하십시오.\n\n**모든 Qwen-Image 릴리스가 Apache 2.0은 아닙니다.** 2026년 9월 20일에 공개된 Qwen-Image-2.1은 Qwen Research License Agreement를 따릅니다. PromptQuorum이 2026년 12월 23일에 읽은 LICENSE 파일은 비상업적 사용을 연구 또는 평가 목적으로만 정의하고, 상업적 이용에는 라이선스 제공자에게 요청하는 별도 라이선스가 필요하다고 밝힙니다. Hugging Face는 Qwen-Image와 Qwen-Image-2512를 Apache 2.0으로 표기합니다.',
         affiliateLinks: [
+          { url: 'https://huggingface.co/Qwen/Qwen-Image-2.1', productName: 'Qwen-Image-2.1 on Hugging Face', productCategory: 'image-model', label: 'Qwen-Image-2.1 on Hugging Face' },
           { url: 'https://huggingface.co/Qwen/Qwen-Image', productName: 'Qwen-Image on Hugging Face', productCategory: 'image-model', label: 'Qwen-Image on Hugging Face' },
           { url: 'https://huggingface.co/Qwen/Qwen-Image-Edit', productName: 'Qwen-Image-Edit on Hugging Face', productCategory: 'image-model', label: 'Qwen-Image-Edit on Hugging Face' },
         ],
@@ -2301,16 +2306,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'one-to-watch',
         title: '주목할 모델: HiDream-O1',
         content:
-          '2026년 5월, Apache 2.0보다도 더 관대한 MIT 라이선스로 공개된 HiDream-O1(80억 파라미터)은 출시 직후 Artificial Analysis의 text-to-image 아레나에서 자신보다 몇 배나 큰 모델들과 경쟁하며 최상위 오픈 웨이트 모델 반열에 올랐습니다. 아직 신생 모델이라 생태계가 얇고, 장기적인 지원 여부도 검증되지 않았습니다(이 순위는 작성 시점 기준 단일 출처이므로 확정된 사실로 받아들이기 전에 확인이 필요합니다). 하지만 이 궤적이 유지된다면, 이 순위는 1년 안에 다시 쓰일 것입니다.',
+          '2026년 5월, Apache 2.0보다도 더 관대한 MIT 라이선스로 공개된 HiDream-O1(80억 파라미터)은 출시 직후 Artificial Analysis의 text-to-image 아레나에서 자신보다 몇 배나 큰 모델들과 경쟁하며 최상위 오픈 웨이트 모델 반열에 올랐습니다. 아직 신생 모델이라 생태계가 얇고, 장기적인 지원 여부도 검증되지 않았습니다(이 순위는 2026년 12월 23일에 읽은 모델 카드 한 곳에만 나오므로 확정된 사실로 받아들이지 마십시오). 하지만 이 궤적이 유지된다면, 이 순위는 1년 안에 다시 쓰일 것입니다.',
         affiliateLinks: [
           { url: 'https://huggingface.co/HiDream-ai/HiDream-O1-Image', productName: 'HiDream-O1 on Hugging Face', productCategory: 'image-model', label: 'HiDream-O1 on Hugging Face' },
         ],
       },
       newerReleases: {
         id: 'newer-releases',
-        title: '알아 둘 만한 새로운 릴리스(FLUX.2 [klein], Qwen-Image-2512)',
-        content: '이 비교의 첫 버전 이후 세 가지 릴리스가 나왔습니다. 아래 내용은 Hugging Face 공식 모델 카드에 근거한 개발사 보고입니다.',
+        title: '알아 둘 만한 새로운 릴리스(Qwen-Image-2.1, Z-Image Turbo, FLUX.2 [klein])',
+        content: '이 비교의 첫 버전 이후 다섯 가지 릴리스가 나왔습니다. 아래 내용은 PromptQuorum이 2026년 12월 23일에 읽은 Hugging Face 공식 모델 카드와 라이선스 파일에 근거한 개발사 보고입니다.',
         items: [
+          '**Qwen-Image-2.1** — 라이선스 파일에 따르면 2026년 9월 20일에 공개되었습니다. README는 시각 생성 구성 요소가 7B 파라미터이며 최대 10장의 참조 이미지를 지원한다고 설명합니다. Qwen Research License Agreement는 사용을 연구 또는 평가로 제한하고 상업적 이용은 별도 라이선스 요청으로 안내하므로, 기존 Qwen-Image의 Apache 2.0 조건은 이어지지 않습니다. [모델 카드](https://huggingface.co/Qwen/Qwen-Image-2.1)',
+          '**Z-Image Turbo** — Apache 2.0, 6B 파라미터. 모델 카드는 8회 함수 평가, 16GB VRAM 소비자용 기기에 들어가는 크기, 중국어·영어 이중 언어 텍스트 렌더링을 설명합니다. [모델 카드](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
           '**FLUX.2 [klein] 4B** — Apache 2.0, 4B 파라미터. Black Forest Labs는 약 13GB VRAM(RTX 3090/4070급 이상)에서 동작하며 적합한 하드웨어에서 1초 미만에 생성할 수 있다고 밝힙니다. [klein] 9B 변형은 비상업 라이선스를 사용합니다. [모델 카드](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B)',
           '**FLUX 3 Image Klein** — 5.6B 오픈 웨이트, FLUX Kommunity License v1.0(비상업적 사용, 그리고 연간 총수익 500만 미국 달러 미만인 해당 사용자의 결과물 상업적 생성 허용. 그 밖의 용도는 상업용 라이선스 필요). 모델 카드는 테스트 환경(B200, 1024×1024)의 최대 GPU 메모리를 25–31GB로 보고하므로 8GB로 쓸 수 있는 선택지는 아닙니다. [모델 카드](https://huggingface.co/black-forest-labs/flux-3-image-klein)',
           '**Qwen-Image-2512** — 2025년 12월 Qwen-Image 업데이트. 크기(20B)와 Apache 2.0 라이선스는 같으며, 모델 카드에 따르면 인물 사실감, 자연스러운 디테일, 텍스트 렌더링이 개선되었습니다. [모델 카드](https://huggingface.co/Qwen/Qwen-Image-2512)',
@@ -2332,19 +2339,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '보유 GPU': 'VRAM 24GB 이상', '실행 가능한 모델': 'FLUX.2 dev 풀 품질을 포함한 모든 모델' },
         ],
         note:
-          '2026년 8월 기준 대략적인 하드웨어 비용: 중고 RTX 3060 12GB는 eBay 호가(2026년 11월 20일 확인, 2차 자료) 기준 약 $220–370입니다. GPU 가격은 계속 변동하므로, 몇 개월이 지난 이 수치를 그대로 신뢰하지 말고 구매 전 현재 가격을 확인하십시오.',
+          '대략적인 하드웨어 비용: 중고 RTX 3060 12GB는 2026년 11월 20일에 읽은 eBay 호가(2차 자료) 기준 약 $220–370입니다. eBay 페이지는 2026년 12월 23일에 다시 읽을 수 없어 이전에 읽은 수치를 그대로 두었습니다. GPU 가격은 계속 변동하므로 구매 전 현재 가격을 확인하십시오. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
       },
       diyReality: {
         id: 'diy-reality',
         title: "DIY의 현실: '무료'가 요구하는 것",
         content:
-          '영상 관련 글과 마찬가지로 솔직하게 말씀드립니다. 로컬 이미지 생성이 의미하는 바는 다음과 같습니다:\n\n**설정.** ComfyUI 또는 유사한 인터페이스, 올바른 폴더에 위치한 모델 파일, 이따금 발생하는 종속성 오류. 일주일이 아니라 하루 저녁이면 충분합니다 — 이미지 설정은 영상보다 훨씬 단순합니다 — 하지만 여전히 당신의 저녁 시간이 필요합니다.\n\n**프롬프트 작성.** 내장 프롬프트 도우미도, 스타일 프리셋도, 콘텐츠 필터도 없습니다(완전한 통제권 — 그리고 완전한 책임). 프롬프트는 직접 작성해야 합니다. [시스템 프롬프트 vs 사용자 프롬프트](/ko/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)와 [로컬 모델을 위한 프롬프트 엔지니어링](/ko/local-llms/prompt-engineering-for-local-models) 가이드가 그대로 적용되는 기본 원리를 다룹니다.\n\n**마무리 작업.** 업스케일링, 얼굴 보정, 배치 정리 — 직접 선택하는 별도의 도구와 노드입니다. 30장의 이미지에서 일관된 캐릭터를 원하십니까? 그것이 LoRA 학습입니다: 가능하고 문서화되어 있지만, 하나의 프로젝트입니다.',
+          '영상 관련 글과 마찬가지로 솔직하게 말씀드립니다. 로컬 이미지 생성이 의미하는 바는 다음과 같습니다:\n\n**설정.** ComfyUI 또는 유사한 인터페이스, 올바른 폴더에 위치한 모델 파일, 이따금 발생하는 종속성 오류. 일주일이 아니라 하루 저녁이면 충분합니다 — 이미지 설정은 영상보다 훨씬 단순합니다 — 하지만 여전히 당신의 저녁 시간이 필요합니다. 최신 모델은 파일이 하나로 끝나지 않습니다. 2026년 12월 23일에 읽은 ComfyUI Flux 예제 페이지는 텍스트 인코더(t5xxl, clip_l)를 models/text_encoders에, VAE를 models/vae에, 모델을 models/diffusion_models에 두도록 안내하며, 모델마다 맞는 워크플로우가 필요합니다. 커뮤니티 체크포인트와 LoRA는 기본 모델과 별개의 자체 라이선스를 따릅니다.\n\n**프롬프트 작성.** 내장 프롬프트 도우미도, 스타일 프리셋도, 콘텐츠 필터도 없습니다(완전한 통제권 — 그리고 완전한 책임). 프롬프트는 직접 작성해야 합니다. [시스템 프롬프트 vs 사용자 프롬프트](/ko/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)와 [로컬 모델을 위한 프롬프트 엔지니어링](/ko/local-llms/prompt-engineering-for-local-models) 가이드가 그대로 적용되는 기본 원리를 다룹니다.\n\n**마무리 작업.** 업스케일링, 얼굴 보정, 배치 정리 — 직접 선택하는 별도의 도구와 노드입니다. 30장의 이미지에서 일관된 캐릭터를 원하십니까? 그것이 LoRA 학습입니다: 가능하고 문서화되어 있지만, 하나의 프로젝트입니다.',
         promptExamples: [
           { label: '약한 프롬프트(한 줄)', text: 'A cat' },
           { label: '구조화된 프롬프트(이미지 모델이 필요로 하는 형태)', text: 'Studio portrait of a ginger cat in a tiny knitted scarf, soft window light from the left, shallow depth of field, 85mm lens look, warm autumn tones, high detail' },
         ],
         note:
           '주제, 스타일/매체, 조명, 구도, 분위기 — 다섯 가지 요소를 한 문장에 담습니다. 이렇게 프롬프트를 구조화하는 작업이 바로 PromptQuorum이 자동화하는 부분입니다.',
+      },
+      interfaces: {
+        id: 'interfaces',
+        title: 'ComfyUI는 이 글이 전제하는 인터페이스이며, 알아 둘 인터페이스가 다섯 가지 더 있습니다',
+        content:
+          '모델 파일을 실행하려면 인터페이스가 필요합니다. PromptQuorum 디렉터리는 아래 여섯 가지를 다루며, 인터페이스마다 불러올 수 있는 모델이 다르므로 모델을 내려받기 전에 앱의 공식 문서를 확인하십시오.',
+        items: [
+          '[ComfyUI](/ko/power-local-llm/comfyui-review) — 이미지 생성 워크플로우를 위한 노드 기반 인터페이스(Windows, macOS, Linux).',
+          '[Stable Diffusion WebUI Forge](/ko/power-local-llm/stable-diffusion-forge-review) — 더 빠른 추론과 낮은 VRAM 사용을 목표로 한 Stable Diffusion WebUI의 최적화 포크.',
+          '[Fooocus](/ko/power-local-llm/fooocus-review) — 간소화된 Stable Diffusion 인터페이스. 2026년 12월 23일에 읽은 README는 프로젝트 상태를 "Limited Long-Term Support (LTS) with Bug Fixes Only"로 표기합니다.',
+          '[InvokeAI](/ko/power-local-llm/invokeai-review) — Apache 2.0으로 제공되는 Windows, Linux, macOS용 이미지 생성 인터페이스.',
+          '[Draw Things](/ko/power-local-llm/draw-things-review) — macOS와 iOS에서 로컬 이미지 생성(비공개 소스).',
+          '[DiffusionBee](/ko/power-local-llm/diffusionbee-review) — 로컬 Stable Diffusion을 위한 원클릭 패키지 Mac 앱.',
+        ],
       },
       useCases: {
         id: 'use-cases',
@@ -2362,7 +2383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'adobe-firefly',
         title: 'Adobe Firefly — 상업적으로 안전한 선택',
         content:
-          "Firefly는 Adobe Stock과 공개적으로 라이선스된 콘텐츠로 학습되었습니다 — Adobe에 따르면 이는 비즈니스 사용자의 저작권 위험을 줄이기 위한 것입니다 — 그리고 Photoshop을 비롯한 Creative Cloud 전반과 직접 통합됩니다. 클라이언트 작업이나 브랜드 안전성이 걱정이라면, 이것이 클라우드의 문입니다. 결제 전 테스트할 수 있는 무료 체험판이 있으며, 유료 플랜은 월 $9.99부터 시작해 2,000 생성 크레딧(Standard 등급)을 제공합니다. 적합한 대상: 전문가, 에이전시, 클라이언트로부터 '이거 법적으로 안전한가요?'라는 질문을 받는 모든 사람.",
+          "Firefly는 Adobe Stock과 공개적으로 라이선스된 콘텐츠로 학습되었습니다 — Adobe에 따르면 이는 비즈니스 사용자의 저작권 위험을 줄이기 위한 것입니다 — 그리고 Photoshop을 비롯한 Creative Cloud 전반과 직접 통합됩니다. 클라이언트 작업이나 브랜드 안전성이 걱정이라면, 이것이 클라우드의 문입니다. 2026년 12월 23일에 읽은 Adobe 플랜 페이지에는 하루 생성 횟수가 제한된 Free 플랜이 나와 있습니다. 한국 가격은 Standard가 월 ₩15,200(부가세 포함)에 2,000 생성 크레딧, Pro가 월 ₩30,300, Pro Plus가 월 ₩75,800입니다. 적합한 대상: 전문가, 에이전시, 클라이언트로부터 '이거 법적으로 안전한가요?'라는 질문을 받는 모든 사람.",
         blockquote:
           '**상업적으로 안전한 클라우드 옵션을 시도해 보고 싶으십니까?** GPU가 없거나 로컬 모델 관리를 원하지 않는다면, 로컬 설정을 시작하기 전에 Adobe Firefly를 먼저 사용해 보십시오. [Adobe Firefly 사용해 보기 →](https://firefly.adobe.com/)',
         affiliateLinks: [
@@ -2373,12 +2394,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'getimg-ai',
         title: 'getimg.ai — 로컬 모델의 클라우드 버전',
         content:
-          '대부분의 비교 글이 놓치는 반전은 이것입니다: getimg.ai는 로컬에 설치할 법한 것과 동일한 오픈 모델 — FLUX를 비롯해 하나의 인터페이스에서 20개 이상의 모델 — 을 사용자의 GPU가 아니라 자체 GPU에서 실행합니다. 설정도, VRAM 계산도 필요 없으며, 모든 플랜에 상업적 이용 권한이 포함됩니다. 로컬이라는 문이 끌리지만 하드웨어가 뒷받침되지 않는다면, 이것이 그 다리입니다. 요금제는 2026년 초부터 유료 전용입니다(무료 티어는 종료되었습니다) — Entry 등급은 연간 결제 시 월 $8(월간 결제 시 월 $10)로 3,000 크레딧을 제공하며, 상위 등급은 그 이상으로 확장됩니다. 적합한 대상: GPU 없이 로컬을 궁금해하는 사용자, ComfyUI 학습 곡선 없이 다양한 오픈 모델을 원하는 모든 사람.\n\n(추가로 언급할 만한 서비스: Ideogram — 이미지 내 텍스트 분야의 클라우드 선두주자로, 생성 이미지가 공개될 수 있는(최신 약관 확인 필요) 제한적인 무료 티어와 월 약 $20부터 시작하는 유료 플랜을 제공합니다.)',
+          '대부분의 비교 글이 놓치는 반전은 이것입니다: getimg.ai는 로컬에 설치할 법한 것과 동일한 오픈 모델 — FLUX를 비롯해 하나의 인터페이스에서 20개 이상의 모델 — 을 사용자의 GPU가 아니라 자체 GPU에서 실행합니다. 설정도, VRAM 계산도 필요 없으며, 모든 플랜에 상업적 이용 권한이 포함됩니다. 로컬이라는 문이 끌리지만 하드웨어가 뒷받침되지 않는다면, 이것이 그 다리입니다. 2026년 12월 23일에 독일 IP 주소로 읽은 가격 페이지에는 무료 플랜이 없었고, Entry가 월 €16에 8,000 크레딧(Core €38에 19,000, Plus €85에 42,500, Ultra €210에 107,500)으로 표시되었으며, 월간 결제에 세금이 포함된 가격입니다. 연간 결제는 29% 저렴하다고 표시되며 가격은 국가별로 다를 수 있습니다. 적합한 대상: GPU 없이 로컬을 궁금해하는 사용자, ComfyUI 학습 곡선 없이 다양한 오픈 모델을 원하는 모든 사람.\n\n(추가로 언급할 만한 서비스: Ideogram은 이미지 내 텍스트 작업을 겨냥한 클라우드 서비스입니다. 2026년 12월 23일에 읽은 플랜 페이지는 새 계정이 크레딧을 구매하거나 구독하기 전까지 둘러보기만 가능하다고 밝히며, Plus는 월 $20(연간 결제 시 월 $16)에 2,400 크레딧이고 비공개 생성을 포함합니다.)',
         blockquote:
           '**GPU 없이 로컬 모델을 이용하고 싶으십니까?** getimg.ai는 ComfyUI 설치나 VRAM 요구사항 없이 클라우드를 통해 FLUX와 같은 오픈 모델에 접근할 수 있게 해줍니다. [getimg.ai 사용해 보기 →](https://getimg.ai/)',
         affiliateLinks: [
           { url: 'https://getimg.ai/', productName: 'getimg.ai', productCategory: 'cloud-image-service', label: 'getimg.ai' },
         ],
+      },
+      volumeCost: {
+        id: 'volume-cost',
+        title: '구독료와의 손익분기는 약 11개월에서 37개월입니다',
+        content:
+          '손익분기는 이미 가진 장비에 따라 달라집니다. PromptQuorum이 위 가격으로 계산하면, 중고 RTX 3060 12GB(2026년 11월 20일에 읽은 eBay 호가 기준 약 $220–370)는 월 $9.99인 Adobe Firefly Standard 약 22–37개월 치, 또는 월 $20인 Ideogram Plus 약 11–19개월 치에 해당합니다. 이 계산에는 전기료, 나머지 PC 비용, 설정에 드는 시간이 빠져 있으며, 구독의 월 크레딧이 내 생성량을 감당한다고 가정합니다. Adobe는 Standard에 2,000 크레딧을, getimg.ai는 월 €16인 Entry에 8,000 크레딧을 표시합니다. 이미지당 크레딧은 모델마다 다르므로 비교하기 전에 내 이미지 수를 세어 보십시오. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
       },
       decisionGuide: {
         id: 'decision-guide',
@@ -2387,7 +2414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '요약하면 다음과 같이 상황별로 정리됩니다:',
         columns: ['상황', '추천'],
         rows: [
-          { '상황': 'GPU가 없거나 VRAM 8GB 미만', '추천': '클라우드: getimg.ai(오픈 모델, 설정 불필요) 또는 테스트용 Adobe Firefly 무료 체험판' },
+          { '상황': 'GPU가 없거나 VRAM 8GB 미만', '추천': '클라우드: getimg.ai(오픈 모델, 설정 불필요) 또는 테스트용 Adobe Firefly Free 플랜' },
           { '상황': '가끔 이미지가 필요하며 설정에 대한 인내심이 전혀 없음', '추천': '클라우드: Adobe Firefly(가장 간단함) 또는 getimg.ai(모델 선택지가 가장 많음)' },
           { '상황': '이미지 안의 텍스트(포스터, 썸네일)', '추천': '로컬: Qwen-Image' },
           { '상황': '대규모 상업용 제품', '추천': "로컬: Qwen-Image 또는 FLUX schnell(Apache 2.0) — 먼저 SD 3.5의 100만 달러 상한과 FLUX dev의 비상업적 조건을 확인하십시오" },
@@ -2397,7 +2424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '상황': '여러 이미지에 걸친 일관된 캐릭터/스타일', '추천': '로컬에서 LoRA 활용(SD 3.5/SDXL 생태계)' },
         ],
         blockquote:
-          '**GPU가 없으십니까? 클라우드부터 시작하십시오.** 아직 확신이 서지 않는다면, Firefly의 무료 체험판을 사용하거나 getimg.ai로 하드웨어 구매 없이 오픈 모델을 실험해 보십시오. [Adobe Firefly 사용해 보기 →](https://firefly.adobe.com/) · [getimg.ai 사용해 보기 →](https://getimg.ai/)',
+          '**GPU가 없으십니까? 클라우드부터 시작하십시오.** 아직 확신이 서지 않는다면, Firefly의 Free 플랜을 사용하거나 getimg.ai로 하드웨어 구매 없이 오픈 모델을 실험해 보십시오. [Adobe Firefly 사용해 보기 →](https://firefly.adobe.com/) · [getimg.ai 사용해 보기 →](https://getimg.ai/)',
       },
       videoRoundup: {
         id: 'video-roundup',
@@ -2424,8 +2451,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Qwen-Image와 FLUX.1 schnell(둘 다 Apache 2.0), 그리고 HiDream-O1(MIT)입니다. SD 3.5는 연간 매출 100만 달러 미만인 경우에만 상업적으로 무료입니다. FLUX dev/Kontext 웨이트는 Black Forest Labs의 유료 라이선스 없이는 비상업적입니다.',
           },
           {
+            q: 'Qwen-Image-2.1을 상업적으로 사용할 수 있습니까?',
+            a: 'PromptQuorum이 2026년 12월 23일에 읽은 라이선스 기준으로는 사용할 수 없습니다. Qwen Research License Agreement는 비상업적 사용을 연구 또는 평가 목적으로만 정의하며, 상업적 이용에는 라이선스 제공자의 별도 상업용 라이선스가 필요합니다. 이전의 Qwen-Image와 Qwen-Image-2512는 Hugging Face에서 Apache 2.0으로 표기되어 있습니다.',
+          },
+          {
             q: '무료 티어를 제공하는 클라우드 이미지 도구는 무엇입니까?',
-            a: 'Adobe Firefly는 무료 체험판을 제공합니다(정확한 크레딧 한도는 달라지므로 최신 수치는 firefly.adobe.com에서 확인하십시오). Ideogram은 제한적인 무료 티어를 제공합니다. 이미지가 공개되는지는 최신 약관을 확인하십시오. getimg.ai는 2026년 초 무료 티어를 종료했습니다 — 현재는 연간 결제 기준 월 $8부터 시작하는 유료 전용입니다.',
+            a: '2026년 12월 23일에 읽은 Adobe 플랜 페이지에는 하루 생성 횟수가 제한된 Free 플랜이 나와 있습니다. Ideogram 문서는 새 계정이 크레딧을 구매하거나 구독하기 전까지 둘러보기만 가능하다고 밝힙니다. 같은 날 읽은 getimg.ai 가격 페이지에는 무료 플랜이 없었고 유료 플랜은 월 €16부터 시작했습니다(독일 IP 주소로 읽었으며 가격은 국가별로 다를 수 있습니다).',
           },
           {
             q: 'AI 모델이 이미지 안에 읽을 수 있는 텍스트를 넣을 수 있습니까?',
@@ -2433,7 +2464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '클라우드에서 생성한 이미지는 비공개로 유지됩니까?',
-            a: '서비스에 따라 다릅니다. 일부 무료 티어(Ideogram 포함)는 기본적으로 생성 결과물을 공개할 수 있습니다. 민감한 이미지를 생성하기 전에 각 서비스의 최신 프라이버시 약관을 반드시 확인하십시오 — 로컬 생성은 아무것도 내 컴퓨터를 벗어나지 않으므로 기본적으로 비공개입니다.',
+            a: '서비스와 플랜에 따라 다릅니다. 2026년 12월 23일에 읽은 Ideogram 플랜 페이지는 비공개 생성을 유료 Plus 플랜 기능으로 표시합니다. 민감한 이미지를 생성하기 전에 각 서비스의 최신 프라이버시 약관을 반드시 확인하십시오 — 로컬 생성은 아무것도 내 컴퓨터를 벗어나지 않으므로 기본적으로 비공개입니다.',
           },
           {
             q: '이 도구들로 제 사진을 직접 편집할 수 있습니까?',
@@ -2445,7 +2476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '소규모 사업체에는 로컬과 클라우드 중 무엇이 적합합니까?',
-            a: '한 달에 대략 200장 미만의 이미지를 생성하고 GPU가 없다면: 클라우드를 이용하십시오 — 법적 안전성이 중요하다면 Adobe Firefly, 모델 선택의 폭을 원한다면 getimg.ai. 그 이상의 물량이거나 클라이언트 기밀성이 중요하다면, 중고 GPU와 Qwen-Image를 검토할 만합니다. 자신의 생성량을 기준으로 총비용을 비교하십시오.',
+            a: '생성량과 이미 가진 GPU에 따라 다릅니다. 예를 들어 중고 RTX 3060 12GB(2026년 11월 20일에 읽은 eBay 호가 기준 약 $220–370)는 전기료와 나머지 PC 비용을 빼면 월 $9.99인 Adobe Firefly Standard 약 22–37개월 치, 월 $20인 Ideogram Plus 약 11–19개월 치에 해당합니다. GPU가 없고 가끔만 생성한다면 클라우드를 이용하십시오 — 법적 안전성이 중요하다면 Adobe Firefly, 모델 선택의 폭을 원한다면 getimg.ai. 생성량이 많거나 클라이언트 기밀성이 중요하다면 중고 GPU와 Qwen-Image를 검토할 만합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
           },
         ],
       },
@@ -2466,14 +2497,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Hugging Face의 Qwen-Image](https://huggingface.co/Qwen/Qwen-Image) — 공식 모델 카드 및 Apache 2.0 라이선스.',
           '[Hugging Face의 Qwen-Image-Edit](https://huggingface.co/Qwen/Qwen-Image-Edit) — 공식 모델 카드.',
           '[Hugging Face의 HiDream-O1](https://huggingface.co/HiDream-ai/HiDream-O1-Image) — 공식 모델 카드 및 MIT 라이선스.',
-          '[Adobe Firefly](https://firefly.adobe.com/) — 공식 제품 및 가격 페이지.',
-          '[getimg.ai 가격 정보](https://getimg.ai/pricing) — 공식 플랜 및 가격 세부 정보.',
+          '[Adobe Firefly](https://firefly.adobe.com/) — 공식 제품 페이지.',
+          '[getimg.ai 가격 정보](https://getimg.ai/pricing) — 공식 플랜 및 가격 세부 정보. 2026년 12월 23일에 읽었으며 유로 가격은 독일 IP 주소 기준입니다.',
           '[Hugging Face의 FLUX.2 [klein] 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) — 공식 모델 카드와 Apache 2.0 라이선스.',
           '[Hugging Face의 FLUX 3 Image Klein](https://huggingface.co/black-forest-labs/flux-3-image-klein) — 공식 모델 카드와 FLUX Kommunity License 조건.',
           '[Hugging Face의 Qwen-Image-2512](https://huggingface.co/Qwen/Qwen-Image-2512) — 공식 모델 카드.',
-          '[Adobe Firefly 플랜](https://www.adobe.com/products/firefly/plans.html) — 플랜 이름, 가격, Free 플랜.',
-          '[Ideogram 문서](https://docs.ideogram.ai/) — 무료·유료 플랜 개요.',
-          '[eBay: 중고 RTX 3060 12GB](https://www.ebay.com/shop/rtx-3060-12gb) — 2026년 11월 20일 확인한 호가(2차 자료).',
+          '[Adobe Firefly 플랜](https://www.adobe.com/products/firefly/plans.html) — 플랜 이름, 가격, Free 플랜. 2026년 12월 23일에 읽었습니다.',
+          '[Ideogram 문서](https://docs.ideogram.ai/) — Plans and Credits 페이지, 2026년 12월 23일에 읽었습니다.',
+          '[Hugging Face의 Qwen-Image-2.1 LICENSE](https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE) — Qwen Research License Agreement, 2026년 12월 23일에 읽었습니다.',
+          '[Hugging Face의 Z-Image-Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) — 공식 모델 카드와 Apache 2.0 라이선스, 2026년 12월 23일에 읽었습니다.',
+          '[ComfyUI Flux 예제](https://comfyanonymous.github.io/ComfyUI_examples/flux/) — 텍스트 인코더, VAE, 모델의 파일 이름과 폴더, 2026년 12월 23일에 읽었습니다.',
+          '[GitHub의 Fooocus](https://github.com/lllyasviel/Fooocus) — README의 프로젝트 상태, 2026년 12월 23일에 읽었습니다.',
+          '[eBay: 중고 RTX 3060 12GB](https://www.ebay.com/shop/rtx-3060-12gb) — 2026년 11월 20일에 읽은 호가(2차 자료).',
         ],
       },
       relatedReading: {
