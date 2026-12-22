@@ -42,6 +42,7 @@ import { app as app_open_felix } from './apps/open-felix'
 import { app as app_osaurus } from './apps/osaurus'
 import { app as app_bobe } from './apps/bobe'
 import { app as app_voxa } from './apps/voxa'
+import { app as app_voxtmini } from './apps/voxtmini'
 import { app as app_jarvis } from './apps/jarvis'
 import { app as app_open_webui } from './apps/open-webui'
 import { app as app_librechat } from './apps/librechat'
@@ -571,6 +572,7 @@ export const localAiApps: ToolRecord[] = [
   app_osaurus,
   app_bobe,
   app_voxa,
+  app_voxtmini,
   app_jarvis,
   app_open_webui,
   app_librechat,

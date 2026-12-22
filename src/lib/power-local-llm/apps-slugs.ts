@@ -38,6 +38,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'osaurus':                                 'osaurus',
   'bobe':                                    'bobe',
   'voxa':                                    'voxa',
+  'voxtmini':                                'voxtmini',
   'jarvis':                                  'jarvis',
   'open-webui':                              'open-webui',
   'librechat':                               'librechat',
