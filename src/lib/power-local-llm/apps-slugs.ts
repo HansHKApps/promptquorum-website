@@ -455,6 +455,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'indie-ingenuity-compass':                'indie-ingenuity-compass',
   'onetrainer':                             'onetrainer',
   'pr-agent':                               'pr-agent',
+  'openqodex':                              'openqodex',
   'fabric':                                 'fabric',
   'bolt-diy':                               'bolt-diy',
   'librephotos':                            'librephotos',

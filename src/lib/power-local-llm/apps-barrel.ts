@@ -537,6 +537,7 @@ import { app as app_vow_ask_your_files } from './apps/vow-ask-your-files'
 import { app as app_indie_ingenuity_compass } from './apps/indie-ingenuity-compass'
 import { app as app_onetrainer } from './apps/onetrainer'
 import { app as app_pr_agent } from './apps/pr-agent'
+import { app as app_openqodex } from './apps/openqodex'
 import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 
@@ -1066,6 +1067,7 @@ export const localAiApps: ToolRecord[] = [
   app_indie_ingenuity_compass,
   app_onetrainer,
   app_pr_agent,
+  app_openqodex,
   app_fabric,
   app_bolt_diy,
 ]

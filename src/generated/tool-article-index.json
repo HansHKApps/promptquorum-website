@@ -3030,7 +3030,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 52,
+    "totalCount": 53,
     "capped": true
   },
   "Atlarix": {
@@ -8764,7 +8764,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "Zed": {
@@ -10340,7 +10340,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 27,
     "capped": true
   },
   "multica": {
@@ -20790,9 +20790,31 @@
         "url": "/local-llms/local-ai-code-review-vs-coderabbit",
         "dateModified": "2026-12-13",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "openqodex-review",
+        "title": "OpenQodex Review: Open-Source AI Code Review Before You Push",
+        "url": "/power-local-llm/openqodex-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
+    "capped": false
+  },
+  "OpenQodex": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openqodex-review",
+        "title": "OpenQodex Review: Open-Source AI Code Review Before You Push",
+        "url": "/power-local-llm/openqodex-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Fabric": {

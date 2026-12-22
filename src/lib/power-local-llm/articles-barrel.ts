@@ -141,6 +141,7 @@ import { article as a_vow_ask_your_files_review } from './articles/vow-ask-your-
 import { article as a_indie_ingenuity_compass_review } from './articles/indie-ingenuity-compass-review'
 import { article as a_onetrainer_review } from './articles/onetrainer-review'
 import { article as a_pr_agent_review } from './articles/pr-agent-review'
+import { article as a_openqodex_review } from './articles/openqodex-review'
 import { article as a_fabric_review } from './articles/fabric-review'
 import { article as a_bolt_diy_review } from './articles/bolt-diy-review'
 import { article as a_librephotos_review } from './articles/librephotos-review'
@@ -1042,6 +1043,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'indie-ingenuity-compass-review': a_indie_ingenuity_compass_review,
   'onetrainer-review': a_onetrainer_review,
   'pr-agent-review': a_pr_agent_review,
+  'openqodex-review': a_openqodex_review,
   'fabric-review': a_fabric_review,
   'bolt-diy-review': a_bolt_diy_review,
   'librephotos-review': a_librephotos_review,
