@@ -59,7 +59,7 @@ import { article as a_how_balcony_solar_became_legal_in_the_us } from './article
 // BSOL-25 (us-balcony-solar-legalization-2027) dropped — see slugs.ts
 import { article as a_balcony_solar_battery_storage_standard_2027 } from './articles/balcony-solar-battery-storage-standard-2027'
 import { article as a_eu_800w_balcony_solar_standard_2027 } from './articles/eu-800w-balcony-solar-standard-2027'
-import { article as a_balcony_solar_housing_associations_b2b_2027 } from './articles/balcony-solar-housing-associations-b2b-2027'
+import { article as a_balcony_solar_housing_associations_b2b } from './articles/balcony-solar-housing-associations-b2b'
 import { article as a_net_metering_rollback_balcony_solar_2027 } from './articles/net-metering-rollback-balcony-solar-2027'
 
 // TIER 5 — Country expansion (BSOL-30..33) — EN scaffolded, noindex (see published.ts)
@@ -149,7 +149,7 @@ export const balconySolarContent: Record<string, Partial<Record<Language, LLMArt
   // BSOL-25 (us-balcony-solar-legalization-2027) dropped — see slugs.ts
   'balcony-solar-battery-storage-standard-2027':     a_balcony_solar_battery_storage_standard_2027,
   'eu-800w-balcony-solar-standard-2027':              a_eu_800w_balcony_solar_standard_2027,
-  'balcony-solar-housing-associations-b2b-2027':      a_balcony_solar_housing_associations_b2b_2027,
+  'balcony-solar-housing-associations-b2b':      a_balcony_solar_housing_associations_b2b,
   'net-metering-rollback-balcony-solar-2027':         a_net_metering_rollback_balcony_solar_2027,
 
   // TIER 5 — Country expansion (EN scaffolded, noindex — see published.ts)

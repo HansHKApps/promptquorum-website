@@ -1,7 +1,7 @@
 // Idefics Review: HuggingFace's Open Vision-Language Model Family (Idefics, Idefics2, Idefics3)
 // Slug: idefics-review
-// Companion to: llava-review.ts (comparable open VLM), ollama-vision-models-review.ts (Idefics is NOT
-// in Ollama's library as of this review), local-vision-models-llava-ollama-2026.ts, apps/idefics.ts (directory entry)
+// Companion to: llava-review.ts (comparable open VLM), ollama-vision-models-review.ts (no Idefics page found
+// in Ollama's library on 2026-12-22), local-vision-models-llava-ollama-2026.ts, apps/idefics.ts (directory entry)
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -11,20 +11,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/idefics-review-hero-en.webp',
-    title: 'Idefics Review: HuggingFace\'s Open Vision-Language Models, Honestly Assessed',
-    seoTitle: 'Idefics Review: Idefics vs Idefics2 vs Idefics3',
+    title: 'Idefics Review: HuggingFace\'s Open Vision-Language Models, Compared from the Model Cards',
+    seoTitle: 'Idefics Review: Idefics vs Idefics2 vs Idefics3 Compared',
     intro:
-      'Idefics is a family of open vision-language models built by the HuggingFace M4 team, explicitly designed as an open reproduction of DeepMind\'s Flamingo. The family has three generations — the original Idefics, Idefics2, and Idefics3 — and they are not interchangeable: they use different base language models, different licenses in practice, and very different hardware requirements. This review covers the real history, which version to actually use today, honest VRAM numbers, and where Idefics is not a good fit, especially for resource-constrained local setups. For a comparable open vision-language model with a larger existing user base, see PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review); for running vision models specifically through Ollama (Idefics is not currently packaged for it), see the [Ollama vision models guide](/power-local-llm/ollama-vision-models-review).',
+      'Idefics is a family of open vision-language models built by the HuggingFace M4 team, explicitly designed as an open reproduction of DeepMind\'s Flamingo. The family has three generations — the original Idefics, Idefics2, and Idefics3 — and they are not interchangeable: they use different base language models, different licenses in practice, and very different hardware requirements. This review covers the real history, which version to actually use today, the VRAM figures from the model cards, and where Idefics is not a good fit, especially for resource-constrained local setups. For a comparable open vision-language model with broader tooling support, see PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review); for running vision models specifically through Ollama (PromptQuorum found no Idefics page in Ollama\'s library on 22 December 2026), see the [Ollama vision models guide](/power-local-llm/ollama-vision-models-review).',
     metaDescription:
-      'Idefics review 2026: HuggingFace\'s open vision-language model family. Idefics vs Idefics2 vs Idefics3 compared honestly — license nuances, real VRAM requirements, and which version to use today.',
+      'Idefics review: Idefics, Idefics2 and Idefics3 compared on license terms, model-card VRAM figures and benchmarks, and SmolVLM as the later model.',
     twitterDescription:
-      'Idefics review 2026: HuggingFace M4\'s open vision-language model family, an explicit reproduction of DeepMind\'s Flamingo. Idefics vs Idefics2 vs Idefics3 — license nuances, honest VRAM numbers, and which one to actually use.',
+      'Idefics, Idefics2 and Idefics3 compared: license terms per generation, VRAM figures from the Idefics2 model card, developer-reported benchmarks and where SmolVLM fits.',
     audience:
-      'Developers and researchers evaluating open vision-language models who want an honest comparison of Idefics\' three generations, including license and hardware trade-offs, rather than marketing claims.',
+      'Developers and researchers evaluating open vision-language models who want a comparison of Idefics\' three generations based on the model cards, including license and hardware trade-offs, rather than marketing claims.',
     readTime: '11 min read',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -38,30 +38,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'idefics vs llava',
       'flamingo open reproduction',
     ],
-    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'Flamingo'],
+    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'SmolVLM', 'Flamingo'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
     leadAnswerBlock:
-      '**Idefics is a family of open vision-language models from HuggingFace\'s M4 team, built as an explicit open reproduction of DeepMind\'s Flamingo.** There are three generations: the original Idefics (9B/80B, 2023), Idefics2 (8B, April 2024), and Idefics3 (8B, August 2024). For actual use today, Idefics3 is the current recommendation for most tasks — it substantially improves OCR, document understanding, and visual reasoning over Idefics2, which itself was "10x smaller" than the original Idefics at comparable performance. License is nuanced: Idefics2\'s Mistral-7B-v0.1 backbone keeps the whole stack Apache-2.0, while Idefics3\'s Llama-3.1-8B-Instruct backbone carries Meta\'s Llama 3.1 Community License terms alongside the Apache-2.0 tag on the model repository itself. Idefics is not currently packaged in [Ollama\'s library](https://ollama.com/library) — GGUF conversion has open compatibility issues as of this review. For a comparable open VLM with broader tooling support, see PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review).',
+      '**Idefics is HuggingFace M4\'s family of open vision-language models, built as an open reproduction of DeepMind\'s Flamingo.** Idefics3 (8B, August 2024) is the newest generation. Its model card lists Apache 2.0 with Llama 3.1 terms for the backbone; the Idefics2 card lists 18-21 GB VRAM in float16.',
     quickAnswerTop: {
       en: {
         question: 'What is Idefics and which version should I actually use — Idefics, Idefics2, or Idefics3?',
         answer:
-          'Idefics is HuggingFace M4\'s family of open vision-language models, built explicitly as an open reproduction of DeepMind\'s Flamingo. Use Idefics3 (8B, released August 22, 2024) for most tasks today — it is the current generation with the strongest OCR, document understanding, and visual reasoning of the three. Idefics2 (8B, April 2024) remains relevant if a pure Apache-2.0 license with no Llama-derived terms matters to your use case, since its backbone is Mistral-7B-v0.1 rather than Llama 3.1. The original Idefics (9B/80B, 2023) is largely superseded — it is 10x larger than Idefics2 for comparable performance and carries a research-only license restriction inherited from the original LLaMA release. None of the three are currently packaged in Ollama\'s library.',
+          'Idefics is HuggingFace M4\'s family of open vision-language models; the original model card describes it as an open-access reproduction of Flamingo, Deepmind\'s closed-source visual language model. For most tasks, Idefics3 (8B, August 2024) is the newest of the three, and its model card reports higher DocVQA and MathVista scores than Idefics2. Idefics2 (8B, April 2024) fits if you want a Mistral-7B-v0.1 backbone without Llama 3.1 terms. The original Idefics (9B/80B, 2023) is the oldest; its model card refers to a non-commercial research license for the LLaMA(1) weights. PromptQuorum found no Idefics page in Ollama\'s library on 22 December 2026.',
         bullets: [
-          'Three generations exist: Idefics (2023, 9B/80B), Idefics2 (April 2024, 8B), Idefics3 (August 2024, 8B) — verified on their respective HuggingFace model cards.',
-          'Idefics3 is the current recommendation for most tasks: strongest OCR and document understanding of the three.',
-          'License nuance: Idefics2 (Mistral-7B backbone) is fully Apache-2.0; Idefics3 (Llama-3.1-8B-Instruct backbone) carries Meta\'s Llama 3.1 Community License terms in addition to the Apache-2.0 repository tag.',
-          'The original Idefics carries a research-only license restriction from its LLaMA(1) backbone and is largely superseded.',
-          'VRAM: Idefics2/3 need roughly 18-20 GB in float16 with flash-attention, or as little as 6-7 GB with aggressive quantization — this is heavier than LLaVA 7B or MiniCPM-V.',
-          'Idefics is not currently packaged in Ollama\'s library; GGUF conversion has open compatibility issues as of this review.',
+          'Three generations exist: Idefics (2023, 9B/80B), Idefics2 (April 2024, 8B) and Idefics3 (August 2024, 8B), according to their HuggingFace model cards, read on 22 December 2026.',
+          'Idefics3 is the newest; its model card reports DocVQA 87.7 against 74.0 for Idefics2 (developer-reported scores).',
+          'License: the Idefics2 card lists Apache-2.0 (Mistral-7B-v0.1 backbone); the Idefics3 card says the checkpoints are released under Apache 2.0, and its Llama-3.1-8B-Instruct backbone comes with Meta\'s Llama 3.1 license terms.',
+          'The original Idefics card refers to a non-commercial research license for the LLaMA(1) weights, and its HuggingFace license tag is "other".',
+          'VRAM: the Idefics2 model card lists 18.1-21.0 GB peak GPU memory in float16 with FlashAttention-2 and 6.0-8.9 GB with 4-bit quantization (H100 measurements).',
+          'PromptQuorum found no Idefics page in Ollama\'s library; Ollama issues #2183 and #3677 are open feature requests for it.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
       { label: 'Quick Answer', anchor: 'quick-answer' },
       { label: 'History: HuggingFace M4 and the Flamingo Reproduction', anchor: 'history' },
       { label: 'Idefics vs Idefics2 vs Idefics3: What Actually Changed', anchor: 'versions' },
+      { label: 'Benchmarks: Idefics3 vs Idefics2 (Developer-Reported)', anchor: 'benchmarks' },
       { label: 'License Nuance: It Is Not Simply Apache-2.0', anchor: 'license' },
       { label: 'Real Usage Example: Transformers Library', anchor: 'usage-example' },
       { label: 'VRAM and Hardware Requirements', anchor: 'vram-guidance' },
@@ -80,7 +81,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Idefics is HuggingFace M4\'s open reproduction of DeepMind\'s Flamingo, now in its third generation (Idefics3, 8B, August 2024), with meaningfully different licenses and VRAM needs across its three versions, and it is not currently packaged in Ollama\'s model library.',
+            text: 'Idefics is HuggingFace M4\'s open reproduction of DeepMind\'s Flamingo; its newest generation is Idefics3 (8B, August 2024), and license terms and VRAM figures differ across the three generations.',
           },
           {
             type: 'plain-terms',
@@ -89,20 +90,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Three generations exist: Idefics (2023), Idefics2 (April 2024), Idefics3 (August 2024) — each a distinct model, not a drop-in upgrade.',
-          'Idefics3 is the current recommendation for most tasks; it improves substantially on OCR and document understanding over Idefics2.',
-          'License is nuanced across generations: original Idefics has a research-only restriction; Idefics2 is fully Apache-2.0 (Mistral-7B backbone); Idefics3 carries Llama 3.1 Community License terms in addition to its Apache-2.0 repository tag (Llama-3.1-8B-Instruct backbone).',
-          'VRAM: roughly 18-20 GB in float16 for Idefics2/3, or 6-7 GB with aggressive quantization — heavier than LLaVA 7B or MiniCPM-V.',
-          'Not currently packaged in Ollama\'s library as of this review; open GitHub issues track GGUF conversion difficulties.',
+          'Idefics3 is the newest generation; its model card reports higher OCR and document scores than Idefics2 (developer-reported, see the benchmarks section).',
+          'License differs by generation: the original Idefics card refers to a non-commercial research license for its LLaMA(1) weights; the Idefics2 card lists Apache-2.0; the Idefics3 card says Apache 2.0, and its Llama-3.1-8B-Instruct backbone has Llama 3.1 license terms.',
+          'VRAM: the Idefics2 model card lists 18-21 GB in float16 and 6-9 GB with 4-bit quantization; LLaVA\'s README lists under 8 GB for LLaVA-1.5-7B in 4-bit.',
+          'No Idefics page in Ollama\'s library when PromptQuorum looked; Ollama issues #2183 and #3677 are open feature requests. SmolVLM, a later HuggingFace model based on Idefics3, is listed in the llama.cpp docs.',
           'Best fit: document-heavy OCR and multi-image reasoning tasks with adequate GPU memory, not resource-constrained or real-time local setups.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: 'Stale-project warning: the Idefics3 repository (the newest in the family) last received an update on December 2, 2024 (a model-card edit). The project may be unmaintained, so check the HuggingFace model cards for current status before relying on it.',
+            text: 'Stale-project warning: the Idefics3 repository (the newest Idefics model) shows its last change on December 2, 2024, a model-card edit; its model files date from September 2024 or earlier. The project may be unmaintained, and HuggingFace\'s later work is the SmolVLM line. Check the model cards before relying on it.',
           },
           {
             type: 'note',
-            text: 'PromptQuorum verified these facts directly against the HuggingFace model cards for idefics-80b, idefics2-8b, and Idefics3-8B-Llama3, and against Ollama\'s library and GitHub issue tracker — see the Sources section for exact links.',
+            text: 'PromptQuorum read the HuggingFace model cards for idefics-80b, idefics2-8b and Idefics3-8B-Llama3, the Transformers documentation and Ollama\'s issue tracker on 22 December 2026. PromptQuorum ran no benchmarks of its own; see Sources for the exact links.',
           },
         ],
       },
@@ -110,15 +111,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'history',
         title: 'History: HuggingFace M4 and the Flamingo Reproduction',
         content: [
-          '**The original [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) model card explicitly states it is "an open-access reproduction of Flamingo, a closed-source visual language model developed by DeepMind."** It was released by the HuggingFace M4 team in 2023 in two sizes, 9B and 80B parameters, combining a vision encoder with a LLaMA(1) language model backbone.',
-          '**The original Idefics carries a mixed license, not a single permissive one.** Its vision encoder and the newly trained connecting parameters are released under MIT, but the LLaMA(1) language model backbone requires compliance with Meta\'s original research-only, non-commercial license for LLaMA. This makes the original Idefics unsuitable for commercial use in most cases, regardless of the MIT tag on parts of the stack.',
-          '**Idefics2 (8B), released around April 2024**, replaced the LLaMA(1) backbone with [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) and paired it with a [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384) vision encoder. Because both parent models are Apache-2.0, Idefics2\'s own [model card](https://huggingface.co/HuggingFaceM4/idefics2-8b) states the full model is Apache-2.0 — resolving the original Idefics\' licensing problem. HuggingFace\'s own description credits Idefics2 with matching Idefics-80B\'s performance at roughly 10x smaller size, with meaningfully better OCR and document understanding.',
-          '**Idefics3 (8B), released August 22, 2024**, kept the SigLIP vision encoder but switched the language backbone to [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). Its own [model card](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) demonstrates a substantial improvement over Idefics2, particularly in document understanding, OCR, and visual reasoning. It was added to Hugging Face Transformers in version 4.46.',
+          '**The original [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) model card describes it as an open-access reproduction of Flamingo, Deepmind\'s closed-source visual language model.** The HuggingFace M4 team released it in 2023 in two sizes, 9B and 80B parameters, combining a vision encoder with a LLaMA(1) language model backbone.',
+          '**The original Idefics has a mixed license, according to its model card.** The card lists the CLIP vision encoder and the additional weights as MIT, and says the LLaMA(1) weights are under Meta\'s non-commercial research license, which users should request from Meta directly. Anyone planning commercial use should read the card and Meta\'s terms.',
+          '**Idefics2 (8B), April 2024**, replaced the LLaMA(1) backbone with [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) and paired it with a [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384) vision encoder. Its [model card](https://huggingface.co/HuggingFaceM4/idefics2-8b) lists the model as Apache-2.0, as are both parent models, which avoids the LLaMA(1) restriction of the original. The card says Idefics2 improves markedly on Idefics1 while being 10x smaller.',
+          '**Idefics3 (8B), August 2024**, kept the SigLIP vision encoder but switched the language backbone to [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). The [technical report](https://arxiv.org/abs/2408.12637) was posted on arXiv on August 22, 2024. Its [model card](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) reports higher scores than Idefics2 on document, OCR and reasoning benchmarks (see below) and names Transformers above version 4.46.',
         ],
         faqs: [
           {
             q: 'Is Idefics a reproduction of DeepMind\'s Flamingo?',
-            a: 'Yes. The original Idefics model card explicitly describes it as "an open-access reproduction of Flamingo, a closed-source visual language model developed by DeepMind." Idefics2 and Idefics3 are HuggingFace M4\'s subsequent, independently architected generations built on that same lineage.',
+            a: 'Yes. The original Idefics model card describes it as an open-access reproduction of Flamingo, Deepmind\'s closed-source visual language model. Idefics2 and Idefics3 are later HuggingFace M4 models; their cards describe their own architectures.',
           },
         ],
       },
@@ -126,7 +127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'versions',
         title: 'Idefics vs Idefics2 vs Idefics3: What Actually Changed',
         content: [
-          'The three generations are distinct models with different base architectures — not a single model with incremental version bumps. Here is what actually differs, verified against each model\'s own HuggingFace card.',
+          'The three generations are distinct models with different backbones, not one model with version bumps. This is what the HuggingFace model cards, read on 22 December 2026, say.',
         ],
         itemHeadings: true,
         columns: ['Version', 'Released', 'Backbone', 'Notes'],
@@ -135,36 +136,52 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Version': '[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) (9B/80B)',
             'Released': '2023',
             'Backbone': 'LLaMA(1) + custom vision encoder',
-            'Notes': 'Research-only license restriction from LLaMA(1); largely superseded',
+            'Notes': 'Non-commercial research license for LLaMA(1); oldest',
           },
           {
             'Version': '[Idefics2](https://huggingface.co/HuggingFaceM4/idefics2-8b) (8B)',
             'Released': 'April 2024',
             'Backbone': 'Mistral-7B-v0.1 + SigLIP',
-            'Notes': 'Fully Apache-2.0; matches Idefics-80B at 10x smaller size',
+            'Notes': 'Apache-2.0 per card; 10x smaller than Idefics1',
           },
           {
             'Version': '[Idefics3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) (8B)',
-            'Released': 'August 22, 2024',
+            'Released': 'August 2024',
             'Backbone': 'Llama-3.1-8B-Instruct + SigLIP',
-            'Notes': 'Best OCR/document understanding of the three; Llama 3.1 license terms apply',
+            'Notes': 'Higher DocVQA/MathVista per card; Llama 3.1 terms for backbone',
           },
         ],
-        note: 'PromptQuorum did not find a publicly confirmed "Idefics4" as of this review. Idefics3 is the newest generation and the current recommendation for most tasks.',
+        note: 'PromptQuorum found no "Idefics4" release on 22 December 2026: a HuggingFace search showed only an unrelated user repository with that name, and Idefics3 is the newest repository in the HuggingFaceM4 Idefics family. HuggingFace\'s later model line is SmolVLM, listed in the alternatives table.',
+      },
+      benchmarks: {
+        id: 'benchmarks',
+        title: 'Idefics3 vs Idefics2: Developer-Reported Benchmarks',
+        content: [
+          'The Idefics3 model card reports higher scores for Idefics3-8B than for Idefics2-8B on all five benchmarks in its technical summary. The scores are the developers\' own; PromptQuorum ran none of these benchmarks.',
+        ],
+        columns: ['Benchmark', 'Idefics2-8B', 'Idefics3-8B'],
+        rows: [
+          { 'Benchmark': 'MMMU (val)', 'Idefics2-8B': '45.2', 'Idefics3-8B': '46.6' },
+          { 'Benchmark': 'MathVista (test)', 'Idefics2-8B': '52.2', 'Idefics3-8B': '58.4' },
+          { 'Benchmark': 'MMStar (val)', 'Idefics2-8B': '49.5', 'Idefics3-8B': '55.9' },
+          { 'Benchmark': 'DocVQA (test)', 'Idefics2-8B': '74.0', 'Idefics3-8B': '87.7' },
+          { 'Benchmark': 'TextVQA (val)', 'Idefics2-8B': '73.0', 'Idefics3-8B': '74.9' },
+        ],
+        note: 'Source: the Idefics3-8B-Llama3 model card, read on 22 December 2026. The largest gap is on DocVQA (87.7 against 74.0).',
       },
       license: {
         id: 'license',
         title: 'License Nuance: It Is Not Simply Apache-2.0',
         content: [
-          'PromptQuorum\'s directory listing for Idefics tags its license as "Apache 2.0" — that is accurate for the model repository and code, but incomplete for the practical licensing situation, similarly to how LLaVA\'s Apache-2.0 code license does not automatically extend to every base-model checkpoint.',
-          '**Idefics2 is the cleanest case:** both its Mistral-7B-v0.1 language backbone and its SigLIP vision encoder are Apache-2.0, so the full model stack is genuinely Apache-2.0 with no additional terms.',
-          '**Idefics3 is more nuanced.** Its own HuggingFace repository is tagged Apache-2.0, but its language backbone, Meta-Llama-3.1-8B-Instruct, is released under Meta\'s Llama 3.1 Community License — which includes an acceptable-use policy and a clause requiring a separate license from Meta if a downstream product exceeds 700 million monthly active users. Anyone deploying Idefics3 commercially at scale should read Meta\'s Llama 3.1 license terms directly, not just the Apache-2.0 tag on the Idefics3 repository.',
-          '**The original Idefics is the most restrictive.** Its LLaMA(1) backbone carries Meta\'s original research-only, non-commercial license, which makes commercial use of the full 9B/80B model legally unclear at best and unavailable at worst — even though the vision encoder and connector weights are separately MIT-licensed.',
+          'PromptQuorum\'s directory entry for Idefics lists "Apache 2.0" and points to the Idefics3 repository, whose model card says the checkpoints are released under Apache 2.0. The practical license picture differs by generation.',
+          '**Idefics2 is the simplest case:** its model card lists Apache-2.0, and both parent models, the Mistral-7B-v0.1 language backbone and the SigLIP vision encoder, are Apache-2.0 too.',
+          '**Idefics3 has an extra layer.** Its model card says the checkpoints are released under Apache 2.0 and names Meta-Llama-3.1-8B-Instruct as a parent model. Meta\'s [Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) covers Llama 3.1 materials; it includes an acceptable use policy; if, on the Llama 3.1 release date, the monthly active users of the licensee\'s (or its affiliates\') products or services exceeded 700 million in the preceding calendar month, the licensee must request a license from Meta; and distributed derivatives carry attribution and naming conditions (see the license text). Anyone deploying Idefics3 commercially should read Meta\'s license and the model card, and take legal advice where needed.',
+          '**The original Idefics is the most restrictive.** Its model card says the LLaMA(1) weights fall under a non-commercial license focused on research, to be requested from Meta, while the CLIP vision encoder and the additional weights are MIT. The HuggingFace license tag on the repository is "other". Check the card before any commercial plan.',
         ],
         faqs: [
           {
             q: 'Is Idefics free to use commercially?',
-            a: 'It depends on which generation. Idefics2 is fully Apache-2.0 with no additional restrictions. Idefics3\'s own repository is Apache-2.0, but its Llama-3.1-8B-Instruct backbone carries Meta\'s Llama 3.1 Community License terms, including a separate-license requirement above 700 million monthly active users. The original Idefics carries a research-only, non-commercial restriction from its LLaMA(1) backbone.',
+            a: 'It depends on the generation, according to the model cards. The Idefics2 card lists Apache-2.0. The Idefics3 card says Apache 2.0, and its Llama-3.1-8B-Instruct backbone comes with Meta\'s Llama 3.1 Community License, which includes a request-a-license clause above 700 million monthly active users. The original Idefics card refers to a non-commercial research license for the LLaMA(1) weights.',
           },
         ],
       },
@@ -172,22 +189,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'usage-example',
         title: 'Real Usage Example: Transformers Library',
         content: [
-          'Idefics3 is used through Hugging Face Transformers\' `AutoModelForVision2Seq` and `AutoProcessor` classes, documented in [Transformers\' Idefics3 model docs](https://huggingface.co/docs/transformers/en/model_doc/idefics3). Transformers version 4.46 or later is required.',
+          'Idefics3 loads through Hugging Face Transformers with `AutoModelForImageTextToText` and `AutoProcessor`, as in the [Transformers Idefics3 documentation](https://huggingface.co/docs/transformers/en/model_doc/idefics3), read on 22 December 2026. The model card names Transformers above 4.46 and still shows the older `AutoModelForVision2Seq` class. PromptQuorum did not run this code.',
         ],
-        codeBlock: `# Requires transformers >= 4.46 (per Hugging Face's Idefics3 model docs)
-# pip install transformers pillow torch
+        codeBlock: `# Adapted from the Transformers Idefics3 documentation; not run by PromptQuorum
 
-from transformers import AutoProcessor, AutoModelForVision2Seq
+# pip install transformers pillow torch accelerate
+
+from transformers import AutoProcessor, AutoModelForImageTextToText
 from PIL import Image
 import torch
 
 model_id = "HuggingFaceM4/Idefics3-8B-Llama3"
 
 processor = AutoProcessor.from_pretrained(model_id)
-model = AutoModelForVision2Seq.from_pretrained(
+model = AutoModelForImageTextToText.from_pretrained(
     model_id,
-    torch_dtype=torch.float16,
-).to("cuda")
+    dtype=torch.bfloat16,
+    device_map="auto",
+)
 
 image = Image.open("photo.jpg")
 
@@ -201,35 +220,35 @@ messages = [
     },
 ]
 prompt = processor.apply_chat_template(messages, add_generation_prompt=True)
-inputs = processor(text=prompt, images=[image], return_tensors="pt").to("cuda")
+inputs = processor(text=prompt, images=[image], return_tensors="pt").to(model.device)
 
 generated_ids = model.generate(**inputs, max_new_tokens=200)
 generated_text = processor.batch_decode(generated_ids, skip_special_tokens=True)
 print(generated_text[0])`,
         codeLanguage: 'python',
-        note: 'This example mirrors the pattern documented on Idefics3\'s own Hugging Face model card and Transformers\' Idefics3 documentation — verify against the current version of those pages before scripting a production integration, since the Transformers API can evolve between releases.',
+        note: 'The example follows the Transformers Idefics3 documentation, adapted by PromptQuorum. The Transformers API changes between releases, so compare it with the current documentation before scripting an integration.',
         items: [
-          '**No Ollama or llama.cpp path exists today.** Idefics runs through Transformers (or compatible inference servers like Text Generation Inference), not through GGUF-based runners.',
-          '**Reducing the image resolution parameter can lower GPU memory use.** Idefics2/3\'s model cards document reducing the number of image sub-patches processed (referred to as `N` in Idefics3\'s documentation) as a way to trade some accuracy for lower VRAM.',
+          '**No Ollama path was found.** Idefics runs through Transformers. Other runtimes have their own support: the [vLLM supported-models list](https://docs.vllm.ai/en/latest/models/supported_models/) names `Idefics3ForConditionalGeneration`, and [mistral.rs](https://github.com/EricLBuehler/mistral.rs) has Idefics 2 and Idefics 3 examples. See the FAQ.',
+          '**Image resolution settings change memory use.** The Idefics3 card describes the `size={"longest_edge": N*364}` setting, and the Idefics2 card describes turning off image splitting as a way to lower memory use.',
         ],
       },
       vramGuidance: {
         id: 'vram-guidance',
         title: 'VRAM and Hardware Requirements',
         content: [
-          'Idefics2 and Idefics3 are meaningfully heavier than comparably-sized LLaVA or MiniCPM-V checkpoints, largely because of how they process image resolution. These figures come directly from Idefics2\'s own model card, which documents its VRAM range explicitly; Idefics3 (same 8B parameter count and vision encoder) is expected to be similar, though PromptQuorum did not find an equally detailed published VRAM table for Idefics3 specifically.',
+          'The Idefics2 model card lists peak GPU memory measured on an H100. PromptQuorum found no equivalent table on the Idefics3 card; Idefics3 also has 8B parameters, but its figures may differ.',
         ],
         columns: ['Configuration', 'Approx. VRAM', 'Notes'],
         rows: [
-          { 'Configuration': 'float16 + flash-attention', 'Approx. VRAM': '~18-20 GB', 'Notes': 'Documented on Idefics2\'s model card as the standard configuration' },
-          { 'Configuration': 'Without optimizations', 'Approx. VRAM': 'Up to ~55 GB peak', 'Notes': 'Idefics2\'s model card\'s upper bound for unoptimized inference' },
-          { 'Configuration': 'Aggressive quantization', 'Approx. VRAM': '~6-7 GB', 'Notes': 'Lower bound documented on Idefics2\'s model card; expect an accuracy trade-off' },
-          { 'Configuration': 'LLaVA 7B (for comparison)', 'Approx. VRAM': '~6-8 GB', 'Notes': 'See PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review)' },
+          { 'Configuration': 'float16 + FlashAttention-2', 'Approx. VRAM': '18.1 / 21.0 GB', 'Notes': 'Without / with image splitting (Idefics2 card)' },
+          { 'Configuration': 'float32, no FlashAttention-2', 'Approx. VRAM': 'Up to 54.9 GB', 'Notes': 'With image splitting (Idefics2 card)' },
+          { 'Configuration': '4-bit (bitsandbytes) + FA2', 'Approx. VRAM': '6.0 / 8.9 GB', 'Notes': 'Without / with image splitting (Idefics2 card)' },
+          { 'Configuration': 'LLaVA-1.5-7B, 4-bit (comparison)', 'Approx. VRAM': 'Under 8 GB', 'Notes': 'LLaVA README; see [LLaVA review](/power-local-llm/llava-review)' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'PromptQuorum did not run its own hardware benchmarks for this article; these figures are drawn from Idefics2\'s published model card. Idefics is genuinely heavier than LLaVA 7B or MiniCPM-V at comparable capability tiers — be honest with yourself about available VRAM before choosing it for a resource-constrained deployment.',
+            text: 'PromptQuorum ran no hardware benchmarks for this page. The Idefics rows come from the Idefics2 model card (H100, peak GPU memory) and the LLaVA row from its README with 4-bit quantization, so the rows are not like-for-like. The Transformers [task guide](https://huggingface.co/docs/transformers/main/en/tasks/idefics) says the 9B checkpoint used in its examples needs at least 20 GB of GPU memory unquantized.',
           },
         ],
       },
@@ -240,10 +259,11 @@ print(generated_text[0])`,
           'Idefics3 is a capable open vision-language model, but it is the wrong choice for the following situations:',
         ],
         items: [
-          '**Resource-constrained local setups.** At roughly 18-20 GB VRAM in its standard float16 configuration, Idefics2/3 need meaningfully more GPU memory than LLaVA 7B (~6-8 GB) or MiniCPM-V (~5.5 GB). If your hardware budget is a single consumer GPU with 8 GB of VRAM or less, Idefics is not a realistic fit without aggressive quantization and an accepted accuracy trade-off.',
-          '**Real-time or low-latency applications.** An 8B-parameter vision-language model that processes multiple image sub-patches per input is not built for the fastest possible response time. If latency is the priority, a smaller model like Moondream (1.8B) will respond faster, at reduced capability.',
-          '**A drop-in Ollama or llama.cpp workflow.** Idefics is not currently packaged in Ollama\'s library, and GGUF conversion has open, unresolved compatibility issues tracked on Ollama\'s own GitHub. If your workflow depends on Ollama specifically, see PromptQuorum\'s [Ollama vision models guide](/power-local-llm/ollama-vision-models-review) for models that are actually pullable today.',
-          '**Assuming a single, uniform license across versions.** Treating "Idefics" as one product with one license is a mistake — verify which generation you are deploying and read that specific model\'s license terms, particularly for Idefics3\'s Llama 3.1 Community License obligations at scale.',
+          '**Tight GPU budgets.** The Idefics2 card lists 18-21 GB peak in float16 and 6-9 GB with 4-bit quantization. LLaVA\'s README lists under 8 GB for LLaVA-1.5-7B in 4-bit, and the SmolVLM card lists 5.02 GB minimum GPU RAM for SmolVLM. On a GPU with 8 GB or less, Idefics needs 4-bit quantization and may lose some accuracy.',
+          '**Low-latency use.** PromptQuorum found no latency figures on the Idefics cards. A model that splits each image into several sub-images does more work per image, and smaller models need less memory (the SmolVLM card lists 3.87 GB for moondream2 and 5.02 GB for SmolVLM).',
+          '**An Ollama or llama.cpp workflow.** PromptQuorum found no Idefics page in Ollama\'s library, and Ollama issues #2183 and #3677 are open feature requests. The llama.cpp multimodal docs list SmolVLM, not Idefics. For models you can pull today, see PromptQuorum\'s [Ollama vision models guide](/power-local-llm/ollama-vision-models-review).',
+          '**Assuming one license for all versions.** Check which generation you deploy and read its model card, particularly the Llama 3.1 license terms behind Idefics3.',
+          '**Prompts in other languages.** The Idefics2 and Idefics3 model cards list English as the language ("Language(s) (NLP): en"). The cards make no statement about other languages, so test your own language and documents before relying on it.',
         ],
       },
       alternatives: {
@@ -254,22 +274,27 @@ print(generated_text[0])`,
         rows: [
           {
             'Tool': '[LLaVA](/power-local-llm/llava-review)',
-            'Best fit': 'Broader tooling support, including Ollama and llama.cpp packaging; lighter VRAM footprint at 7B',
+            'Best fit': 'Broader tooling support, including Ollama and llama.cpp packaging; its README lists under 8 GB at 4-bit for 7B',
             'License': 'Apache-2.0 (code); base-model-dependent for checkpoints',
           },
           {
             'Tool': '[Ollama\'s vision models](/power-local-llm/ollama-vision-models-review)',
-            'Best fit': 'Simplest local setup via `ollama pull`/`ollama run`; Idefics is not among them as of this review',
+            'Best fit': 'Simplest local setup via `ollama pull`/`ollama run`; no Idefics page found there on 22 December 2026',
             'License': 'Varies by model',
           },
           {
-            'Tool': 'MLC Chat',
-            'Best fit': 'Cross-platform on-device deployment; primarily text-focused as of this review — verify current vision support before relying on it',
+            'Tool': '[SmolVLM](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct)',
+            'Best fit': 'Smaller HuggingFace model based on Idefics3 (per its card); listed in the llama.cpp docs',
+            'License': 'Apache-2.0',
+          },
+          {
+            'Tool': '[MLC Chat](/power-local-llm/mlc-chat-review)',
+            'Best fit': 'On-device chat app; PromptQuorum\'s review lists no official vision support',
             'License': 'Apache-2.0',
           },
           {
             'Tool': 'Cloud VLM APIs (GPT-4o, Claude, Gemini vision)',
-            'Best fit': 'Often stronger multimodal capability than local models of this size; no local hardware or setup needed, but prompts and images go to the vendor',
+            'Best fit': 'No local setup needed; prompts and images go to the vendor',
             'License': 'Proprietary (paid API)',
           },
         ],
@@ -284,23 +309,31 @@ print(generated_text[0])`,
           },
           {
             q: 'Which version of Idefics should I use — Idefics, Idefics2, or Idefics3?',
-            a: 'Idefics3 for most tasks today — it has the strongest OCR and document understanding of the three. Idefics2 remains relevant if you specifically need a fully Apache-2.0 stack with no Llama-derived license terms. The original Idefics is largely superseded and carries a research-only license restriction.',
+            a: 'Idefics3 for most tasks: its model card reports higher document and OCR scores than Idefics2. Idefics2 if you want a Mistral-7B-v0.1 backbone without Llama 3.1 terms. The original Idefics is the oldest, and its card refers to a non-commercial research license for the LLaMA(1) weights.',
           },
           {
             q: 'Is Idefics fully open-source and free to use commercially?',
-            a: 'It depends on the generation. Idefics2 is fully Apache-2.0. Idefics3\'s repository is tagged Apache-2.0, but its Llama-3.1-8B-Instruct backbone carries Meta\'s Llama 3.1 Community License terms, including obligations above 700 million monthly active users. The original Idefics has a research-only, non-commercial restriction from its LLaMA(1) backbone.',
+            a: 'It depends on the generation, according to the model cards. The Idefics2 card lists Apache-2.0. The Idefics3 card says Apache 2.0, and its Llama-3.1-8B-Instruct backbone comes with Meta\'s Llama 3.1 Community License, including a request-a-license clause above 700 million monthly active users. The original Idefics card refers to a non-commercial research license for the LLaMA(1) weights.',
           },
           {
             q: 'How much VRAM does Idefics need?',
-            a: 'Idefics2 (and likely Idefics3, at the same 8B parameter count and vision encoder) needs roughly 18-20 GB of VRAM in the standard float16-with-flash-attention configuration documented on Idefics2\'s model card, or as little as 6-7 GB with aggressive quantization and an accuracy trade-off. This is meaningfully heavier than LLaVA 7B or MiniCPM-V.',
+            a: 'The Idefics2 model card reports 18.1 GB peak GPU memory in float16 with FlashAttention-2 (21.0 GB with image splitting) and 6.0-8.9 GB with 4-bit bitsandbytes quantization, measured on an H100. PromptQuorum found no such table on the Idefics3 card. LLaVA\'s README lists under 8 GB for LLaVA-1.5-7B in 4-bit.',
           },
           {
             q: 'Can I run Idefics through Ollama?',
-            a: 'Not as of this review. Idefics is not currently packaged in Ollama\'s model library, and GGUF conversion has open compatibility issues tracked on Ollama\'s own GitHub repository. Idefics runs through Hugging Face Transformers instead.',
+            a: 'PromptQuorum found no Idefics page in Ollama\'s library on 22 December 2026, and Ollama issues #2183 (original Idefics) and #3677 (Idefics2) are open feature requests. Idefics runs through Hugging Face Transformers; see the next question for other runtimes.',
           },
           {
             q: 'Is Idefics based on DeepMind\'s Flamingo?',
-            a: 'Idefics is explicitly described on its own model card as "an open-access reproduction of Flamingo, a closed-source visual language model developed by DeepMind." Idefics2 and Idefics3 are independently architected successors built by the same HuggingFace M4 team.',
+            a: 'Yes, according to the original Idefics model card, which describes it as an open-access reproduction of Flamingo, Deepmind\'s closed-source visual language model. Idefics2 and Idefics3 are later models from the same HuggingFace M4 team.',
+          },
+          {
+            q: 'Can I run Idefics3 outside Transformers?',
+            a: 'Partly. The vLLM supported-models list names Idefics3ForConditionalGeneration with HuggingFaceM4/Idefics3-8B-Llama3, and the mistral.rs project has Idefics 2 and Idefics 3 examples. The llama.cpp multimodal docs list SmolVLM and SmolVLM2, not Idefics. PromptQuorum did not run any of these.',
+          },
+          {
+            q: 'Is there a newer HuggingFace model than Idefics3?',
+            a: 'HuggingFace published SmolVLM and SmolVLM2 later. The SmolVLM card says its architecture is based on Idefics3 and that the checkpoints are released under Apache 2.0. PromptQuorum found no statement that SmolVLM replaces Idefics.',
           },
         ],
       },
@@ -308,18 +341,24 @@ print(generated_text[0])`,
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Idefics is a genuinely useful family of open vision-language models, and Idefics3 specifically holds up well for document-heavy OCR and multi-image reasoning work where its roughly 18-20 GB VRAM footprint is affordable. It is not, however, a drop-in replacement for lighter local vision models: it needs meaningfully more GPU memory than LLaVA 7B or MiniCPM-V, it has no Ollama or llama.cpp packaging as of this review, and its license situation genuinely differs by generation — Idefics2\'s clean Apache-2.0 stack is a different legal proposition from Idefics3\'s Llama 3.1 Community License obligations. Choose Idefics3 for document understanding and OCR quality when you have the GPU memory to spare; choose Idefics2 specifically if a pure Apache-2.0 stack matters; and choose LLaVA, via PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review), or one of the models in the [Ollama vision models guide](/power-local-llm/ollama-vision-models-review), for lighter local hardware or Ollama-based workflows.',
+          'According to its model card, Idefics3 is the newest Idefics generation, with higher document and OCR scores than Idefics2, and it suits document-heavy work when you have the GPU memory: the Idefics2 card lists 18-21 GB in float16 and 6-9 GB with 4-bit quantization. The Idefics3 repository shows no model update since September 2024 and only a model-card edit on December 2, 2024. Licenses differ by generation: Idefics2 lists Apache-2.0, while Idefics3 adds Meta\'s Llama 3.1 terms. Choose Idefics3 for document understanding when memory and license terms fit; choose Idefics2 if you want a Mistral backbone; look at SmolVLM for a smaller footprint; and for Ollama-based workflows use PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review) or the [Ollama vision models guide](/power-local-llm/ollama-vision-models-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
           '[Idefics-80B model card](https://huggingface.co/HuggingFaceM4/idefics-80b) — Flamingo reproduction statement, license structure, model sizes.',
-          '[Idefics2-8b model card](https://huggingface.co/HuggingFaceM4/idefics2-8b) — base models, Apache-2.0 license, documented VRAM range.',
-          '[Idefics3-8B-Llama3 model card](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — base model, license tag, release details.',
-          '[Idefics3 Transformers documentation](https://huggingface.co/docs/transformers/en/model_doc/idefics3) — usage example, minimum Transformers version.',
-          '[Meta Llama 3.1 Community License](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — license terms inherited by Idefics3\'s language backbone.',
-          '[Ollama GitHub issue #2183](https://github.com/ollama/ollama/issues/2183) and [issue #3677](https://github.com/ollama/ollama/issues/3677) — open feature requests confirming Idefics is not currently packaged in Ollama\'s library.',
+          '[Idefics2-8b model card](https://huggingface.co/HuggingFaceM4/idefics2-8b) — parent models, Apache-2.0 tag, 10x smaller statement, measured peak GPU memory.',
+          '[Idefics3-8B-Llama3 model card](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — parent models, Apache 2.0 statement, benchmark table, language field, Transformers version.',
+          '[Idefics3 technical report on arXiv](https://arxiv.org/abs/2408.12637) — submission date August 22, 2024.',
+          '[Idefics3 Transformers documentation](https://huggingface.co/docs/transformers/en/model_doc/idefics3) — current usage example.',
+          '[Transformers task guide for Idefics](https://huggingface.co/docs/transformers/main/en/tasks/idefics) — at least 20 GB of GPU memory for the 9B checkpoint used in its examples.',
+          '[Meta Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) — terms for Llama 3.1 materials, including the 700 million monthly active users clause.',
+          '[Ollama GitHub issue #2183](https://github.com/ollama/ollama/issues/2183) and [issue #3677](https://github.com/ollama/ollama/issues/3677) — open feature requests for Idefics and Idefics2.',
+          '[vLLM supported models](https://docs.vllm.ai/en/latest/models/supported_models/) and [mistral.rs](https://github.com/EricLBuehler/mistral.rs) — runtime support beyond Transformers.',
+          '[llama.cpp multimodal documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) — lists SmolVLM, not Idefics.',
+          '[SmolVLM-Instruct model card](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct) — architecture based on Idefics3, Apache 2.0, minimum GPU RAM table.',
+          '[LLaVA repository](https://github.com/haotian-liu/LLaVA) — 4-bit memory figure for LLaVA-1.5-7B.',
         ],
       },
       relatedReading: {
@@ -335,13 +374,13 @@ print(generated_text[0])`,
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Idefics Review (2026): HuggingFace\'s Open Vision-Language Models, Honestly Assessed',
+      headline: 'Idefics Review (2026): HuggingFace\'s Open Vision-Language Models, Compared from the Model Cards',
       description:
-        'Idefics review 2026: HuggingFace\'s open vision-language model family. Idefics vs Idefics2 vs Idefics3 compared honestly — license nuances, real VRAM requirements, and which version to use today.',
+        'Idefics review: Idefics, Idefics2 and Idefics3 compared on license terms, model-card VRAM figures and benchmarks, and SmolVLM as the later model.',
       url: 'https://www.promptquorum.com/power-local-llm/idefics-review',
       inLanguage: 'en',
       datePublished: '2026-09-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-22',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -369,20 +408,20 @@ print(generated_text[0])`,
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/idefics-review-hero-de.webp',
-    title: 'Idefics-Rezension: HuggingFace\'s offene Vision-Language-Modelle, ehrlich bewertet',
+    title: 'Idefics-Rezension: HuggingFaces offene Vision-Language-Modelle, verglichen anhand der Modellkarten',
     seoTitle: 'Idefics-Rezension: Idefics vs Idefics2 vs Idefics3',
     intro:
-      'Idefics ist eine Familie offener Vision-Language-Modelle des HuggingFace-M4-Teams, die ausdrücklich als offene Nachbildung von DeepMinds Flamingo konzipiert wurde. Die Familie umfasst drei Generationen — das ursprüngliche Idefics, Idefics2 und Idefics3 — und diese sind nicht austauschbar: Sie nutzen unterschiedliche Basis-Sprachmodelle, in der Praxis unterschiedliche Lizenzen und sehr unterschiedliche Hardwareanforderungen. Diese Rezension behandelt die tatsächliche Geschichte, welche Version heute wirklich zu verwenden ist, ehrliche VRAM-Zahlen und wo Idefics nicht passt, insbesondere für ressourcenbeschränkte lokale Setups. Für ein vergleichbares offenes Vision-Language-Modell mit größerer bestehender Nutzerbasis siehe PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review); für das Ausführen von Vision-Modellen speziell über Ollama (Idefics ist derzeit nicht dafür verpackt) siehe den [Ollama-Vision-Modelle-Leitfaden](/de/power-local-llm/ollama-vision-models-review).',
+      'Idefics ist eine Familie offener Vision-Language-Modelle des HuggingFace-M4-Teams, die ausdrücklich als offene Nachbildung von DeepMinds Flamingo konzipiert wurde. Die Familie umfasst drei Generationen — das ursprüngliche Idefics, Idefics2 und Idefics3 — und diese sind nicht austauschbar: Sie nutzen unterschiedliche Basis-Sprachmodelle, in der Praxis unterschiedliche Lizenzen und sehr unterschiedliche Hardwareanforderungen. Diese Rezension behandelt die tatsächliche Geschichte, welche Version heute wirklich zu verwenden ist, die VRAM-Angaben der Modellkarten und wo Idefics nicht passt, insbesondere für ressourcenbeschränkte lokale Setups. Für ein vergleichbares offenes Vision-Language-Modell mit breiterer Tool-Unterstützung siehe PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review); für das Ausführen von Vision-Modellen speziell über Ollama (PromptQuorum fand am 22. Dezember 2026 keine Idefics-Seite in der Ollama-Bibliothek) siehe den [Ollama-Vision-Modelle-Leitfaden](/de/power-local-llm/ollama-vision-models-review).',
     metaDescription:
-      'Idefics-Test 2026: HuggingFace\'s offene Vision-Language-Modellfamilie. Idefics vs Idefics2 vs Idefics3 ehrlich verglichen — Lizenznuancen, echte VRAM-Anforderungen und welche Version heute zu nutzen ist.',
+      'Idefics-Rezension: Idefics, Idefics2 und Idefics3 im Vergleich: Lizenzbedingungen, VRAM-Angaben der Modellkarten, Benchmarks und das spätere SmolVLM.',
     twitterDescription:
-      'Idefics-Test 2026: HuggingFace M4\'s offene Vision-Language-Modellfamilie, eine ausdrückliche Nachbildung von DeepMinds Flamingo. Idefics vs Idefics2 vs Idefics3 — Lizenznuancen, ehrliche VRAM-Zahlen und welches tatsächlich zu nutzen ist.',
+      'Idefics, Idefics2 und Idefics3 im Vergleich: Lizenzbedingungen je Generation, VRAM-Angaben der Idefics2-Modellkarte, von den Entwicklern berichtete Benchmarks und der Platz von SmolVLM.',
     audience:
-      'Entwickler und Forscher, die offene Vision-Language-Modelle bewerten und einen ehrlichen Vergleich der drei Idefics-Generationen suchen, einschließlich Lizenz- und Hardware-Kompromissen, statt Marketingaussagen.',
+      'Entwickler und Forscher, die offene Vision-Language-Modelle bewerten und einen Vergleich der drei Idefics-Generationen auf Basis der Modellkarten suchen, einschließlich Lizenz- und Hardware-Kompromissen, statt Marketingaussagen.',
     readTime: '11 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -396,30 +435,31 @@ print(generated_text[0])`,
       'idefics vs llava',
       'flamingo offene nachbildung',
     ],
-    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'Flamingo'],
+    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'SmolVLM', 'Flamingo'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
     leadAnswerBlock:
-      '**Idefics ist eine Familie offener Vision-Language-Modelle des HuggingFace-M4-Teams, konzipiert als ausdrückliche offene Nachbildung von DeepMinds Flamingo.** Es gibt drei Generationen: das ursprüngliche Idefics (9B/80B, 2023), Idefics2 (8B, April 2024) und Idefics3 (8B, August 2024). Für die tatsächliche Nutzung heute ist Idefics3 für die meisten Aufgaben die aktuelle Empfehlung — es verbessert OCR, Dokumentenverständnis und visuelles Denken gegenüber Idefics2 erheblich, das selbst bei vergleichbarer Leistung "10-mal kleiner" als das ursprüngliche Idefics war. Die Lizenz ist nuanciert: Idefics2s Mistral-7B-v0.1-Basis hält den gesamten Stack unter Apache-2.0, während Idefics3s Llama-3.1-8B-Instruct-Basis neben dem Apache-2.0-Tag des Modell-Repositorys selbst die Bedingungen von Metas Llama-3.1-Community-Lizenz mit sich bringt. Idefics ist derzeit nicht in [Ollamas Bibliothek](https://ollama.com/library) verpackt — die GGUF-Konvertierung hat zum Zeitpunkt dieser Rezension offene Kompatibilitätsprobleme. Für ein vergleichbares offenes VLM mit breiterer Tool-Unterstützung siehe PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review).',
+      '**Idefics ist die Familie offener Vision-Language-Modelle des HuggingFace-M4-Teams, gebaut als offene Reproduktion von DeepMinds Flamingo.** Idefics3 (8B, August 2024) ist die neueste Generation. Seine Modellkarte nennt Apache 2.0 mit Llama-3.1-Bedingungen für das Backbone; die Idefics2-Karte nennt 18-21 GB VRAM in float16.',
     quickAnswerTop: {
       en: {
         question: 'Was ist Idefics und welche Version sollte ich tatsächlich verwenden — Idefics, Idefics2 oder Idefics3?',
         answer:
-          'Idefics ist HuggingFace M4s Familie offener Vision-Language-Modelle, ausdrücklich als offene Nachbildung von DeepMinds Flamingo konzipiert. Verwenden Sie heute für die meisten Aufgaben Idefics3 (8B, veröffentlicht am 22. August 2024) — es ist die aktuelle Generation mit dem stärksten OCR, Dokumentenverständnis und visuellen Denken der drei. Idefics2 (8B, April 2024) bleibt relevant, wenn eine reine Apache-2.0-Lizenz ohne von Llama abgeleitete Bedingungen für Ihren Anwendungsfall wichtig ist, da seine Basis Mistral-7B-v0.1 statt Llama 3.1 ist. Das ursprüngliche Idefics (9B/80B, 2023) ist weitgehend überholt — es ist 10-mal größer als Idefics2 bei vergleichbarer Leistung und trägt eine reine Forschungslizenzbeschränkung, die von der ursprünglichen LLaMA-Veröffentlichung geerbt wurde. Keines der drei ist derzeit in Ollamas Bibliothek verpackt.',
+          'Idefics ist die Familie offener Vision-Language-Modelle des HuggingFace-M4-Teams; die Modellkarte des ursprünglichen Idefics beschreibt sie als offen zugängliche Reproduktion von Flamingo, einem geschlossenen visuellen Sprachmodell von Deepmind. Für die meisten Aufgaben ist Idefics3 (8B, August 2024) die neueste der drei Generationen; seine Modellkarte nennt höhere DocVQA- und MathVista-Werte als bei Idefics2. Idefics2 (8B, April 2024) passt, wenn Sie ein Mistral-7B-v0.1-Backbone ohne Llama-3.1-Bedingungen möchten. Das ursprüngliche Idefics (9B/80B, 2023) ist die älteste Generation; seine Modellkarte verweist für die LLaMA(1)-Gewichte auf eine nicht kommerzielle Forschungslizenz. PromptQuorum fand am 22. Dezember 2026 keine Idefics-Seite in der Ollama-Bibliothek.',
         bullets: [
-          'Drei Generationen existieren: Idefics (2023, 9B/80B), Idefics2 (April 2024, 8B), Idefics3 (August 2024, 8B) — verifiziert anhand der jeweiligen HuggingFace-Modellkarten.',
-          'Idefics3 ist heute die aktuelle Empfehlung für die meisten Aufgaben: stärkstes OCR und Dokumentenverständnis der drei.',
-          'Lizenznuance: Idefics2 (Mistral-7B-Basis) ist vollständig Apache-2.0; Idefics3 (Llama-3.1-8B-Instruct-Basis) trägt zusätzlich zum Apache-2.0-Repository-Tag die Bedingungen von Metas Llama-3.1-Community-Lizenz.',
-          'Das ursprüngliche Idefics trägt eine reine Forschungslizenzbeschränkung von seiner LLaMA(1)-Basis und ist weitgehend überholt.',
-          'VRAM: Idefics2/3 benötigen etwa 18-20 GB in Float16 mit Flash-Attention, oder nur 6-7 GB mit aggressiver Quantisierung — das ist schwerer als LLaVA 7B oder MiniCPM-V.',
-          'Idefics ist derzeit nicht in Ollamas Bibliothek verpackt; offene GitHub-Issues verfolgen Schwierigkeiten bei der GGUF-Konvertierung.',
+          'Es gibt drei Generationen: Idefics (2023, 9B/80B), Idefics2 (April 2024, 8B) und Idefics3 (August 2024, 8B), laut ihren HuggingFace-Modellkarten, gelesen am 22. Dezember 2026.',
+          'Idefics3 ist die neueste Generation; seine Modellkarte nennt für DocVQA 87,7 gegenüber 74,0 bei Idefics2 (von den Entwicklern berichtete Werte).',
+          'Lizenz: Die Idefics2-Karte nennt Apache-2.0 (Backbone Mistral-7B-v0.1); die Idefics3-Karte nennt Apache 2.0 für die Checkpoints, und das Backbone Llama-3.1-8B-Instruct unterliegt Metas Llama-3.1-Lizenzbedingungen.',
+          'Die Karte des ursprünglichen Idefics verweist für die LLaMA(1)-Gewichte auf eine nicht kommerzielle Forschungslizenz; das HuggingFace-Lizenz-Tag lautet „other“.',
+          'VRAM: Die Idefics2-Modellkarte nennt 18,1-21,0 GB Spitzen-GPU-Speicher in float16 mit FlashAttention-2 und 6,0-8,9 GB mit 4-Bit-Quantisierung (Messungen auf einer H100).',
+          'PromptQuorum fand keine Idefics-Seite in der Ollama-Bibliothek; die Ollama-Issues #2183 und #3677 sind offene Feature-Anfragen dafür.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
       { label: 'Kurzantwort', anchor: 'quick-answer' },
       { label: 'Geschichte: HuggingFace M4 und die Flamingo-Nachbildung', anchor: 'history' },
       { label: 'Idefics vs Idefics2 vs Idefics3: Was sich tatsächlich geändert hat', anchor: 'versions' },
+      { label: 'Benchmarks: Idefics3 vs. Idefics2 (von den Entwicklern berichtet)', anchor: 'benchmarks' },
       { label: 'Lizenznuance: Es ist nicht einfach Apache-2.0', anchor: 'license' },
       { label: 'Echtes Nutzungsbeispiel: Transformers-Bibliothek', anchor: 'usage-example' },
       { label: 'VRAM- und Hardwareanforderungen', anchor: 'vram-guidance' },
@@ -438,7 +478,7 @@ print(generated_text[0])`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Idefics ist HuggingFace M4s offene Nachbildung von DeepMinds Flamingo, mittlerweile in dritter Generation (Idefics3, 8B, August 2024), mit deutlich unterschiedlichen Lizenzen und VRAM-Anforderungen über seine drei Versionen hinweg, und derzeit nicht in Ollamas Modellbibliothek verpackt.',
+            text: 'Idefics ist die offene Reproduktion von DeepMinds Flamingo durch das HuggingFace-M4-Team; die neueste Generation ist Idefics3 (8B, August 2024), und Lizenzbedingungen sowie VRAM-Angaben unterscheiden sich zwischen den drei Generationen.',
           },
           {
             type: 'plain-terms',
@@ -447,20 +487,20 @@ print(generated_text[0])`,
         ],
         items: [
           'Drei Generationen existieren: Idefics (2023), Idefics2 (April 2024), Idefics3 (August 2024) — jede ein eigenständiges Modell, kein einfaches Upgrade.',
-          'Idefics3 ist heute die aktuelle Empfehlung für die meisten Aufgaben; es verbessert OCR und Dokumentenverständnis gegenüber Idefics2 erheblich.',
-          'Die Lizenz ist über die Generationen hinweg nuanciert: das ursprüngliche Idefics hat eine reine Forschungsbeschränkung; Idefics2 ist vollständig Apache-2.0 (Mistral-7B-Basis); Idefics3 trägt zusätzlich zu seinem Apache-2.0-Repository-Tag die Bedingungen der Llama-3.1-Community-Lizenz (Llama-3.1-8B-Instruct-Basis).',
-          'VRAM: etwa 18-20 GB in Float16 für Idefics2/3, oder 6-7 GB mit aggressiver Quantisierung — schwerer als LLaVA 7B oder MiniCPM-V.',
-          'Zum Zeitpunkt dieser Rezension nicht in Ollamas Bibliothek verpackt; offene GitHub-Issues verfolgen Schwierigkeiten bei der GGUF-Konvertierung.',
+          'Idefics3 ist die neueste Generation; seine Modellkarte nennt höhere OCR- und Dokumentwerte als bei Idefics2 (von den Entwicklern berichtet, siehe Abschnitt Benchmarks).',
+          'Die Lizenz unterscheidet sich je Generation: Die Karte des ursprünglichen Idefics verweist für die LLaMA(1)-Gewichte auf eine nicht kommerzielle Forschungslizenz; die Idefics2-Karte nennt Apache-2.0; die Idefics3-Karte nennt Apache 2.0, und sein Backbone Llama-3.1-8B-Instruct unterliegt den Llama-3.1-Lizenzbedingungen.',
+          'VRAM: Die Idefics2-Modellkarte nennt 18-21 GB in float16 und 6-9 GB mit 4-Bit-Quantisierung; die README von LLaVA nennt unter 8 GB für LLaVA-1.5-7B in 4-Bit.',
+          'PromptQuorum fand keine Idefics-Seite in der Ollama-Bibliothek; die Ollama-Issues #2183 und #3677 sind offene Feature-Anfragen. SmolVLM, ein späteres HuggingFace-Modell auf Basis von Idefics3, steht in der llama.cpp-Dokumentation.',
           'Am besten geeignet für: dokumentenlastige OCR- und Multi-Bild-Denkaufgaben mit ausreichendem GPU-Speicher, nicht für ressourcenbeschränkte oder Echtzeit-lokale Setups.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: 'Warnung, Projekt möglicherweise nicht mehr gepflegt: Das Idefics3-Repository (das neueste der Familie) wurde zuletzt am 2. Dezember 2024 aktualisiert (Änderung der Modellkarte). Das Projekt wird womöglich nicht mehr gepflegt; prüfen Sie den aktuellen Stand auf den HuggingFace-Modellkarten, bevor Sie sich darauf verlassen.',
+            text: 'Warnung vor einem möglicherweise veralteten Projekt: Das Idefics3-Repository (das neueste Idefics-Modell) zeigt seine letzte Änderung am 2. Dezember 2024, eine Bearbeitung der Modellkarte; seine Modelldateien stammen von September 2024 oder früher. Das Projekt wird möglicherweise nicht mehr gepflegt, und HuggingFaces spätere Arbeit ist die SmolVLM-Reihe. Prüfen Sie die Modellkarten, bevor Sie sich darauf verlassen.',
           },
           {
             type: 'note',
-            text: 'PromptQuorum hat diese Fakten direkt anhand der HuggingFace-Modellkarten für idefics-80b, idefics2-8b und Idefics3-8B-Llama3 sowie anhand von Ollamas Bibliothek und GitHub-Issue-Tracker überprüft — siehe den Abschnitt Quellen für genaue Links.',
+            text: 'PromptQuorum hat am 22. Dezember 2026 die HuggingFace-Modellkarten zu idefics-80b, idefics2-8b und Idefics3-8B-Llama3, die Transformers-Dokumentation und den Issue-Tracker von Ollama gelesen. PromptQuorum hat keine eigenen Benchmarks durchgeführt; die genauen Links stehen unter Quellen.',
           },
         ],
       },
@@ -468,15 +508,15 @@ print(generated_text[0])`,
         id: 'history',
         title: 'Geschichte: HuggingFace M4 und die Flamingo-Nachbildung',
         content: [
-          '**Die Modellkarte des ursprünglichen [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) besagt ausdrücklich, es handle sich um "eine offen zugängliche Nachbildung von Flamingo, einem von DeepMind entwickelten proprietären Vision-Language-Modell."** Es wurde 2023 vom HuggingFace-M4-Team in zwei Größen veröffentlicht, 9B und 80B Parameter, die einen Vision-Encoder mit einer LLaMA(1)-Sprachmodell-Basis kombinieren.',
-          '**Das ursprüngliche Idefics trägt eine gemischte Lizenz, nicht eine einzige freizügige.** Sein Vision-Encoder und die neu trainierten Verbindungsparameter werden unter MIT veröffentlicht, doch die LLaMA(1)-Sprachmodell-Basis erfordert die Einhaltung von Metas ursprünglicher, reiner Forschungslizenz für LLaMA ohne kommerzielle Nutzung. Dies macht das ursprüngliche Idefics in den meisten Fällen ungeeignet für kommerzielle Nutzung, unabhängig vom MIT-Tag auf Teilen des Stacks.',
-          '**Idefics2 (8B), veröffentlicht um April 2024**, ersetzte die LLaMA(1)-Basis durch [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) und kombinierte es mit einem [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384)-Vision-Encoder. Da beide Basismodelle Apache-2.0 sind, besagt Idefics2s eigene [Modellkarte](https://huggingface.co/HuggingFaceM4/idefics2-8b), dass das gesamte Modell Apache-2.0 ist — was das Lizenzproblem des ursprünglichen Idefics löst. HuggingFace selbst schreibt Idefics2 zu, die Leistung von Idefics-80B bei etwa 10-mal kleinerer Größe zu erreichen, mit deutlich besserem OCR und Dokumentenverständnis.',
-          '**Idefics3 (8B), veröffentlicht am 22. August 2024**, behielt den SigLIP-Vision-Encoder bei, wechselte jedoch die Sprachbasis zu [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). Seine eigene [Modellkarte](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) zeigt eine deutliche Verbesserung gegenüber Idefics2, insbesondere bei Dokumentenverständnis, OCR und visuellem Denken. Es wurde in Version 4.46 zu Hugging Face Transformers hinzugefügt.',
+          '**Die Modellkarte des ursprünglichen [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) beschreibt es als offen zugängliche Reproduktion von Flamingo, einem geschlossenen visuellen Sprachmodell von Deepmind.** Das HuggingFace-M4-Team veröffentlichte es 2023 in zwei Größen, 9B und 80B Parametern, und kombinierte einen Vision-Encoder mit einem LLaMA(1)-Sprachmodell-Backbone.',
+          '**Das ursprüngliche Idefics hat laut seiner Modellkarte eine gemischte Lizenz.** Die Karte führt den CLIP-Vision-Encoder und die zusätzlichen Gewichte unter MIT auf und nennt für die LLaMA(1)-Gewichte Metas nicht kommerzielle Forschungslizenz, die Nutzer direkt bei Meta beantragen sollen. Wer eine kommerzielle Nutzung plant, sollte die Karte und Metas Bedingungen lesen.',
+          '**Idefics2 (8B), April 2024,** ersetzte das LLaMA(1)-Backbone durch [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) und kombinierte es mit einem [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384)-Vision-Encoder. Die [Modellkarte](https://huggingface.co/HuggingFaceM4/idefics2-8b) führt das Modell als Apache-2.0 auf, ebenso beide Ausgangsmodelle; damit entfällt die LLaMA(1)-Beschränkung des Originals. Die Karte beschreibt einen deutlichen Leistungssprung gegenüber Idefics1 bei einem zehnmal kleineren Modell.',
+          '**Idefics3 (8B), August 2024,** behielt den SigLIP-Vision-Encoder bei, wechselte aber das Sprach-Backbone zu [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). Der [technische Bericht](https://arxiv.org/abs/2408.12637) erschien am 22. August 2024 auf arXiv. Die [Modellkarte](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) nennt höhere Werte als bei Idefics2 in Benchmarks zu Dokumenten, OCR und Reasoning (siehe unten) und nennt Transformers in einer Version über 4.46.',
         ],
         faqs: [
           {
             q: 'Ist Idefics eine Nachbildung von DeepMinds Flamingo?',
-            a: 'Ja. Die Modellkarte des ursprünglichen Idefics beschreibt es ausdrücklich als "eine offen zugängliche Nachbildung von Flamingo, einem von DeepMind entwickelten proprietären Vision-Language-Modell." Idefics2 und Idefics3 sind nachfolgende, unabhängig architektierte Generationen von HuggingFace M4 auf derselben Abstammungslinie.',
+            a: 'Ja. Die Modellkarte des ursprünglichen Idefics beschreibt es als offen zugängliche Reproduktion von Flamingo, einem geschlossenen visuellen Sprachmodell von Deepmind. Idefics2 und Idefics3 sind spätere Modelle des HuggingFace-M4-Teams; ihre Karten beschreiben jeweils eine eigene Architektur.',
           },
         ],
       },
@@ -484,7 +524,7 @@ print(generated_text[0])`,
         id: 'versions',
         title: 'Idefics vs Idefics2 vs Idefics3: Was sich tatsächlich geändert hat',
         content: [
-          'Die drei Generationen sind eigenständige Modelle mit unterschiedlichen Basisarchitekturen — kein einzelnes Modell mit schrittweisen Versionserhöhungen. Hier ist, was sich tatsächlich unterscheidet, verifiziert anhand der jeweiligen HuggingFace-Karte jedes Modells.',
+          'Die drei Generationen sind eigenständige Modelle mit unterschiedlichen Backbones, keine Versionssprünge eines einzelnen Modells. Das steht in den HuggingFace-Modellkarten, gelesen am 22. Dezember 2026.',
         ],
         itemHeadings: true,
         columns: ['Version', 'Veröffentlicht', 'Basis', 'Hinweise'],
@@ -493,36 +533,52 @@ print(generated_text[0])`,
             'Version': '[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) (9B/80B)',
             'Veröffentlicht': '2023',
             'Basis': 'LLaMA(1) + eigener Vision-Encoder',
-            'Hinweise': 'Reine Forschungslizenzbeschränkung von LLaMA(1); weitgehend überholt',
+            'Hinweise': 'Nicht kommerzielle Forschungslizenz für LLaMA(1); älteste',
           },
           {
             'Version': '[Idefics2](https://huggingface.co/HuggingFaceM4/idefics2-8b) (8B)',
             'Veröffentlicht': 'April 2024',
             'Basis': 'Mistral-7B-v0.1 + SigLIP',
-            'Hinweise': 'Vollständig Apache-2.0; erreicht Idefics-80B bei 10-mal kleinerer Größe',
+            'Hinweise': 'Apache-2.0 laut Karte; 10x kleiner als Idefics1',
           },
           {
             'Version': '[Idefics3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) (8B)',
-            'Veröffentlicht': '22. August 2024',
+            'Veröffentlicht': 'August 2024',
             'Basis': 'Llama-3.1-8B-Instruct + SigLIP',
-            'Hinweise': 'Bestes OCR/Dokumentenverständnis der drei; Llama-3.1-Lizenzbedingungen gelten',
+            'Hinweise': 'Höhere DocVQA/MathVista laut Karte; Llama-3.1-Bedingungen',
           },
         ],
-        note: 'PromptQuorum fand zum Zeitpunkt dieser Rezension kein öffentlich bestätigtes "Idefics4". Idefics3 ist die neueste Generation und die aktuelle Empfehlung für die meisten Aufgaben.',
+        note: 'PromptQuorum fand am 22. Dezember 2026 kein bestätigtes „Idefics4“: Eine HuggingFace-Suche zeigte nur ein nicht verwandtes Nutzer-Repository mit diesem Namen, und Idefics3 ist das neueste Repository der Idefics-Familie in der Organisation HuggingFaceM4. HuggingFaces spätere Modellreihe ist SmolVLM, aufgeführt in der Alternativen-Tabelle.',
+      },
+      benchmarks: {
+        id: 'benchmarks',
+        title: 'Idefics3 vs. Idefics2: von den Entwicklern berichtete Benchmarks',
+        content: [
+          'Die Idefics3-Modellkarte nennt für Idefics3-8B in allen fünf Benchmarks ihrer technischen Zusammenfassung höhere Werte als für Idefics2-8B. Die Werte stammen von den Entwicklern; PromptQuorum hat keinen dieser Benchmarks durchgeführt.',
+        ],
+        columns: ['Benchmark', 'Idefics2-8B', 'Idefics3-8B'],
+        rows: [
+          { 'Benchmark': 'MMMU (val)', 'Idefics2-8B': '45,2', 'Idefics3-8B': '46,6' },
+          { 'Benchmark': 'MathVista (test)', 'Idefics2-8B': '52,2', 'Idefics3-8B': '58,4' },
+          { 'Benchmark': 'MMStar (val)', 'Idefics2-8B': '49,5', 'Idefics3-8B': '55,9' },
+          { 'Benchmark': 'DocVQA (test)', 'Idefics2-8B': '74,0', 'Idefics3-8B': '87,7' },
+          { 'Benchmark': 'TextVQA (val)', 'Idefics2-8B': '73,0', 'Idefics3-8B': '74,9' },
+        ],
+        note: 'Quelle: Modellkarte Idefics3-8B-Llama3, gelesen am 22. Dezember 2026. Der größte Abstand liegt bei DocVQA (87,7 gegenüber 74,0).',
       },
       license: {
         id: 'license',
         title: 'Lizenznuance: Es ist nicht einfach Apache-2.0',
         content: [
-          'PromptQuorums Verzeichniseintrag für Idefics kennzeichnet dessen Lizenz als "Apache 2.0" — das ist korrekt für das Modell-Repository und den Code, aber unvollständig für die praktische Lizenzsituation, ähnlich wie sich LLaVAs Apache-2.0-Codelizenz nicht automatisch auf jeden Basismodell-Checkpoint erstreckt.',
-          '**Idefics2 ist der klarste Fall:** Sowohl seine Mistral-7B-v0.1-Sprachbasis als auch sein SigLIP-Vision-Encoder sind Apache-2.0, sodass der gesamte Modell-Stack tatsächlich Apache-2.0 ist, ohne zusätzliche Bedingungen.',
-          '**Idefics3 ist nuancierter.** Sein eigenes HuggingFace-Repository ist als Apache-2.0 gekennzeichnet, doch seine Sprachbasis, Meta-Llama-3.1-8B-Instruct, wird unter Metas Llama-3.1-Community-Lizenz veröffentlicht — die eine Nutzungsrichtlinie und eine Klausel enthält, wonach ein separates Lizenzabkommen mit Meta erforderlich ist, falls ein nachgelagertes Produkt 700 Millionen monatliche aktive Nutzer überschreitet. Wer Idefics3 kommerziell in großem Maßstab einsetzt, sollte Metas Llama-3.1-Lizenzbedingungen direkt lesen, nicht nur das Apache-2.0-Tag im Idefics3-Repository.',
-          '**Das ursprüngliche Idefics ist am restriktivsten.** Seine LLaMA(1)-Basis trägt Metas ursprüngliche, reine Forschungslizenz ohne kommerzielle Nutzung, wodurch die kommerzielle Nutzung des vollständigen 9B/80B-Modells rechtlich bestenfalls unklar und schlimmstenfalls unzulässig ist — auch wenn Vision-Encoder und Verbindungsgewichte separat unter MIT lizenziert sind.',
+          'Der Verzeichniseintrag von PromptQuorum für Idefics nennt „Apache 2.0“ und verweist auf das Idefics3-Repository, dessen Modellkarte sagt, die Checkpoints stünden unter Apache 2.0. Die praktische Lizenzlage unterscheidet sich je Generation.',
+          '**Idefics2 ist der einfachste Fall:** Seine Modellkarte nennt Apache-2.0, und beide Ausgangsmodelle, das Sprach-Backbone Mistral-7B-v0.1 und der SigLIP-Vision-Encoder, sind ebenfalls Apache-2.0.',
+          '**Bei Idefics3 kommt eine Ebene hinzu.** Seine Modellkarte sagt, die Checkpoints stünden unter Apache 2.0, und nennt Meta-Llama-3.1-8B-Instruct als Ausgangsmodell. Metas [Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) gilt für Llama-3.1-Materialien; sie enthält eine Acceptable Use Policy; lagen die monatlich aktiven Nutzer der Produkte oder Dienste des Lizenznehmers (oder seiner verbundenen Unternehmen) am Veröffentlichungsdatum von Llama 3.1 im vorangegangenen Kalendermonat über 700 Millionen, muss er bei Meta eine Lizenz anfragen; für weitergegebene Ableitungen gelten Hinweis- und Namensbedingungen (siehe Lizenztext). Wer Idefics3 kommerziell einsetzt, sollte Metas Lizenz und die Modellkarte lesen und bei Bedarf rechtlichen Rat einholen.',
+          '**Das ursprüngliche Idefics ist am restriktivsten.** Seine Modellkarte sagt, die LLaMA(1)-Gewichte unterlägen einer nicht kommerziellen Lizenz mit Forschungsfokus, die bei Meta zu beantragen ist, während der CLIP-Vision-Encoder und die zusätzlichen Gewichte unter MIT stehen. Das HuggingFace-Lizenz-Tag des Repositorys lautet „other“. Lesen Sie die Karte vor jeder kommerziellen Planung.',
         ],
         faqs: [
           {
             q: 'Ist Idefics kostenlos für kommerzielle Nutzung?',
-            a: 'Das hängt von der Generation ab. Idefics2 ist vollständig Apache-2.0 ohne zusätzliche Einschränkungen. Idefics3s eigenes Repository ist Apache-2.0, doch seine Llama-3.1-8B-Instruct-Basis trägt die Bedingungen von Metas Llama-3.1-Community-Lizenz, einschließlich einer Lizenzpflicht ab 700 Millionen monatlichen aktiven Nutzern. Das ursprüngliche Idefics trägt eine reine Forschungsbeschränkung ohne kommerzielle Nutzung von seiner LLaMA(1)-Basis.',
+            a: 'Laut den Modellkarten hängt es von der Generation ab. Die Idefics2-Karte nennt Apache-2.0. Die Idefics3-Karte nennt Apache 2.0, und das Backbone Llama-3.1-8B-Instruct unterliegt Metas Llama 3.1 Community License, die oberhalb von 700 Millionen monatlich aktiven Nutzern eine Lizenzanfrage verlangt. Die Karte des ursprünglichen Idefics verweist für die LLaMA(1)-Gewichte auf eine nicht kommerzielle Forschungslizenz.',
           },
         ],
       },
@@ -530,22 +586,24 @@ print(generated_text[0])`,
         id: 'usage-example',
         title: 'Echtes Nutzungsbeispiel: Transformers-Bibliothek',
         content: [
-          'Idefics3 wird über die Klassen `AutoModelForVision2Seq` und `AutoProcessor` von Hugging Face Transformers verwendet, dokumentiert in [Transformers\' Idefics3-Modelldokumentation](https://huggingface.co/docs/transformers/en/model_doc/idefics3). Transformers-Version 4.46 oder höher ist erforderlich.',
+          'Idefics3 wird über Hugging Face Transformers mit `AutoModelForImageTextToText` und `AutoProcessor` geladen, wie in der [Transformers-Dokumentation zu Idefics3](https://huggingface.co/docs/transformers/en/model_doc/idefics3), gelesen am 22. Dezember 2026. Die Modellkarte nennt Transformers über 4.46 und zeigt noch die ältere Klasse `AutoModelForVision2Seq`. PromptQuorum hat diesen Code nicht ausgeführt.',
         ],
-        codeBlock: `# Erfordert transformers >= 4.46 (gemäß Hugging Face's Idefics3-Modelldokumentation)
-# pip install transformers pillow torch
+        codeBlock: `# Angepasst aus der Transformers-Dokumentation zu Idefics3; von PromptQuorum nicht ausgeführt
 
-from transformers import AutoProcessor, AutoModelForVision2Seq
+# pip install transformers pillow torch accelerate
+
+from transformers import AutoProcessor, AutoModelForImageTextToText
 from PIL import Image
 import torch
 
 model_id = "HuggingFaceM4/Idefics3-8B-Llama3"
 
 processor = AutoProcessor.from_pretrained(model_id)
-model = AutoModelForVision2Seq.from_pretrained(
+model = AutoModelForImageTextToText.from_pretrained(
     model_id,
-    torch_dtype=torch.float16,
-).to("cuda")
+    dtype=torch.bfloat16,
+    device_map="auto",
+)
 
 image = Image.open("photo.jpg")
 
@@ -559,35 +617,35 @@ messages = [
     },
 ]
 prompt = processor.apply_chat_template(messages, add_generation_prompt=True)
-inputs = processor(text=prompt, images=[image], return_tensors="pt").to("cuda")
+inputs = processor(text=prompt, images=[image], return_tensors="pt").to(model.device)
 
 generated_ids = model.generate(**inputs, max_new_tokens=200)
 generated_text = processor.batch_decode(generated_ids, skip_special_tokens=True)
 print(generated_text[0])`,
         codeLanguage: 'python',
-        note: 'Dieses Beispiel spiegelt das Muster wider, das auf Idefics3s eigener Hugging-Face-Modellkarte und in Transformers\' Idefics3-Dokumentation dokumentiert ist — überprüfen Sie es anhand der aktuellen Version dieser Seiten, bevor Sie eine Produktionsintegration skripten, da sich die Transformers-API zwischen Versionen ändern kann.',
+        note: 'Das Beispiel folgt der Transformers-Dokumentation zu Idefics3, angepasst von PromptQuorum. Die Transformers-API ändert sich zwischen Versionen; vergleichen Sie sie mit der aktuellen Dokumentation, bevor Sie eine Integration skripten.',
         items: [
-          '**Es gibt heute keinen Ollama- oder llama.cpp-Pfad.** Idefics läuft über Transformers (oder kompatible Inferenzserver wie Text Generation Inference), nicht über GGUF-basierte Runner.',
-          '**Das Reduzieren des Bildauflösungsparameters kann den GPU-Speicherverbrauch senken.** Idefics2/3s Modellkarten dokumentieren das Reduzieren der Anzahl verarbeiteter Bild-Unterausschnitte (in Idefics3s Dokumentation als `N` bezeichnet) als Möglichkeit, etwas Genauigkeit gegen weniger VRAM einzutauschen.',
+          '**Ein Ollama-Weg wurde nicht gefunden.** Idefics läuft über Transformers. Andere Laufzeitumgebungen haben eigene Unterstützung: Die [Liste unterstützter Modelle von vLLM](https://docs.vllm.ai/en/latest/models/supported_models/) nennt `Idefics3ForConditionalGeneration`, und [mistral.rs](https://github.com/EricLBuehler/mistral.rs) hat Beispiele für Idefics 2 und Idefics 3. Siehe die FAQ.',
+          '**Einstellungen zur Bildauflösung verändern den Speicherbedarf.** Die Idefics3-Karte beschreibt die Einstellung `size={"longest_edge": N*364}`, und die Idefics2-Karte beschreibt das Abschalten der Bildaufteilung als Weg, den Speicherbedarf zu senken.',
         ],
       },
       vramGuidance: {
         id: 'vram-guidance',
         title: 'VRAM- und Hardwareanforderungen',
         content: [
-          'Idefics2 und Idefics3 sind deutlich schwerer als vergleichbar große LLaVA- oder MiniCPM-V-Checkpoints, größtenteils aufgrund der Art, wie sie die Bildauflösung verarbeiten. Diese Zahlen stammen direkt aus Idefics2s eigener Modellkarte, die seinen VRAM-Bereich ausdrücklich dokumentiert; für Idefics3 (gleiche 8B-Parameterzahl und Vision-Encoder) wird ein ähnlicher Wert erwartet, obwohl PromptQuorum keine ebenso detaillierte veröffentlichte VRAM-Tabelle speziell für Idefics3 fand.',
+          'Die Idefics2-Modellkarte nennt den auf einer H100 gemessenen Spitzen-GPU-Speicher. PromptQuorum fand auf der Idefics3-Karte keine vergleichbare Tabelle; Idefics3 hat ebenfalls 8B Parameter, die Werte können aber abweichen.',
         ],
         columns: ['Konfiguration', 'Ca. VRAM', 'Hinweise'],
         rows: [
-          { 'Konfiguration': 'Float16 + Flash-Attention', 'Ca. VRAM': '~18-20 GB', 'Hinweise': 'Auf Idefics2s Modellkarte als Standardkonfiguration dokumentiert' },
-          { 'Konfiguration': 'Ohne Optimierungen', 'Ca. VRAM': 'Bis zu ~55 GB Spitzenwert', 'Hinweise': 'Obergrenze auf Idefics2s Modellkarte für unoptimierte Inferenz' },
-          { 'Konfiguration': 'Aggressive Quantisierung', 'Ca. VRAM': '~6-7 GB', 'Hinweise': 'Untergrenze auf Idefics2s Modellkarte dokumentiert; erwarten Sie einen Genauigkeitskompromiss' },
-          { 'Konfiguration': 'LLaVA 7B (zum Vergleich)', 'Ca. VRAM': '~6-8 GB', 'Hinweise': 'Siehe PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review)' },
+          { 'Konfiguration': 'float16 + FlashAttention-2', 'Ca. VRAM': '18,1 / 21,0 GB', 'Hinweise': 'Ohne / mit Bildaufteilung (Idefics2-Karte)' },
+          { 'Konfiguration': 'float32, ohne FlashAttention-2', 'Ca. VRAM': 'Bis 54,9 GB', 'Hinweise': 'Mit Bildaufteilung (Idefics2-Karte)' },
+          { 'Konfiguration': '4-Bit (bitsandbytes) + FA2', 'Ca. VRAM': '6,0 / 8,9 GB', 'Hinweise': 'Ohne / mit Bildaufteilung (Idefics2-Karte)' },
+          { 'Konfiguration': 'LLaVA-1.5-7B, 4-Bit (Vergleich)', 'Ca. VRAM': 'Unter 8 GB', 'Hinweise': 'LLaVA-README; siehe [LLaVA-Rezension](/de/power-local-llm/llava-review)' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'PromptQuorum hat für diesen Artikel keine eigenen Hardware-Benchmarks durchgeführt; diese Zahlen stammen aus Idefics2s veröffentlichter Modellkarte. Idefics ist bei vergleichbaren Fähigkeitsstufen tatsächlich schwerer als LLaVA 7B oder MiniCPM-V — seien Sie ehrlich zu sich selbst über verfügbares VRAM, bevor Sie es für eine ressourcenbeschränkte Bereitstellung wählen.',
+            text: 'PromptQuorum hat für diese Seite keine Hardware-Benchmarks durchgeführt. Die Idefics-Zeilen stammen aus der Idefics2-Modellkarte (H100, Spitzen-GPU-Speicher), die LLaVA-Zeile aus dessen README mit 4-Bit-Quantisierung; die Zeilen sind daher nicht direkt vergleichbar. Der [Aufgabenleitfaden](https://huggingface.co/docs/transformers/main/en/tasks/idefics) von Transformers nennt für den in den Beispielen genutzten 9B-Checkpoint mindestens 20 GB GPU-Speicher ohne Quantisierung.',
           },
         ],
       },
@@ -598,10 +656,11 @@ print(generated_text[0])`,
           'Idefics3 ist ein leistungsfähiges offenes Vision-Language-Modell, aber die falsche Wahl für folgende Situationen:',
         ],
         items: [
-          '**Ressourcenbeschränkte lokale Setups.** Mit etwa 18-20 GB VRAM in seiner Standard-Float16-Konfiguration benötigen Idefics2/3 deutlich mehr GPU-Speicher als LLaVA 7B (~6-8 GB) oder MiniCPM-V (~5,5 GB). Wenn Ihr Hardwarebudget eine einzelne Consumer-GPU mit 8 GB VRAM oder weniger ist, ist Idefics ohne aggressive Quantisierung und einen akzeptierten Genauigkeitskompromiss keine realistische Option.',
-          '**Echtzeit- oder latenzarme Anwendungen.** Ein Vision-Language-Modell mit 8B Parametern, das mehrere Bild-Unterausschnitte pro Eingabe verarbeitet, ist nicht für die schnellstmögliche Reaktionszeit gebaut. Wenn Latenz Priorität hat, reagiert ein kleineres Modell wie Moondream (1,8B) schneller, bei reduzierter Fähigkeit.',
-          '**Ein direkter Ollama- oder llama.cpp-Workflow.** Idefics ist derzeit nicht in Ollamas Bibliothek verpackt, und die GGUF-Konvertierung hat offene, ungelöste Kompatibilitätsprobleme, die auf Ollamas eigenem GitHub verfolgt werden. Wenn Ihr Workflow speziell auf Ollama basiert, siehe PromptQuorums [Ollama-Vision-Modelle-Leitfaden](/de/power-local-llm/ollama-vision-models-review) für Modelle, die heute tatsächlich abrufbar sind.',
-          '**Die Annahme einer einzigen, einheitlichen Lizenz über alle Versionen hinweg.** "Idefics" als ein Produkt mit einer Lizenz zu behandeln, ist ein Fehler — überprüfen Sie, welche Generation Sie bereitstellen, und lesen Sie die spezifischen Lizenzbedingungen dieses Modells, insbesondere für Idefics3s Verpflichtungen aus der Llama-3.1-Community-Lizenz bei großem Maßstab.',
+          '**Knappe GPU-Budgets.** Die Idefics2-Karte nennt 18-21 GB Spitze in float16 und 6-9 GB mit 4-Bit-Quantisierung. Die README von LLaVA nennt unter 8 GB für LLaVA-1.5-7B in 4-Bit, und die SmolVLM-Karte nennt 5,02 GB minimalen GPU-RAM für SmolVLM. Auf einer GPU mit 8 GB oder weniger braucht Idefics 4-Bit-Quantisierung und verliert dabei eventuell etwas Genauigkeit.',
+          '**Anwendungen mit niedriger Latenz.** PromptQuorum fand auf den Idefics-Karten keine Latenzangaben. Ein Modell, das jedes Bild in mehrere Teilbilder zerlegt, leistet pro Bild mehr Rechenarbeit, und kleinere Modelle brauchen weniger Speicher (die SmolVLM-Karte nennt 3,87 GB für moondream2 und 5,02 GB für SmolVLM).',
+          '**Ein Ollama- oder llama.cpp-Workflow.** PromptQuorum fand keine Idefics-Seite in der Ollama-Bibliothek, und die Ollama-Issues #2183 und #3677 sind offene Feature-Anfragen. Die Multimodal-Dokumentation von llama.cpp nennt SmolVLM, nicht Idefics. Für Modelle, die Sie heute ziehen können, siehe PromptQuorums [Leitfaden zu Ollama-Vision-Modellen](/de/power-local-llm/ollama-vision-models-review).',
+          '**Eine einheitliche Lizenz für alle Versionen anzunehmen.** Prüfen Sie, welche Generation Sie einsetzen, und lesen Sie deren Modellkarte, besonders die Llama-3.1-Lizenzbedingungen hinter Idefics3.',
+          '**Prompts in anderen Sprachen.** Die Modellkarten von Idefics2 und Idefics3 nennen Englisch als Sprache („Language(s) (NLP): en“). Zu anderen Sprachen machen die Karten keine Aussage; testen Sie daher Ihre eigene Sprache und Ihre Dokumente, bevor Sie sich darauf verlassen.',
         ],
       },
       alternatives: {
@@ -612,22 +671,27 @@ print(generated_text[0])`,
         rows: [
           {
             'Tool': '[LLaVA](/de/power-local-llm/llava-review)',
-            'Am besten geeignet': 'Breitere Tool-Unterstützung, einschließlich Ollama- und llama.cpp-Verpackung; geringerer VRAM-Bedarf bei 7B',
+            'Am besten geeignet': 'Breitere Tool-Unterstützung, auch Ollama- und llama.cpp-Paketierung; laut README unter 8 GB bei 4-Bit für 7B',
             'Lizenz': 'Apache-2.0 (Code); basismodellabhängig für Checkpoints',
           },
           {
             'Tool': '[Ollamas Vision-Modelle](/de/power-local-llm/ollama-vision-models-review)',
-            'Am besten geeignet': 'Einfachstes lokales Setup über `ollama pull`/`ollama run`; Idefics ist zum Zeitpunkt dieser Rezension nicht darunter',
+            'Am besten geeignet': 'Einfachste lokale Einrichtung per `ollama pull`/`ollama run`; dort am 22. Dezember 2026 keine Idefics-Seite gefunden',
             'Lizenz': 'Je nach Modell unterschiedlich',
           },
           {
-            'Tool': 'MLC Chat',
-            'Am besten geeignet': 'Plattformübergreifende On-Device-Bereitstellung; zum Zeitpunkt dieser Rezension hauptsächlich textfokussiert — aktuelle Vision-Unterstützung vor Verlass darauf überprüfen',
+            'Tool': '[SmolVLM](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct)',
+            'Am besten geeignet': 'Kleineres HuggingFace-Modell auf Basis von Idefics3 (laut Karte); in der llama.cpp-Dokumentation aufgeführt',
+            'Lizenz': 'Apache-2.0',
+          },
+          {
+            'Tool': '[MLC Chat](/de/power-local-llm/mlc-chat-review)',
+            'Am besten geeignet': 'Chat-App auf dem Gerät; laut PromptQuorum-Rezension keine offizielle Bildunterstützung',
             'Lizenz': 'Apache-2.0',
           },
           {
             'Tool': 'Cloud-VLM-APIs (GPT-4o, Claude, Gemini Vision)',
-            'Am besten geeignet': 'Oft leistungsfähigere Multimodal-Fähigkeit als lokale Modelle dieser Größe; keine lokale Hardware oder Einrichtung nötig, aber Prompts und Bilder gehen an den Anbieter',
+            'Am besten geeignet': 'Keine lokale Einrichtung nötig; Prompts und Bilder gehen an den Anbieter',
             'Lizenz': 'Proprietär (kostenpflichtige API)',
           },
         ],
@@ -642,23 +706,31 @@ print(generated_text[0])`,
           },
           {
             q: 'Welche Version von Idefics sollte ich verwenden — Idefics, Idefics2 oder Idefics3?',
-            a: 'Idefics3 für die meisten Aufgaben heute — es hat das stärkste OCR und Dokumentenverständnis der drei. Idefics2 bleibt relevant, wenn Sie speziell einen vollständig Apache-2.0-lizenzierten Stack ohne von Llama abgeleitete Lizenzbedingungen benötigen. Das ursprüngliche Idefics ist weitgehend überholt und trägt eine reine Forschungslizenzbeschränkung.',
+            a: 'Idefics3 für die meisten Aufgaben: Seine Modellkarte nennt höhere Dokument- und OCR-Werte als Idefics2. Idefics2, wenn Sie ein Mistral-7B-v0.1-Backbone ohne Llama-3.1-Bedingungen möchten. Das ursprüngliche Idefics ist das älteste, und seine Karte verweist für die LLaMA(1)-Gewichte auf eine nicht kommerzielle Forschungslizenz.',
           },
           {
             q: 'Ist Idefics vollständig quelloffen und kostenlos für kommerzielle Nutzung?',
-            a: 'Das hängt von der Generation ab. Idefics2 ist vollständig Apache-2.0. Idefics3s Repository ist als Apache-2.0 gekennzeichnet, doch seine Llama-3.1-8B-Instruct-Basis trägt die Bedingungen von Metas Llama-3.1-Community-Lizenz, einschließlich Verpflichtungen ab 700 Millionen monatlichen aktiven Nutzern. Das ursprüngliche Idefics hat eine reine Forschungsbeschränkung ohne kommerzielle Nutzung von seiner LLaMA(1)-Basis.',
+            a: 'Laut den Modellkarten hängt es von der Generation ab. Die Idefics2-Karte nennt Apache-2.0. Die Idefics3-Karte nennt Apache 2.0, und das Backbone Llama-3.1-8B-Instruct unterliegt Metas Llama 3.1 Community License mit einer Lizenzanfrage-Klausel oberhalb von 700 Millionen monatlich aktiven Nutzern. Die Karte des ursprünglichen Idefics verweist für die LLaMA(1)-Gewichte auf eine nicht kommerzielle Forschungslizenz.',
           },
           {
             q: 'Wie viel VRAM benötigt Idefics?',
-            a: 'Idefics2 (und wahrscheinlich Idefics3, bei gleicher 8B-Parameterzahl und gleichem Vision-Encoder) benötigt etwa 18-20 GB VRAM in der auf Idefics2s Modellkarte dokumentierten Standard-Float16-mit-Flash-Attention-Konfiguration, oder nur 6-7 GB mit aggressiver Quantisierung und einem Genauigkeitskompromiss. Das ist deutlich schwerer als LLaVA 7B oder MiniCPM-V.',
+            a: 'Die Idefics2-Modellkarte nennt 18,1 GB Spitzen-GPU-Speicher in float16 mit FlashAttention-2 (21,0 GB mit Bildaufteilung) und 6,0-8,9 GB mit 4-Bit-bitsandbytes-Quantisierung, gemessen auf einer H100. PromptQuorum fand auf der Idefics3-Karte keine solche Tabelle. Die README von LLaVA nennt unter 8 GB für LLaVA-1.5-7B in 4-Bit.',
           },
           {
             q: 'Kann ich Idefics über Ollama ausführen?',
-            a: 'Zum Zeitpunkt dieser Rezension nicht. Idefics ist derzeit nicht in Ollamas Modellbibliothek verpackt, und die GGUF-Konvertierung hat offene Kompatibilitätsprobleme, die auf Ollamas eigenem GitHub-Repository verfolgt werden. Idefics läuft stattdessen über Hugging Face Transformers.',
+            a: 'PromptQuorum fand am 22. Dezember 2026 keine Idefics-Seite in der Ollama-Bibliothek, und die Ollama-Issues #2183 (ursprüngliches Idefics) und #3677 (Idefics2) sind offene Feature-Anfragen. Idefics läuft über Hugging Face Transformers; andere Laufzeitumgebungen stehen in der nächsten Frage.',
           },
           {
             q: 'Basiert Idefics auf DeepMinds Flamingo?',
-            a: 'Idefics wird auf seiner eigenen Modellkarte ausdrücklich als "eine offen zugängliche Nachbildung von Flamingo, einem von DeepMind entwickelten proprietären Vision-Language-Modell" beschrieben. Idefics2 und Idefics3 sind unabhängig architektierte Nachfolger desselben HuggingFace-M4-Teams.',
+            a: 'Ja, laut der Modellkarte des ursprünglichen Idefics, die es als offen zugängliche Reproduktion von Flamingo beschreibt, einem geschlossenen visuellen Sprachmodell von Deepmind. Idefics2 und Idefics3 sind spätere Modelle desselben HuggingFace-M4-Teams.',
+          },
+          {
+            q: 'Kann ich Idefics3 außerhalb von Transformers ausführen?',
+            a: 'Teilweise. Die Liste unterstützter Modelle von vLLM nennt Idefics3ForConditionalGeneration mit HuggingFaceM4/Idefics3-8B-Llama3, und das Projekt mistral.rs hat Beispiele für Idefics 2 und Idefics 3. Die Multimodal-Dokumentation von llama.cpp nennt SmolVLM und SmolVLM2, nicht Idefics. PromptQuorum hat keine dieser Wege ausgeführt.',
+          },
+          {
+            q: 'Gibt es ein neueres HuggingFace-Modell als Idefics3?',
+            a: 'HuggingFace veröffentlichte später SmolVLM und SmolVLM2. Die SmolVLM-Karte sagt, die Architektur basiere auf Idefics3, und die Checkpoints stünden unter Apache 2.0. PromptQuorum fand keine Aussage, dass SmolVLM Idefics ersetzt.',
           },
         ],
       },
@@ -666,18 +738,24 @@ print(generated_text[0])`,
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Idefics ist eine tatsächlich nützliche Familie offener Vision-Language-Modelle, und Idefics3 hält sich speziell gut für dokumentenlastige OCR- und Multi-Bild-Denkaufgaben, bei denen sein VRAM-Bedarf von etwa 18-20 GB erschwinglich ist. Es ist jedoch kein direkter Ersatz für leichtere lokale Vision-Modelle: Es benötigt deutlich mehr GPU-Speicher als LLaVA 7B oder MiniCPM-V, hat zum Zeitpunkt dieser Rezension keine Ollama- oder llama.cpp-Verpackung, und seine Lizenzsituation unterscheidet sich tatsächlich je nach Generation — Idefics2s sauberer Apache-2.0-Stack ist rechtlich eine andere Ausgangslage als Idefics3s Verpflichtungen aus der Llama-3.1-Community-Lizenz. Wählen Sie Idefics3 für Dokumentenverständnis und OCR-Qualität, wenn Sie den GPU-Speicher dafür haben; wählen Sie speziell Idefics2, wenn ein reiner Apache-2.0-Stack wichtig ist; und wählen Sie LLaVA, über PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review), oder eines der Modelle im [Ollama-Vision-Modelle-Leitfaden](/de/power-local-llm/ollama-vision-models-review), für leichtere lokale Hardware oder Ollama-basierte Workflows.',
+          'Laut seiner Modellkarte ist Idefics3 die neueste Idefics-Generation, mit höheren Dokument- und OCR-Werten als Idefics2, und passt zu dokumentlastiger Arbeit, wenn GPU-Speicher vorhanden ist: Die Idefics2-Karte nennt 18-21 GB in float16 und 6-9 GB mit 4-Bit-Quantisierung. Das Idefics3-Repository zeigt seit September 2024 kein Modell-Update und nur eine Bearbeitung der Modellkarte am 2. Dezember 2024. Die Lizenzen unterscheiden sich je Generation: Idefics2 nennt Apache-2.0, Idefics3 kommt mit Metas Llama-3.1-Bedingungen. Wählen Sie Idefics3 für Dokumentverständnis, wenn Speicher und Lizenzbedingungen passen; Idefics2, wenn Sie ein Mistral-Backbone möchten; SmolVLM für einen kleineren Speicherbedarf; und für Ollama-basierte Workflows PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review) oder den [Leitfaden zu Ollama-Vision-Modellen](/de/power-local-llm/ollama-vision-models-review).',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Idefics-80B-Modellkarte](https://huggingface.co/HuggingFaceM4/idefics-80b) — Flamingo-Nachbildungsaussage, Lizenzstruktur, Modellgrößen.',
-          '[Idefics2-8b-Modellkarte](https://huggingface.co/HuggingFaceM4/idefics2-8b) — Basismodelle, Apache-2.0-Lizenz, dokumentierter VRAM-Bereich.',
-          '[Idefics3-8B-Llama3-Modellkarte](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — Basismodell, Lizenz-Tag, Veröffentlichungsdetails.',
-          '[Idefics3-Transformers-Dokumentation](https://huggingface.co/docs/transformers/en/model_doc/idefics3) — Nutzungsbeispiel, minimale Transformers-Version.',
-          '[Meta-Llama-3.1-Community-Lizenz](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — Lizenzbedingungen, die von Idefics3s Sprachbasis geerbt werden.',
-          '[Ollama-GitHub-Issue #2183](https://github.com/ollama/ollama/issues/2183) und [Issue #3677](https://github.com/ollama/ollama/issues/3677) — offene Feature-Anfragen, die bestätigen, dass Idefics derzeit nicht in Ollamas Bibliothek verpackt ist.',
+          '[Modellkarte Idefics-80B](https://huggingface.co/HuggingFaceM4/idefics-80b) — Aussage zur Flamingo-Reproduktion, Lizenzstruktur, Modellgrößen.',
+          '[Modellkarte Idefics2-8b](https://huggingface.co/HuggingFaceM4/idefics2-8b) — Ausgangsmodelle, Apache-2.0-Tag, Aussage zu 10x kleiner, gemessener Spitzen-GPU-Speicher.',
+          '[Modellkarte Idefics3-8B-Llama3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — Ausgangsmodelle, Apache-2.0-Aussage, Benchmark-Tabelle, Sprachfeld, Transformers-Version.',
+          '[Technischer Bericht zu Idefics3 auf arXiv](https://arxiv.org/abs/2408.12637) — Einreichungsdatum 22. August 2024.',
+          '[Transformers-Dokumentation zu Idefics3](https://huggingface.co/docs/transformers/en/model_doc/idefics3) — aktuelles Nutzungsbeispiel.',
+          '[Transformers-Aufgabenleitfaden zu Idefics](https://huggingface.co/docs/transformers/main/en/tasks/idefics) — mindestens 20 GB GPU-Speicher für den in den Beispielen genutzten 9B-Checkpoint.',
+          '[Meta Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) — Bedingungen für Llama-3.1-Materialien, einschließlich der Klausel zu 700 Millionen monatlich aktiven Nutzern.',
+          '[Ollama-GitHub-Issue #2183](https://github.com/ollama/ollama/issues/2183) und [Issue #3677](https://github.com/ollama/ollama/issues/3677) — offene Feature-Anfragen für Idefics und Idefics2.',
+          '[vLLM: unterstützte Modelle](https://docs.vllm.ai/en/latest/models/supported_models/) und [mistral.rs](https://github.com/EricLBuehler/mistral.rs) — Laufzeit-Unterstützung außerhalb von Transformers.',
+          '[Multimodal-Dokumentation von llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) — nennt SmolVLM, nicht Idefics.',
+          '[Modellkarte SmolVLM-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct) — auf Idefics3 basierende Architektur, Apache 2.0, Tabelle zum minimalen GPU-RAM.',
+          '[LLaVA-Repository](https://github.com/haotian-liu/LLaVA) — 4-Bit-Speicherangabe für LLaVA-1.5-7B.',
         ],
       },
       relatedReading: {
@@ -693,13 +771,13 @@ print(generated_text[0])`,
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Idefics-Test (2026): HuggingFace\'s offene Vision-Language-Modelle, ehrlich bewertet',
+      headline: 'Idefics-Rezension (2026): HuggingFaces offene Vision-Language-Modelle, verglichen anhand der Modellkarten',
       description:
-        'Idefics-Test 2026: HuggingFace\'s offene Vision-Language-Modellfamilie. Idefics vs Idefics2 vs Idefics3 ehrlich verglichen — Lizenznuancen, echte VRAM-Anforderungen und welche Version heute zu nutzen ist.',
+        'Idefics-Rezension: Idefics, Idefics2 und Idefics3 im Vergleich: Lizenzbedingungen, VRAM-Angaben der Modellkarten, Benchmarks und das spätere SmolVLM.',
       url: 'https://www.promptquorum.com/de/power-local-llm/idefics-review',
       inLanguage: 'de',
       datePublished: '2026-09-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-22',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -719,7 +797,7 @@ print(generated_text[0])`,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: 'Idefics-Test (2026)', item: 'https://www.promptquorum.com/de/power-local-llm/idefics-review' },
+        { '@type': 'ListItem', position: 3, name: 'Idefics-Rezension (2026)', item: 'https://www.promptquorum.com/de/power-local-llm/idefics-review' },
       ],
     },
   },
@@ -727,20 +805,20 @@ print(generated_text[0])`,
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/idefics-review-hero-fr.webp',
-    title: 'Avis sur Idefics: les modèles vision-langage ouverts de HuggingFace, évalués honnêtement',
-    seoTitle: 'Avis Idefics: Idefics vs Idefics2 vs Idefics3',
+    title: 'Avis sur Idefics : les modèles vision-langage ouverts de HuggingFace, comparés d\'après leurs fiches',
+    seoTitle: 'Avis sur Idefics : Idefics vs Idefics2 vs Idefics3',
     intro:
-      'Idefics est une famille de modèles vision-langage ouverts créée par l\'équipe M4 de HuggingFace, explicitement conçue comme une reproduction ouverte de Flamingo de DeepMind. La famille compte trois générations — l\'Idefics original, Idefics2 et Idefics3 — et elles ne sont pas interchangeables : elles utilisent des modèles de langage de base différents, des licences différentes en pratique, et des exigences matérielles très différentes. Cet avis couvre l\'histoire réelle, la version à utiliser réellement aujourd\'hui, des chiffres de VRAM honnêtes, et les cas où Idefics ne convient pas, notamment pour les configurations locales à ressources limitées. Pour un modèle vision-langage ouvert comparable avec une base d\'utilisateurs plus large, voir l\'[avis LLaVA](/fr/power-local-llm/llava-review) de PromptQuorum ; pour exécuter des modèles de vision spécifiquement via Ollama (Idefics n\'y est pas actuellement packagé), voir le [guide des modèles de vision Ollama](/fr/power-local-llm/ollama-vision-models-review).',
+      'Idefics est une famille de modèles vision-langage ouverts créée par l\'équipe M4 de HuggingFace, explicitement conçue comme une reproduction ouverte de Flamingo de DeepMind. La famille compte trois générations — l\'Idefics original, Idefics2 et Idefics3 — et elles ne sont pas interchangeables : elles utilisent des modèles de langage de base différents, des licences différentes en pratique, et des exigences matérielles très différentes. Cet avis couvre l\'histoire réelle, la version à utiliser réellement aujourd\'hui, les chiffres de VRAM des fiches de modèle, et les cas où Idefics ne convient pas, notamment pour les configurations locales à ressources limitées. Pour un modèle vision-langage ouvert comparable avec une prise en charge d\'outils plus large, voir l\'[avis LLaVA](/fr/power-local-llm/llava-review) de PromptQuorum ; pour exécuter des modèles de vision spécifiquement via Ollama (PromptQuorum n\'a trouvé aucune page Idefics dans la bibliothèque d\'Ollama le 22 décembre 2026), voir le [guide des modèles de vision Ollama](/fr/power-local-llm/ollama-vision-models-review).',
     metaDescription:
-      'Avis Idefics 2026 : la famille de modèles vision-langage ouverts de HuggingFace. Idefics vs Idefics2 vs Idefics3 comparés honnêtement — nuances de licence, exigences réelles en VRAM, et quelle version utiliser aujourd\'hui.',
+      'Avis Idefics : Idefics, Idefics2 et Idefics3 comparés sur les licences, la VRAM des fiches de modèle, les benchmarks et le modèle plus récent SmolVLM.',
     twitterDescription:
-      'Avis Idefics 2026 : la famille de modèles vision-langage ouverts de HuggingFace M4, une reproduction explicite de Flamingo de DeepMind. Idefics vs Idefics2 vs Idefics3 — nuances de licence, chiffres VRAM honnêtes, et lequel utiliser réellement.',
+      'Idefics, Idefics2 et Idefics3 comparés : licence de chaque génération, VRAM de la fiche d\'Idefics2, benchmarks publiés par les développeurs et place de SmolVLM.',
     audience:
-      'Développeurs et chercheurs évaluant des modèles vision-langage ouverts qui souhaitent une comparaison honnête des trois générations d\'Idefics, y compris les compromis de licence et de matériel, plutôt que des affirmations marketing.',
+      'Développeurs et chercheurs évaluant des modèles vision-langage ouverts qui souhaitent une comparaison des trois générations d\'Idefics fondée sur les fiches de modèle, y compris les compromis de licence et de matériel, plutôt que des affirmations marketing.',
     readTime: '11 min de lecture',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -754,30 +832,31 @@ print(generated_text[0])`,
       'idefics vs llava',
       'reproduction ouverte flamingo',
     ],
-    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'Flamingo'],
+    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'SmolVLM', 'Flamingo'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
     leadAnswerBlock:
-      '**Idefics est une famille de modèles vision-langage ouverts de l\'équipe M4 de HuggingFace, conçue comme une reproduction ouverte explicite de Flamingo de DeepMind.** Il existe trois générations : l\'Idefics original (9B/80B, 2023), Idefics2 (8B, avril 2024) et Idefics3 (8B, août 2024). Pour une utilisation réelle aujourd\'hui, Idefics3 est la recommandation actuelle pour la plupart des tâches — il améliore substantiellement l\'OCR, la compréhension de documents et le raisonnement visuel par rapport à Idefics2, lui-même "10 fois plus petit" que l\'Idefics original à performance comparable. La licence est nuancée : le socle Mistral-7B-v0.1 d\'Idefics2 maintient l\'ensemble de la pile sous Apache-2.0, tandis que le socle Llama-3.1-8B-Instruct d\'Idefics3 comporte, en plus de l\'étiquette Apache-2.0 du dépôt du modèle, les conditions de la licence communautaire Llama 3.1 de Meta. Idefics n\'est actuellement pas packagé dans la [bibliothèque d\'Ollama](https://ollama.com/library) — la conversion GGUF présente des problèmes de compatibilité ouverts au moment de cet avis. Pour un VLM ouvert comparable avec un support d\'outils plus large, voir l\'[avis LLaVA](/fr/power-local-llm/llava-review) de PromptQuorum.',
+      '**Idefics est la famille de modèles vision-langage ouverts de HuggingFace M4, une reproduction ouverte de Flamingo.** Idefics3 (août 2024) est la plus récente. Sa fiche indique Apache 2.0, avec les conditions Llama 3.1 pour le socle; celle d\'Idefics2 indique 18 à 21 Go de VRAM en float16.',
     quickAnswerTop: {
       en: {
         question: 'Qu\'est-ce qu\'Idefics et quelle version devrais-je réellement utiliser — Idefics, Idefics2 ou Idefics3 ?',
         answer:
-          'Idefics est la famille de modèles vision-langage ouverts de HuggingFace M4, conçue explicitement comme une reproduction ouverte de Flamingo de DeepMind. Utilisez Idefics3 (8B, sorti le 22 août 2024) pour la plupart des tâches aujourd\'hui — c\'est la génération actuelle avec le meilleur OCR, la meilleure compréhension de documents et le meilleur raisonnement visuel des trois. Idefics2 (8B, avril 2024) reste pertinent si une licence purement Apache-2.0 sans conditions dérivées de Llama compte pour votre cas d\'usage, car son socle est Mistral-7B-v0.1 plutôt que Llama 3.1. L\'Idefics original (9B/80B, 2023) est largement dépassé — il est 10 fois plus volumineux qu\'Idefics2 à performance comparable et porte une restriction de licence réservée à la recherche héritée de la publication originale de LLaMA. Aucun des trois n\'est actuellement packagé dans la bibliothèque d\'Ollama.',
+          'Idefics est la famille de modèles vision-langage ouverts de l\'équipe HuggingFace M4; la fiche du premier Idefics la décrit comme une reproduction en accès ouvert de Flamingo, un modèle visuel de langage fermé développé par Deepmind. Pour la plupart des tâches, Idefics3 (8B, août 2024) est la plus récente des trois générations, et sa fiche indique des scores DocVQA et MathVista supérieurs à ceux d\'Idefics2. Idefics2 (8B, avril 2024) convient si vous voulez un socle Mistral-7B-v0.1 sans conditions Llama 3.1. Le premier Idefics (9B/80B, 2023) est la plus ancienne; sa fiche renvoie, pour les poids LLaMA(1), à une licence de recherche non commerciale. PromptQuorum n\'a trouvé aucune page Idefics dans la bibliothèque d\'Ollama le 22 décembre 2026.',
         bullets: [
-          'Trois générations existent : Idefics (2023, 9B/80B), Idefics2 (avril 2024, 8B), Idefics3 (août 2024, 8B) — vérifiées sur leurs fiches de modèle HuggingFace respectives.',
-          'Idefics3 est la recommandation actuelle pour la plupart des tâches : meilleur OCR et compréhension de documents des trois.',
-          'Nuance de licence : Idefics2 (socle Mistral-7B) est entièrement Apache-2.0 ; Idefics3 (socle Llama-3.1-8B-Instruct) porte les conditions de la licence communautaire Llama 3.1 de Meta en plus de l\'étiquette Apache-2.0 du dépôt.',
-          'L\'Idefics original porte une restriction de licence réservée à la recherche issue de son socle LLaMA(1) et est largement dépassé.',
-          'VRAM : Idefics2/3 nécessitent environ 18 à 20 Go en float16 avec flash-attention, ou aussi peu que 6 à 7 Go avec une quantification agressive — plus lourd que LLaVA 7B ou MiniCPM-V.',
-          'Idefics n\'est actuellement pas packagé dans la bibliothèque d\'Ollama ; des tickets GitHub ouverts suivent les difficultés de conversion GGUF.',
+          'Trois générations existent : Idefics (2023, 9B/80B), Idefics2 (avril 2024, 8B) et Idefics3 (août 2024, 8B), selon leurs fiches de modèle HuggingFace, lues le 22 décembre 2026.',
+          'Idefics3 est la plus récente; sa fiche indique 87,7 sur DocVQA contre 74,0 pour Idefics2 (scores publiés par les développeurs).',
+          'Licence : la fiche d\'Idefics2 indique Apache-2.0 (socle Mistral-7B-v0.1); celle d\'Idefics3 indique Apache 2.0 pour les checkpoints, et son socle Llama-3.1-8B-Instruct relève des conditions de licence Llama 3.1 de Meta.',
+          'La fiche du premier Idefics renvoie, pour les poids LLaMA(1), à une licence de recherche non commerciale; son étiquette de licence HuggingFace est « other ».',
+          'VRAM : la fiche d\'Idefics2 indique un pic de 18,1 à 21,0 Go de mémoire GPU en float16 avec FlashAttention-2 et de 6,0 à 8,9 Go avec une quantification 4 bits (mesures sur H100).',
+          'PromptQuorum n\'a trouvé aucune page Idefics dans la bibliothèque d\'Ollama; les issues Ollama #2183 et #3677 sont des demandes de fonctionnalité ouvertes.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
       { label: 'Réponse rapide', anchor: 'quick-answer' },
       { label: 'Histoire : HuggingFace M4 et la reproduction de Flamingo', anchor: 'history' },
       { label: 'Idefics vs Idefics2 vs Idefics3 : ce qui a vraiment changé', anchor: 'versions' },
+      { label: 'Benchmarks : Idefics3 contre Idefics2 (publiés par les développeurs)', anchor: 'benchmarks' },
       { label: 'Nuance de licence : ce n\'est pas simplement Apache-2.0', anchor: 'license' },
       { label: 'Exemple d\'utilisation réel : bibliothèque Transformers', anchor: 'usage-example' },
       { label: 'Exigences en VRAM et matériel', anchor: 'vram-guidance' },
@@ -796,7 +875,7 @@ print(generated_text[0])`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Idefics est la reproduction ouverte de Flamingo de DeepMind par HuggingFace M4, désormais dans sa troisième génération (Idefics3, 8B, août 2024), avec des licences et des besoins en VRAM sensiblement différents selon ses trois versions, et n\'est actuellement pas packagé dans la bibliothèque de modèles d\'Ollama.',
+            text: 'Idefics est la reproduction ouverte de Flamingo (DeepMind) par l\'équipe HuggingFace M4; sa génération la plus récente est Idefics3 (8B, août 2024), et les licences comme la VRAM diffèrent entre les trois générations.',
           },
           {
             type: 'plain-terms',
@@ -805,20 +884,20 @@ print(generated_text[0])`,
         ],
         items: [
           'Trois générations existent : Idefics (2023), Idefics2 (avril 2024), Idefics3 (août 2024) — chacune un modèle distinct, pas une simple mise à jour.',
-          'Idefics3 est la recommandation actuelle pour la plupart des tâches ; il améliore substantiellement l\'OCR et la compréhension de documents par rapport à Idefics2.',
-          'La licence est nuancée selon les générations : l\'Idefics original a une restriction réservée à la recherche ; Idefics2 est entièrement Apache-2.0 (socle Mistral-7B) ; Idefics3 porte les conditions de la licence communautaire Llama 3.1 en plus de son étiquette Apache-2.0 (socle Llama-3.1-8B-Instruct).',
-          'VRAM : environ 18-20 Go en float16 pour Idefics2/3, ou 6-7 Go avec une quantification agressive — plus lourd que LLaVA 7B ou MiniCPM-V.',
-          'Non packagé dans la bibliothèque d\'Ollama au moment de cet avis ; des tickets GitHub ouverts suivent les difficultés de conversion GGUF.',
+          'Idefics3 est la génération la plus récente; sa fiche indique des scores OCR et documents supérieurs à ceux d\'Idefics2 (publiés par les développeurs, voir la section benchmarks).',
+          'La licence varie selon la génération : la fiche du premier Idefics renvoie à une licence de recherche non commerciale pour les poids LLaMA(1); celle d\'Idefics2 indique Apache-2.0; celle d\'Idefics3 indique Apache 2.0, et son socle Llama-3.1-8B-Instruct relève des conditions Llama 3.1.',
+          'VRAM : la fiche d\'Idefics2 indique 18 à 21 Go en float16 et 6 à 9 Go avec une quantification 4 bits; le README de LLaVA indique moins de 8 Go pour LLaVA-1.5-7B en 4 bits.',
+          'PromptQuorum n\'a trouvé aucune page Idefics dans la bibliothèque d\'Ollama; les issues Ollama #2183 et #3677 sont des demandes de fonctionnalité ouvertes. SmolVLM, un modèle HuggingFace plus récent basé sur Idefics3, figure dans la documentation de llama.cpp.',
           'Le mieux adapté : tâches OCR intensives en documents et raisonnement multi-images avec suffisamment de mémoire GPU, pas les configurations locales à ressources limitées ou en temps réel.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: "Avertissement, projet possiblement inactif : le dépôt Idefics3 (le plus récent de la famille) a été mis à jour pour la dernière fois le 2 décembre 2024 (modification de la fiche du modèle). Le projet n'est peut-être plus maintenu ; vérifiez l'état actuel sur les fiches de modèle HuggingFace avant de vous y fier.",
+            text: "Avertissement projet possiblement abandonné : le dépôt d'Idefics3 (le modèle Idefics le plus récent) affiche sa dernière modification au 2 décembre 2024, une édition de la fiche du modèle; ses fichiers de modèle datent de septembre 2024 ou avant. Le projet n'est peut-être plus maintenu, et les travaux plus récents de HuggingFace sont la série SmolVLM. Consultez les fiches de modèle avant de vous y fier.",
           },
           {
             type: 'note',
-            text: 'PromptQuorum a vérifié ces faits directement sur les fiches de modèle HuggingFace d\'idefics-80b, idefics2-8b et Idefics3-8B-Llama3, ainsi que sur la bibliothèque d\'Ollama et son suivi de tickets GitHub — voir la section Sources pour les liens exacts.',
+            text: 'PromptQuorum a lu le 22 décembre 2026 les fiches de modèle HuggingFace d\'idefics-80b, d\'idefics2-8b et d\'Idefics3-8B-Llama3, la documentation de Transformers et le suivi des issues d\'Ollama. PromptQuorum n\'a mené aucun benchmark propre; les liens exacts figurent dans la section Sources.',
           },
         ],
       },
@@ -826,15 +905,15 @@ print(generated_text[0])`,
         id: 'history',
         title: 'Histoire : HuggingFace M4 et la reproduction de Flamingo',
         content: [
-          '**La fiche de modèle de l\'[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) original indique explicitement qu\'il s\'agit d\'"une reproduction en accès ouvert de Flamingo, un modèle vision-langage propriétaire développé par DeepMind."** Il a été publié par l\'équipe M4 de HuggingFace en 2023 en deux tailles, 9B et 80B paramètres, combinant un encodeur visuel avec un socle de modèle de langage LLaMA(1).',
-          '**L\'Idefics original porte une licence mixte, pas une seule licence permissive.** Son encodeur visuel et les paramètres de connexion nouvellement entraînés sont publiés sous MIT, mais le socle de modèle de langage LLaMA(1) exige le respect de la licence originale de Meta, réservée à la recherche et non commerciale, pour LLaMA. Cela rend l\'Idefics original inadapté à un usage commercial dans la plupart des cas, indépendamment de l\'étiquette MIT sur certaines parties de la pile.',
-          '**Idefics2 (8B), sorti autour d\'avril 2024**, a remplacé le socle LLaMA(1) par [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) associé à un encodeur visuel [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384). Les deux modèles parents étant Apache-2.0, la [fiche de modèle](https://huggingface.co/HuggingFaceM4/idefics2-8b) d\'Idefics2 indique que le modèle complet est Apache-2.0 — résolvant le problème de licence de l\'Idefics original. HuggingFace crédite lui-même Idefics2 d\'égaler la performance d\'Idefics-80B pour une taille environ 10 fois plus petite, avec un OCR et une compréhension de documents nettement meilleurs.',
-          '**Idefics3 (8B), sorti le 22 août 2024**, a conservé l\'encodeur visuel SigLIP mais a changé le socle de langage pour [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). Sa propre [fiche de modèle](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) démontre une amélioration substantielle par rapport à Idefics2, en particulier pour la compréhension de documents, l\'OCR et le raisonnement visuel. Il a été intégré à Hugging Face Transformers dans la version 4.46.',
+          '**La fiche du premier [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) le décrit comme une reproduction en accès ouvert de Flamingo, un modèle visuel de langage fermé développé par Deepmind.** L\'équipe HuggingFace M4 l\'a publié en 2023 en deux tailles, 9B et 80B paramètres, en combinant un encodeur de vision avec un socle de langage LLaMA(1).',
+          '**Le premier Idefics a une licence mixte, selon sa fiche.** La fiche place l\'encodeur de vision CLIP et les poids supplémentaires sous MIT, et indique que les poids LLaMA(1) relèvent de la licence de recherche non commerciale de Meta, à demander directement à Meta. Quiconque envisage un usage commercial devrait lire la fiche et les conditions de Meta.',
+          '**Idefics2 (8B), avril 2024,** a remplacé le socle LLaMA(1) par [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) et l\'a associé à un encodeur de vision [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384). Sa [fiche](https://huggingface.co/HuggingFaceM4/idefics2-8b) indique Apache-2.0, comme pour les deux modèles parents, ce qui écarte la restriction LLaMA(1) du premier. La fiche décrit un net gain de performance par rapport à Idefics1 pour un modèle dix fois plus petit.',
+          '**Idefics3 (8B), août 2024,** a conservé l\'encodeur de vision SigLIP mais changé le socle de langage pour [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). Le [rapport technique](https://arxiv.org/abs/2408.12637) a été publié sur arXiv le 22 août 2024. Sa [fiche](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) indique des scores supérieurs à ceux d\'Idefics2 sur des benchmarks de documents, d\'OCR et de raisonnement (voir plus bas) et mentionne Transformers au-delà de la version 4.46.',
         ],
         faqs: [
           {
             q: 'Idefics est-il une reproduction de Flamingo de DeepMind ?',
-            a: 'Oui. La fiche de modèle de l\'Idefics original le décrit explicitement comme "une reproduction en accès ouvert de Flamingo, un modèle vision-langage propriétaire développé par DeepMind." Idefics2 et Idefics3 sont des générations ultérieures de HuggingFace M4, architecturées indépendamment mais issues de cette même filiation.',
+            a: 'Oui. La fiche du premier Idefics le décrit comme une reproduction en accès ouvert de Flamingo, un modèle visuel de langage fermé développé par Deepmind. Idefics2 et Idefics3 sont des modèles ultérieurs de l\'équipe HuggingFace M4; leurs fiches décrivent chacune leur propre architecture.',
           },
         ],
       },
@@ -842,7 +921,7 @@ print(generated_text[0])`,
         id: 'versions',
         title: 'Idefics vs Idefics2 vs Idefics3 : ce qui a vraiment changé',
         content: [
-          'Les trois générations sont des modèles distincts avec des architectures de base différentes — pas un seul modèle avec des mises à jour de version incrémentales. Voici ce qui diffère réellement, vérifié sur la fiche HuggingFace propre à chaque modèle.',
+          'Les trois générations sont des modèles distincts, avec des socles différents, et non un seul modèle mis à jour. Voici ce que disent les fiches de modèle HuggingFace, lues le 22 décembre 2026.',
         ],
         itemHeadings: true,
         columns: ['Version', 'Sortie', 'Socle', 'Remarques'],
@@ -851,36 +930,52 @@ print(generated_text[0])`,
             'Version': '[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) (9B/80B)',
             'Sortie': '2023',
             'Socle': 'LLaMA(1) + encodeur visuel maison',
-            'Remarques': 'Restriction de licence réservée à la recherche héritée de LLaMA(1) ; largement dépassé',
+            'Remarques': 'Licence de recherche non commerciale pour LLaMA(1); la plus ancienne',
           },
           {
             'Version': '[Idefics2](https://huggingface.co/HuggingFaceM4/idefics2-8b) (8B)',
             'Sortie': 'Avril 2024',
             'Socle': 'Mistral-7B-v0.1 + SigLIP',
-            'Remarques': 'Entièrement Apache-2.0 ; égale Idefics-80B pour une taille 10 fois plus petite',
+            'Remarques': 'Apache-2.0 selon la fiche; 10 fois plus petit qu\'Idefics1',
           },
           {
             'Version': '[Idefics3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) (8B)',
-            'Sortie': '22 août 2024',
+            'Sortie': 'Août 2024',
             'Socle': 'Llama-3.1-8B-Instruct + SigLIP',
-            'Remarques': 'Meilleur OCR/compréhension de documents des trois ; conditions de licence Llama 3.1 applicables',
+            'Remarques': 'DocVQA/MathVista supérieurs (fiche); conditions Llama 3.1',
           },
         ],
-        note: 'PromptQuorum n\'a trouvé aucun "Idefics4" publiquement confirmé au moment de cet avis. Idefics3 est la génération la plus récente et la recommandation actuelle pour la plupart des tâches.',
+        note: 'PromptQuorum n\'a trouvé aucun « Idefics4 » confirmé le 22 décembre 2026 : une recherche HuggingFace n\'a montré qu\'un dépôt d\'utilisateur sans lien portant ce nom, et Idefics3 est le dépôt le plus récent de la famille Idefics dans l\'organisation HuggingFaceM4. La série plus récente de HuggingFace est SmolVLM, citée dans le tableau des alternatives.',
+      },
+      benchmarks: {
+        id: 'benchmarks',
+        title: 'Idefics3 contre Idefics2 : benchmarks publiés par les développeurs',
+        content: [
+          'La fiche d\'Idefics3 indique, pour Idefics3-8B, des scores supérieurs à ceux d\'Idefics2-8B sur les cinq benchmarks de son résumé technique. Ces scores viennent des développeurs; PromptQuorum n\'a exécuté aucun de ces benchmarks.',
+        ],
+        columns: ['Benchmark', 'Idefics2-8B', 'Idefics3-8B'],
+        rows: [
+          { 'Benchmark': 'MMMU (val)', 'Idefics2-8B': '45,2', 'Idefics3-8B': '46,6' },
+          { 'Benchmark': 'MathVista (test)', 'Idefics2-8B': '52,2', 'Idefics3-8B': '58,4' },
+          { 'Benchmark': 'MMStar (val)', 'Idefics2-8B': '49,5', 'Idefics3-8B': '55,9' },
+          { 'Benchmark': 'DocVQA (test)', 'Idefics2-8B': '74,0', 'Idefics3-8B': '87,7' },
+          { 'Benchmark': 'TextVQA (val)', 'Idefics2-8B': '73,0', 'Idefics3-8B': '74,9' },
+        ],
+        note: 'Source : fiche du modèle Idefics3-8B-Llama3, lue le 22 décembre 2026. L\'écart le plus grand concerne DocVQA (87,7 contre 74,0).',
       },
       license: {
         id: 'license',
         title: 'Nuance de licence : ce n\'est pas simplement Apache-2.0',
         content: [
-          'Le répertoire de PromptQuorum étiquette la licence d\'Idefics comme "Apache 2.0" — c\'est exact pour le dépôt et le code du modèle, mais incomplet pour la situation de licence pratique, un peu comme la licence de code Apache-2.0 de LLaVA ne s\'étend pas automatiquement à chaque checkpoint de modèle de base.',
-          '**Idefics2 est le cas le plus clair :** à la fois son socle de langage Mistral-7B-v0.1 et son encodeur visuel SigLIP sont Apache-2.0, donc l\'ensemble de la pile du modèle est réellement Apache-2.0, sans conditions supplémentaires.',
-          '**Idefics3 est plus nuancé.** Son propre dépôt HuggingFace est étiqueté Apache-2.0, mais son socle de langage, Meta-Llama-3.1-8B-Instruct, est publié sous la licence communautaire Llama 3.1 de Meta — qui inclut une politique d\'usage acceptable et une clause exigeant une licence distincte de Meta si un produit en aval dépasse 700 millions d\'utilisateurs actifs mensuels. Quiconque déploie Idefics3 commercialement à grande échelle devrait lire directement les conditions de licence Llama 3.1 de Meta, pas seulement l\'étiquette Apache-2.0 du dépôt Idefics3.',
-          '**L\'Idefics original est le plus restrictif.** Son socle LLaMA(1) porte la licence originale de Meta, réservée à la recherche et non commerciale, ce qui rend l\'usage commercial du modèle complet 9B/80B juridiquement incertain au mieux et impossible au pire — même si l\'encodeur visuel et les poids de connexion sont sous licence MIT séparée.',
+          'La fiche d\'annuaire de PromptQuorum pour Idefics indique « Apache 2.0 » et pointe vers le dépôt d\'Idefics3, dont la fiche dit que les checkpoints sont publiés sous Apache 2.0. La situation de licence varie en pratique selon la génération.',
+          '**Idefics2 est le cas le plus simple:** sa fiche indique Apache-2.0, et ses deux modèles parents, le socle de langage Mistral-7B-v0.1 et l\'encodeur de vision SigLIP, sont aussi sous Apache-2.0.',
+          '**Idefics3 ajoute une couche.** Sa fiche dit que les checkpoints sont publiés sous Apache 2.0 et cite Meta-Llama-3.1-8B-Instruct comme modèle parent. La [Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) de Meta couvre les contenus Llama 3.1; elle comprend une politique d\'utilisation acceptable ; si, à la date de sortie de Llama 3.1, les utilisateurs actifs mensuels des produits ou services du licencié (ou de ses sociétés affiliées) dépassaient 700 millions le mois civil précédent, il doit demander une licence à Meta ; les dérivés distribués sont soumis à des conditions d\'attribution et de nommage (voir le texte de la licence). Quiconque déploie Idefics3 commercialement devrait lire la licence de Meta et la fiche du modèle, et demander un avis juridique si nécessaire.',
+          '**Le premier Idefics est le plus restrictif.** Sa fiche dit que les poids LLaMA(1) relèvent d\'une licence non commerciale axée sur la recherche, à demander à Meta, tandis que l\'encodeur de vision CLIP et les poids supplémentaires sont sous MIT. L\'étiquette de licence HuggingFace du dépôt est « other ». Lisez la fiche avant tout projet commercial.',
         ],
         faqs: [
           {
             q: 'Idefics est-il gratuit pour un usage commercial ?',
-            a: 'Cela dépend de la génération. Idefics2 est entièrement Apache-2.0 sans restriction supplémentaire. Le dépôt d\'Idefics3 est Apache-2.0, mais son socle Llama-3.1-8B-Instruct porte les conditions de la licence communautaire Llama 3.1 de Meta, y compris une obligation de licence distincte au-delà de 700 millions d\'utilisateurs actifs mensuels. L\'Idefics original porte une restriction réservée à la recherche, non commerciale, issue de son socle LLaMA(1).',
+            a: 'Cela dépend de la génération, selon les fiches de modèle. Celle d\'Idefics2 indique Apache-2.0. Celle d\'Idefics3 indique Apache 2.0, et son socle Llama-3.1-8B-Instruct relève de la Llama 3.1 Community License de Meta, qui prévoit une demande de licence au-delà de 700 millions d\'utilisateurs actifs mensuels. La fiche du premier Idefics renvoie, pour les poids LLaMA(1), à une licence de recherche non commerciale.',
           },
         ],
       },
@@ -888,22 +983,24 @@ print(generated_text[0])`,
         id: 'usage-example',
         title: 'Exemple d\'utilisation réel : bibliothèque Transformers',
         content: [
-          'Idefics3 s\'utilise via les classes `AutoModelForVision2Seq` et `AutoProcessor` de Hugging Face Transformers, documentées dans la [documentation du modèle Idefics3 de Transformers](https://huggingface.co/docs/transformers/en/model_doc/idefics3). La version 4.46 ou ultérieure de Transformers est requise.',
+          'Idefics3 se charge via Hugging Face Transformers avec `AutoModelForImageTextToText` et `AutoProcessor`, comme dans la [documentation Transformers d\'Idefics3](https://huggingface.co/docs/transformers/main/fr/model_doc/idefics3), lue le 22 décembre 2026. La fiche du modèle mentionne Transformers au-delà de 4.46 et montre encore l\'ancienne classe `AutoModelForVision2Seq`. PromptQuorum n\'a pas exécuté ce code.',
         ],
-        codeBlock: `# Nécessite transformers >= 4.46 (selon la documentation du modèle Idefics3 de Hugging Face)
-# pip install transformers pillow torch
+        codeBlock: `# Adapté de la documentation Transformers d'Idefics3; non exécuté par PromptQuorum
 
-from transformers import AutoProcessor, AutoModelForVision2Seq
+# pip install transformers pillow torch accelerate
+
+from transformers import AutoProcessor, AutoModelForImageTextToText
 from PIL import Image
 import torch
 
 model_id = "HuggingFaceM4/Idefics3-8B-Llama3"
 
 processor = AutoProcessor.from_pretrained(model_id)
-model = AutoModelForVision2Seq.from_pretrained(
+model = AutoModelForImageTextToText.from_pretrained(
     model_id,
-    torch_dtype=torch.float16,
-).to("cuda")
+    dtype=torch.bfloat16,
+    device_map="auto",
+)
 
 image = Image.open("photo.jpg")
 
@@ -917,35 +1014,35 @@ messages = [
     },
 ]
 prompt = processor.apply_chat_template(messages, add_generation_prompt=True)
-inputs = processor(text=prompt, images=[image], return_tensors="pt").to("cuda")
+inputs = processor(text=prompt, images=[image], return_tensors="pt").to(model.device)
 
 generated_ids = model.generate(**inputs, max_new_tokens=200)
 generated_text = processor.batch_decode(generated_ids, skip_special_tokens=True)
 print(generated_text[0])`,
         codeLanguage: 'python',
-        note: 'Cet exemple reprend le schéma documenté sur la propre fiche de modèle HuggingFace d\'Idefics3 et dans la documentation Idefics3 de Transformers — vérifiez-le par rapport à la version actuelle de ces pages avant de scripter une intégration en production, car l\'API Transformers peut évoluer entre les versions.',
+        note: 'L\'exemple suit la documentation Transformers d\'Idefics3, adaptée par PromptQuorum. L\'API de Transformers change d\'une version à l\'autre; comparez-la à la documentation actuelle avant de scripter une intégration.',
         items: [
-          '**Il n\'existe aujourd\'hui aucun chemin Ollama ou llama.cpp.** Idefics fonctionne via Transformers (ou des serveurs d\'inférence compatibles comme Text Generation Inference), pas via des exécuteurs basés sur GGUF.',
-          '**Réduire le paramètre de résolution d\'image peut diminuer l\'usage de mémoire GPU.** Les fiches de modèle d\'Idefics2/3 documentent la réduction du nombre de sous-parcelles d\'image traitées (appelé `N` dans la documentation d\'Idefics3) comme moyen d\'échanger un peu de précision contre moins de VRAM.',
+          '**Aucune voie Ollama n\'a été trouvée.** Idefics fonctionne via Transformers. D\'autres moteurs ont leur propre prise en charge : la [liste des modèles pris en charge par vLLM](https://docs.vllm.ai/en/latest/models/supported_models/) cite `Idefics3ForConditionalGeneration`, et [mistral.rs](https://github.com/EricLBuehler/mistral.rs) propose des exemples pour Idefics 2 et Idefics 3. Voir la FAQ.',
+          '**Les réglages de résolution d\'image modifient l\'usage mémoire.** La fiche d\'Idefics3 décrit le réglage `size={"longest_edge": N*364}`, et celle d\'Idefics2 décrit la désactivation du découpage d\'image comme moyen de réduire la mémoire.',
         ],
       },
       vramGuidance: {
         id: 'vram-guidance',
         title: 'Exigences en VRAM et matériel',
         content: [
-          'Idefics2 et Idefics3 sont nettement plus lourds que des checkpoints LLaVA ou MiniCPM-V de taille comparable, en grande partie à cause de la façon dont ils traitent la résolution d\'image. Ces chiffres proviennent directement de la propre fiche de modèle d\'Idefics2, qui documente explicitement sa plage de VRAM ; Idefics3 (même nombre de 8B paramètres et même encodeur visuel) devrait être similaire, bien que PromptQuorum n\'ait pas trouvé de tableau VRAM publié aussi détaillé spécifiquement pour Idefics3.',
+          'La fiche d\'Idefics2 indique le pic de mémoire GPU mesuré sur une H100. PromptQuorum n\'a trouvé aucun tableau équivalent sur la fiche d\'Idefics3; Idefics3 compte aussi 8B paramètres, mais ses valeurs peuvent différer.',
         ],
         columns: ['Configuration', 'VRAM approx.', 'Remarques'],
         rows: [
-          { 'Configuration': 'float16 + flash-attention', 'VRAM approx.': '~18-20 Go', 'Remarques': 'Documenté sur la fiche de modèle d\'Idefics2 comme configuration standard' },
-          { 'Configuration': 'Sans optimisations', 'VRAM approx.': 'Jusqu\'à ~55 Go au pic', 'Remarques': 'Borne supérieure de la fiche de modèle d\'Idefics2 pour une inférence non optimisée' },
-          { 'Configuration': 'Quantification agressive', 'VRAM approx.': '~6-7 Go', 'Remarques': 'Borne inférieure documentée sur la fiche de modèle d\'Idefics2 ; attendez-vous à un compromis de précision' },
-          { 'Configuration': 'LLaVA 7B (à titre de comparaison)', 'VRAM approx.': '~6-8 Go', 'Remarques': 'Voir l\'[avis LLaVA](/fr/power-local-llm/llava-review) de PromptQuorum' },
+          { 'Configuration': 'float16 + FlashAttention-2', 'VRAM approx.': '18,1 / 21,0 Go', 'Remarques': 'Sans / avec découpage d\'image (fiche Idefics2)' },
+          { 'Configuration': 'float32, sans FlashAttention-2', 'VRAM approx.': 'Jusqu\'à 54,9 Go', 'Remarques': 'Avec découpage d\'image (fiche Idefics2)' },
+          { 'Configuration': '4 bits (bitsandbytes) + FA2', 'VRAM approx.': '6,0 / 8,9 Go', 'Remarques': 'Sans / avec découpage d\'image (fiche Idefics2)' },
+          { 'Configuration': 'LLaVA-1.5-7B, 4 bits (comparaison)', 'VRAM approx.': 'Moins de 8 Go', 'Remarques': 'README de LLaVA; voir l\'[avis sur LLaVA](/fr/power-local-llm/llava-review)' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'PromptQuorum n\'a pas réalisé ses propres benchmarks matériels pour cet article ; ces chiffres proviennent de la fiche de modèle publiée d\'Idefics2. Idefics est réellement plus lourd que LLaVA 7B ou MiniCPM-V à niveaux de capacité comparables — soyez honnête avec vous-même sur la VRAM disponible avant de le choisir pour un déploiement à ressources limitées.',
+            text: 'PromptQuorum n\'a mené aucun benchmark matériel pour cette page. Les lignes Idefics viennent de la fiche d\'Idefics2 (H100, pic de mémoire GPU) et la ligne LLaVA de son README avec quantification 4 bits; les lignes ne sont donc pas strictement comparables. Le [guide des tâches](https://huggingface.co/docs/transformers/main/en/tasks/idefics) de Transformers indique que le checkpoint 9B utilisé dans ses exemples demande au moins 20 Go de mémoire GPU sans quantification.',
           },
         ],
       },
@@ -956,10 +1053,11 @@ print(generated_text[0])`,
           'Idefics3 est un modèle vision-langage ouvert compétent, mais c\'est le mauvais choix dans les situations suivantes :',
         ],
         items: [
-          '**Configurations locales à ressources limitées.** Avec environ 18-20 Go de VRAM dans sa configuration standard float16, Idefics2/3 nécessitent nettement plus de mémoire GPU que LLaVA 7B (~6-8 Go) ou MiniCPM-V (~5,5 Go). Si votre budget matériel est un seul GPU grand public avec 8 Go de VRAM ou moins, Idefics n\'est pas une option réaliste sans quantification agressive et un compromis de précision accepté.',
-          '**Applications en temps réel ou à faible latence.** Un modèle vision-langage de 8B paramètres qui traite plusieurs sous-parcelles d\'image par entrée n\'est pas conçu pour le temps de réponse le plus rapide possible. Si la latence est la priorité, un modèle plus petit comme Moondream (1,8B) répondra plus vite, avec une capacité réduite.',
-          '**Un workflow direct Ollama ou llama.cpp.** Idefics n\'est actuellement pas packagé dans la bibliothèque d\'Ollama, et la conversion GGUF présente des problèmes de compatibilité ouverts et non résolus suivis sur le propre GitHub d\'Ollama. Si votre workflow dépend spécifiquement d\'Ollama, voir le [guide des modèles de vision Ollama](/fr/power-local-llm/ollama-vision-models-review) de PromptQuorum pour les modèles réellement téléchargeables aujourd\'hui.',
-          '**Supposer une licence unique et uniforme entre les versions.** Traiter "Idefics" comme un seul produit avec une seule licence est une erreur — vérifiez quelle génération vous déployez et lisez les conditions de licence spécifiques de ce modèle, en particulier les obligations de la licence communautaire Llama 3.1 pour Idefics3 à grande échelle.',
+          '**Budgets GPU serrés.** La fiche d\'Idefics2 indique un pic de 18 à 21 Go en float16 et de 6 à 9 Go avec une quantification 4 bits. Le README de LLaVA indique moins de 8 Go pour LLaVA-1.5-7B en 4 bits, et la fiche de SmolVLM indique 5,02 Go de RAM GPU minimale pour SmolVLM. Sur un GPU de 8 Go ou moins, Idefics demande une quantification 4 bits et peut perdre en précision.',
+          '**Usages à faible latence.** PromptQuorum n\'a trouvé aucune mesure de latence sur les fiches d\'Idefics. Un modèle qui découpe chaque image en plusieurs sous-images fait plus de calcul par image, et les modèles plus petits demandent moins de mémoire (la fiche de SmolVLM indique 3,87 Go pour moondream2 et 5,02 Go pour SmolVLM).',
+          '**Un flux de travail Ollama ou llama.cpp.** PromptQuorum n\'a trouvé aucune page Idefics dans la bibliothèque d\'Ollama, et les issues Ollama #2183 et #3677 sont des demandes de fonctionnalité ouvertes. La documentation multimodale de llama.cpp cite SmolVLM, pas Idefics. Pour les modèles que vous pouvez télécharger aujourd\'hui, voir le [guide PromptQuorum des modèles de vision Ollama](/fr/power-local-llm/ollama-vision-models-review).',
+          '**Supposer une licence unique pour toutes les versions.** Vérifiez quelle génération vous déployez et lisez sa fiche de modèle, surtout les conditions de licence Llama 3.1 derrière Idefics3.',
+          '**Les invites dans d\'autres langues.** Les fiches d\'Idefics2 et d\'Idefics3 indiquent l\'anglais comme langue (« Language(s) (NLP): en »). Elles ne disent rien des autres langues; testez donc votre propre langue et vos documents avant de vous y fier.',
         ],
       },
       alternatives: {
@@ -970,22 +1068,27 @@ print(generated_text[0])`,
         rows: [
           {
             'Outil': '[LLaVA](/fr/power-local-llm/llava-review)',
-            'Meilleur usage': 'Support d\'outils plus large, y compris le packaging Ollama et llama.cpp ; empreinte VRAM plus légère à 7B',
+            'Meilleur usage': 'Prise en charge plus large des outils, dont Ollama et llama.cpp; son README indique moins de 8 Go en 4 bits pour le 7B',
             'Licence': 'Apache-2.0 (code) ; dépend du modèle de base pour les checkpoints',
           },
           {
             'Outil': '[Modèles de vision d\'Ollama](/fr/power-local-llm/ollama-vision-models-review)',
-            'Meilleur usage': 'Configuration locale la plus simple via `ollama pull`/`ollama run` ; Idefics n\'en fait pas partie au moment de cet avis',
+            'Meilleur usage': 'Installation locale la plus simple via `ollama pull`/`ollama run`; aucune page Idefics trouvée le 22 décembre 2026',
             'Licence': 'Varie selon le modèle',
           },
           {
-            'Outil': 'MLC Chat',
-            'Meilleur usage': 'Déploiement sur appareil multiplateforme ; principalement axé sur le texte au moment de cet avis — vérifiez le support vision actuel avant de vous y fier',
+            'Outil': '[SmolVLM](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct)',
+            'Meilleur usage': 'Modèle HuggingFace plus petit basé sur Idefics3 (selon sa fiche); cité dans la documentation de llama.cpp',
+            'Licence': 'Apache-2.0',
+          },
+          {
+            'Outil': '[MLC Chat](/fr/power-local-llm/mlc-chat-review)',
+            'Meilleur usage': 'Application de chat sur l\'appareil; l\'avis de PromptQuorum n\'indique aucune prise en charge officielle de la vision',
             'Licence': 'Apache-2.0',
           },
           {
             'Outil': 'API VLM cloud (GPT-4o, Claude, Gemini vision)',
-            'Meilleur usage': 'Capacité multimodale souvent supérieure à celle des modèles locaux de cette taille ; aucun matériel ni configuration locale nécessaire, mais prompts et images sont envoyés au fournisseur',
+            'Meilleur usage': 'Aucune installation locale; invites et images partent chez le fournisseur',
             'Licence': 'Propriétaire (API payante)',
           },
         ],
@@ -1000,23 +1103,31 @@ print(generated_text[0])`,
           },
           {
             q: 'Quelle version d\'Idefics devrais-je utiliser — Idefics, Idefics2 ou Idefics3 ?',
-            a: 'Idefics3 pour la plupart des tâches aujourd\'hui — il a le meilleur OCR et la meilleure compréhension de documents des trois. Idefics2 reste pertinent si vous avez spécifiquement besoin d\'une pile entièrement Apache-2.0 sans conditions dérivées de Llama. L\'Idefics original est largement dépassé et porte une restriction de licence réservée à la recherche.',
+            a: 'Idefics3 pour la plupart des tâches : sa fiche indique des scores documents et OCR supérieurs à ceux d\'Idefics2. Idefics2 si vous voulez un socle Mistral-7B-v0.1 sans conditions Llama 3.1. Le premier Idefics est le plus ancien, et sa fiche renvoie, pour les poids LLaMA(1), à une licence de recherche non commerciale.',
           },
           {
             q: 'Idefics est-il entièrement open source et gratuit pour un usage commercial ?',
-            a: 'Cela dépend de la génération. Idefics2 est entièrement Apache-2.0. Le dépôt d\'Idefics3 est étiqueté Apache-2.0, mais son socle Llama-3.1-8B-Instruct porte les conditions de la licence communautaire Llama 3.1 de Meta, y compris des obligations au-delà de 700 millions d\'utilisateurs actifs mensuels. L\'Idefics original a une restriction réservée à la recherche, non commerciale, issue de son socle LLaMA(1).',
+            a: 'Cela dépend de la génération, selon les fiches de modèle. Celle d\'Idefics2 indique Apache-2.0. Celle d\'Idefics3 indique Apache 2.0, et son socle Llama-3.1-8B-Instruct relève de la Llama 3.1 Community License de Meta, avec une clause de demande de licence au-delà de 700 millions d\'utilisateurs actifs mensuels. La fiche du premier Idefics renvoie, pour les poids LLaMA(1), à une licence de recherche non commerciale.',
           },
           {
             q: 'De combien de VRAM Idefics a-t-il besoin ?',
-            a: 'Idefics2 (et probablement Idefics3, avec le même nombre de 8B paramètres et le même encodeur visuel) nécessite environ 18-20 Go de VRAM dans la configuration standard float16 avec flash-attention documentée sur la fiche de modèle d\'Idefics2, ou aussi peu que 6-7 Go avec une quantification agressive et un compromis de précision. C\'est nettement plus lourd que LLaVA 7B ou MiniCPM-V.',
+            a: 'La fiche d\'Idefics2 indique un pic de 18,1 Go de mémoire GPU en float16 avec FlashAttention-2 (21,0 Go avec découpage d\'image) et de 6,0 à 8,9 Go avec une quantification 4 bits bitsandbytes, mesuré sur une H100. PromptQuorum n\'a trouvé aucun tableau de ce type sur la fiche d\'Idefics3. Le README de LLaVA indique moins de 8 Go pour LLaVA-1.5-7B en 4 bits.',
           },
           {
             q: 'Puis-je exécuter Idefics via Ollama ?',
-            a: 'Pas au moment de cet avis. Idefics n\'est actuellement pas packagé dans la bibliothèque de modèles d\'Ollama, et la conversion GGUF présente des problèmes de compatibilité ouverts suivis sur le propre dépôt GitHub d\'Ollama. Idefics fonctionne plutôt via Hugging Face Transformers.',
+            a: 'PromptQuorum n\'a trouvé aucune page Idefics dans la bibliothèque d\'Ollama le 22 décembre 2026, et les issues Ollama #2183 (premier Idefics) et #3677 (Idefics2) sont des demandes de fonctionnalité ouvertes. Idefics fonctionne via Hugging Face Transformers; voir la question suivante pour d\'autres moteurs.',
           },
           {
             q: 'Idefics est-il basé sur Flamingo de DeepMind ?',
-            a: 'Idefics est explicitement décrit sur sa propre fiche de modèle comme "une reproduction en accès ouvert de Flamingo, un modèle vision-langage propriétaire développé par DeepMind." Idefics2 et Idefics3 sont des successeurs architecturés indépendamment par la même équipe HuggingFace M4.',
+            a: 'Oui, selon la fiche du premier Idefics, qui le décrit comme une reproduction en accès ouvert de Flamingo, un modèle visuel de langage fermé développé par Deepmind. Idefics2 et Idefics3 sont des modèles ultérieurs de la même équipe HuggingFace M4.',
+          },
+          {
+            q: 'Puis-je exécuter Idefics3 hors de Transformers ?',
+            a: 'En partie. La liste des modèles pris en charge par vLLM cite Idefics3ForConditionalGeneration avec HuggingFaceM4/Idefics3-8B-Llama3, et le projet mistral.rs propose des exemples pour Idefics 2 et Idefics 3. La documentation multimodale de llama.cpp cite SmolVLM et SmolVLM2, pas Idefics. PromptQuorum n\'a exécuté aucune de ces voies.',
+          },
+          {
+            q: 'Existe-t-il un modèle HuggingFace plus récent qu\'Idefics3 ?',
+            a: 'HuggingFace a publié ensuite SmolVLM et SmolVLM2. La fiche de SmolVLM dit que son architecture repose sur Idefics3 et que les checkpoints sont publiés sous Apache 2.0. PromptQuorum n\'a trouvé aucune déclaration indiquant que SmolVLM remplace Idefics.',
           },
         ],
       },
@@ -1024,18 +1135,24 @@ print(generated_text[0])`,
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Idefics est une famille de modèles vision-langage ouverts réellement utile, et Idefics3 en particulier tient bien la route pour les tâches OCR intensives en documents et de raisonnement multi-images, là où son empreinte d\'environ 18-20 Go de VRAM est abordable. Ce n\'est cependant pas un remplacement direct pour des modèles de vision locaux plus légers : il nécessite nettement plus de mémoire GPU que LLaVA 7B ou MiniCPM-V, n\'a aucun packaging Ollama ou llama.cpp au moment de cet avis, et sa situation de licence diffère réellement selon la génération — la pile Apache-2.0 propre d\'Idefics2 est une proposition juridique différente des obligations de la licence communautaire Llama 3.1 d\'Idefics3. Choisissez Idefics3 pour la compréhension de documents et la qualité OCR quand vous disposez de la mémoire GPU nécessaire ; choisissez spécifiquement Idefics2 si une pile purement Apache-2.0 compte ; et choisissez LLaVA, via l\'[avis LLaVA](/fr/power-local-llm/llava-review) de PromptQuorum, ou l\'un des modèles du [guide des modèles de vision Ollama](/fr/power-local-llm/ollama-vision-models-review), pour du matériel local plus léger ou des workflows basés sur Ollama.',
+          'Selon sa fiche, Idefics3 est la génération Idefics la plus récente, avec des scores documents et OCR supérieurs à ceux d\'Idefics2, et elle convient aux travaux riches en documents si la mémoire GPU est disponible : la fiche d\'Idefics2 indique 18 à 21 Go en float16 et 6 à 9 Go avec une quantification 4 bits. Le dépôt d\'Idefics3 n\'affiche aucune mise à jour de modèle depuis septembre 2024, seulement une édition de la fiche le 2 décembre 2024. Les licences varient selon la génération : Idefics2 indique Apache-2.0, tandis qu\'Idefics3 ajoute les conditions Llama 3.1 de Meta. Choisissez Idefics3 pour la compréhension de documents si mémoire et licence conviennent; Idefics2 si vous voulez un socle Mistral; SmolVLM pour une empreinte plus petite; et, pour des flux de travail avec Ollama, l\'[avis PromptQuorum sur LLaVA](/fr/power-local-llm/llava-review) ou le [guide des modèles de vision Ollama](/fr/power-local-llm/ollama-vision-models-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Fiche de modèle Idefics-80B](https://huggingface.co/HuggingFaceM4/idefics-80b) — déclaration de reproduction de Flamingo, structure de licence, tailles de modèle.',
-          '[Fiche de modèle Idefics2-8b](https://huggingface.co/HuggingFaceM4/idefics2-8b) — modèles de base, licence Apache-2.0, plage de VRAM documentée.',
-          '[Fiche de modèle Idefics3-8B-Llama3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — modèle de base, étiquette de licence, détails de sortie.',
-          '[Documentation Transformers d\'Idefics3](https://huggingface.co/docs/transformers/en/model_doc/idefics3) — exemple d\'utilisation, version minimale de Transformers.',
-          '[Licence communautaire Meta Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — conditions de licence héritées par le socle de langage d\'Idefics3.',
-          '[Ticket GitHub Ollama #2183](https://github.com/ollama/ollama/issues/2183) et [ticket #3677](https://github.com/ollama/ollama/issues/3677) — demandes de fonctionnalité ouvertes confirmant qu\'Idefics n\'est actuellement pas packagé dans la bibliothèque d\'Ollama.',
+          '[Fiche du modèle Idefics-80B](https://huggingface.co/HuggingFaceM4/idefics-80b) — reproduction de Flamingo, structure de licence, tailles de modèle.',
+          '[Fiche du modèle Idefics2-8b](https://huggingface.co/HuggingFaceM4/idefics2-8b) — modèles parents, étiquette Apache-2.0, mention d\'un modèle dix fois plus petit, pic de mémoire GPU mesuré.',
+          '[Fiche du modèle Idefics3-8B-Llama3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — modèles parents, mention Apache 2.0, tableau de benchmarks, champ de langue, version de Transformers.',
+          '[Rapport technique d\'Idefics3 sur arXiv](https://arxiv.org/abs/2408.12637) — date de dépôt : 22 août 2024.',
+          '[Documentation Transformers d\'Idefics3](https://huggingface.co/docs/transformers/main/fr/model_doc/idefics3) — exemple d\'utilisation actuel.',
+          '[Guide des tâches Transformers pour Idefics](https://huggingface.co/docs/transformers/main/en/tasks/idefics) — au moins 20 Go de mémoire GPU pour le checkpoint 9B de ses exemples.',
+          '[Meta Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) — conditions des contenus Llama 3.1, dont la clause des 700 millions d\'utilisateurs actifs mensuels.',
+          '[Issue GitHub Ollama #2183](https://github.com/ollama/ollama/issues/2183) et [issue #3677](https://github.com/ollama/ollama/issues/3677) — demandes de fonctionnalité ouvertes pour Idefics et Idefics2.',
+          '[Modèles pris en charge par vLLM](https://docs.vllm.ai/en/latest/models/supported_models/) et [mistral.rs](https://github.com/EricLBuehler/mistral.rs) — prise en charge hors Transformers.',
+          '[Documentation multimodale de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) — cite SmolVLM, pas Idefics.',
+          '[Fiche du modèle SmolVLM-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct) — architecture basée sur Idefics3, Apache 2.0, tableau de RAM GPU minimale.',
+          '[Dépôt LLaVA](https://github.com/haotian-liu/LLaVA) — chiffre mémoire 4 bits pour LLaVA-1.5-7B.',
         ],
       },
       relatedReading: {
@@ -1051,13 +1168,13 @@ print(generated_text[0])`,
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Avis sur Idefics (2026) : les modèles vision-langage ouverts de HuggingFace, évalués honnêtement',
+      headline: 'Avis sur Idefics (2026) : les modèles vision-langage ouverts de HuggingFace, comparés d\'après leurs fiches',
       description:
-        'Avis Idefics 2026 : la famille de modèles vision-langage ouverts de HuggingFace. Idefics vs Idefics2 vs Idefics3 comparés honnêtement — nuances de licence, exigences réelles en VRAM, et quelle version utiliser aujourd\'hui.',
+        'Avis Idefics : Idefics, Idefics2 et Idefics3 comparés sur les licences, la VRAM des fiches de modèle, les benchmarks et le modèle plus récent SmolVLM.',
       url: 'https://www.promptquorum.com/fr/power-local-llm/idefics-review',
       inLanguage: 'fr',
       datePublished: '2026-09-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-22',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1085,20 +1202,20 @@ print(generated_text[0])`,
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/idefics-review-hero-es.webp',
-    title: 'Análisis de Idefics: los modelos de visión-lenguaje abiertos de HuggingFace, evaluados con honestidad',
+    title: 'Análisis de Idefics: los modelos de visión-lenguaje abiertos de HuggingFace, comparados a partir de sus fichas',
     seoTitle: 'Análisis de Idefics: Idefics vs Idefics2 vs Idefics3',
     intro:
-      'Idefics es una familia de modelos de visión-lenguaje abiertos creada por el equipo M4 de HuggingFace, diseñada explícitamente como una reproducción abierta de Flamingo de DeepMind. La familia tiene tres generaciones — el Idefics original, Idefics2 e Idefics3 — y no son intercambiables: usan modelos de lenguaje base distintos, licencias distintas en la práctica y requisitos de hardware muy diferentes. Este análisis cubre la historia real, qué versión usar realmente hoy, cifras honestas de VRAM y dónde Idefics no encaja bien, especialmente en configuraciones locales con recursos limitados. Para un modelo de visión-lenguaje abierto comparable con una base de usuarios más amplia, consulta el [análisis de LLaVA](/es/power-local-llm/llava-review) de PromptQuorum; para ejecutar modelos de visión específicamente mediante Ollama (Idefics no está empaquetado en él actualmente), consulta la [guía de modelos de visión de Ollama](/es/power-local-llm/ollama-vision-models-review).',
+      'Idefics es una familia de modelos de visión-lenguaje abiertos creada por el equipo M4 de HuggingFace, diseñada explícitamente como una reproducción abierta de Flamingo de DeepMind. La familia tiene tres generaciones — el Idefics original, Idefics2 e Idefics3 — y no son intercambiables: usan modelos de lenguaje base distintos, licencias distintas en la práctica y requisitos de hardware muy diferentes. Este análisis cubre la historia real, qué versión usar realmente hoy, las cifras de VRAM de las fichas de modelo y dónde Idefics no encaja bien, especialmente en configuraciones locales con recursos limitados. Para un modelo de visión-lenguaje abierto comparable con un soporte de herramientas más amplio, consulta el [análisis de LLaVA](/es/power-local-llm/llava-review) de PromptQuorum; para ejecutar modelos de visión específicamente mediante Ollama (PromptQuorum no encontró ninguna página de Idefics en la biblioteca de Ollama el 22 de diciembre de 2026), consulta la [guía de modelos de visión de Ollama](/es/power-local-llm/ollama-vision-models-review).',
     metaDescription:
-      'Análisis de Idefics 2026: la familia de modelos de visión-lenguaje abiertos de HuggingFace. Idefics vs Idefics2 vs Idefics3 comparados con honestidad — matices de licencia, requisitos reales de VRAM y qué versión usar hoy.',
+      'Análisis de Idefics: Idefics, Idefics2 e Idefics3 comparados en licencias, VRAM de las fichas de modelo, benchmarks y SmolVLM, un modelo posterior.',
     twitterDescription:
-      'Análisis de Idefics 2026: la familia de modelos de visión-lenguaje abiertos de HuggingFace M4, una reproducción explícita de Flamingo de DeepMind. Idefics vs Idefics2 vs Idefics3 — matices de licencia, cifras honestas de VRAM y cuál usar realmente.',
+      'Idefics, Idefics2 e Idefics3 comparados: licencia de cada generación, VRAM de la ficha de Idefics2, benchmarks publicados por los desarrolladores y el lugar de SmolVLM.',
     audience:
-      'Desarrolladores e investigadores que evalúan modelos de visión-lenguaje abiertos y buscan una comparación honesta de las tres generaciones de Idefics, incluidos los compromisos de licencia y hardware, en lugar de afirmaciones de marketing.',
+      'Desarrolladores e investigadores que evalúan modelos de visión-lenguaje abiertos y buscan una comparación de las tres generaciones de Idefics basada en las fichas de modelo, incluidos los compromisos de licencia y hardware, en lugar de afirmaciones de marketing.',
     readTime: '11 min de lectura',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -1112,30 +1229,31 @@ print(generated_text[0])`,
       'idefics vs llava',
       'reproducción abierta flamingo',
     ],
-    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'Flamingo'],
+    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'SmolVLM', 'Flamingo'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
     leadAnswerBlock:
-      '**Idefics es una familia de modelos de visión-lenguaje abiertos del equipo M4 de HuggingFace, creada como una reproducción abierta explícita de Flamingo de DeepMind.** Existen tres generaciones: el Idefics original (9B/80B, 2023), Idefics2 (8B, abril de 2024) e Idefics3 (8B, agosto de 2024). Para el uso real hoy, Idefics3 es la recomendación actual para la mayoría de las tareas — mejora sustancialmente el OCR, la comprensión de documentos y el razonamiento visual respecto a Idefics2, que a su vez era "10 veces más pequeño" que el Idefics original con un rendimiento comparable. La licencia tiene matices: la base Mistral-7B-v0.1 de Idefics2 mantiene toda la pila bajo Apache-2.0, mientras que la base Llama-3.1-8B-Instruct de Idefics3 conlleva, además de la etiqueta Apache-2.0 del propio repositorio del modelo, las condiciones de la licencia comunitaria Llama 3.1 de Meta. Idefics no está empaquetado actualmente en la [biblioteca de Ollama](https://ollama.com/library) — la conversión a GGUF presenta problemas de compatibilidad abiertos al momento de este análisis. Para un VLM abierto comparable con soporte de herramientas más amplio, consulta el [análisis de LLaVA](/es/power-local-llm/llava-review) de PromptQuorum.',
+      '**Idefics es la familia de modelos de visión-lenguaje abiertos de HuggingFace M4, reproducción abierta de Flamingo.** Idefics3 (agosto de 2024) es la más reciente. Su ficha indica Apache 2.0, con condiciones de Llama 3.1 para el backbone; la de Idefics2 indica 18-21 GB de VRAM en float16.',
     quickAnswerTop: {
       en: {
         question: '¿Qué es Idefics y qué versión debería usar realmente — Idefics, Idefics2 o Idefics3?',
         answer:
-          'Idefics es la familia de modelos de visión-lenguaje abiertos de HuggingFace M4, creada explícitamente como una reproducción abierta de Flamingo de DeepMind. Usa Idefics3 (8B, publicado el 22 de agosto de 2024) para la mayoría de las tareas hoy — es la generación actual con el mejor OCR, comprensión de documentos y razonamiento visual de las tres. Idefics2 (8B, abril de 2024) sigue siendo relevante si una licencia puramente Apache-2.0 sin condiciones derivadas de Llama importa para tu caso de uso, ya que su base es Mistral-7B-v0.1 en lugar de Llama 3.1. El Idefics original (9B/80B, 2023) está en gran medida superado — es 10 veces más grande que Idefics2 con un rendimiento comparable y conlleva una restricción de licencia solo para investigación heredada de la publicación original de LLaMA. Ninguno de los tres está empaquetado actualmente en la biblioteca de Ollama.',
+          'Idefics es la familia de modelos de visión-lenguaje abiertos del equipo HuggingFace M4; la ficha del Idefics original la describe como una reproducción de acceso abierto de Flamingo, un modelo visual de lenguaje cerrado desarrollado por Deepmind. Para la mayoría de las tareas, Idefics3 (8B, agosto de 2024) es la más reciente de las tres generaciones, y su ficha indica puntuaciones de DocVQA y MathVista superiores a las de Idefics2. Idefics2 (8B, abril de 2024) encaja si quieres un backbone Mistral-7B-v0.1 sin condiciones de Llama 3.1. El Idefics original (9B/80B, 2023) es la más antigua; su ficha remite, para los pesos de LLaMA(1), a una licencia de investigación no comercial. PromptQuorum no encontró ninguna página de Idefics en la biblioteca de Ollama el 22 de diciembre de 2026.',
         bullets: [
-          'Existen tres generaciones: Idefics (2023, 9B/80B), Idefics2 (abril de 2024, 8B), Idefics3 (agosto de 2024, 8B) — verificadas en sus respectivas fichas de modelo de HuggingFace.',
-          'Idefics3 es la recomendación actual para la mayoría de las tareas: el mejor OCR y comprensión de documentos de los tres.',
-          'Matiz de licencia: Idefics2 (base Mistral-7B) es totalmente Apache-2.0; Idefics3 (base Llama-3.1-8B-Instruct) conlleva las condiciones de la licencia comunitaria Llama 3.1 de Meta además de la etiqueta Apache-2.0 del repositorio.',
-          'El Idefics original conlleva una restricción de licencia solo para investigación de su base LLaMA(1) y está en gran medida superado.',
-          'VRAM: Idefics2/3 necesitan aproximadamente 18-20 GB en float16 con flash-attention, o tan solo 6-7 GB con cuantización agresiva — más pesado que LLaVA 7B o MiniCPM-V.',
-          'Idefics no está empaquetado actualmente en la biblioteca de Ollama; hay tickets abiertos en GitHub que siguen las dificultades de conversión a GGUF.',
+          'Existen tres generaciones: Idefics (2023, 9B/80B), Idefics2 (abril de 2024, 8B) e Idefics3 (agosto de 2024, 8B), según sus fichas de modelo de HuggingFace, leídas el 22 de diciembre de 2026.',
+          'Idefics3 es la más reciente; su ficha indica 87,7 en DocVQA frente a 74,0 de Idefics2 (puntuaciones publicadas por los desarrolladores).',
+          'Licencia: la ficha de Idefics2 indica Apache-2.0 (backbone Mistral-7B-v0.1); la de Idefics3 indica Apache 2.0 para los checkpoints, y su backbone Llama-3.1-8B-Instruct tiene las condiciones de licencia de Llama 3.1 de Meta.',
+          'La ficha del Idefics original remite, para los pesos de LLaMA(1), a una licencia de investigación no comercial; su etiqueta de licencia en HuggingFace es «other».',
+          'VRAM: la ficha de Idefics2 indica un pico de 18,1-21,0 GB de memoria de GPU en float16 con FlashAttention-2 y de 6,0-8,9 GB con cuantización de 4 bits (mediciones en una H100).',
+          'PromptQuorum no encontró ninguna página de Idefics en la biblioteca de Ollama; los issues #2183 y #3677 de Ollama son solicitudes de función abiertas.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
       { label: 'Respuesta rápida', anchor: 'quick-answer' },
       { label: 'Historia: HuggingFace M4 y la reproducción de Flamingo', anchor: 'history' },
       { label: 'Idefics vs Idefics2 vs Idefics3: qué cambió realmente', anchor: 'versions' },
+      { label: 'Benchmarks: Idefics3 frente a Idefics2 (publicados por los desarrolladores)', anchor: 'benchmarks' },
       { label: 'Matiz de licencia: no es simplemente Apache-2.0', anchor: 'license' },
       { label: 'Ejemplo de uso real: biblioteca Transformers', anchor: 'usage-example' },
       { label: 'Requisitos de VRAM y hardware', anchor: 'vram-guidance' },
@@ -1154,7 +1272,7 @@ print(generated_text[0])`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Idefics es la reproducción abierta de Flamingo de DeepMind de HuggingFace M4, ahora en su tercera generación (Idefics3, 8B, agosto de 2024), con licencias y necesidades de VRAM notablemente distintas entre sus tres versiones, y no está empaquetado actualmente en la biblioteca de modelos de Ollama.',
+            text: 'Idefics es la reproducción abierta de Flamingo (DeepMind) del equipo HuggingFace M4; su generación más reciente es Idefics3 (8B, agosto de 2024), y las licencias y la VRAM difieren entre las tres generaciones.',
           },
           {
             type: 'plain-terms',
@@ -1163,20 +1281,20 @@ print(generated_text[0])`,
         ],
         items: [
           'Existen tres generaciones: Idefics (2023), Idefics2 (abril de 2024), Idefics3 (agosto de 2024) — cada una un modelo distinto, no una simple actualización.',
-          'Idefics3 es la recomendación actual para la mayoría de las tareas; mejora sustancialmente el OCR y la comprensión de documentos respecto a Idefics2.',
-          'La licencia tiene matices según la generación: el Idefics original tiene una restricción solo para investigación; Idefics2 es totalmente Apache-2.0 (base Mistral-7B); Idefics3 conlleva las condiciones de la licencia comunitaria Llama 3.1 además de su etiqueta Apache-2.0 (base Llama-3.1-8B-Instruct).',
-          'VRAM: aproximadamente 18-20 GB en float16 para Idefics2/3, o 6-7 GB con cuantización agresiva — más pesado que LLaVA 7B o MiniCPM-V.',
-          'No está empaquetado en la biblioteca de Ollama al momento de este análisis; hay tickets abiertos en GitHub que siguen las dificultades de conversión a GGUF.',
+          'Idefics3 es la generación más reciente; su ficha indica puntuaciones de OCR y documentos superiores a las de Idefics2 (publicadas por los desarrolladores, ver la sección de benchmarks).',
+          'La licencia cambia según la generación: la ficha del Idefics original remite a una licencia de investigación no comercial para los pesos de LLaMA(1); la de Idefics2 indica Apache-2.0; la de Idefics3 indica Apache 2.0, y su backbone Llama-3.1-8B-Instruct tiene las condiciones de Llama 3.1.',
+          'VRAM: la ficha de Idefics2 indica 18-21 GB en float16 y 6-9 GB con cuantización de 4 bits; el README de LLaVA indica menos de 8 GB para LLaVA-1.5-7B en 4 bits.',
+          'PromptQuorum no encontró ninguna página de Idefics en la biblioteca de Ollama; los issues #2183 y #3677 de Ollama son solicitudes de función abiertas. SmolVLM, un modelo posterior de HuggingFace basado en Idefics3, aparece en la documentación de llama.cpp.',
           'Mejor uso: tareas intensivas en OCR de documentos y razonamiento multi-imagen con memoria de GPU suficiente, no configuraciones locales con recursos limitados o en tiempo real.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: 'Aviso, proyecto posiblemente sin mantenimiento: el repositorio de Idefics3 (el más reciente de la familia) se actualizó por última vez el 2 de diciembre de 2024 (edición de la ficha del modelo). Es posible que el proyecto ya no tenga mantenimiento; consulta el estado actual en las fichas de modelo de HuggingFace antes de depender de él.',
+            text: 'Aviso de proyecto posiblemente abandonado: el repositorio de Idefics3 (el modelo Idefics más reciente) muestra su último cambio el 2 de diciembre de 2024, una edición de la ficha del modelo; sus archivos de modelo datan de septiembre de 2024 o antes. Puede que el proyecto ya no se mantenga, y el trabajo posterior de HuggingFace es la serie SmolVLM. Revisa las fichas de modelo antes de depender de él.',
           },
           {
             type: 'note',
-            text: 'PromptQuorum verificó estos datos directamente en las fichas de modelo de HuggingFace de idefics-80b, idefics2-8b e Idefics3-8B-Llama3, y en la biblioteca de Ollama y su seguimiento de tickets en GitHub — consulta la sección Fuentes para los enlaces exactos.',
+            text: 'PromptQuorum leyó el 22 de diciembre de 2026 las fichas de modelo de HuggingFace de idefics-80b, idefics2-8b e Idefics3-8B-Llama3, la documentación de Transformers y el rastreador de issues de Ollama. PromptQuorum no realizó benchmarks propios; los enlaces exactos están en Fuentes.',
           },
         ],
       },
@@ -1184,15 +1302,15 @@ print(generated_text[0])`,
         id: 'history',
         title: 'Historia: HuggingFace M4 y la reproducción de Flamingo',
         content: [
-          '**La ficha de modelo del [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) original indica explícitamente que es "una reproducción de acceso abierto de Flamingo, un modelo de visión-lenguaje propietario desarrollado por DeepMind."** Fue publicado por el equipo M4 de HuggingFace en 2023 en dos tamaños, 9B y 80B parámetros, combinando un codificador de visión con una base de modelo de lenguaje LLaMA(1).',
-          '**El Idefics original conlleva una licencia mixta, no una única licencia permisiva.** Su codificador de visión y los parámetros de conexión recién entrenados se publican bajo MIT, pero la base de modelo de lenguaje LLaMA(1) exige cumplir con la licencia original de Meta, solo para investigación y no comercial, para LLaMA. Esto hace que el Idefics original no sea apto para uso comercial en la mayoría de los casos, independientemente de la etiqueta MIT en partes de la pila.',
-          '**Idefics2 (8B), publicado alrededor de abril de 2024**, reemplazó la base LLaMA(1) por [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) y la combinó con un codificador de visión [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384). Como ambos modelos base son Apache-2.0, la propia [ficha de modelo](https://huggingface.co/HuggingFaceM4/idefics2-8b) de Idefics2 indica que el modelo completo es Apache-2.0 — resolviendo el problema de licencia del Idefics original. La propia HuggingFace atribuye a Idefics2 igualar el rendimiento de Idefics-80B con un tamaño aproximadamente 10 veces menor, con un OCR y una comprensión de documentos notablemente mejores.',
-          '**Idefics3 (8B), publicado el 22 de agosto de 2024**, mantuvo el codificador de visión SigLIP pero cambió la base de lenguaje a [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). Su propia [ficha de modelo](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) demuestra una mejora sustancial respecto a Idefics2, particularmente en comprensión de documentos, OCR y razonamiento visual. Se añadió a Hugging Face Transformers en la versión 4.46.',
+          '**La ficha del [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) original lo describe como una reproducción de acceso abierto de Flamingo, un modelo visual de lenguaje cerrado desarrollado por Deepmind.** El equipo HuggingFace M4 lo publicó en 2023 en dos tamaños, 9B y 80B parámetros, combinando un codificador de visión con un backbone de lenguaje LLaMA(1).',
+          '**El Idefics original tiene una licencia mixta, según su ficha.** La ficha sitúa el codificador de visión CLIP y los pesos adicionales bajo MIT, e indica que los pesos de LLaMA(1) están sujetos a la licencia de investigación no comercial de Meta, que los usuarios deben solicitar directamente a Meta. Quien planee un uso comercial debería leer la ficha y las condiciones de Meta.',
+          '**Idefics2 (8B), abril de 2024,** sustituyó el backbone LLaMA(1) por [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) y lo combinó con un codificador de visión [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384). Su [ficha](https://huggingface.co/HuggingFaceM4/idefics2-8b) indica Apache-2.0, igual que los dos modelos de origen, lo que evita la restricción de LLaMA(1) del original. La ficha describe un salto significativo de rendimiento frente a Idefics1 con un modelo diez veces más pequeño.',
+          '**Idefics3 (8B), agosto de 2024,** mantuvo el codificador de visión SigLIP, pero cambió el backbone de lenguaje a [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). El [informe técnico](https://arxiv.org/abs/2408.12637) se publicó en arXiv el 22 de agosto de 2024. Su [ficha](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) indica puntuaciones superiores a las de Idefics2 en benchmarks de documentos, OCR y razonamiento (ver abajo) y menciona Transformers por encima de la versión 4.46.',
         ],
         faqs: [
           {
             q: '¿Idefics es una reproducción de Flamingo de DeepMind?',
-            a: 'Sí. La ficha de modelo del Idefics original lo describe explícitamente como "una reproducción de acceso abierto de Flamingo, un modelo de visión-lenguaje propietario desarrollado por DeepMind." Idefics2 e Idefics3 son generaciones posteriores de HuggingFace M4, arquitectónicamente independientes pero dentro de la misma línea de origen.',
+            a: 'Sí. La ficha del Idefics original lo describe como una reproducción de acceso abierto de Flamingo, un modelo visual de lenguaje cerrado desarrollado por Deepmind. Idefics2 e Idefics3 son modelos posteriores del equipo HuggingFace M4; sus fichas describen cada una su propia arquitectura.',
           },
         ],
       },
@@ -1200,7 +1318,7 @@ print(generated_text[0])`,
         id: 'versions',
         title: 'Idefics vs Idefics2 vs Idefics3: qué cambió realmente',
         content: [
-          'Las tres generaciones son modelos distintos con arquitecturas base diferentes — no un único modelo con incrementos de versión menores. Esto es lo que realmente difiere, verificado en la ficha de HuggingFace propia de cada modelo.',
+          'Las tres generaciones son modelos distintos con backbones diferentes, no un único modelo con nuevas versiones. Esto es lo que dicen las fichas de modelo de HuggingFace, leídas el 22 de diciembre de 2026.',
         ],
         itemHeadings: true,
         columns: ['Versión', 'Publicado', 'Base', 'Notas'],
@@ -1209,36 +1327,52 @@ print(generated_text[0])`,
             'Versión': '[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) (9B/80B)',
             'Publicado': '2023',
             'Base': 'LLaMA(1) + codificador de visión propio',
-            'Notas': 'Restricción de licencia solo para investigación heredada de LLaMA(1); en gran medida superado',
+            'Notas': 'Licencia de investigación no comercial para LLaMA(1); la más antigua',
           },
           {
             'Versión': '[Idefics2](https://huggingface.co/HuggingFaceM4/idefics2-8b) (8B)',
             'Publicado': 'Abril de 2024',
             'Base': 'Mistral-7B-v0.1 + SigLIP',
-            'Notas': 'Totalmente Apache-2.0; iguala a Idefics-80B con un tamaño 10 veces menor',
+            'Notas': 'Apache-2.0 según la ficha; 10 veces menor que Idefics1',
           },
           {
             'Versión': '[Idefics3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) (8B)',
-            'Publicado': '22 de agosto de 2024',
+            'Publicado': 'Agosto de 2024',
             'Base': 'Llama-3.1-8B-Instruct + SigLIP',
-            'Notas': 'Mejor OCR/comprensión de documentos de los tres; se aplican las condiciones de licencia de Llama 3.1',
+            'Notas': 'DocVQA/MathVista mayores (ficha); condiciones de Llama 3.1',
           },
         ],
-        note: 'PromptQuorum no encontró ningún "Idefics4" confirmado públicamente al momento de este análisis. Idefics3 es la generación más reciente y la recomendación actual para la mayoría de las tareas.',
+        note: 'PromptQuorum no encontró ningún «Idefics4» confirmado el 22 de diciembre de 2026: una búsqueda en HuggingFace solo mostró un repositorio de usuario sin relación con ese nombre, e Idefics3 es el repositorio más reciente de la familia Idefics en la organización HuggingFaceM4. La serie posterior de HuggingFace es SmolVLM, incluida en la tabla de alternativas.',
+      },
+      benchmarks: {
+        id: 'benchmarks',
+        title: 'Idefics3 frente a Idefics2: benchmarks publicados por los desarrolladores',
+        content: [
+          'La ficha de Idefics3 indica para Idefics3-8B puntuaciones superiores a las de Idefics2-8B en los cinco benchmarks de su resumen técnico. Las puntuaciones son de los desarrolladores; PromptQuorum no ejecutó ninguno de estos benchmarks.',
+        ],
+        columns: ['Benchmark', 'Idefics2-8B', 'Idefics3-8B'],
+        rows: [
+          { 'Benchmark': 'MMMU (val)', 'Idefics2-8B': '45,2', 'Idefics3-8B': '46,6' },
+          { 'Benchmark': 'MathVista (test)', 'Idefics2-8B': '52,2', 'Idefics3-8B': '58,4' },
+          { 'Benchmark': 'MMStar (val)', 'Idefics2-8B': '49,5', 'Idefics3-8B': '55,9' },
+          { 'Benchmark': 'DocVQA (test)', 'Idefics2-8B': '74,0', 'Idefics3-8B': '87,7' },
+          { 'Benchmark': 'TextVQA (val)', 'Idefics2-8B': '73,0', 'Idefics3-8B': '74,9' },
+        ],
+        note: 'Fuente: ficha del modelo Idefics3-8B-Llama3, leída el 22 de diciembre de 2026. La mayor diferencia está en DocVQA (87,7 frente a 74,0).',
       },
       license: {
         id: 'license',
         title: 'Matiz de licencia: no es simplemente Apache-2.0',
         content: [
-          'El listado de directorio de PromptQuorum para Idefics etiqueta su licencia como "Apache 2.0" — esto es correcto para el repositorio y el código del modelo, pero incompleto para la situación de licencia práctica, de forma similar a cómo la licencia de código Apache-2.0 de LLaVA no se extiende automáticamente a cada checkpoint del modelo base.',
-          '**Idefics2 es el caso más claro:** tanto su base de lenguaje Mistral-7B-v0.1 como su codificador de visión SigLIP son Apache-2.0, por lo que toda la pila del modelo es realmente Apache-2.0, sin condiciones adicionales.',
-          '**Idefics3 tiene más matices.** Su propio repositorio de HuggingFace está etiquetado como Apache-2.0, pero su base de lenguaje, Meta-Llama-3.1-8B-Instruct, se publica bajo la licencia comunitaria Llama 3.1 de Meta — que incluye una política de uso aceptable y una cláusula que exige una licencia separada de Meta si un producto derivado supera los 700 millones de usuarios activos mensuales. Cualquiera que despliegue Idefics3 comercialmente a gran escala debería leer directamente las condiciones de la licencia Llama 3.1 de Meta, no solo la etiqueta Apache-2.0 del repositorio de Idefics3.',
-          '**El Idefics original es el más restrictivo.** Su base LLaMA(1) conlleva la licencia original de Meta, solo para investigación y no comercial, lo que hace que el uso comercial del modelo completo de 9B/80B sea legalmente incierto en el mejor de los casos e inviable en el peor — aunque el codificador de visión y los pesos de conexión tengan licencia MIT por separado.',
+          'La entrada de PromptQuorum para Idefics en su directorio indica «Apache 2.0» y enlaza al repositorio de Idefics3, cuya ficha dice que los checkpoints se publican bajo Apache 2.0. En la práctica, la licencia cambia según la generación.',
+          '**Idefics2 es el caso más simple:** su ficha indica Apache-2.0, y sus dos modelos de origen, el backbone de lenguaje Mistral-7B-v0.1 y el codificador de visión SigLIP, también son Apache-2.0.',
+          '**Idefics3 añade una capa.** Su ficha dice que los checkpoints se publican bajo Apache 2.0 y nombra Meta-Llama-3.1-8B-Instruct como modelo de origen. La [Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) de Meta cubre los materiales de Llama 3.1; incluye una política de uso aceptable; si, en la fecha de lanzamiento de Llama 3.1, los usuarios activos mensuales de los productos o servicios del licenciatario (o de sus afiliadas) superaban los 700 millones en el mes natural anterior, debe solicitar una licencia a Meta; los derivados distribuidos tienen condiciones de atribución y denominación (consulta el texto de la licencia). Quien despliegue Idefics3 con fines comerciales debería leer la licencia de Meta y la ficha del modelo, y buscar asesoría legal si hace falta.',
+          '**El Idefics original es el más restrictivo.** Su ficha dice que los pesos de LLaMA(1) están sujetos a una licencia no comercial centrada en la investigación, que debe solicitarse a Meta, mientras que el codificador de visión CLIP y los pesos adicionales son MIT. La etiqueta de licencia de HuggingFace del repositorio es «other». Lee la ficha antes de cualquier plan comercial.',
         ],
         faqs: [
           {
             q: '¿Idefics es gratuito para uso comercial?',
-            a: 'Depende de la generación. Idefics2 es totalmente Apache-2.0 sin restricciones adicionales. El repositorio de Idefics3 está etiquetado como Apache-2.0, pero su base Llama-3.1-8B-Instruct conlleva las condiciones de la licencia comunitaria Llama 3.1 de Meta, incluida una obligación de licencia separada por encima de los 700 millones de usuarios activos mensuales. El Idefics original conlleva una restricción solo para investigación, no comercial, de su base LLaMA(1).',
+            a: 'Depende de la generación, según las fichas de modelo. La de Idefics2 indica Apache-2.0. La de Idefics3 indica Apache 2.0, y su backbone Llama-3.1-8B-Instruct tiene la Llama 3.1 Community License de Meta, que exige solicitar una licencia por encima de 700 millones de usuarios activos mensuales. La ficha del Idefics original remite, para los pesos de LLaMA(1), a una licencia de investigación no comercial.',
           },
         ],
       },
@@ -1246,22 +1380,24 @@ print(generated_text[0])`,
         id: 'usage-example',
         title: 'Ejemplo de uso real: biblioteca Transformers',
         content: [
-          'Idefics3 se usa mediante las clases `AutoModelForVision2Seq` y `AutoProcessor` de Hugging Face Transformers, documentadas en la [documentación del modelo Idefics3 de Transformers](https://huggingface.co/docs/transformers/en/model_doc/idefics3). Se requiere la versión 4.46 o posterior de Transformers.',
+          'Idefics3 se carga con Hugging Face Transformers mediante `AutoModelForImageTextToText` y `AutoProcessor`, como en la [documentación de Transformers sobre Idefics3](https://huggingface.co/docs/transformers/main/es/model_doc/idefics3), leída el 22 de diciembre de 2026. La ficha del modelo menciona Transformers por encima de 4.46 y aún muestra la clase anterior `AutoModelForVision2Seq`. PromptQuorum no ejecutó este código.',
         ],
-        codeBlock: `# Requiere transformers >= 4.46 (según la documentación del modelo Idefics3 de Hugging Face)
-# pip install transformers pillow torch
+        codeBlock: `# Adaptado de la documentación de Transformers sobre Idefics3; no ejecutado por PromptQuorum
 
-from transformers import AutoProcessor, AutoModelForVision2Seq
+# pip install transformers pillow torch accelerate
+
+from transformers import AutoProcessor, AutoModelForImageTextToText
 from PIL import Image
 import torch
 
 model_id = "HuggingFaceM4/Idefics3-8B-Llama3"
 
 processor = AutoProcessor.from_pretrained(model_id)
-model = AutoModelForVision2Seq.from_pretrained(
+model = AutoModelForImageTextToText.from_pretrained(
     model_id,
-    torch_dtype=torch.float16,
-).to("cuda")
+    dtype=torch.bfloat16,
+    device_map="auto",
+)
 
 image = Image.open("photo.jpg")
 
@@ -1275,35 +1411,35 @@ messages = [
     },
 ]
 prompt = processor.apply_chat_template(messages, add_generation_prompt=True)
-inputs = processor(text=prompt, images=[image], return_tensors="pt").to("cuda")
+inputs = processor(text=prompt, images=[image], return_tensors="pt").to(model.device)
 
 generated_ids = model.generate(**inputs, max_new_tokens=200)
 generated_text = processor.batch_decode(generated_ids, skip_special_tokens=True)
 print(generated_text[0])`,
         codeLanguage: 'python',
-        note: 'Este ejemplo refleja el patrón documentado en la propia ficha de modelo de HuggingFace de Idefics3 y en la documentación de Idefics3 de Transformers — verifícalo con la versión actual de esas páginas antes de programar una integración de producción, ya que la API de Transformers puede evolucionar entre versiones.',
+        note: 'El ejemplo sigue la documentación de Transformers sobre Idefics3, adaptada por PromptQuorum. La API de Transformers cambia entre versiones; compárala con la documentación actual antes de crear un script de integración.',
         items: [
-          '**Hoy no existe una ruta de Ollama o llama.cpp.** Idefics funciona mediante Transformers (o servidores de inferencia compatibles como Text Generation Inference), no mediante ejecutores basados en GGUF.',
-          '**Reducir el parámetro de resolución de imagen puede disminuir el uso de memoria de GPU.** Las fichas de modelo de Idefics2/3 documentan reducir el número de subparches de imagen procesados (denominado `N` en la documentación de Idefics3) como una forma de intercambiar algo de precisión por menos VRAM.',
+          '**No se encontró ninguna vía con Ollama.** Idefics funciona con Transformers. Otros entornos de ejecución tienen su propio soporte: la [lista de modelos compatibles de vLLM](https://docs.vllm.ai/en/latest/models/supported_models/) nombra `Idefics3ForConditionalGeneration`, y [mistral.rs](https://github.com/EricLBuehler/mistral.rs) tiene ejemplos de Idefics 2 e Idefics 3. Consulta las preguntas frecuentes.',
+          '**Los ajustes de resolución de imagen cambian el uso de memoria.** La ficha de Idefics3 describe el ajuste `size={"longest_edge": N*364}`, y la de Idefics2 describe desactivar la división de imágenes como forma de reducir la memoria.',
         ],
       },
       vramGuidance: {
         id: 'vram-guidance',
         title: 'Requisitos de VRAM y hardware',
         content: [
-          'Idefics2 e Idefics3 son notablemente más pesados que checkpoints de LLaVA o MiniCPM-V de tamaño comparable, en gran parte por cómo procesan la resolución de imagen. Estas cifras provienen directamente de la propia ficha de modelo de Idefics2, que documenta explícitamente su rango de VRAM; se espera que Idefics3 (con el mismo número de 8B parámetros y el mismo codificador de visión) sea similar, aunque PromptQuorum no encontró una tabla de VRAM publicada con el mismo nivel de detalle específicamente para Idefics3.',
+          'La ficha de Idefics2 indica el pico de memoria de GPU medido en una H100. PromptQuorum no encontró una tabla equivalente en la ficha de Idefics3; Idefics3 también tiene 8B parámetros, pero sus valores pueden diferir.',
         ],
         columns: ['Configuración', 'VRAM aprox.', 'Notas'],
         rows: [
-          { 'Configuración': 'float16 + flash-attention', 'VRAM aprox.': '~18-20 GB', 'Notas': 'Documentado en la ficha de modelo de Idefics2 como configuración estándar' },
-          { 'Configuración': 'Sin optimizaciones', 'VRAM aprox.': 'Hasta ~55 GB en pico', 'Notas': 'Límite superior de la ficha de modelo de Idefics2 para inferencia sin optimizar' },
-          { 'Configuración': 'Cuantización agresiva', 'VRAM aprox.': '~6-7 GB', 'Notas': 'Límite inferior documentado en la ficha de modelo de Idefics2; espera un compromiso de precisión' },
-          { 'Configuración': 'LLaVA 7B (para comparar)', 'VRAM aprox.': '~6-8 GB', 'Notas': 'Consulta el [análisis de LLaVA](/es/power-local-llm/llava-review) de PromptQuorum' },
+          { 'Configuración': 'float16 + FlashAttention-2', 'VRAM aprox.': '18,1 / 21,0 GB', 'Notas': 'Sin / con división de imagen (ficha de Idefics2)' },
+          { 'Configuración': 'float32, sin FlashAttention-2', 'VRAM aprox.': 'Hasta 54,9 GB', 'Notas': 'Con división de imagen (ficha de Idefics2)' },
+          { 'Configuración': '4 bits (bitsandbytes) + FA2', 'VRAM aprox.': '6,0 / 8,9 GB', 'Notas': 'Sin / con división de imagen (ficha de Idefics2)' },
+          { 'Configuración': 'LLaVA-1.5-7B, 4 bits (comparación)', 'VRAM aprox.': 'Menos de 8 GB', 'Notas': 'README de LLaVA; ver el [análisis de LLaVA](/es/power-local-llm/llava-review)' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'PromptQuorum no realizó sus propias pruebas de hardware para este artículo; estas cifras provienen de la ficha de modelo publicada de Idefics2. Idefics es realmente más pesado que LLaVA 7B o MiniCPM-V en niveles de capacidad comparables — sé honesto contigo mismo sobre la VRAM disponible antes de elegirlo para un despliegue con recursos limitados.',
+            text: 'PromptQuorum no ejecutó benchmarks de hardware para esta página. Las filas de Idefics proceden de la ficha de Idefics2 (H100, pico de memoria de GPU) y la fila de LLaVA de su README con cuantización de 4 bits, por lo que las filas no son comparables de forma directa. La [guía de tareas](https://huggingface.co/docs/transformers/main/en/tasks/idefics) de Transformers indica que el checkpoint de 9B de sus ejemplos necesita al menos 20 GB de memoria de GPU sin cuantizar.',
           },
         ],
       },
@@ -1314,10 +1450,11 @@ print(generated_text[0])`,
           'Idefics3 es un modelo de visión-lenguaje abierto competente, pero es la elección equivocada en las siguientes situaciones:',
         ],
         items: [
-          '**Configuraciones locales con recursos limitados.** Con aproximadamente 18-20 GB de VRAM en su configuración estándar float16, Idefics2/3 necesitan notablemente más memoria de GPU que LLaVA 7B (~6-8 GB) o MiniCPM-V (~5,5 GB). Si tu presupuesto de hardware es una sola GPU de consumo con 8 GB de VRAM o menos, Idefics no es una opción realista sin cuantización agresiva y un compromiso de precisión aceptado.',
-          '**Aplicaciones en tiempo real o de baja latencia.** Un modelo de visión-lenguaje de 8B parámetros que procesa múltiples subparches de imagen por entrada no está pensado para el tiempo de respuesta más rápido posible. Si la latencia es la prioridad, un modelo más pequeño como Moondream (1,8B) responderá más rápido, con capacidad reducida.',
-          '**Un flujo de trabajo directo con Ollama o llama.cpp.** Idefics no está empaquetado actualmente en la biblioteca de Ollama, y la conversión a GGUF presenta problemas de compatibilidad abiertos y sin resolver en el propio GitHub de Ollama. Si tu flujo de trabajo depende específicamente de Ollama, consulta la [guía de modelos de visión de Ollama](/es/power-local-llm/ollama-vision-models-review) de PromptQuorum para modelos que realmente se pueden descargar hoy.',
-          '**Asumir una licencia única y uniforme entre versiones.** Tratar "Idefics" como un solo producto con una sola licencia es un error — verifica qué generación estás desplegando y lee las condiciones de licencia específicas de ese modelo, en particular las obligaciones de la licencia comunitaria Llama 3.1 para Idefics3 a gran escala.',
+          '**Presupuestos de GPU ajustados.** La ficha de Idefics2 indica un pico de 18-21 GB en float16 y de 6-9 GB con cuantización de 4 bits. El README de LLaVA indica menos de 8 GB para LLaVA-1.5-7B en 4 bits, y la ficha de SmolVLM indica 5,02 GB de RAM de GPU mínima para SmolVLM. En una GPU de 8 GB o menos, Idefics necesita cuantización de 4 bits y puede perder algo de precisión.',
+          '**Uso de baja latencia.** PromptQuorum no encontró cifras de latencia en las fichas de Idefics. Un modelo que divide cada imagen en varias subimágenes hace más trabajo por imagen, y los modelos más pequeños necesitan menos memoria (la ficha de SmolVLM indica 3,87 GB para moondream2 y 5,02 GB para SmolVLM).',
+          '**Un flujo con Ollama o llama.cpp.** PromptQuorum no encontró ninguna página de Idefics en la biblioteca de Ollama, y los issues #2183 y #3677 de Ollama son solicitudes de función abiertas. La documentación multimodal de llama.cpp nombra SmolVLM, no Idefics. Para modelos que puedes descargar hoy, consulta la [guía de PromptQuorum sobre modelos de visión en Ollama](/es/power-local-llm/ollama-vision-models-review).',
+          '**Suponer una única licencia para todas las versiones.** Comprueba qué generación despliegas y lee su ficha de modelo, sobre todo las condiciones de licencia de Llama 3.1 detrás de Idefics3.',
+          '**Prompts en otros idiomas.** Las fichas de Idefics2 e Idefics3 indican el inglés como idioma («Language(s) (NLP): en»). Las fichas no dicen nada sobre otros idiomas, así que prueba tu propio idioma y tus documentos antes de depender de él.',
         ],
       },
       alternatives: {
@@ -1328,22 +1465,27 @@ print(generated_text[0])`,
         rows: [
           {
             'Herramienta': '[LLaVA](/es/power-local-llm/llava-review)',
-            'Mejor uso': 'Soporte de herramientas más amplio, incluido el empaquetado para Ollama y llama.cpp; huella de VRAM más ligera con 7B',
+            'Mejor uso': 'Soporte de herramientas más amplio, incluido el empaquetado para Ollama y llama.cpp; su README indica menos de 8 GB en 4 bits para 7B',
             'Licencia': 'Apache-2.0 (código); depende del modelo base para los checkpoints',
           },
           {
             'Herramienta': '[Modelos de visión de Ollama](/es/power-local-llm/ollama-vision-models-review)',
-            'Mejor uso': 'Configuración local más sencilla mediante `ollama pull`/`ollama run`; Idefics no está entre ellos al momento de este análisis',
+            'Mejor uso': 'Configuración local más simple con `ollama pull`/`ollama run`; allí no se encontró página de Idefics el 22 de diciembre de 2026',
             'Licencia': 'Varía según el modelo',
           },
           {
-            'Herramienta': 'MLC Chat',
-            'Mejor uso': 'Implementación en el dispositivo multiplataforma; centrada principalmente en texto al momento de este análisis — verifica el soporte de visión actual antes de depender de él',
+            'Herramienta': '[SmolVLM](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct)',
+            'Mejor uso': 'Modelo más pequeño de HuggingFace basado en Idefics3 (según su ficha); incluido en la documentación de llama.cpp',
+            'Licencia': 'Apache-2.0',
+          },
+          {
+            'Herramienta': '[MLC Chat](/es/power-local-llm/mlc-chat-review)',
+            'Mejor uso': 'App de chat en el dispositivo; el análisis de PromptQuorum indica que no tiene soporte oficial de visión',
             'Licencia': 'Apache-2.0',
           },
           {
             'Herramienta': 'APIs de VLM en la nube (GPT-4o, Claude, visión de Gemini)',
-            'Mejor uso': 'Capacidad multimodal a menudo superior a la de los modelos locales de este tamaño; sin hardware ni configuración local, pero los prompts y las imágenes se envían al proveedor',
+            'Mejor uso': 'No requiere configuración local; los prompts y las imágenes van al proveedor',
             'Licencia': 'Propietaria (API de pago)',
           },
         ],
@@ -1358,23 +1500,31 @@ print(generated_text[0])`,
           },
           {
             q: '¿Qué versión de Idefics debería usar — Idefics, Idefics2 o Idefics3?',
-            a: 'Idefics3 para la mayoría de las tareas hoy — tiene el mejor OCR y comprensión de documentos de los tres. Idefics2 sigue siendo relevante si necesitas específicamente una pila totalmente Apache-2.0 sin condiciones derivadas de Llama. El Idefics original está en gran medida superado y conlleva una restricción de licencia solo para investigación.',
+            a: 'Idefics3 para la mayoría de las tareas: su ficha indica puntuaciones de documentos y OCR superiores a las de Idefics2. Idefics2 si quieres un backbone Mistral-7B-v0.1 sin condiciones de Llama 3.1. El Idefics original es el más antiguo, y su ficha remite, para los pesos de LLaMA(1), a una licencia de investigación no comercial.',
           },
           {
             q: '¿Idefics es completamente de código abierto y gratuito para uso comercial?',
-            a: 'Depende de la generación. Idefics2 es totalmente Apache-2.0. El repositorio de Idefics3 está etiquetado como Apache-2.0, pero su base Llama-3.1-8B-Instruct conlleva las condiciones de la licencia comunitaria Llama 3.1 de Meta, incluidas obligaciones por encima de los 700 millones de usuarios activos mensuales. El Idefics original tiene una restricción solo para investigación, no comercial, de su base LLaMA(1).',
+            a: 'Depende de la generación, según las fichas de modelo. La de Idefics2 indica Apache-2.0. La de Idefics3 indica Apache 2.0, y su backbone Llama-3.1-8B-Instruct tiene la Llama 3.1 Community License de Meta, con una cláusula de solicitud de licencia por encima de 700 millones de usuarios activos mensuales. La ficha del Idefics original remite, para los pesos de LLaMA(1), a una licencia de investigación no comercial.',
           },
           {
             q: '¿Cuánta VRAM necesita Idefics?',
-            a: 'Idefics2 (y probablemente Idefics3, con el mismo número de 8B parámetros y el mismo codificador de visión) necesita aproximadamente 18-20 GB de VRAM en la configuración estándar float16 con flash-attention documentada en la ficha de modelo de Idefics2, o tan solo 6-7 GB con cuantización agresiva y un compromiso de precisión. Esto es notablemente más pesado que LLaVA 7B o MiniCPM-V.',
+            a: 'La ficha de Idefics2 indica un pico de 18,1 GB de memoria de GPU en float16 con FlashAttention-2 (21,0 GB con división de imagen) y de 6,0-8,9 GB con cuantización de 4 bits con bitsandbytes, medidos en una H100. PromptQuorum no encontró una tabla así en la ficha de Idefics3. El README de LLaVA indica menos de 8 GB para LLaVA-1.5-7B en 4 bits.',
           },
           {
             q: '¿Puedo ejecutar Idefics mediante Ollama?',
-            a: 'No al momento de este análisis. Idefics no está empaquetado actualmente en la biblioteca de modelos de Ollama, y la conversión a GGUF presenta problemas de compatibilidad abiertos en el propio repositorio de GitHub de Ollama. Idefics funciona en su lugar mediante Hugging Face Transformers.',
+            a: 'PromptQuorum no encontró ninguna página de Idefics en la biblioteca de Ollama el 22 de diciembre de 2026, y los issues #2183 (Idefics original) y #3677 (Idefics2) de Ollama son solicitudes de función abiertas. Idefics funciona con Hugging Face Transformers; consulta la siguiente pregunta para otros entornos.',
           },
           {
             q: '¿Idefics está basado en Flamingo de DeepMind?',
-            a: 'Idefics se describe explícitamente en su propia ficha de modelo como "una reproducción de acceso abierto de Flamingo, un modelo de visión-lenguaje propietario desarrollado por DeepMind." Idefics2 e Idefics3 son sucesores arquitectónicamente independientes creados por el mismo equipo de HuggingFace M4.',
+            a: 'Sí, según la ficha del Idefics original, que lo describe como una reproducción de acceso abierto de Flamingo, un modelo visual de lenguaje cerrado desarrollado por Deepmind. Idefics2 e Idefics3 son modelos posteriores del mismo equipo HuggingFace M4.',
+          },
+          {
+            q: '¿Puedo ejecutar Idefics3 fuera de Transformers?',
+            a: 'En parte. La lista de modelos compatibles de vLLM nombra Idefics3ForConditionalGeneration con HuggingFaceM4/Idefics3-8B-Llama3, y el proyecto mistral.rs tiene ejemplos de Idefics 2 e Idefics 3. La documentación multimodal de llama.cpp nombra SmolVLM y SmolVLM2, no Idefics. PromptQuorum no ejecutó ninguna de estas vías.',
+          },
+          {
+            q: '¿Hay un modelo de HuggingFace más reciente que Idefics3?',
+            a: 'HuggingFace publicó después SmolVLM y SmolVLM2. La ficha de SmolVLM dice que su arquitectura se basa en Idefics3 y que los checkpoints se publican bajo Apache 2.0. PromptQuorum no encontró ninguna declaración de que SmolVLM sustituya a Idefics.',
           },
         ],
       },
@@ -1382,18 +1532,24 @@ print(generated_text[0])`,
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Idefics es una familia de modelos de visión-lenguaje abiertos genuinamente útil, e Idefics3 en particular funciona bien para tareas intensivas en OCR de documentos y razonamiento multi-imagen donde su huella de aproximadamente 18-20 GB de VRAM es asequible. Sin embargo, no es un reemplazo directo para modelos de visión locales más ligeros: necesita notablemente más memoria de GPU que LLaVA 7B o MiniCPM-V, no tiene empaquetado para Ollama ni llama.cpp al momento de este análisis, y su situación de licencia difiere realmente según la generación — la pila Apache-2.0 limpia de Idefics2 es una propuesta legal distinta de las obligaciones de la licencia comunitaria Llama 3.1 de Idefics3. Elige Idefics3 para comprensión de documentos y calidad de OCR cuando dispongas de la memoria de GPU necesaria; elige específicamente Idefics2 si una pila puramente Apache-2.0 importa; y elige LLaVA, mediante el [análisis de LLaVA](/es/power-local-llm/llava-review) de PromptQuorum, o uno de los modelos de la [guía de modelos de visión de Ollama](/es/power-local-llm/ollama-vision-models-review), para hardware local más ligero o flujos de trabajo basados en Ollama.',
+          'Según su ficha, Idefics3 es la generación Idefics más reciente, con puntuaciones de documentos y OCR superiores a las de Idefics2, y encaja en trabajos centrados en documentos si dispones de memoria de GPU: la ficha de Idefics2 indica 18-21 GB en float16 y 6-9 GB con cuantización de 4 bits. El repositorio de Idefics3 no muestra ninguna actualización de modelo desde septiembre de 2024, solo una edición de la ficha el 2 de diciembre de 2024. Las licencias cambian según la generación: Idefics2 indica Apache-2.0, mientras que Idefics3 añade las condiciones de Llama 3.1 de Meta. Elige Idefics3 para comprensión de documentos si la memoria y la licencia encajan; Idefics2 si quieres un backbone Mistral; SmolVLM para una huella menor; y, para flujos con Ollama, el [análisis de LLaVA de PromptQuorum](/es/power-local-llm/llava-review) o la [guía de modelos de visión en Ollama](/es/power-local-llm/ollama-vision-models-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Ficha de modelo Idefics-80B](https://huggingface.co/HuggingFaceM4/idefics-80b) — declaración de reproducción de Flamingo, estructura de licencia, tamaños de modelo.',
-          '[Ficha de modelo Idefics2-8b](https://huggingface.co/HuggingFaceM4/idefics2-8b) — modelos base, licencia Apache-2.0, rango de VRAM documentado.',
-          '[Ficha de modelo Idefics3-8B-Llama3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — modelo base, etiqueta de licencia, detalles de publicación.',
-          '[Documentación de Transformers de Idefics3](https://huggingface.co/docs/transformers/en/model_doc/idefics3) — ejemplo de uso, versión mínima de Transformers.',
-          '[Licencia comunitaria Meta Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — condiciones de licencia heredadas por la base de lenguaje de Idefics3.',
-          '[Ticket de GitHub de Ollama #2183](https://github.com/ollama/ollama/issues/2183) y [ticket #3677](https://github.com/ollama/ollama/issues/3677) — solicitudes de funcionalidad abiertas que confirman que Idefics no está empaquetado actualmente en la biblioteca de Ollama.',
+          '[Ficha del modelo Idefics-80B](https://huggingface.co/HuggingFaceM4/idefics-80b) — reproducción de Flamingo, estructura de licencia, tamaños de modelo.',
+          '[Ficha del modelo Idefics2-8b](https://huggingface.co/HuggingFaceM4/idefics2-8b) — modelos de origen, etiqueta Apache-2.0, mención de un modelo diez veces menor, pico de memoria de GPU medido.',
+          '[Ficha del modelo Idefics3-8B-Llama3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — modelos de origen, mención de Apache 2.0, tabla de benchmarks, campo de idioma, versión de Transformers.',
+          '[Informe técnico de Idefics3 en arXiv](https://arxiv.org/abs/2408.12637) — fecha de envío: 22 de agosto de 2024.',
+          '[Documentación de Transformers sobre Idefics3](https://huggingface.co/docs/transformers/main/es/model_doc/idefics3) — ejemplo de uso actual.',
+          '[Guía de tareas de Transformers para Idefics](https://huggingface.co/docs/transformers/main/en/tasks/idefics) — al menos 20 GB de memoria de GPU para el checkpoint de 9B de sus ejemplos.',
+          '[Meta Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) — condiciones de los materiales de Llama 3.1, incluida la cláusula de 700 millones de usuarios activos mensuales.',
+          '[Issue de GitHub de Ollama #2183](https://github.com/ollama/ollama/issues/2183) y [issue #3677](https://github.com/ollama/ollama/issues/3677) — solicitudes de función abiertas para Idefics e Idefics2.',
+          '[Modelos compatibles de vLLM](https://docs.vllm.ai/en/latest/models/supported_models/) y [mistral.rs](https://github.com/EricLBuehler/mistral.rs) — soporte fuera de Transformers.',
+          '[Documentación multimodal de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) — nombra SmolVLM, no Idefics.',
+          '[Ficha del modelo SmolVLM-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct) — arquitectura basada en Idefics3, Apache 2.0, tabla de RAM de GPU mínima.',
+          '[Repositorio de LLaVA](https://github.com/haotian-liu/LLaVA) — cifra de memoria en 4 bits para LLaVA-1.5-7B.',
         ],
       },
       relatedReading: {
@@ -1409,13 +1565,13 @@ print(generated_text[0])`,
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Análisis de Idefics (2026): los modelos de visión-lenguaje abiertos de HuggingFace, evaluados con honestidad',
+      headline: 'Análisis de Idefics (2026): los modelos de visión-lenguaje abiertos de HuggingFace, comparados a partir de sus fichas',
       description:
-        'Análisis de Idefics 2026: la familia de modelos de visión-lenguaje abiertos de HuggingFace. Idefics vs Idefics2 vs Idefics3 comparados con honestidad — matices de licencia, requisitos reales de VRAM y qué versión usar hoy.',
+        'Análisis de Idefics: Idefics, Idefics2 e Idefics3 comparados en licencias, VRAM de las fichas de modelo, benchmarks y SmolVLM, un modelo posterior.',
       url: 'https://www.promptquorum.com/es/power-local-llm/idefics-review',
       inLanguage: 'es',
       datePublished: '2026-09-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-22',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1443,20 +1599,20 @@ print(generated_text[0])`,
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/idefics-review-hero-ja.webp',
-    title: 'Idefics レビュー:HuggingFaceのオープンなビジョン言語モデルを正直に評価する',
-    seoTitle: 'Idefics レビュー:Idefics vs Idefics2 vs Idefics3',
+    title: 'Idefics レビュー:HuggingFaceのオープンなビジョン言語モデルをモデルカードから比較する',
+    seoTitle: 'Idefics レビュー:Idefics2/3の違い',
     intro:
-      'IdeficsはHuggingFaceのM4チームが開発したオープンなビジョン言語モデルのファミリーであり、DeepMindのFlamingoのオープンな再現として明確に設計されている。このファミリーには3世代——オリジナルのIdefics、Idefics2、Idefics3——があり、互換性はない。それぞれ異なるベース言語モデルを使い、実務上のライセンスも異なり、ハードウェア要件も大きく異なる。本レビューでは実際の歴史、今日実際に使うべきバージョン、正直なVRAM数値、そして特にリソースの限られたローカル環境においてIdeficsが向いていない点を扱う。既存ユーザー基盤の大きい比較可能なオープンビジョン言語モデルについてはPromptQuorumの[LLaVAレビュー](/ja/power-local-llm/llava-review)を、Ollama経由でビジョンモデルを動かす方法(Idefics は現時点でOllama用にパッケージ化されていない)については[Ollamaビジョンモデルガイド](/ja/power-local-llm/ollama-vision-models-review)を参照してほしい。',
+      'IdeficsはHuggingFaceのM4チームが開発したオープンなビジョン言語モデルのファミリーで、DeepMindのFlamingoのオープンな再現として設計されています。このファミリーにはオリジナルのIdefics、Idefics2、Idefics3の3世代があり、互換性はありません。それぞれ異なるベース言語モデルを使い、実際のライセンスも異なり、ハードウェア要件も大きく異なります。本レビューでは、これまでの経緯、今日どのバージョンを使うべきか、VRAMの数値、そして特にリソースの限られたローカル環境でIdeficsが向いていない点を扱います。より幅広いツール対応を持つ比較対象のオープンビジョン言語モデルについてはPromptQuorumの[LLaVAレビュー](/ja/power-local-llm/llava-review)を、Ollamaでビジョンモデルを動かす方法については[Ollamaビジョンモデルガイド](/ja/power-local-llm/ollama-vision-models-review)をご覧ください(2026年12月22日にOllamaのライブラリでIdeficsのページは見つかりませんでした)。',
     metaDescription:
-      'Idefics レビュー2026:HuggingFaceのオープンなビジョン言語モデルファミリー。Idefics vs Idefics2 vs Idefics3を正直に比較——ライセンスの注意点、実際のVRAM要件、今日使うべきバージョン。',
+      'Idefics、Idefics2、Idefics3をライセンス、モデルカードのVRAM、ベンチマークで比較し、後から出たSmolVLMにも触れます。',
     twitterDescription:
-      'Idefics レビュー2026:HuggingFace M4のオープンなビジョン言語モデルファミリー、DeepMindのFlamingoの明確な再現。Idefics vs Idefics2 vs Idefics3——ライセンスの注意点、正直なVRAM数値、実際に使うべきモデル。',
+      'Idefics、Idefics2、Idefics3の比較:世代ごとのライセンス、Idefics2のモデルカードに記載のVRAM、開発者が公表したベンチマーク、SmolVLMの位置づけ。',
     audience:
-      'オープンなビジョン言語モデルを評価している開発者や研究者で、マーケティング上の主張ではなく、ライセンスとハードウェアのトレードオフを含むIdeficsの3世代の正直な比較を求める人。',
+      'オープンなビジョン言語モデルを評価している開発者や研究者で、マーケティング上の主張ではなく、ライセンスとハードウェアのトレードオフを含むIdeficsの3世代の比較を求める方向けです。',
     readTime: '11分で読めます',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -1470,30 +1626,31 @@ print(generated_text[0])`,
       'idefics vs llava',
       'flamingo オープン再現',
     ],
-    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'Flamingo'],
+    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'SmolVLM', 'Flamingo'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
     leadAnswerBlock:
-      '**IdeficsはHuggingFaceのM4チームによるオープンなビジョン言語モデルのファミリーであり、DeepMindのFlamingoの明確なオープン再現として構築された。** 3世代存在する:オリジナルのIdefics(9B/80B、2023年)、Idefics2(8B、2024年4月)、Idefics3(8B、2024年8月)。今日実際に使うなら、ほとんどのタスクにおいてIdefics3が現在の推奨だ——OCR、文書理解、視覚的推論の点でIdefics2を大幅に上回っており、そのIdefics2自体もオリジナルのIdeficsと同等の性能を保ちながら「10分の1のサイズ」だった。ライセンスには注意が必要だ:Idefics2のMistral-7B-v0.1というベースはスタック全体をApache-2.0に保つが、Idefics3のLlama-3.1-8B-Instructというベースは、モデルリポジトリ自体のApache-2.0タグに加えて、MetaのLlama 3.1コミュニティライセンスの条件も伴う。Ideficsは現時点で[Ollamaのライブラリ](https://ollama.com/library)にはパッケージ化されておらず——GGUF変換には本レビュー時点で未解決の互換性問題がある。より幅広いツール対応を持つ比較可能なオープンVLMについては、PromptQuorumの[LLaVAレビュー](/ja/power-local-llm/llava-review)を参照してほしい。',
+      '**IdeficsはHuggingFace M4チームによるオープンなビジョン言語モデルのファミリーで、DeepMindのFlamingoのオープンな再現として作られました。** 最新はIdefics3(8B、2024年8月)です。モデルカードはApache 2.0とし、バックボーンにはLlama 3.1の条件が付きます。Idefics2のカードはfloat16で18~21 GBのVRAMと記載しています。',
     quickAnswerTop: {
       en: {
-        question: 'Ideficsとは何か。実際にはIdefics、Idefics2、Idefics3のどれを使うべきか?',
+        question: 'Ideficsとは何ですか。Idefics、Idefics2、Idefics3のどれを使えばよいですか?',
         answer:
-          'IdeficsはHuggingFace M4によるオープンなビジョン言語モデルのファミリーであり、DeepMindのFlamingoの明確なオープン再現として構築された。今日ほとんどのタスクにはIdefics3(8B、2024年8月22日リリース)を使うべきだ——3つの中で最も強力なOCR、文書理解、視覚的推論を持つ現行世代である。Idefics2(8B、2024年4月)は、Llama由来の条件を含まない純粋なApache-2.0ライセンスがユースケース上重要な場合には引き続き有効だ。そのベースがLlama 3.1ではなくMistral-7B-v0.1だからである。オリジナルのIdefics(9B/80B、2023年)は大部分が過去のものとなっている——Idefics2と同等の性能に対して10倍の大きさがあり、オリジナルのLLaMAリリースから受け継いだ研究専用のライセンス制限を伴う。3つのいずれも現時点でOllamaのライブラリにはパッケージ化されていない。',
+          'IdeficsはHuggingFace M4チームによるオープンなビジョン言語モデルのファミリーで、初代のモデルカードはDeepmindが開発したクローズドな視覚言語モデルFlamingoのオープンアクセスな再現と説明しています。多くのタスクでは、3世代のうち最新のIdefics3(8B、2024年8月)が候補になり、そのモデルカードはIdefics2よりDocVQAとMathVistaのスコアが高いと記載しています。Llama 3.1の条件なしでMistral-7B-v0.1のバックボーンを使いたい場合は、Idefics2(8B、2024年4月)が合います。初代Idefics(9B/80B、2023年)は最も古い世代で、モデルカードはLLaMA(1)の重みについて非商用の研究用ライセンスに言及しています。PromptQuorumは2026年12月22日にOllamaのライブラリでIdeficsのページを見つけられませんでした。',
         bullets: [
-          '3世代が存在する:Idefics(2023年、9B/80B)、Idefics2(2024年4月、8B)、Idefics3(2024年8月、8B)——それぞれのHuggingFaceモデルカードで確認済み。',
-          'Idefics3は今日ほとんどのタスクに対する現在の推奨:3つの中で最も強力なOCRと文書理解を持つ。',
-          'ライセンスの注意点:Idefics2(Mistral-7Bベース)は完全にApache-2.0;Idefics3(Llama-3.1-8B-Instructベース)はリポジトリのApache-2.0タグに加えてMetaのLlama 3.1コミュニティライセンスの条件を伴う。',
-          'オリジナルのIdeficsはLLaMA(1)ベースからの研究専用ライセンス制限を伴い、大部分が過去のものとなっている。',
-          'VRAM:Idefics2/3はflash-attention付きfloat16で約18〜20GBが必要、または積極的な量子化で6〜7GB程度——LLaVA 7BやMiniCPM-Vより重い。',
-          'Ideficsは現時点でOllamaのライブラリにはパッケージ化されていない;GGUF変換の困難さを追跡するGitHubの未解決issueが存在する。',
+          '3世代あります:Idefics(2023年、9B/80B)、Idefics2(2024年4月、8B)、Idefics3(2024年8月、8B)。2026年12月22日に読み取ったHuggingFaceのモデルカードによります。',
+          'Idefics3が最新です。モデルカードはDocVQAでIdefics2の74.0に対し87.7と記載しています(開発者が公表したスコア)。',
+          'ライセンス:Idefics2のカードはApache-2.0(Mistral-7B-v0.1バックボーン)、Idefics3のカードはチェックポイントをApache 2.0で公開すると記載しており、バックボーンのLlama-3.1-8B-InstructにはMetaのLlama 3.1ライセンス条件が付きます。',
+          '初代Ideficsのカードは、LLaMA(1)の重みについて非商用の研究用ライセンスに言及しており、HuggingFaceのライセンスタグは「other」です。',
+          'VRAM:Idefics2のモデルカードは、FlashAttention-2を使うfloat16でピークGPUメモリ18.1~21.0 GB、4ビット量子化で6.0~8.9 GBと記載しています(H100での測定)。',
+          'PromptQuorumはOllamaのライブラリでIdeficsのページを見つけられませんでした。Ollamaのissue #2183と#3677は未解決の機能リクエストです。',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
       { label: 'クイックアンサー', anchor: 'quick-answer' },
       { label: '歴史:HuggingFace M4とFlamingoの再現', anchor: 'history' },
       { label: 'Idefics vs Idefics2 vs Idefics3:実際に何が変わったか', anchor: 'versions' },
+      { label: 'ベンチマーク:Idefics3とIdefics2(開発者の公表値)', anchor: 'benchmarks' },
       { label: 'ライセンスの注意点:単純なApache-2.0ではない', anchor: 'license' },
       { label: '実際の使用例:Transformersライブラリ', anchor: 'usage-example' },
       { label: 'VRAMとハードウェア要件', anchor: 'vram-guidance' },
@@ -1512,29 +1669,29 @@ print(generated_text[0])`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'IdeficsはHuggingFace M4によるDeepMindのFlamingoのオープン再現であり、現在は第3世代(Idefics3、8B、2024年8月)に達し、3つのバージョンでライセンスとVRAM要件が大きく異なり、現時点ではOllamaのモデルライブラリにパッケージ化されていない。',
+            text: 'IdeficsはHuggingFace M4チームによるDeepMindのFlamingoのオープンな再現で、最新世代はIdefics3(8B、2024年8月)です。ライセンス条件とVRAMの数値は3世代で異なります。',
           },
           {
             type: 'plain-terms',
-            text: 'IdeficsはHuggingFaceが作った、画像を見てそれについての質問に答えられるAIモデルのファミリーで、LLaVAに似ている——本レビューでは3つのバージョンのうちどれを実際に使うべきか、GPUメモリのコスト、そして不足している点を説明する。',
+            text: 'IdeficsはHuggingFaceが作った、画像を見てその内容に関する質問に答えられるAIモデルのファミリーで、LLaVAに似ています。本レビューでは、3つのバージョンのどれを使うべきか、GPUメモリの必要量、向いていない点を説明します。',
           },
         ],
         items: [
-          '3世代が存在する:Idefics(2023年)、Idefics2(2024年4月)、Idefics3(2024年8月)——それぞれ別個のモデルであり、単純なアップグレードではない。',
-          'Idefics3は今日ほとんどのタスクに対する現在の推奨;Idefics2に比べOCRと文書理解を大幅に改善している。',
-          '世代によってライセンスの性質が異なる:オリジナルのIdeficsは研究専用の制限を持つ;Idefics2は完全にApache-2.0(Mistral-7Bベース);Idefics3はApache-2.0のリポジトリタグに加えてLlama 3.1コミュニティライセンスの条件を伴う(Llama-3.1-8B-Instructベース)。',
-          'VRAM:Idefics2/3はfloat16で約18〜20GB、または積極的な量子化で6〜7GB——LLaVA 7BやMiniCPM-Vより重い。',
-          '本レビュー時点でOllamaのライブラリにはパッケージ化されていない;GGUF変換の困難さを追跡するGitHubの未解決issueが存在する。',
-          '最も適した用途:十分なGPUメモリがある文書中心のOCRと複数画像の推論タスクであり、リソースの限られた環境やリアルタイム用途のローカルセットアップではない。',
+          '3世代があります:Idefics(2023年)、Idefics2(2024年4月)、Idefics3(2024年8月)。それぞれ別のモデルで、単純なアップグレードではありません。',
+          'Idefics3が最新世代で、モデルカードはIdefics2よりOCRと文書のスコアが高いと記載しています(開発者の公表値、ベンチマークの節を参照)。',
+          'ライセンスは世代ごとに異なります。初代のカードはLLaMA(1)の重みに非商用の研究用ライセンスを挙げ、Idefics2のカードはApache-2.0、Idefics3のカードはApache 2.0とし、バックボーンのLlama-3.1-8B-InstructにはLlama 3.1のライセンス条件が付きます。',
+          'VRAM:Idefics2のモデルカードはfloat16で18~21 GB、4ビット量子化で6~9 GBと記載しています。LLaVAのREADMEはLLaVA-1.5-7Bの4ビットで8 GB未満と記載しています。',
+          'PromptQuorumはOllamaのライブラリでIdeficsのページを見つけられず、issue #2183と#3677は未解決の機能リクエストです。Idefics3をベースにしたHuggingFaceの後続モデルSmolVLMは、llama.cppのドキュメントに掲載されています。',
+          '向いている用途:GPUメモリに余裕がある環境での、文書中心のOCRと複数画像の推論です。リソースの限られた環境やリアルタイム用途のローカル環境には向きません。',
         ],
         callouts: [
           {
             type: 'warning',
-            text: '更新停止の警告:Idefics3リポジトリ(ファミリーで最新)の最終更新は2024年12月2日(モデルカードの編集)です。プロジェクトは保守されていない可能性があるため、依存する前にHuggingFaceのモデルカードで現在の状況を確認してください。',
+            text: '更新停止の可能性に関する警告:Idefics3のリポジトリ(Idefics系で最新)の最終変更は2024年12月2日のモデルカード編集で、モデルファイルは2024年9月かそれ以前のものです。プロジェクトはメンテナンスされていない可能性があり、HuggingFaceの後続の取り組みはSmolVLMシリーズです。利用前にモデルカードをご確認ください。',
           },
           {
             type: 'note',
-            text: 'PromptQuorumはこれらの事実を、idefics-80b、idefics2-8b、Idefics3-8B-Llama3のHuggingFaceモデルカード、およびOllamaのライブラリとGitHubのissueトラッカーに照らして直接確認した——正確なリンクは出典セクションを参照。',
+            text: 'PromptQuorumは2026年12月22日に、idefics-80b、idefics2-8b、Idefics3-8B-Llama3のHuggingFaceモデルカード、Transformersのドキュメント、Ollamaのissueトラッカーを読み取りました。PromptQuorum独自のベンチマークは実施していません。正確なリンクは出典の節にあります。',
           },
         ],
       },
@@ -1542,15 +1699,15 @@ print(generated_text[0])`,
         id: 'history',
         title: '歴史:HuggingFace M4とFlamingoの再現',
         content: [
-          '**オリジナルの[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b)のモデルカードには、「DeepMindが開発したクローズドソースのビジョン言語モデルであるFlamingoのオープンアクセス再現」であると明確に記載されている。** これは2023年にHuggingFaceのM4チームによって、9Bと80Bという2つのサイズで公開され、ビジョンエンコーダーとLLaMA(1)言語モデルベースを組み合わせたものだ。',
-          '**オリジナルのIdeficsは単一の寛容なライセンスではなく、混合ライセンスを伴う。** そのビジョンエンコーダーと新たに学習された接続パラメータはMITの下で公開されているが、LLaMA(1)言語モデルベースは、LLaMAに対するMetaのオリジナルの研究専用・非商用ライセンスの遵守を要求する。これにより、スタックの一部にMITタグが付いているにもかかわらず、オリジナルのIdeficsはほとんどの場合商用利用には適さない。',
-          '**2024年4月頃にリリースされたIdefics2(8B)**は、LLaMA(1)ベースを[Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1)に置き換え、[SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384)ビジョンエンコーダーと組み合わせた。両方のベースモデルがApache-2.0であるため、Idefics2自身の[モデルカード](https://huggingface.co/HuggingFaceM4/idefics2-8b)には、モデル全体がApache-2.0であると記載されている——これによりオリジナルのIdeficsのライセンス問題が解決された。HuggingFace自身の説明によれば、Idefics2はIdefics-80Bとほぼ同等の性能を約10分の1のサイズで達成し、OCRと文書理解が大幅に向上している。',
-          '**2024年8月22日にリリースされたIdefics3(8B)**は、SigLIPビジョンエンコーダーを維持しつつ、言語ベースを[Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)に切り替えた。その[モデルカード](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3)には、特に文書理解、OCR、視覚的推論においてIdefics2を大幅に上回ることが示されている。Hugging Face Transformersのバージョン4.46で追加された。',
+          '**初代[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b)のモデルカードは、DeepMindが開発したクローズドな視覚言語モデルFlamingoのオープンアクセスな再現と説明しています。** HuggingFace M4チームが2023年に9Bと80Bの2サイズで公開し、ビジョンエンコーダーとLLaMA(1)の言語モデルバックボーンを組み合わせています。',
+          '**初代Ideficsはモデルカードによると混合ライセンスです。** カードはCLIPビジョンエンコーダーと追加の重みをMITとし、LLaMA(1)の重みにはMetaの非商用研究ライセンスが適用されると記載しています。このライセンスは利用者がMetaに直接申請する必要があります。商用利用を検討する場合は、カードとMetaの条件をお読みください。',
+          '**Idefics2(8B、2024年4月)**は、LLaMA(1)のバックボーンを[Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1)に置き換え、[SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384)ビジョンエンコーダーと組み合わせました。[モデルカード](https://huggingface.co/HuggingFaceM4/idefics2-8b)はApache-2.0と記載し、親モデル2つもApache-2.0であるため、初代のLLaMA(1)の制限は避けられます。カードは、10分の1の大きさのモデルでIdefics1から性能が大きく向上したと説明しています。',
+          '**Idefics3(8B、2024年8月)**は、SigLIPビジョンエンコーダーを維持し、言語バックボーンを[Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)に切り替えました。[技術レポート](https://arxiv.org/abs/2408.12637)は2024年8月22日にarXivに投稿されています。[モデルカード](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3)は、文書、OCR、推論のベンチマークでIdefics2より高いスコアを記載し(下記参照)、Transformersの4.46超を挙げています。',
         ],
         faqs: [
           {
-            q: 'IdeficsはDeepMindのFlamingoの再現なのか?',
-            a: 'はい。オリジナルのIdeficsのモデルカードには、「DeepMindが開発したクローズドソースのビジョン言語モデルであるFlamingoのオープンアクセス再現」であると明確に記載されている。Idefics2とIdefics3は、同じ系譜の上で独立してアーキテクチャ設計された、HuggingFace M4によるその後の世代である。',
+            q: 'IdeficsはDeepMindのFlamingoの再現なのですか?',
+            a: 'はい。初代Ideficsのモデルカードは、DeepMindが開発したクローズドな視覚言語モデルFlamingoのオープンアクセスな再現と説明しています。Idefics2とIdefics3は同じHuggingFace M4チームの後続モデルで、それぞれのカードが独自のアーキテクチャを説明しています。',
           },
         ],
       },
@@ -1558,7 +1715,7 @@ print(generated_text[0])`,
         id: 'versions',
         title: 'Idefics vs Idefics2 vs Idefics3:実際に何が変わったか',
         content: [
-          '3世代は異なるベースアーキテクチャを持つ別個のモデルであり、段階的にバージョンが上がる単一モデルではない。以下は、各モデル自身のHuggingFaceカードに照らして確認した実際の相違点だ。',
+          '3世代は、バージョン違いの1つのモデルではなく、バックボーンの異なる別々のモデルです。以下は、2026年12月22日に読み取ったHuggingFaceのモデルカードの記載です。',
         ],
         itemHeadings: true,
         columns: ['バージョン', 'リリース', 'ベース', '備考'],
@@ -1567,36 +1724,52 @@ print(generated_text[0])`,
             'バージョン': '[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b)(9B/80B)',
             'リリース': '2023年',
             'ベース': 'LLaMA(1) + 独自ビジョンエンコーダー',
-            '備考': 'LLaMA(1)由来の研究専用ライセンス制限;大部分が過去のものとなっている',
+            '備考': 'LLaMA(1)は非商用の研究用ライセンス。最も古い',
           },
           {
             'バージョン': '[Idefics2](https://huggingface.co/HuggingFaceM4/idefics2-8b)(8B)',
             'リリース': '2024年4月',
             'ベース': 'Mistral-7B-v0.1 + SigLIP',
-            '備考': '完全にApache-2.0;10分の1のサイズでIdefics-80Bに匹敵',
+            '備考': 'カード上はApache-2.0。Idefics1の10分の1の大きさ',
           },
           {
             'バージョン': '[Idefics3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3)(8B)',
-            'リリース': '2024年8月22日',
+            'リリース': '2024年8月',
             'ベース': 'Llama-3.1-8B-Instruct + SigLIP',
-            '備考': '3つの中で最良のOCR/文書理解;Llama 3.1のライセンス条件が適用される',
+            '備考': 'カード上はDocVQA/MathVistaが高い。Llama 3.1の条件あり',
           },
         ],
-        note: 'PromptQuorumは本レビュー時点で、公式に確認された「Idefics4」を発見できなかった。Idefics3が最新世代であり、ほとんどのタスクに対する現在の推奨である。',
+        note: 'PromptQuorumは2026年12月22日に「Idefics4」の存在を示す情報を見つけられませんでした。HuggingFaceで検索すると、同名の無関係なユーザーリポジトリが1件あるだけで、HuggingFaceM4組織のIdefics系リポジトリではIdefics3が最新です。HuggingFaceの後続のモデルシリーズはSmolVLMで、代替の表に載せています。',
+      },
+      benchmarks: {
+        id: 'benchmarks',
+        title: 'Idefics3とIdefics2:開発者が公表したベンチマーク',
+        content: [
+          'Idefics3のモデルカードは、技術的な要約にある5つのベンチマークすべてで、Idefics3-8BがIdefics2-8Bより高いスコアだと記載しています。スコアは開発者によるもので、PromptQuorumはこれらのベンチマークを実行していません。',
+        ],
+        columns: ['ベンチマーク', 'Idefics2-8B', 'Idefics3-8B'],
+        rows: [
+          { 'ベンチマーク': 'MMMU (val)', 'Idefics2-8B': '45.2', 'Idefics3-8B': '46.6' },
+          { 'ベンチマーク': 'MathVista (test)', 'Idefics2-8B': '52.2', 'Idefics3-8B': '58.4' },
+          { 'ベンチマーク': 'MMStar (val)', 'Idefics2-8B': '49.5', 'Idefics3-8B': '55.9' },
+          { 'ベンチマーク': 'DocVQA (test)', 'Idefics2-8B': '74.0', 'Idefics3-8B': '87.7' },
+          { 'ベンチマーク': 'TextVQA (val)', 'Idefics2-8B': '73.0', 'Idefics3-8B': '74.9' },
+        ],
+        note: '出典:Idefics3-8B-Llama3のモデルカード(2026年12月22日に読み取り)。差が最も大きいのはDocVQAです(87.7対74.0)。',
       },
       license: {
         id: 'license',
         title: 'ライセンスの注意点:単純なApache-2.0ではない',
         content: [
-          'PromptQuorumのディレクトリ掲載では、Ideficsのライセンスを「Apache 2.0」としている——これはモデルリポジトリとコードについては正確だが、実務上のライセンス状況としては不完全であり、LLaVAのApache-2.0コードライセンスがすべてのベースモデルチェックポイントに自動的に適用されるわけではないのと似ている。',
-          '**Idefics2は最も明快なケースだ。** Mistral-7B-v0.1という言語ベースとSigLIPビジョンエンコーダーの両方がApache-2.0であるため、モデルスタック全体が追加条件なしで真にApache-2.0である。',
-          '**Idefics3はより注意が必要だ。** HuggingFaceの自身のリポジトリはApache-2.0とタグ付けされているが、言語ベースであるMeta-Llama-3.1-8B-InstructはMetaのLlama 3.1コミュニティライセンスの下で公開されている——これには許容利用ポリシーと、下流製品が月間アクティブユーザー7億人を超える場合にMetaから別途ライセンスを取得する必要があるという条項が含まれる。Idefics3を大規模に商用展開する者は、Idefics3リポジトリのApache-2.0タグだけでなく、MetaのLlama 3.1のライセンス条項自体を直接読むべきだ。',
-          '**オリジナルのIdeficsが最も制限的だ。** そのLLaMA(1)ベースはMetaのオリジナルの研究専用・非商用ライセンスを伴い、これにより9B/80Bのフルモデルの商用利用は、良くて法的に不明確、悪ければ利用不可となる——ビジョンエンコーダーと接続部の重みが別途MITライセンスであるにもかかわらずだ。',
+          'PromptQuorumのディレクトリのIdefics項目は「Apache 2.0」とし、Idefics3のリポジトリにリンクしています。そのモデルカードはチェックポイントをApache 2.0で公開すると記載しています。実際のライセンス状況は世代ごとに異なります。',
+          '**Idefics2は最もシンプルです。** モデルカードはApache-2.0と記載し、親モデルである言語バックボーンのMistral-7B-v0.1とSigLIPビジョンエンコーダーもApache-2.0です。',
+          '**Idefics3にはもう1層あります。** モデルカードはチェックポイントをApache 2.0で公開するとし、親モデルとしてMeta-Llama-3.1-8B-Instructを挙げています。Metaの[Llama 3.1 Community License](https://www.llama.com/llama3_1/license/)はLlama 3.1の素材に適用され、利用規定を含みます。Llama 3.1のリリース日時点で、ライセンシー(またはその関連会社)の製品・サービスの直前の暦月の月間アクティブユーザー数が7億人を超える場合は、Metaにライセンスを申請する必要があります。配布する派生物には表示と名称に関する条件もあります(ライセンス本文を参照)。Idefics3を商用で展開する場合は、Metaのライセンスとモデルカードをお読みになり、必要に応じて法律の専門家にご相談ください。',
+          '**初代Ideficsは最も制限が厳しいです。** モデルカードによると、LLaMA(1)の重みには研究目的の非商用ライセンスが適用され、Metaへの申請が必要です。CLIPビジョンエンコーダーと追加の重みはMITです。リポジトリのHuggingFaceライセンスタグは「other」です。商用利用を計画する前にカードをお読みください。',
         ],
         faqs: [
           {
-            q: 'Ideficsは商用利用が無料か?',
-            a: '世代によって異なる。Idefics2は追加制限なく完全にApache-2.0だ。Idefics3自身のリポジトリはApache-2.0だが、Llama-3.1-8B-InstructベースはMetaのLlama 3.1コミュニティライセンスの条件を伴い、月間アクティブユーザー7億人を超える場合は別途ライセンスが必要となる。オリジナルのIdeficsは、LLaMA(1)ベースからの研究専用・非商用の制限を伴う。',
+            q: 'Ideficsは商用利用が無料ですか?',
+            a: 'モデルカードによると、世代によって異なります。Idefics2のカードはApache-2.0です。Idefics3のカードはApache 2.0とし、バックボーンのLlama-3.1-8B-InstructにはMetaのLlama 3.1 Community Licenseが適用され、月間アクティブユーザー数が7億人を超える場合にライセンス申請を求める条項があります。初代Ideficsのカードは、LLaMA(1)の重みについて非商用の研究用ライセンスに言及しています。',
           },
         ],
       },
@@ -1604,22 +1777,24 @@ print(generated_text[0])`,
         id: 'usage-example',
         title: '実際の使用例:Transformersライブラリ',
         content: [
-          'Idefics3はHugging Face Transformersの`AutoModelForVision2Seq`と`AutoProcessor`クラスを通じて使用され、[TransformersのIdefics3モデルドキュメント](https://huggingface.co/docs/transformers/en/model_doc/idefics3)に文書化されている。Transformersバージョン4.46以降が必要だ。',
+          'Idefics3は、2026年12月22日に読み取った[TransformersのIdefics3ドキュメント](https://huggingface.co/docs/transformers/main/ja/model_doc/idefics3)にあるとおり、Hugging Face Transformersの`AutoModelForImageTextToText`と`AutoProcessor`で読み込みます。モデルカードはTransformersの4.46超を挙げ、旧来の`AutoModelForVision2Seq`クラスを今も示しています。PromptQuorumはこのコードを実行していません。',
         ],
-        codeBlock: `# transformers >= 4.46 が必要(Hugging FaceのIdefics3モデルドキュメントによる)
-# pip install transformers pillow torch
+        codeBlock: `# TransformersのIdefics3ドキュメントを基に改変。PromptQuorumは未実行
 
-from transformers import AutoProcessor, AutoModelForVision2Seq
+# pip install transformers pillow torch accelerate
+
+from transformers import AutoProcessor, AutoModelForImageTextToText
 from PIL import Image
 import torch
 
 model_id = "HuggingFaceM4/Idefics3-8B-Llama3"
 
 processor = AutoProcessor.from_pretrained(model_id)
-model = AutoModelForVision2Seq.from_pretrained(
+model = AutoModelForImageTextToText.from_pretrained(
     model_id,
-    torch_dtype=torch.float16,
-).to("cuda")
+    dtype=torch.bfloat16,
+    device_map="auto",
+)
 
 image = Image.open("photo.jpg")
 
@@ -1633,35 +1808,35 @@ messages = [
     },
 ]
 prompt = processor.apply_chat_template(messages, add_generation_prompt=True)
-inputs = processor(text=prompt, images=[image], return_tensors="pt").to("cuda")
+inputs = processor(text=prompt, images=[image], return_tensors="pt").to(model.device)
 
 generated_ids = model.generate(**inputs, max_new_tokens=200)
 generated_text = processor.batch_decode(generated_ids, skip_special_tokens=True)
 print(generated_text[0])`,
         codeLanguage: 'python',
-        note: 'この例はIdefics3自身のHuggingFaceモデルカードとTransformersのIdefics3ドキュメントに文書化されたパターンを反映している——Transformers APIはリリース間で変わり得るため、本番連携をスクリプト化する前にこれらのページの最新版と照らし合わせて確認してほしい。',
+        note: 'この例はTransformersのIdefics3ドキュメントに沿ってPromptQuorumが改変したものです。TransformersのAPIはリリースごとに変わるため、連携スクリプトを書く前に最新のドキュメントと照らし合わせてください。',
         items: [
-          '**今日、Ollamaやllama.cppの経路は存在しない。** IdeficsはTransformers(またはText Generation Inferenceのような互換推論サーバー)を通じて動作し、GGUFベースのランナーは通じない。',
-          '**画像解像度パラメータを下げるとGPUメモリ使用量を減らせる。** Idefics2/3のモデルカードには、処理する画像サブパッチの数を減らすこと(Idefics3のドキュメントでは`N`と呼ばれる)が、精度と引き換えにVRAMを減らす方法として文書化されている。',
+          '**Ollamaで使う方法は見つかりませんでした。** IdeficsはTransformersで動かします。ほかの実行環境にも独自の対応があり、[vLLMの対応モデル一覧](https://docs.vllm.ai/en/latest/models/supported_models/)には`Idefics3ForConditionalGeneration`が載り、[mistral.rs](https://github.com/EricLBuehler/mistral.rs)にはIdefics 2とIdefics 3の例があります。FAQもご覧ください。',
+          '**画像解像度の設定でメモリ使用量が変わります。** Idefics3のカードは`size={"longest_edge": N*364}`という設定を説明し、Idefics2のカードは画像分割をオフにしてメモリを減らす方法を説明しています。',
         ],
       },
       vramGuidance: {
         id: 'vram-guidance',
         title: 'VRAMとハードウェア要件',
         content: [
-          'Idefics2とIdefics3は、主に画像解像度の処理方法により、同程度のサイズのLLaVAやMiniCPM-Vのチェックポイントより明確に重い。以下の数値はIdefics2自身のモデルカードから直接得たもので、そのVRAM範囲が明示的に文書化されている。Idefics3(同じ8Bパラメータ数と同じビジョンエンコーダー)も同様と予想されるが、PromptQuorumはIdefics3固有の同程度に詳細なVRAM表は見つけられなかった。',
+          'Idefics2のモデルカードには、H100で測定したピークGPUメモリが記載されています。PromptQuorumはIdefics3のカードに同様の表を見つけられませんでした。Idefics3も8Bパラメーターですが、数値は異なる可能性があります。',
         ],
         columns: ['構成', '概算VRAM', '備考'],
         rows: [
-          { '構成': 'float16 + flash-attention', '概算VRAM': '約18〜20GB', '備考': 'Idefics2のモデルカードで標準構成として文書化' },
-          { '構成': '最適化なし', '概算VRAM': 'ピーク時約55GBまで', '備考': 'Idefics2のモデルカードにおける最適化なし推論の上限' },
-          { '構成': '積極的な量子化', '概算VRAM': '約6〜7GB', '備考': 'Idefics2のモデルカードで文書化された下限;精度とのトレードオフを想定' },
-          { '構成': 'LLaVA 7B(比較用)', '概算VRAM': '約6〜8GB', '備考': 'PromptQuorumの[LLaVAレビュー](/ja/power-local-llm/llava-review)を参照' },
+          { '構成': 'float16 + FlashAttention-2', '概算VRAM': '18.1 / 21.0 GB', '備考': '画像分割なし/あり(Idefics2のカード)' },
+          { '構成': 'float32、FlashAttention-2なし', '概算VRAM': '最大54.9 GB', '備考': '画像分割あり(Idefics2のカード)' },
+          { '構成': '4ビット(bitsandbytes)+ FA2', '概算VRAM': '6.0 / 8.9 GB', '備考': '画像分割なし/あり(Idefics2のカード)' },
+          { '構成': 'LLaVA-1.5-7B、4ビット(比較用)', '概算VRAM': '8 GB未満', '備考': 'LLaVAのREADME。[LLaVAレビュー](/ja/power-local-llm/llava-review)参照' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'PromptQuorumは本記事のために独自のハードウェアベンチマークを行っていない。これらの数値はIdefics2の公開モデルカードから引用したものだ。Ideficsは同程度の性能帯においてLLaVA 7BやMiniCPM-Vより実際に重い——リソースの限られた展開のために選ぶ前に、利用可能なVRAMについて自分自身に正直になってほしい。',
+            text: 'PromptQuorumはこのページのためにハードウェアのベンチマークを実施していません。Ideficsの行はIdefics2のモデルカード(H100、ピークGPUメモリ)から、LLaVAの行は4ビット量子化のREADMEから取っているため、行どうしを同じ条件で比べることはできません。Transformersの[タスクガイド](https://huggingface.co/docs/transformers/main/en/tasks/idefics)は、例で使われている9Bチェックポイントには、量子化なしで少なくとも20 GBのGPUメモリが必要と記載しています。',
           },
         ],
       },
@@ -1669,13 +1844,14 @@ print(generated_text[0])`,
         id: 'limitations',
         title: 'Ideficsが向いていない用途',
         content: [
-          'Idefics3は有能なオープンビジョン言語モデルだが、以下の状況には向いていない。',
+          'Idefics3は有能なオープンビジョン言語モデルですが、次のような状況には向いていません。',
         ],
         items: [
-          '**リソースの限られたローカル環境。** 標準のfloat16構成で約18〜20GBのVRAMを要するIdefics2/3は、LLaVA 7B(約6〜8GB)やMiniCPM-V(約5.5GB)より明確に多くのGPUメモリを必要とする。ハードウェア予算が8GB以下のVRAMを持つ単一のコンシューマーGPUであれば、積極的な量子化と精度低下の許容なしにIdeficsは現実的な選択肢ではない。',
-          '**リアルタイムまたは低遅延のアプリケーション。** 入力ごとに複数の画像サブパッチを処理する8Bパラメータのビジョン言語モデルは、最速の応答時間のために作られたものではない。レイテンシが優先事項なら、Moondream(1.8B)のような小型モデルの方が、能力は落ちるがより高速に応答する。',
-          '**Ollamaやllama.cppにそのまま組み込むワークフロー。** Ideficsは現時点でOllamaのライブラリにパッケージ化されておらず、GGUF変換にはOllama自身のGitHubで追跡されている未解決の互換性問題がある。ワークフローが特にOllamaに依存している場合は、今日実際にpull可能なモデルについてPromptQuorumの[Ollamaビジョンモデルガイド](/ja/power-local-llm/ollama-vision-models-review)を参照してほしい。',
-          '**バージョン間で単一の統一されたライセンスを想定すること。** 「Idefics」を単一のライセンスを持つ単一の製品として扱うのは誤りだ——どの世代を展開しているかを確認し、特にIdefics3の大規模利用時のLlama 3.1コミュニティライセンスの義務について、そのモデル固有のライセンス条項を読んでほしい。',
+          '**GPUの予算が厳しい場合。** Idefics2のカードはfloat16でピーク18~21 GB、4ビット量子化で6~9 GBと記載しています。LLaVAのREADMEはLLaVA-1.5-7Bの4ビットで8 GB未満、SmolVLMのカードはSmolVLMの最小GPU RAMを5.02 GBと記載しています。8 GB以下のGPUでは、Ideficsに4ビット量子化が必要で、精度がいくらか下がる可能性があります。',
+          '**低遅延が必要な用途。** PromptQuorumはIdeficsのカードに遅延の数値を見つけられませんでした。画像を複数のサブ画像に分割するモデルは画像1枚あたりの処理が増え、小さいモデルはメモリが少なくて済みます(SmolVLMのカードはmoondream2を3.87 GB、SmolVLMを5.02 GBと記載)。',
+          '**Ollamaやllama.cppのワークフロー。** PromptQuorumはOllamaのライブラリでIdeficsのページを見つけられず、Ollamaのissue #2183と#3677は未解決の機能リクエストです。llama.cppのマルチモーダルのドキュメントにはSmolVLMが載っていますが、Ideficsは載っていません。今すぐ取得できるモデルは、PromptQuorumの[Ollamaビジョンモデルガイド](/ja/power-local-llm/ollama-vision-models-review)をご覧ください。',
+          '**全バージョンが同じライセンスだと考えること。** 展開する世代を確認し、その世代のモデルカードをお読みください。特にIdefics3の背後にあるLlama 3.1のライセンス条件が重要です。',
+          '**日本語など他言語のプロンプト。** Idefics2とIdefics3のモデルカードは、言語を英語としています(「Language(s) (NLP): en」)。カードは他の言語について何も述べていないため、日本語のプロンプトや日本語の文書を使う場合は、利用前にご自身で試してください。',
         ],
       },
       alternatives: {
@@ -1686,22 +1862,27 @@ print(generated_text[0])`,
         rows: [
           {
             'ツール': '[LLaVA](/ja/power-local-llm/llava-review)',
-            '最適な用途': 'Ollamaやllama.cppのパッケージ化を含む、より幅広いツール対応;7Bでより軽いVRAMフットプリント',
+            '最適な用途': 'Ollamaやllama.cppのパッケージ化を含む、より幅広いツール対応。READMEは7Bの4ビットで8 GB未満と記載',
             'ライセンス': 'Apache-2.0(コード);チェックポイントはベースモデル依存',
           },
           {
             'ツール': '[Ollamaのビジョンモデル](/ja/power-local-llm/ollama-vision-models-review)',
-            '最適な用途': '`ollama pull`/`ollama run`による最も簡単なローカルセットアップ;本レビュー時点でIdeficsはその中に含まれない',
+            '最適な用途': '`ollama pull`/`ollama run`で最も簡単にローカル環境を用意できる。2026年12月22日にIdeficsのページは見つからず',
             'ライセンス': 'モデルにより異なる',
           },
           {
-            'ツール': 'MLC Chat',
-            '最適な用途': 'プラットフォーム横断のオンデバイス展開;本レビュー時点では主にテキスト中心——依存する前に現在のビジョン対応状況を確認',
+            'ツール': '[SmolVLM](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct)',
+            '最適な用途': 'Idefics3をベースにした、より小さいHuggingFaceのモデル(カードによる)。llama.cppのドキュメントに掲載',
+            'ライセンス': 'Apache-2.0',
+          },
+          {
+            'ツール': '[MLC Chat](/ja/power-local-llm/mlc-chat-review)',
+            '最適な用途': '端末上のチャットアプリ。PromptQuorumのレビューでは公式のビジョン対応なし',
             'ライセンス': 'Apache-2.0',
           },
           {
             'ツール': 'クラウドVLM API(GPT-4o、Claude、Geminiビジョン)',
-            '最適な用途': 'このサイズのローカルモデルより高いマルチモーダル性能を示すことが多い。ローカルのハードウェアやセットアップは不要だが、プロンプトと画像は提供元に送信される',
+            '最適な用途': 'ローカルの準備は不要。プロンプトと画像はベンダーに送信される',
             'ライセンス': 'プロプライエタリ(有料API)',
           },
         ],
@@ -1711,28 +1892,36 @@ print(generated_text[0])`,
         title: 'よくある質問',
         faqs: [
           {
-            q: 'Ideficsとは何か?',
-            a: 'IdeficsはHuggingFaceのM4チームが構築したオープンなビジョン言語モデルのファミリーであり、DeepMindのFlamingoの明確なオープン再現として設計された。3世代存在する:オリジナルのIdefics(2023年、9B/80B)、Idefics2(2024年4月、8B)、Idefics3(2024年8月、8B)。',
+            q: 'Ideficsとは何ですか?',
+            a: 'IdeficsはHuggingFaceのM4チームによるオープンなビジョン言語モデルのファミリーで、DeepMindのFlamingoのオープンな再現として設計されました。世代は3つあります:オリジナルのIdefics(2023年、9B/80B)、Idefics2(2024年4月、8B)、Idefics3(2024年8月、8B)。',
           },
           {
-            q: 'Ideficsのどのバージョンを使うべきか——Idefics、Idefics2、Idefics3?',
-            a: '今日ほとんどのタスクにはIdefics3を。3つの中で最も強力なOCRと文書理解を持つ。純粋にApache-2.0でLlama由来の条件を含まないスタックが特に必要な場合はIdefics2が引き続き有効だ。オリジナルのIdeficsは大部分が過去のものとなっており、研究専用のライセンス制限を伴う。',
+            q: 'Idefics、Idefics2、Idefics3のどのバージョンを使えばよいですか?',
+            a: '多くのタスクにはIdefics3です。モデルカードはIdefics2より文書とOCRのスコアが高いと記載しています。Llama 3.1の条件なしでMistral-7B-v0.1のバックボーンを使いたい場合はIdefics2です。初代Ideficsは最も古く、カードはLLaMA(1)の重みについて非商用の研究用ライセンスに言及しています。',
           },
           {
-            q: 'Ideficsは完全にオープンソースで、商用利用は無料か?',
-            a: '世代によって異なる。Idefics2は完全にApache-2.0だ。Idefics3のリポジトリはApache-2.0とタグ付けされているが、Llama-3.1-8B-InstructベースはMetaのLlama 3.1コミュニティライセンスの条件を伴い、月間アクティブユーザー7億人を超える場合の義務も含む。オリジナルのIdeficsは、LLaMA(1)ベースからの研究専用・非商用の制限を持つ。',
+            q: 'Ideficsは完全にオープンソースで、商用利用は無料ですか?',
+            a: 'モデルカードによると、世代によって異なります。Idefics2のカードはApache-2.0です。Idefics3のカードはApache 2.0とし、バックボーンのLlama-3.1-8B-InstructにはMetaのLlama 3.1 Community Licenseが適用され、月間アクティブユーザー数が7億人を超える場合にライセンス申請を求める条項があります。初代Ideficsのカードは、LLaMA(1)の重みについて非商用の研究用ライセンスに言及しています。',
           },
           {
-            q: 'IdeficsにはどれくらいのVRAMが必要か?',
-            a: 'Idefics2(そしておそらく同じ8Bパラメータ数と同じビジョンエンコーダーを持つIdefics3)は、Idefics2のモデルカードで文書化された標準のflash-attention付きfloat16構成で約18〜20GBのVRAMが必要、あるいは積極的な量子化と精度とのトレードオフを受け入れれば6〜7GB程度で済む。これはLLaVA 7BやMiniCPM-Vより明確に重い。',
+            q: 'IdeficsにはどれくらいのVRAMが必要ですか?',
+            a: 'Idefics2のモデルカードは、FlashAttention-2を使うfloat16でピークGPUメモリ18.1 GB(画像分割ありで21.0 GB)、bitsandbytesの4ビット量子化で6.0~8.9 GBと記載しています。いずれもH100での測定です。PromptQuorumはIdefics3のカードにこのような表を見つけられませんでした。LLaVAのREADMEはLLaVA-1.5-7Bの4ビットで8 GB未満と記載しています。',
           },
           {
-            q: 'IdeficsをOllama経由で実行できるか?',
-            a: '本レビュー時点ではできない。Ideficsは現時点でOllamaのモデルライブラリにパッケージ化されておらず、GGUF変換にはOllama自身のGitHubリポジトリで追跡されている未解決の互換性問題がある。IdeficsはHugging Face Transformersを通じて動作する。',
+            q: 'IdeficsをOllama経由で実行できますか?',
+            a: 'PromptQuorumは2026年12月22日にOllamaのライブラリでIdeficsのページを見つけられず、Ollamaのissue #2183(初代Idefics)と#3677(Idefics2)は未解決の機能リクエストです。IdeficsはHugging Face Transformersで動かします。ほかの実行環境は次の質問をご覧ください。',
           },
           {
-            q: 'IdeficsはDeepMindのFlamingoに基づいているのか?',
-            a: 'Ideficsは自身のモデルカードで明確に「DeepMindが開発したクローズドソースのビジョン言語モデルであるFlamingoのオープンアクセス再現」と説明されている。Idefics2とIdefics3は、同じHuggingFace M4チームによって独立してアーキテクチャ設計された後継である。',
+            q: 'IdeficsはDeepMindのFlamingoに基づいていますか?',
+            a: 'はい。初代Ideficsのモデルカードは、DeepMindが開発したクローズドな視覚言語モデルFlamingoのオープンアクセスな再現と説明しています。Idefics2とIdefics3は同じHuggingFace M4チームの後続モデルです。',
+          },
+          {
+            q: 'Idefics3をTransformers以外で動かせますか?',
+            a: '一部は可能です。vLLMの対応モデル一覧にはIdefics3ForConditionalGenerationとHuggingFaceM4/Idefics3-8B-Llama3が載っており、mistral.rsプロジェクトにはIdefics 2とIdefics 3の例があります。llama.cppのマルチモーダルのドキュメントにはSmolVLMとSmolVLM2が載っていますが、Ideficsは載っていません。PromptQuorumはこれらのいずれも実行していません。',
+          },
+          {
+            q: 'Idefics3より新しいHuggingFaceのモデルはありますか?',
+            a: 'HuggingFaceはその後、SmolVLMとSmolVLM2を公開しました。SmolVLMのカードは、アーキテクチャがIdefics3をベースにしていて、チェックポイントはApache 2.0で公開されると記載しています。PromptQuorumは、SmolVLMがIdeficsに取って代わるという記載を見つけられませんでした。',
           },
         ],
       },
@@ -1740,18 +1929,24 @@ print(generated_text[0])`,
         id: 'verdict',
         title: '結論',
         content:
-          'Ideficsは本当に有用なオープンビジョン言語モデルのファミリーであり、特にIdefics3は約18〜20GBのVRAMフットプリントが許容できる場合、文書中心のOCRと複数画像の推論作業に十分対応できる。ただし、より軽量なローカルビジョンモデルの単純な代替ではない:LLaVA 7BやMiniCPM-Vより明確に多くのGPUメモリを必要とし、本レビュー時点でOllamaやllama.cppのパッケージ化がなく、そのライセンス状況は世代によって実際に異なる——Idefics2のクリーンなApache-2.0スタックは、Idefics3のLlama 3.1コミュニティライセンスの義務とは法的に別の話だ。GPUメモリに余裕があり、文書理解とOCR品質を求めるならIdefics3を選び、純粋なApache-2.0スタックが重要な場合は特にIdefics2を選び、より軽量なローカルハードウェアやOllamaベースのワークフローには、PromptQuorumの[LLaVAレビュー](/ja/power-local-llm/llava-review)経由でLLaVAを、または[Ollamaビジョンモデルガイド](/ja/power-local-llm/ollama-vision-models-review)内のいずれかのモデルを選んでほしい。',
+          'モデルカードによると、Idefics3はIdefics系で最新の世代で、Idefics2より文書とOCRのスコアが高く、GPUメモリに余裕があれば文書中心の作業に向きます。Idefics2のカードはfloat16で18~21 GB、4ビット量子化で6~9 GBと記載しています。Idefics3のリポジトリには2024年9月以降のモデル更新がなく、2024年12月2日のモデルカード編集があるだけです。ライセンスは世代ごとに異なり、Idefics2はApache-2.0、Idefics3にはMetaのLlama 3.1の条件が加わります。メモリとライセンスが合うなら文書理解にはIdefics3、Mistralバックボーンを使いたいならIdefics2、より小さい規模ならSmolVLMを選び、Ollamaを使うワークフローにはPromptQuorumの[LLaVAレビュー](/ja/power-local-llm/llava-review)か[Ollamaビジョンモデルガイド](/ja/power-local-llm/ollama-vision-models-review)をご覧ください。',
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
-          '[Idefics-80Bモデルカード](https://huggingface.co/HuggingFaceM4/idefics-80b) — Flamingo再現の記述、ライセンス構造、モデルサイズ。',
-          '[Idefics2-8bモデルカード](https://huggingface.co/HuggingFaceM4/idefics2-8b) — ベースモデル、Apache-2.0ライセンス、文書化されたVRAM範囲。',
-          '[Idefics3-8B-Llama3モデルカード](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — ベースモデル、ライセンスタグ、リリース詳細。',
-          '[Idefics3 Transformersドキュメント](https://huggingface.co/docs/transformers/en/model_doc/idefics3) — 使用例、Transformersの最小バージョン。',
-          '[Meta Llama 3.1コミュニティライセンス](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — Idefics3の言語ベースが継承するライセンス条項。',
-          '[Ollama GitHub issue #2183](https://github.com/ollama/ollama/issues/2183) および [issue #3677](https://github.com/ollama/ollama/issues/3677) — Ideficsが現時点でOllamaのライブラリにパッケージ化されていないことを確認する未解決の機能リクエスト。',
+          '[Idefics-80Bのモデルカード](https://huggingface.co/HuggingFaceM4/idefics-80b) — Flamingoの再現に関する記述、ライセンス構成、モデルサイズ。',
+          '[Idefics2-8bのモデルカード](https://huggingface.co/HuggingFaceM4/idefics2-8b) — 親モデル、Apache-2.0タグ、10分の1の大きさという記述、測定されたピークGPUメモリ。',
+          '[Idefics3-8B-Llama3のモデルカード](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — 親モデル、Apache 2.0の記述、ベンチマークの表、言語フィールド、Transformersのバージョン。',
+          '[arXivのIdefics3技術レポート](https://arxiv.org/abs/2408.12637) — 投稿日は2024年8月22日。',
+          '[TransformersのIdefics3ドキュメント](https://huggingface.co/docs/transformers/main/ja/model_doc/idefics3) — 現在の使用例。',
+          '[TransformersのIdefics用タスクガイド](https://huggingface.co/docs/transformers/main/en/tasks/idefics) — 例の9Bチェックポイントには少なくとも20 GBのGPUメモリ。',
+          '[Meta Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) — Llama 3.1の素材に関する条件(月間アクティブユーザー数7億人の条項を含む)。',
+          '[OllamaのGitHub issue #2183](https://github.com/ollama/ollama/issues/2183)と[issue #3677](https://github.com/ollama/ollama/issues/3677) — IdeficsとIdefics2の未解決の機能リクエスト。',
+          '[vLLMの対応モデル](https://docs.vllm.ai/en/latest/models/supported_models/)と[mistral.rs](https://github.com/EricLBuehler/mistral.rs) — Transformers以外の実行環境の対応。',
+          '[llama.cppのマルチモーダルのドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) — SmolVLMを掲載、Ideficsは掲載なし。',
+          '[SmolVLM-Instructのモデルカード](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct) — Idefics3ベースのアーキテクチャ、Apache 2.0、最小GPU RAMの表。',
+          '[LLaVAリポジトリ](https://github.com/haotian-liu/LLaVA) — LLaVA-1.5-7Bの4ビットのメモリ数値。',
         ],
       },
       relatedReading: {
@@ -1767,13 +1962,13 @@ print(generated_text[0])`,
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Idefics レビュー(2026):HuggingFaceのオープンなビジョン言語モデルを正直に評価する',
+      headline: 'Idefics レビュー(2026):HuggingFaceのオープンなビジョン言語モデルをモデルカードから比較する',
       description:
-        'Idefics レビュー2026:HuggingFaceのオープンなビジョン言語モデルファミリー。Idefics vs Idefics2 vs Idefics3を正直に比較——ライセンスの注意点、実際のVRAM要件、今日使うべきバージョン。',
+        'Idefics、Idefics2、Idefics3をライセンス、モデルカードのVRAM、ベンチマークで比較し、後から出たSmolVLMにも触れます。',
       url: 'https://www.promptquorum.com/ja/power-local-llm/idefics-review',
       inLanguage: 'ja',
       datePublished: '2026-09-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-22',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1801,20 +1996,20 @@ print(generated_text[0])`,
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/idefics-review-hero-pt.webp',
-    title: 'Análise do Idefics: os modelos de visão-linguagem abertos da HuggingFace, avaliados com honestidade',
+    title: 'Análise do Idefics: os modelos de visão-linguagem abertos da HuggingFace, comparados a partir das fichas dos modelos',
     seoTitle: 'Análise do Idefics: Idefics vs Idefics2 vs Idefics3',
     intro:
-      'O Idefics é uma família de modelos de visão-linguagem abertos criada pela equipe M4 da HuggingFace, projetada explicitamente como uma reprodução aberta do Flamingo, da DeepMind. A família tem três gerações — o Idefics original, o Idefics2 e o Idefics3 — e elas não são intercambiáveis: usam modelos de linguagem base diferentes, licenças diferentes na prática e requisitos de hardware muito diferentes. Esta análise cobre a história real, qual versão realmente usar hoje, números honestos de VRAM e onde o Idefics não é uma boa opção, especialmente para configurações locais com recursos limitados. Para um modelo de visão-linguagem aberto comparável com uma base de usuários maior, veja a [análise do LLaVA](/pt/power-local-llm/llava-review) do PromptQuorum; para rodar modelos de visão especificamente pelo Ollama (o Idefics não está atualmente empacotado para ele), veja o [guia de modelos de visão do Ollama](/pt/power-local-llm/ollama-vision-models-review).',
+      'O Idefics é uma família de modelos de visão-linguagem abertos criada pela equipe M4 da HuggingFace, projetada explicitamente como uma reprodução aberta do Flamingo, da DeepMind. A família tem três gerações — o Idefics original, o Idefics2 e o Idefics3 — e elas não são intercambiáveis: usam modelos de linguagem base diferentes, licenças diferentes na prática e requisitos de hardware muito diferentes. Esta análise cobre a história real, qual versão realmente usar hoje, os números de VRAM das fichas do modelo e onde o Idefics não é uma boa opção, especialmente para configurações locais com recursos limitados. Para um modelo de visão-linguagem aberto comparável com suporte de ferramentas mais amplo, veja a [análise do LLaVA](/pt/power-local-llm/llava-review) do PromptQuorum; para rodar modelos de visão especificamente pelo Ollama (O PromptQuorum não encontrou nenhuma página do Idefics na biblioteca do Ollama em 22 de dezembro de 2026), veja o [guia de modelos de visão do Ollama](/pt/power-local-llm/ollama-vision-models-review).',
     metaDescription:
-      'Análise do Idefics 2026: a família de modelos de visão-linguagem abertos da HuggingFace. Idefics vs Idefics2 vs Idefics3 comparados com honestidade — nuances de licença, requisitos reais de VRAM e qual versão usar hoje.',
+      'Análise do Idefics: Idefics, Idefics2 e Idefics3 comparados em licenças, VRAM das fichas do modelo, benchmarks e SmolVLM, um modelo posterior.',
     twitterDescription:
-      'Análise do Idefics 2026: a família de modelos de visão-linguagem abertos da HuggingFace M4, uma reprodução explícita do Flamingo da DeepMind. Idefics vs Idefics2 vs Idefics3 — nuances de licença, números honestos de VRAM e qual usar de fato.',
+      'Idefics, Idefics2 e Idefics3 comparados: licença de cada geração, VRAM da ficha do Idefics2, benchmarks publicados pelos desenvolvedores e o lugar do SmolVLM.',
     audience:
-      'Desenvolvedores e pesquisadores avaliando modelos de visão-linguagem abertos que querem uma comparação honesta das três gerações do Idefics, incluindo trade-offs de licença e hardware, em vez de alegações de marketing.',
+      'Desenvolvedores e pesquisadores avaliando modelos de visão-linguagem abertos que querem uma comparação das três gerações do Idefics com base nas fichas do modelo, incluindo trade-offs de licença e hardware, em vez de alegações de marketing.',
     readTime: '11 min de leitura',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -1828,30 +2023,31 @@ print(generated_text[0])`,
       'idefics vs llava',
       'reprodução aberta flamingo',
     ],
-    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'Flamingo'],
+    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'SmolVLM', 'Flamingo'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
     leadAnswerBlock:
-      '**O Idefics é uma família de modelos de visão-linguagem abertos da equipe M4 da HuggingFace, criada como uma reprodução aberta explícita do Flamingo da DeepMind.** Existem três gerações: o Idefics original (9B/80B, 2023), o Idefics2 (8B, abril de 2024) e o Idefics3 (8B, agosto de 2024). Para uso real hoje, o Idefics3 é a recomendação atual para a maioria das tarefas — melhora substancialmente o OCR, a compreensão de documentos e o raciocínio visual em relação ao Idefics2, que por sua vez era "10x menor" que o Idefics original com desempenho comparável. A licença tem nuances: a base Mistral-7B-v0.1 do Idefics2 mantém toda a pilha em Apache-2.0, enquanto a base Llama-3.1-8B-Instruct do Idefics3 traz, além da etiqueta Apache-2.0 do próprio repositório do modelo, as condições da Licença Comunitária Llama 3.1 da Meta. O Idefics não está atualmente empacotado na [biblioteca do Ollama](https://ollama.com/library) — a conversão para GGUF tem problemas de compatibilidade em aberto no momento desta análise. Para um VLM aberto comparável com suporte de ferramentas mais amplo, veja a [análise do LLaVA](/pt/power-local-llm/llava-review) do PromptQuorum.',
+      '**Idefics é a família de modelos de visão e linguagem abertos do HuggingFace M4, reprodução aberta do Flamingo.** O Idefics3 (agosto de 2024) é o mais recente. A ficha indica Apache 2.0, com condições do Llama 3.1 para o backbone; a do Idefics2, 18-21 GB de VRAM em float16.',
     quickAnswerTop: {
       en: {
         question: 'O que é o Idefics e qual versão devo realmente usar — Idefics, Idefics2 ou Idefics3?',
         answer:
-          'O Idefics é a família de modelos de visão-linguagem abertos da HuggingFace M4, criada explicitamente como uma reprodução aberta do Flamingo da DeepMind. Use o Idefics3 (8B, lançado em 22 de agosto de 2024) para a maioria das tarefas hoje — é a geração atual com o melhor OCR, compreensão de documentos e raciocínio visual dos três. O Idefics2 (8B, abril de 2024) continua relevante se uma licença puramente Apache-2.0, sem termos derivados do Llama, for importante para o seu caso de uso, já que sua base é o Mistral-7B-v0.1 em vez do Llama 3.1. O Idefics original (9B/80B, 2023) está em grande parte superado — é 10x maior que o Idefics2 com desempenho comparável e carrega uma restrição de licença apenas para pesquisa herdada do lançamento original do LLaMA. Nenhum dos três está atualmente empacotado na biblioteca do Ollama.',
+          'O Idefics é a família de modelos de visão e linguagem abertos da equipe HuggingFace M4; a ficha do Idefics original o descreve como uma reprodução de acesso aberto do Flamingo, um modelo visual de linguagem fechado desenvolvido pela Deepmind. Para a maioria das tarefas, o Idefics3 (8B, agosto de 2024) é a mais recente das três gerações, e a ficha dele indica pontuações de DocVQA e MathVista maiores que as do Idefics2. O Idefics2 (8B, abril de 2024) serve se você quer um backbone Mistral-7B-v0.1 sem as condições do Llama 3.1. O Idefics original (9B/80B, 2023) é a geração mais antiga; a ficha dele remete, para os pesos do LLaMA(1), a uma licença de pesquisa não comercial. O PromptQuorum não encontrou nenhuma página do Idefics na biblioteca do Ollama em 22 de dezembro de 2026.',
         bullets: [
-          'Existem três gerações: Idefics (2023, 9B/80B), Idefics2 (abril de 2024, 8B), Idefics3 (agosto de 2024, 8B) — verificadas nas respectivas fichas de modelo da HuggingFace.',
-          'O Idefics3 é a recomendação atual para a maioria das tarefas: o melhor OCR e compreensão de documentos dos três.',
-          'Nuance de licença: o Idefics2 (base Mistral-7B) é totalmente Apache-2.0; o Idefics3 (base Llama-3.1-8B-Instruct) traz as condições da Licença Comunitária Llama 3.1 da Meta, além da etiqueta Apache-2.0 do repositório.',
-          'O Idefics original carrega uma restrição de licença apenas para pesquisa de sua base LLaMA(1) e está em grande parte superado.',
-          'VRAM: o Idefics2/3 precisa de aproximadamente 18-20 GB em float16 com flash-attention, ou apenas 6-7 GB com quantização agressiva — mais pesado que o LLaVA 7B ou o MiniCPM-V.',
-          'O Idefics não está atualmente empacotado na biblioteca do Ollama; issues abertas no GitHub acompanham dificuldades de conversão para GGUF.',
+          'Existem três gerações: Idefics (2023, 9B/80B), Idefics2 (abril de 2024, 8B) e Idefics3 (agosto de 2024, 8B), segundo as fichas do modelo no HuggingFace, lidas em 22 de dezembro de 2026.',
+          'O Idefics3 é o mais recente; a ficha dele indica 87,7 em DocVQA contra 74,0 do Idefics2 (pontuações publicadas pelos desenvolvedores).',
+          'Licença: a ficha do Idefics2 indica Apache-2.0 (backbone Mistral-7B-v0.1); a do Idefics3 indica Apache 2.0 para os checkpoints, e o backbone Llama-3.1-8B-Instruct tem as condições de licença do Llama 3.1 da Meta.',
+          'A ficha do Idefics original remete, para os pesos do LLaMA(1), a uma licença de pesquisa não comercial; a etiqueta de licença dele no HuggingFace é “other”.',
+          'VRAM: a ficha do Idefics2 indica pico de 18,1-21,0 GB de memória da GPU em float16 com FlashAttention-2 e de 6,0-8,9 GB com quantização de 4 bits (medições em uma H100).',
+          'O PromptQuorum não encontrou nenhuma página do Idefics na biblioteca do Ollama; as issues #2183 e #3677 do Ollama são pedidos de recurso em aberto.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
       { label: 'Resposta Rápida', anchor: 'quick-answer' },
       { label: 'História: HuggingFace M4 e a Reprodução do Flamingo', anchor: 'history' },
       { label: 'Idefics vs Idefics2 vs Idefics3: O Que Realmente Mudou', anchor: 'versions' },
+      { label: 'Benchmarks: Idefics3 contra Idefics2 (publicados pelos desenvolvedores)', anchor: 'benchmarks' },
       { label: 'Nuance de Licença: Não É Simplesmente Apache-2.0', anchor: 'license' },
       { label: 'Exemplo Real de Uso: Biblioteca Transformers', anchor: 'usage-example' },
       { label: 'Requisitos de VRAM e Hardware', anchor: 'vram-guidance' },
@@ -1870,7 +2066,7 @@ print(generated_text[0])`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O Idefics é a reprodução aberta da HuggingFace M4 do Flamingo da DeepMind, agora em sua terceira geração (Idefics3, 8B, agosto de 2024), com licenças e necessidades de VRAM notavelmente diferentes entre suas três versões, e não está atualmente empacotado na biblioteca de modelos do Ollama.',
+            text: 'O Idefics é a reprodução aberta do Flamingo (DeepMind) pela equipe HuggingFace M4; a geração mais recente é o Idefics3 (8B, agosto de 2024), e licenças e VRAM variam entre as três gerações.',
           },
           {
             type: 'plain-terms',
@@ -1879,20 +2075,20 @@ print(generated_text[0])`,
         ],
         items: [
           'Existem três gerações: Idefics (2023), Idefics2 (abril de 2024), Idefics3 (agosto de 2024) — cada uma um modelo distinto, não uma simples atualização.',
-          'O Idefics3 é a recomendação atual para a maioria das tarefas; melhora substancialmente o OCR e a compreensão de documentos em relação ao Idefics2.',
-          'A licença tem nuances entre as gerações: o Idefics original tem uma restrição apenas para pesquisa; o Idefics2 é totalmente Apache-2.0 (base Mistral-7B); o Idefics3 traz as condições da Licença Comunitária Llama 3.1 além de sua etiqueta Apache-2.0 (base Llama-3.1-8B-Instruct).',
-          'VRAM: aproximadamente 18-20 GB em float16 para o Idefics2/3, ou 6-7 GB com quantização agressiva — mais pesado que o LLaVA 7B ou o MiniCPM-V.',
-          'Não empacotado na biblioteca do Ollama no momento desta análise; issues abertas no GitHub acompanham dificuldades de conversão para GGUF.',
+          'O Idefics3 é a geração mais recente; a ficha dele indica pontuações de OCR e documentos maiores que as do Idefics2 (publicadas pelos desenvolvedores, veja a seção de benchmarks).',
+          'A licença varia por geração: a ficha do Idefics original remete a uma licença de pesquisa não comercial para os pesos do LLaMA(1); a do Idefics2 indica Apache-2.0; a do Idefics3 indica Apache 2.0, e o backbone Llama-3.1-8B-Instruct tem as condições do Llama 3.1.',
+          'VRAM: a ficha do Idefics2 indica 18-21 GB em float16 e 6-9 GB com quantização de 4 bits; o README do LLaVA indica menos de 8 GB para o LLaVA-1.5-7B em 4 bits.',
+          'O PromptQuorum não encontrou nenhuma página do Idefics na biblioteca do Ollama; as issues #2183 e #3677 do Ollama são pedidos de recurso em aberto. O SmolVLM, um modelo posterior do HuggingFace baseado no Idefics3, aparece na documentação do llama.cpp.',
           'Melhor uso: tarefas intensivas em OCR de documentos e raciocínio com múltiplas imagens, com memória de GPU suficiente, não configurações locais com recursos limitados ou em tempo real.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: 'Aviso, projeto possivelmente sem manutenção: o repositório do Idefics3 (o mais recente da família) foi atualizado pela última vez em 2 de dezembro de 2024 (edição do cartão do modelo). O projeto pode estar sem manutenção; confira o status atual nos cartões de modelo da HuggingFace antes de depender dele.',
+            text: 'Aviso de projeto possivelmente abandonado: o repositório do Idefics3 (o modelo Idefics mais recente) mostra a última alteração em 2 de dezembro de 2024, uma edição da ficha do modelo; os arquivos do modelo são de setembro de 2024 ou anteriores. O projeto pode não estar mais sendo mantido, e o trabalho posterior do HuggingFace é a série SmolVLM. Confira as fichas do modelo antes de depender dele.',
           },
           {
             type: 'note',
-            text: 'O PromptQuorum verificou esses fatos diretamente nas fichas de modelo da HuggingFace para idefics-80b, idefics2-8b e Idefics3-8B-Llama3, e na biblioteca do Ollama e seu rastreador de issues do GitHub — veja a seção Fontes para os links exatos.',
+            text: 'O PromptQuorum leu em 22 de dezembro de 2026 as fichas do modelo no HuggingFace de idefics-80b, idefics2-8b e Idefics3-8B-Llama3, a documentação do Transformers e o rastreador de issues do Ollama. O PromptQuorum não executou benchmarks próprios; os links exatos estão em Fontes.',
           },
         ],
       },
@@ -1900,15 +2096,15 @@ print(generated_text[0])`,
         id: 'history',
         title: 'História: HuggingFace M4 e a Reprodução do Flamingo',
         content: [
-          '**A ficha de modelo do [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) original afirma explicitamente que é "uma reprodução de acesso aberto do Flamingo, um modelo de visão-linguagem de código fechado desenvolvido pela DeepMind."** Foi lançado pela equipe M4 da HuggingFace em 2023, em dois tamanhos, 9B e 80B parâmetros, combinando um codificador de visão com uma base de modelo de linguagem LLaMA(1).',
-          '**O Idefics original carrega uma licença mista, não uma única licença permissiva.** Seu codificador de visão e os parâmetros de conexão recém-treinados são lançados sob MIT, mas a base de modelo de linguagem LLaMA(1) exige conformidade com a licença original da Meta, apenas para pesquisa e não comercial, para o LLaMA. Isso torna o Idefics original inadequado para uso comercial na maioria dos casos, independentemente da etiqueta MIT em partes da pilha.',
-          '**O Idefics2 (8B), lançado por volta de abril de 2024**, substituiu a base LLaMA(1) pelo [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) e o combinou com um codificador de visão [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384). Como ambos os modelos base são Apache-2.0, a própria [ficha de modelo](https://huggingface.co/HuggingFaceM4/idefics2-8b) do Idefics2 afirma que o modelo completo é Apache-2.0 — resolvendo o problema de licenciamento do Idefics original. A própria HuggingFace credita ao Idefics2 igualar o desempenho do Idefics-80B com um tamanho cerca de 10x menor, com OCR e compreensão de documentos notavelmente melhores.',
-          '**O Idefics3 (8B), lançado em 22 de agosto de 2024**, manteve o codificador de visão SigLIP, mas trocou a base de linguagem para o [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). Sua própria [ficha de modelo](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) demonstra uma melhoria substancial em relação ao Idefics2, particularmente em compreensão de documentos, OCR e raciocínio visual. Foi adicionado ao Hugging Face Transformers na versão 4.46.',
+          '**A ficha do [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) original o descreve como uma reprodução de acesso aberto do Flamingo, um modelo visual de linguagem fechado desenvolvido pela Deepmind.** A equipe HuggingFace M4 o lançou em 2023 em dois tamanhos, 9B e 80B parâmetros, combinando um codificador de visão com um backbone de linguagem LLaMA(1).',
+          '**O Idefics original tem uma licença mista, segundo a ficha dele.** A ficha coloca o codificador de visão CLIP e os pesos adicionais sob MIT e diz que os pesos do LLaMA(1) estão sujeitos à licença de pesquisa não comercial da Meta, que os usuários devem solicitar diretamente à Meta. Quem planeja uso comercial deveria ler a ficha e os termos da Meta.',
+          '**O Idefics2 (8B), abril de 2024,** trocou o backbone LLaMA(1) pelo [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) e o combinou com um codificador de visão [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384). A [ficha](https://huggingface.co/HuggingFaceM4/idefics2-8b) indica Apache-2.0, assim como os dois modelos de origem, o que evita a restrição do LLaMA(1) do original. A ficha descreve um salto significativo de desempenho em relação ao Idefics1 com um modelo dez vezes menor.',
+          '**O Idefics3 (8B), agosto de 2024,** manteve o codificador de visão SigLIP, mas trocou o backbone de linguagem para o [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). O [relatório técnico](https://arxiv.org/abs/2408.12637) foi publicado no arXiv em 22 de agosto de 2024. A [ficha](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) indica pontuações maiores que as do Idefics2 em benchmarks de documentos, OCR e raciocínio (veja abaixo) e cita o Transformers acima da versão 4.46.',
         ],
         faqs: [
           {
             q: 'O Idefics é uma reprodução do Flamingo da DeepMind?',
-            a: 'Sim. A ficha de modelo do Idefics original o descreve explicitamente como "uma reprodução de acesso aberto do Flamingo, um modelo de visão-linguagem de código fechado desenvolvido pela DeepMind." O Idefics2 e o Idefics3 são gerações subsequentes da HuggingFace M4, com arquitetura independente, mas dentro da mesma linhagem.',
+            a: 'Sim. A ficha do Idefics original o descreve como uma reprodução de acesso aberto do Flamingo, um modelo visual de linguagem fechado desenvolvido pela Deepmind. O Idefics2 e o Idefics3 são modelos posteriores da equipe HuggingFace M4; as fichas deles descrevem, cada uma, a própria arquitetura.',
           },
         ],
       },
@@ -1916,7 +2112,7 @@ print(generated_text[0])`,
         id: 'versions',
         title: 'Idefics vs Idefics2 vs Idefics3: O Que Realmente Mudou',
         content: [
-          'As três gerações são modelos distintos com arquiteturas base diferentes — não um único modelo com aumentos incrementais de versão. Aqui está o que realmente difere, verificado na ficha da HuggingFace de cada modelo.',
+          'As três gerações são modelos distintos, com backbones diferentes, e não um único modelo com novas versões. Isto é o que dizem as fichas do modelo no HuggingFace, lidas em 22 de dezembro de 2026.',
         ],
         itemHeadings: true,
         columns: ['Versão', 'Lançamento', 'Base', 'Notas'],
@@ -1925,36 +2121,52 @@ print(generated_text[0])`,
             'Versão': '[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) (9B/80B)',
             'Lançamento': '2023',
             'Base': 'LLaMA(1) + codificador de visão próprio',
-            'Notas': 'Restrição de licença apenas para pesquisa herdada do LLaMA(1); em grande parte superado',
+            'Notas': 'Licença de pesquisa não comercial para LLaMA(1); a mais antiga',
           },
           {
             'Versão': '[Idefics2](https://huggingface.co/HuggingFaceM4/idefics2-8b) (8B)',
             'Lançamento': 'Abril de 2024',
             'Base': 'Mistral-7B-v0.1 + SigLIP',
-            'Notas': 'Totalmente Apache-2.0; iguala o Idefics-80B com tamanho 10x menor',
+            'Notas': 'Apache-2.0 segundo a ficha; 10 vezes menor que o Idefics1',
           },
           {
             'Versão': '[Idefics3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) (8B)',
-            'Lançamento': '22 de agosto de 2024',
+            'Lançamento': 'Agosto de 2024',
             'Base': 'Llama-3.1-8B-Instruct + SigLIP',
-            'Notas': 'Melhor OCR/compreensão de documentos dos três; aplicam-se as condições de licença do Llama 3.1',
+            'Notas': 'DocVQA/MathVista maiores (ficha); condições do Llama 3.1',
           },
         ],
-        note: 'O PromptQuorum não encontrou nenhum "Idefics4" confirmado publicamente no momento desta análise. O Idefics3 é a geração mais recente e a recomendação atual para a maioria das tarefas.',
+        note: 'O PromptQuorum não encontrou nenhum “Idefics4” confirmado em 22 de dezembro de 2026: uma busca no HuggingFace mostrou só um repositório de usuário sem relação com esse nome, e o Idefics3 é o repositório mais recente da família Idefics na organização HuggingFaceM4. A série posterior do HuggingFace é o SmolVLM, citada na tabela de alternativas.',
+      },
+      benchmarks: {
+        id: 'benchmarks',
+        title: 'Idefics3 contra Idefics2: benchmarks publicados pelos desenvolvedores',
+        content: [
+          'A ficha do Idefics3 indica, para o Idefics3-8B, pontuações maiores que as do Idefics2-8B nos cinco benchmarks do resumo técnico dela. As pontuações são dos desenvolvedores; o PromptQuorum não executou nenhum desses benchmarks.',
+        ],
+        columns: ['Benchmark', 'Idefics2-8B', 'Idefics3-8B'],
+        rows: [
+          { 'Benchmark': 'MMMU (val)', 'Idefics2-8B': '45,2', 'Idefics3-8B': '46,6' },
+          { 'Benchmark': 'MathVista (test)', 'Idefics2-8B': '52,2', 'Idefics3-8B': '58,4' },
+          { 'Benchmark': 'MMStar (val)', 'Idefics2-8B': '49,5', 'Idefics3-8B': '55,9' },
+          { 'Benchmark': 'DocVQA (test)', 'Idefics2-8B': '74,0', 'Idefics3-8B': '87,7' },
+          { 'Benchmark': 'TextVQA (val)', 'Idefics2-8B': '73,0', 'Idefics3-8B': '74,9' },
+        ],
+        note: 'Fonte: ficha do modelo Idefics3-8B-Llama3, lida em 22 de dezembro de 2026. A maior diferença está no DocVQA (87,7 contra 74,0).',
       },
       license: {
         id: 'license',
         title: 'Nuance de Licença: Não É Simplesmente Apache-2.0',
         content: [
-          'O diretório do PromptQuorum marca a licença do Idefics como "Apache 2.0" — isso é correto para o repositório e o código do modelo, mas incompleto para a situação prática de licenciamento, de forma semelhante a como a licença Apache-2.0 do código do LLaVA não se estende automaticamente a cada checkpoint de modelo base.',
-          '**O Idefics2 é o caso mais claro:** tanto sua base de linguagem Mistral-7B-v0.1 quanto seu codificador de visão SigLIP são Apache-2.0, então toda a pilha do modelo é genuinamente Apache-2.0, sem termos adicionais.',
-          '**O Idefics3 é mais nuançado.** Seu próprio repositório na HuggingFace é marcado como Apache-2.0, mas sua base de linguagem, o Meta-Llama-3.1-8B-Instruct, é lançada sob a Licença Comunitária Llama 3.1 da Meta — que inclui uma política de uso aceitável e uma cláusula exigindo uma licença separada da Meta caso um produto derivado ultrapasse 700 milhões de usuários ativos mensais. Qualquer um que implante o Idefics3 comercialmente em grande escala deveria ler diretamente os termos da licença Llama 3.1 da Meta, não apenas a etiqueta Apache-2.0 no repositório do Idefics3.',
-          '**O Idefics original é o mais restritivo.** Sua base LLaMA(1) carrega a licença original da Meta, apenas para pesquisa e não comercial, o que torna o uso comercial do modelo completo 9B/80B legalmente incerto na melhor das hipóteses e inviável na pior — mesmo que o codificador de visão e os pesos de conexão tenham licença MIT separada.',
+          'A entrada do Idefics no diretório do PromptQuorum indica “Apache 2.0” e aponta para o repositório do Idefics3, cuja ficha diz que os checkpoints são publicados sob Apache 2.0. Na prática, a situação de licença varia por geração.',
+          '**O Idefics2 é o caso mais simples:** a ficha dele indica Apache-2.0, e os dois modelos de origem, o backbone de linguagem Mistral-7B-v0.1 e o codificador de visão SigLIP, também são Apache-2.0.',
+          '**O Idefics3 tem uma camada a mais.** A ficha dele diz que os checkpoints são publicados sob Apache 2.0 e cita o Meta-Llama-3.1-8B-Instruct como modelo de origem. A [Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) da Meta cobre os materiais do Llama 3.1; ela inclui uma política de uso aceitável; se, na data de lançamento do Llama 3.1, os usuários ativos mensais dos produtos ou serviços do licenciado (ou de suas afiliadas) superavam 700 milhões no mês civil anterior, ele deve solicitar uma licença à Meta; derivados distribuídos têm condições de atribuição e nomenclatura (veja o texto da licença). Quem implanta o Idefics3 comercialmente deveria ler a licença da Meta e a ficha do modelo, e buscar orientação jurídica quando necessário.',
+          '**O Idefics original é o mais restritivo.** A ficha dele diz que os pesos do LLaMA(1) estão sujeitos a uma licença não comercial voltada à pesquisa, a ser solicitada à Meta, enquanto o codificador de visão CLIP e os pesos adicionais são MIT. A etiqueta de licença do repositório no HuggingFace é “other”. Leia a ficha antes de qualquer plano comercial.',
         ],
         faqs: [
           {
             q: 'O Idefics é gratuito para uso comercial?',
-            a: 'Depende da geração. O Idefics2 é totalmente Apache-2.0, sem restrições adicionais. O repositório do Idefics3 é etiquetado como Apache-2.0, mas sua base Llama-3.1-8B-Instruct carrega as condições da Licença Comunitária Llama 3.1 da Meta, incluindo uma exigência de licença separada acima de 700 milhões de usuários ativos mensais. O Idefics original carrega uma restrição apenas para pesquisa, não comercial, de sua base LLaMA(1).',
+            a: 'Depende da geração, segundo as fichas do modelo. A do Idefics2 indica Apache-2.0. A do Idefics3 indica Apache 2.0, e o backbone Llama-3.1-8B-Instruct tem a Llama 3.1 Community License da Meta, que exige solicitar uma licença acima de 700 milhões de usuários ativos mensais. A ficha do Idefics original remete, para os pesos do LLaMA(1), a uma licença de pesquisa não comercial.',
           },
         ],
       },
@@ -1962,22 +2174,24 @@ print(generated_text[0])`,
         id: 'usage-example',
         title: 'Exemplo Real de Uso: Biblioteca Transformers',
         content: [
-          'O Idefics3 é usado por meio das classes `AutoModelForVision2Seq` e `AutoProcessor` do Hugging Face Transformers, documentadas na [documentação do modelo Idefics3 do Transformers](https://huggingface.co/docs/transformers/en/model_doc/idefics3). É necessária a versão 4.46 ou posterior do Transformers.',
+          'O Idefics3 é carregado com o Hugging Face Transformers usando `AutoModelForImageTextToText` e `AutoProcessor`, como na [documentação do Transformers sobre o Idefics3](https://huggingface.co/docs/transformers/main/pt/model_doc/idefics3), lida em 22 de dezembro de 2026. A ficha do modelo cita o Transformers acima da 4.46 e ainda mostra a classe anterior `AutoModelForVision2Seq`. O PromptQuorum não executou este código.',
         ],
-        codeBlock: `# Requer transformers >= 4.46 (conforme a documentação do modelo Idefics3 da Hugging Face)
-# pip install transformers pillow torch
+        codeBlock: `# Adaptado da documentação do Transformers sobre o Idefics3; não executado pelo PromptQuorum
 
-from transformers import AutoProcessor, AutoModelForVision2Seq
+# pip install transformers pillow torch accelerate
+
+from transformers import AutoProcessor, AutoModelForImageTextToText
 from PIL import Image
 import torch
 
 model_id = "HuggingFaceM4/Idefics3-8B-Llama3"
 
 processor = AutoProcessor.from_pretrained(model_id)
-model = AutoModelForVision2Seq.from_pretrained(
+model = AutoModelForImageTextToText.from_pretrained(
     model_id,
-    torch_dtype=torch.float16,
-).to("cuda")
+    dtype=torch.bfloat16,
+    device_map="auto",
+)
 
 image = Image.open("photo.jpg")
 
@@ -1991,35 +2205,35 @@ messages = [
     },
 ]
 prompt = processor.apply_chat_template(messages, add_generation_prompt=True)
-inputs = processor(text=prompt, images=[image], return_tensors="pt").to("cuda")
+inputs = processor(text=prompt, images=[image], return_tensors="pt").to(model.device)
 
 generated_ids = model.generate(**inputs, max_new_tokens=200)
 generated_text = processor.batch_decode(generated_ids, skip_special_tokens=True)
 print(generated_text[0])`,
         codeLanguage: 'python',
-        note: 'Este exemplo reflete o padrão documentado na própria ficha de modelo da HuggingFace do Idefics3 e na documentação do Idefics3 do Transformers — verifique com a versão atual dessas páginas antes de programar uma integração de produção, já que a API do Transformers pode evoluir entre versões.',
+        note: 'O exemplo segue a documentação do Transformers sobre o Idefics3, adaptada pelo PromptQuorum. A API do Transformers muda entre versões; compare com a documentação atual antes de criar um script de integração.',
         items: [
-          '**Hoje não existe um caminho para Ollama ou llama.cpp.** O Idefics roda por meio do Transformers (ou servidores de inferência compatíveis como o Text Generation Inference), não por meio de executores baseados em GGUF.',
-          '**Reduzir o parâmetro de resolução de imagem pode diminuir o uso de memória de GPU.** As fichas de modelo do Idefics2/3 documentam a redução do número de sub-recortes de imagem processados (chamado de `N` na documentação do Idefics3) como forma de trocar um pouco de precisão por menos VRAM.',
+          '**Nenhum caminho com Ollama foi encontrado.** O Idefics roda com o Transformers. Outros ambientes de execução têm suporte próprio: a [lista de modelos compatíveis do vLLM](https://docs.vllm.ai/en/latest/models/supported_models/) cita `Idefics3ForConditionalGeneration`, e o [mistral.rs](https://github.com/EricLBuehler/mistral.rs) tem exemplos do Idefics 2 e do Idefics 3. Veja o FAQ.',
+          '**Ajustes de resolução de imagem mudam o uso de memória.** A ficha do Idefics3 descreve o ajuste `size={"longest_edge": N*364}`, e a do Idefics2 descreve desativar a divisão de imagens como forma de reduzir a memória.',
         ],
       },
       vramGuidance: {
         id: 'vram-guidance',
         title: 'Requisitos de VRAM e Hardware',
         content: [
-          'O Idefics2 e o Idefics3 são notavelmente mais pesados que checkpoints de LLaVA ou MiniCPM-V de tamanho comparável, em grande parte pela forma como processam a resolução de imagem. Esses números vêm diretamente da própria ficha de modelo do Idefics2, que documenta explicitamente sua faixa de VRAM; espera-se que o Idefics3 (mesma contagem de 8B parâmetros e mesmo codificador de visão) seja semelhante, embora o PromptQuorum não tenha encontrado uma tabela de VRAM publicada com o mesmo nível de detalhe especificamente para o Idefics3.',
+          'A ficha do Idefics2 indica o pico de memória da GPU medido em uma H100. O PromptQuorum não encontrou tabela equivalente na ficha do Idefics3; o Idefics3 também tem 8B parâmetros, mas os valores podem diferir.',
         ],
         columns: ['Configuração', 'VRAM aprox.', 'Notas'],
         rows: [
-          { 'Configuração': 'float16 + flash-attention', 'VRAM aprox.': '~18-20 GB', 'Notas': 'Documentado na ficha de modelo do Idefics2 como configuração padrão' },
-          { 'Configuração': 'Sem otimizações', 'VRAM aprox.': 'Até ~55 GB no pico', 'Notas': 'Limite superior da ficha de modelo do Idefics2 para inferência não otimizada' },
-          { 'Configuração': 'Quantização agressiva', 'VRAM aprox.': '~6-7 GB', 'Notas': 'Limite inferior documentado na ficha de modelo do Idefics2; espere uma perda de precisão' },
-          { 'Configuração': 'LLaVA 7B (para comparação)', 'VRAM aprox.': '~6-8 GB', 'Notas': 'Veja a [análise do LLaVA](/pt/power-local-llm/llava-review) do PromptQuorum' },
+          { 'Configuração': 'float16 + FlashAttention-2', 'VRAM aprox.': '18,1 / 21,0 GB', 'Notas': 'Sem / com divisão de imagem (ficha do Idefics2)' },
+          { 'Configuração': 'float32, sem FlashAttention-2', 'VRAM aprox.': 'Até 54,9 GB', 'Notas': 'Com divisão de imagem (ficha do Idefics2)' },
+          { 'Configuração': '4 bits (bitsandbytes) + FA2', 'VRAM aprox.': '6,0 / 8,9 GB', 'Notas': 'Sem / com divisão de imagem (ficha do Idefics2)' },
+          { 'Configuração': 'LLaVA-1.5-7B, 4 bits (comparação)', 'VRAM aprox.': 'Menos de 8 GB', 'Notas': 'README do LLaVA; veja a [análise do LLaVA](/pt/power-local-llm/llava-review)' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'O PromptQuorum não realizou seus próprios testes de hardware para este artigo; esses números vêm da ficha de modelo publicada do Idefics2. O Idefics é genuinamente mais pesado que o LLaVA 7B ou o MiniCPM-V em níveis de capacidade comparáveis — seja honesto consigo mesmo sobre a VRAM disponível antes de escolhê-lo para uma implantação com recursos limitados.',
+            text: 'O PromptQuorum não executou benchmarks de hardware para esta página. As linhas do Idefics vêm da ficha do Idefics2 (H100, pico de memória da GPU) e a linha do LLaVA vem do README dele com quantização de 4 bits; por isso as linhas não são diretamente comparáveis. O [guia de tarefas](https://huggingface.co/docs/transformers/main/en/tasks/idefics) do Transformers diz que o checkpoint de 9B usado nos exemplos precisa de pelo menos 20 GB de memória da GPU sem quantização.',
           },
         ],
       },
@@ -2030,10 +2244,11 @@ print(generated_text[0])`,
           'O Idefics3 é um modelo de visão-linguagem aberto competente, mas é a escolha errada nas seguintes situações:',
         ],
         items: [
-          '**Configurações locais com recursos limitados.** Com aproximadamente 18-20 GB de VRAM em sua configuração padrão float16, o Idefics2/3 precisa de notavelmente mais memória de GPU que o LLaVA 7B (~6-8 GB) ou o MiniCPM-V (~5,5 GB). Se o seu orçamento de hardware é uma única GPU de consumidor com 8 GB de VRAM ou menos, o Idefics não é uma opção realista sem quantização agressiva e uma perda de precisão aceita.',
-          '**Aplicações em tempo real ou de baixa latência.** Um modelo de visão-linguagem de 8B parâmetros que processa múltiplos sub-recortes de imagem por entrada não foi feito para o tempo de resposta mais rápido possível. Se a latência for a prioridade, um modelo menor como o Moondream (1,8B) responderá mais rápido, com capacidade reduzida.',
-          '**Um fluxo de trabalho direto com Ollama ou llama.cpp.** O Idefics não está atualmente empacotado na biblioteca do Ollama, e a conversão para GGUF tem problemas de compatibilidade em aberto e não resolvidos, rastreados no próprio GitHub do Ollama. Se o seu fluxo de trabalho depende especificamente do Ollama, veja o [guia de modelos de visão do Ollama](/pt/power-local-llm/ollama-vision-models-review) do PromptQuorum para modelos que podem ser realmente baixados hoje.',
-          '**Assumir uma licença única e uniforme entre as versões.** Tratar "Idefics" como um único produto com uma única licença é um erro — verifique qual geração você está implantando e leia os termos de licença específicos daquele modelo, particularmente as obrigações da Licença Comunitária Llama 3.1 do Idefics3 em grande escala.',
+          '**Orçamentos de GPU apertados.** A ficha do Idefics2 indica pico de 18-21 GB em float16 e de 6-9 GB com quantização de 4 bits. O README do LLaVA indica menos de 8 GB para o LLaVA-1.5-7B em 4 bits, e a ficha do SmolVLM indica 5,02 GB de RAM de GPU mínima para o SmolVLM. Em uma GPU de 8 GB ou menos, o Idefics precisa de quantização de 4 bits e pode perder um pouco de precisão.',
+          '**Uso de baixa latência.** O PromptQuorum não encontrou números de latência nas fichas do Idefics. Um modelo que divide cada imagem em várias subimagens faz mais trabalho por imagem, e modelos menores precisam de menos memória (a ficha do SmolVLM indica 3,87 GB para o moondream2 e 5,02 GB para o SmolVLM).',
+          '**Um fluxo com Ollama ou llama.cpp.** O PromptQuorum não encontrou nenhuma página do Idefics na biblioteca do Ollama, e as issues #2183 e #3677 do Ollama são pedidos de recurso em aberto. A documentação multimodal do llama.cpp cita o SmolVLM, não o Idefics. Para modelos que você pode baixar hoje, veja o [guia do PromptQuorum sobre modelos de visão no Ollama](/pt/power-local-llm/ollama-vision-models-review).',
+          '**Supor uma única licença para todas as versões.** Confira qual geração você implanta e leia a ficha do modelo dela, principalmente as condições de licença do Llama 3.1 por trás do Idefics3.',
+          '**Prompts em outros idiomas.** As fichas do Idefics2 e do Idefics3 indicam o inglês como idioma (“Language(s) (NLP): en”). As fichas não dizem nada sobre outros idiomas; por isso, teste seu próprio idioma e seus documentos antes de depender do modelo.',
         ],
       },
       alternatives: {
@@ -2044,22 +2259,27 @@ print(generated_text[0])`,
         rows: [
           {
             'Ferramenta': '[LLaVA](/pt/power-local-llm/llava-review)',
-            'Melhor uso': 'Suporte de ferramentas mais amplo, incluindo empacotamento para Ollama e llama.cpp; menor pegada de VRAM com 7B',
+            'Melhor uso': 'Suporte de ferramentas mais amplo, incluindo empacotamento para Ollama e llama.cpp; o README indica menos de 8 GB em 4 bits para 7B',
             'Licença': 'Apache-2.0 (código); depende do modelo base para os checkpoints',
           },
           {
             'Ferramenta': '[Modelos de visão do Ollama](/pt/power-local-llm/ollama-vision-models-review)',
-            'Melhor uso': 'Configuração local mais simples via `ollama pull`/`ollama run`; o Idefics não está entre eles no momento desta análise',
+            'Melhor uso': 'Configuração local mais simples com `ollama pull`/`ollama run`; nenhuma página do Idefics encontrada lá em 22 de dezembro de 2026',
             'Licença': 'Varia conforme o modelo',
           },
           {
-            'Ferramenta': 'MLC Chat',
-            'Melhor uso': 'Implantação no dispositivo multiplataforma; principalmente focado em texto no momento desta análise — verifique o suporte atual a visão antes de depender dele',
+            'Ferramenta': '[SmolVLM](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct)',
+            'Melhor uso': 'Modelo menor do HuggingFace baseado no Idefics3 (segundo a ficha); citado na documentação do llama.cpp',
+            'Licença': 'Apache-2.0',
+          },
+          {
+            'Ferramenta': '[MLC Chat](/pt/power-local-llm/mlc-chat-review)',
+            'Melhor uso': 'App de chat no dispositivo; a análise do PromptQuorum indica que não há suporte oficial a visão',
             'Licença': 'Apache-2.0',
           },
           {
             'Ferramenta': 'APIs de VLM em nuvem (GPT-4o, Claude, visão do Gemini)',
-            'Melhor uso': 'Capacidade multimodal frequentemente superior à de modelos locais deste porte; sem necessidade de hardware ou configuração local, mas prompts e imagens são enviados ao fornecedor',
+            'Melhor uso': 'Sem configuração local; prompts e imagens vão para o provedor',
             'Licença': 'Proprietária (API paga)',
           },
         ],
@@ -2074,23 +2294,31 @@ print(generated_text[0])`,
           },
           {
             q: 'Qual versão do Idefics devo usar — Idefics, Idefics2 ou Idefics3?',
-            a: 'O Idefics3 para a maioria das tarefas hoje — tem o melhor OCR e compreensão de documentos dos três. O Idefics2 continua relevante se você precisa especificamente de uma pilha totalmente Apache-2.0, sem termos derivados do Llama. O Idefics original está em grande parte superado e carrega uma restrição de licença apenas para pesquisa.',
+            a: 'O Idefics3 para a maioria das tarefas: a ficha dele indica pontuações de documentos e OCR maiores que as do Idefics2. O Idefics2 se você quer um backbone Mistral-7B-v0.1 sem as condições do Llama 3.1. O Idefics original é o mais antigo, e a ficha dele remete, para os pesos do LLaMA(1), a uma licença de pesquisa não comercial.',
           },
           {
             q: 'O Idefics é totalmente open source e gratuito para uso comercial?',
-            a: 'Depende da geração. O Idefics2 é totalmente Apache-2.0. O repositório do Idefics3 é etiquetado como Apache-2.0, mas sua base Llama-3.1-8B-Instruct carrega as condições da Licença Comunitária Llama 3.1 da Meta, incluindo obrigações acima de 700 milhões de usuários ativos mensais. O Idefics original tem uma restrição apenas para pesquisa, não comercial, de sua base LLaMA(1).',
+            a: 'Depende da geração, segundo as fichas do modelo. A do Idefics2 indica Apache-2.0. A do Idefics3 indica Apache 2.0, e o backbone Llama-3.1-8B-Instruct tem a Llama 3.1 Community License da Meta, com cláusula de solicitação de licença acima de 700 milhões de usuários ativos mensais. A ficha do Idefics original remete, para os pesos do LLaMA(1), a uma licença de pesquisa não comercial.',
           },
           {
             q: 'Quanta VRAM o Idefics precisa?',
-            a: 'O Idefics2 (e provavelmente o Idefics3, com a mesma contagem de 8B parâmetros e o mesmo codificador de visão) precisa de aproximadamente 18-20 GB de VRAM na configuração padrão float16 com flash-attention documentada na ficha de modelo do Idefics2, ou apenas 6-7 GB com quantização agressiva e uma perda de precisão. Isso é notavelmente mais pesado que o LLaVA 7B ou o MiniCPM-V.',
+            a: 'A ficha do Idefics2 indica pico de 18,1 GB de memória da GPU em float16 com FlashAttention-2 (21,0 GB com divisão de imagem) e de 6,0-8,9 GB com quantização de 4 bits com bitsandbytes, medidos em uma H100. O PromptQuorum não encontrou tabela assim na ficha do Idefics3. O README do LLaVA indica menos de 8 GB para o LLaVA-1.5-7B em 4 bits.',
           },
           {
             q: 'Posso rodar o Idefics pelo Ollama?',
-            a: 'Não, no momento desta análise. O Idefics não está atualmente empacotado na biblioteca de modelos do Ollama, e a conversão para GGUF tem problemas de compatibilidade em aberto rastreados no próprio repositório GitHub do Ollama. O Idefics roda pelo Hugging Face Transformers em vez disso.',
+            a: 'O PromptQuorum não encontrou nenhuma página do Idefics na biblioteca do Ollama em 22 de dezembro de 2026, e as issues #2183 (Idefics original) e #3677 (Idefics2) do Ollama são pedidos de recurso em aberto. O Idefics roda com o Hugging Face Transformers; veja a próxima pergunta sobre outros ambientes.',
           },
           {
             q: 'O Idefics é baseado no Flamingo da DeepMind?',
-            a: 'O Idefics é explicitamente descrito em sua própria ficha de modelo como "uma reprodução de acesso aberto do Flamingo, um modelo de visão-linguagem de código fechado desenvolvido pela DeepMind." O Idefics2 e o Idefics3 são sucessores com arquitetura independente, criados pela mesma equipe HuggingFace M4.',
+            a: 'Sim, segundo a ficha do Idefics original, que o descreve como uma reprodução de acesso aberto do Flamingo, um modelo visual de linguagem fechado desenvolvido pela Deepmind. O Idefics2 e o Idefics3 são modelos posteriores da mesma equipe HuggingFace M4.',
+          },
+          {
+            q: 'Posso executar o Idefics3 fora do Transformers?',
+            a: 'Em parte. A lista de modelos compatíveis do vLLM cita Idefics3ForConditionalGeneration com HuggingFaceM4/Idefics3-8B-Llama3, e o projeto mistral.rs tem exemplos do Idefics 2 e do Idefics 3. A documentação multimodal do llama.cpp cita o SmolVLM e o SmolVLM2, não o Idefics. O PromptQuorum não executou nenhum desses caminhos.',
+          },
+          {
+            q: 'Existe um modelo do HuggingFace mais recente que o Idefics3?',
+            a: 'O HuggingFace publicou depois o SmolVLM e o SmolVLM2. A ficha do SmolVLM diz que a arquitetura dele se baseia no Idefics3 e que os checkpoints são publicados sob Apache 2.0. O PromptQuorum não encontrou nenhuma declaração de que o SmolVLM substitui o Idefics.',
           },
         ],
       },
@@ -2098,18 +2326,24 @@ print(generated_text[0])`,
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O Idefics é uma família de modelos de visão-linguagem abertos genuinamente útil, e o Idefics3 em particular se sai bem para trabalhos intensivos de OCR de documentos e raciocínio com múltiplas imagens, onde sua pegada de aproximadamente 18-20 GB de VRAM é acessível. No entanto, não é um substituto direto para modelos de visão locais mais leves: precisa de notavelmente mais memória de GPU que o LLaVA 7B ou o MiniCPM-V, não tem empacotamento para Ollama ou llama.cpp no momento desta análise, e sua situação de licença realmente difere por geração — a pilha Apache-2.0 limpa do Idefics2 é uma proposta legal diferente das obrigações da Licença Comunitária Llama 3.1 do Idefics3. Escolha o Idefics3 para compreensão de documentos e qualidade de OCR quando tiver memória de GPU de sobra; escolha especificamente o Idefics2 se uma pilha puramente Apache-2.0 for importante; e escolha o LLaVA, pela [análise do LLaVA](/pt/power-local-llm/llava-review) do PromptQuorum, ou um dos modelos no [guia de modelos de visão do Ollama](/pt/power-local-llm/ollama-vision-models-review), para hardware local mais leve ou fluxos de trabalho baseados no Ollama.',
+          'Segundo a ficha dele, o Idefics3 é a geração Idefics mais recente, com pontuações de documentos e OCR maiores que as do Idefics2, e serve para trabalhos centrados em documentos se você tem memória de GPU: a ficha do Idefics2 indica 18-21 GB em float16 e 6-9 GB com quantização de 4 bits. O repositório do Idefics3 não mostra atualização de modelo desde setembro de 2024, só uma edição da ficha em 2 de dezembro de 2024. As licenças variam por geração: o Idefics2 indica Apache-2.0, enquanto o Idefics3 acrescenta as condições do Llama 3.1 da Meta. Escolha o Idefics3 para compreensão de documentos se memória e licença se encaixam; o Idefics2 se você quer um backbone Mistral; o SmolVLM para uma pegada menor; e, para fluxos com Ollama, a [análise do LLaVA do PromptQuorum](/pt/power-local-llm/llava-review) ou o [guia de modelos de visão no Ollama](/pt/power-local-llm/ollama-vision-models-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Ficha de modelo Idefics-80B](https://huggingface.co/HuggingFaceM4/idefics-80b) — declaração de reprodução do Flamingo, estrutura de licença, tamanhos de modelo.',
-          '[Ficha de modelo Idefics2-8b](https://huggingface.co/HuggingFaceM4/idefics2-8b) — modelos base, licença Apache-2.0, faixa de VRAM documentada.',
-          '[Ficha de modelo Idefics3-8B-Llama3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — modelo base, etiqueta de licença, detalhes de lançamento.',
-          '[Documentação do Transformers para o Idefics3](https://huggingface.co/docs/transformers/en/model_doc/idefics3) — exemplo de uso, versão mínima do Transformers.',
-          '[Licença Comunitária Meta Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — termos de licença herdados pela base de linguagem do Idefics3.',
-          '[Issue #2183 do GitHub do Ollama](https://github.com/ollama/ollama/issues/2183) e [issue #3677](https://github.com/ollama/ollama/issues/3677) — solicitações de recurso em aberto confirmando que o Idefics não está atualmente empacotado na biblioteca do Ollama.',
+          '[Ficha do modelo Idefics-80B](https://huggingface.co/HuggingFaceM4/idefics-80b) — reprodução do Flamingo, estrutura de licença, tamanhos do modelo.',
+          '[Ficha do modelo Idefics2-8b](https://huggingface.co/HuggingFaceM4/idefics2-8b) — modelos de origem, etiqueta Apache-2.0, menção a um modelo dez vezes menor, pico de memória da GPU medido.',
+          '[Ficha do modelo Idefics3-8B-Llama3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — modelos de origem, menção a Apache 2.0, tabela de benchmarks, campo de idioma, versão do Transformers.',
+          '[Relatório técnico do Idefics3 no arXiv](https://arxiv.org/abs/2408.12637) — data de envio: 22 de agosto de 2024.',
+          '[Documentação do Transformers sobre o Idefics3](https://huggingface.co/docs/transformers/main/pt/model_doc/idefics3) — exemplo de uso atual.',
+          '[Guia de tarefas do Transformers para o Idefics](https://huggingface.co/docs/transformers/main/en/tasks/idefics) — pelo menos 20 GB de memória da GPU para o checkpoint de 9B dos exemplos.',
+          '[Meta Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) — condições dos materiais do Llama 3.1, incluindo a cláusula de 700 milhões de usuários ativos mensais.',
+          '[Issue #2183 do Ollama no GitHub](https://github.com/ollama/ollama/issues/2183) e [issue #3677](https://github.com/ollama/ollama/issues/3677) — pedidos de recurso em aberto para o Idefics e o Idefics2.',
+          '[Modelos compatíveis do vLLM](https://docs.vllm.ai/en/latest/models/supported_models/) e [mistral.rs](https://github.com/EricLBuehler/mistral.rs) — suporte fora do Transformers.',
+          '[Documentação multimodal do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) — cita o SmolVLM, não o Idefics.',
+          '[Ficha do modelo SmolVLM-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct) — arquitetura baseada no Idefics3, Apache 2.0, tabela de RAM de GPU mínima.',
+          '[Repositório do LLaVA](https://github.com/haotian-liu/LLaVA) — número de memória em 4 bits para o LLaVA-1.5-7B.',
         ],
       },
       relatedReading: {
@@ -2125,13 +2359,13 @@ print(generated_text[0])`,
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Análise do Idefics (2026): os modelos de visão-linguagem abertos da HuggingFace, avaliados com honestidade',
+      headline: 'Análise do Idefics (2026): os modelos de visão-linguagem abertos da HuggingFace, comparados a partir das fichas dos modelos',
       description:
-        'Análise do Idefics 2026: a família de modelos de visão-linguagem abertos da HuggingFace. Idefics vs Idefics2 vs Idefics3 comparados com honestidade — nuances de licença, requisitos reais de VRAM e qual versão usar hoje.',
+        'Análise do Idefics: Idefics, Idefics2 e Idefics3 comparados em licenças, VRAM das fichas do modelo, benchmarks e SmolVLM, um modelo posterior.',
       url: 'https://www.promptquorum.com/pt/power-local-llm/idefics-review',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-22',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2159,20 +2393,20 @@ print(generated_text[0])`,
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/idefics-review-hero-ar.webp',
-    title: 'مراجعة Idefics: نماذج الرؤية-اللغة المفتوحة من HuggingFace، بتقييم صريح',
+    title: 'مراجعة Idefics: نماذج الرؤية-اللغة المفتوحة من HuggingFace، مقارنة من بطاقات النماذج',
     seoTitle: 'مراجعة Idefics: Idefics مقابل Idefics2 مقابل Idefics3',
     intro:
-      'Idefics هي عائلة من نماذج الرؤية-اللغة المفتوحة طورها فريق M4 التابع لـ HuggingFace، وصُممت صراحة بوصفها نسخة مفتوحة من Flamingo الخاص بـ DeepMind. تضم العائلة ثلاثة أجيال — Idefics الأصلي، وIdefics2، وIdefics3 — وهي غير قابلة للتبديل: تستخدم نماذج لغوية أساسية مختلفة، ورخصًا مختلفة من الناحية العملية، ومتطلبات عتاد مختلفة جدًا. تتناول هذه المراجعة التاريخ الفعلي، والإصدار الذي يجب استخدامه فعليًا اليوم، وأرقام VRAM الصادقة، والحالات التي لا يناسبها Idefics، خصوصًا في الإعدادات المحلية محدودة الموارد. للاطلاع على نموذج رؤية-لغة مفتوح مماثل بقاعدة مستخدمين أكبر، راجع [مراجعة LLaVA](/ar/power-local-llm/llava-review) من PromptQuorum؛ ولتشغيل نماذج الرؤية تحديدًا عبر Ollama (لم يُعبّأ Idefics له حاليًا)، راجع [دليل نماذج رؤية Ollama](/ar/power-local-llm/ollama-vision-models-review).',
+      'Idefics هي عائلة من نماذج الرؤية-اللغة المفتوحة طورها فريق M4 التابع لـ HuggingFace، وصُممت صراحة بوصفها نسخة مفتوحة من Flamingo الخاص بـ DeepMind. تضم العائلة ثلاثة أجيال — Idefics الأصلي، وIdefics2، وIdefics3 — وهي غير قابلة للتبديل: تستخدم نماذج لغوية أساسية مختلفة، ورخصًا مختلفة من الناحية العملية، ومتطلبات عتاد مختلفة جدًا. تتناول هذه المراجعة التاريخ الفعلي، والإصدار الذي يجب استخدامه فعليًا اليوم، وأرقام VRAM الواردة في بطاقات النماذج، والحالات التي لا يناسبها Idefics، خصوصًا في الإعدادات المحلية محدودة الموارد. للاطلاع على نموذج رؤية-لغة مفتوح مماثل بدعم أدوات أوسع، راجع [مراجعة LLaVA](/ar/power-local-llm/llava-review) من PromptQuorum؛ ولتشغيل نماذج الرؤية تحديدًا عبر Ollama (لم يجد PromptQuorum صفحة لـ Idefics في مكتبة Ollama في 22 ديسمبر 2026)، راجع [دليل نماذج رؤية Ollama](/ar/power-local-llm/ollama-vision-models-review).',
     metaDescription:
-      'مراجعة Idefics 2026: عائلة نماذج الرؤية-اللغة المفتوحة من HuggingFace. مقارنة صريحة بين Idefics وIdefics2 وIdefics3 — فروق الترخيص الدقيقة، متطلبات VRAM الفعلية، والإصدار الذي يُستخدم اليوم.',
+      'مراجعة Idefics: مقارنة Idefics وIdefics2 وIdefics3 من حيث التراخيص وVRAM الوارد في بطاقات النماذج ونتائج الاختبارات، مع SmolVLM بوصفه نموذجًا لاحقًا.',
     twitterDescription:
-      'مراجعة Idefics 2026: عائلة نماذج الرؤية-اللغة المفتوحة من HuggingFace M4، نسخة صريحة من Flamingo الخاص بـ DeepMind. Idefics مقابل Idefics2 مقابل Idefics3 — فروق الترخيص، أرقام VRAM الصادقة، وأيها يُستخدم فعليًا.',
+      'مقارنة Idefics وIdefics2 وIdefics3: ترخيص كل جيل، وVRAM الوارد في بطاقة Idefics2، ونتائج الاختبارات التي نشرها المطورون، وموقع SmolVLM.',
     audience:
-      'المطورون والباحثون الذين يقيّمون نماذج الرؤية-اللغة المفتوحة ويريدون مقارنة صريحة بين أجيال Idefics الثلاثة، بما في ذلك مقايضات الترخيص والعتاد، بدلًا من ادعاءات تسويقية.',
+      'المطورون والباحثون الذين يقيّمون نماذج الرؤية-اللغة المفتوحة ويريدون مقارنة بين أجيال Idefics الثلاثة مبنية على بطاقات النماذج، بما في ذلك مقايضات الترخيص والعتاد، بدلًا من ادعاءات تسويقية.',
     readTime: '11 دقيقة قراءة',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -2186,30 +2420,31 @@ print(generated_text[0])`,
       'idefics مقابل llava',
       'نسخة مفتوحة من flamingo',
     ],
-    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'Flamingo'],
+    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'SmolVLM', 'Flamingo'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
     leadAnswerBlock:
-      '**Idefics عائلة من نماذج الرؤية-اللغة المفتوحة من فريق M4 التابع لـ HuggingFace، بُنيت كنسخة مفتوحة صريحة من Flamingo الخاص بـ DeepMind.** توجد ثلاثة أجيال: Idefics الأصلي (9B/80B، 2023)، وIdefics2 (8B، أبريل 2024)، وIdefics3 (8B، أغسطس 2024). للاستخدام الفعلي اليوم، يُعد Idefics3 التوصية الحالية لمعظم المهام — فهو يحسّن بشكل كبير التعرف الضوئي على الحروف وفهم المستندات والاستدلال البصري مقارنة بـ Idefics2، الذي كان بدوره "أصغر بعشر مرات" من Idefics الأصلي بأداء مماثل. الترخيص دقيق: قاعدة Mistral-7B-v0.1 في Idefics2 تُبقي المكدس بأكمله تحت رخصة Apache-2.0، بينما تحمل قاعدة Llama-3.1-8B-Instruct في Idefics3، إلى جانب علامة Apache-2.0 على مستودع النموذج نفسه، شروط رخصة Llama 3.1 المجتمعية من Meta. لا يُعبّأ Idefics حاليًا في [مكتبة Ollama](https://ollama.com/library) — ولتحويل GGUF مشكلات توافق مفتوحة حتى وقت هذه المراجعة. للاطلاع على نموذج VLM مفتوح مماثل بدعم أدوات أوسع، راجع [مراجعة LLaVA](/ar/power-local-llm/llava-review) من PromptQuorum.',
+      '**Idefics عائلة نماذج رؤية-لغة مفتوحة من فريق HuggingFace M4، بُنيت كإعادة إنتاج مفتوحة لنموذج Flamingo من DeepMind.** أحدث جيل هو Idefics3 (8B، أغسطس 2024). تذكر بطاقته Apache 2.0 مع شروط Llama 3.1 للنموذج الأساسي، وتذكر بطاقة Idefics2 ما بين 18 و21 GB من VRAM بصيغة float16.',
     quickAnswerTop: {
       en: {
         question: 'ما هو Idefics وأي إصدار يجب أن أستخدمه فعليًا — Idefics أم Idefics2 أم Idefics3؟',
         answer:
-          'Idefics هي عائلة نماذج الرؤية-اللغة المفتوحة من HuggingFace M4، بُنيت صراحة كنسخة مفتوحة من Flamingo الخاص بـ DeepMind. استخدم Idefics3 (8B، صدر في 22 أغسطس 2024) لمعظم المهام اليوم — فهو الجيل الحالي بأقوى تعرف ضوئي على الحروف وفهم للمستندات واستدلال بصري بين الثلاثة. يظل Idefics2 (8B، أبريل 2024) مناسبًا إذا كانت الرخصة الخالصة Apache-2.0 دون شروط مشتقة من Llama مهمة لحالة استخدامك، إذ إن قاعدته هي Mistral-7B-v0.1 وليس Llama 3.1. أما Idefics الأصلي (9B/80B، 2023) فهو متجاوز إلى حد كبير — فهو أكبر بعشر مرات من Idefics2 بأداء مماثل ويحمل قيد ترخيص للأبحاث فقط موروثًا من إصدار LLaMA الأصلي. لا يُعبّأ أي من الثلاثة حاليًا في مكتبة Ollama.',
+          'Idefics عائلة نماذج رؤية-لغة مفتوحة من فريق HuggingFace M4، وتصفها بطاقة النموذج الأول بأنها إعادة إنتاج مفتوحة الوصول لنموذج Flamingo، وهو نموذج لغة بصرية مغلق طورته Deepmind. في معظم المهام يمكن النظر في Idefics3 (8B، أغسطس 2024) بوصفه الأحدث بين الأجيال الثلاثة، وتذكر بطاقته نتائج DocVQA وMathVista أعلى من Idefics2. أما Idefics2 (8B، أبريل 2024) فيناسب من يريد نموذجًا أساسيًا من Mistral-7B-v0.1 دون شروط Llama 3.1. وIdefics الأصلي (9B/80B، 2023) هو الجيل الأقدم، وتشير بطاقته إلى ترخيص بحثي غير تجاري لأوزان LLaMA(1). لم يجد PromptQuorum صفحة لـ Idefics في مكتبة Ollama في 22 ديسمبر 2026.',
         bullets: [
-          'توجد ثلاثة أجيال: Idefics (2023، 9B/80B)، وIdefics2 (أبريل 2024، 8B)، وIdefics3 (أغسطس 2024، 8B) — تم التحقق منها في بطاقات النماذج الخاصة بكل منها على HuggingFace.',
-          'Idefics3 هو التوصية الحالية لمعظم المهام: أقوى تعرف ضوئي وفهم مستندات بين الثلاثة.',
-          'فرق الترخيص: Idefics2 (قاعدة Mistral-7B) خاضع بالكامل لرخصة Apache-2.0؛ ويحمل Idefics3 (قاعدة Llama-3.1-8B-Instruct) شروط رخصة Llama 3.1 المجتمعية من Meta إلى جانب علامة Apache-2.0 على المستودع.',
-          'يحمل Idefics الأصلي قيد ترخيص للأبحاث فقط من قاعدته LLaMA(1)، وهو متجاوز إلى حد كبير.',
-          'VRAM: يحتاج Idefics2/3 نحو 18-20 غيغابايت بصيغة float16 مع flash-attention، أو 6-7 غيغابايت فقط مع التكميم القوي — وهذا أثقل من LLaVA 7B أو MiniCPM-V.',
-          'لا يُعبّأ Idefics حاليًا في مكتبة Ollama؛ وتتابع طلبات GitHub المفتوحة صعوبات تحويل GGUF.',
+          'توجد ثلاثة أجيال: Idefics (2023، 9B/80B) وIdefics2 (أبريل 2024، 8B) وIdefics3 (أغسطس 2024، 8B)، بحسب بطاقات نماذج HuggingFace التي قُرئت في 22 ديسمبر 2026.',
+          'Idefics3 هو الأحدث، وتذكر بطاقته 87.7 في DocVQA مقابل 74.0 لـ Idefics2 (نتائج نشرها المطورون).',
+          'الترخيص: تذكر بطاقة Idefics2 الترخيص Apache-2.0 (النموذج الأساسي Mistral-7B-v0.1)، وتذكر بطاقة Idefics3 أن نقاط التحقق تُصدر بترخيص Apache 2.0، بينما يخضع نموذجها الأساسي Llama-3.1-8B-Instruct لشروط ترخيص Llama 3.1 من Meta.',
+          'تشير بطاقة Idefics الأصلي إلى ترخيص بحثي غير تجاري لأوزان LLaMA(1)، ووسم الترخيص في HuggingFace هو «other».',
+          'VRAM: تذكر بطاقة Idefics2 ذروة ذاكرة GPU من 18.1 إلى 21.0 GB بصيغة float16 مع FlashAttention-2، ومن 6.0 إلى 8.9 GB مع تكميم 4 بت (قياسات على H100).',
+          'لم يجد PromptQuorum صفحة لـ Idefics في مكتبة Ollama، وقضايا Ollama رقم #2183 و#3677 طلبات ميزة ما تزال مفتوحة.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
       { label: 'الإجابة السريعة', anchor: 'quick-answer' },
       { label: 'التاريخ: HuggingFace M4 ونسخة Flamingo', anchor: 'history' },
       { label: 'Idefics مقابل Idefics2 مقابل Idefics3: ما الذي تغيّر فعليًا', anchor: 'versions' },
+      { label: 'الاختبارات: Idefics3 مقابل Idefics2 (نتائج المطورين)', anchor: 'benchmarks' },
       { label: 'فرق الترخيص: ليس مجرد Apache-2.0', anchor: 'license' },
       { label: 'مثال استخدام حقيقي: مكتبة Transformers', anchor: 'usage-example' },
       { label: 'متطلبات VRAM والعتاد', anchor: 'vram-guidance' },
@@ -2228,7 +2463,7 @@ print(generated_text[0])`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Idefics هو نسخة HuggingFace M4 المفتوحة من Flamingo الخاص بـ DeepMind، وقد وصل الآن إلى جيله الثالث (Idefics3، 8B، أغسطس 2024)، مع اختلافات ملحوظة في الترخيص ومتطلبات VRAM بين إصداراته الثلاثة، وهو غير معبأ حاليًا في مكتبة نماذج Ollama.',
+            text: 'Idefics إعادة إنتاج مفتوحة لنموذج Flamingo من DeepMind قدّمها فريق HuggingFace M4، وأحدث أجياله Idefics3 (8B، أغسطس 2024)، وتختلف شروط الترخيص وأرقام VRAM بين الأجيال الثلاثة.',
           },
           {
             type: 'plain-terms',
@@ -2237,20 +2472,20 @@ print(generated_text[0])`,
         ],
         items: [
           'توجد ثلاثة أجيال: Idefics (2023)، وIdefics2 (أبريل 2024)، وIdefics3 (أغسطس 2024) — كل منها نموذج مستقل، وليس مجرد ترقية بسيطة.',
-          'Idefics3 هو التوصية الحالية لمعظم المهام؛ ويحسّن بشكل كبير التعرف الضوئي وفهم المستندات مقارنة بـ Idefics2.',
-          'الترخيص دقيق عبر الأجيال: يحمل Idefics الأصلي قيدًا للأبحاث فقط؛ وIdefics2 خاضع بالكامل لرخصة Apache-2.0 (قاعدة Mistral-7B)؛ ويحمل Idefics3 شروط رخصة Llama 3.1 المجتمعية إلى جانب علامة Apache-2.0 (قاعدة Llama-3.1-8B-Instruct).',
-          'VRAM: نحو 18-20 غيغابايت بصيغة float16 لـ Idefics2/3، أو 6-7 غيغابايت مع التكميم القوي — أثقل من LLaVA 7B أو MiniCPM-V.',
-          'غير معبأ في مكتبة Ollama حتى وقت هذه المراجعة؛ وتتابع طلبات GitHub المفتوحة صعوبات تحويل GGUF.',
+          'Idefics3 هو الجيل الأحدث، وتذكر بطاقته نتائج OCR والمستندات أعلى من Idefics2 (نتائج المطورين، انظر قسم الاختبارات).',
+          'يختلف الترخيص بحسب الجيل: تشير بطاقة Idefics الأصلي إلى ترخيص بحثي غير تجاري لأوزان LLaMA(1)، وتذكر بطاقة Idefics2 الترخيص Apache-2.0، وتذكر بطاقة Idefics3 الترخيص Apache 2.0 بينما يخضع نموذجها الأساسي Llama-3.1-8B-Instruct لشروط Llama 3.1.',
+          'VRAM: تذكر بطاقة Idefics2 ما بين 18 و21 GB بصيغة float16 وما بين 6 و9 GB مع تكميم 4 بت، ويذكر ملف README الخاص بـ LLaVA أقل من 8 GB لـ LLaVA-1.5-7B بتكميم 4 بت.',
+          'لم يجد PromptQuorum صفحة لـ Idefics في مكتبة Ollama، وقضايا Ollama رقم #2183 و#3677 طلبات ميزة مفتوحة. ويرد SmolVLM، وهو نموذج لاحق من HuggingFace مبني على Idefics3، في وثائق llama.cpp.',
           'الأنسب لـ: مهام التعرف الضوئي المكثفة على المستندات والاستدلال متعدد الصور مع ذاكرة GPU كافية، وليس الإعدادات المحلية محدودة الموارد أو الفورية.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: 'تحذير، قد يكون المشروع متوقفًا عن الصيانة: آخر تحديث لمستودع Idefics3 (الأحدث في العائلة) كان في 2 ديسمبر 2024 (تعديل على بطاقة النموذج). قد لا يكون المشروع قيد الصيانة، فتحقق من حالته الحالية في بطاقات نماذج HuggingFace قبل الاعتماد عليه.',
+            text: 'تحذير من مشروع قد يكون متوقفًا: يُظهر مستودع Idefics3 (أحدث نماذج Idefics) آخر تغيير في 2 ديسمبر 2024، وهو تعديل على بطاقة النموذج، وتعود ملفات النموذج إلى سبتمبر 2024 أو قبله. قد لا يكون المشروع قيد الصيانة، والعمل اللاحق في HuggingFace هو سلسلة SmolVLM. راجع بطاقات النماذج قبل الاعتماد عليه.',
           },
           {
             type: 'note',
-            text: 'تحقق PromptQuorum من هذه الحقائق مباشرة من بطاقات نماذج HuggingFace الخاصة بـ idefics-80b وidefics2-8b وIdefics3-8B-Llama3، ومن مكتبة Ollama ومتتبع طلبات GitHub الخاص بها — راجع قسم المصادر للروابط الدقيقة.',
+            text: 'قرأ PromptQuorum في 22 ديسمبر 2026 بطاقات نماذج HuggingFace الخاصة بـ idefics-80b وidefics2-8b وIdefics3-8B-Llama3، ووثائق Transformers، وتتبّع القضايا في Ollama. لم يُجرِ PromptQuorum اختبارات أداء خاصة به، وتوجد الروابط الدقيقة في قسم المصادر.',
           },
         ],
       },
@@ -2258,15 +2493,15 @@ print(generated_text[0])`,
         id: 'history',
         title: 'التاريخ: HuggingFace M4 ونسخة Flamingo',
         content: [
-          '**تنص بطاقة نموذج [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) الأصلي صراحةً على أنه "نسخة مفتوحة الوصول من Flamingo، وهو نموذج رؤية-لغة مغلق المصدر طورته DeepMind."** أُصدر من قبل فريق M4 التابع لـ HuggingFace عام 2023 بحجمين، 9B و80B معلمة، يجمع بين مُرمّز رؤية وقاعدة نموذج لغوي LLaMA(1).',
-          '**يحمل Idefics الأصلي رخصة مختلطة، وليست رخصة تساهلية واحدة.** يُطرح مُرمّز الرؤية ومعاملات الربط المُدرّبة حديثًا تحت رخصة MIT، لكن قاعدة النموذج اللغوي LLaMA(1) تتطلب الالتزام برخصة Meta الأصلية الخاصة بالأبحاث فقط وغير التجارية لـ LLaMA. هذا يجعل Idefics الأصلي غير مناسب للاستخدام التجاري في معظم الحالات، بصرف النظر عن علامة MIT على أجزاء من المكدس.',
-          '**استبدل Idefics2 (8B)، الذي صدر حوالي أبريل 2024**، قاعدة LLaMA(1) بـ [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) وجمعه مع مُرمّز رؤية [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384). ولأن كلا النموذجين الأساسيين برخصة Apache-2.0، تنص [بطاقة نموذج](https://huggingface.co/HuggingFaceM4/idefics2-8b) Idefics2 نفسه على أن النموذج بأكمله برخصة Apache-2.0 — ما يحل مشكلة ترخيص Idefics الأصلي. تنسب HuggingFace نفسها إلى Idefics2 مطابقة أداء Idefics-80B بحجم أصغر بنحو عشر مرات، مع تعرف ضوئي وفهم مستندات أفضل بشكل ملحوظ.',
-          '**احتفظ Idefics3 (8B)، الذي صدر في 22 أغسطس 2024**، بمُرمّز الرؤية SigLIP، لكنه بدّل القاعدة اللغوية إلى [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). تُظهر [بطاقة نموذجه](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) الخاصة تحسنًا كبيرًا مقارنة بـ Idefics2، خصوصًا في فهم المستندات والتعرف الضوئي والاستدلال البصري. أُضيف إلى Hugging Face Transformers في الإصدار 4.46.',
+          '**تصف بطاقة نموذج [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) الأصلي النموذج بأنه إعادة إنتاج مفتوحة الوصول لنموذج Flamingo، وهو نموذج لغة بصرية مغلق طورته Deepmind.** أصدره فريق HuggingFace M4 في 2023 بحجمين، 9B و80B معامل، ويجمع بين مشفّر رؤية ونموذج لغوي أساسي من LLaMA(1).',
+          '**يملك Idefics الأصلي ترخيصًا مختلطًا بحسب بطاقته.** تدرج البطاقة مشفّر الرؤية CLIP والأوزان الإضافية تحت MIT، وتذكر أن أوزان LLaMA(1) تخضع لترخيص Meta البحثي غير التجاري الذي يجب على المستخدمين طلبه من Meta مباشرة. من يخطط لاستخدام تجاري ينبغي أن يقرأ البطاقة وشروط Meta.',
+          '**Idefics2 (8B)، أبريل 2024،** استبدل النموذج الأساسي LLaMA(1) بـ [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) وجمعه مع مشفّر الرؤية [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384). تذكر [بطاقته](https://huggingface.co/HuggingFaceM4/idefics2-8b) الترخيص Apache-2.0، وكذلك النموذجان الأصليان، وهذا يتجنب قيد LLaMA(1) الموجود في النموذج الأصلي. وتصف البطاقة قفزة كبيرة في الأداء مقارنة بـ Idefics1 مع نموذج أصغر بعشر مرات.',
+          '**Idefics3 (8B)، أغسطس 2024،** أبقى على مشفّر الرؤية SigLIP لكنه غيّر النموذج اللغوي الأساسي إلى [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct). نُشر [التقرير التقني](https://arxiv.org/abs/2408.12637) على arXiv في 22 أغسطس 2024. وتذكر [بطاقته](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) نتائج أعلى من Idefics2 في اختبارات المستندات وOCR والاستدلال (انظر أدناه)، وتذكر Transformers بإصدار أعلى من 4.46.',
         ],
         faqs: [
           {
             q: 'هل Idefics نسخة من Flamingo الخاص بـ DeepMind؟',
-            a: 'نعم. تصف بطاقة نموذج Idefics الأصلي صراحةً بأنه "نسخة مفتوحة الوصول من Flamingo، وهو نموذج رؤية-لغة مغلق المصدر طورته DeepMind." وIdefics2 وIdefics3 أجيال لاحقة من HuggingFace M4، بُنيت بمعمارية مستقلة ضمن السلالة نفسها.',
+            a: 'نعم. تصف بطاقة نموذج Idefics الأصلي النموذج بأنه إعادة إنتاج مفتوحة الوصول لنموذج Flamingo، وهو نموذج لغة بصرية مغلق طورته Deepmind. وIdefics2 وIdefics3 نموذجان لاحقان من فريق HuggingFace M4 نفسه، وتصف بطاقة كل منهما بنيته الخاصة.',
           },
         ],
       },
@@ -2274,7 +2509,7 @@ print(generated_text[0])`,
         id: 'versions',
         title: 'Idefics مقابل Idefics2 مقابل Idefics3: ما الذي تغيّر فعليًا',
         content: [
-          'الأجيال الثلاثة نماذج مستقلة بمعماريات أساسية مختلفة — وليست نموذجًا واحدًا بترقيات إصدار تدريجية. إليك ما يختلف فعليًا، تم التحقق منه في بطاقة HuggingFace الخاصة بكل نموذج.',
+          'الأجيال الثلاثة نماذج مستقلة بنماذج أساسية مختلفة، وليست نموذجًا واحدًا بإصدارات متتالية. هذا ما تذكره بطاقات نماذج HuggingFace التي قُرئت في 22 ديسمبر 2026.',
         ],
         itemHeadings: true,
         columns: ['الإصدار', 'الإصدار (تاريخ)', 'القاعدة', 'ملاحظات'],
@@ -2283,36 +2518,52 @@ print(generated_text[0])`,
             'الإصدار': '[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b) (9B/80B)',
             'الإصدار (تاريخ)': '2023',
             'القاعدة': 'LLaMA(1) + مُرمّز رؤية مخصص',
-            'ملاحظات': 'قيد ترخيص للأبحاث فقط موروث من LLaMA(1)؛ متجاوز إلى حد كبير',
+            'ملاحظات': 'ترخيص بحثي غير تجاري لـ LLaMA(1)؛ الأقدم',
           },
           {
             'الإصدار': '[Idefics2](https://huggingface.co/HuggingFaceM4/idefics2-8b) (8B)',
             'الإصدار (تاريخ)': 'أبريل 2024',
             'القاعدة': 'Mistral-7B-v0.1 + SigLIP',
-            'ملاحظات': 'خاضع بالكامل لرخصة Apache-2.0؛ يطابق Idefics-80B بحجم أصغر بعشر مرات',
+            'ملاحظات': 'Apache-2.0 بحسب البطاقة؛ أصغر بعشر مرات من Idefics1',
           },
           {
             'الإصدار': '[Idefics3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) (8B)',
-            'الإصدار (تاريخ)': '22 أغسطس 2024',
+            'الإصدار (تاريخ)': 'أغسطس 2024',
             'القاعدة': 'Llama-3.1-8B-Instruct + SigLIP',
-            'ملاحظات': 'أفضل تعرف ضوئي/فهم مستندات بين الثلاثة؛ تنطبق شروط ترخيص Llama 3.1',
+            'ملاحظات': 'DocVQA/MathVista أعلى بحسب البطاقة؛ شروط Llama 3.1',
           },
         ],
-        note: 'لم يجد PromptQuorum أي "Idefics4" مؤكد علنًا حتى وقت هذه المراجعة. Idefics3 هو أحدث جيل والتوصية الحالية لمعظم المهام.',
+        note: 'لم يجد PromptQuorum في 22 ديسمبر 2026 ما يؤكد وجود «Idefics4»: أظهر البحث في HuggingFace مستودعًا واحدًا غير ذي صلة لمستخدم بهذا الاسم، وIdefics3 هو أحدث مستودع لعائلة Idefics في منظمة HuggingFaceM4. وسلسلة HuggingFace اللاحقة هي SmolVLM المذكورة في جدول البدائل.',
+      },
+      benchmarks: {
+        id: 'benchmarks',
+        title: 'Idefics3 مقابل Idefics2: نتائج الاختبارات التي نشرها المطورون',
+        content: [
+          'تذكر بطاقة Idefics3 نتائج أعلى لـ Idefics3-8B منها لـ Idefics2-8B في الاختبارات الخمسة الواردة في ملخصها التقني. النتائج من المطورين أنفسهم، ولم يُشغّل PromptQuorum أيًّا من هذه الاختبارات.',
+        ],
+        columns: ['الاختبار', 'Idefics2-8B', 'Idefics3-8B'],
+        rows: [
+          { 'الاختبار': 'MMMU (val)', 'Idefics2-8B': '45.2', 'Idefics3-8B': '46.6' },
+          { 'الاختبار': 'MathVista (test)', 'Idefics2-8B': '52.2', 'Idefics3-8B': '58.4' },
+          { 'الاختبار': 'MMStar (val)', 'Idefics2-8B': '49.5', 'Idefics3-8B': '55.9' },
+          { 'الاختبار': 'DocVQA (test)', 'Idefics2-8B': '74.0', 'Idefics3-8B': '87.7' },
+          { 'الاختبار': 'TextVQA (val)', 'Idefics2-8B': '73.0', 'Idefics3-8B': '74.9' },
+        ],
+        note: 'المصدر: بطاقة نموذج Idefics3-8B-Llama3 التي قُرئت في 22 ديسمبر 2026. أكبر فارق في DocVQA (87.7 مقابل 74.0).',
       },
       license: {
         id: 'license',
         title: 'فرق الترخيص: ليس مجرد Apache-2.0',
         content: [
-          'يضع دليل PromptQuorum علامة على ترخيص Idefics بأنه "Apache 2.0" — وهذا صحيح بالنسبة لمستودع النموذج والكود، لكنه غير مكتمل بالنسبة للوضع العملي للترخيص، على غرار كون رخصة كود LLaVA Apache-2.0 لا تمتد تلقائيًا إلى كل نقطة تفتيش نموذج أساسي.',
-          '**Idefics2 هو الحالة الأوضح:** كل من قاعدته اللغوية Mistral-7B-v0.1 ومُرمّز الرؤية SigLIP برخصة Apache-2.0، لذا فإن مكدس النموذج بأكمله فعليًا برخصة Apache-2.0 دون شروط إضافية.',
-          '**Idefics3 أكثر دقة.** مستودعه الخاص على HuggingFace موسوم بـ Apache-2.0، لكن قاعدته اللغوية، Meta-Llama-3.1-8B-Instruct، تُطرح تحت رخصة Llama 3.1 المجتمعية من Meta — التي تتضمن سياسة استخدام مقبول وبندًا يشترط الحصول على رخصة منفصلة من Meta إذا تجاوز منتج تابع 700 مليون مستخدم نشط شهريًا. على من ينشر Idefics3 تجاريًا على نطاق واسع قراءة شروط رخصة Llama 3.1 من Meta مباشرة، وليس فقط علامة Apache-2.0 في مستودع Idefics3.',
-          '**Idefics الأصلي هو الأكثر تقييدًا.** تحمل قاعدته LLaMA(1) رخصة Meta الأصلية الخاصة بالأبحاث فقط وغير التجارية، ما يجعل الاستخدام التجاري للنموذج الكامل 9B/80B غير واضح قانونيًا في أفضل الأحوال وغير متاح في أسوئها — حتى لو كانت أوزان مُرمّز الرؤية والوصل مرخصة بشكل منفصل تحت MIT.',
+          'يذكر إدراج Idefics في دليل PromptQuorum الترخيص «Apache 2.0» ويرتبط بمستودع Idefics3 الذي تقول بطاقته إن نقاط التحقق تُصدر بترخيص Apache 2.0. وتختلف الصورة العملية للترخيص بحسب الجيل.',
+          '**Idefics2 هو الحالة الأبسط:** تذكر بطاقته الترخيص Apache-2.0، وكذلك النموذجان الأصليان، النموذج اللغوي الأساسي Mistral-7B-v0.1 ومشفّر الرؤية SigLIP.',
+          '**Idefics3 يضيف طبقة أخرى.** تقول بطاقته إن نقاط التحقق تُصدر بترخيص Apache 2.0، وتذكر Meta-Llama-3.1-8B-Instruct نموذجًا أصليًا. يغطي [ترخيص Llama 3.1 المجتمعي](https://www.llama.com/llama3_1/license/) من Meta مواد Llama 3.1؛ وهو يتضمن سياسة استخدام مقبول؛ وإذا تجاوز عدد المستخدمين النشطين شهريًا لمنتجات المرخَّص له أو خدماته (أو منتجات الشركات التابعة له) 700 مليون في الشهر التقويمي السابق بتاريخ إصدار Llama 3.1، فعليه طلب ترخيص من Meta؛ وتخضع المشتقات الموزَّعة لشروط إسناد وتسمية (راجع نص الترخيص). من ينشر Idefics3 تجاريًا ينبغي أن يقرأ ترخيص Meta وبطاقة النموذج، وأن يستشير مختصًا قانونيًا عند الحاجة.',
+          '**Idefics الأصلي هو الأكثر تقييدًا.** تقول بطاقته إن أوزان LLaMA(1) تخضع لترخيص غير تجاري يركز على البحث ويُطلب من Meta، بينما مشفّر الرؤية CLIP والأوزان الإضافية تحت MIT. ووسم الترخيص في HuggingFace لهذا المستودع هو «other». اقرأ البطاقة قبل أي خطة تجارية.',
         ],
         faqs: [
           {
             q: 'هل Idefics مجاني للاستخدام التجاري؟',
-            a: 'يعتمد ذلك على الجيل. Idefics2 خاضع بالكامل لرخصة Apache-2.0 دون قيود إضافية. مستودع Idefics3 نفسه برخصة Apache-2.0، لكن قاعدته Llama-3.1-8B-Instruct تحمل شروط رخصة Llama 3.1 المجتمعية من Meta، بما في ذلك شرط ترخيص منفصل فوق 700 مليون مستخدم نشط شهريًا. يحمل Idefics الأصلي قيدًا للأبحاث فقط وغير تجاري من قاعدته LLaMA(1).',
+            a: 'يعتمد ذلك على الجيل بحسب بطاقات النماذج. تذكر بطاقة Idefics2 الترخيص Apache-2.0. وتذكر بطاقة Idefics3 الترخيص Apache 2.0، بينما يخضع نموذجها الأساسي Llama-3.1-8B-Instruct لترخيص Llama 3.1 المجتمعي من Meta الذي يتضمن بند طلب ترخيص عند تجاوز 700 مليون مستخدم نشط شهريًا. وتشير بطاقة Idefics الأصلي إلى ترخيص بحثي غير تجاري لأوزان LLaMA(1).',
           },
         ],
       },
@@ -2320,22 +2571,24 @@ print(generated_text[0])`,
         id: 'usage-example',
         title: 'مثال استخدام حقيقي: مكتبة Transformers',
         content: [
-          'يُستخدم Idefics3 عبر صنفي `AutoModelForVision2Seq` و`AutoProcessor` من Hugging Face Transformers، الموثقين في [وثائق نموذج Idefics3 الخاصة بـ Transformers](https://huggingface.co/docs/transformers/en/model_doc/idefics3). يلزم إصدار Transformers 4.46 أو أحدث.',
+          'يُحمَّل Idefics3 عبر Hugging Face Transformers باستخدام `AutoModelForImageTextToText` و`AutoProcessor`، كما في [وثائق Transformers الخاصة بـ Idefics3](https://huggingface.co/docs/transformers/main/ar/model_doc/idefics3) التي قُرئت في 22 ديسمبر 2026. تذكر بطاقة النموذج Transformers بإصدار أعلى من 4.46 وما تزال تعرض الفئة الأقدم `AutoModelForVision2Seq`. لم يُشغّل PromptQuorum هذا الكود.',
         ],
-        codeBlock: `# يتطلب transformers >= 4.46 (وفق وثائق نموذج Idefics3 من Hugging Face)
-# pip install transformers pillow torch
+        codeBlock: `# مقتبس من وثائق Transformers الخاصة بـ Idefics3؛ لم يشغّله PromptQuorum
 
-from transformers import AutoProcessor, AutoModelForVision2Seq
+# pip install transformers pillow torch accelerate
+
+from transformers import AutoProcessor, AutoModelForImageTextToText
 from PIL import Image
 import torch
 
 model_id = "HuggingFaceM4/Idefics3-8B-Llama3"
 
 processor = AutoProcessor.from_pretrained(model_id)
-model = AutoModelForVision2Seq.from_pretrained(
+model = AutoModelForImageTextToText.from_pretrained(
     model_id,
-    torch_dtype=torch.float16,
-).to("cuda")
+    dtype=torch.bfloat16,
+    device_map="auto",
+)
 
 image = Image.open("photo.jpg")
 
@@ -2349,35 +2602,35 @@ messages = [
     },
 ]
 prompt = processor.apply_chat_template(messages, add_generation_prompt=True)
-inputs = processor(text=prompt, images=[image], return_tensors="pt").to("cuda")
+inputs = processor(text=prompt, images=[image], return_tensors="pt").to(model.device)
 
 generated_ids = model.generate(**inputs, max_new_tokens=200)
 generated_text = processor.batch_decode(generated_ids, skip_special_tokens=True)
 print(generated_text[0])`,
         codeLanguage: 'python',
-        note: 'يعكس هذا المثال النمط الموثق في بطاقة نموذج Idefics3 نفسها على HuggingFace وفي وثائق Idefics3 الخاصة بـ Transformers — تحقق من الإصدار الحالي لهذه الصفحات قبل برمجة تكامل إنتاجي، لأن واجهة Transformers قد تتطور بين الإصدارات.',
+        note: 'يتبع المثال وثائق Transformers الخاصة بـ Idefics3 بعد تكييفها من PromptQuorum. تتغير واجهة Transformers بين الإصدارات، فقارنها بالوثائق الحالية قبل كتابة سكربت للتكامل.',
         items: [
-          '**لا يوجد اليوم مسار عبر Ollama أو llama.cpp.** يعمل Idefics عبر Transformers (أو خوادم استدلال متوافقة مثل Text Generation Inference)، وليس عبر مُشغّلات قائمة على GGUF.',
-          '**تقليل معامل دقة الصورة يمكن أن يخفض استهلاك ذاكرة GPU.** توثق بطاقات نماذج Idefics2/3 تقليل عدد أجزاء الصورة الفرعية المعالجة (يُشار إليه بـ `N` في وثائق Idefics3) كوسيلة لمقايضة بعض الدقة مقابل VRAM أقل.',
+          '**لم يُعثر على مسار عبر Ollama.** يعمل Idefics عبر Transformers. وللبيئات الأخرى دعمها الخاص: تذكر [قائمة النماذج المدعومة في vLLM](https://docs.vllm.ai/en/latest/models/supported_models/) الفئة `Idefics3ForConditionalGeneration`، ويضم [mistral.rs](https://github.com/EricLBuehler/mistral.rs) أمثلة لـ Idefics 2 وIdefics 3. انظر الأسئلة الشائعة.',
+          '**إعدادات دقة الصورة تغيّر استخدام الذاكرة.** تصف بطاقة Idefics3 الإعداد `size={"longest_edge": N*364}`، وتصف بطاقة Idefics2 إيقاف تقسيم الصور وسيلة لخفض الذاكرة.',
         ],
       },
       vramGuidance: {
         id: 'vram-guidance',
         title: 'متطلبات VRAM والعتاد',
         content: [
-          'يُعد Idefics2 وIdefics3 أثقل بشكل ملحوظ من نقاط تفتيش LLaVA أو MiniCPM-V بحجم مماثل، ويرجع ذلك إلى حد كبير إلى طريقة معالجتهما لدقة الصورة. تأتي هذه الأرقام مباشرة من بطاقة نموذج Idefics2 نفسه، التي توثق نطاق VRAM الخاص به صراحة؛ ومن المتوقع أن يكون Idefics3 (بنفس عدد المعلمات 8B ونفس مُرمّز الرؤية) مشابهًا، رغم أن PromptQuorum لم يجد جدول VRAM منشورًا بنفس التفصيل خصيصًا لـ Idefics3.',
+          'تذكر بطاقة Idefics2 ذروة ذاكرة GPU المقاسة على H100. لم يجد PromptQuorum جدولًا مماثلًا في بطاقة Idefics3؛ وIdefics3 أيضًا 8B معامل، لكن أرقامه قد تختلف.',
         ],
         columns: ['الإعداد', 'VRAM تقريبي', 'ملاحظات'],
         rows: [
-          { 'الإعداد': 'float16 + flash-attention', 'VRAM تقريبي': '~18-20 غيغابايت', 'ملاحظات': 'موثق في بطاقة نموذج Idefics2 كإعداد قياسي' },
-          { 'الإعداد': 'بدون تحسينات', 'VRAM تقريبي': 'حتى ~55 غيغابايت في الذروة', 'ملاحظات': 'الحد الأعلى في بطاقة نموذج Idefics2 للاستدلال غير المُحسَّن' },
-          { 'الإعداد': 'تكميم قوي', 'VRAM تقريبي': '~6-7 غيغابايت', 'ملاحظات': 'الحد الأدنى الموثق في بطاقة نموذج Idefics2؛ توقع مقايضة في الدقة' },
-          { 'الإعداد': 'LLaVA 7B (للمقارنة)', 'VRAM تقريبي': '~6-8 غيغابايت', 'ملاحظات': 'راجع [مراجعة LLaVA](/ar/power-local-llm/llava-review) من PromptQuorum' },
+          { 'الإعداد': 'float16 + FlashAttention-2', 'VRAM تقريبي': '18.1 / 21.0 GB', 'ملاحظات': 'دون / مع تقسيم الصورة (بطاقة Idefics2)' },
+          { 'الإعداد': 'float32 دون FlashAttention-2', 'VRAM تقريبي': 'حتى 54.9 GB', 'ملاحظات': 'مع تقسيم الصورة (بطاقة Idefics2)' },
+          { 'الإعداد': '4 بت (bitsandbytes) + FA2', 'VRAM تقريبي': '6.0 / 8.9 GB', 'ملاحظات': 'دون / مع تقسيم الصورة (بطاقة Idefics2)' },
+          { 'الإعداد': 'LLaVA-1.5-7B بتكميم 4 بت (للمقارنة)', 'VRAM تقريبي': 'أقل من 8 GB', 'ملاحظات': 'README الخاص بـ LLaVA؛ انظر [مراجعة LLaVA](/ar/power-local-llm/llava-review)' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'لم يُجرِ PromptQuorum اختبارات عتاد خاصة به لهذا المقال؛ هذه الأرقام مأخوذة من بطاقة نموذج Idefics2 المنشورة. Idefics فعليًا أثقل من LLaVA 7B أو MiniCPM-V عند مستويات قدرة مماثلة — كن صريحًا مع نفسك بشأن VRAM المتاح قبل اختياره لنشر محدود الموارد.',
+            text: 'لم يُشغّل PromptQuorum اختبارات عتاد لهذه الصفحة. صفوف Idefics مأخوذة من بطاقة Idefics2 (H100، ذروة ذاكرة GPU)، وصف LLaVA من ملف README الخاص به بتكميم 4 بت، لذا فالصفوف غير متكافئة في المقارنة. يذكر [دليل المهام](https://huggingface.co/docs/transformers/main/en/tasks/idefics) في Transformers أن نقطة التحقق 9B المستخدمة في أمثلته تحتاج إلى 20 GB على الأقل من ذاكرة GPU دون تكميم.',
           },
         ],
       },
@@ -2388,10 +2641,11 @@ print(generated_text[0])`,
           'Idefics3 نموذج رؤية-لغة مفتوح قادر، لكنه الخيار الخطأ في الحالات التالية:',
         ],
         items: [
-          '**الإعدادات المحلية محدودة الموارد.** باستهلاك نحو 18-20 غيغابايت من VRAM في إعداده القياسي float16، يحتاج Idefics2/3 ذاكرة GPU أكثر بشكل ملحوظ من LLaVA 7B (~6-8 غيغابايت) أو MiniCPM-V (~5.5 غيغابايت). إذا كانت ميزانية العتاد لديك بطاقة رسوميات استهلاكية واحدة بـ 8 غيغابايت من VRAM أو أقل، فإن Idefics ليس خيارًا واقعيًا دون تكميم قوي وقبول مقايضة في الدقة.',
-          '**تطبيقات الوقت الفعلي أو ذات زمن الاستجابة المنخفض.** نموذج رؤية-لغة بحجم 8B معلمة يعالج أجزاء صورة فرعية متعددة لكل إدخال لم يُبنَ لأسرع وقت استجابة ممكن. إذا كانت الأولوية للزمن، فسيستجيب نموذج أصغر مثل Moondream (1.8B) بسرعة أكبر، مع قدرة أقل.',
-          '**سير عمل مباشر مع Ollama أو llama.cpp.** لا يُعبّأ Idefics حاليًا في مكتبة Ollama، ولتحويل GGUF مشكلات توافق مفتوحة وغير محلولة تُتابع على GitHub الخاص بـ Ollama نفسه. إذا كان سير عملك يعتمد على Ollama تحديدًا، راجع [دليل نماذج رؤية Ollama](/ar/power-local-llm/ollama-vision-models-review) من PromptQuorum للنماذج القابلة للتنزيل فعليًا اليوم.',
-          '**افتراض رخصة واحدة موحدة عبر الإصدارات.** التعامل مع "Idefics" كمنتج واحد برخصة واحدة خطأ — تحقق من الجيل الذي تنشره واقرأ شروط الترخيص الخاصة بذلك النموذج تحديدًا، خصوصًا التزامات رخصة Llama 3.1 المجتمعية لـ Idefics3 على نطاق واسع.',
+          '**ميزانيات GPU الضيقة.** تذكر بطاقة Idefics2 ذروة من 18 إلى 21 GB بصيغة float16 ومن 6 إلى 9 GB مع تكميم 4 بت. ويذكر README الخاص بـ LLaVA أقل من 8 GB لـ LLaVA-1.5-7B بتكميم 4 بت، وتذكر بطاقة SmolVLM أن الحد الأدنى لذاكرة GPU لـ SmolVLM هو 5.02 GB. على GPU بسعة 8 GB أو أقل يحتاج Idefics إلى تكميم 4 بت وقد تنخفض الدقة قليلًا.',
+          '**الاستخدام منخفض التأخير.** لم يجد PromptQuorum أرقام زمن استجابة في بطاقات Idefics. النموذج الذي يقسّم كل صورة إلى عدة صور فرعية يبذل عملًا أكبر لكل صورة، والنماذج الأصغر تحتاج ذاكرة أقل (تذكر بطاقة SmolVLM 3.87 GB لـ moondream2 و5.02 GB لـ SmolVLM).',
+          '**سير عمل Ollama أو llama.cpp.** لم يجد PromptQuorum صفحة لـ Idefics في مكتبة Ollama، وقضايا Ollama رقم #2183 و#3677 طلبات ميزة مفتوحة. وتذكر وثائق llama.cpp للنماذج متعددة الوسائط SmolVLM ولا تذكر Idefics. وللنماذج التي يمكنك سحبها اليوم انظر [دليل PromptQuorum لنماذج الرؤية في Ollama](/ar/power-local-llm/ollama-vision-models-review).',
+          '**افتراض ترخيص واحد لكل الإصدارات.** تحقق من الجيل الذي تنشره واقرأ بطاقة نموذجه، خصوصًا شروط ترخيص Llama 3.1 خلف Idefics3.',
+          '**المطالبات بلغات أخرى.** تذكر بطاقتا Idefics2 وIdefics3 الإنجليزية لغةً للنموذج («Language(s) (NLP): en»). ولا تذكر البطاقتان شيئًا عن لغات أخرى، لذا اختبر لغتك ومستنداتك قبل الاعتماد عليه.',
         ],
       },
       alternatives: {
@@ -2402,22 +2656,27 @@ print(generated_text[0])`,
         rows: [
           {
             'الأداة': '[LLaVA](/ar/power-local-llm/llava-review)',
-            'الأنسب لـ': 'دعم أدوات أوسع، بما في ذلك التعبئة لـ Ollama وllama.cpp؛ بصمة VRAM أخف عند 7B',
+            'الأنسب لـ': 'دعم أوسع للأدوات، بما في ذلك حزم Ollama وllama.cpp؛ يذكر README أقل من 8 GB بتكميم 4 بت لنموذج 7B',
             'الرخصة': 'Apache-2.0 (الكود)؛ ويعتمد على النموذج الأساسي بالنسبة لنقاط التفتيش',
           },
           {
             'الأداة': '[نماذج رؤية Ollama](/ar/power-local-llm/ollama-vision-models-review)',
-            'الأنسب لـ': 'أبسط إعداد محلي عبر `ollama pull`/`ollama run`؛ لا يندرج Idefics ضمنها حتى وقت هذه المراجعة',
+            'الأنسب لـ': 'أبسط إعداد محلي عبر `ollama pull`/`ollama run`؛ لم تُوجد هناك صفحة لـ Idefics في 22 ديسمبر 2026',
             'الرخصة': 'تختلف حسب النموذج',
           },
           {
-            'الأداة': 'MLC Chat',
-            'الأنسب لـ': 'نشر على الجهاز عبر منصات متعددة؛ مركّز بشكل أساسي على النص حتى وقت هذه المراجعة — تحقق من دعم الرؤية الحالي قبل الاعتماد عليه',
+            'الأداة': '[SmolVLM](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct)',
+            'الأنسب لـ': 'نموذج أصغر من HuggingFace مبني على Idefics3 (بحسب بطاقته)؛ مذكور في وثائق llama.cpp',
+            'الرخصة': 'Apache-2.0',
+          },
+          {
+            'الأداة': '[MLC Chat](/ar/power-local-llm/mlc-chat-review)',
+            'الأنسب لـ': 'تطبيق دردشة على الجهاز؛ تذكر مراجعة PromptQuorum أنه بلا دعم رسمي للرؤية',
             'الرخصة': 'Apache-2.0',
           },
           {
             'الأداة': 'واجهات VLM السحابية (GPT-4o، Claude، رؤية Gemini)',
-            'الأنسب لـ': 'قدرة متعددة الوسائط غالبًا أقوى من النماذج المحلية بهذا الحجم؛ دون الحاجة إلى عتاد أو إعداد محلي، لكن المطالبات والصور تُرسل إلى المزوّد',
+            'الأنسب لـ': 'لا يحتاج إعدادًا محليًا؛ تُرسَل المطالبات والصور إلى المزود',
             'الرخصة': 'احتكارية (API مدفوعة)',
           },
         ],
@@ -2432,23 +2691,31 @@ print(generated_text[0])`,
           },
           {
             q: 'أي إصدار من Idefics يجب أن أستخدم — Idefics أم Idefics2 أم Idefics3؟',
-            a: 'Idefics3 لمعظم المهام اليوم — فهو يملك أقوى تعرف ضوئي وفهم مستندات بين الثلاثة. يظل Idefics2 مناسبًا إذا كنت تحتاج تحديدًا إلى مكدس Apache-2.0 كامل دون شروط مشتقة من Llama. أما Idefics الأصلي فهو متجاوز إلى حد كبير ويحمل قيد ترخيص للأبحاث فقط.',
+            a: 'Idefics3 لمعظم المهام: تذكر بطاقته نتائج مستندات وOCR أعلى من Idefics2. وIdefics2 إذا أردت نموذجًا أساسيًا من Mistral-7B-v0.1 دون شروط Llama 3.1. أما Idefics الأصلي فهو الأقدم، وتشير بطاقته إلى ترخيص بحثي غير تجاري لأوزان LLaMA(1).',
           },
           {
             q: 'هل Idefics مفتوح المصدر بالكامل ومجاني للاستخدام التجاري؟',
-            a: 'يعتمد ذلك على الجيل. Idefics2 خاضع بالكامل لرخصة Apache-2.0. مستودع Idefics3 موسوم بـ Apache-2.0، لكن قاعدته Llama-3.1-8B-Instruct تحمل شروط رخصة Llama 3.1 المجتمعية من Meta، بما في ذلك التزامات فوق 700 مليون مستخدم نشط شهريًا. يحمل Idefics الأصلي قيدًا للأبحاث فقط وغير تجاري من قاعدته LLaMA(1).',
+            a: 'يعتمد ذلك على الجيل بحسب بطاقات النماذج. تذكر بطاقة Idefics2 الترخيص Apache-2.0. وتذكر بطاقة Idefics3 الترخيص Apache 2.0، بينما يخضع نموذجها الأساسي Llama-3.1-8B-Instruct لترخيص Llama 3.1 المجتمعي من Meta مع بند طلب ترخيص عند تجاوز 700 مليون مستخدم نشط شهريًا. وتشير بطاقة Idefics الأصلي إلى ترخيص بحثي غير تجاري لأوزان LLaMA(1).',
           },
           {
             q: 'كم من VRAM يحتاج Idefics؟',
-            a: 'يحتاج Idefics2 (وعلى الأرجح Idefics3، بنفس عدد المعلمات 8B ونفس مُرمّز الرؤية) نحو 18-20 غيغابايت من VRAM في الإعداد القياسي float16 مع flash-attention الموثق في بطاقة نموذج Idefics2، أو 6-7 غيغابايت فقط مع تكميم قوي ومقايضة في الدقة. هذا أثقل بشكل ملحوظ من LLaVA 7B أو MiniCPM-V.',
+            a: 'تذكر بطاقة Idefics2 ذروة ذاكرة GPU قدرها 18.1 GB بصيغة float16 مع FlashAttention-2 (و21.0 GB مع تقسيم الصور) ومن 6.0 إلى 8.9 GB مع تكميم 4 بت عبر bitsandbytes، قيست على H100. لم يجد PromptQuorum جدولًا كهذا في بطاقة Idefics3. ويذكر README الخاص بـ LLaVA أقل من 8 GB لـ LLaVA-1.5-7B بتكميم 4 بت.',
           },
           {
             q: 'هل يمكنني تشغيل Idefics عبر Ollama؟',
-            a: 'ليس حتى وقت هذه المراجعة. لا يُعبّأ Idefics حاليًا في مكتبة نماذج Ollama، ولتحويل GGUF مشكلات توافق مفتوحة تُتابع على مستودع GitHub الخاص بـ Ollama نفسه. يعمل Idefics بدلًا من ذلك عبر Hugging Face Transformers.',
+            a: 'لم يجد PromptQuorum صفحة لـ Idefics في مكتبة Ollama في 22 ديسمبر 2026، وقضايا Ollama رقم #2183 (Idefics الأصلي) و#3677 (Idefics2) طلبات ميزة مفتوحة. يعمل Idefics عبر Hugging Face Transformers؛ انظر السؤال التالي لبيئات التشغيل الأخرى.',
           },
           {
             q: 'هل يستند Idefics إلى Flamingo الخاص بـ DeepMind؟',
-            a: 'يُوصف Idefics صراحةً في بطاقة نموذجه الخاصة بأنه "نسخة مفتوحة الوصول من Flamingo، وهو نموذج رؤية-لغة مغلق المصدر طورته DeepMind." وIdefics2 وIdefics3 خلفان بمعمارية مستقلة من الفريق نفسه، M4 التابع لـ HuggingFace.',
+            a: 'نعم، بحسب بطاقة Idefics الأصلي التي تصفه بأنه إعادة إنتاج مفتوحة الوصول لنموذج Flamingo، وهو نموذج لغة بصرية مغلق طورته Deepmind. وIdefics2 وIdefics3 نموذجان لاحقان من فريق HuggingFace M4 نفسه.',
+          },
+          {
+            q: 'هل يمكنني تشغيل Idefics3 خارج Transformers؟',
+            a: 'جزئيًا. تذكر قائمة النماذج المدعومة في vLLM الفئة Idefics3ForConditionalGeneration مع HuggingFaceM4/Idefics3-8B-Llama3، ويضم مشروع mistral.rs أمثلة لـ Idefics 2 وIdefics 3. وتذكر وثائق llama.cpp للنماذج متعددة الوسائط SmolVLM وSmolVLM2 ولا تذكر Idefics. لم يُشغّل PromptQuorum أيًّا من هذه المسارات.',
+          },
+          {
+            q: 'هل يوجد نموذج أحدث من Idefics3 لدى HuggingFace؟',
+            a: 'نشرت HuggingFace لاحقًا SmolVLM وSmolVLM2. تقول بطاقة SmolVLM إن بنيته مبنية على Idefics3 وإن نقاط التحقق تُصدر بترخيص Apache 2.0. لم يجد PromptQuorum ما يفيد بأن SmolVLM يحل محل Idefics.',
           },
         ],
       },
@@ -2456,18 +2723,24 @@ print(generated_text[0])`,
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'Idefics عائلة نماذج رؤية-لغة مفتوحة مفيدة فعليًا، ويصمد Idefics3 تحديدًا جيدًا في أعمال التعرف الضوئي المكثفة على المستندات والاستدلال متعدد الصور حيث تكون بصمته من نحو 18-20 غيغابايت من VRAM في المتناول. غير أنه ليس بديلًا مباشرًا لنماذج الرؤية المحلية الأخف: فهو يحتاج ذاكرة GPU أكثر بشكل ملحوظ من LLaVA 7B أو MiniCPM-V، ولا توجد له تعبئة لـ Ollama أو llama.cpp حتى وقت هذه المراجعة، ووضعه في الترخيص يختلف فعليًا حسب الجيل — فمكدس Apache-2.0 النظيف في Idefics2 اقتراح قانوني مختلف عن التزامات رخصة Llama 3.1 المجتمعية في Idefics3. اختر Idefics3 لفهم المستندات وجودة التعرف الضوئي عندما تتوفر لديك ذاكرة GPU كافية؛ واختر Idefics2 تحديدًا إذا كان مكدس Apache-2.0 الخالص مهمًا؛ واختر LLaVA، عبر [مراجعة LLaVA](/ar/power-local-llm/llava-review) من PromptQuorum، أو أحد النماذج في [دليل نماذج رؤية Ollama](/ar/power-local-llm/ollama-vision-models-review)، لعتاد محلي أخف أو سير عمل قائم على Ollama.',
+          'بحسب بطاقته، Idefics3 هو أحدث أجيال Idefics، بنتائج مستندات وOCR أعلى من Idefics2، ويناسب العمل المرتكز على المستندات إذا توفرت ذاكرة GPU: تذكر بطاقة Idefics2 ما بين 18 و21 GB بصيغة float16 وما بين 6 و9 GB مع تكميم 4 بت. لا يُظهر مستودع Idefics3 أي تحديث للنموذج منذ سبتمبر 2024، وإنما تعديلًا على البطاقة في 2 ديسمبر 2024. وتختلف التراخيص بحسب الجيل: Idefics2 يذكر Apache-2.0، أما Idefics3 فيضيف شروط Llama 3.1 من Meta. اختر Idefics3 لفهم المستندات إذا ناسبت الذاكرة وشروط الترخيص، وIdefics2 إذا أردت نموذجًا أساسيًا من Mistral، وSmolVLM لبصمة أصغر، ولسير العمل المعتمد على Ollama انظر [مراجعة LLaVA من PromptQuorum](/ar/power-local-llm/llava-review) أو [دليل نماذج الرؤية في Ollama](/ar/power-local-llm/ollama-vision-models-review).',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[بطاقة نموذج Idefics-80B](https://huggingface.co/HuggingFaceM4/idefics-80b) — بيان نسخة Flamingo، بنية الترخيص، أحجام النماذج.',
-          '[بطاقة نموذج Idefics2-8b](https://huggingface.co/HuggingFaceM4/idefics2-8b) — النماذج الأساسية، رخصة Apache-2.0، نطاق VRAM الموثق.',
-          '[بطاقة نموذج Idefics3-8B-Llama3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — النموذج الأساسي، علامة الترخيص، تفاصيل الإصدار.',
-          '[وثائق Transformers الخاصة بـ Idefics3](https://huggingface.co/docs/transformers/en/model_doc/idefics3) — مثال الاستخدام، الحد الأدنى لإصدار Transformers.',
-          '[رخصة Meta Llama 3.1 المجتمعية](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — شروط الترخيص التي ترثها القاعدة اللغوية لـ Idefics3.',
-          '[طلب GitHub رقم #2183 الخاص بـ Ollama](https://github.com/ollama/ollama/issues/2183) و[الطلب رقم #3677](https://github.com/ollama/ollama/issues/3677) — طلبات ميزات مفتوحة تؤكد أن Idefics غير معبأ حاليًا في مكتبة Ollama.',
+          '[بطاقة نموذج Idefics-80B](https://huggingface.co/HuggingFaceM4/idefics-80b) — الإشارة إلى إعادة إنتاج Flamingo، وبنية الترخيص، وأحجام النماذج.',
+          '[بطاقة نموذج Idefics2-8b](https://huggingface.co/HuggingFaceM4/idefics2-8b) — النماذج الأصلية، ووسم Apache-2.0، والإشارة إلى نموذج أصغر بعشر مرات، وذروة ذاكرة GPU المقاسة.',
+          '[بطاقة نموذج Idefics3-8B-Llama3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — النماذج الأصلية، وعبارة Apache 2.0، وجدول الاختبارات، وحقل اللغة، وإصدار Transformers.',
+          '[التقرير التقني لـ Idefics3 على arXiv](https://arxiv.org/abs/2408.12637) — تاريخ الإرسال 22 أغسطس 2024.',
+          '[وثائق Transformers الخاصة بـ Idefics3](https://huggingface.co/docs/transformers/main/ar/model_doc/idefics3) — مثال الاستخدام الحالي.',
+          '[دليل مهام Transformers الخاص بـ Idefics](https://huggingface.co/docs/transformers/main/en/tasks/idefics) — 20 GB على الأقل من ذاكرة GPU لنقطة التحقق 9B في أمثلته.',
+          '[ترخيص Meta Llama 3.1 المجتمعي](https://www.llama.com/llama3_1/license/) — شروط مواد Llama 3.1، بما فيها بند 700 مليون مستخدم نشط شهريًا.',
+          '[قضية Ollama على GitHub رقم #2183](https://github.com/ollama/ollama/issues/2183) و[القضية #3677](https://github.com/ollama/ollama/issues/3677) — طلبا ميزة مفتوحان لـ Idefics وIdefics2.',
+          '[النماذج المدعومة في vLLM](https://docs.vllm.ai/en/latest/models/supported_models/) و[mistral.rs](https://github.com/EricLBuehler/mistral.rs) — الدعم خارج Transformers.',
+          '[وثائق llama.cpp للنماذج متعددة الوسائط](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) — تذكر SmolVLM ولا تذكر Idefics.',
+          '[بطاقة نموذج SmolVLM-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct) — بنية مبنية على Idefics3، وApache 2.0، وجدول الحد الأدنى لذاكرة GPU.',
+          '[مستودع LLaVA](https://github.com/haotian-liu/LLaVA) — رقم الذاكرة بتكميم 4 بت لـ LLaVA-1.5-7B.',
         ],
       },
       relatedReading: {
@@ -2483,13 +2756,13 @@ print(generated_text[0])`,
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'مراجعة Idefics (2026): نماذج الرؤية-اللغة المفتوحة من HuggingFace، بتقييم صريح',
+      headline: 'مراجعة Idefics (2026): نماذج الرؤية-اللغة المفتوحة من HuggingFace، مقارنة من بطاقات النماذج',
       description:
-        'مراجعة Idefics 2026: عائلة نماذج الرؤية-اللغة المفتوحة من HuggingFace. مقارنة صريحة بين Idefics وIdefics2 وIdefics3 — فروق الترخيص الدقيقة، متطلبات VRAM الفعلية، والإصدار الذي يُستخدم اليوم.',
+        'مراجعة Idefics: مقارنة Idefics وIdefics2 وIdefics3 من حيث التراخيص وVRAM الوارد في بطاقات النماذج ونتائج الاختبارات، مع SmolVLM بوصفه نموذجًا لاحقًا.',
       url: 'https://www.promptquorum.com/ar/power-local-llm/idefics-review',
       inLanguage: 'ar',
       datePublished: '2026-09-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-22',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2517,20 +2790,20 @@ print(generated_text[0])`,
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/idefics-review-hero-zh.webp',
-    title: 'Idefics评测:HuggingFace开源视觉语言模型,诚实评估',
-    seoTitle: 'Idefics评测:Idefics vs Idefics2 vs Idefics3',
+    title: 'Idefics评测:HuggingFace开源视觉语言模型,基于模型卡片的对比',
+    seoTitle: 'Idefics评测:Idefics2与Idefics3对比',
     intro:
-      'Idefics是HuggingFace M4团队打造的一系列开源视觉语言模型,明确定位为对DeepMind Flamingo的开放复现。该系列包含三代——原始Idefics、Idefics2和Idefics3——它们并不能互相替代:使用不同的基座语言模型,实际许可证也不同,硬件需求差异也很大。本评测涵盖真实历史、今天究竟该用哪个版本、诚实的VRAM数据,以及Idefics不适合的场景,尤其是资源有限的本地环境。若想深入了解一个用户基础更广的类似开源视觉语言模型,请参阅PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review);若想专门通过Ollama运行视觉模型(Idefics目前并未为其打包),请参阅[Ollama视觉模型指南](/zh/power-local-llm/ollama-vision-models-review)。',
+      'Idefics是HuggingFace M4团队打造的一系列开源视觉语言模型,明确定位为对DeepMind Flamingo的开放复现。该系列包含三代——原始Idefics、Idefics2和Idefics3——它们并不能互相替代:使用不同的基座语言模型,实际许可证也不同,硬件需求差异也很大。本评测涵盖真实历史、今天究竟该用哪个版本、模型卡片中的VRAM数据,以及Idefics不适合的场景,尤其是资源有限的本地环境。若想深入了解一个工具支持更广的类似开源视觉语言模型,请参阅PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review);若想专门通过Ollama运行视觉模型(PromptQuorum于2026年12月22日在Ollama库中未找到Idefics页面),请参阅[Ollama视觉模型指南](/zh/power-local-llm/ollama-vision-models-review)。',
     metaDescription:
-      'Idefics评测2026:HuggingFace的开源视觉语言模型系列。诚实比较Idefics与Idefics2与Idefics3——许可证细节、真实VRAM需求,以及今天该用哪个版本。',
+      'Idefics、Idefics2与Idefics3逐代对比:许可证、模型卡片中的显存数据、开发者公布的基准测试,并说明后来的模型SmolVLM的位置。',
     twitterDescription:
-      'Idefics评测2026:HuggingFace M4的开源视觉语言模型系列,明确复现自DeepMind的Flamingo。Idefics vs Idefics2 vs Idefics3——许可证细节、诚实的VRAM数据,以及实际该用哪个。',
+      'Idefics、Idefics2与Idefics3对比:各代许可证、Idefics2模型卡片中的显存数据、开发者公布的基准成绩,以及SmolVLM的位置。',
     audience:
-      '正在评估开源视觉语言模型的开发者和研究人员,希望获得对Idefics三代模型的诚实比较,包括许可证与硬件方面的权衡,而非营销说辞。',
+      '正在评估开源视觉语言模型的开发者和研究人员,希望获得基于模型卡片对Idefics三代模型的比较,包括许可证与硬件方面的权衡,而非营销说辞。',
     readTime: '11分钟阅读',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -2544,30 +2817,31 @@ print(generated_text[0])`,
       'idefics vs llava',
       'flamingo开源复现',
     ],
-    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'Flamingo'],
+    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'SmolVLM', 'Flamingo'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
     leadAnswerBlock:
-      '**Idefics是HuggingFace M4团队打造的一系列开源视觉语言模型,明确定位为对DeepMind Flamingo的开放复现。** 目前共有三代:原始Idefics(9B/80B,2023年)、Idefics2(8B,2024年4月)和Idefics3(8B,2024年8月)。就今天的实际使用而言,大多数任务的当前推荐是Idefics3——相较于Idefics2,它在OCR、文档理解和视觉推理方面有实质性提升,而Idefics2本身在性能相当的情况下比原始Idefics"小了10倍"。许可证方面有细微差别:Idefics2的Mistral-7B-v0.1基座让整个技术栈保持在Apache-2.0之下,而Idefics3的Llama-3.1-8B-Instruct基座除了模型仓库本身的Apache-2.0标签外,还附带了Meta的Llama 3.1社区许可条款。截至本次评测,Idefics尚未被打包进[Ollama的模型库](https://ollama.com/library)——其GGUF转换存在尚未解决的兼容性问题。若想了解工具生态更完善的类似开源VLM,请参阅PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review)。',
+      '**Idefics是HuggingFace M4团队的开源视觉语言模型系列,定位为DeepMind Flamingo的开放复现。** 最新一代是Idefics3(8B,2024年8月)。其模型卡片标注Apache 2.0,基座模型适用Llama 3.1条款;Idefics2的卡片给出float16下18-21 GB显存。',
     quickAnswerTop: {
       en: {
         question: 'Idefics是什么?我究竟应该使用Idefics、Idefics2还是Idefics3?',
         answer:
-          'Idefics是HuggingFace M4打造的一系列开源视觉语言模型,明确定位为对DeepMind Flamingo的开放复现。今天大多数任务应使用Idefics3(8B,于2024年8月22日发布)——它是三者中OCR、文档理解和视觉推理能力最强的当前一代。如果你的使用场景特别看重不带Llama衍生条款的纯Apache-2.0许可证,Idefics2(8B,2024年4月)仍然适用,因为它的基座是Mistral-7B-v0.1而非Llama 3.1。原始Idefics(9B/80B,2023年)已在很大程度上被取代——在性能相当的情况下体积是Idefics2的10倍,并且继承了原始LLaMA发布时的仅限研究许可限制。三者目前都未被打包进Ollama的模型库。',
+          'Idefics是HuggingFace M4团队的开源视觉语言模型系列,初代模型卡片称其为Deepmind开发的闭源视觉语言模型Flamingo的开放复现。多数任务可考虑三代中最新的Idefics3(8B,2024年8月),其模型卡片列出的DocVQA和MathVista成绩高于Idefics2。如果想用Mistral-7B-v0.1基座而不受Llama 3.1条款约束,Idefics2(8B,2024年4月)更合适。初代Idefics(9B/80B,2023年)是最早的一代,其模型卡片提到LLaMA(1)权重适用非商业研究许可。PromptQuorum于2026年12月22日在Ollama库中未找到Idefics页面。',
         bullets: [
-          '存在三代模型:Idefics(2023年,9B/80B)、Idefics2(2024年4月,8B)、Idefics3(2024年8月,8B)——已在各自的HuggingFace模型卡上核实。',
-          'Idefics3是目前大多数任务的推荐版本:三者中OCR和文档理解能力最强。',
-          '许可证细节:Idefics2(Mistral-7B基座)完全采用Apache-2.0;Idefics3(Llama-3.1-8B-Instruct基座)除仓库的Apache-2.0标签外,还附带Meta的Llama 3.1社区许可条款。',
-          '原始Idefics因其LLaMA(1)基座而带有仅限研究的许可限制,已在很大程度上被取代。',
-          'VRAM:Idefics2/3在使用flash-attention的float16精度下大约需要18-20GB,若采用激进量化则低至6-7GB——比LLaVA 7B或MiniCPM-V更重。',
-          'Idefics目前未被打包进Ollama的模型库;GitHub上有未解决的issue在跟踪GGUF转换的困难。',
+          '共有三代:Idefics(2023年,9B/80B)、Idefics2(2024年4月,8B)、Idefics3(2024年8月,8B),依据2026年12月22日读取的各自HuggingFace模型卡片。',
+          'Idefics3是最新一代;其模型卡片列出DocVQA为87.7,Idefics2为74.0(开发者公布的成绩)。',
+          '许可证:Idefics2的卡片标注Apache-2.0(Mistral-7B-v0.1基座);Idefics3的卡片称检查点以Apache 2.0发布,其Llama-3.1-8B-Instruct基座适用Meta的Llama 3.1许可条款。',
+          '初代Idefics的卡片提到LLaMA(1)权重适用非商业研究许可,其HuggingFace许可证标签为“other”。',
+          '显存:Idefics2模型卡片列出,使用FlashAttention-2的float16峰值GPU内存为18.1-21.0 GB,4位量化为6.0-8.9 GB(H100实测)。',
+          'PromptQuorum未在Ollama库中找到Idefics页面;Ollama的issue #2183和#3677是未解决的功能请求。',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
       { label: '快速答案', anchor: 'quick-answer' },
       { label: '历史:HuggingFace M4与Flamingo复现', anchor: 'history' },
       { label: 'Idefics vs Idefics2 vs Idefics3:究竟发生了哪些变化', anchor: 'versions' },
+      { label: '基准测试:Idefics3与Idefics2(开发者公布)', anchor: 'benchmarks' },
       { label: '许可证细节:并非简单的Apache-2.0', anchor: 'license' },
       { label: '真实使用示例:Transformers库', anchor: 'usage-example' },
       { label: 'VRAM与硬件要求', anchor: 'vram-guidance' },
@@ -2586,7 +2860,7 @@ print(generated_text[0])`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Idefics是HuggingFace M4对DeepMind Flamingo的开源复现,目前已发展到第三代(Idefics3,8B,2024年8月),其三个版本在许可证和VRAM需求上有明显差异,且目前尚未被打包进Ollama的模型库。',
+            text: 'Idefics是HuggingFace M4团队对DeepMind Flamingo的开放复现,最新一代是Idefics3(8B,2024年8月);三代的许可条款和显存数据各不相同。',
           },
           {
             type: 'plain-terms',
@@ -2595,20 +2869,20 @@ print(generated_text[0])`,
         ],
         items: [
           '存在三代模型:Idefics(2023年)、Idefics2(2024年4月)、Idefics3(2024年8月)——每一代都是独立的模型,而非简单的版本升级。',
-          'Idefics3是目前大多数任务的推荐版本;相较于Idefics2,它在OCR和文档理解方面有实质性提升。',
-          '许可证在各代之间存在细微差别:原始Idefics有仅限研究的限制;Idefics2完全采用Apache-2.0(Mistral-7B基座);Idefics3除了Apache-2.0仓库标签外,还附带Llama 3.1社区许可条款(Llama-3.1-8B-Instruct基座)。',
-          'VRAM:Idefics2/3在float16下大约需要18-20GB,激进量化下为6-7GB——比LLaVA 7B或MiniCPM-V更重。',
-          '截至本次评测,尚未被打包进Ollama的模型库;GitHub上有未解决的issue在跟踪GGUF转换的困难。',
+          'Idefics3是最新一代;其模型卡片列出的OCR和文档成绩高于Idefics2(开发者公布,见基准测试一节)。',
+          '许可证因代而异:初代卡片提到LLaMA(1)权重适用非商业研究许可;Idefics2的卡片标注Apache-2.0;Idefics3的卡片称Apache 2.0,其Llama-3.1-8B-Instruct基座适用Llama 3.1许可条款。',
+          '显存:Idefics2模型卡片列出float16下18-21 GB、4位量化下6-9 GB;LLaVA的README称LLaVA-1.5-7B在4位下不到8 GB。',
+          'PromptQuorum未在Ollama库中找到Idefics页面;Ollama的issue #2183和#3677是未解决的功能请求。基于Idefics3的后续HuggingFace模型SmolVLM列在llama.cpp文档中。',
           '最适合:拥有足够GPU显存的文档密集型OCR和多图推理任务,而非资源有限或实时性要求高的本地环境。',
         ],
         callouts: [
           {
             type: 'warning',
-            text: '项目可能停止维护的警告:Idefics3仓库(该系列中最新的)最后一次更新是2024年12月2日(模型卡编辑)。该项目可能已不再维护,依赖它之前请先在HuggingFace模型卡上确认当前状态。',
+            text: '项目可能已停止维护的警告:Idefics3仓库(Idefics系列最新)的最近一次变更是2024年12月2日的模型卡片编辑,模型文件来自2024年9月或更早。该项目可能已不再维护,HuggingFace后续的工作是SmolVLM系列。依赖之前请查看模型卡片。',
           },
           {
             type: 'note',
-            text: 'PromptQuorum直接依据idefics-80b、idefics2-8b和Idefics3-8B-Llama3的HuggingFace模型卡,以及Ollama的模型库和GitHub issue跟踪系统核实了这些事实——具体链接见资料来源部分。',
+            text: 'PromptQuorum于2026年12月22日读取了idefics-80b、idefics2-8b和Idefics3-8B-Llama3的HuggingFace模型卡片、Transformers文档和Ollama的issue跟踪页。PromptQuorum没有运行自己的基准测试;准确链接见资料来源一节。',
           },
         ],
       },
@@ -2616,15 +2890,15 @@ print(generated_text[0])`,
         id: 'history',
         title: '历史:HuggingFace M4与Flamingo复现',
         content: [
-          '**原始[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b)的模型卡明确指出,它是"对Flamingo的开放访问复现,而Flamingo是DeepMind开发的闭源视觉语言模型。"** 该模型由HuggingFace M4团队于2023年发布,有9B和80B两种参数规模,将视觉编码器与LLaMA(1)语言模型基座结合。',
-          '**原始Idefics采用的是混合许可证,而非单一的宽松许可证。** 其视觉编码器和新训练的连接参数以MIT协议发布,但LLaMA(1)语言模型基座要求遵守Meta针对LLaMA的原始许可证——仅限研究、非商用。这使得原始Idefics在大多数情况下都不适合商用,无论技术栈中部分组件是否标注了MIT。',
-          '**大约于2024年4月发布的Idefics2(8B)**,用[Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1)取代了LLaMA(1)基座,并搭配[SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384)视觉编码器。由于两个基座模型均为Apache-2.0协议,Idefics2自己的[模型卡](https://huggingface.co/HuggingFaceM4/idefics2-8b)指出整个模型为Apache-2.0协议——解决了原始Idefics的许可证问题。HuggingFace自己也表示,Idefics2以约十分之一的体积达到了与Idefics-80B相当的性能,且OCR和文档理解能力明显更强。',
-          '**于2024年8月22日发布的Idefics3(8B)**保留了SigLIP视觉编码器,但将语言基座换成了[Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)。其自己的[模型卡](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3)显示,相较于Idefics2有实质性提升,尤其是在文档理解、OCR和视觉推理方面。它在Transformers 4.46版本中被加入Hugging Face Transformers库。',
+          '**初代[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b)的模型卡片称其为Deepmind开发的闭源视觉语言模型Flamingo的开放复现。** HuggingFace M4团队于2023年发布,有9B和80B两种规模,把视觉编码器与LLaMA(1)语言模型基座结合在一起。',
+          '**根据模型卡片,初代Idefics采用混合许可。** 卡片把CLIP视觉编码器和新增权重列为MIT,并称LLaMA(1)权重适用Meta的非商业研究许可,用户须直接向Meta申请。计划商用的读者应阅读该卡片和Meta的条款。',
+          '**Idefics2(8B,2024年4月)**把LLaMA(1)基座换成[Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1),并搭配[SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384)视觉编码器。其[模型卡片](https://huggingface.co/HuggingFaceM4/idefics2-8b)标注Apache-2.0,两个上游模型也是Apache-2.0,因此避开了初代的LLaMA(1)限制。卡片称,相比Idefics1,它在模型缩小到十分之一的情况下性能有显著提升。',
+          '**Idefics3(8B,2024年8月)**保留SigLIP视觉编码器,把语言基座换成[Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)。[技术报告](https://arxiv.org/abs/2408.12637)于2024年8月22日发布在arXiv。其[模型卡片](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3)列出的文档、OCR和推理基准成绩高于Idefics2(见下文),并写明Transformers需高于4.46版本。',
         ],
         faqs: [
           {
             q: 'Idefics是DeepMind Flamingo的复现吗?',
-            a: '是的。原始Idefics的模型卡明确将其描述为"对Flamingo的开放访问复现,而Flamingo是DeepMind开发的闭源视觉语言模型。"Idefics2和Idefics3是HuggingFace M4在同一血统上独立设计架构的后续版本。',
+            a: '是。初代Idefics的模型卡片称其为Deepmind开发的闭源视觉语言模型Flamingo的开放复现。Idefics2和Idefics3是HuggingFace M4团队后来的模型,各自的卡片说明了自己的架构。',
           },
         ],
       },
@@ -2632,7 +2906,7 @@ print(generated_text[0])`,
         id: 'versions',
         title: 'Idefics vs Idefics2 vs Idefics3:究竟发生了哪些变化',
         content: [
-          '这三代是拥有不同基础架构的独立模型——而非一个模型的逐步版本升级。以下是依据每个模型自己的HuggingFace卡核实后的真实差异。',
+          '这三代是基座不同的独立模型,不是同一模型的版本升级。以下内容依据2026年12月22日读取的HuggingFace模型卡片。',
         ],
         itemHeadings: true,
         columns: ['版本', '发布时间', '基座', '备注'],
@@ -2641,36 +2915,52 @@ print(generated_text[0])`,
             '版本': '[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b)(9B/80B)',
             '发布时间': '2023年',
             '基座': 'LLaMA(1) + 自研视觉编码器',
-            '备注': '继承自LLaMA(1)的仅限研究许可限制;已在很大程度上被取代',
+            '备注': 'LLaMA(1)适用非商业研究许可;最早一代',
           },
           {
             '版本': '[Idefics2](https://huggingface.co/HuggingFaceM4/idefics2-8b)(8B)',
             '发布时间': '2024年4月',
             '基座': 'Mistral-7B-v0.1 + SigLIP',
-            '备注': '完全采用Apache-2.0;以十分之一的体积达到Idefics-80B的水平',
+            '备注': '卡片标注Apache-2.0;比Idefics1小10倍',
           },
           {
             '版本': '[Idefics3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3)(8B)',
-            '发布时间': '2024年8月22日',
+            '发布时间': '2024年8月',
             '基座': 'Llama-3.1-8B-Instruct + SigLIP',
-            '备注': '三者中OCR/文档理解能力最强;适用Llama 3.1许可条款',
+            '备注': '卡片列出DocVQA/MathVista更高;适用Llama 3.1条款',
           },
         ],
-        note: '截至本次评测,PromptQuorum未发现任何经公开确认的"Idefics4"。Idefics3是最新一代,也是大多数任务目前的推荐版本。',
+        note: 'PromptQuorum于2026年12月22日没有找到可确认的“Idefics4”:在HuggingFace上搜索只看到一个同名的无关用户仓库,而在HuggingFaceM4组织的Idefics系列中,Idefics3是最新的仓库。HuggingFace后来的模型系列是SmolVLM,列在替代方案表中。',
+      },
+      benchmarks: {
+        id: 'benchmarks',
+        title: 'Idefics3与Idefics2:开发者公布的基准成绩',
+        content: [
+          'Idefics3的模型卡片称,在技术摘要的五项基准上,Idefics3-8B的成绩都高于Idefics2-8B。这些成绩由开发者公布;PromptQuorum没有运行其中任何一项基准。',
+        ],
+        columns: ['基准', 'Idefics2-8B', 'Idefics3-8B'],
+        rows: [
+          { '基准': 'MMMU (val)', 'Idefics2-8B': '45.2', 'Idefics3-8B': '46.6' },
+          { '基准': 'MathVista (test)', 'Idefics2-8B': '52.2', 'Idefics3-8B': '58.4' },
+          { '基准': 'MMStar (val)', 'Idefics2-8B': '49.5', 'Idefics3-8B': '55.9' },
+          { '基准': 'DocVQA (test)', 'Idefics2-8B': '74.0', 'Idefics3-8B': '87.7' },
+          { '基准': 'TextVQA (val)', 'Idefics2-8B': '73.0', 'Idefics3-8B': '74.9' },
+        ],
+        note: '来源:Idefics3-8B-Llama3模型卡片(2026年12月22日读取)。差距最大的是DocVQA(87.7对74.0)。',
       },
       license: {
         id: 'license',
         title: '许可证细节:并非简单的Apache-2.0',
         content: [
-          'PromptQuorum的目录条目将Idefics的许可证标注为"Apache 2.0"——这对模型仓库和代码本身而言是准确的,但对实际的许可证情况而言并不完整,这与LLaVA的Apache-2.0代码许可证并不会自动延伸到每个基座模型的权重文件是同样的道理。',
-          '**Idefics2是最清晰的情况:** 其Mistral-7B-v0.1语言基座和SigLIP视觉编码器都是Apache-2.0协议,因此整个模型技术栈确实是Apache-2.0,没有附加条款。',
-          '**Idefics3的情况更复杂。** 其自己的HuggingFace仓库标注为Apache-2.0,但其语言基座Meta-Llama-3.1-8B-Instruct是在Meta的Llama 3.1社区许可下发布的——该许可包含可接受使用政策,并有一条条款规定:若下游产品的月活跃用户超过7亿,则需向Meta单独申请许可。任何计划大规模商业部署Idefics3的人,都应直接阅读Meta的Llama 3.1许可条款,而不能只看Idefics3仓库上的Apache-2.0标签。',
-          '**原始Idefics的限制最为严格。** 其LLaMA(1)基座带有Meta原始的仅限研究、非商用许可证,这使得完整的9B/80B模型的商业使用在法律上最好也是模糊不清,最坏则完全不可行——即便视觉编码器和连接层权重是单独以MIT协议授权的。',
+          'PromptQuorum目录中的Idefics条目标注“Apache 2.0”,并链接到Idefics3仓库,其模型卡片称检查点以Apache 2.0发布。实际的许可情况因代而异。',
+          '**Idefics2最简单:**其模型卡片标注Apache-2.0,两个上游模型,即语言基座Mistral-7B-v0.1和SigLIP视觉编码器,也都是Apache-2.0。',
+          '**Idefics3多了一层。** 其模型卡片称检查点以Apache 2.0发布,并把Meta-Llama-3.1-8B-Instruct列为上游模型。Meta的[Llama 3.1 Community License](https://www.llama.com/llama3_1/license/)适用于Llama 3.1材料,包含可接受使用政策;若在Llama 3.1发布日,被许可方(或其关联公司)的产品或服务在上一个日历月的月活跃用户超过7亿,则须向Meta申请许可;对分发的衍生物另有署名和命名条件(详见许可文本)。商用部署Idefics3的读者应阅读Meta的许可和模型卡片,必要时咨询法律专业人士。',
+          '**初代Idefics限制最多。** 其模型卡片称,LLaMA(1)权重适用面向研究的非商业许可,需向Meta申请,而CLIP视觉编码器和新增权重为MIT。仓库的HuggingFace许可证标签是“other”。制定任何商用计划前请先阅读该卡片。',
         ],
         faqs: [
           {
             q: 'Idefics可以免费商用吗?',
-            a: '这取决于具体的代际。Idefics2完全采用Apache-2.0,没有附加限制。Idefics3自己的仓库标注为Apache-2.0,但其Llama-3.1-8B-Instruct基座带有Meta的Llama 3.1社区许可条款,包括月活跃用户超过7亿时需单独申请许可的要求。原始Idefics因其LLaMA(1)基座而带有仅限研究、非商用的限制。',
+            a: '根据模型卡片,这取决于具体一代。Idefics2的卡片标注Apache-2.0。Idefics3的卡片称Apache 2.0,其Llama-3.1-8B-Instruct基座适用Meta的Llama 3.1 Community License,其中有月活跃用户超过7亿时须申请许可的条款。初代Idefics的卡片提到LLaMA(1)权重适用非商业研究许可。',
           },
         ],
       },
@@ -2678,22 +2968,24 @@ print(generated_text[0])`,
         id: 'usage-example',
         title: '真实使用示例:Transformers库',
         content: [
-          'Idefics3通过Hugging Face Transformers的`AutoModelForVision2Seq`和`AutoProcessor`类使用,相关文档见[Transformers的Idefics3模型文档](https://huggingface.co/docs/transformers/en/model_doc/idefics3)。需要Transformers 4.46或更高版本。',
+          'Idefics3通过Hugging Face Transformers的`AutoModelForImageTextToText`和`AutoProcessor`加载,见2026年12月22日读取的[Transformers的Idefics3文档](https://huggingface.co/docs/transformers/main/zh/model_doc/idefics3)。模型卡片写明Transformers需高于4.46,并仍显示旧的`AutoModelForVision2Seq`类。PromptQuorum没有运行这段代码。',
         ],
-        codeBlock: `# 需要 transformers >= 4.46 (依据Hugging Face的Idefics3模型文档)
-# pip install transformers pillow torch
+        codeBlock: `# 改编自Transformers的Idefics3文档;PromptQuorum未运行
 
-from transformers import AutoProcessor, AutoModelForVision2Seq
+# pip install transformers pillow torch accelerate
+
+from transformers import AutoProcessor, AutoModelForImageTextToText
 from PIL import Image
 import torch
 
 model_id = "HuggingFaceM4/Idefics3-8B-Llama3"
 
 processor = AutoProcessor.from_pretrained(model_id)
-model = AutoModelForVision2Seq.from_pretrained(
+model = AutoModelForImageTextToText.from_pretrained(
     model_id,
-    torch_dtype=torch.float16,
-).to("cuda")
+    dtype=torch.bfloat16,
+    device_map="auto",
+)
 
 image = Image.open("photo.jpg")
 
@@ -2707,35 +2999,35 @@ messages = [
     },
 ]
 prompt = processor.apply_chat_template(messages, add_generation_prompt=True)
-inputs = processor(text=prompt, images=[image], return_tensors="pt").to("cuda")
+inputs = processor(text=prompt, images=[image], return_tensors="pt").to(model.device)
 
 generated_ids = model.generate(**inputs, max_new_tokens=200)
 generated_text = processor.batch_decode(generated_ids, skip_special_tokens=True)
 print(generated_text[0])`,
         codeLanguage: 'python',
-        note: '此示例反映了Idefics3自己的HuggingFace模型卡以及Transformers的Idefics3文档中所记录的模式——由于Transformers的API可能在不同版本间发生变化,在将其编写进生产集成脚本之前,请对照这些页面的当前版本进行核实。',
+        note: '该示例依据Transformers的Idefics3文档,由PromptQuorum改编。Transformers的API在不同版本间会变化,编写集成脚本前请对照当前文档。',
         items: [
-          '**目前不存在Ollama或llama.cpp的运行路径。** Idefics通过Transformers(或Text Generation Inference等兼容推理服务器)运行,而非基于GGUF的运行工具。',
-          '**降低图像分辨率参数可以减少GPU显存占用。** Idefics2/3的模型卡中记录了减少处理的图像子块数量(在Idefics3文档中称为`N`)作为以部分精度换取更低VRAM占用的方法。',
+          '**没有找到Ollama的使用途径。** Idefics通过Transformers运行。其他运行环境有各自的支持:[vLLM的支持模型列表](https://docs.vllm.ai/en/latest/models/supported_models/)列出了`Idefics3ForConditionalGeneration`,[mistral.rs](https://github.com/EricLBuehler/mistral.rs)有Idefics 2和Idefics 3的示例。见常见问题。',
+          '**图像分辨率设置会改变内存占用。** Idefics3的卡片描述了`size={"longest_edge": N*364}`设置,Idefics2的卡片则把关闭图像切分作为降低内存的方法。',
         ],
       },
       vramGuidance: {
         id: 'vram-guidance',
         title: 'VRAM与硬件要求',
         content: [
-          'Idefics2和Idefics3明显比同等规模的LLaVA或MiniCPM-V模型权重更重,这在很大程度上是因为它们处理图像分辨率的方式。以下数据直接来自Idefics2自己的模型卡,该卡明确记录了其VRAM范围;由于Idefics3拥有相同的8B参数量和相同的视觉编码器,预计与之类似,不过PromptQuorum并未找到专门针对Idefics3的、同样详细的已发布VRAM表格。',
+          'Idefics2的模型卡片列出了在H100上测得的峰值GPU内存。PromptQuorum没有在Idefics3的卡片上找到类似的表;Idefics3同样是8B参数,但数值可能不同。',
         ],
         columns: ['配置', '大致VRAM', '备注'],
         rows: [
-          { '配置': 'float16 + flash-attention', '大致VRAM': '约18-20GB', '备注': 'Idefics2模型卡中记录的标准配置' },
-          { '配置': '无优化', '大致VRAM': '峰值最高约55GB', '备注': 'Idefics2模型卡中未优化推理情况下的上限' },
-          { '配置': '激进量化', '大致VRAM': '约6-7GB', '备注': 'Idefics2模型卡中记录的下限;预计会有精度损失' },
-          { '配置': 'LLaVA 7B(用于比较)', '大致VRAM': '约6-8GB', '备注': '参见PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review)' },
+          { '配置': 'float16 + FlashAttention-2', '大致VRAM': '18.1 / 21.0 GB', '备注': '不切分/切分图像(Idefics2卡片)' },
+          { '配置': 'float32,无FlashAttention-2', '大致VRAM': '最高54.9 GB', '备注': '切分图像(Idefics2卡片)' },
+          { '配置': '4位(bitsandbytes)+ FA2', '大致VRAM': '6.0 / 8.9 GB', '备注': '不切分/切分图像(Idefics2卡片)' },
+          { '配置': 'LLaVA-1.5-7B,4位(对照)', '大致VRAM': '不到8 GB', '备注': 'LLaVA的README;见[LLaVA评测](/zh/power-local-llm/llava-review)' },
         ],
         callouts: [
           {
             type: 'note',
-            text: '这些是大致的下载/权重体积数据,并非实测的VRAM基准数据——PromptQuorum并未为本文进行自己的硬件测试。在相当的能力等级上,Idefics确实比LLaVA 7B或MiniCPM-V更重——在为资源有限的部署选择它之前,请如实评估自己可用的VRAM。',
+            text: 'PromptQuorum没有为本页运行硬件基准测试。Idefics各行来自Idefics2模型卡片(H100,峰值GPU内存),LLaVA一行来自其README中的4位量化数据,因此各行不能直接对比。Transformers的[任务指南](https://huggingface.co/docs/transformers/main/en/tasks/idefics)称示例所用的9B检查点在不量化时至少需要20 GB GPU内存。',
           },
         ],
       },
@@ -2746,10 +3038,11 @@ print(generated_text[0])`,
           'Idefics3是一款能力出色的开源视觉语言模型,但在以下情况下并非合适的选择:',
         ],
         items: [
-          '**资源有限的本地环境。** 在标准float16配置下大约需要18-20GB VRAM,Idefics2/3所需的GPU显存明显多于LLaVA 7B(约6-8GB)或MiniCPM-V(约5.5GB)。如果你的硬件预算只是一块8GB VRAM或更小的消费级GPU,若不接受激进量化和相应的精度损失,Idefics并非现实可行的选择。',
-          '**实时或低延迟应用。** 一个每次输入需要处理多个图像子块的8B参数视觉语言模型,并非为最快响应时间而设计。如果延迟是首要考量,像Moondream(1.8B)这样更小的模型响应更快,但能力也更弱。',
-          '**直接对接Ollama或llama.cpp的工作流。** Idefics目前未被打包进Ollama的模型库,其GGUF转换在Ollama自己的GitHub上存在尚未解决的开放兼容性问题。如果你的工作流特别依赖Ollama,请参阅PromptQuorum的[Ollama视觉模型指南](/zh/power-local-llm/ollama-vision-models-review),了解今天真正可以下载的模型。',
-          '**假设各版本使用统一的单一许可证。** 把"Idefics"当作使用单一许可证的单一产品来看待是一个错误——请确认你部署的是哪一代,并阅读该模型具体的许可条款,尤其是Idefics3在大规模使用时的Llama 3.1社区许可义务。',
+          '**GPU预算紧张。** Idefics2的卡片列出float16下峰值18-21 GB、4位量化下6-9 GB。LLaVA的README称LLaVA-1.5-7B在4位下不到8 GB,SmolVLM的卡片列出SmolVLM最低GPU内存为5.02 GB。在8 GB或更小的GPU上,Idefics需要4位量化,精度可能会有所下降。',
+          '**低延迟场景。** PromptQuorum没有在Idefics的卡片上找到延迟数据。把每张图像切分成多个子图像的模型,每张图像的计算量更大;较小的模型占用内存更少(SmolVLM的卡片列出moondream2为3.87 GB,SmolVLM为5.02 GB)。',
+          '**Ollama或llama.cpp工作流。** PromptQuorum没有在Ollama库中找到Idefics页面,Ollama的issue #2183和#3677是未解决的功能请求。llama.cpp的多模态文档列出了SmolVLM,没有列出Idefics。想要现在就能拉取的模型,请看PromptQuorum的[Ollama视觉模型指南](/zh/power-local-llm/ollama-vision-models-review)。',
+          '**假设所有版本使用同一许可证。** 请确认部署的是哪一代,并阅读该代的模型卡片,尤其是Idefics3背后的Llama 3.1许可条款。',
+          '**其他语言的提示词。** Idefics2和Idefics3的模型卡片把语言列为英语(“Language(s) (NLP): en”)。卡片没有说明其他语言,因此在依赖它之前,请用自己的语言和文档先行测试。',
         ],
       },
       alternatives: {
@@ -2760,22 +3053,27 @@ print(generated_text[0])`,
         rows: [
           {
             '工具': '[LLaVA](/zh/power-local-llm/llava-review)',
-            '最适合场景': '更广泛的工具支持,包括Ollama和llama.cpp的打包;7B规模下VRAM占用更轻',
+            '最适合场景': '工具支持更广,包括Ollama和llama.cpp的打包;其README称7B在4位下不到8 GB',
             '许可': 'Apache-2.0(代码);权重文件的许可取决于基座模型',
           },
           {
             '工具': '[Ollama的视觉模型](/zh/power-local-llm/ollama-vision-models-review)',
-            '最适合场景': '通过`ollama pull`/`ollama run`实现最简单的本地配置;截至本次评测,Idefics并不在其中',
+            '最适合场景': '通过`ollama pull`/`ollama run`部署最简单;2026年12月22日未在其中找到Idefics页面',
             '许可': '因模型而异',
           },
           {
-            '工具': 'MLC Chat',
-            '最适合场景': '跨平台端侧部署;截至本次评测主要以文本为主——在依赖其完成视觉任务前请核实当前的视觉支持情况',
+            '工具': '[SmolVLM](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct)',
+            '最适合场景': '基于Idefics3的更小HuggingFace模型(据其卡片);列在llama.cpp文档中',
+            '许可': 'Apache-2.0',
+          },
+          {
+            '工具': '[MLC Chat](/zh/power-local-llm/mlc-chat-review)',
+            '最适合场景': '设备端聊天应用;PromptQuorum的评测称其没有官方视觉支持',
             '许可': 'Apache-2.0',
           },
           {
             '工具': '云端VLM API(GPT-4o、Claude、Gemini视觉)',
-            '最适合场景': '通常比同等规模的本地模型具有更强的多模态能力,无需本地硬件或配置,但提示词和图像会发送给服务商',
+            '最适合场景': '无需本地部署;提示词和图像会发送给服务商',
             '许可': '专有(付费API)',
           },
         ],
@@ -2790,23 +3088,31 @@ print(generated_text[0])`,
           },
           {
             q: '我应该使用哪个版本的Idefics——Idefics、Idefics2还是Idefics3?',
-            a: '今天大多数任务应使用Idefics3——它在三者中OCR和文档理解能力最强。如果你特别需要一个不含Llama衍生条款的完全Apache-2.0技术栈,Idefics2仍然适用。原始Idefics已在很大程度上被取代,并带有仅限研究的许可限制。',
+            a: '多数任务选Idefics3:其模型卡片列出的文档和OCR成绩高于Idefics2。想要Mistral-7B-v0.1基座而不受Llama 3.1条款约束,选Idefics2。初代Idefics最早,其卡片提到LLaMA(1)权重适用非商业研究许可。',
           },
           {
             q: 'Idefics是否完全开源、可免费商用?',
-            a: '这取决于具体的代际。Idefics2完全采用Apache-2.0。Idefics3的仓库标注为Apache-2.0,但其Llama-3.1-8B-Instruct基座带有Meta的Llama 3.1社区许可条款,包括月活跃用户超过7亿时的相关义务。原始Idefics因其LLaMA(1)基座而带有仅限研究、非商用的限制。',
+            a: '根据模型卡片,这取决于具体一代。Idefics2的卡片标注Apache-2.0。Idefics3的卡片称Apache 2.0,其Llama-3.1-8B-Instruct基座适用Meta的Llama 3.1 Community License,其中有月活跃用户超过7亿时须申请许可的条款。初代Idefics的卡片提到LLaMA(1)权重适用非商业研究许可。',
           },
           {
             q: 'Idefics需要多少VRAM?',
-            a: 'Idefics2(以及很可能拥有相同8B参数量和相同视觉编码器的Idefics3)在Idefics2模型卡中记录的标准float16加flash-attention配置下,大约需要18-20GB VRAM,若采用激进量化并接受精度损失,则可低至6-7GB。这明显比LLaVA 7B或MiniCPM-V更重。',
+            a: 'Idefics2的模型卡片列出:使用FlashAttention-2的float16峰值GPU内存为18.1 GB(切分图像时21.0 GB),bitsandbytes 4位量化为6.0-8.9 GB,均在H100上测得。PromptQuorum没有在Idefics3的卡片上找到这样的表。LLaVA的README称LLaVA-1.5-7B在4位下不到8 GB。',
           },
           {
             q: '我可以通过Ollama运行Idefics吗?',
-            a: '截至本次评测还不能。Idefics目前未被打包进Ollama的模型库,其GGUF转换在Ollama自己的GitHub仓库中存在尚未解决的兼容性问题。Idefics目前只能通过Hugging Face Transformers运行。',
+            a: 'PromptQuorum于2026年12月22日未在Ollama库中找到Idefics页面,Ollama的issue #2183(初代Idefics)和#3677(Idefics2)是未解决的功能请求。Idefics通过Hugging Face Transformers运行;其他运行环境见下一个问题。',
           },
           {
             q: 'Idefics是基于DeepMind的Flamingo吗?',
-            a: 'Idefics在其自己的模型卡中被明确描述为"对Flamingo的开放访问复现,而Flamingo是DeepMind开发的闭源视觉语言模型。"Idefics2和Idefics3是由同一个HuggingFace M4团队独立设计架构的后续版本。',
+            a: '是,依据初代Idefics的模型卡片,它称Idefics是Deepmind开发的闭源视觉语言模型Flamingo的开放复现。Idefics2和Idefics3是同一个HuggingFace M4团队后来的模型。',
+          },
+          {
+            q: '能在Transformers之外运行Idefics3吗?',
+            a: '部分可以。vLLM的支持模型列表列出了Idefics3ForConditionalGeneration和HuggingFaceM4/Idefics3-8B-Llama3,mistral.rs项目有Idefics 2和Idefics 3的示例。llama.cpp的多模态文档列出了SmolVLM和SmolVLM2,没有列出Idefics。PromptQuorum没有运行这些途径中的任何一个。',
+          },
+          {
+            q: 'HuggingFace有比Idefics3更新的模型吗?',
+            a: 'HuggingFace后来发布了SmolVLM和SmolVLM2。SmolVLM的卡片称其架构基于Idefics3,检查点以Apache 2.0发布。PromptQuorum没有找到SmolVLM取代Idefics的说明。',
           },
         ],
       },
@@ -2814,18 +3120,24 @@ print(generated_text[0])`,
         id: 'verdict',
         title: '结论',
         content:
-          'Idefics是一系列真正有用的开源视觉语言模型,其中Idefics3在文档密集型OCR和多图推理工作中表现尤为出色,前提是能够承担其大约18-20GB的VRAM占用。不过,它并不能直接替代更轻量的本地视觉模型:它所需的GPU显存明显多于LLaVA 7B或MiniCPM-V,截至本次评测尚无Ollama或llama.cpp的打包支持,并且其许可证情况确实因代际而异——Idefics2简洁的Apache-2.0技术栈,与Idefics3所附带的Llama 3.1社区许可义务,在法律层面的情况并不相同。当你有足够的GPU显存时,选择Idefics3以获得文档理解和OCR质量;当纯粹的Apache-2.0技术栈很重要时,特别选择Idefics2;而对于更轻量的本地硬件或基于Ollama的工作流,则可通过PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review)选择LLaVA,或在[Ollama视觉模型指南](/zh/power-local-llm/ollama-vision-models-review)中选择其中一个模型。',
+          '根据模型卡片,Idefics3是Idefics系列最新的一代,文档和OCR成绩高于Idefics2,在GPU内存充足时适合以文档为主的工作:Idefics2的卡片列出float16下18-21 GB、4位量化下6-9 GB。Idefics3仓库自2024年9月起没有模型更新,只有2024年12月2日的一次模型卡片编辑。许可证因代而异:Idefics2标注Apache-2.0,Idefics3则附带Meta的Llama 3.1条款。内存和许可条款合适时,文档理解选Idefics3;想要Mistral基座选Idefics2;想要更小的占用看SmolVLM;基于Ollama的工作流请看PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review)或[Ollama视觉模型指南](/zh/power-local-llm/ollama-vision-models-review)。',
       },
       sources: {
         id: 'sources',
         title: '资料来源',
         items: [
-          '[Idefics-80B模型卡](https://huggingface.co/HuggingFaceM4/idefics-80b) —— Flamingo复现声明、许可证结构、模型规模。',
-          '[Idefics2-8b模型卡](https://huggingface.co/HuggingFaceM4/idefics2-8b) —— 基座模型、Apache-2.0许可证、记录的VRAM范围。',
-          '[Idefics3-8B-Llama3模型卡](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) —— 基座模型、许可证标签、发布细节。',
-          '[Idefics3的Transformers文档](https://huggingface.co/docs/transformers/en/model_doc/idefics3) —— 使用示例、Transformers最低版本要求。',
-          '[Meta Llama 3.1社区许可证](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) —— Idefics3语言基座所继承的许可条款。',
-          '[Ollama GitHub issue #2183](https://github.com/ollama/ollama/issues/2183) 和 [issue #3677](https://github.com/ollama/ollama/issues/3677) —— 确认Idefics目前未被打包进Ollama模型库的开放功能请求。',
+          '[Idefics-80B模型卡片](https://huggingface.co/HuggingFaceM4/idefics-80b) — Flamingo复现的说明、许可结构、模型规模。',
+          '[Idefics2-8b模型卡片](https://huggingface.co/HuggingFaceM4/idefics2-8b) — 上游模型、Apache-2.0标签、关于小10倍的说法、实测峰值GPU内存。',
+          '[Idefics3-8B-Llama3模型卡片](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — 上游模型、Apache 2.0说明、基准表、语言字段、Transformers版本。',
+          '[arXiv上的Idefics3技术报告](https://arxiv.org/abs/2408.12637) — 提交日期2024年8月22日。',
+          '[Transformers的Idefics3文档](https://huggingface.co/docs/transformers/main/zh/model_doc/idefics3) — 当前的使用示例。',
+          '[Transformers的Idefics任务指南](https://huggingface.co/docs/transformers/main/en/tasks/idefics) — 示例所用的9B检查点至少需要20 GB GPU内存。',
+          '[Meta Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) — Llama 3.1材料的条款,包括7亿月活跃用户条款。',
+          '[Ollama的GitHub issue #2183](https://github.com/ollama/ollama/issues/2183)和[issue #3677](https://github.com/ollama/ollama/issues/3677) — 针对Idefics和Idefics2的未解决功能请求。',
+          '[vLLM支持的模型](https://docs.vllm.ai/en/latest/models/supported_models/)和[mistral.rs](https://github.com/EricLBuehler/mistral.rs) — Transformers之外的运行环境支持。',
+          '[llama.cpp多模态文档](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) — 列出SmolVLM,没有列出Idefics。',
+          '[SmolVLM-Instruct模型卡片](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct) — 基于Idefics3的架构、Apache 2.0、最低GPU内存表。',
+          '[LLaVA仓库](https://github.com/haotian-liu/LLaVA) — LLaVA-1.5-7B的4位内存数据。',
         ],
       },
       relatedReading: {
@@ -2841,13 +3153,13 @@ print(generated_text[0])`,
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Idefics评测(2026):HuggingFace开源视觉语言模型,诚实评估',
+      headline: 'Idefics评测(2026):HuggingFace开源视觉语言模型,基于模型卡片的对比',
       description:
-        'Idefics评测2026:HuggingFace的开源视觉语言模型系列。诚实比较Idefics与Idefics2与Idefics3——许可证细节、真实VRAM需求,以及今天该用哪个版本。',
+        'Idefics、Idefics2与Idefics3逐代对比:许可证、模型卡片中的显存数据、开发者公布的基准测试,并说明后来的模型SmolVLM的位置。',
       url: 'https://www.promptquorum.com/zh/power-local-llm/idefics-review',
       inLanguage: 'zh',
       datePublished: '2026-09-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-22',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2875,20 +3187,20 @@ print(generated_text[0])`,
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-07',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/idefics-review-hero-ko.webp',
-    title: 'Idefics 리뷰: HuggingFace의 오픈 비전-언어 모델, 솔직하게 평가하다',
-    seoTitle: 'Idefics 리뷰: Idefics vs Idefics2 vs Idefics3',
+    title: 'Idefics 리뷰: HuggingFace의 오픈 비전-언어 모델, 모델 카드로 비교합니다',
+    seoTitle: 'Idefics 리뷰: Idefics2와 Idefics3 비교',
     intro:
-      'Idefics는 HuggingFace M4 팀이 만든 오픈 비전-언어 모델 계열로, DeepMind의 Flamingo를 오픈소스로 재현한 것임을 명확히 표방한다. 이 계열에는 세 세대 — 원조 Idefics, Idefics2, Idefics3 — 가 있으며 서로 호환되지 않는다: 서로 다른 베이스 언어 모델을 사용하고, 실질적으로 다른 라이선스를 가지며, 하드웨어 요구 사항도 크게 다르다. 이 리뷰는 실제 역사, 오늘날 실제로 사용해야 할 버전, 솔직한 VRAM 수치, 그리고 특히 리소스가 제한된 로컬 환경에서 Idefics가 적합하지 않은 부분을 다룬다. 사용자 기반이 더 넓은 비슷한 오픈 비전-언어 모델을 알고 싶다면 PromptQuorum의 [LLaVA 리뷰](/ko/power-local-llm/llava-review)를, 특히 Ollama를 통해 비전 모델을 실행하는 방법(Idefics는 현재 여기에 패키징되어 있지 않음)은 [Ollama 비전 모델 가이드](/ko/power-local-llm/ollama-vision-models-review)를 참고하라.',
+      'Idefics는 HuggingFace M4 팀이 만든 오픈 비전-언어 모델 계열로, DeepMind의 Flamingo를 오픈 방식으로 재현한 모델로 설계되었습니다. 이 계열에는 원조 Idefics, Idefics2, Idefics3의 세 세대가 있으며 서로 호환되지 않습니다. 세대마다 베이스 언어 모델이 다르고, 실제 라이선스도 다르며, 하드웨어 요구 사항도 크게 다릅니다. 이 리뷰는 지금까지의 경과, 오늘 어떤 버전을 써야 하는지, VRAM 수치, 그리고 특히 리소스가 제한된 로컬 환경에서 Idefics가 적합하지 않은 부분을 다룹니다. 도구 지원 범위가 더 넓은 비슷한 오픈 비전-언어 모델은 PromptQuorum의 [LLaVA 리뷰](/ko/power-local-llm/llava-review)를, Ollama로 비전 모델을 실행하는 방법은 [Ollama 비전 모델 가이드](/ko/power-local-llm/ollama-vision-models-review)를 참조하십시오. 2026년 12월 22일에 Ollama 라이브러리에서 Idefics 페이지는 찾지 못했습니다.',
     metaDescription:
-      'Idefics 리뷰 2026: HuggingFace의 오픈 비전-언어 모델 계열. Idefics vs Idefics2 vs Idefics3를 솔직하게 비교 — 라이선스 세부 사항, 실제 VRAM 요구 사항, 오늘 사용해야 할 버전.',
+      'Idefics, Idefics2, Idefics3를 라이선스, 모델 카드의 VRAM, 벤치마크로 비교하고 이후에 나온 SmolVLM의 위치도 설명합니다.',
     twitterDescription:
-      'Idefics 리뷰 2026: HuggingFace M4의 오픈 비전-언어 모델 계열, DeepMind의 Flamingo를 명시적으로 재현한 것. Idefics vs Idefics2 vs Idefics3 — 라이선스 세부 사항, 솔직한 VRAM 수치, 실제로 사용해야 할 모델.',
+      'Idefics, Idefics2, Idefics3 비교: 세대별 라이선스, Idefics2 모델 카드의 VRAM, 개발자가 발표한 벤치마크, SmolVLM의 위치.',
     audience:
-      '오픈 비전-언어 모델을 평가 중이며, 마케팅 주장이 아니라 라이선스 및 하드웨어 트레이드오프를 포함한 Idefics 세 세대에 대한 솔직한 비교를 원하는 개발자와 연구자.',
+      '오픈 비전-언어 모델을 평가 중이며, 마케팅 주장이 아니라 라이선스 및 하드웨어 트레이드오프를 포함한 Idefics 세 세대의 비교를 원하는 개발자와 연구자를 위한 글입니다.',
     readTime: '11분 소요',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -2902,31 +3214,32 @@ print(generated_text[0])`,
       'idefics vs llava',
       'flamingo 오픈 재현',
     ],
-    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'Flamingo'],
+    current_models_mentioned: ['Idefics', 'Idefics2', 'Idefics3', 'LLaVA', 'Mistral-7B', 'Llama 3.1', 'SigLIP', 'SmolVLM', 'Flamingo'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
     leadAnswerBlock:
-      '**Idefics는 HuggingFace M4 팀의 오픈 비전-언어 모델 계열로, DeepMind의 Flamingo를 명시적으로 오픈소스 재현한 것으로 만들어졌다.** 세 세대가 존재한다: 원조 Idefics(9B/80B, 2023년), Idefics2(8B, 2024년 4월), Idefics3(8B, 2024년 8월). 오늘 실제로 사용한다면, 대부분의 작업에는 Idefics3가 현재 권장 사항이다 — Idefics2보다 OCR, 문서 이해, 시각적 추론이 상당히 개선되었으며, Idefics2 자체도 원조 Idefics 대비 비슷한 성능에서 "10배 더 작았다." 라이선스에는 세부 사항이 있다: Idefics2의 Mistral-7B-v0.1 베이스는 전체 스택을 Apache-2.0으로 유지하지만, Idefics3의 Llama-3.1-8B-Instruct 베이스는 모델 저장소 자체의 Apache-2.0 태그 외에 Meta의 Llama 3.1 커뮤니티 라이선스 조건도 함께 가진다. Idefics는 현재 [Ollama의 라이브러리](https://ollama.com/library)에 패키징되어 있지 않다 — GGUF 변환에는 본 리뷰 작성 시점 기준 미해결 호환성 문제가 있다. 도구 지원 범위가 더 넓은 비슷한 오픈 VLM은 PromptQuorum의 [LLaVA 리뷰](/ko/power-local-llm/llava-review)를 참고하라.',
+      '**Idefics는 HuggingFace M4 팀의 오픈 비전-언어 모델 계열로, DeepMind Flamingo의 오픈 재현으로 만들어졌습니다.** 가장 최신 세대는 Idefics3(8B, 2024년 8월)입니다. 모델 카드는 Apache 2.0을 표기하며 백본에는 Llama 3.1 조건이 적용됩니다. Idefics2 카드는 float16에서 VRAM 18-21 GB를 표기합니다.',
     quickAnswerTop: {
       en: {
-        question: 'Idefics란 무엇이며, 실제로 Idefics, Idefics2, Idefics3 중 무엇을 사용해야 하는가?',
+        question: 'Idefics란 무엇이며, Idefics, Idefics2, Idefics3 중 무엇을 사용해야 합니까?',
         answer:
-          'Idefics는 HuggingFace M4의 오픈 비전-언어 모델 계열로, DeepMind의 Flamingo를 명시적으로 오픈소스 재현한 것으로 만들어졌다. 오늘날 대부분의 작업에는 Idefics3(8B, 2024년 8월 22일 출시)를 사용하라 — 셋 중 OCR, 문서 이해, 시각적 추론이 가장 강력한 현재 세대다. Idefics2(8B, 2024년 4월)는 Llama 파생 조건이 없는 순수한 Apache-2.0 라이선스가 사용 사례에 중요하다면 여전히 유효하다. 그 베이스가 Llama 3.1이 아닌 Mistral-7B-v0.1이기 때문이다. 원조 Idefics(9B/80B, 2023년)는 대체로 낡은 버전이다 — Idefics2와 비슷한 성능에서 10배 더 크며, 원본 LLaMA 출시에서 물려받은 연구 전용 라이선스 제한을 가진다. 셋 중 어느 것도 현재 Ollama 라이브러리에 패키징되어 있지 않다.',
+          'Idefics는 HuggingFace M4 팀의 오픈 비전-언어 모델 계열이며, 초기 모델 카드는 Deepmind가 개발한 비공개 시각 언어 모델 Flamingo의 오픈 액세스 재현이라고 설명합니다. 대부분의 작업에는 세 세대 중 최신인 Idefics3(8B, 2024년 8월)를 고려할 수 있으며, 모델 카드에는 Idefics2보다 높은 DocVQA와 MathVista 점수가 실려 있습니다. Llama 3.1 조건 없이 Mistral-7B-v0.1 백본을 쓰고 싶다면 Idefics2(8B, 2024년 4월)가 맞습니다. 최초의 Idefics(9B/80B, 2023년)는 가장 오래된 세대이며, 모델 카드는 LLaMA(1) 가중치에 비상업적 연구용 라이선스가 적용된다고 언급합니다. PromptQuorum은 2026년 12월 22일에 Ollama 라이브러리에서 Idefics 페이지를 찾지 못했습니다.',
         bullets: [
-          '세 세대가 존재한다: Idefics(2023년, 9B/80B), Idefics2(2024년 4월, 8B), Idefics3(2024년 8월, 8B) — 각 HuggingFace 모델 카드에서 확인됨.',
-          'Idefics3가 대부분의 작업에서 현재 권장 사항: 셋 중 가장 강력한 OCR과 문서 이해 능력.',
-          '라이선스 세부 사항: Idefics2(Mistral-7B 베이스)는 완전히 Apache-2.0; Idefics3(Llama-3.1-8B-Instruct 베이스)는 저장소의 Apache-2.0 태그 외에 Meta의 Llama 3.1 커뮤니티 라이선스 조건도 가진다.',
-          '원조 Idefics는 LLaMA(1) 베이스로부터 물려받은 연구 전용 라이선스 제한을 가지며 대체로 낡은 버전이다.',
-          'VRAM: Idefics2/3는 flash-attention을 사용한 float16에서 약 18-20GB, 공격적인 양자화 시 6-7GB 정도 필요 — LLaVA 7B나 MiniCPM-V보다 무겁다.',
-          'Idefics는 현재 Ollama 라이브러리에 패키징되어 있지 않다; GGUF 변환의 어려움을 추적하는 GitHub 이슈가 열려 있다.',
+          '세 세대가 있습니다: Idefics(2023년, 9B/80B), Idefics2(2024년 4월, 8B), Idefics3(2024년 8월, 8B). 2026년 12월 22일에 읽은 각 HuggingFace 모델 카드에 따른 내용입니다.',
+          'Idefics3가 가장 최신입니다. 모델 카드에는 DocVQA가 Idefics2의 74.0 대비 87.7로 실려 있습니다(개발자가 발표한 점수).',
+          '라이선스: Idefics2 카드는 Apache-2.0(Mistral-7B-v0.1 백본)을 표기합니다. Idefics3 카드는 체크포인트를 Apache 2.0으로 공개한다고 하며, 백본 Llama-3.1-8B-Instruct에는 Meta의 Llama 3.1 라이선스 조건이 적용됩니다.',
+          '최초 Idefics 카드는 LLaMA(1) 가중치에 비상업적 연구용 라이선스가 적용된다고 언급하며, HuggingFace 라이선스 태그는 "other"입니다.',
+          'VRAM: Idefics2 모델 카드는 FlashAttention-2를 쓴 float16에서 최대 GPU 메모리 18.1-21.0 GB, 4비트 양자화에서 6.0-8.9 GB를 표기합니다(H100 측정).',
+          'PromptQuorum은 Ollama 라이브러리에서 Idefics 페이지를 찾지 못했습니다. Ollama 이슈 #2183과 #3677은 아직 열려 있는 기능 요청입니다.',
         ],
-        updatedDate: '2026-09-07',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
       { label: '빠른 답변', anchor: 'quick-answer' },
       { label: '역사: HuggingFace M4와 Flamingo 재현', anchor: 'history' },
-      { label: 'Idefics vs Idefics2 vs Idefics3: 실제로 무엇이 바뀌었나', anchor: 'versions' },
-      { label: '라이선스 세부 사항: 단순한 Apache-2.0이 아니다', anchor: 'license' },
+      { label: 'Idefics vs Idefics2 vs Idefics3: 실제로 무엇이 바뀌었습니까', anchor: 'versions' },
+      { label: '벤치마크: Idefics3와 Idefics2 (개발자 발표)', anchor: 'benchmarks' },
+      { label: '라이선스 세부 사항: 단순한 Apache-2.0이 아닙니다', anchor: 'license' },
       { label: '실제 사용 예시: Transformers 라이브러리', anchor: 'usage-example' },
       { label: 'VRAM 및 하드웨어 요구 사항', anchor: 'vram-guidance' },
       { label: 'Idefics가 적합하지 않은 경우', anchor: 'limitations' },
@@ -2944,29 +3257,29 @@ print(generated_text[0])`,
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Idefics는 HuggingFace M4의 DeepMind Flamingo 오픈소스 재현물로, 현재 3세대(Idefics3, 8B, 2024년 8월)에 이르렀으며, 세 버전 간 라이선스와 VRAM 요구 사항이 눈에 띄게 다르고, 현재 Ollama의 모델 라이브러리에는 패키징되어 있지 않다.',
+            text: 'Idefics는 HuggingFace M4 팀이 DeepMind의 Flamingo를 오픈으로 재현한 모델이며, 가장 최신 세대는 Idefics3(8B, 2024년 8월)입니다. 라이선스 조건과 VRAM 수치는 세 세대마다 다릅니다.',
           },
           {
             type: 'plain-terms',
-            text: 'Idefics는 HuggingFace가 만든 AI 모델 계열로, LLaVA와 마찬가지로 이미지를 보고 그에 관한 질문에 답할 수 있다 — 이 리뷰는 세 버전 중 실제로 무엇을 써야 하는지, GPU 메모리 비용은 얼마인지, 어디가 부족한지를 설명한다.',
+            text: 'Idefics는 HuggingFace가 만든 AI 모델 계열로, LLaVA와 마찬가지로 이미지를 보고 그에 관한 질문에 답할 수 있습니다. 이 리뷰는 세 버전 중 무엇을 써야 하는지, GPU 메모리가 얼마나 필요한지, 어떤 점이 부족한지를 설명합니다.',
           },
         ],
         items: [
-          '세 세대가 존재한다: Idefics(2023년), Idefics2(2024년 4월), Idefics3(2024년 8월) — 각각 별개의 모델이며 단순 업그레이드가 아니다.',
-          'Idefics3가 대부분의 작업에서 현재 권장 사항이며, Idefics2 대비 OCR과 문서 이해가 상당히 개선되었다.',
-          '라이선스는 세대별로 세부 사항이 다르다: 원조 Idefics는 연구 전용 제한을 가짐; Idefics2는 완전히 Apache-2.0(Mistral-7B 베이스); Idefics3는 Apache-2.0 저장소 태그 외에 Llama 3.1 커뮤니티 라이선스 조건도 가짐(Llama-3.1-8B-Instruct 베이스).',
-          'VRAM: Idefics2/3는 float16에서 약 18-20GB, 공격적인 양자화 시 6-7GB — LLaVA 7B나 MiniCPM-V보다 무겁다.',
-          '본 리뷰 작성 시점 기준 Ollama 라이브러리에 패키징되어 있지 않다; GGUF 변환의 어려움을 추적하는 GitHub 이슈가 열려 있다.',
-          '가장 적합한 용도: 충분한 GPU 메모리를 갖춘 문서 중심의 OCR과 다중 이미지 추론 작업이며, 리소스가 제한되거나 실시간성이 필요한 로컬 환경은 아니다.',
+          '세 세대가 있습니다: Idefics(2023년), Idefics2(2024년 4월), Idefics3(2024년 8월). 각각 별개의 모델이며 단순 업그레이드가 아닙니다.',
+          'Idefics3가 가장 최신 세대이며, 모델 카드에는 Idefics2보다 높은 OCR 및 문서 점수가 실려 있습니다(개발자 발표, 벤치마크 절 참조).',
+          '라이선스는 세대마다 다릅니다. 최초 카드는 LLaMA(1) 가중치에 비상업적 연구용 라이선스를 언급하고, Idefics2 카드는 Apache-2.0을, Idefics3 카드는 Apache 2.0을 표기하며 백본 Llama-3.1-8B-Instruct에는 Llama 3.1 라이선스 조건이 적용됩니다.',
+          'VRAM: Idefics2 모델 카드는 float16에서 18-21 GB, 4비트 양자화에서 6-9 GB를 표기합니다. LLaVA의 README는 LLaVA-1.5-7B를 4비트로 쓸 때 8 GB 미만이라고 밝힙니다.',
+          'PromptQuorum은 Ollama 라이브러리에서 Idefics 페이지를 찾지 못했으며, Ollama 이슈 #2183과 #3677은 열려 있는 기능 요청입니다. Idefics3를 기반으로 한 이후의 HuggingFace 모델 SmolVLM은 llama.cpp 문서에 실려 있습니다.',
+          '적합한 용도: GPU 메모리가 충분한 환경에서의 문서 중심 OCR과 다중 이미지 추론입니다. 리소스가 제한되거나 실시간성이 필요한 로컬 환경에는 맞지 않습니다.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: '유지보수 중단 가능성 경고: Idefics3 저장소(계열 중 최신)는 2024년 12월 2일(모델 카드 수정)이 마지막 업데이트이며. 프로젝트가 더 이상 유지보수되지 않을 수 있으므로, 의존하기 전에 HuggingFace 모델 카드에서 현재 상태를 확인하세요.',
+            text: '유지보수 중단 가능성 경고: Idefics3 저장소(Idefics 계열 중 최신)의 마지막 변경은 2024년 12월 2일의 모델 카드 편집이며, 모델 파일은 2024년 9월 또는 그 이전의 것입니다. 프로젝트가 더 이상 유지되지 않을 수 있고, HuggingFace의 이후 작업은 SmolVLM 시리즈입니다. 의존하기 전에 모델 카드를 확인하십시오.',
           },
           {
             type: 'note',
-            text: 'PromptQuorum은 idefics-80b, idefics2-8b, Idefics3-8B-Llama3의 HuggingFace 모델 카드와 Ollama의 라이브러리 및 GitHub 이슈 트래커를 직접 대조하여 이 사실들을 확인했다 — 정확한 링크는 출처 섹션을 참고하라.',
+            text: 'PromptQuorum은 2026년 12월 22일에 idefics-80b, idefics2-8b, Idefics3-8B-Llama3의 HuggingFace 모델 카드와 Transformers 문서, Ollama 이슈 트래커를 읽었습니다. PromptQuorum은 자체 벤치마크를 실행하지 않았으며, 정확한 링크는 출처 절에 있습니다.',
           },
         ],
       },
@@ -2974,23 +3287,23 @@ print(generated_text[0])`,
         id: 'history',
         title: '역사: HuggingFace M4와 Flamingo 재현',
         content: [
-          '**원조 [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b)의 모델 카드는 이를 "DeepMind가 개발한 폐쇄형 비전-언어 모델인 Flamingo의 오픈 액세스 재현물"이라고 명시적으로 설명한다.** 2023년 HuggingFace M4 팀이 9B와 80B 두 가지 크기로 출시했으며, 비전 인코더와 LLaMA(1) 언어 모델 베이스를 결합했다.',
-          '**원조 Idefics는 단일한 관대한 라이선스가 아니라 혼합된 라이선스를 가진다.** 비전 인코더와 새로 학습된 연결 파라미터는 MIT 라이선스로 공개되지만, LLaMA(1) 언어 모델 베이스는 LLaMA에 대한 Meta의 원래 연구 전용, 비상업적 라이선스 준수를 요구한다. 이 때문에 스택 일부에 MIT 태그가 붙어 있음에도 원조 Idefics는 대부분의 경우 상업적 사용에 적합하지 않다.',
-          '**2024년 4월경 출시된 Idefics2(8B)**는 LLaMA(1) 베이스를 [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1)로 교체하고 [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384) 비전 인코더와 결합했다. 두 부모 모델이 모두 Apache-2.0이므로 Idefics2 자체의 [모델 카드](https://huggingface.co/HuggingFaceM4/idefics2-8b)는 전체 모델이 Apache-2.0이라고 명시한다 — 원조 Idefics의 라이선스 문제를 해결한 것이다. HuggingFace 자체 설명에 따르면 Idefics2는 약 10분의 1 크기로 Idefics-80B와 동등한 성능을 내며, OCR과 문서 이해가 눈에 띄게 개선되었다.',
-          '**2024년 8월 22일 출시된 Idefics3(8B)**는 SigLIP 비전 인코더를 유지하되 언어 베이스를 [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)로 전환했다. 자체 [모델 카드](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3)는 특히 문서 이해, OCR, 시각적 추론에서 Idefics2 대비 상당한 개선을 보여준다. 이는 Hugging Face Transformers 4.46 버전에서 추가되었다.',
+          '**최초 [Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b)의 모델 카드는 Deepmind가 개발한 비공개 시각 언어 모델 Flamingo의 오픈 액세스 재현이라고 설명합니다.** HuggingFace M4 팀이 2023년에 9B와 80B 두 가지 크기로 공개했으며, 비전 인코더와 LLaMA(1) 언어 모델 백본을 결합했습니다.',
+          '**모델 카드에 따르면 최초 Idefics는 혼합 라이선스입니다.** 카드는 CLIP 비전 인코더와 추가 가중치를 MIT로 표기하고, LLaMA(1) 가중치에는 Meta의 비상업적 연구용 라이선스가 적용된다고 밝힙니다. 이 라이선스는 사용자가 Meta에 직접 신청해야 합니다. 상업적 사용을 계획한다면 카드와 Meta의 조건을 읽어 보시기 바랍니다.',
+          '**Idefics2(8B, 2024년 4월)**는 LLaMA(1) 백본을 [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1)로 바꾸고 [SigLIP](https://huggingface.co/google/siglip-so400m-patch14-384) 비전 인코더와 결합했습니다. [모델 카드](https://huggingface.co/HuggingFaceM4/idefics2-8b)는 Apache-2.0을 표기하며 두 상위 모델도 Apache-2.0이어서 최초 모델의 LLaMA(1) 제한을 피합니다. 카드는 10배 작은 모델로 Idefics1보다 성능이 크게 향상되었다고 설명합니다.',
+          '**Idefics3(8B, 2024년 8월)**는 SigLIP 비전 인코더를 유지하고 언어 백본을 [Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)로 바꿨습니다. [기술 보고서](https://arxiv.org/abs/2408.12637)는 2024년 8월 22일 arXiv에 게재되었습니다. [모델 카드](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3)에는 문서, OCR, 추론 벤치마크에서 Idefics2보다 높은 점수가 실려 있으며(아래 참조) Transformers 4.46 초과 버전을 명시합니다.',
         ],
         faqs: [
           {
-            q: 'Idefics는 DeepMind의 Flamingo를 재현한 것인가?',
-            a: '그렇다. 원조 Idefics의 모델 카드는 이를 "DeepMind가 개발한 폐쇄형 비전-언어 모델인 Flamingo의 오픈 액세스 재현물"이라고 명시적으로 설명한다. Idefics2와 Idefics3는 같은 계보 위에서 독립적으로 아키텍처를 설계한 HuggingFace M4의 후속 세대다.',
+            q: 'Idefics는 DeepMind의 Flamingo를 재현한 것입니까?',
+            a: '예. 최초 Idefics의 모델 카드는 Deepmind가 개발한 비공개 시각 언어 모델 Flamingo의 오픈 액세스 재현이라고 설명합니다. Idefics2와 Idefics3는 같은 HuggingFace M4 팀의 이후 모델이며, 각 카드가 자체 아키텍처를 설명합니다.',
           },
         ],
       },
       versions: {
         id: 'versions',
-        title: 'Idefics vs Idefics2 vs Idefics3: 실제로 무엇이 바뀌었나',
+        title: 'Idefics vs Idefics2 vs Idefics3: 실제로 무엇이 바뀌었습니까',
         content: [
-          '세 세대는 서로 다른 기반 아키텍처를 가진 별개의 모델이지, 점진적으로 버전이 올라가는 하나의 모델이 아니다. 각 모델 자체의 HuggingFace 카드를 기준으로 확인한 실제 차이는 다음과 같다.',
+          '세 세대는 버전만 올라간 하나의 모델이 아니라 백본이 서로 다른 별개의 모델입니다. 아래는 2026년 12월 22일에 읽은 HuggingFace 모델 카드의 내용입니다.',
         ],
         itemHeadings: true,
         columns: ['버전', '출시', '베이스', '비고'],
@@ -2999,36 +3312,52 @@ print(generated_text[0])`,
             '버전': '[Idefics](https://huggingface.co/HuggingFaceM4/idefics-80b)(9B/80B)',
             '출시': '2023년',
             '베이스': 'LLaMA(1) + 자체 비전 인코더',
-            '비고': 'LLaMA(1)에서 물려받은 연구 전용 라이선스 제한; 대체로 낡은 버전',
+            '비고': 'LLaMA(1)는 비상업적 연구용 라이선스. 가장 오래됨',
           },
           {
             '버전': '[Idefics2](https://huggingface.co/HuggingFaceM4/idefics2-8b)(8B)',
             '출시': '2024년 4월',
             '베이스': 'Mistral-7B-v0.1 + SigLIP',
-            '비고': '완전히 Apache-2.0; 10분의 1 크기로 Idefics-80B와 동등',
+            '비고': '카드상 Apache-2.0. Idefics1보다 10배 작음',
           },
           {
             '버전': '[Idefics3](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3)(8B)',
-            '출시': '2024년 8월 22일',
+            '출시': '2024년 8월',
             '베이스': 'Llama-3.1-8B-Instruct + SigLIP',
-            '비고': '셋 중 최고의 OCR/문서 이해; Llama 3.1 라이선스 조건 적용',
+            '비고': '카드상 DocVQA/MathVista 더 높음. Llama 3.1 조건',
           },
         ],
-        note: 'PromptQuorum은 본 리뷰 작성 시점 기준 공개적으로 확인된 "Idefics4"를 찾지 못했다. Idefics3가 가장 최신 세대이며 대부분의 작업에서 현재 권장 사항이다.',
+        note: 'PromptQuorum은 2026년 12월 22일에 "Idefics4"의 존재를 보여 주는 정보를 찾지 못했습니다. HuggingFace에서 검색하면 같은 이름의 관련 없는 사용자 저장소 하나만 나오며, HuggingFaceM4 조직의 Idefics 계열 저장소 중에서는 Idefics3가 가장 최신입니다. HuggingFace의 이후 모델 시리즈는 SmolVLM이며 대안 표에 실었습니다.',
+      },
+      benchmarks: {
+        id: 'benchmarks',
+        title: 'Idefics3와 Idefics2: 개발자가 발표한 벤치마크',
+        content: [
+          'Idefics3 모델 카드는 기술 요약의 다섯 가지 벤치마크 모두에서 Idefics3-8B가 Idefics2-8B보다 높은 점수라고 밝힙니다. 점수는 개발자가 발표한 것이며, PromptQuorum은 이 벤치마크를 실행하지 않았습니다.',
+        ],
+        columns: ['벤치마크', 'Idefics2-8B', 'Idefics3-8B'],
+        rows: [
+          { '벤치마크': 'MMMU (val)', 'Idefics2-8B': '45.2', 'Idefics3-8B': '46.6' },
+          { '벤치마크': 'MathVista (test)', 'Idefics2-8B': '52.2', 'Idefics3-8B': '58.4' },
+          { '벤치마크': 'MMStar (val)', 'Idefics2-8B': '49.5', 'Idefics3-8B': '55.9' },
+          { '벤치마크': 'DocVQA (test)', 'Idefics2-8B': '74.0', 'Idefics3-8B': '87.7' },
+          { '벤치마크': 'TextVQA (val)', 'Idefics2-8B': '73.0', 'Idefics3-8B': '74.9' },
+        ],
+        note: '출처: Idefics3-8B-Llama3 모델 카드(2026년 12월 22일에 읽음). 차이가 가장 큰 항목은 DocVQA입니다(87.7 대 74.0).',
       },
       license: {
         id: 'license',
-        title: '라이선스 세부 사항: 단순한 Apache-2.0이 아니다',
+        title: '라이선스 세부 사항: 단순한 Apache-2.0이 아닙니다',
         content: [
-          'PromptQuorum의 디렉터리 목록은 Idefics의 라이선스를 "Apache 2.0"으로 표시한다 — 이는 모델 저장소와 코드 자체에는 정확하지만, 실질적인 라이선스 상황에는 불완전하다. LLaVA의 Apache-2.0 코드 라이선스가 모든 베이스 모델 체크포인트에 자동으로 확장되지 않는 것과 비슷하다.',
-          '**Idefics2가 가장 명확한 사례다.** 언어 베이스인 Mistral-7B-v0.1과 비전 인코더인 SigLIP 모두 Apache-2.0이므로, 전체 모델 스택이 추가 조건 없이 진정으로 Apache-2.0이다.',
-          '**Idefics3는 더 세부적이다.** 자체 HuggingFace 저장소는 Apache-2.0으로 태그되어 있지만, 언어 베이스인 Meta-Llama-3.1-8B-Instruct는 Meta의 Llama 3.1 커뮤니티 라이선스 하에 공개된다 — 이는 수용 가능한 사용 정책과, 다운스트림 제품이 월간 활성 사용자 7억 명을 초과할 경우 Meta로부터 별도의 라이선스가 필요하다는 조항을 포함한다. Idefics3를 상업적으로 대규모 배포하는 누구든 Idefics3 저장소의 Apache-2.0 태그만이 아니라 Meta의 Llama 3.1 라이선스 조건을 직접 읽어야 한다.',
-          '**원조 Idefics가 가장 제한적이다.** 그 LLaMA(1) 베이스는 Meta의 원래 연구 전용, 비상업적 라이선스를 가지며, 이는 비전 인코더와 연결 가중치가 별도로 MIT 라이선스임에도 불구하고 전체 9B/80B 모델의 상업적 사용을 법적으로 잘해야 불명확하게, 최악의 경우 불가능하게 만든다.',
+          'PromptQuorum 디렉터리의 Idefics 항목은 "Apache 2.0"을 표기하고 Idefics3 저장소로 연결되며, 그 모델 카드는 체크포인트를 Apache 2.0으로 공개한다고 밝힙니다. 실제 라이선스 상황은 세대마다 다릅니다.',
+          '**Idefics2가 가장 단순합니다.** 모델 카드는 Apache-2.0을 표기하며, 상위 모델인 언어 백본 Mistral-7B-v0.1과 SigLIP 비전 인코더도 Apache-2.0입니다.',
+          '**Idefics3에는 한 겹이 더 있습니다.** 모델 카드는 체크포인트를 Apache 2.0으로 공개한다고 밝히고, 상위 모델로 Meta-Llama-3.1-8B-Instruct를 명시합니다. Meta의 [Llama 3.1 Community License](https://www.llama.com/llama3_1/license/)는 Llama 3.1 자료에 적용되며, 허용 가능 사용 정책을 포함하며, Llama 3.1 출시일 기준으로 라이선스 이용자(또는 계열사)의 제품·서비스가 직전 달력 월에 월간 활성 사용자 7억 명을 넘었다면 Meta에 라이선스를 요청해야 합니다. 배포하는 파생물에는 표기와 명칭 조건도 붙습니다(라이선스 본문 참조). Idefics3를 상업적으로 배포한다면 Meta의 라이선스와 모델 카드를 읽고 필요하면 법률 전문가와 상담하시기 바랍니다.',
+          '**최초 Idefics가 가장 제한적입니다.** 모델 카드에 따르면 LLaMA(1) 가중치에는 연구 중심의 비상업적 라이선스가 적용되며 Meta에 신청해야 하고, CLIP 비전 인코더와 추가 가중치는 MIT입니다. 저장소의 HuggingFace 라이선스 태그는 "other"입니다. 상업적 계획을 세우기 전에 카드를 읽으시기 바랍니다.',
         ],
         faqs: [
           {
-            q: 'Idefics는 상업적으로 무료로 사용할 수 있는가?',
-            a: '세대에 따라 다르다. Idefics2는 추가 제한 없이 완전히 Apache-2.0이다. Idefics3 자체 저장소는 Apache-2.0으로 태그되어 있지만, Llama-3.1-8B-Instruct 베이스는 월간 활성 사용자 7억 명 초과 시 별도 라이선스 요건을 포함한 Meta의 Llama 3.1 커뮤니티 라이선스 조건을 가진다. 원조 Idefics는 LLaMA(1) 베이스로부터 연구 전용, 비상업적 제한을 가진다.',
+            q: 'Idefics는 상업적으로 무료로 사용할 수 있습니까?',
+            a: '모델 카드에 따르면 세대마다 다릅니다. Idefics2 카드는 Apache-2.0을 표기합니다. Idefics3 카드는 Apache 2.0을 표기하며, 백본 Llama-3.1-8B-Instruct에는 Meta의 Llama 3.1 Community License가 적용되고 월간 활성 사용자가 7억 명을 넘으면 라이선스를 요청해야 한다는 조항이 있습니다. 최초 Idefics 카드는 LLaMA(1) 가중치에 비상업적 연구용 라이선스를 언급합니다.',
           },
         ],
       },
@@ -3036,22 +3365,24 @@ print(generated_text[0])`,
         id: 'usage-example',
         title: '실제 사용 예시: Transformers 라이브러리',
         content: [
-          'Idefics3는 Hugging Face Transformers의 `AutoModelForVision2Seq`와 `AutoProcessor` 클래스를 통해 사용되며, [Transformers의 Idefics3 모델 문서](https://huggingface.co/docs/transformers/en/model_doc/idefics3)에 문서화되어 있다. Transformers 4.46 이상 버전이 필요하다.',
+          'Idefics3는 2026년 12월 22일에 읽은 [Transformers의 Idefics3 문서](https://huggingface.co/docs/transformers/main/ko/model_doc/idefics3)와 같이 Hugging Face Transformers의 `AutoModelForImageTextToText`와 `AutoProcessor`로 불러옵니다. 모델 카드는 Transformers 4.46 초과를 명시하며 이전의 `AutoModelForVision2Seq` 클래스를 그대로 보여 줍니다. PromptQuorum은 이 코드를 실행하지 않았습니다.',
         ],
-        codeBlock: `# transformers >= 4.46 필요 (Hugging Face의 Idefics3 모델 문서 기준)
-# pip install transformers pillow torch
+        codeBlock: `# Transformers의 Idefics3 문서를 바탕으로 수정함. PromptQuorum은 실행하지 않음
 
-from transformers import AutoProcessor, AutoModelForVision2Seq
+# pip install transformers pillow torch accelerate
+
+from transformers import AutoProcessor, AutoModelForImageTextToText
 from PIL import Image
 import torch
 
 model_id = "HuggingFaceM4/Idefics3-8B-Llama3"
 
 processor = AutoProcessor.from_pretrained(model_id)
-model = AutoModelForVision2Seq.from_pretrained(
+model = AutoModelForImageTextToText.from_pretrained(
     model_id,
-    torch_dtype=torch.float16,
-).to("cuda")
+    dtype=torch.bfloat16,
+    device_map="auto",
+)
 
 image = Image.open("photo.jpg")
 
@@ -3065,35 +3396,35 @@ messages = [
     },
 ]
 prompt = processor.apply_chat_template(messages, add_generation_prompt=True)
-inputs = processor(text=prompt, images=[image], return_tensors="pt").to("cuda")
+inputs = processor(text=prompt, images=[image], return_tensors="pt").to(model.device)
 
 generated_ids = model.generate(**inputs, max_new_tokens=200)
 generated_text = processor.batch_decode(generated_ids, skip_special_tokens=True)
 print(generated_text[0])`,
         codeLanguage: 'python',
-        note: '이 예시는 Idefics3 자체 HuggingFace 모델 카드와 Transformers의 Idefics3 문서에 문서화된 패턴을 반영한다 — Transformers API는 릴리스마다 변경될 수 있으므로, 프로덕션 연동을 스크립트화하기 전에 해당 페이지의 최신 버전과 대조해 확인하라.',
+        note: '이 예시는 Transformers의 Idefics3 문서를 따라 PromptQuorum이 수정한 것입니다. Transformers API는 릴리스마다 바뀌므로, 연동 스크립트를 작성하기 전에 최신 문서와 비교하시기 바랍니다.',
         items: [
-          '**오늘날 Ollama나 llama.cpp 경로는 존재하지 않는다.** Idefics는 GGUF 기반 실행 도구가 아니라 Transformers(또는 Text Generation Inference 같은 호환 추론 서버)를 통해 실행된다.',
-          '**이미지 해상도 매개변수를 줄이면 GPU 메모리 사용량을 낮출 수 있다.** Idefics2/3의 모델 카드는 처리되는 이미지 서브패치 수를 줄이는 것(Idefics3 문서에서 `N`으로 지칭)을 정확도와 VRAM을 맞바꾸는 방법으로 문서화하고 있다.',
+          '**Ollama를 쓰는 방법은 찾지 못했습니다.** Idefics는 Transformers로 실행합니다. 다른 런타임에는 각자의 지원이 있습니다. [vLLM 지원 모델 목록](https://docs.vllm.ai/en/latest/models/supported_models/)에는 `Idefics3ForConditionalGeneration`이 있고, [mistral.rs](https://github.com/EricLBuehler/mistral.rs)에는 Idefics 2와 Idefics 3 예시가 있습니다. FAQ를 참조하십시오.',
+          '**이미지 해상도 설정에 따라 메모리 사용량이 달라집니다.** Idefics3 카드는 `size={"longest_edge": N*364}` 설정을 설명하고, Idefics2 카드는 이미지 분할을 끄는 것을 메모리를 줄이는 방법으로 설명합니다.',
         ],
       },
       vramGuidance: {
         id: 'vram-guidance',
         title: 'VRAM 및 하드웨어 요구 사항',
         content: [
-          'Idefics2와 Idefics3는 비슷한 규모의 LLaVA나 MiniCPM-V 체크포인트보다 눈에 띄게 무거운데, 이는 주로 이미지 해상도를 처리하는 방식 때문이다. 이 수치들은 Idefics2 자체의 모델 카드에서 직접 가져온 것으로, VRAM 범위를 명시적으로 문서화하고 있다. Idefics3(동일한 8B 파라미터 수와 동일한 비전 인코더)도 비슷할 것으로 예상되지만, PromptQuorum은 Idefics3에 특화된 동일한 수준의 상세한 VRAM 표는 찾지 못했다.',
+          'Idefics2 모델 카드에는 H100에서 측정한 최대 GPU 메모리가 실려 있습니다. PromptQuorum은 Idefics3 카드에서 같은 표를 찾지 못했습니다. Idefics3도 8B 파라미터이지만 수치는 다를 수 있습니다.',
         ],
         columns: ['구성', '대략적인 VRAM', '비고'],
         rows: [
-          { '구성': 'float16 + flash-attention', '대략적인 VRAM': '약 18-20GB', '비고': 'Idefics2 모델 카드에 표준 구성으로 문서화됨' },
-          { '구성': '최적화 없음', '대략적인 VRAM': '피크 시 최대 약 55GB', '비고': 'Idefics2 모델 카드의 비최적화 추론 상한선' },
-          { '구성': '공격적인 양자화', '대략적인 VRAM': '약 6-7GB', '비고': 'Idefics2 모델 카드에 문서화된 하한선; 정확도 저하를 예상해야 함' },
-          { '구성': 'LLaVA 7B(비교용)', '대략적인 VRAM': '약 6-8GB', '비고': 'PromptQuorum의 [LLaVA 리뷰](/ko/power-local-llm/llava-review) 참고' },
+          { '구성': 'float16 + FlashAttention-2', '대략적인 VRAM': '18.1 / 21.0 GB', '비고': '이미지 분할 없음/있음 (Idefics2 카드)' },
+          { '구성': 'float32, FlashAttention-2 없음', '대략적인 VRAM': '최대 54.9 GB', '비고': '이미지 분할 있음 (Idefics2 카드)' },
+          { '구성': '4비트(bitsandbytes) + FA2', '대략적인 VRAM': '6.0 / 8.9 GB', '비고': '이미지 분할 없음/있음 (Idefics2 카드)' },
+          { '구성': 'LLaVA-1.5-7B, 4비트 (비교용)', '대략적인 VRAM': '8 GB 미만', '비고': 'LLaVA README. [LLaVA 리뷰](/ko/power-local-llm/llava-review) 참조' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'PromptQuorum은 이 글을 위해 자체 하드웨어 테스트를 진행하지 않았다; 이 수치는 Idefics2의 공개된 모델 카드에서 가져온 것이다. Idefics는 비슷한 능력 등급에서 LLaVA 7B나 MiniCPM-V보다 실제로 더 무겁다 — 리소스가 제한된 배포를 위해 선택하기 전에 사용 가능한 VRAM에 대해 스스로 정직해야 한다.',
+            text: 'PromptQuorum은 이 페이지를 위해 하드웨어 벤치마크를 실행하지 않았습니다. Idefics 행은 Idefics2 모델 카드(H100, 최대 GPU 메모리)에서, LLaVA 행은 4비트 양자화를 쓴 README에서 가져왔으므로 행끼리 같은 조건의 비교는 아닙니다. Transformers의 [작업 가이드](https://huggingface.co/docs/transformers/v4.57.1/ko/tasks/idefics)는 예시에서 쓰는 9B 체크포인트가 양자화 없이 최소 20 GB의 GPU 메모리를 필요로 한다고 밝힙니다.',
           },
         ],
       },
@@ -3101,13 +3432,14 @@ print(generated_text[0])`,
         id: 'limitations',
         title: 'Idefics가 적합하지 않은 경우',
         content: [
-          'Idefics3는 유능한 오픈 비전-언어 모델이지만, 다음과 같은 상황에는 잘못된 선택이다:',
+          'Idefics3는 유능한 오픈 비전-언어 모델이지만, 다음과 같은 상황에는 맞지 않습니다:',
         ],
         items: [
-          '**리소스가 제한된 로컬 환경.** 표준 float16 구성에서 약 18-20GB VRAM이 필요한 Idefics2/3는 LLaVA 7B(약 6-8GB)나 MiniCPM-V(약 5.5GB)보다 눈에 띄게 많은 GPU 메모리가 필요하다. 하드웨어 예산이 VRAM 8GB 이하의 소비자용 GPU 한 대라면, 공격적인 양자화와 정확도 저하를 받아들이지 않는 한 Idefics는 현실적인 선택지가 아니다.',
-          '**실시간 또는 저지연 애플리케이션.** 입력마다 여러 이미지 서브패치를 처리하는 8B 파라미터 비전-언어 모델은 가능한 한 빠른 응답 시간을 위해 만들어진 것이 아니다. 지연 시간이 우선순위라면 Moondream(1.8B) 같은 더 작은 모델이 능력은 떨어지지만 더 빠르게 응답한다.',
-          '**Ollama나 llama.cpp에 바로 연결하는 워크플로우.** Idefics는 현재 Ollama 라이브러리에 패키징되어 있지 않으며, GGUF 변환에는 Ollama 자체 GitHub에서 추적되는 미해결 호환성 문제가 있다. 워크플로우가 특별히 Ollama에 의존한다면, 오늘 실제로 pull 가능한 모델에 대해서는 PromptQuorum의 [Ollama 비전 모델 가이드](/ko/power-local-llm/ollama-vision-models-review)를 참고하라.',
-          '**버전 전반에 걸쳐 단일하고 균일한 라이선스를 가정하는 것.** "Idefics"를 단일 라이선스를 가진 단일 제품으로 취급하는 것은 실수다 — 배포하려는 것이 어떤 세대인지 확인하고, 특히 대규모 사용 시 Idefics3의 Llama 3.1 커뮤니티 라이선스 의무 사항 등 해당 모델의 구체적인 라이선스 조건을 읽어야 한다.',
+          '**GPU 예산이 빠듯한 경우.** Idefics2 카드는 float16에서 최대 18-21 GB, 4비트 양자화에서 6-9 GB를 표기합니다. LLaVA의 README는 LLaVA-1.5-7B를 4비트로 쓸 때 8 GB 미만이라고 밝히고, SmolVLM 카드는 SmolVLM의 최소 GPU RAM을 5.02 GB로 표기합니다. 8 GB 이하의 GPU에서는 Idefics에 4비트 양자화가 필요하며 정확도가 다소 떨어질 수 있습니다.',
+          '**낮은 지연 시간이 필요한 용도.** PromptQuorum은 Idefics 카드에서 지연 시간 수치를 찾지 못했습니다. 이미지를 여러 하위 이미지로 나누는 모델은 이미지당 연산량이 많고, 작은 모델은 메모리를 덜 씁니다(SmolVLM 카드에는 moondream2가 3.87 GB, SmolVLM이 5.02 GB로 실려 있습니다).',
+          '**Ollama나 llama.cpp 워크플로.** PromptQuorum은 Ollama 라이브러리에서 Idefics 페이지를 찾지 못했으며, Ollama 이슈 #2183과 #3677은 열려 있는 기능 요청입니다. llama.cpp 멀티모달 문서에는 SmolVLM이 실려 있고 Idefics는 없습니다. 지금 받을 수 있는 모델은 PromptQuorum의 [Ollama 비전 모델 가이드](/ko/power-local-llm/ollama-vision-models-review)를 참조하십시오.',
+          '**모든 버전이 같은 라이선스라고 가정하는 것.** 배포하려는 세대를 확인하고 그 세대의 모델 카드를 읽으십시오. 특히 Idefics3 뒤에 있는 Llama 3.1 라이선스 조건이 중요합니다.',
+          '**한국어 등 다른 언어의 프롬프트.** Idefics2와 Idefics3 모델 카드는 언어를 영어로 표기합니다("Language(s) (NLP): en"). 카드는 다른 언어에 대해 아무것도 밝히지 않으므로, 한국어 프롬프트나 한국어 문서를 쓴다면 의존하기 전에 직접 시험하십시오.',
         ],
       },
       alternatives: {
@@ -3118,22 +3450,27 @@ print(generated_text[0])`,
         rows: [
           {
             '도구': '[LLaVA](/ko/power-local-llm/llava-review)',
-            '가장 적합한 용도': 'Ollama 및 llama.cpp 패키징을 포함한 더 넓은 도구 지원; 7B에서 더 가벼운 VRAM 사용량',
+            '가장 적합한 용도': 'Ollama와 llama.cpp 패키징을 포함한 더 넓은 도구 지원. README는 7B를 4비트로 쓸 때 8 GB 미만이라고 밝힘',
             '라이선스': 'Apache-2.0(코드); 체크포인트는 베이스 모델에 따라 다름',
           },
           {
             '도구': '[Ollama의 비전 모델](/ko/power-local-llm/ollama-vision-models-review)',
-            '가장 적합한 용도': '`ollama pull`/`ollama run`을 통한 가장 간단한 로컬 설정; 본 리뷰 작성 시점 기준 Idefics는 여기 포함되지 않음',
+            '가장 적합한 용도': '`ollama pull`/`ollama run`으로 가장 간단하게 로컬 환경 구성. 2026년 12월 22일에 Idefics 페이지는 없었음',
             '라이선스': '모델에 따라 다름',
           },
           {
-            '도구': 'MLC Chat',
-            '가장 적합한 용도': '여러 플랫폼에 걸친 온디바이스 배포; 본 리뷰 작성 시점 기준 주로 텍스트 중심 — 비전 작업에 의존하기 전에 최신 비전 지원 상태를 확인하라',
+            '도구': '[SmolVLM](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct)',
+            '가장 적합한 용도': 'Idefics3 기반의 더 작은 HuggingFace 모델(카드에 따르면). llama.cpp 문서에 수록',
+            '라이선스': 'Apache-2.0',
+          },
+          {
+            '도구': '[MLC Chat](/ko/power-local-llm/mlc-chat-review)',
+            '가장 적합한 용도': '기기 내 채팅 앱. PromptQuorum 리뷰에 따르면 공식 비전 지원 없음',
             '라이선스': 'Apache-2.0',
           },
           {
             '도구': '클라우드 VLM API(GPT-4o, Claude, Gemini 비전)',
-            '가장 적합한 용도': '이 규모의 로컬 모델보다 멀티모달 성능이 더 높은 경우가 많음, 로컬 하드웨어나 설정 불필요, 다만 프롬프트와 이미지가 제공업체로 전송됨',
+            '가장 적합한 용도': '로컬 구성이 필요 없음. 프롬프트와 이미지가 공급업체로 전송됨',
             '라이선스': '독점(유료 API)',
           },
         ],
@@ -3143,28 +3480,36 @@ print(generated_text[0])`,
         title: '자주 묻는 질문',
         faqs: [
           {
-            q: 'Idefics란 무엇인가?',
-            a: 'Idefics는 HuggingFace M4 팀이 만든 오픈 비전-언어 모델 계열로, DeepMind의 Flamingo를 명시적으로 오픈소스 재현한 것으로 설계되었다. 세 세대로 존재한다: 원조 Idefics(2023년, 9B/80B), Idefics2(2024년 4월, 8B), Idefics3(2024년 8월, 8B).',
+            q: 'Idefics란 무엇입니까?',
+            a: 'Idefics는 HuggingFace M4 팀이 만든 오픈 비전-언어 모델 계열로, DeepMind의 Flamingo를 오픈 방식으로 재현한 모델로 설계되었습니다. 세 세대가 있습니다: 원조 Idefics(2023년, 9B/80B), Idefics2(2024년 4월, 8B), Idefics3(2024년 8월, 8B).',
           },
           {
-            q: 'Idefics, Idefics2, Idefics3 중 어떤 버전을 사용해야 하는가?',
-            a: '오늘날 대부분의 작업에는 Idefics3를 사용하라 — 셋 중 가장 강력한 OCR과 문서 이해 능력을 가진다. Llama 파생 조건이 없는 완전한 Apache-2.0 스택이 특별히 필요하다면 Idefics2가 여전히 유효하다. 원조 Idefics는 대체로 낡은 버전이며 연구 전용 라이선스 제한을 가진다.',
+            q: 'Idefics, Idefics2, Idefics3 중 어떤 버전을 사용해야 합니까?',
+            a: '대부분의 작업에는 Idefics3입니다. 모델 카드에 Idefics2보다 높은 문서 및 OCR 점수가 실려 있습니다. Llama 3.1 조건 없이 Mistral-7B-v0.1 백본을 쓰고 싶다면 Idefics2입니다. 최초 Idefics는 가장 오래되었으며, 카드는 LLaMA(1) 가중치에 비상업적 연구용 라이선스를 언급합니다.',
           },
           {
-            q: 'Idefics는 완전한 오픈소스이며 상업적으로 무료로 사용할 수 있는가?',
-            a: '세대에 따라 다르다. Idefics2는 완전히 Apache-2.0이다. Idefics3의 저장소는 Apache-2.0으로 태그되어 있지만, Llama-3.1-8B-Instruct 베이스는 월간 활성 사용자 7억 명 초과 시의 의무 사항을 포함한 Meta의 Llama 3.1 커뮤니티 라이선스 조건을 가진다. 원조 Idefics는 LLaMA(1) 베이스로부터 연구 전용, 비상업적 제한을 가진다.',
+            q: 'Idefics는 완전한 오픈소스이며 상업적으로 무료로 사용할 수 있습니까?',
+            a: '모델 카드에 따르면 세대마다 다릅니다. Idefics2 카드는 Apache-2.0을 표기합니다. Idefics3 카드는 Apache 2.0을 표기하며, 백본 Llama-3.1-8B-Instruct에는 Meta의 Llama 3.1 Community License가 적용되고 월간 활성 사용자 7억 명 초과 시 라이선스를 요청해야 한다는 조항이 있습니다. 최초 Idefics 카드는 LLaMA(1) 가중치에 비상업적 연구용 라이선스를 언급합니다.',
           },
           {
-            q: 'Idefics에는 얼마나 많은 VRAM이 필요한가?',
-            a: 'Idefics2(그리고 동일한 8B 파라미터 수와 동일한 비전 인코더를 가진 것으로 추정되는 Idefics3)는 Idefics2 모델 카드에 문서화된 표준 flash-attention 포함 float16 구성에서 약 18-20GB의 VRAM이 필요하며, 공격적인 양자화와 정확도 저하를 받아들이면 6-7GB 정도로도 가능하다. 이는 LLaVA 7B나 MiniCPM-V보다 눈에 띄게 무겁다.',
+            q: 'Idefics에는 얼마나 많은 VRAM이 필요합니까?',
+            a: 'Idefics2 모델 카드는 FlashAttention-2를 쓴 float16에서 최대 GPU 메모리 18.1 GB(이미지 분할 시 21.0 GB), bitsandbytes 4비트 양자화에서 6.0-8.9 GB를 표기하며, 모두 H100에서 측정한 값입니다. PromptQuorum은 Idefics3 카드에서 이런 표를 찾지 못했습니다. LLaVA의 README는 LLaVA-1.5-7B를 4비트로 쓸 때 8 GB 미만이라고 밝힙니다.',
           },
           {
-            q: 'Idefics를 Ollama를 통해 실행할 수 있는가?',
-            a: '본 리뷰 작성 시점 기준으로는 불가능하다. Idefics는 현재 Ollama의 모델 라이브러리에 패키징되어 있지 않으며, GGUF 변환에는 Ollama 자체 GitHub 저장소에서 추적되는 미해결 호환성 문제가 있다. Idefics는 대신 Hugging Face Transformers를 통해 실행된다.',
+            q: 'Idefics를 Ollama를 통해 실행할 수 있습니까?',
+            a: 'PromptQuorum은 2026년 12월 22일에 Ollama 라이브러리에서 Idefics 페이지를 찾지 못했으며, Ollama 이슈 #2183(최초 Idefics)과 #3677(Idefics2)은 열려 있는 기능 요청입니다. Idefics는 Hugging Face Transformers로 실행합니다. 다른 런타임은 다음 질문을 참조하십시오.',
           },
           {
-            q: 'Idefics는 DeepMind의 Flamingo를 기반으로 하는가?',
-            a: 'Idefics는 자체 모델 카드에서 "DeepMind가 개발한 폐쇄형 비전-언어 모델인 Flamingo의 오픈 액세스 재현물"이라고 명시적으로 설명되어 있다. Idefics2와 Idefics3는 동일한 HuggingFace M4 팀이 독립적으로 아키텍처를 설계한 후속작이다.',
+            q: 'Idefics는 DeepMind의 Flamingo를 기반으로 합니까?',
+            a: '예. 최초 Idefics의 모델 카드는 Deepmind가 개발한 비공개 시각 언어 모델 Flamingo의 오픈 액세스 재현이라고 설명합니다. Idefics2와 Idefics3는 같은 HuggingFace M4 팀의 이후 모델입니다.',
+          },
+          {
+            q: 'Idefics3를 Transformers 밖에서 실행할 수 있나요?',
+            a: '일부는 가능합니다. vLLM 지원 모델 목록에는 Idefics3ForConditionalGeneration과 HuggingFaceM4/Idefics3-8B-Llama3가 있고, mistral.rs 프로젝트에는 Idefics 2와 Idefics 3 예시가 있습니다. llama.cpp 멀티모달 문서에는 SmolVLM과 SmolVLM2가 실려 있고 Idefics는 없습니다. PromptQuorum은 이 중 어느 것도 실행하지 않았습니다.',
+          },
+          {
+            q: 'Idefics3보다 새로운 HuggingFace 모델이 있나요?',
+            a: 'HuggingFace는 이후 SmolVLM과 SmolVLM2를 공개했습니다. SmolVLM 카드는 아키텍처가 Idefics3를 기반으로 하고 체크포인트를 Apache 2.0으로 공개한다고 밝힙니다. PromptQuorum은 SmolVLM이 Idefics를 대체한다는 설명을 찾지 못했습니다.',
           },
         ],
       },
@@ -3172,18 +3517,24 @@ print(generated_text[0])`,
         id: 'verdict',
         title: '결론',
         content:
-          'Idefics는 진정으로 유용한 오픈 비전-언어 모델 계열이며, 특히 Idefics3는 약 18-20GB의 VRAM 사용량이 감당 가능한 경우 문서 중심의 OCR과 다중 이미지 추론 작업에서 좋은 성능을 보인다. 다만 더 가벼운 로컬 비전 모델을 그대로 대체할 수는 없다: LLaVA 7B나 MiniCPM-V보다 눈에 띄게 많은 GPU 메모리가 필요하고, 본 리뷰 작성 시점 기준 Ollama나 llama.cpp 패키징이 없으며, 라이선스 상황도 세대별로 실제로 다르다 — Idefics2의 깔끔한 Apache-2.0 스택은 Idefics3의 Llama 3.1 커뮤니티 라이선스 의무 사항과는 법적으로 다른 제안이다. GPU 메모리에 여유가 있고 문서 이해와 OCR 품질을 원한다면 Idefics3를 선택하고, 순수한 Apache-2.0 스택이 중요하다면 특별히 Idefics2를 선택하며, 더 가벼운 로컬 하드웨어나 Ollama 기반 워크플로우에는 PromptQuorum의 [LLaVA 리뷰](/ko/power-local-llm/llava-review)를 통해 LLaVA를, 또는 [Ollama 비전 모델 가이드](/ko/power-local-llm/ollama-vision-models-review)의 모델 중 하나를 선택하라.',
+          '모델 카드에 따르면 Idefics3는 Idefics 계열의 최신 세대로, Idefics2보다 문서 및 OCR 점수가 높고 GPU 메모리에 여유가 있다면 문서 중심 작업에 맞습니다. Idefics2 카드는 float16에서 18-21 GB, 4비트 양자화에서 6-9 GB를 표기합니다. Idefics3 저장소에는 2024년 9월 이후 모델 업데이트가 없고 2024년 12월 2일의 모델 카드 편집만 있습니다. 라이선스는 세대마다 다릅니다. Idefics2는 Apache-2.0을 표기하고, Idefics3에는 Meta의 Llama 3.1 조건이 더해집니다. 메모리와 라이선스 조건이 맞으면 문서 이해에는 Idefics3를, Mistral 백본을 원하면 Idefics2를, 더 작은 규모를 원하면 SmolVLM을 선택하십시오. Ollama 기반 워크플로에는 PromptQuorum의 [LLaVA 리뷰](/ko/power-local-llm/llava-review)나 [Ollama 비전 모델 가이드](/ko/power-local-llm/ollama-vision-models-review)를 참조하십시오.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[Idefics-80B 모델 카드](https://huggingface.co/HuggingFaceM4/idefics-80b) — Flamingo 재현 명시, 라이선스 구조, 모델 크기.',
-          '[Idefics2-8b 모델 카드](https://huggingface.co/HuggingFaceM4/idefics2-8b) — 베이스 모델, Apache-2.0 라이선스, 문서화된 VRAM 범위.',
-          '[Idefics3-8B-Llama3 모델 카드](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — 베이스 모델, 라이선스 태그, 출시 세부 사항.',
-          '[Idefics3 Transformers 문서](https://huggingface.co/docs/transformers/en/model_doc/idefics3) — 사용 예시, 최소 Transformers 버전.',
-          '[Meta Llama 3.1 커뮤니티 라이선스](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — Idefics3의 언어 베이스가 물려받는 라이선스 조건.',
-          '[Ollama GitHub 이슈 #2183](https://github.com/ollama/ollama/issues/2183) 및 [이슈 #3677](https://github.com/ollama/ollama/issues/3677) — Idefics가 현재 Ollama 라이브러리에 패키징되어 있지 않음을 확인하는 미해결 기능 요청.',
+          '[Idefics-80B 모델 카드](https://huggingface.co/HuggingFaceM4/idefics-80b) — Flamingo 재현 설명, 라이선스 구조, 모델 크기.',
+          '[Idefics2-8b 모델 카드](https://huggingface.co/HuggingFaceM4/idefics2-8b) — 상위 모델, Apache-2.0 태그, 10배 작다는 설명, 측정된 최대 GPU 메모리.',
+          '[Idefics3-8B-Llama3 모델 카드](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3) — 상위 모델, Apache 2.0 설명, 벤치마크 표, 언어 필드, Transformers 버전.',
+          '[arXiv의 Idefics3 기술 보고서](https://arxiv.org/abs/2408.12637) — 제출일 2024년 8월 22일.',
+          '[Transformers의 Idefics3 문서](https://huggingface.co/docs/transformers/main/ko/model_doc/idefics3) — 현재 사용 예시.',
+          '[Transformers의 Idefics 작업 가이드](https://huggingface.co/docs/transformers/v4.57.1/ko/tasks/idefics) — 예시의 9B 체크포인트에 최소 20 GB의 GPU 메모리.',
+          '[Meta Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) — Llama 3.1 자료의 조건(월간 활성 사용자 7억 명 조항 포함).',
+          '[Ollama GitHub 이슈 #2183](https://github.com/ollama/ollama/issues/2183)와 [이슈 #3677](https://github.com/ollama/ollama/issues/3677) — Idefics와 Idefics2에 대한 열려 있는 기능 요청.',
+          '[vLLM 지원 모델](https://docs.vllm.ai/en/latest/models/supported_models/)과 [mistral.rs](https://github.com/EricLBuehler/mistral.rs) — Transformers 밖의 런타임 지원.',
+          '[llama.cpp 멀티모달 문서](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) — SmolVLM이 실려 있고 Idefics는 없음.',
+          '[SmolVLM-Instruct 모델 카드](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct) — Idefics3 기반 아키텍처, Apache 2.0, 최소 GPU RAM 표.',
+          '[LLaVA 저장소](https://github.com/haotian-liu/LLaVA) — LLaVA-1.5-7B의 4비트 메모리 수치.',
         ],
       },
       relatedReading: {
@@ -3199,13 +3550,13 @@ print(generated_text[0])`,
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Idefics 리뷰(2026): HuggingFace의 오픈 비전-언어 모델, 솔직하게 평가하다',
+      headline: 'Idefics 리뷰(2026): HuggingFace의 오픈 비전-언어 모델, 모델 카드로 비교하다',
       description:
-        'Idefics 리뷰 2026: HuggingFace의 오픈 비전-언어 모델 계열. Idefics vs Idefics2 vs Idefics3를 솔직하게 비교 — 라이선스 세부 사항, 실제 VRAM 요구 사항, 오늘 사용해야 할 버전.',
+        'Idefics, Idefics2, Idefics3를 라이선스, 모델 카드의 VRAM, 벤치마크로 비교하고 이후에 나온 SmolVLM의 위치도 설명합니다.',
       url: 'https://www.promptquorum.com/ko/power-local-llm/idefics-review',
       inLanguage: 'ko',
       datePublished: '2026-09-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-22',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',

@@ -102,7 +102,7 @@ export const BALCONY_SOLAR_CATEGORIES: BalconySolarCategory[] = [
     articleSlugs: [
       'balcony-solar-battery-storage-standard-2027',
       'eu-800w-balcony-solar-standard-2027',
-      'balcony-solar-housing-associations-b2b-2027',
+      'balcony-solar-housing-associations-b2b',
       'net-metering-rollback-balcony-solar-2027',
       'balcony-solar-japan-status-2027',
       'balcony-solar-china-2027',
