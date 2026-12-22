@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 467,
+    "totalCount": 468,
     "capped": true
   },
   "llama.cpp": {
@@ -2715,6 +2715,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "nativemind-review",
+        "title": "NativeMind Review: Local AI in Your Browser Through Ollama, With a Maintenance Warning",
+        "url": "/power-local-llm/nativemind-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "pagegrok-review",
         "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
         "url": "/power-local-llm/pagegrok-review",
@@ -2722,7 +2730,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "LastBrowser": {
@@ -11999,6 +12007,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "nativemind-review",
+        "title": "NativeMind Review: Local AI in Your Browser Through Ollama, With a Maintenance Warning",
+        "url": "/power-local-llm/nativemind-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "pagegrok-review",
         "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
         "url": "/power-local-llm/pagegrok-review",
@@ -12014,7 +12030,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "PageGrok": {
@@ -14167,6 +14183,28 @@
     "totalCount": 2,
     "capped": false
   },
+  "NativeMind": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "nativemind-review",
+        "title": "NativeMind Review: Local AI in Your Browser Through Ollama, With a Maintenance Warning",
+        "url": "/power-local-llm/nativemind-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Atomic": {
     "articles": [
       {
@@ -15320,7 +15358,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 329,
+    "totalCount": 330,
     "capped": true
   },
   "Qdrant": {

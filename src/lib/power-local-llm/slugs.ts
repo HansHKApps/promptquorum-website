@@ -797,6 +797,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'orca-review':                              'orca-review',
   'valo-review':                              'valo-review',
   'webbrain-review':                          'webbrain-review',
+  'nativemind-review':                        'nativemind-review',
   'atomic-review':                            'atomic-review',
   'reactive-resume-review':                   'reactive-resume-review',
   't3-code-review':                           't3-code-review',

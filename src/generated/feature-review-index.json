@@ -1504,6 +1504,11 @@
     "urlSlug": "webbrain-review",
     "url": "/power-local-llm/webbrain-review"
   },
+  "nativemind": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nativemind-review",
+    "url": "/power-local-llm/nativemind-review"
+  },
   "atomic": {
     "cluster": "power-local-llm",
     "urlSlug": "atomic-review",
