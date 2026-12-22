@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 469,
+    "totalCount": 468,
     "capped": true
   },
   "llama.cpp": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 226,
+    "totalCount": 225,
     "capped": true
   },
   "Atomic Chat": {
@@ -2077,28 +2077,6 @@
       }
     ],
     "totalCount": 7,
-    "capped": false
-  },
-  "VoxtMini": {
-    "articles": [
-      {
-        "cluster": "power-local-llm",
-        "slug": "voxtmini-review",
-        "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
-        "url": "/power-local-llm/voxtmini-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      }
-    ],
-    "totalCount": 2,
     "capped": false
   },
   "Jarvis": {
@@ -5657,6 +5635,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dicta-actnow-review",
+        "title": "Dicta (ActNow) Review: Mac Meeting Notes With On-Device Models",
+        "url": "/power-local-llm/dicta-actnow-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kelivo-review",
         "title": "Kelivo Review: Open-Source LLM Chat Client for iPhone, Android and Desktop",
         "url": "/power-local-llm/kelivo-review",
@@ -5678,17 +5664,9 @@
         "url": "/power-local-llm/local-operator-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "localbrief-review",
-        "title": "LocalBrief Review: Offline AI Meeting Recorder for iPhone and Mac with On-Device Transcription and Briefs",
-        "url": "/power-local-llm/localbrief-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 257,
+    "totalCount": 258,
     "capped": true
   },
   "Piper TTS": {
@@ -18081,6 +18059,28 @@
     "totalCount": 2,
     "capped": false
   },
+  "Dicta (ActNow)": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dicta-actnow-review",
+        "title": "Dicta (ActNow) Review: Mac Meeting Notes With On-Device Models",
+        "url": "/power-local-llm/dicta-actnow-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Murmure": {
     "articles": [
       {
@@ -19719,6 +19719,36 @@
     "totalCount": 2,
     "capped": false
   },
+  "Refto": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "refto-review",
+        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
+        "url": "/power-local-llm/refto-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
   "Rin Chat": {
     "articles": [
       {
@@ -19838,7 +19868,7 @@
         "slug": "nutrient-review",
         "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
         "url": "/power-local-llm/nutrient-review",
-        "dateModified": "2026-11-17",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -19897,6 +19927,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "nutrient-review",
+        "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
+        "url": "/power-local-llm/nutrient-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
@@ -19909,14 +19947,6 @@
         "title": "OpenRAG Review: Open-Source Agentic RAG Platform",
         "url": "/power-local-llm/openrag-review",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nutrient-review",
-        "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
-        "url": "/power-local-llm/nutrient-review",
-        "dateModified": "2026-11-17",
         "tier": "about"
       },
       {
@@ -19991,6 +20021,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "nutrient-review",
+        "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
+        "url": "/power-local-llm/nutrient-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "docling-review",
         "title": "Docling Review: Open-Source PDF and Document Parser for RAG",
         "url": "/power-local-llm/docling-review",
@@ -20019,14 +20057,6 @@
         "title": "FableCut Review: The Browser Video Editor AI Agents Can Drive",
         "url": "/power-local-llm/fablecut-review",
         "dateModified": "2026-11-18",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nutrient-review",
-        "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
-        "url": "/power-local-llm/nutrient-review",
-        "dateModified": "2026-11-17",
         "tier": "mentioned"
       },
       {
