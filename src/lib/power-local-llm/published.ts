@@ -336,6 +336,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'voicebox-review',
   'krita-ai-diffusion-review',
   'faster-whisper-review',
+  'voz-review',
   'dograh-review',
   // exo review — 2026-09-12
   'exo-review',
@@ -918,6 +919,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'localbrief-review',
   'vegaflow-review',
   'localdive-review',
+  'arden-review',
   'dux-review',
   'openflowkit-review',
   'kiln-review',

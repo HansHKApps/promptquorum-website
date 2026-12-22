@@ -102,6 +102,7 @@ import { app as app_hermes_agent } from './apps/hermes-agent'
 import { app as app_msty_go } from './apps/msty-go'
 import { app as app_whisper_cpp } from './apps/whisper-cpp'
 import { app as app_faster_whisper } from './apps/faster-whisper'
+import { app as app_voz } from './apps/voz'
 import { app as app_piper_tts } from './apps/piper-tts'
 import { app as app_parrot } from './apps/parrot'
 import { app as app_coqui_tts } from './apps/coqui-tts'
@@ -213,6 +214,7 @@ import { app as app_localbrief } from './apps/localbrief'
 import { app as app_vegaflow } from './apps/vegaflow'
 import { app as app_localdive } from './apps/localdive'
 import { app as app_dux } from './apps/dux'
+import { app as app_arden } from './apps/arden'
 import { app as app_openflowkit } from './apps/openflowkit'
 import { app as app_kiln } from './apps/kiln'
 import { app as app_pygpt } from './apps/pygpt'
@@ -622,6 +624,7 @@ export const localAiApps: ToolRecord[] = [
   app_msty_go,
   app_whisper_cpp,
   app_faster_whisper,
+  app_voz,
   app_piper_tts,
   app_parrot,
   app_coqui_tts,
@@ -975,6 +978,7 @@ export const localAiApps: ToolRecord[] = [
   app_vegaflow,
   app_localdive,
   app_dux,
+  app_arden,
   app_openflowkit,
   app_kiln,
   app_pygpt,

@@ -459,6 +459,11 @@
     "urlSlug": "faster-whisper-review",
     "url": "/power-local-llm/faster-whisper-review"
   },
+  "voz": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voz-review",
+    "url": "/power-local-llm/voz-review"
+  },
   "piper-tts": {
     "cluster": "power-local-llm",
     "urlSlug": "piper-tts-review",
@@ -2223,6 +2228,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "dux-review",
     "url": "/power-local-llm/dux-review"
+  },
+  "arden": {
+    "cluster": "power-local-llm",
+    "urlSlug": "arden-review",
+    "url": "/power-local-llm/arden-review"
   },
   "openflowkit": {
     "cluster": "power-local-llm",
