@@ -11,13 +11,13 @@ export const app: ToolRecord = {
   categories: ['general-chat-clients'],
   interfaces: ['desktop', 'web'],
   locality: 'hybrid',
-  platforms: ['mac', 'win', 'linux', 'web'],
+  platforms: ['mac', 'win', 'linux', 'ios', 'android', 'web'], // lobehub.com/docs/usage/getting-started/get-lobehub lists web, macOS, Windows, Linux, iOS and Android (read 2026-12-22)
   worksWith: ['Ollama'], // Ollama provider documented in docs/usage/providers/ollama.mdx (checked 2026-10-24); LM Studio not re-verified
   engine: 'external',
   license: 'LobeHub Community License (Apache 2.0-based)', // verified 2026-10-31 against github.com/lobehub/lobehub LICENSE (Apache-2.0-based, extra commercial/derivative conditions); was 'MIT'
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // LobeHub is an agent workspace (desktop app / cloud / self-hosted server) that calls external model providers or a local Ollama; no minimum RAM figure is published in the README (checked 2026-10-24)
-  stars: 86596, // GitHub API 2026-12-11 (repo lobehub/lobehub)
+  stars: 86832, // GitHub API 2026-12-22 (repo lobehub/lobehub)
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['chat'],
@@ -44,8 +44,8 @@ export const app: ToolRecord = {
   reviewSlug: 'lobechat-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { dockerDeploy: true, mcp: true },
-  lastVerifiedDate: '2026-12-11',
-  lastUpstreamUpdate: '2026-12-11', // GitHub API (latest release or push, whichever is newer), read 2026-12-11
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-22', // GitHub API (latest release v2.3.11 on 2026-12-20 or push, whichever is newer), read 2026-12-22
   lastUpstreamUpdateSource: 'https://github.com/lobehub/lobehub',
-  pqReview: { date: '2026-12-11', version: '2.3.9', versionSourceUrl: 'https://github.com/lobehub/lobehub/releases/tag/v2.3.9' },
+  pqReview: { date: '2026-12-22', version: '2.3.11', versionSourceUrl: 'https://github.com/lobehub/lobehub/releases/tag/v2.3.11' },
 }

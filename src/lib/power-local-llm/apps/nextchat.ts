@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free', // self-hosted app is free; hosted NextChatAI (pay-as-you-go per repo description) and Enterprise Edition (contact only) priced separately, not reviewed; schema has no price-note field
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // per github.com/ChatGPTNextWeb/NextChat README: a ~5MB compact client / ~100kb first-screen web app that only calls a configured LLM API (OpenAI-compatible, RWKV-Runner, LocalAI, etc.) — it never runs inference itself, so no GPU/VRAM of its own; verified 2026-09-13
-  stars: 88977,
+  stars: 88986, // GitHub API 2026-12-22
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['chat'],
@@ -34,10 +34,10 @@ export const app: ToolRecord = {
     ko: '간단한 배포가 가능한 경량 웹 채팅',
   },
   reviewSlug: 'nextchat-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-12-20', version: 'v2.16.1', versionSourceUrl: 'https://github.com/ChatGPTNextWeb/NextChat/releases/tag/v2.16.1' },
+  pqReview: { date: '2026-12-22', version: 'v2.16.1', versionSourceUrl: 'https://github.com/ChatGPTNextWeb/NextChat/releases/tag/v2.16.1' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { dockerDeploy: true, customEndpoint: true, mcp: true },
-  lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-20', // GitHub API (latest release or push, whichever is newer), read 2026-11-02
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-10-20', // GitHub API (latest release v2.16.1 on 2025-07-29 or push, whichever is newer), re-read 2026-12-22 (no newer push)
   lastUpstreamUpdateSource: 'https://github.com/ChatGPTNextWeb/NextChat',
 }
