@@ -515,6 +515,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'indie-ingenuity-compass-review': 'indie-ingenuity-compass-review',
   'onetrainer-review': 'onetrainer-review',
   'pr-agent-review': 'pr-agent-review',
+  'openqodex-review': 'openqodex-review',
   'fabric-review': 'fabric-review',
   'bolt-diy-review': 'bolt-diy-review',
   'librephotos-review': 'librephotos-review',

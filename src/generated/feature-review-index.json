@@ -2609,6 +2609,11 @@
     "urlSlug": "pr-agent-review",
     "url": "/power-local-llm/pr-agent-review"
   },
+  "openqodex": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openqodex-review",
+    "url": "/power-local-llm/openqodex-review"
+  },
   "fabric": {
     "cluster": "power-local-llm",
     "urlSlug": "fabric-review",

@@ -1016,6 +1016,7 @@ const HUB_THEMES: Array<{
       'aichat-review',
       'aider-review',
       'pr-agent-review',
+      'openqodex-review',
       'blackbox-ai-cli-review',
       'cline-review',
       'ecc-review',

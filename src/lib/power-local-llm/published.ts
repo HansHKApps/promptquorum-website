@@ -860,6 +860,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'indie-ingenuity-compass-review',
   'onetrainer-review',
   'pr-agent-review',
+  'openqodex-review',
   'fabric-review',
   'bolt-diy-review',
   'myagents-review',
