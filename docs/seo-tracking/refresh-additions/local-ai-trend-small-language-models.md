@@ -327,3 +327,9 @@
 - [Gartner: 작업 특화 소형 AI 모델 예측(2025년 4월 9일)](https://www.gartner.com/en/newsroom/press-releases/2025-04-09-gartner-predicts-by-2027-organizations-will-use-small-task-specific-ai-models-three-times-more-than-general-purpose-large-language-models) — 사용량 3배 예측의 출처(CXOtoday 전재 기사로 확인)
 - [Hugging Face: Welcome Gemma 4(2026년 4월 2일)](https://huggingface.co/blog/gemma4) — TRL과 Unsloth Studio를 이용한 파인튜닝 항목
 - [Gartner: AI 플랫폼 및 모델 예측(2026년 7월 20일)](https://www.gartner.com/en/newsroom/press-releases/2026-07-20-gartner-forecasts-worldwide-ai-platforms-and-models-market-to-grow-63-percent-in-2026) — 도메인 특화 및 전문 모델 지출 증가(수치는 InformationWeek 보도 기준이며 Gartner 페이지는 확인하지 못함)
+
+## 2026-12-22 (vs HEAD)
+- Gartner erwartet bis 2027 mindestens dreimal mehr Nutzung kleiner Spezialmodelle als allgemeiner LLMs; Gemma 4 und Qwen3.5 lassen sich lokal betreiben.
+- Gartner prévoit pour 2027 au moins 3 fois plus d\'usage de petits modèles spécialisés que de LLM généralistes ; Gemma 4 et Qwen3.5 peuvent tourner en local.
+- Gartner prevé para 2027 al menos tres veces más uso de modelos pequeños especializados que de LLM generales; Gemma 4 y Qwen3.5 pueden funcionar en local.
+- A Gartner prevê para 2027 pelo menos três vezes mais uso de modelos pequenos especializados do que de LLMs gerais; Gemma 4 e Qwen3.5 podem rodar local.
