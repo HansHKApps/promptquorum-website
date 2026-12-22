@@ -936,6 +936,7 @@ const HUB_THEMES: Array<{
       'sidekick-review',
       'lastbrowser-review',
       'browseros-review',
+      'nativemind-review',
       'alpaca-review',
     ],
   },
