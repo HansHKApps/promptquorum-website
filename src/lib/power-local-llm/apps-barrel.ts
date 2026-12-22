@@ -188,14 +188,25 @@ import { app as app_voiceink } from './apps/voiceink'
 import { app as app_macparakeet } from './apps/macparakeet'
 import { app as app_murmure } from './apps/murmure'
 import { app as app_voicetypr } from './apps/voicetypr'
+import { app as app_smart_second_brain } from './apps/smart-second-brain'
+import { app as app_openchatcut } from './apps/openchatcut'
 import { app as app_miosub } from './apps/miosub'
 import { app as app_smartsub } from './apps/smartsub'
 import { app as app_note_companion } from './apps/note-companion'
 import { app as app_appflowy } from './apps/appflowy'
+import { app as app_everywhere } from './apps/everywhere'
+import { app as app_notegen } from './apps/notegen'
 import { app as app_airunner } from './apps/airunner'
 import { app as app_orcah_studio } from './apps/orcah-studio'
 import { app as app_affine } from './apps/affine'
 import { app as app_grist } from './apps/grist'
+import { app as app_kelivo } from './apps/kelivo'
+import { app as app_applio } from './apps/applio'
+import { app as app_chainner } from './apps/chainner'
+import { app as app_5ire } from './apps/5ire'
+import { app as app_short_video_factory } from './apps/short-video-factory'
+import { app as app_kangaroo } from './apps/kangaroo'
+import { app as app_codepilot } from './apps/codepilot'
 import { app as app_row_bot } from './apps/row-bot'
 import { app as app_chat2db } from './apps/chat2db'
 import { app as app_pinokio } from './apps/pinokio'
@@ -922,14 +933,25 @@ export const localAiApps: ToolRecord[] = [
   app_macparakeet,
   app_murmure,
   app_voicetypr,
+  app_smart_second_brain,
+  app_openchatcut,
   app_miosub,
   app_smartsub,
   app_note_companion,
   app_appflowy,
+  app_everywhere,
+  app_notegen,
   app_airunner,
   app_orcah_studio,
   app_affine,
   app_grist,
+  app_kelivo,
+  app_applio,
+  app_chainner,
+  app_5ire,
+  app_short_video_factory,
+  app_kangaroo,
+  app_codepilot,
   app_row_bot,
   app_chat2db,
   app_pinokio,

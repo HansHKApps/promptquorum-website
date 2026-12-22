@@ -2099,6 +2099,16 @@
     "urlSlug": "voicetypr-review",
     "url": "/power-local-llm/voicetypr-review"
   },
+  "smart-second-brain": {
+    "cluster": "power-local-llm",
+    "urlSlug": "smart-second-brain-review",
+    "url": "/power-local-llm/smart-second-brain-review"
+  },
+  "openchatcut": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openchatcut-review",
+    "url": "/power-local-llm/openchatcut-review"
+  },
   "miosub": {
     "cluster": "power-local-llm",
     "urlSlug": "miosub-review",
@@ -2119,6 +2129,16 @@
     "urlSlug": "appflowy-review",
     "url": "/power-local-llm/appflowy-review"
   },
+  "everywhere": {
+    "cluster": "power-local-llm",
+    "urlSlug": "everywhere-review",
+    "url": "/power-local-llm/everywhere-review"
+  },
+  "notegen": {
+    "cluster": "power-local-llm",
+    "urlSlug": "notegen-review",
+    "url": "/power-local-llm/notegen-review"
+  },
   "airunner": {
     "cluster": "power-local-llm",
     "urlSlug": "airunner-review",
@@ -2138,6 +2158,41 @@
     "cluster": "power-local-llm",
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
+  },
+  "kelivo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kelivo-review",
+    "url": "/power-local-llm/kelivo-review"
+  },
+  "applio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "applio-review",
+    "url": "/power-local-llm/applio-review"
+  },
+  "chainner": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chainner-review",
+    "url": "/power-local-llm/chainner-review"
+  },
+  "5ire": {
+    "cluster": "power-local-llm",
+    "urlSlug": "5ire-review",
+    "url": "/power-local-llm/5ire-review"
+  },
+  "short-video-factory": {
+    "cluster": "power-local-llm",
+    "urlSlug": "short-video-factory-review",
+    "url": "/power-local-llm/short-video-factory-review"
+  },
+  "kangaroo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kangaroo-review",
+    "url": "/power-local-llm/kangaroo-review"
+  },
+  "codepilot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "codepilot-review",
+    "url": "/power-local-llm/codepilot-review"
   },
   "row-bot": {
     "cluster": "power-local-llm",

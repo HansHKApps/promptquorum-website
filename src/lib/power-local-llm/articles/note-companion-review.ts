@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Privacy policy](https://www.notecompanion.ai/privacy)"
           }
         ],
-        "note": "The plugin is marked desktop-only in its manifest, so Obsidian on iPhone, iPad and Android will not load it. The repository also contains a separate mobile app, which the README says is on pause."
+        "note": "The plugin is marked desktop-only in its manifest, so Obsidian on iPhone, iPad and Android will not load it. The repository also contains a separate mobile app, which the README says is on pause. The vendor lists prices in US dollars; prices in your country may vary."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -481,7 +481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Privacy policy](https://www.notecompanion.ai/privacy)"
           }
         ],
-        "note": "Das Plugin ist im Manifest als Desktop-only markiert, daher lädt Obsidian auf iPhone, iPad und Android es nicht. Das Repository enthält außerdem eine separate Mobile-App, deren Entwicklung laut README pausiert."
+        "note": "Das Plugin ist im Manifest als Desktop-only markiert, daher lädt Obsidian auf iPhone, iPad und Android es nicht. Das Repository enthält außerdem eine separate Mobile-App, deren Entwicklung laut README pausiert. Der Anbieter nennt Preise in US-Dollar; Preise in Deutschland können abweichen."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -810,7 +810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Privacy policy](https://www.notecompanion.ai/privacy)"
           }
         ],
-        "note": "El manifiesto marca el plugin como solo para escritorio, así que Obsidian en iPhone, iPad y Android no lo carga. El repositorio también contiene una app móvil aparte, cuyo desarrollo está en pausa según el README."
+        "note": "El manifiesto marca el plugin como solo para escritorio, así que Obsidian en iPhone, iPad y Android no lo carga. El repositorio también contiene una app móvil aparte, cuyo desarrollo está en pausa según el README. El proveedor indica los precios en dólares estadounidenses. Los precios en tu país pueden variar."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1139,7 +1139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Privacy policy](https://www.notecompanion.ai/privacy)"
           }
         ],
-        "note": "Le manifeste marque le plugin comme réservé au bureau, donc Obsidian sur iPhone, iPad et Android ne le charge pas. Le dépôt contient aussi une application mobile distincte, dont le développement est en pause selon le README."
+        "note": "Le manifeste marque le plugin comme réservé au bureau, donc Obsidian sur iPhone, iPad et Android ne le charge pas. Le dépôt contient aussi une application mobile distincte, dont le développement est en pause selon le README. Le fournisseur indique ses prix en dollars américains ; les prix en France peuvent varier."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1468,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[Privacy policy](https://www.notecompanion.ai/privacy)"
           }
         ],
-        "note": "マニフェストでデスクトップ専用とされているため、iPhone・iPad・Android の Obsidian では読み込まれません。リポジトリには別のモバイルアプリも含まれますが、README によると開発は一時停止中です。"
+        "note": "マニフェストでデスクトップ専用とされているため、iPhone・iPad・Android の Obsidian では読み込まれません。リポジトリには別のモバイルアプリも含まれますが、README によると開発は一時停止中です。 提供元は価格を米ドルで表示しており、価格は地域によって異なります。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1797,7 +1797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[Privacy policy](https://www.notecompanion.ai/privacy)"
           }
         ],
-        "note": "清单文件将该插件标记为仅限桌面，因此 iPhone、iPad 和 Android 上的 Obsidian 不会加载它。仓库中还有一个独立的移动应用，README 称其开发已暂停。"
+        "note": "清单文件将该插件标记为仅限桌面，因此 iPhone、iPad 和 Android 上的 Obsidian 不会加载它。仓库中还有一个独立的移动应用，README 称其开发已暂停。 提供方以美元标价；价格可能因地区而异。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2126,7 +2126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Privacy policy](https://www.notecompanion.ai/privacy)"
           }
         ],
-        "note": "O manifesto marca o plugin como somente para desktop, então o Obsidian no iPhone, iPad e Android não o carrega. O repositório também contém um app móvel separado, cujo desenvolvimento está em pausa, segundo o README."
+        "note": "O manifesto marca o plugin como somente para desktop, então o Obsidian no iPhone, iPad e Android não o carrega. O repositório também contém um app móvel separado, cujo desenvolvimento está em pausa, segundo o README. O fornecedor informa os preços em dólares americanos. Os preços no Brasil podem variar."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2455,7 +2455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[Privacy policy](https://www.notecompanion.ai/privacy)"
           }
         ],
-        "note": "يحدد ملف البيان أن الإضافة لسطح المكتب فقط، لذا لا يحمّلها Obsidian على iPhone وiPad وAndroid. ويحتوي المستودع أيضًا على تطبيق جوال منفصل يقول README إن تطويره متوقف مؤقتًا."
+        "note": "يحدد ملف البيان أن الإضافة لسطح المكتب فقط، لذا لا يحمّلها Obsidian على iPhone وiPad وAndroid. ويحتوي المستودع أيضًا على تطبيق جوال منفصل يقول README إن تطويره متوقف مؤقتًا. يعرض المزوّد الأسعار بالدولار الأمريكي؛ وقد تختلف الأسعار حسب بلدك."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2784,7 +2784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[Privacy policy](https://www.notecompanion.ai/privacy)"
           }
         ],
-        "note": "매니페스트에 데스크톱 전용으로 표시되어 있어 iPhone, iPad, Android의 Obsidian에서는 로드되지 않습니다. 저장소에는 별도의 모바일 앱도 있으나 README에 따르면 개발이 일시 중단된 상태입니다."
+        "note": "매니페스트에 데스크톱 전용으로 표시되어 있어 iPhone, iPad, Android의 Obsidian에서는 로드되지 않습니다. 저장소에는 별도의 모바일 앱도 있으나 README에 따르면 개발이 일시 중단된 상태입니다. 제공업체는 가격을 미국 달러로 표시하며 한국에서의 가격은 다를 수 있습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
