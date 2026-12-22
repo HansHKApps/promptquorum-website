@@ -2104,6 +2104,16 @@
     "urlSlug": "smart-second-brain-review",
     "url": "/power-local-llm/smart-second-brain-review"
   },
+  "miosub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "miosub-review",
+    "url": "/power-local-llm/miosub-review"
+  },
+  "smartsub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "smartsub-review",
+    "url": "/power-local-llm/smartsub-review"
+  },
   "note-companion": {
     "cluster": "power-local-llm",
     "urlSlug": "note-companion-review",
@@ -2114,6 +2124,16 @@
     "urlSlug": "appflowy-review",
     "url": "/power-local-llm/appflowy-review"
   },
+  "airunner": {
+    "cluster": "power-local-llm",
+    "urlSlug": "airunner-review",
+    "url": "/power-local-llm/airunner-review"
+  },
+  "orcah-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "orcah-studio-review",
+    "url": "/power-local-llm/orcah-studio-review"
+  },
   "affine": {
     "cluster": "power-local-llm",
     "urlSlug": "affine-review",
@@ -2123,6 +2143,16 @@
     "cluster": "power-local-llm",
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
+  },
+  "codepilot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "codepilot-review",
+    "url": "/power-local-llm/codepilot-review"
+  },
+  "row-bot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "row-bot-review",
+    "url": "/power-local-llm/row-bot-review"
   },
   "chat2db": {
     "cluster": "power-local-llm",
