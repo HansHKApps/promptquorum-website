@@ -1489,3 +1489,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/power-local-llm/perfect-memory-review,2299,3523,1431,207,62.2,9.0,0,81de98265,3cf8f8e85
 2026-12-22,batch3,/power-local-llm/pajdo-review,2576,3705,1362,233,52.9,9.0,0,7cd29941e,b39c90051
 2026-12-22,batch3,/prompt-engineering/prompt-engineering-for-developers-workflow,2286,2880,657,63,28.7,2.8,0,7cd29941e,9486f40e3
+2026-12-23,batch4,/power-local-llm/local-ai-image-generation-vs-cloud,4098,4909,1141,330,27.8,8.1,113,81ab84c12,b8c90a2e9
