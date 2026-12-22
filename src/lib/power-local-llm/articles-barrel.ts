@@ -99,6 +99,7 @@ import { article as a_grist_review } from './articles/grist-review'
 import { article as a_silverbullet_review } from './articles/silverbullet-review'
 import { article as a_netron_review } from './articles/netron-review'
 import { article as a_turnstone_review } from './articles/turnstone-review'
+import { article as a_lekh_ai_review } from './articles/lekh-ai-review'
 import { article as a_docmost_review } from './articles/docmost-review'
 import { article as a_localdive_review } from './articles/localdive-review'
 import { article as a_dux_review } from './articles/dux-review'
@@ -981,6 +982,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'silverbullet-review': a_silverbullet_review,
   'netron-review': a_netron_review,
   'turnstone-review': a_turnstone_review,
+  'lekh-ai-review': a_lekh_ai_review,
   'docmost-review': a_docmost_review,
   'localdive-review': a_localdive_review,
   'dux-review': a_dux_review,

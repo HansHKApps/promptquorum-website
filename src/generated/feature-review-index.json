@@ -2174,6 +2174,11 @@
     "urlSlug": "turnstone-review",
     "url": "/power-local-llm/turnstone-review"
   },
+  "lekh-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lekh-ai-review",
+    "url": "/power-local-llm/lekh-ai-review"
+  },
   "docmost": {
     "cluster": "power-local-llm",
     "urlSlug": "docmost-review",

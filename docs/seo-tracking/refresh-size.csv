@@ -1447,4 +1447,5 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,founder-2026-12-22,/power-local-llm/vow-ask-your-files-review,1429,1664,243,8,17.0,0.6,,d9960dabc,f32f956ad
 2026-12-22,batch3,/prompt-bites/is-deepseek-gdpr-safe,1796,2774,1921,943,107.0,52.5,1,0dda8c927,ae67d297d
 2026-12-22,batch3,/power-local-llm/sablate-review,3043,3827,1004,220,33.0,7.2,2,bcf45ee83,3e9ac0665
+2026-12-22,batch3,/prompt-bites/speculative-decoding-explained,1409,3641,2397,165,170.1,11.7,1,753edf16a,75ca75c4f
 2026-12-22,batch3,/prompt-bites/ollama-vs-vllm-vs-tgi,1592,2527,1003,68,63.0,4.3,1,14da26455,589db5ca7

@@ -472,6 +472,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'silverbullet-review': 'silverbullet-review',
   'netron-review': 'netron-review',
   'turnstone-review': 'turnstone-review',
+  'lekh-ai-review': 'lekh-ai-review',
   'docmost-review': 'docmost-review',
   'localdive-review': 'localdive-review',
   'dux-review': 'dux-review',
