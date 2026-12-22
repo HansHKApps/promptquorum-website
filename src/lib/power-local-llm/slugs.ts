@@ -469,6 +469,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'orcah-studio-review': 'orcah-studio-review',
   'affine-review': 'affine-review',
   'grist-review': 'grist-review',
+  'chainner-review': 'chainner-review',
   '5ire-review': '5ire-review',
   'short-video-factory-review': 'short-video-factory-review',
   'kangaroo-review': 'kangaroo-review',

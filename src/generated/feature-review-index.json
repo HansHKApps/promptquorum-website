@@ -2159,6 +2159,11 @@
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
   },
+  "chainner": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chainner-review",
+    "url": "/power-local-llm/chainner-review"
+  },
   "5ire": {
     "cluster": "power-local-llm",
     "urlSlug": "5ire-review",

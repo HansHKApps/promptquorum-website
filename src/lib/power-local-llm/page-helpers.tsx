@@ -1452,6 +1452,7 @@ const HUB_THEMES: Array<{
       'krita-ai-diffusion-review',
       'open-generative-ai-review',
       'real-esrgan-ai-image-upscaler-review',
+      'chainner-review',
       'stable-diffusion-review',
       'stableswarmui-review',
       'animatediff-video-generation-guide',
