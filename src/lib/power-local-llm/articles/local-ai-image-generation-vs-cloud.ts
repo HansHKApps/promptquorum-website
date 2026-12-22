@@ -3069,9 +3069,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-08-21',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-05-20',
-    last_full_refresh: '2026-11-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
+    last_full_refresh: '2026-12-23',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/local-ai-image-generation-vs-cloud-hero-zh.webp',
@@ -3080,7 +3080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '开源图像模型现已能在消费级GPU上流畅运行——FLUX、Stable Diffusion 3.5和Qwen-Image可在本地生成图像,无需订阅,也没有单张图片的费用。云端服务则用这种自建流程换来基于浏览器的工作方式,附带商用安全保证,且不需要任何硬件。本指南比较几大主流本地模型系列的许可条款、显存需求和实际应用场景,并介绍两款值得付费的云端服务——包括大多数对比文章都会忽略的许可细则和定价信息。',
     metaDescription:
-      'FLUX、SD 3.5和Qwen-Image可在自己的GPU上免费运行，也可用Adobe Firefly和getimg.ai云端方案。对比显存、许可与细则条款及适用场景。',
+      'FLUX、SD 3.5、Qwen-Image和Z-Image Turbo可在自己的GPU上运行，也可用Adobe Firefly和getimg.ai等云端方案。对比显存、许可与价格。',
     twitterDescription:
       '2026本地AI图像生成:对比FLUX、SD 3.5、Qwen-Image的许可、显存和质量——以及何时Adobe Firefly这类云端服务才是更好的选择。',
     audience:
@@ -3110,10 +3110,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'FLUX.2 klein 4B',
       'FLUX 3 Image Klein',
       'Qwen-Image-2512',
+      'Z-Image Turbo',
+      'Qwen-Image-2.1',
     ],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'RTX 3060', 'RTX 3090', 'RTX 4090'],
     leadAnswerBlock:
-      '**对大多数拥有8GB以上显存GPU的用户来说,Qwen-Image是不错的本地入门选择**——Apache 2.0协议,没有营收上限,没有地区限制,而且图内文字渲染能力出色。**FLUX.1 schnell速度最快、体积最轻(同样是Apache 2.0协议),而FLUX.1/2 dev和Kontext商用该模型需要Black Forest Labs的付费许可**——开放权重不代表这些版本可以免费商用。**Stable Diffusion 3.5拥有最深厚的LoRA和风格生态,但免费商用的年营收上限为100万美元。**如果你没有GPU,或者客户工作需要商用安全的训练数据保证,Adobe Firefly这类云端服务是更实际的选择。',
+      '**Qwen-Image和FLUX.1 schnell(均为Apache 2.0)适合作为8GB以上显存GPU的起点;FLUX dev、年营收超过100万美元的SD 3.5以及Qwen-Image-2.1,据PromptQuorum于2026年12月23日读取的许可,对商用有限制。没有GPU时,可选Adobe Firefly等云端服务。**',
     quickAnswerTop: {
       zh: {
         question: '我应该在本地生成AI图像,还是使用云端服务?',
@@ -3123,10 +3125,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '显存低于8GB → 云端服务是更实际的选择,不过图像所需的硬件远低于视频。',
           '8GB显存 → FLUX.1 schnell、Stable Diffusion 3.5、SDXL或Qwen-Image(GGUF量化版)——本地方案的大部分菜单已经能跑。',
           '12–16GB显存 → FLUX.1 dev和Kontext(非商用许可)、更高精度的Qwen-Image。',
-          '商用营收超过100万美元 → 选择前请先查看FLUX dev/Kontext的非商用许可和SD 3.5的100万美元上限;Qwen-Image和FLUX schnell没有此类限制。',
+          '商用营收超过100万美元 → 选择前请先查看FLUX dev/Kontext的非商用许可和SD 3.5的100万美元上限;Qwen-Image和FLUX schnell的Apache 2.0文本未设营收上限,但Qwen-Image-2.1仅限研究或评估用途。',
           '需要图像内可读文字 → 本地可先试Qwen-Image;其开发方称文字渲染能力较强。',
         ],
-        updatedDate: '2026-08-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -3140,10 +3142,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '新近发布', anchor: '#newer-releases' },
       { label: '硬件门槛', anchor: '#hardware-gate' },
       { label: 'DIY的真相:"免费"需要你付出什么', anchor: '#diy-reality' },
+      { label: 'ComfyUI与另外五种界面', anchor: '#interfaces' },
       { label: 'AI图像真正擅长做什么', anchor: '#use-cases' },
       { label: '云端方案:两款值得考虑的服务', anchor: '#cloud-door' },
       { label: 'Adobe Firefly', anchor: '#adobe-firefly' },
       { label: 'getimg.ai', anchor: '#getimg-ai' },
+      { label: '与订阅相比的回本周期', anchor: '#volume-cost' },
       { label: '云端还是本地:哪扇门属于你', anchor: '#decision-guide' },
       { label: '实际效果演示', anchor: '#video-roundup' },
       { label: '常见问题', anchor: '#faq' },
@@ -3156,19 +3160,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Qwen-Image是采用宽松的Apache 2.0协议、文字渲染出色的顶级本地图像模型。**没有营收上限,没有地区限制——同时是图像内可读、拼写正确文字渲染方面的有力本地选择。',
-          '**FLUX的许可因版本而异。**FLUX.1 schnell采用Apache 2.0协议(商用不受限制);FLUX.1/2 dev和Kontext采用Black Forest Labs的非商用许可——商用模型本身需要付费许可,而FLUX.1 [dev]的许可文本在满足条件时允许商用生成的输出内容。',
+          '**Qwen-Image是采用宽松的Apache 2.0协议、文字渲染出色的顶级本地图像模型。**Apache 2.0文本未设营收上限。2026年9月的Qwen-Image-2.1则不同:其许可(2026年12月23日读取)仅允许非商业使用。',
+          '**FLUX的许可因版本而异。**FLUX.1 schnell采用Apache 2.0协议(在该许可条件范围内允许商用);FLUX.1/2 dev和Kontext采用Black Forest Labs的非商用许可——商用模型本身需要付费许可,而FLUX.1 [dev]的许可文本在满足条件时允许商用生成的输出内容。',
           '**Stable Diffusion 3.5拥有最深厚的本地生态**(LoRA、ControlNet、教程),但其社区许可将免费商用的年营收上限设为100万美元。',
           '**8GB显存可覆盖本地方案的大部分菜单。**图像所需的硬件远低于视频——一块在视频生成上吃力的GPU,跑大多数图像模型完全没问题。',
           '**PromptQuorum与本文提到的任何服务都没有联盟推广关系。**所有链接均为不产生佣金的普通参考链接,与服务本身的优劣无关。',
-          '**隐私上没有免费的午餐。**Ideogram等部分免费版可能会公开图像(请查看当前条款);本地生成默认是私密的。',
+          '**隐私取决于所选方案。**Ideogram的方案页面(2026年12月23日读取)把私密生成列为付费Plus方案的功能;本地生成默认是私密的。',
         ],
       },
       marketContext: {
         id: 'market-context',
         title: '为什么2026年是本地图像认真崛起的一年',
         content:
-          '开放图像模型已经迎头赶上——在某些方面甚至反超。HiDream-O1是一款于2026年5月以MIT协议发布的80亿参数模型,在Artificial Analysis文生图竞技场中跻身顶尖开放权重模型之列,而体积仅为许多更大竞品的一小部分。阿里巴巴的Qwen-Image在图像内渲染可读文字方面表现出色。而编辑类模型——Qwen-Image-Edit、FLUX Kontext——现在可以根据一句纯文本指令,在本地免费修改现有照片中的物体、背景和文字。\n\n云端这边也有自己的2026年故事:市场向少数几家实力玩家集中,入门价格降到每月$8-10区间,商用安全的训练数据成为面向企业用户的真实差异化优势。两条路都很不错。问题在于哪条路适合你——而且和视频不同,图像的硬件门槛低到让本地方案对更多人来说都切实可行。',
+          '开放图像模型已经迎头赶上——在某些方面甚至反超。HiDream-O1是一款于2026年5月以MIT协议发布的80亿参数模型,在Artificial Analysis文生图竞技场中跻身顶尖开放权重模型之列,而体积仅为许多更大竞品的一小部分。阿里巴巴的Qwen-Image在图像内渲染可读文字方面表现出色。而编辑类模型——Qwen-Image-Edit、FLUX Kontext——现在可以根据一句纯文本指令,在本地免费修改现有照片中的物体、背景和文字。\n\n云端这边也有自己的2026年故事:市场向少数几家实力玩家集中,付费入门方案约从每月$10起(Adobe Firefly标准档:2,000积分$9.99,2026年12月23日读取),商用安全的训练数据成为面向企业用户的真实差异化优势。两条路都很不错。问题在于哪条路适合你——而且和视频不同,图像的硬件门槛低到让本地方案对更多人来说都切实可行。',
       },
       localModels: {
         id: 'local-models',
@@ -3183,7 +3187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '系列': 'FLUX(Black Forest Labs)', '许可': '因版本而异——schnell为Apache 2.0,dev/Kontext未获付费许可则为非商用', '显存': '8GB(schnell)至24GB(FLUX.2 dev)', '突出特点': '写实度基准领先;Kontext在本地编辑方面领先' },
           { '系列': 'Stable Diffusion 3.5 + SDXL(Stability AI)', '许可': 'Stability社区许可——年营收100万美元以下免费', '显存': '8–12GB', '突出特点': '最深厚的本地LoRA/ControlNet生态' },
-          { '系列': 'Qwen-Image(阿里巴巴)', '许可': 'Apache 2.0——宽松', '显存': '8GB(GGUF)至24GB(全精度)', '突出特点': '图像内可读文字表现出色' },
+          { '系列': 'Qwen-Image(阿里巴巴)', '许可': 'Apache 2.0(Qwen-Image、-2512)', '显存': '8GB(GGUF)至24GB(全精度)', '突出特点': '图像内可读文字表现出色' },
         ],
         note:
           '请仅从下方链接的官方仓库下载这些模型——第三方"免费下载"网站可能会在模型中打包不明来源的内容。',
@@ -3192,7 +3196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'flux',
         title: 'FLUX(Black Forest Labs)——写实度基准,分层许可',
         content:
-          'FLUX系列是严肃本地图像创作的默认选择。FLUX.2 [dev](320亿参数)在写实度和高分辨率上领先,最多可结合10张参考图像,同时保持角色、产品和风格的一致性。FLUX.1 [schnell]仅需8GB显存,1–4步即可生成高质量图像。FLUX.1 Kontext是本地编辑现有图像的领先方案。\n\n**许可——请仔细阅读这部分:该系列的许可是分裂的。**FLUX.1 [schnell]采用Apache 2.0协议——不受限制,包含商用。FLUX.1/2 [dev]和Kontext采用Black Forest Labs的非商用许可——在商业产品或服务中使用模型本身需要向BFL购买付费许可。对于FLUX.1 [dev],许可文本(v1.1.1)另行规定:只要满足其条件(内容过滤或审核、在法律要求时标明AI生成),生成的输出内容可用于包括商用在内的任何目的。FLUX.2 [dev]和Kontext的许可请自行阅读。在这里,"开放权重"不等于"可以商用"。\n\n硬件需求:8GB(schnell)、12–16GB(dev/Kontext)、24GB(FLUX.2 dev,GGUF Q4)。',
+          'FLUX系列是严肃本地图像创作的默认选择。FLUX.2 [dev](320亿参数)在写实度和高分辨率上领先,最多可结合10张参考图像,同时保持角色、产品和风格的一致性。FLUX.1 [schnell]仅需8GB显存,1–4步即可生成高质量图像。FLUX.1 Kontext是本地编辑现有图像的领先方案。\n\n**许可——请仔细阅读这部分:该系列的许可是分裂的。**FLUX.1 [schnell]采用Apache 2.0协议,在其许可条件范围内允许商用。FLUX.1/2 [dev]和Kontext采用Black Forest Labs的非商用许可——在商业产品或服务中使用模型本身需要向BFL购买付费许可。对于FLUX.1 [dev],许可文本(v1.1.1)另行规定:只要满足其条件(内容过滤或审核、在法律要求时标明AI生成),生成的输出内容可用于包括商用在内的任何目的。FLUX.2 [dev]和Kontext的许可请自行阅读。在这里,"开放权重"不等于"可以商用"。\n\n硬件需求:8GB(schnell)、12–16GB(dev/Kontext)、24GB(FLUX.2 dev,GGUF Q4)。',
         affiliateLinks: [
           { url: 'https://huggingface.co/black-forest-labs/FLUX.1-schnell', productName: 'FLUX.1 schnell on Hugging Face', productCategory: 'image-model', label: 'FLUX.1 schnell on Hugging Face' },
           { url: 'https://huggingface.co/black-forest-labs/FLUX.2-dev', productName: 'FLUX.2 dev on Hugging Face', productCategory: 'image-model', label: 'FLUX.2 dev on Hugging Face' },
@@ -3211,8 +3215,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-image',
         title: 'Qwen-Image(阿里巴巴)——Apache 2.0协议,文字渲染出色',
         content:
-          '阿里巴巴于2025年8月以Apache 2.0协议开源了Qwen-Image(200亿参数)——没有营收门槛,没有非商用条款,没有地区限制的花招。它的专长是大多数模型仍然做不好的事:在图像中生成可读、拼写正确的多语言文字。海报、招牌、信息图、带标题的缩略图——都是它的强项。\n\n附加能力:Qwen-Image-Edit可对现有照片进行精确的、基于提示词的编辑——更改物体颜色、替换背景、修正文字——同时保留其余部分不变。\n\n硬件需求:8GB(GGUF量化版)至24GB(全精度)。许可:Apache 2.0——宽松;商用前仍请阅读许可文本。',
+          '阿里巴巴于2025年8月以Apache 2.0协议开源了Qwen-Image(200亿参数);该许可文本没有营收门槛,也没有非商用条款。它的专长是大多数模型仍然做不好的事:在图像中生成可读、拼写正确的多语言文字。海报、招牌、信息图、带标题的缩略图是其开发方强调的用途。\n\n附加能力:Qwen-Image-Edit可对现有照片进行精确的、基于提示词的编辑——更改物体颜色、替换背景、修正文字——同时保留其余部分不变。\n\n硬件需求:8GB(GGUF量化版)至24GB(全精度)。许可:Apache 2.0——宽松;商用前仍请阅读许可文本。\n\n**并非所有Qwen-Image版本都采用Apache 2.0。**2026年9月20日发布的Qwen-Image-2.1适用Qwen Research License Agreement。PromptQuorum于2026年12月23日读取了其LICENSE文件:它把“非商业”定义为仅限研究或评估目的,商用需另向许可方申请单独的许可。Hugging Face将Qwen-Image和Qwen-Image-2512标注为Apache 2.0。',
         affiliateLinks: [
+          { url: 'https://huggingface.co/Qwen/Qwen-Image-2.1', productName: 'Qwen-Image-2.1 on Hugging Face', productCategory: 'image-model', label: 'Qwen-Image-2.1 on Hugging Face' },
           { url: 'https://huggingface.co/Qwen/Qwen-Image', productName: 'Qwen-Image on Hugging Face', productCategory: 'image-model', label: 'Qwen-Image on Hugging Face' },
           { url: 'https://huggingface.co/Qwen/Qwen-Image-Edit', productName: 'Qwen-Image-Edit on Hugging Face', productCategory: 'image-model', label: 'Qwen-Image-Edit on Hugging Face' },
         ],
@@ -3221,16 +3226,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'one-to-watch',
         title: '值得关注:HiDream-O1',
         content:
-          'HiDream-O1(80亿参数)于2026年5月以MIT协议发布——比Apache 2.0更宽松——发布后不久便在Artificial Analysis文生图竞技场中跻身顶尖开放权重模型之列,与体积大它数倍的模型同台竞争。它还很年轻,生态尚不成熟,长期支持也未经验证(截至撰写本文时,这一排名来源单一——在将其视为定论前请自行核实)。但如果这一势头持续下去,这份榜单可能在一年内被改写。',
+          'HiDream-O1(80亿参数)于2026年5月以MIT协议发布——比Apache 2.0更宽松——发布后不久便在Artificial Analysis文生图竞技场中跻身顶尖开放权重模型之列,与体积大它数倍的模型同台竞争。它还很年轻,生态尚不成熟,长期支持也未经验证(该排名仅来自2026年12月23日读取的模型卡——请视为尚未证实)。但如果这一势头持续下去,这份榜单可能在一年内被改写。',
         affiliateLinks: [
           { url: 'https://huggingface.co/HiDream-ai/HiDream-O1-Image', productName: 'HiDream-O1 on Hugging Face', productCategory: 'image-model', label: 'HiDream-O1 on Hugging Face' },
         ],
       },
       newerReleases: {
         id: 'newer-releases',
-        title: '值得了解的新近发布(FLUX.2 [klein]、Qwen-Image-2512)',
-        content: '自本对比初版以来,又有三项发布。以下信息来自Hugging Face官方模型卡,属开发方报告。',
+        title: '值得了解的新近发布(Qwen-Image-2.1、Z-Image Turbo、FLUX.2 [klein])',
+        content: '自本对比初版以来,又有五项发布。以下信息来自PromptQuorum于2026年12月23日读取的Hugging Face官方模型卡和许可文件,属开发方报告。',
         items: [
+          '**Qwen-Image-2.1** — 据其许可文件,发布于2026年9月20日;其README称视觉生成部分为7B参数,最多支持10张参考图像。Qwen Research License Agreement把使用限定为研究或评估,并把商用指向单独的许可申请,因此原版Qwen-Image的Apache 2.0条件不适用于它。[模型卡](https://huggingface.co/Qwen/Qwen-Image-2.1)',
+          '**Z-Image Turbo** — Apache 2.0,6B参数;其模型卡提到8次函数评估、可放入16GB显存的消费级设备,以及中英双语文字渲染。[模型卡](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
           '**FLUX.2 [klein] 4B** — Apache 2.0,4B参数;Black Forest Labs称其约需13GB显存(RTX 3090/4070级别及以上),在合适的硬件上可在一秒内出图。[klein] 9B系列使用非商业许可。[模型卡](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B)',
           '**FLUX 3 Image Klein** — 5.6B开放权重,采用FLUX Kommunity License v1.0(非商业使用,以及年化总收入低于500万美元的合格用户可商业生成输出;其他用途需商业许可)。其模型卡报告测试环境(B200、1024×1024)下峰值GPU显存为25–31GB,因此不是8GB方案。[模型卡](https://huggingface.co/black-forest-labs/flux-3-image-klein)',
           '**Qwen-Image-2512** — 2025年12月的Qwen-Image更新:同为20B规模和Apache 2.0许可,据其模型卡,人物真实感、自然细节和文字渲染均有改进。[模型卡](https://huggingface.co/Qwen/Qwen-Image-2512)',
@@ -3242,7 +3249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hardware-gate',
         title: '硬件门槛(比你想象的低)',
         content: [
-          '如果我们的视频那篇文章把你吓退了,这张表会是个好消息:图像的工作负载要轻得多。一块二手RTX 3060 12GB(按eBay近期标价约$220–370)就能覆盖下表的前两档。相比之下,视频生成需要24GB才算舒适。',
+          '如果配套的视频那篇文章把你吓退了,这张表会是个好消息:图像的工作负载要轻得多。一块二手RTX 3060 12GB(按eBay近期标价约$220–370)就能覆盖下表的前两档。相比之下,视频生成需要24GB才算舒适。',
           '不确定自己的硬件处于哪一档?这些指南能帮你算清楚:[显存计算器](/zh/local-llms/vram-calculator-local-llm)提供每个模型的确切需求,[需要多少显存?](/zh/local-llms/how-much-vram-local-llm)提供各模型规模的对照图表,[本地AI最佳GPU](/zh/local-llms/best-gpus-for-local-llms)和[最佳预算GPU](/zh/local-llms/best-budget-gpus-local-llm)提供硬件选购建议,[GPU对比CPU对比Apple Silicon](/zh/local-llms/gpu-vs-cpu-vs-apple-silicon)提供平台对比。',
         ],
         columns: ['你的GPU', '可以运行什么'],
@@ -3252,19 +3259,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '你的GPU': '24GB以上显存', '可以运行什么': '全部模型,包括全质量的FLUX.2 dev' },
         ],
         note:
-          '截至2026年8月的大致硬件成本:一块二手RTX 3060 12GB在eBay标价(2026年11月20日查看,二手数据)约为$220–370。GPU价格会波动——购买前请核实最新价格,几个月后这一数字可能已不准确。',
+          '大致硬件成本:一块二手RTX 3060 12GB在eBay标价(2026年11月20日读取,二手数据)约为$220–370。2026年12月23日无法重新读取该eBay页面,因此数字来自上一次读取。GPU价格会波动——购买前请核实最新价格。',
       },
       diyReality: {
         id: 'diy-reality',
         title: 'DIY的真相:"免费"需要你付出什么',
         content:
-          '和视频那篇文章一样坦诚。本地图像生成意味着:\n\n**配置工作。**ComfyUI或类似界面、把模型文件放进正确的文件夹、偶尔出现的依赖报错。一个晚上,而不是一周——图像的配置远比视频简单——但仍然要占用你的一个晚上。\n\n**写提示词。**没有内置的提示词助手,没有风格预设,没有内容过滤(完全的自由——也是完全的责任)。提示词要你自己写。我们关于[系统提示词与用户提示词](/zh/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)和[本地模型提示词工程](/zh/local-llms/prompt-engineering-for-local-models)的指南涵盖了可以直接套用的基础知识。\n\n**后期处理。**放大、修脸、批量整理——都是你自己挑选的独立工具和节点。想要在30张图像中保持角色一致?那就是LoRA训练:可行,有文档,但算一个项目。',
+          '和配套的视频文章一样坦诚。本地图像生成意味着:\n\n**配置工作。**ComfyUI或类似界面、把模型文件放进正确的文件夹、偶尔出现的依赖报错。一个晚上,而不是一周——图像的配置远比视频简单——但仍然要占用你的一个晚上。较新的模型需要的不止一个文件:ComfyUI的Flux示例页面(2026年12月23日读取)把文本编码器(t5xxl和clip_l)放在models/text_encoders,VAE放在models/vae,模型放在models/diffusion_models,而且每个模型都需要匹配的工作流。社区检查点和LoRA有各自的许可,与基础模型的许可相互独立。\n\n**写提示词。**没有内置的提示词助手,没有风格预设,没有内容过滤(完全的自由——也是完全的责任)。提示词要你自己写。PromptQuorum关于[系统提示词与用户提示词](/zh/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)和[本地模型提示词工程](/zh/local-llms/prompt-engineering-for-local-models)的指南涵盖了可以直接套用的基础知识。\n\n**后期处理。**放大、修脸、批量整理——都是你自己挑选的独立工具和节点。想要在30张图像中保持角色一致?那就是LoRA训练:可行,有文档,但算一个项目。',
         promptExamples: [
           { label: '较弱的写法(一句话)', text: 'A cat' },
           { label: '结构化写法(图像模型真正需要的)', text: 'Studio portrait of a ginger cat in a tiny knitted scarf, soft window light from the left, shallow depth of field, 85mm lens look, warm autumn tones, high detail' },
         ],
         note:
           '主体、风格/媒介、光线、构图、氛围——五个要素,一句话搞定。这样组织提示词正是PromptQuorum自动完成的事情。',
+      },
+      interfaces: {
+        id: 'interfaces',
+        title: '本文以ComfyUI为默认界面,另有五种界面值得了解',
+        content:
+          '模型文件需要一个界面才能运行。PromptQuorum的目录涵盖以下六种;每种界面能加载的模型各不相同,下载模型前请先阅读该应用的官方文档。',
+        items: [
+          '[ComfyUI](/zh/power-local-llm/comfyui-review)——面向图像生成工作流的节点式界面(Windows、macOS、Linux)。',
+          '[Stable Diffusion WebUI Forge](/zh/power-local-llm/stable-diffusion-forge-review)——Stable Diffusion WebUI的优化分支,目标是更快的推理和更低的显存占用。',
+          '[Fooocus](/zh/power-local-llm/fooocus-review)——简化的Stable Diffusion界面;其README(2026年12月23日读取)将项目状态标为“Limited Long-Term Support (LTS) with Bug Fixes Only”。',
+          '[InvokeAI](/zh/power-local-llm/invokeai-review)——适用于Windows、Linux和macOS的图像生成界面,采用Apache 2.0。',
+          '[Draw Things](/zh/power-local-llm/draw-things-review)——macOS和iOS上的本地图像生成(闭源)。',
+          '[DiffusionBee](/zh/power-local-llm/diffusionbee-review)——面向本地Stable Diffusion的一键打包Mac应用。',
+        ],
       },
       useCases: {
         id: 'use-cases',
@@ -3276,13 +3297,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cloud-door',
         title: '云端方案:两款值得考虑的服务',
         content:
-          '我们选择Adobe Firefly和getimg.ai,是因为它们真正覆盖了云端最常见的两种需求:最高的商用安全性,以及从本地到云端最简单的过渡桥梁。Midjourney和ChatGPT在图像生成方面同样被广泛使用,但都不像这两款服务那样直接契合上述两种具体需求——就本次对比而言,Firefly和getimg.ai是更有用的选择,而非默认推荐。',
+          'PromptQuorum选择Adobe Firefly和getimg.ai,是因为它们真正覆盖了云端最常见的两种需求:最高的商用安全性,以及从本地到云端最简单的过渡桥梁。Midjourney和ChatGPT在图像生成方面同样被广泛使用,但都不像这两款服务那样直接契合上述两种具体需求——就本次对比而言,Firefly和getimg.ai是更有用的选择,而非默认推荐。',
       },
       adobeFirefly: {
         id: 'adobe-firefly',
         title: 'Adobe Firefly——商用安全之选',
         content:
-          'Firefly基于Adobe Stock和公开授权内容训练——据Adobe称,这旨在降低商业用户的版权风险——并且直接与Photoshop及Creative Cloud其余产品集成。如果你关心客户工作或品牌安全,这就是你的云端方案。付费前可先用免费试用测试;付费方案从每月$9.99起,提供2,000个生成积分(标准档)。适合对象:专业人士、代理机构,以及任何客户会问"这在法律上安全吗?"的人。',
+          'Firefly基于Adobe Stock和公开授权内容训练——据Adobe称,这旨在降低商业用户的版权风险——并且直接与Photoshop及Creative Cloud其余产品集成。如果你关心客户工作或品牌安全,这就是你的云端方案。Adobe的方案页面(2026年12月23日读取)列有每日生成次数有限的Free方案;标准档每月$9.99,含2,000个生成积分,Pro档$19.99含4,000积分,Pro Plus档$49.99含10,000积分(美国价格,Adobe按国家显示价格)。适合对象:专业人士、代理机构,以及任何客户会问"这在法律上安全吗?"的人。',
         blockquote:
           '**想尝试商用安全的云端方案?**如果你没有GPU,或者不想管理本地模型,可以在投入本地配置之前先试试Adobe Firefly。[试用Adobe Firefly →](https://firefly.adobe.com/)',
         affiliateLinks: [
@@ -3293,12 +3314,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'getimg-ai',
         title: 'getimg.ai——本地模型的云端版本',
         content:
-          '这是大多数对比文章都忽略的转折点:getimg.ai运行的正是你本可以在本地安装的那些开放模型——FLUX及其他,一个界面内20多个模型——只不过用的是他们的GPU,而不是你的。无需配置,无需计算显存,每个方案都包含商用权利。如果本地方案吸引你,但你的硬件说不行,这就是那座桥梁。自2026年初起定价为纯付费制(免费版已下线)——入门档年付每月$8起(月付为每月$10),提供3,000积分;更高档位随之扩展。适合对象:对本地方案感兴趣但没有GPU的用户,以及任何想要开放模型多样性又不想学ComfyUI的人。\n\n(荣誉提及:Ideogram——图像内文字生成方面的云端领先者,提供有限的免费版(图像可能公开,请查看其当前条款),付费方案约从每月$20起。)',
+          '这是大多数对比文章都忽略的转折点:getimg.ai运行的正是你本可以在本地安装的那些开放模型——FLUX及其他,一个界面内20多个模型——只不过用的是他们的GPU,而不是你的。无需配置,无需计算显存,每个方案都包含商用权利。如果本地方案吸引你,但你的硬件说不行,这就是那座桥梁。其价格页面(2026年12月23日通过德国IP地址读取)未列出免费方案,入门档Entry为每月€16、8,000积分(Core €38含19,000,Plus €85含42,500,Ultra €210含107,500),月付含税;年付标示便宜29%,各国价格可能不同。适合对象:对本地方案感兴趣但没有GPU的用户,以及任何想要开放模型多样性又不想学ComfyUI的人。\n\n(荣誉提及:Ideogram,一款面向图像内文字的云端服务。其方案页面(2026年12月23日读取)称新账户在购买积分或订阅前只能浏览;Plus每月$20(年付每月$16),含2,400积分,并包含私密生成。)',
         blockquote:
           '**想用本地模型又不想自己买GPU?**getimg.ai让你通过云端访问FLUX等开放模型,无需安装ComfyUI,也没有显存要求。[试用getimg.ai →](https://getimg.ai/)',
         affiliateLinks: [
           { url: 'https://getimg.ai/', productName: 'getimg.ai', productCategory: 'cloud-image-service', label: 'getimg.ai' },
         ],
+      },
+      volumeCost: {
+        id: 'volume-cost',
+        title: '与订阅相比,回本周期约为11到37个月',
+        content:
+          '回本周期取决于你已有的设备。PromptQuorum按上文价格的计算:一块二手RTX 3060 12GB约$220–370(eBay标价,2026年11月20日读取),相当于约22–37个月的Adobe Firefly标准档(每月$9.99),或约11–19个月的Ideogram Plus(每月$20)。该计算不含电费、电脑其余部分以及你的配置时间,并假设订阅的每月积分足以覆盖你的用量:Adobe标示标准档为2,000积分,getimg.ai标示每月€16的Entry为8,000积分。每张图像消耗的积分因模型而异,比较前请先数一数自己的出图量。',
       },
       decisionGuide: {
         id: 'decision-guide',
@@ -3307,7 +3334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '简版结论,对应到常见情况:',
         columns: ['你的情况', '建议'],
         rows: [
-          { '你的情况': '没有GPU,或显存低于8GB', '建议': '云端:getimg.ai(开放模型,无需配置)或先用Adobe Firefly免费试用测试' },
+          { '你的情况': '没有GPU,或显存低于8GB', '建议': '云端:getimg.ai(开放模型,无需配置)或先用Adobe Firefly的Free方案测试' },
           { '你的情况': '偶尔需要图像,完全不想配置', '建议': '云端:Adobe Firefly(最简单)或getimg.ai(模型选择最多)' },
           { '你的情况': '图像内文字(海报、缩略图)', '建议': '本地:Qwen-Image' },
           { '你的情况': '大规模商用产品', '建议': '本地:Qwen-Image或FLUX schnell(Apache 2.0)——请先查看SD 3.5的100万美元上限和FLUX dev的非商用条款' },
@@ -3317,7 +3344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '你的情况': '在大量图像中保持一致的角色/风格', '建议': '本地配合LoRA(SD 3.5/SDXL生态)' },
         ],
         blockquote:
-          '**没有GPU?从云端开始。**如果仍拿不定主意,可以先试用Firefly的免费版,或用getimg.ai体验开放模型,不必先买硬件。[试用Adobe Firefly →](https://firefly.adobe.com/) · [试用getimg.ai →](https://getimg.ai/)',
+          '**没有GPU?从云端开始。**如果仍拿不定主意,可以先试用Firefly的Free方案,或用getimg.ai体验开放模型,不必先买硬件。[试用Adobe Firefly →](https://firefly.adobe.com/) · [试用getimg.ai →](https://getimg.ai/)',
       },
       videoRoundup: {
         id: 'video-roundup',
@@ -3337,15 +3364,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '8GB显存能生成AI图像吗?',
-            a: '可以——而且相当流畅。FLUX.1 schnell、SD 3.5、SDXL以及量化版Qwen-Image都能在8GB上运行。图像远比视频轻量;这是与我们视频对比文章最大的区别。',
+            a: '可以——而且相当流畅。FLUX.1 schnell、SD 3.5、SDXL以及量化版Qwen-Image都能在8GB上运行。图像远比视频轻量;这是与PromptQuorum视频对比文章最大的区别。',
           },
           {
             q: '哪些本地图像模型真正可以免费商用?',
             a: 'Qwen-Image和FLUX.1 schnell(均为Apache 2.0协议),以及HiDream-O1(MIT协议)。SD 3.5仅在年营收低于100万美元时可免费商用。FLUX dev/Kontext权重在未获得Black Forest Labs付费许可的情况下为非商用。',
           },
           {
+            q: 'Qwen-Image-2.1可以商用吗?',
+            a: '按PromptQuorum于2026年12月23日读取的许可,不可以:Qwen Research License Agreement把“非商业”定义为仅限研究或评估目的,商用需要许可方的单独商业许可。Hugging Face将此前的Qwen-Image和Qwen-Image-2512标注为Apache 2.0。',
+          },
+          {
             q: '哪些云端图像工具提供免费版?',
-            a: 'Adobe Firefly提供免费试用(具体积分额度会变动——请到firefly.adobe.com查看当前数字)。Ideogram提供有限的免费版;图像是否公开请查看其当前条款。getimg.ai已于2026年初下线免费版——现为纯付费制,年付起价为每月$8。',
+            a: 'Adobe的方案页面(2026年12月23日读取)列有每日生成次数有限的Free方案。Ideogram的文档称,新账户在购买积分或订阅前只能浏览。getimg.ai的价格页面(同日读取)未列出免费方案;付费方案起价为每月€16(通过德国IP地址读取,各国价格可能不同)。',
           },
           {
             q: 'AI模型能在图像中生成可读文字吗?',
@@ -3353,7 +3384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '我在云端生成的图像是私密的吗?',
-            a: '取决于所用服务。部分免费版(包括Ideogram)默认可能会公开生成结果。在生成任何敏感内容前,请查看各服务当前的隐私条款——本地生成默认是私密的,因为没有任何内容离开你的设备。',
+            a: '取决于所用服务和方案。Ideogram的方案页面(2026年12月23日读取)把私密生成列为付费Plus方案的功能。在生成任何敏感内容前,请查看各服务当前的隐私条款——本地生成默认是私密的,因为没有任何内容离开你的设备。',
           },
           {
             q: '我能用这些工具编辑自己的照片吗?',
@@ -3365,7 +3396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '小企业该选本地还是云端?',
-            a: '如果你每月生成图像不到约200张且没有GPU:选云端——在意法律安全就选Adobe Firefly,想要模型多样性就选getimg.ai。超过这个量,或客户保密性很重要时,二手GPU加上Qwen-Image值得考虑;请按你自己的生成量比较总成本。',
+            a: '这取决于你的用量和已有的GPU。举例来说,一块二手RTX 3060 12GB约$220–370(eBay标价,2026年11月20日读取),不计电费和电脑其余部分,相当于约22–37个月的Adobe Firefly标准档(每月$9.99),或11–19个月的Ideogram Plus(每月$20)。没有GPU且只是偶尔使用:选云端——在意法律安全就选Adobe Firefly,想要模型多样性就选getimg.ai。用量很大,或客户保密性很重要时,二手GPU加上Qwen-Image值得考虑。',
           },
         ],
       },
@@ -3386,14 +3417,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Qwen-Image on Hugging Face](https://huggingface.co/Qwen/Qwen-Image)——官方模型卡及Apache 2.0许可协议。',
           '[Qwen-Image-Edit on Hugging Face](https://huggingface.co/Qwen/Qwen-Image-Edit)——官方模型卡。',
           '[HiDream-O1 on Hugging Face](https://huggingface.co/HiDream-ai/HiDream-O1-Image)——官方模型卡及MIT许可协议。',
-          '[Adobe Firefly](https://firefly.adobe.com/)——官方产品及定价页面。',
-          '[getimg.ai pricing](https://getimg.ai/pricing)——官方方案及定价详情。',
+          '[Adobe Firefly](https://firefly.adobe.com/)——官方产品页面。',
+          '[getimg.ai pricing](https://getimg.ai/pricing)——官方方案及定价详情,2026年12月23日读取(欧元价格对应德国IP地址)。',
           '[Hugging Face上的FLUX.2 [klein] 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) — 官方模型卡和Apache 2.0许可。',
           '[Hugging Face上的FLUX 3 Image Klein](https://huggingface.co/black-forest-labs/flux-3-image-klein) — 官方模型卡和FLUX Kommunity License条款。',
           '[Hugging Face上的Qwen-Image-2512](https://huggingface.co/Qwen/Qwen-Image-2512) — 官方模型卡。',
-          '[Adobe Firefly方案](https://www.adobe.com/products/firefly/plans.html) — 方案名称、价格和Free版。',
-          '[Ideogram文档](https://docs.ideogram.ai/) — 免费与付费方案概览。',
-          '[eBay:二手RTX 3060 12GB](https://www.ebay.com/shop/rtx-3060-12gb) — 2026年11月20日查看的标价(二手数据)。',
+          '[Adobe Firefly方案](https://www.adobe.com/products/firefly/plans.html) — 方案名称、价格和Free版,2026年12月23日读取。',
+          '[Ideogram文档](https://docs.ideogram.ai/) — Plans and Credits页面,2026年12月23日读取。',
+          '[Hugging Face上的Qwen-Image-2.1 LICENSE](https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE) — Qwen Research License Agreement,2026年12月23日读取。',
+          '[Hugging Face上的Z-Image-Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) — 官方模型卡和Apache 2.0许可,2026年12月23日读取。',
+          '[ComfyUI Flux示例](https://comfyanonymous.github.io/ComfyUI_examples/flux/) — 文本编码器、VAE和模型的文件名与文件夹,2026年12月23日读取。',
+          '[GitHub上的Fooocus](https://github.com/lllyasviel/Fooocus) — README中的项目状态,2026年12月23日读取。',
+          '[eBay:二手RTX 3060 12GB](https://www.ebay.com/shop/rtx-3060-12gb) — 2026年11月20日读取的标价(二手数据)。',
         ],
       },
       relatedReading: {
