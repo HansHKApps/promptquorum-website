@@ -1,0 +1,2332 @@
+
+## 2026-12-22 (vs origin/main)
+- DeepSeek GDPR compliance: the API stores data in China with no EU adequacy decision, and Italy and Berlin acted. Local weights avoid the transfer.
+- PromptQuorum rates the DeepSeek API among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores data in China, and the EU has no adequacy decision for China. Local open-weight DeepSeek models send no prompts to DeepSeek and carry a different, much lower transfer
+- DeepSeek API: per its privacy policy (10 Feb 2026), data is stored in China; no EU adequacy decision for China
+- Italy\'s Garante limited processing on 30 Jan 2025; Berlin\'s commissioner reported the app on 27 Jun 2025, and Apple and Google declined to block it, per her 2025 report
+- Local weights: R1 and V4 are MIT, V3 and Coder V2 have their own licence; no prompts go to DeepSeek
+- Ist DeepSeek DSGVO-sicher?
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, V3 et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、V3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, V3 y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- According to its privacy policy (version of 10 February 2026), DeepSeek\'s services store personal data in China; the EU has no adequacy decision for China, so API calls are third-country transfers
+- Standard Contractual Clauses are one possible transfer tool, but a Transfer Impact Assessment for China is hard to pass for sensitive data; the Berlin commissioner stated in 2025 that DeepSeek did not convincingly show equivalent protection
+- Open-weight DeepSeek models run on your own hardware are a different case from the hosted app and API: R1 and V4 weights are MIT, while V3 and Coder V2 weights use the DeepSeek Model License
+- PromptQuorum recommends not sending personal data to the DeepSeek API until your data protection officer or lawyer has approved it; local weights or an EU-hosted option are the lower-risk routes
+- <strong>Three factors compound for the DeepSeek API. First: according to DeepSeek\'s privacy policy (version of 10 February 2026), the operator Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collects, processes and stores personal data in the People\'s Republic of China, so each API call from t
+- Standard Contractual Clauses (SCCs) are one transfer tool under Article 46 GDPR. After Schrems II, the exporter must also assess in a Transfer Impact Assessment (TIA) whether the destination country\'s law lets the clauses protect the data in practice. The EDPB\'s Recommendations 01/2020 (version 2.
+- This applies to any personal data in prompts: HR records, customer information, medical notes, legal correspondence. If prompts contain such data, sending them to the DeepSeek API creates regulatory exposure that SCCs alone may not resolve. Prompts without personal data, such as public text, raise a
+- What regulators have published: the Berlin Data Protection Commissioner stated on 27 June 2025 that DeepSeek had not convincingly shown that German users\' data in China is protected at a level equivalent to the EU\'s ([press release, German](https://www.datenschutz-berlin.de/pressemitteilung/berlin
+- According to its privacy policy, DeepSeek stores personal data in China, and the EU has no adequacy decision for China, so the DeepSeek API is among the highest GDPR risks for LLM use in PromptQuorum\'s assessment.
+- Sending personal data to the DeepSeek API means sending it to China, and Chinese law can require companies to cooperate with the state. A contract may not hold up against that, so an EU organisation has to assess the risk itself before using the API.
+- <strong>DeepSeek\'s open-weight models are a separate product from its hosted website, app and API. The R1 and V4 weights are published under the MIT licence; the original V3 and Coder V2 weights use the DeepSeek Model License (some V3 releases are MIT; check each model card). Run on your own hardwa
+- Size matters. The full DeepSeek-R1 has 671 billion parameters and its Ollama download is 404 GB; the V4-Pro model card lists 1.6 trillion parameters. Both need data-centre hardware. The small Ollama tags are different models: according to the Ollama library page (retrieved 22 December 2026), deepsee
+- One open question remains for local DeepSeek: training data. As far as we found, DeepSeek has not published a full description of the data used to train these models. For high-assurance environments (healthcare, legal, government) that may matter even for a local deployment. Qwen and Llama model car
+- This page is general information based on publicly documented sources (such as the [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version of 10 February 2026, and the regulator publications linked here, consulted on 22 December 2026), not legal advic
+- Data stored in China per policy; no adequacy decision
+- Needs DPO or legal sign-off first
+- DeepSeek local (open weights)
+- No transfer to DeepSeek; licence per model card
+- Acceptable; training data not fully published
+- No transfer to Alibaba; licence per model card
+- Suitable for data-sensitive use
+- US provider; EU region lowers, not removes, risk
+- DPA and transfer basis needed; prefer EU region
+- Which ways of using DeepSeek send data to China?
+- DeepSeek\'s website, app and API are hosted services run by DeepSeek, and its [privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) states that it stores personal data in the People\'s Republic of China. For planning purposes, PromptQuorum treats all three as transfe
+- Can I use the DeepSeek API with Standard Contractual Clauses for GDPR?
+- SCCs are one transfer tool under Article 46 GDPR. The DeepSeek privacy policy only says it will use appropriate safeguards where required; we found no published SCC or data processing agreement offer for EU customers (searched 22 December 2026), so ask DeepSeek in writing before relying on one. You 
+- No. DeepSeek-R1 is the open-weight model on Hugging Face under the MIT licence. The DeepSeek API ([api.deepseek.com](https://api.deepseek.com)) is a separate cloud service with servers in China. The GDPR transfer risk applies to the API, not to the weights. Running R1 locally with Ollama sends your 
+- What does DeepSeek\'s privacy policy say for EU users?
+- The [policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (last update 10 February 2026) names Hangzhou DeepSeek Artificial Intelligence Co., Ltd. as the data controller, states that personal data is stored in the People\'s Republic of China, and says data may be used to tra
+- Have EU data protection authorities acted against DeepSeek, and is it banned?
+- Italy\'s Garante ordered a limitation of processing of Italian users\' data by DeepSeek on 30 January 2025, with immediate effect, citing among other points the missing EU representative and the storage of data in China ([order, Italian](https://www.garanteprivacy.it/home/docweb/-/docweb-display/doc
+- Have authorities outside the EU acted on DeepSeek?
+- Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
+- What GDPR steps still apply if I run DeepSeek locally?
+- Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
+- DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- Laut Datenschutzerklärung (Stand 10. Februar 2026) speichern die DeepSeek-Dienste personenbezogene Daten in China; für China gibt es keinen EU-Angemessenheitsbeschluss, API-Aufrufe sind daher Drittlandübermittlungen
+- Standardvertragsklauseln sind ein mögliches Übermittlungsinstrument, doch eine Transferfolgenabschätzung für China ist bei sensiblen Daten schwer zu bestehen; die Berliner Beauftragte erklärte 2025, DeepSeek habe ein gleichwertiges Schutzniveau nicht überzeugend nachgewiesen
+- Open-Weight-Modelle von DeepSeek auf eigener Hardware sind etwas anderes als die gehostete App und API: R1- und V4-Gewichte stehen unter MIT, V3- und Coder-V2-Gewichte unter der DeepSeek Model License
+- PromptQuorum empfiehlt, personenbezogene Daten erst nach Freigabe durch Ihre Datenschutzbeauftragte bzw. Ihren Datenschutzbeauftragten oder Ihre Rechtsberatung an die DeepSeek-API zu senden; lokale Gewichte oder eine EU-gehostete Option sind die risikoärmeren Wege
+- <strong>Drei Faktoren wirken bei der DeepSeek-API zusammen. Erstens: Laut Datenschutzerklärung von DeepSeek (Stand 10. Februar 2026) erhebt, verarbeitet und speichert die Betreiberin Hangzhou DeepSeek Artificial Intelligence Co., Ltd. personenbezogene Daten in der Volksrepublik China, sodass jeder A
+- Standardvertragsklauseln (SCC) sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Nach Schrems II muss der Exporteur zusätzlich in einer Transferfolgenabschätzung (TFA) prüfen, ob das Recht des Ziellands den Schutz der Daten durch die Klauseln in der Praxis zulässt. Die EDSA-Empfehlungen 01/2020 (
+- Das gilt für alle personenbezogenen Daten in Prompts: Personalakten, Kundendaten, medizinische Notizen, Rechtskorrespondenz. Enthalten Prompts solche Daten, entsteht beim Senden an die DeepSeek-API ein regulatorisches Risiko, das SCC allein möglicherweise nicht beseitigen. Prompts ohne Personenbezug
+- Was Aufsichtsbehörden veröffentlicht haben: Die Berliner Beauftragte für Datenschutz erklärte am 27. Juni 2025, DeepSeek habe nicht überzeugend nachweisen können, dass Daten deutscher Nutzer:innen in China auf einem der EU gleichwertigen Niveau geschützt sind ([Pressemitteilung](https://www.datensch
+- Laut Datenschutzerklärung speichert DeepSeek personenbezogene Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss; die DeepSeek-API gehört daher nach Einschätzung von PromptQuorum zu den größten DSGVO-Risiken bei der LLM-Nutzung.
+- Wer personenbezogene Daten an die DeepSeek-API sendet, sendet sie nach China, und chinesisches Recht kann Unternehmen zur Zusammenarbeit mit dem Staat verpflichten. Ein Vertrag hält dem möglicherweise nicht stand, deshalb muss eine EU-Organisation das Risiko vor der Nutzung selbst bewerten.
+- <strong>Die Open-Weight-Modelle von DeepSeek sind ein eigenes Produkt neben der gehosteten Website, App und API. Die R1- und V4-Gewichte stehen unter der MIT-Lizenz; die ursprünglichen V3- und Coder-V2-Gewichte unter der DeepSeek Model License (einige V3-Versionen sind MIT; Modellkarte prüfen). Auf 
+- Die Größe ist entscheidend. Das vollständige DeepSeek-R1 hat 671 Milliarden Parameter, der Ollama-Download beträgt 404 GB; die Modellkarte von V4-Pro nennt 1,6 Billionen Parameter. Beides erfordert Rechenzentrums-Hardware. Die kleinen Ollama-Tags sind andere Modelle: Laut der Ollama-Bibliothek (gepr
+- Eine offene Frage bleibt bei lokalem DeepSeek: die Trainingsdaten. Soweit wir feststellen konnten, hat DeepSeek keine vollständige Beschreibung der Trainingsdaten veröffentlicht. In hochsicheren Umgebungen (Gesundheitswesen, Recht, Behörden) kann das auch bei lokalem Betrieb relevant sein. Die Model
+- Diese Seite bietet allgemeine Informationen auf Grundlage öffentlich dokumentierter Quellen (z. B. der [Datenschutzerklärung von DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), Stand 10. Februar 2026, und der hier verlinkten Veröffentlichungen von Aufsichtsbehörden, 
+- Laut Erklärung in China gespeichert; keine Angemessenheit
+- Erst DSB- oder Rechtsfreigabe einholen
+- DeepSeek lokal (Open Weights)
+- Kein Transfer an DeepSeek; Lizenz laut Modellkarte
+- Akzeptabel; Trainingsdaten nicht vollständig veröffentlicht
+- Kein Transfer an Alibaba; Lizenz laut Modellkarte
+- Für datensensible Nutzung geeignet
+- US-Anbieter; EU-Region senkt, beseitigt Risiko nicht
+- AVV und Transfergrundlage nötig; EU-Region bevorzugen
+- Welche Arten der DeepSeek-Nutzung senden Daten nach China?
+- Website, App und API von DeepSeek sind gehostete Dienste von DeepSeek, und die [Datenschutzerklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden. Zu Planungszwecken behandelt PromptQuorum all
+- SCC sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Die Datenschutzerklärung von DeepSeek sagt nur, dass bei Bedarf geeignete Garantien genutzt werden; ein veröffentlichtes SCC- oder Auftragsverarbeitungs-Angebot für EU-Kunden haben wir nicht gefunden (geprüft am 22. Dezember 2026). Fragen Sie 
+- Nein. DeepSeek-R1 ist das Open-Weight-Modell auf Hugging Face unter MIT-Lizenz. Die DeepSeek-API ([api.deepseek.com](https://api.deepseek.com)) ist ein separater Cloud-Dienst mit Servern in China. Das DSGVO-Transferrisiko betrifft die API, nicht die Gewichte. Wird R1 lokal mit Ollama ausgeführt, geh
+- Was steht in der Datenschutzerklärung von DeepSeek für EU-Nutzer?
+- Die [Erklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (letzte Aktualisierung 10. Februar 2026) nennt Hangzhou DeepSeek Artificial Intelligence Co., Ltd. als Verantwortliche, besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden, und dass Da
+- Sind EU-Datenschutzbehörden gegen DeepSeek vorgegangen, und ist DeepSeek verboten?
+- Die italienische Garante ordnete am 30. Januar 2025 mit sofortiger Wirkung eine Beschränkung der Verarbeitung der Daten italienischer Nutzer durch DeepSeek an und nannte unter anderem den fehlenden EU-Vertreter und die Speicherung der Daten in China ([Anordnung, italienisch](https://www.garantepriva
+- Haben Behörden außerhalb der EU gegen DeepSeek gehandelt?
+- Ja. Die japanische Datenschutzbehörde (Personal Information Protection Commission) veröffentlichte am 3. Februar 2025 (aktualisiert am 5. März 2025) einen Hinweis, wonach von DeepSeek erhobene Daten einschließlich personenbezogener Informationen auf Servern in China gespeichert werden und chinesisch
+- Welche DSGVO-Pflichten bleiben, wenn ich DeepSeek lokal betreibe?
+- Der Betrieb der Gewichte auf eigener Hardware beseitigt die Übermittlung an DeepSeek, nicht Ihre übrigen Pflichten. Betreibt ein Hosting- oder GPU-Miet-Anbieter das Modell für Sie, ist er Auftragsverarbeiter, und Art. 28 DSGVO verlangt einen Vertrag mit ihm. Eine Datenschutz-Folgenabschätzung kann n
+- Nach Einschätzung von PromptQuorum entsteht das geringste Transferrisiko bei jedem lokal betriebenen Open-Weight-Modell ohne externe API-Aufrufe (Qwen, Llama oder DeepSeek-Gewichte). Die Transparenz bei Trainingsdaten unterscheidet sich je Modell; vergleichen Sie die Modellkarten. Ein strukturiertes
+- DeepSeek est-il conforme au RGPD ? API vs local 2026
+- DeepSeek en entreprise et RGPD : l\'API stocke les données en Chine, sans adéquation ; l\'Italie et Berlin sont intervenues. Le local évite le transfert.
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, V3 et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- Selon sa politique de confidentialité (version du 10 février 2026), les services DeepSeek stockent les données personnelles en Chine ; l\'UE n\'a pas de décision d\'adéquation pour la Chine, donc les appels API sont des transferts vers un pays tiers
+- Les CCT sont un instrument de transfert possible, mais une évaluation d\'impact du transfert (EIT) pour la Chine est difficile à valider pour les données sensibles ; la commissaire de Berlin a indiqué en 2025 que DeepSeek n\'avait pas démontré de façon convaincante une protection équivalente
+- Les modèles open-weight DeepSeek exécutés sur votre matériel diffèrent de l\'application et de l\'API hébergées : les poids R1 et V4 sont sous licence MIT, ceux de V3 et Coder V2 sous la DeepSeek Model License
+- PromptQuorum recommande de ne pas envoyer de données personnelles à l\'API DeepSeek avant validation par votre délégué à la protection des données ou un juriste ; les poids locaux ou une option hébergée dans l\'UE sont les voies à moindre risque
+- <strong>Trois facteurs se cumulent pour l\'API DeepSeek. Premièrement : selon la politique de confidentialité de DeepSeek (version du 10 février 2026), l\'exploitant Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collecte, traite et stocke les données personnelles en République populaire de Chi
+- Les clauses contractuelles types (CCT) sont un instrument de transfert prévu à l\'article 46 du RGPD. Depuis Schrems II, l\'exportateur doit aussi évaluer, dans une évaluation d\'impact du transfert (EIT), si le droit du pays de destination permet aux clauses de protéger réellement les données. Les 
+- Cela vaut pour toutes les données personnelles contenues dans les prompts : dossiers RH, données clients, notes médicales, correspondance juridique. Si vos prompts en contiennent, leur envoi à l\'API DeepSeek crée une exposition réglementaire que les CCT seules peuvent ne pas résoudre. Des prompts s
+- Ce que les autorités ont publié : la commissaire de Berlin à la protection des données a déclaré le 27 juin 2025 que DeepSeek n\'avait pas démontré de façon convaincante que les données d\'utilisateurs allemands en Chine sont protégées à un niveau équivalent à celui de l\'UE ([communiqué, en alleman
+- Selon sa politique de confidentialité, DeepSeek stocke les données personnelles en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine ; l\'API DeepSeek figure donc, selon l\'évaluation de PromptQuorum, parmi les risques RGPD les plus élevés pour un LLM.
+- Envoyer des données personnelles à l\'API DeepSeek revient à les envoyer en Chine, et le droit chinois peut obliger les entreprises à coopérer avec l\'État. Un contrat peut ne pas y résister : une organisation de l\'UE doit donc évaluer elle-même le risque avant d\'utiliser l\'API.
+- <strong>Les modèles open-weight de DeepSeek sont un produit distinct de son site, de son application et de son API hébergés. Les poids R1 et V4 sont publiés sous licence MIT ; ceux de V3 (version d\'origine) et de Coder V2 sont sous la DeepSeek Model License (certaines versions de V3 sont sous MIT ;
+- La taille compte. DeepSeek-R1 complet compte 671 milliards de paramètres et son téléchargement Ollama pèse 404 Go ; la fiche modèle de V4-Pro indique 1,6 billion de paramètres. Les deux exigent du matériel de centre de données. Les petits tags Ollama sont d\'autres modèles : selon la bibliothèque Ol
+- Une question reste ouverte pour DeepSeek local : les données d\'entraînement. À notre connaissance, DeepSeek n\'a pas publié de description complète des données utilisées pour entraîner ces modèles. Pour les environnements à haute assurance (santé, juridique, administration), cela peut compter même 
+- Cette page fournit des informations générales fondées sur des sources publiques (par exemple la [politique de confidentialité de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version du 10 février 2026, et les publications d\'autorités liées ici, consultées le 22 d
+- DeepSeek appli / web / API
+- Stockage en Chine selon la politique ; pas d\'adéquation
+- Validation DPO ou juridique préalable
+- DeepSeek local (open weights)
+- Pas de transfert à DeepSeek ; licence selon la fiche
+- Acceptable ; données d\'entraînement non publiées en entier
+- Pas de transfert à Alibaba ; licence selon la fiche
+- Adapté aux usages sensibles
+- Fournisseur US ; région UE réduit le risque sans l\'éliminer
+- DPA et base de transfert requis ; région UE préférée
+- Quelles utilisations de DeepSeek envoient des données en Chine ?
+- Le site, l\'application et l\'API de DeepSeek sont des services hébergés exploités par DeepSeek, et sa [politique de confidentialité](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indique que les données personnelles sont stockées en République populaire de Chine. Pour la pla
+- Les CCT sont un instrument de transfert prévu à l\'article 46 du RGPD. La politique de DeepSeek dit seulement que des garanties appropriées seront utilisées lorsque c\'est requis ; nous n\'avons trouvé aucune offre publiée de CCT ni d\'accord de sous-traitance pour les clients de l\'UE (consulté le 
+- Non. DeepSeek-R1 est le modèle open-weight publié sur Hugging Face sous licence MIT. L\'API DeepSeek ([api.deepseek.com](https://api.deepseek.com)) est un service cloud distinct dont les serveurs sont en Chine. Le risque de transfert RGPD concerne l\'API, pas les poids. Exécuter R1 en local avec Oll
+- Que dit la politique de confidentialité de DeepSeek pour les utilisateurs de l\'UE ?
+- La [politique](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (dernière mise à jour le 10 février 2026) désigne Hangzhou DeepSeek Artificial Intelligence Co., Ltd. comme responsable du traitement, indique que les données personnelles sont stockées en République populaire de Ch
+- Qu\'est-ce que la PIPL et pourquoi est-ce important pour le RGPD ?
+- Des autorités de l\'UE ont-elles agi contre DeepSeek, et est-il interdit ?
+- Le Garante italien a ordonné le 30 janvier 2025, avec effet immédiat, une limitation du traitement des données des utilisateurs italiens par DeepSeek, en citant notamment l\'absence de représentant dans l\'UE et le stockage des données en Chine ([décision, en italien](https://www.garanteprivacy.it/h
+- Des autorités hors de l\'UE ont-elles agi contre DeepSeek ?
+- Oui. La Commission japonaise de protection des informations personnelles a publié le 3 février 2025 (mise à jour le 5 mars 2025) un avis indiquant que les données obtenues par DeepSeek, y compris des informations personnelles, sont stockées sur des serveurs en Chine et que le droit chinois s\'y appl
+- Quelles obligations RGPD restent si j\'exécute DeepSeek en local ?
+- Exécuter les poids sur votre propre matériel supprime le transfert vers DeepSeek, pas vos autres obligations. Si un hébergeur ou un loueur de GPU fait tourner le modèle pour vous, il est sous-traitant et l\'article 28 du RGPD exige un contrat avec lui. Une analyse d\'impact relative à la protection 
+- Selon l\'évaluation de PromptQuorum, le risque de transfert le plus faible vient de tout modèle open-weight exécuté en local sans appel API externe (poids Qwen, Llama ou DeepSeek). La transparence sur les données d\'entraînement varie selon le modèle : comparez les fiches modèles. Consultez la <a hr
+- DeepSeekのGDPR危険性｜APIとローカル比較
+- DeepSeek APIはデータを中国に保存し、EUの十分性認定がありません。イタリアとベルリンが措置を取りました。ローカル実行なら移転を避けられます。
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、V3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- プライバシーポリシー（2026年2月10日版）によれば、DeepSeekのサービスは個人データを中国に保存します。中国にはEUの十分性認定がないため、APIの呼び出しは第三国移転になります
+- SCCは移転手段の一つですが、中国についてのTIAは機微データでは通過が難しく、ベルリンの監督官は2025年に、DeepSeekが同等の保護水準を十分に示せなかったと述べました
+- 自社のハードウェアで動かすDeepSeekのオープンウェイトモデルは、ホスト型のアプリやAPIとは別物です。R1とV4の重みはMIT、V3とCoder V2の重みはDeepSeek Model Licenseです
+- PromptQuorumは、データ保護責任者または弁護士の承認を得るまで、個人データをDeepSeek APIに送らないことを推奨します。ローカル重みやEUホストの選択肢が低リスクの道です
+- <strong>DeepSeek APIでは3つの要因が重なります。第一：DeepSeekのプライバシーポリシー（2026年2月10日版）によれば、運営会社Hangzhou DeepSeek Artificial Intelligence Co., Ltd.は個人データを中華人民共和国内で収集・処理・保存するため、EUからのAPI呼び出しはすべてGDPR第5章（第44条以下）の第三国移転になります。第二：中国にはEUの十分性認定がありません（EU-USデータプライバシーフレームワークのある米国とは異なります）。第三：中国法は、PIPLに加えて特に国家情報法とデータセキュリティ法により、組織に国
+- 標準契約条項（SCC）はGDPR第46条の移転手段の一つです。Schrems II以降、輸出者は、移転先国の法律によって条項が実際にデータを保護できるかを、移転影響評価（TIA）で評価する必要もあります。EDPBの勧告01/2020（2021年6月18日、バージョン2.0）は、実質的に同等の保護を確保できる補完的措置がない場合、移転を避け、停止し、または終了しなければならないとしています。中国について機微データでTIAを通過できるかは疑問です。中国法上の開示義務が契約上の保護と衝突し得るためです。これはデータ保護責任者が評価すべき事項であり、当局の認定ではありません。
+- これはプロンプトに含まれるすべての個人データ（人事記録、顧客情報、医療メモ、法的書類）に当てはまります。そうしたデータをDeepSeek APIに送ると、SCCだけでは解消できない規制上のリスクが生じ得ます。公開テキストなど個人データを含まないプロンプトでは、GDPR上の問題は小さくなります。
+- 監督当局が公表した内容：ベルリンのデータ保護監督官は2025年6月27日、DeepSeekはドイツの利用者のデータが中国でEUと同等の水準で保護されていることを説得力をもって示せなかったと述べました（[プレスリリース、ドイツ語](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。イタリアのGaranteは20
+- プライバシーポリシーによればDeepSeekは個人データを中国に保存し、中国にはEUの十分性認定がないため、PromptQuorumの評価では、DeepSeek APIはLLM利用におけるGDPRリスクが最も高い部類に入ります。
+- 個人データをDeepSeek APIに送ることは中国に送ることを意味し、中国法は企業に国家への協力を義務付けることがあります。契約がそれに耐えられない可能性があるため、EUの組織は利用前に自らリスクを評価する必要があります。
+- <strong>DeepSeekのオープンウェイトモデルは、ホスト型のウェブサイト、アプリ、APIとは別製品です。R1とV4の重みはMITライセンスで公開されており、当初のV3とCoder V2の重みはDeepSeek Model Licenseです（一部のV3リリースはMITのため、各モデルカードで確認してください）。DeepSeekのサーバーに接続せず自社のハードウェアで実行すれば、重みはプロンプトをDeepSeekに送りません。</strong>これによりDeepSeekへの第44条の移転は避けられます。ローカルのQwenやLlamaと同様です。セキュリティ、アクセス管理、保存期間、利用
+- サイズが重要です。完全版のDeepSeek-R1は6710億パラメータで、Ollamaのダウンロードは404 GBです。V4-Proのモデルカードは1.6兆パラメータとしています。いずれもデータセンター級のハードウェアが必要です。小さなOllamaタグは別のモデルです。Ollamaライブラリ（2026年12月22日確認）によれば、deepseek-r1:7bはQwenベースの蒸留モデル（ダウンロード4.7 GB）、deepseek-r1:8bはQwen3ベースの蒸留モデル（5.2 GB）、deepseek-r1:70bはLlamaベースの蒸留モデル（43 GB）です。各蒸留モデルにはベースモデ
+- ローカルDeepSeekに残る問題は訓練データです。確認できた範囲では、DeepSeekはこれらのモデルの訓練に使ったデータの全容を公開していません。医療・法務・政府などの高保証環境では、ローカル展開でもこの点が関係する場合があります。QwenやLlamaのモデルカードには訓練データに関する情報が詳しさに差はあれ載っているため、ご自身のケースで比較してください。
+- このページは公開情報（例：[DeepSeekのプライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）や、ここにリンクした監督当局の公表資料。2026年12月22日確認）に基づく一般的な情報であり、法的助言ではありません。リスク表はPromptQuorum編集部の評価であり、データ保護当局によるランキングではありません。当局に関する記述は、示した日付時点で公表された内容であり、その後の決定が存在する可能性があります。個別のケースについては、データ保護責任者または弁
+- DeepSeekへの移転なし、ライセンスはカード参照
+- Alibabaへの移転なし、ライセンスはカード参照
+- DeepSeekのどの使い方でデータが中国に送られますか？
+- DeepSeekのウェブサイト、アプリ、APIはDeepSeekが運営するホスト型サービスで、[プライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)は個人データが中華人民共和国内に保存されると述べています。PromptQuorumは計画上、この3つをいずれも中国への移転として扱います。ダウンロードして自社のハードウェアで動かすオープンウェイトモデルは、プロンプトをDeepSeekに送りません。DeepSeekのモデルを提供するサードパーティのホストは別の事業者で、ポリシーもサーバーの所
+- SCCはGDPR第46条の移転手段の一つです。DeepSeekのポリシーは、必要な場合に適切な保護措置を用いるとだけ述べており、EU顧客向けのSCCやデータ処理契約の公開された提供は確認できませんでした（2026年12月22日確認）。頼る前にDeepSeekへ書面で確認してください。中国法上の開示義務を考慮する移転影響評価（TIA）も必要です。EDPBの勧告01/2020によれば、実質的に同等の保護を確保できる補完的措置がない場合、移転は避け、停止し、または終了しなければなりません。個人データを含まないデータ（コード、公開テキスト）では、GDPRの移転問題は同じ形では生じません。
+- いいえ。DeepSeek R1は、MITライセンスでHugging Faceに公開されているオープンウェイトモデルです。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）は、サーバーが中国にある別のクラウドサービスです。GDPRの移転リスクはAPIに関するもので、重みには当てはまりません。OllamaでR1をローカル実行すれば、プロンプトはどこにも送信されません。小さなタグは蒸留モデルである点に注意してください。<code>ollama run deepseek-r1:7b</code>はQwenベース、8bタグはQwen3ベー
+- DeepSeekのプライバシーポリシーはEUの利用者について何と述べていますか？
+- [ポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最終更新2026年2月10日）は、Hangzhou DeepSeek Artificial Intelligence Co., Ltd.を管理者とし、個人データは中華人民共和国内に保存されること、データはモデルの訓練・改善に使われ得ること（利用者の権利としてオプトアウトが挙げられています）を述べています。EEA、スイス、英国向けには法的根拠とアクセス・消去などの権利を示し、EUおよび英国の代理人としてPrighter Groupを挙げています
+- PIPLとは何ですか？なぜGDPRにとって重要ですか？
+- EUのデータ保護当局はDeepSeekに措置を取りましたか。禁止されていますか？
+- イタリアのGaranteは2025年1月30日、即時の効力でDeepSeekによるイタリア利用者のデータ処理の制限を命じ、とりわけEU内の代理人の不在とデータの中国での保存を挙げました（[命令、イタリア語](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。2026年12月22日時点で、Garanteによる後続の決定は確認できませんでした。2025年6月27日、ベルリンのデータ保護監督官は、2025年5月6日の要請にDeepSeekが応じなかったため、デジタルサービス法（DSA）第16条に基
+- EU以外の当局はDeepSeekに対して措置を取りましたか？
+- はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するクラウド事業者Volcano Engineへ、サービス開始時に利用者の同意なく送信していたと発
+- DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
+- 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- DeepSeek符合GDPR吗？API与本地权重对比
+- DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- 据其隐私政策（2026年2月10日版），DeepSeek的服务将个人数据存储在中国；欧盟对中国没有充分性认定，因此API调用属于第三国传输
+- SCCs是可能的传输工具，但针对中国的TIA在敏感数据上很难通过；柏林专员在2025年表示，DeepSeek未能令人信服地证明提供同等保护
+- 在自有硬件上运行的DeepSeek开源权重模型不同于托管的应用和API：R1和V4权重为MIT，V3和Coder V2权重适用DeepSeek Model License
+- PromptQuorum建议，在数据保护官或律师批准之前，不要把个人数据发送到DeepSeek API；本地权重或欧盟托管选项风险更低
+- <strong>DeepSeek API有三个叠加因素。第一：据DeepSeek的隐私政策（2026年2月10日版），运营方Hangzhou DeepSeek Artificial Intelligence Co., Ltd.在中华人民共和国境内收集、处理并存储个人数据，因此来自欧盟的每次API调用都构成GDPR第五章（第44条起）所指的第三国传输。第二：欧盟对中国没有充分性认定（与拥有欧美数据隐私框架的美国不同）。第三：中国法律，尤其是《国家情报法》和《数据安全法》以及PIPL，可以要求组织配合国家机关；该政策称，DeepSeek在其认为为遵守法律、法律程序或政府要求所必需时，可与执法机构和
+- 标准合同条款（SCCs）是GDPR第46条规定的传输工具之一。Schrems II之后，数据输出方还必须通过传输影响评估（TIA）评估目的地国法律是否使这些条款在实践中真正保护数据。EDPB第01/2020号建议（2021年6月18日，2.0版）指出，如果没有任何补充措施能够确保实质等同的保护水平，就必须避免、中止或终止该传输。针对中国的TIA能否在敏感数据上通过，存在疑问，因为中国的披露义务可能与合同保护相冲突。这应由您的数据保护官评估，并非监管机构的结论。
+- 这适用于提示词中的所有个人数据：HR记录、客户信息、医疗笔记、法律文件。如果提示词包含此类数据，发送到DeepSeek API会产生SCCs单独可能无法解决的监管风险。不含个人数据的提示词（如公开文本）带来的GDPR问题较小。
+- 监管机构已发布的内容：柏林数据保护专员于2025年6月27日表示，DeepSeek未能令人信服地证明德国用户在中国的数据受到与欧盟同等水平的保护（[新闻稿，德文](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。意大利Garante于2025年1月30日下令限制处理（[决定，意大利文](https://ww
+- 据其隐私政策，DeepSeek将个人数据存储在中国，而欧盟对中国没有充分性认定；因此按PromptQuorum的评估，DeepSeek API是使用LLM时GDPR风险最高的选项之一。
+- 把个人数据发送到DeepSeek API，就是把数据发往中国，而中国法律可以要求企业配合国家。合同可能无法抵御这一点，因此欧盟组织在使用API之前必须自行评估风险。
+- <strong>DeepSeek的开源权重模型与其托管的网站、应用和API是不同的产品。R1和V4的权重以MIT许可发布；最初的V3和Coder V2权重适用DeepSeek Model License（部分V3版本为MIT，请查看各模型卡）。在自有硬件上运行、不连接DeepSeek服务器时，这些权重不会向DeepSeek发送提示词。</strong>这避免了向DeepSeek传输所涉的第44条问题，与本地Qwen或Llama相同。安全、访问控制、保留期限以及与所用托管服务商的合同等其他GDPR义务，仍适用于您自己的部署。
+- 体量很重要。完整的DeepSeek-R1有6710亿参数，Ollama下载量为404 GB；V4-Pro模型卡列出1.6万亿参数。两者都需要数据中心级硬件。小型Ollama标签是不同的模型：据Ollama库页面（2026年12月22日查看），deepseek-r1:7b是基于Qwen的蒸馏模型（下载4.7 GB），deepseek-r1:8b是基于Qwen3的蒸馏模型（5.2 GB），deepseek-r1:70b是基于Llama的蒸馏模型（43 GB）。每个蒸馏模型还适用其基础模型的许可条款，请阅读模型卡。
+- 本地DeepSeek仍有一个未决问题：训练数据。据我们所查，DeepSeek没有公布这些模型所用训练数据的完整说明。对于高保证环境（医疗、法律、政府），即使是本地部署，这一点也可能相关。Qwen和Llama的模型卡对训练数据提供了详略不一的信息，请结合您的情况对比模型卡。
+- 本页提供基于公开来源（如[DeepSeek隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）以及此处链接的监管机构公开文件，2026年12月22日查看）的一般信息，不构成法律建议。风险表是PromptQuorum的编辑评估，并非数据保护机构的排名。关于监管机构的表述反映其在所示日期发布的内容，之后可能有新的决定。请让您的数据保护官或律师评估您的具体情况。
+- DeepSeek的网站、应用和API都是DeepSeek运营的托管服务，其[隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)称个人数据存储在中华人民共和国。出于规划目的，PromptQuorum将三者都视为向中国的传输。下载后在自有硬件上运行的开源权重模型不会向DeepSeek发送提示词。提供DeepSeek模型的第三方托管方是独立的服务商，有各自的政策和服务器位置，请逐一核查。
+- SCCs是GDPR第46条规定的传输工具之一。DeepSeek的政策只说在需要时会采取适当保障措施；我们未找到面向欧盟客户公开提供的SCCs或数据处理协议（2026年12月22日查看），因此请在依赖之前书面向DeepSeek确认。您还需要一份权衡中国披露义务的传输影响评估：按EDPB第01/2020号建议，如果没有补充措施能确保实质等同的保护水平，就必须避免、中止或终止传输。对于非个人数据（代码、公开文本），GDPR传输问题的情形有所不同。
+- 不是。DeepSeek-R1是以MIT许可发布在Hugging Face上的开源权重模型。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）是服务器位于中国的独立云服务。GDPR传输风险适用于API，而非权重。通过Ollama本地运行R1，提示词不会发往任何地方。请注意，小型标签是蒸馏模型：<code>ollama run deepseek-r1:7b</code>基于Qwen，8b标签基于Qwen3，70b标签基于Llama，除MIT许可外还适用各基础模型的许可条款。
+- 该[政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最近更新于2026年2月10日）将Hangzhou DeepSeek Artificial Intelligence Co., Ltd.列为数据控制者，称个人数据存储在中华人民共和国，并称数据可用于训练和改进其模型，用户权利中列有退出（opt-out）选项。对于欧洲经济区、瑞士和英国，它列出了法律依据以及访问、删除等权利，并指定Prighter Group为欧盟和英国的代表。它还允许在DeepSeek认为为遵守法律、法律程序或政府要求所必需时，
+- 欧盟数据保护机构是否对DeepSeek采取过行动？它被禁止了吗？
+- 意大利Garante于2025年1月30日下令立即限制DeepSeek处理意大利用户的数据，并特别提到未指定欧盟代表以及数据存储在中国（[决定，意大利文](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。截至2026年12月22日，我们未找到Garante的后续决定。2025年6月27日，柏林数据保护专员在DeepSeek未回应其2025年5月6日的要求后，依据《数字服务法》（DSA）第16条，将DeepSeek应用作为非法内容向苹果和谷歌举报（[新闻稿，德文](https://www.d
+- 欧盟以外的监管机构是否对DeepSeek采取过行动？
+- 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司）；DeepSeek已于2025年4月10日停止该传输，增加了退出训练使用的选
+- 在本地运行DeepSeek时，还有哪些GDPR义务？
+- 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- DeepSeek é seguro para o RGPD? API ou local 2026
+- O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
+- A PromptQuorum coloca a API do DeepSeek entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados na China, e a UE não tem decisão de adequação para a China. Pesos abertos executados localmente não enviam prompts ao DeepSeek.
+- API do DeepSeek: segundo sua política (10 fev. 2026), dados armazenados na China; sem decisão de adequação da UE para a China
+- A Garante italiana limitou o tratamento em 30 jan. 2025; a comissária de Berlim denunciou o app em 27 jun. 2025 e Apple e Google recusaram bloquear, segundo seu relatório de 2025
+- Pesos locais: R1 e V4 são MIT, V3 e Coder V2 têm licença própria; nenhum prompt vai ao DeepSeek
+- Segundo sua política de privacidade (versão de 10 de fevereiro de 2026), os serviços do DeepSeek armazenam dados pessoais na China; a UE não tem decisão de adequação para a China, então chamadas à API são transferências para país terceiro
+- As CCT são um instrumento de transferência possível, mas uma Avaliação de Impacto da Transferência (AIT) para a China é difícil de superar com dados sensíveis; a comissária de Berlim declarou em 2025 que o DeepSeek não demonstrou de forma convincente proteção equivalente
+- Os modelos de pesos abertos do DeepSeek executados no seu hardware são diferentes do app e da API hospedados: os pesos do R1 e do V4 são MIT, e os do V3 e do Coder V2 usam a DeepSeek Model License
+- A PromptQuorum recomenda não enviar dados pessoais à API do DeepSeek antes da aprovação do seu encarregado de proteção de dados ou de um advogado; pesos locais ou uma opção hospedada na UE são os caminhos de menor risco
+- <strong>Três fatores se acumulam na API do DeepSeek. Primeiro: segundo a política de privacidade do DeepSeek (versão de 10 de fevereiro de 2026), a operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. coleta, trata e armazena dados pessoais na República Popular da China, de modo que cada ch
+- As Cláusulas Contratuais Padrão (CCT) são um instrumento de transferência do artigo 46 do RGPD. Após o Schrems II, o exportador deve ainda avaliar, em uma Avaliação de Impacto da Transferência (AIT), se a lei do país de destino permite que as cláusulas protejam de fato os dados. As Recomendações 01/
+- Isso vale para qualquer dado pessoal nos prompts: registros de RH, informações de clientes, notas médicas, correspondência jurídica. Se seus prompts contiverem esses dados, enviá-los à API do DeepSeek cria exposição regulatória que as CCT sozinhas podem não resolver. Prompts sem dados pessoais, como
+- O que as autoridades publicaram: a Comissária de Proteção de Dados de Berlim declarou em 27 de junho de 2025 que o DeepSeek não demonstrou de forma convincente que os dados de usuários alemães na China estejam protegidos em nível equivalente ao da UE ([comunicado, em alemão](https://www.datenschutz-
+- Segundo sua política de privacidade, o DeepSeek armazena dados pessoais na China e a UE não tem decisão de adequação para a China; por isso, na avaliação da PromptQuorum, a API do DeepSeek está entre os maiores riscos de RGPD ao usar LLMs.
+- Enviar dados pessoais à API do DeepSeek é enviá-los à China, e a lei chinesa pode obrigar empresas a cooperar com o Estado. Um contrato pode não resistir a isso, então uma organização da UE precisa avaliar o risco por conta própria antes de usar a API.
+- <strong>Os modelos de pesos abertos do DeepSeek são um produto distinto do seu site, app e API hospedados. Os pesos do R1 e do V4 são publicados sob licença MIT; os do V3 (versão original) e do Coder V2 usam a DeepSeek Model License (algumas versões do V3 são MIT; confira a ficha de cada modelo). Ex
+- O tamanho importa. O DeepSeek-R1 completo tem 671 bilhões de parâmetros e seu download no Ollama é de 404 GB; a ficha do V4-Pro lista 1,6 trilhão de parâmetros. Ambos exigem hardware de data center. As tags pequenas do Ollama são outros modelos: segundo a biblioteca do Ollama (consultada em 22 de de
+- Resta uma pergunta em aberto para o DeepSeek local: os dados de treinamento. Até onde conseguimos verificar, o DeepSeek não publicou uma descrição completa dos dados usados para treinar esses modelos. Em ambientes de alta garantia (saúde, jurídico, governo), isso pode ser relevante mesmo em implanta
+- Esta página traz informações gerais baseadas em fontes públicas (por exemplo, a [política de privacidade do DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versão de 10 de fevereiro de 2026, e as publicações de autoridades citadas aqui, consultadas em 22 de dezembro 
+- Dados na China segundo a política; sem adequação
+- Obter aval do DPO ou jurídico antes
+- DeepSeek local (pesos abertos)
+- Sem transferência ao DeepSeek; licença na ficha
+- Aceitável; dados de treino não totalmente públicos
+- Sem transferência à Alibaba; licença na ficha
+- Adequado para uso com dados sensíveis
+- Provedor dos EUA; região UE reduz, não elimina
+- DPA e base de transferência; preferir região UE
+- Quais formas de usar o DeepSeek enviam dados à China?
+- O site, o app e a API do DeepSeek são serviços hospedados operados pelo DeepSeek, e sua [política de privacidade](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) afirma que armazena dados pessoais na República Popular da China. Para fins de planejamento, a PromptQuorum trata os
+- As CCT são um instrumento de transferência do artigo 46 do RGPD. A política do DeepSeek diz apenas que usará salvaguardas adequadas quando necessário; não encontramos oferta publicada de CCT nem de contrato de operador para clientes da UE (consultado em 22 de dezembro de 2026), então peça por escrit
+- Não. DeepSeek-R1 é o modelo de pesos abertos publicado no Hugging Face sob licença MIT. A API do DeepSeek ([api.deepseek.com](https://api.deepseek.com)) é um serviço de nuvem distinto, com servidores na China. O risco de transferência do RGPD se aplica à API, não aos pesos. Executar o R1 localmente 
+- O que a política de privacidade do DeepSeek diz para usuários da UE?
+- A [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última atualização em 10 de fevereiro de 2026) nomeia a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como controladora, afirma que os dados pessoais são armazenados na República Popular da China e que os dados
+- As autoridades da UE agiram contra o DeepSeek, e ele é proibido?
+- A Garante italiana determinou em 30 de janeiro de 2025, com efeito imediato, uma limitação do tratamento de dados de usuários italianos pelo DeepSeek, citando entre outros pontos a ausência de representante na UE e o armazenamento dos dados na China ([decisão, em italiano](https://www.garanteprivacy
+- Autoridades fora da UE agiram contra o DeepSeek?
+- Sim. A Comissão de Proteção de Informações Pessoais do Japão publicou em 3 de fevereiro de 2025 (atualizado em 5 de março de 2025) um aviso afirmando que os dados obtidos pelo DeepSeek, incluindo informações pessoais, são armazenados em servidores na China e que a legislação chinesa se aplica a eles
+- Quais obrigações do RGPD continuam se eu executar o DeepSeek localmente?
+- Executar os pesos no seu próprio hardware elimina a transferência ao DeepSeek, não as suas demais obrigações. Se um provedor de hospedagem ou de aluguel de GPU executa o modelo por você, esse provedor é operador e o artigo 28 do RGPD exige um contrato com ele. Pode ser necessária uma avaliação de im
+- Na avaliação da PromptQuorum, o menor risco de transferência vem de qualquer modelo de pesos abertos executado localmente, sem chamadas a APIs externas (pesos de Qwen, Llama ou DeepSeek). A transparência sobre dados de treinamento varia conforme o modelo, então compare as fichas. Consulte a <a href=
+- ¿DeepSeek es segura? RGPD, API y pesos locales 2026
+- ¿Es segura DeepSeek bajo el RGPD? La API guarda datos en China sin adecuación; Italia y Berlín actuaron. Los pesos locales evitan la transferencia.
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, V3 y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- Según su política de privacidad (versión del 10 de febrero de 2026), los servicios de DeepSeek almacenan datos personales en China; la UE no tiene decisión de adecuación para China, por lo que las llamadas a la API son transferencias a un tercer país
+- Las CCT son un instrumento de transferencia posible, pero una evaluación de impacto de la transferencia (EIT) para China es difícil de superar con datos sensibles; la comisionada de Berlín afirmó en 2025 que DeepSeek no demostró de forma convincente una protección equivalente
+- Los modelos de pesos abiertos de DeepSeek ejecutados en tu hardware son distintos de la app y la API alojadas: los pesos de R1 y V4 son MIT, y los de V3 y Coder V2 usan la DeepSeek Model License
+- PromptQuorum recomienda no enviar datos personales a la API de DeepSeek hasta que tu delegado de protección de datos o un abogado lo apruebe; los pesos locales o una opción alojada en la UE son las vías de menor riesgo
+- <strong>En la API de DeepSeek se acumulan tres factores. Primero: según la política de privacidad de DeepSeek (versión del 10 de febrero de 2026), la operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. recopila, trata y almacena datos personales en la República Popular China, de modo que c
+- Las Cláusulas Contractuales Tipo (CCT) son un instrumento de transferencia del artículo 46 del RGPD. Tras Schrems II, el exportador debe además evaluar, en una evaluación de impacto de la transferencia (EIT), si el derecho del país de destino permite que las cláusulas protejan realmente los datos. L
+- Esto se aplica a cualquier dato personal en los prompts: registros de RR. HH., información de clientes, notas médicas, correspondencia legal. Si tus prompts contienen estos datos, enviarlos a la API de DeepSeek crea una exposición regulatoria que las CCT por sí solas pueden no resolver. Los prompts 
+- Lo que han publicado las autoridades: la Comisionada de Protección de Datos de Berlín declaró el 27 de junio de 2025 que DeepSeek no había demostrado de forma convincente que los datos de usuarios alemanes en China estén protegidos a un nivel equivalente al de la UE ([nota de prensa, en alemán](http
+- Según su política de privacidad, DeepSeek almacena datos personales en China y la UE no tiene decisión de adecuación para China; por eso, en la valoración de PromptQuorum, la API de DeepSeek figura entre los mayores riesgos de RGPD al usar LLMs.
+- Enviar datos personales a la API de DeepSeek es enviarlos a China, y la ley china puede obligar a las empresas a cooperar con el Estado. Un contrato puede no resistirlo, así que una organización de la UE debe evaluar el riesgo por sí misma antes de usar la API.
+- <strong>Los modelos de pesos abiertos de DeepSeek son un producto distinto de su sitio web, su app y su API alojados. Los pesos de R1 y V4 se publican bajo licencia MIT; los de V3 (versión original) y Coder V2 usan la DeepSeek Model License (algunas versiones de V3 son MIT; comprueba la ficha de cad
+- El tamaño importa. DeepSeek-R1 completo tiene 671 000 millones de parámetros y su descarga en Ollama es de 404 GB; la ficha de V4-Pro indica 1,6 billones de parámetros. Ambos requieren hardware de centro de datos. Las etiquetas pequeñas de Ollama son otros modelos: según la biblioteca de Ollama (con
+- Queda una pregunta abierta para DeepSeek local: los datos de entrenamiento. Hasta donde hemos podido comprobar, DeepSeek no ha publicado una descripción completa de los datos usados para entrenar estos modelos. En entornos de alta garantía (sanidad, legal, administración pública) esto puede ser rele
+- Esta página ofrece información general basada en fuentes públicas (por ejemplo, la [política de privacidad de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versión del 10 de febrero de 2026, y las publicaciones de autoridades enlazadas aquí, consultadas el 22 de di
+- Según su política, datos en China; sin adecuación
+- Pedir antes visto bueno del DPD o legal
+- DeepSeek local (pesos abiertos)
+- Sin transferencia a DeepSeek; licencia en la ficha
+- Aceptable; datos de entrenamiento no publicados
+- Sin transferencia a Alibaba; licencia en la ficha
+- Apto para uso con datos sensibles
+- Proveedor de EE. UU.; región UE reduce, no elimina
+- DPA y base de transferencia; preferir región UE
+- ¿Qué formas de usar DeepSeek envían datos a China?
+- El sitio web, la app y la API de DeepSeek son servicios alojados que opera DeepSeek, y su [política de privacidad](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indica que almacena datos personales en la República Popular China. A efectos de planificación, PromptQuorum trata 
+- Las CCT son un instrumento de transferencia del artículo 46 del RGPD. La política de DeepSeek solo dice que usará garantías adecuadas cuando sea necesario; no hemos encontrado una oferta publicada de CCT ni de contrato de encargado del tratamiento para clientes de la UE (consultado el 22 de diciembr
+- No. DeepSeek-R1 es el modelo de pesos abiertos publicado en Hugging Face bajo licencia MIT. La API de DeepSeek ([api.deepseek.com](https://api.deepseek.com)) es un servicio en la nube distinto con servidores en China. El riesgo de transferencia del RGPD se aplica a la API, no a los pesos. Ejecutar R
+- ¿Qué dice la política de privacidad de DeepSeek para usuarios de la UE?
+- La [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última actualización el 10 de febrero de 2026) nombra a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como responsable del tratamiento, indica que los datos personales se almacenan en la República Popular Chin
+- ¿Han actuado las autoridades de la UE contra DeepSeek y está prohibida?
+- La Garante italiana ordenó el 30 de enero de 2025, con efecto inmediato, una limitación del tratamiento de los datos de usuarios italianos por DeepSeek, citando entre otros puntos la falta de representante en la UE y el almacenamiento de los datos en China ([resolución, en italiano](https://www.gara
+- ¿Han actuado autoridades fuera de la UE contra DeepSeek?
+- Sí. La Comisión japonesa de Protección de la Información Personal publicó el 3 de febrero de 2025 (actualizado el 5 de marzo de 2025) un aviso en el que indica que los datos obtenidos por DeepSeek, incluida información personal, se almacenan en servidores en China y que se les aplica la legislación 
+- ¿Qué obligaciones del RGPD siguen si ejecuto DeepSeek en local?
+- Ejecutar los pesos en tu propio hardware elimina la transferencia a DeepSeek, no tus demás obligaciones. Si un proveedor de alojamiento o de alquiler de GPU ejecuta el modelo por ti, ese proveedor es encargado del tratamiento y el artículo 28 del RGPD exige un contrato con él. Puede hacer falta una 
+- Según la valoración de PromptQuorum, el menor riesgo de transferencia procede de cualquier modelo de pesos abiertos ejecutado en local sin llamadas a API externas (pesos de Qwen, Llama o DeepSeek). La transparencia sobre los datos de entrenamiento varía según el modelo, así que compara las fichas. C
+- هل DeepSeek متوافق مع GDPR؟ الواجهة البرمجية ترسل البيانات إلى الصين دون قرار كفاية أوروبي، وتدخلت إيطاليا وبرلين. الأوزان المحلية تتجنب النقل.
+- تصنّف PromptQuorum واجهة DeepSeek البرمجية ضمن أعلى الخيارات خطورة على البيانات الخاضعة لـ GDPR: فبحسب سياسة الخصوصية تُخزّن DeepSeek البيانات في الصين، ولا يوجد قرار كفاية أوروبي للصين. أما نماذج DeepSeek مفتوحة الأوزان المشغّلة محلياً فلا ترسل أي مطالبات إلى DeepSeek، وخطر النقل فيها مختلف وأقل بك
+- واجهة DeepSeek البرمجية: بحسب سياستها (10 فبراير 2026) تُخزَّن البيانات في الصين، ولا قرار كفاية أوروبي للصين
+- قيّدت هيئة Garante الإيطالية المعالجة في 30 يناير 2025، وأبلغت مفوضة برلين عن التطبيق في 27 يونيو 2025، ورفضت Apple وGoogle الحظر بحسب تقريرها لعام 2025
+- الأوزان المحلية: R1 وV4 بترخيص MIT، وV3 وCoder V2 لهما ترخيص خاص؛ ولا مطالبات تُرسل إلى DeepSeek
+- بحسب سياسة الخصوصية (نسخة 10 فبراير 2026) تُخزّن خدمات DeepSeek البيانات الشخصية في الصين؛ ولا يوجد قرار كفاية أوروبي للصين، ولذلك تُعد استدعاءات الواجهة البرمجية نقلاً إلى بلد ثالث
+- البنود التعاقدية القياسية (SCCs) أداة نقل ممكنة، لكن اجتياز تقييم أثر النقل (TIA) للصين صعب مع البيانات الحساسة؛ وصرّحت مفوضة برلين عام 2025 بأن DeepSeek لم تثبت بشكل مقنع توفير حماية معادلة
+- نماذج DeepSeek مفتوحة الأوزان المشغّلة على عتادك تختلف عن التطبيق والواجهة المستضافين: أوزان R1 وV4 بترخيص MIT، بينما تخضع أوزان V3 وCoder V2 لترخيص DeepSeek Model License
+- توصي PromptQuorum بعدم إرسال بيانات شخصية إلى واجهة DeepSeek البرمجية قبل موافقة مسؤول حماية البيانات أو محامٍ؛ والأوزان المحلية أو خيار مستضاف في الاتحاد الأوروبي أقل خطورة
+- <strong>تتراكم ثلاثة عوامل في واجهة DeepSeek البرمجية. أولاً: بحسب سياسة خصوصية DeepSeek (نسخة 10 فبراير 2026) تجمع الجهة المشغّلة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. البيانات الشخصية وتعالجها وتخزّنها في جمهورية الصين الشعبية، فيكون كل استدعاء API من الاتحاد الأوروبي نقلاً إلى بلد ث
+- البنود التعاقدية القياسية (SCCs) أداة نقل بموجب المادة 46 من GDPR. وبعد حكم Schrems II يجب على المصدِّر أيضاً أن يقيّم في تقييم أثر النقل (TIA) ما إذا كان قانون البلد المقصود يتيح لهذه البنود حماية البيانات فعلياً. وتنص توصيات EDPB رقم 01/2020 (الإصدار 2.0 بتاريخ 18 يونيو 2021) على أنه إذا لم يوجد إ
+- ينطبق هذا على أي بيانات شخصية في المطالبات: سجلات الموارد البشرية، معلومات العملاء، الملاحظات الطبية، المراسلات القانونية. وإذا احتوت مطالباتك على شيء من هذا، فإن إرسالها إلى واجهة DeepSeek البرمجية يُنشئ تعرضاً تنظيمياً قد لا تعالجه SCCs وحدها. أما المطالبات الخالية من البيانات الشخصية، كالنص العام
+- ما نشرته السلطات: صرّحت مفوضة حماية البيانات في برلين في 27 يونيو 2025 بأن DeepSeek لم تثبت بشكل مقنع أن بيانات المستخدمين الألمان في الصين محمية بمستوى معادل لمستوى الاتحاد الأوروبي ([بيان صحفي، بالألمانية](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki
+- بحسب سياسة الخصوصية تُخزّن DeepSeek البيانات الشخصية في الصين، ولا يوجد قرار كفاية أوروبي للصين؛ ولذلك تُعد واجهة DeepSeek البرمجية، وفق تقييم PromptQuorum، من أعلى مخاطر GDPR عند استخدام النماذج اللغوية.
+- إرسال البيانات الشخصية إلى واجهة DeepSeek البرمجية يعني إرسالها إلى الصين، وقد يُلزم القانون الصيني الشركات بالتعاون مع الدولة. وقد لا يصمد العقد أمام ذلك، لذا على المنظمة الأوروبية أن تقيّم الخطر بنفسها قبل استخدام الواجهة.
+- <strong>نماذج DeepSeek مفتوحة الأوزان منتج مستقل عن موقعها وتطبيقها وواجهتها البرمجية المستضافة. تُنشر أوزان R1 وV4 بترخيص MIT؛ أما أوزان V3 الأصلية وCoder V2 فتخضع لترخيص DeepSeek Model License (بعض إصدارات V3 بترخيص MIT؛ راجع بطاقة كل نموذج). وعند تشغيل الأوزان على عتادك الخاص دون اتصال بخوادم Dee
+- الحجم مهم. يضم DeepSeek-R1 الكامل 671 مليار معامل وتبلغ حزمة تنزيله في Ollama نحو 404 GB؛ وتذكر بطاقة V4-Pro 1.6 تريليون معامل. وكلاهما يتطلب عتاد مراكز بيانات. أما وسوم Ollama الصغيرة فنماذج مختلفة: بحسب مكتبة Ollama (اطُّلع عليها في 22 ديسمبر 2026) فإن deepseek-r1:7b نموذج مُقطَّر مبني على Qwen (ت
+- يبقى سؤال مفتوح بشأن DeepSeek المحلي: بيانات التدريب. على حد علمنا لم تنشر DeepSeek وصفاً كاملاً للبيانات المستخدمة في تدريب هذه النماذج. وفي البيئات عالية الضمان (الرعاية الصحية، القانون، الحكومة) قد يكون هذا مهماً حتى في النشر المحلي. وتقدم بطاقات Qwen وLlama معلومات عن بيانات التدريب بدرجات متفاو
+- تقدم هذه الصفحة معلومات عامة مبنية على مصادر عامة (مثل [سياسة الخصوصية الخاصة بـ DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)، نسخة 10 فبراير 2026، ومنشورات هيئات الرقابة المرتبطة هنا، وقد اطُّلع عليها في 22 ديسمبر 2026) ولا تُعد استشارة قانونية. جدول المخاطر تقييم
+- DeepSeek تطبيق / ويب / API
+- التخزين في الصين بحسب السياسة؛ لا قرار كفاية
+- احصل أولاً على موافقة DPO أو القانونية
+- DeepSeek محلي (أوزان مفتوحة)
+- لا نقل إلى DeepSeek؛ الترخيص في البطاقة
+- مقبول؛ بيانات التدريب غير منشورة كاملة
+- لا نقل إلى Alibaba؛ الترخيص في البطاقة
+- مناسب للاستخدام مع البيانات الحساسة
+- مزوّد أمريكي؛ المنطقة الأوروبية تخفف ولا تزيل
+- DPA وأساس نقل؛ تُفضَّل المنطقة الأوروبية
+- أي طرق استخدام DeepSeek ترسل البيانات إلى الصين؟
+- موقع DeepSeek وتطبيقها وواجهتها البرمجية خدمات مستضافة تشغّلها DeepSeek، وتنص [سياسة الخصوصية](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) على أنها تخزّن البيانات الشخصية في جمهورية الصين الشعبية. ولأغراض التخطيط تعامل PromptQuorum الثلاثة كنقل إلى الصين. أما النماذج مفتوحة
+- البنود التعاقدية القياسية أداة نقل بموجب المادة 46 من GDPR. وتكتفي سياسة DeepSeek بالقول إنها ستستخدم ضمانات مناسبة عند الاقتضاء؛ ولم نجد عرضاً منشوراً لـ SCCs أو لاتفاقية معالجة بيانات للعملاء الأوروبيين (اطُّلع عليه في 22 ديسمبر 2026)، فاسأل DeepSeek كتابةً قبل الاعتماد على ذلك. وتحتاج أيضاً إلى ت
+- لا. DeepSeek-R1 هو النموذج مفتوح الأوزان المنشور على Hugging Face بترخيص MIT. أما واجهة DeepSeek البرمجية ([api.deepseek.com](https://api.deepseek.com)) فخدمة سحابية منفصلة بخوادم في الصين. ينطبق خطر النقل وفق GDPR على الواجهة لا على الأوزان. وتشغيل R1 محلياً عبر Ollama لا يرسل مطالباتك إلى أي جهة. 
+- ماذا تقول سياسة خصوصية DeepSeek للمستخدمين في الاتحاد الأوروبي؟
+- تسمّي [السياسة](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (آخر تحديث 10 فبراير 2026) الشركة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. بوصفها المتحكم في البيانات، وتنص على تخزين البيانات الشخصية في جمهورية الصين الشعبية، وعلى إمكان استخدام البيانات لتدريب نماذجها
+- هل اتخذت هيئات حماية البيانات في الاتحاد الأوروبي إجراءات ضد DeepSeek، وهل هي محظورة؟
+- أمرت هيئة Garante الإيطالية في 30 يناير 2025، بأثر فوري، بتقييد معالجة DeepSeek لبيانات المستخدمين الإيطاليين، مشيرةً من بين أمور أخرى إلى غياب ممثل في الاتحاد الأوروبي وتخزين البيانات في الصين ([القرار، بالإيطالية](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). ولم نع
+- هل اتخذت سلطات خارج الاتحاد الأوروبي إجراءات بشأن DeepSeek؟
+- نعم. نشرت لجنة حماية المعلومات الشخصية اليابانية في 3 فبراير 2025 (حُدّثت في 5 مارس 2025) إشعاراً يفيد بأن البيانات التي تحصل عليها DeepSeek، بما فيها المعلومات الشخصية، تُخزَّن على خوادم في الصين وأن القانون الصيني ينطبق عليها ([الإشعار، باليابانية](https://www.ppc.go.jp/news/careful_information/25
+- ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
+- تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
+- أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- DeepSeek GDPR 안전성: API vs 로컬 2026
+- DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
+- PromptQuorum은 DeepSeek API를 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나로 평가합니다. DeepSeek의 개인정보 처리방침에 따르면 데이터가 중국에 저장되고, 중국에 대한 EU 적정성 결정이 없습니다. 로컬에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않으며 이전 위험이 분명히 다르고 훨씬 낮습니다.
+- DeepSeek API: 처리방침(2026년 2월 10일판)에 따르면 데이터는 중국에 저장, 중국에 대한 EU 적정성 결정 없음
+- 이탈리아 Garante는 2025년 1월 30일 처리를 제한했고, 베를린 책임자는 2025년 6월 27일 앱을 신고했으며, 2025년 연례 보고서에 따르면 Apple과 Google은 차단을 거부
+- 로컬 가중치: R1과 V4는 MIT, V3와 Coder V2는 별도 라이선스, 프롬프트는 DeepSeek로 전송되지 않음
+- 개인정보 처리방침(2026년 2월 10일판)에 따르면 DeepSeek 서비스는 개인정보를 중국에 저장합니다. 중국에 대한 EU 적정성 결정이 없으므로 API 호출은 제3국 이전에 해당합니다
+- SCCs는 이전 수단의 하나이지만, 중국에 대한 TIA는 민감 데이터의 경우 통과하기 어렵습니다. 베를린 데이터 보호 책임자는 2025년에 DeepSeek가 동등한 보호 수준을 설득력 있게 입증하지 못했다고 밝혔습니다
+- 자체 하드웨어에서 실행하는 DeepSeek 오픈 가중치 모델은 호스팅형 앱·API와 다릅니다. R1과 V4 가중치는 MIT이고, V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다
+- PromptQuorum은 데이터 보호 책임자나 변호사의 승인 전에는 개인정보를 DeepSeek API로 보내지 않을 것을 권장합니다. 로컬 가중치나 EU 호스팅 옵션이 더 낮은 위험의 경로입니다
+- <strong>DeepSeek API에는 세 가지 요인이 겹칩니다. 첫째: DeepSeek의 개인정보 처리방침(2026년 2월 10일판)에 따르면 운영 법인 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.는 개인정보를 중화인민공화국 내에서 수집·처리·저장하므로, EU에서 보내는 모든 API 호출은 GDPR 제5장(제44조 이하)의 제3국 이전이 됩니다. 둘째: 중국에는 EU 적정성 결정이 없습니다(EU-미국 데이터 프라이버시 프레임워크가 있는 미국과 다름). 셋째: 중국 법률은 PIPL 
+- 표준 계약 조항(SCCs)은 GDPR 제46조에 따른 이전 수단의 하나입니다. Schrems II 이후 수출자는 이전 영향 평가(TIA)에서 대상 국가의 법이 조항에 의한 데이터 보호를 실제로 가능하게 하는지도 평가해야 합니다. EDPB 권고 01/2020(2021년 6월 18일, 버전 2.0)은 본질적으로 동등한 보호 수준을 보장할 수 있는 보완 조치가 없다면 이전을 피하거나 중단하거나 종료해야 한다고 밝히고 있습니다. 중국에 대한 TIA가 민감 데이터에서 통과될 수 있는지는 의문입니다. 중국의 공개 의무가 계약상 보호와 충돌할 
+- 이는 프롬프트에 포함된 모든 개인정보에 적용됩니다: HR 기록, 고객 정보, 의료 메모, 법적 서신. 프롬프트에 이러한 데이터가 포함되어 있다면 DeepSeek API로 보내는 것은 SCCs만으로는 해결되지 않을 수 있는 규제 노출을 만듭니다. 공개 텍스트처럼 개인정보가 없는 프롬프트는 GDPR 문제가 더 작습니다.
+- 당국이 공개한 내용: 베를린 데이터 보호 책임자는 2025년 6월 27일 DeepSeek가 독일 이용자의 데이터가 중국에서 EU와 동등한 수준으로 보호된다는 점을 설득력 있게 입증하지 못했다고 밝혔습니다([보도자료, 독일어](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)). 이탈리
+- 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하고 중국에 대한 EU 적정성 결정이 없으므로, PromptQuorum의 평가에서 DeepSeek API는 LLM 사용 시 GDPR 위험이 가장 높은 축에 속합니다.
+- 개인정보를 DeepSeek API로 보내는 것은 중국으로 보내는 것이며, 중국 법은 기업에 국가와의 협력을 의무화할 수 있습니다. 계약이 이를 견디지 못할 수 있으므로 EU 조직은 API를 쓰기 전에 위험을 직접 평가해야 합니다.
+- <strong>DeepSeek 오픈 가중치 모델은 호스팅형 웹사이트·앱·API와 별개의 제품입니다. R1과 V4 가중치는 MIT 라이선스로 배포되고, 초기 V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다(일부 V3 릴리스는 MIT이므로 각 모델 카드를 확인하십시오). DeepSeek 서버에 연결하지 않고 자체 하드웨어에서 실행하면 가중치는 프롬프트를 DeepSeek로 보내지 않습니다.</strong> 이로써 DeepSeek로의 제44조 이전 문제를 피할 수 있으며, 이는 Qwen 또는 Llama 
+- 크기가 중요합니다. 전체 DeepSeek-R1은 6,710억 개 파라미터이며 Ollama 다운로드는 404 GB입니다. V4-Pro 모델 카드는 1.6조 개 파라미터를 명시합니다. 둘 다 데이터센터급 하드웨어가 필요합니다. 작은 Ollama 태그는 다른 모델입니다. Ollama 라이브러리(2026년 12월 22일 확인)에 따르면 deepseek-r1:7b는 Qwen 기반 증류 모델(다운로드 4.7 GB), deepseek-r1:8b는 Qwen3 기반 증류 모델(5.2 GB), deepseek-r1:70b는 Llama 기반 증류 모델
+- 로컬 DeepSeek에 남는 질문은 학습 데이터입니다. 확인한 범위에서 DeepSeek는 이 모델들의 학습에 사용된 데이터를 전부 설명한 문서를 공개하지 않았습니다. 의료, 법률, 공공 부문 같은 고보증 환경에서는 로컬 배포에서도 이 점이 관련될 수 있습니다. Qwen과 Llama의 모델 카드는 학습 데이터에 대해 상세한 정도가 다른 정보를 제공하므로, 사례에 맞게 모델 카드를 비교하십시오.
+- 이 페이지는 공개된 자료(예: [DeepSeek 개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(2026년 2월 10일판)과 여기에 링크한 감독 당국 공개 자료, 2026년 12월 22일 확인)에 기반한 일반 정보이며 법률 자문이 아닙니다. 위험 표는 PromptQuorum의 편집상 평가이며 데이터 보호 당국의 순위가 아닙니다. 당국에 관한 서술은 표시한 날짜에 공개된 내용을 설명하며, 이후 결정이 있을 수 있습니다. 구체적인 사례는 데
+- DeepSeek로 이전 없음, 라이선스는 카드 참조
+- Alibaba로 이전 없음, 라이선스는 카드 참조
+- 미국 업체, EU 지역은 위험을 줄일 뿐 제거 못함
+- DeepSeek의 어떤 이용 방식이 데이터를 중국으로 보냅니까?
+- DeepSeek의 웹사이트, 앱, API는 DeepSeek가 운영하는 호스팅형 서비스이며, [개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)은 개인정보가 중화인민공화국에 저장된다고 밝히고 있습니다. 계획 목적상 PromptQuorum은 세 가지를 모두 중국으로의 이전으로 취급합니다. 다운로드해 자체 하드웨어에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않습니다. DeepSeek 모델을 제공하는 제3자 호스트는 별도
+- SCCs는 GDPR 제46조에 따른 이전 수단의 하나입니다. DeepSeek의 처리방침은 필요한 경우 적절한 보호조치를 사용한다고만 밝히며, EU 고객을 위한 SCCs나 데이터 처리 계약의 공개된 제공은 찾지 못했습니다(2026년 12월 22일 확인). 의존하기 전에 DeepSeek에 서면으로 문의하십시오. 중국의 공개 의무를 따져 보는 이전 영향 평가도 필요합니다. EDPB 권고 01/2020에 따르면 본질적으로 동등한 보호 수준을 보장할 보완 조치가 없다면 이전은 피하거나 중단하거나 종료해야 합니다. 개인정보가 아닌 데이터(코드
+- 아닙니다. DeepSeek R1은 MIT 라이선스로 Hugging Face에 배포된 오픈 가중치 모델입니다. DeepSeek API([api.deepseek.com](https://api.deepseek.com))는 중국에 서버를 둔 별도의 클라우드 서비스입니다. GDPR 이전 위험은 API에 적용되며 가중치에는 해당되지 않습니다. Ollama로 R1을 로컬에서 실행하면 프롬프트가 어디로도 전송되지 않습니다. 작은 태그는 증류 모델이라는 점에 유의하십시오. <code>ollama run deepseek-r1:7b</code>는 Qw
+- DeepSeek의 개인정보 처리방침은 EU 이용자에 대해 무엇을 말합니까?
+- [처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(최종 업데이트 2026년 2월 10일)은 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.를 개인정보 처리자로 지정하고, 개인정보가 중화인민공화국에 저장되며 데이터가 모델 학습 및 개선에 사용될 수 있고 이용자 권리 중에 거부(opt-out)가 포함되어 있다고 밝힙니다. EEA, 스위스, 영국에 대해서는 법적 근거와 열람·삭제 등의 권리를 제시하고, Pr
+- EU 데이터 보호 당국이 DeepSeek에 조치를 취했습니까? 금지되어 있습니까?
+- 이탈리아 Garante는 2025년 1월 30일 즉시 효력으로 DeepSeek의 이탈리아 이용자 데이터 처리를 제한하도록 명령했으며, 그 사유로 EU 내 대리인 부재와 데이터의 중국 저장 등을 들었습니다([명령, 이탈리아어](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). 2026년 12월 22일 기준으로 Garante의 후속 결정은 찾지 못했습니다. 2025년 6월 27일 베를린 데이터 보호 책임자는 2025년 5월 6일 요청에 DeepSe
+- EU 밖의 당국도 DeepSeek에 조치를 취했습니까?
+- 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하는 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능과 한국어 처리방침을 추가했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www
+- DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
+- 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
+
+## 2026-12-22 (vs origin/main)
+- DeepSeek GDPR compliance: the API stores data in China with no EU adequacy decision, and Italy and Berlin acted. Local weights avoid the transfer.
+- PromptQuorum rates the DeepSeek API among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores data in China, and the EU has no adequacy decision for China. Local open-weight DeepSeek models send no prompts to DeepSeek and carry a different, much lower transfer
+- DeepSeek API: per its privacy policy (10 Feb 2026), data is stored in China; no EU adequacy decision for China
+- Italy\'s Garante limited processing on 30 Jan 2025; Berlin\'s commissioner reported the app on 27 Jun 2025, and Apple and Google declined to block it, per her 2025 report
+- Local weights: R1 and V4 are MIT, V3 and Coder V2 have their own licence; no prompts go to DeepSeek
+- Ist DeepSeek DSGVO-sicher?
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, V3 et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、V3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, V3 y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- According to its privacy policy (version of 10 February 2026), DeepSeek\'s services store personal data in China; the EU has no adequacy decision for China, so API calls are third-country transfers
+- Standard Contractual Clauses are one possible transfer tool, but a Transfer Impact Assessment for China is hard to pass for sensitive data; the Berlin commissioner stated in 2025 that DeepSeek did not convincingly show equivalent protection
+- Open-weight DeepSeek models run on your own hardware are a different case from the hosted app and API: R1 and V4 weights are MIT, while V3 and Coder V2 weights use the DeepSeek Model License
+- PromptQuorum recommends not sending personal data to the DeepSeek API until your data protection officer or lawyer has approved it; local weights or an EU-hosted option are the lower-risk routes
+- <strong>Three factors compound for the DeepSeek API. First: according to DeepSeek\'s privacy policy (version of 10 February 2026), the operator Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collects, processes and stores personal data in the People\'s Republic of China, so each API call from t
+- Standard Contractual Clauses (SCCs) are one transfer tool under Article 46 GDPR. After Schrems II, the exporter must also assess in a Transfer Impact Assessment (TIA) whether the destination country\'s law lets the clauses protect the data in practice. The EDPB\'s Recommendations 01/2020 (version 2.
+- This applies to any personal data in prompts: HR records, customer information, medical notes, legal correspondence. If prompts contain such data, sending them to the DeepSeek API creates regulatory exposure that SCCs alone may not resolve. Prompts without personal data, such as public text, raise a
+- What regulators have published: the Berlin Data Protection Commissioner stated on 27 June 2025 that DeepSeek had not convincingly shown that German users\' data in China is protected at a level equivalent to the EU\'s ([press release, German](https://www.datenschutz-berlin.de/pressemitteilung/berlin
+- According to its privacy policy, DeepSeek stores personal data in China, and the EU has no adequacy decision for China, so the DeepSeek API is among the highest GDPR risks for LLM use in PromptQuorum\'s assessment.
+- Sending personal data to the DeepSeek API means sending it to China, and Chinese law can require companies to cooperate with the state. A contract may not hold up against that, so an EU organisation has to assess the risk itself before using the API.
+- <strong>DeepSeek\'s open-weight models are a separate product from its hosted website, app and API. The R1 and V4 weights are published under the MIT licence; the original V3 and Coder V2 weights use the DeepSeek Model License (some V3 releases are MIT; check each model card). Run on your own hardwa
+- Size matters. The full DeepSeek-R1 has 671 billion parameters and its Ollama download is 404 GB; the V4-Pro model card lists 1.6 trillion parameters. Both need data-centre hardware. The small Ollama tags are different models: according to the Ollama library page (retrieved 22 December 2026), deepsee
+- One open question remains for local DeepSeek: training data. As far as we found, DeepSeek has not published a full description of the data used to train these models. For high-assurance environments (healthcare, legal, government) that may matter even for a local deployment. Qwen and Llama model car
+- This page is general information based on publicly documented sources (such as the [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version of 10 February 2026, and the regulator publications linked here, consulted on 22 December 2026), not legal advic
+- Data stored in China per policy; no adequacy decision
+- Needs DPO or legal sign-off first
+- DeepSeek local (open weights)
+- No transfer to DeepSeek; licence per model card
+- Acceptable; training data not fully published
+- No transfer to Alibaba; licence per model card
+- Suitable for data-sensitive use
+- US provider; EU region lowers, not removes, risk
+- DPA and transfer basis needed; prefer EU region
+- Which ways of using DeepSeek send data to China?
+- DeepSeek\'s website, app and API are hosted services run by DeepSeek, and its [privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) states that it stores personal data in the People\'s Republic of China. For planning purposes, PromptQuorum treats all three as transfe
+- Can I use the DeepSeek API with Standard Contractual Clauses for GDPR?
+- SCCs are one transfer tool under Article 46 GDPR. The DeepSeek privacy policy only says it will use appropriate safeguards where required; we found no published SCC or data processing agreement offer for EU customers (searched 22 December 2026), so ask DeepSeek in writing before relying on one. You 
+- No. DeepSeek-R1 is the open-weight model on Hugging Face under the MIT licence. The DeepSeek API ([api.deepseek.com](https://api.deepseek.com)) is a separate cloud service with servers in China. The GDPR transfer risk applies to the API, not to the weights. Running R1 locally with Ollama sends your 
+- What does DeepSeek\'s privacy policy say for EU users?
+- The [policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (last update 10 February 2026) names Hangzhou DeepSeek Artificial Intelligence Co., Ltd. as the data controller, states that personal data is stored in the People\'s Republic of China, and says data may be used to tra
+- Have EU data protection authorities acted against DeepSeek, and is it banned?
+- Italy\'s Garante ordered a limitation of processing of Italian users\' data by DeepSeek on 30 January 2025, with immediate effect, citing among other points the missing EU representative and the storage of data in China ([order, Italian](https://www.garanteprivacy.it/home/docweb/-/docweb-display/doc
+- Have authorities outside the EU acted on DeepSeek?
+- Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
+- What GDPR steps still apply if I run DeepSeek locally?
+- Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
+- DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- Laut Datenschutzerklärung (Stand 10. Februar 2026) speichern die DeepSeek-Dienste personenbezogene Daten in China; für China gibt es keinen EU-Angemessenheitsbeschluss, API-Aufrufe sind daher Drittlandübermittlungen
+- Standardvertragsklauseln sind ein mögliches Übermittlungsinstrument, doch eine Transferfolgenabschätzung für China ist bei sensiblen Daten schwer zu bestehen; die Berliner Beauftragte erklärte 2025, DeepSeek habe ein gleichwertiges Schutzniveau nicht überzeugend nachgewiesen
+- Open-Weight-Modelle von DeepSeek auf eigener Hardware sind etwas anderes als die gehostete App und API: R1- und V4-Gewichte stehen unter MIT, V3- und Coder-V2-Gewichte unter der DeepSeek Model License
+- PromptQuorum empfiehlt, personenbezogene Daten erst nach Freigabe durch Ihre Datenschutzbeauftragte bzw. Ihren Datenschutzbeauftragten oder Ihre Rechtsberatung an die DeepSeek-API zu senden; lokale Gewichte oder eine EU-gehostete Option sind die risikoärmeren Wege
+- <strong>Drei Faktoren wirken bei der DeepSeek-API zusammen. Erstens: Laut Datenschutzerklärung von DeepSeek (Stand 10. Februar 2026) erhebt, verarbeitet und speichert die Betreiberin Hangzhou DeepSeek Artificial Intelligence Co., Ltd. personenbezogene Daten in der Volksrepublik China, sodass jeder A
+- Standardvertragsklauseln (SCC) sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Nach Schrems II muss der Exporteur zusätzlich in einer Transferfolgenabschätzung (TFA) prüfen, ob das Recht des Ziellands den Schutz der Daten durch die Klauseln in der Praxis zulässt. Die EDSA-Empfehlungen 01/2020 (
+- Das gilt für alle personenbezogenen Daten in Prompts: Personalakten, Kundendaten, medizinische Notizen, Rechtskorrespondenz. Enthalten Prompts solche Daten, entsteht beim Senden an die DeepSeek-API ein regulatorisches Risiko, das SCC allein möglicherweise nicht beseitigen. Prompts ohne Personenbezug
+- Was Aufsichtsbehörden veröffentlicht haben: Die Berliner Beauftragte für Datenschutz erklärte am 27. Juni 2025, DeepSeek habe nicht überzeugend nachweisen können, dass Daten deutscher Nutzer:innen in China auf einem der EU gleichwertigen Niveau geschützt sind ([Pressemitteilung](https://www.datensch
+- Laut Datenschutzerklärung speichert DeepSeek personenbezogene Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss; die DeepSeek-API gehört daher nach Einschätzung von PromptQuorum zu den größten DSGVO-Risiken bei der LLM-Nutzung.
+- Wer personenbezogene Daten an die DeepSeek-API sendet, sendet sie nach China, und chinesisches Recht kann Unternehmen zur Zusammenarbeit mit dem Staat verpflichten. Ein Vertrag hält dem möglicherweise nicht stand, deshalb muss eine EU-Organisation das Risiko vor der Nutzung selbst bewerten.
+- <strong>Die Open-Weight-Modelle von DeepSeek sind ein eigenes Produkt neben der gehosteten Website, App und API. Die R1- und V4-Gewichte stehen unter der MIT-Lizenz; die ursprünglichen V3- und Coder-V2-Gewichte unter der DeepSeek Model License (einige V3-Versionen sind MIT; Modellkarte prüfen). Auf 
+- Die Größe ist entscheidend. Das vollständige DeepSeek-R1 hat 671 Milliarden Parameter, der Ollama-Download beträgt 404 GB; die Modellkarte von V4-Pro nennt 1,6 Billionen Parameter. Beides erfordert Rechenzentrums-Hardware. Die kleinen Ollama-Tags sind andere Modelle: Laut der Ollama-Bibliothek (gepr
+- Eine offene Frage bleibt bei lokalem DeepSeek: die Trainingsdaten. Soweit wir feststellen konnten, hat DeepSeek keine vollständige Beschreibung der Trainingsdaten veröffentlicht. In hochsicheren Umgebungen (Gesundheitswesen, Recht, Behörden) kann das auch bei lokalem Betrieb relevant sein. Die Model
+- Diese Seite bietet allgemeine Informationen auf Grundlage öffentlich dokumentierter Quellen (z. B. der [Datenschutzerklärung von DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), Stand 10. Februar 2026, und der hier verlinkten Veröffentlichungen von Aufsichtsbehörden, 
+- Laut Erklärung in China gespeichert; keine Angemessenheit
+- Erst DSB- oder Rechtsfreigabe einholen
+- DeepSeek lokal (Open Weights)
+- Kein Transfer an DeepSeek; Lizenz laut Modellkarte
+- Akzeptabel; Trainingsdaten nicht vollständig veröffentlicht
+- Kein Transfer an Alibaba; Lizenz laut Modellkarte
+- Für datensensible Nutzung geeignet
+- US-Anbieter; EU-Region senkt, beseitigt Risiko nicht
+- AVV und Transfergrundlage nötig; EU-Region bevorzugen
+- Welche Arten der DeepSeek-Nutzung senden Daten nach China?
+- Website, App und API von DeepSeek sind gehostete Dienste von DeepSeek, und die [Datenschutzerklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden. Zu Planungszwecken behandelt PromptQuorum all
+- SCC sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Die Datenschutzerklärung von DeepSeek sagt nur, dass bei Bedarf geeignete Garantien genutzt werden; ein veröffentlichtes SCC- oder Auftragsverarbeitungs-Angebot für EU-Kunden haben wir nicht gefunden (geprüft am 22. Dezember 2026). Fragen Sie 
+- Nein. DeepSeek-R1 ist das Open-Weight-Modell auf Hugging Face unter MIT-Lizenz. Die DeepSeek-API ([api.deepseek.com](https://api.deepseek.com)) ist ein separater Cloud-Dienst mit Servern in China. Das DSGVO-Transferrisiko betrifft die API, nicht die Gewichte. Wird R1 lokal mit Ollama ausgeführt, geh
+- Was steht in der Datenschutzerklärung von DeepSeek für EU-Nutzer?
+- Die [Erklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (letzte Aktualisierung 10. Februar 2026) nennt Hangzhou DeepSeek Artificial Intelligence Co., Ltd. als Verantwortliche, besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden, und dass Da
+- Sind EU-Datenschutzbehörden gegen DeepSeek vorgegangen, und ist DeepSeek verboten?
+- Die italienische Garante ordnete am 30. Januar 2025 mit sofortiger Wirkung eine Beschränkung der Verarbeitung der Daten italienischer Nutzer durch DeepSeek an und nannte unter anderem den fehlenden EU-Vertreter und die Speicherung der Daten in China ([Anordnung, italienisch](https://www.garantepriva
+- Haben Behörden außerhalb der EU gegen DeepSeek gehandelt?
+- Ja. Die japanische Datenschutzbehörde (Personal Information Protection Commission) veröffentlichte am 3. Februar 2025 (aktualisiert am 5. März 2025) einen Hinweis, wonach von DeepSeek erhobene Daten einschließlich personenbezogener Informationen auf Servern in China gespeichert werden und chinesisch
+- Welche DSGVO-Pflichten bleiben, wenn ich DeepSeek lokal betreibe?
+- Der Betrieb der Gewichte auf eigener Hardware beseitigt die Übermittlung an DeepSeek, nicht Ihre übrigen Pflichten. Betreibt ein Hosting- oder GPU-Miet-Anbieter das Modell für Sie, ist er Auftragsverarbeiter, und Art. 28 DSGVO verlangt einen Vertrag mit ihm. Eine Datenschutz-Folgenabschätzung kann n
+- Nach Einschätzung von PromptQuorum entsteht das geringste Transferrisiko bei jedem lokal betriebenen Open-Weight-Modell ohne externe API-Aufrufe (Qwen, Llama oder DeepSeek-Gewichte). Die Transparenz bei Trainingsdaten unterscheidet sich je Modell; vergleichen Sie die Modellkarten. Ein strukturiertes
+- DeepSeek est-il conforme au RGPD ? API vs local 2026
+- DeepSeek en entreprise et RGPD : l\'API stocke les données en Chine, sans adéquation ; l\'Italie et Berlin sont intervenues. Le local évite le transfert.
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, V3 et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- Selon sa politique de confidentialité (version du 10 février 2026), les services DeepSeek stockent les données personnelles en Chine ; l\'UE n\'a pas de décision d\'adéquation pour la Chine, donc les appels API sont des transferts vers un pays tiers
+- Les CCT sont un instrument de transfert possible, mais une évaluation d\'impact du transfert (EIT) pour la Chine est difficile à valider pour les données sensibles ; la commissaire de Berlin a indiqué en 2025 que DeepSeek n\'avait pas démontré de façon convaincante une protection équivalente
+- Les modèles open-weight DeepSeek exécutés sur votre matériel diffèrent de l\'application et de l\'API hébergées : les poids R1 et V4 sont sous licence MIT, ceux de V3 et Coder V2 sous la DeepSeek Model License
+- PromptQuorum recommande de ne pas envoyer de données personnelles à l\'API DeepSeek avant validation par votre délégué à la protection des données ou un juriste ; les poids locaux ou une option hébergée dans l\'UE sont les voies à moindre risque
+- <strong>Trois facteurs se cumulent pour l\'API DeepSeek. Premièrement : selon la politique de confidentialité de DeepSeek (version du 10 février 2026), l\'exploitant Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collecte, traite et stocke les données personnelles en République populaire de Chi
+- Les clauses contractuelles types (CCT) sont un instrument de transfert prévu à l\'article 46 du RGPD. Depuis Schrems II, l\'exportateur doit aussi évaluer, dans une évaluation d\'impact du transfert (EIT), si le droit du pays de destination permet aux clauses de protéger réellement les données. Les 
+- Cela vaut pour toutes les données personnelles contenues dans les prompts : dossiers RH, données clients, notes médicales, correspondance juridique. Si vos prompts en contiennent, leur envoi à l\'API DeepSeek crée une exposition réglementaire que les CCT seules peuvent ne pas résoudre. Des prompts s
+- Ce que les autorités ont publié : la commissaire de Berlin à la protection des données a déclaré le 27 juin 2025 que DeepSeek n\'avait pas démontré de façon convaincante que les données d\'utilisateurs allemands en Chine sont protégées à un niveau équivalent à celui de l\'UE ([communiqué, en alleman
+- Selon sa politique de confidentialité, DeepSeek stocke les données personnelles en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine ; l\'API DeepSeek figure donc, selon l\'évaluation de PromptQuorum, parmi les risques RGPD les plus élevés pour un LLM.
+- Envoyer des données personnelles à l\'API DeepSeek revient à les envoyer en Chine, et le droit chinois peut obliger les entreprises à coopérer avec l\'État. Un contrat peut ne pas y résister : une organisation de l\'UE doit donc évaluer elle-même le risque avant d\'utiliser l\'API.
+- <strong>Les modèles open-weight de DeepSeek sont un produit distinct de son site, de son application et de son API hébergés. Les poids R1 et V4 sont publiés sous licence MIT ; ceux de V3 (version d\'origine) et de Coder V2 sont sous la DeepSeek Model License (certaines versions de V3 sont sous MIT ;
+- La taille compte. DeepSeek-R1 complet compte 671 milliards de paramètres et son téléchargement Ollama pèse 404 Go ; la fiche modèle de V4-Pro indique 1,6 billion de paramètres. Les deux exigent du matériel de centre de données. Les petits tags Ollama sont d\'autres modèles : selon la bibliothèque Ol
+- Une question reste ouverte pour DeepSeek local : les données d\'entraînement. À notre connaissance, DeepSeek n\'a pas publié de description complète des données utilisées pour entraîner ces modèles. Pour les environnements à haute assurance (santé, juridique, administration), cela peut compter même 
+- Cette page fournit des informations générales fondées sur des sources publiques (par exemple la [politique de confidentialité de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version du 10 février 2026, et les publications d\'autorités liées ici, consultées le 22 d
+- DeepSeek appli / web / API
+- Stockage en Chine selon la politique ; pas d\'adéquation
+- Validation DPO ou juridique préalable
+- DeepSeek local (open weights)
+- Pas de transfert à DeepSeek ; licence selon la fiche
+- Acceptable ; données d\'entraînement non publiées en entier
+- Pas de transfert à Alibaba ; licence selon la fiche
+- Adapté aux usages sensibles
+- Fournisseur US ; région UE réduit le risque sans l\'éliminer
+- DPA et base de transfert requis ; région UE préférée
+- Quelles utilisations de DeepSeek envoient des données en Chine ?
+- Le site, l\'application et l\'API de DeepSeek sont des services hébergés exploités par DeepSeek, et sa [politique de confidentialité](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indique que les données personnelles sont stockées en République populaire de Chine. Pour la pla
+- Les CCT sont un instrument de transfert prévu à l\'article 46 du RGPD. La politique de DeepSeek dit seulement que des garanties appropriées seront utilisées lorsque c\'est requis ; nous n\'avons trouvé aucune offre publiée de CCT ni d\'accord de sous-traitance pour les clients de l\'UE (consulté le 
+- Non. DeepSeek-R1 est le modèle open-weight publié sur Hugging Face sous licence MIT. L\'API DeepSeek ([api.deepseek.com](https://api.deepseek.com)) est un service cloud distinct dont les serveurs sont en Chine. Le risque de transfert RGPD concerne l\'API, pas les poids. Exécuter R1 en local avec Oll
+- Que dit la politique de confidentialité de DeepSeek pour les utilisateurs de l\'UE ?
+- La [politique](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (dernière mise à jour le 10 février 2026) désigne Hangzhou DeepSeek Artificial Intelligence Co., Ltd. comme responsable du traitement, indique que les données personnelles sont stockées en République populaire de Ch
+- Qu\'est-ce que la PIPL et pourquoi est-ce important pour le RGPD ?
+- Des autorités de l\'UE ont-elles agi contre DeepSeek, et est-il interdit ?
+- Le Garante italien a ordonné le 30 janvier 2025, avec effet immédiat, une limitation du traitement des données des utilisateurs italiens par DeepSeek, en citant notamment l\'absence de représentant dans l\'UE et le stockage des données en Chine ([décision, en italien](https://www.garanteprivacy.it/h
+- Des autorités hors de l\'UE ont-elles agi contre DeepSeek ?
+- Oui. La Commission japonaise de protection des informations personnelles a publié le 3 février 2025 (mise à jour le 5 mars 2025) un avis indiquant que les données obtenues par DeepSeek, y compris des informations personnelles, sont stockées sur des serveurs en Chine et que le droit chinois s\'y appl
+- Quelles obligations RGPD restent si j\'exécute DeepSeek en local ?
+- Exécuter les poids sur votre propre matériel supprime le transfert vers DeepSeek, pas vos autres obligations. Si un hébergeur ou un loueur de GPU fait tourner le modèle pour vous, il est sous-traitant et l\'article 28 du RGPD exige un contrat avec lui. Une analyse d\'impact relative à la protection 
+- Selon l\'évaluation de PromptQuorum, le risque de transfert le plus faible vient de tout modèle open-weight exécuté en local sans appel API externe (poids Qwen, Llama ou DeepSeek). La transparence sur les données d\'entraînement varie selon le modèle : comparez les fiches modèles. Consultez la <a hr
+- DeepSeekのGDPR危険性｜APIとローカル比較
+- DeepSeek APIはデータを中国に保存し、EUの十分性認定がありません。イタリアとベルリンが措置を取りました。ローカル実行なら移転を避けられます。
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、V3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- プライバシーポリシー（2026年2月10日版）によれば、DeepSeekのサービスは個人データを中国に保存します。中国にはEUの十分性認定がないため、APIの呼び出しは第三国移転になります
+- SCCは移転手段の一つですが、中国についてのTIAは機微データでは通過が難しく、ベルリンの監督官は2025年に、DeepSeekが同等の保護水準を十分に示せなかったと述べました
+- 自社のハードウェアで動かすDeepSeekのオープンウェイトモデルは、ホスト型のアプリやAPIとは別物です。R1とV4の重みはMIT、V3とCoder V2の重みはDeepSeek Model Licenseです
+- PromptQuorumは、データ保護責任者または弁護士の承認を得るまで、個人データをDeepSeek APIに送らないことを推奨します。ローカル重みやEUホストの選択肢が低リスクの道です
+- <strong>DeepSeek APIでは3つの要因が重なります。第一：DeepSeekのプライバシーポリシー（2026年2月10日版）によれば、運営会社Hangzhou DeepSeek Artificial Intelligence Co., Ltd.は個人データを中華人民共和国内で収集・処理・保存するため、EUからのAPI呼び出しはすべてGDPR第5章（第44条以下）の第三国移転になります。第二：中国にはEUの十分性認定がありません（EU-USデータプライバシーフレームワークのある米国とは異なります）。第三：中国法は、PIPLに加えて特に国家情報法とデータセキュリティ法により、組織に国
+- 標準契約条項（SCC）はGDPR第46条の移転手段の一つです。Schrems II以降、輸出者は、移転先国の法律によって条項が実際にデータを保護できるかを、移転影響評価（TIA）で評価する必要もあります。EDPBの勧告01/2020（2021年6月18日、バージョン2.0）は、実質的に同等の保護を確保できる補完的措置がない場合、移転を避け、停止し、または終了しなければならないとしています。中国について機微データでTIAを通過できるかは疑問です。中国法上の開示義務が契約上の保護と衝突し得るためです。これはデータ保護責任者が評価すべき事項であり、当局の認定ではありません。
+- これはプロンプトに含まれるすべての個人データ（人事記録、顧客情報、医療メモ、法的書類）に当てはまります。そうしたデータをDeepSeek APIに送ると、SCCだけでは解消できない規制上のリスクが生じ得ます。公開テキストなど個人データを含まないプロンプトでは、GDPR上の問題は小さくなります。
+- 監督当局が公表した内容：ベルリンのデータ保護監督官は2025年6月27日、DeepSeekはドイツの利用者のデータが中国でEUと同等の水準で保護されていることを説得力をもって示せなかったと述べました（[プレスリリース、ドイツ語](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。イタリアのGaranteは20
+- プライバシーポリシーによればDeepSeekは個人データを中国に保存し、中国にはEUの十分性認定がないため、PromptQuorumの評価では、DeepSeek APIはLLM利用におけるGDPRリスクが最も高い部類に入ります。
+- 個人データをDeepSeek APIに送ることは中国に送ることを意味し、中国法は企業に国家への協力を義務付けることがあります。契約がそれに耐えられない可能性があるため、EUの組織は利用前に自らリスクを評価する必要があります。
+- <strong>DeepSeekのオープンウェイトモデルは、ホスト型のウェブサイト、アプリ、APIとは別製品です。R1とV4の重みはMITライセンスで公開されており、当初のV3とCoder V2の重みはDeepSeek Model Licenseです（一部のV3リリースはMITのため、各モデルカードで確認してください）。DeepSeekのサーバーに接続せず自社のハードウェアで実行すれば、重みはプロンプトをDeepSeekに送りません。</strong>これによりDeepSeekへの第44条の移転は避けられます。ローカルのQwenやLlamaと同様です。セキュリティ、アクセス管理、保存期間、利用
+- サイズが重要です。完全版のDeepSeek-R1は6710億パラメータで、Ollamaのダウンロードは404 GBです。V4-Proのモデルカードは1.6兆パラメータとしています。いずれもデータセンター級のハードウェアが必要です。小さなOllamaタグは別のモデルです。Ollamaライブラリ（2026年12月22日確認）によれば、deepseek-r1:7bはQwenベースの蒸留モデル（ダウンロード4.7 GB）、deepseek-r1:8bはQwen3ベースの蒸留モデル（5.2 GB）、deepseek-r1:70bはLlamaベースの蒸留モデル（43 GB）です。各蒸留モデルにはベースモデ
+- ローカルDeepSeekに残る問題は訓練データです。確認できた範囲では、DeepSeekはこれらのモデルの訓練に使ったデータの全容を公開していません。医療・法務・政府などの高保証環境では、ローカル展開でもこの点が関係する場合があります。QwenやLlamaのモデルカードには訓練データに関する情報が詳しさに差はあれ載っているため、ご自身のケースで比較してください。
+- このページは公開情報（例：[DeepSeekのプライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）や、ここにリンクした監督当局の公表資料。2026年12月22日確認）に基づく一般的な情報であり、法的助言ではありません。リスク表はPromptQuorum編集部の評価であり、データ保護当局によるランキングではありません。当局に関する記述は、示した日付時点で公表された内容であり、その後の決定が存在する可能性があります。個別のケースについては、データ保護責任者または弁
+- DeepSeekへの移転なし、ライセンスはカード参照
+- Alibabaへの移転なし、ライセンスはカード参照
+- DeepSeekのどの使い方でデータが中国に送られますか？
+- DeepSeekのウェブサイト、アプリ、APIはDeepSeekが運営するホスト型サービスで、[プライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)は個人データが中華人民共和国内に保存されると述べています。PromptQuorumは計画上、この3つをいずれも中国への移転として扱います。ダウンロードして自社のハードウェアで動かすオープンウェイトモデルは、プロンプトをDeepSeekに送りません。DeepSeekのモデルを提供するサードパーティのホストは別の事業者で、ポリシーもサーバーの所
+- SCCはGDPR第46条の移転手段の一つです。DeepSeekのポリシーは、必要な場合に適切な保護措置を用いるとだけ述べており、EU顧客向けのSCCやデータ処理契約の公開された提供は確認できませんでした（2026年12月22日確認）。頼る前にDeepSeekへ書面で確認してください。中国法上の開示義務を考慮する移転影響評価（TIA）も必要です。EDPBの勧告01/2020によれば、実質的に同等の保護を確保できる補完的措置がない場合、移転は避け、停止し、または終了しなければなりません。個人データを含まないデータ（コード、公開テキスト）では、GDPRの移転問題は同じ形では生じません。
+- いいえ。DeepSeek R1は、MITライセンスでHugging Faceに公開されているオープンウェイトモデルです。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）は、サーバーが中国にある別のクラウドサービスです。GDPRの移転リスクはAPIに関するもので、重みには当てはまりません。OllamaでR1をローカル実行すれば、プロンプトはどこにも送信されません。小さなタグは蒸留モデルである点に注意してください。<code>ollama run deepseek-r1:7b</code>はQwenベース、8bタグはQwen3ベー
+- DeepSeekのプライバシーポリシーはEUの利用者について何と述べていますか？
+- [ポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最終更新2026年2月10日）は、Hangzhou DeepSeek Artificial Intelligence Co., Ltd.を管理者とし、個人データは中華人民共和国内に保存されること、データはモデルの訓練・改善に使われ得ること（利用者の権利としてオプトアウトが挙げられています）を述べています。EEA、スイス、英国向けには法的根拠とアクセス・消去などの権利を示し、EUおよび英国の代理人としてPrighter Groupを挙げています
+- PIPLとは何ですか？なぜGDPRにとって重要ですか？
+- EUのデータ保護当局はDeepSeekに措置を取りましたか。禁止されていますか？
+- イタリアのGaranteは2025年1月30日、即時の効力でDeepSeekによるイタリア利用者のデータ処理の制限を命じ、とりわけEU内の代理人の不在とデータの中国での保存を挙げました（[命令、イタリア語](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。2026年12月22日時点で、Garanteによる後続の決定は確認できませんでした。2025年6月27日、ベルリンのデータ保護監督官は、2025年5月6日の要請にDeepSeekが応じなかったため、デジタルサービス法（DSA）第16条に基
+- EU以外の当局はDeepSeekに対して措置を取りましたか？
+- はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するクラウド事業者Volcano Engineへ、サービス開始時に利用者の同意なく送信していたと発
+- DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
+- 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- DeepSeek符合GDPR吗？API与本地权重对比
+- DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- 据其隐私政策（2026年2月10日版），DeepSeek的服务将个人数据存储在中国；欧盟对中国没有充分性认定，因此API调用属于第三国传输
+- SCCs是可能的传输工具，但针对中国的TIA在敏感数据上很难通过；柏林专员在2025年表示，DeepSeek未能令人信服地证明提供同等保护
+- 在自有硬件上运行的DeepSeek开源权重模型不同于托管的应用和API：R1和V4权重为MIT，V3和Coder V2权重适用DeepSeek Model License
+- PromptQuorum建议，在数据保护官或律师批准之前，不要把个人数据发送到DeepSeek API；本地权重或欧盟托管选项风险更低
+- <strong>DeepSeek API有三个叠加因素。第一：据DeepSeek的隐私政策（2026年2月10日版），运营方Hangzhou DeepSeek Artificial Intelligence Co., Ltd.在中华人民共和国境内收集、处理并存储个人数据，因此来自欧盟的每次API调用都构成GDPR第五章（第44条起）所指的第三国传输。第二：欧盟对中国没有充分性认定（与拥有欧美数据隐私框架的美国不同）。第三：中国法律，尤其是《国家情报法》和《数据安全法》以及PIPL，可以要求组织配合国家机关；该政策称，DeepSeek在其认为为遵守法律、法律程序或政府要求所必需时，可与执法机构和
+- 标准合同条款（SCCs）是GDPR第46条规定的传输工具之一。Schrems II之后，数据输出方还必须通过传输影响评估（TIA）评估目的地国法律是否使这些条款在实践中真正保护数据。EDPB第01/2020号建议（2021年6月18日，2.0版）指出，如果没有任何补充措施能够确保实质等同的保护水平，就必须避免、中止或终止该传输。针对中国的TIA能否在敏感数据上通过，存在疑问，因为中国的披露义务可能与合同保护相冲突。这应由您的数据保护官评估，并非监管机构的结论。
+- 这适用于提示词中的所有个人数据：HR记录、客户信息、医疗笔记、法律文件。如果提示词包含此类数据，发送到DeepSeek API会产生SCCs单独可能无法解决的监管风险。不含个人数据的提示词（如公开文本）带来的GDPR问题较小。
+- 监管机构已发布的内容：柏林数据保护专员于2025年6月27日表示，DeepSeek未能令人信服地证明德国用户在中国的数据受到与欧盟同等水平的保护（[新闻稿，德文](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。意大利Garante于2025年1月30日下令限制处理（[决定，意大利文](https://ww
+- 据其隐私政策，DeepSeek将个人数据存储在中国，而欧盟对中国没有充分性认定；因此按PromptQuorum的评估，DeepSeek API是使用LLM时GDPR风险最高的选项之一。
+- 把个人数据发送到DeepSeek API，就是把数据发往中国，而中国法律可以要求企业配合国家。合同可能无法抵御这一点，因此欧盟组织在使用API之前必须自行评估风险。
+- <strong>DeepSeek的开源权重模型与其托管的网站、应用和API是不同的产品。R1和V4的权重以MIT许可发布；最初的V3和Coder V2权重适用DeepSeek Model License（部分V3版本为MIT，请查看各模型卡）。在自有硬件上运行、不连接DeepSeek服务器时，这些权重不会向DeepSeek发送提示词。</strong>这避免了向DeepSeek传输所涉的第44条问题，与本地Qwen或Llama相同。安全、访问控制、保留期限以及与所用托管服务商的合同等其他GDPR义务，仍适用于您自己的部署。
+- 体量很重要。完整的DeepSeek-R1有6710亿参数，Ollama下载量为404 GB；V4-Pro模型卡列出1.6万亿参数。两者都需要数据中心级硬件。小型Ollama标签是不同的模型：据Ollama库页面（2026年12月22日查看），deepseek-r1:7b是基于Qwen的蒸馏模型（下载4.7 GB），deepseek-r1:8b是基于Qwen3的蒸馏模型（5.2 GB），deepseek-r1:70b是基于Llama的蒸馏模型（43 GB）。每个蒸馏模型还适用其基础模型的许可条款，请阅读模型卡。
+- 本地DeepSeek仍有一个未决问题：训练数据。据我们所查，DeepSeek没有公布这些模型所用训练数据的完整说明。对于高保证环境（医疗、法律、政府），即使是本地部署，这一点也可能相关。Qwen和Llama的模型卡对训练数据提供了详略不一的信息，请结合您的情况对比模型卡。
+- 本页提供基于公开来源（如[DeepSeek隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）以及此处链接的监管机构公开文件，2026年12月22日查看）的一般信息，不构成法律建议。风险表是PromptQuorum的编辑评估，并非数据保护机构的排名。关于监管机构的表述反映其在所示日期发布的内容，之后可能有新的决定。请让您的数据保护官或律师评估您的具体情况。
+- DeepSeek的网站、应用和API都是DeepSeek运营的托管服务，其[隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)称个人数据存储在中华人民共和国。出于规划目的，PromptQuorum将三者都视为向中国的传输。下载后在自有硬件上运行的开源权重模型不会向DeepSeek发送提示词。提供DeepSeek模型的第三方托管方是独立的服务商，有各自的政策和服务器位置，请逐一核查。
+- SCCs是GDPR第46条规定的传输工具之一。DeepSeek的政策只说在需要时会采取适当保障措施；我们未找到面向欧盟客户公开提供的SCCs或数据处理协议（2026年12月22日查看），因此请在依赖之前书面向DeepSeek确认。您还需要一份权衡中国披露义务的传输影响评估：按EDPB第01/2020号建议，如果没有补充措施能确保实质等同的保护水平，就必须避免、中止或终止传输。对于非个人数据（代码、公开文本），GDPR传输问题的情形有所不同。
+- 不是。DeepSeek-R1是以MIT许可发布在Hugging Face上的开源权重模型。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）是服务器位于中国的独立云服务。GDPR传输风险适用于API，而非权重。通过Ollama本地运行R1，提示词不会发往任何地方。请注意，小型标签是蒸馏模型：<code>ollama run deepseek-r1:7b</code>基于Qwen，8b标签基于Qwen3，70b标签基于Llama，除MIT许可外还适用各基础模型的许可条款。
+- 该[政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最近更新于2026年2月10日）将Hangzhou DeepSeek Artificial Intelligence Co., Ltd.列为数据控制者，称个人数据存储在中华人民共和国，并称数据可用于训练和改进其模型，用户权利中列有退出（opt-out）选项。对于欧洲经济区、瑞士和英国，它列出了法律依据以及访问、删除等权利，并指定Prighter Group为欧盟和英国的代表。它还允许在DeepSeek认为为遵守法律、法律程序或政府要求所必需时，
+- 欧盟数据保护机构是否对DeepSeek采取过行动？它被禁止了吗？
+- 意大利Garante于2025年1月30日下令立即限制DeepSeek处理意大利用户的数据，并特别提到未指定欧盟代表以及数据存储在中国（[决定，意大利文](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。截至2026年12月22日，我们未找到Garante的后续决定。2025年6月27日，柏林数据保护专员在DeepSeek未回应其2025年5月6日的要求后，依据《数字服务法》（DSA）第16条，将DeepSeek应用作为非法内容向苹果和谷歌举报（[新闻稿，德文](https://www.d
+- 欧盟以外的监管机构是否对DeepSeek采取过行动？
+- 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司）；DeepSeek已于2025年4月10日停止该传输，增加了退出训练使用的选
+- 在本地运行DeepSeek时，还有哪些GDPR义务？
+- 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- DeepSeek é seguro para o RGPD? API ou local 2026
+- O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
+- A PromptQuorum coloca a API do DeepSeek entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados na China, e a UE não tem decisão de adequação para a China. Pesos abertos executados localmente não enviam prompts ao DeepSeek.
+- API do DeepSeek: segundo sua política (10 fev. 2026), dados armazenados na China; sem decisão de adequação da UE para a China
+- A Garante italiana limitou o tratamento em 30 jan. 2025; a comissária de Berlim denunciou o app em 27 jun. 2025 e Apple e Google recusaram bloquear, segundo seu relatório de 2025
+- Pesos locais: R1 e V4 são MIT, V3 e Coder V2 têm licença própria; nenhum prompt vai ao DeepSeek
+- Segundo sua política de privacidade (versão de 10 de fevereiro de 2026), os serviços do DeepSeek armazenam dados pessoais na China; a UE não tem decisão de adequação para a China, então chamadas à API são transferências para país terceiro
+- As CCT são um instrumento de transferência possível, mas uma Avaliação de Impacto da Transferência (AIT) para a China é difícil de superar com dados sensíveis; a comissária de Berlim declarou em 2025 que o DeepSeek não demonstrou de forma convincente proteção equivalente
+- Os modelos de pesos abertos do DeepSeek executados no seu hardware são diferentes do app e da API hospedados: os pesos do R1 e do V4 são MIT, e os do V3 e do Coder V2 usam a DeepSeek Model License
+- A PromptQuorum recomenda não enviar dados pessoais à API do DeepSeek antes da aprovação do seu encarregado de proteção de dados ou de um advogado; pesos locais ou uma opção hospedada na UE são os caminhos de menor risco
+- <strong>Três fatores se acumulam na API do DeepSeek. Primeiro: segundo a política de privacidade do DeepSeek (versão de 10 de fevereiro de 2026), a operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. coleta, trata e armazena dados pessoais na República Popular da China, de modo que cada ch
+- As Cláusulas Contratuais Padrão (CCT) são um instrumento de transferência do artigo 46 do RGPD. Após o Schrems II, o exportador deve ainda avaliar, em uma Avaliação de Impacto da Transferência (AIT), se a lei do país de destino permite que as cláusulas protejam de fato os dados. As Recomendações 01/
+- Isso vale para qualquer dado pessoal nos prompts: registros de RH, informações de clientes, notas médicas, correspondência jurídica. Se seus prompts contiverem esses dados, enviá-los à API do DeepSeek cria exposição regulatória que as CCT sozinhas podem não resolver. Prompts sem dados pessoais, como
+- O que as autoridades publicaram: a Comissária de Proteção de Dados de Berlim declarou em 27 de junho de 2025 que o DeepSeek não demonstrou de forma convincente que os dados de usuários alemães na China estejam protegidos em nível equivalente ao da UE ([comunicado, em alemão](https://www.datenschutz-
+- Segundo sua política de privacidade, o DeepSeek armazena dados pessoais na China e a UE não tem decisão de adequação para a China; por isso, na avaliação da PromptQuorum, a API do DeepSeek está entre os maiores riscos de RGPD ao usar LLMs.
+- Enviar dados pessoais à API do DeepSeek é enviá-los à China, e a lei chinesa pode obrigar empresas a cooperar com o Estado. Um contrato pode não resistir a isso, então uma organização da UE precisa avaliar o risco por conta própria antes de usar a API.
+- <strong>Os modelos de pesos abertos do DeepSeek são um produto distinto do seu site, app e API hospedados. Os pesos do R1 e do V4 são publicados sob licença MIT; os do V3 (versão original) e do Coder V2 usam a DeepSeek Model License (algumas versões do V3 são MIT; confira a ficha de cada modelo). Ex
+- O tamanho importa. O DeepSeek-R1 completo tem 671 bilhões de parâmetros e seu download no Ollama é de 404 GB; a ficha do V4-Pro lista 1,6 trilhão de parâmetros. Ambos exigem hardware de data center. As tags pequenas do Ollama são outros modelos: segundo a biblioteca do Ollama (consultada em 22 de de
+- Resta uma pergunta em aberto para o DeepSeek local: os dados de treinamento. Até onde conseguimos verificar, o DeepSeek não publicou uma descrição completa dos dados usados para treinar esses modelos. Em ambientes de alta garantia (saúde, jurídico, governo), isso pode ser relevante mesmo em implanta
+- Esta página traz informações gerais baseadas em fontes públicas (por exemplo, a [política de privacidade do DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versão de 10 de fevereiro de 2026, e as publicações de autoridades citadas aqui, consultadas em 22 de dezembro 
+- Dados na China segundo a política; sem adequação
+- Obter aval do DPO ou jurídico antes
+- DeepSeek local (pesos abertos)
+- Sem transferência ao DeepSeek; licença na ficha
+- Aceitável; dados de treino não totalmente públicos
+- Sem transferência à Alibaba; licença na ficha
+- Adequado para uso com dados sensíveis
+- Provedor dos EUA; região UE reduz, não elimina
+- DPA e base de transferência; preferir região UE
+- Quais formas de usar o DeepSeek enviam dados à China?
+- O site, o app e a API do DeepSeek são serviços hospedados operados pelo DeepSeek, e sua [política de privacidade](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) afirma que armazena dados pessoais na República Popular da China. Para fins de planejamento, a PromptQuorum trata os
+- As CCT são um instrumento de transferência do artigo 46 do RGPD. A política do DeepSeek diz apenas que usará salvaguardas adequadas quando necessário; não encontramos oferta publicada de CCT nem de contrato de operador para clientes da UE (consultado em 22 de dezembro de 2026), então peça por escrit
+- Não. DeepSeek-R1 é o modelo de pesos abertos publicado no Hugging Face sob licença MIT. A API do DeepSeek ([api.deepseek.com](https://api.deepseek.com)) é um serviço de nuvem distinto, com servidores na China. O risco de transferência do RGPD se aplica à API, não aos pesos. Executar o R1 localmente 
+- O que a política de privacidade do DeepSeek diz para usuários da UE?
+- A [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última atualização em 10 de fevereiro de 2026) nomeia a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como controladora, afirma que os dados pessoais são armazenados na República Popular da China e que os dados
+- As autoridades da UE agiram contra o DeepSeek, e ele é proibido?
+- A Garante italiana determinou em 30 de janeiro de 2025, com efeito imediato, uma limitação do tratamento de dados de usuários italianos pelo DeepSeek, citando entre outros pontos a ausência de representante na UE e o armazenamento dos dados na China ([decisão, em italiano](https://www.garanteprivacy
+- Autoridades fora da UE agiram contra o DeepSeek?
+- Sim. A Comissão de Proteção de Informações Pessoais do Japão publicou em 3 de fevereiro de 2025 (atualizado em 5 de março de 2025) um aviso afirmando que os dados obtidos pelo DeepSeek, incluindo informações pessoais, são armazenados em servidores na China e que a legislação chinesa se aplica a eles
+- Quais obrigações do RGPD continuam se eu executar o DeepSeek localmente?
+- Executar os pesos no seu próprio hardware elimina a transferência ao DeepSeek, não as suas demais obrigações. Se um provedor de hospedagem ou de aluguel de GPU executa o modelo por você, esse provedor é operador e o artigo 28 do RGPD exige um contrato com ele. Pode ser necessária uma avaliação de im
+- Na avaliação da PromptQuorum, o menor risco de transferência vem de qualquer modelo de pesos abertos executado localmente, sem chamadas a APIs externas (pesos de Qwen, Llama ou DeepSeek). A transparência sobre dados de treinamento varia conforme o modelo, então compare as fichas. Consulte a <a href=
+- ¿DeepSeek es segura? RGPD, API y pesos locales 2026
+- ¿Es segura DeepSeek bajo el RGPD? La API guarda datos en China sin adecuación; Italia y Berlín actuaron. Los pesos locales evitan la transferencia.
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, V3 y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- Según su política de privacidad (versión del 10 de febrero de 2026), los servicios de DeepSeek almacenan datos personales en China; la UE no tiene decisión de adecuación para China, por lo que las llamadas a la API son transferencias a un tercer país
+- Las CCT son un instrumento de transferencia posible, pero una evaluación de impacto de la transferencia (EIT) para China es difícil de superar con datos sensibles; la comisionada de Berlín afirmó en 2025 que DeepSeek no demostró de forma convincente una protección equivalente
+- Los modelos de pesos abiertos de DeepSeek ejecutados en tu hardware son distintos de la app y la API alojadas: los pesos de R1 y V4 son MIT, y los de V3 y Coder V2 usan la DeepSeek Model License
+- PromptQuorum recomienda no enviar datos personales a la API de DeepSeek hasta que tu delegado de protección de datos o un abogado lo apruebe; los pesos locales o una opción alojada en la UE son las vías de menor riesgo
+- <strong>En la API de DeepSeek se acumulan tres factores. Primero: según la política de privacidad de DeepSeek (versión del 10 de febrero de 2026), la operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. recopila, trata y almacena datos personales en la República Popular China, de modo que c
+- Las Cláusulas Contractuales Tipo (CCT) son un instrumento de transferencia del artículo 46 del RGPD. Tras Schrems II, el exportador debe además evaluar, en una evaluación de impacto de la transferencia (EIT), si el derecho del país de destino permite que las cláusulas protejan realmente los datos. L
+- Esto se aplica a cualquier dato personal en los prompts: registros de RR. HH., información de clientes, notas médicas, correspondencia legal. Si tus prompts contienen estos datos, enviarlos a la API de DeepSeek crea una exposición regulatoria que las CCT por sí solas pueden no resolver. Los prompts 
+- Lo que han publicado las autoridades: la Comisionada de Protección de Datos de Berlín declaró el 27 de junio de 2025 que DeepSeek no había demostrado de forma convincente que los datos de usuarios alemanes en China estén protegidos a un nivel equivalente al de la UE ([nota de prensa, en alemán](http
+- Según su política de privacidad, DeepSeek almacena datos personales en China y la UE no tiene decisión de adecuación para China; por eso, en la valoración de PromptQuorum, la API de DeepSeek figura entre los mayores riesgos de RGPD al usar LLMs.
+- Enviar datos personales a la API de DeepSeek es enviarlos a China, y la ley china puede obligar a las empresas a cooperar con el Estado. Un contrato puede no resistirlo, así que una organización de la UE debe evaluar el riesgo por sí misma antes de usar la API.
+- <strong>Los modelos de pesos abiertos de DeepSeek son un producto distinto de su sitio web, su app y su API alojados. Los pesos de R1 y V4 se publican bajo licencia MIT; los de V3 (versión original) y Coder V2 usan la DeepSeek Model License (algunas versiones de V3 son MIT; comprueba la ficha de cad
+- El tamaño importa. DeepSeek-R1 completo tiene 671 000 millones de parámetros y su descarga en Ollama es de 404 GB; la ficha de V4-Pro indica 1,6 billones de parámetros. Ambos requieren hardware de centro de datos. Las etiquetas pequeñas de Ollama son otros modelos: según la biblioteca de Ollama (con
+- Queda una pregunta abierta para DeepSeek local: los datos de entrenamiento. Hasta donde hemos podido comprobar, DeepSeek no ha publicado una descripción completa de los datos usados para entrenar estos modelos. En entornos de alta garantía (sanidad, legal, administración pública) esto puede ser rele
+- Esta página ofrece información general basada en fuentes públicas (por ejemplo, la [política de privacidad de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versión del 10 de febrero de 2026, y las publicaciones de autoridades enlazadas aquí, consultadas el 22 de di
+- Según su política, datos en China; sin adecuación
+- Pedir antes visto bueno del DPD o legal
+- DeepSeek local (pesos abiertos)
+- Sin transferencia a DeepSeek; licencia en la ficha
+- Aceptable; datos de entrenamiento no publicados
+- Sin transferencia a Alibaba; licencia en la ficha
+- Apto para uso con datos sensibles
+- Proveedor de EE. UU.; región UE reduce, no elimina
+- DPA y base de transferencia; preferir región UE
+- ¿Qué formas de usar DeepSeek envían datos a China?
+- El sitio web, la app y la API de DeepSeek son servicios alojados que opera DeepSeek, y su [política de privacidad](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indica que almacena datos personales en la República Popular China. A efectos de planificación, PromptQuorum trata 
+- Las CCT son un instrumento de transferencia del artículo 46 del RGPD. La política de DeepSeek solo dice que usará garantías adecuadas cuando sea necesario; no hemos encontrado una oferta publicada de CCT ni de contrato de encargado del tratamiento para clientes de la UE (consultado el 22 de diciembr
+- No. DeepSeek-R1 es el modelo de pesos abiertos publicado en Hugging Face bajo licencia MIT. La API de DeepSeek ([api.deepseek.com](https://api.deepseek.com)) es un servicio en la nube distinto con servidores en China. El riesgo de transferencia del RGPD se aplica a la API, no a los pesos. Ejecutar R
+- ¿Qué dice la política de privacidad de DeepSeek para usuarios de la UE?
+- La [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última actualización el 10 de febrero de 2026) nombra a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como responsable del tratamiento, indica que los datos personales se almacenan en la República Popular Chin
+- ¿Han actuado las autoridades de la UE contra DeepSeek y está prohibida?
+- La Garante italiana ordenó el 30 de enero de 2025, con efecto inmediato, una limitación del tratamiento de los datos de usuarios italianos por DeepSeek, citando entre otros puntos la falta de representante en la UE y el almacenamiento de los datos en China ([resolución, en italiano](https://www.gara
+- ¿Han actuado autoridades fuera de la UE contra DeepSeek?
+- Sí. La Comisión japonesa de Protección de la Información Personal publicó el 3 de febrero de 2025 (actualizado el 5 de marzo de 2025) un aviso en el que indica que los datos obtenidos por DeepSeek, incluida información personal, se almacenan en servidores en China y que se les aplica la legislación 
+- ¿Qué obligaciones del RGPD siguen si ejecuto DeepSeek en local?
+- Ejecutar los pesos en tu propio hardware elimina la transferencia a DeepSeek, no tus demás obligaciones. Si un proveedor de alojamiento o de alquiler de GPU ejecuta el modelo por ti, ese proveedor es encargado del tratamiento y el artículo 28 del RGPD exige un contrato con él. Puede hacer falta una 
+- Según la valoración de PromptQuorum, el menor riesgo de transferencia procede de cualquier modelo de pesos abiertos ejecutado en local sin llamadas a API externas (pesos de Qwen, Llama o DeepSeek). La transparencia sobre los datos de entrenamiento varía según el modelo, así que compara las fichas. C
+- هل DeepSeek متوافق مع GDPR؟ الواجهة البرمجية ترسل البيانات إلى الصين دون قرار كفاية أوروبي، وتدخلت إيطاليا وبرلين. الأوزان المحلية تتجنب النقل.
+- تصنّف PromptQuorum واجهة DeepSeek البرمجية ضمن أعلى الخيارات خطورة على البيانات الخاضعة لـ GDPR: فبحسب سياسة الخصوصية تُخزّن DeepSeek البيانات في الصين، ولا يوجد قرار كفاية أوروبي للصين. أما نماذج DeepSeek مفتوحة الأوزان المشغّلة محلياً فلا ترسل أي مطالبات إلى DeepSeek، وخطر النقل فيها مختلف وأقل بك
+- واجهة DeepSeek البرمجية: بحسب سياستها (10 فبراير 2026) تُخزَّن البيانات في الصين، ولا قرار كفاية أوروبي للصين
+- قيّدت هيئة Garante الإيطالية المعالجة في 30 يناير 2025، وأبلغت مفوضة برلين عن التطبيق في 27 يونيو 2025، ورفضت Apple وGoogle الحظر بحسب تقريرها لعام 2025
+- الأوزان المحلية: R1 وV4 بترخيص MIT، وV3 وCoder V2 لهما ترخيص خاص؛ ولا مطالبات تُرسل إلى DeepSeek
+- بحسب سياسة الخصوصية (نسخة 10 فبراير 2026) تُخزّن خدمات DeepSeek البيانات الشخصية في الصين؛ ولا يوجد قرار كفاية أوروبي للصين، ولذلك تُعد استدعاءات الواجهة البرمجية نقلاً إلى بلد ثالث
+- البنود التعاقدية القياسية (SCCs) أداة نقل ممكنة، لكن اجتياز تقييم أثر النقل (TIA) للصين صعب مع البيانات الحساسة؛ وصرّحت مفوضة برلين عام 2025 بأن DeepSeek لم تثبت بشكل مقنع توفير حماية معادلة
+- نماذج DeepSeek مفتوحة الأوزان المشغّلة على عتادك تختلف عن التطبيق والواجهة المستضافين: أوزان R1 وV4 بترخيص MIT، بينما تخضع أوزان V3 وCoder V2 لترخيص DeepSeek Model License
+- توصي PromptQuorum بعدم إرسال بيانات شخصية إلى واجهة DeepSeek البرمجية قبل موافقة مسؤول حماية البيانات أو محامٍ؛ والأوزان المحلية أو خيار مستضاف في الاتحاد الأوروبي أقل خطورة
+- <strong>تتراكم ثلاثة عوامل في واجهة DeepSeek البرمجية. أولاً: بحسب سياسة خصوصية DeepSeek (نسخة 10 فبراير 2026) تجمع الجهة المشغّلة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. البيانات الشخصية وتعالجها وتخزّنها في جمهورية الصين الشعبية، فيكون كل استدعاء API من الاتحاد الأوروبي نقلاً إلى بلد ث
+- البنود التعاقدية القياسية (SCCs) أداة نقل بموجب المادة 46 من GDPR. وبعد حكم Schrems II يجب على المصدِّر أيضاً أن يقيّم في تقييم أثر النقل (TIA) ما إذا كان قانون البلد المقصود يتيح لهذه البنود حماية البيانات فعلياً. وتنص توصيات EDPB رقم 01/2020 (الإصدار 2.0 بتاريخ 18 يونيو 2021) على أنه إذا لم يوجد إ
+- ينطبق هذا على أي بيانات شخصية في المطالبات: سجلات الموارد البشرية، معلومات العملاء، الملاحظات الطبية، المراسلات القانونية. وإذا احتوت مطالباتك على شيء من هذا، فإن إرسالها إلى واجهة DeepSeek البرمجية يُنشئ تعرضاً تنظيمياً قد لا تعالجه SCCs وحدها. أما المطالبات الخالية من البيانات الشخصية، كالنص العام
+- ما نشرته السلطات: صرّحت مفوضة حماية البيانات في برلين في 27 يونيو 2025 بأن DeepSeek لم تثبت بشكل مقنع أن بيانات المستخدمين الألمان في الصين محمية بمستوى معادل لمستوى الاتحاد الأوروبي ([بيان صحفي، بالألمانية](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki
+- بحسب سياسة الخصوصية تُخزّن DeepSeek البيانات الشخصية في الصين، ولا يوجد قرار كفاية أوروبي للصين؛ ولذلك تُعد واجهة DeepSeek البرمجية، وفق تقييم PromptQuorum، من أعلى مخاطر GDPR عند استخدام النماذج اللغوية.
+- إرسال البيانات الشخصية إلى واجهة DeepSeek البرمجية يعني إرسالها إلى الصين، وقد يُلزم القانون الصيني الشركات بالتعاون مع الدولة. وقد لا يصمد العقد أمام ذلك، لذا على المنظمة الأوروبية أن تقيّم الخطر بنفسها قبل استخدام الواجهة.
+- <strong>نماذج DeepSeek مفتوحة الأوزان منتج مستقل عن موقعها وتطبيقها وواجهتها البرمجية المستضافة. تُنشر أوزان R1 وV4 بترخيص MIT؛ أما أوزان V3 الأصلية وCoder V2 فتخضع لترخيص DeepSeek Model License (بعض إصدارات V3 بترخيص MIT؛ راجع بطاقة كل نموذج). وعند تشغيل الأوزان على عتادك الخاص دون اتصال بخوادم Dee
+- الحجم مهم. يضم DeepSeek-R1 الكامل 671 مليار معامل وتبلغ حزمة تنزيله في Ollama نحو 404 GB؛ وتذكر بطاقة V4-Pro 1.6 تريليون معامل. وكلاهما يتطلب عتاد مراكز بيانات. أما وسوم Ollama الصغيرة فنماذج مختلفة: بحسب مكتبة Ollama (اطُّلع عليها في 22 ديسمبر 2026) فإن deepseek-r1:7b نموذج مُقطَّر مبني على Qwen (ت
+- يبقى سؤال مفتوح بشأن DeepSeek المحلي: بيانات التدريب. على حد علمنا لم تنشر DeepSeek وصفاً كاملاً للبيانات المستخدمة في تدريب هذه النماذج. وفي البيئات عالية الضمان (الرعاية الصحية، القانون، الحكومة) قد يكون هذا مهماً حتى في النشر المحلي. وتقدم بطاقات Qwen وLlama معلومات عن بيانات التدريب بدرجات متفاو
+- تقدم هذه الصفحة معلومات عامة مبنية على مصادر عامة (مثل [سياسة الخصوصية الخاصة بـ DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)، نسخة 10 فبراير 2026، ومنشورات هيئات الرقابة المرتبطة هنا، وقد اطُّلع عليها في 22 ديسمبر 2026) ولا تُعد استشارة قانونية. جدول المخاطر تقييم
+- DeepSeek تطبيق / ويب / API
+- التخزين في الصين بحسب السياسة؛ لا قرار كفاية
+- احصل أولاً على موافقة DPO أو القانونية
+- DeepSeek محلي (أوزان مفتوحة)
+- لا نقل إلى DeepSeek؛ الترخيص في البطاقة
+- مقبول؛ بيانات التدريب غير منشورة كاملة
+- لا نقل إلى Alibaba؛ الترخيص في البطاقة
+- مناسب للاستخدام مع البيانات الحساسة
+- مزوّد أمريكي؛ المنطقة الأوروبية تخفف ولا تزيل
+- DPA وأساس نقل؛ تُفضَّل المنطقة الأوروبية
+- أي طرق استخدام DeepSeek ترسل البيانات إلى الصين؟
+- موقع DeepSeek وتطبيقها وواجهتها البرمجية خدمات مستضافة تشغّلها DeepSeek، وتنص [سياسة الخصوصية](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) على أنها تخزّن البيانات الشخصية في جمهورية الصين الشعبية. ولأغراض التخطيط تعامل PromptQuorum الثلاثة كنقل إلى الصين. أما النماذج مفتوحة
+- البنود التعاقدية القياسية أداة نقل بموجب المادة 46 من GDPR. وتكتفي سياسة DeepSeek بالقول إنها ستستخدم ضمانات مناسبة عند الاقتضاء؛ ولم نجد عرضاً منشوراً لـ SCCs أو لاتفاقية معالجة بيانات للعملاء الأوروبيين (اطُّلع عليه في 22 ديسمبر 2026)، فاسأل DeepSeek كتابةً قبل الاعتماد على ذلك. وتحتاج أيضاً إلى ت
+- لا. DeepSeek-R1 هو النموذج مفتوح الأوزان المنشور على Hugging Face بترخيص MIT. أما واجهة DeepSeek البرمجية ([api.deepseek.com](https://api.deepseek.com)) فخدمة سحابية منفصلة بخوادم في الصين. ينطبق خطر النقل وفق GDPR على الواجهة لا على الأوزان. وتشغيل R1 محلياً عبر Ollama لا يرسل مطالباتك إلى أي جهة. 
+- ماذا تقول سياسة خصوصية DeepSeek للمستخدمين في الاتحاد الأوروبي؟
+- تسمّي [السياسة](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (آخر تحديث 10 فبراير 2026) الشركة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. بوصفها المتحكم في البيانات، وتنص على تخزين البيانات الشخصية في جمهورية الصين الشعبية، وعلى إمكان استخدام البيانات لتدريب نماذجها
+- هل اتخذت هيئات حماية البيانات في الاتحاد الأوروبي إجراءات ضد DeepSeek، وهل هي محظورة؟
+- أمرت هيئة Garante الإيطالية في 30 يناير 2025، بأثر فوري، بتقييد معالجة DeepSeek لبيانات المستخدمين الإيطاليين، مشيرةً من بين أمور أخرى إلى غياب ممثل في الاتحاد الأوروبي وتخزين البيانات في الصين ([القرار، بالإيطالية](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). ولم نع
+- هل اتخذت سلطات خارج الاتحاد الأوروبي إجراءات بشأن DeepSeek؟
+- نعم. نشرت لجنة حماية المعلومات الشخصية اليابانية في 3 فبراير 2025 (حُدّثت في 5 مارس 2025) إشعاراً يفيد بأن البيانات التي تحصل عليها DeepSeek، بما فيها المعلومات الشخصية، تُخزَّن على خوادم في الصين وأن القانون الصيني ينطبق عليها ([الإشعار، باليابانية](https://www.ppc.go.jp/news/careful_information/25
+- ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
+- تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
+- أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- DeepSeek GDPR 안전성: API vs 로컬 2026
+- DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
+- PromptQuorum은 DeepSeek API를 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나로 평가합니다. DeepSeek의 개인정보 처리방침에 따르면 데이터가 중국에 저장되고, 중국에 대한 EU 적정성 결정이 없습니다. 로컬에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않으며 이전 위험이 분명히 다르고 훨씬 낮습니다.
+- DeepSeek API: 처리방침(2026년 2월 10일판)에 따르면 데이터는 중국에 저장, 중국에 대한 EU 적정성 결정 없음
+- 이탈리아 Garante는 2025년 1월 30일 처리를 제한했고, 베를린 책임자는 2025년 6월 27일 앱을 신고했으며, 2025년 연례 보고서에 따르면 Apple과 Google은 차단을 거부
+- 로컬 가중치: R1과 V4는 MIT, V3와 Coder V2는 별도 라이선스, 프롬프트는 DeepSeek로 전송되지 않음
+- 개인정보 처리방침(2026년 2월 10일판)에 따르면 DeepSeek 서비스는 개인정보를 중국에 저장합니다. 중국에 대한 EU 적정성 결정이 없으므로 API 호출은 제3국 이전에 해당합니다
+- SCCs는 이전 수단의 하나이지만, 중국에 대한 TIA는 민감 데이터의 경우 통과하기 어렵습니다. 베를린 데이터 보호 책임자는 2025년에 DeepSeek가 동등한 보호 수준을 설득력 있게 입증하지 못했다고 밝혔습니다
+- 자체 하드웨어에서 실행하는 DeepSeek 오픈 가중치 모델은 호스팅형 앱·API와 다릅니다. R1과 V4 가중치는 MIT이고, V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다
+- PromptQuorum은 데이터 보호 책임자나 변호사의 승인 전에는 개인정보를 DeepSeek API로 보내지 않을 것을 권장합니다. 로컬 가중치나 EU 호스팅 옵션이 더 낮은 위험의 경로입니다
+- <strong>DeepSeek API에는 세 가지 요인이 겹칩니다. 첫째: DeepSeek의 개인정보 처리방침(2026년 2월 10일판)에 따르면 운영 법인 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.는 개인정보를 중화인민공화국 내에서 수집·처리·저장하므로, EU에서 보내는 모든 API 호출은 GDPR 제5장(제44조 이하)의 제3국 이전이 됩니다. 둘째: 중국에는 EU 적정성 결정이 없습니다(EU-미국 데이터 프라이버시 프레임워크가 있는 미국과 다름). 셋째: 중국 법률은 PIPL 
+- 표준 계약 조항(SCCs)은 GDPR 제46조에 따른 이전 수단의 하나입니다. Schrems II 이후 수출자는 이전 영향 평가(TIA)에서 대상 국가의 법이 조항에 의한 데이터 보호를 실제로 가능하게 하는지도 평가해야 합니다. EDPB 권고 01/2020(2021년 6월 18일, 버전 2.0)은 본질적으로 동등한 보호 수준을 보장할 수 있는 보완 조치가 없다면 이전을 피하거나 중단하거나 종료해야 한다고 밝히고 있습니다. 중국에 대한 TIA가 민감 데이터에서 통과될 수 있는지는 의문입니다. 중국의 공개 의무가 계약상 보호와 충돌할 
+- 이는 프롬프트에 포함된 모든 개인정보에 적용됩니다: HR 기록, 고객 정보, 의료 메모, 법적 서신. 프롬프트에 이러한 데이터가 포함되어 있다면 DeepSeek API로 보내는 것은 SCCs만으로는 해결되지 않을 수 있는 규제 노출을 만듭니다. 공개 텍스트처럼 개인정보가 없는 프롬프트는 GDPR 문제가 더 작습니다.
+- 당국이 공개한 내용: 베를린 데이터 보호 책임자는 2025년 6월 27일 DeepSeek가 독일 이용자의 데이터가 중국에서 EU와 동등한 수준으로 보호된다는 점을 설득력 있게 입증하지 못했다고 밝혔습니다([보도자료, 독일어](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)). 이탈리
+- 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하고 중국에 대한 EU 적정성 결정이 없으므로, PromptQuorum의 평가에서 DeepSeek API는 LLM 사용 시 GDPR 위험이 가장 높은 축에 속합니다.
+- 개인정보를 DeepSeek API로 보내는 것은 중국으로 보내는 것이며, 중국 법은 기업에 국가와의 협력을 의무화할 수 있습니다. 계약이 이를 견디지 못할 수 있으므로 EU 조직은 API를 쓰기 전에 위험을 직접 평가해야 합니다.
+- <strong>DeepSeek 오픈 가중치 모델은 호스팅형 웹사이트·앱·API와 별개의 제품입니다. R1과 V4 가중치는 MIT 라이선스로 배포되고, 초기 V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다(일부 V3 릴리스는 MIT이므로 각 모델 카드를 확인하십시오). DeepSeek 서버에 연결하지 않고 자체 하드웨어에서 실행하면 가중치는 프롬프트를 DeepSeek로 보내지 않습니다.</strong> 이로써 DeepSeek로의 제44조 이전 문제를 피할 수 있으며, 이는 Qwen 또는 Llama 
+- 크기가 중요합니다. 전체 DeepSeek-R1은 6,710억 개 파라미터이며 Ollama 다운로드는 404 GB입니다. V4-Pro 모델 카드는 1.6조 개 파라미터를 명시합니다. 둘 다 데이터센터급 하드웨어가 필요합니다. 작은 Ollama 태그는 다른 모델입니다. Ollama 라이브러리(2026년 12월 22일 확인)에 따르면 deepseek-r1:7b는 Qwen 기반 증류 모델(다운로드 4.7 GB), deepseek-r1:8b는 Qwen3 기반 증류 모델(5.2 GB), deepseek-r1:70b는 Llama 기반 증류 모델
+- 로컬 DeepSeek에 남는 질문은 학습 데이터입니다. 확인한 범위에서 DeepSeek는 이 모델들의 학습에 사용된 데이터를 전부 설명한 문서를 공개하지 않았습니다. 의료, 법률, 공공 부문 같은 고보증 환경에서는 로컬 배포에서도 이 점이 관련될 수 있습니다. Qwen과 Llama의 모델 카드는 학습 데이터에 대해 상세한 정도가 다른 정보를 제공하므로, 사례에 맞게 모델 카드를 비교하십시오.
+- 이 페이지는 공개된 자료(예: [DeepSeek 개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(2026년 2월 10일판)과 여기에 링크한 감독 당국 공개 자료, 2026년 12월 22일 확인)에 기반한 일반 정보이며 법률 자문이 아닙니다. 위험 표는 PromptQuorum의 편집상 평가이며 데이터 보호 당국의 순위가 아닙니다. 당국에 관한 서술은 표시한 날짜에 공개된 내용을 설명하며, 이후 결정이 있을 수 있습니다. 구체적인 사례는 데
+- DeepSeek로 이전 없음, 라이선스는 카드 참조
+- Alibaba로 이전 없음, 라이선스는 카드 참조
+- 미국 업체, EU 지역은 위험을 줄일 뿐 제거 못함
+- DeepSeek의 어떤 이용 방식이 데이터를 중국으로 보냅니까?
+- DeepSeek의 웹사이트, 앱, API는 DeepSeek가 운영하는 호스팅형 서비스이며, [개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)은 개인정보가 중화인민공화국에 저장된다고 밝히고 있습니다. 계획 목적상 PromptQuorum은 세 가지를 모두 중국으로의 이전으로 취급합니다. 다운로드해 자체 하드웨어에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않습니다. DeepSeek 모델을 제공하는 제3자 호스트는 별도
+- SCCs는 GDPR 제46조에 따른 이전 수단의 하나입니다. DeepSeek의 처리방침은 필요한 경우 적절한 보호조치를 사용한다고만 밝히며, EU 고객을 위한 SCCs나 데이터 처리 계약의 공개된 제공은 찾지 못했습니다(2026년 12월 22일 확인). 의존하기 전에 DeepSeek에 서면으로 문의하십시오. 중국의 공개 의무를 따져 보는 이전 영향 평가도 필요합니다. EDPB 권고 01/2020에 따르면 본질적으로 동등한 보호 수준을 보장할 보완 조치가 없다면 이전은 피하거나 중단하거나 종료해야 합니다. 개인정보가 아닌 데이터(코드
+- 아닙니다. DeepSeek R1은 MIT 라이선스로 Hugging Face에 배포된 오픈 가중치 모델입니다. DeepSeek API([api.deepseek.com](https://api.deepseek.com))는 중국에 서버를 둔 별도의 클라우드 서비스입니다. GDPR 이전 위험은 API에 적용되며 가중치에는 해당되지 않습니다. Ollama로 R1을 로컬에서 실행하면 프롬프트가 어디로도 전송되지 않습니다. 작은 태그는 증류 모델이라는 점에 유의하십시오. <code>ollama run deepseek-r1:7b</code>는 Qw
+- DeepSeek의 개인정보 처리방침은 EU 이용자에 대해 무엇을 말합니까?
+- [처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(최종 업데이트 2026년 2월 10일)은 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.를 개인정보 처리자로 지정하고, 개인정보가 중화인민공화국에 저장되며 데이터가 모델 학습 및 개선에 사용될 수 있고 이용자 권리 중에 거부(opt-out)가 포함되어 있다고 밝힙니다. EEA, 스위스, 영국에 대해서는 법적 근거와 열람·삭제 등의 권리를 제시하고, Pr
+- EU 데이터 보호 당국이 DeepSeek에 조치를 취했습니까? 금지되어 있습니까?
+- 이탈리아 Garante는 2025년 1월 30일 즉시 효력으로 DeepSeek의 이탈리아 이용자 데이터 처리를 제한하도록 명령했으며, 그 사유로 EU 내 대리인 부재와 데이터의 중국 저장 등을 들었습니다([명령, 이탈리아어](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). 2026년 12월 22일 기준으로 Garante의 후속 결정은 찾지 못했습니다. 2025년 6월 27일 베를린 데이터 보호 책임자는 2025년 5월 6일 요청에 DeepSe
+- EU 밖의 당국도 DeepSeek에 조치를 취했습니까?
+- 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하는 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능과 한국어 처리방침을 추가했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www
+- DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
+- 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
+
+## 2026-12-22 (vs origin/main)
+- DeepSeek GDPR compliance: the API stores data in China with no EU adequacy decision, and Italy and Berlin acted. Local weights avoid the transfer.
+- PromptQuorum rates the DeepSeek API among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores data in China, and the EU has no adequacy decision for China. Local open-weight DeepSeek models send no prompts to DeepSeek and carry a different, much lower transfer
+- DeepSeek API: per its privacy policy (10 Feb 2026), data is stored in China; no EU adequacy decision for China
+- Italy\'s Garante limited processing on 30 Jan 2025; Berlin\'s commissioner reported the app on 27 Jun 2025, and Apple and Google declined to block it, per her 2025 report
+- Local weights: R1 and V4 are MIT, original V3 and Coder V2 have their own licence; no prompts go to DeepSeek
+- Ist DeepSeek DSGVO-sicher?
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, das ursprüngliche V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, le V3 d\'origine et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、当初のV3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，最初的V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, el V3 original y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- According to its privacy policy (version of 10 February 2026), DeepSeek\'s services store personal data in China; the EU has no adequacy decision for China, so API calls are third-country transfers
+- Standard Contractual Clauses are one possible transfer tool, but a Transfer Impact Assessment for China is hard to pass for sensitive data; the Berlin commissioner stated in 2025 that DeepSeek did not convincingly show equivalent protection
+- Open-weight DeepSeek models run on your own hardware are a different case from the hosted app and API: R1 and V4 weights are MIT, while original V3 and Coder V2 weights use the DeepSeek Model License
+- PromptQuorum recommends not sending personal data to the DeepSeek API until your data protection officer or lawyer has approved it; local weights or an EU-hosted option are the lower-risk routes
+- <strong>Three factors compound for the DeepSeek API. First: according to DeepSeek\'s privacy policy (version of 10 February 2026), the operator Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collects, processes and stores personal data in the People\'s Republic of China, so each API call from t
+- Standard Contractual Clauses (SCCs) are one transfer tool under Article 46 GDPR. After Schrems II, the exporter must also assess in a Transfer Impact Assessment (TIA) whether the destination country\'s law lets the clauses protect the data in practice. The EDPB\'s Recommendations 01/2020 (version 2.
+- This applies to any personal data in prompts: HR records, customer information, medical notes, legal correspondence. If prompts contain such data, sending them to the DeepSeek API creates regulatory exposure that SCCs alone may not resolve. Prompts without personal data, such as public text, raise a
+- What regulators have published: the Berlin Data Protection Commissioner stated on 27 June 2025 that DeepSeek had not convincingly shown that German users\' data in China is protected at a level equivalent to the EU\'s ([press release, German](https://www.datenschutz-berlin.de/pressemitteilung/berlin
+- According to its privacy policy, DeepSeek stores personal data in China, and the EU has no adequacy decision for China, so the DeepSeek API is among the highest GDPR risks for LLM use in PromptQuorum\'s assessment.
+- Sending personal data to the DeepSeek API means sending it to China, and Chinese law can require companies to cooperate with the state. A contract may not hold up against that, so an EU organisation has to assess the risk itself before using the API.
+- <strong>DeepSeek\'s open-weight models are a separate product from its hosted website, app and API. The R1 and V4 weights are published under the MIT licence; the original V3 and Coder V2 weights use the DeepSeek Model License (some V3 releases are MIT; check each model card). Run on your own hardwa
+- Size matters. The full DeepSeek-R1 has 671 billion parameters and its Ollama download is 404 GB; the V4-Pro model card lists 1.6 trillion parameters. Both need data-centre hardware. The small Ollama tags are different models: according to the Ollama library page (retrieved 22 December 2026), deepsee
+- One open question remains for local DeepSeek: training data. As far as we found, DeepSeek has not published a full description of the data used to train these models. For high-assurance environments (healthcare, legal, government) that may matter even for a local deployment. Qwen and Llama model car
+- This page is general information based on publicly documented sources (such as the [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version of 10 February 2026, and the regulator publications linked here, consulted on 22 December 2026), not legal advic
+- Data stored in China per policy; no adequacy decision
+- Needs DPO or legal sign-off first
+- DeepSeek local (open weights)
+- No transfer to DeepSeek; licence per model card
+- Acceptable; training data not fully published
+- No transfer to Alibaba; licence per model card
+- Suitable for data-sensitive use
+- US provider; EU region lowers, not removes, risk
+- DPA and transfer basis needed; prefer EU region
+- Which ways of using DeepSeek send data to China?
+- DeepSeek\'s website, app and API are hosted services run by DeepSeek, and its [privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) states that it stores personal data in the People\'s Republic of China. For planning purposes, PromptQuorum treats all three as transfe
+- Can I use the DeepSeek API with Standard Contractual Clauses for GDPR?
+- SCCs are one transfer tool under Article 46 GDPR. The DeepSeek privacy policy only says it will use appropriate safeguards where required; we found no published SCC or data processing agreement offer for EU customers (searched 22 December 2026), so ask DeepSeek in writing before relying on one. You 
+- No. DeepSeek-R1 is the open-weight model on Hugging Face under the MIT licence. The DeepSeek API ([api.deepseek.com](https://api.deepseek.com)) is a separate cloud service with servers in China. The GDPR transfer risk applies to the API, not to the weights. Running R1 locally with Ollama sends your 
+- What does DeepSeek\'s privacy policy say for EU users?
+- The [policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (last update 10 February 2026) names Hangzhou DeepSeek Artificial Intelligence Co., Ltd. as the data controller, states that personal data is stored in the People\'s Republic of China, and says data may be used to tra
+- Have EU data protection authorities acted against DeepSeek, and is it banned?
+- Italy\'s Garante ordered a limitation of processing of Italian users\' data by DeepSeek on 30 January 2025, with immediate effect, citing among other points the missing EU representative and the storage of data in China ([order, Italian](https://www.garanteprivacy.it/home/docweb/-/docweb-display/doc
+- Have authorities outside the EU acted on DeepSeek?
+- Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
+- What GDPR steps still apply if I run DeepSeek locally?
+- Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
+- DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, das ursprüngliche V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- Laut Datenschutzerklärung (Stand 10. Februar 2026) speichern die DeepSeek-Dienste personenbezogene Daten in China; für China gibt es keinen EU-Angemessenheitsbeschluss, API-Aufrufe sind daher Drittlandübermittlungen
+- Standardvertragsklauseln sind ein mögliches Übermittlungsinstrument, doch eine Transferfolgenabschätzung für China ist bei sensiblen Daten schwer zu bestehen; die Berliner Beauftragte erklärte 2025, DeepSeek habe ein gleichwertiges Schutzniveau nicht überzeugend nachgewiesen
+- Open-Weight-Modelle von DeepSeek auf eigener Hardware sind etwas anderes als die gehostete App und API: R1- und V4-Gewichte stehen unter MIT, die ursprünglichen V3- und Coder-V2-Gewichte unter der DeepSeek Model License
+- PromptQuorum empfiehlt, personenbezogene Daten erst nach Freigabe durch Ihre Datenschutzbeauftragte bzw. Ihren Datenschutzbeauftragten oder Ihre Rechtsberatung an die DeepSeek-API zu senden; lokale Gewichte oder eine EU-gehostete Option sind die risikoärmeren Wege
+- <strong>Drei Faktoren wirken bei der DeepSeek-API zusammen. Erstens: Laut Datenschutzerklärung von DeepSeek (Stand 10. Februar 2026) erhebt, verarbeitet und speichert die Betreiberin Hangzhou DeepSeek Artificial Intelligence Co., Ltd. personenbezogene Daten in der Volksrepublik China, sodass jeder A
+- Standardvertragsklauseln (SCC) sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Nach Schrems II muss der Exporteur zusätzlich in einer Transferfolgenabschätzung (TFA) prüfen, ob das Recht des Ziellands den Schutz der Daten durch die Klauseln in der Praxis zulässt. Die EDSA-Empfehlungen 01/2020 (
+- Das gilt für alle personenbezogenen Daten in Prompts: Personalakten, Kundendaten, medizinische Notizen, Rechtskorrespondenz. Enthalten Prompts solche Daten, entsteht beim Senden an die DeepSeek-API ein regulatorisches Risiko, das SCC allein möglicherweise nicht beseitigen. Prompts ohne Personenbezug
+- Was Aufsichtsbehörden veröffentlicht haben: Die Berliner Beauftragte für Datenschutz erklärte am 27. Juni 2025, DeepSeek habe nicht überzeugend nachweisen können, dass Daten deutscher Nutzer:innen in China auf einem der EU gleichwertigen Niveau geschützt sind ([Pressemitteilung](https://www.datensch
+- Laut Datenschutzerklärung speichert DeepSeek personenbezogene Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss; die DeepSeek-API gehört daher nach Einschätzung von PromptQuorum zu den größten DSGVO-Risiken bei der LLM-Nutzung.
+- Wer personenbezogene Daten an die DeepSeek-API sendet, sendet sie nach China, und chinesisches Recht kann Unternehmen zur Zusammenarbeit mit dem Staat verpflichten. Ein Vertrag hält dem möglicherweise nicht stand, deshalb muss eine EU-Organisation das Risiko vor der Nutzung selbst bewerten.
+- <strong>Die Open-Weight-Modelle von DeepSeek sind ein eigenes Produkt neben der gehosteten Website, App und API. Die R1- und V4-Gewichte stehen unter der MIT-Lizenz; die ursprünglichen V3- und Coder-V2-Gewichte unter der DeepSeek Model License (einige V3-Versionen sind MIT; Modellkarte prüfen). Auf 
+- Die Größe ist entscheidend. Das vollständige DeepSeek-R1 hat 671 Milliarden Parameter, der Ollama-Download beträgt 404 GB; die Modellkarte von V4-Pro nennt 1,6 Billionen Parameter. Beides erfordert Rechenzentrums-Hardware. Die kleinen Ollama-Tags sind andere Modelle: Laut der Ollama-Bibliothek (gepr
+- Eine offene Frage bleibt bei lokalem DeepSeek: die Trainingsdaten. Soweit wir feststellen konnten, hat DeepSeek keine vollständige Beschreibung der Trainingsdaten veröffentlicht. In hochsicheren Umgebungen (Gesundheitswesen, Recht, Behörden) kann das auch bei lokalem Betrieb relevant sein. Die Model
+- Diese Seite bietet allgemeine Informationen auf Grundlage öffentlich dokumentierter Quellen (z. B. der [Datenschutzerklärung von DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), Stand 10. Februar 2026, und der hier verlinkten Veröffentlichungen von Aufsichtsbehörden, 
+- Laut Erklärung in China gespeichert; keine Angemessenheit
+- Erst DSB- oder Rechtsfreigabe einholen
+- DeepSeek lokal (Open Weights)
+- Kein Transfer an DeepSeek; Lizenz laut Modellkarte
+- Akzeptabel; Trainingsdaten nicht vollständig veröffentlicht
+- Kein Transfer an Alibaba; Lizenz laut Modellkarte
+- Für datensensible Nutzung geeignet
+- US-Anbieter; EU-Region senkt, beseitigt Risiko nicht
+- AVV und Transfergrundlage nötig; EU-Region bevorzugen
+- Welche Arten der DeepSeek-Nutzung senden Daten nach China?
+- Website, App und API von DeepSeek sind gehostete Dienste von DeepSeek, und die [Datenschutzerklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden. Zu Planungszwecken behandelt PromptQuorum all
+- SCC sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Die Datenschutzerklärung von DeepSeek sagt nur, dass bei Bedarf geeignete Garantien genutzt werden; ein veröffentlichtes SCC- oder Auftragsverarbeitungs-Angebot für EU-Kunden haben wir nicht gefunden (geprüft am 22. Dezember 2026). Fragen Sie 
+- Nein. DeepSeek-R1 ist das Open-Weight-Modell auf Hugging Face unter MIT-Lizenz. Die DeepSeek-API ([api.deepseek.com](https://api.deepseek.com)) ist ein separater Cloud-Dienst mit Servern in China. Das DSGVO-Transferrisiko betrifft die API, nicht die Gewichte. Wird R1 lokal mit Ollama ausgeführt, geh
+- Was steht in der Datenschutzerklärung von DeepSeek für EU-Nutzer?
+- Die [Erklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (letzte Aktualisierung 10. Februar 2026) nennt Hangzhou DeepSeek Artificial Intelligence Co., Ltd. als Verantwortliche, besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden, und dass Da
+- Sind EU-Datenschutzbehörden gegen DeepSeek vorgegangen, und ist DeepSeek verboten?
+- Die italienische Garante ordnete am 30. Januar 2025 mit sofortiger Wirkung eine Beschränkung der Verarbeitung der Daten italienischer Nutzer durch DeepSeek an und nannte unter anderem den fehlenden EU-Vertreter und die Speicherung der Daten in China ([Anordnung, italienisch](https://www.garantepriva
+- Haben Behörden außerhalb der EU gegen DeepSeek gehandelt?
+- Ja. Die japanische Datenschutzbehörde (Personal Information Protection Commission) veröffentlichte am 3. Februar 2025 (aktualisiert am 5. März 2025) einen Hinweis, wonach von DeepSeek erhobene Daten einschließlich personenbezogener Informationen auf Servern in China gespeichert werden und chinesisch
+- Welche DSGVO-Pflichten bleiben, wenn ich DeepSeek lokal betreibe?
+- Der Betrieb der Gewichte auf eigener Hardware beseitigt die Übermittlung an DeepSeek, nicht Ihre übrigen Pflichten. Betreibt ein Hosting- oder GPU-Miet-Anbieter das Modell für Sie, ist er Auftragsverarbeiter, und Art. 28 DSGVO verlangt einen Vertrag mit ihm. Eine Datenschutz-Folgenabschätzung kann n
+- Nach Einschätzung von PromptQuorum entsteht das geringste Transferrisiko bei jedem lokal betriebenen Open-Weight-Modell ohne externe API-Aufrufe (Qwen, Llama oder DeepSeek-Gewichte). Die Transparenz bei Trainingsdaten unterscheidet sich je Modell; vergleichen Sie die Modellkarten. Ein strukturiertes
+- DeepSeek est-il conforme au RGPD ? API vs local 2026
+- DeepSeek en entreprise et RGPD : l\'API stocke les données en Chine, sans adéquation ; l\'Italie et Berlin sont intervenues. Le local évite le transfert.
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, le V3 d\'origine et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- Selon sa politique de confidentialité (version du 10 février 2026), les services DeepSeek stockent les données personnelles en Chine ; l\'UE n\'a pas de décision d\'adéquation pour la Chine, donc les appels API sont des transferts vers un pays tiers
+- Les CCT sont un instrument de transfert possible, mais une évaluation d\'impact du transfert (EIT) pour la Chine est difficile à valider pour les données sensibles ; la commissaire de Berlin a indiqué en 2025 que DeepSeek n\'avait pas démontré de façon convaincante une protection équivalente
+- Les modèles open-weight DeepSeek exécutés sur votre matériel diffèrent de l\'application et de l\'API hébergées : les poids R1 et V4 sont sous licence MIT, ceux du V3 d\'origine et de Coder V2 sous la DeepSeek Model License
+- PromptQuorum recommande de ne pas envoyer de données personnelles à l\'API DeepSeek avant validation par votre délégué à la protection des données ou un juriste ; les poids locaux ou une option hébergée dans l\'UE sont les voies à moindre risque
+- <strong>Trois facteurs se cumulent pour l\'API DeepSeek. Premièrement : selon la politique de confidentialité de DeepSeek (version du 10 février 2026), l\'exploitant Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collecte, traite et stocke les données personnelles en République populaire de Chi
+- Les clauses contractuelles types (CCT) sont un instrument de transfert prévu à l\'article 46 du RGPD. Depuis Schrems II, l\'exportateur doit aussi évaluer, dans une évaluation d\'impact du transfert (EIT), si le droit du pays de destination permet aux clauses de protéger réellement les données. Les 
+- Cela vaut pour toutes les données personnelles contenues dans les prompts : dossiers RH, données clients, notes médicales, correspondance juridique. Si vos prompts en contiennent, leur envoi à l\'API DeepSeek crée une exposition réglementaire que les CCT seules peuvent ne pas résoudre. Des prompts s
+- Ce que les autorités ont publié : la commissaire de Berlin à la protection des données a déclaré le 27 juin 2025 que DeepSeek n\'avait pas démontré de façon convaincante que les données d\'utilisateurs allemands en Chine sont protégées à un niveau équivalent à celui de l\'UE ([communiqué, en alleman
+- Selon sa politique de confidentialité, DeepSeek stocke les données personnelles en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine ; l\'API DeepSeek figure donc, selon l\'évaluation de PromptQuorum, parmi les risques RGPD les plus élevés pour un LLM.
+- Envoyer des données personnelles à l\'API DeepSeek revient à les envoyer en Chine, et le droit chinois peut obliger les entreprises à coopérer avec l\'État. Un contrat peut ne pas y résister : une organisation de l\'UE doit donc évaluer elle-même le risque avant d\'utiliser l\'API.
+- <strong>Les modèles open-weight de DeepSeek sont un produit distinct de son site, de son application et de son API hébergés. Les poids R1 et V4 sont publiés sous licence MIT ; ceux de V3 (version d\'origine) et de Coder V2 sont sous la DeepSeek Model License (certaines versions de V3 sont sous MIT ;
+- La taille compte. DeepSeek-R1 complet compte 671 milliards de paramètres et son téléchargement Ollama pèse 404 Go ; la fiche modèle de V4-Pro indique 1,6 billion de paramètres. Les deux exigent du matériel de centre de données. Les petits tags Ollama sont d\'autres modèles : selon la bibliothèque Ol
+- Une question reste ouverte pour DeepSeek local : les données d\'entraînement. À notre connaissance, DeepSeek n\'a pas publié de description complète des données utilisées pour entraîner ces modèles. Pour les environnements à haute assurance (santé, juridique, administration), cela peut compter même 
+- Cette page fournit des informations générales fondées sur des sources publiques (par exemple la [politique de confidentialité de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version du 10 février 2026, et les publications d\'autorités liées ici, consultées le 22 d
+- DeepSeek appli / web / API
+- Stockage en Chine selon la politique ; pas d\'adéquation
+- Validation DPO ou juridique préalable
+- DeepSeek local (open weights)
+- Pas de transfert à DeepSeek ; licence selon la fiche
+- Acceptable ; données d\'entraînement non publiées en entier
+- Pas de transfert à Alibaba ; licence selon la fiche
+- Adapté aux usages sensibles
+- Fournisseur US ; région UE réduit le risque sans l\'éliminer
+- DPA et base de transfert requis ; région UE préférée
+- Quelles utilisations de DeepSeek envoient des données en Chine ?
+- Le site, l\'application et l\'API de DeepSeek sont des services hébergés exploités par DeepSeek, et sa [politique de confidentialité](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indique que les données personnelles sont stockées en République populaire de Chine. Pour la pla
+- Les CCT sont un instrument de transfert prévu à l\'article 46 du RGPD. La politique de DeepSeek dit seulement que des garanties appropriées seront utilisées lorsque c\'est requis ; nous n\'avons trouvé aucune offre publiée de CCT ni d\'accord de sous-traitance pour les clients de l\'UE (consulté le 
+- Non. DeepSeek-R1 est le modèle open-weight publié sur Hugging Face sous licence MIT. L\'API DeepSeek ([api.deepseek.com](https://api.deepseek.com)) est un service cloud distinct dont les serveurs sont en Chine. Le risque de transfert RGPD concerne l\'API, pas les poids. Exécuter R1 en local avec Oll
+- Que dit la politique de confidentialité de DeepSeek pour les utilisateurs de l\'UE ?
+- La [politique](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (dernière mise à jour le 10 février 2026) désigne Hangzhou DeepSeek Artificial Intelligence Co., Ltd. comme responsable du traitement, indique que les données personnelles sont stockées en République populaire de Ch
+- Qu\'est-ce que la PIPL et pourquoi est-ce important pour le RGPD ?
+- Des autorités de l\'UE ont-elles agi contre DeepSeek, et est-il interdit ?
+- Le Garante italien a ordonné le 30 janvier 2025, avec effet immédiat, une limitation du traitement des données des utilisateurs italiens par DeepSeek, en citant notamment l\'absence de représentant dans l\'UE et le stockage des données en Chine ([décision, en italien](https://www.garanteprivacy.it/h
+- Des autorités hors de l\'UE ont-elles agi contre DeepSeek ?
+- Oui. La Commission japonaise de protection des informations personnelles a publié le 3 février 2025 (mise à jour le 5 mars 2025) un avis indiquant que les données obtenues par DeepSeek, y compris des informations personnelles, sont stockées sur des serveurs en Chine et que le droit chinois s\'y appl
+- Quelles obligations RGPD restent si j\'exécute DeepSeek en local ?
+- Exécuter les poids sur votre propre matériel supprime le transfert vers DeepSeek, pas vos autres obligations. Si un hébergeur ou un loueur de GPU fait tourner le modèle pour vous, il est sous-traitant et l\'article 28 du RGPD exige un contrat avec lui. Une analyse d\'impact relative à la protection 
+- Selon l\'évaluation de PromptQuorum, le risque de transfert le plus faible vient de tout modèle open-weight exécuté en local sans appel API externe (poids Qwen, Llama ou DeepSeek). La transparence sur les données d\'entraînement varie selon le modèle : comparez les fiches modèles. Consultez la <a hr
+- DeepSeekのGDPR危険性｜APIとローカル比較
+- DeepSeek APIはデータを中国に保存し、EUの十分性認定がありません。イタリアとベルリンが措置を取りました。ローカル実行なら移転を避けられます。
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、当初のV3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- プライバシーポリシー（2026年2月10日版）によれば、DeepSeekのサービスは個人データを中国に保存します。中国にはEUの十分性認定がないため、APIの呼び出しは第三国移転になります
+- SCCは移転手段の一つですが、中国についてのTIAは機微データでは通過が難しく、ベルリンの監督官は2025年に、DeepSeekが同等の保護水準を十分に示せなかったと述べました
+- 自社のハードウェアで動かすDeepSeekのオープンウェイトモデルは、ホスト型のアプリやAPIとは別物です。R1とV4の重みはMIT、当初のV3とCoder V2の重みはDeepSeek Model Licenseです
+- PromptQuorumは、データ保護責任者または弁護士の承認を得るまで、個人データをDeepSeek APIに送らないことを推奨します。ローカル重みやEUホストの選択肢が低リスクの道です
+- <strong>DeepSeek APIでは3つの要因が重なります。第一：DeepSeekのプライバシーポリシー（2026年2月10日版）によれば、運営会社Hangzhou DeepSeek Artificial Intelligence Co., Ltd.は個人データを中華人民共和国内で収集・処理・保存するため、EUからのAPI呼び出しはすべてGDPR第5章（第44条以下）の第三国移転になります。第二：中国にはEUの十分性認定がありません（EU-USデータプライバシーフレームワークのある米国とは異なります）。第三：中国法は、PIPLに加えて特に国家情報法とデータセキュリティ法により、組織に国
+- 標準契約条項（SCC）はGDPR第46条の移転手段の一つです。Schrems II以降、輸出者は、移転先国の法律によって条項が実際にデータを保護できるかを、移転影響評価（TIA）で評価する必要もあります。EDPBの勧告01/2020（2021年6月18日、バージョン2.0）は、実質的に同等の保護を確保できる補完的措置がない場合、移転を避け、停止し、または終了しなければならないとしています。中国について機微データでTIAを通過できるかは疑問です。中国法上の開示義務が契約上の保護と衝突し得るためです。これはデータ保護責任者が評価すべき事項であり、当局の認定ではありません。
+- これはプロンプトに含まれるすべての個人データ（人事記録、顧客情報、医療メモ、法的書類）に当てはまります。そうしたデータをDeepSeek APIに送ると、SCCだけでは解消できない規制上のリスクが生じ得ます。公開テキストなど個人データを含まないプロンプトでは、GDPR上の問題は小さくなります。
+- 監督当局が公表した内容：ベルリンのデータ保護監督官は2025年6月27日、DeepSeekはドイツの利用者のデータが中国でEUと同等の水準で保護されていることを説得力をもって示せなかったと述べました（[プレスリリース、ドイツ語](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。イタリアのGaranteは20
+- プライバシーポリシーによればDeepSeekは個人データを中国に保存し、中国にはEUの十分性認定がないため、PromptQuorumの評価では、DeepSeek APIはLLM利用におけるGDPRリスクが最も高い部類に入ります。
+- 個人データをDeepSeek APIに送ることは中国に送ることを意味し、中国法は企業に国家への協力を義務付けることがあります。契約がそれに耐えられない可能性があるため、EUの組織は利用前に自らリスクを評価する必要があります。
+- <strong>DeepSeekのオープンウェイトモデルは、ホスト型のウェブサイト、アプリ、APIとは別製品です。R1とV4の重みはMITライセンスで公開されており、当初のV3とCoder V2の重みはDeepSeek Model Licenseです（一部のV3リリースはMITのため、各モデルカードで確認してください）。DeepSeekのサーバーに接続せず自社のハードウェアで実行すれば、重みはプロンプトをDeepSeekに送りません。</strong>これによりDeepSeekへの第44条の移転は避けられます。ローカルのQwenやLlamaと同様です。セキュリティ、アクセス管理、保存期間、利用
+- サイズが重要です。完全版のDeepSeek-R1は6710億パラメータで、Ollamaのダウンロードは404 GBです。V4-Proのモデルカードは1.6兆パラメータとしています。いずれもデータセンター級のハードウェアが必要です。小さなOllamaタグは別のモデルです。Ollamaライブラリ（2026年12月22日確認）によれば、deepseek-r1:7bはQwenベースの蒸留モデル（ダウンロード4.7 GB）、deepseek-r1:8bはQwen3ベースの蒸留モデル（5.2 GB）、deepseek-r1:70bはLlamaベースの蒸留モデル（43 GB）です。各蒸留モデルにはベースモデ
+- ローカルDeepSeekに残る問題は訓練データです。確認できた範囲では、DeepSeekはこれらのモデルの訓練に使ったデータの全容を公開していません。医療・法務・政府などの高保証環境では、ローカル展開でもこの点が関係する場合があります。QwenやLlamaのモデルカードには訓練データに関する情報が詳しさに差はあれ載っているため、ご自身のケースで比較してください。
+- このページは公開情報（例：[DeepSeekのプライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）や、ここにリンクした監督当局の公表資料。2026年12月22日確認）に基づく一般的な情報であり、法的助言ではありません。リスク表はPromptQuorum編集部の評価であり、データ保護当局によるランキングではありません。当局に関する記述は、示した日付時点で公表された内容であり、その後の決定が存在する可能性があります。個別のケースについては、データ保護責任者または弁
+- DeepSeekへの移転なし、ライセンスはカード参照
+- Alibabaへの移転なし、ライセンスはカード参照
+- DeepSeekのどの使い方でデータが中国に送られますか？
+- DeepSeekのウェブサイト、アプリ、APIはDeepSeekが運営するホスト型サービスで、[プライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)は個人データが中華人民共和国内に保存されると述べています。PromptQuorumは計画上、この3つをいずれも中国への移転として扱います。ダウンロードして自社のハードウェアで動かすオープンウェイトモデルは、プロンプトをDeepSeekに送りません。DeepSeekのモデルを提供するサードパーティのホストは別の事業者で、ポリシーもサーバーの所
+- SCCはGDPR第46条の移転手段の一つです。DeepSeekのポリシーは、必要な場合に適切な保護措置を用いるとだけ述べており、EU顧客向けのSCCやデータ処理契約の公開された提供は確認できませんでした（2026年12月22日確認）。頼る前にDeepSeekへ書面で確認してください。中国法上の開示義務を考慮する移転影響評価（TIA）も必要です。EDPBの勧告01/2020によれば、実質的に同等の保護を確保できる補完的措置がない場合、移転は避け、停止し、または終了しなければなりません。個人データを含まないデータ（コード、公開テキスト）では、GDPRの移転問題は同じ形では生じません。
+- いいえ。DeepSeek R1は、MITライセンスでHugging Faceに公開されているオープンウェイトモデルです。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）は、サーバーが中国にある別のクラウドサービスです。GDPRの移転リスクはAPIに関するもので、重みには当てはまりません。OllamaでR1をローカル実行すれば、プロンプトはどこにも送信されません。小さなタグは蒸留モデルである点に注意してください。<code>ollama run deepseek-r1:7b</code>はQwenベース、8bタグはQwen3ベー
+- DeepSeekのプライバシーポリシーはEUの利用者について何と述べていますか？
+- [ポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最終更新2026年2月10日）は、Hangzhou DeepSeek Artificial Intelligence Co., Ltd.を管理者とし、個人データは中華人民共和国内に保存されること、データはモデルの訓練・改善に使われ得ること（利用者の権利としてオプトアウトが挙げられています）を述べています。EEA、スイス、英国向けには法的根拠とアクセス・消去などの権利を示し、EUおよび英国の代理人としてPrighter Groupを挙げています
+- PIPLとは何ですか？なぜGDPRにとって重要ですか？
+- EUのデータ保護当局はDeepSeekに措置を取りましたか。禁止されていますか？
+- イタリアのGaranteは2025年1月30日、即時の効力でDeepSeekによるイタリア利用者のデータ処理の制限を命じ、とりわけEU内の代理人の不在とデータの中国での保存を挙げました（[命令、イタリア語](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。2026年12月22日時点で、Garanteによる後続の決定は確認できませんでした。2025年6月27日、ベルリンのデータ保護監督官は、2025年5月6日の要請にDeepSeekが応じなかったため、デジタルサービス法（DSA）第16条に基
+- EU以外の当局はDeepSeekに対して措置を取りましたか？
+- はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するクラウド事業者Volcano Engineへ、サービス開始時に利用者の同意なく送信していたと発
+- DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
+- 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- DeepSeek符合GDPR吗？API与本地权重对比
+- DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，最初的V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- 据其隐私政策（2026年2月10日版），DeepSeek的服务将个人数据存储在中国；欧盟对中国没有充分性认定，因此API调用属于第三国传输
+- SCCs是可能的传输工具，但针对中国的TIA在敏感数据上很难通过；柏林专员在2025年表示，DeepSeek未能令人信服地证明提供同等保护
+- 在自有硬件上运行的DeepSeek开源权重模型不同于托管的应用和API：R1和V4权重为MIT，最初的V3和Coder V2权重适用DeepSeek Model License
+- PromptQuorum建议，在数据保护官或律师批准之前，不要把个人数据发送到DeepSeek API；本地权重或欧盟托管选项风险更低
+- <strong>DeepSeek API有三个叠加因素。第一：据DeepSeek的隐私政策（2026年2月10日版），运营方Hangzhou DeepSeek Artificial Intelligence Co., Ltd.在中华人民共和国境内收集、处理并存储个人数据，因此来自欧盟的每次API调用都构成GDPR第五章（第44条起）所指的第三国传输。第二：欧盟对中国没有充分性认定（与拥有欧美数据隐私框架的美国不同）。第三：中国法律，尤其是《国家情报法》和《数据安全法》以及PIPL，可以要求组织配合国家机关；该政策称，DeepSeek在其认为为遵守法律、法律程序或政府要求所必需时，可与执法机构和
+- 标准合同条款（SCCs）是GDPR第46条规定的传输工具之一。Schrems II之后，数据输出方还必须通过传输影响评估（TIA）评估目的地国法律是否使这些条款在实践中真正保护数据。EDPB第01/2020号建议（2021年6月18日，2.0版）指出，如果没有任何补充措施能够确保实质等同的保护水平，就必须避免、中止或终止该传输。针对中国的TIA能否在敏感数据上通过，存在疑问，因为中国的披露义务可能与合同保护相冲突。这应由您的数据保护官评估，并非监管机构的结论。
+- 这适用于提示词中的所有个人数据：HR记录、客户信息、医疗笔记、法律文件。如果提示词包含此类数据，发送到DeepSeek API会产生SCCs单独可能无法解决的监管风险。不含个人数据的提示词（如公开文本）带来的GDPR问题较小。
+- 监管机构已发布的内容：柏林数据保护专员于2025年6月27日表示，DeepSeek未能令人信服地证明德国用户在中国的数据受到与欧盟同等水平的保护（[新闻稿，德文](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。意大利Garante于2025年1月30日下令限制处理（[决定，意大利文](https://ww
+- 据其隐私政策，DeepSeek将个人数据存储在中国，而欧盟对中国没有充分性认定；因此按PromptQuorum的评估，DeepSeek API是使用LLM时GDPR风险最高的选项之一。
+- 把个人数据发送到DeepSeek API，就是把数据发往中国，而中国法律可以要求企业配合国家。合同可能无法抵御这一点，因此欧盟组织在使用API之前必须自行评估风险。
+- <strong>DeepSeek的开源权重模型与其托管的网站、应用和API是不同的产品。R1和V4的权重以MIT许可发布；最初的V3和Coder V2权重适用DeepSeek Model License（部分V3版本为MIT，请查看各模型卡）。在自有硬件上运行、不连接DeepSeek服务器时，这些权重不会向DeepSeek发送提示词。</strong>这避免了向DeepSeek传输所涉的第44条问题，与本地Qwen或Llama相同。安全、访问控制、保留期限以及与所用托管服务商的合同等其他GDPR义务，仍适用于您自己的部署。
+- 体量很重要。完整的DeepSeek-R1有6710亿参数，Ollama下载量为404 GB；V4-Pro模型卡列出1.6万亿参数。两者都需要数据中心级硬件。小型Ollama标签是不同的模型：据Ollama库页面（2026年12月22日查看），deepseek-r1:7b是基于Qwen的蒸馏模型（下载4.7 GB），deepseek-r1:8b是基于Qwen3的蒸馏模型（5.2 GB），deepseek-r1:70b是基于Llama的蒸馏模型（43 GB）。每个蒸馏模型还适用其基础模型的许可条款，请阅读模型卡。
+- 本地DeepSeek仍有一个未决问题：训练数据。据我们所查，DeepSeek没有公布这些模型所用训练数据的完整说明。对于高保证环境（医疗、法律、政府），即使是本地部署，这一点也可能相关。Qwen和Llama的模型卡对训练数据提供了详略不一的信息，请结合您的情况对比模型卡。
+- 本页提供基于公开来源（如[DeepSeek隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）以及此处链接的监管机构公开文件，2026年12月22日查看）的一般信息，不构成法律建议。风险表是PromptQuorum的编辑评估，并非数据保护机构的排名。关于监管机构的表述反映其在所示日期发布的内容，之后可能有新的决定。请让您的数据保护官或律师评估您的具体情况。
+- DeepSeek的网站、应用和API都是DeepSeek运营的托管服务，其[隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)称个人数据存储在中华人民共和国。出于规划目的，PromptQuorum将三者都视为向中国的传输。下载后在自有硬件上运行的开源权重模型不会向DeepSeek发送提示词。提供DeepSeek模型的第三方托管方是独立的服务商，有各自的政策和服务器位置，请逐一核查。
+- SCCs是GDPR第46条规定的传输工具之一。DeepSeek的政策只说在需要时会采取适当保障措施；我们未找到面向欧盟客户公开提供的SCCs或数据处理协议（2026年12月22日查看），因此请在依赖之前书面向DeepSeek确认。您还需要一份权衡中国披露义务的传输影响评估：按EDPB第01/2020号建议，如果没有补充措施能确保实质等同的保护水平，就必须避免、中止或终止传输。对于非个人数据（代码、公开文本），GDPR传输问题的情形有所不同。
+- 不是。DeepSeek-R1是以MIT许可发布在Hugging Face上的开源权重模型。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）是服务器位于中国的独立云服务。GDPR传输风险适用于API，而非权重。通过Ollama本地运行R1，提示词不会发往任何地方。请注意，小型标签是蒸馏模型：<code>ollama run deepseek-r1:7b</code>基于Qwen，8b标签基于Qwen3，70b标签基于Llama，除MIT许可外还适用各基础模型的许可条款。
+- 该[政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最近更新于2026年2月10日）将Hangzhou DeepSeek Artificial Intelligence Co., Ltd.列为数据控制者，称个人数据存储在中华人民共和国，并称数据可用于训练和改进其模型，用户权利中列有退出（opt-out）选项。对于欧洲经济区、瑞士和英国，它列出了法律依据以及访问、删除等权利，并指定Prighter Group为欧盟和英国的代表。它还允许在DeepSeek认为为遵守法律、法律程序或政府要求所必需时，
+- 欧盟数据保护机构是否对DeepSeek采取过行动？它被禁止了吗？
+- 意大利Garante于2025年1月30日下令立即限制DeepSeek处理意大利用户的数据，并特别提到未指定欧盟代表以及数据存储在中国（[决定，意大利文](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。截至2026年12月22日，我们未找到Garante的后续决定。2025年6月27日，柏林数据保护专员在DeepSeek未回应其2025年5月6日的要求后，依据《数字服务法》（DSA）第16条，将DeepSeek应用作为非法内容向苹果和谷歌举报（[新闻稿，德文](https://www.d
+- 欧盟以外的监管机构是否对DeepSeek采取过行动？
+- 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司）；DeepSeek已于2025年4月10日停止该传输，增加了退出训练使用的选
+- 在本地运行DeepSeek时，还有哪些GDPR义务？
+- 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- DeepSeek é seguro para o RGPD? API ou local 2026
+- O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
+- A PromptQuorum coloca a API do DeepSeek entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados na China, e a UE não tem decisão de adequação para a China. Pesos abertos executados localmente não enviam prompts ao DeepSeek.
+- API do DeepSeek: segundo sua política (10 fev. 2026), dados armazenados na China; sem decisão de adequação da UE para a China
+- A Garante italiana limitou o tratamento em 30 jan. 2025; a comissária de Berlim denunciou o app em 27 jun. 2025 e Apple e Google recusaram bloquear, segundo seu relatório de 2025
+- Pesos locais: R1 e V4 são MIT, o V3 original e o Coder V2 têm licença própria; nenhum prompt vai ao DeepSeek
+- Segundo sua política de privacidade (versão de 10 de fevereiro de 2026), os serviços do DeepSeek armazenam dados pessoais na China; a UE não tem decisão de adequação para a China, então chamadas à API são transferências para país terceiro
+- As CCT são um instrumento de transferência possível, mas uma Avaliação de Impacto da Transferência (AIT) para a China é difícil de superar com dados sensíveis; a comissária de Berlim declarou em 2025 que o DeepSeek não demonstrou de forma convincente proteção equivalente
+- Os modelos de pesos abertos do DeepSeek executados no seu hardware são diferentes do app e da API hospedados: os pesos do R1 e do V4 são MIT, e os do V3 original e do Coder V2 usam a DeepSeek Model License
+- A PromptQuorum recomenda não enviar dados pessoais à API do DeepSeek antes da aprovação do seu encarregado de proteção de dados ou de um advogado; pesos locais ou uma opção hospedada na UE são os caminhos de menor risco
+- <strong>Três fatores se acumulam na API do DeepSeek. Primeiro: segundo a política de privacidade do DeepSeek (versão de 10 de fevereiro de 2026), a operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. coleta, trata e armazena dados pessoais na República Popular da China, de modo que cada ch
+- As Cláusulas Contratuais Padrão (CCT) são um instrumento de transferência do artigo 46 do RGPD. Após o Schrems II, o exportador deve ainda avaliar, em uma Avaliação de Impacto da Transferência (AIT), se a lei do país de destino permite que as cláusulas protejam de fato os dados. As Recomendações 01/
+- Isso vale para qualquer dado pessoal nos prompts: registros de RH, informações de clientes, notas médicas, correspondência jurídica. Se seus prompts contiverem esses dados, enviá-los à API do DeepSeek cria exposição regulatória que as CCT sozinhas podem não resolver. Prompts sem dados pessoais, como
+- O que as autoridades publicaram: a Comissária de Proteção de Dados de Berlim declarou em 27 de junho de 2025 que o DeepSeek não demonstrou de forma convincente que os dados de usuários alemães na China estejam protegidos em nível equivalente ao da UE ([comunicado, em alemão](https://www.datenschutz-
+- Segundo sua política de privacidade, o DeepSeek armazena dados pessoais na China e a UE não tem decisão de adequação para a China; por isso, na avaliação da PromptQuorum, a API do DeepSeek está entre os maiores riscos de RGPD ao usar LLMs.
+- Enviar dados pessoais à API do DeepSeek é enviá-los à China, e a lei chinesa pode obrigar empresas a cooperar com o Estado. Um contrato pode não resistir a isso, então uma organização da UE precisa avaliar o risco por conta própria antes de usar a API.
+- <strong>Os modelos de pesos abertos do DeepSeek são um produto distinto do seu site, app e API hospedados. Os pesos do R1 e do V4 são publicados sob licença MIT; os do V3 (versão original) e do Coder V2 usam a DeepSeek Model License (algumas versões do V3 são MIT; confira a ficha de cada modelo). Ex
+- O tamanho importa. O DeepSeek-R1 completo tem 671 bilhões de parâmetros e seu download no Ollama é de 404 GB; a ficha do V4-Pro lista 1,6 trilhão de parâmetros. Ambos exigem hardware de data center. As tags pequenas do Ollama são outros modelos: segundo a biblioteca do Ollama (consultada em 22 de de
+- Resta uma pergunta em aberto para o DeepSeek local: os dados de treinamento. Até onde conseguimos verificar, o DeepSeek não publicou uma descrição completa dos dados usados para treinar esses modelos. Em ambientes de alta garantia (saúde, jurídico, governo), isso pode ser relevante mesmo em implanta
+- Esta página traz informações gerais baseadas em fontes públicas (por exemplo, a [política de privacidade do DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versão de 10 de fevereiro de 2026, e as publicações de autoridades citadas aqui, consultadas em 22 de dezembro 
+- Dados na China segundo a política; sem adequação
+- Obter aval do DPO ou jurídico antes
+- DeepSeek local (pesos abertos)
+- Sem transferência ao DeepSeek; licença na ficha
+- Aceitável; dados de treino não totalmente públicos
+- Sem transferência à Alibaba; licença na ficha
+- Adequado para uso com dados sensíveis
+- Provedor dos EUA; região UE reduz, não elimina
+- DPA e base de transferência; preferir região UE
+- Quais formas de usar o DeepSeek enviam dados à China?
+- O site, o app e a API do DeepSeek são serviços hospedados operados pelo DeepSeek, e sua [política de privacidade](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) afirma que armazena dados pessoais na República Popular da China. Para fins de planejamento, a PromptQuorum trata os
+- As CCT são um instrumento de transferência do artigo 46 do RGPD. A política do DeepSeek diz apenas que usará salvaguardas adequadas quando necessário; não encontramos oferta publicada de CCT nem de contrato de operador para clientes da UE (consultado em 22 de dezembro de 2026), então peça por escrit
+- Não. DeepSeek-R1 é o modelo de pesos abertos publicado no Hugging Face sob licença MIT. A API do DeepSeek ([api.deepseek.com](https://api.deepseek.com)) é um serviço de nuvem distinto, com servidores na China. O risco de transferência do RGPD se aplica à API, não aos pesos. Executar o R1 localmente 
+- O que a política de privacidade do DeepSeek diz para usuários da UE?
+- A [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última atualização em 10 de fevereiro de 2026) nomeia a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como controladora, afirma que os dados pessoais são armazenados na República Popular da China e que os dados
+- As autoridades da UE agiram contra o DeepSeek, e ele é proibido?
+- A Garante italiana determinou em 30 de janeiro de 2025, com efeito imediato, uma limitação do tratamento de dados de usuários italianos pelo DeepSeek, citando entre outros pontos a ausência de representante na UE e o armazenamento dos dados na China ([decisão, em italiano](https://www.garanteprivacy
+- Autoridades fora da UE agiram contra o DeepSeek?
+- Sim. A Comissão de Proteção de Informações Pessoais do Japão publicou em 3 de fevereiro de 2025 (atualizado em 5 de março de 2025) um aviso afirmando que os dados obtidos pelo DeepSeek, incluindo informações pessoais, são armazenados em servidores na China e que a legislação chinesa se aplica a eles
+- Quais obrigações do RGPD continuam se eu executar o DeepSeek localmente?
+- Executar os pesos no seu próprio hardware elimina a transferência ao DeepSeek, não as suas demais obrigações. Se um provedor de hospedagem ou de aluguel de GPU executa o modelo por você, esse provedor é operador e o artigo 28 do RGPD exige um contrato com ele. Pode ser necessária uma avaliação de im
+- Na avaliação da PromptQuorum, o menor risco de transferência vem de qualquer modelo de pesos abertos executado localmente, sem chamadas a APIs externas (pesos de Qwen, Llama ou DeepSeek). A transparência sobre dados de treinamento varia conforme o modelo, então compare as fichas. Consulte a <a href=
+- ¿DeepSeek es segura? RGPD, API y pesos locales 2026
+- ¿Es segura DeepSeek bajo el RGPD? La API guarda datos en China sin adecuación; Italia y Berlín actuaron. Los pesos locales evitan la transferencia.
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, el V3 original y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- Según su política de privacidad (versión del 10 de febrero de 2026), los servicios de DeepSeek almacenan datos personales en China; la UE no tiene decisión de adecuación para China, por lo que las llamadas a la API son transferencias a un tercer país
+- Las CCT son un instrumento de transferencia posible, pero una evaluación de impacto de la transferencia (EIT) para China es difícil de superar con datos sensibles; la comisionada de Berlín afirmó en 2025 que DeepSeek no demostró de forma convincente una protección equivalente
+- Los modelos de pesos abiertos de DeepSeek ejecutados en tu hardware son distintos de la app y la API alojadas: los pesos de R1 y V4 son MIT, y los del V3 original y de Coder V2 usan la DeepSeek Model License
+- PromptQuorum recomienda no enviar datos personales a la API de DeepSeek hasta que tu delegado de protección de datos o un abogado lo apruebe; los pesos locales o una opción alojada en la UE son las vías de menor riesgo
+- <strong>En la API de DeepSeek se acumulan tres factores. Primero: según la política de privacidad de DeepSeek (versión del 10 de febrero de 2026), la operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. recopila, trata y almacena datos personales en la República Popular China, de modo que c
+- Las Cláusulas Contractuales Tipo (CCT) son un instrumento de transferencia del artículo 46 del RGPD. Tras Schrems II, el exportador debe además evaluar, en una evaluación de impacto de la transferencia (EIT), si el derecho del país de destino permite que las cláusulas protejan realmente los datos. L
+- Esto se aplica a cualquier dato personal en los prompts: registros de RR. HH., información de clientes, notas médicas, correspondencia legal. Si tus prompts contienen estos datos, enviarlos a la API de DeepSeek crea una exposición regulatoria que las CCT por sí solas pueden no resolver. Los prompts 
+- Lo que han publicado las autoridades: la Comisionada de Protección de Datos de Berlín declaró el 27 de junio de 2025 que DeepSeek no había demostrado de forma convincente que los datos de usuarios alemanes en China estén protegidos a un nivel equivalente al de la UE ([nota de prensa, en alemán](http
+- Según su política de privacidad, DeepSeek almacena datos personales en China y la UE no tiene decisión de adecuación para China; por eso, en la valoración de PromptQuorum, la API de DeepSeek figura entre los mayores riesgos de RGPD al usar LLMs.
+- Enviar datos personales a la API de DeepSeek es enviarlos a China, y la ley china puede obligar a las empresas a cooperar con el Estado. Un contrato puede no resistirlo, así que una organización de la UE debe evaluar el riesgo por sí misma antes de usar la API.
+- <strong>Los modelos de pesos abiertos de DeepSeek son un producto distinto de su sitio web, su app y su API alojados. Los pesos de R1 y V4 se publican bajo licencia MIT; los de V3 (versión original) y Coder V2 usan la DeepSeek Model License (algunas versiones de V3 son MIT; comprueba la ficha de cad
+- El tamaño importa. DeepSeek-R1 completo tiene 671 000 millones de parámetros y su descarga en Ollama es de 404 GB; la ficha de V4-Pro indica 1,6 billones de parámetros. Ambos requieren hardware de centro de datos. Las etiquetas pequeñas de Ollama son otros modelos: según la biblioteca de Ollama (con
+- Queda una pregunta abierta para DeepSeek local: los datos de entrenamiento. Hasta donde hemos podido comprobar, DeepSeek no ha publicado una descripción completa de los datos usados para entrenar estos modelos. En entornos de alta garantía (sanidad, legal, administración pública) esto puede ser rele
+- Esta página ofrece información general basada en fuentes públicas (por ejemplo, la [política de privacidad de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versión del 10 de febrero de 2026, y las publicaciones de autoridades enlazadas aquí, consultadas el 22 de di
+- Según su política, datos en China; sin adecuación
+- Pedir antes visto bueno del DPD o legal
+- DeepSeek local (pesos abiertos)
+- Sin transferencia a DeepSeek; licencia en la ficha
+- Aceptable; datos de entrenamiento no publicados
+- Sin transferencia a Alibaba; licencia en la ficha
+- Apto para uso con datos sensibles
+- Proveedor de EE. UU.; región UE reduce, no elimina
+- DPA y base de transferencia; preferir región UE
+- ¿Qué formas de usar DeepSeek envían datos a China?
+- El sitio web, la app y la API de DeepSeek son servicios alojados que opera DeepSeek, y su [política de privacidad](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indica que almacena datos personales en la República Popular China. A efectos de planificación, PromptQuorum trata 
+- Las CCT son un instrumento de transferencia del artículo 46 del RGPD. La política de DeepSeek solo dice que usará garantías adecuadas cuando sea necesario; no hemos encontrado una oferta publicada de CCT ni de contrato de encargado del tratamiento para clientes de la UE (consultado el 22 de diciembr
+- No. DeepSeek-R1 es el modelo de pesos abiertos publicado en Hugging Face bajo licencia MIT. La API de DeepSeek ([api.deepseek.com](https://api.deepseek.com)) es un servicio en la nube distinto con servidores en China. El riesgo de transferencia del RGPD se aplica a la API, no a los pesos. Ejecutar R
+- ¿Qué dice la política de privacidad de DeepSeek para usuarios de la UE?
+- La [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última actualización el 10 de febrero de 2026) nombra a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como responsable del tratamiento, indica que los datos personales se almacenan en la República Popular Chin
+- ¿Han actuado las autoridades de la UE contra DeepSeek y está prohibida?
+- La Garante italiana ordenó el 30 de enero de 2025, con efecto inmediato, una limitación del tratamiento de los datos de usuarios italianos por DeepSeek, citando entre otros puntos la falta de representante en la UE y el almacenamiento de los datos en China ([resolución, en italiano](https://www.gara
+- ¿Han actuado autoridades fuera de la UE contra DeepSeek?
+- Sí. La Comisión japonesa de Protección de la Información Personal publicó el 3 de febrero de 2025 (actualizado el 5 de marzo de 2025) un aviso en el que indica que los datos obtenidos por DeepSeek, incluida información personal, se almacenan en servidores en China y que se les aplica la legislación 
+- ¿Qué obligaciones del RGPD siguen si ejecuto DeepSeek en local?
+- Ejecutar los pesos en tu propio hardware elimina la transferencia a DeepSeek, no tus demás obligaciones. Si un proveedor de alojamiento o de alquiler de GPU ejecuta el modelo por ti, ese proveedor es encargado del tratamiento y el artículo 28 del RGPD exige un contrato con él. Puede hacer falta una 
+- Según la valoración de PromptQuorum, el menor riesgo de transferencia procede de cualquier modelo de pesos abiertos ejecutado en local sin llamadas a API externas (pesos de Qwen, Llama o DeepSeek). La transparencia sobre los datos de entrenamiento varía según el modelo, así que compara las fichas. C
+- هل DeepSeek متوافق مع GDPR؟ الواجهة البرمجية ترسل البيانات إلى الصين دون قرار كفاية أوروبي، وتدخلت إيطاليا وبرلين. الأوزان المحلية تتجنب النقل.
+- تصنّف PromptQuorum واجهة DeepSeek البرمجية ضمن أعلى الخيارات خطورة على البيانات الخاضعة لـ GDPR: فبحسب سياسة الخصوصية تُخزّن DeepSeek البيانات في الصين، ولا يوجد قرار كفاية أوروبي للصين. أما نماذج DeepSeek مفتوحة الأوزان المشغّلة محلياً فلا ترسل أي مطالبات إلى DeepSeek، وخطر النقل فيها مختلف وأقل بك
+- واجهة DeepSeek البرمجية: بحسب سياستها (10 فبراير 2026) تُخزَّن البيانات في الصين، ولا قرار كفاية أوروبي للصين
+- قيّدت هيئة Garante الإيطالية المعالجة في 30 يناير 2025، وأبلغت مفوضة برلين عن التطبيق في 27 يونيو 2025، ورفضت Apple وGoogle الحظر بحسب تقريرها لعام 2025
+- الأوزان المحلية: R1 وV4 بترخيص MIT، وV3 الأصلي وCoder V2 لهما ترخيص خاص؛ ولا مطالبات تُرسل إلى DeepSeek
+- بحسب سياسة الخصوصية (نسخة 10 فبراير 2026) تُخزّن خدمات DeepSeek البيانات الشخصية في الصين؛ ولا يوجد قرار كفاية أوروبي للصين، ولذلك تُعد استدعاءات الواجهة البرمجية نقلاً إلى بلد ثالث
+- البنود التعاقدية القياسية (SCCs) أداة نقل ممكنة، لكن اجتياز تقييم أثر النقل (TIA) للصين صعب مع البيانات الحساسة؛ وصرّحت مفوضة برلين عام 2025 بأن DeepSeek لم تثبت بشكل مقنع توفير حماية معادلة
+- نماذج DeepSeek مفتوحة الأوزان المشغّلة على عتادك تختلف عن التطبيق والواجهة المستضافين: أوزان R1 وV4 بترخيص MIT، بينما تخضع أوزان V3 الأصلية وCoder V2 لترخيص DeepSeek Model License
+- توصي PromptQuorum بعدم إرسال بيانات شخصية إلى واجهة DeepSeek البرمجية قبل موافقة مسؤول حماية البيانات أو محامٍ؛ والأوزان المحلية أو خيار مستضاف في الاتحاد الأوروبي أقل خطورة
+- <strong>تتراكم ثلاثة عوامل في واجهة DeepSeek البرمجية. أولاً: بحسب سياسة خصوصية DeepSeek (نسخة 10 فبراير 2026) تجمع الجهة المشغّلة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. البيانات الشخصية وتعالجها وتخزّنها في جمهورية الصين الشعبية، فيكون كل استدعاء API من الاتحاد الأوروبي نقلاً إلى بلد ث
+- البنود التعاقدية القياسية (SCCs) أداة نقل بموجب المادة 46 من GDPR. وبعد حكم Schrems II يجب على المصدِّر أيضاً أن يقيّم في تقييم أثر النقل (TIA) ما إذا كان قانون البلد المقصود يتيح لهذه البنود حماية البيانات فعلياً. وتنص توصيات EDPB رقم 01/2020 (الإصدار 2.0 بتاريخ 18 يونيو 2021) على أنه إذا لم يوجد إ
+- ينطبق هذا على أي بيانات شخصية في المطالبات: سجلات الموارد البشرية، معلومات العملاء، الملاحظات الطبية، المراسلات القانونية. وإذا احتوت مطالباتك على شيء من هذا، فإن إرسالها إلى واجهة DeepSeek البرمجية يُنشئ تعرضاً تنظيمياً قد لا تعالجه SCCs وحدها. أما المطالبات الخالية من البيانات الشخصية، كالنص العام
+- ما نشرته السلطات: صرّحت مفوضة حماية البيانات في برلين في 27 يونيو 2025 بأن DeepSeek لم تثبت بشكل مقنع أن بيانات المستخدمين الألمان في الصين محمية بمستوى معادل لمستوى الاتحاد الأوروبي ([بيان صحفي، بالألمانية](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki
+- بحسب سياسة الخصوصية تُخزّن DeepSeek البيانات الشخصية في الصين، ولا يوجد قرار كفاية أوروبي للصين؛ ولذلك تُعد واجهة DeepSeek البرمجية، وفق تقييم PromptQuorum، من أعلى مخاطر GDPR عند استخدام النماذج اللغوية.
+- إرسال البيانات الشخصية إلى واجهة DeepSeek البرمجية يعني إرسالها إلى الصين، وقد يُلزم القانون الصيني الشركات بالتعاون مع الدولة. وقد لا يصمد العقد أمام ذلك، لذا على المنظمة الأوروبية أن تقيّم الخطر بنفسها قبل استخدام الواجهة.
+- <strong>نماذج DeepSeek مفتوحة الأوزان منتج مستقل عن موقعها وتطبيقها وواجهتها البرمجية المستضافة. تُنشر أوزان R1 وV4 بترخيص MIT؛ أما أوزان V3 الأصلية وCoder V2 فتخضع لترخيص DeepSeek Model License (بعض إصدارات V3 بترخيص MIT؛ راجع بطاقة كل نموذج). وعند تشغيل الأوزان على عتادك الخاص دون اتصال بخوادم Dee
+- الحجم مهم. يضم DeepSeek-R1 الكامل 671 مليار معامل وتبلغ حزمة تنزيله في Ollama نحو 404 GB؛ وتذكر بطاقة V4-Pro 1.6 تريليون معامل. وكلاهما يتطلب عتاد مراكز بيانات. أما وسوم Ollama الصغيرة فنماذج مختلفة: بحسب مكتبة Ollama (اطُّلع عليها في 22 ديسمبر 2026) فإن deepseek-r1:7b نموذج مُقطَّر مبني على Qwen (ت
+- يبقى سؤال مفتوح بشأن DeepSeek المحلي: بيانات التدريب. على حد علمنا لم تنشر DeepSeek وصفاً كاملاً للبيانات المستخدمة في تدريب هذه النماذج. وفي البيئات عالية الضمان (الرعاية الصحية، القانون، الحكومة) قد يكون هذا مهماً حتى في النشر المحلي. وتقدم بطاقات Qwen وLlama معلومات عن بيانات التدريب بدرجات متفاو
+- تقدم هذه الصفحة معلومات عامة مبنية على مصادر عامة (مثل [سياسة الخصوصية الخاصة بـ DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)، نسخة 10 فبراير 2026، ومنشورات هيئات الرقابة المرتبطة هنا، وقد اطُّلع عليها في 22 ديسمبر 2026) ولا تُعد استشارة قانونية. جدول المخاطر تقييم
+- DeepSeek تطبيق / ويب / API
+- التخزين في الصين بحسب السياسة؛ لا قرار كفاية
+- احصل أولاً على موافقة DPO أو القانونية
+- DeepSeek محلي (أوزان مفتوحة)
+- لا نقل إلى DeepSeek؛ الترخيص في البطاقة
+- مقبول؛ بيانات التدريب غير منشورة كاملة
+- لا نقل إلى Alibaba؛ الترخيص في البطاقة
+- مناسب للاستخدام مع البيانات الحساسة
+- مزوّد أمريكي؛ المنطقة الأوروبية تخفف ولا تزيل
+- DPA وأساس نقل؛ تُفضَّل المنطقة الأوروبية
+- أي طرق استخدام DeepSeek ترسل البيانات إلى الصين؟
+- موقع DeepSeek وتطبيقها وواجهتها البرمجية خدمات مستضافة تشغّلها DeepSeek، وتنص [سياسة الخصوصية](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) على أنها تخزّن البيانات الشخصية في جمهورية الصين الشعبية. ولأغراض التخطيط تعامل PromptQuorum الثلاثة كنقل إلى الصين. أما النماذج مفتوحة
+- البنود التعاقدية القياسية أداة نقل بموجب المادة 46 من GDPR. وتكتفي سياسة DeepSeek بالقول إنها ستستخدم ضمانات مناسبة عند الاقتضاء؛ ولم نجد عرضاً منشوراً لـ SCCs أو لاتفاقية معالجة بيانات للعملاء الأوروبيين (اطُّلع عليه في 22 ديسمبر 2026)، فاسأل DeepSeek كتابةً قبل الاعتماد على ذلك. وتحتاج أيضاً إلى ت
+- لا. DeepSeek-R1 هو النموذج مفتوح الأوزان المنشور على Hugging Face بترخيص MIT. أما واجهة DeepSeek البرمجية ([api.deepseek.com](https://api.deepseek.com)) فخدمة سحابية منفصلة بخوادم في الصين. ينطبق خطر النقل وفق GDPR على الواجهة لا على الأوزان. وتشغيل R1 محلياً عبر Ollama لا يرسل مطالباتك إلى أي جهة. 
+- ماذا تقول سياسة خصوصية DeepSeek للمستخدمين في الاتحاد الأوروبي؟
+- تسمّي [السياسة](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (آخر تحديث 10 فبراير 2026) الشركة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. بوصفها المتحكم في البيانات، وتنص على تخزين البيانات الشخصية في جمهورية الصين الشعبية، وعلى إمكان استخدام البيانات لتدريب نماذجها
+- هل اتخذت هيئات حماية البيانات في الاتحاد الأوروبي إجراءات ضد DeepSeek، وهل هي محظورة؟
+- أمرت هيئة Garante الإيطالية في 30 يناير 2025، بأثر فوري، بتقييد معالجة DeepSeek لبيانات المستخدمين الإيطاليين، مشيرةً من بين أمور أخرى إلى غياب ممثل في الاتحاد الأوروبي وتخزين البيانات في الصين ([القرار، بالإيطالية](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). ولم نع
+- هل اتخذت سلطات خارج الاتحاد الأوروبي إجراءات بشأن DeepSeek؟
+- نعم. نشرت لجنة حماية المعلومات الشخصية اليابانية في 3 فبراير 2025 (حُدّثت في 5 مارس 2025) إشعاراً يفيد بأن البيانات التي تحصل عليها DeepSeek، بما فيها المعلومات الشخصية، تُخزَّن على خوادم في الصين وأن القانون الصيني ينطبق عليها ([الإشعار، باليابانية](https://www.ppc.go.jp/news/careful_information/25
+- ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
+- تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
+- أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- DeepSeek GDPR 안전성: API vs 로컬 2026
+- DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
+- PromptQuorum은 DeepSeek API를 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나로 평가합니다. DeepSeek의 개인정보 처리방침에 따르면 데이터가 중국에 저장되고, 중국에 대한 EU 적정성 결정이 없습니다. 로컬에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않으며 이전 위험이 분명히 다르고 훨씬 낮습니다.
+- DeepSeek API: 처리방침(2026년 2월 10일판)에 따르면 데이터는 중국에 저장, 중국에 대한 EU 적정성 결정 없음
+- 이탈리아 Garante는 2025년 1월 30일 처리를 제한했고, 베를린 책임자는 2025년 6월 27일 앱을 신고했으며, 2025년 연례 보고서에 따르면 Apple과 Google은 차단을 거부
+- 로컬 가중치: R1과 V4는 MIT, 초기 V3와 Coder V2는 별도 라이선스, 프롬프트는 DeepSeek로 전송되지 않음
+- 개인정보 처리방침(2026년 2월 10일판)에 따르면 DeepSeek 서비스는 개인정보를 중국에 저장합니다. 중국에 대한 EU 적정성 결정이 없으므로 API 호출은 제3국 이전에 해당합니다
+- SCCs는 이전 수단의 하나이지만, 중국에 대한 TIA는 민감 데이터의 경우 통과하기 어렵습니다. 베를린 데이터 보호 책임자는 2025년에 DeepSeek가 동등한 보호 수준을 설득력 있게 입증하지 못했다고 밝혔습니다
+- 자체 하드웨어에서 실행하는 DeepSeek 오픈 가중치 모델은 호스팅형 앱·API와 다릅니다. R1과 V4 가중치는 MIT이고, 초기 V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다
+- PromptQuorum은 데이터 보호 책임자나 변호사의 승인 전에는 개인정보를 DeepSeek API로 보내지 않을 것을 권장합니다. 로컬 가중치나 EU 호스팅 옵션이 더 낮은 위험의 경로입니다
+- <strong>DeepSeek API에는 세 가지 요인이 겹칩니다. 첫째: DeepSeek의 개인정보 처리방침(2026년 2월 10일판)에 따르면 운영 법인 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.는 개인정보를 중화인민공화국 내에서 수집·처리·저장하므로, EU에서 보내는 모든 API 호출은 GDPR 제5장(제44조 이하)의 제3국 이전이 됩니다. 둘째: 중국에는 EU 적정성 결정이 없습니다(EU-미국 데이터 프라이버시 프레임워크가 있는 미국과 다름). 셋째: 중국 법률은 PIPL 
+- 표준 계약 조항(SCCs)은 GDPR 제46조에 따른 이전 수단의 하나입니다. Schrems II 이후 수출자는 이전 영향 평가(TIA)에서 대상 국가의 법이 조항에 의한 데이터 보호를 실제로 가능하게 하는지도 평가해야 합니다. EDPB 권고 01/2020(2021년 6월 18일, 버전 2.0)은 본질적으로 동등한 보호 수준을 보장할 수 있는 보완 조치가 없다면 이전을 피하거나 중단하거나 종료해야 한다고 밝히고 있습니다. 중국에 대한 TIA가 민감 데이터에서 통과될 수 있는지는 의문입니다. 중국의 공개 의무가 계약상 보호와 충돌할 
+- 이는 프롬프트에 포함된 모든 개인정보에 적용됩니다: HR 기록, 고객 정보, 의료 메모, 법적 서신. 프롬프트에 이러한 데이터가 포함되어 있다면 DeepSeek API로 보내는 것은 SCCs만으로는 해결되지 않을 수 있는 규제 노출을 만듭니다. 공개 텍스트처럼 개인정보가 없는 프롬프트는 GDPR 문제가 더 작습니다.
+- 당국이 공개한 내용: 베를린 데이터 보호 책임자는 2025년 6월 27일 DeepSeek가 독일 이용자의 데이터가 중국에서 EU와 동등한 수준으로 보호된다는 점을 설득력 있게 입증하지 못했다고 밝혔습니다([보도자료, 독일어](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)). 이탈리
+- 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하고 중국에 대한 EU 적정성 결정이 없으므로, PromptQuorum의 평가에서 DeepSeek API는 LLM 사용 시 GDPR 위험이 가장 높은 축에 속합니다.
+- 개인정보를 DeepSeek API로 보내는 것은 중국으로 보내는 것이며, 중국 법은 기업에 국가와의 협력을 의무화할 수 있습니다. 계약이 이를 견디지 못할 수 있으므로 EU 조직은 API를 쓰기 전에 위험을 직접 평가해야 합니다.
+- <strong>DeepSeek 오픈 가중치 모델은 호스팅형 웹사이트·앱·API와 별개의 제품입니다. R1과 V4 가중치는 MIT 라이선스로 배포되고, 초기 V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다(일부 V3 릴리스는 MIT이므로 각 모델 카드를 확인하십시오). DeepSeek 서버에 연결하지 않고 자체 하드웨어에서 실행하면 가중치는 프롬프트를 DeepSeek로 보내지 않습니다.</strong> 이로써 DeepSeek로의 제44조 이전 문제를 피할 수 있으며, 이는 Qwen 또는 Llama 
+- 크기가 중요합니다. 전체 DeepSeek-R1은 6,710억 개 파라미터이며 Ollama 다운로드는 404 GB입니다. V4-Pro 모델 카드는 1.6조 개 파라미터를 명시합니다. 둘 다 데이터센터급 하드웨어가 필요합니다. 작은 Ollama 태그는 다른 모델입니다. Ollama 라이브러리(2026년 12월 22일 확인)에 따르면 deepseek-r1:7b는 Qwen 기반 증류 모델(다운로드 4.7 GB), deepseek-r1:8b는 Qwen3 기반 증류 모델(5.2 GB), deepseek-r1:70b는 Llama 기반 증류 모델
+- 로컬 DeepSeek에 남는 질문은 학습 데이터입니다. 확인한 범위에서 DeepSeek는 이 모델들의 학습에 사용된 데이터를 전부 설명한 문서를 공개하지 않았습니다. 의료, 법률, 공공 부문 같은 고보증 환경에서는 로컬 배포에서도 이 점이 관련될 수 있습니다. Qwen과 Llama의 모델 카드는 학습 데이터에 대해 상세한 정도가 다른 정보를 제공하므로, 사례에 맞게 모델 카드를 비교하십시오.
+- 이 페이지는 공개된 자료(예: [DeepSeek 개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(2026년 2월 10일판)과 여기에 링크한 감독 당국 공개 자료, 2026년 12월 22일 확인)에 기반한 일반 정보이며 법률 자문이 아닙니다. 위험 표는 PromptQuorum의 편집상 평가이며 데이터 보호 당국의 순위가 아닙니다. 당국에 관한 서술은 표시한 날짜에 공개된 내용을 설명하며, 이후 결정이 있을 수 있습니다. 구체적인 사례는 데
+- DeepSeek로 이전 없음, 라이선스는 카드 참조
+- Alibaba로 이전 없음, 라이선스는 카드 참조
+- 미국 업체, EU 지역은 위험을 줄일 뿐 제거 못함
+- DeepSeek의 어떤 이용 방식이 데이터를 중국으로 보냅니까?
+- DeepSeek의 웹사이트, 앱, API는 DeepSeek가 운영하는 호스팅형 서비스이며, [개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)은 개인정보가 중화인민공화국에 저장된다고 밝히고 있습니다. 계획 목적상 PromptQuorum은 세 가지를 모두 중국으로의 이전으로 취급합니다. 다운로드해 자체 하드웨어에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않습니다. DeepSeek 모델을 제공하는 제3자 호스트는 별도
+- SCCs는 GDPR 제46조에 따른 이전 수단의 하나입니다. DeepSeek의 처리방침은 필요한 경우 적절한 보호조치를 사용한다고만 밝히며, EU 고객을 위한 SCCs나 데이터 처리 계약의 공개된 제공은 찾지 못했습니다(2026년 12월 22일 확인). 의존하기 전에 DeepSeek에 서면으로 문의하십시오. 중국의 공개 의무를 따져 보는 이전 영향 평가도 필요합니다. EDPB 권고 01/2020에 따르면 본질적으로 동등한 보호 수준을 보장할 보완 조치가 없다면 이전은 피하거나 중단하거나 종료해야 합니다. 개인정보가 아닌 데이터(코드
+- 아닙니다. DeepSeek R1은 MIT 라이선스로 Hugging Face에 배포된 오픈 가중치 모델입니다. DeepSeek API([api.deepseek.com](https://api.deepseek.com))는 중국에 서버를 둔 별도의 클라우드 서비스입니다. GDPR 이전 위험은 API에 적용되며 가중치에는 해당되지 않습니다. Ollama로 R1을 로컬에서 실행하면 프롬프트가 어디로도 전송되지 않습니다. 작은 태그는 증류 모델이라는 점에 유의하십시오. <code>ollama run deepseek-r1:7b</code>는 Qw
+- DeepSeek의 개인정보 처리방침은 EU 이용자에 대해 무엇을 말합니까?
+- [처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(최종 업데이트 2026년 2월 10일)은 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.를 개인정보 처리자로 지정하고, 개인정보가 중화인민공화국에 저장되며 데이터가 모델 학습 및 개선에 사용될 수 있고 이용자 권리 중에 거부(opt-out)가 포함되어 있다고 밝힙니다. EEA, 스위스, 영국에 대해서는 법적 근거와 열람·삭제 등의 권리를 제시하고, Pr
+- EU 데이터 보호 당국이 DeepSeek에 조치를 취했습니까? 금지되어 있습니까?
+- 이탈리아 Garante는 2025년 1월 30일 즉시 효력으로 DeepSeek의 이탈리아 이용자 데이터 처리를 제한하도록 명령했으며, 그 사유로 EU 내 대리인 부재와 데이터의 중국 저장 등을 들었습니다([명령, 이탈리아어](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). 2026년 12월 22일 기준으로 Garante의 후속 결정은 찾지 못했습니다. 2025년 6월 27일 베를린 데이터 보호 책임자는 2025년 5월 6일 요청에 DeepSe
+- EU 밖의 당국도 DeepSeek에 조치를 취했습니까?
+- 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하는 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능과 한국어 처리방침을 추가했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www
+- DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
+- 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
+
+## 2026-12-22 (vs origin/main)
+- DeepSeek GDPR compliance: the API stores data in China with no EU adequacy decision, and Italy and Berlin acted. Local weights avoid the transfer.
+- PromptQuorum rates the DeepSeek API among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores data in China, and the EU has no adequacy decision for China. Local open-weight DeepSeek models send no prompts to DeepSeek and carry a different, much lower transfer
+- DeepSeek API: per its privacy policy (10 Feb 2026), data is stored in China; no EU adequacy decision for China
+- Italy\'s Garante limited processing on 30 Jan 2025; Berlin\'s commissioner reported the app on 27 Jun 2025, and Apple and Google declined to block it, per her 2025 report
+- Local weights: R1 and V4 are MIT, original V3 and Coder V2 have their own licence; no prompts go to DeepSeek
+- Ist DeepSeek DSGVO-sicher?
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, das ursprüngliche V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, le V3 d\'origine et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、当初のV3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，最初的V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, el V3 original y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- According to its privacy policy (version of 10 February 2026), DeepSeek\'s services store personal data in China; the EU has no adequacy decision for China, so API calls are third-country transfers
+- Standard Contractual Clauses are one possible transfer tool, but a Transfer Impact Assessment for China is hard to pass for sensitive data; the Berlin commissioner stated in 2025 that DeepSeek did not convincingly show equivalent protection
+- Open-weight DeepSeek models run on your own hardware are a different case from the hosted app and API: R1 and V4 weights are MIT, while original V3 and Coder V2 weights use the DeepSeek Model License
+- PromptQuorum recommends not sending personal data to the DeepSeek API until your data protection officer or lawyer has approved it; local weights or an EU-hosted option are the lower-risk routes
+- <strong>In PromptQuorum\'s assessment, the DeepSeek API is among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores personal data in China, and the EU has no adequacy decision for China.</strong>
+- Three factors compound for the DeepSeek API. First: according to DeepSeek\'s privacy policy (version of 10 February 2026), the operator Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collects, processes and stores personal data in the People\'s Republic of China, so each API call from the EU is
+- Standard Contractual Clauses (SCCs) are one transfer tool under Article 46 GDPR. After Schrems II, the exporter must also assess in a Transfer Impact Assessment (TIA) whether the destination country\'s law lets the clauses protect the data in practice. The EDPB\'s Recommendations 01/2020 (version 2.
+- This applies to any personal data in prompts: HR records, customer information, medical notes, legal correspondence. If prompts contain such data, sending them to the DeepSeek API creates regulatory exposure that SCCs alone may not resolve. Prompts without personal data, such as public text, raise a
+- What regulators have published: the Berlin Data Protection Commissioner stated on 27 June 2025 that DeepSeek had not convincingly shown that German users\' data in China is protected at a level equivalent to the EU\'s ([press release, German](https://www.datenschutz-berlin.de/pressemitteilung/berlin
+- According to its privacy policy, DeepSeek stores personal data in China, and the EU has no adequacy decision for China, so the DeepSeek API is among the highest GDPR risks for LLM use in PromptQuorum\'s assessment.
+- Sending personal data to the DeepSeek API means sending it to China, and Chinese law can require companies to cooperate with the state. A contract may not hold up against that, so an EU organisation has to assess the risk itself before using the API.
+- <strong>DeepSeek\'s open-weight models are a separate product from its hosted website, app and API. The R1 and V4 weights are published under the MIT licence; the original V3 and Coder V2 weights use the DeepSeek Model License (some V3 releases are MIT; check each model card). Run on your own hardwa
+- Size matters. The full DeepSeek-R1 has 671 billion parameters and its Ollama download is 404 GB; the V4-Pro model card lists 1.6 trillion parameters. Both need data-centre hardware. The small Ollama tags are different models: according to the Ollama library page (retrieved 22 December 2026), deepsee
+- One open question remains for local DeepSeek: training data. As far as we found, DeepSeek has not published a full description of the data used to train these models. For high-assurance environments (healthcare, legal, government) that may matter even for a local deployment. Qwen and Llama model car
+- This page is general information based on publicly documented sources (such as the [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version of 10 February 2026, and the regulator publications linked here, consulted on 22 December 2026), not legal advic
+- Data stored in China per policy; no adequacy decision
+- Needs DPO or legal sign-off first
+- DeepSeek local (open weights)
+- No transfer to DeepSeek; licence per model card
+- Acceptable; training data not fully published
+- No transfer to Alibaba; licence per model card
+- Suitable for data-sensitive use
+- US provider; EU region lowers, not removes, risk
+- DPA and transfer basis needed; prefer EU region
+- Which ways of using DeepSeek send data to China?
+- DeepSeek\'s website, app and API are hosted services run by DeepSeek, and its [privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) states that it stores personal data in the People\'s Republic of China. For planning purposes, PromptQuorum treats all three as transfe
+- Can I use the DeepSeek API with Standard Contractual Clauses for GDPR?
+- SCCs are one transfer tool under Article 46 GDPR. The DeepSeek privacy policy only says it will use appropriate safeguards where required; we found no published SCC or data processing agreement offer for EU customers (searched 22 December 2026), so ask DeepSeek in writing before relying on one. You 
+- No. DeepSeek-R1 is the open-weight model on Hugging Face under the MIT licence. The DeepSeek API ([api.deepseek.com](https://api.deepseek.com)) is a separate cloud service with servers in China. The GDPR transfer risk applies to the API, not to the weights. Running R1 locally with Ollama sends your 
+- What does DeepSeek\'s privacy policy say for EU users?
+- The [policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (last update 10 February 2026) names Hangzhou DeepSeek Artificial Intelligence Co., Ltd. as the data controller, states that personal data is stored in the People\'s Republic of China, and says data may be used to tra
+- Have EU data protection authorities acted against DeepSeek, and is it banned?
+- Italy\'s Garante ordered a limitation of processing of Italian users\' data by DeepSeek on 30 January 2025, with immediate effect, citing among other points the missing EU representative and the storage of data in China ([order, Italian](https://www.garanteprivacy.it/home/docweb/-/docweb-display/doc
+- Have authorities outside the EU acted on DeepSeek?
+- Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
+- What GDPR steps still apply if I run DeepSeek locally?
+- Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
+- DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, das ursprüngliche V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- Laut Datenschutzerklärung (Stand 10. Februar 2026) speichern die DeepSeek-Dienste personenbezogene Daten in China; für China gibt es keinen EU-Angemessenheitsbeschluss, API-Aufrufe sind daher Drittlandübermittlungen
+- Standardvertragsklauseln sind ein mögliches Übermittlungsinstrument, doch eine Transferfolgenabschätzung für China ist bei sensiblen Daten schwer zu bestehen; die Berliner Beauftragte erklärte 2025, DeepSeek habe ein gleichwertiges Schutzniveau nicht überzeugend nachgewiesen
+- Open-Weight-Modelle von DeepSeek auf eigener Hardware sind etwas anderes als die gehostete App und API: R1- und V4-Gewichte stehen unter MIT, die ursprünglichen V3- und Coder-V2-Gewichte unter der DeepSeek Model License
+- PromptQuorum empfiehlt, personenbezogene Daten erst nach Freigabe durch Ihre Datenschutzbeauftragte bzw. Ihren Datenschutzbeauftragten oder Ihre Rechtsberatung an die DeepSeek-API zu senden; lokale Gewichte oder eine EU-gehostete Option sind die risikoärmeren Wege
+- <strong>Nach Einschätzung von PromptQuorum gehört die DeepSeek-API zu den riskantesten Optionen für DSGVO-regulierte Daten: Laut Datenschutzerklärung speichert DeepSeek personenbezogene Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss.</strong>
+- Drei Faktoren wirken bei der DeepSeek-API zusammen. Erstens: Laut Datenschutzerklärung von DeepSeek (Stand 10. Februar 2026) erhebt, verarbeitet und speichert die Betreiberin Hangzhou DeepSeek Artificial Intelligence Co., Ltd. personenbezogene Daten in der Volksrepublik China, sodass jeder API-Aufru
+- Standardvertragsklauseln (SCC) sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Nach Schrems II muss der Exporteur zusätzlich in einer Transferfolgenabschätzung (TFA) prüfen, ob das Recht des Ziellands den Schutz der Daten durch die Klauseln in der Praxis zulässt. Die EDSA-Empfehlungen 01/2020 (
+- Das gilt für alle personenbezogenen Daten in Prompts: Personalakten, Kundendaten, medizinische Notizen, Rechtskorrespondenz. Enthalten Prompts solche Daten, entsteht beim Senden an die DeepSeek-API ein regulatorisches Risiko, das SCC allein möglicherweise nicht beseitigen. Prompts ohne Personenbezug
+- Was Aufsichtsbehörden veröffentlicht haben: Die Berliner Beauftragte für Datenschutz erklärte am 27. Juni 2025, DeepSeek habe nicht überzeugend nachweisen können, dass Daten deutscher Nutzer:innen in China auf einem der EU gleichwertigen Niveau geschützt sind ([Pressemitteilung](https://www.datensch
+- Laut Datenschutzerklärung speichert DeepSeek personenbezogene Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss; die DeepSeek-API gehört daher nach Einschätzung von PromptQuorum zu den größten DSGVO-Risiken bei der LLM-Nutzung.
+- Wer personenbezogene Daten an die DeepSeek-API sendet, sendet sie nach China, und chinesisches Recht kann Unternehmen zur Zusammenarbeit mit dem Staat verpflichten. Ein Vertrag hält dem möglicherweise nicht stand, deshalb muss eine EU-Organisation das Risiko vor der Nutzung selbst bewerten.
+- <strong>Die Open-Weight-Modelle von DeepSeek sind ein eigenes Produkt neben der gehosteten Website, App und API. Die R1- und V4-Gewichte stehen unter der MIT-Lizenz; die ursprünglichen V3- und Coder-V2-Gewichte unter der DeepSeek Model License (einige V3-Versionen sind MIT; Modellkarte prüfen). Auf 
+- Die Größe ist entscheidend. Das vollständige DeepSeek-R1 hat 671 Milliarden Parameter, der Ollama-Download beträgt 404 GB; die Modellkarte von V4-Pro nennt 1,6 Billionen Parameter. Beides erfordert Rechenzentrums-Hardware. Die kleinen Ollama-Tags sind andere Modelle: Laut der Ollama-Bibliothek (gepr
+- Eine offene Frage bleibt bei lokalem DeepSeek: die Trainingsdaten. Soweit wir feststellen konnten, hat DeepSeek keine vollständige Beschreibung der Trainingsdaten veröffentlicht. In hochsicheren Umgebungen (Gesundheitswesen, Recht, Behörden) kann das auch bei lokalem Betrieb relevant sein. Die Model
+- Diese Seite bietet allgemeine Informationen auf Grundlage öffentlich dokumentierter Quellen (z. B. der [Datenschutzerklärung von DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), Stand 10. Februar 2026, und der hier verlinkten Veröffentlichungen von Aufsichtsbehörden, 
+- Laut Erklärung in China gespeichert; keine Angemessenheit
+- Erst DSB- oder Rechtsfreigabe einholen
+- DeepSeek lokal (Open Weights)
+- Kein Transfer an DeepSeek; Lizenz laut Modellkarte
+- Akzeptabel; Trainingsdaten nicht vollständig veröffentlicht
+- Kein Transfer an Alibaba; Lizenz laut Modellkarte
+- Für datensensible Nutzung geeignet
+- US-Anbieter; EU-Region senkt, beseitigt Risiko nicht
+- AVV und Transfergrundlage nötig; EU-Region bevorzugen
+- Welche Arten der DeepSeek-Nutzung senden Daten nach China?
+- Website, App und API von DeepSeek sind gehostete Dienste von DeepSeek, und die [Datenschutzerklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden. Zu Planungszwecken behandelt PromptQuorum all
+- SCC sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Die Datenschutzerklärung von DeepSeek sagt nur, dass bei Bedarf geeignete Garantien genutzt werden; ein veröffentlichtes SCC- oder Auftragsverarbeitungs-Angebot für EU-Kunden haben wir nicht gefunden (geprüft am 22. Dezember 2026). Fragen Sie 
+- Nein. DeepSeek-R1 ist das Open-Weight-Modell auf Hugging Face unter MIT-Lizenz. Die DeepSeek-API ([api.deepseek.com](https://api.deepseek.com)) ist ein separater Cloud-Dienst mit Servern in China. Das DSGVO-Transferrisiko betrifft die API, nicht die Gewichte. Wird R1 lokal mit Ollama ausgeführt, geh
+- Was steht in der Datenschutzerklärung von DeepSeek für EU-Nutzer?
+- Die [Erklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (letzte Aktualisierung 10. Februar 2026) nennt Hangzhou DeepSeek Artificial Intelligence Co., Ltd. als Verantwortliche, besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden, und dass Da
+- Sind EU-Datenschutzbehörden gegen DeepSeek vorgegangen, und ist DeepSeek verboten?
+- Die italienische Garante ordnete am 30. Januar 2025 mit sofortiger Wirkung eine Beschränkung der Verarbeitung der Daten italienischer Nutzer durch DeepSeek an und nannte unter anderem den fehlenden EU-Vertreter und die Speicherung der Daten in China ([Anordnung, italienisch](https://www.garantepriva
+- Haben Behörden außerhalb der EU gegen DeepSeek gehandelt?
+- Ja. Die japanische Datenschutzbehörde (Personal Information Protection Commission) veröffentlichte am 3. Februar 2025 (aktualisiert am 5. März 2025) einen Hinweis, wonach von DeepSeek erhobene Daten einschließlich personenbezogener Informationen auf Servern in China gespeichert werden und chinesisch
+- Welche DSGVO-Pflichten bleiben, wenn ich DeepSeek lokal betreibe?
+- Der Betrieb der Gewichte auf eigener Hardware beseitigt die Übermittlung an DeepSeek, nicht Ihre übrigen Pflichten. Betreibt ein Hosting- oder GPU-Miet-Anbieter das Modell für Sie, ist er Auftragsverarbeiter, und Art. 28 DSGVO verlangt einen Vertrag mit ihm. Eine Datenschutz-Folgenabschätzung kann n
+- Nach Einschätzung von PromptQuorum entsteht das geringste Transferrisiko bei jedem lokal betriebenen Open-Weight-Modell ohne externe API-Aufrufe (Qwen, Llama oder DeepSeek-Gewichte). Die Transparenz bei Trainingsdaten unterscheidet sich je Modell; vergleichen Sie die Modellkarten. Ein strukturiertes
+- DeepSeek est-il conforme au RGPD ? API vs local 2026
+- DeepSeek en entreprise et RGPD : l\'API stocke les données en Chine, sans adéquation ; l\'Italie et Berlin sont intervenues. Le local évite le transfert.
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, le V3 d\'origine et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- Selon sa politique de confidentialité (version du 10 février 2026), les services DeepSeek stockent les données personnelles en Chine ; l\'UE n\'a pas de décision d\'adéquation pour la Chine, donc les appels API sont des transferts vers un pays tiers
+- Les CCT sont un instrument de transfert possible, mais une évaluation d\'impact du transfert (EIT) pour la Chine est difficile à valider pour les données sensibles ; la commissaire de Berlin a indiqué en 2025 que DeepSeek n\'avait pas démontré de façon convaincante une protection équivalente
+- Les modèles open-weight DeepSeek exécutés sur votre matériel diffèrent de l\'application et de l\'API hébergées : les poids R1 et V4 sont sous licence MIT, ceux du V3 d\'origine et de Coder V2 sous la DeepSeek Model License
+- PromptQuorum recommande de ne pas envoyer de données personnelles à l\'API DeepSeek avant validation par votre délégué à la protection des données ou un juriste ; les poids locaux ou une option hébergée dans l\'UE sont les voies à moindre risque
+- <strong>Selon l\'évaluation de PromptQuorum, l\'API DeepSeek figure parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données personnelles en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine.</strong>
+- Trois facteurs se cumulent pour l\'API DeepSeek. Premièrement : selon la politique de confidentialité de DeepSeek (version du 10 février 2026), l\'exploitant Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collecte, traite et stocke les données personnelles en République populaire de Chine, si b
+- Les clauses contractuelles types (CCT) sont un instrument de transfert prévu à l\'article 46 du RGPD. Depuis Schrems II, l\'exportateur doit aussi évaluer, dans une évaluation d\'impact du transfert (EIT), si le droit du pays de destination permet aux clauses de protéger réellement les données. Les 
+- Cela vaut pour toutes les données personnelles contenues dans les prompts : dossiers RH, données clients, notes médicales, correspondance juridique. Si vos prompts en contiennent, leur envoi à l\'API DeepSeek crée une exposition réglementaire que les CCT seules peuvent ne pas résoudre. Des prompts s
+- Ce que les autorités ont publié : la commissaire de Berlin à la protection des données a déclaré le 27 juin 2025 que DeepSeek n\'avait pas démontré de façon convaincante que les données d\'utilisateurs allemands en Chine sont protégées à un niveau équivalent à celui de l\'UE ([communiqué, en alleman
+- Selon sa politique de confidentialité, DeepSeek stocke les données personnelles en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine ; l\'API DeepSeek figure donc, selon l\'évaluation de PromptQuorum, parmi les risques RGPD les plus élevés pour un LLM.
+- Envoyer des données personnelles à l\'API DeepSeek revient à les envoyer en Chine, et le droit chinois peut obliger les entreprises à coopérer avec l\'État. Un contrat peut ne pas y résister : une organisation de l\'UE doit donc évaluer elle-même le risque avant d\'utiliser l\'API.
+- <strong>Les modèles open-weight de DeepSeek sont un produit distinct de son site, de son application et de son API hébergés. Les poids R1 et V4 sont publiés sous licence MIT ; ceux de V3 (version d\'origine) et de Coder V2 sont sous la DeepSeek Model License (certaines versions de V3 sont sous MIT ;
+- La taille compte. DeepSeek-R1 complet compte 671 milliards de paramètres et son téléchargement Ollama pèse 404 Go ; la fiche modèle de V4-Pro indique 1,6 billion de paramètres. Les deux exigent du matériel de centre de données. Les petits tags Ollama sont d\'autres modèles : selon la bibliothèque Ol
+- Une question reste ouverte pour DeepSeek local : les données d\'entraînement. À notre connaissance, DeepSeek n\'a pas publié de description complète des données utilisées pour entraîner ces modèles. Pour les environnements à haute assurance (santé, juridique, administration), cela peut compter même 
+- Cette page fournit des informations générales fondées sur des sources publiques (par exemple la [politique de confidentialité de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version du 10 février 2026, et les publications d\'autorités liées ici, consultées le 22 d
+- DeepSeek appli / web / API
+- Stockage en Chine selon la politique ; pas d\'adéquation
+- Validation DPO ou juridique préalable
+- DeepSeek local (open weights)
+- Pas de transfert à DeepSeek ; licence selon la fiche
+- Acceptable ; données d\'entraînement non publiées en entier
+- Pas de transfert à Alibaba ; licence selon la fiche
+- Adapté aux usages sensibles
+- Fournisseur US ; région UE réduit le risque sans l\'éliminer
+- DPA et base de transfert requis ; région UE préférée
+- Quelles utilisations de DeepSeek envoient des données en Chine ?
+- Le site, l\'application et l\'API de DeepSeek sont des services hébergés exploités par DeepSeek, et sa [politique de confidentialité](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indique que les données personnelles sont stockées en République populaire de Chine. Pour la pla
+- Les CCT sont un instrument de transfert prévu à l\'article 46 du RGPD. La politique de DeepSeek dit seulement que des garanties appropriées seront utilisées lorsque c\'est requis ; nous n\'avons trouvé aucune offre publiée de CCT ni d\'accord de sous-traitance pour les clients de l\'UE (consulté le 
+- Non. DeepSeek-R1 est le modèle open-weight publié sur Hugging Face sous licence MIT. L\'API DeepSeek ([api.deepseek.com](https://api.deepseek.com)) est un service cloud distinct dont les serveurs sont en Chine. Le risque de transfert RGPD concerne l\'API, pas les poids. Exécuter R1 en local avec Oll
+- Que dit la politique de confidentialité de DeepSeek pour les utilisateurs de l\'UE ?
+- La [politique](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (dernière mise à jour le 10 février 2026) désigne Hangzhou DeepSeek Artificial Intelligence Co., Ltd. comme responsable du traitement, indique que les données personnelles sont stockées en République populaire de Ch
+- Qu\'est-ce que la PIPL et pourquoi est-ce important pour le RGPD ?
+- Des autorités de l\'UE ont-elles agi contre DeepSeek, et est-il interdit ?
+- Le Garante italien a ordonné le 30 janvier 2025, avec effet immédiat, une limitation du traitement des données des utilisateurs italiens par DeepSeek, en citant notamment l\'absence de représentant dans l\'UE et le stockage des données en Chine ([décision, en italien](https://www.garanteprivacy.it/h
+- Des autorités hors de l\'UE ont-elles agi contre DeepSeek ?
+- Oui. La Commission japonaise de protection des informations personnelles a publié le 3 février 2025 (mise à jour le 5 mars 2025) un avis indiquant que les données obtenues par DeepSeek, y compris des informations personnelles, sont stockées sur des serveurs en Chine et que le droit chinois s\'y appl
+- Quelles obligations RGPD restent si j\'exécute DeepSeek en local ?
+- Exécuter les poids sur votre propre matériel supprime le transfert vers DeepSeek, pas vos autres obligations. Si un hébergeur ou un loueur de GPU fait tourner le modèle pour vous, il est sous-traitant et l\'article 28 du RGPD exige un contrat avec lui. Une analyse d\'impact relative à la protection 
+- Selon l\'évaluation de PromptQuorum, le risque de transfert le plus faible vient de tout modèle open-weight exécuté en local sans appel API externe (poids Qwen, Llama ou DeepSeek). La transparence sur les données d\'entraînement varie selon le modèle : comparez les fiches modèles. Consultez la <a hr
+- DeepSeekのGDPR危険性｜APIとローカル比較
+- DeepSeek APIはデータを中国に保存し、EUの十分性認定がありません。イタリアとベルリンが措置を取りました。ローカル実行なら移転を避けられます。
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、当初のV3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- プライバシーポリシー（2026年2月10日版）によれば、DeepSeekのサービスは個人データを中国に保存します。中国にはEUの十分性認定がないため、APIの呼び出しは第三国移転になります
+- SCCは移転手段の一つですが、中国についてのTIAは機微データでは通過が難しく、ベルリンの監督官は2025年に、DeepSeekが同等の保護水準を十分に示せなかったと述べました
+- 自社のハードウェアで動かすDeepSeekのオープンウェイトモデルは、ホスト型のアプリやAPIとは別物です。R1とV4の重みはMIT、当初のV3とCoder V2の重みはDeepSeek Model Licenseです
+- PromptQuorumは、データ保護責任者または弁護士の承認を得るまで、個人データをDeepSeek APIに送らないことを推奨します。ローカル重みやEUホストの選択肢が低リスクの道です
+- <strong>PromptQuorumの評価では、DeepSeek APIはGDPR規制対象データにとって最もリスクの高い選択肢の一つです。DeepSeekのプライバシーポリシーによれば個人データは中国に保存され、中国にはEUの十分性認定がありません。</strong>
+- DeepSeek APIでは3つの要因が重なります。第一：DeepSeekのプライバシーポリシー（2026年2月10日版）によれば、運営会社Hangzhou DeepSeek Artificial Intelligence Co., Ltd.は個人データを中華人民共和国内で収集・処理・保存するため、EUからのAPI呼び出しはすべてGDPR第5章（第44条以下）の第三国移転になります。第二：中国にはEUの十分性認定がありません（EU-USデータプライバシーフレームワークのある米国とは異なります）。第三：中国法は、PIPLに加えて特に国家情報法とデータセキュリティ法により、組織に国家機関への協力を
+- 標準契約条項（SCC）はGDPR第46条の移転手段の一つです。Schrems II以降、輸出者は、移転先国の法律によって条項が実際にデータを保護できるかを、移転影響評価（TIA）で評価する必要もあります。EDPBの勧告01/2020（2021年6月18日、バージョン2.0）は、実質的に同等の保護を確保できる補完的措置がない場合、移転を避け、停止し、または終了しなければならないとしています。中国について機微データでTIAを通過できるかは疑問です。中国法上の開示義務が契約上の保護と衝突し得るためです。これはデータ保護責任者が評価すべき事項であり、当局の認定ではありません。
+- これはプロンプトに含まれるすべての個人データ（人事記録、顧客情報、医療メモ、法的書類）に当てはまります。そうしたデータをDeepSeek APIに送ると、SCCだけでは解消できない規制上のリスクが生じ得ます。公開テキストなど個人データを含まないプロンプトでは、GDPR上の問題は小さくなります。
+- 監督当局が公表した内容：ベルリンのデータ保護監督官は2025年6月27日、DeepSeekはドイツの利用者のデータが中国でEUと同等の水準で保護されていることを説得力をもって示せなかったと述べました（[プレスリリース、ドイツ語](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。イタリアのGaranteは20
+- プライバシーポリシーによればDeepSeekは個人データを中国に保存し、中国にはEUの十分性認定がないため、PromptQuorumの評価では、DeepSeek APIはLLM利用におけるGDPRリスクが最も高い部類に入ります。
+- 個人データをDeepSeek APIに送ることは中国に送ることを意味し、中国法は企業に国家への協力を義務付けることがあります。契約がそれに耐えられない可能性があるため、EUの組織は利用前に自らリスクを評価する必要があります。
+- <strong>DeepSeekのオープンウェイトモデルは、ホスト型のウェブサイト、アプリ、APIとは別製品です。R1とV4の重みはMITライセンスで公開されており、当初のV3とCoder V2の重みはDeepSeek Model Licenseです（一部のV3リリースはMITのため、各モデルカードで確認してください）。DeepSeekのサーバーに接続せず自社のハードウェアで実行すれば、重みはプロンプトをDeepSeekに送りません。</strong>これによりDeepSeekへの第44条の移転は避けられます。ローカルのQwenやLlamaと同様です。セキュリティ、アクセス管理、保存期間、利用
+- サイズが重要です。完全版のDeepSeek-R1は6710億パラメータで、Ollamaのダウンロードは404 GBです。V4-Proのモデルカードは1.6兆パラメータとしています。いずれもデータセンター級のハードウェアが必要です。小さなOllamaタグは別のモデルです。Ollamaライブラリ（2026年12月22日確認）によれば、deepseek-r1:7bはQwenベースの蒸留モデル（ダウンロード4.7 GB）、deepseek-r1:8bはQwen3ベースの蒸留モデル（5.2 GB）、deepseek-r1:70bはLlamaベースの蒸留モデル（43 GB）です。各蒸留モデルにはベースモデ
+- ローカルDeepSeekに残る問題は訓練データです。確認できた範囲では、DeepSeekはこれらのモデルの訓練に使ったデータの全容を公開していません。医療・法務・政府などの高保証環境では、ローカル展開でもこの点が関係する場合があります。QwenやLlamaのモデルカードには訓練データに関する情報が詳しさに差はあれ載っているため、ご自身のケースで比較してください。
+- このページは公開情報（例：[DeepSeekのプライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）や、ここにリンクした監督当局の公表資料。2026年12月22日確認）に基づく一般的な情報であり、法的助言ではありません。リスク表はPromptQuorum編集部の評価であり、データ保護当局によるランキングではありません。当局に関する記述は、示した日付時点で公表された内容であり、その後の決定が存在する可能性があります。個別のケースについては、データ保護責任者または弁
+- DeepSeekへの移転なし、ライセンスはカード参照
+- Alibabaへの移転なし、ライセンスはカード参照
+- DeepSeekのどの使い方でデータが中国に送られますか？
+- DeepSeekのウェブサイト、アプリ、APIはDeepSeekが運営するホスト型サービスで、[プライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)は個人データが中華人民共和国内に保存されると述べています。PromptQuorumは計画上、この3つをいずれも中国への移転として扱います。ダウンロードして自社のハードウェアで動かすオープンウェイトモデルは、プロンプトをDeepSeekに送りません。DeepSeekのモデルを提供するサードパーティのホストは別の事業者で、ポリシーもサーバーの所
+- SCCはGDPR第46条の移転手段の一つです。DeepSeekのポリシーは、必要な場合に適切な保護措置を用いるとだけ述べており、EU顧客向けのSCCやデータ処理契約の公開された提供は確認できませんでした（2026年12月22日確認）。頼る前にDeepSeekへ書面で確認してください。中国法上の開示義務を考慮する移転影響評価（TIA）も必要です。EDPBの勧告01/2020によれば、実質的に同等の保護を確保できる補完的措置がない場合、移転は避け、停止し、または終了しなければなりません。個人データを含まないデータ（コード、公開テキスト）では、GDPRの移転問題は同じ形では生じません。
+- いいえ。DeepSeek R1は、MITライセンスでHugging Faceに公開されているオープンウェイトモデルです。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）は、サーバーが中国にある別のクラウドサービスです。GDPRの移転リスクはAPIに関するもので、重みには当てはまりません。OllamaでR1をローカル実行すれば、プロンプトはどこにも送信されません。小さなタグは蒸留モデルである点に注意してください。<code>ollama run deepseek-r1:7b</code>はQwenベース、8bタグはQwen3ベー
+- DeepSeekのプライバシーポリシーはEUの利用者について何と述べていますか？
+- [ポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最終更新2026年2月10日）は、Hangzhou DeepSeek Artificial Intelligence Co., Ltd.を管理者とし、個人データは中華人民共和国内に保存されること、データはモデルの訓練・改善に使われ得ること（利用者の権利としてオプトアウトが挙げられています）を述べています。EEA、スイス、英国向けには法的根拠とアクセス・消去などの権利を示し、EUおよび英国の代理人としてPrighter Groupを挙げています
+- PIPLとは何ですか？なぜGDPRにとって重要ですか？
+- EUのデータ保護当局はDeepSeekに措置を取りましたか。禁止されていますか？
+- イタリアのGaranteは2025年1月30日、即時の効力でDeepSeekによるイタリア利用者のデータ処理の制限を命じ、とりわけEU内の代理人の不在とデータの中国での保存を挙げました（[命令、イタリア語](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。2026年12月22日時点で、Garanteによる後続の決定は確認できませんでした。2025年6月27日、ベルリンのデータ保護監督官は、2025年5月6日の要請にDeepSeekが応じなかったため、デジタルサービス法（DSA）第16条に基
+- EU以外の当局はDeepSeekに対して措置を取りましたか？
+- はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するクラウド事業者Volcano Engineへ、サービス開始時に利用者の同意なく送信していたと発
+- DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
+- 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- DeepSeek符合GDPR吗？API与本地权重对比
+- DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，最初的V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- 据其隐私政策（2026年2月10日版），DeepSeek的服务将个人数据存储在中国；欧盟对中国没有充分性认定，因此API调用属于第三国传输
+- SCCs是可能的传输工具，但针对中国的TIA在敏感数据上很难通过；柏林专员在2025年表示，DeepSeek未能令人信服地证明提供同等保护
+- 在自有硬件上运行的DeepSeek开源权重模型不同于托管的应用和API：R1和V4权重为MIT，最初的V3和Coder V2权重适用DeepSeek Model License
+- PromptQuorum建议，在数据保护官或律师批准之前，不要把个人数据发送到DeepSeek API；本地权重或欧盟托管选项风险更低
+- <strong>按PromptQuorum的评估，DeepSeek API是GDPR监管数据中风险最高的选项之一：据DeepSeek的隐私政策，个人数据存储在中国，而欧盟对中国没有充分性认定。</strong>
+- DeepSeek API有三个叠加因素。第一：据DeepSeek的隐私政策（2026年2月10日版），运营方Hangzhou DeepSeek Artificial Intelligence Co., Ltd.在中华人民共和国境内收集、处理并存储个人数据，因此来自欧盟的每次API调用都构成GDPR第五章（第44条起）所指的第三国传输。第二：欧盟对中国没有充分性认定（与拥有欧美数据隐私框架的美国不同）。第三：中国法律，尤其是《国家情报法》和《数据安全法》以及PIPL，可以要求组织配合国家机关；该政策称，DeepSeek在其认为为遵守法律、法律程序或政府要求所必需时，可与执法机构和公共机关共享数据
+- 标准合同条款（SCCs）是GDPR第46条规定的传输工具之一。Schrems II之后，数据输出方还必须通过传输影响评估（TIA）评估目的地国法律是否使这些条款在实践中真正保护数据。EDPB第01/2020号建议（2021年6月18日，2.0版）指出，如果没有任何补充措施能够确保实质等同的保护水平，就必须避免、中止或终止该传输。针对中国的TIA能否在敏感数据上通过，存在疑问，因为中国的披露义务可能与合同保护相冲突。这应由您的数据保护官评估，并非监管机构的结论。
+- 这适用于提示词中的所有个人数据：HR记录、客户信息、医疗笔记、法律文件。如果提示词包含此类数据，发送到DeepSeek API会产生SCCs单独可能无法解决的监管风险。不含个人数据的提示词（如公开文本）带来的GDPR问题较小。
+- 监管机构已发布的内容：柏林数据保护专员于2025年6月27日表示，DeepSeek未能令人信服地证明德国用户在中国的数据受到与欧盟同等水平的保护（[新闻稿，德文](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。意大利Garante于2025年1月30日下令限制处理（[决定，意大利文](https://ww
+- 据其隐私政策，DeepSeek将个人数据存储在中国，而欧盟对中国没有充分性认定；因此按PromptQuorum的评估，DeepSeek API是使用LLM时GDPR风险最高的选项之一。
+- 把个人数据发送到DeepSeek API，就是把数据发往中国，而中国法律可以要求企业配合国家。合同可能无法抵御这一点，因此欧盟组织在使用API之前必须自行评估风险。
+- <strong>DeepSeek的开源权重模型与其托管的网站、应用和API是不同的产品。R1和V4的权重以MIT许可发布；最初的V3和Coder V2权重适用DeepSeek Model License（部分V3版本为MIT，请查看各模型卡）。在自有硬件上运行、不连接DeepSeek服务器时，这些权重不会向DeepSeek发送提示词。</strong>这避免了向DeepSeek传输所涉的第44条问题，与本地Qwen或Llama相同。安全、访问控制、保留期限以及与所用托管服务商的合同等其他GDPR义务，仍适用于您自己的部署。
+- 体量很重要。完整的DeepSeek-R1有6710亿参数，Ollama下载量为404 GB；V4-Pro模型卡列出1.6万亿参数。两者都需要数据中心级硬件。小型Ollama标签是不同的模型：据Ollama库页面（2026年12月22日查看），deepseek-r1:7b是基于Qwen的蒸馏模型（下载4.7 GB），deepseek-r1:8b是基于Qwen3的蒸馏模型（5.2 GB），deepseek-r1:70b是基于Llama的蒸馏模型（43 GB）。每个蒸馏模型还适用其基础模型的许可条款，请阅读模型卡。
+- 本地DeepSeek仍有一个未决问题：训练数据。据我们所查，DeepSeek没有公布这些模型所用训练数据的完整说明。对于高保证环境（医疗、法律、政府），即使是本地部署，这一点也可能相关。Qwen和Llama的模型卡对训练数据提供了详略不一的信息，请结合您的情况对比模型卡。
+- 本页提供基于公开来源（如[DeepSeek隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）以及此处链接的监管机构公开文件，2026年12月22日查看）的一般信息，不构成法律建议。风险表是PromptQuorum的编辑评估，并非数据保护机构的排名。关于监管机构的表述反映其在所示日期发布的内容，之后可能有新的决定。请让您的数据保护官或律师评估您的具体情况。
+- DeepSeek的网站、应用和API都是DeepSeek运营的托管服务，其[隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)称个人数据存储在中华人民共和国。出于规划目的，PromptQuorum将三者都视为向中国的传输。下载后在自有硬件上运行的开源权重模型不会向DeepSeek发送提示词。提供DeepSeek模型的第三方托管方是独立的服务商，有各自的政策和服务器位置，请逐一核查。
+- SCCs是GDPR第46条规定的传输工具之一。DeepSeek的政策只说在需要时会采取适当保障措施；我们未找到面向欧盟客户公开提供的SCCs或数据处理协议（2026年12月22日查看），因此请在依赖之前书面向DeepSeek确认。您还需要一份权衡中国披露义务的传输影响评估：按EDPB第01/2020号建议，如果没有补充措施能确保实质等同的保护水平，就必须避免、中止或终止传输。对于非个人数据（代码、公开文本），GDPR传输问题的情形有所不同。
+- 不是。DeepSeek-R1是以MIT许可发布在Hugging Face上的开源权重模型。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）是服务器位于中国的独立云服务。GDPR传输风险适用于API，而非权重。通过Ollama本地运行R1，提示词不会发往任何地方。请注意，小型标签是蒸馏模型：<code>ollama run deepseek-r1:7b</code>基于Qwen，8b标签基于Qwen3，70b标签基于Llama，除MIT许可外还适用各基础模型的许可条款。
+- 该[政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最近更新于2026年2月10日）将Hangzhou DeepSeek Artificial Intelligence Co., Ltd.列为数据控制者，称个人数据存储在中华人民共和国，并称数据可用于训练和改进其模型，用户权利中列有退出（opt-out）选项。对于欧洲经济区、瑞士和英国，它列出了法律依据以及访问、删除等权利，并指定Prighter Group为欧盟和英国的代表。它还允许在DeepSeek认为为遵守法律、法律程序或政府要求所必需时，
+- 欧盟数据保护机构是否对DeepSeek采取过行动？它被禁止了吗？
+- 意大利Garante于2025年1月30日下令立即限制DeepSeek处理意大利用户的数据，并特别提到未指定欧盟代表以及数据存储在中国（[决定，意大利文](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。截至2026年12月22日，我们未找到Garante的后续决定。2025年6月27日，柏林数据保护专员在DeepSeek未回应其2025年5月6日的要求后，依据《数字服务法》（DSA）第16条，将DeepSeek应用作为非法内容向苹果和谷歌举报（[新闻稿，德文](https://www.d
+- 欧盟以外的监管机构是否对DeepSeek采取过行动？
+- 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司）；DeepSeek已于2025年4月10日停止该传输，增加了退出训练使用的选
+- 在本地运行DeepSeek时，还有哪些GDPR义务？
+- 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- DeepSeek é seguro para o RGPD? API ou local 2026
+- O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
+- A PromptQuorum coloca a API do DeepSeek entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados na China, e a UE não tem decisão de adequação para a China. Pesos abertos executados localmente não enviam prompts ao DeepSeek.
+- API do DeepSeek: segundo sua política (10 fev. 2026), dados armazenados na China; sem decisão de adequação da UE para a China
+- A Garante italiana limitou o tratamento em 30 jan. 2025; a comissária de Berlim denunciou o app em 27 jun. 2025 e Apple e Google recusaram bloquear, segundo seu relatório de 2025
+- Pesos locais: R1 e V4 são MIT, o V3 original e o Coder V2 têm licença própria; nenhum prompt vai ao DeepSeek
+- Segundo sua política de privacidade (versão de 10 de fevereiro de 2026), os serviços do DeepSeek armazenam dados pessoais na China; a UE não tem decisão de adequação para a China, então chamadas à API são transferências para país terceiro
+- As CCT são um instrumento de transferência possível, mas uma Avaliação de Impacto da Transferência (AIT) para a China é difícil de superar com dados sensíveis; a comissária de Berlim declarou em 2025 que o DeepSeek não demonstrou de forma convincente proteção equivalente
+- Os modelos de pesos abertos do DeepSeek executados no seu hardware são diferentes do app e da API hospedados: os pesos do R1 e do V4 são MIT, e os do V3 original e do Coder V2 usam a DeepSeek Model License
+- A PromptQuorum recomenda não enviar dados pessoais à API do DeepSeek antes da aprovação do seu encarregado de proteção de dados ou de um advogado; pesos locais ou uma opção hospedada na UE são os caminhos de menor risco
+- <strong>Na avaliação da PromptQuorum, a API do DeepSeek está entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados pessoais na China, e a UE não tem decisão de adequação para a China.</strong>
+- Três fatores se acumulam na API do DeepSeek. Primeiro: segundo a política de privacidade do DeepSeek (versão de 10 de fevereiro de 2026), a operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. coleta, trata e armazena dados pessoais na República Popular da China, de modo que cada chamada à 
+- As Cláusulas Contratuais Padrão (CCT) são um instrumento de transferência do artigo 46 do RGPD. Após o Schrems II, o exportador deve ainda avaliar, em uma Avaliação de Impacto da Transferência (AIT), se a lei do país de destino permite que as cláusulas protejam de fato os dados. As Recomendações 01/
+- Isso vale para qualquer dado pessoal nos prompts: registros de RH, informações de clientes, notas médicas, correspondência jurídica. Se seus prompts contiverem esses dados, enviá-los à API do DeepSeek cria exposição regulatória que as CCT sozinhas podem não resolver. Prompts sem dados pessoais, como
+- O que as autoridades publicaram: a Comissária de Proteção de Dados de Berlim declarou em 27 de junho de 2025 que o DeepSeek não demonstrou de forma convincente que os dados de usuários alemães na China estejam protegidos em nível equivalente ao da UE ([comunicado, em alemão](https://www.datenschutz-
+- Segundo sua política de privacidade, o DeepSeek armazena dados pessoais na China e a UE não tem decisão de adequação para a China; por isso, na avaliação da PromptQuorum, a API do DeepSeek está entre os maiores riscos de RGPD ao usar LLMs.
+- Enviar dados pessoais à API do DeepSeek é enviá-los à China, e a lei chinesa pode obrigar empresas a cooperar com o Estado. Um contrato pode não resistir a isso, então uma organização da UE precisa avaliar o risco por conta própria antes de usar a API.
+- <strong>Os modelos de pesos abertos do DeepSeek são um produto distinto do seu site, app e API hospedados. Os pesos do R1 e do V4 são publicados sob licença MIT; os do V3 (versão original) e do Coder V2 usam a DeepSeek Model License (algumas versões do V3 são MIT; confira a ficha de cada modelo). Ex
+- O tamanho importa. O DeepSeek-R1 completo tem 671 bilhões de parâmetros e seu download no Ollama é de 404 GB; a ficha do V4-Pro lista 1,6 trilhão de parâmetros. Ambos exigem hardware de data center. As tags pequenas do Ollama são outros modelos: segundo a biblioteca do Ollama (consultada em 22 de de
+- Resta uma pergunta em aberto para o DeepSeek local: os dados de treinamento. Até onde conseguimos verificar, o DeepSeek não publicou uma descrição completa dos dados usados para treinar esses modelos. Em ambientes de alta garantia (saúde, jurídico, governo), isso pode ser relevante mesmo em implanta
+- Esta página traz informações gerais baseadas em fontes públicas (por exemplo, a [política de privacidade do DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versão de 10 de fevereiro de 2026, e as publicações de autoridades citadas aqui, consultadas em 22 de dezembro 
+- Dados na China segundo a política; sem adequação
+- Obter aval do DPO ou jurídico antes
+- DeepSeek local (pesos abertos)
+- Sem transferência ao DeepSeek; licença na ficha
+- Aceitável; dados de treino não totalmente públicos
+- Sem transferência à Alibaba; licença na ficha
+- Adequado para uso com dados sensíveis
+- Provedor dos EUA; região UE reduz, não elimina
+- DPA e base de transferência; preferir região UE
+- Quais formas de usar o DeepSeek enviam dados à China?
+- O site, o app e a API do DeepSeek são serviços hospedados operados pelo DeepSeek, e sua [política de privacidade](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) afirma que armazena dados pessoais na República Popular da China. Para fins de planejamento, a PromptQuorum trata os
+- As CCT são um instrumento de transferência do artigo 46 do RGPD. A política do DeepSeek diz apenas que usará salvaguardas adequadas quando necessário; não encontramos oferta publicada de CCT nem de contrato de operador para clientes da UE (consultado em 22 de dezembro de 2026), então peça por escrit
+- Não. DeepSeek-R1 é o modelo de pesos abertos publicado no Hugging Face sob licença MIT. A API do DeepSeek ([api.deepseek.com](https://api.deepseek.com)) é um serviço de nuvem distinto, com servidores na China. O risco de transferência do RGPD se aplica à API, não aos pesos. Executar o R1 localmente 
+- O que a política de privacidade do DeepSeek diz para usuários da UE?
+- A [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última atualização em 10 de fevereiro de 2026) nomeia a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como controladora, afirma que os dados pessoais são armazenados na República Popular da China e que os dados
+- As autoridades da UE agiram contra o DeepSeek, e ele é proibido?
+- A Garante italiana determinou em 30 de janeiro de 2025, com efeito imediato, uma limitação do tratamento de dados de usuários italianos pelo DeepSeek, citando entre outros pontos a ausência de representante na UE e o armazenamento dos dados na China ([decisão, em italiano](https://www.garanteprivacy
+- Autoridades fora da UE agiram contra o DeepSeek?
+- Sim. A Comissão de Proteção de Informações Pessoais do Japão publicou em 3 de fevereiro de 2025 (atualizado em 5 de março de 2025) um aviso afirmando que os dados obtidos pelo DeepSeek, incluindo informações pessoais, são armazenados em servidores na China e que a legislação chinesa se aplica a eles
+- Quais obrigações do RGPD continuam se eu executar o DeepSeek localmente?
+- Executar os pesos no seu próprio hardware elimina a transferência ao DeepSeek, não as suas demais obrigações. Se um provedor de hospedagem ou de aluguel de GPU executa o modelo por você, esse provedor é operador e o artigo 28 do RGPD exige um contrato com ele. Pode ser necessária uma avaliação de im
+- Na avaliação da PromptQuorum, o menor risco de transferência vem de qualquer modelo de pesos abertos executado localmente, sem chamadas a APIs externas (pesos de Qwen, Llama ou DeepSeek). A transparência sobre dados de treinamento varia conforme o modelo, então compare as fichas. Consulte a <a href=
+- ¿DeepSeek es segura? RGPD, API y pesos locales 2026
+- ¿Es segura DeepSeek bajo el RGPD? La API guarda datos en China sin adecuación; Italia y Berlín actuaron. Los pesos locales evitan la transferencia.
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, el V3 original y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- Según su política de privacidad (versión del 10 de febrero de 2026), los servicios de DeepSeek almacenan datos personales en China; la UE no tiene decisión de adecuación para China, por lo que las llamadas a la API son transferencias a un tercer país
+- Las CCT son un instrumento de transferencia posible, pero una evaluación de impacto de la transferencia (EIT) para China es difícil de superar con datos sensibles; la comisionada de Berlín afirmó en 2025 que DeepSeek no demostró de forma convincente una protección equivalente
+- Los modelos de pesos abiertos de DeepSeek ejecutados en tu hardware son distintos de la app y la API alojadas: los pesos de R1 y V4 son MIT, y los del V3 original y de Coder V2 usan la DeepSeek Model License
+- PromptQuorum recomienda no enviar datos personales a la API de DeepSeek hasta que tu delegado de protección de datos o un abogado lo apruebe; los pesos locales o una opción alojada en la UE son las vías de menor riesgo
+- <strong>Según la valoración de PromptQuorum, la API de DeepSeek figura entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena datos personales en China, y la UE no tiene decisión de adecuación para China.</strong>
+- En la API de DeepSeek se acumulan tres factores. Primero: según la política de privacidad de DeepSeek (versión del 10 de febrero de 2026), la operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. recopila, trata y almacena datos personales en la República Popular China, de modo que cada llam
+- Las Cláusulas Contractuales Tipo (CCT) son un instrumento de transferencia del artículo 46 del RGPD. Tras Schrems II, el exportador debe además evaluar, en una evaluación de impacto de la transferencia (EIT), si el derecho del país de destino permite que las cláusulas protejan realmente los datos. L
+- Esto se aplica a cualquier dato personal en los prompts: registros de RR. HH., información de clientes, notas médicas, correspondencia legal. Si tus prompts contienen estos datos, enviarlos a la API de DeepSeek crea una exposición regulatoria que las CCT por sí solas pueden no resolver. Los prompts 
+- Lo que han publicado las autoridades: la Comisionada de Protección de Datos de Berlín declaró el 27 de junio de 2025 que DeepSeek no había demostrado de forma convincente que los datos de usuarios alemanes en China estén protegidos a un nivel equivalente al de la UE ([nota de prensa, en alemán](http
+- Según su política de privacidad, DeepSeek almacena datos personales en China y la UE no tiene decisión de adecuación para China; por eso, en la valoración de PromptQuorum, la API de DeepSeek figura entre los mayores riesgos de RGPD al usar LLMs.
+- Enviar datos personales a la API de DeepSeek es enviarlos a China, y la ley china puede obligar a las empresas a cooperar con el Estado. Un contrato puede no resistirlo, así que una organización de la UE debe evaluar el riesgo por sí misma antes de usar la API.
+- <strong>Los modelos de pesos abiertos de DeepSeek son un producto distinto de su sitio web, su app y su API alojados. Los pesos de R1 y V4 se publican bajo licencia MIT; los de V3 (versión original) y Coder V2 usan la DeepSeek Model License (algunas versiones de V3 son MIT; comprueba la ficha de cad
+- El tamaño importa. DeepSeek-R1 completo tiene 671 000 millones de parámetros y su descarga en Ollama es de 404 GB; la ficha de V4-Pro indica 1,6 billones de parámetros. Ambos requieren hardware de centro de datos. Las etiquetas pequeñas de Ollama son otros modelos: según la biblioteca de Ollama (con
+- Queda una pregunta abierta para DeepSeek local: los datos de entrenamiento. Hasta donde hemos podido comprobar, DeepSeek no ha publicado una descripción completa de los datos usados para entrenar estos modelos. En entornos de alta garantía (sanidad, legal, administración pública) esto puede ser rele
+- Esta página ofrece información general basada en fuentes públicas (por ejemplo, la [política de privacidad de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versión del 10 de febrero de 2026, y las publicaciones de autoridades enlazadas aquí, consultadas el 22 de di
+- Según su política, datos en China; sin adecuación
+- Pedir antes visto bueno del DPD o legal
+- DeepSeek local (pesos abiertos)
+- Sin transferencia a DeepSeek; licencia en la ficha
+- Aceptable; datos de entrenamiento no publicados
+- Sin transferencia a Alibaba; licencia en la ficha
+- Apto para uso con datos sensibles
+- Proveedor de EE. UU.; región UE reduce, no elimina
+- DPA y base de transferencia; preferir región UE
+- ¿Qué formas de usar DeepSeek envían datos a China?
+- El sitio web, la app y la API de DeepSeek son servicios alojados que opera DeepSeek, y su [política de privacidad](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indica que almacena datos personales en la República Popular China. A efectos de planificación, PromptQuorum trata 
+- Las CCT son un instrumento de transferencia del artículo 46 del RGPD. La política de DeepSeek solo dice que usará garantías adecuadas cuando sea necesario; no hemos encontrado una oferta publicada de CCT ni de contrato de encargado del tratamiento para clientes de la UE (consultado el 22 de diciembr
+- No. DeepSeek-R1 es el modelo de pesos abiertos publicado en Hugging Face bajo licencia MIT. La API de DeepSeek ([api.deepseek.com](https://api.deepseek.com)) es un servicio en la nube distinto con servidores en China. El riesgo de transferencia del RGPD se aplica a la API, no a los pesos. Ejecutar R
+- ¿Qué dice la política de privacidad de DeepSeek para usuarios de la UE?
+- La [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última actualización el 10 de febrero de 2026) nombra a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como responsable del tratamiento, indica que los datos personales se almacenan en la República Popular Chin
+- ¿Han actuado las autoridades de la UE contra DeepSeek y está prohibida?
+- La Garante italiana ordenó el 30 de enero de 2025, con efecto inmediato, una limitación del tratamiento de los datos de usuarios italianos por DeepSeek, citando entre otros puntos la falta de representante en la UE y el almacenamiento de los datos en China ([resolución, en italiano](https://www.gara
+- ¿Han actuado autoridades fuera de la UE contra DeepSeek?
+- Sí. La Comisión japonesa de Protección de la Información Personal publicó el 3 de febrero de 2025 (actualizado el 5 de marzo de 2025) un aviso en el que indica que los datos obtenidos por DeepSeek, incluida información personal, se almacenan en servidores en China y que se les aplica la legislación 
+- ¿Qué obligaciones del RGPD siguen si ejecuto DeepSeek en local?
+- Ejecutar los pesos en tu propio hardware elimina la transferencia a DeepSeek, no tus demás obligaciones. Si un proveedor de alojamiento o de alquiler de GPU ejecuta el modelo por ti, ese proveedor es encargado del tratamiento y el artículo 28 del RGPD exige un contrato con él. Puede hacer falta una 
+- Según la valoración de PromptQuorum, el menor riesgo de transferencia procede de cualquier modelo de pesos abiertos ejecutado en local sin llamadas a API externas (pesos de Qwen, Llama o DeepSeek). La transparencia sobre los datos de entrenamiento varía según el modelo, así que compara las fichas. C
+- هل DeepSeek متوافق مع GDPR؟ الواجهة البرمجية ترسل البيانات إلى الصين دون قرار كفاية أوروبي، وتدخلت إيطاليا وبرلين. الأوزان المحلية تتجنب النقل.
+- تصنّف PromptQuorum واجهة DeepSeek البرمجية ضمن أعلى الخيارات خطورة على البيانات الخاضعة لـ GDPR: فبحسب سياسة الخصوصية تُخزّن DeepSeek البيانات في الصين، ولا يوجد قرار كفاية أوروبي للصين. أما نماذج DeepSeek مفتوحة الأوزان المشغّلة محلياً فلا ترسل أي مطالبات إلى DeepSeek، وخطر النقل فيها مختلف وأقل بك
+- واجهة DeepSeek البرمجية: بحسب سياستها (10 فبراير 2026) تُخزَّن البيانات في الصين، ولا قرار كفاية أوروبي للصين
+- قيّدت هيئة Garante الإيطالية المعالجة في 30 يناير 2025، وأبلغت مفوضة برلين عن التطبيق في 27 يونيو 2025، ورفضت Apple وGoogle الحظر بحسب تقريرها لعام 2025
+- الأوزان المحلية: R1 وV4 بترخيص MIT، وV3 الأصلي وCoder V2 لهما ترخيص خاص؛ ولا مطالبات تُرسل إلى DeepSeek
+- بحسب سياسة الخصوصية (نسخة 10 فبراير 2026) تُخزّن خدمات DeepSeek البيانات الشخصية في الصين؛ ولا يوجد قرار كفاية أوروبي للصين، ولذلك تُعد استدعاءات الواجهة البرمجية نقلاً إلى بلد ثالث
+- البنود التعاقدية القياسية (SCCs) أداة نقل ممكنة، لكن اجتياز تقييم أثر النقل (TIA) للصين صعب مع البيانات الحساسة؛ وصرّحت مفوضة برلين عام 2025 بأن DeepSeek لم تثبت بشكل مقنع توفير حماية معادلة
+- نماذج DeepSeek مفتوحة الأوزان المشغّلة على عتادك تختلف عن التطبيق والواجهة المستضافين: أوزان R1 وV4 بترخيص MIT، بينما تخضع أوزان V3 الأصلية وCoder V2 لترخيص DeepSeek Model License
+- توصي PromptQuorum بعدم إرسال بيانات شخصية إلى واجهة DeepSeek البرمجية قبل موافقة مسؤول حماية البيانات أو محامٍ؛ والأوزان المحلية أو خيار مستضاف في الاتحاد الأوروبي أقل خطورة
+- <strong>بحسب تقييم PromptQuorum تُعد واجهة DeepSeek البرمجية من أعلى الخيارات خطورة على البيانات الخاضعة لـ GDPR: فبحسب سياسة الخصوصية تُخزّن DeepSeek البيانات الشخصية في الصين، ولا يوجد قرار كفاية أوروبي للصين.</strong>
+- تتراكم ثلاثة عوامل في واجهة DeepSeek البرمجية. أولاً: بحسب سياسة خصوصية DeepSeek (نسخة 10 فبراير 2026) تجمع الجهة المشغّلة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. البيانات الشخصية وتعالجها وتخزّنها في جمهورية الصين الشعبية، فيكون كل استدعاء API من الاتحاد الأوروبي نقلاً إلى بلد ثالث وفق 
+- البنود التعاقدية القياسية (SCCs) أداة نقل بموجب المادة 46 من GDPR. وبعد حكم Schrems II يجب على المصدِّر أيضاً أن يقيّم في تقييم أثر النقل (TIA) ما إذا كان قانون البلد المقصود يتيح لهذه البنود حماية البيانات فعلياً. وتنص توصيات EDPB رقم 01/2020 (الإصدار 2.0 بتاريخ 18 يونيو 2021) على أنه إذا لم يوجد إ
+- ينطبق هذا على أي بيانات شخصية في المطالبات: سجلات الموارد البشرية، معلومات العملاء، الملاحظات الطبية، المراسلات القانونية. وإذا احتوت مطالباتك على شيء من هذا، فإن إرسالها إلى واجهة DeepSeek البرمجية يُنشئ تعرضاً تنظيمياً قد لا تعالجه SCCs وحدها. أما المطالبات الخالية من البيانات الشخصية، كالنص العام
+- ما نشرته السلطات: صرّحت مفوضة حماية البيانات في برلين في 27 يونيو 2025 بأن DeepSeek لم تثبت بشكل مقنع أن بيانات المستخدمين الألمان في الصين محمية بمستوى معادل لمستوى الاتحاد الأوروبي ([بيان صحفي، بالألمانية](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki
+- بحسب سياسة الخصوصية تُخزّن DeepSeek البيانات الشخصية في الصين، ولا يوجد قرار كفاية أوروبي للصين؛ ولذلك تُعد واجهة DeepSeek البرمجية، وفق تقييم PromptQuorum، من أعلى مخاطر GDPR عند استخدام النماذج اللغوية.
+- إرسال البيانات الشخصية إلى واجهة DeepSeek البرمجية يعني إرسالها إلى الصين، وقد يُلزم القانون الصيني الشركات بالتعاون مع الدولة. وقد لا يصمد العقد أمام ذلك، لذا على المنظمة الأوروبية أن تقيّم الخطر بنفسها قبل استخدام الواجهة.
+- <strong>نماذج DeepSeek مفتوحة الأوزان منتج مستقل عن موقعها وتطبيقها وواجهتها البرمجية المستضافة. تُنشر أوزان R1 وV4 بترخيص MIT؛ أما أوزان V3 الأصلية وCoder V2 فتخضع لترخيص DeepSeek Model License (بعض إصدارات V3 بترخيص MIT؛ راجع بطاقة كل نموذج). وعند تشغيل الأوزان على عتادك الخاص دون اتصال بخوادم Dee
+- الحجم مهم. يضم DeepSeek-R1 الكامل 671 مليار معامل وتبلغ حزمة تنزيله في Ollama نحو 404 GB؛ وتذكر بطاقة V4-Pro 1.6 تريليون معامل. وكلاهما يتطلب عتاد مراكز بيانات. أما وسوم Ollama الصغيرة فنماذج مختلفة: بحسب مكتبة Ollama (اطُّلع عليها في 22 ديسمبر 2026) فإن deepseek-r1:7b نموذج مُقطَّر مبني على Qwen (ت
+- يبقى سؤال مفتوح بشأن DeepSeek المحلي: بيانات التدريب. على حد علمنا لم تنشر DeepSeek وصفاً كاملاً للبيانات المستخدمة في تدريب هذه النماذج. وفي البيئات عالية الضمان (الرعاية الصحية، القانون، الحكومة) قد يكون هذا مهماً حتى في النشر المحلي. وتقدم بطاقات Qwen وLlama معلومات عن بيانات التدريب بدرجات متفاو
+- تقدم هذه الصفحة معلومات عامة مبنية على مصادر عامة (مثل [سياسة الخصوصية الخاصة بـ DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)، نسخة 10 فبراير 2026، ومنشورات هيئات الرقابة المرتبطة هنا، وقد اطُّلع عليها في 22 ديسمبر 2026) ولا تُعد استشارة قانونية. جدول المخاطر تقييم
+- DeepSeek تطبيق / ويب / API
+- التخزين في الصين بحسب السياسة؛ لا قرار كفاية
+- احصل أولاً على موافقة DPO أو القانونية
+- DeepSeek محلي (أوزان مفتوحة)
+- لا نقل إلى DeepSeek؛ الترخيص في البطاقة
+- مقبول؛ بيانات التدريب غير منشورة كاملة
+- لا نقل إلى Alibaba؛ الترخيص في البطاقة
+- مناسب للاستخدام مع البيانات الحساسة
+- مزوّد أمريكي؛ المنطقة الأوروبية تخفف ولا تزيل
+- DPA وأساس نقل؛ تُفضَّل المنطقة الأوروبية
+- أي طرق استخدام DeepSeek ترسل البيانات إلى الصين؟
+- موقع DeepSeek وتطبيقها وواجهتها البرمجية خدمات مستضافة تشغّلها DeepSeek، وتنص [سياسة الخصوصية](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) على أنها تخزّن البيانات الشخصية في جمهورية الصين الشعبية. ولأغراض التخطيط تعامل PromptQuorum الثلاثة كنقل إلى الصين. أما النماذج مفتوحة
+- البنود التعاقدية القياسية أداة نقل بموجب المادة 46 من GDPR. وتكتفي سياسة DeepSeek بالقول إنها ستستخدم ضمانات مناسبة عند الاقتضاء؛ ولم نجد عرضاً منشوراً لـ SCCs أو لاتفاقية معالجة بيانات للعملاء الأوروبيين (اطُّلع عليه في 22 ديسمبر 2026)، فاسأل DeepSeek كتابةً قبل الاعتماد على ذلك. وتحتاج أيضاً إلى ت
+- لا. DeepSeek-R1 هو النموذج مفتوح الأوزان المنشور على Hugging Face بترخيص MIT. أما واجهة DeepSeek البرمجية ([api.deepseek.com](https://api.deepseek.com)) فخدمة سحابية منفصلة بخوادم في الصين. ينطبق خطر النقل وفق GDPR على الواجهة لا على الأوزان. وتشغيل R1 محلياً عبر Ollama لا يرسل مطالباتك إلى أي جهة. 
+- ماذا تقول سياسة خصوصية DeepSeek للمستخدمين في الاتحاد الأوروبي؟
+- تسمّي [السياسة](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (آخر تحديث 10 فبراير 2026) الشركة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. بوصفها المتحكم في البيانات، وتنص على تخزين البيانات الشخصية في جمهورية الصين الشعبية، وعلى إمكان استخدام البيانات لتدريب نماذجها
+- هل اتخذت هيئات حماية البيانات في الاتحاد الأوروبي إجراءات ضد DeepSeek، وهل هي محظورة؟
+- أمرت هيئة Garante الإيطالية في 30 يناير 2025، بأثر فوري، بتقييد معالجة DeepSeek لبيانات المستخدمين الإيطاليين، مشيرةً من بين أمور أخرى إلى غياب ممثل في الاتحاد الأوروبي وتخزين البيانات في الصين ([القرار، بالإيطالية](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). ولم نع
+- هل اتخذت سلطات خارج الاتحاد الأوروبي إجراءات بشأن DeepSeek؟
+- نعم. نشرت لجنة حماية المعلومات الشخصية اليابانية في 3 فبراير 2025 (حُدّثت في 5 مارس 2025) إشعاراً يفيد بأن البيانات التي تحصل عليها DeepSeek، بما فيها المعلومات الشخصية، تُخزَّن على خوادم في الصين وأن القانون الصيني ينطبق عليها ([الإشعار، باليابانية](https://www.ppc.go.jp/news/careful_information/25
+- ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
+- تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
+- أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- DeepSeek GDPR 안전성: API vs 로컬 2026
+- DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
+- PromptQuorum은 DeepSeek API를 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나로 평가합니다. DeepSeek의 개인정보 처리방침에 따르면 데이터가 중국에 저장되고, 중국에 대한 EU 적정성 결정이 없습니다. 로컬에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않으며 이전 위험이 분명히 다르고 훨씬 낮습니다.
+- DeepSeek API: 처리방침(2026년 2월 10일판)에 따르면 데이터는 중국에 저장, 중국에 대한 EU 적정성 결정 없음
+- 이탈리아 Garante는 2025년 1월 30일 처리를 제한했고, 베를린 책임자는 2025년 6월 27일 앱을 신고했으며, 2025년 연례 보고서에 따르면 Apple과 Google은 차단을 거부
+- 로컬 가중치: R1과 V4는 MIT, 초기 V3와 Coder V2는 별도 라이선스, 프롬프트는 DeepSeek로 전송되지 않음
+- 개인정보 처리방침(2026년 2월 10일판)에 따르면 DeepSeek 서비스는 개인정보를 중국에 저장합니다. 중국에 대한 EU 적정성 결정이 없으므로 API 호출은 제3국 이전에 해당합니다
+- SCCs는 이전 수단의 하나이지만, 중국에 대한 TIA는 민감 데이터의 경우 통과하기 어렵습니다. 베를린 데이터 보호 책임자는 2025년에 DeepSeek가 동등한 보호 수준을 설득력 있게 입증하지 못했다고 밝혔습니다
+- 자체 하드웨어에서 실행하는 DeepSeek 오픈 가중치 모델은 호스팅형 앱·API와 다릅니다. R1과 V4 가중치는 MIT이고, 초기 V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다
+- PromptQuorum은 데이터 보호 책임자나 변호사의 승인 전에는 개인정보를 DeepSeek API로 보내지 않을 것을 권장합니다. 로컬 가중치나 EU 호스팅 옵션이 더 낮은 위험의 경로입니다
+- <strong>PromptQuorum의 평가에서 DeepSeek API는 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나입니다. 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하며, 중국에 대한 EU 적정성 결정이 없습니다.</strong>
+- DeepSeek API에는 세 가지 요인이 겹칩니다. 첫째: DeepSeek의 개인정보 처리방침(2026년 2월 10일판)에 따르면 운영 법인 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.는 개인정보를 중화인민공화국 내에서 수집·처리·저장하므로, EU에서 보내는 모든 API 호출은 GDPR 제5장(제44조 이하)의 제3국 이전이 됩니다. 둘째: 중국에는 EU 적정성 결정이 없습니다(EU-미국 데이터 프라이버시 프레임워크가 있는 미국과 다름). 셋째: 중국 법률은 PIPL 외에도 특히 국
+- 표준 계약 조항(SCCs)은 GDPR 제46조에 따른 이전 수단의 하나입니다. Schrems II 이후 수출자는 이전 영향 평가(TIA)에서 대상 국가의 법이 조항에 의한 데이터 보호를 실제로 가능하게 하는지도 평가해야 합니다. EDPB 권고 01/2020(2021년 6월 18일, 버전 2.0)은 본질적으로 동등한 보호 수준을 보장할 수 있는 보완 조치가 없다면 이전을 피하거나 중단하거나 종료해야 한다고 밝히고 있습니다. 중국에 대한 TIA가 민감 데이터에서 통과될 수 있는지는 의문입니다. 중국의 공개 의무가 계약상 보호와 충돌할 
+- 이는 프롬프트에 포함된 모든 개인정보에 적용됩니다: HR 기록, 고객 정보, 의료 메모, 법적 서신. 프롬프트에 이러한 데이터가 포함되어 있다면 DeepSeek API로 보내는 것은 SCCs만으로는 해결되지 않을 수 있는 규제 노출을 만듭니다. 공개 텍스트처럼 개인정보가 없는 프롬프트는 GDPR 문제가 더 작습니다.
+- 당국이 공개한 내용: 베를린 데이터 보호 책임자는 2025년 6월 27일 DeepSeek가 독일 이용자의 데이터가 중국에서 EU와 동등한 수준으로 보호된다는 점을 설득력 있게 입증하지 못했다고 밝혔습니다([보도자료, 독일어](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)). 이탈리
+- 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하고 중국에 대한 EU 적정성 결정이 없으므로, PromptQuorum의 평가에서 DeepSeek API는 LLM 사용 시 GDPR 위험이 가장 높은 축에 속합니다.
+- 개인정보를 DeepSeek API로 보내는 것은 중국으로 보내는 것이며, 중국 법은 기업에 국가와의 협력을 의무화할 수 있습니다. 계약이 이를 견디지 못할 수 있으므로 EU 조직은 API를 쓰기 전에 위험을 직접 평가해야 합니다.
+- <strong>DeepSeek 오픈 가중치 모델은 호스팅형 웹사이트·앱·API와 별개의 제품입니다. R1과 V4 가중치는 MIT 라이선스로 배포되고, 초기 V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다(일부 V3 릴리스는 MIT이므로 각 모델 카드를 확인하십시오). DeepSeek 서버에 연결하지 않고 자체 하드웨어에서 실행하면 가중치는 프롬프트를 DeepSeek로 보내지 않습니다.</strong> 이로써 DeepSeek로의 제44조 이전 문제를 피할 수 있으며, 이는 Qwen 또는 Llama 
+- 크기가 중요합니다. 전체 DeepSeek-R1은 6,710억 개 파라미터이며 Ollama 다운로드는 404 GB입니다. V4-Pro 모델 카드는 1.6조 개 파라미터를 명시합니다. 둘 다 데이터센터급 하드웨어가 필요합니다. 작은 Ollama 태그는 다른 모델입니다. Ollama 라이브러리(2026년 12월 22일 확인)에 따르면 deepseek-r1:7b는 Qwen 기반 증류 모델(다운로드 4.7 GB), deepseek-r1:8b는 Qwen3 기반 증류 모델(5.2 GB), deepseek-r1:70b는 Llama 기반 증류 모델
+- 로컬 DeepSeek에 남는 질문은 학습 데이터입니다. 확인한 범위에서 DeepSeek는 이 모델들의 학습에 사용된 데이터를 전부 설명한 문서를 공개하지 않았습니다. 의료, 법률, 공공 부문 같은 고보증 환경에서는 로컬 배포에서도 이 점이 관련될 수 있습니다. Qwen과 Llama의 모델 카드는 학습 데이터에 대해 상세한 정도가 다른 정보를 제공하므로, 사례에 맞게 모델 카드를 비교하십시오.
+- 이 페이지는 공개된 자료(예: [DeepSeek 개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(2026년 2월 10일판)과 여기에 링크한 감독 당국 공개 자료, 2026년 12월 22일 확인)에 기반한 일반 정보이며 법률 자문이 아닙니다. 위험 표는 PromptQuorum의 편집상 평가이며 데이터 보호 당국의 순위가 아닙니다. 당국에 관한 서술은 표시한 날짜에 공개된 내용을 설명하며, 이후 결정이 있을 수 있습니다. 구체적인 사례는 데
+- DeepSeek로 이전 없음, 라이선스는 카드 참조
+- Alibaba로 이전 없음, 라이선스는 카드 참조
+- 미국 업체, EU 지역은 위험을 줄일 뿐 제거 못함
+- DeepSeek의 어떤 이용 방식이 데이터를 중국으로 보냅니까?
+- DeepSeek의 웹사이트, 앱, API는 DeepSeek가 운영하는 호스팅형 서비스이며, [개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)은 개인정보가 중화인민공화국에 저장된다고 밝히고 있습니다. 계획 목적상 PromptQuorum은 세 가지를 모두 중국으로의 이전으로 취급합니다. 다운로드해 자체 하드웨어에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않습니다. DeepSeek 모델을 제공하는 제3자 호스트는 별도
+- SCCs는 GDPR 제46조에 따른 이전 수단의 하나입니다. DeepSeek의 처리방침은 필요한 경우 적절한 보호조치를 사용한다고만 밝히며, EU 고객을 위한 SCCs나 데이터 처리 계약의 공개된 제공은 찾지 못했습니다(2026년 12월 22일 확인). 의존하기 전에 DeepSeek에 서면으로 문의하십시오. 중국의 공개 의무를 따져 보는 이전 영향 평가도 필요합니다. EDPB 권고 01/2020에 따르면 본질적으로 동등한 보호 수준을 보장할 보완 조치가 없다면 이전은 피하거나 중단하거나 종료해야 합니다. 개인정보가 아닌 데이터(코드
+- 아닙니다. DeepSeek R1은 MIT 라이선스로 Hugging Face에 배포된 오픈 가중치 모델입니다. DeepSeek API([api.deepseek.com](https://api.deepseek.com))는 중국에 서버를 둔 별도의 클라우드 서비스입니다. GDPR 이전 위험은 API에 적용되며 가중치에는 해당되지 않습니다. Ollama로 R1을 로컬에서 실행하면 프롬프트가 어디로도 전송되지 않습니다. 작은 태그는 증류 모델이라는 점에 유의하십시오. <code>ollama run deepseek-r1:7b</code>는 Qw
+- DeepSeek의 개인정보 처리방침은 EU 이용자에 대해 무엇을 말합니까?
+- [처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(최종 업데이트 2026년 2월 10일)은 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.를 개인정보 처리자로 지정하고, 개인정보가 중화인민공화국에 저장되며 데이터가 모델 학습 및 개선에 사용될 수 있고 이용자 권리 중에 거부(opt-out)가 포함되어 있다고 밝힙니다. EEA, 스위스, 영국에 대해서는 법적 근거와 열람·삭제 등의 권리를 제시하고, Pr
+- EU 데이터 보호 당국이 DeepSeek에 조치를 취했습니까? 금지되어 있습니까?
+- 이탈리아 Garante는 2025년 1월 30일 즉시 효력으로 DeepSeek의 이탈리아 이용자 데이터 처리를 제한하도록 명령했으며, 그 사유로 EU 내 대리인 부재와 데이터의 중국 저장 등을 들었습니다([명령, 이탈리아어](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). 2026년 12월 22일 기준으로 Garante의 후속 결정은 찾지 못했습니다. 2025년 6월 27일 베를린 데이터 보호 책임자는 2025년 5월 6일 요청에 DeepSe
+- EU 밖의 당국도 DeepSeek에 조치를 취했습니까?
+- 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하는 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능과 한국어 처리방침을 추가했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www
+- DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
+- 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
+
+## 2026-12-22 (vs origin/main)
+- DeepSeek GDPR compliance: the API stores data in China with no EU adequacy decision, and Italy and Berlin acted. Local weights avoid the transfer.
+- **In PromptQuorum\'s assessment, the DeepSeek API is among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores personal data in China, and the EU has no adequacy decision for China.** Local open-weight models send no prompts to DeepSeek.
+- PromptQuorum rates the DeepSeek API among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores data in China, and the EU has no adequacy decision for China. Local open-weight DeepSeek models send no prompts to DeepSeek and carry a different, much lower transfer
+- DeepSeek API: per its privacy policy (10 Feb 2026), data is stored in China; no EU adequacy decision for China
+- Italy\'s Garante limited processing on 30 Jan 2025; Berlin\'s commissioner reported the app on 27 Jun 2025, and Apple and Google declined to block it, per her 2025 report
+- Local weights: R1 and V4 are MIT, original V3 and Coder V2 have their own licence; no prompts go to DeepSeek
+- Ist DeepSeek DSGVO-sicher?
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, das ursprüngliche V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, le V3 d\'origine et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、当初のV3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，最初的V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, el V3 original y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- According to its privacy policy (version of 10 February 2026), DeepSeek\'s services store personal data in China; the EU has no adequacy decision for China, so API calls are third-country transfers
+- Standard Contractual Clauses are one possible transfer tool, but a Transfer Impact Assessment for China is hard to pass for sensitive data; the Berlin commissioner stated in 2025 that DeepSeek did not convincingly show equivalent protection
+- Open-weight DeepSeek models run on your own hardware are a different case from the hosted app and API: R1 and V4 weights are MIT, while original V3 and Coder V2 weights use the DeepSeek Model License
+- PromptQuorum recommends not sending personal data to the DeepSeek API until your data protection officer or lawyer has approved it; local weights or an EU-hosted option are the lower-risk routes
+- Three factors compound for the DeepSeek API. First: according to DeepSeek\'s privacy policy (version of 10 February 2026), the operator Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collects, processes and stores personal data in the People\'s Republic of China, so each API call from the EU is
+- Standard Contractual Clauses (SCCs) are one transfer tool under Article 46 GDPR. After Schrems II, the exporter must also assess in a Transfer Impact Assessment (TIA) whether the destination country\'s law lets the clauses protect the data in practice. The EDPB\'s Recommendations 01/2020 (version 2.
+- This applies to any personal data in prompts: HR records, customer information, medical notes, legal correspondence. If prompts contain such data, sending them to the DeepSeek API creates regulatory exposure that SCCs alone may not resolve. Prompts without personal data, such as public text, raise a
+- What regulators have published: the Berlin Data Protection Commissioner stated on 27 June 2025 that DeepSeek had not convincingly shown that German users\' data in China is protected at a level equivalent to the EU\'s ([press release, German](https://www.datenschutz-berlin.de/pressemitteilung/berlin
+- According to its privacy policy, DeepSeek stores personal data in China, and the EU has no adequacy decision for China, so the DeepSeek API is among the highest GDPR risks for LLM use in PromptQuorum\'s assessment.
+- Sending personal data to the DeepSeek API means sending it to China, and Chinese law can require companies to cooperate with the state. A contract may not hold up against that, so an EU organisation has to assess the risk itself before using the API.
+- <strong>DeepSeek\'s open-weight models are a separate product from its hosted website, app and API. The R1 and V4 weights are published under the MIT licence; the original V3 and Coder V2 weights use the DeepSeek Model License (some V3 releases are MIT; check each model card). Run on your own hardwa
+- Size matters. The full DeepSeek-R1 has 671 billion parameters and its Ollama download is 404 GB; the V4-Pro model card lists 1.6 trillion parameters. Both need data-centre hardware. The small Ollama tags are different models: according to the Ollama library page (retrieved 22 December 2026), deepsee
+- One open question remains for local DeepSeek: training data. As far as we found, DeepSeek has not published a full description of the data used to train these models. For high-assurance environments (healthcare, legal, government) that may matter even for a local deployment. Qwen and Llama model car
+- This page is general information based on publicly documented sources (such as the [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version of 10 February 2026, and the regulator publications linked here, consulted on 22 December 2026), not legal advic
+- Data stored in China per policy; no adequacy decision
+- Needs DPO or legal sign-off first
+- DeepSeek local (open weights)
+- No transfer to DeepSeek; licence per model card
+- Acceptable; training data not fully published
+- No transfer to Alibaba; licence per model card
+- Suitable for data-sensitive use
+- US provider; EU region lowers, not removes, risk
+- DPA and transfer basis needed; prefer EU region
+- Which ways of using DeepSeek send data to China?
+- DeepSeek\'s website, app and API are hosted services run by DeepSeek, and its [privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) states that it stores personal data in the People\'s Republic of China. For planning purposes, PromptQuorum treats all three as transfe
+- Can I use the DeepSeek API with Standard Contractual Clauses for GDPR?
+- SCCs are one transfer tool under Article 46 GDPR. The DeepSeek privacy policy only says it will use appropriate safeguards where required; we found no published SCC or data processing agreement offer for EU customers (searched 22 December 2026), so ask DeepSeek in writing before relying on one. You 
+- No. DeepSeek-R1 is the open-weight model on Hugging Face under the MIT licence. The DeepSeek API ([api.deepseek.com](https://api.deepseek.com)) is a separate cloud service with servers in China. The GDPR transfer risk applies to the API, not to the weights. Running R1 locally with Ollama sends your 
+- What does DeepSeek\'s privacy policy say for EU users?
+- The [policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (last update 10 February 2026) names Hangzhou DeepSeek Artificial Intelligence Co., Ltd. as the data controller, states that personal data is stored in the People\'s Republic of China, and says data may be used to tra
+- Have EU data protection authorities acted against DeepSeek, and is it banned?
+- Italy\'s Garante ordered a limitation of processing of Italian users\' data by DeepSeek on 30 January 2025, with immediate effect, citing among other points the missing EU representative and the storage of data in China ([order, Italian](https://www.garanteprivacy.it/home/docweb/-/docweb-display/doc
+- Have authorities outside the EU acted on DeepSeek?
+- Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
+- What GDPR steps still apply if I run DeepSeek locally?
+- Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
+- DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
+- **Nach Einschätzung von PromptQuorum gehört die DeepSeek-API zu den riskantesten Optionen für DSGVO-regulierte Daten: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss.** Lokale Open-Weight-Modelle senden keine Prompts an DeepSeek.
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, das ursprüngliche V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- Laut Datenschutzerklärung (Stand 10. Februar 2026) speichern die DeepSeek-Dienste personenbezogene Daten in China; für China gibt es keinen EU-Angemessenheitsbeschluss, API-Aufrufe sind daher Drittlandübermittlungen
+- Standardvertragsklauseln sind ein mögliches Übermittlungsinstrument, doch eine Transferfolgenabschätzung für China ist bei sensiblen Daten schwer zu bestehen; die Berliner Beauftragte erklärte 2025, DeepSeek habe ein gleichwertiges Schutzniveau nicht überzeugend nachgewiesen
+- Open-Weight-Modelle von DeepSeek auf eigener Hardware sind etwas anderes als die gehostete App und API: R1- und V4-Gewichte stehen unter MIT, die ursprünglichen V3- und Coder-V2-Gewichte unter der DeepSeek Model License
+- PromptQuorum empfiehlt, personenbezogene Daten erst nach Freigabe durch Ihre Datenschutzbeauftragte bzw. Ihren Datenschutzbeauftragten oder Ihre Rechtsberatung an die DeepSeek-API zu senden; lokale Gewichte oder eine EU-gehostete Option sind die risikoärmeren Wege
+- Drei Faktoren wirken bei der DeepSeek-API zusammen. Erstens: Laut Datenschutzerklärung von DeepSeek (Stand 10. Februar 2026) erhebt, verarbeitet und speichert die Betreiberin Hangzhou DeepSeek Artificial Intelligence Co., Ltd. personenbezogene Daten in der Volksrepublik China, sodass jeder API-Aufru
+- Standardvertragsklauseln (SCC) sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Nach Schrems II muss der Exporteur zusätzlich in einer Transferfolgenabschätzung (TFA) prüfen, ob das Recht des Ziellands den Schutz der Daten durch die Klauseln in der Praxis zulässt. Die EDSA-Empfehlungen 01/2020 (
+- Das gilt für alle personenbezogenen Daten in Prompts: Personalakten, Kundendaten, medizinische Notizen, Rechtskorrespondenz. Enthalten Prompts solche Daten, entsteht beim Senden an die DeepSeek-API ein regulatorisches Risiko, das SCC allein möglicherweise nicht beseitigen. Prompts ohne Personenbezug
+- Was Aufsichtsbehörden veröffentlicht haben: Die Berliner Beauftragte für Datenschutz erklärte am 27. Juni 2025, DeepSeek habe nicht überzeugend nachweisen können, dass Daten deutscher Nutzer:innen in China auf einem der EU gleichwertigen Niveau geschützt sind ([Pressemitteilung](https://www.datensch
+- Laut Datenschutzerklärung speichert DeepSeek personenbezogene Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss; die DeepSeek-API gehört daher nach Einschätzung von PromptQuorum zu den größten DSGVO-Risiken bei der LLM-Nutzung.
+- Wer personenbezogene Daten an die DeepSeek-API sendet, sendet sie nach China, und chinesisches Recht kann Unternehmen zur Zusammenarbeit mit dem Staat verpflichten. Ein Vertrag hält dem möglicherweise nicht stand, deshalb muss eine EU-Organisation das Risiko vor der Nutzung selbst bewerten.
+- <strong>Die Open-Weight-Modelle von DeepSeek sind ein eigenes Produkt neben der gehosteten Website, App und API. Die R1- und V4-Gewichte stehen unter der MIT-Lizenz; die ursprünglichen V3- und Coder-V2-Gewichte unter der DeepSeek Model License (einige V3-Versionen sind MIT; Modellkarte prüfen). Auf 
+- Die Größe ist entscheidend. Das vollständige DeepSeek-R1 hat 671 Milliarden Parameter, der Ollama-Download beträgt 404 GB; die Modellkarte von V4-Pro nennt 1,6 Billionen Parameter. Beides erfordert Rechenzentrums-Hardware. Die kleinen Ollama-Tags sind andere Modelle: Laut der Ollama-Bibliothek (gepr
+- Eine offene Frage bleibt bei lokalem DeepSeek: die Trainingsdaten. Soweit wir feststellen konnten, hat DeepSeek keine vollständige Beschreibung der Trainingsdaten veröffentlicht. In hochsicheren Umgebungen (Gesundheitswesen, Recht, Behörden) kann das auch bei lokalem Betrieb relevant sein. Die Model
+- Diese Seite bietet allgemeine Informationen auf Grundlage öffentlich dokumentierter Quellen (z. B. der [Datenschutzerklärung von DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), Stand 10. Februar 2026, und der hier verlinkten Veröffentlichungen von Aufsichtsbehörden, 
+- Laut Erklärung in China gespeichert; keine Angemessenheit
+- Erst DSB- oder Rechtsfreigabe einholen
+- DeepSeek lokal (Open Weights)
+- Kein Transfer an DeepSeek; Lizenz laut Modellkarte
+- Akzeptabel; Trainingsdaten nicht vollständig veröffentlicht
+- Kein Transfer an Alibaba; Lizenz laut Modellkarte
+- Für datensensible Nutzung geeignet
+- US-Anbieter; EU-Region senkt, beseitigt Risiko nicht
+- AVV und Transfergrundlage nötig; EU-Region bevorzugen
+- Welche Arten der DeepSeek-Nutzung senden Daten nach China?
+- Website, App und API von DeepSeek sind gehostete Dienste von DeepSeek, und die [Datenschutzerklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden. Zu Planungszwecken behandelt PromptQuorum all
+- SCC sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Die Datenschutzerklärung von DeepSeek sagt nur, dass bei Bedarf geeignete Garantien genutzt werden; ein veröffentlichtes SCC- oder Auftragsverarbeitungs-Angebot für EU-Kunden haben wir nicht gefunden (geprüft am 22. Dezember 2026). Fragen Sie 
+- Nein. DeepSeek-R1 ist das Open-Weight-Modell auf Hugging Face unter MIT-Lizenz. Die DeepSeek-API ([api.deepseek.com](https://api.deepseek.com)) ist ein separater Cloud-Dienst mit Servern in China. Das DSGVO-Transferrisiko betrifft die API, nicht die Gewichte. Wird R1 lokal mit Ollama ausgeführt, geh
+- Was steht in der Datenschutzerklärung von DeepSeek für EU-Nutzer?
+- Die [Erklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (letzte Aktualisierung 10. Februar 2026) nennt Hangzhou DeepSeek Artificial Intelligence Co., Ltd. als Verantwortliche, besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden, und dass Da
+- Sind EU-Datenschutzbehörden gegen DeepSeek vorgegangen, und ist DeepSeek verboten?
+- Die italienische Garante ordnete am 30. Januar 2025 mit sofortiger Wirkung eine Beschränkung der Verarbeitung der Daten italienischer Nutzer durch DeepSeek an und nannte unter anderem den fehlenden EU-Vertreter und die Speicherung der Daten in China ([Anordnung, italienisch](https://www.garantepriva
+- Haben Behörden außerhalb der EU gegen DeepSeek gehandelt?
+- Ja. Die japanische Datenschutzbehörde (Personal Information Protection Commission) veröffentlichte am 3. Februar 2025 (aktualisiert am 5. März 2025) einen Hinweis, wonach von DeepSeek erhobene Daten einschließlich personenbezogener Informationen auf Servern in China gespeichert werden und chinesisch
+- Welche DSGVO-Pflichten bleiben, wenn ich DeepSeek lokal betreibe?
+- Der Betrieb der Gewichte auf eigener Hardware beseitigt die Übermittlung an DeepSeek, nicht Ihre übrigen Pflichten. Betreibt ein Hosting- oder GPU-Miet-Anbieter das Modell für Sie, ist er Auftragsverarbeiter, und Art. 28 DSGVO verlangt einen Vertrag mit ihm. Eine Datenschutz-Folgenabschätzung kann n
+- Nach Einschätzung von PromptQuorum entsteht das geringste Transferrisiko bei jedem lokal betriebenen Open-Weight-Modell ohne externe API-Aufrufe (Qwen, Llama oder DeepSeek-Gewichte). Die Transparenz bei Trainingsdaten unterscheidet sich je Modell; vergleichen Sie die Modellkarten. Ein strukturiertes
+- DeepSeek est-il conforme au RGPD ? API vs local 2026
+- DeepSeek en entreprise et RGPD : l\'API stocke les données en Chine, sans adéquation ; l\'Italie et Berlin sont intervenues. Le local évite le transfert.
+- **Selon l\'évaluation de PromptQuorum, l\'API DeepSeek figure parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, sans décision d\'adéquation de l\'UE.** Les modèles open-weight en local n\'envoient aucun prompt à DeepSeek
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, le V3 d\'origine et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- Selon sa politique de confidentialité (version du 10 février 2026), les services DeepSeek stockent les données personnelles en Chine ; l\'UE n\'a pas de décision d\'adéquation pour la Chine, donc les appels API sont des transferts vers un pays tiers
+- Les CCT sont un instrument de transfert possible, mais une évaluation d\'impact du transfert (EIT) pour la Chine est difficile à valider pour les données sensibles ; la commissaire de Berlin a indiqué en 2025 que DeepSeek n\'avait pas démontré de façon convaincante une protection équivalente
+- Les modèles open-weight DeepSeek exécutés sur votre matériel diffèrent de l\'application et de l\'API hébergées : les poids R1 et V4 sont sous licence MIT, ceux du V3 d\'origine et de Coder V2 sous la DeepSeek Model License
+- PromptQuorum recommande de ne pas envoyer de données personnelles à l\'API DeepSeek avant validation par votre délégué à la protection des données ou un juriste ; les poids locaux ou une option hébergée dans l\'UE sont les voies à moindre risque
+- Trois facteurs se cumulent pour l\'API DeepSeek. Premièrement : selon la politique de confidentialité de DeepSeek (version du 10 février 2026), l\'exploitant Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collecte, traite et stocke les données personnelles en République populaire de Chine, si b
+- Les clauses contractuelles types (CCT) sont un instrument de transfert prévu à l\'article 46 du RGPD. Depuis Schrems II, l\'exportateur doit aussi évaluer, dans une évaluation d\'impact du transfert (EIT), si le droit du pays de destination permet aux clauses de protéger réellement les données. Les 
+- Cela vaut pour toutes les données personnelles contenues dans les prompts : dossiers RH, données clients, notes médicales, correspondance juridique. Si vos prompts en contiennent, leur envoi à l\'API DeepSeek crée une exposition réglementaire que les CCT seules peuvent ne pas résoudre. Des prompts s
+- Ce que les autorités ont publié : la commissaire de Berlin à la protection des données a déclaré le 27 juin 2025 que DeepSeek n\'avait pas démontré de façon convaincante que les données d\'utilisateurs allemands en Chine sont protégées à un niveau équivalent à celui de l\'UE ([communiqué, en alleman
+- Selon sa politique de confidentialité, DeepSeek stocke les données personnelles en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine ; l\'API DeepSeek figure donc, selon l\'évaluation de PromptQuorum, parmi les risques RGPD les plus élevés pour un LLM.
+- Envoyer des données personnelles à l\'API DeepSeek revient à les envoyer en Chine, et le droit chinois peut obliger les entreprises à coopérer avec l\'État. Un contrat peut ne pas y résister : une organisation de l\'UE doit donc évaluer elle-même le risque avant d\'utiliser l\'API.
+- <strong>Les modèles open-weight de DeepSeek sont un produit distinct de son site, de son application et de son API hébergés. Les poids R1 et V4 sont publiés sous licence MIT ; ceux de V3 (version d\'origine) et de Coder V2 sont sous la DeepSeek Model License (certaines versions de V3 sont sous MIT ;
+- La taille compte. DeepSeek-R1 complet compte 671 milliards de paramètres et son téléchargement Ollama pèse 404 Go ; la fiche modèle de V4-Pro indique 1,6 billion de paramètres. Les deux exigent du matériel de centre de données. Les petits tags Ollama sont d\'autres modèles : selon la bibliothèque Ol
+- Une question reste ouverte pour DeepSeek local : les données d\'entraînement. À notre connaissance, DeepSeek n\'a pas publié de description complète des données utilisées pour entraîner ces modèles. Pour les environnements à haute assurance (santé, juridique, administration), cela peut compter même 
+- Cette page fournit des informations générales fondées sur des sources publiques (par exemple la [politique de confidentialité de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version du 10 février 2026, et les publications d\'autorités liées ici, consultées le 22 d
+- DeepSeek appli / web / API
+- Stockage en Chine selon la politique ; pas d\'adéquation
+- Validation DPO ou juridique préalable
+- DeepSeek local (open weights)
+- Pas de transfert à DeepSeek ; licence selon la fiche
+- Acceptable ; données d\'entraînement non publiées en entier
+- Pas de transfert à Alibaba ; licence selon la fiche
+- Adapté aux usages sensibles
+- Fournisseur US ; région UE réduit le risque sans l\'éliminer
+- DPA et base de transfert requis ; région UE préférée
+- Quelles utilisations de DeepSeek envoient des données en Chine ?
+- Le site, l\'application et l\'API de DeepSeek sont des services hébergés exploités par DeepSeek, et sa [politique de confidentialité](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indique que les données personnelles sont stockées en République populaire de Chine. Pour la pla
+- Les CCT sont un instrument de transfert prévu à l\'article 46 du RGPD. La politique de DeepSeek dit seulement que des garanties appropriées seront utilisées lorsque c\'est requis ; nous n\'avons trouvé aucune offre publiée de CCT ni d\'accord de sous-traitance pour les clients de l\'UE (consulté le 
+- Non. DeepSeek-R1 est le modèle open-weight publié sur Hugging Face sous licence MIT. L\'API DeepSeek ([api.deepseek.com](https://api.deepseek.com)) est un service cloud distinct dont les serveurs sont en Chine. Le risque de transfert RGPD concerne l\'API, pas les poids. Exécuter R1 en local avec Oll
+- Que dit la politique de confidentialité de DeepSeek pour les utilisateurs de l\'UE ?
+- La [politique](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (dernière mise à jour le 10 février 2026) désigne Hangzhou DeepSeek Artificial Intelligence Co., Ltd. comme responsable du traitement, indique que les données personnelles sont stockées en République populaire de Ch
+- Qu\'est-ce que la PIPL et pourquoi est-ce important pour le RGPD ?
+- Des autorités de l\'UE ont-elles agi contre DeepSeek, et est-il interdit ?
+- Le Garante italien a ordonné le 30 janvier 2025, avec effet immédiat, une limitation du traitement des données des utilisateurs italiens par DeepSeek, en citant notamment l\'absence de représentant dans l\'UE et le stockage des données en Chine ([décision, en italien](https://www.garanteprivacy.it/h
+- Des autorités hors de l\'UE ont-elles agi contre DeepSeek ?
+- Oui. La Commission japonaise de protection des informations personnelles a publié le 3 février 2025 (mise à jour le 5 mars 2025) un avis indiquant que les données obtenues par DeepSeek, y compris des informations personnelles, sont stockées sur des serveurs en Chine et que le droit chinois s\'y appl
+- Quelles obligations RGPD restent si j\'exécute DeepSeek en local ?
+- Exécuter les poids sur votre propre matériel supprime le transfert vers DeepSeek, pas vos autres obligations. Si un hébergeur ou un loueur de GPU fait tourner le modèle pour vous, il est sous-traitant et l\'article 28 du RGPD exige un contrat avec lui. Une analyse d\'impact relative à la protection 
+- Selon l\'évaluation de PromptQuorum, le risque de transfert le plus faible vient de tout modèle open-weight exécuté en local sans appel API externe (poids Qwen, Llama ou DeepSeek). La transparence sur les données d\'entraînement varie selon le modèle : comparez les fiches modèles. Consultez la <a hr
+- DeepSeekのGDPR危険性｜APIとローカル比較
+- DeepSeek APIはデータを中国に保存し、EUの十分性認定がありません。イタリアとベルリンが措置を取りました。ローカル実行なら移転を避けられます。
+- **PromptQuorumの評価では、DeepSeek APIはGDPR規制対象データにとって最もリスクの高い選択肢の一つです。DeepSeekのプライバシーポリシーによれば個人データは中国に保存され、中国にはEUの十分性認定がありません。** ローカルのオープンウェイトモデルはプロンプトをDeepSeekに送りません。
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、当初のV3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- プライバシーポリシー（2026年2月10日版）によれば、DeepSeekのサービスは個人データを中国に保存します。中国にはEUの十分性認定がないため、APIの呼び出しは第三国移転になります
+- SCCは移転手段の一つですが、中国についてのTIAは機微データでは通過が難しく、ベルリンの監督官は2025年に、DeepSeekが同等の保護水準を十分に示せなかったと述べました
+- 自社のハードウェアで動かすDeepSeekのオープンウェイトモデルは、ホスト型のアプリやAPIとは別物です。R1とV4の重みはMIT、当初のV3とCoder V2の重みはDeepSeek Model Licenseです
+- PromptQuorumは、データ保護責任者または弁護士の承認を得るまで、個人データをDeepSeek APIに送らないことを推奨します。ローカル重みやEUホストの選択肢が低リスクの道です
+- DeepSeek APIでは3つの要因が重なります。第一：DeepSeekのプライバシーポリシー（2026年2月10日版）によれば、運営会社Hangzhou DeepSeek Artificial Intelligence Co., Ltd.は個人データを中華人民共和国内で収集・処理・保存するため、EUからのAPI呼び出しはすべてGDPR第5章（第44条以下）の第三国移転になります。第二：中国にはEUの十分性認定がありません（EU-USデータプライバシーフレームワークのある米国とは異なります）。第三：中国法は、PIPLに加えて特に国家情報法とデータセキュリティ法により、組織に国家機関への協力を
+- 標準契約条項（SCC）はGDPR第46条の移転手段の一つです。Schrems II以降、輸出者は、移転先国の法律によって条項が実際にデータを保護できるかを、移転影響評価（TIA）で評価する必要もあります。EDPBの勧告01/2020（2021年6月18日、バージョン2.0）は、実質的に同等の保護を確保できる補完的措置がない場合、移転を避け、停止し、または終了しなければならないとしています。中国について機微データでTIAを通過できるかは疑問です。中国法上の開示義務が契約上の保護と衝突し得るためです。これはデータ保護責任者が評価すべき事項であり、当局の認定ではありません。
+- これはプロンプトに含まれるすべての個人データ（人事記録、顧客情報、医療メモ、法的書類）に当てはまります。そうしたデータをDeepSeek APIに送ると、SCCだけでは解消できない規制上のリスクが生じ得ます。公開テキストなど個人データを含まないプロンプトでは、GDPR上の問題は小さくなります。
+- 監督当局が公表した内容：ベルリンのデータ保護監督官は2025年6月27日、DeepSeekはドイツの利用者のデータが中国でEUと同等の水準で保護されていることを説得力をもって示せなかったと述べました（[プレスリリース、ドイツ語](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。イタリアのGaranteは20
+- プライバシーポリシーによればDeepSeekは個人データを中国に保存し、中国にはEUの十分性認定がないため、PromptQuorumの評価では、DeepSeek APIはLLM利用におけるGDPRリスクが最も高い部類に入ります。
+- 個人データをDeepSeek APIに送ることは中国に送ることを意味し、中国法は企業に国家への協力を義務付けることがあります。契約がそれに耐えられない可能性があるため、EUの組織は利用前に自らリスクを評価する必要があります。
+- <strong>DeepSeekのオープンウェイトモデルは、ホスト型のウェブサイト、アプリ、APIとは別製品です。R1とV4の重みはMITライセンスで公開されており、当初のV3とCoder V2の重みはDeepSeek Model Licenseです（一部のV3リリースはMITのため、各モデルカードで確認してください）。DeepSeekのサーバーに接続せず自社のハードウェアで実行すれば、重みはプロンプトをDeepSeekに送りません。</strong>これによりDeepSeekへの第44条の移転は避けられます。ローカルのQwenやLlamaと同様です。セキュリティ、アクセス管理、保存期間、利用
+- サイズが重要です。完全版のDeepSeek-R1は6710億パラメータで、Ollamaのダウンロードは404 GBです。V4-Proのモデルカードは1.6兆パラメータとしています。いずれもデータセンター級のハードウェアが必要です。小さなOllamaタグは別のモデルです。Ollamaライブラリ（2026年12月22日確認）によれば、deepseek-r1:7bはQwenベースの蒸留モデル（ダウンロード4.7 GB）、deepseek-r1:8bはQwen3ベースの蒸留モデル（5.2 GB）、deepseek-r1:70bはLlamaベースの蒸留モデル（43 GB）です。各蒸留モデルにはベースモデ
+- ローカルDeepSeekに残る問題は訓練データです。確認できた範囲では、DeepSeekはこれらのモデルの訓練に使ったデータの全容を公開していません。医療・法務・政府などの高保証環境では、ローカル展開でもこの点が関係する場合があります。QwenやLlamaのモデルカードには訓練データに関する情報が詳しさに差はあれ載っているため、ご自身のケースで比較してください。
+- このページは公開情報（例：[DeepSeekのプライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）や、ここにリンクした監督当局の公表資料。2026年12月22日確認）に基づく一般的な情報であり、法的助言ではありません。リスク表はPromptQuorum編集部の評価であり、データ保護当局によるランキングではありません。当局に関する記述は、示した日付時点で公表された内容であり、その後の決定が存在する可能性があります。個別のケースについては、データ保護責任者または弁
+- DeepSeekへの移転なし、ライセンスはカード参照
+- Alibabaへの移転なし、ライセンスはカード参照
+- DeepSeekのどの使い方でデータが中国に送られますか？
+- DeepSeekのウェブサイト、アプリ、APIはDeepSeekが運営するホスト型サービスで、[プライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)は個人データが中華人民共和国内に保存されると述べています。PromptQuorumは計画上、この3つをいずれも中国への移転として扱います。ダウンロードして自社のハードウェアで動かすオープンウェイトモデルは、プロンプトをDeepSeekに送りません。DeepSeekのモデルを提供するサードパーティのホストは別の事業者で、ポリシーもサーバーの所
+- SCCはGDPR第46条の移転手段の一つです。DeepSeekのポリシーは、必要な場合に適切な保護措置を用いるとだけ述べており、EU顧客向けのSCCやデータ処理契約の公開された提供は確認できませんでした（2026年12月22日確認）。頼る前にDeepSeekへ書面で確認してください。中国法上の開示義務を考慮する移転影響評価（TIA）も必要です。EDPBの勧告01/2020によれば、実質的に同等の保護を確保できる補完的措置がない場合、移転は避け、停止し、または終了しなければなりません。個人データを含まないデータ（コード、公開テキスト）では、GDPRの移転問題は同じ形では生じません。
+- いいえ。DeepSeek R1は、MITライセンスでHugging Faceに公開されているオープンウェイトモデルです。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）は、サーバーが中国にある別のクラウドサービスです。GDPRの移転リスクはAPIに関するもので、重みには当てはまりません。OllamaでR1をローカル実行すれば、プロンプトはどこにも送信されません。小さなタグは蒸留モデルである点に注意してください。<code>ollama run deepseek-r1:7b</code>はQwenベース、8bタグはQwen3ベー
+- DeepSeekのプライバシーポリシーはEUの利用者について何と述べていますか？
+- [ポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最終更新2026年2月10日）は、Hangzhou DeepSeek Artificial Intelligence Co., Ltd.を管理者とし、個人データは中華人民共和国内に保存されること、データはモデルの訓練・改善に使われ得ること（利用者の権利としてオプトアウトが挙げられています）を述べています。EEA、スイス、英国向けには法的根拠とアクセス・消去などの権利を示し、EUおよび英国の代理人としてPrighter Groupを挙げています
+- PIPLとは何ですか？なぜGDPRにとって重要ですか？
+- EUのデータ保護当局はDeepSeekに措置を取りましたか。禁止されていますか？
+- イタリアのGaranteは2025年1月30日、即時の効力でDeepSeekによるイタリア利用者のデータ処理の制限を命じ、とりわけEU内の代理人の不在とデータの中国での保存を挙げました（[命令、イタリア語](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。2026年12月22日時点で、Garanteによる後続の決定は確認できませんでした。2025年6月27日、ベルリンのデータ保護監督官は、2025年5月6日の要請にDeepSeekが応じなかったため、デジタルサービス法（DSA）第16条に基
+- EU以外の当局はDeepSeekに対して措置を取りましたか？
+- はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するクラウド事業者Volcano Engineへ、サービス開始時に利用者の同意なく送信していたと発
+- DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
+- 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- DeepSeek符合GDPR吗？API与本地权重对比
+- DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
+- **按PromptQuorum的评估，DeepSeek API是GDPR监管数据中风险最高的选项之一：据DeepSeek的隐私政策，个人数据存储在中国，而欧盟对中国没有充分性认定。** 本地运行的开源权重模型不会向DeepSeek发送提示词。
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，最初的V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- 据其隐私政策（2026年2月10日版），DeepSeek的服务将个人数据存储在中国；欧盟对中国没有充分性认定，因此API调用属于第三国传输
+- SCCs是可能的传输工具，但针对中国的TIA在敏感数据上很难通过；柏林专员在2025年表示，DeepSeek未能令人信服地证明提供同等保护
+- 在自有硬件上运行的DeepSeek开源权重模型不同于托管的应用和API：R1和V4权重为MIT，最初的V3和Coder V2权重适用DeepSeek Model License
+- PromptQuorum建议，在数据保护官或律师批准之前，不要把个人数据发送到DeepSeek API；本地权重或欧盟托管选项风险更低
+- DeepSeek API有三个叠加因素。第一：据DeepSeek的隐私政策（2026年2月10日版），运营方Hangzhou DeepSeek Artificial Intelligence Co., Ltd.在中华人民共和国境内收集、处理并存储个人数据，因此来自欧盟的每次API调用都构成GDPR第五章（第44条起）所指的第三国传输。第二：欧盟对中国没有充分性认定（与拥有欧美数据隐私框架的美国不同）。第三：中国法律，尤其是《国家情报法》和《数据安全法》以及PIPL，可以要求组织配合国家机关；该政策称，DeepSeek在其认为为遵守法律、法律程序或政府要求所必需时，可与执法机构和公共机关共享数据
+- 标准合同条款（SCCs）是GDPR第46条规定的传输工具之一。Schrems II之后，数据输出方还必须通过传输影响评估（TIA）评估目的地国法律是否使这些条款在实践中真正保护数据。EDPB第01/2020号建议（2021年6月18日，2.0版）指出，如果没有任何补充措施能够确保实质等同的保护水平，就必须避免、中止或终止该传输。针对中国的TIA能否在敏感数据上通过，存在疑问，因为中国的披露义务可能与合同保护相冲突。这应由您的数据保护官评估，并非监管机构的结论。
+- 这适用于提示词中的所有个人数据：HR记录、客户信息、医疗笔记、法律文件。如果提示词包含此类数据，发送到DeepSeek API会产生SCCs单独可能无法解决的监管风险。不含个人数据的提示词（如公开文本）带来的GDPR问题较小。
+- 监管机构已发布的内容：柏林数据保护专员于2025年6月27日表示，DeepSeek未能令人信服地证明德国用户在中国的数据受到与欧盟同等水平的保护（[新闻稿，德文](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。意大利Garante于2025年1月30日下令限制处理（[决定，意大利文](https://ww
+- 据其隐私政策，DeepSeek将个人数据存储在中国，而欧盟对中国没有充分性认定；因此按PromptQuorum的评估，DeepSeek API是使用LLM时GDPR风险最高的选项之一。
+- 把个人数据发送到DeepSeek API，就是把数据发往中国，而中国法律可以要求企业配合国家。合同可能无法抵御这一点，因此欧盟组织在使用API之前必须自行评估风险。
+- <strong>DeepSeek的开源权重模型与其托管的网站、应用和API是不同的产品。R1和V4的权重以MIT许可发布；最初的V3和Coder V2权重适用DeepSeek Model License（部分V3版本为MIT，请查看各模型卡）。在自有硬件上运行、不连接DeepSeek服务器时，这些权重不会向DeepSeek发送提示词。</strong>这避免了向DeepSeek传输所涉的第44条问题，与本地Qwen或Llama相同。安全、访问控制、保留期限以及与所用托管服务商的合同等其他GDPR义务，仍适用于您自己的部署。
+- 体量很重要。完整的DeepSeek-R1有6710亿参数，Ollama下载量为404 GB；V4-Pro模型卡列出1.6万亿参数。两者都需要数据中心级硬件。小型Ollama标签是不同的模型：据Ollama库页面（2026年12月22日查看），deepseek-r1:7b是基于Qwen的蒸馏模型（下载4.7 GB），deepseek-r1:8b是基于Qwen3的蒸馏模型（5.2 GB），deepseek-r1:70b是基于Llama的蒸馏模型（43 GB）。每个蒸馏模型还适用其基础模型的许可条款，请阅读模型卡。
+- 本地DeepSeek仍有一个未决问题：训练数据。据我们所查，DeepSeek没有公布这些模型所用训练数据的完整说明。对于高保证环境（医疗、法律、政府），即使是本地部署，这一点也可能相关。Qwen和Llama的模型卡对训练数据提供了详略不一的信息，请结合您的情况对比模型卡。
+- 本页提供基于公开来源（如[DeepSeek隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）以及此处链接的监管机构公开文件，2026年12月22日查看）的一般信息，不构成法律建议。风险表是PromptQuorum的编辑评估，并非数据保护机构的排名。关于监管机构的表述反映其在所示日期发布的内容，之后可能有新的决定。请让您的数据保护官或律师评估您的具体情况。
+- DeepSeek的网站、应用和API都是DeepSeek运营的托管服务，其[隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)称个人数据存储在中华人民共和国。出于规划目的，PromptQuorum将三者都视为向中国的传输。下载后在自有硬件上运行的开源权重模型不会向DeepSeek发送提示词。提供DeepSeek模型的第三方托管方是独立的服务商，有各自的政策和服务器位置，请逐一核查。
+- SCCs是GDPR第46条规定的传输工具之一。DeepSeek的政策只说在需要时会采取适当保障措施；我们未找到面向欧盟客户公开提供的SCCs或数据处理协议（2026年12月22日查看），因此请在依赖之前书面向DeepSeek确认。您还需要一份权衡中国披露义务的传输影响评估：按EDPB第01/2020号建议，如果没有补充措施能确保实质等同的保护水平，就必须避免、中止或终止传输。对于非个人数据（代码、公开文本），GDPR传输问题的情形有所不同。
+- 不是。DeepSeek-R1是以MIT许可发布在Hugging Face上的开源权重模型。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）是服务器位于中国的独立云服务。GDPR传输风险适用于API，而非权重。通过Ollama本地运行R1，提示词不会发往任何地方。请注意，小型标签是蒸馏模型：<code>ollama run deepseek-r1:7b</code>基于Qwen，8b标签基于Qwen3，70b标签基于Llama，除MIT许可外还适用各基础模型的许可条款。
+- 该[政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最近更新于2026年2月10日）将Hangzhou DeepSeek Artificial Intelligence Co., Ltd.列为数据控制者，称个人数据存储在中华人民共和国，并称数据可用于训练和改进其模型，用户权利中列有退出（opt-out）选项。对于欧洲经济区、瑞士和英国，它列出了法律依据以及访问、删除等权利，并指定Prighter Group为欧盟和英国的代表。它还允许在DeepSeek认为为遵守法律、法律程序或政府要求所必需时，
+- 欧盟数据保护机构是否对DeepSeek采取过行动？它被禁止了吗？
+- 意大利Garante于2025年1月30日下令立即限制DeepSeek处理意大利用户的数据，并特别提到未指定欧盟代表以及数据存储在中国（[决定，意大利文](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。截至2026年12月22日，我们未找到Garante的后续决定。2025年6月27日，柏林数据保护专员在DeepSeek未回应其2025年5月6日的要求后，依据《数字服务法》（DSA）第16条，将DeepSeek应用作为非法内容向苹果和谷歌举报（[新闻稿，德文](https://www.d
+- 欧盟以外的监管机构是否对DeepSeek采取过行动？
+- 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司）；DeepSeek已于2025年4月10日停止该传输，增加了退出训练使用的选
+- 在本地运行DeepSeek时，还有哪些GDPR义务？
+- 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- DeepSeek é seguro para o RGPD? API ou local 2026
+- O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
+- **Na avaliação da PromptQuorum, a API do DeepSeek está entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, armazena dados na China, e a UE não tem decisão de adequação para a China.** Pesos abertos executados localmente não enviam prompts ao DeepSeek.
+- A PromptQuorum coloca a API do DeepSeek entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados na China, e a UE não tem decisão de adequação para a China. Pesos abertos executados localmente não enviam prompts ao DeepSeek.
+- API do DeepSeek: segundo sua política (10 fev. 2026), dados armazenados na China; sem decisão de adequação da UE para a China
+- A Garante italiana limitou o tratamento em 30 jan. 2025; a comissária de Berlim denunciou o app em 27 jun. 2025 e Apple e Google recusaram bloquear, segundo seu relatório de 2025
+- Pesos locais: R1 e V4 são MIT, o V3 original e o Coder V2 têm licença própria; nenhum prompt vai ao DeepSeek
+- Segundo sua política de privacidade (versão de 10 de fevereiro de 2026), os serviços do DeepSeek armazenam dados pessoais na China; a UE não tem decisão de adequação para a China, então chamadas à API são transferências para país terceiro
+- As CCT são um instrumento de transferência possível, mas uma Avaliação de Impacto da Transferência (AIT) para a China é difícil de superar com dados sensíveis; a comissária de Berlim declarou em 2025 que o DeepSeek não demonstrou de forma convincente proteção equivalente
+- Os modelos de pesos abertos do DeepSeek executados no seu hardware são diferentes do app e da API hospedados: os pesos do R1 e do V4 são MIT, e os do V3 original e do Coder V2 usam a DeepSeek Model License
+- A PromptQuorum recomenda não enviar dados pessoais à API do DeepSeek antes da aprovação do seu encarregado de proteção de dados ou de um advogado; pesos locais ou uma opção hospedada na UE são os caminhos de menor risco
+- Três fatores se acumulam na API do DeepSeek. Primeiro: segundo a política de privacidade do DeepSeek (versão de 10 de fevereiro de 2026), a operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. coleta, trata e armazena dados pessoais na República Popular da China, de modo que cada chamada à 
+- As Cláusulas Contratuais Padrão (CCT) são um instrumento de transferência do artigo 46 do RGPD. Após o Schrems II, o exportador deve ainda avaliar, em uma Avaliação de Impacto da Transferência (AIT), se a lei do país de destino permite que as cláusulas protejam de fato os dados. As Recomendações 01/
+- Isso vale para qualquer dado pessoal nos prompts: registros de RH, informações de clientes, notas médicas, correspondência jurídica. Se seus prompts contiverem esses dados, enviá-los à API do DeepSeek cria exposição regulatória que as CCT sozinhas podem não resolver. Prompts sem dados pessoais, como
+- O que as autoridades publicaram: a Comissária de Proteção de Dados de Berlim declarou em 27 de junho de 2025 que o DeepSeek não demonstrou de forma convincente que os dados de usuários alemães na China estejam protegidos em nível equivalente ao da UE ([comunicado, em alemão](https://www.datenschutz-
+- Segundo sua política de privacidade, o DeepSeek armazena dados pessoais na China e a UE não tem decisão de adequação para a China; por isso, na avaliação da PromptQuorum, a API do DeepSeek está entre os maiores riscos de RGPD ao usar LLMs.
+- Enviar dados pessoais à API do DeepSeek é enviá-los à China, e a lei chinesa pode obrigar empresas a cooperar com o Estado. Um contrato pode não resistir a isso, então uma organização da UE precisa avaliar o risco por conta própria antes de usar a API.
+- <strong>Os modelos de pesos abertos do DeepSeek são um produto distinto do seu site, app e API hospedados. Os pesos do R1 e do V4 são publicados sob licença MIT; os do V3 (versão original) e do Coder V2 usam a DeepSeek Model License (algumas versões do V3 são MIT; confira a ficha de cada modelo). Ex
+- O tamanho importa. O DeepSeek-R1 completo tem 671 bilhões de parâmetros e seu download no Ollama é de 404 GB; a ficha do V4-Pro lista 1,6 trilhão de parâmetros. Ambos exigem hardware de data center. As tags pequenas do Ollama são outros modelos: segundo a biblioteca do Ollama (consultada em 22 de de
+- Resta uma pergunta em aberto para o DeepSeek local: os dados de treinamento. Até onde conseguimos verificar, o DeepSeek não publicou uma descrição completa dos dados usados para treinar esses modelos. Em ambientes de alta garantia (saúde, jurídico, governo), isso pode ser relevante mesmo em implanta
+- Esta página traz informações gerais baseadas em fontes públicas (por exemplo, a [política de privacidade do DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versão de 10 de fevereiro de 2026, e as publicações de autoridades citadas aqui, consultadas em 22 de dezembro 
+- Dados na China segundo a política; sem adequação
+- Obter aval do DPO ou jurídico antes
+- DeepSeek local (pesos abertos)
+- Sem transferência ao DeepSeek; licença na ficha
+- Aceitável; dados de treino não totalmente públicos
+- Sem transferência à Alibaba; licença na ficha
+- Adequado para uso com dados sensíveis
+- Provedor dos EUA; região UE reduz, não elimina
+- DPA e base de transferência; preferir região UE
+- Quais formas de usar o DeepSeek enviam dados à China?
+- O site, o app e a API do DeepSeek são serviços hospedados operados pelo DeepSeek, e sua [política de privacidade](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) afirma que armazena dados pessoais na República Popular da China. Para fins de planejamento, a PromptQuorum trata os
+- As CCT são um instrumento de transferência do artigo 46 do RGPD. A política do DeepSeek diz apenas que usará salvaguardas adequadas quando necessário; não encontramos oferta publicada de CCT nem de contrato de operador para clientes da UE (consultado em 22 de dezembro de 2026), então peça por escrit
+- Não. DeepSeek-R1 é o modelo de pesos abertos publicado no Hugging Face sob licença MIT. A API do DeepSeek ([api.deepseek.com](https://api.deepseek.com)) é um serviço de nuvem distinto, com servidores na China. O risco de transferência do RGPD se aplica à API, não aos pesos. Executar o R1 localmente 
+- O que a política de privacidade do DeepSeek diz para usuários da UE?
+- A [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última atualização em 10 de fevereiro de 2026) nomeia a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como controladora, afirma que os dados pessoais são armazenados na República Popular da China e que os dados
+- As autoridades da UE agiram contra o DeepSeek, e ele é proibido?
+- A Garante italiana determinou em 30 de janeiro de 2025, com efeito imediato, uma limitação do tratamento de dados de usuários italianos pelo DeepSeek, citando entre outros pontos a ausência de representante na UE e o armazenamento dos dados na China ([decisão, em italiano](https://www.garanteprivacy
+- Autoridades fora da UE agiram contra o DeepSeek?
+- Sim. A Comissão de Proteção de Informações Pessoais do Japão publicou em 3 de fevereiro de 2025 (atualizado em 5 de março de 2025) um aviso afirmando que os dados obtidos pelo DeepSeek, incluindo informações pessoais, são armazenados em servidores na China e que a legislação chinesa se aplica a eles
+- Quais obrigações do RGPD continuam se eu executar o DeepSeek localmente?
+- Executar os pesos no seu próprio hardware elimina a transferência ao DeepSeek, não as suas demais obrigações. Se um provedor de hospedagem ou de aluguel de GPU executa o modelo por você, esse provedor é operador e o artigo 28 do RGPD exige um contrato com ele. Pode ser necessária uma avaliação de im
+- Na avaliação da PromptQuorum, o menor risco de transferência vem de qualquer modelo de pesos abertos executado localmente, sem chamadas a APIs externas (pesos de Qwen, Llama ou DeepSeek). A transparência sobre dados de treinamento varia conforme o modelo, então compare as fichas. Consulte a <a href=
+- ¿DeepSeek es segura? RGPD, API y pesos locales 2026
+- ¿Es segura DeepSeek bajo el RGPD? La API guarda datos en China sin adecuación; Italia y Berlín actuaron. Los pesos locales evitan la transferencia.
+- **Según la valoración de PromptQuorum, la API de DeepSeek figura entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, almacena datos en China, y la UE no tiene decisión de adecuación para China.** Los pesos abiertos en local no envían prompts a DeepSeek.
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, el V3 original y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- Según su política de privacidad (versión del 10 de febrero de 2026), los servicios de DeepSeek almacenan datos personales en China; la UE no tiene decisión de adecuación para China, por lo que las llamadas a la API son transferencias a un tercer país
+- Las CCT son un instrumento de transferencia posible, pero una evaluación de impacto de la transferencia (EIT) para China es difícil de superar con datos sensibles; la comisionada de Berlín afirmó en 2025 que DeepSeek no demostró de forma convincente una protección equivalente
+- Los modelos de pesos abiertos de DeepSeek ejecutados en tu hardware son distintos de la app y la API alojadas: los pesos de R1 y V4 son MIT, y los del V3 original y de Coder V2 usan la DeepSeek Model License
+- PromptQuorum recomienda no enviar datos personales a la API de DeepSeek hasta que tu delegado de protección de datos o un abogado lo apruebe; los pesos locales o una opción alojada en la UE son las vías de menor riesgo
+- En la API de DeepSeek se acumulan tres factores. Primero: según la política de privacidad de DeepSeek (versión del 10 de febrero de 2026), la operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. recopila, trata y almacena datos personales en la República Popular China, de modo que cada llam
+- Las Cláusulas Contractuales Tipo (CCT) son un instrumento de transferencia del artículo 46 del RGPD. Tras Schrems II, el exportador debe además evaluar, en una evaluación de impacto de la transferencia (EIT), si el derecho del país de destino permite que las cláusulas protejan realmente los datos. L
+- Esto se aplica a cualquier dato personal en los prompts: registros de RR. HH., información de clientes, notas médicas, correspondencia legal. Si tus prompts contienen estos datos, enviarlos a la API de DeepSeek crea una exposición regulatoria que las CCT por sí solas pueden no resolver. Los prompts 
+- Lo que han publicado las autoridades: la Comisionada de Protección de Datos de Berlín declaró el 27 de junio de 2025 que DeepSeek no había demostrado de forma convincente que los datos de usuarios alemanes en China estén protegidos a un nivel equivalente al de la UE ([nota de prensa, en alemán](http
+- Según su política de privacidad, DeepSeek almacena datos personales en China y la UE no tiene decisión de adecuación para China; por eso, en la valoración de PromptQuorum, la API de DeepSeek figura entre los mayores riesgos de RGPD al usar LLMs.
+- Enviar datos personales a la API de DeepSeek es enviarlos a China, y la ley china puede obligar a las empresas a cooperar con el Estado. Un contrato puede no resistirlo, así que una organización de la UE debe evaluar el riesgo por sí misma antes de usar la API.
+- <strong>Los modelos de pesos abiertos de DeepSeek son un producto distinto de su sitio web, su app y su API alojados. Los pesos de R1 y V4 se publican bajo licencia MIT; los de V3 (versión original) y Coder V2 usan la DeepSeek Model License (algunas versiones de V3 son MIT; comprueba la ficha de cad
+- El tamaño importa. DeepSeek-R1 completo tiene 671 000 millones de parámetros y su descarga en Ollama es de 404 GB; la ficha de V4-Pro indica 1,6 billones de parámetros. Ambos requieren hardware de centro de datos. Las etiquetas pequeñas de Ollama son otros modelos: según la biblioteca de Ollama (con
+- Queda una pregunta abierta para DeepSeek local: los datos de entrenamiento. Hasta donde hemos podido comprobar, DeepSeek no ha publicado una descripción completa de los datos usados para entrenar estos modelos. En entornos de alta garantía (sanidad, legal, administración pública) esto puede ser rele
+- Esta página ofrece información general basada en fuentes públicas (por ejemplo, la [política de privacidad de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versión del 10 de febrero de 2026, y las publicaciones de autoridades enlazadas aquí, consultadas el 22 de di
+- Según su política, datos en China; sin adecuación
+- Pedir antes visto bueno del DPD o legal
+- DeepSeek local (pesos abiertos)
+- Sin transferencia a DeepSeek; licencia en la ficha
+- Aceptable; datos de entrenamiento no publicados
+- Sin transferencia a Alibaba; licencia en la ficha
+- Apto para uso con datos sensibles
+- Proveedor de EE. UU.; región UE reduce, no elimina
+- DPA y base de transferencia; preferir región UE
+- ¿Qué formas de usar DeepSeek envían datos a China?
+- El sitio web, la app y la API de DeepSeek son servicios alojados que opera DeepSeek, y su [política de privacidad](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indica que almacena datos personales en la República Popular China. A efectos de planificación, PromptQuorum trata 
+- Las CCT son un instrumento de transferencia del artículo 46 del RGPD. La política de DeepSeek solo dice que usará garantías adecuadas cuando sea necesario; no hemos encontrado una oferta publicada de CCT ni de contrato de encargado del tratamiento para clientes de la UE (consultado el 22 de diciembr
+- No. DeepSeek-R1 es el modelo de pesos abiertos publicado en Hugging Face bajo licencia MIT. La API de DeepSeek ([api.deepseek.com](https://api.deepseek.com)) es un servicio en la nube distinto con servidores en China. El riesgo de transferencia del RGPD se aplica a la API, no a los pesos. Ejecutar R
+- ¿Qué dice la política de privacidad de DeepSeek para usuarios de la UE?
+- La [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última actualización el 10 de febrero de 2026) nombra a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como responsable del tratamiento, indica que los datos personales se almacenan en la República Popular Chin
+- ¿Han actuado las autoridades de la UE contra DeepSeek y está prohibida?
+- La Garante italiana ordenó el 30 de enero de 2025, con efecto inmediato, una limitación del tratamiento de los datos de usuarios italianos por DeepSeek, citando entre otros puntos la falta de representante en la UE y el almacenamiento de los datos en China ([resolución, en italiano](https://www.gara
+- ¿Han actuado autoridades fuera de la UE contra DeepSeek?
+- Sí. La Comisión japonesa de Protección de la Información Personal publicó el 3 de febrero de 2025 (actualizado el 5 de marzo de 2025) un aviso en el que indica que los datos obtenidos por DeepSeek, incluida información personal, se almacenan en servidores en China y que se les aplica la legislación 
+- ¿Qué obligaciones del RGPD siguen si ejecuto DeepSeek en local?
+- Ejecutar los pesos en tu propio hardware elimina la transferencia a DeepSeek, no tus demás obligaciones. Si un proveedor de alojamiento o de alquiler de GPU ejecuta el modelo por ti, ese proveedor es encargado del tratamiento y el artículo 28 del RGPD exige un contrato con él. Puede hacer falta una 
+- Según la valoración de PromptQuorum, el menor riesgo de transferencia procede de cualquier modelo de pesos abiertos ejecutado en local sin llamadas a API externas (pesos de Qwen, Llama o DeepSeek). La transparencia sobre los datos de entrenamiento varía según el modelo, así que compara las fichas. C
+- هل DeepSeek متوافق مع GDPR؟ الواجهة البرمجية ترسل البيانات إلى الصين دون قرار كفاية أوروبي، وتدخلت إيطاليا وبرلين. الأوزان المحلية تتجنب النقل.
+- **بحسب تقييم PromptQuorum تُعد واجهة DeepSeek البرمجية من أعلى الخيارات خطورة على البيانات الخاضعة لـ GDPR: فبحسب سياسة الخصوصية تُخزّن DeepSeek البيانات الشخصية في الصين، ولا يوجد قرار كفاية أوروبي للصين.** والنماذج مفتوحة الأوزان المشغّلة محلياً لا ترسل مطالبات إلى DeepSeek.
+- تصنّف PromptQuorum واجهة DeepSeek البرمجية ضمن أعلى الخيارات خطورة على البيانات الخاضعة لـ GDPR: فبحسب سياسة الخصوصية تُخزّن DeepSeek البيانات في الصين، ولا يوجد قرار كفاية أوروبي للصين. أما نماذج DeepSeek مفتوحة الأوزان المشغّلة محلياً فلا ترسل أي مطالبات إلى DeepSeek، وخطر النقل فيها مختلف وأقل بك
+- واجهة DeepSeek البرمجية: بحسب سياستها (10 فبراير 2026) تُخزَّن البيانات في الصين، ولا قرار كفاية أوروبي للصين
+- قيّدت هيئة Garante الإيطالية المعالجة في 30 يناير 2025، وأبلغت مفوضة برلين عن التطبيق في 27 يونيو 2025، ورفضت Apple وGoogle الحظر بحسب تقريرها لعام 2025
+- الأوزان المحلية: R1 وV4 بترخيص MIT، وV3 الأصلي وCoder V2 لهما ترخيص خاص؛ ولا مطالبات تُرسل إلى DeepSeek
+- بحسب سياسة الخصوصية (نسخة 10 فبراير 2026) تُخزّن خدمات DeepSeek البيانات الشخصية في الصين؛ ولا يوجد قرار كفاية أوروبي للصين، ولذلك تُعد استدعاءات الواجهة البرمجية نقلاً إلى بلد ثالث
+- البنود التعاقدية القياسية (SCCs) أداة نقل ممكنة، لكن اجتياز تقييم أثر النقل (TIA) للصين صعب مع البيانات الحساسة؛ وصرّحت مفوضة برلين عام 2025 بأن DeepSeek لم تثبت بشكل مقنع توفير حماية معادلة
+- نماذج DeepSeek مفتوحة الأوزان المشغّلة على عتادك تختلف عن التطبيق والواجهة المستضافين: أوزان R1 وV4 بترخيص MIT، بينما تخضع أوزان V3 الأصلية وCoder V2 لترخيص DeepSeek Model License
+- توصي PromptQuorum بعدم إرسال بيانات شخصية إلى واجهة DeepSeek البرمجية قبل موافقة مسؤول حماية البيانات أو محامٍ؛ والأوزان المحلية أو خيار مستضاف في الاتحاد الأوروبي أقل خطورة
+- تتراكم ثلاثة عوامل في واجهة DeepSeek البرمجية. أولاً: بحسب سياسة خصوصية DeepSeek (نسخة 10 فبراير 2026) تجمع الجهة المشغّلة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. البيانات الشخصية وتعالجها وتخزّنها في جمهورية الصين الشعبية، فيكون كل استدعاء API من الاتحاد الأوروبي نقلاً إلى بلد ثالث وفق 
+- البنود التعاقدية القياسية (SCCs) أداة نقل بموجب المادة 46 من GDPR. وبعد حكم Schrems II يجب على المصدِّر أيضاً أن يقيّم في تقييم أثر النقل (TIA) ما إذا كان قانون البلد المقصود يتيح لهذه البنود حماية البيانات فعلياً. وتنص توصيات EDPB رقم 01/2020 (الإصدار 2.0 بتاريخ 18 يونيو 2021) على أنه إذا لم يوجد إ
+- ينطبق هذا على أي بيانات شخصية في المطالبات: سجلات الموارد البشرية، معلومات العملاء، الملاحظات الطبية، المراسلات القانونية. وإذا احتوت مطالباتك على شيء من هذا، فإن إرسالها إلى واجهة DeepSeek البرمجية يُنشئ تعرضاً تنظيمياً قد لا تعالجه SCCs وحدها. أما المطالبات الخالية من البيانات الشخصية، كالنص العام
+- ما نشرته السلطات: صرّحت مفوضة حماية البيانات في برلين في 27 يونيو 2025 بأن DeepSeek لم تثبت بشكل مقنع أن بيانات المستخدمين الألمان في الصين محمية بمستوى معادل لمستوى الاتحاد الأوروبي ([بيان صحفي، بالألمانية](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki
+- بحسب سياسة الخصوصية تُخزّن DeepSeek البيانات الشخصية في الصين، ولا يوجد قرار كفاية أوروبي للصين؛ ولذلك تُعد واجهة DeepSeek البرمجية، وفق تقييم PromptQuorum، من أعلى مخاطر GDPR عند استخدام النماذج اللغوية.
+- إرسال البيانات الشخصية إلى واجهة DeepSeek البرمجية يعني إرسالها إلى الصين، وقد يُلزم القانون الصيني الشركات بالتعاون مع الدولة. وقد لا يصمد العقد أمام ذلك، لذا على المنظمة الأوروبية أن تقيّم الخطر بنفسها قبل استخدام الواجهة.
+- <strong>نماذج DeepSeek مفتوحة الأوزان منتج مستقل عن موقعها وتطبيقها وواجهتها البرمجية المستضافة. تُنشر أوزان R1 وV4 بترخيص MIT؛ أما أوزان V3 الأصلية وCoder V2 فتخضع لترخيص DeepSeek Model License (بعض إصدارات V3 بترخيص MIT؛ راجع بطاقة كل نموذج). وعند تشغيل الأوزان على عتادك الخاص دون اتصال بخوادم Dee
+- الحجم مهم. يضم DeepSeek-R1 الكامل 671 مليار معامل وتبلغ حزمة تنزيله في Ollama نحو 404 GB؛ وتذكر بطاقة V4-Pro 1.6 تريليون معامل. وكلاهما يتطلب عتاد مراكز بيانات. أما وسوم Ollama الصغيرة فنماذج مختلفة: بحسب مكتبة Ollama (اطُّلع عليها في 22 ديسمبر 2026) فإن deepseek-r1:7b نموذج مُقطَّر مبني على Qwen (ت
+- يبقى سؤال مفتوح بشأن DeepSeek المحلي: بيانات التدريب. على حد علمنا لم تنشر DeepSeek وصفاً كاملاً للبيانات المستخدمة في تدريب هذه النماذج. وفي البيئات عالية الضمان (الرعاية الصحية، القانون، الحكومة) قد يكون هذا مهماً حتى في النشر المحلي. وتقدم بطاقات Qwen وLlama معلومات عن بيانات التدريب بدرجات متفاو
+- تقدم هذه الصفحة معلومات عامة مبنية على مصادر عامة (مثل [سياسة الخصوصية الخاصة بـ DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)، نسخة 10 فبراير 2026، ومنشورات هيئات الرقابة المرتبطة هنا، وقد اطُّلع عليها في 22 ديسمبر 2026) ولا تُعد استشارة قانونية. جدول المخاطر تقييم
+- DeepSeek تطبيق / ويب / API
+- التخزين في الصين بحسب السياسة؛ لا قرار كفاية
+- احصل أولاً على موافقة DPO أو القانونية
+- DeepSeek محلي (أوزان مفتوحة)
+- لا نقل إلى DeepSeek؛ الترخيص في البطاقة
+- مقبول؛ بيانات التدريب غير منشورة كاملة
+- لا نقل إلى Alibaba؛ الترخيص في البطاقة
+- مناسب للاستخدام مع البيانات الحساسة
+- مزوّد أمريكي؛ المنطقة الأوروبية تخفف ولا تزيل
+- DPA وأساس نقل؛ تُفضَّل المنطقة الأوروبية
+- أي طرق استخدام DeepSeek ترسل البيانات إلى الصين؟
+- موقع DeepSeek وتطبيقها وواجهتها البرمجية خدمات مستضافة تشغّلها DeepSeek، وتنص [سياسة الخصوصية](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) على أنها تخزّن البيانات الشخصية في جمهورية الصين الشعبية. ولأغراض التخطيط تعامل PromptQuorum الثلاثة كنقل إلى الصين. أما النماذج مفتوحة
+- البنود التعاقدية القياسية أداة نقل بموجب المادة 46 من GDPR. وتكتفي سياسة DeepSeek بالقول إنها ستستخدم ضمانات مناسبة عند الاقتضاء؛ ولم نجد عرضاً منشوراً لـ SCCs أو لاتفاقية معالجة بيانات للعملاء الأوروبيين (اطُّلع عليه في 22 ديسمبر 2026)، فاسأل DeepSeek كتابةً قبل الاعتماد على ذلك. وتحتاج أيضاً إلى ت
+- لا. DeepSeek-R1 هو النموذج مفتوح الأوزان المنشور على Hugging Face بترخيص MIT. أما واجهة DeepSeek البرمجية ([api.deepseek.com](https://api.deepseek.com)) فخدمة سحابية منفصلة بخوادم في الصين. ينطبق خطر النقل وفق GDPR على الواجهة لا على الأوزان. وتشغيل R1 محلياً عبر Ollama لا يرسل مطالباتك إلى أي جهة. 
+- ماذا تقول سياسة خصوصية DeepSeek للمستخدمين في الاتحاد الأوروبي؟
+- تسمّي [السياسة](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (آخر تحديث 10 فبراير 2026) الشركة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. بوصفها المتحكم في البيانات، وتنص على تخزين البيانات الشخصية في جمهورية الصين الشعبية، وعلى إمكان استخدام البيانات لتدريب نماذجها
+- هل اتخذت هيئات حماية البيانات في الاتحاد الأوروبي إجراءات ضد DeepSeek، وهل هي محظورة؟
+- أمرت هيئة Garante الإيطالية في 30 يناير 2025، بأثر فوري، بتقييد معالجة DeepSeek لبيانات المستخدمين الإيطاليين، مشيرةً من بين أمور أخرى إلى غياب ممثل في الاتحاد الأوروبي وتخزين البيانات في الصين ([القرار، بالإيطالية](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). ولم نع
+- هل اتخذت سلطات خارج الاتحاد الأوروبي إجراءات بشأن DeepSeek؟
+- نعم. نشرت لجنة حماية المعلومات الشخصية اليابانية في 3 فبراير 2025 (حُدّثت في 5 مارس 2025) إشعاراً يفيد بأن البيانات التي تحصل عليها DeepSeek، بما فيها المعلومات الشخصية، تُخزَّن على خوادم في الصين وأن القانون الصيني ينطبق عليها ([الإشعار، باليابانية](https://www.ppc.go.jp/news/careful_information/25
+- ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
+- تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
+- أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- DeepSeek GDPR 안전성: API vs 로컬 2026
+- DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
+- **PromptQuorum의 평가에서 DeepSeek API는 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나입니다. 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하며, 중국에 대한 EU 적정성 결정이 없습니다.** 로컬 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않습니다.
+- PromptQuorum은 DeepSeek API를 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나로 평가합니다. DeepSeek의 개인정보 처리방침에 따르면 데이터가 중국에 저장되고, 중국에 대한 EU 적정성 결정이 없습니다. 로컬에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않으며 이전 위험이 분명히 다르고 훨씬 낮습니다.
+- DeepSeek API: 처리방침(2026년 2월 10일판)에 따르면 데이터는 중국에 저장, 중국에 대한 EU 적정성 결정 없음
+- 이탈리아 Garante는 2025년 1월 30일 처리를 제한했고, 베를린 책임자는 2025년 6월 27일 앱을 신고했으며, 2025년 연례 보고서에 따르면 Apple과 Google은 차단을 거부
+- 로컬 가중치: R1과 V4는 MIT, 초기 V3와 Coder V2는 별도 라이선스, 프롬프트는 DeepSeek로 전송되지 않음
+- 개인정보 처리방침(2026년 2월 10일판)에 따르면 DeepSeek 서비스는 개인정보를 중국에 저장합니다. 중국에 대한 EU 적정성 결정이 없으므로 API 호출은 제3국 이전에 해당합니다
+- SCCs는 이전 수단의 하나이지만, 중국에 대한 TIA는 민감 데이터의 경우 통과하기 어렵습니다. 베를린 데이터 보호 책임자는 2025년에 DeepSeek가 동등한 보호 수준을 설득력 있게 입증하지 못했다고 밝혔습니다
+- 자체 하드웨어에서 실행하는 DeepSeek 오픈 가중치 모델은 호스팅형 앱·API와 다릅니다. R1과 V4 가중치는 MIT이고, 초기 V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다
+- PromptQuorum은 데이터 보호 책임자나 변호사의 승인 전에는 개인정보를 DeepSeek API로 보내지 않을 것을 권장합니다. 로컬 가중치나 EU 호스팅 옵션이 더 낮은 위험의 경로입니다
+- DeepSeek API에는 세 가지 요인이 겹칩니다. 첫째: DeepSeek의 개인정보 처리방침(2026년 2월 10일판)에 따르면 운영 법인 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.는 개인정보를 중화인민공화국 내에서 수집·처리·저장하므로, EU에서 보내는 모든 API 호출은 GDPR 제5장(제44조 이하)의 제3국 이전이 됩니다. 둘째: 중국에는 EU 적정성 결정이 없습니다(EU-미국 데이터 프라이버시 프레임워크가 있는 미국과 다름). 셋째: 중국 법률은 PIPL 외에도 특히 국
+- 표준 계약 조항(SCCs)은 GDPR 제46조에 따른 이전 수단의 하나입니다. Schrems II 이후 수출자는 이전 영향 평가(TIA)에서 대상 국가의 법이 조항에 의한 데이터 보호를 실제로 가능하게 하는지도 평가해야 합니다. EDPB 권고 01/2020(2021년 6월 18일, 버전 2.0)은 본질적으로 동등한 보호 수준을 보장할 수 있는 보완 조치가 없다면 이전을 피하거나 중단하거나 종료해야 한다고 밝히고 있습니다. 중국에 대한 TIA가 민감 데이터에서 통과될 수 있는지는 의문입니다. 중국의 공개 의무가 계약상 보호와 충돌할 
+- 이는 프롬프트에 포함된 모든 개인정보에 적용됩니다: HR 기록, 고객 정보, 의료 메모, 법적 서신. 프롬프트에 이러한 데이터가 포함되어 있다면 DeepSeek API로 보내는 것은 SCCs만으로는 해결되지 않을 수 있는 규제 노출을 만듭니다. 공개 텍스트처럼 개인정보가 없는 프롬프트는 GDPR 문제가 더 작습니다.
+- 당국이 공개한 내용: 베를린 데이터 보호 책임자는 2025년 6월 27일 DeepSeek가 독일 이용자의 데이터가 중국에서 EU와 동등한 수준으로 보호된다는 점을 설득력 있게 입증하지 못했다고 밝혔습니다([보도자료, 독일어](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)). 이탈리
+- 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하고 중국에 대한 EU 적정성 결정이 없으므로, PromptQuorum의 평가에서 DeepSeek API는 LLM 사용 시 GDPR 위험이 가장 높은 축에 속합니다.
+- 개인정보를 DeepSeek API로 보내는 것은 중국으로 보내는 것이며, 중국 법은 기업에 국가와의 협력을 의무화할 수 있습니다. 계약이 이를 견디지 못할 수 있으므로 EU 조직은 API를 쓰기 전에 위험을 직접 평가해야 합니다.
+- <strong>DeepSeek 오픈 가중치 모델은 호스팅형 웹사이트·앱·API와 별개의 제품입니다. R1과 V4 가중치는 MIT 라이선스로 배포되고, 초기 V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다(일부 V3 릴리스는 MIT이므로 각 모델 카드를 확인하십시오). DeepSeek 서버에 연결하지 않고 자체 하드웨어에서 실행하면 가중치는 프롬프트를 DeepSeek로 보내지 않습니다.</strong> 이로써 DeepSeek로의 제44조 이전 문제를 피할 수 있으며, 이는 Qwen 또는 Llama 
+- 크기가 중요합니다. 전체 DeepSeek-R1은 6,710억 개 파라미터이며 Ollama 다운로드는 404 GB입니다. V4-Pro 모델 카드는 1.6조 개 파라미터를 명시합니다. 둘 다 데이터센터급 하드웨어가 필요합니다. 작은 Ollama 태그는 다른 모델입니다. Ollama 라이브러리(2026년 12월 22일 확인)에 따르면 deepseek-r1:7b는 Qwen 기반 증류 모델(다운로드 4.7 GB), deepseek-r1:8b는 Qwen3 기반 증류 모델(5.2 GB), deepseek-r1:70b는 Llama 기반 증류 모델
+- 로컬 DeepSeek에 남는 질문은 학습 데이터입니다. 확인한 범위에서 DeepSeek는 이 모델들의 학습에 사용된 데이터를 전부 설명한 문서를 공개하지 않았습니다. 의료, 법률, 공공 부문 같은 고보증 환경에서는 로컬 배포에서도 이 점이 관련될 수 있습니다. Qwen과 Llama의 모델 카드는 학습 데이터에 대해 상세한 정도가 다른 정보를 제공하므로, 사례에 맞게 모델 카드를 비교하십시오.
+- 이 페이지는 공개된 자료(예: [DeepSeek 개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(2026년 2월 10일판)과 여기에 링크한 감독 당국 공개 자료, 2026년 12월 22일 확인)에 기반한 일반 정보이며 법률 자문이 아닙니다. 위험 표는 PromptQuorum의 편집상 평가이며 데이터 보호 당국의 순위가 아닙니다. 당국에 관한 서술은 표시한 날짜에 공개된 내용을 설명하며, 이후 결정이 있을 수 있습니다. 구체적인 사례는 데
+- DeepSeek로 이전 없음, 라이선스는 카드 참조
+- Alibaba로 이전 없음, 라이선스는 카드 참조
+- 미국 업체, EU 지역은 위험을 줄일 뿐 제거 못함
+- DeepSeek의 어떤 이용 방식이 데이터를 중국으로 보냅니까?
+- DeepSeek의 웹사이트, 앱, API는 DeepSeek가 운영하는 호스팅형 서비스이며, [개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)은 개인정보가 중화인민공화국에 저장된다고 밝히고 있습니다. 계획 목적상 PromptQuorum은 세 가지를 모두 중국으로의 이전으로 취급합니다. 다운로드해 자체 하드웨어에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않습니다. DeepSeek 모델을 제공하는 제3자 호스트는 별도
+- SCCs는 GDPR 제46조에 따른 이전 수단의 하나입니다. DeepSeek의 처리방침은 필요한 경우 적절한 보호조치를 사용한다고만 밝히며, EU 고객을 위한 SCCs나 데이터 처리 계약의 공개된 제공은 찾지 못했습니다(2026년 12월 22일 확인). 의존하기 전에 DeepSeek에 서면으로 문의하십시오. 중국의 공개 의무를 따져 보는 이전 영향 평가도 필요합니다. EDPB 권고 01/2020에 따르면 본질적으로 동등한 보호 수준을 보장할 보완 조치가 없다면 이전은 피하거나 중단하거나 종료해야 합니다. 개인정보가 아닌 데이터(코드
+- 아닙니다. DeepSeek R1은 MIT 라이선스로 Hugging Face에 배포된 오픈 가중치 모델입니다. DeepSeek API([api.deepseek.com](https://api.deepseek.com))는 중국에 서버를 둔 별도의 클라우드 서비스입니다. GDPR 이전 위험은 API에 적용되며 가중치에는 해당되지 않습니다. Ollama로 R1을 로컬에서 실행하면 프롬프트가 어디로도 전송되지 않습니다. 작은 태그는 증류 모델이라는 점에 유의하십시오. <code>ollama run deepseek-r1:7b</code>는 Qw
+- DeepSeek의 개인정보 처리방침은 EU 이용자에 대해 무엇을 말합니까?
+- [처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(최종 업데이트 2026년 2월 10일)은 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.를 개인정보 처리자로 지정하고, 개인정보가 중화인민공화국에 저장되며 데이터가 모델 학습 및 개선에 사용될 수 있고 이용자 권리 중에 거부(opt-out)가 포함되어 있다고 밝힙니다. EEA, 스위스, 영국에 대해서는 법적 근거와 열람·삭제 등의 권리를 제시하고, Pr
+- EU 데이터 보호 당국이 DeepSeek에 조치를 취했습니까? 금지되어 있습니까?
+- 이탈리아 Garante는 2025년 1월 30일 즉시 효력으로 DeepSeek의 이탈리아 이용자 데이터 처리를 제한하도록 명령했으며, 그 사유로 EU 내 대리인 부재와 데이터의 중국 저장 등을 들었습니다([명령, 이탈리아어](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). 2026년 12월 22일 기준으로 Garante의 후속 결정은 찾지 못했습니다. 2025년 6월 27일 베를린 데이터 보호 책임자는 2025년 5월 6일 요청에 DeepSe
+- EU 밖의 당국도 DeepSeek에 조치를 취했습니까?
+- 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하는 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능과 한국어 처리방침을 추가했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www
+- DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
+- 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
+
+## 2026-12-22 (vs origin/main)
+- DeepSeek GDPR compliance: the API stores data in China with no EU adequacy decision, and Italy and Berlin acted. Local weights avoid the transfer.
+- **In PromptQuorum\'s assessment, the DeepSeek API is among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores personal data in China, and the EU has no adequacy decision for China.** Local open-weight models send no prompts to DeepSeek.
+- PromptQuorum rates the DeepSeek API among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores data in China, and the EU has no adequacy decision for China. Local open-weight DeepSeek models send no prompts to DeepSeek and carry a different, much lower transfer
+- DeepSeek API: per its privacy policy (10 Feb 2026), data is stored in China; no EU adequacy decision for China
+- Italy\'s Garante limited processing on 30 Jan 2025; Berlin\'s commissioner reported the app on 27 Jun 2025, and Apple and Google declined to block it, per her 2025 report
+- Local weights: R1 and V4 are MIT, original V3 and Coder V2 have their own licence; no prompts go to DeepSeek
+- Ist DeepSeek DSGVO-sicher?
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, das ursprüngliche V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, le V3 d\'origine et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、当初のV3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，最初的V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, el V3 original y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- According to its privacy policy (version of 10 February 2026), DeepSeek\'s services store personal data in China; the EU has no adequacy decision for China, so API calls are third-country transfers
+- Standard Contractual Clauses are one possible transfer tool, but a Transfer Impact Assessment for China is hard to pass for sensitive data; the Berlin commissioner stated in 2025 that DeepSeek did not convincingly show equivalent protection
+- Open-weight DeepSeek models run on your own hardware are a different case from the hosted app and API: R1 and V4 weights are MIT, while original V3 and Coder V2 weights use the DeepSeek Model License
+- PromptQuorum recommends not sending personal data to the DeepSeek API until your data protection officer or lawyer has approved it; local weights or an EU-hosted option are the lower-risk routes
+- General information from public sources, not legal advice; the risk ratings are PromptQuorum\'s editorial assessment, not a data protection authority\'s. Ask your data protection officer or a qualified lawyer about your case.
+- Three factors compound for the DeepSeek API. First: according to DeepSeek\'s privacy policy (version of 10 February 2026), the operator Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collects, processes and stores personal data in the People\'s Republic of China, so each API call from the EU is
+- Standard Contractual Clauses (SCCs) are one transfer tool under Article 46 GDPR. After Schrems II, the exporter must also assess in a Transfer Impact Assessment (TIA) whether the destination country\'s law lets the clauses protect the data in practice. The EDPB\'s Recommendations 01/2020 (version 2.
+- This applies to any personal data in prompts: HR records, customer information, medical notes, legal correspondence. If prompts contain such data, sending them to the DeepSeek API creates regulatory exposure that SCCs alone may not resolve. Prompts without personal data, such as public text, raise a
+- What regulators have published: the Berlin Data Protection Commissioner stated on 27 June 2025 that DeepSeek had not convincingly shown that German users\' data in China is protected at a level equivalent to the EU\'s ([press release, German](https://www.datenschutz-berlin.de/pressemitteilung/berlin
+- According to its privacy policy, DeepSeek stores personal data in China, and the EU has no adequacy decision for China, so the DeepSeek API is among the highest GDPR risks for LLM use in PromptQuorum\'s assessment.
+- Sending personal data to the DeepSeek API means sending it to China, and Chinese law can require companies to cooperate with the state. A contract may not hold up against that, so an EU organisation has to assess the risk itself before using the API.
+- <strong>DeepSeek\'s open-weight models are a separate product from its hosted website, app and API. The R1 and V4 weights are published under the MIT licence; the original V3 and Coder V2 weights use the DeepSeek Model License (some V3 releases are MIT; check each model card). Run on your own hardwa
+- Size matters. The full DeepSeek-R1 has 671 billion parameters and its Ollama download is 404 GB; the V4-Pro model card lists 1.6 trillion parameters. Both need data-centre hardware. The small Ollama tags are different models: according to the Ollama library page (retrieved 22 December 2026), deepsee
+- One open question remains for local DeepSeek: training data. PromptQuorum found no full description from DeepSeek of the data used to train these models. For high-assurance environments (healthcare, legal, government) that may matter even for a local deployment. Qwen and Llama model cards give some 
+- This page is general information based on publicly documented sources (such as the [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version of 10 February 2026, and the regulator publications linked here, consulted on 22 December 2026), not legal advic
+- Data stored in China per policy; no adequacy decision
+- Needs DPO or legal sign-off first
+- DeepSeek local (open weights)
+- No transfer to DeepSeek; licence per model card
+- Acceptable; training data not fully published
+- No transfer to Alibaba; licence per model card
+- Suitable for data-sensitive use
+- US provider; EU region lowers, not removes, risk
+- DPA, transfer basis; EU region where offered
+- Which ways of using DeepSeek send data to China?
+- DeepSeek\'s website, app and API are hosted services run by DeepSeek, and its [privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) states that it stores personal data in the People\'s Republic of China. For planning purposes, PromptQuorum treats all three as transfe
+- Can I use the DeepSeek API with Standard Contractual Clauses for GDPR?
+- SCCs are one transfer tool under Article 46 GDPR. The DeepSeek privacy policy only says it will use appropriate safeguards where required; PromptQuorum found no published SCC or data processing agreement offer for EU customers (searched 22 December 2026), so ask DeepSeek in writing before relying on
+- No. DeepSeek-R1 is the open-weight model on Hugging Face under the MIT licence. The DeepSeek API ([api.deepseek.com](https://api.deepseek.com)) is a separate cloud service with servers in China. The GDPR transfer risk applies to the API, not to the weights. Running R1 locally with Ollama sends your 
+- What does DeepSeek\'s privacy policy say for EU users?
+- The [policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (last update 10 February 2026) names Hangzhou DeepSeek Artificial Intelligence Co., Ltd. as the data controller, states that personal data is stored in the People\'s Republic of China, and says data may be used to tra
+- Have EU data protection authorities acted against DeepSeek, and is it banned?
+- Italy\'s Garante ordered a limitation of processing of Italian users\' data by DeepSeek on 30 January 2025, with immediate effect, citing among other points the missing EU representative and the storage of data in China ([order, Italian](https://www.garanteprivacy.it/home/docweb/-/docweb-display/doc
+- Have authorities outside the EU acted on DeepSeek?
+- Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
+- What GDPR steps still apply if I run DeepSeek locally?
+- Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
+- DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
+- **Nach Einschätzung von PromptQuorum gehört die DeepSeek-API zu den riskantesten Optionen für DSGVO-regulierte Daten: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss.** Lokale Open-Weight-Modelle senden keine Prompts an DeepSeek.
+- PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
+- DeepSeek-API: Laut Datenschutzerklärung (10.02.2026) liegen Daten in China; kein EU-Angemessenheitsbeschluss für China
+- Die italienische Garante beschränkte die Verarbeitung am 30.01.2025; die Berliner Beauftragte meldete die App am 27.06.2025, Apple und Google lehnten laut ihrem Jahresbericht 2025 eine Sperrung ab
+- Lokale Gewichte: R1 und V4 sind MIT, das ursprüngliche V3 und Coder V2 haben eine eigene Lizenz; keine Prompts an DeepSeek
+- Laut Datenschutzerklärung (Stand 10. Februar 2026) speichern die DeepSeek-Dienste personenbezogene Daten in China; für China gibt es keinen EU-Angemessenheitsbeschluss, API-Aufrufe sind daher Drittlandübermittlungen
+- Standardvertragsklauseln sind ein mögliches Übermittlungsinstrument, doch eine Transferfolgenabschätzung für China ist bei sensiblen Daten schwer zu bestehen; die Berliner Beauftragte erklärte 2025, DeepSeek habe ein gleichwertiges Schutzniveau nicht überzeugend nachgewiesen
+- Open-Weight-Modelle von DeepSeek auf eigener Hardware sind etwas anderes als die gehostete App und API: R1- und V4-Gewichte stehen unter MIT, die ursprünglichen V3- und Coder-V2-Gewichte unter der DeepSeek Model License
+- PromptQuorum empfiehlt, personenbezogene Daten erst nach Freigabe durch Ihre Datenschutzbeauftragte bzw. Ihren Datenschutzbeauftragten oder Ihre Rechtsberatung an die DeepSeek-API zu senden; lokale Gewichte oder eine EU-gehostete Option sind die risikoärmeren Wege
+- Allgemeine Informationen aus öffentlichen Quellen, keine Rechtsberatung; die Risikobewertungen sind eine redaktionelle Einschätzung von PromptQuorum, nicht die einer Datenschutzbehörde. Lassen Sie Ihren Fall von Ihrer bzw. Ihrem Datenschutzbeauftragten oder einer Rechtsanwältin bzw. einem Rechtsanwa
+- Drei Faktoren wirken bei der DeepSeek-API zusammen. Erstens: Laut Datenschutzerklärung von DeepSeek (Stand 10. Februar 2026) erhebt, verarbeitet und speichert die Betreiberin Hangzhou DeepSeek Artificial Intelligence Co., Ltd. personenbezogene Daten in der Volksrepublik China, sodass jeder API-Aufru
+- Standardvertragsklauseln (SCC) sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Nach Schrems II muss der Exporteur zusätzlich in einer Transferfolgenabschätzung (TFA) prüfen, ob das Recht des Ziellands den Schutz der Daten durch die Klauseln in der Praxis zulässt. Die EDSA-Empfehlungen 01/2020 (
+- Das gilt für alle personenbezogenen Daten in Prompts: Personalakten, Kundendaten, medizinische Notizen, Rechtskorrespondenz. Enthalten Prompts solche Daten, entsteht beim Senden an die DeepSeek-API ein regulatorisches Risiko, das SCC allein möglicherweise nicht beseitigen. Prompts ohne Personenbezug
+- Was Aufsichtsbehörden veröffentlicht haben: Die Berliner Beauftragte für Datenschutz erklärte am 27. Juni 2025, DeepSeek habe nicht überzeugend nachweisen können, dass Daten deutscher Nutzer:innen in China auf einem der EU gleichwertigen Niveau geschützt sind ([Pressemitteilung](https://www.datensch
+- Laut Datenschutzerklärung speichert DeepSeek personenbezogene Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss; die DeepSeek-API gehört daher nach Einschätzung von PromptQuorum zu den größten DSGVO-Risiken bei der LLM-Nutzung.
+- Wer personenbezogene Daten an die DeepSeek-API sendet, sendet sie nach China, und chinesisches Recht kann Unternehmen zur Zusammenarbeit mit dem Staat verpflichten. Ein Vertrag hält dem möglicherweise nicht stand, deshalb muss eine EU-Organisation das Risiko vor der Nutzung selbst bewerten.
+- <strong>Die Open-Weight-Modelle von DeepSeek sind ein eigenes Produkt neben der gehosteten Website, App und API. Die R1- und V4-Gewichte stehen unter der MIT-Lizenz; die ursprünglichen V3- und Coder-V2-Gewichte unter der DeepSeek Model License (einige V3-Versionen sind MIT; Modellkarte prüfen). Auf 
+- Die Größe ist entscheidend. Das vollständige DeepSeek-R1 hat 671 Milliarden Parameter, der Ollama-Download beträgt 404 GB; die Modellkarte von V4-Pro nennt 1,6 Billionen Parameter. Beides erfordert Rechenzentrums-Hardware. Die kleinen Ollama-Tags sind andere Modelle: Laut der Ollama-Bibliothek (gepr
+- Eine offene Frage bleibt bei lokalem DeepSeek: die Trainingsdaten. PromptQuorum fand keine von DeepSeek veröffentlichte vollständige Beschreibung der Trainingsdaten. In hochsicheren Umgebungen (Gesundheitswesen, Recht, Behörden) kann das auch bei lokalem Betrieb relevant sein. Die Modellkarten von Q
+- Diese Seite bietet allgemeine Informationen auf Grundlage öffentlich dokumentierter Quellen (z. B. der [Datenschutzerklärung von DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), Stand 10. Februar 2026, und der hier verlinkten Veröffentlichungen von Aufsichtsbehörden, 
+- Laut Erklärung in China gespeichert; keine Angemessenheit
+- Erst DSB- oder Rechtsfreigabe einholen
+- DeepSeek lokal (Open Weights)
+- Kein Transfer an DeepSeek; Lizenz laut Modellkarte
+- Akzeptabel; Trainingsdaten nicht vollständig veröffentlicht
+- Kein Transfer an Alibaba; Lizenz laut Modellkarte
+- Für datensensible Nutzung geeignet
+- US-Anbieter; EU-Region senkt, beseitigt Risiko nicht
+- AVV, Transfergrundlage; EU-Region, wo angeboten
+- Welche Arten der DeepSeek-Nutzung senden Daten nach China?
+- Website, App und API von DeepSeek sind gehostete Dienste von DeepSeek, und die [Datenschutzerklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden. Zu Planungszwecken behandelt PromptQuorum all
+- SCC sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Die Datenschutzerklärung von DeepSeek sagt nur, dass bei Bedarf geeignete Garantien genutzt werden; PromptQuorum fand kein veröffentlichtes SCC- oder Auftragsverarbeitungs-Angebot für EU-Kunden (Suche am 22. Dezember 2026). Fragen Sie DeepSeek
+- Nein. DeepSeek-R1 ist das Open-Weight-Modell auf Hugging Face unter MIT-Lizenz. Die DeepSeek-API ([api.deepseek.com](https://api.deepseek.com)) ist ein separater Cloud-Dienst mit Servern in China. Das DSGVO-Transferrisiko betrifft die API, nicht die Gewichte. Wird R1 lokal mit Ollama ausgeführt, geh
+- Was steht in der Datenschutzerklärung von DeepSeek für EU-Nutzer?
+- Die [Erklärung](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (letzte Aktualisierung 10. Februar 2026) nennt Hangzhou DeepSeek Artificial Intelligence Co., Ltd. als Verantwortliche, besagt, dass personenbezogene Daten in der Volksrepublik China gespeichert werden, und dass Da
+- Sind EU-Datenschutzbehörden gegen DeepSeek vorgegangen, und ist DeepSeek verboten?
+- Die italienische Garante ordnete am 30. Januar 2025 mit sofortiger Wirkung eine Beschränkung der Verarbeitung der Daten italienischer Nutzer durch DeepSeek an und nannte unter anderem den fehlenden EU-Vertreter und die Speicherung der Daten in China ([Anordnung, italienisch](https://www.garantepriva
+- Haben Behörden außerhalb der EU gegen DeepSeek gehandelt?
+- Ja. Die japanische Datenschutzbehörde (Personal Information Protection Commission) veröffentlichte am 3. Februar 2025 (aktualisiert am 5. März 2025) einen Hinweis, wonach von DeepSeek erhobene Daten einschließlich personenbezogener Informationen auf Servern in China gespeichert werden und chinesisch
+- Welche DSGVO-Pflichten bleiben, wenn ich DeepSeek lokal betreibe?
+- Der Betrieb der Gewichte auf eigener Hardware beseitigt die Übermittlung an DeepSeek, nicht Ihre übrigen Pflichten. Betreibt ein Hosting- oder GPU-Miet-Anbieter das Modell für Sie, ist er Auftragsverarbeiter, und Art. 28 DSGVO verlangt einen Vertrag mit ihm. Eine Datenschutz-Folgenabschätzung kann n
+- Nach Einschätzung von PromptQuorum entsteht das geringste Transferrisiko bei jedem lokal betriebenen Open-Weight-Modell ohne externe API-Aufrufe (Qwen, Llama oder DeepSeek-Gewichte). Die Transparenz bei Trainingsdaten unterscheidet sich je Modell; vergleichen Sie die Modellkarten. Ein strukturiertes
+- DeepSeek est-il conforme au RGPD ? API vs local 2026
+- DeepSeek en entreprise et RGPD : l\'API stocke les données en Chine, sans adéquation ; l\'Italie et Berlin sont intervenues. Le local évite le transfert.
+- **Selon l\'évaluation de PromptQuorum, l\'API DeepSeek figure parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, sans décision d\'adéquation de l\'UE.** Les modèles open-weight en local n\'envoient aucun prompt à DeepSeek
+- PromptQuorum classe l\'API DeepSeek parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine. Les poids open-weight en local n\'envoient aucun prompt à DeepSeek.
+- API DeepSeek : selon sa politique (10 févr. 2026), données stockées en Chine ; pas de décision d\'adéquation UE pour la Chine
+- Le Garante italien a limité le traitement le 30 janv. 2025 ; la commissaire de Berlin a signalé l\'application le 27 juin 2025, Apple et Google ont refusé de la bloquer selon son rapport 2025
+- Poids locaux : R1 et V4 sont sous MIT, le V3 d\'origine et Coder V2 ont leur propre licence ; aucun prompt envoyé à DeepSeek
+- Selon sa politique de confidentialité (version du 10 février 2026), les services DeepSeek stockent les données personnelles en Chine ; l\'UE n\'a pas de décision d\'adéquation pour la Chine, donc les appels API sont des transferts vers un pays tiers
+- Les CCT sont un instrument de transfert possible, mais une évaluation d\'impact du transfert (EIT) pour la Chine est difficile à valider pour les données sensibles ; la commissaire de Berlin a indiqué en 2025 que DeepSeek n\'avait pas démontré de façon convaincante une protection équivalente
+- Les modèles open-weight DeepSeek exécutés sur votre matériel diffèrent de l\'application et de l\'API hébergées : les poids R1 et V4 sont sous licence MIT, ceux du V3 d\'origine et de Coder V2 sous la DeepSeek Model License
+- PromptQuorum recommande de ne pas envoyer de données personnelles à l\'API DeepSeek avant validation par votre délégué à la protection des données ou un juriste ; les poids locaux ou une option hébergée dans l\'UE sont les voies à moindre risque
+- Informations générales issues de sources publiques, et non un conseil juridique ; les niveaux de risque sont une appréciation éditoriale de PromptQuorum, pas celle d\'une autorité de protection des données. Faites évaluer votre cas par votre délégué à la protection des données ou un avocat.
+- Trois facteurs se cumulent pour l\'API DeepSeek. Premièrement : selon la politique de confidentialité de DeepSeek (version du 10 février 2026), l\'exploitant Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collecte, traite et stocke les données personnelles en République populaire de Chine, si b
+- Les clauses contractuelles types (CCT) sont un instrument de transfert prévu à l\'article 46 du RGPD. Depuis Schrems II, l\'exportateur doit aussi évaluer, dans une évaluation d\'impact du transfert (EIT), si le droit du pays de destination permet aux clauses de protéger réellement les données. Les 
+- Cela vaut pour toutes les données personnelles contenues dans les prompts : dossiers RH, données clients, notes médicales, correspondance juridique. Si vos prompts en contiennent, leur envoi à l\'API DeepSeek crée une exposition réglementaire que les CCT seules peuvent ne pas résoudre. Des prompts s
+- Ce que les autorités ont publié : la commissaire de Berlin à la protection des données a déclaré le 27 juin 2025 que DeepSeek n\'avait pas démontré de façon convaincante que les données d\'utilisateurs allemands en Chine sont protégées à un niveau équivalent à celui de l\'UE ([communiqué, en alleman
+- Selon sa politique de confidentialité, DeepSeek stocke les données personnelles en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine ; l\'API DeepSeek figure donc, selon l\'évaluation de PromptQuorum, parmi les risques RGPD les plus élevés pour un LLM.
+- Envoyer des données personnelles à l\'API DeepSeek revient à les envoyer en Chine, et le droit chinois peut obliger les entreprises à coopérer avec l\'État. Un contrat peut ne pas y résister : une organisation de l\'UE doit donc évaluer elle-même le risque avant d\'utiliser l\'API.
+- <strong>Les modèles open-weight de DeepSeek sont un produit distinct de son site, de son application et de son API hébergés. Les poids R1 et V4 sont publiés sous licence MIT ; ceux de V3 (version d\'origine) et de Coder V2 sont sous la DeepSeek Model License (certaines versions de V3 sont sous MIT ;
+- La taille compte. DeepSeek-R1 complet compte 671 milliards de paramètres et son téléchargement Ollama pèse 404 Go ; la fiche modèle de V4-Pro indique 1,6 billion de paramètres. Les deux exigent du matériel de centre de données. Les petits tags Ollama sont d\'autres modèles : selon la bibliothèque Ol
+- Une question reste ouverte pour DeepSeek local : les données d\'entraînement. PromptQuorum n\'a trouvé aucune description complète, publiée par DeepSeek, des données utilisées pour entraîner ces modèles. Pour les environnements à haute assurance (santé, juridique, administration), cela peut compter 
+- Cette page fournit des informations générales fondées sur des sources publiques (par exemple la [politique de confidentialité de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), version du 10 février 2026, et les publications d\'autorités liées ici, consultées le 22 d
+- Risque selon PromptQuorum
+- DeepSeek appli / web / API
+- Risque selon PromptQuorum
+- Stockage en Chine selon la politique ; pas d\'adéquation
+- Validation DPO ou juridique préalable
+- DeepSeek local (open weights)
+- Risque selon PromptQuorum
+- Pas de transfert à DeepSeek ; licence selon la fiche
+- Acceptable ; données d\'entraînement non publiées en entier
+- Risque selon PromptQuorum
+- Pas de transfert à Alibaba ; licence selon la fiche
+- Adapté aux usages sensibles
+- Risque selon PromptQuorum
+- Fournisseur US ; région UE réduit le risque sans l\'éliminer
+- DPA, base de transfert ; région UE si proposée
+- Quelles utilisations de DeepSeek envoient des données en Chine ?
+- Le site, l\'application et l\'API de DeepSeek sont des services hébergés exploités par DeepSeek, et sa [politique de confidentialité](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indique que les données personnelles sont stockées en République populaire de Chine. Pour la pla
+- Les CCT sont un instrument de transfert prévu à l\'article 46 du RGPD. La politique de DeepSeek dit seulement que des garanties appropriées seront utilisées lorsque c\'est requis ; PromptQuorum n\'a trouvé aucune offre publiée de CCT ni d\'accord de sous-traitance pour les clients de l\'UE (consulté
+- Non. DeepSeek-R1 est le modèle open-weight publié sur Hugging Face sous licence MIT. L\'API DeepSeek ([api.deepseek.com](https://api.deepseek.com)) est un service cloud distinct dont les serveurs sont en Chine. Le risque de transfert RGPD concerne l\'API, pas les poids. Exécuter R1 en local avec Oll
+- Que dit la politique de confidentialité de DeepSeek pour les utilisateurs de l\'UE ?
+- La [politique](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (dernière mise à jour le 10 février 2026) désigne Hangzhou DeepSeek Artificial Intelligence Co., Ltd. comme responsable du traitement, indique que les données personnelles sont stockées en République populaire de Ch
+- Qu\'est-ce que la PIPL et pourquoi est-ce important pour le RGPD ?
+- Des autorités de l\'UE ont-elles agi contre DeepSeek, et est-il interdit ?
+- Le Garante italien a ordonné le 30 janvier 2025, avec effet immédiat, une limitation du traitement des données des utilisateurs italiens par DeepSeek, en citant notamment l\'absence de représentant dans l\'UE et le stockage des données en Chine ([décision, en italien](https://www.garanteprivacy.it/h
+- Des autorités hors de l\'UE ont-elles agi contre DeepSeek ?
+- Oui. La Commission japonaise de protection des informations personnelles a publié le 3 février 2025 (mise à jour le 5 mars 2025) un avis indiquant que les données obtenues par DeepSeek, y compris des informations personnelles, sont stockées sur des serveurs en Chine et que le droit chinois s\'y appl
+- Quelles obligations RGPD restent si j\'exécute DeepSeek en local ?
+- Exécuter les poids sur votre propre matériel supprime le transfert vers DeepSeek, pas vos autres obligations. Si un hébergeur ou un loueur de GPU fait tourner le modèle pour vous, il est sous-traitant et l\'article 28 du RGPD exige un contrat avec lui. Une analyse d\'impact relative à la protection 
+- Selon l\'évaluation de PromptQuorum, le risque de transfert le plus faible vient de tout modèle open-weight exécuté en local sans appel API externe (poids Qwen, Llama ou DeepSeek). La transparence sur les données d\'entraînement varie selon le modèle : comparez les fiches modèles. Consultez la <a hr
+- DeepSeekのGDPR危険性｜APIとローカル比較
+- DeepSeek APIはデータを中国に保存し、EUの十分性認定がありません。イタリアとベルリンが措置を取りました。ローカル実行なら移転を避けられます。
+- **PromptQuorumの評価では、DeepSeek APIはGDPR規制対象データにとって最もリスクの高い選択肢の一つです。DeepSeekのプライバシーポリシーによれば個人データは中国に保存され、中国にはEUの十分性認定がありません。** ローカルのオープンウェイトモデルはプロンプトをDeepSeekに送りません。
+- PromptQuorumは、DeepSeek APIをGDPR規制対象データにとって最もリスクの高い選択肢の一つと評価しています。DeepSeekのプライバシーポリシーによればデータは中国に保存され、中国にはEUの十分性認定がありません。ローカルで動かすオープンウェイトモデルはプロンプトをDeepSeekに送らず、移転リスクは大きく異なり、はるかに低くなります。
+- DeepSeek API：プライバシーポリシー（2026年2月10日版）によればデータは中国に保存、中国のEU十分性認定なし
+- イタリアのGaranteは2025年1月30日に処理を制限。ベルリンの監督官は2025年6月27日にアプリを通報し、2025年の年次報告書によればAppleとGoogleは遮断を拒否
+- ローカル重み：R1とV4はMIT、当初のV3とCoder V2は独自ライセンス。プロンプトはDeepSeekに送られない
+- プライバシーポリシー（2026年2月10日版）によれば、DeepSeekのサービスは個人データを中国に保存します。中国にはEUの十分性認定がないため、APIの呼び出しは第三国移転になります
+- SCCは移転手段の一つですが、中国についてのTIAは機微データでは通過が難しく、ベルリンの監督官は2025年に、DeepSeekが同等の保護水準を十分に示せなかったと述べました
+- 自社のハードウェアで動かすDeepSeekのオープンウェイトモデルは、ホスト型のアプリやAPIとは別物です。R1とV4の重みはMIT、当初のV3とCoder V2の重みはDeepSeek Model Licenseです
+- PromptQuorumは、データ保護責任者または弁護士の承認を得るまで、個人データをDeepSeek APIに送らないことを推奨します。ローカル重みやEUホストの選択肢が低リスクの道です
+- 公開情報に基づく一般的な情報であり、法的助言ではありません。リスク評価はPromptQuorum編集部の評価であり、データ保護当局のものではありません。個別のケースはデータ保護責任者または弁護士にご確認ください。
+- DeepSeek APIでは3つの要因が重なります。第一：DeepSeekのプライバシーポリシー（2026年2月10日版）によれば、運営会社Hangzhou DeepSeek Artificial Intelligence Co., Ltd.は個人データを中華人民共和国内で収集・処理・保存するため、EUからのAPI呼び出しはすべてGDPR第5章（第44条以下）の第三国移転になります。第二：中国にはEUの十分性認定がありません（EU-USデータプライバシーフレームワークのある米国とは異なります）。第三：中国法は、PIPLに加えて特に国家情報法とデータセキュリティ法により、組織に国家機関への協力を
+- 標準契約条項（SCC）はGDPR第46条の移転手段の一つです。Schrems II以降、輸出者は、移転先国の法律によって条項が実際にデータを保護できるかを、移転影響評価（TIA）で評価する必要もあります。EDPBの勧告01/2020（2021年6月18日、バージョン2.0）は、実質的に同等の保護を確保できる補完的措置がない場合、移転を避け、停止し、または終了しなければならないとしています。中国について機微データでTIAを通過できるかは疑問です。中国法上の開示義務が契約上の保護と衝突し得るためです。これはデータ保護責任者が評価すべき事項であり、当局の認定ではありません。
+- これはプロンプトに含まれるすべての個人データ（人事記録、顧客情報、医療メモ、法的書類）に当てはまります。そうしたデータをDeepSeek APIに送ると、SCCだけでは解消できない規制上のリスクが生じ得ます。公開テキストなど個人データを含まないプロンプトでは、GDPR上の問題は小さくなります。
+- 監督当局が公表した内容：ベルリンのデータ保護監督官は2025年6月27日、DeepSeekはドイツの利用者のデータが中国でEUと同等の水準で保護されていることを説得力をもって示せなかったと述べました（[プレスリリース、ドイツ語](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。イタリアのGaranteは20
+- プライバシーポリシーによればDeepSeekは個人データを中国に保存し、中国にはEUの十分性認定がないため、PromptQuorumの評価では、DeepSeek APIはLLM利用におけるGDPRリスクが最も高い部類に入ります。
+- 個人データをDeepSeek APIに送ることは中国に送ることを意味し、中国法は企業に国家への協力を義務付けることがあります。契約がそれに耐えられない可能性があるため、EUの組織は利用前に自らリスクを評価する必要があります。
+- <strong>DeepSeekのオープンウェイトモデルは、ホスト型のウェブサイト、アプリ、APIとは別製品です。R1とV4の重みはMITライセンスで公開されており、当初のV3とCoder V2の重みはDeepSeek Model Licenseです（一部のV3リリースはMITのため、各モデルカードで確認してください）。DeepSeekのサーバーに接続せず自社のハードウェアで実行すれば、重みはプロンプトをDeepSeekに送りません。</strong>これによりDeepSeekへの第44条の移転は避けられます。ローカルのQwenやLlamaと同様です。セキュリティ、アクセス管理、保存期間、利用
+- サイズが重要です。完全版のDeepSeek-R1は6710億パラメータで、Ollamaのダウンロードは404 GBです。V4-Proのモデルカードは1.6兆パラメータとしています。いずれもデータセンター級のハードウェアが必要です。小さなOllamaタグは別のモデルです。Ollamaライブラリ（2026年12月22日確認）によれば、deepseek-r1:7bはQwenベースの蒸留モデル（ダウンロード4.7 GB）、deepseek-r1:8bはQwen3ベースの蒸留モデル（5.2 GB）、deepseek-r1:70bはLlamaベースの蒸留モデル（43 GB）です。各蒸留モデルにはベースモデ
+- ローカルDeepSeekに残る問題は訓練データです。確認できた範囲では、DeepSeekはこれらのモデルの訓練に使ったデータの全容を公開していません。医療・法務・政府などの高保証環境では、ローカル展開でもこの点が関係する場合があります。QwenやLlamaのモデルカードには訓練データに関する情報が詳しさに差はあれ載っているため、ご自身のケースで比較してください。
+- このページは公開情報（例：[DeepSeekのプライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）や、ここにリンクした監督当局の公表資料。2026年12月22日確認）に基づく一般的な情報であり、法的助言ではありません。リスク表はPromptQuorum編集部の評価であり、データ保護当局によるランキングではありません。当局に関する記述は、示した日付時点で公表された内容であり、その後の決定が存在する可能性があります。個別のケースについては、データ保護責任者または弁
+- DeepSeekへの移転なし、ライセンスはカード参照
+- Alibabaへの移転なし、ライセンスはカード参照
+- DeepSeekのどの使い方でデータが中国に送られますか？
+- DeepSeekのウェブサイト、アプリ、APIはDeepSeekが運営するホスト型サービスで、[プライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)は個人データが中華人民共和国内に保存されると述べています。PromptQuorumは計画上、この3つをいずれも中国への移転として扱います。ダウンロードして自社のハードウェアで動かすオープンウェイトモデルは、プロンプトをDeepSeekに送りません。DeepSeekのモデルを提供するサードパーティのホストは別の事業者で、ポリシーもサーバーの所
+- SCCはGDPR第46条の移転手段の一つです。DeepSeekのポリシーは、必要な場合に適切な保護措置を用いるとだけ述べており、EU顧客向けのSCCやデータ処理契約の公開された提供は確認できませんでした（2026年12月22日確認）。頼る前にDeepSeekへ書面で確認してください。中国法上の開示義務を考慮する移転影響評価（TIA）も必要です。EDPBの勧告01/2020によれば、実質的に同等の保護を確保できる補完的措置がない場合、移転は避け、停止し、または終了しなければなりません。個人データを含まないデータ（コード、公開テキスト）では、GDPRの移転問題は同じ形では生じません。
+- いいえ。DeepSeek R1は、MITライセンスでHugging Faceに公開されているオープンウェイトモデルです。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）は、サーバーが中国にある別のクラウドサービスです。GDPRの移転リスクはAPIに関するもので、重みには当てはまりません。OllamaでR1をローカル実行すれば、プロンプトはどこにも送信されません。小さなタグは蒸留モデルである点に注意してください。<code>ollama run deepseek-r1:7b</code>はQwenベース、8bタグはQwen3ベー
+- DeepSeekのプライバシーポリシーはEUの利用者について何と述べていますか？
+- [ポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最終更新2026年2月10日）は、Hangzhou DeepSeek Artificial Intelligence Co., Ltd.を管理者とし、個人データは中華人民共和国内に保存されること、データはモデルの訓練・改善に使われ得ること（利用者の権利としてオプトアウトが挙げられています）を述べています。EEA、スイス、英国向けには法的根拠とアクセス・消去などの権利を示し、EUおよび英国の代理人としてPrighter Groupを挙げています
+- PIPLとは何ですか？なぜGDPRにとって重要ですか？
+- EUのデータ保護当局はDeepSeekに措置を取りましたか。禁止されていますか？
+- イタリアのGaranteは2025年1月30日、即時の効力でDeepSeekによるイタリア利用者のデータ処理の制限を命じ、とりわけEU内の代理人の不在とデータの中国での保存を挙げました（[命令、イタリア語](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。2026年12月22日時点で、Garanteによる後続の決定は確認できませんでした。2025年6月27日、ベルリンのデータ保護監督官は、2025年5月6日の要請（アプリの削除、中国への移転の停止、または法的要件の充足）にDeepSeekが
+- EU以外の当局はDeepSeekに対して措置を取りましたか？
+- はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するが同委員会は独立した法人としているクラウド事業者Volcano Engineへ、サービス開始時
+- DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
+- 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- DeepSeek符合GDPR吗？API与本地权重对比
+- DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
+- **按PromptQuorum的评估，DeepSeek API是GDPR监管数据中风险最高的选项之一：据DeepSeek的隐私政策，个人数据存储在中国，而欧盟对中国没有充分性认定。** 本地运行的开源权重模型不会向DeepSeek发送提示词。
+- PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
+- DeepSeek API：据其隐私政策（2026年2月10日版），数据存储在中国；欧盟无对中国的充分性认定
+- 意大利Garante于2025年1月30日限制处理；柏林专员于2025年6月27日举报该应用，据其2025年年度报告，苹果和谷歌拒绝封锁
+- 本地权重：R1和V4为MIT，最初的V3和Coder V2有各自许可；提示词不会发送给DeepSeek
+- 据其隐私政策（2026年2月10日版），DeepSeek的服务将个人数据存储在中国；欧盟对中国没有充分性认定，因此API调用属于第三国传输
+- SCCs是可能的传输工具，但针对中国的TIA在敏感数据上很难通过；柏林专员在2025年表示，DeepSeek未能令人信服地证明提供同等保护
+- 在自有硬件上运行的DeepSeek开源权重模型不同于托管的应用和API：R1和V4权重为MIT，最初的V3和Coder V2权重适用DeepSeek Model License
+- PromptQuorum建议，在数据保护官或律师批准之前，不要把个人数据发送到DeepSeek API；本地权重或欧盟托管选项风险更低
+- 本文是基于公开来源的一般信息，不构成法律建议；风险评级是PromptQuorum的编辑评估，并非数据保护机构的评级。请让您的数据保护官或律师评估您的具体情况。
+- DeepSeek API有三个叠加因素。第一：据DeepSeek的隐私政策（2026年2月10日版），运营方Hangzhou DeepSeek Artificial Intelligence Co., Ltd.在中华人民共和国境内收集、处理并存储个人数据，因此来自欧盟的每次API调用都构成GDPR第五章（第44条起）所指的第三国传输。第二：欧盟对中国没有充分性认定（与拥有欧美数据隐私框架的美国不同）。第三：中国法律，尤其是《国家情报法》和《数据安全法》以及PIPL，可以要求组织配合国家机关；该政策称，DeepSeek在其认为为遵守法律、法律程序或政府要求所必需时，可与执法机构和公共机关共享数据
+- 标准合同条款（SCCs）是GDPR第46条规定的传输工具之一。Schrems II之后，数据输出方还必须通过传输影响评估（TIA）评估目的地国法律是否使这些条款在实践中真正保护数据。EDPB第01/2020号建议（2021年6月18日，2.0版）指出，如果没有任何补充措施能够确保实质等同的保护水平，就必须避免、中止或终止该传输。针对中国的TIA能否在敏感数据上通过，存在疑问，因为中国的披露义务可能与合同保护相冲突。这应由您的数据保护官评估，并非监管机构的结论。
+- 这适用于提示词中的所有个人数据：HR记录、客户信息、医疗笔记、法律文件。如果提示词包含此类数据，发送到DeepSeek API会产生SCCs单独可能无法解决的监管风险。不含个人数据的提示词（如公开文本）带来的GDPR问题较小。
+- 监管机构已发布的内容：柏林数据保护专员于2025年6月27日表示，DeepSeek未能令人信服地证明德国用户在中国的数据受到与欧盟同等水平的保护（[新闻稿，德文](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)）。意大利Garante于2025年1月30日下令限制处理（[决定，意大利文](https://ww
+- 据其隐私政策，DeepSeek将个人数据存储在中国，而欧盟对中国没有充分性认定；因此按PromptQuorum的评估，DeepSeek API是使用LLM时GDPR风险最高的选项之一。
+- 把个人数据发送到DeepSeek API，就是把数据发往中国，而中国法律可以要求企业配合国家。合同可能无法抵御这一点，因此欧盟组织在使用API之前必须自行评估风险。
+- <strong>DeepSeek的开源权重模型与其托管的网站、应用和API是不同的产品。R1和V4的权重以MIT许可发布；最初的V3和Coder V2权重适用DeepSeek Model License（部分V3版本为MIT，请查看各模型卡）。在自有硬件上运行、不连接DeepSeek服务器时，这些权重不会向DeepSeek发送提示词。</strong>这避免了向DeepSeek传输所涉的第44条问题，与本地Qwen或Llama相同。安全、访问控制、保留期限以及与所用托管服务商的合同等其他GDPR义务，仍适用于您自己的部署。
+- 体量很重要。完整的DeepSeek-R1有6710亿参数，Ollama下载量为404 GB；V4-Pro模型卡列出1.6万亿参数。两者都需要数据中心级硬件。小型Ollama标签是不同的模型：据Ollama库页面（2026年12月22日查看），deepseek-r1:7b是基于Qwen的蒸馏模型（下载4.7 GB），deepseek-r1:8b是基于Qwen3的蒸馏模型（5.2 GB），deepseek-r1:70b是基于Llama的蒸馏模型（43 GB）。每个蒸馏模型还适用其基础模型的许可条款，请阅读模型卡。
+- 本地DeepSeek仍有一个未决问题：训练数据。PromptQuorum未找到DeepSeek公布的这些模型所用训练数据的完整说明。对于高保证环境（医疗、法律、政府），即使是本地部署，这一点也可能相关。Qwen和Llama的模型卡对训练数据提供了详略不一的信息，请结合您的情况对比模型卡。
+- 本页提供基于公开来源（如[DeepSeek隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（2026年2月10日版）以及此处链接的监管机构公开文件，2026年12月22日查看）的一般信息，不构成法律建议。风险表是PromptQuorum的编辑评估，并非数据保护机构的排名。关于监管机构的表述反映其在所示日期发布的内容，之后可能有新的决定。请让您的数据保护官或律师评估您的具体情况。
+- DeepSeek的网站、应用和API都是DeepSeek运营的托管服务，其[隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)称个人数据存储在中华人民共和国。出于规划目的，PromptQuorum将三者都视为向中国的传输。下载后在自有硬件上运行的开源权重模型不会向DeepSeek发送提示词。提供DeepSeek模型的第三方托管方是独立的服务商，有各自的政策和服务器位置，请逐一核查。
+- SCCs是GDPR第46条规定的传输工具之一。DeepSeek的政策只说在需要时会采取适当保障措施；PromptQuorum未找到面向欧盟客户公开提供的SCCs或数据处理协议（2026年12月22日查看），因此请在依赖之前书面向DeepSeek确认。您还需要一份权衡中国披露义务的传输影响评估：按EDPB第01/2020号建议，如果没有补充措施能确保实质等同的保护水平，就必须避免、中止或终止传输。对于非个人数据（代码、公开文本），GDPR传输问题的情形有所不同。
+- 不是。DeepSeek-R1是以MIT许可发布在Hugging Face上的开源权重模型。DeepSeek API（[api.deepseek.com](https://api.deepseek.com)）是服务器位于中国的独立云服务。GDPR传输风险适用于API，而非权重。通过Ollama本地运行R1，提示词不会发往任何地方。请注意，小型标签是蒸馏模型：<code>ollama run deepseek-r1:7b</code>基于Qwen，8b标签基于Qwen3，70b标签基于Llama，除MIT许可外还适用各基础模型的许可条款。
+- 该[政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最近更新于2026年2月10日）将Hangzhou DeepSeek Artificial Intelligence Co., Ltd.列为数据控制者，称个人数据存储在中华人民共和国，并称数据可用于训练和改进其模型，用户权利中列有退出（opt-out）选项。对于欧洲经济区、瑞士和英国，它列出了法律依据以及访问、删除等权利，并指定Prighter Group为欧盟和英国的代表。它还允许在DeepSeek认为为遵守法律、法律程序或政府要求所必需时，
+- 欧盟数据保护机构是否对DeepSeek采取过行动？它被禁止了吗？
+- 意大利Garante于2025年1月30日下令立即限制DeepSeek处理意大利用户的数据，并特别提到未指定欧盟代表以及数据存储在中国（[决定，意大利文](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)）。在2026年12月22日的检索中未发现Garante的后续决定。2025年6月27日，柏林数据保护专员在DeepSeek未遵从其2025年5月6日的要求（下架应用、停止向中国传输或满足法律要求）后，依据《数字服务法》（DSA）第16条，将DeepSeek应用作为非法内容向苹果和谷歌举报（[
+- 欧盟以外的监管机构是否对DeepSeek采取过行动？
+- 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司，该委员会称其为独立法人）；DeepSeek已于2025年4月10日停止该传输
+- 在本地运行DeepSeek时，还有哪些GDPR义务？
+- 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- DeepSeek é seguro para o RGPD? API ou local 2026
+- O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
+- **Na avaliação da PromptQuorum, a API do DeepSeek está entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, armazena dados na China, e a UE não tem decisão de adequação para a China.** Pesos abertos executados localmente não enviam prompts ao DeepSeek.
+- A PromptQuorum coloca a API do DeepSeek entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados na China, e a UE não tem decisão de adequação para a China. Pesos abertos executados localmente não enviam prompts ao DeepSeek.
+- API do DeepSeek: segundo sua política (10 fev. 2026), dados armazenados na China; sem decisão de adequação da UE para a China
+- A Garante italiana limitou o tratamento em 30 jan. 2025; a comissária de Berlim denunciou o app em 27 jun. 2025 e Apple e Google recusaram bloquear, segundo seu relatório de 2025
+- Pesos locais: R1 e V4 são MIT, o V3 original e o Coder V2 têm licença própria; nenhum prompt vai ao DeepSeek
+- Segundo sua política de privacidade (versão de 10 de fevereiro de 2026), os serviços do DeepSeek armazenam dados pessoais na China; a UE não tem decisão de adequação para a China, então chamadas à API são transferências para país terceiro
+- As CCT são um instrumento de transferência possível, mas uma Avaliação de Impacto da Transferência (AIT) para a China é difícil de superar com dados sensíveis; a comissária de Berlim declarou em 2025 que o DeepSeek não demonstrou de forma convincente proteção equivalente
+- Os modelos de pesos abertos do DeepSeek executados no seu hardware são diferentes do app e da API hospedados: os pesos do R1 e do V4 são MIT, e os do V3 original e do Coder V2 usam a DeepSeek Model License
+- A PromptQuorum recomenda não enviar dados pessoais à API do DeepSeek antes da aprovação do seu encarregado de proteção de dados ou de um advogado; pesos locais ou uma opção hospedada na UE são os caminhos de menor risco
+- Informações gerais baseadas em fontes públicas, não aconselhamento jurídico; os níveis de risco são uma avaliação editorial da PromptQuorum, não de uma autoridade de proteção de dados. Peça ao seu encarregado de proteção de dados ou a um advogado que avalie o seu caso.
+- Três fatores se acumulam na API do DeepSeek. Primeiro: segundo a política de privacidade do DeepSeek (versão de 10 de fevereiro de 2026), a operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. coleta, trata e armazena dados pessoais na República Popular da China, de modo que cada chamada à 
+- As Cláusulas Contratuais Padrão (CCT) são um instrumento de transferência do artigo 46 do RGPD. Após o Schrems II, o exportador deve ainda avaliar, em uma Avaliação de Impacto da Transferência (AIT), se a lei do país de destino permite que as cláusulas protejam de fato os dados. As Recomendações 01/
+- Isso vale para qualquer dado pessoal nos prompts: registros de RH, informações de clientes, notas médicas, correspondência jurídica. Se seus prompts contiverem esses dados, enviá-los à API do DeepSeek cria exposição regulatória que as CCT sozinhas podem não resolver. Prompts sem dados pessoais, como
+- O que as autoridades publicaram: a Comissária de Proteção de Dados de Berlim declarou em 27 de junho de 2025 que o DeepSeek não demonstrou de forma convincente que os dados de usuários alemães na China estejam protegidos em nível equivalente ao da UE ([comunicado, em alemão](https://www.datenschutz-
+- Segundo sua política de privacidade, o DeepSeek armazena dados pessoais na China e a UE não tem decisão de adequação para a China; por isso, na avaliação da PromptQuorum, a API do DeepSeek está entre os maiores riscos de RGPD ao usar LLMs.
+- Enviar dados pessoais à API do DeepSeek é enviá-los à China, e a lei chinesa pode obrigar empresas a cooperar com o Estado. Um contrato pode não resistir a isso, então uma organização da UE precisa avaliar o risco por conta própria antes de usar a API.
+- <strong>Os modelos de pesos abertos do DeepSeek são um produto distinto do seu site, app e API hospedados. Os pesos do R1 e do V4 são publicados sob licença MIT; os do V3 (versão original) e do Coder V2 usam a DeepSeek Model License (algumas versões do V3 são MIT; confira a ficha de cada modelo). Ex
+- O tamanho importa. O DeepSeek-R1 completo tem 671 bilhões de parâmetros e seu download no Ollama é de 404 GB; a ficha do V4-Pro lista 1,6 trilhão de parâmetros. Ambos exigem hardware de data center. As tags pequenas do Ollama são outros modelos: segundo a biblioteca do Ollama (consultada em 22 de de
+- Resta uma pergunta em aberto para o DeepSeek local: os dados de treinamento. A PromptQuorum não encontrou uma descrição completa, publicada pelo DeepSeek, dos dados usados para treinar esses modelos. Em ambientes de alta garantia (saúde, jurídico, governo), isso pode ser relevante mesmo em implantaç
+- Esta página traz informações gerais baseadas em fontes públicas (por exemplo, a [política de privacidade do DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versão de 10 de fevereiro de 2026, e as publicações de autoridades citadas aqui, consultadas em 22 de dezembro 
+- Dados na China segundo a política; sem adequação
+- Obter aval do DPO ou jurídico antes
+- DeepSeek local (pesos abertos)
+- Sem transferência ao DeepSeek; licença na ficha
+- Aceitável; dados de treino não totalmente públicos
+- Sem transferência à Alibaba; licença na ficha
+- Adequado para uso com dados sensíveis
+- Provedor dos EUA; região UE reduz, não elimina
+- DPA, base de transferência; região UE se houver
+- Quais formas de usar o DeepSeek enviam dados à China?
+- O site, o app e a API do DeepSeek são serviços hospedados operados pelo DeepSeek, e sua [política de privacidade](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) afirma que armazena dados pessoais na República Popular da China. Para fins de planejamento, a PromptQuorum trata os
+- As CCT são um instrumento de transferência do artigo 46 do RGPD. A política do DeepSeek diz apenas que usará salvaguardas adequadas quando necessário; a PromptQuorum não encontrou oferta publicada de CCT nem de contrato de operador para clientes da UE (consultado em 22 de dezembro de 2026), então pe
+- Não. DeepSeek-R1 é o modelo de pesos abertos publicado no Hugging Face sob licença MIT. A API do DeepSeek ([api.deepseek.com](https://api.deepseek.com)) é um serviço de nuvem distinto, com servidores na China. O risco de transferência do RGPD se aplica à API, não aos pesos. Executar o R1 localmente 
+- O que a política de privacidade do DeepSeek diz para usuários da UE?
+- A [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última atualização em 10 de fevereiro de 2026) nomeia a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como controladora, afirma que os dados pessoais são armazenados na República Popular da China e que os dados
+- As autoridades da UE agiram contra o DeepSeek, e ele é proibido?
+- A Garante italiana determinou em 30 de janeiro de 2025, com efeito imediato, uma limitação do tratamento de dados de usuários italianos pelo DeepSeek, citando entre outros pontos a ausência de representante na UE e o armazenamento dos dados na China ([decisão, em italiano](https://www.garanteprivacy
+- Autoridades fora da UE agiram contra o DeepSeek?
+- Sim. A Comissão de Proteção de Informações Pessoais do Japão publicou em 3 de fevereiro de 2025 (atualizado em 5 de março de 2025) um aviso afirmando que os dados obtidos pelo DeepSeek, incluindo informações pessoais, são armazenados em servidores na China e que a legislação chinesa se aplica a eles
+- Quais obrigações do RGPD continuam se eu executar o DeepSeek localmente?
+- Executar os pesos no seu próprio hardware elimina a transferência ao DeepSeek, não as suas demais obrigações. Se um provedor de hospedagem ou de aluguel de GPU executa o modelo por você, esse provedor é operador e o artigo 28 do RGPD exige um contrato com ele. Pode ser necessária uma avaliação de im
+- Na avaliação da PromptQuorum, o menor risco de transferência vem de qualquer modelo de pesos abertos executado localmente, sem chamadas a APIs externas (pesos de Qwen, Llama ou DeepSeek). A transparência sobre dados de treinamento varia conforme o modelo, então compare as fichas. Consulte a <a href=
+- ¿DeepSeek es segura? RGPD, API y pesos locales 2026
+- ¿Es segura DeepSeek bajo el RGPD? La API guarda datos en China sin adecuación; Italia y Berlín actuaron. Los pesos locales evitan la transferencia.
+- **Según la valoración de PromptQuorum, la API de DeepSeek figura entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, almacena datos en China, y la UE no tiene decisión de adecuación para China.** Los pesos abiertos en local no envían prompts a DeepSeek.
+- PromptQuorum sitúa la API de DeepSeek entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena los datos en China, y la UE no tiene decisión de adecuación para China. Los pesos abiertos en local no envían prompts a DeepSeek.
+- API de DeepSeek: según su política (10 feb. 2026), datos almacenados en China; sin decisión de adecuación de la UE para China
+- La Garante italiana limitó el tratamiento el 30 ene. 2025; la comisionada de Berlín notificó la app el 27 jun. 2025 y Apple y Google se negaron a bloquearla, según su informe de 2025
+- Pesos locales: R1 y V4 son MIT, el V3 original y Coder V2 tienen licencia propia; ningún prompt va a DeepSeek
+- Según su política de privacidad (versión del 10 de febrero de 2026), los servicios de DeepSeek almacenan datos personales en China; la UE no tiene decisión de adecuación para China, por lo que las llamadas a la API son transferencias a un tercer país
+- Las CCT son un instrumento de transferencia posible, pero una evaluación de impacto de la transferencia (EIT) para China es difícil de superar con datos sensibles; la comisionada de Berlín afirmó en 2025 que DeepSeek no demostró de forma convincente una protección equivalente
+- Los modelos de pesos abiertos de DeepSeek ejecutados en tu hardware son distintos de la app y la API alojadas: los pesos de R1 y V4 son MIT, y los del V3 original y de Coder V2 usan la DeepSeek Model License
+- PromptQuorum recomienda no enviar datos personales a la API de DeepSeek hasta que tu delegado de protección de datos o un abogado lo apruebe; los pesos locales o una opción alojada en la UE son las vías de menor riesgo
+- Información general basada en fuentes públicas, no asesoramiento jurídico; los niveles de riesgo son una valoración editorial de PromptQuorum, no de una autoridad de protección de datos. Haz que tu delegado de protección de datos o un abogado evalúe tu caso.
+- En la API de DeepSeek se acumulan tres factores. Primero: según la política de privacidad de DeepSeek (versión del 10 de febrero de 2026), la operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. recopila, trata y almacena datos personales en la República Popular China, de modo que cada llam
+- Las Cláusulas Contractuales Tipo (CCT) son un instrumento de transferencia del artículo 46 del RGPD. Tras Schrems II, el exportador debe además evaluar, en una evaluación de impacto de la transferencia (EIT), si el derecho del país de destino permite que las cláusulas protejan realmente los datos. L
+- Esto se aplica a cualquier dato personal en los prompts: registros de RR. HH., información de clientes, notas médicas, correspondencia legal. Si tus prompts contienen estos datos, enviarlos a la API de DeepSeek crea una exposición regulatoria que las CCT por sí solas pueden no resolver. Los prompts 
+- Lo que han publicado las autoridades: la Comisionada de Protección de Datos de Berlín declaró el 27 de junio de 2025 que DeepSeek no había demostrado de forma convincente que los datos de usuarios alemanes en China estén protegidos a un nivel equivalente al de la UE ([nota de prensa, en alemán](http
+- Según su política de privacidad, DeepSeek almacena datos personales en China y la UE no tiene decisión de adecuación para China; por eso, en la valoración de PromptQuorum, la API de DeepSeek figura entre los mayores riesgos de RGPD al usar LLMs.
+- Enviar datos personales a la API de DeepSeek es enviarlos a China, y la ley china puede obligar a las empresas a cooperar con el Estado. Un contrato puede no resistirlo, así que una organización de la UE debe evaluar el riesgo por sí misma antes de usar la API.
+- <strong>Los modelos de pesos abiertos de DeepSeek son un producto distinto de su sitio web, su app y su API alojados. Los pesos de R1 y V4 se publican bajo licencia MIT; los de V3 (versión original) y Coder V2 usan la DeepSeek Model License (algunas versiones de V3 son MIT; comprueba la ficha de cad
+- El tamaño importa. DeepSeek-R1 completo tiene 671 000 millones de parámetros y su descarga en Ollama es de 404 GB; la ficha de V4-Pro indica 1,6 billones de parámetros. Ambos requieren hardware de centro de datos. Las etiquetas pequeñas de Ollama son otros modelos: según la biblioteca de Ollama (con
+- Queda una pregunta abierta para DeepSeek local: los datos de entrenamiento. PromptQuorum no encontró una descripción completa, publicada por DeepSeek, de los datos usados para entrenar estos modelos. En entornos de alta garantía (sanidad, legal, administración pública) esto puede ser relevante inclu
+- Esta página ofrece información general basada en fuentes públicas (por ejemplo, la [política de privacidad de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), versión del 10 de febrero de 2026, y las publicaciones de autoridades enlazadas aquí, consultadas el 22 de di
+- Riesgo según PromptQuorum
+- Riesgo según PromptQuorum
+- Según su política, datos en China; sin adecuación
+- Pedir antes visto bueno del DPD o legal
+- DeepSeek local (pesos abiertos)
+- Riesgo según PromptQuorum
+- Sin transferencia a DeepSeek; licencia en la ficha
+- Aceptable; datos de entrenamiento no publicados
+- Riesgo según PromptQuorum
+- Sin transferencia a Alibaba; licencia en la ficha
+- Apto para uso con datos sensibles
+- Riesgo según PromptQuorum
+- Proveedor de EE. UU.; región UE reduce, no elimina
+- DPA, base de transferencia; región UE si existe
+- ¿Qué formas de usar DeepSeek envían datos a China?
+- El sitio web, la app y la API de DeepSeek son servicios alojados que opera DeepSeek, y su [política de privacidad](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indica que almacena datos personales en la República Popular China. A efectos de planificación, PromptQuorum trata 
+- Las CCT son un instrumento de transferencia del artículo 46 del RGPD. La política de DeepSeek solo dice que usará garantías adecuadas cuando sea necesario; PromptQuorum no ha encontrado una oferta publicada de CCT ni de contrato de encargado del tratamiento para clientes de la UE (consultado el 22 d
+- No. DeepSeek-R1 es el modelo de pesos abiertos publicado en Hugging Face bajo licencia MIT. La API de DeepSeek ([api.deepseek.com](https://api.deepseek.com)) es un servicio en la nube distinto con servidores en China. El riesgo de transferencia del RGPD se aplica a la API, no a los pesos. Ejecutar R
+- ¿Qué dice la política de privacidad de DeepSeek para usuarios de la UE?
+- La [política](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (última actualización el 10 de febrero de 2026) nombra a Hangzhou DeepSeek Artificial Intelligence Co., Ltd. como responsable del tratamiento, indica que los datos personales se almacenan en la República Popular Chin
+- ¿Han actuado las autoridades de la UE contra DeepSeek y está prohibida?
+- La Garante italiana ordenó el 30 de enero de 2025, con efecto inmediato, una limitación del tratamiento de los datos de usuarios italianos por DeepSeek, citando entre otros puntos la falta de representante en la UE y el almacenamiento de los datos en China ([resolución, en italiano](https://www.gara
+- ¿Han actuado autoridades fuera de la UE contra DeepSeek?
+- Sí. La Comisión japonesa de Protección de la Información Personal publicó el 3 de febrero de 2025 (actualizado el 5 de marzo de 2025) un aviso en el que indica que los datos obtenidos por DeepSeek, incluida información personal, se almacenan en servidores en China y que se les aplica la legislación 
+- ¿Qué obligaciones del RGPD siguen si ejecuto DeepSeek en local?
+- Ejecutar los pesos en tu propio hardware elimina la transferencia a DeepSeek, no tus demás obligaciones. Si un proveedor de alojamiento o de alquiler de GPU ejecuta el modelo por ti, ese proveedor es encargado del tratamiento y el artículo 28 del RGPD exige un contrato con él. Puede hacer falta una 
+- Según la valoración de PromptQuorum, el menor riesgo de transferencia procede de cualquier modelo de pesos abiertos ejecutado en local sin llamadas a API externas (pesos de Qwen, Llama o DeepSeek). La transparencia sobre los datos de entrenamiento varía según el modelo, así que compara las fichas. C
+- هل DeepSeek متوافق مع GDPR؟ الواجهة البرمجية ترسل البيانات إلى الصين دون قرار كفاية أوروبي، وتدخلت إيطاليا وبرلين. الأوزان المحلية تتجنب النقل.
+- **بحسب تقييم PromptQuorum تُعد واجهة DeepSeek البرمجية من أعلى الخيارات خطورة على البيانات الخاضعة لـ GDPR: فبحسب سياسة الخصوصية تُخزّن DeepSeek البيانات الشخصية في الصين، ولا يوجد قرار كفاية أوروبي للصين.** والنماذج مفتوحة الأوزان المشغّلة محلياً لا ترسل مطالبات إلى DeepSeek.
+- تصنّف PromptQuorum واجهة DeepSeek البرمجية ضمن أعلى الخيارات خطورة على البيانات الخاضعة لـ GDPR: فبحسب سياسة الخصوصية تُخزّن DeepSeek البيانات في الصين، ولا يوجد قرار كفاية أوروبي للصين. أما نماذج DeepSeek مفتوحة الأوزان المشغّلة محلياً فلا ترسل أي مطالبات إلى DeepSeek، وخطر النقل فيها مختلف وأقل بك
+- واجهة DeepSeek البرمجية: بحسب سياستها (10 فبراير 2026) تُخزَّن البيانات في الصين، ولا قرار كفاية أوروبي للصين
+- قيّدت هيئة Garante الإيطالية المعالجة في 30 يناير 2025، وأبلغت مفوضة برلين عن التطبيق في 27 يونيو 2025، ورفضت Apple وGoogle الحظر بحسب تقريرها لعام 2025
+- الأوزان المحلية: R1 وV4 بترخيص MIT، وV3 الأصلي وCoder V2 لهما ترخيص خاص؛ ولا مطالبات تُرسل إلى DeepSeek
+- بحسب سياسة الخصوصية (نسخة 10 فبراير 2026) تُخزّن خدمات DeepSeek البيانات الشخصية في الصين؛ ولا يوجد قرار كفاية أوروبي للصين، ولذلك تُعد استدعاءات الواجهة البرمجية نقلاً إلى بلد ثالث
+- البنود التعاقدية القياسية (SCCs) أداة نقل ممكنة، لكن اجتياز تقييم أثر النقل (TIA) للصين صعب مع البيانات الحساسة؛ وصرّحت مفوضة برلين عام 2025 بأن DeepSeek لم تثبت بشكل مقنع توفير حماية معادلة
+- نماذج DeepSeek مفتوحة الأوزان المشغّلة على عتادك تختلف عن التطبيق والواجهة المستضافين: أوزان R1 وV4 بترخيص MIT، بينما تخضع أوزان V3 الأصلية وCoder V2 لترخيص DeepSeek Model License
+- توصي PromptQuorum بعدم إرسال بيانات شخصية إلى واجهة DeepSeek البرمجية قبل موافقة مسؤول حماية البيانات أو محامٍ؛ والأوزان المحلية أو خيار مستضاف في الاتحاد الأوروبي أقل خطورة
+- معلومات عامة من مصادر عامة وليست استشارة قانونية؛ ومستويات المخاطر تقييم تحريري من PromptQuorum وليست صادرة عن هيئة لحماية البيانات. اطلب من مسؤول حماية البيانات لديك أو من محامٍ تقييم حالتك.
+- تتراكم ثلاثة عوامل في واجهة DeepSeek البرمجية. أولاً: بحسب سياسة خصوصية DeepSeek (نسخة 10 فبراير 2026) تجمع الجهة المشغّلة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. البيانات الشخصية وتعالجها وتخزّنها في جمهورية الصين الشعبية، فيكون كل استدعاء API من الاتحاد الأوروبي نقلاً إلى بلد ثالث وفق 
+- البنود التعاقدية القياسية (SCCs) أداة نقل بموجب المادة 46 من GDPR. وبعد حكم Schrems II يجب على المصدِّر أيضاً أن يقيّم في تقييم أثر النقل (TIA) ما إذا كان قانون البلد المقصود يتيح لهذه البنود حماية البيانات فعلياً. وتنص توصيات EDPB رقم 01/2020 (الإصدار 2.0 بتاريخ 18 يونيو 2021) على أنه إذا لم يوجد إ
+- ينطبق هذا على أي بيانات شخصية في المطالبات: سجلات الموارد البشرية، معلومات العملاء، الملاحظات الطبية، المراسلات القانونية. وإذا احتوت مطالباتك على شيء من هذا، فإن إرسالها إلى واجهة DeepSeek البرمجية يُنشئ تعرضاً تنظيمياً قد لا تعالجه SCCs وحدها. أما المطالبات الخالية من البيانات الشخصية، كالنص العام
+- ما نشرته السلطات: صرّحت مفوضة حماية البيانات في برلين في 27 يونيو 2025 بأن DeepSeek لم تثبت بشكل مقنع أن بيانات المستخدمين الألمان في الصين محمية بمستوى معادل لمستوى الاتحاد الأوروبي ([بيان صحفي، بالألمانية](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki
+- بحسب سياسة الخصوصية تُخزّن DeepSeek البيانات الشخصية في الصين، ولا يوجد قرار كفاية أوروبي للصين؛ ولذلك تُعد واجهة DeepSeek البرمجية، وفق تقييم PromptQuorum، من أعلى مخاطر GDPR عند استخدام النماذج اللغوية.
+- إرسال البيانات الشخصية إلى واجهة DeepSeek البرمجية يعني إرسالها إلى الصين، وقد يُلزم القانون الصيني الشركات بالتعاون مع الدولة. وقد لا يصمد العقد أمام ذلك، لذا على المنظمة الأوروبية أن تقيّم الخطر بنفسها قبل استخدام الواجهة.
+- <strong>نماذج DeepSeek مفتوحة الأوزان منتج مستقل عن موقعها وتطبيقها وواجهتها البرمجية المستضافة. تُنشر أوزان R1 وV4 بترخيص MIT؛ أما أوزان V3 الأصلية وCoder V2 فتخضع لترخيص DeepSeek Model License (بعض إصدارات V3 بترخيص MIT؛ راجع بطاقة كل نموذج). وعند تشغيل الأوزان على عتادك الخاص دون اتصال بخوادم Dee
+- الحجم مهم. يضم DeepSeek-R1 الكامل 671 مليار معامل وتبلغ حزمة تنزيله في Ollama نحو 404 GB؛ وتذكر بطاقة V4-Pro 1.6 تريليون معامل. وكلاهما يتطلب عتاد مراكز بيانات. أما وسوم Ollama الصغيرة فنماذج مختلفة: بحسب مكتبة Ollama (اطُّلع عليها في 22 ديسمبر 2026) فإن deepseek-r1:7b نموذج مُقطَّر مبني على Qwen (ت
+- يبقى سؤال مفتوح بشأن DeepSeek المحلي: بيانات التدريب. لم تعثر PromptQuorum على وصف كامل نشرته DeepSeek للبيانات المستخدمة في تدريب هذه النماذج. وفي البيئات عالية الضمان (الرعاية الصحية، القانون، الحكومة) قد يكون هذا مهماً حتى في النشر المحلي. وتقدم بطاقات Qwen وLlama معلومات عن بيانات التدريب بدرجات
+- تقدم هذه الصفحة معلومات عامة مبنية على مصادر عامة (مثل [سياسة الخصوصية الخاصة بـ DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)، نسخة 10 فبراير 2026، ومنشورات هيئات الرقابة المرتبطة هنا، وقد اطُّلع عليها في 22 ديسمبر 2026) ولا تُعد استشارة قانونية. جدول المخاطر تقييم
+- DeepSeek تطبيق / ويب / API
+- التخزين في الصين بحسب السياسة؛ لا قرار كفاية
+- احصل أولاً على موافقة DPO أو القانونية
+- DeepSeek محلي (أوزان مفتوحة)
+- لا نقل إلى DeepSeek؛ الترخيص في البطاقة
+- مقبول؛ بيانات التدريب غير منشورة كاملة
+- لا نقل إلى Alibaba؛ الترخيص في البطاقة
+- مناسب للاستخدام مع البيانات الحساسة
+- مزوّد أمريكي؛ المنطقة الأوروبية تخفف ولا تزيل
+- DPA وأساس نقل؛ المنطقة الأوروبية عند توفرها
+- أي طرق استخدام DeepSeek ترسل البيانات إلى الصين؟
+- موقع DeepSeek وتطبيقها وواجهتها البرمجية خدمات مستضافة تشغّلها DeepSeek، وتنص [سياسة الخصوصية](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) على أنها تخزّن البيانات الشخصية في جمهورية الصين الشعبية. ولأغراض التخطيط تعامل PromptQuorum الثلاثة كنقل إلى الصين. أما النماذج مفتوحة
+- البنود التعاقدية القياسية أداة نقل بموجب المادة 46 من GDPR. وتكتفي سياسة DeepSeek بالقول إنها ستستخدم ضمانات مناسبة عند الاقتضاء؛ ولم تجد PromptQuorum عرضاً منشوراً لـ SCCs أو لاتفاقية معالجة بيانات للعملاء الأوروبيين (اطُّلع عليه في 22 ديسمبر 2026)، فاسأل DeepSeek كتابةً قبل الاعتماد على ذلك. وتحتا
+- لا. DeepSeek-R1 هو النموذج مفتوح الأوزان المنشور على Hugging Face بترخيص MIT. أما واجهة DeepSeek البرمجية ([api.deepseek.com](https://api.deepseek.com)) فخدمة سحابية منفصلة بخوادم في الصين. ينطبق خطر النقل وفق GDPR على الواجهة لا على الأوزان. وتشغيل R1 محلياً عبر Ollama لا يرسل مطالباتك إلى أي جهة. 
+- ماذا تقول سياسة خصوصية DeepSeek للمستخدمين في الاتحاد الأوروبي؟
+- تسمّي [السياسة](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (آخر تحديث 10 فبراير 2026) الشركة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. بوصفها المتحكم في البيانات، وتنص على تخزين البيانات الشخصية في جمهورية الصين الشعبية، وعلى إمكان استخدام البيانات لتدريب نماذجها
+- هل اتخذت هيئات حماية البيانات في الاتحاد الأوروبي إجراءات ضد DeepSeek، وهل هي محظورة؟
+- أمرت هيئة Garante الإيطالية في 30 يناير 2025، بأثر فوري، بتقييد معالجة DeepSeek لبيانات المستخدمين الإيطاليين، مشيرةً من بين أمور أخرى إلى غياب ممثل في الاتحاد الأوروبي وتخزين البيانات في الصين ([القرار، بالإيطالية](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). ولم يُ
+- هل اتخذت سلطات خارج الاتحاد الأوروبي إجراءات بشأن DeepSeek؟
+- نعم. نشرت لجنة حماية المعلومات الشخصية اليابانية في 3 فبراير 2025 (حُدّثت في 5 مارس 2025) إشعاراً يفيد بأن البيانات التي تحصل عليها DeepSeek، بما فيها المعلومات الشخصية، تُخزَّن على خوادم في الصين وأن القانون الصيني ينطبق عليها ([الإشعار، باليابانية](https://www.ppc.go.jp/news/careful_information/25
+- ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
+- تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
+- أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- DeepSeek GDPR 안전성: API vs 로컬 2026
+- DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
+- **PromptQuorum의 평가에서 DeepSeek API는 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나입니다. 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하며, 중국에 대한 EU 적정성 결정이 없습니다.** 로컬 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않습니다.
+- PromptQuorum은 DeepSeek API를 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나로 평가합니다. DeepSeek의 개인정보 처리방침에 따르면 데이터가 중국에 저장되고, 중국에 대한 EU 적정성 결정이 없습니다. 로컬에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않으며 이전 위험이 분명히 다르고 훨씬 낮습니다.
+- DeepSeek API: 처리방침(2026년 2월 10일판)에 따르면 데이터는 중국에 저장, 중국에 대한 EU 적정성 결정 없음
+- 이탈리아 Garante는 2025년 1월 30일 처리를 제한했고, 베를린 책임자는 2025년 6월 27일 앱을 신고했으며, 2025년 연례 보고서에 따르면 Apple과 Google은 차단을 거부
+- 로컬 가중치: R1과 V4는 MIT, 초기 V3와 Coder V2는 별도 라이선스, 프롬프트는 DeepSeek로 전송되지 않음
+- 개인정보 처리방침(2026년 2월 10일판)에 따르면 DeepSeek 서비스는 개인정보를 중국에 저장합니다. 중국에 대한 EU 적정성 결정이 없으므로 API 호출은 제3국 이전에 해당합니다
+- SCCs는 이전 수단의 하나이지만, 중국에 대한 TIA는 민감 데이터의 경우 통과하기 어렵습니다. 베를린 데이터 보호 책임자는 2025년에 DeepSeek가 동등한 보호 수준을 설득력 있게 입증하지 못했다고 밝혔습니다
+- 자체 하드웨어에서 실행하는 DeepSeek 오픈 가중치 모델은 호스팅형 앱·API와 다릅니다. R1과 V4 가중치는 MIT이고, 초기 V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다
+- PromptQuorum은 데이터 보호 책임자나 변호사의 승인 전에는 개인정보를 DeepSeek API로 보내지 않을 것을 권장합니다. 로컬 가중치나 EU 호스팅 옵션이 더 낮은 위험의 경로입니다
+- 공개 자료에 기반한 일반 정보이며 법률 자문이 아닙니다. 위험 등급은 PromptQuorum의 편집상 평가이며 데이터 보호 당국의 평가가 아닙니다. 구체적인 사례는 데이터 보호 책임자나 변호사에게 평가를 받으십시오.
+- DeepSeek API에는 세 가지 요인이 겹칩니다. 첫째: DeepSeek의 개인정보 처리방침(2026년 2월 10일판)에 따르면 운영 법인 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.는 개인정보를 중화인민공화국 내에서 수집·처리·저장하므로, EU에서 보내는 모든 API 호출은 GDPR 제5장(제44조 이하)의 제3국 이전이 됩니다. 둘째: 중국에는 EU 적정성 결정이 없습니다(EU-미국 데이터 프라이버시 프레임워크가 있는 미국과 다름). 셋째: 중국 법률은 PIPL 외에도 특히 국
+- 표준 계약 조항(SCCs)은 GDPR 제46조에 따른 이전 수단의 하나입니다. Schrems II 이후 수출자는 이전 영향 평가(TIA)에서 대상 국가의 법이 조항에 의한 데이터 보호를 실제로 가능하게 하는지도 평가해야 합니다. EDPB 권고 01/2020(2021년 6월 18일, 버전 2.0)은 본질적으로 동등한 보호 수준을 보장할 수 있는 보완 조치가 없다면 이전을 피하거나 중단하거나 종료해야 한다고 밝히고 있습니다. 중국에 대한 TIA가 민감 데이터에서 통과될 수 있는지는 의문입니다. 중국의 공개 의무가 계약상 보호와 충돌할 
+- 이는 프롬프트에 포함된 모든 개인정보에 적용됩니다: HR 기록, 고객 정보, 의료 메모, 법적 서신. 프롬프트에 이러한 데이터가 포함되어 있다면 DeepSeek API로 보내는 것은 SCCs만으로는 해결되지 않을 수 있는 규제 노출을 만듭니다. 공개 텍스트처럼 개인정보가 없는 프롬프트는 GDPR 문제가 더 작습니다.
+- 당국이 공개한 내용: 베를린 데이터 보호 책임자는 2025년 6월 27일 DeepSeek가 독일 이용자의 데이터가 중국에서 EU와 동등한 수준으로 보호된다는 점을 설득력 있게 입증하지 못했다고 밝혔습니다([보도자료, 독일어](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt)). 이탈리
+- 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하고 중국에 대한 EU 적정성 결정이 없으므로, PromptQuorum의 평가에서 DeepSeek API는 LLM 사용 시 GDPR 위험이 가장 높은 축에 속합니다.
+- 개인정보를 DeepSeek API로 보내는 것은 중국으로 보내는 것이며, 중국 법은 기업에 국가와의 협력을 의무화할 수 있습니다. 계약이 이를 견디지 못할 수 있으므로 EU 조직은 API를 쓰기 전에 위험을 직접 평가해야 합니다.
+- <strong>DeepSeek 오픈 가중치 모델은 호스팅형 웹사이트·앱·API와 별개의 제품입니다. R1과 V4 가중치는 MIT 라이선스로 배포되고, 초기 V3와 Coder V2 가중치는 DeepSeek Model License를 따릅니다(일부 V3 릴리스는 MIT이므로 각 모델 카드를 확인하십시오). DeepSeek 서버에 연결하지 않고 자체 하드웨어에서 실행하면 가중치는 프롬프트를 DeepSeek로 보내지 않습니다.</strong> 이로써 DeepSeek로의 제44조 이전 문제를 피할 수 있으며, 이는 Qwen 또는 Llama 
+- 크기가 중요합니다. 전체 DeepSeek-R1은 6,710억 개 파라미터이며 Ollama 다운로드는 404 GB입니다. V4-Pro 모델 카드는 1.6조 개 파라미터를 명시합니다. 둘 다 데이터센터급 하드웨어가 필요합니다. 작은 Ollama 태그는 다른 모델입니다. Ollama 라이브러리(2026년 12월 22일 확인)에 따르면 deepseek-r1:7b는 Qwen 기반 증류 모델(다운로드 4.7 GB), deepseek-r1:8b는 Qwen3 기반 증류 모델(5.2 GB), deepseek-r1:70b는 Llama 기반 증류 모델
+- 로컬 DeepSeek에 남는 질문은 학습 데이터입니다. 확인한 범위에서 DeepSeek는 이 모델들의 학습에 사용된 데이터를 전부 설명한 문서를 공개하지 않았습니다. 의료, 법률, 공공 부문 같은 고보증 환경에서는 로컬 배포에서도 이 점이 관련될 수 있습니다. Qwen과 Llama의 모델 카드는 학습 데이터에 대해 상세한 정도가 다른 정보를 제공하므로, 사례에 맞게 모델 카드를 비교하십시오.
+- 이 페이지는 공개된 자료(예: [DeepSeek 개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(2026년 2월 10일판)과 여기에 링크한 감독 당국 공개 자료, 2026년 12월 22일 확인)에 기반한 일반 정보이며 법률 자문이 아닙니다. 위험 표는 PromptQuorum의 편집상 평가이며 데이터 보호 당국의 순위가 아닙니다. 당국에 관한 서술은 표시한 날짜에 공개된 내용을 설명하며, 이후 결정이 있을 수 있습니다. 구체적인 사례는 데
+- DeepSeek로 이전 없음, 라이선스는 카드 참조
+- Alibaba로 이전 없음, 라이선스는 카드 참조
+- 미국 업체, EU 지역은 위험을 줄일 뿐 제거 못함
+- DeepSeek의 어떤 이용 방식이 데이터를 중국으로 보냅니까?
+- DeepSeek의 웹사이트, 앱, API는 DeepSeek가 운영하는 호스팅형 서비스이며, [개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)은 개인정보가 중화인민공화국에 저장된다고 밝히고 있습니다. 계획 목적상 PromptQuorum은 세 가지를 모두 중국으로의 이전으로 취급합니다. 다운로드해 자체 하드웨어에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않습니다. DeepSeek 모델을 제공하는 제3자 호스트는 별도
+- SCCs는 GDPR 제46조에 따른 이전 수단의 하나입니다. DeepSeek의 처리방침은 필요한 경우 적절한 보호조치를 사용한다고만 밝히며, EU 고객을 위한 SCCs나 데이터 처리 계약의 공개된 제공은 찾지 못했습니다(2026년 12월 22일 확인). 의존하기 전에 DeepSeek에 서면으로 문의하십시오. 중국의 공개 의무를 따져 보는 이전 영향 평가도 필요합니다. EDPB 권고 01/2020에 따르면 본질적으로 동등한 보호 수준을 보장할 보완 조치가 없다면 이전은 피하거나 중단하거나 종료해야 합니다. 개인정보가 아닌 데이터(코드
+- 아닙니다. DeepSeek R1은 MIT 라이선스로 Hugging Face에 배포된 오픈 가중치 모델입니다. DeepSeek API([api.deepseek.com](https://api.deepseek.com))는 중국에 서버를 둔 별도의 클라우드 서비스입니다. GDPR 이전 위험은 API에 적용되며 가중치에는 해당되지 않습니다. Ollama로 R1을 로컬에서 실행하면 프롬프트가 어디로도 전송되지 않습니다. 작은 태그는 증류 모델이라는 점에 유의하십시오. <code>ollama run deepseek-r1:7b</code>는 Qw
+- DeepSeek의 개인정보 처리방침은 EU 이용자에 대해 무엇을 말합니까?
+- [처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(최종 업데이트 2026년 2월 10일)은 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.를 개인정보 처리자로 지정하고, 개인정보가 중화인민공화국에 저장되며 데이터가 모델 학습 및 개선에 사용될 수 있고 이용자 권리 중에 거부(opt-out)가 포함되어 있다고 밝힙니다. EEA, 스위스, 영국에 대해서는 법적 근거와 열람·삭제 등의 권리를 제시하고, Pr
+- EU 데이터 보호 당국이 DeepSeek에 조치를 취했습니까? 금지되어 있습니까?
+- 이탈리아 Garante는 2025년 1월 30일 즉시 효력으로 DeepSeek의 이탈리아 이용자 데이터 처리를 제한하도록 명령했으며, 그 사유로 EU 내 대리인 부재와 데이터의 중국 저장 등을 들었습니다([명령, 이탈리아어](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477)). 2026년 12월 22일 기준으로 Garante의 후속 결정은 찾지 못했습니다. 2025년 6월 27일 베를린 데이터 보호 책임자는 2025년 5월 6일 요청(앱 삭제, 중
+- EU 밖의 당국도 DeepSeek에 조치를 취했습니까?
+- 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하지만 위원회는 독립 법인으로 기술한 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능을 추가하고 한국어 처리방침을 위원회에 제출했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다(
+- DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
+- 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
