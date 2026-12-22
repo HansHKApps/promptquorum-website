@@ -1664,7 +1664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'São declarações do fabricante, não resultados de auditoria, e não há código-fonte publicado. A PromptQuorum não inspecionou o tráfego de rede do app. Gravar telas e reuniões pode captar informações de outras pessoas, então verifique as regras de consentimento do seu caso; isto não é aconselhamento jurídico.',
+            text: 'São declarações do fabricante, não resultados de auditoria, e não há código-fonte publicado. O PromptQuorum não inspecionou o tráfego de rede do app. Gravar telas e reuniões pode captar informações de outras pessoas, então verifique as regras de consentimento do seu caso; isto não é aconselhamento jurídico.',
           },
         ],
       },
@@ -1696,7 +1696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'O que não foi possível verificar',
         items: [
-          '**Resultados com modelos locais.** A PromptQuorum não executou nenhum modelo local com o app, então qualidade das respostas, velocidade e hardware necessário são desconhecidos; o site não informa requisitos de sistema além do sistema operacional.',
+          '**Resultados com modelos locais.** O PromptQuorum não executou nenhum modelo local com o app, então qualidade das respostas, velocidade e hardware necessário são desconhecidos; o site não informa requisitos de sistema além do sistema operacional.',
           '**Segurança e auditorias.** Não há código-fonte nem auditoria independente publicados. O PromptQuorum não leu nenhuma indicação do país de constituição, e não se informa onde ocorre o processamento da OpenAI.',
           '**Versão do Windows.** O link MSI serviu em 22 de dezembro de 2026 uma pasta chamada 4.5.135, e o site não diz se é a versão do app. O app para Mac traz números de versão 0.x iniciais e compilações pré-lançamento recentes.',
           '**Alcance do Pro Offline.** A página menciona atualizações e novidades vitalícias, mas uma segunda lista de recursos não tem título, então o PromptQuorum não soube dizer se esses extras estão incluídos.',
