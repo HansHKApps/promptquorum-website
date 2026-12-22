@@ -5658,7 +5658,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 253,
+    "totalCount": 254,
     "capped": true
   },
   "Piper TTS": {
@@ -7369,6 +7369,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "haplo-ai-review",
+        "title": "Haplo AI Review: Offline Chat and Image App for iPhone and Mac",
+        "url": "/power-local-llm/haplo-ai-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "lekh-ai-review",
         "title": "Lekh AI Review: On-Device AI Chat, Image Tools and a Local API Server for iPhone and iPad",
         "url": "/power-local-llm/lekh-ai-review",
@@ -7428,14 +7436,6 @@
         "slug": "galaxy-s26-local-ai-on-device-2026",
         "title": "Running Local AI on the Galaxy S26: On-Device AI Explained (2026)",
         "url": "/local-llms/galaxy-s26-local-ai-on-device-2026",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "controlnet-review",
-        "title": "ControlNet Review: Structural Control for Stable Diffusion",
-        "url": "/power-local-llm/controlnet-review",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
@@ -16097,6 +16097,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "haplo-ai-review",
+        "title": "Haplo AI Review: Offline Chat and Image App for iPhone and Mac",
+        "url": "/power-local-llm/haplo-ai-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "mlxhub-review",
         "title": "MLXHub Review: On-Device MLX Chat and LAN Server for iPhone and iPad",
         "url": "/power-local-llm/mlxhub-review",
@@ -16125,14 +16133,6 @@
         "title": "On-Device AI Translator Review: Offline LLM Translation for iPhone",
         "url": "/power-local-llm/on-device-ai-translator-review",
         "dateModified": "2026-12-18",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "honey-llm-review",
-        "title": "Honey LLM Review: Offline AI Chat and Document Q&A for Android",
-        "url": "/power-local-llm/honey-llm-review",
-        "dateModified": "2026-12-15",
         "tier": "mentioned"
       }
     ],
@@ -16604,7 +16604,7 @@
         "slug": "haplo-ai-review",
         "title": "Haplo AI Review: Offline Chat and Image App for iPhone and Mac",
         "url": "/power-local-llm/haplo-ai-review",
-        "dateModified": "2026-10-24",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
