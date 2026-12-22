@@ -9,8 +9,8 @@
 // LICENSE: Apache-2.0 (GitHub API spdx_id + LICENSE file); releases before 2.0 were MPL 2.0 (README).
 // PRICE = freemium: homepage lists the open-source tools as free and an enterprise tier as "Custom pricing" (Hancom Semantix Engine: OCR, layout, tables, charts,
 // formulas, captioning); Accessure has its own enterprise tier (PDF/UA export, validation, remediation). No published price (requests via opendataloader.org/contact). "Hancom Data Loader" is a separate planned enterprise product ("Coming Soon"), not part of the core.
-// LOCALITY = local: README "100% locally", "No API calls, no data transmission"; homepage "No API keys, no cloud". Caveat: hybrid mode
-// (AI backend, OCR) starts a local HybridServer on 127.0.0.1 but can be pointed at any remote URL with --hybrid-url, then data goes where the
+// LOCALITY = local: README "100% locally", "No API calls, no data transmission"; product page (opendataloader.org/dataloader) "No API keys, no cloud". Caveat: hybrid mode
+// (AI backend, OCR): README says the Python HybridServer helper listens on 127.0.0.1, but the hybrid-mode docs list --host default 0.0.0.0 for the standalone server (set it yourself); --hybrid-url accepts any remote URL, then data goes where the
 // user points it. Hybrid docs 2026-12-22: only docling-fast is Available; Hancom, Azure and Google backends are Planned; without --hybrid nothing leaves the machine. Telemetry: no statement found = UNVERIFIED.
 // HARDWARE: README says no GPU required (CPU is the baseline); NVIDIA Nemotron OCR is an optional Linux x86_64 + CUDA extra. No RAM figure published.
 // PLATFORMS: the project publishes no OS list. Verified: PyPI classifier "Operating System :: OS Independent", runtime = Java 11+ JVM + Python 3.11+
