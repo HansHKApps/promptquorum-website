@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 462,
+    "totalCount": 463,
     "capped": true
   },
   "llama.cpp": {
@@ -18427,6 +18427,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "OpenFlowKit": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openflowkit-review",
+        "title": "OpenFlowKit Review: Local-First Diagram Canvas with MCP, Repo Maps and Optional AI",
+        "url": "/power-local-llm/openflowkit-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Kiln": {
