@@ -201,6 +201,7 @@ import { app as app_orcah_studio } from './apps/orcah-studio'
 import { app as app_affine } from './apps/affine'
 import { app as app_grist } from './apps/grist'
 import { app as app_silverbullet } from './apps/silverbullet'
+import { app as app_netron } from './apps/netron'
 import { app as app_docmost } from './apps/docmost'
 import { app as app_pygpt } from './apps/pygpt'
 import { app as app_qownnotes } from './apps/qownnotes'
@@ -950,6 +951,7 @@ export const localAiApps: ToolRecord[] = [
   app_affine,
   app_grist,
   app_silverbullet,
+  app_netron,
   app_docmost,
   app_pygpt,
   app_qownnotes,

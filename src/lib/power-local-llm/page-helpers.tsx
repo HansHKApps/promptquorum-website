@@ -1350,6 +1350,7 @@ const HUB_THEMES: Array<{
       'docmost-review',
       'qownnotes-review',
       'grist-review',
+      'netron-review',
       'pygpt-review',
       'kelivo-review',
       '5ire-review',
