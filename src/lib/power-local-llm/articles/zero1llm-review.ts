@@ -1390,7 +1390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Test de Zero1LLM : chat local avec recherche web et contrôle du navigateur',
     seoTitle: 'Test de Zero1LLM : chat local avec recherche web',
     intro: 'Zero1LLM est une application pour Windows, Mac Apple Silicon, Linux et Android qui, selon son site, exécute des modèles ouverts sur votre appareil et ajoute la recherche web avec sources, le travail sur fichiers et graphiques et un navigateur IA soumis à autorisation. Ce test reflète [zero1llm.ai](https://www.zero1llm.ai/) tel que lu le 22 décembre 2026, quand les téléchargements Windows et Linux étaient en version 0.4.0 et celui du Mac en version 0.3.0.',
-    metaDescription: 'Test de Zero1LLM : IA locale sur Windows, Mac, Linux et Android avec recherche web, chat sur fichiers, navigateur. Prix et confidentialité selon l’éditeur',
+    metaDescription: 'Test de Zero1LLM : IA locale sur Windows, Mac, Linux et Android avec recherche web, chat sur fichiers, navigateur. Prix et confidentialité selon l’éditeur.',
     twitterDescription: 'Test de Zero1LLM : des modèles ouverts sur votre appareil, avec recherche web et lecture de fichiers. Plateformes, installation, offres et données.',
     audience: 'Les personnes qui comparent des applications de chat IA locales et veulent savoir ce que Zero1LLM exige, coûte, comment il s’installe et quelles données quittent l’appareil.',
     readTime: '8 min de lecture',
@@ -3291,7 +3291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '下载': '[zero1llm.ai/privacy](https://www.zero1llm.ai/privacy)',
           },
         ],
-        note: '评测的桌面版本：Windows 和 Linux 为 0.4.0，下载服务器上的安装包日期为 2026 年 12 月 22 日；Mac 为 0.3.0，日期为 2026 年 12 月 1 日。下载页将应用标为 0.4.0，但 Mac 文件仍是 0.3.0。Android 页面显示 2026 年 12 月 16 日更新，因此目前查到的最新更新为 2026 年 12 月 22 日。[安装指南](https://www.zero1llm.ai/docs/install)称 Windows 安装程序带代码签名，Mac 应用已由 Apple 签名并公证；PromptQuorum 未核实。下载页称暂不支持 Intel Mac，安装指南只列出 Apple Silicon。Fedora 可用下载页提供的一行命令安装；官网首页将 App Store 版标为即将推出。未找到公开的版本说明。',
+        note: '官网列出的桌面版本：Windows 和 Linux 为 0.4.0，下载服务器上的安装包日期为 2026 年 12 月 22 日；Mac 为 0.3.0，日期为 2026 年 12 月 1 日。下载页将应用标为 0.4.0，但 Mac 文件仍是 0.3.0。Android 页面显示 2026 年 12 月 16 日更新，因此目前查到的最新更新为 2026 年 12 月 22 日。[安装指南](https://www.zero1llm.ai/docs/install)称 Windows 安装程序带代码签名，Mac 应用已由 Apple 签名并公证；PromptQuorum 未核实。下载页称暂不支持 Intel Mac，安装指南只列出 Apple Silicon。Fedora 可用下载页提供的一行命令安装；官网首页将 App Store 版标为即将推出。未找到公开的版本说明。',
       },
       requirements: {
         id: 'requirements',
