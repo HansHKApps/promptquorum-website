@@ -125470,5 +125470,33 @@
       "period": "2026-11-25..2026-12-22 (EN page, 28d; DE queries 90d)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "135ff063-7ef1-4156-97d1-f538c699b08f",
+    "slug": "/power-local-llm/linkwarden-review",
+    "date": "2026-12-22T06:14:02.768Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "5 FAQs",
+        "new": "9 FAQs"
+      }
+    ],
+    "reason": "Full refresh 2026-12-22: 4 new FAQs (MCP, login pages, SSO, memory), Linkding row, release 2.17.0 facts; title and meta unchanged",
+    "queries": [
+      "linkwarden",
+      "linkwarden ai",
+      "linkwarden mcp",
+      "what is linkwarden",
+      "linkwarden github"
+    ],
+    "baseline": {
+      "position": 19.45,
+      "impressions": 573,
+      "clicks": 1,
+      "ctr": 0.0017452006980802793,
+      "period": "28d 2026-11-25 to 2026-12-22 (EN page)"
+    },
+    "deployedAt": null
   }
 ]

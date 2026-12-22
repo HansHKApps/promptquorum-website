@@ -891,6 +891,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'docsgpt-review',
   'notely-voice-review',
   'voiceink-review',
+  'macparakeet-review',
+  'murmure-review',
   'affine-review',
   'deepchat-review',
   'open-notebook-review',
