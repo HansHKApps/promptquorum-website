@@ -45,7 +45,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Accepting either signal does the opposite: fewer misses, more false alarms',
           'Built with standard Home Assistant template sensors or multi-condition triggers',
         ],
-        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -125,7 +124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Off-delay per room: the ESP32 guide suggests starting points of 5 to 15 seconds in a hallway and 30 to 120 seconds in a bedroom, and keeping a separate, longer delay in Home Assistant before the light switches off. In ESPHome, [binary sensor filters](https://esphome.io/components/binary_sensor/) such as delayed_off do this on the device; Home Assistant template binary sensors have delay_off.',
           'Door-contact evidence: a [Home Assistant community post](https://community.home-assistant.io/t/ha-soft-presence-sensor-fusion-for-reliable-room-occupancy/1018327) (22 July 2026, read on 22 December 2026) describes a custom integration that treats a door that has stayed closed since someone was last seen as evidence the room is still occupied. This is the project\'s own description; PromptQuorum has not tested it.',
           'Keep the raw sensors as separate entities next to the fused one, so you can see which input caused a wrong result. Fuse on the device in ESPHome when the rule is simple, or in Home Assistant when it needs several integrations.',
-          'Product example: the TP-Link Tapo T150 offers a hybrid mode that combines radar and PIR. The [TP-Link Japan support FAQ](https://www.tp-link.com/jp/support/faq/5066/) (dated 15 December 2026, read on 22 December 2026) says its fusion mechanism needs both the PIR sensor and the millimetre-wave radar to trigger to confirm presence, and that it cannot guarantee consistent monitoring during sleep.',
+          'Product example: the TP-Link Tapo T150 offers a hybrid mode that combines radar and PIR. The [TP-Link support FAQ](https://www.tp-link.com/en/support/faq/5066/) (dated 15 December 2026, read on 22 December 2026) says its fusion mechanism needs both the PIR sensor and the millimetre-wave radar to trigger to confirm presence, and that it cannot guarantee consistent monitoring during sleep.',
         ],
       },
       weightedFusion: {
@@ -271,7 +270,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gilt jedes Signal, ist es umgekehrt: weniger verpasste Ereignisse, mehr Fehlalarme',
           'Umgesetzt mit Standard-Template-Sensoren oder Multi-Condition-Triggern in Home Assistant',
         ],
-        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -287,7 +285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Sensorfusion kombiniert mehrere Sensortypen (Radar, Bewegung, Kontakt, Kamera) zu einer Automatisierungsentscheidung, und die gewählte Regel bestimmt, ob Fehlalarme oder verpasste Ereignisse sinken.' },
-      { type: 'plain-terms', content: 'Ein einzelner Sensor kann auf seine eigene Art falsch liegen: Ein Bewegungssensor kann jemanden übersehen, der still sitzt, ein Türsensor weiß nicht, wer die Tür geöffnet hat. Sensorfusion heißt, eine Automatisierung zu schreiben, die mehr als einen Sensor prüft. Handelt sie nur bei Übereinstimmung, gibt sie tendenziell seltener Fehlalarm, kann aber echte Ereignisse verpassen; handelt sie, sobald einer anschlägt, verpasst sie weniger, löst aber womöglich öfter fälschlich aus.' },
+      { type: 'plain-terms', content: 'Ein einzelner Sensor kann auf seine eigene Art falsch liegen: Ein Bewegungssensor kann jemanden übersehen, der still sitzt, ein Türsensor weiß nicht, wer die Tür geöffnet hat. Sensorfusion heißt, eine Automatisierung zu schreiben, die mehr als einen Sensor prüft. Handelt sie nur bei Übereinstimmung, löst sie tendenziell seltener Fehlalarme aus, kann aber echte Ereignisse verpassen; handelt sie, sobald einer anschlägt, verpasst sie weniger, löst aber womöglich öfter fälschlich aus.' },
     ],
     sections: {
       tldr: {
@@ -495,7 +493,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Accepter l\'un ou l\'autre fait l\'inverse : moins d\'événements manqués, plus de fausses alertes',
           'Construit avec des capteurs modèles ou des déclencheurs multi-conditions standard de Home Assistant',
         ],
-        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -575,20 +572,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Délai d\'extinction par pièce : le guide ESP32 propose comme points de départ 5 à 15 secondes dans un couloir et 30 à 120 secondes dans une chambre, et de garder dans Home Assistant un délai distinct, plus long, avant d\'éteindre la lumière. Dans ESPHome, les [filtres de capteur binaire](https://esphome.io/components/binary_sensor/) comme delayed_off le font sur l\'appareil ; les capteurs binaires modèles de Home Assistant ont delay_off.',
           'Contact de porte comme indice : un [message de la communauté Home Assistant](https://community.home-assistant.io/t/ha-soft-presence-sensor-fusion-for-reliable-room-occupancy/1018327) (22 juillet 2026, lu le 22 décembre 2026) décrit une intégration personnalisée qui considère une porte restée fermée depuis la dernière détection comme un indice que la pièce reste occupée. C\'est la description du projet lui-même ; PromptQuorum ne l\'a pas testé.',
           'Conservez les capteurs bruts comme entités distinctes à côté du capteur fusionné, pour voir quelle entrée a causé un mauvais résultat. Fusionnez sur l\'appareil dans ESPHome quand la règle est simple, ou dans Home Assistant quand elle fait intervenir plusieurs intégrations.',
-          'Exemple de produit : le TP-Link Tapo T150 propose un mode hybride qui combine radar et PIR. La [FAQ d\'assistance de TP-Link France](https://www.tp-link.com/fr/support/faq/5066/) (datée du 15 décembre 2026, lu le 22 décembre 2026) indique que son mécanisme de fusion exige que le capteur PIR et le radar à ondes millimétriques se déclenchent tous les deux pour confirmer la présence, et qu\'il ne peut pas garantir une surveillance continue pendant le sommeil.',
+          'Exemple de produit : le TP-Link Tapo T150 propose un mode hybride qui combine radar et PIR. La [FAQ d\'assistance de TP-Link France](https://www.tp-link.com/fr/support/faq/5066/) (date affichée sur la page : 6 août 2026, lu le 22 décembre 2026) indique que son mécanisme de fusion exige que le capteur PIR et le radar à ondes millimétriques se déclenchent tous les deux pour confirmer la présence, et qu\'il ne peut pas garantir une surveillance continue pendant le sommeil.',
         ],
       },
       weightedFusion: {
         id: 'weighted-fusion',
         title: 'Fusion pondérée et robustesse',
         content:
-          '**Quand de simples règles ET/OU ne suffisent pas, le capteur binaire bayésien de Home Assistant pondère les capteurs de façon probabiliste : chaque observation fait monter ou descendre une probabilité, et le capteur s’active dès qu’elle dépasse un seuil.**',
+          '**Quand de simples règles ET/OU ne suffisent pas, le capteur binaire bayésien de Home Assistant pondère les capteurs de façon probabiliste : chaque observation fait monter ou descendre une probabilité, et le capteur s\'active dès qu\'elle dépasse un seuil.**',
         items: [
-          'Capteur binaire bayésien : vous définissez un a priori (la probabilité de base), puis vous donnez à chaque observation (un état, une plage numérique ou un template) un prob_given_true et un prob_given_false. Le capteur s’active lorsque la probabilité obtenue dépasse probability_threshold (0,5 par défaut). Configuration dans l’interface (pourcentages) ou en YAML (valeurs de 0 à 1).',
-          'Choisissez une logique de template fixe quand la règle tient en une phrase (radar OU déclenchement PIR récent). Choisissez le capteur bayésien quand plusieurs signaux imparfaits — radar, PIR, un interrupteur, la présence d’un téléphone — apportent chacun une preuve partielle. Vous estimez vous-même les probabilités : commencez simple, puis ajustez.',
-          'Ajoutez un délai d’extinction (delay off) au capteur binaire template fusionné pour que de brèves interruptions entre les relevés ne basculent pas une pièce sur « inoccupée ». Les capteurs binaires template prennent en charge delay_on et delay_off en YAML et sous « Options supplémentaires » dans l’assistant d’interface.',
+          'Capteur binaire bayésien : vous définissez un a priori (la probabilité de base), puis vous donnez à chaque observation (un état, une plage numérique ou un template) un prob_given_true et un prob_given_false. Le capteur s\'active lorsque la probabilité obtenue dépasse probability_threshold (0,5 par défaut). Configuration dans l\'interface (pourcentages) ou en YAML (valeurs de 0 à 1).',
+          'Choisissez une logique de template fixe quand la règle tient en une phrase (radar OU déclenchement PIR récent). Choisissez le capteur bayésien quand plusieurs signaux imparfaits — radar, PIR, un interrupteur, la présence d\'un téléphone — apportent chacun une preuve partielle. Vous estimez vous-même les probabilités : commencez simple, puis ajustez.',
+          'Ajoutez un délai d\'extinction (delay off) au capteur binaire template fusionné pour que de brèves interruptions entre les relevés ne basculent pas une pièce sur « inoccupée ». Les capteurs binaires template prennent en charge delay_on et delay_off en YAML et sous « Options supplémentaires » dans l\'assistant d\'interface.',
           'Traitez volontairement les entrées hors ligne : une entité template est disponible par défaut tant que vous ne configurez pas de template de disponibilité, donc un capteur source hors ligne échoue simplement à son test « on ». Vérifiez la disponibilité des sources dans le template si une entrée manquante ne doit pas être lue comme « aucune activité ».',
-          'Pour la fusion environnementale, l’assistant Min/Max combine deux capteurs ou plus partageant la même unité en moyenne, médiane, minimum ou maximum (assistant d’interface ou YAML).',
+          'Pour la fusion environnementale, l\'assistant Min/Max combine deux capteurs ou plus partageant la même unité en moyenne, médiane, minimum ou maximum (assistant d\'interface ou YAML).',
         ],
       },
       moreSignals: {
@@ -624,8 +621,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'La fusion de capteurs ajoute-t-elle une complexité d\'automatisation notable ?', a: 'Un peu : vous écrivez un capteur modèle avec une logique combinée au lieu de pointer une automatisation directement vers un seul capteur. Pour les automatisations importantes, comme les notifications de sécurité, cela peut réduire les déclenchements erronés, mais la règle choisie décide quelle erreur diminue.' },
           { q: 'Puis-je fusionner le raisonnement d\'un LLM local avec des données de capteurs ?', a: 'Oui — une fois que les données de capteurs fusionnées sont exposées comme une entité Home Assistant standard, une automatisation LLM (voir le guide des automatisations IA) peut raisonner dessus de la même manière que sur tout autre capteur, en ajoutant potentiellement une logique contextuelle supplémentaire.' },
           { q: 'Est-ce la même chose qu\'un jumeau numérique domestique ?', a: 'Lié mais plus étroit — la fusion de capteurs combine quelques capteurs pour une décision d\'automatisation spécifique. Un jumeau numérique (voir ce guide) est un modèle plus large et continu de l\'état de toute la maison dont de nombreuses automatisations pourraient tirer parti.' },
-          { q: 'Quand utiliser le capteur bayésien plutôt qu’un capteur template ?', a: 'Utilisez un capteur template quand une règle ET/OU simple suffit. Utilisez le capteur binaire bayésien quand plusieurs signaux imparfaits apportent chacun une preuve partielle et que vous voulez les pondérer selon leur fiabilité — il exige un a priori et des probabilités par observation que vous estimez vous-même.' },
-          { q: 'Que se passe-t-il pour un capteur fusionné quand une entrée passe hors ligne ?', a: 'Par défaut, un capteur template reste disponible et une entrée hors ligne ne remplit simplement pas sa condition : le résultat fusionné peut donc être faux sans avertissement. Ajoutez un template de disponibilité ou vérifiez les états d’entrée si le résultat ne doit pas être cru lorsqu’une entrée manque.' },
+          { q: 'Quand utiliser le capteur bayésien plutôt qu\'un capteur template ?', a: 'Utilisez un capteur template quand une règle ET/OU simple suffit. Utilisez le capteur binaire bayésien quand plusieurs signaux imparfaits apportent chacun une preuve partielle et que vous voulez les pondérer selon leur fiabilité — il exige un a priori et des probabilités par observation que vous estimez vous-même.' },
+          { q: 'Que se passe-t-il pour un capteur fusionné quand une entrée passe hors ligne ?', a: 'Par défaut, un capteur template reste disponible et une entrée hors ligne ne remplit simplement pas sa condition : le résultat fusionné peut donc être faux sans avertissement. Ajoutez un template de disponibilité ou vérifiez les états d\'entrée si le résultat ne doit pas être cru lorsqu\'une entrée manque.' },
           { q: 'La fusion de capteurs fonctionne-t-elle avec des animaux ?', a: 'Pas automatiquement. La FAQ d\'assistance de TP-Link pour le Tapo T150 indique que le mouvement d\'un animal peut déclencher à la fois son PIR et son radar ; exiger les deux ne supprime donc pas ces déclenchements. Testez avec les animaux dans la pièce et réglez emplacement, sensibilité et délai d\'extinction.' },
           { q: 'Comment fonctionne la fusion de capteurs de sécurité, et peut-elle déclencher une alarme ?', a: 'La fusion de capteurs de sécurité combine généralement un contact de porte avec le mouvement, le radar ou la détection de personnes par caméra, afin qu\'une notification se déclenche lorsqu\'ils concordent. Exiger l\'accord peut manquer une vraie entrée que la caméra ne voit pas : pour tout ce qui touche à la sécurité, alertez donc sur l\'un ou l\'autre signal. PromptQuorum ne recommande pas un capteur fusionné comme seule entrée pour des alarmes, le chauffage ou d\'autres fonctions de sécurité ; c\'est une précaution, pas un avis juridique ou électrique.' },
           { q: 'Quels signaux supplémentaires ajouter au radar et au PIR ?', a: 'Les contacts de porte, capteurs de luminosité, le suivi d\'appareils BLE (par exemple l\'intégration Bermuda) et les capteurs d\'occupation Matter peuvent ajouter des indices. La détection Wi-Fi dispose d\'une norme publiée (IEEE 802.11bf-2025), mais cet article ne couvre pas d\'intégration Home Assistant pour elle.' },
@@ -671,8 +668,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'La fusion de capteurs ajoute-t-elle une complexité d\'automatisation notable ?', acceptedAnswer: { '@type': 'Answer', text: 'Un peu : vous écrivez un capteur modèle avec une logique combinée au lieu de pointer une automatisation directement vers un seul capteur. Pour les automatisations importantes, comme les notifications de sécurité, cela peut réduire les déclenchements erronés, mais la règle choisie décide quelle erreur diminue.' } },
         { '@type': 'Question', name: 'Puis-je fusionner le raisonnement d\'un LLM local avec des données de capteurs ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui — une fois que les données de capteurs fusionnées sont exposées comme une entité Home Assistant standard, une automatisation LLM (voir le guide des automatisations IA) peut raisonner dessus de la même manière que sur tout autre capteur, en ajoutant potentiellement une logique contextuelle supplémentaire.' } },
         { '@type': 'Question', name: 'Est-ce la même chose qu\'un jumeau numérique domestique ?', acceptedAnswer: { '@type': 'Answer', text: 'Lié mais plus étroit — la fusion de capteurs combine quelques capteurs pour une décision d\'automatisation spécifique. Un jumeau numérique (voir ce guide) est un modèle plus large et continu de l\'état de toute la maison dont de nombreuses automatisations pourraient tirer parti.' } },
-        { '@type': 'Question', name: 'Quand utiliser le capteur bayésien plutôt qu’un capteur template ?', acceptedAnswer: { '@type': 'Answer', text: 'Utilisez un capteur template quand une règle ET/OU simple suffit. Utilisez le capteur binaire bayésien quand plusieurs signaux imparfaits apportent chacun une preuve partielle et que vous voulez les pondérer selon leur fiabilité — il exige un a priori et des probabilités par observation que vous estimez vous-même.' } },
-        { '@type': 'Question', name: 'Que se passe-t-il pour un capteur fusionné quand une entrée passe hors ligne ?', acceptedAnswer: { '@type': 'Answer', text: 'Par défaut, un capteur template reste disponible et une entrée hors ligne ne remplit simplement pas sa condition : le résultat fusionné peut donc être faux sans avertissement. Ajoutez un template de disponibilité ou vérifiez les états d’entrée si le résultat ne doit pas être cru lorsqu’une entrée manque.' } },
+        { '@type': 'Question', name: 'Quand utiliser le capteur bayésien plutôt qu\'un capteur template ?', acceptedAnswer: { '@type': 'Answer', text: 'Utilisez un capteur template quand une règle ET/OU simple suffit. Utilisez le capteur binaire bayésien quand plusieurs signaux imparfaits apportent chacun une preuve partielle et que vous voulez les pondérer selon leur fiabilité — il exige un a priori et des probabilités par observation que vous estimez vous-même.' } },
+        { '@type': 'Question', name: 'Que se passe-t-il pour un capteur fusionné quand une entrée passe hors ligne ?', acceptedAnswer: { '@type': 'Answer', text: 'Par défaut, un capteur template reste disponible et une entrée hors ligne ne remplit simplement pas sa condition : le résultat fusionné peut donc être faux sans avertissement. Ajoutez un template de disponibilité ou vérifiez les états d\'entrée si le résultat ne doit pas être cru lorsqu\'une entrée manque.' } },
         { '@type': 'Question', name: 'La fusion de capteurs fonctionne-t-elle avec des animaux ?', acceptedAnswer: { '@type': 'Answer', text: 'Pas automatiquement. La FAQ d\'assistance de TP-Link pour le Tapo T150 indique que le mouvement d\'un animal peut déclencher à la fois son PIR et son radar ; exiger les deux ne supprime donc pas ces déclenchements. Testez avec les animaux dans la pièce et réglez emplacement, sensibilité et délai d\'extinction.' } },
         { '@type': 'Question', name: 'Comment fonctionne la fusion de capteurs de sécurité, et peut-elle déclencher une alarme ?', acceptedAnswer: { '@type': 'Answer', text: 'La fusion de capteurs de sécurité combine généralement un contact de porte avec le mouvement, le radar ou la détection de personnes par caméra, afin qu\'une notification se déclenche lorsqu\'ils concordent. Exiger l\'accord peut manquer une vraie entrée que la caméra ne voit pas : pour tout ce qui touche à la sécurité, alertez donc sur l\'un ou l\'autre signal. PromptQuorum ne recommande pas un capteur fusionné comme seule entrée pour des alarmes, le chauffage ou d\'autres fonctions de sécurité ; c\'est une précaution, pas un avis juridique ou électrique.' } },
         { '@type': 'Question', name: 'Quels signaux supplémentaires ajouter au radar et au PIR ?', acceptedAnswer: { '@type': 'Answer', text: 'Les contacts de porte, capteurs de luminosité, le suivi d\'appareils BLE (par exemple l\'intégration Bermuda) et les capteurs d\'occupation Matter peuvent ajouter des indices. La détection Wi-Fi dispose d\'une norme publiée (IEEE 802.11bf-2025), mais cet article ne couvre pas d\'intégration Home Assistant pour elle.' } },
@@ -686,10 +683,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Advanced Local AI',
     heroImage: '/images/sensor-fusion-smart-home-2027-overview-hero-ja.webp',
-    title: 'センサフュージョンの例：レーダーとPIR（2026年）',
-    seoTitle: 'センサフュージョンの例：レーダーとPIR（2026年）',
+    title: 'センサーフュージョン：レーダーとPIRの組み合わせ（2026年）',
+    seoTitle: 'センサーフュージョン：レーダーとPIRの組み合わせ（2026年）',
     intro:
-      'センサフュージョン（センサーフュージョンとも表記されます）とは、モーション、レーダー、接点、カメラ、音声など複数のセンサータイプを組み合わせて1つの自動化判断にすることで、単一のセンサーだけをトリガーにする方法とは異なります。どのルールを選ぶかによって、誤検知か検知漏れのどちらかを減らせることがありますが、通常はもう一方が増えるという代償があります。この記事では、レーダーとモーションを組み合わせた在室検知を例に、このパターンの考え方、Home Assistantでの構築方法、役に立たなくなる場面を解説します。',
+      'センサーフュージョン（センサフュージョンとも表記されます）とは、モーション、レーダー、接点、カメラ、音声など複数のセンサータイプを組み合わせて1つの自動化判断にすることで、単一のセンサーだけをトリガーにする方法とは異なります。どのルールを選ぶかによって、誤検知か検知漏れのどちらかを減らせることがありますが、通常はもう一方が増えるという代償があります。この記事では、レーダーとモーションを組み合わせた在室検知を例に、このパターンの考え方、Home Assistantでの構築方法、役に立たなくなる場面を解説します。',
     metaDescription:
       'スマートホームのセンサーフュージョン：レーダー、PIR、ドア接点のルールが誤検知と検知漏れをどう入れ替えるか、そしてフュージョンが役に立たなくなる場面を解説します。',
     twitterDescription:
@@ -718,7 +715,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'どちらかの信号で動作させると逆になり、見逃しは減りますが誤検知は増えます',
           'Home Assistantの標準的なテンプレートセンサーやマルチ条件トリガーで構築します',
         ],
-        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -792,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**ルールによって、どちらの誤りを受け入れるかが決まります。どちらかの信号で動作させる（OR）と本物のイベントの見逃しは減りやすい一方で誤検知が増えることがあり、両方の一致を求める（AND）と誤検知は減りやすい一方で本物のイベントを逃すことがあり、遅延や保持時間は結果が変わる速さを左右します。**',
         items: [
-          'ORルール：レーダーまたはPIRが在室を報告したら、部屋を在室とみなします。検知漏れのほうが照明が少し長く点灯したままになるよりも煩わしい照明に向いています。[ESP32のmmWaveとPIRのガイド](https://esp32.co.uk/esp32-mmwave-pir-presence-fusion-home-assistant-esphome/)（2026年12月22日に読み取った）は、OR型のフュージョンではレーダーの誤検知はなくならないと指摘しています。カーテンや扇風機でレーダーが在室を報告すれば、融合センサーはそのままオンになります。',
+          'ORルール：レーダーまたはPIRが在室を報告したら、部屋を在室とみなします。検知漏れで照明が消えてしまうほうが、照明が少し長く点灯したままになるよりも煩わしい場面に向いています。[ESP32のmmWaveとPIRのガイド](https://esp32.co.uk/esp32-mmwave-pir-presence-fusion-home-assistant-esphome/)（2026年12月22日に読み取った）は、OR型のフュージョンではレーダーの誤検知はなくならないと指摘しています。カーテンや扇風機でレーダーが在室を報告すれば、融合センサーはそのままオンになります。',
           'PIRが開始し、レーダーが保持する：同じガイドは、PIRの作動で在室を開始し、両方のセンサーが空になるまでレーダーが保持する、より厳格なパターンを紹介しています。ガイドが挙げる代償は、PIRが入室を検知できなければロジックが開始されないことです。',
           'ANDルールまたは高いしきい値：両方が一致したときだけ動作させると誤検知は減りやすい一方で、本物のイベントを逃すことがあります。[Home Assistantのベイジアンのドキュメント](https://www.home-assistant.io/integrations/bayesian/)（2026年12月22日に読み取った）も確率のしきい値について、値を高くすると偽陽性が減り偽陰性が増えると述べています。',
           '部屋ごとのオフ遅延：ESP32のガイドは、出発点として廊下は5〜15秒、寝室は30〜120秒を挙げ、Home Assistant側には照明を消す前に別の、より長い遅延を持たせることを提案しています。ESPHomeではdelayed_offなどの[バイナリセンサーのフィルター](https://esphome.io/components/binary_sensor/)がデバイス上でこれを行い、Home Assistantのテンプレート・バイナリセンサーにはdelay_offがあります。',
@@ -850,7 +846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'テンプレートセンサーではなくベイジアンセンサーを使うのはどんなときですか？', a: '単純なAND/OR規則でロジックを表せるならテンプレートセンサーを使います。複数の不完全な信号がそれぞれ部分的な根拠を持ち、信頼性で重み付けしたい場合はベイジアン・バイナリセンサーを使います。事前確率と各観測の確率が必要で、これらは自分で見積もります。' },
           { q: '入力センサーの1つがオフラインになると、融合センサーはどうなりますか？', a: 'デフォルトではテンプレートセンサーは利用可能のままで、オフラインの入力は条件を満たさないだけなので、警告なしに融合結果が誤る可能性があります。入力が欠けている間は結果を信頼できない場合、可用性テンプレートを追加するか入力の状態を確認してください。' },
           { q: 'センサーフュージョンはペットがいても使えますか？', a: '自動では対応できません。Tapo T150に関するTP-Linkのサポート情報は、ペットの動きがPIRとレーダーの両方を作動させ得ると述べているため、両方の一致を求めてもペットによる作動はなくなりません。ペットが部屋にいる状態で試し、設置位置、感度、オフ遅延を調整してください。' },
-          { q: 'セキュリティ向けのセンサフュージョンはどう動作し、警報を作動させられますか？', a: 'セキュリティ向けのセンサフュージョンは、ドア接点とモーション、レーダー、カメラによる人物検知を組み合わせ、一致したときに通知するのが一般的です。一致を求めると、カメラが捉えなかった実際の侵入を逃すことがあるため、安全に関わる用途ではどちらかの信号で通知してください。PromptQuorumは、融合したセンサーを警報、暖房、その他の安全機能の唯一の入力として使うことを推奨していません。これは予防的な注意であり、法的・電気的な助言ではありません。' },
+          { q: 'セキュリティ向けのセンサーフュージョンはどう動作し、警報を作動させられますか？', a: 'セキュリティ向けのセンサーフュージョンは、ドア接点とモーション、レーダー、カメラによる人物検知を組み合わせ、一致したときに通知するのが一般的です。一致を求めると、カメラが捉えなかった実際の侵入を逃すことがあるため、安全に関わる用途ではどちらかの信号で通知してください。PromptQuorumは、融合したセンサーを警報、暖房、その他の安全機能の唯一の入力として使うことを推奨していません。これは予防的な注意であり、法的・電気的な助言ではありません。' },
           { q: 'レーダーとPIRのほかに、どんな信号を追加できますか？', a: 'ドア接点、照度センサー、BLEによるデバイス追跡（たとえばBermuda統合）、Matterの在室センサーが手がかりを補えます。Wi-Fiセンシングには発行済みの規格（IEEE 802.11bf-2025）がありますが、この記事ではHome Assistantの対応統合は扱いません。' },
         ],
       },
@@ -868,7 +864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'センサフュージョンの例：レーダーとPIR（2026年）',
+      headline: 'センサーフュージョン：レーダーとPIRの組み合わせ（2026年）',
       description:
         'スマートホームのセンサーフュージョン：レーダー、PIR、ドア接点のルールが誤検知と検知漏れをどう入れ替えるか、そしてフュージョンが役に立たなくなる場面を解説します。',
       url: 'https://www.promptquorum.com/ja/smart-home/sensor-fusion-smart-home',
@@ -897,7 +893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'テンプレートセンサーではなくベイジアンセンサーを使うのはどんなときですか？', acceptedAnswer: { '@type': 'Answer', text: '単純なAND/OR規則でロジックを表せるならテンプレートセンサーを使います。複数の不完全な信号がそれぞれ部分的な根拠を持ち、信頼性で重み付けしたい場合はベイジアン・バイナリセンサーを使います。事前確率と各観測の確率が必要で、これらは自分で見積もります。' } },
         { '@type': 'Question', name: '入力センサーの1つがオフラインになると、融合センサーはどうなりますか？', acceptedAnswer: { '@type': 'Answer', text: 'デフォルトではテンプレートセンサーは利用可能のままで、オフラインの入力は条件を満たさないだけなので、警告なしに融合結果が誤る可能性があります。入力が欠けている間は結果を信頼できない場合、可用性テンプレートを追加するか入力の状態を確認してください。' } },
         { '@type': 'Question', name: 'センサーフュージョンはペットがいても使えますか？', acceptedAnswer: { '@type': 'Answer', text: '自動では対応できません。Tapo T150に関するTP-Linkのサポート情報は、ペットの動きがPIRとレーダーの両方を作動させ得ると述べているため、両方の一致を求めてもペットによる作動はなくなりません。ペットが部屋にいる状態で試し、設置位置、感度、オフ遅延を調整してください。' } },
-        { '@type': 'Question', name: 'セキュリティ向けのセンサフュージョンはどう動作し、警報を作動させられますか？', acceptedAnswer: { '@type': 'Answer', text: 'セキュリティ向けのセンサフュージョンは、ドア接点とモーション、レーダー、カメラによる人物検知を組み合わせ、一致したときに通知するのが一般的です。一致を求めると、カメラが捉えなかった実際の侵入を逃すことがあるため、安全に関わる用途ではどちらかの信号で通知してください。PromptQuorumは、融合したセンサーを警報、暖房、その他の安全機能の唯一の入力として使うことを推奨していません。これは予防的な注意であり、法的・電気的な助言ではありません。' } },
+        { '@type': 'Question', name: 'セキュリティ向けのセンサーフュージョンはどう動作し、警報を作動させられますか？', acceptedAnswer: { '@type': 'Answer', text: 'セキュリティ向けのセンサーフュージョンは、ドア接点とモーション、レーダー、カメラによる人物検知を組み合わせ、一致したときに通知するのが一般的です。一致を求めると、カメラが捉えなかった実際の侵入を逃すことがあるため、安全に関わる用途ではどちらかの信号で通知してください。PromptQuorumは、融合したセンサーを警報、暖房、その他の安全機能の唯一の入力として使うことを推奨していません。これは予防的な注意であり、法的・電気的な助言ではありません。' } },
         { '@type': 'Question', name: 'レーダーとPIRのほかに、どんな信号を追加できますか？', acceptedAnswer: { '@type': 'Answer', text: 'ドア接点、照度センサー、BLEによるデバイス追跡（たとえばBermuda統合）、Matterの在室センサーが手がかりを補えます。Wi-Fiセンシングには発行済みの規格（IEEE 802.11bf-2025）がありますが、この記事ではHome Assistantの対応統合は扱いません。' } },
       ],
     },
@@ -925,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**传感器融合把多种传感器类型组合成一个自动化判断，例如在PIR传感器安静之后，只要雷达仍检测到有人，就保持房间为“有人”。要求一致往往能减少误报，但可能漏掉真实事件；任一信号即触发则相反。**',
     quickAnswerTop: {
       zh: {
-        question: '组合多个传感器如何提升家庭自动化的准确性?',
+        question: '组合多个传感器如何提升家庭自动化的准确性？',
         answer:
           '每种传感器都有自己的出错方式：PIR运动传感器可能漏掉静坐不动的人，雷达可能对风扇或宠物等其他运动作出反应，接触传感器只知道开或关。传感器融合就是把它们组合起来的规则，而这条规则决定你拿哪种错误去换另一种。要求一致往往能减少误报，但可能漏掉真实事件；任一信号即触发则相反。Home Assistant的贝叶斯文档对其阈值描述了同样的取舍：较高的值会减少假阳性并增加假阴性。',
         bullets: [
@@ -934,7 +930,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '任一信号即触发则相反：漏报更少，误报更多',
           '使用Home Assistant标准的模板传感器或多条件触发器搭建',
         ],
-        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1020,13 +1015,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'weighted-fusion',
         title: '加权融合与稳健性',
         content:
-          '**当简单的AND/OR规则不够用时,Home Assistant的贝叶斯二元传感器会以概率方式为传感器加权:每个观测会使概率上升或下降,一旦超过阈值,传感器就会变为开启。**',
+          '**当简单的AND/OR规则不够用时，Home Assistant的贝叶斯二元传感器会以概率方式为传感器加权：每个观测会使概率上升或下降，一旦超过阈值，传感器就会变为开启。**',
         items: [
-          '贝叶斯二元传感器:先设定先验概率(prior,即基准概率),再为每个观测(状态、数值范围或模板)给出prob_given_true和prob_given_false。当得出的概率超过probability_threshold(默认0.5)时传感器开启。可在界面(百分比)或YAML(0到1的数值)中配置。',
-          '规则能用一句话说清时(雷达 OR 最近一次PIR触发),选用固定的模板逻辑。当雷达、PIR、灯光开关、手机在家状态等多个不完美信号各自提供部分证据时,选用贝叶斯传感器。概率需要你自己估计,因此先从简单做起再逐步调整。',
-          '为融合后的模板二元传感器添加关闭延迟(delay off),避免传感器上报之间的短暂间隔让房间被误判为无人。模板二元传感器在YAML中支持delay_on和delay_off,在界面辅助元素的“其他选项”中也可设置。',
-          '有意识地处理离线输入:除非配置可用性(availability)模板,模板实体默认可用,因此离线的源传感器只是无法通过“开启”的判断。如果缺失的输入不能被当作“无活动”,请在模板中检查源传感器的可用性。',
-          '对于环境数据融合,Min/Max辅助元素可把两个或更多单位相同的传感器合并为平均值、中位数、最小值或最大值(界面辅助元素或YAML)。',
+          '贝叶斯二元传感器：先设定先验概率（prior，即基准概率），再为每个观测（状态、数值范围或模板）给出prob_given_true和prob_given_false。当得出的概率超过probability_threshold（默认0.5）时传感器开启。可在界面（百分比）或YAML（0到1的数值）中配置。',
+          '规则能用一句话说清时（雷达 OR 最近一次PIR触发），选用固定的模板逻辑。当雷达、PIR、灯光开关、手机在家状态等多个不完美信号各自提供部分证据时，选用贝叶斯传感器。概率需要你自己估计，因此先从简单做起再逐步调整。',
+          '为融合后的模板二元传感器添加关闭延迟（delay off），避免传感器上报之间的短暂间隔让房间被误判为无人。模板二元传感器在YAML中支持delay_on和delay_off，在界面辅助元素的“其他选项”中也可设置。',
+          '有意识地处理离线输入：除非配置可用性（availability）模板，模板实体默认可用，因此离线的源传感器只是无法通过“开启”的判断。如果缺失的输入不能被当作“无活动”，请在模板中检查源传感器的可用性。',
+          '对于环境数据融合，Min/Max辅助元素可把两个或更多单位相同的传感器合并为平均值、中位数、最小值或最大值（界面辅助元素或YAML）。',
         ],
       },
       moreSignals: {
@@ -1056,13 +1051,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '传感器融合需要特殊硬件吗?', a: '不需要——这是一种自动化逻辑模式,用标准的Home Assistant模板传感器和多条件触发器构建,组合你已经拥有的任何传感器即可。' },
+          { q: '传感器融合需要特殊硬件吗？', a: '不需要——这是一种自动化逻辑模式，用标准的Home Assistant模板传感器和多条件触发器构建，组合你已经拥有的任何传感器即可。' },
           { q: '最简单的传感器融合示例是什么？', a: '将雷达在室传感器与PIR运动传感器组合用于在室检测，是常见的入门方式，因为它解决了PIR会漏掉静止不动的人这一局限。TP-Link Tapo T150提供雷达加PIR的混合模式，可作为现成示例。' },
           { q: '传感器融合会明显增加自动化的复杂度吗？', a: '会有一些：你需要编写一个带有组合逻辑的模板传感器，而不是让自动化直接指向单一传感器。对于安全通知这类重要自动化，它可以减少误触发，但所选规则决定减少的是哪一种错误。' },
-          { q: '可以将本地LLM的推理与传感器数据融合吗?', a: '可以——一旦融合后的传感器数据以标准的Home Assistant实体形式暴露出来,LLM自动化(参见AI自动化指南)就可以像处理其他任何传感器一样对其进行推理,并有可能在此基础上添加更多具备上下文感知能力的逻辑。' },
-          { q: '这和家庭数字孪生是一回事吗?', a: '相关但范围更窄——传感器融合是为某一个具体的自动化判断组合少数几个传感器。数字孪生(参见该指南)则是对整个家庭状态更广泛、持续更新的模型,许多自动化都可以从中取用数据。' },
-          { q: '什么时候该用贝叶斯传感器而不是模板传感器?', a: '简单的AND/OR规则就能表达逻辑时,用模板传感器。当多个不完美信号各自提供部分证据、并希望按可靠性加权时,用贝叶斯二元传感器——它需要先验概率和每个观测的概率,这些都要你自己估计。' },
-          { q: '某个输入传感器离线时,融合传感器会怎样?', a: '默认情况下模板传感器保持可用,离线的输入只是不满足其条件,因此融合结果可能在没有任何提示的情况下出错。如果输入缺失时不应信任结果,请添加可用性模板或检查输入状态。' },
+          { q: '可以将本地LLM的推理与传感器数据融合吗？', a: '可以——一旦融合后的传感器数据以标准的Home Assistant实体形式暴露出来，LLM自动化（参见AI自动化指南）就可以像处理其他任何传感器一样对其进行推理，并有可能在此基础上添加更多具备上下文感知能力的逻辑。' },
+          { q: '这和家庭数字孪生是一回事吗？', a: '相关但范围更窄——传感器融合是为某一个具体的自动化判断组合少数几个传感器。数字孪生（参见该指南）则是对整个家庭状态更广泛、持续更新的模型，许多自动化都可以从中取用数据。' },
+          { q: '什么时候该用贝叶斯传感器而不是模板传感器？', a: '简单的AND/OR规则就能表达逻辑时，用模板传感器。当多个不完美信号各自提供部分证据、并希望按可靠性加权时，用贝叶斯二元传感器——它需要先验概率和每个观测的概率，这些都要你自己估计。' },
+          { q: '某个输入传感器离线时，融合传感器会怎样？', a: '默认情况下模板传感器保持可用，离线的输入只是不满足其条件，因此融合结果可能在没有任何提示的情况下出错。如果输入缺失时不应信任结果，请添加可用性模板或检查输入状态。' },
           { q: '传感器融合能应对宠物吗？', a: '不会自动应对。TP-Link关于Tapo T150的支持FAQ称，宠物的移动可能同时触发其PIR和雷达，因此要求两者一致并不能消除宠物触发。请在宠物在场时测试，并留意安装位置、灵敏度和关闭延迟。' },
           { q: '安防传感器融合是如何工作的，能触发警报吗？', a: '安防传感器融合通常把门磁与运动、雷达或摄像头人员检测组合起来，在它们一致时发出通知。要求一致可能漏掉摄像头没拍到的真实进入，因此涉及安全的场景请在任一信号出现时就提醒。PromptQuorum不建议把融合后的传感器作为警报、供暖或其他安全功能的唯一输入；这是预防性建议，不是法律或电气方面的意见。' },
           { q: '除了雷达和PIR，还能加哪些信号？', a: '门磁、光照传感器、BLE设备追踪（例如Bermuda集成）和Matter在室传感器都可以补充线索。Wi-Fi感知已有已发布的标准（IEEE 802.11bf-2025），但本文不涉及相应的Home Assistant集成。' },
@@ -1072,7 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[雷达在室检测:无需摄像头也能感知房间是否有人](/zh/smart-home/radar-presence-sensing-no-camera) — 最常与运动检测组合使用的传感器',
+          '[雷达在室检测：无需摄像头也能感知房间是否有人](/zh/smart-home/radar-presence-sensing-no-camera) — 最常与运动检测组合使用的传感器',
           '[家庭数字孪生详解](/zh/smart-home/home-digital-twin-explained) — 更广泛的全屋状态模型',
           '[用本地LLM打造更智能的家庭自动化](/zh/smart-home/ai-automations-local-llm) — 对融合后的传感器数据进行推理',
           '[基于Frigate的本地AI安全摄像头](/zh/smart-home/local-ai-security-camera) — 安全导向融合中的摄像头部分',
@@ -1103,13 +1098,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'FAQPage',
       inLanguage: 'zh',
       mainEntity: [
-        { '@type': 'Question', name: '传感器融合需要特殊硬件吗?', acceptedAnswer: { '@type': 'Answer', text: '不需要——这是一种自动化逻辑模式,用标准的Home Assistant模板传感器和多条件触发器构建,组合你已经拥有的任何传感器即可。' } },
+        { '@type': 'Question', name: '传感器融合需要特殊硬件吗？', acceptedAnswer: { '@type': 'Answer', text: '不需要——这是一种自动化逻辑模式，用标准的Home Assistant模板传感器和多条件触发器构建，组合你已经拥有的任何传感器即可。' } },
         { '@type': 'Question', name: '最简单的传感器融合示例是什么？', acceptedAnswer: { '@type': 'Answer', text: '将雷达在室传感器与PIR运动传感器组合用于在室检测，是常见的入门方式，因为它解决了PIR会漏掉静止不动的人这一局限。TP-Link Tapo T150提供雷达加PIR的混合模式，可作为现成示例。' } },
         { '@type': 'Question', name: '传感器融合会明显增加自动化的复杂度吗？', acceptedAnswer: { '@type': 'Answer', text: '会有一些：你需要编写一个带有组合逻辑的模板传感器，而不是让自动化直接指向单一传感器。对于安全通知这类重要自动化，它可以减少误触发，但所选规则决定减少的是哪一种错误。' } },
-        { '@type': 'Question', name: '可以将本地LLM的推理与传感器数据融合吗?', acceptedAnswer: { '@type': 'Answer', text: '可以——一旦融合后的传感器数据以标准的Home Assistant实体形式暴露出来,LLM自动化(参见AI自动化指南)就可以像处理其他任何传感器一样对其进行推理,并有可能在此基础上添加更多具备上下文感知能力的逻辑。' } },
-        { '@type': 'Question', name: '这和家庭数字孪生是一回事吗?', acceptedAnswer: { '@type': 'Answer', text: '相关但范围更窄——传感器融合是为某一个具体的自动化判断组合少数几个传感器。数字孪生(参见该指南)则是对整个家庭状态更广泛、持续更新的模型,许多自动化都可以从中取用数据。' } },
-        { '@type': 'Question', name: '什么时候该用贝叶斯传感器而不是模板传感器?', acceptedAnswer: { '@type': 'Answer', text: '简单的AND/OR规则就能表达逻辑时,用模板传感器。当多个不完美信号各自提供部分证据、并希望按可靠性加权时,用贝叶斯二元传感器——它需要先验概率和每个观测的概率,这些都要你自己估计。' } },
-        { '@type': 'Question', name: '某个输入传感器离线时,融合传感器会怎样?', acceptedAnswer: { '@type': 'Answer', text: '默认情况下模板传感器保持可用,离线的输入只是不满足其条件,因此融合结果可能在没有任何提示的情况下出错。如果输入缺失时不应信任结果,请添加可用性模板或检查输入状态。' } },
+        { '@type': 'Question', name: '可以将本地LLM的推理与传感器数据融合吗？', acceptedAnswer: { '@type': 'Answer', text: '可以——一旦融合后的传感器数据以标准的Home Assistant实体形式暴露出来，LLM自动化（参见AI自动化指南）就可以像处理其他任何传感器一样对其进行推理，并有可能在此基础上添加更多具备上下文感知能力的逻辑。' } },
+        { '@type': 'Question', name: '这和家庭数字孪生是一回事吗？', acceptedAnswer: { '@type': 'Answer', text: '相关但范围更窄——传感器融合是为某一个具体的自动化判断组合少数几个传感器。数字孪生（参见该指南）则是对整个家庭状态更广泛、持续更新的模型，许多自动化都可以从中取用数据。' } },
+        { '@type': 'Question', name: '什么时候该用贝叶斯传感器而不是模板传感器？', acceptedAnswer: { '@type': 'Answer', text: '简单的AND/OR规则就能表达逻辑时，用模板传感器。当多个不完美信号各自提供部分证据、并希望按可靠性加权时，用贝叶斯二元传感器——它需要先验概率和每个观测的概率，这些都要你自己估计。' } },
+        { '@type': 'Question', name: '某个输入传感器离线时，融合传感器会怎样？', acceptedAnswer: { '@type': 'Answer', text: '默认情况下模板传感器保持可用，离线的输入只是不满足其条件，因此融合结果可能在没有任何提示的情况下出错。如果输入缺失时不应信任结果，请添加可用性模板或检查输入状态。' } },
         { '@type': 'Question', name: '传感器融合能应对宠物吗？', acceptedAnswer: { '@type': 'Answer', text: '不会自动应对。TP-Link关于Tapo T150的支持FAQ称，宠物的移动可能同时触发其PIR和雷达，因此要求两者一致并不能消除宠物触发。请在宠物在场时测试，并留意安装位置、灵敏度和关闭延迟。' } },
         { '@type': 'Question', name: '安防传感器融合是如何工作的，能触发警报吗？', acceptedAnswer: { '@type': 'Answer', text: '安防传感器融合通常把门磁与运动、雷达或摄像头人员检测组合起来，在它们一致时发出通知。要求一致可能漏掉摄像头没拍到的真实进入，因此涉及安全的场景请在任一信号出现时就提醒。PromptQuorum不建议把融合后的传感器作为警报、供暖或其他安全功能的唯一输入；这是预防性建议，不是法律或电气方面的意见。' } },
         { '@type': 'Question', name: '除了雷达和PIR，还能加哪些信号？', acceptedAnswer: { '@type': 'Answer', text: '门磁、光照传感器、BLE设备追踪（例如Bermuda集成）和Matter在室传感器都可以补充线索。Wi-Fi感知已有已发布的标准（IEEE 802.11bf-2025），但本文不涉及相应的Home Assistant集成。' } },
@@ -1156,7 +1151,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aceptar cualquiera de las señales hace lo contrario: menos eventos perdidos, más falsas alarmas',
           'Se construye con sensores de plantilla o disparadores multicondición estándar de Home Assistant',
         ],
-        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1184,7 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La regla de fusión cambia un error por el otro: exigir coincidencia tiende a reducir las falsas alarmas pero puede perder eventos reales, y aceptar cualquiera de las señales hace lo contrario',
           'Se construye con condiciones de automatización estándar de Home Assistant (disparadores multicondición o sensores de plantilla), sin hardware especial',
           'Patrón común: radar más PIR para ocupación, con un retardo de apagado para que un hueco breve no pase la habitación a vacía',
-          'Con varias señales imperfectas, el sensor binario bayesiano pondera cada una según su fiabilidad en lugar de usar reglas fijas Y/O',
+          'Con varias señales imperfectas, el sensor binario bayesiano pondera cada una según su fiabilidad en lugar de usar reglas fijas AND/OR',
           'Otras señales como BLE, la detección Wi-Fi (IEEE 802.11bf) o los sensores de ocupación Matter pueden aportar indicios, pero tienen sus propios límites',
           'La fusión no corrige una mala colocación, las mascotas ni los errores que comparten todas las entradas; el historial de ocupación puede mostrar cuándo hay gente en casa, así que revisa dónde se guarda',
           'Consulta la guía de detección de presencia por radar para conocer el tipo de sensor que se fusiona con más frecuencia con la detección de movimiento',
@@ -1243,10 +1237,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'weighted-fusion',
         title: 'Fusión ponderada y robustez',
         content:
-          '**Cuando las reglas simples Y/O no bastan, el sensor binario bayesiano de Home Assistant pondera los sensores de forma probabilística: cada observación sube o baja una probabilidad y el sensor se activa cuando supera un umbral.**',
+          '**Cuando las reglas simples AND/OR no bastan, el sensor binario bayesiano de Home Assistant pondera los sensores de forma probabilística: cada observación sube o baja una probabilidad y el sensor se activa cuando supera un umbral.**',
         items: [
           'Sensor binario bayesiano: defines una probabilidad a priori (la probabilidad base) y das a cada observación (un estado, un rango numérico o una plantilla) un prob_given_true y un prob_given_false. El sensor se activa cuando la probabilidad resultante supera probability_threshold (0,5 por defecto). Se configura en la interfaz (porcentajes) o en YAML (valores de 0 a 1).',
-          'Elige lógica de plantilla fija cuando la regla cabe en una frase (radar O un disparo reciente del PIR). Elige el sensor bayesiano cuando varias señales imperfectas — radar, PIR, un interruptor de luz, la presencia de un teléfono — aportan cada una evidencia parcial. Las probabilidades las estimas tú, así que empieza simple y ajusta.',
+          'Elige lógica de plantilla fija cuando la regla cabe en una frase (radar OR un disparo reciente del PIR). Elige el sensor bayesiano cuando varias señales imperfectas — radar, PIR, un interruptor de luz, la presencia de un teléfono — aportan cada una evidencia parcial. Las probabilidades las estimas tú, así que empieza simple y ajusta.',
           'Añade un retardo de apagado (delay off) al sensor binario de plantilla fusionado para que breves huecos entre informes de los sensores no cambien una habitación a “desocupada”. Los sensores binarios de plantilla admiten delay_on y delay_off en YAML y en “Opciones adicionales” del asistente de la interfaz.',
           'Gestiona las entradas sin conexión de forma deliberada: una entidad de plantilla está disponible por defecto salvo que configures una plantilla de disponibilidad, así que un sensor de origen sin conexión simplemente no supera su prueba de “encendido”. Comprueba la disponibilidad de las fuentes en la plantilla si una entrada ausente no debe leerse como “sin actividad”.',
           'Para la fusión ambiental, el asistente Min/Max combina dos o más sensores con la misma unidad en una media, mediana, mínimo o máximo (asistente de la interfaz o YAML).',
@@ -1273,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Errores compartidos: un [artículo de ZimaSpace](https://shop.zimaspace.com/blogs/tech-ai-hub/sensor-fusion-improves-local-presence-detection) (14 de agosto de 2026, leído el 22 de diciembre de 2026) señala que la fusión no puede corregir errores correlacionados, como una habitación mal asignada o un corte de red que retrasa todas las entradas. Corrige primero la colocación: la guía de SONOFF sugiere separar varios sensores de presencia al menos 1,5 m y no orientarlos uno hacia otro.',
           'Mascotas: la FAQ de TP-Link citada arriba dice que el movimiento de una mascota puede activar a la vez el PIR y el radar del Tapo T150, por lo que una regla AND no elimina esos disparos. Prueba la instalación con las mascotas en la habitación.',
           'No es un dispositivo de seguridad: PromptQuorum no recomienda un sensor de presencia fusionado como única entrada para alarmas, calefacción u otras funciones de seguridad. Es una precaución, no asesoramiento legal ni eléctrico.',
-          'Privacidad: la [wiki de Seeed Studio](https://wiki.seeedstudio.com/mmwave_radar_Intro/) (leído el 22 de diciembre de 2026) dice que el radar mmWave no captura imágenes identificables. Aun así, el historial de ocupación puede mostrar cuándo hay gente en casa, y el radar LD2450 informa de posiciones X/Y según la [documentación de ESPHome](https://esphome.io/components/sensor/ld2450/). Mantén estos datos en local cuando puedas. No es asesoramiento legal.',
+          'Privacidad: la [wiki de Seeed Studio](https://wiki.seeedstudio.com/es/mmwave_radar_Intro/) (leído el 22 de diciembre de 2026) dice que el radar mmWave no captura imágenes identificables. Aun así, el historial de ocupación puede mostrar cuándo hay gente en casa, y el radar LD2450 informa de posiciones X/Y según la [documentación de ESPHome](https://esphome.io/components/sensor/ld2450/). Mantén estos datos en local cuando puedas. No es asesoramiento legal.',
         ],
       },
       faqSection: {
@@ -1285,7 +1279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Añade la fusión de sensores una complejidad de automatización notable?', a: 'Algo: escribes un sensor de plantilla con lógica combinada en lugar de apuntar una automatización directamente a un solo sensor. En las automatizaciones importantes, como las notificaciones de seguridad, puede reducir los disparos erróneos, pero la regla que elijas decide qué error baja.' },
           { q: '¿Puedo fusionar el razonamiento de un LLM local con datos de sensores?', a: 'Sí — una vez que los datos de sensores fusionados se exponen como una entidad estándar de Home Assistant, una automatización con LLM (consulta la guía de automatizaciones con IA) puede razonar sobre ellos igual que sobre cualquier otro sensor, añadiendo potencialmente más lógica consciente del contexto.' },
           { q: '¿Es esto lo mismo que un gemelo digital del hogar?', a: 'Está relacionado pero es más limitado — la fusión de sensores combina unos pocos sensores para una decisión de automatización específica. Un gemelo digital (consulta esa guía) es un modelo más amplio y continuo del estado de toda la casa del que muchas automatizaciones podrían nutrirse.' },
-          { q: '¿Cuándo debo usar el sensor bayesiano en lugar de un sensor de plantilla?', a: 'Usa un sensor de plantilla cuando una regla Y/O simple recoja la lógica. Usa el sensor binario bayesiano cuando varias señales imperfectas aporten cada una evidencia parcial y quieras ponderarlas según su fiabilidad: requiere una probabilidad a priori y probabilidades por observación que estimas tú mismo.' },
+          { q: '¿Cuándo debo usar el sensor bayesiano en lugar de un sensor de plantilla?', a: 'Usa un sensor de plantilla cuando una regla AND/OR simple recoja la lógica. Usa el sensor binario bayesiano cuando varias señales imperfectas aporten cada una evidencia parcial y quieras ponderarlas según su fiabilidad: requiere una probabilidad a priori y probabilidades por observación que estimas tú mismo.' },
           { q: '¿Qué ocurre con un sensor fusionado cuando una entrada se queda sin conexión?', a: 'Por defecto, un sensor de plantilla sigue disponible y una entrada sin conexión simplemente no cumple su condición, de modo que el resultado fusionado puede ser erróneo sin aviso. Añade una plantilla de disponibilidad o comprueba los estados de entrada si no debe confiarse en el resultado mientras falte una entrada.' },
           { q: '¿Funciona la fusión de sensores con mascotas?', a: 'No de forma automática. La FAQ de soporte de TP-Link para el Tapo T150 dice que el movimiento de una mascota puede activar a la vez su PIR y su radar, por lo que exigir ambos no elimina esos disparos. Prueba con las mascotas en la habitación y ajusta colocación, sensibilidad y retardo de apagado.' },
           { q: '¿Cómo funciona la fusión de sensores de seguridad y puede activar una alarma?', a: 'La fusión de sensores de seguridad suele combinar un contacto de puerta con movimiento, radar o detección de personas por cámara, de modo que se envía una notificación cuando coinciden. Exigir coincidencia puede perder una entrada real que la cámara no ve, así que para todo lo relacionado con la seguridad avisa con cualquiera de las señales. PromptQuorum no recomienda un sensor fusionado como única entrada para alarmas, calefacción u otras funciones de seguridad; es una precaución, no asesoramiento legal ni eléctrico.' },
@@ -1332,7 +1326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: '¿Añade la fusión de sensores una complejidad de automatización notable?', acceptedAnswer: { '@type': 'Answer', text: 'Algo: escribes un sensor de plantilla con lógica combinada en lugar de apuntar una automatización directamente a un solo sensor. En las automatizaciones importantes, como las notificaciones de seguridad, puede reducir los disparos erróneos, pero la regla que elijas decide qué error baja.' } },
         { '@type': 'Question', name: '¿Puedo fusionar el razonamiento de un LLM local con datos de sensores?', acceptedAnswer: { '@type': 'Answer', text: 'Sí — una vez que los datos de sensores fusionados se exponen como una entidad estándar de Home Assistant, una automatización con LLM (consulta la guía de automatizaciones con IA) puede razonar sobre ellos igual que sobre cualquier otro sensor, añadiendo potencialmente más lógica consciente del contexto.' } },
         { '@type': 'Question', name: '¿Es esto lo mismo que un gemelo digital del hogar?', acceptedAnswer: { '@type': 'Answer', text: 'Está relacionado pero es más limitado — la fusión de sensores combina unos pocos sensores para una decisión de automatización específica. Un gemelo digital (consulta esa guía) es un modelo más amplio y continuo del estado de toda la casa del que muchas automatizaciones podrían nutrirse.' } },
-        { '@type': 'Question', name: '¿Cuándo debo usar el sensor bayesiano en lugar de un sensor de plantilla?', acceptedAnswer: { '@type': 'Answer', text: 'Usa un sensor de plantilla cuando una regla Y/O simple recoja la lógica. Usa el sensor binario bayesiano cuando varias señales imperfectas aporten cada una evidencia parcial y quieras ponderarlas según su fiabilidad: requiere una probabilidad a priori y probabilidades por observación que estimas tú mismo.' } },
+        { '@type': 'Question', name: '¿Cuándo debo usar el sensor bayesiano en lugar de un sensor de plantilla?', acceptedAnswer: { '@type': 'Answer', text: 'Usa un sensor de plantilla cuando una regla AND/OR simple recoja la lógica. Usa el sensor binario bayesiano cuando varias señales imperfectas aporten cada una evidencia parcial y quieras ponderarlas según su fiabilidad: requiere una probabilidad a priori y probabilidades por observación que estimas tú mismo.' } },
         { '@type': 'Question', name: '¿Qué ocurre con un sensor fusionado cuando una entrada se queda sin conexión?', acceptedAnswer: { '@type': 'Answer', text: 'Por defecto, un sensor de plantilla sigue disponible y una entrada sin conexión simplemente no cumple su condición, de modo que el resultado fusionado puede ser erróneo sin aviso. Añade una plantilla de disponibilidad o comprueba los estados de entrada si no debe confiarse en el resultado mientras falte una entrada.' } },
         { '@type': 'Question', name: '¿Funciona la fusión de sensores con mascotas?', acceptedAnswer: { '@type': 'Answer', text: 'No de forma automática. La FAQ de soporte de TP-Link para el Tapo T150 dice que el movimiento de una mascota puede activar a la vez su PIR y su radar, por lo que exigir ambos no elimina esos disparos. Prueba con las mascotas en la habitación y ajusta colocación, sensibilidad y retardo de apagado.' } },
         { '@type': 'Question', name: '¿Cómo funciona la fusión de sensores de seguridad y puede activar una alarma?', acceptedAnswer: { '@type': 'Answer', text: 'La fusión de sensores de seguridad suele combinar un contacto de puerta con movimiento, radar o detección de personas por cámara, de modo que se envía una notificación cuando coinciden. Exigir coincidencia puede perder una entrada real que la cámara no ve, así que para todo lo relacionado con la seguridad avisa con cualquiera de las señales. PromptQuorum no recomienda un sensor fusionado como única entrada para alarmas, calefacción u otras funciones de seguridad; es una precaución, no asesoramiento legal ni eléctrico.' } },
@@ -1380,7 +1374,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aceitar qualquer sinal faz o oposto: menos eventos perdidos, mais alarmes falsos',
           'Montada com sensores de template ou gatilhos multicondição padrão do Home Assistant',
         ],
-        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1583,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     audience:
       'مستخدمو Home Assistant الذين يبنون أتمتة تحتاج إلى تقليل المشغّلات الخاطئة',
-    primaryTerm: 'sensor fusion home automation',
+    primaryTerm: 'دمج بيانات الاستشعار المنزل الذكي',
     targetKeywords: [
       'دمج بيانات الاستشعار المنزل الذكي',
       'دمج أجهزة الاستشعار لتحسين الدقة',
@@ -1604,7 +1597,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'قبول أي إشارة يفعل العكس: أحداث فائتة أقل وإنذارات خاطئة أكثر',
           'يُبنى بمستشعرات القوالب أو المشغّلات متعددة الشروط القياسية في Home Assistant',
         ],
-        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1682,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'PIR يهيّئ والرادار يُبقي: يصف الدليل نفسه نمطًا أكثر صرامة يبدأ فيه تشغيل PIR الإشغال ثم يُبقيه الرادار حتى يصبح المستشعران خاليين. والمقايضة التي يذكرها هي أن PIR يجب أن يرى الدخول، وإلا لا يتهيأ المنطق أبدًا.',
           'قاعدة AND أو عتبة عالية: التصرف فقط عند توافق الاثنين يميل إلى تقليل الإنذارات الخاطئة لكنه قد يفوّت أحداثًا حقيقية. تقول [وثائق Bayesian في Home Assistant](https://www.home-assistant.io/integrations/bayesian/) (قُرئ في 22 ديسمبر 2026) الشيء نفسه عن عتبة الاحتمال: القيم الأعلى تقلل الإيجابيات الخاطئة وتزيد السلبيات الخاطئة.',
           'تأخير الإيقاف لكل غرفة: يقترح دليل ESP32 نقاط بداية من 5 إلى 15 ثانية في الممر ومن 30 إلى 120 ثانية في غرفة النوم، مع إبقاء تأخير منفصل أطول في Home Assistant قبل إطفاء الضوء. في ESPHome تؤدي [مرشحات المستشعر الثنائي](https://esphome.io/components/binary_sensor/) مثل delayed_off ذلك على الجهاز نفسه؛ وللمستشعرات الثنائية القائمة على القوالب في Home Assistant خيار delay_off.',
-          'ملامس الباب دليلًا: يصف [منشور في مجتمع Home Assistant](https://community.home-assistant.io/t/ha-soft-presence-sensor-fusion-for-reliable-room-occupancy/1018327) (22 يوليو 2026، قُرئ في 22 ديسمبر 2026) تكاملًا مخصصًا يعد الباب الذي بقي مغلقًا منذ آخر مرة رُئي فيها شخص دليلًا على أن الغرفة ما زالت مشغولة. هذا وصف المشروع لنفسه، ولم تختبره PromptQuorum.',
+          'ملامس الباب بوصفه دليلًا: يصف [منشور في مجتمع Home Assistant](https://community.home-assistant.io/t/ha-soft-presence-sensor-fusion-for-reliable-room-occupancy/1018327) (22 يوليو 2026، قُرئ في 22 ديسمبر 2026) تكاملًا مخصصًا يعد الباب الذي بقي مغلقًا منذ آخر مرة رُئي فيها شخص دليلًا على أن الغرفة ما زالت مشغولة. هذا وصف المشروع لنفسه، ولم تختبره PromptQuorum.',
           'أبقِ المستشعرات الخام كيانات منفصلة بجانب المستشعر المدمج، لتعرف أي مدخل تسبب في نتيجة خاطئة. ادمج على الجهاز في ESPHome عندما تكون القاعدة بسيطة، أو في Home Assistant عندما تشمل عدة تكاملات.',
           'مثال منتج: يقدّم TP-Link Tapo T150 وضعًا هجينًا يجمع الرادار وPIR. تقول [الأسئلة الشائعة للدعم لدى TP-Link](https://www.tp-link.com/ar/support/faq/5066/) (بتاريخ 15 ديسمبر 2026، قُرئ في 22 ديسمبر 2026) إن آلية الدمج لديه تتطلب أن يعمل مستشعر PIR ورادار الموجات المليمترية معًا لتأكيد الحضور، وإنه لا يمكنه ضمان مراقبة متسقة أثناء النوم.',
         ],
@@ -1806,7 +1798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '6분 소요',
     educationalLevel: 'Intermediate',
     audience: '오탐을 줄여야 하는 자동화를 구축하는 Home Assistant 사용자',
-    primaryTerm: 'sensor fusion home automation',
+    primaryTerm: '센서 퓨전 홈 오토메이션',
     targetKeywords: ['센서 퓨전 홈 오토메이션', '센서 결합 스마트홈 정확도', '오탐 줄이기 home assistant', '다중 센서 자동화 로직', '레이더와 모션 센서 결합'],
     leadAnswerBlock:
       '**센서 퓨전은 여러 센서 유형을 하나의 자동화 판단으로 결합하는 방식으로, 예를 들어 PIR 센서가 조용해진 뒤에도 레이더가 재실을 감지하는 동안 방을 \'재실\'로 유지합니다. 일치를 요구하면 오탐은 줄어들기 쉽지만 실제 이벤트를 놓칠 수 있고, 어느 한쪽 신호로 작동시키면 반대가 됩니다.**',
@@ -1821,7 +1813,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '어느 한쪽 신호로 작동시키면 반대가 되어 미탐은 줄고 오탐은 늘어납니다',
           'Home Assistant의 표준 템플릿 센서나 다중 조건 트리거로 구축합니다',
         ],
-        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1895,13 +1886,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**규칙에 따라 어느 쪽 오류를 감수할지 정해집니다. 어느 한쪽 신호로 동작(OR)하면 실제 이벤트를 놓치는 일은 줄기 쉽지만 오탐이 늘 수 있고, 둘 다 요구(AND)하면 오탐은 줄기 쉽지만 실제 이벤트를 놓칠 수 있으며, 지연이나 유지 시간은 결과가 바뀌는 속도를 좌우합니다.**',
         items: [
-          'OR 규칙: 레이더 또는 PIR이 재실을 보고하면 방을 재실로 간주합니다. 감지를 놓치는 것이 조명이 조금 더 오래 켜져 있는 것보다 불편한 조명에 어울립니다. [ESP32 mmWave와 PIR 가이드](https://esp32.co.uk/esp32-mmwave-pir-presence-fusion-home-assistant-esphome/)(2026년 12월 22일에 읽은 문서)는 OR 퓨전이 레이더의 오탐을 없애지 못한다고 지적합니다. 커튼이나 선풍기 때문에 레이더가 재실을 보고하면 융합 센서도 그대로 켜집니다.',
+          'OR 규칙: 레이더 또는 PIR이 재실을 보고하면 방을 재실로 간주합니다. 감지를 놓치는 것이 조명이 조금 더 오래 켜져 있는 것보다 불편한 조명에 어울립니다. [ESP32 mmWave와 PIR 가이드](https://esp32.co.uk/esp32-mmwave-pir-presence-fusion-home-assistant-esphome/)(2026년 12월 22일에 읽은 문서)는 OR 퓨전이 레이더의 오탐을 없애지 못한다고 지적합니다. 커튼이나 선풍기 때문에 레이더가 재실을 보고하면 퓨전 센서도 그대로 켜집니다.',
           'PIR이 시작하고 레이더가 유지: 같은 가이드는 PIR 작동으로 재실이 시작되고 두 센서가 모두 비워질 때까지 레이더가 이를 유지하는, 더 엄격한 패턴을 설명합니다. 가이드가 밝히는 대가는 PIR이 출입을 봐야 한다는 점으로, 그렇지 않으면 로직이 시작되지 않습니다.',
           'AND 규칙 또는 높은 임계값: 둘이 일치할 때만 동작하면 오탐은 줄기 쉽지만 실제 이벤트를 놓칠 수 있습니다. [Home Assistant 베이지안 문서](https://www.home-assistant.io/integrations/bayesian/)(2026년 12월 22일에 읽은 문서)도 확률 임계값에 대해 값을 높이면 거짓 양성이 줄고 거짓 음성이 늘어난다고 설명합니다.',
           '방별 꺼짐 지연: ESP32 가이드는 시작값으로 복도 5~15초, 침실 30~120초를 제안하며, Home Assistant에서 조명을 끄기 전에 별도의 더 긴 지연을 두라고 권합니다. ESPHome에서는 delayed_off 같은 [바이너리 센서 필터](https://esphome.io/components/binary_sensor/)가 기기에서 이를 처리하고, Home Assistant의 템플릿 바이너리 센서에는 delay_off가 있습니다.',
           '도어 접점을 단서로 활용: [Home Assistant 커뮤니티 게시글](https://community.home-assistant.io/t/ha-soft-presence-sensor-fusion-for-reliable-room-occupancy/1018327)(2026년 7월 22일, 2026년 12월 22일에 읽은 문서)은 마지막으로 사람이 감지된 뒤 문이 계속 닫혀 있었다면 방에 아직 사람이 있다는 단서로 보는 커스텀 통합을 소개합니다. 이는 프로젝트 자체의 설명이며 PromptQuorum은 테스트하지 않았습니다.',
-          '원시 센서는 융합 센서 옆에 별도의 엔티티로 남겨 두십시오. 어느 입력 때문에 잘못된 결과가 나왔는지 볼 수 있습니다. 규칙이 단순하면 ESPHome에서 기기 자체에서, 여러 통합이 얽히면 Home Assistant에서 융합하십시오.',
-          '한국 제품 예: TP-Link Tapo T150은 레이더와 PIR을 결합하는 하이브리드 모드를 제공합니다. [TP-Link 코리아 Tapo T150 제품 페이지](https://www.tp-link.com/kr/smart-home/smart-sensor/tapo-t150/)(2026년 12월 22일에 읽은 문서)는 하이브리드 모드(레이더 + PIR), Matter 지원, 최대 6 m 재실 감지를 제조사 설명으로 소개합니다. [TP-Link 코리아 지원 FAQ](https://www.tp-link.com/kr/support/faq/5066/)(2026년 12월 15일자, 2026년 12월 22일에 읽은 문서)는 재실 확인에 PIR과 밀리미터파 레이더가 모두 작동해야 하는 융합 감지 메커니즘을 사용하며, 수면 중 일관된 모니터링은 보장할 수 없다고 밝힙니다.',
+          '원시 센서는 퓨전 센서 옆에 별도의 엔티티로 남겨 두십시오. 어느 입력 때문에 잘못된 결과가 나왔는지 볼 수 있습니다. 규칙이 단순하면 ESPHome에서 기기 자체에서, 여러 통합이 얽히면 Home Assistant에서 퓨전 로직을 구성하십시오.',
+          '한국에서 판매되는 제품 예: TP-Link Tapo T150은 레이더와 PIR을 결합하는 하이브리드 모드를 제공합니다. [TP-Link 코리아 Tapo T150 제품 페이지](https://www.tp-link.com/kr/smart-home/smart-sensor/tapo-t150/)(2026년 12월 22일에 읽은 문서)는 하이브리드 모드(레이더 + PIR), Matter 지원, 최대 6 m 재실 감지(대상이 센서를 정면으로 향할 때 기준)를 제조사 설명으로 소개합니다. [TP-Link 코리아 지원 FAQ](https://www.tp-link.com/kr/support/faq/5066/)(페이지 표시 날짜 2026년 7월 9일, 2026년 12월 22일에 읽은 문서)는 재실 확인에 PIR과 밀리미터파 레이더가 모두 작동해야 하는 퓨전 감지 메커니즘을 사용하며, 수면 중 일관된 모니터링은 보장할 수 없다고 밝힙니다.',
         ],
       },
       weightedFusion: {
@@ -1912,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '베이지안 바이너리 센서: 사전 확률(prior, 기준 확률)을 정한 뒤 각 관측(상태, 숫자 범위 또는 템플릿)에 prob_given_true와 prob_given_false를 지정합니다. 결과 확률이 probability_threshold(기본값 0.5)를 넘으면 센서가 켜집니다. UI(퍼센트) 또는 YAML(0~1 값)로 설정할 수 있습니다.',
           '규칙이 한 문장으로 설명된다면(레이더 OR 최근 PIR 작동) 고정 템플릿 로직을 선택하십시오. 레이더, PIR, 조명 스위치, 휴대폰 재실 정보처럼 불완전한 신호 여러 개가 각각 부분적 근거를 줄 때는 베이지안 센서를 선택하십시오. 확률은 직접 추정해야 하므로 단순하게 시작해서 조정하십시오.',
-          '융합한 템플릿 바이너리 센서에 꺼짐 지연(delay off)을 추가하면 센서 보고 사이의 짧은 공백 때문에 방이 \'비어 있음\'으로 바뀌는 일을 막을 수 있습니다. 템플릿 바이너리 센서는 YAML의 delay_on·delay_off와 UI 헬퍼의 \'추가 옵션\'에서 지원됩니다.',
+          '퓨전 템플릿 바이너리 센서에 꺼짐 지연(delay off)을 추가하면 센서 보고 사이의 짧은 공백 때문에 방이 \'비어 있음\'으로 바뀌는 일을 막을 수 있습니다. 템플릿 바이너리 센서는 YAML의 delay_on·delay_off와 UI 헬퍼의 \'추가 옵션\'에서 지원됩니다.',
           '오프라인 입력은 의도적으로 처리하십시오. 가용성(availability) 템플릿을 설정하지 않으면 템플릿 엔티티는 기본적으로 사용 가능 상태이므로, 오프라인인 소스 센서는 단지 \'켜짐\' 조건을 충족하지 못할 뿐입니다. 빠진 입력을 \'활동 없음\'으로 읽으면 안 된다면 템플릿에서 소스의 가용성을 확인하십시오.',
           '환경 데이터 퓨전에는 Min/Max 헬퍼가 단위가 같은 센서 둘 이상을 평균, 중앙값, 최솟값, 최댓값으로 결합합니다(UI 헬퍼 또는 YAML).',
         ],
@@ -1924,7 +1915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**레이더와 PIR이 일반적인 출발 조합이며, 저전력 블루투스(BLE) 기기 추적, Wi-Fi 센싱, 초음파 센서, Matter 재실 센서 같은 추가 신호가 단서를 더할 수 있지만 저마다 한계가 있습니다.**',
         items: [
           'BLE: 커뮤니티 [Bermuda 통합](https://github.com/agittins/bermuda)(2026년 12월 22일에 읽은 문서)은 ESPHome 블루투스 프록시로 블루투스 기기를 구역별로 추적하며, README는 구역 단위 기기 위치 파악이 꽤 잘 작동한다고 설명합니다. 보는 것은 사람이 들고 다니는 기기이지 사람 자체가 아니므로, 유일한 재실 신호가 아니라 추가 단서로 적합합니다.',
-          'Wi-Fi 센싱: [IEEE 802.11bf-2025](https://standards.ieee.org/ieee/12207/10365/)는 WLAN 센싱을 위한 현행 표준으로 올라 있으며 2025년 5월 28일에 승인되고 2025년 9월 26일에 발행되었습니다(IEEE SA 페이지, 2026년 12월 22일에 읽은 문서). 표준이 발행되었다고 해서 오늘 바로 융합할 수 있는 제품이 있다는 뜻은 아니며, 이 글은 이를 위한 Home Assistant 통합은 다루지 않습니다.',
+          'Wi-Fi 센싱: [IEEE 802.11bf-2025](https://standards.ieee.org/ieee/12207/10365/)는 WLAN 센싱을 위한 현행 표준으로 올라 있으며 2025년 5월 28일에 승인되고 2025년 9월 26일에 발행되었습니다(IEEE SA 페이지, 2026년 12월 22일에 읽은 문서). 표준이 발행되었다고 해서 오늘 바로 센서 퓨전에 쓸 수 있는 제품이 있다는 뜻은 아니며, 이 글은 이를 위한 Home Assistant 통합은 다루지 않습니다.',
           'Matter: [Matter 재실 감지 클러스터](https://pigweed.googlesource.com/third_party/github/project-chip/connectedhomeip/+/3ebfbcfbd2b22b33e1d00192d1fe3bfaeee71c09/data_model/clusters/OccupancySensing.xml)(데이터 모델 리비전 4, 2026년 12월 22일에 읽은 문서)는 PIR, 초음파, PIR과 초음파 결합, 물리적 접촉이라는 센서 유형과 재실에서 비재실로 바뀔 때의 지연 속성을 정의합니다. Matter 재실 센서는 하나의 값을 보고하므로, 제조사가 결합 방식에 대해 어떻게 문서화했는지 확인하십시오.',
           '카메라와 마이크는 단서를 더할 수 있지만 영상이나 음성을 수집합니다. 마지막에 사용하고, 카메라 없는 신호로 부족할 때만 쓰십시오(로컬 AI 보안 카메라 가이드 참고).',
         ],
@@ -1937,7 +1928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '공통 오류: [ZimaSpace 글](https://shop.zimaspace.com/blogs/tech-ai-hub/sensor-fusion-improves-local-presence-detection)(2026년 8월 14일, 2026년 12월 22일에 읽은 문서)은 방이 잘못 지정되거나 네트워크 장애로 모든 입력이 지연되는 것처럼 서로 연관된 오류는 퓨전으로 고칠 수 없다고 지적합니다. 먼저 설치 위치를 바로잡으십시오. SONOFF 가이드는 재실 센서 여러 개를 1.5 m 이상 떨어뜨리고 서로 마주 보지 않게 두라고 제안합니다.',
           '반려동물: 앞서 소개한 TP-Link FAQ는 반려동물의 움직임이 Tapo T150의 PIR과 레이더를 모두 작동시킬 수 있다고 하므로, AND 규칙으로도 반려동물 때문에 생기는 작동은 사라지지 않습니다. 반려동물이 방에 있는 상태에서 시험하십시오.',
-          '안전 장치가 아닙니다: PromptQuorum은 융합 재실 센서를 경보, 난방, 그 밖의 안전 기능의 유일한 입력으로 쓰는 것을 권하지 않습니다. 이는 예방 차원의 안내이며 법률 또는 전기 관련 조언이 아닙니다.',
+          '안전 장치가 아닙니다: PromptQuorum은 퓨전 재실 센서를 경보, 난방, 그 밖의 안전 기능의 유일한 입력으로 쓰는 것을 권하지 않습니다. 이는 예방 차원의 안내이며 법률 또는 전기 관련 조언이 아닙니다.',
           '개인정보: [Seeed Studio 위키](https://wiki.seeedstudio.com/mmwave_radar_Intro/)(2026년 12월 22일에 읽은 문서)는 mmWave 레이더가 식별 가능한 영상을 촬영하지 않는다고 설명합니다. 그래도 재실 기록은 집에 사람이 있는 시간을 드러낼 수 있으며, [ESPHome 문서](https://esphome.io/components/sensor/ld2450/)에 따르면 LD2450 레이더는 X/Y 위치를 보고합니다. 가능하면 이 데이터는 로컬에 보관하십시오. 법률 조언이 아닙니다.',
         ],
       },
@@ -1946,14 +1937,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: '센서 퓨전에 특수한 하드웨어가 필요한가요?', a: '아니요. 이는 이미 가지고 있는 센서를 결합하는, 표준 Home Assistant 템플릿 센서와 다중 조건 트리거로 구축되는 자동화 로직 패턴입니다.' },
-          { q: '시작하기 가장 간단한 센서 퓨전 예시는 무엇인가요?', a: '재실 감지를 위해 레이더 재실 센서와 PIR 모션 센서를 결합하는 것이 흔한 출발점이며, PIR이 정지한 사람을 놓치는 한계를 해결합니다. 한국에서는 TP-Link Tapo T150이 레이더와 PIR의 하이브리드 모드를 제공하는 제품 예이며, TP-Link 코리아 제품 페이지가 이 모드와 Matter 지원을 제조사 설명으로 소개합니다.' },
+          { q: '시작하기 가장 간단한 센서 퓨전 예시는 무엇인가요?', a: '재실 감지를 위해 레이더 재실 센서와 PIR 모션 센서를 결합하는 것이 흔한 출발점이며, PIR이 정지한 사람을 놓치는 한계를 해결합니다. 한국에서 판매되는 제품 예로 TP-Link Tapo T150이 레이더와 PIR의 하이브리드 모드를 제공하며, TP-Link 코리아 제품 페이지가 이 모드와 Matter 지원을 제조사 설명으로 소개합니다.' },
           { q: '센서 퓨전은 자동화 복잡성을 눈에 띄게 늘리나요?', a: '어느 정도는 그렇습니다. 자동화를 단일 센서에 직접 연결하는 대신 결합 로직을 가진 템플릿 센서를 작성하게 됩니다. 보안 알림처럼 중요한 자동화에서는 오작동을 줄일 수 있지만, 고른 규칙에 따라 줄어드는 오류의 종류가 정해집니다.' },
           { q: '로컬 LLM의 추론을 센서 데이터와 결합할 수 있나요?', a: '네. 결합된 센서 데이터가 표준 Home Assistant 엔티티로 노출되면, LLM 자동화(AI 자동화 가이드 참고)는 다른 센서와 마찬가지로 그것에 대해 추론할 수 있으며, 그 위에 맥락을 더 잘 인식하는 로직을 추가할 수도 있습니다.' },
           { q: '이것은 홈 디지털 트윈과 같은 것인가요?', a: '관련은 있지만 더 좁은 개념입니다. 센서 퓨전은 하나의 특정 자동화 결정을 위해 몇 개의 센서를 결합합니다. 디지털 트윈(해당 가이드 참고)은 여러 자동화가 활용할 수 있는, 집 전체 상태에 대한 더 넓고 지속적인 모델입니다.' },
           { q: '템플릿 센서 대신 베이지안 센서를 언제 써야 하나요?', a: '단순한 AND/OR 규칙으로 로직을 표현할 수 있다면 템플릿 센서를 쓰십시오. 불완전한 신호 여러 개가 각각 부분적 근거를 주고 신뢰도에 따라 가중하고 싶다면 베이지안 바이너리 센서를 쓰십시오. 사전 확률과 관측별 확률이 필요하며 직접 추정해야 합니다.' },
-          { q: '입력 센서 하나가 오프라인이 되면 융합 센서는 어떻게 되나요?', a: '기본적으로 템플릿 센서는 계속 사용 가능 상태이고 오프라인 입력은 조건을 충족하지 못할 뿐이어서, 경고 없이 융합 결과가 틀릴 수 있습니다. 입력이 빠진 동안 결과를 신뢰하면 안 된다면 가용성 템플릿을 추가하거나 입력 상태를 확인하십시오.' },
+          { q: '입력 센서 하나가 오프라인이 되면 퓨전 센서는 어떻게 되나요?', a: '기본적으로 템플릿 센서는 계속 사용 가능 상태이고 오프라인 입력은 조건을 충족하지 못할 뿐이어서, 경고 없이 퓨전 결과가 틀릴 수 있습니다. 입력이 빠진 동안 결과를 신뢰하면 안 된다면 가용성 템플릿을 추가하거나 입력 상태를 확인하십시오.' },
           { q: '센서 퓨전은 반려동물이 있어도 작동하나요?', a: '자동으로 해결되지는 않습니다. Tapo T150에 대한 TP-Link 지원 FAQ는 반려동물의 움직임이 PIR과 레이더를 모두 작동시킬 수 있다고 하므로, 둘의 일치를 요구해도 반려동물로 인한 작동은 사라지지 않습니다. 반려동물이 방에 있는 상태에서 시험하고 설치 위치, 감도, 꺼짐 지연을 조정하십시오.' },
-          { q: '보안용 센서 퓨전은 어떻게 작동하며 경보를 작동시킬 수 있나요?', a: '보안용 센서 퓨전은 보통 도어 접점을 모션, 레이더, 카메라 기반 사람 감지와 결합해 이들이 일치할 때 알림을 보냅니다. 일치를 요구하면 카메라가 보지 못한 실제 침입을 놓칠 수 있으므로 안전과 관련된 용도에서는 어느 한쪽 신호로도 알림을 보내십시오. PromptQuorum은 융합 센서를 경보, 난방, 그 밖의 안전 기능의 유일한 입력으로 쓰는 것을 권하지 않습니다. 이는 예방 차원의 안내이며 법률 또는 전기 관련 조언이 아닙니다.' },
+          { q: '보안용 센서 퓨전은 어떻게 작동하며 경보를 작동시킬 수 있나요?', a: '보안용 센서 퓨전은 보통 도어 접점을 모션, 레이더, 카메라 기반 사람 감지와 결합해 이들이 일치할 때 알림을 보냅니다. 일치를 요구하면 카메라가 보지 못한 실제 침입을 놓칠 수 있으므로 안전과 관련된 용도에서는 어느 한쪽 신호로도 알림을 보내십시오. PromptQuorum은 퓨전 센서를 경보, 난방, 그 밖의 안전 기능의 유일한 입력으로 쓰는 것을 권하지 않습니다. 이는 예방 차원의 안내이며 법률 또는 전기 관련 조언이 아닙니다.' },
           { q: '레이더와 PIR 외에 어떤 신호를 추가할 수 있나요?', a: '도어 접점, 조도 센서, BLE 기기 추적(예: Bermuda 통합), Matter 재실 센서가 단서를 더할 수 있습니다. Wi-Fi 센싱에는 발행된 표준(IEEE 802.11bf-2025)이 있지만, 이 글은 이를 위한 Home Assistant 통합은 다루지 않습니다.' },
         ],
       },
@@ -1993,14 +1984,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ko',
       mainEntity: [
         { '@type': 'Question', name: '센서 퓨전에 특수한 하드웨어가 필요한가요?', acceptedAnswer: { '@type': 'Answer', text: '아니요. 이는 이미 가지고 있는 센서를 결합하는, 표준 Home Assistant 템플릿 센서와 다중 조건 트리거로 구축되는 자동화 로직 패턴입니다.' } },
-        { '@type': 'Question', name: '시작하기 가장 간단한 센서 퓨전 예시는 무엇인가요?', acceptedAnswer: { '@type': 'Answer', text: '재실 감지를 위해 레이더 재실 센서와 PIR 모션 센서를 결합하는 것이 흔한 출발점이며, PIR이 정지한 사람을 놓치는 한계를 해결합니다. 한국에서는 TP-Link Tapo T150이 레이더와 PIR의 하이브리드 모드를 제공하는 제품 예이며, TP-Link 코리아 제품 페이지가 이 모드와 Matter 지원을 제조사 설명으로 소개합니다.' } },
+        { '@type': 'Question', name: '시작하기 가장 간단한 센서 퓨전 예시는 무엇인가요?', acceptedAnswer: { '@type': 'Answer', text: '재실 감지를 위해 레이더 재실 센서와 PIR 모션 센서를 결합하는 것이 흔한 출발점이며, PIR이 정지한 사람을 놓치는 한계를 해결합니다. 한국에서 판매되는 제품 예로 TP-Link Tapo T150이 레이더와 PIR의 하이브리드 모드를 제공하며, TP-Link 코리아 제품 페이지가 이 모드와 Matter 지원을 제조사 설명으로 소개합니다.' } },
         { '@type': 'Question', name: '센서 퓨전은 자동화 복잡성을 눈에 띄게 늘리나요?', acceptedAnswer: { '@type': 'Answer', text: '어느 정도는 그렇습니다. 자동화를 단일 센서에 직접 연결하는 대신 결합 로직을 가진 템플릿 센서를 작성하게 됩니다. 보안 알림처럼 중요한 자동화에서는 오작동을 줄일 수 있지만, 고른 규칙에 따라 줄어드는 오류의 종류가 정해집니다.' } },
         { '@type': 'Question', name: '로컬 LLM의 추론을 센서 데이터와 결합할 수 있나요?', acceptedAnswer: { '@type': 'Answer', text: '네. 결합된 센서 데이터가 표준 Home Assistant 엔티티로 노출되면, LLM 자동화(AI 자동화 가이드 참고)는 다른 센서와 마찬가지로 그것에 대해 추론할 수 있으며, 그 위에 맥락을 더 잘 인식하는 로직을 추가할 수도 있습니다.' } },
         { '@type': 'Question', name: '이것은 홈 디지털 트윈과 같은 것인가요?', acceptedAnswer: { '@type': 'Answer', text: '관련은 있지만 더 좁은 개념입니다. 센서 퓨전은 하나의 특정 자동화 결정을 위해 몇 개의 센서를 결합합니다. 디지털 트윈(해당 가이드 참고)은 여러 자동화가 활용할 수 있는, 집 전체 상태에 대한 더 넓고 지속적인 모델입니다.' } },
         { '@type': 'Question', name: '템플릿 센서 대신 베이지안 센서를 언제 써야 하나요?', acceptedAnswer: { '@type': 'Answer', text: '단순한 AND/OR 규칙으로 로직을 표현할 수 있다면 템플릿 센서를 쓰십시오. 불완전한 신호 여러 개가 각각 부분적 근거를 주고 신뢰도에 따라 가중하고 싶다면 베이지안 바이너리 센서를 쓰십시오. 사전 확률과 관측별 확률이 필요하며 직접 추정해야 합니다.' } },
-        { '@type': 'Question', name: '입력 센서 하나가 오프라인이 되면 융합 센서는 어떻게 되나요?', acceptedAnswer: { '@type': 'Answer', text: '기본적으로 템플릿 센서는 계속 사용 가능 상태이고 오프라인 입력은 조건을 충족하지 못할 뿐이어서, 경고 없이 융합 결과가 틀릴 수 있습니다. 입력이 빠진 동안 결과를 신뢰하면 안 된다면 가용성 템플릿을 추가하거나 입력 상태를 확인하십시오.' } },
+        { '@type': 'Question', name: '입력 센서 하나가 오프라인이 되면 퓨전 센서는 어떻게 되나요?', acceptedAnswer: { '@type': 'Answer', text: '기본적으로 템플릿 센서는 계속 사용 가능 상태이고 오프라인 입력은 조건을 충족하지 못할 뿐이어서, 경고 없이 퓨전 결과가 틀릴 수 있습니다. 입력이 빠진 동안 결과를 신뢰하면 안 된다면 가용성 템플릿을 추가하거나 입력 상태를 확인하십시오.' } },
         { '@type': 'Question', name: '센서 퓨전은 반려동물이 있어도 작동하나요?', acceptedAnswer: { '@type': 'Answer', text: '자동으로 해결되지는 않습니다. Tapo T150에 대한 TP-Link 지원 FAQ는 반려동물의 움직임이 PIR과 레이더를 모두 작동시킬 수 있다고 하므로, 둘의 일치를 요구해도 반려동물로 인한 작동은 사라지지 않습니다. 반려동물이 방에 있는 상태에서 시험하고 설치 위치, 감도, 꺼짐 지연을 조정하십시오.' } },
-        { '@type': 'Question', name: '보안용 센서 퓨전은 어떻게 작동하며 경보를 작동시킬 수 있나요?', acceptedAnswer: { '@type': 'Answer', text: '보안용 센서 퓨전은 보통 도어 접점을 모션, 레이더, 카메라 기반 사람 감지와 결합해 이들이 일치할 때 알림을 보냅니다. 일치를 요구하면 카메라가 보지 못한 실제 침입을 놓칠 수 있으므로 안전과 관련된 용도에서는 어느 한쪽 신호로도 알림을 보내십시오. PromptQuorum은 융합 센서를 경보, 난방, 그 밖의 안전 기능의 유일한 입력으로 쓰는 것을 권하지 않습니다. 이는 예방 차원의 안내이며 법률 또는 전기 관련 조언이 아닙니다.' } },
+        { '@type': 'Question', name: '보안용 센서 퓨전은 어떻게 작동하며 경보를 작동시킬 수 있나요?', acceptedAnswer: { '@type': 'Answer', text: '보안용 센서 퓨전은 보통 도어 접점을 모션, 레이더, 카메라 기반 사람 감지와 결합해 이들이 일치할 때 알림을 보냅니다. 일치를 요구하면 카메라가 보지 못한 실제 침입을 놓칠 수 있으므로 안전과 관련된 용도에서는 어느 한쪽 신호로도 알림을 보내십시오. PromptQuorum은 퓨전 센서를 경보, 난방, 그 밖의 안전 기능의 유일한 입력으로 쓰는 것을 권하지 않습니다. 이는 예방 차원의 안내이며 법률 또는 전기 관련 조언이 아닙니다.' } },
         { '@type': 'Question', name: '레이더와 PIR 외에 어떤 신호를 추가할 수 있나요?', acceptedAnswer: { '@type': 'Answer', text: '도어 접점, 조도 센서, BLE 기기 추적(예: Bermuda 통합), Matter 재실 센서가 단서를 더할 수 있습니다. Wi-Fi 센싱에는 발행된 표준(IEEE 802.11bf-2025)이 있지만, 이 글은 이를 위한 Home Assistant 통합은 다루지 않습니다.' } },
       ],
     },
