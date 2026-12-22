@@ -2,19 +2,19 @@
 ## 2026-12-22 (vs origin/main)
 - Is Balcony Solar Legal in Colorado? | Prompt Bites
 - Colorado HB26-1007: signed May 7, 2026, effective Aug. 12, 2026 per the legislature. Plug-in solar up to 1,920 W; HOA and sales rules start Jan. 1, 2027.
-- <strong>Colorado\'s HB26-1007 was signed on May 7, 2026 and, per the legislature\'s bill page, took effect on August 12, 2026; its protections against unreasonable HOA and other restrictions, and its UL-listing sales rule, start on January 1, 2027.</strong>
+- <strong>Colorado\'s HB26-1007 was signed on May 7, 2026 and, per the legislature\'s bill page, took effect on August 12, 2026; its protections against unreasonable HOA and other restrictions, and its UL-listing sales rule for devices above 391 W, start on January 1, 2027.</strong>
 - HB26-1007 Sets a 1,920 W Cap and a Testing-Laboratory Listing
 - The Act Names a Listing Laboratory, Not UL 3700
 - HOAs, Landlords and Utilities: What the Text Says
 - Colorado\'s Residential Rate Is 17.04 Cents per kWh
-- In effect, with a second start date. Governor Polis signed HB26-1007 (Chapter 127, Session Laws of Colorado 2026) on May 7, 2026, and the legislature\'s bill page gives August 12, 2026 as the effective date. The Act\'s HOA provisions and its UL-listing sales rule start on January 1, 2027. The text c
+- In effect, with a second start date. Governor Polis signed HB26-1007 (Chapter 127, Session Laws of Colorado 2026) on May 7, 2026, and the legislature\'s bill page gives August 12, 2026 as the effective date. The Act\'s HOA provisions and its UL-listing sales rule for devices above 391 W start on Jan
 - Status: signed May 7, 2026; effective August 12, 2026 per the legislature\'s bill page; HOA and sales provisions from January 1, 2027
 - Device: one photovoltaic system per address, up to 1,920 W to the grid, labeled and listed by a nationally recognized testing laboratory
 - Utilities: no approval, fee or extra equipment, but a provider may require notice of the device\'s presence and size in kilowatts
 - Colorado\'s HB26-1007 (Chapter 127, Session Laws of Colorado 2026) was signed on May 7, 2026 and, per the legislature\'s bill page, took effect on August 12, 2026; the sales rule for devices above 391 W and the HOA provisions start on January 1, 2027.
 - The Act defines a portable-scale solar generation device as one photovoltaic system per address, designed or commissioned to supply no more than 1,920 W to the grid, labeled and listed by a nationally recognized testing laboratory, with a feature that stops it from energizing the grid during an outa
-- A provider may not require approval, a fee or extra equipment, but may require notice of the device\'s presence and size in kilowatts; from January 1, 2027, unreasonable prohibitions and covenants are void, while reasonable restrictions such as prior notice, location and secure mounting remain allow
-- The enacted text does not name UL 3700 and does not mention landlords or tenants. PromptQuorum could not confirm final PUC meter-collar rules or Xcel Energy and Black Hills Energy notice pages on 22 December 2026. This page is not legal or electrical advice.
+- A provider may not require approval, a fee or extra equipment, but may require notice of the device\'s presence and size in kilowatts; from January 1, 2027, a person may not unreasonably prohibit a device and a covenant that does so is void, while reasonable restrictions such as prior notice, locati
+- The enacted text does not name UL 3700 and does not mention landlords or tenants. Final PUC meter-collar rules and Xcel Energy and Black Hills Energy notice pages were not confirmed (see the method notes in the sections below). This page is not legal or electrical advice.
 - Colorado\'s HB26-1007, signed May 7, 2026, covers plug-in solar devices of up to 1,920 W to the grid, took effect August 12, 2026 per the legislature\'s bill page, and adds HOA and sales rules from January 1, 2027.
 - In plain terms: the Act is signed and, per the bill page, in effect; a device needs a testing-laboratory listing, utilities cannot demand approval or fees but may ask for notice, and the HOA protections and the UL sales rule start January 1, 2027; your lease or HOA documents are a separate question.
 - HB26-1007 Sets a 1,920 W Cap and a Testing-Laboratory Listing
@@ -84,20 +84,20 @@
 - Balkonkraftwerk in Colorado legal? | Prompt Bites
 - Colorados HB26-1007: unterzeichnet am 7.5.2026, laut Legislative seit 12.8.2026 in Kraft. Plug-in-Solar bis 1.920 W; HOA- und Verkaufsregeln ab 1.1.2027.
 - US-Mieter und Eigenheimbesitzer, die prüfen, ob ein Balkonkraftwerk in Colorado legal ist
-- <strong>Colorados HB26-1007 wurde am 7. Mai 2026 unterzeichnet und trat laut Gesetzesseite der Legislative am 12. August 2026 in Kraft; der Schutz vor unangemessenen Beschränkungen durch HOAs und andere sowie die UL-Listungspflicht für den Verkauf gelten ab dem 1. Januar 2027.</strong>
+- <strong>Colorados HB26-1007 wurde am 7. Mai 2026 unterzeichnet und trat laut Gesetzesseite der Legislative am 12. August 2026 in Kraft; der Schutz vor unangemessenen Beschränkungen durch HOAs und andere sowie die UL-Listungspflicht für den Verkauf von Geräten über 391 W gelten ab dem 1. Januar 2027.
 - HB26-1007 setzt 1.920 W als Grenze und eine Listung durch ein Prüflabor
 - Das Gesetz nennt ein Prüflabor, nicht UL 3700
 - HOAs, Vermieter und Versorger: Was der Gesetzestext sagt
 - Colorados Haushaltsstrompreis liegt bei 17,04 Cent je kWh
 - Ist ein Balkonkraftwerk in Colorado legal?
-- In Kraft, mit einem zweiten Starttermin. Gouverneur Polis hat HB26-1007 (Chapter 127, Session Laws of Colorado 2026) am 7. Mai 2026 unterzeichnet, und die Gesetzesseite der Legislative nennt den 12. August 2026 als Inkrafttreten. Die HOA-Regeln und die UL-Listungspflicht für den Verkauf gelten ab de
+- In Kraft, mit einem zweiten Starttermin. Gouverneur Polis hat HB26-1007 (Chapter 127, Session Laws of Colorado 2026) am 7. Mai 2026 unterzeichnet, und die Gesetzesseite der Legislative nennt den 12. August 2026 als Inkrafttreten. Die HOA-Regeln und die UL-Listungspflicht für den Verkauf von Geräten 
 - Stand: am 7. Mai 2026 unterzeichnet; laut Gesetzesseite der Legislative seit 12. August 2026 in Kraft; HOA- und Verkaufsregeln ab 1. Januar 2027
 - Gerät: eine Photovoltaikanlage je Adresse, bis 1.920 W ins Netz, von einem national anerkannten Prüflabor gekennzeichnet und gelistet
 - Versorger: keine Genehmigung, Gebühr oder Zusatzausrüstung, aber ein Versorger darf eine Meldung von Vorhandensein und Größe des Geräts in Kilowatt verlangen
 - Colorados HB26-1007 (Chapter 127, Session Laws of Colorado 2026) wurde am 7. Mai 2026 unterzeichnet und trat laut Gesetzesseite der Legislative am 12. August 2026 in Kraft; die Verkaufsregel für Geräte über 391 W und die HOA-Regeln gelten ab dem 1. Januar 2027.
 - Das Gesetz definiert ein tragbares Solarerzeugungsgerät als eine Photovoltaikanlage je Adresse, ausgelegt oder in Auftrag gegeben für höchstens 1.920 W ins Stromnetz, von einem national anerkannten Prüflabor gekennzeichnet und gelistet, mit einer Funktion, die bei einem Stromausfall verhindert, dass
-- Ein Versorger darf keine Genehmigung, Gebühr oder Zusatzausrüstung verlangen, darf aber eine Meldung von Vorhandensein und Größe des Geräts in Kilowatt fordern; ab dem 1. Januar 2027 sind unangemessene Verbote und Vereinbarungen unwirksam, während angemessene Beschränkungen wie vorherige Anzeige, St
-- Der verabschiedete Text nennt UL 3700 nicht und erwähnt weder Vermieter noch Mieter. PromptQuorum konnte am 22. Dezember 2026 weder endgültige PUC-Regeln zu Zählerkragen noch Meldeseiten von Xcel Energy und Black Hills Energy bestätigen. Diese Seite ist weder Rechts- noch Elektroberatung.
+- Ein Versorger darf keine Genehmigung, Gebühr oder Zusatzausrüstung verlangen, darf aber eine Meldung von Vorhandensein und Größe des Geräts in Kilowatt fordern; ab dem 1. Januar 2027 darf niemand ein Gerät unangemessen untersagen und eine Vereinbarung, die dies tut, ist unwirksam, während angemessen
+- Der verabschiedete Text nennt UL 3700 nicht und erwähnt weder Vermieter noch Mieter. Endgültige PUC-Regeln zu Zählerkragen und Meldeseiten von Xcel Energy und Black Hills Energy sind nicht bestätigt (siehe Methodenhinweise in den Abschnitten unten). Diese Seite ist weder Rechts- noch Elektroberatung
 - Colorados HB26-1007, am 7. Mai 2026 unterzeichnet, betrifft Plug-in-Solargeräte bis 1.920 W ins Netz, trat laut Gesetzesseite der Legislative am 12. August 2026 in Kraft und ergänzt ab dem 1. Januar 2027 HOA- und Verkaufsregeln.
 - Einfach gesagt: Das Gesetz ist unterzeichnet und laut Gesetzesseite in Kraft; ein Gerät braucht die Listung durch ein Prüflabor, Versorger dürfen weder Genehmigung noch Gebühren verlangen, aber eine Meldung, und der HOA-Schutz sowie die UL-Verkaufsregel gelten ab dem 1. Januar 2027; Mietvertrag oder
 - HB26-1007 setzt 1.920 W als Grenze und eine Listung durch ein Prüflabor
@@ -167,11 +167,11 @@
 - Le solaire de balcon est-il légal au Colorado ?
 - Solaire de balcon au Colorado : est-il légal ? HB26-1007
 - HB26-1007 du Colorado : signé le 07/05/2026, en vigueur le 12/08/2026 selon la législature. Solaire enfichable jusqu’à 1 920 W ; règles HOA en 2027.
-- <strong>Le HB26-1007 du Colorado a été signé le 7 mai 2026 et, selon la page de la législature, est en vigueur depuis le 12 août 2026 ; la protection contre les restrictions déraisonnables des HOA et la règle de vente UL débutent le 1er janvier 2027.</strong>
+- <strong>Le HB26-1007 du Colorado, signé le 7 mai 2026, est en vigueur depuis le 12 août 2026 selon la page de la législature ; la protection contre les restrictions déraisonnables des HOA et la règle de vente UL au-delà de 391 W débutent le 1er janvier 2027.</strong>
 - Le HB26-1007 fixe un plafond de 1 920 W et une liste d’un laboratoire d’essai
 - La loi nomme un laboratoire d’essai, pas l’UL 3700
 - HOA, bailleurs et fournisseurs : ce que dit le texte
-- Le tarif résidentiel du Colorado est de 17,04 centimes par kWh
+- Le tarif résidentiel du Colorado est de 17,04 cents américains par kWh
 - Le solaire de balcon est-il légal au Colorado ?
 - En vigueur, avec une seconde date de début. Le gouverneur Polis a signé le HB26-1007 (Chapter 127, Session Laws of Colorado 2026) le 7 mai 2026, et la page du projet de loi de la législature indique le 12 août 2026 comme date d’entrée en vigueur. Les dispositions sur les HOA et la règle de vente sur
 - Statut : signé le 7 mai 2026 ; en vigueur le 12 août 2026 selon la page de la législature ; dispositions HOA et vente dès le 1er janvier 2027
@@ -179,8 +179,8 @@
 - Fournisseurs : ni autorisation, ni frais, ni équipement supplémentaire, mais un fournisseur peut exiger un avis de la présence et de la taille de l’appareil en kilowatts
 - Le HB26-1007 du Colorado (Chapter 127, Session Laws of Colorado 2026) a été signé le 7 mai 2026 et, selon la page du projet de loi de la législature, il est entré en vigueur le 12 août 2026 ; la règle de vente pour les appareils de plus de 391 W et les dispositions HOA débutent le 1er janvier 2027.
 - La loi définit un dispositif de production solaire à l’échelle portable comme un système photovoltaïque par adresse, conçu ou commandé pour fournir au plus 1 920 W au réseau, étiqueté et listé par un laboratoire d’essai reconnu au niveau national, avec une fonction qui l’empêche d’alimenter le résea
-- Un fournisseur ne peut exiger ni autorisation, ni frais, ni équipement supplémentaire, mais peut exiger un avis de la présence et de la taille de l’appareil en kilowatts ; dès le 1er janvier 2027, les interdictions et clauses déraisonnables sont nulles, tandis que des restrictions raisonnables, comm
-- Le texte adopté ne nomme pas l’UL 3700 et ne mentionne ni bailleurs ni locataires. PromptQuorum n’a pu confirmer le 22 décembre 2026 ni les règles finales de la PUC sur les adaptateurs de compteur, ni des pages d’avis de Xcel Energy et de Black Hills Energy. Cette page ne constitue ni un avis juridi
+- Un fournisseur ne peut exiger ni autorisation, ni frais, ni équipement supplémentaire, mais peut exiger un avis de la présence et de la taille de l’appareil en kilowatts ; dès le 1er janvier 2027, nul ne peut interdire de manière déraisonnable un appareil et une clause qui le fait est nulle, tandis 
+- Le texte adopté ne nomme pas l’UL 3700 et ne mentionne ni bailleurs ni locataires. Les règles finales de la PUC sur les adaptateurs de compteur et les pages d’avis de Xcel Energy et de Black Hills Energy ne sont pas confirmées (voir les notes de méthode dans les sections ci-dessous). Cette page ne c
 - Le HB26-1007 du Colorado, signé le 7 mai 2026, couvre les appareils solaires enfichables jusqu’à 1 920 W vers le réseau, est entré en vigueur le 12 août 2026 selon la page de la législature et ajoute des règles HOA et de vente dès le 1er janvier 2027.
 - En clair : la loi est signée et, selon la page du projet de loi, en vigueur ; un appareil doit figurer sur la liste d’un laboratoire d’essai, les fournisseurs ne peuvent exiger ni autorisation ni frais mais peuvent demander un avis, et la protection contre les HOA ainsi que la règle de vente UL débu
 - Le HB26-1007 fixe un plafond de 1 920 W et une liste d’un laboratoire d’essai
@@ -211,7 +211,7 @@
 - Pour les fournisseurs, la loi dit qu’un fournisseur de services d’électricité au détail ou d’énergie en gros ne peut exiger du client ni son autorisation, ni des frais, ni des commandes ou équipements supplémentaires au-delà de ce qui est intégré selon le listage UL de l’appareil, mais peut exiger q
 - PromptQuorum n’a trouvé le 22 décembre 2026 aucune page client sur le solaire enfichable ou à l’échelle portable chez Xcel Energy ou Black Hills Energy ; leurs formulaires d’avis, s’il en existe, ne sont donc pas confirmés. Solar Power World a rapporté que les fournisseurs privés du Colorado, dont X
 - <strong>Pas un avis juridique.</strong> La possibilité qu’un bail, une règle de HOA ou une exigence du fournisseur restreigne un appareil de balcon dépend du document et du droit en vigueur ; obtenez une autorisation écrite avant l’installation.
-- Le tarif résidentiel du Colorado est de 17,04 centimes par kWh
+- Le tarif résidentiel du Colorado est de 17,04 cents américains par kWh
 - <strong>L’U.S. Energy Information Administration indique pour le Colorado un prix moyen de l’électricité résidentielle de 17,04 cents par kWh pour octobre 2026 (données préliminaires, Electric Power Monthly, Table 5.6.A, publiée le 22 décembre 2026), contre 16,08 en octobre 2025 (définitif), 18,64 p
 - Le calcul de PromptQuorum à partir de ces chiffres : 17,04 / 18,64 = 0,91, le tarif du Colorado est donc inférieur d’environ 9 % à celui des États-Unis ; 17,04 / 12,78 = 1,33, soit environ 1,3 fois celui de l’Utah ; 17,04 / 32,78 = 0,52, soit environ la moitié de celui de la Californie ; et 17,04 - 
 - Les autres chiffres ne sont pas des mesures de PromptQuorum. La Plata Electric Association écrit que les kits débutent autour de 400 à 500 dollars et qu’un système de 391 W installé de manière optimale pourrait réduire une facture mensuelle de 5 à 10 dollars au plus ; elle ajoute que les fournisseur
@@ -251,18 +251,18 @@
 - コロラド州のバルコニーソーラーは合法？HB26-1007
 - コロラド州のHB26-1007は2026年5月7日に署名され、議会のページでは2026年8月12日に施行。最大1,920Wまでのプラグイン式太陽光で、HOA規定と販売規定は2027年1月1日からです。
 - コロラド州でバルコニーソーラーが合法かどうかを確認している米国の賃貸居住者・持ち家所有者
-- <strong>コロラド州のHB26-1007は2026年5月7日に署名され、議会の法案ページによると2026年8月12日に施行されました。不当なHOAなどの制限からの保護と、UL認証の販売規定は2027年1月1日に始まります。</strong>
+- <strong>コロラド州のHB26-1007は2026年5月7日に署名され、議会の法案ページによると2026年8月12日に施行されました。不当なHOAなどの制限からの保護と、391W超の機器に対するUL認証の販売規定は2027年1月1日に始まります。</strong>
 - HB26-1007は1,920Wの上限と試験機関による認証を定めている
 - 条文が挙げるのは試験機関であり、UL 3700ではない
 - コロラド州の家庭向け電気料金は1kWhあたり17.04セント
-- 施行済みで、開始日がもう1つあります。ポリス知事は2026年5月7日にHB26-1007（2026年コロラド州法律集第127章）に署名し、議会の法案ページは施行日を2026年8月12日としています。HOAに関する規定とUL認証の販売規定は2027年1月1日に始まります。条文は機器を系統へ最大1,920Wに制限し、UL 3700の名称は挙げておらず、家主や賃借人にも触れていません。これは法的助言ではありません。
+- 施行済みで、開始日がもう1つあります。ポリス知事は2026年5月7日にHB26-1007（2026年コロラド州法律集第127章）に署名し、議会の法案ページは施行日を2026年8月12日としています。HOAに関する規定と、391W超の機器に対するUL認証の販売規定は2027年1月1日に始まります。条文は機器を系統へ最大1,920Wに制限し、UL 3700の名称は挙げておらず、家主や賃借人にも触れていません。これは法的助言ではありません。
 - 状況：2026年5月7日に署名、議会の法案ページでは2026年8月12日に施行、HOAと販売の規定は2027年1月1日から
 - 機器：1住所につき太陽光発電システム1つ、系統へ最大1,920W、全米で認められた試験機関が表示・認証したもの
 - 電力会社：承認・手数料・追加機器は求められないが、機器の存在と容量（キロワット）の通知は求められる場合がある
 - コロラド州のHB26-1007（2026年コロラド州法律集第127章）は2026年5月7日に署名され、議会の法案ページによると2026年8月12日に施行されました。391Wを超える機器の販売規定とHOAの規定は2027年1月1日に始まります。
 - 法律は携帯型太陽光発電装置を、1住所につき太陽光発電システム1つで、系統へ最大1,920Wを供給するよう設計または発注され、全米で認められた試験機関が表示・認証し、停電時に系統へ給電しない機能を備えたものと定めています。
-- 電力会社は承認・手数料・追加機器を求められませんが、機器の存在と容量（キロワット）の通知は求められる場合があります。2027年1月1日からは不当な禁止や規約は無効となり、事前通知・設置場所・確実な固定といった合理的な制限は引き続き認められます。
-- 成立した条文はUL 3700の名称を挙げておらず、家主や賃借人にも触れていません。PromptQuorumは2026年12月22日に、PUCの最終的なメーターカラー規則も、Xcel EnergyやBlack Hills Energyの通知ページも確認できませんでした。このページは法的・電気的な助言ではありません。
+- 電力会社は承認・手数料・追加機器を求められませんが、機器の存在と容量（キロワット）の通知は求められる場合があります。2027年1月1日からは、何人も機器を不当に禁止してはならず、そうした規約は無効となり、事前通知・設置場所・確実な固定といった合理的な制限は引き続き認められます。
+- 成立した条文はUL 3700の名称を挙げておらず、家主や賃借人にも触れていません。PUCの最終的なメーターカラー規則と、Xcel EnergyおよびBlack Hills Energyの通知ページは確認できていません（下の各節の方法に関する記載を参照）。このページは法的・電気的な助言ではありません。
 - 2026年5月7日に署名されたコロラド州のHB26-1007は、系統へ最大1,920Wのプラグイン式太陽光機器を対象とし、議会の法案ページでは2026年8月12日に施行、2027年1月1日からHOAと販売の規定が加わります。
 - わかりやすく言うと、法律は署名済みで、法案ページによると施行されています。機器には試験機関の認証が必要で、電力会社は承認や手数料を求められませんが通知は求められる場合があり、HOAの保護とULの販売規定は2027年1月1日に始まります。賃貸契約やHOAの規約は別の問題です。
 - HB26-1007は1,920Wの上限と試験機関による認証を定めている
@@ -282,9 +282,9 @@
 - ここで例として紹介するEcoFlow STREAM Ultraは、2026年12月22日に読み取ったEcoFlow米国ページでは、単体が1,499ドルのセール価格（比較価格1,599ドル）で、3種類のバンドルはページの製品データ上で購入不可でした。ページの注記は、この製品のプラグイン式太陽光の設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で許可されている（「currently permitted」）としていますが、脚注は製品の販売とプラグアンドプレイでの設置をユタ州に限っており、FAQは自己設置が「only available in Utah, USA now」としています。Ec
 - ハードウェアの選択肢については、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用ホームバッテリーの最新のおすすめ</a>や、<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご
 - <strong>法律は、2027年1月1日以降、何人も機器の設置・使用・運用を直接または間接に不当に禁止してはならず、そうした規約や制限は「unenforceable and void as a matter of public policy」であるとしています。</strong>また、機器をコロラド州の共同住宅コミュニティ法（common interest communities、C.R.S. 38-33.3-106.7）にいう「energy efficiency measure」として扱い、不動産所有者は共同住宅コミュニティの「limited common element」に設置できるとし
-- 合理的な制限は残ります。法律は、「real property owner」が合理的な制限を求めることができるとし、設置の事前通知、火災や電気的な過負荷の防止、損害の防止、機器の設置場所に関する制限を挙げています。共同住宅コミュニティに住んで機器を設置する所有者は、機器を自分の住戸、またはその住戸だけに付属するバルコニー、デッキ、パティオに合理的に固定するよう求められる場合があり、関連する責任や費用を負うことがあります。条文は設置する人と制限を定められる人の両方に「real property owner」を使い、家主、賃借人、賃貸契約には名前では触れていないため、PromptQuorumは賃貸住
+- 合理的な制限は残ります。法律は、「real property owner」が合理的な制限を求めることができるとし、設置の事前通知、火災や電気的な過負荷の防止、損害の防止、機器の設置場所に関する制限を挙げています。共同住宅コミュニティに住んで機器を設置する所有者は、機器を自分の住戸、またはその住戸だけに付属するバルコニー、デッキ、パティオに合理的に固定するよう求められる場合があり、機器の設置・維持・撤去に関するすべての責任と費用を負うことがあり、関連する責任や費用についてコミュニティの管理組合や他の所有者を補償するよう求められる場合があります。条文は設置する人と制限を定められる人の両方に「rea
 - 電力会社については、法律は、小売電力サービスまたは卸売エネルギーの事業者は、顧客に承認の取得、手数料の支払い、機器のUL認証に組み込まれたもの以外の制御装置や機器の設置を求めてはならないが、機器の存在と容量（キロワット）を通知するよう求めることはでき、機器による損害や傷害について事業者は責任を負わないとしています。La Plata Electric Associationは、会員は「must notify LPEA」であり、これらのシステムは「NOT eligible for net-metering」だとしています。PromptQuorumが読んだ法律の条文には、機器が輸出した電力に対するク
-- PromptQuorumは2026年12月22日に、Xcel EnergyとBlack Hills Energyのプラグイン式または携帯型太陽光に関する顧客向けページを見つけられなかったため、通知様式があるかどうかは未確認です。Solar Power Worldは、XcelやBlack Hillsを含むコロラド州の投資家所有の電力会社はすでにメーターカラー技術を使っていると報じました。法律は、公益事業委員会に2026年12月31日までにメーターカラーアダプターの規則を改定するよう指示し、市営電力会社には同日までに同等の基準を採用するよう求めています。PUCの2026年10月のニュースレターは、
+- PromptQuorumは2026年12月22日に、Xcel EnergyとBlack Hills Energyのプラグイン式または携帯型太陽光に関する顧客向けページを見つけられなかったため、通知様式があるかどうかは未確認です。Solar Power Worldは、XcelやBlack Hillsを含むコロラド州の投資家所有の電力会社はすでにメーターカラー技術を使っていると報じました。法律は、公益事業委員会に2026年12月31日までにメーターカラーアダプターの規則を改定するよう指示し、市営電力会社には同日までに、メーターカラーアダプターの承認と設置の手続を系統連系基準に盛り込むよう求めていま
 - <strong>法的助言ではありません。</strong>賃貸契約、HOAの規則、電力会社の要件がバルコニーの機器を制限できるかどうかは、文書と現行法によって決まります。設置前に書面で許可を得てください。
 - コロラド州の家庭向け電気料金は1kWhあたり17.04セント
 - <strong>米国エネルギー情報局は、コロラド州の家庭向け電力の平均価格を2026年10月分で1kWhあたり17.04セント（暫定値、Electric Power Monthly Table 5.6.A、2026年12月22日公表）としており、2025年10月（確定値）は16.08セント、米国全体は18.64セント、ユタ州は12.78セント、カリフォルニア州は32.78セントです。</strong>
@@ -322,16 +322,16 @@
 - 科罗拉多州阳台太阳能合法吗？HB26-1007的生效状态与条件
 - 科罗拉多州HB26-1007于2026年5月7日签署，据立法机构页面自2026年8月12日生效。即插即用太阳能最大1,920瓦，HOA与销售规则自2027年1月1日起适用。条件与来源一并列出。
 - 正在确认阳台太阳能在科罗拉多州是否合法的美国租户和房主
-- <strong>科罗拉多州HB26-1007于2026年5月7日签署，据立法机构的法案页面，已于2026年8月12日生效；其对HOA等不合理限制的保护以及UL认证的销售规则自2027年1月1日起适用。</strong>
+- <strong>科罗拉多州HB26-1007于2026年5月7日签署，据立法机构的法案页面，已于2026年8月12日生效；其对HOA等不合理限制的保护以及针对391瓦以上设备的UL认证销售规则自2027年1月1日起适用。</strong>
 - HB26-1007设定1,920瓦上限并要求检测实验室认证
-- 已生效，另有第二个起始日期。州长波利斯于2026年5月7日签署了HB26-1007（《2026年科罗拉多州会期法》第127章），立法机构的法案页面给出的生效日期是2026年8月12日。法案中的HOA条款和UL认证销售规则自2027年1月1日起适用。文本将设备限制为向电网输出最大1,920瓦，没有点名UL 3700，也没有提到房东或租户。这不构成法律建议。
+- 已生效，另有第二个起始日期。州长波利斯于2026年5月7日签署了HB26-1007（《2026年科罗拉多州会期法》第127章），立法机构的法案页面给出的生效日期是2026年8月12日。法案中的HOA条款和针对391瓦以上设备的UL认证销售规则自2027年1月1日起适用。文本将设备限制为向电网输出最大1,920瓦，没有点名UL 3700，也没有提到房东或租户。这不构成法律建议。
 - 状态：2026年5月7日签署；据立法机构法案页面，2026年8月12日生效；HOA和销售条款自2027年1月1日起
 - 设备：每个地址一套光伏系统，向电网输出最大1,920瓦，由全国认可的检测实验室标识并认证
 - 电力公司：不得要求批准、费用或额外设备，但可以要求通知设备的存在和容量（千瓦）
 - 科罗拉多州HB26-1007（《2026年科罗拉多州会期法》第127章）于2026年5月7日签署，据立法机构的法案页面，已于2026年8月12日生效；针对391瓦以上设备的销售规则和HOA条款自2027年1月1日起适用。
 - 该法将便携式太阳能发电设备定义为每个地址一套光伏系统，设计或订购的向电网输出功率不超过1,920瓦，由全国认可的检测实验室标识并认证，并具有停电时防止其向电网供电的功能。
-- 电力公司不得要求批准、费用或额外设备，但可以要求通知设备的存在和容量（千瓦）；自2027年1月1日起，不合理的禁止和约定无效，而提前通知、位置和牢固固定等合理限制仍然允许。
-- 已通过的文本没有点名UL 3700，也没有提到房东或租户。PromptQuorum在2026年12月22日未能确认公共事业委员会（PUC）的最终电表接口规则，也未能确认Xcel Energy和Black Hills Energy的通知页面。本页不构成法律或电气建议。
+- 电力公司不得要求批准、费用或额外设备，但可以要求通知设备的存在和容量（千瓦）；自2027年1月1日起，任何人不得不合理地禁止设备，做出此类禁止的约定无效，而提前通知、位置和牢固固定等合理限制仍然允许。
+- 已通过的文本没有点名UL 3700，也没有提到房东或租户。PUC的最终电表接口规则，以及Xcel Energy和Black Hills Energy的通知页面均未得到确认（见下文各节中的方法说明）。本页不构成法律或电气建议。
 - 科罗拉多州HB26-1007于2026年5月7日签署，适用于向电网输出最大1,920瓦的即插即用太阳能设备，据立法机构的法案页面已于2026年8月12日生效，并自2027年1月1日起增加HOA和销售规则。
 - 简单来说：法律已签署，据法案页面已生效；设备需要检测实验室的认证，电力公司不得要求批准或收费，但可以要求通知，HOA保护和UL销售规则自2027年1月1日起适用；你的租约或HOA文件是另一个问题。
 - HB26-1007设定1,920瓦上限并要求检测实验室认证
@@ -344,14 +344,14 @@
 - <strong>不构成法律或电气方面的建议。</strong>本页汇总了2026年12月22日读取的公开文件。依赖前请核对现行法律文本，并向电力公司、持证电工或律师咨询。
 - 在亚马逊查看EcoFlow STREAM Ultra价格
 - <strong>已通过的文本要求设备“labeled and listed by a nationally recognized testing laboratory”，并要求自2027年1月1日起销售的391瓦以上设备为“UL labeled and listed”；它没有点名UL 3700。</strong>该法的立法认定称，UL标识和认证、建筑规范和消防规范确保了可再生能源设备的消费者安全。
-- 也有人描述了更严格的标准。科罗拉多州众议院民主党2026年5月7日的新闻稿称，所有安装的即插即用太阳能设备必须符合UL 3700产品安全标准。合作制电力公司La Plata Electric Association称，任何超过391瓦的系统必须由NRTL按UL 3700标准认证并标识，并就2026年夏季补充说：“NO CONSUMER PRODUCT MEETS THESE STANDARDS”。CBS Colorado（2026年6月10日改訂）报道，制造商仍在努力让许多较大的系统按新的电气安全标准通过认证。
+- 也有人描述了更严格的标准。科罗拉多州众议院民主党2026年5月7日的新闻稿称，所有安装的即插即用太阳能设备必须符合UL 3700产品安全标准。合作制电力公司La Plata Electric Association称，任何超过391瓦的系统必须由NRTL按UL 3700标准认证并标识，并就2026年夏季补充说：“NO CONSUMER PRODUCT MEETS THESE STANDARDS”。CBS Colorado（2026年6月10日修订）报道，制造商仍在努力让许多较大的系统按新的电气安全标准通过认证。
 - pv magazine USA于2026年12月17日报道，Hoymiles称自己是首家获得UL 3700 Outline of Investigation系统级认证的即插即用太阳能制造商；据称全国认可的检测实验室CSA Group认证了一组限定的组件：一台Hoymiles HiFlow Pro微型逆变器、一块200瓦柔性组件、一个串联GFCI装置，以及在没有专用支路时的一个支路过流保护装置。该文章没有提到科罗拉多州，PromptQuorum也没有核实该证书。某一证书是否满足科罗拉多州的认证要求，应向制造商、检测实验室和持证电工询问。
 - EcoFlow STREAM Ultra在此作为示例产品链接。PromptQuorum在2026年12月22日读取的EcoFlow美国页面上，单机标价1,499美元促销价（对比价1,599美元），三个套装版本在页面的产品数据中显示为不可购买。页面上的一条说明称，该产品的即插即用太阳能安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准（“currently permitted”），而页面脚注把该产品的销售和即插即用安装限定在犹他州，常见问题称自行安装“only available in Utah, USA now”。EcoFlow 2026年6月30日的博客称，其STREAM产品“curre
 - 关于硬件选择，请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通的产品链接，并不表示任何套装已在科罗拉多
 - <strong>自2027年1月1日起，该法规定任何人不得直接或间接地不合理禁止设备的安装、使用或运行，做出此类禁止的约定或限制属于“unenforceable and void as a matter of public policy”。</strong>该法还把设备视为科罗拉多州共同利益社区法（common interest communities，C.R.S. 38-33.3-106.7）所称的“energy efficiency measure”，并规定房地产所有人可以把设备安装在共同利益社区的“limited common element”上。PromptQuorum没有读取第38-
-- 合理的限制仍然存在。该法规定，“real property owner”可以要求合理的限制，包括安装前通知，以及与防止火灾或电气过载、防止损坏或伤害和设备位置有关的限制；居住在共同利益社区并安装设备的所有人，可能被要求把设备合理固定在其住宅单元上，或固定在仅服务于该单元的阳台、露台或庭院上，并可能对相关责任和费用负责。文本对安装的人和可以设定限制的人都使用“real property owner”，没有明确提到房东、租户或租约，因此PromptQuorum无法从该法确认租赁单元适用什么规定。Colorado Springs Utilities称，房主、租户和公寓居民只要遵守“safety re
+- 合理的限制仍然存在。该法规定，“real property owner”可以要求合理的限制，包括安装前通知，以及与防止火灾或电气过载、防止损坏或伤害和设备位置有关的限制；居住在共同利益社区并安装设备的所有人，可能被要求把设备合理固定在其住宅单元上，或固定在仅服务于该单元的阳台、露台或庭院上，并可能对与设备安装、维护或拆除相关的全部责任和费用负责，并被要求就相关责任或费用向社区协会和其他所有人作出赔偿。文本对安装的人和可以设定限制的人都使用“real property owner”，没有明确提到房东、租户或租约，因此PromptQuorum无法从该法确认租赁单元适用什么规定。Colorado S
 - 关于电力公司，该法规定，零售电力服务或批发能源提供商不得要求客户获得其批准、支付费用，或安装超出设备UL认证中已集成部分的额外控制装置或设备，但可以要求客户通知设备的存在和容量（千瓦），并且提供商不对设备造成的损坏或伤害负责。La Plata Electric Association称其会员“must notify LPEA”，并称这些系统“NOT eligible for net-metering”；PromptQuorum读取的法律文本中没有为设备输出的电能设置抵扣。市政电力公司Colorado Springs Utilities称，对符合条件的设备不要求批准也不收费，392至1,920瓦
-- PromptQuorum在2026年12月22日没有找到Xcel Energy或Black Hills Energy关于即插即用或便携式太阳能的客户页面，因此其通知表格（如有）尚未确认。Solar Power World报道，科罗拉多州的投资者所有电力公司，包括Xcel和Black Hills，已经在使用电表接口技术。该法指示公共事业委员会在2026年12月31日或之前修订其电表接口适配器规则，并要求市政所有的电力公司在该日前采用相应标准。PUC 2026年10月的通讯列出了程序26R-0356E，并有11月9日的公众意见听证会；PromptQuorum在12月22日无法确认最终规则是否已通过
+- PromptQuorum在2026年12月22日没有找到Xcel Energy或Black Hills Energy关于即插即用或便携式太阳能的客户页面，因此其通知表格（如有）尚未确认。Solar Power World报道，科罗拉多州的投资者所有电力公司，包括Xcel和Black Hills，已经在使用电表接口技术。该法指示公共事业委员会在2026年12月31日或之前修订其电表接口适配器规则，并要求市政所有的电力公司在该日前把电表接口适配器的批准和安装流程纳入其并网标准。PUC 2026年10月的通讯列出了程序26R-0356E，并有11月9日的公众意见听证会；PromptQuorum在12
 - <strong>不构成法律建议。</strong>租约、HOA规则或电力公司要求能否限制阳台设备，取决于具体文件和现行法律；安装前请取得书面许可。
 - <strong>美国能源信息署列出的科罗拉多州2026年10月居民平均电价为每千瓦时17.04美分（初步数据，Electric Power Monthly Table 5.6.A，2026年12月22日发布），2025年10月（最终数据）为16.08美分，全美为18.64美分，犹他州为12.78美分，加利福尼亚州为32.78美分。</strong>
 - PromptQuorum根据这些数字计算：17.04 / 18.64 = 0.91，所以科罗拉多州的电价比全美低约9%；17.04 / 12.78 = 1.33，约为犹他州的1.3倍；17.04 / 32.78 = 0.52，约为加利福尼亚州的一半；17.04 - 16.08 = 0.96美分，比上年上涨约6%。设备输出的每千瓦时电能若在家中使用而不是从电网购买，约可替代17.04美分，因此一个月50千瓦时（为说明而取的整数，不是测量值或预测）可替代50 x 0.1704美元 = 8.52美元。价格为美元；当地价格可能不同。
@@ -376,15 +376,15 @@
 - [La Plata Electric Association：即插即用（阳台）太阳能](https://lpea.coop/what-you-need-know-about-plug-or-balcony-solar) — 合作制电力公司的指引、通知、净计量，2026年12月22日读取
 - [科罗拉多州PUC：2026年10月通讯](https://content.govdelivery.com/accounts/CODORA/bulletins/42f09f7) — 电表接口适配器规则制定程序26R-0356E，2026年12月22日读取
 - [Solar Power World：Colorado approves balcony solar](https://www.solarpowerworldonline.com/2026/05/colorado-approves-balcony-solar-requires-utilities-to-accept-meter-collars/) — 2026年5月8日的报道，2026年12月22日读取
-- [CBS Colorado：plug-in solar access law](https://www.cbsnews.com/colorado/news/colorado-law-plug-in-solar-panels-access/) — 2026年6月10日改訂的文章，2026年12月22日读取
+- [CBS Colorado：plug-in solar access law](https://www.cbsnews.com/colorado/news/colorado-law-plug-in-solar-panels-access/) — 2026年6月10日修订的文章，2026年12月22日读取
 - [pv magazine USA：Hoymiles的UL 3700认证说法](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 制造商的说法，2026年12月22日读取
 - [美国EIA：Electric Power Monthly Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 居民电价，2026年10月初步数据，2026年12月22日读取
 - [EcoFlow US：STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — 价格、供应情况和各州说明，2026年12月22日读取
 - [EcoFlow：Colorado plug-in solar and the 1,920 W limit](https://www.ecoflow.com/us/blog/colorado-plug-in-solar-1920w-capacity-expansion) — 制造商博客，2026年6月30日，2026年12月22日读取
 - ¿Es legal la energía solar de balcón en Colorado?
-- HB26-1007 de Colorado: firmado el 7/5/2026, en vigor el 12/8/2026 según la legislatura. Solar enchufable hasta 1.920 W; HOA y venta desde 1/1/2027.
+- HB26-1007 de Colorado: firmado el 7 de mayo de 2026, en vigor el 12 de agosto según la legislatura. Solar enchufable hasta 1.920 W; HOA y venta en 2027.
 - Inquilinos y propietarios de EE. UU. que comprueban si la energía solar de balcón es legal en Colorado
-- <strong>El HB26-1007 de Colorado se firmó el 7 de mayo de 2026 y, según la página de la legislatura, rige desde el 12 de agosto de 2026; la protección frente a restricciones irrazonables de HOA y la regla de venta UL empiezan el 1 de enero de 2027.</strong>
+- <strong>El HB26-1007 de Colorado, firmado el 7 de mayo de 2026, rige desde el 12 de agosto de 2026 según la legislatura; la protección frente a restricciones irrazonables de HOA y la regla de venta UL sobre 391 W empiezan el 1 de enero de 2027.</strong>
 - El HB26-1007 fija un tope de 1.920 W y un listado de un laboratorio de pruebas
 - La ley nombra a un laboratorio de pruebas, no a UL 3700
 - HOA, arrendadores y compañías eléctricas: qué dice el texto
@@ -395,24 +395,24 @@
 - Compañías eléctricas: ni aprobación, ni tarifa, ni equipo adicional, pero pueden exigir aviso de la presencia y el tamaño del dispositivo en kilovatios
 - El HB26-1007 de Colorado (Chapter 127, Session Laws of Colorado 2026) se firmó el 7 de mayo de 2026 y, según la página del proyecto de ley de la legislatura, entró en vigor el 12 de agosto de 2026; la regla de venta para dispositivos de más de 391 W y las disposiciones de HOA empiezan el 1 de enero 
 - La ley define un dispositivo de generación solar de escala portátil como un sistema fotovoltaico por dirección, diseñado o encargado para suministrar como máximo 1.920 W a la red, etiquetado y listado por un laboratorio de pruebas reconocido a nivel nacional, con una función que impide que alimente 
-- Una compañía eléctrica no puede exigir aprobación, tarifa ni equipo adicional, pero puede exigir aviso de la presencia y el tamaño del dispositivo en kilovatios; desde el 1 de enero de 2027, las prohibiciones y los pactos irrazonables son nulos, mientras que siguen permitidas las restricciones razon
-- El texto aprobado no nombra UL 3700 y no menciona a arrendadores ni inquilinos. PromptQuorum no pudo confirmar el 22 de diciembre de 2026 ni las reglas finales de la PUC sobre adaptadores de contador ni páginas de aviso de Xcel Energy y Black Hills Energy. Esta página no es asesoramiento jurídico ni
+- Una compañía eléctrica no puede exigir aprobación, tarifa ni equipo adicional, pero puede exigir aviso de la presencia y el tamaño del dispositivo en kilovatios; desde el 1 de enero de 2027, nadie puede prohibir de forma irrazonable un dispositivo y un pacto que lo haga es nulo, mientras que siguen 
+- El texto aprobado no nombra UL 3700 y no menciona a arrendadores ni inquilinos. Las reglas finales de la PUC sobre adaptadores de contador y las páginas de aviso de Xcel Energy y Black Hills Energy no están confirmadas (véanse las notas de método en las secciones siguientes). Esta página no es aseso
 - El HB26-1007 de Colorado, firmado el 7 de mayo de 2026, abarca dispositivos solares enchufables de hasta 1.920 W hacia la red, entró en vigor el 12 de agosto de 2026 según la página de la legislatura y añade reglas de HOA y de venta desde el 1 de enero de 2027.
 - En palabras sencillas: la ley está firmada y, según la página del proyecto de ley, en vigor; un dispositivo necesita el listado de un laboratorio de pruebas, las compañías eléctricas no pueden exigir aprobación ni tarifas pero sí un aviso, y la protección frente a las HOA y la regla de venta UL empi
 - El HB26-1007 fija un tope de 1.920 W y un listado de un laboratorio de pruebas
 - <strong>El HB26-1007 (Chapter 127, Session Laws of Colorado 2026) añade el C.R.S. 40-2-140, que define un «portable-scale solar generation device» como un único sistema fotovoltaico por dirección, diseñado o encargado para suministrar como máximo 1.920 W a la red eléctrica, etiquetado y listado por 
 - El texto añade que un dispositivo debe incluir una función que impida que alimente la red durante un apagón, que un cliente no puede conectar más de un dispositivo a una misma toma de pared por dirección y que la instalación debe cumplir los requisitos del código de incendios y los códigos de constr
 - La sección 6 de la ley fija la entrada en vigor el día siguiente al período de 90 días posterior al aplazamiento («August 12, 2026, if adjournment sine die is on May 13, 2026»), salvo que se presente una petición de referéndum. La página del proyecto de ley de la legislatura indica 08/12/2026 como f
-- Aprobado el 7/5/2026; página: Became Law
-- 12/8/2026 según la página; partes 1/1/2027
+- Aprobado el 7 de mayo de 2026; página: Became Law
+- 12 de agosto de 2026 (página); partes 1 de enero de 2027
 - Un sistema FV por dirección, hasta 1.920 W a la red
 - Etiquetado y listado por laboratorio reconocido
 - No debe alimentar la red durante un apagón
 - Un dispositivo por toma y dirección
 - Sin aprobación, tarifa ni equipo; aviso en kW
 - Exento de 40-2-128 y de reglas de cableado
-- Desde 1/1/2027: más de 391 W solo con UL
-- Desde 1/1/2027: prohibiciones irrazonables nulas
+- Desde 1 de enero de 2027: más de 391 W solo con UL
+- Desde 1 de enero de 2027: prohibiciones irrazonables nulas
 - <strong>No es asesoramiento jurídico ni eléctrico.</strong> Esta página resume documentos públicos leídos el 22 de diciembre de 2026. Consulta el texto vigente de la ley y pregunta a tu compañía eléctrica, a un electricista con licencia o a un abogado antes de fiarte de ella.
 - La ley nombra a un laboratorio de pruebas, no a UL 3700
 - Ver el precio del EcoFlow STREAM Ultra en Amazon
@@ -467,9 +467,9 @@
 - [EcoFlow: Colorado plug-in solar and the 1,920 W limit](https://www.ecoflow.com/us/blog/colorado-plug-in-solar-1920w-capacity-expansion) — blog del fabricante del 30 de junio de 2026, leído el 22 de diciembre de 2026
 - A energia solar de varanda é legal no Colorado, EUA?
 - A energia solar de varanda é legal no Colorado, EUA?
-- HB26-1007 do Colorado: sancionado em 7/5/2026, em vigor em 12/8/2026 segundo a legislatura. Solar plug-in até 1.920 W; HOA e venda desde 1/1/2027.
+- HB26-1007 do Colorado: sancionado em 7 de maio de 2026, em vigor em 12 de agosto segundo a legislatura. Solar plug-in até 1.920 W; HOA e venda em 2027.
 - Inquilinos e proprietários dos EUA que verificam se a energia solar de varanda é legal no Colorado
-- <strong>O HB26-1007 do Colorado foi sancionado em 7 de maio de 2026 e, segundo a página da legislatura, está em vigor desde 12 de agosto de 2026; a proteção contra restrições irrazoáveis de HOAs e a regra de venda UL começam em 1º de janeiro de 2027.</strong>
+- <strong>O HB26-1007 do Colorado, sancionado em 7 de maio de 2026, está em vigor desde 12 de agosto de 2026 segundo a legislatura; a proteção contra restrições irrazoáveis de HOAs e a regra de venda UL acima de 391 W começam em 1º de janeiro de 2027.</strong>
 - O HB26-1007 fixa um teto de 1.920 W e uma listagem por laboratório de testes
 - A lei cita um laboratório de testes, não a UL 3700
 - HOAs, locadores e concessionárias: o que diz o texto
@@ -480,24 +480,24 @@
 - Concessionárias: sem aprovação, taxa ou equipamento adicional, mas podem exigir aviso da presença e do tamanho do dispositivo em quilowatts
 - O HB26-1007 do Colorado (Chapter 127, Session Laws of Colorado 2026) foi sancionado em 7 de maio de 2026 e, segundo a página do projeto de lei da legislatura, entrou em vigor em 12 de agosto de 2026; a regra de venda para dispositivos acima de 391 W e as disposições de HOA começam em 1º de janeiro d
 - A lei define um dispositivo de geração solar de escala portátil como um sistema fotovoltaico por endereço, projetado ou encomendado para fornecer no máximo 1.920 W à rede, etiquetado e listado por um laboratório de testes reconhecido nacionalmente, com uma função que impede que ele alimente a rede d
-- Uma concessionária não pode exigir aprovação, taxa nem equipamento adicional, mas pode exigir aviso da presença e do tamanho do dispositivo em quilowatts; a partir de 1º de janeiro de 2027, proibições e cláusulas irrazoáveis são nulas, enquanto restrições razoáveis, como aviso prévio, local e fixaçã
-- O texto aprovado não cita a UL 3700 e não menciona locadores nem inquilinos. A PromptQuorum não conseguiu confirmar em 22 de dezembro de 2026 nem as regras finais da PUC sobre adaptadores de medidor nem páginas de aviso da Xcel Energy e da Black Hills Energy. Esta página não é aconselhamento jurídic
+- Uma concessionária não pode exigir aprovação, taxa nem equipamento adicional, mas pode exigir aviso da presença e do tamanho do dispositivo em quilowatts; a partir de 1º de janeiro de 2027, ninguém pode proibir de forma irrazoável um dispositivo e uma cláusula que o faça é nula, enquanto restrições 
+- O texto aprovado não cita a UL 3700 e não menciona locadores nem inquilinos. As regras finais da PUC sobre adaptadores de medidor e as páginas de aviso da Xcel Energy e da Black Hills Energy não estão confirmadas (veja as notas de método nas seções abaixo). Esta página não é aconselhamento jurídico 
 - O HB26-1007 do Colorado, sancionado em 7 de maio de 2026, abrange dispositivos solares plug-in de até 1.920 W para a rede, entrou em vigor em 12 de agosto de 2026 segundo a página da legislatura e acrescenta regras de HOA e de venda a partir de 1º de janeiro de 2027.
 - Em termos simples: a lei está sancionada e, segundo a página do projeto de lei, em vigor; um dispositivo precisa da listagem de um laboratório de testes, as concessionárias não podem exigir aprovação nem taxas, mas podem pedir um aviso, e a proteção contra HOAs e a regra de venda UL começam em 1º de
 - O HB26-1007 fixa um teto de 1.920 W e uma listagem por laboratório de testes
 - <strong>O HB26-1007 (Chapter 127, Session Laws of Colorado 2026) acrescenta o C.R.S. 40-2-140, que define um «portable-scale solar generation device» como um único sistema fotovoltaico por endereço, projetado ou encomendado para fornecer no máximo 1.920 W à rede elétrica, etiquetado e listado por um
 - O texto também diz que um dispositivo deve incluir uma função que impeça que ele alimente a rede durante uma queda de energia, que um cliente não pode conectar mais de um dispositivo a uma mesma tomada de parede por endereço e que a instalação deve seguir os requisitos do código de incêndio e os cód
 - A seção 6 da lei fixa a vigência no dia seguinte ao período de 90 dias após o encerramento da sessão («August 12, 2026, if adjournment sine die is on May 13, 2026»), a menos que seja apresentada uma petição de referendo. A página do projeto de lei da legislatura indica 08/12/2026 como data de vigênc
-- Aprovado em 7/5/2026; página: Became Law
-- 12/8/2026 segundo a página; partes 1/1/2027
+- Aprovado em 7 de maio de 2026; página: Became Law
+- 12 de agosto de 2026 (página); partes 1º de janeiro de 2027
 - Um sistema FV por endereço, até 1.920 W à rede
 - Etiquetado e listado por laboratório reconhecido
 - Não deve alimentar a rede durante uma queda
 - Um dispositivo por tomada de parede e endereço
 - Sem aprovação, taxa nem equipamento; aviso em kW
 - Isento de 40-2-128 e de regras de fiação
-- Desde 1/1/2027: acima de 391 W só com UL
-- Desde 1/1/2027: proibições irrazoáveis nulas
+- Desde 1º de janeiro de 2027: acima de 391 W só com UL
+- Desde 1º de janeiro de 2027: proibições irrazoáveis nulas
 - <strong>Não é aconselhamento jurídico nem elétrico.</strong> Esta página resume documentos públicos lidos em 22 de dezembro de 2026. Confira o texto vigente da lei e consulte sua concessionária, um eletricista habilitado ou um advogado antes de confiar nela.
 - A lei cita um laboratório de testes, não a UL 3700
 - Ver o preço do EcoFlow STREAM Ultra na Amazon
@@ -553,19 +553,19 @@
 - هل الطاقة الشمسية للشرفات قانونية في كولورادو؟
 - قانون HB26-1007 في كولورادو: وُقّع في 7 مايو 2026 ونافذ منذ 12 أغسطس 2026 وفق الهيئة التشريعية. طاقة شمسية بالقابس حتى 1,920 واط، وقواعد HOA من 2027.
 - مستأجرون وملاك في الولايات المتحدة يتحققون مما إذا كانت الطاقة الشمسية للشرفات قانونية في كولورادو
-- <strong>وُقّع قانون HB26-1007 في كولورادو في 7 مايو 2026، ووفق صفحة المشروع لدى الهيئة التشريعية أصبح نافذًا في 12 أغسطس 2026؛ وتبدأ حمايته من القيود غير المعقولة التي تفرضها جمعيات HOA وغيرها، وقاعدة البيع المرتبطة بإدراج UL، في 1 يناير 2027.</strong>
+- <strong>وُقّع قانون HB26-1007 في كولورادو في 7 مايو 2026، ووفق صفحة المشروع لدى الهيئة التشريعية أصبح نافذًا في 12 أغسطس 2026؛ وتبدأ حمايته من القيود غير المعقولة التي تفرضها جمعيات HOA وغيرها، وقاعدة البيع المرتبطة بإدراج UL للأجهزة التي تتجاوز 391 واط، في 1 يناير 2027.</strong>
 - يضع HB26-1007 سقفًا قدره 1,920 واط ويشترط إدراجًا من مختبر اختبار
 - يذكر القانون مختبر اختبار لا معيار UL 3700
 - جمعيات HOA والمؤجّرين وشركات الكهرباء: ما يقوله النص
 - سعر الكهرباء السكني في كولورادو 17.04 سنتًا لكل كيلوواط ساعة
-- نافذة، مع موعد بدء ثانٍ. وقّع الحاكم بوليس قانون HB26-1007 (الفصل 127 من قوانين دورة كولورادو 2026) في 7 مايو 2026، وتذكر صفحة المشروع لدى الهيئة التشريعية 12 أغسطس 2026 تاريخًا لسريانه. وتبدأ أحكام HOA وقاعدة البيع المرتبطة بإدراج UL في 1 يناير 2027. يحدّ النص الجهاز بـ 1,920 واط نحو الشبكة، ولا يذ
+- نافذة، مع موعد بدء ثانٍ. وقّع الحاكم بوليس قانون HB26-1007 (الفصل 127 من قوانين دورة كولورادو 2026) في 7 مايو 2026، وتذكر صفحة المشروع لدى الهيئة التشريعية 12 أغسطس 2026 تاريخًا لسريانه. وتبدأ أحكام HOA وقاعدة البيع المرتبطة بإدراج UL للأجهزة التي تتجاوز 391 واط في 1 يناير 2027. يحدّ النص الجهاز بـ 
 - الحالة: وُقّع في 7 مايو 2026؛ نافذ في 12 أغسطس 2026 وفق صفحة الهيئة التشريعية؛ أحكام HOA والبيع من 1 يناير 2027
 - الجهاز: نظام كهروضوئي واحد لكل عنوان، حتى 1,920 واط نحو الشبكة، موسوم ومدرج لدى مختبر اختبار معترف به وطنيًا
 - شركات الكهرباء: لا موافقة ولا رسوم ولا معدات إضافية، لكن يجوز لها طلب إخطار بوجود الجهاز وحجمه بالكيلوواط
 - وُقّع قانون HB26-1007 في كولورادو (الفصل 127 من قوانين دورة كولورادو 2026) في 7 مايو 2026، ووفق صفحة المشروع لدى الهيئة التشريعية أصبح نافذًا في 12 أغسطس 2026؛ وتبدأ قاعدة البيع للأجهزة التي تتجاوز 391 واط وأحكام HOA في 1 يناير 2027.
 - يعرّف القانون جهاز التوليد الشمسي المحمول بأنه نظام كهروضوئي واحد لكل عنوان، مصمم أو مطلوب لتزويد الشبكة بما لا يزيد على 1,920 واط، وموسوم ومدرج لدى مختبر اختبار معترف به وطنيًا، وفيه ميزة تمنعه من تغذية الشبكة أثناء انقطاع التيار.
-- لا يجوز لشركة الكهرباء أن تشترط موافقة أو رسومًا أو معدات إضافية، لكن يجوز لها طلب إخطار بوجود الجهاز وحجمه بالكيلوواط؛ ومن 1 يناير 2027 يصبح المنع غير المعقول والاتفاقات المانعة باطلة، بينما تبقى القيود المعقولة مثل الإخطار المسبق والموقع والتثبيت الآمن جائزة.
-- لا يذكر النص المعتمد UL 3700 ولا يتناول المؤجّرين ولا المستأجرين. لم يتمكن PromptQuorum في 22 ديسمبر 2026 من تأكيد قواعد هيئة المرافق العامة النهائية بشأن محولات العدادات ولا صفحات الإخطار لدى Xcel Energy وBlack Hills Energy. هذه الصفحة ليست استشارة قانونية أو كهربائية.
+- لا يجوز لشركة الكهرباء أن تشترط موافقة أو رسومًا أو معدات إضافية، لكن يجوز لها طلب إخطار بوجود الجهاز وحجمه بالكيلوواط؛ ومن 1 يناير 2027 لا يجوز لأي شخص أن يمنع جهازًا على نحو غير معقول، ويكون أي اتفاق يفعل ذلك باطلًا، بينما تبقى القيود المعقولة مثل الإخطار المسبق والموقع والتثبيت الآمن جائزة.
+- لا يذكر النص المعتمد UL 3700 ولا يتناول المؤجّرين ولا المستأجرين. لم تُؤكَّد قواعد هيئة المرافق العامة النهائية بشأن محولات العدادات ولا صفحات الإخطار لدى Xcel Energy وBlack Hills Energy (انظر ملاحظات المنهج في الأقسام أدناه). هذه الصفحة ليست استشارة قانونية أو كهربائية.
 - وُقّع قانون HB26-1007 في كولورادو في 7 مايو 2026، ويشمل أجهزة الطاقة الشمسية بالقابس حتى 1,920 واط نحو الشبكة، وأصبح نافذًا في 12 أغسطس 2026 وفق صفحة الهيئة التشريعية، ويضيف قواعد HOA والبيع من 1 يناير 2027.
 - ببساطة: القانون موقّع ونافذ وفق صفحة المشروع؛ يحتاج الجهاز إلى إدراج من مختبر اختبار، ولا يجوز لشركات الكهرباء اشتراط موافقة أو رسوم لكن يجوز لها طلب إخطار، وتبدأ حماية HOA وقاعدة بيع UL في 1 يناير 2027؛ أما عقد الإيجار أو مستندات HOA فمسألة منفصلة.
 - يضع HB26-1007 سقفًا قدره 1,920 واط ويشترط إدراجًا من مختبر اختبار
@@ -637,19 +637,19 @@
 - 콜로라도 발코니 태양광, 합법입니까? HB26-1007
 - 콜로라도 HB26-1007은 2026년 5월 7일 서명, 의회 페이지 기준 8월 12일 시행. 최대 1,920W 플러그인 태양광이며 HOA·판매 규정은 2027년부터입니다.
 - 콜로라도주에서 발코니 태양광이 합법인지 확인하는 미국 세입자와 주택 소유자
-- <strong>콜로라도주의 HB26-1007은 2026년 5월 7일 서명되었고, 주 의회 법안 페이지에 따르면 2026년 8월 12일 시행되었습니다. HOA 등의 부당한 제한에 대한 보호와 UL 목록 판매 규정은 2027년 1월 1일에 시작됩니다.</strong>
+- <strong>콜로라도주의 HB26-1007은 2026년 5월 7일 서명되었고, 주 의회 법안 페이지에 따르면 2026년 8월 12일 시행되었습니다. HOA 등의 부당한 제한에 대한 보호와 391W 초과 기기에 대한 UL 목록 판매 규정은 2027년 1월 1일에 시작됩니다.</strong>
 - HB26-1007은 1,920W 상한과 시험기관 등재를 정한다
 - 법은 UL 3700이 아니라 시험기관을 명시한다
 - HOA, 임대인, 전력회사: 조문이 말하는 내용
 - 콜로라도주 주거용 전기요금은 kWh당 17.04센트다
-- 시행 중이며, 두 번째 시작일이 있습니다. 폴리스 주지사는 2026년 5월 7일 HB26-1007(2026년 콜로라도주 회기법 제127장)에 서명했고, 주 의회 법안 페이지는 시행일을 2026년 8월 12일로 기재합니다. HOA 관련 조항과 UL 목록 판매 규정은 2027년 1월 1일에 시작됩니다. 조문은 기기를 전력망으로 최대 1,920W로 제한하고, UL 3700을 명시하지 않으며, 임대인이나 세입자를 언급하지 않습니다. 이는 법률 자문이 아닙니다.
+- 시행 중이며, 두 번째 시작일이 있습니다. 폴리스 주지사는 2026년 5월 7일 HB26-1007(2026년 콜로라도주 회기법 제127장)에 서명했고, 주 의회 법안 페이지는 시행일을 2026년 8월 12일로 기재합니다. HOA 관련 조항과 391W 초과 기기에 대한 UL 목록 판매 규정은 2027년 1월 1일에 시작됩니다. 조문은 기기를 전력망으로 최대 1,920W로 제한하고, UL 3700을 명시하지 않으며, 임대인이나 세입자를 언급하지 않습니다. 이는 법률 자문이 아닙니다.
 - 상태: 2026년 5월 7일 서명, 주 의회 법안 페이지 기준 2026년 8월 12일 시행, HOA·판매 조항은 2027년 1월 1일부터
 - 기기: 주소당 태양광 발전 시스템 1개, 전력망으로 최대 1,920W, 전국적으로 인정받는 시험기관이 표시하고 등재한 것
 - 전력회사: 승인, 수수료, 추가 장비는 요구할 수 없으나, 기기의 존재와 용량(킬로와트) 통지는 요구할 수 있음
 - 콜로라도주의 HB26-1007(2026년 콜로라도주 회기법 제127장)은 2026년 5월 7일 서명되었고, 주 의회 법안 페이지에 따르면 2026년 8월 12일 시행되었습니다. 391W를 넘는 기기의 판매 규정과 HOA 조항은 2027년 1월 1일에 시작됩니다.
 - 이 법은 휴대형 태양광 발전 장치를 주소당 태양광 발전 시스템 1개로, 전력망에 최대 1,920W를 공급하도록 설계되거나 주문되고, 전국적으로 인정받는 시험기관이 표시하고 등재했으며, 정전 중 전력망에 전력을 보내지 않는 기능을 갖춘 것으로 정의합니다.
-- 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없지만 기기의 존재와 용량(킬로와트) 통지는 요구할 수 있습니다. 2027년 1월 1일부터 부당한 금지와 약정은 무효이며, 사전 통지, 위치, 안전한 고정 같은 합리적인 제한은 계속 허용됩니다.
-- 제정된 조문은 UL 3700을 명시하지 않고 임대인이나 세입자를 언급하지 않습니다. PromptQuorum은 2026년 12월 22일에 PUC의 최종 계량기 어댑터 규칙도, Xcel Energy와 Black Hills Energy의 통지 페이지도 확인하지 못했습니다. 이 페이지는 법률 자문이나 전기 공사 자문이 아닙니다.
+- 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없지만 기기의 존재와 용량(킬로와트) 통지는 요구할 수 있습니다. 2027년 1월 1일부터 누구도 기기를 부당하게 금지해서는 안 되며 그렇게 하는 약정은 무효이고, 사전 통지, 위치, 안전한 고정 같은 합리적인 제한은 계속 허용됩니다.
+- 제정된 조문은 UL 3700을 명시하지 않고 임대인이나 세입자를 언급하지 않습니다. PUC의 최종 계량기 어댑터 규칙과 Xcel Energy, Black Hills Energy의 통지 페이지는 확인되지 않았습니다(아래 각 절의 방법 설명 참조). 이 페이지는 법률 자문이나 전기 공사 자문이 아닙니다.
 - 2026년 5월 7일 서명된 콜로라도주 HB26-1007은 전력망으로 최대 1,920W인 플러그인 태양광 기기를 다루며, 주 의회 법안 페이지에 따르면 2026년 8월 12일 시행되었고 2027년 1월 1일부터 HOA와 판매 규정이 추가됩니다.
 - 쉽게 말해, 법은 서명되었고 법안 페이지에 따르면 시행 중입니다. 기기는 시험기관 등재가 필요하고, 전력회사는 승인이나 수수료를 요구할 수 없지만 통지는 요구할 수 있으며, HOA 보호와 UL 판매 규정은 2027년 1월 1일에 시작됩니다. 임대차 계약이나 HOA 문서는 별개의 문제입니다.
 - HB26-1007은 1,920W 상한과 시험기관 등재를 정한다
@@ -670,9 +670,9 @@
 - 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국용 발코니 태양광 가정용 배터리 최신 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 이는 일
 - HOA, 임대인, 전력회사: 조문이 말하는 내용
 - <strong>법은 2027년 1월 1일부터 누구도 기기의 설치, 사용, 운영을 직접 또는 간접적으로 부당하게 금지해서는 안 되며, 그렇게 하는 약정이나 제한은 「unenforceable and void as a matter of public policy」라고 정합니다.</strong> 또한 기기를 콜로라도주 공동체 이익 커뮤니티법(common interest communities, C.R.S. 38-33.3-106.7)에 따른 「energy efficiency measure」로 취급하고, 부동산 소유자가 공동체 이익 커뮤니티의 「
-- 합리적인 제한은 남아 있습니다. 법은 「real property owner」가 합리적인 제한을 요구할 수 있다고 하며, 설치 사전 통지, 화재나 전기 과부하 방지, 손상 방지, 기기 위치에 관한 제한을 예로 듭니다. 공동체 이익 커뮤니티에 거주하며 기기를 설치하는 소유자는 기기를 자기 세대, 또는 그 세대만 사용하는 발코니, 데크, 파티오에 합리적으로 고정하도록 요구받을 수 있고, 관련 책임과 비용을 질 수 있습니다. 조문은 설치하는 사람과 제한을 정할 수 있는 사람 모두에 「real property owner」를 쓰며 임대인, 세
+- 합리적인 제한은 남아 있습니다. 법은 「real property owner」가 합리적인 제한을 요구할 수 있다고 하며, 설치 사전 통지, 화재나 전기 과부하 방지, 손상 방지, 기기 위치에 관한 제한을 예로 듭니다. 공동체 이익 커뮤니티에 거주하며 기기를 설치하는 소유자는 기기를 자기 세대, 또는 그 세대만 사용하는 발코니, 데크, 파티오에 합리적으로 고정하도록 요구받을 수 있고, 설치·유지·철거와 관련된 모든 책임과 비용을 질 수 있고, 관련 책임이나 비용에 대해 커뮤니티 관리 조합과 다른 소유자를 면책하도록 요구받을 수 있습니다
 - 전력회사에 대해 법은 소매 전기 서비스 또는 도매 에너지 제공자가 고객에게 승인 취득, 수수료 납부, 기기의 UL 등재에 통합된 것 이상의 추가 제어 장치나 장비 설치를 요구할 수 없지만, 기기의 존재와 용량(킬로와트)을 통지하도록 요구할 수는 있고, 제공자는 기기로 인한 손해나 부상에 책임이 없다고 정합니다. La Plata Electric Association은 회원이 「must notify LPEA」이고 이 시스템들이 「NOT eligible for net-metering」이라고 씁니다. PromptQuorum이 읽은 법 조문
-- PromptQuorum은 2026년 12월 22일에 Xcel Energy나 Black Hills Energy의 플러그인 또는 휴대형 태양광 고객 페이지를 찾지 못했으므로, 두 회사에 통지 양식이 있다면 그것은 확인되지 않았습니다. Solar Power World는 Xcel과 Black Hills를 포함한 콜로라도주 투자자 소유 전력회사가 이미 계량기 어댑터 기술을 쓰고 있다고 보도했습니다. 법은 공익사업위원회가 2026년 12월 31일까지 계량기 어댑터 규칙을 개정하도록 하고, 시영 전력회사가 그날까지 동등한 기준을 채택하도록 요구
+- PromptQuorum은 2026년 12월 22일에 Xcel Energy나 Black Hills Energy의 플러그인 또는 휴대형 태양광 고객 페이지를 찾지 못했으므로, 두 회사에 통지 양식이 있다면 그것은 확인되지 않았습니다. Solar Power World는 Xcel과 Black Hills를 포함한 콜로라도주 투자자 소유 전력회사가 이미 계량기 어댑터 기술을 쓰고 있다고 보도했습니다. 법은 공익사업위원회가 2026년 12월 31일까지 계량기 어댑터 규칙을 개정하도록 하고, 시영 전력회사가 그날까지 계량기 어댑터의 승인·설치 절
 - <strong>법률 자문이 아닙니다.</strong> 임대차 계약, HOA 규정, 전력회사 요건이 발코니 기기를 제한할 수 있는지는 문서와 현행 법에 따라 달라집니다. 설치 전에 서면 허가를 받으십시오.
 - 콜로라도주 주거용 전기요금은 kWh당 17.04센트다
 - <strong>미국 에너지정보청은 콜로라도주의 2026년 10월 주거용 평균 전기 가격을 kWh당 17.04센트(잠정 자료, Electric Power Monthly Table 5.6.A, 2026년 12월 22일 공개)로 기재하며, 2025년 10월(확정)은 16.08센트, 미국 전체는 18.64센트, 유타주는 12.78센트, 캘리포니아주는 32.78센트입니다.</strong>
