@@ -28271,9 +28271,9 @@
   {
     "lang": "en",
     "title": "LangChain Review: Features, Pricing, Alternatives",
-    "excerpt": "LangChain is a free, MIT-licensed framework for LLM apps, RAG and agents from LangChain Inc. Verified LangSmith pricing, code examples and funding rounds.",
+    "excerpt": "Is LangChain free? Yes, the MIT framework is. Verified LangSmith pricing, funding, install steps and how to run it with local AI via Ollama.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/power-local-llm/langchain-review",
     "cluster": "power-local-llm"
   },
@@ -28282,7 +28282,7 @@
     "title": "LangChain-Rezension: Funktionen, Preise, MIT-Lizenz",
     "excerpt": "LangChain: kostenloses, MIT-lizenziertes Framework für LLM-Apps, RAG und Agenten von LangChain Inc. Geprüfte LangSmith-Preise, Codebeispiele, Finanzierung.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/de/power-local-llm/langchain-review",
     "cluster": "power-local-llm"
   },
@@ -28291,16 +28291,16 @@
     "title": "LangChain: fonctionnalités, tarifs, licence MIT",
     "excerpt": "LangChain : framework gratuit sous licence MIT pour apps LLM, RAG et agents, par LangChain Inc. Tarifs LangSmith vérifiés, exemples de code, financement.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/fr/power-local-llm/langchain-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "LangChain徹底レビュー：機能・料金・MITライセンス",
-    "excerpt": "無料でMITライセンスのLLMアプリ・RAG・エージェント向けフレームワークLangChainを解説。LangSmithの料金、コード例、資金調達ラウンドを確認済みの情報で紹介します。",
+    "excerpt": "LangChainとは?MITライセンスの無料フレームワークです。LangSmithの料金、資金調達、インストール手順、Ollamaでローカルに動かす方法を確認済みの情報で解説します。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/ja/power-local-llm/langchain-review",
     "cluster": "power-local-llm"
   },
@@ -28309,7 +28309,7 @@
     "title": "LangChain 评测：功能、定价与 MIT 许可证",
     "excerpt": "LangChain 是免费、MIT 许可的 LLM 应用、RAG 与智能体框架，由 LangChain Inc. 开发。已核实 LangSmith 定价、代码示例和融资轮次。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/zh/power-local-llm/langchain-review",
     "cluster": "power-local-llm"
   },
@@ -28318,7 +28318,7 @@
     "title": "LangChain: funciones, precios y licencia MIT",
     "excerpt": "LangChain: framework gratuito con licencia MIT para apps LLM, RAG y agentes, de LangChain Inc. Precios de LangSmith verificados, código y financiación.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/es/power-local-llm/langchain-review",
     "cluster": "power-local-llm"
   },
@@ -28327,7 +28327,7 @@
     "title": "LangChain: recursos, preços e licença MIT",
     "excerpt": "LangChain: framework gratuito com licença MIT para apps LLM, RAG e agentes, da LangChain Inc. Preços do LangSmith verificados, código e financiamento.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/pt/power-local-llm/langchain-review",
     "cluster": "power-local-llm"
   },
@@ -28336,7 +28336,7 @@
     "title": "مراجعة LangChain: المزايا والأسعار ورخصة MIT",
     "excerpt": "LangChain إطار مجاني بترخيص MIT لتطبيقات النماذج اللغوية وRAG والوكلاء من LangChain Inc. أسعار LangSmith الموثّقة وأمثلة الشيفرة وجولات التمويل.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/ar/power-local-llm/langchain-review",
     "cluster": "power-local-llm"
   },
@@ -28345,7 +28345,7 @@
     "title": "LangChain 리뷰: 기능, 가격, MIT 라이선스",
     "excerpt": "LangChain은 LLM 앱, RAG, 에이전트를 위한 무료 MIT 라이선스 프레임워크입니다. LangChain Inc.의 확인된 LangSmith 가격, 코드 예시, 투자 라운드를 정리했습니다.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/ko/power-local-llm/langchain-review",
     "cluster": "power-local-llm"
   },
@@ -61483,7 +61483,7 @@
     "title": "Weaviate Review: The Self-Hostable Vector Database for RAG",
     "excerpt": "Weaviate review: BSD-3 core plus paid-license features, Docker and Kubernetes self-hosting, a free cloud tier and Flex from $45/month. Facts for 2026.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-22",
     "url": "/power-local-llm/weaviate-review",
     "cluster": "power-local-llm"
   },
@@ -61492,7 +61492,7 @@
     "title": "Weaviate-Rezension: Die selbst hostbare Vektordatenbank für RAG",
     "excerpt": "Weaviate im Test: BSD-3-Kern plus kostenpflichtige Lizenzfunktionen, Self-Hosting mit Docker und Kubernetes, kostenlose Cloud-Stufe und Flex ab 45 $/Monat.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-22",
     "url": "/de/power-local-llm/weaviate-review",
     "cluster": "power-local-llm"
   },
@@ -61501,7 +61501,7 @@
     "title": "Weaviate: la base de données vectorielle auto-hébergeable pour le RAG",
     "excerpt": "Avis Weaviate : cœur BSD-3 et fonctions sous licence payante, auto-hébergement Docker et Kubernetes, offre cloud gratuite et Flex dès 45 $/mois en 2026.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-22",
     "url": "/fr/power-local-llm/weaviate-review",
     "cluster": "power-local-llm"
   },
@@ -61510,7 +61510,7 @@
     "title": "Weaviateレビュー: RAG向けセルフホスト型ベクトルデータベース",
     "excerpt": "Weaviateレビュー：BSD-3のコアと有償ライセンス機能、DockerとKubernetesでのセルフホスト、無料クラウド枠、Flexは月45ドルから。2026年の最新情報。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-22",
     "url": "/ja/power-local-llm/weaviate-review",
     "cluster": "power-local-llm"
   },
@@ -61519,7 +61519,7 @@
     "title": "Weaviate评测：可自托管的RAG向量数据库",
     "excerpt": "Weaviate评测:BSD-3核心加付费许可功能,支持Docker和Kubernetes自托管,云端有免费层,Flex每月45美元起。2026年最新事实。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-22",
     "url": "/zh/power-local-llm/weaviate-review",
     "cluster": "power-local-llm"
   },
@@ -61528,7 +61528,7 @@
     "title": "Weaviate: la base de datos vectorial autoalojable para RAG",
     "excerpt": "Análisis de Weaviate: núcleo BSD-3 más funciones de pago, autoalojamiento con Docker y Kubernetes, nube con plan gratuito y Flex desde 45 $/mes en 2026.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-22",
     "url": "/es/power-local-llm/weaviate-review",
     "cluster": "power-local-llm"
   },
@@ -61537,7 +61537,7 @@
     "title": "Weaviate: o banco de dados vetorial auto-hospedável para RAG",
     "excerpt": "Análise do Weaviate: núcleo BSD-3 e recursos de licença paga, auto-hospedagem com Docker e Kubernetes, nuvem grátis e Flex desde US$ 45/mês em 2026.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-22",
     "url": "/pt/power-local-llm/weaviate-review",
     "cluster": "power-local-llm"
   },
@@ -61546,7 +61546,7 @@
     "title": "مراجعة Weaviate: قاعدة البيانات المتجهية القابلة للاستضافة الذاتية لـ RAG",
     "excerpt": "مراجعة Weaviate: نواة BSD-3 مع ميزات بترخيص مدفوع، واستضافة ذاتية عبر Docker وKubernetes، وطبقة سحابية مجانية وFlex بدءاً من 45 دولاراً شهرياً.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-22",
     "url": "/ar/power-local-llm/weaviate-review",
     "cluster": "power-local-llm"
   },
@@ -61555,7 +61555,7 @@
     "title": "Weaviate 리뷰: RAG를 위한 셀프 호스팅 벡터 데이터베이스",
     "excerpt": "Weaviate 리뷰: BSD-3 코어와 유료 라이선스 기능, Docker·Kubernetes 셀프 호스팅, 무료 클라우드 티어, Flex 월 45달러부터. 2026년 기준 정보.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-22",
     "url": "/ko/power-local-llm/weaviate-review",
     "cluster": "power-local-llm"
   },
