@@ -11,7 +11,7 @@
     "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
     "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
     "src/lib/prompt-bites/articles/can-local-llm-help-gdpr.ts",
-    "src/lib/power-local-llm/articles/best-local-models-tool-calling-2026.ts",
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
     "src/lib/power-local-llm/articles/best-gpu-buying-guide-local-llm-2026.ts",
     "src/lib/power-local-llm/articles/enterprise-llm-inference-servers-vllm-tgi-nim-2026.ts",
     "src/lib/power-local-llm/articles/best-ai-marketing-software-enterprise-2026.ts",
@@ -52,7 +52,7 @@
     "src/lib/power-local-llm/articles/best-mac-for-local-ai-2026.ts",
     "src/lib/power-local-llm/articles/uncensored-local-llm-creative-writing-ethics.ts",
     "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
-    "src/lib/power-local-llm/articles/best-local-models-tool-calling-2026.ts",
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
     "src/lib/power-local-llm/articles/sillytavern-vs-agnai-vs-risuai-roleplay.ts",
     "src/lib/power-local-llm/articles/best-gpu-buying-guide-local-llm-2026.ts",
     "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts",
@@ -430,7 +430,7 @@
     "src/lib/power-local-llm/articles/autonomous-local-agents-actually-work.ts",
     "src/lib/power-local-llm/articles/local-coding-llm-without-internet.ts",
     "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
-    "src/lib/power-local-llm/articles/best-local-models-tool-calling-2026.ts",
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
     "src/lib/power-local-llm/articles/replace-github-copilot-with-local-llm.ts",
     "src/lib/power-local-llm/articles/continue-dev-vs-cline-vs-aider-local.ts",
     "src/lib/power-local-llm/articles/best-local-coding-models-2026.ts"
@@ -512,7 +512,7 @@
     "src/lib/power-local-llm/articles/on-device-llm-review.ts",
     "src/lib/power-local-llm/articles/jarvis-mac-review.ts",
     "src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts",
-    "src/lib/power-local-llm/articles/best-local-models-tool-calling-2026.ts",
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
     "src/lib/power-local-llm/articles/local-llm-with-logseq-and-joplin.ts",
     "src/lib/power-local-llm/articles/local-llm-with-obsidian-2026.ts",
     "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
@@ -624,7 +624,7 @@
     "src/lib/power-local-llm/articles/best-mac-for-local-ai-2026.ts",
     "src/lib/power-local-llm/articles/uncensored-local-llm-creative-writing-ethics.ts",
     "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
-    "src/lib/power-local-llm/articles/best-local-models-tool-calling-2026.ts",
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
     "src/lib/power-local-llm/articles/sillytavern-vs-agnai-vs-risuai-roleplay.ts",
     "src/lib/power-local-llm/articles/qwen-local-deployment-complete-guide-2026.ts",
     "src/lib/power-local-llm/articles/local-ai-agents-business-workflows-eu-compliance.ts",
@@ -907,7 +907,7 @@
     "src/lib/prompt-bites/articles/best-open-source-alternatives-to-chatgpt-plus.ts",
     "src/lib/prompt-bites/articles/qwen-coder-vs-deepseek-coder.ts",
     "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
-    "src/lib/power-local-llm/articles/best-local-models-tool-calling-2026.ts",
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
     "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
     "src/lib/power-local-llm/articles/local-llm-screenwriting-and-novel-drafting.ts",
     "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
@@ -1279,11 +1279,11 @@
   ],
   "GLM-4.7 32B": [
     "src/lib/power-local-llm/articles/autonomous-local-agents-actually-work.ts",
-    "src/lib/power-local-llm/articles/best-local-models-tool-calling-2026.ts"
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts"
   ],
   "Gemma 4 27B": [
     "src/lib/power-local-llm/articles/autonomous-local-agents-actually-work.ts",
-    "src/lib/power-local-llm/articles/best-local-models-tool-calling-2026.ts"
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts"
   ],
   "DeepSpeech": [
     "src/lib/power-local-llm/articles/openvoiceos-review.ts"

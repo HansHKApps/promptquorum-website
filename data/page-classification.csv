@@ -330,7 +330,7 @@ path,cluster,role,format,size,warnings,paid_links,notes,overridden
 "/power-local-llm/best-local-llm-creative-writing","power-local-llm","content","ranking","full","","false","","false"
 "/power-local-llm/best-local-llm-ide-plugins-2026","power-local-llm","affiliate","ranking","full","article warning","false","","false"
 "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise","power-local-llm","affiliate","ranking","full","article warning","false","","false"
-"/power-local-llm/best-local-models-tool-calling-2026","power-local-llm","content","ranking","full","","false","","false"
+"/power-local-llm/best-local-models-tool-calling","power-local-llm","content","ranking","full","","false","","false"
 "/power-local-llm/best-local-tts-mac","power-local-llm","content","ranking","full","","false","","false"
 "/power-local-llm/best-local-tts-nvidia-gpu","power-local-llm","content","ranking","full","","false","","false"
 "/power-local-llm/best-local-tts-raspberry-pi","power-local-llm","content","ranking","full","","false","","false"

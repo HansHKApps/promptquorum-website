@@ -383,7 +383,7 @@ import { article as a_noema_review } from './articles/noema-review'
 import { article as a_ai_on_device_review } from './articles/ai-on-device-review'
 import { article as a_on_device_ai_review } from './articles/on-device-ai-review'
 import { article as a_best_local_llm_creative_writing } from './articles/best-local-llm-creative-writing'
-import { article as a_best_local_models_tool_calling_2026 } from './articles/best-local-models-tool-calling-2026'
+import { article as a_best_local_models_tool_calling } from './articles/best-local-models-tool-calling'
 import { article as a_chat_with_1000_pdfs_locally } from './articles/chat-with-1000-pdfs-locally'
 import { article as a_continue_dev_vs_cline_vs_aider_local } from './articles/continue-dev-vs-cline-vs-aider-local'
 import { article as a_bodega_one_code_review_2026 } from './articles/bodega-one-code-review-2026'
@@ -681,7 +681,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'best-local-llm-apps-mac':                a_best_local_llm_apps_mac,
   'local-llm-app-alternatives':             a_local_llm_app_alternatives,
   'best-local-llm-creative-writing':   a_best_local_llm_creative_writing,
-  'best-local-models-tool-calling-2026':    a_best_local_models_tool_calling_2026,
+  'best-local-models-tool-calling':    a_best_local_models_tool_calling,
   'chat-with-1000-pdfs-locally':            a_chat_with_1000_pdfs_locally,
   'continue-dev-vs-cline-vs-aider-local':   a_continue_dev_vs_cline_vs_aider_local,
   'local-ai-agents-business-workflows-eu-compliance': a_local_ai_agents_business_workflows_eu_compliance,

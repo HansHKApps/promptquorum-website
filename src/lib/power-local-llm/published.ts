@@ -108,7 +108,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
 
   // Cat 8 — Tools & App Reviews
   'lm-studio-vs-jan-vs-gpt4all',
-  'best-local-models-tool-calling-2026',
+  'best-local-models-tool-calling',
 
   // Cat 9 — Voice, Speech & Multimodal
   'elevenlabs-vs-local-tts-piper-xtts',

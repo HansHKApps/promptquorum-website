@@ -1,5 +1,5 @@
 // Power Local LLM — Best Local Models for Tool Calling in 2026: Benchmarks & Comparison
-// Slug: best-local-models-tool-calling-2026
+// Slug: best-local-models-tool-calling
 // All 9 languages (en, de, es, fr, ja, zh, pt, ar, ko) are fully authored below.
 
 import type { Language } from '@/lib/blog/blogContent'

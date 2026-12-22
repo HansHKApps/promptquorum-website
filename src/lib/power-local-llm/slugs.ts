@@ -36,7 +36,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
 
   // Category 4 — Local AI Agents & Tool Use
   'local-ai-agents-with-mcp':               'local-ai-agents-with-mcp',
-  'best-local-models-tool-calling-2026':         'best-local-models-tool-calling-2026',
+  'best-local-models-tool-calling':         'best-local-models-tool-calling',
   'autonomous-local-agents-actually-work':       'autonomous-local-agents-actually-work',
   'autogpt-local-review':                   'autogpt-local-review-2026',
   'open-interpreter-review':                     'open-interpreter-review',
