@@ -458,6 +458,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'murmure-review': 'murmure-review',
   'voicetypr-review': 'voicetypr-review',
   'appflowy-review': 'appflowy-review',
+  'airunner-review': 'airunner-review',
   'affine-review': 'affine-review',
   'grist-review': 'grist-review',
   'chat2db-review': 'chat2db-review',

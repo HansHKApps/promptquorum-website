@@ -242,6 +242,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'murmure': 'murmure',
   'voicetypr': 'voicetypr',
   'appflowy': 'appflowy',
+  'airunner': 'airunner',
   'affine': 'affine',
   'grist': 'grist',
   'chat2db': 'chat2db',
