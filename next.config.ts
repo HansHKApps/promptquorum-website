@@ -780,6 +780,17 @@ const nextConfig: NextConfig = {
         destination: '/:lang/directory',
         statusCode: 301,
       },
+      // Year dropped from the slug (2026-12-22): sensor-fusion-smart-home-2027 -> sensor-fusion-smart-home (all 9 locales).
+      {
+        source: '/smart-home/sensor-fusion-smart-home-2027',
+        destination: '/smart-home/sensor-fusion-smart-home',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/smart-home/sensor-fusion-smart-home-2027',
+        destination: '/:lang/smart-home/sensor-fusion-smart-home',
+        permanent: true,
+      },
       // Year removed from slug (2026-10-19): no year or month in URLs.
       {
         source: '/power-local-llm/local-ai-workstation-build-guide-2026',

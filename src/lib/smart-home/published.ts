@@ -66,7 +66,7 @@ export const SMART_HOME_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'local-small-language-models-smart-home',
   'radar-presence-sensing-no-camera',
   'reducing-llm-hallucinations-home-automation',
-  'sensor-fusion-smart-home-2027',
+  'sensor-fusion-smart-home',
   'home-digital-twin-explained',
   // Category 8 — Buyer's Guides
   'best-local-security-cameras-2027',

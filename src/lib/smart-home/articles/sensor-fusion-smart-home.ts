@@ -198,7 +198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Sensor Fusion in the Smart Home: Radar and PIR (2026)',
       description:
         'Sensor fusion in the smart home: how radar, PIR and door-contact rules trade false alarms against missed events, and where fusion stops helping.',
-      url: 'https://www.promptquorum.com/smart-home/sensor-fusion-smart-home-2027',
+      url: 'https://www.promptquorum.com/smart-home/sensor-fusion-smart-home',
       inLanguage: 'en',
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -424,7 +424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Sensorfusion im Smart Home: Radar und PIR (2026)',
       description:
         'Sensorfusion im Smart Home: Wie Regeln für Radar, PIR und Türkontakt Fehlalarme gegen verpasste Ereignisse abwägen und wo die Fusion nicht mehr hilft.',
-      url: 'https://www.promptquorum.com/de/smart-home/sensor-fusion-smart-home-2027',
+      url: 'https://www.promptquorum.com/de/smart-home/sensor-fusion-smart-home',
       inLanguage: 'de',
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -648,7 +648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Fusion de capteurs : radar et PIR en domotique (2026)',
       description:
         'Fusion de capteurs en domotique : comment les règles radar, PIR et contact de porte échangent fausses alertes et événements manqués, et leurs limites.',
-      url: 'https://www.promptquorum.com/fr/smart-home/sensor-fusion-smart-home-2027',
+      url: 'https://www.promptquorum.com/fr/smart-home/sensor-fusion-smart-home',
       inLanguage: 'fr',
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -871,7 +871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'センサフュージョンの例：レーダーとPIR（2026年）',
       description:
         'スマートホームのセンサーフュージョン：レーダー、PIR、ドア接点のルールが誤検知と検知漏れをどう入れ替えるか、そしてフュージョンが役に立たなくなる場面を解説します。',
-      url: 'https://www.promptquorum.com/ja/smart-home/sensor-fusion-smart-home-2027',
+      url: 'https://www.promptquorum.com/ja/smart-home/sensor-fusion-smart-home',
       inLanguage: 'ja',
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1085,7 +1085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '智能家居中的传感器融合：雷达与PIR（2026年）',
       description:
         '智能家居中的传感器融合：雷达、PIR与门磁规则如何在误报与漏报之间取舍，以及融合在哪些情况下不再有帮助，并说明如何选择规则、设置关闭延迟，以及哪些情况需要谨慎。',
-      url: 'https://www.promptquorum.com/zh/smart-home/sensor-fusion-smart-home-2027',
+      url: 'https://www.promptquorum.com/zh/smart-home/sensor-fusion-smart-home',
       inLanguage: 'zh',
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1309,7 +1309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Fusión de sensores en el hogar: radar y PIR (2026)',
       description:
         'Fusión de sensores en casa: cómo las reglas de radar, PIR y contacto de puerta cambian falsas alarmas por eventos perdidos, y dónde deja de ayudar.',
-      url: 'https://www.promptquorum.com/es/smart-home/sensor-fusion-smart-home-2027',
+      url: 'https://www.promptquorum.com/es/smart-home/sensor-fusion-smart-home',
       inLanguage: 'es',
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1533,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Fusão de sensores na casa inteligente: radar e PIR (2026)',
       description:
         'Fusão de sensores em casa: como regras de radar, PIR e contato de porta trocam alarmes falsos por eventos perdidos, e onde a fusão deixa de ajudar.',
-      url: 'https://www.promptquorum.com/pt/smart-home/sensor-fusion-smart-home-2027',
+      url: 'https://www.promptquorum.com/pt/smart-home/sensor-fusion-smart-home',
       inLanguage: 'pt-BR',
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1757,7 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'دمج بيانات الاستشعار في المنزل الذكي: رادار وPIR (2026)',
       description:
         'دمج بيانات الاستشعار في المنزل الذكي: كيف تبادل قواعد الرادار وPIR وملامس الباب الإنذارات الخاطئة بالأحداث الفائتة، ومتى يتوقف الدمج عن الفائدة.',
-      url: 'https://www.promptquorum.com/ar/smart-home/sensor-fusion-smart-home-2027',
+      url: 'https://www.promptquorum.com/ar/smart-home/sensor-fusion-smart-home',
       inLanguage: 'ar',
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1974,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '스마트홈의 센서 퓨전: 레이더와 PIR (2026년)',
       description:
         '스마트홈 센서 퓨전: 레이더, PIR, 도어 접점 규칙이 오탐과 미탐을 어떻게 맞바꾸는지, 그리고 퓨전이 도움이 되지 않는 경우를 설명합니다.',
-      url: 'https://www.promptquorum.com/ko/smart-home/sensor-fusion-smart-home-2027',
+      url: 'https://www.promptquorum.com/ko/smart-home/sensor-fusion-smart-home',
       inLanguage: 'ko',
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
