@@ -75,14 +75,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "row-bot-review",
-        "title": "Row-Bot Review: Local-First AI Assistant",
-        "url": "/power-local-llm/row-bot-review",
+        "slug": "pygpt-review",
+        "title": "PyGPT Review: Open-Source Desktop AI Assistant for Windows, Linux and macOS",
+        "url": "/power-local-llm/pygpt-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
     ],
-    "totalCount": 457,
+    "totalCount": 458,
     "capped": true
   },
   "llama.cpp": {
@@ -4148,7 +4148,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "Haystack": {
@@ -18341,6 +18341,28 @@
     "totalCount": 1,
     "capped": false
   },
+  "PyGPT": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pygpt-review",
+        "title": "PyGPT Review: Open-Source Desktop AI Assistant for Windows, Linux and macOS",
+        "url": "/power-local-llm/pygpt-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Kelivo": {
     "articles": [
       {
@@ -18369,6 +18391,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "aqbot-review",
         "title": "AQBot Review: Desktop AI Client With Agents and a Local API Gateway",
         "url": "/power-local-llm/aqbot-review",
@@ -18376,7 +18406,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Applio": {
