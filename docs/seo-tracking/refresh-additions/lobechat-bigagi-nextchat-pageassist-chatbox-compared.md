@@ -1,0 +1,1518 @@
+
+## 2026-12-22 (vs origin/main)
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison
+- LobeChat/LobeHub vs Big-AGI vs NextChat vs Chatbox (2026)
+- LobeChat (now developed as LobeHub), Big-AGI, NextChat, Page Assist, and Chatbox are five chat-interface apps for talking to AI models -- some cloud-only, most also able to connect to a local model server like Ollama or LM Studio. They solve a different problem than a model runtime: the runtime load
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist and Chatbox compared: license, platforms, prices, security advisories and NextChat alternatives.
+- **Each app fits a different job: LobeChat (now LobeHub) for agents and a marketplace, Big-AGI for comparing models, NextChat for one-click Vercel deploys, Page Assist for a browser sidebar on local models, and Chatbox for native desktop and mobile apps.**
+- LobeChat (LobeHub): Polished UI, Agent Marketplace
+- Security Advisories: What Each Project Has Published
+- There is no single best option -- each targets a different use case. LobeChat, now called LobeHub (
+-  GitHub stars), has an agent builder and a marketplace for agents, MCP servers and skills. Big-AGI (
+- LobeChat (now LobeHub): agent builder, marketplace for agents, MCP servers and skills, LobeHub Community License (not plain MIT)
+- Security: advisories are published for LobeChat (LobeHub), Big-AGI and NextChat (up to v2.16.1); see the Security Advisories section
+- LobeChat (LobeHub) offers a polished UI and an agent marketplace, Big-AGI compares multiple models side by side, NextChat is built for lightweight one-click self-hosting, Page Assist turns a browser into a local-model sidebar, and Chatbox offers native apps for Windows, macOS, Linux, iOS and Android
+-  GitHub stars): a feature-rich UI, now developed as LobeHub, with an agent builder and a marketplace for agents, MCP servers and skills, but its license is the LobeHub Community License, not plain MIT -- commercial use is allowed without modifying the source code, but developing and distributing a d
+- **Security:** published advisories exist for LobeChat (LobeHub), Big-AGI and NextChat (up to v2.16.1); at the last refresh GitHub listed none for Page Assist or Chatbox. See Security Advisories below, and run a release newer than the fixed versions named there.
+- [LobeChat (LobeHub)](https://lobehub.com)
+- Web, desktop, mobile, self-host (Docker/Vercel)
+- LobeChat (LobeHub): Polished UI with an Agent Marketplace
+- **LobeChat, now developed as LobeHub, is a self-hostable chat interface with 
+-  GitHub stars, an agent builder, and a marketplace for agents, MCP servers and skills.** The repository and README now carry the name LobeHub ([lobehub/lobehub on GitHub](https://github.com/lobehub/lobehub)); this guide keeps the name LobeChat in headings because many people still search for it. Acc
+- - **Marketplace**: browse agents, MCP servers and skills on lobehub.com and add them to your workspace, or publish your own, per the README.
+- - **Knowledge base and web search**: the self-hosting guide has setup pages for both, and the Docker Compose stack includes a SearXNG search service.
+- - **Sign-in options for teams**: the self-hosting guide documents several authentication providers, for example generic OIDC, Keycloak and Okta.
+- **Self-hosting is no longer a one-line install.** The current [LobeHub README](https://github.com/lobehub/lobehub) recommends Docker Compose, which starts LobeHub together with PostgreSQL, Redis, RustFS file storage, SearXNG search and an agent gateway, and it lists one-click deploy buttons for Verc
+- **LobeHub Cloud** is the company\'s hosted version for people who do not want to self-host. At the last refresh (see the Last updated date), its [pricing page](https://lobehub.com/pricing) listed a Free plan with one-time trial credits (and a $0.01 agent-run fee per task) and Plus, Pro and Max plans
+- **Last upstream update:** 22 December 2026 ([lobehub/lobehub on GitHub](https://github.com/lobehub/lobehub)); the latest release at that time was v2.3.11 from 20 December 2026.
+- # LobeChat is now developed in the lobehub/lobehub repository (Docker image: lobehub/lobehub).\n# Its README recommends Docker Compose (setup script, then docker compose up -d), not a one-line docker run with only an API key.\n# Official guide: https://lobehub.com/docs/self-hosting/start
+- - **20+ providers, hundreds of models**: the README lists 20+ providers and the big-agi.com homepage advertises 800+ models, including OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek, and any OpenAI-compatible endpoint (including local Ollama or LM Studio).
+- Big-AGI is free to self-host (Docker or Vercel) using your own API keys, with no usage charges from Big-AGI itself. **Big-AGI Pro** is an optional plan for the hosted version at [big-agi.com](https://big-agi.com), listed at $10.99 per month, or $108 per year (about $9 per month), at the last refresh
+- **Last upstream update:** 22 December 2026 ([enricoros/big-AGI on GitHub](https://github.com/enricoros/big-AGI)); the latest release at that time was v2.1.4 from 14 December 2026, which its [changelog](https://big-agi.com/changes) says includes security fixes for HTML, SVG and Mermaid blocks and adv
+-  GitHub stars -- built around a small first-screen load (the README says about 100 KB) and a one-click Vercel deploy button.** Its README lists Claude, DeepSeek, GPT and Gemini support and a configurable API base URL. The README does not describe an Ollama or LM Studio setup (it points to RWKV-Runne
+- - **Search, knowledge base and MCP**: the [Page Assist docs](https://docs.pageassist.xyz) describe web search through several search engines, a knowledge base for PDF, DOCX, TXT, CSV and Markdown files (it needs an embedding model that you also run), and MCP servers with approval prompts before tool
+- **Last upstream update:** 20 December 2026 ([n4ze3m/page-assist on GitHub](https://github.com/n4ze3m/page-assist)); the latest release at that time was v1.5.97 from 20 December 2026.
+- - **Local model support**: connect to Ollama or any OpenAI-compatible local server the same way as a cloud provider; per its v1.25.0 release notes (10 December 2026), the desktop app also has a Local Models settings page that detects Ollama and LM Studio models.
+- - **Knowledge bases and voice input**: the same v1.25.0 notes mention an on-device embedding model for knowledge bases and voice input.
+- Chatbox is also a commercial product: **Chatbox AI**, the company\'s hosted service, sells API access and extra features on top of the free app. Plans listed on the [Chatbox pricing page](https://chatboxai.app/en/pricing) at the last refresh (see the Last updated date), monthly billing: **Lite** at 
+- **Last upstream update:** 18 December 2026 ([chatboxai/chatbox on GitHub](https://github.com/chatboxai/chatbox)); the latest release at that time was v1.25.1 from 18 December 2026.
+- Security Advisories: What Each Project Has Published
+- Security advisories show how a project handles reported flaws; they are not a quality ranking, and an app with no published advisory is not proven free of flaws. The entries below come from each project\'s GitHub Security page and from the US National Vulnerability Database (NVD), checked at the las
+- - **LobeChat (LobeHub):** the [GitHub Security page](https://github.com/lobehub/lobehub/security/advisories) lists several published advisories. The two most recent at the last refresh: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97) (17 October 2026
+- - **Big-AGI:** GitHub lists four advisories published on 15 December 2026 for versions up to 2.1.3, all fixed in 2.1.4: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (HTML blocks could run script; high), [GHSA-8w5p-f8vm-hvv2](https://github.com/e
+- - **NextChat:** NVD lists several CVEs for versions up to v2.16.1, the latest tagged release, among them [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (v2.15.8 through v2.16.1: a proxy URL check that can let an attacker obtain the server\'s OpenAI API key), CVE-2026-7177 and CVE-
+- - **Page Assist and Chatbox:** at the last refresh, neither project\'s GitHub Security page listed a published advisory. That describes what is published, not a security audit.
+- Run a release newer than the fixed versions named above, keep a self-hosted copy behind a login or a VPN, and give each app an API key with a spending limit.
+- Match the app to what you actually need -- an agent marketplace, multi-model comparison, the fastest deploy, in-browser convenience, or cross-platform native apps with a paid plan you can hand to a non-technical family member.
+- **Choose LobeChat if:** you want a polished, feature-rich UI and are comfortable self-hosting or paying for LobeHub Cloud. Check the license before building a resellable product on top of it. Skip it if you want a one-command install: self-hosting means running Docker Compose with a database and sto
+- **Choose Big-AGI if:** you regularly compare answers from multiple models on the same prompt and want that built into the interface rather than switching tabs. Skip it if you only use one model, because the compare workflow would sit unused.
+- **Choose NextChat if:** you want a very fast self-hosted setup -- one Vercel click and an API key -- and do not need a plugin marketplace. Skip it for a public deployment you cannot keep protected and updated: its latest tagged release dates from 29 July 2025 and NVD lists several flaws for it (see 
+- **Choose Page Assist if:** you want a local-model chat that lives in your browser sidebar and can read the page you are looking at, with zero desktop install. Skip it if you want a standalone app or a server several people share, because it lives inside one browser.
+- **Choose Chatbox if:** you want one app that works the same way on your phone, laptop, and desktop, with the option to pay for a hosted plan instead of managing your own API keys. Skip it if you need a self-hosted server for a team, because Chatbox is a client app.
+- Is LobeChat (LobeHub) free to use?
+- Yes, for self-hosting. LobeChat is free to run yourself under the LobeHub Community License, including commercial use without modifying the source code. Per the LICENSE file, developing and distributing a derivative work requires a commercial license from LobeHub. LobeHub also sells hosted LobeHub C
+- No. Big-AGI is MIT-licensed and free to self-host with your own API keys. Big-AGI Pro (a paid plan, listed at $10.99 per month or $108 per year at the last refresh; current pricing on big-agi.com) is an optional plan for the hosted version that adds cloud backup and multi-device sync; it is not requ
+- The free Chatbox app is the open-source GPLv3 client -- you supply your own API keys (OpenAI, Anthropic, Ollama, etc.) at no cost. Chatbox AI is the company\'s hosted service layered on top, selling API access and extra features (web search, document chat) through paid Lite, Pro, and Pro+ plans inst
+- Is LobeChat the same as LobeHub?
+- Yes. LobeChat is the earlier name: the repository formerly at github.com/lobehub/lobe-chat now redirects to github.com/lobehub/lobehub, and its README is titled LobeHub. This guide keeps the name LobeChat in headings because many people still search for it.
+- What are the best alternatives to NextChat or LobeChat in this guide?
+- It depends on what you want to change. If NextChat feels too bare, LobeChat (LobeHub) adds an agent builder and a marketplace, and Big-AGI adds side-by-side model comparison. If LobeChat feels too heavy to self-host, NextChat has the smaller footprint according to its README. If you prefer an instal
+- Lobe Chat vs NextChat: which AI chat app should I choose?
+- Choose LobeChat (also written Lobe Chat, now developed as LobeHub) if you want agents, a marketplace and team sign-in and can run a heavier self-hosted stack with a database and storage. Choose NextChat for a lighter one-click Vercel deploy, but check its published NVD flaws first: its latest tagged
+- How do I connect these apps to a local Ollama server?
+- Start Ollama, then add its address (http://localhost:11434 by default) as an Ollama or OpenAI-compatible provider in the app. Per the Ollama FAQ, Ollama binds to 127.0.0.1 by default and allows browser requests from 127.0.0.1 and 0.0.0.0; another web origin, such as a self-hosted web app on a differ
+- Do these apps have published security advisories?
+- Yes, three of them. GitHub lists advisories for LobeChat (LobeHub) and Big-AGI, and NVD lists CVEs for NextChat up to v2.16.1; the Security Advisories section names each advisory, the affected versions and the fixed versions. At the last refresh GitHub listed no published advisory for Page Assist or
+- [LobeHub Contributors. (2026). "LobeHub GitHub Repository (formerly LobeChat)."](https://github.com/lobehub/lobehub) -- Source code, license text, deployment documentation and security advisories.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- Default bind address, OLLAMA_HOST and OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Page Assist Documentation."](https://docs.pageassist.xyz) -- Providers, knowledge base, internet search and MCP.
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist and Chatbox compared: license, platforms, prices, security advisories and NextChat alternatives.
+- Self-hostable chat UI with an agent builder and a marketplace for agents, MCP servers and skills. 
+- Is LobeChat (LobeHub) free to use?
+- Yes, for self-hosting. LobeChat is free to run yourself under the LobeHub Community License, including commercial use without modifying the source code. Per the LICENSE file, developing and distributing a derivative work requires a commercial license from LobeHub. LobeHub also sells hosted LobeHub C
+- No. Big-AGI is MIT-licensed and free to self-host with your own API keys. Big-AGI Pro (a paid plan, listed at $10.99 per month or $108 per year at the last refresh; current pricing on big-agi.com) is an optional plan for the hosted version that adds cloud backup and multi-device sync; it is not requ
+- The free Chatbox app is the open-source GPLv3 client -- you supply your own API keys (OpenAI, Anthropic, Ollama, etc.) at no cost. Chatbox AI is the company\'s hosted service layered on top, selling API access and extra features (web search, document chat) through paid Lite, Pro, and Pro+ plans inst
+- Not that we found. LobeChat is built by LobeHub, Big-AGI by an independent open-source maintainer (Enrico Ros), NextChat by the ChatGPTNextWeb GitHub organisation, Page Assist by an independent developer, and Chatbox by its own team. We found no link between these five projects.
+- . Star count reflects popularity and history, not necessarily current feature depth or maintenance activity.
+- Is LobeChat the same as LobeHub?
+- Yes. LobeChat is the earlier name: the repository formerly at github.com/lobehub/lobe-chat now redirects to github.com/lobehub/lobehub, and its README is titled LobeHub. This guide keeps the name LobeChat in headings because many people still search for it.
+- What are the best alternatives to NextChat or LobeChat in this guide?
+- It depends on what you want to change. If NextChat feels too bare, LobeChat (LobeHub) adds an agent builder and a marketplace, and Big-AGI adds side-by-side model comparison. If LobeChat feels too heavy to self-host, NextChat has the smaller footprint according to its README. If you prefer an instal
+- Lobe Chat vs NextChat: which AI chat app should I choose?
+- Choose LobeChat (also written Lobe Chat, now developed as LobeHub) if you want agents, a marketplace and team sign-in and can run a heavier self-hosted stack with a database and storage. Choose NextChat for a lighter one-click Vercel deploy, but check its published NVD flaws first: its latest tagged
+- How do I connect these apps to a local Ollama server?
+- Start Ollama, then add its address (http://localhost:11434 by default) as an Ollama or OpenAI-compatible provider in the app. Per the Ollama FAQ, Ollama binds to 127.0.0.1 by default and allows browser requests from 127.0.0.1 and 0.0.0.0; another web origin, such as a self-hosted web app on a differ
+- Do these apps have published security advisories?
+- Yes, three of them. GitHub lists advisories for LobeChat (LobeHub) and Big-AGI, and NVD lists CVEs for NextChat up to v2.16.1; the Security Advisories section names each advisory, the affected versions and the fixed versions. At the last refresh GitHub listed no published advisory for Page Assist or
+- LobeChat (LobeHub) vs. Big-AGI vs. NextChat vs. Page Assist vs. Chatbox: Vergleich 2026
+- LobeChat/LobeHub vs Big-AGI vs NextChat vs Chatbox (2026)
+- LobeChat (inzwischen als LobeHub weiterentwickelt), Big-AGI, NextChat, Page Assist und Chatbox sind fünf Chat-Oberflächen für KI-Modelle -- manche nur cloudbasiert, die meisten lassen sich zusätzlich mit einem lokalen Modellserver wie Ollama oder LM Studio verbinden. Sie lösen ein anderes Problem al
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist und Chatbox im Vergleich: Lizenz, Plattformen, Preise, Sicherheitshinweise und NextChat-Alternativen.
+- **Jede App passt zu einer anderen Aufgabe: LobeChat (jetzt LobeHub) für Agenten und einen Marktplatz, Big-AGI zum Vergleichen von Modellen, NextChat für Ein-Klick-Deploys auf Vercel, Page Assist als Browser-Sidebar für lokale Modelle und Chatbox für native Desktop- und Mobil-Apps.**
+- LobeChat (LobeHub): Polierte Oberfläche, Agent-Marktplatz
+- Sicherheitshinweise: Was die Projekte veröffentlicht haben
+- LobeChat (LobeHub) bietet eine polierte Oberfläche und einen Agent-Marktplatz, Big-AGI vergleicht mehrere Modelle nebeneinander, NextChat ist auf leichtgewichtiges Ein-Klick-Self-Hosting ausgelegt, Page Assist macht den Browser zur Sidebar für lokale Modelle, und Chatbox bietet native Apps für Windo
+-  GitHub-Sterne): eine funktionsreiche Oberfläche, inzwischen als LobeHub weiterentwickelt, mit Agent-Builder und einem Marktplatz für Agenten, MCP-Server und Skills, aber die Lizenz ist die LobeHub Community License, nicht reines MIT -- kommerzielle Nutzung ist erlaubt, solange der Quellcode nicht v
+- **Sicherheit:** Für LobeChat (LobeHub), Big-AGI und NextChat (bis v2.16.1) gibt es veröffentlichte Advisories; bei der letzten Aktualisierung listete GitHub keine für Page Assist oder Chatbox. Siehe unten „Sicherheitshinweise“ und betreiben Sie ein Release, das neuer ist als die dort genannten behob
+- [LobeChat (LobeHub)](https://lobehub.com)
+- Web, Desktop, Mobil, Self-Host (Docker/Vercel)
+- LobeChat (LobeHub): Polierte Oberfläche mit Agent-Marktplatz
+- **LobeChat, inzwischen als LobeHub weiterentwickelt, ist eine selbst hostbare Chat-Oberfläche mit 
+-  GitHub-Sternen, einem Agent-Builder und einem Marktplatz für Agenten, MCP-Server und Skills.** Repository und README tragen jetzt den Namen LobeHub ([lobehub/lobehub auf GitHub](https://github.com/lobehub/lobehub)); dieser Leitfaden behält in Überschriften den Namen LobeChat bei, weil viele Mensche
+- - **Marktplatz**: Agenten, MCP-Server und Skills auf lobehub.com durchstöbern und dem eigenen Workspace hinzufügen oder eigene veröffentlichen, laut README.
+- - **Wissensdatenbank und Websuche**: Der Self-Hosting-Leitfaden hat Einrichtungsseiten für beides, und der Docker-Compose-Stack enthält einen SearXNG-Suchdienst.
+- - **Anmeldeoptionen für Teams**: Der Self-Hosting-Leitfaden dokumentiert mehrere Authentifizierungsanbieter, zum Beispiel generisches OIDC, Keycloak und Okta.
+- **Self-Hosting ist keine Ein-Zeilen-Installation mehr.** Das aktuelle [LobeHub-README](https://github.com/lobehub/lobehub) empfiehlt Docker Compose, das LobeHub zusammen mit PostgreSQL, Redis, RustFS-Dateispeicher, SearXNG-Suche und einem Agent-Gateway startet, und nennt One-Click-Deploy-Schaltfläch
+- **LobeHub Cloud** ist die gehostete Version des Unternehmens für alle, die nicht selbst hosten wollen. Zum Stand der letzten Aktualisierung (siehe Datum „Zuletzt aktualisiert“) nannte die [Preisseite](https://lobehub.com/pricing) einen kostenlosen Plan mit einmaligem Testguthaben (und einer Gebühr v
+- **Letztes Upstream-Update:** 22. Dezember 2026 ([lobehub/lobehub auf GitHub](https://github.com/lobehub/lobehub)); das neueste Release war zu diesem Zeitpunkt v2.3.11 vom 20. Dezember 2026.
+- # LobeChat wird jetzt im Repository lobehub/lobehub weiterentwickelt (Docker-Image: lobehub/lobehub).\n# Dessen README empfiehlt Docker Compose (Setup-Skript, dann docker compose up -d), keinen Einzeiler mit docker run und nur einem API-Schlüssel.\n# Offizielle Anleitung: https://lobehub.com/docs/se
+- - **20+ Anbieter, Hunderte Modelle**: Laut README 20+ Anbieter, und die Startseite von big-agi.com nennt 800+ Modelle, darunter OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek und jeder OpenAI-kompatible Endpunkt (einschließlich lokalem Ollama oder LM Studio).
+- Big-AGI ist kostenlos selbst zu hosten (Docker oder Vercel) mit eigenen API-Schlüsseln, ohne Nutzungsgebühren durch Big-AGI selbst. **Big-AGI Pro** ist ein optionaler Plan für die gehostete Version auf [big-agi.com](https://big-agi.com), zum Stand der letzten Aktualisierung (siehe Datum „Zuletzt akt
+- **Letztes Upstream-Update:** 22. Dezember 2026 ([enricoros/big-AGI auf GitHub](https://github.com/enricoros/big-AGI)); das neueste Release war zu diesem Zeitpunkt v2.1.4 vom 14. Dezember 2026, das laut [Änderungsprotokoll](https://big-agi.com/changes) Sicherheitskorrekturen für HTML-, SVG- und Merma
+-  GitHub-Sternen -- ausgelegt auf eine kleine Erstladung (laut README rund 100 KB) und einen Ein-Klick-Vercel-Deploy-Button.** Das README nennt Unterstützung für Claude, DeepSeek, GPT und Gemini sowie eine konfigurierbare API-Basis-URL. Eine Einrichtung mit Ollama oder LM Studio beschreibt das README
+- - **Suche, Wissensdatenbank und MCP**: Die [Page-Assist-Dokumentation](https://docs.pageassist.xyz) beschreibt Websuche über mehrere Suchmaschinen, eine Wissensdatenbank für PDF-, DOCX-, TXT-, CSV- und Markdown-Dateien (sie benötigt ein Embedding-Modell, das Sie ebenfalls betreiben) sowie MCP-Server
+- **Letztes Upstream-Update:** 20. Dezember 2026 ([n4ze3m/page-assist auf GitHub](https://github.com/n4ze3m/page-assist)); das neueste Release war zu diesem Zeitpunkt v1.5.97 vom 20. Dezember 2026.
+- - **Unterstützung lokaler Modelle**: Verbindung zu Ollama oder jedem OpenAI-kompatiblen lokalen Server, genauso wie zu einem Cloud-Anbieter; laut den Release Notes zu v1.25.0 (10. Dezember 2026) hat die Desktop-App außerdem eine Einstellungsseite „Local Models“, die Ollama- und LM-Studio-Modelle erk
+- - **Wissensdatenbanken und Spracheingabe**: Die Notes zu v1.25.0 erwähnen außerdem ein On-Device-Embedding-Modell für Wissensdatenbanken und Spracheingabe.
+- Chatbox ist auch ein kommerzielles Produkt: **Chatbox AI**, der gehostete Dienst des Unternehmens, verkauft API-Zugang und zusätzliche Funktionen zusätzlich zur kostenlosen App. Pläne laut [Chatbox-Preisseite](https://chatboxai.app/en/pricing) zum Stand der letzten Aktualisierung (siehe Datum „Zulet
+- **Letztes Upstream-Update:** 18. Dezember 2026 ([chatboxai/chatbox auf GitHub](https://github.com/chatboxai/chatbox)); das neueste Release war zu diesem Zeitpunkt v1.25.1 vom 18. Dezember 2026.
+- Sicherheitshinweise: Was die Projekte veröffentlicht haben
+- Sicherheitshinweise (Advisories) zeigen, wie ein Projekt mit gemeldeten Schwachstellen umgeht; sie sind kein Qualitätsranking, und eine App ohne veröffentlichten Hinweis ist nicht nachweislich frei von Schwachstellen. Die folgenden Einträge stammen von der GitHub-Security-Seite des jeweiligen Projek
+- - **LobeChat (LobeHub):** Die [GitHub-Security-Seite](https://github.com/lobehub/lobehub/security/advisories) listet mehrere veröffentlichte Advisories. Die zwei jüngsten bei der letzten Aktualisierung: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97)
+- - **Big-AGI:** GitHub listet vier am 15. Dezember 2026 veröffentlichte Advisories für Versionen bis 2.1.3, alle behoben in 2.1.4: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (HTML-Blöcke konnten Skripte ausführen; hoch), [GHSA-8w5p-f8vm-hvv2](h
+- - **NextChat:** Die NVD führt mehrere CVEs für Versionen bis v2.16.1, das neueste getaggte Release, darunter [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (v2.15.8 bis v2.16.1: eine Proxy-URL-Prüfung, über die ein Angreifer den OpenAI-API-Schlüssel des Servers erlangen kann), CVE
+- - **Page Assist und Chatbox:** Bei der letzten Aktualisierung listete die GitHub-Security-Seite beider Projekte kein veröffentlichtes Advisory. Das beschreibt, was veröffentlicht ist, und ist kein Sicherheitsaudit.
+- Betreiben Sie ein Release, das neuer ist als die oben genannten behobenen Versionen, halten Sie eine selbst gehostete Instanz hinter einem Login oder einem VPN und geben Sie jeder App einen API-Schlüssel mit Ausgabenlimit.
+- Wählen Sie die App passend zu Ihrem Bedarf -- ein Agent-Marktplatz, Multi-Modell-Vergleich, den schnellsten Deploy, Browser-Komfort oder plattformübergreifende native Apps mit einem Bezahlplan, den Sie auch einem nicht-technischen Familienmitglied geben können.
+- **Wählen Sie LobeChat, wenn:** Sie eine polierte, funktionsreiche Oberfläche wollen und mit Self-Hosting oder LobeHub Cloud einverstanden sind. Prüfen Sie die Lizenz, bevor Sie ein weiterverkaufbares Produkt darauf aufbauen. Verzichten Sie darauf, wenn Sie eine Ein-Befehl-Installation wollen: Self-H
+- **Wählen Sie Big-AGI, wenn:** Sie regelmäßig Antworten mehrerer Modelle auf denselben Prompt vergleichen und das direkt in der Oberfläche haben wollen, statt Tabs zu wechseln. Verzichten Sie darauf, wenn Sie nur ein Modell nutzen, denn der Vergleichs-Workflow bliebe ungenutzt.
+- **Wählen Sie NextChat, wenn:** Sie ein sehr schnelles Self-Hosted-Setup wollen -- ein Vercel-Klick und ein API-Schlüssel -- und keinen Plugin-Marktplatz brauchen. Verzichten Sie bei einem öffentlichen Deployment darauf, das Sie nicht geschützt und aktuell halten können: Das letzte getaggte Release s
+- **Wählen Sie Page Assist, wenn:** Sie einen Chat mit lokalem Modell direkt in der Browser-Sidebar wollen, der die aktuell angezeigte Seite lesen kann, ganz ohne Desktop-Installation. Verzichten Sie darauf, wenn Sie eine eigenständige App oder einen Server für mehrere Personen wollen, denn es lebt in
+- **Wählen Sie Chatbox, wenn:** Sie eine App wollen, die auf Handy, Laptop und Desktop gleich funktioniert, mit der Option, statt eigener API-Schlüssel für einen gehosteten Plan zu bezahlen. Verzichten Sie darauf, wenn Sie einen selbst gehosteten Server für ein Team brauchen, denn Chatbox ist eine Cli
+- Ist LobeChat (LobeHub) kostenlos nutzbar?
+- Ja, für Self-Hosting. LobeChat lässt sich unter der LobeHub Community License kostenlos selbst betreiben, einschließlich kommerzieller Nutzung ohne Änderung des Quellcodes. Laut LICENSE-Datei ist für die Entwicklung und den Vertrieb eines abgeleiteten Werks eine kommerzielle Lizenz von LobeHub nötig
+- Nein. Big-AGI ist MIT-lizenziert und kostenlos mit eigenen API-Schlüsseln selbst zu hosten. Big-AGI Pro (kostenpflichtig, zum Stand der letzten Aktualisierung mit 10,99 $ pro Monat oder 108 $ pro Jahr gelistet; aktuelle Preise auf big-agi.com) ist ein optionaler Plan für die gehostete Version mit Cl
+- Die kostenlose Chatbox-App ist der Open-Source-Client unter GPLv3 -- Sie bringen eigene API-Schlüssel (OpenAI, Anthropic, Ollama usw.) kostenlos mit. Chatbox AI ist der darauf aufbauende gehostete Dienst des Unternehmens, der API-Zugang und Zusatzfunktionen (Websuche, Dokument-Chat) über kostenpflic
+- Ist LobeChat dasselbe wie LobeHub?
+- Ja. LobeChat ist der frühere Name: Das Repository, das früher unter github.com/lobehub/lobe-chat lag, leitet jetzt auf github.com/lobehub/lobehub weiter, und das README trägt den Titel LobeHub. Dieser Leitfaden behält in Überschriften den Namen LobeChat bei, weil viele Menschen weiterhin danach such
+- Welche Alternativen zu NextChat oder LobeChat gibt es in diesem Leitfaden?
+- Das hängt davon ab, was Sie ändern möchten. Wirkt NextChat zu schlicht, bringt LobeChat (LobeHub) einen Agent-Builder und einen Marktplatz mit, Big-AGI den Modellvergleich nebeneinander. Ist LobeChat zu aufwendig zu hosten, hat NextChat laut README den kleineren Footprint. Wenn Sie eine installierte
+- Lobe Chat vs NextChat: Welche KI-Chat-App sollte ich wählen?
+- Wählen Sie LobeChat (auch Lobe Chat geschrieben, heute als LobeHub entwickelt), wenn Sie Agenten, einen Marktplatz und Team-Anmeldung wollen und einen schwereren selbst gehosteten Stack mit Datenbank und Speicher betreiben können. Wählen Sie NextChat für ein leichteres Ein-Klick-Deployment auf Verce
+- Wie verbinde ich diese Apps mit einem lokalen Ollama-Server?
+- Starten Sie Ollama und tragen Sie dessen Adresse (standardmäßig http://localhost:11434) in der App als Ollama- oder OpenAI-kompatiblen Anbieter ein. Laut Ollama-FAQ bindet Ollama standardmäßig an 127.0.0.1 und erlaubt Browser-Anfragen von 127.0.0.1 und 0.0.0.0; eine andere Web-Origin, etwa eine selb
+- Haben diese Apps veröffentlichte Sicherheitshinweise?
+- Ja, drei davon. GitHub listet Advisories für LobeChat (LobeHub) und Big-AGI, und die NVD führt CVEs für NextChat bis v2.16.1; der Abschnitt „Sicherheitshinweise“ nennt jedes Advisory, die betroffenen und die behobenen Versionen. Bei der letzten Aktualisierung listete GitHub für Page Assist und Chatb
+- [LobeHub-Mitwirkende. (2026). "LobeHub GitHub Repository (früher LobeChat)."](https://github.com/lobehub/lobehub) -- Quellcode, Lizenztext, Deployment-Dokumentation und Sicherheitshinweise.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- Standard-Bind-Adresse, OLLAMA_HOST und OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Page-Assist-Dokumentation."](https://docs.pageassist.xyz) -- Anbieter, Wissensdatenbank, Internetsuche und MCP.
+- LobeChat (LobeHub) vs. Big-AGI vs. NextChat vs. Page Assist vs. Chatbox: Vergleich 2026
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist und Chatbox im Vergleich: Lizenz, Plattformen, Preise, Sicherheitshinweise und NextChat-Alternativen.
+- Selbst hostbare Chat-Oberfläche mit Agent-Builder und einem Marktplatz für Agenten, MCP-Server und Skills. 
+- Ist LobeChat (LobeHub) kostenlos nutzbar?
+- Ja, für Self-Hosting. LobeChat lässt sich unter der LobeHub Community License kostenlos selbst betreiben, einschließlich kommerzieller Nutzung ohne Änderung des Quellcodes. Laut LICENSE-Datei ist für die Entwicklung und den Vertrieb eines abgeleiteten Werks eine kommerzielle Lizenz von LobeHub nötig
+- Nein. Big-AGI ist MIT-lizenziert und kostenlos mit eigenen API-Schlüsseln selbst zu hosten. Big-AGI Pro (kostenpflichtig, zum Stand der letzten Aktualisierung mit 10,99 $ pro Monat oder 108 $ pro Jahr gelistet; aktuelle Preise auf big-agi.com) ist ein optionaler Plan für die gehostete Version mit Cl
+- Ja. NextChat hat einen Ein-Klick-Vercel-Deploy-Button im GitHub-README -- API-Schlüssel als Umgebungsvariable hinzufügen, und die App ist laut README in unter 1 Minute auf einer Vercel-URL live, ohne Docker-Container oder Server zu verwalten.
+- Ja, wenn Sie es mit einem lokalen Ollama-Server oder Chromes integriertem On-Device-Modell verbinden. Laut README erhebt Page Assist keine personenbezogenen Daten und kontaktiert nur bei der Teilen-Funktion einen von Page Assist betriebenen Server, die sich in den Einstellungen abschalten lässt. Cha
+- Die kostenlose Chatbox-App ist der Open-Source-Client unter GPLv3 -- Sie bringen eigene API-Schlüssel (OpenAI, Anthropic, Ollama usw.) kostenlos mit. Chatbox AI ist der darauf aufbauende gehostete Dienst des Unternehmens, der API-Zugang und Zusatzfunktionen (Websuche, Dokument-Chat) über kostenpflic
+- Alle fünf lassen sich auf einen lokalen Modellserver (Ollama, LM Studio) richten, sodass die Inferenz auf Ihrem Rechner bleibt, da alle OpenAI-kompatible lokale Endpunkte unterstützen. Das macht nicht jeden Teil offlinefähig: LobeChat und Big-AGI laufen als Server, den Sie selbst betreiben, und Such
+- Nicht, soweit wir feststellen konnten. LobeChat wird von LobeHub gebaut, Big-AGI von einem unabhängigen Open-Source-Maintainer (Enrico Ros), NextChat von der GitHub-Organisation ChatGPTNextWeb, Page Assist von einem unabhängigen Entwickler und Chatbox vom eigenen Team. Wir haben keine Verbindung zwi
+-  Sternen, gefolgt von LobeChat mit 
+- . Die Sternezahl spiegelt Popularität und Historie wider, nicht zwangsläufig aktuelle Funktionstiefe oder Wartungsaktivität.
+- Ist LobeChat dasselbe wie LobeHub?
+- Ja. LobeChat ist der frühere Name: Das Repository, das früher unter github.com/lobehub/lobe-chat lag, leitet jetzt auf github.com/lobehub/lobehub weiter, und das README trägt den Titel LobeHub. Dieser Leitfaden behält in Überschriften den Namen LobeChat bei, weil viele Menschen weiterhin danach such
+- Welche Alternativen zu NextChat oder LobeChat gibt es in diesem Leitfaden?
+- Das hängt davon ab, was Sie ändern möchten. Wirkt NextChat zu schlicht, bringt LobeChat (LobeHub) einen Agent-Builder und einen Marktplatz mit, Big-AGI den Modellvergleich nebeneinander. Ist LobeChat zu aufwendig zu hosten, hat NextChat laut README den kleineren Footprint. Wenn Sie eine installierte
+- Lobe Chat vs NextChat: Welche KI-Chat-App sollte ich wählen?
+- Wählen Sie LobeChat (auch Lobe Chat geschrieben, heute als LobeHub entwickelt), wenn Sie Agenten, einen Marktplatz und Team-Anmeldung wollen und einen schwereren selbst gehosteten Stack mit Datenbank und Speicher betreiben können. Wählen Sie NextChat für ein leichteres Ein-Klick-Deployment auf Verce
+- Wie verbinde ich diese Apps mit einem lokalen Ollama-Server?
+- Starten Sie Ollama und tragen Sie dessen Adresse (standardmäßig http://localhost:11434) in der App als Ollama- oder OpenAI-kompatiblen Anbieter ein. Laut Ollama-FAQ bindet Ollama standardmäßig an 127.0.0.1 und erlaubt Browser-Anfragen von 127.0.0.1 und 0.0.0.0; eine andere Web-Origin, etwa eine selb
+- Haben diese Apps veröffentlichte Sicherheitshinweise?
+- Ja, drei davon. GitHub listet Advisories für LobeChat (LobeHub) und Big-AGI, und die NVD führt CVEs für NextChat bis v2.16.1; der Abschnitt „Sicherheitshinweise“ nennt jedes Advisory, die betroffenen und die behobenen Versionen. Bei der letzten Aktualisierung listete GitHub für Page Assist und Chatb
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox : comparatif 2026
+- LobeChat/LobeHub vs Big-AGI vs NextChat vs Chatbox (2026)
+- LobeChat (désormais développé sous le nom LobeHub), Big-AGI, NextChat, Page Assist et Chatbox sont cinq interfaces de chat pour dialoguer avec des modèles d\'IA -- certaines uniquement en cloud, la plupart pouvant aussi se connecter à un serveur de modèle local comme Ollama ou LM Studio. Elles résol
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist et Chatbox comparés : licence, plateformes, prix, avis de sécurité et alternatives à NextChat.
+- **Chaque application a son usage : LobeChat (LobeHub) pour les agents et une marketplace, Big-AGI pour comparer des modèles, NextChat pour déployer sur Vercel en un clic, Page Assist pour une barre latérale locale, Chatbox pour des apps natives de bureau et mobiles.**
+- LobeChat (LobeHub) : interface soignée, marketplace d\'agents
+- Avis de sécurité : ce que chaque projet a publié
+- LobeChat (LobeHub) offre une interface soignée et une marketplace d\'agents, Big-AGI compare plusieurs modèles côte à côte, NextChat est conçu pour un auto-hébergement léger en un clic, Page Assist transforme le navigateur en barre latérale pour modèles locaux, et Chatbox propose des applications na
+-  étoiles GitHub) : une interface riche en fonctionnalités, désormais développée sous le nom LobeHub, avec créateur d\'agents et marketplace d\'agents, de serveurs MCP et de skills, mais sa licence est la LobeHub Community License, pas MIT pur -- l\'usage commercial est autorisé sans modifier le code
+- **Sécurité :** des avis de sécurité sont publiés pour LobeChat (LobeHub), Big-AGI et NextChat (jusqu\'à la v2.16.1) ; lors de la dernière actualisation, GitHub n\'en listait aucun pour Page Assist ni Chatbox. Voir « Avis de sécurité » plus bas, et utilisez une version plus récente que les versions c
+- [LobeChat (LobeHub)](https://lobehub.com)
+- Web, bureau, mobile, auto-hébergé (Docker/Vercel)
+- LobeChat (LobeHub) : interface soignée avec marketplace d\'agents
+- **LobeChat, désormais développé sous le nom LobeHub, est une interface de chat auto-hébergeable avec 
+-  étoiles GitHub, un créateur d\'agents et une marketplace d\'agents, de serveurs MCP et de skills.** Le dépôt et le README portent désormais le nom LobeHub ([lobehub/lobehub sur GitHub](https://github.com/lobehub/lobehub)) ; ce guide conserve le nom LobeChat dans les titres, car beaucoup de personne
+- - **Marketplace** : parcourez des agents, serveurs MCP et skills sur lobehub.com et ajoutez-les à votre espace de travail, ou publiez les vôtres, selon le README.
+- - **Base de connaissances et recherche web** : le guide d\'auto-hébergement contient des pages de configuration pour les deux, et la pile Docker Compose inclut un service de recherche SearXNG.
+- - **Options de connexion pour les équipes** : le guide d\'auto-hébergement documente plusieurs fournisseurs d\'authentification, par exemple OIDC générique, Keycloak et Okta.
+- **L\'auto-hébergement n\'est plus une installation en une ligne.** Le [README de LobeHub](https://github.com/lobehub/lobehub) actuel recommande Docker Compose, qui démarre LobeHub avec PostgreSQL, Redis, le stockage de fichiers RustFS, la recherche SearXNG et une passerelle d\'agents, et il liste de
+- **LobeHub Cloud** est la version hébergée de l\'entreprise pour ceux qui ne veulent pas s\'auto-héberger. Lors de la dernière actualisation (voir la date de mise à jour), sa [page tarifaire](https://lobehub.com/pricing) affichait un plan gratuit avec des crédits d\'essai uniques (et des frais de 0,0
+- **Dernière mise à jour en amont :** 22 décembre 2026 ([lobehub/lobehub sur GitHub](https://github.com/lobehub/lobehub)) ; la dernière version était alors la v2.3.11 du 20 décembre 2026.
+- # LobeChat est désormais développé dans le dépôt lobehub/lobehub (image Docker : lobehub/lobehub).\n# Son README recommande Docker Compose (script d\'installation, puis docker compose up -d), et non un docker run en une ligne avec seulement une clé API.\n# Guide officiel : https://lobehub.com/docs/s
+- - **20+ fournisseurs, des centaines de modèles** : selon le README, 20+ fournisseurs, et la page d\'accueil de big-agi.com annonce 800+ modèles, dont OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek et tout point de terminaison compatible OpenAI (y compris Ollama ou LM Studio local).
+- Big-AGI est gratuit à auto-héberger (Docker ou Vercel) avec vos propres clés API, sans frais d\'utilisation de la part de Big-AGI. **Big-AGI Pro** est une offre optionnelle pour la version hébergée sur [big-agi.com](https://big-agi.com), affichée à 10,99 $ par mois, ou 108 $ par an (environ 9 $ par 
+- **Dernière mise à jour en amont :** 22 décembre 2026 ([enricoros/big-AGI sur GitHub](https://github.com/enricoros/big-AGI)) ; la dernière version était alors la v2.1.4 du 14 décembre 2026, qui, selon son [journal des modifications](https://big-agi.com/changes), inclut des correctifs de sécurité pour
+-  étoiles GitHub -- construite autour d\'un chargement initial réduit (environ 100 Ko selon le README) et d\'un bouton de déploiement Vercel en un clic.** Son README cite la prise en charge de Claude, DeepSeek, GPT et Gemini ainsi qu\'une URL de base d\'API configurable. Il ne décrit pas de configura
+- - **Recherche, base de connaissances et MCP** : la [documentation de Page Assist](https://docs.pageassist.xyz) décrit une recherche web via plusieurs moteurs, une base de connaissances pour fichiers PDF, DOCX, TXT, CSV et Markdown (elle exige un modèle d\'embeddings que vous exécutez aussi) et des s
+- **Dernière mise à jour en amont :** 20 décembre 2026 ([n4ze3m/page-assist sur GitHub](https://github.com/n4ze3m/page-assist)) ; la dernière version était alors la v1.5.97 du 20 décembre 2026.
+- - **Support des modèles locaux** : connexion à Ollama ou tout serveur local compatible OpenAI, de la même façon qu\'un fournisseur cloud ; selon les notes de version de la v1.25.0 (10 décembre 2026), l\'application de bureau dispose aussi d\'une page de réglages « Local Models » qui détecte les modè
+- - **Bases de connaissances et saisie vocale** : les mêmes notes de la v1.25.0 mentionnent un modèle d\'embeddings sur l\'appareil pour les bases de connaissances et la saisie vocale.
+- Chatbox est aussi un produit commercial : **Chatbox AI**, le service hébergé de l\'entreprise, vend accès API et fonctionnalités supplémentaires en plus de l\'application gratuite. Offres listées sur la [page tarifaire de Chatbox](https://chatboxai.app/en/pricing) lors de la dernière actualisation (
+- **Dernière mise à jour en amont :** 18 décembre 2026 ([chatboxai/chatbox sur GitHub](https://github.com/chatboxai/chatbox)) ; la dernière version était alors la v1.25.1 du 18 décembre 2026.
+- Avis de sécurité : ce que chaque projet a publié
+- Les avis de sécurité (advisories) montrent comment un projet traite les failles signalées ; ils ne constituent pas un classement de qualité, et une application sans avis publié n\'est pas prouvée exempte de failles. Les entrées ci-dessous proviennent de la page Security GitHub de chaque projet et de
+- - **LobeChat (LobeHub) :** la [page Security de GitHub](https://github.com/lobehub/lobehub/security/advisories) liste plusieurs avis publiés. Les deux plus récents lors de la dernière actualisation : [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97) (1
+- - **Big-AGI :** GitHub liste quatre avis publiés le 15 décembre 2026 pour les versions jusqu\'à 2.1.3, tous corrigés en 2.1.4 : [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (des blocs HTML pouvaient exécuter du script ; élevé), [GHSA-8w5p-f8vm-h
+- - **NextChat :** la NVD recense plusieurs CVE pour les versions jusqu\'à v2.16.1, dernière version taguée, dont [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (v2.15.8 à v2.16.1 : une vérification d\'URL du proxy qui peut permettre à un attaquant d\'obtenir la clé API OpenAI du se
+- - **Page Assist et Chatbox :** lors de la dernière actualisation, la page Security GitHub de ces deux projets ne listait aucun avis publié. Cela décrit ce qui est publié, pas un audit de sécurité.
+- Utilisez une version plus récente que les versions corrigées citées ci-dessus, gardez une instance auto-hébergée derrière une connexion ou un VPN, et donnez à chaque application une clé API avec une limite de dépense.
+- Faites correspondre l\'application à votre besoin réel -- une marketplace d\'agents, une comparaison multi-modèle, le déploiement le plus rapide, le confort du navigateur, ou des applications natives multiplateformes avec une offre payante que vous pouvez confier à un membre de la famille non techni
+- **Choisissez LobeChat si :** vous voulez une interface soignée et riche en fonctionnalités et êtes prêt à l\'auto-héberger ou à payer LobeHub Cloud. Vérifiez la licence avant de construire un produit revendable dessus. À éviter si vous voulez une installation en une commande : l\'auto-hébergement im
+- **Choisissez Big-AGI si :** vous comparez régulièrement les réponses de plusieurs modèles sur le même prompt et voulez cela intégré à l\'interface plutôt que de changer d\'onglet. À éviter si vous n\'utilisez qu\'un seul modèle, car le flux de comparaison resterait inutilisé.
+- **Choisissez NextChat si :** vous voulez une configuration auto-hébergée très rapide -- un clic Vercel et une clé API -- sans avoir besoin d\'une marketplace de plugins. À éviter pour un déploiement public que vous ne pouvez pas protéger et maintenir à jour : sa dernière version taguée date du 29 ju
+- **Choisissez Page Assist si :** vous voulez un chat avec modèle local qui vit dans la barre latérale de votre navigateur et peut lire la page que vous consultez, sans aucune installation desktop. À éviter si vous voulez une application autonome ou un serveur partagé par plusieurs personnes, car elle
+- **Choisissez Chatbox si :** vous voulez une application qui fonctionne pareil sur votre téléphone, ordinateur portable et desktop, avec l\'option de payer une offre hébergée plutôt que de gérer vos propres clés API. À éviter si vous avez besoin d\'un serveur auto-hébergé pour une équipe, car Chatbox
+- LobeChat (LobeHub) est-il gratuit ?
+- Oui, pour l\'auto-hébergement. LobeChat est gratuit à exécuter vous-même sous la LobeHub Community License, y compris pour un usage commercial sans modifier le code source. Selon le fichier LICENSE, développer et distribuer une œuvre dérivée nécessite une licence commerciale de LobeHub. LobeHub vend
+- Non. Big-AGI est sous licence MIT et gratuit à auto-héberger avec vos propres clés API. Big-AGI Pro (payant, affiché à 10,99 $ par mois ou 108 $ par an lors de la dernière actualisation ; tarifs actuels sur big-agi.com) est une offre optionnelle pour la version hébergée, avec sauvegarde cloud et syn
+- L\'application Chatbox gratuite est le client open source sous GPLv3 -- vous apportez vos propres clés API (OpenAI, Anthropic, Ollama, etc.) gratuitement. Chatbox AI est le service hébergé de l\'entreprise construit par-dessus, vendant accès API et fonctionnalités supplémentaires (recherche web, cha
+- LobeChat est-il la même chose que LobeHub ?
+- Oui. LobeChat est l\'ancien nom : le dépôt autrefois situé à github.com/lobehub/lobe-chat redirige désormais vers github.com/lobehub/lobehub, et son README s\'intitule LobeHub. Ce guide conserve le nom LobeChat dans les titres, car beaucoup de personnes le cherchent encore.
+- Quelles sont les meilleures alternatives à NextChat ou LobeChat dans ce guide ?
+- Cela dépend de ce que vous voulez changer. Si NextChat vous paraît trop sobre, LobeChat (LobeHub) ajoute un créateur d\'agents et une marketplace, et Big-AGI la comparaison de modèles côte à côte. Si LobeChat vous paraît trop lourd à héberger, NextChat a l\'empreinte la plus petite selon son README.
+- Lobe Chat vs NextChat : quelle application de chat IA choisir ?
+- Choisissez LobeChat (aussi écrit Lobe Chat, désormais développé sous le nom LobeHub) si vous voulez des agents, une marketplace et une connexion pour équipes, et pouvez exploiter une pile auto-hébergée plus lourde avec base de données et stockage. Choisissez NextChat pour un déploiement Vercel en un
+- Comment connecter ces applications à un serveur Ollama local ?
+- Démarrez Ollama, puis saisissez son adresse (http://localhost:11434 par défaut) comme fournisseur Ollama ou compatible OpenAI dans l\'application. Selon la FAQ d\'Ollama, Ollama écoute par défaut sur 127.0.0.1 et autorise les requêtes de navigateur provenant de 127.0.0.1 et 0.0.0.0 ; une autre origi
+- Ces applications ont-elles des avis de sécurité publiés ?
+- Oui, trois d\'entre elles. GitHub liste des avis pour LobeChat (LobeHub) et Big-AGI, et la NVD recense des CVE pour NextChat jusqu\'à la v2.16.1 ; la section « Avis de sécurité » nomme chaque avis, les versions touchées et les versions corrigées. Lors de la dernière actualisation, GitHub ne listait 
+- [Contributeurs LobeHub. (2026). "LobeHub GitHub Repository (anciennement LobeChat)."](https://github.com/lobehub/lobehub) -- Code source, texte de licence, documentation de déploiement et avis de sécurité.
+- [Ollama. (2026). "FAQ d\'Ollama."](https://docs.ollama.com/faq) -- Adresse d\'écoute par défaut, OLLAMA_HOST et OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Documentation de Page Assist."](https://docs.pageassist.xyz) -- Fournisseurs, base de connaissances, recherche internet et MCP.
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox : comparatif 2026
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist et Chatbox comparés : licence, plateformes, prix, avis de sécurité et alternatives à NextChat.
+- Interface de chat auto-hébergeable avec créateur d\'agents et marketplace d\'agents, de serveurs MCP et de skills. 
+- LobeChat (LobeHub) est-il gratuit ?
+- Oui, pour l\'auto-hébergement. LobeChat est gratuit à exécuter vous-même sous la LobeHub Community License, y compris pour un usage commercial sans modifier le code source. Selon le fichier LICENSE, développer et distribuer une œuvre dérivée nécessite une licence commerciale de LobeHub. LobeHub vend
+- Non. Big-AGI est sous licence MIT et gratuit à auto-héberger avec vos propres clés API. Big-AGI Pro (payant, affiché à 10,99 $ par mois ou 108 $ par an lors de la dernière actualisation ; tarifs actuels sur big-agi.com) est une offre optionnelle pour la version hébergée, avec sauvegarde cloud et syn
+- Oui. NextChat a un bouton de déploiement Vercel en un clic dans son README GitHub -- ajoutez une clé API comme variable d\'environnement et l\'application est en ligne sur une URL Vercel en moins de 1 minute (selon le README), sans conteneur Docker ni serveur à maintenir.
+- Oui, si vous le connectez à un serveur Ollama local ou au modèle intégré sur l\'appareil de Chrome. Selon le README, Page Assist ne collecte aucune donnée personnelle et ne contacte un serveur exploité par Page Assist que via la fonction de partage, désactivable dans les paramètres. Les requêtes de 
+- L\'application Chatbox gratuite est le client open source sous GPLv3 -- vous apportez vos propres clés API (OpenAI, Anthropic, Ollama, etc.) gratuitement. Chatbox AI est le service hébergé de l\'entreprise construit par-dessus, vendant accès API et fonctionnalités supplémentaires (recherche web, cha
+- Les cinq peuvent être pointées vers un serveur de modèle local (Ollama, LM Studio) pour que l\'inférence reste sur votre machine, toutes prenant en charge les points de terminaison locaux compatibles OpenAI. Cela ne rend pas chaque fonction hors ligne : LobeChat et Big-AGI s\'exécutent comme des ser
+- Certaines de ces applications viennent-elles de la même entreprise ?
+- Pas à notre connaissance. LobeChat est développé par LobeHub, Big-AGI par un mainteneur open source indépendant (Enrico Ros), NextChat par l\'organisation GitHub ChatGPTNextWeb, Page Assist par un développeur indépendant, et Chatbox par sa propre équipe. Nous n\'avons trouvé aucun lien entre ces cin
+-  étoiles, suivi de LobeChat à 
+- . Le nombre d\'étoiles reflète la popularité et l\'historique, pas nécessairement la profondeur fonctionnelle actuelle ou l\'activité de maintenance.
+- LobeChat est-il la même chose que LobeHub ?
+- Oui. LobeChat est l\'ancien nom : le dépôt autrefois situé à github.com/lobehub/lobe-chat redirige désormais vers github.com/lobehub/lobehub, et son README s\'intitule LobeHub. Ce guide conserve le nom LobeChat dans les titres, car beaucoup de personnes le cherchent encore.
+- Quelles sont les meilleures alternatives à NextChat ou LobeChat dans ce guide ?
+- Cela dépend de ce que vous voulez changer. Si NextChat vous paraît trop sobre, LobeChat (LobeHub) ajoute un créateur d\'agents et une marketplace, et Big-AGI la comparaison de modèles côte à côte. Si LobeChat vous paraît trop lourd à héberger, NextChat a l\'empreinte la plus petite selon son README.
+- Lobe Chat vs NextChat : quelle application de chat IA choisir ?
+- Choisissez LobeChat (aussi écrit Lobe Chat, désormais développé sous le nom LobeHub) si vous voulez des agents, une marketplace et une connexion pour équipes, et pouvez exploiter une pile auto-hébergée plus lourde avec base de données et stockage. Choisissez NextChat pour un déploiement Vercel en un
+- Comment connecter ces applications à un serveur Ollama local ?
+- Démarrez Ollama, puis saisissez son adresse (http://localhost:11434 par défaut) comme fournisseur Ollama ou compatible OpenAI dans l\'application. Selon la FAQ d\'Ollama, Ollama écoute par défaut sur 127.0.0.1 et autorise les requêtes de navigateur provenant de 127.0.0.1 et 0.0.0.0 ; une autre origi
+- Ces applications ont-elles des avis de sécurité publiés ?
+- Oui, trois d\'entre elles. GitHub liste des avis pour LobeChat (LobeHub) et Big-AGI, et la NVD recense des CVE pour NextChat jusqu\'à la v2.16.1 ; la section « Avis de sécurité » nomme chaque avis, les versions touchées et les versions corrigées. Lors de la dernière actualisation, GitHub ne listait 
+- LobeChat（LobeHub）vs Big-AGI vs NextChat vs Page Assist vs Chatbox：2026年比較
+- LobeChat・Big-AGI・NextChat比較 2026
+- LobeChat（現在はLobeHubとして開発）、Big-AGI、NextChat、Page Assist、Chatboxは、AIモデルと対話するための5つのチャットインターフェースアプリです。一部はクラウド専用ですが、ほとんどはOllamaやLM Studioのようなローカルモデルサーバーにも接続できます。これらはモデル実行環境とは異なる問題を解決します -- 実行環境はモデルを読み込んで実行し、フロントエンドは入力するウィンドウです。このガイドではライセンス、対応プラットフォーム、価格、公開されているセキュリティアドバイザリーを比較します。LobeChatにはエージェントビルダーと、エー
+- LobeChat（LobeHub）、Big-AGI、NextChat、Page Assist、Chatboxを比較：ライセンス、対応環境、価格、セキュリティアドバイザリー、NextChatの代替候補。
+- **5つのアプリは得意な用途が異なります。LobeChat（現LobeHub）はエージェントとマーケットプレイス、Big-AGIはモデルの比較、NextChatはワンクリックのVercelデプロイ、Page Assistはローカルモデル向けのブラウザサイドバー、Chatboxはデスクトップとモバイルのネイティブアプリです。**
+- LobeChat（LobeHub）：洗練されたUIとエージェントマーケット
+- セキュリティアドバイザリー：各プロジェクトの公開状況
+- LobeChat（LobeHub）は洗練されたUIとエージェントマーケットプレイスを提供し、Big-AGIは複数モデルを並べて比較し、NextChatは軽量なワンクリック自己ホストを想定し、Page Assistはブラウザをローカルモデル用サイドバーに変え、ChatboxはWindows、macOS、Linux、iOS、Android向けネイティブアプリとWeb版、そして任意の有料プランを提供します。
+- 以上）：現在はLobeHubとして開発されており、エージェントビルダーと、エージェント・MCPサーバー・スキルのマーケットプレイスを備えた機能豊富なUIですが、ライセンスは単純なMITではなくLobeHub Community Licenseです -- ソースコードを改変しない限り商用利用は可能ですが、派生物の開発・配布にはLobeHubの商用ライセンスが必要です。
+- **セキュリティ：** LobeChat（LobeHub）、Big-AGI、NextChat（v2.16.1まで）には公開済みのアドバイザリーがあります。直近の更新時点で、Page AssistとChatboxについてGitHubに掲載されたものはありませんでした。下の「セキュリティアドバイザリー」を参照し、そこに挙げた修正済みバージョンより新しいリリースを使ってください。
+- [LobeChat（LobeHub）](https://lobehub.com)
+- Web、デスクトップ、モバイル、自己ホスト（Docker/Vercel）
+- LobeChat（LobeHub）：洗練されたUIとエージェントマーケットプレイス
+- **LobeChatは現在LobeHubとして開発されている、GitHubスター
+- 以上を持つ自己ホスト可能なチャットインターフェースで、エージェントビルダーと、エージェント・MCPサーバー・スキルのマーケットプレイスを備えています。** リポジトリとREADMEは現在LobeHubという名称になっています（[GitHubのlobehub/lobehub](https://github.com/lobehub/lobehub)）。このガイドでは、今も多くの人がこの名前で検索するため、見出しにはLobeChatの名称を残しています。[スタートガイド](https://lobehub.com/docs/usage/getting-started/get-lobehub)によれば、
+- - **マーケットプレイス**：lobehub.comでエージェント、MCPサーバー、スキルを閲覧してワークスペースに追加でき、自作を公開することもできます（READMEによる）。
+- - **ナレッジベースとWeb検索**：セルフホスティングガイドに両方のセットアップページがあり、Docker ComposeスタックにはSearXNG検索サービスが含まれます。
+- - **チーム向けのサインイン方式**：セルフホスティングガイドには、汎用OIDC、Keycloak、Oktaなど複数の認証プロバイダーが記載されています。
+- **自己ホストはもはや1行のインストールではありません。**現在の[LobeHub README](https://github.com/lobehub/lobehub)は、PostgreSQL、Redis、RustFSファイルストレージ、SearXNG検索、エージェントゲートウェイとともにLobeHubを起動するDocker Composeを推奨し、Vercel、Zeabur、Sealos、RepoCloud、Alibaba Cloud向けのワンクリックデプロイボタンを掲載しています。READMEによれば、Vercelには事前にPostgreSQLデータベース、S3互換ストレージ、いくつかの
+- **LobeHub Cloud**は、自己ホストしたくない人向けの同社のホスト型バージョンです。直近の更新時点（最終更新日を参照）で、[料金ページ](https://lobehub.com/pricing)には、1回限りの試用クレジット付きの無料プラン（エージェントのタスクごとに0.01ドルの実行料金と記載）と、月額20ドル、100ドル、200ドルのPlus、Pro、Maxプラン（年払いで約10％引き）が掲載されていました。通貨コードは表示されておらず、クレジットと利用上限はプランごとに異なるため、最新の条件は同ページをご確認ください。LobeHub Cloudのアフィリエイト・紹介プログラム
+- **上流の最終更新：** 2026年12月22日（[GitHubのlobehub/lobehub](https://github.com/lobehub/lobehub)）。当時の最新リリースは2026年12月20日のv2.3.11です。
+- # LobeChatは現在lobehub/lobehubリポジトリで開発されています（Dockerイメージ：lobehub/lobehub）。\n# そのREADMEが推奨するのはDocker Compose（セットアップスクリプトのあとdocker compose up -d）で、APIキーだけの1行のdocker runではありません。\n# 公式ガイド: https://lobehub.com/docs/self-hosting/start
+- - **20以上のプロバイダー、数百のモデル**：READMEには20以上のプロバイダーが記載され、big-agi.comのトップページは800以上のモデルをうたっています。OpenAI、Anthropic、Google Gemini、Mistral、DeepSeek、およびローカルのOllamaやLM Studioを含むあらゆるOpenAI互換エンドポイントに対応します。
+- Big-AGIは自分のAPIキーを使ってDockerまたはVercelで自己ホストする限り無料で、Big-AGI自体からの利用料金は発生しません。**Big-AGI Pro**は、[big-agi.com](https://big-agi.com)のホスト型バージョン向けの任意プランで、直近の更新時点（最終更新日を参照）で、月額10.99ドル、または年額108ドル（月額約9ドル）と掲載されており、サイトによれば、チャットとペルソナのバックアップ、複数デバイス同期、削除したチャットの90日間の復元、1GBのクラウド容量が加わります。Big-AGI Proのアフィリエイトプログラムの証拠は見つかり
+- **上流の最終更新：** 2026年12月22日（[GitHubのenricoros/big-AGI](https://github.com/enricoros/big-AGI)）。当時の最新リリースは2026年12月14日のv2.1.4で、[変更履歴](https://big-agi.com/changes)によれば、HTML・SVG・Mermaidブロックに関するセキュリティ修正が含まれ、自己ホストしている場合は更新が推奨されています。
+- 以上を持つMITライセンスのチャットインターフェースで、小さな初期画面読み込み（READMEによれば約100KB）とワンクリックVercelデプロイボタンを中心に構築されています。** READMEにはClaude、DeepSeek、GPT、Geminiのサポートと、設定可能なAPIベースURLが記載されています。OllamaやLM Studioのセットアップについては説明がなく（自前デプロイのモデルについてはRWKV-RunnerとLocalAIを案内しています）、ただしOllamaとLM Studioはどちらも OpenAI互換のローカルサーバーを提供するため、カスタムエンドポイントとして
+- - **検索、ナレッジベース、MCP**：[Page Assistのドキュメント](https://docs.pageassist.xyz)には、複数の検索エンジンによるWeb検索、PDF・DOCX・TXT・CSV・Markdownファイル用のナレッジベース（自分でも実行する埋め込みモデルが必要）、ツール実行前に確認を求めるMCPサーバー対応が記載されています。
+- **上流の最終更新：** 2026年12月20日（[GitHubのn4ze3m/page-assist](https://github.com/n4ze3m/page-assist)）。当時の最新リリースは2026年12月20日のv1.5.97です。
+- - **ローカルモデルのサポート**：クラウドプロバイダーと同じ方法でOllamaやあらゆるOpenAI互換ローカルサーバーに接続。v1.25.0のリリースノート（2026年12月10日）によれば、デスクトップアプリにはOllamaとLM Studioのモデルを検出する「Local Models」設定ページも加わりました。
+- - **ナレッジベースと音声入力**：同じv1.25.0のノートには、ナレッジベース用のオンデバイス埋め込みモデルと音声入力への言及があります。
+- Chatboxは商用製品でもあります：同社のホスト型サービスである**Chatbox AI**は、無料アプリに加えてAPIアクセスと追加機能を販売しています。[Chatbox料金ページ](https://chatboxai.app/en/pricing)に直近の更新時点で掲載されていたプラン（最終更新日を参照、月払い）：**Lite**は月額3.99ドル（コンピュートポイント200万）、**Pro**は月額19.99ドル（コンピュートポイント1200万）、**Pro+**は月額39.99ドル（コンピュートポイント3000万、最大クォータ）。年払いの場合、同ページには月額約3.50ドル、16.7
+- **上流の最終更新：** 2026年12月18日（[GitHubのchatboxai/chatbox](https://github.com/chatboxai/chatbox)）。当時の最新リリースは2026年12月18日のv1.25.1です。
+- セキュリティアドバイザリー：各プロジェクトの公開状況
+- セキュリティアドバイザリーは、報告された脆弱性にプロジェクトがどう対応しているかを示すものであり、品質の順位づけではありません。また、アドバイザリーが公開されていないアプリに脆弱性がないと証明されているわけでもありません。以下の項目は、各プロジェクトのGitHub Securityページと米国のNational Vulnerability Database（NVD）に基づき、直近の更新時点（最終更新日を参照）で確認したものです。多くは自己ホストのサーバー環境に影響するため、使用しているバージョンを確認してください。
+- - **LobeChat（LobeHub）：** [GitHubのSecurityページ](https://github.com/lobehub/lobehub/security/advisories)には公開済みのアドバイザリーが複数あります。直近の更新時点で最新の2件：[GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97)（2026年10月17日。ファイル名のパストラバーサルにより任意のファイル書き込みとリモートコード実行につながる可能性。`@lobe
+- - **Big-AGI：** GitHubには、2026年12月15日に公開された、2.1.3までのバージョンを対象とする4件のアドバイザリーがあり、すべて2.1.4で修正されています：[GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q)（HTMLブロックがスクリプトを実行し得る。深刻度は高）、[GHSA-8w5p-f8vm-hvv2](https://github.com/enricoros/big-AGI/security/advisories/
+- - **NextChat：** NVDには、最新のタグ付きリリースv2.16.1までのバージョンに関する複数のCVEが掲載されています。たとえば[CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639)（v2.15.8からv2.16.1：プロキシのURL検証により、攻撃者がサーバーのOpenAI APIキーを入手できる可能性）、CVE-2026-7177とCVE-2026-105238（プロキシにおけるサーバーサイドリクエストフォージェリ）、CVE-2026-118132（プラグインエディターにおけるクロスサイトスクリプテ
+- - **Page AssistとChatbox：** 直近の更新時点で、どちらのプロジェクトもGitHubのSecurityページに公開済みのアドバイザリーは掲載されていませんでした。これは公開されている内容を述べたものであり、セキュリティ監査ではありません。
+- 上に挙げた修正済みバージョンより新しいリリースを使い、自己ホスト環境はログインまたはVPNの内側に置き、各アプリには利用上限付きのAPIキーを使いましょう。
+- エージェントのマーケットプレイス、複数モデル比較、最速のデプロイ、ブラウザでの利便性、あるいは技術に詳しくない家族にも渡せる有料プラン付きのクロスプラットフォームネイティブアプリなど、実際に必要なものにアプリを合わせましょう。
+- **LobeChatを選ぶ場合：** 洗練された機能豊富なUIを求め、自己ホストまたはLobeHub Cloudへの支払いに抵抗がない場合。その上に再販可能な製品を構築する前にライセンスを確認してください。ワンコマンドのインストールを求める場合は向きません。自己ホストにはデータベースとストレージサービスを含むDocker Composeが必要です。
+- **Big-AGIを選ぶ場合：** 同じプロンプトで複数モデルの回答を頻繁に比較し、タブを切り替えるのではなくインターフェースに組み込まれていてほしい場合。1つのモデルしか使わない場合は向きません。比較ワークフローが使われないままになるためです。
+- **NextChatを選ぶ場合：** プラグインマーケットプレイスを必要とせず、Vercelワンクリックとキー1つで手早い自己ホストセットアップを求める場合。保護と更新を維持できない公開デプロイには向きません。最新のタグ付きリリースは2025年7月29日のもので、NVDにも複数の脆弱性が掲載されています（セキュリティアドバイザリーを参照）。
+- **Page Assistを選ぶ場合：** デスクトップインストール不要で、閲覧中のページを読み取れるブラウザサイドバーに常駐するローカルモデルチャットが欲しい場合。独立したアプリや、複数人で共有するサーバーが欲しい場合は向きません。1つのブラウザの中で動作するためです。
+- **Chatboxを選ぶ場合：** スマートフォン、ノートPC、デスクトップで同じように動くアプリが欲しく、自分でAPIキーを管理する代わりにホスト型プランに支払う選択肢が欲しい場合。チーム用の自己ホストサーバーが必要な場合は向きません。Chatboxはクライアントアプリだからです。
+- LobeChat（LobeHub）は無料で使えますか？
+- はい、自己ホストであれば。LobeChatはLobeHub Community Licenseの下で無料で自分で実行でき、ソースコードを改変しない商用利用も含まれます。LICENSEファイルによれば、派生物の開発・配布にはLobeHubの商用ライセンスが必要です。LobeHubは自己ホストしたくない人向けに、ホスト型のLobeHub Cloudも販売しており、直近の更新時点で料金ページには無料プランと、月額20ドル、100ドル、200ドルのPlus、Pro、Maxプラン（年払いで約10％引き）が掲載されていました。
+- いいえ。Big-AGIはMITライセンスで、自分のAPIキーを使って無料で自己ホストできます。Big-AGI Pro（有料プラン。直近の更新時点で月額10.99ドルまたは年額108ドルと掲載。最新価格はbig-agi.comを参照）は、ホスト型バージョン向けのクラウドバックアップと複数デバイス同期の任意プランであり、利用の必須条件ではありません。
+- 無料のChatboxアプリはGPLv3のオープンソースクライアントで、自分のAPIキー（OpenAI、Anthropic、Ollamaなど）を無料で持ち込みます。Chatbox AIはその上に構築された同社のホスト型サービスで、自分のキーを必要とする代わりに、有料のLite、Pro、Pro+プランを通じてAPIアクセスと追加機能（ウェブ検索、ドキュメントチャット）を販売します。直近の更新時点で料金ページに表示されていた月額・年額の価格は、上のChatboxの節に記載しています。
+- LobeChatとLobeHubは同じものですか？
+- はい。LobeChatは以前の名称です。以前github.com/lobehub/lobe-chatにあったリポジトリは現在github.com/lobehub/lobehubへリダイレクトされ、READMEのタイトルはLobeHubです。今も多くの人がこの名前で検索するため、このガイドでは見出しにLobeChatの名称を残しています。
+- このガイドの中で、NextChatやLobeChatの代替になるのはどれですか？
+- 何を変えたいかによります。NextChatが簡素すぎると感じるなら、LobeChat（LobeHub）にはエージェントビルダーとマーケットプレイスがあり、Big-AGIにはモデルの並列比較があります。LobeChatが自己ホストには重いと感じるなら、READMEによればNextChatのほうがフットプリントは小さくなります。デプロイよりインストール型のアプリを好むなら、Chatboxはネイティブアプリを提供し、Page Assistはブラウザ内で動作します。Open WebUIやJanなどは、ベストなローカルLLMフロントエンドのガイドで取り上げています。
+- Lobe Chat vs NextChat：どのAIチャットアプリを選ぶべきですか？
+- エージェント、マーケットプレイス、チーム向けサインインが欲しく、データベースとストレージを伴う重めの自己ホスト構成を運用できるなら、LobeChat（Lobe Chatとも表記。現在はLobeHubとして開発）が向いています。より軽いワンクリックのVercelデプロイならNextChatですが、先にNVDに掲載されている脆弱性を確認してください。最新のタグ付きリリースは2025年7月29日のものです。
+- これらのアプリをローカルのOllamaサーバーに接続するには？
+- Ollamaを起動し、そのアドレス（デフォルトはhttp://localhost:11434）を、アプリ側でOllamaまたはOpenAI互換のプロバイダーとして登録します。OllamaのFAQによれば、Ollamaはデフォルトで127.0.0.1にバインドされ、127.0.0.1と0.0.0.0からのブラウザリクエストを許可します。別のアドレスで動く自己ホストのWebアプリやブラウザ拡張機能など、別のWebオリジンを許可するには環境変数OLLAMA_ORIGINSの設定が必要で、LobeHubとPage Assistのドキュメントはどちらもこの手順を説明しています。OLLAMA_HOSTでO
+- これらのアプリには公開されているセキュリティアドバイザリーがありますか？
+- はい、3つにあります。GitHubにはLobeChat（LobeHub）とBig-AGIのアドバイザリーがあり、NVDにはv2.16.1までのNextChatのCVEが掲載されています。「セキュリティアドバイザリー」の節に、各アドバイザリー、影響を受けるバージョン、修正済みバージョンを記載しています。直近の更新時点で、Page AssistとChatboxについてGitHubに公開済みのアドバイザリーはありませんでしたが、それは脆弱性がないことの証明にはなりません。
+- [LobeHub Contributors. (2026). "LobeHub GitHub Repository（旧LobeChat）."](https://github.com/lobehub/lobehub) -- ソースコード、ライセンス条文、デプロイ資料、セキュリティアドバイザリー。
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- デフォルトのバインドアドレス、OLLAMA_HOST、OLLAMA_ORIGINS。
+- [Page Assist. (2026). "Page Assistドキュメント."](https://docs.pageassist.xyz) -- プロバイダー、ナレッジベース、インターネット検索、MCP。
+- LobeChat（LobeHub）vs Big-AGI vs NextChat vs Page Assist vs Chatbox：2026年比較
+- LobeChat（LobeHub）、Big-AGI、NextChat、Page Assist、Chatboxを比較：ライセンス、対応環境、価格、セキュリティアドバイザリー、NextChatの代替候補。
+- エージェントビルダーと、エージェント・MCPサーバー・スキルのマーケットプレイスを備えた自己ホスト可能なチャットUI。GitHubスター
+- LobeChat（LobeHub）は無料で使えますか？
+- はい、自己ホストであれば。LobeChatはLobeHub Community Licenseの下で無料で自分で実行でき、ソースコードを改変しない商用利用も含まれます。LICENSEファイルによれば、派生物の開発・配布にはLobeHubの商用ライセンスが必要です。LobeHubは自己ホストしたくない人向けに、ホスト型のLobeHub Cloudも販売しており、直近の更新時点で料金ページには無料プランと、月額20ドル、100ドル、200ドルのPlus、Pro、Maxプラン（年払いで約10％引き）が掲載されていました。
+- いいえ。Big-AGIはMITライセンスで、自分のAPIキーを使って無料で自己ホストできます。Big-AGI Pro（有料プラン。直近の更新時点で月額10.99ドルまたは年額108ドルと掲載。最新価格はbig-agi.comを参照）は、ホスト型バージョン向けのクラウドバックアップと複数デバイス同期の任意プランであり、利用の必須条件ではありません。
+- はい。NextChatはGitHubのREADMEにワンクリックVercelデプロイボタンがあります -- 環境変数としてAPIキーを追加すれば、Dockerコンテナやサーバーを維持することなく、READMEによれば1分未満でVercel URLでアプリが稼働します。
+- はい、ローカルOllamaサーバーまたはChromeの内蔵オンデバイスモデルに接続すれば動作します。READMEによれば、Page Assistは個人データを収集せず、設定で無効にできる共有機能を使うときだけPage Assist運営のサーバーに接続します。チャットのリクエストは設定したバックエンドに送られ、有効にした他の機能がネットワークを使う場合もあります。
+- 無料のChatboxアプリはGPLv3のオープンソースクライアントで、自分のAPIキー（OpenAI、Anthropic、Ollamaなど）を無料で持ち込みます。Chatbox AIはその上に構築された同社のホスト型サービスで、自分のキーを必要とする代わりに、有料のLite、Pro、Pro+プランを通じてAPIアクセスと追加機能（ウェブ検索、ドキュメントチャット）を販売します。直近の更新時点で料金ページに表示されていた月額・年額の価格は、上のChatboxの節に記載しています。
+- すべてOpenAI互換のローカルエンドポイントに対応しているため、5つすべてをローカルモデルサーバー（Ollama、LM Studio）に向けて、推論を手元のマシンに留められます。ただし、すべての機能がオフラインになるわけではありません。LobeChatとBig-AGIは自分でホストするサーバーとして動作し、検索、プラグイン、同期機能はネットワークを使う場合があります。Page AssistとNextChatはデフォルトで会話履歴をローカルに保存します。LobeChat、Big-AGI、Chatboxはデプロイ方法によります。
+- 確認できた限り、ありません。LobeChatはLobeHub、Big-AGIは独立系のオープンソースメンテナー（Enrico Ros氏）、NextChatはGitHub組織ChatGPTNextWeb、Page Assistは独立系開発者、Chatboxは独自チームによって作られています。これら5つのプロジェクト間のつながりは見つかりませんでした。
+- 以上です。スター数は人気と歴史を反映するもので、必ずしも現在の機能の深さやメンテナンスの活発さを示すものではありません。
+- LobeChatとLobeHubは同じものですか？
+- はい。LobeChatは以前の名称です。以前github.com/lobehub/lobe-chatにあったリポジトリは現在github.com/lobehub/lobehubへリダイレクトされ、READMEのタイトルはLobeHubです。今も多くの人がこの名前で検索するため、このガイドでは見出しにLobeChatの名称を残しています。
+- このガイドの中で、NextChatやLobeChatの代替になるのはどれですか？
+- 何を変えたいかによります。NextChatが簡素すぎると感じるなら、LobeChat（LobeHub）にはエージェントビルダーとマーケットプレイスがあり、Big-AGIにはモデルの並列比較があります。LobeChatが自己ホストには重いと感じるなら、READMEによればNextChatのほうがフットプリントは小さくなります。デプロイよりインストール型のアプリを好むなら、Chatboxはネイティブアプリを提供し、Page Assistはブラウザ内で動作します。Open WebUIやJanなどは、ベストなローカルLLMフロントエンドのガイドで取り上げています。
+- Lobe Chat vs NextChat：どのAIチャットアプリを選ぶべきですか？
+- エージェント、マーケットプレイス、チーム向けサインインが欲しく、データベースとストレージを伴う重めの自己ホスト構成を運用できるなら、LobeChat（Lobe Chatとも表記。現在はLobeHubとして開発）が向いています。より軽いワンクリックのVercelデプロイならNextChatですが、先にNVDに掲載されている脆弱性を確認してください。最新のタグ付きリリースは2025年7月29日のものです。
+- これらのアプリをローカルのOllamaサーバーに接続するには？
+- Ollamaを起動し、そのアドレス（デフォルトはhttp://localhost:11434）を、アプリ側でOllamaまたはOpenAI互換のプロバイダーとして登録します。OllamaのFAQによれば、Ollamaはデフォルトで127.0.0.1にバインドされ、127.0.0.1と0.0.0.0からのブラウザリクエストを許可します。別のアドレスで動く自己ホストのWebアプリやブラウザ拡張機能など、別のWebオリジンを許可するには環境変数OLLAMA_ORIGINSの設定が必要で、LobeHubとPage Assistのドキュメントはどちらもこの手順を説明しています。OLLAMA_HOSTでO
+- これらのアプリには公開されているセキュリティアドバイザリーがありますか？
+- はい、3つにあります。GitHubにはLobeChat（LobeHub）とBig-AGIのアドバイザリーがあり、NVDにはv2.16.1までのNextChatのCVEが掲載されています。「セキュリティアドバイザリー」の節に、各アドバイザリー、影響を受けるバージョン、修正済みバージョンを記載しています。直近の更新時点で、Page AssistとChatboxについてGitHubに公開済みのアドバイザリーはありませんでしたが、それは脆弱性がないことの証明にはなりません。
+- LobeChat（LobeHub）对比 Big-AGI 对比 NextChat 对比 Page Assist 对比 Chatbox：2026年对比
+- LobeChat、Big-AGI、NextChat对比 2026
+- LobeChat（现以 LobeHub 之名开发）、Big-AGI、NextChat、Page Assist 和 Chatbox 是五款用于与 AI 模型对话的聊天界面应用——部分仅支持云端，大多数也可以连接本地模型服务器，如 Ollama 或 LM Studio。它们解决的问题与模型运行环境不同：运行环境负责加载和执行模型,前端只是你输入内容的窗口。本指南比较它们的许可证、平台支持、定价和已公布的安全公告。LobeChat 拥有智能体构建器,以及面向智能体、MCP 服务器和技能的市场,但采用的是 LobeHub Community License,而非纯 MIT 许可证。Big-AGI（MI
+- 对比 LobeChat（LobeHub）、Big-AGI、NextChat、Page Assist 和 Chatbox：许可证、平台、价格、安全公告，以及 NextChat 的替代方案。
+- **五款应用各有所长:LobeChat（现为 LobeHub）适合智能体和市场,Big-AGI 适合比较模型,NextChat 适合一键部署到 Vercel,Page Assist 为本地模型提供浏览器侧边栏,Chatbox 提供桌面和移动端原生应用。**
+- LobeChat（LobeHub）：精致界面与智能体市场
+- LobeChat（LobeHub）提供精致的界面和智能体市场,Big-AGI 可并排比较多个模型,NextChat 面向轻量的一键自托管,Page Assist 让浏览器变成本地模型侧边栏,而 Chatbox 为 Windows、macOS、Linux、iOS 和 Android 提供原生应用并有 Web 版,以及可选的付费方案。
+- ）：功能丰富的界面,现以 LobeHub 之名开发,拥有智能体构建器以及面向智能体、MCP 服务器和技能的市场,但许可证是 LobeHub Community License,而非纯 MIT——不修改源代码即可商业使用;开发和分发衍生作品需要 LobeHub 的商业许可证。
+- **安全：** LobeChat（LobeHub）、Big-AGI 和 NextChat（至 v2.16.1）均有已公布的安全公告;最近一次更新时,GitHub 上未列出 Page Assist 或 Chatbox 的公告。请见下方“安全公告”,并使用比其中所列修复版本更新的发布版本。
+- [LobeChat（LobeHub）](https://lobehub.com)
+- Web、桌面、移动端、自托管（Docker/Vercel）
+- LobeChat（LobeHub）：精致界面与智能体市场
+- **LobeChat 现以 LobeHub 之名开发,是一款可自托管的聊天界面,拥有 
+-  GitHub 星标、智能体构建器,以及面向智能体、MCP 服务器和技能的市场。** 仓库和 README 现在都叫 LobeHub（[GitHub 上的 lobehub/lobehub](https://github.com/lobehub/lobehub)）;由于仍有很多人用这个名字搜索,本指南在标题中保留了 LobeChat 这个名称。根据[入门指南](https://lobehub.com/docs/usage/getting-started/get-lobehub),它可在 Web、macOS、Windows、Linux 和移动端使用,并连接 OpenAI、Anthropic、Goo
+- - **市场**：在 lobehub.com 上浏览智能体、MCP 服务器和技能并添加到工作区,也可以发布自己的作品（据 README）。
+- - **知识库与网页搜索**：自托管指南中都有对应的设置页面,Docker Compose 套件包含 SearXNG 搜索服务。
+- - **面向团队的登录方式**：自托管指南列出了多种身份验证提供方,包括通用 OIDC、Keycloak 和 Okta。
+- **自托管不再是一行命令的安装。**当前的 [LobeHub README](https://github.com/lobehub/lobehub) 推荐使用 Docker Compose,它会同时启动 LobeHub、PostgreSQL、Redis、RustFS 文件存储、SearXNG 搜索和 agent 网关,并列出了适用于 Vercel、Zeabur、Sealos、RepoCloud 和阿里云的一键部署按钮;据 README,部署到 Vercel 前需要先准备 PostgreSQL 数据库、兼容 S3 的存储和若干密钥。[自托管指南](https://lobehub.com/docs
+- **LobeHub Cloud** 是该公司为不想自托管的用户提供的托管版本。在最近一次更新时（见“最后更新”日期）,[价格页面](https://lobehub.com/pricing)列出了带一次性试用积分的免费方案（每次智能体任务另收 0.01 美元的运行费）,以及每月 20 美元、100 美元和 200 美元的 Plus、Pro 和 Max 方案（按年付费约便宜 10%）。页面未标明币种代码,积分和用量上限因方案而异,请以该页面的最新条件为准。我们未发现 LobeHub Cloud 有联盟或推荐计划的证据。
+- **上游最近更新：** 2026 年 12 月 22 日（[GitHub 上的 lobehub/lobehub](https://github.com/lobehub/lobehub)）;当时的最新发布版本是 2026 年 12 月 20 日的 v2.3.11。
+- # LobeChat 现在在 lobehub/lobehub 仓库中开发（Docker 镜像：lobehub/lobehub）。\n# 其 README 推荐 Docker Compose（运行设置脚本后执行 docker compose up -d）,而不是仅凭 API 密钥的单行 docker run。\n# 官方指南: https://lobehub.com/docs/self-hosting/start
+- - **20+ 提供商、数百个模型**：README 列出 20 多个提供商,big-agi.com 首页宣称有 800 多个模型。支持 OpenAI、Anthropic、Google Gemini、Mistral、DeepSeek,以及任何 OpenAI 兼容端点（包括本地 Ollama 或 LM Studio）。
+- Big-AGI 使用自己的 API 密钥自托管（Docker 或 Vercel）免费,Big-AGI 本身不收取任何使用费用。**Big-AGI Pro** 是 [big-agi.com](https://big-agi.com) 托管版本的可选方案,在最近一次更新时（见“最后更新”日期）标价为每月 10.99 美元,或每年 108 美元（约合每月 9 美元）,据该网站介绍,增加聊天和角色的备份、多设备同步、删除聊天的 90 天恢复期以及 1 GB 云存储空间。我们未发现 Big-AGI Pro 有联盟计划的证据。
+- **上游最近更新：** 2026 年 12 月 22 日（[GitHub 上的 enricoros/big-AGI](https://github.com/enricoros/big-AGI)）;当时的最新发布版本是 2026 年 12 月 14 日的 v2.1.4,据其[更新日志](https://big-agi.com/changes),其中包含针对 HTML、SVG 和 Mermaid 块的安全修复,自托管用户应当升级。
+-  GitHub 星标——围绕较小的首屏加载量（README 称约 100 KB）和一键 Vercel 部署按钮构建。** 据其 README,它支持 Claude、DeepSeek、GPT 和 Gemini,并可配置 API 基础 URL。README 没有说明如何配置 Ollama 或 LM Studio（对于自行部署的模型,它推荐 RWKV-Runner 和 LocalAI）,但 Ollama 和 LM Studio 都提供 OpenAI 兼容的本地服务器,因此可以尝试把它们作为自定义端点。
+- - **搜索、知识库与 MCP**：[Page Assist 文档](https://docs.pageassist.xyz)介绍了使用多个搜索引擎的网页搜索、面向 PDF、DOCX、TXT、CSV 和 Markdown 文件的知识库（需要你自己运行的嵌入模型）,以及在运行工具前会请你确认的 MCP 服务器支持。
+- **上游最近更新：** 2026 年 12 月 20 日（[GitHub 上的 n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)）;当时的最新发布版本是 2026 年 12 月 20 日的 v1.5.97。
+- - **本地模型支持**：以与云端提供商相同的方式连接 Ollama 或任何 OpenAI 兼容本地服务器。据 v1.25.0 的发布说明（2026 年 12 月 10 日）,桌面应用还新增了“Local Models”设置页面,可发现 Ollama 和 LM Studio 的模型。
+- - **知识库与语音输入**：同一份 v1.25.0 说明提到了用于知识库的设备端嵌入模型以及语音输入。
+- Chatbox 同时也是一款商业产品：该公司的托管服务**Chatbox AI**,在免费应用之上销售 API 访问权限和额外功能。[Chatbox 价格页面](https://chatboxai.app/en/pricing)在最近一次更新时列出的方案（见“最后更新”日期,按月计费）：**Lite** 每月 3.99 美元（200 万计算点数）,**Pro** 每月 19.99 美元（1200 万计算点数）,**Pro+** 每月 39.99 美元（3000 万计算点数,最大配额）。按年付费时,该页面显示的价格约为每月 3.50 美元、16.70 美元和 33.33 美元,并列有每天重置的 
+- **上游最近更新：** 2026 年 12 月 18 日（[GitHub 上的 chatboxai/chatbox](https://github.com/chatboxai/chatbox)）;当时的最新发布版本是 2026 年 12 月 18 日的 v1.25.1。
+- 安全公告反映的是项目如何处理已报告的缺陷,并不是质量排名;没有已公布公告的应用,也不等于已被证明没有缺陷。以下条目来自各项目的 GitHub 安全页面和美国国家漏洞数据库（NVD）,均在最近一次更新时核查（见“最后更新”日期）。其中多数影响自托管的服务器部署,请确认你所运行的版本。
+- - **LobeChat（LobeHub）：** [GitHub 安全页面](https://github.com/lobehub/lobehub/security/advisories)列出了多项已公布的公告。最近一次更新时最新的两项：[GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97)（2026 年 10 月 17 日;文件名中的路径遍历可能导致任意文件写入和远程代码执行;影响 `@lobehub/chat` 2.1.49 以下的版本,已在 2.1.
+- - **Big-AGI：** GitHub 列出了 2026 年 12 月 15 日公布的四项公告,影响至 2.1.3 的版本,均已在 2.1.4 修复：[GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q)（HTML 块可能运行脚本;严重程度高）、[GHSA-8w5p-f8vm-hvv2](https://github.com/enricoros/big-AGI/security/advisories/GHSA-8w5p-f8vm-hvv2)（内联 
+- - **NextChat：** NVD 列出了影响至最新标签版本 v2.16.1 的多个 CVE,其中包括 [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639)（v2.15.8 至 v2.16.1：代理 URL 检查可能让攻击者获取服务器的 OpenAI API 密钥）、CVE-2026-7177 和 CVE-2026-105238（代理中的服务器端请求伪造）,以及 CVE-2026-118132（插件编辑器中的跨站脚本）。一项拟议的代理修复 [PR #6884](https://github.com/ChatGPT
+- - **Page Assist 和 Chatbox：** 最近一次更新时,这两个项目的 GitHub 安全页面均未列出已公布的公告。这描述的是已公布的内容,并不是安全审计。
+- 请使用比上文所列修复版本更新的发布版本,把自托管的实例放在登录或 VPN 之后,并为每个应用使用设有用量上限的 API 密钥。
+- 根据实际需求匹配应用——智能体市场、多模型对比、最快的部署、浏览器便利性,或是带付费方案、可交给不懂技术的家人使用的跨平台原生应用。
+- **选择 LobeChat,如果：** 你想要精致、功能丰富的界面,并且乐于自托管或为 LobeHub Cloud 付费。在其基础上构建可转售产品之前请先检查许可证。如果你想要一条命令就装好,请跳过它:自托管意味着要运行带数据库和存储服务的 Docker Compose。
+- **选择 Big-AGI,如果：** 你经常需要在同一提示词上比较多个模型的回答,并希望这直接内置在界面中,而不是切换标签页。如果你只用一个模型,请跳过它,因为比较功能会一直闲置。
+- **选择 NextChat,如果：** 你想要很快的自托管设置——一次 Vercel 点击加一个 API 密钥——且不需要插件市场。如果是你无法持续保护和更新的公开部署,请跳过它:其最新标签版本发布于 2025 年 7 月 29 日,NVD 也列出了多个缺陷（见“安全公告”）。
+- **选择 Page Assist,如果：** 你想要一个常驻浏览器侧边栏、能读取当前浏览页面的本地模型聊天,且完全不需要桌面安装。如果你想要独立应用,或需要多人共用的服务器,请跳过它,因为它只存在于一个浏览器内。
+- **选择 Chatbox,如果：** 你想要一款在手机、笔记本电脑和台式机上表现一致的应用,并希望可以选择为托管方案付费,而不是自行管理 API 密钥。如果团队需要自托管服务器,请跳过它,因为 Chatbox 是客户端应用。
+- 是的,自托管免费。LobeChat 可以在 LobeHub Community License 下免费自行运行,包括不修改源代码的商业使用。根据 LICENSE 文件,开发和分发衍生作品需要 LobeHub 的商业许可证。LobeHub 也为不想自托管的用户销售托管的 LobeHub Cloud 方案;在最近一次更新时,其价格页面列出了免费方案,以及每月 20 美元、100 美元和 200 美元的 Plus、Pro 和 Max 方案（按年付费约便宜 10%）。
+- 不需要。Big-AGI 采用 MIT 许可证,使用自己的 API 密钥自托管即可免费使用。Big-AGI Pro（付费方案,最近一次更新时标价为每月 10.99 美元或每年 108 美元,最新价格见 big-agi.com）是托管版本的可选方案,提供云备份和多设备同步,不是使用应用的必要条件。
+- 免费的 Chatbox 应用是采用 GPLv3 的开源客户端——你免费带来自己的 API 密钥（OpenAI、Anthropic、Ollama 等）。Chatbox AI 是构建在其之上的公司托管服务,通过付费的 Lite、Pro 和 Pro+ 方案销售 API 访问权限和额外功能（网页搜索、文档聊天）,而不是要求你自带密钥。最近一次更新时该价格页面显示的月付和年付价格,见上文 Chatbox 一节。
+- LobeChat 和 LobeHub 是同一个东西吗？
+- 是的。LobeChat 是该项目此前的名称。原先位于 github.com/lobehub/lobe-chat 的仓库现在会重定向到 github.com/lobehub/lobehub,README 的标题是 LobeHub。由于仍有很多人用这个名字搜索,本指南在标题中保留了 LobeChat 这个名称。
+- 本指南中哪些应用可以替代 NextChat 或 LobeChat？
+- 这取决于你想改变什么。如果觉得 NextChat 太简单,LobeChat（LobeHub）有智能体构建器和市场,Big-AGI 可以并排比较模型。如果觉得 LobeChat 自托管太重,据 README,NextChat 的体量更小。如果你更喜欢安装型应用而不是自行部署,Chatbox 提供原生应用,Page Assist 则在浏览器内运行。Open WebUI 和 Jan 等其他选项见我们的最佳本地 LLM 前端指南。
+- Lobe Chat 对比 NextChat：应该选择哪款 AI 聊天应用？
+- 如果你想要智能体、市场和面向团队的登录方式,并且能运行带数据库和存储的较重自托管套件,请选择 LobeChat（也写作 Lobe Chat,现以 LobeHub 之名开发）。如果想要更轻的一键 Vercel 部署,请选择 NextChat,但应先查看 NVD 列出的漏洞:其最新标签版本发布于 2025 年 7 月 29 日。
+- 启动 Ollama,然后在应用中把它的地址（默认是 http://localhost:11434）添加为 Ollama 或 OpenAI 兼容的提供方。据 Ollama 的常见问题,Ollama 默认绑定到 127.0.0.1,并允许来自 127.0.0.1 和 0.0.0.0 的浏览器请求。要允许其他网页来源,例如运行在其他地址上的自托管 Web 应用或浏览器扩展,需要设置环境变量 OLLAMA_ORIGINS,LobeHub 和 Page Assist 的文档都介绍了这一步。通过 OLLAMA_HOST 把 Ollama 暴露到网络后,其他设备就能访问它,因此只应在防火墙、VPN 或带身份
+- 有三款有。GitHub 上有 LobeChat（LobeHub）和 Big-AGI 的公告,NVD 列出了 NextChat 至 v2.16.1 的 CVE。“安全公告”一节列出了各项公告、受影响的版本和已修复的版本。最近一次更新时,GitHub 上没有 Page Assist 或 Chatbox 已公布的公告,但这并不能证明它们没有漏洞。
+- [LobeHub Contributors. (2026). "LobeHub GitHub Repository（原 LobeChat）."](https://github.com/lobehub/lobehub) -- 源代码、许可证文本、部署文档和安全公告。
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- 默认绑定地址、OLLAMA_HOST 和 OLLAMA_ORIGINS。
+- [Page Assist. (2026). "Page Assist 文档."](https://docs.pageassist.xyz) -- 提供方、知识库、互联网搜索和 MCP。
+- LobeChat（LobeHub）对比 Big-AGI 对比 NextChat 对比 Page Assist 对比 Chatbox：2026年对比
+- 对比 LobeChat（LobeHub）、Big-AGI、NextChat、Page Assist 和 Chatbox：许可证、平台、价格、安全公告，以及 NextChat 的替代方案。
+- 可自托管的聊天 UI,带智能体构建器以及面向智能体、MCP 服务器和技能的市场。GitHub 星标 
+- 是的,自托管免费。LobeChat 可以在 LobeHub Community License 下免费自行运行,包括不修改源代码的商业使用。根据 LICENSE 文件,开发和分发衍生作品需要 LobeHub 的商业许可证。LobeHub 也为不想自托管的用户销售托管的 LobeHub Cloud 方案;在最近一次更新时,其价格页面列出了免费方案,以及每月 20 美元、100 美元和 200 美元的 Plus、Pro 和 Max 方案（按年付费约便宜 10%）。
+- 不需要。Big-AGI 采用 MIT 许可证,使用自己的 API 密钥自托管即可免费使用。Big-AGI Pro（付费方案,最近一次更新时标价为每月 10.99 美元或每年 108 美元,最新价格见 big-agi.com）是托管版本的可选方案,提供云备份和多设备同步,不是使用应用的必要条件。
+- 可以。NextChat 的 GitHub README 中有一键 Vercel 部署按钮——添加 API 密钥作为环境变量,根据 README,应用会在不到 1 分钟内于 Vercel URL 上线,无需维护 Docker 容器或服务器。
+- 可以,如果连接到本地 Ollama 服务器或 Chrome 的内置设备端模型。根据 README,Page Assist 不收集个人数据,仅在使用可关闭的分享功能时才会联系由 Page Assist 运营的服务器。聊天请求会发送到你配置的后端,你启用的其他功能也可能使用网络。
+- 免费的 Chatbox 应用是采用 GPLv3 的开源客户端——你免费带来自己的 API 密钥（OpenAI、Anthropic、Ollama 等）。Chatbox AI 是构建在其之上的公司托管服务,通过付费的 Lite、Pro 和 Pro+ 方案销售 API 访问权限和额外功能（网页搜索、文档聊天）,而不是要求你自带密钥。最近一次更新时该价格页面显示的月付和年付价格,见上文 Chatbox 一节。
+- 由于全部支持 OpenAI 兼容的本地端点,这五款应用都可以指向本地模型服务器（Ollama、LM Studio）,使推理保留在你的设备上。但这并不意味着所有功能都能离线:LobeChat 和 Big-AGI 以你自行托管的服务器形式运行,搜索、插件或同步功能可能会使用网络。Page Assist 和 NextChat 默认将对话历史存储在本地;LobeChat、Big-AGI 和 Chatbox 则取决于你如何部署它们。
+- 据我们所知不是。LobeChat 由 LobeHub 打造,Big-AGI 由独立开源维护者（Enrico Ros）打造,NextChat 由 GitHub 组织 ChatGPTNextWeb 打造,Page Assist 由独立开发者打造,Chatbox 由自己的团队打造。我们未发现这五个项目之间存在关联。
+- 。星标数反映的是知名度和历史,不一定代表当前的功能深度或维护活跃度。
+- LobeChat 和 LobeHub 是同一个东西吗？
+- 是的。LobeChat 是该项目此前的名称。原先位于 github.com/lobehub/lobe-chat 的仓库现在会重定向到 github.com/lobehub/lobehub,README 的标题是 LobeHub。由于仍有很多人用这个名字搜索,本指南在标题中保留了 LobeChat 这个名称。
+- 本指南中哪些应用可以替代 NextChat 或 LobeChat？
+- 这取决于你想改变什么。如果觉得 NextChat 太简单,LobeChat（LobeHub）有智能体构建器和市场,Big-AGI 可以并排比较模型。如果觉得 LobeChat 自托管太重,据 README,NextChat 的体量更小。如果你更喜欢安装型应用而不是自行部署,Chatbox 提供原生应用,Page Assist 则在浏览器内运行。Open WebUI 和 Jan 等其他选项见我们的最佳本地 LLM 前端指南。
+- Lobe Chat 对比 NextChat：应该选择哪款 AI 聊天应用？
+- 如果你想要智能体、市场和面向团队的登录方式,并且能运行带数据库和存储的较重自托管套件,请选择 LobeChat（也写作 Lobe Chat,现以 LobeHub 之名开发）。如果想要更轻的一键 Vercel 部署,请选择 NextChat,但应先查看 NVD 列出的漏洞:其最新标签版本发布于 2025 年 7 月 29 日。
+- 启动 Ollama,然后在应用中把它的地址（默认是 http://localhost:11434）添加为 Ollama 或 OpenAI 兼容的提供方。据 Ollama 的常见问题,Ollama 默认绑定到 127.0.0.1,并允许来自 127.0.0.1 和 0.0.0.0 的浏览器请求。要允许其他网页来源,例如运行在其他地址上的自托管 Web 应用或浏览器扩展,需要设置环境变量 OLLAMA_ORIGINS,LobeHub 和 Page Assist 的文档都介绍了这一步。通过 OLLAMA_HOST 把 Ollama 暴露到网络后,其他设备就能访问它,因此只应在防火墙、VPN 或带身份
+- 有三款有。GitHub 上有 LobeChat（LobeHub）和 Big-AGI 的公告,NVD 列出了 NextChat 至 v2.16.1 的 CVE。“安全公告”一节列出了各项公告、受影响的版本和已修复的版本。最近一次更新时,GitHub 上没有 Page Assist 或 Chatbox 已公布的公告,但这并不能证明它们没有漏洞。
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: comparativa 2026
+- LobeChat/LobeHub vs Big-AGI vs NextChat vs Chatbox (2026)
+- LobeChat (ahora desarrollado como LobeHub), Big-AGI, NextChat, Page Assist y Chatbox son cinco interfaces de chat para hablar con modelos de IA -- algunas solo en la nube, la mayoría también capaces de conectarse a un servidor de modelos local como Ollama o LM Studio. Resuelven un problema distinto 
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist y Chatbox comparados: licencia, plataformas, precios, avisos de seguridad y alternativas a NextChat.
+- **Cada app sirve para una tarea distinta: LobeChat (ahora LobeHub) para agentes y un mercado, Big-AGI para comparar modelos, NextChat para despliegues en Vercel de un clic, Page Assist para una barra lateral con modelos locales y Chatbox para apps nativas de escritorio y móvil.**
+- LobeChat (LobeHub): interfaz pulida, mercado de agentes
+- Avisos de seguridad: lo que ha publicado cada proyecto
+- LobeChat (LobeHub) ofrece una interfaz pulida y un mercado de agentes, Big-AGI compara varios modelos en paralelo, NextChat está pensado para un auto-alojamiento ligero de un clic, Page Assist convierte el navegador en una barra lateral para modelos locales, y Chatbox ofrece apps nativas para Window
+-  estrellas en GitHub): una interfaz con muchas funciones, ahora desarrollada como LobeHub, con creador de agentes y un mercado de agentes, servidores MCP y skills, pero su licencia es la LobeHub Community License, no MIT puro -- el uso comercial está permitido sin modificar el código fuente; desarro
+- **Seguridad:** hay avisos publicados para LobeChat (LobeHub), Big-AGI y NextChat (hasta v2.16.1); en la última actualización GitHub no mostraba ninguno para Page Assist ni Chatbox. Consulta los avisos de seguridad más abajo y usa una versión más reciente que las versiones corregidas que se indican a
+- [LobeChat (LobeHub)](https://lobehub.com)
+- Web, escritorio, móvil, auto-alojado (Docker/Vercel)
+- LobeChat (LobeHub): interfaz pulida con mercado de agentes
+- **LobeChat, ahora desarrollado como LobeHub, es una interfaz de chat auto-alojable con 
+-  estrellas en GitHub, un creador de agentes y un mercado de agentes, servidores MCP y skills.** El repositorio y el README se llaman ahora LobeHub ([lobehub/lobehub en GitHub](https://github.com/lobehub/lobehub)); esta guía mantiene el nombre LobeChat en los títulos porque mucha gente sigue buscándo
+- - **Mercado**: explora agentes, servidores MCP y skills en lobehub.com, añádelos a tu espacio de trabajo y publica los tuyos (según el README).
+- - **Base de conocimiento y búsqueda web**: la guía de auto-alojamiento tiene páginas de configuración para ambas, y la pila de Docker Compose incluye el servicio de búsqueda SearXNG.
+- - **Inicio de sesión para equipos**: la guía de auto-alojamiento enumera varios proveedores de autenticación, entre ellos OIDC genérico, Keycloak y Okta.
+- **El auto-alojamiento ya no es una instalación de una sola línea.** El README actual de [LobeHub](https://github.com/lobehub/lobehub) recomienda Docker Compose, que arranca LobeHub junto con PostgreSQL, Redis, almacenamiento de archivos RustFS, búsqueda SearXNG y una pasarela de agentes, y enumera b
+- **LobeHub Cloud** es la versión alojada de la empresa para quienes no quieren auto-alojar. En la última actualización (ver la fecha de última actualización), su [página de precios](https://lobehub.com/pricing) enumeraba un plan gratuito con créditos de prueba únicos (con una tarifa de ejecución de 0
+- **Última actualización upstream:** 22 de diciembre de 2026 ([lobehub/lobehub en GitHub](https://github.com/lobehub/lobehub)); la última versión publicada en ese momento era la v2.3.11 del 20 de diciembre de 2026.
+- # LobeChat ahora se desarrolla en el repositorio lobehub/lobehub (imagen de Docker: lobehub/lobehub).\n# Su README recomienda Docker Compose (script de configuración y luego docker compose up -d), no un docker run de una línea con solo una clave API.\n# Guía oficial: https://lobehub.com/docs/self-ho
+- - **20+ proveedores, cientos de modelos**: el README enumera más de 20 proveedores y la página de inicio de big-agi.com anuncia más de 800 modelos. Soporta OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek y cualquier endpoint compatible con OpenAI (incluyendo Ollama o LM Studio local).
+- Big-AGI es gratis de auto-alojar (Docker o Vercel) usando tus propias claves API, sin cargos de uso por parte de Big-AGI. **Big-AGI Pro** es un plan opcional de la versión alojada en [big-agi.com](https://big-agi.com), indicado a 10,99 $/mes o 108 $/año (unos 9 $/mes) en la última actualización (ver
+- **Última actualización upstream:** 22 de diciembre de 2026 ([enricoros/big-AGI en GitHub](https://github.com/enricoros/big-AGI)); la última versión publicada en ese momento era la v2.1.4 del 14 de diciembre de 2026, que según su [registro de cambios](https://big-agi.com/changes) incluye correcciones
+-  estrellas en GitHub -- construida en torno a una carga inicial pequeña (unos 100 KB según el README) y un botón de despliegue en Vercel de un clic.** Según su README, soporta Claude, DeepSeek, GPT y Gemini, con una URL base de API configurable. El README no describe cómo configurar Ollama ni LM Stu
+- - **Búsqueda, base de conocimiento y MCP**: la [documentación de Page Assist](https://docs.pageassist.xyz) describe la búsqueda web con varios motores, una base de conocimiento para archivos PDF, DOCX, TXT, CSV y Markdown (que necesita un modelo de embeddings que ejecutes tú) y soporte de servidores
+- **Última actualización upstream:** 20 de diciembre de 2026 ([n4ze3m/page-assist en GitHub](https://github.com/n4ze3m/page-assist)); la última versión publicada en ese momento era la v1.5.97 del 20 de diciembre de 2026.
+- - **Soporte de modelos locales**: conéctate a Ollama o a cualquier servidor local compatible con OpenAI de la misma forma que a un proveedor en la nube. Según las notas de la v1.25.0 (10 de diciembre de 2026), la app de escritorio también añadió una página de ajustes «Local Models» que detecta los m
+- - **Base de conocimiento y entrada de voz**: las mismas notas de la v1.25.0 mencionan un modelo de embeddings en el dispositivo para las bases de conocimiento y la entrada de voz.
+- Chatbox también es un producto comercial: **Chatbox AI**, el servicio alojado de la empresa, vende acceso a API y funciones extra sobre la app gratuita. Planes indicados en la [página de precios de Chatbox](https://chatboxai.app/en/pricing) en la última actualización (ver la fecha de última actualiz
+- **Última actualización upstream:** 18 de diciembre de 2026 ([chatboxai/chatbox en GitHub](https://github.com/chatboxai/chatbox)); la última versión publicada en ese momento era la v1.25.1 del 18 de diciembre de 2026.
+- Avisos de seguridad: lo que ha publicado cada proyecto
+- Los avisos de seguridad muestran cómo gestiona un proyecto los fallos notificados; no son una clasificación de calidad, y una app sin avisos publicados no está demostrada libre de fallos. Las entradas siguientes proceden de la página de seguridad de GitHub de cada proyecto y de la Base de Datos Naci
+- - **LobeChat (LobeHub):** la [página de seguridad de GitHub](https://github.com/lobehub/lobehub/security/advisories) enumera varios avisos publicados. Los dos más recientes en la última actualización: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97) (
+- - **Big-AGI:** GitHub enumera cuatro avisos publicados el 15 de diciembre de 2026 para versiones hasta la 2.1.3, todos corregidos en 2.1.4: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (los bloques HTML podían ejecutar scripts; gravedad alta), [
+- - **NextChat:** la NVD enumera varios CVE para versiones hasta la v2.16.1, la última versión etiquetada, entre ellos [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (v2.15.8 a v2.16.1: una comprobación de URL del proxy que puede permitir a un atacante obtener la clave API de OpenAI
+- - **Page Assist y Chatbox:** en la última actualización, la página de seguridad de GitHub de ninguno de los dos proyectos mostraba un aviso publicado. Eso describe lo que está publicado, no es una auditoría de seguridad.
+- Usa una versión más reciente que las versiones corregidas indicadas arriba, mantén una copia auto-alojada detrás de un inicio de sesión o una VPN y da a cada app una clave API con límite de gasto.
+- Elige la app según lo que realmente necesites -- un mercado de agentes, comparación multi-modelo, el despliegue más rápido, comodidad en el navegador, o apps nativas multiplataforma con un plan de pago que puedas dar a un familiar sin conocimientos técnicos.
+- **Elige LobeChat si:** quieres una interfaz pulida y rica en funciones y no te importa auto-alojar o pagar LobeHub Cloud. Revisa la licencia antes de construir un producto revendible sobre ella. Descártala si quieres una instalación de un solo comando: auto-alojarla significa ejecutar Docker Compose
+- **Elige Big-AGI si:** comparas regularmente respuestas de varios modelos con el mismo prompt y quieres eso integrado en la interfaz en lugar de cambiar de pestaña. Descártala si solo usas un modelo, porque la función de comparación quedaría sin usar.
+- **Elige NextChat si:** quieres una configuración auto-alojada muy rápida -- un clic en Vercel y una clave API -- y no necesitas un mercado de plugins. Descártala para un despliegue público que no puedas mantener protegido y actualizado: su última versión etiquetada es del 29 de julio de 2025 y la NV
+- **Elige Page Assist si:** quieres un chat con modelo local que viva en la barra lateral de tu navegador y pueda leer la página que estás viendo, sin instalación de escritorio. Descártala si quieres una app independiente o un servidor que compartan varias personas, porque vive dentro de un solo naveg
+- **Elige Chatbox si:** quieres una app que funcione igual en tu teléfono, portátil y escritorio, con la opción de pagar un plan alojado en vez de gestionar tus propias claves API. Descártala si necesitas un servidor auto-alojado para un equipo, porque Chatbox es una app cliente.
+- ¿Es gratis usar LobeChat (LobeHub)?
+- Sí, para auto-alojamiento. LobeChat es gratis de ejecutar tú mismo bajo la LobeHub Community License, incluyendo el uso comercial sin modificar el código fuente. Según el archivo LICENSE, desarrollar y distribuir una obra derivada requiere una licencia comercial de LobeHub. LobeHub también vende pla
+- No. Big-AGI tiene licencia MIT y es gratis de auto-alojar con tus propias claves API. Big-AGI Pro (de pago; indicado a 10,99 $/mes o 108 $/año en la última actualización; precios actuales en big-agi.com) es un plan opcional de la versión alojada, con copia de seguridad en la nube y sincronización en
+- La app gratuita de Chatbox es el cliente de código abierto bajo GPLv3 -- traes tus propias claves API (OpenAI, Anthropic, Ollama, etc.) sin costo. Chatbox AI es el servicio alojado de la empresa construido sobre ella, que vende acceso a API y funciones extra (búsqueda web, chat con documentos) media
+- ¿LobeChat y LobeHub son lo mismo?
+- Sí. LobeChat es el nombre anterior del proyecto. El repositorio que antes estaba en github.com/lobehub/lobe-chat ahora redirige a github.com/lobehub/lobehub, y el título del README es LobeHub. Esta guía mantiene el nombre LobeChat en los títulos porque mucha gente sigue buscándolo así.
+- ¿Qué apps de esta guía son alternativas a NextChat o LobeChat?
+- Depende de lo que quieras cambiar. Si NextChat te parece demasiado simple, LobeChat (LobeHub) tiene un creador de agentes y un mercado, y Big-AGI compara modelos en paralelo. Si LobeChat te parece demasiado pesado para auto-alojar, según su README NextChat tiene una huella menor. Si prefieres una ap
+- Lobe Chat vs NextChat: ¿qué app de chat con IA debería elegir?
+- Elige LobeChat (también escrito Lobe Chat, ahora desarrollado como LobeHub) si quieres agentes, un mercado e inicio de sesión para equipos y puedes mantener una pila auto-alojada más pesada con base de datos y almacenamiento. Elige NextChat para un despliegue en Vercel de un clic más ligero, pero re
+- ¿Cómo conecto estas apps a un servidor Ollama local?
+- Inicia Ollama y añade su dirección (por defecto http://localhost:11434) como proveedor Ollama o compatible con OpenAI en la app. Según las preguntas frecuentes de Ollama, por defecto se enlaza a 127.0.0.1 y permite solicitudes de navegador desde 127.0.0.1 y 0.0.0.0. Para permitir otros orígenes web,
+- ¿Tienen estas apps avisos de seguridad publicados?
+- Sí, tres de ellas. GitHub tiene avisos de LobeChat (LobeHub) y Big-AGI, y la NVD enumera CVE de NextChat hasta la v2.16.1. La sección de avisos de seguridad enumera cada aviso, las versiones afectadas y las versiones corregidas. En la última actualización GitHub no tenía avisos publicados para Page 
+- [Colaboradores de LobeHub. (2026). "LobeHub GitHub Repository (antes LobeChat)."](https://github.com/lobehub/lobehub) -- Código fuente, texto de la licencia, documentación de despliegue y avisos de seguridad.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- Dirección de enlace por defecto, OLLAMA_HOST y OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Documentación de Page Assist."](https://docs.pageassist.xyz) -- Proveedores, base de conocimiento, búsqueda en internet y MCP.
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: comparativa 2026
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist y Chatbox comparados: licencia, plataformas, precios, avisos de seguridad y alternativas a NextChat.
+- Interfaz de chat auto-alojable con creador de agentes y un mercado de agentes, servidores MCP y skills. 
+- ¿Es gratis usar LobeChat (LobeHub)?
+- Sí, para auto-alojamiento. LobeChat es gratis de ejecutar tú mismo bajo la LobeHub Community License, incluyendo el uso comercial sin modificar el código fuente. Según el archivo LICENSE, desarrollar y distribuir una obra derivada requiere una licencia comercial de LobeHub. LobeHub también vende pla
+- No. Big-AGI tiene licencia MIT y es gratis de auto-alojar con tus propias claves API. Big-AGI Pro (de pago; indicado a 10,99 $/mes o 108 $/año en la última actualización; precios actuales en big-agi.com) es un plan opcional de la versión alojada, con copia de seguridad en la nube y sincronización en
+- Sí. NextChat tiene un botón de despliegue en Vercel de un clic en su README de GitHub -- añade una clave API como variable de entorno y la app está en vivo en una URL de Vercel en menos de 1 minuto (según el README), sin contenedor Docker ni servidor que mantener.
+- Sí, si lo conectas a un servidor Ollama local o al modelo integrado en el dispositivo de Chrome. Según el README, Page Assist no recopila datos personales y solo contacta con un servidor operado por Page Assist si usas la función de compartir, que se puede desactivar en los ajustes. Las solicitudes 
+- La app gratuita de Chatbox es el cliente de código abierto bajo GPLv3 -- traes tus propias claves API (OpenAI, Anthropic, Ollama, etc.) sin costo. Chatbox AI es el servicio alojado de la empresa construido sobre ella, que vende acceso a API y funciones extra (búsqueda web, chat con documentos) media
+- Las cinco se pueden apuntar a un servidor de modelo local (Ollama, LM Studio) para que la inferencia se quede en tu máquina, ya que todas soportan endpoints locales compatibles con OpenAI. Eso no hace que cada función sea offline: LobeChat y Big-AGI se ejecutan como servidores que alojas tú, y la bú
+- ¿Alguna de estas apps es de la misma empresa?
+- No que hayamos encontrado. LobeChat está construida por LobeHub, Big-AGI por un mantenedor de código abierto independiente (Enrico Ros), NextChat por la organización de GitHub ChatGPTNextWeb, Page Assist por un desarrollador independiente, y Chatbox por su propio equipo. No encontramos ningún víncul
+-  estrellas, seguida de LobeChat con 
+- . El número de estrellas refleja popularidad e historia, no necesariamente la profundidad de funciones actual ni la actividad de mantenimiento.
+- ¿LobeChat y LobeHub son lo mismo?
+- Sí. LobeChat es el nombre anterior del proyecto. El repositorio que antes estaba en github.com/lobehub/lobe-chat ahora redirige a github.com/lobehub/lobehub, y el título del README es LobeHub. Esta guía mantiene el nombre LobeChat en los títulos porque mucha gente sigue buscándolo así.
+- ¿Qué apps de esta guía son alternativas a NextChat o LobeChat?
+- Depende de lo que quieras cambiar. Si NextChat te parece demasiado simple, LobeChat (LobeHub) tiene un creador de agentes y un mercado, y Big-AGI compara modelos en paralelo. Si LobeChat te parece demasiado pesado para auto-alojar, según su README NextChat tiene una huella menor. Si prefieres una ap
+- Lobe Chat vs NextChat: ¿qué app de chat con IA debería elegir?
+- Elige LobeChat (también escrito Lobe Chat, ahora desarrollado como LobeHub) si quieres agentes, un mercado e inicio de sesión para equipos y puedes mantener una pila auto-alojada más pesada con base de datos y almacenamiento. Elige NextChat para un despliegue en Vercel de un clic más ligero, pero re
+- ¿Cómo conecto estas apps a un servidor Ollama local?
+- Inicia Ollama y añade su dirección (por defecto http://localhost:11434) como proveedor Ollama o compatible con OpenAI en la app. Según las preguntas frecuentes de Ollama, por defecto se enlaza a 127.0.0.1 y permite solicitudes de navegador desde 127.0.0.1 y 0.0.0.0. Para permitir otros orígenes web,
+- ¿Tienen estas apps avisos de seguridad publicados?
+- Sí, tres de ellas. GitHub tiene avisos de LobeChat (LobeHub) y Big-AGI, y la NVD enumera CVE de NextChat hasta la v2.16.1. La sección de avisos de seguridad enumera cada aviso, las versiones afectadas y las versiones corregidas. En la última actualización GitHub no tenía avisos publicados para Page 
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: comparativo 2026
+- LobeChat/LobeHub vs Big-AGI vs NextChat vs Chatbox (2026)
+- LobeChat (agora desenvolvido como LobeHub), Big-AGI, NextChat, Page Assist e Chatbox são cinco interfaces de chat para conversar com modelos de IA -- algumas só na nuvem, a maioria também capaz de se conectar a um servidor de modelo local como Ollama ou LM Studio. Elas resolvem um problema diferente
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist e Chatbox comparados: licença, plataformas, preços, avisos de segurança e alternativas ao NextChat.
+- **Cada app serve a um uso diferente: LobeChat (agora LobeHub) para agentes e um marketplace, Big-AGI para comparar modelos, NextChat para deploys no Vercel em um clique, Page Assist para uma barra lateral com modelos locais e Chatbox para apps nativos de desktop e celular.**
+- LobeChat (LobeHub): interface polida, marketplace de agentes
+- Avisos de segurança: o que cada projeto publicou
+- LobeChat (LobeHub) oferece uma interface polida e um marketplace de agentes, Big-AGI compara vários modelos lado a lado, NextChat é feito para auto-hospedagem leve em um clique, Page Assist transforma o navegador em uma barra lateral para modelos locais, e Chatbox oferece apps nativos para Windows, 
+-  estrelas no GitHub): uma interface rica em recursos, agora desenvolvida como LobeHub, com criador de agentes e um marketplace de agentes, servidores MCP e skills, mas a licença é a LobeHub Community License, não MIT puro -- o uso comercial é permitido sem modificar o código-fonte; desenvolver e dis
+- **Segurança:** há avisos publicados para o LobeChat (LobeHub), o Big-AGI e o NextChat (até a v2.16.1); na última atualização o GitHub não listava nenhum para o Page Assist nem para o Chatbox. Veja os avisos de segurança abaixo e use uma versão mais recente que as versões corrigidas indicadas ali.
+- [LobeChat (LobeHub)](https://lobehub.com)
+- Web, desktop, mobile, auto-hospedado (Docker/Vercel)
+- LobeChat (LobeHub): interface polida com marketplace de agentes
+- **O LobeChat, agora desenvolvido como LobeHub, é uma interface de chat auto-hospedável com 
+-  estrelas no GitHub, um criador de agentes e um marketplace de agentes, servidores MCP e skills.** O repositório e o README agora se chamam LobeHub ([lobehub/lobehub no GitHub](https://github.com/lobehub/lobehub)); este guia mantém o nome LobeChat nos títulos porque muita gente ainda o procura assim
+- - **Marketplace**: navegue por agentes, servidores MCP e skills em lobehub.com, adicione-os ao seu workspace e publique os seus (segundo o README).
+- - **Base de conhecimento e busca na web**: o guia de auto-hospedagem tem páginas de configuração para ambas, e a pilha do Docker Compose inclui o serviço de busca SearXNG.
+- - **Login para equipes**: o guia de auto-hospedagem lista vários provedores de autenticação, entre eles OIDC genérico, Keycloak e Okta.
+- **A auto-hospedagem não é mais uma instalação de uma linha.** O README atual do [LobeHub](https://github.com/lobehub/lobehub) recomenda o Docker Compose, que inicia o LobeHub junto com PostgreSQL, Redis, armazenamento de arquivos RustFS, busca SearXNG e um gateway de agentes, e lista botões de deplo
+- **LobeHub Cloud** é a versão hospedada da empresa para quem não quer auto-hospedar. Na última atualização (veja a data de última atualização), a [página de preços](https://lobehub.com/pricing) listava um plano gratuito com créditos de teste únicos (com uma taxa de execução de US$ 0,01 por tarefa de 
+- **Última atualização upstream:** 22 de dezembro de 2026 ([lobehub/lobehub no GitHub](https://github.com/lobehub/lobehub)); a versão mais recente na época era a v2.3.11, de 20 de dezembro de 2026.
+- # O LobeChat agora é desenvolvido no repositório lobehub/lobehub (imagem Docker: lobehub/lobehub).\n# O README recomenda Docker Compose (script de configuração e depois docker compose up -d), não um docker run de uma linha com apenas uma chave de API.\n# Guia oficial: https://lobehub.com/docs/self-h
+- - **20+ provedores, centenas de modelos**: o README lista mais de 20 provedores e a página inicial do big-agi.com anuncia mais de 800 modelos. Suporta OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek e qualquer endpoint compatível com OpenAI (incluindo Ollama ou LM Studio local).
+- Big-AGI é gratuito para auto-hospedar (Docker ou Vercel) usando suas próprias chaves de API, sem cobranças de uso do próprio Big-AGI. **Big-AGI Pro** é um plano opcional da versão hospedada em [big-agi.com](https://big-agi.com), listado a US$ 10,99/mês ou US$ 108/ano (cerca de US$ 9/mês) na última a
+- **Última atualização upstream:** 22 de dezembro de 2026 ([enricoros/big-AGI no GitHub](https://github.com/enricoros/big-AGI)); a versão mais recente na época era a v2.1.4, de 14 de dezembro de 2026, que segundo o [registro de alterações](https://big-agi.com/changes) inclui correções de segurança par
+-  estrelas no GitHub -- construída em torno de um carregamento inicial pequeno (cerca de 100 KB segundo o README) e um botão de deploy em um clique no Vercel.** Segundo o README, suporta Claude, DeepSeek, GPT e Gemini, com uma URL base de API configurável. O README não descreve como configurar o Olla
+- - **Busca, base de conhecimento e MCP**: a [documentação do Page Assist](https://docs.pageassist.xyz) descreve busca na web com vários mecanismos, uma base de conhecimento para arquivos PDF, DOCX, TXT, CSV e Markdown (que exige um modelo de embeddings que você mesmo executa) e suporte a servidores M
+- **Última atualização upstream:** 20 de dezembro de 2026 ([n4ze3m/page-assist no GitHub](https://github.com/n4ze3m/page-assist)); a versão mais recente na época era a v1.5.97, de 20 de dezembro de 2026.
+- - **Suporte a modelos locais**: conecte-se ao Ollama ou a qualquer servidor local compatível com OpenAI da mesma forma que a um provedor na nuvem. Segundo as notas da v1.25.0 (10 de dezembro de 2026), o app de desktop também ganhou uma página de configurações «Local Models» que detecta modelos do Ol
+- - **Base de conhecimento e entrada de voz**: as mesmas notas da v1.25.0 mencionam um modelo de embeddings no dispositivo para bases de conhecimento e entrada de voz.
+- Chatbox também é um produto comercial: o **Chatbox AI**, serviço hospedado da empresa, vende acesso a API e recursos extras além do app gratuito. Planos listados na [página de preços do Chatbox](https://chatboxai.app/en/pricing) na última atualização (veja a data de última atualização), cobrança men
+- **Última atualização upstream:** 18 de dezembro de 2026 ([chatboxai/chatbox no GitHub](https://github.com/chatboxai/chatbox)); a versão mais recente na época era a v1.25.1, de 18 de dezembro de 2026.
+- Avisos de segurança: o que cada projeto publicou
+- Os avisos de segurança mostram como um projeto lida com falhas relatadas; não são um ranking de qualidade, e um app sem aviso publicado não está comprovadamente livre de falhas. As entradas abaixo vêm da página de segurança do GitHub de cada projeto e do Banco de Dados Nacional de Vulnerabilidades d
+- - **LobeChat (LobeHub):** a [página de segurança do GitHub](https://github.com/lobehub/lobehub/security/advisories) lista vários avisos publicados. Os dois mais recentes na última atualização: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97) (17 de ou
+- - **Big-AGI:** o GitHub lista quatro avisos publicados em 15 de dezembro de 2026 para versões até a 2.1.3, todos corrigidos na 2.1.4: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (blocos HTML podiam executar scripts; gravidade alta), [GHSA-8w5p-
+- - **NextChat:** a NVD lista vários CVEs para versões até a v2.16.1, a versão etiquetada mais recente, entre eles [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (v2.15.8 a v2.16.1: uma verificação de URL do proxy que pode permitir a um atacante obter a chave de API da OpenAI do ser
+- - **Page Assist e Chatbox:** na última atualização, a página de segurança do GitHub de nenhum dos dois projetos listava um aviso publicado. Isso descreve o que está publicado, não é uma auditoria de segurança.
+- Use uma versão mais recente que as versões corrigidas indicadas acima, mantenha uma cópia auto-hospedada atrás de um login ou de uma VPN e dê a cada app uma chave de API com limite de gastos.
+- Combine o app com sua real necessidade -- um marketplace de agentes, comparação multi-modelo, o deploy mais rápido, conveniência no navegador, ou apps nativos multiplataforma com um plano pago que você pode entregar a um familiar sem conhecimento técnico.
+- **Escolha o LobeChat se:** você quer uma interface polida e rica em recursos e está disposto a auto-hospedar ou pagar pelo LobeHub Cloud. Verifique a licença antes de construir um produto revendável sobre ele. Descarte-o se quiser uma instalação de um único comando: auto-hospedar significa executar 
+- **Escolha o Big-AGI se:** você compara regularmente respostas de vários modelos no mesmo prompt e quer isso embutido na interface em vez de trocar de aba. Descarte-o se você usa só um modelo, porque o recurso de comparação ficaria sem uso.
+- **Escolha o NextChat se:** você quer uma configuração auto-hospedada bem rápida -- um clique no Vercel e uma chave de API -- e não precisa de um marketplace de plugins. Descarte-o para um deploy público que você não consiga manter protegido e atualizado: a versão etiquetada mais recente é de 29 de j
+- **Escolha o Page Assist se:** você quer um chat com modelo local que viva na barra lateral do seu navegador e possa ler a página que você está vendo, sem instalação de desktop. Descarte-o se quiser um app independente ou um servidor compartilhado por várias pessoas, porque ele vive dentro de um únic
+- **Escolha o Chatbox se:** você quer um app que funcione da mesma forma no celular, notebook e desktop, com a opção de pagar por um plano hospedado em vez de gerenciar suas próprias chaves de API. Descarte-o se precisar de um servidor auto-hospedado para uma equipe, porque o Chatbox é um app cliente.
+- O LobeChat (LobeHub) é gratuito?
+- Sim, para auto-hospedagem. O LobeChat é gratuito para rodar por conta própria sob a LobeHub Community License, incluindo uso comercial sem modificar o código-fonte. Segundo o arquivo LICENSE, desenvolver e distribuir uma obra derivada exige uma licença comercial da LobeHub. A LobeHub também vende pl
+- Não. O Big-AGI tem licença MIT e é gratuito para auto-hospedar com suas próprias chaves de API. O Big-AGI Pro (pago; listado a US$ 10,99/mês ou US$ 108/ano na última atualização; preços atuais em big-agi.com) é um plano opcional da versão hospedada, com backup na nuvem e sincronização entre disposit
+- O app gratuito Chatbox é o cliente open source sob GPLv3 -- você traz suas próprias chaves de API (OpenAI, Anthropic, Ollama etc.) sem custo. O Chatbox AI é o serviço hospedado da empresa construído sobre ele, que vende acesso a API e recursos extras (busca na web, chat com documentos) por meio de p
+- LobeChat e LobeHub são a mesma coisa?
+- Sim. LobeChat é o nome anterior do projeto. O repositório que ficava em github.com/lobehub/lobe-chat agora redireciona para github.com/lobehub/lobehub, e o título do README é LobeHub. Este guia mantém o nome LobeChat nos títulos porque muita gente ainda o procura assim.
+- Quais apps deste guia são alternativas ao NextChat ou ao LobeChat?
+- Depende do que você quer mudar. Se o NextChat parece simples demais, o LobeChat (LobeHub) tem criador de agentes e marketplace, e o Big-AGI compara modelos lado a lado. Se o LobeChat parece pesado demais para auto-hospedar, segundo o README o NextChat tem uma pegada menor. Se você prefere um app ins
+- Lobe Chat vs NextChat: qual app de chat com IA devo escolher?
+- Escolha o LobeChat (também escrito Lobe Chat, agora desenvolvido como LobeHub) se quiser agentes, um marketplace e login para equipes e puder manter uma pilha auto-hospedada mais pesada, com banco de dados e armazenamento. Escolha o NextChat para um deploy no Vercel em um clique mais leve, mas verif
+- Como conecto esses apps a um servidor Ollama local?
+- Inicie o Ollama e adicione o endereço dele (por padrão http://localhost:11434) como provedor Ollama ou compatível com OpenAI no app. Segundo o FAQ do Ollama, ele se vincula por padrão a 127.0.0.1 e permite requisições de navegador de 127.0.0.1 e 0.0.0.0. Para permitir outras origens web, como um app
+- Esses apps têm avisos de segurança publicados?
+- Sim, três deles. O GitHub tem avisos do LobeChat (LobeHub) e do Big-AGI, e a NVD lista CVEs do NextChat até a v2.16.1. A seção de avisos de segurança lista cada aviso, as versões afetadas e as versões corrigidas. Na última atualização, o GitHub não tinha avisos publicados para o Page Assist nem para
+- [Colaboradores da LobeHub. (2026). "LobeHub GitHub Repository (antigo LobeChat)."](https://github.com/lobehub/lobehub) -- Código-fonte, texto da licença, documentação de deploy e avisos de segurança.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- Endereço de vínculo padrão, OLLAMA_HOST e OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Documentação do Page Assist."](https://docs.pageassist.xyz) -- Provedores, base de conhecimento, busca na internet e MCP.
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: comparativo 2026
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist e Chatbox comparados: licença, plataformas, preços, avisos de segurança e alternativas ao NextChat.
+- Interface de chat auto-hospedável com criador de agentes e um marketplace de agentes, servidores MCP e skills. 
+- O LobeChat (LobeHub) é gratuito?
+- Sim, para auto-hospedagem. O LobeChat é gratuito para rodar por conta própria sob a LobeHub Community License, incluindo uso comercial sem modificar o código-fonte. Segundo o arquivo LICENSE, desenvolver e distribuir uma obra derivada exige uma licença comercial da LobeHub. A LobeHub também vende pl
+- Não. O Big-AGI tem licença MIT e é gratuito para auto-hospedar com suas próprias chaves de API. O Big-AGI Pro (pago; listado a US$ 10,99/mês ou US$ 108/ano na última atualização; preços atuais em big-agi.com) é um plano opcional da versão hospedada, com backup na nuvem e sincronização entre disposit
+- Sim. O NextChat tem um botão de deploy em um clique no Vercel no README do GitHub -- adicione uma chave de API como variável de ambiente e o app fica no ar em uma URL do Vercel em menos de 1 minuto (segundo o README), sem contêiner Docker ou servidor para manter.
+- O Page Assist funciona sem conexão com a internet?
+- Sim, se conectado a um servidor Ollama local ou ao modelo integrado no dispositivo do Chrome. Segundo o README, o Page Assist não coleta dados pessoais e só contata um servidor operado por ele se você usar o recurso de compartilhamento, que pode ser desativado nas configurações. As solicitações de c
+- O app gratuito Chatbox é o cliente open source sob GPLv3 -- você traz suas próprias chaves de API (OpenAI, Anthropic, Ollama etc.) sem custo. O Chatbox AI é o serviço hospedado da empresa construído sobre ele, que vende acesso a API e recursos extras (busca na web, chat com documentos) por meio de p
+- Todos os cinco podem ser apontados para um servidor de modelo local (Ollama, LM Studio) para que a inferência fique na sua máquina, já que todos suportam endpoints locais compatíveis com OpenAI. Isso não torna cada recurso offline: LobeChat e Big-AGI rodam como servidores que você hospeda, e busca, 
+- Alguns desses apps são da mesma empresa?
+- Não que tenhamos encontrado. O LobeChat é feito pela LobeHub, o Big-AGI por um mantenedor open source independente (Enrico Ros), o NextChat pela organização do GitHub ChatGPTNextWeb, o Page Assist por um desenvolvedor independente, e o Chatbox pela sua própria equipe. Não encontramos nenhum vínculo 
+-  estrelas, seguido pelo LobeChat com 
+- . O número de estrelas reflete popularidade e histórico, não necessariamente a profundidade atual de recursos ou a atividade de manutenção.
+- LobeChat e LobeHub são a mesma coisa?
+- Sim. LobeChat é o nome anterior do projeto. O repositório que ficava em github.com/lobehub/lobe-chat agora redireciona para github.com/lobehub/lobehub, e o título do README é LobeHub. Este guia mantém o nome LobeChat nos títulos porque muita gente ainda o procura assim.
+- Quais apps deste guia são alternativas ao NextChat ou ao LobeChat?
+- Depende do que você quer mudar. Se o NextChat parece simples demais, o LobeChat (LobeHub) tem criador de agentes e marketplace, e o Big-AGI compara modelos lado a lado. Se o LobeChat parece pesado demais para auto-hospedar, segundo o README o NextChat tem uma pegada menor. Se você prefere um app ins
+- Lobe Chat vs NextChat: qual app de chat com IA devo escolher?
+- Escolha o LobeChat (também escrito Lobe Chat, agora desenvolvido como LobeHub) se quiser agentes, um marketplace e login para equipes e puder manter uma pilha auto-hospedada mais pesada, com banco de dados e armazenamento. Escolha o NextChat para um deploy no Vercel em um clique mais leve, mas verif
+- Como conecto esses apps a um servidor Ollama local?
+- Inicie o Ollama e adicione o endereço dele (por padrão http://localhost:11434) como provedor Ollama ou compatível com OpenAI no app. Segundo o FAQ do Ollama, ele se vincula por padrão a 127.0.0.1 e permite requisições de navegador de 127.0.0.1 e 0.0.0.0. Para permitir outras origens web, como um app
+- Esses apps têm avisos de segurança publicados?
+- Sim, três deles. O GitHub tem avisos do LobeChat (LobeHub) e do Big-AGI, e a NVD lista CVEs do NextChat até a v2.16.1. A seção de avisos de segurança lista cada aviso, as versões afetadas e as versões corrigidas. Na última atualização, o GitHub não tinha avisos publicados para o Page Assist nem para
+- LobeChat (LobeHub) مقابل Big-AGI مقابل NextChat مقابل Page Assist مقابل Chatbox: مقارنة 2026
+- LobeChat (LobeHub) وBig-AGI وNextChat وChatbox: مقارنة
+- LobeChat (الذي يُطوَّر الآن باسم LobeHub) وBig-AGI وNextChat وPage Assist وChatbox هي خمسة تطبيقات لواجهة الدردشة للتحدث مع نماذج الذكاء الاصطناعي -- بعضها يعمل في السحابة فقط، ومعظمها يمكنه أيضًا الاتصال بخادم نموذج محلي مثل Ollama أو LM Studio. تحل هذه التطبيقات مشكلة مختلفة عن بيئة تشغيل النموذج:
+- مقارنة LobeChat (LobeHub) وBig-AGI وNextChat وPage Assist وChatbox: الترخيص والمنصات والأسعار والنشرات الأمنية وبدائل NextChat.
+- **يناسب كل تطبيق مهمة مختلفة: LobeChat (الذي أصبح LobeHub) للوكلاء والسوق، وBig-AGI لمقارنة النماذج، وNextChat للنشر على Vercel بنقرة واحدة، وPage Assist لشريط جانبي في المتصفح للنماذج المحلية، وChatbox لتطبيقات أصلية لسطح المكتب والجوال.**
+- LobeChat (LobeHub): واجهة أنيقة وسوق وكلاء
+- النشرات الأمنية: ما نشره كل مشروع
+- يقدم LobeChat (LobeHub) واجهة أنيقة وسوقًا للوكلاء، ويقارن Big-AGI عدة نماذج جنبًا إلى جنب، ويستهدف NextChat الاستضافة الذاتية الخفيفة بنقرة واحدة، ويحوّل Page Assist المتصفح إلى شريط جانبي للنماذج المحلية، ويقدم Chatbox تطبيقات أصلية لأنظمة Windows وmacOS وLinux وiOS وAndroid بالإضافة إلى الويب مع 
+-  نجمة على GitHub): واجهة غنية بالميزات تُطوَّر الآن باسم LobeHub، مع مُنشئ وكلاء وسوق للوكلاء وخوادم MCP والمهارات، لكن ترخيصه هو LobeHub Community License وليس MIT الخالصة -- الاستخدام التجاري مسموح دون تعديل الكود المصدري؛ أما تطوير عمل مشتق وتوزيعه فيتطلب رخصة تجارية من LobeHub.
+- **الأمان:** توجد نشرات أمنية منشورة لـ LobeChat (LobeHub) وBig-AGI وNextChat (حتى v2.16.1)؛ وعند آخر تحديث لم يُدرج GitHub أي نشرة لـ Page Assist أو Chatbox. راجع النشرات الأمنية أدناه واستخدم إصدارًا أحدث من الإصدارات المُصلَحة المذكورة هناك.
+- [LobeChat (LobeHub)](https://lobehub.com)
+- ويب، سطح مكتب، جوال، استضافة ذاتية (Docker/Vercel)
+- LobeChat (LobeHub): واجهة أنيقة مع سوق وكلاء
+- **LobeChat، الذي يُطوَّر الآن باسم LobeHub، هو واجهة دردشة قابلة للاستضافة الذاتية بأكثر من 
+-  نجمة على GitHub، مع مُنشئ وكلاء وسوق للوكلاء وخوادم MCP والمهارات.** يحمل المستودع وملف README الآن اسم LobeHub ([lobehub/lobehub على GitHub](https://github.com/lobehub/lobehub))؛ ونُبقي في هذا الدليل اسم LobeChat في العناوين لأن كثيرين ما زالوا يبحثون به. بحسب [دليل البدء](https://lobehub.com/docs
+- - **السوق**: تصفّح الوكلاء وخوادم MCP والمهارات على lobehub.com وأضفها إلى مساحة عملك وانشر ما تصنعه بنفسك (بحسب README).
+- - **قاعدة المعرفة وبحث الويب**: يضم دليل الاستضافة الذاتية صفحات إعداد لكليهما، وتتضمن حزمة Docker Compose خدمة البحث SearXNG.
+- - **تسجيل الدخول للفرق**: يسرد دليل الاستضافة الذاتية عدة مزودي مصادقة، منها OIDC العام وKeycloak وOkta.
+- **لم تعد الاستضافة الذاتية تثبيتًا بسطر واحد.** يوصي README الحالي لـ [LobeHub](https://github.com/lobehub/lobehub) باستخدام Docker Compose الذي يشغّل LobeHub مع PostgreSQL وRedis وتخزين الملفات RustFS وبحث SearXNG وبوابة الوكلاء، ويسرد أزرار نشر بنقرة واحدة لـ Vercel وZeabur وSealos وRepoCloud وAli
+- **LobeHub Cloud** هو الإصدار المستضاف من الشركة لمن لا يريد الاستضافة الذاتية. عند آخر تحديث (راجع تاريخ آخر تحديث) أدرجت [صفحة الأسعار](https://lobehub.com/pricing) خطة مجانية مع أرصدة تجريبية لمرة واحدة (مع رسم تشغيل قدره 0.01$ لكل مهمة وكيل) وخطط Plus وPro وMax بسعر 20$ و100$ و200$ شهريًا، مع خصم
+- **آخر تحديث في المشروع الأصلي:** 22 ديسمبر 2026 ([lobehub/lobehub على GitHub](https://github.com/lobehub/lobehub))؛ وكان أحدث إصدار حينها v2.3.11 بتاريخ 20 ديسمبر 2026.
+- # يُطوَّر LobeChat الآن في مستودع lobehub/lobehub (صورة Docker: lobehub/lobehub).\n# يوصي README الخاص به باستخدام Docker Compose (سكربت الإعداد ثم docker compose up -d) وليس بأمر docker run بسطر واحد بمفتاح API فقط.\n# الدليل الرسمي: https://lobehub.com/docs/self-hosting/start
+- - **أكثر من 20 مزودًا ومئات النماذج**: يسرد README أكثر من 20 مزودًا، وتعلن الصفحة الرئيسية لـ big-agi.com عن أكثر من 800 نموذج. يدعم OpenAI وAnthropic وGoogle Gemini وMistral وDeepSeek وأي نقطة نهاية متوافقة مع OpenAI (بما في ذلك Ollama أو LM Studio المحلي).
+- Big-AGI مجاني للاستضافة الذاتية (Docker أو Vercel) باستخدام مفاتيح API الخاصة بك، دون أي رسوم استخدام من Big-AGI نفسه. **Big-AGI Pro** هو خطة اختيارية للنسخة المستضافة على [big-agi.com](https://big-agi.com)، مُدرجة بسعر 10.99$/شهريًا أو 108$/سنويًا (نحو 9$/شهريًا) عند آخر تحديث (راجع تاريخ آخر تحديث
+- **آخر تحديث في المشروع الأصلي:** 22 ديسمبر 2026 ([enricoros/big-AGI على GitHub](https://github.com/enricoros/big-AGI))؛ وكان أحدث إصدار حينها v2.1.4 بتاريخ 14 ديسمبر 2026، وبحسب [سجل التغييرات](https://big-agi.com/changes) يتضمن إصلاحات أمنية لكتل HTML وSVG وMermaid، ويوصي من يستضيفه ذاتيًا بالتحديث
+-  نجمة على GitHub -- مبني حول تحميل أولي صغير لأول شاشة (حوالي 100 كيلوبايت بحسب README) وزر نشر بنقرة واحدة على Vercel.** بحسب README يدعم Claude وDeepSeek وGPT وGemini، مع عنوان أساسي قابل للضبط لواجهة API. لا يصف README كيفية إعداد Ollama أو LM Studio (وللنماذج التي تنشرها بنفسك يشير إلى RWKV-Runn
+- - **البحث وقاعدة المعرفة وMCP**: تصف [وثائق Page Assist](https://docs.pageassist.xyz) بحث الويب عبر عدة محركات، وقاعدة معرفة لملفات PDF وDOCX وTXT وCSV وMarkdown (تتطلب نموذج تضمين تشغّله بنفسك)، ودعم خوادم MCP مع طلب تأكيدك قبل تشغيل أي أداة.
+- **آخر تحديث في المشروع الأصلي:** 20 ديسمبر 2026 ([n4ze3m/page-assist على GitHub](https://github.com/n4ze3m/page-assist))؛ وكان أحدث إصدار حينها v1.5.97 بتاريخ 20 ديسمبر 2026.
+- - **دعم النماذج المحلية**: الاتصال بـ Ollama أو أي خادم محلي متوافق مع OpenAI بنفس طريقة الاتصال بمزود سحابي. بحسب ملاحظات الإصدار v1.25.0 (10 ديسمبر 2026) أضاف تطبيق سطح المكتب أيضًا صفحة إعدادات «Local Models» تكتشف نماذج Ollama وLM Studio.
+- - **قاعدة المعرفة والإدخال الصوتي**: تذكر ملاحظات v1.25.0 نفسها نموذج تضمين على الجهاز لقواعد المعرفة والإدخال الصوتي.
+- Chatbox هو أيضًا منتج تجاري: **Chatbox AI**، الخدمة المستضافة من الشركة، تبيع وصول API وميزات إضافية فوق التطبيق المجاني. الخطط المدرجة في [صفحة أسعار Chatbox](https://chatboxai.app/en/pricing) عند آخر تحديث (راجع تاريخ آخر تحديث) مع الدفع الشهري: **Lite** بـ3.99$/شهريًا (2,000,000 نقطة حوسبة)، **Pr
+- **آخر تحديث في المشروع الأصلي:** 18 ديسمبر 2026 ([chatboxai/chatbox على GitHub](https://github.com/chatboxai/chatbox))؛ وكان أحدث إصدار حينها v1.25.1 بتاريخ 18 ديسمبر 2026.
+- النشرات الأمنية: ما نشره كل مشروع
+- تُظهر النشرات الأمنية كيف يتعامل المشروع مع الثغرات المبلَّغ عنها؛ وهي ليست ترتيبًا للجودة، ولا يثبت غياب نشرة منشورة أن التطبيق خالٍ من الثغرات. تأتي البنود أدناه من صفحة الأمان على GitHub لكل مشروع ومن قاعدة البيانات الوطنية للثغرات الأمريكية (NVD)، وقد جرى التحقق منها عند آخر تحديث (راجع تاريخ آخ
+- - **LobeChat (LobeHub):** تسرد [صفحة الأمان على GitHub](https://github.com/lobehub/lobehub/security/advisories) عدة نشرات منشورة. أحدث اثنتين عند آخر تحديث: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97) (17 أكتوبر 2026؛ اجتياز مسار في اسم ملف قد يؤ
+- - **Big-AGI:** يسرد GitHub أربع نشرات صدرت في 15 ديسمبر 2026 للإصدارات حتى 2.1.3، وأُصلحت جميعها في 2.1.4: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (كتل HTML قد تشغّل سكربتات؛ خطورة عالية)، و[GHSA-8w5p-f8vm-hvv2](https://github.com/enricoros
+- - **NextChat:** تسرد NVD عدة CVE للإصدارات حتى v2.16.1، وهو أحدث إصدار موسوم، منها [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (من v2.15.8 إلى v2.16.1: فحص لعنوان الوكيل قد يتيح لمهاجم الحصول على مفتاح OpenAI API الخاص بالخادم)، وCVE-2026-7177 وCVE-2026-105238 (تزوير طلبات من ج
+- - **Page Assist وChatbox:** عند آخر تحديث لم تُدرج صفحة الأمان على GitHub لأيٍّ من المشروعين نشرة منشورة. هذا وصف لما هو منشور، وليس تدقيقًا أمنيًا.
+- استخدم إصدارًا أحدث من الإصدارات المُصلَحة المذكورة أعلاه، وأبقِ النسخة المستضافة ذاتيًا خلف تسجيل دخول أو VPN، وامنح كل تطبيق مفتاح API بحد إنفاق.
+- اختر التطبيق حسب ما تحتاجه فعلًا -- سوق وكلاء، مقارنة متعددة النماذج، أسرع نشر، راحة المتصفح، أو تطبيقات أصلية متعددة المنصات مع خطة مدفوعة يمكنك تسليمها لفرد من العائلة غير تقني.
+- **اختر LobeChat إذا:** أردت واجهة أنيقة وغنية بالميزات وكنت مرتاحًا للاستضافة الذاتية أو دفع اشتراك LobeHub Cloud. تحقق من الترخيص قبل بناء منتج قابل لإعادة البيع فوقه. تجاوزه إذا أردت تثبيتًا بأمر واحد: الاستضافة الذاتية تعني تشغيل Docker Compose مع قاعدة بيانات وخدمات تخزين.
+- **اختر Big-AGI إذا:** كنت تقارن بانتظام إجابات عدة نماذج بنفس الموجّه وتريد ذلك مدمجًا في الواجهة بدلًا من تبديل التبويبات. تجاوزه إذا كنت تستخدم نموذجًا واحدًا فقط، لأن ميزة المقارنة ستبقى دون استخدام.
+- **اختر NextChat إذا:** أردت إعداد استضافة ذاتية سريعًا جدًا -- نقرة واحدة على Vercel ومفتاح API -- ولا تحتاج إلى سوق إضافات. تجاوزه إذا كان النشر عامًا ولا تستطيع إبقاءه محميًا ومحدّثًا: يعود أحدث إصدار موسوم له إلى 29 يوليو 2025، وتسرد NVD عدة ثغرات فيه (راجع النشرات الأمنية).
+- **اختر Page Assist إذا:** أردت دردشة بنموذج محلي تعيش في الشريط الجانبي لمتصفحك ويمكنها قراءة الصفحة التي تتصفحها، دون أي تثبيت لسطح المكتب. تجاوزه إذا أردت تطبيقًا مستقلًا أو خادمًا يشاركه عدة أشخاص، لأنه يعيش داخل متصفح واحد.
+- **اختر Chatbox إذا:** أردت تطبيقًا يعمل بنفس الطريقة على هاتفك وحاسوبك المحمول وسطح مكتبك، مع خيار دفع خطة مستضافة بدلًا من إدارة مفاتيح API الخاصة بك. تجاوزه إذا كنت تحتاج إلى خادم مستضاف ذاتيًا لفريق، لأن Chatbox تطبيق عميل.
+- هل LobeChat (LobeHub) مجاني الاستخدام؟
+- نعم، للاستضافة الذاتية. LobeChat مجاني للتشغيل بنفسك تحت رخصة LobeHub Community، بما في ذلك الاستخدام التجاري دون تعديل الكود المصدري. وبحسب ملف LICENSE يتطلب تطوير عمل مشتق وتوزيعه رخصة تجارية من LobeHub. تبيع LobeHub أيضًا خطط LobeHub Cloud مستضافة لمن لا يريد الاستضافة الذاتية؛ وعند آخر تحديث أدر
+- لا. Big-AGI برخصة MIT ومجاني للاستضافة الذاتية بمفاتيح API الخاصة بك. Big-AGI Pro (خطة مدفوعة؛ مُدرجة بسعر 10.99$/شهريًا أو 108$/سنويًا عند آخر تحديث؛ الأسعار الحالية على big-agi.com) خطة اختيارية للنسخة المستضافة تضيف نسخًا احتياطيًا سحابيًا ومزامنة بين الأجهزة، وليست شرطًا لاستخدام التطبيق.
+- تطبيق Chatbox المجاني هو العميل مفتوح المصدر برخصة GPLv3 -- تُحضر مفاتيح API الخاصة بك (OpenAI، Anthropic، Ollama، إلخ) مجانًا. Chatbox AI هو الخدمة المستضافة من الشركة المبنية فوقه، والتي تبيع وصول API وميزات إضافية (بحث ويب، دردشة مستندات) عبر خطط مدفوعة Lite وPro وPro+ بدلًا من طلب مفاتيحك الخاصة
+- هل LobeChat وLobeHub شيء واحد؟
+- نعم. LobeChat هو الاسم السابق للمشروع. المستودع الذي كان على github.com/lobehub/lobe-chat يُحوَّل الآن إلى github.com/lobehub/lobehub، وعنوان README هو LobeHub. ونُبقي في هذا الدليل اسم LobeChat في العناوين لأن كثيرين ما زالوا يبحثون به.
+- أي تطبيقات في هذا الدليل تصلح بديلًا لـ NextChat أو LobeChat؟
+- يعتمد ذلك على ما تريد تغييره. إذا بدا NextChat بسيطًا أكثر من اللازم، فلدى LobeChat (LobeHub) مُنشئ وكلاء وسوق، ويقارن Big-AGI النماذج جنبًا إلى جنب. وإذا بدا LobeChat ثقيلًا على الاستضافة الذاتية، فبحسب README يملك NextChat بصمة أصغر. وإذا كنت تفضّل تطبيقًا مثبّتًا على النشر، فيقدم Chatbox تطبيقات 
+- Lobe Chat مقابل NextChat: أي تطبيق دردشة بالذكاء الاصطناعي أختار؟
+- اختر LobeChat (ويُكتب أيضًا Lobe Chat، ويُطوَّر الآن باسم LobeHub) إذا أردت وكلاء وسوقًا وتسجيل دخول للفرق وكنت قادرًا على تشغيل حزمة مستضافة ذاتيًا أثقل مع قاعدة بيانات وتخزين. واختر NextChat لنشر أخف على Vercel بنقرة واحدة، لكن راجع أولًا الثغرات التي تسردها NVD: يعود أحدث إصدار موسوم له إلى 29 يو
+- كيف أربط هذه التطبيقات بخادم Ollama محلي؟
+- شغّل Ollama وأضف عنوانه (الافتراضي http://localhost:11434) كمزوّد Ollama أو مزوّد متوافق مع OpenAI في التطبيق. بحسب الأسئلة الشائعة لـ Ollama يرتبط افتراضيًا بالعنوان 127.0.0.1 ويسمح بطلبات المتصفح من 127.0.0.1 و0.0.0.0. وللسماح بأصول ويب أخرى، مثل تطبيق ويب مستضاف ذاتيًا أو إضافة متصفح تعمل على عنو
+- هل لهذه التطبيقات نشرات أمنية منشورة؟
+- نعم، لثلاثة منها. لدى GitHub نشرات لـ LobeChat (LobeHub) وBig-AGI، وتسرد NVD ثغرات CVE لـ NextChat حتى v2.16.1. ويسرد قسم النشرات الأمنية كل نشرة والإصدارات المتأثرة والإصدارات المُصلَحة. وعند آخر تحديث لم يكن لدى GitHub نشرات منشورة لـ Page Assist أو Chatbox، لكن ذلك لا يثبت خلوهما من الثغرات.
+- [مساهمو LobeHub. (2026). "LobeHub GitHub Repository (LobeChat سابقًا)."](https://github.com/lobehub/lobehub) -- الشيفرة المصدرية، نص الترخيص، ووثائق النشر، والنشرات الأمنية.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- عنوان الربط الافتراضي وOLLAMA_HOST وOLLAMA_ORIGINS.
+- [Page Assist. (2026). "وثائق Page Assist."](https://docs.pageassist.xyz) -- المزودون وقاعدة المعرفة وبحث الإنترنت وMCP.
+- LobeChat (LobeHub) مقابل Big-AGI مقابل NextChat مقابل Page Assist مقابل Chatbox: مقارنة 2026
+- مقارنة LobeChat (LobeHub) وBig-AGI وNextChat وPage Assist وChatbox: الترخيص والمنصات والأسعار والنشرات الأمنية وبدائل NextChat.
+- واجهة دردشة قابلة للاستضافة الذاتية مع مُنشئ وكلاء وسوق للوكلاء وخوادم MCP والمهارات. أكثر من 
+- هل LobeChat (LobeHub) مجاني الاستخدام؟
+- نعم، للاستضافة الذاتية. LobeChat مجاني للتشغيل بنفسك تحت رخصة LobeHub Community، بما في ذلك الاستخدام التجاري دون تعديل الكود المصدري. وبحسب ملف LICENSE يتطلب تطوير عمل مشتق وتوزيعه رخصة تجارية من LobeHub. تبيع LobeHub أيضًا خطط LobeHub Cloud مستضافة لمن لا يريد الاستضافة الذاتية؛ وعند آخر تحديث أدر
+- لا. Big-AGI برخصة MIT ومجاني للاستضافة الذاتية بمفاتيح API الخاصة بك. Big-AGI Pro (خطة مدفوعة؛ مُدرجة بسعر 10.99$/شهريًا أو 108$/سنويًا عند آخر تحديث؛ الأسعار الحالية على big-agi.com) خطة اختيارية للنسخة المستضافة تضيف نسخًا احتياطيًا سحابيًا ومزامنة بين الأجهزة، وليست شرطًا لاستخدام التطبيق.
+- هل يمكنني نشر NextChat دون إدارة أي خادم؟
+- نعم. يملك NextChat زر نشر بنقرة واحدة على Vercel في README الخاص بـ GitHub -- أضف مفتاح API كمتغير بيئة ويصبح التطبيق مباشرًا على رابط Vercel خلال أقل من دقيقة واحدة (وفقًا لـ README)، دون حاوية Docker أو خادم للصيانة.
+- نعم، إذا وصلته بخادم Ollama محلي أو نموذج Chrome المدمج على الجهاز. بحسب README لا يجمع Page Assist بيانات شخصية ولا يتصل بخادم تديره Page Assist إلا عند استخدام ميزة المشاركة التي يمكن إيقافها من الإعدادات. تُرسل طلبات الدردشة إلى الخادم الخلفي الذي تعدّه، وقد تستخدم ميزات أخرى تفعّلها الشبكة أيضًا
+- تطبيق Chatbox المجاني هو العميل مفتوح المصدر برخصة GPLv3 -- تُحضر مفاتيح API الخاصة بك (OpenAI، Anthropic، Ollama، إلخ) مجانًا. Chatbox AI هو الخدمة المستضافة من الشركة المبنية فوقه، والتي تبيع وصول API وميزات إضافية (بحث ويب، دردشة مستندات) عبر خطط مدفوعة Lite وPro وPro+ بدلًا من طلب مفاتيحك الخاصة
+- يمكن توجيه جميع الخمسة إلى خادم نموذج محلي (Ollama، LM Studio) لتبقى عملية الاستدلال على جهازك، لأن جميعها تدعم نقاط نهاية محلية متوافقة مع OpenAI. وهذا لا يجعل كل جزء يعمل دون اتصال: يعمل LobeChat وBig-AGI كخوادم تستضيفها بنفسك، وقد تستخدم ميزات البحث أو الإضافات أو المزامنة الشبكة. يخزّن Page Assi
+- هل بعض هذه التطبيقات من نفس الشركة؟
+- ليس بحسب ما وجدنا. LobeChat من صنع LobeHub، وBig-AGI من صنع مشرف مستقل مفتوح المصدر (Enrico Ros)، وNextChat من منظمة ChatGPTNextWeb على GitHub، وPage Assist من مطور مستقل، وChatbox من فريقه الخاص. لم نجد أي صلة بين هذه المشاريع الخمسة.
+-  نجمة، يليه LobeChat بأكثر من 
+- . يعكس عدد النجوم الشعبية والتاريخ، وليس بالضرورة عمق الميزات الحالي أو نشاط الصيانة.
+- هل LobeChat وLobeHub شيء واحد؟
+- نعم. LobeChat هو الاسم السابق للمشروع. المستودع الذي كان على github.com/lobehub/lobe-chat يُحوَّل الآن إلى github.com/lobehub/lobehub، وعنوان README هو LobeHub. ونُبقي في هذا الدليل اسم LobeChat في العناوين لأن كثيرين ما زالوا يبحثون به.
+- أي تطبيقات في هذا الدليل تصلح بديلًا لـ NextChat أو LobeChat؟
+- يعتمد ذلك على ما تريد تغييره. إذا بدا NextChat بسيطًا أكثر من اللازم، فلدى LobeChat (LobeHub) مُنشئ وكلاء وسوق، ويقارن Big-AGI النماذج جنبًا إلى جنب. وإذا بدا LobeChat ثقيلًا على الاستضافة الذاتية، فبحسب README يملك NextChat بصمة أصغر. وإذا كنت تفضّل تطبيقًا مثبّتًا على النشر، فيقدم Chatbox تطبيقات 
+- Lobe Chat مقابل NextChat: أي تطبيق دردشة بالذكاء الاصطناعي أختار؟
+- اختر LobeChat (ويُكتب أيضًا Lobe Chat، ويُطوَّر الآن باسم LobeHub) إذا أردت وكلاء وسوقًا وتسجيل دخول للفرق وكنت قادرًا على تشغيل حزمة مستضافة ذاتيًا أثقل مع قاعدة بيانات وتخزين. واختر NextChat لنشر أخف على Vercel بنقرة واحدة، لكن راجع أولًا الثغرات التي تسردها NVD: يعود أحدث إصدار موسوم له إلى 29 يو
+- كيف أربط هذه التطبيقات بخادم Ollama محلي؟
+- شغّل Ollama وأضف عنوانه (الافتراضي http://localhost:11434) كمزوّد Ollama أو مزوّد متوافق مع OpenAI في التطبيق. بحسب الأسئلة الشائعة لـ Ollama يرتبط افتراضيًا بالعنوان 127.0.0.1 ويسمح بطلبات المتصفح من 127.0.0.1 و0.0.0.0. وللسماح بأصول ويب أخرى، مثل تطبيق ويب مستضاف ذاتيًا أو إضافة متصفح تعمل على عنو
+- هل لهذه التطبيقات نشرات أمنية منشورة؟
+- نعم، لثلاثة منها. لدى GitHub نشرات لـ LobeChat (LobeHub) وBig-AGI، وتسرد NVD ثغرات CVE لـ NextChat حتى v2.16.1. ويسرد قسم النشرات الأمنية كل نشرة والإصدارات المتأثرة والإصدارات المُصلَحة. وعند آخر تحديث لم يكن لدى GitHub نشرات منشورة لـ Page Assist أو Chatbox، لكن ذلك لا يثبت خلوهما من الثغرات.
+- LobeChat(LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026년 비교
+- LobeChat vs NextChat vs Big-AGI 비교
+- LobeChat(현재 LobeHub로 개발 중), Big-AGI, NextChat, Page Assist, Chatbox는 AI 모델과 대화하기 위한 다섯 가지 채팅 인터페이스 앱입니다 -- 일부는 클라우드 전용이지만 대부분은 Ollama나 LM Studio 같은 로컬 모델 서버에도 연결할 수 있습니다. 이들은 모델 실행 환경과는 다른 문제를 해결합니다: 실행 환경은 모델을 로드하고 실행하며, 프론트엔드는 사용자가 입력하는 창입니다. 이 가이드는 라이선스, 플랫폼 지원, 가격, 공개된 보안 권고를 비교합니다. LobeChat은 에이
+- LobeChat(LobeHub), Big-AGI, NextChat, Page Assist, Chatbox 비교: 라이선스, 플랫폼, 가격, 보안 권고, NextChat 대안.
+- **다섯 앱은 맞는 용도가 서로 다릅니다. LobeChat(현재 LobeHub)은 에이전트와 마켓플레이스, Big-AGI는 모델 비교, NextChat은 원클릭 Vercel 배포, Page Assist는 로컬 모델용 브라우저 사이드바, Chatbox는 데스크톱과 모바일용 네이티브 앱에 적합합니다.**
+- LobeChat(LobeHub): 세련된 UI와 에이전트 마켓플레이스
+- LobeChat(LobeHub)은 세련된 UI와 에이전트 마켓플레이스를 제공하고, Big-AGI는 여러 모델을 나란히 비교하며, NextChat은 가벼운 원클릭 셀프 호스팅을 지향하고, Page Assist는 브라우저를 로컬 모델용 사이드바로 바꾸고, Chatbox는 Windows, macOS, Linux, iOS, Android용 네이티브 앱과 웹 버전, 선택적 유료 플랜을 제공합니다.
+- 개 이상): 현재 LobeHub로 개발되고 있으며 에이전트 빌더와 에이전트·MCP 서버·스킬 마켓플레이스를 갖춘 기능이 풍부한 UI지만, 라이선스는 순수 MIT가 아닌 LobeHub Community License입니다 -- 소스 코드를 수정하지 않는 한 상업적 사용이 허용되며, 파생물의 개발·배포에는 LobeHub의 상업 라이선스가 필요합니다.
+- **보안:** LobeChat(LobeHub), Big-AGI, NextChat(v2.16.1까지)에는 공개된 보안 권고가 있습니다. 마지막 업데이트 시점에 GitHub에는 Page Assist와 Chatbox에 대한 권고가 등록되어 있지 않았습니다. 아래 보안 권고를 참조하고, 거기에 적은 수정 버전보다 새로운 릴리스를 사용하십시오.
+- [LobeChat(LobeHub)](https://lobehub.com)
+- 웹, 데스크톱, 모바일, 셀프 호스팅(Docker/Vercel)
+- LobeChat(LobeHub): 세련된 UI와 에이전트 마켓플레이스
+- **LobeChat은 현재 LobeHub로 개발되고 있는, GitHub 스타 
+- 개 이상을 보유한 셀프 호스팅 가능한 채팅 인터페이스로, 에이전트 빌더와 에이전트·MCP 서버·스킬 마켓플레이스를 갖췄습니다.** 저장소와 README는 이제 LobeHub라는 이름을 씁니다([GitHub의 lobehub/lobehub](https://github.com/lobehub/lobehub)). 많은 사람이 여전히 이 이름으로 검색하므로 이 가이드는 제목에 LobeChat이라는 이름을 유지합니다. [시작 가이드](https://lobehub.com/docs/usage/getting-started/get-lobehub)에 따
+- - **마켓플레이스**: lobehub.com에서 에이전트, MCP 서버, 스킬을 둘러보고 워크스페이스에 추가하며 직접 만든 것을 게시할 수도 있습니다(README 기준).
+- - **지식 베이스와 웹 검색**: 셀프 호스팅 가이드에 두 기능의 설정 페이지가 있으며, Docker Compose 구성에는 SearXNG 검색 서비스가 포함됩니다.
+- - **팀용 로그인 방식**: 셀프 호스팅 가이드에는 범용 OIDC, Keycloak, Okta 등 여러 인증 제공자가 나와 있습니다.
+- **셀프 호스팅은 더 이상 한 줄 설치가 아닙니다.** 현재 [LobeHub README](https://github.com/lobehub/lobehub)는 LobeHub를 PostgreSQL, Redis, RustFS 파일 스토리지, SearXNG 검색, 에이전트 게이트웨이와 함께 실행하는 Docker Compose를 권장하며, Vercel, Zeabur, Sealos, RepoCloud, Alibaba Cloud용 원클릭 배포 버튼을 안내하며, README에 따르면 Vercel에는 배포 전에 PostgreSQL 데이터베이스, S
+- **LobeHub Cloud**는 셀프 호스팅을 원하지 않는 사람들을 위한 회사의 호스팅 버전입니다. 마지막 업데이트 시점(최종 업데이트 날짜 참조)에 [가격 페이지](https://lobehub.com/pricing)에는 1회성 체험 크레딧이 있는 무료 플랜(에이전트 작업당 0.01달러의 실행 요금이 표시됨)과 월 20달러, 100달러, 200달러의 Plus, Pro, Max 플랜(연간 결제 시 약 10% 할인)이 나와 있었습니다. 통화 코드는 표시되지 않았고 크레딧과 사용 한도는 플랜마다 다르므로, 현재 조건은 해당 페이지를 확
+- **업스트림 최종 업데이트:** 2026년 12월 22일([GitHub의 lobehub/lobehub](https://github.com/lobehub/lobehub)). 당시 최신 릴리스는 2026년 12월 20일의 v2.3.11이었습니다.
+- # LobeChat은 이제 lobehub/lobehub 저장소에서 개발됩니다(Docker 이미지: lobehub/lobehub).\n# 해당 README는 API 키만 넣는 한 줄짜리 docker run이 아니라 Docker Compose(설정 스크립트 실행 후 docker compose up -d)를 권장합니다.\n# 공식 가이드: https://lobehub.com/docs/self-hosting/start
+- - **20개 이상의 제공업체, 수백 개의 모델**: README에는 20개 이상의 제공업체가 나와 있고 big-agi.com 첫 페이지는 800개 이상의 모델을 내세웁니다. OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek, 그리고 로컬 Ollama나 LM Studio를 포함한 모든 OpenAI 호환 엔드포인트에 연결할 수 있습니다.
+- Big-AGI는 자체 API 키를 사용해 Docker나 Vercel로 셀프 호스팅하면 무료이며, Big-AGI 자체의 사용 요금은 발생하지 않습니다. **Big-AGI Pro**는 [big-agi.com](https://big-agi.com)의 호스팅 버전용 선택 플랜으로, 마지막 업데이트 시점(최종 업데이트 날짜 참조)에 월 10.99달러 또는 연 108달러(월 약 9달러)로 표시되었으며, 사이트에 따르면 채팅과 페르소나 백업, 다중 기기 동기화, 삭제한 채팅의 90일 복구, 1GB 클라우드 용량을 추가합니다. Big-AGI Pr
+- **업스트림 최종 업데이트:** 2026년 12월 22일([GitHub의 enricoros/big-AGI](https://github.com/enricoros/big-AGI)). 당시 최신 릴리스는 2026년 12월 14일의 v2.1.4이며, [변경 내역](https://big-agi.com/changes)에 따르면 HTML, SVG, Mermaid 블록에 대한 보안 수정이 포함되어 있고 셀프 호스팅 사용자는 업그레이드할 것을 권장합니다.
+- 개 이상을 보유한 MIT 라이선스 채팅 인터페이스로, 작은 초기 화면 로딩(README 기준 약 100KB)과 원클릭 Vercel 배포 버튼을 중심으로 구축되었습니다.** README에 따르면 Claude, DeepSeek, GPT, Gemini를 지원하며 API 기본 URL을 설정할 수 있습니다. README에는 Ollama나 LM Studio 설정 방법이 설명되어 있지 않지만(직접 배포한 모델에 대해서는 RWKV-Runner와 LocalAI를 안내합니다), 둘 다 OpenAI 호환 로컬 서버를 제공하므로 사용자 지정 엔드포인트로
+- - **검색, 지식 베이스, MCP**: [Page Assist 문서](https://docs.pageassist.xyz)에는 여러 검색 엔진을 쓰는 웹 검색, PDF·DOCX·TXT·CSV·Markdown 파일용 지식 베이스(직접 실행하는 임베딩 모델 필요), 도구를 실행하기 전에 확인을 요청하는 MCP 서버 지원이 설명되어 있습니다.
+- **업스트림 최종 업데이트:** 2026년 12월 20일([GitHub의 n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)). 당시 최신 릴리스는 2026년 12월 20일의 v1.5.97이었습니다.
+- - **로컬 모델 지원**: 클라우드 제공업체와 동일한 방식으로 Ollama나 OpenAI 호환 로컬 서버에 연결할 수 있습니다. v1.25.0 릴리스 노트(2026년 12월 10일)에 따르면 데스크톱 앱에는 Ollama와 LM Studio 모델을 찾아 주는 "Local Models" 설정 페이지도 추가되었습니다.
+- - **지식 베이스와 음성 입력**: 같은 v1.25.0 노트에는 지식 베이스용 온디바이스 임베딩 모델과 음성 입력이 언급되어 있습니다.
+- Chatbox는 상업용 제품이기도 합니다: 회사의 호스팅 서비스인 **Chatbox AI**는 무료 앱 위에 API 접근과 추가 기능을 판매합니다. 마지막 업데이트 시점에 [Chatbox 가격 페이지](https://chatboxai.app/en/pricing)에 표시된 플랜(최종 업데이트 날짜 참조, 월 결제 기준): **Lite** 월 3.99달러(연산 포인트 200만), **Pro** 월 19.99달러(연산 포인트 1,200만), **Pro+** 월 39.99달러(연산 포인트 3,000만, 최대 쿼터). 연간 결제 시 해당 페
+- **업스트림 최종 업데이트:** 2026년 12월 18일([GitHub의 chatboxai/chatbox](https://github.com/chatboxai/chatbox)). 당시 최신 릴리스는 2026년 12월 18일의 v1.25.1이었습니다.
+- 보안 권고는 프로젝트가 보고된 결함을 어떻게 다루는지 보여 줄 뿐 품질 순위가 아니며, 공개된 권고가 없는 앱이 결함 없음이 증명된 것도 아닙니다. 아래 항목은 각 프로젝트의 GitHub 보안 페이지와 미국 국가 취약점 데이터베이스(NVD)에서 가져온 것으로, 마지막 업데이트 시점(최종 업데이트 날짜 참조)에 확인했습니다. 대부분 셀프 호스팅한 서버 배포에 영향을 주므로 사용 중인 버전을 확인하십시오.
+- - **LobeChat(LobeHub):** [GitHub 보안 페이지](https://github.com/lobehub/lobehub/security/advisories)에 여러 공개 권고가 있습니다. 마지막 업데이트 시점의 최신 두 건: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97)(2026년 10월 17일, 파일 이름의 경로 순회로 임의 파일 쓰기와 원격 코드 실행이 가능할 수 있음, `@lobehu
+- - **Big-AGI:** GitHub에는 2026년 12월 15일에 공개된, 2.1.3까지의 버전에 대한 권고 네 건이 있으며 모두 2.1.4에서 수정되었습니다: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q)(HTML 블록이 스크립트를 실행할 수 있음, 심각도 높음), [GHSA-8w5p-f8vm-hvv2](https://github.com/enricoros/big-AGI/security/adviso
+- - **NextChat:** NVD에는 최신 태그 릴리스인 v2.16.1까지의 버전에 대한 여러 CVE가 등록되어 있으며, 그중에는 [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639)(v2.15.8~v2.16.1, 프록시 URL 검사로 공격자가 서버의 OpenAI API 키를 얻을 수 있음), CVE-2026-7177과 CVE-2026-105238(프록시의 서버 측 요청 위조), CVE-2026-118132(플러그인 편집기의 교차 사이트 스크립팅)이 있습니다. 제안된
+- - **Page Assist와 Chatbox:** 마지막 업데이트 시점에 두 프로젝트의 GitHub 보안 페이지에는 공개된 권고가 없었습니다. 이는 공개된 내용을 설명한 것이며 보안 감사가 아닙니다.
+- 위에 적은 수정 버전보다 새로운 릴리스를 사용하고, 셀프 호스팅한 인스턴스는 로그인이나 VPN 뒤에 두며, 각 앱에는 지출 한도가 있는 API 키를 사용하십시오.
+- 에이전트 마켓플레이스, 다중 모델 비교, 가장 빠른 배포, 브라우저 편의성, 또는 기술에 익숙하지 않은 가족에게도 줄 수 있는 유료 플랜이 있는 크로스 플랫폼 네이티브 앱 등 실제로 필요한 것에 맞춰 앱을 선택하십시오.
+- **LobeChat을 선택하십시오, 만약:** 세련되고 기능이 풍부한 UI를 원하고 셀프 호스팅이나 LobeHub Cloud 결제에 거부감이 없다면. 그 위에 재판매 가능한 제품을 구축하기 전에 라이선스를 확인하십시오. 한 줄 설치를 원한다면 건너뛰십시오. 셀프 호스팅에는 데이터베이스와 스토리지 서비스가 딸린 Docker Compose를 실행해야 합니다.
+- **Big-AGI를 선택하십시오, 만약:** 동일한 프롬프트로 여러 모델의 답변을 자주 비교하며, 탭을 전환하는 대신 이것이 인터페이스에 내장되어 있기를 원한다면. 모델을 하나만 쓴다면 건너뛰십시오. 비교 기능이 쓰이지 않은 채 남게 됩니다.
+- **NextChat을 선택하십시오, 만약:** 플러그인 마켓플레이스가 필요 없고 매우 빠른 셀프 호스팅 설정 -- Vercel 클릭 한 번과 API 키 하나 -- 을 원한다면. 보호와 업데이트를 유지할 수 없는 공개 배포라면 건너뛰십시오. 태그가 붙은 최신 릴리스는 2025년 7월 29일 것이고 NVD에도 여러 결함이 등록되어 있습니다(보안 권고 참조).
+- **Page Assist를 선택하십시오, 만약:** 데스크톱 설치 없이 브라우저 사이드바에 상주하며 보고 있는 페이지를 읽을 수 있는 로컬 모델 채팅을 원한다면. 독립 앱이나 여러 사람이 공유하는 서버를 원한다면 건너뛰십시오. 하나의 브라우저 안에서만 동작하기 때문입니다.
+- **Chatbox를 선택하십시오, 만약:** 휴대폰, 노트북, 데스크톱에서 동일하게 작동하는 앱을 원하고, 직접 API 키를 관리하는 대신 호스팅 플랜에 비용을 지불할 옵션을 원한다면. 팀용 셀프 호스팅 서버가 필요하다면 건너뛰십시오. Chatbox는 클라이언트 앱이기 때문입니다.
+- LobeChat(LobeHub)은 무료로 사용할 수 있습니까?
+- 네, 셀프 호스팅의 경우 그렇습니다. LobeChat은 LobeHub Community License 하에 직접 실행하는 것이 무료이며, 소스 코드를 수정하지 않는 상업적 사용도 포함됩니다. LICENSE 파일에 따르면 파생물의 개발·배포에는 LobeHub의 상업 라이선스가 필요합니다. LobeHub는 셀프 호스팅을 원하지 않는 사람들을 위해 호스팅형 LobeHub Cloud도 판매하며, 마지막 업데이트 시점에 가격 페이지에는 무료 플랜과 월 20달러, 100달러, 200달러의 Plus, Pro, Max 플랜(연간 결제 시 약 10
+- 아닙니다. Big-AGI는 MIT 라이선스이며 자체 API 키로 셀프 호스팅하면 무료입니다. Big-AGI Pro(유료 플랜, 마지막 업데이트 시점에 월 10.99달러 또는 연 108달러로 표시됨, 최신 가격은 big-agi.com 참조)는 호스팅 버전용으로 클라우드 백업과 다중 기기 동기화를 추가하는 선택 플랜이며, 앱 사용을 위한 필수 조건이 아닙니다.
+- 무료 Chatbox 앱은 GPLv3 오픈소스 클라이언트로, 자체 API 키(OpenAI, Anthropic, Ollama 등)를 무료로 가져올 수 있습니다. Chatbox AI는 그 위에 구축된 회사의 호스팅 서비스로, 자체 키를 요구하는 대신 유료 Lite, Pro, Pro+ 플랜을 통해 API 접근과 추가 기능(웹 검색, 문서 채팅)을 판매합니다. 마지막 업데이트 시점에 가격 페이지에 표시된 월간·연간 가격은 위의 Chatbox 섹션에 있습니다.
+- LobeChat과 LobeHub는 같은 것입니까?
+- 네. LobeChat은 이 프로젝트의 이전 이름입니다. 예전에 github.com/lobehub/lobe-chat에 있던 저장소는 이제 github.com/lobehub/lobehub로 리디렉션되며 README 제목은 LobeHub입니다. 많은 사람이 여전히 이 이름으로 검색하므로 이 가이드는 제목에 LobeChat이라는 이름을 유지합니다.
+- 이 가이드에서 NextChat이나 LobeChat의 대안이 될 수 있는 앱은 무엇입니까?
+- 무엇을 바꾸고 싶은지에 따라 다릅니다. NextChat이 너무 단순하다면 LobeChat(LobeHub)에는 에이전트 빌더와 마켓플레이스가 있고, Big-AGI는 모델을 나란히 비교합니다. LobeChat이 셀프 호스팅에 너무 무겁다면 README에 따르면 NextChat의 규모가 더 작습니다. 배포보다 설치형 앱을 선호한다면 Chatbox가 네이티브 앱을 제공하고 Page Assist는 브라우저 안에서 동작합니다. Open WebUI와 Jan 같은 다른 선택지는 최고의 로컬 LLM 프론트엔드 가이드에서 다룹니다.
+- Lobe Chat vs NextChat: 어떤 AI 채팅 앱을 선택해야 합니까?
+- 에이전트, 마켓플레이스, 팀용 로그인이 필요하고 데이터베이스와 스토리지가 딸린 더 무거운 셀프 호스팅 구성을 운영할 수 있다면 LobeChat(Lobe Chat이라고도 표기, 현재 LobeHub로 개발)을 선택하십시오. 더 가벼운 원클릭 Vercel 배포를 원한다면 NextChat을 선택하되, 먼저 NVD에 등록된 결함을 확인하십시오. 태그가 붙은 최신 릴리스는 2025년 7월 29일 것입니다.
+- 이 앱들을 로컬 Ollama 서버에 연결하려면 어떻게 합니까?
+- Ollama를 실행하고 그 주소(기본값 http://localhost:11434)를 앱에서 Ollama 또는 OpenAI 호환 제공자로 추가하십시오. Ollama FAQ에 따르면 Ollama는 기본적으로 127.0.0.1에 바인딩되며 127.0.0.1과 0.0.0.0에서 오는 브라우저 요청을 허용합니다. 다른 주소에서 실행되는 셀프 호스팅 웹 앱이나 브라우저 확장 프로그램처럼 다른 웹 오리진을 허용하려면 환경 변수 OLLAMA_ORIGINS를 설정해야 하며, LobeHub와 Page Assist 문서 모두 이 단계를 설명합니다. O
+- 네, 세 앱에 있습니다. GitHub에는 LobeChat(LobeHub)과 Big-AGI의 권고가 있고, NVD에는 v2.16.1까지의 NextChat CVE가 등록되어 있습니다. 보안 권고 섹션에 각 권고, 영향받는 버전, 수정된 버전을 정리했습니다. 마지막 업데이트 시점에 GitHub에는 Page Assist와 Chatbox에 대해 공개된 권고가 없었지만, 그것이 결함이 없다는 증거는 아닙니다.
+- [LobeHub 기여자. (2026). "LobeHub GitHub Repository(구 LobeChat)."](https://github.com/lobehub/lobehub) -- 소스 코드, 라이선스 조항, 배포 문서, 보안 권고.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- 기본 바인딩 주소, OLLAMA_HOST, OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Page Assist 문서."](https://docs.pageassist.xyz) -- 제공자, 지식 베이스, 인터넷 검색, MCP.
+- LobeChat(LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026년 비교
+- LobeChat(LobeHub), Big-AGI, NextChat, Page Assist, Chatbox 비교: 라이선스, 플랫폼, 가격, 보안 권고, NextChat 대안.
+- 에이전트 빌더와 에이전트·MCP 서버·스킬 마켓플레이스를 갖춘 셀프 호스팅 가능한 채팅 UI. GitHub 스타 
+- LobeChat(LobeHub)은 무료로 사용할 수 있습니까?
+- 네, 셀프 호스팅의 경우 그렇습니다. LobeChat은 LobeHub Community License 하에 직접 실행하는 것이 무료이며, 소스 코드를 수정하지 않는 상업적 사용도 포함됩니다. LICENSE 파일에 따르면 파생물의 개발·배포에는 LobeHub의 상업 라이선스가 필요합니다. LobeHub는 셀프 호스팅을 원하지 않는 사람들을 위해 호스팅형 LobeHub Cloud도 판매하며, 마지막 업데이트 시점에 가격 페이지에는 무료 플랜과 월 20달러, 100달러, 200달러의 Plus, Pro, Max 플랜(연간 결제 시 약 10
+- 아닙니다. Big-AGI는 MIT 라이선스이며 자체 API 키로 셀프 호스팅하면 무료입니다. Big-AGI Pro(유료 플랜, 마지막 업데이트 시점에 월 10.99달러 또는 연 108달러로 표시됨, 최신 가격은 big-agi.com 참조)는 호스팅 버전용으로 클라우드 백업과 다중 기기 동기화를 추가하는 선택 플랜이며, 앱 사용을 위한 필수 조건이 아닙니다.
+- 네. NextChat은 GitHub README에 원클릭 Vercel 배포 버튼이 있습니다 -- API 키를 환경 변수로 추가하면 Docker 컨테이너나 서버를 유지 관리할 필요 없이 README에 따르면 1분 이내에 Vercel URL에서 앱이 실행됩니다.
+- 네, 로컬 Ollama 서버나 Chrome의 내장 온디바이스 모델에 연결하면 작동합니다. README에 따르면 Page Assist는 개인 데이터를 수집하지 않으며, 설정에서 끌 수 있는 공유 기능을 사용할 때만 Page Assist가 운영하는 서버에 접속합니다. 채팅 요청은 사용자가 설정한 백엔드로 전송되며, 사용자가 켠 다른 기능도 네트워크를 사용할 수 있습니다.
+- 무료 Chatbox 앱은 GPLv3 오픈소스 클라이언트로, 자체 API 키(OpenAI, Anthropic, Ollama 등)를 무료로 가져올 수 있습니다. Chatbox AI는 그 위에 구축된 회사의 호스팅 서비스로, 자체 키를 요구하는 대신 유료 Lite, Pro, Pro+ 플랜을 통해 API 접근과 추가 기능(웹 검색, 문서 채팅)을 판매합니다. 마지막 업데이트 시점에 가격 페이지에 표시된 월간·연간 가격은 위의 Chatbox 섹션에 있습니다.
+- 모두 OpenAI 호환 로컬 엔드포인트를 지원하므로, 다섯 앱 모두 로컬 모델 서버(Ollama, LM Studio)로 연결해 추론을 내 기기에 둘 수 있습니다. 다만 모든 기능이 오프라인이 되는 것은 아닙니다. LobeChat과 Big-AGI는 직접 호스팅하는 서버로 동작하며, 검색, 플러그인, 동기화 기능은 네트워크를 사용할 수 있습니다. Page Assist와 NextChat은 기본적으로 대화 기록을 로컬에 저장합니다. LobeChat, Big-AGI, Chatbox는 배포 방식에 따라 달라집니다.
+- 확인된 바로는 그렇지 않습니다. LobeChat은 LobeHub, Big-AGI는 독립 오픈소스 관리자(Enrico Ros), NextChat은 GitHub 조직 ChatGPTNextWeb, Page Assist는 독립 개발자, Chatbox는 자체 팀이 만든 제품입니다. 이 다섯 프로젝트 사이의 연관성은 찾지 못했습니다.
+- 개 이상의 스타로 1위이며, LobeChat이 
+- 개 이상으로 뒤를 잇습니다. 스타 수는 인기와 역사를 반영하는 것이며, 반드시 현재의 기능 깊이나 유지 관리 활동을 의미하지는 않습니다.
+- LobeChat과 LobeHub는 같은 것입니까?
+- 네. LobeChat은 이 프로젝트의 이전 이름입니다. 예전에 github.com/lobehub/lobe-chat에 있던 저장소는 이제 github.com/lobehub/lobehub로 리디렉션되며 README 제목은 LobeHub입니다. 많은 사람이 여전히 이 이름으로 검색하므로 이 가이드는 제목에 LobeChat이라는 이름을 유지합니다.
+- 이 가이드에서 NextChat이나 LobeChat의 대안이 될 수 있는 앱은 무엇입니까?
+- 무엇을 바꾸고 싶은지에 따라 다릅니다. NextChat이 너무 단순하다면 LobeChat(LobeHub)에는 에이전트 빌더와 마켓플레이스가 있고, Big-AGI는 모델을 나란히 비교합니다. LobeChat이 셀프 호스팅에 너무 무겁다면 README에 따르면 NextChat의 규모가 더 작습니다. 배포보다 설치형 앱을 선호한다면 Chatbox가 네이티브 앱을 제공하고 Page Assist는 브라우저 안에서 동작합니다. Open WebUI와 Jan 같은 다른 선택지는 최고의 로컬 LLM 프론트엔드 가이드에서 다룹니다.
+- Lobe Chat vs NextChat: 어떤 AI 채팅 앱을 선택해야 합니까?
+- 에이전트, 마켓플레이스, 팀용 로그인이 필요하고 데이터베이스와 스토리지가 딸린 더 무거운 셀프 호스팅 구성을 운영할 수 있다면 LobeChat(Lobe Chat이라고도 표기, 현재 LobeHub로 개발)을 선택하십시오. 더 가벼운 원클릭 Vercel 배포를 원한다면 NextChat을 선택하되, 먼저 NVD에 등록된 결함을 확인하십시오. 태그가 붙은 최신 릴리스는 2025년 7월 29일 것입니다.
+- 이 앱들을 로컬 Ollama 서버에 연결하려면 어떻게 합니까?
+- Ollama를 실행하고 그 주소(기본값 http://localhost:11434)를 앱에서 Ollama 또는 OpenAI 호환 제공자로 추가하십시오. Ollama FAQ에 따르면 Ollama는 기본적으로 127.0.0.1에 바인딩되며 127.0.0.1과 0.0.0.0에서 오는 브라우저 요청을 허용합니다. 다른 주소에서 실행되는 셀프 호스팅 웹 앱이나 브라우저 확장 프로그램처럼 다른 웹 오리진을 허용하려면 환경 변수 OLLAMA_ORIGINS를 설정해야 하며, LobeHub와 Page Assist 문서 모두 이 단계를 설명합니다. O
+- 네, 세 앱에 있습니다. GitHub에는 LobeChat(LobeHub)과 Big-AGI의 권고가 있고, NVD에는 v2.16.1까지의 NextChat CVE가 등록되어 있습니다. 보안 권고 섹션에 각 권고, 영향받는 버전, 수정된 버전을 정리했습니다. 마지막 업데이트 시점에 GitHub에는 Page Assist와 Chatbox에 대해 공개된 권고가 없었지만, 그것이 결함이 없다는 증거는 아닙니다.
+
+## 2026-12-22 (vs origin/main)
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison
+- LobeChat/LobeHub vs Big-AGI vs NextChat vs Chatbox (2026)
+- LobeChat (now developed as LobeHub), Big-AGI, NextChat, Page Assist, and Chatbox are five chat-interface apps for talking to AI models -- some cloud-only, most also able to connect to a local model server like Ollama or LM Studio. They solve a different problem than a model runtime: the runtime load
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist and Chatbox compared: license, platforms, prices, security advisories and NextChat alternatives.
+- **Each app fits a different job: LobeChat (now LobeHub) for agents and a marketplace, Big-AGI for comparing models, NextChat for one-click Vercel deploys, Page Assist for a browser sidebar on local models, and Chatbox for native desktop and mobile apps.**
+- LobeChat (LobeHub): Polished UI, Agent Marketplace
+- Security Advisories: What Each Project Has Published
+- There is no single best option -- each targets a different use case. LobeChat, now called LobeHub (
+-  GitHub stars), has an agent builder and a marketplace for agents, MCP servers and skills. Big-AGI (
+- LobeChat (now LobeHub): agent builder, marketplace for agents, MCP servers and skills, LobeHub Community License (not plain MIT)
+- Security: advisories are published for LobeChat (LobeHub), Big-AGI and NextChat (up to v2.16.1); see the Security Advisories section
+- LobeChat (LobeHub) offers a polished UI and an agent marketplace, Big-AGI compares multiple models side by side, NextChat is built for lightweight one-click self-hosting, Page Assist turns a browser into a local-model sidebar, and Chatbox offers native apps for Windows, macOS, Linux, iOS and Android
+-  GitHub stars): a feature-rich UI, now developed as LobeHub, with an agent builder and a marketplace for agents, MCP servers and skills, but its license is the LobeHub Community License, not plain MIT -- commercial use is allowed without modifying the source code, but developing and distributing a d
+- **Security:** published advisories exist for LobeChat (LobeHub), Big-AGI and NextChat (up to v2.16.1); at the last refresh GitHub listed none for Page Assist or Chatbox. See Security Advisories below, and run a release newer than the fixed versions named there.
+- [LobeChat (LobeHub)](https://lobehub.com)
+- Web, desktop, mobile, self-host (Docker/Vercel)
+- LobeChat (LobeHub): Polished UI with an Agent Marketplace
+- **LobeChat, now developed as LobeHub, is a self-hostable chat interface with 
+-  GitHub stars, an agent builder, and a marketplace for agents, MCP servers and skills.** The repository and README now carry the name LobeHub ([lobehub/lobehub on GitHub](https://github.com/lobehub/lobehub)); this guide keeps the name LobeChat in headings because many people still search for it. Acc
+- - **Marketplace**: browse agents, MCP servers and skills on lobehub.com and add them to your workspace, or publish your own, per the README.
+- - **Knowledge base and web search**: the self-hosting guide has setup pages for both, and the Docker Compose stack includes a SearXNG search service.
+- - **Sign-in options for teams**: the self-hosting guide documents several authentication providers, for example generic OIDC, Keycloak and Okta.
+- **Self-hosting is no longer a one-line install.** The current [LobeHub README](https://github.com/lobehub/lobehub) recommends Docker Compose, which starts LobeHub together with PostgreSQL, Redis, RustFS file storage, SearXNG search and an agent gateway, and it lists one-click deploy buttons for Verc
+- **LobeHub Cloud** is the company\'s hosted version for people who do not want to self-host. At the last refresh (see the Last updated date), its [pricing page](https://lobehub.com/pricing) listed a Free plan with one-time trial credits (and a $0.01 agent-run fee per task) and Plus, Pro and Max plans
+- **Last upstream update:** 22 December 2026 ([lobehub/lobehub on GitHub](https://github.com/lobehub/lobehub)); the latest release at that time was v2.3.11 from 20 December 2026.
+- # LobeChat is now developed in the lobehub/lobehub repository (Docker image: lobehub/lobehub).\n# Its README recommends Docker Compose (setup script, then docker compose up -d), not a one-line docker run with only an API key.\n# Official guide: https://lobehub.com/docs/self-hosting/start
+- - **20+ providers, hundreds of models**: the README lists 20+ providers and the big-agi.com homepage advertises 800+ models, including OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek, and any OpenAI-compatible endpoint (including local Ollama or LM Studio).
+- Big-AGI is free to self-host (Docker or Vercel) using your own API keys, with no usage charges from Big-AGI itself. **Big-AGI Pro** is an optional plan for the hosted version at [big-agi.com](https://big-agi.com), listed at $10.99 per month, or $108 per year (about $9 per month), at the last refresh
+- **Last upstream update:** 22 December 2026 ([enricoros/big-AGI on GitHub](https://github.com/enricoros/big-AGI)); the latest release at that time was v2.1.4 from 14 December 2026, which its [changelog](https://big-agi.com/changes) says includes security fixes for HTML, SVG and Mermaid blocks and adv
+-  GitHub stars -- built around a small first-screen load (the README says about 100 KB) and a one-click Vercel deploy button.** Its README lists Claude, DeepSeek, GPT and Gemini support and a configurable API base URL. The README does not describe an Ollama or LM Studio setup (it points to RWKV-Runne
+- - **Search, knowledge base and MCP**: the [Page Assist docs](https://docs.pageassist.xyz) describe web search through several search engines, a knowledge base for PDF, DOCX, TXT, CSV and Markdown files (it needs an embedding model that you also run), and MCP servers with approval prompts before tool
+- **Last upstream update:** 20 December 2026 ([n4ze3m/page-assist on GitHub](https://github.com/n4ze3m/page-assist)); the latest release at that time was v1.5.97 from 20 December 2026.
+- - **Local model support**: connect to Ollama or any OpenAI-compatible local server the same way as a cloud provider; per its v1.25.0 release notes (10 December 2026), the desktop app also has a Local Models settings page that detects Ollama and LM Studio models.
+- - **Knowledge bases and voice input**: the same v1.25.0 notes mention an on-device embedding model for knowledge bases and voice input.
+- Chatbox is also a commercial product: **Chatbox AI**, the company\'s hosted service, sells API access and extra features on top of the free app. Plans listed on the [Chatbox pricing page](https://chatboxai.app/en/pricing) at the last refresh (see the Last updated date), monthly billing: **Lite** at 
+- **Last upstream update:** 18 December 2026 ([chatboxai/chatbox on GitHub](https://github.com/chatboxai/chatbox)); the latest release at that time was v1.25.1 from 18 December 2026.
+- Security Advisories: What Each Project Has Published
+- Security advisories show how a project handles reported flaws; they are not a quality ranking, and an app with no published advisory is not proven free of flaws. The entries below come from each project\'s GitHub Security page and from the US National Vulnerability Database (NVD), checked at the las
+- - **LobeChat (LobeHub):** the [GitHub Security page](https://github.com/lobehub/lobehub/security/advisories) lists several published advisories. The two most recent at the last refresh: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97) (17 October 2026
+- - **Big-AGI:** GitHub lists four advisories published on 15 December 2026 for versions up to 2.1.3, all fixed in 2.1.4: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (HTML blocks could run script; high), [GHSA-8w5p-f8vm-hvv2](https://github.com/e
+- - **NextChat:** NVD lists several CVEs for versions up to v2.16.1, the latest tagged release, among them [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (v2.15.8 through v2.16.1: a proxy URL check that can let an attacker obtain the server\'s OpenAI API key), CVE-2026-7177 and CVE-
+- - **Page Assist and Chatbox:** at the last refresh, neither project\'s GitHub Security page listed a published advisory. That describes what is published, not a security audit.
+- Run a release newer than the fixed versions named above, keep a self-hosted copy behind a login or a VPN, and give each app an API key with a spending limit.
+- Match the app to what you actually need -- an agent marketplace, multi-model comparison, the fastest deploy, in-browser convenience, or cross-platform native apps with a paid plan you can hand to a non-technical family member.
+- **Choose LobeChat if:** you want a polished, feature-rich UI and are comfortable self-hosting or paying for LobeHub Cloud. Check the license before building a resellable product on top of it. Skip it if you want a one-command install: self-hosting means running Docker Compose with a database and sto
+- **Choose Big-AGI if:** you regularly compare answers from multiple models on the same prompt and want that built into the interface rather than switching tabs. Skip it if you only use one model, because the compare workflow would sit unused.
+- **Choose NextChat if:** you want a very fast self-hosted setup -- one Vercel click and an API key -- and do not need a plugin marketplace. Skip it for a public deployment you cannot keep protected and updated: its latest tagged release dates from 29 July 2025 and NVD lists several flaws for it (see 
+- **Choose Page Assist if:** you want a local-model chat that lives in your browser sidebar and can read the page you are looking at, with zero desktop install. Skip it if you want a standalone app or a server several people share, because it lives inside one browser.
+- **Choose Chatbox if:** you want one app that works the same way on your phone, laptop, and desktop, with the option to pay for a hosted plan instead of managing your own API keys. Skip it if you need a self-hosted server for a team, because Chatbox is a client app.
+- Is LobeChat (LobeHub) free to use?
+- Yes, for self-hosting. LobeChat is free to run yourself under the LobeHub Community License, including commercial use without modifying the source code. Per the LICENSE file, developing and distributing a derivative work requires a commercial license from LobeHub. LobeHub also sells hosted LobeHub C
+- No. Big-AGI is MIT-licensed and free to self-host with your own API keys. Big-AGI Pro (a paid plan, listed at $10.99 per month or $108 per year at the last refresh; current pricing on big-agi.com) is an optional plan for the hosted version that adds cloud backup and multi-device sync; it is not requ
+- The free Chatbox app is the open-source GPLv3 client -- you supply your own API keys (OpenAI, Anthropic, Ollama, etc.) at no cost. Chatbox AI is the company\'s hosted service layered on top, selling API access and extra features (web search, document chat) through paid Lite, Pro, and Pro+ plans inst
+- Is LobeChat the same as LobeHub?
+- Yes. LobeChat is the earlier name: the repository formerly at github.com/lobehub/lobe-chat now redirects to github.com/lobehub/lobehub, and its README is titled LobeHub. This guide keeps the name LobeChat in headings because many people still search for it.
+- What are the best alternatives to NextChat or LobeChat in this guide?
+- It depends on what you want to change. If NextChat feels too bare, LobeChat (LobeHub) adds an agent builder and a marketplace, and Big-AGI adds side-by-side model comparison. If LobeChat feels too heavy to self-host, NextChat has the smaller footprint according to its README. If you prefer an instal
+- Lobe Chat vs NextChat: which AI chat app should I choose?
+- Choose LobeChat (also written Lobe Chat, now developed as LobeHub) if you want agents, a marketplace and team sign-in and can run a heavier self-hosted stack with a database and storage. Choose NextChat for a lighter one-click Vercel deploy, but check its published NVD flaws first: its latest tagged
+- How do I connect these apps to a local Ollama server?
+- Start Ollama, then add its address (http://localhost:11434 by default) as an Ollama or OpenAI-compatible provider in the app. Per the Ollama FAQ, Ollama binds to 127.0.0.1 by default and allows browser requests from 127.0.0.1 and 0.0.0.0; another web origin, such as a self-hosted web app on a differ
+- Do these apps have published security advisories?
+- Yes, three of them. GitHub lists advisories for LobeChat (LobeHub) and Big-AGI, and NVD lists CVEs for NextChat up to v2.16.1; the Security Advisories section names each advisory, the affected versions and the fixed versions. At the last refresh GitHub listed no published advisory for Page Assist or
+- [LobeHub Contributors. (2026). "LobeHub GitHub Repository (formerly LobeChat)."](https://github.com/lobehub/lobehub) -- Source code, license text, deployment documentation and security advisories.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- Default bind address, OLLAMA_HOST and OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Page Assist Documentation."](https://docs.pageassist.xyz) -- Providers, knowledge base, internet search and MCP.
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist and Chatbox compared: license, platforms, prices, security advisories and NextChat alternatives.
+- Self-hostable chat UI with an agent builder and a marketplace for agents, MCP servers and skills. 
+- Is LobeChat (LobeHub) free to use?
+- Yes, for self-hosting. LobeChat is free to run yourself under the LobeHub Community License, including commercial use without modifying the source code. Per the LICENSE file, developing and distributing a derivative work requires a commercial license from LobeHub. LobeHub also sells hosted LobeHub C
+- No. Big-AGI is MIT-licensed and free to self-host with your own API keys. Big-AGI Pro (a paid plan, listed at $10.99 per month or $108 per year at the last refresh; current pricing on big-agi.com) is an optional plan for the hosted version that adds cloud backup and multi-device sync; it is not requ
+- The free Chatbox app is the open-source GPLv3 client -- you supply your own API keys (OpenAI, Anthropic, Ollama, etc.) at no cost. Chatbox AI is the company\'s hosted service layered on top, selling API access and extra features (web search, document chat) through paid Lite, Pro, and Pro+ plans inst
+- Not that we found. LobeChat is built by LobeHub, Big-AGI by an independent open-source maintainer (Enrico Ros), NextChat by the ChatGPTNextWeb GitHub organisation, Page Assist by an independent developer, and Chatbox by its own team. We found no link between these five projects.
+- . Star count reflects popularity and history, not necessarily current feature depth or maintenance activity.
+- Is LobeChat the same as LobeHub?
+- Yes. LobeChat is the earlier name: the repository formerly at github.com/lobehub/lobe-chat now redirects to github.com/lobehub/lobehub, and its README is titled LobeHub. This guide keeps the name LobeChat in headings because many people still search for it.
+- What are the best alternatives to NextChat or LobeChat in this guide?
+- It depends on what you want to change. If NextChat feels too bare, LobeChat (LobeHub) adds an agent builder and a marketplace, and Big-AGI adds side-by-side model comparison. If LobeChat feels too heavy to self-host, NextChat has the smaller footprint according to its README. If you prefer an instal
+- Lobe Chat vs NextChat: which AI chat app should I choose?
+- Choose LobeChat (also written Lobe Chat, now developed as LobeHub) if you want agents, a marketplace and team sign-in and can run a heavier self-hosted stack with a database and storage. Choose NextChat for a lighter one-click Vercel deploy, but check its published NVD flaws first: its latest tagged
+- How do I connect these apps to a local Ollama server?
+- Start Ollama, then add its address (http://localhost:11434 by default) as an Ollama or OpenAI-compatible provider in the app. Per the Ollama FAQ, Ollama binds to 127.0.0.1 by default and allows browser requests from 127.0.0.1 and 0.0.0.0; another web origin, such as a self-hosted web app on a differ
+- Do these apps have published security advisories?
+- Yes, three of them. GitHub lists advisories for LobeChat (LobeHub) and Big-AGI, and NVD lists CVEs for NextChat up to v2.16.1; the Security Advisories section names each advisory, the affected versions and the fixed versions. At the last refresh GitHub listed no published advisory for Page Assist or
+- LobeChat (LobeHub) vs. Big-AGI vs. NextChat vs. Page Assist vs. Chatbox: Vergleich 2026
+- LobeChat/LobeHub vs Big-AGI vs NextChat vs Chatbox (2026)
+- LobeChat (inzwischen als LobeHub weiterentwickelt), Big-AGI, NextChat, Page Assist und Chatbox sind fünf Chat-Oberflächen für KI-Modelle -- manche nur cloudbasiert, die meisten lassen sich zusätzlich mit einem lokalen Modellserver wie Ollama oder LM Studio verbinden. Sie lösen ein anderes Problem al
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist und Chatbox im Vergleich: Lizenz, Plattformen, Preise, Sicherheitshinweise und NextChat-Alternativen.
+- **Jede App passt zu einer anderen Aufgabe: LobeChat (jetzt LobeHub) für Agenten und einen Marktplatz, Big-AGI zum Vergleichen von Modellen, NextChat für Ein-Klick-Deploys auf Vercel, Page Assist als Browser-Sidebar für lokale Modelle und Chatbox für native Desktop- und Mobil-Apps.**
+- LobeChat (LobeHub): Polierte Oberfläche, Agent-Marktplatz
+- Sicherheitshinweise: Was die Projekte veröffentlicht haben
+- LobeChat (LobeHub) bietet eine polierte Oberfläche und einen Agent-Marktplatz, Big-AGI vergleicht mehrere Modelle nebeneinander, NextChat ist auf leichtgewichtiges Ein-Klick-Self-Hosting ausgelegt, Page Assist macht den Browser zur Sidebar für lokale Modelle, und Chatbox bietet native Apps für Windo
+-  GitHub-Sterne): eine funktionsreiche Oberfläche, inzwischen als LobeHub weiterentwickelt, mit Agent-Builder und einem Marktplatz für Agenten, MCP-Server und Skills, aber die Lizenz ist die LobeHub Community License, nicht reines MIT -- kommerzielle Nutzung ist erlaubt, solange der Quellcode nicht v
+- **Sicherheit:** Für LobeChat (LobeHub), Big-AGI und NextChat (bis v2.16.1) gibt es veröffentlichte Advisories; bei der letzten Aktualisierung listete GitHub keine für Page Assist oder Chatbox. Siehe unten „Sicherheitshinweise“ und betreiben Sie ein Release, das neuer ist als die dort genannten behob
+- [LobeChat (LobeHub)](https://lobehub.com)
+- Web, Desktop, Mobil, Self-Host (Docker/Vercel)
+- LobeChat (LobeHub): Polierte Oberfläche mit Agent-Marktplatz
+- **LobeChat, inzwischen als LobeHub weiterentwickelt, ist eine selbst hostbare Chat-Oberfläche mit 
+-  GitHub-Sternen, einem Agent-Builder und einem Marktplatz für Agenten, MCP-Server und Skills.** Repository und README tragen jetzt den Namen LobeHub ([lobehub/lobehub auf GitHub](https://github.com/lobehub/lobehub)); dieser Leitfaden behält in Überschriften den Namen LobeChat bei, weil viele Mensche
+- - **Marktplatz**: Agenten, MCP-Server und Skills auf lobehub.com durchstöbern und dem eigenen Workspace hinzufügen oder eigene veröffentlichen, laut README.
+- - **Wissensdatenbank und Websuche**: Der Self-Hosting-Leitfaden hat Einrichtungsseiten für beides, und der Docker-Compose-Stack enthält einen SearXNG-Suchdienst.
+- - **Anmeldeoptionen für Teams**: Der Self-Hosting-Leitfaden dokumentiert mehrere Authentifizierungsanbieter, zum Beispiel generisches OIDC, Keycloak und Okta.
+- **Self-Hosting ist keine Ein-Zeilen-Installation mehr.** Das aktuelle [LobeHub-README](https://github.com/lobehub/lobehub) empfiehlt Docker Compose, das LobeHub zusammen mit PostgreSQL, Redis, RustFS-Dateispeicher, SearXNG-Suche und einem Agent-Gateway startet, und nennt One-Click-Deploy-Schaltfläch
+- **LobeHub Cloud** ist die gehostete Version des Unternehmens für alle, die nicht selbst hosten wollen. Zum Stand der letzten Aktualisierung (siehe Datum „Zuletzt aktualisiert“) nannte die [Preisseite](https://lobehub.com/pricing) einen kostenlosen Plan mit einmaligem Testguthaben (und einer Gebühr v
+- **Letztes Upstream-Update:** 22. Dezember 2026 ([lobehub/lobehub auf GitHub](https://github.com/lobehub/lobehub)); das neueste Release war zu diesem Zeitpunkt v2.3.11 vom 20. Dezember 2026.
+- # LobeChat wird jetzt im Repository lobehub/lobehub weiterentwickelt (Docker-Image: lobehub/lobehub).\n# Dessen README empfiehlt Docker Compose (Setup-Skript, dann docker compose up -d), keinen Einzeiler mit docker run und nur einem API-Schlüssel.\n# Offizielle Anleitung: https://lobehub.com/docs/se
+- - **20+ Anbieter, Hunderte Modelle**: Laut README 20+ Anbieter, und die Startseite von big-agi.com nennt 800+ Modelle, darunter OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek und jeder OpenAI-kompatible Endpunkt (einschließlich lokalem Ollama oder LM Studio).
+- Big-AGI ist kostenlos selbst zu hosten (Docker oder Vercel) mit eigenen API-Schlüsseln, ohne Nutzungsgebühren durch Big-AGI selbst. **Big-AGI Pro** ist ein optionaler Plan für die gehostete Version auf [big-agi.com](https://big-agi.com), zum Stand der letzten Aktualisierung (siehe Datum „Zuletzt akt
+- **Letztes Upstream-Update:** 22. Dezember 2026 ([enricoros/big-AGI auf GitHub](https://github.com/enricoros/big-AGI)); das neueste Release war zu diesem Zeitpunkt v2.1.4 vom 14. Dezember 2026, das laut [Änderungsprotokoll](https://big-agi.com/changes) Sicherheitskorrekturen für HTML-, SVG- und Merma
+-  GitHub-Sternen -- ausgelegt auf eine kleine Erstladung (laut README rund 100 KB) und einen Ein-Klick-Vercel-Deploy-Button.** Das README nennt Unterstützung für Claude, DeepSeek, GPT und Gemini sowie eine konfigurierbare API-Basis-URL. Eine Einrichtung mit Ollama oder LM Studio beschreibt das README
+- - **Suche, Wissensdatenbank und MCP**: Die [Page-Assist-Dokumentation](https://docs.pageassist.xyz) beschreibt Websuche über mehrere Suchmaschinen, eine Wissensdatenbank für PDF-, DOCX-, TXT-, CSV- und Markdown-Dateien (sie benötigt ein Embedding-Modell, das Sie ebenfalls betreiben) sowie MCP-Server
+- **Letztes Upstream-Update:** 20. Dezember 2026 ([n4ze3m/page-assist auf GitHub](https://github.com/n4ze3m/page-assist)); das neueste Release war zu diesem Zeitpunkt v1.5.97 vom 20. Dezember 2026.
+- - **Unterstützung lokaler Modelle**: Verbindung zu Ollama oder jedem OpenAI-kompatiblen lokalen Server, genauso wie zu einem Cloud-Anbieter; laut den Release Notes zu v1.25.0 (10. Dezember 2026) hat die Desktop-App außerdem eine Einstellungsseite „Local Models“, die Ollama- und LM-Studio-Modelle erk
+- - **Wissensdatenbanken und Spracheingabe**: Die Notes zu v1.25.0 erwähnen außerdem ein On-Device-Embedding-Modell für Wissensdatenbanken und Spracheingabe.
+- Chatbox ist auch ein kommerzielles Produkt: **Chatbox AI**, der gehostete Dienst des Unternehmens, verkauft API-Zugang und zusätzliche Funktionen zusätzlich zur kostenlosen App. Pläne laut [Chatbox-Preisseite](https://chatboxai.app/en/pricing) zum Stand der letzten Aktualisierung (siehe Datum „Zulet
+- **Letztes Upstream-Update:** 18. Dezember 2026 ([chatboxai/chatbox auf GitHub](https://github.com/chatboxai/chatbox)); das neueste Release war zu diesem Zeitpunkt v1.25.1 vom 18. Dezember 2026.
+- Sicherheitshinweise: Was die Projekte veröffentlicht haben
+- Sicherheitshinweise (Advisories) zeigen, wie ein Projekt mit gemeldeten Schwachstellen umgeht; sie sind kein Qualitätsranking, und eine App ohne veröffentlichten Hinweis ist nicht nachweislich frei von Schwachstellen. Die folgenden Einträge stammen von der GitHub-Security-Seite des jeweiligen Projek
+- - **LobeChat (LobeHub):** Die [GitHub-Security-Seite](https://github.com/lobehub/lobehub/security/advisories) listet mehrere veröffentlichte Advisories. Die zwei jüngsten bei der letzten Aktualisierung: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97)
+- - **Big-AGI:** GitHub listet vier am 15. Dezember 2026 veröffentlichte Advisories für Versionen bis 2.1.3, alle behoben in 2.1.4: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (HTML-Blöcke konnten Skripte ausführen; hoch), [GHSA-8w5p-f8vm-hvv2](h
+- - **NextChat:** Die NVD führt mehrere CVEs für Versionen bis v2.16.1, das neueste getaggte Release, darunter [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (v2.15.8 bis v2.16.1: eine Proxy-URL-Prüfung, über die ein Angreifer den OpenAI-API-Schlüssel des Servers erlangen kann), CVE
+- - **Page Assist und Chatbox:** Bei der letzten Aktualisierung listete die GitHub-Security-Seite beider Projekte kein veröffentlichtes Advisory. Das beschreibt, was veröffentlicht ist, und ist kein Sicherheitsaudit.
+- Betreiben Sie ein Release, das neuer ist als die oben genannten behobenen Versionen, halten Sie eine selbst gehostete Instanz hinter einem Login oder einem VPN und geben Sie jeder App einen API-Schlüssel mit Ausgabenlimit.
+- Wählen Sie die App passend zu Ihrem Bedarf -- ein Agent-Marktplatz, Multi-Modell-Vergleich, den schnellsten Deploy, Browser-Komfort oder plattformübergreifende native Apps mit einem Bezahlplan, den Sie auch einem nicht-technischen Familienmitglied geben können.
+- **Wählen Sie LobeChat, wenn:** Sie eine polierte, funktionsreiche Oberfläche wollen und mit Self-Hosting oder LobeHub Cloud einverstanden sind. Prüfen Sie die Lizenz, bevor Sie ein weiterverkaufbares Produkt darauf aufbauen. Verzichten Sie darauf, wenn Sie eine Ein-Befehl-Installation wollen: Self-H
+- **Wählen Sie Big-AGI, wenn:** Sie regelmäßig Antworten mehrerer Modelle auf denselben Prompt vergleichen und das direkt in der Oberfläche haben wollen, statt Tabs zu wechseln. Verzichten Sie darauf, wenn Sie nur ein Modell nutzen, denn der Vergleichs-Workflow bliebe ungenutzt.
+- **Wählen Sie NextChat, wenn:** Sie ein sehr schnelles Self-Hosted-Setup wollen -- ein Vercel-Klick und ein API-Schlüssel -- und keinen Plugin-Marktplatz brauchen. Verzichten Sie bei einem öffentlichen Deployment darauf, das Sie nicht geschützt und aktuell halten können: Das letzte getaggte Release s
+- **Wählen Sie Page Assist, wenn:** Sie einen Chat mit lokalem Modell direkt in der Browser-Sidebar wollen, der die aktuell angezeigte Seite lesen kann, ganz ohne Desktop-Installation. Verzichten Sie darauf, wenn Sie eine eigenständige App oder einen Server für mehrere Personen wollen, denn es lebt in
+- **Wählen Sie Chatbox, wenn:** Sie eine App wollen, die auf Handy, Laptop und Desktop gleich funktioniert, mit der Option, statt eigener API-Schlüssel für einen gehosteten Plan zu bezahlen. Verzichten Sie darauf, wenn Sie einen selbst gehosteten Server für ein Team brauchen, denn Chatbox ist eine Cli
+- Ist LobeChat (LobeHub) kostenlos nutzbar?
+- Ja, für Self-Hosting. LobeChat lässt sich unter der LobeHub Community License kostenlos selbst betreiben, einschließlich kommerzieller Nutzung ohne Änderung des Quellcodes. Laut LICENSE-Datei ist für die Entwicklung und den Vertrieb eines abgeleiteten Werks eine kommerzielle Lizenz von LobeHub nötig
+- Nein. Big-AGI ist MIT-lizenziert und kostenlos mit eigenen API-Schlüsseln selbst zu hosten. Big-AGI Pro (kostenpflichtig, zum Stand der letzten Aktualisierung mit 10,99 $ pro Monat oder 108 $ pro Jahr gelistet; aktuelle Preise auf big-agi.com) ist ein optionaler Plan für die gehostete Version mit Cl
+- Die kostenlose Chatbox-App ist der Open-Source-Client unter GPLv3 -- Sie bringen eigene API-Schlüssel (OpenAI, Anthropic, Ollama usw.) kostenlos mit. Chatbox AI ist der darauf aufbauende gehostete Dienst des Unternehmens, der API-Zugang und Zusatzfunktionen (Websuche, Dokument-Chat) über kostenpflic
+- Ist LobeChat dasselbe wie LobeHub?
+- Ja. LobeChat ist der frühere Name: Das Repository, das früher unter github.com/lobehub/lobe-chat lag, leitet jetzt auf github.com/lobehub/lobehub weiter, und das README trägt den Titel LobeHub. Dieser Leitfaden behält in Überschriften den Namen LobeChat bei, weil viele Menschen weiterhin danach such
+- Welche Alternativen zu NextChat oder LobeChat gibt es in diesem Leitfaden?
+- Das hängt davon ab, was Sie ändern möchten. Wirkt NextChat zu schlicht, bringt LobeChat (LobeHub) einen Agent-Builder und einen Marktplatz mit, Big-AGI den Modellvergleich nebeneinander. Ist LobeChat zu aufwendig zu hosten, hat NextChat laut README den kleineren Footprint. Wenn Sie eine installierte
+- Lobe Chat vs NextChat: Welche KI-Chat-App sollte ich wählen?
+- Wählen Sie LobeChat (auch Lobe Chat geschrieben, heute als LobeHub entwickelt), wenn Sie Agenten, einen Marktplatz und Team-Anmeldung wollen und einen schwereren selbst gehosteten Stack mit Datenbank und Speicher betreiben können. Wählen Sie NextChat für ein leichteres Ein-Klick-Deployment auf Verce
+- Wie verbinde ich diese Apps mit einem lokalen Ollama-Server?
+- Starten Sie Ollama und tragen Sie dessen Adresse (standardmäßig http://localhost:11434) in der App als Ollama- oder OpenAI-kompatiblen Anbieter ein. Laut Ollama-FAQ bindet Ollama standardmäßig an 127.0.0.1 und erlaubt Browser-Anfragen von 127.0.0.1 und 0.0.0.0; eine andere Web-Origin, etwa eine selb
+- Haben diese Apps veröffentlichte Sicherheitshinweise?
+- Ja, drei davon. GitHub listet Advisories für LobeChat (LobeHub) und Big-AGI, und die NVD führt CVEs für NextChat bis v2.16.1; der Abschnitt „Sicherheitshinweise“ nennt jedes Advisory, die betroffenen und die behobenen Versionen. Bei der letzten Aktualisierung listete GitHub für Page Assist und Chatb
+- [LobeHub-Mitwirkende. (2026). "LobeHub GitHub Repository (früher LobeChat)."](https://github.com/lobehub/lobehub) -- Quellcode, Lizenztext, Deployment-Dokumentation und Sicherheitshinweise.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- Standard-Bind-Adresse, OLLAMA_HOST und OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Page-Assist-Dokumentation."](https://docs.pageassist.xyz) -- Anbieter, Wissensdatenbank, Internetsuche und MCP.
+- LobeChat (LobeHub) vs. Big-AGI vs. NextChat vs. Page Assist vs. Chatbox: Vergleich 2026
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist und Chatbox im Vergleich: Lizenz, Plattformen, Preise, Sicherheitshinweise und NextChat-Alternativen.
+- Selbst hostbare Chat-Oberfläche mit Agent-Builder und einem Marktplatz für Agenten, MCP-Server und Skills. 
+- Ist LobeChat (LobeHub) kostenlos nutzbar?
+- Ja, für Self-Hosting. LobeChat lässt sich unter der LobeHub Community License kostenlos selbst betreiben, einschließlich kommerzieller Nutzung ohne Änderung des Quellcodes. Laut LICENSE-Datei ist für die Entwicklung und den Vertrieb eines abgeleiteten Werks eine kommerzielle Lizenz von LobeHub nötig
+- Nein. Big-AGI ist MIT-lizenziert und kostenlos mit eigenen API-Schlüsseln selbst zu hosten. Big-AGI Pro (kostenpflichtig, zum Stand der letzten Aktualisierung mit 10,99 $ pro Monat oder 108 $ pro Jahr gelistet; aktuelle Preise auf big-agi.com) ist ein optionaler Plan für die gehostete Version mit Cl
+- Ja. NextChat hat einen Ein-Klick-Vercel-Deploy-Button im GitHub-README -- API-Schlüssel als Umgebungsvariable hinzufügen, und die App ist laut README in unter 1 Minute auf einer Vercel-URL live, ohne Docker-Container oder Server zu verwalten.
+- Ja, wenn Sie es mit einem lokalen Ollama-Server oder Chromes integriertem On-Device-Modell verbinden. Laut README erhebt Page Assist keine personenbezogenen Daten und kontaktiert nur bei der Teilen-Funktion einen von Page Assist betriebenen Server, die sich in den Einstellungen abschalten lässt. Cha
+- Die kostenlose Chatbox-App ist der Open-Source-Client unter GPLv3 -- Sie bringen eigene API-Schlüssel (OpenAI, Anthropic, Ollama usw.) kostenlos mit. Chatbox AI ist der darauf aufbauende gehostete Dienst des Unternehmens, der API-Zugang und Zusatzfunktionen (Websuche, Dokument-Chat) über kostenpflic
+- Alle fünf lassen sich auf einen lokalen Modellserver (Ollama, LM Studio) richten, sodass die Inferenz auf Ihrem Rechner bleibt, da alle OpenAI-kompatible lokale Endpunkte unterstützen. Das macht nicht jeden Teil offlinefähig: LobeChat und Big-AGI laufen als Server, den Sie selbst betreiben, und Such
+- Nicht, soweit wir feststellen konnten. LobeChat wird von LobeHub gebaut, Big-AGI von einem unabhängigen Open-Source-Maintainer (Enrico Ros), NextChat von der GitHub-Organisation ChatGPTNextWeb, Page Assist von einem unabhängigen Entwickler und Chatbox vom eigenen Team. Wir haben keine Verbindung zwi
+-  Sternen, gefolgt von LobeChat mit 
+- . Die Sternezahl spiegelt Popularität und Historie wider, nicht zwangsläufig aktuelle Funktionstiefe oder Wartungsaktivität.
+- Ist LobeChat dasselbe wie LobeHub?
+- Ja. LobeChat ist der frühere Name: Das Repository, das früher unter github.com/lobehub/lobe-chat lag, leitet jetzt auf github.com/lobehub/lobehub weiter, und das README trägt den Titel LobeHub. Dieser Leitfaden behält in Überschriften den Namen LobeChat bei, weil viele Menschen weiterhin danach such
+- Welche Alternativen zu NextChat oder LobeChat gibt es in diesem Leitfaden?
+- Das hängt davon ab, was Sie ändern möchten. Wirkt NextChat zu schlicht, bringt LobeChat (LobeHub) einen Agent-Builder und einen Marktplatz mit, Big-AGI den Modellvergleich nebeneinander. Ist LobeChat zu aufwendig zu hosten, hat NextChat laut README den kleineren Footprint. Wenn Sie eine installierte
+- Lobe Chat vs NextChat: Welche KI-Chat-App sollte ich wählen?
+- Wählen Sie LobeChat (auch Lobe Chat geschrieben, heute als LobeHub entwickelt), wenn Sie Agenten, einen Marktplatz und Team-Anmeldung wollen und einen schwereren selbst gehosteten Stack mit Datenbank und Speicher betreiben können. Wählen Sie NextChat für ein leichteres Ein-Klick-Deployment auf Verce
+- Wie verbinde ich diese Apps mit einem lokalen Ollama-Server?
+- Starten Sie Ollama und tragen Sie dessen Adresse (standardmäßig http://localhost:11434) in der App als Ollama- oder OpenAI-kompatiblen Anbieter ein. Laut Ollama-FAQ bindet Ollama standardmäßig an 127.0.0.1 und erlaubt Browser-Anfragen von 127.0.0.1 und 0.0.0.0; eine andere Web-Origin, etwa eine selb
+- Haben diese Apps veröffentlichte Sicherheitshinweise?
+- Ja, drei davon. GitHub listet Advisories für LobeChat (LobeHub) und Big-AGI, und die NVD führt CVEs für NextChat bis v2.16.1; der Abschnitt „Sicherheitshinweise“ nennt jedes Advisory, die betroffenen und die behobenen Versionen. Bei der letzten Aktualisierung listete GitHub für Page Assist und Chatb
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox : comparatif 2026
+- LobeChat/LobeHub vs Big-AGI vs NextChat vs Chatbox (2026)
+- LobeChat (désormais développé sous le nom LobeHub), Big-AGI, NextChat, Page Assist et Chatbox sont cinq interfaces de chat pour dialoguer avec des modèles d\'IA -- certaines uniquement en cloud, la plupart pouvant aussi se connecter à un serveur de modèle local comme Ollama ou LM Studio. Elles résol
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist et Chatbox comparés : licence, plateformes, prix, avis de sécurité et alternatives à NextChat.
+- **Chaque application a son usage : LobeChat (LobeHub) pour les agents et une marketplace, Big-AGI pour comparer des modèles, NextChat pour déployer sur Vercel en un clic, Page Assist pour une barre latérale locale, Chatbox pour des apps natives de bureau et mobiles.**
+- LobeChat (LobeHub) : interface soignée, marketplace d\'agents
+- Avis de sécurité : ce que chaque projet a publié
+- LobeChat (LobeHub) offre une interface soignée et une marketplace d\'agents, Big-AGI compare plusieurs modèles côte à côte, NextChat est conçu pour un auto-hébergement léger en un clic, Page Assist transforme le navigateur en barre latérale pour modèles locaux, et Chatbox propose des applications na
+-  étoiles GitHub) : une interface riche en fonctionnalités, désormais développée sous le nom LobeHub, avec créateur d\'agents et marketplace d\'agents, de serveurs MCP et de skills, mais sa licence est la LobeHub Community License, pas MIT pur -- l\'usage commercial est autorisé sans modifier le code
+- **Sécurité :** des avis de sécurité sont publiés pour LobeChat (LobeHub), Big-AGI et NextChat (jusqu\'à la v2.16.1) ; lors de la dernière actualisation, GitHub n\'en listait aucun pour Page Assist ni Chatbox. Voir « Avis de sécurité » plus bas, et utilisez une version plus récente que les versions c
+- [LobeChat (LobeHub)](https://lobehub.com)
+- Web, bureau, mobile, auto-hébergé (Docker/Vercel)
+- LobeChat (LobeHub) : interface soignée avec marketplace d\'agents
+- **LobeChat, désormais développé sous le nom LobeHub, est une interface de chat auto-hébergeable avec 
+-  étoiles GitHub, un créateur d\'agents et une marketplace d\'agents, de serveurs MCP et de skills.** Le dépôt et le README portent désormais le nom LobeHub ([lobehub/lobehub sur GitHub](https://github.com/lobehub/lobehub)) ; ce guide conserve le nom LobeChat dans les titres, car beaucoup de personne
+- - **Marketplace** : parcourez des agents, serveurs MCP et skills sur lobehub.com et ajoutez-les à votre espace de travail, ou publiez les vôtres, selon le README.
+- - **Base de connaissances et recherche web** : le guide d\'auto-hébergement contient des pages de configuration pour les deux, et la pile Docker Compose inclut un service de recherche SearXNG.
+- - **Options de connexion pour les équipes** : le guide d\'auto-hébergement documente plusieurs fournisseurs d\'authentification, par exemple OIDC générique, Keycloak et Okta.
+- **L\'auto-hébergement n\'est plus une installation en une ligne.** Le [README de LobeHub](https://github.com/lobehub/lobehub) actuel recommande Docker Compose, qui démarre LobeHub avec PostgreSQL, Redis, le stockage de fichiers RustFS, la recherche SearXNG et une passerelle d\'agents, et il liste de
+- **LobeHub Cloud** est la version hébergée de l\'entreprise pour ceux qui ne veulent pas s\'auto-héberger. Lors de la dernière actualisation (voir la date de mise à jour), sa [page tarifaire](https://lobehub.com/pricing) affichait un plan gratuit avec des crédits d\'essai uniques (et des frais de 0,0
+- **Dernière mise à jour en amont :** 22 décembre 2026 ([lobehub/lobehub sur GitHub](https://github.com/lobehub/lobehub)) ; la dernière version était alors la v2.3.11 du 20 décembre 2026.
+- # LobeChat est désormais développé dans le dépôt lobehub/lobehub (image Docker : lobehub/lobehub).\n# Son README recommande Docker Compose (script d\'installation, puis docker compose up -d), et non un docker run en une ligne avec seulement une clé API.\n# Guide officiel : https://lobehub.com/docs/s
+- - **20+ fournisseurs, des centaines de modèles** : selon le README, 20+ fournisseurs, et la page d\'accueil de big-agi.com annonce 800+ modèles, dont OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek et tout point de terminaison compatible OpenAI (y compris Ollama ou LM Studio local).
+- Big-AGI est gratuit à auto-héberger (Docker ou Vercel) avec vos propres clés API, sans frais d\'utilisation de la part de Big-AGI. **Big-AGI Pro** est une offre optionnelle pour la version hébergée sur [big-agi.com](https://big-agi.com), affichée à 10,99 $ par mois, ou 108 $ par an (environ 9 $ par 
+- **Dernière mise à jour en amont :** 22 décembre 2026 ([enricoros/big-AGI sur GitHub](https://github.com/enricoros/big-AGI)) ; la dernière version était alors la v2.1.4 du 14 décembre 2026, qui, selon son [journal des modifications](https://big-agi.com/changes), inclut des correctifs de sécurité pour
+-  étoiles GitHub -- construite autour d\'un chargement initial réduit (environ 100 Ko selon le README) et d\'un bouton de déploiement Vercel en un clic.** Son README cite la prise en charge de Claude, DeepSeek, GPT et Gemini ainsi qu\'une URL de base d\'API configurable. Il ne décrit pas de configura
+- - **Recherche, base de connaissances et MCP** : la [documentation de Page Assist](https://docs.pageassist.xyz) décrit une recherche web via plusieurs moteurs, une base de connaissances pour fichiers PDF, DOCX, TXT, CSV et Markdown (elle exige un modèle d\'embeddings que vous exécutez aussi) et des s
+- **Dernière mise à jour en amont :** 20 décembre 2026 ([n4ze3m/page-assist sur GitHub](https://github.com/n4ze3m/page-assist)) ; la dernière version était alors la v1.5.97 du 20 décembre 2026.
+- - **Support des modèles locaux** : connexion à Ollama ou tout serveur local compatible OpenAI, de la même façon qu\'un fournisseur cloud ; selon les notes de version de la v1.25.0 (10 décembre 2026), l\'application de bureau dispose aussi d\'une page de réglages « Local Models » qui détecte les modè
+- - **Bases de connaissances et saisie vocale** : les mêmes notes de la v1.25.0 mentionnent un modèle d\'embeddings sur l\'appareil pour les bases de connaissances et la saisie vocale.
+- Chatbox est aussi un produit commercial : **Chatbox AI**, le service hébergé de l\'entreprise, vend accès API et fonctionnalités supplémentaires en plus de l\'application gratuite. Offres listées sur la [page tarifaire de Chatbox](https://chatboxai.app/en/pricing) lors de la dernière actualisation (
+- **Dernière mise à jour en amont :** 18 décembre 2026 ([chatboxai/chatbox sur GitHub](https://github.com/chatboxai/chatbox)) ; la dernière version était alors la v1.25.1 du 18 décembre 2026.
+- Avis de sécurité : ce que chaque projet a publié
+- Les avis de sécurité (advisories) montrent comment un projet traite les failles signalées ; ils ne constituent pas un classement de qualité, et une application sans avis publié n\'est pas prouvée exempte de failles. Les entrées ci-dessous proviennent de la page Security GitHub de chaque projet et de
+- - **LobeChat (LobeHub) :** la [page Security de GitHub](https://github.com/lobehub/lobehub/security/advisories) liste plusieurs avis publiés. Les deux plus récents lors de la dernière actualisation : [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97) (1
+- - **Big-AGI :** GitHub liste quatre avis publiés le 15 décembre 2026 pour les versions jusqu\'à 2.1.3, tous corrigés en 2.1.4 : [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (des blocs HTML pouvaient exécuter du script ; élevé), [GHSA-8w5p-f8vm-h
+- - **NextChat :** la NVD recense plusieurs CVE pour les versions jusqu\'à v2.16.1, dernière version taguée, dont [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (v2.15.8 à v2.16.1 : une vérification d\'URL du proxy qui peut permettre à un attaquant d\'obtenir la clé API OpenAI du se
+- - **Page Assist et Chatbox :** lors de la dernière actualisation, la page Security GitHub de ces deux projets ne listait aucun avis publié. Cela décrit ce qui est publié, pas un audit de sécurité.
+- Utilisez une version plus récente que les versions corrigées citées ci-dessus, gardez une instance auto-hébergée derrière une connexion ou un VPN, et donnez à chaque application une clé API avec une limite de dépense.
+- Faites correspondre l\'application à votre besoin réel -- une marketplace d\'agents, une comparaison multi-modèle, le déploiement le plus rapide, le confort du navigateur, ou des applications natives multiplateformes avec une offre payante que vous pouvez confier à un membre de la famille non techni
+- **Choisissez LobeChat si :** vous voulez une interface soignée et riche en fonctionnalités et êtes prêt à l\'auto-héberger ou à payer LobeHub Cloud. Vérifiez la licence avant de construire un produit revendable dessus. À éviter si vous voulez une installation en une commande : l\'auto-hébergement im
+- **Choisissez Big-AGI si :** vous comparez régulièrement les réponses de plusieurs modèles sur le même prompt et voulez cela intégré à l\'interface plutôt que de changer d\'onglet. À éviter si vous n\'utilisez qu\'un seul modèle, car le flux de comparaison resterait inutilisé.
+- **Choisissez NextChat si :** vous voulez une configuration auto-hébergée très rapide -- un clic Vercel et une clé API -- sans avoir besoin d\'une marketplace de plugins. À éviter pour un déploiement public que vous ne pouvez pas protéger et maintenir à jour : sa dernière version taguée date du 29 ju
+- **Choisissez Page Assist si :** vous voulez un chat avec modèle local qui vit dans la barre latérale de votre navigateur et peut lire la page que vous consultez, sans aucune installation desktop. À éviter si vous voulez une application autonome ou un serveur partagé par plusieurs personnes, car elle
+- **Choisissez Chatbox si :** vous voulez une application qui fonctionne pareil sur votre téléphone, ordinateur portable et desktop, avec l\'option de payer une offre hébergée plutôt que de gérer vos propres clés API. À éviter si vous avez besoin d\'un serveur auto-hébergé pour une équipe, car Chatbox
+- LobeChat (LobeHub) est-il gratuit ?
+- Oui, pour l\'auto-hébergement. LobeChat est gratuit à exécuter vous-même sous la LobeHub Community License, y compris pour un usage commercial sans modifier le code source. Selon le fichier LICENSE, développer et distribuer une œuvre dérivée nécessite une licence commerciale de LobeHub. LobeHub vend
+- Non. Big-AGI est sous licence MIT et gratuit à auto-héberger avec vos propres clés API. Big-AGI Pro (payant, affiché à 10,99 $ par mois ou 108 $ par an lors de la dernière actualisation ; tarifs actuels sur big-agi.com) est une offre optionnelle pour la version hébergée, avec sauvegarde cloud et syn
+- L\'application Chatbox gratuite est le client open source sous GPLv3 -- vous apportez vos propres clés API (OpenAI, Anthropic, Ollama, etc.) gratuitement. Chatbox AI est le service hébergé de l\'entreprise construit par-dessus, vendant accès API et fonctionnalités supplémentaires (recherche web, cha
+- LobeChat est-il la même chose que LobeHub ?
+- Oui. LobeChat est l\'ancien nom : le dépôt autrefois situé à github.com/lobehub/lobe-chat redirige désormais vers github.com/lobehub/lobehub, et son README s\'intitule LobeHub. Ce guide conserve le nom LobeChat dans les titres, car beaucoup de personnes le cherchent encore.
+- Quelles sont les meilleures alternatives à NextChat ou LobeChat dans ce guide ?
+- Cela dépend de ce que vous voulez changer. Si NextChat vous paraît trop sobre, LobeChat (LobeHub) ajoute un créateur d\'agents et une marketplace, et Big-AGI la comparaison de modèles côte à côte. Si LobeChat vous paraît trop lourd à héberger, NextChat a l\'empreinte la plus petite selon son README.
+- Lobe Chat vs NextChat : quelle application de chat IA choisir ?
+- Choisissez LobeChat (aussi écrit Lobe Chat, désormais développé sous le nom LobeHub) si vous voulez des agents, une marketplace et une connexion pour équipes, et pouvez exploiter une pile auto-hébergée plus lourde avec base de données et stockage. Choisissez NextChat pour un déploiement Vercel en un
+- Comment connecter ces applications à un serveur Ollama local ?
+- Démarrez Ollama, puis saisissez son adresse (http://localhost:11434 par défaut) comme fournisseur Ollama ou compatible OpenAI dans l\'application. Selon la FAQ d\'Ollama, Ollama écoute par défaut sur 127.0.0.1 et autorise les requêtes de navigateur provenant de 127.0.0.1 et 0.0.0.0 ; une autre origi
+- Ces applications ont-elles des avis de sécurité publiés ?
+- Oui, trois d\'entre elles. GitHub liste des avis pour LobeChat (LobeHub) et Big-AGI, et la NVD recense des CVE pour NextChat jusqu\'à la v2.16.1 ; la section « Avis de sécurité » nomme chaque avis, les versions touchées et les versions corrigées. Lors de la dernière actualisation, GitHub ne listait 
+- [Contributeurs LobeHub. (2026). "LobeHub GitHub Repository (anciennement LobeChat)."](https://github.com/lobehub/lobehub) -- Code source, texte de licence, documentation de déploiement et avis de sécurité.
+- [Ollama. (2026). "FAQ d\'Ollama."](https://docs.ollama.com/faq) -- Adresse d\'écoute par défaut, OLLAMA_HOST et OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Documentation de Page Assist."](https://docs.pageassist.xyz) -- Fournisseurs, base de connaissances, recherche internet et MCP.
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox : comparatif 2026
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist et Chatbox comparés : licence, plateformes, prix, avis de sécurité et alternatives à NextChat.
+- Interface de chat auto-hébergeable avec créateur d\'agents et marketplace d\'agents, de serveurs MCP et de skills. 
+- LobeChat (LobeHub) est-il gratuit ?
+- Oui, pour l\'auto-hébergement. LobeChat est gratuit à exécuter vous-même sous la LobeHub Community License, y compris pour un usage commercial sans modifier le code source. Selon le fichier LICENSE, développer et distribuer une œuvre dérivée nécessite une licence commerciale de LobeHub. LobeHub vend
+- Non. Big-AGI est sous licence MIT et gratuit à auto-héberger avec vos propres clés API. Big-AGI Pro (payant, affiché à 10,99 $ par mois ou 108 $ par an lors de la dernière actualisation ; tarifs actuels sur big-agi.com) est une offre optionnelle pour la version hébergée, avec sauvegarde cloud et syn
+- Oui. NextChat a un bouton de déploiement Vercel en un clic dans son README GitHub -- ajoutez une clé API comme variable d\'environnement et l\'application est en ligne sur une URL Vercel en moins de 1 minute (selon le README), sans conteneur Docker ni serveur à maintenir.
+- Oui, si vous le connectez à un serveur Ollama local ou au modèle intégré sur l\'appareil de Chrome. Selon le README, Page Assist ne collecte aucune donnée personnelle et ne contacte un serveur exploité par Page Assist que via la fonction de partage, désactivable dans les paramètres. Les requêtes de 
+- L\'application Chatbox gratuite est le client open source sous GPLv3 -- vous apportez vos propres clés API (OpenAI, Anthropic, Ollama, etc.) gratuitement. Chatbox AI est le service hébergé de l\'entreprise construit par-dessus, vendant accès API et fonctionnalités supplémentaires (recherche web, cha
+- Les cinq peuvent être pointées vers un serveur de modèle local (Ollama, LM Studio) pour que l\'inférence reste sur votre machine, toutes prenant en charge les points de terminaison locaux compatibles OpenAI. Cela ne rend pas chaque fonction hors ligne : LobeChat et Big-AGI s\'exécutent comme des ser
+- Certaines de ces applications viennent-elles de la même entreprise ?
+- Pas à notre connaissance. LobeChat est développé par LobeHub, Big-AGI par un mainteneur open source indépendant (Enrico Ros), NextChat par l\'organisation GitHub ChatGPTNextWeb, Page Assist par un développeur indépendant, et Chatbox par sa propre équipe. Nous n\'avons trouvé aucun lien entre ces cin
+-  étoiles, suivi de LobeChat à 
+- . Le nombre d\'étoiles reflète la popularité et l\'historique, pas nécessairement la profondeur fonctionnelle actuelle ou l\'activité de maintenance.
+- LobeChat est-il la même chose que LobeHub ?
+- Oui. LobeChat est l\'ancien nom : le dépôt autrefois situé à github.com/lobehub/lobe-chat redirige désormais vers github.com/lobehub/lobehub, et son README s\'intitule LobeHub. Ce guide conserve le nom LobeChat dans les titres, car beaucoup de personnes le cherchent encore.
+- Quelles sont les meilleures alternatives à NextChat ou LobeChat dans ce guide ?
+- Cela dépend de ce que vous voulez changer. Si NextChat vous paraît trop sobre, LobeChat (LobeHub) ajoute un créateur d\'agents et une marketplace, et Big-AGI la comparaison de modèles côte à côte. Si LobeChat vous paraît trop lourd à héberger, NextChat a l\'empreinte la plus petite selon son README.
+- Lobe Chat vs NextChat : quelle application de chat IA choisir ?
+- Choisissez LobeChat (aussi écrit Lobe Chat, désormais développé sous le nom LobeHub) si vous voulez des agents, une marketplace et une connexion pour équipes, et pouvez exploiter une pile auto-hébergée plus lourde avec base de données et stockage. Choisissez NextChat pour un déploiement Vercel en un
+- Comment connecter ces applications à un serveur Ollama local ?
+- Démarrez Ollama, puis saisissez son adresse (http://localhost:11434 par défaut) comme fournisseur Ollama ou compatible OpenAI dans l\'application. Selon la FAQ d\'Ollama, Ollama écoute par défaut sur 127.0.0.1 et autorise les requêtes de navigateur provenant de 127.0.0.1 et 0.0.0.0 ; une autre origi
+- Ces applications ont-elles des avis de sécurité publiés ?
+- Oui, trois d\'entre elles. GitHub liste des avis pour LobeChat (LobeHub) et Big-AGI, et la NVD recense des CVE pour NextChat jusqu\'à la v2.16.1 ; la section « Avis de sécurité » nomme chaque avis, les versions touchées et les versions corrigées. Lors de la dernière actualisation, GitHub ne listait 
+- LobeChat（LobeHub）vs Big-AGI vs NextChat vs Page Assist vs Chatbox：2026年比較
+- LobeChat・Big-AGI・NextChat比較 2026
+- LobeChat（現在はLobeHubとして開発）、Big-AGI、NextChat、Page Assist、Chatboxは、AIモデルと対話するための5つのチャットインターフェースアプリです。一部はクラウド専用ですが、ほとんどはOllamaやLM Studioのようなローカルモデルサーバーにも接続できます。これらはモデル実行環境とは異なる問題を解決します -- 実行環境はモデルを読み込んで実行し、フロントエンドは入力するウィンドウです。このガイドではライセンス、対応プラットフォーム、価格、公開されているセキュリティアドバイザリーを比較します。LobeChatにはエージェントビルダーと、エー
+- LobeChat（LobeHub）、Big-AGI、NextChat、Page Assist、Chatboxを比較：ライセンス、対応環境、価格、セキュリティアドバイザリー、NextChatの代替候補。
+- **5つのアプリは得意な用途が異なります。LobeChat（現LobeHub）はエージェントとマーケットプレイス、Big-AGIはモデルの比較、NextChatはワンクリックのVercelデプロイ、Page Assistはローカルモデル向けのブラウザサイドバー、Chatboxはデスクトップとモバイルのネイティブアプリです。**
+- LobeChat（LobeHub）：洗練されたUIとエージェントマーケット
+- セキュリティアドバイザリー：各プロジェクトの公開状況
+- LobeChat（LobeHub）は洗練されたUIとエージェントマーケットプレイスを提供し、Big-AGIは複数モデルを並べて比較し、NextChatは軽量なワンクリック自己ホストを想定し、Page Assistはブラウザをローカルモデル用サイドバーに変え、ChatboxはWindows、macOS、Linux、iOS、Android向けネイティブアプリとWeb版、そして任意の有料プランを提供します。
+- 以上）：現在はLobeHubとして開発されており、エージェントビルダーと、エージェント・MCPサーバー・スキルのマーケットプレイスを備えた機能豊富なUIですが、ライセンスは単純なMITではなくLobeHub Community Licenseです -- ソースコードを改変しない限り商用利用は可能ですが、派生物の開発・配布にはLobeHubの商用ライセンスが必要です。
+- **セキュリティ：** LobeChat（LobeHub）、Big-AGI、NextChat（v2.16.1まで）には公開済みのアドバイザリーがあります。直近の更新時点で、Page AssistとChatboxについてGitHubに掲載されたものはありませんでした。下の「セキュリティアドバイザリー」を参照し、そこに挙げた修正済みバージョンより新しいリリースを使ってください。
+- [LobeChat（LobeHub）](https://lobehub.com)
+- Web、デスクトップ、モバイル、自己ホスト（Docker/Vercel）
+- LobeChat（LobeHub）：洗練されたUIとエージェントマーケットプレイス
+- **LobeChatは現在LobeHubとして開発されている、GitHubスター
+- 以上を持つ自己ホスト可能なチャットインターフェースで、エージェントビルダーと、エージェント・MCPサーバー・スキルのマーケットプレイスを備えています。** リポジトリとREADMEは現在LobeHubという名称になっています（[GitHubのlobehub/lobehub](https://github.com/lobehub/lobehub)）。このガイドでは、今も多くの人がこの名前で検索するため、見出しにはLobeChatの名称を残しています。[スタートガイド](https://lobehub.com/docs/usage/getting-started/get-lobehub)によれば、
+- - **マーケットプレイス**：lobehub.comでエージェント、MCPサーバー、スキルを閲覧してワークスペースに追加でき、自作を公開することもできます（READMEによる）。
+- - **ナレッジベースとWeb検索**：セルフホスティングガイドに両方のセットアップページがあり、Docker ComposeスタックにはSearXNG検索サービスが含まれます。
+- - **チーム向けのサインイン方式**：セルフホスティングガイドには、汎用OIDC、Keycloak、Oktaなど複数の認証プロバイダーが記載されています。
+- **自己ホストはもはや1行のインストールではありません。**現在の[LobeHub README](https://github.com/lobehub/lobehub)は、PostgreSQL、Redis、RustFSファイルストレージ、SearXNG検索、エージェントゲートウェイとともにLobeHubを起動するDocker Composeを推奨し、Vercel、Zeabur、Sealos、RepoCloud、Alibaba Cloud向けのワンクリックデプロイボタンを掲載しています。READMEによれば、Vercelには事前にPostgreSQLデータベース、S3互換ストレージ、いくつかの
+- **LobeHub Cloud**は、自己ホストしたくない人向けの同社のホスト型バージョンです。直近の更新時点（最終更新日を参照）で、[料金ページ](https://lobehub.com/pricing)には、1回限りの試用クレジット付きの無料プラン（エージェントのタスクごとに0.01ドルの実行料金と記載）と、月額20ドル、100ドル、200ドルのPlus、Pro、Maxプラン（年払いで約10％引き）が掲載されていました。通貨コードは表示されておらず、クレジットと利用上限はプランごとに異なるため、最新の条件は同ページをご確認ください。LobeHub Cloudのアフィリエイト・紹介プログラム
+- **上流の最終更新：** 2026年12月22日（[GitHubのlobehub/lobehub](https://github.com/lobehub/lobehub)）。当時の最新リリースは2026年12月20日のv2.3.11です。
+- # LobeChatは現在lobehub/lobehubリポジトリで開発されています（Dockerイメージ：lobehub/lobehub）。\n# そのREADMEが推奨するのはDocker Compose（セットアップスクリプトのあとdocker compose up -d）で、APIキーだけの1行のdocker runではありません。\n# 公式ガイド: https://lobehub.com/docs/self-hosting/start
+- - **20以上のプロバイダー、数百のモデル**：READMEには20以上のプロバイダーが記載され、big-agi.comのトップページは800以上のモデルをうたっています。OpenAI、Anthropic、Google Gemini、Mistral、DeepSeek、およびローカルのOllamaやLM Studioを含むあらゆるOpenAI互換エンドポイントに対応します。
+- Big-AGIは自分のAPIキーを使ってDockerまたはVercelで自己ホストする限り無料で、Big-AGI自体からの利用料金は発生しません。**Big-AGI Pro**は、[big-agi.com](https://big-agi.com)のホスト型バージョン向けの任意プランで、直近の更新時点（最終更新日を参照）で、月額10.99ドル、または年額108ドル（月額約9ドル）と掲載されており、サイトによれば、チャットとペルソナのバックアップ、複数デバイス同期、削除したチャットの90日間の復元、1GBのクラウド容量が加わります。Big-AGI Proのアフィリエイトプログラムの証拠は見つかり
+- **上流の最終更新：** 2026年12月22日（[GitHubのenricoros/big-AGI](https://github.com/enricoros/big-AGI)）。当時の最新リリースは2026年12月14日のv2.1.4で、[変更履歴](https://big-agi.com/changes)によれば、HTML・SVG・Mermaidブロックに関するセキュリティ修正が含まれ、自己ホストしている場合は更新が推奨されています。
+- 以上を持つMITライセンスのチャットインターフェースで、小さな初期画面読み込み（READMEによれば約100KB）とワンクリックVercelデプロイボタンを中心に構築されています。** READMEにはClaude、DeepSeek、GPT、Geminiのサポートと、設定可能なAPIベースURLが記載されています。OllamaやLM Studioのセットアップについては説明がなく（自前デプロイのモデルについてはRWKV-RunnerとLocalAIを案内しています）、ただしOllamaとLM Studioはどちらも OpenAI互換のローカルサーバーを提供するため、カスタムエンドポイントとして
+- - **検索、ナレッジベース、MCP**：[Page Assistのドキュメント](https://docs.pageassist.xyz)には、複数の検索エンジンによるWeb検索、PDF・DOCX・TXT・CSV・Markdownファイル用のナレッジベース（自分でも実行する埋め込みモデルが必要）、ツール実行前に確認を求めるMCPサーバー対応が記載されています。
+- **上流の最終更新：** 2026年12月20日（[GitHubのn4ze3m/page-assist](https://github.com/n4ze3m/page-assist)）。当時の最新リリースは2026年12月20日のv1.5.97です。
+- - **ローカルモデルのサポート**：クラウドプロバイダーと同じ方法でOllamaやあらゆるOpenAI互換ローカルサーバーに接続。v1.25.0のリリースノート（2026年12月10日）によれば、デスクトップアプリにはOllamaとLM Studioのモデルを検出する「Local Models」設定ページも加わりました。
+- - **ナレッジベースと音声入力**：同じv1.25.0のノートには、ナレッジベース用のオンデバイス埋め込みモデルと音声入力への言及があります。
+- Chatboxは商用製品でもあります：同社のホスト型サービスである**Chatbox AI**は、無料アプリに加えてAPIアクセスと追加機能を販売しています。[Chatbox料金ページ](https://chatboxai.app/en/pricing)に直近の更新時点で掲載されていたプラン（最終更新日を参照、月払い）：**Lite**は月額3.99ドル（コンピュートポイント200万）、**Pro**は月額19.99ドル（コンピュートポイント1200万）、**Pro+**は月額39.99ドル（コンピュートポイント3000万、最大クォータ）。年払いの場合、同ページには月額約3.50ドル、16.7
+- **上流の最終更新：** 2026年12月18日（[GitHubのchatboxai/chatbox](https://github.com/chatboxai/chatbox)）。当時の最新リリースは2026年12月18日のv1.25.1です。
+- セキュリティアドバイザリー：各プロジェクトの公開状況
+- セキュリティアドバイザリーは、報告された脆弱性にプロジェクトがどう対応しているかを示すものであり、品質の順位づけではありません。また、アドバイザリーが公開されていないアプリに脆弱性がないと証明されているわけでもありません。以下の項目は、各プロジェクトのGitHub Securityページと米国のNational Vulnerability Database（NVD）に基づき、直近の更新時点（最終更新日を参照）で確認したものです。多くは自己ホストのサーバー環境に影響するため、使用しているバージョンを確認してください。
+- - **LobeChat（LobeHub）：** [GitHubのSecurityページ](https://github.com/lobehub/lobehub/security/advisories)には公開済みのアドバイザリーが複数あります。直近の更新時点で最新の2件：[GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97)（2026年10月17日。ファイル名のパストラバーサルにより任意のファイル書き込みとリモートコード実行につながる可能性。`@lobe
+- - **Big-AGI：** GitHubには、2026年12月15日に公開された、2.1.3までのバージョンを対象とする4件のアドバイザリーがあり、すべて2.1.4で修正されています：[GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q)（HTMLブロックがスクリプトを実行し得る。深刻度は高）、[GHSA-8w5p-f8vm-hvv2](https://github.com/enricoros/big-AGI/security/advisories/
+- - **NextChat：** NVDには、最新のタグ付きリリースv2.16.1までのバージョンに関する複数のCVEが掲載されています。たとえば[CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639)（v2.15.8からv2.16.1：プロキシのURL検証により、攻撃者がサーバーのOpenAI APIキーを入手できる可能性）、CVE-2026-7177とCVE-2026-105238（プロキシにおけるサーバーサイドリクエストフォージェリ）、CVE-2026-118132（プラグインエディターにおけるクロスサイトスクリプテ
+- - **Page AssistとChatbox：** 直近の更新時点で、どちらのプロジェクトもGitHubのSecurityページに公開済みのアドバイザリーは掲載されていませんでした。これは公開されている内容を述べたものであり、セキュリティ監査ではありません。
+- 上に挙げた修正済みバージョンより新しいリリースを使い、自己ホスト環境はログインまたはVPNの内側に置き、各アプリには利用上限付きのAPIキーを使いましょう。
+- エージェントのマーケットプレイス、複数モデル比較、最速のデプロイ、ブラウザでの利便性、あるいは技術に詳しくない家族にも渡せる有料プラン付きのクロスプラットフォームネイティブアプリなど、実際に必要なものにアプリを合わせましょう。
+- **LobeChatを選ぶ場合：** 洗練された機能豊富なUIを求め、自己ホストまたはLobeHub Cloudへの支払いに抵抗がない場合。その上に再販可能な製品を構築する前にライセンスを確認してください。ワンコマンドのインストールを求める場合は向きません。自己ホストにはデータベースとストレージサービスを含むDocker Composeが必要です。
+- **Big-AGIを選ぶ場合：** 同じプロンプトで複数モデルの回答を頻繁に比較し、タブを切り替えるのではなくインターフェースに組み込まれていてほしい場合。1つのモデルしか使わない場合は向きません。比較ワークフローが使われないままになるためです。
+- **NextChatを選ぶ場合：** プラグインマーケットプレイスを必要とせず、Vercelワンクリックとキー1つで手早い自己ホストセットアップを求める場合。保護と更新を維持できない公開デプロイには向きません。最新のタグ付きリリースは2025年7月29日のもので、NVDにも複数の脆弱性が掲載されています（セキュリティアドバイザリーを参照）。
+- **Page Assistを選ぶ場合：** デスクトップインストール不要で、閲覧中のページを読み取れるブラウザサイドバーに常駐するローカルモデルチャットが欲しい場合。独立したアプリや、複数人で共有するサーバーが欲しい場合は向きません。1つのブラウザの中で動作するためです。
+- **Chatboxを選ぶ場合：** スマートフォン、ノートPC、デスクトップで同じように動くアプリが欲しく、自分でAPIキーを管理する代わりにホスト型プランに支払う選択肢が欲しい場合。チーム用の自己ホストサーバーが必要な場合は向きません。Chatboxはクライアントアプリだからです。
+- LobeChat（LobeHub）は無料で使えますか？
+- はい、自己ホストであれば。LobeChatはLobeHub Community Licenseの下で無料で自分で実行でき、ソースコードを改変しない商用利用も含まれます。LICENSEファイルによれば、派生物の開発・配布にはLobeHubの商用ライセンスが必要です。LobeHubは自己ホストしたくない人向けに、ホスト型のLobeHub Cloudも販売しており、直近の更新時点で料金ページには無料プランと、月額20ドル、100ドル、200ドルのPlus、Pro、Maxプラン（年払いで約10％引き）が掲載されていました。
+- いいえ。Big-AGIはMITライセンスで、自分のAPIキーを使って無料で自己ホストできます。Big-AGI Pro（有料プラン。直近の更新時点で月額10.99ドルまたは年額108ドルと掲載。最新価格はbig-agi.comを参照）は、ホスト型バージョン向けのクラウドバックアップと複数デバイス同期の任意プランであり、利用の必須条件ではありません。
+- 無料のChatboxアプリはGPLv3のオープンソースクライアントで、自分のAPIキー（OpenAI、Anthropic、Ollamaなど）を無料で持ち込みます。Chatbox AIはその上に構築された同社のホスト型サービスで、自分のキーを必要とする代わりに、有料のLite、Pro、Pro+プランを通じてAPIアクセスと追加機能（ウェブ検索、ドキュメントチャット）を販売します。直近の更新時点で料金ページに表示されていた月額・年額の価格は、上のChatboxの節に記載しています。
+- LobeChatとLobeHubは同じものですか？
+- はい。LobeChatは以前の名称です。以前github.com/lobehub/lobe-chatにあったリポジトリは現在github.com/lobehub/lobehubへリダイレクトされ、READMEのタイトルはLobeHubです。今も多くの人がこの名前で検索するため、このガイドでは見出しにLobeChatの名称を残しています。
+- このガイドの中で、NextChatやLobeChatの代替になるのはどれですか？
+- 何を変えたいかによります。NextChatが簡素すぎると感じるなら、LobeChat（LobeHub）にはエージェントビルダーとマーケットプレイスがあり、Big-AGIにはモデルの並列比較があります。LobeChatが自己ホストには重いと感じるなら、READMEによればNextChatのほうがフットプリントは小さくなります。デプロイよりインストール型のアプリを好むなら、Chatboxはネイティブアプリを提供し、Page Assistはブラウザ内で動作します。Open WebUIやJanなどは、ベストなローカルLLMフロントエンドのガイドで取り上げています。
+- Lobe Chat vs NextChat：どのAIチャットアプリを選ぶべきですか？
+- エージェント、マーケットプレイス、チーム向けサインインが欲しく、データベースとストレージを伴う重めの自己ホスト構成を運用できるなら、LobeChat（Lobe Chatとも表記。現在はLobeHubとして開発）が向いています。より軽いワンクリックのVercelデプロイならNextChatですが、先にNVDに掲載されている脆弱性を確認してください。最新のタグ付きリリースは2025年7月29日のものです。
+- これらのアプリをローカルのOllamaサーバーに接続するには？
+- Ollamaを起動し、そのアドレス（デフォルトはhttp://localhost:11434）を、アプリ側でOllamaまたはOpenAI互換のプロバイダーとして登録します。OllamaのFAQによれば、Ollamaはデフォルトで127.0.0.1にバインドされ、127.0.0.1と0.0.0.0からのブラウザリクエストを許可します。別のアドレスで動く自己ホストのWebアプリやブラウザ拡張機能など、別のWebオリジンを許可するには環境変数OLLAMA_ORIGINSの設定が必要で、LobeHubとPage Assistのドキュメントはどちらもこの手順を説明しています。OLLAMA_HOSTでO
+- これらのアプリには公開されているセキュリティアドバイザリーがありますか？
+- はい、3つにあります。GitHubにはLobeChat（LobeHub）とBig-AGIのアドバイザリーがあり、NVDにはv2.16.1までのNextChatのCVEが掲載されています。「セキュリティアドバイザリー」の節に、各アドバイザリー、影響を受けるバージョン、修正済みバージョンを記載しています。直近の更新時点で、Page AssistとChatboxについてGitHubに公開済みのアドバイザリーはありませんでしたが、それは脆弱性がないことの証明にはなりません。
+- [LobeHub Contributors. (2026). "LobeHub GitHub Repository（旧LobeChat）."](https://github.com/lobehub/lobehub) -- ソースコード、ライセンス条文、デプロイ資料、セキュリティアドバイザリー。
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- デフォルトのバインドアドレス、OLLAMA_HOST、OLLAMA_ORIGINS。
+- [Page Assist. (2026). "Page Assistドキュメント."](https://docs.pageassist.xyz) -- プロバイダー、ナレッジベース、インターネット検索、MCP。
+- LobeChat（LobeHub）vs Big-AGI vs NextChat vs Page Assist vs Chatbox：2026年比較
+- LobeChat（LobeHub）、Big-AGI、NextChat、Page Assist、Chatboxを比較：ライセンス、対応環境、価格、セキュリティアドバイザリー、NextChatの代替候補。
+- エージェントビルダーと、エージェント・MCPサーバー・スキルのマーケットプレイスを備えた自己ホスト可能なチャットUI。GitHubスター
+- LobeChat（LobeHub）は無料で使えますか？
+- はい、自己ホストであれば。LobeChatはLobeHub Community Licenseの下で無料で自分で実行でき、ソースコードを改変しない商用利用も含まれます。LICENSEファイルによれば、派生物の開発・配布にはLobeHubの商用ライセンスが必要です。LobeHubは自己ホストしたくない人向けに、ホスト型のLobeHub Cloudも販売しており、直近の更新時点で料金ページには無料プランと、月額20ドル、100ドル、200ドルのPlus、Pro、Maxプラン（年払いで約10％引き）が掲載されていました。
+- いいえ。Big-AGIはMITライセンスで、自分のAPIキーを使って無料で自己ホストできます。Big-AGI Pro（有料プラン。直近の更新時点で月額10.99ドルまたは年額108ドルと掲載。最新価格はbig-agi.comを参照）は、ホスト型バージョン向けのクラウドバックアップと複数デバイス同期の任意プランであり、利用の必須条件ではありません。
+- はい。NextChatはGitHubのREADMEにワンクリックVercelデプロイボタンがあります -- 環境変数としてAPIキーを追加すれば、Dockerコンテナやサーバーを維持することなく、READMEによれば1分未満でVercel URLでアプリが稼働します。
+- はい、ローカルOllamaサーバーまたはChromeの内蔵オンデバイスモデルに接続すれば動作します。READMEによれば、Page Assistは個人データを収集せず、設定で無効にできる共有機能を使うときだけPage Assist運営のサーバーに接続します。チャットのリクエストは設定したバックエンドに送られ、有効にした他の機能がネットワークを使う場合もあります。
+- 無料のChatboxアプリはGPLv3のオープンソースクライアントで、自分のAPIキー（OpenAI、Anthropic、Ollamaなど）を無料で持ち込みます。Chatbox AIはその上に構築された同社のホスト型サービスで、自分のキーを必要とする代わりに、有料のLite、Pro、Pro+プランを通じてAPIアクセスと追加機能（ウェブ検索、ドキュメントチャット）を販売します。直近の更新時点で料金ページに表示されていた月額・年額の価格は、上のChatboxの節に記載しています。
+- すべてOpenAI互換のローカルエンドポイントに対応しているため、5つすべてをローカルモデルサーバー（Ollama、LM Studio）に向けて、推論を手元のマシンに留められます。ただし、すべての機能がオフラインになるわけではありません。LobeChatとBig-AGIは自分でホストするサーバーとして動作し、検索、プラグイン、同期機能はネットワークを使う場合があります。Page AssistとNextChatはデフォルトで会話履歴をローカルに保存します。LobeChat、Big-AGI、Chatboxはデプロイ方法によります。
+- 確認できた限り、ありません。LobeChatはLobeHub、Big-AGIは独立系のオープンソースメンテナー（Enrico Ros氏）、NextChatはGitHub組織ChatGPTNextWeb、Page Assistは独立系開発者、Chatboxは独自チームによって作られています。これら5つのプロジェクト間のつながりは見つかりませんでした。
+- 以上です。スター数は人気と歴史を反映するもので、必ずしも現在の機能の深さやメンテナンスの活発さを示すものではありません。
+- LobeChatとLobeHubは同じものですか？
+- はい。LobeChatは以前の名称です。以前github.com/lobehub/lobe-chatにあったリポジトリは現在github.com/lobehub/lobehubへリダイレクトされ、READMEのタイトルはLobeHubです。今も多くの人がこの名前で検索するため、このガイドでは見出しにLobeChatの名称を残しています。
+- このガイドの中で、NextChatやLobeChatの代替になるのはどれですか？
+- 何を変えたいかによります。NextChatが簡素すぎると感じるなら、LobeChat（LobeHub）にはエージェントビルダーとマーケットプレイスがあり、Big-AGIにはモデルの並列比較があります。LobeChatが自己ホストには重いと感じるなら、READMEによればNextChatのほうがフットプリントは小さくなります。デプロイよりインストール型のアプリを好むなら、Chatboxはネイティブアプリを提供し、Page Assistはブラウザ内で動作します。Open WebUIやJanなどは、ベストなローカルLLMフロントエンドのガイドで取り上げています。
+- Lobe Chat vs NextChat：どのAIチャットアプリを選ぶべきですか？
+- エージェント、マーケットプレイス、チーム向けサインインが欲しく、データベースとストレージを伴う重めの自己ホスト構成を運用できるなら、LobeChat（Lobe Chatとも表記。現在はLobeHubとして開発）が向いています。より軽いワンクリックのVercelデプロイならNextChatですが、先にNVDに掲載されている脆弱性を確認してください。最新のタグ付きリリースは2025年7月29日のものです。
+- これらのアプリをローカルのOllamaサーバーに接続するには？
+- Ollamaを起動し、そのアドレス（デフォルトはhttp://localhost:11434）を、アプリ側でOllamaまたはOpenAI互換のプロバイダーとして登録します。OllamaのFAQによれば、Ollamaはデフォルトで127.0.0.1にバインドされ、127.0.0.1と0.0.0.0からのブラウザリクエストを許可します。別のアドレスで動く自己ホストのWebアプリやブラウザ拡張機能など、別のWebオリジンを許可するには環境変数OLLAMA_ORIGINSの設定が必要で、LobeHubとPage Assistのドキュメントはどちらもこの手順を説明しています。OLLAMA_HOSTでO
+- これらのアプリには公開されているセキュリティアドバイザリーがありますか？
+- はい、3つにあります。GitHubにはLobeChat（LobeHub）とBig-AGIのアドバイザリーがあり、NVDにはv2.16.1までのNextChatのCVEが掲載されています。「セキュリティアドバイザリー」の節に、各アドバイザリー、影響を受けるバージョン、修正済みバージョンを記載しています。直近の更新時点で、Page AssistとChatboxについてGitHubに公開済みのアドバイザリーはありませんでしたが、それは脆弱性がないことの証明にはなりません。
+- LobeChat（LobeHub）对比 Big-AGI 对比 NextChat 对比 Page Assist 对比 Chatbox：2026年对比
+- LobeChat、Big-AGI、NextChat对比 2026
+- LobeChat（现以 LobeHub 之名开发）、Big-AGI、NextChat、Page Assist 和 Chatbox 是五款用于与 AI 模型对话的聊天界面应用——部分仅支持云端，大多数也可以连接本地模型服务器，如 Ollama 或 LM Studio。它们解决的问题与模型运行环境不同：运行环境负责加载和执行模型,前端只是你输入内容的窗口。本指南比较它们的许可证、平台支持、定价和已公布的安全公告。LobeChat 拥有智能体构建器,以及面向智能体、MCP 服务器和技能的市场,但采用的是 LobeHub Community License,而非纯 MIT 许可证。Big-AGI（MI
+- 对比 LobeChat（LobeHub）、Big-AGI、NextChat、Page Assist 和 Chatbox：许可证、平台、价格、安全公告，以及 NextChat 的替代方案。
+- **五款应用各有所长:LobeChat（现为 LobeHub）适合智能体和市场,Big-AGI 适合比较模型,NextChat 适合一键部署到 Vercel,Page Assist 为本地模型提供浏览器侧边栏,Chatbox 提供桌面和移动端原生应用。**
+- LobeChat（LobeHub）：精致界面与智能体市场
+- LobeChat（LobeHub）提供精致的界面和智能体市场,Big-AGI 可并排比较多个模型,NextChat 面向轻量的一键自托管,Page Assist 让浏览器变成本地模型侧边栏,而 Chatbox 为 Windows、macOS、Linux、iOS 和 Android 提供原生应用并有 Web 版,以及可选的付费方案。
+- ）：功能丰富的界面,现以 LobeHub 之名开发,拥有智能体构建器以及面向智能体、MCP 服务器和技能的市场,但许可证是 LobeHub Community License,而非纯 MIT——不修改源代码即可商业使用;开发和分发衍生作品需要 LobeHub 的商业许可证。
+- **安全：** LobeChat（LobeHub）、Big-AGI 和 NextChat（至 v2.16.1）均有已公布的安全公告;最近一次更新时,GitHub 上未列出 Page Assist 或 Chatbox 的公告。请见下方“安全公告”,并使用比其中所列修复版本更新的发布版本。
+- [LobeChat（LobeHub）](https://lobehub.com)
+- Web、桌面、移动端、自托管（Docker/Vercel）
+- LobeChat（LobeHub）：精致界面与智能体市场
+- **LobeChat 现以 LobeHub 之名开发,是一款可自托管的聊天界面,拥有 
+-  GitHub 星标、智能体构建器,以及面向智能体、MCP 服务器和技能的市场。** 仓库和 README 现在都叫 LobeHub（[GitHub 上的 lobehub/lobehub](https://github.com/lobehub/lobehub)）;由于仍有很多人用这个名字搜索,本指南在标题中保留了 LobeChat 这个名称。根据[入门指南](https://lobehub.com/docs/usage/getting-started/get-lobehub),它可在 Web、macOS、Windows、Linux 和移动端使用,并连接 OpenAI、Anthropic、Goo
+- - **市场**：在 lobehub.com 上浏览智能体、MCP 服务器和技能并添加到工作区,也可以发布自己的作品（据 README）。
+- - **知识库与网页搜索**：自托管指南中都有对应的设置页面,Docker Compose 套件包含 SearXNG 搜索服务。
+- - **面向团队的登录方式**：自托管指南列出了多种身份验证提供方,包括通用 OIDC、Keycloak 和 Okta。
+- **自托管不再是一行命令的安装。**当前的 [LobeHub README](https://github.com/lobehub/lobehub) 推荐使用 Docker Compose,它会同时启动 LobeHub、PostgreSQL、Redis、RustFS 文件存储、SearXNG 搜索和 agent 网关,并列出了适用于 Vercel、Zeabur、Sealos、RepoCloud 和阿里云的一键部署按钮;据 README,部署到 Vercel 前需要先准备 PostgreSQL 数据库、兼容 S3 的存储和若干密钥。[自托管指南](https://lobehub.com/docs
+- **LobeHub Cloud** 是该公司为不想自托管的用户提供的托管版本。在最近一次更新时（见“最后更新”日期）,[价格页面](https://lobehub.com/pricing)列出了带一次性试用积分的免费方案（每次智能体任务另收 0.01 美元的运行费）,以及每月 20 美元、100 美元和 200 美元的 Plus、Pro 和 Max 方案（按年付费约便宜 10%）。页面未标明币种代码,积分和用量上限因方案而异,请以该页面的最新条件为准。我们未发现 LobeHub Cloud 有联盟或推荐计划的证据。
+- **上游最近更新：** 2026 年 12 月 22 日（[GitHub 上的 lobehub/lobehub](https://github.com/lobehub/lobehub)）;当时的最新发布版本是 2026 年 12 月 20 日的 v2.3.11。
+- # LobeChat 现在在 lobehub/lobehub 仓库中开发（Docker 镜像：lobehub/lobehub）。\n# 其 README 推荐 Docker Compose（运行设置脚本后执行 docker compose up -d）,而不是仅凭 API 密钥的单行 docker run。\n# 官方指南: https://lobehub.com/docs/self-hosting/start
+- - **20+ 提供商、数百个模型**：README 列出 20 多个提供商,big-agi.com 首页宣称有 800 多个模型。支持 OpenAI、Anthropic、Google Gemini、Mistral、DeepSeek,以及任何 OpenAI 兼容端点（包括本地 Ollama 或 LM Studio）。
+- Big-AGI 使用自己的 API 密钥自托管（Docker 或 Vercel）免费,Big-AGI 本身不收取任何使用费用。**Big-AGI Pro** 是 [big-agi.com](https://big-agi.com) 托管版本的可选方案,在最近一次更新时（见“最后更新”日期）标价为每月 10.99 美元,或每年 108 美元（约合每月 9 美元）,据该网站介绍,增加聊天和角色的备份、多设备同步、删除聊天的 90 天恢复期以及 1 GB 云存储空间。我们未发现 Big-AGI Pro 有联盟计划的证据。
+- **上游最近更新：** 2026 年 12 月 22 日（[GitHub 上的 enricoros/big-AGI](https://github.com/enricoros/big-AGI)）;当时的最新发布版本是 2026 年 12 月 14 日的 v2.1.4,据其[更新日志](https://big-agi.com/changes),其中包含针对 HTML、SVG 和 Mermaid 块的安全修复,自托管用户应当升级。
+-  GitHub 星标——围绕较小的首屏加载量（README 称约 100 KB）和一键 Vercel 部署按钮构建。** 据其 README,它支持 Claude、DeepSeek、GPT 和 Gemini,并可配置 API 基础 URL。README 没有说明如何配置 Ollama 或 LM Studio（对于自行部署的模型,它推荐 RWKV-Runner 和 LocalAI）,但 Ollama 和 LM Studio 都提供 OpenAI 兼容的本地服务器,因此可以尝试把它们作为自定义端点。
+- - **搜索、知识库与 MCP**：[Page Assist 文档](https://docs.pageassist.xyz)介绍了使用多个搜索引擎的网页搜索、面向 PDF、DOCX、TXT、CSV 和 Markdown 文件的知识库（需要你自己运行的嵌入模型）,以及在运行工具前会请你确认的 MCP 服务器支持。
+- **上游最近更新：** 2026 年 12 月 20 日（[GitHub 上的 n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)）;当时的最新发布版本是 2026 年 12 月 20 日的 v1.5.97。
+- - **本地模型支持**：以与云端提供商相同的方式连接 Ollama 或任何 OpenAI 兼容本地服务器。据 v1.25.0 的发布说明（2026 年 12 月 10 日）,桌面应用还新增了“Local Models”设置页面,可发现 Ollama 和 LM Studio 的模型。
+- - **知识库与语音输入**：同一份 v1.25.0 说明提到了用于知识库的设备端嵌入模型以及语音输入。
+- Chatbox 同时也是一款商业产品：该公司的托管服务**Chatbox AI**,在免费应用之上销售 API 访问权限和额外功能。[Chatbox 价格页面](https://chatboxai.app/en/pricing)在最近一次更新时列出的方案（见“最后更新”日期,按月计费）：**Lite** 每月 3.99 美元（200 万计算点数）,**Pro** 每月 19.99 美元（1200 万计算点数）,**Pro+** 每月 39.99 美元（3000 万计算点数,最大配额）。按年付费时,该页面显示的价格约为每月 3.50 美元、16.70 美元和 33.33 美元,并列有每天重置的 
+- **上游最近更新：** 2026 年 12 月 18 日（[GitHub 上的 chatboxai/chatbox](https://github.com/chatboxai/chatbox)）;当时的最新发布版本是 2026 年 12 月 18 日的 v1.25.1。
+- 安全公告反映的是项目如何处理已报告的缺陷,并不是质量排名;没有已公布公告的应用,也不等于已被证明没有缺陷。以下条目来自各项目的 GitHub 安全页面和美国国家漏洞数据库（NVD）,均在最近一次更新时核查（见“最后更新”日期）。其中多数影响自托管的服务器部署,请确认你所运行的版本。
+- - **LobeChat（LobeHub）：** [GitHub 安全页面](https://github.com/lobehub/lobehub/security/advisories)列出了多项已公布的公告。最近一次更新时最新的两项：[GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97)（2026 年 10 月 17 日;文件名中的路径遍历可能导致任意文件写入和远程代码执行;影响 `@lobehub/chat` 2.1.49 以下的版本,已在 2.1.
+- - **Big-AGI：** GitHub 列出了 2026 年 12 月 15 日公布的四项公告,影响至 2.1.3 的版本,均已在 2.1.4 修复：[GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q)（HTML 块可能运行脚本;严重程度高）、[GHSA-8w5p-f8vm-hvv2](https://github.com/enricoros/big-AGI/security/advisories/GHSA-8w5p-f8vm-hvv2)（内联 
+- - **NextChat：** NVD 列出了影响至最新标签版本 v2.16.1 的多个 CVE,其中包括 [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639)（v2.15.8 至 v2.16.1：代理 URL 检查可能让攻击者获取服务器的 OpenAI API 密钥）、CVE-2026-7177 和 CVE-2026-105238（代理中的服务器端请求伪造）,以及 CVE-2026-118132（插件编辑器中的跨站脚本）。一项拟议的代理修复 [PR #6884](https://github.com/ChatGPT
+- - **Page Assist 和 Chatbox：** 最近一次更新时,这两个项目的 GitHub 安全页面均未列出已公布的公告。这描述的是已公布的内容,并不是安全审计。
+- 请使用比上文所列修复版本更新的发布版本,把自托管的实例放在登录或 VPN 之后,并为每个应用使用设有用量上限的 API 密钥。
+- 根据实际需求匹配应用——智能体市场、多模型对比、最快的部署、浏览器便利性,或是带付费方案、可交给不懂技术的家人使用的跨平台原生应用。
+- **选择 LobeChat,如果：** 你想要精致、功能丰富的界面,并且乐于自托管或为 LobeHub Cloud 付费。在其基础上构建可转售产品之前请先检查许可证。如果你想要一条命令就装好,请跳过它:自托管意味着要运行带数据库和存储服务的 Docker Compose。
+- **选择 Big-AGI,如果：** 你经常需要在同一提示词上比较多个模型的回答,并希望这直接内置在界面中,而不是切换标签页。如果你只用一个模型,请跳过它,因为比较功能会一直闲置。
+- **选择 NextChat,如果：** 你想要很快的自托管设置——一次 Vercel 点击加一个 API 密钥——且不需要插件市场。如果是你无法持续保护和更新的公开部署,请跳过它:其最新标签版本发布于 2025 年 7 月 29 日,NVD 也列出了多个缺陷（见“安全公告”）。
+- **选择 Page Assist,如果：** 你想要一个常驻浏览器侧边栏、能读取当前浏览页面的本地模型聊天,且完全不需要桌面安装。如果你想要独立应用,或需要多人共用的服务器,请跳过它,因为它只存在于一个浏览器内。
+- **选择 Chatbox,如果：** 你想要一款在手机、笔记本电脑和台式机上表现一致的应用,并希望可以选择为托管方案付费,而不是自行管理 API 密钥。如果团队需要自托管服务器,请跳过它,因为 Chatbox 是客户端应用。
+- 是的,自托管免费。LobeChat 可以在 LobeHub Community License 下免费自行运行,包括不修改源代码的商业使用。根据 LICENSE 文件,开发和分发衍生作品需要 LobeHub 的商业许可证。LobeHub 也为不想自托管的用户销售托管的 LobeHub Cloud 方案;在最近一次更新时,其价格页面列出了免费方案,以及每月 20 美元、100 美元和 200 美元的 Plus、Pro 和 Max 方案（按年付费约便宜 10%）。
+- 不需要。Big-AGI 采用 MIT 许可证,使用自己的 API 密钥自托管即可免费使用。Big-AGI Pro（付费方案,最近一次更新时标价为每月 10.99 美元或每年 108 美元,最新价格见 big-agi.com）是托管版本的可选方案,提供云备份和多设备同步,不是使用应用的必要条件。
+- 免费的 Chatbox 应用是采用 GPLv3 的开源客户端——你免费带来自己的 API 密钥（OpenAI、Anthropic、Ollama 等）。Chatbox AI 是构建在其之上的公司托管服务,通过付费的 Lite、Pro 和 Pro+ 方案销售 API 访问权限和额外功能（网页搜索、文档聊天）,而不是要求你自带密钥。最近一次更新时该价格页面显示的月付和年付价格,见上文 Chatbox 一节。
+- LobeChat 和 LobeHub 是同一个东西吗？
+- 是的。LobeChat 是该项目此前的名称。原先位于 github.com/lobehub/lobe-chat 的仓库现在会重定向到 github.com/lobehub/lobehub,README 的标题是 LobeHub。由于仍有很多人用这个名字搜索,本指南在标题中保留了 LobeChat 这个名称。
+- 本指南中哪些应用可以替代 NextChat 或 LobeChat？
+- 这取决于你想改变什么。如果觉得 NextChat 太简单,LobeChat（LobeHub）有智能体构建器和市场,Big-AGI 可以并排比较模型。如果觉得 LobeChat 自托管太重,据 README,NextChat 的体量更小。如果你更喜欢安装型应用而不是自行部署,Chatbox 提供原生应用,Page Assist 则在浏览器内运行。Open WebUI 和 Jan 等其他选项见我们的最佳本地 LLM 前端指南。
+- Lobe Chat 对比 NextChat：应该选择哪款 AI 聊天应用？
+- 如果你想要智能体、市场和面向团队的登录方式,并且能运行带数据库和存储的较重自托管套件,请选择 LobeChat（也写作 Lobe Chat,现以 LobeHub 之名开发）。如果想要更轻的一键 Vercel 部署,请选择 NextChat,但应先查看 NVD 列出的漏洞:其最新标签版本发布于 2025 年 7 月 29 日。
+- 启动 Ollama,然后在应用中把它的地址（默认是 http://localhost:11434）添加为 Ollama 或 OpenAI 兼容的提供方。据 Ollama 的常见问题,Ollama 默认绑定到 127.0.0.1,并允许来自 127.0.0.1 和 0.0.0.0 的浏览器请求。要允许其他网页来源,例如运行在其他地址上的自托管 Web 应用或浏览器扩展,需要设置环境变量 OLLAMA_ORIGINS,LobeHub 和 Page Assist 的文档都介绍了这一步。通过 OLLAMA_HOST 把 Ollama 暴露到网络后,其他设备就能访问它,因此只应在防火墙、VPN 或带身份
+- 有三款有。GitHub 上有 LobeChat（LobeHub）和 Big-AGI 的公告,NVD 列出了 NextChat 至 v2.16.1 的 CVE。“安全公告”一节列出了各项公告、受影响的版本和已修复的版本。最近一次更新时,GitHub 上没有 Page Assist 或 Chatbox 已公布的公告,但这并不能证明它们没有漏洞。
+- [LobeHub Contributors. (2026). "LobeHub GitHub Repository（原 LobeChat）."](https://github.com/lobehub/lobehub) -- 源代码、许可证文本、部署文档和安全公告。
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- 默认绑定地址、OLLAMA_HOST 和 OLLAMA_ORIGINS。
+- [Page Assist. (2026). "Page Assist 文档."](https://docs.pageassist.xyz) -- 提供方、知识库、互联网搜索和 MCP。
+- LobeChat（LobeHub）对比 Big-AGI 对比 NextChat 对比 Page Assist 对比 Chatbox：2026年对比
+- 对比 LobeChat（LobeHub）、Big-AGI、NextChat、Page Assist 和 Chatbox：许可证、平台、价格、安全公告，以及 NextChat 的替代方案。
+- 可自托管的聊天 UI,带智能体构建器以及面向智能体、MCP 服务器和技能的市场。GitHub 星标 
+- 是的,自托管免费。LobeChat 可以在 LobeHub Community License 下免费自行运行,包括不修改源代码的商业使用。根据 LICENSE 文件,开发和分发衍生作品需要 LobeHub 的商业许可证。LobeHub 也为不想自托管的用户销售托管的 LobeHub Cloud 方案;在最近一次更新时,其价格页面列出了免费方案,以及每月 20 美元、100 美元和 200 美元的 Plus、Pro 和 Max 方案（按年付费约便宜 10%）。
+- 不需要。Big-AGI 采用 MIT 许可证,使用自己的 API 密钥自托管即可免费使用。Big-AGI Pro（付费方案,最近一次更新时标价为每月 10.99 美元或每年 108 美元,最新价格见 big-agi.com）是托管版本的可选方案,提供云备份和多设备同步,不是使用应用的必要条件。
+- 可以。NextChat 的 GitHub README 中有一键 Vercel 部署按钮——添加 API 密钥作为环境变量,根据 README,应用会在不到 1 分钟内于 Vercel URL 上线,无需维护 Docker 容器或服务器。
+- 可以,如果连接到本地 Ollama 服务器或 Chrome 的内置设备端模型。根据 README,Page Assist 不收集个人数据,仅在使用可关闭的分享功能时才会联系由 Page Assist 运营的服务器。聊天请求会发送到你配置的后端,你启用的其他功能也可能使用网络。
+- 免费的 Chatbox 应用是采用 GPLv3 的开源客户端——你免费带来自己的 API 密钥（OpenAI、Anthropic、Ollama 等）。Chatbox AI 是构建在其之上的公司托管服务,通过付费的 Lite、Pro 和 Pro+ 方案销售 API 访问权限和额外功能（网页搜索、文档聊天）,而不是要求你自带密钥。最近一次更新时该价格页面显示的月付和年付价格,见上文 Chatbox 一节。
+- 由于全部支持 OpenAI 兼容的本地端点,这五款应用都可以指向本地模型服务器（Ollama、LM Studio）,使推理保留在你的设备上。但这并不意味着所有功能都能离线:LobeChat 和 Big-AGI 以你自行托管的服务器形式运行,搜索、插件或同步功能可能会使用网络。Page Assist 和 NextChat 默认将对话历史存储在本地;LobeChat、Big-AGI 和 Chatbox 则取决于你如何部署它们。
+- 据我们所知不是。LobeChat 由 LobeHub 打造,Big-AGI 由独立开源维护者（Enrico Ros）打造,NextChat 由 GitHub 组织 ChatGPTNextWeb 打造,Page Assist 由独立开发者打造,Chatbox 由自己的团队打造。我们未发现这五个项目之间存在关联。
+- 。星标数反映的是知名度和历史,不一定代表当前的功能深度或维护活跃度。
+- LobeChat 和 LobeHub 是同一个东西吗？
+- 是的。LobeChat 是该项目此前的名称。原先位于 github.com/lobehub/lobe-chat 的仓库现在会重定向到 github.com/lobehub/lobehub,README 的标题是 LobeHub。由于仍有很多人用这个名字搜索,本指南在标题中保留了 LobeChat 这个名称。
+- 本指南中哪些应用可以替代 NextChat 或 LobeChat？
+- 这取决于你想改变什么。如果觉得 NextChat 太简单,LobeChat（LobeHub）有智能体构建器和市场,Big-AGI 可以并排比较模型。如果觉得 LobeChat 自托管太重,据 README,NextChat 的体量更小。如果你更喜欢安装型应用而不是自行部署,Chatbox 提供原生应用,Page Assist 则在浏览器内运行。Open WebUI 和 Jan 等其他选项见我们的最佳本地 LLM 前端指南。
+- Lobe Chat 对比 NextChat：应该选择哪款 AI 聊天应用？
+- 如果你想要智能体、市场和面向团队的登录方式,并且能运行带数据库和存储的较重自托管套件,请选择 LobeChat（也写作 Lobe Chat,现以 LobeHub 之名开发）。如果想要更轻的一键 Vercel 部署,请选择 NextChat,但应先查看 NVD 列出的漏洞:其最新标签版本发布于 2025 年 7 月 29 日。
+- 启动 Ollama,然后在应用中把它的地址（默认是 http://localhost:11434）添加为 Ollama 或 OpenAI 兼容的提供方。据 Ollama 的常见问题,Ollama 默认绑定到 127.0.0.1,并允许来自 127.0.0.1 和 0.0.0.0 的浏览器请求。要允许其他网页来源,例如运行在其他地址上的自托管 Web 应用或浏览器扩展,需要设置环境变量 OLLAMA_ORIGINS,LobeHub 和 Page Assist 的文档都介绍了这一步。通过 OLLAMA_HOST 把 Ollama 暴露到网络后,其他设备就能访问它,因此只应在防火墙、VPN 或带身份
+- 有三款有。GitHub 上有 LobeChat（LobeHub）和 Big-AGI 的公告,NVD 列出了 NextChat 至 v2.16.1 的 CVE。“安全公告”一节列出了各项公告、受影响的版本和已修复的版本。最近一次更新时,GitHub 上没有 Page Assist 或 Chatbox 已公布的公告,但这并不能证明它们没有漏洞。
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: comparativa 2026
+- LobeChat/LobeHub vs Big-AGI vs NextChat vs Chatbox (2026)
+- LobeChat (ahora desarrollado como LobeHub), Big-AGI, NextChat, Page Assist y Chatbox son cinco interfaces de chat para hablar con modelos de IA -- algunas solo en la nube, la mayoría también capaces de conectarse a un servidor de modelos local como Ollama o LM Studio. Resuelven un problema distinto 
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist y Chatbox comparados: licencia, plataformas, precios, avisos de seguridad y alternativas a NextChat.
+- **Cada app sirve para una tarea distinta: LobeChat (ahora LobeHub) para agentes y un mercado, Big-AGI para comparar modelos, NextChat para despliegues en Vercel de un clic, Page Assist para una barra lateral con modelos locales y Chatbox para apps nativas de escritorio y móvil.**
+- LobeChat (LobeHub): interfaz pulida, mercado de agentes
+- Avisos de seguridad: lo que ha publicado cada proyecto
+- LobeChat (LobeHub) ofrece una interfaz pulida y un mercado de agentes, Big-AGI compara varios modelos en paralelo, NextChat está pensado para un auto-alojamiento ligero de un clic, Page Assist convierte el navegador en una barra lateral para modelos locales, y Chatbox ofrece apps nativas para Window
+-  estrellas en GitHub): una interfaz con muchas funciones, ahora desarrollada como LobeHub, con creador de agentes y un mercado de agentes, servidores MCP y skills, pero su licencia es la LobeHub Community License, no MIT puro -- el uso comercial está permitido sin modificar el código fuente; desarro
+- **Seguridad:** hay avisos publicados para LobeChat (LobeHub), Big-AGI y NextChat (hasta v2.16.1); en la última actualización GitHub no mostraba ninguno para Page Assist ni Chatbox. Consulta los avisos de seguridad más abajo y usa una versión más reciente que las versiones corregidas que se indican a
+- [LobeChat (LobeHub)](https://lobehub.com)
+- Web, escritorio, móvil, auto-alojado (Docker/Vercel)
+- LobeChat (LobeHub): interfaz pulida con mercado de agentes
+- **LobeChat, ahora desarrollado como LobeHub, es una interfaz de chat auto-alojable con 
+-  estrellas en GitHub, un creador de agentes y un mercado de agentes, servidores MCP y skills.** El repositorio y el README se llaman ahora LobeHub ([lobehub/lobehub en GitHub](https://github.com/lobehub/lobehub)); esta guía mantiene el nombre LobeChat en los títulos porque mucha gente sigue buscándo
+- - **Mercado**: explora agentes, servidores MCP y skills en lobehub.com, añádelos a tu espacio de trabajo y publica los tuyos (según el README).
+- - **Base de conocimiento y búsqueda web**: la guía de auto-alojamiento tiene páginas de configuración para ambas, y la pila de Docker Compose incluye el servicio de búsqueda SearXNG.
+- - **Inicio de sesión para equipos**: la guía de auto-alojamiento enumera varios proveedores de autenticación, entre ellos OIDC genérico, Keycloak y Okta.
+- **El auto-alojamiento ya no es una instalación de una sola línea.** El README actual de [LobeHub](https://github.com/lobehub/lobehub) recomienda Docker Compose, que arranca LobeHub junto con PostgreSQL, Redis, almacenamiento de archivos RustFS, búsqueda SearXNG y una pasarela de agentes, y enumera b
+- **LobeHub Cloud** es la versión alojada de la empresa para quienes no quieren auto-alojar. En la última actualización (ver la fecha de última actualización), su [página de precios](https://lobehub.com/pricing) enumeraba un plan gratuito con créditos de prueba únicos (con una tarifa de ejecución de 0
+- **Última actualización upstream:** 22 de diciembre de 2026 ([lobehub/lobehub en GitHub](https://github.com/lobehub/lobehub)); la última versión publicada en ese momento era la v2.3.11 del 20 de diciembre de 2026.
+- # LobeChat ahora se desarrolla en el repositorio lobehub/lobehub (imagen de Docker: lobehub/lobehub).\n# Su README recomienda Docker Compose (script de configuración y luego docker compose up -d), no un docker run de una línea con solo una clave API.\n# Guía oficial: https://lobehub.com/docs/self-ho
+- - **20+ proveedores, cientos de modelos**: el README enumera más de 20 proveedores y la página de inicio de big-agi.com anuncia más de 800 modelos. Soporta OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek y cualquier endpoint compatible con OpenAI (incluyendo Ollama o LM Studio local).
+- Big-AGI es gratis de auto-alojar (Docker o Vercel) usando tus propias claves API, sin cargos de uso por parte de Big-AGI. **Big-AGI Pro** es un plan opcional de la versión alojada en [big-agi.com](https://big-agi.com), indicado a 10,99 $/mes o 108 $/año (unos 9 $/mes) en la última actualización (ver
+- **Última actualización upstream:** 22 de diciembre de 2026 ([enricoros/big-AGI en GitHub](https://github.com/enricoros/big-AGI)); la última versión publicada en ese momento era la v2.1.4 del 14 de diciembre de 2026, que según su [registro de cambios](https://big-agi.com/changes) incluye correcciones
+-  estrellas en GitHub -- construida en torno a una carga inicial pequeña (unos 100 KB según el README) y un botón de despliegue en Vercel de un clic.** Según su README, soporta Claude, DeepSeek, GPT y Gemini, con una URL base de API configurable. El README no describe cómo configurar Ollama ni LM Stu
+- - **Búsqueda, base de conocimiento y MCP**: la [documentación de Page Assist](https://docs.pageassist.xyz) describe la búsqueda web con varios motores, una base de conocimiento para archivos PDF, DOCX, TXT, CSV y Markdown (que necesita un modelo de embeddings que ejecutes tú) y soporte de servidores
+- **Última actualización upstream:** 20 de diciembre de 2026 ([n4ze3m/page-assist en GitHub](https://github.com/n4ze3m/page-assist)); la última versión publicada en ese momento era la v1.5.97 del 20 de diciembre de 2026.
+- - **Soporte de modelos locales**: conéctate a Ollama o a cualquier servidor local compatible con OpenAI de la misma forma que a un proveedor en la nube. Según las notas de la v1.25.0 (10 de diciembre de 2026), la app de escritorio también añadió una página de ajustes «Local Models» que detecta los m
+- - **Base de conocimiento y entrada de voz**: las mismas notas de la v1.25.0 mencionan un modelo de embeddings en el dispositivo para las bases de conocimiento y la entrada de voz.
+- Chatbox también es un producto comercial: **Chatbox AI**, el servicio alojado de la empresa, vende acceso a API y funciones extra sobre la app gratuita. Planes indicados en la [página de precios de Chatbox](https://chatboxai.app/en/pricing) en la última actualización (ver la fecha de última actualiz
+- **Última actualización upstream:** 18 de diciembre de 2026 ([chatboxai/chatbox en GitHub](https://github.com/chatboxai/chatbox)); la última versión publicada en ese momento era la v1.25.1 del 18 de diciembre de 2026.
+- Avisos de seguridad: lo que ha publicado cada proyecto
+- Los avisos de seguridad muestran cómo gestiona un proyecto los fallos notificados; no son una clasificación de calidad, y una app sin avisos publicados no está demostrada libre de fallos. Las entradas siguientes proceden de la página de seguridad de GitHub de cada proyecto y de la Base de Datos Naci
+- - **LobeChat (LobeHub):** la [página de seguridad de GitHub](https://github.com/lobehub/lobehub/security/advisories) enumera varios avisos publicados. Los dos más recientes en la última actualización: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97) (
+- - **Big-AGI:** GitHub enumera cuatro avisos publicados el 15 de diciembre de 2026 para versiones hasta la 2.1.3, todos corregidos en 2.1.4: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (los bloques HTML podían ejecutar scripts; gravedad alta), [
+- - **NextChat:** la NVD enumera varios CVE para versiones hasta la v2.16.1, la última versión etiquetada, entre ellos [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (v2.15.8 a v2.16.1: una comprobación de URL del proxy que puede permitir a un atacante obtener la clave API de OpenAI
+- - **Page Assist y Chatbox:** en la última actualización, la página de seguridad de GitHub de ninguno de los dos proyectos mostraba un aviso publicado. Eso describe lo que está publicado, no es una auditoría de seguridad.
+- Usa una versión más reciente que las versiones corregidas indicadas arriba, mantén una copia auto-alojada detrás de un inicio de sesión o una VPN y da a cada app una clave API con límite de gasto.
+- Elige la app según lo que realmente necesites -- un mercado de agentes, comparación multi-modelo, el despliegue más rápido, comodidad en el navegador, o apps nativas multiplataforma con un plan de pago que puedas dar a un familiar sin conocimientos técnicos.
+- **Elige LobeChat si:** quieres una interfaz pulida y rica en funciones y no te importa auto-alojar o pagar LobeHub Cloud. Revisa la licencia antes de construir un producto revendible sobre ella. Descártala si quieres una instalación de un solo comando: auto-alojarla significa ejecutar Docker Compose
+- **Elige Big-AGI si:** comparas regularmente respuestas de varios modelos con el mismo prompt y quieres eso integrado en la interfaz en lugar de cambiar de pestaña. Descártala si solo usas un modelo, porque la función de comparación quedaría sin usar.
+- **Elige NextChat si:** quieres una configuración auto-alojada muy rápida -- un clic en Vercel y una clave API -- y no necesitas un mercado de plugins. Descártala para un despliegue público que no puedas mantener protegido y actualizado: su última versión etiquetada es del 29 de julio de 2025 y la NV
+- **Elige Page Assist si:** quieres un chat con modelo local que viva en la barra lateral de tu navegador y pueda leer la página que estás viendo, sin instalación de escritorio. Descártala si quieres una app independiente o un servidor que compartan varias personas, porque vive dentro de un solo naveg
+- **Elige Chatbox si:** quieres una app que funcione igual en tu teléfono, portátil y escritorio, con la opción de pagar un plan alojado en vez de gestionar tus propias claves API. Descártala si necesitas un servidor auto-alojado para un equipo, porque Chatbox es una app cliente.
+- ¿Es gratis usar LobeChat (LobeHub)?
+- Sí, para auto-alojamiento. LobeChat es gratis de ejecutar tú mismo bajo la LobeHub Community License, incluyendo el uso comercial sin modificar el código fuente. Según el archivo LICENSE, desarrollar y distribuir una obra derivada requiere una licencia comercial de LobeHub. LobeHub también vende pla
+- No. Big-AGI tiene licencia MIT y es gratis de auto-alojar con tus propias claves API. Big-AGI Pro (de pago; indicado a 10,99 $/mes o 108 $/año en la última actualización; precios actuales en big-agi.com) es un plan opcional de la versión alojada, con copia de seguridad en la nube y sincronización en
+- La app gratuita de Chatbox es el cliente de código abierto bajo GPLv3 -- traes tus propias claves API (OpenAI, Anthropic, Ollama, etc.) sin costo. Chatbox AI es el servicio alojado de la empresa construido sobre ella, que vende acceso a API y funciones extra (búsqueda web, chat con documentos) media
+- ¿LobeChat y LobeHub son lo mismo?
+- Sí. LobeChat es el nombre anterior del proyecto. El repositorio que antes estaba en github.com/lobehub/lobe-chat ahora redirige a github.com/lobehub/lobehub, y el título del README es LobeHub. Esta guía mantiene el nombre LobeChat en los títulos porque mucha gente sigue buscándolo así.
+- ¿Qué apps de esta guía son alternativas a NextChat o LobeChat?
+- Depende de lo que quieras cambiar. Si NextChat te parece demasiado simple, LobeChat (LobeHub) tiene un creador de agentes y un mercado, y Big-AGI compara modelos en paralelo. Si LobeChat te parece demasiado pesado para auto-alojar, según su README NextChat tiene una huella menor. Si prefieres una ap
+- Lobe Chat vs NextChat: ¿qué app de chat con IA debería elegir?
+- Elige LobeChat (también escrito Lobe Chat, ahora desarrollado como LobeHub) si quieres agentes, un mercado e inicio de sesión para equipos y puedes mantener una pila auto-alojada más pesada con base de datos y almacenamiento. Elige NextChat para un despliegue en Vercel de un clic más ligero, pero re
+- ¿Cómo conecto estas apps a un servidor Ollama local?
+- Inicia Ollama y añade su dirección (por defecto http://localhost:11434) como proveedor Ollama o compatible con OpenAI en la app. Según las preguntas frecuentes de Ollama, por defecto se enlaza a 127.0.0.1 y permite solicitudes de navegador desde 127.0.0.1 y 0.0.0.0. Para permitir otros orígenes web,
+- ¿Tienen estas apps avisos de seguridad publicados?
+- Sí, tres de ellas. GitHub tiene avisos de LobeChat (LobeHub) y Big-AGI, y la NVD enumera CVE de NextChat hasta la v2.16.1. La sección de avisos de seguridad enumera cada aviso, las versiones afectadas y las versiones corregidas. En la última actualización GitHub no tenía avisos publicados para Page 
+- [Colaboradores de LobeHub. (2026). "LobeHub GitHub Repository (antes LobeChat)."](https://github.com/lobehub/lobehub) -- Código fuente, texto de la licencia, documentación de despliegue y avisos de seguridad.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- Dirección de enlace por defecto, OLLAMA_HOST y OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Documentación de Page Assist."](https://docs.pageassist.xyz) -- Proveedores, base de conocimiento, búsqueda en internet y MCP.
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: comparativa 2026
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist y Chatbox comparados: licencia, plataformas, precios, avisos de seguridad y alternativas a NextChat.
+- Interfaz de chat auto-alojable con creador de agentes y un mercado de agentes, servidores MCP y skills. 
+- ¿Es gratis usar LobeChat (LobeHub)?
+- Sí, para auto-alojamiento. LobeChat es gratis de ejecutar tú mismo bajo la LobeHub Community License, incluyendo el uso comercial sin modificar el código fuente. Según el archivo LICENSE, desarrollar y distribuir una obra derivada requiere una licencia comercial de LobeHub. LobeHub también vende pla
+- No. Big-AGI tiene licencia MIT y es gratis de auto-alojar con tus propias claves API. Big-AGI Pro (de pago; indicado a 10,99 $/mes o 108 $/año en la última actualización; precios actuales en big-agi.com) es un plan opcional de la versión alojada, con copia de seguridad en la nube y sincronización en
+- Sí. NextChat tiene un botón de despliegue en Vercel de un clic en su README de GitHub -- añade una clave API como variable de entorno y la app está en vivo en una URL de Vercel en menos de 1 minuto (según el README), sin contenedor Docker ni servidor que mantener.
+- Sí, si lo conectas a un servidor Ollama local o al modelo integrado en el dispositivo de Chrome. Según el README, Page Assist no recopila datos personales y solo contacta con un servidor operado por Page Assist si usas la función de compartir, que se puede desactivar en los ajustes. Las solicitudes 
+- La app gratuita de Chatbox es el cliente de código abierto bajo GPLv3 -- traes tus propias claves API (OpenAI, Anthropic, Ollama, etc.) sin costo. Chatbox AI es el servicio alojado de la empresa construido sobre ella, que vende acceso a API y funciones extra (búsqueda web, chat con documentos) media
+- Las cinco se pueden apuntar a un servidor de modelo local (Ollama, LM Studio) para que la inferencia se quede en tu máquina, ya que todas soportan endpoints locales compatibles con OpenAI. Eso no hace que cada función sea offline: LobeChat y Big-AGI se ejecutan como servidores que alojas tú, y la bú
+- ¿Alguna de estas apps es de la misma empresa?
+- No que hayamos encontrado. LobeChat está construida por LobeHub, Big-AGI por un mantenedor de código abierto independiente (Enrico Ros), NextChat por la organización de GitHub ChatGPTNextWeb, Page Assist por un desarrollador independiente, y Chatbox por su propio equipo. No encontramos ningún víncul
+-  estrellas, seguida de LobeChat con 
+- . El número de estrellas refleja popularidad e historia, no necesariamente la profundidad de funciones actual ni la actividad de mantenimiento.
+- ¿LobeChat y LobeHub son lo mismo?
+- Sí. LobeChat es el nombre anterior del proyecto. El repositorio que antes estaba en github.com/lobehub/lobe-chat ahora redirige a github.com/lobehub/lobehub, y el título del README es LobeHub. Esta guía mantiene el nombre LobeChat en los títulos porque mucha gente sigue buscándolo así.
+- ¿Qué apps de esta guía son alternativas a NextChat o LobeChat?
+- Depende de lo que quieras cambiar. Si NextChat te parece demasiado simple, LobeChat (LobeHub) tiene un creador de agentes y un mercado, y Big-AGI compara modelos en paralelo. Si LobeChat te parece demasiado pesado para auto-alojar, según su README NextChat tiene una huella menor. Si prefieres una ap
+- Lobe Chat vs NextChat: ¿qué app de chat con IA debería elegir?
+- Elige LobeChat (también escrito Lobe Chat, ahora desarrollado como LobeHub) si quieres agentes, un mercado e inicio de sesión para equipos y puedes mantener una pila auto-alojada más pesada con base de datos y almacenamiento. Elige NextChat para un despliegue en Vercel de un clic más ligero, pero re
+- ¿Cómo conecto estas apps a un servidor Ollama local?
+- Inicia Ollama y añade su dirección (por defecto http://localhost:11434) como proveedor Ollama o compatible con OpenAI en la app. Según las preguntas frecuentes de Ollama, por defecto se enlaza a 127.0.0.1 y permite solicitudes de navegador desde 127.0.0.1 y 0.0.0.0. Para permitir otros orígenes web,
+- ¿Tienen estas apps avisos de seguridad publicados?
+- Sí, tres de ellas. GitHub tiene avisos de LobeChat (LobeHub) y Big-AGI, y la NVD enumera CVE de NextChat hasta la v2.16.1. La sección de avisos de seguridad enumera cada aviso, las versiones afectadas y las versiones corregidas. En la última actualización GitHub no tenía avisos publicados para Page 
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: comparativo 2026
+- LobeChat/LobeHub vs Big-AGI vs NextChat vs Chatbox (2026)
+- LobeChat (agora desenvolvido como LobeHub), Big-AGI, NextChat, Page Assist e Chatbox são cinco interfaces de chat para conversar com modelos de IA -- algumas só na nuvem, a maioria também capaz de se conectar a um servidor de modelo local como Ollama ou LM Studio. Elas resolvem um problema diferente
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist e Chatbox comparados: licença, plataformas, preços, avisos de segurança e alternativas ao NextChat.
+- **Cada app serve a um uso diferente: LobeChat (agora LobeHub) para agentes e um marketplace, Big-AGI para comparar modelos, NextChat para deploys no Vercel em um clique, Page Assist para uma barra lateral com modelos locais e Chatbox para apps nativos de desktop e celular.**
+- LobeChat (LobeHub): interface polida, marketplace de agentes
+- Avisos de segurança: o que cada projeto publicou
+- LobeChat (LobeHub) oferece uma interface polida e um marketplace de agentes, Big-AGI compara vários modelos lado a lado, NextChat é feito para auto-hospedagem leve em um clique, Page Assist transforma o navegador em uma barra lateral para modelos locais, e Chatbox oferece apps nativos para Windows, 
+-  estrelas no GitHub): uma interface rica em recursos, agora desenvolvida como LobeHub, com criador de agentes e um marketplace de agentes, servidores MCP e skills, mas a licença é a LobeHub Community License, não MIT puro -- o uso comercial é permitido sem modificar o código-fonte; desenvolver e dis
+- **Segurança:** há avisos publicados para o LobeChat (LobeHub), o Big-AGI e o NextChat (até a v2.16.1); na última atualização o GitHub não listava nenhum para o Page Assist nem para o Chatbox. Veja os avisos de segurança abaixo e use uma versão mais recente que as versões corrigidas indicadas ali.
+- [LobeChat (LobeHub)](https://lobehub.com)
+- Web, desktop, mobile, auto-hospedado (Docker/Vercel)
+- LobeChat (LobeHub): interface polida com marketplace de agentes
+- **O LobeChat, agora desenvolvido como LobeHub, é uma interface de chat auto-hospedável com 
+-  estrelas no GitHub, um criador de agentes e um marketplace de agentes, servidores MCP e skills.** O repositório e o README agora se chamam LobeHub ([lobehub/lobehub no GitHub](https://github.com/lobehub/lobehub)); este guia mantém o nome LobeChat nos títulos porque muita gente ainda o procura assim
+- - **Marketplace**: navegue por agentes, servidores MCP e skills em lobehub.com, adicione-os ao seu workspace e publique os seus (segundo o README).
+- - **Base de conhecimento e busca na web**: o guia de auto-hospedagem tem páginas de configuração para ambas, e a pilha do Docker Compose inclui o serviço de busca SearXNG.
+- - **Login para equipes**: o guia de auto-hospedagem lista vários provedores de autenticação, entre eles OIDC genérico, Keycloak e Okta.
+- **A auto-hospedagem não é mais uma instalação de uma linha.** O README atual do [LobeHub](https://github.com/lobehub/lobehub) recomenda o Docker Compose, que inicia o LobeHub junto com PostgreSQL, Redis, armazenamento de arquivos RustFS, busca SearXNG e um gateway de agentes, e lista botões de deplo
+- **LobeHub Cloud** é a versão hospedada da empresa para quem não quer auto-hospedar. Na última atualização (veja a data de última atualização), a [página de preços](https://lobehub.com/pricing) listava um plano gratuito com créditos de teste únicos (com uma taxa de execução de US$ 0,01 por tarefa de 
+- **Última atualização upstream:** 22 de dezembro de 2026 ([lobehub/lobehub no GitHub](https://github.com/lobehub/lobehub)); a versão mais recente na época era a v2.3.11, de 20 de dezembro de 2026.
+- # O LobeChat agora é desenvolvido no repositório lobehub/lobehub (imagem Docker: lobehub/lobehub).\n# O README recomenda Docker Compose (script de configuração e depois docker compose up -d), não um docker run de uma linha com apenas uma chave de API.\n# Guia oficial: https://lobehub.com/docs/self-h
+- - **20+ provedores, centenas de modelos**: o README lista mais de 20 provedores e a página inicial do big-agi.com anuncia mais de 800 modelos. Suporta OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek e qualquer endpoint compatível com OpenAI (incluindo Ollama ou LM Studio local).
+- Big-AGI é gratuito para auto-hospedar (Docker ou Vercel) usando suas próprias chaves de API, sem cobranças de uso do próprio Big-AGI. **Big-AGI Pro** é um plano opcional da versão hospedada em [big-agi.com](https://big-agi.com), listado a US$ 10,99/mês ou US$ 108/ano (cerca de US$ 9/mês) na última a
+- **Última atualização upstream:** 22 de dezembro de 2026 ([enricoros/big-AGI no GitHub](https://github.com/enricoros/big-AGI)); a versão mais recente na época era a v2.1.4, de 14 de dezembro de 2026, que segundo o [registro de alterações](https://big-agi.com/changes) inclui correções de segurança par
+-  estrelas no GitHub -- construída em torno de um carregamento inicial pequeno (cerca de 100 KB segundo o README) e um botão de deploy em um clique no Vercel.** Segundo o README, suporta Claude, DeepSeek, GPT e Gemini, com uma URL base de API configurável. O README não descreve como configurar o Olla
+- - **Busca, base de conhecimento e MCP**: a [documentação do Page Assist](https://docs.pageassist.xyz) descreve busca na web com vários mecanismos, uma base de conhecimento para arquivos PDF, DOCX, TXT, CSV e Markdown (que exige um modelo de embeddings que você mesmo executa) e suporte a servidores M
+- **Última atualização upstream:** 20 de dezembro de 2026 ([n4ze3m/page-assist no GitHub](https://github.com/n4ze3m/page-assist)); a versão mais recente na época era a v1.5.97, de 20 de dezembro de 2026.
+- - **Suporte a modelos locais**: conecte-se ao Ollama ou a qualquer servidor local compatível com OpenAI da mesma forma que a um provedor na nuvem. Segundo as notas da v1.25.0 (10 de dezembro de 2026), o app de desktop também ganhou uma página de configurações «Local Models» que detecta modelos do Ol
+- - **Base de conhecimento e entrada de voz**: as mesmas notas da v1.25.0 mencionam um modelo de embeddings no dispositivo para bases de conhecimento e entrada de voz.
+- Chatbox também é um produto comercial: o **Chatbox AI**, serviço hospedado da empresa, vende acesso a API e recursos extras além do app gratuito. Planos listados na [página de preços do Chatbox](https://chatboxai.app/en/pricing) na última atualização (veja a data de última atualização), cobrança men
+- **Última atualização upstream:** 18 de dezembro de 2026 ([chatboxai/chatbox no GitHub](https://github.com/chatboxai/chatbox)); a versão mais recente na época era a v1.25.1, de 18 de dezembro de 2026.
+- Avisos de segurança: o que cada projeto publicou
+- Os avisos de segurança mostram como um projeto lida com falhas relatadas; não são um ranking de qualidade, e um app sem aviso publicado não está comprovadamente livre de falhas. As entradas abaixo vêm da página de segurança do GitHub de cada projeto e do Banco de Dados Nacional de Vulnerabilidades d
+- - **LobeChat (LobeHub):** a [página de segurança do GitHub](https://github.com/lobehub/lobehub/security/advisories) lista vários avisos publicados. Os dois mais recentes na última atualização: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97) (17 de ou
+- - **Big-AGI:** o GitHub lista quatro avisos publicados em 15 de dezembro de 2026 para versões até a 2.1.3, todos corrigidos na 2.1.4: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (blocos HTML podiam executar scripts; gravidade alta), [GHSA-8w5p-
+- - **NextChat:** a NVD lista vários CVEs para versões até a v2.16.1, a versão etiquetada mais recente, entre eles [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (v2.15.8 a v2.16.1: uma verificação de URL do proxy que pode permitir a um atacante obter a chave de API da OpenAI do ser
+- - **Page Assist e Chatbox:** na última atualização, a página de segurança do GitHub de nenhum dos dois projetos listava um aviso publicado. Isso descreve o que está publicado, não é uma auditoria de segurança.
+- Use uma versão mais recente que as versões corrigidas indicadas acima, mantenha uma cópia auto-hospedada atrás de um login ou de uma VPN e dê a cada app uma chave de API com limite de gastos.
+- Combine o app com sua real necessidade -- um marketplace de agentes, comparação multi-modelo, o deploy mais rápido, conveniência no navegador, ou apps nativos multiplataforma com um plano pago que você pode entregar a um familiar sem conhecimento técnico.
+- **Escolha o LobeChat se:** você quer uma interface polida e rica em recursos e está disposto a auto-hospedar ou pagar pelo LobeHub Cloud. Verifique a licença antes de construir um produto revendável sobre ele. Descarte-o se quiser uma instalação de um único comando: auto-hospedar significa executar 
+- **Escolha o Big-AGI se:** você compara regularmente respostas de vários modelos no mesmo prompt e quer isso embutido na interface em vez de trocar de aba. Descarte-o se você usa só um modelo, porque o recurso de comparação ficaria sem uso.
+- **Escolha o NextChat se:** você quer uma configuração auto-hospedada bem rápida -- um clique no Vercel e uma chave de API -- e não precisa de um marketplace de plugins. Descarte-o para um deploy público que você não consiga manter protegido e atualizado: a versão etiquetada mais recente é de 29 de j
+- **Escolha o Page Assist se:** você quer um chat com modelo local que viva na barra lateral do seu navegador e possa ler a página que você está vendo, sem instalação de desktop. Descarte-o se quiser um app independente ou um servidor compartilhado por várias pessoas, porque ele vive dentro de um únic
+- **Escolha o Chatbox se:** você quer um app que funcione da mesma forma no celular, notebook e desktop, com a opção de pagar por um plano hospedado em vez de gerenciar suas próprias chaves de API. Descarte-o se precisar de um servidor auto-hospedado para uma equipe, porque o Chatbox é um app cliente.
+- O LobeChat (LobeHub) é gratuito?
+- Sim, para auto-hospedagem. O LobeChat é gratuito para rodar por conta própria sob a LobeHub Community License, incluindo uso comercial sem modificar o código-fonte. Segundo o arquivo LICENSE, desenvolver e distribuir uma obra derivada exige uma licença comercial da LobeHub. A LobeHub também vende pl
+- Não. O Big-AGI tem licença MIT e é gratuito para auto-hospedar com suas próprias chaves de API. O Big-AGI Pro (pago; listado a US$ 10,99/mês ou US$ 108/ano na última atualização; preços atuais em big-agi.com) é um plano opcional da versão hospedada, com backup na nuvem e sincronização entre disposit
+- O app gratuito Chatbox é o cliente open source sob GPLv3 -- você traz suas próprias chaves de API (OpenAI, Anthropic, Ollama etc.) sem custo. O Chatbox AI é o serviço hospedado da empresa construído sobre ele, que vende acesso a API e recursos extras (busca na web, chat com documentos) por meio de p
+- LobeChat e LobeHub são a mesma coisa?
+- Sim. LobeChat é o nome anterior do projeto. O repositório que ficava em github.com/lobehub/lobe-chat agora redireciona para github.com/lobehub/lobehub, e o título do README é LobeHub. Este guia mantém o nome LobeChat nos títulos porque muita gente ainda o procura assim.
+- Quais apps deste guia são alternativas ao NextChat ou ao LobeChat?
+- Depende do que você quer mudar. Se o NextChat parece simples demais, o LobeChat (LobeHub) tem criador de agentes e marketplace, e o Big-AGI compara modelos lado a lado. Se o LobeChat parece pesado demais para auto-hospedar, segundo o README o NextChat tem uma pegada menor. Se você prefere um app ins
+- Lobe Chat vs NextChat: qual app de chat com IA devo escolher?
+- Escolha o LobeChat (também escrito Lobe Chat, agora desenvolvido como LobeHub) se quiser agentes, um marketplace e login para equipes e puder manter uma pilha auto-hospedada mais pesada, com banco de dados e armazenamento. Escolha o NextChat para um deploy no Vercel em um clique mais leve, mas verif
+- Como conecto esses apps a um servidor Ollama local?
+- Inicie o Ollama e adicione o endereço dele (por padrão http://localhost:11434) como provedor Ollama ou compatível com OpenAI no app. Segundo o FAQ do Ollama, ele se vincula por padrão a 127.0.0.1 e permite requisições de navegador de 127.0.0.1 e 0.0.0.0. Para permitir outras origens web, como um app
+- Esses apps têm avisos de segurança publicados?
+- Sim, três deles. O GitHub tem avisos do LobeChat (LobeHub) e do Big-AGI, e a NVD lista CVEs do NextChat até a v2.16.1. A seção de avisos de segurança lista cada aviso, as versões afetadas e as versões corrigidas. Na última atualização, o GitHub não tinha avisos publicados para o Page Assist nem para
+- [Colaboradores da LobeHub. (2026). "LobeHub GitHub Repository (antigo LobeChat)."](https://github.com/lobehub/lobehub) -- Código-fonte, texto da licença, documentação de deploy e avisos de segurança.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- Endereço de vínculo padrão, OLLAMA_HOST e OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Documentação do Page Assist."](https://docs.pageassist.xyz) -- Provedores, base de conhecimento, busca na internet e MCP.
+- LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: comparativo 2026
+- LobeChat (LobeHub), Big-AGI, NextChat, Page Assist e Chatbox comparados: licença, plataformas, preços, avisos de segurança e alternativas ao NextChat.
+- Interface de chat auto-hospedável com criador de agentes e um marketplace de agentes, servidores MCP e skills. 
+- O LobeChat (LobeHub) é gratuito?
+- Sim, para auto-hospedagem. O LobeChat é gratuito para rodar por conta própria sob a LobeHub Community License, incluindo uso comercial sem modificar o código-fonte. Segundo o arquivo LICENSE, desenvolver e distribuir uma obra derivada exige uma licença comercial da LobeHub. A LobeHub também vende pl
+- Não. O Big-AGI tem licença MIT e é gratuito para auto-hospedar com suas próprias chaves de API. O Big-AGI Pro (pago; listado a US$ 10,99/mês ou US$ 108/ano na última atualização; preços atuais em big-agi.com) é um plano opcional da versão hospedada, com backup na nuvem e sincronização entre disposit
+- Sim. O NextChat tem um botão de deploy em um clique no Vercel no README do GitHub -- adicione uma chave de API como variável de ambiente e o app fica no ar em uma URL do Vercel em menos de 1 minuto (segundo o README), sem contêiner Docker ou servidor para manter.
+- O Page Assist funciona sem conexão com a internet?
+- Sim, se conectado a um servidor Ollama local ou ao modelo integrado no dispositivo do Chrome. Segundo o README, o Page Assist não coleta dados pessoais e só contata um servidor operado por ele se você usar o recurso de compartilhamento, que pode ser desativado nas configurações. As solicitações de c
+- O app gratuito Chatbox é o cliente open source sob GPLv3 -- você traz suas próprias chaves de API (OpenAI, Anthropic, Ollama etc.) sem custo. O Chatbox AI é o serviço hospedado da empresa construído sobre ele, que vende acesso a API e recursos extras (busca na web, chat com documentos) por meio de p
+- Todos os cinco podem ser apontados para um servidor de modelo local (Ollama, LM Studio) para que a inferência fique na sua máquina, já que todos suportam endpoints locais compatíveis com OpenAI. Isso não torna cada recurso offline: LobeChat e Big-AGI rodam como servidores que você hospeda, e busca, 
+- Alguns desses apps são da mesma empresa?
+- Não que tenhamos encontrado. O LobeChat é feito pela LobeHub, o Big-AGI por um mantenedor open source independente (Enrico Ros), o NextChat pela organização do GitHub ChatGPTNextWeb, o Page Assist por um desenvolvedor independente, e o Chatbox pela sua própria equipe. Não encontramos nenhum vínculo 
+-  estrelas, seguido pelo LobeChat com 
+- . O número de estrelas reflete popularidade e histórico, não necessariamente a profundidade atual de recursos ou a atividade de manutenção.
+- LobeChat e LobeHub são a mesma coisa?
+- Sim. LobeChat é o nome anterior do projeto. O repositório que ficava em github.com/lobehub/lobe-chat agora redireciona para github.com/lobehub/lobehub, e o título do README é LobeHub. Este guia mantém o nome LobeChat nos títulos porque muita gente ainda o procura assim.
+- Quais apps deste guia são alternativas ao NextChat ou ao LobeChat?
+- Depende do que você quer mudar. Se o NextChat parece simples demais, o LobeChat (LobeHub) tem criador de agentes e marketplace, e o Big-AGI compara modelos lado a lado. Se o LobeChat parece pesado demais para auto-hospedar, segundo o README o NextChat tem uma pegada menor. Se você prefere um app ins
+- Lobe Chat vs NextChat: qual app de chat com IA devo escolher?
+- Escolha o LobeChat (também escrito Lobe Chat, agora desenvolvido como LobeHub) se quiser agentes, um marketplace e login para equipes e puder manter uma pilha auto-hospedada mais pesada, com banco de dados e armazenamento. Escolha o NextChat para um deploy no Vercel em um clique mais leve, mas verif
+- Como conecto esses apps a um servidor Ollama local?
+- Inicie o Ollama e adicione o endereço dele (por padrão http://localhost:11434) como provedor Ollama ou compatível com OpenAI no app. Segundo o FAQ do Ollama, ele se vincula por padrão a 127.0.0.1 e permite requisições de navegador de 127.0.0.1 e 0.0.0.0. Para permitir outras origens web, como um app
+- Esses apps têm avisos de segurança publicados?
+- Sim, três deles. O GitHub tem avisos do LobeChat (LobeHub) e do Big-AGI, e a NVD lista CVEs do NextChat até a v2.16.1. A seção de avisos de segurança lista cada aviso, as versões afetadas e as versões corrigidas. Na última atualização, o GitHub não tinha avisos publicados para o Page Assist nem para
+- LobeChat (LobeHub) مقابل Big-AGI مقابل NextChat مقابل Page Assist مقابل Chatbox: مقارنة 2026
+- LobeChat (LobeHub) وBig-AGI وNextChat وChatbox: مقارنة
+- LobeChat (الذي يُطوَّر الآن باسم LobeHub) وBig-AGI وNextChat وPage Assist وChatbox هي خمسة تطبيقات لواجهة الدردشة للتحدث مع نماذج الذكاء الاصطناعي -- بعضها يعمل في السحابة فقط، ومعظمها يمكنه أيضًا الاتصال بخادم نموذج محلي مثل Ollama أو LM Studio. تحل هذه التطبيقات مشكلة مختلفة عن بيئة تشغيل النموذج:
+- مقارنة LobeChat (LobeHub) وBig-AGI وNextChat وPage Assist وChatbox: الترخيص والمنصات والأسعار والنشرات الأمنية وبدائل NextChat.
+- **يناسب كل تطبيق مهمة مختلفة: LobeChat (الذي أصبح LobeHub) للوكلاء والسوق، وBig-AGI لمقارنة النماذج، وNextChat للنشر على Vercel بنقرة واحدة، وPage Assist لشريط جانبي في المتصفح للنماذج المحلية، وChatbox لتطبيقات أصلية لسطح المكتب والجوال.**
+- LobeChat (LobeHub): واجهة أنيقة وسوق وكلاء
+- النشرات الأمنية: ما نشره كل مشروع
+- يقدم LobeChat (LobeHub) واجهة أنيقة وسوقًا للوكلاء، ويقارن Big-AGI عدة نماذج جنبًا إلى جنب، ويستهدف NextChat الاستضافة الذاتية الخفيفة بنقرة واحدة، ويحوّل Page Assist المتصفح إلى شريط جانبي للنماذج المحلية، ويقدم Chatbox تطبيقات أصلية لأنظمة Windows وmacOS وLinux وiOS وAndroid بالإضافة إلى الويب مع 
+-  نجمة على GitHub): واجهة غنية بالميزات تُطوَّر الآن باسم LobeHub، مع مُنشئ وكلاء وسوق للوكلاء وخوادم MCP والمهارات، لكن ترخيصه هو LobeHub Community License وليس MIT الخالصة -- الاستخدام التجاري مسموح دون تعديل الكود المصدري؛ أما تطوير عمل مشتق وتوزيعه فيتطلب رخصة تجارية من LobeHub.
+- **الأمان:** توجد نشرات أمنية منشورة لـ LobeChat (LobeHub) وBig-AGI وNextChat (حتى v2.16.1)؛ وعند آخر تحديث لم يُدرج GitHub أي نشرة لـ Page Assist أو Chatbox. راجع النشرات الأمنية أدناه واستخدم إصدارًا أحدث من الإصدارات المُصلَحة المذكورة هناك.
+- [LobeChat (LobeHub)](https://lobehub.com)
+- ويب، سطح مكتب، جوال، استضافة ذاتية (Docker/Vercel)
+- LobeChat (LobeHub): واجهة أنيقة مع سوق وكلاء
+- **LobeChat، الذي يُطوَّر الآن باسم LobeHub، هو واجهة دردشة قابلة للاستضافة الذاتية بأكثر من 
+-  نجمة على GitHub، مع مُنشئ وكلاء وسوق للوكلاء وخوادم MCP والمهارات.** يحمل المستودع وملف README الآن اسم LobeHub ([lobehub/lobehub على GitHub](https://github.com/lobehub/lobehub))؛ ونُبقي في هذا الدليل اسم LobeChat في العناوين لأن كثيرين ما زالوا يبحثون به. بحسب [دليل البدء](https://lobehub.com/docs
+- - **السوق**: تصفّح الوكلاء وخوادم MCP والمهارات على lobehub.com وأضفها إلى مساحة عملك وانشر ما تصنعه بنفسك (بحسب README).
+- - **قاعدة المعرفة وبحث الويب**: يضم دليل الاستضافة الذاتية صفحات إعداد لكليهما، وتتضمن حزمة Docker Compose خدمة البحث SearXNG.
+- - **تسجيل الدخول للفرق**: يسرد دليل الاستضافة الذاتية عدة مزودي مصادقة، منها OIDC العام وKeycloak وOkta.
+- **لم تعد الاستضافة الذاتية تثبيتًا بسطر واحد.** يوصي README الحالي لـ [LobeHub](https://github.com/lobehub/lobehub) باستخدام Docker Compose الذي يشغّل LobeHub مع PostgreSQL وRedis وتخزين الملفات RustFS وبحث SearXNG وبوابة الوكلاء، ويسرد أزرار نشر بنقرة واحدة لـ Vercel وZeabur وSealos وRepoCloud وAli
+- **LobeHub Cloud** هو الإصدار المستضاف من الشركة لمن لا يريد الاستضافة الذاتية. عند آخر تحديث (راجع تاريخ آخر تحديث) أدرجت [صفحة الأسعار](https://lobehub.com/pricing) خطة مجانية مع أرصدة تجريبية لمرة واحدة (مع رسم تشغيل قدره 0.01$ لكل مهمة وكيل) وخطط Plus وPro وMax بسعر 20$ و100$ و200$ شهريًا، مع خصم
+- **آخر تحديث في المشروع الأصلي:** 22 ديسمبر 2026 ([lobehub/lobehub على GitHub](https://github.com/lobehub/lobehub))؛ وكان أحدث إصدار حينها v2.3.11 بتاريخ 20 ديسمبر 2026.
+- # يُطوَّر LobeChat الآن في مستودع lobehub/lobehub (صورة Docker: lobehub/lobehub).\n# يوصي README الخاص به باستخدام Docker Compose (سكربت الإعداد ثم docker compose up -d) وليس بأمر docker run بسطر واحد بمفتاح API فقط.\n# الدليل الرسمي: https://lobehub.com/docs/self-hosting/start
+- - **أكثر من 20 مزودًا ومئات النماذج**: يسرد README أكثر من 20 مزودًا، وتعلن الصفحة الرئيسية لـ big-agi.com عن أكثر من 800 نموذج. يدعم OpenAI وAnthropic وGoogle Gemini وMistral وDeepSeek وأي نقطة نهاية متوافقة مع OpenAI (بما في ذلك Ollama أو LM Studio المحلي).
+- Big-AGI مجاني للاستضافة الذاتية (Docker أو Vercel) باستخدام مفاتيح API الخاصة بك، دون أي رسوم استخدام من Big-AGI نفسه. **Big-AGI Pro** هو خطة اختيارية للنسخة المستضافة على [big-agi.com](https://big-agi.com)، مُدرجة بسعر 10.99$/شهريًا أو 108$/سنويًا (نحو 9$/شهريًا) عند آخر تحديث (راجع تاريخ آخر تحديث
+- **آخر تحديث في المشروع الأصلي:** 22 ديسمبر 2026 ([enricoros/big-AGI على GitHub](https://github.com/enricoros/big-AGI))؛ وكان أحدث إصدار حينها v2.1.4 بتاريخ 14 ديسمبر 2026، وبحسب [سجل التغييرات](https://big-agi.com/changes) يتضمن إصلاحات أمنية لكتل HTML وSVG وMermaid، ويوصي من يستضيفه ذاتيًا بالتحديث
+-  نجمة على GitHub -- مبني حول تحميل أولي صغير لأول شاشة (حوالي 100 كيلوبايت بحسب README) وزر نشر بنقرة واحدة على Vercel.** بحسب README يدعم Claude وDeepSeek وGPT وGemini، مع عنوان أساسي قابل للضبط لواجهة API. لا يصف README كيفية إعداد Ollama أو LM Studio (وللنماذج التي تنشرها بنفسك يشير إلى RWKV-Runn
+- - **البحث وقاعدة المعرفة وMCP**: تصف [وثائق Page Assist](https://docs.pageassist.xyz) بحث الويب عبر عدة محركات، وقاعدة معرفة لملفات PDF وDOCX وTXT وCSV وMarkdown (تتطلب نموذج تضمين تشغّله بنفسك)، ودعم خوادم MCP مع طلب تأكيدك قبل تشغيل أي أداة.
+- **آخر تحديث في المشروع الأصلي:** 20 ديسمبر 2026 ([n4ze3m/page-assist على GitHub](https://github.com/n4ze3m/page-assist))؛ وكان أحدث إصدار حينها v1.5.97 بتاريخ 20 ديسمبر 2026.
+- - **دعم النماذج المحلية**: الاتصال بـ Ollama أو أي خادم محلي متوافق مع OpenAI بنفس طريقة الاتصال بمزود سحابي. بحسب ملاحظات الإصدار v1.25.0 (10 ديسمبر 2026) أضاف تطبيق سطح المكتب أيضًا صفحة إعدادات «Local Models» تكتشف نماذج Ollama وLM Studio.
+- - **قاعدة المعرفة والإدخال الصوتي**: تذكر ملاحظات v1.25.0 نفسها نموذج تضمين على الجهاز لقواعد المعرفة والإدخال الصوتي.
+- Chatbox هو أيضًا منتج تجاري: **Chatbox AI**، الخدمة المستضافة من الشركة، تبيع وصول API وميزات إضافية فوق التطبيق المجاني. الخطط المدرجة في [صفحة أسعار Chatbox](https://chatboxai.app/en/pricing) عند آخر تحديث (راجع تاريخ آخر تحديث) مع الدفع الشهري: **Lite** بـ3.99$/شهريًا (2,000,000 نقطة حوسبة)، **Pr
+- **آخر تحديث في المشروع الأصلي:** 18 ديسمبر 2026 ([chatboxai/chatbox على GitHub](https://github.com/chatboxai/chatbox))؛ وكان أحدث إصدار حينها v1.25.1 بتاريخ 18 ديسمبر 2026.
+- النشرات الأمنية: ما نشره كل مشروع
+- تُظهر النشرات الأمنية كيف يتعامل المشروع مع الثغرات المبلَّغ عنها؛ وهي ليست ترتيبًا للجودة، ولا يثبت غياب نشرة منشورة أن التطبيق خالٍ من الثغرات. تأتي البنود أدناه من صفحة الأمان على GitHub لكل مشروع ومن قاعدة البيانات الوطنية للثغرات الأمريكية (NVD)، وقد جرى التحقق منها عند آخر تحديث (راجع تاريخ آخ
+- - **LobeChat (LobeHub):** تسرد [صفحة الأمان على GitHub](https://github.com/lobehub/lobehub/security/advisories) عدة نشرات منشورة. أحدث اثنتين عند آخر تحديث: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97) (17 أكتوبر 2026؛ اجتياز مسار في اسم ملف قد يؤ
+- - **Big-AGI:** يسرد GitHub أربع نشرات صدرت في 15 ديسمبر 2026 للإصدارات حتى 2.1.3، وأُصلحت جميعها في 2.1.4: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q) (كتل HTML قد تشغّل سكربتات؛ خطورة عالية)، و[GHSA-8w5p-f8vm-hvv2](https://github.com/enricoros
+- - **NextChat:** تسرد NVD عدة CVE للإصدارات حتى v2.16.1، وهو أحدث إصدار موسوم، منها [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639) (من v2.15.8 إلى v2.16.1: فحص لعنوان الوكيل قد يتيح لمهاجم الحصول على مفتاح OpenAI API الخاص بالخادم)، وCVE-2026-7177 وCVE-2026-105238 (تزوير طلبات من ج
+- - **Page Assist وChatbox:** عند آخر تحديث لم تُدرج صفحة الأمان على GitHub لأيٍّ من المشروعين نشرة منشورة. هذا وصف لما هو منشور، وليس تدقيقًا أمنيًا.
+- استخدم إصدارًا أحدث من الإصدارات المُصلَحة المذكورة أعلاه، وأبقِ النسخة المستضافة ذاتيًا خلف تسجيل دخول أو VPN، وامنح كل تطبيق مفتاح API بحد إنفاق.
+- اختر التطبيق حسب ما تحتاجه فعلًا -- سوق وكلاء، مقارنة متعددة النماذج، أسرع نشر، راحة المتصفح، أو تطبيقات أصلية متعددة المنصات مع خطة مدفوعة يمكنك تسليمها لفرد من العائلة غير تقني.
+- **اختر LobeChat إذا:** أردت واجهة أنيقة وغنية بالميزات وكنت مرتاحًا للاستضافة الذاتية أو دفع اشتراك LobeHub Cloud. تحقق من الترخيص قبل بناء منتج قابل لإعادة البيع فوقه. تجاوزه إذا أردت تثبيتًا بأمر واحد: الاستضافة الذاتية تعني تشغيل Docker Compose مع قاعدة بيانات وخدمات تخزين.
+- **اختر Big-AGI إذا:** كنت تقارن بانتظام إجابات عدة نماذج بنفس الموجّه وتريد ذلك مدمجًا في الواجهة بدلًا من تبديل التبويبات. تجاوزه إذا كنت تستخدم نموذجًا واحدًا فقط، لأن ميزة المقارنة ستبقى دون استخدام.
+- **اختر NextChat إذا:** أردت إعداد استضافة ذاتية سريعًا جدًا -- نقرة واحدة على Vercel ومفتاح API -- ولا تحتاج إلى سوق إضافات. تجاوزه إذا كان النشر عامًا ولا تستطيع إبقاءه محميًا ومحدّثًا: يعود أحدث إصدار موسوم له إلى 29 يوليو 2025، وتسرد NVD عدة ثغرات فيه (راجع النشرات الأمنية).
+- **اختر Page Assist إذا:** أردت دردشة بنموذج محلي تعيش في الشريط الجانبي لمتصفحك ويمكنها قراءة الصفحة التي تتصفحها، دون أي تثبيت لسطح المكتب. تجاوزه إذا أردت تطبيقًا مستقلًا أو خادمًا يشاركه عدة أشخاص، لأنه يعيش داخل متصفح واحد.
+- **اختر Chatbox إذا:** أردت تطبيقًا يعمل بنفس الطريقة على هاتفك وحاسوبك المحمول وسطح مكتبك، مع خيار دفع خطة مستضافة بدلًا من إدارة مفاتيح API الخاصة بك. تجاوزه إذا كنت تحتاج إلى خادم مستضاف ذاتيًا لفريق، لأن Chatbox تطبيق عميل.
+- هل LobeChat (LobeHub) مجاني الاستخدام؟
+- نعم، للاستضافة الذاتية. LobeChat مجاني للتشغيل بنفسك تحت رخصة LobeHub Community، بما في ذلك الاستخدام التجاري دون تعديل الكود المصدري. وبحسب ملف LICENSE يتطلب تطوير عمل مشتق وتوزيعه رخصة تجارية من LobeHub. تبيع LobeHub أيضًا خطط LobeHub Cloud مستضافة لمن لا يريد الاستضافة الذاتية؛ وعند آخر تحديث أدر
+- لا. Big-AGI برخصة MIT ومجاني للاستضافة الذاتية بمفاتيح API الخاصة بك. Big-AGI Pro (خطة مدفوعة؛ مُدرجة بسعر 10.99$/شهريًا أو 108$/سنويًا عند آخر تحديث؛ الأسعار الحالية على big-agi.com) خطة اختيارية للنسخة المستضافة تضيف نسخًا احتياطيًا سحابيًا ومزامنة بين الأجهزة، وليست شرطًا لاستخدام التطبيق.
+- تطبيق Chatbox المجاني هو العميل مفتوح المصدر برخصة GPLv3 -- تُحضر مفاتيح API الخاصة بك (OpenAI، Anthropic، Ollama، إلخ) مجانًا. Chatbox AI هو الخدمة المستضافة من الشركة المبنية فوقه، والتي تبيع وصول API وميزات إضافية (بحث ويب، دردشة مستندات) عبر خطط مدفوعة Lite وPro وPro+ بدلًا من طلب مفاتيحك الخاصة
+- هل LobeChat وLobeHub شيء واحد؟
+- نعم. LobeChat هو الاسم السابق للمشروع. المستودع الذي كان على github.com/lobehub/lobe-chat يُحوَّل الآن إلى github.com/lobehub/lobehub، وعنوان README هو LobeHub. ونُبقي في هذا الدليل اسم LobeChat في العناوين لأن كثيرين ما زالوا يبحثون به.
+- أي تطبيقات في هذا الدليل تصلح بديلًا لـ NextChat أو LobeChat؟
+- يعتمد ذلك على ما تريد تغييره. إذا بدا NextChat بسيطًا أكثر من اللازم، فلدى LobeChat (LobeHub) مُنشئ وكلاء وسوق، ويقارن Big-AGI النماذج جنبًا إلى جنب. وإذا بدا LobeChat ثقيلًا على الاستضافة الذاتية، فبحسب README يملك NextChat بصمة أصغر. وإذا كنت تفضّل تطبيقًا مثبّتًا على النشر، فيقدم Chatbox تطبيقات 
+- Lobe Chat مقابل NextChat: أي تطبيق دردشة بالذكاء الاصطناعي أختار؟
+- اختر LobeChat (ويُكتب أيضًا Lobe Chat، ويُطوَّر الآن باسم LobeHub) إذا أردت وكلاء وسوقًا وتسجيل دخول للفرق وكنت قادرًا على تشغيل حزمة مستضافة ذاتيًا أثقل مع قاعدة بيانات وتخزين. واختر NextChat لنشر أخف على Vercel بنقرة واحدة، لكن راجع أولًا الثغرات التي تسردها NVD: يعود أحدث إصدار موسوم له إلى 29 يو
+- كيف أربط هذه التطبيقات بخادم Ollama محلي؟
+- شغّل Ollama وأضف عنوانه (الافتراضي http://localhost:11434) كمزوّد Ollama أو مزوّد متوافق مع OpenAI في التطبيق. بحسب الأسئلة الشائعة لـ Ollama يرتبط افتراضيًا بالعنوان 127.0.0.1 ويسمح بطلبات المتصفح من 127.0.0.1 و0.0.0.0. وللسماح بأصول ويب أخرى، مثل تطبيق ويب مستضاف ذاتيًا أو إضافة متصفح تعمل على عنو
+- هل لهذه التطبيقات نشرات أمنية منشورة؟
+- نعم، لثلاثة منها. لدى GitHub نشرات لـ LobeChat (LobeHub) وBig-AGI، وتسرد NVD ثغرات CVE لـ NextChat حتى v2.16.1. ويسرد قسم النشرات الأمنية كل نشرة والإصدارات المتأثرة والإصدارات المُصلَحة. وعند آخر تحديث لم يكن لدى GitHub نشرات منشورة لـ Page Assist أو Chatbox، لكن ذلك لا يثبت خلوهما من الثغرات.
+- [مساهمو LobeHub. (2026). "LobeHub GitHub Repository (LobeChat سابقًا)."](https://github.com/lobehub/lobehub) -- الشيفرة المصدرية، نص الترخيص، ووثائق النشر، والنشرات الأمنية.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- عنوان الربط الافتراضي وOLLAMA_HOST وOLLAMA_ORIGINS.
+- [Page Assist. (2026). "وثائق Page Assist."](https://docs.pageassist.xyz) -- المزودون وقاعدة المعرفة وبحث الإنترنت وMCP.
+- LobeChat (LobeHub) مقابل Big-AGI مقابل NextChat مقابل Page Assist مقابل Chatbox: مقارنة 2026
+- مقارنة LobeChat (LobeHub) وBig-AGI وNextChat وPage Assist وChatbox: الترخيص والمنصات والأسعار والنشرات الأمنية وبدائل NextChat.
+- واجهة دردشة قابلة للاستضافة الذاتية مع مُنشئ وكلاء وسوق للوكلاء وخوادم MCP والمهارات. أكثر من 
+- هل LobeChat (LobeHub) مجاني الاستخدام؟
+- نعم، للاستضافة الذاتية. LobeChat مجاني للتشغيل بنفسك تحت رخصة LobeHub Community، بما في ذلك الاستخدام التجاري دون تعديل الكود المصدري. وبحسب ملف LICENSE يتطلب تطوير عمل مشتق وتوزيعه رخصة تجارية من LobeHub. تبيع LobeHub أيضًا خطط LobeHub Cloud مستضافة لمن لا يريد الاستضافة الذاتية؛ وعند آخر تحديث أدر
+- لا. Big-AGI برخصة MIT ومجاني للاستضافة الذاتية بمفاتيح API الخاصة بك. Big-AGI Pro (خطة مدفوعة؛ مُدرجة بسعر 10.99$/شهريًا أو 108$/سنويًا عند آخر تحديث؛ الأسعار الحالية على big-agi.com) خطة اختيارية للنسخة المستضافة تضيف نسخًا احتياطيًا سحابيًا ومزامنة بين الأجهزة، وليست شرطًا لاستخدام التطبيق.
+- هل يمكنني نشر NextChat دون إدارة أي خادم؟
+- نعم. يملك NextChat زر نشر بنقرة واحدة على Vercel في README الخاص بـ GitHub -- أضف مفتاح API كمتغير بيئة ويصبح التطبيق مباشرًا على رابط Vercel خلال أقل من دقيقة واحدة (وفقًا لـ README)، دون حاوية Docker أو خادم للصيانة.
+- نعم، إذا وصلته بخادم Ollama محلي أو نموذج Chrome المدمج على الجهاز. بحسب README لا يجمع Page Assist بيانات شخصية ولا يتصل بخادم تديره Page Assist إلا عند استخدام ميزة المشاركة التي يمكن إيقافها من الإعدادات. تُرسل طلبات الدردشة إلى الخادم الخلفي الذي تعدّه، وقد تستخدم ميزات أخرى تفعّلها الشبكة أيضًا
+- تطبيق Chatbox المجاني هو العميل مفتوح المصدر برخصة GPLv3 -- تُحضر مفاتيح API الخاصة بك (OpenAI، Anthropic، Ollama، إلخ) مجانًا. Chatbox AI هو الخدمة المستضافة من الشركة المبنية فوقه، والتي تبيع وصول API وميزات إضافية (بحث ويب، دردشة مستندات) عبر خطط مدفوعة Lite وPro وPro+ بدلًا من طلب مفاتيحك الخاصة
+- يمكن توجيه جميع الخمسة إلى خادم نموذج محلي (Ollama، LM Studio) لتبقى عملية الاستدلال على جهازك، لأن جميعها تدعم نقاط نهاية محلية متوافقة مع OpenAI. وهذا لا يجعل كل جزء يعمل دون اتصال: يعمل LobeChat وBig-AGI كخوادم تستضيفها بنفسك، وقد تستخدم ميزات البحث أو الإضافات أو المزامنة الشبكة. يخزّن Page Assi
+- هل بعض هذه التطبيقات من نفس الشركة؟
+- ليس بحسب ما وجدنا. LobeChat من صنع LobeHub، وBig-AGI من صنع مشرف مستقل مفتوح المصدر (Enrico Ros)، وNextChat من منظمة ChatGPTNextWeb على GitHub، وPage Assist من مطور مستقل، وChatbox من فريقه الخاص. لم نجد أي صلة بين هذه المشاريع الخمسة.
+-  نجمة، يليه LobeChat بأكثر من 
+- . يعكس عدد النجوم الشعبية والتاريخ، وليس بالضرورة عمق الميزات الحالي أو نشاط الصيانة.
+- هل LobeChat وLobeHub شيء واحد؟
+- نعم. LobeChat هو الاسم السابق للمشروع. المستودع الذي كان على github.com/lobehub/lobe-chat يُحوَّل الآن إلى github.com/lobehub/lobehub، وعنوان README هو LobeHub. ونُبقي في هذا الدليل اسم LobeChat في العناوين لأن كثيرين ما زالوا يبحثون به.
+- أي تطبيقات في هذا الدليل تصلح بديلًا لـ NextChat أو LobeChat؟
+- يعتمد ذلك على ما تريد تغييره. إذا بدا NextChat بسيطًا أكثر من اللازم، فلدى LobeChat (LobeHub) مُنشئ وكلاء وسوق، ويقارن Big-AGI النماذج جنبًا إلى جنب. وإذا بدا LobeChat ثقيلًا على الاستضافة الذاتية، فبحسب README يملك NextChat بصمة أصغر. وإذا كنت تفضّل تطبيقًا مثبّتًا على النشر، فيقدم Chatbox تطبيقات 
+- Lobe Chat مقابل NextChat: أي تطبيق دردشة بالذكاء الاصطناعي أختار؟
+- اختر LobeChat (ويُكتب أيضًا Lobe Chat، ويُطوَّر الآن باسم LobeHub) إذا أردت وكلاء وسوقًا وتسجيل دخول للفرق وكنت قادرًا على تشغيل حزمة مستضافة ذاتيًا أثقل مع قاعدة بيانات وتخزين. واختر NextChat لنشر أخف على Vercel بنقرة واحدة، لكن راجع أولًا الثغرات التي تسردها NVD: يعود أحدث إصدار موسوم له إلى 29 يو
+- كيف أربط هذه التطبيقات بخادم Ollama محلي؟
+- شغّل Ollama وأضف عنوانه (الافتراضي http://localhost:11434) كمزوّد Ollama أو مزوّد متوافق مع OpenAI في التطبيق. بحسب الأسئلة الشائعة لـ Ollama يرتبط افتراضيًا بالعنوان 127.0.0.1 ويسمح بطلبات المتصفح من 127.0.0.1 و0.0.0.0. وللسماح بأصول ويب أخرى، مثل تطبيق ويب مستضاف ذاتيًا أو إضافة متصفح تعمل على عنو
+- هل لهذه التطبيقات نشرات أمنية منشورة؟
+- نعم، لثلاثة منها. لدى GitHub نشرات لـ LobeChat (LobeHub) وBig-AGI، وتسرد NVD ثغرات CVE لـ NextChat حتى v2.16.1. ويسرد قسم النشرات الأمنية كل نشرة والإصدارات المتأثرة والإصدارات المُصلَحة. وعند آخر تحديث لم يكن لدى GitHub نشرات منشورة لـ Page Assist أو Chatbox، لكن ذلك لا يثبت خلوهما من الثغرات.
+- LobeChat(LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026년 비교
+- LobeChat vs NextChat vs Big-AGI 비교
+- LobeChat(현재 LobeHub로 개발 중), Big-AGI, NextChat, Page Assist, Chatbox는 AI 모델과 대화하기 위한 다섯 가지 채팅 인터페이스 앱입니다 -- 일부는 클라우드 전용이지만 대부분은 Ollama나 LM Studio 같은 로컬 모델 서버에도 연결할 수 있습니다. 이들은 모델 실행 환경과는 다른 문제를 해결합니다: 실행 환경은 모델을 로드하고 실행하며, 프론트엔드는 사용자가 입력하는 창입니다. 이 가이드는 라이선스, 플랫폼 지원, 가격, 공개된 보안 권고를 비교합니다. LobeChat은 에이
+- LobeChat(LobeHub), Big-AGI, NextChat, Page Assist, Chatbox 비교: 라이선스, 플랫폼, 가격, 보안 권고, NextChat 대안.
+- **다섯 앱은 맞는 용도가 서로 다릅니다. LobeChat(현재 LobeHub)은 에이전트와 마켓플레이스, Big-AGI는 모델 비교, NextChat은 원클릭 Vercel 배포, Page Assist는 로컬 모델용 브라우저 사이드바, Chatbox는 데스크톱과 모바일용 네이티브 앱에 적합합니다.**
+- LobeChat(LobeHub): 세련된 UI와 에이전트 마켓플레이스
+- LobeChat(LobeHub)은 세련된 UI와 에이전트 마켓플레이스를 제공하고, Big-AGI는 여러 모델을 나란히 비교하며, NextChat은 가벼운 원클릭 셀프 호스팅을 지향하고, Page Assist는 브라우저를 로컬 모델용 사이드바로 바꾸고, Chatbox는 Windows, macOS, Linux, iOS, Android용 네이티브 앱과 웹 버전, 선택적 유료 플랜을 제공합니다.
+- 개 이상): 현재 LobeHub로 개발되고 있으며 에이전트 빌더와 에이전트·MCP 서버·스킬 마켓플레이스를 갖춘 기능이 풍부한 UI지만, 라이선스는 순수 MIT가 아닌 LobeHub Community License입니다 -- 소스 코드를 수정하지 않는 한 상업적 사용이 허용되며, 파생물의 개발·배포에는 LobeHub의 상업 라이선스가 필요합니다.
+- **보안:** LobeChat(LobeHub), Big-AGI, NextChat(v2.16.1까지)에는 공개된 보안 권고가 있습니다. 마지막 업데이트 시점에 GitHub에는 Page Assist와 Chatbox에 대한 권고가 등록되어 있지 않았습니다. 아래 보안 권고를 참조하고, 거기에 적은 수정 버전보다 새로운 릴리스를 사용하십시오.
+- [LobeChat(LobeHub)](https://lobehub.com)
+- 웹, 데스크톱, 모바일, 셀프 호스팅(Docker/Vercel)
+- LobeChat(LobeHub): 세련된 UI와 에이전트 마켓플레이스
+- **LobeChat은 현재 LobeHub로 개발되고 있는, GitHub 스타 
+- 개 이상을 보유한 셀프 호스팅 가능한 채팅 인터페이스로, 에이전트 빌더와 에이전트·MCP 서버·스킬 마켓플레이스를 갖췄습니다.** 저장소와 README는 이제 LobeHub라는 이름을 씁니다([GitHub의 lobehub/lobehub](https://github.com/lobehub/lobehub)). 많은 사람이 여전히 이 이름으로 검색하므로 이 가이드는 제목에 LobeChat이라는 이름을 유지합니다. [시작 가이드](https://lobehub.com/docs/usage/getting-started/get-lobehub)에 따
+- - **마켓플레이스**: lobehub.com에서 에이전트, MCP 서버, 스킬을 둘러보고 워크스페이스에 추가하며 직접 만든 것을 게시할 수도 있습니다(README 기준).
+- - **지식 베이스와 웹 검색**: 셀프 호스팅 가이드에 두 기능의 설정 페이지가 있으며, Docker Compose 구성에는 SearXNG 검색 서비스가 포함됩니다.
+- - **팀용 로그인 방식**: 셀프 호스팅 가이드에는 범용 OIDC, Keycloak, Okta 등 여러 인증 제공자가 나와 있습니다.
+- **셀프 호스팅은 더 이상 한 줄 설치가 아닙니다.** 현재 [LobeHub README](https://github.com/lobehub/lobehub)는 LobeHub를 PostgreSQL, Redis, RustFS 파일 스토리지, SearXNG 검색, 에이전트 게이트웨이와 함께 실행하는 Docker Compose를 권장하며, Vercel, Zeabur, Sealos, RepoCloud, Alibaba Cloud용 원클릭 배포 버튼을 안내하며, README에 따르면 Vercel에는 배포 전에 PostgreSQL 데이터베이스, S
+- **LobeHub Cloud**는 셀프 호스팅을 원하지 않는 사람들을 위한 회사의 호스팅 버전입니다. 마지막 업데이트 시점(최종 업데이트 날짜 참조)에 [가격 페이지](https://lobehub.com/pricing)에는 1회성 체험 크레딧이 있는 무료 플랜(에이전트 작업당 0.01달러의 실행 요금이 표시됨)과 월 20달러, 100달러, 200달러의 Plus, Pro, Max 플랜(연간 결제 시 약 10% 할인)이 나와 있었습니다. 통화 코드는 표시되지 않았고 크레딧과 사용 한도는 플랜마다 다르므로, 현재 조건은 해당 페이지를 확
+- **업스트림 최종 업데이트:** 2026년 12월 22일([GitHub의 lobehub/lobehub](https://github.com/lobehub/lobehub)). 당시 최신 릴리스는 2026년 12월 20일의 v2.3.11이었습니다.
+- # LobeChat은 이제 lobehub/lobehub 저장소에서 개발됩니다(Docker 이미지: lobehub/lobehub).\n# 해당 README는 API 키만 넣는 한 줄짜리 docker run이 아니라 Docker Compose(설정 스크립트 실행 후 docker compose up -d)를 권장합니다.\n# 공식 가이드: https://lobehub.com/docs/self-hosting/start
+- - **20개 이상의 제공업체, 수백 개의 모델**: README에는 20개 이상의 제공업체가 나와 있고 big-agi.com 첫 페이지는 800개 이상의 모델을 내세웁니다. OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek, 그리고 로컬 Ollama나 LM Studio를 포함한 모든 OpenAI 호환 엔드포인트에 연결할 수 있습니다.
+- Big-AGI는 자체 API 키를 사용해 Docker나 Vercel로 셀프 호스팅하면 무료이며, Big-AGI 자체의 사용 요금은 발생하지 않습니다. **Big-AGI Pro**는 [big-agi.com](https://big-agi.com)의 호스팅 버전용 선택 플랜으로, 마지막 업데이트 시점(최종 업데이트 날짜 참조)에 월 10.99달러 또는 연 108달러(월 약 9달러)로 표시되었으며, 사이트에 따르면 채팅과 페르소나 백업, 다중 기기 동기화, 삭제한 채팅의 90일 복구, 1GB 클라우드 용량을 추가합니다. Big-AGI Pr
+- **업스트림 최종 업데이트:** 2026년 12월 22일([GitHub의 enricoros/big-AGI](https://github.com/enricoros/big-AGI)). 당시 최신 릴리스는 2026년 12월 14일의 v2.1.4이며, [변경 내역](https://big-agi.com/changes)에 따르면 HTML, SVG, Mermaid 블록에 대한 보안 수정이 포함되어 있고 셀프 호스팅 사용자는 업그레이드할 것을 권장합니다.
+- 개 이상을 보유한 MIT 라이선스 채팅 인터페이스로, 작은 초기 화면 로딩(README 기준 약 100KB)과 원클릭 Vercel 배포 버튼을 중심으로 구축되었습니다.** README에 따르면 Claude, DeepSeek, GPT, Gemini를 지원하며 API 기본 URL을 설정할 수 있습니다. README에는 Ollama나 LM Studio 설정 방법이 설명되어 있지 않지만(직접 배포한 모델에 대해서는 RWKV-Runner와 LocalAI를 안내합니다), 둘 다 OpenAI 호환 로컬 서버를 제공하므로 사용자 지정 엔드포인트로
+- - **검색, 지식 베이스, MCP**: [Page Assist 문서](https://docs.pageassist.xyz)에는 여러 검색 엔진을 쓰는 웹 검색, PDF·DOCX·TXT·CSV·Markdown 파일용 지식 베이스(직접 실행하는 임베딩 모델 필요), 도구를 실행하기 전에 확인을 요청하는 MCP 서버 지원이 설명되어 있습니다.
+- **업스트림 최종 업데이트:** 2026년 12월 20일([GitHub의 n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)). 당시 최신 릴리스는 2026년 12월 20일의 v1.5.97이었습니다.
+- - **로컬 모델 지원**: 클라우드 제공업체와 동일한 방식으로 Ollama나 OpenAI 호환 로컬 서버에 연결할 수 있습니다. v1.25.0 릴리스 노트(2026년 12월 10일)에 따르면 데스크톱 앱에는 Ollama와 LM Studio 모델을 찾아 주는 "Local Models" 설정 페이지도 추가되었습니다.
+- - **지식 베이스와 음성 입력**: 같은 v1.25.0 노트에는 지식 베이스용 온디바이스 임베딩 모델과 음성 입력이 언급되어 있습니다.
+- Chatbox는 상업용 제품이기도 합니다: 회사의 호스팅 서비스인 **Chatbox AI**는 무료 앱 위에 API 접근과 추가 기능을 판매합니다. 마지막 업데이트 시점에 [Chatbox 가격 페이지](https://chatboxai.app/en/pricing)에 표시된 플랜(최종 업데이트 날짜 참조, 월 결제 기준): **Lite** 월 3.99달러(연산 포인트 200만), **Pro** 월 19.99달러(연산 포인트 1,200만), **Pro+** 월 39.99달러(연산 포인트 3,000만, 최대 쿼터). 연간 결제 시 해당 페
+- **업스트림 최종 업데이트:** 2026년 12월 18일([GitHub의 chatboxai/chatbox](https://github.com/chatboxai/chatbox)). 당시 최신 릴리스는 2026년 12월 18일의 v1.25.1이었습니다.
+- 보안 권고는 프로젝트가 보고된 결함을 어떻게 다루는지 보여 줄 뿐 품질 순위가 아니며, 공개된 권고가 없는 앱이 결함 없음이 증명된 것도 아닙니다. 아래 항목은 각 프로젝트의 GitHub 보안 페이지와 미국 국가 취약점 데이터베이스(NVD)에서 가져온 것으로, 마지막 업데이트 시점(최종 업데이트 날짜 참조)에 확인했습니다. 대부분 셀프 호스팅한 서버 배포에 영향을 주므로 사용 중인 버전을 확인하십시오.
+- - **LobeChat(LobeHub):** [GitHub 보안 페이지](https://github.com/lobehub/lobehub/security/advisories)에 여러 공개 권고가 있습니다. 마지막 업데이트 시점의 최신 두 건: [GHSA-2g9j-v25c-4j97](https://github.com/lobehub/lobehub/security/advisories/GHSA-2g9j-v25c-4j97)(2026년 10월 17일, 파일 이름의 경로 순회로 임의 파일 쓰기와 원격 코드 실행이 가능할 수 있음, `@lobehu
+- - **Big-AGI:** GitHub에는 2026년 12월 15일에 공개된, 2.1.3까지의 버전에 대한 권고 네 건이 있으며 모두 2.1.4에서 수정되었습니다: [GHSA-93q9-5g7j-383q](https://github.com/enricoros/big-AGI/security/advisories/GHSA-93q9-5g7j-383q)(HTML 블록이 스크립트를 실행할 수 있음, 심각도 높음), [GHSA-8w5p-f8vm-hvv2](https://github.com/enricoros/big-AGI/security/adviso
+- - **NextChat:** NVD에는 최신 태그 릴리스인 v2.16.1까지의 버전에 대한 여러 CVE가 등록되어 있으며, 그중에는 [CVE-2026-82639](https://nvd.nist.gov/vuln/detail/CVE-2026-82639)(v2.15.8~v2.16.1, 프록시 URL 검사로 공격자가 서버의 OpenAI API 키를 얻을 수 있음), CVE-2026-7177과 CVE-2026-105238(프록시의 서버 측 요청 위조), CVE-2026-118132(플러그인 편집기의 교차 사이트 스크립팅)이 있습니다. 제안된
+- - **Page Assist와 Chatbox:** 마지막 업데이트 시점에 두 프로젝트의 GitHub 보안 페이지에는 공개된 권고가 없었습니다. 이는 공개된 내용을 설명한 것이며 보안 감사가 아닙니다.
+- 위에 적은 수정 버전보다 새로운 릴리스를 사용하고, 셀프 호스팅한 인스턴스는 로그인이나 VPN 뒤에 두며, 각 앱에는 지출 한도가 있는 API 키를 사용하십시오.
+- 에이전트 마켓플레이스, 다중 모델 비교, 가장 빠른 배포, 브라우저 편의성, 또는 기술에 익숙하지 않은 가족에게도 줄 수 있는 유료 플랜이 있는 크로스 플랫폼 네이티브 앱 등 실제로 필요한 것에 맞춰 앱을 선택하십시오.
+- **LobeChat을 선택하십시오, 만약:** 세련되고 기능이 풍부한 UI를 원하고 셀프 호스팅이나 LobeHub Cloud 결제에 거부감이 없다면. 그 위에 재판매 가능한 제품을 구축하기 전에 라이선스를 확인하십시오. 한 줄 설치를 원한다면 건너뛰십시오. 셀프 호스팅에는 데이터베이스와 스토리지 서비스가 딸린 Docker Compose를 실행해야 합니다.
+- **Big-AGI를 선택하십시오, 만약:** 동일한 프롬프트로 여러 모델의 답변을 자주 비교하며, 탭을 전환하는 대신 이것이 인터페이스에 내장되어 있기를 원한다면. 모델을 하나만 쓴다면 건너뛰십시오. 비교 기능이 쓰이지 않은 채 남게 됩니다.
+- **NextChat을 선택하십시오, 만약:** 플러그인 마켓플레이스가 필요 없고 매우 빠른 셀프 호스팅 설정 -- Vercel 클릭 한 번과 API 키 하나 -- 을 원한다면. 보호와 업데이트를 유지할 수 없는 공개 배포라면 건너뛰십시오. 태그가 붙은 최신 릴리스는 2025년 7월 29일 것이고 NVD에도 여러 결함이 등록되어 있습니다(보안 권고 참조).
+- **Page Assist를 선택하십시오, 만약:** 데스크톱 설치 없이 브라우저 사이드바에 상주하며 보고 있는 페이지를 읽을 수 있는 로컬 모델 채팅을 원한다면. 독립 앱이나 여러 사람이 공유하는 서버를 원한다면 건너뛰십시오. 하나의 브라우저 안에서만 동작하기 때문입니다.
+- **Chatbox를 선택하십시오, 만약:** 휴대폰, 노트북, 데스크톱에서 동일하게 작동하는 앱을 원하고, 직접 API 키를 관리하는 대신 호스팅 플랜에 비용을 지불할 옵션을 원한다면. 팀용 셀프 호스팅 서버가 필요하다면 건너뛰십시오. Chatbox는 클라이언트 앱이기 때문입니다.
+- LobeChat(LobeHub)은 무료로 사용할 수 있습니까?
+- 네, 셀프 호스팅의 경우 그렇습니다. LobeChat은 LobeHub Community License 하에 직접 실행하는 것이 무료이며, 소스 코드를 수정하지 않는 상업적 사용도 포함됩니다. LICENSE 파일에 따르면 파생물의 개발·배포에는 LobeHub의 상업 라이선스가 필요합니다. LobeHub는 셀프 호스팅을 원하지 않는 사람들을 위해 호스팅형 LobeHub Cloud도 판매하며, 마지막 업데이트 시점에 가격 페이지에는 무료 플랜과 월 20달러, 100달러, 200달러의 Plus, Pro, Max 플랜(연간 결제 시 약 10
+- 아닙니다. Big-AGI는 MIT 라이선스이며 자체 API 키로 셀프 호스팅하면 무료입니다. Big-AGI Pro(유료 플랜, 마지막 업데이트 시점에 월 10.99달러 또는 연 108달러로 표시됨, 최신 가격은 big-agi.com 참조)는 호스팅 버전용으로 클라우드 백업과 다중 기기 동기화를 추가하는 선택 플랜이며, 앱 사용을 위한 필수 조건이 아닙니다.
+- 무료 Chatbox 앱은 GPLv3 오픈소스 클라이언트로, 자체 API 키(OpenAI, Anthropic, Ollama 등)를 무료로 가져올 수 있습니다. Chatbox AI는 그 위에 구축된 회사의 호스팅 서비스로, 자체 키를 요구하는 대신 유료 Lite, Pro, Pro+ 플랜을 통해 API 접근과 추가 기능(웹 검색, 문서 채팅)을 판매합니다. 마지막 업데이트 시점에 가격 페이지에 표시된 월간·연간 가격은 위의 Chatbox 섹션에 있습니다.
+- LobeChat과 LobeHub는 같은 것입니까?
+- 네. LobeChat은 이 프로젝트의 이전 이름입니다. 예전에 github.com/lobehub/lobe-chat에 있던 저장소는 이제 github.com/lobehub/lobehub로 리디렉션되며 README 제목은 LobeHub입니다. 많은 사람이 여전히 이 이름으로 검색하므로 이 가이드는 제목에 LobeChat이라는 이름을 유지합니다.
+- 이 가이드에서 NextChat이나 LobeChat의 대안이 될 수 있는 앱은 무엇입니까?
+- 무엇을 바꾸고 싶은지에 따라 다릅니다. NextChat이 너무 단순하다면 LobeChat(LobeHub)에는 에이전트 빌더와 마켓플레이스가 있고, Big-AGI는 모델을 나란히 비교합니다. LobeChat이 셀프 호스팅에 너무 무겁다면 README에 따르면 NextChat의 규모가 더 작습니다. 배포보다 설치형 앱을 선호한다면 Chatbox가 네이티브 앱을 제공하고 Page Assist는 브라우저 안에서 동작합니다. Open WebUI와 Jan 같은 다른 선택지는 최고의 로컬 LLM 프론트엔드 가이드에서 다룹니다.
+- Lobe Chat vs NextChat: 어떤 AI 채팅 앱을 선택해야 합니까?
+- 에이전트, 마켓플레이스, 팀용 로그인이 필요하고 데이터베이스와 스토리지가 딸린 더 무거운 셀프 호스팅 구성을 운영할 수 있다면 LobeChat(Lobe Chat이라고도 표기, 현재 LobeHub로 개발)을 선택하십시오. 더 가벼운 원클릭 Vercel 배포를 원한다면 NextChat을 선택하되, 먼저 NVD에 등록된 결함을 확인하십시오. 태그가 붙은 최신 릴리스는 2025년 7월 29일 것입니다.
+- 이 앱들을 로컬 Ollama 서버에 연결하려면 어떻게 합니까?
+- Ollama를 실행하고 그 주소(기본값 http://localhost:11434)를 앱에서 Ollama 또는 OpenAI 호환 제공자로 추가하십시오. Ollama FAQ에 따르면 Ollama는 기본적으로 127.0.0.1에 바인딩되며 127.0.0.1과 0.0.0.0에서 오는 브라우저 요청을 허용합니다. 다른 주소에서 실행되는 셀프 호스팅 웹 앱이나 브라우저 확장 프로그램처럼 다른 웹 오리진을 허용하려면 환경 변수 OLLAMA_ORIGINS를 설정해야 하며, LobeHub와 Page Assist 문서 모두 이 단계를 설명합니다. O
+- 네, 세 앱에 있습니다. GitHub에는 LobeChat(LobeHub)과 Big-AGI의 권고가 있고, NVD에는 v2.16.1까지의 NextChat CVE가 등록되어 있습니다. 보안 권고 섹션에 각 권고, 영향받는 버전, 수정된 버전을 정리했습니다. 마지막 업데이트 시점에 GitHub에는 Page Assist와 Chatbox에 대해 공개된 권고가 없었지만, 그것이 결함이 없다는 증거는 아닙니다.
+- [LobeHub 기여자. (2026). "LobeHub GitHub Repository(구 LobeChat)."](https://github.com/lobehub/lobehub) -- 소스 코드, 라이선스 조항, 배포 문서, 보안 권고.
+- [Ollama. (2026). "Ollama FAQ."](https://docs.ollama.com/faq) -- 기본 바인딩 주소, OLLAMA_HOST, OLLAMA_ORIGINS.
+- [Page Assist. (2026). "Page Assist 문서."](https://docs.pageassist.xyz) -- 제공자, 지식 베이스, 인터넷 검색, MCP.
+- LobeChat(LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026년 비교
+- LobeChat(LobeHub), Big-AGI, NextChat, Page Assist, Chatbox 비교: 라이선스, 플랫폼, 가격, 보안 권고, NextChat 대안.
+- 에이전트 빌더와 에이전트·MCP 서버·스킬 마켓플레이스를 갖춘 셀프 호스팅 가능한 채팅 UI. GitHub 스타 
+- LobeChat(LobeHub)은 무료로 사용할 수 있습니까?
+- 네, 셀프 호스팅의 경우 그렇습니다. LobeChat은 LobeHub Community License 하에 직접 실행하는 것이 무료이며, 소스 코드를 수정하지 않는 상업적 사용도 포함됩니다. LICENSE 파일에 따르면 파생물의 개발·배포에는 LobeHub의 상업 라이선스가 필요합니다. LobeHub는 셀프 호스팅을 원하지 않는 사람들을 위해 호스팅형 LobeHub Cloud도 판매하며, 마지막 업데이트 시점에 가격 페이지에는 무료 플랜과 월 20달러, 100달러, 200달러의 Plus, Pro, Max 플랜(연간 결제 시 약 10
+- 아닙니다. Big-AGI는 MIT 라이선스이며 자체 API 키로 셀프 호스팅하면 무료입니다. Big-AGI Pro(유료 플랜, 마지막 업데이트 시점에 월 10.99달러 또는 연 108달러로 표시됨, 최신 가격은 big-agi.com 참조)는 호스팅 버전용으로 클라우드 백업과 다중 기기 동기화를 추가하는 선택 플랜이며, 앱 사용을 위한 필수 조건이 아닙니다.
+- 네. NextChat은 GitHub README에 원클릭 Vercel 배포 버튼이 있습니다 -- API 키를 환경 변수로 추가하면 Docker 컨테이너나 서버를 유지 관리할 필요 없이 README에 따르면 1분 이내에 Vercel URL에서 앱이 실행됩니다.
+- 네, 로컬 Ollama 서버나 Chrome의 내장 온디바이스 모델에 연결하면 작동합니다. README에 따르면 Page Assist는 개인 데이터를 수집하지 않으며, 설정에서 끌 수 있는 공유 기능을 사용할 때만 Page Assist가 운영하는 서버에 접속합니다. 채팅 요청은 사용자가 설정한 백엔드로 전송되며, 사용자가 켠 다른 기능도 네트워크를 사용할 수 있습니다.
+- 무료 Chatbox 앱은 GPLv3 오픈소스 클라이언트로, 자체 API 키(OpenAI, Anthropic, Ollama 등)를 무료로 가져올 수 있습니다. Chatbox AI는 그 위에 구축된 회사의 호스팅 서비스로, 자체 키를 요구하는 대신 유료 Lite, Pro, Pro+ 플랜을 통해 API 접근과 추가 기능(웹 검색, 문서 채팅)을 판매합니다. 마지막 업데이트 시점에 가격 페이지에 표시된 월간·연간 가격은 위의 Chatbox 섹션에 있습니다.
+- 모두 OpenAI 호환 로컬 엔드포인트를 지원하므로, 다섯 앱 모두 로컬 모델 서버(Ollama, LM Studio)로 연결해 추론을 내 기기에 둘 수 있습니다. 다만 모든 기능이 오프라인이 되는 것은 아닙니다. LobeChat과 Big-AGI는 직접 호스팅하는 서버로 동작하며, 검색, 플러그인, 동기화 기능은 네트워크를 사용할 수 있습니다. Page Assist와 NextChat은 기본적으로 대화 기록을 로컬에 저장합니다. LobeChat, Big-AGI, Chatbox는 배포 방식에 따라 달라집니다.
+- 확인된 바로는 그렇지 않습니다. LobeChat은 LobeHub, Big-AGI는 독립 오픈소스 관리자(Enrico Ros), NextChat은 GitHub 조직 ChatGPTNextWeb, Page Assist는 독립 개발자, Chatbox는 자체 팀이 만든 제품입니다. 이 다섯 프로젝트 사이의 연관성은 찾지 못했습니다.
+- 개 이상의 스타로 1위이며, LobeChat이 
+- 개 이상으로 뒤를 잇습니다. 스타 수는 인기와 역사를 반영하는 것이며, 반드시 현재의 기능 깊이나 유지 관리 활동을 의미하지는 않습니다.
+- LobeChat과 LobeHub는 같은 것입니까?
+- 네. LobeChat은 이 프로젝트의 이전 이름입니다. 예전에 github.com/lobehub/lobe-chat에 있던 저장소는 이제 github.com/lobehub/lobehub로 리디렉션되며 README 제목은 LobeHub입니다. 많은 사람이 여전히 이 이름으로 검색하므로 이 가이드는 제목에 LobeChat이라는 이름을 유지합니다.
+- 이 가이드에서 NextChat이나 LobeChat의 대안이 될 수 있는 앱은 무엇입니까?
+- 무엇을 바꾸고 싶은지에 따라 다릅니다. NextChat이 너무 단순하다면 LobeChat(LobeHub)에는 에이전트 빌더와 마켓플레이스가 있고, Big-AGI는 모델을 나란히 비교합니다. LobeChat이 셀프 호스팅에 너무 무겁다면 README에 따르면 NextChat의 규모가 더 작습니다. 배포보다 설치형 앱을 선호한다면 Chatbox가 네이티브 앱을 제공하고 Page Assist는 브라우저 안에서 동작합니다. Open WebUI와 Jan 같은 다른 선택지는 최고의 로컬 LLM 프론트엔드 가이드에서 다룹니다.
+- Lobe Chat vs NextChat: 어떤 AI 채팅 앱을 선택해야 합니까?
+- 에이전트, 마켓플레이스, 팀용 로그인이 필요하고 데이터베이스와 스토리지가 딸린 더 무거운 셀프 호스팅 구성을 운영할 수 있다면 LobeChat(Lobe Chat이라고도 표기, 현재 LobeHub로 개발)을 선택하십시오. 더 가벼운 원클릭 Vercel 배포를 원한다면 NextChat을 선택하되, 먼저 NVD에 등록된 결함을 확인하십시오. 태그가 붙은 최신 릴리스는 2025년 7월 29일 것입니다.
+- 이 앱들을 로컬 Ollama 서버에 연결하려면 어떻게 합니까?
+- Ollama를 실행하고 그 주소(기본값 http://localhost:11434)를 앱에서 Ollama 또는 OpenAI 호환 제공자로 추가하십시오. Ollama FAQ에 따르면 Ollama는 기본적으로 127.0.0.1에 바인딩되며 127.0.0.1과 0.0.0.0에서 오는 브라우저 요청을 허용합니다. 다른 주소에서 실행되는 셀프 호스팅 웹 앱이나 브라우저 확장 프로그램처럼 다른 웹 오리진을 허용하려면 환경 변수 OLLAMA_ORIGINS를 설정해야 하며, LobeHub와 Page Assist 문서 모두 이 단계를 설명합니다. O
+- 네, 세 앱에 있습니다. GitHub에는 LobeChat(LobeHub)과 Big-AGI의 권고가 있고, NVD에는 v2.16.1까지의 NextChat CVE가 등록되어 있습니다. 보안 권고 섹션에 각 권고, 영향받는 버전, 수정된 버전을 정리했습니다. 마지막 업데이트 시점에 GitHub에는 Page Assist와 Chatbox에 대해 공개된 권고가 없었지만, 그것이 결함이 없다는 증거는 아닙니다.
