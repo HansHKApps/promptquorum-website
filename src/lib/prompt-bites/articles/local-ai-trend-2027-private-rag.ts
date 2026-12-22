@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Advanced',
     audience: 'Engineering leaders and compliance teams deciding whether to formalize a private RAG infrastructure roadmap',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Private retrieval-augmented generation (RAG) is on track to become standard company AI infrastructure by 2027. This is a forecast: growing internal document volume and compliance pressure around external model APIs push it, while early-2026 evidence stays mixed.</strong>',
     quickAnswerTop: {
@@ -163,7 +163,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Advanced',
     audience: 'Engineering-Verantwortliche und Compliance-Teams, die entscheiden, ob eine private RAG-Infrastruktur-Roadmap formalisiert werden soll',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Private Retrieval-Augmented Generation (RAG) ist auf dem Weg, bis 2027 Standard-KI-Infrastruktur in Unternehmen zu werden. Das ist eine Prognose: wachsende Dokumentenmengen und Compliance-Druck gegen externe Modell-APIs treiben den Wandel, die Belege von Anfang 2026 bleiben gemischt.</strong>',
     quickAnswerTop: {
@@ -304,7 +304,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Advanced',
     audience: 'Responsables techniques et équipes conformité décidant de formaliser une feuille de route d\'infrastructure RAG privée',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Le RAG (génération augmentée par récupération) privé est en voie de devenir une infrastructure d\'IA standard en entreprise d\'ici 2027. C\'est une prévision : volume de documents et pression de conformité le poussent, tandis que les éléments de début 2026 restent contrastés.</strong>',
     quickAnswerTop: {
@@ -445,7 +445,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Advanced',
     audience: 'プライベートRAGインフラのロードマップを正式に策定するか判断するエンジニアリングリーダーとコンプライアンスチーム',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>プライベートRAG（検索拡張生成）は、2027年までに企業の標準AIインフラになる見通しです。これは予測です。社内文書の増加と、外部モデルAPIをめぐるコンプライアンス圧力が後押しする一方、2026年初頭の根拠は評価が分かれています。</strong>',
     quickAnswerTop: {
@@ -586,7 +586,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Advanced',
     audience: '正在决定是否将私有RAG基础设施纳入正式路线图的工程负责人和合规团队',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>私有检索增强生成(RAG)有望在2027年前成为企业标准AI基础设施。这是一项预测:内部文档量增长与针对外部模型API的合规压力在推动它,而2026年初的证据仍好坏参半。</strong>',
     quickAnswerTop: {
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Advanced',
     audience: 'Responsables de ingeniería y equipos de cumplimiento que deciden si formalizar una hoja de ruta de infraestructura RAG privada',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>El RAG (generación aumentada por recuperación) privado va camino de ser infraestructura de IA estándar en las empresas hacia 2027. Es una previsión: el volumen de documentos y la presión de cumplimiento la impulsan, mientras la evidencia de principios de 2026 es mixta.</strong>',
     quickAnswerTop: {
@@ -868,7 +868,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Advanced',
     audience: 'Líderes de engenharia e equipes de compliance decidindo se formalizam um roadmap de infraestrutura de RAG privado',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>O RAG (geração aumentada por recuperação) privado está a caminho de virar infraestrutura de IA padrão nas empresas até 2027. É uma previsão: o volume de documentos e a pressão de compliance impulsionam a mudança, e a evidência do início de 2026 é mista.</strong>',
     quickAnswerTop: {
@@ -1009,7 +1009,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Advanced',
     audience: 'قادة الهندسة وفرق الامتثال الذين يقررون ما إذا كانوا سيضعون خارطة طريق رسمية لبنية RAG الخاصة',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>يتجه التوليد المعزز بالاسترجاع (RAG) الخاص ليصبح بنية تحتية معيارية للذكاء الاصطناعي في الشركات بحلول 2027. هذا توقع: يدفعه تزايد المستندات الداخلية وضغوط الامتثال تجاه واجهات النماذج الخارجية، بينما تبقى أدلة مطلع 2026 متباينة.</strong>',
     quickAnswerTop: {
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Advanced',
     audience: '프라이빗 RAG 인프라 로드맵을 공식화할지 결정하는 엔지니어링 리더와 컴플라이언스 팀',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>프라이빗 RAG(검색 증강 생성)는 2027년까지 기업의 표준 AI 인프라가 될 전망입니다. 이는 예측이며, 늘어나는 사내 문서량과 외부 모델 API를 둘러싼 컴플라이언스 압박이 배경이지만 2026년 초의 근거는 엇갈립니다.</strong>',
     quickAnswerTop: {

@@ -27,7 +27,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'Engineering leaders planning AI infrastructure budgets for narrow, high-volume automation tasks',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Part 3 of 10 in the Local AI Trends 2027 series: Gartner forecasts that organizations will use small task-specific models at least three times more than general-purpose LLMs by 2027, and open models such as Gemma 4 and Qwen3.5 can run on local hardware.</strong>',
     quickAnswerTop: {
@@ -169,7 +169,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'Engineering-Leiter, die KI-Infrastrukturbudgets für enge, hochvolumige Automatisierungsaufgaben planen',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Teil 3 von 10 der Serie Local AI Trends 2027: Gartner prognostiziert, dass Organisationen bis 2027 kleine, aufgabenspezifische Modelle mindestens dreimal so häufig einsetzen wie allgemeine LLMs, und offene Modelle wie Gemma 4 und Qwen3.5 lassen sich auf lokaler Hardware betreiben.</strong>',
     quickAnswerTop: {
@@ -311,7 +311,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: "Responsables d'ingénierie planifiant des budgets d'infrastructure IA pour des tâches d'automatisation étroites et à fort volume",
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Partie 3 sur 10 de la série Tendances IA locale 2027 : Gartner prévoit que, d\'ici 2027, les organisations utiliseront des petits modèles spécialisés au moins trois fois plus que des LLM généralistes, et des modèles ouverts comme Gemma 4 et Qwen3.5 peuvent fonctionner sur du matériel local.</strong>',
     quickAnswerTop: {
@@ -453,7 +453,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: '狭く高頻度な自動化タスク向けのAIインフラ予算を計画するエンジニアリングリーダー',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>本稿はローカルAIトレンド2027シリーズ全10回中の第3回です。Gartnerは、2027年までに組織がタスク特化型の小型モデルを汎用の大規模言語モデルの少なくとも3倍の頻度で利用すると予測しており、Gemma 4やQwen3.5などのオープンモデルはローカルハードウェアで動作可能です。</strong>',
     quickAnswerTop: {
@@ -595,7 +595,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: '为狭窄、高流量自动化任务规划AI基础设施预算的工程负责人',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>本文是"2027本地AI趋势"系列共10篇中的第3篇:Gartner预测,到2027年组织使用小型、任务专用模型的频率将至少是通用大语言模型的三倍,而Gemma 4和Qwen3.5等开放模型可在本地硬件上运行。</strong>',
     quickAnswerTop: {
@@ -737,7 +737,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'Líderes de ingeniería que planifican presupuestos de infraestructura de IA para tareas de automatización estrechas y de alto volumen',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Parte 3 de 10 de Tendencias de IA local 2027: Gartner prevé que, para 2027, las organizaciones usarán modelos pequeños y específicos por tarea al menos tres veces más que los LLM generales, y modelos abiertos como Gemma 4 y Qwen3.5 pueden funcionar en hardware local.</strong>',
     quickAnswerTop: {
@@ -879,7 +879,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'Líderes de engenharia que planejam orçamentos de infraestrutura de IA para tarefas de automação estreitas e de alto volume',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Parte 3 de 10 de Tendências de IA local 2027: a Gartner prevê que, até 2027, as organizações usarão modelos pequenos e específicos por tarefa pelo menos três vezes mais do que LLMs gerais, e modelos abertos como Gemma 4 e Qwen3.5 podem rodar em hardware local.</strong>',
     quickAnswerTop: {
@@ -1021,7 +1021,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'قادة الهندسة الذين يخططون لميزانيات بنية الذكاء الاصطناعي التحتية لمهام الأتمتة الضيقة وعالية الحجم',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>الجزء 3 من 10 في سلسلة اتجاهات الذكاء الاصطناعي المحلي 2027: تتوقع Gartner أن تستخدم المؤسسات بحلول 2027 النماذج الصغيرة المخصصة للمهام أكثر بثلاث مرات على الأقل من نماذج اللغة الكبيرة العامة، ويمكن تشغيل نماذج مفتوحة مثل Gemma 4 وQwen3.5 على العتاد المحلي.</strong>',
     quickAnswerTop: {
@@ -1163,7 +1163,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: '좁고 대량인 자동화 작업을 위한 AI 인프라 예산을 계획하는 엔지니어링 리더',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-private-rag', 'local-ai-trend-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
     leadAnswerBlock: '<strong>이 글은 로컬 AI 트렌드 2027 시리즈 전 10부 중 3부입니다. Gartner는 2027년까지 조직이 작업 특화 소형 모델을 범용 대규모 언어 모델보다 최소 세 배 더 많이 사용할 것으로 예측하며, Gemma 4와 Qwen3.5 같은 오픈 모델은 로컬 하드웨어에서 실행할 수 있습니다.</strong>',
     quickAnswerTop: {
