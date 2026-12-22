@@ -1446,3 +1446,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,snug-0.1.4,/power-local-llm/snug-protocol-review,4329,5551,1447,225,33.4,5.2,0,c379fa1e8,aac111089
 2026-12-22,founder-2026-12-22,/power-local-llm/vow-ask-your-files-review,1429,1664,243,8,17.0,0.6,,d9960dabc,f32f956ad
 2026-12-22,batch3,/power-local-llm/sablate-review,3043,3827,1004,220,33.0,7.2,2,bcf45ee83,3e9ac0665
+2026-12-22,batch3,/prompt-bites/ollama-vs-vllm-vs-tgi,1592,2471,926,47,58.2,3.0,1,14da26455,6f084a082
