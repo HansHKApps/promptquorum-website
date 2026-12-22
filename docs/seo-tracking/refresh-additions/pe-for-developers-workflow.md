@@ -1,0 +1,956 @@
+
+## 2026-12-22 (vs origin/main)
+- 5-stage developer prompt workflow: write in Grok Build (formerly Cursor) or VS Code, test with Promptfoo, version in Git, gate CI/CD, roll back.
+- Developer prompt workflow: Grok Build (formerly Cursor) or VS Code, local test loop, Git versioning, GitHub Actions CI/CD gate, production monitoring.
+- Write → test → version → CI/CD gate → monitor. The 5-stage developer prompt workflow with Promptfoo and Git.
+- The local prompt test loop with Promptfoo has a target of under 30 seconds (an estimate, not a measured figure): write, test on 3 inputs, compare to baseline, commit.
+- Grok Build (formerly Cursor) suits cloud-API work next to application code; VS Code + Cline suits open-source or local model requirements.
+- The developer prompt engineering workflow has 5 stages: write in Grok Build (formerly Cursor) or VS Code, run a local test loop with Promptfoo in under 30 seconds, version prompts as .txt or .ts files in /prompts, gate changes in CI/CD with a GitHub Actions workflow that blocks on < 85% pass rate, a
+- Use Grok Build for cloud-API work next to your application code. Use VS Code + Cline for local models or open-source requirements.
+- Grok Build (formerly Cursor) and VS Code with the Cline extension are the two setups that cover most developer prompt engineering needs, with Grok Build for cloud API workflows and Cline for open-source and local model requirements.
+- Pick the editor where you already spend most of your time. If you call cloud APIs (OpenAI, Anthropic, Google), Grok Build adds the least friction. If you need to run models locally or have open-source requirements, VS Code with Cline is the right fit.
+- **Two setups cover most developer prompt engineering needs: Grok Build (an AI code editor that edits prompt files next to your application code) and VS Code with Cline (open-source extension, local model support).** The choice depends on your model access requirements and team policy.
+- Grok Build is an AI code editor whose documentation lists models from several providers, and its agent can read and edit prompt files in the same project as your application code. Use Grok Build if you want the lowest-friction prompt editing next to your code and your team uses cloud APIs.
+- Continue.dev is no longer actively maintained according to the notice in its own repository (see the [Continue.dev review](/power-local-llm/continue-dev-review)), so this guide does not recommend it for new setups.
+- Grok Build for prompt iteration speed
+- In Grok Build, the prompt file, the application code and the test config sit in one window, which shortens the write-test loop for teams that already use it for code.
+- To set up Promptfoo for the local loop: install with `npm install -g promptfoo`, create a `promptfooconfig.yaml` in your project root with 3 test cases and an LLM-as-judge evaluator. Run `promptfoo eval` to execute the test suite. Promptfoo needs an up-to-date Node.js LTS release (see its install pa
+- Change one variable per run and pin the model version, so a score change has one possible cause. OpenAI\'s prompt engineering guide recommends pinning production applications to specific model snapshots and building evaluation suites that measure prompt behavior. Anthropic\'s models overview states 
+- Without comparing to a baseline, a prompt that degrades on edge cases can still "pass" tests if the absolute threshold is low enough. Compare against the last deployed version.
+- Rollback has two common shapes. In Git, revert the prompt commit or point the deployed tag back to the previous `prompts/[task]/[version]` tag and redeploy. With a prompt registry, a label selects the deployed version; the Langfuse guide describes labels such as `production` that point to exactly on
+- Put cheap deterministic checks before model-graded ones. According to the Promptfoo documentation, assertion types such as `contains`, `is-json`, `regex`, `cost` and `latency` run without a judge model, while `llm-rubric` and `factuality` use a model as grader, and every type can be negated with a `
+- Check what your threshold means for the size of your test set. With 3 test cases, one failure gives a 66.7% pass rate, below an 85% threshold, so a single flaky case blocks the merge; with 7 cases, one failure gives 85.7% and passes.
+- Turn production failures into test cases. The Langfuse prompt CI/CD guide describes adding any trace to a dataset from the UI, so that every incident becomes a permanent test case; the same idea works with a plain file: copy the failing input into your Promptfoo test file and keep it in the suite.
+- Grok Build (formerly Cursor) suits developers who want an AI code editor next to their application code and use cloud APIs. VS Code with the Cline extension suits open-source and local-model requirements, because it connects to Ollama and LM Studio. Continue.dev is no longer actively maintained acco
+- How do you roll back a prompt change?
+- In Git, revert the prompt commit or redeploy the previous `prompts/[task]/[version]` tag. In a prompt registry such as Langfuse, move the production label back to the earlier version, which the Langfuse guide describes as a change without a redeploy.
+- Cursor is now Grok Build (grok.com announcement, 30 November 2026; read on 22 December 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build documentation (read on 22 December 2026)
+- https://docs.grok.com/build
+- Cline (GitHub; read on 22 December 2026)
+- Continue (GitHub): repository notice (read on 22 December 2026)
+- Promptfoo: command line and environment variables (read on 22 December 2026)
+- Promptfoo: GitHub Action (read on 22 December 2026)
+- Promptfoo: CI/CD integration (read on 22 December 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: assertion types (read on 22 December 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: run evaluations in CI/CD (read on 22 December 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: prompt engineering guide (read on 22 December 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: models overview (read on 22 December 2026)
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- Langfuse: prompt CI/CD guide (read on 22 December 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: announcement to acquire Promptfoo (9 March 2026; read on 22 December 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Prompt-Workflow für Entwickler in 5 Stufen: in Grok Build (früher Cursor) oder VS Code schreiben, mit Promptfoo testen, in Git versionieren, CI/CD-Gate.
+- Prompt-Workflow für Entwickler: Grok Build (früher Cursor) oder VS Code, lokale Testschleife, Git-Versionierung, CI/CD-Gate mit GitHub Actions, Monitoring.
+- Schreiben → testen → versionieren → CI/CD-Gate → überwachen. Der Prompt-Workflow für Entwickler in 5 Stufen mit Promptfoo und Git.
+- Für die lokale Testschleife mit Promptfoo gilt ein Zielwert von unter 30 Sekunden (eine Schätzung, kein Messwert): schreiben, an 3 Eingaben testen, mit der Baseline vergleichen, committen.
+- Grok Build (früher Cursor) eignet sich für Cloud-API-Arbeit neben dem Anwendungscode; VS Code + Cline für Open-Source- oder lokale Modellanforderungen.
+- Der Entwickler-Prompt-Engineering-Workflow hat 5 Phasen: In Grok Build (früher Cursor) oder VS Code schreiben, lokale Testschleife mit Promptfoo in unter 30 Sekunden, Prompts als .txt- oder .ts-Dateien in /prompts versionieren, Änderungen in CI/CD mit einem GitHub Actions Workflow absichern, der bei
+- Grok Build für Cloud-API-Arbeit neben dem Anwendungscode verwenden. VS Code + Cline für lokale Modelle oder Open-Source-Anforderungen.
+- Grok Build (früher Cursor) und VS Code mit der Erweiterung Cline sind die zwei Setups, die die meisten Entwickler-Prompt-Engineering-Anforderungen abdecken — Grok Build für Cloud-API-Workflows, Cline für Open-Source- und lokale Modellanforderungen.
+- Wählen Sie den Editor, in dem Sie bereits die meiste Zeit verbringen. Wenn Sie Cloud-APIs aufrufen (OpenAI, Anthropic, Google), bietet Grok Build die geringste Reibung. Wenn Sie Modelle lokal ausführen müssen oder Open-Source-Anforderungen haben, ist VS Code mit Cline die richtige Wahl.
+- **Zwei Setups decken die meisten Entwickler-Prompt-Engineering-Anforderungen ab: Grok Build (ein KI-Code-Editor, der Prompt-Dateien neben Ihrem Anwendungscode bearbeitet) und VS Code mit Cline (Open-Source-Erweiterung, lokale Modellunterstützung).** Die Wahl hängt von Ihren Anforderungen an den Mode
+- Grok Build ist ein KI-Code-Editor, dessen Dokumentation Modelle mehrerer Anbieter auflistet; sein Agent kann Prompt-Dateien im selben Projekt wie Ihr Anwendungscode lesen und bearbeiten. Verwenden Sie Grok Build, wenn Sie Prompts mit möglichst geringer Reibung neben dem Code bearbeiten möchten und I
+- Continue.dev wird laut dem Hinweis im eigenen Repository nicht mehr aktiv gepflegt (siehe [Continue.dev-Rezension](/de/power-local-llm/continue-dev-review)); dieser Leitfaden empfiehlt es deshalb nicht für neue Setups.
+- Grok Build für schnelle Prompt-Iteration
+- In Grok Build liegen Prompt-Datei, Anwendungscode und Test-Konfiguration in einem Fenster, was die Schreib-Test-Schleife für Teams verkürzt, die Grok Build bereits für Code nutzen.
+- Promptfoo für die lokale Schleife einrichten: mit `npm install -g promptfoo` installieren, eine `promptfooconfig.yaml` im Projektstamm mit 3 Testfällen und einem LLM-as-Judge-Evaluator erstellen. `promptfoo eval` ausführen. Promptfoo benötigt ein aktuelles Node.js-LTS-Release (das Minimum steht auf 
+- Der Baseline-Vergleich ist der entscheidende Schritt. Ohne ihn testen Sie nur die absolute, nicht die relative Qualität – der Prompt kann alle Tests bestehen und dennoch in feinen Dimensionen schlechter sein als die Vorversion.
+- Ändern Sie pro Durchlauf nur eine Variable und fixieren Sie die Modellversion, damit eine Punktänderung nur eine mögliche Ursache hat. Der Prompt-Engineering-Leitfaden von OpenAI empfiehlt, Produktionsanwendungen an bestimmte Modell-Snapshots zu binden und Evaluierungssuiten aufzubauen, die das Prom
+- Ohne Vergleich mit einer Baseline kann ein Prompt, der bei Randfällen schlechter wird, die Tests trotzdem „bestehen“, wenn der absolute Schwellenwert niedrig genug ist. Vergleichen Sie mit der zuletzt ausgelieferten Version.
+- Format der Commit-Nachrichten für Prompt-Änderungen: Verwenden Sie Conventional Commits — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`. So erscheinen Prompt-Änderungen in der üb
+- Git-Tags für Produktionsversionen: Versehen Sie den Commit nach jedem erfolgreichen Produktions-Deployment mit dem Tag `prompts/[task]/[version]` (z. B. `prompts/customer-support/v3`). Diese Tags dienen als Rollback-Ziele, wenn Sie eine Prompt-Änderung in der Produktion zurücknehmen müssen.
+- Ein Rollback hat zwei übliche Formen. In Git machen Sie den Prompt-Commit rückgängig oder setzen den ausgelieferten Tag auf den vorherigen Tag `prompts/[task]/[version]` zurück und liefern erneut aus. Bei einer Prompt-Registry wählt ein Label die ausgelieferte Version; der Langfuse-Leitfaden beschre
+- Setzen Sie günstige deterministische Prüfungen vor modellbewertete. Laut der Promptfoo-Dokumentation laufen Assertion-Typen wie `contains`, `is-json`, `regex`, `cost` und `latency` ohne Bewertungsmodell, während `llm-rubric` und `factuality` ein Modell als Bewerter nutzen; jeder Typ lässt sich mit d
+- Prüfen Sie, was Ihr Schwellenwert für die Größe des Testsets bedeutet. Bei 3 Testfällen ergibt ein Fehlschlag eine Erfolgsquote von 66,7 % und liegt damit unter einem Schwellenwert von 85 %, sodass ein einzelner instabiler Fall den Merge blockiert; bei 7 Fällen ergibt ein Fehlschlag 85,7 % und beste
+- Machen Sie Produktionsfehler zu Testfällen. Der Langfuse-Leitfaden zu Prompt-CI/CD beschreibt, dass sich jeder Trace in der Oberfläche zu einem Dataset hinzufügen lässt, sodass jeder Vorfall zu einem dauerhaften Testfall wird; dieselbe Idee funktioniert mit einer einfachen Datei: Kopieren Sie die fe
+- Grok Build (früher Cursor) passt zu Entwicklern, die einen KI-Code-Editor neben ihrem Anwendungscode wünschen und Cloud-APIs nutzen. VS Code mit der Erweiterung Cline passt zu Open-Source- und lokalen Modellanforderungen, da es sich mit Ollama und LM Studio verbindet. Continue.dev wird laut eigenem 
+- Wie setzt man eine Prompt-Änderung zurück?
+- In Git machen Sie den Prompt-Commit rückgängig oder liefern den vorherigen Tag `prompts/[task]/[version]` erneut aus. In einer Prompt-Registry wie Langfuse setzen Sie das Label production auf die frühere Version zurück; der Langfuse-Leitfaden beschreibt das als Änderung ohne erneutes Deployment.
+- /de/prompt-engineering/best-prompt-engineering-ides
+- /de/prompt-engineering/prompt-version-control-workflows
+- /de/prompt-engineering/prompt-review-workflow-for-teams
+- /de/prompt-engineering/best-prompt-testing-evaluation-tools
+- /de/prompt-engineering/prompt-engineering-setup-small-teams
+- /de/power-local-llm/cline-review
+- Cursor heißt jetzt Grok Build (Ankündigung auf grok.com, 30. November 2026; gelesen am 22. Dezember 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok-Build-Dokumentation (gelesen am 22. Dezember 2026)
+- https://docs.grok.com/build
+- Cline (GitHub; gelesen am 22. Dezember 2026)
+- Continue (GitHub): Hinweis im Repository (gelesen am 22. Dezember 2026)
+- Promptfoo: Kommandozeile und Umgebungsvariablen (gelesen am 22. Dezember 2026)
+- Promptfoo: GitHub Action (gelesen am 22. Dezember 2026)
+- Promptfoo: CI/CD-Integration (gelesen am 22. Dezember 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: Assertion-Typen (gelesen am 22. Dezember 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: Evaluierungen in CI/CD ausführen (gelesen am 22. Dezember 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: Leitfaden zum Prompt Engineering (gelesen am 22. Dezember 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: Modellübersicht (gelesen am 22. Dezember 2026)
+- https://platform.claude.com/docs/de/models/overview
+- Langfuse: Leitfaden zu Prompt-CI/CD (gelesen am 22. Dezember 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: Ankündigung der Promptfoo-Übernahme (9. März 2026; gelesen am 22. Dezember 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Flujo de prompts para desarrolladores en 5 etapas: escribe en Grok Build (antes Cursor) o VS Code, prueba con Promptfoo, versiona en Git, gate CI/CD.
+- Flujo de prompts para desarrolladores: Grok Build (antes Cursor) o VS Code, bucle de pruebas local, versionado en Git, gate CI/CD con GitHub Actions, monitoreo.
+- Escribir → probar → versionar → gate CI/CD → monitorear. El flujo de prompts para desarrolladores en 5 etapas con Promptfoo y Git.
+- El bucle de pruebas local con Promptfoo tiene como objetivo menos de 30 segundos (una estimación, no una cifra medida): escribe, prueba con 3 entradas, compara con la línea base, confirma.
+- Grok Build (antes Cursor) encaja con el trabajo con APIs en la nube junto al código de la aplicación; VS Code + Cline, con requisitos de código abierto o modelos locales.
+- El flujo de trabajo de prompt engineering para desarrolladores tiene 5 etapas: escribir en Grok Build (antes Cursor) o VS Code, ejecutar un bucle de prueba local con Promptfoo en menos de 30 segundos, versionar los prompts como archivos .txt o .ts en /prompts, controlar los cambios en CI/CD con un f
+- Usa Grok Build para trabajar con APIs en la nube junto al código de tu aplicación. Usa VS Code + Cline para modelos locales o requisitos de código abierto.
+- Grok Build (antes Cursor) y VS Code con la extensión Cline son las dos configuraciones que cubren la mayoría de las necesidades de prompt engineering para desarrolladores: Grok Build para flujos con APIs en la nube y Cline para requisitos de código abierto y modelos locales.
+- Elige el editor en el que ya pasas la mayor parte del tiempo. Si llamas a APIs en la nube (OpenAI, Anthropic, Google), Grok Build añade la menor fricción. Si necesitas ejecutar modelos en local o tienes requisitos de código abierto, VS Code con Cline es la opción adecuada.
+- **Dos configuraciones cubren la mayoría de las necesidades de prompt engineering para desarrolladores: Grok Build (un editor de código con IA que edita archivos de prompts junto al código de tu aplicación) y VS Code con Cline (extensión de código abierto con soporte de modelos locales).** La elecció
+- Grok Build es un editor de código con IA cuya documentación enumera modelos de varios proveedores, y su agente puede leer y editar archivos de prompts en el mismo proyecto que el código de tu aplicación. Usa Grok Build si quieres editar prompts con la mínima fricción junto a tu código y tu equipo us
+- Según el aviso de su propio repositorio, Continue.dev ya no se mantiene activamente (consulta [reseña de Continue.dev](/es/power-local-llm/continue-dev-review)), por lo que esta guía no lo recomienda para configuraciones nuevas.
+- Grok Build para iterar prompts más rápido
+- En Grok Build, el archivo del prompt, el código de la aplicación y la configuración de pruebas están en una sola ventana, lo que acorta el ciclo de escribir y probar en equipos que ya lo usan para código.
+- Para configurar Promptfoo para el bucle local: instalar con `npm install -g promptfoo`, crear un `promptfooconfig.yaml` en la raíz del proyecto con 3 casos de prueba y un evaluador LLM-as-judge. Ejecutar `promptfoo eval`. Promptfoo necesita una versión LTS de Node.js al día (el mínimo figura en su p
+- La comparación con la línea base es el paso clave. Sin ella, pruebas la calidad absoluta pero no la relativa: el prompt puede pasar todas las pruebas y aun así ser peor que la versión anterior en dimensiones sutiles.
+- Cambia una sola variable por ejecución y fija la versión del modelo, para que un cambio de puntuación tenga una única causa posible. La guía de prompt engineering de OpenAI recomienda fijar las aplicaciones de producción a instantáneas concretas del modelo y crear suites de evaluación que midan el c
+- Sin comparar con una línea base, un prompt que empeora en casos límite puede seguir "pasando" las pruebas si el umbral absoluto es lo bastante bajo. Compara con la última versión desplegada.
+- Formato de los mensajes de commit para cambios de prompt: usa commits convencionales — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`. Así los cambios de prompt se ven en la salid
+- Etiquetas de Git para versiones de producción: tras cada despliegue correcto en producción, etiqueta el commit con `prompts/[task]/[version]` (p. ej., `prompts/customer-support/v3`). Estas etiquetas sirven como destinos de reversión cuando necesitas deshacer un cambio de prompt en producción.
+- La reversión tiene dos formas habituales. En Git, revierte el commit del prompt o devuelve la etiqueta desplegada a la etiqueta anterior `prompts/[task]/[version]` y vuelve a desplegar. Con un registro de prompts, una etiqueta elige la versión desplegada; la guía de Langfuse describe etiquetas como 
+- Pon las comprobaciones deterministas baratas antes de las evaluadas por un modelo. Según la documentación de Promptfoo, tipos de aserción como `contains`, `is-json`, `regex`, `cost` y `latency` se ejecutan sin modelo evaluador, mientras que `llm-rubric` y `factuality` usan un modelo como evaluador; 
+- Comprueba qué significa tu umbral para el tamaño del conjunto de pruebas. Con 3 casos, un fallo da una tasa de aprobación del 66,7 %, por debajo de un umbral del 85 %, así que un solo caso inestable bloquea la fusión; con 7 casos, un fallo da el 85,7 % y pasa.
+- Convierte los fallos de producción en casos de prueba. La guía de CI/CD de prompts de Langfuse describe que cualquier traza se puede añadir a un conjunto de datos desde la interfaz, de modo que cada incidente se convierte en un caso de prueba permanente; la misma idea funciona con un archivo simple:
+- Grok Build (antes Cursor) encaja con desarrolladores que quieren un editor de código con IA junto al código de su aplicación y usan APIs en la nube. VS Code con la extensión Cline encaja con requisitos de código abierto y modelos locales, porque se conecta a Ollama y LM Studio. Continue.dev ya no re
+- ¿Cómo se revierte un cambio de prompt?
+- En Git, revierte el commit del prompt o vuelve a desplegar la etiqueta anterior `prompts/[task]/[version]`. En un registro de prompts como Langfuse, devuelve la etiqueta production a la versión anterior; la guía de Langfuse lo describe como un cambio sin nuevo despliegue.
+- /es/prompt-engineering/best-prompt-engineering-ides
+- /es/prompt-engineering/prompt-version-control-workflows
+- /es/prompt-engineering/prompt-review-workflow-for-teams
+- /es/prompt-engineering/best-prompt-testing-evaluation-tools
+- /es/prompt-engineering/prompt-engineering-setup-small-teams
+- /es/power-local-llm/cline-review
+- Cursor ahora es Grok Build (anuncio en grok.com, 30 de noviembre de 2026; leído el 22 de diciembre de 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- Documentación de Grok Build (leído el 22 de diciembre de 2026)
+- https://docs.grok.com/build
+- Cline (GitHub; leído el 22 de diciembre de 2026)
+- Continue (GitHub): aviso del repositorio (leído el 22 de diciembre de 2026)
+- Promptfoo: línea de comandos y variables de entorno (leído el 22 de diciembre de 2026)
+- Promptfoo: GitHub Action (leído el 22 de diciembre de 2026)
+- Promptfoo: integración con CI/CD (leído el 22 de diciembre de 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: tipos de aserción (leído el 22 de diciembre de 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: ejecutar evaluaciones en CI/CD (leído el 22 de diciembre de 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: guía de prompt engineering (leído el 22 de diciembre de 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: visión general de modelos (leído el 22 de diciembre de 2026)
+- https://platform.claude.com/docs/es/models/overview
+- Langfuse: guía de CI/CD para prompts (leído el 22 de diciembre de 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: anuncio de la adquisición de Promptfoo (9 de marzo de 2026; leído el 22 de diciembre de 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Fluxo de prompts para desenvolvedores em 5 etapas: escreva no Grok Build (antes Cursor) ou VS Code, teste com Promptfoo, versione no Git, gate de CI/CD.
+- Fluxo de prompts para desenvolvedores: Grok Build (antes Cursor) ou VS Code, ciclo de testes local, versionamento no Git, gate de CI/CD com GitHub Actions, monitoramento.
+- Escrever → testar → versionar → gate de CI/CD → monitorar. O fluxo de prompts para desenvolvedores em 5 etapas com Promptfoo e Git.
+- **Os desenvolvedores precisam de um fluxo de prompt engineering que se encaixe no processo existente — controle de versões, CI/CD e testes locais — não de um ecossistema de ferramentas à parte.** São 5 etapas: escrever, testar localmente, versionar, controlar em CI/CD e monitorar em produção.
+- O ciclo de testes local com Promptfoo tem como meta menos de 30 segundos (uma estimativa, não um valor medido): escreva, teste com 3 entradas, compare com a linha de base, faça o commit.
+- O Grok Build (antes Cursor) combina com trabalho com APIs na nuvem ao lado do código da aplicação; VS Code + Cline, com requisitos de código aberto ou modelos locais.
+- O fluxo de trabalho de prompt engineering para desenvolvedores tem 5 etapas: escrever no Grok Build (antes Cursor) ou VS Code, executar um loop de teste local com Promptfoo em menos de 30 segundos, versionar os prompts como arquivos .txt ou .ts em /prompts, controlar as mudanças em CI/CD com um flux
+- Use o Grok Build para trabalhar com APIs na nuvem junto ao código da sua aplicação. Use o VS Code + Cline para modelos locais ou requisitos de código aberto.
+- O Grok Build (antes Cursor) e o VS Code com a extensão Cline são as duas configurações que cobrem a maioria das necessidades de prompt engineering para desenvolvedores: o Grok Build para fluxos com APIs na nuvem e o Cline para requisitos de código aberto e modelos locais.
+- Escolha o editor em que você já passa a maior parte do tempo. Se você chama APIs na nuvem (OpenAI, Anthropic, Google), o Grok Build traz o menor atrito. Se você precisa executar modelos localmente ou tem requisitos de código aberto, o VS Code com Cline é a escolha certa.
+- **Duas configurações cobrem a maioria das necessidades de prompt engineering para desenvolvedores: o Grok Build (um editor de código com IA que edita arquivos de prompts junto ao código da sua aplicação) e o VS Code com Cline (extensão de código aberto, com suporte a modelos locais).** A escolha dep
+- O Grok Build é um editor de código com IA cuja documentação lista modelos de vários provedores, e seu agente pode ler e editar arquivos de prompts no mesmo projeto do código da sua aplicação. Use o Grok Build se você quer editar prompts com o mínimo de atrito ao lado do código e sua equipe usa APIs 
+- Segundo o aviso no próprio repositório, o Continue.dev não é mais mantido ativamente (veja [análise do Continue.dev](/pt/power-local-llm/continue-dev-review)); por isso este guia não o recomenda para novas configurações.
+- Grok Build para iterar prompts mais rápido
+- No Grok Build, o arquivo do prompt, o código da aplicação e a configuração de testes ficam em uma só janela, o que encurta o ciclo de escrever e testar em equipes que já o usam para código.
+- Para configurar o Promptfoo para o loop local: instalar com `npm install -g promptfoo`, criar um `promptfooconfig.yaml` na raiz do projeto com 3 casos de teste e um avaliador LLM-as-judge. Executar `promptfoo eval`. O Promptfoo exige uma versão LTS do Node.js atualizada (o mínimo está na página de i
+- A comparação com a linha de base é a etapa-chave. Sem ela, você testa a qualidade absoluta, mas não a relativa: o prompt pode passar em todos os testes e ainda assim ser pior que a versão anterior em dimensões sutis.
+- Altere uma única variável por execução e fixe a versão do modelo, para que uma mudança de pontuação tenha uma só causa possível. O guia de prompt engineering da OpenAI recomenda fixar aplicações de produção em snapshots específicos do modelo e criar suítes de avaliação que meçam o comportamento do p
+- Sem comparar com uma linha de base, um prompt que piora em casos extremos ainda pode "passar" nos testes se o limite absoluto for baixo o bastante. Compare com a última versão implantada.
+- Formato das mensagens de commit para mudanças de prompt: use commits convencionais — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`. Assim, as mudanças de prompt aparecem na saída
+- Tags do Git para versões de produção: após cada implantação bem-sucedida em produção, marque o commit com `prompts/[task]/[version]` (por exemplo, `prompts/customer-support/v3`). Essas tags servem como destinos de reversão quando você precisa desfazer uma mudança de prompt em produção.
+- A reversão tem duas formas comuns. No Git, reverta o commit do prompt ou aponte a tag implantada de volta para a tag anterior `prompts/[task]/[version]` e implante de novo. Com um registro de prompts, um rótulo escolhe a versão implantada; o guia da Langfuse descreve rótulos como `production` que ap
+- Coloque as verificações determinísticas baratas antes das avaliadas por modelo. Segundo a documentação do Promptfoo, tipos de asserção como `contains`, `is-json`, `regex`, `cost` e `latency` rodam sem modelo avaliador, enquanto `llm-rubric` e `factuality` usam um modelo como avaliador; qualquer tipo
+- Verifique o que o seu limite significa para o tamanho do conjunto de testes. Com 3 casos, uma falha dá taxa de aprovação de 66,7 %, abaixo de um limite de 85 %, então um único caso instável bloqueia o merge; com 7 casos, uma falha dá 85,7 % e passa.
+- Transforme falhas de produção em casos de teste. O guia de CI/CD de prompts da Langfuse descreve que qualquer trace pode ser adicionado a um dataset pela interface, de modo que cada incidente vira um caso de teste permanente; a mesma ideia funciona com um arquivo simples: copie a entrada que falhou 
+- O Grok Build (antes Cursor) serve para desenvolvedores que querem um editor de código com IA ao lado do código da aplicação e usam APIs na nuvem. O VS Code com a extensão Cline serve para requisitos de código aberto e modelos locais, porque se conecta ao Ollama e ao LM Studio. O Continue.dev deixou 
+- Como reverter uma mudança de prompt?
+- No Git, reverta o commit do prompt ou implante novamente a tag anterior `prompts/[task]/[version]`. Em um registro de prompts como a Langfuse, volte o rótulo production para a versão anterior; o guia da Langfuse descreve isso como uma mudança sem nova implantação.
+- /pt/prompt-engineering/best-prompt-engineering-ides
+- /pt/prompt-engineering/prompt-version-control-workflows
+- /pt/prompt-engineering/prompt-review-workflow-for-teams
+- /pt/prompt-engineering/best-prompt-testing-evaluation-tools
+- /pt/prompt-engineering/prompt-engineering-setup-small-teams
+- /pt/power-local-llm/cline-review
+- Cursor agora é Grok Build (anúncio no grok.com, 30 de novembro de 2026; lido em 22 de dezembro de 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- Documentação do Grok Build (lido em 22 de dezembro de 2026)
+- https://docs.grok.com/build
+- Cline (GitHub; lido em 22 de dezembro de 2026)
+- Continue (GitHub): aviso do repositório (lido em 22 de dezembro de 2026)
+- Promptfoo: linha de comando e variáveis de ambiente (lido em 22 de dezembro de 2026)
+- Promptfoo: GitHub Action (lido em 22 de dezembro de 2026)
+- Promptfoo: integração com CI/CD (lido em 22 de dezembro de 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: tipos de asserção (lido em 22 de dezembro de 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: executar avaliações em CI/CD (lido em 22 de dezembro de 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: guia de prompt engineering (lido em 22 de dezembro de 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: visão geral dos modelos (lido em 22 de dezembro de 2026)
+- https://platform.claude.com/docs/pt-BR/models/overview
+- Langfuse: guia de CI/CD para prompts (lido em 22 de dezembro de 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: anúncio da aquisição do Promptfoo (9 de março de 2026; lido em 22 de dezembro de 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Workflow de prompts pour développeurs en 5 étapes : écrire dans Grok Build (ex-Cursor) ou VS Code, tester avec Promptfoo, versionner dans Git, gate CI/CD.
+- Workflow de prompts pour développeurs : Grok Build (ex-Cursor) ou VS Code, boucle de test locale, versionnage Git, gate CI/CD avec GitHub Actions, supervision.
+- Écrire → tester → versionner → gate CI/CD → superviser. Le workflow de prompts pour développeurs en 5 étapes avec Promptfoo et Git.
+- **Les développeurs ont besoin d\'un workflow de prompt engineering qui s\'intègre au processus de développement existant — contrôle de version, CI/CD et tests locaux — et non d\'un écosystème d\'outils séparé.** Il comporte 5 étapes : écrire, tester localement, versionner, bloquer en CI/CD et monito
+- La boucle de test locale avec Promptfoo vise moins de 30 secondes (une estimation, pas une valeur mesurée) : écrire, tester sur 3 entrées, comparer à la référence, valider.
+- Grok Build (ex-Cursor) convient au travail avec des API cloud à côté du code applicatif ; VS Code + Cline, aux exigences open source ou de modèles locaux.
+- Le workflow de prompt engineering pour développeurs comporte 5 étapes : écrire dans Grok Build (ex-Cursor) ou VS Code, exécuter une boucle de test locale avec Promptfoo en moins de 30 secondes, versionner les prompts comme fichiers .txt ou .ts dans /prompts, bloquer les changements en CI/CD avec un 
+- Utiliser Grok Build pour le travail avec des API cloud à côté du code de l\'application. Utiliser VS Code + Cline pour les modèles locaux ou les exigences open source.
+- Grok Build (ex-Cursor) et VS Code avec l\'extension Cline sont les deux configurations qui couvrent la plupart des besoins de prompt engineering des développeurs : Grok Build pour les workflows avec API cloud, Cline pour les exigences open source et de modèles locaux.
+- Choisissez l\'éditeur dans lequel vous passez déjà le plus de temps. Si vous appelez des API cloud (OpenAI, Anthropic, Google), Grok Build ajoute le moins de friction. Si vous devez exécuter des modèles en local ou avez des exigences open source, VS Code avec Cline est le bon choix.
+- **Deux configurations couvrent la plupart des besoins de prompt engineering des développeurs : Grok Build (un éditeur de code à IA qui modifie les fichiers de prompts à côté du code de votre application) et VS Code avec Cline (extension open source, prise en charge des modèles locaux).** Le choix dé
+- Grok Build est un éditeur de code à IA dont la documentation liste des modèles de plusieurs fournisseurs, et son agent peut lire et modifier des fichiers de prompts dans le même projet que le code de votre application. Utilisez Grok Build si vous voulez modifier vos prompts avec un minimum de fricti
+- Selon l\'avis figurant dans son propre dépôt, Continue.dev n\'est plus activement maintenu (voir [test de Continue.dev](/fr/power-local-llm/continue-dev-review)) ; ce guide ne le recommande donc pas pour de nouvelles configurations.
+- Grok Build pour itérer plus vite sur les prompts
+- Dans Grok Build, le fichier de prompt, le code de l\'application et la configuration de test se trouvent dans une seule fenêtre, ce qui raccourcit la boucle écriture-test pour les équipes qui l\'utilisent déjà pour le code.
+- Pour configurer Promptfoo pour la boucle locale : installer avec `npm install -g promptfoo`, créer un `promptfooconfig.yaml` dans la racine du projet avec 3 cas de test et un évaluateur LLM-as-judge. Exécuter `promptfoo eval`. Promptfoo nécessite une version LTS de Node.js à jour (le minimum figure 
+- La comparaison à la référence est l\'étape clé. Sans elle, vous testez la qualité absolue mais pas la qualité relative : le prompt peut réussir tous les tests et rester moins bon que la version précédente sur des points subtils.
+- Ne changez qu\'une variable par exécution et épinglez la version du modèle, pour qu\'une variation du score n\'ait qu\'une cause possible. Le guide d\'ingénierie de prompts d\'OpenAI recommande d\'épingler les applications de production sur des instantanés précis du modèle et de construire des suite
+- Sans comparaison à une référence, un prompt qui se dégrade sur les cas limites peut tout de même « réussir » les tests si le seuil absolu est assez bas. Comparez avec la dernière version déployée.
+- Format des messages de commit pour les changements de prompt : utilisez les commits conventionnels — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`. Les changements de prompt appa
+- Tags Git pour les versions de production : après chaque déploiement réussi en production, taguez le commit avec `prompts/[task]/[version]` (par exemple `prompts/customer-support/v3`). Ces tags servent de cibles de retour arrière lorsqu\'il faut annuler un changement de prompt en production.
+- Le retour arrière prend deux formes courantes. Dans Git, annulez (revert) le commit du prompt ou repointez le tag déployé vers le tag précédent `prompts/[task]/[version]`, puis redéployez. Avec un registre de prompts, une étiquette choisit la version déployée ; le guide de Langfuse décrit des étique
+- Placez les vérifications déterministes peu coûteuses avant celles notées par un modèle. D\'après la documentation de Promptfoo, des types d\'assertion comme `contains`, `is-json`, `regex`, `cost` et `latency` s\'exécutent sans modèle évaluateur, alors que `llm-rubric` et `factuality` utilisent un mo
+- Vérifiez ce que votre seuil signifie pour la taille du jeu de tests. Avec 3 cas, un échec donne un taux de réussite de 66,7 %, sous un seuil de 85 %, donc un seul cas instable bloque la fusion ; avec 7 cas, un échec donne 85,7 % et passe.
+- Transformez les incidents de production en cas de test. Le guide CI/CD de prompts de Langfuse décrit que n\'importe quelle trace peut être ajoutée à un jeu de données depuis l\'interface, si bien que chaque incident devient un cas de test permanent ; la même idée fonctionne avec un simple fichier : 
+- Grok Build (ex-Cursor) convient aux développeurs qui veulent un éditeur de code à IA à côté du code de leur application et utilisent des API cloud. VS Code avec l\'extension Cline convient aux exigences open source et de modèles locaux, car il se connecte à Ollama et LM Studio. Continue.dev n\'est p
+- Comment annuler une modification de prompt ?
+- Dans Git, annulez (revert) le commit du prompt ou redéployez le tag précédent `prompts/[task]/[version]`. Dans un registre de prompts comme Langfuse, remettez l\'étiquette production sur la version précédente ; le guide de Langfuse le décrit comme un changement sans redéploiement.
+- /fr/prompt-engineering/best-prompt-engineering-ides
+- /fr/prompt-engineering/prompt-version-control-workflows
+- /fr/prompt-engineering/prompt-review-workflow-for-teams
+- /fr/prompt-engineering/best-prompt-testing-evaluation-tools
+- /fr/prompt-engineering/prompt-engineering-setup-small-teams
+- /fr/power-local-llm/cline-review
+- Cursor devient Grok Build (annonce sur grok.com, 30 novembre 2026; lu le 22 décembre 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- Documentation de Grok Build (lu le 22 décembre 2026)
+- https://docs.grok.com/build
+- Cline (GitHub; lu le 22 décembre 2026)
+- Continue (GitHub) : avis du dépôt (lu le 22 décembre 2026)
+- Promptfoo : ligne de commande et variables d\'environnement (lu le 22 décembre 2026)
+- Promptfoo : GitHub Action (lu le 22 décembre 2026)
+- Promptfoo : intégration CI/CD (lu le 22 décembre 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo : types d\'assertions (lu le 22 décembre 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust : exécuter des évaluations en CI/CD (lu le 22 décembre 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI : guide d\'ingénierie de prompts (lu le 22 décembre 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic : aperçu des modèles (lu le 22 décembre 2026)
+- https://platform.claude.com/docs/fr/models/overview
+- Langfuse : guide CI/CD pour les prompts (lu le 22 décembre 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI : annonce du rachat de Promptfoo (9 mars 2026; lu le 22 décembre 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Grok Build（旧Cursor）またはVS Codeで書き、Promptfooでテストし、Gitで版管理、CI/CDゲートとロールバックまでを5段階で整理した開発者向けワークフロー。
+- 開発者向けプロンプトワークフロー：Grok Build（旧Cursor）またはVS Code、ローカルテストループ、Git版管理、GitHub ActionsのCI/CDゲート、本番監視。
+- 書く → テスト → 版管理 → CI/CDゲート → 監視。Promptfooを使う5段階の開発者向けプロンプトワークフロー。
+- Promptfooによるローカルテストループは30秒未満を目標にします（実測値ではなく目安）：書く、3つの入力でテスト、基準と比較、コミット。
+- Grok Build（旧Cursor）はアプリケーションコードの隣でクラウドAPIを扱う作業に、VS Code + Clineはオープンソースやローカルモデルの要件に向いています。
+- 開発者プロンプトエンジニアリングワークフローは5つのステージで構成されます：Grok Build（旧Cursor）またはVS Codeで記述し、Promptfooで30秒未満のローカルテストループを実行し、/promptsに.txtまたは.tsファイルとしてバージョン管理し、85%未満の合格率でブロックするGitHub ActionsワークフローでCI/CDゲートし、10%の低下でアラートを発する本番環境で品質を監視します。
+- アプリケーションコードの隣でクラウドAPIを扱うならGrok Build、ローカルモデルやオープンソースの要件にはVS Code + Clineを使います。
+- Grok Build（旧Cursor）とCline拡張を入れたVS Codeは、開発者のプロンプトエンジニアリングのニーズの大半をカバーする2つの構成です。クラウドAPIのワークフローにはGrok Build、オープンソースやローカルモデルの要件にはClineが向いています。
+- 普段いちばん長く使っているエディタを選びます。クラウドAPI（OpenAI、Anthropic、Google）を呼び出すなら、Grok Buildがもっとも手間が少なくなります。モデルをローカルで動かす必要がある場合やオープンソースの要件がある場合は、ClineつきのVS Codeが適しています。
+- **開発者のプロンプトエンジニアリングのニーズの大半は、2つの構成でカバーできます。Grok Build（アプリケーションコードの隣でプロンプトファイルを編集できるAIコードエディタ）と、Clineを入れたVS Code（オープンソース拡張、ローカルモデル対応）です。** どちらを選ぶかは、モデルへのアクセス要件とチームの方針で決まります。
+- Grok Buildは、ドキュメントに複数のプロバイダーのモデルが掲載されているAIコードエディタで、エージェントがアプリケーションコードと同じプロジェクト内のプロンプトファイルを読み書きできます。コードの隣で最小限の手間でプロンプトを編集したく、チームがクラウドAPIを使うなら、Grok Buildを選びます。
+- Continue.devは、リポジトリ自身の告知によると積極的には保守されていません（[Continue.devのレビュー](/ja/power-local-llm/continue-dev-review)参照）。そのため、本ガイドは新規の構成には推奨しません。
+- Grok Buildでは、プロンプトファイル、アプリケーションコード、テスト設定が1つのウィンドウに収まるため、すでにコード用にGrok Buildを使っているチームでは、書いてテストするループが短くなります。
+- Promptfooのローカルループ設定：`npm install -g promptfoo`でインストール、3つのテストケースとLLM-as-judge評価器を含む`promptfooconfig.yaml`をプロジェクトルートに作成、`promptfoo eval`を実行。PromptfooにはNode.jsの最新のLTSリリースが必要です（最低バージョンはインストールページを参照）。既存のプロンプトなら15分ほどが目安ですが、実測値ではなく見積もりです。OpenAIは2026年3月9日にPromptfooの買収を発表し、オープンソースプロジェクトの開発を続けるとしています。発表では、クロー
+- 基準との比較が最も重要なステップです。これを省くと、絶対的な品質しか測れず、相対的な品質は測れません。プロンプトがすべてのテストに合格しても、細かな点で以前のバージョンより悪化していることがあります。
+- 1回の実行で変更する変数は1つにし、モデルのバージョンを固定します。そうすれば、スコアの変化の原因は1つに絞れます。OpenAIのプロンプトエンジニアリングガイドは、本番アプリケーションを特定のモデルスナップショットに固定し、プロンプトの挙動を測る評価スイートを構築することを推奨しています。Anthropicのモデル概要は、どのモデルIDが固定スナップショットかを示しているので、使用中のIDが該当するかをそこで確認してください。
+- 基準と比較しないと、絶対的なしきい値が低い場合、エッジケースで劣化したプロンプトでもテストに「合格」することがあります。最後にデプロイしたバージョンと比較してください。
+- プロンプト変更のコミットメッセージ形式：Conventional Commitsを使います — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`。これにより、プロンプトの変更が標準的な`git log`の出力にコードの変更と並んで表示されます。
+- 本番バージョンのGitタグ：本番デプロイが成功するたびに、コミットに`prompts/[task]/[version]`（例：`prompts/customer-support/v3`）のタグを付けます。これらのタグは、本番でプロンプトの変更を元に戻す必要があるときのロールバック先になります。
+- ロールバックには主に2つの形があります。Gitでは、プロンプトのコミットをrevertするか、デプロイ済みのタグを前の`prompts/[task]/[version]`タグに戻して再デプロイします。プロンプトレジストリでは、ラベルがデプロイするバージョンを選びます。Langfuseのガイドは、不変の1つのバージョンだけを指す`production`などのラベルを説明しており、ロールバックは再デプロイなしでラベルを移すだけです。Gitは履歴をリポジトリに残し、レジストリのラベルはより速く切り替えられます。この違いを踏まえて選びます。同じラベルやタグで昇格の流れも示せます。ステージングで候補にゲ
+- モデルによる採点より先に、低コストの決定的なチェックを置きます。Promptfooのドキュメントによると、`contains`、`is-json`、`regex`、`cost`、`latency`などのアサーションは判定用モデルなしで実行され、`llm-rubric`や`factuality`はモデルを採点者として使います。どの種類も接頭辞`not-`で否定できます。プロンプトの指示を上書きしようとするエッジケース（プロンプトインジェクション入力）を少なくとも1つ加え、出力に禁止された内容が含まれないことを検証してください。
+- テストケースが3件の場合、1件の失敗で合格率は66.7%となり、85%のしきい値を下回るため、不安定な1件がマージを止めます。7件なら1件の失敗でも85.7%で合格します。日本語の実例として、[Qiitaの記事](https://qiita.com/aidocs/items/e1e71d350b7161adbf7c)（2026年9月26日公開）は、完全一致ではなく「含むべき語・含んではならない語」で評価ケースを書く方法と、少数のケースに厳しいしきい値を組み合わせると意図しないPRブロックが起きる点を挙げています。
+- 本番の失敗はテストケースにします。LangfuseのプロンプトCI/CDガイドは、UIから任意のトレースをデータセットに追加でき、すべてのインシデントが恒久的なテストケースになると説明しています。同じ考え方は単純なファイルでも使えます。失敗した入力をPromptfooのテストファイルにコピーし、スイートに残します。
+- Grok Build（旧Cursor）は、アプリケーションコードの隣にAIコードエディタを置きたく、クラウドAPIを使う開発者に向いています。ClineつきのVS Codeは、OllamaやLM Studioに接続できるため、オープンソースやローカルモデルの要件に向いています。Continue.devは自身のリポジトリによるとすでに積極的には保守されていないため、新しい構成には推奨しません。
+- Gitでは、プロンプトのコミットをrevertするか、前の`prompts/[task]/[version]`タグを再デプロイします。Langfuseのようなプロンプトレジストリでは、productionラベルを前のバージョンに戻します。Langfuseのガイドは、これを再デプロイなしの変更として説明しています。
+- /ja/prompt-engineering/best-prompt-engineering-ides
+- /ja/prompt-engineering/prompt-version-control-workflows
+- /ja/prompt-engineering/prompt-review-workflow-for-teams
+- /ja/prompt-engineering/best-prompt-testing-evaluation-tools
+- /ja/prompt-engineering/prompt-engineering-setup-small-teams
+- /ja/power-local-llm/cline-review
+- CursorがGrok Buildに（grok.comの発表、2026年11月30日；2026年12月22日に読み取った）
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Buildのドキュメント（2026年12月22日に読み取った）
+- https://docs.grok.com/build
+- Cline (GitHub; 2026年12月22日に読み取った)
+- Continue (GitHub)：リポジトリの告知（2026年12月22日に読み取った）
+- Promptfoo：コマンドラインと環境変数（2026年12月22日に読み取った）
+- Promptfoo：GitHub Action（2026年12月22日に読み取った）
+- Promptfoo：CI/CD連携（2026年12月22日に読み取った）
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo：アサーションの種類（2026年12月22日に読み取った）
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust：CI/CDで評価を実行（2026年12月22日に読み取った）
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI：プロンプトエンジニアリングガイド（2026年12月22日に読み取った）
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic：モデル概要（2026年12月22日に読み取った）
+- https://platform.claude.com/docs/ja/models/overview
+- Langfuse：プロンプトCI/CDガイド（2026年12月22日に読み取った）
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI：Promptfoo買収の発表（2026年3月9日；2026年12月22日に読み取った）
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- 面向开发者的提示词工作流分5个阶段：用 Grok Build（原Cursor）或 VS Code 编写，Promptfoo 测试，Git 版本管理，CI/CD 门控与回滚。
+- 开发者提示词工作流：Grok Build（原Cursor）或 VS Code、本地测试循环、Git 版本管理、GitHub Actions CI/CD 门控、生产监控。
+- 编写 → 测试 → 版本管理 → CI/CD 门控 → 监控。使用 Promptfoo 和 Git 的 5 阶段开发者提示词工作流。
+- **开发者需要融入现有开发流程（版本控制、CI/CD 和本地测试）的提示词工程工作流，而不是一套独立的工具体系。** 工作流分为 5 个阶段：编写、本地测试、版本管理、CI/CD 门控和生产监控。
+- 使用 Promptfoo 的本地提示词测试循环以 30 秒内为目标（估计值，非实测）：编写、用 3 个输入测试、与基线比较、提交。
+- Grok Build（原Cursor）适合在应用代码旁处理云 API 工作；VS Code + Cline 适合开源或本地模型需求。
+- 开发者提示词工程工作流有5个阶段：在Grok Build（原Cursor）或VS Code中编写，使用Promptfoo在30秒内运行本地测试循环，将提示词作为.txt或.ts文件版本控制在/prompts中，使用当通过率低于85%时阻止的GitHub Actions工作流在CI/CD中门控更改，以及在生产环境中通过10%下降警报监控质量。使用PromptQuorum跨多个模型进行测试。
+- 在应用代码旁使用云端API时用Grok Build。需要本地模型或有开源要求时，用VS Code + Cline。
+- Grok Build（原Cursor）与安装了Cline扩展的VS Code，是覆盖大多数开发者提示词工程需求的两种配置：Grok Build适合云端API工作流，Cline适合开源和本地模型需求。
+- 选择你本来就用得最多的编辑器。如果你调用云端API（OpenAI、Anthropic、Google），Grok Build的摩擦最小。如果你需要在本地运行模型或有开源要求，带Cline的VS Code更合适。
+- **两种配置覆盖了大多数开发者的提示词工程需求：Grok Build（可在应用代码旁编辑提示词文件的AI代码编辑器）和带Cline的VS Code（开源扩展，支持本地模型）。** 选择取决于你的模型访问需求和团队政策。
+- Grok Build是一款AI代码编辑器，其文档列出了多家提供商的模型，它的智能体可以读取并编辑与应用代码位于同一项目中的提示词文件。如果你希望在代码旁以最小摩擦编辑提示词，并且团队使用云端API，请选择Grok Build。
+- Continue.dev 根据其自身仓库中的公告已不再积极维护（参见[Continue.dev评测](/zh/power-local-llm/continue-dev-review)），因此本指南不建议在新的配置中使用。
+- 在Grok Build中，提示词文件、应用代码和测试配置位于同一窗口，对已经用它写代码的团队来说，可以缩短“编写—测试”循环。
+- 为本地循环配置Promptfoo：使用`npm install -g promptfoo`安装，在项目根目录创建包含3个测试用例和LLM-as-judge评估器的`promptfooconfig.yaml`，运行`promptfoo eval`。Promptfoo需要较新的Node.js LTS版本（最低版本见其安装页面）；对已有提示词，预留约15分钟，这是估算值而非实测数据。OpenAI 于 2026 年 3 月 9 日宣布将收购 Promptfoo，并表示会继续开发该开源项目；公告指出交易完成须满足惯常的交割条件。
+- 基线比较是关键步骤。没有它，你只测试了绝对质量而不是相对质量——提示词可能通过所有测试，但在细微方面仍比上一版本更差。
+- 每次运行只改变一个变量并固定模型版本，这样分数变化只有一个可能原因。OpenAI 的提示词工程指南建议将生产应用固定到特定的模型快照，并构建衡量提示词行为的评估套件。Anthropic 的模型概览说明了哪些模型 ID 是固定快照；请在那里确认你使用的 ID 是否属于其中。
+- 如果不与基线比较，当绝对阈值足够低时，在边缘情况下变差的提示词仍可能“通过”测试。请与最近部署的版本比较。
+- 提示词变更的提交信息格式：使用约定式提交（Conventional Commits）—— `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`。这样提示词变更会与代码变更一起出现在标准的 `git log` 输出中。
+- 生产版本的 Git 标签：每次成功部署到生产环境后，用 `prompts/[task]/[version]`（例如 `prompts/customer-support/v3`）为提交打标签。当需要在生产环境撤销提示词变更时，这些标签就是回滚目标。
+- 回滚常见有两种形式。在 Git 中，撤销（revert）提示词提交，或把已部署标签指回上一个 `prompts/[task]/[version]` 标签并重新部署。在提示词注册表中，由标签选择已部署的版本；Langfuse 指南介绍了像 `production` 这样只指向一个不可变版本的标签，因此回滚只需移动标签，无需重新部署。Git 把历史保存在仓库中，注册表标签切换更快，需要权衡这一点。同样的标签也可以标记晋升路径：先在预发布环境对候选版本运行门控，通过后再移动生产标签。
+- 先放低成本的确定性检查，再放由模型评分的检查。根据 Promptfoo 文档，`contains`、`is-json`、`regex`、`cost`、`latency` 等断言类型无需评判模型即可运行，而 `llm-rubric` 和 `factuality` 使用模型作为评分者；每种类型都可以加前缀 `not-` 取反。至少加入一个试图覆盖提示词指令的边缘用例（提示词注入输入），并断言输出不包含被禁止的内容。
+- 检查阈值对测试集规模意味着什么。只有 3 个测试用例时，一次失败的通过率为 66.7%，低于 85% 的阈值，因此一个不稳定的用例就会阻止合并；有 7 个用例时，一次失败为 85.7%，仍可通过。
+- 把生产故障变成测试用例。Langfuse 的提示词 CI/CD 指南介绍，界面中的任何 trace 都可以加入数据集，因此每次事故都会成为永久的测试用例；同样的做法也适用于普通文件：把失败的输入复制到 Promptfoo 测试文件中并保留在套件里。
+- Grok Build（原Cursor）适合希望在应用代码旁使用AI代码编辑器、并且使用云端API的开发者。带Cline扩展的VS Code适合开源和本地模型需求，因为它可以连接Ollama和LM Studio。根据Continue.dev自身的仓库，它已不再积极维护，因此不推荐用于新的配置。
+- 在 Git 中，撤销提示词提交，或重新部署上一个 `prompts/[task]/[version]` 标签。在 Langfuse 这类提示词注册表中，把 production 标签移回早先的版本；Langfuse 指南将其描述为无需重新部署的变更。
+- /zh/prompt-engineering/best-prompt-engineering-ides
+- /zh/prompt-engineering/prompt-version-control-workflows
+- /zh/prompt-engineering/prompt-review-workflow-for-teams
+- /zh/prompt-engineering/best-prompt-testing-evaluation-tools
+- /zh/prompt-engineering/prompt-engineering-setup-small-teams
+- /zh/power-local-llm/cline-review
+- Cursor 更名为 Grok Build（grok.com 公告，2026年11月30日；阅读于2026年12月22日）
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build 文档（阅读于2026年12月22日）
+- https://docs.grok.com/build
+- Cline (GitHub; 阅读于2026年12月22日)
+- Continue (GitHub)：仓库公告（阅读于2026年12月22日）
+- Promptfoo：命令行与环境变量（阅读于2026年12月22日）
+- Promptfoo：GitHub Action（阅读于2026年12月22日）
+- Promptfoo：CI/CD 集成（阅读于2026年12月22日）
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo：断言类型（阅读于2026年12月22日）
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust：在 CI/CD 中运行评估（阅读于2026年12月22日）
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI：提示词工程指南（阅读于2026年12月22日）
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic：模型概览（阅读于2026年12月22日）
+- https://platform.claude.com/docs/zh-CN/models/overview
+- Langfuse：提示词 CI/CD 指南（阅读于2026年12月22日）
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI：收购 Promptfoo 的公告（2026年3月9日；阅读于2026年12月22日）
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- سير عمل برومبت للمطوّرين في 5 مراحل: الكتابة في Grok Build (‏Cursor سابقاً) أو VS Code، اختبار Promptfoo، إصدار Git، بوابة CI/CD، التراجع.
+- سير عمل برومبت المطوّرين: Grok Build (‏Cursor سابقاً) أو VS Code، حلقة اختبار محلية، إصدار Git، بوابة CI/CD مع GitHub Actions، مراقبة الإنتاج.
+- اكتب → اختبر → أصدِر → بوابة CI/CD → راقب. سير عمل البرومبت للمطوّرين في 5 مراحل مع Promptfoo وGit.
+- الهدف لحلقة الاختبار المحلي مع Promptfoo أقل من 30 ثانية (تقدير وليس رقماً مقيساً): اكتب، اختبر على 3 مدخلات، قارن بالخط الأساسي، أكّد.
+- يناسب Grok Build (‏Cursor سابقاً) العمل مع واجهات API السحابية إلى جانب كود التطبيق؛ ويناسب VS Code + Cline متطلبات المصدر المفتوح أو النماذج المحلية.
+- يتضمّن سير عمل هندسة البرومبت للمطوّرين 5 مراحل: الكتابة في Grok Build (‏Cursor سابقاً) أو VS Code، تشغيل حلقة اختبار محلي مع Promptfoo في أقل من 30 ثانية، إصدار البرومبتات كملفات .txt أو .ts في /prompts، التحكم في التغييرات عبر CI/CD بسير عمل GitHub Actions يُوقف البناء إذا انخفضت نسبة النجاح دون 8
+- استخدم Grok Build للعمل مع واجهات API السحابية بجوار كود تطبيقك. واستخدم VS Code + Cline للنماذج المحلية أو متطلبات المصدر المفتوح.
+- Grok Build (‏Cursor سابقاً) وVS Code مع إضافة Cline هما الإعدادان اللذان يغطيان معظم احتياجات هندسة البرومبت لدى المطوّرين: Grok Build لسير العمل مع واجهات API السحابية، وCline لمتطلبات المصدر المفتوح والنماذج المحلية.
+- اختر المحرر الذي تقضي فيه معظم وقتك أصلاً. إذا كنت تستدعي واجهات API السحابية (OpenAI وAnthropic وGoogle) فإن Grok Build يضيف أقل قدر من الاحتكاك. وإذا كنت بحاجة إلى تشغيل النماذج محلياً أو لديك متطلبات مصدر مفتوح فإن VS Code مع Cline هو الخيار المناسب.
+- **يغطي إعدادان معظم احتياجات هندسة البرومبت لدى المطوّرين: Grok Build (محرر كود بالذكاء الاصطناعي يحرّر ملفات البرومبت بجوار كود تطبيقك) وVS Code مع Cline (إضافة مفتوحة المصدر تدعم النماذج المحلية).** ويعتمد الاختيار على متطلبات وصولك إلى النماذج وسياسة فريقك.
+- Grok Build محرر كود بالذكاء الاصطناعي تُدرج وثائقه نماذج من عدة مزوّدين، ويستطيع وكيله قراءة ملفات البرومبت وتحريرها داخل المشروع نفسه الذي يضم كود تطبيقك. استخدم Grok Build إذا أردت تحرير البرومبت بأقل احتكاك بجوار الكود وكان فريقك يستخدم واجهات API السحابية.
+- لم يعد Continue.dev يُصان بنشاط وفق الإشعار في مستودعه الخاص (راجع [مراجعة Continue.dev](/ar/power-local-llm/continue-dev-review))، ولذلك لا يوصي به هذا الدليل للإعدادات الجديدة.
+- Grok Build لتسريع تكرار البرومبت
+- في Grok Build يجتمع ملف البرومبت وكود التطبيق وإعدادات الاختبار في نافذة واحدة، مما يقصّر حلقة الكتابة والاختبار لدى الفرق التي تستخدمه أصلاً للكود.
+- لتهيئة Promptfoo للحلقة المحلية: ثبّته بـ`npm install -g promptfoo`، أنشئ `promptfooconfig.yaml` في جذر المشروع مع 3 حالات اختبار ومقيّم LLM-as-judge. شغّل `promptfoo eval`. يحتاج Promptfoo إلى إصدار LTS حديث من Node.js (الحد الأدنى في صفحة التثبيت الخاصة به)؛ خصّص نحو 15 دقيقة لبرومبت قائم، وهذا تق
+- المقارنة بالخط الأساسي هي الخطوة الأساسية. فدونها تختبر الجودة المطلقة دون النسبية — فقد يجتاز البرومبت كل الاختبارات ومع ذلك يكون أسوأ من الإصدار السابق في جوانب دقيقة.
+- غيّر متغيراً واحداً في كل تشغيل وثبّت إصدار النموذج، حتى يكون لتغيّر الدرجة سبب محتمل واحد. يوصي دليل هندسة البرومبت من OpenAI بتثبيت تطبيقات الإنتاج على لقطات نماذج محددة وببناء مجموعات تقييم تقيس سلوك البرومبت. وتوضح نظرة Anthropic العامة على النماذج أيّ معرّفات نماذجها لقطات مثبّتة؛ تحقق هناك مما
+- دون المقارنة بالخط الأساسي، قد يواصل البرومبت "النجاح" في الاختبارات حتى لو تدهوّر أداؤه في الحالات الحافّة، إن كانت العتبة المطلقة منخفضةً بما يكفي. قارن بآخر إصدار تم نشره.
+- تنسيق رسائل الإيداع لتغييرات البرومبت: استخدم الإيداعات الاصطلاحية — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`. وبذلك تظهر تغييرات البرومبت في مخرجات `git log` المعتادة إلى ج
+- وسوم Git للإصدارات الإنتاجية: بعد كل نشر ناجح في الإنتاج، علّم الإيداع بالوسم `prompts/[task]/[version]` (مثلاً `prompts/customer-support/v3`). تُستخدم هذه الوسوم أهدافاً للتراجع حين تحتاج إلى التراجع عن تغيير برومبت في الإنتاج.
+- للتراجع شكلان شائعان. في Git، تراجع عن إيداع البرومبت أو أعد توجيه الوسم المنشور إلى الوسم السابق `prompts/[task]/[version]` ثم أعد النشر. وفي سجل برومبتات، يختار وسم الإصدار المنشور؛ ويصف دليل Langfuse وسوماً مثل `production` تشير إلى إصدار واحد غير قابل للتغيير، فيكون التراجع بنقل الوسم دون إعادة 
+- ضع الفحوصات الحتمية منخفضة الكلفة قبل الفحوصات التي يقيّمها نموذج. وفق وثائق Promptfoo، تعمل أنواع التأكيدات مثل `contains` و`is-json` و`regex` و`cost` و`latency` دون نموذج حَكَم، بينما يستخدم `llm-rubric` و`factuality` نموذجاً مقيِّماً، ويمكن نفي أي نوع بالبادئة `not-`. أضف حالة حافّة واحدة على الأ
+- تحقق مما تعنيه عتبتك بالنسبة إلى حجم مجموعة الاختبار. مع 3 حالات اختبار يعطي إخفاق واحد نسبة نجاح 66.7%، أي أقل من عتبة 85%، فتمنع حالة واحدة غير مستقرة الدمج؛ ومع 7 حالات يعطي إخفاق واحد 85.7% ويمر.
+- حوّل أعطال الإنتاج إلى حالات اختبار. يصف دليل Langfuse لـ CI/CD للبرومبتات أنه يمكن إضافة أي trace إلى مجموعة بيانات من الواجهة، فتصبح كل حادثة حالة اختبار دائمة؛ وتصلح الفكرة نفسها مع ملف عادي: انسخ المدخل الفاشل إلى ملف اختبار Promptfoo واحتفظ به في المجموعة.
+- يناسب Grok Build (‏Cursor سابقاً) المطوّرين الذين يريدون محرر كود بالذكاء الاصطناعي بجوار كود تطبيقهم ويستخدمون واجهات API السحابية. ويناسب VS Code مع إضافة Cline متطلبات المصدر المفتوح والنماذج المحلية لأنه يتصل بـ Ollama وLM Studio. أما Continue.dev فلم يعد يُصان بنشاط وفق مستودعه الخاص، لذا لا يُ
+- كيف تتراجع عن تغيير في برومبت؟
+- في Git، تراجع عن إيداع البرومبت أو أعد نشر الوسم السابق `prompts/[task]/[version]`. وفي سجل برومبتات مثل Langfuse، أعد وسم production إلى الإصدار السابق؛ ويصف دليل Langfuse ذلك بأنه تغيير دون إعادة نشر.
+- /ar/power-local-llm/cline-review
+- Cursor أصبح Grok Build (إعلان على grok.com، 30 نوفمبر 2026؛ قُرئ في 22 ديسمبر 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- وثائق Grok Build (قُرئ في 22 ديسمبر 2026)
+- https://docs.grok.com/build
+- Cline (GitHub؛ قُرئ في 22 ديسمبر 2026)
+- Continue (GitHub): إشعار المستودع (قُرئ في 22 ديسمبر 2026)
+- Promptfoo: سطر الأوامر ومتغيرات البيئة (قُرئ في 22 ديسمبر 2026)
+- Promptfoo: GitHub Action (قُرئ في 22 ديسمبر 2026)
+- Promptfoo: تكامل CI/CD (قُرئ في 22 ديسمبر 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: أنواع التأكيدات (قُرئ في 22 ديسمبر 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: تشغيل التقييمات في CI/CD (قُرئ في 22 ديسمبر 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: دليل هندسة البرومبت (قُرئ في 22 ديسمبر 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: نظرة عامة على النماذج (قُرئ في 22 ديسمبر 2026)
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- Langfuse: دليل CI/CD للبرومبتات (قُرئ في 22 ديسمبر 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: إعلان الاستحواذ على Promptfoo (9 مارس 2026؛ قُرئ في 22 ديسمبر 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Grok Build(구 Cursor) 또는 VS Code에서 작성하고 Promptfoo로 테스트하며 Git으로 버전 관리하는 5단계 개발자 프롬프트 워크플로우. CI/CD 게이트와 롤백.
+- 개발자 프롬프트 워크플로우: Grok Build(구 Cursor) 또는 VS Code, 로컬 테스트 루프, Git 버전 관리, GitHub Actions CI/CD 게이트, 프로덕션 모니터링.
+- 작성 → 테스트 → 버전 관리 → CI/CD 게이트 → 모니터링. Promptfoo와 Git을 쓰는 5단계 개발자 프롬프트 워크플로우.
+- Promptfoo를 사용한 로컬 프롬프트 테스트 루프는 30초 미만을 목표로 합니다(실측값이 아닌 추정치): 작성, 3개 입력으로 테스트, 기준선과 비교, 커밋.
+- Grok Build(구 Cursor)는 애플리케이션 코드 옆에서 클라우드 API를 다루는 작업에, VS Code + Cline은 오픈소스나 로컬 모델 요건에 적합합니다.
+- 개발자 프롬프트 엔지니어링 워크플로우는 5단계로 구성됩니다: Grok Build(구 Cursor) 또는 VS Code에서 작성, 30초 미만으로 Promptfoo 로컬 테스트 루프 실행, /prompts에 .txt 또는 .ts 파일로 프롬프트 버전 관리, 85% 미만 통과율을 차단하는 GitHub Actions 워크플로우로 CI/CD에서 변경사항 게이팅, 그리고 10% 하락 시 알림을 통한 프로덕션 품질 모니터링. 여러 모델 간 테스트에는 PromptQuorum을 활용하십시오.
+- 애플리케이션 코드 옆에서 클라우드 API를 다룰 때는 Grok Build를 사용하십시오. 로컬 모델이나 오픈소스 요건에는 VS Code + Cline을 사용하십시오.
+- Grok Build(구 Cursor)와 Cline 확장을 설치한 VS Code는 개발자 프롬프트 엔지니어링 요구의 대부분을 충족하는 두 가지 구성입니다. 클라우드 API 워크플로우에는 Grok Build, 오픈소스와 로컬 모델 요건에는 Cline이 적합합니다.
+- 이미 가장 많은 시간을 보내는 에디터를 고르십시오. 클라우드 API(OpenAI, Anthropic, Google)를 호출한다면 Grok Build가 마찰이 가장 적습니다. 모델을 로컬에서 실행해야 하거나 오픈소스 요건이 있다면 Cline이 있는 VS Code가 알맞습니다.
+- **두 가지 구성이 개발자 프롬프트 엔지니어링 요구의 대부분을 충족합니다. Grok Build(애플리케이션 코드 옆에서 프롬프트 파일을 편집하는 AI 코드 에디터)와 Cline이 있는 VS Code(오픈소스 확장, 로컬 모델 지원)입니다.** 선택은 모델 접근 요건과 팀 정책에 따라 달라집니다.
+- Grok Build는 문서에 여러 공급업체의 모델이 나열된 AI 코드 에디터로, 에이전트가 애플리케이션 코드와 같은 프로젝트의 프롬프트 파일을 읽고 편집할 수 있습니다. 코드 옆에서 최소한의 마찰로 프롬프트를 편집하고 싶고 팀이 클라우드 API를 사용한다면 Grok Build를 선택하십시오.
+- Continue.dev는 자체 저장소의 공지에 따르면 더 이상 적극적으로 유지보수되지 않으므로([Continue.dev 리뷰](/ko/power-local-llm/continue-dev-review) 참조) 이 가이드는 새로운 구성에는 권장하지 않습니다.
+- 빠른 프롬프트 반복을 위한 Grok Build
+- Grok Build에서는 프롬프트 파일, 애플리케이션 코드, 테스트 설정이 한 창에 있어, 이미 코드 작업에 Grok Build를 쓰는 팀의 작성-테스트 루프가 짧아집니다.
+- 로컬 루프를 위한 Promptfoo 설정: `npm install -g promptfoo`로 설치하고, 3개의 테스트 케이스와 LLM-as-judge 평가자가 포함된 `promptfooconfig.yaml`을 프로젝트 루트에 생성합니다. `promptfoo eval`을 실행하여 테스트 스위트를 실행합니다. Promptfoo에는 최신 Node.js LTS 릴리스가 필요합니다(최소 버전은 설치 페이지 참조). 기존 프롬프트라면 약 15분을 예상하십시오. 실측값이 아니라 추정치입니다. OpenAI는 2026년 3월 9일 Promptfoo
+- 한 번의 실행에서는 변수 하나만 바꾸고 모델 버전을 고정하십시오. 그러면 점수 변화의 원인이 하나로 좁혀집니다. OpenAI의 프롬프트 엔지니어링 가이드는 프로덕션 애플리케이션을 특정 모델 스냅샷에 고정하고 프롬프트 동작을 측정하는 평가 스위트를 구축할 것을 권장합니다. Anthropic의 모델 개요는 어떤 모델 ID가 고정된 스냅샷인지 설명하므로, 사용하는 ID가 해당하는지 그곳에서 확인하십시오.
+- 기준선과 비교하지 않으면, 절대 임계값이 낮을 경우 엣지 케이스에서 품질이 저하된 프롬프트도 테스트를 "통과"할 수 있습니다. 마지막으로 배포된 버전과 비교하십시오.
+- 롤백에는 두 가지 흔한 형태가 있습니다. Git에서는 프롬프트 커밋을 되돌리거나(revert) 배포 태그를 이전 `prompts/[task]/[version]` 태그로 옮겨 다시 배포합니다. 프롬프트 레지스트리에서는 레이블이 배포할 버전을 선택합니다. Langfuse 가이드는 불변인 단 하나의 버전만 가리키는 `production` 같은 레이블을 설명하며, 롤백은 재배포 없이 레이블만 옮기면 됩니다. Git은 이력을 저장소에 남기고 레지스트리 레이블은 더 빠르게 전환할 수 있으므로, 이 차이를 따져 선택하십시오. 같은 레이블이나 태
+- 모델이 채점하는 검사보다 비용이 적은 결정적 검사를 먼저 두십시오. Promptfoo 문서에 따르면 `contains`, `is-json`, `regex`, `cost`, `latency` 같은 어서션 유형은 판정용 모델 없이 실행되고, `llm-rubric`과 `factuality`는 모델을 채점자로 사용합니다. 모든 유형은 접두사 `not-`으로 부정할 수 있습니다. 프롬프트의 지시를 덮어쓰려는 엣지 케이스(프롬프트 인젝션 입력)를 하나 이상 추가하고, 출력에 금지된 내용이 없는지 검증하십시오.
+- 임계값이 테스트 세트 크기에 어떤 의미인지 확인하십시오. 테스트 케이스가 3개이면 실패 1건에 통과율이 66.7%가 되어 85% 임계값 아래로 떨어지므로 불안정한 케이스 하나가 병합을 막습니다. 7개이면 실패 1건에도 85.7%로 통과합니다.
+- 프로덕션 장애를 테스트 케이스로 만드십시오. Langfuse의 프롬프트 CI/CD 가이드는 UI에서 어떤 트레이스든 데이터셋에 추가할 수 있어 모든 인시던트가 영구적인 테스트 케이스가 된다고 설명합니다. 일반 파일로도 같은 방식이 가능합니다. 실패한 입력을 Promptfoo 테스트 파일에 복사해 스위트에 남겨 두십시오. 한국 사례로, 우아한형제들 기술 블로그의 [글](https://techblog.woowahan.com/22839)(2025년 9월 29일)은 이름이나 전화번호 같은 민감한 정보가 걸러지지 않은 채 외부 공급업체로 전
+- Grok Build(구 Cursor)는 애플리케이션 코드 옆에 AI 코드 에디터를 두고 싶고 클라우드 API를 사용하는 개발자에게 적합합니다. Cline 확장이 있는 VS Code는 Ollama와 LM Studio에 연결되므로 오픈소스와 로컬 모델 요건에 적합합니다. Continue.dev는 자체 저장소에 따르면 더 이상 적극적으로 유지보수되지 않으므로 새로운 구성에는 권장하지 않습니다.
+- Git에서는 프롬프트 커밋을 되돌리거나 이전 `prompts/[task]/[version]` 태그를 다시 배포하십시오. Langfuse 같은 프롬프트 레지스트리에서는 production 레이블을 이전 버전으로 되돌립니다. Langfuse 가이드는 이를 재배포가 필요 없는 변경으로 설명합니다.
+- /ko/prompt-engineering/best-prompt-engineering-ides
+- /ko/prompt-engineering/prompt-version-control-workflows
+- /ko/prompt-engineering/prompt-review-workflow-for-teams
+- /ko/prompt-engineering/best-prompt-testing-evaluation-tools
+- /ko/prompt-engineering/prompt-engineering-setup-small-teams
+- /ko/power-local-llm/cline-review
+- Cursor가 Grok Build로 바뀜(grok.com 발표, 2026년 11월 30일; 읽은 날짜: 2026년 12월 22일)
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build 문서 (읽은 날짜: 2026년 12월 22일)
+- https://docs.grok.com/build
+- Cline (GitHub; 읽은 날짜: 2026년 12월 22일)
+- Continue (GitHub): 저장소 공지 (읽은 날짜: 2026년 12월 22일)
+- Promptfoo: 명령줄과 환경 변수 (읽은 날짜: 2026년 12월 22일)
+- Promptfoo: GitHub Action (읽은 날짜: 2026년 12월 22일)
+- Promptfoo: CI/CD 통합 (읽은 날짜: 2026년 12월 22일)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: 어서션 유형 (읽은 날짜: 2026년 12월 22일)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: CI/CD에서 평가 실행 (읽은 날짜: 2026년 12월 22일)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: 프롬프트 엔지니어링 가이드 (읽은 날짜: 2026년 12월 22일)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: 모델 개요 (읽은 날짜: 2026년 12월 22일)
+- https://platform.claude.com/docs/ko/models/overview
+- Langfuse: 프롬프트 CI/CD 가이드 (읽은 날짜: 2026년 12월 22일)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: Promptfoo 인수 발표(2026년 3월 9일; 읽은 날짜: 2026년 12월 22일)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+
+## 2026-12-22 (vs origin/main)
+- 5-stage developer prompt workflow: write in Grok Build (formerly Cursor) or VS Code, test with Promptfoo, version in Git, gate CI/CD, roll back.
+- Developer prompt workflow: Grok Build (formerly Cursor) or VS Code, local test loop, Git versioning, GitHub Actions CI/CD gate, production monitoring.
+- Write → test → version → CI/CD gate → monitor. The 5-stage developer prompt workflow with Promptfoo and Git.
+- The local prompt test loop with Promptfoo has a target of under 30 seconds (an estimate, not a measured figure): write, test on 3 inputs, compare to baseline, commit.
+- Grok Build (formerly Cursor) suits cloud-API work next to application code; VS Code + Cline suits open-source or local model requirements.
+- The developer prompt engineering workflow has 5 stages: write in Grok Build (formerly Cursor) or VS Code, run a local test loop with Promptfoo in under 30 seconds, version prompts as .txt or .ts files in /prompts, gate changes in CI/CD with a GitHub Actions workflow that blocks on < 85% pass rate, a
+- Use Grok Build for cloud-API work next to your application code. Use VS Code + Cline for local models or open-source requirements.
+- Grok Build (formerly Cursor) and VS Code with the Cline extension are the two setups that cover most developer prompt engineering needs, with Grok Build for cloud API workflows and Cline for open-source and local model requirements.
+- Pick the editor where you already spend most of your time. If you call cloud APIs (OpenAI, Anthropic, Google), Grok Build adds the least friction. If you need to run models locally or have open-source requirements, VS Code with Cline is the right fit.
+- **Two setups cover most developer prompt engineering needs: Grok Build (an AI code editor that edits prompt files next to your application code) and VS Code with Cline (open-source extension, local model support).** The choice depends on your model access requirements and team policy.
+- Grok Build is an AI code editor whose documentation lists models from several providers, and its agent can read and edit prompt files in the same project as your application code. Use Grok Build if you want the lowest-friction prompt editing next to your code and your team uses cloud APIs.
+- Continue.dev is no longer actively maintained according to the notice in its own repository (see the [Continue.dev review](/power-local-llm/continue-dev-review)), so this guide does not recommend it for new setups.
+- Grok Build for prompt iteration speed
+- In Grok Build, the prompt file, the application code and the test config sit in one window, which shortens the write-test loop for teams that already use it for code.
+- To set up Promptfoo for the local loop: install with `npm install -g promptfoo`, create a `promptfooconfig.yaml` in your project root with 3 test cases and an LLM-as-judge evaluator. Run `promptfoo eval` to execute the test suite. Promptfoo needs an up-to-date Node.js LTS release (see its install pa
+- Change one variable per run and pin the model version, so a score change has one possible cause. OpenAI\'s prompt engineering guide recommends pinning production applications to specific model snapshots and building evaluation suites that measure prompt behavior. Anthropic\'s models overview states 
+- Without comparing to a baseline, a prompt that degrades on edge cases can still "pass" tests if the absolute threshold is low enough. Compare against the last deployed version.
+- Rollback has two common shapes. In Git, revert the prompt commit or point the deployed tag back to the previous `prompts/[task]/[version]` tag and redeploy. With a prompt registry, a label selects the deployed version; the Langfuse guide describes labels such as `production` that point to exactly on
+- Put cheap deterministic checks before model-graded ones. According to the Promptfoo documentation, assertion types such as `contains`, `is-json`, `regex`, `cost` and `latency` run without a judge model, while `llm-rubric` and `factuality` use a model as grader, and every type can be negated with a `
+- Check what your threshold means for the size of your test set. With 3 test cases, one failure gives a 66.7% pass rate, below an 85% threshold, so a single flaky case blocks the merge; with 7 cases, one failure gives 85.7% and passes.
+- Turn production failures into test cases. The Langfuse prompt CI/CD guide describes adding any trace to a dataset from the UI, so that every incident becomes a permanent test case; the same idea works with a plain file: copy the failing input into your Promptfoo test file and keep it in the suite.
+- Grok Build (formerly Cursor) suits developers who want an AI code editor next to their application code and use cloud APIs. VS Code with the Cline extension suits open-source and local-model requirements, because it connects to Ollama and LM Studio. Continue.dev is no longer actively maintained acco
+- How do you roll back a prompt change?
+- In Git, revert the prompt commit or redeploy the previous `prompts/[task]/[version]` tag. In a prompt registry such as Langfuse, move the production label back to the earlier version, which the Langfuse guide describes as a change without a redeploy.
+- Cursor is now Grok Build (grok.com announcement, 30 November 2026; read on 22 December 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build documentation (read on 22 December 2026)
+- https://docs.grok.com/build
+- Cline (GitHub; read on 22 December 2026)
+- Continue (GitHub): repository notice (read on 22 December 2026)
+- Promptfoo: command line and environment variables (read on 22 December 2026)
+- Promptfoo: GitHub Action (read on 22 December 2026)
+- Promptfoo: CI/CD integration (read on 22 December 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: assertion types (read on 22 December 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: run evaluations in CI/CD (read on 22 December 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: prompt engineering guide (read on 22 December 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: models overview (read on 22 December 2026)
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- Langfuse: prompt CI/CD guide (read on 22 December 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: announcement to acquire Promptfoo (9 March 2026; read on 22 December 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Prompt-Workflow für Entwickler in 5 Stufen: in Grok Build (früher Cursor) oder VS Code schreiben, mit Promptfoo testen, in Git versionieren, CI/CD-Gate.
+- Prompt-Workflow für Entwickler: Grok Build (früher Cursor) oder VS Code, lokale Testschleife, Git-Versionierung, CI/CD-Gate mit GitHub Actions, Monitoring.
+- Schreiben → testen → versionieren → CI/CD-Gate → überwachen. Der Prompt-Workflow für Entwickler in 5 Stufen mit Promptfoo und Git.
+- Für die lokale Testschleife mit Promptfoo gilt ein Zielwert von unter 30 Sekunden (eine Schätzung, kein Messwert): schreiben, an 3 Eingaben testen, mit der Baseline vergleichen, committen.
+- Grok Build (früher Cursor) eignet sich für Cloud-API-Arbeit neben dem Anwendungscode; VS Code + Cline für Open-Source- oder lokale Modellanforderungen.
+- Der Entwickler-Prompt-Engineering-Workflow hat 5 Phasen: In Grok Build (früher Cursor) oder VS Code schreiben, lokale Testschleife mit Promptfoo in unter 30 Sekunden, Prompts als .txt- oder .ts-Dateien in /prompts versionieren, Änderungen in CI/CD mit einem GitHub Actions Workflow absichern, der bei
+- Grok Build für Cloud-API-Arbeit neben dem Anwendungscode verwenden. VS Code + Cline für lokale Modelle oder Open-Source-Anforderungen.
+- Grok Build (früher Cursor) und VS Code mit der Erweiterung Cline sind die zwei Setups, die die meisten Entwickler-Prompt-Engineering-Anforderungen abdecken — Grok Build für Cloud-API-Workflows, Cline für Open-Source- und lokale Modellanforderungen.
+- Wählen Sie den Editor, in dem Sie bereits die meiste Zeit verbringen. Wenn Sie Cloud-APIs aufrufen (OpenAI, Anthropic, Google), bietet Grok Build die geringste Reibung. Wenn Sie Modelle lokal ausführen müssen oder Open-Source-Anforderungen haben, ist VS Code mit Cline die richtige Wahl.
+- **Zwei Setups decken die meisten Entwickler-Prompt-Engineering-Anforderungen ab: Grok Build (ein KI-Code-Editor, der Prompt-Dateien neben Ihrem Anwendungscode bearbeitet) und VS Code mit Cline (Open-Source-Erweiterung, lokale Modellunterstützung).** Die Wahl hängt von Ihren Anforderungen an den Mode
+- Grok Build ist ein KI-Code-Editor, dessen Dokumentation Modelle mehrerer Anbieter auflistet; sein Agent kann Prompt-Dateien im selben Projekt wie Ihr Anwendungscode lesen und bearbeiten. Verwenden Sie Grok Build, wenn Sie Prompts mit möglichst geringer Reibung neben dem Code bearbeiten möchten und I
+- Continue.dev wird laut dem Hinweis im eigenen Repository nicht mehr aktiv gepflegt (siehe [Continue.dev-Rezension](/de/power-local-llm/continue-dev-review)); dieser Leitfaden empfiehlt es deshalb nicht für neue Setups.
+- Grok Build für schnelle Prompt-Iteration
+- In Grok Build liegen Prompt-Datei, Anwendungscode und Test-Konfiguration in einem Fenster, was die Schreib-Test-Schleife für Teams verkürzt, die Grok Build bereits für Code nutzen.
+- Promptfoo für die lokale Schleife einrichten: mit `npm install -g promptfoo` installieren, eine `promptfooconfig.yaml` im Projektstamm mit 3 Testfällen und einem LLM-as-Judge-Evaluator erstellen. `promptfoo eval` ausführen. Promptfoo benötigt ein aktuelles Node.js-LTS-Release (das Minimum steht auf 
+- Der Baseline-Vergleich ist der entscheidende Schritt. Ohne ihn testen Sie nur die absolute, nicht die relative Qualität – der Prompt kann alle Tests bestehen und dennoch in feinen Dimensionen schlechter sein als die Vorversion.
+- Ändern Sie pro Durchlauf nur eine Variable und fixieren Sie die Modellversion, damit eine Punktänderung nur eine mögliche Ursache hat. Der Prompt-Engineering-Leitfaden von OpenAI empfiehlt, Produktionsanwendungen an bestimmte Modell-Snapshots zu binden und Evaluierungssuiten aufzubauen, die das Prom
+- Ohne Vergleich mit einer Baseline kann ein Prompt, der bei Randfällen schlechter wird, die Tests trotzdem „bestehen“, wenn der absolute Schwellenwert niedrig genug ist. Vergleichen Sie mit der zuletzt ausgelieferten Version.
+- Format der Commit-Nachrichten für Prompt-Änderungen: Verwenden Sie Conventional Commits — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`. So erscheinen Prompt-Änderungen in der üb
+- Git-Tags für Produktionsversionen: Versehen Sie den Commit nach jedem erfolgreichen Produktions-Deployment mit dem Tag `prompts/[task]/[version]` (z. B. `prompts/customer-support/v3`). Diese Tags dienen als Rollback-Ziele, wenn Sie eine Prompt-Änderung in der Produktion zurücknehmen müssen.
+- Ein Rollback hat zwei übliche Formen. In Git machen Sie den Prompt-Commit rückgängig oder setzen den ausgelieferten Tag auf den vorherigen Tag `prompts/[task]/[version]` zurück und liefern erneut aus. Bei einer Prompt-Registry wählt ein Label die ausgelieferte Version; der Langfuse-Leitfaden beschre
+- Setzen Sie günstige deterministische Prüfungen vor modellbewertete. Laut der Promptfoo-Dokumentation laufen Assertion-Typen wie `contains`, `is-json`, `regex`, `cost` und `latency` ohne Bewertungsmodell, während `llm-rubric` und `factuality` ein Modell als Bewerter nutzen; jeder Typ lässt sich mit d
+- Prüfen Sie, was Ihr Schwellenwert für die Größe des Testsets bedeutet. Bei 3 Testfällen ergibt ein Fehlschlag eine Erfolgsquote von 66,7 % und liegt damit unter einem Schwellenwert von 85 %, sodass ein einzelner instabiler Fall den Merge blockiert; bei 7 Fällen ergibt ein Fehlschlag 85,7 % und beste
+- Machen Sie Produktionsfehler zu Testfällen. Der Langfuse-Leitfaden zu Prompt-CI/CD beschreibt, dass sich jeder Trace in der Oberfläche zu einem Dataset hinzufügen lässt, sodass jeder Vorfall zu einem dauerhaften Testfall wird; dieselbe Idee funktioniert mit einer einfachen Datei: Kopieren Sie die fe
+- Grok Build (früher Cursor) passt zu Entwicklern, die einen KI-Code-Editor neben ihrem Anwendungscode wünschen und Cloud-APIs nutzen. VS Code mit der Erweiterung Cline passt zu Open-Source- und lokalen Modellanforderungen, da es sich mit Ollama und LM Studio verbindet. Continue.dev wird laut eigenem 
+- Wie setzt man eine Prompt-Änderung zurück?
+- In Git machen Sie den Prompt-Commit rückgängig oder liefern den vorherigen Tag `prompts/[task]/[version]` erneut aus. In einer Prompt-Registry wie Langfuse setzen Sie das Label production auf die frühere Version zurück; der Langfuse-Leitfaden beschreibt das als Änderung ohne erneutes Deployment.
+- /de/prompt-engineering/best-prompt-engineering-ides
+- /de/prompt-engineering/prompt-version-control-workflows
+- /de/prompt-engineering/prompt-review-workflow-for-teams
+- /de/prompt-engineering/best-prompt-testing-evaluation-tools
+- /de/prompt-engineering/prompt-engineering-setup-small-teams
+- /de/power-local-llm/cline-review
+- Cursor heißt jetzt Grok Build (Ankündigung auf grok.com, 30. November 2026; gelesen am 22. Dezember 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok-Build-Dokumentation (gelesen am 22. Dezember 2026)
+- https://docs.grok.com/build
+- Cline (GitHub; gelesen am 22. Dezember 2026)
+- Continue (GitHub): Hinweis im Repository (gelesen am 22. Dezember 2026)
+- Promptfoo: Kommandozeile und Umgebungsvariablen (gelesen am 22. Dezember 2026)
+- Promptfoo: GitHub Action (gelesen am 22. Dezember 2026)
+- Promptfoo: CI/CD-Integration (gelesen am 22. Dezember 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: Assertion-Typen (gelesen am 22. Dezember 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: Evaluierungen in CI/CD ausführen (gelesen am 22. Dezember 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: Leitfaden zum Prompt Engineering (gelesen am 22. Dezember 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: Modellübersicht (gelesen am 22. Dezember 2026)
+- https://platform.claude.com/docs/de/models/overview
+- Langfuse: Leitfaden zu Prompt-CI/CD (gelesen am 22. Dezember 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: Ankündigung der Promptfoo-Übernahme (9. März 2026; gelesen am 22. Dezember 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Flujo de prompts para desarrolladores en 5 etapas: escribe en Grok Build (antes Cursor) o VS Code, prueba con Promptfoo, versiona en Git, gate CI/CD.
+- Flujo de prompts para desarrolladores: Grok Build (antes Cursor) o VS Code, bucle de pruebas local, versionado en Git, gate CI/CD con GitHub Actions, monitoreo.
+- Escribir → probar → versionar → gate CI/CD → monitorear. El flujo de prompts para desarrolladores en 5 etapas con Promptfoo y Git.
+- El bucle de pruebas local con Promptfoo tiene como objetivo menos de 30 segundos (una estimación, no una cifra medida): escribe, prueba con 3 entradas, compara con la línea base, confirma.
+- Grok Build (antes Cursor) encaja con el trabajo con APIs en la nube junto al código de la aplicación; VS Code + Cline, con requisitos de código abierto o modelos locales.
+- El flujo de trabajo de prompt engineering para desarrolladores tiene 5 etapas: escribir en Grok Build (antes Cursor) o VS Code, ejecutar un bucle de prueba local con Promptfoo en menos de 30 segundos, versionar los prompts como archivos .txt o .ts en /prompts, controlar los cambios en CI/CD con un f
+- Usa Grok Build para trabajar con APIs en la nube junto al código de tu aplicación. Usa VS Code + Cline para modelos locales o requisitos de código abierto.
+- Grok Build (antes Cursor) y VS Code con la extensión Cline son las dos configuraciones que cubren la mayoría de las necesidades de prompt engineering para desarrolladores: Grok Build para flujos con APIs en la nube y Cline para requisitos de código abierto y modelos locales.
+- Elige el editor en el que ya pasas la mayor parte del tiempo. Si llamas a APIs en la nube (OpenAI, Anthropic, Google), Grok Build añade la menor fricción. Si necesitas ejecutar modelos en local o tienes requisitos de código abierto, VS Code con Cline es la opción adecuada.
+- **Dos configuraciones cubren la mayoría de las necesidades de prompt engineering para desarrolladores: Grok Build (un editor de código con IA que edita archivos de prompts junto al código de tu aplicación) y VS Code con Cline (extensión de código abierto con soporte de modelos locales).** La elecció
+- Grok Build es un editor de código con IA cuya documentación enumera modelos de varios proveedores, y su agente puede leer y editar archivos de prompts en el mismo proyecto que el código de tu aplicación. Usa Grok Build si quieres editar prompts con la mínima fricción junto a tu código y tu equipo us
+- Según el aviso de su propio repositorio, Continue.dev ya no se mantiene activamente (consulta [reseña de Continue.dev](/es/power-local-llm/continue-dev-review)), por lo que esta guía no lo recomienda para configuraciones nuevas.
+- Grok Build para iterar prompts más rápido
+- En Grok Build, el archivo del prompt, el código de la aplicación y la configuración de pruebas están en una sola ventana, lo que acorta el ciclo de escribir y probar en equipos que ya lo usan para código.
+- Para configurar Promptfoo para el bucle local: instalar con `npm install -g promptfoo`, crear un `promptfooconfig.yaml` en la raíz del proyecto con 3 casos de prueba y un evaluador LLM-as-judge. Ejecutar `promptfoo eval`. Promptfoo necesita una versión LTS de Node.js al día (el mínimo figura en su p
+- La comparación con la línea base es el paso clave. Sin ella, pruebas la calidad absoluta pero no la relativa: el prompt puede pasar todas las pruebas y aun así ser peor que la versión anterior en dimensiones sutiles.
+- Cambia una sola variable por ejecución y fija la versión del modelo, para que un cambio de puntuación tenga una única causa posible. La guía de prompt engineering de OpenAI recomienda fijar las aplicaciones de producción a instantáneas concretas del modelo y crear suites de evaluación que midan el c
+- Sin comparar con una línea base, un prompt que empeora en casos límite puede seguir "pasando" las pruebas si el umbral absoluto es lo bastante bajo. Compara con la última versión desplegada.
+- Formato de los mensajes de commit para cambios de prompt: usa commits convencionales — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`. Así los cambios de prompt se ven en la salid
+- Etiquetas de Git para versiones de producción: tras cada despliegue correcto en producción, etiqueta el commit con `prompts/[task]/[version]` (p. ej., `prompts/customer-support/v3`). Estas etiquetas sirven como destinos de reversión cuando necesitas deshacer un cambio de prompt en producción.
+- La reversión tiene dos formas habituales. En Git, revierte el commit del prompt o devuelve la etiqueta desplegada a la etiqueta anterior `prompts/[task]/[version]` y vuelve a desplegar. Con un registro de prompts, una etiqueta elige la versión desplegada; la guía de Langfuse describe etiquetas como 
+- Pon las comprobaciones deterministas baratas antes de las evaluadas por un modelo. Según la documentación de Promptfoo, tipos de aserción como `contains`, `is-json`, `regex`, `cost` y `latency` se ejecutan sin modelo evaluador, mientras que `llm-rubric` y `factuality` usan un modelo como evaluador; 
+- Comprueba qué significa tu umbral para el tamaño del conjunto de pruebas. Con 3 casos, un fallo da una tasa de aprobación del 66,7 %, por debajo de un umbral del 85 %, así que un solo caso inestable bloquea la fusión; con 7 casos, un fallo da el 85,7 % y pasa.
+- Convierte los fallos de producción en casos de prueba. La guía de CI/CD de prompts de Langfuse describe que cualquier traza se puede añadir a un conjunto de datos desde la interfaz, de modo que cada incidente se convierte en un caso de prueba permanente; la misma idea funciona con un archivo simple:
+- Grok Build (antes Cursor) encaja con desarrolladores que quieren un editor de código con IA junto al código de su aplicación y usan APIs en la nube. VS Code con la extensión Cline encaja con requisitos de código abierto y modelos locales, porque se conecta a Ollama y LM Studio. Continue.dev ya no re
+- ¿Cómo se revierte un cambio de prompt?
+- En Git, revierte el commit del prompt o vuelve a desplegar la etiqueta anterior `prompts/[task]/[version]`. En un registro de prompts como Langfuse, devuelve la etiqueta production a la versión anterior; la guía de Langfuse lo describe como un cambio sin nuevo despliegue.
+- /es/prompt-engineering/best-prompt-engineering-ides
+- /es/prompt-engineering/prompt-version-control-workflows
+- /es/prompt-engineering/prompt-review-workflow-for-teams
+- /es/prompt-engineering/best-prompt-testing-evaluation-tools
+- /es/prompt-engineering/prompt-engineering-setup-small-teams
+- /es/power-local-llm/cline-review
+- Cursor ahora es Grok Build (anuncio en grok.com, 30 de noviembre de 2026; leído el 22 de diciembre de 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- Documentación de Grok Build (leído el 22 de diciembre de 2026)
+- https://docs.grok.com/build
+- Cline (GitHub; leído el 22 de diciembre de 2026)
+- Continue (GitHub): aviso del repositorio (leído el 22 de diciembre de 2026)
+- Promptfoo: línea de comandos y variables de entorno (leído el 22 de diciembre de 2026)
+- Promptfoo: GitHub Action (leído el 22 de diciembre de 2026)
+- Promptfoo: integración con CI/CD (leído el 22 de diciembre de 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: tipos de aserción (leído el 22 de diciembre de 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: ejecutar evaluaciones en CI/CD (leído el 22 de diciembre de 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: guía de prompt engineering (leído el 22 de diciembre de 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: visión general de modelos (leído el 22 de diciembre de 2026)
+- https://platform.claude.com/docs/es/models/overview
+- Langfuse: guía de CI/CD para prompts (leído el 22 de diciembre de 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: anuncio de la adquisición de Promptfoo (9 de marzo de 2026; leído el 22 de diciembre de 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Fluxo de prompts para desenvolvedores em 5 etapas: escreva no Grok Build (antes Cursor) ou VS Code, teste com Promptfoo, versione no Git, gate de CI/CD.
+- Fluxo de prompts para desenvolvedores: Grok Build (antes Cursor) ou VS Code, ciclo de testes local, versionamento no Git, gate de CI/CD com GitHub Actions, monitoramento.
+- Escrever → testar → versionar → gate de CI/CD → monitorar. O fluxo de prompts para desenvolvedores em 5 etapas com Promptfoo e Git.
+- **Os desenvolvedores precisam de um fluxo de prompt engineering que se encaixe no processo existente — controle de versões, CI/CD e testes locais — não de um ecossistema de ferramentas à parte.** São 5 etapas: escrever, testar localmente, versionar, controlar em CI/CD e monitorar em produção.
+- O ciclo de testes local com Promptfoo tem como meta menos de 30 segundos (uma estimativa, não um valor medido): escreva, teste com 3 entradas, compare com a linha de base, faça o commit.
+- O Grok Build (antes Cursor) combina com trabalho com APIs na nuvem ao lado do código da aplicação; VS Code + Cline, com requisitos de código aberto ou modelos locais.
+- O fluxo de trabalho de prompt engineering para desenvolvedores tem 5 etapas: escrever no Grok Build (antes Cursor) ou VS Code, executar um loop de teste local com Promptfoo em menos de 30 segundos, versionar os prompts como arquivos .txt ou .ts em /prompts, controlar as mudanças em CI/CD com um flux
+- Use o Grok Build para trabalhar com APIs na nuvem junto ao código da sua aplicação. Use o VS Code + Cline para modelos locais ou requisitos de código aberto.
+- O Grok Build (antes Cursor) e o VS Code com a extensão Cline são as duas configurações que cobrem a maioria das necessidades de prompt engineering para desenvolvedores: o Grok Build para fluxos com APIs na nuvem e o Cline para requisitos de código aberto e modelos locais.
+- Escolha o editor em que você já passa a maior parte do tempo. Se você chama APIs na nuvem (OpenAI, Anthropic, Google), o Grok Build traz o menor atrito. Se você precisa executar modelos localmente ou tem requisitos de código aberto, o VS Code com Cline é a escolha certa.
+- **Duas configurações cobrem a maioria das necessidades de prompt engineering para desenvolvedores: o Grok Build (um editor de código com IA que edita arquivos de prompts junto ao código da sua aplicação) e o VS Code com Cline (extensão de código aberto, com suporte a modelos locais).** A escolha dep
+- O Grok Build é um editor de código com IA cuja documentação lista modelos de vários provedores, e seu agente pode ler e editar arquivos de prompts no mesmo projeto do código da sua aplicação. Use o Grok Build se você quer editar prompts com o mínimo de atrito ao lado do código e sua equipe usa APIs 
+- Segundo o aviso no próprio repositório, o Continue.dev não é mais mantido ativamente (veja [análise do Continue.dev](/pt/power-local-llm/continue-dev-review)); por isso este guia não o recomenda para novas configurações.
+- Grok Build para iterar prompts mais rápido
+- No Grok Build, o arquivo do prompt, o código da aplicação e a configuração de testes ficam em uma só janela, o que encurta o ciclo de escrever e testar em equipes que já o usam para código.
+- Para configurar o Promptfoo para o loop local: instalar com `npm install -g promptfoo`, criar um `promptfooconfig.yaml` na raiz do projeto com 3 casos de teste e um avaliador LLM-as-judge. Executar `promptfoo eval`. O Promptfoo exige uma versão LTS do Node.js atualizada (o mínimo está na página de i
+- A comparação com a linha de base é a etapa-chave. Sem ela, você testa a qualidade absoluta, mas não a relativa: o prompt pode passar em todos os testes e ainda assim ser pior que a versão anterior em dimensões sutis.
+- Altere uma única variável por execução e fixe a versão do modelo, para que uma mudança de pontuação tenha uma só causa possível. O guia de prompt engineering da OpenAI recomenda fixar aplicações de produção em snapshots específicos do modelo e criar suítes de avaliação que meçam o comportamento do p
+- Sem comparar com uma linha de base, um prompt que piora em casos extremos ainda pode "passar" nos testes se o limite absoluto for baixo o bastante. Compare com a última versão implantada.
+- Formato das mensagens de commit para mudanças de prompt: use commits convencionais — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`. Assim, as mudanças de prompt aparecem na saída
+- Tags do Git para versões de produção: após cada implantação bem-sucedida em produção, marque o commit com `prompts/[task]/[version]` (por exemplo, `prompts/customer-support/v3`). Essas tags servem como destinos de reversão quando você precisa desfazer uma mudança de prompt em produção.
+- A reversão tem duas formas comuns. No Git, reverta o commit do prompt ou aponte a tag implantada de volta para a tag anterior `prompts/[task]/[version]` e implante de novo. Com um registro de prompts, um rótulo escolhe a versão implantada; o guia da Langfuse descreve rótulos como `production` que ap
+- Coloque as verificações determinísticas baratas antes das avaliadas por modelo. Segundo a documentação do Promptfoo, tipos de asserção como `contains`, `is-json`, `regex`, `cost` e `latency` rodam sem modelo avaliador, enquanto `llm-rubric` e `factuality` usam um modelo como avaliador; qualquer tipo
+- Verifique o que o seu limite significa para o tamanho do conjunto de testes. Com 3 casos, uma falha dá taxa de aprovação de 66,7 %, abaixo de um limite de 85 %, então um único caso instável bloqueia o merge; com 7 casos, uma falha dá 85,7 % e passa.
+- Transforme falhas de produção em casos de teste. O guia de CI/CD de prompts da Langfuse descreve que qualquer trace pode ser adicionado a um dataset pela interface, de modo que cada incidente vira um caso de teste permanente; a mesma ideia funciona com um arquivo simples: copie a entrada que falhou 
+- O Grok Build (antes Cursor) serve para desenvolvedores que querem um editor de código com IA ao lado do código da aplicação e usam APIs na nuvem. O VS Code com a extensão Cline serve para requisitos de código aberto e modelos locais, porque se conecta ao Ollama e ao LM Studio. O Continue.dev deixou 
+- Como reverter uma mudança de prompt?
+- No Git, reverta o commit do prompt ou implante novamente a tag anterior `prompts/[task]/[version]`. Em um registro de prompts como a Langfuse, volte o rótulo production para a versão anterior; o guia da Langfuse descreve isso como uma mudança sem nova implantação.
+- /pt/prompt-engineering/best-prompt-engineering-ides
+- /pt/prompt-engineering/prompt-version-control-workflows
+- /pt/prompt-engineering/prompt-review-workflow-for-teams
+- /pt/prompt-engineering/best-prompt-testing-evaluation-tools
+- /pt/prompt-engineering/prompt-engineering-setup-small-teams
+- /pt/power-local-llm/cline-review
+- Cursor agora é Grok Build (anúncio no grok.com, 30 de novembro de 2026; lido em 22 de dezembro de 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- Documentação do Grok Build (lido em 22 de dezembro de 2026)
+- https://docs.grok.com/build
+- Cline (GitHub; lido em 22 de dezembro de 2026)
+- Continue (GitHub): aviso do repositório (lido em 22 de dezembro de 2026)
+- Promptfoo: linha de comando e variáveis de ambiente (lido em 22 de dezembro de 2026)
+- Promptfoo: GitHub Action (lido em 22 de dezembro de 2026)
+- Promptfoo: integração com CI/CD (lido em 22 de dezembro de 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: tipos de asserção (lido em 22 de dezembro de 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: executar avaliações em CI/CD (lido em 22 de dezembro de 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: guia de prompt engineering (lido em 22 de dezembro de 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: visão geral dos modelos (lido em 22 de dezembro de 2026)
+- https://platform.claude.com/docs/pt-BR/models/overview
+- Langfuse: guia de CI/CD para prompts (lido em 22 de dezembro de 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: anúncio da aquisição do Promptfoo (9 de março de 2026; lido em 22 de dezembro de 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Workflow de prompts pour développeurs en 5 étapes : écrire dans Grok Build (ex-Cursor) ou VS Code, tester avec Promptfoo, versionner dans Git, gate CI/CD.
+- Workflow de prompts pour développeurs : Grok Build (ex-Cursor) ou VS Code, boucle de test locale, versionnage Git, gate CI/CD avec GitHub Actions, supervision.
+- Écrire → tester → versionner → gate CI/CD → superviser. Le workflow de prompts pour développeurs en 5 étapes avec Promptfoo et Git.
+- **Les développeurs ont besoin d\'un workflow de prompt engineering qui s\'intègre au processus de développement existant — contrôle de version, CI/CD et tests locaux — et non d\'un écosystème d\'outils séparé.** Il comporte 5 étapes : écrire, tester localement, versionner, bloquer en CI/CD et monito
+- La boucle de test locale avec Promptfoo vise moins de 30 secondes (une estimation, pas une valeur mesurée) : écrire, tester sur 3 entrées, comparer à la référence, valider.
+- Grok Build (ex-Cursor) convient au travail avec des API cloud à côté du code applicatif ; VS Code + Cline, aux exigences open source ou de modèles locaux.
+- Le workflow de prompt engineering pour développeurs comporte 5 étapes : écrire dans Grok Build (ex-Cursor) ou VS Code, exécuter une boucle de test locale avec Promptfoo en moins de 30 secondes, versionner les prompts comme fichiers .txt ou .ts dans /prompts, bloquer les changements en CI/CD avec un 
+- Utiliser Grok Build pour le travail avec des API cloud à côté du code de l\'application. Utiliser VS Code + Cline pour les modèles locaux ou les exigences open source.
+- Grok Build (ex-Cursor) et VS Code avec l\'extension Cline sont les deux configurations qui couvrent la plupart des besoins de prompt engineering des développeurs : Grok Build pour les workflows avec API cloud, Cline pour les exigences open source et de modèles locaux.
+- Choisissez l\'éditeur dans lequel vous passez déjà le plus de temps. Si vous appelez des API cloud (OpenAI, Anthropic, Google), Grok Build ajoute le moins de friction. Si vous devez exécuter des modèles en local ou avez des exigences open source, VS Code avec Cline est le bon choix.
+- **Deux configurations couvrent la plupart des besoins de prompt engineering des développeurs : Grok Build (un éditeur de code à IA qui modifie les fichiers de prompts à côté du code de votre application) et VS Code avec Cline (extension open source, prise en charge des modèles locaux).** Le choix dé
+- Grok Build est un éditeur de code à IA dont la documentation liste des modèles de plusieurs fournisseurs, et son agent peut lire et modifier des fichiers de prompts dans le même projet que le code de votre application. Utilisez Grok Build si vous voulez modifier vos prompts avec un minimum de fricti
+- Selon l\'avis figurant dans son propre dépôt, Continue.dev n\'est plus activement maintenu (voir [test de Continue.dev](/fr/power-local-llm/continue-dev-review)) ; ce guide ne le recommande donc pas pour de nouvelles configurations.
+- Grok Build pour itérer plus vite sur les prompts
+- Dans Grok Build, le fichier de prompt, le code de l\'application et la configuration de test se trouvent dans une seule fenêtre, ce qui raccourcit la boucle écriture-test pour les équipes qui l\'utilisent déjà pour le code.
+- Pour configurer Promptfoo pour la boucle locale : installer avec `npm install -g promptfoo`, créer un `promptfooconfig.yaml` dans la racine du projet avec 3 cas de test et un évaluateur LLM-as-judge. Exécuter `promptfoo eval`. Promptfoo nécessite une version LTS de Node.js à jour (le minimum figure 
+- La comparaison à la référence est l\'étape clé. Sans elle, vous testez la qualité absolue mais pas la qualité relative : le prompt peut réussir tous les tests et rester moins bon que la version précédente sur des points subtils.
+- Ne changez qu\'une variable par exécution et épinglez la version du modèle, pour qu\'une variation du score n\'ait qu\'une cause possible. Le guide d\'ingénierie de prompts d\'OpenAI recommande d\'épingler les applications de production sur des instantanés précis du modèle et de construire des suite
+- Sans comparaison à une référence, un prompt qui se dégrade sur les cas limites peut tout de même « réussir » les tests si le seuil absolu est assez bas. Comparez avec la dernière version déployée.
+- Format des messages de commit pour les changements de prompt : utilisez les commits conventionnels — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`. Les changements de prompt appa
+- Tags Git pour les versions de production : après chaque déploiement réussi en production, taguez le commit avec `prompts/[task]/[version]` (par exemple `prompts/customer-support/v3`). Ces tags servent de cibles de retour arrière lorsqu\'il faut annuler un changement de prompt en production.
+- Le retour arrière prend deux formes courantes. Dans Git, annulez (revert) le commit du prompt ou repointez le tag déployé vers le tag précédent `prompts/[task]/[version]`, puis redéployez. Avec un registre de prompts, une étiquette choisit la version déployée ; le guide de Langfuse décrit des étique
+- Placez les vérifications déterministes peu coûteuses avant celles notées par un modèle. D\'après la documentation de Promptfoo, des types d\'assertion comme `contains`, `is-json`, `regex`, `cost` et `latency` s\'exécutent sans modèle évaluateur, alors que `llm-rubric` et `factuality` utilisent un mo
+- Vérifiez ce que votre seuil signifie pour la taille du jeu de tests. Avec 3 cas, un échec donne un taux de réussite de 66,7 %, sous un seuil de 85 %, donc un seul cas instable bloque la fusion ; avec 7 cas, un échec donne 85,7 % et passe.
+- Transformez les incidents de production en cas de test. Le guide CI/CD de prompts de Langfuse décrit que n\'importe quelle trace peut être ajoutée à un jeu de données depuis l\'interface, si bien que chaque incident devient un cas de test permanent ; la même idée fonctionne avec un simple fichier : 
+- Grok Build (ex-Cursor) convient aux développeurs qui veulent un éditeur de code à IA à côté du code de leur application et utilisent des API cloud. VS Code avec l\'extension Cline convient aux exigences open source et de modèles locaux, car il se connecte à Ollama et LM Studio. Continue.dev n\'est p
+- Comment annuler une modification de prompt ?
+- Dans Git, annulez (revert) le commit du prompt ou redéployez le tag précédent `prompts/[task]/[version]`. Dans un registre de prompts comme Langfuse, remettez l\'étiquette production sur la version précédente ; le guide de Langfuse le décrit comme un changement sans redéploiement.
+- /fr/prompt-engineering/best-prompt-engineering-ides
+- /fr/prompt-engineering/prompt-version-control-workflows
+- /fr/prompt-engineering/prompt-review-workflow-for-teams
+- /fr/prompt-engineering/best-prompt-testing-evaluation-tools
+- /fr/prompt-engineering/prompt-engineering-setup-small-teams
+- /fr/power-local-llm/cline-review
+- Cursor devient Grok Build (annonce sur grok.com, 30 novembre 2026; lu le 22 décembre 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- Documentation de Grok Build (lu le 22 décembre 2026)
+- https://docs.grok.com/build
+- Cline (GitHub; lu le 22 décembre 2026)
+- Continue (GitHub) : avis du dépôt (lu le 22 décembre 2026)
+- Promptfoo : ligne de commande et variables d\'environnement (lu le 22 décembre 2026)
+- Promptfoo : GitHub Action (lu le 22 décembre 2026)
+- Promptfoo : intégration CI/CD (lu le 22 décembre 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo : types d\'assertions (lu le 22 décembre 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust : exécuter des évaluations en CI/CD (lu le 22 décembre 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI : guide d\'ingénierie de prompts (lu le 22 décembre 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic : aperçu des modèles (lu le 22 décembre 2026)
+- https://platform.claude.com/docs/fr/models/overview
+- Langfuse : guide CI/CD pour les prompts (lu le 22 décembre 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI : annonce du rachat de Promptfoo (9 mars 2026; lu le 22 décembre 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Grok Build（旧Cursor）またはVS Codeで書き、Promptfooでテストし、Gitで版管理、CI/CDゲートとロールバックまでを5段階で整理した開発者向けワークフロー。
+- 開発者向けプロンプトワークフロー：Grok Build（旧Cursor）またはVS Code、ローカルテストループ、Git版管理、GitHub ActionsのCI/CDゲート、本番監視。
+- 書く → テスト → 版管理 → CI/CDゲート → 監視。Promptfooを使う5段階の開発者向けプロンプトワークフロー。
+- Promptfooによるローカルテストループは30秒未満を目標にします（実測値ではなく目安）：書く、3つの入力でテスト、基準と比較、コミット。
+- Grok Build（旧Cursor）はアプリケーションコードの隣でクラウドAPIを扱う作業に、VS Code + Clineはオープンソースやローカルモデルの要件に向いています。
+- 開発者プロンプトエンジニアリングワークフローは5つのステージで構成されます：Grok Build（旧Cursor）またはVS Codeで記述し、Promptfooで30秒未満のローカルテストループを実行し、/promptsに.txtまたは.tsファイルとしてバージョン管理し、85%未満の合格率でブロックするGitHub ActionsワークフローでCI/CDゲートし、10%の低下でアラートを発する本番環境で品質を監視します。
+- アプリケーションコードの隣でクラウドAPIを扱うならGrok Build、ローカルモデルやオープンソースの要件にはVS Code + Clineを使います。
+- Grok Build（旧Cursor）とCline拡張を入れたVS Codeは、開発者のプロンプトエンジニアリングのニーズの大半をカバーする2つの構成です。クラウドAPIのワークフローにはGrok Build、オープンソースやローカルモデルの要件にはClineが向いています。
+- 普段いちばん長く使っているエディタを選びます。クラウドAPI（OpenAI、Anthropic、Google）を呼び出すなら、Grok Buildがもっとも手間が少なくなります。モデルをローカルで動かす必要がある場合やオープンソースの要件がある場合は、ClineつきのVS Codeが適しています。
+- **開発者のプロンプトエンジニアリングのニーズの大半は、2つの構成でカバーできます。Grok Build（アプリケーションコードの隣でプロンプトファイルを編集できるAIコードエディタ）と、Clineを入れたVS Code（オープンソース拡張、ローカルモデル対応）です。** どちらを選ぶかは、モデルへのアクセス要件とチームの方針で決まります。
+- Grok Buildは、ドキュメントに複数のプロバイダーのモデルが掲載されているAIコードエディタで、エージェントがアプリケーションコードと同じプロジェクト内のプロンプトファイルを読み書きできます。コードの隣で最小限の手間でプロンプトを編集したく、チームがクラウドAPIを使うなら、Grok Buildを選びます。
+- Continue.devは、リポジトリ自身の告知によると積極的には保守されていません（[Continue.devのレビュー](/ja/power-local-llm/continue-dev-review)参照）。そのため、本ガイドは新規の構成には推奨しません。
+- Grok Buildでは、プロンプトファイル、アプリケーションコード、テスト設定が1つのウィンドウに収まるため、すでにコード用にGrok Buildを使っているチームでは、書いてテストするループが短くなります。
+- Promptfooのローカルループ設定：`npm install -g promptfoo`でインストール、3つのテストケースとLLM-as-judge評価器を含む`promptfooconfig.yaml`をプロジェクトルートに作成、`promptfoo eval`を実行。PromptfooにはNode.jsの最新のLTSリリースが必要です（最低バージョンはインストールページを参照）。既存のプロンプトなら15分ほどが目安ですが、実測値ではなく見積もりです。OpenAIは2026年3月9日にPromptfooの買収を発表し、オープンソースプロジェクトの開発を続けるとしています。発表では、クロー
+- 基準との比較が最も重要なステップです。これを省くと、絶対的な品質しか測れず、相対的な品質は測れません。プロンプトがすべてのテストに合格しても、細かな点で以前のバージョンより悪化していることがあります。
+- 1回の実行で変更する変数は1つにし、モデルのバージョンを固定します。そうすれば、スコアの変化の原因は1つに絞れます。OpenAIのプロンプトエンジニアリングガイドは、本番アプリケーションを特定のモデルスナップショットに固定し、プロンプトの挙動を測る評価スイートを構築することを推奨しています。Anthropicのモデル概要は、どのモデルIDが固定スナップショットかを示しているので、使用中のIDが該当するかをそこで確認してください。
+- 基準と比較しないと、絶対的なしきい値が低い場合、エッジケースで劣化したプロンプトでもテストに「合格」することがあります。最後にデプロイしたバージョンと比較してください。
+- プロンプト変更のコミットメッセージ形式：Conventional Commitsを使います — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`。これにより、プロンプトの変更が標準的な`git log`の出力にコードの変更と並んで表示されます。
+- 本番バージョンのGitタグ：本番デプロイが成功するたびに、コミットに`prompts/[task]/[version]`（例：`prompts/customer-support/v3`）のタグを付けます。これらのタグは、本番でプロンプトの変更を元に戻す必要があるときのロールバック先になります。
+- ロールバックには主に2つの形があります。Gitでは、プロンプトのコミットをrevertするか、デプロイ済みのタグを前の`prompts/[task]/[version]`タグに戻して再デプロイします。プロンプトレジストリでは、ラベルがデプロイするバージョンを選びます。Langfuseのガイドは、不変の1つのバージョンだけを指す`production`などのラベルを説明しており、ロールバックは再デプロイなしでラベルを移すだけです。Gitは履歴をリポジトリに残し、レジストリのラベルはより速く切り替えられます。この違いを踏まえて選びます。同じラベルやタグで昇格の流れも示せます。ステージングで候補にゲ
+- モデルによる採点より先に、低コストの決定的なチェックを置きます。Promptfooのドキュメントによると、`contains`、`is-json`、`regex`、`cost`、`latency`などのアサーションは判定用モデルなしで実行され、`llm-rubric`や`factuality`はモデルを採点者として使います。どの種類も接頭辞`not-`で否定できます。プロンプトの指示を上書きしようとするエッジケース（プロンプトインジェクション入力）を少なくとも1つ加え、出力に禁止された内容が含まれないことを検証してください。
+- テストケースが3件の場合、1件の失敗で合格率は66.7%となり、85%のしきい値を下回るため、不安定な1件がマージを止めます。7件なら1件の失敗でも85.7%で合格します。日本語の実例として、[Qiitaの記事](https://qiita.com/aidocs/items/e1e71d350b7161adbf7c)（2026年9月26日公開）は、完全一致ではなく「含むべき語・含んではならない語」で評価ケースを書く方法と、少数のケースに厳しいしきい値を組み合わせると意図しないPRブロックが起きる点を挙げています。
+- 本番の失敗はテストケースにします。LangfuseのプロンプトCI/CDガイドは、UIから任意のトレースをデータセットに追加でき、すべてのインシデントが恒久的なテストケースになると説明しています。同じ考え方は単純なファイルでも使えます。失敗した入力をPromptfooのテストファイルにコピーし、スイートに残します。
+- Grok Build（旧Cursor）は、アプリケーションコードの隣にAIコードエディタを置きたく、クラウドAPIを使う開発者に向いています。ClineつきのVS Codeは、OllamaやLM Studioに接続できるため、オープンソースやローカルモデルの要件に向いています。Continue.devは自身のリポジトリによるとすでに積極的には保守されていないため、新しい構成には推奨しません。
+- Gitでは、プロンプトのコミットをrevertするか、前の`prompts/[task]/[version]`タグを再デプロイします。Langfuseのようなプロンプトレジストリでは、productionラベルを前のバージョンに戻します。Langfuseのガイドは、これを再デプロイなしの変更として説明しています。
+- /ja/prompt-engineering/best-prompt-engineering-ides
+- /ja/prompt-engineering/prompt-version-control-workflows
+- /ja/prompt-engineering/prompt-review-workflow-for-teams
+- /ja/prompt-engineering/best-prompt-testing-evaluation-tools
+- /ja/prompt-engineering/prompt-engineering-setup-small-teams
+- /ja/power-local-llm/cline-review
+- CursorがGrok Buildに（grok.comの発表、2026年11月30日；2026年12月22日に読み取った）
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Buildのドキュメント（2026年12月22日に読み取った）
+- https://docs.grok.com/build
+- Cline (GitHub; 2026年12月22日に読み取った)
+- Continue (GitHub)：リポジトリの告知（2026年12月22日に読み取った）
+- Promptfoo：コマンドラインと環境変数（2026年12月22日に読み取った）
+- Promptfoo：GitHub Action（2026年12月22日に読み取った）
+- Promptfoo：CI/CD連携（2026年12月22日に読み取った）
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo：アサーションの種類（2026年12月22日に読み取った）
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust：CI/CDで評価を実行（2026年12月22日に読み取った）
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI：プロンプトエンジニアリングガイド（2026年12月22日に読み取った）
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic：モデル概要（2026年12月22日に読み取った）
+- https://platform.claude.com/docs/ja/models/overview
+- Langfuse：プロンプトCI/CDガイド（2026年12月22日に読み取った）
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI：Promptfoo買収の発表（2026年3月9日；2026年12月22日に読み取った）
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- 面向开发者的提示词工作流分5个阶段：用 Grok Build（原Cursor）或 VS Code 编写，Promptfoo 测试，Git 版本管理，CI/CD 门控与回滚。
+- 开发者提示词工作流：Grok Build（原Cursor）或 VS Code、本地测试循环、Git 版本管理、GitHub Actions CI/CD 门控、生产监控。
+- 编写 → 测试 → 版本管理 → CI/CD 门控 → 监控。使用 Promptfoo 和 Git 的 5 阶段开发者提示词工作流。
+- **开发者需要融入现有开发流程（版本控制、CI/CD 和本地测试）的提示词工程工作流，而不是一套独立的工具体系。** 工作流分为 5 个阶段：编写、本地测试、版本管理、CI/CD 门控和生产监控。
+- 使用 Promptfoo 的本地提示词测试循环以 30 秒内为目标（估计值，非实测）：编写、用 3 个输入测试、与基线比较、提交。
+- Grok Build（原Cursor）适合在应用代码旁处理云 API 工作；VS Code + Cline 适合开源或本地模型需求。
+- 开发者提示词工程工作流有5个阶段：在Grok Build（原Cursor）或VS Code中编写，使用Promptfoo在30秒内运行本地测试循环，将提示词作为.txt或.ts文件版本控制在/prompts中，使用当通过率低于85%时阻止的GitHub Actions工作流在CI/CD中门控更改，以及在生产环境中通过10%下降警报监控质量。使用PromptQuorum跨多个模型进行测试。
+- 在应用代码旁使用云端API时用Grok Build。需要本地模型或有开源要求时，用VS Code + Cline。
+- Grok Build（原Cursor）与安装了Cline扩展的VS Code，是覆盖大多数开发者提示词工程需求的两种配置：Grok Build适合云端API工作流，Cline适合开源和本地模型需求。
+- 选择你本来就用得最多的编辑器。如果你调用云端API（OpenAI、Anthropic、Google），Grok Build的摩擦最小。如果你需要在本地运行模型或有开源要求，带Cline的VS Code更合适。
+- **两种配置覆盖了大多数开发者的提示词工程需求：Grok Build（可在应用代码旁编辑提示词文件的AI代码编辑器）和带Cline的VS Code（开源扩展，支持本地模型）。** 选择取决于你的模型访问需求和团队政策。
+- Grok Build是一款AI代码编辑器，其文档列出了多家提供商的模型，它的智能体可以读取并编辑与应用代码位于同一项目中的提示词文件。如果你希望在代码旁以最小摩擦编辑提示词，并且团队使用云端API，请选择Grok Build。
+- Continue.dev 根据其自身仓库中的公告已不再积极维护（参见[Continue.dev评测](/zh/power-local-llm/continue-dev-review)），因此本指南不建议在新的配置中使用。
+- 在Grok Build中，提示词文件、应用代码和测试配置位于同一窗口，对已经用它写代码的团队来说，可以缩短“编写—测试”循环。
+- 为本地循环配置Promptfoo：使用`npm install -g promptfoo`安装，在项目根目录创建包含3个测试用例和LLM-as-judge评估器的`promptfooconfig.yaml`，运行`promptfoo eval`。Promptfoo需要较新的Node.js LTS版本（最低版本见其安装页面）；对已有提示词，预留约15分钟，这是估算值而非实测数据。OpenAI 于 2026 年 3 月 9 日宣布将收购 Promptfoo，并表示会继续开发该开源项目；公告指出交易完成须满足惯常的交割条件。
+- 基线比较是关键步骤。没有它，你只测试了绝对质量而不是相对质量——提示词可能通过所有测试，但在细微方面仍比上一版本更差。
+- 每次运行只改变一个变量并固定模型版本，这样分数变化只有一个可能原因。OpenAI 的提示词工程指南建议将生产应用固定到特定的模型快照，并构建衡量提示词行为的评估套件。Anthropic 的模型概览说明了哪些模型 ID 是固定快照；请在那里确认你使用的 ID 是否属于其中。
+- 如果不与基线比较，当绝对阈值足够低时，在边缘情况下变差的提示词仍可能“通过”测试。请与最近部署的版本比较。
+- 提示词变更的提交信息格式：使用约定式提交（Conventional Commits）—— `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`。这样提示词变更会与代码变更一起出现在标准的 `git log` 输出中。
+- 生产版本的 Git 标签：每次成功部署到生产环境后，用 `prompts/[task]/[version]`（例如 `prompts/customer-support/v3`）为提交打标签。当需要在生产环境撤销提示词变更时，这些标签就是回滚目标。
+- 回滚常见有两种形式。在 Git 中，撤销（revert）提示词提交，或把已部署标签指回上一个 `prompts/[task]/[version]` 标签并重新部署。在提示词注册表中，由标签选择已部署的版本；Langfuse 指南介绍了像 `production` 这样只指向一个不可变版本的标签，因此回滚只需移动标签，无需重新部署。Git 把历史保存在仓库中，注册表标签切换更快，需要权衡这一点。同样的标签也可以标记晋升路径：先在预发布环境对候选版本运行门控，通过后再移动生产标签。
+- 先放低成本的确定性检查，再放由模型评分的检查。根据 Promptfoo 文档，`contains`、`is-json`、`regex`、`cost`、`latency` 等断言类型无需评判模型即可运行，而 `llm-rubric` 和 `factuality` 使用模型作为评分者；每种类型都可以加前缀 `not-` 取反。至少加入一个试图覆盖提示词指令的边缘用例（提示词注入输入），并断言输出不包含被禁止的内容。
+- 检查阈值对测试集规模意味着什么。只有 3 个测试用例时，一次失败的通过率为 66.7%，低于 85% 的阈值，因此一个不稳定的用例就会阻止合并；有 7 个用例时，一次失败为 85.7%，仍可通过。
+- 把生产故障变成测试用例。Langfuse 的提示词 CI/CD 指南介绍，界面中的任何 trace 都可以加入数据集，因此每次事故都会成为永久的测试用例；同样的做法也适用于普通文件：把失败的输入复制到 Promptfoo 测试文件中并保留在套件里。
+- Grok Build（原Cursor）适合希望在应用代码旁使用AI代码编辑器、并且使用云端API的开发者。带Cline扩展的VS Code适合开源和本地模型需求，因为它可以连接Ollama和LM Studio。根据Continue.dev自身的仓库，它已不再积极维护，因此不推荐用于新的配置。
+- 在 Git 中，撤销提示词提交，或重新部署上一个 `prompts/[task]/[version]` 标签。在 Langfuse 这类提示词注册表中，把 production 标签移回早先的版本；Langfuse 指南将其描述为无需重新部署的变更。
+- /zh/prompt-engineering/best-prompt-engineering-ides
+- /zh/prompt-engineering/prompt-version-control-workflows
+- /zh/prompt-engineering/prompt-review-workflow-for-teams
+- /zh/prompt-engineering/best-prompt-testing-evaluation-tools
+- /zh/prompt-engineering/prompt-engineering-setup-small-teams
+- /zh/power-local-llm/cline-review
+- Cursor 更名为 Grok Build（grok.com 公告，2026年11月30日；阅读于2026年12月22日）
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build 文档（阅读于2026年12月22日）
+- https://docs.grok.com/build
+- Cline (GitHub; 阅读于2026年12月22日)
+- Continue (GitHub)：仓库公告（阅读于2026年12月22日）
+- Promptfoo：命令行与环境变量（阅读于2026年12月22日）
+- Promptfoo：GitHub Action（阅读于2026年12月22日）
+- Promptfoo：CI/CD 集成（阅读于2026年12月22日）
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo：断言类型（阅读于2026年12月22日）
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust：在 CI/CD 中运行评估（阅读于2026年12月22日）
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI：提示词工程指南（阅读于2026年12月22日）
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic：模型概览（阅读于2026年12月22日）
+- https://platform.claude.com/docs/zh-CN/models/overview
+- Langfuse：提示词 CI/CD 指南（阅读于2026年12月22日）
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI：收购 Promptfoo 的公告（2026年3月9日；阅读于2026年12月22日）
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- سير عمل برومبت للمطوّرين في 5 مراحل: الكتابة في Grok Build (‏Cursor سابقاً) أو VS Code، اختبار Promptfoo، إصدار Git، بوابة CI/CD، التراجع.
+- سير عمل برومبت المطوّرين: Grok Build (‏Cursor سابقاً) أو VS Code، حلقة اختبار محلية، إصدار Git، بوابة CI/CD مع GitHub Actions، مراقبة الإنتاج.
+- اكتب → اختبر → أصدِر → بوابة CI/CD → راقب. سير عمل البرومبت للمطوّرين في 5 مراحل مع Promptfoo وGit.
+- الهدف لحلقة الاختبار المحلي مع Promptfoo أقل من 30 ثانية (تقدير وليس رقماً مقيساً): اكتب، اختبر على 3 مدخلات، قارن بالخط الأساسي، أكّد.
+- يناسب Grok Build (‏Cursor سابقاً) العمل مع واجهات API السحابية إلى جانب كود التطبيق؛ ويناسب VS Code + Cline متطلبات المصدر المفتوح أو النماذج المحلية.
+- يتضمّن سير عمل هندسة البرومبت للمطوّرين 5 مراحل: الكتابة في Grok Build (‏Cursor سابقاً) أو VS Code، تشغيل حلقة اختبار محلي مع Promptfoo في أقل من 30 ثانية، إصدار البرومبتات كملفات .txt أو .ts في /prompts، التحكم في التغييرات عبر CI/CD بسير عمل GitHub Actions يُوقف البناء إذا انخفضت نسبة النجاح دون 8
+- استخدم Grok Build للعمل مع واجهات API السحابية بجوار كود تطبيقك. واستخدم VS Code + Cline للنماذج المحلية أو متطلبات المصدر المفتوح.
+- Grok Build (‏Cursor سابقاً) وVS Code مع إضافة Cline هما الإعدادان اللذان يغطيان معظم احتياجات هندسة البرومبت لدى المطوّرين: Grok Build لسير العمل مع واجهات API السحابية، وCline لمتطلبات المصدر المفتوح والنماذج المحلية.
+- اختر المحرر الذي تقضي فيه معظم وقتك أصلاً. إذا كنت تستدعي واجهات API السحابية (OpenAI وAnthropic وGoogle) فإن Grok Build يضيف أقل قدر من الاحتكاك. وإذا كنت بحاجة إلى تشغيل النماذج محلياً أو لديك متطلبات مصدر مفتوح فإن VS Code مع Cline هو الخيار المناسب.
+- **يغطي إعدادان معظم احتياجات هندسة البرومبت لدى المطوّرين: Grok Build (محرر كود بالذكاء الاصطناعي يحرّر ملفات البرومبت بجوار كود تطبيقك) وVS Code مع Cline (إضافة مفتوحة المصدر تدعم النماذج المحلية).** ويعتمد الاختيار على متطلبات وصولك إلى النماذج وسياسة فريقك.
+- Grok Build محرر كود بالذكاء الاصطناعي تُدرج وثائقه نماذج من عدة مزوّدين، ويستطيع وكيله قراءة ملفات البرومبت وتحريرها داخل المشروع نفسه الذي يضم كود تطبيقك. استخدم Grok Build إذا أردت تحرير البرومبت بأقل احتكاك بجوار الكود وكان فريقك يستخدم واجهات API السحابية.
+- لم يعد Continue.dev يُصان بنشاط وفق الإشعار في مستودعه الخاص (راجع [مراجعة Continue.dev](/ar/power-local-llm/continue-dev-review))، ولذلك لا يوصي به هذا الدليل للإعدادات الجديدة.
+- Grok Build لتسريع تكرار البرومبت
+- في Grok Build يجتمع ملف البرومبت وكود التطبيق وإعدادات الاختبار في نافذة واحدة، مما يقصّر حلقة الكتابة والاختبار لدى الفرق التي تستخدمه أصلاً للكود.
+- لتهيئة Promptfoo للحلقة المحلية: ثبّته بـ`npm install -g promptfoo`، أنشئ `promptfooconfig.yaml` في جذر المشروع مع 3 حالات اختبار ومقيّم LLM-as-judge. شغّل `promptfoo eval`. يحتاج Promptfoo إلى إصدار LTS حديث من Node.js (الحد الأدنى في صفحة التثبيت الخاصة به)؛ خصّص نحو 15 دقيقة لبرومبت قائم، وهذا تق
+- المقارنة بالخط الأساسي هي الخطوة الأساسية. فدونها تختبر الجودة المطلقة دون النسبية — فقد يجتاز البرومبت كل الاختبارات ومع ذلك يكون أسوأ من الإصدار السابق في جوانب دقيقة.
+- غيّر متغيراً واحداً في كل تشغيل وثبّت إصدار النموذج، حتى يكون لتغيّر الدرجة سبب محتمل واحد. يوصي دليل هندسة البرومبت من OpenAI بتثبيت تطبيقات الإنتاج على لقطات نماذج محددة وببناء مجموعات تقييم تقيس سلوك البرومبت. وتوضح نظرة Anthropic العامة على النماذج أيّ معرّفات نماذجها لقطات مثبّتة؛ تحقق هناك مما
+- دون المقارنة بالخط الأساسي، قد يواصل البرومبت "النجاح" في الاختبارات حتى لو تدهوّر أداؤه في الحالات الحافّة، إن كانت العتبة المطلقة منخفضةً بما يكفي. قارن بآخر إصدار تم نشره.
+- تنسيق رسائل الإيداع لتغييرات البرومبت: استخدم الإيداعات الاصطلاحية — `feat: add few-shot examples to customer-support prompt`, `fix: reduce hallucination in email-draft prompt`, `refactor: simplify chain-of-thought in summarizer prompt`. وبذلك تظهر تغييرات البرومبت في مخرجات `git log` المعتادة إلى ج
+- وسوم Git للإصدارات الإنتاجية: بعد كل نشر ناجح في الإنتاج، علّم الإيداع بالوسم `prompts/[task]/[version]` (مثلاً `prompts/customer-support/v3`). تُستخدم هذه الوسوم أهدافاً للتراجع حين تحتاج إلى التراجع عن تغيير برومبت في الإنتاج.
+- للتراجع شكلان شائعان. في Git، تراجع عن إيداع البرومبت أو أعد توجيه الوسم المنشور إلى الوسم السابق `prompts/[task]/[version]` ثم أعد النشر. وفي سجل برومبتات، يختار وسم الإصدار المنشور؛ ويصف دليل Langfuse وسوماً مثل `production` تشير إلى إصدار واحد غير قابل للتغيير، فيكون التراجع بنقل الوسم دون إعادة 
+- ضع الفحوصات الحتمية منخفضة الكلفة قبل الفحوصات التي يقيّمها نموذج. وفق وثائق Promptfoo، تعمل أنواع التأكيدات مثل `contains` و`is-json` و`regex` و`cost` و`latency` دون نموذج حَكَم، بينما يستخدم `llm-rubric` و`factuality` نموذجاً مقيِّماً، ويمكن نفي أي نوع بالبادئة `not-`. أضف حالة حافّة واحدة على الأ
+- تحقق مما تعنيه عتبتك بالنسبة إلى حجم مجموعة الاختبار. مع 3 حالات اختبار يعطي إخفاق واحد نسبة نجاح 66.7%، أي أقل من عتبة 85%، فتمنع حالة واحدة غير مستقرة الدمج؛ ومع 7 حالات يعطي إخفاق واحد 85.7% ويمر.
+- حوّل أعطال الإنتاج إلى حالات اختبار. يصف دليل Langfuse لـ CI/CD للبرومبتات أنه يمكن إضافة أي trace إلى مجموعة بيانات من الواجهة، فتصبح كل حادثة حالة اختبار دائمة؛ وتصلح الفكرة نفسها مع ملف عادي: انسخ المدخل الفاشل إلى ملف اختبار Promptfoo واحتفظ به في المجموعة.
+- يناسب Grok Build (‏Cursor سابقاً) المطوّرين الذين يريدون محرر كود بالذكاء الاصطناعي بجوار كود تطبيقهم ويستخدمون واجهات API السحابية. ويناسب VS Code مع إضافة Cline متطلبات المصدر المفتوح والنماذج المحلية لأنه يتصل بـ Ollama وLM Studio. أما Continue.dev فلم يعد يُصان بنشاط وفق مستودعه الخاص، لذا لا يُ
+- كيف تتراجع عن تغيير في برومبت؟
+- في Git، تراجع عن إيداع البرومبت أو أعد نشر الوسم السابق `prompts/[task]/[version]`. وفي سجل برومبتات مثل Langfuse، أعد وسم production إلى الإصدار السابق؛ ويصف دليل Langfuse ذلك بأنه تغيير دون إعادة نشر.
+- /ar/power-local-llm/cline-review
+- Cursor أصبح Grok Build (إعلان على grok.com، 30 نوفمبر 2026؛ قُرئ في 22 ديسمبر 2026)
+- https://grok.com/news/cursor-is-now-grok-build
+- وثائق Grok Build (قُرئ في 22 ديسمبر 2026)
+- https://docs.grok.com/build
+- Cline (GitHub؛ قُرئ في 22 ديسمبر 2026)
+- Continue (GitHub): إشعار المستودع (قُرئ في 22 ديسمبر 2026)
+- Promptfoo: سطر الأوامر ومتغيرات البيئة (قُرئ في 22 ديسمبر 2026)
+- Promptfoo: GitHub Action (قُرئ في 22 ديسمبر 2026)
+- Promptfoo: تكامل CI/CD (قُرئ في 22 ديسمبر 2026)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: أنواع التأكيدات (قُرئ في 22 ديسمبر 2026)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: تشغيل التقييمات في CI/CD (قُرئ في 22 ديسمبر 2026)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: دليل هندسة البرومبت (قُرئ في 22 ديسمبر 2026)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: نظرة عامة على النماذج (قُرئ في 22 ديسمبر 2026)
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- Langfuse: دليل CI/CD للبرومبتات (قُرئ في 22 ديسمبر 2026)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: إعلان الاستحواذ على Promptfoo (9 مارس 2026؛ قُرئ في 22 ديسمبر 2026)
+- https://openai.com/index/openai-to-acquire-promptfoo/
+- Grok Build(구 Cursor) 또는 VS Code에서 작성하고 Promptfoo로 테스트하며 Git으로 버전 관리하는 5단계 개발자 프롬프트 워크플로우. CI/CD 게이트와 롤백.
+- 개발자 프롬프트 워크플로우: Grok Build(구 Cursor) 또는 VS Code, 로컬 테스트 루프, Git 버전 관리, GitHub Actions CI/CD 게이트, 프로덕션 모니터링.
+- 작성 → 테스트 → 버전 관리 → CI/CD 게이트 → 모니터링. Promptfoo와 Git을 쓰는 5단계 개발자 프롬프트 워크플로우.
+- Promptfoo를 사용한 로컬 프롬프트 테스트 루프는 30초 미만을 목표로 합니다(실측값이 아닌 추정치): 작성, 3개 입력으로 테스트, 기준선과 비교, 커밋.
+- Grok Build(구 Cursor)는 애플리케이션 코드 옆에서 클라우드 API를 다루는 작업에, VS Code + Cline은 오픈소스나 로컬 모델 요건에 적합합니다.
+- 개발자 프롬프트 엔지니어링 워크플로우는 5단계로 구성됩니다: Grok Build(구 Cursor) 또는 VS Code에서 작성, 30초 미만으로 Promptfoo 로컬 테스트 루프 실행, /prompts에 .txt 또는 .ts 파일로 프롬프트 버전 관리, 85% 미만 통과율을 차단하는 GitHub Actions 워크플로우로 CI/CD에서 변경사항 게이팅, 그리고 10% 하락 시 알림을 통한 프로덕션 품질 모니터링. 여러 모델 간 테스트에는 PromptQuorum을 활용하십시오.
+- 애플리케이션 코드 옆에서 클라우드 API를 다룰 때는 Grok Build를 사용하십시오. 로컬 모델이나 오픈소스 요건에는 VS Code + Cline을 사용하십시오.
+- Grok Build(구 Cursor)와 Cline 확장을 설치한 VS Code는 개발자 프롬프트 엔지니어링 요구의 대부분을 충족하는 두 가지 구성입니다. 클라우드 API 워크플로우에는 Grok Build, 오픈소스와 로컬 모델 요건에는 Cline이 적합합니다.
+- 이미 가장 많은 시간을 보내는 에디터를 고르십시오. 클라우드 API(OpenAI, Anthropic, Google)를 호출한다면 Grok Build가 마찰이 가장 적습니다. 모델을 로컬에서 실행해야 하거나 오픈소스 요건이 있다면 Cline이 있는 VS Code가 알맞습니다.
+- **두 가지 구성이 개발자 프롬프트 엔지니어링 요구의 대부분을 충족합니다. Grok Build(애플리케이션 코드 옆에서 프롬프트 파일을 편집하는 AI 코드 에디터)와 Cline이 있는 VS Code(오픈소스 확장, 로컬 모델 지원)입니다.** 선택은 모델 접근 요건과 팀 정책에 따라 달라집니다.
+- Grok Build는 문서에 여러 공급업체의 모델이 나열된 AI 코드 에디터로, 에이전트가 애플리케이션 코드와 같은 프로젝트의 프롬프트 파일을 읽고 편집할 수 있습니다. 코드 옆에서 최소한의 마찰로 프롬프트를 편집하고 싶고 팀이 클라우드 API를 사용한다면 Grok Build를 선택하십시오.
+- Continue.dev는 자체 저장소의 공지에 따르면 더 이상 적극적으로 유지보수되지 않으므로([Continue.dev 리뷰](/ko/power-local-llm/continue-dev-review) 참조) 이 가이드는 새로운 구성에는 권장하지 않습니다.
+- 빠른 프롬프트 반복을 위한 Grok Build
+- Grok Build에서는 프롬프트 파일, 애플리케이션 코드, 테스트 설정이 한 창에 있어, 이미 코드 작업에 Grok Build를 쓰는 팀의 작성-테스트 루프가 짧아집니다.
+- 로컬 루프를 위한 Promptfoo 설정: `npm install -g promptfoo`로 설치하고, 3개의 테스트 케이스와 LLM-as-judge 평가자가 포함된 `promptfooconfig.yaml`을 프로젝트 루트에 생성합니다. `promptfoo eval`을 실행하여 테스트 스위트를 실행합니다. Promptfoo에는 최신 Node.js LTS 릴리스가 필요합니다(최소 버전은 설치 페이지 참조). 기존 프롬프트라면 약 15분을 예상하십시오. 실측값이 아니라 추정치입니다. OpenAI는 2026년 3월 9일 Promptfoo
+- 한 번의 실행에서는 변수 하나만 바꾸고 모델 버전을 고정하십시오. 그러면 점수 변화의 원인이 하나로 좁혀집니다. OpenAI의 프롬프트 엔지니어링 가이드는 프로덕션 애플리케이션을 특정 모델 스냅샷에 고정하고 프롬프트 동작을 측정하는 평가 스위트를 구축할 것을 권장합니다. Anthropic의 모델 개요는 어떤 모델 ID가 고정된 스냅샷인지 설명하므로, 사용하는 ID가 해당하는지 그곳에서 확인하십시오.
+- 기준선과 비교하지 않으면, 절대 임계값이 낮을 경우 엣지 케이스에서 품질이 저하된 프롬프트도 테스트를 "통과"할 수 있습니다. 마지막으로 배포된 버전과 비교하십시오.
+- 롤백에는 두 가지 흔한 형태가 있습니다. Git에서는 프롬프트 커밋을 되돌리거나(revert) 배포 태그를 이전 `prompts/[task]/[version]` 태그로 옮겨 다시 배포합니다. 프롬프트 레지스트리에서는 레이블이 배포할 버전을 선택합니다. Langfuse 가이드는 불변인 단 하나의 버전만 가리키는 `production` 같은 레이블을 설명하며, 롤백은 재배포 없이 레이블만 옮기면 됩니다. Git은 이력을 저장소에 남기고 레지스트리 레이블은 더 빠르게 전환할 수 있으므로, 이 차이를 따져 선택하십시오. 같은 레이블이나 태
+- 모델이 채점하는 검사보다 비용이 적은 결정적 검사를 먼저 두십시오. Promptfoo 문서에 따르면 `contains`, `is-json`, `regex`, `cost`, `latency` 같은 어서션 유형은 판정용 모델 없이 실행되고, `llm-rubric`과 `factuality`는 모델을 채점자로 사용합니다. 모든 유형은 접두사 `not-`으로 부정할 수 있습니다. 프롬프트의 지시를 덮어쓰려는 엣지 케이스(프롬프트 인젝션 입력)를 하나 이상 추가하고, 출력에 금지된 내용이 없는지 검증하십시오.
+- 임계값이 테스트 세트 크기에 어떤 의미인지 확인하십시오. 테스트 케이스가 3개이면 실패 1건에 통과율이 66.7%가 되어 85% 임계값 아래로 떨어지므로 불안정한 케이스 하나가 병합을 막습니다. 7개이면 실패 1건에도 85.7%로 통과합니다.
+- 프로덕션 장애를 테스트 케이스로 만드십시오. Langfuse의 프롬프트 CI/CD 가이드는 UI에서 어떤 트레이스든 데이터셋에 추가할 수 있어 모든 인시던트가 영구적인 테스트 케이스가 된다고 설명합니다. 일반 파일로도 같은 방식이 가능합니다. 실패한 입력을 Promptfoo 테스트 파일에 복사해 스위트에 남겨 두십시오. 한국 사례로, 우아한형제들 기술 블로그의 [글](https://techblog.woowahan.com/22839)(2025년 9월 29일)은 이름이나 전화번호 같은 민감한 정보가 걸러지지 않은 채 외부 공급업체로 전
+- Grok Build(구 Cursor)는 애플리케이션 코드 옆에 AI 코드 에디터를 두고 싶고 클라우드 API를 사용하는 개발자에게 적합합니다. Cline 확장이 있는 VS Code는 Ollama와 LM Studio에 연결되므로 오픈소스와 로컬 모델 요건에 적합합니다. Continue.dev는 자체 저장소에 따르면 더 이상 적극적으로 유지보수되지 않으므로 새로운 구성에는 권장하지 않습니다.
+- Git에서는 프롬프트 커밋을 되돌리거나 이전 `prompts/[task]/[version]` 태그를 다시 배포하십시오. Langfuse 같은 프롬프트 레지스트리에서는 production 레이블을 이전 버전으로 되돌립니다. Langfuse 가이드는 이를 재배포가 필요 없는 변경으로 설명합니다.
+- /ko/prompt-engineering/best-prompt-engineering-ides
+- /ko/prompt-engineering/prompt-version-control-workflows
+- /ko/prompt-engineering/prompt-review-workflow-for-teams
+- /ko/prompt-engineering/best-prompt-testing-evaluation-tools
+- /ko/prompt-engineering/prompt-engineering-setup-small-teams
+- /ko/power-local-llm/cline-review
+- Cursor가 Grok Build로 바뀜(grok.com 발표, 2026년 11월 30일; 읽은 날짜: 2026년 12월 22일)
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build 문서 (읽은 날짜: 2026년 12월 22일)
+- https://docs.grok.com/build
+- Cline (GitHub; 읽은 날짜: 2026년 12월 22일)
+- Continue (GitHub): 저장소 공지 (읽은 날짜: 2026년 12월 22일)
+- Promptfoo: 명령줄과 환경 변수 (읽은 날짜: 2026년 12월 22일)
+- Promptfoo: GitHub Action (읽은 날짜: 2026년 12월 22일)
+- Promptfoo: CI/CD 통합 (읽은 날짜: 2026년 12월 22일)
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- Promptfoo: 어서션 유형 (읽은 날짜: 2026년 12월 22일)
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- Braintrust: CI/CD에서 평가 실행 (읽은 날짜: 2026년 12월 22일)
+- https://docs.braintrust.dev/evaluate/run-in-ci
+- OpenAI: 프롬프트 엔지니어링 가이드 (읽은 날짜: 2026년 12월 22일)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic: 모델 개요 (읽은 날짜: 2026년 12월 22일)
+- https://platform.claude.com/docs/ko/models/overview
+- Langfuse: 프롬프트 CI/CD 가이드 (읽은 날짜: 2026년 12월 22일)
+- https://langfuse.com/resources/engineering/prompt-cicd
+- OpenAI: Promptfoo 인수 발표(2026년 3월 9일; 읽은 날짜: 2026년 12월 22일)
+- https://openai.com/index/openai-to-acquire-promptfoo/
