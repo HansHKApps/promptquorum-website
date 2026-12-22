@@ -8,16 +8,16 @@
 - Sources Disagree on the Start Date; the Chapter Gives July 1, 2026
 - The Utility Must Be Notified Before Installation
 - The Section Names No Certification Standard
-- The Section Is Silent on Leases, HOAs and Codes
+- The Section Does Not Mention Leases or HOAs, and the Documents Read Do Not Address Codes
 - Maryland\'s Residential Price Is Above the US Average
 - Permitted under conditions, according to the enacted text. Chapter 353 (HB 1532), approved May 12, 2026, adds Public Utilities § 7-321: one portable solar device of up to 1,200 W per electric meter, residential use only, certified by UL or an equivalent laboratory, with notice to the utility before 
 - Status: approved May 12, 2026; Section 22 of the Chapter gives July 1, 2026 for Section 4, which holds the plug-in rules
 - Device: one per meter, residential only, up to 1,200 W back to the building, certified by UL or an equivalent nationally recognized lab
-- Utility: no approval, fee or extra equipment may be required, but the customer must notify it before installing and give it a safety certification
+- Utility: may not require approval before installation or use, a fee for the device\'s ability to feed electricity back, or extra equipment beyond what is built into the device; the customer must notify it before installing and give it a certification of the device\'s safety features and maximum gene
 - Maryland\'s Chapter 353 (HB 1532, the Utility RELIEF Act) was approved by the Governor on May 12, 2026; its Section 22 sets July 1, 2026 for Section 4, which contains the plug-in rules.
 - Public Utilities § 7-321 allows one portable solar device per electric meter, residential use only, with output of no more than 1,200 W back to the building, certified by UL or an equivalent nationally recognized testing laboratory; it names no certification standard.
-- A utility may not require approval, a fee or extra equipment, but the customer must notify it before installation; the section says nothing about leases, landlords or HOAs.
-- Sources disagree on the start date and on what the 391 W figure means; PromptQuorum has not verified any kit\'s certificate. This page is not legal or electrical advice.
+- A utility may not require approval before installation or use, a fee for the device\'s ability to feed electricity back, or extra equipment beyond what is built into the device, but the customer must notify it before installation; the section says nothing about leases, landlords or HOAs.
+- Sources disagree on the start date and on what the 391 W figure means; PromptQuorum has not read any kit\'s certificate. This page is not legal or electrical advice.
 - Maryland\'s Chapter 353, approved on May 12, 2026, permits one plug-in solar device of up to 1,200 W per electric meter for residential use, with notice to the utility before installation.
 - In plain terms: the law is signed and its plug-in section applies from July 1, 2026; the device must be certified by UL or an equivalent lab, and your lease or HOA is a separate question.
 - what-section-7-321-requires
@@ -31,6 +31,7 @@
 - Up to 1,200 W back to the building
 - One device per meter, residential use only
 - UL or equivalent lab; no standard named
+- No approval; no feed-back fee
 - Customer notifies the utility before installing
 - Customer gives it to the utility
 - Section 7-306 does not apply to the device
@@ -44,10 +45,10 @@
 - BGE\'s PDF on balcony solar says no interconnection application is required, that the customer is required to contact BGE so the account is noted, that BGE takes no responsibility for a customer\'s decision to install, and that the devices are not eligible for net metering. Potomac Edison\'s form as
 - The Commission page also warns of shock and fire risks from overloaded circuits where breakers fail to trip, and of shock risk from the output cord and plug while the system is in sunlight. It adds that an electric meter that cannot track power fed back into the grid is a point to check with your el
 - The Section Names No Certification Standard
-- <strong>Section 7-321 requires certification by UL or an equivalent nationally recognized testing laboratory and does not name a standard such as UL 1741 or UL 3700.</strong> PromptQuorum found no source that lists which kits on sale meet this wording and has not verified any certificate. pv magazin
+- <strong>Section 7-321 requires certification by UL or an equivalent nationally recognized testing laboratory and does not name a standard such as UL 1741 or UL 3700.</strong> PromptQuorum found no source that lists which kits on sale meet this wording and has not read any certificate. pv magazine US
 - EcoFlow\'s US page for the STREAM Ultra (read on 22 December 2026) lists USD 1,499 (regular price USD 1,599), shows several bundles as sold out and states that plug-in solar installation of the product is currently permitted in Utah, Maryland, Connecticut and Colorado. Its footnotes also say that, b
 - <strong>Ready to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary 
-- The Section Is Silent on Leases, HOAs and Codes
+- The Section Does Not Mention Leases or HOAs, and the Documents Read Do Not Address Codes
 - <strong>Section 7-321 does not mention landlords, leases, tenants or homeowners\' associations.</strong> PromptQuorum read the section in the Chapter text on 22 December 2026 and did not research Maryland property or condominium law, so ask your landlord, HOA or an attorney before installing.
 - None of the documents PromptQuorum read for this page (the Chapter, the fiscal and policy note, the Commission page, the BGE and Potomac Edison documents) says whether state or local electrical, building or fire codes apply to these devices or who inspects them. BGE\'s document adds that in an emerg
 - <strong>Not legal advice.</strong> Whether a lease or HOA rule can restrict a balcony device depends on the document and on current law; get written permission before installing.
@@ -93,16 +94,16 @@
 - Die Quellen nennen unterschiedliche Starttermine; das Chapter nennt den 1. Juli 2026
 - Der Versorger muss vor der Installation informiert werden
 - Der Abschnitt nennt keinen Zertifizierungsstandard
-- Zu Mietverträgen, Eigentümergemeinschaften und Bauvorschriften schweigt der Abschnitt
+- Der Abschnitt nennt weder Mietverträge noch Eigentümergemeinschaften, und die gelesenen Dokumente äußern sich nicht zu Bauvorschriften
 - Marylands Haushaltsstrompreis liegt über dem US-Durchschnitt
 - Nach dem verabschiedeten Gesetzestext unter Bedingungen zulässig. Chapter 353 (HB 1532), am 12. Mai 2026 genehmigt, ergänzt Public Utilities § 7-321: ein tragbares Solargerät bis 1.200 W je Stromzähler, nur Wohnnutzung, zertifiziert von UL oder einem gleichwertigen Prüflabor, mit Mitteilung an den V
-- Stand: am 12. Mai 2026 genehmigt; Section 22 des Chapters nennt den 1. Juli 2026 für Section 4, die die Steckersolar-Regeln enthält
+- Status: am 12. Mai 2026 genehmigt; Section 22 des Chapters nennt den 1. Juli 2026 für Section 4, die die Steckersolar-Regeln enthält
 - Gerät: eines je Zähler, nur Wohnnutzung, bis 1.200 W zurück ins Gebäude, zertifiziert von UL oder einem gleichwertigen bundesweit anerkannten Prüflabor
-- Versorger: Genehmigung, Gebühr oder Zusatzgeräte dürfen nicht verlangt werden, aber der Kunde muss ihn vor der Installation informieren und eine Sicherheitsbescheinigung vorlegen
+- Versorger: darf weder eine Genehmigung vor Installation oder Nutzung noch eine Gebühr für die Rückspeisefähigkeit noch zusätzliche Geräte über das im Gerät Integrierte hinaus verlangen, aber der Kunde muss ihn vor der Installation informieren und eine Bescheinigung der Sicherheitsmerkmale und der ma
 - Marylands Chapter 353 (HB 1532, der Utility RELIEF Act) wurde am 12. Mai 2026 vom Gouverneur genehmigt; Section 22 nennt für Section 4, die die Steckersolar-Regeln enthält, den 1. Juli 2026.
 - Public Utilities § 7-321 erlaubt ein tragbares Solargerät je Stromzähler, nur Wohnnutzung, mit höchstens 1.200 W Leistung zurück ins Gebäude, zertifiziert von UL oder einem gleichwertigen bundesweit anerkannten Prüflabor; einen Zertifizierungsstandard nennt der Abschnitt nicht.
-- Ein Versorger darf keine Genehmigung, keine Gebühr und keine Zusatzgeräte verlangen, doch der Kunde muss ihn vor der Installation informieren; zu Mietverträgen, Vermietern und Eigentümergemeinschaften sagt der Abschnitt nichts.
-- Die Quellen widersprechen sich beim Starttermin und bei der Bedeutung der 391-W-Angabe; PromptQuorum hat kein Zertifikat eines Kits geprüft. Diese Seite ist keine Rechts- und keine Elektroberatung.
+- Ein Versorger darf weder eine Genehmigung vor Installation oder Nutzung noch eine Gebühr für die Rückspeisefähigkeit noch zusätzliche Geräte über das im Gerät Integrierte hinaus verlangen, doch der Kunde muss ihn vor der Installation informieren; zu Mietverträgen, Vermietern und Eigentümergemeinscha
+- Die Quellen widersprechen sich beim Starttermin und bei der Bedeutung der 391-W-Angabe; PromptQuorum hat kein Zertifikat eines Kits gelesen. Diese Seite ist keine Rechts- und keine Elektroberatung.
 - Marylands Chapter 353, am 12. Mai 2026 genehmigt, erlaubt ein Steckersolargerät bis 1.200 W je Stromzähler für Wohnnutzung, mit Mitteilung an den Versorger vor der Installation.
 - Einfach gesagt: Das Gesetz ist unterzeichnet und sein Steckersolar-Abschnitt gilt ab dem 1. Juli 2026; das Gerät muss von UL oder einem gleichwertigen Labor zertifiziert sein, und Ihr Mietvertrag oder Ihre Hausordnung ist eine eigene Frage.
 - what-section-7-321-requires
@@ -116,7 +117,7 @@
 - Bis 1.200 W zurück ins Gebäude
 - Ein Gerät je Zähler, nur Wohnnutzung
 - UL oder gleichwertiges Labor; kein Standard
-- Darf nicht verlangt werden
+- Keine Genehmigung/Rückspeisegebühr
 - Kunde informiert Versorger vor Installation
 - Kunde übergibt sie dem Versorger
 - Abschnitt 7-306 gilt nicht für das Gerät
@@ -132,10 +133,10 @@
 - Die Seite der Commission warnt außerdem vor Stromschlag- und Brandgefahr durch überlastete Stromkreise, wenn Sicherungen nicht auslösen, sowie vor Stromschlaggefahr durch Ausgangskabel und Stecker bei Sonneneinstrahlung. Sie ergänzt, dass ein Stromzähler, der zurückgespeiste Leistung nicht erfassen 
 - Der Abschnitt nennt keinen Zertifizierungsstandard
 - EcoFlow STREAM Ultra Preis bei Amazon ansehen
-- <strong>Abschnitt 7-321 verlangt eine Zertifizierung durch UL oder ein gleichwertiges national anerkanntes Prüflabor und nennt keinen Standard wie UL 1741 oder UL 3700.</strong> PromptQuorum hat keine Quelle gefunden, die auflistet, welche angebotenen Kits diesen Wortlaut erfüllen, und hat kein Zert
+- <strong>Abschnitt 7-321 verlangt eine Zertifizierung durch UL oder ein gleichwertiges bundesweit anerkanntes Prüflabor und nennt keinen Standard wie UL 1741 oder UL 3700.</strong> PromptQuorum hat keine Quelle gefunden, die auflistet, welche angebotenen Kits diesen Wortlaut erfüllen, und hat kein Ze
 - Die US-Seite von EcoFlow zum STREAM Ultra (gelesen am 22. Dezember 2026) führt 1.499 US-Dollar (regulärer Preis 1.599 US-Dollar) auf, zeigt mehrere Bundles als ausverkauft und nennt die Installation des Produkts als Steckersolar-Gerät derzeit in Utah, Maryland, Connecticut und Colorado zulässig. Ihr
 - <strong>Bereit, Hardware zu vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-bal
-- Zu Mietverträgen, Eigentümergemeinschaften und Bauvorschriften schweigt der Abschnitt
+- Der Abschnitt nennt weder Mietverträge noch Eigentümergemeinschaften, und die gelesenen Dokumente äußern sich nicht zu Bauvorschriften
 - <strong>Abschnitt 7-321 erwähnt weder Vermieter noch Mietverträge, Mieter oder Eigentümergemeinschaften (HOAs).</strong> PromptQuorum hat den Abschnitt am 22. Dezember 2026 im Text des Chapters gelesen und das Miet- und Eigentumsrecht von Maryland nicht recherchiert; fragen Sie daher vor der Install
 - Keines der Dokumente, die PromptQuorum für diese Seite gelesen hat (das Chapter, die Fiscal and Policy Note, die Seite der Commission, die Dokumente von BGE und Potomac Edison), sagt, ob bundesstaatliche oder lokale Elektro-, Bau- oder Brandschutzvorschriften für diese Geräte gelten oder wer sie prü
 - <strong>Keine Rechtsberatung.</strong> Ob ein Mietvertrag oder eine HOA-Regel ein Balkongerät einschränken kann, hängt vom Dokument und vom geltenden Recht ab; holen Sie vor der Installation eine schriftliche Erlaubnis ein.
@@ -149,7 +150,7 @@
 - Muss ich meinen Versorger in Maryland über ein Steckersolargerät informieren?
 - Abschnitt 7-321 besagt, dass der Kunde den Stromversorger vor der Installation informieren und ihm eine Bescheinigung der Sicherheitsmerkmale und der maximalen Leistung des Geräts übergeben muss. Die Public Service Commission nennt, wie jeder Versorger die Mitteilung entgegennimmt, und BGE bittet um
 - Ist in Maryland ein UL-3700-Zertifikat vorgeschrieben?
-- Abschnitt 7-321 verlangt eine Zertifizierung durch UL oder ein gleichwertiges national anerkanntes Prüflabor und nennt UL 3700 nicht. pv magazine USA berichtete, Hoymiles gebe an, die erste Zertifizierung nach UL 3700 auf Systemebene zu besitzen; prüfen Sie das Zertifikat jedes Kits, das Sie kaufen 
+- Abschnitt 7-321 verlangt eine Zertifizierung durch UL oder ein gleichwertiges bundesweit anerkanntes Prüflabor und nennt UL 3700 nicht. pv magazine USA berichtete, Hoymiles gebe an, die erste Zertifizierung nach UL 3700 auf Systemebene zu besitzen; prüfen Sie das Zertifikat jedes Kits, das Sie kaufe
 - Was bedeutet die 391-W-Angabe in Marylands Gesetz?
 - Abschnitt 7-321 nimmt ein Gerät mit 391 W oder weniger von Produktlistungsvorgaben von UL oder einem gleichwertigen Labor aus, soweit diese Änderungen an den Räumlichkeiten, der Verkabelung oder den Tafeln des Gebäudes erfordern würden. Eine durchgestrichene Fassung im Chapter nannte 391 W als Oberg
 - Kann mein Vermieter oder meine HOA in Maryland Balkonsolar verbieten?
@@ -173,96 +174,96 @@
 - [pv magazine USA: Hoymiles-Angabe zur UL-3700-Zertifizierung auf Systemebene, 17. Dezember 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — vom Unternehmen gemeldete Zertifizierung durch die CSA G
 - [U.S. EIA: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Haushaltspreise, vorläufige Daten für Oktober 2026, gelesen am 22. Dezember 2026
 - [EcoFlow US: STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — Preis, Verfügbarkeit und Herstelleraussagen zu zulässigen Bundesstaaten, gelesen am 22. Dezember 2026
-- Solaire de balcon au Maryland : légal ? | Prompt Bites
-- Le Chapter 353 du Maryland (HB 1532), approuvé le 12 mai 2026, permet un appareil solaire enfichable de 1 200 W par compteur, dès le 1er juillet 2026.
-- <strong>Le Chapter 353 du Maryland (HB 1532), signé le 12 mai 2026, ajoute la section 7-321 : un appareil solaire enfichable jusqu\'à 1 200 W par compteur, usage résidentiel, certifié UL ou équivalent, avec notification au fournisseur avant l\'installation, dès le 1er juillet 2026.</strong>
-- La section 7-321 permet un appareil jusqu\'à 1 200 W par compteur
+- Solaire de balcon au Maryland : légal ? | Prompt Bites
+- Chapter 353 du Maryland (HB 1532), du 12 mai 2026 : un appareil enfichable jusqu\'à 1 200 W par compteur ; section applicable dès le 1er juillet 2026.
+- <strong>Le Chapter 353 du Maryland (HB 1532), signé le 12 mai 2026, ajoute la section 7-321 : un appareil solaire enfichable jusqu\'à 1 200 W par compteur, usage résidentiel, certifié UL ou équivalent, avec notification au fournisseur avant l\'installation, dès le 1er juillet 2026.</strong>
+- La section 7-321 permet un appareil jusqu\'à 1 200 W par compteur
 - #what-section-7-321-requires
-- Les sources donnent des dates d\'entrée en vigueur différentes ; le Chapter indique le 1er juillet 2026
+- Les sources donnent des dates d\'entrée en vigueur différentes ; le Chapter indique le 1er juillet 2026
 - Le fournisseur doit être informé avant l\'installation
 - La section ne nomme aucune norme de certification
-- La section ne dit rien des baux, des copropriétés ni des codes du bâtiment
+- La section ne mentionne ni baux ni copropriétés, et les documents lus ne traitent pas des codes du bâtiment
 - Le prix résidentiel de l\'électricité au Maryland dépasse la moyenne américaine
-- Autorisé sous conditions d\'après le texte adopté. Le Chapter 353 (HB 1532), approuvé le 12 mai 2026, ajoute la section 7-321 du Public Utilities Article : un appareil solaire portable jusqu\'à 1 200 W par compteur, usage résidentiel, certifié par UL ou un laboratoire équivalent, avec notification a
-- Statut : approuvé le 12 mai 2026 ; la Section 22 du Chapter indique le 1er juillet 2026 pour la Section 4, qui contient les règles sur le solaire enfichable
-- Appareil : un par compteur, usage résidentiel, jusqu\'à 1 200 W vers le bâtiment, certifié par UL ou un laboratoire d\'essai équivalent reconnu au niveau national
-- Fournisseur : il ne peut exiger ni approbation, ni frais, ni équipement supplémentaire, mais le client doit l\'informer avant l\'installation et fournir une attestation de sécurité
-- Le Chapter 353 du Maryland (HB 1532, l\'Utility RELIEF Act) a été approuvé par le gouverneur le 12 mai 2026 ; la Section 22 indique le 1er juillet 2026 pour la Section 4, qui contient les règles sur le solaire enfichable.
-- La section 7-321 du Public Utilities Article permet un appareil solaire portable par compteur, usage résidentiel, avec au plus 1 200 W vers le bâtiment, certifié par UL ou un laboratoire d\'essai équivalent reconnu au niveau national ; elle ne nomme aucune norme de certification.
-- Un fournisseur ne peut exiger ni approbation, ni frais, ni équipement supplémentaire, mais le client doit l\'informer avant l\'installation ; la section ne dit rien des baux, des propriétaires bailleurs ni des copropriétés.
-- Les sources divergent sur la date de début et sur le sens de la mention de 391 W ; PromptQuorum n\'a lu le certificat d\'aucun kit. Cette page n\'est ni un avis juridique ni un avis d\'électricien.
-- Le Chapter 353 du Maryland, approuvé le 12 mai 2026, permet un appareil solaire enfichable jusqu\'à 1 200 W par compteur pour un usage résidentiel, avec notification au fournisseur avant l\'installation.
-- En clair : la loi est signée et sa section sur le solaire enfichable s\'applique dès le 1er juillet 2026 ; l\'appareil doit être certifié par UL ou un laboratoire équivalent, et votre bail ou le règlement de votre immeuble est une question distincte.
+- Autorisé sous conditions d\'après le texte adopté. Le Chapter 353 (HB 1532), approuvé le 12 mai 2026, ajoute la section 7-321 du Public Utilities Article : un appareil solaire portable jusqu\'à 1 200 W par compteur, usage résidentiel, certifié par UL ou un laboratoire équivalent, avec notification a
+- Statut : approuvé le 12 mai 2026 ; la Section 22 du Chapter indique le 1er juillet 2026 pour la Section 4, qui contient les règles sur le solaire enfichable
+- Appareil : un par compteur, usage résidentiel, jusqu\'à 1 200 W vers le bâtiment, certifié par UL ou un laboratoire d\'essai équivalent reconnu au niveau national
+- Fournisseur : il ne peut exiger ni approbation avant l\'installation ou l\'utilisation, ni frais pour la capacité de réinjection, ni équipement supplémentaire au-delà de ce qui est intégré à l\'appareil, mais le client doit l\'informer avant l\'installation et fournir une attestation des dispositifs
+- Le Chapter 353 du Maryland (HB 1532, l\'Utility RELIEF Act) a été approuvé par le gouverneur le 12 mai 2026 ; la Section 22 indique le 1er juillet 2026 pour la Section 4, qui contient les règles sur le solaire enfichable.
+- La section 7-321 du Public Utilities Article permet un appareil solaire portable par compteur, usage résidentiel, avec au plus 1 200 W vers le bâtiment, certifié par UL ou un laboratoire d\'essai équivalent reconnu au niveau national ; elle ne nomme aucune norme de certification.
+- Un fournisseur ne peut exiger ni approbation avant l\'installation ou l\'utilisation, ni frais pour la capacité de réinjection, ni équipement supplémentaire au-delà de ce qui est intégré à l\'appareil, mais le client doit l\'informer avant l\'installation ; la section ne dit rien des baux, des propr
+- Les sources divergent sur la date de début et sur le sens de la mention de 391 W ; PromptQuorum n\'a lu le certificat d\'aucun kit. Cette page n\'est ni un avis juridique ni un avis d\'électricien.
+- Le Chapter 353 du Maryland, approuvé le 12 mai 2026, permet un appareil solaire enfichable jusqu\'à 1 200 W par compteur pour un usage résidentiel, avec notification au fournisseur avant l\'installation.
+- En clair : la loi est signée et sa section sur le solaire enfichable s\'applique dès le 1er juillet 2026 ; l\'appareil doit être certifié par UL ou un laboratoire équivalent, et votre bail ou le règlement de votre immeuble est une question distincte.
 - what-section-7-321-requires
-- La section 7-321 permet un appareil jusqu\'à 1 200 W par compteur
+- La section 7-321 permet un appareil jusqu\'à 1 200 W par compteur
 - <strong>Le Chapter 353 des 2026 Laws of Maryland (House Bill 1532, l\'Utility RELIEF Act) ajoute la section 7-321 au Public Utilities Article, et le gouverneur l\'a approuvé le 12 mai 2026.</strong> PromptQuorum a lu le texte du Chapter sur le site de la Maryland General Assembly le 22 décembre 2026
 - Une personne peut acheter et installer au plus un appareil de ce type par compteur électrique, pour un usage résidentiel uniquement. L\'appareil n\'est pas soumis aux sections sur la facturation nette et les accords d\'interconnexion (7-306 et 7-306.1), ne compte pas pour le Renewable Energy Portfol
-- Le Chapter contient aussi une seconde version de la section 7-321 avec une limite de 391 watts, mais cette version est barrée ; la version non barrée indique 1 200 watts, comme la page de la Public Service Commission, la Fiscal and Policy Note et les documents de BGE et de Potomac Edison. À part, la
+- Le Chapter contient aussi une seconde version de la section 7-321 avec une limite de 391 watts, mais cette version est barrée ; la version non barrée indique 1 200 watts, comme la page de la Public Service Commission, la Fiscal and Policy Note et les documents de BGE et de Potomac Edison. À part, la
 - Approuvé par le gouverneur le 12 mai 2026
 - 1er juillet 2026 selon Section 22, Fiscal Note
 - Public Utilities Article § 7-321
-- Jusqu\'à 1 200 W vers le bâtiment
+- Jusqu\'à 1 200 W vers le bâtiment
 - Un appareil par compteur, usage résidentiel
-- UL ou laboratoire équivalent ; aucune norme
-- Ne peuvent pas être exigés
+- UL ou laboratoire équivalent ; aucune norme
+- Ni approbation ni frais de réinjection
 - Le client informe le fournisseur avant l\'installation
 - Le client la remet au fournisseur
 - La section 7-306 ne s\'applique pas à l\'appareil
 - Exemption de règles de référencement avec travaux
 - Non traités par le § 7-321
 - <strong>Ni avis juridique ni avis d\'électricien.</strong> Cette page résume des documents publics lus le 22 décembre 2026. Lisez le texte du Chapter et demandez à votre fournisseur, à un électricien ou à un avocat avant de vous y fier.
-- Les sources donnent des dates d\'entrée en vigueur différentes ; le Chapter indique le 1er juillet 2026
+- Les sources donnent des dates d\'entrée en vigueur différentes ; le Chapter indique le 1er juillet 2026
 - <strong>La Section 22 du Chapter 353 prévoit que les Sections 1, 2, 3, 4, 6, 8, 19 et 20 entrent en vigueur le 1er juillet 2026, et la Section 23 prévoit que le reste de la loi, mesure d\'urgence, entre en vigueur à la date de son adoption.</strong> Les règles sur le solaire enfichable figurent à la
-- D\'autres sources divergent. La page du projet de loi sur le site de la General Assembly indique comme date d\'entrée en vigueur l\'adoption (« Upon Enactment ») et classe le texte parmi les lois d\'urgence, ce qui correspond à la Section 23 pour le reste de la loi. Des pages de presse, de fabricant
+- D\'autres sources divergent. La page du projet de loi sur le site de la General Assembly indique comme date d\'entrée en vigueur l\'adoption (« Upon Enactment ») et classe le texte parmi les lois d\'urgence, ce qui correspond à la Section 23 pour le reste de la loi. Des pages de presse, de fabricant
 - Le fournisseur doit être informé avant l\'installation
-- <strong>La section 7-321 exige que le client informe le fournisseur d\'électricité avant l\'installation et lui remette une attestation des dispositifs de sécurité et de la puissance maximale de l\'appareil ; elle ne dit pas comment.</strong> La page Balcony Solar de la Public Service Commission (lu
+- <strong>La section 7-321 exige que le client informe le fournisseur d\'électricité avant l\'installation et lui remette une attestation des dispositifs de sécurité et de la puissance maximale de l\'appareil ; elle ne dit pas comment.</strong> La page Balcony Solar de la Public Service Commission (lu
 - Le PDF de BGE sur le solaire de balcon indique qu\'aucune demande d\'interconnexion n\'est nécessaire, que le client doit contacter BGE pour que le compte soit annoté, que BGE n\'assume aucune responsabilité quant à la décision d\'un client d\'installer l\'appareil et que ces appareils ne sont pas a
 - La page de la Commission avertit aussi d\'un risque de choc électrique et d\'incendie lorsque des circuits surchargés ne déclenchent pas leurs disjoncteurs, ainsi que d\'un risque de choc au niveau du cordon et de la fiche de sortie en plein soleil. Elle ajoute qu\'un compteur incapable de suivre l\
 - La section ne nomme aucune norme de certification
 - Voir le prix de l\'EcoFlow STREAM Ultra sur Amazon
 - <strong>La section 7-321 exige une certification par UL ou un laboratoire d\'essai équivalent reconnu au niveau national, et ne nomme aucune norme comme UL 1741 ou UL 3700.</strong> PromptQuorum n\'a trouvé aucune source indiquant quels kits en vente répondent à ce libellé et n\'a lu aucun certifica
-- La page américaine d\'EcoFlow pour le STREAM Ultra (lue le 22 décembre 2026) indique 1 499 dollars (prix habituel 1 599 dollars), affiche plusieurs lots comme épuisés et indique que l\'installation du produit en solaire enfichable est actuellement autorisée dans l\'Utah, le Maryland, le Connecticut 
-- <strong>Prêt à comparer le matériel ?</strong> Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recommandations actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-
-- La section ne dit rien des baux, des copropriétés ni des codes du bâtiment
-- <strong>La section 7-321 ne mentionne ni propriétaires bailleurs, ni baux, ni locataires, ni associations de copropriétaires (HOA).</strong> PromptQuorum a lu la section dans le texte du Chapter le 22 décembre 2026 et n\'a pas recherché le droit du bail ni de la propriété du Maryland ; interrogez do
+- La page américaine d\'EcoFlow pour le STREAM Ultra (lue le 22 décembre 2026) indique 1 499 dollars (prix habituel 1 599 dollars), affiche plusieurs lots comme épuisés et indique que l\'installation du produit en solaire enfichable est actuellement autorisée dans l\'Utah, le Maryland, le Connecticut 
+- <strong>Prêt à comparer le matériel ?</strong> Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recommandations actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-
+- La section ne mentionne ni baux ni copropriétés, et les documents lus ne traitent pas des codes du bâtiment
+- <strong>La section 7-321 ne mentionne ni propriétaires bailleurs, ni baux, ni locataires, ni associations de copropriétaires (HOA).</strong> PromptQuorum a lu la section dans le texte du Chapter le 22 décembre 2026 et n\'a pas recherché le droit du bail ni de la propriété du Maryland ; interrogez do
 - Aucun des documents que PromptQuorum a lus pour cette page (le Chapter, la Fiscal and Policy Note, la page de la Commission, les documents de BGE et de Potomac Edison) ne dit si des codes d\'électricité, de construction ou de sécurité incendie de l\'État ou des collectivités s\'appliquent à ces appa
-- <strong>Pas un avis juridique.</strong> La possibilité qu\'un bail ou une règle de HOA limite un appareil de balcon dépend du document et du droit applicable ; obtenez une autorisation écrite avant d\'installer.
+- <strong>Pas un avis juridique.</strong> La possibilité qu\'un bail ou une règle de HOA limite un appareil de balcon dépend du document et du droit applicable ; obtenez une autorisation écrite avant d\'installer.
 - Le prix résidentiel de l\'électricité au Maryland dépasse la moyenne américaine
 - <strong>L\'U.S. Energy Information Administration indique pour le Maryland un prix résidentiel moyen de l\'électricité de 22,20 cents par kWh en octobre 2026 (données préliminaires, Electric Power Monthly Table 5.6.A, publiée le 22 décembre 2026), contre 18,64 pour l\'ensemble des États-Unis et 12,7
-- Chaque kilowattheure de l\'appareil que vous consommez chez vous remplace un kilowattheure que vous achèteriez autrement ; 100 kWh consommés chez vous valent environ 22,20 dollars à ce prix moyen (100 x 0,222 dollar). La moyenne regroupe énergie et frais de réseau, et votre tarif et votre compteur d
+- Chaque kilowattheure de l\'appareil que vous consommez chez vous remplace un kilowattheure que vous achèteriez autrement ; 100 kWh consommés chez vous valent environ 22,20 dollars à ce prix moyen (100 x 0,222 dollar). La moyenne regroupe énergie et frais de réseau, et votre tarif et votre compteur d
 - Réponses rapides sur le solaire de balcon au Maryland
-- Le solaire de balcon est-il légal dans le Maryland aujourd\'hui ?
-- D\'après le Chapter 353 (HB 1532), la section 7-321 permet un appareil solaire portable jusqu\'à 1 200 W par compteur pour un usage résidentiel, certifié par UL ou un laboratoire équivalent, avec notification au fournisseur avant l\'installation ; la Section 22 du Chapter indique le 1er juillet 2026
-- Quand la loi du Maryland sur le solaire enfichable est-elle entrée en vigueur ?
+- Le solaire de balcon est-il légal dans le Maryland aujourd\'hui ?
+- D\'après le Chapter 353 (HB 1532), la section 7-321 permet un appareil solaire portable jusqu\'à 1 200 W par compteur pour un usage résidentiel, certifié par UL ou un laboratoire équivalent, avec notification au fournisseur avant l\'installation ; la Section 22 du Chapter indique le 1er juillet 2026
+- Quand la loi du Maryland sur le solaire enfichable est-elle entrée en vigueur ?
 - La Section 22 du Chapter 353 et la Fiscal and Policy Note indiquent le 1er juillet 2026 pour la section sur le solaire enfichable. La page du projet de loi indique l\'adoption comme date d\'entrée en vigueur de la loi dans son ensemble, et certains sites de suivi indiquent le 1er octobre 2026.
-- Dois-je informer mon fournisseur d\'un appareil solaire enfichable au Maryland ?
+- Dois-je informer mon fournisseur d\'un appareil solaire enfichable au Maryland ?
 - La section 7-321 prévoit que le client doit informer le fournisseur d\'électricité avant l\'installation et lui remettre une attestation des dispositifs de sécurité et de la puissance maximale de l\'appareil. La Public Service Commission indique comment chaque fournisseur reçoit la notification, et 
-- Le Maryland impose-t-il une certification UL 3700 ?
-- La section 7-321 exige une certification par UL ou un laboratoire d\'essai équivalent reconnu au niveau national et ne nomme pas UL 3700. pv magazine USA a rapporté que Hoymiles affirme détenir la première certification UL 3700 au niveau du système ; vérifiez le certificat de chaque kit que vous env
-- Que signifie la mention de 391 W dans la loi du Maryland ?
+- Le Maryland impose-t-il une certification UL 3700 ?
+- La section 7-321 exige une certification par UL ou un laboratoire d\'essai équivalent reconnu au niveau national et ne nomme pas UL 3700. pv magazine USA a rapporté que Hoymiles affirme détenir la première certification UL 3700 au niveau du système ; vérifiez le certificat de chaque kit que vous env
+- Que signifie la mention de 391 W dans la loi du Maryland ?
 - La section 7-321 exempte un appareil de 391 W ou moins des dispositions de référencement de produit d\'UL ou d\'un laboratoire équivalent, dans la mesure où elles imposeraient des modifications des locaux, du câblage ou des tableaux du bâtiment. Une version barrée dans le Chapter faisait de 391 W un
-- Mon bailleur ou ma HOA peut-il interdire le solaire de balcon au Maryland ?
-- La section 7-321 ne mentionne ni bailleurs, ni baux, ni HOA, et PromptQuorum n\'a pas recherché le reste du droit du Maryland ; vérifiez donc votre bail ou les documents de votre HOA. Pour un État qui encadre les HOA, voir la <a href="/fr/prompt-bites/is-balcony-solar-legal-colorado" class="text-pri
-- Suis-je payé pour l\'excédent d\'électricité au Maryland ?
+- Mon bailleur ou ma HOA peut-il interdire le solaire de balcon au Maryland ?
+- La section 7-321 ne mentionne ni bailleurs, ni baux, ni HOA, et PromptQuorum n\'a pas recherché le reste du droit du Maryland ; vérifiez donc votre bail ou les documents de votre HOA. Pour un État qui encadre les HOA, voir la <a href="/fr/prompt-bites/is-balcony-solar-legal-colorado" class="text-pri
+- Suis-je payé pour l\'excédent d\'électricité au Maryland ?
 - La section 7-321 ne prévoit aucune rémunération de l\'énergie réinjectée et précise que l\'appareil n\'est pas soumis à la section sur la facturation nette (7-306). BGE indique que le solaire enfichable n\'est pas admissible à la facturation nette.
-- Mon fournisseur peut-il facturer des frais ou refuser un appareil solaire enfichable au Maryland ?
+- Mon fournisseur peut-il facturer des frais ou refuser un appareil solaire enfichable au Maryland ?
 - Selon la section 7-321, un fournisseur d\'électricité ne peut exiger ni approbation avant l\'installation ou l\'utilisation, ni frais pour la capacité de réinjection, ni équipement supplémentaire au-delà de ce qui est intégré à l\'appareil. Si l\'appareil nécessite un sectionneur automatique verroui
 - [Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states) -- aperçu État par État
-- [Le solaire de balcon est-il légal dans l\'Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah) -- comparaison avec la HB 340 de l\'Utah
-- [Le solaire de balcon est-il légal dans le Connecticut ?](/fr/prompt-bites/is-balcony-solar-legal-connecticut) -- comparaison avec la PA 26-127 du Connecticut
+- [Le solaire de balcon est-il légal dans l\'Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah) -- comparaison avec la HB 340 de l\'Utah
+- [Le solaire de balcon est-il légal dans le Connecticut ?](/fr/prompt-bites/is-balcony-solar-legal-connecticut) -- comparaison avec la PA 26-127 du Connecticut
 - [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026) -- recommandations de batteries domestiques
 - [EcoFlow, Anker et Zendure comparés](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparaison des écosystèmes
-- [Maryland General Assembly : page du HB 1532](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS) — statut, Chapter 353, champ d\'entrée en vigueur, lu le 22 décembre 2026
+- [Maryland General Assembly : page du HB 1532](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS) — statut, Chapter 353, champ d\'entrée en vigueur, lu le 22 décembre 2026
 - [Chapter 353 de 2026 (PDF)](https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf) — section 7-321, Sections 22 et 23, approbation du gouverneur le 12 mai 2026, lu le 22 décembre 2026
-- [Department of Legislative Services : Fiscal and Policy Note (PDF)](https://mgaleg.maryland.gov/2026RS/fnotes/bil_0002/hb1532.pdf) — dispositions sur les appareils solaires portables, date d\'entrée en vigueur, lu le 22 décembre 2026
-- [Maryland Public Service Commission : Balcony Solar](https://psc.maryland.gov/regulated-utilities/electricity/renewable-energy/balcony-solar/) — voies de notification par fournisseur, avertissements, lu le 22 décembre 2026
-- [BGE : Balcony or Plug-In Solar (PDF)](https://www.bge.com/cdn/assets/v3/assets/blt71bfe6e8a1c2d265/blt739c2e064c472788/6ab141c9a6ea1d980333b4bd/Balcony_or_Plug-In_Solar_Material_for_BGE_Website_Rev_2.pdf?branch=prod_alias) — obligations du client et du fournisseur, lu le 22 décembre 2026
-- [Potomac Edison : informations d\'interconnexion pour le Maryland](https://www.firstenergycorp.com/feconnect/maryland.html) — avis du 1er juillet 2026, remarque sur le compteur, lu le 22 décembre 2026
-- [Potomac Edison : formulaire de notification (PDF)](https://www.firstenergycorp.com/content/dam/feconnect/files/retail/md/Maryland-Portable-Solar-Form.pdf) — champs et démarche demandée, lu le 22 décembre 2026
-- [Bright Saver : Maryland](https://brightsaver.org/is-plug-in-solar-legal-/maryland) — exemple de page avec deux dates de début, lu le 22 décembre 2026
-- [pv magazine USA : affirmation de Hoymiles sur la certification UL 3700 au niveau du système, 17 décembre 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certification du CSA Group annoncée par l
-- [U.S. EIA : Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiels, données préliminaires d\'octobre 2026, lu le 22 décembre 2026
-- [EcoFlow US : STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — prix, disponibilité et affirmations du fabricant sur les États autorisés, lu le 22 décembre 2026
+- [Department of Legislative Services : Fiscal and Policy Note (PDF)](https://mgaleg.maryland.gov/2026RS/fnotes/bil_0002/hb1532.pdf) — dispositions sur les appareils solaires portables, date d\'entrée en vigueur, lu le 22 décembre 2026
+- [Maryland Public Service Commission : Balcony Solar](https://psc.maryland.gov/regulated-utilities/electricity/renewable-energy/balcony-solar/) — voies de notification par fournisseur, avertissements, lu le 22 décembre 2026
+- [BGE : Balcony or Plug-In Solar (PDF)](https://www.bge.com/cdn/assets/v3/assets/blt71bfe6e8a1c2d265/blt739c2e064c472788/6ab141c9a6ea1d980333b4bd/Balcony_or_Plug-In_Solar_Material_for_BGE_Website_Rev_2.pdf?branch=prod_alias) — obligations du client et du fournisseur, lu le 22 décembre 2026
+- [Potomac Edison : informations d\'interconnexion pour le Maryland](https://www.firstenergycorp.com/feconnect/maryland.html) — avis du 1er juillet 2026, remarque sur le compteur, lu le 22 décembre 2026
+- [Potomac Edison : formulaire de notification (PDF)](https://www.firstenergycorp.com/content/dam/feconnect/files/retail/md/Maryland-Portable-Solar-Form.pdf) — champs et démarche demandée, lu le 22 décembre 2026
+- [Bright Saver : Maryland](https://brightsaver.org/is-plug-in-solar-legal-/maryland) — exemple de page avec deux dates de début, lu le 22 décembre 2026
+- [pv magazine USA : affirmation de Hoymiles sur la certification UL 3700 au niveau du système, 17 décembre 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certification du CSA Group annoncée par l
+- [U.S. EIA : Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiels, données préliminaires d\'octobre 2026, lu le 22 décembre 2026
+- [EcoFlow US : STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — prix, disponibilité et affirmations du fabricant sur les États autorisés, lu le 22 décembre 2026
 - メリーランド州のバルコニーソーラーは合法？条件と注意点
 - メリーランド州のChapter 353（HB 1532）は2026年5月12日に承認され、1メーターにつき1,200Wまでのプラグイン式ソーラー1台を認めています。同条は2026年7月1日から適用です。
 - メリーランド州でバルコニーソーラーが合法かどうかを確認している米国の賃借人および住宅所有者
@@ -270,16 +271,16 @@
 - 第7-321条は1メーターにつき1,200Wまでの機器1台を認めています
 - #what-section-7-321-requires
 - 施行日は資料によって異なり、Chapterは2026年7月1日としています
-- 賃貸契約、HOA、建築規則について第7-321条は定めていません
+- 第7-321条は賃貸契約とHOAに触れておらず、読み取った資料は建築規則にも触れていません
 - メリーランド州の家庭用電気料金は米国平均を上回っています
 - 成立した条文によると、条件付きで認められています。2026年5月12日に承認されたChapter 353（HB 1532）は公益事業法第7-321条を追加し、1メーターにつき1,200Wまでの可搬式ソーラー機器1台を、住宅用に限り、ULまたは同等の試験機関の認証を受け、設置前に電力会社へ通知することを条件に認めています。Chapterは第4条について2026年7月1日と記しています。法的助言ではありません。
 - 状況：2026年5月12日に承認。プラグイン式ソーラーの規定を含む第4条について、Chapterの第22条は2026年7月1日と記しています
 - 機器：1メーターにつき1台、住宅用のみ、建物への逆送電は最大1,200W、ULまたは同等の全国的に認められた試験機関の認証
-- 電力会社：承認、手数料、追加機器は要求できませんが、顧客は設置前に電力会社へ通知し、安全性の証明書を提出する必要があります
+- 電力会社：設置や使用の前の承認、逆送電能力に対する手数料、機器に組み込まれたもの以外の追加機器を要求できませんが、顧客は設置前に電力会社へ通知し、機器の安全機能と最大発電容量の証明書を提出する必要があります
 - メリーランド州のChapter 353（HB 1532、Utility RELIEF Act）は2026年5月12日に知事が承認しました。プラグイン式ソーラーの規定を含む第4条について、第22条は2026年7月1日と記しています。
 - 公益事業法第7-321条は、1メーターにつき可搬式ソーラー機器1台を、住宅用に限り、建物への出力が最大1,200Wで、ULまたは同等の全国的に認められた試験機関の認証を受けたものについて認めています。認証規格の名称は挙げていません。
-- 電力会社は承認、手数料、追加機器を要求できませんが、顧客は設置前に電力会社へ通知する必要があります。賃貸契約、家主、HOAについて、この条文は何も述べていません。
-- 施行日と391Wの記載の意味については資料の説明が分かれており、PromptQuorumはどのキットの認証書も確認していません。このページは法的助言でも電気工事の助言でもありません。
+- 電力会社は設置や使用の前の承認、逆送電能力に対する手数料、機器に組み込まれたもの以外の追加機器を要求できませんが、顧客は設置前に電力会社へ通知する必要があります。賃貸契約、家主、HOAについて、この条文は何も述べていません。
+- 施行日と391Wの記載の意味については資料の説明が分かれており、PromptQuorumはどのキットの認証書も読み取っていません。このページは法的助言でも電気工事の助言でもありません。
 - 2026年5月12日に承認されたメリーランド州のChapter 353は、住宅用に限り、1メーターにつき1,200Wまでのプラグイン式ソーラー機器1台を、設置前の電力会社への通知を条件に認めています。
 - わかりやすく言うと、法律は署名済みで、プラグイン式ソーラーの条文は2026年7月1日から適用されます。機器はULまたは同等の試験機関の認証が必要で、賃貸契約やHOA規約は別の問題です。
 - what-section-7-321-requires
@@ -296,10 +297,10 @@
 - BGEのバルコニーソーラーに関するPDFは、系統連系の申請は不要であること、顧客がアカウントに記録するためBGEへ連絡する必要があること、顧客の設置判断についてBGEは責任を負わないこと、この種の機器はネットメータリングの対象外であることを述べています。Potomac Edisonのフォームは、顧客名、アカウント番号、メール、AC・DC容量、機器の認証の有無を尋ね、メールで返送する形式です。PromptQuorumはPepcoとDelmarvaのページを読み取れませんでした。内容が読み込まれなかったため、両社の要件はここでは未確認です。
 - 委員会のページは、ブレーカーが作動しない過負荷の回路による感電・火災の危険と、日光下での出力コードやプラグによる感電の危険についても警告しています。また、逆送電された電力を計測できないメーターについては、電力会社に確認すべき点だと付け加えています。Potomac Edisonは、同社の標準メーターには電力網へ戻した電力量を記録する別のレジスタがないと述べています。
 - AmazonでEcoFlow STREAM Ultraの価格を見る
-- <strong>第7-321条はULまたは同等の全国的に認められた試験機関による認証を求めており、UL 1741やUL 3700のような規格名は挙げていません。</strong>PromptQuorumは、どの販売中のキットがこの文言を満たすかを示す資料を見つけられず、認証書も確認していません。pv magazine USAは2026年12月17日に、Hoymilesが自社のプラグイン式キットについて、一緒に使う定義済みの部品群に対してCSA Groupが発行した、システムレベルで初のUL 3700認証を取得したと述べていると報じました。これは同社の主張であり、PromptQuorumは認証書
-- EcoFlowの米国向けSTREAM Ultraのページ（2026年12月22日に読み取ったもの）は、1,499米ドル（通常価格1,599米ドル）を掲載し、複数のセットを売り切れと表示し、この製品のプラグイン式ソーラーとしての設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると記しています。同ページの脚注は、ユタ州のH.B. 340により、この製品の販売とプラグアンドプレイ設置はユタ州内に限られること、購入者が適用される法令を順守する責任を単独で負うことも述べています。これらはメーカーの主張であり、掲載があることは、製品が第7-321条を満たすことを意味しません。価格
+- <strong>第7-321条はULまたは同等の全国的に認められた試験機関による認証を求めており、UL 1741やUL 3700のような規格名は挙げていません。</strong>PromptQuorumは、どの販売中のキットがこの文言を満たすかを示す資料を見つけられず、認証書も読み取っていません。pv magazine USAは2026年12月17日に、Hoymilesが自社のプラグイン式キットについて、一緒に使う定義済みの部品群に対してCSA Groupが発行した、システムレベルで初のUL 3700認証を取得したと述べていると報じました。これは同社の主張であり、PromptQuorumは認証
+- EcoFlowの米国向けSTREAM Ultraのページ（2026年12月22日に読み取ったもの）は、1,499米ドル（通常価格1,599米ドル）を掲載し、複数のセットを売り切れと表示し、この製品のプラグイン式ソーラーとしての設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると記しています。同ページの脚注は、ユタ州のH.B. 340により、この製品の販売とプラグアンドプレイ設置はユタ州内に限られること、購入者が適用される法令を順守する責任を単独で負うことも述べています。これらはメーカーの主張であり、ページ上の2つの記述は互いに一致していません。掲載があることは、製品が
 - <strong>ハードウェアを比較しますか？</strong><a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用ホームバッテリーの最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker、Zendureの比
-- 賃貸契約、HOA、建築規則について第7-321条は定めていません
+- 第7-321条は賃貸契約とHOAに触れておらず、読み取った資料は建築規則にも触れていません
 - <strong>第7-321条は、家主、賃貸契約、賃借人、住宅所有者協会（HOA）のいずれにも触れていません。</strong>PromptQuorumは2026年12月22日にChapterの条文で第7-321条を読み取りましたが、メリーランド州の賃貸法や不動産法は調べていません。設置前に、家主、HOA、または弁護士に確認してください。
 - PromptQuorumがこのページのために読み取った資料（Chapter、Fiscal and Policy Note、委員会のページ、BGEおよびPotomac Edisonの資料）のいずれも、州や地域の電気、建築、消防の規則がこれらの機器に適用されるか、誰が検査するかを述べていません。BGEの資料は、バルコニーソーラー設備で緊急事態が起きた場合は9-1-1に電話するよう付け加えています。地域の建築・消防の担当部署と電気工事士に確認してください。
 - <strong>法的助言ではありません。</strong>賃貸契約やHOAの規則がバルコニー用機器を制限できるかどうかは、その文書と適用される法律によります。設置前に書面での許可を得てください。
@@ -344,13 +345,14 @@
 - 第7-321条允许每个电表安装一台最高1,200W的设备
 - #what-section-7-321-requires
 - 各来源给出的生效日期不同，Chapter写明2026年7月1日
+- 第7-321条没有提到租约和HOA，所读文件也未涉及建筑规范
 - 根据已通过的法案文本，在一定条件下获准。2026年5月12日获批的Chapter 353（HB 1532）新增《公用事业法》第7-321条：每个电表一台、最高1,200W的便携式太阳能设备，仅限住宅使用，须经UL或同等的检测实验室认证，并在安装前通知电力公司。Chapter写明其第4条自2026年7月1日起适用。不构成法律意见。
 - 状态：2026年5月12日获批；Chapter的第22条写明，包含插电式太阳能规定的第4条自2026年7月1日起适用
 - 设备：每个电表一台，仅限住宅使用，向建筑回送电力最高1,200W，须经UL或同等的全国认可检测实验室认证
-- 电力公司：不得要求批准、收费或额外设备，但客户须在安装前通知电力公司，并提供安全证明
+- 电力公司：不得要求在安装或使用前获得批准，不得就回送电能力收费，也不得要求设备已集成部分之外的额外设备，但客户须在安装前通知电力公司，并提供设备安全功能和最大发电容量的证明
 - 马里兰州Chapter 353（HB 1532，Utility RELIEF Act）已于2026年5月12日获州长批准；Chapter的第22条写明，包含插电式太阳能规定的第4条自2026年7月1日起适用。
 - 《公用事业法》第7-321条允许每个电表一台便携式太阳能设备，仅限住宅使用，向建筑回送电力最高1,200W，并须经UL或同等的全国认可检测实验室认证；该条没有指明任何认证标准。
-- 电力公司不得要求批准、收费或额外设备，但客户须在安装前通知电力公司；该条没有涉及租约、房东或HOA。
+- 电力公司不得要求在安装或使用前获得批准，不得就回送电能力收费，也不得要求设备已集成部分之外的额外设备，但客户须在安装前通知电力公司；该条没有涉及租约、房东或HOA。
 - 各来源对生效日期以及391W这一数字的含义说法不一；PromptQuorum没有阅读任何套件的认证证书。本页不构成法律意见或电气工程意见。
 - 2026年5月12日获批的马里兰州Chapter 353允许每个电表安装一台最高1,200W的插电式太阳能设备，仅限住宅使用，并须在安装前通知电力公司。
 - 简单来说：该法律已经签署，其中的插电式太阳能条款自2026年7月1日起适用；设备须经UL或同等的检测实验室认证，而你的租约或HOA规则是另一个问题。
@@ -369,8 +371,9 @@
 - 委员会的页面还警告：断路器不跳闸的过载线路会带来触电和火灾风险，阳光下的输出线缆和插头也有触电风险。页面补充说，无法记录回送电量的电表是需要向电力公司确认的事项。Potomac Edison称，其标准电表没有单独记录回送电网电量的寄存器。
 - 在Amazon查看EcoFlow STREAM Ultra价格
 - <strong>第7-321条要求经UL或同等的全国认可检测实验室认证，但没有指明UL 1741或UL 3700之类的标准。</strong>PromptQuorum没有找到列出哪些在售套件符合这一措辞的来源，也没有阅读任何证书。pv magazine USA于2026年12月17日报道称，Hoymiles表示其插电式套件取得了首个系统级UL 3700认证，由CSA Group针对一组必须配合使用的指定部件签发；这是该公司的说法，PromptQuorum没有看到证书。
-- EcoFlow美国产品页面（2026年12月22日阅读）将STREAM Ultra标价为1,499美元（原价1,599美元），多个套装显示为售罄，并称该产品的插电式安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准。同一页面还在脚注中说明，由于犹他州H.B. 340的限制，该产品仅可在犹他州销售和即插即用安装，买家须自行负责遵守适用的法律法规。这些是厂商的说法；列出该产品并不意味着它符合第7-321条。
+- EcoFlow美国产品页面（2026年12月22日阅读）将STREAM Ultra标价为1,499美元（原价1,599美元），多个套装显示为售罄，并称该产品的插电式安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准。同一页面还在脚注中说明，由于犹他州H.B. 340的限制，该产品仅可在犹他州销售和即插即用安装，买家须自行负责遵守适用的法律法规。这些是厂商的说法，页面上的两处说法互相不一致；列出该产品并不意味着它符合第7-321条。
 - <strong>想比较硬件？</strong>可参考<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家庭电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow对比Anker对比Zendure生态系统比较</a>。这只是产品链接，
+- 第7-321条没有提到租约和HOA，所读文件也未涉及建筑规范
 - <strong>第7-321条没有提到房东、租约、租户或房主协会（HOA）。</strong>PromptQuorum于2026年12月22日在Chapter文本中阅读了该条，没有研究马里兰州的租赁法和不动产法；因此，请在安装前询问你的房东、HOA或律师。
 - PromptQuorum为本页阅读的文件（Chapter、Fiscal and Policy Note、委员会页面、BGE和Potomac Edison的资料）都没有说明州或地方的电气、建筑或消防规范是否适用于这些设备，也没有说明由谁来检查。BGE的资料补充说，如果阳台太阳能装置发生紧急情况，请拨打9-1-1。请询问当地的建筑或消防部门以及电工。
 - <strong>不构成法律意见。</strong>租约或HOA规则能否限制阳台设备，取决于相关文件和适用的法律；安装前请取得书面许可。
@@ -403,22 +406,22 @@
 - [美国EIA：Electric Power Monthly，Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 居民电价、2026年10月初步数据（2026年12月22日阅读）
 - [EcoFlow美国：STREAM Ultra产品页面](https://us.ecoflow.com/products/stream-ultra) — 价格、供货情况以及厂商关于获准州的说法（2026年12月22日阅读）
 - Solar de balcón en Maryland: ¿es legal? | Prompt Bites
-- El Chapter 353 de Maryland (HB 1532), aprobado el 12 may. 2026, permite un equipo solar enchufable de hasta 1.200 W por contador desde el 1 jul. 2026.
+- Chapter 353 de Maryland (HB 1532), aprobado el 12 may. 2026: un equipo solar enchufable hasta 1.200 W por contador; la sección rige desde el 1 jul. 2026.
 - <strong>El Chapter 353 de Maryland (HB 1532), firmado el 12 de mayo de 2026, añade la sección 7-321: un dispositivo solar enchufable de hasta 1.200 W por contador, uso residencial, certificado por UL o equivalente, con aviso previo a la compañía eléctrica, desde el 1 de julio de 2026.</strong>
 - La sección 7-321 permite un dispositivo de hasta 1.200 W por contador
 - #what-section-7-321-requires
 - Las fuentes dan fechas de inicio distintas; el Chapter indica el 1 de julio de 2026
 - Hay que avisar a la compañía eléctrica antes de instalar
 - La sección no nombra ninguna norma de certificación
-- La sección no dice nada de contratos de alquiler, HOA ni códigos de construcción
+- La sección no menciona contratos de alquiler ni HOA, y los documentos leídos no tratan los códigos de construcción
 - El precio residencial de la electricidad en Maryland supera la media de EE. UU.
 - Permitida con condiciones según el texto aprobado. El Chapter 353 (HB 1532), aprobado el 12 de mayo de 2026, añade la sección 7-321 del Public Utilities Article: un dispositivo solar portátil de hasta 1.200 W por contador, solo uso residencial, certificado por UL o un laboratorio equivalente, con av
 - Estado: aprobado el 12 de mayo de 2026; la Sección 22 del Chapter indica el 1 de julio de 2026 para la Sección 4, que contiene las reglas sobre solar enchufable
 - Dispositivo: uno por contador, solo uso residencial, hasta 1.200 W hacia el edificio, certificado por UL o un laboratorio de pruebas equivalente de reconocimiento nacional
-- Compañía eléctrica: no puede exigir aprobación, cargos ni equipo adicional, pero el cliente debe avisarle antes de instalar y entregar una constancia de seguridad
+- Compañía eléctrica: no puede exigir aprobación antes de instalar o usar el dispositivo, ni cobrar por su capacidad de devolver energía, ni exigir equipo adicional más allá de lo integrado en el dispositivo, pero el cliente debe avisarle antes de instalar y entregar una constancia de las funciones de
 - El Chapter 353 de Maryland (HB 1532, la Utility RELIEF Act) fue aprobado por el gobernador el 12 de mayo de 2026; la Sección 22 indica el 1 de julio de 2026 para la Sección 4, que contiene las reglas sobre solar enchufable.
 - La sección 7-321 del Public Utilities Article permite un dispositivo solar portátil por contador, solo uso residencial, con un máximo de 1.200 W hacia el edificio, certificado por UL o un laboratorio de pruebas equivalente de reconocimiento nacional; no nombra ninguna norma de certificación.
-- Una compañía eléctrica no puede exigir aprobación, cargos ni equipo adicional, pero el cliente debe avisarle antes de instalar; la sección no dice nada de contratos de alquiler, arrendadores ni HOA.
+- Una compañía eléctrica no puede exigir aprobación antes de instalar o usar el dispositivo, ni cobrar por su capacidad de devolver energía, ni exigir equipo adicional más allá de lo integrado en el dispositivo, pero el cliente debe avisarle antes de instalar; la sección no dice nada de contratos de a
 - Las fuentes discrepan sobre la fecha de inicio y sobre el significado de la cifra de 391 W; PromptQuorum no ha leído el certificado de ningún kit. Esta página no es asesoría legal ni eléctrica.
 - El Chapter 353 de Maryland, aprobado el 12 de mayo de 2026, permite un dispositivo solar enchufable de hasta 1.200 W por contador para uso residencial, con aviso a la compañía eléctrica antes de instalarlo.
 - En palabras sencillas: la ley está firmada y su sección sobre solar enchufable rige desde el 1 de julio de 2026; el dispositivo debe estar certificado por UL o un laboratorio equivalente, y tu contrato de alquiler o el reglamento de tu comunidad son otra cuestión.
@@ -433,6 +436,7 @@
 - Hasta 1.200 W hacia el edificio
 - Uno por contador, solo uso residencial
 - UL o laboratorio equivalente; sin norma
+- Sin aprobación ni cargo de retorno
 - El cliente avisa a la compañía antes de instalar
 - El cliente la entrega a la compañía
 - La sección 7-306 no aplica al dispositivo
@@ -451,7 +455,7 @@
 - <strong>La sección 7-321 exige certificación de UL o de un laboratorio de pruebas equivalente de reconocimiento nacional, y no nombra ninguna norma como UL 1741 o UL 3700.</strong> PromptQuorum no encontró ninguna fuente que indique qué kits a la venta cumplen esa redacción y no leyó ningún certific
 - La página estadounidense de EcoFlow para el STREAM Ultra (leída el 22 de diciembre de 2026) indica 1.499 dólares (precio habitual 1.599 dólares), muestra varios paquetes como agotados y señala que la instalación del producto como solar enchufable está permitida actualmente en Utah, Maryland, Connect
 - <strong>¿Listo para comparar hardware?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendaciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-v
-- La sección no dice nada de contratos de alquiler, HOA ni códigos de construcción
+- La sección no menciona contratos de alquiler ni HOA, y los documentos leídos no tratan los códigos de construcción
 - <strong>La sección 7-321 no menciona a arrendadores, contratos de alquiler, inquilinos ni asociaciones de propietarios (HOA).</strong> PromptQuorum leyó la sección en el texto del Chapter el 22 de diciembre de 2026 y no investigó el derecho de alquiler ni de propiedad de Maryland; por eso, consulta 
 - Ninguno de los documentos que PromptQuorum leyó para esta página (el Chapter, la Fiscal and Policy Note, la página de la Commission, los documentos de BGE y de Potomac Edison) dice si los códigos eléctricos, de construcción o de seguridad contra incendios estatales o locales se aplican a estos dispo
 - <strong>No es asesoría legal.</strong> Que un contrato de alquiler o una regla de la HOA pueda limitar un dispositivo de balcón depende del documento y de la ley aplicable; obtén un permiso por escrito antes de instalar.
@@ -491,22 +495,22 @@
 - [U.S. EIA: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — precios residenciales, datos preliminares de octubre de 2026, leído el 22 de diciembre de 2026
 - [EcoFlow US: STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — precio, disponibilidad y afirmaciones del fabricante sobre los estados permitidos, leído el 22 de diciembre de 2026
 - Solar de varanda em Maryland: é legal? | Prompt Bites
-- O Chapter 353 de Maryland (HB 1532), aprovado em 12/5/2026, permite um dispositivo solar plug-in de até 1.200 W por medidor; a seção vale desde 1º/7/2026.
+- Chapter 353 de Maryland (HB 1532), aprovado em 12 mai. 2026: um dispositivo solar plug-in de até 1.200 W por medidor; a seção vale desde 1º jul. 2026.
 - <strong>O Chapter 353 de Maryland (HB 1532), assinado em 12 de maio de 2026, acrescenta a seção 7-321: um dispositivo solar plug-in de até 1.200 W por medidor, uso residencial, certificado pela UL ou equivalente, com aviso prévio à concessionária, desde 1º de julho de 2026.</strong>
 - A seção 7-321 permite um dispositivo de até 1.200 W por medidor
 - #what-section-7-321-requires
 - As fontes citam datas de início diferentes; o Chapter indica 1º de julho de 2026
 - A concessionária precisa ser avisada antes da instalação
 - A seção não nomeia nenhuma norma de certificação
-- A seção não trata de contratos de aluguel, HOAs nem códigos de obras
+- A seção não menciona contratos de aluguel nem HOAs, e os documentos lidos não tratam de códigos de obras
 - O preço residencial da eletricidade em Maryland supera a média dos EUA
 - Permitida com condições, segundo o texto aprovado. O Chapter 353 (HB 1532), aprovado em 12 de maio de 2026, acrescenta a seção 7-321 do Public Utilities Article: um dispositivo solar portátil de até 1.200 W por medidor, só uso residencial, certificado pela UL ou por um laboratório equivalente, com a
 - Situação: aprovado em 12 de maio de 2026; a Seção 22 do Chapter indica 1º de julho de 2026 para a Seção 4, que contém as regras sobre solar plug-in
 - Dispositivo: um por medidor, só uso residencial, até 1.200 W para o edifício, certificado pela UL ou por um laboratório de testes equivalente de reconhecimento nacional
-- Concessionária: não pode exigir aprovação, taxa nem equipamento adicional, mas o cliente deve avisá-la antes da instalação e entregar um comprovante de segurança
+- Concessionária: não pode exigir aprovação antes da instalação ou do uso, nem cobrar pela capacidade de devolução de energia, nem exigir equipamento adicional além do que já está integrado ao dispositivo, mas o cliente deve avisá-la antes da instalação e entregar um comprovante dos recursos de segura
 - O Chapter 353 de Maryland (HB 1532, a Utility RELIEF Act) foi aprovado pelo governador em 12 de maio de 2026; a Seção 22 indica 1º de julho de 2026 para a Seção 4, que contém as regras sobre solar plug-in.
 - A seção 7-321 do Public Utilities Article permite um dispositivo solar portátil por medidor, só uso residencial, com no máximo 1.200 W para o edifício, certificado pela UL ou por um laboratório de testes equivalente de reconhecimento nacional; ela não nomeia nenhuma norma de certificação.
-- A concessionária não pode exigir aprovação, taxa nem equipamento adicional, mas o cliente deve avisá-la antes da instalação; a seção não diz nada sobre contratos de aluguel, locadores nem HOAs.
+- A concessionária não pode exigir aprovação antes da instalação ou do uso, nem cobrar pela capacidade de devolução de energia, nem exigir equipamento adicional além do que já está integrado ao dispositivo, mas o cliente deve avisá-la antes da instalação; a seção não diz nada sobre contratos de alugue
 - As fontes divergem sobre a data de início e sobre o significado do número de 391 W; a PromptQuorum não leu o certificado de nenhum kit. Esta página não é consultoria jurídica nem elétrica.
 - O Chapter 353 de Maryland, aprovado em 12 de maio de 2026, permite um dispositivo solar plug-in de até 1.200 W por medidor para uso residencial, com aviso à concessionária antes da instalação.
 - Em termos simples: a lei está assinada e a sua seção sobre solar plug-in vale desde 1º de julho de 2026; o dispositivo precisa de certificação da UL ou de um laboratório equivalente, e o seu contrato de aluguel ou o regulamento do seu condomínio são outra questão.
@@ -521,6 +525,7 @@
 - Até 1.200 W para o edifício
 - Um por medidor, só uso residencial
 - UL ou laboratório equivalente; sem norma
+- Sem aprovação nem taxa de retorno
 - Cliente avisa a concessionária antes de instalar
 - O cliente o entrega à concessionária
 - A seção 7-306 não vale para o dispositivo
@@ -538,7 +543,7 @@
 - <strong>A seção 7-321 exige certificação pela UL ou por um laboratório de testes equivalente de reconhecimento nacional e não nomeia nenhuma norma como UL 1741 ou UL 3700.</strong> A PromptQuorum não encontrou nenhuma fonte que informe quais kits à venda atendem a essa redação e não leu nenhum certi
 - A página americana da EcoFlow para o STREAM Ultra (lida em 22 de dezembro de 2026) informa 1.499 dólares (preço regular de 1.599 dólares), mostra vários pacotes como esgotados e diz que a instalação do produto como solar plug-in é atualmente permitida em Utah, Maryland, Connecticut e Colorado. As no
 - <strong>Pronto para comparar hardware?</strong> Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendações atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure
-- A seção não trata de contratos de aluguel, HOAs nem códigos de obras
+- A seção não menciona contratos de aluguel nem HOAs, e os documentos lidos não tratam de códigos de obras
 - <strong>A seção 7-321 não menciona locadores, contratos de aluguel, locatários nem associações de proprietários (HOAs).</strong> A PromptQuorum leu a seção no texto do Chapter em 22 de dezembro de 2026 e não pesquisou o direito de locação nem de propriedade de Maryland; por isso, pergunte ao seu loc
 - Nenhum dos documentos que a PromptQuorum leu para esta página (o Chapter, a Fiscal and Policy Note, a página da Commission, os documentos da BGE e da Potomac Edison) diz se códigos elétricos, de obras ou de segurança contra incêndio estaduais ou locais se aplicam a esses dispositivos, nem quem os fi
 - <strong>Não é consultoria jurídica.</strong> Se um contrato de aluguel ou uma regra da HOA pode restringir um dispositivo de varanda depende do documento e da lei aplicável; obtenha uma permissão por escrito antes de instalar.
@@ -587,15 +592,15 @@
 - تذكر المصادر تواريخ بدء مختلفة، ويذكر Chapter تاريخ 1 يوليو 2026
 - يجب إخطار شركة الكهرباء قبل التركيب
 - لا تحدد المادة 7-321 معيارًا للاعتماد
-- لا تتناول المادة 7-321 عقود الإيجار ولا جمعيات الملاك ولا مدونات البناء
+- لا تذكر المادة 7-321 عقود الإيجار ولا جمعيات الملاك، ولا تتناول الوثائق المقروءة مدونات البناء
 - سعر الكهرباء السكني في ماريلاند أعلى من المتوسط الأمريكي
 - مسموح بها بشروط وفق النص المقرّ. أضاف Chapter 353 (HB 1532)، المعتمد في 12 مايو 2026، المادة 7-321 إلى Public Utilities Article: جهاز شمسي محمول حتى 1,200 واط لكل عداد، للاستخدام السكني فقط، ومعتمد من UL أو مختبر اختبار معادل، مع إخطار شركة الكهرباء قبل التركيب. ويذكر Chapter تاريخ 1 يوليو 2026 لماد
 - الحالة: معتمد في 12 مايو 2026؛ وتذكر المادة 22 من Chapter تاريخ 1 يوليو 2026 للمادة 4 التي تتضمن قواعد الطاقة الشمسية القابلة للتوصيل
 - الجهاز: واحد لكل عداد، للاستخدام السكني فقط، حتى 1,200 واط باتجاه المبنى، ومعتمد من UL أو مختبر اختبار معادل معترف به وطنيًا
-- شركة الكهرباء: لا يجوز لها اشتراط موافقة أو رسوم أو معدات إضافية، لكن على العميل إخطارها قبل التركيب وتقديم إفادة بالسلامة
+- شركة الكهرباء: لا يجوز لها اشتراط موافقة قبل التركيب أو الاستخدام، ولا فرض رسوم على قدرة إعادة الكهرباء، ولا اشتراط معدات إضافية فوق ما هو مدمج في الجهاز، لكن على العميل إخطارها قبل التركيب وتقديم إفادة بميزات السلامة وبالقدرة القصوى للتوليد في الجهاز
 - اعتمد الحاكم Chapter 353 في ماريلاند (HB 1532، قانون Utility RELIEF) في 12 مايو 2026؛ وتذكر المادة 22 تاريخ 1 يوليو 2026 للمادة 4 التي تتضمن قواعد الطاقة الشمسية القابلة للتوصيل.
 - تسمح المادة 7-321 من Public Utilities Article بجهاز شمسي محمول واحد لكل عداد، للاستخدام السكني فقط، بحد أقصى 1,200 واط باتجاه المبنى، ومعتمد من UL أو مختبر اختبار معادل معترف به وطنيًا؛ ولا تحدد معيارًا للاعتماد.
-- لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية، لكن على العميل إخطارها قبل التركيب؛ ولا تتناول المادة عقود الإيجار ولا المؤجّرين ولا جمعيات الملاك (HOA).
+- لا يجوز لشركة الكهرباء اشتراط موافقة قبل التركيب أو الاستخدام، ولا فرض رسوم على قدرة إعادة الكهرباء، ولا اشتراط معدات إضافية فوق ما هو مدمج في الجهاز، لكن على العميل إخطارها قبل التركيب؛ ولا تتناول المادة عقود الإيجار ولا المؤجّرين ولا جمعيات الملاك (HOA).
 - تختلف المصادر في تاريخ البدء وفي معنى رقم 391 واط؛ ولم تطّلع PromptQuorum على شهادة اعتماد أي مجموعة. هذه الصفحة ليست مشورة قانونية ولا كهربائية.
 - يسمح Chapter 353 في ماريلاند، المعتمد في 12 مايو 2026، بجهاز شمسي قابل للتوصيل حتى 1,200 واط لكل عداد للاستخدام السكني، مع إخطار شركة الكهرباء قبل التركيب.
 - ببساطة: القانون موقَّع وتسري مادته الخاصة بالطاقة الشمسية القابلة للتوصيل من 1 يوليو 2026؛ ويجب أن يكون الجهاز معتمدًا من UL أو مختبر معادل، أما عقد إيجارك أو لائحة جمعية الملاك فمسألة منفصلة.
@@ -610,7 +615,6 @@
 - حتى 1,200 واط باتجاه المبنى
 - جهاز واحد لكل عداد، للاستخدام السكني فقط
 - UL أو مختبر معادل؛ دون تسمية معيار
-- لا يجوز لشركة الكهرباء اشتراطها
 - العميل يخطر الشركة قبل التركيب
 - المادة 7-306 لا تسري على الجهاز
 - إعفاء من أحكام الإدراج التي تتطلب تعديلات
@@ -628,7 +632,7 @@
 - <strong>تشترط المادة 7-321 اعتمادًا من UL أو مختبر اختبار معادل معترف به وطنيًا، ولا تسمّي معيارًا مثل UL 1741 أو UL 3700.</strong> لم تجد PromptQuorum مصدرًا يذكر أي المجموعات المعروضة للبيع تستوفي هذه الصياغة، ولم تقرأ أي شهادة. وأفادت pv magazine USA في 17 ديسمبر 2026 بأن Hoymiles تقول إن مجموعته
 - تدرج صفحة منتج EcoFlow الأمريكية لجهاز STREAM Ultra (قُرئت في 22 ديسمبر 2026) سعره 1,499 دولارًا أمريكيًا (السعر المعتاد 1,599 دولارًا) مع عرض عدة حزم على أنها نفدت، وتذكر أن التركيب القابل للتوصيل لهذا المنتج مسموح حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو. وتذكر حواشيها أيضًا أنه بسبب القانون H
 - <strong>هل تريد مقارنة الأجهزة؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل اختيارات بطاريات المنزل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class
-- لا تتناول المادة 7-321 عقود الإيجار ولا جمعيات الملاك ولا مدونات البناء
+- لا تذكر المادة 7-321 عقود الإيجار ولا جمعيات الملاك، ولا تتناول الوثائق المقروءة مدونات البناء
 - <strong>لا تذكر المادة 7-321 المؤجّرين ولا عقود الإيجار ولا المستأجرين ولا جمعيات الملاك (HOA).</strong> قرأت PromptQuorum المادة في نص Chapter في 22 ديسمبر 2026 ولم تبحث في قانون الإيجار أو الملكية العقارية في ماريلاند؛ لذا اسأل مؤجّرك أو جمعية الملاك أو محاميًا قبل التركيب.
 - لا توضح أي من الوثائق التي قرأتها PromptQuorum لهذه الصفحة (Chapter وFiscal and Policy Note وصفحة اللجنة ووثائق BGE وPotomac Edison) ما إذا كانت مدونات الكهرباء أو البناء أو السلامة من الحريق على مستوى الولاية أو المحليات تنطبق على هذه الأجهزة، ولا من يفحصها. وتضيف وثيقة BGE أنه في حالة طارئة تتعلق 
 - <strong>ليست مشورة قانونية.</strong> يعتمد ما إذا كان عقد الإيجار أو قاعدة جمعية الملاك يقيّد جهازًا للشرفة على الوثيقة وعلى القانون المعمول به؛ احصل على إذن كتابي قبل التركيب.
@@ -676,16 +680,16 @@
 - #what-section-7-321-requires
 - 자료마다 시행일이 다르며 Chapter는 2026년 7월 1일을 명시합니다
 - 제7-321조는 인증 규격을 명시하지 않습니다
-- 제7-321조는 임대 계약, HOA, 건축 규정을 다루지 않습니다
+- 제7-321조는 임대 계약과 HOA를 언급하지 않으며, 읽은 문서는 건축 규정도 다루지 않습니다
 - 메릴랜드주의 주택용 전기요금은 미국 평균보다 높습니다
 - 통과된 조문에 따르면 조건부로 허용됩니다. 2026년 5월 12일에 승인된 Chapter 353(HB 1532)은 공공사업법 제7-321조를 추가해, 계량기당 1,200W 이하 휴대형 태양광 기기 1대를 주거용에 한해, UL 또는 동등한 시험기관의 인증을 받고 설치 전 전력회사에 통지하는 조건으로 허용합니다. Chapter는 제4조에 대해 2026년 7월 1일을 명시합니다. 법률 자문이 아닙니다.
 - 상태: 2026년 5월 12일 승인. 플러그인 태양광 규정이 담긴 제4조에 대해 Chapter의 제22조는 2026년 7월 1일을 명시합니다
 - 기기: 계량기당 1대, 주거용 한정, 건물로 되돌리는 출력 최대 1,200W, UL 또는 동등한 전국 공인 시험기관의 인증
-- 전력회사: 승인, 수수료, 추가 장비를 요구할 수 없지만, 고객은 설치 전에 전력회사에 통지하고 안전 증명서를 제출해야 합니다
+- 전력회사: 설치나 사용 전의 승인, 역송전 능력에 대한 수수료, 기기에 이미 내장된 것 이상의 추가 장비를 요구할 수 없지만, 고객은 설치 전에 전력회사에 통지하고 기기의 안전 기능과 최대 발전 용량에 대한 증명서를 제출해야 합니다
 - 메릴랜드주 Chapter 353(HB 1532, Utility RELIEF Act)은 2026년 5월 12일 주지사가 승인했습니다. 플러그인 태양광 규정이 담긴 제4조에 대해 제22조는 2026년 7월 1일을 명시합니다.
 - 공공사업법 제7-321조는 계량기당 휴대형 태양광 기기 1대를 주거용에 한해 허용하며, 건물로 되돌리는 출력은 최대 1,200W이고 UL 또는 동등한 전국 공인 시험기관의 인증을 받아야 합니다. 인증 규격은 명시하지 않습니다.
-- 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없지만 고객은 설치 전에 전력회사에 통지해야 합니다. 임대 계약, 임대인, HOA에 관해서는 이 조문이 아무것도 말하지 않습니다.
-- 시행일과 391W 표기의 의미에 대해 자료마다 설명이 다르며, PromptQuorum은 어떤 키트의 인증서도 확인하지 않았습니다. 이 페이지는 법률 자문도 전기 공사 자문도 아닙니다.
+- 전력회사는 설치나 사용 전의 승인, 역송전 능력에 대한 수수료, 기기에 이미 내장된 것 이상의 추가 장비를 요구할 수 없지만 고객은 설치 전에 전력회사에 통지해야 합니다. 임대 계약, 임대인, HOA에 관해서는 이 조문이 아무것도 말하지 않습니다.
+- 시행일과 391W 표기의 의미에 대해 자료마다 설명이 다르며, PromptQuorum은 어떤 키트의 인증서도 읽지 않았습니다. 이 페이지는 법률 자문도 전기 공사 자문도 아닙니다.
 - 2026년 5월 12일에 승인된 메릴랜드주 Chapter 353은 계량기당 1,200W 이하 플러그인 태양광 기기 1대를 주거용에 한해, 설치 전 전력회사 통지를 조건으로 허용합니다.
 - 쉽게 말해 법은 서명되었고 플러그인 태양광 조항은 2026년 7월 1일부터 적용됩니다. 기기는 UL 또는 동등한 시험기관의 인증을 받아야 하며, 임대 계약서나 HOA 규약은 별개의 문제입니다.
 - what-section-7-321-requires
@@ -703,10 +707,10 @@
 - 위원회 페이지는 차단기가 작동하지 않는 과부하 회로로 인한 감전·화재 위험과, 햇빛 아래에서 출력 코드와 플러그로 인한 감전 위험도 경고합니다. 또한 역송전된 전력을 추적하지 못하는 계량기는 전력회사에 확인해야 할 사항이라고 덧붙입니다. Potomac Edison은 자사의 표준 계량기에는 전력망으로 되돌린 전력량을 기록하는 별도의 레지스터가 없다고 밝힙니다.
 - 제7-321조는 인증 규격을 명시하지 않습니다
 - Amazon에서 EcoFlow STREAM Ultra 가격 보기
-- <strong>제7-321조는 UL 또는 동등한 전국 공인 시험기관의 인증을 요구하며, UL 1741이나 UL 3700 같은 규격은 명시하지 않습니다.</strong> PromptQuorum은 판매 중인 어떤 키트가 이 문구를 충족하는지 알려 주는 자료를 찾지 못했고, 어떤 인증서도 확인하지 않았습니다. pv magazine USA는 2026년 12월 17일에, Hoymiles가 자사 플러그인 키트가 함께 사용해야 하는 정해진 부품군에 대해 CSA Group이 발급한 최초의 시스템 수준 UL 3700 인증을 받았다고 밝혔다고 보도했
-- EcoFlow 미국 STREAM Ultra 페이지(2026년 12월 22일에 읽은 내용)는 1,499달러(정가 1,599달러)를 표시하고, 여러 번들을 품절로 표시하며, 이 제품의 플러그인 태양광 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 밝힙니다. 각주는 유타주 H.B. 340 때문에 이 제품의 판매와 플러그앤플레이 설치가 유타주에서만 가능하며 구매자가 적용되는 법규를 준수할 책임을 전적으로 진다고도 밝힙니다. 이는 제조사의 주장이며, 목록에 있다고 해서 제품이 제7-321조를 충족한다는 뜻은 아닙니다. 가격
+- <strong>제7-321조는 UL 또는 동등한 전국 공인 시험기관의 인증을 요구하며, UL 1741이나 UL 3700 같은 규격은 명시하지 않습니다.</strong> PromptQuorum은 판매 중인 어떤 키트가 이 문구를 충족하는지 알려 주는 자료를 찾지 못했고, 어떤 인증서도 읽지 않았습니다. pv magazine USA는 2026년 12월 17일에, Hoymiles가 자사 플러그인 키트가 함께 사용해야 하는 정해진 부품군에 대해 CSA Group이 발급한 최초의 시스템 수준 UL 3700 인증을 받았다고 밝혔다고 보도했습니
+- EcoFlow 미국 STREAM Ultra 페이지(2026년 12월 22일에 읽은 내용)는 1,499달러(정가 1,599달러)를 표시하고, 여러 번들을 품절로 표시하며, 이 제품의 플러그인 태양광 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 밝힙니다. 각주는 유타주 H.B. 340 때문에 이 제품의 판매와 플러그앤플레이 설치가 유타주에서만 가능하며 구매자가 적용되는 법규를 준수할 책임을 전적으로 진다고도 밝힙니다. 이는 제조사의 주장이며, 페이지의 두 진술은 서로 일치하지 않습니다. 목록에 있다고 해서 제품이 제
 - <strong>하드웨어를 비교해 보시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 현재 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow 대 Anker 대 Z
-- 제7-321조는 임대 계약, HOA, 건축 규정을 다루지 않습니다
+- 제7-321조는 임대 계약과 HOA를 언급하지 않으며, 읽은 문서는 건축 규정도 다루지 않습니다
 - <strong>제7-321조는 임대인, 임대 계약, 임차인, 주택소유자협회(HOA)를 언급하지 않습니다.</strong> PromptQuorum은 2026년 12월 22일에 Chapter의 조문에서 이 조항을 읽었으며 메릴랜드주의 임대법이나 부동산법은 조사하지 않았습니다. 설치 전에 임대인, HOA 또는 변호사에게 문의하십시오.
 - PromptQuorum이 이 페이지를 위해 읽은 문서(Chapter, Fiscal and Policy Note, 위원회 페이지, BGE와 Potomac Edison 자료) 가운데 어느 것도 주 또는 지역의 전기, 건축, 소방 규정이 이런 기기에 적용되는지, 누가 검사하는지 밝히지 않습니다. BGE 자료는 발코니 태양광 설비에 관한 긴급 상황에서는 9-1-1에 전화하라고 덧붙입니다. 지역 건축 또는 소방 담당 부서와 전기 기술자에게 문의하십시오.
 - <strong>법률 자문이 아닙니다.</strong> 임대 계약이나 HOA 규칙이 발코니 기기를 제한할 수 있는지는 해당 문서와 적용되는 법에 달려 있습니다. 설치 전에 서면 허락을 받으십시오.
