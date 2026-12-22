@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'Not for every use case. For batch tasks, scheduled processing or non-interactive use, CPU-only generation is acceptable and avoids GPU costs. For real-time chat or coding, a GPU or an Apple silicon chip generates tokens much faster; see the speed examples above for named hardware.',
           },
           {
-            q: 'Is the 4–5 GB rule of thumb for a 7B Q4 model correct?',
+            q: 'Is the 4–5 GB rule of thumb for a small 7B Q4 model correct?',
             a: 'Yes, the 4-5GB rule of thumb holds for the weights alone of a small 7B Q4 model: Mistral 7B v0.3 at Q4_K_M downloads as 4.4 GB in Ollama, and params × 0.7 gives about 4.9 GB (a rounded-up rule, since llama.cpp measures Q4_K_M at about 0.61 GB per billion parameters). The KV cache adds about 0.5 GB at a 4096-token context, so budget 5–6 GB of free RAM or VRAM in total.',
           },
           {
