@@ -84,9 +84,11 @@ import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_macparakeet_review } from './articles/macparakeet-review'
 import { article as a_murmure_review } from './articles/murmure-review'
 import { article as a_voicetypr_review } from './articles/voicetypr-review'
+import { article as a_note_companion_review } from './articles/note-companion-review'
 import { article as a_appflowy_review } from './articles/appflowy-review'
 import { article as a_affine_review } from './articles/affine-review'
 import { article as a_grist_review } from './articles/grist-review'
+import { article as a_row_bot_review } from './articles/row-bot-review'
 import { article as a_chat2db_review } from './articles/chat2db-review'
 import { article as a_pinokio_review } from './articles/pinokio-review'
 import { article as a_deepchat_review } from './articles/deepchat-review'
@@ -939,9 +941,11 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'macparakeet-review': a_macparakeet_review,
   'murmure-review': a_murmure_review,
   'voicetypr-review': a_voicetypr_review,
+  'note-companion-review': a_note_companion_review,
   'appflowy-review': a_appflowy_review,
   'affine-review': a_affine_review,
   'grist-review': a_grist_review,
+  'row-bot-review': a_row_bot_review,
   'chat2db-review': a_chat2db_review,
   'pinokio-review': a_pinokio_review,
   'deepchat-review': a_deepchat_review,
