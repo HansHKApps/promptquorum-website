@@ -18325,6 +18325,20 @@
     "totalCount": 1,
     "capped": false
   },
+  "chaiNNer": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "chainner-review",
+        "title": "chaiNNer Review: Free Node-Based Image Editor for Local AI Upscaling",
+        "url": "/power-local-llm/chainner-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "5ire": {
     "articles": [
       {
@@ -18334,9 +18348,17 @@
         "url": "/power-local-llm/5ire-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "AI Short Video Factory": {
