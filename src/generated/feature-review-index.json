@@ -2099,6 +2099,11 @@
     "urlSlug": "affine-review",
     "url": "/power-local-llm/affine-review"
   },
+  "grist": {
+    "cluster": "power-local-llm",
+    "urlSlug": "grist-review",
+    "url": "/power-local-llm/grist-review"
+  },
   "deepchat": {
     "cluster": "power-local-llm",
     "urlSlug": "deepchat-review",
