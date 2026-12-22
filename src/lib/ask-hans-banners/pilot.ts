@@ -73,7 +73,7 @@ export const ASK_HANS_BANNER_GROUPS: Readonly<Record<string, AskHansBannerEntry>
   '/prompt-engineering/which-prompt-framework-should-you-use': { top: true, variant: 'A', wave: 2 },
   '/prompt-engineering/prompt-engineering-for-content-teams': { top: true, variant: 'B', wave: 2 },
   '/power-local-llm/bodega-one-code-review': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'C', wave: 2 },
-  '/prompt-bites/local-ai-trend-2027-cloud-subsidy-collapse': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'D', wave: 2 },
+  '/prompt-bites/local-ai-trend-cloud-subsidy-collapse': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'D', wave: 2 },
   '/power-local-llm/h2ogpt-review': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'A', wave: 2 },
   '/prompt-engineering/prompt-framework-selection-for-teams': { top: true, variant: 'B', wave: 2 },
   '/prompt-engineering/how-prompt-engineering-evolved': { top: true, variant: 'C', wave: 2 },

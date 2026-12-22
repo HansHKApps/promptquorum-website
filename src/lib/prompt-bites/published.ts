@@ -149,7 +149,7 @@ export const PROMPT_BITES_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'is-balcony-solar-legal-new-york',
 
   // Local AI Trends 2027 — 10-part series (all 9 languages)
-  'local-ai-trend-2027-cloud-subsidy-collapse',
+  'local-ai-trend-cloud-subsidy-collapse',
   'local-ai-trend-2027-ai-pc-npu-normalization',
   'local-ai-trend-2027-small-language-models',
   'local-ai-trend-2027-private-rag',
