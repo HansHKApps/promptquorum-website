@@ -254,6 +254,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'affine': 'affine',
   'grist': 'grist',
   'docmost': 'docmost',
+  'pygpt': 'pygpt',
   'qownnotes': 'qownnotes',
   'kelivo': 'kelivo',
   'applio': 'applio',
