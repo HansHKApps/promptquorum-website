@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'A local smart home can support GDPR data minimisation, but cloud features, remote access and outdoor cameras can still bring duties back. An EU guide.',
     readTime: '8 min read',
     educationalLevel: 'Intermediate',
-    audience: 'EU homeowners wanting a privacy-compliant smart home',
+    audience: 'EU homeowners wanting a privacy-friendly smart home',
     primaryTerm: 'GDPR private smart home',
     targetKeywords: [
       'gdpr smart home privacy',
@@ -72,7 +72,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'This supports GDPR data minimisation, but it does not make a setup compliant by itself',
           'Cloud devices send personal data to vendor servers, where the vendor acts as a processor or a controller',
           'GDPR excludes purely household use, but cameras that record public space or a neighbour\'s property fall outside that exemption',
-          'For specifics, consult a data-protection professional for your situation',
+          'This guide is general information, not legal advice; ask a data-protection professional about your own situation',
         ],
       },
       gdprHome: {
@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Data you process only inside your own home for private purposes can fall under the household exemption.',
           'In Ryneš (C-212/13, 11 December 2014) the CJEU held that a camera continuously recording part of a public space is not a purely household activity. That case was decided under the earlier Directive 95/46/EC; the EDPB guidelines apply the same reasoning under the GDPR.',
           'The EDPB video-device guidelines read the exemption narrowly. Their example is a camera covering a fenced garden: the exemption can apply only if the camera does not extend even partially to a public space or a neighbouring property. See [EDPB Guidelines 3/2019](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-processing-personal-data-through-video_en).',
-          'The Irish Data Protection Commission reported 157 complaints in 2024 about recording devices such as domestic CCTV and smart doorbells used by private individuals, and advises that cameras should not capture public footpaths, roadways, or neighbours\' homes and gardens ([DPC case study](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv)).',
+          'The Irish Data Protection Commission reported 157 complaints in 2024 about recording devices such as domestic CCTV and smart doorbells used by private individuals, and advises that cameras should not capture public footpaths, roadways, or neighbours\' homes and gardens ([DPC case study](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv/domestic-cctv)).',
           'A cloud-device vendor stays bound by GDPR for its own processing (Recital 18 covers those who provide the means for household processing), and facial recognition or other biometric features trigger stricter rules; consult a data-protection professional.',
         ],
       },
@@ -172,7 +172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Can my doorbell or outdoor camera break GDPR?', a: 'It can. Under the CJEU\'s Ryneš ruling (decided under the earlier Directive 95/46/EC) and the EDPB\'s video-device guidelines, a camera that continuously records part of a street or a neighbour\'s property is generally not a household activity, so GDPR duties such as a legal basis, transparency, and retention limits may apply to you. Aim cameras at your own property, mask public areas where possible, and ask your national data-protection authority or a professional.' },
           { q: 'Which GDPR articles matter most for a smart home?', a: 'Mainly Art. 5 (data minimisation, storage limitation) and Art. 28 (processor agreements) once a cloud provider processes your data. A local setup with no external processor reduces these duties considerably, though it does not remove obligations that apply if you record beyond your own property.' },
           { q: 'Can I ask a smart home vendor for my data or its deletion?', a: 'Where a vendor acts as controller for your personal data, Art. 15 GDPR gives you a right of access and Art. 17 a right to erasure under the conditions set there. Start with the contact route in the vendor\'s privacy policy; if that fails, your national data-protection authority can help.' },
-          { q: 'How long should camera footage be kept?', a: 'If GDPR applies to your camera, the EDPB guidelines say footage should ideally be erased automatically after a few days, and the longer the storage period (especially beyond 72 hours), the more justification is needed. A short, automatic deletion window is the safer default.' },
+          { q: 'How long should camera footage be kept?', a: 'If GDPR applies to your camera, the EDPB guidelines say footage should in most cases (for example vandalism detection) be erased, ideally automatically, after a few days, and the longer the storage period (especially beyond 72 hours), the more justification is needed. A short, automatic deletion window is the safer default.' },
         ],
       },
       relatedReading: {
@@ -215,7 +215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'Can my doorbell or outdoor camera break GDPR?', acceptedAnswer: { '@type': 'Answer', text: 'It can. Under the CJEU\'s Ryneš ruling (decided under the earlier Directive 95/46/EC) and the EDPB\'s video-device guidelines, a camera that continuously records part of a street or a neighbour\'s property is generally not a household activity, so GDPR duties such as a legal basis, transparency, and retention limits may apply to you. Aim cameras at your own property, mask public areas where possible, and ask your national data-protection authority or a professional.' } },
         { '@type': 'Question', name: 'Which GDPR articles matter most for a smart home?', acceptedAnswer: { '@type': 'Answer', text: 'Mainly Art. 5 (data minimisation, storage limitation) and Art. 28 (processor agreements) once a cloud provider processes your data. A local setup with no external processor reduces these duties considerably, though it does not remove obligations that apply if you record beyond your own property.' } },
         { '@type': 'Question', name: 'Can I ask a smart home vendor for my data or its deletion?', acceptedAnswer: { '@type': 'Answer', text: 'Where a vendor acts as controller for your personal data, Art. 15 GDPR gives you a right of access and Art. 17 a right to erasure under the conditions set there. Start with the contact route in the vendor\'s privacy policy; if that fails, your national data-protection authority can help.' } },
-        { '@type': 'Question', name: 'How long should camera footage be kept?', acceptedAnswer: { '@type': 'Answer', text: 'If GDPR applies to your camera, the EDPB guidelines say footage should ideally be erased automatically after a few days, and the longer the storage period (especially beyond 72 hours), the more justification is needed. A short, automatic deletion window is the safer default.' } },
+        { '@type': 'Question', name: 'How long should camera footage be kept?', acceptedAnswer: { '@type': 'Answer', text: 'If GDPR applies to your camera, the EDPB guidelines say footage should in most cases (for example vandalism detection) be erased, ideally automatically, after a few days, and the longer the storage period (especially beyond 72 hours), the more justification is needed. A short, automatic deletion window is the safer default.' } },
       ],
     },
   },
@@ -227,8 +227,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Local-First Smart Home',
     heroImage: '/images/private-smart-home-gdpr-overview-hero-ar.webp',
-    title: 'بناء منزل ذكي خاص ومتوافق مع اللائحة الأوروبية لحماية البيانات ⁨GDPR⁩ (الاتحاد الأوروبي، ⁨2026⁩)',
-    seoTitle: 'منزل ذكي خاص متوافق مع ⁨GDPR⁩ (الاتحاد الأوروبي ⁨2026⁩)',
+    title: 'بناء منزل ذكي خاص يراعي اللائحة الأوروبية لحماية البيانات ⁨GDPR⁩ (الاتحاد الأوروبي، ⁨2026⁩)',
+    seoTitle: 'منزل ذكي خاص يراعي ⁨GDPR⁩ (الاتحاد الأوروبي ⁨2026⁩)',
     intro:
       'يُبقي المنزل الذكي المحلي معظم عمليات المعالجة على أجهزتك الخاصة في منزلك. يدعم هذا مبدأ تقليل البيانات في GDPR ويُخرج مزوّدي السحابة من دور المعالج في الوظائف التي تعمل محليًا، لكنه لا يجعل الإعداد متوافقًا بحد ذاته. يشرح هذا الدليل الموجه للاتحاد الأوروبي كيف تنطبق GDPR على الأجهزة المتصلة، وأين ينتهي استثناء الاستخدام المنزلي، وأين ترسل أجهزة السحابة بياناتها، وما الذي يبقى مفتوحًا في الإعداد المحلي، مع قائمة تحقق للمشتري لإعداد خاص.',
     metaDescription:
@@ -237,7 +237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'قد يدعم المنزل الذكي المحلي تقليل البيانات وفق GDPR، لكن ميزات السحابة والوصول عن بُعد والكاميرات الخارجية قد تعيد الالتزامات. دليل للاتحاد الأوروبي.',
     readTime: '8 دقائق للقراءة',
     educationalLevel: 'Intermediate',
-    audience: 'أصحاب المنازل في الاتحاد الأوروبي الراغبون في منزل ذكي متوافق مع الخصوصية',
+    audience: 'أصحاب المنازل في الاتحاد الأوروبي الراغبون في منزل ذكي يراعي الخصوصية',
     primaryTerm: 'GDPR private smart home',
     targetKeywords: [
       'gdpr المنزل الذكي الخصوصية',
@@ -290,7 +290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يدعم هذا تقليل البيانات وفق GDPR، لكنه لا يجعل الإعداد متوافقًا بحد ذاته',
           'ترسل أجهزة السحابة البيانات الشخصية إلى خوادم الموردين، حيث يعمل المورد بصفة معالج أو متحكّم',
           'تستثني ⁨GDPR⁩ الاستخدام المنزلي البحت، لكن الكاميرات التي تسجّل مساحة عامة أو ملكية الجار تقع خارج هذا الاستثناء',
-          'للاستفسارات التفصيلية، استشر متخصصًا في حماية البيانات لوضعك الخاص',
+          'هذا الدليل معلومات عامة وليس استشارة قانونية؛ اسأل مختصًا في حماية البيانات عن وضعك الخاص',
         ],
       },
       gdprHome: {
@@ -313,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'البيانات التي تعالجها داخل منزلك فقط لأغراض خاصة قد تندرج تحت استثناء الاستخدام المنزلي.',
           'في قضية Ryneš (C-212/13، 11 ديسمبر 2014) قضت محكمة العدل الأوروبية (CJEU) بأن الكاميرا التي تسجّل باستمرار، ولو جزئيًا، مساحة عامة ليست نشاطًا منزليًا بحتًا. صدر الحكم في ظل التوجيه 95/46/EC، وتطبّق إرشادات EDPB المنطق نفسه على GDPR.',
           'تقرأ إرشادات EDPB بشأن أجهزة الفيديو هذا الاستثناء قراءة ضيقة. ومثالها كاميرا تغطي حديقة مسوّرة: لا ينطبق الاستثناء إلا إذا لم تمتد الكاميرا، ولو جزئيًا، إلى مساحة عامة أو ملكية مجاورة — انظر [إرشادات EDPB 3/2019](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-processing-personal-data-through-video_en).',
-          'أفادت هيئة حماية البيانات الأيرلندية (DPC) بتلقي 157 شكوى في 2024 بشأن أجهزة التسجيل مثل كاميرات المراقبة المنزلية وأجراس الأبواب الذكية، وتنصح بعدم تصوير الأرصفة والطرق العامة ولا منازل الجيران وحدائقهم ([دراسة حالة DPC، بالإنجليزية](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv)).',
+          'أفادت هيئة حماية البيانات الأيرلندية (DPC) بتلقي 157 شكوى في 2024 بشأن أجهزة التسجيل مثل كاميرات المراقبة المنزلية وأجراس الأبواب الذكية، وتنصح بعدم تصوير الأرصفة والطرق العامة ولا منازل الجيران وحدائقهم ([دراسة حالة DPC، بالإنجليزية](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv/domestic-cctv)).',
           'يبقى مصنّع الجهاز السحابي ملزمًا بـ GDPR فيما يخص معالجته الخاصة (تشمل الفقرة التمهيدية 18 من يوفّر وسائل المعالجة للأنشطة المنزلية)، وتخضع ميزات التعرف على الوجه أو غيرها من الميزات البيومترية لقواعد أشد؛ استشر مختصًا في حماية البيانات.',
         ],
       },
@@ -390,14 +390,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل يمكن أن تخالف كاميرا الباب أو الكاميرا الخارجية GDPR؟', a: 'يمكن ذلك. وفق حكم Ryneš الصادر عن CJEU (في ظل التوجيه 95/46/EC) وإرشادات EDPB بشأن أجهزة الفيديو، فإن الكاميرا التي تسجّل باستمرار جزءًا من الشارع أو ملكية الجار ليست عادةً نشاطًا منزليًا، وقد تسري عليك التزامات GDPR مثل الأساس القانوني والشفافية ومدد الاحتفاظ. وجّه الكاميرات نحو ملكيتك، وأخفِ المناطق العامة قدر الإمكان، واسأل هيئة حماية البيانات في بلدك أو مختصًا.' },
           { q: 'ما مواد ⁨GDPR⁩ الأهم للمنزل الذكي؟', a: 'أساساً المادة 5 (تقليل البيانات، تحديد مدة التخزين) والمادة 28 (عقود المعالِج) متى عالج مزوّد سحابي بياناتك. يخفّف الإعداد المحلي دون معالج خارجي هذه الالتزامات كثيراً، لكنه لا يلغي الالتزامات التي تسري إذا سجّلت خارج حدود ملكيتك.' },
           { q: 'هل يمكنني أن أطلب من مورد المنزل الذكي بياناتي أو محوها؟', a: 'عندما يكون المورد متحكّمًا في بياناتك الشخصية، تمنحك المادة 15 من GDPR حق الاطلاع، وتمنحك المادة 17 حق المحو وفق الشروط الواردة فيها. ابدأ بقناة الاتصال في سياسة الخصوصية لديه؛ وإن لم يُجدِ ذلك فقد تساعدك هيئة حماية البيانات في بلدك.' },
-          { q: 'كم ينبغي الاحتفاظ بتسجيلات الكاميرا؟', a: 'إذا انطبقت GDPR على كاميرتك، فتشير إرشادات EDPB إلى أن الأفضل أن تُمحى التسجيلات تلقائيًا بعد بضعة أيام، وأنه كلما طالت مدة التخزين (خصوصًا بعد 72 ساعة) لزم مزيد من التبرير. نافذة محو قصيرة وتلقائية هي الإعداد الافتراضي الأكثر أمانًا.' },
+          { q: 'كم ينبغي الاحتفاظ بتسجيلات الكاميرا؟', a: 'إذا انطبقت GDPR على كاميرتك، فتشير إرشادات EDPB إلى أنه في معظم الحالات (مثل رصد التخريب) ينبغي محو التسجيلات، ويفضَّل أن يتم ذلك تلقائيًا، بعد بضعة أيام، وأنه كلما طالت مدة التخزين (خصوصًا بعد 72 ساعة) لزم مزيد من التبرير. نافذة محو قصيرة وتلقائية هي الإعداد الافتراضي الأكثر أمانًا.' },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[مخاطر الخصوصية في المنزل الذكي](/ar/smart-home/smart-home-privacy-risks) — المخاطر التي تتجنبها الإعدادات المتوافقة مع GDPR',
+          '[مخاطر الخصوصية في المنزل الذكي](/ar/smart-home/smart-home-privacy-risks) — المخاطر التي تتجنبها الإعدادات التي تراعي GDPR',
           '[الدليل الكامل للمنزل الذكي المحلي](/ar/smart-home/local-smart-home-complete-guide) — بناء المكدس الخاص',
           '[ربط Ollama بـ Home Assistant](/ar/smart-home/home-assistant-ollama-integration) — ذكاء اصطناعي محلي، بلا معالج سحابي',
           '[ما هي نماذج اللغة المحلية](/ar/local-llms/what-are-local-llms) — عبر المجموعات: ذكاء اصطناعي محلي خاص',
@@ -408,7 +408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'بناء منزل ذكي خاص ومتوافق مع اللائحة الأوروبية لحماية البيانات GDPR (الاتحاد الأوروبي، 2026)',
+      headline: 'بناء منزل ذكي خاص يراعي اللائحة الأوروبية لحماية البيانات GDPR (الاتحاد الأوروبي، 2026)',
       description: 'المنزل الذكي الخاص وGDPR: ما الذي تغيّره المعالجة المحلية، وأين ينتهي استثناء الاستخدام المنزلي، وما يبقى مفتوحًا. دليل للاتحاد الأوروبي.',
       url: 'https://www.promptquorum.com/ar/smart-home/private-smart-home-gdpr',
       inLanguage: 'ar',
@@ -433,7 +433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'هل يمكن أن تخالف كاميرا الباب أو الكاميرا الخارجية GDPR؟', acceptedAnswer: { '@type': 'Answer', text: 'يمكن ذلك. وفق حكم Ryneš الصادر عن CJEU (في ظل التوجيه 95/46/EC) وإرشادات EDPB بشأن أجهزة الفيديو، فإن الكاميرا التي تسجّل باستمرار جزءًا من الشارع أو ملكية الجار ليست عادةً نشاطًا منزليًا، وقد تسري عليك التزامات GDPR مثل الأساس القانوني والشفافية ومدد الاحتفاظ. وجّه الكاميرات نحو ملكيتك، وأخفِ المناطق العامة قدر الإمكان، واسأل هيئة حماية البيانات في بلدك أو مختصًا.' } },
         { '@type': 'Question', name: 'ما مواد ⁨GDPR⁩ الأهم للمنزل الذكي؟', acceptedAnswer: { '@type': 'Answer', text: 'أساساً المادة 5 (تقليل البيانات، تحديد مدة التخزين) والمادة 28 (عقود المعالِج) متى عالج مزوّد سحابي بياناتك. يخفّف الإعداد المحلي دون معالج خارجي هذه الالتزامات كثيراً، لكنه لا يلغي الالتزامات التي تسري إذا سجّلت خارج حدود ملكيتك.' } },
         { '@type': 'Question', name: 'هل يمكنني أن أطلب من مورد المنزل الذكي بياناتي أو محوها؟', acceptedAnswer: { '@type': 'Answer', text: 'عندما يكون المورد متحكّمًا في بياناتك الشخصية، تمنحك المادة 15 من GDPR حق الاطلاع، وتمنحك المادة 17 حق المحو وفق الشروط الواردة فيها. ابدأ بقناة الاتصال في سياسة الخصوصية لديه؛ وإن لم يُجدِ ذلك فقد تساعدك هيئة حماية البيانات في بلدك.' } },
-        { '@type': 'Question', name: 'كم ينبغي الاحتفاظ بتسجيلات الكاميرا؟', acceptedAnswer: { '@type': 'Answer', text: 'إذا انطبقت GDPR على كاميرتك، فتشير إرشادات EDPB إلى أن الأفضل أن تُمحى التسجيلات تلقائيًا بعد بضعة أيام، وأنه كلما طالت مدة التخزين (خصوصًا بعد 72 ساعة) لزم مزيد من التبرير. نافذة محو قصيرة وتلقائية هي الإعداد الافتراضي الأكثر أمانًا.' } },
+        { '@type': 'Question', name: 'كم ينبغي الاحتفاظ بتسجيلات الكاميرا؟', acceptedAnswer: { '@type': 'Answer', text: 'إذا انطبقت GDPR على كاميرتك، فتشير إرشادات EDPB إلى أنه في معظم الحالات (مثل رصد التخريب) ينبغي محو التسجيلات، ويفضَّل أن يتم ذلك تلقائيًا، بعد بضعة أيام، وأنه كلما طالت مدة التخزين (خصوصًا بعد 72 ساعة) لزم مزيد من التبرير. نافذة محو قصيرة وتلقائية هي الإعداد الافتراضي الأكثر أمانًا.' } },
       ],
     },
   },
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Ein lokales Smart Home kann die DSGVO-Datenminimierung unterstützen, doch Cloud-Funktionen, Fernzugriff und Außenkameras können Pflichten zurückbringen. Ein EU-Leitfaden.',
     readTime: '8 Min. Lesezeit',
     educationalLevel: 'Intermediate',
-    audience: 'EU-Haushalte, die ein datenschutzkonformes Smart Home wollen',
+    audience: 'EU-Haushalte, die ein datenschutzfreundliches Smart Home wollen',
     primaryTerm: 'GDPR private smart home',
     targetKeywords: [
       'dsgvo smart home datenschutz',
@@ -508,7 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Das unterstützt die DSGVO-Datenminimierung, macht ein Setup aber nicht von selbst rechtskonform',
           'Cloud-Geräte senden personenbezogene Daten an Hersteller-Server, wo der Hersteller als Auftragsverarbeiter oder Verantwortlicher agiert',
           'Die DSGVO nimmt rein private Nutzung aus, doch Kameras, die öffentlichen Raum oder Nachbargrundstücke erfassen, fallen nicht unter diese Ausnahme',
-          'Für Details konsultieren Sie für Ihre Situation eine Datenschutz-Fachperson',
+          'Dieser Leitfaden ist allgemeine Information und keine Rechtsberatung; fragen Sie für Ihre eigene Situation eine Datenschutz-Fachperson',
         ],
       },
       gdprHome: {
@@ -531,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Daten, die Sie nur innerhalb Ihres Zuhauses zu privaten Zwecken verarbeiten, können unter die Haushaltsausnahme fallen.',
           'Im Urteil Ryneš (C-212/13, 11. Dezember 2014) hat der EuGH entschieden, dass eine Kamera, die dauerhaft auch nur teilweise den öffentlichen Raum erfasst, keine rein familiäre Tätigkeit ist. Das Urteil erging noch zur Richtlinie 95/46/EG; die EDSA-Leitlinien übertragen die Überlegungen auf die DSGVO.',
           'Die Leitlinien des EDSA zu Videogeräten legen die Ausnahme eng aus. Ihr Beispiel ist eine Kamera, die einen eingezäunten Garten erfasst: Die Ausnahme kann nur greifen, wenn die Kamera auch nicht teilweise den öffentlichen Raum oder ein Nachbargrundstück erfasst – siehe [EDSA-Leitlinien 3/2019](https://www.edpb.europa.eu/documents/guideline/guidelines-32019-on-processing-of-personal-data-through-video-devices_de).',
-          'Die irische Datenschutzbehörde (DPC) meldete für 2024 insgesamt 157 Beschwerden über Aufnahmegeräte wie private Überwachungskameras und smarte Türklingeln und rät, öffentliche Gehwege, Straßen sowie Häuser und Gärten von Nachbarn nicht zu erfassen ([DPC-Fallstudie, englisch](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv)).',
+          'Die irische Datenschutzbehörde (DPC) meldete für 2024 insgesamt 157 Beschwerden über Aufnahmegeräte wie private Überwachungskameras und smarte Türklingeln und rät, öffentliche Gehwege, Straßen sowie Häuser und Gärten von Nachbarn nicht zu erfassen ([DPC-Fallstudie, englisch](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv/domestic-cctv)).',
           'Der Hersteller eines Cloud-Geräts bleibt für seine eigene Verarbeitung an die DSGVO gebunden (Erwägungsgrund 18 erfasst auch, wer die Mittel für die Verarbeitung zu familiären Tätigkeiten bereitstellt); Gesichtserkennung oder andere biometrische Funktionen unterliegen strengeren Regeln – wenden Sie sich an eine Datenschutz-Fachperson.',
         ],
       },
@@ -609,7 +609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Gilt die DSGVO überhaupt für mein eigenes Smart Home?', a: 'Bei rein privater Nutzung oft nicht: Die DSGVO nimmt die Verarbeitung durch natürliche Personen zu ausschließlich persönlichen oder familiären Tätigkeiten aus. Die Ausnahme wird jedoch eng ausgelegt – sie erfasst nicht einen Hersteller, der Ihre Daten in seiner Cloud verarbeitet, und kann entfallen, wenn eine Kamera öffentlichen Raum oder ein fremdes Grundstück aufnimmt.' },
           { q: 'Kann meine Türklingel- oder Außenkamera gegen die DSGVO verstoßen?', a: 'Das ist möglich. Nach dem EuGH-Urteil Ryneš (noch zur Richtlinie 95/46/EG ergangen) und den EDSA-Leitlinien zu Videogeräten ist eine Kamera, die dauerhaft einen Teil der Straße oder ein Nachbargrundstück aufzeichnet, in der Regel keine rein familiäre Tätigkeit; dann können DSGVO-Pflichten wie Rechtsgrundlage, Transparenz und Speicherfristen auch für Sie gelten. Richten Sie Kameras auf das eigene Grundstück, maskieren Sie öffentliche Bereiche nach Möglichkeit und fragen Sie Ihre Datenschutzaufsicht oder eine Fachperson.' },
           { q: 'Kann ich von einem Smart-Home-Hersteller meine Daten oder deren Löschung verlangen?', a: 'Ist ein Hersteller für Ihre personenbezogenen Daten Verantwortlicher, gibt Ihnen Art. 15 DSGVO ein Auskunftsrecht und Art. 17 unter den dort genannten Voraussetzungen ein Recht auf Löschung. Beginnen Sie mit dem Kontaktweg in der Datenschutzerklärung des Herstellers; hilft das nicht, kann Ihre Datenschutzaufsichtsbehörde weiterhelfen.' },
-          { q: 'Wie lange sollten Kameraaufnahmen gespeichert werden?', a: 'Gilt die DSGVO für Ihre Kamera, sollen Aufnahmen laut EDSA-Leitlinien idealerweise automatisch nach wenigen Tagen gelöscht werden; je länger die Speicherdauer (insbesondere über 72 Stunden), desto mehr Begründung ist nötig. Ein kurzes, automatisches Löschfenster ist die sicherere Voreinstellung.' },
+          { q: 'Wie lange sollten Kameraaufnahmen gespeichert werden?', a: 'Gilt die DSGVO für Ihre Kamera, sollen Aufnahmen laut EDSA-Leitlinien in den meisten Fällen (z. B. zur Erkennung von Vandalismus) nach wenigen Tagen, idealerweise automatisch, gelöscht werden; je länger die Speicherdauer (insbesondere über 72 Stunden), desto mehr Begründung ist nötig. Ein kurzes, automatisches Löschfenster ist die sicherere Voreinstellung.' },
           { q: 'Woran erkenne ich bei Smart-Home-Herstellern guten Datenschutz?', a: 'Prüfen Sie, ob die Datenschutzerklärung die Rolle des Herstellers (Auftragsverarbeiter oder Verantwortlicher) und den Speicherort nennt, ob sich die Geräte ohne Cloud-Konto lokal steuern lassen, ob eine Dauer für Sicherheitsupdates zugesagt wird und ob es einen Weg für Auskunft und Löschung gibt. Das ist keine Herstellerempfehlung; vergleichen Sie jeden Anbieter anhand seiner eigenen Angaben.' },
         ],
       },
@@ -654,7 +654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'Gilt die DSGVO überhaupt für mein eigenes Smart Home?', acceptedAnswer: { '@type': 'Answer', text: 'Bei rein privater Nutzung oft nicht: Die DSGVO nimmt die Verarbeitung durch natürliche Personen zu ausschließlich persönlichen oder familiären Tätigkeiten aus. Die Ausnahme wird jedoch eng ausgelegt – sie erfasst nicht einen Hersteller, der Ihre Daten in seiner Cloud verarbeitet, und kann entfallen, wenn eine Kamera öffentlichen Raum oder ein fremdes Grundstück aufnimmt.' } },
         { '@type': 'Question', name: 'Kann meine Türklingel- oder Außenkamera gegen die DSGVO verstoßen?', acceptedAnswer: { '@type': 'Answer', text: 'Das ist möglich. Nach dem EuGH-Urteil Ryneš (noch zur Richtlinie 95/46/EG ergangen) und den EDSA-Leitlinien zu Videogeräten ist eine Kamera, die dauerhaft einen Teil der Straße oder ein Nachbargrundstück aufzeichnet, in der Regel keine rein familiäre Tätigkeit; dann können DSGVO-Pflichten wie Rechtsgrundlage, Transparenz und Speicherfristen auch für Sie gelten. Richten Sie Kameras auf das eigene Grundstück, maskieren Sie öffentliche Bereiche nach Möglichkeit und fragen Sie Ihre Datenschutzaufsicht oder eine Fachperson.' } },
         { '@type': 'Question', name: 'Kann ich von einem Smart-Home-Hersteller meine Daten oder deren Löschung verlangen?', acceptedAnswer: { '@type': 'Answer', text: 'Ist ein Hersteller für Ihre personenbezogenen Daten Verantwortlicher, gibt Ihnen Art. 15 DSGVO ein Auskunftsrecht und Art. 17 unter den dort genannten Voraussetzungen ein Recht auf Löschung. Beginnen Sie mit dem Kontaktweg in der Datenschutzerklärung des Herstellers; hilft das nicht, kann Ihre Datenschutzaufsichtsbehörde weiterhelfen.' } },
-        { '@type': 'Question', name: 'Wie lange sollten Kameraaufnahmen gespeichert werden?', acceptedAnswer: { '@type': 'Answer', text: 'Gilt die DSGVO für Ihre Kamera, sollen Aufnahmen laut EDSA-Leitlinien idealerweise automatisch nach wenigen Tagen gelöscht werden; je länger die Speicherdauer (insbesondere über 72 Stunden), desto mehr Begründung ist nötig. Ein kurzes, automatisches Löschfenster ist die sicherere Voreinstellung.' } },
+        { '@type': 'Question', name: 'Wie lange sollten Kameraaufnahmen gespeichert werden?', acceptedAnswer: { '@type': 'Answer', text: 'Gilt die DSGVO für Ihre Kamera, sollen Aufnahmen laut EDSA-Leitlinien in den meisten Fällen (z. B. zur Erkennung von Vandalismus) nach wenigen Tagen, idealerweise automatisch, gelöscht werden; je länger die Speicherdauer (insbesondere über 72 Stunden), desto mehr Begründung ist nötig. Ein kurzes, automatisches Löschfenster ist die sicherere Voreinstellung.' } },
         { '@type': 'Question', name: 'Woran erkenne ich bei Smart-Home-Herstellern guten Datenschutz?', acceptedAnswer: { '@type': 'Answer', text: 'Prüfen Sie, ob die Datenschutzerklärung die Rolle des Herstellers (Auftragsverarbeiter oder Verantwortlicher) und den Speicherort nennt, ob sich die Geräte ohne Cloud-Konto lokal steuern lassen, ob eine Dauer für Sicherheitsupdates zugesagt wird und ob es einen Weg für Auskunft und Löschung gibt. Das ist keine Herstellerempfehlung; vergleichen Sie jeden Anbieter anhand seiner eigenen Angaben.' } },
       ],
     },
@@ -667,8 +667,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Local-First Smart Home',
     heroImage: '/images/private-smart-home-gdpr-overview-hero-es.webp',
-    title: 'Construir un Smart Home Privado Compatible con el RGPD (UE, 2026)',
-    seoTitle: 'Smart Home Privado Compatible con el RGPD (UE 2026)',
+    title: 'Construir un Smart Home Privado Respetuoso con el RGPD (UE, 2026)',
+    seoTitle: 'Smart Home Privado Respetuoso con el RGPD (UE 2026)',
     intro:
       'Un smart home local mantiene la mayor parte del procesamiento en tu propio hardware en casa. Eso apoya la minimización de datos del RGPD y elimina a los proveedores en la nube como encargados del tratamiento para las funciones que se ejecutan en local, pero no hace que una instalación cumpla la norma por sí sola. Esta guía centrada en la UE explica cómo se aplica el RGPD a los dispositivos conectados, dónde termina la exención doméstica, a dónde envían datos los dispositivos en la nube, qué deja abierto una instalación local y una lista de compra para una configuración privada.',
     metaDescription:
@@ -677,7 +677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Un smart home local puede apoyar la minimización de datos del RGPD, pero la nube, el acceso remoto y las cámaras exteriores pueden devolver obligaciones. Una guía UE.',
     readTime: '8 min de lectura',
     educationalLevel: 'Intermediate',
-    audience: 'Hogares de la UE que quieren un smart home conforme a la privacidad',
+    audience: 'Hogares de la UE que quieren un smart home que respete la privacidad',
     primaryTerm: 'GDPR private smart home',
     targetKeywords: [
       'rgpd smart home privacidad',
@@ -690,7 +690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**Un smart home local puede apoyar la minimización de datos del RGPD, porque los datos de dispositivos, voz y cámara pueden quedarse en tu hardware.** La nube, el acceso remoto y las cámaras que graban espacio público pueden devolver obligaciones.',
     quickAnswerTop: {
       es: {
-        question: '¿Es un smart home local compatible con el RGPD?',
+        question: '¿Ayuda un smart home local a respetar el RGPD?',
         answer:
           'Puede ayudar, pero no es automático. Procesar los datos de dispositivos, voz y cámara en tu propio hardware apoya la minimización de datos del RGPD y evita un encargado en la nube para esas funciones. Las funciones en la nube, el acceso remoto y las cámaras que graban el espacio público o la propiedad de un vecino pueden devolver obligaciones del RGPD.',
         bullets: [
@@ -730,7 +730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Esto apoya la minimización de datos del RGPD, pero no hace que una instalación cumpla la norma por sí sola',
           'Los dispositivos en la nube envían datos personales a servidores del fabricante, que actúa como encargado o como responsable',
           'El RGPD excluye el uso estrictamente doméstico, pero las cámaras que graban el espacio público o la propiedad de un vecino quedan fuera de esa exención',
-          'Para detalles, consulta a un profesional de protección de datos para tu situación',
+          'Esta guía es información general y no asesoramiento jurídico; consulta a un profesional de la protección de datos sobre tu propia situación',
         ],
       },
       gdprHome: {
@@ -753,7 +753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los datos que tratas solo dentro de tu casa con fines privados pueden quedar bajo la exención doméstica.',
           'En el asunto Ryneš (C-212/13, 11 de diciembre de 2014), el TJUE declaró que una cámara que graba de forma continua, aunque sea parcialmente, un espacio público no es una actividad puramente doméstica. La sentencia se dictó bajo la Directiva 95/46/CE; las directrices del CEPD aplican el mismo razonamiento al RGPD.',
           'Las directrices del CEPD sobre dispositivos de vídeo interpretan la exención de forma restrictiva. Su ejemplo es una cámara que cubre un jardín vallado: la exención solo puede aplicarse si la cámara no alcanza, ni siquiera parcialmente, un espacio público o una propiedad vecina — véase [Directrices 3/2019 del CEPD](https://www.edpb.europa.eu/documents/guideline/guidelines-32019-on-processing-of-personal-data-through-video-devices_es).',
-          'La autoridad irlandesa de protección de datos (DPC) informó de 157 reclamaciones en 2024 sobre dispositivos de grabación como el CCTV doméstico y los timbres inteligentes, y aconseja no captar aceras ni calzadas públicas ni las casas y jardines de los vecinos ([estudio de caso de la DPC, en inglés](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv)).',
+          'La autoridad irlandesa de protección de datos (DPC) informó de 157 reclamaciones en 2024 sobre dispositivos de grabación como el CCTV doméstico y los timbres inteligentes, y aconseja no captar aceras ni calzadas públicas ni las casas y jardines de los vecinos ([estudio de caso de la DPC, en inglés](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv/domestic-cctv)).',
           'El fabricante de un dispositivo en la nube sigue sujeto al RGPD por su propio tratamiento (el considerando 18 incluye a quien proporciona los medios para el tratamiento doméstico), y el reconocimiento facial u otras funciones biométricas activan reglas más estrictas; consulta a un profesional de la protección de datos.',
         ],
       },
@@ -830,14 +830,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Puede mi timbre o mi cámara exterior infringir el RGPD?', a: 'Es posible. Según la sentencia Ryneš del TJUE (dictada bajo la Directiva 95/46/CE) y las directrices del CEPD sobre dispositivos de vídeo, una cámara que graba de forma continua parte de la calle o de la propiedad de un vecino generalmente no es una actividad doméstica, por lo que pueden aplicarse a ti obligaciones del RGPD como la base jurídica, la transparencia y los límites de conservación. Orienta las cámaras a tu propiedad, enmascara las zonas públicas cuando sea posible y consulta a tu autoridad nacional de protección de datos o a un profesional.' },
           { q: '¿Qué artículos del RGPD importan más en un hogar inteligente?', a: 'Principalmente el art. 5 (minimización de datos, limitación del plazo de conservación) y el art. 28 (encargados del tratamiento) cuando un proveedor en la nube trata sus datos. Una instalación local sin encargado externo reduce mucho estas obligaciones, aunque no elimina las que se aplican si graba fuera de su propiedad.' },
           { q: '¿Puedo pedir a un fabricante de smart home mis datos o su supresión?', a: 'Si el fabricante actúa como responsable de tus datos personales, el art. 15 del RGPD te da derecho de acceso y el art. 17 derecho de supresión en las condiciones que establece. Empieza por la vía de contacto de su política de privacidad; si no funciona, tu autoridad nacional de protección de datos puede ayudarte.' },
-          { q: '¿Cuánto tiempo deben conservarse las grabaciones de una cámara?', a: 'Si el RGPD se aplica a tu cámara, las directrices del CEPD indican que las grabaciones deberían borrarse idealmente de forma automática tras unos pocos días, y que cuanto más largo sea el plazo de conservación (sobre todo más allá de 72 horas), más justificación hace falta. Una ventana de borrado corta y automática es el ajuste por defecto más seguro.' },
+          { q: '¿Cuánto tiempo deben conservarse las grabaciones de una cámara?', a: 'Si el RGPD se aplica a tu cámara, las directrices del CEPD indican que, en la mayoría de los casos (por ejemplo, para detectar vandalismo), las grabaciones deberían borrarse, idealmente de forma automática, tras unos pocos días, y que cuanto más largo sea el plazo de conservación (sobre todo más allá de 72 horas), más justificación hace falta. Una ventana de borrado corta y automática es el ajuste por defecto más seguro.' },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Riesgos de privacidad del smart home](/es/smart-home/smart-home-privacy-risks) — los riesgos que evitan las configuraciones compatibles con el RGPD',
+          '[Riesgos de privacidad del smart home](/es/smart-home/smart-home-privacy-risks) — los riesgos que evitan las configuraciones respetuosas con el RGPD',
           '[La guía completa del smart home local](/es/smart-home/local-smart-home-complete-guide) — construir el stack privado',
           '[Conectar Ollama a Home Assistant](/es/smart-home/home-assistant-ollama-integration) — IA local, sin encargado en la nube',
           '[Qué son los LLM locales](/es/local-llms/what-are-local-llms) — entre clústeres: IA local privada',
@@ -848,7 +848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Construir un Smart Home Privado Compatible con el RGPD (UE, 2026)',
+      headline: 'Construir un Smart Home Privado Respetuoso con el RGPD (UE, 2026)',
       description: 'Smart home privado y RGPD: qué cambia el procesamiento local, dónde termina la exención doméstica y qué queda abierto. Guía de la UE con lista de compra.',
       url: 'https://www.promptquorum.com/es/smart-home/private-smart-home-gdpr',
       inLanguage: 'es',
@@ -873,7 +873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: '¿Puede mi timbre o mi cámara exterior infringir el RGPD?', acceptedAnswer: { '@type': 'Answer', text: 'Es posible. Según la sentencia Ryneš del TJUE (dictada bajo la Directiva 95/46/CE) y las directrices del CEPD sobre dispositivos de vídeo, una cámara que graba de forma continua parte de la calle o de la propiedad de un vecino generalmente no es una actividad doméstica, por lo que pueden aplicarse a ti obligaciones del RGPD como la base jurídica, la transparencia y los límites de conservación. Orienta las cámaras a tu propiedad, enmascara las zonas públicas cuando sea posible y consulta a tu autoridad nacional de protección de datos o a un profesional.' } },
         { '@type': 'Question', name: '¿Qué artículos del RGPD importan más en un hogar inteligente?', acceptedAnswer: { '@type': 'Answer', text: 'Principalmente el art. 5 (minimización de datos, limitación del plazo de conservación) y el art. 28 (encargados del tratamiento) cuando un proveedor en la nube trata sus datos. Una instalación local sin encargado externo reduce mucho estas obligaciones, aunque no elimina las que se aplican si graba fuera de su propiedad.' } },
         { '@type': 'Question', name: '¿Puedo pedir a un fabricante de smart home mis datos o su supresión?', acceptedAnswer: { '@type': 'Answer', text: 'Si el fabricante actúa como responsable de tus datos personales, el art. 15 del RGPD te da derecho de acceso y el art. 17 derecho de supresión en las condiciones que establece. Empieza por la vía de contacto de su política de privacidad; si no funciona, tu autoridad nacional de protección de datos puede ayudarte.' } },
-        { '@type': 'Question', name: '¿Cuánto tiempo deben conservarse las grabaciones de una cámara?', acceptedAnswer: { '@type': 'Answer', text: 'Si el RGPD se aplica a tu cámara, las directrices del CEPD indican que las grabaciones deberían borrarse idealmente de forma automática tras unos pocos días, y que cuanto más largo sea el plazo de conservación (sobre todo más allá de 72 horas), más justificación hace falta. Una ventana de borrado corta y automática es el ajuste por defecto más seguro.' } },
+        { '@type': 'Question', name: '¿Cuánto tiempo deben conservarse las grabaciones de una cámara?', acceptedAnswer: { '@type': 'Answer', text: 'Si el RGPD se aplica a tu cámara, las directrices del CEPD indican que, en la mayoría de los casos (por ejemplo, para detectar vandalismo), las grabaciones deberían borrarse, idealmente de forma automática, tras unos pocos días, y que cuanto más largo sea el plazo de conservación (sobre todo más allá de 72 horas), más justificación hace falta. Una ventana de borrado corta y automática es el ajuste por defecto más seguro.' } },
       ],
     },
   },
@@ -885,8 +885,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Local-First Smart Home',
     heroImage: '/images/private-smart-home-gdpr-overview-hero-ko.webp',
-    title: '개인정보 보호법(PIPA) 준수 프라이빗 스마트홈 구축 가이드 (한국, 2026)',
-    seoTitle: '개인정보 보호법 준수 스마트홈 한국 2026: 클라우드 없이',
+    title: '개인정보 보호법(PIPA)을 고려한 프라이빗 스마트홈 구축 가이드 (한국, 2026)',
+    seoTitle: '개인정보 보호법 고려 스마트홈 가이드 (한국 2026)',
     intro:
       '로컬 스마트홈은 대부분의 처리를 집 안의 자신의 하드웨어에서 수행하므로 데이터 최소화를 지원하고, 로컬로 실행되는 기능에서는 클라우드 업체가 처리수탁자로 개입하지 않습니다. 다만 그것만으로 개인정보 보호법(PIPA) 준수가 보장되지는 않습니다. 이 가이드는 PIPA가 스마트 기기에 어떻게 적용될 수 있는지, 가정 내 사용의 한계는 어디인지, 클라우드 기기가 데이터를 어디로 전송하는지, 로컬 구성이 다루지 못하는 부분은 무엇인지 설명하며, 프라이빗 스마트홈 구축을 위한 체크리스트를 제공합니다.',
     metaDescription:
@@ -895,7 +895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '로컬 스마트홈은 데이터 최소화를 지원할 수 있지만, 클라우드 기능·원격 접속·외부 카메라는 여전히 의무를 부를 수 있습니다. 한국 가이드.',
     readTime: '8분 분량',
     educationalLevel: 'Intermediate',
-    audience: '개인정보 보호에 맞는 스마트홈을 원하는 한국 가정',
+    audience: '개인정보 보호를 고려한 스마트홈을 원하는 한국 가정',
     primaryTerm: 'PIPA private smart home Korea',
     targetKeywords: [
       '개인정보 보호법 스마트홈 프라이버시',
@@ -948,7 +948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이는 PIPA의 데이터 최소화 원칙을 지원하지만, 그것만으로 구성이 법을 준수하게 되는 것은 아닙니다',
           '클라우드 기기는 개인 데이터를 제조사 서버로 전송하며, 제조사는 서비스에 따라 처리수탁자 또는 개인정보처리자가 됩니다',
           '순수한 가정 내 사용과, 공용 공간이나 이웃 공간을 촬영하는 카메라는 다르게 취급될 수 있습니다',
-          '구체적인 상황에 맞는 자세한 내용은 개인정보보호 전문가와 상담하십시오',
+          '이 가이드는 일반적인 정보이며 법률 자문이 아닙니다. 본인의 상황에 대해서는 개인정보보호 전문가와 상담하십시오',
         ],
       },
       gdprHome: {
@@ -959,7 +959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '스마트홈 데이터(재실, 녹음, 영상)는 PIPA 하에서 개인 데이터입니다.',
           '클라우드 처리에는 서비스에 따라 처리수탁자 또는 개인정보처리자인 제조사가 개입합니다.',
-          '2026년 3월 10일 공포된 개정 개인정보 보호법(법률 제21445호)은 2026년 9월 11일부터 시행됩니다. 뉴시스 보도에 따르면 개인정보보호위원회는 반복적이거나 중대한 위반에 대해 전체 매출액의 최대 10%까지 과징금을 부과할 수 있다고 밝혔으며, 이는 제조사 같은 사업자에게 해당합니다 ([국가법령정보센터](https://www.law.go.kr/법령/개인정보보호법), [뉴시스](https://www.newsis.com/view/NISX20260309_0003540588)).',
+          '2026년 3월 10일 공포된 개정 개인정보 보호법(법률 제21445호)은 2026년 9월 11일부터 시행 중입니다. 뉴시스 보도에 따르면 개인정보보호위원회는 반복적이거나 중대한 위반에 대해 전체 매출액의 최대 10%까지 과징금을 부과할 수 있다고 밝혔으며, 이는 제조사 같은 사업자에게 해당합니다 ([국가법령정보센터](https://www.law.go.kr/법령/개인정보보호법), [뉴시스](https://www.newsis.com/view/NISX20260309_0003540588)).',
           '로컬 처리는 로컬로 실행되는 기능에서 외부 수탁자 없이 데이터를 사용자 쪽에 둡니다.',
         ],
       },
@@ -1022,7 +1022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'checklist',
         title: '한국 체크리스트',
         content:
-          '**가정 데이터를 가능한 한 자신의 하드웨어에 유지하려면 로컬 지원 기기, 로컬 허브, 로컬 음성/AI를 우선시하십시오.** 표는 PIPA 관련 항목에서 클라우드와 로컬을 대조합니다. 이 가이드는 개인정보 보호법(PIPA)과 개인정보보호위원회(PIPC)에 초점을 맞추며, 2026년 개정법은 2026년 9월 11일부터 시행됩니다.',
+          '**가정 데이터를 가능한 한 자신의 하드웨어에 유지하려면 로컬 지원 기기, 로컬 허브, 로컬 음성/AI를 우선시하십시오.** 표는 PIPA 관련 항목에서 클라우드와 로컬을 대조합니다. 이 가이드는 개인정보 보호법(PIPA)과 개인정보보호위원회(PIPC)에 초점을 맞추며, 2026년 개정법은 2026년 9월 11일부터 시행 중입니다.',
         columns: ['항목', '클라우드 기기', '로컬 구성'],
         rows: [
           { '항목': '데이터 위치', '클라우드 기기': '제조사 데이터센터', '로컬 구성': '내 집, 클라우드 기능 포함' },
@@ -1049,7 +1049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[스마트홈 프라이버시 위험](/ko/smart-home/smart-home-privacy-risks) — PIPA 준수 구성이 방지하는 위험',
+          '[스마트홈 프라이버시 위험](/ko/smart-home/smart-home-privacy-risks) — PIPA를 고려한 구성이 방지하는 위험',
           '[로컬 스마트홈 완전 가이드](/ko/smart-home/local-smart-home-complete-guide) — 프라이빗 스택 구축',
           '[Ollama를 Home Assistant에 연결](/ko/smart-home/home-assistant-ollama-integration) — 로컬 AI, 클라우드 처리수탁자 없음',
           '[로컬 LLM이란?](/ko/local-llms/what-are-local-llms) — 클러스터 간: 로컬 프라이빗 AI',
@@ -1060,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '개인정보 보호법(PIPA) 준수 프라이빗 스마트홈 구축 가이드 (한국, 2026)',
+      headline: '개인정보 보호법(PIPA)을 고려한 프라이빗 스마트홈 구축 가이드 (한국, 2026)',
       description: '프라이빗 스마트홈과 개인정보 보호법(PIPA): 로컬 처리로 달라지는 점, 가정 내 사용의 한계, 남는 과제를 정리한 한국 가이드와 체크리스트.',
       url: 'https://www.promptquorum.com/ko/smart-home/private-smart-home-gdpr',
       inLanguage: 'ko',
@@ -1096,8 +1096,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Local-First Smart Home',
     heroImage: '/images/private-smart-home-gdpr-overview-hero-fr.webp',
-    title: 'Construire une Maison Connectée Privée Conforme au RGPD (UE, 2026)',
-    seoTitle: 'Maison Connectée Privée Conforme au RGPD (UE 2026)',
+    title: 'Construire une maison connectée privée respectueuse du RGPD (UE, 2026)',
+    seoTitle: 'Maison connectée privée respectueuse du RGPD (UE 2026)',
     intro:
       'Une maison connectée locale garde l\'essentiel du traitement sur votre propre matériel chez vous. Cela soutient la minimisation des données du RGPD et retire les fournisseurs cloud du rôle de sous-traitant pour les fonctions qui tournent en local, sans rendre une installation conforme à elle seule. Ce guide axé sur l\'UE explique comment le RGPD s\'applique aux appareils connectés, où s\'arrête l\'exception domestique, où les appareils cloud envoient les données, ce qu\'une installation locale laisse ouvert, et propose une liste d\'achat pour une configuration privée.',
     metaDescription:
@@ -1106,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Une maison connectée locale peut soutenir la minimisation des données du RGPD, mais le cloud, l\'accès à distance et les caméras extérieures peuvent ramener des obligations. Un guide UE.',
     readTime: '8 min de lecture',
     educationalLevel: 'Intermediate',
-    audience: 'Foyers de l\'UE voulant une maison connectée conforme à la vie privée',
+    audience: 'Foyers de l\'UE voulant une maison connectée respectueuse de la vie privée',
     primaryTerm: 'GDPR private smart home',
     targetKeywords: [
       'rgpd maison connectée vie privée',
@@ -1119,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**Une maison connectée locale peut soutenir la minimisation des données du RGPD, car les données d\'appareils, de voix et de caméra peuvent rester sur votre matériel.** Le cloud, l\'accès à distance et les caméras qui filment l\'espace public peuvent ramener des obligations.',
     quickAnswerTop: {
       fr: {
-        question: 'Une maison connectée locale est-elle conforme au RGPD ?',
+        question: 'Une maison connectée locale facilite-t-elle la conformité au RGPD ?',
         answer:
           'Cela peut aider, mais ce n\'est pas automatique. Traiter les données d\'appareils, de voix et de caméra sur votre propre matériel soutient la minimisation des données du RGPD et évite un sous-traitant cloud pour ces fonctions. Les fonctions cloud, l\'accès à distance et les caméras qui filment l\'espace public ou la propriété d\'un voisin peuvent ramener des obligations du RGPD.',
         bullets: [
@@ -1159,7 +1159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cela soutient la minimisation des données du RGPD, mais ne rend pas une installation conforme à elle seule',
           'Les appareils cloud envoient des données personnelles à des serveurs du fabricant, qui agit comme sous-traitant ou comme responsable de traitement',
           'Le RGPD exclut l\'usage strictement domestique, mais les caméras qui filment l\'espace public ou la propriété d\'un voisin sortent de cette exception',
-          'Pour les détails, consultez un professionnel de la protection des données pour votre situation',
+          'Ce guide est une information générale et non un conseil juridique ; interrogez un professionnel de la protection des données sur votre propre situation',
         ],
       },
       gdprHome: {
@@ -1182,7 +1182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les données que vous traitez uniquement chez vous, à des fins privées, peuvent relever de l\'exception domestique.',
           'Dans l\'arrêt Ryneš (C-212/13, 11 décembre 2014), la CJUE a jugé qu\'une caméra qui enregistre en continu, même partiellement, l\'espace public n\'est pas une activité purement domestique. Cet arrêt a été rendu sous la directive 95/46/CE ; les lignes directrices du CEPD reprennent le même raisonnement pour le RGPD.',
           'Les lignes directrices du CEPD sur les dispositifs vidéo interprètent l\'exception de façon restrictive. Leur exemple est une caméra qui couvre un jardin clos : l\'exception ne peut s\'appliquer que si la caméra ne s\'étend pas, même partiellement, à l\'espace public ou à une propriété voisine — voir [Lignes directrices 3/2019 du CEPD](https://www.edpb.europa.eu/documents/guideline/guidelines-32019-on-processing-of-personal-data-through-video-devices_fr).',
-          'L\'autorité irlandaise de protection des données (DPC) a fait état de 157 plaintes en 2024 sur des dispositifs d\'enregistrement tels que la vidéosurveillance domestique et les sonnettes connectées, et conseille de ne pas filmer les trottoirs et chaussées publics ni les maisons et jardins des voisins ([étude de cas de la DPC, en anglais](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv)).',
+          'L\'autorité irlandaise de protection des données (DPC) a fait état de 157 plaintes en 2024 sur des dispositifs d\'enregistrement tels que la vidéosurveillance domestique et les sonnettes connectées, et conseille de ne pas filmer les trottoirs et chaussées publics ni les maisons et jardins des voisins ([étude de cas de la DPC, en anglais](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv/domestic-cctv)).',
           'Le fabricant d\'un appareil cloud reste soumis au RGPD pour son propre traitement (le considérant 18 vise aussi ceux qui fournissent les moyens du traitement domestique), et la reconnaissance faciale ou d\'autres fonctions biométriques déclenchent des règles plus strictes ; consultez un professionnel de la protection des données.',
         ],
       },
@@ -1259,14 +1259,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ma sonnette ou ma caméra extérieure peut-elle enfreindre le RGPD ?', a: 'C\'est possible. Selon l\'arrêt Ryneš de la CJUE (rendu sous la directive 95/46/CE) et les lignes directrices du CEPD sur les dispositifs vidéo, une caméra qui filme en continu une partie de la rue ou la propriété d\'un voisin n\'est en général pas une activité domestique ; des obligations telles que la base légale, la transparence et la durée de conservation peuvent alors vous incomber. Orientez les caméras vers votre propriété, masquez les zones publiques si possible et interrogez votre autorité nationale de protection des données ou un professionnel.' },
           { q: 'Quels articles du RGPD comptent le plus pour une maison connectée ?', a: 'Principalement l\'art. 5 (minimisation des données, limitation de la conservation) et l\'art. 28 (contrats de sous-traitance) dès qu\'un fournisseur cloud traite vos données. Une installation locale sans sous-traitant externe réduit nettement ces obligations, sans supprimer celles qui s\'appliquent si vous filmez au-delà de votre propriété.' },
           { q: 'Puis-je demander à un fabricant mes données ou leur effacement ?', a: 'Lorsqu\'un fabricant agit comme responsable de traitement de vos données personnelles, l\'art. 15 du RGPD vous donne un droit d\'accès et l\'art. 17 un droit à l\'effacement dans les conditions qu\'il fixe. Commencez par la voie de contact de sa politique de confidentialité ; en cas d\'échec, votre autorité nationale de protection des données peut vous aider.' },
-          { q: 'Combien de temps conserver les enregistrements d\'une caméra ?', a: 'Si le RGPD s\'applique à votre caméra, les lignes directrices du CEPD indiquent que les enregistrements devraient idéalement être effacés automatiquement après quelques jours, et que plus la durée de conservation est longue (surtout au-delà de 72 heures), plus il faut de justification. Une fenêtre d\'effacement courte et automatique est le réglage par défaut le plus sûr.' },
+          { q: 'Combien de temps conserver les enregistrements d\'une caméra ?', a: 'Si le RGPD s\'applique à votre caméra, les lignes directrices du CEPD indiquent que, dans la plupart des cas (par exemple pour détecter du vandalisme), les enregistrements devraient être effacés, idéalement de façon automatique, après quelques jours, et que plus la durée de conservation est longue (surtout au-delà de 72 heures), plus il faut de justification. Une fenêtre d\'effacement courte et automatique est le réglage par défaut le plus sûr.' },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Risques de confidentialité de la maison connectée](/fr/smart-home/smart-home-privacy-risks) — les risques que les configurations conformes au RGPD évitent',
+          '[Risques de confidentialité de la maison connectée](/fr/smart-home/smart-home-privacy-risks) — les risques que les configurations respectueuses du RGPD évitent',
           '[Le guide complet de la maison connectée locale](/fr/smart-home/local-smart-home-complete-guide) — construire le stack privé',
           '[Connecter Ollama à Home Assistant](/fr/smart-home/home-assistant-ollama-integration) — IA locale, pas de sous-traitant cloud',
           '[Qu\'est-ce qu\'un LLM local](/fr/local-llms/what-are-local-llms) — inter-clusters : IA locale privée',
@@ -1277,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Construire une Maison Connectée Privée Conforme au RGPD (UE, 2026)',
+      headline: 'Construire une maison connectée privée respectueuse du RGPD (UE, 2026)',
       description: 'Maison connectée privée et RGPD : ce que change le traitement local, où s\'arrête l\'exception domestique et ce qui reste ouvert. Guide UE, liste d\'achat.',
       url: 'https://www.promptquorum.com/fr/smart-home/private-smart-home-gdpr',
       inLanguage: 'fr',
@@ -1302,7 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'Ma sonnette ou ma caméra extérieure peut-elle enfreindre le RGPD ?', acceptedAnswer: { '@type': 'Answer', text: 'C\'est possible. Selon l\'arrêt Ryneš de la CJUE (rendu sous la directive 95/46/CE) et les lignes directrices du CEPD sur les dispositifs vidéo, une caméra qui filme en continu une partie de la rue ou la propriété d\'un voisin n\'est en général pas une activité domestique ; des obligations telles que la base légale, la transparence et la durée de conservation peuvent alors vous incomber. Orientez les caméras vers votre propriété, masquez les zones publiques si possible et interrogez votre autorité nationale de protection des données ou un professionnel.' } },
         { '@type': 'Question', name: 'Quels articles du RGPD comptent le plus pour une maison connectée ?', acceptedAnswer: { '@type': 'Answer', text: 'Principalement l\'art. 5 (minimisation des données, limitation de la conservation) et l\'art. 28 (contrats de sous-traitance) dès qu\'un fournisseur cloud traite vos données. Une installation locale sans sous-traitant externe réduit nettement ces obligations, sans supprimer celles qui s\'appliquent si vous filmez au-delà de votre propriété.' } },
         { '@type': 'Question', name: 'Puis-je demander à un fabricant mes données ou leur effacement ?', acceptedAnswer: { '@type': 'Answer', text: 'Lorsqu\'un fabricant agit comme responsable de traitement de vos données personnelles, l\'art. 15 du RGPD vous donne un droit d\'accès et l\'art. 17 un droit à l\'effacement dans les conditions qu\'il fixe. Commencez par la voie de contact de sa politique de confidentialité ; en cas d\'échec, votre autorité nationale de protection des données peut vous aider.' } },
-        { '@type': 'Question', name: 'Combien de temps conserver les enregistrements d\'une caméra ?', acceptedAnswer: { '@type': 'Answer', text: 'Si le RGPD s\'applique à votre caméra, les lignes directrices du CEPD indiquent que les enregistrements devraient idéalement être effacés automatiquement après quelques jours, et que plus la durée de conservation est longue (surtout au-delà de 72 heures), plus il faut de justification. Une fenêtre d\'effacement courte et automatique est le réglage par défaut le plus sûr.' } },
+        { '@type': 'Question', name: 'Combien de temps conserver les enregistrements d\'une caméra ?', acceptedAnswer: { '@type': 'Answer', text: 'Si le RGPD s\'applique à votre caméra, les lignes directrices du CEPD indiquent que, dans la plupart des cas (par exemple pour détecter du vandalisme), les enregistrements devraient être effacés, idéalement de façon automatique, après quelques jours, et que plus la durée de conservation est longue (surtout au-delà de 72 heures), plus il faut de justification. Une fenêtre d\'effacement courte et automatique est le réglage par défaut le plus sûr.' } },
       ],
     },
   },
@@ -1315,7 +1315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Local-First Smart Home',
     heroImage: '/images/private-smart-home-gdpr-overview-hero-ja.webp',
     title: 'GDPR に配慮したプライベートなスマートホームを作る（EU・2026）',
-    seoTitle: 'GDPR 対応のプライベートなスマートホーム（EU 2026）',
+    seoTitle: 'GDPR に配慮したプライベートスマートホーム（EU 2026）',
     intro:
       'ローカルスマートホームは、処理の大部分を自宅の自分のハードウェアで行います。これにより GDPR のデータ最小化をサポートでき、ローカルで動く機能についてはクラウド事業者が処理者として関与しなくなりますが、それだけで構成が適法になるわけではありません。本 EU 向けガイドは、GDPR が接続機器にどう適用されるか、家庭内活動の例外がどこで終わるか、クラウド機器がどこへデータを送るか、ローカル構成で残る課題は何かを説明し、プライベートな構成のための購入チェックリストを示します。',
     metaDescription:
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ローカルスマートホームは GDPR のデータ最小化をサポートできますが、クラウド機能・遠隔アクセス・屋外カメラでは義務が生じ得ます。EU ガイド。',
     readTime: '8分で読める',
     educationalLevel: 'Intermediate',
-    audience: 'プライバシーに準拠したスマートホームを望む EU の世帯',
+    audience: 'プライバシーに配慮したスマートホームを望む EU の世帯',
     primaryTerm: 'GDPR private smart home',
     targetKeywords: [
       'gdpr スマートホーム プライバシー',
@@ -1377,7 +1377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'これは GDPR のデータ最小化をサポートするが、それだけで構成が適法になるわけではない',
           'クラウド機器は個人データをメーカーのサーバーへ送り、メーカーはサービスにより処理者または管理者として動作する',
           'GDPR は純粋な家庭内利用を除外しますが、公共空間や隣家の敷地を撮影するカメラはその例外の対象外です',
-          '詳細は、あなたの状況についてデータ保護の専門家に相談してください',
+          '本ガイドは一般的な情報であり法的助言ではありません。ご自身の状況についてはデータ保護の専門家に相談してください',
         ],
       },
       gdprHome: {
@@ -1400,7 +1400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '自宅内だけで私的目的のために処理するデータは、家庭内活動の例外に当たり得ます。',
           'Ryneš 事件（C-212/13、2014年12月11日）で欧州司法裁判所（CJEU）は、公共空間を一部でも継続的に撮影するカメラは純粋な家庭内活動ではないと判断しました。この判決は旧データ保護指令（95/46/EC）の下で下されたもので、EDPB のガイドラインは同じ考え方を GDPR に当てはめています。',
           '欧州データ保護会議（EDPB）の映像機器ガイドラインは、この例外を狭く解釈します。例として、柵で囲まれた庭を撮影するカメラが挙げられ、例外が適用され得るのは、カメラが公共空間や隣接する敷地に部分的にも及ばない場合に限られます — [EDPB ガイドライン 3/2019](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-processing-personal-data-through-video_en) を参照。',
-          'アイルランドのデータ保護委員会（DPC）は、2024年に家庭用防犯カメラやスマートドアベルなどの録画機器について157件の苦情を受けたと報告し、公道や歩道、隣人の家や庭を撮影しないよう助言しています（[DPC の事例紹介、英語](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv)）。',
+          'アイルランドのデータ保護委員会（DPC）は、2024年に家庭用防犯カメラやスマートドアベルなどの録画機器について157件の苦情を受けたと報告し、公道や歩道、隣人の家や庭を撮影しないよう助言しています（[DPC の事例紹介、英語](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv/domestic-cctv)）。',
           'クラウド機器のメーカーは自社の処理について引き続き GDPR の拘束を受けます（前文第18項は、家庭内活動のための処理手段を提供する者にも言及しています）。顔認識などの生体認証機能にはより厳しい規則が適用されます — データ保護の専門家に相談してください。',
         ],
       },
@@ -1450,7 +1450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '第25条は、管理者にデータ保護バイデザインとバイデフォルトを求めています。機器を選ぶ際は、初期設定がメーカーとデータを共有しないか確認してください。',
           '機器・アプリ・クラウドサービスが別々の会社のものである場合、第26条（共同管理者）と第28条（処理者との契約）が責任の所在を左右し得ます。メーカーのプライバシーポリシーにその役割が書かれているはずです。',
           'GDPR のほかにも EU の規則が並行して適用されます：ePrivacy 指令第5条3項は端末に保存された情報へのアクセスを扱い、[EU データ法](https://digital-strategy.ec.europa.eu/en/policies/data-act)は2025年9月12日から適用され、サイバーレジリエンス法のメーカー向け報告義務は2026年9月11日から、主要な義務は2027年12月11日から適用されます（[欧州委員会](https://commission.europa.eu/news-and-media/news/safer-and-more-secure-digital-products-2026-09-11_en)）。',
-          '日本の事例：電子情報技術産業協会（JEITA）の「スマートホーム IoT データプライバシーガイドライン」（令和5年3月）は、家電・住設機器から集めたデータが個人情報に該当しない場合は個人情報保護法のルールは適用されないが、事業者が講ずべきプライバシー保護措置は多数あるとしています（[JEITA ガイドライン](https://home.jeita.or.jp/smarthome/pdf/smarthome-IoTdata-privacyguideline.pdf)）。住まい手向けの JEITA リーフレット（2021年3月）は、ソフトウェアアップデートで品質が維持される機器を選ぶこと、機器を廃棄・譲渡・解約する前に個人情報などのデータを消すことを挙げています。',
+          '日本の事例：電子情報技術産業協会（JEITA）の「スマートホーム IoT データプライバシーガイドライン」（令和5年3月）は、家電・住設機器から集めたデータが個人情報に該当しない場合は個人情報保護法のルールは適用されないが、事業者が講ずべきプライバシー保護措置は多数あるとしています（[JEITA ガイドライン](https://home.jeita.or.jp/smarthome/pdf/smarthome-IoTdata-privacyguideline.pdf)）。住まい手向けの [JEITA リーフレット](https://home.jeita.or.jp/smarthome/pdf/security/guideline_for_customers.pdf)（2021年3月）は、ソフトウェアアップデートで品質が維持される機器を選ぶこと、機器を廃棄・譲渡・解約する前に個人情報などのデータを消すことを挙げています。',
         ],
       },
       checklist: {
@@ -1474,11 +1474,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ローカルなら処理者がいないということですか？', a: '自分のハードウェアだけで動く機能には、外部の処理者はいません。遠隔アクセス、アップデート、クラウド連携にはメーカーが関わり得るため、各接続を確認してください。ローカル処理はデータ最小化をサポートしますが、それだけで構成が適法になるわけではありません。' },
           { q: '音声データは GDPR 上とくに問題ですか？', a: '音声録音は個人データです。個人を一意に識別するために使う場合にのみ、第9条の特別な種類（生体データ）になります。クラウドアシスタントは録音をメーカーのサーバーで処理します。ローカルの音声認識（Whisper）と音声合成（Piper）を使えば、その処理を機器上に保てます。' },
           { q: 'EU でホストされるスマートホームの選択肢はありますか？', a: 'ローカルファースト構成は、ローカルで動く機能がホスティングの所在に依存しないため、一般にプライバシー面で強い選択肢の一つです。利用するクラウド機能については、提供者がどこでデータを処理するかを確認し、具体的なニーズはデータ保護の専門家に相談してください。' },
-          { q: '自分のスマートホームに GDPR は適用されますか？', a: '純粋に私的な利用では適用されないことが多いです。GDPR は、自然人が純粋に個人的または家庭内の活動として行う処理を除外しています。ただし例外は狭く解釈され、クラウドでデータを処理するメーカーには及ばず、カメラが公共空間や隣家の敷地を撮影する場合は適用外になり得ます。' },
+          { q: '自分のスマートホームに GDPR は適用されますか？', a: '純粋に私的な利用では適用されないことが多いです。GDPR は、自然人が純粋に個人的または家庭内の活動として行う処理を除外しています。ただし例外は狭く解釈され、クラウドでデータを処理するメーカーには及ばず、カメラが公共空間や隣家の敷地を撮影する場合は、この例外が適用されなくなることがあります。' },
           { q: 'ドアホンや屋外カメラは GDPR に違反することがありますか？', a: 'あり得ます。CJEU の Ryneš 判決（旧データ保護指令 95/46/EC の下で下された）と EDPB の映像機器ガイドラインによれば、道路の一部や隣家の敷地を継続的に撮影するカメラは通常、家庭内活動に当たらず、法的根拠・透明性・保存期間といった GDPR 上の義務が自分にも及ぶ可能性があります。カメラは自分の敷地に向け、可能なら公共エリアをマスクし、各国のデータ保護当局または専門家に確認してください。' },
           { q: 'スマートホームで特に重要な GDPR の条文は何ですか？', a: '主に第5条（データ最小化、保存制限）と第28条（処理者との契約）で、クラウド事業者がデータを処理する場合に問題となります。外部処理者のいないローカル構成はこれらの義務を大きく減らしますが、自分の敷地外を撮影する場合の義務まではなくなりません。' },
           { q: 'スマートホームのメーカーに自分のデータや削除を求められますか？', a: 'メーカーが自分の個人データの管理者である場合、GDPR 第15条はアクセス権を、第17条は所定の条件の下での消去権を与えます。まずメーカーのプライバシーポリシーにある連絡窓口を使い、解決しない場合は各国のデータ保護当局に相談してください。' },
-          { q: 'カメラの映像はどれくらい保存すべきですか？', a: 'GDPR が自分のカメラに適用される場合、EDPB のガイドラインは、映像は理想的には数日後に自動的に消去すべきであり、保存期間が長いほど（特に72時間を超える場合）より多くの正当化が必要になるとしています。短い自動削除の期間を設定するのが、より安全な初期設定です。' },
+          { q: 'カメラの映像はどれくらい保存すべきですか？', a: 'GDPR が自分のカメラに適用される場合、EDPB のガイドラインは、映像は、ほとんどの場合（たとえば破壊行為の検知が目的の場合）、数日後に、できれば自動的に消去すべきであり、保存期間が長いほど（特に72時間を超える場合）より多くの正当化が必要になるとしています。短い自動削除の期間を設定するのが、より安全な初期設定です。' },
         ],
       },
       relatedReading: {
@@ -1517,11 +1517,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'ローカルなら処理者がいないということですか？', acceptedAnswer: { '@type': 'Answer', text: '自分のハードウェアだけで動く機能には、外部の処理者はいません。遠隔アクセス、アップデート、クラウド連携にはメーカーが関わり得るため、各接続を確認してください。ローカル処理はデータ最小化をサポートしますが、それだけで構成が適法になるわけではありません。' } },
         { '@type': 'Question', name: '音声データは GDPR 上とくに問題ですか？', acceptedAnswer: { '@type': 'Answer', text: '音声録音は個人データです。個人を一意に識別するために使う場合にのみ、第9条の特別な種類（生体データ）になります。クラウドアシスタントは録音をメーカーのサーバーで処理します。ローカルの音声認識（Whisper）と音声合成（Piper）を使えば、その処理を機器上に保てます。' } },
         { '@type': 'Question', name: 'EU でホストされるスマートホームの選択肢はありますか？', acceptedAnswer: { '@type': 'Answer', text: 'ローカルファースト構成は、ローカルで動く機能がホスティングの所在に依存しないため、一般にプライバシー面で強い選択肢の一つです。利用するクラウド機能については、提供者がどこでデータを処理するかを確認し、具体的なニーズはデータ保護の専門家に相談してください。' } },
-        { '@type': 'Question', name: '自分のスマートホームに GDPR は適用されますか？', acceptedAnswer: { '@type': 'Answer', text: '純粋に私的な利用では適用されないことが多いです。GDPR は、自然人が純粋に個人的または家庭内の活動として行う処理を除外しています。ただし例外は狭く解釈され、クラウドでデータを処理するメーカーには及ばず、カメラが公共空間や隣家の敷地を撮影する場合は適用外になり得ます。' } },
+        { '@type': 'Question', name: '自分のスマートホームに GDPR は適用されますか？', acceptedAnswer: { '@type': 'Answer', text: '純粋に私的な利用では適用されないことが多いです。GDPR は、自然人が純粋に個人的または家庭内の活動として行う処理を除外しています。ただし例外は狭く解釈され、クラウドでデータを処理するメーカーには及ばず、カメラが公共空間や隣家の敷地を撮影する場合は、この例外が適用されなくなることがあります。' } },
         { '@type': 'Question', name: 'ドアホンや屋外カメラは GDPR に違反することがありますか？', acceptedAnswer: { '@type': 'Answer', text: 'あり得ます。CJEU の Ryneš 判決（旧データ保護指令 95/46/EC の下で下された）と EDPB の映像機器ガイドラインによれば、道路の一部や隣家の敷地を継続的に撮影するカメラは通常、家庭内活動に当たらず、法的根拠・透明性・保存期間といった GDPR 上の義務が自分にも及ぶ可能性があります。カメラは自分の敷地に向け、可能なら公共エリアをマスクし、各国のデータ保護当局または専門家に確認してください。' } },
         { '@type': 'Question', name: 'スマートホームで特に重要な GDPR の条文は何ですか？', acceptedAnswer: { '@type': 'Answer', text: '主に第5条（データ最小化、保存制限）と第28条（処理者との契約）で、クラウド事業者がデータを処理する場合に問題となります。外部処理者のいないローカル構成はこれらの義務を大きく減らしますが、自分の敷地外を撮影する場合の義務まではなくなりません。' } },
         { '@type': 'Question', name: 'スマートホームのメーカーに自分のデータや削除を求められますか？', acceptedAnswer: { '@type': 'Answer', text: 'メーカーが自分の個人データの管理者である場合、GDPR 第15条はアクセス権を、第17条は所定の条件の下での消去権を与えます。まずメーカーのプライバシーポリシーにある連絡窓口を使い、解決しない場合は各国のデータ保護当局に相談してください。' } },
-        { '@type': 'Question', name: 'カメラの映像はどれくらい保存すべきですか？', acceptedAnswer: { '@type': 'Answer', text: 'GDPR が自分のカメラに適用される場合、EDPB のガイドラインは、映像は理想的には数日後に自動的に消去すべきであり、保存期間が長いほど（特に72時間を超える場合）より多くの正当化が必要になるとしています。短い自動削除の期間を設定するのが、より安全な初期設定です。' } },
+        { '@type': 'Question', name: 'カメラの映像はどれくらい保存すべきですか？', acceptedAnswer: { '@type': 'Answer', text: 'GDPR が自分のカメラに適用される場合、EDPB のガイドラインは、映像は、ほとんどの場合（たとえば破壊行為の検知が目的の場合）、数日後に、できれば自動的に消去すべきであり、保存期間が長いほど（特に72時間を超える場合）より多くの正当化が必要になるとしています。短い自動削除の期間を設定するのが、より安全な初期設定です。' } },
       ],
     },
   },
@@ -1533,8 +1533,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Local-First Smart Home',
     heroImage: '/images/private-smart-home-gdpr-overview-hero-pt.webp',
-    title: 'Construir uma Casa Inteligente Privada Compatível com GDPR/LGPD (2026)',
-    seoTitle: 'Casa Inteligente Privada Compatível com GDPR/LGPD (2026)',
+    title: 'Construir uma Casa Inteligente Privada que Respeita o GDPR/LGPD (2026)',
+    seoTitle: 'Casa Inteligente Privada que Respeita o GDPR/LGPD (2026)',
     intro:
       'Uma casa inteligente local mantém a maior parte do processamento no seu próprio hardware em casa. Isso apoia a minimização de dados e tira os provedores na nuvem do papel de operador nas funções que rodam localmente, mas não torna uma configuração conforme por si só. Este guia explica como o GDPR (na UE) e a LGPD (no Brasil) se aplicam a dispositivos conectados, onde termina a exceção doméstica, para onde os dispositivos na nuvem enviam dados, o que uma configuração local deixa em aberto, e oferece uma lista de compra para uma configuração privada.',
     metaDescription:
@@ -1543,7 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Uma casa inteligente local pode apoiar a minimização de dados do GDPR/LGPD, mas nuvem, acesso remoto e câmeras externas podem trazer deveres de volta.',
     readTime: '8 min de leitura',
     educationalLevel: 'Intermediate',
-    audience: 'Famílias que querem uma casa inteligente conforme à privacidade',
+    audience: 'Famílias que querem uma casa inteligente que respeite a privacidade',
     primaryTerm: 'GDPR private smart home',
     targetKeywords: [
       'lgpd casa inteligente privacidade',
@@ -1596,7 +1596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Isso apoia a minimização de dados do GDPR/LGPD, mas não torna uma configuração conforme por si só',
           'Dispositivos na nuvem enviam dados pessoais a servidores do fabricante, que atua como operador ou como controlador',
           'O GDPR e a LGPD excluem o uso estritamente doméstico, mas câmeras que gravam espaço público ou a propriedade de um vizinho ficam fora dessa exceção',
-          'Para detalhes, consulte um profissional de proteção de dados para a sua situação',
+          'Este guia é informação geral e não aconselhamento jurídico; consulte um profissional de proteção de dados sobre a sua própria situação',
         ],
       },
       gdprHome: {
@@ -1619,7 +1619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Dados que você trata apenas dentro de casa, para fins privados, podem ficar sob a exceção doméstica.',
           'No caso Ryneš (C-212/13, 11 de dezembro de 2014), o TJUE decidiu que uma câmera que grava continuamente, mesmo que parcialmente, um espaço público não é uma atividade puramente doméstica. A decisão foi proferida sob a Diretiva 95/46/CE; as diretrizes do CEPD aplicam o mesmo raciocínio ao GDPR.',
           'As diretrizes do CEPD sobre dispositivos de vídeo leem a exceção de forma restrita. O exemplo delas é uma câmera que cobre um jardim cercado: a exceção só pode se aplicar se a câmera não alcançar, nem parcialmente, um espaço público ou uma propriedade vizinha — veja as [Diretrizes 3/2019 do CEPD](https://www.edpb.europa.eu/documents/guideline/guidelines-32019-on-processing-of-personal-data-through-video-devices_pt).',
-          'A autoridade irlandesa de proteção de dados (DPC) relatou 157 reclamações em 2024 sobre dispositivos de gravação, como CFTV doméstico e campainhas inteligentes, e aconselha a não captar calçadas e vias públicas nem as casas e jardins dos vizinhos ([estudo de caso da DPC, em inglês](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv)).',
+          'A autoridade irlandesa de proteção de dados (DPC) relatou 157 reclamações em 2024 sobre dispositivos de gravação, como CFTV doméstico e campainhas inteligentes, e aconselha a não captar calçadas e vias públicas nem as casas e jardins dos vizinhos ([estudo de caso da DPC, em inglês](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv/domestic-cctv)).',
           'O fabricante de um dispositivo em nuvem continua sujeito à lei por seu próprio tratamento (o considerando 18 do GDPR alcança quem fornece os meios para o tratamento doméstico), e reconhecimento facial ou outros recursos biométricos acionam regras mais rigorosas; consulte um profissional de proteção de dados.',
         ],
       },
@@ -1696,14 +1696,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Minha campainha ou câmera externa pode violar o GDPR?', a: 'Pode. Segundo a decisão Ryneš do TJUE (proferida sob a Diretiva 95/46/CE) e as diretrizes do CEPD sobre dispositivos de vídeo, uma câmera que grava continuamente parte da rua ou a propriedade de um vizinho em geral não é atividade doméstica, e podem recair sobre você deveres como base legal, transparência e prazos de retenção. Aponte as câmeras para a sua propriedade, mascare áreas públicas quando possível e consulte a autoridade de proteção de dados (no Brasil, a ANPD) ou um profissional.' },
           { q: 'Quais artigos do GDPR mais importam para uma casa inteligente?', a: 'Principalmente o art. 5 (minimização de dados, limitação da conservação) e o art. 28 (operadores) quando um provedor em nuvem trata seus dados. Uma configuração local sem operador externo reduz bastante esses deveres, mas não elimina os que se aplicam se você grava fora da sua propriedade.' },
           { q: 'Posso pedir a um fabricante os meus dados ou a eliminação deles?', a: 'Quando o fabricante atua como controlador dos seus dados pessoais, o art. 15 do GDPR dá a você um direito de acesso e o art. 17 um direito de apagamento, nas condições que fixa. Comece pelo canal de contato da política de privacidade dele; se não resolver, a autoridade de proteção de dados do seu país pode ajudar.' },
-          { q: 'Por quanto tempo guardar as gravações de uma câmera?', a: 'Se o GDPR se aplica à sua câmera, as diretrizes do CEPD indicam que as gravações devem, idealmente, ser apagadas automaticamente após poucos dias, e que quanto mais longo o prazo de conservação (sobretudo acima de 72 horas), mais justificação é necessária. Uma janela de exclusão curta e automática é a configuração padrão mais segura.' },
+          { q: 'Por quanto tempo guardar as gravações de uma câmera?', a: 'Se o GDPR se aplica à sua câmera, as diretrizes do CEPD indicam que, na maioria dos casos (por exemplo, para detectar vandalismo), as gravações devem ser apagadas, idealmente de forma automática, após poucos dias, e que quanto mais longo o prazo de conservação (sobretudo acima de 72 horas), mais justificação é necessária. Uma janela de exclusão curta e automática é a configuração padrão mais segura.' },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Riscos de privacidade da casa inteligente](/pt/smart-home/smart-home-privacy-risks) — os riscos que as configurações compatíveis evitam',
+          '[Riscos de privacidade da casa inteligente](/pt/smart-home/smart-home-privacy-risks) — os riscos que as configurações que respeitam o GDPR/LGPD evitam',
           '[O guia completo da casa inteligente local](/pt/smart-home/local-smart-home-complete-guide) — construir o stack privado',
           '[Conectar o Ollama ao Home Assistant](/pt/smart-home/home-assistant-ollama-integration) — IA local, sem operador na nuvem',
           '[O que são LLMs locais](/pt/local-llms/what-are-local-llms) — entre clusters: IA local privada',
@@ -1714,7 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Construir uma Casa Inteligente Privada Compatível com GDPR/LGPD (2026)',
+      headline: 'Construir uma Casa Inteligente Privada que Respeita o GDPR/LGPD (2026)',
       description: 'Casa inteligente privada, GDPR e LGPD: o que o processamento local muda, onde termina a exceção doméstica e o que fica em aberto. Guia com checklist.',
       url: 'https://www.promptquorum.com/pt/smart-home/private-smart-home-gdpr',
       inLanguage: 'pt-BR',
@@ -1739,7 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'Minha campainha ou câmera externa pode violar o GDPR?', acceptedAnswer: { '@type': 'Answer', text: 'Pode. Segundo a decisão Ryneš do TJUE (proferida sob a Diretiva 95/46/CE) e as diretrizes do CEPD sobre dispositivos de vídeo, uma câmera que grava continuamente parte da rua ou a propriedade de um vizinho em geral não é atividade doméstica, e podem recair sobre você deveres como base legal, transparência e prazos de retenção. Aponte as câmeras para a sua propriedade, mascare áreas públicas quando possível e consulte a autoridade de proteção de dados (no Brasil, a ANPD) ou um profissional.' } },
         { '@type': 'Question', name: 'Quais artigos do GDPR mais importam para uma casa inteligente?', acceptedAnswer: { '@type': 'Answer', text: 'Principalmente o art. 5 (minimização de dados, limitação da conservação) e o art. 28 (operadores) quando um provedor em nuvem trata seus dados. Uma configuração local sem operador externo reduz bastante esses deveres, mas não elimina os que se aplicam se você grava fora da sua propriedade.' } },
         { '@type': 'Question', name: 'Posso pedir a um fabricante os meus dados ou a eliminação deles?', acceptedAnswer: { '@type': 'Answer', text: 'Quando o fabricante atua como controlador dos seus dados pessoais, o art. 15 do GDPR dá a você um direito de acesso e o art. 17 um direito de apagamento, nas condições que fixa. Comece pelo canal de contato da política de privacidade dele; se não resolver, a autoridade de proteção de dados do seu país pode ajudar.' } },
-        { '@type': 'Question', name: 'Por quanto tempo guardar as gravações de uma câmera?', acceptedAnswer: { '@type': 'Answer', text: 'Se o GDPR se aplica à sua câmera, as diretrizes do CEPD indicam que as gravações devem, idealmente, ser apagadas automaticamente após poucos dias, e que quanto mais longo o prazo de conservação (sobretudo acima de 72 horas), mais justificação é necessária. Uma janela de exclusão curta e automática é a configuração padrão mais segura.' } },
+        { '@type': 'Question', name: 'Por quanto tempo guardar as gravações de uma câmera?', acceptedAnswer: { '@type': 'Answer', text: 'Se o GDPR se aplica à sua câmera, as diretrizes do CEPD indicam que, na maioria dos casos (por exemplo, para detectar vandalismo), as gravações devem ser apagadas, idealmente de forma automática, após poucos dias, e que quanto mais longo o prazo de conservação (sobretudo acima de 72 horas), mais justificação é necessária. Uma janela de exclusão curta e automática é a configuração padrão mais segura.' } },
       ],
     },
   },
@@ -1751,8 +1751,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Local-First Smart Home',
     heroImage: '/images/private-smart-home-gdpr-overview-hero-zh.webp',
-    title: '构建符合 GDPR 的私密智能家居（欧盟，2026）',
-    seoTitle: '符合 GDPR 的私密智能家居（欧盟 2026）',
+    title: '构建对 GDPR 友好的私密智能家居（欧盟，2026）',
+    seoTitle: '对 GDPR 友好的私密智能家居（欧盟 2026）',
     intro:
       '本地智能家居把大部分处理保留在你自己家中的硬件上。这有助于 GDPR 的数据最小化，并让云厂商在本地运行的功能上不再充当处理方，但这本身并不能让配置自动合规。本面向欧盟的指南解释 GDPR 如何适用于联网设备、家庭豁免在哪里终止、云端设备把数据发往何处、本地配置仍留下哪些问题，并提供一份用于私密配置的购买清单。',
     metaDescription:
@@ -1761,7 +1761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '本地智能家居可以支持 GDPR 的数据最小化，但云端功能、远程访问和室外摄像头仍可能带来义务。一份欧盟指南。',
     readTime: '阅读约8分钟',
     educationalLevel: 'Intermediate',
-    audience: '希望拥有合规智能家居的欧盟家庭',
+    audience: '希望拥有对隐私友好的智能家居的欧盟家庭',
     primaryTerm: 'GDPR private smart home',
     targetKeywords: [
       'gdpr 智能家居 隐私',
@@ -1814,7 +1814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '这有助于 GDPR 的数据最小化，但本身并不能让配置自动合规',
           '云端设备把个人数据发往厂商服务器，厂商视服务而定充当处理方或控制方',
           'GDPR 排除纯粹的家庭使用，但拍摄公共空间或邻居房产的摄像头不在该豁免范围内',
-          '细节请就你的情况咨询数据保护专业人士',
+          '本指南仅为一般性信息，不构成法律意见；就你自己的情况，请咨询数据保护专业人士',
         ],
       },
       gdprHome: {
@@ -1837,7 +1837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '仅在自家范围内、出于私人目的处理的数据，可能属于家庭豁免。',
           '在 Ryneš 案（C-212/13，2014年12月11日）中，欧盟法院（CJEU）认定，持续拍摄哪怕只是部分公共空间的摄像头不属于纯粹的家庭活动。该案依据的是旧的 95/46/EC 指令；EDPB 指南把同样的推理适用于 GDPR。',
           '欧洲数据保护委员会（EDPB）的视频设备指南对该豁免作狭义解释。其示例是拍摄有围栏花园的摄像头：只有当摄像头连部分也未延伸到公共空间或邻居房产时，豁免才可能适用 — 参见 [EDPB 指南 3/2019](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-processing-personal-data-through-video_en)。',
-          '爱尔兰数据保护委员会（DPC）报告称，2024 年收到 157 起关于家用监控和智能门铃等录像设备的投诉，并建议不要拍摄公共人行道、道路，以及邻居的房屋和花园（[DPC 案例说明，英文](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv)）。',
+          '爱尔兰数据保护委员会（DPC）报告称，2024 年收到 157 起关于家用监控和智能门铃等录像设备的投诉，并建议不要拍摄公共人行道、道路，以及邻居的房屋和花园（[DPC 案例说明，英文](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv/domestic-cctv)）。',
           '云设备厂商对其自身的处理仍受 GDPR 约束（前言第 18 条涉及为家庭活动提供处理手段的一方），而人脸识别等生物识别功能适用更严格的规则；请咨询数据保护专业人士。',
         ],
       },
@@ -1914,14 +1914,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '我的门铃或室外摄像头会违反 GDPR 吗？', a: '有可能。根据 CJEU 的 Ryneš 判决（依据旧的 95/46/EC 指令作出）和 EDPB 的视频设备指南，持续拍摄部分街道或邻居房产的摄像头通常不属于家庭活动，法律依据、透明度和保存期限等 GDPR 义务可能适用于你。请让摄像头对准自家房产，尽可能遮蔽公共区域，并咨询本国数据保护机构或专业人士。' },
           { q: '智能家居最需要关注 GDPR 的哪些条款？', a: '主要是第5条（数据最小化、存储限制）和第28条（处理者协议），前提是云服务商处理您的数据。没有外部处理者的本地部署能大幅减轻这些义务，但不会消除您在自家范围之外拍摄时适用的义务。' },
           { q: '我可以向智能家居厂商索取我的数据或要求删除吗？', a: '如果厂商是你个人数据的控制方，GDPR 第 15 条赋予你访问权，第 17 条在其规定的条件下赋予你删除权。请先使用其隐私政策中的联系渠道；若无结果，你所在国的数据保护机构可以提供帮助。' },
-          { q: '摄像头录像应保存多久？', a: '如果 GDPR 适用于你的摄像头，EDPB 指南指出，录像最好在数天后自动删除；保存期越长（尤其超过 72 小时），所需的理由就越充分。设置较短的自动删除期限是更稳妥的默认做法。' },
+          { q: '摄像头录像应保存多久？', a: '如果 GDPR 适用于你的摄像头，EDPB 指南指出，在大多数情况下（例如为发现破坏行为），录像应在数天后删除，最好自动删除；保存期越长（尤其超过 72 小时），所需的理由就越充分。设置较短的自动删除期限是更稳妥的默认做法。' },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[智能家居隐私风险](/zh/smart-home/smart-home-privacy-risks) — 合规配置所规避的风险',
+          '[智能家居隐私风险](/zh/smart-home/smart-home-privacy-risks) — 对 GDPR 友好的配置所规避的风险',
           '[本地智能家居完整指南](/zh/smart-home/local-smart-home-complete-guide) — 构建私密堆栈',
           '[把 Ollama 连接到 Home Assistant](/zh/smart-home/home-assistant-ollama-integration) — 本地 AI，无云端处理方',
           '[什么是本地LLM](/zh/local-llms/what-are-local-llms) — 跨集群：私密本地 AI',
@@ -1932,7 +1932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '构建符合 GDPR 的私密智能家居（欧盟，2026）',
+      headline: '构建对 GDPR 友好的私密智能家居（欧盟，2026）',
       description: '私密智能家居与 GDPR：本地处理带来哪些变化、家庭豁免在哪里终止、哪些问题仍然存在。面向欧盟用户的完整指南，附购买清单、常见问题解答与安全注意事项。',
       url: 'https://www.promptquorum.com/zh/smart-home/private-smart-home-gdpr',
       inLanguage: 'zh',
@@ -1957,7 +1957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: '我的门铃或室外摄像头会违反 GDPR 吗？', acceptedAnswer: { '@type': 'Answer', text: '有可能。根据 CJEU 的 Ryneš 判决（依据旧的 95/46/EC 指令作出）和 EDPB 的视频设备指南，持续拍摄部分街道或邻居房产的摄像头通常不属于家庭活动，法律依据、透明度和保存期限等 GDPR 义务可能适用于你。请让摄像头对准自家房产，尽可能遮蔽公共区域，并咨询本国数据保护机构或专业人士。' } },
         { '@type': 'Question', name: '智能家居最需要关注 GDPR 的哪些条款？', acceptedAnswer: { '@type': 'Answer', text: '主要是第5条（数据最小化、存储限制）和第28条（处理者协议），前提是云服务商处理您的数据。没有外部处理者的本地部署能大幅减轻这些义务，但不会消除您在自家范围之外拍摄时适用的义务。' } },
         { '@type': 'Question', name: '我可以向智能家居厂商索取我的数据或要求删除吗？', acceptedAnswer: { '@type': 'Answer', text: '如果厂商是你个人数据的控制方，GDPR 第 15 条赋予你访问权，第 17 条在其规定的条件下赋予你删除权。请先使用其隐私政策中的联系渠道；若无结果，你所在国的数据保护机构可以提供帮助。' } },
-        { '@type': 'Question', name: '摄像头录像应保存多久？', acceptedAnswer: { '@type': 'Answer', text: '如果 GDPR 适用于你的摄像头，EDPB 指南指出，录像最好在数天后自动删除；保存期越长（尤其超过 72 小时），所需的理由就越充分。设置较短的自动删除期限是更稳妥的默认做法。' } },
+        { '@type': 'Question', name: '摄像头录像应保存多久？', acceptedAnswer: { '@type': 'Answer', text: '如果 GDPR 适用于你的摄像头，EDPB 指南指出，在大多数情况下（例如为发现破坏行为），录像应在数天后删除，最好自动删除；保存期越长（尤其超过 72 小时），所需的理由就越充分。设置较短的自动删除期限是更稳妥的默认做法。' } },
       ],
     },
   },
