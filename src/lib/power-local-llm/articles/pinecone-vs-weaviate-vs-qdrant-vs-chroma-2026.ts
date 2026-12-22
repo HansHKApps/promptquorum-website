@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliatePage: true,
     title: 'Pinecone vs Weaviate vs Qdrant vs Chroma: Vector Database Comparison (2026)',
     seoTitle: 'Pinecone vs Weaviate vs Qdrant vs Chroma Compared (2026)',
-    intro: 'Vector databases store embeddings and run similarity search for RAG (retrieval-augmented generation) pipelines. Pinecone, Weaviate, Qdrant, and Chroma solve that same problem with four different tradeoffs on self-hosting, pricing, and operational effort. This guide compares pricing, licenses, and deployment models across all four, read on each vendor\'s pricing page and in each project\'s repository on 22 December 2026, and notes that Chroma has announced the wind-down of its managed Chroma Cloud service.',
+    intro: 'Vector databases store embeddings and run similarity search for RAG (retrieval-augmented generation) pipelines. Pinecone, Weaviate, Qdrant, and Chroma solve that same problem with four different tradeoffs on self-hosting, pricing, and operational effort. This guide compares pricing, licenses, and deployment models across all four, as listed on each vendor\'s pricing page and in each project\'s repository, and notes that Chroma has announced the wind-down of its managed Chroma Cloud service.',
     metaDescription: 'Pinecone ($20/mo Builder), Weaviate Cloud ($45/mo Flex), Qdrant (free to self-host) and Chroma (open source) compared for RAG vector search in 2026.',
     publishDate: '2026-08-27',
     dateModified: '2026-12-22',
@@ -42,10 +42,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Use Qdrant if you can self-host and want a free tier (0.5 vCPU/1GB RAM/4GB disk; per Qdrant\'s documentation a credit card is required to create it and inactive clusters are suspended) plus a Rust-based engine. Use Pinecone if you want zero infrastructure management and are fine with cloud-only, usage-based billing starting at $20/month. Use Weaviate if you want a hybrid option with both self-hosted (BSD-3-Clause core) and managed cloud (from $45/month). Use Chroma if you are a solo developer or prototyping — it runs embedded in a Python process with no server at all; per Chroma, its managed Chroma Cloud is being wound down.',
         bullets: [
           'Qdrant: Rust, Apache 2.0, free self-hosted or a free cloud tier (0.5 vCPU/1GB RAM, card required)',
-          'Pinecone: cloud-only, no self-hosted option, Starter free tier (2GB storage) then $20/mo Builder or $50/mo Standard',
+          'Pinecone: cloud-only, no self-hosted edition, Starter free tier (2GB storage) then $20/mo Builder or $50/mo Standard',
           'Weaviate: Go, BSD-3-Clause core plus a key-gated Weaviate License for some features, free self-hosted or Weaviate Cloud from $45/mo (Flex)',
-          'Chroma: Python/Rust core, Apache 2.0, free self-hosted/embedded; per Chroma, Chroma Cloud is winding down (writes off 7 December 2026, reads off 22 December 2026)',
-          'Under 10,000 vectors and already on Postgres: use pgvector instead of any dedicated vector database',
+          'Chroma: Python/Rust core, Apache 2.0, free self-hosted/embedded; Chroma Cloud is winding down (per Chroma\'s notice, writes were disabled on 7 December 2026 and reads are disabled from 22 December 2026)',
+          'Under roughly 10,000 vectors and already on Postgres: use pgvector instead of any dedicated vector database',
         ],
         updatedDate: '2026-12-22',
       },
@@ -83,13 +83,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'A vector database stores the numerical "fingerprints" (embeddings) of your documents so an AI app can quickly find the most relevant ones — the retrieval half of RAG (retrieval-augmented generation).' },
         ],
         items: [
-          'Qdrant, Weaviate, and Chroma are open-source and free to self-host. Pinecone is cloud-only — there is no self-hosted Pinecone at any price.',
-          'Qdrant Cloud lists a free tier (0.5 vCPU / 1GB RAM / 4GB disk; pricing page read on 22 December 2026). Per Qdrant\'s documentation, creating a free cluster requires adding a credit card (it states you will not be charged), and inactive free clusters are suspended after 1 week and deleted after 4 weeks.',
+          'Qdrant, Weaviate, and Chroma are open-source and free to self-host. Pinecone has no downloadable self-hosted edition; per its pricing page the nearest option is Enterprise Bring Your Own Cloud, which runs in your own cloud account.',
+          'Qdrant Cloud lists a free tier (0.5 vCPU / 1GB RAM / 4GB disk). Per Qdrant\'s documentation, creating a free cluster requires adding a credit card (it states you will not be charged), and inactive free clusters are suspended after 1 week and deleted after 4 weeks.',
           'Pinecone Starter is free (2GB storage, 2M writes/mo, 1M reads/mo); paid tiers start at $20/month flat (Builder) or $50/month minimum usage (Standard).',
-          'Weaviate Cloud has an "Always free" tier (no credit card: 1 collection, up to 3 tenants, 100,000 objects, 1GB memory, 10GB disk, best-effort availability). The paid Flex tier starts at $45/month; Premium is sold through sales on a prepaid contract (weaviate.io/pricing, read on 22 December 2026).',
-          'Chroma has announced that its managed Chroma Cloud is being wound down: per Chroma, writes were disabled on 7 December 2026 and reads end on 22 December 2026. Open-source Chroma remains Apache 2.0, and Chroma says it has signed an agreement to join Replit.',
-          `GitHub stars, read on 22 December 2026 from each project's public API: Qdrant ${S.en('qdrant')}, Chroma ${S.en('chroma')}, Weaviate ${S.en('weaviate')}.`,
-          'Pinecone runs a real public content-creator Affiliate Program (listed on pinecone.io/partners, read on 22 December 2026) — Weaviate and Qdrant have company-facing partner/reseller programs only, not individual affiliate programs. PromptQuorum is not currently enrolled in any of them.',
+          'Weaviate Cloud has an "Always free" tier (no credit card: 1 collection, up to 3 tenants, 100,000 objects, 1GB memory, 10GB disk, best-effort availability). The paid Flex tier starts at $45/month; Premium is sold through sales on a prepaid contract ([weaviate.io/pricing](https://weaviate.io/pricing)).',
+          'Chroma has announced that its managed Chroma Cloud is being wound down: per Chroma, writes were disabled on 7 December 2026 and reads are disabled from 22 December 2026. Open-source Chroma remains Apache 2.0, and Chroma says it has signed an agreement to join Replit.',
+          `GitHub stars, from each project's public API: Qdrant ${S.en('qdrant')}, Chroma ${S.en('chroma')}, Weaviate ${S.en('weaviate')}.`,
+          'Pinecone runs a real public content-creator Affiliate Program (listed on [pinecone.io/partners](https://www.pinecone.io/partners/)). PromptQuorum found no individual affiliate program on the Weaviate and Qdrant partner pages it read on 22 December 2026. PromptQuorum is not currently enrolled in any affiliate program.',
         ],
       },
       howToChoose: {
@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'self-hosted-comparison',
         title: 'Self-Hosted Comparison: Qdrant vs Weaviate vs Chroma',
         content: [
-          '**Qdrant, Weaviate, and Chroma are all open-source and free to self-host — Pinecone has no self-hosted option at any price, so it is excluded from this table.** All three self-hostable options differ meaningfully on language, license, and deployment complexity.',
+          '**Qdrant, Weaviate, and Chroma are all open-source and free to self-host — Pinecone has no self-hosted edition, so it is excluded from this table.** All three self-hostable options differ meaningfully on language, license, and deployment complexity.',
         ],
         columns: ['Database', 'Language', 'License', 'Hybrid search', 'Setup difficulty'],
         rows: [
@@ -157,13 +157,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pinecone',
         title: 'Pinecone: Managed Cloud, No Self-Hosting',
         content: [
-          '**[Pinecone](https://www.pinecone.io/pricing/) is cloud-only — there is no self-hosted version at any price — but its free Starter tier and $20/month Builder tier make it a low-friction way to get a managed vector database running.** Prices read on [pinecone.io/pricing](https://www.pinecone.io/pricing/) on 22 December 2026.',
+          '**[Pinecone](https://www.pinecone.io/pricing/) is cloud-only — there is no self-hosted edition — but its free Starter tier and $20/month Builder tier make it a low-friction way to get a managed vector database running.** Prices read on [pinecone.io/pricing](https://www.pinecone.io/pricing/) on 22 December 2026.',
           'Starter (free): up to 2GB storage, 2M writes/month, 1M reads/month, one cloud region (AWS us-east-1), no monthly minimum. Builder: $20/month flat, up to 10GB storage, 5M writes/month, 2M reads/month, on AWS, Azure or GCP. Standard: $50/month minimum usage-based billing, $0.33/GB/month storage, $4–$4.50 per million write units, $16–$18 per million read units, egress at $0.10/GB beyond 100GB/month included, plus a 3-week trial listing $300 in credits. Enterprise: $500/month minimum, higher unit rates ($6–$6.75 per million write units, $24–$27 per million read units), a 99.95% uptime SLA (annual commitment), HIPAA included and higher-tier support. On Standard, HIPAA is a $190/month add-on; Standard and Enterprise unit prices vary by cloud and region. The pricing page lists no uptime SLA for Starter, Builder or Standard.',
           'Pinecone also offers Bring Your Own Cloud (BYOC) — Pinecone\'s software runs inside your own cloud account and VPC — which is the closest Pinecone gets to self-hosting, but it is a custom-priced enterprise product, not a free or low-cost self-hosted binary like Qdrant, Weaviate, or Chroma.',
-          'Pinecone runs a genuine public Affiliate Program for content creators and educators (listed on pinecone.io/partners, read on 22 December 2026, separate from its Solution Partner and Referral programs). This page uses plain product links to Pinecone with no current affiliate relationship — PromptQuorum is not currently enrolled in that program.',
+          'Pinecone runs a genuine public Affiliate Program for content creators and educators (listed on [pinecone.io/partners](https://www.pinecone.io/partners/), read on 22 December 2026, separate from its Solution Partner and Referral programs). This page uses plain product links to Pinecone with no current affiliate relationship — PromptQuorum is not currently enrolled in that program.',
         ],
         items: [
-          'Cloud-only — no self-hosted option at any price',
+          'Cloud-only — no self-hosted edition',
           'Starter (free): 2GB storage, 2M writes/mo, 1M reads/mo, no minimum',
           'Builder: $20/month flat, 10GB storage, 5M writes/mo, 2M reads/mo',
           'Standard: $50/month minimum, unlimited storage, usage-based beyond included volume',
@@ -181,7 +181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Weaviate](https://weaviate.io/pricing) is open-source (BSD-3-Clause core, plus a separate Weaviate License for a few key-gated features) and free to self-host, and Weaviate Cloud also offers an always-free tier (no credit card required) before the paid Flex plan; pricing page read on 22 December 2026.**',
           'Weaviate Cloud Free: $0, 1 collection, up to 3 tenants, 100,000 objects, 1GB memory, 10GB disk, best-effort availability, no backups. Flex: from $45/month, pay-as-you-go, shared infrastructure, 99.5% SLA, 7-day backup retention. Premium: sold via sales ("Contact sales") on a prepaid contract, 99.9% SLA (shared) or up to 99.95% (dedicated), HIPAA on Dedicated Cloud (AWS) only. Self-hosted Weaviate has no cost beyond your own infrastructure. Per the [LICENSE file on GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE), most code is BSD-3-Clause, but features in the repository\'s wl/ directory (for example shard self-recovery and deduplicated backups, per Weaviate) run only with a Weaviate License key.',
           `Weaviate's GitHub repository shows ${S.en('weaviate')} stars (public GitHub API, read on 22 December 2026), the smallest of the three open-source options here, though still an actively maintained project with regular releases.`,
-          'Weaviate has a company-facing partner ecosystem (Technology Alliance Partners, Systems Integrators, Value-Added Resellers) rather than an individual content-creator affiliate program — no per-referral commission structure was found on weaviate.io when this page was read on 22 December 2026.',
+          'Weaviate\'s [partner page](https://weaviate.io/partners) lists Platform Partners (including AWS, Google Cloud and Azure), Technology Partners and System Integrators, plus a "Register a Deal" option; PromptQuorum found no affiliate or per-referral commission program on that page on 22 December 2026.',
         ],
         items: [
           'Self-hosted: free, BSD-3-Clause core (some features need a Weaviate License key), no usage limit',
@@ -198,7 +198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Qdrant](https://qdrant.tech/pricing/) is open-source (Apache 2.0), written in Rust, and has a free Qdrant Cloud tier (0.5 vCPU / 1GB RAM / 4GB disk; pricing page read on 22 December 2026) with no fixed time limit, but per Qdrant\'s documentation a credit card is required to create it; inactive free clusters are suspended and later deleted (see below).** Self-hosting is free at any scale — you pay only for your own infrastructure.',
           'Free tier: 0.5 vCPU, 1GB RAM, 4GB disk, single-node cluster, free cloud inference with selected Qdrant-hosted models; Qdrant\'s documentation describes it as holding about 1M vectors of 768 dimensions. Standard: usage-based pricing beyond the free tier, dedicated resources, flexible scaling, 99.5% uptime SLA — Qdrant does not publish a flat monthly minimum for Standard, unlike Pinecone or Weaviate. Premium: minimum spend required (amount not published), SSO, private VPC links, 99.9% (single AZ) or 99.95% (multi-AZ) uptime SLA, 24/7 support with a 1-hour response SLA. Hybrid Cloud and Private Cloud: custom pricing for data-residency and regulatory needs.',
           `Qdrant's GitHub repository shows ${S.en('qdrant')} stars (PromptQuorum directory data, refreshed from GitHub's public API on 22 December 2026), the highest star count of the three open-source options. Qdrant announced a $50M Series B on 2026-03-12 ([Qdrant announcement](https://qdrant.tech/blog/series-b-announcement/)).`,
-          'Qdrant\'s partner page lists cloud infrastructure partners (AWS, Google Cloud, Microsoft Azure, Oracle Cloud, DigitalOcean, and others for managed deployment) and a startup discount program, not an individual content-creator affiliate program.',
+          'Qdrant\'s [partner page](https://qdrant.tech/partners/) lists AWS, Google Cloud and Microsoft Azure marketplace listings and a link to a Startup Program; PromptQuorum found no affiliate program on that page on 22 December 2026.',
         ],
         items: [
           'Self-hosted: free, Apache 2.0, unlimited',
@@ -217,13 +217,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chroma: Embedded, Solo-Developer Friendly',
         content: [
           '**[Chroma](https://www.trychroma.com/) is open-source (Apache 2.0, Python with a Rust core) and runs embedded directly inside a Python process with no separate database server, a quick path for a solo project or prototype.** Chroma has announced that its managed service, Chroma Cloud, is being wound down.',
-          'Per [Chroma\'s wind-down notice](https://www.trychroma.com/cloud-wind-down), Chroma Cloud writes were disabled on 7 December 2026 and reads end on 22 December 2026; the notice says the transition applies only to the existing Chroma Cloud service and that the Apache 2.0 licensed open-source project stays available (notice read on 22 December 2026). Chroma\'s former pricing page now redirects to this notice, so no Chroma Cloud tiers or prices are listed here.',
+          'Per [Chroma\'s wind-down notice](https://www.trychroma.com/cloud-wind-down), Chroma Cloud writes were disabled on 7 December 2026 and reads are disabled from 22 December 2026; the notice says the transition applies only to the existing Chroma Cloud service and that the Apache 2.0 licensed open-source project stays available (notice read on 22 December 2026). Chroma\'s former pricing page now redirects to this notice, so no Chroma Cloud tiers or prices are listed here.',
           'In its [announcement of 23 October 2026](https://www.trychroma.com/blog/chroma-joins-replit), Chroma said it has signed a definitive agreement to join Replit and that open-source Chroma will continue. Self-hosted or embedded use stays free, with no server required for local or single-process use; a client-server mode is also available for shared deployments.',
           `Chroma's GitHub repository shows ${S.en('chroma')} stars (PromptQuorum directory data, refreshed from GitHub's public API on 22 December 2026). Per Chroma's documentation, search covers dense, sparse and hybrid retrieval plus metadata filtering.`,
         ],
         items: [
           'Self-hosted/embedded: free, Apache 2.0, no server required for solo use',
-          'Chroma Cloud: winding down — writes disabled 7 December 2026, reads end 22 December 2026 (per Chroma)',
+          'Chroma Cloud: winding down — writes were disabled 7 December 2026, reads are disabled from 22 December 2026 (per Chroma)',
           'Chroma says it is joining Replit (announcement dated 23 October 2026)',
           'Open source stays Apache 2.0; the former Cloud pricing page now redirects to the wind-down notice',
           'Search per Chroma docs: dense, sparse and hybrid, plus metadata filtering',
@@ -269,7 +269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'What this comparison actually shows',
-            content: 'At 1M vectors specifically, managed cloud (Pinecone Standard or Weaviate Flex) is frequently cheaper in raw dollars than self-hosting once ops labor is counted honestly — the crossover point where self-hosting wins on cost is usually well above 1M vectors, or when an existing ops team already runs the VM for other workloads at near-zero marginal cost. Qdrant\'s documentation describes its free cloud tier (0.5 vCPU/1GB RAM) as holding about 1M vectors of 768 dimensions, but with no dedicated resources and inactivity limits — treat it as a free tier for development and testing, not this comparison\'s production scenario.',
+            content: 'At 1M vectors specifically, managed cloud (Pinecone Standard or Weaviate Flex) is frequently cheaper in raw dollars than self-hosting once ops labor is counted — the crossover point where self-hosting wins on cost is usually well above 1M vectors, or when an existing ops team already runs the VM for other workloads at near-zero marginal cost. Qdrant\'s documentation describes its free cloud tier (0.5 vCPU/1GB RAM) as holding about 1M vectors of 768 dimensions, but with no dedicated resources and inactivity limits — treat it as a free tier for development and testing, not this comparison\'s production scenario.',
           },
         ],
       },
@@ -315,7 +315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         mistakes: [
           {
             mistake: 'Choosing Pinecone for a project that needs data residency guarantees a managed-only vendor can\'t give',
-            problem: 'Pinecone has no self-hosted option — if your compliance requirement is "data never leaves infrastructure we control," Pinecone\'s standard cloud tiers cannot satisfy that, and only its custom-priced BYOC product gets close.',
+            problem: 'Pinecone has no self-hosted edition — if your compliance requirement is "data never leaves infrastructure we control," Pinecone\'s standard cloud tiers cannot satisfy that, and only its custom-priced BYOC product gets close.',
             fix: 'Use self-hosted Qdrant or Weaviate if data residency is a hard requirement, or evaluate Pinecone\'s BYOC option directly with their sales team before assuming any Pinecone tier works.',
           },
           {
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Pinecone better than Weaviate?',
-            a: 'Neither is better in every situation. Pinecone is cloud-only with no self-hosted option, which is simpler if you want zero infrastructure work but a limitation if you need data residency control. Weaviate offers both a free self-hosted version and a managed cloud option, giving more flexibility, but Weaviate Cloud also has a free tier (100,000 objects), with paid Flex from $45/month.',
+            a: 'Neither is better in every situation. Pinecone is cloud-only with no self-hosted edition, which is simpler if you want zero infrastructure work but a limitation if you need data residency control. Weaviate offers both a free self-hosted version and a managed cloud option, giving more flexibility, but Weaviate Cloud also has a free tier (100,000 objects), with paid Flex from $45/month.',
           },
           {
             q: 'How much does it cost to store and query 1 million vectors?',
@@ -358,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How do I migrate from Chroma to Qdrant?',
-            a: 'Export vectors and their metadata from Chroma using its Python client (collection.get() with include=["embeddings","metadatas","documents"]), then batch-upload them into a Qdrant collection using Qdrant\'s Python client\'s upsert() method, mapping Chroma\'s metadata fields to Qdrant\'s payload structure. Qdrant also documents a [migration tool for Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (a Docker image); per that page the distance metric defaults to euclid, so set it to match your Chroma collection, and exports from a Chroma Cloud source are capped at 300 records per request. Both use standard embedding formats, so the vectors themselves need no transformation.',
+            a: 'Export vectors and their metadata from Chroma using its Python client (collection.get() with include=["embeddings","metadatas","documents"]), then batch-upload them into a Qdrant collection using Qdrant\'s Python client\'s upsert() method, mapping Chroma\'s metadata fields to Qdrant\'s payload structure. Qdrant also documents a [migration tool for Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (a Docker image); per that page the distance metric defaults to euclid, so set it to match your Chroma collection, and, per that page, exports from a Chroma Cloud source were capped at 300 records per request. Both use standard embedding formats, so the vectors themselves need no transformation.',
           },
           {
             q: 'Is Qdrant the same as Weaviate?',
@@ -366,11 +366,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Do Pinecone, Weaviate, Qdrant, or Chroma have affiliate programs?',
-            a: 'Pinecone runs a real public content-creator Affiliate Program, listed on pinecone.io/partners, read on 22 December 2026, separate from its company-facing Solution Partner and Referral programs. Weaviate and Qdrant maintain company-facing technology/solution/reseller partner ecosystems rather than individual affiliate programs. No affiliate program was found for Chroma\'s vector database ([trychroma.com](https://trychroma.com)). PromptQuorum is not currently enrolled in any of these programs — every link on this page is a plain product link.',
+            a: 'Pinecone runs a real public content-creator Affiliate Program, listed on [pinecone.io/partners](https://www.pinecone.io/partners/), read on 22 December 2026, separate from its company-facing Solution Partner and Referral programs. PromptQuorum found no affiliate program on the Weaviate, Qdrant or Chroma pages it read on 22 December 2026 ([weaviate.io](https://weaviate.io/partners), [qdrant.tech](https://qdrant.tech/partners/), [trychroma.com](https://www.trychroma.com/)). PromptQuorum is not currently enrolled in any of these programs — every link on this page is a plain product link.',
           },
           {
             q: 'Can Chroma be used in production?',
-            a: 'Yes, outside of its embedded single-process mode. Chroma\'s client-server mode supports multi-service production deployments when you run it yourself. Per Chroma, its managed Chroma Cloud is being wound down (writes disabled 7 December 2026, reads end 22 December 2026), so it is not an option for new projects. Embedded mode specifically — where Chroma runs inside one Python process with no separate server — is best kept to solo projects and prototypes, not shared production workloads.',
+            a: 'Yes, outside of its embedded single-process mode. Chroma\'s client-server mode supports multi-service production deployments when you run it yourself. Per Chroma, its managed Chroma Cloud is being wound down (writes were disabled on 7 December 2026 and reads are disabled from 22 December 2026), so it is not an option for new projects. Embedded mode specifically — where Chroma runs inside one Python process with no separate server — is best kept to solo projects and prototypes, not shared production workloads.',
           },
           {
             q: 'What is the real difference between self-hosted and serverless/managed pricing?',
@@ -386,7 +386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Chroma Cloud still available?',
-            a: 'Not for long, according to Chroma. Its [wind-down notice](https://www.trychroma.com/cloud-wind-down) says Chroma Cloud writes were disabled on 7 December 2026 and reads end on 22 December 2026, and that the change applies only to the existing Chroma Cloud service. The Apache 2.0 licensed open-source project stays available and can be self-hosted. Chroma also says it has signed an agreement to join Replit ([announcement](https://www.trychroma.com/blog/chroma-joins-replit)). Both pages were read on 22 December 2026.',
+            a: 'No. According to Chroma, writes were disabled on 7 December 2026 and reads are disabled from 22 December 2026. Its [wind-down notice](https://www.trychroma.com/cloud-wind-down) also says that the change applies only to the existing Chroma Cloud service. The Apache 2.0 licensed open-source project stays available and can be self-hosted. Chroma also says it has signed an agreement to join Replit ([announcement](https://www.trychroma.com/blog/chroma-joins-replit)). Both pages were read on 22 December 2026.',
           },
           {
             q: 'Does Qdrant\'s free cluster require a credit card?',
@@ -477,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 1, name: 'Pinecone', description: 'Cloud-only managed vector database. Free Starter tier (2GB); Builder $20/month flat; Standard $50/month minimum usage-based.' },
         { '@type': 'ListItem', position: 2, name: 'Weaviate', description: 'Open-source (BSD-3-Clause core, Weaviate License for some key-gated features), self-hosted or Weaviate Cloud. Free cloud tier (100,000 objects); Flex from $45/month minimum.' },
         { '@type': 'ListItem', position: 3, name: 'Qdrant', description: 'Open-source (Apache 2.0), Rust-based. Free self-hosted or a free Qdrant Cloud tier (credit card required, inactivity limits, 0.5 vCPU/1GB RAM/4GB disk).' },
-        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'Open-source (Apache 2.0) embedded or client-server vector database. Free self-hosted; per Chroma, Chroma Cloud is being wound down (reads end 22 December 2026).' },
+        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'Open-source (Apache 2.0) embedded or client-server vector database. Free self-hosted; per Chroma, Chroma Cloud is being wound down (reads disabled from 22 December 2026).' },
       ],
       inLanguage: 'en',
       url: 'https://www.promptquorum.com/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma',
@@ -492,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     title: 'Pinecone vs Weaviate vs Qdrant vs Chroma: Vektor-DB-Vergleich (2026)',
     seoTitle: 'Pinecone vs Weaviate vs Qdrant vs Chroma Vergleich (2026)',
-    intro: 'Vektordatenbanken speichern Embeddings und führen Ähnlichkeitssuche für RAG-Pipelines (Retrieval-Augmented Generation) durch. Pinecone, Weaviate, Qdrant und Chroma lösen dasselbe Problem mit vier unterschiedlichen Kompromissen bei Self-Hosting, Preisgestaltung und Betriebsaufwand. Dieser Leitfaden vergleicht Preise, Lizenzen und Deployment-Modelle aller vier Anbieter, gelesen auf der jeweiligen Preisseite und im GitHub-Repository des jeweiligen Projekts am 22.12.2026, und hält fest, dass Chroma die Abwicklung seines Managed-Dienstes Chroma Cloud angekündigt hat.',
+    intro: 'Vektordatenbanken speichern Embeddings und führen Ähnlichkeitssuche für RAG-Pipelines (Retrieval-Augmented Generation) durch. Pinecone, Weaviate, Qdrant und Chroma lösen dasselbe Problem mit vier unterschiedlichen Kompromissen bei Self-Hosting, Preisgestaltung und Betriebsaufwand. Dieser Leitfaden vergleicht Preise, Lizenzen und Deployment-Modelle aller vier Anbieter, wie auf der jeweiligen Preisseite und im GitHub-Repository des jeweiligen Projekts aufgeführt, und hält fest, dass Chroma die Abwicklung seines Managed-Dienstes Chroma Cloud angekündigt hat.',
     metaDescription: 'Pinecone (20 $/Mon. Builder), Weaviate Cloud (45 $/Mon. Flex), Qdrant (Self-Hosting kostenlos), Chroma (Open Source) im Vergleich für RAG-Vektorsuche 2026.',
     publishDate: '2026-08-27',
     dateModified: '2026-12-22',
@@ -508,17 +508,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'selbst gehostete vektordatenbank',
       'pinecone preise',
     ],
-    leadAnswerBlock: '**Die passende Vektordatenbank für RAG hängt davon ab, ob Sie selbst hosten oder Managed Cloud nutzen: Qdrant passt zu Teams mit Ops-Kapazität (Self-Hosting kostenlos), Pinecone zu Teams ohne Infrastrukturaufwand (Builder ab 20 $/Monat).**',
+    leadAnswerBlock: '**Die RAG-Wahl hängt von Self-Hosting oder Managed Cloud ab: Qdrant für Teams mit Ops (gratis selbst hosten), Pinecone ohne Aufwand für Infrastruktur (Builder ab 20 $ pro Monat).**',
     quickAnswerTop: {
       de: {
         question: 'Welche Vektordatenbank sollte ich verwenden: Pinecone, Weaviate, Qdrant oder Chroma?',
         answer: 'Verwenden Sie Qdrant, wenn Sie selbst hosten können und eine kostenlose Stufe wollen (0,5 vCPU/1GB RAM/4GB Disk; laut Qdrant-Dokumentation ist zum Anlegen eine Kreditkarte nötig und inaktive Cluster werden pausiert) plus eine Rust-basierte Engine. Verwenden Sie Pinecone, wenn Sie null Infrastrukturverwaltung wollen und mit reiner Cloud-Nutzung und nutzungsbasierter Abrechnung ab 20 $/Monat leben können. Verwenden Sie Weaviate, wenn Sie eine hybride Option mit Self-Hosting (BSD-3-Clause-Kern) und Managed Cloud (ab 45 $/Monat) wollen. Verwenden Sie Chroma als Einzelentwickler oder beim Prototyping — es läuft eingebettet in einem Python-Prozess ganz ohne Server; laut Chroma wird der Managed-Dienst Chroma Cloud abgewickelt.',
         bullets: [
           'Qdrant: Rust, Apache 2.0, kostenloses Self-Hosting oder kostenlose Cloud-Stufe (0,5 vCPU/1GB RAM, Kreditkarte nötig)',
-          'Pinecone: nur Cloud, keine Self-Hosted-Option, kostenlose Starter-Stufe (2GB Storage), dann 20 $/Mon. Builder oder 50 $/Mon. Standard',
+          'Pinecone: nur Cloud, keine selbst gehostete Edition, kostenlose Starter-Stufe (2GB Storage), dann 20 $/Mon. Builder oder 50 $/Mon. Standard',
           'Weaviate: Go, BSD-3-Clause-Kern plus lizenzschlüsselpflichtige Weaviate License für einzelne Funktionen, kostenloses Self-Hosting oder Weaviate Cloud ab 45 $/Monat (Flex)',
-          'Chroma: Python/Rust-Kern, Apache 2.0, kostenlos selbst gehostet/eingebettet; laut Chroma läuft Chroma Cloud aus (Schreibzugriffe aus ab 7. Dezember 2026, Lesezugriffe aus ab 22. Dezember 2026)',
-          'Unter 10.000 Vektoren und bereits auf Postgres: pgvector statt einer dedizierten Vektordatenbank verwenden',
+          'Chroma: Python/Rust-Kern, Apache 2.0, kostenlos selbst gehostet/eingebettet; laut Chroma läuft Chroma Cloud aus (Schreibzugriffe wurden am 7. Dezember 2026 abgeschaltet, Lesezugriffe sind ab dem 22. Dezember 2026 abgeschaltet)',
+          'Unter etwa 10.000 Vektoren und bereits auf Postgres: pgvector statt einer dedizierten Vektordatenbank verwenden',
         ],
         updatedDate: '2026-12-22',
       },
@@ -556,13 +556,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Eine Vektordatenbank speichert die numerischen „Fingerabdrücke" (Embeddings) Ihrer Dokumente, damit eine KI-Anwendung schnell die relevantesten findet — die Retrieval-Hälfte von RAG (Retrieval-Augmented Generation).' },
         ],
         items: [
-          'Qdrant, Weaviate und Chroma sind Open Source und kostenlos selbst hostbar. Pinecone ist nur Cloud — es gibt kein self-hostetes Pinecone zu irgendeinem Preis.',
-          'Qdrant Cloud führt eine kostenlose Stufe (0,5 vCPU / 1GB RAM / 4GB Disk; Preisseite gelesen am 22.12.2026). Laut Qdrant-Dokumentation muss zum Anlegen eines kostenlosen Clusters eine Kreditkarte hinterlegt werden (es heißt, es werde nichts abgebucht); inaktive kostenlose Cluster werden nach 1 Woche pausiert und nach 4 Wochen gelöscht.',
+          'Qdrant, Weaviate und Chroma sind Open Source und gratis selbst hostbar. Pinecone hat keine selbst gehostete Edition; laut Preisseite ist Enterprise Bring Your Own Cloud am nächsten.',
+          'Qdrant Cloud führt eine kostenlose Stufe (0,5 vCPU / 1GB RAM / 4GB Disk). Laut Qdrant-Dokumentation muss zum Anlegen eines kostenlosen Clusters eine Kreditkarte hinterlegt werden (es heißt, es werde nichts abgebucht); inaktive kostenlose Cluster werden nach 1 Woche pausiert und nach 4 Wochen gelöscht.',
           'Pinecone Starter ist kostenlos (2GB Storage, 2 Mio. Writes/Mon., 1 Mio. Reads/Mon.); bezahlte Stufen starten bei 20 $/Monat flat (Builder) oder 50 $/Monat Mindestnutzung (Standard).',
-          'Weaviate Cloud hat eine Stufe „Always free“ (ohne Kreditkarte: 1 Collection, bis zu 3 Tenants, 100.000 Objekte, 1GB Arbeitsspeicher, 10GB Disk, Verfügbarkeit nach bestem Bemühen). Die kostenpflichtige Flex-Stufe beginnt bei 45 $/Monat; Premium wird über den Vertrieb mit Vorauszahlungsvertrag verkauft (weaviate.io/pricing, gelesen am 22.12.2026).',
-          'Chroma hat angekündigt, den Managed-Dienst Chroma Cloud abzuwickeln: Laut Chroma wurden Schreibzugriffe am 7. Dezember 2026 abgeschaltet, Lesezugriffe enden am 22. Dezember 2026. Das Open-Source-Chroma bleibt unter Apache 2.0, und Chroma gibt an, eine Vereinbarung zum Beitritt zu Replit unterzeichnet zu haben.',
-          `GitHub-Sterne, gelesen am 22.12.2026 über die öffentliche API jedes Projekts: Qdrant ${S.de('qdrant')}, Chroma ${S.de('chroma')}, Weaviate ${S.de('weaviate')}.`,
-          'Pinecone betreibt ein echtes öffentliches Affiliate-Programm für Content-Creator (aufgeführt auf pinecone.io/partners, gelesen am 22.12.2026) — Weaviate und Qdrant haben nur unternehmensseitige Partner-/Reseller-Programme, kein individuelles Affiliate-Programm. PromptQuorum ist derzeit in keinem dieser Programme angemeldet.',
+          'Weaviate Cloud hat eine Stufe „Always free“ (ohne Kreditkarte: 1 Collection, bis zu 3 Tenants, 100.000 Objekte, 1GB Arbeitsspeicher, 10GB Disk, Verfügbarkeit nach bestem Bemühen). Die kostenpflichtige Flex-Stufe beginnt bei 45 $/Monat; Premium wird über den Vertrieb mit Vorauszahlungsvertrag verkauft ([weaviate.io/pricing](https://weaviate.io/pricing)).',
+          'Chroma hat angekündigt, den Managed-Dienst Chroma Cloud abzuwickeln: Laut Chroma wurden Schreibzugriffe am 7. Dezember 2026 abgeschaltet, Lesezugriffe sind ab dem 22. Dezember 2026 abgeschaltet. Das Open-Source-Chroma bleibt unter Apache 2.0, und Chroma gibt an, eine Vereinbarung zum Beitritt zu Replit unterzeichnet zu haben.',
+          `GitHub-Sterne über die öffentliche API jedes Projekts: Qdrant ${S.de('qdrant')}, Chroma ${S.de('chroma')}, Weaviate ${S.de('weaviate')}.`,
+          'Pinecone betreibt ein echtes öffentliches Affiliate-Programm für Content-Creator (aufgeführt auf [pinecone.io/partners](https://www.pinecone.io/partners/)). PromptQuorum fand auf den am 22.12.2026 gelesenen Partnerseiten von Weaviate und Qdrant kein individuelles Affiliate-Programm. PromptQuorum ist derzeit in keinem Affiliate-Programm angemeldet.',
         ],
       },
       howToChoose: {
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'self-hosted-comparison',
         title: 'Self-Hosted-Vergleich: Qdrant vs Weaviate vs Chroma',
         content: [
-          '**Qdrant, Weaviate und Chroma sind alle Open Source und kostenlos selbst hostbar — Pinecone hat zu keinem Preis eine Self-Hosted-Option und ist daher aus dieser Tabelle ausgeschlossen.** Alle drei self-hostbaren Optionen unterscheiden sich deutlich bei Sprache, Lizenz und Deployment-Komplexität.',
+          '**Qdrant, Weaviate und Chroma sind alle Open Source und kostenlos selbst hostbar — Pinecone hat keine selbst gehostete Edition und ist daher aus dieser Tabelle ausgeschlossen.** Alle drei self-hostbaren Optionen unterscheiden sich deutlich bei Sprache, Lizenz und Deployment-Komplexität.',
         ],
         columns: ['Datenbank', 'Sprache', 'Lizenz', 'Hybrid-Suche', 'Setup-Schwierigkeit'],
         rows: [
@@ -630,13 +630,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pinecone',
         title: 'Pinecone: Managed Cloud, kein Self-Hosting',
         content: [
-          '**[Pinecone](https://www.pinecone.io/pricing/) ist reine Cloud — es gibt zu keinem Preis eine selbst gehostete Version —, aber die kostenlose Starter-Stufe und die Builder-Stufe für 20 $/Monat machen es zu einem reibungsarmen Weg zu einer laufenden Managed-Vektordatenbank.** Preise gelesen auf [pinecone.io/pricing](https://www.pinecone.io/pricing/) am 22.12.2026.',
+          '**[Pinecone](https://www.pinecone.io/pricing/) ist reine Cloud — es gibt keine selbst gehostete Edition —, aber die kostenlose Starter-Stufe und die Builder-Stufe für 20 $/Monat machen es zu einem reibungsarmen Weg zu einer laufenden Managed-Vektordatenbank.** Preise gelesen auf [pinecone.io/pricing](https://www.pinecone.io/pricing/) am 22.12.2026.',
           'Starter (kostenlos): bis zu 2GB Speicher, 2 Mio. Writes/Monat, 1 Mio. Reads/Monat, eine Cloud-Region (AWS us-east-1), kein Monatsminimum. Builder: 20 $/Monat pauschal, bis zu 10GB Speicher, 5 Mio. Writes/Monat, 2 Mio. Reads/Monat, auf AWS, Azure oder GCP. Standard: 50 $/Monat Mindestnutzung mit nutzungsbasierter Abrechnung, 0,33 $/GB/Monat Speicher, 4–4,50 $ pro Million Write Units, 16–18 $ pro Million Read Units, Egress 0,10 $/GB über die enthaltenen 100GB/Monat hinaus, dazu eine 3-wöchige Testphase mit 300 $ Guthaben. Enterprise: 500 $/Monat Minimum, höhere Einheitenpreise (6–6,75 $ pro Million Write Units, 24–27 $ pro Million Read Units), 99,95% Uptime-SLA (bei jährlicher Bindung), HIPAA inklusive und höherstufiger Support. Bei Standard ist HIPAA ein Zusatz für 190 $/Monat; die Einheitenpreise bei Standard und Enterprise variieren je nach Cloud und Region. Für Starter, Builder und Standard nennt die Preisseite keine Uptime-SLA.',
           'Pinecone bietet auch Bring Your Own Cloud (BYOC) — Pinecones Software läuft in Ihrem eigenen Cloud-Account und VPC — das Nächste, was Pinecone zu Self-Hosting kommt, aber ein individuell bepreistes Enterprise-Produkt, kein kostenloses oder günstiges Self-Hosted-Binary wie Qdrant, Weaviate oder Chroma.',
-          'Pinecone betreibt ein echtes öffentliches Affiliate-Programm für Content-Creator und Educator (aufgeführt auf pinecone.io/partners, gelesen am 22.12.2026, getrennt von seinem Solution-Partner- und Referral-Programm). Diese Seite verwendet reine Produkt-Links zu Pinecone ohne aktuelle Affiliate-Beziehung — PromptQuorum ist derzeit nicht in diesem Programm angemeldet.',
+          'Pinecone betreibt ein echtes öffentliches Affiliate-Programm für Content-Creator und Educator (aufgeführt auf [pinecone.io/partners](https://www.pinecone.io/partners/), gelesen am 22.12.2026, getrennt von seinem Solution-Partner- und Referral-Programm). Diese Seite verwendet reine Produkt-Links zu Pinecone ohne aktuelle Affiliate-Beziehung — PromptQuorum ist derzeit nicht in diesem Programm angemeldet.',
         ],
         items: [
-          'Nur Cloud — zu keinem Preis eine Self-Hosted-Option',
+          'Nur Cloud — keine selbst gehostete Edition',
           'Starter (kostenlos): 2GB Storage, 2 Mio. Writes/Mon., 1 Mio. Reads/Mon., kein Minimum',
           'Builder: 20 $/Monat flat, 10GB Storage, 5 Mio. Writes/Mon., 2 Mio. Reads/Mon.',
           'Standard: 50 $/Monat Minimum, unbegrenzter Storage, nutzungsbasiert über inkludiertes Volumen hinaus',
@@ -654,7 +654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Weaviate](https://weaviate.io/pricing) ist Open Source (BSD-3-Clause-Kern plus eine separate Weaviate License für einzelne lizenzschlüsselpflichtige Funktionen) und kostenlos selbst hostbar; Weaviate Cloud bietet vor dem kostenpflichtigen Flex-Tarif außerdem eine dauerhaft kostenlose Stufe (ohne Kreditkarte); Preisseite gelesen am 22.12.2026.**',
           'Weaviate Cloud Free: 0 $, 1 Collection, bis zu 3 Tenants, 100.000 Objekte, 1GB Arbeitsspeicher, 10GB Disk, Verfügbarkeit nach bestem Bemühen, keine Backups. Flex: ab 45 $/Monat, nutzungsbasiert, geteilte Infrastruktur, 99,5% SLA, 7 Tage Backup-Aufbewahrung. Premium: über den Vertrieb („Contact sales“) mit Vorauszahlungsvertrag, 99,9% SLA (geteilt) bzw. bis zu 99,95% (dediziert), HIPAA nur bei Dedicated Cloud (AWS). Self-Hosted Weaviate kostet nichts außer eigener Infrastruktur. Laut [LICENSE-Datei auf GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE) steht der Großteil des Codes unter BSD-3-Clause, doch Funktionen im Verzeichnis wl/ des Repositorys (laut Weaviate z. B. Shard-Selbstwiederherstellung und deduplizierte Backups) laufen nur mit einem Weaviate-License-Schlüssel.',
           `Weaviates GitHub-Repository zeigt ${S.de('weaviate')} Sterne (öffentliche GitHub-API, gelesen am 22.12.2026) — die wenigsten der drei Open-Source-Optionen hier, aber dennoch ein aktiv gepflegtes Projekt mit regelmäßigen Releases.`,
-          'Weaviate hat ein unternehmensorientiertes Partner-Ökosystem (Technology Alliance Partners, Systemintegratoren, Value-Added-Reseller) statt eines Affiliate-Programms für einzelne Content-Creator — auf weaviate.io wurde beim Lesen dieser Seite am 22.12.2026 keine Provisionsstruktur pro Empfehlung gefunden.',
+          'Weaviates [Partnerseite](https://weaviate.io/partners) listet Platform Partners (darunter AWS, Google Cloud und Azure), Technology Partners und Systemintegratoren sowie eine Option „Register a Deal“; PromptQuorum fand auf dieser Seite am 22.12.2026 kein Affiliate- oder Provisionsprogramm pro Empfehlung.',
         ],
         items: [
           'Self-Hosted: kostenlos, BSD-3-Clause-Kern (einige Funktionen brauchen einen Weaviate-License-Schlüssel), ohne Nutzungslimit',
@@ -671,7 +671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Qdrant](https://qdrant.tech/pricing/) ist Open Source (Apache 2.0), in Rust geschrieben und bietet eine kostenlose Qdrant-Cloud-Stufe (0,5 vCPU / 1GB RAM / 4GB Disk; Preisseite gelesen am 22.12.2026) ohne festes Zeitlimit, für die laut Qdrant-Dokumentation aber eine Kreditkarte nötig ist; inaktive kostenlose Cluster werden pausiert und später gelöscht (siehe unten).** Self-Hosting ist in jeder Größenordnung kostenlos — Sie zahlen nur Ihre eigene Infrastruktur.',
           'Kostenlose Stufe: 0,5 vCPU, 1GB RAM, 4GB Disk, Single-Node-Cluster, kostenlose Cloud-Inferenz mit ausgewählten von Qdrant gehosteten Modellen; die Qdrant-Dokumentation beschreibt sie als geeignet für etwa 1 Mio. Vektoren mit 768 Dimensionen. Standard: nutzungsbasierte Preise über die kostenlose Stufe hinaus, dedizierte Ressourcen, flexible Skalierung, 99,5% Uptime-SLA — Qdrant veröffentlicht anders als Pinecone oder Weaviate kein flaches Monatsminimum für Standard. Premium: Mindestausgabe erforderlich (Betrag nicht veröffentlicht), SSO, private VPC-Links, 99,9% (Single-AZ) bzw. 99,95% (Multi-AZ) Uptime-SLA, 24/7-Support mit 1-Stunden-Reaktionszeit. Hybrid Cloud und Private Cloud: individuelle Preise für Datenresidenz- und Regulierungsanforderungen.',
           `Qdrants GitHub-Repository zeigt ${S.de('qdrant')} Sterne (Daten aus dem PromptQuorum-Verzeichnis, am 22.12.2026 über die öffentliche GitHub-API aktualisiert) — die höchste Sternezahl der drei Open-Source-Optionen. Qdrant hat am 12.03.2026 eine Series-B-Finanzierung über 50 Mio. $ angekündigt ([Qdrant-Ankündigung](https://qdrant.tech/blog/series-b-announcement/)).`,
-          'Qdrants Partnerseite listet Cloud-Infrastruktur-Partner (AWS, Google Cloud, Microsoft Azure, Oracle Cloud, DigitalOcean und andere für Managed Deployment) und ein Startup-Rabattprogramm, kein individuelles Content-Creator-Affiliate-Programm.',
+          'Qdrants [Partnerseite](https://qdrant.tech/partners/) listet Marketplace-Einträge bei AWS, Google Cloud und Microsoft Azure sowie einen Link zu einem Startup-Programm; PromptQuorum fand auf dieser Seite am 22.12.2026 kein Affiliate-Programm.',
         ],
         items: [
           'Self-Hosted: kostenlos, Apache 2.0, unbegrenzt',
@@ -690,13 +690,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chroma: Embedded, ideal für Solo-Entwickler',
         content: [
           '**[Chroma](https://www.trychroma.com/) ist Open Source (Apache 2.0, Python mit Rust-Kern) und läuft direkt eingebettet in einem Python-Prozess ohne separaten Datenbankserver — ein unkomplizierter Weg für ein Solo-Projekt oder einen Prototyp.** Chroma hat angekündigt, seinen Managed-Dienst Chroma Cloud abzuwickeln.',
-          'Laut [Chromas Abwicklungshinweis](https://www.trychroma.com/cloud-wind-down) wurden Schreibzugriffe auf Chroma Cloud am 7. Dezember 2026 abgeschaltet, Lesezugriffe enden am 22. Dezember 2026; der Hinweis sagt, die Umstellung betreffe nur den bestehenden Dienst Chroma Cloud und das Open-Source-Chroma bleibe unter Apache 2.0 verfügbar (Hinweis gelesen am 22.12.2026). Chromas frühere Preisseite leitet inzwischen auf diesen Hinweis um, daher werden hier keine Chroma-Cloud-Stufen oder -Preise aufgeführt.',
+          'Laut [Chromas Abwicklungshinweis](https://www.trychroma.com/cloud-wind-down) wurden Schreibzugriffe auf Chroma Cloud am 7. Dezember 2026 abgeschaltet, Lesezugriffe sind ab dem 22. Dezember 2026 abgeschaltet; der Hinweis sagt, die Umstellung betreffe nur den bestehenden Dienst Chroma Cloud und das Open-Source-Chroma bleibe unter Apache 2.0 verfügbar (Hinweis gelesen am 22.12.2026). Chromas frühere Preisseite leitet inzwischen auf diesen Hinweis um, daher werden hier keine Chroma-Cloud-Stufen oder -Preise aufgeführt.',
           'In seiner [Ankündigung vom 23. Oktober 2026](https://www.trychroma.com/blog/chroma-joins-replit) schrieb Chroma, man habe eine verbindliche Vereinbarung zum Beitritt zu Replit unterzeichnet und das Open-Source-Chroma werde weitergeführt. Selbst gehostete oder eingebettete Nutzung bleibt kostenlos, für lokale oder Single-Process-Nutzung ist kein Server nötig; für geteilte Deployments gibt es zusätzlich einen Client-Server-Modus.',
           `Chromas GitHub-Repository zeigt ${S.de('chroma')} Sterne (Daten aus dem PromptQuorum-Verzeichnis, am 22.12.2026 über die öffentliche GitHub-API aktualisiert). Laut Chromas Dokumentation deckt die Suche dichte, spärliche (sparse) und hybride Abfragen sowie Metadaten-Filterung ab.`,
         ],
         items: [
           'Self-Hosted/Embedded: kostenlos, Apache 2.0, kein Server nötig für Solo-Nutzung',
-          'Chroma Cloud: läuft aus — Schreibzugriffe aus ab 7. Dezember 2026, Lesezugriffe enden 22. Dezember 2026 (laut Chroma)',
+          'Chroma Cloud: läuft aus — Schreibzugriffe seit 7. Dezember 2026 abgeschaltet, Lesezugriffe ab 22. Dezember 2026 abgeschaltet (laut Chroma)',
           'Chroma gibt an, zu Replit zu wechseln (Ankündigung vom 23. Oktober 2026)',
           'Open Source bleibt Apache 2.0; die frühere Cloud-Preisseite leitet auf den Abwicklungshinweis um',
           'Suche laut Chroma-Doku: dense, sparse und hybrid, plus Metadaten-Filterung',
@@ -742,7 +742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Was dieser Vergleich tatsächlich zeigt',
-            content: 'Speziell bei 1 Mio. Vektoren ist Managed Cloud (Pinecone Standard oder Weaviate Flex) in reinen Dollar-Beträgen häufig günstiger als Self-Hosting, sobald Ops-Arbeit ehrlich eingerechnet wird — der Break-even, ab dem Self-Hosting kostenmäßig gewinnt, liegt meist deutlich über 1 Mio. Vektoren oder dort, wo ein vorhandenes Ops-Team die VM ohnehin für andere Workloads betreibt und der Grenzaufwand nahe null liegt. Laut Qdrant-Dokumentation fasst die kostenlose Cloud-Stufe (0,5 vCPU/1GB RAM) etwa 1 Mio. Vektoren mit 768 Dimensionen, jedoch ohne dedizierte Ressourcen und mit Inaktivitätslimits — betrachten Sie sie als kostenlose Stufe für Entwicklung und Tests, nicht als Produktionsszenario dieses Vergleichs.',
+            content: 'Speziell bei 1 Mio. Vektoren ist Managed Cloud (Pinecone Standard oder Weaviate Flex) in reinen Dollar-Beträgen häufig günstiger als Self-Hosting, sobald Ops-Arbeit eingerechnet wird — der Break-even, ab dem Self-Hosting kostenmäßig gewinnt, liegt meist deutlich über 1 Mio. Vektoren oder dort, wo ein vorhandenes Ops-Team die VM ohnehin für andere Workloads betreibt und der Grenzaufwand nahe null liegt. Laut Qdrant-Dokumentation fasst die kostenlose Cloud-Stufe (0,5 vCPU/1GB RAM) etwa 1 Mio. Vektoren mit 768 Dimensionen, jedoch ohne dedizierte Ressourcen und mit Inaktivitätslimits — betrachten Sie sie als kostenlose Stufe für Entwicklung und Tests, nicht als Produktionsszenario dieses Vergleichs.',
           },
         ],
       },
@@ -771,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: 'Häufige Fehler',
         mistakes: [
-          { mistake: 'Pinecone für ein Projekt wählen, das Datenresidenz-Garantien braucht, die ein reiner Managed-Anbieter nicht geben kann', problem: 'Pinecone hat keine Self-Hosted-Option — wenn Ihre Compliance-Anforderung „Daten verlassen nie von uns kontrollierte Infrastruktur" lautet, können Pinecones Standard-Cloud-Stufen das nicht erfüllen, nur das individuell bepreiste BYOC-Produkt kommt nahe heran.', fix: 'Verwenden Sie Self-Hosted Qdrant oder Weaviate, wenn Datenresidenz eine harte Anforderung ist, oder evaluieren Sie Pinecones BYOC-Option direkt mit deren Sales-Team, bevor Sie annehmen, dass eine Pinecone-Stufe funktioniert.' },
+          { mistake: 'Pinecone für ein Projekt wählen, das Datenresidenz-Garantien braucht, die ein reiner Managed-Anbieter nicht geben kann', problem: 'Pinecone hat keine selbst gehostete Edition — wenn Ihre Compliance-Anforderung „Daten verlassen nie von uns kontrollierte Infrastruktur" lautet, können Pinecones Standard-Cloud-Stufen das nicht erfüllen, nur das individuell bepreiste BYOC-Produkt kommt nahe heran.', fix: 'Verwenden Sie Self-Hosted Qdrant oder Weaviate, wenn Datenresidenz eine harte Anforderung ist, oder evaluieren Sie Pinecones BYOC-Option direkt mit deren Sales-Team, bevor Sie annehmen, dass eine Pinecone-Stufe funktioniert.' },
           { mistake: 'Annehmen, dass die kostenlose Stufe von Weaviate Cloud so groß ist wie die von Qdrant oder Pinecone', problem: 'Weaviate Clouds Free-Tarif ist auf 100.000 Objekte, 1GB Arbeitsspeicher und 10GB Disk begrenzt, mit Verfügbarkeit nach bestem Bemühen und ohne Backup-Aufbewahrung — ein Prototyp, der auf Produktionsgröße wächst, wächst darüber hinaus.', fix: 'Prüfen Sie Ihre Objektzahl gegen das Limit von 100.000 Objekten, bevor Sie sich auf den Free-Tarif verlassen, und budgetieren Sie den Flex-Tarif für 45 $/Monat (oder hosten Sie die kostenlose BSD-3-Clause-Version selbst), sobald Sie Verfügbarkeitszusagen oder Backups brauchen.' },
           { mistake: 'Self-Hosting ohne Ops-Zeit einzuplanen', problem: '„Kostenlos selbst hostbare" Software braucht trotzdem jemanden, der patcht, überwacht und sichert — Teams, die die VM-Kosten als einzige Kosten behandeln, sind überrascht, wenn die Arbeitszeit mitgerechnet wird.', fix: 'Vergleichen Sie die vollständige Self-Hosted-Schätzung (VM-Kosten + Ops-Stunden) mit der Managed-Cloud-Einstiegsstufe, bevor Sie annehmen, dass Self-Hosting automatisch günstiger ist — siehe den 12-Monats-TCO-Vergleich oben.' },
           { mistake: 'Chromas Embedded-Modus für ein Multi-Service-Produktions-Deployment verwenden', problem: 'Der Embedded-Modus läuft in einem einzigen Python-Prozess — er passt nicht zu einer Architektur, in der mehrere Dienste gleichzeitig denselben Vektorspeicher abfragen müssen.', fix: 'Nutzen Sie Chromas Client-Server-Modus für geteilte oder produktive Deployments, die Sie selbst betreiben, oder wählen Sie einen anderen Managed-Dienst: Laut Chroma wird Chroma Cloud abgewickelt, starten Sie damit also keine neuen Projekte. Der Embedded-Modus bleibt Solo-Prototypen und Single-Process-Apps vorbehalten.' },
@@ -783,20 +783,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
           { q: 'Was ist eine Vektordatenbank?', a: 'Eine Vektordatenbank speichert Embeddings — numerische Repräsentationen von Text, Bildern oder anderen Daten, generiert von einem KI-Modell — und führt Ähnlichkeitssuche durch, um die relevantesten Einträge zu einem Abfrage-Embedding zu finden. Dieser Retrieval-Schritt ist der Kernmechanismus hinter RAG (Retrieval-Augmented Generation), bei dem einem Sprachmodell relevanter abgerufener Kontext neben der Nutzerfrage gegeben wird.' },
-          { q: 'Ist Pinecone besser als Weaviate?', a: 'Keines ist in jeder Situation besser. Pinecone ist nur Cloud ohne Self-Hosted-Option, was einfacher ist, wenn Sie null Infrastrukturarbeit wollen, aber eine Einschränkung, wenn Sie Kontrolle über Datenresidenz brauchen. Weaviate bietet sowohl eine kostenlose Self-Hosted-Version als auch eine Managed-Cloud-Option, was mehr Flexibilität gibt, aber Weaviate Cloud hat ebenfalls eine kostenlose Stufe (100.000 Objekte), mit bezahltem Flex ab 45 $/Monat.' },
+          { q: 'Ist Pinecone besser als Weaviate?', a: 'Keines ist in jeder Situation besser. Pinecone ist nur Cloud ohne selbst gehostete Edition, was einfacher ist, wenn Sie null Infrastrukturarbeit wollen, aber eine Einschränkung, wenn Sie Kontrolle über Datenresidenz brauchen. Weaviate bietet sowohl eine kostenlose Self-Hosted-Version als auch eine Managed-Cloud-Option, was mehr Flexibilität gibt, aber Weaviate Cloud hat ebenfalls eine kostenlose Stufe (100.000 Objekte), mit bezahltem Flex ab 45 $/Monat.' },
           { q: 'Wie viel kostet es, 1 Million Vektoren zu speichern und abzufragen?', a: 'Grobe Schätzungen (illustrativ): Pinecone Standard liegt je nach Abfragevolumen bei etwa 50–150 $/Monat (nahe am 50-$/Monat-Minimum). Weaviate Cloud Flex bleibt in diesem Umfang nahe an seinem 45-$/Monat-Minimum. Self-Hosted Qdrant oder Weaviate auf einer kleinen VM kostet etwa 50–80 $/Monat an Infrastruktur plus Ops-Arbeit, was die 12-Monats-Gesamtkosten bei genau 1 Mio. Vektoren typischerweise höher macht als Managed Cloud, sobald Arbeitszeit mitgerechnet wird — siehe den vollständigen TCO-Vergleich oben für die Begründung.' },
           {
             q: 'Wie migriere ich von Chroma zu Qdrant?',
-            a: 'Exportieren Sie Vektoren und Metadaten aus Chroma mit dessen Python-Client (collection.get() mit include=["embeddings","metadatas","documents"]) und laden Sie sie dann per upsert() des Qdrant-Python-Clients batchweise in eine Qdrant-Collection, wobei Sie Chromas Metadatenfelder auf Qdrants Payload-Struktur abbilden. Qdrant dokumentiert außerdem ein [Migrationswerkzeug für Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (ein Docker-Image); laut dieser Seite ist die Distanzmetrik standardmäßig euclid, stellen Sie sie also passend zu Ihrer Chroma-Collection ein, und Chroma Cloud liefert höchstens 300 Datensätze pro Anfrage. Beide nutzen Standard-Embedding-Formate, die Vektoren selbst brauchen also keine Umwandlung.',
+            a: 'Exportieren Sie Vektoren und Metadaten aus Chroma mit dessen Python-Client (collection.get() mit include=["embeddings","metadatas","documents"]) und laden Sie sie dann per upsert() des Qdrant-Python-Clients batchweise in eine Qdrant-Collection, wobei Sie Chromas Metadatenfelder auf Qdrants Payload-Struktur abbilden. Qdrant dokumentiert außerdem ein [Migrationswerkzeug für Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (ein Docker-Image); laut dieser Seite ist die Distanzmetrik standardmäßig euclid, stellen Sie sie also passend zu Ihrer Chroma-Collection ein, und Exporte aus einer Chroma-Cloud-Quelle waren laut dieser Seite auf 300 Datensätze pro Anfrage begrenzt. Beide nutzen Standard-Embedding-Formate, die Vektoren selbst brauchen also keine Umwandlung.',
           },
           {
             q: 'Ist Qdrant dasselbe wie Weaviate?',
             a: `Nein. Beide sind Open-Source-Vektordatenbanken zum Selbst-Hosten mit Hybrid-Suche, aber Qdrant ist in Rust geschrieben (Apache 2.0) und Weaviate in Go (BSD-3-Clause-Kern, mit einer separaten Weaviate License für einzelne lizenzschlüsselpflichtige Funktionen). Qdrant hat mehr GitHub-Sterne (${S.de('qdrant')} vs. ${S.de('weaviate')}, gelesen am 22.12.2026) und eine kostenlose Cloud-Stufe (0,5 vCPU/1GB RAM/4GB Disk, Kreditkarte nötig); Weaviate hat ein breiteres Modul-Ökosystem für eingebaute Vektorisierung und Reranking, und seine eigene kostenlose Cloud-Stufe ist auf 100.000 Objekte begrenzt.`,
           },
-          { q: 'Haben Pinecone, Weaviate, Qdrant oder Chroma Affiliate-Programme?', a: 'Pinecone betreibt ein echtes öffentliches Affiliate-Programm für Content-Creator, aufgeführt auf pinecone.io/partners, gelesen am 22.12.2026, getrennt von seinem unternehmensseitigen Solution-Partner- und Referral-Programm. Weaviate und Qdrant unterhalten unternehmensseitige Technology-/Solution-/Reseller-Partner-Ökosysteme statt individueller Affiliate-Programme. Für Chromas Vektordatenbank ([trychroma.com](https://trychroma.com)) wurde kein Affiliate-Programm gefunden. PromptQuorum ist derzeit in keinem dieser Programme angemeldet — jeder Link auf dieser Seite ist ein reiner Produkt-Link.' },
+          { q: 'Haben Pinecone, Weaviate, Qdrant oder Chroma Affiliate-Programme?', a: 'Pinecone betreibt ein echtes öffentliches Affiliate-Programm für Content-Creator, aufgeführt auf [pinecone.io/partners](https://www.pinecone.io/partners/), gelesen am 22.12.2026, getrennt von seinem unternehmensseitigen Solution-Partner- und Referral-Programm. PromptQuorum fand auf den am 22.12.2026 gelesenen Seiten von Weaviate, Qdrant und Chroma kein Affiliate-Programm ([weaviate.io](https://weaviate.io/partners), [qdrant.tech](https://qdrant.tech/partners/), [trychroma.com](https://www.trychroma.com/)). PromptQuorum ist derzeit in keinem dieser Programme angemeldet — jeder Link auf dieser Seite ist ein reiner Produkt-Link.' },
           {
             q: 'Kann Chroma in Produktion eingesetzt werden?',
-            a: 'Ja, außerhalb des eingebetteten Einzelprozess-Modus. Chromas Client-Server-Modus unterstützt produktive Multi-Service-Deployments, wenn Sie ihn selbst betreiben. Laut Chroma wird der Managed-Dienst Chroma Cloud abgewickelt (Schreibzugriffe aus ab 7. Dezember 2026, Lesezugriffe enden 22. Dezember 2026) und kommt für neue Projekte daher nicht infrage. Der Embedded-Modus — Chroma läuft in einem Python-Prozess ohne separaten Server — sollte Solo-Projekten und Prototypen vorbehalten bleiben, nicht geteilten Produktions-Workloads.',
+            a: 'Ja, außerhalb des eingebetteten Einzelprozess-Modus. Chromas Client-Server-Modus unterstützt produktive Multi-Service-Deployments, wenn Sie ihn selbst betreiben. Laut Chroma wird der Managed-Dienst Chroma Cloud abgewickelt (Schreibzugriffe wurden am 7. Dezember 2026 abgeschaltet, Lesezugriffe sind ab dem 22. Dezember 2026 abgeschaltet) und kommt für neue Projekte daher nicht infrage. Der Embedded-Modus — Chroma läuft in einem Python-Prozess ohne separaten Server — sollte Solo-Projekten und Prototypen vorbehalten bleiben, nicht geteilten Produktions-Workloads.',
           },
           { q: 'Was ist der reale Unterschied zwischen Self-Hosted- und Serverless-/Managed-Preisen?', a: 'Self-Hosted-Preise sind Infrastrukturkosten (eine VM oder ein Server) plus eigene Ops-Zeit für Patching, Monitoring und Backups — keine Gebühren pro Abfrage. Managed-/Serverless-Preise (Pinecone, Weaviate Cloud, Qdrant Cloud) berechnen eine monatliche Gebühr plus nutzungsbasierte Raten für Storage, Reads und Writes, wobei der Anbieter den gesamten Betrieb übernimmt. Self-Hosting gewinnt bei reinen Dollarkosten meist erst, wenn das Volumen groß genug ist, dass Ops-Arbeit nur einen kleinen Bruchteil der Rechnung ausmacht, oder wenn ein bestehendes Ops-Team den Server bereits mit nahezu null Grenzkosten betreibt.' },
           {
@@ -806,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Brauche ich eine Vektordatenbank, wenn ich nur ein paar Tausend Dokumente habe?', a: 'Wahrscheinlich nicht. Unter etwa 10.000 Vektoren bewältigt die pgvector-Erweiterung für PostgreSQL Ähnlichkeitssuche gut, wenn Sie bereits Postgres betreiben, ohne einen neuen Dienst zu Ihrem Stack hinzuzufügen. Dedizierte Vektordatenbanken wie Pinecone, Weaviate, Qdrant und Chroma rechtfertigen ihren Betriebsaufwand erst, wenn Vektoranzahl, Abfragevolumen oder Filterkomplexität übersteigen, was pgvectors Indexierung effizient bewältigen kann.' },
           {
             q: 'Ist Chroma Cloud noch verfügbar?',
-            a: 'Laut Chroma nicht mehr lange. Der [Abwicklungshinweis](https://www.trychroma.com/cloud-wind-down) besagt, dass Schreibzugriffe auf Chroma Cloud am 7. Dezember 2026 abgeschaltet wurden und Lesezugriffe am 22. Dezember 2026 enden; die Änderung betreffe nur den bestehenden Dienst Chroma Cloud. Das Open-Source-Chroma bleibt unter Apache 2.0 verfügbar und lässt sich selbst hosten. Chroma gibt außerdem an, eine Vereinbarung zum Beitritt zu Replit unterzeichnet zu haben ([Ankündigung](https://www.trychroma.com/blog/chroma-joins-replit)). Beide Seiten wurden am 22.12.2026 gelesen.',
+            a: 'Laut Chroma nein: Schreibzugriffe wurden am 7. Dezember 2026 abgeschaltet, Lesezugriffe sind ab dem 22. Dezember 2026 abgeschaltet. Der [Abwicklungshinweis](https://www.trychroma.com/cloud-wind-down) besagt zudem, dass die Änderung betreffe nur den bestehenden Dienst Chroma Cloud. Das Open-Source-Chroma bleibt unter Apache 2.0 verfügbar und lässt sich selbst hosten. Chroma gibt außerdem an, eine Vereinbarung zum Beitritt zu Replit unterzeichnet zu haben ([Ankündigung](https://www.trychroma.com/blog/chroma-joins-replit)). Beide Seiten wurden am 22.12.2026 gelesen.',
           },
           {
             q: 'Braucht der kostenlose Cluster von Qdrant eine Kreditkarte?',
@@ -816,7 +816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wie wechsle ich von Weaviate zu Chroma?',
             a: 'Lesen Sie alle Objekte samt Vektoren aus Weaviate aus (die Dokumentation zeigt collection.iterator(include_vector=True); Multi-Tenant-Collections brauchen with_tenant() pro Tenant) und schreiben Sie sie dann mit collection.add() in eine Chroma-Collection, wobei Sie Embeddings, Metadaten und Dokumente übergeben. Laut Chroma-Dokumentation sind als Metadatenwerte str, int, float, bool oder homogene Arrays davon erlaubt; verschachtelte Weaviate-Properties und Referenzen müssen daher zuvor abgeflacht werden. Behalten Sie Embedding-Modell und Distanzmetrik bei und vergleichen Sie danach einige bekannte Abfragen. Da Chroma Cloud abgewickelt wird, ist selbst gehostetes oder eingebettetes Chroma das Ziel, mit dem Sie planen sollten.',
           },
-          { q: 'Muss ich bei der Verwendung dieser Vektordatenbanken die DSGVO beachten?', a: 'Betreiben Sie Qdrant oder Weaviate selbst auf eigener Hardware, benötigen Sie für die Datenbanksoftware keinen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, da kein Datenbankanbieter Daten verarbeitet. Läuft die Datenbank auf gemieteter Infrastruktur (z. B. einer Cloud-VM), ist mit dem Hosting-Anbieter ein AVV erforderlich. Rechtsgrundlage, TOMs und ggf. eine DSFA bleiben bei Ihnen. Bei Managed-Cloud-Optionen (Pinecone, Weaviate Cloud, Qdrant Cloud) hängt es vom Serverstandort und vom AVV des Anbieters ab. Das ist keine Rechtsberatung.' },
+          { q: 'Muss ich bei der Verwendung dieser Vektordatenbanken die DSGVO beachten?', a: 'Betreiben Sie Qdrant oder Weaviate selbst auf eigener Hardware, ist für die Datenbanksoftware in der Regel kein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO erforderlich, weil der Softwareanbieter keine Daten verarbeitet; das hängt von Ihrem Einzelfall ab. Läuft die Datenbank auf gemieteter Infrastruktur (z. B. einer Cloud-VM), ist mit dem Hosting-Anbieter ein AVV erforderlich. Rechtsgrundlage, TOMs und ggf. eine DSFA bleiben bei Ihnen. Bei Managed-Cloud-Optionen (Pinecone, Weaviate Cloud, Qdrant Cloud) hängt es vom Serverstandort und vom AVV des Anbieters ab. Das ist keine Rechtsberatung.' },
           { q: 'Ist eine dieser Vektordatenbanken für den deutschen Mittelstand geeignet?', a: 'Self-Hosted Qdrant kann für den deutschen Mittelstand eine naheliegende Option sein: kostenlos, Apache 2.0, läuft auf bereits vorhandener On-Premise-Infrastruktur und gibt volle Kontrolle über Datenresidenz — relevant für Mittelständler mit BSI-Grundschutz-Anforderungen oder Kunden, die deutsche Datenhaltung verlangen. Managed-Cloud-Optionen wie Weaviate Cloud Flex (ab 45 $/Monat) sind eine Alternative für Mittelständler ohne eigene DevOps-Kapazität, sollten aber vorab auf Serverstandort und AVV-Konditionen geprüft werden.' },
         ],
       },
@@ -892,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 1, name: 'Pinecone', description: 'Nur-Cloud Managed-Vektordatenbank. Kostenlose Starter-Stufe (2GB); Builder 20 $/Monat flat; Standard 50 $/Monat Mindestnutzung.' },
         { '@type': 'ListItem', position: 2, name: 'Weaviate', description: 'Open Source (BSD-3-Clause-Kern, Weaviate License für einzelne lizenzschlüsselpflichtige Funktionen), selbst gehostet oder Weaviate Cloud. Kostenlose Cloud-Stufe (100.000 Objekte); Flex ab 45 $/Monat Minimum.' },
         { '@type': 'ListItem', position: 3, name: 'Qdrant', description: 'Open Source (Apache 2.0), Rust-basiert. Kostenlos selbst gehostet oder kostenlose Qdrant-Cloud-Stufe (Kreditkarte nötig, Inaktivitätslimits, 0,5 vCPU/1GB RAM/4GB Disk).' },
-        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'Open-Source-Vektordatenbank (Apache 2.0), eingebettet oder Client-Server. Kostenlos selbst gehostet; laut Chroma wird Chroma Cloud abgewickelt (Lesezugriffe enden 22. Dezember 2026).' },
+        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'Open-Source-Vektordatenbank (Apache 2.0), eingebettet oder Client-Server. Kostenlos selbst gehostet; laut Chroma wird Chroma Cloud abgewickelt (Lesezugriffe ab 22. Dezember 2026 abgeschaltet).' },
       ],
       inLanguage: 'de',
       url: 'https://www.promptquorum.com/de/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma',
@@ -905,9 +905,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
     affiliateDisclosure: true,
-    title: 'Pinecone vs Weaviate vs Qdrant vs Chroma : bases vectorielles (2026)',
+    title: 'Pinecone vs Weaviate vs Qdrant vs Chroma : comparatif vectoriel (2026)',
     seoTitle: 'Pinecone vs Weaviate vs Qdrant vs Chroma comparatif (2026)',
-    intro: 'Les bases de données vectorielles stockent des embeddings et exécutent une recherche par similarité pour les pipelines RAG (retrieval-augmented generation). Pinecone, Weaviate, Qdrant et Chroma résolvent ce même problème avec quatre compromis différents sur l\'auto-hébergement, la tarification et l\'effort opérationnel. Ce guide compare les prix, licences et modèles de déploiement des quatre solutions, lus sur la page de tarification de chaque éditeur et dans le dépôt GitHub de chaque projet le 22/12/2026, et signale que Chroma a annoncé l\'arrêt progressif de son service managé Chroma Cloud.',
+    intro: 'Les bases de données vectorielles stockent des embeddings et exécutent une recherche par similarité pour les pipelines RAG (retrieval-augmented generation). Pinecone, Weaviate, Qdrant et Chroma résolvent ce même problème avec quatre compromis différents sur l\'auto-hébergement, la tarification et l\'effort opérationnel. Ce guide compare les prix, licences et modèles de déploiement des quatre solutions, tels qu\'indiqués sur la page de tarification de chaque éditeur et dans le dépôt GitHub de chaque projet, et signale que Chroma a annoncé l\'arrêt progressif de son service managé Chroma Cloud.',
     metaDescription: 'Pinecone (20 $/mois Builder), Weaviate Cloud (45 $/mois Flex), Qdrant (auto-hébergement gratuit), Chroma (open source) comparés pour le RAG en 2026.',
     publishDate: '2026-08-27',
     dateModified: '2026-12-22',
@@ -923,17 +923,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'base de données vectorielle auto-hébergée',
       'tarifs pinecone',
     ],
-    leadAnswerBlock: '**La base vectorielle adaptée au RAG dépend du choix entre auto-hébergement et cloud managé : Qdrant convient aux équipes ayant des capacités ops (auto-hébergement gratuit), Pinecone à celles sans infrastructure (Builder à 20 $/mois).**',
+    leadAnswerBlock: '**Le choix pour le RAG dépend de l\'auto-hébergement ou du cloud managé : Qdrant pour les équipes ops (gratuit en auto-hébergé), Pinecone sans infrastructure (Builder à 20 $/mois).**',
     quickAnswerTop: {
       fr: {
         question: 'Quelle base de données vectorielle utiliser : Pinecone, Weaviate, Qdrant ou Chroma ?',
         answer: 'Utilisez Qdrant si vous pouvez auto-héberger et voulez un palier gratuit (0,5 vCPU/1 Go RAM/4 Go disque ; selon la documentation de Qdrant, une carte bancaire est requise pour le créer et les clusters inactifs sont suspendus) ainsi qu\'un moteur écrit en Rust. Utilisez Pinecone si vous voulez zéro gestion d\'infrastructure et acceptez un service cloud uniquement, facturé à l\'usage à partir de 20 $/mois. Utilisez Weaviate si vous voulez une option hybride, auto-hébergée (noyau BSD-3-Clause) et en cloud managé (à partir de 45 $/mois). Utilisez Chroma si vous êtes développeur solo ou en phase de prototypage — il tourne embarqué dans un processus Python, sans aucun serveur ; selon Chroma, son service managé Chroma Cloud est en cours d\'arrêt.',
         bullets: [
           'Qdrant : Rust, Apache 2.0, auto-hébergement gratuit ou palier cloud gratuit (0,5 vCPU/1 Go RAM, carte requise)',
-          'Pinecone : cloud uniquement, aucune option auto-hébergée, palier Starter gratuit (2 Go de stockage) puis 20 $/mois Builder ou 50 $/mois Standard',
+          'Pinecone : cloud uniquement, aucune édition auto-hébergée, palier Starter gratuit (2 Go de stockage) puis 20 $/mois Builder ou 50 $/mois Standard',
           'Weaviate : Go, noyau BSD-3-Clause plus Weaviate License à clé pour certaines fonctions, auto-hébergement gratuit ou Weaviate Cloud à partir de 45 $/mois (Flex)',
-          'Chroma : cœur Python/Rust, Apache 2.0, auto-hébergé/embarqué gratuit ; selon Chroma, Chroma Cloud est en cours d\'arrêt (écritures coupées le 7 décembre 2026, lectures le 22 décembre 2026)',
-          'Sous 10 000 vecteurs et déjà sur Postgres : utilisez pgvector plutôt qu\'une base de données vectorielle dédiée',
+          'Chroma : cœur Python/Rust, Apache 2.0, auto-hébergé/embarqué gratuit ; selon Chroma, Chroma Cloud est en cours d\'arrêt (écritures désactivées le 7 décembre 2026, lectures désactivées à partir du 22 décembre 2026)',
+          'Sous environ 10 000 vecteurs et déjà sur Postgres : utilisez pgvector plutôt qu\'une base de données vectorielle dédiée',
         ],
         updatedDate: '2026-12-22',
       },
@@ -971,13 +971,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Une base de données vectorielle stocke les « empreintes » numériques (embeddings) de vos documents afin qu\'une application IA puisse rapidement trouver les plus pertinents — la partie retrieval du RAG (retrieval-augmented generation).' },
         ],
         items: [
-          'Qdrant, Weaviate et Chroma sont open source et gratuits en auto-hébergement. Pinecone est cloud uniquement — il n\'existe pas de version auto-hébergée de Pinecone, à aucun prix.',
-          'Qdrant Cloud propose un palier gratuit (0,5 vCPU / 1 Go RAM / 4 Go disque ; page de tarification lue le 22/12/2026). Selon la documentation de Qdrant, la création d\'un cluster gratuit exige d\'ajouter une carte bancaire (elle indique que rien ne sera débité) ; les clusters gratuits inactifs sont suspendus après 1 semaine et supprimés après 4 semaines.',
+          'Qdrant, Weaviate et Chroma sont open source et gratuits en auto-hébergement. Pinecone n\'a pas d\'édition auto-hébergée ; selon sa page de tarification, Enterprise Bring Your Own Cloud s\'en rapproche.',
+          'Qdrant Cloud propose un palier gratuit (0,5 vCPU / 1 Go RAM / 4 Go disque). Selon la documentation de Qdrant, la création d\'un cluster gratuit exige d\'ajouter une carte bancaire (elle indique que rien ne sera débité) ; les clusters gratuits inactifs sont suspendus après 1 semaine et supprimés après 4 semaines.',
           'Pinecone Starter est gratuit (2 Go de stockage, 2M écritures/mois, 1M lectures/mois) ; les paliers payants démarrent à 20 $/mois forfaitaire (Builder) ou 50 $/mois d\'usage minimum (Standard).',
-          'Weaviate Cloud propose un palier « Always free » (sans carte bancaire : 1 collection, jusqu\'à 3 tenants, 100 000 objets, 1 Go de mémoire, 10 Go de disque, disponibilité au mieux). Le palier Flex payant démarre à 45 $/mois ; Premium est vendu via l\'équipe commerciale, sur contrat prépayé (weaviate.io/pricing, lu le 22/12/2026).',
-          'Chroma a annoncé l\'arrêt progressif de son service managé Chroma Cloud : selon Chroma, les écritures ont été désactivées le 7 décembre 2026 et les lectures prennent fin le 22 décembre 2026. Chroma open source reste sous Apache 2.0, et Chroma indique avoir signé un accord pour rejoindre Replit.',
-          `Étoiles GitHub, lues le 22/12/2026 via l'API publique de chaque projet : Qdrant ${S.fr('qdrant')}, Chroma ${S.fr('chroma')}, Weaviate ${S.fr('weaviate')}.`,
-          'Pinecone gère un véritable programme d\'affiliation public pour créateurs de contenu (indiqué sur pinecone.io/partners, lu le 22/12/2026) — Weaviate et Qdrant n\'ont que des programmes de partenariat/revente destinés aux entreprises, pas de programme d\'affiliation individuel. PromptQuorum n\'est actuellement inscrit à aucun de ces programmes.',
+          'Weaviate Cloud propose un palier « Always free » (sans carte bancaire : 1 collection, jusqu\'à 3 tenants, 100 000 objets, 1 Go de mémoire, 10 Go de disque, disponibilité au mieux). Le palier Flex payant démarre à 45 $/mois ; Premium est vendu via l\'équipe commerciale, sur contrat prépayé ([weaviate.io/pricing](https://weaviate.io/pricing)).',
+          'Chroma a annoncé l\'arrêt progressif de son service managé Chroma Cloud : selon Chroma, les écritures ont été désactivées le 7 décembre 2026 et les lectures sont désactivées à partir du 22 décembre 2026. Chroma open source reste sous Apache 2.0, et Chroma indique avoir signé un accord pour rejoindre Replit.',
+          `Étoiles GitHub, via l'API publique de chaque projet : Qdrant ${S.fr('qdrant')}, Chroma ${S.fr('chroma')}, Weaviate ${S.fr('weaviate')}.`,
+          'Pinecone gère un véritable programme d\'affiliation public pour créateurs de contenu (indiqué sur [pinecone.io/partners](https://www.pinecone.io/partners/)). PromptQuorum n\'a trouvé aucun programme d\'affiliation individuel sur les pages partenaires de Weaviate et de Qdrant lues le 22/12/2026. PromptQuorum n\'est actuellement inscrit à aucun programme d\'affiliation.',
         ],
       },
       howToChoose: {
@@ -987,7 +987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Auto-hébergez si vous avez une capacité DevOps et voulez éviter la facturation par requête ; utilisez le cloud managé si vous voulez livrer sans exploiter de base de données.** C\'est la première décision à prendre, avant de comparer les produits individuels — elle élimine immédiatement la moitié du champ.',
           'L\'auto-hébergement (Qdrant, Weaviate ou Chroma) signifie exploiter la base de données sur votre propre infrastructure. Vous payez le calcul et votre propre temps, pas de frais par requête, et vous gardez un contrôle total sur la résidence des données. Le coût est réel : quelqu\'un doit patcher, surveiller, sauvegarder et faire évoluer ce serveur.',
           'Le cloud managé (Pinecone, ou Weaviate Cloud / Qdrant Cloud au lieu de l\'auto-hébergement) signifie que l\'éditeur exploite l\'infrastructure. Vous payez un abonnement mensuel plus l\'usage, et la disponibilité, la mise à l\'échelle et les correctifs sont le problème de l\'éditeur. Le coût est une facture récurrente qui croît avec l\'usage, et vous dépendez de la fiabilité de l\'éditeur.',
-          '**L\'auto-hébergement a un plafond réel mais lointain.** La documentation de planification de capacité de Qdrant lie le nombre de shards au nombre de nœuds (au moins deux shards par nœud) et considère environ 100 millions de vecteurs comme un plafond typique pour un nœud unique. Les seuls vecteurs bruts de 1 536 dimensions occupent environ 6 Go par million (1 M × 1 536 × 4 octets) avant la surcharge de l\'index ; un nœud unique avec 32 Go de RAM ou plus en contient donc environ 3 à 5 millions entièrement en mémoire (calcul propre à PromptQuorum) avant que la distribution multi-nœuds et sa complexité opérationnelle supplémentaire se justifient. Le mode embarqué de Chroma (un seul processus Python, pas un serveur) est celui dont on sort le plus tôt dès que l\'on dépasse le prototype solo.',
+          '**L\'auto-hébergement a un plafond réel mais lointain.** La documentation de planification de capacité de Qdrant lie le nombre de shards au nombre de nœuds (au moins deux shards par nœud) et considère environ 100 millions de vecteurs comme un plafond typique pour un nœud unique. Les seuls vecteurs bruts de 1 536 dimensions occupent environ 6 Go par million (1M × 1 536 × 4 octets) avant la surcharge de l\'index ; un nœud unique avec 32 Go de RAM ou plus en contient donc environ 3 à 5 millions entièrement en mémoire (calcul propre à PromptQuorum) avant que la distribution multi-nœuds et sa complexité opérationnelle supplémentaire se justifient. Le mode embarqué de Chroma (un seul processus Python, pas un serveur) est celui dont on sort le plus tôt dès que l\'on dépasse le prototype solo.',
         ],
         decisionBlock: {
           title: 'Auto-hébergement ou cloud managé ?',
@@ -1020,7 +1020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'self-hosted-comparison',
         title: 'Comparatif auto-hébergé : Qdrant vs Weaviate vs Chroma',
         content: [
-          '**Qdrant, Weaviate et Chroma sont tous open source et gratuits en auto-hébergement — Pinecone n\'a aucune option auto-hébergée à aucun prix, il est donc exclu de ce tableau.** Les trois options auto-hébergeables diffèrent notablement en langage, licence et complexité de déploiement.',
+          '**Qdrant, Weaviate et Chroma sont tous open source et gratuits en auto-hébergement — Pinecone n\'a aucune édition auto-hébergée, il est donc exclu de ce tableau.** Les trois options auto-hébergeables diffèrent notablement en langage, licence et complexité de déploiement.',
         ],
         columns: ['Base de données', 'Langage', 'Licence', 'Recherche hybride', 'Difficulté d\'installation'],
         rows: [
@@ -1036,13 +1036,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pinecone',
         title: 'Pinecone : cloud managé, aucun auto-hébergement',
         content: [
-          '**[Pinecone](https://www.pinecone.io/pricing/) est uniquement cloud — il n\'existe aucune version auto-hébergée, à aucun prix — mais son palier Starter gratuit et son palier Builder à 20 $/mois en font un moyen peu contraignant de lancer une base vectorielle managée.** Prix lus sur [pinecone.io/pricing](https://www.pinecone.io/pricing/) le 22/12/2026.',
-          'Starter (gratuit) : jusqu\'à 2 Go de stockage, 2 M d\'écritures/mois, 1 M de lectures/mois, une seule région cloud (AWS us-east-1), sans minimum mensuel. Builder : 20 $/mois forfaitaire, jusqu\'à 10 Go de stockage, 5 M d\'écritures/mois, 2 M de lectures/mois, sur AWS, Azure ou GCP. Standard : facturation à l\'usage avec minimum de 50 $/mois, stockage à 0,33 $/Go/mois, 4 à 4,50 $ par million d\'unités d\'écriture, 16 à 18 $ par million d\'unités de lecture, sortie de données à 0,10 $/Go au-delà de 100 Go/mois inclus, plus un essai de 3 semaines avec 300 $ de crédits. Enterprise : minimum de 500 $/mois, tarifs unitaires plus élevés (6 à 6,75 $ par million d\'unités d\'écriture, 24 à 27 $ par million d\'unités de lecture), SLA de disponibilité de 99,95 % (engagement annuel), HIPAA inclus et support de niveau supérieur. Sur Standard, HIPAA est une option à 190 $/mois ; les prix unitaires de Standard et Enterprise varient selon le cloud et la région. La page de tarification n\'indique aucun SLA de disponibilité pour Starter, Builder ou Standard.',
+          '**[Pinecone](https://www.pinecone.io/pricing/) est uniquement cloud — il n\'existe aucune édition auto-hébergée — mais son palier Starter gratuit et son palier Builder à 20 $/mois en font un moyen peu contraignant de lancer une base vectorielle managée.** Prix lus sur [pinecone.io/pricing](https://www.pinecone.io/pricing/) le 22/12/2026.',
+          'Starter (gratuit) : jusqu\'à 2 Go de stockage, 2M d\'écritures/mois, 1M de lectures/mois, une seule région cloud (AWS us-east-1), sans minimum mensuel. Builder : 20 $/mois forfaitaire, jusqu\'à 10 Go de stockage, 5M d\'écritures/mois, 2M de lectures/mois, sur AWS, Azure ou GCP. Standard : facturation à l\'usage avec minimum de 50 $/mois, stockage à 0,33 $/Go/mois, 4 à 4,50 $ par million d\'unités d\'écriture, 16 à 18 $ par million d\'unités de lecture, sortie de données à 0,10 $/Go au-delà de 100 Go/mois inclus, plus un essai de 3 semaines avec 300 $ de crédits. Enterprise : minimum de 500 $/mois, tarifs unitaires plus élevés (6 à 6,75 $ par million d\'unités d\'écriture, 24 à 27 $ par million d\'unités de lecture), SLA de disponibilité de 99,95 % (engagement annuel), HIPAA inclus et support de niveau supérieur. Sur Standard, HIPAA est une option à 190 $/mois ; les prix unitaires de Standard et Enterprise varient selon le cloud et la région. La page de tarification n\'indique aucun SLA de disponibilité pour Starter, Builder ou Standard.',
           'Pinecone propose aussi Bring Your Own Cloud (BYOC) — le logiciel Pinecone s\'exécute dans votre propre compte cloud et VPC — ce qui est ce que Pinecone offre de plus proche de l\'auto-hébergement, mais reste un produit entreprise à tarification personnalisée, pas un binaire auto-hébergé gratuit ou peu coûteux comme Qdrant, Weaviate ou Chroma.',
-          'Pinecone gère un véritable programme d\'affiliation public pour créateurs de contenu et formateurs (indiqué sur pinecone.io/partners, lu le 22/12/2026, distinct de ses programmes Solution Partner et Referral). Cette page utilise des liens produit simples vers Pinecone sans relation d\'affiliation actuelle — PromptQuorum n\'est actuellement pas inscrit à ce programme.',
+          'Pinecone gère un véritable programme d\'affiliation public pour créateurs de contenu et formateurs (indiqué sur [pinecone.io/partners](https://www.pinecone.io/partners/), lu le 22/12/2026, distinct de ses programmes Solution Partner et Referral). Cette page utilise des liens produit simples vers Pinecone sans relation d\'affiliation actuelle — PromptQuorum n\'est actuellement pas inscrit à ce programme.',
         ],
         items: [
-          'Cloud uniquement — aucune option auto-hébergée à aucun prix',
+          'Cloud uniquement — aucune édition auto-hébergée',
           'Starter (gratuit) : 2 Go de stockage, 2M écritures/mois, 1M lectures/mois, sans minimum',
           'Builder : 20 $/mois forfaitaire, 10 Go de stockage, 5M écritures/mois, 2M lectures/mois',
           'Standard : 50 $/mois minimum, stockage illimité, facturation à l\'usage au-delà du volume inclus',
@@ -1060,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Weaviate](https://weaviate.io/pricing) est open source (noyau BSD-3-Clause, plus une Weaviate License distincte pour quelques fonctions à clé) et gratuit en auto-hébergement ; Weaviate Cloud propose aussi un palier toujours gratuit (sans carte bancaire) avant l\'offre Flex payante ; page de tarification lue le 22/12/2026.**',
           'Weaviate Cloud Free : 0 $, 1 collection, jusqu\'à 3 tenants, 100 000 objets, 1 Go de mémoire, 10 Go de disque, disponibilité au mieux, pas de sauvegardes. Flex : à partir de 45 $/mois, paiement à l\'usage, infrastructure partagée, SLA 99,5 %, 7 jours de conservation des sauvegardes. Premium : via l\'équipe commerciale (« Contact sales »), contrat prépayé, SLA 99,9 % (partagé) ou jusqu\'à 99,95 % (dédié), HIPAA uniquement sur Dedicated Cloud (AWS). Weaviate auto-hébergé ne coûte rien au-delà de votre propre infrastructure. Selon le [fichier LICENSE sur GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE), l\'essentiel du code est sous BSD-3-Clause, mais les fonctions du répertoire wl/ du dépôt (par exemple l\'auto-récupération des shards et les sauvegardes dédupliquées, selon Weaviate) ne fonctionnent qu\'avec une clé Weaviate License.',
           `Le dépôt GitHub de Weaviate affiche ${S.fr('weaviate')} étoiles (API publique de GitHub, lue le 22/12/2026), la plus petite valeur des trois options open source ici, tout en restant un projet activement maintenu avec des versions régulières.`,
-          'Weaviate dispose d\'un écosystème de partenaires orienté entreprises (Technology Alliance Partners, intégrateurs, revendeurs à valeur ajoutée) plutôt que d\'un programme d\'affiliation pour créateurs individuels — aucune structure de commission par recommandation n\'a été trouvée sur weaviate.io lors de la lecture de cette page le 22/12/2026.',
+          'La [page partenaires](https://weaviate.io/partners) de Weaviate liste des Platform Partners (dont AWS, Google Cloud et Azure), des Technology Partners et des intégrateurs, ainsi qu\'une option « Register a Deal » ; PromptQuorum n\'a trouvé aucun programme d\'affiliation ni de commission par recommandation sur cette page le 22/12/2026.',
         ],
         items: [
           'Auto-hébergé : gratuit, noyau BSD-3-Clause (certaines fonctions exigent une clé Weaviate License), sans limite d\'usage',
@@ -1075,9 +1075,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qdrant : auto-hébergement basé sur Rust, palier cloud gratuit',
         content: [
           '**[Qdrant](https://qdrant.tech/pricing/) est open source (Apache 2.0), écrit en Rust, et propose un palier Qdrant Cloud gratuit (0,5 vCPU / 1 Go RAM / 4 Go disque ; page de tarification lue le 22/12/2026) sans limite de temps fixe, mais selon la documentation de Qdrant une carte bancaire est requise pour le créer ; les clusters gratuits inactifs sont suspendus puis supprimés (voir ci-dessous).** L\'auto-hébergement est gratuit à toute échelle — vous ne payez que votre propre infrastructure.',
-          'Palier gratuit : 0,5 vCPU, 1 Go RAM, 4 Go disque, cluster à nœud unique, inférence cloud gratuite avec certains modèles hébergés par Qdrant ; la documentation de Qdrant le décrit comme pouvant contenir environ 1 M de vecteurs de 768 dimensions. Standard : tarification à l\'usage au-delà du palier gratuit, ressources dédiées, mise à l\'échelle flexible, SLA de disponibilité 99,5 % — contrairement à Pinecone ou Weaviate, Qdrant ne publie pas de minimum mensuel forfaitaire pour Standard. Premium : dépense minimale requise (montant non publié), SSO, liens VPC privés, SLA de disponibilité 99,9 % (une seule AZ) ou 99,95 % (multi-AZ), support 24h/24 et 7j/7 avec temps de réponse d\'1 heure. Hybrid Cloud et Private Cloud : tarifs sur mesure pour les besoins de résidence des données et de réglementation.',
+          'Palier gratuit : 0,5 vCPU, 1 Go RAM, 4 Go disque, cluster à nœud unique, inférence cloud gratuite avec certains modèles hébergés par Qdrant ; la documentation de Qdrant le décrit comme pouvant contenir environ 1M de vecteurs de 768 dimensions. Standard : tarification à l\'usage au-delà du palier gratuit, ressources dédiées, mise à l\'échelle flexible, SLA de disponibilité 99,5 % — contrairement à Pinecone ou Weaviate, Qdrant ne publie pas de minimum mensuel forfaitaire pour Standard. Premium : dépense minimale requise (montant non publié), SSO, liens VPC privés, SLA de disponibilité 99,9 % (une seule AZ) ou 99,95 % (multi-AZ), support 24h/24 et 7j/7 avec temps de réponse d\'1 heure. Hybrid Cloud et Private Cloud : tarifs sur mesure pour les besoins de résidence des données et de réglementation.',
           `Le dépôt GitHub de Qdrant affiche ${S.fr('qdrant')} étoiles (données du répertoire PromptQuorum, actualisées via l'API publique de GitHub le 22/12/2026), le nombre le plus élevé des trois options open source. Qdrant a annoncé le 12/03/2026 une série B de 50 M$ ([annonce de Qdrant](https://qdrant.tech/blog/series-b-announcement/)).`,
-          'La page partenaires de Qdrant liste des partenaires d\'infrastructure cloud (AWS, Google Cloud, Microsoft Azure, Oracle Cloud, DigitalOcean et d\'autres pour le déploiement managé) et un programme de réduction pour startups, pas un programme d\'affiliation individuel pour créateurs de contenu.',
+          'La [page partenaires](https://qdrant.tech/partners/) de Qdrant liste des présences sur les marketplaces AWS, Google Cloud et Microsoft Azure et un lien vers un Startup Program ; PromptQuorum n\'a trouvé aucun programme d\'affiliation sur cette page le 22/12/2026.',
         ],
         items: [
           'Auto-hébergé : gratuit, Apache 2.0, illimité',
@@ -1096,13 +1096,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chroma : embarqué, adapté au développeur solo',
         content: [
           '**[Chroma](https://www.trychroma.com/) est open source (Apache 2.0, Python avec un cœur Rust) et tourne directement embarqué dans un processus Python, sans serveur de base de données séparé, un chemin simple pour un projet solo ou un prototype.** Chroma a annoncé l\'arrêt progressif de son service managé, Chroma Cloud.',
-          'Selon l\'[avis d\'arrêt de Chroma](https://www.trychroma.com/cloud-wind-down), les écritures sur Chroma Cloud ont été désactivées le 7 décembre 2026 et les lectures prennent fin le 22 décembre 2026 ; l\'avis précise que la transition ne concerne que le service Chroma Cloud existant et que Chroma open source reste disponible sous Apache 2.0 (avis lu le 22/12/2026). L\'ancienne page de tarification de Chroma redirige désormais vers cet avis ; aucun palier ni prix de Chroma Cloud n\'est donc indiqué ici.',
+          'Selon l\'[avis d\'arrêt de Chroma](https://www.trychroma.com/cloud-wind-down), les écritures sur Chroma Cloud ont été désactivées le 7 décembre 2026 et les lectures sont désactivées à partir du 22 décembre 2026 ; l\'avis précise que la transition ne concerne que le service Chroma Cloud existant et que Chroma open source reste disponible sous Apache 2.0 (avis lu le 22/12/2026). L\'ancienne page de tarification de Chroma redirige désormais vers cet avis ; aucun palier ni prix de Chroma Cloud n\'est donc indiqué ici.',
           'Dans son [annonce du 23 octobre 2026](https://www.trychroma.com/blog/chroma-joins-replit), Chroma a indiqué avoir signé un accord définitif pour rejoindre Replit et que Chroma open source continuera. L\'usage auto-hébergé ou embarqué reste gratuit, sans serveur requis pour un usage local ou mono-processus ; un mode client-serveur existe aussi pour les déploiements partagés.',
           `Le dépôt GitHub de Chroma affiche ${S.fr('chroma')} étoiles (données du répertoire PromptQuorum, actualisées via l'API publique de GitHub le 22/12/2026). Selon la documentation de Chroma, la recherche couvre les requêtes denses, sparse et hybrides ainsi que le filtrage par métadonnées.`,
         ],
         items: [
           'Auto-hébergé/embarqué : gratuit, Apache 2.0, aucun serveur requis pour usage solo',
-          'Chroma Cloud : arrêt progressif — écritures coupées le 7 décembre 2026, lectures le 22 décembre 2026 (selon Chroma)',
+          'Chroma Cloud : arrêt progressif — écritures désactivées le 7 décembre 2026, lectures désactivées à partir du 22 décembre 2026 (selon Chroma)',
           'Chroma indique rejoindre Replit (annonce du 23 octobre 2026)',
           'L\'open source reste sous Apache 2.0 ; l\'ancienne page de prix Cloud redirige vers l\'avis d\'arrêt',
           'Recherche selon la doc Chroma : dense, sparse et hybride, plus filtrage par métadonnées',
@@ -1134,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Weaviate auto-hébergé sur une petite VM', content: 'Dimensionnement de VM similaire à Qdrant, mais le système de modules de Weaviate (vectoriseurs, reranking) ajoute un temps de configuration modeste le premier mois — prévoyez 2–3 heures supplémentaires d\'installation unique. La charge d\'exploitation continue est comparable à Qdrant. Total estimé sur 12 mois : environ 2 550–4 700 $, proche du chiffre de Qdrant avec un coût d\'installation initial légèrement supérieur.' },
           { title: 'Pinecone Standard (managé)', content: 'À 1M de vecteurs (~3 Go, sous le tarif de stockage de 0,33 $/Go/mois) plus un volume de lecture/écriture modéré, une petite charge de production se situe typiquement près ou légèrement au-dessus du minimum de 50 $/mois Standard — comptez 50–150 $/mois selon le volume de requêtes. Aucune main-d\'œuvre d\'exploitation requise. Total estimé sur 12 mois : environ 600–1 800 $, plus un temps d\'installation et de maintenance quasi nul.' },
           { title: 'Weaviate Cloud Flex (managé)', content: 'À 1M de vecteurs, l\'usage reste typiquement proche du minimum Flex de 45 $/mois sauf en cas de volume de requêtes élevé. Total estimé sur 12 mois : environ 540–700 $, plus un travail d\'exploitation quasi nul, d\'un ordre de grandeur similaire à l\'estimation managée de Pinecone.' },
-          { title: 'Ce que ce comparatif montre réellement', content: 'À 1 M de vecteurs précisément, le cloud managé (Pinecone Standard ou Weaviate Flex) est souvent moins cher en dollars bruts que l\'auto-hébergement dès que le travail d\'exploitation est compté honnêtement — le point de bascule où l\'auto-hébergement gagne sur le coût se situe généralement bien au-delà de 1 M de vecteurs, ou lorsqu\'une équipe ops existante exploite déjà la VM pour d\'autres charges à un coût marginal quasi nul. Selon la documentation de Qdrant, son palier cloud gratuit (0,5 vCPU/1 Go RAM) peut contenir environ 1 M de vecteurs de 768 dimensions, mais sans ressources dédiées et avec des limites d\'inactivité — considérez-le comme un palier gratuit pour le développement et les tests, pas comme le scénario de production de cette comparaison.' },
+          { title: 'Ce que ce comparatif montre réellement', content: 'À 1M de vecteurs précisément, le cloud managé (Pinecone Standard ou Weaviate Flex) est souvent moins cher en dollars bruts que l\'auto-hébergement dès que le travail d\'exploitation est compté — le point de bascule où l\'auto-hébergement gagne sur le coût se situe généralement bien au-delà de 1M de vecteurs, ou lorsqu\'une équipe ops existante exploite déjà la VM pour d\'autres charges à un coût marginal quasi nul. Selon la documentation de Qdrant, son palier cloud gratuit (0,5 vCPU/1 Go RAM) peut contenir environ 1M de vecteurs de 768 dimensions, mais sans ressources dédiées et avec des limites d\'inactivité — considérez-le comme un palier gratuit pour le développement et les tests, pas comme le scénario de production de cette comparaison.' },
         ],
       },
       whichToUse: {
@@ -1162,7 +1162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: 'Erreurs courantes',
         mistakes: [
-          { mistake: 'Choisir Pinecone pour un projet nécessitant des garanties de résidence des données qu\'un éditeur exclusivement managé ne peut pas offrir', problem: 'Pinecone n\'a aucune option auto-hébergée — si votre exigence de conformité est que « les données ne quittent jamais une infrastructure que nous contrôlons », les paliers cloud standard de Pinecone ne peuvent pas le satisfaire, seul son produit BYOC à tarification personnalisée s\'en rapproche.', fix: 'Utilisez Qdrant ou Weaviate auto-hébergés si la résidence des données est une exigence stricte, ou évaluez directement l\'option BYOC de Pinecone avec leur équipe commerciale avant de supposer qu\'un palier Pinecone convient.' },
+          { mistake: 'Choisir Pinecone pour un projet nécessitant des garanties de résidence des données qu\'un éditeur exclusivement managé ne peut pas offrir', problem: 'Pinecone n\'a aucune édition auto-hébergée — si votre exigence de conformité est que « les données ne quittent jamais une infrastructure que nous contrôlons », les paliers cloud standard de Pinecone ne peuvent pas le satisfaire, seul son produit BYOC à tarification personnalisée s\'en rapproche.', fix: 'Utilisez Qdrant ou Weaviate auto-hébergés si la résidence des données est une exigence stricte, ou évaluez directement l\'option BYOC de Pinecone avec leur équipe commerciale avant de supposer qu\'un palier Pinecone convient.' },
           { mistake: 'Supposer que le palier gratuit de Weaviate Cloud est aussi large que celui de Qdrant ou de Pinecone', problem: 'L\'offre Free de Weaviate Cloud est plafonnée à 100 000 objets, 1 Go de mémoire et 10 Go de disque, avec une disponibilité au mieux et sans conservation des sauvegardes : un prototype qui passe à l\'échelle de production la dépassera.', fix: 'Comparez votre nombre d\'objets à la limite de 100 000 objets avant de vous appuyer sur l\'offre Free, et prévoyez l\'offre Flex à 45 $/mois (ou auto-hébergez la version gratuite BSD-3-Clause) dès que vous avez besoin de garanties de disponibilité ou de sauvegardes.' },
           { mistake: 'Auto-héberger sans budgéter le temps d\'exploitation', problem: 'Un logiciel « gratuit en auto-hébergement » a quand même besoin de quelqu\'un pour patcher, surveiller et sauvegarder — les équipes qui ne comptent que le coût de la VM sont surprises par le total réel une fois la main-d\'œuvre comptée.', fix: 'Comparez l\'estimation auto-hébergée complète (coût VM + heures ops) au palier d\'entrée du cloud managé avant de supposer que l\'auto-hébergement est automatiquement moins cher — voir le comparatif TCO sur 12 mois ci-dessus.' },
           { mistake: 'Utiliser le mode embarqué de Chroma pour un déploiement de production multi-services', problem: 'Le mode embarqué s\'exécute dans un seul processus Python — il ne convient pas à une architecture où plusieurs services doivent interroger le même magasin vectoriel simultanément.', fix: 'Utilisez le mode client-serveur de Chroma pour les déploiements partagés ou de production que vous exploitez vous-même, ou choisissez un autre service managé : selon Chroma, Chroma Cloud est en cours d\'arrêt, ne lancez donc pas de nouveau projet dessus. Gardez le mode embarqué pour les prototypes solo et les applications mono-processus.' },
@@ -1174,20 +1174,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions fréquemment posées',
         faqs: [
           { q: 'Qu\'est-ce qu\'une base de données vectorielle ?', a: 'Une base de données vectorielle stocke des embeddings — des représentations numériques de texte, d\'images ou d\'autres données générées par un modèle d\'IA — et exécute une recherche par similarité pour trouver les entrées les plus pertinentes par rapport à un embedding de requête. Cette étape de retrieval est le mécanisme central du RAG (retrieval-augmented generation), où un modèle de langage reçoit un contexte pertinent récupéré aux côtés de la question de l\'utilisateur.' },
-          { q: 'Pinecone est-il meilleur que Weaviate ?', a: 'Aucun des deux n\'est meilleur dans toutes les situations. Pinecone est cloud uniquement sans option auto-hébergée, ce qui est plus simple si vous voulez zéro travail d\'infrastructure mais une limite si vous avez besoin de contrôler la résidence des données. Weaviate propose à la fois une version auto-hébergée gratuite et une option cloud managé, offrant plus de flexibilité, mais Weaviate Cloud propose aussi un palier gratuit (100 000 objets), avec Flex payant à partir de 45 $/mois.' },
-          { q: 'Combien coûte le stockage et l\'interrogation d\'1 million de vecteurs ?', a: 'Estimations approximatives (à titre indicatif): Pinecone Standard se situe autour de 50–150 $/mois selon le volume de requêtes (proche du minimum de 50 $/mois). Weaviate Cloud Flex reste proche de son minimum de 45 $/mois à cette échelle. Qdrant ou Weaviate auto-hébergés sur une petite VM coûtent environ 50–80 $/mois d\'infrastructure plus la main-d\'œuvre d\'exploitation, ce qui rend typiquement le total sur 12 mois plus élevé que le cloud managé à exactement 1M de vecteurs une fois la main-d\'œuvre comptée — voir le comparatif TCO complet ci-dessus pour le raisonnement.' },
+          { q: 'Pinecone est-il meilleur que Weaviate ?', a: 'Aucun des deux n\'est meilleur dans toutes les situations. Pinecone est cloud uniquement sans édition auto-hébergée, ce qui est plus simple si vous voulez zéro travail d\'infrastructure mais une limite si vous avez besoin de contrôler la résidence des données. Weaviate propose à la fois une version auto-hébergée gratuite et une option cloud managé, offrant plus de flexibilité, mais Weaviate Cloud propose aussi un palier gratuit (100 000 objets), avec Flex payant à partir de 45 $/mois.' },
+          { q: 'Combien coûte le stockage et l\'interrogation d\'1 million de vecteurs ?', a: 'Estimations approximatives (à titre indicatif) : Pinecone Standard se situe autour de 50–150 $/mois selon le volume de requêtes (proche du minimum de 50 $/mois). Weaviate Cloud Flex reste proche de son minimum de 45 $/mois à cette échelle. Qdrant ou Weaviate auto-hébergés sur une petite VM coûtent environ 50–80 $/mois d\'infrastructure plus la main-d\'œuvre d\'exploitation, ce qui rend typiquement le total sur 12 mois plus élevé que le cloud managé à exactement 1M de vecteurs une fois la main-d\'œuvre comptée — voir le comparatif TCO complet ci-dessus pour le raisonnement.' },
           {
             q: 'Comment migrer de Chroma vers Qdrant ?',
-            a: 'Exportez les vecteurs et leurs métadonnées depuis Chroma avec son client Python (collection.get() avec include=["embeddings","metadatas","documents"]), puis chargez-les par lots dans une collection Qdrant avec la méthode upsert() du client Python de Qdrant, en faisant correspondre les champs de métadonnées de Chroma à la structure de payload de Qdrant. Qdrant documente aussi un [outil de migration depuis Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (une image Docker) ; selon cette page, la métrique de distance vaut euclid par défaut, il faut donc l\'aligner sur votre collection Chroma, et Chroma Cloud renvoie au plus 300 enregistrements par requête. Les deux utilisent des formats d\'embedding standard, les vecteurs eux-mêmes n\'exigent donc aucune transformation.',
+            a: 'Exportez les vecteurs et leurs métadonnées depuis Chroma avec son client Python (collection.get() avec include=["embeddings","metadatas","documents"]), puis chargez-les par lots dans une collection Qdrant avec la méthode upsert() du client Python de Qdrant, en faisant correspondre les champs de métadonnées de Chroma à la structure de payload de Qdrant. Qdrant documente aussi un [outil de migration depuis Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (une image Docker) ; selon cette page, la métrique de distance vaut euclid par défaut, il faut donc l\'aligner sur votre collection Chroma, et, selon cette page, les exports depuis une source Chroma Cloud étaient limités à 300 enregistrements par requête. Les deux utilisent des formats d\'embedding standard, les vecteurs eux-mêmes n\'exigent donc aucune transformation.',
           },
           {
             q: 'Qdrant est-il la même chose que Weaviate ?',
             a: `Non. Les deux sont des bases vectorielles open source auto-hébergeables avec recherche hybride, mais Qdrant est écrit en Rust (Apache 2.0) et Weaviate en Go (noyau BSD-3-Clause, avec une Weaviate License distincte pour quelques fonctions à clé). Qdrant a plus d'étoiles GitHub (${S.fr('qdrant')} contre ${S.fr('weaviate')}, lu le 22/12/2026) et un palier cloud gratuit (0,5 vCPU/1 Go RAM/4 Go disque, carte bancaire requise) ; Weaviate dispose d'un écosystème de modules plus large pour la vectorisation et le reranking intégrés, et son propre palier cloud gratuit est limité à 100 000 objets.`,
           },
-          { q: 'Pinecone, Weaviate, Qdrant ou Chroma ont-ils des programmes d\'affiliation ?', a: 'Pinecone gère un véritable programme d\'affiliation public pour créateurs de contenu, indiqué sur pinecone.io/partners, lu le 22/12/2026, distinct de ses programmes Solution Partner et Referral destinés aux entreprises. Weaviate et Qdrant maintiennent des écosystèmes de partenaires technologie/solution/revente destinés aux entreprises plutôt que des programmes d\'affiliation individuels. Aucun programme d\'affiliation n\'a été trouvé pour la base de données vectorielle de Chroma ([trychroma.com](https://trychroma.com)). PromptQuorum n\'est actuellement inscrit à aucun de ces programmes — chaque lien de cette page est un simple lien produit.' },
+          { q: 'Pinecone, Weaviate, Qdrant ou Chroma ont-ils des programmes d\'affiliation ?', a: 'Pinecone gère un véritable programme d\'affiliation public pour créateurs de contenu, indiqué sur [pinecone.io/partners](https://www.pinecone.io/partners/), lu le 22/12/2026, distinct de ses programmes Solution Partner et Referral destinés aux entreprises. PromptQuorum n\'a trouvé aucun programme d\'affiliation sur les pages de Weaviate, de Qdrant et de Chroma lues le 22/12/2026 ([weaviate.io](https://weaviate.io/partners), [qdrant.tech](https://qdrant.tech/partners/), [trychroma.com](https://www.trychroma.com/)). PromptQuorum n\'est actuellement inscrit à aucun de ces programmes — chaque lien de cette page est un simple lien produit.' },
           {
             q: 'Chroma peut-il être utilisé en production ?',
-            a: 'Oui, en dehors de son mode embarqué mono-processus. Le mode client-serveur de Chroma prend en charge les déploiements de production multi-services lorsque vous l\'exploitez vous-même. Selon Chroma, son service managé Chroma Cloud est en cours d\'arrêt (écritures désactivées le 7 décembre 2026, lectures jusqu\'au 22 décembre 2026) : ce n\'est donc pas une option pour de nouveaux projets. Le mode embarqué — Chroma tourne dans un seul processus Python sans serveur séparé — est à réserver aux projets solo et aux prototypes, pas aux charges de production partagées.',
+            a: 'Oui, en dehors de son mode embarqué mono-processus. Le mode client-serveur de Chroma prend en charge les déploiements de production multi-services lorsque vous l\'exploitez vous-même. Selon Chroma, son service managé Chroma Cloud est en cours d\'arrêt (écritures désactivées le 7 décembre 2026, lectures désactivées à partir du 22 décembre 2026) : ce n\'est donc pas une option pour de nouveaux projets. Le mode embarqué — Chroma tourne dans un seul processus Python sans serveur séparé — est à réserver aux projets solo et aux prototypes, pas aux charges de production partagées.',
           },
           { q: 'Quelle est la vraie différence entre tarification auto-hébergée et serverless/managée ?', a: 'La tarification auto-hébergée correspond au coût d\'infrastructure (une VM ou un serveur) plus votre propre temps d\'exploitation pour les correctifs, la surveillance et les sauvegardes — aucun frais par requête. La tarification managée/serverless (Pinecone, Weaviate Cloud, Qdrant Cloud) facture un abonnement mensuel plus des tarifs à l\'usage pour le stockage, les lectures et les écritures, l\'éditeur gérant toute l\'exploitation. L\'auto-hébergement l\'emporte généralement en coût brut seulement quand le volume est assez important pour que la main-d\'œuvre d\'exploitation ne représente qu\'une petite fraction de la facture, ou quand une équipe ops existante exploite déjà le serveur à coût marginal quasi nul.' },
           {
@@ -1197,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ai-je besoin d\'une base de données vectorielle si je n\'ai que quelques milliers de documents ?', a: 'Probablement pas. Sous environ 10 000 vecteurs, l\'extension pgvector pour PostgreSQL gère bien la recherche par similarité si vous utilisez déjà Postgres, sans ajouter de nouveau service à votre stack. Les bases de données vectorielles dédiées comme Pinecone, Weaviate, Qdrant et Chroma justifient leur charge opérationnelle une fois que le nombre de vecteurs, le volume de requêtes ou la complexité de filtrage dépassent ce que l\'indexation de pgvector peut gérer efficacement.' },
           {
             q: 'Chroma Cloud est-il toujours disponible ?',
-            a: 'Plus pour longtemps, selon Chroma. Son [avis d\'arrêt](https://www.trychroma.com/cloud-wind-down) indique que les écritures sur Chroma Cloud ont été désactivées le 7 décembre 2026 et que les lectures prennent fin le 22 décembre 2026, et que le changement ne concerne que le service Chroma Cloud existant. Chroma open source reste disponible sous Apache 2.0 et peut être auto-hébergé. Chroma indique aussi avoir signé un accord pour rejoindre Replit ([annonce](https://www.trychroma.com/blog/chroma-joins-replit)). Les deux pages ont été lues le 22/12/2026.',
+            a: 'Non, selon Chroma : les écritures ont été désactivées le 7 décembre 2026 et les lectures sont désactivées à partir du 22 décembre 2026. Son [avis d\'arrêt](https://www.trychroma.com/cloud-wind-down) indique aussi que le changement ne concerne que le service Chroma Cloud existant. Chroma open source reste disponible sous Apache 2.0 et peut être auto-hébergé. Chroma indique aussi avoir signé un accord pour rejoindre Replit ([annonce](https://www.trychroma.com/blog/chroma-joins-replit)). Les deux pages ont été lues le 22/12/2026.',
           },
           {
             q: 'Le cluster gratuit de Qdrant exige-t-il une carte bancaire ?',
@@ -1250,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Pinecone vs Weaviate vs Qdrant vs Chroma : bases vectorielles (2026)',
+      headline: 'Pinecone vs Weaviate vs Qdrant vs Chroma : comparatif vectoriel (2026)',
       description: 'Pinecone (20 $/mois Builder), Weaviate Cloud (45 $/mois Flex), Qdrant (auto-hébergement gratuit), Chroma (open source) comparés pour le RAG en 2026.',
       datePublished: '2026-08-27',
       dateModified: '2026-12-22',
@@ -1281,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 1, name: 'Pinecone', description: 'Base de données vectorielle managée, cloud uniquement. Palier Starter gratuit (2 Go) ; Builder 20 $/mois forfaitaire ; Standard 50 $/mois d\'usage minimum.' },
         { '@type': 'ListItem', position: 2, name: 'Weaviate', description: 'Open source (noyau BSD-3-Clause, Weaviate License pour quelques fonctions à clé), auto-hébergé ou Weaviate Cloud. Palier cloud gratuit (100 000 objets) ; Flex à partir de 45 $/mois minimum.' },
         { '@type': 'ListItem', position: 3, name: 'Qdrant', description: 'Open source (Apache 2.0), basé sur Rust. Auto-hébergement gratuit ou palier Qdrant Cloud gratuit (carte bancaire requise, limites d\'inactivité, 0,5 vCPU/1 Go RAM/4 Go disque).' },
-        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'Base vectorielle open source (Apache 2.0), embarquée ou client-serveur. Auto-hébergement gratuit ; selon Chroma, Chroma Cloud est en cours d\'arrêt (lectures jusqu\'au 22 décembre 2026).' },
+        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'Base vectorielle open source (Apache 2.0), embarquée ou client-serveur. Auto-hébergement gratuit ; selon Chroma, Chroma Cloud est en cours d\'arrêt (lectures désactivées à partir du 22 décembre 2026).' },
       ],
       inLanguage: 'fr',
       url: 'https://www.promptquorum.com/fr/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma',
@@ -1294,9 +1294,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
     affiliateDisclosure: true,
-    title: 'Pinecone vs Weaviate vs Qdrant vs Chroma: bases vectoriales (2026)',
-    seoTitle: 'Pinecone vs Weaviate vs Qdrant vs Chroma en 2026',
-    intro: 'Las bases de datos vectoriales almacenan embeddings y ejecutan búsqueda por similitud para pipelines de RAG (retrieval-augmented generation). Pinecone, Weaviate, Qdrant y Chroma resuelven ese mismo problema con cuatro compromisos distintos en self-hosting, precios y esfuerzo operativo. Esta guía compara precios, licencias y modelos de despliegue de las cuatro, leídos el 22/12/2026 en la página de precios de cada proveedor y en el repositorio de GitHub de cada proyecto, y señala que Chroma ha anunciado el cierre progresivo de su servicio gestionado Chroma Cloud.',
+    title: 'Pinecone vs Weaviate vs Qdrant vs Chroma: comparativa vectorial (2026)',
+    seoTitle: 'Pinecone vs Weaviate vs Qdrant vs Chroma: comparativa 2026',
+    intro: 'Las bases de datos vectoriales almacenan embeddings y ejecutan búsqueda por similitud para pipelines de RAG (retrieval-augmented generation). Pinecone, Weaviate, Qdrant y Chroma resuelven ese mismo problema con cuatro compromisos distintos en self-hosting, precios y esfuerzo operativo. Esta guía compara precios, licencias y modelos de despliegue de las cuatro, tal como figuran en la página de precios de cada proveedor y en el repositorio de GitHub de cada proyecto, y señala que Chroma ha anunciado el cierre progresivo de su servicio gestionado Chroma Cloud.',
     metaDescription: 'Pinecone ($20/mes Builder), Weaviate Cloud ($45/mes Flex), Qdrant (self-hosting gratis) y Chroma (open source) comparados para búsqueda RAG en 2026.',
     publishDate: '2026-08-27',
     dateModified: '2026-12-22',
@@ -1312,17 +1312,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'base de datos vectorial self-hosted',
       'precios de pinecone',
     ],
-    leadAnswerBlock: '**La base vectorial adecuada para RAG depende de si haces self-hosting o usas cloud gestionado: Qdrant encaja con equipos de ops (self-hosting gratis), Pinecone con equipos sin infraestructura (Builder a $20/mes).**',
+    leadAnswerBlock: '**La elección para RAG depende de si haces self-hosting o usas cloud gestionado: Qdrant para equipos con ops (self-hosting gratis), Pinecone sin infraestructura (Builder a $20/mes).**',
     quickAnswerTop: {
       es: {
         question: '¿Qué base de datos vectorial debería usar: Pinecone, Weaviate, Qdrant o Chroma?',
-        answer: 'Usa Qdrant si puedes hacer self-hosting y quieres un nivel gratuito (0.5 vCPU/1GB RAM/4GB disco; según la documentación de Qdrant, crearlo exige una tarjeta de crédito y los clústeres inactivos se suspenden) más un motor escrito en Rust. Usa Pinecone si quieres cero gestión de infraestructura y te sirve un servicio solo en la nube, con facturación por uso desde $20/mes. Usa Weaviate si quieres una opción híbrida, tanto self-hosted (núcleo BSD-3-Clause) como cloud gestionado (desde $45/mes). Usa Chroma si eres desarrollador en solitario o estás prototipando — se ejecuta embebido en un proceso de Python, sin ningún servidor; según Chroma, su servicio gestionado Chroma Cloud se está cerrando.',
+        answer: 'Usa Qdrant si puedes hacer self-hosting y quieres un nivel gratuito (0,5 vCPU/1GB RAM/4GB disco; según la documentación de Qdrant, crearlo exige una tarjeta de crédito y los clústeres inactivos se suspenden) más un motor escrito en Rust. Usa Pinecone si quieres cero gestión de infraestructura y te sirve un servicio solo en la nube, con facturación por uso desde $20/mes. Usa Weaviate si quieres una opción híbrida, tanto self-hosted (núcleo BSD-3-Clause) como cloud gestionado (desde $45/mes). Usa Chroma si eres desarrollador en solitario o estás prototipando — se ejecuta embebido en un proceso de Python, sin ningún servidor; según Chroma, su servicio gestionado Chroma Cloud se está cerrando.',
         bullets: [
-          'Qdrant: Rust, Apache 2.0, self-hosting gratis o nivel cloud gratuito (0.5 vCPU/1GB RAM, exige tarjeta)',
-          'Pinecone: solo cloud, sin opción self-hosted, nivel Starter gratis (2GB de almacenamiento) y luego $20/mes Builder o $50/mes Standard',
+          'Qdrant: Rust, Apache 2.0, self-hosting gratis o nivel cloud gratuito (0,5 vCPU/1GB RAM, exige tarjeta)',
+          'Pinecone: solo cloud, sin edición self-hosted, nivel Starter gratis (2GB de almacenamiento) y luego $20/mes Builder o $50/mes Standard',
           'Weaviate: Go, núcleo BSD-3-Clause más una Weaviate License con clave para algunas funciones, self-hosting gratis o Weaviate Cloud desde $45/mes (Flex)',
-          'Chroma: núcleo Python/Rust, Apache 2.0, self-hosted/embebido gratis; según Chroma, Chroma Cloud se está cerrando (escrituras desactivadas el 7 de diciembre de 2026, lecturas el 22 de diciembre de 2026)',
-          'Con menos de 10,000 vectores y ya en Postgres: usa pgvector en lugar de una base de datos vectorial dedicada',
+          'Chroma: núcleo Python/Rust, Apache 2.0, self-hosted/embebido gratis; según Chroma, Chroma Cloud se está cerrando (escrituras desactivadas el 7 de diciembre de 2026, lecturas desactivadas desde el 22 de diciembre de 2026)',
+          'Con menos de unos 10.000 vectores y ya en Postgres: usa pgvector en lugar de una base de datos vectorial dedicada',
         ],
         updatedDate: '2026-12-22',
       },
@@ -1360,13 +1360,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Una base de datos vectorial almacena las "huellas" numéricas (embeddings) de tus documentos para que una app de IA encuentre rápidamente las más relevantes — la mitad de retrieval del RAG (retrieval-augmented generation).' },
         ],
         items: [
-          'Qdrant, Weaviate y Chroma son open source y gratis para self-hosting. Pinecone es solo cloud — no existe un Pinecone self-hosted a ningún precio.',
-          'Qdrant Cloud ofrece un nivel gratuito (0.5 vCPU / 1GB RAM / 4GB disco; página de precios leída el 22/12/2026). Según la documentación de Qdrant, crear un clúster gratuito exige añadir una tarjeta de crédito (indica que no se te cobrará); los clústeres gratuitos inactivos se suspenden tras 1 semana y se eliminan tras 4 semanas.',
+          'Qdrant, Weaviate y Chroma son open source y gratis para self-hosting. Pinecone no tiene edición self-hosted; según su página de precios, Enterprise Bring Your Own Cloud es lo más cercano.',
+          'Qdrant Cloud ofrece un nivel gratuito (0,5 vCPU / 1GB RAM / 4GB disco). Según la documentación de Qdrant, crear un clúster gratuito exige añadir una tarjeta de crédito (indica que no se te cobrará); los clústeres gratuitos inactivos se suspenden tras 1 semana y se eliminan tras 4 semanas.',
           'Pinecone Starter es gratis (2GB de almacenamiento, 2M escrituras/mes, 1M lecturas/mes); los niveles pagos empiezan en $20/mes fijo (Builder) o $50/mes de uso mínimo (Standard).',
-          'Weaviate Cloud tiene un nivel «Always free» (sin tarjeta: 1 colección, hasta 3 tenants, 100,000 objetos, 1GB de memoria, 10GB de disco, disponibilidad de mejor esfuerzo). El nivel Flex de pago empieza en $45/mes; Premium se vende a través de ventas con contrato de prepago (weaviate.io/pricing, leído el 22/12/2026).',
-          'Chroma ha anunciado el cierre progresivo de su servicio gestionado Chroma Cloud: según Chroma, las escrituras se desactivaron el 7 de diciembre de 2026 y las lecturas terminan el 22 de diciembre de 2026. Chroma open source sigue bajo Apache 2.0, y Chroma afirma haber firmado un acuerdo para unirse a Replit.',
-          `Estrellas en GitHub, leídas el 22/12/2026 mediante la API pública de cada proyecto: Qdrant ${S.es('qdrant')}, Chroma ${S.es('chroma')}, Weaviate ${S.es('weaviate')}.`,
-          'Pinecone tiene un programa de afiliados público real para creadores de contenido (indicado en pinecone.io/partners, leído el 22/12/2026) — Weaviate y Qdrant solo tienen programas de socios/revendedores orientados a empresas, no un programa de afiliados individual. PromptQuorum no está actualmente inscrito en ninguno de estos programas.',
+          'Weaviate Cloud tiene un nivel «Always free» (sin tarjeta: 1 colección, hasta 3 tenants, 100.000 objetos, 1GB de memoria, 10GB de disco, disponibilidad de mejor esfuerzo). El nivel Flex de pago empieza en $45/mes; Premium se vende a través de ventas con contrato de prepago ([weaviate.io/pricing](https://weaviate.io/pricing)).',
+          'Chroma ha anunciado el cierre progresivo de su servicio gestionado Chroma Cloud: según Chroma, las escrituras se desactivaron el 7 de diciembre de 2026 y las lecturas están desactivadas desde el 22 de diciembre de 2026. Chroma open source sigue bajo Apache 2.0, y Chroma afirma haber firmado un acuerdo para unirse a Replit.',
+          `Estrellas en GitHub, mediante la API pública de cada proyecto: Qdrant ${S.es('qdrant')}, Chroma ${S.es('chroma')}, Weaviate ${S.es('weaviate')}.`,
+          'Pinecone tiene un programa de afiliados público real para creadores de contenido (indicado en [pinecone.io/partners](https://www.pinecone.io/partners/)). PromptQuorum no encontró ningún programa de afiliados individual en las páginas de socios de Weaviate y Qdrant leídas el 22/12/2026. PromptQuorum no está actualmente inscrito en ningún programa de afiliados.',
         ],
       },
       howToChoose: {
@@ -1376,7 +1376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Haz self-hosting si tienes capacidad de DevOps y quieres evitar la facturación por solicitud; usa cloud gestionado si quieres lanzar sin operar una base de datos.** Esta es la primera decisión a tomar, antes de comparar productos individuales — elimina de inmediato la mitad del campo.',
           'El self-hosting (Qdrant, Weaviate o Chroma) significa que ejecutas la base de datos en tu propia infraestructura. Pagas por cómputo y tu propio tiempo, sin tarifas por consulta, y controlas completamente la residencia de datos. El costo es real: alguien tiene que aplicar parches, monitorear, respaldar y escalar ese servidor.',
           'El cloud gestionado (Pinecone, o Weaviate Cloud / Qdrant Cloud en lugar de self-hosting) significa que el proveedor opera la infraestructura. Pagas una tarifa mensual más uso, y el uptime, escalado y parches son problema del proveedor. El costo es una factura recurrente que crece con el uso, y dependes de la confiabilidad del proveedor.',
-          '**El self-hosting tiene un techo real pero lejano.** La documentación de planificación de capacidad de Qdrant vincula el número de shards al número de nodos (al menos dos shards por nodo) y trata unos 100 millones de vectores como un techo típico para un solo nodo. Solo los vectores en bruto de 1,536 dimensiones ocupan unos 6GB por millón (1M × 1,536 × 4 bytes) antes de la sobrecarga del índice, así que un solo nodo con 32GB+ de RAM contiene aproximadamente de 3 a 5 millones de ellos completamente en memoria (cálculo propio de PromptQuorum) antes de que compense distribuir en varios nodos con su complejidad operativa añadida. El modo embebido de Chroma (un único proceso de Python, no un servidor) es el primero del que conviene salir en cuanto se pasa de un prototipo en solitario.',
+          '**El self-hosting tiene un techo real pero lejano.** La documentación de planificación de capacidad de Qdrant vincula el número de shards al número de nodos (al menos dos shards por nodo) y trata unos 100 millones de vectores como un techo típico para un solo nodo. Solo los vectores en bruto de 1.536 dimensiones ocupan unos 6GB por millón (1M × 1.536 × 4 bytes) antes de la sobrecarga del índice, así que un solo nodo con 32GB+ de RAM contiene aproximadamente de 3 a 5 millones de ellos completamente en memoria (cálculo propio de PromptQuorum) antes de que compense distribuir en varios nodos con su complejidad operativa añadida. El modo embebido de Chroma (un único proceso de Python, no un servidor) es el primero del que conviene salir en cuanto se pasa de un prototipo en solitario.',
         ],
         decisionBlock: {
           title: '¿Self-hosting o cloud gestionado?',
@@ -1388,7 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           cloudIf: [
             'No tienes capacidad de DevOps dedicada en el equipo y no puedes absorber la carga operativa continua que exige el self-hosting',
-            'Necesitas un SLA de disponibilidad garantizado en lugar de mejor esfuerzo — según sus páginas de precios, Pinecone Enterprise indica 99.95%, Weaviate Premium hasta 99.95%, Qdrant Premium hasta 99.95% (multi-AZ)',
+            'Necesitas un SLA de disponibilidad garantizado en lugar de mejor esfuerzo — según sus páginas de precios, Pinecone Enterprise indica 99,95%, Weaviate Premium hasta 99,95%, Qdrant Premium hasta 99,95% (multi-AZ)',
             'Necesitas funciones de nivel empresarial listas de fábrica: SSO, RBAC, registros de auditoría, elegibilidad HIPAA (según las páginas de precios de los proveedores), soporte dedicado',
             'Estás escalando más allá de lo que tu equipo puede operar cómodamente y la disponibilidad multirregión importa más que el costo puro',
           ],
@@ -1409,7 +1409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'self-hosted-comparison',
         title: 'Comparación self-hosted: Qdrant vs Weaviate vs Chroma',
         content: [
-          '**Qdrant, Weaviate y Chroma son todos open source y gratis para self-hosting — Pinecone no tiene opción self-hosted a ningún precio, por lo que queda excluido de esta tabla.** Las tres opciones self-hosteables difieren notablemente en lenguaje, licencia y complejidad de despliegue.',
+          '**Qdrant, Weaviate y Chroma son todos open source y gratis para self-hosting — Pinecone no tiene edición self-hosted, por lo que queda excluido de esta tabla.** Las tres opciones self-hosteables difieren notablemente en lenguaje, licencia y complejidad de despliegue.',
         ],
         columns: ['Base de datos', 'Lenguaje', 'Licencia', 'Búsqueda híbrida', 'Dificultad de instalación'],
         rows: [
@@ -1425,13 +1425,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pinecone',
         title: 'Pinecone: cloud gestionado, sin self-hosting',
         content: [
-          '**[Pinecone](https://www.pinecone.io/pricing/) es solo cloud — no existe una versión self-hosted a ningún precio — pero su nivel Starter gratuito y su nivel Builder de $20/mes lo convierten en una forma de baja fricción de tener una base de datos vectorial gestionada funcionando.** Precios leídos en [pinecone.io/pricing](https://www.pinecone.io/pricing/) el 22/12/2026.',
-          'Starter (gratis): hasta 2GB de almacenamiento, 2M de escrituras/mes, 1M de lecturas/mes, una sola región cloud (AWS us-east-1), sin mínimo mensual. Builder: $20/mes fijos, hasta 10GB de almacenamiento, 5M de escrituras/mes, 2M de lecturas/mes, en AWS, Azure o GCP. Standard: facturación por uso con mínimo de $50/mes, almacenamiento a $0.33/GB/mes, $4–$4.50 por millón de unidades de escritura, $16–$18 por millón de unidades de lectura, salida de datos a $0.10/GB por encima de los 100GB/mes incluidos, más una prueba de 3 semanas con $300 en créditos. Enterprise: mínimo de $500/mes, tarifas unitarias más altas ($6–$6.75 por millón de unidades de escritura, $24–$27 por millón de unidades de lectura), SLA de disponibilidad de 99.95% (con compromiso anual), HIPAA incluido y soporte de nivel superior. En Standard, HIPAA es un complemento de $190/mes; los precios unitarios de Standard y Enterprise varían según la nube y la región. La página de precios no indica SLA de disponibilidad para Starter, Builder ni Standard.',
+          '**[Pinecone](https://www.pinecone.io/pricing/) es solo cloud — no existe una edición self-hosted — pero su nivel Starter gratuito y su nivel Builder de $20/mes lo convierten en una forma de baja fricción de tener una base de datos vectorial gestionada funcionando.** Precios leídos en [pinecone.io/pricing](https://www.pinecone.io/pricing/) el 22/12/2026.',
+          'Starter (gratis): hasta 2GB de almacenamiento, 2M de escrituras/mes, 1M de lecturas/mes, una sola región cloud (AWS us-east-1), sin mínimo mensual. Builder: $20/mes fijos, hasta 10GB de almacenamiento, 5M de escrituras/mes, 2M de lecturas/mes, en AWS, Azure o GCP. Standard: facturación por uso con mínimo de $50/mes, almacenamiento a $0,33/GB/mes, $4–$4,50 por millón de unidades de escritura, $16–$18 por millón de unidades de lectura, salida de datos a $0,10/GB por encima de los 100GB/mes incluidos, más una prueba de 3 semanas con $300 en créditos. Enterprise: mínimo de $500/mes, tarifas unitarias más altas ($6–$6,75 por millón de unidades de escritura, $24–$27 por millón de unidades de lectura), SLA de disponibilidad de 99,95% (con compromiso anual), HIPAA incluido y soporte de nivel superior. En Standard, HIPAA es un complemento de $190/mes; los precios unitarios de Standard y Enterprise varían según la nube y la región. La página de precios no indica SLA de disponibilidad para Starter, Builder ni Standard.',
           'Pinecone también ofrece Bring Your Own Cloud (BYOC) — el software de Pinecone corre dentro de tu propia cuenta cloud y VPC — lo más cercano que Pinecone tiene a self-hosting, pero es un producto empresarial con precio personalizado, no un binario self-hosted gratuito o económico como Qdrant, Weaviate o Chroma.',
-          'Pinecone tiene un programa de afiliados público real para creadores de contenido y educadores (indicado en pinecone.io/partners, leído el 22/12/2026, separado de su Programa de Socios de Solución y su Programa de Referidos). Esta página usa enlaces de producto simples hacia Pinecone sin relación de afiliado actual — PromptQuorum no está actualmente inscrito en ese programa.',
+          'Pinecone tiene un programa de afiliados público real para creadores de contenido y educadores (indicado en [pinecone.io/partners](https://www.pinecone.io/partners/), leído el 22/12/2026, separado de su Programa de Socios de Solución y su Programa de Referidos). Esta página usa enlaces de producto simples hacia Pinecone sin relación de afiliado actual — PromptQuorum no está actualmente inscrito en ese programa.',
         ],
         items: [
-          'Solo cloud — sin opción self-hosted a ningún precio',
+          'Solo cloud — sin edición self-hosted',
           'Starter (gratis): 2GB de almacenamiento, 2M escrituras/mes, 1M lecturas/mes, sin mínimo',
           'Builder: $20/mes fijo, 10GB de almacenamiento, 5M escrituras/mes, 2M lecturas/mes',
           'Standard: $50/mes mínimo, almacenamiento ilimitado, uso por encima del volumen incluido',
@@ -1447,15 +1447,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weaviate: self-hosted o cloud gestionado',
         content: [
           '**[Weaviate](https://weaviate.io/pricing) es open source (núcleo BSD-3-Clause, más una Weaviate License aparte para algunas funciones con clave) y gratis para self-hosting, y Weaviate Cloud también ofrece un nivel siempre gratuito (sin tarjeta de crédito) antes del plan Flex de pago; página de precios leída el 22/12/2026.**',
-          'Weaviate Cloud Free: $0, 1 colección, hasta 3 tenants, 100,000 objetos, 1GB de memoria, 10GB de disco, disponibilidad de mejor esfuerzo, sin copias de seguridad. Flex: desde $45/mes, pago por uso, infraestructura compartida, SLA de 99.5%, 7 días de retención de copias de seguridad. Premium: vía ventas («Contact sales») con contrato de prepago, SLA de 99.9% (compartido) o hasta 99.95% (dedicado), HIPAA solo en Dedicated Cloud (AWS). Weaviate self-hosted no cuesta nada más allá de tu propia infraestructura. Según el [archivo LICENSE en GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE), la mayor parte del código es BSD-3-Clause, pero las funciones del directorio wl/ del repositorio (por ejemplo, la autorrecuperación de shards y las copias de seguridad deduplicadas, según Weaviate) solo funcionan con una clave de Weaviate License.',
+          'Weaviate Cloud Free: $0, 1 colección, hasta 3 tenants, 100.000 objetos, 1GB de memoria, 10GB de disco, disponibilidad de mejor esfuerzo, sin copias de seguridad. Flex: desde $45/mes, pago por uso, infraestructura compartida, SLA de 99,5%, 7 días de retención de copias de seguridad. Premium: vía ventas («Contact sales») con contrato de prepago, SLA de 99,9% (compartido) o hasta 99,95% (dedicado), HIPAA solo en Dedicated Cloud (AWS). Weaviate self-hosted no cuesta nada más allá de tu propia infraestructura. Según el [archivo LICENSE en GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE), la mayor parte del código es BSD-3-Clause, pero las funciones del directorio wl/ del repositorio (por ejemplo, la autorrecuperación de shards y las copias de seguridad deduplicadas, según Weaviate) solo funcionan con una clave de Weaviate License.',
           `El repositorio de GitHub de Weaviate muestra ${S.es('weaviate')} estrellas (API pública de GitHub, leída el 22/12/2026), el recuento más bajo de las tres opciones open source aquí, aunque sigue siendo un proyecto mantenido activamente con lanzamientos regulares.`,
-          'Weaviate tiene un ecosistema de socios orientado a empresas (Technology Alliance Partners, integradores de sistemas, revendedores de valor añadido) en lugar de un programa de afiliados para creadores de contenido individuales — no se encontró ninguna estructura de comisión por recomendación en weaviate.io al leer esta página el 22/12/2026.',
+          'La [página de socios](https://weaviate.io/partners) de Weaviate lista Platform Partners (incluidos AWS, Google Cloud y Azure), Technology Partners e integradores de sistemas, además de una opción "Register a Deal"; PromptQuorum no encontró ningún programa de afiliados ni de comisión por recomendación en esa página el 22/12/2026.',
         ],
         items: [
           'Self-hosted: gratis, núcleo BSD-3-Clause (algunas funciones requieren una clave de Weaviate License), sin límite de uso',
-          'Cloud Free: $0, sin tarjeta de crédito, 1 colección, 100,000 objetos, 1GB de memoria, 10GB de disco, disponibilidad de mejor esfuerzo',
-          'Cloud Flex: $45/mes mínimo, infraestructura compartida, SLA 99.5%',
-          'Cloud Premium: vía ventas, contrato de prepago, SLA de 99.9% (compartido) o hasta 99.95% (dedicado), HIPAA en Dedicated Cloud (AWS)',
+          'Cloud Free: $0, sin tarjeta de crédito, 1 colección, 100.000 objetos, 1GB de memoria, 10GB de disco, disponibilidad de mejor esfuerzo',
+          'Cloud Flex: $45/mes mínimo, infraestructura compartida, SLA 99,5%',
+          'Cloud Premium: vía ventas, contrato de prepago, SLA de 99,9% (compartido) o hasta 99,95% (dedicado), HIPAA en Dedicated Cloud (AWS)',
           `${S.es('weaviate')} estrellas en GitHub (leído el 22/12/2026)`,
         ],
       },
@@ -1463,21 +1463,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qdrant',
         title: 'Qdrant: self-hosting basado en Rust, nivel cloud gratis',
         content: [
-          '**[Qdrant](https://qdrant.tech/pricing/) es open source (Apache 2.0), está escrito en Rust y tiene un nivel gratuito de Qdrant Cloud (0.5 vCPU / 1GB RAM / 4GB disco; página de precios leída el 22/12/2026) sin límite de tiempo fijo, pero según la documentación de Qdrant exige una tarjeta de crédito para crearlo; los clústeres gratuitos inactivos se suspenden y luego se eliminan (ver abajo).** El self-hosting es gratis a cualquier escala — solo pagas tu propia infraestructura.',
-          'Nivel gratuito: 0.5 vCPU, 1GB RAM, 4GB disco, clúster de un solo nodo, inferencia en la nube gratuita con modelos seleccionados alojados por Qdrant; la documentación de Qdrant lo describe como capaz de contener alrededor de 1M de vectores de 768 dimensiones. Standard: precios por uso más allá del nivel gratuito, recursos dedicados, escalado flexible, SLA de disponibilidad de 99.5% — a diferencia de Pinecone o Weaviate, Qdrant no publica un mínimo mensual fijo para Standard. Premium: gasto mínimo requerido (importe no publicado), SSO, enlaces VPC privados, SLA de disponibilidad de 99.9% (una AZ) o 99.95% (multi-AZ), soporte 24/7 con tiempo de respuesta de 1 hora. Hybrid Cloud y Private Cloud: precios personalizados para necesidades de residencia de datos y regulatorias.',
+          '**[Qdrant](https://qdrant.tech/pricing/) es open source (Apache 2.0), está escrito en Rust y tiene un nivel gratuito de Qdrant Cloud (0,5 vCPU / 1GB RAM / 4GB disco; página de precios leída el 22/12/2026) sin límite de tiempo fijo, pero según la documentación de Qdrant exige una tarjeta de crédito para crearlo; los clústeres gratuitos inactivos se suspenden y luego se eliminan (ver abajo).** El self-hosting es gratis a cualquier escala — solo pagas tu propia infraestructura.',
+          'Nivel gratuito: 0,5 vCPU, 1GB RAM, 4GB disco, clúster de un solo nodo, inferencia en la nube gratuita con modelos seleccionados alojados por Qdrant; la documentación de Qdrant lo describe como capaz de contener alrededor de 1M de vectores de 768 dimensiones. Standard: precios por uso más allá del nivel gratuito, recursos dedicados, escalado flexible, SLA de disponibilidad de 99,5% — a diferencia de Pinecone o Weaviate, Qdrant no publica un mínimo mensual fijo para Standard. Premium: gasto mínimo requerido (importe no publicado), SSO, enlaces VPC privados, SLA de disponibilidad de 99,9% (una AZ) o 99,95% (multi-AZ), soporte 24/7 con tiempo de respuesta de 1 hora. Hybrid Cloud y Private Cloud: precios personalizados para necesidades de residencia de datos y regulatorias.',
           `El repositorio de GitHub de Qdrant muestra ${S.es('qdrant')} estrellas (datos del directorio de PromptQuorum, actualizados mediante la API pública de GitHub el 22/12/2026), el recuento más alto de las tres opciones open source. Qdrant anunció el 12/03/2026 una ronda Serie B de $50M ([anuncio de Qdrant](https://qdrant.tech/blog/series-b-announcement/)).`,
-          'La página de socios de Qdrant lista socios de infraestructura cloud (AWS, Google Cloud, Microsoft Azure, Oracle Cloud, DigitalOcean y otros para despliegue gestionado) y un programa de descuentos para startups, no un programa de afiliados individual para creadores de contenido.',
+          'La [página de socios](https://qdrant.tech/partners/) de Qdrant lista presencias en los marketplaces de AWS, Google Cloud y Microsoft Azure y un enlace a un Startup Program; PromptQuorum no encontró ningún programa de afiliados en esa página el 22/12/2026.',
         ],
         items: [
           'Self-hosted: gratis, Apache 2.0, ilimitado',
-          'Nivel cloud gratuito: 0.5 vCPU / 1GB RAM / 4GB disco, exige tarjeta de crédito (no se cobra)',
-          'Standard: por uso, sin mínimo mensual fijo publicado, recursos dedicados, SLA 99.5%',
-          'Premium: gasto mínimo (importe no publicado), SSO, enlaces VPC privados, SLA de 99.9% (una AZ) o 99.95% (multi-AZ)',
+          'Nivel cloud gratuito: 0,5 vCPU / 1GB RAM / 4GB disco, exige tarjeta de crédito (no se cobra)',
+          'Standard: por uso, sin mínimo mensual fijo publicado, recursos dedicados, SLA 99,5%',
+          'Premium: gasto mínimo (importe no publicado), SSO, enlaces VPC privados, SLA de 99,9% (una AZ) o 99,95% (multi-AZ)',
           `${S.es('qdrant')} estrellas en GitHub (leído el 22/12/2026) — la mayor de las tres opciones open source`,
           'Hybrid Cloud / Private Cloud: precio personalizado para entornos regulados',
         ],
         callouts: [
-          { type: 'insight', text: 'El nivel gratuito de Qdrant Cloud no tiene límite de tiempo fijo; según la [documentación de clústeres de Qdrant](https://qdrant.tech/documentation/cloud/create-cluster/), crear un clúster gratuito exige añadir una tarjeta de crédito (la documentación dice que no se te cobrará), la asignación de 0.5 vCPU/1GB RAM es pequeña y los clústeres gratuitos inactivos se suspenden tras 1 semana y se eliminan tras 4 semanas si no se reactivan (leído el 22/12/2026; consulta [qdrant.tech/pricing](https://qdrant.tech/pricing/)).' },
+          { type: 'insight', text: 'El nivel gratuito de Qdrant Cloud no tiene límite de tiempo fijo; según la [documentación de clústeres de Qdrant](https://qdrant.tech/documentation/cloud/create-cluster/), crear un clúster gratuito exige añadir una tarjeta de crédito (la documentación dice que no se te cobrará), la asignación de 0,5 vCPU/1GB RAM es pequeña y los clústeres gratuitos inactivos se suspenden tras 1 semana y se eliminan tras 4 semanas si no se reactivan (leído el 22/12/2026; consulta [qdrant.tech/pricing](https://qdrant.tech/pricing/)).' },
         ],
       },
       chroma: {
@@ -1485,13 +1485,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chroma: embebido, ideal para desarrolladores solo',
         content: [
           '**[Chroma](https://www.trychroma.com/) es open source (Apache 2.0, Python con núcleo Rust) y se ejecuta embebido directamente dentro de un proceso de Python, sin servidor de base de datos aparte, un camino sencillo para un proyecto en solitario o un prototipo.** Chroma ha anunciado el cierre progresivo de su servicio gestionado, Chroma Cloud.',
-          'Según el [aviso de cierre de Chroma](https://www.trychroma.com/cloud-wind-down), las escrituras en Chroma Cloud se desactivaron el 7 de diciembre de 2026 y las lecturas terminan el 22 de diciembre de 2026; el aviso indica que la transición solo afecta al servicio Chroma Cloud existente y que Chroma open source sigue disponible bajo Apache 2.0 (aviso leído el 22/12/2026). La antigua página de precios de Chroma ahora redirige a este aviso, por lo que aquí no se indican niveles ni precios de Chroma Cloud.',
+          'Según el [aviso de cierre de Chroma](https://www.trychroma.com/cloud-wind-down), las escrituras en Chroma Cloud se desactivaron el 7 de diciembre de 2026 y las lecturas están desactivadas desde el 22 de diciembre de 2026; el aviso indica que la transición solo afecta al servicio Chroma Cloud existente y que Chroma open source sigue disponible bajo Apache 2.0 (aviso leído el 22/12/2026). La antigua página de precios de Chroma ahora redirige a este aviso, por lo que aquí no se indican niveles ni precios de Chroma Cloud.',
           'En su [anuncio del 23 de octubre de 2026](https://www.trychroma.com/blog/chroma-joins-replit), Chroma dijo haber firmado un acuerdo definitivo para unirse a Replit y que Chroma open source continuará. El uso self-hosted o embebido sigue siendo gratis, sin servidor para uso local o de un solo proceso; también hay un modo cliente-servidor para despliegues compartidos.',
           `El repositorio de GitHub de Chroma muestra ${S.es('chroma')} estrellas (datos del directorio de PromptQuorum, actualizados mediante la API pública de GitHub el 22/12/2026). Según la documentación de Chroma, la búsqueda cubre consultas densas, sparse e híbridas, además del filtrado por metadatos.`,
         ],
         items: [
           'Self-hosted/embebido: gratis, Apache 2.0, sin servidor requerido para uso solo',
-          'Chroma Cloud: cierre progresivo — escrituras desactivadas el 7 de diciembre de 2026, lecturas hasta el 22 de diciembre de 2026 (según Chroma)',
+          'Chroma Cloud: cierre progresivo — escrituras desactivadas el 7 de diciembre de 2026, lecturas desactivadas desde el 22 de diciembre de 2026 (según Chroma)',
           'Chroma afirma que se une a Replit (anuncio del 23 de octubre de 2026)',
           'El open source sigue bajo Apache 2.0; la antigua página de precios de Cloud redirige al aviso de cierre',
           'Búsqueda según la doc de Chroma: dense, sparse e híbrida, más filtrado por metadatos',
@@ -1502,13 +1502,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'managed-cloud-comparison',
         title: 'Comparación de cloud gestionado',
         content: [
-          '**Entre las ofertas de cloud gestionado, Qdrant Cloud, Pinecone Starter y Weaviate Cloud tienen un nivel gratuito, con límites distintos: Qdrant 0.5 vCPU/1GB RAM/4GB de disco, Pinecone Starter 2GB de almacenamiento, Weaviate Free 100,000 objetos y 1GB de memoria.**',
+          '**Entre las ofertas de cloud gestionado, Qdrant Cloud, Pinecone Starter y Weaviate Cloud tienen un nivel gratuito, con límites distintos: Qdrant 0,5 vCPU/1GB RAM/4GB de disco, Pinecone Starter 2GB de almacenamiento, Weaviate Free 100.000 objetos y 1GB de memoria.**',
         ],
         columns: ['Servicio', 'Nivel gratuito', 'Nivel pago de entrada', 'Alternativa self-hosted'],
         rows: [
           { Servicio: 'Pinecone', 'Nivel gratuito': 'Starter: 2GB, sin mínimo', 'Nivel pago de entrada': '$20/mes Builder fijo', 'Alternativa self-hosted': 'Ninguna — solo cloud' },
-          { Servicio: 'Weaviate Cloud', 'Nivel gratuito': 'Free: $0, 100,000 objetos, 1GB de memoria', 'Nivel pago de entrada': '$45/mes mínimo Flex', 'Alternativa self-hosted': 'Sí — gratis, BSD-3-Clause' },
-          { Servicio: 'Qdrant Cloud', 'Nivel gratuito': '0.5 vCPU/1GB (límites por inactividad)', 'Nivel pago de entrada': 'Por uso, sin mínimo publicado', 'Alternativa self-hosted': 'Sí — gratis, Apache 2.0' },
+          { Servicio: 'Weaviate Cloud', 'Nivel gratuito': 'Free: $0, 100.000 objetos, 1GB de memoria', 'Nivel pago de entrada': '$45/mes mínimo Flex', 'Alternativa self-hosted': 'Sí — gratis, BSD-3-Clause' },
+          { Servicio: 'Qdrant Cloud', 'Nivel gratuito': '0,5 vCPU/1GB (límites por inactividad)', 'Nivel pago de entrada': 'Por uso, sin mínimo publicado', 'Alternativa self-hosted': 'Sí — gratis, Apache 2.0' },
         ],
       },
       tcoComparison: {
@@ -1519,11 +1519,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Estas son estimaciones de costo ilustrativas, no cifras publicadas por los proveedores — trata las suposiciones de horas de ops y costo de VM como referencias aproximadas de planificación, no cotizaciones.** Suposiciones: 1M de vectores de 768 dimensiones (~3GB en bruto), volumen de consultas moderado, tiempo de ops valorado en $75/hora, una VM cloud pequeña para self-hosting a aproximadamente $50–80/mes. Los precios en tu país pueden variar según impuestos locales.',
         ],
         subsections: [
-          { title: 'Qdrant self-hosted en una VM pequeña', content: 'Una VM dimensionada para 1M de vectores (4 vCPU, 8GB RAM) cuesta aproximadamente $50–80/mes según el proveedor. Presupuesta 2–4 horas/mes de tiempo de ops para actualizaciones, monitoreo y respaldos — a $75/hora eso es $150–300/mes en mano de obra. Total estimado a 12 meses: aproximadamente $2,400–$4,560, dominado por la mano de obra de ops, no la VM en sí. Esta estimación asume un ingeniero ya cómodo con Docker/Kubernetes; un equipo que aprende Qdrant desde cero debería presupuestar más en el primer mes.' },
-          { title: 'Weaviate self-hosted en una VM pequeña', content: 'Dimensionamiento de VM similar a Qdrant, pero el sistema de módulos de Weaviate (vectorizadores, reranking) añade un tiempo de configuración modesto en el primer mes — presupuesta 2–3 horas adicionales de configuración única. La carga de ops continua es comparable a Qdrant. Total estimado a 12 meses: aproximadamente $2,550–$4,700, cercano a la cifra de Qdrant con un costo de configuración inicial ligeramente mayor.' },
-          { title: 'Pinecone Standard (gestionado)', content: 'A 1M de vectores (~3GB, bajo la tarifa de almacenamiento de $0.33/GB/mes) más volumen moderado de lectura/escritura, una carga de producción pequeña típicamente cae cerca o ligeramente por encima del mínimo de $50/mes de Standard — cuenta con $50–150/mes según el volumen de consultas. No se requiere mano de obra de ops. Total estimado a 12 meses: aproximadamente $600–$1,800, más tiempo de configuración y mantenimiento casi nulo.' },
+          { title: 'Qdrant self-hosted en una VM pequeña', content: 'Una VM dimensionada para 1M de vectores (4 vCPU, 8GB RAM) cuesta aproximadamente $50–80/mes según el proveedor. Presupuesta 2–4 horas/mes de tiempo de ops para actualizaciones, monitoreo y respaldos — a $75/hora eso es $150–300/mes en mano de obra. Total estimado a 12 meses: aproximadamente $2.400–$4.560, dominado por la mano de obra de ops, no la VM en sí. Esta estimación asume un ingeniero ya cómodo con Docker/Kubernetes; un equipo que aprende Qdrant desde cero debería presupuestar más en el primer mes.' },
+          { title: 'Weaviate self-hosted en una VM pequeña', content: 'Dimensionamiento de VM similar a Qdrant, pero el sistema de módulos de Weaviate (vectorizadores, reranking) añade un tiempo de configuración modesto en el primer mes — presupuesta 2–3 horas adicionales de configuración única. La carga de ops continua es comparable a Qdrant. Total estimado a 12 meses: aproximadamente $2.550–$4.700, cercano a la cifra de Qdrant con un costo de configuración inicial ligeramente mayor.' },
+          { title: 'Pinecone Standard (gestionado)', content: 'A 1M de vectores (~3GB, bajo la tarifa de almacenamiento de $0,33/GB/mes) más volumen moderado de lectura/escritura, una carga de producción pequeña típicamente cae cerca o ligeramente por encima del mínimo de $50/mes de Standard — cuenta con $50–150/mes según el volumen de consultas. No se requiere mano de obra de ops. Total estimado a 12 meses: aproximadamente $600–$1.800, más tiempo de configuración y mantenimiento casi nulo.' },
           { title: 'Weaviate Cloud Flex (gestionado)', content: 'A 1M de vectores, el uso típicamente se mantiene cerca del mínimo Flex de $45/mes salvo que el volumen de consultas sea alto. Total estimado a 12 meses: aproximadamente $540–$700, más mano de obra de ops casi nula, similar en magnitud a la estimación gestionada de Pinecone.' },
-          { title: 'Lo que esta comparación realmente muestra', content: 'Con 1M de vectores en concreto, el cloud gestionado (Pinecone Standard o Weaviate Flex) suele ser más barato en dólares brutos que el self-hosting una vez que se cuenta con honestidad el trabajo de operación — el punto de cruce en el que el self-hosting gana en coste suele estar bastante por encima de 1M de vectores, o cuando un equipo de ops existente ya ejecuta la VM para otras cargas con un coste marginal casi nulo. Según la documentación de Qdrant, su nivel cloud gratuito (0.5 vCPU/1GB RAM) puede contener unos 1M de vectores de 768 dimensiones, pero sin recursos dedicados y con límites por inactividad — trátalo como un nivel gratuito para desarrollo y pruebas, no como el escenario de producción de esta comparación.' },
+          { title: 'Lo que esta comparación realmente muestra', content: 'Con 1M de vectores en concreto, el cloud gestionado (Pinecone Standard o Weaviate Flex) suele ser más barato en dólares brutos que el self-hosting una vez que se cuenta el trabajo de operación — el punto de cruce en el que el self-hosting gana en coste suele estar bastante por encima de 1M de vectores, o cuando un equipo de ops existente ya ejecuta la VM para otras cargas con un coste marginal casi nulo. Según la documentación de Qdrant, su nivel cloud gratuito (0,5 vCPU/1GB RAM) puede contener unos 1M de vectores de 768 dimensiones, pero sin recursos dedicados y con límites por inactividad — trátalo como un nivel gratuito para desarrollo y pruebas, no como el escenario de producción de esta comparación.' },
         ],
       },
       whichToUse: {
@@ -1544,18 +1544,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'skip-this-if',
         title: 'Evita esto si…',
         content: [
-          'Evita las cuatro bases de datos vectoriales dedicadas si tu proyecto tiene menos de aproximadamente 10,000 vectores y ya usas PostgreSQL — la extensión pgvector añade búsqueda por similitud vectorial directamente a una base de datos que ya operas, sin un nuevo servicio que aprender, desplegar ni pagar. El punto donde una base de datos vectorial dedicada empieza a valer la pena está aproximadamente donde la latencia de consulta o la complejidad de filtrado supera lo que la indexación de pgvector puede manejar, no antes.',
+          'Evita las cuatro bases de datos vectoriales dedicadas si tu proyecto tiene menos de aproximadamente 10.000 vectores y ya usas PostgreSQL — la extensión pgvector añade búsqueda por similitud vectorial directamente a una base de datos que ya operas, sin un nuevo servicio que aprender, desplegar ni pagar. El punto donde una base de datos vectorial dedicada empieza a valer la pena está aproximadamente donde la latencia de consulta o la complejidad de filtrado supera lo que la indexación de pgvector puede manejar, no antes.',
         ],
       },
       commonMistakes: {
         id: 'common-mistakes',
         title: 'Errores comunes',
         mistakes: [
-          { mistake: 'Elegir Pinecone para un proyecto que necesita garantías de residencia de datos que un proveedor solo-gestionado no puede dar', problem: 'Pinecone no tiene opción self-hosted — si tu requisito de cumplimiento es "los datos nunca salen de infraestructura que controlamos", los niveles cloud estándar de Pinecone no pueden satisfacerlo, y solo su producto BYOC con precio personalizado se acerca.', fix: 'Usa Qdrant o Weaviate self-hosted si la residencia de datos es un requisito estricto, o evalúa directamente la opción BYOC de Pinecone con su equipo de ventas antes de asumir que algún nivel de Pinecone funciona.' },
-          { mistake: 'Asumir que el nivel gratuito de Weaviate Cloud es tan grande como el de Qdrant o Pinecone', problem: 'El plan Free de Weaviate Cloud está limitado a 100,000 objetos, 1GB de memoria y 10GB de disco, con disponibilidad de mejor esfuerzo y sin retención de copias de seguridad, así que un prototipo que crezca a escala de producción lo superará.', fix: 'Compara tu número de objetos con el límite de 100,000 antes de depender del plan Free, y presupuesta el plan Flex de $45/mes (o haz self-hosting de la versión gratuita BSD-3-Clause) cuando necesites garantías de disponibilidad o copias de seguridad.' },
+          { mistake: 'Elegir Pinecone para un proyecto que necesita garantías de residencia de datos que un proveedor solo-gestionado no puede dar', problem: 'Pinecone no tiene edición self-hosted — si tu requisito de cumplimiento es "los datos nunca salen de infraestructura que controlamos", los niveles cloud estándar de Pinecone no pueden satisfacerlo, y solo su producto BYOC con precio personalizado se acerca.', fix: 'Usa Qdrant o Weaviate self-hosted si la residencia de datos es un requisito estricto, o evalúa directamente la opción BYOC de Pinecone con su equipo de ventas antes de asumir que algún nivel de Pinecone funciona.' },
+          { mistake: 'Asumir que el nivel gratuito de Weaviate Cloud es tan grande como el de Qdrant o Pinecone', problem: 'El plan Free de Weaviate Cloud está limitado a 100.000 objetos, 1GB de memoria y 10GB de disco, con disponibilidad de mejor esfuerzo y sin retención de copias de seguridad, así que un prototipo que crezca a escala de producción lo superará.', fix: 'Compara tu número de objetos con el límite de 100.000 antes de depender del plan Free, y presupuesta el plan Flex de $45/mes (o haz self-hosting de la versión gratuita BSD-3-Clause) cuando necesites garantías de disponibilidad o copias de seguridad.' },
           { mistake: 'Hacer self-hosting sin presupuestar tiempo de ops', problem: 'El software "gratis para self-hosting" igual necesita a alguien que lo parchee, monitoree y respalde — los equipos que tratan el costo de la VM como el único costo se sorprenden con el total real una vez contada la mano de obra.', fix: 'Compara la estimación self-hosted completa (costo de VM + horas de ops) contra el nivel de entrada de cloud gestionado antes de asumir que el self-hosting es automáticamente más barato — ver la comparación de TCO a 12 meses arriba.' },
           { mistake: 'Usar el modo embebido de Chroma para un despliegue de producción multiservicio', problem: 'El modo embebido se ejecuta dentro de un solo proceso Python — no encaja con una arquitectura donde múltiples servicios necesitan consultar el mismo almacén vectorial simultáneamente.', fix: 'Usa el modo cliente-servidor de Chroma para despliegues compartidos o de producción que ejecutes tú mismo, o elige otro servicio gestionado: según Chroma, Chroma Cloud se está cerrando, así que no empieces proyectos nuevos en él. Reserva el modo embebido para prototipos en solitario y apps de un solo proceso.' },
-          { mistake: 'Elegir una base de datos vectorial antes de confirmar que realmente se necesita una dedicada', problem: 'Añadir Pinecone, Weaviate, Qdrant o Chroma a un stack con menos de 10,000 vectores añade un nuevo servicio, un nuevo modo de fallo y una nueva factura para una carga que pgvector ya maneja.', fix: 'Empieza con pgvector si ya usas PostgreSQL y tu volumen de vectores es pequeño — migra a una base de datos dedicada solo cuando el volumen o la complejidad de consultas realmente lo supere.' },
+          { mistake: 'Elegir una base de datos vectorial antes de confirmar que realmente se necesita una dedicada', problem: 'Añadir Pinecone, Weaviate, Qdrant o Chroma a un stack con menos de 10.000 vectores añade un nuevo servicio, un nuevo modo de fallo y una nueva factura para una carga que pgvector ya maneja.', fix: 'Empieza con pgvector si ya usas PostgreSQL y tu volumen de vectores es pequeño — migra a una base de datos dedicada solo cuando el volumen o la complejidad de consultas realmente lo supere.' },
         ],
       },
       faqSection: {
@@ -1563,30 +1563,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: '¿Qué es una base de datos vectorial?', a: 'Una base de datos vectorial almacena embeddings — representaciones numéricas de texto, imágenes u otros datos generadas por un modelo de IA — y ejecuta búsqueda por similitud para encontrar las entradas más relevantes respecto a un embedding de consulta. Este paso de retrieval es el mecanismo central detrás del RAG (retrieval-augmented generation), donde a un modelo de lenguaje se le da contexto relevante recuperado junto con la pregunta del usuario.' },
-          { q: '¿Es Pinecone mejor que Weaviate?', a: 'Ninguno es mejor en toda situación. Pinecone es solo cloud sin opción self-hosted, lo que es más simple si quieres cero trabajo de infraestructura pero una limitación si necesitas control de residencia de datos. Weaviate ofrece tanto una versión self-hosted gratuita como una opción de cloud gestionado, dando más flexibilidad, pero Weaviate Cloud también tiene un nivel gratuito (100,000 objetos), con Flex de pago desde $45/mes.' },
+          { q: '¿Es Pinecone mejor que Weaviate?', a: 'Ninguno es mejor en toda situación. Pinecone es solo cloud sin edición self-hosted, lo que es más simple si quieres cero trabajo de infraestructura pero una limitación si necesitas control de residencia de datos. Weaviate ofrece tanto una versión self-hosted gratuita como una opción de cloud gestionado, dando más flexibilidad, pero Weaviate Cloud también tiene un nivel gratuito (100.000 objetos), con Flex de pago desde $45/mes.' },
           { q: '¿Cuánto cuesta almacenar y consultar 1 millón de vectores?', a: 'Estimaciones aproximadas (ilustrativas): Pinecone Standard se ubica cerca de $50–150/mes según el volumen de consultas (cerca del mínimo de $50/mes). Weaviate Cloud Flex se mantiene cerca de su mínimo de $45/mes a esta escala. Qdrant o Weaviate self-hosted en una VM pequeña cuestan aproximadamente $50–80/mes en infraestructura más mano de obra de ops, lo que típicamente hace el total a 12 meses más alto que el cloud gestionado a exactamente 1M de vectores una vez contada la mano de obra — ver la comparación completa de TCO arriba para el razonamiento.' },
           {
             q: '¿Cómo migro de Chroma a Qdrant?',
-            a: 'Exporta los vectores y sus metadatos desde Chroma con su cliente de Python (collection.get() con include=["embeddings","metadatas","documents"]) y luego cárgalos por lotes en una colección de Qdrant con el método upsert() del cliente de Python de Qdrant, asignando los campos de metadatos de Chroma a la estructura de payload de Qdrant. Qdrant también documenta una [herramienta de migración desde Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (una imagen de Docker); según esa página, la métrica de distancia es euclid por defecto, así que ajústala a tu colección de Chroma, y Chroma Cloud devuelve como máximo 300 registros por solicitud. Ambos usan formatos de embedding estándar, de modo que los vectores en sí no necesitan transformación.',
+            a: 'Exporta los vectores y sus metadatos desde Chroma con su cliente de Python (collection.get() con include=["embeddings","metadatas","documents"]) y luego cárgalos por lotes en una colección de Qdrant con el método upsert() del cliente de Python de Qdrant, asignando los campos de metadatos de Chroma a la estructura de payload de Qdrant. Qdrant también documenta una [herramienta de migración desde Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (una imagen de Docker); según esa página, la métrica de distancia es euclid por defecto, así que ajústala a tu colección de Chroma, y, según esa página, las exportaciones desde una fuente Chroma Cloud estaban limitadas a 300 registros por solicitud. Ambos usan formatos de embedding estándar, de modo que los vectores en sí no necesitan transformación.',
           },
           {
             q: '¿Es Qdrant lo mismo que Weaviate?',
-            a: `No. Ambas son bases de datos vectoriales open source y self-hosteables con búsqueda híbrida, pero Qdrant está escrito en Rust (Apache 2.0) y Weaviate en Go (núcleo BSD-3-Clause, con una Weaviate License aparte para algunas funciones con clave). Qdrant tiene más estrellas en GitHub (${S.es('qdrant')} frente a ${S.es('weaviate')}, leído el 22/12/2026) y un nivel cloud gratuito (0.5 vCPU/1GB RAM/4GB disco, exige tarjeta de crédito); Weaviate tiene un ecosistema de módulos más amplio para vectorización y reranking integrados, y su propio nivel cloud gratuito se limita a 100,000 objetos.`,
+            a: `No. Ambas son bases de datos vectoriales open source y self-hosteables con búsqueda híbrida, pero Qdrant está escrito en Rust (Apache 2.0) y Weaviate en Go (núcleo BSD-3-Clause, con una Weaviate License aparte para algunas funciones con clave). Qdrant tiene más estrellas en GitHub (${S.es('qdrant')} frente a ${S.es('weaviate')}, leído el 22/12/2026) y un nivel cloud gratuito (0,5 vCPU/1GB RAM/4GB disco, exige tarjeta de crédito); Weaviate tiene un ecosistema de módulos más amplio para vectorización y reranking integrados, y su propio nivel cloud gratuito se limita a 100.000 objetos.`,
           },
-          { q: '¿Pinecone, Weaviate, Qdrant o Chroma tienen programas de afiliados?', a: 'Pinecone tiene un programa de afiliados público real para creadores de contenido, indicado en pinecone.io/partners, leído el 22/12/2026, separado de sus programas de Solution Partner y Referral orientados a empresas. Weaviate y Qdrant mantienen ecosistemas de socios de tecnología/solución/reventa orientados a empresas en lugar de programas de afiliados individuales. No se encontró programa de afiliados para la base de datos vectorial de Chroma ([trychroma.com](https://trychroma.com)). PromptQuorum no está actualmente inscrito en ninguno de estos programas — cada enlace en esta página es un enlace de producto simple.' },
+          { q: '¿Pinecone, Weaviate, Qdrant o Chroma tienen programas de afiliados?', a: 'Pinecone tiene un programa de afiliados público real para creadores de contenido, indicado en [pinecone.io/partners](https://www.pinecone.io/partners/), leído el 22/12/2026, separado de sus programas de Solution Partner y Referral orientados a empresas. PromptQuorum no encontró ningún programa de afiliados en las páginas de Weaviate, Qdrant y Chroma leídas el 22/12/2026 ([weaviate.io](https://weaviate.io/partners), [qdrant.tech](https://qdrant.tech/partners/), [trychroma.com](https://www.trychroma.com/)). PromptQuorum no está actualmente inscrito en ninguno de estos programas — cada enlace en esta página es un enlace de producto simple.' },
           {
             q: '¿Se puede usar Chroma en producción?',
-            a: 'Sí, fuera de su modo embebido de un solo proceso. El modo cliente-servidor de Chroma admite despliegues de producción con varios servicios cuando lo ejecutas tú mismo. Según Chroma, su servicio gestionado Chroma Cloud se está cerrando (escrituras desactivadas el 7 de diciembre de 2026, lecturas hasta el 22 de diciembre de 2026), por lo que no es una opción para proyectos nuevos. El modo embebido — Chroma se ejecuta dentro de un proceso de Python sin servidor aparte — conviene reservarlo para proyectos en solitario y prototipos, no para cargas de producción compartidas.',
+            a: 'Sí, fuera de su modo embebido de un solo proceso. El modo cliente-servidor de Chroma admite despliegues de producción con varios servicios cuando lo ejecutas tú mismo. Según Chroma, su servicio gestionado Chroma Cloud se está cerrando (escrituras desactivadas el 7 de diciembre de 2026, lecturas desactivadas desde el 22 de diciembre de 2026), por lo que no es una opción para proyectos nuevos. El modo embebido — Chroma se ejecuta dentro de un proceso de Python sin servidor aparte — conviene reservarlo para proyectos en solitario y prototipos, no para cargas de producción compartidas.',
           },
           { q: '¿Cuál es la diferencia real entre precios self-hosted y serverless/gestionado?', a: 'El precio self-hosted es costo de infraestructura (una VM o servidor) más tu propio tiempo de ops para parches, monitoreo y respaldos — sin tarifas por consulta. El precio gestionado/serverless (Pinecone, Weaviate Cloud, Qdrant Cloud) cobra una tarifa mensual más tarifas por uso de almacenamiento, lecturas y escrituras, con el proveedor manejando toda la operación. El self-hosting tiende a ganar en costo bruto en dólares solo cuando el volumen es lo bastante grande como para que la mano de obra de ops sea una fracción pequeña de la factura, o cuando un equipo de ops existente ya opera el servidor a costo marginal casi nulo.' },
           {
             q: '¿Qué base de datos vectorial tiene más estrellas en GitHub?',
             a: `A 22/12/2026, leído mediante la API pública de GitHub: Qdrant tiene ${S.es('qdrant')} estrellas, Chroma ${S.es('chroma')} estrellas y Weaviate ${S.es('weaviate')} estrellas. Pinecone es de código cerrado y no tiene un repositorio público de GitHub con el que comparar. El número de estrellas refleja la adopción entre desarrolladores, no necesariamente la idoneidad para producción en una carga concreta.`,
           },
-          { q: '¿Necesito una base de datos vectorial si solo tengo unos miles de documentos?', a: 'Probablemente no. Bajo aproximadamente 10,000 vectores, la extensión pgvector para PostgreSQL maneja bien la búsqueda por similitud si ya usas Postgres, sin añadir un nuevo servicio a tu stack. Las bases de datos vectoriales dedicadas como Pinecone, Weaviate, Qdrant y Chroma se ganan su costo operativo una vez que el número de vectores, el volumen de consultas o la complejidad de filtrado superan lo que la indexación de pgvector puede manejar eficientemente.' },
+          { q: '¿Necesito una base de datos vectorial si solo tengo unos miles de documentos?', a: 'Probablemente no. Bajo aproximadamente 10.000 vectores, la extensión pgvector para PostgreSQL maneja bien la búsqueda por similitud si ya usas Postgres, sin añadir un nuevo servicio a tu stack. Las bases de datos vectoriales dedicadas como Pinecone, Weaviate, Qdrant y Chroma se ganan su costo operativo una vez que el número de vectores, el volumen de consultas o la complejidad de filtrado superan lo que la indexación de pgvector puede manejar eficientemente.' },
           {
             q: '¿Sigue disponible Chroma Cloud?',
-            a: 'No por mucho tiempo, según Chroma. Su [aviso de cierre](https://www.trychroma.com/cloud-wind-down) indica que las escrituras en Chroma Cloud se desactivaron el 7 de diciembre de 2026 y que las lecturas terminan el 22 de diciembre de 2026, y que el cambio solo afecta al servicio Chroma Cloud existente. Chroma open source sigue disponible bajo Apache 2.0 y puede alojarse por cuenta propia. Chroma también afirma haber firmado un acuerdo para unirse a Replit ([anuncio](https://www.trychroma.com/blog/chroma-joins-replit)). Ambas páginas se leyeron el 22/12/2026.',
+            a: 'No, según Chroma: las escrituras se desactivaron el 7 de diciembre de 2026 y las lecturas están desactivadas desde el 22 de diciembre de 2026. Su [aviso de cierre](https://www.trychroma.com/cloud-wind-down) indica además que el cambio solo afecta al servicio Chroma Cloud existente. Chroma open source sigue disponible bajo Apache 2.0 y puede alojarse por cuenta propia. Chroma también afirma haber firmado un acuerdo para unirse a Replit ([anuncio](https://www.trychroma.com/blog/chroma-joins-replit)). Ambas páginas se leyeron el 22/12/2026.',
           },
           {
             q: '¿El clúster gratuito de Qdrant exige tarjeta de crédito?',
@@ -1617,7 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.pinecone.io/partners/', title: 'Socios de Pinecone', description: 'Página oficial de socios — base para confirmar el programa de afiliados público para creadores de contenido, separado de los programas Solution Partner y Referral.' },
           { url: 'https://weaviate.io/pricing', title: 'Precios de Weaviate Cloud', description: 'Página de precios oficial — base de los límites de los niveles Free/Flex/Premium, leída el 22/12/2026.' },
           { url: 'https://github.com/weaviate/weaviate/blob/main/LICENSE', title: 'Weaviate: archivo LICENSE', description: 'Base de la afirmación sobre la licencia: BSD-3-Clause para la mayor parte del código, clave de Weaviate License para las funciones del directorio wl/; leído el 22/12/2026.' },
-          { url: 'https://qdrant.tech/pricing/', title: 'Precios de Qdrant', description: 'Página de precios oficial — base de las especificaciones del nivel gratuito (0.5 vCPU/1GB RAM/4GB disco) y de la estructura y los SLA de los niveles Standard/Premium, leída el 22/12/2026.' },
+          { url: 'https://qdrant.tech/pricing/', title: 'Precios de Qdrant', description: 'Página de precios oficial — base de las especificaciones del nivel gratuito (0,5 vCPU/1GB RAM/4GB disco) y de la estructura y los SLA de los niveles Standard/Premium, leída el 22/12/2026.' },
           { url: 'https://qdrant.tech/documentation/capacity-planning/', title: 'Planificación de capacidad de Qdrant', description: 'Guía de planificación de capacidad de Qdrant: el número de shards va ligado al número de nodos (al menos dos shards por nodo) y un solo nodo suele llegar a unos 100 millones de vectores; la estimación de 3 a 5 millones por nodo de esta página es un cálculo propio de PromptQuorum.' },
           { url: 'https://qdrant.tech/blog/series-b-announcement/', title: 'Qdrant: anuncio de la Serie B', description: 'Anuncio oficial de la ronda Serie B de $50M (12/03/2026).' },
           { url: 'https://qdrant.tech/documentation/cloud/create-cluster/', title: 'Qdrant Cloud: crear un clúster', description: 'Base de las afirmaciones sobre el nivel gratuito: se exige una tarjeta de crédito para crear un clúster gratuito (no se cobra); los clústeres gratuitos inactivos se suspenden tras 1 semana y se eliminan tras 4 semanas; leído el 22/12/2026.' },
@@ -1639,7 +1639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Pinecone vs Weaviate vs Qdrant vs Chroma: bases vectoriales (2026)',
+      headline: 'Pinecone vs Weaviate vs Qdrant vs Chroma: comparativa vectorial (2026)',
       description: 'Pinecone ($20/mes Builder), Weaviate Cloud ($45/mes Flex), Qdrant (self-hosting gratis) y Chroma (open source) comparados para búsqueda RAG en 2026.',
       datePublished: '2026-08-27',
       dateModified: '2026-12-22',
@@ -1668,9 +1668,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       numberOfItems: 4,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Pinecone', description: 'Base de datos vectorial gestionada, solo cloud. Nivel Starter gratis (2GB); Builder $20/mes fijo; Standard $50/mes de uso mínimo.' },
-        { '@type': 'ListItem', position: 2, name: 'Weaviate', description: 'Open source (núcleo BSD-3-Clause, Weaviate License para algunas funciones con clave), self-hosted o Weaviate Cloud. Nivel cloud gratuito (100,000 objetos); Flex desde $45/mes como mínimo.' },
-        { '@type': 'ListItem', position: 3, name: 'Qdrant', description: 'Open source (Apache 2.0), basado en Rust. Self-hosting gratis o un nivel gratuito de Qdrant Cloud (exige tarjeta de crédito, límites por inactividad, 0.5 vCPU/1GB RAM/4GB disco).' },
-        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'Base de datos vectorial open source (Apache 2.0), embebida o cliente-servidor. Self-hosting gratis; según Chroma, Chroma Cloud se está cerrando (lecturas hasta el 22 de diciembre de 2026).' },
+        { '@type': 'ListItem', position: 2, name: 'Weaviate', description: 'Open source (núcleo BSD-3-Clause, Weaviate License para algunas funciones con clave), self-hosted o Weaviate Cloud. Nivel cloud gratuito (100.000 objetos); Flex desde $45/mes como mínimo.' },
+        { '@type': 'ListItem', position: 3, name: 'Qdrant', description: 'Open source (Apache 2.0), basado en Rust. Self-hosting gratis o un nivel gratuito de Qdrant Cloud (exige tarjeta de crédito, límites por inactividad, 0,5 vCPU/1GB RAM/4GB disco).' },
+        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'Base de datos vectorial open source (Apache 2.0), embebida o cliente-servidor. Self-hosting gratis; según Chroma, Chroma Cloud se está cerrando (lecturas desactivadas desde el 22 de diciembre de 2026).' },
       ],
       inLanguage: 'es',
       url: 'https://www.promptquorum.com/es/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma',
@@ -1685,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     title: 'Pinecone vs Weaviate vs Qdrant vs Chroma：ベクトルDB比較（2026年）',
     seoTitle: 'ベクトルDB比較：Pinecone他3製品（2026年）',
-    intro: 'ベクトルデータベースはエンベディングを保存し、RAG（retrieval-augmented generation）パイプライン向けに類似検索を実行します。Pinecone、Weaviate、Qdrant、Chromaは同じ課題を、セルフホスト・価格・運用負荷という4つの異なるトレードオフで解決します。本ガイドでは、2026年12月22日に各社の料金ページと各プロジェクトのGitHubリポジトリで読み取った料金・ライセンス・デプロイモデルを比較し、Chromaがマネージドサービスの Chroma Cloud を段階的に終了すると発表したことにも触れます。',
+    intro: 'ベクトルデータベースはエンベディングを保存し、RAG（retrieval-augmented generation）パイプライン向けに類似検索を実行します。Pinecone、Weaviate、Qdrant、Chromaは同じ課題を、セルフホスト・価格・運用負荷という4つの異なるトレードオフで解決します。本ガイドでは、各社の料金ページと各プロジェクトのGitHubリポジトリに記載された料金・ライセンス・デプロイモデルを比較し、ChromaがマネージドサービスのChroma Cloudを段階的に終了すると発表したことにも触れます。',
     metaDescription: 'Pinecone（Builder月20ドル）、Weaviate Cloud（Flex月45ドル）、Qdrant（セルフホストは無料）、Chroma（オープンソース）を2026年のRAGベクトル検索向けに比較。',
     publishDate: '2026-08-27',
     dateModified: '2026-12-22',
@@ -1705,13 +1705,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'Pinecone、Weaviate、Qdrant、Chromaのどれを使うべきですか？',
-        answer: 'セルフホストできて無料層（0.5 vCPU/1GB RAM/4GBディスク。Qdrantのドキュメントによれば作成にはクレジットカードが必要で、非アクティブなクラスターは停止されます）とRust製エンジンを望むなら、Qdrantを選びます。インフラ管理ゼロを望み、クラウド専用の従量課金（月20ドルから）で問題ないなら、Pineconeを選びます。セルフホスト（BSD-3-Clauseのコア）とマネージドクラウド（月45ドルから）の両方を使えるハイブリッドな選択肢を望むなら、Weaviateを選びます。個人開発者やプロトタイプ段階なら、サーバー不要でPythonプロセス内に組み込んで動くChromaを選びます。ただしChromaによれば、マネージドサービスの Chroma Cloud は段階的に終了します。',
+        answer: 'セルフホストできて無料層（0.5 vCPU/1GB RAM/4GBディスク。Qdrantのドキュメントによれば作成にはクレジットカードが必要で、非アクティブなクラスターは停止されます）とRust製エンジンを望むなら、Qdrantを選びます。インフラ管理ゼロを望み、クラウド専用の従量課金（月20ドルから）で問題ないなら、Pineconeを選びます。セルフホスト（BSD-3-Clauseのコア）とマネージドクラウド（月45ドルから）の両方を使えるハイブリッドな選択肢を望むなら、Weaviateを選びます。個人開発者やプロトタイプ段階なら、サーバー不要でPythonプロセス内に組み込んで動くChromaを選びます。ただしChromaによれば、マネージドサービスのChroma Cloudは段階的に終了します。',
         bullets: [
           'Qdrant：Rust製、Apache 2.0、セルフホストは無料、またはクラウド無料層（0.5 vCPU/1GB RAM/4GBディスク、カード登録必須、非アクティブ時の制限あり）',
-          'Pinecone：クラウド専用、セルフホストオプションなし、無料Starter層（2GBストレージ）の後、月20ドルBuilderまたは月50ドルStandard',
+          'Pinecone：クラウド専用、セルフホスト版なし、無料Starter層（2GBストレージ）の後、月20ドルBuilderまたは月50ドルStandard',
           'Weaviate：Go製、BSD-3-Clauseのコア＋一部機能はライセンスキーが必要なWeaviate License、セルフホストは無料、またはWeaviate Cloud月45ドルから（Flex層）',
-          'Chroma：Python/Rustコア、Apache 2.0、セルフホスト・組み込みは無料。Chromaによれば Chroma Cloud は段階的に終了（書き込みは2026年12月7日に停止、読み取りは2026年12月22日に終了）',
-          'ベクトル数1万未満で既にPostgresを使用中なら、専用ベクトルデータベースの代わりにpgvectorを使用',
+          'Chroma：Python/Rustコア、Apache 2.0、セルフホスト・組み込みは無料。ChromaによればChroma Cloudは段階的に終了（書き込みは2026年12月7日に停止され、読み取りは2026年12月22日以降無効）',
+          'ベクトル数が約1万未満で既にPostgresを使用中なら、専用ベクトルデータベースの代わりにpgvectorを使用',
         ],
         updatedDate: '2026-12-22',
       },
@@ -1749,13 +1749,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'ベクトルデータベースは、文書の数値的な「指紋」（エンベディング）を保存し、AIアプリが関連性の高いものを素早く見つけられるようにします——RAG（retrieval-augmented generation）のretrieval側の役割です。' },
         ],
         items: [
-          'Qdrant、Weaviate、Chromaはオープンソースで無料でセルフホストできます。Pineconeはクラウド専用——どの価格帯でもセルフホスト版のPineconeは存在しません。',
-          'Qdrant Cloudには無料層があります（0.5 vCPU / 1GB RAM / 4GBディスク、2026年12月22日に読み取った料金ページ）。Qdrantのドキュメントによれば、無料クラスターの作成にはクレジットカードの登録が必要で（課金されないと記載）、非アクティブな無料クラスターは1週間後に停止、4週間後に削除されます。',
+          'Qdrant、Weaviate、Chromaはオープンソースで無料でセルフホストできます。Pineconeにはダウンロード可能なセルフホスト版がなく、料金ページによれば最も近い選択肢はEnterpriseのBring Your Own Cloudで、自社のクラウドアカウント内で動作します。',
+          'Qdrant Cloudには無料層があります（0.5 vCPU / 1GB RAM / 4GBディスク）。Qdrantのドキュメントによれば、無料クラスターの作成にはクレジットカードの登録が必要で（課金されないと記載）、非アクティブな無料クラスターは1週間後に停止、4週間後に削除されます。',
           'Pinecone Starterは無料（2GBストレージ、月200万書き込み、月100万読み取り）。有料層は月20ドル定額（Builder）または月50ドル最低使用量（Standard）から開始。',
-          'Weaviate Cloudには「Always free」層があります（カード不要：1コレクション、最大3テナント、100,000オブジェクト、メモリ1GB、ディスク10GB、ベストエフォートの可用性）。有料のFlex層は月45ドルから、Premiumは営業経由の前払い契約で提供されます（2026年12月22日に読み取ったweaviate.io/pricing）。',
-          'Chromaはマネージドサービスの Chroma Cloud を段階的に終了すると発表しました。Chromaによれば、書き込みは2026年12月7日に無効化され、読み取りは2026年12月22日に終了します。オープンソース版ChromaはApache 2.0のままで、Chromaは Replit への参加で合意したと述べています。',
-          `GitHubスター数、2026年12月22日に各プロジェクトの公開APIから読み取った値：Qdrant ${S.ja('qdrant')}、Chroma ${S.ja('chroma')}、Weaviate ${S.ja('weaviate')}。`,
-          'Pineconeはコンテンツクリエイター向けの実在する公開アフィリエイトプログラムを運営しています（pinecone.io/partnersに記載、2026年12月22日に読み取り）——WeaviateとQdrantには企業向けのパートナー/リセラープログラムのみで、個人向けアフィリエイトプログラムはありません。PromptQuorumは現在これらいずれのプログラムにも登録していません。',
+          'Weaviate Cloudには「Always free」層があります（カード不要：1コレクション、最大3テナント、100,000オブジェクト、メモリ1GB、ディスク10GB、ベストエフォートの可用性）。有料のFlex層は月45ドルから、Premiumは営業経由の前払い契約で提供されます（[weaviate.io/pricing](https://weaviate.io/pricing)）。',
+          'ChromaはマネージドサービスのChroma Cloudを段階的に終了すると発表しました。Chromaによれば、書き込みは2026年12月7日に無効化され、読み取りは2026年12月22日以降無効化されています。オープンソース版ChromaはApache 2.0のままで、ChromaはReplitへの参加で合意したと述べています。',
+          `GitHubスター数、各プロジェクトの公開APIより：Qdrant ${S.ja('qdrant')}、Chroma ${S.ja('chroma')}、Weaviate ${S.ja('weaviate')}。`,
+          'Pineconeはコンテンツクリエイター向けの実在する公開アフィリエイトプログラムを運営しています（[pinecone.io/partners](https://www.pinecone.io/partners/)に記載）。PromptQuorumは、2026年12月22日に読み取ったWeaviateとQdrantのパートナーページで個人向けアフィリエイトプログラムを確認できませんでした。PromptQuorumは現在いずれのアフィリエイトプログラムにも登録していません。',
         ],
       },
       howToChoose: {
@@ -1798,7 +1798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'self-hosted-comparison',
         title: 'セルフホスト比較：Qdrant vs Weaviate vs Chroma',
         content: [
-          '**Qdrant、Weaviate、Chromaはすべてオープンソースで無料でセルフホストできます——Pineconeはどの価格帯でもセルフホストオプションがないため、この表からは除外しています。** セルフホスト可能な3つの選択肢は、言語・ライセンス・デプロイの複雑さで大きく異なります。',
+          '**Qdrant、Weaviate、Chromaはすべてオープンソースで無料でセルフホストできます——Pineconeにはセルフホスト版がないため、この表からは除外しています。** セルフホスト可能な3つの選択肢は、言語・ライセンス・デプロイの複雑さで大きく異なります。',
         ],
         columns: ['データベース', '言語', 'ライセンス', 'ハイブリッド検索', 'セットアップの難易度'],
         rows: [
@@ -1814,13 +1814,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pinecone',
         title: 'Pinecone：マネージドクラウド、セルフホストなし',
         content: [
-          '**[Pinecone](https://www.pinecone.io/pricing/)はクラウド専用で、どの価格帯でもセルフホスト版はありませんが、無料のStarter層と月20ドルのBuilder層により、マネージドベクトルデータベースを摩擦少なく稼働させられます。** 価格は2026年12月22日に[pinecone.io/pricing](https://www.pinecone.io/pricing/)で読み取りました。',
+          '**[Pinecone](https://www.pinecone.io/pricing/)はクラウド専用で、セルフホスト版はありませんが、無料のStarter層と月20ドルのBuilder層により、マネージドベクトルデータベースを摩擦少なく稼働させられます。** 価格は2026年12月22日に[pinecone.io/pricing](https://www.pinecone.io/pricing/)で読み取りました。',
           'Starter（無料）：ストレージ最大2GB、書き込み月200万回、読み取り月100万回、クラウドリージョンは1つ（AWS us-east-1）、月額最低料金なし。Builder：月20ドル固定、ストレージ最大10GB、書き込み月500万回、読み取り月200万回、AWS・Azure・GCPに対応。Standard：月50ドルの最低利用額付き従量課金、ストレージ月0.33ドル/GB、書き込みユニット100万あたり4〜4.50ドル、読み取りユニット100万あたり16〜18ドル、月100GBを超えるエグレスは0.10ドル/GB、さらに300ドル分のクレジット付き3週間トライアルが記載されています。Enterprise：月500ドルの最低料金、より高い単価（書き込みユニット100万あたり6〜6.75ドル、読み取りユニット100万あたり24〜27ドル）、99.95%のアップタイムSLA（年間契約）、HIPAA込み、上位サポート。StandardではHIPAAは月190ドルのアドオンです。StandardとEnterpriseの単価はクラウドとリージョンによって異なります。料金ページには、Starter・Builder・StandardのアップタイムSLAは記載されていません。',
           'PineconeはBring Your Own Cloud（BYOC）も提供しています——Pineconeのソフトウェアが自社のクラウドアカウントとVPC内で動作します——これはPineconeがセルフホストに最も近いものですが、Qdrant、Weaviate、Chromaのような無料または低コストのセルフホストバイナリではなく、個別見積もりのエンタープライズ製品です。',
-          'Pineconeはコンテンツクリエイターや教育者向けの実在する公開アフィリエイトプログラムを運営しています（pinecone.io/partnersに記載、2026年12月22日に読み取り、Solution PartnerプログラムやReferralプログラムとは別）。本ページはPineconeへの単なる製品リンクを使用しており、現時点でアフィリエイト関係はありません——PromptQuorumは現在このプログラムに登録していません。',
+          'Pineconeはコンテンツクリエイターや教育者向けの実在する公開アフィリエイトプログラムを運営しています（[pinecone.io/partners](https://www.pinecone.io/partners/)に記載、2026年12月22日に読み取り、Solution PartnerプログラムやReferralプログラムとは別）。本ページはPineconeへの単なる製品リンクを使用しており、現時点でアフィリエイト関係はありません——PromptQuorumは現在このプログラムに登録していません。',
         ],
         items: [
-          'クラウド専用——どの価格帯にもセルフホストオプションなし',
+          'クラウド専用——セルフホスト版なし',
           'Starter（無料）：ストレージ2GB、書き込み月200万、読み取り月100万、最低料金なし',
           'Builder：月20ドル定額、ストレージ10GB、書き込み月500万、読み取り月200万',
           'Standard：月50ドル最低、無制限ストレージ、含まれる量を超えると従量課金',
@@ -1838,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Weaviate](https://weaviate.io/pricing)はオープンソース（BSD-3-Clauseのコア。一部のライセンスキー必須機能には別のWeaviate License）でセルフホストは無料です。Weaviate Cloudにも、有料のFlexプランの前に常時無料層（クレジットカード不要）があります。2026年12月22日に読み取った料金ページに基づきます。**',
           'Weaviate Cloud Free：0ドル、1コレクション、最大3テナント、100,000オブジェクト、メモリ1GB、ディスク10GB、ベストエフォートの可用性、バックアップなし。Flex：月45ドルから、従量課金、共有インフラ、SLA 99.5%、バックアップ保持7日。Premium：営業経由（「Contact sales」）の前払い契約、SLA 99.9%（共有）または最大99.95%（専用）、HIPAAはDedicated Cloud（AWS）のみ。セルフホスト版Weaviateは自社インフラ以外の費用がかかりません。[GitHubのLICENSEファイル](https://github.com/weaviate/weaviate/blob/main/LICENSE)によれば、コードの大半はBSD-3-Clauseですが、リポジトリのwl/ディレクトリにある機能（Weaviateによれば、シャードの自己復旧や重複排除バックアップなど）はWeaviate Licenseキーがある場合にのみ動作します。',
           `WeaviateのGitHubリポジトリは${S.ja('weaviate')}スターで（公開GitHub API、2026年12月22日に読み取り）、ここで取り上げるオープンソース3製品の中では最少ですが、定期的にリリースされる活発にメンテナンスされたプロジェクトです。`,
-          'Weaviateにはエンタープライズ向けのパートナーエコシステム（テクノロジーアライアンスパートナー、システムインテグレーター、付加価値リセラー）があり、個人のコンテンツクリエイター向けアフィリエイトプログラムはありません——2026年12月22日にこのページを読み取った時点で、weaviate.ioに紹介ごとの報酬体系は見つかりませんでした。',
+          'Weaviateの[パートナーページ](https://weaviate.io/partners)には、Platform Partners（AWS、Google Cloud、Azureを含む）、Technology Partners、System Integratorsが記載され、「Register a Deal」の選択肢もあります。PromptQuorumは、2026年12月22日にこのページを読み取った時点で、アフィリエイトや紹介ごとの報酬プログラムを確認できませんでした。',
         ],
         items: [
           'セルフホスト：無料、BSD-3-Clauseのコア（一部機能はWeaviate Licenseキーが必要）、利用上限なし',
@@ -1855,7 +1855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Qdrant](https://qdrant.tech/pricing/)はオープンソース（Apache 2.0）でRust製、無料のQdrant Cloud層（0.5 vCPU / 1GB RAM / 4GBディスク、2026年12月22日に読み取った料金ページ）があり、期間の固定制限はありませんが、Qdrantのドキュメントによれば作成にはクレジットカードが必要です。非アクティブな無料クラスターは停止され、のちに削除されます（下記参照）。** セルフホストは規模を問わず無料で、自社インフラの費用だけがかかります。',
           '無料層：0.5 vCPU、1GB RAM、4GBディスク、シングルノードクラスター、Qdrantがホストする一部モデルの無料クラウド推論。Qdrantのドキュメントは、768次元のベクトルで約100万件を収容できるとしています。Standard：無料層を超える従量課金、専用リソース、柔軟なスケーリング、アップタイムSLA 99.5%——PineconeやWeaviateと違い、Qdrantは月額固定の最低料金を公表していません。Premium：最低支出額が必要（金額は非公開）、SSO、プライベートVPCリンク、アップタイムSLA 99.9%（シングルAZ）または99.95%（マルチAZ）、1時間の応答SLA付き24時間365日サポート。Hybrid CloudとPrivate Cloud：データレジデンシーや規制要件向けの個別価格。',
           `QdrantのGitHubリポジトリは${S.ja('qdrant')}スターで（PromptQuorumディレクトリのデータ、2026年12月22日に公開GitHub APIで更新）、オープンソース3製品の中で最多です。Qdrantは2026年3月12日に5,000万ドルのシリーズB調達を発表しました（[Qdrantの発表](https://qdrant.tech/blog/series-b-announcement/)）。`,
-          'Qdrantのパートナーページには、クラウドインフラパートナー（AWS、Google Cloud、Microsoft Azure、Oracle Cloud、DigitalOcean、その他マネージドデプロイ向け）とスタートアップ割引プログラムが記載されていますが、個人向けコンテンツクリエイターアフィリエイトプログラムはありません。',
+          'Qdrantの[パートナーページ](https://qdrant.tech/partners/)には、AWS、Google Cloud、Microsoft Azureのマーケットプレイス掲載と、Startup Programへのリンクが記載されています。PromptQuorumは、2026年12月22日にこのページを読み取った時点で、アフィリエイトプログラムを確認できませんでした。',
         ],
         items: [
           'セルフホスト：無料、Apache 2.0、無制限',
@@ -1873,15 +1873,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chroma',
         title: 'Chroma：組み込み型、ソロ開発者向け',
         content: [
-          '**[Chroma](https://www.trychroma.com/)はオープンソース（Apache 2.0、Rustコアを持つPython製）で、別のデータベースサーバーなしにPythonプロセス内に直接組み込んで動作するため、個人プロジェクトやプロトタイプの近道です。** Chromaはマネージドサービスの Chroma Cloud を段階的に終了すると発表しています。',
-          '[Chromaの終了告知](https://www.trychroma.com/cloud-wind-down)によれば、Chroma Cloudの書き込みは2026年12月7日に無効化され、読み取りは2026年12月22日に終了します。告知は、この移行が対象とするのは既存のChroma Cloudサービスのみで、オープンソース版ChromaはApache 2.0のまま利用できると述べています（2026年12月22日に読み取った告知）。Chromaの旧料金ページは現在この告知へリダイレクトされるため、ここではChroma Cloudの層や価格は記載しません。',
+          '**[Chroma](https://www.trychroma.com/)はオープンソース（Apache 2.0、Rustコアを持つPython製）で、別のデータベースサーバーなしにPythonプロセス内に直接組み込んで動作するため、個人プロジェクトやプロトタイプの近道です。** ChromaはマネージドサービスのChroma Cloudを段階的に終了すると発表しています。',
+          '[Chromaの終了告知](https://www.trychroma.com/cloud-wind-down)によれば、Chroma Cloudの書き込みは2026年12月7日に無効化され、読み取りは2026年12月22日以降無効化されています。告知は、この移行が対象とするのは既存のChroma Cloudサービスのみで、オープンソース版ChromaはApache 2.0のまま利用できると述べています（2026年12月22日に読み取った告知）。Chromaの旧料金ページは現在この告知へリダイレクトされるため、ここではChroma Cloudの層や価格は記載しません。',
           'Chromaは[2026年10月23日の発表](https://www.trychroma.com/blog/chroma-joins-replit)で、Replitへの参加について正式な契約を結んだこと、オープンソース版Chromaは継続することを述べました。セルフホストや組み込みでの利用は引き続き無料で、ローカルまたは単一プロセスの利用にサーバーは不要です。共有デプロイ向けにクライアント・サーバーモードもあります。',
           `ChromaのGitHubリポジトリは${S.ja('chroma')}スターです（PromptQuorumディレクトリのデータ、2026年12月22日に公開GitHub APIで更新）。Chromaのドキュメントによれば、検索はdense、sparse、hybridの各検索とメタデータフィルタリングに対応しています。`,
         ],
         items: [
           'セルフホスト/組み込み：無料、Apache 2.0、ソロ利用にサーバー不要',
-          'Chroma Cloud：段階的に終了——書き込みは2026年12月7日に停止、読み取りは2026年12月22日に終了（Chromaによる）',
-          'Chromaは Replit への参加で合意したと述べている（2026年10月23日の発表）',
+          'Chroma Cloud：段階的に終了——書き込みは2026年12月7日に停止され、読み取りは2026年12月22日以降無効（Chromaによる）',
+          'ChromaはReplitへの参加で合意したと述べている（2026年10月23日の発表）',
           'オープンソース版はApache 2.0のまま。旧Cloud料金ページは終了告知へリダイレクト',
           'Chromaドキュメントによる検索：dense・sparse・hybrid、およびメタデータフィルタリング',
           `${S.ja('chroma')} GitHubスター（PromptQuorumディレクトリのデータ、2026年12月22日に読み取り）`,
@@ -1912,7 +1912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'セルフホストのWeaviateを小型VMで運用', content: 'VMのサイズ設定はQdrantと同様ですが、Weaviateのモジュールシステム（ベクトライザー、リランカー）は初月に追加の設定時間を要します——2〜3時間の初回設定コストを見込んでください。継続的な運用負荷はQdrantと同程度です。12ヶ月の見積もり合計：約2,550〜4,700ドル、Qdrantの数字に近く初回設定コストがやや高めです。' },
           { title: 'Pinecone Standard（マネージド）', content: '100万ベクトル（約3GB、0.33ドル/GB/月のストレージ料金以下）に加え中程度の読み書き量では、小規模な本番負荷は通常月50ドルのStandard最低料金に近いか少し上回ります——クエリ量によって月50〜150ドルを見込んでください。運用の人件費は不要です。12ヶ月の見積もり合計：約600〜1,800ドル、設定・保守の時間はほぼゼロです。' },
           { title: 'Weaviate Cloud Flex（マネージド）', content: '100万ベクトルでは、クエリ量が多くない限り使用量は通常月45ドルのFlex最低料金に近い水準にとどまります。12ヶ月の見積もり合計：約540〜700ドル、運用の人件費はほぼゼロで、規模感はPineconeのマネージド見積もりと同程度です。' },
-          { title: 'この比較が実際に示すもの', content: '100万ベクトルに限れば、運用の人件費を正直に計上すると、マネージドクラウド（Pinecone StandardやWeaviate Flex）の方がセルフホストよりドル建てで安くなることが多いです。セルフホストがコスト面で勝つ分岐点は通常100万ベクトルをかなり上回るか、既存の運用チームが他のワークロードのためにすでにVMを動かしていて追加コストがほぼゼロの場合です。Qdrantのドキュメントは、クラウド無料層（0.5 vCPU/1GB RAM）が768次元のベクトル約100万件を収容できるとしていますが、専用リソースはなく、非アクティブ時の制限があります。この比較の本番シナリオではなく、開発・テスト用の無料層として扱ってください。' },
+          { title: 'この比較が実際に示すもの', content: '100万ベクトルに限れば、運用の人件費を計上すると、マネージドクラウド（Pinecone StandardやWeaviate Flex）の方がセルフホストよりドル建てで安くなることが多いです。セルフホストがコスト面で勝つ分岐点は通常100万ベクトルをかなり上回るか、既存の運用チームが他のワークロードのためにすでにVMを動かしていて追加コストがほぼゼロの場合です。Qdrantのドキュメントは、クラウド無料層（0.5 vCPU/1GB RAM）が768次元のベクトル約100万件を収容できるとしていますが、専用リソースはなく、非アクティブ時の制限があります。この比較の本番シナリオではなく、開発・テスト用の無料層として扱ってください。' },
         ],
       },
       whichToUse: {
@@ -1940,10 +1940,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: 'よくある間違い',
         mistakes: [
-          { mistake: 'マネージド専用ベンダーでは対応できないデータレジデンシー保証が必要なプロジェクトにPineconeを選ぶ', problem: 'Pineconeにはセルフホストオプションがありません——コンプライアンス要件が「データが自社が管理するインフラから決して出ない」であれば、Pineconeの標準クラウド層はこれを満たせず、個別見積もりのBYOC製品だけが近いものです。', fix: 'データレジデンシーが厳格な要件ならセルフホストのQdrantまたはWeaviateを使用するか、どのPinecone層でも機能すると仮定する前にPineconeのBYOCオプションを直接セールスチームと評価してください。' },
+          { mistake: 'マネージド専用ベンダーでは対応できないデータレジデンシー保証が必要なプロジェクトにPineconeを選ぶ', problem: 'Pineconeにはセルフホスト版がありません——コンプライアンス要件が「データが自社が管理するインフラから決して出ない」であれば、Pineconeの標準クラウド層はこれを満たせず、個別見積もりのBYOC製品だけが近いものです。', fix: 'データレジデンシーが厳格な要件ならセルフホストのQdrantまたはWeaviateを使用するか、どのPinecone層でも機能すると仮定する前にPineconeのBYOCオプションを直接セールスチームと評価してください。' },
           { mistake: 'Weaviate Cloudの無料層がQdrantやPineconeと同じ規模だと思い込む', problem: 'Weaviate CloudのFreeプランは100,000オブジェクト、メモリ1GB、ディスク10GBが上限で、可用性はベストエフォート、バックアップ保持もないため、本番規模に成長したプロトタイプはすぐに上限を超えます。', fix: 'Freeプランに頼る前にオブジェクト数を100,000の上限と照らし合わせ、可用性の保証やバックアップが必要になったら月45ドルのFlexプランを予算に入れるか、無料のBSD-3-Clause版をセルフホストしてください。' },
           { mistake: '運用時間を予算計上せずにセルフホストする', problem: '「無料でセルフホストできる」ソフトウェアでも、パッチ適用・監視・バックアップを行う人が必要です——VMコストだけを唯一のコストとして扱うチームは、人件費を計上した実際の総額に驚くことになります。', fix: 'セルフホストが自動的に安いと仮定する前に、完全なセルフホスト見積もり（VMコスト+運用時間）をマネージドクラウドのエントリー層と比較してください——上記の12ヶ月TCO比較を参照。' },
-          { mistake: 'Chromaの組み込みモードをマルチサービス本番デプロイに使用する', problem: '組み込みモードは単一のPythonプロセス内で動作します——複数のサービスが同じベクトルストアに同時にクエリする必要があるアーキテクチャには適合しません。', fix: '共有環境や本番環境には、自分で運用するChromaのクライアント・サーバーモードを使うか、別のマネージドサービスを選んでください。Chromaによれば Chroma Cloud は段階的に終了するため、新規プロジェクトは載せないでください。組み込みモードは個人用プロトタイプと単一プロセスのアプリに限定します。' },
+          { mistake: 'Chromaの組み込みモードをマルチサービス本番デプロイに使用する', problem: '組み込みモードは単一のPythonプロセス内で動作します——複数のサービスが同じベクトルストアに同時にクエリする必要があるアーキテクチャには適合しません。', fix: '共有環境や本番環境には、自分で運用するChromaのクライアント・サーバーモードを使うか、別のマネージドサービスを選んでください。ChromaによればChroma Cloudは段階的に終了するため、新規プロジェクトは載せないでください。組み込みモードは個人用プロトタイプと単一プロセスのアプリに限定します。' },
           { mistake: '専用データベースが本当に必要か確認する前にベクトルデータベースを選ぶ', problem: 'ベクトル数1万未満のスタックにPinecone、Weaviate、Qdrant、Chromaを追加すると、pgvectorが既に処理できる負荷に対して新しいサービス、新しい障害モード、新しい請求が加わります。', fix: '既にPostgreSQLを使用していてベクトル量が少ないならpgvectorから始め、量やクエリの複雑さが実際にそれを超えたときだけ専用データベースに移行してください。' },
         ],
       },
@@ -1952,20 +1952,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           { q: 'ベクトルデータベースとは何ですか？', a: 'ベクトルデータベースは、AIモデルが生成したテキスト・画像・その他データの数値表現であるエンベディングを保存し、クエリのエンベディングに対して最も関連性の高いエントリを見つけるための類似検索を実行します。このretrievalステップは、ユーザーの質問と一緒に関連する検索コンテキストを言語モデルに与えるRAG（retrieval-augmented generation）の中核メカニズムです。' },
-          { q: 'PineconeはWeaviateより優れていますか？', a: 'どちらもあらゆる状況で優れているわけではありません。Pineconeはセルフホストオプションのないクラウド専用で、インフラ作業ゼロを望むならよりシンプルですが、データレジデンシー制御が必要なら制約となります。Weaviateは無料のセルフホスト版とマネージドクラウドオプションの両方を提供し、より柔軟ただしWeaviate Cloudにも無料層（100,000オブジェクト）があり、有料のFlexは月45ドルからです。' },
+          { q: 'PineconeはWeaviateより優れていますか？', a: 'どちらもあらゆる状況で優れているわけではありません。Pineconeはセルフホスト版のないクラウド専用で、インフラ作業ゼロを望むならよりシンプルですが、データレジデンシー制御が必要なら制約となります。Weaviateは無料のセルフホスト版とマネージドクラウドオプションの両方を提供し、より柔軟ただしWeaviate Cloudにも無料層（100,000オブジェクト）があり、有料のFlexは月45ドルからです。' },
           { q: '100万ベクトルの保存とクエリにはいくらかかりますか？', a: '概算（参考値）：Pinecone Standardはクエリ量に応じて月50〜150ドル程度（月50ドルの最低料金付近）。Weaviate Cloud Flexはこの規模で月45ドルの最低料金付近にとどまります。セルフホストのQdrantまたはWeaviateを小型VMで運用すると、インフラで月約50〜80ドルに加えて運用の人件費がかかり、人件費を計上するとちょうど100万ベクトルでの12ヶ月合計はマネージドクラウドより高くなることが多いです——理由については上記の完全なTCO比較を参照してください。' },
           {
             q: 'ChromaからQdrantへの移行方法は？',
-            a: 'ChromaのPythonクライアントでベクトルとメタデータをエクスポートし（collection.get()にinclude=["embeddings","metadatas","documents"]を指定）、QdrantのPythonクライアントのupsert()メソッドでQdrantコレクションにバッチアップロードします。その際、Chromaのメタデータフィールドを Qdrantのペイロード構造に対応付けます。Qdrantは[Chroma向けの移行ツール](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/)（Dockerイメージ）も文書化しています。そのページによれば距離メトリックの既定値はeuclidなので、Chromaコレクションに合わせて設定してください。またChroma Cloudは1リクエストあたり最大300レコードを返します。どちらも標準的なエンベディング形式を使うため、ベクトル自体の変換は不要です。',
+            a: 'ChromaのPythonクライアントでベクトルとメタデータをエクスポートし（collection.get()にinclude=["embeddings","metadatas","documents"]を指定）、QdrantのPythonクライアントのupsert()メソッドでQdrantコレクションにバッチアップロードします。その際、ChromaのメタデータフィールドをQdrantのペイロード構造に対応付けます。Qdrantは[Chroma向けの移行ツール](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/)（Dockerイメージ）も文書化しています。そのページによれば距離メトリックの既定値はeuclidなので、Chromaコレクションに合わせて設定してください。またそのページによれば、Chroma Cloudからのエクスポートは1リクエストあたり最大300レコードに制限されていました。どちらも標準的なエンベディング形式を使うため、ベクトル自体の変換は不要です。',
           },
           {
             q: 'QdrantとWeaviateは同じものですか？',
             a: `いいえ。どちらもハイブリッド検索を備えたセルフホスト可能なオープンソースのベクトルデータベースですが、QdrantはRust製（Apache 2.0）、WeaviateはGo製（BSD-3-Clauseのコアに加え、一部のライセンスキー必須機能には別のWeaviate License）です。QdrantのGitHubスター数は${S.ja('qdrant')}対${S.ja('weaviate')}（2026年12月22日に読み取り）と多く、クラウド無料層（0.5 vCPU/1GB RAM/4GBディスク、クレジットカード登録が必要）もあります。Weaviateは組み込みのベクトル化とリランキング向けのモジュールエコシステムが広く、クラウド無料層は100,000オブジェクトまでです。`,
           },
-          { q: 'Pinecone、Weaviate、Qdrant、Chromaにはアフィリエイトプログラムがありますか？', a: 'Pineconeはコンテンツクリエイター向けの実在する公開アフィリエイトプログラムを運営しており、pinecone.io/partnersに記載されています（2026年12月22日に読み取り）。企業向けのSolution PartnerプログラムやReferralプログラムとは別のものです。WeaviateとQdrantは個人向けアフィリエイトプログラムではなく、企業向けのテクノロジー/ソリューション/リセラーパートナーエコシステムを維持しています。Chromaのベクトルデータベース（trychroma.com）にはアフィリエイトプログラムは見つかりませんでした。PromptQuorumは現在これらいずれのプログラムにも登録していません——本ページのすべてのリンクは単なる製品リンクです。' },
+          { q: 'Pinecone、Weaviate、Qdrant、Chromaにはアフィリエイトプログラムがありますか？', a: 'Pineconeはコンテンツクリエイター向けの実在する公開アフィリエイトプログラムを運営しており、[pinecone.io/partners](https://www.pinecone.io/partners/)に記載されています（2026年12月22日に読み取り）。企業向けのSolution PartnerプログラムやReferralプログラムとは別のものです。PromptQuorumは、2026年12月22日に読み取ったWeaviate、Qdrant、Chromaのページ（[weaviate.io](https://weaviate.io/partners)、[qdrant.tech](https://qdrant.tech/partners/)、[trychroma.com](https://www.trychroma.com/)）でアフィリエイトプログラムを確認できませんでした。PromptQuorumは現在これらいずれのプログラムにも登録していません——本ページのすべてのリンクは単なる製品リンクです。' },
           {
             q: 'Chromaは本番環境で使用できますか？',
-            a: 'はい。ただし組み込みの単一プロセスモードを除きます。自分で運用するChromaのクライアント・サーバーモードは、複数サービスの本番デプロイに対応します。Chromaによれば、マネージドサービスの Chroma Cloud は段階的に終了します（書き込みは2026年12月7日に停止、読み取りは2026年12月22日に終了）。そのため新規プロジェクトの選択肢にはなりません。組み込みモード（別サーバーなしで1つのPythonプロセス内で動作）は、個人プロジェクトとプロトタイプにとどめ、共有の本番ワークロードには使わないでください。',
+            a: 'はい。ただし組み込みの単一プロセスモードを除きます。自分で運用するChromaのクライアント・サーバーモードは、複数サービスの本番デプロイに対応します。Chromaによれば、マネージドサービスのChroma Cloudは段階的に終了します（書き込みは2026年12月7日に停止され、読み取りは2026年12月22日以降無効）。そのため新規プロジェクトの選択肢にはなりません。組み込みモード（別サーバーなしで1つのPythonプロセス内で動作）は、個人プロジェクトとプロトタイプにとどめ、共有の本番ワークロードには使わないでください。',
           },
           { q: 'セルフホストとサーバーレス/マネージド料金の実際の違いは何ですか？', a: 'セルフホスト料金は、パッチ適用・監視・バックアップのための自身の運用時間に加えたインフラコスト（VMやサーバー）であり、クエリごとの料金はありません。マネージド/サーバーレス料金（Pinecone、Weaviate Cloud、Qdrant Cloud）は月額料金に加え、ストレージ・読み取り・書き込みの従量課金レートを請求し、ベンダーがすべての運用を担当します。セルフホストが純粋なドルコストで勝るのは、通常、規模が大きく運用の人件費が請求のごく一部にすぎない場合、または既存の運用チームが限界費用ほぼゼロでサーバーを既に運用している場合に限られます。' },
           {
@@ -1975,7 +1975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '文書が数千件しかない場合でもベクトルデータベースは必要ですか？', a: 'おそらく不要です。約1万ベクトル未満であれば、既にPostgresを使用している場合、PostgreSQL向けのpgvector拡張機能がスタックに新しいサービスを追加することなく類似検索を十分に処理します。Pinecone、Weaviate、Qdrant、Chromaのような専用ベクトルデータベースは、ベクトル数、クエリ量、フィルタリングの複雑さがpgvectorのインデックスが効率的に処理できる範囲を超えたときに、その運用オーバーヘッドに見合うものになります。' },
           {
             q: 'Chroma Cloudはまだ利用できますか？',
-            a: 'Chromaによれば、長くは続きません。[終了告知](https://www.trychroma.com/cloud-wind-down)には、Chroma Cloudの書き込みは2026年12月7日に無効化され、読み取りは2026年12月22日に終了し、この変更は既存のChroma Cloudサービスのみが対象と記載されています。オープンソース版ChromaはApache 2.0のまま利用でき、セルフホストも可能です。ChromaはReplitへの参加で合意したとも述べています（[発表](https://www.trychroma.com/blog/chroma-joins-replit)）。どちらのページも2026年12月22日に読み取りました。',
+            a: 'いいえ。Chromaによれば、書き込みは2026年12月7日に無効化され、読み取りは2026年12月22日以降無効化されています。[終了告知](https://www.trychroma.com/cloud-wind-down)には、この変更は既存のChroma Cloudサービスのみが対象と記載されています。オープンソース版ChromaはApache 2.0のまま利用でき、セルフホストも可能です。ChromaはReplitへの参加で合意したとも述べています（[発表](https://www.trychroma.com/blog/chroma-joins-replit)）。どちらのページも2026年12月22日に読み取りました。',
           },
           {
             q: 'Qdrantの無料クラスターにクレジットカードは必要ですか？',
@@ -2059,7 +2059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 1, name: 'Pinecone', description: 'クラウド専用のマネージドベクトルデータベース。無料Starter層（2GB）、Builder月20ドル定額、Standard月50ドル最低使用量。' },
         { '@type': 'ListItem', position: 2, name: 'Weaviate', description: 'オープンソース（BSD-3-Clauseのコア、一部のキー必須機能にはWeaviate License）、セルフホストまたはWeaviate Cloud。クラウド無料層（100,000オブジェクト）、Flexは月45ドルから。' },
         { '@type': 'ListItem', position: 3, name: 'Qdrant', description: 'オープンソース（Apache 2.0）、Rust製。セルフホストは無料、または無料のQdrant Cloud層（カード登録必須、非アクティブ時の制限あり、0.5 vCPU/1GB RAM/4GBディスク）。' },
-        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'オープンソース（Apache 2.0）の組み込み型・クライアントサーバー型ベクトルデータベース。セルフホストは無料。Chromaによれば Chroma Cloud は段階的に終了（読み取りは2026年12月22日に終了）。' },
+        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'オープンソース（Apache 2.0）の組み込み型・クライアントサーバー型ベクトルデータベース。セルフホストは無料。ChromaによればChroma Cloudは段階的に終了（読み取りは2026年12月22日以降無効）。' },
       ],
       inLanguage: 'ja',
       url: 'https://www.promptquorum.com/ja/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma',
@@ -2074,7 +2074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     title: 'Pinecone vs Weaviate vs Qdrant vs Chroma：2026年向量数据库对比',
     seoTitle: '向量数据库对比：Pinecone等4款（2026）',
-    intro: '向量数据库存储嵌入（embeddings）并为RAG（检索增强生成）流水线执行相似度搜索。Pinecone、Weaviate、Qdrant和Chroma以自托管、定价和运维负担四种不同的权衡解决同一个问题。本指南对比了四者的定价、许可证和部署模式，内容均于2026年12月22日读取自各厂商的定价页面和各项目的GitHub仓库，并说明Chroma已宣布逐步关停其托管服务Chroma Cloud。',
+    intro: '向量数据库存储嵌入（embeddings）并为RAG（检索增强生成）流水线执行相似度搜索。Pinecone、Weaviate、Qdrant和Chroma以自托管、定价和运维负担四种不同的权衡解决同一个问题。本指南对比了四者的定价、许可证和部署模式，内容以各厂商定价页面和各项目GitHub仓库所列为准，并说明Chroma已宣布逐步关停其托管服务Chroma Cloud。',
     metaDescription: 'Pinecone（Builder每月20美元）、Weaviate Cloud（Flex每月45美元）、Qdrant（自托管免费）、Chroma（开源）——2026年RAG向量搜索对比。',
     publishDate: '2026-08-27',
     dateModified: '2026-12-22',
@@ -2097,10 +2097,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: '如果你能自托管，并且想要免费层（0.5 vCPU/1GB内存/4GB硬盘；据Qdrant文档，创建需要信用卡，闲置集群会被暂停）加上基于Rust的引擎，请选Qdrant。如果你想完全不管理基础设施，并能接受仅云端、按量计费（每月20美元起），请选Pinecone。如果你想要既能自托管（BSD-3-Clause核心）又有托管云（每月45美元起）的混合方案，请选Weaviate。如果你是独立开发者或在做原型验证，请选Chroma——它嵌入Python进程运行，完全不需要服务器；不过据Chroma称，其托管服务Chroma Cloud正在逐步关停。',
         bullets: [
           'Qdrant：Rust，Apache 2.0，自托管免费或使用免费云层（0.5 vCPU/1GB内存/4GB硬盘，需绑定信用卡，有闲置限制）',
-          'Pinecone：仅云端，无自托管选项，免费Starter层（2GB存储），之后为每月20美元Builder或每月50美元Standard',
+          'Pinecone：仅云端，无自托管版本，免费Starter层（2GB存储），之后为每月20美元Builder或每月50美元Standard',
           'Weaviate：Go，BSD-3-Clause核心加部分功能需密钥的Weaviate License，自托管免费或Weaviate Cloud每月45美元起（Flex层）',
-          'Chroma：Python/Rust核心，Apache 2.0，自托管/嵌入式免费；据Chroma称，Chroma Cloud正在逐步关停（2026年12月7日停止写入，2026年12月22日停止读取）',
-          '向量数不足1万且已在使用Postgres：使用pgvector而非专用向量数据库',
+          'Chroma：Python/Rust核心，Apache 2.0，自托管/嵌入式免费；据Chroma称，Chroma Cloud正在逐步关停（2026年12月7日停止写入，自2026年12月22日起停止读取）',
+          '向量数不足约1万且已在使用Postgres：使用pgvector而非专用向量数据库',
         ],
         updatedDate: '2026-12-22',
       },
@@ -2138,13 +2138,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '向量数据库存储你文档的数字"指纹"（嵌入），让AI应用能快速找到最相关的内容——这是RAG（检索增强生成）中检索的那一半。' },
         ],
         items: [
-          'Qdrant、Weaviate和Chroma都是开源的，可免费自托管。Pinecone仅提供云端服务——不存在任何价位的自托管版Pinecone。',
-          'Qdrant Cloud标注有免费层（0.5 vCPU / 1GB内存 / 4GB硬盘；定价页面于2026年12月22日读取）。据Qdrant文档，创建免费集群需要添加信用卡（文档称不会扣费）；不活跃的免费集群在1周后被暂停，4周后被删除。',
+          'Qdrant、Weaviate和Chroma都是开源的，可免费自托管。Pinecone没有可下载的自托管版本；据其定价页面，最接近的选项是Enterprise的Bring Your Own Cloud，运行在你自己的云账户中。',
+          'Qdrant Cloud标注有免费层（0.5 vCPU / 1GB内存 / 4GB硬盘）。据Qdrant文档，创建免费集群需要添加信用卡（文档称不会扣费）；不活跃的免费集群在1周后被暂停，4周后被删除。',
           'Pinecone Starter免费（2GB存储、每月200万次写入、每月100万次读取）；付费层级从每月20美元固定价（Builder）或每月50美元最低用量（Standard）起。',
-          'Weaviate Cloud有“Always free”层（无需信用卡：1个集合，最多3个租户，100,000个对象，1GB内存，10GB硬盘，尽力而为的可用性）。付费的Flex层每月45美元起，Premium通过销售以预付合同出售（weaviate.io/pricing，2026年12月22日读取）。',
-          'Chroma已宣布逐步关停其托管服务Chroma Cloud：据Chroma称，写入已于2026年12月7日停用，读取将于2026年12月22日结束。开源版Chroma仍为Apache 2.0，且Chroma称已签署加入Replit的协议。',
-          `GitHub星标数，于2026年12月22日读取自各项目公开API：Qdrant ${S.zh('qdrant')}，Chroma ${S.zh('chroma')}，Weaviate ${S.zh('weaviate')}。`,
-          'Pinecone运营着一个真实的公开内容创作者联盟计划（pinecone.io/partners上有列出，2026年12月22日读取）——Weaviate和Qdrant只有面向企业的合作伙伴/经销商计划，没有面向个人的联盟计划。PromptQuorum目前未加入这些计划中的任何一个。',
+          'Weaviate Cloud有“Always free”层（无需信用卡：1个集合，最多3个租户，100,000个对象，1GB内存，10GB硬盘，尽力而为的可用性）。付费的Flex层每月45美元起，Premium通过销售以预付合同出售（[weaviate.io/pricing](https://weaviate.io/pricing)）。',
+          'Chroma已宣布逐步关停其托管服务Chroma Cloud：据Chroma称，写入已于2026年12月7日停用，读取自2026年12月22日起停用。开源版Chroma仍为Apache 2.0，且Chroma称已签署加入Replit的协议。',
+          `GitHub星标数，取自各项目公开API：Qdrant ${S.zh('qdrant')}，Chroma ${S.zh('chroma')}，Weaviate ${S.zh('weaviate')}。`,
+          'Pinecone运营着一个真实的公开内容创作者联盟计划（[pinecone.io/partners](https://www.pinecone.io/partners/)上有列出）。PromptQuorum在2026年12月22日读取的Weaviate和Qdrant合作伙伴页面上未发现面向个人的联盟计划。PromptQuorum目前未加入任何联盟计划。',
         ],
       },
       howToChoose: {
@@ -2174,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '免费、嵌入式、零服务器，适合爱好者/学习 → Chroma',
             '免费自托管，具备运维能力的技术团队 → Qdrant',
             '生产应用，没有运维余力 → Pinecone Builder（每月20美元固定价）',
-            '企业级/合规要求 → Pinecone Enterprise 或 Weaviate Premium',
+            '企业级/合规要求 → Pinecone Enterprise 或Weaviate Premium',
           ],
         },
         numberedItems: [
@@ -2187,7 +2187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'self-hosted-comparison',
         title: '自托管对比：Qdrant vs Weaviate vs Chroma',
         content: [
-          '**Qdrant、Weaviate和Chroma都是开源的，可免费自托管——Pinecone在任何价位都没有自托管选项，因此不在此表中列出。**这三个可自托管的选项在语言、许可证和部署复杂度上存在显著差异。',
+          '**Qdrant、Weaviate和Chroma都是开源的，可免费自托管——Pinecone没有自托管版本，因此不在此表中列出。**这三个可自托管的选项在语言、许可证和部署复杂度上存在显著差异。',
         ],
         columns: ['数据库', '语言', '许可证', '混合搜索', '安装难度'],
         rows: [
@@ -2203,13 +2203,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pinecone',
         title: 'Pinecone：托管云，无自托管选项',
         content: [
-          '**[Pinecone](https://www.pinecone.io/pricing/)仅提供云端服务——无论价格多少都没有自托管版本——但免费的Starter层和每月20美元的Builder层，使它成为较为省事地获得可用托管向量数据库的方式。**价格于2026年12月22日读取自[pinecone.io/pricing](https://www.pinecone.io/pricing/)。',
+          '**[Pinecone](https://www.pinecone.io/pricing/)仅提供云端服务——没有自托管版本——但免费的Starter层和每月20美元的Builder层，使它成为较为省事地获得可用托管向量数据库的方式。**价格于2026年12月22日读取自[pinecone.io/pricing](https://www.pinecone.io/pricing/)。',
           'Starter（免费）：最多2GB存储，每月200万次写入，每月100万次读取，单一云区域（AWS us-east-1），无月度最低消费。Builder：每月固定20美元，最多10GB存储，每月500万次写入，每月200万次读取，支持AWS、Azure或GCP。Standard：每月50美元最低用量的按量计费，存储每月0.33美元/GB，每百万写入单位4–4.50美元，每百万读取单位16–18美元，超出每月含100GB的出站流量按0.10美元/GB，另有标注300美元额度的3周试用。Enterprise：每月500美元起，单价更高（每百万写入单位6–6.75美元，每百万读取单位24–27美元），99.95%正常运行时间SLA（需年度承诺），含HIPAA，提供更高级别支持。Standard层的HIPAA为每月190美元的附加项；Standard和Enterprise的单价因云和区域而异。定价页面未列出Starter、Builder或Standard的正常运行时间SLA。',
           'Pinecone还提供Bring Your Own Cloud（BYOC）——Pinecone的软件在你自己的云账户和VPC内运行——这是Pinecone最接近自托管的形式，但它是一个定制定价的企业产品，不像Qdrant、Weaviate或Chroma那样有免费或低成本的自托管二进制文件。',
-          'Pinecone为内容创作者和教育者运营着一个真实的公开联盟计划（pinecone.io/partners上有列出，2026年12月22日读取，与其Solution Partner和Referral计划分开）。本页面使用指向Pinecone的普通产品链接，目前没有联盟合作关系——PromptQuorum目前未加入该计划。',
+          'Pinecone为内容创作者和教育者运营着一个真实的公开联盟计划（[pinecone.io/partners](https://www.pinecone.io/partners/)上有列出，2026年12月22日读取，与其Solution Partner和Referral计划分开）。本页面使用指向Pinecone的普通产品链接，目前没有联盟合作关系——PromptQuorum目前未加入该计划。',
         ],
         items: [
-          '仅云端——任何价位都没有自托管选项',
+          '仅云端——没有自托管版本',
           'Starter（免费）：2GB存储、每月200万次写入、每月100万次读取，无最低消费',
           'Builder：每月20美元固定价，10GB存储、每月500万次写入、每月200万次读取',
           'Standard：每月50美元最低消费，无限存储，超出包含量后按量计费',
@@ -2227,7 +2227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Weaviate](https://weaviate.io/pricing)是开源的（BSD-3-Clause核心，部分需密钥的功能另有Weaviate License），自托管免费；Weaviate Cloud在付费Flex方案之前也提供永久免费层（无需信用卡）；定价页面于2026年12月22日读取。**',
           'Weaviate Cloud Free：0美元，1个集合，最多3个租户，100,000个对象，1GB内存，10GB硬盘，尽力而为的可用性，无备份。Flex：每月45美元起，按量付费，共享基础设施，99.5%SLA，备份保留7天。Premium：通过销售（“Contact sales”），预付合同，99.9%SLA（共享）或最高99.95%（专用），HIPAA仅限Dedicated Cloud（AWS）。自托管Weaviate除了自己的基础设施成本外不收取任何费用。据[GitHub上的LICENSE文件](https://github.com/weaviate/weaviate/blob/main/LICENSE)，大部分代码为BSD-3-Clause，但仓库wl/目录中的功能（据Weaviate称，例如分片自恢复和去重备份）仅在持有Weaviate License密钥时运行。',
           `Weaviate的GitHub仓库有${S.zh('weaviate')}星标（GitHub公开API，2026年12月22日读取），是这里三个开源选项中最少的，但仍是一个有定期发布的活跃维护项目。`,
-          'Weaviate有面向企业的合作伙伴生态系统（技术联盟合作伙伴、系统集成商、增值经销商），而非面向个人内容创作者的联盟计划——2026年12月22日读取本页时，未在weaviate.io上找到按推荐计佣的结构。',
+          'Weaviate的[合作伙伴页面](https://weaviate.io/partners)列出了Platform Partners（包括AWS、Google Cloud和Azure）、Technology Partners和系统集成商，并提供“Register a Deal”选项；PromptQuorum在2026年12月22日读取该页面时，未发现联盟计划或按推荐计佣的计划。',
         ],
         items: [
           '自托管：免费，BSD-3-Clause核心（部分功能需Weaviate License密钥），无使用上限',
@@ -2244,7 +2244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Qdrant](https://qdrant.tech/pricing/)是开源的（Apache 2.0），用Rust编写，提供免费的Qdrant Cloud层（0.5 vCPU / 1GB内存 / 4GB硬盘；定价页面于2026年12月22日读取），无固定时间限制，但据Qdrant文档，创建时需要信用卡；不活跃的免费集群会被暂停并在之后删除（见下文）。**自托管在任何规模下都免费——你只需支付自己的基础设施成本。',
           '免费层：0.5 vCPU，1GB内存，4GB硬盘，单节点集群，对部分Qdrant托管模型提供免费云端推理；Qdrant文档称其可容纳约100万个768维向量。Standard：超出免费层后按量计费，专用资源，灵活扩展，99.5%正常运行时间SLA——与Pinecone或Weaviate不同，Qdrant没有公布Standard的固定月度最低消费。Premium：需要最低消费（金额未公布），SSO，私有VPC链接，99.9%（单可用区）或99.95%（多可用区）正常运行时间SLA，7×24支持并提供1小时响应SLA。Hybrid Cloud和Private Cloud：针对数据驻留和监管需求的定制定价。',
           `Qdrant的GitHub仓库有${S.zh('qdrant')}星标（PromptQuorum目录数据，2026年12月22日通过GitHub公开API更新），是三款开源方案中最多的。Qdrant于2026年3月12日宣布完成5000万美元B轮融资（[Qdrant官方公告](https://qdrant.tech/blog/series-b-announcement/)）。`,
-          'Qdrant的合作伙伴页面列出了云基础设施合作伙伴（AWS、Google Cloud、Microsoft Azure、Oracle Cloud、DigitalOcean等用于托管部署的伙伴）和一个初创企业折扣计划，而非面向个人内容创作者的联盟计划。',
+          'Qdrant的[合作伙伴页面](https://qdrant.tech/partners/)列出了AWS、Google Cloud和Microsoft Azure的市场上架信息，以及一个指向初创企业计划（Startup Program）的链接；PromptQuorum在2026年12月22日读取该页面时，未发现联盟计划。',
         ],
         items: [
           '自托管：免费，Apache 2.0，无限制',
@@ -2263,13 +2263,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chroma：嵌入式，适合独立开发者',
         content: [
           '**[Chroma](https://www.trychroma.com/)是开源的（Apache 2.0，Python编写，带Rust核心），可以直接嵌入Python进程内运行，无需独立的数据库服务器，是个人项目或原型的简便路径。**Chroma已宣布逐步关停其托管服务Chroma Cloud。',
-          '据[Chroma的关停通知](https://www.trychroma.com/cloud-wind-down)，Chroma Cloud的写入已于2026年12月7日停用，读取将于2026年12月22日结束；通知称此次过渡仅适用于现有的Chroma Cloud服务，开源版Chroma仍以Apache 2.0提供（通知于2026年12月22日读取）。Chroma原来的定价页面现在会跳转到这份通知，因此这里不列出Chroma Cloud的层级或价格。',
+          '据[Chroma的关停通知](https://www.trychroma.com/cloud-wind-down)，Chroma Cloud的写入已于2026年12月7日停用，读取自2026年12月22日起停用；通知称此次过渡仅适用于现有的Chroma Cloud服务，开源版Chroma仍以Apache 2.0提供（通知于2026年12月22日读取）。Chroma原来的定价页面现在会跳转到这份通知，因此这里不列出Chroma Cloud的层级或价格。',
           'Chroma在[2026年10月23日的公告](https://www.trychroma.com/blog/chroma-joins-replit)中称，已签署加入Replit的正式协议，开源版Chroma将继续。自托管或嵌入式使用仍然免费，本地或单进程使用无需服务器；共享部署也可使用客户端-服务器模式。',
           `Chroma的GitHub仓库有${S.zh('chroma')}星标（PromptQuorum目录数据，2026年12月22日通过GitHub公开API更新）。据Chroma文档，搜索涵盖dense、sparse和hybrid检索以及元数据过滤。`,
         ],
         items: [
           '自托管/嵌入式：免费，Apache 2.0，独立使用无需服务器',
-          'Chroma Cloud：逐步关停——2026年12月7日停止写入，2026年12月22日停止读取（据Chroma）',
+          'Chroma Cloud：逐步关停——2026年12月7日停止写入，自2026年12月22日起停止读取（据Chroma）',
           'Chroma称将加入Replit（2026年10月23日公告）',
           '开源版仍为Apache 2.0；原Cloud定价页面现跳转到关停通知',
           '据Chroma文档的搜索能力：dense、sparse和hybrid，外加元数据过滤',
@@ -2329,7 +2329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: '常见错误',
         mistakes: [
-          { mistake: '为需要数据驻留保证的项目选择Pinecone，而纯托管厂商无法提供这种保证', problem: 'Pinecone没有自托管选项——如果你的合规要求是"数据永远不离开我们控制的基础设施"，Pinecone的标准云层级无法满足，只有其定制定价的BYOC产品接近满足。', fix: '如果数据驻留是硬性要求，使用自托管的Qdrant或Weaviate，或者在假设某个Pinecone层级可行之前，直接与其销售团队评估Pinecone的BYOC选项。' },
+          { mistake: '为需要数据驻留保证的项目选择Pinecone，而纯托管厂商无法提供这种保证', problem: 'Pinecone没有自托管版本——如果你的合规要求是"数据永远不离开我们控制的基础设施"，Pinecone的标准云层级无法满足，只有其定制定价的BYOC产品接近满足。', fix: '如果数据驻留是硬性要求，使用自托管的Qdrant或Weaviate，或者在假设某个Pinecone层级可行之前，直接与其销售团队评估Pinecone的BYOC选项。' },
           { mistake: '假设Weaviate Cloud的免费层和Qdrant或Pinecone一样大', problem: 'Weaviate Cloud的Free方案上限为100,000个对象、1GB内存和10GB磁盘，可用性为尽力而为且不保留备份，因此增长到生产规模的原型会很快超出上限。', fix: '依赖Free方案之前，先将对象数量与100,000的上限对照；一旦需要可用性保证或备份，就为每月45美元的Flex方案做预算，或自托管免费的BSD-3-Clause版本。' },
           { mistake: '自托管时未预留运维时间预算', problem: '"免费自托管"的软件仍需要有人打补丁、监控和备份——只把虚拟机成本当作唯一成本的团队，在计入人工成本后会对实际总额感到意外。', fix: '在假设自托管自动更便宜之前，将完整的自托管估算（虚拟机成本+运维小时数）与托管云的入门层级进行比较——见上文的12个月TCO对比。' },
           { mistake: '将Chroma的嵌入式模式用于多服务生产部署', problem: '嵌入式模式在单个Python进程内运行——不适合需要多个服务同时查询同一向量存储的架构。', fix: '共享或生产部署请使用自己运维的Chroma客户端-服务器模式，或选择其他托管服务：据Chroma称，Chroma Cloud正在逐步关停，因此不要在其上启动新项目。嵌入式模式只留给个人原型和单进程应用。' },
@@ -2341,20 +2341,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           { q: '什么是向量数据库？', a: '向量数据库存储嵌入——由AI模型生成的文本、图像或其他数据的数字表示——并执行相似度搜索，找到与查询嵌入最相关的条目。这个检索步骤是RAG（检索增强生成）背后的核心机制，即在用户问题旁附上检索到的相关上下文，一并提供给语言模型。' },
-          { q: 'Pinecone比Weaviate更好吗？', a: '两者都不是在所有情况下都更好。Pinecone仅提供云端服务、没有自托管选项，如果你想要零基础设施工作会更简单，但如果你需要控制数据驻留则是一种局限。Weaviate同时提供免费自托管版本和托管云选项，灵活性更高，但Weaviate Cloud也有免费层（100,000个对象），付费Flex每月45美元起。' },
+          { q: 'Pinecone比Weaviate更好吗？', a: '两者都不是在所有情况下都更好。Pinecone仅提供云端服务、没有自托管版本，如果你想要零基础设施工作会更简单，但如果你需要控制数据驻留则是一种局限。Weaviate同时提供免费自托管版本和托管云选项，灵活性更高，但Weaviate Cloud也有免费层（100,000个对象），付费Flex每月45美元起。' },
           { q: '存储和查询100万个向量要多少钱？', a: '粗略估算（仅供参考）：Pinecone Standard根据查询量在每月50–150美元左右（接近每月50美元的最低消费）。Weaviate Cloud Flex在这个规模下接近每月45美元的最低消费。自托管的Qdrant或Weaviate在小型虚拟机上运行，基础设施费用约为每月50–80美元，加上运维人工成本，一旦计入人工成本，恰好在100万向量规模下的12个月总额通常会高于托管云——具体原因见上文完整的TCO对比。' },
           {
             q: '如何从Chroma迁移到Qdrant？',
-            a: '使用Chroma的Python客户端导出向量及其元数据（collection.get()并设置include=["embeddings","metadatas","documents"]），然后用Qdrant的Python客户端的upsert()方法批量上传到Qdrant集合，并把Chroma的元数据字段映射到Qdrant的payload结构。Qdrant还提供了[从Chroma迁移的工具](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/)（一个Docker镜像）；据该页面，距离度量默认为euclid，因此请按你的Chroma集合进行设置，另外Chroma Cloud每次请求最多返回300条记录。两者都使用标准嵌入格式，因此向量本身无需转换。',
+            a: '使用Chroma的Python客户端导出向量及其元数据（collection.get()并设置include=["embeddings","metadatas","documents"]），然后用Qdrant的Python客户端的upsert()方法批量上传到Qdrant集合，并把Chroma的元数据字段映射到Qdrant的payload结构。Qdrant还提供了[从Chroma迁移的工具](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/)（一个Docker镜像）；据该页面，距离度量默认为euclid，因此请按你的Chroma集合进行设置，另外据该页面，从Chroma Cloud导出时曾限制为每次请求最多300条记录。两者都使用标准嵌入格式，因此向量本身无需转换。',
           },
           {
             q: 'Qdrant和Weaviate是一样的吗？',
             a: `不是。两者都是支持混合搜索、可自托管的开源向量数据库，但Qdrant用Rust编写（Apache 2.0），Weaviate用Go编写（BSD-3-Clause核心，部分需密钥的功能另有Weaviate License）。Qdrant的GitHub星标更多（${S.zh('qdrant')}对${S.zh('weaviate')}，2026年12月22日读取），并有免费云层（0.5 vCPU/1GB内存/4GB硬盘，需绑定信用卡）；Weaviate在内置向量化和重排序方面有更丰富的模块生态，其免费云层限于100,000个对象。`,
           },
-          { q: 'Pinecone、Weaviate、Qdrant或Chroma有联盟计划吗？', a: 'Pinecone为内容创作者运营着一个真实的公开联盟计划，pinecone.io/partners上有列出，2026年12月22日读取，与其面向企业的Solution Partner和Referral计划分开。Weaviate和Qdrant维护的是面向企业的技术/解决方案/经销商合作伙伴生态系统，而非面向个人的联盟计划。未找到Chroma向量数据库（trychroma.com）的联盟计划。PromptQuorum目前未加入这些计划中的任何一个——本页面的每个链接都只是普通产品链接。' },
+          { q: 'Pinecone、Weaviate、Qdrant或Chroma有联盟计划吗？', a: 'Pinecone为内容创作者运营着一个真实的公开联盟计划，[pinecone.io/partners](https://www.pinecone.io/partners/)上有列出，2026年12月22日读取，与其面向企业的Solution Partner和Referral计划分开。PromptQuorum在2026年12月22日读取的Weaviate、Qdrant和Chroma页面（[weaviate.io](https://weaviate.io/partners)、[qdrant.tech](https://qdrant.tech/partners/)、[trychroma.com](https://www.trychroma.com/)）上未发现联盟计划。PromptQuorum目前未加入这些计划中的任何一个——本页面的每个链接都只是普通产品链接。' },
           {
             q: 'Chroma可以用于生产环境吗？',
-            a: '可以，但不包括其嵌入式单进程模式。你自己运维时，Chroma的客户端-服务器模式支持多服务生产部署。据Chroma称，其托管服务Chroma Cloud正在逐步关停（2026年12月7日停止写入，2026年12月22日停止读取），因此不适合作为新项目的选择。嵌入式模式——Chroma在单个Python进程中运行、无独立服务器——最好只用于个人项目和原型，不要用于共享的生产工作负载。',
+            a: '可以，但不包括其嵌入式单进程模式。你自己运维时，Chroma的客户端-服务器模式支持多服务生产部署。据Chroma称，其托管服务Chroma Cloud正在逐步关停（2026年12月7日停止写入，自2026年12月22日起停止读取），因此不适合作为新项目的选择。嵌入式模式——Chroma在单个Python进程中运行、无独立服务器——最好只用于个人项目和原型，不要用于共享的生产工作负载。',
           },
           { q: '自托管定价和无服务器/托管定价的真正区别是什么？', a: '自托管定价是基础设施成本（虚拟机或服务器）加上你自己用于打补丁、监控和备份的运维时间——没有按查询计费的费用。托管/无服务器定价（Pinecone、Weaviate Cloud、Qdrant Cloud）按月收费加上存储、读取和写入的按量计费费率，由厂商负责所有运维。自托管通常只有在规模足够大、运维人工只占账单的一小部分时，或现有运维团队已经以接近零的边际成本运行该服务器时，才能在纯美元成本上胜出。' },
           {
@@ -2364,7 +2364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '如果我只有几千份文档，还需要向量数据库吗？', a: '可能不需要。在约1万向量以下，如果你已经在使用Postgres，PostgreSQL的pgvector扩展就能很好地处理相似度搜索，无需在技术栈中添加新服务。Pinecone、Weaviate、Qdrant和Chroma这类专用向量数据库，只有在向量数、查询量或过滤复杂度超出pgvector索引能够高效处理的范围时，才能物有所值。' },
           {
             q: 'Chroma Cloud还能用吗？',
-            a: '据Chroma称，不会太久。其[关停通知](https://www.trychroma.com/cloud-wind-down)称，Chroma Cloud的写入已于2026年12月7日停用，读取将于2026年12月22日结束，此变更仅适用于现有的Chroma Cloud服务。开源版Chroma仍以Apache 2.0提供，可以自行托管。Chroma还称已签署加入Replit的协议（[公告](https://www.trychroma.com/blog/chroma-joins-replit)）。两个页面均于2026年12月22日读取。',
+            a: '据Chroma称，已不可用：写入已于2026年12月7日停用，读取自2026年12月22日起停用。其[关停通知](https://www.trychroma.com/cloud-wind-down)还称，此变更仅适用于现有的Chroma Cloud服务。开源版Chroma仍以Apache 2.0提供，可以自行托管。Chroma还称已签署加入Replit的协议（[公告](https://www.trychroma.com/blog/chroma-joins-replit)）。两个页面均于2026年12月22日读取。',
           },
           {
             q: 'Qdrant的免费集群需要信用卡吗？',
@@ -2448,7 +2448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 1, name: 'Pinecone', description: '纯云端托管向量数据库。免费Starter层（2GB）；Builder每月20美元固定价；Standard每月50美元最低用量。' },
         { '@type': 'ListItem', position: 2, name: 'Weaviate', description: '开源（BSD-3-Clause核心，部分需密钥的功能另有Weaviate License），自托管或Weaviate Cloud。免费云层（100,000个对象）；Flex每月45美元起。' },
         { '@type': 'ListItem', position: 3, name: 'Qdrant', description: '开源（Apache 2.0），基于Rust。自托管免费，或使用免费的Qdrant Cloud层（需绑定信用卡，有闲置限制，0.5 vCPU/1GB内存/4GB硬盘）。' },
-        { '@type': 'ListItem', position: 4, name: 'Chroma', description: '开源（Apache 2.0）的嵌入式或客户端-服务器向量数据库。自托管免费；据Chroma称，Chroma Cloud正在逐步关停（读取于2026年12月22日结束）。' },
+        { '@type': 'ListItem', position: 4, name: 'Chroma', description: '开源（Apache 2.0）的嵌入式或客户端-服务器向量数据库。自托管免费；据Chroma称，Chroma Cloud正在逐步关停（读取自2026年12月22日起停用）。' },
       ],
       inLanguage: 'zh',
       url: 'https://www.promptquorum.com/zh/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma',
@@ -2462,8 +2462,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     affiliateDisclosure: true,
     title: 'Pinecone vs Weaviate vs Qdrant vs Chroma: bancos vetoriais comparados (2026)',
-    seoTitle: 'Pinecone vs Weaviate vs Qdrant vs Chroma em 2026',
-    intro: 'Bancos de dados vetoriais armazenam embeddings e executam busca por similaridade para pipelines de RAG (retrieval-augmented generation). Pinecone, Weaviate, Qdrant e Chroma resolvem o mesmo problema com quatro trade-offs diferentes em self-hosting, preços e esforço operacional. Este guia compara preços, licenças e modelos de deploy dos quatro, lidos em 22/12/2026 na página de preços de cada fornecedor e no repositório GitHub de cada projeto, e registra que a Chroma anunciou o encerramento gradual do seu serviço gerenciado Chroma Cloud.',
+    seoTitle: 'Pinecone vs Weaviate vs Qdrant vs Chroma: comparativo 2026',
+    intro: 'Bancos de dados vetoriais armazenam embeddings e executam busca por similaridade para pipelines de RAG (retrieval-augmented generation). Pinecone, Weaviate, Qdrant e Chroma resolvem o mesmo problema com quatro trade-offs diferentes em self-hosting, preços e esforço operacional. Este guia compara preços, licenças e modelos de deploy dos quatro, conforme listados na página de preços de cada fornecedor e no repositório GitHub de cada projeto, e registra que a Chroma anunciou o encerramento gradual do seu serviço gerenciado Chroma Cloud.',
     metaDescription: 'Pinecone ($20/mês Builder), Weaviate Cloud ($45/mês Flex), Qdrant (self-hosting gratuito) e Chroma (open source) comparados para busca RAG em 2026.',
     publishDate: '2026-08-27',
     dateModified: '2026-12-22',
@@ -2479,17 +2479,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'banco de dados vetorial self-hosted',
       'preços do pinecone',
     ],
-    leadAnswerBlock: '**O banco vetorial adequado para RAG depende de você fazer self-hosting ou usar cloud gerenciada: o Qdrant serve a equipes de operações (self-hosting gratuito) e o Pinecone a equipes sem infraestrutura (Builder a $20/mês).**',
+    leadAnswerBlock: '**A escolha para RAG depende de usar self-hosting ou cloud gerenciada: Qdrant para equipes com operações (self-hosting é gratuito), Pinecone sem infraestrutura (Builder a $20 por mês).**',
     quickAnswerTop: {
       pt: {
         question: 'Qual banco de dados vetorial devo usar: Pinecone, Weaviate, Qdrant ou Chroma?',
         answer: 'Use o Qdrant se você consegue fazer self-hosting e quer uma camada gratuita (0,5 vCPU/1GB RAM/4GB de disco; segundo a documentação do Qdrant, criá-la exige cartão de crédito e clusters inativos são suspensos) mais um motor escrito em Rust. Use o Pinecone se quer zero gerenciamento de infraestrutura e aceita um serviço somente em nuvem, com cobrança por uso a partir de $20/mês. Use o Weaviate se quer uma opção híbrida, tanto self-hosted (núcleo BSD-3-Clause) quanto cloud gerenciada (a partir de $45/mês). Use o Chroma se você é desenvolvedor solo ou está prototipando — ele roda embutido em um processo Python, sem nenhum servidor; segundo a Chroma, seu serviço gerenciado Chroma Cloud está sendo encerrado.',
         bullets: [
           'Qdrant: Rust, Apache 2.0, self-hosting gratuito ou camada cloud gratuita (0,5 vCPU/1GB RAM, exige cartão)',
-          'Pinecone: somente cloud, sem opção self-hosted, camada Starter gratuita (2GB de armazenamento), depois $20/mês Builder ou $50/mês Standard',
+          'Pinecone: somente cloud, sem edição self-hosted, camada Starter gratuita (2GB de armazenamento), depois $20/mês Builder ou $50/mês Standard',
           'Weaviate: Go, núcleo BSD-3-Clause mais uma Weaviate License com chave para alguns recursos, self-hosting gratuito ou Weaviate Cloud a partir de $45/mês (Flex)',
-          'Chroma: núcleo Python/Rust, Apache 2.0, self-hosted/embutido gratuito; segundo a Chroma, o Chroma Cloud está sendo encerrado (gravações desativadas em 7 de dezembro de 2026, leituras em 22 de dezembro de 2026)',
-          'Com menos de 10.000 vetores e já usando Postgres: use pgvector em vez de um banco de dados vetorial dedicado',
+          'Chroma: núcleo Python/Rust, Apache 2.0, self-hosted/embutido gratuito; segundo a Chroma, o Chroma Cloud está sendo encerrado (gravações desativadas em 7 de dezembro de 2026, leituras desativadas a partir de 22 de dezembro de 2026)',
+          'Abaixo de cerca de 10.000 vetores e já usando Postgres: use pgvector em vez de um banco de dados vetorial dedicado',
         ],
         updatedDate: '2026-12-22',
       },
@@ -2527,13 +2527,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Um banco de dados vetorial armazena as "impressões digitais" numéricas (embeddings) dos seus documentos para que um app de IA encontre rapidamente os mais relevantes — a parte de retrieval do RAG (retrieval-augmented generation).' },
         ],
         items: [
-          'Qdrant, Weaviate e Chroma são open source e gratuitos para self-hosting. O Pinecone é somente cloud — não existe uma versão self-hosted do Pinecone a nenhum preço.',
-          'O Qdrant Cloud apresenta uma camada gratuita (0,5 vCPU / 1GB RAM / 4GB de disco; página de preços lida em 22/12/2026). Segundo a documentação do Qdrant, criar um cluster gratuito exige adicionar um cartão de crédito (ela diz que você não será cobrado); clusters gratuitos inativos são suspensos após 1 semana e excluídos após 4 semanas.',
+          'Qdrant, Weaviate e Chroma são open source e gratuitos para self-hosting. O Pinecone não tem edição self-hosted; segundo sua página de preços, o Enterprise Bring Your Own Cloud é a opção mais próxima.',
+          'O Qdrant Cloud apresenta uma camada gratuita (0,5 vCPU / 1GB RAM / 4GB de disco). Segundo a documentação do Qdrant, criar um cluster gratuito exige adicionar um cartão de crédito (ela diz que você não será cobrado); clusters gratuitos inativos são suspensos após 1 semana e excluídos após 4 semanas.',
           'O Pinecone Starter é gratuito (2GB de armazenamento, 2M gravações/mês, 1M leituras/mês); as camadas pagas começam em $20/mês fixo (Builder) ou $50/mês de uso mínimo (Standard).',
-          'O Weaviate Cloud tem uma camada "Always free" (sem cartão: 1 coleção, até 3 tenants, 100.000 objetos, 1GB de memória, 10GB de disco, disponibilidade de melhor esforço). A camada Flex paga começa em $45/mês; a Premium é vendida via vendas, com contrato pré-pago (weaviate.io/pricing, lido em 22/12/2026).',
-          'A Chroma anunciou o encerramento gradual do seu serviço gerenciado Chroma Cloud: segundo a Chroma, as gravações foram desativadas em 7 de dezembro de 2026 e as leituras terminam em 22 de dezembro de 2026. O Chroma open source continua Apache 2.0, e a Chroma afirma ter assinado um acordo para se juntar à Replit.',
-          `Estrelas no GitHub, lidas em 22/12/2026 via a API pública de cada projeto: Qdrant ${S.pt('qdrant')}, Chroma ${S.pt('chroma')}, Weaviate ${S.pt('weaviate')}.`,
-          'O Pinecone opera um programa de afiliados público real para criadores de conteúdo (listado em pinecone.io/partners, lido em 22/12/2026) — Weaviate e Qdrant têm apenas programas de parceiros/revendedores voltados a empresas, sem programa de afiliados individual. A PromptQuorum não está atualmente inscrita em nenhum desses programas.',
+          'O Weaviate Cloud tem uma camada "Always free" (sem cartão: 1 coleção, até 3 tenants, 100.000 objetos, 1GB de memória, 10GB de disco, disponibilidade de melhor esforço). A camada Flex paga começa em $45/mês; a Premium é vendida via vendas, com contrato pré-pago ([weaviate.io/pricing](https://weaviate.io/pricing)).',
+          'A Chroma anunciou o encerramento gradual do seu serviço gerenciado Chroma Cloud: segundo a Chroma, as gravações foram desativadas em 7 de dezembro de 2026 e as leituras estão desativadas desde 22 de dezembro de 2026. O Chroma open source continua Apache 2.0, e a Chroma afirma ter assinado um acordo para se juntar à Replit.',
+          `Estrelas no GitHub, via a API pública de cada projeto: Qdrant ${S.pt('qdrant')}, Chroma ${S.pt('chroma')}, Weaviate ${S.pt('weaviate')}.`,
+          'O Pinecone opera um programa de afiliados público real para criadores de conteúdo (listado em [pinecone.io/partners](https://www.pinecone.io/partners/)). A PromptQuorum não encontrou programa de afiliados individual nas páginas de parceiros do Weaviate e do Qdrant lidas em 22/12/2026. A PromptQuorum não está atualmente inscrita em nenhum programa de afiliados.',
         ],
       },
       howToChoose: {
@@ -2576,7 +2576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'self-hosted-comparison',
         title: 'Comparação self-hosted: Qdrant vs Weaviate vs Chroma',
         content: [
-          '**Qdrant, Weaviate e Chroma são todos open source e gratuitos para self-hosting — o Pinecone não tem opção self-hosted a nenhum preço, por isso está excluído desta tabela.** As três opções self-hosteáveis diferem significativamente em linguagem, licença e complexidade de deploy.',
+          '**Qdrant, Weaviate e Chroma são todos open source e gratuitos para self-hosting — o Pinecone não tem edição self-hosted, por isso está excluído desta tabela.** As três opções self-hosteáveis diferem significativamente em linguagem, licença e complexidade de deploy.',
         ],
         columns: ['Banco de dados', 'Linguagem', 'Licença', 'Busca híbrida', 'Dificuldade de configuração'],
         rows: [
@@ -2592,13 +2592,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pinecone',
         title: 'Pinecone: cloud gerenciada, sem self-hosting',
         content: [
-          '**O [Pinecone](https://www.pinecone.io/pricing/) é somente em nuvem — não existe versão self-hosted a nenhum preço — mas sua camada Starter gratuita e a camada Builder de $20/mês o tornam uma forma de baixo atrito de ter um banco vetorial gerenciado funcionando.** Preços lidos em [pinecone.io/pricing](https://www.pinecone.io/pricing/) em 22/12/2026.',
+          '**O [Pinecone](https://www.pinecone.io/pricing/) é somente em nuvem — não existe edição self-hosted — mas sua camada Starter gratuita e a camada Builder de $20/mês o tornam uma forma de baixo atrito de ter um banco vetorial gerenciado funcionando.** Preços lidos em [pinecone.io/pricing](https://www.pinecone.io/pricing/) em 22/12/2026.',
           'Starter (gratuita): até 2GB de armazenamento, 2 M de gravações/mês, 1 M de leituras/mês, uma única região de nuvem (AWS us-east-1), sem mínimo mensal. Builder: $20/mês fixos, até 10GB de armazenamento, 5 M de gravações/mês, 2 M de leituras/mês, em AWS, Azure ou GCP. Standard: cobrança por uso com mínimo de $50/mês, armazenamento a $0,33/GB/mês, $4–$4,50 por milhão de unidades de gravação, $16–$18 por milhão de unidades de leitura, saída de dados a $0,10/GB acima dos 100GB/mês incluídos, mais um teste de 3 semanas com $300 em créditos. Enterprise: mínimo de $500/mês, tarifas unitárias maiores ($6–$6,75 por milhão de unidades de gravação, $24–$27 por milhão de unidades de leitura), SLA de disponibilidade de 99,95% (com compromisso anual), HIPAA incluído e suporte de nível superior. No Standard, o HIPAA é um adicional de $190/mês; os preços unitários de Standard e Enterprise variam conforme a nuvem e a região. A página de preços não lista SLA de disponibilidade para Starter, Builder nem Standard.',
           'O Pinecone também oferece Bring Your Own Cloud (BYOC) — o software do Pinecone roda dentro da sua própria conta cloud e VPC — o mais próximo que o Pinecone chega de self-hosting, mas é um produto empresarial com preço personalizado, não um binário self-hosted gratuito ou de baixo custo como Qdrant, Weaviate ou Chroma.',
-          'O Pinecone opera um programa de afiliados público real para criadores de conteúdo e educadores (listado em pinecone.io/partners, lido em 22/12/2026, separado de seus programas Solution Partner e Referral). Esta página usa links de produto simples para o Pinecone sem relação de afiliado atual — a PromptQuorum não está atualmente inscrita nesse programa.',
+          'O Pinecone opera um programa de afiliados público real para criadores de conteúdo e educadores (listado em [pinecone.io/partners](https://www.pinecone.io/partners/), lido em 22/12/2026, separado de seus programas Solution Partner e Referral). Esta página usa links de produto simples para o Pinecone sem relação de afiliado atual — a PromptQuorum não está atualmente inscrita nesse programa.',
         ],
         items: [
-          'Somente cloud — sem opção self-hosted a nenhum preço',
+          'Somente cloud — sem edição self-hosted',
           'Starter (gratuito): 2GB de armazenamento, 2M gravações/mês, 1M leituras/mês, sem mínimo',
           'Builder: $20/mês fixo, 10GB de armazenamento, 5M gravações/mês, 2M leituras/mês',
           'Standard: $50/mês mínimo, armazenamento ilimitado, uso além do volume incluído',
@@ -2616,7 +2616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O [Weaviate](https://weaviate.io/pricing) é open source (núcleo BSD-3-Clause, mais uma Weaviate License separada para alguns recursos com chave) e gratuito para self-hosting, e o Weaviate Cloud também oferece uma camada sempre gratuita (sem cartão de crédito) antes do plano Flex pago; página de preços lida em 22/12/2026.**',
           'Weaviate Cloud Free: $0, 1 coleção, até 3 tenants, 100.000 objetos, 1GB de memória, 10GB de disco, disponibilidade de melhor esforço, sem backups. Flex: a partir de $45/mês, pagamento por uso, infraestrutura compartilhada, SLA de 99,5%, 7 dias de retenção de backups. Premium: via vendas ("Contact sales") com contrato pré-pago, SLA de 99,9% (compartilhado) ou até 99,95% (dedicado), HIPAA somente no Dedicated Cloud (AWS). O Weaviate self-hosted não custa nada além da sua própria infraestrutura. Segundo o [arquivo LICENSE no GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE), a maior parte do código é BSD-3-Clause, mas os recursos do diretório wl/ do repositório (por exemplo, autorrecuperação de shards e backups deduplicados, segundo o Weaviate) só funcionam com uma chave da Weaviate License.',
           `O repositório GitHub do Weaviate mostra ${S.pt('weaviate')} estrelas (API pública do GitHub, lida em 22/12/2026), a menor contagem das três opções open source aqui, embora continue sendo um projeto mantido ativamente, com lançamentos regulares.`,
-          'O Weaviate tem um ecossistema de parceiros voltado a empresas (Technology Alliance Partners, integradores de sistemas, revendedores de valor agregado), em vez de um programa de afiliados para criadores de conteúdo individuais — nenhuma estrutura de comissão por indicação foi encontrada em weaviate.io ao ler esta página em 22/12/2026.',
+          'A [página de parceiros](https://weaviate.io/partners) do Weaviate lista Platform Partners (incluindo AWS, Google Cloud e Azure), Technology Partners e integradores de sistemas, além de uma opção "Register a Deal"; a PromptQuorum não encontrou programa de afiliados nem de comissão por indicação nessa página em 22/12/2026.',
         ],
         items: [
           'Self-hosted: gratuito, núcleo BSD-3-Clause (alguns recursos exigem uma chave da Weaviate License), sem limite de uso',
@@ -2633,7 +2633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O [Qdrant](https://qdrant.tech/pricing/) é open source (Apache 2.0), escrito em Rust, e tem uma camada gratuita do Qdrant Cloud (0,5 vCPU / 1GB RAM / 4GB de disco; página de preços lida em 22/12/2026) sem limite de tempo fixo, mas, segundo a documentação do Qdrant, criá-la exige cartão de crédito; clusters gratuitos inativos são suspensos e depois excluídos (veja abaixo).** O self-hosting é gratuito em qualquer escala — você paga apenas a sua própria infraestrutura.',
           'Camada gratuita: 0,5 vCPU, 1GB RAM, 4GB de disco, cluster de nó único, inferência em nuvem gratuita com modelos selecionados hospedados pelo Qdrant; a documentação do Qdrant a descreve como capaz de comportar cerca de 1 M de vetores de 768 dimensões. Standard: preços por uso além da camada gratuita, recursos dedicados, escalabilidade flexível, SLA de disponibilidade de 99,5% — ao contrário de Pinecone ou Weaviate, o Qdrant não publica um mínimo mensal fixo para o Standard. Premium: gasto mínimo exigido (valor não divulgado), SSO, links VPC privados, SLA de disponibilidade de 99,9% (AZ única) ou 99,95% (multi-AZ), suporte 24/7 com tempo de resposta de 1 hora. Hybrid Cloud e Private Cloud: preços personalizados para necessidades de residência de dados e regulatórias.',
           `O repositório GitHub do Qdrant mostra ${S.pt('qdrant')} estrelas (dados do diretório da PromptQuorum, atualizados pela API pública do GitHub em 22/12/2026), a maior contagem entre as três opções open source. O Qdrant anunciou em 12/03/2026 uma rodada Série B de $50M ([anúncio do Qdrant](https://qdrant.tech/blog/series-b-announcement/)).`,
-          'A página de parceiros do Qdrant lista parceiros de infraestrutura cloud (AWS, Google Cloud, Microsoft Azure, Oracle Cloud, DigitalOcean e outros para deploy gerenciado) e um programa de desconto para startups, não um programa de afiliados individual para criadores de conteúdo.',
+          'A [página de parceiros](https://qdrant.tech/partners/) do Qdrant lista presenças nos marketplaces da AWS, do Google Cloud e do Microsoft Azure e um link para um Startup Program; a PromptQuorum não encontrou programa de afiliados nessa página em 22/12/2026.',
         ],
         items: [
           'Self-hosted: gratuito, Apache 2.0, ilimitado',
@@ -2652,13 +2652,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chroma: embutido, ideal para desenvolvedor solo',
         content: [
           '**O [Chroma](https://www.trychroma.com/) é open source (Apache 2.0, Python com núcleo Rust) e roda embutido diretamente dentro de um processo Python, sem servidor de banco de dados separado, um caminho simples para um projeto solo ou protótipo.** A Chroma anunciou o encerramento gradual do seu serviço gerenciado, o Chroma Cloud.',
-          'Segundo o [aviso de encerramento da Chroma](https://www.trychroma.com/cloud-wind-down), as gravações no Chroma Cloud foram desativadas em 7 de dezembro de 2026 e as leituras terminam em 22 de dezembro de 2026; o aviso diz que a transição se aplica apenas ao serviço Chroma Cloud existente e que o Chroma open source continua disponível sob Apache 2.0 (aviso lido em 22/12/2026). A antiga página de preços da Chroma agora redireciona para esse aviso, por isso nenhuma camada ou preço do Chroma Cloud é listado aqui.',
+          'Segundo o [aviso de encerramento da Chroma](https://www.trychroma.com/cloud-wind-down), as gravações no Chroma Cloud foram desativadas em 7 de dezembro de 2026 e as leituras estão desativadas desde 22 de dezembro de 2026; o aviso diz que a transição se aplica apenas ao serviço Chroma Cloud existente e que o Chroma open source continua disponível sob Apache 2.0 (aviso lido em 22/12/2026). A antiga página de preços da Chroma agora redireciona para esse aviso, por isso nenhuma camada ou preço do Chroma Cloud é listado aqui.',
           'No [anúncio de 23 de outubro de 2026](https://www.trychroma.com/blog/chroma-joins-replit), a Chroma disse ter assinado um acordo definitivo para se juntar à Replit e que o Chroma open source continuará. O uso self-hosted ou embutido continua gratuito, sem servidor para uso local ou de processo único; há também um modo cliente-servidor para deploys compartilhados.',
           `O repositório GitHub do Chroma mostra ${S.pt('chroma')} estrelas (dados do diretório da PromptQuorum, atualizados pela API pública do GitHub em 22/12/2026). Segundo a documentação da Chroma, a busca cobre consultas dense, sparse e híbridas, além de filtragem por metadados.`,
         ],
         items: [
           'Self-hosted/embutido: gratuito, Apache 2.0, sem servidor necessário para uso solo',
-          'Chroma Cloud: encerramento gradual — gravações desativadas em 7 de dezembro de 2026, leituras em 22 de dezembro de 2026 (segundo a Chroma)',
+          'Chroma Cloud: encerramento gradual — gravações desativadas em 7 de dezembro de 2026, leituras desativadas a partir de 22 de dezembro de 2026 (segundo a Chroma)',
           'A Chroma afirma que está se juntando à Replit (anúncio de 23 de outubro de 2026)',
           'O open source continua Apache 2.0; a antiga página de preços do Cloud redireciona para o aviso de encerramento',
           'Busca segundo a doc da Chroma: dense, sparse e híbrida, mais filtragem por metadados',
@@ -2690,7 +2690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Weaviate self-hosted em uma VM pequena', content: 'Dimensionamento de VM similar ao Qdrant, mas o sistema de módulos do Weaviate (vetorizadores, reranking) adiciona um tempo de configuração modesto no primeiro mês — reserve 2–3 horas adicionais de configuração única. A carga de operação contínua é comparável ao Qdrant. Total estimado em 12 meses: aproximadamente $2.550–$4.700, próximo do número do Qdrant com um custo de configuração inicial ligeiramente maior.' },
           { title: 'Pinecone Standard (gerenciado)', content: 'Com 1M de vetores (~3GB, abaixo da taxa de armazenamento de $0,33/GB/mês) mais volume moderado de leitura/gravação, uma carga de produção pequena tipicamente fica perto ou ligeiramente acima do mínimo de $50/mês do Standard — conte com $50–150/mês dependendo do volume de consultas. Nenhuma mão de obra de operação necessária. Total estimado em 12 meses: aproximadamente $600–$1.800, mais tempo de configuração e manutenção quase nulo.' },
           { title: 'Weaviate Cloud Flex (gerenciado)', content: 'Com 1M de vetores, o uso tipicamente fica perto do mínimo Flex de $45/mês, exceto com volume de consultas alto. Total estimado em 12 meses: aproximadamente $540–$700, mais mão de obra de operação quase nula, em ordem de grandeza similar à estimativa gerenciada do Pinecone.' },
-          { title: 'O que essa comparação realmente mostra', content: 'Especificamente com 1 M de vetores, a cloud gerenciada (Pinecone Standard ou Weaviate Flex) costuma ser mais barata em dólares brutos do que o self-hosting quando o trabalho de operação é contado com honestidade — o ponto de virada em que o self-hosting vence em custo costuma ficar bem acima de 1 M de vetores, ou quando uma equipe de operações existente já roda a VM para outras cargas com custo marginal quase nulo. Segundo a documentação do Qdrant, sua camada cloud gratuita (0,5 vCPU/1GB RAM) comporta cerca de 1 M de vetores de 768 dimensões, mas sem recursos dedicados e com limites por inatividade — trate-a como uma camada gratuita para desenvolvimento e testes, não como o cenário de produção desta comparação.' },
+          { title: 'O que essa comparação realmente mostra', content: 'Especificamente com 1 M de vetores, a cloud gerenciada (Pinecone Standard ou Weaviate Flex) costuma ser mais barata em dólares brutos do que o self-hosting quando o trabalho de operação é contado — o ponto de virada em que o self-hosting vence em custo costuma ficar bem acima de 1 M de vetores, ou quando uma equipe de operações existente já roda a VM para outras cargas com custo marginal quase nulo. Segundo a documentação do Qdrant, sua camada cloud gratuita (0,5 vCPU/1GB RAM) comporta cerca de 1 M de vetores de 768 dimensões, mas sem recursos dedicados e com limites por inatividade — trate-a como uma camada gratuita para desenvolvimento e testes, não como o cenário de produção desta comparação.' },
         ],
       },
       whichToUse: {
@@ -2718,7 +2718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: 'Erros comuns',
         mistakes: [
-          { mistake: 'Escolher o Pinecone para um projeto que precisa de garantias de residência de dados que um fornecedor exclusivamente gerenciado não pode dar', problem: 'O Pinecone não tem opção self-hosted — se seu requisito de conformidade é "os dados nunca saem de uma infraestrutura que controlamos", as camadas cloud padrão do Pinecone não conseguem atender isso, e apenas seu produto BYOC com preço personalizado chega perto.', fix: 'Use Qdrant ou Weaviate self-hosted se residência de dados é um requisito rígido, ou avalie diretamente a opção BYOC do Pinecone com a equipe de vendas deles antes de assumir que alguma camada do Pinecone funciona.' },
+          { mistake: 'Escolher o Pinecone para um projeto que precisa de garantias de residência de dados que um fornecedor exclusivamente gerenciado não pode dar', problem: 'O Pinecone não tem edição self-hosted — se seu requisito de conformidade é "os dados nunca saem de uma infraestrutura que controlamos", as camadas cloud padrão do Pinecone não conseguem atender isso, e apenas seu produto BYOC com preço personalizado chega perto.', fix: 'Use Qdrant ou Weaviate self-hosted se residência de dados é um requisito rígido, ou avalie diretamente a opção BYOC do Pinecone com a equipe de vendas deles antes de assumir que alguma camada do Pinecone funciona.' },
           { mistake: 'Assumir que a camada gratuita do Weaviate Cloud é tão grande quanto a do Qdrant ou do Pinecone', problem: 'O plano Free do Weaviate Cloud é limitado a 100.000 objetos, 1GB de memória e 10GB de disco, com disponibilidade de melhor esforço e sem retenção de backups, então um protótipo que cresça para escala de produção vai ultrapassá-lo.', fix: 'Compare sua contagem de objetos com o limite de 100.000 antes de depender do plano Free, e reserve orçamento para o plano Flex de $45/mês (ou faça self-hosting da versão gratuita BSD-3-Clause) quando precisar de garantias de disponibilidade ou backups.' },
           { mistake: 'Fazer self-hosting sem orçar tempo de operações', problem: 'Software "gratuito para self-hosting" ainda precisa de alguém para aplicar patches, monitorar e fazer backup — equipes que tratam o custo da VM como o único custo se surpreendem com o total real depois que a mão de obra é contada.', fix: 'Compare a estimativa self-hosted completa (custo de VM + horas de operações) com a camada de entrada da cloud gerenciada antes de assumir que self-hosting é automaticamente mais barato — veja a comparação de TCO de 12 meses acima.' },
           { mistake: 'Usar o modo embutido do Chroma para um deploy de produção multisserviço', problem: 'O modo embutido roda dentro de um único processo Python — não se encaixa em uma arquitetura onde múltiplos serviços precisam consultar o mesmo armazenamento vetorial simultaneamente.', fix: 'Use o modo cliente-servidor do Chroma para deploys compartilhados ou de produção que você mesmo opera, ou escolha outro serviço gerenciado: segundo a Chroma, o Chroma Cloud está sendo encerrado, então não inicie novos projetos nele. Reserve o modo embutido para protótipos solo e apps de processo único.' },
@@ -2730,20 +2730,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'O que é um banco de dados vetorial?', a: 'Um banco de dados vetorial armazena embeddings — representações numéricas de texto, imagens ou outros dados geradas por um modelo de IA — e executa busca por similaridade para encontrar as entradas mais relevantes em relação a um embedding de consulta. Essa etapa de retrieval é o mecanismo central por trás do RAG (retrieval-augmented generation), em que um modelo de linguagem recebe contexto relevante recuperado ao lado da pergunta do usuário.' },
-          { q: 'O Pinecone é melhor que o Weaviate?', a: 'Nenhum dos dois é melhor em toda situação. O Pinecone é somente cloud, sem opção self-hosted, o que é mais simples se você quer zero trabalho de infraestrutura, mas uma limitação se você precisa de controle sobre residência de dados. O Weaviate oferece tanto uma versão self-hosted gratuita quanto uma opção de cloud gerenciada, dando mais flexibilidade, mas o Weaviate Cloud também tem uma camada gratuita (100.000 objetos), com Flex pago a partir de $45/mês.' },
+          { q: 'O Pinecone é melhor que o Weaviate?', a: 'Nenhum dos dois é melhor em toda situação. O Pinecone é somente cloud, sem edição self-hosted, o que é mais simples se você quer zero trabalho de infraestrutura, mas uma limitação se você precisa de controle sobre residência de dados. O Weaviate oferece tanto uma versão self-hosted gratuita quanto uma opção de cloud gerenciada, dando mais flexibilidade, mas o Weaviate Cloud também tem uma camada gratuita (100.000 objetos), com Flex pago a partir de $45/mês.' },
           { q: 'Quanto custa armazenar e consultar 1 milhão de vetores?', a: 'Estimativas aproximadas (ilustrativas): o Pinecone Standard fica em torno de $50–150/mês dependendo do volume de consultas (perto do mínimo de $50/mês). O Weaviate Cloud Flex fica perto do seu mínimo de $45/mês nessa escala. Qdrant ou Weaviate self-hosted em uma VM pequena custam aproximadamente $50–80/mês em infraestrutura mais mão de obra de operações, o que tipicamente torna o total em 12 meses mais alto que a cloud gerenciada em exatamente 1M de vetores uma vez contada a mão de obra — veja a comparação completa de TCO acima para o raciocínio.' },
           {
             q: 'Como migro do Chroma para o Qdrant?',
-            a: 'Exporte os vetores e seus metadados do Chroma com o cliente Python dele (collection.get() com include=["embeddings","metadatas","documents"]) e depois envie-os em lotes para uma coleção do Qdrant com o método upsert() do cliente Python do Qdrant, mapeando os campos de metadados do Chroma para a estrutura de payload do Qdrant. O Qdrant também documenta uma [ferramenta de migração do Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (uma imagem Docker); segundo essa página, a métrica de distância é euclid por padrão, então ajuste-a para corresponder à sua coleção do Chroma, e o Chroma Cloud retorna no máximo 300 registros por requisição. Ambos usam formatos de embedding padrão, então os vetores em si não precisam de transformação.',
+            a: 'Exporte os vetores e seus metadados do Chroma com o cliente Python dele (collection.get() com include=["embeddings","metadatas","documents"]) e depois envie-os em lotes para uma coleção do Qdrant com o método upsert() do cliente Python do Qdrant, mapeando os campos de metadados do Chroma para a estrutura de payload do Qdrant. O Qdrant também documenta uma [ferramenta de migração do Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (uma imagem Docker); segundo essa página, a métrica de distância é euclid por padrão, então ajuste-a para corresponder à sua coleção do Chroma, e, segundo essa página, as exportações de uma origem Chroma Cloud eram limitadas a 300 registros por requisição. Ambos usam formatos de embedding padrão, então os vetores em si não precisam de transformação.',
           },
           {
             q: 'O Qdrant é a mesma coisa que o Weaviate?',
             a: `Não. Ambos são bancos vetoriais open source e self-hostáveis com busca híbrida, mas o Qdrant é escrito em Rust (Apache 2.0) e o Weaviate em Go (núcleo BSD-3-Clause, com uma Weaviate License separada para alguns recursos com chave). O Qdrant tem mais estrelas no GitHub (${S.pt('qdrant')} contra ${S.pt('weaviate')}, lido em 22/12/2026) e uma camada cloud gratuita (0,5 vCPU/1GB RAM/4GB de disco, exige cartão de crédito); o Weaviate tem um ecossistema de módulos mais amplo para vetorização e reranking integrados, e sua própria camada cloud gratuita é limitada a 100.000 objetos.`,
           },
-          { q: 'Pinecone, Weaviate, Qdrant ou Chroma têm programas de afiliados?', a: 'O Pinecone opera um programa de afiliados público real para criadores de conteúdo, listado em pinecone.io/partners, lido em 22/12/2026, separado de seus programas Solution Partner e Referral voltados a empresas. Weaviate e Qdrant mantêm ecossistemas de parceiros de tecnologia/solução/revenda voltados a empresas em vez de programas de afiliados individuais. Nenhum programa de afiliados foi encontrado para o banco de dados vetorial do Chroma ([trychroma.com](https://trychroma.com)). A PromptQuorum não está atualmente inscrita em nenhum desses programas — cada link nesta página é um simples link de produto.' },
+          { q: 'Pinecone, Weaviate, Qdrant ou Chroma têm programas de afiliados?', a: 'O Pinecone opera um programa de afiliados público real para criadores de conteúdo, listado em [pinecone.io/partners](https://www.pinecone.io/partners/), lido em 22/12/2026, separado de seus programas Solution Partner e Referral voltados a empresas. A PromptQuorum não encontrou programa de afiliados nas páginas do Weaviate, do Qdrant e da Chroma lidas em 22/12/2026 ([weaviate.io](https://weaviate.io/partners), [qdrant.tech](https://qdrant.tech/partners/), [trychroma.com](https://www.trychroma.com/)). A PromptQuorum não está atualmente inscrita em nenhum desses programas — cada link nesta página é um simples link de produto.' },
           {
             q: 'O Chroma pode ser usado em produção?',
-            a: 'Sim, fora do seu modo embutido de processo único. O modo cliente-servidor do Chroma oferece suporte a deploys de produção com vários serviços quando você mesmo o opera. Segundo a Chroma, seu serviço gerenciado Chroma Cloud está sendo encerrado (gravações desativadas em 7 de dezembro de 2026, leituras terminam em 22 de dezembro de 2026), portanto não é uma opção para novos projetos. O modo embutido — o Chroma roda em um único processo Python, sem servidor separado — deve ficar restrito a projetos solo e protótipos, não a cargas de produção compartilhadas.',
+            a: 'Sim, fora do seu modo embutido de processo único. O modo cliente-servidor do Chroma oferece suporte a deploys de produção com vários serviços quando você mesmo o opera. Segundo a Chroma, seu serviço gerenciado Chroma Cloud está sendo encerrado (gravações desativadas em 7 de dezembro de 2026, leituras desativadas a partir de 22 de dezembro de 2026), portanto não é uma opção para novos projetos. O modo embutido — o Chroma roda em um único processo Python, sem servidor separado — deve ficar restrito a projetos solo e protótipos, não a cargas de produção compartilhadas.',
           },
           { q: 'Qual é a diferença real entre preços self-hosted e serverless/gerenciado?', a: 'O preço self-hosted é o custo de infraestrutura (uma VM ou servidor) mais seu próprio tempo de operações para patches, monitoramento e backups — sem taxas por consulta. O preço gerenciado/serverless (Pinecone, Weaviate Cloud, Qdrant Cloud) cobra uma taxa mensal mais taxas por uso de armazenamento, leituras e gravações, com o fornecedor cuidando de toda a operação. O self-hosting tende a vencer em custo bruto em dólares apenas quando o volume é grande o suficiente para que a mão de obra de operações seja uma fração pequena da fatura, ou quando uma equipe de operações existente já opera o servidor a custo marginal quase nulo.' },
           {
@@ -2753,7 +2753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Preciso de um banco de dados vetorial se tenho apenas alguns milhares de documentos?', a: 'Provavelmente não. Abaixo de aproximadamente 10.000 vetores, a extensão pgvector para PostgreSQL lida bem com busca por similaridade se você já usa Postgres, sem adicionar um novo serviço ao seu stack. Bancos de dados vetoriais dedicados como Pinecone, Weaviate, Qdrant e Chroma se pagam operacionalmente uma vez que o número de vetores, o volume de consultas ou a complexidade de filtragem superam o que a indexação do pgvector consegue lidar eficientemente.' },
           {
             q: 'O Chroma Cloud ainda está disponível?',
-            a: 'Não por muito tempo, segundo a Chroma. O [aviso de encerramento](https://www.trychroma.com/cloud-wind-down) diz que as gravações no Chroma Cloud foram desativadas em 7 de dezembro de 2026 e que as leituras terminam em 22 de dezembro de 2026, e que a mudança se aplica apenas ao serviço Chroma Cloud existente. O Chroma open source continua disponível sob Apache 2.0 e pode ser hospedado por conta própria. A Chroma também afirma ter assinado um acordo para se juntar à Replit ([anúncio](https://www.trychroma.com/blog/chroma-joins-replit)). Ambas as páginas foram lidas em 22/12/2026.',
+            a: 'Não, segundo a Chroma: as gravações foram desativadas em 7 de dezembro de 2026 e as leituras estão desativadas desde 22 de dezembro de 2026. O [aviso de encerramento](https://www.trychroma.com/cloud-wind-down) diz ainda que a mudança se aplica apenas ao serviço Chroma Cloud existente. O Chroma open source continua disponível sob Apache 2.0 e pode ser hospedado por conta própria. A Chroma também afirma ter assinado um acordo para se juntar à Replit ([anúncio](https://www.trychroma.com/blog/chroma-joins-replit)). Ambas as páginas foram lidas em 22/12/2026.',
           },
           {
             q: 'O cluster gratuito do Qdrant exige cartão de crédito?',
@@ -2837,7 +2837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 1, name: 'Pinecone', description: 'Banco de dados vetorial gerenciado, somente cloud. Camada Starter gratuita (2GB); Builder $20/mês fixo; Standard $50/mês de uso mínimo.' },
         { '@type': 'ListItem', position: 2, name: 'Weaviate', description: 'Open source (núcleo BSD-3-Clause, Weaviate License para alguns recursos com chave), self-hosted ou Weaviate Cloud. Camada cloud gratuita (100.000 objetos); Flex a partir de $45/mês no mínimo.' },
         { '@type': 'ListItem', position: 3, name: 'Qdrant', description: 'Open source (Apache 2.0), baseado em Rust. Self-hosting gratuito ou uma camada gratuita do Qdrant Cloud (exige cartão de crédito, limites por inatividade, 0,5 vCPU/1GB RAM/4GB de disco).' },
-        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'Banco vetorial open source (Apache 2.0), embutido ou cliente-servidor. Self-hosting gratuito; segundo a Chroma, o Chroma Cloud está sendo encerrado (leituras até 22 de dezembro de 2026).' },
+        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'Banco vetorial open source (Apache 2.0), embutido ou cliente-servidor. Self-hosting gratuito; segundo a Chroma, o Chroma Cloud está sendo encerrado (leituras desativadas a partir de 22 de dezembro de 2026).' },
       ],
       inLanguage: 'pt-BR',
       url: 'https://www.promptquorum.com/pt/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma',
@@ -2852,7 +2852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     title: 'Pinecone مقابل Weaviate مقابل Qdrant مقابل Chroma: مقارنة قواعد البيانات المتجهية (2026)',
     seoTitle: 'مقارنة Pinecone وWeaviate وQdrant وChroma (2026)',
-    intro: 'تخزّن قواعد البيانات المتجهية التضمينات (embeddings) وتجري البحث بالتشابه لخطوط RAG (التوليد المعزَّز بالاسترجاع). تحل Pinecone وWeaviate وQdrant وChroma المشكلة نفسها بأربع مفاضلات مختلفة في الاستضافة الذاتية والأسعار والجهد التشغيلي. يقارن هذا الدليل الأسعار والتراخيص ونماذج النشر لدى الأربعة، وقد قُرئت في 22/12/2026 من صفحة أسعار كل مزوّد ومن مستودع GitHub لكل مشروع، ويذكر أن Chroma أعلنت إيقاف خدمتها المُدارة Chroma Cloud تدريجياً.',
+    intro: 'تخزّن قواعد البيانات المتجهية التضمينات (embeddings) وتجري البحث بالتشابه لخطوط RAG (التوليد المعزَّز بالاسترجاع). تحل Pinecone وWeaviate وQdrant وChroma المشكلة نفسها بأربع مفاضلات مختلفة في الاستضافة الذاتية والأسعار والجهد التشغيلي. يقارن هذا الدليل الأسعار والتراخيص ونماذج النشر لدى الأربعة، كما هي مدرجة في صفحة أسعار كل مزوّد وفي مستودع GitHub لكل مشروع، ويذكر أن Chroma أعلنت إيقاف خدمتها المُدارة Chroma Cloud تدريجياً.',
     metaDescription: 'مقارنة Pinecone (20$/شهرياً Builder) وWeaviate Cloud (45$/شهرياً Flex) وQdrant (استضافة ذاتية مجانية) وChroma (مفتوح المصدر) لـ RAG في 2026.',
     publishDate: '2026-08-27',
     dateModified: '2026-12-22',
@@ -2875,10 +2875,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'استخدم Qdrant إذا كان بإمكانك الاستضافة الذاتية وتريد طبقة مجانية (0.5 vCPU/1GB RAM/4GB قرص؛ وبحسب وثائق Qdrant يلزم بطاقة ائتمان لإنشائها وتُعلَّق العناقيد غير النشطة) إضافةً إلى محرك مكتوب بلغة Rust. واستخدم Pinecone إذا كنت تريد إدارة بنية تحتية بصفر جهد وتقبل خدمة سحابية فقط بفوترة حسب الاستخدام ابتداءً من 20$/شهرياً. واستخدم Weaviate إذا كنت تريد خياراً هجيناً بين الاستضافة الذاتية (نواة BSD-3-Clause) والسحابة المُدارة (من 45$/شهرياً). واستخدم Chroma إذا كنت مطوراً منفرداً أو تبني نموذجاً أولياً — فهو يعمل مضمَّناً داخل عملية Python دون أي خادم؛ لكن بحسب Chroma يجري إيقاف خدمتها المُدارة Chroma Cloud تدريجياً.',
         bullets: [
           'Qdrant: Rust، Apache 2.0، استضافة ذاتية مجانية أو طبقة سحابية مجانية (0.5 vCPU/1GB RAM، تلزم بطاقة ائتمان)',
-          'Pinecone: سحابي فقط، لا يوجد خيار استضافة ذاتية، طبقة Starter مجانية (2GB تخزين)، ثم 20$/شهرياً Builder أو 50$/شهرياً Standard',
+          'Pinecone: سحابي فقط، لا يوجد إصدار مستضاف ذاتياً، طبقة Starter مجانية (2GB تخزين)، ثم 20$/شهرياً Builder أو 50$/شهرياً Standard',
           'Weaviate: Go، نواة BSD-3-Clause مع Weaviate License بمفتاح لبعض الميزات، استضافة ذاتية مجانية أو Weaviate Cloud من 45$/شهرياً (Flex)',
-          'Chroma: نواة Python/Rust، Apache 2.0، استضافة ذاتية/مضمَّنة مجانية؛ وبحسب Chroma يجري إيقاف Chroma Cloud تدريجياً (إيقاف الكتابة في 7 ديسمبر 2026 والقراءة في 22 ديسمبر 2026)',
-          'مع أقل من 10,000 متجه وتستخدم Postgres بالفعل: استخدم pgvector بدلاً من قاعدة بيانات متجهية مخصصة',
+          'Chroma: نواة Python/Rust، Apache 2.0، استضافة ذاتية/مضمَّنة مجانية؛ وبحسب Chroma يجري إيقاف Chroma Cloud تدريجياً (أُوقفت الكتابة في 7 ديسمبر 2026 وعُطّلت القراءة ابتداءً من 22 ديسمبر 2026)',
+          'مع أقل من حوالي 10,000 متجه وتستخدم Postgres بالفعل: استخدم pgvector بدلاً من قاعدة بيانات متجهية مخصصة',
         ],
         updatedDate: '2026-12-22',
       },
@@ -2916,13 +2916,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'تخزّن قاعدة البيانات المتجهية "بصمات" رقمية (embeddings) لمستنداتك حتى يتمكن تطبيق الذكاء الاصطناعي من إيجاد الأكثر صلة بسرعة — وهذا هو نصف الاسترجاع (retrieval) في RAG (retrieval-augmented generation).' },
         ],
         items: [
-          'Qdrant وWeaviate وChroma مفتوحة المصدر ومجانية للاستضافة الذاتية. أما Pinecone فهي سحابية فقط — لا يوجد إصدار مستضاف ذاتياً من Pinecone بأي سعر.',
-          'تُدرج Qdrant Cloud طبقة مجانية (0.5 vCPU / 1GB RAM / 4GB قرص؛ قُرئت صفحة الأسعار في 22/12/2026). وبحسب وثائق Qdrant، يتطلب إنشاء عنقود مجاني إضافة بطاقة ائتمان (وتذكر الوثائق أنه لن يُخصم منك شيء)؛ وتُعلَّق العناقيد المجانية غير النشطة بعد أسبوع وتُحذف بعد 4 أسابيع.',
+          'Qdrant وWeaviate وChroma مفتوحة المصدر ومجانية للاستضافة الذاتية. أما Pinecone فلا تملك إصداراً مستضافاً ذاتياً قابلاً للتنزيل؛ وبحسب صفحة أسعارها فأقرب خيار هو Enterprise Bring Your Own Cloud الذي يعمل في حسابك السحابي الخاص.',
+          'تُدرج Qdrant Cloud طبقة مجانية (0.5 vCPU / 1GB RAM / 4GB قرص). وبحسب وثائق Qdrant، يتطلب إنشاء عنقود مجاني إضافة بطاقة ائتمان (وتذكر الوثائق أنه لن يُخصم منك شيء)؛ وتُعلَّق العناقيد المجانية غير النشطة بعد أسبوع وتُحذف بعد 4 أسابيع.',
           'طبقة Pinecone Starter مجانية (2GB تخزين، 2 مليون كتابة/شهرياً، 1 مليون قراءة/شهرياً)؛ تبدأ الطبقات المدفوعة من 20$/شهرياً ثابتة (Builder) أو 50$/شهرياً كحد أدنى للاستخدام (Standard).',
-          'لدى Weaviate Cloud طبقة «Always free» (دون بطاقة ائتمان: مجموعة واحدة، حتى 3 مستأجرين، 100,000 كائن، ذاكرة 1GB، قرص 10GB، توافر بأفضل جهد). تبدأ طبقة Flex المدفوعة من 45$/شهرياً، وتُباع Premium عبر المبيعات بعقد مدفوع مسبقاً (weaviate.io/pricing، قُرئت في 22/12/2026).',
-          'أعلنت Chroma إيقاف خدمتها المُدارة Chroma Cloud تدريجياً: وبحسب Chroma أُوقفت الكتابة في 7 ديسمبر 2026 وتنتهي القراءة في 22 ديسمبر 2026. ويبقى Chroma مفتوح المصدر بترخيص Apache 2.0، وتذكر Chroma أنها وقّعت اتفاقاً للانضمام إلى Replit.',
-          `نجوم GitHub، قُرئت في 22/12/2026 عبر واجهة برمجة التطبيقات العامة لكل مشروع: Qdrant ${S.ar('qdrant')}، Chroma ${S.ar('chroma')}، Weaviate ${S.ar('weaviate')}.`,
-          'تدير Pinecone برنامج شراكة تسويقية (affiliate) عاماً حقيقياً لصانعي المحتوى (مدرج على pinecone.io/partners، قُرئ في 22/12/2026) — بينما تمتلك Weaviate وQdrant فقط برامج شراكة/إعادة بيع موجهة للشركات، وليس برنامج شراكة تسويقية فردياً. PromptQuorum غير مسجلة حالياً في أي من هذه البرامج.',
+          'لدى Weaviate Cloud طبقة «Always free» (دون بطاقة ائتمان: مجموعة واحدة، حتى 3 مستأجرين، 100,000 كائن، ذاكرة 1GB، قرص 10GB، توافر بأفضل جهد). تبدأ طبقة Flex المدفوعة من 45$/شهرياً، وتُباع Premium عبر المبيعات بعقد مدفوع مسبقاً ([weaviate.io/pricing](https://weaviate.io/pricing)).',
+          'أعلنت Chroma إيقاف خدمتها المُدارة Chroma Cloud تدريجياً: وبحسب Chroma أُوقفت الكتابة في 7 ديسمبر 2026 وتُعطَّل القراءة ابتداءً من 22 ديسمبر 2026. ويبقى Chroma مفتوح المصدر بترخيص Apache 2.0، وتذكر Chroma أنها وقّعت اتفاقاً للانضمام إلى Replit.',
+          `نجوم GitHub، عبر واجهة برمجة التطبيقات العامة لكل مشروع: Qdrant ${S.ar('qdrant')}، Chroma ${S.ar('chroma')}، Weaviate ${S.ar('weaviate')}.`,
+          'تدير Pinecone برنامج شراكة تسويقية (affiliate) عاماً حقيقياً لصانعي المحتوى (مدرج على [pinecone.io/partners](https://www.pinecone.io/partners/)). ولم تعثر PromptQuorum على برنامج شراكة تسويقية فردي في صفحتي شركاء Weaviate وQdrant اللتين قرأتهما في 22/12/2026. PromptQuorum غير مسجلة حالياً في أي برنامج شراكة تسويقية.',
         ],
       },
       howToChoose: {
@@ -2965,7 +2965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'self-hosted-comparison',
         title: 'مقارنة الاستضافة الذاتية: Qdrant مقابل Weaviate مقابل Chroma',
         content: [
-          '**Qdrant وWeaviate وChroma جميعها مفتوحة المصدر ومجانية للاستضافة الذاتية — لا تمتلك Pinecone خيار استضافة ذاتية بأي سعر، لذا استُبعدت من هذا الجدول.** تختلف الخيارات الثلاثة القابلة للاستضافة الذاتية بشكل ملحوظ من حيث اللغة والترخيص وتعقيد النشر.',
+          '**Qdrant وWeaviate وChroma جميعها مفتوحة المصدر ومجانية للاستضافة الذاتية — لا تمتلك Pinecone إصداراً مستضافاً ذاتياً، لذا استُبعدت من هذا الجدول.** تختلف الخيارات الثلاثة القابلة للاستضافة الذاتية بشكل ملحوظ من حيث اللغة والترخيص وتعقيد النشر.',
         ],
         columns: ['قاعدة البيانات', 'اللغة', 'الترخيص', 'البحث الهجين', 'صعوبة الإعداد'],
         rows: [
@@ -2981,13 +2981,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pinecone',
         title: 'Pinecone: سحابة مُدارة، بلا استضافة ذاتية',
         content: [
-          '**[Pinecone](https://www.pinecone.io/pricing/) سحابية فقط — لا توجد نسخة مستضافة ذاتياً بأي سعر — لكن طبقة Starter المجانية وطبقة Builder بـ 20$/شهرياً تجعلانها طريقة قليلة الاحتكاك لتشغيل قاعدة بيانات متجهية مُدارة.** قُرئت الأسعار على [pinecone.io/pricing](https://www.pinecone.io/pricing/) في 22/12/2026.',
+          '**[Pinecone](https://www.pinecone.io/pricing/) سحابية فقط — لا توجد نسخة مستضافة ذاتياً — لكن طبقة Starter المجانية وطبقة Builder بـ 20$/شهرياً تجعلانها طريقة قليلة الاحتكاك لتشغيل قاعدة بيانات متجهية مُدارة.** قُرئت الأسعار على [pinecone.io/pricing](https://www.pinecone.io/pricing/) في 22/12/2026.',
           'Starter (مجانية): حتى 2GB تخزين، 2M عملية كتابة/شهر، 1M عملية قراءة/شهر، منطقة سحابية واحدة (AWS us-east-1)، دون حد أدنى شهري. Builder: 20$/شهرياً بسعر ثابت، حتى 10GB تخزين، 5M كتابة/شهر، 2M قراءة/شهر، على AWS أو Azure أو GCP. Standard: فوترة حسب الاستخدام بحد أدنى 50$/شهرياً، تخزين 0.33$/GB/شهرياً، 4$–4.50$ لكل مليون وحدة كتابة، 16$–18$ لكل مليون وحدة قراءة، وخروج البيانات 0.10$/GB فوق 100GB/شهرياً المشمولة، إضافةً إلى تجربة مدتها 3 أسابيع مع رصيد 300$. Enterprise: حد أدنى 500$/شهرياً، وأسعار وحدات أعلى (6$–6.75$ لكل مليون وحدة كتابة، 24$–27$ لكل مليون وحدة قراءة)، وSLA للتوافر بنسبة 99.95% (مع التزام سنوي)، وHIPAA مشمول، ودعم أعلى مستوى. في Standard تُضاف HIPAA بـ 190$/شهرياً؛ وتختلف أسعار الوحدات في Standard وEnterprise حسب السحابة والمنطقة. ولا تذكر صفحة الأسعار SLA للتوافر لطبقات Starter وBuilder وStandard.',
           'تقدّم Pinecone أيضاً خيار Bring Your Own Cloud (BYOC) — حيث يعمل برنامج Pinecone داخل حساب السحابة وشبكة VPC الخاصة بك — وهذا أقرب ما تصل إليه Pinecone من الاستضافة الذاتية، لكنه منتج مؤسسي بتسعير مخصص، وليس ملفاً تنفيذياً مجانياً أو منخفض التكلفة للاستضافة الذاتية مثل Qdrant وWeaviate وChroma.',
-          'تدير Pinecone برنامج شراكة تسويقية عاماً حقيقياً لصانعي المحتوى والمعلمين (مدرج على pinecone.io/partners، قُرئ في 22/12/2026، منفصلاً عن برنامجي Solution Partner وReferral). تستخدم هذه الصفحة روابط منتج عادية إلى Pinecone دون علاقة شراكة تسويقية حالية — PromptQuorum غير مسجلة حالياً في هذا البرنامج.',
+          'تدير Pinecone برنامج شراكة تسويقية عاماً حقيقياً لصانعي المحتوى والمعلمين (مدرج على [pinecone.io/partners](https://www.pinecone.io/partners/)، قُرئ في 22/12/2026، منفصلاً عن برنامجي Solution Partner وReferral). تستخدم هذه الصفحة روابط منتج عادية إلى Pinecone دون علاقة شراكة تسويقية حالية — PromptQuorum غير مسجلة حالياً في هذا البرنامج.',
         ],
         items: [
-          'سحابية فقط — لا يوجد خيار استضافة ذاتية بأي سعر',
+          'سحابية فقط — لا يوجد إصدار مستضاف ذاتياً',
           'Starter (مجانية): 2GB تخزين، 2 مليون كتابة/شهرياً، 1 مليون قراءة/شهرياً، دون حد أدنى',
           'Builder: 20$/شهرياً ثابتة، 10GB تخزين، 5 مليون كتابة/شهرياً، 2 مليون قراءة/شهرياً',
           'Standard: 50$/شهرياً كحد أدنى، تخزين غير محدود، استخدام إضافي بعد الحد المدرج',
@@ -3005,7 +3005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Weaviate](https://weaviate.io/pricing) مفتوح المصدر (نواة BSD-3-Clause مع Weaviate License منفصل لبعض الميزات التي تتطلب مفتاحاً) ومجاني للاستضافة الذاتية، كما توفر Weaviate Cloud طبقة مجانية دائمة (دون بطاقة ائتمان) قبل خطة Flex المدفوعة؛ قُرئت صفحة الأسعار في 22/12/2026.**',
           'Weaviate Cloud Free: 0$، مجموعة واحدة، حتى 3 مستأجرين، 100,000 كائن، ذاكرة 1GB، قرص 10GB، توافر بأفضل جهد، دون نسخ احتياطية. Flex: من 45$/شهرياً، الدفع حسب الاستخدام، بنية تحتية مشتركة، SLA بنسبة 99.5%، الاحتفاظ بالنسخ الاحتياطية 7 أيام. Premium: عبر المبيعات («Contact sales») بعقد مدفوع مسبقاً، SLA بنسبة 99.9% (مشترك) أو حتى 99.95% (مخصص)، وHIPAA في Dedicated Cloud (AWS) فقط. لا تكلّف Weaviate المستضافة ذاتياً شيئاً سوى بنيتك التحتية. وبحسب [ملف LICENSE على GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE) فإن معظم الشيفرة بترخيص BSD-3-Clause، لكن الميزات الموجودة في مجلد wl/ بالمستودع (مثل الاسترداد الذاتي للشرائح والنسخ الاحتياطية المنزوعة التكرار، بحسب Weaviate) لا تعمل إلا بمفتاح Weaviate License.',
           `يُظهر مستودع Weaviate على GitHub ${S.ar('weaviate')} نجمة (واجهة GitHub العامة، قُرئت في 22/12/2026)، وهو أقل عدد بين خيارات المصدر المفتوح الثلاثة هنا، لكنه مشروع يُصان بنشاط مع إصدارات منتظمة.`,
-          'لدى Weaviate منظومة شركاء موجهة للشركات (Technology Alliance Partners ومتكاملو الأنظمة والموزعون ذوو القيمة المضافة) بدلاً من برنامج عمولة للمبدعين الأفراد — ولم يُعثر على هيكل عمولة لكل إحالة في weaviate.io عند قراءة هذه الصفحة في 22/12/2026.',
+          'تسرد [صفحة الشركاء](https://weaviate.io/partners) في Weaviate شركاء المنصة (Platform Partners، ومنهم AWS وGoogle Cloud وAzure) وشركاء التقنية (Technology Partners) ومتكاملي الأنظمة، إضافة إلى خيار "Register a Deal"؛ ولم تعثر PromptQuorum على برنامج شراكة تسويقية أو عمولة لكل إحالة في تلك الصفحة في 22/12/2026.',
         ],
         items: [
           'استضافة ذاتية: مجانية، نواة BSD-3-Clause (بعض الميزات تتطلب مفتاح Weaviate License)، دون حد استخدام',
@@ -3022,7 +3022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Qdrant](https://qdrant.tech/pricing/) مفتوح المصدر (Apache 2.0) ومكتوب بلغة Rust، ولديه طبقة Qdrant Cloud مجانية (0.5 vCPU / 1GB RAM / 4GB قرص؛ قُرئت صفحة الأسعار في 22/12/2026) دون حد زمني ثابت، لكن بحسب وثائق Qdrant يلزم بطاقة ائتمان لإنشائها؛ وتُعلَّق العناقيد المجانية غير النشطة ثم تُحذف لاحقاً (انظر أدناه).** الاستضافة الذاتية مجانية على أي نطاق — لا تدفع إلا ثمن بنيتك التحتية.',
           'الطبقة المجانية: 0.5 vCPU، 1GB RAM، 4GB قرص، عنقود بعقدة واحدة، استدلال سحابي مجاني مع نماذج مختارة تستضيفها Qdrant؛ وتصفها وثائق Qdrant بأنها تستوعب نحو 1M متجه ذي 768 بُعداً. Standard: أسعار حسب الاستخدام تتجاوز الطبقة المجانية، وموارد مخصصة، وتوسيع مرن، وSLA للتوافر بنسبة 99.5% — ولا تنشر Qdrant حداً أدنى شهرياً ثابتاً لـ Standard بخلاف Pinecone أو Weaviate. Premium: يلزم حد أدنى للإنفاق (المبلغ غير منشور)، وSSO، وروابط VPC خاصة، وSLA للتوافر بنسبة 99.9% (منطقة توافر واحدة) أو 99.95% (عدة مناطق)، ودعم على مدار الساعة طوال أيام الأسبوع مع زمن استجابة ساعة واحدة. Hybrid Cloud وPrivate Cloud: أسعار مخصصة لمتطلبات إقامة البيانات والمتطلبات التنظيمية.',
           `يُظهر مستودع Qdrant على GitHub ${S.ar('qdrant')} نجمة (بيانات دليل PromptQuorum، حُدّثت عبر واجهة GitHub العامة في 22/12/2026)، وهو أعلى عدد بين خيارات المصدر المفتوح الثلاثة. أعلنت Qdrant بتاريخ 12/03/2026 عن جولة تمويل من الفئة B بقيمة 50 مليون دولار ([إعلان Qdrant](https://qdrant.tech/blog/series-b-announcement/)).`,
-          'تسرد صفحة شركاء Qdrant شركاء البنية التحتية السحابية (AWS، Google Cloud، Microsoft Azure، Oracle Cloud، DigitalOcean وغيرها للنشر المُدار) وبرنامج خصم للشركات الناشئة، وليس برنامج شراكة تسويقية فردياً لصانعي المحتوى.',
+          'تسرد [صفحة شركاء](https://qdrant.tech/partners/) Qdrant إدراجات في أسواق AWS وGoogle Cloud وMicrosoft Azure ورابطاً إلى برنامج Startup Program؛ ولم تعثر PromptQuorum على برنامج شراكة تسويقية في تلك الصفحة في 22/12/2026.',
         ],
         items: [
           'استضافة ذاتية: مجانية، Apache 2.0، غير محدودة',
@@ -3041,13 +3041,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chroma: مضمّنة، مناسبة للمطور المنفرد',
         content: [
           '**[Chroma](https://www.trychroma.com/) مفتوح المصدر (Apache 2.0، بلغة Python مع نواة Rust) ويعمل مضمَّناً مباشرةً داخل عملية Python دون خادم قاعدة بيانات منفصل، وهو طريق بسيط لمشروع فردي أو نموذج أولي.** وقد أعلنت Chroma إيقاف خدمتها المُدارة Chroma Cloud تدريجياً.',
-          'بحسب [إشعار الإيقاف الصادر عن Chroma](https://www.trychroma.com/cloud-wind-down)، أُوقفت الكتابة في Chroma Cloud في 7 ديسمبر 2026 وتنتهي القراءة في 22 ديسمبر 2026؛ ويذكر الإشعار أن الانتقال يخص خدمة Chroma Cloud القائمة فقط وأن Chroma مفتوح المصدر يظل متاحاً بترخيص Apache 2.0 (قُرئ الإشعار في 22/12/2026). تُحوِّل صفحة أسعار Chroma السابقة الآن إلى هذا الإشعار، لذا لا تُدرج هنا أي طبقات أو أسعار لـ Chroma Cloud.',
+          'بحسب [إشعار الإيقاف الصادر عن Chroma](https://www.trychroma.com/cloud-wind-down)، أُوقفت الكتابة في Chroma Cloud في 7 ديسمبر 2026 وتُعطَّل القراءة ابتداءً من 22 ديسمبر 2026؛ ويذكر الإشعار أن الانتقال يخص خدمة Chroma Cloud القائمة فقط وأن Chroma مفتوح المصدر يظل متاحاً بترخيص Apache 2.0 (قُرئ الإشعار في 22/12/2026). تُحوِّل صفحة أسعار Chroma السابقة الآن إلى هذا الإشعار، لذا لا تُدرج هنا أي طبقات أو أسعار لـ Chroma Cloud.',
           'في [إعلانها بتاريخ 23 أكتوبر 2026](https://www.trychroma.com/blog/chroma-joins-replit) ذكرت Chroma أنها وقّعت اتفاقاً نهائياً للانضمام إلى Replit وأن Chroma مفتوح المصدر سيستمر. يظل الاستخدام المستضاف ذاتياً أو المضمَّن مجانياً، ولا حاجة إلى خادم للاستخدام المحلي أو بعملية واحدة؛ كما يتوافر وضع العميل-الخادم لعمليات النشر المشتركة.',
           `يُظهر مستودع Chroma على GitHub ${S.ar('chroma')} نجمة (بيانات دليل PromptQuorum، حُدّثت عبر واجهة GitHub العامة في 22/12/2026). وبحسب وثائق Chroma يشمل البحث الاستعلامات dense وsparse وhybrid إضافةً إلى التصفية بالبيانات الوصفية.`,
         ],
         items: [
           'استضافة ذاتية/مضمّنة: مجانية، Apache 2.0، لا خادم مطلوب للاستخدام المنفرد',
-          'Chroma Cloud: إيقاف تدريجي — إيقاف الكتابة في 7 ديسمبر 2026 والقراءة في 22 ديسمبر 2026 (بحسب Chroma)',
+          'Chroma Cloud: إيقاف تدريجي — أُوقفت الكتابة في 7 ديسمبر 2026 وعُطّلت القراءة ابتداءً من 22 ديسمبر 2026 (بحسب Chroma)',
           'تذكر Chroma أنها تنضم إلى Replit (إعلان بتاريخ 23 أكتوبر 2026)',
           'يبقى المصدر المفتوح بترخيص Apache 2.0؛ وصفحة أسعار Cloud السابقة تحوّل إلى إشعار الإيقاف',
           'البحث بحسب وثائق Chroma: dense وsparse وhybrid، إضافةً إلى التصفية بالبيانات الوصفية',
@@ -3079,7 +3079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'استضافة Weaviate ذاتياً على خادم افتراضي صغير', content: 'تحديد حجم الخادم الافتراضي مشابه لـ Qdrant، لكن نظام وحدات Weaviate (المُحوِّلات المتجهية، إعادة الترتيب) يضيف وقت إعداد متواضعاً في الشهر الأول — خصّص 2–3 ساعات إضافية للإعداد لمرة واحدة. عبء التشغيل المستمر مماثل لـ Qdrant. الإجمالي المقدّر لـ 12 شهراً: حوالي 2,550–4,700$، قريب من رقم Qdrant مع تكلفة إعداد أولية أعلى قليلاً.' },
           { title: 'Pinecone Standard (مُدارة)', content: 'عند مليون متجه (~3GB، تحت سعر التخزين 0.33$/GB/شهرياً) بالإضافة إلى حجم قراءة/كتابة معتدل، يقع الحمل الإنتاجي الصغير عادةً قرب أو أعلى قليلاً من الحد الأدنى لـ Standard البالغ 50$/شهرياً — احسب 50–150$/شهرياً حسب حجم الاستعلام. لا حاجة لعمالة تشغيل. الإجمالي المقدّر لـ 12 شهراً: حوالي 600–1,800$، بالإضافة إلى وقت إعداد وصيانة يكاد يكون معدوماً.' },
           { title: 'Weaviate Cloud Flex (مُدارة)', content: 'عند مليون متجه، يبقى الاستخدام عادةً قريباً من الحد الأدنى لـ Flex البالغ 45$/شهرياً ما لم يكن حجم الاستعلام مرتفعاً. الإجمالي المقدّر لـ 12 شهراً: حوالي 540–700$، بالإضافة إلى عمالة تشغيل تكاد تكون معدومة، بترتيب مقدار مماثل لتقدير Pinecone المُدار.' },
-          { title: 'ما تُظهره هذه المقارنة فعلياً', content: 'عند 1M متجه تحديداً، تكون السحابة المُدارة (Pinecone Standard أو Weaviate Flex) في كثير من الأحيان أرخص بالدولار الخام من الاستضافة الذاتية متى احتُسب العمل التشغيلي بأمانة — فنقطة التعادل التي تربح عندها الاستضافة الذاتية من حيث التكلفة تقع عادةً فوق 1M متجه بكثير، أو حين يشغّل فريق تشغيل قائم الجهاز الافتراضي أصلاً لأعباء أخرى بتكلفة حدية شبه معدومة. وتصف وثائق Qdrant طبقتها السحابية المجانية (0.5 vCPU/1GB RAM) بأنها تستوعب نحو 1M متجه ذي 768 بُعداً، لكن دون موارد مخصصة ومع قيود عدم النشاط — فتعامل معها كطبقة مجانية للتطوير والاختبار لا كسيناريو الإنتاج في هذه المقارنة.' },
+          { title: 'ما تُظهره هذه المقارنة فعلياً', content: 'عند 1M متجه تحديداً، تكون السحابة المُدارة (Pinecone Standard أو Weaviate Flex) في كثير من الأحيان أرخص بالدولار الخام من الاستضافة الذاتية متى احتُسب العمل التشغيلي — فنقطة التعادل التي تربح عندها الاستضافة الذاتية من حيث التكلفة تقع عادةً فوق 1M متجه بكثير، أو حين يشغّل فريق تشغيل قائم الجهاز الافتراضي أصلاً لأعباء أخرى بتكلفة حدية شبه معدومة. وتصف وثائق Qdrant طبقتها السحابية المجانية (0.5 vCPU/1GB RAM) بأنها تستوعب نحو 1M متجه ذي 768 بُعداً، لكن دون موارد مخصصة ومع قيود عدم النشاط — فتعامل معها كطبقة مجانية للتطوير والاختبار لا كسيناريو الإنتاج في هذه المقارنة.' },
         ],
       },
       whichToUse: {
@@ -3107,7 +3107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: 'أخطاء شائعة',
         mistakes: [
-          { mistake: 'اختيار Pinecone لمشروع يحتاج ضمانات مكان تخزين بيانات لا يستطيع مزوّد مُدار حصرياً منحها', problem: 'لا تمتلك Pinecone خيار استضافة ذاتية — إذا كان متطلب الامتثال لديك هو "البيانات لا تغادر أبداً بنية تحتية نتحكم بها"، فإن طبقات Pinecone السحابية القياسية لا يمكنها تلبية ذلك، ويقترب فقط منتجها BYOC مخصص التسعير من ذلك.', fix: 'استخدم Qdrant أو Weaviate بالاستضافة الذاتية إذا كان مكان تخزين البيانات متطلباً صارماً، أو قيّم خيار BYOC من Pinecone مباشرة مع فريق مبيعاتهم قبل افتراض أن أي طبقة من Pinecone تعمل.' },
+          { mistake: 'اختيار Pinecone لمشروع يحتاج ضمانات مكان تخزين بيانات لا يستطيع مزوّد مُدار حصرياً منحها', problem: 'لا تمتلك Pinecone إصداراً مستضافاً ذاتياً — إذا كان متطلب الامتثال لديك هو "البيانات لا تغادر أبداً بنية تحتية نتحكم بها"، فإن طبقات Pinecone السحابية القياسية لا يمكنها تلبية ذلك، ويقترب فقط منتجها BYOC مخصص التسعير من ذلك.', fix: 'استخدم Qdrant أو Weaviate بالاستضافة الذاتية إذا كان مكان تخزين البيانات متطلباً صارماً، أو قيّم خيار BYOC من Pinecone مباشرة مع فريق مبيعاتهم قبل افتراض أن أي طبقة من Pinecone تعمل.' },
           { mistake: 'افتراض أن الطبقة المجانية في Weaviate Cloud بحجم طبقة Qdrant أو Pinecone', problem: 'خطة Free في Weaviate Cloud محدودة بـ 100,000 كائن وذاكرة 1GB وقرص 10GB، مع توافر بأفضل جهد ودون احتفاظ بالنسخ الاحتياطية، لذا سيتجاوزها النموذج الأولي إذا نما إلى حجم الإنتاج.', fix: 'قارن عدد كائناتك بحد 100,000 كائن قبل الاعتماد على خطة Free، وخصّص ميزانية لخطة Flex بسعر 45$/شهرياً (أو استضف نسخة BSD-3-Clause المجانية ذاتياً) عندما تحتاج إلى ضمانات التوافر أو النسخ الاحتياطية.' },
           { mistake: 'الاستضافة الذاتية دون تخصيص ميزانية لوقت التشغيل', problem: 'لا يزال البرنامج "المجاني للاستضافة الذاتية" يحتاج شخصاً لتطبيق التصحيحات والمراقبة والنسخ الاحتياطي — تُفاجأ الفرق التي تعامل تكلفة الخادم الافتراضي كالتكلفة الوحيدة بالإجمالي الفعلي بمجرد احتساب العمالة.', fix: 'قارن التقدير الكامل للاستضافة الذاتية (تكلفة الخادم الافتراضي + ساعات التشغيل) بالطبقة الأساسية للسحابة المُدارة قبل افتراض أن الاستضافة الذاتية أرخص تلقائياً — انظر مقارنة إجمالي تكلفة الملكية لـ 12 شهراً أعلاه.' },
           { mistake: 'استخدام وضع Chroma المضمّن لنشر إنتاجي متعدد الخدمات', problem: 'يعمل الوضع المضمّن داخل عملية Python واحدة — لا يناسب بنية تحتاج فيها خدمات متعددة إلى استعلام نفس مخزن المتجهات في آن واحد.', fix: 'استخدم وضع العميل-الخادم في Chroma لعمليات النشر المشتركة أو الإنتاجية التي تشغّلها بنفسك، أو اختر خدمة مُدارة أخرى: فبحسب Chroma يجري إيقاف Chroma Cloud تدريجياً، فلا تبدأ مشاريع جديدة عليه. واحتفظ بالوضع المضمَّن للنماذج الأولية الفردية وتطبيقات العملية الواحدة.' },
@@ -3119,20 +3119,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: 'ما هي قاعدة البيانات المتجهية؟', a: 'تخزّن قاعدة البيانات المتجهية الـ embeddings — تمثيلات رقمية للنصوص أو الصور أو بيانات أخرى يولّدها نموذج ذكاء اصطناعي — وتنفّذ بحث التشابه لإيجاد الإدخالات الأكثر صلة بـ embedding الاستعلام. تُعد خطوة الاسترجاع (retrieval) هذه الآلية الأساسية وراء RAG (retrieval-augmented generation)، حيث يُمنح نموذج اللغة سياقاً مسترجَعاً ذا صلة إلى جانب سؤال المستخدم.' },
-          { q: 'هل Pinecone أفضل من Weaviate؟', a: 'لا أحد منهما أفضل في كل موقف. Pinecone سحابية فقط دون خيار استضافة ذاتية، وهو ما يجعلها أبسط إذا أردت صفر عمل بنية تحتية لكنه قيد إذا احتجت التحكم في مكان تخزين البيانات. تقدم Weaviate نسخة استضافة ذاتية مجانية وخيار سحابة مُدارة معاً، ما يمنح مرونة أكبر، لكن Weaviate Cloud تمتلك أيضاً طبقة مجانية (100,000 كائن)، مع Flex المدفوعة من 45$/شهرياً.' },
+          { q: 'هل Pinecone أفضل من Weaviate؟', a: 'لا أحد منهما أفضل في كل موقف. Pinecone سحابية فقط دون إصدار مستضاف ذاتياً، وهو ما يجعلها أبسط إذا أردت صفر عمل بنية تحتية لكنه قيد إذا احتجت التحكم في مكان تخزين البيانات. تقدم Weaviate نسخة استضافة ذاتية مجانية وخيار سحابة مُدارة معاً، ما يمنح مرونة أكبر، لكن Weaviate Cloud تمتلك أيضاً طبقة مجانية (100,000 كائن)، مع Flex المدفوعة من 45$/شهرياً.' },
           { q: 'كم تكلفة تخزين والاستعلام عن مليون متجه؟', a: 'تقديرات تقريبية (توضيحية): يقع Pinecone Standard قرب 50–150$/شهرياً حسب حجم الاستعلام (قرب الحد الأدنى البالغ 50$/شهرياً). تبقى Weaviate Cloud Flex قريبة من حدها الأدنى البالغ 45$/شهرياً عند هذا الحجم. تكلّف Qdrant أو Weaviate بالاستضافة الذاتية على خادم افتراضي صغير حوالي 50–80$/شهرياً في البنية التحتية بالإضافة إلى عمالة التشغيل، ما يجعل الإجمالي لـ 12 شهراً عند مليون متجه بالضبط أعلى عادةً من السحابة المُدارة بمجرد احتساب العمالة — انظر مقارنة إجمالي تكلفة الملكية الكاملة أعلاه للتفسير.' },
           {
             q: 'كيف أنتقل من Chroma إلى Qdrant؟',
-            a: 'صدِّر المتجهات وبياناتها الوصفية من Chroma باستخدام عميل Python الخاص به (collection.get() مع include=["embeddings","metadatas","documents"])، ثم ارفعها على دفعات إلى مجموعة Qdrant باستخدام دالة upsert() في عميل Python الخاص بـ Qdrant، مع ربط حقول البيانات الوصفية في Chroma ببنية payload في Qdrant. وتوثّق Qdrant أيضاً [أداة ترحيل من Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (صورة Docker)؛ وبحسب تلك الصفحة فإن مقياس المسافة الافتراضي هو euclid، فاضبطه ليطابق مجموعة Chroma لديك، كما يعيد Chroma Cloud 300 سجل كحد أقصى لكل طلب. يستخدم الاثنان صيغ تضمين قياسية، فلا تحتاج المتجهات نفسها إلى أي تحويل.',
+            a: 'صدِّر المتجهات وبياناتها الوصفية من Chroma باستخدام عميل Python الخاص به (collection.get() مع include=["embeddings","metadatas","documents"])، ثم ارفعها على دفعات إلى مجموعة Qdrant باستخدام دالة upsert() في عميل Python الخاص بـ Qdrant، مع ربط حقول البيانات الوصفية في Chroma ببنية payload في Qdrant. وتوثّق Qdrant أيضاً [أداة ترحيل من Chroma](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/) (صورة Docker)؛ وبحسب تلك الصفحة فإن مقياس المسافة الافتراضي هو euclid، فاضبطه ليطابق مجموعة Chroma لديك، وبحسب تلك الصفحة كانت عمليات التصدير من مصدر Chroma Cloud محدودة بـ 300 سجل لكل طلب. يستخدم الاثنان صيغ تضمين قياسية، فلا تحتاج المتجهات نفسها إلى أي تحويل.',
           },
           {
             q: 'هل Qdrant هي نفسها Weaviate؟',
             a: `لا. كلاهما قاعدة بيانات متجهية مفتوحة المصدر قابلة للاستضافة الذاتية مع بحث هجين، لكن Qdrant مكتوب بلغة Rust (Apache 2.0) وWeaviate بلغة Go (نواة BSD-3-Clause مع Weaviate License منفصل لبعض الميزات التي تتطلب مفتاحاً). لدى Qdrant نجوم GitHub أكثر (${S.ar('qdrant')} مقابل ${S.ar('weaviate')}، قُرئت في 22/12/2026) وطبقة سحابية مجانية (0.5 vCPU/1GB RAM/4GB قرص، تلزم بطاقة ائتمان)؛ بينما لدى Weaviate منظومة وحدات أوسع للتحويل المتجهي المدمج وإعادة الترتيب، وطبقتها السحابية المجانية محدودة بـ 100,000 كائن.`,
           },
-          { q: 'هل تمتلك Pinecone وWeaviate وQdrant وChroma برامج شراكة تسويقية؟', a: 'تدير Pinecone برنامج شراكة تسويقية عاماً حقيقياً لصانعي المحتوى، مدرج على pinecone.io/partners، قُرئ في 22/12/2026، منفصلاً عن برنامجيها Solution Partner وReferral الموجهين للشركات. تحافظ Weaviate وQdrant على منظومات شراكة تقنية/حلول/إعادة بيع موجهة للشركات بدلاً من برامج شراكة تسويقية فردية. لم يُعثر على برنامج شراكة تسويقية لقاعدة بيانات Chroma المتجهية ([trychroma.com](https://trychroma.com)). PromptQuorum غير مسجلة حالياً في أي من هذه البرامج — كل رابط في هذه الصفحة هو مجرد رابط منتج عادي.' },
+          { q: 'هل تمتلك Pinecone وWeaviate وQdrant وChroma برامج شراكة تسويقية؟', a: 'تدير Pinecone برنامج شراكة تسويقية عاماً حقيقياً لصانعي المحتوى، مدرج على [pinecone.io/partners](https://www.pinecone.io/partners/)، قُرئ في 22/12/2026، منفصلاً عن برنامجيها Solution Partner وReferral الموجهين للشركات. ولم تعثر PromptQuorum على برنامج شراكة تسويقية في صفحات Weaviate وQdrant وChroma التي قرأتها في 22/12/2026 ([weaviate.io](https://weaviate.io/partners)، [qdrant.tech](https://qdrant.tech/partners/)، [trychroma.com](https://www.trychroma.com/)). PromptQuorum غير مسجلة حالياً في أي من هذه البرامج — كل رابط في هذه الصفحة هو مجرد رابط منتج عادي.' },
           {
             q: 'هل يمكن استخدام Chroma في الإنتاج؟',
-            a: 'نعم، خارج وضعه المضمَّن بعملية واحدة. يدعم وضع العميل-الخادم في Chroma عمليات النشر الإنتاجية متعددة الخدمات عندما تشغّله بنفسك. وبحسب Chroma يجري إيقاف خدمتها المُدارة Chroma Cloud تدريجياً (إيقاف الكتابة في 7 ديسمبر 2026 وانتهاء القراءة في 22 ديسمبر 2026)، فلا تصلح خياراً للمشاريع الجديدة. أما الوضع المضمَّن — حيث يعمل Chroma داخل عملية Python واحدة دون خادم منفصل — فالأفضل إبقاؤه للمشاريع الفردية والنماذج الأولية لا لأعباء الإنتاج المشتركة.',
+            a: 'نعم، خارج وضعه المضمَّن بعملية واحدة. يدعم وضع العميل-الخادم في Chroma عمليات النشر الإنتاجية متعددة الخدمات عندما تشغّله بنفسك. وبحسب Chroma يجري إيقاف خدمتها المُدارة Chroma Cloud تدريجياً (أُوقفت الكتابة في 7 ديسمبر 2026 وعُطّلت القراءة ابتداءً من 22 ديسمبر 2026)، فلا تصلح خياراً للمشاريع الجديدة. أما الوضع المضمَّن — حيث يعمل Chroma داخل عملية Python واحدة دون خادم منفصل — فالأفضل إبقاؤه للمشاريع الفردية والنماذج الأولية لا لأعباء الإنتاج المشتركة.',
           },
           { q: 'ما الفرق الحقيقي بين تسعير الاستضافة الذاتية والتسعير serverless/المُدار؟', a: 'تسعير الاستضافة الذاتية هو تكلفة البنية التحتية (خادم افتراضي أو خادم) بالإضافة إلى وقت تشغيلك الخاص للتصحيحات والمراقبة والنسخ الاحتياطي — دون رسوم لكل استعلام. يفرض التسعير المُدار/serverless (Pinecone، Weaviate Cloud، Qdrant Cloud) رسوماً شهرية بالإضافة إلى أسعار قائمة على الاستخدام للتخزين والقراءات والكتابات، مع تولي المزوّد كل عمليات التشغيل. تميل الاستضافة الذاتية للفوز في التكلفة الخام بالدولار فقط عندما يكون الحجم كبيراً بما يكفي بحيث تكون عمالة التشغيل جزءاً صغيراً من الفاتورة، أو عندما يشغّل فريق تشغيل قائم بالفعل الخادم بتكلفة هامشية تكاد تكون معدومة.' },
           {
@@ -3142,7 +3142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل أحتاج قاعدة بيانات متجهية إذا كان لدي بضعة آلاف من المستندات فقط؟', a: 'على الأرجح لا. تحت حوالي 10,000 متجه، يتعامل امتداد pgvector لـ PostgreSQL جيداً مع بحث التشابه إذا كنت تستخدم Postgres بالفعل، دون إضافة خدمة جديدة إلى مجموعتك التقنية. تستحق قواعد البيانات المتجهية المخصصة مثل Pinecone وWeaviate وQdrant وChroma عبئها التشغيلي فقط عندما يتجاوز عدد المتجهات أو حجم الاستعلام أو تعقيد التصفية ما يمكن أن تتعامل معه فهرسة pgvector بكفاءة.' },
           {
             q: 'هل لا يزال Chroma Cloud متاحاً؟',
-            a: 'ليس لوقت طويل، بحسب Chroma. يذكر [إشعار الإيقاف](https://www.trychroma.com/cloud-wind-down) أن الكتابة في Chroma Cloud أُوقفت في 7 ديسمبر 2026 وأن القراءة تنتهي في 22 ديسمبر 2026، وأن التغيير يخص خدمة Chroma Cloud القائمة فقط. ويظل Chroma مفتوح المصدر متاحاً بترخيص Apache 2.0 ويمكن استضافته ذاتياً. كما تذكر Chroma أنها وقّعت اتفاقاً للانضمام إلى Replit ([الإعلان](https://www.trychroma.com/blog/chroma-joins-replit)). قُرئت الصفحتان في 22/12/2026.',
+            a: 'لا، بحسب Chroma: أُوقفت الكتابة في 7 ديسمبر 2026 وعُطّلت القراءة ابتداءً من 22 ديسمبر 2026. ويذكر [إشعار الإيقاف](https://www.trychroma.com/cloud-wind-down) أيضاً أن التغيير يخص خدمة Chroma Cloud القائمة فقط. ويظل Chroma مفتوح المصدر متاحاً بترخيص Apache 2.0 ويمكن استضافته ذاتياً. كما تذكر Chroma أنها وقّعت اتفاقاً للانضمام إلى Replit ([الإعلان](https://www.trychroma.com/blog/chroma-joins-replit)). قُرئت الصفحتان في 22/12/2026.',
           },
           {
             q: 'هل يتطلب عنقود Qdrant المجاني بطاقة ائتمان؟',
@@ -3226,7 +3226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 1, name: 'Pinecone', description: 'قاعدة بيانات متجهية مُدارة، سحابية فقط. طبقة Starter مجانية (2GB)؛ Builder بـ 20$/شهرياً ثابتة؛ Standard بـ 50$/شهرياً كحد أدنى للاستخدام.' },
         { '@type': 'ListItem', position: 2, name: 'Weaviate', description: 'مفتوح المصدر (نواة BSD-3-Clause مع Weaviate License لبعض الميزات التي تتطلب مفتاحاً)، مستضاف ذاتياً أو Weaviate Cloud. طبقة سحابية مجانية (100,000 كائن)؛ وFlex من 45$/شهرياً كحد أدنى.' },
         { '@type': 'ListItem', position: 3, name: 'Qdrant', description: 'مفتوح المصدر (Apache 2.0) ومبني على Rust. استضافة ذاتية مجانية أو طبقة Qdrant Cloud مجانية (تلزم بطاقة ائتمان، قيود عدم النشاط، 0.5 vCPU/1GB RAM/4GB قرص).' },
-        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'قاعدة بيانات متجهية مفتوحة المصدر (Apache 2.0) مضمَّنة أو بنمط العميل-الخادم. استضافة ذاتية مجانية؛ وبحسب Chroma يجري إيقاف Chroma Cloud تدريجياً (تنتهي القراءة في 22 ديسمبر 2026).' },
+        { '@type': 'ListItem', position: 4, name: 'Chroma', description: 'قاعدة بيانات متجهية مفتوحة المصدر (Apache 2.0) مضمَّنة أو بنمط العميل-الخادم. استضافة ذاتية مجانية؛ وبحسب Chroma يجري إيقاف Chroma Cloud تدريجياً (عُطّلت القراءة ابتداءً من 22 ديسمبر 2026).' },
       ],
       inLanguage: 'ar',
       url: 'https://www.promptquorum.com/ar/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma',
@@ -3241,7 +3241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     title: 'Pinecone vs Weaviate vs Qdrant vs Chroma: 벡터 DB 비교 (2026)',
     seoTitle: '벡터 DB 비교: Pinecone 외 3종 (2026)',
-    intro: '벡터 데이터베이스는 임베딩을 저장하고 RAG(retrieval-augmented generation) 파이프라인을 위한 유사도 검색을 수행합니다. Pinecone, Weaviate, Qdrant, Chroma는 같은 문제를 셀프호스팅, 가격, 운영 부담이라는 네 가지 서로 다른 절충으로 해결합니다. 이 가이드는 네 제품의 가격, 라이선스, 배포 모델을 비교하며, 2026년 12월 22일에 각 벤더의 가격 페이지와 각 프로젝트의 GitHub 저장소에서 읽은 내용을 기준으로 하고, Chroma가 매니지드 서비스 Chroma Cloud를 단계적으로 종료한다고 발표한 점도 다룹니다.',
+    intro: '벡터 데이터베이스는 임베딩을 저장하고 RAG(retrieval-augmented generation) 파이프라인을 위한 유사도 검색을 수행합니다. Pinecone, Weaviate, Qdrant, Chroma는 같은 문제를 셀프호스팅, 가격, 운영 부담이라는 네 가지 서로 다른 절충으로 해결합니다. 이 가이드는 네 제품의 가격, 라이선스, 배포 모델을 비교하며, 각 벤더의 가격 페이지와 각 프로젝트의 GitHub 저장소에 게재된 내용을 기준으로 하고, Chroma가 매니지드 서비스 Chroma Cloud를 단계적으로 종료한다고 발표한 점도 다룹니다.',
     metaDescription: 'Pinecone(Builder 월 20달러), Weaviate Cloud(Flex 월 45달러), Qdrant(셀프호스팅 무료), Chroma(오픈소스)의 2026년 RAG 벡터 검색 비교.',
     publishDate: '2026-08-27',
     dateModified: '2026-12-22',
@@ -3264,10 +3264,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: '셀프호스팅이 가능하고 무료 계층(0.5 vCPU/1GB RAM/4GB 디스크, Qdrant 문서에 따르면 생성에 신용카드가 필요하고 비활성 클러스터는 일시 중지됨)과 Rust 기반 엔진을 원한다면 Qdrant를 쓰세요. 인프라 관리가 전혀 없길 원하고 클라우드 전용 종량제(월 20달러부터)를 받아들일 수 있다면 Pinecone을 쓰세요. 셀프호스팅(BSD-3-Clause 코어)과 매니지드 클라우드(월 45달러부터)를 모두 쓰는 하이브리드 선택지를 원한다면 Weaviate를 쓰세요. 개인 개발자이거나 프로토타입 단계라면 서버 없이 Python 프로세스 안에 내장되어 실행되는 Chroma를 쓰세요. 다만 Chroma에 따르면 매니지드 서비스인 Chroma Cloud는 단계적으로 종료됩니다.',
         bullets: [
           'Qdrant: Rust, Apache 2.0, 셀프호스팅 무료 또는 무료 클라우드 계층(0.5 vCPU/1GB RAM/4GB 디스크, 카드 등록 필요, 비활성 제한 있음)',
-          'Pinecone: 클라우드 전용, 셀프호스팅 옵션 없음, 무료 Starter 계층(2GB 저장공간) 이후 월 20달러 Builder 또는 월 50달러 Standard',
+          'Pinecone: 클라우드 전용, 셀프호스팅 에디션 없음, 무료 Starter 계층(2GB 저장공간) 이후 월 20달러 Builder 또는 월 50달러 Standard',
           'Weaviate: Go, BSD-3-Clause 코어에 일부 기능은 라이선스 키가 필요한 Weaviate License, 셀프호스팅 무료 또는 Weaviate Cloud 월 45달러부터(Flex)',
-          'Chroma: Python/Rust 코어, Apache 2.0, 셀프호스팅/내장형 무료. Chroma에 따르면 Chroma Cloud는 단계적 종료(쓰기는 2026년 12월 7일, 읽기는 2026년 12월 22일에 중단)',
-          '벡터 수가 1만 개 미만이고 이미 Postgres를 사용 중이라면 전용 벡터 데이터베이스 대신 pgvector를 사용하십시오',
+          'Chroma: Python/Rust 코어, Apache 2.0, 셀프호스팅/내장형 무료. Chroma에 따르면 Chroma Cloud는 단계적 종료(쓰기는 2026년 12월 7일에 중단되었고 읽기는 2026년 12월 22일부터 중단)',
+          '벡터 수가 약 1만 개 미만이고 이미 Postgres를 사용 중이라면 전용 벡터 데이터베이스 대신 pgvector를 사용하십시오',
         ],
         updatedDate: '2026-12-22',
       },
@@ -3305,13 +3305,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '벡터 데이터베이스는 문서의 숫자 "지문"(임베딩)을 저장하여 AI 앱이 가장 관련성 높은 항목을 빠르게 찾을 수 있게 합니다 — RAG(retrieval-augmented generation)에서 검색(retrieval)에 해당하는 부분입니다.' },
         ],
         items: [
-          'Qdrant, Weaviate, Chroma는 모두 오픈소스이며 셀프호스팅이 무료입니다. Pinecone은 클라우드 전용입니다 — 어떤 가격대에도 셀프호스팅 버전의 Pinecone은 존재하지 않습니다.',
-          'Qdrant Cloud에는 무료 계층이 있습니다(0.5 vCPU / 1GB RAM / 4GB 디스크, 2026년 12월 22일에 읽은 가격 페이지). Qdrant 문서에 따르면 무료 클러스터를 만들려면 신용카드를 등록해야 하며(청구되지 않는다고 명시), 비활성 무료 클러스터는 1주 후 일시 중지되고 4주 후 삭제됩니다.',
+          'Qdrant, Weaviate, Chroma는 모두 오픈소스이며 셀프호스팅이 무료입니다. Pinecone에는 내려받아 쓸 수 있는 셀프호스팅 에디션이 없으며, 가격 페이지에 따르면 가장 가까운 옵션은 자체 클라우드 계정에서 실행되는 Enterprise Bring Your Own Cloud입니다.',
+          'Qdrant Cloud에는 무료 계층이 있습니다(0.5 vCPU / 1GB RAM / 4GB 디스크). Qdrant 문서에 따르면 무료 클러스터를 만들려면 신용카드를 등록해야 하며(청구되지 않는다고 명시), 비활성 무료 클러스터는 1주 후 일시 중지되고 4주 후 삭제됩니다.',
           'Pinecone Starter는 무료입니다(2GB 저장공간, 월 200만 쓰기, 월 100만 읽기). 유료 계층은 월 20달러 정액(Builder) 또는 월 50달러 최소 사용량(Standard)부터 시작합니다.',
-          'Weaviate Cloud에는 "Always free" 계층이 있습니다(카드 불필요: 컬렉션 1개, 테넌트 최대 3개, 객체 100,000개, 메모리 1GB, 디스크 10GB, 최선 노력형 가용성). 유료 Flex 계층은 월 45달러부터이고, Premium은 영업팀을 통한 선불 계약으로 판매됩니다(weaviate.io/pricing, 2026년 12월 22일에 읽음).',
-          'Chroma는 매니지드 서비스인 Chroma Cloud를 단계적으로 종료한다고 발표했습니다. Chroma에 따르면 쓰기는 2026년 12월 7일에 비활성화되었고 읽기는 2026년 12월 22일에 종료됩니다. 오픈소스 Chroma는 Apache 2.0으로 유지되며, Chroma는 Replit에 합류하기로 하는 계약을 체결했다고 밝혔습니다.',
-          `GitHub 스타 수, 2026년 12월 22일 각 프로젝트의 공개 API에서 읽은 값: Qdrant ${S.ko('qdrant')}개, Chroma ${S.ko('chroma')}개, Weaviate ${S.ko('weaviate')}개.`,
-          'Pinecone은 콘텐츠 제작자를 위한 실제 공개 제휴 프로그램을 운영하고 있습니다(pinecone.io/partners에 게재, 2026년 12월 22일에 읽음). Weaviate와 Qdrant는 기업 대상 파트너/리셀러 프로그램만 있을 뿐 개인 대상 제휴 프로그램은 없습니다. PromptQuorum은 현재 이들 프로그램 중 어디에도 가입되어 있지 않습니다.',
+          'Weaviate Cloud에는 "Always free" 계층이 있습니다(카드 불필요: 컬렉션 1개, 테넌트 최대 3개, 객체 100,000개, 메모리 1GB, 디스크 10GB, 최선 노력형 가용성). 유료 Flex 계층은 월 45달러부터이고, Premium은 영업팀을 통한 선불 계약으로 판매됩니다([weaviate.io/pricing](https://weaviate.io/pricing)).',
+          'Chroma는 매니지드 서비스인 Chroma Cloud를 단계적으로 종료한다고 발표했습니다. Chroma에 따르면 쓰기는 2026년 12월 7일에 비활성화되었고 읽기는 2026년 12월 22일부터 비활성화되었습니다. 오픈소스 Chroma는 Apache 2.0으로 유지되며, Chroma는 Replit에 합류하기로 하는 계약을 체결했다고 밝혔습니다.',
+          `GitHub 스타 수, 각 프로젝트의 공개 API 기준: Qdrant ${S.ko('qdrant')}개, Chroma ${S.ko('chroma')}개, Weaviate ${S.ko('weaviate')}개.`,
+          'Pinecone은 콘텐츠 제작자를 위한 실제 공개 제휴 프로그램을 운영하고 있습니다([pinecone.io/partners](https://www.pinecone.io/partners/)에 게재). PromptQuorum은 2026년 12월 22일에 읽은 Weaviate와 Qdrant의 파트너 페이지에서 개인 대상 제휴 프로그램을 찾지 못했습니다. PromptQuorum은 현재 어떤 제휴 프로그램에도 가입되어 있지 않습니다.',
         ],
       },
       howToChoose: {
@@ -3354,7 +3354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'self-hosted-comparison',
         title: '셀프호스팅 비교: Qdrant vs Weaviate vs Chroma',
         content: [
-          '**Qdrant, Weaviate, Chroma는 모두 오픈소스이며 셀프호스팅이 무료입니다 — Pinecone은 어떤 가격대에도 셀프호스팅 옵션이 없어 이 표에서 제외했습니다.** 셀프호스팅 가능한 세 옵션은 언어, 라이선스, 배포 복잡도에서 크게 차이가 납니다.',
+          '**Qdrant, Weaviate, Chroma는 모두 오픈소스이며 셀프호스팅이 무료입니다 — Pinecone은 셀프호스팅 에디션이 없어 이 표에서 제외했습니다.** 셀프호스팅 가능한 세 옵션은 언어, 라이선스, 배포 복잡도에서 크게 차이가 납니다.',
         ],
         columns: ['데이터베이스', '언어', '라이선스', '하이브리드 검색', '설치 난이도'],
         rows: [
@@ -3370,13 +3370,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pinecone',
         title: 'Pinecone: 매니지드 클라우드, 셀프호스팅 없음',
         content: [
-          '**[Pinecone](https://www.pinecone.io/pricing/)은 클라우드 전용으로, 어떤 가격으로도 셀프호스팅 버전이 없지만, 무료 Starter 계층과 월 20달러 Builder 계층 덕분에 매니지드 벡터 데이터베이스를 마찰 적게 가동할 수 있습니다.** 가격은 2026년 12월 22일에 [pinecone.io/pricing](https://www.pinecone.io/pricing/)에서 읽었습니다.',
+          '**[Pinecone](https://www.pinecone.io/pricing/)은 클라우드 전용으로, 셀프호스팅 에디션이 없지만, 무료 Starter 계층과 월 20달러 Builder 계층 덕분에 매니지드 벡터 데이터베이스를 마찰 적게 가동할 수 있습니다.** 가격은 2026년 12월 22일에 [pinecone.io/pricing](https://www.pinecone.io/pricing/)에서 읽었습니다.',
           'Starter(무료): 스토리지 최대 2GB, 쓰기 월 200만 건, 읽기 월 100만 건, 클라우드 리전 1개(AWS us-east-1), 월 최소 요금 없음. Builder: 월 20달러 정액, 스토리지 최대 10GB, 쓰기 월 500만 건, 읽기 월 200만 건, AWS·Azure·GCP 지원. Standard: 월 50달러 최소 사용량의 종량제, 스토리지 월 0.33달러/GB, 쓰기 유닛 100만 개당 4~4.50달러, 읽기 유닛 100만 개당 16~18달러, 월 100GB 포함분 초과 시 송신 0.10달러/GB, 그리고 300달러 크레딧이 표기된 3주 체험. Enterprise: 월 500달러 최소, 더 높은 단가(쓰기 유닛 100만 개당 6~6.75달러, 읽기 유닛 100만 개당 24~27달러), 99.95% 가동 시간 SLA(연간 약정), HIPAA 포함, 상위 지원. Standard에서 HIPAA는 월 190달러 애드온이며, Standard와 Enterprise의 유닛 가격은 클라우드와 리전에 따라 다릅니다. 가격 페이지에는 Starter, Builder, Standard의 가동 시간 SLA가 표시되어 있지 않습니다.',
           'Pinecone은 Bring Your Own Cloud(BYOC)도 제공합니다 — Pinecone의 소프트웨어가 자체 클라우드 계정과 VPC 안에서 실행되는 방식으로, Pinecone이 셀프호스팅에 가장 근접한 형태이지만, Qdrant, Weaviate, Chroma처럼 무료 또는 저비용 셀프호스팅 바이너리가 아니라 맞춤 가격의 엔터프라이즈 제품입니다.',
-          'Pinecone은 콘텐츠 제작자와 교육자를 위한 실제 공개 제휴 프로그램을 운영하고 있습니다(pinecone.io/partners에 게재, 2026년 12월 22일에 읽음, Solution Partner 및 Referral 프로그램과는 별개). 이 페이지는 Pinecone에 대해 현재 제휴 관계가 없는 일반 제품 링크만 사용합니다 — PromptQuorum은 현재 해당 프로그램에 가입되어 있지 않습니다.',
+          'Pinecone은 콘텐츠 제작자와 교육자를 위한 실제 공개 제휴 프로그램을 운영하고 있습니다([pinecone.io/partners](https://www.pinecone.io/partners/)에 게재, 2026년 12월 22일에 읽음, Solution Partner 및 Referral 프로그램과는 별개). 이 페이지는 Pinecone에 대해 현재 제휴 관계가 없는 일반 제품 링크만 사용합니다 — PromptQuorum은 현재 해당 프로그램에 가입되어 있지 않습니다.',
         ],
         items: [
-          '클라우드 전용 — 어떤 가격대에도 셀프호스팅 옵션 없음',
+          '클라우드 전용 — 셀프호스팅 에디션 없음',
           'Starter(무료): 2GB 저장공간, 월 200만 쓰기, 월 100만 읽기, 최소 요금 없음',
           'Builder: 월 20달러 정액, 10GB 저장공간, 월 500만 쓰기, 월 200만 읽기',
           'Standard: 월 50달러 최소, 무제한 저장공간, 포함 용량 초과 시 사용량 기반 과금',
@@ -3394,7 +3394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Weaviate](https://weaviate.io/pricing)는 오픈소스(BSD-3-Clause 코어, 일부 라이선스 키가 필요한 기능에는 별도의 Weaviate License)이며 셀프호스팅은 무료이고, Weaviate Cloud에도 유료 Flex 플랜 이전에 상시 무료 계층(신용카드 불필요)이 있습니다. 가격 페이지는 2026년 12월 22일에 읽었습니다.**',
           'Weaviate Cloud Free: 0달러, 컬렉션 1개, 테넌트 최대 3개, 객체 100,000개, 메모리 1GB, 디스크 10GB, 최선 노력형 가용성, 백업 없음. Flex: 월 45달러부터, 종량제, 공유 인프라, 99.5% SLA, 백업 7일 보존. Premium: 영업팀 경유("Contact sales"), 선불 계약, 99.9% SLA(공유) 또는 최대 99.95%(전용), HIPAA는 Dedicated Cloud(AWS)에서만. 셀프호스팅 Weaviate는 자체 인프라 비용 외에는 비용이 들지 않습니다. [GitHub의 LICENSE 파일](https://github.com/weaviate/weaviate/blob/main/LICENSE)에 따르면 코드의 대부분은 BSD-3-Clause이지만, 저장소 wl/ 디렉터리의 기능(Weaviate에 따르면 샤드 자가 복구와 중복 제거 백업 등)은 Weaviate License 키가 있어야만 동작합니다.',
           `Weaviate의 GitHub 저장소는 스타 ${S.ko('weaviate')}개를 기록했으며(공개 GitHub API, 2026년 12월 22일에 읽음) 여기서 다루는 오픈소스 세 가지 중 가장 적지만, 정기적으로 릴리스되는 활발히 유지보수되는 프로젝트입니다.`,
-          'Weaviate에는 개인 콘텐츠 크리에이터용 제휴 프로그램이 아니라 기업 대상 파트너 생태계(Technology Alliance Partners, 시스템 통합업체, 부가가치 리셀러)가 있습니다 — 2026년 12월 22일에 이 페이지를 읽었을 때 weaviate.io에서 추천당 수수료 구조는 발견되지 않았습니다.',
+          'Weaviate의 [파트너 페이지](https://weaviate.io/partners)에는 Platform Partners(AWS, Google Cloud, Azure 포함), Technology Partners, 시스템 통합업체가 나열되어 있고 "Register a Deal" 옵션도 있습니다. PromptQuorum은 2026년 12월 22일에 이 페이지를 읽었을 때 제휴 프로그램이나 추천당 수수료 프로그램을 찾지 못했습니다.',
         ],
         items: [
           '셀프호스팅: 무료, BSD-3-Clause 코어(일부 기능은 Weaviate License 키 필요), 사용 한도 없음',
@@ -3411,7 +3411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Qdrant](https://qdrant.tech/pricing/)는 오픈소스(Apache 2.0)이며 Rust로 작성되었고, 무료 Qdrant Cloud 계층(0.5 vCPU / 1GB RAM / 4GB 디스크, 2026년 12월 22일에 읽은 가격 페이지)이 있습니다. 기간 제한은 없지만 Qdrant 문서에 따르면 생성에 신용카드가 필요하고, 비활성 무료 클러스터는 일시 중지된 뒤 삭제됩니다(아래 참조).** 셀프호스팅은 규모에 관계없이 무료이며, 자체 인프라 비용만 듭니다.',
           '무료 계층: 0.5 vCPU, 1GB RAM, 4GB 디스크, 단일 노드 클러스터, Qdrant가 호스팅하는 일부 모델의 무료 클라우드 추론. Qdrant 문서는 768차원 벡터 약 100만 개를 담을 수 있다고 설명합니다. Standard: 무료 계층을 넘는 종량제, 전용 리소스, 유연한 확장, 가동 시간 SLA 99.5% — Pinecone이나 Weaviate와 달리 Qdrant는 Standard의 월 정액 최소 요금을 공개하지 않습니다. Premium: 최소 지출 필요(금액 비공개), SSO, 프라이빗 VPC 링크, 가동 시간 SLA 99.9%(단일 AZ) 또는 99.95%(멀티 AZ), 1시간 응답 SLA의 24/7 지원. Hybrid Cloud와 Private Cloud: 데이터 레지던시와 규제 요건을 위한 맞춤 가격.',
           `Qdrant의 GitHub 저장소는 스타 ${S.ko('qdrant')}개를 기록했으며(PromptQuorum 디렉터리 데이터, 2026년 12월 22일 공개 GitHub API로 갱신) 오픈소스 세 가지 중 가장 많습니다. Qdrant는 2026년 3월 12일 5,000만 달러 규모의 시리즈 B 투자 유치를 발표했습니다([Qdrant 공식 발표](https://qdrant.tech/blog/series-b-announcement/)).`,
-          'Qdrant의 파트너 페이지에는 클라우드 인프라 파트너(AWS, Google Cloud, Microsoft Azure, Oracle Cloud, DigitalOcean 등 매니지드 배포용)와 스타트업 할인 프로그램이 나열되어 있으며, 개인 콘텐츠 제작자를 위한 제휴 프로그램은 없습니다.',
+          'Qdrant의 [파트너 페이지](https://qdrant.tech/partners/)에는 AWS, Google Cloud, Microsoft Azure 마켓플레이스 등록과 Startup Program 링크가 나열되어 있습니다. PromptQuorum은 2026년 12월 22일에 이 페이지를 읽었을 때 제휴 프로그램을 찾지 못했습니다.',
         ],
         items: [
           '셀프호스팅: 무료, Apache 2.0, 무제한',
@@ -3430,13 +3430,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chroma: 임베디드, 1인 개발자에게 적합',
         content: [
           '**[Chroma](https://www.trychroma.com/)는 오픈소스(Apache 2.0, Rust 코어를 가진 Python 기반)이며, 별도 데이터베이스 서버 없이 Python 프로세스 안에 직접 내장되어 실행되므로 개인 프로젝트나 프로토타입을 간단히 시작할 수 있습니다.** Chroma는 매니지드 서비스인 Chroma Cloud를 단계적으로 종료한다고 발표했습니다.',
-          '[Chroma의 종료 공지](https://www.trychroma.com/cloud-wind-down)에 따르면 Chroma Cloud의 쓰기는 2026년 12월 7일에 비활성화되었고 읽기는 2026년 12월 22일에 종료됩니다. 공지는 이 전환이 기존 Chroma Cloud 서비스에만 적용되며 오픈소스 Chroma는 Apache 2.0으로 계속 제공된다고 밝힙니다(2026년 12월 22일에 읽은 공지). Chroma의 예전 가격 페이지는 이제 이 공지로 리디렉션되므로 여기서는 Chroma Cloud의 계층이나 가격을 싣지 않습니다.',
+          '[Chroma의 종료 공지](https://www.trychroma.com/cloud-wind-down)에 따르면 Chroma Cloud의 쓰기는 2026년 12월 7일에 비활성화되었고 읽기는 2026년 12월 22일부터 비활성화되었습니다. 공지는 이 전환이 기존 Chroma Cloud 서비스에만 적용되며 오픈소스 Chroma는 Apache 2.0으로 계속 제공된다고 밝힙니다(2026년 12월 22일에 읽은 공지). Chroma의 예전 가격 페이지는 이제 이 공지로 리디렉션되므로 여기서는 Chroma Cloud의 계층이나 가격을 싣지 않습니다.',
           'Chroma는 [2026년 10월 23일 발표](https://www.trychroma.com/blog/chroma-joins-replit)에서 Replit 합류를 위한 확정 계약을 체결했으며 오픈소스 Chroma는 계속된다고 밝혔습니다. 셀프호스팅이나 내장형 사용은 계속 무료이고, 로컬 또는 단일 프로세스 사용에는 서버가 필요 없습니다. 공유 배포를 위한 클라이언트-서버 모드도 있습니다.',
           `Chroma의 GitHub 저장소는 스타 ${S.ko('chroma')}개를 기록했습니다(PromptQuorum 디렉터리 데이터, 2026년 12월 22일 공개 GitHub API로 갱신). Chroma 문서에 따르면 검색은 dense, sparse, hybrid 검색과 메타데이터 필터링을 지원합니다.`,
         ],
         items: [
           '셀프호스팅/임베디드: 무료, Apache 2.0, 1인 사용 시 서버 불필요',
-          'Chroma Cloud: 단계적 종료 — 쓰기 2026년 12월 7일 중단, 읽기 2026년 12월 22일 종료(Chroma에 따름)',
+          'Chroma Cloud: 단계적 종료 — 쓰기 2026년 12월 7일 중단, 읽기 2026년 12월 22일부터 중단(Chroma에 따름)',
           'Chroma는 Replit에 합류한다고 밝힘(2026년 10월 23일 발표)',
           '오픈소스는 Apache 2.0 유지, 예전 Cloud 가격 페이지는 종료 공지로 리디렉션',
           'Chroma 문서 기준 검색: dense, sparse, hybrid 및 메타데이터 필터링',
@@ -3468,7 +3468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: '소규모 VM에서 셀프호스팅하는 Weaviate', content: 'VM 규모는 Qdrant와 유사하지만, Weaviate의 모듈 시스템(벡터화기, 재순위 모델)은 첫 달에 약간의 추가 설정 시간을 필요로 합니다 — 일회성 설치에 2~3시간을 추가로 확보하십시오. 지속적인 운영 부담은 Qdrant와 비슷합니다. 12개월 추정 총액: 약 2,550~4,700달러로, Qdrant의 수치와 비슷하지만 초기 설치 비용이 다소 더 높습니다.' },
           { title: 'Pinecone Standard(매니지드)', content: '벡터 100만 개(약 3GB, GB당 월 0.33달러 저장 요금 기준 미만)에 중간 수준의 읽기/쓰기 볼륨을 더하면, 소규모 프로덕션 부하는 일반적으로 Standard의 월 50달러 최소 요금에 근접하거나 약간 상회합니다 — 쿼리량에 따라 월 50~150달러를 예상하십시오. 운영 인건비는 필요 없습니다. 12개월 추정 총액: 약 600~1,800달러에 설치 및 유지 관리 시간은 거의 들지 않습니다.' },
           { title: 'Weaviate Cloud Flex(매니지드)', content: '벡터 100만 개 규모에서는 쿼리량이 많지 않은 한 사용량이 일반적으로 월 45달러 Flex 최소 요금에 근접합니다. 12개월 추정 총액: 약 540~700달러에 운영 인건비는 거의 들지 않으며, 규모 면에서 Pinecone의 매니지드 추정치와 비슷합니다.' },
-          { title: '이 비교가 실제로 보여주는 것', content: '특히 100만 개 벡터에서는 운영 인건비를 솔직하게 계산하면 매니지드 클라우드(Pinecone Standard나 Weaviate Flex)가 달러 기준으로 셀프호스팅보다 저렴한 경우가 많습니다. 셀프호스팅이 비용에서 앞서는 분기점은 보통 100만 개 벡터를 한참 넘거나, 기존 운영 팀이 이미 다른 워크로드를 위해 VM을 돌리고 있어 한계 비용이 거의 없을 때입니다. Qdrant 문서는 클라우드 무료 계층(0.5 vCPU/1GB RAM)이 768차원 벡터 약 100만 개를 담을 수 있다고 설명하지만, 전용 리소스가 없고 비활성 제한이 있습니다. 이 비교의 프로덕션 시나리오가 아니라 개발과 테스트용 무료 계층으로 보세요.' },
+          { title: '이 비교가 실제로 보여주는 것', content: '특히 100만 개 벡터에서는 운영 인건비를 계산하면 매니지드 클라우드(Pinecone Standard나 Weaviate Flex)가 달러 기준으로 셀프호스팅보다 저렴한 경우가 많습니다. 셀프호스팅이 비용에서 앞서는 분기점은 보통 100만 개 벡터를 한참 넘거나, 기존 운영 팀이 이미 다른 워크로드를 위해 VM을 돌리고 있어 한계 비용이 거의 없을 때입니다. Qdrant 문서는 클라우드 무료 계층(0.5 vCPU/1GB RAM)이 768차원 벡터 약 100만 개를 담을 수 있다고 설명하지만, 전용 리소스가 없고 비활성 제한이 있습니다. 이 비교의 프로덕션 시나리오가 아니라 개발과 테스트용 무료 계층으로 보세요.' },
         ],
       },
       whichToUse: {
@@ -3496,7 +3496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: '흔한 실수',
         mistakes: [
-          { mistake: '순수 매니지드 벤더가 줄 수 없는 데이터 레지던시 보장이 필요한 프로젝트에 Pinecone을 선택', problem: 'Pinecone에는 셀프호스팅 옵션이 없습니다 — 컴플라이언스 요건이 "데이터가 우리가 통제하는 인프라를 절대 벗어나지 않는다"라면 Pinecone의 표준 클라우드 계층으로는 이를 충족할 수 없으며, 맞춤 가격의 BYOC 제품만이 이에 근접합니다.', fix: '데이터 레지던시가 엄격한 요건이라면 셀프호스팅 Qdrant나 Weaviate를 사용하거나, 특정 Pinecone 계층이 작동할 것이라고 가정하기 전에 Pinecone의 BYOC 옵션을 영업팀과 직접 평가하십시오.' },
+          { mistake: '순수 매니지드 벤더가 줄 수 없는 데이터 레지던시 보장이 필요한 프로젝트에 Pinecone을 선택', problem: 'Pinecone에는 셀프호스팅 에디션이 없습니다 — 컴플라이언스 요건이 "데이터가 우리가 통제하는 인프라를 절대 벗어나지 않는다"라면 Pinecone의 표준 클라우드 계층으로는 이를 충족할 수 없으며, 맞춤 가격의 BYOC 제품만이 이에 근접합니다.', fix: '데이터 레지던시가 엄격한 요건이라면 셀프호스팅 Qdrant나 Weaviate를 사용하거나, 특정 Pinecone 계층이 작동할 것이라고 가정하기 전에 Pinecone의 BYOC 옵션을 영업팀과 직접 평가하십시오.' },
           { mistake: 'Weaviate Cloud의 무료 계층이 Qdrant나 Pinecone만큼 크다고 가정', problem: 'Weaviate Cloud의 Free 플랜은 객체 100,000개, 메모리 1GB, 디스크 10GB로 제한되고 가용성은 최선 노력형이며 백업 보존이 없어, 프로덕션 규모로 커지는 프로토타입은 곧 한도를 넘습니다.', fix: 'Free 플랜에 의존하기 전에 객체 수를 100,000개 한도와 비교하고, 가용성 보장이나 백업이 필요해지면 월 45달러 Flex 플랜을 예산에 반영하거나 무료 BSD-3-Clause 버전을 셀프호스팅하십시오.' },
           { mistake: '운영 시간을 예산에 반영하지 않고 셀프호스팅', problem: '"셀프호스팅이 무료"인 소프트웨어라도 여전히 패치, 모니터링, 백업을 담당할 사람이 필요합니다 — VM 비용만을 유일한 비용으로 취급하는 팀은 인건비를 계산에 넣었을 때 실제 총액에 놀라게 됩니다.', fix: '셀프호스팅이 자동으로 더 저렴하다고 가정하기 전에 완전한 셀프호스팅 추정치(VM 비용 + 운영 시간)를 매니지드 클라우드의 진입 계층과 비교하십시오 — 위의 12개월 TCO 비교를 참조하십시오.' },
           { mistake: 'Chroma의 임베디드 모드를 다중 서비스 프로덕션 배포에 사용', problem: '임베디드 모드는 단일 Python 프로세스 안에서 실행됩니다 — 여러 서비스가 동시에 동일한 벡터 스토어를 조회해야 하는 아키텍처에는 맞지 않습니다.', fix: '공유 또는 프로덕션 배포에는 직접 운영하는 Chroma의 클라이언트-서버 모드를 쓰거나 다른 매니지드 서비스를 고르세요. Chroma에 따르면 Chroma Cloud는 단계적으로 종료되므로 새 프로젝트를 올리지 마세요. 내장 모드는 단독 프로토타입과 단일 프로세스 앱에만 쓰세요.' },
@@ -3508,20 +3508,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: '벡터 데이터베이스란 무엇입니까?', a: '벡터 데이터베이스는 AI 모델이 생성한 텍스트, 이미지 또는 기타 데이터의 숫자 표현인 임베딩을 저장하고, 쿼리 임베딩과 가장 관련성 높은 항목을 찾기 위해 유사도 검색을 실행합니다. 이 검색(retrieval) 단계는 언어 모델에 사용자의 질문과 함께 검색된 관련 컨텍스트를 제공하는 RAG(retrieval-augmented generation)의 핵심 메커니즘입니다.' },
-          { q: 'Pinecone이 Weaviate보다 낫습니까?', a: '어느 쪽도 모든 상황에서 더 낫다고 할 수는 없습니다. Pinecone은 셀프호스팅 옵션이 없는 클라우드 전용 서비스로, 인프라 작업을 전혀 원하지 않는다면 더 단순하지만 데이터 레지던시 통제가 필요하다면 제약이 됩니다. Weaviate는 무료 셀프호스팅 버전과 매니지드 클라우드 옵션을 모두 제공해 더 큰 유연성을 주지만, 다만 Weaviate Cloud에도 무료 계층(객체 100,000개)이 있으며, 유료 Flex는 월 45달러부터입니다.' },
+          { q: 'Pinecone이 Weaviate보다 낫습니까?', a: '어느 쪽도 모든 상황에서 더 낫다고 할 수는 없습니다. Pinecone은 셀프호스팅 에디션이 없는 클라우드 전용 서비스로, 인프라 작업을 전혀 원하지 않는다면 더 단순하지만 데이터 레지던시 통제가 필요하다면 제약이 됩니다. Weaviate는 무료 셀프호스팅 버전과 매니지드 클라우드 옵션을 모두 제공해 더 큰 유연성을 주지만, 다만 Weaviate Cloud에도 무료 계층(객체 100,000개)이 있으며, 유료 Flex는 월 45달러부터입니다.' },
           { q: '벡터 100만 개를 저장하고 조회하는 데 비용이 얼마나 듭니까?', a: '대략적인 추정치(예시): Pinecone Standard는 쿼리량에 따라 월 50~150달러 수준입니다(월 50달러 최소 요금에 근접). Weaviate Cloud Flex는 이 규모에서 월 45달러 최소 요금에 근접합니다. 소규모 VM에서 셀프호스팅하는 Qdrant나 Weaviate는 인프라 비용이 월 약 50~80달러이며 여기에 운영 인건비가 더해지는데, 인건비를 계산에 넣으면 정확히 벡터 100만 개 규모의 12개월 총액이 일반적으로 매니지드 클라우드보다 높아집니다 — 그 근거는 위의 전체 TCO 비교를 참조하십시오.' },
           {
             q: 'Chroma에서 Qdrant로 어떻게 마이그레이션합니까?',
-            a: 'Chroma의 Python 클라이언트로 벡터와 메타데이터를 내보낸 뒤(collection.get()에 include=["embeddings","metadatas","documents"] 지정), Qdrant Python 클라이언트의 upsert() 메서드로 Qdrant 컬렉션에 일괄 업로드하면서 Chroma의 메타데이터 필드를 Qdrant의 페이로드 구조에 매핑합니다. Qdrant는 [Chroma용 마이그레이션 도구](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/)(Docker 이미지)도 문서화하고 있으며, 해당 페이지에 따르면 거리 지표의 기본값은 euclid이므로 Chroma 컬렉션에 맞게 설정해야 하고, Chroma Cloud는 요청당 최대 300개 레코드를 반환합니다. 둘 다 표준 임베딩 형식을 쓰므로 벡터 자체는 변환할 필요가 없습니다.',
+            a: 'Chroma의 Python 클라이언트로 벡터와 메타데이터를 내보낸 뒤(collection.get()에 include=["embeddings","metadatas","documents"] 지정), Qdrant Python 클라이언트의 upsert() 메서드로 Qdrant 컬렉션에 일괄 업로드하면서 Chroma의 메타데이터 필드를 Qdrant의 페이로드 구조에 매핑합니다. Qdrant는 [Chroma용 마이그레이션 도구](https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/)(Docker 이미지)도 문서화하고 있으며, 해당 페이지에 따르면 거리 지표의 기본값은 euclid이므로 Chroma 컬렉션에 맞게 설정해야 하고, 해당 페이지에 따르면 Chroma Cloud 소스에서의 내보내기는 요청당 최대 300개 레코드로 제한되어 있었습니다. 둘 다 표준 임베딩 형식을 쓰므로 벡터 자체는 변환할 필요가 없습니다.',
           },
           {
             q: 'Qdrant와 Weaviate는 같은 것입니까?',
             a: `아니요. 둘 다 하이브리드 검색을 지원하는 셀프호스팅 가능한 오픈소스 벡터 데이터베이스이지만, Qdrant는 Rust로 작성되었고(Apache 2.0) Weaviate는 Go로 작성되었습니다(BSD-3-Clause 코어, 일부 라이선스 키 필요 기능에는 별도의 Weaviate License). GitHub 스타는 Qdrant가 더 많고(${S.ko('qdrant')}개 대 ${S.ko('weaviate')}개, 2026년 12월 22일에 읽음) 무료 클라우드 계층(0.5 vCPU/1GB RAM/4GB 디스크, 신용카드 등록 필요)도 있습니다. Weaviate는 내장 벡터화와 리랭킹을 위한 모듈 생태계가 더 넓고, 자체 무료 클라우드 계층은 객체 100,000개로 제한됩니다.`,
           },
-          { q: 'Pinecone, Weaviate, Qdrant, Chroma에는 제휴 프로그램이 있습니까?', a: 'Pinecone은 콘텐츠 제작자를 위한 실제 공개 제휴 프로그램을 운영하고 있으며, pinecone.io/partners에 게재되어 있습니다(2026년 12월 22일에 읽음). 이는 기업 대상인 Solution Partner 및 Referral 프로그램과는 별개입니다. Weaviate와 Qdrant는 개인 대상 제휴 프로그램이 아니라 기업 대상 기술/솔루션/리셀러 파트너 생태계를 유지하고 있습니다. Chroma의 벡터 데이터베이스(trychroma.com)에 대한 제휴 프로그램은 발견되지 않았습니다. PromptQuorum은 현재 이들 프로그램 중 어디에도 가입되어 있지 않습니다 — 이 페이지의 모든 링크는 단순 제품 링크입니다.' },
+          { q: 'Pinecone, Weaviate, Qdrant, Chroma에는 제휴 프로그램이 있습니까?', a: 'Pinecone은 콘텐츠 제작자를 위한 실제 공개 제휴 프로그램을 운영하고 있으며, [pinecone.io/partners](https://www.pinecone.io/partners/)에 게재되어 있습니다(2026년 12월 22일에 읽음). 이는 기업 대상인 Solution Partner 및 Referral 프로그램과는 별개입니다. PromptQuorum은 2026년 12월 22일에 읽은 Weaviate, Qdrant, Chroma 페이지([weaviate.io](https://weaviate.io/partners), [qdrant.tech](https://qdrant.tech/partners/), [trychroma.com](https://www.trychroma.com/))에서 제휴 프로그램을 찾지 못했습니다. PromptQuorum은 현재 이들 프로그램 중 어디에도 가입되어 있지 않습니다 — 이 페이지의 모든 링크는 단순 제품 링크입니다.' },
           {
             q: 'Chroma를 프로덕션에서 사용할 수 있습니까?',
-            a: '예, 내장된 단일 프로세스 모드를 제외하면 가능합니다. 직접 운영한다면 Chroma의 클라이언트-서버 모드는 다중 서비스 프로덕션 배포를 지원합니다. Chroma에 따르면 매니지드 서비스인 Chroma Cloud는 단계적으로 종료되므로(쓰기 2026년 12월 7일 중단, 읽기 2026년 12월 22일 종료) 신규 프로젝트의 선택지가 아닙니다. 내장 모드(Chroma가 별도 서버 없이 하나의 Python 프로세스 안에서 실행)는 개인 프로젝트와 프로토타입에 한정하고, 공유 프로덕션 워크로드에는 쓰지 않는 것이 좋습니다.',
+            a: '예, 내장된 단일 프로세스 모드를 제외하면 가능합니다. 직접 운영한다면 Chroma의 클라이언트-서버 모드는 다중 서비스 프로덕션 배포를 지원합니다. Chroma에 따르면 매니지드 서비스인 Chroma Cloud는 단계적으로 종료되므로(쓰기 2026년 12월 7일 중단, 읽기 2026년 12월 22일부터 중단) 신규 프로젝트의 선택지가 아닙니다. 내장 모드(Chroma가 별도 서버 없이 하나의 Python 프로세스 안에서 실행)는 개인 프로젝트와 프로토타입에 한정하고, 공유 프로덕션 워크로드에는 쓰지 않는 것이 좋습니다.',
           },
           { q: '셀프호스팅 가격과 서버리스/매니지드 가격의 실질적인 차이는 무엇입니까?', a: '셀프호스팅 가격은 인프라 비용(VM 또는 서버)에 패치, 모니터링, 백업을 위한 자신의 운영 시간을 더한 것으로, 쿼리당 요금은 없습니다. 매니지드/서버리스 가격(Pinecone, Weaviate Cloud, Qdrant Cloud)은 월 요금에 저장, 읽기, 쓰기에 대한 사용량 기반 요율을 더해 부과하며, 벤더가 모든 운영을 담당합니다. 셀프호스팅은 규모가 충분히 커서 운영 인건비가 청구서의 작은 부분에 불과하거나, 기존 운영 팀이 이미 거의 제로에 가까운 한계 비용으로 서버를 운영하고 있는 경우에만 순수 달러 비용에서 우위를 보이는 경향이 있습니다.' },
           {
@@ -3531,7 +3531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '문서가 몇천 개밖에 없어도 벡터 데이터베이스가 필요합니까?', a: '아마 필요하지 않을 것입니다. 벡터 약 1만 개 미만이라면 이미 Postgres를 사용 중일 경우 PostgreSQL용 pgvector 확장이 스택에 새로운 서비스를 추가하지 않고도 유사도 검색을 충분히 잘 처리합니다. Pinecone, Weaviate, Qdrant, Chroma 같은 전용 벡터 데이터베이스는 벡터 수, 쿼리량, 필터링 복잡도가 pgvector의 인덱싱이 효율적으로 처리할 수 있는 범위를 넘어설 때 비로소 그 운영 부담을 상쇄할 가치가 있습니다.' },
           {
             q: 'Chroma Cloud는 아직 이용할 수 있나요?',
-            a: 'Chroma에 따르면 오래가지 않습니다. [종료 공지](https://www.trychroma.com/cloud-wind-down)에는 Chroma Cloud의 쓰기가 2026년 12월 7일에 비활성화되었고 읽기는 2026년 12월 22일에 종료되며, 이 변경은 기존 Chroma Cloud 서비스에만 적용된다고 적혀 있습니다. 오픈소스 Chroma는 Apache 2.0으로 계속 제공되며 직접 호스팅할 수 있습니다. Chroma는 Replit에 합류하는 계약을 체결했다고도 밝혔습니다([발표](https://www.trychroma.com/blog/chroma-joins-replit)). 두 페이지 모두 2026년 12월 22일에 읽었습니다.',
+            a: '아니요. Chroma에 따르면 쓰기는 2026년 12월 7일에 비활성화되었고 읽기는 2026년 12월 22일부터 비활성화되었습니다. [종료 공지](https://www.trychroma.com/cloud-wind-down)에는 이 변경이 기존 Chroma Cloud 서비스에만 적용된다고 적혀 있습니다. 오픈소스 Chroma는 Apache 2.0으로 계속 제공되며 직접 호스팅할 수 있습니다. Chroma는 Replit에 합류하는 계약을 체결했다고도 밝혔습니다([발표](https://www.trychroma.com/blog/chroma-joins-replit)). 두 페이지 모두 2026년 12월 22일에 읽었습니다.',
           },
           {
             q: 'Qdrant 무료 클러스터에 신용카드가 필요한가요?',
@@ -3615,7 +3615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 1, name: 'Pinecone', description: '클라우드 전용 매니지드 벡터 데이터베이스. 무료 Starter 계층(2GB); Builder 월 20달러 정액; Standard 월 50달러 최소 사용량.' },
         { '@type': 'ListItem', position: 2, name: 'Weaviate', description: '오픈소스(BSD-3-Clause 코어, 일부 키 필요 기능에는 Weaviate License), 셀프호스팅 또는 Weaviate Cloud. 무료 클라우드 계층(객체 100,000개), Flex는 월 45달러부터.' },
         { '@type': 'ListItem', position: 3, name: 'Qdrant', description: '오픈소스(Apache 2.0), Rust 기반. 셀프호스팅 무료 또는 무료 Qdrant Cloud 계층(신용카드 등록 필요, 비활성 제한 있음, 0.5 vCPU/1GB RAM/4GB 디스크).' },
-        { '@type': 'ListItem', position: 4, name: 'Chroma', description: '오픈소스(Apache 2.0) 내장형 또는 클라이언트-서버형 벡터 데이터베이스. 셀프호스팅 무료. Chroma에 따르면 Chroma Cloud는 단계적으로 종료(읽기는 2026년 12월 22일 종료).' },
+        { '@type': 'ListItem', position: 4, name: 'Chroma', description: '오픈소스(Apache 2.0) 내장형 또는 클라이언트-서버형 벡터 데이터베이스. 셀프호스팅 무료. Chroma에 따르면 Chroma Cloud는 단계적으로 종료(읽기는 2026년 12월 22일부터 중단).' },
       ],
       inLanguage: 'ko',
       url: 'https://www.promptquorum.com/ko/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma',

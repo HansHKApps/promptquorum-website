@@ -11,14 +11,14 @@ export const app: ToolRecord = {
   name: 'Chroma',
   categories: ['vector-databases'],
   interfaces: ['cli', 'library'],
-  locality: 'local', // fully self-hostable OSS under Apache-2.0; Chroma Cloud is a separate managed offering, verified 2026-09-18
+  locality: 'local', // fully self-hostable OSS under Apache-2.0; Chroma's managed Chroma Cloud is being wound down per Chroma's notice (read 2026-12-22); the open-source project continues
   platforms: ['selfhosted'], // researched 2026-11-01 — docs.trychroma.com getting-started: `docker run chromadb/chroma` client-server mode; pip install lists no OSes
   worksWith: ['LangChain', 'LlamaIndex'],
   engine: 'library',
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true },
-  stars: 29931, // github.com/chroma-core/chroma, verified 2026-09-18
+  stars: 29931, // github.com/chroma-core/chroma, read from GitHub's public API on 2026-12-22
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['build', 'docs'],
