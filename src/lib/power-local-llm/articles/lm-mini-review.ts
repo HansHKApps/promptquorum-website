@@ -1,11 +1,14 @@
-// LM Mini Review: iPhone and iPad Chat App for On-Device and Home-Server AI
+// LM Mini Review: Chat App for On-Device and Home-Server AI (iPhone, iPad, Android, Mac)
 // Slug: lm-mini-review
-// Companion to: enchanted-review, pocketpal-ai-review, private-mind-review, anythingllm-mobile-review, lm-studio-review,
-// ollama-review, best-local-llm-apps-iphone-2026
-// Sources: App Store listing id6751125309 (US storefront HTML, version history and reviews; DE/FR/ES/JP/BR/KR storefronts for
-// in-app purchase prices), Apple iTunes lookup API, the developer's privacy policy (last updated 2025-08-16) and the SiliconShelf
-// directory page — read 2026-10-24. No hands-on use. The request came from the site owner, not from the developer: no maker comment exists.
-// Last upstream update 2026-10-19 (v1.10.4) => no stale warning. Locality is hybrid (on-device + own server + remote relay + optional cloud).
+// Companion to: locally-ai-review, chapper-review, enchanted-review, pocketpal-ai-review, private-mind-review,
+// anythingllm-mobile-review, lm-studio-review, ollama-review, best-local-llm-apps-iphone-2026
+// Sources (all read 2026-12-22): App Store listing id6751125309 (US storefront HTML, version history, reviews; DE/FR/ES/JP/BR/KR
+// storefronts for in-app purchase prices and localized titles), Apple iTunes lookup API, Google Play listing net.neuro9.lmmini,
+// lmmini.com (open-source, privacy, terms, download, docs), GitHub slim-elephant/lm-mini README, the neuro9.net privacy policy
+// (dated 2025-08-16) and the LM Studio blog post on LM Link. No hands-on use. The request came from the site owner, not
+// from the developer: no maker comment exists.
+// Last upstream update 2026-12-20 (v1.11.1, App Store version history) => no stale warning. Open core: MIT core on GitHub, Pro and
+// store builds closed. Locality is hybrid (on-device + own server + remote relay + optional cloud).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -15,27 +18,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       freshness_tier: 'semi_annual',
       publishDate: '2026-10-24',
-      dateModified: '2026-10-24',
-      next_refresh_due: '2027-04-24',
+      dateModified: '2026-12-22',
+      next_refresh_due: '2027-06-22',
       theme: 'Mobile & Edge LLMs',
       heroImage: '/images/lm-mini-review-hero-en.webp',
       title: 'LM Mini Review: iPhone Chat App for On-Device and Home-Server AI',
       seoTitle: 'LM Mini Review: On-Device and Home-Server AI for iPhone',
       intro:
-        'LM Mini is a free chat app for iPhone, iPad and Mac from the developer Sultan Haider. According to its App Store listing it can run models on the device, connect to LM Studio, Ollama, Jan AI or oMLX on your own computer, or reach that computer remotely. This review reflects the store listing and the developer\'s privacy policy, as checked on 24 October 2026.',
+        'LM Mini is a free chat app for iPhone, iPad, Android and Mac from the developer Sultan Haider. According to its App Store listing it can run models on the device, connect to LM Studio, Ollama, Jan AI or oMLX on your own computer, or reach that computer remotely. Its maker publishes the core under the MIT licence and keeps the Pro features closed. Version 1.11.1 was released on 20 December 2026. This review reflects the store listings, the maker\'s website and GitHub repository and both privacy policies, read on 22 December 2026.',
       metaDescription:
-        'LM Mini review: free iPhone and iPad chat app with on-device models, LM Studio and Ollama links and remote access. Where chats run, what the policy says.',
+        'LM Mini review: chat app for iPhone, iPad, Android and Mac with on-device models and LM Studio or Ollama links. MIT core, Pro tier, privacy.',
       twitterDescription:
-        'LM Mini review: a free, closed-source chat app for iPhone and iPad that mixes on-device models, your own LM Studio or Ollama server and optional cloud APIs. Where your chats actually run, and what is unverified.',
+        'LM Mini review: a chat app that mixes on-device models, your own LM Studio or Ollama server and optional cloud APIs. MIT-licensed core per its maker, Pro features closed. Where your chats run, and what is unverified.',
       audience:
-        'iPhone and iPad owners who want to know whether LM Mini is really local, which of its modes keep chats on their own hardware, and what the sources confirm and do not.',
-      readTime: '6 min read',
+        'iPhone, iPad and Android owners who want to know whether LM Mini is really local, which of its modes keep chats on their own hardware, what is open source and what needs Pro, and what the sources confirm and do not.',
+      readTime: '8 min read',
       educationalLevel: 'Beginner',
       affiliateDisclosure: false,
       primaryTerm: 'LM Mini review',
       targetKeywords: [
         'lm mini app review',
         'lm mini iphone',
+        'lm mini android',
+        'lm mini open source',
+        'lm mini pro',
         'lm studio iphone app',
         'ollama client for iphone',
         'on-device ai chat ios',
@@ -46,21 +52,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
+        'Android',
         'Mac',
       ],
       leadAnswerBlock:
-        '**LM Mini is a closed-source chat app for iPhone and iPad that combines on-device models with a connection to LM Studio, Ollama, Jan AI or oMLX on your own computer.** **Its privacy policy dates from August 2025 and describes only the LM Studio connection, so check what the app does today before sending sensitive chats.**',
+        '**LM Mini is a chat app for iPhone, iPad, Android and Mac that runs models on the device or connects to LM Studio, Ollama or Jan AI on your own computer.** **Its maker calls the core open source (MIT); Pro features stay closed.**',
       quickAnswerTop: {
         en: {
           question: 'Does LM Mini keep my chats on my own devices?',
           answer:
-            'According to the listing, mostly yes: on-device models need no internet after the download, and connected mode talks to a computer you run. Optional cloud APIs send requests to the provider you pick, and none of this was tested.',
+            'Per its listing and the maker\'s policy, ordinary chats stay on the device or go to the computer you set up. Cloud providers you add, the remote relay and Firebase analytics are exceptions, and PromptQuorum tested none of it.',
           bullets: [
-            'Free on the [App Store](https://apps.apple.com/us/app/lm-mini/id6751125309), for iOS or iPadOS 16.0 or later and macOS 14.0 or later.',
-            'Apple Intelligence chat with no download since version 1.10.4, on supported iOS 26 and macOS 26 devices.',
-            'A paid tier is sold as in-app purchases: monthly, yearly or lifetime.',
+            'Free on the [App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) and on [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini); a Pro tier is sold as in-app purchases.',
+            'Latest version 1.11.1, released on 20 December 2026 (App Store version history, read on 22 December 2026).',
+            'The core is on [GitHub](https://github.com/slim-elephant/lm-mini) under the MIT licence; Pro features and the store builds are closed, per the maker.',
           ],
-          updatedDate: '2026-10',
+          updatedDate: '2026-12',
         },
       },
       toc: [
@@ -85,11 +92,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'pricing',
         },
         {
+          label: 'Free Core and Pro Features',
+          anchor: 'open-core',
+        },
+        {
           label: 'Features Listed by the Developer',
           anchor: 'key-features',
         },
         {
-          label: 'Privacy Policy and Data Flow',
+          label: 'Privacy Policies and Data Flow',
           anchor: 'privacy',
         },
         {
@@ -130,25 +141,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               type: 'one-sentence',
               text:
-                'LM Mini is a closed-source iPhone, iPad and Mac chat app that can run models on the device, connect to a model server on your own computer, or reach that computer remotely.',
+                'LM Mini is a chat app for iPhone, iPad, Android and Mac that can run models on the device, connect to a model server on your own computer, or reach that computer remotely; its maker publishes the free core as open source under the MIT licence.',
             },
             {
               type: 'plain-terms',
               text:
-                'You install it from the App Store and pick a mode: download a model to the phone, point the app at LM Studio, Ollama, Jan AI or oMLX on your network, or use the developer\'s remote service. Cloud providers such as OpenAI are optional extras.',
+                'You install it from the App Store or Google Play and pick a mode: download a model to the phone, point the app at LM Studio, Ollama, Jan AI or oMLX on your network, or use the maker\'s remote service (Pro). Cloud providers such as OpenRouter are optional extras with your own key.',
             },
           ],
           items: [
-            'Developer: Sultan Haider, who published the first release on 20 September 2025; version 1.10.4 followed on 19 October 2026, and the listing shows 25 releases since July 2026.',
-            'Reach: the US App Store shows 4.5 stars from 152 ratings, a modest but real track record.',
-            'Platforms: iOS and iPadOS 16.0 or later and macOS 14.0 or later, plus an Apple Watch app; no Android build was found.',
-            'Website: the listing links no developer website, and the only public developer page found is the privacy policy.',
+            'Developer: Sultan Haider; the App Store shows "© 2026 Neuro9". The first release was on 20 September 2025, and the last upstream update was version 1.11.1 on 20 December 2026, per the App Store version history read on 22 December 2026.',
+            'Reach: on 22 December 2026 the US App Store showed 4.4 stars from 173 ratings and Google Play showed 3.7 from 50 reviews with "1K+" downloads.',
+            'Platforms: iOS and iPadOS 16.0 or later, macOS 14.0 or later and watchOS 10.0 or later per the App Store, and Android 7.0 or later per lmmini.com; Windows and Linux only through a companion relay.',
+            'Source: the core is on GitHub under the MIT licence; per the maker, Pro features and the official store builds contain closed components.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'This review is based on the App Store listing, Apple\'s lookup data and the developer\'s privacy policy, checked on 24 October 2026. It involved no hands-on use, network inspection or benchmarking.',
+                'This review is based on the App Store listings of seven storefronts, the Google Play listing, the maker\'s website lmmini.com (open-source page, privacy policy, terms, docs), the GitHub README and the older neuro9.net privacy policy, all read on 22 December 2026. It involved no hands-on use, network inspection or benchmarking, and the maker was not asked for comment.',
             },
           ],
         },
@@ -156,24 +167,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'what-is-lm-mini',
           title: 'What Is LM Mini?',
           content: [
-            '**LM Mini is a chat client for local and remote language models on Apple devices.** The App Store subtitle is "AI Chat for Ollama & LM Studio", and the listing describes one app for "phone-side models and your desktop local setup".',
-            'The developer is listed as Sultan Haider; the App Store shows no company name or website, and the listing names no affiliation with LM Studio, Ollama, Jan AI or oMLX.',
+            '**LM Mini is a chat client for local and remote language models on Apple devices and Android.** The US App Store lists it as "LM Mini for Ollama & LM Studio" with the subtitle "Private Offline AI Chat", which is the developer\'s own wording, and the description covers "phone-side models and your desktop local setup".',
+            'The developer is listed as Sultan Haider. The listing names no affiliation with LM Studio, Ollama, Jan AI or oMLX, and the lmmini.com terms and privacy policy name no company country.',
           ],
         },
         whereItRuns: {
           id: 'where-it-runs',
           title: 'Where Your Chats Run',
           content: [
-            '**LM Mini is hybrid, not purely local: the listing describes four paths, and where a chat runs depends on the mode you pick.**',
+            '**LM Mini is hybrid, not purely local: the listing describes three modes, and where a chat runs depends on the mode you pick.**',
           ],
           items: [
-            '**On the phone.** You download a model and chat with no internet. The listing says phone models are smaller than hosted ones and that speed depends on the device. Apple Intelligence chat uses the model built into the device and needs no download.',
-            '**On your own computer.** The app connects to LM Studio, Ollama, Jan AI or oMLX over Wi-Fi or USB; the model then runs on that computer, not on the phone.',
-            '**Through LM Mini Connect.** A remote mode for reaching your computer away from home, "encrypted with your key". How the traffic is routed is not described.',
-            '**In the cloud, if you add it.** Optional API providers such as OpenAI, OpenRouter, Mistral, DeepSeek and Google Gemini receive your requests, and web search through SearXNG sends queries to a search server. Optional encrypted cloud backups also exist.',
+            '**On the phone.** You download a model and chat with no internet. The listing says phone models are smaller than hosted ones and that speed depends on the device. Apple Intelligence chat uses the model built into the device. Per lmmini.com, bigger models and MLX models need Pro.',
+            '**On your own computer.** The app connects to LM Studio, Ollama, Jan AI or oMLX over Wi-Fi or USB, and lmmini.com adds Unsloth. The model then runs on that computer, not on the phone.',
+            '**Remote, through LM Mini Connect or Home.** The listing says remote access is "encrypted with your key". The lmmini.com policy says the relay forwards encrypted packets and does not store chats; lmmini.com lists remote access as Pro.',
+            '**In the cloud, if you add it.** Per lmmini.com, cloud providers such as OpenRouter, Mistral, DeepSeek and Gemini work with your own key (Pro). Web search through SearXNG sends queries to a search server, and iCloud sync and an encrypted backup are optional.',
           ],
-          note:
-            'The SiliconShelf directory tags LM Mini "on-device" and "offline" by keyword and says it did not test them; this review did not either.',
         },
         getIt: {
           id: 'get-it',
@@ -189,58 +198,132 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 '[App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) (free download, iOS or iPadOS 16.0 or later)',
             },
             {
+              Platform: 'Apple Watch',
+              'Where to get it': 'Same App Store listing (watchOS 10.0 or later)',
+            },
+            {
+              Platform: 'Android',
+              'Where to get it':
+                '[Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini) (Android 7.0 or later, per lmmini.com)',
+            },
+            {
               Platform: 'Mac',
               'Where to get it':
-                'Same App Store listing (macOS 14.0 or later); it does not say whether this is a native Mac build',
+                '[LM Mini Home](https://lmmini.com/download.html) or the same App Store listing (macOS 14.0 or later)',
+            },
+            {
+              Platform: 'Windows and Linux',
+              'Where to get it': 'Connect companion for remote access only, per lmmini.com',
+            },
+            {
+              Platform: 'Source code',
+              'Where to get it': '[GitHub](https://github.com/slim-elephant/lm-mini) (MIT licence, core only)',
             },
             {
               Platform: 'Website',
-              'Where to get it': 'No official website found; the App Store listing links none',
+              'Where to get it': '[lmmini.com](https://lmmini.com/), not linked from the App Store listing',
             },
             {
-              Platform: 'Privacy policy',
+              Platform: 'Privacy policy (site)',
+              'Where to get it': '[lmmini.com policy](https://lmmini.com/privacy.html) (dated 6 October 2026)',
+            },
+            {
+              Platform: 'Privacy policy (App Store)',
               'Where to get it':
-                '[LM Mini privacy policy](https://neuro9.net/LMMini/privacy.html) (last updated 16 August 2025)',
+                '[neuro9.net policy](https://neuro9.net/LMMini/privacy.html) (dated 16 August 2025)',
             },
           ],
           note:
-            'Version reviewed: 1.10.4, released on 19 October 2026. Connected mode needs LM Studio, Ollama, Jan AI or oMLX running on a computer. The 1.10.4 notes add Apple Intelligence chat, a simpler setup that shows servers found on Wi-Fi, a choice between bubble and full-width chat style, and an improved Pro page.',
+            'Version covered: 1.11.1, released on 20 December 2026, which is the last upstream update found, so no stale warning applies. Connected mode needs LM Studio, Ollama, Jan AI or oMLX running on a computer. Per the release notes, 1.11.1 added Danish and Esperanto, plain IP addresses and runtime info for on-device models; 1.11.0 (13 December 2026) added Task mode, where the model browses the web in a floating window and hands back a spreadsheet or PDF, and photo input for on-device vision models. The Connect app for Mac is deprecated and works through 31 December 2026, per lmmini.com.',
         },
         pricing: {
           id: 'pricing',
           title: 'Pricing',
           content: [
-            '**The app is a free download with a paid tier sold as in-app purchases: $4.99 per month, $29.99 per year or $119.99 once for lifetime access, as shown on the [US App Store](https://apps.apple.com/us/app/lm-mini/id6751125309).**',
-            'The listing does not say which features need a purchase. Prices differ by storefront.',
+            '**LM Mini is a free download with a Pro tier sold as in-app purchases: $4.99 per month, $29.99 per year or $119.99 once for lifetime access, as the [US App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) showed on 22 December 2026.**',
+            'Prices differ by storefront and can change. The lmmini.com terms (6 October 2026) say lifetime access lasts "for as long as we commercially offer and maintain" the app, and that hosted features may be modified or discontinued with reasonable notice. The next section lists what Pro covers.',
           ],
+        },
+        openCore: {
+          id: 'open-core',
+          title: 'Free Core and Pro Features',
+          content: [
+            '**The maker publishes the free core under the MIT licence on [GitHub](https://github.com/slim-elephant/lm-mini); Pro features and the official store builds are closed.** The README calls the repository "an exported snapshot" in which the Pro code is replaced by stubs, and the lmmini.com terms say the LM Mini name and logo are proprietary.',
+          ],
+          columns: [
+            'Area',
+            'Free (MIT core)',
+            'Pro only',
+          ],
+          rows: [
+            {
+              Area: 'Servers',
+              'Free (MIT core)': 'LM Studio, Ollama, oMLX, Jan, Unsloth',
+              'Pro only': 'Remote access over the relay',
+            },
+            {
+              Area: 'On-device models',
+              'Free (MIT core)': 'Starter models, one imported GGUF',
+              'Pro only': 'Full catalog, MLX, Hugging Face downloads',
+            },
+            {
+              Area: 'Chat',
+              'Free (MIT core)': 'Personas, folders, attachments, vision',
+              'Pro only': 'Group chat, memory, branching',
+            },
+            {
+              Area: 'Voice',
+              'Free (MIT core)': 'Speech-to-text, system voices, Kokoro',
+              'Pro only': 'ElevenLabs and Grok voices',
+            },
+            {
+              Area: 'Search and tools',
+              'Free (MIT core)': 'SearXNG, MCP',
+              'Pro only': 'Pro Search, URL reader, Code Sandbox',
+            },
+            {
+              Area: 'Cloud providers',
+              'Free (MIT core)': 'Not in the free list',
+              'Pro only': 'Your own key: OpenRouter, Mistral, Gemini',
+            },
+            {
+              Area: 'Data',
+              'Free (MIT core)': 'Chat export as PDF or TXT',
+              'Pro only': 'App Lock, cloud backup, Markdown export',
+            },
+          ],
+          note:
+            'Abridged from the [lmmini.com open-source page](https://lmmini.com/open-source.html), read on 22 December 2026. The US App Store description still lists group chat, memory and background generation without marking them Pro, while the Japanese App Store and Google Play listings label remote access as Pro, so check the in-app paywall before buying.',
         },
         features: {
           id: 'key-features',
           title: 'Features Listed by the Developer',
           content: [
-            '**Everything below comes from the App Store description and release notes; none of it was tested.**',
+            '**Everything below comes from the App Store description, the lmmini.com pages and the release notes; none of it was tested.**',
           ],
           items: [
-            '**Chat.** Conversation history with folders and context-usage tracking, personas, group chat with up to five models, memory, on-device semantic search across chats and background generation.',
-            '**Models and servers.** Download and run on-device models, connect to custom servers with custom headers, manage and download models on LM Studio from the phone, and import chats from LM Studio.',
-            '**Voice and images.** Voice chat with Kokoro, and image generation through ComfyUI and Automatic1111.',
-            '**Tools and search.** Web search through SearXNG and MCP tool calling; since version 1.10.3, LM Studio MCP tools are also available from Siri and Shortcuts.',
-            '**Apple devices.** An Apple Watch app since version 1.10.0, and Apple Intelligence chat since version 1.10.4.',
+            '**Chat.** Conversation history with folders and context-usage tracking, personas, group chat with up to five models, memory, on-device semantic search across chats and background generation. Since version 1.10.14, characters react in chat and SillyTavern cards can be imported. Since 1.10.4, setup lists servers found on Wi-Fi and chat can use a bubble or full-width style.',
+            '**Models and servers.** Download and run on-device models, connect to custom servers with custom headers, manage and download models on LM Studio from the phone, and import chats from LM Studio. Version 1.10.7 added a direct Wi-Fi connection to the Mac, and 1.10.10 added the import of one own GGUF or MLX model on any plan. Since 1.10.3, API keys, tokens and server headers are kept in the Keychain or Keystore.',
+            '**Voice and images.** Voice chat with Kokoro, German and Russian Piper voices since 1.10.3, and image generation through ComfyUI and Automatic1111.',
+            '**Tools and search.** Web search through SearXNG and MCP tool calling; since version 1.10.3, LM Studio MCP tools are also available from Siri and Shortcuts, and since 1.11.0 a Task mode browses the web for a job.',
+            '**Devices.** An Apple Watch app since version 1.10.0, Apple Intelligence chat since version 1.10.4 on supported iOS 26 and macOS 26 devices, and an Android app.',
           ],
           note: 'The installed build is the final authority on what works.',
         },
         privacy: {
           id: 'privacy',
-          title: 'Privacy Policy and Data Flow',
+          title: 'Privacy Policies and Data Flow',
           content: [
-            '**The privacy policy says the app does not collect, store or transmit personal data to external servers or third parties, and that all processing happens between your device and your local LM Studio server.** It lists chat history, settings and server connection details as stored on the device and names no analytics or advertising services.',
-            'The policy was last updated on 16 August 2025, five weeks before the first release, and it does not mention on-device models, Ollama, Jan AI, oMLX, LM Mini Connect, cloud API providers or encrypted cloud backups. The App Store privacy label says "Data Not Collected" and notes that Apple has not verified it; the description adds that requests to optional cloud providers go to the provider you pick.',
+            '**LM Mini has two privacy policies with different dates, and the App Store privacy label says "Data Not Collected", as declared by the developer.**',
+            'The policy linked from the App Store (neuro9.net, dated 16 August 2025) says the app does not collect, store or transmit personal data to external servers or third parties, that all processing happens between your device and your local LM Studio server, and that there are no third-party analytics or advertising services. It predates on-device models, Ollama, remote access and cloud providers.',
+            'The lmmini.com policy (dated 6 October 2026) says chats stay local by default and that ordinary chat goes to the backend you configure, not to an LM Mini server. It says the relay forwards encrypted packets and does not store chats, and that iCloud sync and an encrypted backup with your own passphrase are optional. It also says the store apps may connect to Google Firebase, with an anonymous account ID and Firebase Analytics events such as app opens, platform, paywall views and first purchase, "not chat text or prompts", and that builds compiled from source ship without Firebase configuration.',
+            'Google Play\'s Data safety section, as provided by the developer, says no data is collected or shared with third parties.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'The app is closed source, so none of these statements can be checked in code, and PromptQuorum has not inspected network traffic. Anyone using cloud APIs, LM Mini Connect or cloud backups should confirm in the app which data leaves the device.',
+                'The core source code is public, but the Pro features and the store builds are closed, and PromptQuorum has not inspected network traffic. The lmmini.com policy lists Firebase Analytics while the App Store label says "Data Not Collected"; this review cannot say how the two fit together. Anyone using cloud providers, remote access or backups should confirm in the app which data leaves the device.',
             },
           ],
         },
@@ -248,9 +331,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'who-should-use',
           title: 'Who Should Use It',
           items: [
-            '**iPhone and iPad owners who already run LM Studio, Ollama, Jan AI or oMLX.** One app covers the home server and, when away from it, the phone-side models.',
-            '**People who want to try on-device models without a server.** Download a model, or use Apple Intelligence on supported devices.',
+            '**iPhone, iPad and Android owners who already run LM Studio, Ollama, Jan AI or oMLX.** One app covers the home server and, when away from it, the phone-side models.',
+            '**People who want to try on-device models without a server.** Download a starter model, or use Apple Intelligence on supported devices.',
             '**Users of ComfyUI, Automatic1111 or MCP tools** who want them inside a phone chat client.',
+            '**Readers who want to read the code.** The free core is on GitHub under the MIT licence.',
           ],
         },
         whoShouldNotUse: {
@@ -258,12 +342,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'What We Could Not Verify',
           items: [
             '**Hands-on behavior.** This review did not time answers, test offline use or measure battery and storage.',
-            '**The on-device runtime and models.** The listing names no inference engine, model list or storage need for on-device mode.',
-            '**How LM Mini Connect works.** The listing says it is encrypted with a key you control; it does not describe the route the traffic takes.',
-            '**What the paid tier unlocks.** The listing does not separate free from paid features.',
-            '**Setup friction.** Two public App Store reviews describe problems: one reports that iOS never asked for local network access (March 2026), the other says a desktop companion app is required, which the developer rejects (July 2026).',
-            '**Source code and Mac build.** The app is closed source with no public repository found, and the listing does not say whether the Mac version is native or the iPad app running on a Mac.',
-            '**Languages.** The listing shows English as the only language, although the release notes mention German and Russian voices.',
+            '**Which build gates which feature.** PromptQuorum did not check which Pro features the store apps lock. The sources also give different counts of free starter models: the GitHub README says six, the lmmini.com docs, download and open-source pages say four, and its getting-started page says six.',
+            '**Remote relay and analytics.** The lmmini.com policy describes an encrypted relay and Firebase Analytics without chat text. PromptQuorum did not test the routing or the encryption, and the App Store label says "Data Not Collected".',
+            '**Setup friction and paywall complaints.** App Store reviews describe problems: iOS never asked for local network access (9 March 2026); a desktop companion app is required, which the developer calls not true (15 July 2026); the app is full of subscription prompts, to which the developer replies that LM Studio chat is free (10 August 2026). Google Play reviews say local models are paywalled, which the developer disputes (6 October 2026), and that Pro is overpriced (4 November 2026).',
+            '**The Mac build.** The App Store listing covers iPhone, iPad and Mac, while lmmini.com names LM Mini Home as the main Mac download; PromptQuorum did not compare the two.',
+            '**Languages.** The App Store lists English only, the README names English, German, Spanish, French, Russian and Chinese, and version 1.11.1 added Danish and Esperanto.',
+            '**Lifetime access.** The terms tie it to the period the maker commercially offers and maintains the app.',
           ],
         },
         vsAlternatives: {
@@ -277,6 +361,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference',
           ],
           rows: [
+            {
+              App: '[Locally AI](/power-local-llm/locally-ai-review)',
+              Platforms: 'iOS, macOS',
+              'Price / license': 'Free / closed source',
+              'Key difference': 'LM Studio\'s official mobile app, with LM Link (preview) to your Mac',
+            },
+            {
+              App: '[Chapper](/power-local-llm/chapper-review)',
+              Platforms: 'iOS',
+              'Price / license': 'Freemium / closed source',
+              'Key difference': 'Client for LM Studio, Ollama and OpenAI-compatible servers',
+            },
             {
               App: '[Enchanted](/power-local-llm/enchanted-review)',
               Platforms: 'iOS, macOS',
@@ -303,7 +399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
           ],
           note:
-            'Competitor details change often; confirm each app\'s current price, license and platforms on its own listing.',
+            'Rows summarise the linked PromptQuorum reviews, which read each app\'s own listing; competitor details change often, so confirm each app\'s current price, license and platforms on its own listing. LM Link is in preview and needs an LM Studio account, per the [LM Studio blog](https://lmstudio.ai/blog/locally-lm-link), read on 22 December 2026.',
         },
         faq: {
           id: 'faq',
@@ -312,17 +408,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               q: 'Does LM Mini run on Android?',
               a:
-                'No Android build was found; the listing covers iPhone, iPad, Mac, Apple Watch and Apple Vision devices only.',
+                'Yes. The maker lists an Android app on Google Play for Android 7.0 or later. On 22 December 2026 the listing showed 3.7 stars from 50 reviews, "1K+" downloads and an update dated 18 December 2026.',
+            },
+            {
+              q: 'Is LM Mini open source?',
+              a:
+                'Partly, per the maker. The free core is on GitHub under the MIT licence. The lmmini.com pages say Pro features, the LM Mini name and logo, and hosted services in the official store builds are proprietary.',
+            },
+            {
+              q: 'How do I connect LM Mini to LM Studio?',
+              a:
+                'Per the lmmini.com docs, open Developer in LM Studio, start the server, switch on "Serve on Local Network" and enter http://<your computer\'s IP address>:1234 in LM Mini. Phone and computer must share a Wi-Fi network; guest networks can block the connection, and "localhost" does not work on the phone. Ollama uses port 11434.',
+            },
+            {
+              q: 'How does LM Mini compare with Locally AI and LM Link?',
+              a:
+                'Locally AI is LM Studio\'s own mobile app, and LM Link, announced on 4 June 2026, links it to your computer with end-to-end encryption; LM Studio calls it a preview that needs an LM Studio account. Per its listing, LM Mini also connects to Ollama, Jan AI and oMLX and sells a Pro tier. See the [Locally AI review](/power-local-llm/locally-ai-review).',
             },
             {
               q: 'What is Apple Intelligence chat in LM Mini?',
               a:
                 'Added in version 1.10.4, it chats with the model built into the device, with no download, on supported iOS 26 and macOS 26 devices. It is separate from downloaded models and from your own server.',
-            },
-            {
-              q: 'Where does LM Mini store API keys?',
-              a:
-                'The version 1.10.3 release notes say API keys, tokens and server headers are now kept in the Keychain / Keystore instead of plain settings.',
             },
           ],
         },
@@ -330,22 +436,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'Verdict',
           content:
-            'LM Mini is a feature-rich, actively updated iPhone and iPad client that treats "local" as a spectrum: models on the phone, models on your own computer, a remote route to it and optional cloud APIs. Its limits are a closed-source codebase, a privacy policy that describes only the LM Studio connection and an unexplained remote service. It suits readers who already run LM Studio, Ollama or Jan AI; anyone who needs a fully on-device, open-source app should compare [Private Mind](/power-local-llm/private-mind-review) or [PocketPal AI](/power-local-llm/pocketpal-ai-review).',
+            'LM Mini is a feature-rich chat client for iPhone, iPad, Android and Mac that treats "local" as a spectrum: models on the phone, models on your own computer, a remote route to it and optional cloud APIs. The App Store version history shows 25 releases from 8 September to 20 December 2026. In its favour, per the sources, are a public MIT core and a documented Free and Pro split. Its limits are closed Pro features and store builds, an App Store privacy policy that dates from August 2025, a Firebase Analytics statement next to a "Data Not Collected" label, and reviews that report setup and paywall friction. It suits readers who already run LM Studio, Ollama or Jan AI; anyone who wants a fully open-source on-device app should compare [Private Mind](/power-local-llm/private-mind-review) or [PocketPal AI](/power-local-llm/pocketpal-ai-review), and anyone who wants LM Studio\'s own mobile app should read the [Locally AI review](/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
           title: 'Sources',
           items: [
-            '[LM Mini on the App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — description, version history, in-app purchases, privacy label and ratings, checked 24 October 2026.',
-            '[LM Mini privacy policy](https://neuro9.net/LMMini/privacy.html) — data handling; last updated 16 August 2025.',
-            '[Apple lookup data for LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — version, release dates, supported devices and file size, checked 24 October 2026.',
-            '[LM Mini on SiliconShelf](https://siliconshelf.app/apps/lm-mini/) — a third-party directory summary that tags the app "on-device" and "offline" by keyword and says it did not test it.',
+            '[LM Mini on the App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — description, version history, in-app purchases, privacy label, ratings and reviews, read on 22 December 2026; the German, French, Spanish, Japanese, Korean and Brazilian storefronts were read for prices and listing text.',
+            '[Apple lookup data for LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — version, release dates, supported devices and file size, read on 22 December 2026.',
+            '[LM Mini on Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini) — listing, Data safety section and reviews, read on 22 December 2026.',
+            '[lmmini.com open-source page](https://lmmini.com/open-source.html) — free core versus Pro features and licence scope, read on 22 December 2026.',
+            '[lmmini.com privacy policy](https://lmmini.com/privacy.html) (dated 6 October 2026) and [terms](https://lmmini.com/terms.html) — data flow, Firebase, relay and lifetime-access wording, read on 22 December 2026.',
+            '[lmmini.com download page](https://lmmini.com/download.html) and [getting-started docs](https://lmmini.com/docs/getting-started.html) — platforms, Mac and Windows downloads and the LM Studio connection steps, read on 22 December 2026.',
+            '[LM Mini on GitHub](https://github.com/slim-elephant/lm-mini) — README, licence and releases, read on 22 December 2026.',
+            '[LM Mini privacy policy at neuro9.net](https://neuro9.net/LMMini/privacy.html) — the policy linked from the App Store; dated 16 August 2025.',
+            '[LM Link on iPhone and iPad (LM Studio blog)](https://lmstudio.ai/blog/locally-lm-link) — Locally AI and LM Link, read on 22 December 2026.',
           ],
         },
         relatedReading: {
           id: 'related-reading',
           title: 'Related Reading',
           items: [
+            '[Locally AI Review](/power-local-llm/locally-ai-review) — LM Studio\'s official mobile app, with LM Link to your computer.',
+            '[Chapper Review](/power-local-llm/chapper-review) — a freemium iPhone and iPad client for LM Studio and Ollama servers.',
             '[Enchanted Review](/power-local-llm/enchanted-review) — a free, Apache-2.0 Ollama client for iPhone and Mac.',
             '[PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — a free, open-source on-device chat client for iOS and Android.',
             '[Private Mind Review](/power-local-llm/private-mind-review) — a free, MIT-licensed offline chat app for iPhone and Android.',
@@ -362,11 +475,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         '@type': 'TechArticle',
         headline: 'LM Mini Review: iPhone Chat App for On-Device and Home-Server AI',
         description:
-          'LM Mini review: a free, closed-source chat app for iPhone and iPad that mixes on-device models, your own LM Studio or Ollama server and optional cloud APIs. Where your chats actually run, and what is unverified.',
+          'LM Mini review: a chat app for iPhone, iPad, Android and Mac that mixes on-device models, your own LM Studio or Ollama server and optional cloud APIs. MIT-licensed core per its maker, Pro features closed.',
         url: 'https://www.promptquorum.com/power-local-llm/lm-mini-review',
         inLanguage: 'en',
         datePublished: '2026-10-24',
-        dateModified: '2026-10-24',
+        dateModified: '2026-12-22',
         author: {
           '@type': 'Person',
           name: 'Hans Kuepper',
@@ -381,7 +494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         proficiencyLevel: 'Beginner',
         audience: {
           '@type': 'Audience',
-          audienceType: 'iPhone and iPad users evaluating a hybrid local AI chat app',
+          audienceType: 'iPhone, iPad and Android users evaluating a hybrid local AI chat app',
         },
         about: [
           {
@@ -431,28 +544,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       freshness_tier: 'semi_annual',
       publishDate: '2026-10-24',
-      dateModified: '2026-10-24',
-      next_refresh_due: '2027-04-24',
+      dateModified: '2026-12-22',
+      next_refresh_due: '2027-06-22',
       theme: 'Mobile & Edge LLMs',
       heroImage: '/images/lm-mini-review-hero-de.webp',
       title:
         'LM-Mini-Rezension: iPhone-Chat-App für KI auf dem Gerät und am Heimserver',
       seoTitle: 'LM-Mini-Rezension: KI auf dem Gerät und am Heimserver',
       intro:
-        'LM Mini ist eine kostenlose Chat-App für iPhone, iPad und Mac des Entwicklers Sultan Haider. Laut App-Store-Eintrag kann sie Modelle auf dem Gerät ausführen, sich mit LM Studio, Ollama, Jan AI oder oMLX auf Ihrem eigenen Computer verbinden oder diesen Computer aus der Ferne erreichen. Diese Rezension gibt den Store-Eintrag und die Datenschutzerklärung des Entwicklers wieder, wie am 24. Oktober 2026 geprüft.',
+        'LM Mini ist eine kostenlose Chat-App für iPhone, iPad, Android und Mac des Entwicklers Sultan Haider. Laut App-Store-Eintrag kann sie Modelle auf dem Gerät ausführen, sich mit LM Studio, Ollama, Jan AI oder oMLX auf Ihrem eigenen Computer verbinden oder diesen Computer aus der Ferne erreichen. Der Entwickler veröffentlicht den Kern unter der MIT-Lizenz und hält die Pro-Funktionen geschlossen. Version 1.11.1 erschien am 20. Dezember 2026. Diese Rezension gibt die Store-Einträge, die Website und das GitHub-Repository des Entwicklers sowie beide Datenschutzerklärungen wieder, gelesen am 22. Dezember 2026.',
       metaDescription:
-        'LM-Mini-Rezension: kostenlose iPhone- und iPad-Chat-App mit Modellen auf dem Gerät, LM Studio, Ollama und Fernzugriff. Wo Chats laufen, was die Policy sagt',
+        'LM-Mini-Rezension: Chat-App für iPhone, iPad, Android, Mac mit Modellen auf dem Gerät und LM-Studio-/Ollama-Anbindung. MIT-Kern, Pro-Stufe, Datenschutz.',
       twitterDescription:
-        'LM-Mini-Rezension: eine kostenlose, nicht quelloffene Chat-App für iPhone und iPad, die Modelle auf dem Gerät, Ihren eigenen LM-Studio- oder Ollama-Server und optionale Cloud-APIs verbindet. Wo Ihre Chats wirklich laufen und was ungeprüft ist.',
+        'LM-Mini-Rezension: eine Chat-App, die Modelle auf dem Gerät, Ihren eigenen LM-Studio- oder Ollama-Server und optionale Cloud-APIs verbindet. Kern laut Entwickler unter MIT-Lizenz, Pro-Funktionen geschlossen. Wo Ihre Chats laufen und was ungeprüft ist.',
       audience:
-        'iPhone- und iPad-Nutzer, die wissen möchten, ob LM Mini wirklich lokal arbeitet, welche Modi Chats auf der eigenen Hardware halten und was die Quellen bestätigen und was nicht.',
-      readTime: '6 Min. Lesezeit',
+        'iPhone-, iPad- und Android-Nutzer, die wissen möchten, ob LM Mini wirklich lokal arbeitet, welche Modi Chats auf der eigenen Hardware halten, was quelloffen ist und was Pro erfordert und was die Quellen bestätigen und was nicht.',
+      readTime: '8 Min. Lesezeit',
       educationalLevel: 'Beginner',
       affiliateDisclosure: false,
       primaryTerm: 'LM Mini Rezension',
       targetKeywords: [
         'lm mini app test',
         'lm mini iphone',
+        'lm mini android',
+        'lm mini open source',
+        'lm mini pro',
         'lm studio app für iphone',
         'ollama client iphone',
         'ki chat auf dem gerät ios',
@@ -463,21 +579,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
+        'Android',
         'Mac',
       ],
       leadAnswerBlock:
-        '**LM Mini ist eine nicht quelloffene Chat-App für iPhone und iPad, die Modelle auf dem Gerät mit einer Verbindung zu LM Studio, Ollama, Jan AI oder oMLX auf Ihrem eigenen Computer kombiniert.** **Die Datenschutzerklärung stammt vom August 2025 und beschreibt nur die Verbindung zu LM Studio; prüfen Sie daher, was die App heute tut, bevor Sie sensible Chats senden.**',
+        '**LM Mini ist eine Chat-App für iPhone, iPad, Android und Mac, die Modelle auf dem Gerät ausführt oder sich mit LM Studio, Ollama oder Jan AI auf Ihrem eigenen Computer verbindet.** **Den Kern nennt der Entwickler quelloffen (MIT); Pro-Funktionen bleiben geschlossen.**',
       quickAnswerTop: {
         de: {
           question: 'Bleiben meine Chats auf meinen eigenen Geräten?',
           answer:
-            'Laut Eintrag größtenteils ja: Modelle auf dem Gerät brauchen nach dem Download kein Internet, und der verbundene Modus spricht nur mit einem Computer, den Sie selbst betreiben. Optionale Cloud-APIs senden Anfragen an den von Ihnen gewählten Anbieter; nichts davon wurde getestet.',
+            'Laut Eintrag und Richtlinie des Entwicklers bleiben normale Chats auf dem Gerät oder gehen an den Computer, den Sie einrichten. Ausnahmen sind Cloud-Anbieter, die Sie hinzufügen, das Fernzugriffs-Relay und Firebase-Analysen; PromptQuorum hat nichts davon getestet.',
           bullets: [
-            'Kostenlos im [App Store](https://apps.apple.com/de/app/lm-mini/id6751125309), für iOS oder iPadOS 16.0 und neuer sowie macOS 14.0 und neuer.',
-            'Seit Version 1.10.4 Chat mit Apple Intelligence ohne Download, auf unterstützten iOS-26- und macOS-26-Geräten.',
-            'Eine Bezahlstufe wird als In-App-Kauf angeboten: monatlich, jährlich oder lebenslang.',
+            'Kostenlos im [App Store](https://apps.apple.com/de/app/lm-mini/id6751125309) und bei [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=de); eine Pro-Stufe wird als In-App-Kauf angeboten.',
+            'Neueste Version 1.11.1, veröffentlicht am 20. Dezember 2026 (Versionsverlauf im App Store, gelesen am 22. Dezember 2026).',
+            'Der Kern liegt auf [GitHub](https://github.com/slim-elephant/lm-mini) unter der MIT-Lizenz; Pro-Funktionen und die Store-Builds sind laut Entwickler geschlossen.',
           ],
-          updatedDate: '2026-10',
+          updatedDate: '2026-12',
         },
       },
       toc: [
@@ -502,11 +619,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'pricing',
         },
         {
+          label: 'Kostenloser Kern und Pro-Funktionen',
+          anchor: 'open-core',
+        },
+        {
           label: 'Vom Entwickler genannte Funktionen',
           anchor: 'key-features',
         },
         {
-          label: 'Datenschutzerklärung und Datenfluss',
+          label: 'Datenschutzerklärungen und Datenfluss',
           anchor: 'privacy',
         },
         {
@@ -547,25 +668,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               type: 'one-sentence',
               text:
-                'LM Mini ist eine nicht quelloffene Chat-App für iPhone, iPad und Mac, die Modelle auf dem Gerät ausführen, sich mit einem Modellserver auf Ihrem eigenen Computer verbinden oder diesen Computer aus der Ferne erreichen kann.',
+                'LM Mini ist eine Chat-App für iPhone, iPad, Android und Mac, die Modelle auf dem Gerät ausführen, sich mit einem Modellserver auf Ihrem eigenen Computer verbinden oder diesen Computer aus der Ferne erreichen kann; den kostenlosen Kern veröffentlicht der Entwickler als Open Source unter der MIT-Lizenz.',
             },
             {
               type: 'plain-terms',
               text:
-                'Sie installieren die App aus dem App Store und wählen einen Modus: ein Modell auf das Telefon laden, die App auf LM Studio, Ollama, Jan AI oder oMLX in Ihrem Netzwerk richten oder den Fernzugriffsdienst des Entwicklers nutzen. Cloud-Anbieter wie OpenAI sind optionale Extras.',
+                'Sie installieren die App aus dem App Store oder von Google Play und wählen einen Modus: ein Modell auf das Telefon laden, die App auf LM Studio, Ollama, Jan AI oder oMLX in Ihrem Netzwerk richten oder den Fernzugriffsdienst des Entwicklers nutzen (Pro). Cloud-Anbieter wie OpenRouter sind optionale Extras mit Ihrem eigenen Schlüssel.',
             },
           ],
           items: [
-            'Entwickler: Sultan Haider, der die erste Version am 20. September 2025 veröffentlicht hat; Version 1.10.4 folgte am 19. Oktober 2026, und der Eintrag zeigt 25 Versionen seit Juli 2026.',
-            'Verbreitung: Der US-App-Store zeigt 4,5 Sterne bei 152 Bewertungen, eine bescheidene, aber reale Erfolgsbilanz.',
-            'Plattformen: iOS und iPadOS 16.0 und neuer sowie macOS 14.0 und neuer, dazu eine Apple-Watch-App; ein Android-Build wurde nicht gefunden.',
-            'Website: Der Eintrag verlinkt keine Entwickler-Website, und die einzige gefundene öffentliche Entwicklerseite ist die Datenschutzerklärung.',
+            'Entwickler: Sultan Haider; der App Store zeigt „© 2026 Neuro9“. Die erste Version erschien am 20. September 2025, das letzte Update des Projekts war Version 1.11.1 am 20. Dezember 2026, laut Versionsverlauf im App Store, gelesen am 22. Dezember 2026.',
+            'Verbreitung: Am 22. Dezember 2026 zeigte der US-App-Store 4,4 Sterne bei 173 Bewertungen und Google Play 3,7 bei 50 Rezensionen mit „1K+“ Downloads.',
+            'Plattformen: iOS und iPadOS 16.0 und neuer, macOS 14.0 und neuer sowie watchOS 10.0 und neuer laut App Store, Android 7.0 und neuer laut lmmini.com; Windows und Linux nur über ein Begleit-Relay.',
+            'Quellcode: Der Kern liegt auf GitHub unter der MIT-Lizenz; laut Entwickler enthalten Pro-Funktionen und die offiziellen Store-Builds geschlossene Komponenten.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'Diese Rezension beruht auf dem App-Store-Eintrag, den Abfragedaten von Apple und der Datenschutzerklärung des Entwicklers, geprüft am 24. Oktober 2026. Praktische Tests, Netzwerkanalysen oder Benchmarks gab es nicht.',
+                'Diese Rezension beruht auf den App-Store-Einträgen von sieben Storefronts, dem Google-Play-Eintrag, der Website lmmini.com des Entwicklers (Open-Source-Seite, Datenschutzerklärung, Nutzungsbedingungen, Dokumentation), dem GitHub-README und der älteren Datenschutzerklärung auf neuro9.net, alle gelesen am 22. Dezember 2026. Praktische Tests, Netzwerkanalysen oder Benchmarks gab es nicht, und der Entwickler wurde nicht um eine Stellungnahme gebeten.',
             },
           ],
         },
@@ -573,24 +694,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'what-is-lm-mini',
           title: 'Was ist LM Mini?',
           content: [
-            '**LM Mini ist ein Chat-Client für lokale und entfernte Sprachmodelle auf Apple-Geräten.** Der Untertitel lautet im US-App-Store „AI Chat for Ollama & LM Studio“ und im deutschen „Lokale und Remote-KI“, und der Eintrag beschreibt eine App für „Modelle auf dem Telefon und Ihre lokale Desktop-Umgebung“.',
-            'Als Entwickler ist Sultan Haider angegeben; der App Store nennt weder ein Unternehmen noch eine Website, und der Eintrag nennt keine Verbindung zu LM Studio, Ollama, Jan AI oder oMLX.',
+            '**LM Mini ist ein Chat-Client für lokale und entfernte Sprachmodelle auf Apple-Geräten und Android.** Im deutschen App Store heißt der Eintrag „LM Mini: Private Offline-KI“ mit dem Untertitel „Lokale und Remote-KI“, im US-App-Store „LM Mini for Ollama & LM Studio“ mit dem Untertitel „Private Offline AI Chat“; das ist jeweils die Wortwahl des Entwicklers. Die deutsche Beschreibung nennt eine App für „Modelle auf dem Handy und Ihr lokales Setup am Rechner“.',
+            'Als Entwickler ist Sultan Haider angegeben. Der Eintrag nennt keine Verbindung zu LM Studio, Ollama, Jan AI oder oMLX, und die Nutzungsbedingungen und die Datenschutzerklärung auf lmmini.com nennen kein Sitzland des Unternehmens.',
           ],
         },
         whereItRuns: {
           id: 'where-it-runs',
           title: 'Wo Ihre Chats laufen',
           content: [
-            '**LM Mini arbeitet hybrid und nicht rein lokal: Der Eintrag beschreibt vier Wege, und wo ein Chat läuft, hängt vom gewählten Modus ab.**',
+            '**LM Mini arbeitet hybrid und nicht rein lokal: Der Eintrag beschreibt drei Modi, und wo ein Chat läuft, hängt vom gewählten Modus ab.**',
           ],
           items: [
-            '**Auf dem Telefon.** Sie laden ein Modell herunter und chatten ohne Internet. Laut Eintrag sind Modelle auf dem Telefon kleiner als gehostete, und die Geschwindigkeit hängt vom Gerät ab. Der Chat mit Apple Intelligence nutzt das im Gerät eingebaute Modell und braucht keinen Download.',
-            '**Auf Ihrem eigenen Computer.** Die App verbindet sich per WLAN oder USB mit LM Studio, Ollama, Jan AI oder oMLX; das Modell läuft dann auf diesem Computer, nicht auf dem Telefon.',
-            '**Über LM Mini Connect.** Ein Fernzugriffsmodus, um Ihren Computer von unterwegs zu erreichen, „verschlüsselt mit Ihrem Schlüssel“. Wie der Datenverkehr geleitet wird, ist nicht beschrieben.',
-            '**In der Cloud, wenn Sie sie hinzufügen.** Optionale API-Anbieter wie OpenAI, OpenRouter, Mistral, DeepSeek und Google Gemini erhalten Ihre Anfragen, und die Websuche über SearXNG sendet Suchanfragen an einen Suchserver. Optional gibt es außerdem verschlüsselte Cloud-Backups.',
+            '**Auf dem Telefon.** Sie laden ein Modell herunter und chatten ohne Internet. Laut Eintrag sind Modelle auf dem Telefon kleiner als gehostete, und die Geschwindigkeit hängt vom Gerät ab. Der Chat mit Apple Intelligence nutzt das im Gerät eingebaute Modell. Laut lmmini.com brauchen größere Modelle und MLX-Modelle Pro.',
+            '**Auf Ihrem eigenen Computer.** Die App verbindet sich per WLAN oder USB mit LM Studio, Ollama, Jan AI oder oMLX, und lmmini.com nennt zusätzlich Unsloth. Das Modell läuft dann auf diesem Computer, nicht auf dem Telefon.',
+            '**Aus der Ferne, über LM Mini Connect oder Home.** Laut Eintrag ist der Fernzugriff „mit Ihrem Schlüssel verschlüsselt“. Die Richtlinie auf lmmini.com sagt, das Relay leite verschlüsselte Pakete weiter und speichere keine Chats; lmmini.com führt den Fernzugriff als Pro.',
+            '**In der Cloud, wenn Sie sie hinzufügen.** Laut lmmini.com funktionieren Cloud-Anbieter wie OpenRouter, Mistral, DeepSeek und Gemini mit Ihrem eigenen Schlüssel (Pro). Die Websuche über SearXNG sendet Suchanfragen an einen Suchserver, und iCloud-Sync sowie ein verschlüsseltes Backup sind optional.',
           ],
-          note:
-            'Das Verzeichnis SiliconShelf kennzeichnet LM Mini per Stichwort als „on-device“ und „offline“ und gibt an, dies nicht getestet zu haben; diese Rezension hat es ebenfalls nicht getestet.',
         },
         getIt: {
           id: 'get-it',
@@ -606,59 +725,132 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 '[App Store](https://apps.apple.com/de/app/lm-mini/id6751125309) (kostenloser Download, iOS oder iPadOS 16.0 und neuer)',
             },
             {
+              Plattform: 'Apple Watch',
+              Bezugsquelle: 'Derselbe App-Store-Eintrag (watchOS 10.0 und neuer)',
+            },
+            {
+              Plattform: 'Android',
+              Bezugsquelle:
+                '[Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=de) (Android 7.0 und neuer, laut lmmini.com)',
+            },
+            {
               Plattform: 'Mac',
               Bezugsquelle:
-                'Derselbe App-Store-Eintrag (macOS 14.0 und neuer); er sagt nicht, ob es ein natives Mac-Build ist',
+                '[LM Mini Home](https://lmmini.com/download.html) oder derselbe App-Store-Eintrag (macOS 14.0 und neuer)',
+            },
+            {
+              Plattform: 'Windows und Linux',
+              Bezugsquelle: 'Connect-Begleitprogramm nur für den Fernzugriff, laut lmmini.com',
+            },
+            {
+              Plattform: 'Quellcode',
+              Bezugsquelle: '[GitHub](https://github.com/slim-elephant/lm-mini) (MIT-Lizenz, nur der Kern)',
             },
             {
               Plattform: 'Website',
-              Bezugsquelle:
-                'Keine offizielle Website gefunden; der App-Store-Eintrag verlinkt keine',
+              Bezugsquelle: '[lmmini.com](https://lmmini.com/), im App-Store-Eintrag nicht verlinkt',
             },
             {
-              Plattform: 'Datenschutzerklärung',
+              Plattform: 'Datenschutz (Website)',
+              Bezugsquelle: '[Erklärung auf lmmini.com](https://lmmini.com/privacy.html) (datiert vom 6. Oktober 2026)',
+            },
+            {
+              Plattform: 'Datenschutz (App Store)',
               Bezugsquelle:
-                '[Datenschutzerklärung von LM Mini](https://neuro9.net/LMMini/privacy.html) (zuletzt aktualisiert am 16. August 2025)',
+                '[Erklärung auf neuro9.net](https://neuro9.net/LMMini/privacy.html) (datiert vom 16. August 2025)',
             },
           ],
           note:
-            'Geprüfte Version: 1.10.4, veröffentlicht am 19. Oktober 2026. Der verbundene Modus setzt voraus, dass LM Studio, Ollama, Jan AI oder oMLX auf einem Computer läuft. Die Hinweise zu 1.10.4 nennen Chat mit Apple Intelligence, eine einfachere Einrichtung, die im WLAN gefundene Server anzeigt, die Wahl zwischen Sprechblasen- und Vollbreiten-Chat sowie eine überarbeitete Pro-Seite.',
+            'Berücksichtigte Version: 1.11.1, veröffentlicht am 20. Dezember 2026; das ist das letzte gefundene Update des Projekts, daher gilt keine Warnung vor veralteter Pflege. Der verbundene Modus setzt voraus, dass LM Studio, Ollama, Jan AI oder oMLX auf einem Computer läuft. Laut Versionshinweisen ergänzte 1.11.1 Dänisch und Esperanto, reine IP-Adressen und Laufzeitinfos für Modelle auf dem Gerät; 1.11.0 (13. Dezember 2026) brachte den Task-Modus, in dem das Modell in einem schwebenden Fenster im Web surft und eine Tabelle oder ein PDF zurückgibt, sowie Fotoeingabe für Vision-Modelle auf dem Gerät. Die Connect-App für den Mac ist veraltet und läuft laut lmmini.com noch bis zum 31. Dezember 2026.',
         },
         pricing: {
           id: 'pricing',
           title: 'Preise',
           content: [
-            '**Der Download ist kostenlos, eine Bezahlstufe wird als In-App-Kauf verkauft: 5,99 € pro Monat, 34,99 € pro Jahr oder 129,99 € einmalig für lebenslangen Zugriff, wie im [deutschen App Store](https://apps.apple.com/de/app/lm-mini/id6751125309) angezeigt.**',
-            'Der Eintrag sagt nicht, welche Funktionen einen Kauf erfordern. Die Preise unterscheiden sich je nach Storefront.',
+            '**Der Download ist kostenlos, eine Pro-Stufe wird als In-App-Kauf verkauft: 5,99 € pro Monat, 34,99 € pro Jahr oder 129,99 € einmalig für lebenslangen Zugriff, wie der [deutsche App Store](https://apps.apple.com/de/app/lm-mini/id6751125309) am 22. Dezember 2026 anzeigte.**',
+            'Die Preise unterscheiden sich je nach Storefront und können sich ändern. Laut den Nutzungsbedingungen auf lmmini.com (6. Oktober 2026) gilt der lebenslange Zugriff, solange der Entwickler die App kommerziell anbietet und pflegt (sinngemäß), und gehostete Funktionen dürfen mit angemessener Frist geändert oder eingestellt werden. Welche Funktionen Pro abdeckt, steht im nächsten Abschnitt.',
           ],
+        },
+        openCore: {
+          id: 'open-core',
+          title: 'Kostenloser Kern und Pro-Funktionen',
+          content: [
+            '**Der Entwickler veröffentlicht den kostenlosen Kern unter der MIT-Lizenz auf [GitHub](https://github.com/slim-elephant/lm-mini); Pro-Funktionen und die offiziellen Store-Builds sind geschlossen.** Das README nennt das Repository einen „exported snapshot“, in dem der Pro-Code durch Platzhalter ersetzt ist, und laut den Nutzungsbedingungen auf lmmini.com sind Name und Logo von LM Mini proprietär.',
+          ],
+          columns: [
+            'Bereich',
+            'Kostenlos (MIT-Kern)',
+            'Nur Pro',
+          ],
+          rows: [
+            {
+              Bereich: 'Server',
+              'Kostenlos (MIT-Kern)': 'LM Studio, Ollama, oMLX, Jan, Unsloth',
+              'Nur Pro': 'Fernzugriff über das Relay',
+            },
+            {
+              Bereich: 'Modelle auf dem Gerät',
+              'Kostenlos (MIT-Kern)': 'Startmodelle, ein importiertes GGUF',
+              'Nur Pro': 'Voller Katalog, MLX, Hugging-Face-Downloads',
+            },
+            {
+              Bereich: 'Chat',
+              'Kostenlos (MIT-Kern)': 'Personas, Ordner, Anhänge, Bildverstehen',
+              'Nur Pro': 'Gruppenchat, Gedächtnis, Verzweigungen',
+            },
+            {
+              Bereich: 'Sprache',
+              'Kostenlos (MIT-Kern)': 'Spracheingabe, Systemstimmen, Kokoro',
+              'Nur Pro': 'Stimmen von ElevenLabs und Grok',
+            },
+            {
+              Bereich: 'Suche und Werkzeuge',
+              'Kostenlos (MIT-Kern)': 'SearXNG, MCP',
+              'Nur Pro': 'Pro Search, URL-Leser, Code Sandbox',
+            },
+            {
+              Bereich: 'Cloud-Anbieter',
+              'Kostenlos (MIT-Kern)': 'Nicht in der Gratisliste',
+              'Nur Pro': 'Eigener Schlüssel: OpenRouter, Mistral, Gemini',
+            },
+            {
+              Bereich: 'Daten',
+              'Kostenlos (MIT-Kern)': 'Chat-Export als PDF oder TXT',
+              'Nur Pro': 'App-Sperre, Cloud-Backup, Markdown-Export',
+            },
+          ],
+          note:
+            'Gekürzt nach der [Open-Source-Seite auf lmmini.com](https://lmmini.com/open-source.html), gelesen am 22. Dezember 2026. Die Beschreibung im US-App-Store nennt Gruppenchat, Gedächtnis und Generierung im Hintergrund weiterhin, ohne sie als Pro zu kennzeichnen, während der japanische App Store und Google Play den Fernzugriff als Pro kennzeichnen; prüfen Sie daher die Bezahlschranke in der App, bevor Sie kaufen.',
         },
         features: {
           id: 'key-features',
           title: 'Vom Entwickler genannte Funktionen',
           content: [
-            '**Alles Folgende stammt aus der App-Store-Beschreibung und den Versionshinweisen; nichts davon wurde getestet.**',
+            '**Alles Folgende stammt aus der App-Store-Beschreibung, den Seiten auf lmmini.com und den Versionshinweisen; nichts davon wurde getestet.**',
           ],
           items: [
-            '**Chat.** Verlauf mit Ordnern und Anzeige der Kontextnutzung, Personas, Gruppenchat mit bis zu fünf Modellen, Gedächtnis, semantische Suche über Chats auf dem Gerät und Generierung im Hintergrund.',
-            '**Modelle und Server.** Modelle auf dem Gerät laden und ausführen, eigene Server mit benutzerdefinierten Headern anbinden, Modelle in LM Studio vom Telefon aus verwalten und herunterladen sowie Chats aus LM Studio importieren.',
-            '**Sprache und Bilder.** Sprachchat mit Kokoro sowie Bildgenerierung über ComfyUI und Automatic1111.',
-            '**Werkzeuge und Suche.** Websuche über SearXNG und MCP-Werkzeugaufrufe; seit Version 1.10.3 stehen die MCP-Werkzeuge von LM Studio auch in Siri und Kurzbefehlen zur Verfügung.',
-            '**Apple-Geräte.** Eine Apple-Watch-App seit Version 1.10.0 und Chat mit Apple Intelligence seit Version 1.10.4.',
+            '**Chat.** Verlauf mit Ordnern und Anzeige der Kontextnutzung, Personas, Gruppenchat mit bis zu fünf Modellen, Gedächtnis, semantische Suche über Chats auf dem Gerät und Generierung im Hintergrund. Seit Version 1.10.14 reagieren Charaktere im Chat, und SillyTavern-Karten lassen sich importieren. Seit 1.10.4 zeigt die Einrichtung im WLAN gefundene Server an, und der Chat kann als Sprechblasen- oder Vollbreitenstil dargestellt werden.',
+            '**Modelle und Server.** Modelle auf dem Gerät laden und ausführen, eigene Server mit benutzerdefinierten Headern anbinden, Modelle in LM Studio vom Telefon aus verwalten und herunterladen sowie Chats aus LM Studio importieren. Version 1.10.7 brachte eine direkte WLAN-Verbindung zum Mac, 1.10.10 den Import eines eigenen GGUF- oder MLX-Modells in jedem Tarif. Seit 1.10.3 liegen API-Schlüssel, Tokens und Server-Header im Keychain bzw. Keystore.',
+            '**Sprache und Bilder.** Sprachchat mit Kokoro, seit 1.10.3 deutsche und russische Piper-Stimmen sowie Bildgenerierung über ComfyUI und Automatic1111.',
+            '**Werkzeuge und Suche.** Websuche über SearXNG und MCP-Werkzeugaufrufe; seit Version 1.10.3 stehen die MCP-Werkzeuge von LM Studio auch in Siri und Kurzbefehlen zur Verfügung, und seit 1.11.0 durchsucht ein Task-Modus das Web für eine Aufgabe.',
+            '**Geräte.** Eine Apple-Watch-App seit Version 1.10.0, Chat mit Apple Intelligence seit Version 1.10.4 auf unterstützten iOS-26- und macOS-26-Geräten und eine Android-App.',
           ],
           note: 'Maßgeblich dafür, was funktioniert, ist die installierte Version.',
         },
         privacy: {
           id: 'privacy',
-          title: 'Datenschutzerklärung und Datenfluss',
+          title: 'Datenschutzerklärungen und Datenfluss',
           content: [
-            '**Laut Datenschutzerklärung erhebt, speichert oder überträgt die App keine personenbezogenen Daten an externe Server oder Dritte, und die gesamte Verarbeitung findet zwischen Ihrem Gerät und Ihrem lokalen LM-Studio-Server statt.** Chatverlauf, Einstellungen und Serververbindungsdaten werden demnach auf dem Gerät gespeichert; Analyse- oder Werbedienste werden nicht genannt.',
-            'Die Erklärung wurde zuletzt am 16. August 2025 aktualisiert, fünf Wochen vor der ersten Version, und erwähnt weder Modelle auf dem Gerät noch Ollama, Jan AI, oMLX, LM Mini Connect, Cloud-API-Anbieter oder verschlüsselte Cloud-Backups. Das Datenschutzlabel im App Store lautet „Daten werden nicht erfasst“ mit dem Hinweis, dass Apple dies nicht geprüft hat; die Beschreibung ergänzt, dass Anfragen an optionale Cloud-Anbieter an den von Ihnen gewählten Anbieter gehen.',
+            '**LM Mini hat zwei Datenschutzerklärungen mit unterschiedlichem Datum, und das Datenschutzlabel im App Store lautet „Daten werden nicht erfasst“, wie vom Entwickler angegeben.**',
+            'Die vom App Store verlinkte Erklärung (neuro9.net, datiert vom 16. August 2025) sagt, die App erhebe, speichere oder übertrage keine personenbezogenen Daten an externe Server oder Dritte, die gesamte Verarbeitung finde zwischen Ihrem Gerät und Ihrem lokalen LM-Studio-Server statt, und es gebe keine Analyse- oder Werbedienste von Dritten. Sie stammt aus der Zeit vor Modellen auf dem Gerät, Ollama, Fernzugriff und Cloud-Anbietern.',
+            'Die Erklärung auf lmmini.com (datiert vom 6. Oktober 2026) sagt, Chats blieben standardmäßig lokal, und normale Chats gingen an das von Ihnen eingerichtete Backend, nicht an einen LM-Mini-Server. Das Relay leite verschlüsselte Pakete weiter und speichere keine Chats, und iCloud-Sync sowie ein verschlüsseltes Backup mit eigener Passphrase seien optional. Außerdem könnten sich die Store-Apps mit Google Firebase verbinden, mit einer anonymen Konto-ID und Firebase-Analytics-Ereignissen wie App-Starts, Plattform, Paywall-Aufrufen und Erstkauf, „nicht Chattext oder Prompts“ (sinngemäß); aus dem Quelltext selbst gebaute Versionen enthielten keine Firebase-Konfiguration.',
+            'Der Abschnitt „Datensicherheit“ bei Google Play sagt laut Entwicklerangabe, es würden keine Daten erhoben oder an Dritte weitergegeben.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'Die App ist nicht quelloffen, daher lässt sich keine dieser Angaben im Code prüfen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Wer Cloud-APIs, LM Mini Connect oder Cloud-Backups nutzt, sollte in der App prüfen, welche Daten das Gerät verlassen.',
+                'Der Kern-Quellcode ist öffentlich, die Pro-Funktionen und die Store-Builds aber sind geschlossen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die Erklärung auf lmmini.com nennt Firebase Analytics, während das App-Store-Label „Daten werden nicht erfasst“ lautet; wie beides zusammenpasst, kann diese Rezension nicht sagen. Wer Cloud-Anbieter, Fernzugriff oder Backups nutzt, sollte in der App prüfen, welche Daten das Gerät verlassen.',
             },
           ],
         },
@@ -666,9 +858,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'who-should-use',
           title: 'Für wen sich die App eignet',
           items: [
-            '**iPhone- und iPad-Nutzer, die bereits LM Studio, Ollama, Jan AI oder oMLX betreiben.** Eine App deckt den Heimserver und, wenn Sie unterwegs sind, die Modelle auf dem Telefon ab.',
-            '**Alle, die Modelle auf dem Gerät ohne Server ausprobieren möchten.** Laden Sie ein Modell herunter oder nutzen Sie Apple Intelligence auf unterstützten Geräten.',
+            '**iPhone-, iPad- und Android-Nutzer, die bereits LM Studio, Ollama, Jan AI oder oMLX betreiben.** Eine App deckt den Heimserver und, wenn Sie unterwegs sind, die Modelle auf dem Telefon ab.',
+            '**Alle, die Modelle auf dem Gerät ohne Server ausprobieren möchten.** Laden Sie ein Startmodell herunter oder nutzen Sie Apple Intelligence auf unterstützten Geräten.',
             '**Nutzer von ComfyUI, Automatic1111 oder MCP-Werkzeugen,** die diese in einem Chat-Client auf dem Telefon einsetzen möchten.',
+            '**Leser, die den Code einsehen möchten.** Der kostenlose Kern liegt auf GitHub unter der MIT-Lizenz.',
           ],
         },
         whoShouldNotUse: {
@@ -676,12 +869,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Was wir nicht überprüfen konnten',
           items: [
             '**Praktisches Verhalten.** Diese Rezension hat weder Antwortzeiten gemessen noch die Offline-Nutzung getestet oder Akku- und Speicherverbrauch ermittelt.',
-            '**Laufzeit und Modelle auf dem Gerät.** Der Eintrag nennt weder eine Inferenz-Engine noch eine Modellliste oder einen Speicherbedarf für den Modus auf dem Gerät.',
-            '**Funktionsweise von LM Mini Connect.** Laut Eintrag ist die Verbindung mit einem von Ihnen kontrollierten Schlüssel verschlüsselt; welchen Weg der Datenverkehr nimmt, wird nicht beschrieben.',
-            '**Was die Bezahlstufe freischaltet.** Der Eintrag trennt kostenlose und kostenpflichtige Funktionen nicht.',
-            '**Einrichtungshürden.** Zwei öffentliche App-Store-Bewertungen schildern Probleme: Eine berichtet, iOS habe nie nach dem Zugriff auf das lokale Netzwerk gefragt (März 2026), die andere behauptet, eine Desktop-Begleit-App sei nötig, was der Entwickler zurückweist (Juli 2026).',
-            '**Quellcode und Mac-Build.** Die App ist nicht quelloffen, ein öffentliches Repository wurde nicht gefunden, und der Eintrag sagt nicht, ob die Mac-Version nativ ist oder die iPad-App auf dem Mac läuft.',
-            '**Sprachen.** Der Eintrag nennt nur Englisch, obwohl die Versionshinweise deutsche und russische Stimmen erwähnen.',
+            '**Welche Version welche Funktion sperrt.** PromptQuorum hat nicht geprüft, welche Pro-Funktionen die Store-Apps sperren. Die Quellen nennen außerdem unterschiedlich viele kostenlose Startmodelle: Das GitHub-README sagt sechs, die Seiten Docs, Download und Open Source auf lmmini.com sagen vier, und die Seite „Getting started“ sagt sechs.',
+            '**Fernzugriffs-Relay und Analysen.** Die Erklärung auf lmmini.com beschreibt ein verschlüsseltes Relay und Firebase Analytics ohne Chattext. PromptQuorum hat weder die Leitung noch die Verschlüsselung getestet, und das App-Store-Label lautet „Daten werden nicht erfasst“.',
+            '**Einrichtungshürden und Kritik an der Bezahlschranke.** App-Store-Bewertungen schildern Probleme: iOS habe nie nach dem Zugriff auf das lokale Netzwerk gefragt (9. März 2026); eine Desktop-Begleit-App sei nötig, was der Entwickler als unwahr zurückweist (15. Juli 2026); die App sei voller Abo-Hinweise, worauf der Entwickler antwortet, der Chat mit LM Studio sei kostenlos (10. August 2026). Rezensionen bei Google Play sagen, lokale Modelle stünden hinter einer Bezahlschranke, was der Entwickler bestreitet (6. Oktober 2026), und Pro sei zu teuer (4. November 2026).',
+            '**Der Mac-Build.** Der App-Store-Eintrag deckt iPhone, iPad und Mac ab, während lmmini.com LM Mini Home als Haupt-Download für den Mac nennt; PromptQuorum hat beide nicht verglichen.',
+            '**Sprachen.** Der App Store nennt nur Englisch, das README nennt Englisch, Deutsch, Spanisch, Französisch, Russisch und Chinesisch, und Version 1.11.1 ergänzte Dänisch und Esperanto.',
+            '**Lebenslanger Zugriff.** Die Nutzungsbedingungen knüpfen ihn an die Zeit, in der der Entwickler die App kommerziell anbietet und pflegt.',
           ],
         },
         vsAlternatives: {
@@ -695,6 +888,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wesentlicher Unterschied',
           ],
           rows: [
+            {
+              App: '[Locally AI](/de/power-local-llm/locally-ai-review)',
+              Plattformen: 'iOS, macOS',
+              'Preis / Lizenz': 'Kostenlos / nicht quelloffen',
+              'Wesentlicher Unterschied': 'Offizielle mobile App von LM Studio, mit LM Link (Vorschau) zum Mac',
+            },
+            {
+              App: '[Chapper](/de/power-local-llm/chapper-review)',
+              Plattformen: 'iOS',
+              'Preis / Lizenz': 'Freemium / nicht quelloffen',
+              'Wesentlicher Unterschied': 'Client für LM Studio, Ollama und OpenAI-kompatible Server',
+            },
             {
               App: '[Enchanted](/de/power-local-llm/enchanted-review)',
               Plattformen: 'iOS, macOS',
@@ -721,7 +926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
           ],
           note:
-            'Angaben zu Wettbewerbern ändern sich oft; prüfen Sie Preis, Lizenz und Plattformen jeder App im jeweiligen Eintrag.',
+            'Die Zeilen fassen die verlinkten PromptQuorum-Rezensionen zusammen, die den jeweiligen Eintrag der App ausgewertet haben; Angaben zu Wettbewerbern ändern sich oft, prüfen Sie Preis, Lizenz und Plattformen jeder App im jeweiligen Eintrag. LM Link ist eine Vorschau und setzt ein LM-Studio-Konto voraus, laut [LM-Studio-Blog](https://lmstudio.ai/blog/locally-lm-link), gelesen am 22. Dezember 2026.',
         },
         faq: {
           id: 'faq',
@@ -730,17 +935,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               q: 'Läuft LM Mini auf Android?',
               a:
-                'Ein Android-Build wurde nicht gefunden; der Eintrag deckt nur iPhone, iPad, Mac, Apple Watch und Apple Vision ab.',
+                'Ja. Der Entwickler nennt eine Android-App bei Google Play für Android 7.0 und neuer. Am 22. Dezember 2026 zeigte der Eintrag 3,7 Sterne bei 50 Rezensionen, „1K+“ Downloads und ein Update vom 18. Dezember 2026.',
+            },
+            {
+              q: 'Ist LM Mini quelloffen?',
+              a:
+                'Teilweise, laut Entwickler. Der kostenlose Kern liegt auf GitHub unter der MIT-Lizenz. Die Seiten auf lmmini.com sagen, Pro-Funktionen, Name und Logo von LM Mini sowie gehostete Dienste in den offiziellen Store-Builds seien proprietär.',
+            },
+            {
+              q: 'Wie verbinde ich LM Mini mit LM Studio?',
+              a:
+                'Laut Dokumentation auf lmmini.com öffnen Sie in LM Studio „Developer“, starten den Server, schalten „Serve on Local Network“ ein und tragen in LM Mini http://<IP-Adresse Ihres Computers>:1234 ein. Telefon und Computer müssen im selben WLAN sein; Gastnetze können die Verbindung blockieren, und „localhost“ funktioniert auf dem Telefon nicht. Ollama nutzt Port 11434.',
+            },
+            {
+              q: 'Wie schneidet LM Mini gegenüber Locally AI und LM Link ab?',
+              a:
+                'Locally AI ist die eigene mobile App von LM Studio, und LM Link, angekündigt am 4. Juni 2026, verbindet sie Ende-zu-Ende-verschlüsselt mit Ihrem Computer; LM Studio nennt es eine Vorschau, die ein LM-Studio-Konto braucht. LM Mini verbindet sich laut Eintrag zusätzlich mit Ollama, Jan AI und oMLX und verkauft eine Pro-Stufe. Siehe die [Rezension zu Locally AI](/de/power-local-llm/locally-ai-review).',
             },
             {
               q: 'Was ist der Chat mit Apple Intelligence in LM Mini?',
               a:
                 'Er wurde mit Version 1.10.4 ergänzt und chattet ohne Download mit dem im Gerät eingebauten Modell, auf unterstützten iOS-26- und macOS-26-Geräten. Er ist unabhängig von heruntergeladenen Modellen und von Ihrem eigenen Server.',
-            },
-            {
-              q: 'Wo speichert LM Mini API-Schlüssel?',
-              a:
-                'Laut Versionshinweisen zu 1.10.3 werden API-Schlüssel, Tokens und Server-Header jetzt im Keychain / Keystore statt in einfachen Einstellungen gespeichert.',
             },
           ],
         },
@@ -748,22 +963,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'Fazit',
           content:
-            'LM Mini ist ein funktionsreicher, aktiv gepflegter Client für iPhone und iPad, der „lokal“ als Spektrum versteht: Modelle auf dem Telefon, Modelle auf dem eigenen Computer, ein Fernzugriff darauf und optionale Cloud-APIs. Grenzen sind der nicht quelloffene Code, eine Datenschutzerklärung, die nur die LM-Studio-Verbindung beschreibt, und ein nicht erklärter Fernzugriffsdienst. Die App eignet sich für Leser, die bereits LM Studio, Ollama oder Jan AI betreiben; wer eine vollständig auf dem Gerät laufende, quelloffene App braucht, sollte [Private Mind](/de/power-local-llm/private-mind-review) oder [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen.',
+            'LM Mini ist ein funktionsreicher Chat-Client für iPhone, iPad, Android und Mac, der „lokal“ als Spektrum versteht: Modelle auf dem Telefon, Modelle auf dem eigenen Computer, ein Fernzugriff darauf und optionale Cloud-APIs. Der Versionsverlauf im App Store zeigt 25 Versionen vom 8. September bis zum 20. Dezember 2026. Für die App sprechen laut den Quellen ein öffentlicher MIT-Kern und eine dokumentierte Trennung von Free und Pro. Grenzen sind geschlossene Pro-Funktionen und Store-Builds, eine vom App Store verlinkte Datenschutzerklärung vom August 2025, eine Firebase-Analytics-Angabe neben dem Label „Daten werden nicht erfasst“ und Rezensionen, die Einrichtungs- und Bezahlschranken-Probleme melden. Sie eignet sich für Leser, die bereits LM Studio, Ollama oder Jan AI betreiben; wer eine vollständig quelloffene App auf dem Gerät sucht, sollte [Private Mind](/de/power-local-llm/private-mind-review) oder [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen, und wer die eigene mobile App von LM Studio möchte, liest die [Rezension zu Locally AI](/de/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
           title: 'Quellen',
           items: [
-            '[LM Mini im App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — Beschreibung, Versionsverlauf, In-App-Käufe, Datenschutzlabel und Bewertungen, geprüft am 24. Oktober 2026.',
-            '[Datenschutzerklärung von LM Mini](https://neuro9.net/LMMini/privacy.html) — Datenverarbeitung; zuletzt aktualisiert am 16. August 2025.',
-            '[Apple-Abfragedaten zu LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — Version, Veröffentlichungsdaten, unterstützte Geräte und Dateigröße, geprüft am 24. Oktober 2026.',
-            '[LM Mini bei SiliconShelf](https://siliconshelf.app/apps/lm-mini/) — eine Zusammenfassung eines Drittanbieter-Verzeichnisses, das die App per Stichwort als „on-device“ und „offline“ kennzeichnet und angibt, sie nicht getestet zu haben.',
+            '[LM Mini im App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — Beschreibung, Versionsverlauf, In-App-Käufe, Datenschutzlabel, Bewertungen und Rezensionen, gelesen am 22. Dezember 2026; für Preise und Eintragstexte wurden auch die Storefronts für Deutschland, Frankreich, Spanien, Japan, Korea und Brasilien gelesen.',
+            '[Apple-Abfragedaten zu LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — Version, Veröffentlichungsdaten, unterstützte Geräte und Dateigröße, gelesen am 22. Dezember 2026.',
+            '[LM Mini bei Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=de) — Eintrag, Abschnitt „Datensicherheit“ und Rezensionen, gelesen am 22. Dezember 2026.',
+            '[Open-Source-Seite auf lmmini.com](https://lmmini.com/open-source.html) — kostenloser Kern gegenüber Pro-Funktionen und Umfang der Lizenz, gelesen am 22. Dezember 2026.',
+            '[Datenschutzerklärung auf lmmini.com](https://lmmini.com/privacy.html) (datiert vom 6. Oktober 2026) und [Nutzungsbedingungen](https://lmmini.com/terms.html) — Datenfluss, Firebase, Relay und Formulierung zum lebenslangen Zugriff, gelesen am 22. Dezember 2026.',
+            '[Download-Seite auf lmmini.com](https://lmmini.com/download.html) und [Einstiegsdokumentation](https://lmmini.com/docs/getting-started.html) — Plattformen, Downloads für Mac und Windows und die Schritte zur Verbindung mit LM Studio, gelesen am 22. Dezember 2026.',
+            '[LM Mini auf GitHub](https://github.com/slim-elephant/lm-mini) — README, Lizenz und Releases, gelesen am 22. Dezember 2026.',
+            '[Datenschutzerklärung von LM Mini auf neuro9.net](https://neuro9.net/LMMini/privacy.html) — die vom App Store verlinkte Erklärung; datiert vom 16. August 2025.',
+            '[LM Link auf iPhone und iPad (LM-Studio-Blog)](https://lmstudio.ai/blog/locally-lm-link) — Locally AI und LM Link, gelesen am 22. Dezember 2026.',
           ],
         },
         relatedReading: {
           id: 'related-reading',
           title: 'Weiterführende Artikel',
           items: [
+            '[Locally-AI-Rezension](/de/power-local-llm/locally-ai-review) — die offizielle mobile App von LM Studio, mit LM Link zu Ihrem Computer.',
+            '[Chapper-Rezension](/de/power-local-llm/chapper-review) — ein Freemium-Client für iPhone und iPad für LM-Studio- und Ollama-Server.',
             '[Enchanted-Rezension](/de/power-local-llm/enchanted-review) — ein kostenloser Ollama-Client unter Apache 2.0 für iPhone und Mac.',
             '[PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — ein kostenloser, quelloffener Chat-Client auf dem Gerät für iOS und Android.',
             '[Private-Mind-Rezension](/de/power-local-llm/private-mind-review) — eine kostenlose Offline-Chat-App unter MIT-Lizenz für iPhone und Android.',
@@ -780,31 +1002,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       freshness_tier: 'semi_annual',
       publishDate: '2026-10-24',
-      dateModified: '2026-10-24',
-      next_refresh_due: '2027-04-24',
+      dateModified: '2026-12-22',
+      next_refresh_due: '2027-06-22',
       theme: 'Mobile & Edge LLMs',
       heroImage: '/images/lm-mini-review-hero-es.webp',
       title:
         'Reseña de LM Mini: app de chat para iPhone con IA en el dispositivo y en tu servidor',
       seoTitle: 'Reseña de LM Mini: IA en el dispositivo y servidor propio',
       intro:
-        'LM Mini es una app de chat gratuita para iPhone, iPad y Mac del desarrollador Sultan Haider. Según su ficha de la App Store, puede ejecutar modelos en el dispositivo, conectarse a LM Studio, Ollama, Jan AI u oMLX en tu propio ordenador o acceder a ese ordenador de forma remota. Esta reseña refleja la ficha de la tienda y la política de privacidad del desarrollador, consultadas el 24 de octubre de 2026.',
+        'LM Mini es una app de chat gratuita para iPhone, iPad, Android y Mac del desarrollador Sultan Haider. Según su ficha de la App Store, puede ejecutar modelos en el dispositivo, conectarse a LM Studio, Ollama, Jan AI u oMLX en tu propio ordenador o acceder a ese ordenador de forma remota. El desarrollador publica el núcleo con licencia MIT y mantiene cerradas las funciones Pro. La versión 1.11.1 salió el 20 de diciembre de 2026. Esta reseña recoge las fichas de las tiendas, el sitio web y el repositorio de GitHub del desarrollador y ambas políticas de privacidad, leídos el 22 de diciembre de 2026.',
       metaDescription:
-        'Reseña de LM Mini: app de chat gratuita para iPhone y iPad con modelos en el dispositivo, LM Studio, Ollama y acceso remoto. Dónde corren tus chats.',
+        'Reseña de LM Mini: app de chat para iPhone, iPad, Android y Mac con modelos en el dispositivo y LM Studio u Ollama. Núcleo MIT, nivel Pro, privacidad.',
       twitterDescription:
-        'Reseña de LM Mini: una app de chat gratuita y de código cerrado para iPhone y iPad que combina modelos en el dispositivo, tu propio servidor LM Studio u Ollama y APIs en la nube opcionales. Dónde se ejecutan realmente tus chats y qué no está verificado.',
+        'Reseña de LM Mini: una app de chat que combina modelos en el dispositivo, tu propio servidor LM Studio u Ollama y APIs en la nube opcionales. Núcleo con licencia MIT según su desarrollador, funciones Pro cerradas. Dónde se ejecutan tus chats y qué no se verificó.',
       audience:
-        'Propietarios de iPhone y iPad que quieren saber si LM Mini es realmente local, qué modos mantienen los chats en su propio hardware y qué confirman y qué no confirman las fuentes.',
-      readTime: '6 min de lectura',
+        'Usuarios de iPhone, iPad y Android que quieren saber si LM Mini es realmente local, qué modos mantienen los chats en su propio hardware, qué es de código abierto y qué requiere Pro, y qué confirman y qué no las fuentes.',
+      readTime: '8 min de lectura',
       educationalLevel: 'Beginner',
       affiliateDisclosure: false,
       primaryTerm: 'reseña de LM Mini',
       targetKeywords: [
-        'reseña lm mini app',
+        'reseña lm mini',
         'lm mini iphone',
-        'app de lm studio para iphone',
-        'cliente de ollama para iphone',
-        'chat con ia en el dispositivo ios',
+        'lm mini android',
+        'lm mini código abierto',
+        'lm mini pro',
+        'app lm studio para iphone',
+        'cliente ollama para iphone',
+        'chat de ia en el dispositivo ios',
         'lm mini connect',
         'lm mini vs enchanted',
       ],
@@ -812,21 +1037,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
+        'Android',
         'Mac',
       ],
       leadAnswerBlock:
-        '**LM Mini es una app de chat de código cerrado para iPhone y iPad que combina modelos en el dispositivo con una conexión a LM Studio, Ollama, Jan AI u oMLX en tu propio ordenador.** **Su política de privacidad es de agosto de 2025 y solo describe la conexión con LM Studio, así que comprueba qué hace la app hoy antes de enviar chats sensibles.**',
+        '**LM Mini es una app de chat para iPhone, iPad, Android y Mac que ejecuta modelos en el dispositivo o se conecta a LM Studio, Ollama o Jan AI en tu propio ordenador.** **Su desarrollador llama al núcleo de código abierto (MIT); las funciones Pro siguen cerradas.**',
       quickAnswerTop: {
         es: {
           question: '¿LM Mini mantiene mis chats en mis propios dispositivos?',
           answer:
-            'Según la ficha, en su mayor parte sí: los modelos en el dispositivo no necesitan internet tras la descarga y el modo conectado solo habla con un ordenador que tú gestionas. Las APIs en la nube opcionales envían las solicitudes al proveedor que elijas; nada de esto se probó.',
+            'Según su ficha y la política del desarrollador, los chats normales se quedan en el dispositivo o van al ordenador que configuras. Son excepciones los proveedores en la nube que añadas, el relé remoto y las analíticas de Firebase; PromptQuorum no probó nada de esto.',
           bullets: [
-            'Gratis en la [App Store](https://apps.apple.com/es/app/lm-mini/id6751125309), para iOS o iPadOS 16.0 o posterior y macOS 14.0 o posterior.',
-            'Chat con Apple Intelligence sin descarga desde la versión 1.10.4, en dispositivos compatibles con iOS 26 y macOS 26.',
-            'Un nivel de pago se vende como compra dentro de la app: mensual, anual o de por vida.',
+            'Gratis en la [App Store](https://apps.apple.com/es/app/lm-mini/id6751125309) y en [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=es); un nivel Pro se vende como compras dentro de la app.',
+            'Última versión 1.11.1, publicada el 20 de diciembre de 2026 (historial de versiones de la App Store, leído el 22 de diciembre de 2026).',
+            'El núcleo está en [GitHub](https://github.com/slim-elephant/lm-mini) con licencia MIT; las funciones Pro y las versiones de las tiendas son cerradas, según el desarrollador.',
           ],
-          updatedDate: '2026-10',
+          updatedDate: '2026-12',
         },
       },
       toc: [
@@ -851,11 +1077,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'pricing',
         },
         {
+          label: 'Núcleo gratuito y funciones Pro',
+          anchor: 'open-core',
+        },
+        {
           label: 'Funciones indicadas por el desarrollador',
           anchor: 'key-features',
         },
         {
-          label: 'Política de privacidad y flujo de datos',
+          label: 'Políticas de privacidad y flujo de datos',
           anchor: 'privacy',
         },
         {
@@ -896,25 +1126,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               type: 'one-sentence',
               text:
-                'LM Mini es una app de chat de código cerrado para iPhone, iPad y Mac que puede ejecutar modelos en el dispositivo, conectarse a un servidor de modelos en tu propio ordenador o acceder a ese ordenador de forma remota.',
+                'LM Mini es una app de chat para iPhone, iPad, Android y Mac que puede ejecutar modelos en el dispositivo, conectarse a un servidor de modelos en tu propio ordenador o acceder a ese ordenador de forma remota; su desarrollador publica el núcleo gratuito como código abierto con licencia MIT.',
             },
             {
               type: 'plain-terms',
               text:
-                'La instalas desde la App Store y eliges un modo: descargar un modelo al teléfono, apuntar la app a LM Studio, Ollama, Jan AI u oMLX en tu red o usar el servicio remoto del desarrollador. Los proveedores en la nube como OpenAI son extras opcionales.',
+                'La instalas desde la App Store o Google Play y eliges un modo: descargar un modelo al teléfono, apuntar la app a LM Studio, Ollama, Jan AI u oMLX en tu red o usar el servicio remoto del desarrollador (Pro). Los proveedores en la nube, como OpenRouter, son extras opcionales con tu propia clave.',
             },
           ],
           items: [
-            'Desarrollador: Sultan Haider, que publicó la primera versión el 20 de septiembre de 2025; la versión 1.10.4 llegó el 19 de octubre de 2026 y la ficha muestra 25 versiones desde julio de 2026.',
-            'Alcance: la App Store de EE. UU. muestra 4,5 estrellas con 152 valoraciones, un historial modesto pero real.',
-            'Plataformas: iOS y iPadOS 16.0 o posterior y macOS 14.0 o posterior, además de una app para Apple Watch; no se encontró ninguna versión para Android.',
-            'Sitio web: la ficha no enlaza ningún sitio del desarrollador, y la única página pública del desarrollador que se encontró es la política de privacidad.',
+            'Desarrollador: Sultan Haider; la App Store muestra «© 2026 Neuro9». La primera versión salió el 20 de septiembre de 2025 y la última actualización del proyecto fue la versión 1.11.1 el 20 de diciembre de 2026, según el historial de versiones de la App Store leído el 22 de diciembre de 2026.',
+            'Alcance: el 22 de diciembre de 2026 la App Store de EE. UU. mostraba 4,4 estrellas con 173 valoraciones y Google Play 3,7 con 50 reseñas y «1K+» descargas.',
+            'Plataformas: iOS y iPadOS 16.0 o posterior, macOS 14.0 o posterior y watchOS 10.0 o posterior según la App Store, y Android 7.0 o posterior según lmmini.com; Windows y Linux solo mediante un relé complementario.',
+            'Código: el núcleo está en GitHub con licencia MIT; según el desarrollador, las funciones Pro y las versiones oficiales de las tiendas contienen componentes cerrados.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'Esta reseña se basa en la ficha de la App Store, los datos de consulta de Apple y la política de privacidad del desarrollador, consultados el 24 de octubre de 2026. No incluyó uso práctico, inspección de red ni pruebas de rendimiento.',
+                'Esta reseña se basa en las fichas de la App Store de siete tiendas, la ficha de Google Play, el sitio web lmmini.com del desarrollador (página de código abierto, política de privacidad, condiciones, documentación), el README de GitHub y la política de privacidad anterior de neuro9.net, todo leído el 22 de diciembre de 2026. No incluyó uso práctico, inspección de red ni pruebas de rendimiento, y no se pidió comentario al desarrollador.',
             },
           ],
         },
@@ -922,24 +1152,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'what-is-lm-mini',
           title: '¿Qué es LM Mini?',
           content: [
-            '**LM Mini es un cliente de chat para modelos de lenguaje locales y remotos en dispositivos Apple.** El subtítulo en la App Store de EE. UU. es «AI Chat for Ollama & LM Studio» y en la española «IA local y acceso remoto»; la ficha describe una sola app para «modelos en el teléfono y tu configuración local de escritorio».',
-            'Como desarrollador figura Sultan Haider; la App Store no muestra empresa ni sitio web, y la ficha no indica ninguna relación con LM Studio, Ollama, Jan AI u oMLX.',
+            '**LM Mini es un cliente de chat para modelos de lenguaje locales y remotos en dispositivos Apple y Android.** En la App Store de España la ficha se titula «LM Mini» con el subtítulo «IA local y acceso remoto» y en la de EE. UU. «LM Mini for Ollama & LM Studio» con el subtítulo «Private Offline AI Chat»; son palabras del propio desarrollador. La descripción en español habla de una sola app para «modelos en el teléfono y tu setup local en el ordenador».',
+            'Como desarrollador figura Sultan Haider. La ficha no indica ninguna relación con LM Studio, Ollama, Jan AI u oMLX, y las condiciones y la política de privacidad de lmmini.com no nombran ningún país de la empresa.',
           ],
         },
         whereItRuns: {
           id: 'where-it-runs',
           title: 'Dónde se ejecutan tus chats',
           content: [
-            '**LM Mini es híbrida, no puramente local: la ficha describe cuatro vías, y dónde se ejecuta un chat depende del modo que elijas.**',
+            '**LM Mini es híbrida, no puramente local: la ficha describe tres modos, y dónde se ejecuta un chat depende del modo que elijas.**',
           ],
           items: [
-            '**En el teléfono.** Descargas un modelo y chateas sin internet. La ficha dice que los modelos del teléfono son más pequeños que los alojados y que la velocidad depende del dispositivo. El chat con Apple Intelligence usa el modelo integrado en el dispositivo y no requiere descarga.',
-            '**En tu propio ordenador.** La app se conecta a LM Studio, Ollama, Jan AI u oMLX por Wi‑Fi o USB; el modelo se ejecuta entonces en ese ordenador, no en el teléfono.',
-            '**Mediante LM Mini Connect.** Un modo remoto para llegar a tu ordenador fuera de casa, «cifrado con tu clave». No se describe cómo se enruta el tráfico.',
-            '**En la nube, si la añades.** Los proveedores de API opcionales, como OpenAI, OpenRouter, Mistral, DeepSeek y Google Gemini, reciben tus solicitudes, y la búsqueda web con SearXNG envía las consultas a un servidor de búsqueda. También existen copias de seguridad cifradas en la nube opcionales.',
+            '**En el teléfono.** Descargas un modelo y chateas sin internet. La ficha dice que los modelos del teléfono son más pequeños que los alojados y que la velocidad depende del dispositivo. El chat con Apple Intelligence usa el modelo integrado en el dispositivo. Según lmmini.com, los modelos más grandes y los modelos MLX requieren Pro.',
+            '**En tu propio ordenador.** La app se conecta por Wi-Fi o USB a LM Studio, Ollama, Jan AI u oMLX, y lmmini.com añade Unsloth. El modelo se ejecuta entonces en ese ordenador, no en el teléfono.',
+            '**De forma remota, mediante LM Mini Connect o Home.** Según la ficha, el acceso remoto va «cifrado con tu clave». La política de lmmini.com dice que el relé reenvía paquetes cifrados y no guarda chats; lmmini.com presenta el acceso remoto como Pro.',
+            '**En la nube, si la añades.** Según lmmini.com, proveedores en la nube como OpenRouter, Mistral, DeepSeek y Gemini funcionan con tu propia clave (Pro). La búsqueda web con SearXNG envía consultas a un servidor de búsqueda, y la sincronización con iCloud y una copia de seguridad cifrada son opcionales.',
           ],
-          note:
-            'El directorio SiliconShelf etiqueta LM Mini como «on-device» y «offline» por palabra clave y dice que no lo probó; esta reseña tampoco.',
         },
         getIt: {
           id: 'get-it',
@@ -955,59 +1183,132 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 '[App Store](https://apps.apple.com/es/app/lm-mini/id6751125309) (descarga gratuita, iOS o iPadOS 16.0 o posterior)',
             },
             {
+              Plataforma: 'Apple Watch',
+              'Dónde obtenerla': 'La misma ficha de la App Store (watchOS 10.0 o posterior)',
+            },
+            {
+              Plataforma: 'Android',
+              'Dónde obtenerla':
+                '[Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=es) (Android 7.0 o posterior, según lmmini.com)',
+            },
+            {
               Plataforma: 'Mac',
               'Dónde obtenerla':
-                'La misma ficha de la App Store (macOS 14.0 o posterior); no indica si es una versión nativa para Mac',
+                '[LM Mini Home](https://lmmini.com/download.html) o la misma ficha de la App Store (macOS 14.0 o posterior)',
+            },
+            {
+              Plataforma: 'Windows y Linux',
+              'Dónde obtenerla': 'Complemento Connect solo para acceso remoto, según lmmini.com',
+            },
+            {
+              Plataforma: 'Código fuente',
+              'Dónde obtenerla': '[GitHub](https://github.com/slim-elephant/lm-mini) (licencia MIT, solo el núcleo)',
             },
             {
               Plataforma: 'Sitio web',
-              'Dónde obtenerla':
-                'No se encontró un sitio web oficial; la ficha de la App Store no enlaza ninguno',
+              'Dónde obtenerla': '[lmmini.com](https://lmmini.com/), sin enlace en la ficha de la App Store',
             },
             {
-              Plataforma: 'Política de privacidad',
+              Plataforma: 'Privacidad (sitio web)',
+              'Dónde obtenerla': '[Política de lmmini.com](https://lmmini.com/privacy.html) (con fecha del 6 de octubre de 2026)',
+            },
+            {
+              Plataforma: 'Privacidad (App Store)',
               'Dónde obtenerla':
-                '[Política de privacidad de LM Mini](https://neuro9.net/LMMini/privacy.html) (última actualización: 16 de agosto de 2025)',
+                '[Política de neuro9.net](https://neuro9.net/LMMini/privacy.html) (con fecha del 16 de agosto de 2025)',
             },
           ],
           note:
-            'Versión revisada: 1.10.4, publicada el 19 de octubre de 2026. El modo conectado requiere LM Studio, Ollama, Jan AI u oMLX en un ordenador. Las notas de 1.10.4 añaden el chat con Apple Intelligence, una configuración más sencilla que muestra los servidores encontrados en la red Wi‑Fi, la opción entre chat con burbujas o a ancho completo y una página Pro mejorada.',
+            'Versión considerada: 1.11.1, publicada el 20 de diciembre de 2026; es la última actualización del proyecto que se encontró, por lo que no se aplica ninguna advertencia de abandono. El modo conectado requiere LM Studio, Ollama, Jan AI u oMLX en un ordenador. Según las notas de versión, la 1.11.1 añadió danés y esperanto, direcciones IP simples e información de ejecución para los modelos en el dispositivo; la 1.11.0 (13 de diciembre de 2026) añadió el modo Task, en el que el modelo navega por la web en una ventana flotante y devuelve una hoja de cálculo o un PDF, y la entrada de fotos para modelos de visión en el dispositivo. La app Connect para Mac está obsoleta y funciona hasta el 31 de diciembre de 2026, según lmmini.com.',
         },
         pricing: {
           id: 'pricing',
           title: 'Precios',
           content: [
-            '**La descarga es gratuita y el nivel de pago se vende como compras dentro de la app: 5,99 € al mes, 34,99 € al año o 129,99 € una sola vez para acceso de por vida, según la [App Store de España](https://apps.apple.com/es/app/lm-mini/id6751125309).**',
-            'La ficha no indica qué funciones requieren una compra. Los precios varían según la tienda.',
+            '**La descarga es gratuita y el nivel Pro se vende como compras dentro de la app: 5,99 € al mes, 34,99 € al año o 129,99 € una sola vez para acceso de por vida, según mostraba la [App Store de España](https://apps.apple.com/es/app/lm-mini/id6751125309) el 22 de diciembre de 2026.**',
+            'Los precios varían según la tienda y pueden cambiar. Según las condiciones de lmmini.com (6 de octubre de 2026), el acceso de por vida dura mientras el desarrollador ofrezca y mantenga la app comercialmente (en sentido aproximado), y las funciones alojadas pueden modificarse o interrumpirse con un preaviso razonable. La sección siguiente indica qué cubre Pro.',
           ],
+        },
+        openCore: {
+          id: 'open-core',
+          title: 'Núcleo gratuito y funciones Pro',
+          content: [
+            '**El desarrollador publica el núcleo gratuito con licencia MIT en [GitHub](https://github.com/slim-elephant/lm-mini); las funciones Pro y las versiones oficiales de las tiendas son cerradas.** El README llama al repositorio un «exported snapshot» en el que el código Pro se sustituye por marcadores, y según las condiciones de lmmini.com el nombre y el logotipo de LM Mini son propietarios.',
+          ],
+          columns: [
+            'Área',
+            'Gratis (núcleo MIT)',
+            'Solo Pro',
+          ],
+          rows: [
+            {
+              Área: 'Servidores',
+              'Gratis (núcleo MIT)': 'LM Studio, Ollama, oMLX, Jan, Unsloth',
+              'Solo Pro': 'Acceso remoto mediante el relé',
+            },
+            {
+              Área: 'Modelos en el dispositivo',
+              'Gratis (núcleo MIT)': 'Modelos iniciales, un GGUF importado',
+              'Solo Pro': 'Catálogo completo, MLX, descargas de Hugging Face',
+            },
+            {
+              Área: 'Chat',
+              'Gratis (núcleo MIT)': 'Personas, carpetas, adjuntos, visión',
+              'Solo Pro': 'Chat grupal, memoria, ramificación',
+            },
+            {
+              Área: 'Voz',
+              'Gratis (núcleo MIT)': 'Voz a texto, voces del sistema, Kokoro',
+              'Solo Pro': 'Voces de ElevenLabs y Grok',
+            },
+            {
+              Área: 'Búsqueda y herramientas',
+              'Gratis (núcleo MIT)': 'SearXNG, MCP',
+              'Solo Pro': 'Pro Search, lector de URL, Code Sandbox',
+            },
+            {
+              Área: 'Proveedores en la nube',
+              'Gratis (núcleo MIT)': 'No figuran en la lista gratuita',
+              'Solo Pro': 'Clave propia: OpenRouter, Mistral, Gemini',
+            },
+            {
+              Área: 'Datos',
+              'Gratis (núcleo MIT)': 'Exportar chats en PDF o TXT',
+              'Solo Pro': 'Bloqueo, copia en la nube, exportar Markdown',
+            },
+          ],
+          note:
+            'Resumido de la [página de código abierto de lmmini.com](https://lmmini.com/open-source.html), leída el 22 de diciembre de 2026. La descripción de la App Store de EE. UU. sigue enumerando chat grupal, memoria y generación en segundo plano sin marcarlos como Pro, mientras que la App Store de Japón y Google Play marcan el acceso remoto como Pro; comprueba el muro de pago en la app antes de comprar.',
         },
         features: {
           id: 'key-features',
           title: 'Funciones indicadas por el desarrollador',
           content: [
-            '**Todo lo siguiente procede de la descripción de la App Store y de las notas de versión; nada se probó.**',
+            '**Todo lo siguiente procede de la descripción de la App Store, las páginas de lmmini.com y las notas de versión; nada de ello se probó.**',
           ],
           items: [
-            '**Chat.** Historial de conversaciones con carpetas y seguimiento del uso de contexto, personas, chat en grupo con hasta cinco modelos, memoria, búsqueda semántica en el dispositivo entre chats y generación en segundo plano.',
-            '**Modelos y servidores.** Descargar y ejecutar modelos en el dispositivo, conectarse a servidores personalizados con cabeceras personalizadas, gestionar y descargar modelos en LM Studio desde el teléfono e importar chats de LM Studio.',
-            '**Voz e imágenes.** Chat de voz con Kokoro y generación de imágenes mediante ComfyUI y Automatic1111.',
-            '**Herramientas y búsqueda.** Búsqueda web con SearXNG y llamadas a herramientas MCP; desde la versión 1.10.3, las herramientas MCP de LM Studio también están disponibles desde Siri y Atajos.',
-            '**Dispositivos Apple.** Una app para Apple Watch desde la versión 1.10.0 y chat con Apple Intelligence desde la versión 1.10.4.',
+            '**Chat.** Historial de conversaciones con carpetas y seguimiento del uso de contexto, personas, chat grupal con hasta cinco modelos, memoria, búsqueda semántica en el dispositivo entre chats y generación en segundo plano. Desde la versión 1.10.14 los personajes reaccionan en el chat y se pueden importar tarjetas de SillyTavern. Desde la 1.10.4, la configuración muestra los servidores encontrados en el Wi-Fi y el chat puede usar estilo de burbujas o de ancho completo.',
+            '**Modelos y servidores.** Descargar y ejecutar modelos en el dispositivo, conectar servidores propios con cabeceras personalizadas, gestionar y descargar modelos de LM Studio desde el teléfono e importar chats de LM Studio. La versión 1.10.7 añadió una conexión Wi-Fi directa con el Mac y la 1.10.10 la importación de un modelo GGUF o MLX propio en cualquier plan. Desde la 1.10.3, las claves de API, los tokens y las cabeceras de servidor se guardan en Keychain o Keystore.',
+            '**Voz e imágenes.** Chat de voz con Kokoro, voces Piper en alemán y ruso desde la 1.10.3 y generación de imágenes con ComfyUI y Automatic1111.',
+            '**Herramientas y búsqueda.** Búsqueda web con SearXNG y llamadas a herramientas MCP; desde la versión 1.10.3, las herramientas MCP de LM Studio también están disponibles desde Siri y Atajos, y desde la 1.11.0 un modo Task navega por la web para una tarea.',
+            '**Dispositivos.** Una app para Apple Watch desde la versión 1.10.0, chat con Apple Intelligence desde la versión 1.10.4 en dispositivos compatibles con iOS 26 y macOS 26, y una app para Android.',
           ],
           note: 'La versión instalada es la que decide qué funciona.',
         },
         privacy: {
           id: 'privacy',
-          title: 'Política de privacidad y flujo de datos',
+          title: 'Políticas de privacidad y flujo de datos',
           content: [
-            '**La política de privacidad dice que la app no recopila, almacena ni transmite datos personales a servidores externos ni a terceros, y que todo el procesamiento ocurre entre tu dispositivo y tu servidor local de LM Studio.** Indica que el historial de chats, los ajustes y los datos de conexión al servidor se guardan en el dispositivo y no menciona servicios de analítica ni de publicidad.',
-            'La política se actualizó por última vez el 16 de agosto de 2025, cinco semanas antes de la primera versión, y no menciona los modelos en el dispositivo, Ollama, Jan AI, oMLX, LM Mini Connect, los proveedores de API en la nube ni las copias de seguridad cifradas en la nube. La etiqueta de privacidad de la App Store dice «Datos no recopilados» y señala que Apple no la ha verificado; la descripción añade que las solicitudes a proveedores en la nube opcionales van al proveedor que elijas.',
+            '**LM Mini tiene dos políticas de privacidad con fechas distintas, y la etiqueta de privacidad de la App Store dice «Datos no recopilados», según declara el desarrollador.**',
+            'La política enlazada desde la App Store (neuro9.net, con fecha del 16 de agosto de 2025) dice que la app no recopila, almacena ni transmite datos personales a servidores externos ni a terceros, que todo el procesamiento ocurre entre tu dispositivo y tu servidor local de LM Studio, y que no hay servicios de analítica ni de publicidad de terceros. Es anterior a los modelos en el dispositivo, Ollama, el acceso remoto y los proveedores en la nube.',
+            'La política de lmmini.com (con fecha del 6 de octubre de 2026) dice que los chats se quedan en local por defecto y que el chat normal va al backend que configuras, no a un servidor de LM Mini. Dice que el relé reenvía paquetes cifrados y no guarda chats, y que la sincronización con iCloud y una copia cifrada con tu propia frase de contraseña son opcionales. También dice que las apps de las tiendas pueden conectarse a Google Firebase, con un ID de cuenta anónimo y eventos de Firebase Analytics como aperturas de la app, plataforma, vistas del muro de pago y primera compra, «no el texto de los chats ni los prompts» (en sentido aproximado), y que las versiones compiladas desde el código fuente se entregan sin configuración de Firebase.',
+            'La sección «Seguridad de los datos» de Google Play dice, según declara el desarrollador, que no se recopilan datos ni se comparten con terceros.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'La app es de código cerrado, así que ninguna de estas afirmaciones puede comprobarse en el código, y PromptQuorum no ha inspeccionado el tráfico de red. Quien use APIs en la nube, LM Mini Connect o copias de seguridad en la nube debería confirmar en la app qué datos salen del dispositivo.',
+                'El código fuente del núcleo es público, pero las funciones Pro y las versiones de las tiendas son cerradas, y PromptQuorum no ha inspeccionado el tráfico de red. La política de lmmini.com cita Firebase Analytics mientras que la etiqueta de la App Store dice «Datos no recopilados»; esta reseña no puede decir cómo encajan ambas cosas. Quien use proveedores en la nube, acceso remoto o copias de seguridad debería comprobar en la app qué datos salen del dispositivo.',
             },
           ],
         },
@@ -1015,9 +1316,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'who-should-use',
           title: 'Para quién es',
           items: [
-            '**Propietarios de iPhone y iPad que ya usan LM Studio, Ollama, Jan AI u oMLX.** Una sola app cubre el servidor doméstico y, cuando estás fuera, los modelos del teléfono.',
-            '**Quienes quieren probar modelos en el dispositivo sin un servidor.** Descarga un modelo o usa Apple Intelligence en dispositivos compatibles.',
-            '**Usuarios de ComfyUI, Automatic1111 o herramientas MCP** que quieren tenerlos dentro de un cliente de chat para el teléfono.',
+            '**Usuarios de iPhone, iPad y Android que ya usan LM Studio, Ollama, Jan AI u oMLX.** Una sola app cubre el servidor doméstico y, cuando estás fuera, los modelos del teléfono.',
+            '**Quienes quieren probar modelos en el dispositivo sin servidor.** Descarga un modelo inicial o usa Apple Intelligence en dispositivos compatibles.',
+            '**Usuarios de ComfyUI, Automatic1111 o herramientas MCP** que quieren usarlas dentro de un cliente de chat del teléfono.',
+            '**Lectores que quieren leer el código.** El núcleo gratuito está en GitHub con licencia MIT.',
           ],
         },
         whoShouldNotUse: {
@@ -1025,12 +1327,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Lo que no pudimos verificar',
           items: [
             '**Comportamiento en uso real.** Esta reseña no midió tiempos de respuesta, no probó el uso sin conexión ni midió batería y almacenamiento.',
-            '**El motor y los modelos en el dispositivo.** La ficha no nombra ningún motor de inferencia, lista de modelos ni necesidad de almacenamiento para el modo en el dispositivo.',
-            '**Cómo funciona LM Mini Connect.** La ficha dice que está cifrado con una clave que controlas; no describe la ruta que sigue el tráfico.',
-            '**Qué desbloquea el nivel de pago.** La ficha no separa las funciones gratuitas de las de pago.',
-            '**Dificultades de configuración.** Dos reseñas públicas de la App Store describen problemas: una cuenta que iOS nunca pidió acceso a la red local (marzo de 2026) y otra afirma que hace falta una app de escritorio complementaria, algo que el desarrollador rechaza (julio de 2026).',
-            '**Código fuente y versión para Mac.** La app es de código cerrado y no se encontró un repositorio público, y la ficha no indica si la versión para Mac es nativa o la app de iPad ejecutándose en un Mac.',
-            '**Idiomas.** La ficha muestra solo inglés, aunque las notas de versión mencionan voces en alemán y ruso.',
+            '**Qué versión bloquea qué función.** PromptQuorum no comprobó qué funciones Pro bloquean las apps de las tiendas. Además, las fuentes dan cifras distintas de modelos iniciales gratuitos: el README de GitHub dice seis, las páginas de documentación, descarga y código abierto de lmmini.com dicen cuatro, y su página «Getting started» dice seis.',
+            '**Relé remoto y analítica.** La política de lmmini.com describe un relé cifrado y Firebase Analytics sin texto de chat. PromptQuorum no probó el enrutamiento ni el cifrado, y la etiqueta de la App Store dice «Datos no recopilados».',
+            '**Problemas de configuración y quejas sobre el muro de pago.** Reseñas de la App Store describen problemas: iOS nunca pidió acceso a la red local (9 de marzo de 2026); hace falta una app de escritorio complementaria, lo que el desarrollador califica de falso (15 de julio de 2026); la app está llena de avisos de suscripción, a lo que el desarrollador responde que el chat con LM Studio es gratuito (10 de agosto de 2026). Reseñas de Google Play dicen que los modelos locales están tras un muro de pago, algo que el desarrollador discute (6 de octubre de 2026), y que Pro es caro (4 de noviembre de 2026).',
+            '**La versión para Mac.** La ficha de la App Store cubre iPhone, iPad y Mac, mientras que lmmini.com señala LM Mini Home como la descarga principal para Mac; PromptQuorum no comparó ambas.',
+            '**Idiomas.** La App Store indica solo inglés, el README nombra inglés, alemán, español, francés, ruso y chino, y la versión 1.11.1 añadió danés y esperanto.',
+            '**Acceso de por vida.** Las condiciones lo vinculan al periodo en que el desarrollador ofrece y mantiene la app comercialmente.',
           ],
         },
         vsAlternatives: {
@@ -1045,24 +1347,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           rows: [
             {
+              App: '[Locally AI](/es/power-local-llm/locally-ai-review)',
+              Plataformas: 'iOS, macOS',
+              'Precio / licencia': 'Gratis / código cerrado',
+              'Diferencia clave': 'App móvil oficial de LM Studio, con LM Link (vista previa) a tu Mac',
+            },
+            {
+              App: '[Chapper](/es/power-local-llm/chapper-review)',
+              Plataformas: 'iOS',
+              'Precio / licencia': 'Freemium / código cerrado',
+              'Diferencia clave': 'Cliente para LM Studio, Ollama y servidores compatibles con OpenAI',
+            },
+            {
               App: '[Enchanted](/es/power-local-llm/enchanted-review)',
               Plataformas: 'iOS, macOS',
               'Precio / licencia': 'Gratis / Apache 2.0',
-              'Diferencia clave': 'Cliente solo para Ollama, sin modelos propios',
+              'Diferencia clave': 'Cliente solo de Ollama sin modelos propios',
             },
             {
               App: '[PocketPal AI](/es/power-local-llm/pocketpal-ai-review)',
               Plataformas: 'iOS, Android',
               'Precio / licencia': 'Gratis / MIT',
-              'Diferencia clave':
-                'Chat de código abierto en el dispositivo con biblioteca de modelos propia',
+              'Diferencia clave': 'Chat de código abierto en el dispositivo con biblioteca de modelos propia',
             },
             {
               App: '[Private Mind](/es/power-local-llm/private-mind-review)',
               Plataformas: 'iOS, Android',
               'Precio / licencia': 'Gratis / MIT',
-              'Diferencia clave':
-                'Chat sin conexión de código abierto con preguntas sobre documentos en el dispositivo',
+              'Diferencia clave': 'Chat sin conexión de código abierto con preguntas sobre documentos en el dispositivo',
             },
             {
               App: '[AnythingLLM Mobile](/es/power-local-llm/anythingllm-mobile-review)',
@@ -1072,7 +1384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
           ],
           note:
-            'Los datos de los competidores cambian a menudo; confirma el precio, la licencia y las plataformas actuales en la ficha de cada app.',
+            'Las filas resumen las reseñas de PromptQuorum enlazadas, que leyeron la ficha propia de cada app; los datos de los competidores cambian a menudo, así que confirma el precio, la licencia y las plataformas actuales en la ficha de cada app. LM Link está en vista previa y requiere una cuenta de LM Studio, según el [blog de LM Studio](https://lmstudio.ai/blog/locally-lm-link), leído el 22 de diciembre de 2026.',
         },
         faq: {
           id: 'faq',
@@ -1081,17 +1393,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               q: '¿LM Mini funciona en Android?',
               a:
-                'No se encontró ninguna versión para Android; la ficha cubre solo iPhone, iPad, Mac, Apple Watch y Apple Vision.',
+                'Sí. El desarrollador ofrece una app para Android en Google Play para Android 7.0 o posterior. El 22 de diciembre de 2026 la ficha mostraba 3,7 estrellas con 50 reseñas, «1K+» descargas y una actualización del 18 de diciembre de 2026.',
+            },
+            {
+              q: '¿LM Mini es de código abierto?',
+              a:
+                'En parte, según el desarrollador. El núcleo gratuito está en GitHub con licencia MIT. Las páginas de lmmini.com dicen que las funciones Pro, el nombre y el logotipo de LM Mini y los servicios alojados de las versiones oficiales de las tiendas son propietarios.',
+            },
+            {
+              q: '¿Cómo conecto LM Mini con LM Studio?',
+              a:
+                'Según la documentación de lmmini.com, abre «Developer» en LM Studio, inicia el servidor, activa «Serve on Local Network» e introduce http://<dirección IP de tu ordenador>:1234 en LM Mini. El teléfono y el ordenador deben estar en la misma red Wi-Fi; las redes de invitados pueden bloquear la conexión y «localhost» no funciona en el teléfono. Ollama usa el puerto 11434.',
+            },
+            {
+              q: '¿Cómo se compara LM Mini con Locally AI y LM Link?',
+              a:
+                'Locally AI es la app móvil propia de LM Studio, y LM Link, anunciado el 4 de junio de 2026, la conecta con tu ordenador con cifrado de extremo a extremo; LM Studio lo llama una vista previa que requiere una cuenta de LM Studio. Según su ficha, LM Mini también se conecta a Ollama, Jan AI y oMLX y vende un nivel Pro. Consulta la [reseña de Locally AI](/es/power-local-llm/locally-ai-review).',
             },
             {
               q: '¿Qué es el chat con Apple Intelligence en LM Mini?',
               a:
-                'Se añadió en la versión 1.10.4 y conversa con el modelo integrado en el dispositivo, sin descarga, en dispositivos compatibles con iOS 26 y macOS 26. Es independiente de los modelos descargados y de tu propio servidor.',
-            },
-            {
-              q: '¿Dónde guarda LM Mini las claves de API?',
-              a:
-                'Las notas de la versión 1.10.3 dicen que las claves de API, los tokens y las cabeceras del servidor ahora se guardan en el Keychain / Keystore en lugar de en los ajustes normales.',
+                'Se añadió en la versión 1.10.4 y chatea sin descarga con el modelo integrado en el dispositivo, en dispositivos compatibles con iOS 26 y macOS 26. Es independiente de los modelos descargados y de tu propio servidor.',
             },
           ],
         },
@@ -1099,30 +1421,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'Veredicto',
           content:
-            'LM Mini es un cliente para iPhone y iPad con muchas funciones y actualizaciones frecuentes que trata lo «local» como un espectro: modelos en el teléfono, modelos en tu propio ordenador, una vía remota hacia él y APIs en la nube opcionales. Sus límites son un código cerrado, una política de privacidad que solo describe la conexión con LM Studio y un servicio remoto sin explicar. Encaja con quienes ya usan LM Studio, Ollama o Jan AI; quien necesite una app de código abierto que funcione por completo en el dispositivo debería comparar [Private Mind](/es/power-local-llm/private-mind-review) o [PocketPal AI](/es/power-local-llm/pocketpal-ai-review).',
+            'LM Mini es un cliente de chat con muchas funciones para iPhone, iPad, Android y Mac que trata lo «local» como un espectro: modelos en el teléfono, modelos en tu propio ordenador, una ruta remota hacia él y APIs en la nube opcionales. El historial de versiones de la App Store muestra 25 versiones entre el 8 de septiembre y el 20 de diciembre de 2026. A su favor, según las fuentes, hay un núcleo MIT público y una separación documentada entre Free y Pro. Sus límites son las funciones Pro y las versiones de las tiendas cerradas, una política de privacidad enlazada desde la App Store que data de agosto de 2025, una mención de Firebase Analytics junto a una etiqueta «Datos no recopilados» y reseñas que informan de problemas de configuración y del muro de pago. Encaja con quien ya usa LM Studio, Ollama o Jan AI; quien quiera una app totalmente de código abierto en el dispositivo debería comparar [Private Mind](/es/power-local-llm/private-mind-review) o [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), y quien quiera la app móvil propia de LM Studio puede leer la [reseña de Locally AI](/es/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
           title: 'Fuentes',
           items: [
-            '[LM Mini en la App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — descripción, historial de versiones, compras dentro de la app, etiqueta de privacidad y valoraciones, consultados el 24 de octubre de 2026.',
-            '[Política de privacidad de LM Mini](https://neuro9.net/LMMini/privacy.html) — tratamiento de datos; última actualización: 16 de agosto de 2025.',
-            '[Datos de consulta de Apple sobre LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — versión, fechas de publicación, dispositivos compatibles y tamaño del archivo, consultados el 24 de octubre de 2026.',
-            '[LM Mini en SiliconShelf](https://siliconshelf.app/apps/lm-mini/) — resumen de un directorio de terceros que etiqueta la app como «on-device» y «offline» por palabra clave y dice que no la probó.',
+            '[LM Mini en la App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — descripción, historial de versiones, compras dentro de la app, etiqueta de privacidad, valoraciones y reseñas, leído el 22 de diciembre de 2026; para precios y textos de la ficha se leyeron también las tiendas de Alemania, Francia, España, Japón, Corea y Brasil.',
+            '[Datos de consulta de Apple sobre LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — versión, fechas de publicación, dispositivos compatibles y tamaño del archivo, leído el 22 de diciembre de 2026.',
+            '[LM Mini en Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=es) — ficha, sección «Seguridad de los datos» y reseñas, leído el 22 de diciembre de 2026.',
+            '[Página de código abierto de lmmini.com](https://lmmini.com/open-source.html) — núcleo gratuito frente a funciones Pro y alcance de la licencia, leído el 22 de diciembre de 2026.',
+            '[Política de privacidad de lmmini.com](https://lmmini.com/privacy.html) (con fecha del 6 de octubre de 2026) y [condiciones](https://lmmini.com/terms.html) — flujo de datos, Firebase, relé y redacción sobre el acceso de por vida, leído el 22 de diciembre de 2026.',
+            '[Página de descarga de lmmini.com](https://lmmini.com/download.html) y [documentación de inicio](https://lmmini.com/docs/getting-started.html) — plataformas, descargas para Mac y Windows y los pasos de conexión con LM Studio, leído el 22 de diciembre de 2026.',
+            '[LM Mini en GitHub](https://github.com/slim-elephant/lm-mini) — README, licencia y versiones, leído el 22 de diciembre de 2026.',
+            '[Política de privacidad de LM Mini en neuro9.net](https://neuro9.net/LMMini/privacy.html) — la política enlazada desde la App Store; con fecha del 16 de agosto de 2025.',
+            '[LM Link en iPhone y iPad (blog de LM Studio)](https://lmstudio.ai/blog/locally-lm-link) — Locally AI y LM Link, leído el 22 de diciembre de 2026.',
           ],
         },
         relatedReading: {
           id: 'related-reading',
           title: 'Lecturas relacionadas',
           items: [
+            '[Reseña de Locally AI](/es/power-local-llm/locally-ai-review) — la app móvil oficial de LM Studio, con LM Link a tu ordenador.',
+            '[Reseña de Chapper](/es/power-local-llm/chapper-review) — un cliente freemium para iPhone y iPad para servidores LM Studio y Ollama.',
             '[Reseña de Enchanted](/es/power-local-llm/enchanted-review) — un cliente de Ollama gratuito con licencia Apache 2.0 para iPhone y Mac.',
             '[Reseña de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — un cliente de chat gratuito y de código abierto en el dispositivo para iOS y Android.',
             '[Reseña de Private Mind](/es/power-local-llm/private-mind-review) — una app de chat sin conexión gratuita con licencia MIT para iPhone y Android.',
             '[Reseña de AnythingLLM Mobile](/es/power-local-llm/anythingllm-mobile-review) — un cliente móvil para un espacio de trabajo local de AnythingLLM.',
             '[Reseña de LM Studio](/es/power-local-llm/lm-studio-review) — la app de escritorio a la que se conecta LM Mini.',
-            '[Reseña de Ollama](/es/power-local-llm/ollama-review) — el servidor de modelos local que LM Mini puede usar.',
-            '[Las mejores apps de LLM locales para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — el panorama más amplio para iPhone.',
-            '[Reseña de Phantasm](/es/power-local-llm/phantasm-review) — un cliente de chat gratuito para iPhone pensado para tu propio servidor Ollama, vLLM o llama.cpp, sin cuenta según el desarrollador.',
+            '[Reseña de Ollama](/es/power-local-llm/ollama-review) — el servidor de modelos local que puede usar LM Mini.',
+            '[Las mejores apps de LLM locales para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — la guía más amplia para iPhone.',
+            '[Reseña de Phantasm](/es/power-local-llm/phantasm-review) — un cliente de chat gratuito para iPhone para tu propio servidor Ollama, vLLM o llama.cpp, sin cuenta según el desarrollador.',
           ],
         },
       },
@@ -1131,28 +1460,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       freshness_tier: 'semi_annual',
       publishDate: '2026-10-24',
-      dateModified: '2026-10-24',
-      next_refresh_due: '2027-04-24',
+      dateModified: '2026-12-22',
+      next_refresh_due: '2027-06-22',
       theme: 'Mobile & Edge LLMs',
       heroImage: '/images/lm-mini-review-hero-fr.webp',
       title:
         'Test de LM Mini : appli de chat pour iPhone avec IA sur l’appareil et sur votre serveur',
       seoTitle: 'Test de LM Mini : IA sur l’appareil et serveur perso',
       intro:
-        'LM Mini est une appli de chat gratuite pour iPhone, iPad et Mac du développeur Sultan Haider. Selon sa fiche App Store, elle peut exécuter des modèles sur l’appareil, se connecter à LM Studio, Ollama, Jan AI ou oMLX sur votre propre ordinateur, ou accéder à cet ordinateur à distance. Ce test reflète la fiche de la boutique et la politique de confidentialité du développeur, consultées le 24 octobre 2026.',
+        'LM Mini est une appli de chat gratuite pour iPhone, iPad, Android et Mac du développeur Sultan Haider. Selon sa fiche App Store, elle peut exécuter des modèles sur l’appareil, se connecter à LM Studio, Ollama, Jan AI ou oMLX sur votre propre ordinateur, ou atteindre cet ordinateur à distance. Son éditeur publie le noyau sous licence MIT et garde les fonctions Pro fermées. La version 1.11.1 est sortie le 20 décembre 2026. Ce test reprend les fiches des boutiques, le site web et le dépôt GitHub du développeur ainsi que ses deux politiques de confidentialité, lus le 22 décembre 2026.',
       metaDescription:
-        'Test de LM Mini : appli de chat gratuite pour iPhone et iPad avec modèles sur l’appareil, LM Studio, Ollama et accès distant. Où tournent vos chats ?',
+        'Test de LM Mini : appli de chat pour iPhone, iPad, Android et Mac, modèles sur l’appareil et LM Studio ou Ollama. Noyau MIT, niveau Pro, confidentialité.',
       twitterDescription:
-        'Test de LM Mini : une appli de chat gratuite et fermée pour iPhone et iPad qui associe modèles sur l’appareil, votre propre serveur LM Studio ou Ollama et API cloud facultatives. Où vos chats tournent vraiment, et ce qui reste à vérifier.',
+        'Test de LM Mini : une appli de chat qui associe modèles sur l’appareil, votre propre serveur LM Studio ou Ollama et API cloud facultatives. Noyau sous licence MIT selon son éditeur, fonctions Pro fermées. Où tournent vos chats, et ce qui n’est pas vérifié.',
       audience:
-        'Les utilisateurs d’iPhone et d’iPad qui veulent savoir si LM Mini est vraiment locale, quels modes gardent les chats sur leur propre matériel, et ce que les sources confirment ou non.',
-      readTime: '6 min de lecture',
+        'Utilisateurs d’iPhone, d’iPad et d’Android qui veulent savoir si LM Mini est vraiment locale, quels modes gardent les chats sur leur propre matériel, ce qui est open source et ce qui exige Pro, et ce que les sources confirment ou non.',
+      readTime: '8 min de lecture',
       educationalLevel: 'Beginner',
       affiliateDisclosure: false,
       primaryTerm: 'test LM Mini',
       targetKeywords: [
-        'avis appli lm mini',
+        'test lm mini',
         'lm mini iphone',
+        'lm mini android',
+        'lm mini open source',
+        'lm mini pro',
         'appli lm studio iphone',
         'client ollama iphone',
         'chat ia sur l’appareil ios',
@@ -1163,21 +1495,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
+        'Android',
         'Mac',
       ],
       leadAnswerBlock:
-        '**LM Mini est une appli de chat à code fermé pour iPhone et iPad qui associe des modèles sur l’appareil à une connexion vers LM Studio, Ollama, Jan AI ou oMLX sur votre propre ordinateur.** **Sa politique de confidentialité date d’août 2025 et ne décrit que la connexion à LM Studio : vérifiez ce que l’appli fait aujourd’hui avant d’y envoyer des chats sensibles.**',
+        '**LM Mini est une appli de chat pour iPhone, iPad, Android et Mac qui exécute des modèles sur l’appareil ou se connecte à LM Studio, Ollama ou Jan AI sur votre propre ordinateur.** **Son éditeur qualifie le noyau d’open source (MIT) ; les fonctions Pro restent fermées.**',
       quickAnswerTop: {
         fr: {
           question: 'LM Mini garde-t-elle mes chats sur mes propres appareils ?',
           answer:
-            'D’après la fiche, en grande partie oui : les modèles sur l’appareil n’ont plus besoin d’internet après le téléchargement, et le mode connecté ne parle qu’à un ordinateur que vous gérez. Les API cloud facultatives envoient les requêtes au fournisseur que vous choisissez ; rien de tout cela n’a été testé.',
+            'D’après sa fiche et la politique de l’éditeur, les chats ordinaires restent sur l’appareil ou vont vers l’ordinateur que vous configurez. Font exception les fournisseurs cloud que vous ajoutez, le relais distant et les analyses Firebase ; PromptQuorum n’a rien testé de tout cela.',
           bullets: [
-            'Gratuite sur l’[App Store](https://apps.apple.com/fr/app/lm-mini/id6751125309), pour iOS ou iPadOS 16.0 et versions ultérieures, et macOS 14.0 et versions ultérieures.',
-            'Chat avec Apple Intelligence sans téléchargement depuis la version 1.10.4, sur les appareils compatibles avec iOS 26 et macOS 26.',
-            'Un niveau payant est vendu en achat intégré : mensuel, annuel ou à vie.',
+            'Gratuite sur l’[App Store](https://apps.apple.com/fr/app/lm-mini/id6751125309) et sur [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=fr) ; un niveau Pro est vendu en achat intégré.',
+            'Dernière version 1.11.1, publiée le 20 décembre 2026 (historique des versions de l’App Store, lu le 22 décembre 2026).',
+            'Le noyau est sur [GitHub](https://github.com/slim-elephant/lm-mini) sous licence MIT ; les fonctions Pro et les versions des boutiques sont fermées, selon l’éditeur.',
           ],
-          updatedDate: '2026-10',
+          updatedDate: '2026-12',
         },
       },
       toc: [
@@ -1202,11 +1535,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'pricing',
         },
         {
+          label: 'Noyau gratuit et fonctions Pro',
+          anchor: 'open-core',
+        },
+        {
           label: 'Fonctions indiquées par le développeur',
           anchor: 'key-features',
         },
         {
-          label: 'Politique de confidentialité et flux de données',
+          label: 'Politiques de confidentialité et flux de données',
           anchor: 'privacy',
         },
         {
@@ -1247,25 +1584,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               type: 'one-sentence',
               text:
-                'LM Mini est une appli de chat à code fermé pour iPhone, iPad et Mac qui peut exécuter des modèles sur l’appareil, se connecter à un serveur de modèles sur votre propre ordinateur ou accéder à cet ordinateur à distance.',
+                'LM Mini est une appli de chat pour iPhone, iPad, Android et Mac qui peut exécuter des modèles sur l’appareil, se connecter à un serveur de modèles sur votre propre ordinateur ou atteindre cet ordinateur à distance ; son éditeur publie le noyau gratuit en open source sous licence MIT.',
             },
             {
               type: 'plain-terms',
               text:
-                'Vous l’installez depuis l’App Store et choisissez un mode : télécharger un modèle sur le téléphone, pointer l’appli vers LM Studio, Ollama, Jan AI ou oMLX sur votre réseau, ou utiliser le service d’accès à distance du développeur. Les fournisseurs cloud comme OpenAI sont des options.',
+                'Vous l’installez depuis l’App Store ou Google Play et choisissez un mode : télécharger un modèle sur le téléphone, pointer l’appli vers LM Studio, Ollama, Jan AI ou oMLX sur votre réseau, ou utiliser le service distant de l’éditeur (Pro). Les fournisseurs cloud comme OpenRouter sont des extras facultatifs avec votre propre clé.',
             },
           ],
           items: [
-            'Développeur : Sultan Haider, qui a publié la première version le 20 septembre 2025 ; la version 1.10.4 a suivi le 19 octobre 2026, et la fiche affiche 25 versions depuis juillet 2026.',
-            'Audience : l’App Store américain affiche 4,5 étoiles pour 152 notes, un parcours modeste mais réel.',
-            'Plateformes : iOS et iPadOS 16.0 et versions ultérieures et macOS 14.0 et versions ultérieures, plus une appli Apple Watch ; aucune version Android n’a été trouvée.',
-            'Site web : la fiche ne renvoie vers aucun site du développeur, et la seule page publique du développeur trouvée est la politique de confidentialité.',
+            'Développeur : Sultan Haider ; l’App Store affiche « © 2026 Neuro9 ». La première version est sortie le 20 septembre 2025 et la dernière mise à jour du projet est la version 1.11.1 du 20 décembre 2026, d’après l’historique des versions de l’App Store lu le 22 décembre 2026.',
+            'Audience : le 22 décembre 2026, l’App Store américain affichait 4,4 étoiles pour 173 notes et Google Play 3,7 pour 50 avis, avec « 1K+ » téléchargements.',
+            'Plateformes : iOS et iPadOS 16.0 ou ultérieur, macOS 14.0 ou ultérieur et watchOS 10.0 ou ultérieur selon l’App Store, Android 7.0 ou ultérieur selon lmmini.com ; Windows et Linux uniquement via un relais complémentaire.',
+            'Code source : le noyau est sur GitHub sous licence MIT ; selon l’éditeur, les fonctions Pro et les versions officielles des boutiques contiennent des composants fermés.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'Ce test repose sur la fiche App Store, les données de recherche d’Apple et la politique de confidentialité du développeur, consultées le 24 octobre 2026. Il n’a comporté ni usage concret, ni inspection du réseau, ni mesures de performance.',
+                'Ce test repose sur les fiches App Store de sept boutiques, la fiche Google Play, le site lmmini.com de l’éditeur (page open source, politique de confidentialité, conditions, documentation), le README GitHub et l’ancienne politique de confidentialité de neuro9.net, le tout lu le 22 décembre 2026. Il n’a comporté ni usage pratique, ni inspection du réseau, ni benchmark, et l’éditeur n’a pas été sollicité pour un commentaire.',
             },
           ],
         },
@@ -1273,24 +1610,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'what-is-lm-mini',
           title: 'Qu’est-ce que LM Mini ?',
           content: [
-            '**LM Mini est un client de chat pour modèles de langage locaux et distants sur appareils Apple.** Le sous-titre est « AI Chat for Ollama & LM Studio » sur l’App Store américain et « IA locale et à distance » sur le français ; la fiche décrit une seule appli pour « les modèles sur le téléphone et votre configuration locale de bureau ».',
-            'Le développeur indiqué est Sultan Haider ; l’App Store n’affiche ni société ni site web, et la fiche ne mentionne aucun lien avec LM Studio, Ollama, Jan AI ou oMLX.',
+            '**LM Mini est un client de chat pour modèles de langage locaux et distants sur appareils Apple et Android.** Sur l’App Store français, la fiche s’intitule « LM Mini » avec le sous-titre « IA locale et à distance » ; sur l’App Store américain, « LM Mini for Ollama & LM Studio » avec le sous-titre « Private Offline AI Chat ». Ce sont les mots du développeur. La description française parle d’une seule appli pour « les modèles sur le téléphone et votre configuration locale sur ordinateur ».',
+            'Le développeur indiqué est Sultan Haider. La fiche ne mentionne aucun lien avec LM Studio, Ollama, Jan AI ou oMLX, et les conditions et la politique de confidentialité de lmmini.com ne nomment aucun pays pour la société.',
           ],
         },
         whereItRuns: {
           id: 'where-it-runs',
           title: 'Où tournent vos chats',
           content: [
-            '**LM Mini est hybride, pas purement locale : la fiche décrit quatre voies, et l’endroit où tourne un chat dépend du mode choisi.**',
+            '**LM Mini est hybride, pas purement locale : la fiche décrit trois modes, et l’endroit où tourne un chat dépend du mode choisi.**',
           ],
           items: [
-            '**Sur le téléphone.** Vous téléchargez un modèle et discutez sans internet. La fiche précise que les modèles du téléphone sont plus petits que les modèles hébergés et que la vitesse dépend de l’appareil. Le chat avec Apple Intelligence utilise le modèle intégré à l’appareil et ne demande aucun téléchargement.',
-            '**Sur votre propre ordinateur.** L’appli se connecte à LM Studio, Ollama, Jan AI ou oMLX par Wi‑Fi ou USB ; le modèle tourne alors sur cet ordinateur, pas sur le téléphone.',
-            '**Via LM Mini Connect.** Un mode à distance pour joindre votre ordinateur hors de chez vous, « chiffré avec votre clé ». Le chemin emprunté par le trafic n’est pas décrit.',
-            '**Dans le cloud, si vous l’ajoutez.** Les fournisseurs d’API facultatifs, comme OpenAI, OpenRouter, Mistral, DeepSeek et Google Gemini, reçoivent vos requêtes, et la recherche web via SearXNG envoie les requêtes à un serveur de recherche. Des sauvegardes cloud chiffrées facultatives existent aussi.',
+            '**Sur le téléphone.** Vous téléchargez un modèle et discutez sans internet. La fiche indique que les modèles du téléphone sont plus petits que les modèles hébergés et que la vitesse dépend de l’appareil. Le chat avec Apple Intelligence utilise le modèle intégré à l’appareil. Selon lmmini.com, les modèles plus grands et les modèles MLX exigent Pro.',
+            '**Sur votre propre ordinateur.** L’appli se connecte en Wi-Fi ou USB à LM Studio, Ollama, Jan AI ou oMLX, et lmmini.com ajoute Unsloth. Le modèle tourne alors sur cet ordinateur, pas sur le téléphone.',
+            '**À distance, via LM Mini Connect ou Home.** Selon la fiche, l’accès distant est « chiffré avec votre clé ». La politique de lmmini.com indique que le relais transmet des paquets chiffrés et ne stocke pas les chats ; lmmini.com présente l’accès distant comme Pro.',
+            '**Dans le cloud, si vous l’ajoutez.** Selon lmmini.com, des fournisseurs cloud comme OpenRouter, Mistral, DeepSeek et Gemini fonctionnent avec votre propre clé (Pro). La recherche web via SearXNG envoie des requêtes à un serveur de recherche, et la synchronisation iCloud ainsi qu’une sauvegarde chiffrée sont facultatives.',
           ],
-          note:
-            'L’annuaire SiliconShelf qualifie LM Mini d’« on-device » et d’« offline » par mot-clé et indique ne pas l’avoir testée ; ce test ne l’a pas fait non plus.',
         },
         getIt: {
           id: 'get-it',
@@ -1303,61 +1638,135 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               Plateforme: 'iPhone et iPad',
               'Où la trouver':
-                '[App Store](https://apps.apple.com/fr/app/lm-mini/id6751125309) (téléchargement gratuit, iOS ou iPadOS 16.0 et versions ultérieures)',
+                '[App Store](https://apps.apple.com/fr/app/lm-mini/id6751125309) (téléchargement gratuit, iOS ou iPadOS 16.0 ou ultérieur)',
+            },
+            {
+              Plateforme: 'Apple Watch',
+              'Où la trouver': 'Même fiche App Store (watchOS 10.0 ou ultérieur)',
+            },
+            {
+              Plateforme: 'Android',
+              'Où la trouver':
+                '[Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=fr) (Android 7.0 ou ultérieur, selon lmmini.com)',
             },
             {
               Plateforme: 'Mac',
               'Où la trouver':
-                'Même fiche App Store (macOS 14.0 et ultérieures) ; version Mac native non précisée',
+                '[LM Mini Home](https://lmmini.com/download.html) ou la même fiche App Store (macOS 14.0 ou ultérieur)',
+            },
+            {
+              Plateforme: 'Windows et Linux',
+              'Où la trouver': 'Complément Connect pour l’accès distant seulement, selon lmmini.com',
+            },
+            {
+              Plateforme: 'Code source',
+              'Où la trouver': '[GitHub](https://github.com/slim-elephant/lm-mini) (licence MIT, noyau seulement)',
             },
             {
               Plateforme: 'Site web',
-              'Où la trouver': 'Aucun site officiel trouvé ; la fiche App Store n’en indique aucun',
+              'Où la trouver': '[lmmini.com](https://lmmini.com/), non lié depuis la fiche App Store',
             },
             {
-              Plateforme: 'Politique de confidentialité',
+              Plateforme: 'Confidentialité (site)',
+              'Où la trouver': '[Politique de lmmini.com](https://lmmini.com/privacy.html) (datée du 6 octobre 2026)',
+            },
+            {
+              Plateforme: 'Confidentialité (App Store)',
               'Où la trouver':
-                '[Politique de confidentialité de LM Mini](https://neuro9.net/LMMini/privacy.html) (dernière mise à jour le 16 août 2025)',
+                '[Politique de neuro9.net](https://neuro9.net/LMMini/privacy.html) (datée du 16 août 2025)',
             },
           ],
           note:
-            'Version testée : 1.10.4, publiée le 19 octobre 2026. Le mode connecté exige LM Studio, Ollama, Jan AI ou oMLX sur un ordinateur. Les notes de la 1.10.4 ajoutent le chat avec Apple Intelligence, une configuration plus simple qui affiche les serveurs trouvés sur le Wi‑Fi, le choix entre style bulles et pleine largeur, et une page Pro améliorée.',
+            'Version prise en compte : 1.11.1, publiée le 20 décembre 2026 ; c’est la dernière mise à jour du projet trouvée, donc aucun avertissement d’abandon ne s’applique. Le mode connecté exige LM Studio, Ollama, Jan AI ou oMLX sur un ordinateur. Selon les notes de version, la 1.11.1 a ajouté le danois et l’espéranto, les adresses IP simples et des infos d’exécution pour les modèles sur l’appareil ; la 1.11.0 (13 décembre 2026) a ajouté le mode Task, où le modèle navigue sur le web dans une fenêtre flottante et rend un tableur ou un PDF, ainsi que la saisie de photos pour les modèles de vision sur l’appareil. L’appli Connect pour Mac est obsolète et fonctionne jusqu’au 31 décembre 2026, selon lmmini.com.',
         },
         pricing: {
           id: 'pricing',
           title: 'Tarifs',
           content: [
-            '**Le téléchargement est gratuit et un niveau payant est vendu en achats intégrés : 5,99 € par mois, 34,99 € par an ou 129,99 € une seule fois pour un accès à vie, selon l’[App Store français](https://apps.apple.com/fr/app/lm-mini/id6751125309).**',
-            'La fiche ne précise pas quelles fonctions nécessitent un achat. Les prix varient selon la boutique.',
+            '**Le téléchargement est gratuit et le niveau Pro est vendu en achats intégrés : 5,99 € par mois, 34,99 € par an ou 129,99 € une seule fois pour un accès à vie, comme l’affichait l’[App Store français](https://apps.apple.com/fr/app/lm-mini/id6751125309) le 22 décembre 2026.**',
+            'Les prix varient selon la boutique et peuvent changer. D’après les conditions de lmmini.com (6 octobre 2026), l’accès à vie dure tant que l’éditeur propose et maintient l’appli commercialement (formulation approchante), et les fonctions hébergées peuvent être modifiées ou arrêtées avec un préavis raisonnable. La section suivante indique ce que couvre Pro.',
           ],
+        },
+        openCore: {
+          id: 'open-core',
+          title: 'Noyau gratuit et fonctions Pro',
+          content: [
+            '**L’éditeur publie le noyau gratuit sous licence MIT sur [GitHub](https://github.com/slim-elephant/lm-mini) ; les fonctions Pro et les versions officielles des boutiques sont fermées.** Le README qualifie le dépôt d’« exported snapshot » dans lequel le code Pro est remplacé par des substituts, et selon les conditions de lmmini.com le nom et le logo de LM Mini sont propriétaires.',
+          ],
+          columns: [
+            'Domaine',
+            'Gratuit (noyau MIT)',
+            'Pro seulement',
+          ],
+          rows: [
+            {
+              Domaine: 'Serveurs',
+              'Gratuit (noyau MIT)': 'LM Studio, Ollama, oMLX, Jan, Unsloth',
+              'Pro seulement': 'Accès distant via le relais',
+            },
+            {
+              Domaine: 'Modèles sur l’appareil',
+              'Gratuit (noyau MIT)': 'Modèles de départ, un GGUF importé',
+              'Pro seulement': 'Catalogue complet, MLX, Hugging Face',
+            },
+            {
+              Domaine: 'Chat',
+              'Gratuit (noyau MIT)': 'Personas, dossiers, pièces jointes, vision',
+              'Pro seulement': 'Chat de groupe, mémoire, ramifications',
+            },
+            {
+              Domaine: 'Voix',
+              'Gratuit (noyau MIT)': 'Dictée, voix système, Kokoro',
+              'Pro seulement': 'Voix ElevenLabs et Grok',
+            },
+            {
+              Domaine: 'Recherche et outils',
+              'Gratuit (noyau MIT)': 'SearXNG, MCP',
+              'Pro seulement': 'Pro Search, lecteur d’URL, Code Sandbox',
+            },
+            {
+              Domaine: 'Fournisseurs cloud',
+              'Gratuit (noyau MIT)': 'Absents de la liste gratuite',
+              'Pro seulement': 'Votre clé : OpenRouter, Mistral, Gemini',
+            },
+            {
+              Domaine: 'Données',
+              'Gratuit (noyau MIT)': 'Export des chats en PDF ou TXT',
+              'Pro seulement': 'Verrou, sauvegarde cloud, export Markdown',
+            },
+          ],
+          note:
+            'Résumé d’après la [page open source de lmmini.com](https://lmmini.com/open-source.html), lue le 22 décembre 2026. La description de l’App Store américain énumère toujours chat de groupe, mémoire et génération en arrière-plan sans les marquer Pro, tandis que l’App Store japonais et Google Play marquent l’accès distant comme Pro ; vérifiez le paywall dans l’appli avant d’acheter.',
         },
         features: {
           id: 'key-features',
           title: 'Fonctions indiquées par le développeur',
           content: [
-            '**Tout ce qui suit provient de la description App Store et des notes de version ; rien n’a été testé.**',
+            '**Tout ce qui suit provient de la description de l’App Store, des pages de lmmini.com et des notes de version ; rien n’a été testé.**',
           ],
           items: [
-            '**Chat.** Historique des conversations avec dossiers et suivi de l’usage du contexte, personas, chat de groupe avec jusqu’à cinq modèles, mémoire, recherche sémantique sur l’appareil dans les chats et génération en arrière-plan.',
-            '**Modèles et serveurs.** Télécharger et exécuter des modèles sur l’appareil, se connecter à des serveurs personnalisés avec des en-têtes personnalisés, gérer et télécharger des modèles dans LM Studio depuis le téléphone, et importer des chats depuis LM Studio.',
-            '**Voix et images.** Chat vocal avec Kokoro et génération d’images via ComfyUI et Automatic1111.',
-            '**Outils et recherche.** Recherche web via SearXNG et appel d’outils MCP ; depuis la version 1.10.3, les outils MCP de LM Studio sont aussi disponibles depuis Siri et Raccourcis.',
-            '**Appareils Apple.** Une appli Apple Watch depuis la version 1.10.0 et le chat avec Apple Intelligence depuis la version 1.10.4.',
+            '**Chat.** Historique des conversations avec dossiers et suivi de l’utilisation du contexte, personas, chat de groupe jusqu’à cinq modèles, mémoire, recherche sémantique sur l’appareil dans les chats et génération en arrière-plan. Depuis la version 1.10.14, les personnages réagissent dans le chat et les cartes SillyTavern peuvent être importées. Depuis la 1.10.4, la configuration affiche les serveurs trouvés sur le Wi-Fi et le chat peut adopter un style en bulles ou pleine largeur.',
+            '**Modèles et serveurs.** Télécharger et exécuter des modèles sur l’appareil, se connecter à des serveurs personnalisés avec des en-têtes personnalisés, gérer et télécharger des modèles sur LM Studio depuis le téléphone, et importer des chats de LM Studio. La version 1.10.7 a ajouté une connexion Wi-Fi directe au Mac et la 1.10.10 l’import d’un modèle GGUF ou MLX personnel sur toute formule. Depuis la 1.10.3, les clés d’API, jetons et en-têtes de serveur sont conservés dans le Keychain ou le Keystore.',
+            '**Voix et images.** Chat vocal avec Kokoro, voix Piper allemande et russe depuis la 1.10.3, et génération d’images via ComfyUI et Automatic1111.',
+            '**Outils et recherche.** Recherche web via SearXNG et appels d’outils MCP ; depuis la version 1.10.3, les outils MCP de LM Studio sont aussi disponibles depuis Siri et Raccourcis, et depuis la 1.11.0 un mode Task parcourt le web pour une tâche.',
+            '**Appareils.** Une appli Apple Watch depuis la version 1.10.0, le chat avec Apple Intelligence depuis la version 1.10.4 sur les appareils compatibles avec iOS 26 et macOS 26, et une appli Android.',
           ],
           note: 'La version installée fait foi pour ce qui fonctionne.',
         },
         privacy: {
           id: 'privacy',
-          title: 'Politique de confidentialité et flux de données',
+          title: 'Politiques de confidentialité et flux de données',
           content: [
-            '**La politique de confidentialité indique que l’appli ne collecte, ne stocke ni ne transmet de données personnelles à des serveurs externes ou à des tiers, et que tout le traitement a lieu entre votre appareil et votre serveur LM Studio local.** Elle précise que l’historique des chats, les réglages et les informations de connexion au serveur restent sur l’appareil et ne cite aucun service d’analyse ou de publicité.',
-            'Elle a été mise à jour pour la dernière fois le 16 août 2025, cinq semaines avant la première version, et ne mentionne ni les modèles sur l’appareil, ni Ollama, Jan AI, oMLX, LM Mini Connect, les fournisseurs d’API cloud ou les sauvegardes cloud chiffrées. L’étiquette de confidentialité de l’App Store indique « Données non collectées » et précise qu’Apple ne l’a pas vérifiée ; la description ajoute que les requêtes vers les fournisseurs cloud facultatifs vont au fournisseur que vous choisissez.',
+            '**LM Mini a deux politiques de confidentialité de dates différentes, et l’étiquette de confidentialité de l’App Store indique « Données non collectées », telle que déclarée par le développeur.**',
+            'La politique liée depuis l’App Store (neuro9.net, datée du 16 août 2025) indique que l’appli ne collecte, ne stocke ni ne transmet de données personnelles à des serveurs externes ou à des tiers, que tout le traitement se fait entre votre appareil et votre serveur LM Studio local, et qu’il n’y a ni analyse ni publicité de tiers. Elle date d’avant les modèles sur l’appareil, Ollama, l’accès distant et les fournisseurs cloud.',
+            'La politique de lmmini.com (datée du 6 octobre 2026) indique que les chats restent locaux par défaut et que le chat ordinaire va vers le serveur que vous configurez, pas vers un serveur LM Mini. Elle dit que le relais transmet des paquets chiffrés et ne stocke pas les chats, et que la synchronisation iCloud et une sauvegarde chiffrée avec votre propre phrase secrète sont facultatives. Elle ajoute que les applis des boutiques peuvent se connecter à Google Firebase, avec un identifiant de compte anonyme et des événements Firebase Analytics comme les ouvertures de l’appli, la plateforme, les vues du paywall et le premier achat, « pas le texte des chats ni les prompts » (formulation approchante), et que les versions compilées depuis le code source sont livrées sans configuration Firebase.',
+            'La section « Sécurité des données » de Google Play indique, selon le développeur, qu’aucune donnée n’est collectée ni partagée avec des tiers.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'L’appli étant à code fermé, aucune de ces affirmations ne peut être vérifiée dans le code, et PromptQuorum n’a pas inspecté le trafic réseau. Quiconque utilise des API cloud, LM Mini Connect ou les sauvegardes cloud devrait vérifier dans l’appli quelles données quittent l’appareil.',
+                'Le code source du noyau est public, mais les fonctions Pro et les versions des boutiques sont fermées, et PromptQuorum n’a pas inspecté le trafic réseau. La politique de lmmini.com mentionne Firebase Analytics alors que l’étiquette de l’App Store indique « Données non collectées » ; ce test ne peut pas dire comment les deux s’articulent. Quiconque utilise des fournisseurs cloud, l’accès distant ou les sauvegardes devrait vérifier dans l’appli quelles données quittent l’appareil.',
             },
           ],
         },
@@ -1365,22 +1774,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'who-should-use',
           title: 'À qui elle convient',
           items: [
-            '**Les utilisateurs d’iPhone et d’iPad qui font déjà tourner LM Studio, Ollama, Jan AI ou oMLX.** Une seule appli couvre le serveur maison et, hors de chez vous, les modèles du téléphone.',
-            '**Ceux qui veulent essayer des modèles sur l’appareil sans serveur.** Téléchargez un modèle ou utilisez Apple Intelligence sur les appareils compatibles.',
-            '**Les utilisateurs de ComfyUI, d’Automatic1111 ou d’outils MCP** qui souhaitent les retrouver dans un client de chat sur téléphone.',
+            '**Les utilisateurs d’iPhone, d’iPad et d’Android qui font déjà tourner LM Studio, Ollama, Jan AI ou oMLX.** Une seule appli couvre le serveur à la maison et, hors de chez soi, les modèles du téléphone.',
+            '**Ceux qui veulent essayer des modèles sur l’appareil sans serveur.** Téléchargez un modèle de départ ou utilisez Apple Intelligence sur les appareils compatibles.',
+            '**Les utilisateurs de ComfyUI, d’Automatic1111 ou d’outils MCP** qui veulent les retrouver dans un client de chat sur téléphone.',
+            '**Les lecteurs qui veulent lire le code.** Le noyau gratuit est sur GitHub sous licence MIT.',
           ],
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
           title: 'Ce que nous n’avons pas pu vérifier',
           items: [
-            '**Le comportement à l’usage.** Ce test n’a pas chronométré les réponses, testé l’usage hors ligne ni mesuré la batterie et le stockage.',
-            '**Le moteur et les modèles sur l’appareil.** La fiche ne nomme ni moteur d’inférence, ni liste de modèles, ni besoin de stockage pour le mode sur l’appareil.',
-            '**Le fonctionnement de LM Mini Connect.** La fiche dit qu’il est chiffré avec une clé que vous contrôlez ; elle ne décrit pas le chemin suivi par le trafic.',
-            '**Ce que débloque le niveau payant.** La fiche ne distingue pas les fonctions gratuites des fonctions payantes.',
-            '**Difficultés de configuration.** Deux avis publics sur l’App Store décrivent des problèmes : l’un signale qu’iOS n’a jamais demandé l’accès au réseau local (mars 2026), l’autre affirme qu’une appli de bureau complémentaire est nécessaire, ce que le développeur dément (juillet 2026).',
-            '**Code source et version Mac.** L’appli est à code fermé, aucun dépôt public n’a été trouvé, et la fiche ne dit pas si la version Mac est native ou l’appli iPad exécutée sur un Mac.',
-            '**Langues.** La fiche n’indique que l’anglais, bien que les notes de version mentionnent des voix allemandes et russes.',
+            '**Le comportement à l’usage.** Ce test n’a ni chronométré les réponses, ni testé l’usage hors ligne, ni mesuré la batterie et le stockage.',
+            '**Quelle version verrouille quelle fonction.** PromptQuorum n’a pas vérifié quelles fonctions Pro les applis des boutiques verrouillent. Les sources donnent aussi des nombres différents de modèles de départ gratuits : le README GitHub en cite six, les pages docs, téléchargement et open source de lmmini.com en citent quatre, et sa page « Getting started » en cite six.',
+            '**Relais distant et analyses.** La politique de lmmini.com décrit un relais chiffré et Firebase Analytics sans texte de chat. PromptQuorum n’a testé ni l’acheminement ni le chiffrement, et l’étiquette de l’App Store indique « Données non collectées ».',
+            '**Difficultés de configuration et plaintes sur le paywall.** Des avis de l’App Store décrivent des problèmes : iOS n’a jamais demandé l’accès au réseau local (9 mars 2026) ; une appli de bureau complémentaire serait nécessaire, ce que le développeur dit faux (15 juillet 2026) ; l’appli est pleine d’invites d’abonnement, à quoi le développeur répond que le chat avec LM Studio est gratuit (10 août 2026). Des avis de Google Play disent que les modèles locaux sont derrière un paywall, ce que le développeur conteste (6 octobre 2026), et que Pro est trop cher (4 novembre 2026).',
+            '**La version Mac.** La fiche de l’App Store couvre iPhone, iPad et Mac, alors que lmmini.com désigne LM Mini Home comme principal téléchargement Mac ; PromptQuorum n’a pas comparé les deux.',
+            '**Langues.** L’App Store n’indique que l’anglais, le README cite l’anglais, l’allemand, l’espagnol, le français, le russe et le chinois, et la version 1.11.1 a ajouté le danois et l’espéranto.',
+            '**Accès à vie.** Les conditions le lient à la période pendant laquelle l’éditeur propose et maintient l’appli commercialement.',
           ],
         },
         vsAlternatives: {
@@ -1395,33 +1805,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           rows: [
             {
+              Application: '[Locally AI](/fr/power-local-llm/locally-ai-review)',
+              Plateformes: 'iOS, macOS',
+              'Prix / licence': 'Gratuite / code fermé',
+              'Différence clé': 'Appli mobile officielle de LM Studio, avec LM Link (préversion) vers votre Mac',
+            },
+            {
+              Application: '[Chapper](/fr/power-local-llm/chapper-review)',
+              Plateformes: 'iOS',
+              'Prix / licence': 'Freemium / code fermé',
+              'Différence clé': 'Client pour LM Studio, Ollama et serveurs compatibles OpenAI',
+            },
+            {
               Application: '[Enchanted](/fr/power-local-llm/enchanted-review)',
               Plateformes: 'iOS, macOS',
-              'Prix / licence': 'Gratuit / Apache 2.0',
-              'Différence clé': 'Client réservé à Ollama, sans modèles propres',
+              'Prix / licence': 'Gratuite / Apache 2.0',
+              'Différence clé': 'Client Ollama uniquement, sans modèles propres',
             },
             {
               Application: '[PocketPal AI](/fr/power-local-llm/pocketpal-ai-review)',
               Plateformes: 'iOS, Android',
-              'Prix / licence': 'Gratuit / MIT',
+              'Prix / licence': 'Gratuite / MIT',
               'Différence clé': 'Chat open source sur l’appareil avec sa propre bibliothèque de modèles',
             },
             {
               Application: '[Private Mind](/fr/power-local-llm/private-mind-review)',
               Plateformes: 'iOS, Android',
-              'Prix / licence': 'Gratuit / MIT',
-              'Différence clé':
-                'Chat hors ligne open source avec questions sur documents sur l’appareil',
+              'Prix / licence': 'Gratuite / MIT',
+              'Différence clé': 'Chat hors ligne open source avec questions sur documents sur l’appareil',
             },
             {
               Application: '[AnythingLLM Mobile](/fr/power-local-llm/anythingllm-mobile-review)',
               Plateformes: 'iOS, Android',
-              'Prix / licence': 'Gratuit / MIT',
-              'Différence clé': 'Accès à distance à votre espace de travail AnythingLLM local',
+              'Prix / licence': 'Gratuite / MIT',
+              'Différence clé': 'Accès distant à votre espace de travail AnythingLLM local',
             },
           ],
           note:
-            'Les informations sur les concurrents changent souvent ; vérifiez le prix, la licence et les plateformes actuels sur la fiche de chaque appli.',
+            'Les lignes résument les tests PromptQuorum liés, qui ont lu la fiche propre à chaque appli ; les informations sur les concurrents changent souvent, vérifiez le prix, la licence et les plateformes actuels sur la fiche de chaque appli. LM Link est en préversion et exige un compte LM Studio, d’après le [blog de LM Studio](https://lmstudio.ai/blog/locally-lm-link), lu le 22 décembre 2026.',
         },
         faq: {
           id: 'faq',
@@ -1430,17 +1851,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               q: 'LM Mini fonctionne-t-elle sur Android ?',
               a:
-                'Aucune version Android n’a été trouvée ; la fiche ne couvre que l’iPhone, l’iPad, le Mac, l’Apple Watch et l’Apple Vision.',
+                'Oui. Le développeur propose une appli Android sur Google Play pour Android 7.0 ou ultérieur. Le 22 décembre 2026, la fiche affichait 3,7 étoiles pour 50 avis, « 1K+ » téléchargements et une mise à jour du 18 décembre 2026.',
+            },
+            {
+              q: 'LM Mini est-elle open source ?',
+              a:
+                'En partie, selon l’éditeur. Le noyau gratuit est sur GitHub sous licence MIT. Les pages de lmmini.com disent que les fonctions Pro, le nom et le logo de LM Mini et les services hébergés des versions officielles des boutiques sont propriétaires.',
+            },
+            {
+              q: 'Comment connecter LM Mini à LM Studio ?',
+              a:
+                'Selon la documentation de lmmini.com, ouvrez « Developer » dans LM Studio, démarrez le serveur, activez « Serve on Local Network » et saisissez http://<adresse IP de votre ordinateur>:1234 dans LM Mini. Le téléphone et l’ordinateur doivent être sur le même réseau Wi-Fi ; les réseaux invités peuvent bloquer la connexion et « localhost » ne fonctionne pas sur le téléphone. Ollama utilise le port 11434.',
+            },
+            {
+              q: 'Comment LM Mini se situe-t-elle par rapport à Locally AI et LM Link ?',
+              a:
+                'Locally AI est l’appli mobile propre à LM Studio, et LM Link, annoncé le 4 juin 2026, la relie à votre ordinateur avec un chiffrement de bout en bout ; LM Studio parle d’une préversion qui exige un compte LM Studio. Selon sa fiche, LM Mini se connecte aussi à Ollama, Jan AI et oMLX et vend un niveau Pro. Voir le [test de Locally AI](/fr/power-local-llm/locally-ai-review).',
             },
             {
               q: 'Qu’est-ce que le chat avec Apple Intelligence dans LM Mini ?',
               a:
-                'Ajouté dans la version 1.10.4, il discute avec le modèle intégré à l’appareil, sans téléchargement, sur les appareils compatibles avec iOS 26 et macOS 26. Il est distinct des modèles téléchargés et de votre propre serveur.',
-            },
-            {
-              q: 'Où LM Mini stocke-t-elle les clés d’API ?',
-              a:
-                'Les notes de la version 1.10.3 indiquent que les clés d’API, les jetons et les en-têtes de serveur sont désormais conservés dans le Keychain / Keystore plutôt que dans les réglages ordinaires.',
+                'Ajouté dans la version 1.10.4, il discute sans téléchargement avec le modèle intégré à l’appareil, sur les appareils compatibles avec iOS 26 et macOS 26. Il est distinct des modèles téléchargés et de votre propre serveur.',
             },
           ],
         },
@@ -1448,22 +1879,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'Verdict',
           content:
-            'LM Mini est un client riche en fonctions et régulièrement mis à jour pour iPhone et iPad, qui traite le « local » comme un spectre : modèles sur le téléphone, modèles sur votre propre ordinateur, une voie d’accès à distance et des API cloud facultatives. Ses limites sont un code fermé, une politique de confidentialité qui ne décrit que la connexion à LM Studio et un service à distance non expliqué. Elle convient à ceux qui font déjà tourner LM Studio, Ollama ou Jan AI ; qui veut une appli open source entièrement sur l’appareil comparera [Private Mind](/fr/power-local-llm/private-mind-review) ou [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
+            'LM Mini est un client de chat riche en fonctions pour iPhone, iPad, Android et Mac qui traite le « local » comme un spectre : modèles sur le téléphone, modèles sur votre propre ordinateur, une voie distante vers lui et des API cloud facultatives. L’historique des versions de l’App Store montre 25 versions du 8 septembre au 20 décembre 2026. En sa faveur, selon les sources, un noyau MIT public et une séparation documentée entre Free et Pro. Ses limites : des fonctions Pro et des versions de boutique fermées, une politique de confidentialité liée depuis l’App Store qui date d’août 2025, une mention de Firebase Analytics à côté d’une étiquette « Données non collectées », et des avis qui signalent des frictions de configuration et de paywall. Elle convient à ceux qui font déjà tourner LM Studio, Ollama ou Jan AI ; qui veut une appli entièrement open source sur l’appareil comparera [Private Mind](/fr/power-local-llm/private-mind-review) ou [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), et qui veut l’appli mobile propre à LM Studio lira le [test de Locally AI](/fr/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
           title: 'Sources',
           items: [
-            '[LM Mini sur l’App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — description, historique des versions, achats intégrés, étiquette de confidentialité et notes, consultés le 24 octobre 2026.',
-            '[Politique de confidentialité de LM Mini](https://neuro9.net/LMMini/privacy.html) — traitement des données ; dernière mise à jour le 16 août 2025.',
-            '[Données de recherche Apple sur LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — version, dates de publication, appareils compatibles et taille du fichier, consultés le 24 octobre 2026.',
-            '[LM Mini sur SiliconShelf](https://siliconshelf.app/apps/lm-mini/) — résumé d’un annuaire tiers qui qualifie l’appli d’« on-device » et d’« offline » par mot-clé et indique ne pas l’avoir testée.',
+            '[LM Mini sur l’App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — description, historique des versions, achats intégrés, étiquette de confidentialité, notes et avis, lus le 22 décembre 2026 ; les boutiques d’Allemagne, de France, d’Espagne, du Japon, de Corée et du Brésil ont aussi été lues pour les prix et les textes de fiche.',
+            '[Données de recherche Apple sur LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — version, dates de publication, appareils compatibles et taille du fichier, lues le 22 décembre 2026.',
+            '[LM Mini sur Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=fr) — fiche, section « Sécurité des données » et avis, lus le 22 décembre 2026.',
+            '[Page open source de lmmini.com](https://lmmini.com/open-source.html) — noyau gratuit face aux fonctions Pro et portée de la licence, lue le 22 décembre 2026.',
+            '[Politique de confidentialité de lmmini.com](https://lmmini.com/privacy.html) (datée du 6 octobre 2026) et [conditions](https://lmmini.com/terms.html) — flux de données, Firebase, relais et formulation sur l’accès à vie, lus le 22 décembre 2026.',
+            '[Page de téléchargement de lmmini.com](https://lmmini.com/download.html) et [documentation de prise en main](https://lmmini.com/docs/getting-started.html) — plateformes, téléchargements Mac et Windows et étapes de connexion à LM Studio, lus le 22 décembre 2026.',
+            '[LM Mini sur GitHub](https://github.com/slim-elephant/lm-mini) — README, licence et versions, lus le 22 décembre 2026.',
+            '[Politique de confidentialité de LM Mini sur neuro9.net](https://neuro9.net/LMMini/privacy.html) — la politique liée depuis l’App Store ; datée du 16 août 2025.',
+            '[LM Link sur iPhone et iPad (blog de LM Studio)](https://lmstudio.ai/blog/locally-lm-link) — Locally AI et LM Link, lu le 22 décembre 2026.',
           ],
         },
         relatedReading: {
           id: 'related-reading',
           title: 'Lectures complémentaires',
           items: [
+            '[Test de Locally AI](/fr/power-local-llm/locally-ai-review) — l’appli mobile officielle de LM Studio, avec LM Link vers votre ordinateur.',
+            '[Test de Chapper](/fr/power-local-llm/chapper-review) — un client freemium pour iPhone et iPad pour serveurs LM Studio et Ollama.',
             '[Test d’Enchanted](/fr/power-local-llm/enchanted-review) — un client Ollama gratuit sous licence Apache 2.0 pour iPhone et Mac.',
             '[Test de PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — un client de chat gratuit et open source sur l’appareil pour iOS et Android.',
             '[Test de Private Mind](/fr/power-local-llm/private-mind-review) — une appli de chat hors ligne gratuite sous licence MIT pour iPhone et Android.',
@@ -1471,7 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Test de LM Studio](/fr/power-local-llm/lm-studio-review) — l’appli de bureau à laquelle LM Mini se connecte.',
             '[Test d’Ollama](/fr/power-local-llm/ollama-review) — le serveur de modèles local que LM Mini peut utiliser.',
             '[Les meilleures applis de LLM locaux pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama plus large pour iPhone.',
-            '[Avis Phantasm](/fr/power-local-llm/phantasm-review) — un client de chat gratuit pour iPhone destiné à votre propre serveur Ollama, vLLM ou llama.cpp, sans compte selon le développeur.',
+            '[Test de Phantasm](/fr/power-local-llm/phantasm-review) — un client de chat gratuit pour iPhone vers votre propre serveur Ollama, vLLM ou llama.cpp, sans compte selon le développeur.',
           ],
         },
       },
@@ -1480,52 +1918,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       freshness_tier: 'semi_annual',
       publishDate: '2026-10-24',
-      dateModified: '2026-10-24',
-      next_refresh_due: '2027-04-24',
+      dateModified: '2026-12-22',
+      next_refresh_due: '2027-06-22',
       theme: 'Mobile & Edge LLMs',
       heroImage: '/images/lm-mini-review-hero-ja.webp',
       title: 'LM Miniレビュー:端末内AIと自宅サーバーAIに対応するiPhoneチャットアプリ',
       seoTitle: 'LM Miniレビュー:端末内AIと自宅サーバーAI対応',
       intro:
-        'LM Miniは、開発者Sultan Haiderが提供する、iPhone・iPad・Mac向けの無料チャットアプリです。App Storeの掲載情報によれば、端末上でモデルを実行できるほか、自分のコンピューター上のLM Studio、Ollama、Jan AI、oMLXに接続したり、そのコンピューターにリモートで接続したりできます。本レビューは、2026年10月24日に確認したストアの掲載情報と開発者のプライバシーポリシーに基づいています。',
+        'LM Miniは、開発者Sultan Haiderによる、iPhone、iPad、Android、Mac向けの無料チャットアプリです。App Storeの掲載情報によれば、端末内でモデルを実行したり、自分のコンピューター上のLM Studio、Ollama、Jan AI、oMLXに接続したり、そのコンピューターにリモートでアクセスしたりできます。開発者はコア部分をMITライセンスで公開し、Pro機能は非公開としています。バージョン1.11.1は2026年12月20日に公開されました。本レビューは、各ストアの掲載情報、開発者のウェブサイトとGitHubリポジトリ、2つのプライバシーポリシーを2026年12月22日に読み取った内容に基づきます。',
       metaDescription:
-        'LM Miniレビュー:端末内モデル、LM Studio・Ollama接続、リモート接続に対応する無料のiPhone・iPadチャットアプリ。チャットの処理場所とプライバシーポリシーを解説します。',
+        'LM Miniレビュー:端末内モデルとLM Studio・Ollama接続に対応するiPhone、iPad、Android、Mac向けチャットアプリ。MITコア、Proプラン、プライバシーポリシーを比較。',
       twitterDescription:
-        'LM Miniレビュー:端末内モデル、自分のLM StudioやOllamaサーバー、任意のクラウドAPIを組み合わせる、無料でソース非公開のiPhone・iPad向けチャットアプリ。チャットが実際にどこで処理されるか、未検証の点を解説します。',
+        'LM Miniレビュー:端末内モデル、自分のLM StudioやOllamaサーバー、任意のクラウドAPIを組み合わせるチャットアプリ。開発者によればコアはMITライセンス、Pro機能は非公開。チャットが動く場所と未検証の点。',
       audience:
-        'LM Miniが本当にローカルなのか、どのモードでチャットが自分のハードウェア内にとどまるのか、情報源が何を確認し何を確認していないのかを知りたいiPhone・iPadユーザー向けです。',
-      readTime: '6分で読める',
+        'LM Miniが本当にローカルなのか、どのモードでチャットが自分のハードウェア内にとどまるのか、何がオープンソースで何にProが必要か、情報源が何を裏付け何を裏付けないのかを知りたいiPhone、iPad、Androidユーザー。',
+      readTime: '8分で読める',
       educationalLevel: 'Beginner',
       affiliateDisclosure: false,
       primaryTerm: 'LM Miniレビュー',
       targetKeywords: [
-        'lm mini アプリ レビュー',
+        'lm mini レビュー',
         'lm mini iphone',
+        'lm mini android',
+        'lm mini オープンソース',
+        'lm mini pro',
         'lm studio iphone アプリ',
         'ollama iphone クライアント',
         '端末内 ai チャット ios',
         'lm mini connect',
-        'lm mini enchanted 比較',
+        'lm mini vs enchanted',
       ],
       current_models_mentioned: [],
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
+        'Android',
         'Mac',
       ],
       leadAnswerBlock:
-        '**LM Miniは、端末内モデルと、自分のコンピューター上のLM Studio・Ollama・Jan AI・oMLXへの接続を組み合わせた、ソース非公開のiPhone・iPad向けチャットアプリです。** **プライバシーポリシーは2025年8月のもので、LM Studioへの接続しか説明していません。機密性の高いチャットを送る前に、現在のアプリの動作を確認してください。**',
+        '**LM Miniは、端末内でモデルを実行するか、自分のコンピューター上のLM Studio、Ollama、Jan AIに接続できる、iPhone、iPad、Android、Mac向けのチャットアプリです。** **開発者はコアをオープンソース(MIT)としており、Pro機能は非公開です。**',
       quickAnswerTop: {
         ja: {
-          question: 'LM Miniはチャットを自分のデバイス内にとどめてくれますか?',
+          question: 'LM Miniはチャットを自分のデバイスの中にとどめますか?',
           answer:
-            '掲載情報によれば、ほぼそのとおりです。端末内モデルはダウンロード後にインターネットが不要で、接続モードは自分で運用するコンピューターとだけ通信します。任意のクラウドAPIは選んだ事業者に送信されます。いずれも検証はしていません。',
+            '掲載情報と開発者のポリシーによれば、通常のチャットは端末内か、自分で設定したコンピューターにとどまります。例外は、追加したクラウド事業者、リモート用リレー、Firebaseの分析です。PromptQuorumはいずれも検証していません。',
           bullets: [
-            '[App Store](https://apps.apple.com/jp/app/lm-mini/id6751125309)で無料。iOS・iPadOS 16.0以降、macOS 14.0以降が対象です。',
-            'バージョン1.10.4から、対応するiOS 26・macOS 26端末でダウンロード不要のApple Intelligenceチャットを利用できます。',
-            '有料プランはアプリ内課金で、月額・年額・買い切りがあります。',
+            '[App Store](https://apps.apple.com/jp/app/lm-mini/id6751125309)と[Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ja)で無料。Proプランはアプリ内課金です。',
+            '最新バージョンは1.11.1で、2026年12月20日に公開されました(App Storeのバージョン履歴、2026年12月22日に読み取り)。',
+            '開発者によれば、コアは[GitHub](https://github.com/slim-elephant/lm-mini)でMITライセンス、Pro機能とストア版は非公開です。',
           ],
-          updatedDate: '2026-10',
+          updatedDate: '2026-12',
         },
       },
       toc: [
@@ -1548,6 +1990,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           label: '料金',
           anchor: 'pricing',
+        },
+        {
+          label: '無料コアとPro機能',
+          anchor: 'open-core',
         },
         {
           label: '開発者が挙げている機能',
@@ -1595,25 +2041,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               type: 'one-sentence',
               text:
-                'LM Miniは、端末上でモデルを実行したり、自分のコンピューター上のモデルサーバーに接続したり、そのコンピューターにリモート接続したりできる、ソース非公開のiPhone・iPad・Mac向けチャットアプリです。',
+                'LM Miniは、端末内でモデルを実行したり、自分のコンピューター上のモデルサーバーに接続したり、そのコンピューターにリモートでアクセスしたりできるiPhone、iPad、Android、Mac向けのチャットアプリで、開発者は無料のコアをMITライセンスのオープンソースとして公開しています。',
             },
             {
               type: 'plain-terms',
               text:
-                'App Storeからインストールし、モードを選びます。スマートフォンにモデルをダウンロードする、ネットワーク上のLM Studio・Ollama・Jan AI・oMLXに接続する、または開発者のリモートサービスを使う、のいずれかです。OpenAIなどのクラウド事業者は任意の追加です。',
+                'App StoreまたはGoogle Playからインストールし、モードを選びます。モデルをスマートフォンにダウンロードする、ネットワーク上のLM Studio、Ollama、Jan AI、oMLXにアプリを向ける、開発者のリモートサービス(Pro)を使う、のいずれかです。OpenRouterなどのクラウド事業者は、自分のキーを使う任意の追加機能です。',
             },
           ],
           items: [
-            '開発者:Sultan Haider。初回リリースは2025年9月20日で、バージョン1.10.4は2026年10月19日に公開されました。掲載情報には2026年7月以降の25回のリリースが載っています。',
-            '実績:米国App Storeでは152件の評価で星4.5と、規模は小さいものの実績があります。',
-            '対応プラットフォーム:iOS・iPadOS 16.0以降、macOS 14.0以降、Apple Watchアプリ。Android版は見つかりませんでした。',
-            'ウェブサイト:掲載情報に開発者のサイトへのリンクはなく、見つかった公開ページはプライバシーポリシーだけです。',
+            '開発者:Sultan Haider。App Storeには「© 2026 Neuro9」と表示されています。初回リリースは2025年9月20日で、プロジェクトの最新の更新はバージョン1.11.1(2026年12月20日)です。2026年12月22日に読み取ったApp Storeのバージョン履歴によります。',
+            '実績:2026年12月22日時点で、米国App Storeは173件の評価で星4.4、Google Playは50件のレビューで3.7、ダウンロード数は「1K+」と表示されていました。',
+            '対応プラットフォーム:App StoreによればiOS・iPadOS 16.0以降、macOS 14.0以降、watchOS 10.0以降、lmmini.comによればAndroid 7.0以降。WindowsとLinuxは補助リレー経由のみです。',
+            'ソースコード:コアはGitHubでMITライセンス。開発者によれば、Pro機能と公式ストア版には非公開のコンポーネントが含まれます。',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                '本レビューは、2026年10月24日に確認したApp Storeの掲載情報、Appleの検索データ、開発者のプライバシーポリシーに基づいています。実機での使用、通信の検査、ベンチマークは行っていません。',
+                '本レビューは、7つのストアのApp Store掲載情報、Google Playの掲載情報、開発者のウェブサイトlmmini.com(オープンソースのページ、プライバシーポリシー、利用規約、ドキュメント)、GitHubのREADME、neuro9.netの古いプライバシーポリシーに基づきます。いずれも2026年12月22日に読み取りました。実機での利用、通信の検査、ベンチマークは行っておらず、開発者へのコメント依頼もしていません。',
             },
           ],
         },
@@ -1621,24 +2067,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'what-is-lm-mini',
           title: 'LM Miniとは?',
           content: [
-            '**LM Miniは、Apple製デバイスでローカルおよびリモートの言語モデルを使うためのチャットクライアントです。** 米国App Storeのサブタイトルは「AI Chat for Ollama & LM Studio」で、説明文は「スマートフォン上のモデルと、デスクトップのローカル環境」を一つのアプリで扱うと述べています。',
-            '開発者はSultan Haiderと表示されています。App Storeに会社名やウェブサイトはなく、掲載情報にLM Studio、Ollama、Jan AI、oMLXとの提携関係の記載もありません。',
+            '**LM Miniは、AppleデバイスとAndroidでローカルおよびリモートの言語モデルを使うためのチャットクライアントです。** 日本のApp Storeでは「LM Mini: プライベートなオフラインAI」というタイトルで、サブタイトルは「OllamaとLM StudioでAIチャット」です。米国App Storeでは「LM Mini for Ollama & LM Studio」で、サブタイトルは「Private Offline AI Chat」です。いずれも開発者自身の表現です。',
+            '開発者はSultan Haiderと表示されています。掲載情報にLM Studio、Ollama、Jan AI、oMLXとの提携関係の記載はなく、lmmini.comの利用規約とプライバシーポリシーにも会社の所在国は書かれていません。',
           ],
         },
         whereItRuns: {
           id: 'where-it-runs',
           title: 'チャットが動く場所',
           content: [
-            '**LM Miniは純粋なローカルではなくハイブリッドです。掲載情報には4つの経路があり、チャットがどこで動くかは選ぶモードによって決まります。**',
+            '**LM Miniはハイブリッドで、純粋なローカルではありません。掲載情報は3つのモードを挙げており、チャットがどこで動くかは選んだモードで決まります。**',
           ],
           items: [
-            '**スマートフォン上。** モデルをダウンロードすれば、インターネットなしでチャットできます。掲載情報によれば、スマートフォン上のモデルはホスト型より小さく、速度は端末次第です。Apple Intelligenceチャットは端末内蔵のモデルを使い、ダウンロードは不要です。',
-            '**自分のコンピューター上。** Wi-FiまたはUSBでLM Studio、Ollama、Jan AI、oMLXに接続します。この場合、モデルが動くのはスマートフォンではなくそのコンピューターです。',
-            '**LM Mini Connect経由。** 外出先から自分のコンピューターに接続するリモートモードで、「あなたの鍵で暗号化」されると説明されています。通信がどう中継されるかは記載がありません。',
-            '**追加した場合のクラウド。** OpenAI、OpenRouter、Mistral、DeepSeek、Google Geminiなどの任意のAPI事業者がリクエストを受け取ります。SearXNGによるウェブ検索は検索サーバーにクエリを送ります。暗号化されたクラウドバックアップも任意で利用できます。',
+            '**スマートフォン上。** モデルをダウンロードして、インターネットなしでチャットします。掲載情報によれば、スマートフォンのモデルはホスト型より小さく、速度は端末次第です。Apple Intelligenceチャットは端末に内蔵されたモデルを使います。lmmini.comによれば、大きなモデルとMLXモデルにはProが必要です。',
+            '**自分のコンピューター上。** アプリはWi-FiまたはUSBでLM Studio、Ollama、Jan AI、oMLXに接続し、lmmini.comはUnslothも挙げています。モデルはスマートフォンではなく、そのコンピューター上で動きます。',
+            '**LM Mini ConnectまたはHome経由のリモート。** 掲載情報によれば、リモートアクセスは「ご自身で管理する鍵で暗号化」されます。lmmini.comのポリシーは、リレーが暗号化されたパケットを中継し、チャットを保存しないと述べています。lmmini.comはリモートアクセスをProとしています。',
+            '**クラウド(追加した場合)。** lmmini.comによれば、OpenRouter、Mistral、DeepSeek、Geminiなどのクラウド事業者は、自分のキーで利用できます(Pro)。SearXNGによるウェブ検索は検索サーバーにクエリを送り、iCloud同期と暗号化バックアップは任意です。',
           ],
-          note:
-            'ディレクトリサイトSiliconShelfは、キーワード判定でLM Miniに「on-device」「offline」のタグを付け、検証はしていないと述べています。本レビューも検証していません。',
         },
         getIt: {
           id: 'get-it',
@@ -1651,60 +2095,135 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               'プラットフォーム': 'iPhone・iPad',
               '入手先':
-                '[App Store](https://apps.apple.com/jp/app/lm-mini/id6751125309)(無料ダウンロード、iOS・iPadOS 16.0以降)',
+                '[App Store](https://apps.apple.com/jp/app/lm-mini/id6751125309)(無料ダウンロード、iOSまたはiPadOS 16.0以降)',
+            },
+            {
+              'プラットフォーム': 'Apple Watch',
+              '入手先': '同じApp Storeの掲載(watchOS 10.0以降)',
+            },
+            {
+              'プラットフォーム': 'Android',
+              '入手先':
+                '[Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ja)(lmmini.comによればAndroid 7.0以降)',
             },
             {
               'プラットフォーム': 'Mac',
-              '入手先': '同じApp Storeの掲載ページ(macOS 14.0以降)。Mac専用ビルドかどうかは記載がありません',
+              '入手先':
+                '[LM Mini Home](https://lmmini.com/download.html)、または同じApp Storeの掲載(macOS 14.0以降)',
+            },
+            {
+              'プラットフォーム': 'WindowsとLinux',
+              '入手先': 'リモート接続専用のConnect補助アプリ(lmmini.comによる)',
+            },
+            {
+              'プラットフォーム': 'ソースコード',
+              '入手先': '[GitHub](https://github.com/slim-elephant/lm-mini)(MITライセンス、コアのみ)',
             },
             {
               'プラットフォーム': 'ウェブサイト',
-              '入手先': '公式サイトは見つかりませんでした。App Storeの掲載情報にもリンクはありません',
+              '入手先': '[lmmini.com](https://lmmini.com/)(App Storeの掲載からはリンクなし)',
             },
             {
-              'プラットフォーム': 'プライバシーポリシー',
+              'プラットフォーム': 'プライバシー(サイト)',
+              '入手先': '[lmmini.comのポリシー](https://lmmini.com/privacy.html)(2026年10月6日付)',
+            },
+            {
+              'プラットフォーム': 'プライバシー(App Store)',
               '入手先':
-                '[LM Miniのプライバシーポリシー](https://neuro9.net/LMMini/privacy.html)(最終更新:2025年8月16日)',
+                '[neuro9.netのポリシー](https://neuro9.net/LMMini/privacy.html)(2025年8月16日付)',
             },
           ],
           note:
-            '確認したバージョン:1.10.4(2026年10月19日公開)。接続モードには、コンピューター上で動くLM Studio、Ollama、Jan AI、oMLXが必要です。1.10.4のリリースノートには、Apple Intelligenceチャット、Wi-Fi上で見つかったサーバーを表示する簡単なセットアップ、吹き出しと全幅のチャットスタイルの選択、改善されたProページが挙げられています。',
+            '対象バージョン:1.11.1(2026年12月20日公開)。これは見つかった最新のプロジェクト更新のため、メンテナンス停止の警告は表示していません。接続モードには、コンピューター上で動くLM Studio、Ollama、Jan AI、oMLXが必要です。リリースノートによれば、1.11.1ではデンマーク語とエスペラント語、IPアドレスの直接入力、端末内モデルの実行情報が追加されました。1.11.0(2026年12月13日)では、モデルが浮動ウィンドウでウェブを閲覧してスプレッドシートやPDFを返すTaskモードと、端末内の画像対応モデル向けの写真入力が追加されました。lmmini.comによれば、Mac用のConnectアプリは非推奨で、2026年12月31日まで動作します。',
         },
         pricing: {
           id: 'pricing',
           title: '料金',
           content: [
-            '**ダウンロードは無料で、有料プランはアプリ内課金として提供されています。[日本のApp Store](https://apps.apple.com/jp/app/lm-mini/id6751125309)の表示では、月額¥800、年額¥5,000、買い切り(永続利用)¥20,000です。**',
-            'どの機能が課金対象かは掲載情報に記載がありません。価格はストアごとに異なります。',
+            '**ダウンロードは無料で、Proプランはアプリ内課金として提供されています。[日本のApp Store](https://apps.apple.com/jp/app/lm-mini/id6751125309)は2026年12月22日に、月額¥800、年額¥5,000、買い切り(永続利用)¥20,000と表示していました。**',
+            '価格はストアごとに異なり、変更されることがあります。lmmini.comの利用規約(2026年10月6日)によれば、永続利用は開発者が商業的にアプリを提供し保守する期間にわたるもの(趣旨)で、ホスト型の機能は妥当な予告のうえで変更または終了されることがあります。Proの対象機能は次のセクションにまとめています。',
           ],
+        },
+        openCore: {
+          id: 'open-core',
+          title: '無料コアとPro機能',
+          content: [
+            '**開発者は無料のコアを[GitHub](https://github.com/slim-elephant/lm-mini)でMITライセンスの下に公開しており、Pro機能と公式ストア版は非公開です。** READMEはこのリポジトリを「exported snapshot」と呼び、Pro部分はスタブに置き換えられていると説明しています。lmmini.comの利用規約によれば、LM Miniの名称とロゴは独自のものです。',
+          ],
+          columns: [
+            '分野',
+            '無料(MITコア)',
+            'Proのみ',
+          ],
+          rows: [
+            {
+              '分野': 'サーバー',
+              '無料(MITコア)': 'LM Studio、Ollama、oMLX、Jan、Unsloth',
+              'Proのみ': 'リレー経由のリモートアクセス',
+            },
+            {
+              '分野': '端末内モデル',
+              '無料(MITコア)': 'スターターモデル、GGUF 1つの取り込み',
+              'Proのみ': '全カタログ、MLX、Hugging Face',
+            },
+            {
+              '分野': 'チャット',
+              '無料(MITコア)': 'ペルソナ、フォルダ、添付、画像認識',
+              'Proのみ': 'グループチャット、メモリ、分岐',
+            },
+            {
+              '分野': '音声',
+              '無料(MITコア)': '音声入力、システム音声、Kokoro',
+              'Proのみ': 'ElevenLabsとGrokの音声',
+            },
+            {
+              '分野': '検索とツール',
+              '無料(MITコア)': 'SearXNG、MCP',
+              'Proのみ': 'Pro Search、URL読み取り、Code Sandbox',
+            },
+            {
+              '分野': 'クラウド事業者',
+              '無料(MITコア)': '無料の一覧には含まれない',
+              'Proのみ': '自分のキー:OpenRouter、Mistral、Gemini',
+            },
+            {
+              '分野': 'データ',
+              '無料(MITコア)': 'チャットのPDF・TXT書き出し',
+              'Proのみ': 'アプリロック、クラウドバックアップ、Markdown書き出し',
+            },
+          ],
+          note:
+            '[lmmini.comのオープンソースのページ](https://lmmini.com/open-source.html)(2026年12月22日に読み取り)を要約しました。米国App Storeの説明文はグループチャット、メモリ、バックグラウンド生成をProと明記せずに挙げていますが、日本のApp StoreとGoogle Playはリモートアクセスを「リモート(Pro)」としています。購入前にアプリ内の課金画面で確認してください。',
         },
         features: {
           id: 'key-features',
           title: '開発者が挙げている機能',
           content: [
-            '**以下はすべてApp Storeの説明文とリリースノートに基づくもので、動作は確認していません。**',
+            '**以下はすべてApp Storeの説明文、lmmini.comのページ、リリースノートに基づくもので、検証はしていません。**',
           ],
           items: [
-            '**チャット。** フォルダ付きの会話履歴とコンテキスト使用量の表示、ペルソナ、最大5モデルでのグループチャット、メモリ、チャット横断の端末内セマンティック検索、バックグラウンド生成。',
-            '**モデルとサーバー。** 端末内モデルのダウンロードと実行、カスタムヘッダー付きのカスタムサーバーへの接続、スマートフォンからのLM Studioのモデル管理とダウンロード、LM Studioからのチャットのインポート。',
-            '**音声と画像。** Kokoroによる音声チャット、ComfyUIとAutomatic1111による画像生成。',
-            '**ツールと検索。** SearXNGによるウェブ検索とMCPツール呼び出し。バージョン1.10.3以降は、LM StudioのMCPツールをSiriやショートカットからも使えます。',
-            '**Appleデバイス。** バージョン1.10.0からApple Watchアプリ、バージョン1.10.4からApple Intelligenceチャットに対応します。',
+            '**チャット。** フォルダ付きの会話履歴とコンテキスト使用量の表示、ペルソナ、最大5つのモデルによるグループチャット、メモリ、端末内のチャット横断セマンティック検索、バックグラウンド生成。バージョン1.10.14からはキャラクターがチャット内で反応し、SillyTavernのカードを取り込めます。1.10.4以降、セットアップではWi-Fi上で見つかったサーバーが表示され、チャットは吹き出しまたは全幅のスタイルを選べます。',
+            '**モデルとサーバー。** 端末内モデルのダウンロードと実行、カスタムヘッダー付きの独自サーバーへの接続、スマートフォンからのLM Studioのモデル管理とダウンロード、LM Studioからのチャット取り込み。バージョン1.10.7でMacへの直接Wi-Fi接続、1.10.10で自前のGGUFまたはMLXモデル1つの取り込み(どのプランでも)が加わりました。1.10.3以降、APIキー、トークン、サーバーヘッダーはKeychainまたはKeystoreに保存されます。',
+            '**音声と画像。** Kokoroによる音声チャット、1.10.3以降のドイツ語とロシア語のPiper音声、ComfyUIおよびAutomatic1111による画像生成。',
+            '**ツールと検索。** SearXNGによるウェブ検索とMCPのツール呼び出し。バージョン1.10.3以降はLM StudioのMCPツールをSiriとショートカットからも使え、1.11.0以降はTaskモードがタスクのためにウェブを閲覧します。',
+            '**デバイス。** バージョン1.10.0からApple Watchアプリ、バージョン1.10.4から対応するiOS 26・macOS 26端末でApple Intelligenceチャット、そしてAndroidアプリ。',
           ],
-          note: '実際に何が動くかは、インストールしたビルドが最終的な基準です。',
+          note: '何が動作するかの最終的な基準は、インストールしたバージョンです。',
         },
         privacy: {
           id: 'privacy',
           title: 'プライバシーポリシーとデータの流れ',
           content: [
-            '**プライバシーポリシーによれば、アプリは個人データを外部サーバーや第三者に収集・保存・送信せず、処理はすべて端末とローカルのLM Studioサーバーの間で行われます。** チャット履歴、設定、サーバー接続情報は端末に保存されるとあり、分析や広告のサービスには触れていません。',
-            'ポリシーの最終更新は2025年8月16日で、初回リリースの5週間前です。端末内モデル、Ollama、Jan AI、oMLX、LM Mini Connect、クラウドAPI事業者、暗号化クラウドバックアップへの言及はありません。App Storeのプライバシーラベルは「データ収集なし」で、Appleは未検証と注記しています。説明文は、任意のクラウド事業者へのリクエストは選んだ事業者に送られると補足しています。',
+            '**LM Miniには日付の異なる2つのプライバシーポリシーがあり、App Storeのプライバシーラベルは、開発者の申告として「データ収集なし」です。**',
+            'App Storeからリンクされているポリシー(neuro9.net、2025年8月16日付)は、アプリが個人データを外部サーバーや第三者に収集・保存・送信せず、すべての処理は端末とローカルのLM Studioサーバーの間で行われ、第三者の分析や広告サービスはないと述べています。端末内モデル、Ollama、リモートアクセス、クラウド事業者が登場する前のものです。',
+            'lmmini.comのポリシー(2026年10月6日付)は、チャットは既定でローカルにとどまり、通常のチャットは設定したバックエンドに送られてLM Miniのサーバーには送られないと述べています。リレーは暗号化されたパケットを中継してチャットを保存せず、iCloud同期と自分のパスフレーズによる暗号化バックアップは任意だとしています。さらに、ストア版のアプリはGoogle Firebaseに接続することがあり、匿名のアカウントID、アプリの起動、プラットフォーム、課金画面の表示、初回購入などのFirebase Analyticsイベントを扱うが「チャットの本文やプロンプトは含まない」(趣旨)とし、ソースからビルドしたものにはFirebaseの設定が含まれないとしています。',
+            'Google Playの「データ セーフティ」は、開発者の申告として、データの収集も第三者との共有もないとしています。',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'アプリはソース非公開のため、これらの記述をコードで確認することはできず、PromptQuorumも通信を検査していません。クラウドAPI、LM Mini Connect、クラウドバックアップを使う場合は、どのデータが端末の外に出るかをアプリ内で確認してください。',
+                'コアのソースコードは公開されていますが、Pro機能とストア版は非公開で、PromptQuorumは通信を検査していません。lmmini.comのポリシーはFirebase Analyticsを挙げる一方、App Storeのラベルは「データ収集なし」としており、本レビューはその両立について判断できません。クラウド事業者、リモートアクセス、バックアップを使う場合は、どのデータが端末の外に出るかをアプリ内で確認してください。',
             },
           ],
         },
@@ -1712,22 +2231,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'who-should-use',
           title: '向いている人',
           items: [
-            '**すでにLM Studio、Ollama、Jan AI、oMLXを動かしているiPhone・iPadユーザー。** 一つのアプリで、自宅サーバーと、外出時のスマートフォン上のモデルの両方をカバーできます。',
-            '**サーバーなしで端末内モデルを試したい人。** モデルをダウンロードするか、対応端末ならApple Intelligenceを使えます。',
-            '**ComfyUI、Automatic1111、MCPツールを使う人。** それらをスマートフォンのチャットクライアントで使いたい場合に向いています。',
+            '**すでにLM Studio、Ollama、Jan AI、oMLXを運用しているiPhone、iPad、Androidユーザー。** 一つのアプリで自宅のサーバーと、外出時のスマートフォン上のモデルをまとめて扱えます。',
+            '**サーバーなしで端末内モデルを試したい人。** スターターモデルをダウンロードするか、対応端末でApple Intelligenceを使えます。',
+            '**ComfyUI、Automatic1111、MCPツールを使っている人**で、スマートフォンのチャットクライアントから使いたい方。',
+            '**コードを読みたい人。** 無料のコアはGitHubでMITライセンスです。',
           ],
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
           title: '確認できなかった点',
           items: [
-            '**実際の動作。** 本レビューでは、応答時間の計測、オフライン動作の確認、バッテリーやストレージの測定を行っていません。',
-            '**端末内のランタイムとモデル。** 端末内モードの推論エンジン、モデル一覧、必要容量は掲載情報に記載がありません。',
-            '**LM Mini Connectの仕組み。** 自分が管理する鍵で暗号化されると書かれていますが、通信の経路は説明されていません。',
-            '**有料プランで何が使えるか。** 無料機能と有料機能は掲載情報で区別されていません。',
-            '**セットアップの難しさ。** App Storeの公開レビュー2件が問題を挙げています。1件はiOSがローカルネットワークへのアクセスを一度も求めなかったという報告(2026年3月)、もう1件はデスクトップ用の補助アプリが必要だという主張で、開発者は否定しています(2026年7月)。',
-            '**ソースコードとMac版。** アプリはソース非公開で公開リポジトリは見つからず、Mac版がネイティブか、MacでiPad用アプリを動かすものかも記載がありません。',
-            '**言語。** 掲載情報の言語は英語のみですが、リリースノートにはドイツ語とロシア語の音声への言及があります。',
+            '**実際の動作。** 本レビューでは、応答時間の計測、オフライン利用のテスト、バッテリーやストレージの測定は行っていません。',
+            '**どのビルドがどの機能を制限しているか。** ストア版のアプリがどのPro機能を制限しているかは確認していません。無料のスターターモデルの数も情報源で異なり、GitHubのREADMEは6つ、lmmini.comのドキュメント、ダウンロード、オープンソースの各ページは4つ、Getting startedのページは6つとしています。',
+            '**リモート用リレーと分析。** lmmini.comのポリシーは、暗号化されたリレーと、チャット本文を含まないFirebase Analyticsを説明しています。PromptQuorumは経路も暗号化も検証しておらず、App Storeのラベルは「データ収集なし」です。',
+            '**セットアップの手間と課金への不満。** App Storeのレビューには問題の報告があります。iOSがローカルネットワークへのアクセスを一度も求めなかった(2026年3月9日)、デスクトップの補助アプリが必要だとの指摘に開発者は事実ではないと回答(2026年7月15日)、購読の案内が多すぎるとの指摘に開発者はLM Studioとのチャットは無料だと回答(2026年8月10日)。Google Playのレビューには、ローカルモデルが有料の壁の向こうにあるという指摘(開発者は反論、2026年10月6日)と、Proが高すぎるという指摘(2026年11月4日)があります。',
+            '**Mac版。** App Storeの掲載はiPhone、iPad、Macをまとめて対象とする一方、lmmini.comはLM Mini HomeをMacの主なダウンロードとしています。両者の比較はしていません。',
+            '**対応言語。** App Storeでは英語のみ、READMEは英語、ドイツ語、スペイン語、フランス語、ロシア語、中国語を挙げ、バージョン1.11.1でデンマーク語とエスペラント語が加わりました。',
+            '**永続利用。** 利用規約は、開発者が商業的にアプリを提供し保守する期間に結び付けています。',
           ],
         },
         vsAlternatives: {
@@ -1741,6 +2261,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い',
           ],
           rows: [
+            {
+              'アプリ': '[Locally AI](/ja/power-local-llm/locally-ai-review)',
+              'プラットフォーム': 'iOS、macOS',
+              '価格 / ライセンス': '無料 / ソース非公開',
+              '主な違い': 'LM Studio公式のモバイルアプリ。LM Link(プレビュー)でMacに接続',
+            },
+            {
+              'アプリ': '[Chapper](/ja/power-local-llm/chapper-review)',
+              'プラットフォーム': 'iOS',
+              '価格 / ライセンス': 'フリーミアム / ソース非公開',
+              '主な違い': 'LM Studio、Ollama、OpenAI互換サーバー向けクライアント',
+            },
             {
               'アプリ': '[Enchanted](/ja/power-local-llm/enchanted-review)',
               'プラットフォーム': 'iOS、macOS',
@@ -1757,7 +2289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'アプリ': '[Private Mind](/ja/power-local-llm/private-mind-review)',
               'プラットフォーム': 'iOS、Android',
               '価格 / ライセンス': '無料 / MIT',
-              '主な違い': '端末内で文書に質問できるオープンソースのオフラインチャット',
+              '主な違い': '端末内の文書Q&Aを備えたオープンソースのオフラインチャット',
             },
             {
               'アプリ': '[AnythingLLM Mobile](/ja/power-local-llm/anythingllm-mobile-review)',
@@ -1766,7 +2298,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '主な違い': 'ローカルのAnythingLLMワークスペースへのリモートアクセス',
             },
           ],
-          note: '競合アプリの情報は頻繁に変わります。価格、ライセンス、対応プラットフォームは各アプリの掲載ページで確認してください。',
+          note:
+            '各行は、各アプリの掲載ページを読み取ったリンク先のPromptQuorumのレビューを要約したものです。競合アプリの情報は頻繁に変わるため、価格、ライセンス、対応プラットフォームは各アプリの掲載ページで確認してください。LM Linkはプレビューで、LM Studioアカウントが必要です([LM Studioのブログ](https://lmstudio.ai/blog/locally-lm-link)、2026年12月22日に読み取り)。',
         },
         faq: {
           id: 'faq',
@@ -1775,17 +2308,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               q: 'LM MiniはAndroidで動きますか?',
               a:
-                'Android版は見つかりませんでした。掲載情報が対象とするのはiPhone、iPad、Mac、Apple Watch、Apple Visionのみです。',
+                'はい。開発者はGoogle PlayでAndroid 7.0以降向けのAndroidアプリを提供しています。2026年12月22日時点で、掲載には50件のレビューで星3.7、ダウンロード「1K+」、2026年12月18日付の更新が表示されていました。',
+            },
+            {
+              q: 'LM Miniはオープンソースですか?',
+              a:
+                '開発者によれば一部です。無料のコアはGitHubでMITライセンスです。lmmini.comのページは、Pro機能、LM Miniの名称とロゴ、公式ストア版のホスト型サービスは独自のものだと述べています。',
+            },
+            {
+              q: 'LM MiniをLM Studioに接続するには?',
+              a:
+                'lmmini.comのドキュメントによれば、LM Studioで「Developer」を開いてサーバーを起動し、「Serve on Local Network」をオンにして、LM Miniにhttp://<コンピューターのIPアドレス>:1234を入力します。スマートフォンとコンピューターは同じWi-Fiに接続する必要があり、ゲストネットワークでは接続が遮断されることがあります。スマートフォンでは「localhost」は使えません。Ollamaのポートは11434です。',
+            },
+            {
+              q: 'LM MiniはLocally AIやLM Linkとどう違いますか?',
+              a:
+                'Locally AIはLM Studio自身のモバイルアプリで、2026年6月4日に発表されたLM Linkは、エンドツーエンド暗号化でコンピューターと接続します。LM Studioはこれをプレビューとし、LM Studioアカウントが必要だとしています。掲載情報によれば、LM MiniはOllama、Jan AI、oMLXにも接続でき、Proプランを販売しています。[Locally AIのレビュー](/ja/power-local-llm/locally-ai-review)もご覧ください。',
             },
             {
               q: 'LM MiniのApple Intelligenceチャットとは何ですか?',
               a:
-                'バージョン1.10.4で追加された機能で、対応するiOS 26・macOS 26端末で、ダウンロードなしに端末内蔵のモデルとチャットできます。ダウンロードしたモデルや自分のサーバーとは別の機能です。',
-            },
-            {
-              q: 'LM MiniはAPIキーをどこに保存しますか?',
-              a:
-                'バージョン1.10.3のリリースノートによれば、APIキー、トークン、サーバーヘッダーは通常の設定ではなく、Keychain / Keystoreに保存されるようになりました。',
+                'バージョン1.10.4で追加された機能で、対応するiOS 26・macOS 26端末で、ダウンロードなしに端末内蔵のモデルとチャットします。ダウンロードしたモデルや自分のサーバーとは別の機能です。',
             },
           ],
         },
@@ -1793,30 +2336,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: '結論',
           content:
-            'LM Miniは、機能が豊富で更新も活発なiPhone・iPad向けクライアントで、「ローカル」を段階的なものとして扱っています。スマートフォン上のモデル、自分のコンピューター上のモデル、そこへのリモート経路、任意のクラウドAPIです。制約は、ソース非公開であること、プライバシーポリシーがLM Studioへの接続しか説明していないこと、リモートサービスの説明がないことです。すでにLM Studio、Ollama、Jan AIを使っている人に向いています。完全に端末内で動くオープンソースのアプリが必要なら、[Private Mind](/ja/power-local-llm/private-mind-review)や[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)と比べてください。',
+            'LM Miniは、iPhone、iPad、Android、Mac向けの機能豊富なチャットクライアントで、「ローカル」を幅のあるものとして扱います。スマートフォン上のモデル、自分のコンピューター上のモデル、そこへのリモート経路、任意のクラウドAPIです。App Storeのバージョン履歴には、2026年9月8日から12月20日までの25回のリリースが載っています。情報源によれば、公開されたMITコアと、FreeとProの区分が文書化されている点は評価できます。限界は、非公開のPro機能とストア版、2025年8月付のApp Storeのプライバシーポリシー、「データ収集なし」のラベルと並ぶFirebase Analyticsの記載、そしてセットアップや課金に関する不満のレビューです。すでにLM Studio、Ollama、Jan AIを使っている方に向いています。完全なオープンソースの端末内アプリを求める方は[Private Mind](/ja/power-local-llm/private-mind-review)か[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)を、LM Studio公式のモバイルアプリを求める方は[Locally AIのレビュー](/ja/power-local-llm/locally-ai-review)をご覧ください。',
         },
         sources: {
           id: 'sources',
           title: '出典',
           items: [
-            '[App StoreのLM Mini](https://apps.apple.com/us/app/lm-mini/id6751125309) — 説明文、バージョン履歴、アプリ内課金、プライバシーラベル、評価(2026年10月24日確認)。',
-            '[LM Miniのプライバシーポリシー](https://neuro9.net/LMMini/privacy.html) — データの扱い(最終更新:2025年8月16日)。',
-            '[LM MiniのApple検索データ](https://itunes.apple.com/lookup?id=6751125309&country=us) — バージョン、公開日、対応デバイス、ファイルサイズ(2026年10月24日確認)。',
-            '[SiliconShelfのLM Mini](https://siliconshelf.app/apps/lm-mini/) — キーワード判定で「on-device」「offline」のタグを付け、検証はしていないと述べる第三者ディレクトリの要約。',
+            '[App StoreのLM Mini](https://apps.apple.com/us/app/lm-mini/id6751125309) — 説明文、バージョン履歴、アプリ内課金、プライバシーラベル、評価とレビュー(2026年12月22日に読み取り)。価格と掲載文のため、ドイツ、フランス、スペイン、日本、韓国、ブラジルのストアも読み取りました。',
+            '[AppleのLM Miniのルックアップデータ](https://itunes.apple.com/lookup?id=6751125309&country=us) — バージョン、リリース日、対応デバイス、ファイルサイズ(2026年12月22日に読み取り)。',
+            '[Google PlayのLM Mini](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ja) — 掲載情報、「データ セーフティ」、レビュー(2026年12月22日に読み取り)。',
+            '[lmmini.comのオープンソースのページ](https://lmmini.com/open-source.html) — 無料コアとPro機能、ライセンスの範囲(2026年12月22日に読み取り)。',
+            '[lmmini.comのプライバシーポリシー](https://lmmini.com/privacy.html)(2026年10月6日付)と[利用規約](https://lmmini.com/terms.html) — データの流れ、Firebase、リレー、永続利用の文言(2026年12月22日に読み取り)。',
+            '[lmmini.comのダウンロードページ](https://lmmini.com/download.html)と[はじめにのドキュメント](https://lmmini.com/docs/getting-started.html) — 対応プラットフォーム、MacとWindowsのダウンロード、LM Studioへの接続手順(2026年12月22日に読み取り)。',
+            '[GitHubのLM Mini](https://github.com/slim-elephant/lm-mini) — README、ライセンス、リリース(2026年12月22日に読み取り)。',
+            '[neuro9.netのLM Miniプライバシーポリシー](https://neuro9.net/LMMini/privacy.html) — App Storeからリンクされているポリシー。2025年8月16日付。',
+            '[iPhoneとiPadのLM Link(LM Studioブログ)](https://lmstudio.ai/blog/locally-lm-link) — Locally AIとLM Link(2026年12月22日に読み取り)。',
           ],
         },
         relatedReading: {
           id: 'related-reading',
           title: '関連記事',
           items: [
-            '[Enchantedレビュー](/ja/power-local-llm/enchanted-review) — iPhoneとMac向けの無料のApache 2.0 Ollamaクライアント。',
+            '[Locally AIレビュー](/ja/power-local-llm/locally-ai-review) — LM Studio公式のモバイルアプリ。LM Linkでコンピューターに接続。',
+            '[Chapperレビュー](/ja/power-local-llm/chapper-review) — LM StudioとOllamaのサーバー向けのフリーミアムなiPhone・iPadクライアント。',
+            '[Enchantedレビュー](/ja/power-local-llm/enchanted-review) — iPhoneとMac向けの無料のApache 2.0ライセンスのOllamaクライアント。',
             '[PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review) — iOSとAndroid向けの無料のオープンソース端末内チャットクライアント。',
             '[Private Mindレビュー](/ja/power-local-llm/private-mind-review) — iPhoneとAndroid向けの無料のMITライセンスのオフラインチャットアプリ。',
-            '[AnythingLLM Mobileレビュー](/ja/power-local-llm/anythingllm-mobile-review) — ローカルのAnythingLLMワークスペース用モバイルクライアント。',
+            '[AnythingLLM Mobileレビュー](/ja/power-local-llm/anythingllm-mobile-review) — ローカルのAnythingLLMワークスペース用のモバイルクライアント。',
             '[LM Studioレビュー](/ja/power-local-llm/lm-studio-review) — LM Miniが接続するデスクトップアプリ。',
             '[Ollamaレビュー](/ja/power-local-llm/ollama-review) — LM Miniが利用できるローカルモデルサーバー。',
-            '[iPhone向けローカルLLMアプリのおすすめ(2026年版)](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone向けのより幅広い比較。',
-            '[Phantasmレビュー](/ja/power-local-llm/phantasm-review) — 自分のOllama・vLLM・llama.cppサーバー向けの無料iPhoneチャットクライアント。開発者によればアカウントは不要です。',
+            '[2026年版 iPhone向けローカルLLMアプリおすすめ](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone向けのより広い一覧。',
+            '[Phantasmレビュー](/ja/power-local-llm/phantasm-review) — 自分のOllama、vLLM、llama.cppサーバー向けの無料のiPhoneチャットクライアント。開発者によればアカウント不要。',
           ],
         },
       },
@@ -1825,31 +2375,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       freshness_tier: 'semi_annual',
       publishDate: '2026-10-24',
-      dateModified: '2026-10-24',
-      next_refresh_due: '2027-04-24',
+      dateModified: '2026-12-22',
+      next_refresh_due: '2027-06-22',
       theme: 'Mobile & Edge LLMs',
       heroImage: '/images/lm-mini-review-hero-pt.webp',
       title:
         'Análise do LM Mini: app de chat para iPhone com IA no aparelho e no seu servidor',
       seoTitle: 'Análise do LM Mini: IA no aparelho e em servidor próprio',
       intro:
-        'O LM Mini é um app de chat gratuito para iPhone, iPad e Mac do desenvolvedor Sultan Haider. Segundo a página da App Store, ele pode executar modelos no aparelho, conectar-se ao LM Studio, Ollama, Jan AI ou oMLX no seu próprio computador ou acessar esse computador remotamente. Esta análise reflete a página da loja e a política de privacidade do desenvolvedor, consultadas em 24 de outubro de 2026.',
+        'O LM Mini é um app de chat gratuito para iPhone, iPad, Android e Mac do desenvolvedor Sultan Haider. Segundo a página na App Store, ele pode executar modelos no aparelho, conectar-se ao LM Studio, Ollama, Jan AI ou oMLX no seu próprio computador ou acessar esse computador remotamente. O desenvolvedor publica o núcleo sob a licença MIT e mantém os recursos Pro fechados. A versão 1.11.1 foi lançada em 20 de dezembro de 2026. Esta análise reflete as páginas das lojas, o site e o repositório do GitHub do desenvolvedor e as duas políticas de privacidade, lidos em 22 de dezembro de 2026.',
       metaDescription:
-        'Análise do LM Mini: app de chat gratuito para iPhone e iPad com modelos no aparelho, LM Studio, Ollama e acesso remoto. Onde seus chats rodam.',
+        'Análise do LM Mini: app de chat para iPhone, iPad, Android e Mac com modelos no aparelho e LM Studio ou Ollama. Núcleo MIT, plano Pro e privacidade.',
       twitterDescription:
-        'Análise do LM Mini: um app de chat gratuito e de código fechado para iPhone e iPad que combina modelos no aparelho, seu próprio servidor LM Studio ou Ollama e APIs de nuvem opcionais. Onde seus chats realmente rodam e o que não foi verificado.',
+        'Análise do LM Mini: um app de chat que combina modelos no aparelho, seu próprio servidor LM Studio ou Ollama e APIs de nuvem opcionais. Núcleo sob licença MIT segundo o desenvolvedor, recursos Pro fechados. Onde seus chats rodam e o que não foi verificado.',
       audience:
-        'Usuários de iPhone e iPad que querem saber se o LM Mini é mesmo local, quais modos mantêm os chats no próprio hardware e o que as fontes confirmam e não confirmam.',
-      readTime: '6 min de leitura',
+        'Usuários de iPhone, iPad e Android que querem saber se o LM Mini é realmente local, quais modos mantêm os chats no próprio hardware, o que é código aberto e o que exige Pro, e o que as fontes confirmam ou não.',
+      readTime: '8 min de leitura',
       educationalLevel: 'Beginner',
       affiliateDisclosure: false,
       primaryTerm: 'análise do LM Mini',
       targetKeywords: [
-        'análise app lm mini',
+        'análise lm mini',
         'lm mini iphone',
+        'lm mini android',
+        'lm mini código aberto',
+        'lm mini pro',
         'app lm studio para iphone',
         'cliente ollama para iphone',
-        'chat com ia no aparelho ios',
+        'chat de ia no aparelho ios',
         'lm mini connect',
         'lm mini vs enchanted',
       ],
@@ -1857,21 +2410,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
+        'Android',
         'Mac',
       ],
       leadAnswerBlock:
-        '**O LM Mini é um app de chat de código fechado para iPhone e iPad que combina modelos no aparelho com uma conexão ao LM Studio, Ollama, Jan AI ou oMLX no seu próprio computador.** **A política de privacidade é de agosto de 2025 e descreve apenas a conexão com o LM Studio; por isso, confira o que o app faz hoje antes de enviar chats sensíveis.**',
+        '**O LM Mini é um app de chat para iPhone, iPad, Android e Mac que executa modelos no aparelho ou se conecta ao LM Studio, Ollama ou Jan AI no seu próprio computador.** **O desenvolvedor chama o núcleo de código aberto (MIT); os recursos Pro continuam fechados.**',
       quickAnswerTop: {
         pt: {
           question: 'O LM Mini mantém meus chats nos meus próprios dispositivos?',
           answer:
-            'Segundo a página, em grande parte sim: modelos no aparelho não precisam de internet após o download, e o modo conectado fala apenas com um computador que você mesmo opera. APIs de nuvem opcionais enviam as solicitações ao provedor que você escolher; nada disso foi testado.',
+            'Segundo a página e a política do desenvolvedor, os chats comuns ficam no aparelho ou vão para o computador que você configura. São exceções os provedores de nuvem que você adiciona, o relay remoto e a análise do Firebase; o PromptQuorum não testou nada disso.',
           bullets: [
-            'Grátis na [App Store](https://apps.apple.com/br/app/lm-mini/id6751125309), para iOS ou iPadOS 16.0 ou posterior e macOS 14.0 ou posterior.',
-            'Chat com Apple Intelligence sem download desde a versão 1.10.4, em aparelhos compatíveis com iOS 26 e macOS 26.',
-            'Um plano pago é vendido como compra no app: mensal, anual ou vitalício.',
+            'Grátis na [App Store](https://apps.apple.com/br/app/lm-mini/id6751125309) e no [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=pt_BR); um plano Pro é vendido como compra dentro do app.',
+            'Versão mais recente 1.11.1, lançada em 20 de dezembro de 2026 (histórico de versões da App Store, lido em 22 de dezembro de 2026).',
+            'O núcleo está no [GitHub](https://github.com/slim-elephant/lm-mini) sob a licença MIT; os recursos Pro e as versões das lojas são fechados, segundo o desenvolvedor.',
           ],
-          updatedDate: '2026-10',
+          updatedDate: '2026-12',
         },
       },
       toc: [
@@ -1896,11 +2450,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'pricing',
         },
         {
+          label: 'Núcleo gratuito e recursos Pro',
+          anchor: 'open-core',
+        },
+        {
           label: 'Recursos indicados pelo desenvolvedor',
           anchor: 'key-features',
         },
         {
-          label: 'Política de privacidade e fluxo de dados',
+          label: 'Políticas de privacidade e fluxo de dados',
           anchor: 'privacy',
         },
         {
@@ -1941,25 +2499,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               type: 'one-sentence',
               text:
-                'O LM Mini é um app de chat de código fechado para iPhone, iPad e Mac que pode executar modelos no aparelho, conectar-se a um servidor de modelos no seu próprio computador ou acessar esse computador remotamente.',
+                'O LM Mini é um app de chat para iPhone, iPad, Android e Mac que pode executar modelos no aparelho, conectar-se a um servidor de modelos no seu próprio computador ou acessar esse computador remotamente; o desenvolvedor publica o núcleo gratuito como código aberto sob a licença MIT.',
             },
             {
               type: 'plain-terms',
               text:
-                'Você instala pela App Store e escolhe um modo: baixar um modelo para o celular, apontar o app para o LM Studio, Ollama, Jan AI ou oMLX na sua rede ou usar o serviço remoto do desenvolvedor. Provedores de nuvem como a OpenAI são extras opcionais.',
+                'Você instala o app pela App Store ou pelo Google Play e escolhe um modo: baixar um modelo no celular, apontar o app para o LM Studio, Ollama, Jan AI ou oMLX na sua rede ou usar o serviço remoto do desenvolvedor (Pro). Provedores de nuvem como o OpenRouter são extras opcionais com a sua própria chave.',
             },
           ],
           items: [
-            'Desenvolvedor: Sultan Haider, que publicou a primeira versão em 20 de setembro de 2025; a versão 1.10.4 veio em 19 de outubro de 2026, e a página mostra 25 versões desde julho de 2026.',
-            'Alcance: a App Store dos EUA mostra 4,5 estrelas em 152 avaliações, um histórico modesto, mas real.',
-            'Plataformas: iOS e iPadOS 16.0 ou posterior e macOS 14.0 ou posterior, além de um app para Apple Watch; nenhuma versão para Android foi encontrada.',
-            'Site: a página não tem link para um site do desenvolvedor, e a única página pública do desenvolvedor encontrada é a política de privacidade.',
+            'Desenvolvedor: Sultan Haider; a App Store mostra “© 2026 Neuro9”. A primeira versão saiu em 20 de setembro de 2025 e a última atualização do projeto foi a versão 1.11.1, de 20 de dezembro de 2026, segundo o histórico de versões da App Store lido em 22 de dezembro de 2026.',
+            'Alcance: em 22 de dezembro de 2026, a App Store dos EUA mostrava 4,4 estrelas em 173 avaliações e o Google Play, 3,7 em 50 avaliações, com “1K+” downloads.',
+            'Plataformas: iOS e iPadOS 16.0 ou posterior, macOS 14.0 ou posterior e watchOS 10.0 ou posterior segundo a App Store, e Android 7.0 ou posterior segundo o lmmini.com; Windows e Linux apenas por um relay complementar.',
+            'Código: o núcleo está no GitHub sob a licença MIT; segundo o desenvolvedor, os recursos Pro e as versões oficiais das lojas contêm componentes fechados.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'Esta análise se baseia na página da App Store, nos dados de consulta da Apple e na política de privacidade do desenvolvedor, consultados em 24 de outubro de 2026. Não envolveu uso prático, inspeção de rede nem testes de desempenho.',
+                'Esta análise se baseia nas páginas da App Store de sete lojas, na página do Google Play, no site lmmini.com do desenvolvedor (página de código aberto, política de privacidade, termos, documentação), no README do GitHub e na política de privacidade mais antiga do neuro9.net, tudo lido em 22 de dezembro de 2026. Não incluiu uso prático, inspeção de rede nem benchmarks, e o desenvolvedor não foi consultado para comentar.',
             },
           ],
         },
@@ -1967,24 +2525,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'what-is-lm-mini',
           title: 'O que é o LM Mini?',
           content: [
-            '**O LM Mini é um cliente de chat para modelos de linguagem locais e remotos em dispositivos Apple.** O subtítulo na App Store dos EUA é “AI Chat for Ollama & LM Studio”, e a página descreve um único app para “modelos no celular e sua configuração local no desktop”.',
-            'O desenvolvedor listado é Sultan Haider; a App Store não mostra empresa nem site, e a página não cita vínculo com LM Studio, Ollama, Jan AI ou oMLX.',
+            '**O LM Mini é um cliente de chat para modelos de linguagem locais e remotos em dispositivos Apple e Android.** Na App Store do Brasil, a página se chama “LM Mini: IA Privada Offline”, com o subtítulo “Chat com Ollama e LM Studio”; na App Store dos EUA, “LM Mini for Ollama & LM Studio”, com o subtítulo “Private Offline AI Chat”. Essas são as palavras do próprio desenvolvedor.',
+            'O desenvolvedor indicado é Sultan Haider. A página não menciona vínculo com LM Studio, Ollama, Jan AI ou oMLX, e os termos e a política de privacidade do lmmini.com não citam nenhum país da empresa.',
           ],
         },
         whereItRuns: {
           id: 'where-it-runs',
           title: 'Onde seus chats rodam',
           content: [
-            '**O LM Mini é híbrido, não puramente local: a página descreve quatro caminhos, e o lugar onde um chat roda depende do modo escolhido.**',
+            '**O LM Mini é híbrido, não puramente local: a página descreve três modos, e o lugar onde um chat roda depende do modo escolhido.**',
           ],
           items: [
-            '**No celular.** Você baixa um modelo e conversa sem internet. A página diz que os modelos do celular são menores que os hospedados e que a velocidade depende do aparelho. O chat com Apple Intelligence usa o modelo integrado ao aparelho e dispensa download.',
-            '**No seu próprio computador.** O app se conecta ao LM Studio, Ollama, Jan AI ou oMLX por Wi‑Fi ou USB; o modelo roda então nesse computador, não no celular.',
-            '**Pelo LM Mini Connect.** Um modo remoto para alcançar seu computador fora de casa, “criptografado com a sua chave”. Não se descreve como o tráfego é encaminhado.',
-            '**Na nuvem, se você a adicionar.** Provedores de API opcionais, como OpenAI, OpenRouter, Mistral, DeepSeek e Google Gemini, recebem suas solicitações, e a busca na web via SearXNG envia as consultas a um servidor de busca. Também há backups criptografados na nuvem, opcionais.',
+            '**No celular.** Você baixa um modelo e conversa sem internet. A página diz que os modelos do celular são menores que os hospedados e que a velocidade depende do aparelho. O chat com Apple Intelligence usa o modelo embutido no aparelho. Segundo o lmmini.com, modelos maiores e modelos MLX exigem Pro.',
+            '**No seu próprio computador.** O app se conecta por Wi-Fi ou USB ao LM Studio, Ollama, Jan AI ou oMLX, e o lmmini.com acrescenta o Unsloth. O modelo roda então nesse computador, não no celular.',
+            '**Remotamente, pelo LM Mini Connect ou pelo Home.** Segundo a página, o acesso remoto é “criptografado com a sua chave”. A política do lmmini.com diz que o relay encaminha pacotes criptografados e não armazena chats; o lmmini.com apresenta o acesso remoto como Pro.',
+            '**Na nuvem, se você adicionar.** Segundo o lmmini.com, provedores de nuvem como OpenRouter, Mistral, DeepSeek e Gemini funcionam com a sua própria chave (Pro). A busca na web com o SearXNG envia consultas a um servidor de busca, e a sincronização com o iCloud e um backup criptografado são opcionais.',
           ],
-          note:
-            'O diretório SiliconShelf marca o LM Mini como “on-device” e “offline” por palavra-chave e diz que não o testou; esta análise também não.',
         },
         getIt: {
           id: 'get-it',
@@ -2000,59 +2556,132 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 '[App Store](https://apps.apple.com/br/app/lm-mini/id6751125309) (download gratuito, iOS ou iPadOS 16.0 ou posterior)',
             },
             {
+              Plataforma: 'Apple Watch',
+              'Onde obter': 'Mesma página da App Store (watchOS 10.0 ou posterior)',
+            },
+            {
+              Plataforma: 'Android',
+              'Onde obter':
+                '[Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=pt_BR) (Android 7.0 ou posterior, segundo o lmmini.com)',
+            },
+            {
               Plataforma: 'Mac',
               'Onde obter':
-                'Mesma página da App Store (macOS 14.0 ou posterior); ela não diz se é uma versão nativa para Mac',
+                '[LM Mini Home](https://lmmini.com/download.html) ou a mesma página da App Store (macOS 14.0 ou posterior)',
+            },
+            {
+              Plataforma: 'Windows e Linux',
+              'Onde obter': 'Complemento Connect só para acesso remoto, segundo o lmmini.com',
+            },
+            {
+              Plataforma: 'Código-fonte',
+              'Onde obter': '[GitHub](https://github.com/slim-elephant/lm-mini) (licença MIT, só o núcleo)',
             },
             {
               Plataforma: 'Site',
-              'Onde obter':
-                'Nenhum site oficial encontrado; a página da App Store não tem link para nenhum',
+              'Onde obter': '[lmmini.com](https://lmmini.com/), sem link na página da App Store',
             },
             {
-              Plataforma: 'Política de privacidade',
+              Plataforma: 'Privacidade (site)',
+              'Onde obter': '[Política do lmmini.com](https://lmmini.com/privacy.html) (datada de 6 de outubro de 2026)',
+            },
+            {
+              Plataforma: 'Privacidade (App Store)',
               'Onde obter':
-                '[Política de privacidade do LM Mini](https://neuro9.net/LMMini/privacy.html) (última atualização em 16 de agosto de 2025)',
+                '[Política do neuro9.net](https://neuro9.net/LMMini/privacy.html) (datada de 16 de agosto de 2025)',
             },
           ],
           note:
-            'Versão analisada: 1.10.4, lançada em 19 de outubro de 2026. O modo conectado exige LM Studio, Ollama, Jan AI ou oMLX rodando em um computador. As notas da 1.10.4 incluem o chat com Apple Intelligence, uma configuração mais simples que mostra os servidores encontrados no Wi‑Fi, a escolha entre estilo de balões e largura total e uma página Pro aprimorada.',
+            'Versão considerada: 1.11.1, lançada em 20 de dezembro de 2026; é a última atualização do projeto encontrada, portanto não se aplica aviso de abandono. O modo conectado exige o LM Studio, Ollama, Jan AI ou oMLX rodando em um computador. Segundo as notas de versão, a 1.11.1 acrescentou dinamarquês e esperanto, endereços IP simples e informações de execução para modelos no aparelho; a 1.11.0 (13 de dezembro de 2026) acrescentou o modo Task, em que o modelo navega na web em uma janela flutuante e devolve uma planilha ou um PDF, e a entrada de fotos para modelos de visão no aparelho. O app Connect para Mac está obsoleto e funciona até 31 de dezembro de 2026, segundo o lmmini.com.',
         },
         pricing: {
           id: 'pricing',
           title: 'Preços',
           content: [
-            '**O download é gratuito e um plano pago é vendido como compras no app: R$ 29,90 por mês, R$ 199,90 por ano ou R$ 799,90 uma única vez para acesso vitalício, conforme a [App Store do Brasil](https://apps.apple.com/br/app/lm-mini/id6751125309).**',
-            'A página não diz quais recursos exigem uma compra. Os preços variam conforme a loja.',
+            '**O download é gratuito e o plano Pro é vendido como compras dentro do app: R$ 29,90 por mês, R$ 199,90 por ano ou R$ 799,90 uma única vez para acesso vitalício, como a [App Store do Brasil](https://apps.apple.com/br/app/lm-mini/id6751125309) mostrava em 22 de dezembro de 2026.**',
+            'Os preços variam conforme a loja e podem mudar. Segundo os termos do lmmini.com (6 de outubro de 2026), o acesso vitalício vale enquanto o desenvolvedor oferecer e mantiver o app comercialmente (em sentido aproximado), e os recursos hospedados podem ser alterados ou descontinuados com aviso razoável. A próxima seção lista o que o Pro cobre.',
           ],
+        },
+        openCore: {
+          id: 'open-core',
+          title: 'Núcleo gratuito e recursos Pro',
+          content: [
+            '**O desenvolvedor publica o núcleo gratuito sob a licença MIT no [GitHub](https://github.com/slim-elephant/lm-mini); os recursos Pro e as versões oficiais das lojas são fechados.** O README chama o repositório de “exported snapshot”, no qual o código Pro é substituído por stubs, e segundo os termos do lmmini.com o nome e o logotipo do LM Mini são proprietários.',
+          ],
+          columns: [
+            'Área',
+            'Grátis (núcleo MIT)',
+            'Só no Pro',
+          ],
+          rows: [
+            {
+              Área: 'Servidores',
+              'Grátis (núcleo MIT)': 'LM Studio, Ollama, oMLX, Jan, Unsloth',
+              'Só no Pro': 'Acesso remoto pelo relay',
+            },
+            {
+              Área: 'Modelos no aparelho',
+              'Grátis (núcleo MIT)': 'Modelos iniciais, um GGUF importado',
+              'Só no Pro': 'Catálogo completo, MLX, Hugging Face',
+            },
+            {
+              Área: 'Chat',
+              'Grátis (núcleo MIT)': 'Personas, pastas, anexos, visão',
+              'Só no Pro': 'Chat em grupo, memória, ramificações',
+            },
+            {
+              Área: 'Voz',
+              'Grátis (núcleo MIT)': 'Fala para texto, vozes do sistema, Kokoro',
+              'Só no Pro': 'Vozes da ElevenLabs e do Grok',
+            },
+            {
+              Área: 'Busca e ferramentas',
+              'Grátis (núcleo MIT)': 'SearXNG, MCP',
+              'Só no Pro': 'Pro Search, leitor de URL, Code Sandbox',
+            },
+            {
+              Área: 'Provedores de nuvem',
+              'Grátis (núcleo MIT)': 'Fora da lista gratuita',
+              'Só no Pro': 'Chave própria: OpenRouter, Mistral, Gemini',
+            },
+            {
+              Área: 'Dados',
+              'Grátis (núcleo MIT)': 'Exportar chats em PDF ou TXT',
+              'Só no Pro': 'Bloqueio, backup na nuvem, exportar Markdown',
+            },
+          ],
+          note:
+            'Resumido da [página de código aberto do lmmini.com](https://lmmini.com/open-source.html), lida em 22 de dezembro de 2026. A descrição da App Store dos EUA ainda lista chat em grupo, memória e geração em segundo plano sem marcá-los como Pro, enquanto a App Store do Brasil e o Google Play marcam o acesso remoto como Pro; confira a tela de assinatura no app antes de comprar.',
         },
         features: {
           id: 'key-features',
           title: 'Recursos indicados pelo desenvolvedor',
           content: [
-            '**Tudo o que segue vem da descrição da App Store e das notas de versão; nada foi testado.**',
+            '**Tudo o que segue vem da descrição da App Store, das páginas do lmmini.com e das notas de versão; nada disso foi testado.**',
           ],
           items: [
-            '**Chat.** Histórico de conversas com pastas e acompanhamento do uso de contexto, personas, chat em grupo com até cinco modelos, memória, busca semântica no aparelho entre chats e geração em segundo plano.',
-            '**Modelos e servidores.** Baixar e executar modelos no aparelho, conectar a servidores personalizados com cabeçalhos personalizados, gerenciar e baixar modelos no LM Studio pelo celular e importar chats do LM Studio.',
-            '**Voz e imagens.** Chat de voz com Kokoro e geração de imagens via ComfyUI e Automatic1111.',
-            '**Ferramentas e busca.** Busca na web via SearXNG e chamada de ferramentas MCP; desde a versão 1.10.3, as ferramentas MCP do LM Studio também ficam disponíveis na Siri e em Atalhos.',
-            '**Dispositivos Apple.** Um app para Apple Watch desde a versão 1.10.0 e chat com Apple Intelligence desde a versão 1.10.4.',
+            '**Chat.** Histórico de conversas com pastas e acompanhamento do uso de contexto, personas, chat em grupo com até cinco modelos, memória, busca semântica no aparelho entre os chats e geração em segundo plano. Desde a versão 1.10.14, os personagens reagem no chat e cartões do SillyTavern podem ser importados. Desde a 1.10.4, a configuração mostra os servidores encontrados no Wi-Fi e o chat pode usar o estilo de balões ou de largura total.',
+            '**Modelos e servidores.** Baixar e executar modelos no aparelho, conectar servidores próprios com cabeçalhos personalizados, gerenciar e baixar modelos do LM Studio pelo celular e importar chats do LM Studio. A versão 1.10.7 acrescentou uma conexão Wi-Fi direta com o Mac e a 1.10.10, a importação de um modelo GGUF ou MLX próprio em qualquer plano. Desde a 1.10.3, chaves de API, tokens e cabeçalhos de servidor ficam no Keychain ou no Keystore.',
+            '**Voz e imagens.** Chat de voz com Kokoro, vozes Piper em alemão e russo desde a 1.10.3 e geração de imagens com ComfyUI e Automatic1111.',
+            '**Ferramentas e busca.** Busca na web com SearXNG e chamadas de ferramentas MCP; desde a versão 1.10.3, as ferramentas MCP do LM Studio também ficam disponíveis na Siri e nos Atalhos, e desde a 1.11.0 um modo Task navega na web para uma tarefa.',
+            '**Dispositivos.** Um app para Apple Watch desde a versão 1.10.0, chat com Apple Intelligence desde a versão 1.10.4 em dispositivos compatíveis com iOS 26 e macOS 26, e um app para Android.',
           ],
-          note: 'A versão instalada é que decide o que funciona.',
+          note: 'A versão instalada é a palavra final sobre o que funciona.',
         },
         privacy: {
           id: 'privacy',
-          title: 'Política de privacidade e fluxo de dados',
+          title: 'Políticas de privacidade e fluxo de dados',
           content: [
-            '**A política de privacidade diz que o app não coleta, armazena nem transmite dados pessoais a servidores externos ou terceiros, e que todo o processamento ocorre entre o seu aparelho e o seu servidor local do LM Studio.** Ela indica que histórico de chats, configurações e dados de conexão com o servidor ficam no aparelho e não cita serviços de análise ou publicidade.',
-            'A política foi atualizada pela última vez em 16 de agosto de 2025, cinco semanas antes da primeira versão, e não menciona modelos no aparelho, Ollama, Jan AI, oMLX, LM Mini Connect, provedores de API na nuvem nem backups criptografados na nuvem. O rótulo de privacidade da App Store diz “Dados não coletados” e observa que a Apple não o verificou; a descrição acrescenta que as solicitações a provedores de nuvem opcionais vão ao provedor que você escolher.',
+            '**O LM Mini tem duas políticas de privacidade com datas diferentes, e o rótulo de privacidade da App Store diz “Dados não coletados”, conforme declarado pelo desenvolvedor.**',
+            'A política ligada pela App Store (neuro9.net, datada de 16 de agosto de 2025) diz que o app não coleta, armazena nem transmite dados pessoais a servidores externos ou terceiros, que todo o processamento ocorre entre o seu aparelho e o seu servidor local do LM Studio, e que não há serviços de análise ou publicidade de terceiros. Ela é anterior aos modelos no aparelho, ao Ollama, ao acesso remoto e aos provedores de nuvem.',
+            'A política do lmmini.com (datada de 6 de outubro de 2026) diz que os chats ficam locais por padrão e que o chat comum vai para o backend que você configura, não para um servidor do LM Mini. Diz que o relay encaminha pacotes criptografados e não armazena chats, e que a sincronização com o iCloud e um backup criptografado com a sua própria senha são opcionais. Diz ainda que os apps das lojas podem se conectar ao Google Firebase, com um ID de conta anônimo e eventos do Firebase Analytics como aberturas do app, plataforma, visualizações da tela de assinatura e primeira compra, “não o texto dos chats nem os prompts” (em sentido aproximado), e que as versões compiladas a partir do código-fonte vêm sem configuração do Firebase.',
+            'A seção “Segurança dos dados” do Google Play diz, conforme declarado pelo desenvolvedor, que nenhum dado é coletado nem compartilhado com terceiros.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'O app é de código fechado, então nenhuma dessas afirmações pode ser verificada no código, e a PromptQuorum não inspecionou o tráfego de rede. Quem usar APIs de nuvem, o LM Mini Connect ou backups na nuvem deve confirmar no app quais dados saem do aparelho.',
+                'O código-fonte do núcleo é público, mas os recursos Pro e as versões das lojas são fechados, e o PromptQuorum não inspecionou o tráfego de rede. A política do lmmini.com cita o Firebase Analytics, enquanto o rótulo da App Store diz “Dados não coletados”; esta análise não sabe dizer como as duas coisas se conciliam. Quem usar provedores de nuvem, acesso remoto ou backups deve confirmar no app quais dados saem do aparelho.',
             },
           ],
         },
@@ -2060,22 +2689,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'who-should-use',
           title: 'Para quem é indicado',
           items: [
-            '**Usuários de iPhone e iPad que já usam LM Studio, Ollama, Jan AI ou oMLX.** Um único app cobre o servidor de casa e, quando você está fora, os modelos do celular.',
-            '**Quem quer testar modelos no aparelho sem servidor.** Baixe um modelo ou use a Apple Intelligence em aparelhos compatíveis.',
-            '**Usuários de ComfyUI, Automatic1111 ou ferramentas MCP** que querem tudo isso em um cliente de chat no celular.',
+            '**Usuários de iPhone, iPad e Android que já usam o LM Studio, Ollama, Jan AI ou oMLX.** Um único app cobre o servidor de casa e, quando você está fora, os modelos do celular.',
+            '**Quem quer experimentar modelos no aparelho sem servidor.** Baixe um modelo inicial ou use o Apple Intelligence em dispositivos compatíveis.',
+            '**Usuários de ComfyUI, Automatic1111 ou ferramentas MCP** que querem usá-los dentro de um cliente de chat no celular.',
+            '**Leitores que querem ler o código.** O núcleo gratuito está no GitHub sob a licença MIT.',
           ],
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
           title: 'O que não conseguimos verificar',
           items: [
-            '**Comportamento no uso real.** Esta análise não cronometrou respostas, não testou o uso offline nem mediu bateria e armazenamento.',
-            '**O mecanismo e os modelos no aparelho.** A página não nomeia mecanismo de inferência, lista de modelos nem necessidade de armazenamento para o modo no aparelho.',
-            '**Como funciona o LM Mini Connect.** A página diz que ele é criptografado com uma chave que você controla; não descreve o caminho que o tráfego percorre.',
-            '**O que o plano pago libera.** A página não separa recursos gratuitos de pagos.',
-            '**Atrito na configuração.** Duas avaliações públicas da App Store descrevem problemas: uma relata que o iOS nunca pediu acesso à rede local (março de 2026) e outra afirma que um app complementar para desktop é necessário, o que o desenvolvedor nega (julho de 2026).',
-            '**Código-fonte e versão para Mac.** O app é de código fechado, nenhum repositório público foi encontrado, e a página não diz se a versão para Mac é nativa ou o app de iPad rodando no Mac.',
-            '**Idiomas.** A página mostra apenas inglês, embora as notas de versão mencionem vozes em alemão e russo.',
+            '**Comportamento no uso real.** Esta análise não mediu tempos de resposta, não testou o uso offline nem mediu bateria e armazenamento.',
+            '**Qual versão bloqueia qual recurso.** O PromptQuorum não verificou quais recursos Pro os apps das lojas bloqueiam. As fontes também divergem no número de modelos iniciais gratuitos: o README do GitHub diz seis, as páginas de documentação, download e código aberto do lmmini.com dizem quatro, e a página “Getting started” diz seis.',
+            '**Relay remoto e análise.** A política do lmmini.com descreve um relay criptografado e o Firebase Analytics sem texto de chat. O PromptQuorum não testou o roteamento nem a criptografia, e o rótulo da App Store diz “Dados não coletados”.',
+            '**Atritos de configuração e queixas sobre a tela de assinatura.** Avaliações na App Store descrevem problemas: o iOS nunca pediu acesso à rede local (9 de março de 2026); é preciso um app de desktop complementar, o que o desenvolvedor chama de falso (15 de julho de 2026); o app está cheio de avisos de assinatura, ao que o desenvolvedor responde que o chat com o LM Studio é gratuito (10 de agosto de 2026). Avaliações no Google Play dizem que os modelos locais estão atrás de um paywall, o que o desenvolvedor contesta (6 de outubro de 2026), e que o Pro é caro demais (4 de novembro de 2026).',
+            '**A versão para Mac.** A página da App Store cobre iPhone, iPad e Mac, enquanto o lmmini.com aponta o LM Mini Home como o principal download para Mac; o PromptQuorum não comparou os dois.',
+            '**Idiomas.** A App Store lista só inglês, o README cita inglês, alemão, espanhol, francês, russo e chinês, e a versão 1.11.1 acrescentou dinamarquês e esperanto.',
+            '**Acesso vitalício.** Os termos o vinculam ao período em que o desenvolvedor oferece e mantém o app comercialmente.',
           ],
         },
         vsAlternatives: {
@@ -2090,10 +2720,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           rows: [
             {
+              App: '[Locally AI](/pt/power-local-llm/locally-ai-review)',
+              Plataformas: 'iOS, macOS',
+              'Preço / licença': 'Grátis / código fechado',
+              'Diferença principal': 'App móvel oficial do LM Studio, com LM Link (prévia) até o Mac',
+            },
+            {
+              App: '[Chapper](/pt/power-local-llm/chapper-review)',
+              Plataformas: 'iOS',
+              'Preço / licença': 'Freemium / código fechado',
+              'Diferença principal': 'Cliente para LM Studio, Ollama e servidores compatíveis com OpenAI',
+            },
+            {
               App: '[Enchanted](/pt/power-local-llm/enchanted-review)',
               Plataformas: 'iOS, macOS',
               'Preço / licença': 'Grátis / Apache 2.0',
-              'Diferença principal': 'Cliente apenas para Ollama, sem modelos próprios',
+              'Diferença principal': 'Cliente só do Ollama, sem modelos próprios',
             },
             {
               App: '[PocketPal AI](/pt/power-local-llm/pocketpal-ai-review)',
@@ -2105,8 +2747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               App: '[Private Mind](/pt/power-local-llm/private-mind-review)',
               Plataformas: 'iOS, Android',
               'Preço / licença': 'Grátis / MIT',
-              'Diferença principal':
-                'Chat offline de código aberto com perguntas sobre documentos no aparelho',
+              'Diferença principal': 'Chat offline de código aberto com perguntas sobre documentos no aparelho',
             },
             {
               App: '[AnythingLLM Mobile](/pt/power-local-llm/anythingllm-mobile-review)',
@@ -2116,26 +2757,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
           ],
           note:
-            'Os dados dos concorrentes mudam com frequência; confirme preço, licença e plataformas atuais na página de cada app.',
+            'As linhas resumem as análises do PromptQuorum ligadas, que leram a página própria de cada app; os dados dos concorrentes mudam com frequência, então confirme preço, licença e plataformas atuais na página de cada app. O LM Link está em prévia e exige uma conta do LM Studio, segundo o [blog do LM Studio](https://lmstudio.ai/blog/locally-lm-link), lido em 22 de dezembro de 2026.',
         },
         faq: {
           id: 'faq',
           title: 'Perguntas frequentes',
           faqs: [
             {
-              q: 'O LM Mini funciona no Android?',
+              q: 'O LM Mini roda no Android?',
               a:
-                'Nenhuma versão para Android foi encontrada; a página cobre apenas iPhone, iPad, Mac, Apple Watch e Apple Vision.',
+                'Sim. O desenvolvedor oferece um app Android no Google Play para Android 7.0 ou posterior. Em 22 de dezembro de 2026, a página mostrava 3,7 estrelas em 50 avaliações, “1K+” downloads e uma atualização de 18 de dezembro de 2026.',
+            },
+            {
+              q: 'O LM Mini é de código aberto?',
+              a:
+                'Em parte, segundo o desenvolvedor. O núcleo gratuito está no GitHub sob a licença MIT. As páginas do lmmini.com dizem que os recursos Pro, o nome e o logotipo do LM Mini e os serviços hospedados das versões oficiais das lojas são proprietários.',
+            },
+            {
+              q: 'Como conecto o LM Mini ao LM Studio?',
+              a:
+                'Segundo a documentação do lmmini.com, abra “Developer” no LM Studio, inicie o servidor, ative “Serve on Local Network” e digite http://<endereço IP do seu computador>:1234 no LM Mini. Celular e computador precisam estar na mesma rede Wi-Fi; redes de convidados podem bloquear a conexão, e “localhost” não funciona no celular. O Ollama usa a porta 11434.',
+            },
+            {
+              q: 'Como o LM Mini se compara ao Locally AI e ao LM Link?',
+              a:
+                'O Locally AI é o app móvel do próprio LM Studio, e o LM Link, anunciado em 4 de junho de 2026, o conecta ao seu computador com criptografia de ponta a ponta; o LM Studio o chama de prévia e exige uma conta do LM Studio. Segundo a página, o LM Mini também se conecta ao Ollama, Jan AI e oMLX e vende um plano Pro. Veja a [análise do Locally AI](/pt/power-local-llm/locally-ai-review).',
             },
             {
               q: 'O que é o chat com Apple Intelligence no LM Mini?',
               a:
-                'Adicionado na versão 1.10.4, ele conversa com o modelo integrado ao aparelho, sem download, em aparelhos compatíveis com iOS 26 e macOS 26. É separado dos modelos baixados e do seu próprio servidor.',
-            },
-            {
-              q: 'Onde o LM Mini guarda as chaves de API?',
-              a:
-                'As notas da versão 1.10.3 dizem que chaves de API, tokens e cabeçalhos de servidor agora ficam no Keychain / Keystore, e não em configurações simples.',
+                'Adicionado na versão 1.10.4, ele conversa sem download com o modelo embutido no aparelho, em dispositivos compatíveis com iOS 26 e macOS 26. É separado dos modelos baixados e do seu próprio servidor.',
             },
           ],
         },
@@ -2143,29 +2794,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'Veredito',
           content:
-            'O LM Mini é um cliente para iPhone e iPad rico em recursos e atualizado com frequência, que trata o “local” como um espectro: modelos no celular, modelos no seu próprio computador, um caminho remoto até ele e APIs de nuvem opcionais. Seus limites são o código fechado, uma política de privacidade que descreve apenas a conexão com o LM Studio e um serviço remoto sem explicação. Serve a quem já usa LM Studio, Ollama ou Jan AI; quem precisa de um app de código aberto totalmente no aparelho deve comparar [Private Mind](/pt/power-local-llm/private-mind-review) ou [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review).',
+            'O LM Mini é um cliente de chat rico em recursos para iPhone, iPad, Android e Mac que trata o “local” como um espectro: modelos no celular, modelos no seu próprio computador, um caminho remoto até ele e APIs de nuvem opcionais. O histórico de versões da App Store mostra 25 versões entre 8 de setembro e 20 de dezembro de 2026. A favor dele, segundo as fontes, estão um núcleo MIT público e uma divisão documentada entre Free e Pro. Os limites são recursos Pro e versões de loja fechados, uma política de privacidade ligada pela App Store que data de agosto de 2025, uma menção ao Firebase Analytics ao lado de um rótulo “Dados não coletados” e avaliações que relatam atritos de configuração e de paywall. Serve a quem já usa o LM Studio, Ollama ou Jan AI; quem quer um app totalmente de código aberto no aparelho deve comparar o [Private Mind](/pt/power-local-llm/private-mind-review) ou o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), e quem quer o app móvel do próprio LM Studio pode ler a [análise do Locally AI](/pt/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
           title: 'Fontes',
           items: [
-            '[LM Mini na App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — descrição, histórico de versões, compras no app, rótulo de privacidade e avaliações, consultados em 24 de outubro de 2026.',
-            '[Política de privacidade do LM Mini](https://neuro9.net/LMMini/privacy.html) — tratamento de dados; última atualização em 16 de agosto de 2025.',
-            '[Dados de consulta da Apple sobre o LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — versão, datas de lançamento, dispositivos compatíveis e tamanho do arquivo, consultados em 24 de outubro de 2026.',
-            '[LM Mini no SiliconShelf](https://siliconshelf.app/apps/lm-mini/) — resumo de um diretório de terceiros que marca o app como “on-device” e “offline” por palavra-chave e diz que não o testou.',
+            '[LM Mini na App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — descrição, histórico de versões, compras no app, rótulo de privacidade, avaliações e comentários, lidos em 22 de dezembro de 2026; as lojas da Alemanha, França, Espanha, Japão, Coreia e Brasil também foram lidas para preços e textos da página.',
+            '[Dados de consulta da Apple sobre o LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — versão, datas de lançamento, dispositivos compatíveis e tamanho do arquivo, lidos em 22 de dezembro de 2026.',
+            '[LM Mini no Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=pt_BR) — página, seção “Segurança dos dados” e avaliações, lidas em 22 de dezembro de 2026.',
+            '[Página de código aberto do lmmini.com](https://lmmini.com/open-source.html) — núcleo gratuito versus recursos Pro e alcance da licença, lida em 22 de dezembro de 2026.',
+            '[Política de privacidade do lmmini.com](https://lmmini.com/privacy.html) (datada de 6 de outubro de 2026) e [termos](https://lmmini.com/terms.html) — fluxo de dados, Firebase, relay e texto sobre o acesso vitalício, lidos em 22 de dezembro de 2026.',
+            '[Página de download do lmmini.com](https://lmmini.com/download.html) e [documentação de primeiros passos](https://lmmini.com/docs/getting-started.html) — plataformas, downloads para Mac e Windows e os passos de conexão com o LM Studio, lidos em 22 de dezembro de 2026.',
+            '[LM Mini no GitHub](https://github.com/slim-elephant/lm-mini) — README, licença e versões, lidos em 22 de dezembro de 2026.',
+            '[Política de privacidade do LM Mini no neuro9.net](https://neuro9.net/LMMini/privacy.html) — a política ligada pela App Store; datada de 16 de agosto de 2025.',
+            '[LM Link no iPhone e no iPad (blog do LM Studio)](https://lmstudio.ai/blog/locally-lm-link) — Locally AI e LM Link, lido em 22 de dezembro de 2026.',
           ],
         },
         relatedReading: {
           id: 'related-reading',
           title: 'Leituras relacionadas',
           items: [
-            '[Análise do Enchanted](/pt/power-local-llm/enchanted-review) — um cliente Ollama gratuito sob licença Apache 2.0 para iPhone e Mac.',
+            '[Análise do Locally AI](/pt/power-local-llm/locally-ai-review) — o app móvel oficial do LM Studio, com LM Link até o seu computador.',
+            '[Análise do Chapper](/pt/power-local-llm/chapper-review) — um cliente freemium para iPhone e iPad para servidores LM Studio e Ollama.',
+            '[Análise do Enchanted](/pt/power-local-llm/enchanted-review) — um cliente Ollama gratuito sob a licença Apache 2.0 para iPhone e Mac.',
             '[Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — um cliente de chat gratuito e de código aberto no aparelho para iOS e Android.',
-            '[Análise do Private Mind](/pt/power-local-llm/private-mind-review) — um app de chat offline gratuito sob licença MIT para iPhone e Android.',
+            '[Análise do Private Mind](/pt/power-local-llm/private-mind-review) — um app de chat offline gratuito sob a licença MIT para iPhone e Android.',
             '[Análise do AnythingLLM Mobile](/pt/power-local-llm/anythingllm-mobile-review) — um cliente móvel para um workspace local do AnythingLLM.',
             '[Análise do LM Studio](/pt/power-local-llm/lm-studio-review) — o app de desktop ao qual o LM Mini se conecta.',
             '[Análise do Ollama](/pt/power-local-llm/ollama-review) — o servidor de modelos local que o LM Mini pode usar.',
-            '[Melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o panorama mais amplo para iPhone.',
+            '[Os melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o panorama mais amplo para iPhone.',
             '[Análise do Phantasm](/pt/power-local-llm/phantasm-review) — um cliente de chat gratuito para iPhone para o seu próprio servidor Ollama, vLLM ou llama.cpp, sem conta segundo o desenvolvedor.',
           ],
         },
@@ -2175,53 +2833,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       freshness_tier: 'semi_annual',
       publishDate: '2026-10-24',
-      dateModified: '2026-10-24',
-      next_refresh_due: '2027-04-24',
+      dateModified: '2026-12-22',
+      next_refresh_due: '2027-06-22',
       theme: 'Mobile & Edge LLMs',
       heroImage: '/images/lm-mini-review-hero-ar.webp',
       title:
         'مراجعة LM Mini: تطبيق دردشة لـ iPhone بذكاء اصطناعي على الجهاز وعلى خادمك المنزلي',
       seoTitle: 'مراجعة LM Mini: ذكاء اصطناعي على الجهاز وعلى خادمك',
       intro:
-        'LM Mini تطبيق دردشة مجاني لأجهزة iPhone وiPad وMac من المطوّر Sultan Haider. وفق صفحته في App Store، يستطيع تشغيل النماذج على الجهاز، أو الاتصال بـ LM Studio أو Ollama أو Jan AI أو oMLX على حاسوبك الخاص، أو الوصول إلى ذلك الحاسوب عن بُعد. تعكس هذه المراجعة صفحة المتجر وسياسة الخصوصية لدى المطوّر، كما جرى الاطلاع عليهما في 24 أكتوبر 2026.',
+        'LM Mini تطبيق دردشة مجاني لأجهزة iPhone وiPad وAndroid وMac من المطوّر Sultan Haider. بحسب صفحته في App Store يمكنه تشغيل النماذج على الجهاز، أو الاتصال بـ LM Studio أو Ollama أو Jan AI أو oMLX على حاسوبك الخاص، أو الوصول إلى ذلك الحاسوب عن بُعد. ينشر المطوّر النواة بترخيص MIT ويُبقي ميزات Pro مغلقة. صدر الإصدار 1.11.1 في 20 ديسمبر 2026. تعكس هذه المراجعة صفحات المتجرين وموقع المطوّر ومستودع GitHub وسياستَي الخصوصية، وقد قُرئت في 22 ديسمبر 2026.',
       metaDescription:
-        'مراجعة LM Mini: دردشة مجانية لـ iPhone وiPad بنماذج على الجهاز واتصال بـ LM Studio وOllama ووصول عن بُعد. أين تعمل الدردشات وما تقوله سياسة الخصوصية.',
+        'مراجعة LM Mini: تطبيق دردشة لأجهزة iPhone وiPad وAndroid وMac بنماذج على الجهاز وربط مع LM Studio وOllama. نواة MIT وفئة Pro وسياسات الخصوصية.',
       twitterDescription:
-        'مراجعة LM Mini: تطبيق دردشة مجاني ومغلق المصدر لـ iPhone وiPad يجمع بين نماذج على الجهاز وخادم LM Studio أو Ollama الخاص بك وواجهات API سحابية اختيارية. أين تعمل محادثاتك فعلاً وما الذي لم يُتحقق منه.',
+        'مراجعة LM Mini: تطبيق دردشة يجمع نماذج على الجهاز وخادم LM Studio أو Ollama الخاص بك وواجهات سحابية اختيارية. النواة بترخيص MIT بحسب مطوّره وميزات Pro مغلقة. أين تعمل محادثاتك وما لم يُتحقق منه.',
       audience:
-        'مستخدمو iPhone وiPad الذين يريدون معرفة ما إذا كان LM Mini محلياً حقاً، وأي أوضاعه تُبقي المحادثات على أجهزتهم، وما الذي تؤكده المصادر وما لا تؤكده.',
-      readTime: '6 دقائق للقراءة',
+        'مستخدمو iPhone وiPad وAndroid الراغبون في معرفة ما إذا كان LM Mini محلياً فعلاً، وأي أوضاعه تُبقي المحادثات على أجهزتهم، وما المفتوح المصدر وما الذي يتطلب Pro، وما تؤكده المصادر وما لا تؤكده.',
+      readTime: '8 دقائق للقراءة',
       educationalLevel: 'Beginner',
       affiliateDisclosure: false,
       primaryTerm: 'مراجعة LM Mini',
       targetKeywords: [
-        'مراجعة تطبيق lm mini',
+        'مراجعة lm mini',
         'lm mini iphone',
-        'تطبيق lm studio للآيفون',
-        'عميل ollama للآيفون',
+        'lm mini android',
+        'lm mini مفتوح المصدر',
+        'lm mini pro',
+        'تطبيق lm studio لـ iphone',
+        'عميل ollama لـ iphone',
         'دردشة ذكاء اصطناعي على الجهاز ios',
         'lm mini connect',
-        'lm mini مقابل enchanted',
+        'lm mini vs enchanted',
       ],
       current_models_mentioned: [],
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
+        'Android',
         'Mac',
       ],
       leadAnswerBlock:
-        '**LM Mini تطبيق دردشة مغلق المصدر لـ iPhone وiPad يجمع بين نماذج على الجهاز واتصال بـ LM Studio أو Ollama أو Jan AI أو oMLX على حاسوبك الخاص.** **سياسة الخصوصية تعود إلى أغسطس 2025 وتصف الاتصال بـ LM Studio وحده، لذا تحقّق مما يفعله التطبيق اليوم قبل إرسال محادثات حساسة.**',
+        '**LM Mini تطبيق دردشة لأجهزة iPhone وiPad وAndroid وMac يشغّل النماذج على الجهاز أو يتصل بـ LM Studio أو Ollama أو Jan AI على حاسوبك الخاص.** **يصف مطوّره النواة بأنها مفتوحة المصدر (MIT)، وتبقى ميزات Pro مغلقة.**',
       quickAnswerTop: {
         ar: {
           question: 'هل يُبقي LM Mini محادثاتي على أجهزتي الخاصة؟',
           answer:
-            'وفق الصفحة، في الغالب نعم: النماذج على الجهاز لا تحتاج إلى الإنترنت بعد التنزيل، والوضع المتصل يتحدث فقط مع حاسوب تديره بنفسك. أما واجهات API السحابية الاختيارية فترسل الطلبات إلى المزوّد الذي تختاره، ولم يُختبر أي من ذلك.',
+            'بحسب الصفحة وسياسة المطوّر، تبقى المحادثات العادية على الجهاز أو تذهب إلى الحاسوب الذي تُعدّه. الاستثناءات هي مزوّدو السحابة الذين تضيفهم والمرحّل البعيد وتحليلات Firebase، ولم تختبر PromptQuorum أياً من ذلك.',
           bullets: [
-            'مجاني على [App Store](https://apps.apple.com/us/app/lm-mini/id6751125309)، لنظام iOS أو iPadOS 16.0 أو أحدث ونظام macOS 14.0 أو أحدث.',
-            'دردشة Apple Intelligence دون تنزيل منذ الإصدار 1.10.4، على أجهزة iOS 26 وmacOS 26 المدعومة.',
-            'تُباع فئة مدفوعة كمشتريات داخل التطبيق: شهرياً أو سنوياً أو مدى الحياة.',
+            'مجاني على [App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) وعلى [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ar)، وتُباع فئة Pro كمشتريات داخل التطبيق.',
+            'أحدث إصدار 1.11.1 صدر في 20 ديسمبر 2026 (سجل إصدارات App Store، قُرئ في 22 ديسمبر 2026).',
+            'النواة على [GitHub](https://github.com/slim-elephant/lm-mini) بترخيص MIT، أما ميزات Pro ونسخ المتاجر فمغلقة بحسب المطوّر.',
           ],
-          updatedDate: '2026-10',
+          updatedDate: '2026-12',
         },
       },
       toc: [
@@ -2246,11 +2908,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'pricing',
         },
         {
+          label: 'النواة المجانية وميزات Pro',
+          anchor: 'open-core',
+        },
+        {
           label: 'الميزات التي يذكرها المطوّر',
           anchor: 'key-features',
         },
         {
-          label: 'سياسة الخصوصية وتدفق البيانات',
+          label: 'سياسات الخصوصية وتدفق البيانات',
           anchor: 'privacy',
         },
         {
@@ -2291,25 +2957,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               type: 'one-sentence',
               text:
-                'LM Mini تطبيق دردشة مغلق المصدر لأجهزة iPhone وiPad وMac، يستطيع تشغيل النماذج على الجهاز، أو الاتصال بخادم نماذج على حاسوبك الخاص، أو الوصول إلى ذلك الحاسوب عن بُعد.',
+                'LM Mini تطبيق دردشة لأجهزة iPhone وiPad وAndroid وMac يمكنه تشغيل النماذج على الجهاز أو الاتصال بخادم نماذج على حاسوبك الخاص أو الوصول إلى ذلك الحاسوب عن بُعد، وينشر مطوّره النواة المجانية كمصدر مفتوح بترخيص MIT.',
             },
             {
               type: 'plain-terms',
               text:
-                'تثبّته من App Store ثم تختار وضعاً: تنزيل نموذج إلى الهاتف، أو توجيه التطبيق إلى LM Studio أو Ollama أو Jan AI أو oMLX في شبكتك، أو استخدام خدمة الوصول عن بُعد لدى المطوّر. أما مزوّدو السحابة مثل OpenAI فهم إضافات اختيارية.',
+                'تثبّته من App Store أو Google Play وتختار وضعاً: تنزيل نموذج إلى الهاتف، أو توجيه التطبيق إلى LM Studio أو Ollama أو Jan AI أو oMLX على شبكتك، أو استخدام خدمة الوصول البعيد من المطوّر (Pro). مزوّدو السحابة مثل OpenRouter إضافات اختيارية بمفتاحك الخاص.',
             },
           ],
           items: [
-            'المطوّر: Sultan Haider، الذي نشر الإصدار الأول في 20 سبتمبر 2025؛ وتبعه الإصدار 1.10.4 في 19 أكتوبر 2026، وتعرض الصفحة 25 إصداراً منذ يوليو 2026.',
-            'الانتشار: يعرض App Store الأمريكي 4.5 نجوم من 152 تقييماً، وهو سجل متواضع لكنه حقيقي.',
-            'المنصات: iOS وiPadOS 16.0 أو أحدث وmacOS 14.0 أو أحدث، إضافة إلى تطبيق Apple Watch؛ ولم يُعثر على نسخة Android.',
-            'الموقع: لا تتضمن الصفحة رابطاً لموقع المطوّر، والصفحة العامة الوحيدة للمطوّر التي وُجدت هي سياسة الخصوصية.',
+            'المطوّر: Sultan Haider، ويعرض App Store العبارة “© 2026 Neuro9”. صدر أول إصدار في 20 سبتمبر 2025، وكان بتاريخ للمشروع الإصدار 1.11.1 في 20 ديسمبر 2026، بحسب سجل إصدارات App Store الذي قُرئ في 22 ديسمبر 2026.',
+            'الانتشار: في 22 ديسمبر 2026 عرض App Store الأمريكي تقييم 4.4 نجمة من 173 تقييماً، وعرض Google Play تقييم 3.7 من 50 مراجعة مع تنزيلات “1K+”.',
+            'المنصات: iOS وiPadOS 16.0 أو أحدث وmacOS 14.0 أو أحدث وwatchOS 10.0 أو أحدث بحسب App Store، وAndroid 7.0 أو أحدث بحسب lmmini.com؛ أما Windows وLinux فعبر مرحّل مساعد فقط.',
+            'الشيفرة: النواة على GitHub بترخيص MIT؛ وبحسب المطوّر تحتوي ميزات Pro ونسخ المتاجر الرسمية على مكوّنات مغلقة.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'تستند هذه المراجعة إلى صفحة App Store وبيانات الاستعلام من Apple وسياسة الخصوصية لدى المطوّر، كما جرى الاطلاع عليها في 24 أكتوبر 2026. ولم يُجرَ استخدام فعلي أو فحص للشبكة أو اختبارات أداء.',
+                'تستند هذه المراجعة إلى صفحات App Store في سبعة متاجر وصفحة Google Play وموقع المطوّر lmmini.com (صفحة المصدر المفتوح وسياسة الخصوصية والشروط والتوثيق) وملف README على GitHub وسياسة الخصوصية الأقدم على neuro9.net، وكلها قُرئت في 22 ديسمبر 2026. لم تشمل استخداماً عملياً أو فحصاً للشبكة أو اختبارات أداء، ولم يُطلب تعليق من المطوّر.',
             },
           ],
         },
@@ -2317,24 +2983,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'what-is-lm-mini',
           title: 'ما هو LM Mini؟',
           content: [
-            '**LM Mini عميل دردشة لنماذج اللغة المحلية والبعيدة على أجهزة Apple.** العنوان الفرعي في App Store الأمريكي هو “AI Chat for Ollama & LM Studio”، وتصف الصفحة تطبيقاً واحداً لـ “النماذج على الهاتف وإعدادك المحلي على سطح المكتب”.',
-            'المطوّر المذكور هو Sultan Haider؛ ولا يعرض App Store اسم شركة أو موقعاً، ولا تذكر الصفحة أي ارتباط بـ LM Studio أو Ollama أو Jan AI أو oMLX.',
+            '**LM Mini عميل دردشة لنماذج اللغة المحلية والبعيدة على أجهزة Apple وAndroid.** يُدرج App Store الأمريكي التطبيق باسم “LM Mini for Ollama & LM Studio” مع العنوان الفرعي “Private Offline AI Chat”، وهذه صياغة المطوّر نفسه، وتصف الصفحة تطبيقاً واحداً لـ “phone-side models and your desktop local setup”.',
+            'المطوّر المذكور هو Sultan Haider. لا تذكر الصفحة أي ارتباط بـ LM Studio أو Ollama أو Jan AI أو oMLX، ولا تذكر شروط lmmini.com وسياسة الخصوصية فيه بلداً للشركة.',
           ],
         },
         whereItRuns: {
           id: 'where-it-runs',
           title: 'أين تعمل محادثاتك',
           content: [
-            '**LM Mini هجين وليس محلياً بالكامل: تصف الصفحة أربعة مسارات، ويعتمد مكان تشغيل المحادثة على الوضع الذي تختاره.**',
+            '**LM Mini هجين وليس محلياً بالكامل: تصف الصفحة ثلاثة أوضاع، ويعتمد مكان تشغيل المحادثة على الوضع الذي تختاره.**',
           ],
           items: [
-            '**على الهاتف.** تنزّل نموذجاً وتدردش دون إنترنت. تقول الصفحة إن نماذج الهاتف أصغر من النماذج المستضافة وإن السرعة تعتمد على الجهاز. وتستخدم دردشة Apple Intelligence النموذج المدمج في الجهاز ولا تحتاج إلى تنزيل.',
-            '**على حاسوبك الخاص.** يتصل التطبيق بـ LM Studio أو Ollama أو Jan AI أو oMLX عبر Wi‑Fi أو USB؛ ويعمل النموذج حينها على ذلك الحاسوب لا على الهاتف.',
-            '**عبر LM Mini Connect.** وضع بعيد للوصول إلى حاسوبك خارج المنزل، “مشفّر بمفتاحك”. ولا يُوصف كيف يُوجَّه الاتصال.',
-            '**في السحابة، إن أضفتها.** يتلقى مزوّدو API الاختياريون مثل OpenAI وOpenRouter وMistral وDeepSeek وGoogle Gemini طلباتك، وترسل عمليات البحث في الويب عبر SearXNG الاستعلامات إلى خادم بحث. وتتوفر أيضاً نسخ احتياطية سحابية مشفّرة اختيارية.',
+            '**على الهاتف.** تنزّل نموذجاً وتدردش دون إنترنت. تقول الصفحة إن نماذج الهاتف أصغر من النماذج المستضافة وإن السرعة تعتمد على الجهاز. تستخدم دردشة Apple Intelligence النموذج المدمج في الجهاز. وبحسب lmmini.com تتطلب النماذج الأكبر ونماذج MLX الاشتراك في Pro.',
+            '**على حاسوبك الخاص.** يتصل التطبيق عبر Wi-Fi أو USB بـ LM Studio أو Ollama أو Jan AI أو oMLX، ويضيف lmmini.com خادم Unsloth. ويعمل النموذج حينئذٍ على ذلك الحاسوب لا على الهاتف.',
+            '**عن بُعد عبر LM Mini Connect أو Home.** تقول الصفحة إن الوصول البعيد “مشفّر بمفتاحك”. وتقول سياسة lmmini.com إن المرحّل يمرّر حزماً مشفّرة ولا يخزّن المحادثات، ويدرج lmmini.com الوصول البعيد ضمن Pro.',
+            '**في السحابة، إذا أضفتها.** بحسب lmmini.com يعمل مزوّدو السحابة مثل OpenRouter وMistral وDeepSeek وGemini بمفتاحك الخاص (Pro). ويرسل البحث على الويب عبر SearXNG استعلامات إلى خادم بحث، والمزامنة عبر iCloud والنسخ الاحتياطي المشفّر اختياريان.',
           ],
-          note:
-            'يصنّف دليل SiliconShelf تطبيق LM Mini بوسمَي “on-device” و“offline” حسب الكلمات المفتاحية ويذكر أنه لم يختبره؛ وهذه المراجعة لم تختبره أيضاً.',
         },
         getIt: {
           id: 'get-it',
@@ -2350,58 +3014,132 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 '[App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) (تنزيل مجاني، iOS أو iPadOS 16.0 أو أحدث)',
             },
             {
+              'المنصة': 'Apple Watch',
+              'مكان الحصول عليه': 'صفحة App Store نفسها (watchOS 10.0 أو أحدث)',
+            },
+            {
+              'المنصة': 'Android',
+              'مكان الحصول عليه':
+                '[Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ar) (Android 7.0 أو أحدث بحسب lmmini.com)',
+            },
+            {
               'المنصة': 'Mac',
               'مكان الحصول عليه':
-                'صفحة App Store نفسها (macOS 14.0 أو أحدث)؛ ولا تذكر ما إذا كانت نسخة أصلية لـ Mac',
+                '[LM Mini Home](https://lmmini.com/download.html) أو صفحة App Store نفسها (macOS 14.0 أو أحدث)',
             },
             {
-              'المنصة': 'الموقع الإلكتروني',
-              'مكان الحصول عليه': 'لم يُعثر على موقع رسمي؛ ولا تتضمن صفحة App Store أي رابط',
+              'المنصة': 'Windows وLinux',
+              'مكان الحصول عليه': 'برنامج Connect المساعد للوصول البعيد فقط بحسب lmmini.com',
             },
             {
-              'المنصة': 'سياسة الخصوصية',
+              'المنصة': 'الشيفرة المصدرية',
+              'مكان الحصول عليه': '[GitHub](https://github.com/slim-elephant/lm-mini) (ترخيص MIT، النواة فقط)',
+            },
+            {
+              'المنصة': 'الموقع',
+              'مكان الحصول عليه': '[lmmini.com](https://lmmini.com/)، ولا تربط به صفحة App Store',
+            },
+            {
+              'المنصة': 'الخصوصية (الموقع)',
+              'مكان الحصول عليه': '[سياسة lmmini.com](https://lmmini.com/privacy.html) (بتاريخ 6 أكتوبر 2026)',
+            },
+            {
+              'المنصة': 'الخصوصية (App Store)',
               'مكان الحصول عليه':
-                '[سياسة الخصوصية لـ LM Mini](https://neuro9.net/LMMini/privacy.html) (آخر تحديث: 16 أغسطس 2025)',
+                '[سياسة neuro9.net](https://neuro9.net/LMMini/privacy.html) (بتاريخ 16 أغسطس 2025)',
             },
           ],
           note:
-            'الإصدار الذي روجع: 1.10.4، صدر في 19 أكتوبر 2026. يتطلب الوضع المتصل تشغيل LM Studio أو Ollama أو Jan AI أو oMLX على حاسوب. وتضيف ملاحظات 1.10.4 دردشة Apple Intelligence، وإعداداً أبسط يعرض الخوادم المكتشفة على Wi‑Fi، وخيار نمط الدردشة بين الفقاعات والعرض الكامل، وصفحة Pro محسّنة.',
+            'الإصدار المعتمد: 1.11.1 الصادر في 20 ديسمبر 2026، وهو بتاريخ للمشروع عُثر عليه، لذا لا ينطبق تحذير الإهمال. يتطلب الوضع المتصل تشغيل LM Studio أو Ollama أو Jan AI أو oMLX على حاسوب. بحسب ملاحظات الإصدار أضاف 1.11.1 اللغتين الدنماركية والإسبرانتو وعناوين IP المجرّدة ومعلومات التشغيل للنماذج على الجهاز؛ وأضاف 1.11.0 (13 ديسمبر 2026) وضع Task الذي يتصفح فيه النموذج الويب في نافذة عائمة ويعيد جدول بيانات أو ملف PDF، وإدخال الصور للنماذج المرئية على الجهاز. وتطبيق Connect لنظام Mac متوقف رسمياً ويعمل حتى 31 ديسمبر 2026 بحسب lmmini.com.',
         },
         pricing: {
           id: 'pricing',
           title: 'الأسعار',
           content: [
-            '**التنزيل مجاني وتُباع فئة مدفوعة كمشتريات داخل التطبيق: 4.99 دولاراً شهرياً أو 29.99 دولاراً سنوياً أو 119.99 دولاراً مرة واحدة للوصول مدى الحياة، كما يعرضها [App Store الأمريكي](https://apps.apple.com/us/app/lm-mini/id6751125309).**',
-            'لا تذكر الصفحة أي الميزات تتطلب شراءً. وتختلف الأسعار باختلاف المتجر.',
+            '**التنزيل مجاني وتُباع فئة Pro كمشتريات داخل التطبيق: 4.99 دولاراً شهرياً أو 29.99 دولاراً سنوياً أو 119.99 دولاراً مرة واحدة للوصول مدى الحياة، كما عرضها [App Store الأمريكي](https://apps.apple.com/us/app/lm-mini/id6751125309) في 22 ديسمبر 2026.**',
+            'تختلف الأسعار باختلاف المتجر وقد تتغير. وبحسب شروط lmmini.com (6 أكتوبر 2026) يستمر الوصول مدى الحياة ما دام المطوّر يعرض التطبيق ويصونه تجارياً (بمعنى تقريبي)، ويمكن تعديل الميزات المستضافة أو إيقافها بإشعار معقول. ويبيّن القسم التالي ما تشمله Pro.',
           ],
+        },
+        openCore: {
+          id: 'open-core',
+          title: 'النواة المجانية وميزات Pro',
+          content: [
+            '**ينشر المطوّر النواة المجانية بترخيص MIT على [GitHub](https://github.com/slim-elephant/lm-mini)، أما ميزات Pro ونسخ المتاجر الرسمية فمغلقة.** يصف ملف README المستودع بأنه “exported snapshot” استُبدلت فيه شيفرة Pro بأجزاء بديلة، وبحسب شروط lmmini.com فإن اسم LM Mini وشعاره مملوكان ملكية خاصة.',
+          ],
+          columns: [
+            'المجال',
+            'مجاني (نواة MIT)',
+            'Pro فقط',
+          ],
+          rows: [
+            {
+              'المجال': 'الخوادم',
+              'مجاني (نواة MIT)': 'LM Studio وOllama وoMLX وJan وUnsloth',
+              'Pro فقط': 'الوصول البعيد عبر المرحّل',
+            },
+            {
+              'المجال': 'نماذج على الجهاز',
+              'مجاني (نواة MIT)': 'نماذج أولية وملف GGUF واحد مستورد',
+              'Pro فقط': 'الكتالوج الكامل وMLX وتنزيلات Hugging Face',
+            },
+            {
+              'المجال': 'الدردشة',
+              'مجاني (نواة MIT)': 'شخصيات ومجلدات ومرفقات ورؤية',
+              'Pro فقط': 'دردشة جماعية وذاكرة وتفريع',
+            },
+            {
+              'المجال': 'الصوت',
+              'مجاني (نواة MIT)': 'تحويل الكلام لنص وأصوات النظام وKokoro',
+              'Pro فقط': 'أصوات ElevenLabs وGrok',
+            },
+            {
+              'المجال': 'البحث والأدوات',
+              'مجاني (نواة MIT)': 'SearXNG وMCP',
+              'Pro فقط': 'Pro Search وقارئ URL وCode Sandbox',
+            },
+            {
+              'المجال': 'مزوّدو السحابة',
+              'مجاني (نواة MIT)': 'غير مدرجين في القائمة المجانية',
+              'Pro فقط': 'بمفتاحك: OpenRouter وMistral وGemini',
+            },
+            {
+              'المجال': 'البيانات',
+              'مجاني (نواة MIT)': 'تصدير المحادثات بصيغة PDF أو TXT',
+              'Pro فقط': 'قفل التطبيق ونسخ سحابي وتصدير Markdown',
+            },
+          ],
+          note:
+            'ملخّص من [صفحة المصدر المفتوح في lmmini.com](https://lmmini.com/open-source.html) التي قُرئت في 22 ديسمبر 2026. ما زال وصف App Store الأمريكي يذكر الدردشة الجماعية والذاكرة والتوليد في الخلفية دون وسمها بـ Pro، بينما يصف App Store الياباني وGoogle Play الوصول البعيد بأنه Pro؛ فتحقق من شاشة الاشتراك في التطبيق قبل الشراء.',
         },
         features: {
           id: 'key-features',
           title: 'الميزات التي يذكرها المطوّر',
           content: [
-            '**كل ما يلي مصدره وصف App Store وملاحظات الإصدارات، ولم يُختبر منه شيء.**',
+            '**كل ما يلي مأخوذ من وصف App Store وصفحات lmmini.com وملاحظات الإصدار، ولم يُختبر منه شيء.**',
           ],
           items: [
-            '**الدردشة.** سجل محادثات مع مجلدات وتتبّع لاستخدام السياق، وشخصيات، ودردشة جماعية مع ما يصل إلى خمسة نماذج، وذاكرة، وبحث دلالي على الجهاز عبر المحادثات، وتوليد في الخلفية.',
-            '**النماذج والخوادم.** تنزيل النماذج وتشغيلها على الجهاز، والاتصال بخوادم مخصصة برؤوس مخصصة، وإدارة نماذج LM Studio وتنزيلها من الهاتف، واستيراد المحادثات من LM Studio.',
-            '**الصوت والصور.** دردشة صوتية عبر Kokoro، وتوليد الصور عبر ComfyUI وAutomatic1111.',
-            '**الأدوات والبحث.** بحث في الويب عبر SearXNG واستدعاء أدوات MCP؛ ومنذ الإصدار 1.10.3 أصبحت أدوات MCP في LM Studio متاحة أيضاً من Siri والاختصارات.',
-            '**أجهزة Apple.** تطبيق Apple Watch منذ الإصدار 1.10.0، ودردشة Apple Intelligence منذ الإصدار 1.10.4.',
+            '**الدردشة.** سجل محادثات مع مجلدات وتتبّع لاستخدام السياق وشخصيات ودردشة جماعية مع ما يصل إلى خمسة نماذج وذاكرة وبحث دلالي على الجهاز عبر المحادثات وتوليد في الخلفية. ومنذ الإصدار 1.10.14 تتفاعل الشخصيات في الدردشة ويمكن استيراد بطاقات SillyTavern. ومنذ 1.10.4 يعرض الإعداد الخوادم التي يجدها على شبكة Wi-Fi ويمكن للدردشة استخدام نمط الفقاعات أو العرض الكامل.',
+            '**النماذج والخوادم.** تنزيل النماذج وتشغيلها على الجهاز، والاتصال بخوادم مخصصة برؤوس مخصصة، وإدارة نماذج LM Studio وتنزيلها من الهاتف، واستيراد المحادثات من LM Studio. أضاف الإصدار 1.10.7 اتصال Wi-Fi مباشراً بجهاز Mac، وأضاف 1.10.10 استيراد نموذج GGUF أو MLX واحد خاص بك في أي خطة. ومنذ 1.10.3 تُحفظ مفاتيح API والرموز ورؤوس الخادم في Keychain أو Keystore.',
+            '**الصوت والصور.** دردشة صوتية عبر Kokoro وأصوات Piper الألمانية والروسية منذ 1.10.3 وتوليد صور عبر ComfyUI وAutomatic1111.',
+            '**الأدوات والبحث.** بحث على الويب عبر SearXNG واستدعاء أدوات MCP؛ ومنذ الإصدار 1.10.3 تتوفر أدوات MCP في LM Studio من Siri والاختصارات، ومنذ 1.11.0 يتصفح وضع Task الويب لإنجاز مهمة.',
+            '**الأجهزة.** تطبيق Apple Watch منذ الإصدار 1.10.0، ودردشة Apple Intelligence منذ الإصدار 1.10.4 على أجهزة iOS 26 وmacOS 26 المدعومة، وتطبيق Android.',
           ],
-          note: 'النسخة المثبّتة هي المرجع النهائي لما يعمل فعلاً.',
+          note: 'النسخة المثبّتة هي المرجع النهائي لما يعمل.',
         },
         privacy: {
           id: 'privacy',
-          title: 'سياسة الخصوصية وتدفق البيانات',
+          title: 'سياسات الخصوصية وتدفق البيانات',
           content: [
-            '**تقول سياسة الخصوصية إن التطبيق لا يجمع بيانات شخصية ولا يخزّنها ولا ينقلها إلى خوادم خارجية أو أطراف ثالثة، وإن كل المعالجة تجري بين جهازك وخادم LM Studio المحلي لديك.** وتذكر أن سجل المحادثات والإعدادات وتفاصيل الاتصال بالخادم تُخزَّن على الجهاز، ولا تسمّي أي خدمات تحليلات أو إعلانات.',
-            'آخر تحديث للسياسة كان في 16 أغسطس 2025، أي قبل الإصدار الأول بخمسة أسابيع، ولا تذكر النماذج على الجهاز ولا Ollama ولا Jan AI ولا oMLX ولا LM Mini Connect ولا مزوّدي API السحابية ولا النسخ الاحتياطية السحابية المشفّرة. وتقول بطاقة الخصوصية في App Store “لا تُجمع بيانات” مع ملاحظة أن Apple لم تتحقق منها؛ وتضيف الصفحة أن الطلبات إلى مزوّدي السحابة الاختياريين تذهب إلى المزوّد الذي تختاره.',
+            '**لدى LM Mini سياستا خصوصية بتاريخين مختلفين، وتصف بطاقة الخصوصية في App Store التطبيق بأنه “Data Not Collected” بحسب إقرار المطوّر.**',
+            'تقول السياسة المرتبطة من App Store (neuro9.net، بتاريخ 16 أغسطس 2025) إن التطبيق لا يجمع بيانات شخصية ولا يخزّنها ولا ينقلها إلى خوادم خارجية أو أطراف ثالثة، وإن كل المعالجة تجري بين جهازك وخادم LM Studio المحلي، وإنه لا توجد خدمات تحليلات أو إعلانات من أطراف ثالثة. وهي أسبق من النماذج على الجهاز وOllama والوصول البعيد ومزوّدي السحابة.',
+            'تقول سياسة lmmini.com (بتاريخ 6 أكتوبر 2026) إن المحادثات تبقى محلية افتراضياً وإن الدردشة العادية تذهب إلى الخادم الذي تُعدّه لا إلى خادم تابع لـ LM Mini. وتقول إن المرحّل يمرّر حزماً مشفّرة ولا يخزّن المحادثات، وإن مزامنة iCloud والنسخة الاحتياطية المشفّرة بعبارة مرور خاصة بك اختياريتان. وتضيف أن تطبيقات المتاجر قد تتصل بـ Google Firebase بمعرّف حساب مجهول وأحداث Firebase Analytics مثل فتح التطبيق والمنصة ومشاهدات شاشة الاشتراك وأول عملية شراء، “وليس نص المحادثات أو الأوامر” (بمعنى تقريبي)، وإن النسخ المبنية من الشيفرة المصدرية تأتي دون إعداد Firebase.',
+            'ويقول قسم “أمان البيانات” في Google Play، بحسب إقرار المطوّر، إنه لا تُجمع بيانات ولا تُشارك مع أطراف ثالثة.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'التطبيق مغلق المصدر، لذا لا يمكن التحقق من هذه العبارات في الشيفرة، ولم تفحص PromptQuorum حركة الشبكة. على من يستخدم واجهات API السحابية أو LM Mini Connect أو النسخ الاحتياطية السحابية أن يتأكد داخل التطبيق من البيانات التي تغادر الجهاز.',
+                'شيفرة النواة علنية، لكن ميزات Pro ونسخ المتاجر مغلقة، ولم تفحص PromptQuorum حركة الشبكة. تذكر سياسة lmmini.com أداة Firebase Analytics بينما تقول بطاقة App Store “Data Not Collected”، ولا تستطيع هذه المراجعة تحديد كيف يجتمع الأمران. على من يستخدم مزوّدي السحابة أو الوصول البعيد أو النسخ الاحتياطية أن يتحقق داخل التطبيق من البيانات التي تغادر الجهاز.',
             },
           ],
         },
@@ -2409,22 +3147,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'who-should-use',
           title: 'لمن يناسب',
           items: [
-            '**مستخدمو iPhone وiPad الذين يشغّلون بالفعل LM Studio أو Ollama أو Jan AI أو oMLX.** يغطي تطبيق واحد الخادم المنزلي، ونماذج الهاتف عندما تكون بعيداً عنه.',
-            '**من يريد تجربة نماذج على الجهاز دون خادم.** نزّل نموذجاً أو استخدم Apple Intelligence على الأجهزة المدعومة.',
+            '**مستخدمو iPhone وiPad وAndroid الذين يشغّلون LM Studio أو Ollama أو Jan AI أو oMLX بالفعل.** يغطي تطبيق واحد الخادم المنزلي، وعند الابتعاد عنه نماذج الهاتف.',
+            '**من يريد تجربة النماذج على الجهاز دون خادم.** نزّل نموذجاً أولياً أو استخدم Apple Intelligence على الأجهزة المدعومة.',
             '**مستخدمو ComfyUI أو Automatic1111 أو أدوات MCP** الذين يريدونها داخل عميل دردشة على الهاتف.',
+            '**القرّاء الذين يريدون الاطلاع على الشيفرة.** النواة المجانية على GitHub بترخيص MIT.',
           ],
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
           title: 'ما لم نتمكن من التحقق منه',
           items: [
-            '**السلوك في الاستخدام الفعلي.** لم تقِس هذه المراجعة زمن الإجابات ولم تختبر الاستخدام دون اتصال ولم تقس البطارية والتخزين.',
-            '**بيئة التشغيل والنماذج على الجهاز.** لا تذكر الصفحة محرك استدلال ولا قائمة نماذج ولا حاجة تخزينية لوضع الجهاز.',
-            '**طريقة عمل LM Mini Connect.** تقول الصفحة إنه مشفّر بمفتاح تتحكم فيه؛ ولا تصف المسار الذي تسلكه الحركة.',
-            '**ما تفتحه الفئة المدفوعة.** لا تفصل الصفحة الميزات المجانية عن المدفوعة.',
-            '**صعوبات الإعداد.** يصف تقييمان عامان في App Store مشكلات: أحدهما يفيد بأن iOS لم يطلب قط الإذن بالوصول إلى الشبكة المحلية (مارس 2026)، والآخر يقول إن تطبيقاً مساعداً لسطح المكتب مطلوب، وهو ما ينفيه المطوّر (يوليو 2026).',
-            '**الشيفرة المصدرية ونسخة Mac.** التطبيق مغلق المصدر ولم يُعثر على مستودع عام، ولا تذكر الصفحة ما إذا كانت نسخة Mac أصلية أم تطبيق iPad يعمل على Mac.',
-            '**اللغات.** تعرض الصفحة الإنجليزية لغةً وحيدة، مع أن ملاحظات الإصدارات تذكر أصواتاً ألمانية وروسية.',
+            '**السلوك العملي.** لم تقِس هذه المراجعة زمن الإجابة ولم تختبر الاستخدام دون اتصال ولم تقِس البطارية والتخزين.',
+            '**أي نسخة تقفل أي ميزة.** لم تتحقق PromptQuorum من ميزات Pro التي تقفلها تطبيقات المتاجر. كما تعطي المصادر أعداداً مختلفة للنماذج الأولية المجانية: يقول README على GitHub ستة، وتقول صفحات التوثيق والتنزيل والمصدر المفتوح في lmmini.com أربعة، وتقول صفحة Getting started ستة.',
+            '**المرحّل البعيد والتحليلات.** تصف سياسة lmmini.com مرحّلاً مشفّراً وأداة Firebase Analytics دون نص المحادثات. لم تختبر PromptQuorum المسار ولا التشفير، وتقول بطاقة App Store “Data Not Collected”.',
+            '**صعوبات الإعداد وشكاوى جدار الدفع.** تصف مراجعات App Store مشكلات: لم يطلب iOS قط الوصول إلى الشبكة المحلية (9 مارس 2026)؛ وأن تطبيق سطح مكتب مساعداً مطلوب، وهو ما يصفه المطوّر بأنه غير صحيح (15 يوليو 2026)؛ وأن التطبيق مليء بتنبيهات الاشتراك، ويرد المطوّر بأن الدردشة مع LM Studio مجانية (10 أغسطس 2026). وتقول مراجعات Google Play إن النماذج المحلية خلف جدار دفع، وهو ما ينفيه المطوّر (6 أكتوبر 2026)، وإن Pro مرتفع السعر (4 نوفمبر 2026).',
+            '**نسخة Mac.** تغطي صفحة App Store أجهزة iPhone وiPad وMac، بينما يذكر lmmini.com أن LM Mini Home هو التنزيل الرئيسي لـ Mac؛ ولم تقارن PromptQuorum بينهما.',
+            '**اللغات.** يذكر App Store الإنجليزية فقط، ويذكر README الإنجليزية والألمانية والإسبانية والفرنسية والروسية والصينية، وأضاف الإصدار 1.11.1 الدنماركية والإسبرانتو.',
+            '**الوصول مدى الحياة.** تربطه الشروط بالمدة التي يعرض فيها المطوّر التطبيق ويصونه تجارياً.',
           ],
         },
         vsAlternatives: {
@@ -2439,10 +3178,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           rows: [
             {
+              'التطبيق': '[Locally AI](/ar/power-local-llm/locally-ai-review)',
+              'المنصات': 'iOS وmacOS',
+              'السعر / الترخيص': 'مجاني / مغلق المصدر',
+              'الفرق الرئيسي': 'تطبيق LM Studio الرسمي للجوال، مع LM Link (معاينة) إلى Mac',
+            },
+            {
+              'التطبيق': '[Chapper](/ar/power-local-llm/chapper-review)',
+              'المنصات': 'iOS',
+              'السعر / الترخيص': 'مجاني جزئياً / مغلق المصدر',
+              'الفرق الرئيسي': 'عميل لخوادم LM Studio وOllama والخوادم المتوافقة مع OpenAI',
+            },
+            {
               'التطبيق': '[Enchanted](/ar/power-local-llm/enchanted-review)',
               'المنصات': 'iOS وmacOS',
               'السعر / الترخيص': 'مجاني / Apache 2.0',
-              'الفرق الرئيسي': 'عميل لـ Ollama فقط دون نماذج خاصة به',
+              'الفرق الرئيسي': 'عميل Ollama فقط دون نماذج خاصة به',
             },
             {
               'التطبيق': '[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)',
@@ -2460,11 +3211,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'التطبيق': '[AnythingLLM Mobile](/ar/power-local-llm/anythingllm-mobile-review)',
               'المنصات': 'iOS وAndroid',
               'السعر / الترخيص': 'مجاني / MIT',
-              'الفرق الرئيسي': 'وصول عن بُعد إلى مساحة AnythingLLM المحلية لديك',
+              'الفرق الرئيسي': 'وصول بعيد إلى مساحة AnythingLLM المحلية',
             },
           ],
           note:
-            'تتغير تفاصيل المنافسين كثيراً؛ تأكد من السعر والترخيص والمنصات الحالية في صفحة كل تطبيق.',
+            'تلخّص الصفوف مراجعات PromptQuorum المرتبطة، وقد قرأت كل منها صفحة التطبيق الخاصة به؛ وتتغير تفاصيل المنافسين كثيراً، فتحقق من السعر والترخيص والمنصات الحالية في صفحة كل تطبيق. LM Link في مرحلة المعاينة ويتطلب حساب LM Studio بحسب [مدونة LM Studio](https://lmstudio.ai/blog/locally-lm-link) التي قُرئت في 22 ديسمبر 2026.',
         },
         faq: {
           id: 'faq',
@@ -2473,17 +3224,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               q: 'هل يعمل LM Mini على Android؟',
               a:
-                'لم يُعثر على نسخة Android؛ وتغطي الصفحة أجهزة iPhone وiPad وMac وApple Watch وApple Vision فقط.',
+                'نعم. يوفّر المطوّر تطبيق Android على Google Play لنظام Android 7.0 أو أحدث. وفي 22 ديسمبر 2026 عرضت الصفحة تقييم 3.7 من 50 مراجعة وتنزيلات “1K+” وتحديثاً بتاريخ 18 ديسمبر 2026.',
+            },
+            {
+              q: 'هل LM Mini مفتوح المصدر؟',
+              a:
+                'جزئياً بحسب المطوّر. النواة المجانية على GitHub بترخيص MIT. وتقول صفحات lmmini.com إن ميزات Pro واسم LM Mini وشعاره والخدمات المستضافة في نسخ المتاجر الرسمية مملوكة ملكية خاصة.',
+            },
+            {
+              q: 'كيف أربط LM Mini بـ LM Studio؟',
+              a:
+                'بحسب توثيق lmmini.com افتح Developer في LM Studio وشغّل الخادم وفعّل “Serve on Local Network” ثم أدخل http://<عنوان IP لحاسوبك>:1234 في LM Mini. يجب أن يكون الهاتف والحاسوب على شبكة Wi-Fi نفسها؛ وقد تحجب شبكات الضيوف الاتصال، ولا يعمل “localhost” على الهاتف. ويستخدم Ollama المنفذ 11434.',
+            },
+            {
+              q: 'كيف يقارن LM Mini بـ Locally AI وLM Link؟',
+              a:
+                'Locally AI هو تطبيق LM Studio نفسه للجوال، ويربطه LM Link، الذي أُعلن في 4 يونيو 2026، بحاسوبك بتشفير من طرف إلى طرف؛ وتصفه LM Studio بأنه معاينة تتطلب حساب LM Studio. وبحسب صفحته يتصل LM Mini أيضاً بـ Ollama وJan AI وoMLX ويبيع فئة Pro. اطّلع على [مراجعة Locally AI](/ar/power-local-llm/locally-ai-review).',
             },
             {
               q: 'ما هي دردشة Apple Intelligence في LM Mini؟',
               a:
-                'أُضيفت في الإصدار 1.10.4 وتدردش مع النموذج المدمج في الجهاز دون تنزيل، على أجهزة iOS 26 وmacOS 26 المدعومة. وهي منفصلة عن النماذج المنزّلة وعن خادمك الخاص.',
-            },
-            {
-              q: 'أين يخزّن LM Mini مفاتيح API؟',
-              a:
-                'تقول ملاحظات الإصدار 1.10.3 إن مفاتيح API والرموز ورؤوس الخادم تُحفظ الآن في Keychain / Keystore بدلاً من الإعدادات العادية.',
+                'أُضيفت في الإصدار 1.10.4، وتدردش دون تنزيل مع النموذج المدمج في الجهاز على أجهزة iOS 26 وmacOS 26 المدعومة. وهي منفصلة عن النماذج المنزّلة وعن خادمك الخاص.',
             },
           ],
         },
@@ -2491,29 +3252,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'الخلاصة',
           content:
-            'LM Mini عميل غني بالميزات ومحدَّث باستمرار لـ iPhone وiPad، يتعامل مع “المحلي” كطيف: نماذج على الهاتف، ونماذج على حاسوبك الخاص، ومسار بعيد إليه، وواجهات API سحابية اختيارية. حدوده هي الشيفرة المغلقة، وسياسة خصوصية تصف اتصال LM Studio وحده، وخدمة وصول بعيد دون شرح. يناسب القراء الذين يشغّلون بالفعل LM Studio أو Ollama أو Jan AI؛ ومن يحتاج تطبيقاً مفتوح المصدر يعمل كلياً على الجهاز فليقارن [Private Mind](/ar/power-local-llm/private-mind-review) أو [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).',
+            'LM Mini عميل دردشة غني بالميزات لأجهزة iPhone وiPad وAndroid وMac، ويتعامل مع “المحلي” بوصفه طيفاً: نماذج على الهاتف ونماذج على حاسوبك الخاص ومسار بعيد إليه وواجهات سحابية اختيارية. ويُظهر سجل إصدارات App Store 25 إصداراً بين 8 سبتمبر و20 ديسمبر 2026. ومما يحسب له بحسب المصادر نواة MIT علنية وفصل موثّق بين Free وPro. أما حدوده فميزات Pro ونسخ المتاجر المغلقة، وسياسة خصوصية مرتبطة من App Store يعود تاريخها إلى أغسطس 2025، وذكر Firebase Analytics بجانب بطاقة “Data Not Collected”، ومراجعات تذكر صعوبات الإعداد وجدار الدفع. يناسب من يشغّل LM Studio أو Ollama أو Jan AI بالفعل؛ ومن يريد تطبيقاً مفتوح المصدر بالكامل على الجهاز فليقارن [Private Mind](/ar/power-local-llm/private-mind-review) أو [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)، ومن يريد تطبيق LM Studio نفسه للجوال فليقرأ [مراجعة Locally AI](/ar/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
           title: 'المصادر',
           items: [
-            '[LM Mini على App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — الوصف وسجل الإصدارات والمشتريات داخل التطبيق وبطاقة الخصوصية والتقييمات، بتاريخ 24 أكتوبر 2026.',
-            '[سياسة الخصوصية لـ LM Mini](https://neuro9.net/LMMini/privacy.html) — معالجة البيانات؛ آخر تحديث: 16 أغسطس 2025.',
-            '[بيانات استعلام Apple عن LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — الإصدار وتواريخ الصدور والأجهزة المدعومة وحجم الملف، بتاريخ 24 أكتوبر 2026.',
-            '[LM Mini على SiliconShelf](https://siliconshelf.app/apps/lm-mini/) — ملخص من دليل تابع لجهة خارجية يصنّف التطبيق بوسمَي “on-device” و“offline” حسب الكلمات المفتاحية ويذكر أنه لم يختبره.',
+            '[LM Mini على App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) — الوصف وسجل الإصدارات والمشتريات داخل التطبيق وبطاقة الخصوصية والتقييمات والمراجعات، قُرئت في 22 ديسمبر 2026؛ وقُرئت أيضاً متاجر ألمانيا وفرنسا وإسبانيا واليابان وكوريا والبرازيل للأسعار ونصوص الصفحات.',
+            '[بيانات البحث من Apple عن LM Mini](https://itunes.apple.com/lookup?id=6751125309&country=us) — الإصدار وتواريخ الصدور والأجهزة المدعومة وحجم الملف، قُرئت في 22 ديسمبر 2026.',
+            '[LM Mini على Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ar) — الصفحة وقسم “أمان البيانات” والمراجعات، قُرئت في 22 ديسمبر 2026.',
+            '[صفحة المصدر المفتوح في lmmini.com](https://lmmini.com/open-source.html) — النواة المجانية مقابل ميزات Pro ونطاق الترخيص، قُرئت في 22 ديسمبر 2026.',
+            '[سياسة الخصوصية في lmmini.com](https://lmmini.com/privacy.html) (بتاريخ 6 أكتوبر 2026) و[الشروط](https://lmmini.com/terms.html) — تدفق البيانات وFirebase والمرحّل وصياغة الوصول مدى الحياة، قُرئت في 22 ديسمبر 2026.',
+            '[صفحة التنزيل في lmmini.com](https://lmmini.com/download.html) و[توثيق البدء](https://lmmini.com/docs/getting-started.html) — المنصات وتنزيلات Mac وWindows وخطوات الاتصال بـ LM Studio، قُرئت في 22 ديسمبر 2026.',
+            '[LM Mini على GitHub](https://github.com/slim-elephant/lm-mini) — README والترخيص والإصدارات، قُرئت في 22 ديسمبر 2026.',
+            '[سياسة خصوصية LM Mini على neuro9.net](https://neuro9.net/LMMini/privacy.html) — السياسة المرتبطة من App Store؛ بتاريخ 16 أغسطس 2025.',
+            '[LM Link على iPhone وiPad (مدونة LM Studio)](https://lmstudio.ai/blog/locally-lm-link) — Locally AI وLM Link، قُرئت في 22 ديسمبر 2026.',
           ],
         },
         relatedReading: {
           id: 'related-reading',
           title: 'قراءات ذات صلة',
           items: [
-            '[مراجعة Enchanted](/ar/power-local-llm/enchanted-review) — عميل Ollama مجاني بترخيص Apache 2.0 لـ iPhone وMac.',
-            '[مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — عميل دردشة مجاني ومفتوح المصدر على الجهاز لنظامَي iOS وAndroid.',
-            '[مراجعة Private Mind](/ar/power-local-llm/private-mind-review) — تطبيق دردشة مجاني دون اتصال بترخيص MIT لـ iPhone وAndroid.',
-            '[مراجعة AnythingLLM Mobile](/ar/power-local-llm/anythingllm-mobile-review) — عميل جوال لمساحة AnythingLLM المحلية.',
+            '[مراجعة Locally AI](/ar/power-local-llm/locally-ai-review) — تطبيق LM Studio الرسمي للجوال، مع LM Link إلى حاسوبك.',
+            '[مراجعة Chapper](/ar/power-local-llm/chapper-review) — عميل مجاني جزئياً لأجهزة iPhone وiPad لخوادم LM Studio وOllama.',
+            '[مراجعة Enchanted](/ar/power-local-llm/enchanted-review) — عميل Ollama مجاني بترخيص Apache 2.0 لأجهزة iPhone وMac.',
+            '[مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — عميل دردشة مجاني ومفتوح المصدر على الجهاز لأنظمة iOS وAndroid.',
+            '[مراجعة Private Mind](/ar/power-local-llm/private-mind-review) — تطبيق دردشة دون اتصال مجاني بترخيص MIT لأجهزة iPhone وAndroid.',
+            '[مراجعة AnythingLLM Mobile](/ar/power-local-llm/anythingllm-mobile-review) — عميل للجوال لمساحة AnythingLLM المحلية.',
             '[مراجعة LM Studio](/ar/power-local-llm/lm-studio-review) — تطبيق سطح المكتب الذي يتصل به LM Mini.',
-            '[مراجعة Ollama](/ar/power-local-llm/ollama-review) — خادم النماذج المحلي الذي يستطيع LM Mini استخدامه.',
-            '[أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — استعراض أوسع لتطبيقات iPhone.',
+            '[مراجعة Ollama](/ar/power-local-llm/ollama-review) — خادم النماذج المحلي الذي يمكن لـ LM Mini استخدامه.',
+            '[أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — الدليل الأوسع لأجهزة iPhone.',
             '[مراجعة Phantasm](/ar/power-local-llm/phantasm-review) — عميل دردشة مجاني لـ iPhone لخادم Ollama أو vLLM أو llama.cpp الخاص بك، دون حساب بحسب المطوّر.',
           ],
         },
@@ -2523,52 +3291,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       freshness_tier: 'semi_annual',
       publishDate: '2026-10-24',
-      dateModified: '2026-10-24',
-      next_refresh_due: '2027-04-24',
+      dateModified: '2026-12-22',
+      next_refresh_due: '2027-06-22',
       theme: 'Mobile & Edge LLMs',
       heroImage: '/images/lm-mini-review-hero-zh.webp',
       title: 'LM Mini 评测：支持设备端与家用服务器 AI 的 iPhone 聊天应用',
       seoTitle: 'LM Mini 评测：设备端与家用服务器 AI 应用',
       intro:
-        'LM Mini 是开发者 Sultan Haider 推出的免费聊天应用，适用于 iPhone、iPad 和 Mac。根据 App Store 页面，它可以在设备上运行模型，连接你自己电脑上的 LM Studio、Ollama、Jan AI 或 oMLX，也可以远程访问那台电脑。本评测基于 2026 年 10 月 24 日查看的商店页面和开发者的隐私政策。',
+        'LM Mini 是开发者 Sultan Haider 推出的免费聊天应用，适用于 iPhone、iPad、Android 和 Mac。根据其 App Store 页面，它可以在设备上运行模型，可以连接你自己电脑上的 LM Studio、Ollama、Jan AI 或 oMLX，也可以远程访问那台电脑。开发者以 MIT 许可证发布核心部分，Pro 功能不公开。1.11.1 版于 2026 年 12 月 20 日发布。本评测基于各应用商店页面、开发者的网站和 GitHub 仓库以及两份隐私政策，均于 2026 年 12 月 22 日读取。',
       metaDescription:
-        'LM Mini 评测：免费的 iPhone 和 iPad 聊天应用，支持设备端模型、LM Studio 与 Ollama 连接及远程访问。聊天在哪里运行，隐私政策怎么说。',
+        'LM Mini 评测：适用于 iPhone、iPad、Android 和 Mac 的聊天应用，支持设备端模型以及与 LM Studio、Ollama 的连接。MIT 核心、Pro 档位与隐私政策对比。',
       twitterDescription:
-        'LM Mini 评测：一款免费、闭源的 iPhone 和 iPad 聊天应用，把设备端模型、你自己的 LM Studio 或 Ollama 服务器和可选云端 API 结合在一起。聊天究竟在哪里运行，哪些内容尚未核实。',
+        'LM Mini 评测：一款把设备端模型、你自己的 LM Studio 或 Ollama 服务器和可选云端 API 结合起来的聊天应用。据开发者称核心采用 MIT 许可证，Pro 功能不公开。你的聊天在哪里运行，哪些内容未核实。',
       audience:
-        '想知道 LM Mini 是否真正本地化、哪些模式能让聊天留在自己硬件上、以及来源确认了什么又没有确认什么的 iPhone 和 iPad 用户。',
-      readTime: '阅读约6分钟',
+        '想知道 LM Mini 是否真的在本地运行、哪些模式会把聊天留在自己硬件上、哪些部分开源、哪些需要 Pro，以及资料能证实和不能证实什么的 iPhone、iPad 和 Android 用户。',
+      readTime: '阅读约8分钟',
       educationalLevel: 'Beginner',
       affiliateDisclosure: false,
       primaryTerm: 'LM Mini 评测',
       targetKeywords: [
-        'lm mini 应用评测',
+        'lm mini 评测',
         'lm mini iphone',
+        'lm mini android',
+        'lm mini 开源',
+        'lm mini pro',
         'lm studio iphone 应用',
-        'ollama iphone 客户端',
+        'iphone ollama 客户端',
         '设备端 ai 聊天 ios',
         'lm mini connect',
-        'lm mini 对比 enchanted',
+        'lm mini vs enchanted',
       ],
       current_models_mentioned: [],
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
+        'Android',
         'Mac',
       ],
       leadAnswerBlock:
-        '**LM Mini 是一款闭源的 iPhone 和 iPad 聊天应用，把设备端模型与你自己电脑上的 LM Studio、Ollama、Jan AI 或 oMLX 连接结合在一起。** **它的隐私政策写于 2025 年 8 月，只描述了与 LM Studio 的连接，因此在发送敏感聊天内容前，请先确认应用现在的实际行为。**',
+        '**LM Mini 是适用于 iPhone、iPad、Android 和 Mac 的聊天应用，可在设备上运行模型，或连接你自己电脑上的 LM Studio、Ollama 或 Jan AI。** **开发者称其核心为开源（MIT），Pro 功能不公开。**',
       quickAnswerTop: {
         zh: {
           question: 'LM Mini 会把我的聊天留在自己的设备上吗？',
           answer:
-            '根据页面说明，大体上会：设备端模型下载后无需联网，连接模式只与你自己运行的电脑通信。可选的云端 API 会把请求发给你选择的服务商。以上内容均未经测试。',
+            '根据页面说明和开发者的政策，普通聊天留在设备上，或发送到你自己设置的电脑。例外包括你添加的云端服务商、远程中继和 Firebase 分析；PromptQuorum 没有测试其中任何一项。',
           bullets: [
-            '在 [App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) 免费下载，需要 iOS 或 iPadOS 16.0 及以上、macOS 14.0 及以上。',
-            '自 1.10.4 版起，在支持的 iOS 26 和 macOS 26 设备上可使用无需下载的 Apple Intelligence 聊天。',
-            '付费档位以应用内购买出售：按月、按年或买断。',
+            '在 [App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) 和 [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=zh_CN) 免费下载，Pro 档位以应用内购买出售。',
+            '最新版本为 1.11.1，发布于 2026 年 12 月 20 日（App Store 版本记录，2026 年 12 月 22 日读取）。',
+            '据开发者称，核心在 [GitHub](https://github.com/slim-elephant/lm-mini) 上采用 MIT 许可证；Pro 功能和商店版本不公开。',
           ],
-          updatedDate: '2026-10',
+          updatedDate: '2026-12',
         },
       },
       toc: [
@@ -2591,6 +3363,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           label: '价格',
           anchor: 'pricing',
+        },
+        {
+          label: '免费核心与 Pro 功能',
+          anchor: 'open-core',
         },
         {
           label: '开发者列出的功能',
@@ -2638,25 +3414,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               type: 'one-sentence',
               text:
-                'LM Mini 是一款闭源的 iPhone、iPad 和 Mac 聊天应用，可以在设备上运行模型、连接你自己电脑上的模型服务器，或远程访问那台电脑。',
+                'LM Mini 是适用于 iPhone、iPad、Android 和 Mac 的聊天应用，可以在设备上运行模型、连接你自己电脑上的模型服务器，或远程访问那台电脑；开发者以 MIT 许可证将免费核心作为开源发布。',
             },
             {
               type: 'plain-terms',
               text:
-                '从 App Store 安装后选择一种模式：把模型下载到手机、让应用连接你网络中的 LM Studio、Ollama、Jan AI 或 oMLX，或使用开发者的远程服务。OpenAI 等云端服务商是可选的附加项。',
+                '你从 App Store 或 Google Play 安装后选择一种模式：把模型下载到手机、让应用指向你网络中的 LM Studio、Ollama、Jan AI 或 oMLX，或使用开发者的远程服务（Pro）。OpenRouter 等云端服务商是需要自己密钥的可选附加项。',
             },
           ],
           items: [
-            '开发者：Sultan Haider，首个版本发布于 2025 年 9 月 20 日；1.10.4 版发布于 2026 年 10 月 19 日，页面显示自 2026 年 7 月起共有 25 次发布。',
-            '口碑：美国 App Store 显示 152 个评分、平均 4.5 星，规模不大但确有记录。',
-            '平台：iOS 和 iPadOS 16.0 及以上、macOS 14.0 及以上，另有 Apple Watch 应用；未发现 Android 版本。',
-            '网站：页面没有链接到开发者网站，找到的唯一公开开发者页面是隐私政策。',
+            '开发者：Sultan Haider；App Store 显示“© 2026 Neuro9”。首个版本发布于 2025 年 9 月 20 日，项目最近一次更新是 2026 年 12 月 20 日的 1.11.1 版，依据是 2026 年 12 月 22 日读取的 App Store 版本记录。',
+            '影响范围：2026 年 12 月 22 日，美国 App Store 显示 173 个评分、4.4 星，Google Play 显示 50 条评价、3.7 分，下载量“1K+”。',
+            '平台：据 App Store，支持 iOS 和 iPadOS 16.0 及以上、macOS 14.0 及以上、watchOS 10.0 及以上；据 lmmini.com，支持 Android 7.0 及以上；Windows 和 Linux 仅通过配套中继使用。',
+            '源代码：核心在 GitHub 上采用 MIT 许可证；据开发者称，Pro 功能和官方商店版本包含不公开的组件。',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                '本评测基于 2026 年 10 月 24 日查看的 App Store 页面、Apple 的查询数据和开发者的隐私政策。未进行实际使用、网络检查或基准测试。',
+                '本评测基于七个商店的 App Store 页面、Google Play 页面、开发者网站 lmmini.com（开源页面、隐私政策、条款、文档）、GitHub README 以及 neuro9.net 上较早的隐私政策，均于 2026 年 12 月 22 日读取。评测没有实际使用、网络抓包或基准测试，也没有征求开发者的意见。',
             },
           ],
         },
@@ -2664,24 +3440,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'what-is-lm-mini',
           title: 'LM Mini 是什么？',
           content: [
-            '**LM Mini 是适用于 Apple 设备的聊天客户端，可连接本地和远程语言模型。** 美国 App Store 的副标题是 “AI Chat for Ollama & LM Studio”，说明文字称这是一款同时覆盖“手机端模型和你的桌面本地环境”的应用。',
-            '开发者标注为 Sultan Haider；App Store 未显示公司名称或网站，页面也没有提到与 LM Studio、Ollama、Jan AI 或 oMLX 的任何关联。',
+            '**LM Mini 是适用于 Apple 设备和 Android 的聊天客户端，可连接本地和远程语言模型。** 美国 App Store 将其列为“LM Mini for Ollama & LM Studio”，副标题是“Private Offline AI Chat”，这是开发者自己的措辞；说明文字称这是一款同时覆盖“phone-side models and your desktop local setup”的应用。',
+            '开发者标注为 Sultan Haider。页面没有提到与 LM Studio、Ollama、Jan AI 或 oMLX 的任何关联，lmmini.com 的条款和隐私政策也没有写明公司所在国家。',
           ],
         },
         whereItRuns: {
           id: 'where-it-runs',
           title: '你的聊天在哪里运行',
           content: [
-            '**LM Mini 是混合型而非纯本地：页面描述了四条路径，聊天在哪里运行取决于你选择的模式。**',
+            '**LM Mini 是混合式的，而不是纯本地：页面描述了三种模式，聊天在哪里运行取决于你选择的模式。**',
           ],
           items: [
-            '**在手机上。** 下载模型后即可无网络聊天。页面指出，手机端模型比托管模型小，速度取决于设备。Apple Intelligence 聊天使用设备内置模型，无需下载。',
-            '**在你自己的电脑上。** 应用通过 Wi‑Fi 或 USB 连接 LM Studio、Ollama、Jan AI 或 oMLX；此时模型运行在那台电脑上，而不是手机上。',
-            '**通过 LM Mini Connect。** 一种在外出时访问自己电脑的远程模式，“用你的密钥加密”。流量如何中转没有说明。',
-            '**在云端（如果你添加）。** OpenAI、OpenRouter、Mistral、DeepSeek 和 Google Gemini 等可选 API 服务商会收到你的请求，通过 SearXNG 的网页搜索会把查询发送到搜索服务器。此外还有可选的加密云备份。',
+            '**在手机上。** 你下载模型后无需联网即可聊天。页面称手机上的模型比托管模型小，速度取决于设备。Apple Intelligence 聊天使用设备内置的模型。据 lmmini.com，更大的模型和 MLX 模型需要 Pro。',
+            '**在你自己的电脑上。** 应用通过 Wi-Fi 或 USB 连接 LM Studio、Ollama、Jan AI 或 oMLX，lmmini.com 还提到 Unsloth。此时模型运行在那台电脑上，而不是手机上。',
+            '**通过 LM Mini Connect 或 Home 远程访问。** 页面称远程访问“用你的密钥加密”。lmmini.com 的政策称中继转发加密数据包且不存储聊天；lmmini.com 将远程访问列为 Pro。',
+            '**在云端（如果你添加）。** 据 lmmini.com，OpenRouter、Mistral、DeepSeek 和 Gemini 等云端服务商可使用你自己的密钥（Pro）。通过 SearXNG 的网页搜索会把查询发送到搜索服务器，iCloud 同步和加密备份是可选的。',
           ],
-          note:
-            'SiliconShelf 目录通过关键词给 LM Mini 打上 “on-device” 和 “offline” 标签，并表示未做测试；本评测同样没有测试。',
         },
         getIt: {
           id: 'get-it',
@@ -2697,57 +3471,132 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 '[App Store](https://apps.apple.com/us/app/lm-mini/id6751125309)（免费下载，iOS 或 iPadOS 16.0 及以上）',
             },
             {
+              '平台': 'Apple Watch',
+              '获取方式': '同一 App Store 页面（watchOS 10.0 及以上）',
+            },
+            {
+              '平台': 'Android',
+              '获取方式':
+                '[Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=zh_CN)（据 lmmini.com，Android 7.0 及以上）',
+            },
+            {
               '平台': 'Mac',
-              '获取方式': '同一个 App Store 页面（macOS 14.0 及以上）；页面未说明是否为原生 Mac 版本',
+              '获取方式':
+                '[LM Mini Home](https://lmmini.com/download.html) 或同一 App Store 页面（macOS 14.0 及以上）',
+            },
+            {
+              '平台': 'Windows 和 Linux',
+              '获取方式': '仅用于远程访问的 Connect 配套程序，据 lmmini.com',
+            },
+            {
+              '平台': '源代码',
+              '获取方式': '[GitHub](https://github.com/slim-elephant/lm-mini)（MIT 许可证，仅核心）',
             },
             {
               '平台': '网站',
-              '获取方式': '未找到官方网站；App Store 页面也没有链接',
+              '获取方式': '[lmmini.com](https://lmmini.com/)，App Store 页面未链接',
             },
             {
-              '平台': '隐私政策',
+              '平台': '隐私政策（网站）',
+              '获取方式': '[lmmini.com 政策](https://lmmini.com/privacy.html)（日期为 2026 年 10 月 6 日）',
+            },
+            {
+              '平台': '隐私政策（App Store）',
               '获取方式':
-                '[LM Mini 隐私政策](https://neuro9.net/LMMini/privacy.html)（最后更新于 2025 年 8 月 16 日）',
+                '[neuro9.net 政策](https://neuro9.net/LMMini/privacy.html)（日期为 2025 年 8 月 16 日）',
             },
           ],
           note:
-            '评测版本：1.10.4，发布于 2026 年 10 月 19 日。连接模式需要电脑上运行 LM Studio、Ollama、Jan AI 或 oMLX。1.10.4 的更新说明包括 Apple Intelligence 聊天、能显示 Wi‑Fi 中已发现服务器的更简单设置、气泡与全宽聊天样式可选，以及改进的 Pro 页面。',
+            '所依据的版本：1.11.1，发布于 2026 年 12 月 20 日；这是找到的项目最近一次更新，因此不适用停止维护警告。连接模式需要在某台电脑上运行 LM Studio、Ollama、Jan AI 或 oMLX。据更新说明，1.11.1 增加了丹麦语和世界语、直接输入 IP 地址以及设备端模型的运行信息；1.11.0（2026 年 12 月 13 日）增加了 Task 模式，模型会在浮动窗口中浏览网页并返回电子表格或 PDF，还增加了面向设备端视觉模型的照片输入。据 lmmini.com，Mac 版 Connect 已被弃用，可使用到 2026 年 12 月 31 日。',
         },
         pricing: {
           id: 'pricing',
           title: '价格',
           content: [
-            '**下载免费，付费档位以应用内购买出售：按月 $4.99、按年 $29.99，或一次性 $119.99 买断，以[美国 App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) 的显示为准。**',
-            '页面没有说明哪些功能需要购买。不同商店的价格不同。',
+            '**下载免费，Pro 档位以应用内购买出售：按月 $4.99、按年 $29.99，或一次性 $119.99 买断，以[美国 App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) 在 2026 年 12 月 22 日的显示为准。**',
+            '不同商店的价格不同，也可能变动。据 lmmini.com 的条款（2026 年 10 月 6 日），买断的使用权在开发者商业性地提供并维护该应用期间有效（大意），托管功能可在合理通知后修改或停止。下一节列出 Pro 涵盖的功能。',
           ],
+        },
+        openCore: {
+          id: 'open-core',
+          title: '免费核心与 Pro 功能',
+          content: [
+            '**开发者在 [GitHub](https://github.com/slim-elephant/lm-mini) 上以 MIT 许可证发布免费核心，Pro 功能和官方商店版本不公开。** README 称该仓库是“exported snapshot”，其中的 Pro 代码已替换为占位实现；据 lmmini.com 的条款，LM Mini 的名称和标志为专有。',
+          ],
+          columns: [
+            '领域',
+            '免费（MIT 核心）',
+            '仅 Pro',
+          ],
+          rows: [
+            {
+              '领域': '服务器',
+              '免费（MIT 核心）': 'LM Studio、Ollama、oMLX、Jan、Unsloth',
+              '仅 Pro': '通过中继的远程访问',
+            },
+            {
+              '领域': '设备端模型',
+              '免费（MIT 核心）': '入门模型、可导入一个 GGUF',
+              '仅 Pro': '完整目录、MLX、Hugging Face 下载',
+            },
+            {
+              '领域': '聊天',
+              '免费（MIT 核心）': '角色、文件夹、附件、视觉',
+              '仅 Pro': '群聊、记忆、分支',
+            },
+            {
+              '领域': '语音',
+              '免费（MIT 核心）': '语音转文字、系统语音、Kokoro',
+              '仅 Pro': 'ElevenLabs 和 Grok 语音',
+            },
+            {
+              '领域': '搜索与工具',
+              '免费（MIT 核心）': 'SearXNG、MCP',
+              '仅 Pro': 'Pro Search、URL 阅读器、Code Sandbox',
+            },
+            {
+              '领域': '云端服务商',
+              '免费（MIT 核心）': '不在免费列表中',
+              '仅 Pro': '自己的密钥：OpenRouter、Mistral、Gemini',
+            },
+            {
+              '领域': '数据',
+              '免费（MIT 核心）': '聊天导出为 PDF 或 TXT',
+              '仅 Pro': '应用锁、云备份、Markdown 导出',
+            },
+          ],
+          note:
+            '摘自 [lmmini.com 的开源页面](https://lmmini.com/open-source.html)，2026 年 12 月 22 日读取。美国 App Store 的说明仍列出群聊、记忆和后台生成，却没有标注 Pro，而日本 App Store 和 Google Play 将远程访问标为 Pro；购买前请在应用内的付费页面确认。',
         },
         features: {
           id: 'key-features',
           title: '开发者列出的功能',
           content: [
-            '**以下内容全部来自 App Store 说明和更新说明，均未经测试。**',
+            '**以下内容全部来自 App Store 说明、lmmini.com 的页面和更新说明，均未经测试。**',
           ],
           items: [
-            '**聊天。** 带文件夹的对话历史和上下文用量显示、角色设定、最多五个模型的群聊、记忆、跨聊天的设备端语义搜索，以及后台生成。',
-            '**模型与服务器。** 下载并运行设备端模型，连接带自定义请求头的自定义服务器，在手机上管理和下载 LM Studio 的模型，并从 LM Studio 导入聊天。',
-            '**语音与图像。** 使用 Kokoro 的语音聊天，以及通过 ComfyUI 和 Automatic1111 生成图像。',
-            '**工具与搜索。** 通过 SearXNG 的网页搜索和 MCP 工具调用；自 1.10.3 版起，LM Studio 的 MCP 工具也可从 Siri 和快捷指令使用。',
-            '**Apple 设备。** 自 1.10.0 版起提供 Apple Watch 应用，自 1.10.4 版起提供 Apple Intelligence 聊天。',
+            '**聊天。** 带文件夹和上下文用量跟踪的对话历史、角色、最多五个模型的群聊、记忆、设备端的跨聊天语义搜索以及后台生成。自 1.10.14 版起，角色会在聊天中做出反应，并可导入 SillyTavern 卡片。自 1.10.4 起，设置界面会列出在 Wi-Fi 上发现的服务器，聊天可选择气泡或全宽样式。',
+            '**模型与服务器。** 下载并运行设备端模型，连接带自定义请求头的自定义服务器，在手机上管理和下载 LM Studio 的模型，以及导入 LM Studio 的聊天。1.10.7 版增加了与 Mac 的 Wi-Fi 直连，1.10.10 版增加了在任何方案下导入一个自有 GGUF 或 MLX 模型。自 1.10.3 起，API 密钥、令牌和服务器请求头保存在 Keychain 或 Keystore 中。',
+            '**语音与图像。** 使用 Kokoro 的语音聊天、自 1.10.3 起的德语和俄语 Piper 语音，以及通过 ComfyUI 和 Automatic1111 生成图像。',
+            '**工具与搜索。** 通过 SearXNG 的网页搜索和 MCP 工具调用；自 1.10.3 版起，LM Studio 的 MCP 工具也可从 Siri 和快捷指令使用，自 1.11.0 起 Task 模式可为任务浏览网页。',
+            '**设备。** 自 1.10.0 版起有 Apple Watch 应用，自 1.10.4 版起在支持的 iOS 26 和 macOS 26 设备上提供 Apple Intelligence 聊天，另有 Android 应用。',
           ],
-          note: '实际可用的功能以安装的版本为准。',
+          note: '实际能用什么，以安装的版本为准。',
         },
         privacy: {
           id: 'privacy',
           title: '隐私政策与数据流向',
           content: [
-            '**隐私政策称，应用不会收集、存储或向外部服务器及第三方传输个人数据，所有处理都发生在你的设备与你本地的 LM Studio 服务器之间。** 政策说聊天记录、设置和服务器连接信息保存在设备上，并未提到任何分析或广告服务。',
-            '该政策最后更新于 2025 年 8 月 16 日，比首个版本早五周，其中没有提到设备端模型、Ollama、Jan AI、oMLX、LM Mini Connect、云端 API 服务商或加密云备份。App Store 的隐私标签显示“未收集数据”，并注明 Apple 未对此核实；说明文字补充称，发往可选云端服务商的请求会发送到你选择的服务商。',
+            '**LM Mini 有两份日期不同的隐私政策，App Store 的隐私标签按开发者申报显示“未收集数据”。**',
+            'App Store 链接的政策（neuro9.net，日期为 2025 年 8 月 16 日）称，应用不会收集、存储或向外部服务器或第三方传输个人数据，所有处理都在你的设备与本地 LM Studio 服务器之间进行，也没有第三方分析或广告服务。它早于设备端模型、Ollama、远程访问和云端服务商。',
+            'lmmini.com 的政策（日期为 2026 年 10 月 6 日）称，聊天默认保留在本地，普通聊天发送到你配置的后端，而不是 LM Mini 的服务器；中继转发加密数据包且不存储聊天；iCloud 同步和用你自己的口令加密的备份是可选的。政策还称，商店版应用可能连接 Google Firebase，使用匿名账户 ID 和 Firebase Analytics 事件，如应用打开、平台、付费页面浏览和首次购买，“不包含聊天文本或提示词”（大意）；从源代码自行构建的版本不带 Firebase 配置。',
+            'Google Play 的“数据安全”部分按开发者申报称，没有收集数据，也没有与第三方共享数据。',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                '该应用为闭源，这些说法无法通过代码核对，PromptQuorum 也没有检查网络流量。使用云端 API、LM Mini Connect 或云备份的用户，应在应用内确认哪些数据会离开设备。',
+                '核心源代码是公开的，但 Pro 功能和商店版本不公开，PromptQuorum 也没有检查网络流量。lmmini.com 的政策列出了 Firebase Analytics，而 App Store 标签显示“未收集数据”；本评测无法说明二者如何并存。使用云端服务商、远程访问或备份的用户，应在应用内确认哪些数据会离开设备。',
             },
           ],
         },
@@ -2755,9 +3604,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'who-should-use',
           title: '适合哪些人使用',
           items: [
-            '**已经在运行 LM Studio、Ollama、Jan AI 或 oMLX 的 iPhone 和 iPad 用户。** 一个应用既覆盖家里的服务器，也覆盖外出时手机上的模型。',
-            '**想在没有服务器的情况下尝试设备端模型的人。** 下载一个模型，或在支持的设备上使用 Apple Intelligence。',
+            '**已经在运行 LM Studio、Ollama、Jan AI 或 oMLX 的 iPhone、iPad 和 Android 用户。** 一个应用同时覆盖家里的服务器，以及离开时手机上的模型。',
+            '**想在没有服务器的情况下尝试设备端模型的人。** 下载一个入门模型，或在支持的设备上使用 Apple Intelligence。',
             '**使用 ComfyUI、Automatic1111 或 MCP 工具的用户**，希望在手机聊天客户端中使用它们。',
+            '**想阅读代码的读者。** 免费核心在 GitHub 上采用 MIT 许可证。',
           ],
         },
         whoShouldNotUse: {
@@ -2765,12 +3615,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '我们无法核实的内容',
           items: [
             '**实际使用表现。** 本评测没有计时响应、测试离线使用，也没有测量电量和存储占用。',
-            '**设备端运行时和模型。** 页面没有说明设备端模式使用的推理引擎、模型列表或所需存储空间。',
-            '**LM Mini Connect 的工作方式。** 页面称其用你掌握的密钥加密，但没有描述流量走的路径。',
-            '**付费档位解锁什么。** 页面没有区分免费功能和付费功能。',
-            '**设置上的麻烦。** App Store 上有两条公开评论提到问题：一条称 iOS 从未请求本地网络访问权限（2026 年 3 月），另一条称需要桌面配套应用，开发者对此予以否认（2026 年 7 月）。',
-            '**源代码与 Mac 版本。** 应用为闭源，未找到公开仓库，页面也没有说明 Mac 版是原生版本还是在 Mac 上运行的 iPad 应用。',
-            '**语言。** 页面只列出英语，但更新说明提到了德语和俄语语音。',
+            '**哪个版本锁定哪些功能。** PromptQuorum 没有核实商店版应用锁定了哪些 Pro 功能。各来源给出的免费入门模型数量也不一致：GitHub README 称六个，lmmini.com 的文档、下载和开源页面称四个，其 Getting started 页面称六个。',
+            '**远程中继与分析。** lmmini.com 的政策描述了加密中继和不含聊天文本的 Firebase Analytics。PromptQuorum 没有测试路由或加密，App Store 标签显示“未收集数据”。',
+            '**设置障碍与付费墙投诉。** App Store 评价描述了一些问题：iOS 从未请求本地网络访问（2026 年 3 月 9 日）；需要桌面配套应用，开发者称这不属实（2026 年 7 月 15 日）；应用充满订阅提示，开发者回复称与 LM Studio 聊天是免费的（2026 年 8 月 10 日）。Google Play 评价称本地模型被付费墙挡住，开发者对此表示异议（2026 年 10 月 6 日），并称 Pro 价格过高（2026 年 11 月 4 日）。',
+            '**Mac 版本。** App Store 页面涵盖 iPhone、iPad 和 Mac，而 lmmini.com 将 LM Mini Home 列为 Mac 的主要下载；PromptQuorum 没有对比两者。',
+            '**语言。** App Store 只列出英语，README 列出英语、德语、西班牙语、法语、俄语和中文，1.11.1 版增加了丹麦语和世界语。',
+            '**买断使用权。** 条款将其与开发者商业性地提供并维护该应用的期间挂钩。',
           ],
         },
         vsAlternatives: {
@@ -2785,10 +3635,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           rows: [
             {
+              '应用': '[Locally AI](/zh/power-local-llm/locally-ai-review)',
+              '平台': 'iOS、macOS',
+              '价格 / 许可证': '免费 / 闭源',
+              '主要区别': 'LM Studio 官方移动应用，通过 LM Link（预览版）连接 Mac',
+            },
+            {
+              '应用': '[Chapper](/zh/power-local-llm/chapper-review)',
+              '平台': 'iOS',
+              '价格 / 许可证': '免费增值 / 闭源',
+              '主要区别': '面向 LM Studio、Ollama 和 OpenAI 兼容服务器的客户端',
+            },
+            {
               '应用': '[Enchanted](/zh/power-local-llm/enchanted-review)',
               '平台': 'iOS、macOS',
               '价格 / 许可证': '免费 / Apache 2.0',
-              '主要区别': '仅支持 Ollama 的客户端，自身不带模型',
+              '主要区别': '仅限 Ollama 的客户端，不带自有模型',
             },
             {
               '应用': '[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)',
@@ -2800,16 +3662,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '应用': '[Private Mind](/zh/power-local-llm/private-mind-review)',
               '平台': 'iOS、Android',
               '价格 / 许可证': '免费 / MIT',
-              '主要区别': '支持设备端文档问答的开源离线聊天',
+              '主要区别': '带设备端文档问答的开源离线聊天',
             },
             {
               '应用': '[AnythingLLM Mobile](/zh/power-local-llm/anythingllm-mobile-review)',
               '平台': 'iOS、Android',
               '价格 / 许可证': '免费 / MIT',
-              '主要区别': '远程访问你的本地 AnythingLLM 工作区',
+              '主要区别': '远程访问你本地的 AnythingLLM 工作区',
             },
           ],
-          note: '竞品信息变化很快；请在各应用自己的页面上确认当前的价格、许可证和平台。',
+          note:
+            '各行概括了所链接的 PromptQuorum 评测，这些评测读取了各应用自己的页面；竞品信息经常变化，请在各应用的页面上确认当前价格、许可证和平台。据 [LM Studio 博客](https://lmstudio.ai/blog/locally-lm-link)（2026 年 12 月 22 日读取），LM Link 处于预览阶段，需要 LM Studio 账户。',
         },
         faq: {
           id: 'faq',
@@ -2817,16 +3680,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: 'LM Mini 能在 Android 上运行吗？',
-              a: '未发现 Android 版本；页面只覆盖 iPhone、iPad、Mac、Apple Watch 和 Apple Vision。',
-            },
-            {
-              q: 'LM Mini 的 Apple Intelligence 聊天是什么？',
               a:
-                '它在 1.10.4 版中加入，可在支持的 iOS 26 和 macOS 26 设备上，无需下载就与设备内置模型聊天。它独立于已下载的模型和你自己的服务器。',
+                '可以。开发者在 Google Play 上提供适用于 Android 7.0 及以上的 Android 应用。2026 年 12 月 22 日，该页面显示 50 条评价、3.7 分，下载量“1K+”，更新日期为 2026 年 12 月 18 日。',
             },
             {
-              q: 'LM Mini 把 API 密钥存放在哪里？',
-              a: '1.10.3 版的更新说明称，API 密钥、令牌和服务器请求头现在保存在 Keychain / Keystore 中，而不是普通设置里。',
+              q: 'LM Mini 是开源的吗？',
+              a:
+                '据开发者称，部分开源。免费核心在 GitHub 上采用 MIT 许可证。lmmini.com 的页面称，Pro 功能、LM Mini 的名称和标志，以及官方商店版本中的托管服务属于专有。',
+            },
+            {
+              q: '如何把 LM Mini 连接到 LM Studio？',
+              a:
+                '据 lmmini.com 的文档，在 LM Studio 中打开 Developer，启动服务器，打开“Serve on Local Network”，然后在 LM Mini 中输入 http://<你电脑的 IP 地址>:1234。手机和电脑必须在同一 Wi-Fi 网络上；访客网络可能会阻止连接，手机上也不能使用“localhost”。Ollama 使用端口 11434。',
+            },
+            {
+              q: 'LM Mini 与 Locally AI 和 LM Link 相比如何？',
+              a:
+                'Locally AI 是 LM Studio 自己的移动应用，2026 年 6 月 4 日宣布的 LM Link 以端到端加密把它与你的电脑连接起来；LM Studio 称其为预览版，需要 LM Studio 账户。据页面，LM Mini 还能连接 Ollama、Jan AI 和 oMLX，并出售 Pro 档位。参见 [Locally AI 评测](/zh/power-local-llm/locally-ai-review)。',
+            },
+            {
+              q: 'LM Mini 中的 Apple Intelligence 聊天是什么？',
+              a:
+                '它在 1.10.4 版中加入，在支持的 iOS 26 和 macOS 26 设备上，无需下载即可与设备内置的模型聊天。它独立于已下载的模型和你自己的服务器。',
             },
           ],
         },
@@ -2834,30 +3709,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: '结论',
           content:
-            'LM Mini 是一款功能丰富、更新活跃的 iPhone 和 iPad 客户端，把“本地”当作一个光谱来对待：手机上的模型、你自己电脑上的模型、通往它的远程路径，以及可选的云端 API。它的局限在于代码闭源、隐私政策只描述了 LM Studio 连接，以及远程服务缺少说明。它适合已经在运行 LM Studio、Ollama 或 Jan AI 的读者；如果需要完全在设备上运行的开源应用，可以对比 [Private Mind](/zh/power-local-llm/private-mind-review) 或 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。',
+            'LM Mini 是适用于 iPhone、iPad、Android 和 Mac、功能丰富的聊天客户端，它把“本地”看作一个连续范围：手机上的模型、你自己电脑上的模型、通往它的远程路径以及可选的云端 API。App Store 的版本记录显示，2026 年 9 月 8 日至 12 月 20 日共有 25 个版本。据各来源，值得肯定的是公开的 MIT 核心和有文档说明的 Free 与 Pro 划分。局限在于 Pro 功能和商店版本不公开、App Store 链接的隐私政策日期为 2025 年 8 月、Firebase Analytics 的说明与“未收集数据”标签并存，以及反映设置和付费墙障碍的评价。它适合已经在运行 LM Studio、Ollama 或 Jan AI 的读者；想要完全开源的设备端应用，请对比 [Private Mind](/zh/power-local-llm/private-mind-review) 或 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)；想要 LM Studio 自己的移动应用，请阅读 [Locally AI 评测](/zh/power-local-llm/locally-ai-review)。',
         },
         sources: {
           id: 'sources',
           title: '来源',
           items: [
-            '[App Store 上的 LM Mini](https://apps.apple.com/us/app/lm-mini/id6751125309) — 说明、版本历史、应用内购买、隐私标签和评分，查看于 2026 年 10 月 24 日。',
-            '[LM Mini 隐私政策](https://neuro9.net/LMMini/privacy.html) — 数据处理方式；最后更新于 2025 年 8 月 16 日。',
-            '[Apple 提供的 LM Mini 查询数据](https://itunes.apple.com/lookup?id=6751125309&country=us) — 版本、发布日期、支持的设备和文件大小，查看于 2026 年 10 月 24 日。',
-            '[SiliconShelf 上的 LM Mini](https://siliconshelf.app/apps/lm-mini/) — 第三方目录的摘要，通过关键词给应用打上 “on-device” 和 “offline” 标签，并表示未做测试。',
+            '[App Store 上的 LM Mini](https://apps.apple.com/us/app/lm-mini/id6751125309) — 说明、版本记录、应用内购买、隐私标签、评分和评价，2026 年 12 月 22 日读取；价格和页面文字还读取了德国、法国、西班牙、日本、韩国和巴西的商店。',
+            '[Apple 提供的 LM Mini 查询数据](https://itunes.apple.com/lookup?id=6751125309&country=us) — 版本、发布日期、支持的设备和文件大小，2026 年 12 月 22 日读取。',
+            '[Google Play 上的 LM Mini](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=zh_CN) — 页面、“数据安全”部分和评价，2026 年 12 月 22 日读取。',
+            '[lmmini.com 的开源页面](https://lmmini.com/open-source.html) — 免费核心与 Pro 功能以及许可证范围，2026 年 12 月 22 日读取。',
+            '[lmmini.com 的隐私政策](https://lmmini.com/privacy.html)（日期为 2026 年 10 月 6 日）和[条款](https://lmmini.com/terms.html) — 数据流向、Firebase、中继以及买断使用权的措辞，2026 年 12 月 22 日读取。',
+            '[lmmini.com 的下载页面](https://lmmini.com/download.html)和[入门文档](https://lmmini.com/docs/getting-started.html) — 平台、Mac 和 Windows 下载以及连接 LM Studio 的步骤，2026 年 12 月 22 日读取。',
+            '[GitHub 上的 LM Mini](https://github.com/slim-elephant/lm-mini) — README、许可证和发行版本，2026 年 12 月 22 日读取。',
+            '[neuro9.net 上的 LM Mini 隐私政策](https://neuro9.net/LMMini/privacy.html) — App Store 链接的政策；日期为 2025 年 8 月 16 日。',
+            '[iPhone 和 iPad 上的 LM Link（LM Studio 博客）](https://lmstudio.ai/blog/locally-lm-link) — Locally AI 和 LM Link，2026 年 12 月 22 日读取。',
           ],
         },
         relatedReading: {
           id: 'related-reading',
           title: '延伸阅读',
           items: [
-            '[Enchanted 评测](/zh/power-local-llm/enchanted-review) — 适用于 iPhone 和 Mac 的免费 Apache 2.0 Ollama 客户端。',
-            '[PocketPal AI 评测](/zh/power-local-llm/pocketpal-ai-review) — 适用于 iOS 和 Android 的免费开源设备端聊天客户端。',
-            '[Private Mind 评测](/zh/power-local-llm/private-mind-review) — 适用于 iPhone 和 Android 的免费 MIT 许可离线聊天应用。',
-            '[AnythingLLM Mobile 评测](/zh/power-local-llm/anythingllm-mobile-review) — 用于本地 AnythingLLM 工作区的移动客户端。',
+            '[Locally AI 评测](/zh/power-local-llm/locally-ai-review) — LM Studio 官方移动应用，通过 LM Link 连接你的电脑。',
+            '[Chapper 评测](/zh/power-local-llm/chapper-review) — 面向 LM Studio 和 Ollama 服务器的免费增值 iPhone 和 iPad 客户端。',
+            '[Enchanted 评测](/zh/power-local-llm/enchanted-review) — 面向 iPhone 和 Mac 的免费 Apache 2.0 许可证 Ollama 客户端。',
+            '[PocketPal AI 评测](/zh/power-local-llm/pocketpal-ai-review) — 面向 iOS 和 Android 的免费开源设备端聊天客户端。',
+            '[Private Mind 评测](/zh/power-local-llm/private-mind-review) — 面向 iPhone 和 Android 的免费 MIT 许可证离线聊天应用。',
+            '[AnythingLLM Mobile 评测](/zh/power-local-llm/anythingllm-mobile-review) — 本地 AnythingLLM 工作区的移动客户端。',
             '[LM Studio 评测](/zh/power-local-llm/lm-studio-review) — LM Mini 所连接的桌面应用。',
-            '[Ollama 评测](/zh/power-local-llm/ollama-review) — LM Mini 可以使用的本地模型服务器。',
-            '[2026 年适用于 iPhone 的最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 更广泛的 iPhone 应用盘点。',
-            '[Phantasm评测](/zh/power-local-llm/phantasm-review) — 面向自建 Ollama、vLLM 或 llama.cpp 服务器的免费 iPhone 聊天客户端,据开发者称无需账号。',
+            '[Ollama 评测](/zh/power-local-llm/ollama-review) — LM Mini 可使用的本地模型服务器。',
+            '[2026 年 iPhone 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 范围更广的 iPhone 汇总。',
+            '[Phantasm 评测](/zh/power-local-llm/phantasm-review) — 面向你自己的 Ollama、vLLM 或 llama.cpp 服务器的免费 iPhone 聊天客户端，据开发者称无需账户。',
           ],
         },
       },
@@ -2866,52 +3748,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       freshness_tier: 'semi_annual',
       publishDate: '2026-10-24',
-      dateModified: '2026-10-24',
-      next_refresh_due: '2027-04-24',
+      dateModified: '2026-12-22',
+      next_refresh_due: '2027-06-22',
       theme: 'Mobile & Edge LLMs',
       heroImage: '/images/lm-mini-review-hero-ko.webp',
       title: 'LM Mini 리뷰: 기기 내 AI와 홈 서버 AI를 지원하는 iPhone 채팅 앱',
       seoTitle: 'LM Mini 리뷰: 기기 내·홈 서버 AI iPhone 앱',
       intro:
-        'LM Mini는 개발자 Sultan Haider가 만든 iPhone, iPad, Mac용 무료 채팅 앱입니다. App Store 소개에 따르면 기기에서 모델을 실행하거나, 직접 운영하는 컴퓨터의 LM Studio, Ollama, Jan AI, oMLX에 연결하거나, 그 컴퓨터에 원격으로 접속할 수 있습니다. 이 리뷰는 2026년 10월 24일에 확인한 스토어 소개와 개발자의 개인정보 처리방침을 바탕으로 합니다.',
+        'LM Mini는 개발자 Sultan Haider가 만든 iPhone, iPad, Android, Mac용 무료 채팅 앱입니다. App Store 소개 페이지에 따르면 기기에서 모델을 직접 실행하거나, 내 컴퓨터의 LM Studio, Ollama, Jan AI, oMLX에 연결하거나, 그 컴퓨터에 원격으로 접속할 수 있습니다. 개발자는 핵심 부분을 MIT 라이선스로 공개하고 Pro 기능은 비공개로 유지합니다. 버전 1.11.1은 2026년 12월 20일에 나왔습니다. 이 리뷰는 각 스토어 소개 페이지, 개발자 웹사이트와 GitHub 저장소, 두 개의 개인정보 처리방침을 2026년 12월 22일에 읽은 내용을 바탕으로 합니다.',
       metaDescription:
-        'LM Mini 리뷰: 기기 내 모델, LM Studio·Ollama 연결, 원격 접속을 지원하는 무료 iPhone·iPad 채팅 앱. 채팅이 실행되는 위치와 개인정보 처리방침을 살펴봅니다.',
+        'LM Mini 리뷰: 기기 내 모델과 LM Studio·Ollama 연결을 지원하는 채팅 앱. MIT 코어, Pro 등급, 개인정보 방침.',
       twitterDescription:
-        'LM Mini 리뷰: 기기 내 모델, 직접 운영하는 LM Studio·Ollama 서버, 선택형 클라우드 API를 함께 쓰는 무료 클로즈드 소스 iPhone·iPad 채팅 앱. 채팅이 실제로 실행되는 위치와 확인되지 않은 사항을 정리했습니다.',
+        'LM Mini 리뷰: 기기 내 모델, 직접 운영하는 LM Studio·Ollama 서버, 선택형 클라우드 API를 결합한 채팅 앱. 개발자에 따르면 코어는 MIT 라이선스이고 Pro 기능은 비공개입니다. 채팅이 실행되는 위치와 확인하지 못한 점.',
       audience:
-        'LM Mini가 정말 로컬인지, 어떤 모드에서 채팅이 자신의 하드웨어에 머무는지, 출처가 무엇을 확인하고 무엇을 확인하지 않는지 알고 싶은 iPhone·iPad 사용자를 위한 글입니다.',
-      readTime: '6분 읽기',
+        'LM Mini가 정말 로컬인지, 어떤 모드가 채팅을 내 하드웨어에 두는지, 무엇이 오픈소스이고 무엇에 Pro가 필요한지, 출처가 무엇을 확인해 주고 무엇은 확인해 주지 않는지 알고 싶은 iPhone, iPad, Android 사용자.',
+      readTime: '8분 읽기',
       educationalLevel: 'Beginner',
       affiliateDisclosure: false,
       primaryTerm: 'LM Mini 리뷰',
       targetKeywords: [
-        'lm mini 앱 리뷰',
+        'lm mini 리뷰',
         'lm mini iphone',
-        'lm studio iphone 앱',
-        'ollama iphone 클라이언트',
+        'lm mini android',
+        'lm mini 오픈소스',
+        'lm mini pro',
+        'lm studio 아이폰 앱',
+        'ollama 아이폰 클라이언트',
         '기기 내 ai 채팅 ios',
         'lm mini connect',
-        'lm mini enchanted 비교',
+        'lm mini vs enchanted',
       ],
       current_models_mentioned: [],
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
+        'Android',
         'Mac',
       ],
       leadAnswerBlock:
-        '**LM Mini는 기기 내 모델과 직접 운영하는 컴퓨터의 LM Studio, Ollama, Jan AI, oMLX 연결을 결합한 클로즈드 소스 iPhone·iPad 채팅 앱입니다.** **개인정보 처리방침은 2025년 8월 자료로 LM Studio 연결만 설명하므로, 민감한 채팅을 보내기 전에 앱이 현재 어떻게 동작하는지 확인하시기 바랍니다.**',
+        '**LM Mini는 기기에서 모델을 실행하거나 내 컴퓨터의 LM Studio, Ollama, Jan AI에 연결할 수 있는 iPhone, iPad, Android, Mac용 채팅 앱입니다.** **개발자는 핵심을 오픈소스(MIT)라고 밝히며, Pro 기능은 비공개입니다.**',
       quickAnswerTop: {
         ko: {
           question: 'LM Mini는 내 채팅을 내 기기에만 두나요?',
           answer:
-            '소개 내용에 따르면 대체로 그렇습니다. 기기 내 모델은 다운로드 후 인터넷이 필요 없고, 연결 모드는 직접 운영하는 컴퓨터하고만 통신합니다. 선택형 클라우드 API는 선택한 제공업체로 요청을 보내며, 이 중 어느 것도 테스트하지 않았습니다.',
+            '소개 페이지와 개발자의 정책에 따르면 일반 채팅은 기기에 남거나 직접 설정한 컴퓨터로 갑니다. 추가한 클라우드 제공업체, 원격 릴레이, Firebase 분석은 예외이며, PromptQuorum은 이 중 어느 것도 테스트하지 않았습니다.',
           bullets: [
-            '[App Store](https://apps.apple.com/kr/app/lm-mini/id6751125309)에서 무료이며 iOS·iPadOS 16.0 이상, macOS 14.0 이상을 지원합니다.',
-            '버전 1.10.4부터 지원되는 iOS 26·macOS 26 기기에서 다운로드 없이 Apple Intelligence 채팅을 쓸 수 있습니다.',
-            '유료 등급은 앱 내 구입으로 판매되며 월간, 연간, 평생 이용권이 있습니다.',
+            '[App Store](https://apps.apple.com/kr/app/lm-mini/id6751125309)와 [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ko)에서 무료이며, Pro 등급은 앱 내 구입으로 판매됩니다.',
+            '최신 버전은 1.11.1로 2026년 12월 20일에 나왔습니다(App Store 버전 기록, 2026년 12월 22일에 읽음).',
+            '개발자에 따르면 코어는 [GitHub](https://github.com/slim-elephant/lm-mini)에서 MIT 라이선스이고, Pro 기능과 스토어 빌드는 비공개입니다.',
           ],
-          updatedDate: '2026-10',
+          updatedDate: '2026-12',
         },
       },
       toc: [
@@ -2934,6 +3820,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           label: '가격',
           anchor: 'pricing',
+        },
+        {
+          label: '무료 코어와 Pro 기능',
+          anchor: 'open-core',
         },
         {
           label: '개발자가 밝힌 기능',
@@ -2981,25 +3871,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               type: 'one-sentence',
               text:
-                'LM Mini는 기기에서 모델을 실행하거나, 직접 운영하는 컴퓨터의 모델 서버에 연결하거나, 그 컴퓨터에 원격으로 접속할 수 있는 클로즈드 소스 iPhone·iPad·Mac 채팅 앱입니다.',
+                'LM Mini는 기기에서 모델을 실행하거나, 내 컴퓨터의 모델 서버에 연결하거나, 그 컴퓨터에 원격으로 접속할 수 있는 iPhone, iPad, Android, Mac용 채팅 앱이며, 개발자는 무료 코어를 MIT 라이선스의 오픈소스로 공개합니다.',
             },
             {
               type: 'plain-terms',
               text:
-                'App Store에서 설치한 뒤 모드를 고릅니다. 휴대폰에 모델을 내려받거나, 네트워크의 LM Studio, Ollama, Jan AI, oMLX에 연결하거나, 개발자의 원격 서비스를 사용합니다. OpenAI 같은 클라우드 제공업체는 선택 사항입니다.',
+                'App Store나 Google Play에서 설치한 뒤 모드를 고릅니다. 모델을 휴대폰에 내려받거나, 네트워크의 LM Studio, Ollama, Jan AI, oMLX에 앱을 연결하거나, 개발자의 원격 서비스(Pro)를 쓰는 방식입니다. OpenRouter 같은 클라우드 제공업체는 직접 발급한 키를 쓰는 선택 기능입니다.',
             },
           ],
           items: [
-            '개발자: Sultan Haider이며 첫 버전은 2025년 9월 20일에 출시되었고, 버전 1.10.4는 2026년 10월 19일에 나왔습니다. 소개 페이지에는 2026년 7월 이후 25개 버전이 표시됩니다.',
-            '이용 실적: 미국 App Store에서 평점 152개에 별 4.5개로, 규모는 작지만 실제 이용 기록이 있습니다.',
-            '플랫폼: iOS·iPadOS 16.0 이상과 macOS 14.0 이상, 그리고 Apple Watch 앱이 있으며 Android 버전은 찾지 못했습니다.',
-            '웹사이트: 소개 페이지에 개발자 웹사이트 링크가 없고, 찾은 공개 페이지는 개인정보 처리방침뿐입니다.',
+            '개발자: Sultan Haider이며 App Store에는 “© 2026 Neuro9”가 표시됩니다. 첫 버전은 2025년 9월 20일에 나왔고, 프로젝트의 마지막 업데이트는 2026년 12월 20일의 버전 1.11.1입니다. 2026년 12월 22일에 읽은 App Store 버전 기록에 따릅니다.',
+            '이용 규모: 2026년 12월 22일 기준으로 미국 App Store는 평점 173개에 별 4.4개, Google Play는 리뷰 50개에 3.7점, 다운로드 “1K+”로 표시했습니다.',
+            '플랫폼: App Store에 따르면 iOS·iPadOS 16.0 이상, macOS 14.0 이상, watchOS 10.0 이상이고, lmmini.com에 따르면 Android 7.0 이상입니다. Windows와 Linux는 보조 릴레이를 통해서만 쓸 수 있습니다.',
+            '소스 코드: 코어는 GitHub에서 MIT 라이선스입니다. 개발자에 따르면 Pro 기능과 공식 스토어 빌드에는 비공개 구성요소가 들어 있습니다.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                '이 리뷰는 2026년 10월 24일에 확인한 App Store 소개, Apple의 조회 데이터, 개발자의 개인정보 처리방침을 바탕으로 합니다. 직접 사용, 네트워크 점검, 벤치마크는 하지 않았습니다.',
+                '이 리뷰는 7개 스토어의 App Store 소개 페이지, Google Play 소개 페이지, 개발자 웹사이트 lmmini.com(오픈소스 페이지, 개인정보 처리방침, 약관, 문서), GitHub README, neuro9.net의 이전 개인정보 처리방침을 바탕으로 하며 모두 2026년 12월 22일에 읽었습니다. 직접 사용, 네트워크 검사, 벤치마크는 하지 않았고 개발자에게 의견을 요청하지도 않았습니다.',
             },
           ],
         },
@@ -3007,24 +3897,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'what-is-lm-mini',
           title: 'LM Mini란 무엇인가?',
           content: [
-            '**LM Mini는 Apple 기기에서 로컬 및 원격 언어 모델을 쓰는 채팅 클라이언트입니다.** 미국 App Store의 부제는 “AI Chat for Ollama & LM Studio”이고, 설명문은 “휴대폰의 모델과 데스크톱 로컬 환경”을 하나의 앱으로 다룬다고 소개합니다.',
-            '개발자는 Sultan Haider로 표시되며, App Store에는 회사명이나 웹사이트가 없고 소개 페이지에도 LM Studio, Ollama, Jan AI, oMLX와의 관계는 나와 있지 않습니다.',
+            '**LM Mini는 Apple 기기와 Android에서 로컬 및 원격 언어 모델을 쓰는 채팅 클라이언트입니다.** 미국 App Store에는 “LM Mini for Ollama & LM Studio”라는 이름에 “Private Offline AI Chat”이라는 부제로 올라와 있으며, 개발자 본인의 표현입니다. 한국 App Store의 소개 문구는 영어로 제공됩니다.',
+            '개발자는 Sultan Haider로 표시됩니다. 소개 페이지에는 LM Studio, Ollama, Jan AI, oMLX와의 관계가 나와 있지 않고, lmmini.com의 약관과 개인정보 처리방침에도 회사 소재 국가가 적혀 있지 않습니다.',
           ],
         },
         whereItRuns: {
           id: 'where-it-runs',
           title: '채팅이 실행되는 위치',
           content: [
-            '**LM Mini는 순수한 로컬이 아니라 하이브리드입니다. 소개 페이지에는 네 가지 경로가 있으며, 채팅이 어디서 실행되는지는 고른 모드에 따라 달라집니다.**',
+            '**LM Mini는 순수한 로컬이 아니라 하이브리드입니다. 소개 페이지에는 세 가지 모드가 있으며, 채팅이 어디서 실행되는지는 고른 모드에 달려 있습니다.**',
           ],
           items: [
-            '**휴대폰에서.** 모델을 내려받으면 인터넷 없이 채팅합니다. 소개 페이지에 따르면 휴대폰 모델은 호스팅 모델보다 작고 속도는 기기에 따라 다릅니다. Apple Intelligence 채팅은 기기에 내장된 모델을 쓰며 다운로드가 필요 없습니다.',
-            '**직접 운영하는 컴퓨터에서.** 앱이 Wi‑Fi 또는 USB로 LM Studio, Ollama, Jan AI, oMLX에 연결하며, 이때 모델은 휴대폰이 아니라 그 컴퓨터에서 실행됩니다.',
-            '**LM Mini Connect를 통해.** 외출 중에도 자신의 컴퓨터에 접속하는 원격 모드로, “내 키로 암호화”된다고 소개됩니다. 트래픽이 어떻게 전달되는지는 설명되어 있지 않습니다.',
-            '**추가한 경우의 클라우드.** OpenAI, OpenRouter, Mistral, DeepSeek, Google Gemini 같은 선택형 API 제공업체가 요청을 받으며, SearXNG를 통한 웹 검색은 검색 서버로 쿼리를 보냅니다. 암호화된 클라우드 백업도 선택 사항으로 있습니다.',
+            '**휴대폰에서.** 모델을 내려받아 인터넷 없이 채팅합니다. 소개 페이지에 따르면 휴대폰 모델은 호스팅 모델보다 작고 속도는 기기에 따라 달라집니다. Apple Intelligence 채팅은 기기에 내장된 모델을 씁니다. lmmini.com에 따르면 더 큰 모델과 MLX 모델에는 Pro가 필요합니다.',
+            '**내 컴퓨터에서.** 앱이 Wi-Fi나 USB로 LM Studio, Ollama, Jan AI, oMLX에 연결하며, lmmini.com은 Unsloth도 언급합니다. 이때 모델은 휴대폰이 아니라 그 컴퓨터에서 실행됩니다.',
+            '**LM Mini Connect 또는 Home을 통한 원격.** 소개 페이지에 따르면 원격 접속은 “내 키로 암호화”됩니다. lmmini.com의 정책은 릴레이가 암호화된 패킷을 전달할 뿐 채팅을 저장하지 않는다고 설명하며, lmmini.com은 원격 접속을 Pro로 분류합니다.',
+            '**클라우드(추가하는 경우).** lmmini.com에 따르면 OpenRouter, Mistral, DeepSeek, Gemini 같은 클라우드 제공업체는 직접 발급한 키로 쓸 수 있습니다(Pro). SearXNG 웹 검색은 검색 서버에 쿼리를 보내며, iCloud 동기화와 암호화 백업은 선택 사항입니다.',
           ],
-          note:
-            'SiliconShelf 디렉터리는 키워드 기준으로 LM Mini에 “on-device”와 “offline” 태그를 붙이고 테스트하지 않았다고 밝힙니다. 이 리뷰도 테스트하지 않았습니다.',
         },
         getIt: {
           id: 'get-it',
@@ -3040,42 +3928,115 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 '[App Store](https://apps.apple.com/kr/app/lm-mini/id6751125309) (무료 다운로드, iOS·iPadOS 16.0 이상)',
             },
             {
+              '플랫폼': 'Apple Watch',
+              '받는 곳': '같은 App Store 소개 페이지 (watchOS 10.0 이상)',
+            },
+            {
+              '플랫폼': 'Android',
+              '받는 곳':
+                '[Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ko) (lmmini.com에 따르면 Android 7.0 이상)',
+            },
+            {
               '플랫폼': 'Mac',
-              '받는 곳': '같은 App Store 페이지(macOS 14.0 이상)이며, 네이티브 Mac 빌드인지는 나와 있지 않습니다',
+              '받는 곳':
+                '[LM Mini Home](https://lmmini.com/download.html) 또는 같은 App Store 소개 페이지 (macOS 14.0 이상)',
+            },
+            {
+              '플랫폼': 'Windows·Linux',
+              '받는 곳': '원격 접속 전용 Connect 보조 프로그램 (lmmini.com에 따름)',
+            },
+            {
+              '플랫폼': '소스 코드',
+              '받는 곳': '[GitHub](https://github.com/slim-elephant/lm-mini) (MIT 라이선스, 코어만)',
             },
             {
               '플랫폼': '웹사이트',
-              '받는 곳': '공식 웹사이트를 찾지 못했습니다. App Store 소개에도 링크가 없습니다',
+              '받는 곳': '[lmmini.com](https://lmmini.com/) (App Store 소개 페이지에는 링크 없음)',
             },
             {
-              '플랫폼': '개인정보 처리방침',
+              '플랫폼': '개인정보(웹사이트)',
+              '받는 곳': '[lmmini.com 정책](https://lmmini.com/privacy.html) (2026년 10월 6일자)',
+            },
+            {
+              '플랫폼': '개인정보(App Store)',
               '받는 곳':
-                '[LM Mini 개인정보 처리방침](https://neuro9.net/LMMini/privacy.html) (최종 업데이트: 2025년 8월 16일)',
+                '[neuro9.net 정책](https://neuro9.net/LMMini/privacy.html) (2025년 8월 16일자)',
             },
           ],
           note:
-            '확인한 버전: 1.10.4(2026년 10월 19일 출시). 연결 모드에는 컴퓨터에서 실행 중인 LM Studio, Ollama, Jan AI 또는 oMLX가 필요합니다. 1.10.4 릴리스 노트에는 Apple Intelligence 채팅, Wi‑Fi에서 찾은 서버를 보여 주는 더 간단한 설정, 말풍선과 전체 너비 중 채팅 스타일 선택, 개선된 Pro 페이지가 포함되어 있습니다.',
+            '기준 버전: 1.11.1(2026년 12월 20일 출시). 확인된 프로젝트의 마지막 업데이트이므로 유지보수 중단 경고는 적용되지 않습니다. 연결 모드에는 컴퓨터에서 실행 중인 LM Studio, Ollama, Jan AI, oMLX가 필요합니다. 릴리스 노트에 따르면 1.11.1에서 덴마크어와 에스페란토, IP 주소 직접 입력, 기기 내 모델 실행 정보가 추가되었고, 1.11.0(2026년 12월 13일)에서는 모델이 떠 있는 창에서 웹을 탐색해 스프레드시트나 PDF를 돌려주는 Task 모드와 기기 내 비전 모델용 사진 입력이 추가되었습니다. lmmini.com에 따르면 Mac용 Connect 앱은 지원 중단 예정이며 2026년 12월 31일까지 동작합니다.',
         },
         pricing: {
           id: 'pricing',
           title: '가격',
           content: [
-            '**다운로드는 무료이며 유료 등급은 앱 내 구입으로 판매됩니다. [한국 App Store](https://apps.apple.com/kr/app/lm-mini/id6751125309)에는 월간 ₩7,700, 연간 ₩49,000, 평생 이용권 ₩199,000으로 표시됩니다.**',
-            '어떤 기능이 구입을 요구하는지는 소개 페이지에 나와 있지 않습니다. 가격은 스토어마다 다릅니다.',
+            '**다운로드는 무료이며 Pro 등급은 앱 내 구입으로 판매됩니다. [한국 App Store](https://apps.apple.com/kr/app/lm-mini/id6751125309)는 2026년 12월 22일에 월간 ₩7,700, 연간 ₩49,000, 평생 이용권 ₩199,000으로 표시했습니다.**',
+            '가격은 스토어마다 다르며 바뀔 수 있습니다. lmmini.com 약관(2026년 10월 6일)에 따르면 평생 이용권은 개발자가 앱을 상업적으로 제공하고 유지하는 동안 유효하며(취지), 호스팅 기능은 합리적인 사전 고지 후 변경되거나 중단될 수 있습니다. Pro가 포함하는 기능은 다음 섹션에 정리했습니다.',
           ],
+        },
+        openCore: {
+          id: 'open-core',
+          title: '무료 코어와 Pro 기능',
+          content: [
+            '**개발자는 무료 코어를 [GitHub](https://github.com/slim-elephant/lm-mini)에서 MIT 라이선스로 공개하며, Pro 기능과 공식 스토어 빌드는 비공개입니다.** README는 이 저장소를 Pro 코드가 스텁으로 대체된 “exported snapshot”이라고 설명하고, lmmini.com 약관에 따르면 LM Mini 이름과 로고는 독점 자산입니다.',
+          ],
+          columns: [
+            '영역',
+            '무료(MIT 코어)',
+            'Pro 전용',
+          ],
+          rows: [
+            {
+              '영역': '서버',
+              '무료(MIT 코어)': 'LM Studio, Ollama, oMLX, Jan, Unsloth',
+              'Pro 전용': '릴레이를 통한 원격 접속',
+            },
+            {
+              '영역': '기기 내 모델',
+              '무료(MIT 코어)': '스타터 모델, GGUF 1개 가져오기',
+              'Pro 전용': '전체 카탈로그, MLX, Hugging Face',
+            },
+            {
+              '영역': '채팅',
+              '무료(MIT 코어)': '페르소나, 폴더, 첨부, 비전',
+              'Pro 전용': '그룹 채팅, 메모리, 분기',
+            },
+            {
+              '영역': '음성',
+              '무료(MIT 코어)': '음성 입력, 시스템 음성, Kokoro',
+              'Pro 전용': 'ElevenLabs·Grok 음성',
+            },
+            {
+              '영역': '검색과 도구',
+              '무료(MIT 코어)': 'SearXNG, MCP',
+              'Pro 전용': 'Pro Search, URL 리더, Code Sandbox',
+            },
+            {
+              '영역': '클라우드 제공업체',
+              '무료(MIT 코어)': '무료 목록에 없음',
+              'Pro 전용': '내 키: OpenRouter, Mistral, Gemini',
+            },
+            {
+              '영역': '데이터',
+              '무료(MIT 코어)': '채팅 PDF·TXT 내보내기',
+              'Pro 전용': '앱 잠금, 클라우드 백업, Markdown 내보내기',
+            },
+          ],
+          note:
+            '[lmmini.com 오픈소스 페이지](https://lmmini.com/open-source.html)(2026년 12월 22일에 읽음)를 요약했습니다. 미국 App Store 설명은 그룹 채팅, 메모리, 백그라운드 생성을 Pro로 표시하지 않은 채 나열하고 있고, 일본 App Store와 Google Play는 원격 접속을 Pro로 표시합니다. 구입 전에 앱 안의 결제 화면에서 확인하세요.',
         },
         features: {
           id: 'key-features',
           title: '개발자가 밝힌 기능',
           content: [
-            '**아래 내용은 모두 App Store 설명과 릴리스 노트에서 가져온 것이며, 직접 테스트하지 않았습니다.**',
+            '**아래 내용은 모두 App Store 설명, lmmini.com 페이지, 릴리스 노트에서 가져온 것이며 직접 테스트하지 않았습니다.**',
           ],
           items: [
-            '**채팅.** 폴더가 있는 대화 기록과 컨텍스트 사용량 표시, 페르소나, 최대 5개 모델의 그룹 채팅, 메모리, 채팅 전체에 대한 기기 내 의미 검색, 백그라운드 생성.',
-            '**모델과 서버.** 기기 내 모델 다운로드와 실행, 사용자 지정 헤더가 있는 사용자 지정 서버 연결, 휴대폰에서 LM Studio 모델 관리와 다운로드, LM Studio 채팅 가져오기.',
-            '**음성과 이미지.** Kokoro 음성 채팅, ComfyUI와 Automatic1111을 통한 이미지 생성.',
-            '**도구와 검색.** SearXNG를 통한 웹 검색과 MCP 도구 호출이 있으며, 버전 1.10.3부터 LM Studio의 MCP 도구를 Siri와 단축어에서도 쓸 수 있습니다.',
-            '**Apple 기기.** 버전 1.10.0부터 Apple Watch 앱, 버전 1.10.4부터 Apple Intelligence 채팅을 지원합니다.',
+            '**채팅.** 폴더가 있는 대화 기록과 컨텍스트 사용량 표시, 페르소나, 최대 5개 모델의 그룹 채팅, 메모리, 기기 내 채팅 간 의미 검색, 백그라운드 생성. 버전 1.10.14부터 캐릭터가 채팅에서 반응하고 SillyTavern 카드를 가져올 수 있습니다. 1.10.4부터 설정 화면에 Wi-Fi에서 찾은 서버가 표시되고, 채팅은 말풍선 또는 전체 너비 스타일을 고를 수 있습니다.',
+            '**모델과 서버.** 기기 내 모델 다운로드와 실행, 사용자 지정 헤더가 있는 맞춤 서버 연결, 휴대폰에서 LM Studio의 모델 관리와 다운로드, LM Studio 채팅 가져오기. 버전 1.10.7에서 Mac과의 직접 Wi-Fi 연결이, 1.10.10에서 어떤 요금제에서든 자체 GGUF 또는 MLX 모델 1개를 가져오는 기능이 추가되었습니다. 1.10.3부터 API 키, 토큰, 서버 헤더는 Keychain 또는 Keystore에 저장됩니다.',
+            '**음성과 이미지.** Kokoro 음성 채팅, 1.10.3부터 독일어·러시아어 Piper 음성, ComfyUI와 Automatic1111을 통한 이미지 생성.',
+            '**도구와 검색.** SearXNG 웹 검색과 MCP 도구 호출. 버전 1.10.3부터 LM Studio MCP 도구를 Siri와 단축어에서도 쓸 수 있고, 1.11.0부터는 Task 모드가 작업을 위해 웹을 탐색합니다.',
+            '**기기.** 버전 1.10.0부터 Apple Watch 앱, 버전 1.10.4부터 지원되는 iOS 26·macOS 26 기기의 Apple Intelligence 채팅, 그리고 Android 앱.',
           ],
           note: '실제로 무엇이 동작하는지는 설치한 빌드가 최종 기준입니다.',
         },
@@ -3083,14 +4044,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: '개인정보 처리방침과 데이터 흐름',
           content: [
-            '**개인정보 처리방침에 따르면 앱은 개인 데이터를 외부 서버나 제3자에게 수집·저장·전송하지 않으며, 모든 처리는 기기와 로컬 LM Studio 서버 사이에서 이루어집니다.** 채팅 기록, 설정, 서버 연결 정보는 기기에 저장된다고 하며 분석이나 광고 서비스는 언급하지 않습니다.',
-            '방침의 최종 업데이트는 2025년 8월 16일로 첫 출시보다 5주 앞서며, 기기 내 모델, Ollama, Jan AI, oMLX, LM Mini Connect, 클라우드 API 제공업체, 암호화된 클라우드 백업은 언급하지 않습니다. App Store 개인정보 라벨은 “데이터 수집 없음”이며 Apple이 이를 확인하지 않았다고 표시합니다. 설명문은 선택형 클라우드 제공업체로의 요청이 사용자가 고른 제공업체로 간다고 덧붙입니다.',
+            '**LM Mini에는 날짜가 다른 두 개의 개인정보 처리방침이 있으며, App Store 개인정보 라벨은 개발자의 신고에 따라 “데이터 수집 없음”입니다.**',
+            'App Store에 연결된 방침(neuro9.net, 2025년 8월 16일자)은 앱이 개인 데이터를 외부 서버나 제3자에게 수집·저장·전송하지 않고, 모든 처리가 기기와 로컬 LM Studio 서버 사이에서 이뤄지며, 제3자 분석이나 광고 서비스가 없다고 밝힙니다. 이 방침은 기기 내 모델, Ollama, 원격 접속, 클라우드 제공업체가 등장하기 전의 것입니다.',
+            'lmmini.com 방침(2026년 10월 6일자)은 채팅이 기본적으로 로컬에 남고, 일반 채팅은 LM Mini 서버가 아니라 직접 설정한 백엔드로 간다고 밝힙니다. 릴레이는 암호화된 패킷을 전달할 뿐 채팅을 저장하지 않으며, iCloud 동기화와 직접 정한 암호문구로 암호화한 백업은 선택 사항이라고 합니다. 또한 스토어 앱은 Google Firebase에 연결할 수 있고, 익명 계정 ID와 앱 실행, 플랫폼, 결제 화면 조회, 첫 구매 같은 Firebase Analytics 이벤트를 쓰지만 “채팅 텍스트나 프롬프트는 아님”(취지)이라고 하며, 소스에서 직접 빌드한 버전에는 Firebase 설정이 없다고 합니다.',
+            'Google Play의 “데이터 보안” 섹션은 개발자의 신고에 따라 수집되는 데이터도, 제3자와 공유되는 데이터도 없다고 밝힙니다.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                '앱이 클로즈드 소스여서 이 진술들을 코드로 확인할 수 없으며, PromptQuorum도 네트워크 트래픽을 점검하지 않았습니다. 클라우드 API, LM Mini Connect, 클라우드 백업을 사용한다면 어떤 데이터가 기기 밖으로 나가는지 앱에서 확인하시기 바랍니다.',
+                '코어 소스 코드는 공개되어 있지만 Pro 기능과 스토어 빌드는 비공개이며, PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. lmmini.com 방침은 Firebase Analytics를 언급하는데 App Store 라벨은 “데이터 수집 없음”이라고 하므로, 이 리뷰는 두 내용이 어떻게 양립하는지 판단할 수 없습니다. 클라우드 제공업체, 원격 접속, 백업을 쓰는 분은 어떤 데이터가 기기 밖으로 나가는지 앱 안에서 확인하세요.',
             },
           ],
         },
@@ -3098,9 +4061,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'who-should-use',
           title: '이런 분께 적합합니다',
           items: [
-            '**이미 LM Studio, Ollama, Jan AI, oMLX를 운영하는 iPhone·iPad 사용자.** 앱 하나로 집의 서버와, 밖에 있을 때의 휴대폰 모델을 모두 다룹니다.',
-            '**서버 없이 기기 내 모델을 시험해 보고 싶은 분.** 모델을 내려받거나 지원 기기에서 Apple Intelligence를 쓰면 됩니다.',
-            '**ComfyUI, Automatic1111, MCP 도구를 쓰는 분**으로, 이를 휴대폰 채팅 클라이언트에서 쓰고 싶은 경우입니다.',
+            '**이미 LM Studio, Ollama, Jan AI, oMLX를 운영하는 iPhone, iPad, Android 사용자.** 앱 하나로 집의 서버와, 밖에 있을 때의 휴대폰 모델을 함께 다룰 수 있습니다.',
+            '**서버 없이 기기 내 모델을 써 보고 싶은 분.** 스타터 모델을 내려받거나 지원되는 기기에서 Apple Intelligence를 쓸 수 있습니다.',
+            '**ComfyUI, Automatic1111, MCP 도구를 쓰는 분**으로, 휴대폰 채팅 클라이언트에서 쓰고 싶은 분.',
+            '**코드를 직접 읽어 보고 싶은 분.** 무료 코어는 GitHub에서 MIT 라이선스입니다.',
           ],
         },
         whoShouldNotUse: {
@@ -3108,12 +4072,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '확인하지 못한 사항',
           items: [
             '**실제 사용 동작.** 이 리뷰는 응답 시간을 재거나 오프라인 사용을 테스트하거나 배터리와 저장 공간을 측정하지 않았습니다.',
-            '**기기 내 런타임과 모델.** 소개 페이지에는 기기 내 모드의 추론 엔진, 모델 목록, 필요한 저장 공간이 나와 있지 않습니다.',
-            '**LM Mini Connect의 작동 방식.** 사용자가 관리하는 키로 암호화된다고 하지만 트래픽이 거치는 경로는 설명되어 있지 않습니다.',
-            '**유료 등급이 여는 기능.** 소개 페이지는 무료 기능과 유료 기능을 구분하지 않습니다.',
-            '**설정의 어려움.** App Store 공개 리뷰 두 건이 문제를 지적합니다. 하나는 iOS가 로컬 네트워크 접근 권한을 한 번도 묻지 않았다는 내용(2026년 3월)이고, 다른 하나는 데스크톱 보조 앱이 필요하다는 주장으로 개발자가 이를 부인했습니다(2026년 7월).',
-            '**소스 코드와 Mac 빌드.** 앱은 클로즈드 소스이고 공개 저장소를 찾지 못했으며, Mac 버전이 네이티브인지 Mac에서 실행되는 iPad 앱인지도 나와 있지 않습니다.',
-            '**언어.** 소개 페이지의 언어는 영어뿐이지만 릴리스 노트에는 독일어와 러시아어 음성이 언급됩니다.',
+            '**어떤 빌드가 어떤 기능을 잠그는지.** 스토어 앱이 어떤 Pro 기능을 잠그는지는 확인하지 않았습니다. 무료 스타터 모델 수도 출처마다 다릅니다. GitHub README는 6개, lmmini.com의 문서·다운로드·오픈소스 페이지는 4개, Getting started 페이지는 6개라고 합니다.',
+            '**원격 릴레이와 분석.** lmmini.com 방침은 암호화된 릴레이와 채팅 텍스트를 제외한 Firebase Analytics를 설명합니다. PromptQuorum은 경로도 암호화도 테스트하지 않았으며, App Store 라벨은 “데이터 수집 없음”입니다.',
+            '**설정의 어려움과 결제 화면 불만.** App Store 리뷰에는 문제가 적혀 있습니다. iOS가 로컬 네트워크 접근을 한 번도 요청하지 않았다(2026년 3월 9일), 데스크톱 보조 앱이 필요하다는 주장에 개발자는 사실이 아니라고 답함(2026년 7월 15일), 구독 안내가 너무 많다는 지적에 개발자는 LM Studio와의 채팅은 무료라고 답함(2026년 8월 10일). Google Play 리뷰에는 로컬 모델이 유료 벽 뒤에 있다는 지적(개발자는 반박, 2026년 10월 6일)과 Pro가 비싸다는 지적(2026년 11월 4일)이 있습니다.',
+            '**Mac 빌드.** App Store 소개 페이지는 iPhone, iPad, Mac을 함께 다루지만 lmmini.com은 LM Mini Home을 Mac의 주된 다운로드로 안내합니다. 둘을 비교해 보지는 않았습니다.',
+            '**언어.** App Store는 영어만 표시하고, README는 영어, 독일어, 스페인어, 프랑스어, 러시아어, 중국어를 언급하며, 버전 1.11.1에서 덴마크어와 에스페란토가 추가되었습니다.',
+            '**평생 이용권.** 약관은 이를 개발자가 앱을 상업적으로 제공하고 유지하는 기간에 연결합니다.',
           ],
         },
         vsAlternatives: {
@@ -3127,6 +4091,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이',
           ],
           rows: [
+            {
+              '앱': '[Locally AI](/ko/power-local-llm/locally-ai-review)',
+              '플랫폼': 'iOS, macOS',
+              '가격 / 라이선스': '무료 / 비공개 소스',
+              '핵심 차이': 'LM Studio 공식 모바일 앱, LM Link(프리뷰)로 Mac에 연결',
+            },
+            {
+              '앱': '[Chapper](/ko/power-local-llm/chapper-review)',
+              '플랫폼': 'iOS',
+              '가격 / 라이선스': '부분 무료 / 비공개 소스',
+              '핵심 차이': 'LM Studio, Ollama, OpenAI 호환 서버용 클라이언트',
+            },
             {
               '앱': '[Enchanted](/ko/power-local-llm/enchanted-review)',
               '플랫폼': 'iOS, macOS',
@@ -3143,7 +4119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '앱': '[Private Mind](/ko/power-local-llm/private-mind-review)',
               '플랫폼': 'iOS, Android',
               '가격 / 라이선스': '무료 / MIT',
-              '핵심 차이': '기기 내 문서 질의응답을 지원하는 오픈소스 오프라인 채팅',
+              '핵심 차이': '기기 내 문서 Q&A를 갖춘 오픈소스 오프라인 채팅',
             },
             {
               '앱': '[AnythingLLM Mobile](/ko/power-local-llm/anythingllm-mobile-review)',
@@ -3152,26 +4128,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '핵심 차이': '로컬 AnythingLLM 워크스페이스에 원격 접속',
             },
           ],
-          note: '경쟁 앱의 정보는 자주 바뀝니다. 각 앱의 현재 가격, 라이선스, 플랫폼은 해당 앱의 소개 페이지에서 확인하시기 바랍니다.',
+          note:
+            '각 행은 각 앱의 소개 페이지를 읽은 PromptQuorum 리뷰를 요약한 것입니다. 경쟁 앱 정보는 자주 바뀌므로 가격, 라이선스, 지원 플랫폼은 각 앱의 소개 페이지에서 확인하세요. LM Studio 블로그([링크](https://lmstudio.ai/blog/locally-lm-link), 2026년 12월 22일에 읽음)에 따르면 LM Link는 프리뷰 단계이며 LM Studio 계정이 필요합니다.',
         },
         faq: {
           id: 'faq',
           title: '자주 묻는 질문',
           faqs: [
             {
-              q: 'LM Mini는 Android에서 실행되나요?',
+              q: 'LM Mini는 Android에서 작동하나요?',
               a:
-                'Android 빌드는 찾지 못했습니다. 소개 페이지는 iPhone, iPad, Mac, Apple Watch, Apple Vision 기기만 다룹니다.',
+                '네. 개발자는 Android 7.0 이상용 Android 앱을 Google Play에서 제공합니다. 2026년 12월 22일 기준 소개 페이지에는 리뷰 50개에 3.7점, 다운로드 “1K+”, 2026년 12월 18일자 업데이트가 표시되어 있었습니다.',
             },
             {
-              q: 'LM Mini의 Apple Intelligence 채팅이란 무엇인가요?',
+              q: 'LM Mini는 오픈소스인가요?',
               a:
-                '버전 1.10.4에서 추가되었으며, 지원되는 iOS 26·macOS 26 기기에서 다운로드 없이 기기에 내장된 모델과 채팅합니다. 내려받은 모델이나 직접 운영하는 서버와는 별개입니다.',
+                '개발자에 따르면 일부만 그렇습니다. 무료 코어는 GitHub에서 MIT 라이선스입니다. lmmini.com 페이지는 Pro 기능, LM Mini 이름과 로고, 공식 스토어 빌드의 호스팅 서비스가 독점이라고 밝힙니다.',
             },
             {
-              q: 'LM Mini는 API 키를 어디에 저장하나요?',
+              q: 'LM Mini를 LM Studio에 연결하려면 어떻게 하나요?',
               a:
-                '버전 1.10.3 릴리스 노트에 따르면 API 키, 토큰, 서버 헤더는 이제 일반 설정이 아니라 Keychain / Keystore에 보관됩니다.',
+                'lmmini.com 문서에 따르면 LM Studio에서 Developer를 열어 서버를 시작하고 “Serve on Local Network”를 켠 뒤, LM Mini에 http://<컴퓨터의 IP 주소>:1234를 입력합니다. 휴대폰과 컴퓨터가 같은 Wi-Fi에 있어야 하며, 게스트 네트워크는 연결을 막을 수 있고 휴대폰에서는 “localhost”가 작동하지 않습니다. Ollama는 포트 11434를 씁니다.',
+            },
+            {
+              q: 'LM Mini는 Locally AI, LM Link와 어떻게 다른가요?',
+              a:
+                'Locally AI는 LM Studio가 직접 내놓은 모바일 앱이고, 2026년 6월 4일에 발표된 LM Link는 종단 간 암호화로 이를 컴퓨터와 연결합니다. LM Studio는 이를 프리뷰라고 부르며 LM Studio 계정이 필요합니다. 소개 페이지에 따르면 LM Mini는 Ollama, Jan AI, oMLX에도 연결되며 Pro 등급을 판매합니다. [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review)를 참고하세요.',
+            },
+            {
+              q: 'LM Mini의 Apple Intelligence 채팅은 무엇인가요?',
+              a:
+                '버전 1.10.4에서 추가된 기능으로, 지원되는 iOS 26·macOS 26 기기에서 다운로드 없이 기기에 내장된 모델과 채팅합니다. 내려받은 모델이나 직접 운영하는 서버와는 별개입니다.',
             },
           ],
         },
@@ -3179,30 +4166,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: '결론',
           content:
-            'LM Mini는 기능이 풍부하고 업데이트가 활발한 iPhone·iPad 클라이언트로, “로컬”을 하나의 스펙트럼으로 다룹니다. 휴대폰의 모델, 직접 운영하는 컴퓨터의 모델, 거기로 가는 원격 경로, 선택형 클라우드 API입니다. 한계는 클로즈드 소스 코드, LM Studio 연결만 설명하는 개인정보 처리방침, 설명이 없는 원격 서비스입니다. 이미 LM Studio, Ollama, Jan AI를 쓰는 독자에게 적합하며, 전부 기기 안에서 도는 오픈소스 앱이 필요하다면 [Private Mind](/ko/power-local-llm/private-mind-review)나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)를 비교해 보시기 바랍니다.',
+            'LM Mini는 iPhone, iPad, Android, Mac용의 기능이 풍부한 채팅 클라이언트로, “로컬”을 하나의 스펙트럼으로 다룹니다. 휴대폰의 모델, 내 컴퓨터의 모델, 그곳으로 가는 원격 경로, 선택형 클라우드 API입니다. App Store 버전 기록에는 2026년 9월 8일부터 12월 20일까지 25개 릴리스가 있습니다. 출처에 따르면 공개된 MIT 코어와 문서화된 Free와 Pro 구분은 강점입니다. 한계는 비공개인 Pro 기능과 스토어 빌드, 2025년 8월자 App Store 연결 개인정보 방침, “데이터 수집 없음” 라벨과 나란히 있는 Firebase Analytics 언급, 설정과 결제 화면 불만을 전하는 리뷰입니다. 이미 LM Studio, Ollama, Jan AI를 운영하는 독자에게 맞습니다. 완전한 오픈소스 기기 내 앱을 찾는다면 [Private Mind](/ko/power-local-llm/private-mind-review)나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)를, LM Studio의 공식 모바일 앱을 원한다면 [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review)를 보세요.',
         },
         sources: {
           id: 'sources',
           title: '출처',
           items: [
-            '[App Store의 LM Mini](https://apps.apple.com/us/app/lm-mini/id6751125309) — 설명, 버전 기록, 앱 내 구입, 개인정보 라벨, 평점. 2026년 10월 24일 확인.',
-            '[LM Mini 개인정보 처리방침](https://neuro9.net/LMMini/privacy.html) — 데이터 처리 방식. 최종 업데이트: 2025년 8월 16일.',
-            '[Apple의 LM Mini 조회 데이터](https://itunes.apple.com/lookup?id=6751125309&country=us) — 버전, 출시일, 지원 기기, 파일 크기. 2026년 10월 24일 확인.',
-            '[SiliconShelf의 LM Mini](https://siliconshelf.app/apps/lm-mini/) — 키워드 기준으로 앱에 “on-device”와 “offline” 태그를 붙이고 테스트하지 않았다고 밝히는 제3자 디렉터리의 요약.',
+            '[App Store의 LM Mini](https://apps.apple.com/us/app/lm-mini/id6751125309) — 설명, 버전 기록, 앱 내 구입, 개인정보 라벨, 평점과 리뷰(2026년 12월 22일에 읽음). 가격과 소개 문구를 위해 독일, 프랑스, 스페인, 일본, 한국, 브라질 스토어도 읽었습니다.',
+            '[Apple의 LM Mini 조회 데이터](https://itunes.apple.com/lookup?id=6751125309&country=us) — 버전, 출시일, 지원 기기, 파일 크기(2026년 12월 22일에 읽음).',
+            '[Google Play의 LM Mini](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ko) — 소개 페이지, “데이터 보안” 섹션, 리뷰(2026년 12월 22일에 읽음).',
+            '[lmmini.com 오픈소스 페이지](https://lmmini.com/open-source.html) — 무료 코어와 Pro 기능, 라이선스 범위(2026년 12월 22일에 읽음).',
+            '[lmmini.com 개인정보 처리방침](https://lmmini.com/privacy.html)(2026년 10월 6일자)과 [약관](https://lmmini.com/terms.html) — 데이터 흐름, Firebase, 릴레이, 평생 이용권 문구(2026년 12월 22일에 읽음).',
+            '[lmmini.com 다운로드 페이지](https://lmmini.com/download.html)와 [시작하기 문서](https://lmmini.com/docs/getting-started.html) — 플랫폼, Mac·Windows 다운로드, LM Studio 연결 단계(2026년 12월 22일에 읽음).',
+            '[GitHub의 LM Mini](https://github.com/slim-elephant/lm-mini) — README, 라이선스, 릴리스(2026년 12월 22일에 읽음).',
+            '[neuro9.net의 LM Mini 개인정보 처리방침](https://neuro9.net/LMMini/privacy.html) — App Store에 연결된 방침, 2025년 8월 16일자.',
+            '[iPhone과 iPad의 LM Link(LM Studio 블로그)](https://lmstudio.ai/blog/locally-lm-link) — Locally AI와 LM Link(2026년 12월 22일에 읽음).',
           ],
         },
         relatedReading: {
           id: 'related-reading',
           title: '관련 읽을거리',
           items: [
-            '[Enchanted 리뷰](/ko/power-local-llm/enchanted-review) — iPhone과 Mac용 무료 Apache 2.0 Ollama 클라이언트.',
+            '[Locally AI 리뷰](/ko/power-local-llm/locally-ai-review) — LM Studio 공식 모바일 앱, LM Link로 컴퓨터에 연결.',
+            '[Chapper 리뷰](/ko/power-local-llm/chapper-review) — LM Studio와 Ollama 서버용 부분 무료 iPhone·iPad 클라이언트.',
+            '[Enchanted 리뷰](/ko/power-local-llm/enchanted-review) — iPhone과 Mac용 무료 Apache 2.0 라이선스 Ollama 클라이언트.',
             '[PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — iOS와 Android용 무료 오픈소스 기기 내 채팅 클라이언트.',
             '[Private Mind 리뷰](/ko/power-local-llm/private-mind-review) — iPhone과 Android용 무료 MIT 라이선스 오프라인 채팅 앱.',
             '[AnythingLLM Mobile 리뷰](/ko/power-local-llm/anythingllm-mobile-review) — 로컬 AnythingLLM 워크스페이스용 모바일 클라이언트.',
             '[LM Studio 리뷰](/ko/power-local-llm/lm-studio-review) — LM Mini가 연결하는 데스크톱 앱.',
-            '[Ollama 리뷰](/ko/power-local-llm/ollama-review) — LM Mini가 사용할 수 있는 로컬 모델 서버.',
-            '[2026년 iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone용 앱을 더 폭넓게 정리한 글.',
-            '[Phantasm 리뷰](/ko/power-local-llm/phantasm-review) — 직접 운영하는 Ollama·vLLM·llama.cpp 서버용 무료 iPhone 채팅 클라이언트로, 개발자에 따르면 계정이 필요 없습니다.',
+            '[Ollama 리뷰](/ko/power-local-llm/ollama-review) — LM Mini가 쓸 수 있는 로컬 모델 서버.',
+            '[2026년 iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — 더 넓은 iPhone 모음.',
+            '[Phantasm 리뷰](/ko/power-local-llm/phantasm-review) — 직접 운영하는 Ollama, vLLM, llama.cpp 서버용 무료 iPhone 채팅 클라이언트로, 개발자에 따르면 계정이 필요 없습니다.',
           ],
         },
       },
