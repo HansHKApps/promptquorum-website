@@ -5651,22 +5651,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "localbrief-review",
-        "title": "LocalBrief Review: Offline AI Meeting Recorder for iPhone and Mac with On-Device Transcription and Briefs",
-        "url": "/power-local-llm/localbrief-review",
+        "slug": "local-operator-review",
+        "title": "Local Operator Review: Free Desktop AI Agent for Your Computer",
+        "url": "/power-local-llm/local-operator-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "localdive-review",
-        "title": "localdive Review: Open-Source Voice Computer-Use Agent with Local Models for Mac, Windows and Linux",
-        "url": "/power-local-llm/localdive-review",
+        "slug": "localbrief-review",
+        "title": "LocalBrief Review: Offline AI Meeting Recorder for iPhone and Mac with On-Device Transcription and Briefs",
+        "url": "/power-local-llm/localbrief-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 255,
+    "totalCount": 257,
     "capped": true
   },
   "Piper TTS": {
@@ -11129,14 +11129,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "localsr-review",
-        "title": "LocalSR Review: Free Open-Source AI Image and Video Upscaler That Runs Offline on Your Computer",
-        "url": "/power-local-llm/localsr-review",
+        "slug": "local-operator-review",
+        "title": "Local Operator Review: Free Desktop AI Agent for Your Computer",
+        "url": "/power-local-llm/local-operator-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 45,
+    "totalCount": 46,
     "capped": true
   },
   "FluidVoice": {
@@ -13214,7 +13214,7 @@
         "slug": "local-operator-review",
         "title": "Local Operator Review: Free Desktop AI Agent for Your Computer",
         "url": "/power-local-llm/local-operator-review",
-        "dateModified": "2026-10-24",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -19695,6 +19695,36 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Refto": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "refto-review",
+        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
+        "url": "/power-local-llm/refto-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "Rin Chat": {

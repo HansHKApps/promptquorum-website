@@ -255,6 +255,7 @@ import { app as app_sprich } from './apps/sprich'
 import { app as app_weesper_neon_flow } from './apps/weesper-neon-flow'
 import { app as app_whispy } from './apps/whispy'
 import { app as app_pixafind } from './apps/pixafind'
+import { app as app_refto } from './apps/refto'
 import { app as app_rin_chat } from './apps/rin-chat'
 import { app as app_sablate } from './apps/sablate'
 import { app as app_cocoindex } from './apps/cocoindex'
@@ -1025,6 +1026,7 @@ export const localAiApps: ToolRecord[] = [
   app_weesper_neon_flow,
   app_whispy,
   app_pixafind,
+  app_refto,
   app_rin_chat,
   app_sablate,
   app_cocoindex,
