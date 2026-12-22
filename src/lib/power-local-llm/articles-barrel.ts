@@ -84,6 +84,7 @@ import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_macparakeet_review } from './articles/macparakeet-review'
 import { article as a_murmure_review } from './articles/murmure-review'
 import { article as a_voicetypr_review } from './articles/voicetypr-review'
+import { article as a_appflowy_review } from './articles/appflowy-review'
 import { article as a_affine_review } from './articles/affine-review'
 import { article as a_grist_review } from './articles/grist-review'
 import { article as a_chat2db_review } from './articles/chat2db-review'
@@ -938,6 +939,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'macparakeet-review': a_macparakeet_review,
   'murmure-review': a_murmure_review,
   'voicetypr-review': a_voicetypr_review,
+  'appflowy-review': a_appflowy_review,
   'affine-review': a_affine_review,
   'grist-review': a_grist_review,
   'chat2db-review': a_chat2db_review,
