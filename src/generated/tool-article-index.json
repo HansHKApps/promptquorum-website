@@ -75,9 +75,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "pygpt-review",
-        "title": "PyGPT Review: Open-Source Desktop AI Assistant for Windows, Linux and macOS",
-        "url": "/power-local-llm/pygpt-review",
+        "slug": "row-bot-review",
+        "title": "Row-Bot Review: Local-First AI Assistant",
+        "url": "/power-local-llm/row-bot-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 227,
+    "totalCount": 228,
     "capped": true
   },
   "vLLM": {
@@ -4148,7 +4148,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 29,
     "capped": true
   },
   "Haystack": {
@@ -5486,7 +5486,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 39,
+    "totalCount": 40,
     "capped": true
   },
   "faster-whisper": {
@@ -5497,6 +5497,14 @@
         "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
         "url": "/power-local-llm/faster-whisper-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "sablate-review",
+        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
+        "url": "/power-local-llm/sablate-review",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -5529,14 +5537,6 @@
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "sablate-review",
-        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
-        "url": "/power-local-llm/sablate-review",
-        "dateModified": "2026-11-07",
         "tier": "about"
       },
       {
@@ -12473,6 +12473,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "sablate-review",
+        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
+        "url": "/power-local-llm/sablate-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-ai-courses-certifications-2026",
         "title": "Best AI Courses and Certifications: 2026 Buying Guide",
         "url": "/power-local-llm/best-ai-courses-certifications-2026",
@@ -12525,14 +12533,6 @@
         "title": "Local Coding LLM Without Internet: Fully Offline Dev Setup (2026)",
         "url": "/power-local-llm/local-coding-llm-without-internet",
         "dateModified": "2026-12-18",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-app-non-technical-users",
-        "title": "Best Local AI App for Non-Technical Users (2026)",
-        "url": "/power-local-llm/local-ai-app-non-technical-users",
-        "dateModified": "2026-12-16",
         "tier": "about"
       }
     ],
@@ -12677,6 +12677,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "sablate-review",
+        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
+        "url": "/power-local-llm/sablate-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "llm-radar-review",
         "title": "LLM Radar Review: See Which Local AI Apps Hold Your Mac’s Memory",
         "url": "/power-local-llm/llm-radar-review",
@@ -12689,14 +12697,6 @@
         "title": "Whispy Review: Private Audio Transcription for Mac and Windows",
         "url": "/power-local-llm/whispy-review",
         "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "sablate-review",
-        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
-        "url": "/power-local-llm/sablate-review",
-        "dateModified": "2026-11-07",
         "tier": "mentioned"
       }
     ],
@@ -12997,18 +12997,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-12-11",
+        "slug": "sablate-review",
+        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
+        "url": "/power-local-llm/sablate-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "sablate-review",
-        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
-        "url": "/power-local-llm/sablate-review",
-        "dateModified": "2026-11-07",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -15234,7 +15234,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 323,
+    "totalCount": 324,
     "capped": true
   },
   "Qdrant": {
@@ -18341,26 +18341,18 @@
     "totalCount": 1,
     "capped": false
   },
-  "PyGPT": {
+  "QOwnNotes": {
     "articles": [
       {
         "cluster": "power-local-llm",
-        "slug": "pygpt-review",
-        "title": "PyGPT Review: Open-Source Desktop AI Assistant for Windows, Linux and macOS",
-        "url": "/power-local-llm/pygpt-review",
+        "slug": "qownnotes-review",
+        "title": "QOwnNotes Review: Free Markdown Notepad with Opt-In AI and a Built-In MCP Server",
+        "url": "/power-local-llm/qownnotes-review",
         "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-11-20",
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 1,
     "capped": false
   },
   "Kelivo": {
@@ -19138,7 +19130,7 @@
         "slug": "sablate-review",
         "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
         "url": "/power-local-llm/sablate-review",
-        "dateModified": "2026-11-07",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {

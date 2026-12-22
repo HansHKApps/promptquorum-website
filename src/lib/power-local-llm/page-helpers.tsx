@@ -1346,6 +1346,7 @@ const HUB_THEMES: Array<{
       'airunner-review',
       'orcah-studio-review',
       'affine-review',
+      'qownnotes-review',
       'grist-review',
       'pygpt-review',
       'kelivo-review',

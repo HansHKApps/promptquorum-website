@@ -1,7 +1,7 @@
 // Local AI App Directory — Sablate: offline subtitle generation, translation and burn-in for Windows and macOS (layer: desktop subtitle tool, speech-to-text)
-// Added 2026-11-06. Facts verified 2026-11-06 against sablate.com (home, /pricing, /features, /download, /docs, /changelog, /about, /contact,
-// /legal/privacy and /legal/terms, both dated "October 2026"; /de and /de/pricing show the same USD prices).
-// Latest version 1.0.2 released 2026-10-19 (changelog, tagged "Latest"; v1.0.1 2026-10-01, v1.0.0 2026-09-01). 18 days old on 2026-11-06, so the 3-month stale warning is OFF.
+// Added 2026-11-06. Facts re-verified 2026-12-22 against sablate.com (home, /pricing, /features, /download, /docs, /changelog, /about,
+// /legal/privacy dated "December 2026" and /legal/terms dated "October 2026"; the localized pages show the same USD prices).
+// Latest version 1.4.3 released 2026-12-07 (changelog; 11 releases since v1.0.0 on 2026-09-01). 15 days old on 2026-12-22, so the 3-month stale warning is OFF.
 // No GitHub repository, no store listing and no public release feed exist, so the website changelog is the primary source of the release date.
 // Prices (USD, home/pricing; the German pages show the same USD amounts, no EUR/JPY/BRL/KRW strings; VAT is not mentioned): Free forever (videos up to 10 minutes,
 // 3 transcription jobs a month, Fast and Balanced models, 1 translation layer with Argos, credit line / corner mark on exports); Pro $29 once or $5.99 a month;
@@ -11,7 +11,8 @@
 // ffmpeg and libass; audio and video are never uploaded. Cloud engines (OpenAI and ElevenLabs transcription, DeepL, OpenAI and Claude translation) are Pro-only,
 // need the user's own API key and are off by default. Not network-silent: docs list an update check every few hours, a licence check about once a day on Pro,
 // anonymous usage statistics (PostHog, EU) and the optional feature-suggestion form; no opt-out for the statistics was found on any page.
-// Closed source (terms forbid reverse engineering). Maker (developer message 2026-11-07, not on any page read, not independently verified): FuumiSoft, a small independent studio in Turkey; developer Furkan Bağcı; also makes File Arbor and Vidray.
+// Proprietary, no public source repository found (terms forbid reverse engineering). Maker: FuumiSoft per the /about page (also FileArbor, Vidray, Purge Uninstaller); no country appears on any page read (privacy, terms, about),
+// so hqCountry stays unset. Turkey and developer Furkan Bağcı come only from the developer message of 2026-11-07, not independently verified.
 // Conflicts on the maker's own pages, kept out of the tile: docs header "Updated September 14, 2026" predates the v1.0.1/v1.0.2 features it describes; "TikTok" named as a preset
 // in features/changelog but not in the list of 13; features page does not mark .ass and soft-subtitled .mkv as Pro while pricing/docs do; model sizes 75 MB-2.9 GB (download) vs 78 MB-3.09 GB (docs): same files, decimal vs binary units (developer, 2026-11-07).
 // Founder round 2026-11-07: Furkan Bağcı found nothing technically wrong, added the maker details and a note (fromTheMaker in the review); first review, badge set because he reviewed the finished text.
@@ -24,13 +25,13 @@ export const app: ToolRecord = {
   name: 'Sablate',
   categories: ['subtitles-dubbing', 'speech-to-text'],
   interfaces: ['desktop'],
-  locality: 'local', // maker: Whisper (faster-whisper), Argos translation and ffmpeg/libass rendering run on the computer, media is never uploaded; cloud engines are Pro-only, opt-in with the user's own API key; update check, Pro licence check and anonymous usage statistics still use the network
+  locality: 'local', // maker: Whisper (faster-whisper), Argos translation and ffmpeg/libass rendering run on the computer, media is not uploaded per the maker; cloud engines are Pro-only, opt-in with the user's own API key; update check, Pro licence check and anonymous usage statistics still use the network
   platforms: ['win', 'mac'], // download page: Windows 10 64-bit or later (.exe), macOS 12 or later (separate Apple Silicon and Intel .dmg builds); no Linux, iOS or Android
   worksWith: ['Whisper', 'faster-whisper', 'Argos Translate', 'FFmpeg', 'libass'],
   engine: 'builtin', // ships its own local engine ("sidecar"); Whisper models download on first use
-  license: 'Proprietary (closed source)', // terms prohibit reverse engineering; no repository
+  license: 'Proprietary', // terms prohibit reverse engineering; no public source repository found
   price: 'freemium', // Free forever with limits; Pro $29 once or $5.99/month
-  hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // download page: NVIDIA GPU accelerates automatically, otherwise runs on CPU (macOS runs on the CPU); about 1.3 GB disk on Windows; no RAM figure stated
+  hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // download page: NVIDIA GPU accelerates automatically, otherwise runs on CPU (Metal GPU on Apple Silicon, CPU on Intel Macs, per the download page 2026-12-22); about 0.9 GB disk on Windows; no RAM figure stated
   stars: null, // no public source repository
   addedDate: '2026-11-06',
   status: 'listed',
@@ -40,7 +41,7 @@ export const app: ToolRecord = {
     web: 'https://sablate.com',
   },
   installEffort: 'installer',
-  installEvidence: 'Download page checked 2026-11-06: Windows 10+ .exe (about 320 MB, 1.3 GB installed) and macOS 12+ .dmg builds for Apple Silicon and Intel via sablate.com/api/download, no terminal step; Whisper models (about 75 MB to 2.9 GB) download inside the app on first use. Signing and notarisation claims not verified',
+  installEvidence: 'Download page checked 2026-12-22: Windows 10+ .exe (about 235 MB, about 0.9 GB on disk) plus a Microsoft Store listing and macOS 12+ .dmg builds for Apple Silicon and Intel via sablate.com/api/download, no terminal step; Whisper models (about 75 MB to 2.9 GB) download inside the app on first use. Signing and notarisation claims not verified',
   tagline: {
     en: 'Subtitle tool for Windows and Mac that, per its maker, transcribes video with Whisper on your computer, translates it, and burns styled captions into the video',
     de: 'Untertitelwerkzeug für Windows und Mac, das laut Hersteller Videos mit Whisper auf Ihrem Rechner transkribiert, übersetzt und gestaltete Untertitel ins Video einbrennt',
@@ -58,13 +59,13 @@ export const app: ToolRecord = {
   compare: { languages: 100, speakerLabels: false, cpuUsable: true },
   reviewSlug: 'sablate-review',
   pqReview: {
-    date: '2026-11-06',
-    version: '1.0.2',
+    date: '2026-12-22',
+    version: '1.4.3',
     versionSourceUrl: 'https://sablate.com/changelog',
   },
-  verdict: 'Best for Windows and Mac users who want to turn a video on their own computer into translated, burned-in captions without uploading it, and who accept a closed-source, freemium app (free for videos up to 10 minutes, Pro $29 once or $5.99 a month); limited by no Linux or mobile version, no speaker labels, an anonymous usage-statistics call with no opt-out described, a maker (FuumiSoft, Turkey) that only a message from the developer names and the website does not yet, and claims PromptQuorum could not verify.',
-  lastVerifiedDate: '2026-11-06',
-  lastUpstreamUpdate: '2026-10-19', // sablate.com/changelog v1.0.2 "October 19, 2026", read 2026-11-06
+  verdict: 'Best for Windows and Mac users who want to turn a video on their own computer into translated, burned-in captions without uploading it, and who accept a proprietary, freemium app (free for videos up to 10 minutes, Pro $29 once or $5.99 a month); limited by no Linux or mobile version, no speaker labels, no public source repository found, an anonymous usage-statistics call with no opt-out described, a maker (FuumiSoft) whose country only the developer names, and claims PromptQuorum could not verify; version 1.4.3 of 7 December 2026.',
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-07', // sablate.com/changelog v1.4.3 "December 7, 2026", read 2026-12-22
   lastUpstreamUpdateSource: 'https://sablate.com/changelog',
   founderReviewedDate: '2026-11-07', // Furkan Bağcı (developer, FuumiSoft) read the finished review on 2026-11-07, said he found nothing technically wrong and added maker details + a founder note; drives the Founder-reviewed banner + star
   founder: {

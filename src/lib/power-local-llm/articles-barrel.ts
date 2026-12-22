@@ -97,6 +97,7 @@ import { article as a_orcah_studio_review } from './articles/orcah-studio-review
 import { article as a_affine_review } from './articles/affine-review'
 import { article as a_grist_review } from './articles/grist-review'
 import { article as a_pygpt_review } from './articles/pygpt-review'
+import { article as a_qownnotes_review } from './articles/qownnotes-review'
 import { article as a_kelivo_review } from './articles/kelivo-review'
 import { article as a_applio_review } from './articles/applio-review'
 import { article as a_chainner_review } from './articles/chainner-review'
@@ -970,6 +971,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'affine-review': a_affine_review,
   'grist-review': a_grist_review,
   'pygpt-review': a_pygpt_review,
+  'qownnotes-review': a_qownnotes_review,
   'kelivo-review': a_kelivo_review,
   'applio-review': a_applio_review,
   'chainner-review': a_chainner_review,
