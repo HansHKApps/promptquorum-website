@@ -1347,6 +1347,7 @@ const HUB_THEMES: Array<{
       'orcah-studio-review',
       'affine-review',
       'docmost-review',
+      'kiln-review',
       'qownnotes-review',
       'grist-review',
       'pygpt-review',

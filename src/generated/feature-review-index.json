@@ -2164,6 +2164,11 @@
     "urlSlug": "docmost-review",
     "url": "/power-local-llm/docmost-review"
   },
+  "kiln": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kiln-review",
+    "url": "/power-local-llm/kiln-review"
+  },
   "pygpt": {
     "cluster": "power-local-llm",
     "urlSlug": "pygpt-review",
