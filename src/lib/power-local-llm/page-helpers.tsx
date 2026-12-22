@@ -1333,6 +1333,7 @@ const HUB_THEMES: Array<{
       'notely-voice-review',
       'voiceink-review',
       'macparakeet-review',
+      'murmure-review',
       'affine-review',
       'scrypted-review',
       'openvoiceos-review',
