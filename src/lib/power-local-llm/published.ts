@@ -913,6 +913,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'local-by-base-compute-review',
   'apfel-review',
   'docmost-review',
+  'mercury-cli-review',
   'localbrief-review',
   'vegaflow-review',
   'localdive-review',

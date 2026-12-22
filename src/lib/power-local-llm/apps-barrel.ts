@@ -207,6 +207,7 @@ import { app as app_lekh_ai } from './apps/lekh-ai'
 import { app as app_local_by_base_compute } from './apps/local-by-base-compute'
 import { app as app_apfel } from './apps/apfel'
 import { app as app_docmost } from './apps/docmost'
+import { app as app_mercury_cli } from './apps/mercury-cli'
 import { app as app_localbrief } from './apps/localbrief'
 import { app as app_vegaflow } from './apps/vegaflow'
 import { app as app_localdive } from './apps/localdive'
@@ -967,6 +968,7 @@ export const localAiApps: ToolRecord[] = [
   app_local_by_base_compute,
   app_apfel,
   app_docmost,
+  app_mercury_cli,
   app_localbrief,
   app_vegaflow,
   app_localdive,
