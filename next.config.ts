@@ -80,6 +80,17 @@ const nextConfig: NextConfig = {
         destination: '/:lang/power-local-llm/local-ai-agents-with-mcp',
         permanent: true,
       },
+      // Year dropped from the slug (2026-12-22): local-ai-trend-2027-cloud-subsidy-collapse -> local-ai-trend-cloud-subsidy-collapse (all 9 locales).
+      {
+        source: '/prompt-bites/local-ai-trend-2027-cloud-subsidy-collapse',
+        destination: '/prompt-bites/local-ai-trend-cloud-subsidy-collapse',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/prompt-bites/local-ai-trend-2027-cloud-subsidy-collapse',
+        destination: '/:lang/prompt-bites/local-ai-trend-cloud-subsidy-collapse',
+        permanent: true,
+      },
       // Year dropped from the slug (2026-12-22): balcony-solar-payback-worth-it-2026 -> balcony-solar-payback-worth-it (all 9 locales).
       {
         source: '/balcony-solar/balcony-solar-payback-worth-it-2026',

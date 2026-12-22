@@ -28,7 +28,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Technical decision-makers evaluating AI infrastructure vendors and tooling budgets for 2027',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -145,7 +145,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Technische Entscheider, die KI-Infrastruktur-Anbieter und Tooling-Budgets für 2027 bewerten',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -262,7 +262,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Décideurs techniques évaluant les fournisseurs d\'infrastructure IA et les budgets outillage pour 2027',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -379,7 +379,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: '2027年に向けてAIインフラベンダーとツール予算を評価する技術意思決定者',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -496,7 +496,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: '正在评估2027年AI基础设施供应商和工具预算的技术决策者',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -613,7 +613,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Responsables técnicos que evalúan proveedores de infraestructura de IA y presupuestos de herramientas para 2027',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -730,7 +730,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'Tomadores de decisão técnica avaliando fornecedores de infraestrutura de IA e orçamentos de ferramentas para 2027',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -847,7 +847,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'صناع القرار التقني الذين يقيّمون موردي البنية التحتية للذكاء الاصطناعي وميزانيات الأدوات لعام 2027',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -964,7 +964,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: '2027년을 대비해 AI 인프라 벤더와 툴링 예산을 평가하는 기술 의사결정자',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',

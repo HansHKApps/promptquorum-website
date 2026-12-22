@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Power users and small teams evaluating high-end local AI hardware investments',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -215,7 +215,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Power-User und kleine Teams, die Investitionen in leistungsstarke lokale KI-Hardware bewerten',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: "Utilisateurs avancés et petites équipes évaluant un investissement dans du matériel IA local haut de gamme",
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -609,7 +609,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: '高性能なローカルAIハードウェアへの投資を検討するパワーユーザーと小規模チーム',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -806,7 +806,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: '正在评估高端本地AI硬件投资的高级用户和小型团队',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -1003,7 +1003,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Usuarios avanzados y equipos pequeños que evalúan una inversión en hardware de IA local de gama alta',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -1200,7 +1200,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Usuários avançados e equipes pequenas avaliando um investimento em hardware de IA local de alto desempenho',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -1397,7 +1397,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'المستخدمون المتقدمون والفرق الصغيرة التي تقيّم الاستثمار في أجهزة ذكاء اصطناعي محلية عالية الأداء',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -1594,7 +1594,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: '고성능 로컬 AI 하드웨어 투자를 검토하는 파워 유저와 소규모 팀',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',

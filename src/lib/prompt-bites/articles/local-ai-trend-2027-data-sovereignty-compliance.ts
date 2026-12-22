@@ -2,7 +2,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { PromptBiteArticle } from '../types'
 
 const siblingBites = [
-  'local-ai-trend-2027-cloud-subsidy-collapse',
+  'local-ai-trend-cloud-subsidy-collapse',
   'local-ai-trend-2027-ai-pc-npu-normalization',
   'local-ai-trend-2027-small-language-models',
   'local-ai-trend-2027-private-rag',
