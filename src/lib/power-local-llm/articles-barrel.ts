@@ -84,6 +84,7 @@ import { article as a_docsgpt_review } from './articles/docsgpt-review'
 import { article as a_notely_voice_review } from './articles/notely-voice-review'
 import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_macparakeet_review } from './articles/macparakeet-review'
+import { article as a_dicta_actnow_review } from './articles/dicta-actnow-review'
 import { article as a_murmure_review } from './articles/murmure-review'
 import { article as a_voicetypr_review } from './articles/voicetypr-review'
 import { article as a_smart_second_brain_review } from './articles/smart-second-brain-review'
@@ -981,6 +982,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'notely-voice-review': a_notely_voice_review,
   'voiceink-review': a_voiceink_review,
   'macparakeet-review': a_macparakeet_review,
+  'dicta-actnow-review': a_dicta_actnow_review,
   'murmure-review': a_murmure_review,
   'voicetypr-review': a_voicetypr_review,
   'smart-second-brain-review': a_smart_second_brain_review,

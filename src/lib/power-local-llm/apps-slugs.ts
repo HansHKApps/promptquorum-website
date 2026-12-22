@@ -240,6 +240,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'notely-voice': 'notely-voice',
   'voiceink': 'voiceink',
   'macparakeet': 'macparakeet',
+  'dicta-actnow': 'dicta-actnow',
   'murmure': 'murmure',
   'voicetypr': 'voicetypr',
   'smart-second-brain': 'smart-second-brain',
