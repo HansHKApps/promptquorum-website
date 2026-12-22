@@ -106,6 +106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: Open-Source Chat App for Your Server or On-Device MLX (Not Benchmarked)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: Offline Translation with Local AI (Not Benchmarked)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: Chat Client for Your Own API Keys and Endpoints (Not Benchmarked)', anchor: '#kelivo' },
+      { label: 'Lekh AI: On-Device Chat, Image Tools and a Local Server (Not Benchmarked)', anchor: '#lekh-ai' },
       { label: 'Models by iPhone Tier', anchor: '#models-by-tier' },
       { label: 'Battery Drain and Thermal Throttling', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri, and Sideloading', anchor: '#ios-integration' },
@@ -638,6 +639,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      lekhAi: {
+        id: 'lekh-ai',
+        title: 'Lekh AI: On-Device Chat, Image Tools and a Local Server (Not Benchmarked)',
+        content:
+          '**Lekh AI is an iPhone and iPad app that downloads chat, vision and image models and runs them on the device, according to the vendor.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing.',
+        items: [
+          '**Models:** Gemma 3, Qwen, Llama 3.2 and OpenELM downloads for chat, vision models, and Stable Diffusion models for images; version 8.2 adds larger mixture-of-experts models of up to 35 billion parameters.',
+          '**Features:** Chat with attached images and documents, memory, voice chat, Siri and Shortcuts actions, image generation and editing tools, an ebook reader and a local API server for other devices on your network.',
+          '**Requirements and price:** iOS or iPadOS 18.0 or later; an iPhone 13 or newer with 6 GB of RAM or more is recommended, and each model needs 5 to 15 GB of storage. Free to download; the App Store lists in-app purchases (Monthly Subscription $0.99, Lifetime).',
+          '**Privacy and licence:** The privacy policy says all AI processing happens on the device and nothing is collected; optional iCloud sync is off the vendor\'s servers. Closed source.',
+          '**Install path:** App Store. The App Store lists version 8.2, updated on 2 November 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the App Store listing and the privacy policy; PromptQuorum did not test Lekh AI on a phone. Full notes: [Lekh AI review](/power-local-llm/lekh-ai-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Models by iPhone Tier',
@@ -942,6 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: Open-Source-Chat-App für Ihren Server oder MLX auf dem Gerät (nicht gemessen)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: Offline-Übersetzen mit lokaler KI (nicht gemessen)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte (nicht gemessen)', anchor: '#kelivo' },
+      { label: 'Lekh AI: Chat auf dem Gerät, Bildwerkzeuge und lokaler Server (nicht gemessen)', anchor: '#lekh-ai' },
       { label: 'Modelle nach iPhone-Modell', anchor: '#models-by-tier' },
       { label: 'Akkuverbrauch und thermisches Throttling', anchor: '#battery-heat' },
       { label: 'iOS Kurzbefehle, Siri und Sideloading', anchor: '#ios-integration' },
@@ -1474,6 +1495,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      lekhAi: {
+        id: 'lekh-ai',
+        title: 'Lekh AI: Chat auf dem Gerät, Bildwerkzeuge und lokaler Server (nicht gemessen)',
+        content:
+          '**Lekh AI ist laut Anbieter eine iPhone- und iPad-App, die Chat-, Vision- und Bildmodelle herunterlädt und auf dem Gerät ausführt.** Sie wurde nach dem Hauptvergleich ergänzt, steht deshalb nicht in der Vergleichstabelle und war nicht Teil unseres Tests.',
+        items: [
+          '**Modelle:** Downloads von Gemma 3, Qwen, Llama 3.2 und OpenELM für den Chat, Vision-Modelle und Stable-Diffusion-Modelle für Bilder; Version 8.2 ergänzt größere Mixture-of-Experts-Modelle mit bis zu 35 Milliarden Parametern.',
+          '**Funktionen:** Chat mit angehängten Bildern und Dokumenten, Gedächtnis, Sprach-Chat, Siri- und Kurzbefehle-Aktionen, Bilderzeugung und Bildbearbeitung, ein E-Book-Reader und ein lokaler API-Server für andere Geräte in Ihrem Netzwerk.',
+          '**Anforderungen und Preis:** iOS oder iPadOS 18.0 oder neuer; empfohlen ist ein iPhone 13 oder neuer mit mindestens 6 GB RAM, und jedes Modell braucht 5 bis 15 GB Speicher. Kostenlos ladbar; der App Store nennt In-App-Käufe (Monatsabo 0,99 $, Lifetime). Preise in US-Dollar; die Preise in Deutschland können abweichen.',
+          '**Datenschutz und Lizenz:** Laut Datenschutzerklärung läuft die gesamte KI-Verarbeitung auf dem Gerät und nichts wird erhoben; die optionale iCloud-Synchronisierung läuft nicht über die Server des Anbieters. Nicht quelloffen.',
+          '**Installationsweg:** App Store. Der App Store nennt Version 8.2, aktualisiert am 2. November 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag und der Datenschutzerklärung; PromptQuorum hat Lekh AI nicht auf einem Telefon getestet. Alle Details: [Lekh-AI-Test](/de/power-local-llm/lekh-ai-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelle nach iPhone-Modell',
@@ -1786,6 +1826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient：自分のサーバーにも端末上のMLXにも対応するオープンソースチャット（未計測）', anchor: '#openclient' },
       { label: 'On-Device AI Translator：ローカルAIでオフライン翻訳（未計測）', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント（未計測）', anchor: '#kelivo' },
+      { label: 'Lekh AI：端末上のチャット、画像ツール、ローカルサーバー（未計測）', anchor: '#lekh-ai' },
       { label: 'iPhoneモデル別推奨モデル', anchor: '#models-by-tier' },
       { label: 'バッテリー消耗と熱スロットリング', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts、Siri、サイドローディング', anchor: '#ios-integration' },
@@ -2318,6 +2359,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      lekhAi: {
+        id: 'lekh-ai',
+        title: 'Lekh AI：端末上のチャット、画像ツール、ローカルサーバー（未計測）',
+        content:
+          '**Lekh AIは、提供元によれば、チャット、ビジョン、画像のモデルをダウンロードして端末上で実行するiPhone・iPad向けアプリです。**メインの比較のあとに追加したため、比較表には含まれず、当方のテスト対象でもありません。',
+        items: [
+          '**モデル：**チャット用のGemma 3、Qwen、Llama 3.2、OpenELMのダウンロード、ビジョンモデル、画像用のStable Diffusionモデル。バージョン8.2で最大350億パラメータの大型Mixture-of-Expertsモデルが加わりました。',
+          '**機能：**画像や文書を添付したチャット、メモリ、音声チャット、SiriとショートカットのAction、画像生成と編集ツール、電子書籍リーダー、同じネットワークの他の端末向けのローカルAPIサーバー。',
+          '**動作要件と価格：**iOSまたはiPadOS 18.0以降。iPhone 13以降でRAM 6GB以上が推奨され、モデル1つにつき5〜15GBのストレージが必要です。ダウンロードは無料で、App Storeにはアプリ内課金（月額サブスクリプション0.99ドル、Lifetime）が表示されています。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
+          '**プライバシーとライセンス：**プライバシーポリシーによれば、AI処理はすべて端末上で行われ、何も収集されません。任意のiCloud同期は提供元のサーバーを経由しません。ソースコードは非公開です。',
+          '**入手経路：**App Store。App Storeにはバージョン8.2（2026年11月2日更新）と表示されています。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の内容は、App Storeの掲載情報とプライバシーポリシーに基づきます。PromptQuorumはLekh AIをスマートフォンでテストしていません。 詳細： [Lekh AIレビュー](/ja/power-local-llm/lekh-ai-review)。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhoneモデル別推奨モデル',
@@ -2622,6 +2682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient : chat open source pour votre serveur ou MLX sur l’appareil (non mesuré)', anchor: '#openclient' },
       { label: 'On-Device AI Translator : traduction hors ligne avec l’IA locale (non mesuré)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo : client de chat pour vos propres clés API et points d’accès (non mesuré)', anchor: '#kelivo' },
+      { label: 'Lekh AI : chat sur l’appareil, outils d’image et serveur local (non mesuré)', anchor: '#lekh-ai' },
       { label: 'Modèles par génération d\'iPhone', anchor: '#models-by-tier' },
       { label: 'Autonomie et surchauffe', anchor: '#battery-heat' },
       { label: 'Raccourcis iOS, Siri et chargement latéral', anchor: '#ios-integration' },
@@ -3154,6 +3215,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      lekhAi: {
+        id: 'lekh-ai',
+        title: 'Lekh AI : chat sur l’appareil, outils d’image et serveur local (non mesuré)',
+        content:
+          '**Lekh AI est, selon l’éditeur, une application pour iPhone et iPad qui télécharge des modèles de chat, de vision et d’image et les exécute sur l’appareil.** Elle a été ajoutée après le comparatif principal ; elle ne figure donc pas dans le tableau comparatif et n’a pas fait partie de nos tests.',
+        items: [
+          '**Modèles :** Téléchargements de Gemma 3, Qwen, Llama 3.2 et OpenELM pour le chat, modèles de vision et modèles Stable Diffusion pour les images ; la version 8.2 ajoute des modèles à mélange d’experts plus grands, jusqu’à 35 milliards de paramètres.',
+          '**Fonctions :** Chat avec images et documents joints, mémoire, chat vocal, actions Siri et Raccourcis, génération et retouche d’images, lecteur de livres numériques et serveur d’API local pour d’autres appareils de votre réseau.',
+          '**Configuration et prix :** iOS ou iPadOS 18.0 ou ultérieur ; un iPhone 13 ou plus récent avec 6 Go de RAM ou plus est recommandé, et chaque modèle demande de 5 à 15 Go de stockage. Téléchargement gratuit ; l’App Store liste des achats intégrés (abonnement mensuel 0,99 $, Lifetime). Prix en dollars US ; les prix en France peuvent varier.',
+          '**Confidentialité et licence :** Selon la politique de confidentialité, tout le traitement IA se fait sur l’appareil et rien n’est collecté ; la synchronisation iCloud facultative ne passe pas par les serveurs de l’éditeur. Code fermé.',
+          '**Voie d’installation :** App Store. L’App Store indique la version 8.2, mise à jour le 2 novembre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Les informations ci-dessus proviennent de la fiche de l’App Store et de la politique de confidentialité ; PromptQuorum n’a pas testé Lekh AI sur un téléphone. Notes complètes : [test de Lekh AI](/fr/power-local-llm/lekh-ai-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modèles par génération d\'iPhone',
@@ -3458,6 +3538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient：可连接自建服务器或在设备上运行 MLX 的开源聊天应用（未实测）', anchor: '#openclient' },
       { label: 'On-Device AI Translator：用本地AI离线翻译（未实测）', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo：使用自己 API 密钥和接口的聊天客户端（未测速）', anchor: '#kelivo' },
+      { label: 'Lekh AI：设备端聊天、图像工具与本地服务器（未测速）', anchor: '#lekh-ai' },
       { label: '按iPhone档次推荐模型', anchor: '#models-by-tier' },
       { label: '电池消耗与过热问题', anchor: '#battery-heat' },
       { label: 'iOS快捷指令、Siri与侧载', anchor: '#ios-integration' },
@@ -3990,6 +4071,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      lekhAi: {
+        id: 'lekh-ai',
+        title: 'Lekh AI：设备端聊天、图像工具与本地服务器（未测速）',
+        content:
+          '**据开发方称，Lekh AI 是一款 iPhone 和 iPad 应用，下载聊天、视觉和图像模型后在设备上运行。**它是在主体对比之后加入的，因此不在对比表中，也未参与我们的测试。',
+        items: [
+          '**模型：**聊天可下载 Gemma 3、Qwen、Llama 3.2 和 OpenELM，另有视觉模型和用于图像的 Stable Diffusion 模型；8.2 版新增了参数最多 350 亿的更大混合专家模型。',
+          '**功能：**支持附加图片和文档的聊天、记忆、语音聊天、Siri 和快捷指令操作、图像生成与编辑工具、电子书阅读器，以及面向同一网络中其他设备的本地 API 服务器。',
+          '**要求与价格：**iOS 或 iPadOS 18.0 及以上；推荐 iPhone 13 或更新机型，内存不少于 6 GB，每个模型需要 5 至 15 GB 存储空间。可免费下载；App Store 列出应用内购买（月度订阅 0.99 美元、Lifetime）。',
+          '**隐私与许可：**隐私政策称所有 AI 处理都在设备上进行，不收集任何数据；可选的 iCloud 同步不经过开发方的服务器。闭源。',
+          '**安装途径：**App Store。App Store 显示 8.2 版，更新于 2026年11月2日。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上内容来自 App Store 页面和隐私政策；PromptQuorum 没有在手机上测试 Lekh AI。 完整说明： [Lekh AI 评测](/zh/power-local-llm/lekh-ai-review)。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: '按iPhone档次推荐模型',
@@ -4294,6 +4394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: chat open source para tu servidor o MLX en el dispositivo (sin medir)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: traducción sin conexión con IA local (sin medir)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: cliente de chat para tus propias claves de API y endpoints (sin medir)', anchor: '#kelivo' },
+      { label: 'Lekh AI: chat en el dispositivo, herramientas de imagen y servidor local (sin medir)', anchor: '#lekh-ai' },
       { label: 'Modelos según el modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de batería y throttling térmico', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri y carga lateral', anchor: '#ios-integration' },
@@ -4826,6 +4927,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      lekhAi: {
+        id: 'lekh-ai',
+        title: 'Lekh AI: chat en el dispositivo, herramientas de imagen y servidor local (sin medir)',
+        content:
+          '**Según el proveedor, Lekh AI es una app para iPhone y iPad que descarga modelos de chat, visión e imagen y los ejecuta en el dispositivo.** Se añadió después de la comparativa principal, así que no figura en la tabla comparativa y no formó parte de nuestras pruebas.',
+        items: [
+          '**Modelos:** Descargas de Gemma 3, Qwen, Llama 3.2 y OpenELM para el chat, modelos de visión y modelos Stable Diffusion para imágenes; la versión 8.2 añade modelos de mezcla de expertos más grandes, de hasta 35 000 millones de parámetros.',
+          '**Funciones:** Chat con imágenes y documentos adjuntos, memoria, chat de voz, acciones de Siri y Atajos, generación y edición de imágenes, lector de libros electrónicos y servidor de API local para otros dispositivos de tu red.',
+          '**Requisitos y precio:** iOS o iPadOS 18.0 o posterior; se recomienda un iPhone 13 o posterior con 6 GB de RAM o más, y cada modelo necesita de 5 a 15 GB de almacenamiento. Descarga gratuita; la App Store lista compras integradas (suscripción mensual de 0,99 $, Lifetime). Los precios en tu país pueden variar según impuestos locales.',
+          '**Privacidad y licencia:** Según la política de privacidad, todo el procesamiento de IA ocurre en el dispositivo y no se recopila nada; la sincronización opcional con iCloud no pasa por los servidores del proveedor. Código cerrado.',
+          '**Vía de instalación:** App Store. La App Store indica la versión 8.2, actualizada el 2 de noviembre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden de la ficha de la App Store y de la política de privacidad; PromptQuorum no probó Lekh AI en un móvil. Notas completas: [reseña de Lekh AI](/es/power-local-llm/lekh-ai-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos según el modelo de iPhone',
@@ -5130,6 +5250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: 내 서버 또는 기기 내 MLX를 쓰는 오픈소스 채팅 앱(미측정)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: 로컬 AI로 오프라인 번역(미측정)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트(미측정)', anchor: '#kelivo' },
+      { label: 'Lekh AI: 기기 내 채팅, 이미지 도구, 로컬 서버(미측정)', anchor: '#lekh-ai' },
       { label: 'iPhone 등급별 모델', anchor: '#models-by-tier' },
       { label: '배터리 소모와 열 제한', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri 및 사이드로딩', anchor: '#ios-integration' },
@@ -5664,6 +5785,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      lekhAi: {
+        id: 'lekh-ai',
+        title: 'Lekh AI: 기기 내 채팅, 이미지 도구, 로컬 서버(미측정)',
+        content:
+          '**제공사에 따르면 Lekh AI는 채팅, 비전, 이미지 모델을 내려받아 기기에서 실행하는 iPhone·iPad용 앱입니다.** 주요 비교 이후에 추가되어 비교 표에는 없으며 우리의 테스트 대상도 아니었습니다.',
+        items: [
+          '**모델:** 채팅용 Gemma 3, Qwen, Llama 3.2, OpenELM 다운로드, 비전 모델, 이미지용 Stable Diffusion 모델이 있으며, 버전 8.2에서 최대 350억 매개변수의 더 큰 Mixture-of-Experts 모델이 추가되었습니다.',
+          '**기능:** 이미지·문서를 첨부한 채팅, 메모리, 음성 채팅, Siri와 단축어 동작, 이미지 생성·편집 도구, 전자책 리더, 같은 네트워크의 다른 기기를 위한 로컬 API 서버.',
+          '**요구 사항과 가격:** iOS 또는 iPadOS 18.0 이상이며, RAM 6GB 이상의 iPhone 13 이후 기종을 권장하고 모델마다 5~15GB의 저장 공간이 필요합니다. 다운로드는 무료이며 App Store에 앱 내 구매(월 구독 0.99달러, Lifetime)가 표시됩니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
+          '**개인정보와 라이선스:** 개인정보 처리방침에 따르면 모든 AI 처리는 기기에서 이루어지고 아무것도 수집되지 않으며, 선택 사항인 iCloud 동기화는 제공사 서버를 거치지 않습니다. 소스 비공개.',
+          '**설치 경로:** App Store. App Store에는 2026년 11월 2일에 업데이트된 버전 8.2가 표시됩니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 App Store 등록 정보와 개인정보 처리방침에서 가져온 것이며, PromptQuorum은 휴대폰에서 Lekh AI를 테스트하지 않았습니다. 자세한 내용: [Lekh AI 리뷰](/ko/power-local-llm/lekh-ai-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhone 등급별 모델',
@@ -5971,6 +6111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: chat open source para o seu servidor ou MLX no aparelho (sem medição)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: tradução offline com IA local (sem medição)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints (não medido)', anchor: '#kelivo' },
+      { label: 'Lekh AI: chat no dispositivo, ferramentas de imagem e servidor local (não medido)', anchor: '#lekh-ai' },
       { label: 'Modelos conforme o modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de bateria e limitação térmica', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri e sideloading', anchor: '#ios-integration' },
@@ -6503,6 +6644,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      lekhAi: {
+        id: 'lekh-ai',
+        title: 'Lekh AI: chat no dispositivo, ferramentas de imagem e servidor local (não medido)',
+        content:
+          '**Segundo o fornecedor, o Lekh AI é um app para iPhone e iPad que baixa modelos de chat, visão e imagem e os executa no dispositivo.** Foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não fez parte dos nossos testes.',
+        items: [
+          '**Modelos:** Downloads de Gemma 3, Qwen, Llama 3.2 e OpenELM para o chat, modelos de visão e modelos Stable Diffusion para imagens; a versão 8.2 acrescenta modelos de mistura de especialistas maiores, de até 35 bilhões de parâmetros.',
+          '**Recursos:** Chat com imagens e documentos anexados, memória, chat de voz, ações da Siri e dos Atalhos, geração e edição de imagens, leitor de e-books e servidor de API local para outros dispositivos da sua rede.',
+          '**Requisitos e preço:** iOS ou iPadOS 18.0 ou superior; recomenda-se um iPhone 13 ou mais novo com 6 GB de RAM ou mais, e cada modelo precisa de 5 a 15 GB de armazenamento. Download gratuito; a App Store lista compras no app (assinatura mensal de US$ 0,99, Lifetime). Os preços no Brasil podem variar bastante devido a impostos de importação.',
+          '**Privacidade e licença:** Segundo a política de privacidade, todo o processamento de IA acontece no dispositivo e nada é coletado; a sincronização opcional com o iCloud não passa pelos servidores do fornecedor. Código fechado.',
+          '**Caminho de instalação:** App Store. A App Store indica a versão 8.2, atualizada em 2 de novembro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Os dados acima vêm da página da App Store e da política de privacidade; a PromptQuorum não testou o Lekh AI em um celular. Notas completas: [análise do Lekh AI](/pt/power-local-llm/lekh-ai-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos conforme o modelo de iPhone',
@@ -6807,6 +6967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: دردشة مفتوحة المصدر لخادمك أو لنماذج MLX على الجهاز (دون قياس)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: ترجمة دون اتصال بالذكاء الاصطناعي المحلي (دون قياس)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك (لم يُقَس)', anchor: '#kelivo' },
+      { label: 'Lekh AI: دردشة على الجهاز وأدوات صور وخادم محلي (لم يُقَس)', anchor: '#lekh-ai' },
       { label: 'النماذج حسب فئة iPhone', anchor: '#models-by-tier' },
       { label: 'استنزاف البطارية والتباطؤ الحراري', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts وSiri والتحميل الجانبي', anchor: '#ios-integration' },
@@ -7336,6 +7497,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'التفاصيل أعلاه مصدرها صفحة App Store وREADME وسياسة الخصوصية؛ ولم تختبر PromptQuorum تطبيق Kelivo على هاتف. ملاحظات كاملة: [مراجعة Kelivo](/ar/power-local-llm/kelivo-review).',
+          },
+        ],
+      },
+      lekhAi: {
+        id: 'lekh-ai',
+        title: 'Lekh AI: دردشة على الجهاز وأدوات صور وخادم محلي (لم يُقَس)',
+        content:
+          '**Lekh AI، بحسب الجهة المطوّرة، تطبيق لأجهزة iPhone وiPad ينزّل نماذج الدردشة والرؤية والصور ويشغّلها على الجهاز.** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في جدول المقارنة ولم يكن جزءًا من اختبارنا.',
+        items: [
+          '**النماذج:** تنزيلات Gemma 3 وQwen وLlama 3.2 وOpenELM للدردشة، ونماذج رؤية، ونماذج Stable Diffusion للصور؛ ويضيف الإصدار 8.2 نماذج خليط خبراء أكبر حجمًا بما يصل إلى 35 مليار معامل.',
+          '**الميزات:** دردشة مع صور ومستندات مرفقة، وذاكرة، ودردشة صوتية، وإجراءات Siri والاختصارات، وأدوات توليد الصور وتحريرها، وقارئ كتب إلكترونية، وخادم API محلي لأجهزة أخرى على شبكتك.',
+          '**المتطلبات والسعر:** iOS أو iPadOS 18.0 أو أحدث؛ ويوصى بجهاز iPhone 13 أو أحدث بذاكرة 6 جيجابايت أو أكثر، ويحتاج كل نموذج إلى 5 إلى 15 جيجابايت من التخزين. التنزيل مجاني؛ ويعرض App Store عمليات شراء داخل التطبيق (اشتراك شهري بسعر 0.99 دولار، وLifetime).',
+          '**الخصوصية والترخيص:** تقول سياسة الخصوصية إن كل معالجة الذكاء الاصطناعي تتم على الجهاز ولا يُجمع أي شيء؛ ومزامنة iCloud الاختيارية لا تمر عبر خوادم الجهة المطوّرة. مغلق المصدر.',
+          '**طريقة التثبيت:** App Store. يذكر App Store الإصدار 8.2 المحدَّث في 2 نوفمبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'التفاصيل أعلاه مصدرها صفحة App Store وسياسة الخصوصية؛ ولم تختبر PromptQuorum تطبيق Lekh AI على هاتف. ملاحظات كاملة: [مراجعة Lekh AI](/ar/power-local-llm/lekh-ai-review).',
           },
         ],
       },
