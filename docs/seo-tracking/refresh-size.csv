@@ -1455,3 +1455,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/power-local-llm/haplo-ai-review,2358,3186,1069,241,45.3,10.2,1,1c9b2bd3a,102105b79
 2026-12-22,batch3,/power-local-llm/mlxhub-review,3482,4376,1335,441,38.3,12.7,1,2f73518c6,83884a2be
 2026-12-22,batch3,/prompt-bites/local-ai-trend-cloud-subsidy-collapse,2023,4020,2298,301,113.6,14.9,1,1c9b2bd3a,6f5608fcb
+2026-12-22,batch3,https://www.promptquorum.com/prompt-bites/local-ai-trend-small-language-models,1629,2533,1028,124,63.1,7.6,1,87ba6ade2,c353b1339
