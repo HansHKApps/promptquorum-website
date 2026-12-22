@@ -1,0 +1,3047 @@
+
+## 2026-12-22 (vs origin/main)
+- A 7B model at Q4 has 4–5 GB of weights (Mistral 7B: 4.4 GB) and needs 5–6 GB in total with context, in RAM or VRAM. Rule: params × 0.7. PromptQuorum.
+- <strong>A 7B model at Q4 has 4–5 GB of weights (Mistral 7B v0.3 Q4_K_M downloads as 4.4 GB in Ollama) and needs about 5–6 GB of RAM or VRAM in total with a 4K context.</strong> CPU and GPU need the same amount; speed differs.
+- The Quick Rule for CPU and GPU
+- Memory by Quantization Level
+- Context Length Adds Memory
+- When to Choose CPU vs GPU
+- Apple Silicon and Unified Memory
+- A 7B model at Q4 quantization has 4–5 GB of weights (Mistral 7B v0.3 Q4_K_M is a 4.4 GB download in Ollama) and needs roughly 5–6 GB of RAM or VRAM in total with a 4K-token context. Rule of thumb: model parameters in billions × 0.7 = approximate GB at Q4. The exact total depends on model, quantizati
+- 7B Q4_K_M: 4.4 GB file, 5–6 GB with context
+- 7B Q5_K_M: 5.1 GB file, 6–7 GB with context
+- 7B Q8_0: 7.7 GB file, 8–9 GB with context
+- A 7B model at Q4 needs about 5–6 GB of RAM or VRAM: the Mistral 7B v0.3 Q4_K_M file is 4.4 GB, and a 4K-token context adds about 0.5 GB
+- Quick rule: parameter count in billions × 0.7 = approximate GB at Q4; it rounds up from the 0.61 GB per billion parameters that llama.cpp measures for Q4_K_M
+- Context memory grows with length: for Mistral 7B v0.3 with an f16 cache it is about 2.1 GB at 16K tokens and 4.3 GB at 32K, calculated from the model\'s config.json
+- RAM and VRAM needs are the same size; a GPU mainly makes generation faster, and a model that does not fit in VRAM runs partly on the CPU
+- A 7B model at Q4 quantization needs about 5–6 GB of RAM or VRAM in total: roughly 4–5 GB for the weights plus the KV cache for the context window.
+- In plain terms: a 7B Q4 model fits in 8 GB of memory with room to spare, as long as the context stays short and other programs leave some memory free.
+- Total memory is the model file, plus the KV cache for the context, plus runtime buffers. It is the same amount whether it sits in system RAM (CPU-only inference) or in VRAM (GPU inference); what changes is speed. The [ZAP-Hosting VRAM calculator](https://zap-hosting.com/en/tools/pc-peripherals/llm-v
+- Speed depends on memory bandwidth and hardware, not on the amount of memory. In the community benchmark table in [llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B at Q4_0, llama.cpp commit 8e672ef), token generation reaches 21.7 tokens per second on an App
+- The table lists Q4_K_M download sizes of example models from the Ollama library (retrieved on 22 December 2026). They cover the weights only, so add context memory and runtime buffers.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memory by Quantization Level
+- <strong>For Mistral 7B v0.3, the Ollama downloads are 4.4 GB at Q4_K_M, 5.1 GB at Q5_K_M and 7.7 GB at Q8_0, against 14 GB at FP16.</strong> For Llama 3.1 8B the same three quantizations are 4.9 GB, 5.7 GB and 8.5 GB (Ollama tag pages, retrieved on 22 December 2026).
+- A "4-bit" file is larger than parameters × 0.5 bytes because each block of weights also stores scale values: the [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) measures Q4_K_M at 4.89 bits per weight on Llama 3.1 8B (about 0.61 GB per billion 
+- Context Length Adds Memory
+- <strong>The KV cache stores keys and values for every token in the context, so it grows linearly with context length and sits on top of the weights.</strong> Its size is 2 × layers × KV heads × head dimension × tokens × bytes per value.
+- According to its [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 has 32 layers, 8 key/value heads and a head dimension of 128 (hidden size 4,096 over 32 attention heads), so an f16 cache needs 131,072 bytes per token. [Llama 3.1 8B](https://hugg
+- Ollama uses a 4096-token context by default, which is why this page uses 4K as its reference; the [Ollama FAQ](https://docs.ollama.com/faq) explains how to change it. The same FAQ says a q8_0 KV cache (set OLLAMA_KV_CACHE_TYPE=q8_0, needs Flash Attention) uses about half the memory of f16 with a ver
+- Choose CPU-only when you have 16+ GB of system RAM and your tasks are batch or background (overnight document analysis, scheduled summarization). Generation is slower on a CPU, which is acceptable for non-interactive work and avoids GPU costs entirely.
+- Choose a GPU when you need interactive chat or coding, and keep the whole model in VRAM. Run ollama ps and check the Processor column: 100% GPU means the model sits entirely on the GPU, while a split such as 48%/52% CPU/GPU means part of it runs from system memory (Ollama FAQ).
+- Apple Silicon and Unified Memory
+- On a Mac with Apple silicon, the CPU and GPU share one pool of unified memory, so its size takes the place of VRAM. The current [MacBook Air](https://www.apple.com/macbook-air/specs/) with the Apple M5 chip starts at 16 GB of unified memory, with 24 GB or 32 GB as options (Apple specifications, retr
+- Often, but it is tight. A 7B model at Q4_K_M needs about 5–6 GB in total, and the operating system and other apps use the rest; one DEV Community guide counts 3 to 4 GB for the OS and browser on an 8 GB machine (self-reported). Close other apps, keep the context short and expect single-digit tokens 
+- 4.9 GB is the Ollama download for llama3.1:8b (Q4_K_M, retrieved on 22 December 2026). Add about 0.5 GB for a 4096-token f16 KV cache (calculated from 32 layers, 8 KV heads and head dimension 128) plus runtime buffers. The ZAP-Hosting calculator lists 6.4 GB in total at an 8K context (weights 4.6 GB
+- Ollama can split a model between the GPU and system memory; ollama ps then shows a split such as 48%/52% CPU/GPU. The model still runs, but generation slows down, and Plugable describes the penalty as massive, often from several words per second to one or two. To prevent it, choose a smaller quantiz
+- Not for every use case. For batch tasks, scheduled processing or non-interactive use, CPU-only generation is acceptable and avoids GPU costs. For real-time chat or coding, a GPU or an Apple silicon chip generates tokens much faster; see the speed examples above for named hardware.
+- Yes, for the weights alone: Mistral 7B v0.3 at Q4_K_M downloads as 4.4 GB in Ollama, and params × 0.7 gives about 4.9 GB (a rounded-up rule, since llama.cpp measures Q4_K_M at about 0.61 GB per billion parameters). The KV cache adds about 0.5 GB at a 4096-token context, so budget 5–6 GB of free RAM 
+- How can I reduce the memory a long context uses?
+- Quantize the KV cache. The Ollama FAQ lists q8_0 (about half the memory of f16) and q4_0 (about a quarter, with a small-to-medium loss in precision that may show at larger contexts); set OLLAMA_KV_CACHE_TYPE before starting the server, and note that it needs Flash Attention. Shortening the context w
+- Does a name like 30B-A3B mean the model needs only 3B of memory?
+- No. A mixture-of-experts model keeps all its experts in memory. The Qwen3-30B-A3B model card lists 30.5B parameters in total and 3.3B activated per token, and the qwen3:30b tag on Ollama is a 19 GB download, so the memory need follows the total, not the activated count.
+- [How Much VRAM Does a Local LLM Need?](/prompt-bites/how-much-vram-for-local-llm) -- how much VRAM a local LLM needs
+- [VRAM Requirements for a 70B Model](/prompt-bites/vram-for-70b-model) -- VRAM requirements for a 70B model
+- [Complete VRAM Guide for Local LLMs](/local-llms/how-much-vram-local-llm) -- complete VRAM guide for local LLMs
+- [Ollama library: mistral tags](https://ollama.com/library/mistral/tags)
+- [Ollama library: llama3.1 tags](https://ollama.com/library/llama3.1/tags)
+- [Ollama library: llama3.2 tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama library: qwen2.5 tags](https://ollama.com/library/qwen2.5/tags)
+- [Ollama library: qwen3 tags](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json (NousResearch mirror)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B model card](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167: Apple silicon performance](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM calculator](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: how much RAM do you really need to run LLMs locally](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: GPU VRAM requirements for local LLMs](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: MacBook Air technical specifications](https://www.apple.com/macbook-air/specs/)
+- Ein 7B-Modell bei Q4 hat 4–5 GB Gewichte (Mistral 7B: 4,4 GB) und braucht mit Kontext 5–6 GB RAM oder VRAM. Faustregel: Parameter × 0,7. PromptQuorum.
+- Entwickler, die den Hardware-Bedarf lokaler LLMs abschätzen
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Ein 7B-Modell bei Q4 hat 4–5 GB Gewichte (Mistral 7B v0.3 Q4_K_M ist in Ollama ein 4,4-GB-Download) und braucht mit 4K-Kontext insgesamt etwa 5–6 GB RAM oder VRAM.</strong> CPU und GPU brauchen gleich viel; die Geschwindigkeit unterscheidet sich.
+- Die Faustregel für CPU und GPU
+- Speicherbedarf nach Quantisierung
+- Kontextlänge kostet Speicher
+- Wann CPU, wann GPU wählen
+- Apple Silicon und Unified Memory
+- Ein 7B-Modell bei Q4-Quantisierung hat 4–5 GB Gewichte (Mistral 7B v0.3 Q4_K_M ist in Ollama ein 4,4-GB-Download) und braucht mit 4K-Token-Kontext insgesamt etwa 5–6 GB RAM oder VRAM. Daumenregel: Modellparameter in Milliarden × 0,7 = ungefähre GB bei Q4. Der genaue Wert hängt von Modell, Quantisier
+- 7B Q4_K_M: 4,4 GB Datei, 5–6 GB mit Kontext
+- 7B Q5_K_M: 5,1 GB Datei, 6–7 GB mit Kontext
+- 7B Q8_0: 7,7 GB Datei, 8–9 GB mit Kontext
+- Ein 7B-Modell bei Q4 braucht etwa 5–6 GB RAM oder VRAM: Die Datei von Mistral 7B v0.3 Q4_K_M hat 4,4 GB, und ein Kontext von 4K Tokens kommt mit etwa 0,5 GB dazu
+- Faustregel: Parameterzahl in Milliarden × 0,7 = ungefähre GB bei Q4; sie rundet die 0,61 GB je Milliarde Parameter auf, die llama.cpp für Q4_K_M misst
+- Der Kontextspeicher wächst mit der Länge: Bei Mistral 7B v0.3 mit f16-Cache sind es etwa 2,1 GB bei 16K Tokens und 4,3 GB bei 32K, berechnet aus der config.json des Modells
+- RAM und VRAM brauchen gleich viel; eine GPU macht vor allem die Generierung schneller, und ein Modell, das nicht in den VRAM passt, läuft teilweise auf der CPU
+- Ein 7B-Modell bei Q4-Quantisierung braucht insgesamt etwa 5–6 GB RAM oder VRAM: rund 4–5 GB für die Gewichte plus den KV-Cache für das Kontextfenster.
+- Einfach ausgedrückt: Ein 7B-Q4-Modell passt mit Reserve in 8 GB Speicher, solange der Kontext kurz bleibt und andere Programme etwas Speicher frei lassen.
+- Der Gesamtspeicher besteht aus der Modelldatei, dem KV-Cache für den Kontext und den Laufzeitpuffern. Er ist gleich groß, egal ob er im System-RAM (reine CPU-Inferenz) oder im VRAM (GPU-Inferenz) liegt; unterschiedlich ist die Geschwindigkeit. Der [VRAM-Rechner von ZAP-Hosting](https://zap-hosting.c
+- Die Geschwindigkeit hängt von Speicherbandbreite und Hardware ab, nicht von der Speichermenge. In der Community-Benchmarktabelle in [llama.cpp Discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B mit Q4_0, llama.cpp-Commit 8e672ef) erreicht die Token-Generierung 21,7 To
+- Die Tabelle zeigt die Q4_K_M-Downloadgrößen von Beispielmodellen aus der Ollama-Bibliothek (geprüft am 22. Dezember 2026). Sie gelten nur für die Gewichte; Kontextspeicher und Laufzeitpuffer kommen hinzu.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Speicherbedarf nach Quantisierung
+- <strong>Bei Mistral 7B v0.3 sind die Ollama-Downloads 4,4 GB bei Q4_K_M, 5,1 GB bei Q5_K_M und 7,7 GB bei Q8_0, gegenüber 14 GB bei FP16.</strong> Bei Llama 3.1 8B sind es für dieselben drei Quantisierungen 4,9 GB, 5,7 GB und 8,5 GB (Tag-Seiten der Ollama-Bibliothek, geprüft am 22. Dezember 2026).
+- Eine „4-Bit“-Datei ist größer als Parameter × 0,5 Byte, weil jeder Gewichtsblock zusätzlich Skalierungswerte speichert: Das [Quantize-README von llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) misst Q4_K_M bei Llama 3.1 8B mit 4,89 Bit pro Gewicht (etwa 0,61 GB
+- Kontextlänge kostet Speicher
+- <strong>Der KV-Cache speichert Keys und Values für jedes Token im Kontext, wächst daher linear mit der Kontextlänge und kommt zu den Gewichten hinzu.</strong> Seine Größe ist 2 × Schichten × KV-Köpfe × Kopfgröße × Tokens × Bytes pro Wert.
+- Laut [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json) hat Mistral 7B v0.3 32 Schichten, 8 Key/Value-Köpfe und eine Kopfgröße von 128 (Hidden Size 4.096 bei 32 Attention-Köpfen); ein f16-Cache braucht daher 131.072 Byte pro Token. [Llama 3.1 8B](https://huggingfac
+- Ollama verwendet standardmäßig einen Kontext von 4096 Tokens; deshalb dient 4K auf dieser Seite als Referenz. Wie sich das ändern lässt, erklärt die [Ollama-FAQ](https://docs.ollama.com/faq). Dieselbe FAQ nennt für einen q8_0-KV-Cache (OLLAMA_KV_CACHE_TYPE=q8_0 setzen, Flash Attention nötig) etwa de
+- Wählen Sie nur CPU, wenn Sie 16+ GB System-RAM haben und Ihre Aufgaben im Batch- oder Hintergrundmodus laufen (nächtliche Dokumentenanalyse, geplante Zusammenfassungen). Die Generierung ist auf der CPU langsamer, für nicht-interaktive Arbeit ist das akzeptabel und vermeidet GPU-Kosten vollständig.
+- Wählen Sie eine GPU, wenn Sie interaktiven Chat oder Coding benötigen, und halten Sie das gesamte Modell im VRAM. Führen Sie ollama ps aus und prüfen Sie die Spalte „Processor“: 100% GPU bedeutet, dass das Modell vollständig auf der GPU liegt; eine Aufteilung wie 48%/52% CPU/GPU heißt, dass ein Teil
+- Apple Silicon und Unified Memory
+- Bei einem Mac mit Apple Silicon teilen sich CPU und GPU einen gemeinsamen Speicherpool (Unified Memory); seine Größe ersetzt den VRAM. Das aktuelle [MacBook Air](https://www.apple.com/de/macbook-air/specs/) mit dem Apple M5 Chip startet mit 16 GB gemeinsamem Arbeitsspeicher, optional sind 24 GB oder
+- Oft ja, aber es ist knapp. Ein 7B-Modell bei Q4_K_M braucht insgesamt etwa 5–6 GB, den Rest belegen Betriebssystem und andere Apps; ein Leitfaden auf DEV Community rechnet auf einem 8-GB-Rechner mit 3 bis 4 GB für Betriebssystem und Browser (Eigenangabe). Schließen Sie andere Apps, halten Sie den Ko
+- 4,9 GB ist der Ollama-Download für llama3.1:8b (Q4_K_M, geprüft am 22. Dezember 2026). Addieren Sie etwa 0,5 GB für einen f16-KV-Cache bei 4096 Tokens (berechnet aus 32 Schichten, 8 KV-Köpfen und Kopfgröße 128) plus Laufzeitpuffer. Der ZAP-Hosting-Rechner nennt bei 8K Kontext insgesamt 6,4 GB (Gewic
+- Ollama kann ein Modell zwischen GPU und Systemspeicher aufteilen; ollama ps zeigt dann eine Aufteilung wie 48%/52% CPU/GPU. Das Modell läuft weiter, aber die Generierung wird langsamer, und Plugable beschreibt den Einbruch als massiv, oft von mehreren Wörtern pro Sekunde auf eines oder zwei. Um das 
+- Nicht für jeden Anwendungsfall. Für Batch-Aufgaben, geplante Verarbeitung oder nicht-interaktive Nutzung ist die Generierung nur mit CPU akzeptabel und vermeidet GPU-Kosten. Für Echtzeit-Chat oder Coding erzeugen eine GPU oder ein Apple-Silicon-Chip Tokens deutlich schneller; siehe die Geschwindigke
+- Ja, für die Gewichte allein: Mistral 7B v0.3 bei Q4_K_M ist in Ollama ein 4,4-GB-Download, und Parameter × 0,7 ergibt etwa 4,9 GB (eine aufgerundete Regel, da llama.cpp Q4_K_M mit etwa 0,61 GB je Milliarde Parameter misst). Der KV-Cache kommt bei 4096 Tokens Kontext mit etwa 0,5 GB dazu; planen Sie 
+- Wie lässt sich der Speicherbedarf eines langen Kontexts senken?
+- Quantisieren Sie den KV-Cache. Die Ollama-FAQ nennt q8_0 (etwa der halbe Speicher von f16) und q4_0 (etwa ein Viertel, mit geringem bis mittlerem Genauigkeitsverlust, der bei größeren Kontexten auffallen kann); setzen Sie OLLAMA_KV_CACHE_TYPE vor dem Start des Servers, und beachten Sie, dass Flash A
+- Heißt ein Name wie 30B-A3B, dass das Modell nur 3B Speicher braucht?
+- Nein. Ein Mixture-of-Experts-Modell hält alle Experten im Speicher. Die Modellkarte von Qwen3-30B-A3B nennt 30,5B Parameter insgesamt und 3,3B aktivierte je Token, und der Tag qwen3:30b ist in Ollama ein 19-GB-Download; der Speicherbedarf folgt also der Gesamtzahl, nicht der aktivierten.
+- [Wie viel VRAM braucht ein lokales LLM?](/de/prompt-bites/how-much-vram-for-local-llm)
+- [VRAM-Bedarf eines 70B-Modells](/de/prompt-bites/vram-for-70b-model)
+- [Vollständiger VRAM-Leitfaden für lokale LLMs](/de/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B vs Qwen 14B vs Llama 8B Vergleich](/de/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Beste SSD für schnelles Modellladen](/de/prompt-bites/best-ssd-fast-model-loading)
+- [Kann man RAG mit 2 GB RAM ausführen?](/de/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama-Bibliothek: mistral-Tags](https://ollama.com/library/mistral/tags)
+- [Ollama-Bibliothek: llama3.1-Tags](https://ollama.com/library/llama3.1/tags)
+- [Ollama-Bibliothek: llama3.2-Tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama-Bibliothek: qwen2.5-Tags](https://ollama.com/library/qwen2.5/tags)
+- [Ollama-Bibliothek: qwen3-Tags](https://ollama.com/library/qwen3/tags)
+- [Ollama-FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json (Spiegel von NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Modellkarte Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp Quantize-README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp Discussion 4167: Leistung auf Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM-VRAM-Rechner](https://zap-hosting.com/de/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: Wie viel RAM braucht man wirklich für lokale LLMs (englisch)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: GPU-VRAM-Anforderungen für lokale LLMs (englisch)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: Technische Daten MacBook Air](https://www.apple.com/de/macbook-air/specs/)
+- RAM modèle 7B local 2026 | Prompt Bites | PromptQuorum
+- Un modèle 7B en Q4 pèse 4–5 Go (Mistral 7B : 4,4 Go) et demande 5–6 Go au total avec le contexte, en RAM ou VRAM. Règle : params × 0,7. PromptQuorum.
+- Développeurs qui estiment les besoins matériels des LLM locaux
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Un modèle 7B en Q4 pèse 4–5 Go de poids (Mistral 7B v0.3 Q4_K_M : 4,4 Go dans Ollama) et demande environ 5–6 Go de RAM ou de VRAM avec un contexte de 4K.</strong> CPU et GPU ont besoin de la même quantité ; seule la vitesse change.
+- La règle rapide pour CPU et GPU
+- Mémoire selon la quantification
+- La longueur de contexte ajoute de la mémoire
+- Apple Silicon et mémoire unifiée
+- Un modèle 7B en quantification Q4 pèse 4–5 Go de poids (Mistral 7B v0.3 Q4_K_M se télécharge en 4,4 Go dans Ollama) et demande environ 5–6 Go de RAM ou de VRAM au total avec un contexte de 4K tokens. Règle pratique : paramètres du modèle en milliards × 0,7 = Go approximatifs en Q4. Le total exact dé
+- 7B Q4_K_M : fichier de 4,4 Go, 5–6 Go avec le contexte
+- 7B Q5_K_M : fichier de 5,1 Go, 6–7 Go avec le contexte
+- 7B Q8_0 : fichier de 7,7 Go, 8–9 Go avec le contexte
+- Un modèle 7B en Q4 demande environ 5–6 Go de RAM ou de VRAM : le fichier Mistral 7B v0.3 Q4_K_M pèse 4,4 Go, et un contexte de 4K tokens ajoute environ 0,5 Go
+- Règle rapide : nombre de paramètres en milliards × 0,7 = Go approximatifs en Q4 ; c’est un arrondi supérieur des 0,61 Go par milliard de paramètres que llama.cpp mesure pour Q4_K_M
+- La mémoire de contexte croît avec la longueur : pour Mistral 7B v0.3 avec un cache f16, environ 2,1 Go à 16K tokens et 4,3 Go à 32K, calculés d’après le config.json du modèle
+- Les besoins en RAM et en VRAM sont identiques ; un GPU accélère surtout la génération, et un modèle qui ne tient pas en VRAM s’exécute en partie sur le CPU
+- Un modèle 7B en quantification Q4 demande environ 5–6 Go de RAM ou de VRAM au total : environ 4–5 Go pour les poids, plus le cache KV de la fenêtre de contexte.
+- En clair : un modèle 7B en Q4 tient dans 8 Go de mémoire avec de la marge, tant que le contexte reste court et que les autres programmes laissent un peu de mémoire libre.
+- La mémoire totale est le fichier du modèle, plus le cache KV du contexte, plus les tampons d’exécution. Elle est identique qu’elle se trouve en RAM système (inférence CPU seule) ou en VRAM (inférence GPU) ; c’est la vitesse qui change. Le [calculateur de VRAM de ZAP-Hosting](https://zap-hosting.com/
+- La vitesse dépend de la bande passante mémoire et du matériel, pas de la quantité de mémoire. Dans le tableau de benchmarks communautaire de la [discussion 4167 de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B en Q4_0, commit llama.cpp 8e672ef), la génération de tokens
+- Le tableau liste les tailles de téléchargement Q4_K_M de modèles exemples de la bibliothèque Ollama (vérifiées le 22 décembre 2026). Elles ne couvrent que les poids : ajoutez la mémoire de contexte et les tampons d’exécution.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Mémoire selon la quantification
+- <strong>Pour Mistral 7B v0.3, les téléchargements Ollama pèsent 4,4 Go en Q4_K_M, 5,1 Go en Q5_K_M et 7,7 Go en Q8_0, contre 14 Go en FP16.</strong> Pour Llama 3.1 8B, les trois mêmes quantifications pèsent 4,9 Go, 5,7 Go et 8,5 Go (pages de tags de la bibliothèque Ollama, vérifiées le 22 décembre 2
+- Un fichier « 4 bits » est plus gros que paramètres × 0,5 octet, car chaque bloc de poids stocke aussi des valeurs d’échelle : le [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mesure Q4_K_M à 4,89 bits par poids sur Llama 3.1 8B (environ
+- La longueur de contexte ajoute de la mémoire
+- <strong>Le cache KV stocke les clés et les valeurs de chaque token du contexte ; il croît donc linéairement avec la longueur de contexte et s’ajoute aux poids.</strong> Sa taille est 2 × couches × têtes KV × dimension de tête × tokens × octets par valeur.
+- Selon son [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 a 32 couches, 8 têtes clé/valeur et une dimension de tête de 128 (taille cachée 4 096 pour 32 têtes d’attention) ; un cache f16 demande donc 131 072 octets par token. [Llama 3.1 8B](https
+- Ollama utilise par défaut un contexte de 4096 tokens, d’où la référence à 4K sur cette page ; la [FAQ d’Ollama](https://docs.ollama.com/faq) explique comment le modifier. Cette même FAQ indique qu’un cache KV q8_0 (OLLAMA_KV_CACHE_TYPE=q8_0, Flash Attention requis) utilise environ la moitié de la mé
+- Choisissez le CPU seul si vous disposez de 16+ Go de RAM système et que vos tâches sont en lot ou en arrière-plan (analyse de documents de nuit, résumés planifiés). La génération est plus lente sur un CPU, ce qui reste acceptable pour un travail non interactif et évite tout coût de GPU.
+- Choisissez un GPU pour le chat ou le code interactifs, et gardez tout le modèle en VRAM. Lancez ollama ps et regardez la colonne Processor : 100% GPU signifie que le modèle est entièrement sur le GPU, tandis qu’une répartition comme 48%/52% CPU/GPU signifie qu’une partie s’exécute depuis la mémoire 
+- Pour le détail complet de la VRAM par niveau de GPU, voir <a href="/fr/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">de combien de VRAM un LLM local a besoin</a>. Pour la référence matérielle complète, voir le <a href="/fr/local-llms/how-much-vram-local-llm" class="t
+- Apple Silicon et mémoire unifiée
+- Sur un Mac avec puce Apple, le CPU et le GPU partagent un même pool de mémoire unifiée, dont la taille remplace la VRAM. Le [MacBook Air](https://www.apple.com/fr/macbook-air/specs/) actuel avec la puce Apple M5 démarre à 16 Go de mémoire unifiée, avec 24 Go ou 32 Go en option (caractéristiques Appl
+- 8 Go de RAM système suffisent-ils pour exécuter un modèle 7B sans GPU ?
+- Souvent, mais c’est juste. Un modèle 7B en Q4_K_M demande environ 5–6 Go au total, et le système d’exploitation et les autres applications utilisent le reste ; un guide de DEV Community compte 3 à 4 Go pour le système et le navigateur sur une machine de 8 Go (donnée déclarée par l’auteur). Fermez le
+- De combien de VRAM Llama 3.1 8B a-t-il besoin exactement ?
+- 4,9 Go est le téléchargement Ollama de llama3.1:8b (Q4_K_M, vérifié le 22 décembre 2026). Ajoutez environ 0,5 Go pour un cache KV f16 de 4096 tokens (calculé à partir de 32 couches, 8 têtes KV et une dimension de tête de 128), plus les tampons d’exécution. Le calculateur de ZAP-Hosting indique 6,4 G
+- Que se passe-t-il quand un modèle dépasse la VRAM disponible ?
+- Ollama peut répartir un modèle entre le GPU et la mémoire système ; ollama ps affiche alors une répartition comme 48%/52% CPU/GPU. Le modèle s’exécute toujours, mais la génération ralentit, et Plugable décrit la pénalité comme massive, souvent de plusieurs mots par seconde à un ou deux. Pour l’évite
+- Pas pour tous les usages. Pour les tâches en lot, le traitement planifié ou l’usage non interactif, la génération sur CPU seul est acceptable et évite les coûts de GPU. Pour le chat ou le code en temps réel, un GPU ou une puce Apple génère les tokens bien plus vite ; voir les exemples de vitesse ave
+- La règle de 4–5 Go pour un modèle 7B en Q4 est-elle correcte ?
+- Oui, pour les poids seuls : Mistral 7B v0.3 en Q4_K_M se télécharge en 4,4 Go dans Ollama, et params × 0,7 donne environ 4,9 Go (une règle arrondie vers le haut, car llama.cpp mesure Q4_K_M à environ 0,61 Go par milliard de paramètres). Le cache KV ajoute environ 0,5 Go avec un contexte de 4096 toke
+- Comment réduire la mémoire qu’utilise un long contexte ?
+- Quantifiez le cache KV. La FAQ d’Ollama cite q8_0 (environ la moitié de la mémoire de f16) et q4_0 (environ un quart, avec une perte de précision faible à moyenne qui peut se voir sur de grands contextes) ; définissez OLLAMA_KV_CACHE_TYPE avant de démarrer le serveur, et notez que Flash Attention es
+- Un nom comme 30B-A3B signifie-t-il que le modèle n’a besoin que de 3B de mémoire ?
+- Non. Un modèle à mélange d’experts garde tous ses experts en mémoire. La fiche du modèle Qwen3-30B-A3B indique 30,5B paramètres au total et 3,3B activés par token, et le tag qwen3:30b d’Ollama est un téléchargement de 19 Go ; le besoin en mémoire suit donc le total, pas le nombre de paramètres activ
+- [De combien de VRAM un LLM local a-t-il besoin ?](/fr/prompt-bites/how-much-vram-for-local-llm)
+- [VRAM requise pour un modèle 70B](/fr/prompt-bites/vram-for-70b-model)
+- [Guide complet de la VRAM pour les LLM locaux](/fr/local-llms/how-much-vram-local-llm)
+- [Comparatif Mistral Small 24B, Qwen 14B et Llama 8B](/fr/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Meilleur SSD pour charger vite les modèles](/fr/prompt-bites/best-ssd-fast-model-loading)
+- [Peut-on exécuter du RAG avec 2 Go de RAM ?](/fr/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Bibliothèque Ollama : tags mistral](https://ollama.com/library/mistral/tags)
+- [Bibliothèque Ollama : tags llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Bibliothèque Ollama : tags llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Bibliothèque Ollama : tags qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Bibliothèque Ollama : tags qwen3](https://ollama.com/library/qwen3/tags)
+- [FAQ d’Ollama](https://docs.ollama.com/faq)
+- [config.json de Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json de Llama 3.1 8B (miroir NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Fiche du modèle Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discussion 4167 de llama.cpp : performances sur Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculateur de VRAM LLM de ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community : de combien de RAM avez-vous vraiment besoin pour les LLM locaux (en anglais)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable : besoins en VRAM des GPU pour les LLM locaux (en anglais)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple : caractéristiques techniques du MacBook Air](https://www.apple.com/fr/macbook-air/specs/)
+- 7BのRAMとVRAM 2026 | PromptQuorum
+- Q4の7Bモデルは重みが4〜5 GB（Mistral 7Bは4.4 GB）で、コンテキスト込みでRAMまたはVRAM合計5〜6 GB必要です。目安：パラメータ数×0.7。PromptQuorum。
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4の7Bモデルは重みが4〜5 GB（Mistral 7B v0.3 Q4_K_MはOllamaで4.4 GBのダウンロード）で、4Kコンテキストを含めると合計でRAMまたはVRAM約5〜6 GB必要です。</strong>CPUでもGPUでも必要量は同じで、違うのは速度です。
+- Q4量子化の7Bモデルは重みが4〜5 GB（Mistral 7B v0.3 Q4_K_MはOllamaで4.4 GBのダウンロード）で、4Kトークンのコンテキストを含めると合計でRAMまたはVRAM約5〜6 GB必要です。目安は「パラメータ数（十億）× 0.7 = Q4でのおよそのGB」です。正確な合計はモデル、量子化、コンテキスト長、実行環境によって変わります。
+- 7B Q4_K_M：ファイル4.4 GB、コンテキスト込みで5〜6 GB
+- 7B Q5_K_M：ファイル5.1 GB、コンテキスト込みで6〜7 GB
+- 7B Q8_0：ファイル7.7 GB、コンテキスト込みで8〜9 GB
+- Q4の7Bモデルに必要なRAMまたはVRAMは約5〜6 GBです。Mistral 7B v0.3 Q4_K_Mのファイルは4.4 GBで、4Kトークンのコンテキストが約0.5 GB加わります
+- 目安：パラメータ数（十億）× 0.7 = Q4でのおよそのGB。llama.cppがQ4_K_Mで測定している十億パラメータあたり0.61 GBを切り上げた値です
+- コンテキスト用メモリは長さに応じて増えます。f16キャッシュのMistral 7B v0.3では、モデルのconfig.jsonから計算して16Kトークンで約2.1 GB、32Kで約4.3 GBです
+- RAMとVRAMの必要量は同じ大きさです。GPUは主に生成を速くし、VRAMに収まらないモデルは一部がCPUで動きます
+- Q4量子化の7Bモデルは、重みの約4〜5 GBにコンテキストウィンドウ分のKVキャッシュを加えて、合計でRAMまたはVRAM約5〜6 GB必要です。
+- 簡単に言うと、7BのQ4モデルは、コンテキストが短く他のプログラムがメモリを少し空けていれば、8 GBのメモリに余裕を持って収まります。
+- 必要なメモリの合計は、モデルファイル、コンテキスト用のKVキャッシュ、実行時バッファの和です。システムRAM（CPUのみの推論）にあってもVRAM（GPU推論）にあっても量は同じで、変わるのは速度です。[ZAP-HostingのVRAM計算ツール](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)はこの計算を示しており、実行時バッファとして約0.5 GBに重みの5 %を加え、Llama 3.1 8BのQ4_K_M・8Kコンテキストで6.4 GBとしています。
+- 速度を決めるのはメモリ容量ではなく、メモリ帯域とハードウェアです。[llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)のコミュニティ製ベンチマーク表（LLaMA 7B Q4_0、llama.cppコミット8e672ef）では、トークン生成はGPU 8コアのApple M2で毎秒21.7トークン、GPU 10コアのM4で24.1トークンです。CPUのみの推論については、[DEV Communityのガイド](https://dev.to/pavelespitia/how-much-r
+- 表はOllamaライブラリにある例のモデルのQ4_K_Mダウンロードサイズです（2026年12月22日に確認）。重みだけの値なので、コンテキスト用メモリと実行時バッファを加えてください。
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3のOllamaダウンロードは、Q4_K_Mで4.4 GB、Q5_K_Mで5.1 GB、Q8_0で7.7 GBで、FP16の14 GBと比べて小さくなります。</strong>Llama 3.1 8Bでは、同じ3つの量子化で4.9 GB、5.7 GB、8.5 GBです（Ollamaライブラリのタグページ、2026年12月22日に確認）。
+- 「4ビット」のファイルがパラメータ数×0.5バイトより大きいのは、重みのブロックごとにスケール値も保存するためです。[llama.cppのquantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)は、Llama 3.1 8BでQ4_K_Mを1重みあたり4.89ビット（十億パラメータあたり約0.61 GB）、Q5_K_Mを5.70ビット、Q8_0を8.50ビットと測定しています。表の合計はPromptQuorumによる見積もり（ファイル、4Kトークンのf16 KVキャッシ
+- <strong>KVキャッシュはコンテキスト内の全トークンのキーと値を保存するため、コンテキスト長に比例して増え、重みに上乗せされます。</strong>サイズは「2 × 層数 × KVヘッド数 × ヘッド次元 × トークン数 × 1値あたりのバイト数」です。
+- [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)によると、Mistral 7B v0.3は32層、キー／バリューヘッド8個、ヘッド次元128（隠れ層サイズ4,096、アテンションヘッド32個）なので、f16キャッシュは1トークンあたり131,072バイトです。[Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)（NousResearchのミラーの
+- Ollamaの既定のコンテキストは4096トークンで、このページが4Kを基準にしているのはそのためです。変更方法は[OllamaのFAQ](https://docs.ollama.com/faq)にあります。同じFAQによると、q8_0のKVキャッシュ（OLLAMA_KV_CACHE_TYPE=q8_0を設定、Flash Attentionが必要）はf16の約半分のメモリで済み、精度の低下はごくわずかです。ただしQwen2などは精度がより下がる場合があるとされています。
+- システムRAMが16 GB以上あり、処理がバッチやバックグラウンド（夜間の文書解析、定期的な要約）なら、CPUのみで十分です。CPUでは生成が遅くなりますが、対話を伴わない作業なら許容でき、GPUの費用もかかりません。
+- 対話型のチャットやコーディングにはGPUを選び、モデル全体をVRAMに収めてください。ollama psを実行してProcessor列を確認します。100% GPUはモデルが完全にGPU上にあることを、48%/52% CPU/GPUのような表示は一部がシステムメモリから動いていることを意味します（OllamaのFAQ）。
+- GPU階層別のVRAMの詳細は<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">ローカルLLMに必要なVRAM</a>を、ハードウェアの完全なリファレンスは<a href="/ja/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">ローカルLLM向けVRAMの完全ガイド</a>をご覧ください。
+- Apple siliconを搭載したMacでは、CPUとGPUが1つのユニファイドメモリを共有し、その容量がVRAMの代わりになります。Apple M5チップ搭載の現行[MacBook Air](https://www.apple.com/jp/macbook-air/specs/)は、Apple Japanの仕様ページによるとユニファイドメモリ16 GBからで、24 GBまたは32 GBを選べます（2026年12月22日に確認）。7BのQ4モデルは余裕を持って収まりますが、macOSや他のアプリも同じメモリを使うため、余裕を残してください。
+- GPUなしで7Bモデルを動かすには、システムRAM 8 GBで足りますか？
+- 足りることが多いものの、余裕はありません。Q4_K_Mの7Bモデルは合計で約5〜6 GB必要で、残りをOSと他のアプリが使います。DEV Communityのガイドは8 GBのマシンでOSとブラウザに3〜4 GBを見込んでいます（筆者の自己申告）。他のアプリを閉じ、コンテキストを短くし、CPUでは毎秒1桁のトークンを想定してください。GPUで高速化する選択肢は<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAMガイド</a>をご覧ください。
+- llama3.1:8bのOllamaダウンロードは4.9 GBです（Q4_K_M、2026年12月22日に確認）。これに、4096トークンのf16 KVキャッシュ約0.5 GB（32層、KVヘッド8個、ヘッド次元128から計算）と実行時バッファを加えます。ZAP-Hostingの計算ツールは8Kコンテキストで合計6.4 GB（重み4.6 GB、キャッシュ1.0 GB、バッファ0.8 GB）としているので、およそ5.5〜6.5 GBを見込んでください。
+- Ollamaはモデルを分割して、GPUとシステムメモリの両方に載せられます。その場合、ollama psには48%/52% CPU/GPUのような分割が表示されます。モデルは動き続けますが生成は遅くなり、Plugableはこの低下を「大きく、多くの場合は毎秒数語から1〜2語まで落ちる」と述べています。避けるには、より小さい量子化を選ぶか、<code>/set parameter num_ctx 2048</code>でコンテキストを減らしてください。
+- すべての用途でそうとは限りません。バッチ処理、定期実行、対話を伴わない用途では、CPUのみの生成でも許容でき、GPUの費用がかかりません。リアルタイムのチャットやコーディングでは、GPUやApple siliconチップのほうがはるかに速くトークンを生成します。上のハードウェア名つきの速度の例をご覧ください。
+- 7BのQ4モデルは4〜5 GBという目安は正しいですか？
+- 重みだけなら正しいです。Mistral 7B v0.3のQ4_K_MはOllamaで4.4 GBのダウンロードで、パラメータ数×0.7では約4.9 GBになります（llama.cppがQ4_K_Mを十億パラメータあたり約0.61 GBと測定しているため、切り上げた目安です）。4096トークンのコンテキストではKVキャッシュが約0.5 GB加わるので、合計で空きRAMまたはVRAM 5〜6 GBを見込んでください。
+- 長いコンテキストで使うメモリを減らすにはどうすればよいですか？
+- KVキャッシュを量子化します。OllamaのFAQにはq8_0（f16の約半分のメモリ）とq4_0（約4分の1。精度の低下は小〜中程度で、大きなコンテキストでは目立つことがあります）が挙げられています。サーバーの起動前にOLLAMA_KV_CACHE_TYPEを設定し、Flash Attentionが必要な点に注意してください。num_ctxでコンテキストを短くしても、キャッシュは比例して小さくなります。
+- 30B-A3Bのような名前は、メモリが3B分で済むという意味ですか？
+- いいえ。Mixture-of-Expertsモデルはすべてのエキスパートをメモリに保持します。Qwen3-30B-A3Bのモデルカードは、合計305億パラメータ、トークンごとの有効パラメータ33億と記載しており、Ollamaのqwen3:30bタグは19 GBのダウンロードです。メモリの必要量は有効パラメータ数ではなく、合計に従います。
+- [ローカルLLMに必要なVRAMはどれくらいですか？](/ja/prompt-bites/how-much-vram-for-local-llm)
+- [70Bモデルに必要なVRAM](/ja/prompt-bites/vram-for-70b-model)
+- [ローカルLLM向けVRAMの完全ガイド](/ja/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B、Qwen 14B、Llama 8Bの比較](/ja/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [モデルの高速読み込みに向くSSD](/ja/prompt-bites/best-ssd-fast-model-loading)
+- [RAM 2 GBでRAGは動かせますか？](/ja/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollamaライブラリ：mistralのタグ](https://ollama.com/library/mistral/tags)
+- [Ollamaライブラリ：llama3.1のタグ](https://ollama.com/library/llama3.1/tags)
+- [Ollamaライブラリ：llama3.2のタグ](https://ollama.com/library/llama3.2/tags)
+- [Ollamaライブラリ：qwen2.5のタグ](https://ollama.com/library/qwen2.5/tags)
+- [Ollamaライブラリ：qwen3のタグ](https://ollama.com/library/qwen3/tags)
+- [OllamaのFAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3のconfig.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8Bのconfig.json（NousResearchのミラー）](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3Bのモデルカード](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cppのquantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167：Apple siliconでの性能](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM計算ツール](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community：ローカルLLMに本当に必要なRAM（英語）](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable：ローカルLLMのGPU VRAM要件（英語）](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple Japan：MacBook Airの技術仕様](https://www.apple.com/jp/macbook-air/specs/)
+- 7B模型RAM与显存需求 2026 | PromptQuorum
+- Q4量化的7B模型权重约4–5 GB（Mistral 7B为4.4 GB），含上下文共需5–6 GB内存或显存。规则：参数量×0.7。PromptQuorum解答。
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4量化的7B模型权重约4–5 GB（Mistral 7B v0.3 Q4_K_M在Ollama中下载为4.4 GB），含4K上下文后，内存（RAM）或显存（VRAM）合计约需5–6 GB。</strong>CPU和GPU所需容量相同，区别在速度。
+- Q4量化的7B模型权重约4–5 GB（Mistral 7B v0.3 Q4_K_M在Ollama中下载为4.4 GB），含4K token上下文后，内存（RAM）或显存（VRAM）合计约需5–6 GB。经验规则：模型参数量（十亿）× 0.7 = Q4下的大致GB数。确切总量取决于模型、量化、上下文长度和运行环境。
+- 7B Q4_K_M：文件4.4 GB，含上下文5–6 GB
+- 7B Q5_K_M：文件5.1 GB，含上下文6–7 GB
+- 7B Q8_0：文件7.7 GB，含上下文8–9 GB
+- Q4量化的7B模型约需5–6 GB内存或显存：Mistral 7B v0.3 Q4_K_M文件为4.4 GB，4K token上下文再增加约0.5 GB
+- 快速规则：参数量（十亿）× 0.7 = Q4下的大致GB数；这是对llama.cpp测得的Q4_K_M每十亿参数约0.61 GB的向上取整
+- 上下文内存随长度增长：Mistral 7B v0.3在f16缓存下，16K token约2.1 GB，32K约4.3 GB，由模型的config.json计算得出
+- 内存和显存的需求量相同；GPU主要让生成更快，装不进显存的模型会有一部分在CPU上运行
+- Q4量化的7B模型合计约需5–6 GB内存或显存：权重约4–5 GB，再加上上下文窗口的KV缓存。
+- 通俗地说：只要上下文不长，且其他程序留出一些内存，7B的Q4模型可以在8 GB内存中留有余量地运行。
+- 总内存等于模型文件、上下文的KV缓存和运行时缓冲区之和。无论放在系统内存（纯CPU推理）还是显存（GPU推理），容量都一样，区别在于速度。[ZAP-Hosting的显存计算器](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)展示了这一算法：运行时缓冲区按约0.5 GB加权重的5 %计算，并给出Llama 3.1 8B在Q4_K_M、8K上下文下为6.4 GB。
+- 速度取决于内存带宽和硬件，而不是内存容量。在[llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)的社区基准表中（LLaMA 7B Q4_0，llama.cpp提交8e672ef），token生成速度在8核GPU的Apple M2上为每秒21.7个token，在10核GPU的M4上为24.1个。关于纯CPU推理，一篇[DEV Community指南](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-
+- 下表列出Ollama库中示例模型的Q4_K_M下载大小（2026年12月22日核对）。它们只包含权重，还需加上上下文内存和运行时缓冲区。
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3在Ollama中的下载大小为：Q4_K_M 4.4 GB，Q5_K_M 5.1 GB，Q8_0 7.7 GB，而FP16为14 GB。</strong>Llama 3.1 8B的同样三种量化分别为4.9 GB、5.7 GB和8.5 GB（Ollama库标签页，2026年12月22日核对）。
+- “4位”文件比参数量×0.5字节更大，因为每个权重块还要存储缩放值：[llama.cpp的quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)在Llama 3.1 8B上测得Q4_K_M为每权重4.89位（约每十亿参数0.61 GB），Q5_K_M为5.70位，Q8_0为8.50位。表中的总量是PromptQuorum的估算（文件，加上4K token的f16 KV缓存约0.5 GB，再加运行时缓冲区），不是实测值。
+- <strong>KV缓存保存上下文中每个token的键和值，因此随上下文长度线性增长，叠加在权重之上。</strong>其大小为 2 × 层数 × KV头数 × 头维度 × token数 × 每个值的字节数。
+- 根据[config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)，Mistral 7B v0.3有32层、8个键/值头、头维度128（隐藏层大小4,096，32个注意力头），因此f16缓存每个token需要131,072字节。[Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)（NousResearch镜像的配置）的层数和头数相同。下表是PromptQuor
+- Ollama默认使用4096 token的上下文，因此本页以4K为基准；修改方法见[Ollama FAQ](https://docs.ollama.com/faq)。该FAQ还指出，q8_0的KV缓存（设置OLLAMA_KV_CACHE_TYPE=q8_0，需要Flash Attention）占用的内存约为f16的一半，精度损失很小，但某些模型（例如Qwen2）的精度损失可能更大。
+- 如果系统内存有16 GB以上，且任务是批处理或后台运行（夜间文档分析、定时摘要），可以只用CPU。CPU上生成较慢，但对非交互式工作可以接受，并且完全省去GPU成本。
+- 需要交互式聊天或编程时选择GPU，并让整个模型放入显存。运行ollama ps并查看Processor列：100% GPU表示模型完全在GPU上；48%/52% CPU/GPU这样的拆分表示一部分从系统内存中运行（Ollama FAQ）。
+- 按GPU档位划分的完整显存说明，请参阅<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">本地LLM需要多少显存</a>。完整的硬件参考，请参阅<a href="/zh/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">本地LLM显存完整指南</a>。
+- 在搭载Apple芯片的Mac上，CPU和GPU共享同一块统一内存，其容量就相当于显存。搭载Apple M5芯片的当前[MacBook Air](https://www.apple.com/macbook-air/specs/)起步为16 GB统一内存，可选24 GB或32 GB（Apple规格页，2026年12月22日核对）。7B的Q4模型可以在其中留有余量地运行，但macOS和其他应用使用的是同一块内存，请预留空间。
+- 通常够，但很紧张。Q4_K_M的7B模型合计约需5–6 GB，其余由操作系统和其他应用占用；一篇DEV Community指南在8 GB机器上为系统和浏览器预留3到4 GB（作者自述）。请关闭其他应用，保持较短的上下文，并预期CPU上每秒只有个位数的token。GPU加速方案见<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">显存指南</a>。
+- llama3.1:8b在Ollama中的下载大小为4.9 GB（Q4_K_M，2026年12月22日核对）。再加上4096 token的f16 KV缓存约0.5 GB（由32层、8个KV头、头维度128算出）和运行时缓冲区。ZAP-Hosting计算器在8K上下文下给出合计6.4 GB（权重4.6 GB、缓存1.0 GB、缓冲区0.8 GB），因此可预留约5.5–6.5 GB。
+- Ollama可以把模型拆分到GPU和系统内存；此时ollama ps会显示48%/52% CPU/GPU这样的拆分。模型仍能运行，但生成会变慢，Plugable称这种下降幅度很大，常常从每秒几个词降到一两个词。要避免这种情况，可选更小的量化，或用<code>/set parameter num_ctx 2048</code>缩小上下文。
+- 并非所有场景都是如此。对批处理、定时处理或非交互式使用，纯CPU生成可以接受，并省去GPU成本。对实时聊天或编程，GPU或Apple芯片生成token要快得多；参见上文标明硬件的速度示例。
+- 仅就权重而言是正确的：Mistral 7B v0.3的Q4_K_M在Ollama中下载为4.4 GB，而参数量×0.7约为4.9 GB（这是向上取整的规则，因为llama.cpp测得Q4_K_M约为每十亿参数0.61 GB）。在4096 token上下文下KV缓存再增加约0.5 GB，因此合计请预留5–6 GB的空闲内存或显存。
+- 量化KV缓存。Ollama FAQ列出了q8_0（约为f16内存的一半）和q4_0（约四分之一，精度损失为小到中等，上下文较大时可能显现）；请在启动服务器前设置OLLAMA_KV_CACHE_TYPE，并注意需要Flash Attention。用num_ctx缩短上下文，也会按比例减小缓存。
+- 像30B-A3B这样的名称，是否表示模型只需要3B的内存？
+- 不是。混合专家模型会把所有专家都保留在内存中。Qwen3-30B-A3B的模型卡写明总参数305亿、每个token激活33亿，Ollama上的qwen3:30b标签下载大小为19 GB，因此内存需求取决于总参数量，而不是激活参数量。
+- [本地LLM需要多少显存？](/zh/prompt-bites/how-much-vram-for-local-llm)
+- [70B模型的显存需求](/zh/prompt-bites/vram-for-70b-model)
+- [本地LLM显存完整指南](/zh/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B、Qwen 14B与Llama 8B对比](/zh/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [适合快速加载模型的SSD](/zh/prompt-bites/best-ssd-fast-model-loading)
+- [2 GB内存能运行RAG吗？](/zh/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama库：mistral标签](https://ollama.com/library/mistral/tags)
+- [Ollama库：llama3.1标签](https://ollama.com/library/llama3.1/tags)
+- [Ollama库：llama3.2标签](https://ollama.com/library/llama3.2/tags)
+- [Ollama库：qwen2.5标签](https://ollama.com/library/qwen2.5/tags)
+- [Ollama库：qwen3标签](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json（NousResearch镜像）](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B模型卡](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167：Apple芯片性能](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM显存计算器](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community：本地运行LLM到底需要多少内存（英文）](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable：本地LLM的GPU显存需求（英文）](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple：MacBook Air技术规格（美国页面，英文）](https://www.apple.com/macbook-air/specs/)
+- RAM para modelos 7B locales en 2026 | PromptQuorum
+- Un modelo 7B en Q4 pesa 4–5 GB (Mistral 7B: 4,4 GB) y necesita 5–6 GB en total con contexto, en RAM o VRAM. Regla: params × 0,7. PromptQuorum.
+- Desarrolladores que estiman los requisitos de hardware de los LLM locales
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Un modelo 7B en Q4 tiene 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M se descarga como 4,4 GB en Ollama) y necesita unos 5–6 GB de RAM o VRAM en total con un contexto de 4K.</strong> CPU y GPU necesitan lo mismo; cambia la velocidad.
+- La regla rápida para CPU y GPU
+- Memoria según la cuantización
+- La longitud de contexto añade memoria
+- Apple Silicon y memoria unificada
+- Un modelo 7B con cuantización Q4 tiene 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M se descarga como 4,4 GB en Ollama) y necesita unos 5–6 GB de RAM o VRAM en total con un contexto de 4K tokens. Regla práctica: parámetros del modelo en miles de millones × 0,7 = GB aproximados en Q4. El total exacto depen
+- 7B Q4_K_M: archivo de 4,4 GB, 5–6 GB con contexto
+- 7B Q5_K_M: archivo de 5,1 GB, 6–7 GB con contexto
+- 7B Q8_0: archivo de 7,7 GB, 8–9 GB con contexto
+- Un modelo 7B en Q4 necesita unos 5–6 GB de RAM o VRAM: el archivo Mistral 7B v0.3 Q4_K_M pesa 4,4 GB, y un contexto de 4K tokens añade unos 0,5 GB
+- Regla rápida: parámetros en miles de millones × 0,7 = GB aproximados en Q4; redondea hacia arriba los 0,61 GB por cada mil millones de parámetros que mide llama.cpp para Q4_K_M
+- La memoria de contexto crece con la longitud: para Mistral 7B v0.3 con caché f16 son unos 2,1 GB con 16K tokens y 4,3 GB con 32K, calculados a partir del config.json del modelo
+- Las necesidades de RAM y de VRAM son del mismo tamaño; una GPU sobre todo acelera la generación, y un modelo que no cabe en la VRAM se ejecuta en parte en la CPU
+- Un modelo 7B con cuantización Q4 necesita en total unos 5–6 GB de RAM o VRAM: unos 4–5 GB para los pesos más la caché KV de la ventana de contexto.
+- En palabras sencillas: un modelo 7B en Q4 cabe con holgura en 8 GB de memoria, siempre que el contexto sea corto y otros programas dejen algo de memoria libre.
+- La memoria total es el archivo del modelo, más la caché KV del contexto, más los búferes de ejecución. Es la misma cantidad si está en la RAM del sistema (inferencia solo con CPU) o en la VRAM (inferencia con GPU); lo que cambia es la velocidad. La [calculadora de VRAM de ZAP-Hosting](https://zap-ho
+- La velocidad depende del ancho de banda de memoria y del hardware, no de la cantidad de memoria. En la tabla comunitaria de la [discusión 4167 de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B en Q4_0, commit 8e672ef de llama.cpp), la generación de tokens llega a 21,7 t
+- La tabla recoge los tamaños de descarga Q4_K_M de modelos de ejemplo de la biblioteca de Ollama (comprobados el 22 de diciembre de 2026). Solo incluyen los pesos: suma la memoria de contexto y los búferes de ejecución.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memoria según la cuantización
+- <strong>En Mistral 7B v0.3, las descargas de Ollama son de 4,4 GB en Q4_K_M, 5,1 GB en Q5_K_M y 7,7 GB en Q8_0, frente a 14 GB en FP16.</strong> En Llama 3.1 8B, las mismas tres cuantizaciones son 4,9 GB, 5,7 GB y 8,5 GB (páginas de etiquetas de la biblioteca de Ollama, comprobadas el 22 de diciembr
+- Un archivo de «4 bits» es mayor que parámetros × 0,5 bytes porque cada bloque de pesos guarda también valores de escala: el [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mide Q4_K_M en 4,89 bits por peso en Llama 3.1 8B (unos 0,61 GB po
+- La longitud de contexto añade memoria
+- <strong>La caché KV guarda las claves y los valores de cada token del contexto, así que crece de forma lineal con la longitud de contexto y se suma a los pesos.</strong> Su tamaño es 2 × capas × cabezas KV × dimensión de cabeza × tokens × bytes por valor.
+- Según su [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 tiene 32 capas, 8 cabezas de clave/valor y una dimensión de cabeza de 128 (tamaño oculto de 4.096 con 32 cabezas de atención), de modo que una caché f16 necesita 131.072 bytes por token. [
+- Ollama usa por defecto un contexto de 4096 tokens, por eso esta página toma 4K como referencia; las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq) explican cómo cambiarlo. Esas mismas preguntas indican que una caché KV q8_0 (define OLLAMA_KV_CACHE_TYPE=q8_0, requiere Flash Attention) 
+- Elige solo CPU si tienes 16+ GB de RAM del sistema y tus tareas son por lotes o en segundo plano (análisis de documentos por la noche, resúmenes programados). La generación es más lenta en una CPU, algo aceptable para trabajo no interactivo que evita por completo el coste de una GPU.
+- Elige una GPU si necesitas chat o programación interactivos, y mantén todo el modelo en la VRAM. Ejecuta ollama ps y mira la columna Processor: 100% GPU significa que el modelo está entero en la GPU, mientras que un reparto como 48%/52% CPU/GPU significa que una parte se ejecuta desde la memoria del
+- Para el desglose completo de VRAM por nivel de GPU, consulta <a href="/es/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">cuánta VRAM necesita un LLM local</a>. Para la referencia completa de hardware, consulta la <a href="/es/local-llms/how-much-vram-local-llm" class=
+- Apple Silicon y memoria unificada
+- En un Mac con Apple silicon, la CPU y la GPU comparten un único conjunto de memoria unificada, cuyo tamaño ocupa el lugar de la VRAM. El [MacBook Air](https://www.apple.com/es/macbook-air/specs/) actual con el chip Apple M5 parte de 16 GB de memoria unificada, con 24 GB o 32 GB como opción (especifi
+- Respuestas rápidas sobre la RAM de los modelos 7B
+- ¿Bastan 8 GB de RAM del sistema para ejecutar un modelo 7B sin GPU?
+- A menudo sí, pero va justo. Un modelo 7B en Q4_K_M necesita unos 5–6 GB en total, y el sistema operativo y otras apps usan el resto; una guía de DEV Community cuenta 3 a 4 GB para el sistema y el navegador en un equipo de 8 GB (dato declarado por el autor). Cierra otras apps, mantén el contexto cort
+- 4,9 GB es la descarga de Ollama de llama3.1:8b (Q4_K_M, comprobada el 22 de diciembre de 2026). Suma unos 0,5 GB de una caché KV f16 de 4096 tokens (calculada con 32 capas, 8 cabezas KV y dimensión de cabeza 128) más los búferes de ejecución. La calculadora de ZAP-Hosting da 6,4 GB en total con un c
+- ¿Qué pasa cuando un modelo supera la VRAM disponible?
+- Ollama puede repartir un modelo entre la GPU y la memoria del sistema; ollama ps muestra entonces un reparto como 48%/52% CPU/GPU. El modelo sigue funcionando, pero la generación se ralentiza, y Plugable describe la penalización como enorme, a menudo de varias palabras por segundo a una o dos. Para 
+- ¿La inferencia con GPU es siempre mejor que con CPU?
+- No para todos los usos. Para tareas por lotes, procesamiento programado o uso no interactivo, la generación solo con CPU es aceptable y evita costes de GPU. Para chat o programación en tiempo real, una GPU o un chip Apple silicon genera tokens mucho más rápido; mira los ejemplos de velocidad con har
+- Sí, solo para los pesos: Mistral 7B v0.3 en Q4_K_M se descarga como 4,4 GB en Ollama, y params × 0,7 da unos 4,9 GB (una regla redondeada hacia arriba, porque llama.cpp mide Q4_K_M en unos 0,61 GB por cada mil millones de parámetros). La caché KV añade unos 0,5 GB con un contexto de 4096 tokens, así
+- ¿Cómo puedo reducir la memoria que usa un contexto largo?
+- Cuantiza la caché KV. Las preguntas frecuentes de Ollama mencionan q8_0 (aproximadamente la mitad de memoria que f16) y q4_0 (aproximadamente una cuarta parte, con una pérdida de precisión de pequeña a media que puede notarse con contextos grandes); define OLLAMA_KV_CACHE_TYPE antes de iniciar el se
+- ¿Un nombre como 30B-A3B significa que el modelo solo necesita 3B de memoria?
+- No. Un modelo de mezcla de expertos mantiene todos sus expertos en memoria. La ficha del modelo Qwen3-30B-A3B indica 30,5B parámetros en total y 3,3B activados por token, y la etiqueta qwen3:30b de Ollama es una descarga de 19 GB; la memoria necesaria sigue al total, no a los parámetros activados.
+- [¿Cuánta VRAM necesita un LLM local?](/es/prompt-bites/how-much-vram-for-local-llm)
+- [Requisitos de VRAM de un modelo 70B](/es/prompt-bites/vram-for-70b-model)
+- [Guía completa de VRAM para LLM locales](/es/local-llms/how-much-vram-local-llm)
+- [Comparativa Mistral Small 24B, Qwen 14B y Llama 8B](/es/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Mejor SSD para cargar modelos rápido](/es/prompt-bites/best-ssd-fast-model-loading)
+- [¿Se puede ejecutar RAG con 2 GB de RAM?](/es/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Biblioteca de Ollama: etiquetas de mistral](https://ollama.com/library/mistral/tags)
+- [Biblioteca de Ollama: etiquetas de llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Biblioteca de Ollama: etiquetas de llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca de Ollama: etiquetas de qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Biblioteca de Ollama: etiquetas de qwen3](https://ollama.com/library/qwen3/tags)
+- [Preguntas frecuentes de Ollama](https://docs.ollama.com/faq)
+- [config.json de Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json de Llama 3.1 8B (espejo de NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Ficha del modelo Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discusión 4167 de llama.cpp: rendimiento en Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculadora de VRAM para LLM de ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: cuánta RAM necesitas de verdad para LLM locales (en inglés)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: requisitos de VRAM de GPU para LLM locales (en inglés)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: especificaciones técnicas del MacBook Air](https://www.apple.com/es/macbook-air/specs/)
+- RAM para modelos 7B locais em 2026 | PromptQuorum
+- Um modelo 7B em Q4 tem 4–5 GB de pesos (Mistral 7B: 4,4 GB) e precisa de 5–6 GB no total com contexto, em RAM ou VRAM. Regra: params × 0,7. PromptQuorum.
+- Desenvolvedores que estimam os requisitos de hardware de LLMs locais
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Um modelo 7B em Q4 tem 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M é baixado com 4,4 GB no Ollama) e precisa de cerca de 5–6 GB de RAM ou VRAM no total com um contexto de 4K.</strong> CPU e GPU precisam da mesma quantidade; muda a velocidade.
+- A regra rápida para CPU e GPU
+- Memória por nível de quantização
+- O tamanho do contexto adiciona memória
+- Quando escolher CPU ou GPU
+- Apple Silicon e memória unificada
+- Um modelo 7B com quantização Q4 tem 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M é baixado com 4,4 GB no Ollama) e precisa de cerca de 5–6 GB de RAM ou VRAM no total com um contexto de 4K tokens. Regra prática: parâmetros do modelo em bilhões × 0,7 = GB aproximados em Q4. O total exato depende do modelo,
+- 7B Q4_K_M: arquivo de 4,4 GB, 5–6 GB com contexto
+- 7B Q5_K_M: arquivo de 5,1 GB, 6–7 GB com contexto
+- 7B Q8_0: arquivo de 7,7 GB, 8–9 GB com contexto
+- Um modelo 7B em Q4 precisa de cerca de 5–6 GB de RAM ou VRAM: o arquivo Mistral 7B v0.3 Q4_K_M tem 4,4 GB, e um contexto de 4K tokens adiciona cerca de 0,5 GB
+- Regra rápida: parâmetros em bilhões × 0,7 = GB aproximados em Q4; ela arredonda para cima os 0,61 GB por bilhão de parâmetros que o llama.cpp mede para Q4_K_M
+- A memória de contexto cresce com o tamanho: para o Mistral 7B v0.3 com cache f16, são cerca de 2,1 GB com 16K tokens e 4,3 GB com 32K, calculados a partir do config.json do modelo
+- As necessidades de RAM e de VRAM têm o mesmo tamanho; uma GPU acelera principalmente a geração, e um modelo que não cabe na VRAM roda em parte na CPU
+- Um modelo 7B com quantização Q4 precisa no total de cerca de 5–6 GB de RAM ou VRAM: aproximadamente 4–5 GB para os pesos mais o cache KV da janela de contexto.
+- Em termos simples: um modelo 7B em Q4 cabe com folga em 8 GB de memória, desde que o contexto seja curto e outros programas deixem alguma memória livre.
+- A memória total é o arquivo do modelo, mais o cache KV do contexto, mais os buffers de execução. É a mesma quantidade esteja ela na RAM do sistema (inferência só com CPU) ou na VRAM (inferência com GPU); o que muda é a velocidade. A [calculadora de VRAM da ZAP-Hosting](https://zap-hosting.com/en/too
+- A velocidade depende da largura de banda da memória e do hardware, não da quantidade de memória. Na tabela comunitária da [discussão 4167 do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B em Q4_0, commit 8e672ef do llama.cpp), a geração de tokens chega a 21,7 tokens por
+- A tabela lista os tamanhos de download Q4_K_M de modelos de exemplo da biblioteca do Ollama (conferidos em 22 de dezembro de 2026). Eles cobrem só os pesos: some a memória de contexto e os buffers de execução.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memória por nível de quantização
+- <strong>No Mistral 7B v0.3, os downloads do Ollama são de 4,4 GB em Q4_K_M, 5,1 GB em Q5_K_M e 7,7 GB em Q8_0, contra 14 GB em FP16.</strong> No Llama 3.1 8B, as mesmas três quantizações são 4,9 GB, 5,7 GB e 8,5 GB (páginas de tags da biblioteca do Ollama, conferidas em 22 de dezembro de 2026).
+- Um arquivo de “4 bits” é maior que parâmetros × 0,5 byte porque cada bloco de pesos também guarda valores de escala: o [README do quantize do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mede o Q4_K_M em 4,89 bits por peso no Llama 3.1 8B (cerca de 0,61 GB p
+- O tamanho do contexto adiciona memória
+- <strong>O cache KV guarda as chaves e os valores de cada token do contexto; por isso cresce de forma linear com o tamanho do contexto e se soma aos pesos.</strong> Seu tamanho é 2 × camadas × cabeças KV × dimensão da cabeça × tokens × bytes por valor.
+- Segundo o [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), o Mistral 7B v0.3 tem 32 camadas, 8 cabeças de chave/valor e dimensão de cabeça 128 (tamanho oculto de 4.096 com 32 cabeças de atenção), então um cache f16 precisa de 131.072 bytes por token. O [Llama 3.
+- O Ollama usa por padrão um contexto de 4096 tokens, e por isso esta página adota 4K como referência; as [perguntas frequentes do Ollama](https://docs.ollama.com/faq) explicam como mudá-lo. As mesmas perguntas dizem que um cache KV q8_0 (defina OLLAMA_KV_CACHE_TYPE=q8_0, exige Flash Attention) usa ce
+- Quando escolher CPU ou GPU
+- Escolha só CPU se você tem 16+ GB de RAM do sistema e suas tarefas são em lote ou em segundo plano (análise de documentos à noite, resumos agendados). A geração é mais lenta na CPU, o que é aceitável para trabalho não interativo e evita por completo o custo de uma GPU.
+- Escolha uma GPU se você precisa de chat ou programação interativos, e mantenha o modelo inteiro na VRAM. Execute ollama ps e veja a coluna Processor: 100% GPU significa que o modelo está todo na GPU, enquanto uma divisão como 48%/52% CPU/GPU significa que parte roda a partir da memória do sistema (p
+- Para o detalhamento completo de VRAM por nível de GPU, veja <a href="/pt/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">quanta VRAM um LLM local precisa</a>. Para a referência completa de hardware, veja o <a href="/pt/local-llms/how-much-vram-local-llm" class="text-pr
+- Apple Silicon e memória unificada
+- Em um Mac com Apple silicon, a CPU e a GPU compartilham um único pool de memória unificada, cujo tamanho ocupa o lugar da VRAM. O [MacBook Air](https://www.apple.com/br/macbook-air/specs/) atual com o chip Apple M5 começa em 16 GB de memória unificada, com 24 GB ou 32 GB como opção (especificações d
+- 8 GB de RAM do sistema bastam para rodar um modelo 7B sem GPU?
+- Muitas vezes sim, mas fica apertado. Um modelo 7B em Q4_K_M precisa de cerca de 5–6 GB no total, e o sistema operacional e outros apps usam o resto; um guia da DEV Community conta 3 a 4 GB para o sistema e o navegador em uma máquina de 8 GB (dado informado pelo autor). Feche outros apps, mantenha o 
+- 4,9 GB é o download do Ollama do llama3.1:8b (Q4_K_M, conferido em 22 de dezembro de 2026). Some cerca de 0,5 GB de um cache KV f16 de 4096 tokens (calculado com 32 camadas, 8 cabeças KV e dimensão de cabeça 128) mais os buffers de execução. A calculadora da ZAP-Hosting dá 6,4 GB no total com contex
+- O Ollama pode dividir um modelo entre a GPU e a memória do sistema; o ollama ps mostra então uma divisão como 48%/52% CPU/GPU. O modelo continua rodando, mas a geração fica mais lenta, e a Plugable descreve a perda como enorme, muitas vezes de várias palavras por segundo para uma ou duas. Para evita
+- A inferência com GPU é sempre melhor que com CPU?
+- Não para todos os usos. Para tarefas em lote, processamento agendado ou uso não interativo, a geração só com CPU é aceitável e evita custos de GPU. Para chat ou programação em tempo real, uma GPU ou um chip Apple silicon gera tokens bem mais rápido; veja os exemplos de velocidade com hardware nomead
+- Sim, só para os pesos: o Mistral 7B v0.3 em Q4_K_M é baixado com 4,4 GB no Ollama, e params × 0,7 dá cerca de 4,9 GB (uma regra arredondada para cima, pois o llama.cpp mede o Q4_K_M em cerca de 0,61 GB por bilhão de parâmetros). O cache KV adiciona cerca de 0,5 GB com contexto de 4096 tokens; então 
+- Como reduzir a memória que um contexto longo usa?
+- Quantize o cache KV. As perguntas frequentes do Ollama citam q8_0 (cerca de metade da memória do f16) e q4_0 (cerca de um quarto, com perda de precisão de pequena a média que pode aparecer em contextos grandes); defina OLLAMA_KV_CACHE_TYPE antes de iniciar o servidor, e note que é preciso Flash Atte
+- Um nome como 30B-A3B significa que o modelo precisa de apenas 3B de memória?
+- Não. Um modelo de mistura de especialistas mantém todos os especialistas na memória. A ficha do modelo Qwen3-30B-A3B indica 30,5B de parâmetros no total e 3,3B ativados por token, e a tag qwen3:30b do Ollama é um download de 19 GB; a memória necessária acompanha o total, não os parâmetros ativados.
+- [Quanta VRAM um LLM local precisa?](/pt/prompt-bites/how-much-vram-for-local-llm)
+- [Requisitos de VRAM de um modelo 70B](/pt/prompt-bites/vram-for-70b-model)
+- [Guia completo de VRAM para LLMs locais](/pt/local-llms/how-much-vram-local-llm)
+- [Comparação Mistral Small 24B, Qwen 14B e Llama 8B](/pt/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Melhor SSD para carregar modelos rápido](/pt/prompt-bites/best-ssd-fast-model-loading)
+- [Dá para rodar RAG com 2 GB de RAM?](/pt/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Biblioteca do Ollama: tags do mistral](https://ollama.com/library/mistral/tags)
+- [Biblioteca do Ollama: tags do llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Biblioteca do Ollama: tags do llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca do Ollama: tags do qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Biblioteca do Ollama: tags do qwen3](https://ollama.com/library/qwen3/tags)
+- [Perguntas frequentes do Ollama](https://docs.ollama.com/faq)
+- [config.json do Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json do Llama 3.1 8B (espelho da NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Ficha do modelo Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README do quantize do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discussão 4167 do llama.cpp: desempenho em Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculadora de VRAM para LLM da ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: de quanta RAM você realmente precisa para LLMs locais (em inglês)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: requisitos de VRAM de GPU para LLMs locais (em inglês)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: especificações técnicas do MacBook Air](https://www.apple.com/br/macbook-air/specs/)
+- نموذج 7B بتكميم Q4 أوزانه 4–5 GB (Mistral 7B: 4.4 GB) ويحتاج 5–6 GB إجمالاً مع السياق، في RAM أو VRAM. القاعدة: المعاملات × 0.7. PromptQuorum.
+- المطورون الذين يقدّرون متطلبات عتاد نماذج LLM المحلية
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>يبلغ حجم أوزان نموذج 7B بتكميم Q4 نحو 4–5 GB (ينزَّل Mistral 7B v0.3 Q4_K_M في Ollama بحجم 4.4 GB)، ويحتاج إجمالاً إلى نحو 5–6 GB من RAM أو VRAM مع سياق 4K.</strong> يحتاج المعالج CPU وبطاقة GPU إلى القدر نفسه؛ والفرق في السرعة.
+- القاعدة السريعة لـ CPU وGPU
+- الذاكرة حسب مستوى التكميم
+- Apple Silicon والذاكرة الموحدة
+- يبلغ حجم أوزان نموذج 7B بتكميم Q4 نحو 4–5 GB (ينزَّل Mistral 7B v0.3 Q4_K_M في Ollama بحجم 4.4 GB)، ويحتاج إجمالاً إلى نحو 5–6 GB من RAM أو VRAM مع سياق 4K رمز. القاعدة التقريبية: معاملات النموذج بالمليار × 0.7 = الحجم التقريبي بـ GB عند Q4. يعتمد الإجمالي الدقيق على النموذج والتكميم وطول السياق وبي
+- 7B بتكميم Q4_K_M: ملف 4.4 GB، و5–6 GB مع السياق
+- 7B بتكميم Q5_K_M: ملف 5.1 GB، و6–7 GB مع السياق
+- 7B بتكميم Q8_0: ملف 7.7 GB، و8–9 GB مع السياق
+- يحتاج نموذج 7B بتكميم Q4 إلى نحو 5–6 GB من RAM أو VRAM: ملف Mistral 7B v0.3 Q4_K_M حجمه 4.4 GB، ويضيف سياق 4K رمز نحو 0.5 GB
+- قاعدة سريعة: عدد المعاملات بالمليار × 0.7 = الحجم التقريبي بـ GB عند Q4؛ وهي تقريب إلى الأعلى للقيمة 0.61 GB لكل مليار معامل التي يقيسها llama.cpp لـ Q4_K_M
+- تنمو ذاكرة السياق مع الطول: في Mistral 7B v0.3 بذاكرة f16 المؤقتة نحو 2.1 GB عند 16K رمز و4.3 GB عند 32K، محسوبة من ملف config.json الخاص بالنموذج
+- احتياج RAM وVRAM متساوٍ في الحجم؛ وتسرّع بطاقة GPU التوليد أساساً، والنموذج الذي لا يتسع في VRAM يعمل جزئياً على CPU
+- يحتاج نموذج 7B بتكميم Q4 إجمالاً إلى نحو 5–6 GB من RAM أو VRAM: نحو 4–5 GB للأوزان إضافة إلى ذاكرة KV المؤقتة لنافذة السياق.
+- ببساطة: يتسع نموذج 7B بتكميم Q4 في ذاكرة 8 GB بهامش جيد، ما دام السياق قصيراً وتترك البرامج الأخرى بعض الذاكرة حرة.
+- القاعدة السريعة لـ CPU وGPU
+- الذاكرة الإجمالية هي ملف النموذج مضافاً إليه ذاكرة KV المؤقتة للسياق ومخازن التشغيل المؤقتة. وهي بالقدر نفسه سواء كانت في RAM النظام (استدلال بـ CPU فقط) أم في VRAM (استدلال بـ GPU)؛ والذي يتغير هو السرعة. تعرض [حاسبة VRAM من ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calc
+- تعتمد السرعة على عرض نطاق الذاكرة والعتاد، لا على حجم الذاكرة. في جدول القياسات المجتمعي ضمن [نقاش llama.cpp رقم 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (نموذج LLaMA 7B بتكميم Q4_0، الإيداع 8e672ef في llama.cpp) يصل توليد الرموز إلى 21.7 رمزاً في الثانية على Apple M2 بـ 8 أنوية
+- يسرد الجدول أحجام تنزيل Q4_K_M لنماذج مثال من مكتبة Ollama (تم التحقق في 22 ديسمبر 2026). وهي تغطي الأوزان فقط، فأضف إليها ذاكرة السياق ومخازن التشغيل.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- الذاكرة حسب مستوى التكميم
+- <strong>بالنسبة إلى Mistral 7B v0.3، تبلغ تنزيلات Ollama 4.4 GB عند Q4_K_M و5.1 GB عند Q5_K_M و7.7 GB عند Q8_0، مقابل 14 GB عند FP16.</strong> وفي Llama 3.1 8B تبلغ مستويات التكميم الثلاثة نفسها 4.9 GB و5.7 GB و8.5 GB (صفحات وسوم مكتبة Ollama، تم التحقق في 22 ديسمبر 2026).
+- ملف «4 بتات» أكبر من المعاملات × 0.5 بايت لأن كل كتلة أوزان تخزّن أيضاً قيم المقياس: يقيس [ملف README الخاص بـ quantize في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) تكميم Q4_K_M عند 4.89 بت لكل وزن في Llama 3.1 8B (نحو 0.61 GB لكل مليار معامل)، وQ5_K_M عن
+- <strong>تخزّن ذاكرة KV المؤقتة المفاتيح والقيم لكل رمز في السياق، لذا تنمو خطياً مع طول السياق وتُضاف فوق الأوزان.</strong> حجمها = 2 × الطبقات × رؤوس KV × بُعد الرأس × الرموز × البايتات لكل قيمة.
+- بحسب ملف [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)، يضم Mistral 7B v0.3 عدد 32 طبقة و8 رؤوس للمفاتيح/القيم وبُعد رأس 128 (حجم مخفي 4,096 على 32 رأس انتباه)، لذا تحتاج ذاكرة f16 المؤقتة إلى 131,072 بايت لكل رمز. ولدى [Llama 3.1 8B](https://huggingface.co/No
+- يستخدم Ollama سياقاً من 4096 رمزاً افتراضياً، ولهذا تعتمد هذه الصفحة 4K مرجعاً؛ وتشرح [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq) كيفية تغييره. وتذكر الأسئلة نفسها أن ذاكرة KV المؤقتة بصيغة q8_0 (اضبط OLLAMA_KV_CACHE_TYPE=q8_0، وتتطلب Flash Attention) تستخدم نحو نصف ذاكرة f16 مع فقدان ض
+- اختر CPU فقط إذا كان لديك 16 GB أو أكثر من RAM النظام وكانت مهامك دفعية أو في الخلفية (تحليل المستندات ليلاً، تلخيص مجدول). التوليد أبطأ على CPU، وهذا مقبول للأعمال غير التفاعلية ويجنّبك تكلفة GPU بالكامل.
+- اختر GPU إذا كنت تحتاج إلى دردشة أو برمجة تفاعلية، وأبقِ النموذج كاملاً في VRAM. شغّل ollama ps وانظر عمود Processor: تعني 100% GPU أن النموذج كله على GPU، بينما يعني توزيع مثل 48%/52% CPU/GPU أن جزءاً منه يعمل من ذاكرة النظام (الأسئلة الشائعة لـ Ollama).
+- للاطلاع على تفصيل VRAM الكامل حسب فئة GPU، راجع <a href="/ar/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">كم VRAM يحتاج نموذج LLM محلي</a>. وللمرجع الكامل للعتاد، راجع <a href="/ar/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">الدليل الكام
+- Apple Silicon والذاكرة الموحدة
+- في جهاز Mac بمعالج Apple silicon يتشارك CPU وGPU مجمّعاً واحداً من الذاكرة الموحدة، ويحل حجمه محل VRAM. يبدأ [MacBook Air](https://www.apple.com/macbook-air/specs/) الحالي بمعالج Apple M5 بذاكرة موحدة 16 GB، مع خيارين 24 GB أو 32 GB (مواصفات Apple، صفحة الولايات المتحدة بالإنجليزية، تم التحقق في 22 
+- إجابات سريعة عن ذاكرة نماذج 7B
+- هل تكفي 8 GB من RAM النظام لتشغيل نموذج 7B من دون GPU؟
+- غالباً نعم، لكن الهامش ضيق. يحتاج نموذج 7B بتكميم Q4_K_M إلى نحو 5–6 GB إجمالاً، ويستهلك نظام التشغيل والتطبيقات الأخرى الباقي؛ ويحتسب دليل على DEV Community ما بين 3 و4 GB لنظام التشغيل والمتصفح على جهاز 8 GB (بإفادة الكاتب نفسه). أغلق التطبيقات الأخرى، وأبقِ السياق قصيراً، وتوقع رموزاً بخانة واحدة
+- 4.9 GB هو تنزيل Ollama لـ llama3.1:8b (Q4_K_M، تم التحقق في 22 ديسمبر 2026). أضف نحو 0.5 GB لذاكرة KV المؤقتة بصيغة f16 لسياق 4096 رمزاً (محسوبة من 32 طبقة و8 رؤوس KV وبُعد رأس 128) زائد مخازن التشغيل. تذكر حاسبة ZAP-Hosting إجمالاً قدره 6.4 GB عند سياق 8K (الأوزان 4.6 GB، الذاكرة المؤقتة 1.0 GB، ال
+- يستطيع Ollama تقسيم النموذج بين GPU وذاكرة النظام؛ وعندها يعرض ollama ps توزيعاً مثل 48%/52% CPU/GPU. يستمر النموذج في العمل لكن التوليد يبطؤ، وتصف Plugable هذا التراجع بأنه كبير، وكثيراً ما ينزل من عدة كلمات في الثانية إلى كلمة أو اثنتين. لتجنب ذلك اختر تكميماً أصغر أو قلّل السياق عبر <code>/set pa
+- هل الاستدلال بـ GPU أفضل دائماً من CPU؟
+- ليس في كل حالة استخدام. في المهام الدفعية أو المعالجة المجدولة أو الاستخدام غير التفاعلي، يكون التوليد بـ CPU فقط مقبولاً ويتجنب تكاليف GPU. أما في الدردشة أو البرمجة الفورية فتولّد بطاقة GPU أو شريحة Apple silicon الرموز أسرع بكثير؛ راجع أمثلة السرعة بعتاد مسمّى أعلاه.
+- نعم، للأوزان وحدها: ينزَّل Mistral 7B v0.3 بتكميم Q4_K_M في Ollama بحجم 4.4 GB، وتعطي المعاملات × 0.7 نحو 4.9 GB (قاعدة مقرَّبة إلى الأعلى لأن llama.cpp يقيس Q4_K_M عند نحو 0.61 GB لكل مليار معامل). وتضيف ذاكرة KV المؤقتة نحو 0.5 GB عند سياق 4096 رمزاً، فخصص 5–6 GB من RAM أو VRAM الحرة إجمالاً.
+- كيف أقلل الذاكرة التي يستهلكها السياق الطويل؟
+- كمِّم ذاكرة KV المؤقتة. تذكر الأسئلة الشائعة لـ Ollama الصيغة q8_0 (نحو نصف ذاكرة f16) والصيغة q4_0 (نحو الربع، مع فقدان صغير إلى متوسط في الدقة قد يظهر في السياقات الكبيرة)؛ اضبط OLLAMA_KV_CACHE_TYPE قبل تشغيل الخادم، وانتبه إلى أنها تتطلب Flash Attention. كما يقلل تقصير السياق عبر num_ctx الذاكرة 
+- هل يعني اسم مثل 30B-A3B أن النموذج يحتاج إلى ذاكرة 3B فقط؟
+- لا. يحتفظ نموذج خليط الخبراء بجميع خبرائه في الذاكرة. تذكر بطاقة نموذج Qwen3-30B-A3B أن إجمالي معاملاته 30.5B وأن المفعّل لكل رمز 3.3B، ووسم qwen3:30b في Ollama تنزيله 19 GB؛ فاحتياج الذاكرة يتبع الإجمالي لا عدد المعاملات المفعّلة.
+- [كم VRAM يحتاج نموذج LLM محلي؟](/ar/prompt-bites/how-much-vram-for-local-llm)
+- [متطلبات VRAM لنموذج 70B](/ar/prompt-bites/vram-for-70b-model)
+- [الدليل الكامل لـ VRAM لنماذج LLM المحلية](/ar/local-llms/how-much-vram-local-llm)
+- [مقارنة Mistral Small 24B وQwen 14B وLlama 8B](/ar/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [أفضل SSD لتحميل النماذج بسرعة](/ar/prompt-bites/best-ssd-fast-model-loading)
+- [هل يمكن تشغيل RAG بذاكرة 2 GB؟](/ar/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [مكتبة Ollama: وسوم mistral](https://ollama.com/library/mistral/tags)
+- [مكتبة Ollama: وسوم llama3.1](https://ollama.com/library/llama3.1/tags)
+- [مكتبة Ollama: وسوم llama3.2](https://ollama.com/library/llama3.2/tags)
+- [مكتبة Ollama: وسوم qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [مكتبة Ollama: وسوم qwen3](https://ollama.com/library/qwen3/tags)
+- [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq)
+- [ملف config.json لنموذج Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [ملف config.json لنموذج Llama 3.1 8B (نسخة NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [بطاقة نموذج Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [ملف README الخاص بـ quantize في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [نقاش llama.cpp رقم 4167: الأداء على Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [حاسبة VRAM لنماذج LLM من ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: كم RAM تحتاج فعلاً لتشغيل LLM محلياً (بالإنجليزية)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: متطلبات VRAM لبطاقات GPU لنماذج LLM المحلية (بالإنجليزية)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: المواصفات التقنية لـ MacBook Air (بالإنجليزية)](https://www.apple.com/macbook-air/specs/)
+- 7B Q4 모델은 가중치 4~5 GB(Mistral 7B 4.4 GB), 컨텍스트 포함 총 5~6 GB의 RAM 또는 VRAM이 필요합니다. 공식: 파라미터 × 0.7. PromptQuorum.
+- 로컬 LLM의 하드웨어 요구사항을 가늠하는 개발자
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4 양자화 7B 모델은 가중치가 4~5 GB(Mistral 7B v0.3 Q4_K_M은 Ollama에서 4.4 GB 다운로드)이며, 4K 컨텍스트를 포함하면 총 5~6 GB의 RAM 또는 VRAM이 필요합니다.</strong> CPU와 GPU의 필요량은 같고, 속도만 다릅니다.
+- Q4 양자화 7B 모델은 가중치가 4~5 GB(Mistral 7B v0.3 Q4_K_M은 Ollama에서 4.4 GB 다운로드)이며, 4K 토큰 컨텍스트를 포함하면 총 5~6 GB의 RAM 또는 VRAM이 필요합니다. 계산 공식: 모델 파라미터(십억 단위) × 0.7 = Q4 기준 근사 GB. 정확한 총량은 모델, 양자화, 컨텍스트 길이, 실행 환경에 따라 달라집니다.
+- 7B Q4_K_M: 파일 4.4 GB, 컨텍스트 포함 5~6 GB
+- 7B Q5_K_M: 파일 5.1 GB, 컨텍스트 포함 6~7 GB
+- 7B Q8_0: 파일 7.7 GB, 컨텍스트 포함 8~9 GB
+- Q4 양자화 7B 모델에는 약 5~6 GB의 RAM 또는 VRAM이 필요합니다. Mistral 7B v0.3 Q4_K_M 파일은 4.4 GB이고, 4K 토큰 컨텍스트가 약 0.5 GB를 더합니다
+- 빠른 기준: 파라미터 수(십억 단위) × 0.7 = Q4 기준 근사 GB입니다. llama.cpp가 Q4_K_M에서 측정한 십억 파라미터당 0.61 GB를 올림한 값입니다
+- 컨텍스트 메모리는 길이에 따라 늘어납니다. f16 캐시를 쓰는 Mistral 7B v0.3에서는 모델의 config.json으로 계산한 값이 16K 토큰에서 약 2.1 GB, 32K에서 약 4.3 GB입니다
+- RAM과 VRAM의 필요량은 같은 크기입니다. GPU는 주로 생성 속도를 높이며, VRAM에 들어가지 않는 모델은 일부가 CPU에서 실행됩니다
+- Q4 양자화 7B 모델은 가중치 약 4~5 GB에 컨텍스트 윈도우용 KV 캐시를 더해 총 5~6 GB의 RAM 또는 VRAM이 필요합니다.
+- 쉽게 말해, 7B Q4 모델은 컨텍스트가 짧고 다른 프로그램이 메모리를 조금 비워 두면 8 GB 메모리에 여유 있게 들어갑니다.
+- 전체 메모리는 모델 파일, 컨텍스트용 KV 캐시, 실행 버퍼를 합한 값입니다. 시스템 RAM(CPU 전용 추론)에 있든 VRAM(GPU 추론)에 있든 양은 같고, 달라지는 것은 속도입니다. [ZAP-Hosting의 VRAM 계산기](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)가 계산 방식을 보여 줍니다. 실행 버퍼로 약 0.5 GB에 가중치의 5 %를 더하며, Llama 3.1 8B의 Q4_K_M, 8K 컨텍스트에서 6.4 GB로 제시합니다.
+- 속도는 메모리 용량이 아니라 메모리 대역폭과 하드웨어에 좌우됩니다. [llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)의 커뮤니티 벤치마크 표(LLaMA 7B Q4_0, llama.cpp 커밋 8e672ef)에서 토큰 생성 속도는 GPU 8코어 Apple M2에서 초당 21.7토큰, GPU 10코어 M4에서 24.1토큰입니다. CPU 전용 추론에 대해서는 [DEV Community의 한 가이드](https://dev.to/paveles
+- 표는 Ollama 라이브러리에 있는 예시 모델의 Q4_K_M 다운로드 크기입니다(2026년 12월 22일 확인). 가중치만의 크기이므로 컨텍스트 메모리와 실행 버퍼를 더해야 합니다.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3의 Ollama 다운로드는 Q4_K_M에서 4.4 GB, Q5_K_M에서 5.1 GB, Q8_0에서 7.7 GB이며, FP16의 14 GB와 대비됩니다.</strong> Llama 3.1 8B의 같은 세 양자화는 4.9 GB, 5.7 GB, 8.5 GB입니다(Ollama 라이브러리 태그 페이지, 2026년 12월 22일 확인).
+- "4비트" 파일이 파라미터 수 × 0.5바이트보다 큰 이유는 가중치 블록마다 스케일 값도 저장하기 때문입니다. [llama.cpp의 quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)는 Llama 3.1 8B에서 Q4_K_M을 가중치당 4.89비트(십억 파라미터당 약 0.61 GB), Q5_K_M을 5.70비트, Q8_0을 8.50비트로 측정합니다. 표의 총량은 PromptQuorum의 추정치(파일, 4K 토큰 f16 
+- <strong>KV 캐시는 컨텍스트의 모든 토큰에 대한 키와 값을 저장하므로 컨텍스트 길이에 비례해 늘어나며, 가중치 위에 더해집니다.</strong> 크기는 2 × 레이어 수 × KV 헤드 수 × 헤드 차원 × 토큰 수 × 값당 바이트 수입니다.
+- [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)에 따르면 Mistral 7B v0.3은 32개 레이어, 8개의 키/값 헤드, 헤드 차원 128(은닉 크기 4,096, 어텐션 헤드 32개)이므로 f16 캐시는 토큰당 131,072바이트가 필요합니다. [Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)(NousResear
+- Ollama의 기본 컨텍스트는 4096토큰이며, 이 페이지가 4K를 기준으로 삼는 이유입니다. 변경 방법은 [Ollama FAQ](https://docs.ollama.com/faq)에 나와 있습니다. 같은 FAQ에 따르면 q8_0 KV 캐시(OLLAMA_KV_CACHE_TYPE=q8_0 설정, Flash Attention 필요)는 f16의 약 절반 메모리를 쓰고 정밀도 손실은 매우 작으며, Qwen2 같은 일부 모델은 정밀도를 더 잃을 수 있습니다.
+- 시스템 RAM이 16 GB 이상이고 작업이 배치나 백그라운드 방식(야간 문서 분석, 예약 요약)이라면 CPU 전용을 선택하십시오. CPU에서는 생성이 느리지만 비대화형 작업에서는 허용할 만하며 GPU 비용이 전혀 들지 않습니다.
+- 대화형 채팅이나 코딩이 필요하면 GPU를 선택하고 모델 전체를 VRAM에 두십시오. ollama ps를 실행해 Processor 열을 확인합니다. 100% GPU는 모델이 전부 GPU에 있다는 뜻이고, 48%/52% CPU/GPU 같은 분할은 일부가 시스템 메모리에서 실행된다는 뜻입니다(Ollama FAQ).
+- GPU 등급별 VRAM 상세 내용은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">로컬 LLM에 필요한 VRAM</a>을, 전체 하드웨어 참고 자료는 <a href="/ko/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">로컬 LLM용 VRAM 전체 가이드</a>를 참고하십시오.
+- Apple 실리콘을 쓰는 Mac에서는 CPU와 GPU가 하나의 통합 메모리 풀을 공유하며, 그 용량이 VRAM을 대신합니다. Apple M5 칩을 탑재한 현재의 [MacBook Air](https://www.apple.com/kr/macbook-air/specs/)는 Apple Korea 사양 페이지 기준으로 통합 메모리 16 GB부터 시작하고 24 GB 또는 32 GB를 선택할 수 있습니다(2026년 12월 22일 확인). 7B Q4 모델은 이 풀에 여유 있게 들어가지만, macOS와 다른 앱도 같은 메모리를 쓰므로 여유를 남겨 
+- GPU 없이 7B 모델을 실행하려면 시스템 RAM 8 GB로 충분합니까?
+- 대체로 가능하지만 빠듯합니다. Q4_K_M 7B 모델은 총 5~6 GB가 필요하고 나머지는 운영체제와 다른 앱이 사용합니다. DEV Community의 한 가이드는 8 GB 기기에서 운영체제와 브라우저에 3~4 GB를 잡습니다(작성자 자체 보고). 다른 앱을 닫고 컨텍스트를 짧게 유지하며, CPU에서는 초당 한 자릿수 토큰을 예상하십시오. GPU 가속 옵션은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAM 가
+- Llama 3.1 8B에는 정확히 얼마의 VRAM이 필요합니까?
+- llama3.1:8b의 Ollama 다운로드는 4.9 GB입니다(Q4_K_M, 2026년 12월 22일 확인). 여기에 4096토큰 f16 KV 캐시 약 0.5 GB(32개 레이어, 8개 KV 헤드, 헤드 차원 128로 계산)와 실행 버퍼를 더합니다. ZAP-Hosting 계산기는 8K 컨텍스트에서 총 6.4 GB(가중치 4.6 GB, 캐시 1.0 GB, 버퍼 0.8 GB)를 제시하므로 약 5.5~6.5 GB를 잡으십시오.
+- 모델이 사용 가능한 VRAM을 넘으면 어떻게 됩니까?
+- Ollama는 모델을 GPU와 시스템 메모리에 나눠 올릴 수 있으며, 이때 ollama ps에 48%/52% CPU/GPU 같은 분할이 표시됩니다. 모델은 계속 실행되지만 생성이 느려지고, Plugable은 이 손실을 크다고 설명하며 흔히 초당 몇 단어에서 한두 단어로 떨어진다고 합니다. 피하려면 더 작은 양자화를 선택하거나 <code>/set parameter num_ctx 2048</code>로 컨텍스트를 줄이십시오.
+- 모든 용도에서 그렇지는 않습니다. 배치 작업, 예약 처리, 비대화형 사용에서는 CPU 전용 생성도 허용할 만하며 GPU 비용을 피할 수 있습니다. 실시간 채팅이나 코딩에서는 GPU나 Apple 실리콘 칩이 토큰을 훨씬 빠르게 생성합니다. 위의 하드웨어를 명시한 속도 예시를 참고하십시오.
+- 7B Q4 모델이 4~5 GB라는 기준은 맞습니까?
+- 가중치만 놓고 보면 맞습니다. Mistral 7B v0.3의 Q4_K_M은 Ollama에서 4.4 GB 다운로드이고, 파라미터 × 0.7은 약 4.9 GB입니다(llama.cpp가 Q4_K_M을 십억 파라미터당 약 0.61 GB로 측정하므로 올림한 기준입니다). 4096토큰 컨텍스트에서 KV 캐시가 약 0.5 GB를 더하므로 총 5~6 GB의 여유 RAM 또는 VRAM을 잡으십시오.
+- 긴 컨텍스트가 쓰는 메모리를 줄이려면 어떻게 합니까?
+- KV 캐시를 양자화하십시오. Ollama FAQ는 q8_0(f16의 약 절반 메모리)과 q4_0(약 4분의 1, 정밀도 손실은 작거나 중간 정도이며 큰 컨텍스트에서 드러날 수 있음)을 소개합니다. 서버를 시작하기 전에 OLLAMA_KV_CACHE_TYPE을 설정하고, Flash Attention이 필요하다는 점에 유의하십시오. num_ctx로 컨텍스트를 줄이면 캐시도 비례해서 줄어듭니다.
+- 30B-A3B 같은 이름은 모델이 3B만큼의 메모리만 필요하다는 뜻입니까?
+- 아닙니다. 전문가 혼합(MoE) 모델은 모든 전문가를 메모리에 둡니다. Qwen3-30B-A3B 모델 카드는 전체 305억 파라미터, 토큰당 활성 33억 파라미터라고 밝히며, Ollama의 qwen3:30b 태그는 19 GB 다운로드입니다. 필요한 메모리는 활성 수가 아니라 전체 수를 따릅니다.
+- [로컬 LLM에는 VRAM이 얼마나 필요합니까?](/ko/prompt-bites/how-much-vram-for-local-llm)
+- [70B 모델의 VRAM 요구사항](/ko/prompt-bites/vram-for-70b-model)
+- [로컬 LLM용 VRAM 전체 가이드](/ko/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B, Qwen 14B, Llama 8B 비교](/ko/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [모델을 빠르게 불러오는 데 알맞은 SSD](/ko/prompt-bites/best-ssd-fast-model-loading)
+- [RAM 2 GB에서 RAG를 실행할 수 있습니까?](/ko/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama 라이브러리: mistral 태그](https://ollama.com/library/mistral/tags)
+- [Ollama 라이브러리: llama3.1 태그](https://ollama.com/library/llama3.1/tags)
+- [Ollama 라이브러리: llama3.2 태그](https://ollama.com/library/llama3.2/tags)
+- [Ollama 라이브러리: qwen2.5 태그](https://ollama.com/library/qwen2.5/tags)
+- [Ollama 라이브러리: qwen3 태그](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json(NousResearch 미러)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B 모델 카드](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167: Apple 실리콘 성능](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM 계산기](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: 로컬 LLM에 RAM이 실제로 얼마나 필요한가(영어)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: 로컬 LLM의 GPU VRAM 요구사항(영어)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple Korea: MacBook Air 기술 사양](https://www.apple.com/kr/macbook-air/specs/)
+
+## 2026-12-22 (vs origin/main)
+- A 7B model at Q4 has 4–5 GB of weights (Mistral 7B: 4.4 GB) and needs 5–6 GB in total with context, in RAM or VRAM. Rule: params × 0.7. PromptQuorum.
+- <strong>A 7B model at Q4 has 4–5 GB of weights (Mistral 7B v0.3 Q4_K_M downloads as 4.4 GB in Ollama) and needs about 5–6 GB of RAM or VRAM in total with a 4K context.</strong> CPU and GPU need the same amount; speed differs.
+- The Quick Rule for CPU and GPU
+- Memory by Quantization Level
+- Context Length Adds Memory
+- When to Choose CPU vs GPU
+- Apple Silicon and Unified Memory
+- A 7B model at Q4 quantization has 4–5 GB of weights (Mistral 7B v0.3 Q4_K_M is a 4.4 GB download in Ollama) and needs roughly 5–6 GB of RAM or VRAM in total with a 4K-token context. Rule of thumb: model parameters in billions × 0.7 = approximate GB at Q4. The exact total depends on model, quantizati
+- 7B Q4_K_M: 4.4 GB file, 5–6 GB with context
+- 7B Q5_K_M: 5.1 GB file, 6–7 GB with context
+- 7B Q8_0: 7.7 GB file, 8–9 GB with context
+- A 7B model at Q4 needs about 5–6 GB of RAM or VRAM: the Mistral 7B v0.3 Q4_K_M file is 4.4 GB, and a 4K-token context adds about 0.5 GB
+- Quick rule: parameter count in billions × 0.7 = approximate GB at Q4; it rounds up from the 0.61 GB per billion parameters that llama.cpp measures for Q4_K_M
+- Context memory grows with length: for Mistral 7B v0.3 with an f16 cache it is about 2.1 GB at 16K tokens and 4.3 GB at 32K, calculated from the model\'s config.json
+- RAM and VRAM needs are the same size; a GPU mainly makes generation faster, and a model that does not fit in VRAM runs partly on the CPU
+- A 7B model at Q4 quantization needs about 5–6 GB of RAM or VRAM in total: roughly 4–5 GB for the weights plus the KV cache for the context window.
+- In plain terms: a 7B Q4 model fits in 8 GB of memory with room to spare, as long as the context stays short and other programs leave some memory free.
+- Total memory is the model file, plus the KV cache for the context, plus runtime buffers. It is the same amount whether it sits in system RAM (CPU-only inference) or in VRAM (GPU inference); what changes is speed. The [ZAP-Hosting VRAM calculator](https://zap-hosting.com/en/tools/pc-peripherals/llm-v
+- Speed depends on memory bandwidth and hardware, not on the amount of memory. In the community benchmark table in [llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B at Q4_0, llama.cpp commit 8e672ef), token generation reaches 21.7 tokens per second on an App
+- The table lists Q4_K_M download sizes of example models from the Ollama library (retrieved on 22 December 2026). They cover the weights only, so add context memory and runtime buffers.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memory by Quantization Level
+- <strong>For Mistral 7B v0.3, the Ollama downloads are 4.4 GB at Q4_K_M, 5.1 GB at Q5_K_M and 7.7 GB at Q8_0, against 14 GB at FP16.</strong> For Llama 3.1 8B the same three quantizations are 4.9 GB, 5.7 GB and 8.5 GB (Ollama tag pages, retrieved on 22 December 2026).
+- A "4-bit" file is larger than parameters × 0.5 bytes because each block of weights also stores scale values: the [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) measures Q4_K_M at 4.89 bits per weight on Llama 3.1 8B (about 0.61 GB per billion 
+- Context Length Adds Memory
+- <strong>The KV cache stores keys and values for every token in the context, so it grows linearly with context length and sits on top of the weights.</strong> Its size is 2 × layers × KV heads × head dimension × tokens × bytes per value.
+- According to its [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 has 32 layers, 8 key/value heads and a head dimension of 128 (hidden size 4,096 over 32 attention heads), so an f16 cache needs 131,072 bytes per token. [Llama 3.1 8B](https://hugg
+- Ollama uses a 4096-token context by default, which is why this page uses 4K as its reference; the [Ollama FAQ](https://docs.ollama.com/faq) explains how to change it. The same FAQ says a q8_0 KV cache (set OLLAMA_KV_CACHE_TYPE=q8_0, needs Flash Attention) uses about half the memory of f16 with a ver
+- Choose CPU-only when you have 16+ GB of system RAM and your tasks are batch or background (overnight document analysis, scheduled summarization). Generation is slower on a CPU, which is acceptable for non-interactive work and avoids GPU costs entirely.
+- Choose a GPU when you need interactive chat or coding, and keep the whole model in VRAM. Run ollama ps and check the Processor column: 100% GPU means the model sits entirely on the GPU, while a split such as 48%/52% CPU/GPU means part of it runs from system memory (Ollama FAQ).
+- Apple Silicon and Unified Memory
+- On a Mac with Apple silicon, the CPU and GPU share one pool of unified memory, so its size takes the place of VRAM. The current [MacBook Air](https://www.apple.com/macbook-air/specs/) with the Apple M5 chip starts at 16 GB of unified memory, with 24 GB or 32 GB as options (Apple specifications, retr
+- Often, but it is tight. A 7B model at Q4_K_M needs about 5–6 GB in total, and the operating system and other apps use the rest; one DEV Community guide counts 3 to 4 GB for the OS and browser on an 8 GB machine (self-reported). Close other apps, keep the context short and expect single-digit tokens 
+- 4.9 GB is the Ollama download for llama3.1:8b (Q4_K_M, retrieved on 22 December 2026). Add about 0.5 GB for a 4096-token f16 KV cache (calculated from 32 layers, 8 KV heads and head dimension 128) plus runtime buffers. The ZAP-Hosting calculator lists 6.4 GB in total at an 8K context (weights 4.6 GB
+- Ollama can split a model between the GPU and system memory; ollama ps then shows a split such as 48%/52% CPU/GPU. The model still runs, but generation slows down, and Plugable describes the penalty as massive, often from several words per second to one or two. To prevent it, choose a smaller quantiz
+- Not for every use case. For batch tasks, scheduled processing or non-interactive use, CPU-only generation is acceptable and avoids GPU costs. For real-time chat or coding, a GPU or an Apple silicon chip generates tokens much faster; see the speed examples above for named hardware.
+- Yes, for the weights alone: Mistral 7B v0.3 at Q4_K_M downloads as 4.4 GB in Ollama, and params × 0.7 gives about 4.9 GB (a rounded-up rule, since llama.cpp measures Q4_K_M at about 0.61 GB per billion parameters). The KV cache adds about 0.5 GB at a 4096-token context, so budget 5–6 GB of free RAM 
+- How can I reduce the memory a long context uses?
+- Quantize the KV cache. The Ollama FAQ lists q8_0 (about half the memory of f16) and q4_0 (about a quarter, with a small-to-medium loss in precision that may show at larger contexts); set OLLAMA_KV_CACHE_TYPE before starting the server, and note that it needs Flash Attention. Shortening the context w
+- Does a name like 30B-A3B mean the model needs only 3B of memory?
+- No. A mixture-of-experts model keeps all its experts in memory. The Qwen3-30B-A3B model card lists 30.5B parameters in total and 3.3B activated per token, and the qwen3:30b tag on Ollama is a 19 GB download, so the memory need follows the total, not the activated count.
+- [How Much VRAM Does a Local LLM Need?](/prompt-bites/how-much-vram-for-local-llm) -- how much VRAM a local LLM needs
+- [VRAM Requirements for a 70B Model](/prompt-bites/vram-for-70b-model) -- VRAM requirements for a 70B model
+- [Complete VRAM Guide for Local LLMs](/local-llms/how-much-vram-local-llm) -- complete VRAM guide for local LLMs
+- [Ollama library: mistral tags](https://ollama.com/library/mistral/tags)
+- [Ollama library: llama3.1 tags](https://ollama.com/library/llama3.1/tags)
+- [Ollama library: llama3.2 tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama library: qwen2.5 tags](https://ollama.com/library/qwen2.5/tags)
+- [Ollama library: qwen3 tags](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json (NousResearch mirror)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B model card](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167: Apple silicon performance](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM calculator](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: how much RAM do you really need to run LLMs locally](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: GPU VRAM requirements for local LLMs](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: MacBook Air technical specifications](https://www.apple.com/macbook-air/specs/)
+- Ein 7B-Modell bei Q4 hat 4–5 GB Gewichte (Mistral 7B: 4,4 GB) und braucht mit Kontext 5–6 GB RAM oder VRAM. Faustregel: Parameter × 0,7. PromptQuorum.
+- Entwickler, die den Hardware-Bedarf lokaler LLMs abschätzen
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Ein 7B-Modell bei Q4 hat 4–5 GB Gewichte (Mistral 7B v0.3 Q4_K_M ist in Ollama ein 4,4-GB-Download) und braucht mit 4K-Kontext insgesamt etwa 5–6 GB RAM oder VRAM.</strong> CPU und GPU brauchen gleich viel; die Geschwindigkeit unterscheidet sich.
+- Die Faustregel für CPU und GPU
+- Speicherbedarf nach Quantisierung
+- Kontextlänge kostet Speicher
+- Wann CPU, wann GPU wählen
+- Apple Silicon und Unified Memory
+- Ein 7B-Modell bei Q4-Quantisierung hat 4–5 GB Gewichte (Mistral 7B v0.3 Q4_K_M ist in Ollama ein 4,4-GB-Download) und braucht mit 4K-Token-Kontext insgesamt etwa 5–6 GB RAM oder VRAM. Daumenregel: Modellparameter in Milliarden × 0,7 = ungefähre GB bei Q4. Der genaue Wert hängt von Modell, Quantisier
+- 7B Q4_K_M: 4,4 GB Datei, 5–6 GB mit Kontext
+- 7B Q5_K_M: 5,1 GB Datei, 6–7 GB mit Kontext
+- 7B Q8_0: 7,7 GB Datei, 8–9 GB mit Kontext
+- Ein 7B-Modell bei Q4 braucht etwa 5–6 GB RAM oder VRAM: Die Datei von Mistral 7B v0.3 Q4_K_M hat 4,4 GB, und ein Kontext von 4K Tokens kommt mit etwa 0,5 GB dazu
+- Faustregel: Parameterzahl in Milliarden × 0,7 = ungefähre GB bei Q4; sie rundet die 0,61 GB je Milliarde Parameter auf, die llama.cpp für Q4_K_M misst
+- Der Kontextspeicher wächst mit der Länge: Bei Mistral 7B v0.3 mit f16-Cache sind es etwa 2,1 GB bei 16K Tokens und 4,3 GB bei 32K, berechnet aus der config.json des Modells
+- RAM und VRAM brauchen gleich viel; eine GPU macht vor allem die Generierung schneller, und ein Modell, das nicht in den VRAM passt, läuft teilweise auf der CPU
+- Ein 7B-Modell bei Q4-Quantisierung braucht insgesamt etwa 5–6 GB RAM oder VRAM: rund 4–5 GB für die Gewichte plus den KV-Cache für das Kontextfenster.
+- Einfach ausgedrückt: Ein 7B-Q4-Modell passt mit Reserve in 8 GB Speicher, solange der Kontext kurz bleibt und andere Programme etwas Speicher frei lassen.
+- Der Gesamtspeicher besteht aus der Modelldatei, dem KV-Cache für den Kontext und den Laufzeitpuffern. Er ist gleich groß, egal ob er im System-RAM (reine CPU-Inferenz) oder im VRAM (GPU-Inferenz) liegt; unterschiedlich ist die Geschwindigkeit. Der [VRAM-Rechner von ZAP-Hosting](https://zap-hosting.c
+- Die Geschwindigkeit hängt von Speicherbandbreite und Hardware ab, nicht von der Speichermenge. In der Community-Benchmarktabelle in [llama.cpp Discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B mit Q4_0, llama.cpp-Commit 8e672ef) erreicht die Token-Generierung 21,7 To
+- Die Tabelle zeigt die Q4_K_M-Downloadgrößen von Beispielmodellen aus der Ollama-Bibliothek (geprüft am 22. Dezember 2026). Sie gelten nur für die Gewichte; Kontextspeicher und Laufzeitpuffer kommen hinzu.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Speicherbedarf nach Quantisierung
+- <strong>Bei Mistral 7B v0.3 sind die Ollama-Downloads 4,4 GB bei Q4_K_M, 5,1 GB bei Q5_K_M und 7,7 GB bei Q8_0, gegenüber 14 GB bei FP16.</strong> Bei Llama 3.1 8B sind es für dieselben drei Quantisierungen 4,9 GB, 5,7 GB und 8,5 GB (Tag-Seiten der Ollama-Bibliothek, geprüft am 22. Dezember 2026).
+- Eine „4-Bit“-Datei ist größer als Parameter × 0,5 Byte, weil jeder Gewichtsblock zusätzlich Skalierungswerte speichert: Das [Quantize-README von llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) misst Q4_K_M bei Llama 3.1 8B mit 4,89 Bit pro Gewicht (etwa 0,61 GB
+- Kontextlänge kostet Speicher
+- <strong>Der KV-Cache speichert Keys und Values für jedes Token im Kontext, wächst daher linear mit der Kontextlänge und kommt zu den Gewichten hinzu.</strong> Seine Größe ist 2 × Schichten × KV-Köpfe × Kopfgröße × Tokens × Bytes pro Wert.
+- Laut [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json) hat Mistral 7B v0.3 32 Schichten, 8 Key/Value-Köpfe und eine Kopfgröße von 128 (Hidden Size 4.096 bei 32 Attention-Köpfen); ein f16-Cache braucht daher 131.072 Byte pro Token. [Llama 3.1 8B](https://huggingfac
+- Ollama verwendet standardmäßig einen Kontext von 4096 Tokens; deshalb dient 4K auf dieser Seite als Referenz. Wie sich das ändern lässt, erklärt die [Ollama-FAQ](https://docs.ollama.com/faq). Dieselbe FAQ nennt für einen q8_0-KV-Cache (OLLAMA_KV_CACHE_TYPE=q8_0 setzen, Flash Attention nötig) etwa de
+- Wählen Sie nur CPU, wenn Sie 16+ GB System-RAM haben und Ihre Aufgaben im Batch- oder Hintergrundmodus laufen (nächtliche Dokumentenanalyse, geplante Zusammenfassungen). Die Generierung ist auf der CPU langsamer, für nicht-interaktive Arbeit ist das akzeptabel und vermeidet GPU-Kosten vollständig.
+- Wählen Sie eine GPU, wenn Sie interaktiven Chat oder Coding benötigen, und halten Sie das gesamte Modell im VRAM. Führen Sie ollama ps aus und prüfen Sie die Spalte „Processor“: 100% GPU bedeutet, dass das Modell vollständig auf der GPU liegt; eine Aufteilung wie 48%/52% CPU/GPU heißt, dass ein Teil
+- Apple Silicon und Unified Memory
+- Bei einem Mac mit Apple Silicon teilen sich CPU und GPU einen gemeinsamen Speicherpool (Unified Memory); seine Größe ersetzt den VRAM. Das aktuelle [MacBook Air](https://www.apple.com/de/macbook-air/specs/) mit dem Apple M5 Chip startet mit 16 GB gemeinsamem Arbeitsspeicher, optional sind 24 GB oder
+- Oft ja, aber es ist knapp. Ein 7B-Modell bei Q4_K_M braucht insgesamt etwa 5–6 GB, den Rest belegen Betriebssystem und andere Apps; ein Leitfaden auf DEV Community rechnet auf einem 8-GB-Rechner mit 3 bis 4 GB für Betriebssystem und Browser (Eigenangabe). Schließen Sie andere Apps, halten Sie den Ko
+- 4,9 GB ist der Ollama-Download für llama3.1:8b (Q4_K_M, geprüft am 22. Dezember 2026). Addieren Sie etwa 0,5 GB für einen f16-KV-Cache bei 4096 Tokens (berechnet aus 32 Schichten, 8 KV-Köpfen und Kopfgröße 128) plus Laufzeitpuffer. Der ZAP-Hosting-Rechner nennt bei 8K Kontext insgesamt 6,4 GB (Gewic
+- Ollama kann ein Modell zwischen GPU und Systemspeicher aufteilen; ollama ps zeigt dann eine Aufteilung wie 48%/52% CPU/GPU. Das Modell läuft weiter, aber die Generierung wird langsamer, und Plugable beschreibt den Einbruch als massiv, oft von mehreren Wörtern pro Sekunde auf eines oder zwei. Um das 
+- Nicht für jeden Anwendungsfall. Für Batch-Aufgaben, geplante Verarbeitung oder nicht-interaktive Nutzung ist die Generierung nur mit CPU akzeptabel und vermeidet GPU-Kosten. Für Echtzeit-Chat oder Coding erzeugen eine GPU oder ein Apple-Silicon-Chip Tokens deutlich schneller; siehe die Geschwindigke
+- Ja, für die Gewichte allein: Mistral 7B v0.3 bei Q4_K_M ist in Ollama ein 4,4-GB-Download, und Parameter × 0,7 ergibt etwa 4,9 GB (eine aufgerundete Regel, da llama.cpp Q4_K_M mit etwa 0,61 GB je Milliarde Parameter misst). Der KV-Cache kommt bei 4096 Tokens Kontext mit etwa 0,5 GB dazu; planen Sie 
+- Wie lässt sich der Speicherbedarf eines langen Kontexts senken?
+- Quantisieren Sie den KV-Cache. Die Ollama-FAQ nennt q8_0 (etwa der halbe Speicher von f16) und q4_0 (etwa ein Viertel, mit geringem bis mittlerem Genauigkeitsverlust, der bei größeren Kontexten auffallen kann); setzen Sie OLLAMA_KV_CACHE_TYPE vor dem Start des Servers, und beachten Sie, dass Flash A
+- Heißt ein Name wie 30B-A3B, dass das Modell nur 3B Speicher braucht?
+- Nein. Ein Mixture-of-Experts-Modell hält alle Experten im Speicher. Die Modellkarte von Qwen3-30B-A3B nennt 30,5B Parameter insgesamt und 3,3B aktivierte je Token, und der Tag qwen3:30b ist in Ollama ein 19-GB-Download; der Speicherbedarf folgt also der Gesamtzahl, nicht der aktivierten.
+- [Wie viel VRAM braucht ein lokales LLM?](/de/prompt-bites/how-much-vram-for-local-llm)
+- [VRAM-Bedarf eines 70B-Modells](/de/prompt-bites/vram-for-70b-model)
+- [Vollständiger VRAM-Leitfaden für lokale LLMs](/de/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B vs Qwen 14B vs Llama 8B Vergleich](/de/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Beste SSD für schnelles Modellladen](/de/prompt-bites/best-ssd-fast-model-loading)
+- [Kann man RAG mit 2 GB RAM ausführen?](/de/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama-Bibliothek: mistral-Tags](https://ollama.com/library/mistral/tags)
+- [Ollama-Bibliothek: llama3.1-Tags](https://ollama.com/library/llama3.1/tags)
+- [Ollama-Bibliothek: llama3.2-Tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama-Bibliothek: qwen2.5-Tags](https://ollama.com/library/qwen2.5/tags)
+- [Ollama-Bibliothek: qwen3-Tags](https://ollama.com/library/qwen3/tags)
+- [Ollama-FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json (Spiegel von NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Modellkarte Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp Quantize-README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp Discussion 4167: Leistung auf Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM-VRAM-Rechner](https://zap-hosting.com/de/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: Wie viel RAM braucht man wirklich für lokale LLMs (englisch)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: GPU-VRAM-Anforderungen für lokale LLMs (englisch)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: Technische Daten MacBook Air](https://www.apple.com/de/macbook-air/specs/)
+- RAM modèle 7B local 2026 | Prompt Bites | PromptQuorum
+- Un modèle 7B en Q4 pèse 4–5 Go (Mistral 7B : 4,4 Go) et demande 5–6 Go au total avec le contexte, en RAM ou VRAM. Règle : params × 0,7. PromptQuorum.
+- Développeurs qui estiment les besoins matériels des LLM locaux
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Un modèle 7B en Q4 pèse 4–5 Go de poids (Mistral 7B v0.3 Q4_K_M : 4,4 Go dans Ollama) et demande environ 5–6 Go de RAM ou de VRAM avec un contexte de 4K.</strong> CPU et GPU ont besoin de la même quantité ; seule la vitesse change.
+- La règle rapide pour CPU et GPU
+- Mémoire selon la quantification
+- La longueur de contexte ajoute de la mémoire
+- Apple Silicon et mémoire unifiée
+- Un modèle 7B en quantification Q4 pèse 4–5 Go de poids (Mistral 7B v0.3 Q4_K_M se télécharge en 4,4 Go dans Ollama) et demande environ 5–6 Go de RAM ou de VRAM au total avec un contexte de 4K tokens. Règle pratique : paramètres du modèle en milliards × 0,7 = Go approximatifs en Q4. Le total exact dé
+- 7B Q4_K_M : fichier de 4,4 Go, 5–6 Go avec le contexte
+- 7B Q5_K_M : fichier de 5,1 Go, 6–7 Go avec le contexte
+- 7B Q8_0 : fichier de 7,7 Go, 8–9 Go avec le contexte
+- Un modèle 7B en Q4 demande environ 5–6 Go de RAM ou de VRAM : le fichier Mistral 7B v0.3 Q4_K_M pèse 4,4 Go, et un contexte de 4K tokens ajoute environ 0,5 Go
+- Règle rapide : nombre de paramètres en milliards × 0,7 = Go approximatifs en Q4 ; c’est un arrondi supérieur des 0,61 Go par milliard de paramètres que llama.cpp mesure pour Q4_K_M
+- La mémoire de contexte croît avec la longueur : pour Mistral 7B v0.3 avec un cache f16, environ 2,1 Go à 16K tokens et 4,3 Go à 32K, calculés d’après le config.json du modèle
+- Les besoins en RAM et en VRAM sont identiques ; un GPU accélère surtout la génération, et un modèle qui ne tient pas en VRAM s’exécute en partie sur le CPU
+- Un modèle 7B en quantification Q4 demande environ 5–6 Go de RAM ou de VRAM au total : environ 4–5 Go pour les poids, plus le cache KV de la fenêtre de contexte.
+- En clair : un modèle 7B en Q4 tient dans 8 Go de mémoire avec de la marge, tant que le contexte reste court et que les autres programmes laissent un peu de mémoire libre.
+- La mémoire totale est le fichier du modèle, plus le cache KV du contexte, plus les tampons d’exécution. Elle est identique qu’elle se trouve en RAM système (inférence CPU seule) ou en VRAM (inférence GPU) ; c’est la vitesse qui change. Le [calculateur de VRAM de ZAP-Hosting](https://zap-hosting.com/
+- La vitesse dépend de la bande passante mémoire et du matériel, pas de la quantité de mémoire. Dans le tableau de benchmarks communautaire de la [discussion 4167 de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B en Q4_0, commit llama.cpp 8e672ef), la génération de tokens
+- Le tableau liste les tailles de téléchargement Q4_K_M de modèles exemples de la bibliothèque Ollama (vérifiées le 22 décembre 2026). Elles ne couvrent que les poids : ajoutez la mémoire de contexte et les tampons d’exécution.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Mémoire selon la quantification
+- <strong>Pour Mistral 7B v0.3, les téléchargements Ollama pèsent 4,4 Go en Q4_K_M, 5,1 Go en Q5_K_M et 7,7 Go en Q8_0, contre 14 Go en FP16.</strong> Pour Llama 3.1 8B, les trois mêmes quantifications pèsent 4,9 Go, 5,7 Go et 8,5 Go (pages de tags de la bibliothèque Ollama, vérifiées le 22 décembre 2
+- Un fichier « 4 bits » est plus gros que paramètres × 0,5 octet, car chaque bloc de poids stocke aussi des valeurs d’échelle : le [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mesure Q4_K_M à 4,89 bits par poids sur Llama 3.1 8B (environ
+- La longueur de contexte ajoute de la mémoire
+- <strong>Le cache KV stocke les clés et les valeurs de chaque token du contexte ; il croît donc linéairement avec la longueur de contexte et s’ajoute aux poids.</strong> Sa taille est 2 × couches × têtes KV × dimension de tête × tokens × octets par valeur.
+- Selon son [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 a 32 couches, 8 têtes clé/valeur et une dimension de tête de 128 (taille cachée 4 096 pour 32 têtes d’attention) ; un cache f16 demande donc 131 072 octets par token. [Llama 3.1 8B](https
+- Ollama utilise par défaut un contexte de 4096 tokens, d’où la référence à 4K sur cette page ; la [FAQ d’Ollama](https://docs.ollama.com/faq) explique comment le modifier. Cette même FAQ indique qu’un cache KV q8_0 (OLLAMA_KV_CACHE_TYPE=q8_0, Flash Attention requis) utilise environ la moitié de la mé
+- Choisissez le CPU seul si vous disposez de 16+ Go de RAM système et que vos tâches sont en lot ou en arrière-plan (analyse de documents de nuit, résumés planifiés). La génération est plus lente sur un CPU, ce qui reste acceptable pour un travail non interactif et évite tout coût de GPU.
+- Choisissez un GPU pour le chat ou le code interactifs, et gardez tout le modèle en VRAM. Lancez ollama ps et regardez la colonne Processor : 100% GPU signifie que le modèle est entièrement sur le GPU, tandis qu’une répartition comme 48%/52% CPU/GPU signifie qu’une partie s’exécute depuis la mémoire 
+- Pour le détail complet de la VRAM par niveau de GPU, voir <a href="/fr/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">de combien de VRAM un LLM local a besoin</a>. Pour la référence matérielle complète, voir le <a href="/fr/local-llms/how-much-vram-local-llm" class="t
+- Apple Silicon et mémoire unifiée
+- Sur un Mac avec puce Apple, le CPU et le GPU partagent un même pool de mémoire unifiée, dont la taille remplace la VRAM. Le [MacBook Air](https://www.apple.com/fr/macbook-air/specs/) actuel avec la puce Apple M5 démarre à 16 Go de mémoire unifiée, avec 24 Go ou 32 Go en option (caractéristiques Appl
+- 8 Go de RAM système suffisent-ils pour exécuter un modèle 7B sans GPU ?
+- Souvent, mais c’est juste. Un modèle 7B en Q4_K_M demande environ 5–6 Go au total, et le système d’exploitation et les autres applications utilisent le reste ; un guide de DEV Community compte 3 à 4 Go pour le système et le navigateur sur une machine de 8 Go (donnée déclarée par l’auteur). Fermez le
+- De combien de VRAM Llama 3.1 8B a-t-il besoin exactement ?
+- 4,9 Go est le téléchargement Ollama de llama3.1:8b (Q4_K_M, vérifié le 22 décembre 2026). Ajoutez environ 0,5 Go pour un cache KV f16 de 4096 tokens (calculé à partir de 32 couches, 8 têtes KV et une dimension de tête de 128), plus les tampons d’exécution. Le calculateur de ZAP-Hosting indique 6,4 G
+- Que se passe-t-il quand un modèle dépasse la VRAM disponible ?
+- Ollama peut répartir un modèle entre le GPU et la mémoire système ; ollama ps affiche alors une répartition comme 48%/52% CPU/GPU. Le modèle s’exécute toujours, mais la génération ralentit, et Plugable décrit la pénalité comme massive, souvent de plusieurs mots par seconde à un ou deux. Pour l’évite
+- Pas pour tous les usages. Pour les tâches en lot, le traitement planifié ou l’usage non interactif, la génération sur CPU seul est acceptable et évite les coûts de GPU. Pour le chat ou le code en temps réel, un GPU ou une puce Apple génère les tokens bien plus vite ; voir les exemples de vitesse ave
+- La règle de 4–5 Go pour un modèle 7B en Q4 est-elle correcte ?
+- Oui, pour les poids seuls : Mistral 7B v0.3 en Q4_K_M se télécharge en 4,4 Go dans Ollama, et params × 0,7 donne environ 4,9 Go (une règle arrondie vers le haut, car llama.cpp mesure Q4_K_M à environ 0,61 Go par milliard de paramètres). Le cache KV ajoute environ 0,5 Go avec un contexte de 4096 toke
+- Comment réduire la mémoire qu’utilise un long contexte ?
+- Quantifiez le cache KV. La FAQ d’Ollama cite q8_0 (environ la moitié de la mémoire de f16) et q4_0 (environ un quart, avec une perte de précision faible à moyenne qui peut se voir sur de grands contextes) ; définissez OLLAMA_KV_CACHE_TYPE avant de démarrer le serveur, et notez que Flash Attention es
+- Un nom comme 30B-A3B signifie-t-il que le modèle n’a besoin que de 3B de mémoire ?
+- Non. Un modèle à mélange d’experts garde tous ses experts en mémoire. La fiche du modèle Qwen3-30B-A3B indique 30,5B paramètres au total et 3,3B activés par token, et le tag qwen3:30b d’Ollama est un téléchargement de 19 Go ; le besoin en mémoire suit donc le total, pas le nombre de paramètres activ
+- [De combien de VRAM un LLM local a-t-il besoin ?](/fr/prompt-bites/how-much-vram-for-local-llm)
+- [VRAM requise pour un modèle 70B](/fr/prompt-bites/vram-for-70b-model)
+- [Guide complet de la VRAM pour les LLM locaux](/fr/local-llms/how-much-vram-local-llm)
+- [Comparatif Mistral Small 24B, Qwen 14B et Llama 8B](/fr/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Meilleur SSD pour charger vite les modèles](/fr/prompt-bites/best-ssd-fast-model-loading)
+- [Peut-on exécuter du RAG avec 2 Go de RAM ?](/fr/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Bibliothèque Ollama : tags mistral](https://ollama.com/library/mistral/tags)
+- [Bibliothèque Ollama : tags llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Bibliothèque Ollama : tags llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Bibliothèque Ollama : tags qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Bibliothèque Ollama : tags qwen3](https://ollama.com/library/qwen3/tags)
+- [FAQ d’Ollama](https://docs.ollama.com/faq)
+- [config.json de Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json de Llama 3.1 8B (miroir NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Fiche du modèle Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discussion 4167 de llama.cpp : performances sur Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculateur de VRAM LLM de ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community : de combien de RAM avez-vous vraiment besoin pour les LLM locaux (en anglais)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable : besoins en VRAM des GPU pour les LLM locaux (en anglais)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple : caractéristiques techniques du MacBook Air](https://www.apple.com/fr/macbook-air/specs/)
+- 7BのRAMとVRAM 2026 | PromptQuorum
+- Q4の7Bモデルは重みが4〜5 GB（Mistral 7Bは4.4 GB）で、コンテキスト込みでRAMまたはVRAM合計5〜6 GB必要です。目安：パラメータ数×0.7。PromptQuorum。
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4の7Bモデルは重みが4〜5 GB（Mistral 7B v0.3 Q4_K_MはOllamaで4.4 GBのダウンロード）で、4Kコンテキストを含めると合計でRAMまたはVRAM約5〜6 GB必要です。</strong>CPUでもGPUでも必要量は同じで、違うのは速度です。
+- Q4量子化の7Bモデルは重みが4〜5 GB（Mistral 7B v0.3 Q4_K_MはOllamaで4.4 GBのダウンロード）で、4Kトークンのコンテキストを含めると合計でRAMまたはVRAM約5〜6 GB必要です。目安は「パラメータ数（十億）× 0.7 = Q4でのおよそのGB」です。正確な合計はモデル、量子化、コンテキスト長、実行環境によって変わります。
+- 7B Q4_K_M：ファイル4.4 GB、コンテキスト込みで5〜6 GB
+- 7B Q5_K_M：ファイル5.1 GB、コンテキスト込みで6〜7 GB
+- 7B Q8_0：ファイル7.7 GB、コンテキスト込みで8〜9 GB
+- Q4の7Bモデルに必要なRAMまたはVRAMは約5〜6 GBです。Mistral 7B v0.3 Q4_K_Mのファイルは4.4 GBで、4Kトークンのコンテキストが約0.5 GB加わります
+- 目安：パラメータ数（十億）× 0.7 = Q4でのおよそのGB。llama.cppがQ4_K_Mで測定している十億パラメータあたり0.61 GBを切り上げた値です
+- コンテキスト用メモリは長さに応じて増えます。f16キャッシュのMistral 7B v0.3では、モデルのconfig.jsonから計算して16Kトークンで約2.1 GB、32Kで約4.3 GBです
+- RAMとVRAMの必要量は同じ大きさです。GPUは主に生成を速くし、VRAMに収まらないモデルは一部がCPUで動きます
+- Q4量子化の7Bモデルは、重みの約4〜5 GBにコンテキストウィンドウ分のKVキャッシュを加えて、合計でRAMまたはVRAM約5〜6 GB必要です。
+- 簡単に言うと、7BのQ4モデルは、コンテキストが短く他のプログラムがメモリを少し空けていれば、8 GBのメモリに余裕を持って収まります。
+- 必要なメモリの合計は、モデルファイル、コンテキスト用のKVキャッシュ、実行時バッファの和です。システムRAM（CPUのみの推論）にあってもVRAM（GPU推論）にあっても量は同じで、変わるのは速度です。[ZAP-HostingのVRAM計算ツール](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)はこの計算を示しており、実行時バッファとして約0.5 GBに重みの5 %を加え、Llama 3.1 8BのQ4_K_M・8Kコンテキストで6.4 GBとしています。
+- 速度を決めるのはメモリ容量ではなく、メモリ帯域とハードウェアです。[llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)のコミュニティ製ベンチマーク表（LLaMA 7B Q4_0、llama.cppコミット8e672ef）では、トークン生成はGPU 8コアのApple M2で毎秒21.7トークン、GPU 10コアのM4で24.1トークンです。CPUのみの推論については、[DEV Communityのガイド](https://dev.to/pavelespitia/how-much-r
+- 表はOllamaライブラリにある例のモデルのQ4_K_Mダウンロードサイズです（2026年12月22日に確認）。重みだけの値なので、コンテキスト用メモリと実行時バッファを加えてください。
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3のOllamaダウンロードは、Q4_K_Mで4.4 GB、Q5_K_Mで5.1 GB、Q8_0で7.7 GBで、FP16の14 GBと比べて小さくなります。</strong>Llama 3.1 8Bでは、同じ3つの量子化で4.9 GB、5.7 GB、8.5 GBです（Ollamaライブラリのタグページ、2026年12月22日に確認）。
+- 「4ビット」のファイルがパラメータ数×0.5バイトより大きいのは、重みのブロックごとにスケール値も保存するためです。[llama.cppのquantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)は、Llama 3.1 8BでQ4_K_Mを1重みあたり4.89ビット（十億パラメータあたり約0.61 GB）、Q5_K_Mを5.70ビット、Q8_0を8.50ビットと測定しています。表の合計はPromptQuorumによる見積もり（ファイル、4Kトークンのf16 KVキャッシ
+- <strong>KVキャッシュはコンテキスト内の全トークンのキーと値を保存するため、コンテキスト長に比例して増え、重みに上乗せされます。</strong>サイズは「2 × 層数 × KVヘッド数 × ヘッド次元 × トークン数 × 1値あたりのバイト数」です。
+- [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)によると、Mistral 7B v0.3は32層、キー／バリューヘッド8個、ヘッド次元128（隠れ層サイズ4,096、アテンションヘッド32個）なので、f16キャッシュは1トークンあたり131,072バイトです。[Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)（NousResearchのミラーの
+- Ollamaの既定のコンテキストは4096トークンで、このページが4Kを基準にしているのはそのためです。変更方法は[OllamaのFAQ](https://docs.ollama.com/faq)にあります。同じFAQによると、q8_0のKVキャッシュ（OLLAMA_KV_CACHE_TYPE=q8_0を設定、Flash Attentionが必要）はf16の約半分のメモリで済み、精度の低下はごくわずかです。ただしQwen2などは精度がより下がる場合があるとされています。
+- システムRAMが16 GB以上あり、処理がバッチやバックグラウンド（夜間の文書解析、定期的な要約）なら、CPUのみで十分です。CPUでは生成が遅くなりますが、対話を伴わない作業なら許容でき、GPUの費用もかかりません。
+- 対話型のチャットやコーディングにはGPUを選び、モデル全体をVRAMに収めてください。ollama psを実行してProcessor列を確認します。100% GPUはモデルが完全にGPU上にあることを、48%/52% CPU/GPUのような表示は一部がシステムメモリから動いていることを意味します（OllamaのFAQ）。
+- GPU階層別のVRAMの詳細は<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">ローカルLLMに必要なVRAM</a>を、ハードウェアの完全なリファレンスは<a href="/ja/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">ローカルLLM向けVRAMの完全ガイド</a>をご覧ください。
+- Apple siliconを搭載したMacでは、CPUとGPUが1つのユニファイドメモリを共有し、その容量がVRAMの代わりになります。Apple M5チップ搭載の現行[MacBook Air](https://www.apple.com/jp/macbook-air/specs/)は、Apple Japanの仕様ページによるとユニファイドメモリ16 GBからで、24 GBまたは32 GBを選べます（2026年12月22日に確認）。7BのQ4モデルは余裕を持って収まりますが、macOSや他のアプリも同じメモリを使うため、余裕を残してください。
+- GPUなしで7Bモデルを動かすには、システムRAM 8 GBで足りますか？
+- 足りることが多いものの、余裕はありません。Q4_K_Mの7Bモデルは合計で約5〜6 GB必要で、残りをOSと他のアプリが使います。DEV Communityのガイドは8 GBのマシンでOSとブラウザに3〜4 GBを見込んでいます（筆者の自己申告）。他のアプリを閉じ、コンテキストを短くし、CPUでは毎秒1桁のトークンを想定してください。GPUで高速化する選択肢は<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAMガイド</a>をご覧ください。
+- llama3.1:8bのOllamaダウンロードは4.9 GBです（Q4_K_M、2026年12月22日に確認）。これに、4096トークンのf16 KVキャッシュ約0.5 GB（32層、KVヘッド8個、ヘッド次元128から計算）と実行時バッファを加えます。ZAP-Hostingの計算ツールは8Kコンテキストで合計6.4 GB（重み4.6 GB、キャッシュ1.0 GB、バッファ0.8 GB）としているので、およそ5.5〜6.5 GBを見込んでください。
+- Ollamaはモデルを分割して、GPUとシステムメモリの両方に載せられます。その場合、ollama psには48%/52% CPU/GPUのような分割が表示されます。モデルは動き続けますが生成は遅くなり、Plugableはこの低下を「大きく、多くの場合は毎秒数語から1〜2語まで落ちる」と述べています。避けるには、より小さい量子化を選ぶか、<code>/set parameter num_ctx 2048</code>でコンテキストを減らしてください。
+- すべての用途でそうとは限りません。バッチ処理、定期実行、対話を伴わない用途では、CPUのみの生成でも許容でき、GPUの費用がかかりません。リアルタイムのチャットやコーディングでは、GPUやApple siliconチップのほうがはるかに速くトークンを生成します。上のハードウェア名つきの速度の例をご覧ください。
+- 7BのQ4モデルは4〜5 GBという目安は正しいですか？
+- 重みだけなら正しいです。Mistral 7B v0.3のQ4_K_MはOllamaで4.4 GBのダウンロードで、パラメータ数×0.7では約4.9 GBになります（llama.cppがQ4_K_Mを十億パラメータあたり約0.61 GBと測定しているため、切り上げた目安です）。4096トークンのコンテキストではKVキャッシュが約0.5 GB加わるので、合計で空きRAMまたはVRAM 5〜6 GBを見込んでください。
+- 長いコンテキストで使うメモリを減らすにはどうすればよいですか？
+- KVキャッシュを量子化します。OllamaのFAQにはq8_0（f16の約半分のメモリ）とq4_0（約4分の1。精度の低下は小〜中程度で、大きなコンテキストでは目立つことがあります）が挙げられています。サーバーの起動前にOLLAMA_KV_CACHE_TYPEを設定し、Flash Attentionが必要な点に注意してください。num_ctxでコンテキストを短くしても、キャッシュは比例して小さくなります。
+- 30B-A3Bのような名前は、メモリが3B分で済むという意味ですか？
+- いいえ。Mixture-of-Expertsモデルはすべてのエキスパートをメモリに保持します。Qwen3-30B-A3Bのモデルカードは、合計305億パラメータ、トークンごとの有効パラメータ33億と記載しており、Ollamaのqwen3:30bタグは19 GBのダウンロードです。メモリの必要量は有効パラメータ数ではなく、合計に従います。
+- [ローカルLLMに必要なVRAMはどれくらいですか？](/ja/prompt-bites/how-much-vram-for-local-llm)
+- [70Bモデルに必要なVRAM](/ja/prompt-bites/vram-for-70b-model)
+- [ローカルLLM向けVRAMの完全ガイド](/ja/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B、Qwen 14B、Llama 8Bの比較](/ja/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [モデルの高速読み込みに向くSSD](/ja/prompt-bites/best-ssd-fast-model-loading)
+- [RAM 2 GBでRAGは動かせますか？](/ja/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollamaライブラリ：mistralのタグ](https://ollama.com/library/mistral/tags)
+- [Ollamaライブラリ：llama3.1のタグ](https://ollama.com/library/llama3.1/tags)
+- [Ollamaライブラリ：llama3.2のタグ](https://ollama.com/library/llama3.2/tags)
+- [Ollamaライブラリ：qwen2.5のタグ](https://ollama.com/library/qwen2.5/tags)
+- [Ollamaライブラリ：qwen3のタグ](https://ollama.com/library/qwen3/tags)
+- [OllamaのFAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3のconfig.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8Bのconfig.json（NousResearchのミラー）](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3Bのモデルカード](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cppのquantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167：Apple siliconでの性能](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM計算ツール](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community：ローカルLLMに本当に必要なRAM（英語）](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable：ローカルLLMのGPU VRAM要件（英語）](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple Japan：MacBook Airの技術仕様](https://www.apple.com/jp/macbook-air/specs/)
+- 7B模型RAM与显存需求 2026 | PromptQuorum
+- Q4量化的7B模型权重约4–5 GB（Mistral 7B为4.4 GB），含上下文共需5–6 GB内存或显存。规则：参数量×0.7。PromptQuorum解答。
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4量化的7B模型权重约4–5 GB（Mistral 7B v0.3 Q4_K_M在Ollama中下载为4.4 GB），含4K上下文后，内存（RAM）或显存（VRAM）合计约需5–6 GB。</strong>CPU和GPU所需容量相同，区别在速度。
+- Q4量化的7B模型权重约4–5 GB（Mistral 7B v0.3 Q4_K_M在Ollama中下载为4.4 GB），含4K token上下文后，内存（RAM）或显存（VRAM）合计约需5–6 GB。经验规则：模型参数量（十亿）× 0.7 = Q4下的大致GB数。确切总量取决于模型、量化、上下文长度和运行环境。
+- 7B Q4_K_M：文件4.4 GB，含上下文5–6 GB
+- 7B Q5_K_M：文件5.1 GB，含上下文6–7 GB
+- 7B Q8_0：文件7.7 GB，含上下文8–9 GB
+- Q4量化的7B模型约需5–6 GB内存或显存：Mistral 7B v0.3 Q4_K_M文件为4.4 GB，4K token上下文再增加约0.5 GB
+- 快速规则：参数量（十亿）× 0.7 = Q4下的大致GB数；这是对llama.cpp测得的Q4_K_M每十亿参数约0.61 GB的向上取整
+- 上下文内存随长度增长：Mistral 7B v0.3在f16缓存下，16K token约2.1 GB，32K约4.3 GB，由模型的config.json计算得出
+- 内存和显存的需求量相同；GPU主要让生成更快，装不进显存的模型会有一部分在CPU上运行
+- Q4量化的7B模型合计约需5–6 GB内存或显存：权重约4–5 GB，再加上上下文窗口的KV缓存。
+- 通俗地说：只要上下文不长，且其他程序留出一些内存，7B的Q4模型可以在8 GB内存中留有余量地运行。
+- 总内存等于模型文件、上下文的KV缓存和运行时缓冲区之和。无论放在系统内存（纯CPU推理）还是显存（GPU推理），容量都一样，区别在于速度。[ZAP-Hosting的显存计算器](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)展示了这一算法：运行时缓冲区按约0.5 GB加权重的5 %计算，并给出Llama 3.1 8B在Q4_K_M、8K上下文下为6.4 GB。
+- 速度取决于内存带宽和硬件，而不是内存容量。在[llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)的社区基准表中（LLaMA 7B Q4_0，llama.cpp提交8e672ef），token生成速度在8核GPU的Apple M2上为每秒21.7个token，在10核GPU的M4上为24.1个。关于纯CPU推理，一篇[DEV Community指南](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-
+- 下表列出Ollama库中示例模型的Q4_K_M下载大小（2026年12月22日核对）。它们只包含权重，还需加上上下文内存和运行时缓冲区。
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3在Ollama中的下载大小为：Q4_K_M 4.4 GB，Q5_K_M 5.1 GB，Q8_0 7.7 GB，而FP16为14 GB。</strong>Llama 3.1 8B的同样三种量化分别为4.9 GB、5.7 GB和8.5 GB（Ollama库标签页，2026年12月22日核对）。
+- “4位”文件比参数量×0.5字节更大，因为每个权重块还要存储缩放值：[llama.cpp的quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)在Llama 3.1 8B上测得Q4_K_M为每权重4.89位（约每十亿参数0.61 GB），Q5_K_M为5.70位，Q8_0为8.50位。表中的总量是PromptQuorum的估算（文件，加上4K token的f16 KV缓存约0.5 GB，再加运行时缓冲区），不是实测值。
+- <strong>KV缓存保存上下文中每个token的键和值，因此随上下文长度线性增长，叠加在权重之上。</strong>其大小为 2 × 层数 × KV头数 × 头维度 × token数 × 每个值的字节数。
+- 根据[config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)，Mistral 7B v0.3有32层、8个键/值头、头维度128（隐藏层大小4,096，32个注意力头），因此f16缓存每个token需要131,072字节。[Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)（NousResearch镜像的配置）的层数和头数相同。下表是PromptQuor
+- Ollama默认使用4096 token的上下文，因此本页以4K为基准；修改方法见[Ollama FAQ](https://docs.ollama.com/faq)。该FAQ还指出，q8_0的KV缓存（设置OLLAMA_KV_CACHE_TYPE=q8_0，需要Flash Attention）占用的内存约为f16的一半，精度损失很小，但某些模型（例如Qwen2）的精度损失可能更大。
+- 如果系统内存有16 GB以上，且任务是批处理或后台运行（夜间文档分析、定时摘要），可以只用CPU。CPU上生成较慢，但对非交互式工作可以接受，并且完全省去GPU成本。
+- 需要交互式聊天或编程时选择GPU，并让整个模型放入显存。运行ollama ps并查看Processor列：100% GPU表示模型完全在GPU上；48%/52% CPU/GPU这样的拆分表示一部分从系统内存中运行（Ollama FAQ）。
+- 按GPU档位划分的完整显存说明，请参阅<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">本地LLM需要多少显存</a>。完整的硬件参考，请参阅<a href="/zh/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">本地LLM显存完整指南</a>。
+- 在搭载Apple芯片的Mac上，CPU和GPU共享同一块统一内存，其容量就相当于显存。搭载Apple M5芯片的当前[MacBook Air](https://www.apple.com/macbook-air/specs/)起步为16 GB统一内存，可选24 GB或32 GB（Apple规格页，2026年12月22日核对）。7B的Q4模型可以在其中留有余量地运行，但macOS和其他应用使用的是同一块内存，请预留空间。
+- 通常够，但很紧张。Q4_K_M的7B模型合计约需5–6 GB，其余由操作系统和其他应用占用；一篇DEV Community指南在8 GB机器上为系统和浏览器预留3到4 GB（作者自述）。请关闭其他应用，保持较短的上下文，并预期CPU上每秒只有个位数的token。GPU加速方案见<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">显存指南</a>。
+- llama3.1:8b在Ollama中的下载大小为4.9 GB（Q4_K_M，2026年12月22日核对）。再加上4096 token的f16 KV缓存约0.5 GB（由32层、8个KV头、头维度128算出）和运行时缓冲区。ZAP-Hosting计算器在8K上下文下给出合计6.4 GB（权重4.6 GB、缓存1.0 GB、缓冲区0.8 GB），因此可预留约5.5–6.5 GB。
+- Ollama可以把模型拆分到GPU和系统内存；此时ollama ps会显示48%/52% CPU/GPU这样的拆分。模型仍能运行，但生成会变慢，Plugable称这种下降幅度很大，常常从每秒几个词降到一两个词。要避免这种情况，可选更小的量化，或用<code>/set parameter num_ctx 2048</code>缩小上下文。
+- 并非所有场景都是如此。对批处理、定时处理或非交互式使用，纯CPU生成可以接受，并省去GPU成本。对实时聊天或编程，GPU或Apple芯片生成token要快得多；参见上文标明硬件的速度示例。
+- 仅就权重而言是正确的：Mistral 7B v0.3的Q4_K_M在Ollama中下载为4.4 GB，而参数量×0.7约为4.9 GB（这是向上取整的规则，因为llama.cpp测得Q4_K_M约为每十亿参数0.61 GB）。在4096 token上下文下KV缓存再增加约0.5 GB，因此合计请预留5–6 GB的空闲内存或显存。
+- 量化KV缓存。Ollama FAQ列出了q8_0（约为f16内存的一半）和q4_0（约四分之一，精度损失为小到中等，上下文较大时可能显现）；请在启动服务器前设置OLLAMA_KV_CACHE_TYPE，并注意需要Flash Attention。用num_ctx缩短上下文，也会按比例减小缓存。
+- 像30B-A3B这样的名称，是否表示模型只需要3B的内存？
+- 不是。混合专家模型会把所有专家都保留在内存中。Qwen3-30B-A3B的模型卡写明总参数305亿、每个token激活33亿，Ollama上的qwen3:30b标签下载大小为19 GB，因此内存需求取决于总参数量，而不是激活参数量。
+- [本地LLM需要多少显存？](/zh/prompt-bites/how-much-vram-for-local-llm)
+- [70B模型的显存需求](/zh/prompt-bites/vram-for-70b-model)
+- [本地LLM显存完整指南](/zh/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B、Qwen 14B与Llama 8B对比](/zh/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [适合快速加载模型的SSD](/zh/prompt-bites/best-ssd-fast-model-loading)
+- [2 GB内存能运行RAG吗？](/zh/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama库：mistral标签](https://ollama.com/library/mistral/tags)
+- [Ollama库：llama3.1标签](https://ollama.com/library/llama3.1/tags)
+- [Ollama库：llama3.2标签](https://ollama.com/library/llama3.2/tags)
+- [Ollama库：qwen2.5标签](https://ollama.com/library/qwen2.5/tags)
+- [Ollama库：qwen3标签](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json（NousResearch镜像）](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B模型卡](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167：Apple芯片性能](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM显存计算器](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community：本地运行LLM到底需要多少内存（英文）](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable：本地LLM的GPU显存需求（英文）](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple：MacBook Air技术规格（美国页面，英文）](https://www.apple.com/macbook-air/specs/)
+- RAM para modelos 7B locales en 2026 | PromptQuorum
+- Un modelo 7B en Q4 pesa 4–5 GB (Mistral 7B: 4,4 GB) y necesita 5–6 GB en total con contexto, en RAM o VRAM. Regla: params × 0,7. PromptQuorum.
+- Desarrolladores que estiman los requisitos de hardware de los LLM locales
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Un modelo 7B en Q4 tiene 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M se descarga como 4,4 GB en Ollama) y necesita unos 5–6 GB de RAM o VRAM en total con un contexto de 4K.</strong> CPU y GPU necesitan lo mismo; cambia la velocidad.
+- La regla rápida para CPU y GPU
+- Memoria según la cuantización
+- La longitud de contexto añade memoria
+- Apple Silicon y memoria unificada
+- Un modelo 7B con cuantización Q4 tiene 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M se descarga como 4,4 GB en Ollama) y necesita unos 5–6 GB de RAM o VRAM en total con un contexto de 4K tokens. Regla práctica: parámetros del modelo en miles de millones × 0,7 = GB aproximados en Q4. El total exacto depen
+- 7B Q4_K_M: archivo de 4,4 GB, 5–6 GB con contexto
+- 7B Q5_K_M: archivo de 5,1 GB, 6–7 GB con contexto
+- 7B Q8_0: archivo de 7,7 GB, 8–9 GB con contexto
+- Un modelo 7B en Q4 necesita unos 5–6 GB de RAM o VRAM: el archivo Mistral 7B v0.3 Q4_K_M pesa 4,4 GB, y un contexto de 4K tokens añade unos 0,5 GB
+- Regla rápida: parámetros en miles de millones × 0,7 = GB aproximados en Q4; redondea hacia arriba los 0,61 GB por cada mil millones de parámetros que mide llama.cpp para Q4_K_M
+- La memoria de contexto crece con la longitud: para Mistral 7B v0.3 con caché f16 son unos 2,1 GB con 16K tokens y 4,3 GB con 32K, calculados a partir del config.json del modelo
+- Las necesidades de RAM y de VRAM son del mismo tamaño; una GPU sobre todo acelera la generación, y un modelo que no cabe en la VRAM se ejecuta en parte en la CPU
+- Un modelo 7B con cuantización Q4 necesita en total unos 5–6 GB de RAM o VRAM: unos 4–5 GB para los pesos más la caché KV de la ventana de contexto.
+- En palabras sencillas: un modelo 7B en Q4 cabe con holgura en 8 GB de memoria, siempre que el contexto sea corto y otros programas dejen algo de memoria libre.
+- La memoria total es el archivo del modelo, más la caché KV del contexto, más los búferes de ejecución. Es la misma cantidad si está en la RAM del sistema (inferencia solo con CPU) o en la VRAM (inferencia con GPU); lo que cambia es la velocidad. La [calculadora de VRAM de ZAP-Hosting](https://zap-ho
+- La velocidad depende del ancho de banda de memoria y del hardware, no de la cantidad de memoria. En la tabla comunitaria de la [discusión 4167 de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B en Q4_0, commit 8e672ef de llama.cpp), la generación de tokens llega a 21,7 t
+- La tabla recoge los tamaños de descarga Q4_K_M de modelos de ejemplo de la biblioteca de Ollama (comprobados el 22 de diciembre de 2026). Solo incluyen los pesos: suma la memoria de contexto y los búferes de ejecución.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memoria según la cuantización
+- <strong>En Mistral 7B v0.3, las descargas de Ollama son de 4,4 GB en Q4_K_M, 5,1 GB en Q5_K_M y 7,7 GB en Q8_0, frente a 14 GB en FP16.</strong> En Llama 3.1 8B, las mismas tres cuantizaciones son 4,9 GB, 5,7 GB y 8,5 GB (páginas de etiquetas de la biblioteca de Ollama, comprobadas el 22 de diciembr
+- Un archivo de «4 bits» es mayor que parámetros × 0,5 bytes porque cada bloque de pesos guarda también valores de escala: el [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mide Q4_K_M en 4,89 bits por peso en Llama 3.1 8B (unos 0,61 GB po
+- La longitud de contexto añade memoria
+- <strong>La caché KV guarda las claves y los valores de cada token del contexto, así que crece de forma lineal con la longitud de contexto y se suma a los pesos.</strong> Su tamaño es 2 × capas × cabezas KV × dimensión de cabeza × tokens × bytes por valor.
+- Según su [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 tiene 32 capas, 8 cabezas de clave/valor y una dimensión de cabeza de 128 (tamaño oculto de 4.096 con 32 cabezas de atención), de modo que una caché f16 necesita 131.072 bytes por token. [
+- Ollama usa por defecto un contexto de 4096 tokens, por eso esta página toma 4K como referencia; las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq) explican cómo cambiarlo. Esas mismas preguntas indican que una caché KV q8_0 (define OLLAMA_KV_CACHE_TYPE=q8_0, requiere Flash Attention) 
+- Elige solo CPU si tienes 16+ GB de RAM del sistema y tus tareas son por lotes o en segundo plano (análisis de documentos por la noche, resúmenes programados). La generación es más lenta en una CPU, algo aceptable para trabajo no interactivo que evita por completo el coste de una GPU.
+- Elige una GPU si necesitas chat o programación interactivos, y mantén todo el modelo en la VRAM. Ejecuta ollama ps y mira la columna Processor: 100% GPU significa que el modelo está entero en la GPU, mientras que un reparto como 48%/52% CPU/GPU significa que una parte se ejecuta desde la memoria del
+- Para el desglose completo de VRAM por nivel de GPU, consulta <a href="/es/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">cuánta VRAM necesita un LLM local</a>. Para la referencia completa de hardware, consulta la <a href="/es/local-llms/how-much-vram-local-llm" class=
+- Apple Silicon y memoria unificada
+- En un Mac con Apple silicon, la CPU y la GPU comparten un único conjunto de memoria unificada, cuyo tamaño ocupa el lugar de la VRAM. El [MacBook Air](https://www.apple.com/es/macbook-air/specs/) actual con el chip Apple M5 parte de 16 GB de memoria unificada, con 24 GB o 32 GB como opción (especifi
+- Respuestas rápidas sobre la RAM de los modelos 7B
+- ¿Bastan 8 GB de RAM del sistema para ejecutar un modelo 7B sin GPU?
+- A menudo sí, pero va justo. Un modelo 7B en Q4_K_M necesita unos 5–6 GB en total, y el sistema operativo y otras apps usan el resto; una guía de DEV Community cuenta 3 a 4 GB para el sistema y el navegador en un equipo de 8 GB (dato declarado por el autor). Cierra otras apps, mantén el contexto cort
+- 4,9 GB es la descarga de Ollama de llama3.1:8b (Q4_K_M, comprobada el 22 de diciembre de 2026). Suma unos 0,5 GB de una caché KV f16 de 4096 tokens (calculada con 32 capas, 8 cabezas KV y dimensión de cabeza 128) más los búferes de ejecución. La calculadora de ZAP-Hosting da 6,4 GB en total con un c
+- ¿Qué pasa cuando un modelo supera la VRAM disponible?
+- Ollama puede repartir un modelo entre la GPU y la memoria del sistema; ollama ps muestra entonces un reparto como 48%/52% CPU/GPU. El modelo sigue funcionando, pero la generación se ralentiza, y Plugable describe la penalización como enorme, a menudo de varias palabras por segundo a una o dos. Para 
+- ¿La inferencia con GPU es siempre mejor que con CPU?
+- No para todos los usos. Para tareas por lotes, procesamiento programado o uso no interactivo, la generación solo con CPU es aceptable y evita costes de GPU. Para chat o programación en tiempo real, una GPU o un chip Apple silicon genera tokens mucho más rápido; mira los ejemplos de velocidad con har
+- Sí, solo para los pesos: Mistral 7B v0.3 en Q4_K_M se descarga como 4,4 GB en Ollama, y params × 0,7 da unos 4,9 GB (una regla redondeada hacia arriba, porque llama.cpp mide Q4_K_M en unos 0,61 GB por cada mil millones de parámetros). La caché KV añade unos 0,5 GB con un contexto de 4096 tokens, así
+- ¿Cómo puedo reducir la memoria que usa un contexto largo?
+- Cuantiza la caché KV. Las preguntas frecuentes de Ollama mencionan q8_0 (aproximadamente la mitad de memoria que f16) y q4_0 (aproximadamente una cuarta parte, con una pérdida de precisión de pequeña a media que puede notarse con contextos grandes); define OLLAMA_KV_CACHE_TYPE antes de iniciar el se
+- ¿Un nombre como 30B-A3B significa que el modelo solo necesita 3B de memoria?
+- No. Un modelo de mezcla de expertos mantiene todos sus expertos en memoria. La ficha del modelo Qwen3-30B-A3B indica 30,5B parámetros en total y 3,3B activados por token, y la etiqueta qwen3:30b de Ollama es una descarga de 19 GB; la memoria necesaria sigue al total, no a los parámetros activados.
+- [¿Cuánta VRAM necesita un LLM local?](/es/prompt-bites/how-much-vram-for-local-llm)
+- [Requisitos de VRAM de un modelo 70B](/es/prompt-bites/vram-for-70b-model)
+- [Guía completa de VRAM para LLM locales](/es/local-llms/how-much-vram-local-llm)
+- [Comparativa Mistral Small 24B, Qwen 14B y Llama 8B](/es/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Mejor SSD para cargar modelos rápido](/es/prompt-bites/best-ssd-fast-model-loading)
+- [¿Se puede ejecutar RAG con 2 GB de RAM?](/es/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Biblioteca de Ollama: etiquetas de mistral](https://ollama.com/library/mistral/tags)
+- [Biblioteca de Ollama: etiquetas de llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Biblioteca de Ollama: etiquetas de llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca de Ollama: etiquetas de qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Biblioteca de Ollama: etiquetas de qwen3](https://ollama.com/library/qwen3/tags)
+- [Preguntas frecuentes de Ollama](https://docs.ollama.com/faq)
+- [config.json de Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json de Llama 3.1 8B (espejo de NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Ficha del modelo Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discusión 4167 de llama.cpp: rendimiento en Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculadora de VRAM para LLM de ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: cuánta RAM necesitas de verdad para LLM locales (en inglés)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: requisitos de VRAM de GPU para LLM locales (en inglés)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: especificaciones técnicas del MacBook Air](https://www.apple.com/es/macbook-air/specs/)
+- RAM para modelos 7B locais em 2026 | PromptQuorum
+- Um modelo 7B em Q4 tem 4–5 GB de pesos (Mistral 7B: 4,4 GB) e precisa de 5–6 GB no total com contexto, em RAM ou VRAM. Regra: params × 0,7. PromptQuorum.
+- Desenvolvedores que estimam os requisitos de hardware de LLMs locais
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Um modelo 7B em Q4 tem 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M é baixado com 4,4 GB no Ollama) e precisa de cerca de 5–6 GB de RAM ou VRAM no total com um contexto de 4K.</strong> CPU e GPU precisam da mesma quantidade; muda a velocidade.
+- A regra rápida para CPU e GPU
+- Memória por nível de quantização
+- O tamanho do contexto adiciona memória
+- Quando escolher CPU ou GPU
+- Apple Silicon e memória unificada
+- Um modelo 7B com quantização Q4 tem 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M é baixado com 4,4 GB no Ollama) e precisa de cerca de 5–6 GB de RAM ou VRAM no total com um contexto de 4K tokens. Regra prática: parâmetros do modelo em bilhões × 0,7 = GB aproximados em Q4. O total exato depende do modelo,
+- 7B Q4_K_M: arquivo de 4,4 GB, 5–6 GB com contexto
+- 7B Q5_K_M: arquivo de 5,1 GB, 6–7 GB com contexto
+- 7B Q8_0: arquivo de 7,7 GB, 8–9 GB com contexto
+- Um modelo 7B em Q4 precisa de cerca de 5–6 GB de RAM ou VRAM: o arquivo Mistral 7B v0.3 Q4_K_M tem 4,4 GB, e um contexto de 4K tokens adiciona cerca de 0,5 GB
+- Regra rápida: parâmetros em bilhões × 0,7 = GB aproximados em Q4; ela arredonda para cima os 0,61 GB por bilhão de parâmetros que o llama.cpp mede para Q4_K_M
+- A memória de contexto cresce com o tamanho: para o Mistral 7B v0.3 com cache f16, são cerca de 2,1 GB com 16K tokens e 4,3 GB com 32K, calculados a partir do config.json do modelo
+- As necessidades de RAM e de VRAM têm o mesmo tamanho; uma GPU acelera principalmente a geração, e um modelo que não cabe na VRAM roda em parte na CPU
+- Um modelo 7B com quantização Q4 precisa no total de cerca de 5–6 GB de RAM ou VRAM: aproximadamente 4–5 GB para os pesos mais o cache KV da janela de contexto.
+- Em termos simples: um modelo 7B em Q4 cabe com folga em 8 GB de memória, desde que o contexto seja curto e outros programas deixem alguma memória livre.
+- A memória total é o arquivo do modelo, mais o cache KV do contexto, mais os buffers de execução. É a mesma quantidade esteja ela na RAM do sistema (inferência só com CPU) ou na VRAM (inferência com GPU); o que muda é a velocidade. A [calculadora de VRAM da ZAP-Hosting](https://zap-hosting.com/en/too
+- A velocidade depende da largura de banda da memória e do hardware, não da quantidade de memória. Na tabela comunitária da [discussão 4167 do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B em Q4_0, commit 8e672ef do llama.cpp), a geração de tokens chega a 21,7 tokens por
+- A tabela lista os tamanhos de download Q4_K_M de modelos de exemplo da biblioteca do Ollama (conferidos em 22 de dezembro de 2026). Eles cobrem só os pesos: some a memória de contexto e os buffers de execução.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memória por nível de quantização
+- <strong>No Mistral 7B v0.3, os downloads do Ollama são de 4,4 GB em Q4_K_M, 5,1 GB em Q5_K_M e 7,7 GB em Q8_0, contra 14 GB em FP16.</strong> No Llama 3.1 8B, as mesmas três quantizações são 4,9 GB, 5,7 GB e 8,5 GB (páginas de tags da biblioteca do Ollama, conferidas em 22 de dezembro de 2026).
+- Um arquivo de “4 bits” é maior que parâmetros × 0,5 byte porque cada bloco de pesos também guarda valores de escala: o [README do quantize do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mede o Q4_K_M em 4,89 bits por peso no Llama 3.1 8B (cerca de 0,61 GB p
+- O tamanho do contexto adiciona memória
+- <strong>O cache KV guarda as chaves e os valores de cada token do contexto; por isso cresce de forma linear com o tamanho do contexto e se soma aos pesos.</strong> Seu tamanho é 2 × camadas × cabeças KV × dimensão da cabeça × tokens × bytes por valor.
+- Segundo o [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), o Mistral 7B v0.3 tem 32 camadas, 8 cabeças de chave/valor e dimensão de cabeça 128 (tamanho oculto de 4.096 com 32 cabeças de atenção), então um cache f16 precisa de 131.072 bytes por token. O [Llama 3.
+- O Ollama usa por padrão um contexto de 4096 tokens, e por isso esta página adota 4K como referência; as [perguntas frequentes do Ollama](https://docs.ollama.com/faq) explicam como mudá-lo. As mesmas perguntas dizem que um cache KV q8_0 (defina OLLAMA_KV_CACHE_TYPE=q8_0, exige Flash Attention) usa ce
+- Quando escolher CPU ou GPU
+- Escolha só CPU se você tem 16+ GB de RAM do sistema e suas tarefas são em lote ou em segundo plano (análise de documentos à noite, resumos agendados). A geração é mais lenta na CPU, o que é aceitável para trabalho não interativo e evita por completo o custo de uma GPU.
+- Escolha uma GPU se você precisa de chat ou programação interativos, e mantenha o modelo inteiro na VRAM. Execute ollama ps e veja a coluna Processor: 100% GPU significa que o modelo está todo na GPU, enquanto uma divisão como 48%/52% CPU/GPU significa que parte roda a partir da memória do sistema (p
+- Para o detalhamento completo de VRAM por nível de GPU, veja <a href="/pt/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">quanta VRAM um LLM local precisa</a>. Para a referência completa de hardware, veja o <a href="/pt/local-llms/how-much-vram-local-llm" class="text-pr
+- Apple Silicon e memória unificada
+- Em um Mac com Apple silicon, a CPU e a GPU compartilham um único pool de memória unificada, cujo tamanho ocupa o lugar da VRAM. O [MacBook Air](https://www.apple.com/br/macbook-air/specs/) atual com o chip Apple M5 começa em 16 GB de memória unificada, com 24 GB ou 32 GB como opção (especificações d
+- 8 GB de RAM do sistema bastam para rodar um modelo 7B sem GPU?
+- Muitas vezes sim, mas fica apertado. Um modelo 7B em Q4_K_M precisa de cerca de 5–6 GB no total, e o sistema operacional e outros apps usam o resto; um guia da DEV Community conta 3 a 4 GB para o sistema e o navegador em uma máquina de 8 GB (dado informado pelo autor). Feche outros apps, mantenha o 
+- 4,9 GB é o download do Ollama do llama3.1:8b (Q4_K_M, conferido em 22 de dezembro de 2026). Some cerca de 0,5 GB de um cache KV f16 de 4096 tokens (calculado com 32 camadas, 8 cabeças KV e dimensão de cabeça 128) mais os buffers de execução. A calculadora da ZAP-Hosting dá 6,4 GB no total com contex
+- O Ollama pode dividir um modelo entre a GPU e a memória do sistema; o ollama ps mostra então uma divisão como 48%/52% CPU/GPU. O modelo continua rodando, mas a geração fica mais lenta, e a Plugable descreve a perda como enorme, muitas vezes de várias palavras por segundo para uma ou duas. Para evita
+- A inferência com GPU é sempre melhor que com CPU?
+- Não para todos os usos. Para tarefas em lote, processamento agendado ou uso não interativo, a geração só com CPU é aceitável e evita custos de GPU. Para chat ou programação em tempo real, uma GPU ou um chip Apple silicon gera tokens bem mais rápido; veja os exemplos de velocidade com hardware nomead
+- Sim, só para os pesos: o Mistral 7B v0.3 em Q4_K_M é baixado com 4,4 GB no Ollama, e params × 0,7 dá cerca de 4,9 GB (uma regra arredondada para cima, pois o llama.cpp mede o Q4_K_M em cerca de 0,61 GB por bilhão de parâmetros). O cache KV adiciona cerca de 0,5 GB com contexto de 4096 tokens; então 
+- Como reduzir a memória que um contexto longo usa?
+- Quantize o cache KV. As perguntas frequentes do Ollama citam q8_0 (cerca de metade da memória do f16) e q4_0 (cerca de um quarto, com perda de precisão de pequena a média que pode aparecer em contextos grandes); defina OLLAMA_KV_CACHE_TYPE antes de iniciar o servidor, e note que é preciso Flash Atte
+- Um nome como 30B-A3B significa que o modelo precisa de apenas 3B de memória?
+- Não. Um modelo de mistura de especialistas mantém todos os especialistas na memória. A ficha do modelo Qwen3-30B-A3B indica 30,5B de parâmetros no total e 3,3B ativados por token, e a tag qwen3:30b do Ollama é um download de 19 GB; a memória necessária acompanha o total, não os parâmetros ativados.
+- [Quanta VRAM um LLM local precisa?](/pt/prompt-bites/how-much-vram-for-local-llm)
+- [Requisitos de VRAM de um modelo 70B](/pt/prompt-bites/vram-for-70b-model)
+- [Guia completo de VRAM para LLMs locais](/pt/local-llms/how-much-vram-local-llm)
+- [Comparação Mistral Small 24B, Qwen 14B e Llama 8B](/pt/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Melhor SSD para carregar modelos rápido](/pt/prompt-bites/best-ssd-fast-model-loading)
+- [Dá para rodar RAG com 2 GB de RAM?](/pt/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Biblioteca do Ollama: tags do mistral](https://ollama.com/library/mistral/tags)
+- [Biblioteca do Ollama: tags do llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Biblioteca do Ollama: tags do llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca do Ollama: tags do qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Biblioteca do Ollama: tags do qwen3](https://ollama.com/library/qwen3/tags)
+- [Perguntas frequentes do Ollama](https://docs.ollama.com/faq)
+- [config.json do Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json do Llama 3.1 8B (espelho da NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Ficha do modelo Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README do quantize do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discussão 4167 do llama.cpp: desempenho em Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculadora de VRAM para LLM da ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: de quanta RAM você realmente precisa para LLMs locais (em inglês)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: requisitos de VRAM de GPU para LLMs locais (em inglês)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: especificações técnicas do MacBook Air](https://www.apple.com/br/macbook-air/specs/)
+- نموذج 7B بتكميم Q4 أوزانه 4–5 GB (Mistral 7B: 4.4 GB) ويحتاج 5–6 GB إجمالاً مع السياق، في RAM أو VRAM. القاعدة: المعاملات × 0.7. PromptQuorum.
+- المطورون الذين يقدّرون متطلبات عتاد نماذج LLM المحلية
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>يبلغ حجم أوزان نموذج 7B بتكميم Q4 نحو 4–5 GB (ينزَّل Mistral 7B v0.3 Q4_K_M في Ollama بحجم 4.4 GB)، ويحتاج إجمالاً إلى نحو 5–6 GB من RAM أو VRAM مع سياق 4K.</strong> يحتاج المعالج CPU وبطاقة GPU إلى القدر نفسه؛ والفرق في السرعة.
+- القاعدة السريعة لـ CPU وGPU
+- الذاكرة حسب مستوى التكميم
+- Apple Silicon والذاكرة الموحدة
+- يبلغ حجم أوزان نموذج 7B بتكميم Q4 نحو 4–5 GB (ينزَّل Mistral 7B v0.3 Q4_K_M في Ollama بحجم 4.4 GB)، ويحتاج إجمالاً إلى نحو 5–6 GB من RAM أو VRAM مع سياق 4K رمز. القاعدة التقريبية: معاملات النموذج بالمليار × 0.7 = الحجم التقريبي بـ GB عند Q4. يعتمد الإجمالي الدقيق على النموذج والتكميم وطول السياق وبي
+- 7B بتكميم Q4_K_M: ملف 4.4 GB، و5–6 GB مع السياق
+- 7B بتكميم Q5_K_M: ملف 5.1 GB، و6–7 GB مع السياق
+- 7B بتكميم Q8_0: ملف 7.7 GB، و8–9 GB مع السياق
+- يحتاج نموذج 7B بتكميم Q4 إلى نحو 5–6 GB من RAM أو VRAM: ملف Mistral 7B v0.3 Q4_K_M حجمه 4.4 GB، ويضيف سياق 4K رمز نحو 0.5 GB
+- قاعدة سريعة: عدد المعاملات بالمليار × 0.7 = الحجم التقريبي بـ GB عند Q4؛ وهي تقريب إلى الأعلى للقيمة 0.61 GB لكل مليار معامل التي يقيسها llama.cpp لـ Q4_K_M
+- تنمو ذاكرة السياق مع الطول: في Mistral 7B v0.3 بذاكرة f16 المؤقتة نحو 2.1 GB عند 16K رمز و4.3 GB عند 32K، محسوبة من ملف config.json الخاص بالنموذج
+- احتياج RAM وVRAM متساوٍ في الحجم؛ وتسرّع بطاقة GPU التوليد أساساً، والنموذج الذي لا يتسع في VRAM يعمل جزئياً على CPU
+- يحتاج نموذج 7B بتكميم Q4 إجمالاً إلى نحو 5–6 GB من RAM أو VRAM: نحو 4–5 GB للأوزان إضافة إلى ذاكرة KV المؤقتة لنافذة السياق.
+- ببساطة: يتسع نموذج 7B بتكميم Q4 في ذاكرة 8 GB بهامش جيد، ما دام السياق قصيراً وتترك البرامج الأخرى بعض الذاكرة حرة.
+- القاعدة السريعة لـ CPU وGPU
+- الذاكرة الإجمالية هي ملف النموذج مضافاً إليه ذاكرة KV المؤقتة للسياق ومخازن التشغيل المؤقتة. وهي بالقدر نفسه سواء كانت في RAM النظام (استدلال بـ CPU فقط) أم في VRAM (استدلال بـ GPU)؛ والذي يتغير هو السرعة. تعرض [حاسبة VRAM من ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calc
+- تعتمد السرعة على عرض نطاق الذاكرة والعتاد، لا على حجم الذاكرة. في جدول القياسات المجتمعي ضمن [نقاش llama.cpp رقم 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (نموذج LLaMA 7B بتكميم Q4_0، الإيداع 8e672ef في llama.cpp) يصل توليد الرموز إلى 21.7 رمزاً في الثانية على Apple M2 بـ 8 أنوية
+- يسرد الجدول أحجام تنزيل Q4_K_M لنماذج مثال من مكتبة Ollama (تم التحقق في 22 ديسمبر 2026). وهي تغطي الأوزان فقط، فأضف إليها ذاكرة السياق ومخازن التشغيل.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- الذاكرة حسب مستوى التكميم
+- <strong>بالنسبة إلى Mistral 7B v0.3، تبلغ تنزيلات Ollama 4.4 GB عند Q4_K_M و5.1 GB عند Q5_K_M و7.7 GB عند Q8_0، مقابل 14 GB عند FP16.</strong> وفي Llama 3.1 8B تبلغ مستويات التكميم الثلاثة نفسها 4.9 GB و5.7 GB و8.5 GB (صفحات وسوم مكتبة Ollama، تم التحقق في 22 ديسمبر 2026).
+- ملف «4 بتات» أكبر من المعاملات × 0.5 بايت لأن كل كتلة أوزان تخزّن أيضاً قيم المقياس: يقيس [ملف README الخاص بـ quantize في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) تكميم Q4_K_M عند 4.89 بت لكل وزن في Llama 3.1 8B (نحو 0.61 GB لكل مليار معامل)، وQ5_K_M عن
+- <strong>تخزّن ذاكرة KV المؤقتة المفاتيح والقيم لكل رمز في السياق، لذا تنمو خطياً مع طول السياق وتُضاف فوق الأوزان.</strong> حجمها = 2 × الطبقات × رؤوس KV × بُعد الرأس × الرموز × البايتات لكل قيمة.
+- بحسب ملف [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)، يضم Mistral 7B v0.3 عدد 32 طبقة و8 رؤوس للمفاتيح/القيم وبُعد رأس 128 (حجم مخفي 4,096 على 32 رأس انتباه)، لذا تحتاج ذاكرة f16 المؤقتة إلى 131,072 بايت لكل رمز. ولدى [Llama 3.1 8B](https://huggingface.co/No
+- يستخدم Ollama سياقاً من 4096 رمزاً افتراضياً، ولهذا تعتمد هذه الصفحة 4K مرجعاً؛ وتشرح [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq) كيفية تغييره. وتذكر الأسئلة نفسها أن ذاكرة KV المؤقتة بصيغة q8_0 (اضبط OLLAMA_KV_CACHE_TYPE=q8_0، وتتطلب Flash Attention) تستخدم نحو نصف ذاكرة f16 مع فقدان ض
+- اختر CPU فقط إذا كان لديك 16 GB أو أكثر من RAM النظام وكانت مهامك دفعية أو في الخلفية (تحليل المستندات ليلاً، تلخيص مجدول). التوليد أبطأ على CPU، وهذا مقبول للأعمال غير التفاعلية ويجنّبك تكلفة GPU بالكامل.
+- اختر GPU إذا كنت تحتاج إلى دردشة أو برمجة تفاعلية، وأبقِ النموذج كاملاً في VRAM. شغّل ollama ps وانظر عمود Processor: تعني 100% GPU أن النموذج كله على GPU، بينما يعني توزيع مثل 48%/52% CPU/GPU أن جزءاً منه يعمل من ذاكرة النظام (الأسئلة الشائعة لـ Ollama).
+- للاطلاع على تفصيل VRAM الكامل حسب فئة GPU، راجع <a href="/ar/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">كم VRAM يحتاج نموذج LLM محلي</a>. وللمرجع الكامل للعتاد، راجع <a href="/ar/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">الدليل الكام
+- Apple Silicon والذاكرة الموحدة
+- في جهاز Mac بمعالج Apple silicon يتشارك CPU وGPU مجمّعاً واحداً من الذاكرة الموحدة، ويحل حجمه محل VRAM. يبدأ [MacBook Air](https://www.apple.com/macbook-air/specs/) الحالي بمعالج Apple M5 بذاكرة موحدة 16 GB، مع خيارين 24 GB أو 32 GB (مواصفات Apple، صفحة الولايات المتحدة بالإنجليزية، تم التحقق في 22 
+- إجابات سريعة عن ذاكرة نماذج 7B
+- هل تكفي 8 GB من RAM النظام لتشغيل نموذج 7B من دون GPU؟
+- غالباً نعم، لكن الهامش ضيق. يحتاج نموذج 7B بتكميم Q4_K_M إلى نحو 5–6 GB إجمالاً، ويستهلك نظام التشغيل والتطبيقات الأخرى الباقي؛ ويحتسب دليل على DEV Community ما بين 3 و4 GB لنظام التشغيل والمتصفح على جهاز 8 GB (بإفادة الكاتب نفسه). أغلق التطبيقات الأخرى، وأبقِ السياق قصيراً، وتوقع رموزاً بخانة واحدة
+- 4.9 GB هو تنزيل Ollama لـ llama3.1:8b (Q4_K_M، تم التحقق في 22 ديسمبر 2026). أضف نحو 0.5 GB لذاكرة KV المؤقتة بصيغة f16 لسياق 4096 رمزاً (محسوبة من 32 طبقة و8 رؤوس KV وبُعد رأس 128) زائد مخازن التشغيل. تذكر حاسبة ZAP-Hosting إجمالاً قدره 6.4 GB عند سياق 8K (الأوزان 4.6 GB، الذاكرة المؤقتة 1.0 GB، ال
+- يستطيع Ollama تقسيم النموذج بين GPU وذاكرة النظام؛ وعندها يعرض ollama ps توزيعاً مثل 48%/52% CPU/GPU. يستمر النموذج في العمل لكن التوليد يبطؤ، وتصف Plugable هذا التراجع بأنه كبير، وكثيراً ما ينزل من عدة كلمات في الثانية إلى كلمة أو اثنتين. لتجنب ذلك اختر تكميماً أصغر أو قلّل السياق عبر <code>/set pa
+- هل الاستدلال بـ GPU أفضل دائماً من CPU؟
+- ليس في كل حالة استخدام. في المهام الدفعية أو المعالجة المجدولة أو الاستخدام غير التفاعلي، يكون التوليد بـ CPU فقط مقبولاً ويتجنب تكاليف GPU. أما في الدردشة أو البرمجة الفورية فتولّد بطاقة GPU أو شريحة Apple silicon الرموز أسرع بكثير؛ راجع أمثلة السرعة بعتاد مسمّى أعلاه.
+- نعم، للأوزان وحدها: ينزَّل Mistral 7B v0.3 بتكميم Q4_K_M في Ollama بحجم 4.4 GB، وتعطي المعاملات × 0.7 نحو 4.9 GB (قاعدة مقرَّبة إلى الأعلى لأن llama.cpp يقيس Q4_K_M عند نحو 0.61 GB لكل مليار معامل). وتضيف ذاكرة KV المؤقتة نحو 0.5 GB عند سياق 4096 رمزاً، فخصص 5–6 GB من RAM أو VRAM الحرة إجمالاً.
+- كيف أقلل الذاكرة التي يستهلكها السياق الطويل؟
+- كمِّم ذاكرة KV المؤقتة. تذكر الأسئلة الشائعة لـ Ollama الصيغة q8_0 (نحو نصف ذاكرة f16) والصيغة q4_0 (نحو الربع، مع فقدان صغير إلى متوسط في الدقة قد يظهر في السياقات الكبيرة)؛ اضبط OLLAMA_KV_CACHE_TYPE قبل تشغيل الخادم، وانتبه إلى أنها تتطلب Flash Attention. كما يقلل تقصير السياق عبر num_ctx الذاكرة 
+- هل يعني اسم مثل 30B-A3B أن النموذج يحتاج إلى ذاكرة 3B فقط؟
+- لا. يحتفظ نموذج خليط الخبراء بجميع خبرائه في الذاكرة. تذكر بطاقة نموذج Qwen3-30B-A3B أن إجمالي معاملاته 30.5B وأن المفعّل لكل رمز 3.3B، ووسم qwen3:30b في Ollama تنزيله 19 GB؛ فاحتياج الذاكرة يتبع الإجمالي لا عدد المعاملات المفعّلة.
+- [كم VRAM يحتاج نموذج LLM محلي؟](/ar/prompt-bites/how-much-vram-for-local-llm)
+- [متطلبات VRAM لنموذج 70B](/ar/prompt-bites/vram-for-70b-model)
+- [الدليل الكامل لـ VRAM لنماذج LLM المحلية](/ar/local-llms/how-much-vram-local-llm)
+- [مقارنة Mistral Small 24B وQwen 14B وLlama 8B](/ar/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [أفضل SSD لتحميل النماذج بسرعة](/ar/prompt-bites/best-ssd-fast-model-loading)
+- [هل يمكن تشغيل RAG بذاكرة 2 GB؟](/ar/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [مكتبة Ollama: وسوم mistral](https://ollama.com/library/mistral/tags)
+- [مكتبة Ollama: وسوم llama3.1](https://ollama.com/library/llama3.1/tags)
+- [مكتبة Ollama: وسوم llama3.2](https://ollama.com/library/llama3.2/tags)
+- [مكتبة Ollama: وسوم qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [مكتبة Ollama: وسوم qwen3](https://ollama.com/library/qwen3/tags)
+- [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq)
+- [ملف config.json لنموذج Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [ملف config.json لنموذج Llama 3.1 8B (نسخة NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [بطاقة نموذج Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [ملف README الخاص بـ quantize في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [نقاش llama.cpp رقم 4167: الأداء على Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [حاسبة VRAM لنماذج LLM من ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: كم RAM تحتاج فعلاً لتشغيل LLM محلياً (بالإنجليزية)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: متطلبات VRAM لبطاقات GPU لنماذج LLM المحلية (بالإنجليزية)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: المواصفات التقنية لـ MacBook Air (بالإنجليزية)](https://www.apple.com/macbook-air/specs/)
+- 7B Q4 모델은 가중치 4~5 GB(Mistral 7B 4.4 GB), 컨텍스트 포함 총 5~6 GB의 RAM 또는 VRAM이 필요합니다. 공식: 파라미터 × 0.7. PromptQuorum.
+- 로컬 LLM의 하드웨어 요구사항을 가늠하는 개발자
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4 양자화 7B 모델은 가중치가 4~5 GB(Mistral 7B v0.3 Q4_K_M은 Ollama에서 4.4 GB 다운로드)이며, 4K 컨텍스트를 포함하면 총 5~6 GB의 RAM 또는 VRAM이 필요합니다.</strong> CPU와 GPU의 필요량은 같고, 속도만 다릅니다.
+- Q4 양자화 7B 모델은 가중치가 4~5 GB(Mistral 7B v0.3 Q4_K_M은 Ollama에서 4.4 GB 다운로드)이며, 4K 토큰 컨텍스트를 포함하면 총 5~6 GB의 RAM 또는 VRAM이 필요합니다. 계산 공식: 모델 파라미터(십억 단위) × 0.7 = Q4 기준 근사 GB. 정확한 총량은 모델, 양자화, 컨텍스트 길이, 실행 환경에 따라 달라집니다.
+- 7B Q4_K_M: 파일 4.4 GB, 컨텍스트 포함 5~6 GB
+- 7B Q5_K_M: 파일 5.1 GB, 컨텍스트 포함 6~7 GB
+- 7B Q8_0: 파일 7.7 GB, 컨텍스트 포함 8~9 GB
+- Q4 양자화 7B 모델에는 약 5~6 GB의 RAM 또는 VRAM이 필요합니다. Mistral 7B v0.3 Q4_K_M 파일은 4.4 GB이고, 4K 토큰 컨텍스트가 약 0.5 GB를 더합니다
+- 빠른 기준: 파라미터 수(십억 단위) × 0.7 = Q4 기준 근사 GB입니다. llama.cpp가 Q4_K_M에서 측정한 십억 파라미터당 0.61 GB를 올림한 값입니다
+- 컨텍스트 메모리는 길이에 따라 늘어납니다. f16 캐시를 쓰는 Mistral 7B v0.3에서는 모델의 config.json으로 계산한 값이 16K 토큰에서 약 2.1 GB, 32K에서 약 4.3 GB입니다
+- RAM과 VRAM의 필요량은 같은 크기입니다. GPU는 주로 생성 속도를 높이며, VRAM에 들어가지 않는 모델은 일부가 CPU에서 실행됩니다
+- Q4 양자화 7B 모델은 가중치 약 4~5 GB에 컨텍스트 윈도우용 KV 캐시를 더해 총 5~6 GB의 RAM 또는 VRAM이 필요합니다.
+- 쉽게 말해, 7B Q4 모델은 컨텍스트가 짧고 다른 프로그램이 메모리를 조금 비워 두면 8 GB 메모리에 여유 있게 들어갑니다.
+- 전체 메모리는 모델 파일, 컨텍스트용 KV 캐시, 실행 버퍼를 합한 값입니다. 시스템 RAM(CPU 전용 추론)에 있든 VRAM(GPU 추론)에 있든 양은 같고, 달라지는 것은 속도입니다. [ZAP-Hosting의 VRAM 계산기](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)가 계산 방식을 보여 줍니다. 실행 버퍼로 약 0.5 GB에 가중치의 5 %를 더하며, Llama 3.1 8B의 Q4_K_M, 8K 컨텍스트에서 6.4 GB로 제시합니다.
+- 속도는 메모리 용량이 아니라 메모리 대역폭과 하드웨어에 좌우됩니다. [llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)의 커뮤니티 벤치마크 표(LLaMA 7B Q4_0, llama.cpp 커밋 8e672ef)에서 토큰 생성 속도는 GPU 8코어 Apple M2에서 초당 21.7토큰, GPU 10코어 M4에서 24.1토큰입니다. CPU 전용 추론에 대해서는 [DEV Community의 한 가이드](https://dev.to/paveles
+- 표는 Ollama 라이브러리에 있는 예시 모델의 Q4_K_M 다운로드 크기입니다(2026년 12월 22일 확인). 가중치만의 크기이므로 컨텍스트 메모리와 실행 버퍼를 더해야 합니다.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3의 Ollama 다운로드는 Q4_K_M에서 4.4 GB, Q5_K_M에서 5.1 GB, Q8_0에서 7.7 GB이며, FP16의 14 GB와 대비됩니다.</strong> Llama 3.1 8B의 같은 세 양자화는 4.9 GB, 5.7 GB, 8.5 GB입니다(Ollama 라이브러리 태그 페이지, 2026년 12월 22일 확인).
+- "4비트" 파일이 파라미터 수 × 0.5바이트보다 큰 이유는 가중치 블록마다 스케일 값도 저장하기 때문입니다. [llama.cpp의 quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)는 Llama 3.1 8B에서 Q4_K_M을 가중치당 4.89비트(십억 파라미터당 약 0.61 GB), Q5_K_M을 5.70비트, Q8_0을 8.50비트로 측정합니다. 표의 총량은 PromptQuorum의 추정치(파일, 4K 토큰 f16 
+- <strong>KV 캐시는 컨텍스트의 모든 토큰에 대한 키와 값을 저장하므로 컨텍스트 길이에 비례해 늘어나며, 가중치 위에 더해집니다.</strong> 크기는 2 × 레이어 수 × KV 헤드 수 × 헤드 차원 × 토큰 수 × 값당 바이트 수입니다.
+- [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)에 따르면 Mistral 7B v0.3은 32개 레이어, 8개의 키/값 헤드, 헤드 차원 128(은닉 크기 4,096, 어텐션 헤드 32개)이므로 f16 캐시는 토큰당 131,072바이트가 필요합니다. [Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)(NousResear
+- Ollama의 기본 컨텍스트는 4096토큰이며, 이 페이지가 4K를 기준으로 삼는 이유입니다. 변경 방법은 [Ollama FAQ](https://docs.ollama.com/faq)에 나와 있습니다. 같은 FAQ에 따르면 q8_0 KV 캐시(OLLAMA_KV_CACHE_TYPE=q8_0 설정, Flash Attention 필요)는 f16의 약 절반 메모리를 쓰고 정밀도 손실은 매우 작으며, Qwen2 같은 일부 모델은 정밀도를 더 잃을 수 있습니다.
+- 시스템 RAM이 16 GB 이상이고 작업이 배치나 백그라운드 방식(야간 문서 분석, 예약 요약)이라면 CPU 전용을 선택하십시오. CPU에서는 생성이 느리지만 비대화형 작업에서는 허용할 만하며 GPU 비용이 전혀 들지 않습니다.
+- 대화형 채팅이나 코딩이 필요하면 GPU를 선택하고 모델 전체를 VRAM에 두십시오. ollama ps를 실행해 Processor 열을 확인합니다. 100% GPU는 모델이 전부 GPU에 있다는 뜻이고, 48%/52% CPU/GPU 같은 분할은 일부가 시스템 메모리에서 실행된다는 뜻입니다(Ollama FAQ).
+- GPU 등급별 VRAM 상세 내용은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">로컬 LLM에 필요한 VRAM</a>을, 전체 하드웨어 참고 자료는 <a href="/ko/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">로컬 LLM용 VRAM 전체 가이드</a>를 참고하십시오.
+- Apple 실리콘을 쓰는 Mac에서는 CPU와 GPU가 하나의 통합 메모리 풀을 공유하며, 그 용량이 VRAM을 대신합니다. Apple M5 칩을 탑재한 현재의 [MacBook Air](https://www.apple.com/kr/macbook-air/specs/)는 Apple Korea 사양 페이지 기준으로 통합 메모리 16 GB부터 시작하고 24 GB 또는 32 GB를 선택할 수 있습니다(2026년 12월 22일 확인). 7B Q4 모델은 이 풀에 여유 있게 들어가지만, macOS와 다른 앱도 같은 메모리를 쓰므로 여유를 남겨 
+- GPU 없이 7B 모델을 실행하려면 시스템 RAM 8 GB로 충분합니까?
+- 대체로 가능하지만 빠듯합니다. Q4_K_M 7B 모델은 총 5~6 GB가 필요하고 나머지는 운영체제와 다른 앱이 사용합니다. DEV Community의 한 가이드는 8 GB 기기에서 운영체제와 브라우저에 3~4 GB를 잡습니다(작성자 자체 보고). 다른 앱을 닫고 컨텍스트를 짧게 유지하며, CPU에서는 초당 한 자릿수 토큰을 예상하십시오. GPU 가속 옵션은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAM 가
+- Llama 3.1 8B에는 정확히 얼마의 VRAM이 필요합니까?
+- llama3.1:8b의 Ollama 다운로드는 4.9 GB입니다(Q4_K_M, 2026년 12월 22일 확인). 여기에 4096토큰 f16 KV 캐시 약 0.5 GB(32개 레이어, 8개 KV 헤드, 헤드 차원 128로 계산)와 실행 버퍼를 더합니다. ZAP-Hosting 계산기는 8K 컨텍스트에서 총 6.4 GB(가중치 4.6 GB, 캐시 1.0 GB, 버퍼 0.8 GB)를 제시하므로 약 5.5~6.5 GB를 잡으십시오.
+- 모델이 사용 가능한 VRAM을 넘으면 어떻게 됩니까?
+- Ollama는 모델을 GPU와 시스템 메모리에 나눠 올릴 수 있으며, 이때 ollama ps에 48%/52% CPU/GPU 같은 분할이 표시됩니다. 모델은 계속 실행되지만 생성이 느려지고, Plugable은 이 손실을 크다고 설명하며 흔히 초당 몇 단어에서 한두 단어로 떨어진다고 합니다. 피하려면 더 작은 양자화를 선택하거나 <code>/set parameter num_ctx 2048</code>로 컨텍스트를 줄이십시오.
+- 모든 용도에서 그렇지는 않습니다. 배치 작업, 예약 처리, 비대화형 사용에서는 CPU 전용 생성도 허용할 만하며 GPU 비용을 피할 수 있습니다. 실시간 채팅이나 코딩에서는 GPU나 Apple 실리콘 칩이 토큰을 훨씬 빠르게 생성합니다. 위의 하드웨어를 명시한 속도 예시를 참고하십시오.
+- 7B Q4 모델이 4~5 GB라는 기준은 맞습니까?
+- 가중치만 놓고 보면 맞습니다. Mistral 7B v0.3의 Q4_K_M은 Ollama에서 4.4 GB 다운로드이고, 파라미터 × 0.7은 약 4.9 GB입니다(llama.cpp가 Q4_K_M을 십억 파라미터당 약 0.61 GB로 측정하므로 올림한 기준입니다). 4096토큰 컨텍스트에서 KV 캐시가 약 0.5 GB를 더하므로 총 5~6 GB의 여유 RAM 또는 VRAM을 잡으십시오.
+- 긴 컨텍스트가 쓰는 메모리를 줄이려면 어떻게 합니까?
+- KV 캐시를 양자화하십시오. Ollama FAQ는 q8_0(f16의 약 절반 메모리)과 q4_0(약 4분의 1, 정밀도 손실은 작거나 중간 정도이며 큰 컨텍스트에서 드러날 수 있음)을 소개합니다. 서버를 시작하기 전에 OLLAMA_KV_CACHE_TYPE을 설정하고, Flash Attention이 필요하다는 점에 유의하십시오. num_ctx로 컨텍스트를 줄이면 캐시도 비례해서 줄어듭니다.
+- 30B-A3B 같은 이름은 모델이 3B만큼의 메모리만 필요하다는 뜻입니까?
+- 아닙니다. 전문가 혼합(MoE) 모델은 모든 전문가를 메모리에 둡니다. Qwen3-30B-A3B 모델 카드는 전체 305억 파라미터, 토큰당 활성 33억 파라미터라고 밝히며, Ollama의 qwen3:30b 태그는 19 GB 다운로드입니다. 필요한 메모리는 활성 수가 아니라 전체 수를 따릅니다.
+- [로컬 LLM에는 VRAM이 얼마나 필요합니까?](/ko/prompt-bites/how-much-vram-for-local-llm)
+- [70B 모델의 VRAM 요구사항](/ko/prompt-bites/vram-for-70b-model)
+- [로컬 LLM용 VRAM 전체 가이드](/ko/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B, Qwen 14B, Llama 8B 비교](/ko/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [모델을 빠르게 불러오는 데 알맞은 SSD](/ko/prompt-bites/best-ssd-fast-model-loading)
+- [RAM 2 GB에서 RAG를 실행할 수 있습니까?](/ko/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama 라이브러리: mistral 태그](https://ollama.com/library/mistral/tags)
+- [Ollama 라이브러리: llama3.1 태그](https://ollama.com/library/llama3.1/tags)
+- [Ollama 라이브러리: llama3.2 태그](https://ollama.com/library/llama3.2/tags)
+- [Ollama 라이브러리: qwen2.5 태그](https://ollama.com/library/qwen2.5/tags)
+- [Ollama 라이브러리: qwen3 태그](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json(NousResearch 미러)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B 모델 카드](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167: Apple 실리콘 성능](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM 계산기](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: 로컬 LLM에 RAM이 실제로 얼마나 필요한가(영어)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: 로컬 LLM의 GPU VRAM 요구사항(영어)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple Korea: MacBook Air 기술 사양](https://www.apple.com/kr/macbook-air/specs/)
+
+## 2026-12-22 (vs origin/main)
+- A 7B model at Q4 has 4–5 GB of weights (Mistral 7B: 4.4 GB) and needs 5–6 GB in total with context, in RAM or VRAM. Rule: params × 0.7. PromptQuorum.
+- <strong>A 7B model at Q4 has 4–5 GB of weights (Mistral 7B v0.3 Q4_K_M downloads as 4.4 GB in Ollama) and needs about 5–6 GB of RAM or VRAM in total with a 4K context.</strong> CPU and GPU need the same amount; speed differs.
+- The Quick Rule for CPU and GPU
+- Memory by Quantization Level
+- Context Length Adds Memory
+- When to Choose CPU vs GPU
+- Apple Silicon and Unified Memory
+- A 7B model at Q4 quantization has 4–5 GB of weights (Mistral 7B v0.3 Q4_K_M is a 4.4 GB download in Ollama) and needs roughly 5–6 GB of RAM or VRAM in total with a 4K-token context. Rule of thumb: model parameters in billions × 0.7 = approximate GB at Q4. The exact total depends on model, quantizati
+- 7B Q4_K_M: 4.4 GB file, 5–6 GB with context
+- 7B Q5_K_M: 5.1 GB file, 6–7 GB with context
+- 7B Q8_0: 7.7 GB file, 8–9 GB with context
+- A 7B model at Q4 needs about 5–6 GB of RAM or VRAM: the Mistral 7B v0.3 Q4_K_M file is 4.4 GB, and a 4K-token context adds about 0.5 GB
+- Quick rule: parameter count in billions × 0.7 = approximate GB at Q4; it rounds up from the 0.61 GB per billion parameters that llama.cpp measures for Q4_K_M
+- Context memory grows with length: for Mistral 7B v0.3 with an f16 cache it is about 2.1 GB at 16K tokens and 4.3 GB at 32K, calculated from the model\'s config.json
+- RAM and VRAM needs are the same size; a GPU mainly makes generation faster, and a model that does not fit in VRAM runs partly on the CPU
+- A 7B model at Q4 quantization needs about 5–6 GB of RAM or VRAM in total: roughly 4–5 GB for the weights plus the KV cache for the context window.
+- In plain terms: a 7B Q4 model fits in 8 GB of memory with room to spare, as long as the context stays short and other programs leave some memory free.
+- Total memory is the model file, plus the KV cache for the context, plus runtime buffers. It is the same amount whether it sits in system RAM (CPU-only inference) or in VRAM (GPU inference); what changes is speed. The [ZAP-Hosting VRAM calculator](https://zap-hosting.com/en/tools/pc-peripherals/llm-v
+- Speed depends on memory bandwidth and hardware, not on the amount of memory. In the community benchmark table in [llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B at Q4_0, llama.cpp commit 8e672ef), token generation reaches 21.7 tokens per second on an App
+- The table lists Q4_K_M download sizes of example models from the Ollama library (retrieved on 22 December 2026). They cover the weights only, so add context memory and runtime buffers.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memory by Quantization Level
+- <strong>For Mistral 7B v0.3, the Ollama downloads are 4.4 GB at Q4_K_M, 5.1 GB at Q5_K_M and 7.7 GB at Q8_0, against 14 GB at FP16.</strong> For Llama 3.1 8B the same three quantizations are 4.9 GB, 5.7 GB and 8.5 GB (Ollama tag pages, retrieved on 22 December 2026).
+- A "4-bit" file is larger than parameters × 0.5 bytes because each block of weights also stores scale values: the [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) measures Q4_K_M at 4.89 bits per weight for Llama 3.1 8B (about 0.61 GB per billion
+- Context Length Adds Memory
+- <strong>The KV cache stores keys and values for every token in the context, so it grows linearly with context length and sits on top of the weights.</strong> Its size is 2 × layers × KV heads × head dimension × tokens × bytes per value.
+- According to its [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 has 32 layers, a head dimension of 128 (hidden size 4,096 over 32 attention heads) and 8 key/value heads, so an f16 cache needs 131,072 bytes per token. [Llama 3.1 8B](https://hugg
+- Ollama uses a 4096-token context by default, which is why this page uses 4K as its reference; the [Ollama FAQ](https://docs.ollama.com/faq) explains how to change it. The same FAQ says a q8_0 KV cache (set OLLAMA_KV_CACHE_TYPE=q8_0, needs Flash Attention) uses about half the memory of f16 with a ver
+- Choose CPU-only when you have 16+ GB of system RAM and your tasks are batch or background (overnight document analysis, scheduled summarization). Generation is slower on a CPU, which is acceptable for non-interactive work and avoids GPU costs entirely.
+- Choose a GPU when you need interactive chat or coding, and keep the whole model in VRAM. Run ollama ps and check the Processor column: 100% GPU means the model sits entirely on the GPU, while a split such as 48%/52% CPU/GPU means part of it runs from system memory (Ollama FAQ).
+- Apple Silicon and Unified Memory
+- On a Mac with Apple silicon, the CPU and GPU share one pool of unified memory, so its size takes the place of VRAM. The current [MacBook Air](https://www.apple.com/macbook-air/specs/) with the Apple M5 chip starts at 16 GB of unified memory, with 24 GB or 32 GB as options (Apple specifications, retr
+- Often, but it is tight. A 7B model at Q4_K_M needs about 5–6 GB in total, and the operating system and other apps use the rest; one DEV Community guide counts 3 to 4 GB for the OS and browser on an 8 GB machine (self-reported). Close other apps, keep the context short and expect single-digit tokens 
+- 4.9 GB is the Ollama download for llama3.1:8b (Q4_K_M, retrieved on 22 December 2026). Add about 0.5 GB for a 4096-token f16 KV cache (calculated from 32 layers, 8 KV heads and head dimension 128) plus runtime buffers. The ZAP-Hosting calculator lists 6.4 GB in total at an 8K context (weights 4.6 GB
+- Ollama can split a model between the GPU and system memory; ollama ps then shows a split such as 48%/52% CPU/GPU. The model still runs, but generation slows down, and Plugable describes the penalty as massive, often from several words per second to one or two. To prevent it, choose a smaller quantiz
+- Not for every use case. For batch tasks, scheduled processing or non-interactive use, CPU-only generation is acceptable and avoids GPU costs. For real-time chat or coding, a GPU or an Apple silicon chip generates tokens much faster; see the speed examples above for named hardware.
+- Yes, for the weights alone: Mistral 7B v0.3 at Q4_K_M downloads as 4.4 GB in Ollama, and params × 0.7 gives about 4.9 GB (a rounded-up rule, since llama.cpp measures Q4_K_M at about 0.61 GB per billion parameters). The KV cache adds about 0.5 GB at a 4096-token context, so budget 5–6 GB of free RAM 
+- How can I reduce the memory a long context uses?
+- Quantize the KV cache. The Ollama FAQ lists q8_0 (about half the memory of f16) and q4_0 (about a quarter, with a small-to-medium loss in precision that may show at larger contexts); set OLLAMA_KV_CACHE_TYPE before starting the server, and note that it needs Flash Attention. Shortening the context w
+- Does a name like 30B-A3B mean the model needs only 3B of memory?
+- No. A mixture-of-experts model keeps all its experts in memory. The Qwen3-30B-A3B model card lists 30.5B parameters in total and 3.3B activated per token, and the qwen3:30b tag on Ollama is a 19 GB download, so the memory need follows the total, not the activated count.
+- [How Much VRAM Does a Local LLM Need?](/prompt-bites/how-much-vram-for-local-llm) -- how much VRAM a local LLM needs
+- [VRAM Requirements for a 70B Model](/prompt-bites/vram-for-70b-model) -- VRAM requirements for a 70B model
+- [Complete VRAM Guide for Local LLMs](/local-llms/how-much-vram-local-llm) -- complete VRAM guide for local LLMs
+- [Ollama library: mistral tags](https://ollama.com/library/mistral/tags)
+- [Ollama library: llama3.1 tags](https://ollama.com/library/llama3.1/tags)
+- [Ollama library: llama3.2 tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama library: qwen2.5 tags](https://ollama.com/library/qwen2.5/tags)
+- [Ollama library: qwen3 tags](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json (NousResearch mirror)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B model card](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167: Apple silicon performance](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM calculator](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: how much RAM do you really need to run LLMs locally](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: GPU VRAM requirements for local LLMs](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: MacBook Air technical specifications](https://www.apple.com/macbook-air/specs/)
+- Ein 7B-Modell bei Q4 hat 4–5 GB Gewichte (Mistral 7B: 4,4 GB) und braucht mit Kontext 5–6 GB RAM oder VRAM. Faustregel: Parameter × 0,7. PromptQuorum.
+- Entwickler, die den Hardware-Bedarf lokaler LLMs abschätzen
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Ein 7B-Modell bei Q4 hat 4–5 GB Gewichte (Mistral 7B v0.3 Q4_K_M ist in Ollama ein 4,4-GB-Download) und braucht mit 4K-Kontext insgesamt etwa 5–6 GB RAM oder VRAM.</strong> CPU und GPU brauchen gleich viel; die Geschwindigkeit unterscheidet sich.
+- Die Faustregel für CPU und GPU
+- Speicherbedarf nach Quantisierung
+- Kontextlänge kostet Speicher
+- Wann CPU, wann GPU wählen
+- Apple Silicon und Unified Memory
+- Ein 7B-Modell bei Q4-Quantisierung hat 4–5 GB Gewichte (Mistral 7B v0.3 Q4_K_M ist in Ollama ein 4,4-GB-Download) und braucht mit 4K-Token-Kontext insgesamt etwa 5–6 GB RAM oder VRAM. Daumenregel: Modellparameter in Milliarden × 0,7 = ungefähre GB bei Q4. Der genaue Wert hängt von Modell, Quantisier
+- 7B Q4_K_M: 4,4 GB Datei, 5–6 GB mit Kontext
+- 7B Q5_K_M: 5,1 GB Datei, 6–7 GB mit Kontext
+- 7B Q8_0: 7,7 GB Datei, 8–9 GB mit Kontext
+- Ein 7B-Modell bei Q4 braucht etwa 5–6 GB RAM oder VRAM: Die Datei von Mistral 7B v0.3 Q4_K_M hat 4,4 GB, und ein Kontext von 4K Tokens kommt mit etwa 0,5 GB dazu
+- Faustregel: Parameterzahl in Milliarden × 0,7 = ungefähre GB bei Q4; sie rundet die 0,61 GB je Milliarde Parameter auf, die llama.cpp für Q4_K_M misst
+- Der Kontextspeicher wächst mit der Länge: Bei Mistral 7B v0.3 mit f16-Cache sind es etwa 2,1 GB bei 16K Tokens und 4,3 GB bei 32K, berechnet aus der config.json des Modells
+- RAM und VRAM brauchen gleich viel; eine GPU macht vor allem die Generierung schneller, und ein Modell, das nicht in den VRAM passt, läuft teilweise auf der CPU
+- Ein 7B-Modell bei Q4-Quantisierung braucht insgesamt etwa 5–6 GB RAM oder VRAM: rund 4–5 GB für die Gewichte plus den KV-Cache für das Kontextfenster.
+- Einfach ausgedrückt: Ein 7B-Q4-Modell passt mit Reserve in 8 GB Speicher, solange der Kontext kurz bleibt und andere Programme etwas Speicher frei lassen.
+- Der Gesamtspeicher besteht aus der Modelldatei, dem KV-Cache für den Kontext und den Laufzeitpuffern. Er ist gleich groß, egal ob er im System-RAM (reine CPU-Inferenz) oder im VRAM (GPU-Inferenz) liegt; unterschiedlich ist die Geschwindigkeit. Der [VRAM-Rechner von ZAP-Hosting](https://zap-hosting.c
+- Die Geschwindigkeit hängt von Speicherbandbreite und Hardware ab, nicht von der Speichermenge. In der Community-Benchmarktabelle in [llama.cpp Discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B mit Q4_0, llama.cpp-Commit 8e672ef) erreicht die Token-Generierung 21,7 To
+- Die Tabelle zeigt die Q4_K_M-Downloadgrößen von Beispielmodellen aus der Ollama-Bibliothek (geprüft am 22. Dezember 2026). Sie gelten nur für die Gewichte; Kontextspeicher und Laufzeitpuffer kommen hinzu.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Speicherbedarf nach Quantisierung
+- <strong>Bei Mistral 7B v0.3 sind die Ollama-Downloads 4,4 GB bei Q4_K_M, 5,1 GB bei Q5_K_M und 7,7 GB bei Q8_0, gegenüber 14 GB bei FP16.</strong> Bei Llama 3.1 8B sind es für dieselben drei Quantisierungen 4,9 GB, 5,7 GB und 8,5 GB (Tag-Seiten der Ollama-Bibliothek, geprüft am 22. Dezember 2026).
+- Eine „4-Bit“-Datei ist größer als Parameter × 0,5 Byte, weil jeder Gewichtsblock zusätzlich Skalierungswerte speichert: Das [Quantize-README von llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) misst Q4_K_M bei Llama 3.1 8B mit 4,89 Bit pro Gewicht (etwa 0,61 GB
+- Kontextlänge kostet Speicher
+- <strong>Der KV-Cache speichert Keys und Values für jedes Token im Kontext, wächst daher linear mit der Kontextlänge und kommt zu den Gewichten hinzu.</strong> Seine Größe ist 2 × Schichten × KV-Köpfe × Kopfgröße × Tokens × Bytes pro Wert.
+- Laut [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json) hat Mistral 7B v0.3 32 Schichten, 8 Key/Value-Köpfe und eine Kopfgröße von 128 (Hidden Size 4.096 bei 32 Attention-Köpfen); ein f16-Cache braucht daher 131.072 Byte pro Token. [Llama 3.1 8B](https://huggingfac
+- Ollama verwendet standardmäßig einen Kontext von 4096 Tokens; deshalb dient 4K auf dieser Seite als Referenz. Wie sich das ändern lässt, erklärt die [Ollama-FAQ](https://docs.ollama.com/faq). Dieselbe FAQ nennt für einen q8_0-KV-Cache (OLLAMA_KV_CACHE_TYPE=q8_0 setzen, Flash Attention nötig) etwa de
+- Wählen Sie nur CPU, wenn Sie 16+ GB System-RAM haben und Ihre Aufgaben im Batch- oder Hintergrundmodus laufen (nächtliche Dokumentenanalyse, geplante Zusammenfassungen). Die Generierung ist auf der CPU langsamer, für nicht-interaktive Arbeit ist das akzeptabel und vermeidet GPU-Kosten vollständig.
+- Wählen Sie eine GPU, wenn Sie interaktiven Chat oder Coding benötigen, und halten Sie das gesamte Modell im VRAM. Führen Sie ollama ps aus und prüfen Sie die Spalte „Processor“: 100% GPU bedeutet, dass das Modell vollständig auf der GPU liegt; eine Aufteilung wie 48%/52% CPU/GPU heißt, dass ein Teil
+- Apple Silicon und Unified Memory
+- Bei einem Mac mit Apple Silicon teilen sich CPU und GPU einen gemeinsamen Speicherpool (Unified Memory); seine Größe ersetzt den VRAM. Das aktuelle [MacBook Air](https://www.apple.com/de/macbook-air/specs/) mit dem Apple M5 Chip startet mit 16 GB gemeinsamem Arbeitsspeicher, optional sind 24 GB oder
+- Oft ja, aber es ist knapp. Ein 7B-Modell bei Q4_K_M braucht insgesamt etwa 5–6 GB, den Rest belegen Betriebssystem und andere Apps; ein Leitfaden auf DEV Community rechnet auf einem 8-GB-Rechner mit 3 bis 4 GB für Betriebssystem und Browser (Eigenangabe). Schließen Sie andere Apps, halten Sie den Ko
+- 4,9 GB ist der Ollama-Download für llama3.1:8b (Q4_K_M, geprüft am 22. Dezember 2026). Addieren Sie etwa 0,5 GB für einen f16-KV-Cache bei 4096 Tokens (berechnet aus 32 Schichten, 8 KV-Köpfen und Kopfgröße 128) plus Laufzeitpuffer. Der ZAP-Hosting-Rechner nennt bei 8K Kontext insgesamt 6,4 GB (Gewic
+- Ollama kann ein Modell zwischen GPU und Systemspeicher aufteilen; ollama ps zeigt dann eine Aufteilung wie 48%/52% CPU/GPU. Das Modell läuft weiter, aber die Generierung wird langsamer, und Plugable beschreibt den Einbruch als massiv, oft von mehreren Wörtern pro Sekunde auf eines oder zwei. Um das 
+- Nicht für jeden Anwendungsfall. Für Batch-Aufgaben, geplante Verarbeitung oder nicht-interaktive Nutzung ist die Generierung nur mit CPU akzeptabel und vermeidet GPU-Kosten. Für Echtzeit-Chat oder Coding erzeugen eine GPU oder ein Apple-Silicon-Chip Tokens deutlich schneller; siehe die Geschwindigke
+- Ja, für die Gewichte allein: Mistral 7B v0.3 bei Q4_K_M ist in Ollama ein 4,4-GB-Download, und Parameter × 0,7 ergibt etwa 4,9 GB (eine aufgerundete Regel, da llama.cpp Q4_K_M mit etwa 0,61 GB je Milliarde Parameter misst). Der KV-Cache kommt bei 4096 Tokens Kontext mit etwa 0,5 GB dazu; planen Sie 
+- Wie lässt sich der Speicherbedarf eines langen Kontexts senken?
+- Quantisieren Sie den KV-Cache. Die Ollama-FAQ nennt q8_0 (etwa der halbe Speicher von f16) und q4_0 (etwa ein Viertel, mit geringem bis mittlerem Genauigkeitsverlust, der bei größeren Kontexten auffallen kann); setzen Sie OLLAMA_KV_CACHE_TYPE vor dem Start des Servers, und beachten Sie, dass Flash A
+- Heißt ein Name wie 30B-A3B, dass das Modell nur 3B Speicher braucht?
+- Nein. Ein Mixture-of-Experts-Modell hält alle Experten im Speicher. Die Modellkarte von Qwen3-30B-A3B nennt 30,5B Parameter insgesamt und 3,3B aktivierte je Token, und der Tag qwen3:30b ist in Ollama ein 19-GB-Download; der Speicherbedarf folgt also der Gesamtzahl, nicht der aktivierten.
+- [Wie viel VRAM braucht ein lokales LLM?](/de/prompt-bites/how-much-vram-for-local-llm)
+- [VRAM-Bedarf eines 70B-Modells](/de/prompt-bites/vram-for-70b-model)
+- [Vollständiger VRAM-Leitfaden für lokale LLMs](/de/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B vs Qwen 14B vs Llama 8B Vergleich](/de/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Beste SSD für schnelles Modellladen](/de/prompt-bites/best-ssd-fast-model-loading)
+- [Kann man RAG mit 2 GB RAM ausführen?](/de/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama-Bibliothek: mistral-Tags](https://ollama.com/library/mistral/tags)
+- [Ollama-Bibliothek: llama3.1-Tags](https://ollama.com/library/llama3.1/tags)
+- [Ollama-Bibliothek: llama3.2-Tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama-Bibliothek: qwen2.5-Tags](https://ollama.com/library/qwen2.5/tags)
+- [Ollama-Bibliothek: qwen3-Tags](https://ollama.com/library/qwen3/tags)
+- [Ollama-FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json (Spiegel von NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Modellkarte Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp Quantize-README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp Discussion 4167: Leistung auf Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM-VRAM-Rechner](https://zap-hosting.com/de/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: Wie viel RAM braucht man wirklich für lokale LLMs (englisch)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: GPU-VRAM-Anforderungen für lokale LLMs (englisch)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: Technische Daten MacBook Air](https://www.apple.com/de/macbook-air/specs/)
+- RAM modèle 7B local 2026 | Prompt Bites | PromptQuorum
+- Un modèle 7B en Q4 pèse 4–5 Go (Mistral 7B : 4,4 Go) et demande 5–6 Go au total avec le contexte, en RAM ou VRAM. Règle : params × 0,7. PromptQuorum.
+- Développeurs qui estiment les besoins matériels des LLM locaux
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Un modèle 7B en Q4 pèse 4–5 Go de poids (Mistral 7B v0.3 Q4_K_M : 4,4 Go dans Ollama) et demande environ 5–6 Go de RAM ou de VRAM avec un contexte de 4K.</strong> CPU et GPU ont besoin de la même quantité ; seule la vitesse change.
+- La règle rapide pour CPU et GPU
+- Mémoire selon la quantification
+- La longueur de contexte ajoute de la mémoire
+- Apple Silicon et mémoire unifiée
+- Un modèle 7B en quantification Q4 pèse 4–5 Go de poids (Mistral 7B v0.3 Q4_K_M se télécharge en 4,4 Go dans Ollama) et demande environ 5–6 Go de RAM ou de VRAM au total avec un contexte de 4K tokens. Règle pratique : paramètres du modèle en milliards × 0,7 = Go approximatifs en Q4. Le total exact dé
+- 7B Q4_K_M : fichier de 4,4 Go, 5–6 Go avec le contexte
+- 7B Q5_K_M : fichier de 5,1 Go, 6–7 Go avec le contexte
+- 7B Q8_0 : fichier de 7,7 Go, 8–9 Go avec le contexte
+- Un modèle 7B en Q4 demande environ 5–6 Go de RAM ou de VRAM : le fichier Mistral 7B v0.3 Q4_K_M pèse 4,4 Go, et un contexte de 4K tokens ajoute environ 0,5 Go
+- Règle rapide : nombre de paramètres en milliards × 0,7 = Go approximatifs en Q4 ; c’est un arrondi supérieur des 0,61 Go par milliard de paramètres que llama.cpp mesure pour Q4_K_M
+- La mémoire de contexte croît avec la longueur : pour Mistral 7B v0.3 avec un cache f16, environ 2,1 Go à 16K tokens et 4,3 Go à 32K, calculés d’après le config.json du modèle
+- Les besoins en RAM et en VRAM sont identiques ; un GPU accélère surtout la génération, et un modèle qui ne tient pas en VRAM s’exécute en partie sur le CPU
+- Un modèle 7B en quantification Q4 demande environ 5–6 Go de RAM ou de VRAM au total : environ 4–5 Go pour les poids, plus le cache KV de la fenêtre de contexte.
+- En clair : un modèle 7B en Q4 tient dans 8 Go de mémoire avec de la marge, tant que le contexte reste court et que les autres programmes laissent un peu de mémoire libre.
+- La mémoire totale est le fichier du modèle, plus le cache KV du contexte, plus les tampons d’exécution. Elle est identique qu’elle se trouve en RAM système (inférence CPU seule) ou en VRAM (inférence GPU) ; c’est la vitesse qui change. Le [calculateur de VRAM de ZAP-Hosting](https://zap-hosting.com/
+- La vitesse dépend de la bande passante mémoire et du matériel, pas de la quantité de mémoire. Dans le tableau de benchmarks communautaire de la [discussion 4167 de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B en Q4_0, commit llama.cpp 8e672ef), la génération de tokens
+- Le tableau liste les tailles de téléchargement Q4_K_M de modèles exemples de la bibliothèque Ollama (vérifiées le 22 décembre 2026). Elles ne couvrent que les poids : ajoutez la mémoire de contexte et les tampons d’exécution.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Mémoire selon la quantification
+- <strong>Pour Mistral 7B v0.3, les téléchargements Ollama pèsent 4,4 Go en Q4_K_M, 5,1 Go en Q5_K_M et 7,7 Go en Q8_0, contre 14 Go en FP16.</strong> Pour Llama 3.1 8B, les trois mêmes quantifications pèsent 4,9 Go, 5,7 Go et 8,5 Go (pages de tags de la bibliothèque Ollama, vérifiées le 22 décembre 2
+- Un fichier « 4 bits » est plus gros que paramètres × 0,5 octet, car chaque bloc de poids stocke aussi des valeurs d’échelle : le [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mesure Q4_K_M à 4,89 bits par poids sur Llama 3.1 8B (environ
+- La longueur de contexte ajoute de la mémoire
+- <strong>Le cache KV stocke les clés et les valeurs de chaque token du contexte ; il croît donc linéairement avec la longueur de contexte et s’ajoute aux poids.</strong> Sa taille est 2 × couches × têtes KV × dimension de tête × tokens × octets par valeur.
+- Selon son [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 a 32 couches, 8 têtes clé/valeur et une dimension de tête de 128 (taille cachée 4 096 pour 32 têtes d’attention) ; un cache f16 demande donc 131 072 octets par token. [Llama 3.1 8B](https
+- Ollama utilise par défaut un contexte de 4096 tokens, d’où la référence à 4K sur cette page ; la [FAQ d’Ollama](https://docs.ollama.com/faq) explique comment le modifier. Cette même FAQ indique qu’un cache KV q8_0 (OLLAMA_KV_CACHE_TYPE=q8_0, Flash Attention requis) utilise environ la moitié de la mé
+- Choisissez le CPU seul si vous disposez de 16+ Go de RAM système et que vos tâches sont en lot ou en arrière-plan (analyse de documents de nuit, résumés planifiés). La génération est plus lente sur un CPU, ce qui reste acceptable pour un travail non interactif et évite tout coût de GPU.
+- Choisissez un GPU pour le chat ou le code interactifs, et gardez tout le modèle en VRAM. Lancez ollama ps et regardez la colonne Processor : 100% GPU signifie que le modèle est entièrement sur le GPU, tandis qu’une répartition comme 48%/52% CPU/GPU signifie qu’une partie s’exécute depuis la mémoire 
+- Pour le détail complet de la VRAM par niveau de GPU, voir <a href="/fr/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">de combien de VRAM un LLM local a besoin</a>. Pour la référence matérielle complète, voir le <a href="/fr/local-llms/how-much-vram-local-llm" class="t
+- Apple Silicon et mémoire unifiée
+- Sur un Mac avec puce Apple, le CPU et le GPU partagent un même pool de mémoire unifiée, dont la taille remplace la VRAM. Le [MacBook Air](https://www.apple.com/fr/macbook-air/specs/) actuel avec la puce Apple M5 démarre à 16 Go de mémoire unifiée, avec 24 Go ou 32 Go en option (caractéristiques Appl
+- 8 Go de RAM système suffisent-ils pour exécuter un modèle 7B sans GPU ?
+- Souvent, mais c’est juste. Un modèle 7B en Q4_K_M demande environ 5–6 Go au total, et le système d’exploitation et les autres applications utilisent le reste ; un guide de DEV Community compte 3 à 4 Go pour le système et le navigateur sur une machine de 8 Go (donnée déclarée par l’auteur). Fermez le
+- De combien de VRAM Llama 3.1 8B a-t-il besoin exactement ?
+- 4,9 Go est le téléchargement Ollama de llama3.1:8b (Q4_K_M, vérifié le 22 décembre 2026). Ajoutez environ 0,5 Go pour un cache KV f16 de 4096 tokens (calculé à partir de 32 couches, 8 têtes KV et une dimension de tête de 128), plus les tampons d’exécution. Le calculateur de ZAP-Hosting indique 6,4 G
+- Que se passe-t-il quand un modèle dépasse la VRAM disponible ?
+- Ollama peut répartir un modèle entre le GPU et la mémoire système ; ollama ps affiche alors une répartition comme 48%/52% CPU/GPU. Le modèle s’exécute toujours, mais la génération ralentit, et Plugable décrit la pénalité comme massive, souvent de plusieurs mots par seconde à un ou deux. Pour l’évite
+- Pas pour tous les usages. Pour les tâches en lot, le traitement planifié ou l’usage non interactif, la génération sur CPU seul est acceptable et évite les coûts de GPU. Pour le chat ou le code en temps réel, un GPU ou une puce Apple génère les tokens bien plus vite ; voir les exemples de vitesse ave
+- La règle de 4–5 Go pour un modèle 7B en Q4 est-elle correcte ?
+- Oui, pour les poids seuls : Mistral 7B v0.3 en Q4_K_M se télécharge en 4,4 Go dans Ollama, et params × 0,7 donne environ 4,9 Go (une règle arrondie vers le haut, car llama.cpp mesure Q4_K_M à environ 0,61 Go par milliard de paramètres). Le cache KV ajoute environ 0,5 Go avec un contexte de 4096 toke
+- Comment réduire la mémoire qu’utilise un long contexte ?
+- Quantifiez le cache KV. La FAQ d’Ollama cite q8_0 (environ la moitié de la mémoire de f16) et q4_0 (environ un quart, avec une perte de précision faible à moyenne qui peut se voir sur de grands contextes) ; définissez OLLAMA_KV_CACHE_TYPE avant de démarrer le serveur, et notez que Flash Attention es
+- Un nom comme 30B-A3B signifie-t-il que le modèle n’a besoin que de 3B de mémoire ?
+- Non. Un modèle à mélange d’experts garde tous ses experts en mémoire. La fiche du modèle Qwen3-30B-A3B indique 30,5B paramètres au total et 3,3B activés par token, et le tag qwen3:30b d’Ollama est un téléchargement de 19 Go ; le besoin en mémoire suit donc le total, pas le nombre de paramètres activ
+- [De combien de VRAM un LLM local a-t-il besoin ?](/fr/prompt-bites/how-much-vram-for-local-llm)
+- [VRAM requise pour un modèle 70B](/fr/prompt-bites/vram-for-70b-model)
+- [Guide complet de la VRAM pour les LLM locaux](/fr/local-llms/how-much-vram-local-llm)
+- [Comparatif Mistral Small 24B, Qwen 14B et Llama 8B](/fr/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Meilleur SSD pour charger vite les modèles](/fr/prompt-bites/best-ssd-fast-model-loading)
+- [Peut-on exécuter du RAG avec 2 Go de RAM ?](/fr/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Bibliothèque Ollama : tags mistral](https://ollama.com/library/mistral/tags)
+- [Bibliothèque Ollama : tags llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Bibliothèque Ollama : tags llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Bibliothèque Ollama : tags qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Bibliothèque Ollama : tags qwen3](https://ollama.com/library/qwen3/tags)
+- [FAQ d’Ollama](https://docs.ollama.com/faq)
+- [config.json de Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json de Llama 3.1 8B (miroir NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Fiche du modèle Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discussion 4167 de llama.cpp : performances sur Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculateur de VRAM LLM de ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community : de combien de RAM avez-vous vraiment besoin pour les LLM locaux (en anglais)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable : besoins en VRAM des GPU pour les LLM locaux (en anglais)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple : caractéristiques techniques du MacBook Air](https://www.apple.com/fr/macbook-air/specs/)
+- 7BのRAMとVRAM 2026 | PromptQuorum
+- Q4の7Bモデルは重みが4〜5 GB（Mistral 7Bは4.4 GB）で、コンテキスト込みでRAMまたはVRAM合計5〜6 GB必要です。目安：パラメータ数×0.7。PromptQuorum。
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4の7Bモデルは重みが4〜5 GB（Mistral 7B v0.3 Q4_K_MはOllamaで4.4 GBのダウンロード）で、4Kコンテキストを含めると合計でRAMまたはVRAM約5〜6 GB必要です。</strong>CPUでもGPUでも必要量は同じで、違うのは速度です。
+- Q4量子化の7Bモデルは重みが4〜5 GB（Mistral 7B v0.3 Q4_K_MはOllamaで4.4 GBのダウンロード）で、4Kトークンのコンテキストを含めると合計でRAMまたはVRAM約5〜6 GB必要です。目安は「パラメータ数（十億）× 0.7 = Q4でのおよそのGB」です。正確な合計はモデル、量子化、コンテキスト長、実行環境によって変わります。
+- 7B Q4_K_M：ファイル4.4 GB、コンテキスト込みで5〜6 GB
+- 7B Q5_K_M：ファイル5.1 GB、コンテキスト込みで6〜7 GB
+- 7B Q8_0：ファイル7.7 GB、コンテキスト込みで8〜9 GB
+- Q4の7Bモデルに必要なRAMまたはVRAMは約5〜6 GBです。Mistral 7B v0.3 Q4_K_Mのファイルは4.4 GBで、4Kトークンのコンテキストが約0.5 GB加わります
+- 目安：パラメータ数（十億）× 0.7 = Q4でのおよそのGB。llama.cppがQ4_K_Mで測定している十億パラメータあたり0.61 GBを切り上げた値です
+- コンテキスト用メモリは長さに応じて増えます。f16キャッシュのMistral 7B v0.3では、モデルのconfig.jsonから計算して16Kトークンで約2.1 GB、32Kで約4.3 GBです
+- RAMとVRAMの必要量は同じ大きさです。GPUは主に生成を速くし、VRAMに収まらないモデルは一部がCPUで動きます
+- Q4量子化の7Bモデルは、重みの約4〜5 GBにコンテキストウィンドウ分のKVキャッシュを加えて、合計でRAMまたはVRAM約5〜6 GB必要です。
+- 簡単に言うと、7BのQ4モデルは、コンテキストが短く他のプログラムがメモリを少し空けていれば、8 GBのメモリに余裕を持って収まります。
+- 必要なメモリの合計は、モデルファイル、コンテキスト用のKVキャッシュ、実行時バッファの和です。システムRAM（CPUのみの推論）にあってもVRAM（GPU推論）にあっても量は同じで、変わるのは速度です。[ZAP-HostingのVRAM計算ツール](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)はこの計算を示しており、実行時バッファとして約0.5 GBに重みの5 %を加え、Llama 3.1 8BのQ4_K_M・8Kコンテキストで6.4 GBとしています。
+- 速度を決めるのはメモリ容量ではなく、メモリ帯域とハードウェアです。[llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)のコミュニティ製ベンチマーク表（LLaMA 7B Q4_0、llama.cppコミット8e672ef）では、トークン生成はGPU 8コアのApple M2で毎秒21.7トークン、GPU 10コアのM4で24.1トークンです。CPUのみの推論については、[DEV Communityのガイド](https://dev.to/pavelespitia/how-much-r
+- 表はOllamaライブラリにある例のモデルのQ4_K_Mダウンロードサイズです（2026年12月22日に確認）。重みだけの値なので、コンテキスト用メモリと実行時バッファを加えてください。
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3のOllamaダウンロードは、Q4_K_Mで4.4 GB、Q5_K_Mで5.1 GB、Q8_0で7.7 GBで、FP16の14 GBと比べて小さくなります。</strong>Llama 3.1 8Bでは、同じ3つの量子化で4.9 GB、5.7 GB、8.5 GBです（Ollamaライブラリのタグページ、2026年12月22日に確認）。
+- 「4ビット」のファイルがパラメータ数×0.5バイトより大きいのは、重みのブロックごとにスケール値も保存するためです。[llama.cppのquantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)は、Llama 3.1 8BでQ4_K_Mを1重みあたり4.89ビット（十億パラメータあたり約0.61 GB）、Q5_K_Mを5.70ビット、Q8_0を8.50ビットと測定しています。表の合計はPromptQuorumによる見積もり（ファイル、4Kトークンのf16 KVキャッシ
+- <strong>KVキャッシュはコンテキスト内の全トークンのキーと値を保存するため、コンテキスト長に比例して増え、重みに上乗せされます。</strong>サイズは「2 × 層数 × KVヘッド数 × ヘッド次元 × トークン数 × 1値あたりのバイト数」です。
+- [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)によると、Mistral 7B v0.3は32層、キー／バリューヘッド8個、ヘッド次元128（隠れ層サイズ4,096、アテンションヘッド32個）なので、f16キャッシュは1トークンあたり131,072バイトです。[Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)（NousResearchのミラーの
+- Ollamaの既定のコンテキストは4096トークンで、このページが4Kを基準にしているのはそのためです。変更方法は[OllamaのFAQ](https://docs.ollama.com/faq)にあります。同じFAQによると、q8_0のKVキャッシュ（OLLAMA_KV_CACHE_TYPE=q8_0を設定、Flash Attentionが必要）はf16の約半分のメモリで済み、精度の低下はごくわずかです。ただしQwen2などは精度がより下がる場合があるとされています。
+- システムRAMが16 GB以上あり、処理がバッチやバックグラウンド（夜間の文書解析、定期的な要約）なら、CPUのみで十分です。CPUでは生成が遅くなりますが、対話を伴わない作業なら許容でき、GPUの費用もかかりません。
+- 対話型のチャットやコーディングにはGPUを選び、モデル全体をVRAMに収めてください。ollama psを実行してProcessor列を確認します。100% GPUはモデルが完全にGPU上にあることを、48%/52% CPU/GPUのような表示は一部がシステムメモリから動いていることを意味します（OllamaのFAQ）。
+- GPU階層別のVRAMの詳細は<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">ローカルLLMに必要なVRAM</a>を、ハードウェアの完全なリファレンスは<a href="/ja/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">ローカルLLM向けVRAMの完全ガイド</a>をご覧ください。
+- Apple siliconを搭載したMacでは、CPUとGPUが1つのユニファイドメモリを共有し、その容量がVRAMの代わりになります。Apple M5チップ搭載の現行[MacBook Air](https://www.apple.com/jp/macbook-air/specs/)は、Apple Japanの仕様ページによるとユニファイドメモリ16 GBからで、24 GBまたは32 GBを選べます（2026年12月22日に確認）。7BのQ4モデルは余裕を持って収まりますが、macOSや他のアプリも同じメモリを使うため、余裕を残してください。
+- GPUなしで7Bモデルを動かすには、システムRAM 8 GBで足りますか？
+- 足りることが多いものの、余裕はありません。Q4_K_Mの7Bモデルは合計で約5〜6 GB必要で、残りをOSと他のアプリが使います。DEV Communityのガイドは8 GBのマシンでOSとブラウザに3〜4 GBを見込んでいます（筆者の自己申告）。他のアプリを閉じ、コンテキストを短くし、CPUでは毎秒1桁のトークンを想定してください。GPUで高速化する選択肢は<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAMガイド</a>をご覧ください。
+- llama3.1:8bのOllamaダウンロードは4.9 GBです（Q4_K_M、2026年12月22日に確認）。これに、4096トークンのf16 KVキャッシュ約0.5 GB（32層、KVヘッド8個、ヘッド次元128から計算）と実行時バッファを加えます。ZAP-Hostingの計算ツールは8Kコンテキストで合計6.4 GB（重み4.6 GB、キャッシュ1.0 GB、バッファ0.8 GB）としているので、およそ5.5〜6.5 GBを見込んでください。
+- Ollamaはモデルを分割して、GPUとシステムメモリの両方に載せられます。その場合、ollama psには48%/52% CPU/GPUのような分割が表示されます。モデルは動き続けますが生成は遅くなり、Plugableはこの低下を「大きく、多くの場合は毎秒数語から1〜2語まで落ちる」と述べています。避けるには、より小さい量子化を選ぶか、<code>/set parameter num_ctx 2048</code>でコンテキストを減らしてください。
+- すべての用途でそうとは限りません。バッチ処理、定期実行、対話を伴わない用途では、CPUのみの生成でも許容でき、GPUの費用がかかりません。リアルタイムのチャットやコーディングでは、GPUやApple siliconチップのほうがはるかに速くトークンを生成します。上のハードウェア名つきの速度の例をご覧ください。
+- 7BのQ4モデルは4〜5 GBという目安は正しいですか？
+- 重みだけなら正しいです。Mistral 7B v0.3のQ4_K_MはOllamaで4.4 GBのダウンロードで、パラメータ数×0.7では約4.9 GBになります（llama.cppがQ4_K_Mを十億パラメータあたり約0.61 GBと測定しているため、切り上げた目安です）。4096トークンのコンテキストではKVキャッシュが約0.5 GB加わるので、合計で空きRAMまたはVRAM 5〜6 GBを見込んでください。
+- 長いコンテキストで使うメモリを減らすにはどうすればよいですか？
+- KVキャッシュを量子化します。OllamaのFAQにはq8_0（f16の約半分のメモリ）とq4_0（約4分の1。精度の低下は小〜中程度で、大きなコンテキストでは目立つことがあります）が挙げられています。サーバーの起動前にOLLAMA_KV_CACHE_TYPEを設定し、Flash Attentionが必要な点に注意してください。num_ctxでコンテキストを短くしても、キャッシュは比例して小さくなります。
+- 30B-A3Bのような名前は、メモリが3B分で済むという意味ですか？
+- いいえ。Mixture-of-Expertsモデルはすべてのエキスパートをメモリに保持します。Qwen3-30B-A3Bのモデルカードは、合計305億パラメータ、トークンごとの有効パラメータ33億と記載しており、Ollamaのqwen3:30bタグは19 GBのダウンロードです。メモリの必要量は有効パラメータ数ではなく、合計に従います。
+- [ローカルLLMに必要なVRAMはどれくらいですか？](/ja/prompt-bites/how-much-vram-for-local-llm)
+- [70Bモデルに必要なVRAM](/ja/prompt-bites/vram-for-70b-model)
+- [ローカルLLM向けVRAMの完全ガイド](/ja/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B、Qwen 14B、Llama 8Bの比較](/ja/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [モデルの高速読み込みに向くSSD](/ja/prompt-bites/best-ssd-fast-model-loading)
+- [RAM 2 GBでRAGは動かせますか？](/ja/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollamaライブラリ：mistralのタグ](https://ollama.com/library/mistral/tags)
+- [Ollamaライブラリ：llama3.1のタグ](https://ollama.com/library/llama3.1/tags)
+- [Ollamaライブラリ：llama3.2のタグ](https://ollama.com/library/llama3.2/tags)
+- [Ollamaライブラリ：qwen2.5のタグ](https://ollama.com/library/qwen2.5/tags)
+- [Ollamaライブラリ：qwen3のタグ](https://ollama.com/library/qwen3/tags)
+- [OllamaのFAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3のconfig.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8Bのconfig.json（NousResearchのミラー）](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3Bのモデルカード](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cppのquantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167：Apple siliconでの性能](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM計算ツール](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community：ローカルLLMに本当に必要なRAM（英語）](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable：ローカルLLMのGPU VRAM要件（英語）](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple Japan：MacBook Airの技術仕様](https://www.apple.com/jp/macbook-air/specs/)
+- 7B模型RAM与显存需求 2026 | PromptQuorum
+- Q4量化的7B模型权重约4–5 GB（Mistral 7B为4.4 GB），含上下文共需5–6 GB内存或显存。规则：参数量×0.7。PromptQuorum解答。
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4量化的7B模型权重约4–5 GB（Mistral 7B v0.3 Q4_K_M在Ollama中下载为4.4 GB），含4K上下文后，内存（RAM）或显存（VRAM）合计约需5–6 GB。</strong>CPU和GPU所需容量相同，区别在速度。
+- Q4量化的7B模型权重约4–5 GB（Mistral 7B v0.3 Q4_K_M在Ollama中下载为4.4 GB），含4K token上下文后，内存（RAM）或显存（VRAM）合计约需5–6 GB。经验规则：模型参数量（十亿）× 0.7 = Q4下的大致GB数。确切总量取决于模型、量化、上下文长度和运行环境。
+- 7B Q4_K_M：文件4.4 GB，含上下文5–6 GB
+- 7B Q5_K_M：文件5.1 GB，含上下文6–7 GB
+- 7B Q8_0：文件7.7 GB，含上下文8–9 GB
+- Q4量化的7B模型约需5–6 GB内存或显存：Mistral 7B v0.3 Q4_K_M文件为4.4 GB，4K token上下文再增加约0.5 GB
+- 快速规则：参数量（十亿）× 0.7 = Q4下的大致GB数；这是对llama.cpp测得的Q4_K_M每十亿参数约0.61 GB的向上取整
+- 上下文内存随长度增长：Mistral 7B v0.3在f16缓存下，16K token约2.1 GB，32K约4.3 GB，由模型的config.json计算得出
+- 内存和显存的需求量相同；GPU主要让生成更快，装不进显存的模型会有一部分在CPU上运行
+- Q4量化的7B模型合计约需5–6 GB内存或显存：权重约4–5 GB，再加上上下文窗口的KV缓存。
+- 通俗地说：只要上下文不长，且其他程序留出一些内存，7B的Q4模型可以在8 GB内存中留有余量地运行。
+- 总内存等于模型文件、上下文的KV缓存和运行时缓冲区之和。无论放在系统内存（纯CPU推理）还是显存（GPU推理），容量都一样，区别在于速度。[ZAP-Hosting的显存计算器](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)展示了这一算法：运行时缓冲区按约0.5 GB加权重的5 %计算，并给出Llama 3.1 8B在Q4_K_M、8K上下文下为6.4 GB。
+- 速度取决于内存带宽和硬件，而不是内存容量。在[llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)的社区基准表中（LLaMA 7B Q4_0，llama.cpp提交8e672ef），token生成速度在8核GPU的Apple M2上为每秒21.7个token，在10核GPU的M4上为24.1个。关于纯CPU推理，一篇[DEV Community指南](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-
+- 下表列出Ollama库中示例模型的Q4_K_M下载大小（2026年12月22日核对）。它们只包含权重，还需加上上下文内存和运行时缓冲区。
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3在Ollama中的下载大小为：Q4_K_M 4.4 GB，Q5_K_M 5.1 GB，Q8_0 7.7 GB，而FP16为14 GB。</strong>Llama 3.1 8B的同样三种量化分别为4.9 GB、5.7 GB和8.5 GB（Ollama库标签页，2026年12月22日核对）。
+- “4位”文件比参数量×0.5字节更大，因为每个权重块还要存储缩放值：[llama.cpp的quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)在Llama 3.1 8B上测得Q4_K_M为每权重4.89位（约每十亿参数0.61 GB），Q5_K_M为5.70位，Q8_0为8.50位。表中的总量是PromptQuorum的估算（文件，加上4K token的f16 KV缓存约0.5 GB，再加运行时缓冲区），不是实测值。
+- <strong>KV缓存保存上下文中每个token的键和值，因此随上下文长度线性增长，叠加在权重之上。</strong>其大小为 2 × 层数 × KV头数 × 头维度 × token数 × 每个值的字节数。
+- 根据[config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)，Mistral 7B v0.3有32层、8个键/值头、头维度128（隐藏层大小4,096，32个注意力头），因此f16缓存每个token需要131,072字节。[Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)（NousResearch镜像的配置）的层数和头数相同。下表是PromptQuor
+- Ollama默认使用4096 token的上下文，因此本页以4K为基准；修改方法见[Ollama FAQ](https://docs.ollama.com/faq)。该FAQ还指出，q8_0的KV缓存（设置OLLAMA_KV_CACHE_TYPE=q8_0，需要Flash Attention）占用的内存约为f16的一半，精度损失很小，但某些模型（例如Qwen2）的精度损失可能更大。
+- 如果系统内存有16 GB以上，且任务是批处理或后台运行（夜间文档分析、定时摘要），可以只用CPU。CPU上生成较慢，但对非交互式工作可以接受，并且完全省去GPU成本。
+- 需要交互式聊天或编程时选择GPU，并让整个模型放入显存。运行ollama ps并查看Processor列：100% GPU表示模型完全在GPU上；48%/52% CPU/GPU这样的拆分表示一部分从系统内存中运行（Ollama FAQ）。
+- 按GPU档位划分的完整显存说明，请参阅<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">本地LLM需要多少显存</a>。完整的硬件参考，请参阅<a href="/zh/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">本地LLM显存完整指南</a>。
+- 在搭载Apple芯片的Mac上，CPU和GPU共享同一块统一内存，其容量就相当于显存。搭载Apple M5芯片的当前[MacBook Air](https://www.apple.com/macbook-air/specs/)起步为16 GB统一内存，可选24 GB或32 GB（Apple规格页，2026年12月22日核对）。7B的Q4模型可以在其中留有余量地运行，但macOS和其他应用使用的是同一块内存，请预留空间。
+- 通常够，但很紧张。Q4_K_M的7B模型合计约需5–6 GB，其余由操作系统和其他应用占用；一篇DEV Community指南在8 GB机器上为系统和浏览器预留3到4 GB（作者自述）。请关闭其他应用，保持较短的上下文，并预期CPU上每秒只有个位数的token。GPU加速方案见<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">显存指南</a>。
+- llama3.1:8b在Ollama中的下载大小为4.9 GB（Q4_K_M，2026年12月22日核对）。再加上4096 token的f16 KV缓存约0.5 GB（由32层、8个KV头、头维度128算出）和运行时缓冲区。ZAP-Hosting计算器在8K上下文下给出合计6.4 GB（权重4.6 GB、缓存1.0 GB、缓冲区0.8 GB），因此可预留约5.5–6.5 GB。
+- Ollama可以把模型拆分到GPU和系统内存；此时ollama ps会显示48%/52% CPU/GPU这样的拆分。模型仍能运行，但生成会变慢，Plugable称这种下降幅度很大，常常从每秒几个词降到一两个词。要避免这种情况，可选更小的量化，或用<code>/set parameter num_ctx 2048</code>缩小上下文。
+- 并非所有场景都是如此。对批处理、定时处理或非交互式使用，纯CPU生成可以接受，并省去GPU成本。对实时聊天或编程，GPU或Apple芯片生成token要快得多；参见上文标明硬件的速度示例。
+- 仅就权重而言是正确的：Mistral 7B v0.3的Q4_K_M在Ollama中下载为4.4 GB，而参数量×0.7约为4.9 GB（这是向上取整的规则，因为llama.cpp测得Q4_K_M约为每十亿参数0.61 GB）。在4096 token上下文下KV缓存再增加约0.5 GB，因此合计请预留5–6 GB的空闲内存或显存。
+- 量化KV缓存。Ollama FAQ列出了q8_0（约为f16内存的一半）和q4_0（约四分之一，精度损失为小到中等，上下文较大时可能显现）；请在启动服务器前设置OLLAMA_KV_CACHE_TYPE，并注意需要Flash Attention。用num_ctx缩短上下文，也会按比例减小缓存。
+- 像30B-A3B这样的名称，是否表示模型只需要3B的内存？
+- 不是。混合专家模型会把所有专家都保留在内存中。Qwen3-30B-A3B的模型卡写明总参数305亿、每个token激活33亿，Ollama上的qwen3:30b标签下载大小为19 GB，因此内存需求取决于总参数量，而不是激活参数量。
+- [本地LLM需要多少显存？](/zh/prompt-bites/how-much-vram-for-local-llm)
+- [70B模型的显存需求](/zh/prompt-bites/vram-for-70b-model)
+- [本地LLM显存完整指南](/zh/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B、Qwen 14B与Llama 8B对比](/zh/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [适合快速加载模型的SSD](/zh/prompt-bites/best-ssd-fast-model-loading)
+- [2 GB内存能运行RAG吗？](/zh/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama库：mistral标签](https://ollama.com/library/mistral/tags)
+- [Ollama库：llama3.1标签](https://ollama.com/library/llama3.1/tags)
+- [Ollama库：llama3.2标签](https://ollama.com/library/llama3.2/tags)
+- [Ollama库：qwen2.5标签](https://ollama.com/library/qwen2.5/tags)
+- [Ollama库：qwen3标签](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json（NousResearch镜像）](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B模型卡](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167：Apple芯片性能](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM显存计算器](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community：本地运行LLM到底需要多少内存（英文）](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable：本地LLM的GPU显存需求（英文）](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple：MacBook Air技术规格（美国页面，英文）](https://www.apple.com/macbook-air/specs/)
+- RAM para modelos 7B locales en 2026 | PromptQuorum
+- Un modelo 7B en Q4 pesa 4–5 GB (Mistral 7B: 4,4 GB) y necesita 5–6 GB en total con contexto, en RAM o VRAM. Regla: params × 0,7. PromptQuorum.
+- Desarrolladores que estiman los requisitos de hardware de los LLM locales
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Un modelo 7B en Q4 tiene 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M se descarga como 4,4 GB en Ollama) y necesita unos 5–6 GB de RAM o VRAM en total con un contexto de 4K.</strong> CPU y GPU necesitan lo mismo; cambia la velocidad.
+- La regla rápida para CPU y GPU
+- Memoria según la cuantización
+- La longitud de contexto añade memoria
+- Apple Silicon y memoria unificada
+- Un modelo 7B con cuantización Q4 tiene 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M se descarga como 4,4 GB en Ollama) y necesita unos 5–6 GB de RAM o VRAM en total con un contexto de 4K tokens. Regla práctica: parámetros del modelo en miles de millones × 0,7 = GB aproximados en Q4. El total exacto depen
+- 7B Q4_K_M: archivo de 4,4 GB, 5–6 GB con contexto
+- 7B Q5_K_M: archivo de 5,1 GB, 6–7 GB con contexto
+- 7B Q8_0: archivo de 7,7 GB, 8–9 GB con contexto
+- Un modelo 7B en Q4 necesita unos 5–6 GB de RAM o VRAM: el archivo Mistral 7B v0.3 Q4_K_M pesa 4,4 GB, y un contexto de 4K tokens añade unos 0,5 GB
+- Regla rápida: parámetros en miles de millones × 0,7 = GB aproximados en Q4; redondea hacia arriba los 0,61 GB por cada mil millones de parámetros que mide llama.cpp para Q4_K_M
+- La memoria de contexto crece con la longitud: para Mistral 7B v0.3 con caché f16 son unos 2,1 GB con 16K tokens y 4,3 GB con 32K, calculados a partir del config.json del modelo
+- Las necesidades de RAM y de VRAM son del mismo tamaño; una GPU sobre todo acelera la generación, y un modelo que no cabe en la VRAM se ejecuta en parte en la CPU
+- Un modelo 7B con cuantización Q4 necesita en total unos 5–6 GB de RAM o VRAM: unos 4–5 GB para los pesos más la caché KV de la ventana de contexto.
+- En palabras sencillas: un modelo 7B en Q4 cabe con holgura en 8 GB de memoria, siempre que el contexto sea corto y otros programas dejen algo de memoria libre.
+- La memoria total es el archivo del modelo, más la caché KV del contexto, más los búferes de ejecución. Es la misma cantidad si está en la RAM del sistema (inferencia solo con CPU) o en la VRAM (inferencia con GPU); lo que cambia es la velocidad. La [calculadora de VRAM de ZAP-Hosting](https://zap-ho
+- La velocidad depende del ancho de banda de memoria y del hardware, no de la cantidad de memoria. En la tabla comunitaria de la [discusión 4167 de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B en Q4_0, commit 8e672ef de llama.cpp), la generación de tokens llega a 21,7 t
+- La tabla recoge los tamaños de descarga Q4_K_M de modelos de ejemplo de la biblioteca de Ollama (comprobados el 22 de diciembre de 2026). Solo incluyen los pesos: suma la memoria de contexto y los búferes de ejecución.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memoria según la cuantización
+- <strong>En Mistral 7B v0.3, las descargas de Ollama son de 4,4 GB en Q4_K_M, 5,1 GB en Q5_K_M y 7,7 GB en Q8_0, frente a 14 GB en FP16.</strong> En Llama 3.1 8B, las mismas tres cuantizaciones son 4,9 GB, 5,7 GB y 8,5 GB (páginas de etiquetas de la biblioteca de Ollama, comprobadas el 22 de diciembr
+- Un archivo de «4 bits» es mayor que parámetros × 0,5 bytes porque cada bloque de pesos guarda también valores de escala: el [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mide Q4_K_M en 4,89 bits por peso en Llama 3.1 8B (unos 0,61 GB po
+- La longitud de contexto añade memoria
+- <strong>La caché KV guarda las claves y los valores de cada token del contexto, así que crece de forma lineal con la longitud de contexto y se suma a los pesos.</strong> Su tamaño es 2 × capas × cabezas KV × dimensión de cabeza × tokens × bytes por valor.
+- Según su [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 tiene 32 capas, 8 cabezas de clave/valor y una dimensión de cabeza de 128 (tamaño oculto de 4.096 con 32 cabezas de atención), de modo que una caché f16 necesita 131.072 bytes por token. [
+- Ollama usa por defecto un contexto de 4096 tokens, por eso esta página toma 4K como referencia; las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq) explican cómo cambiarlo. Esas mismas preguntas indican que una caché KV q8_0 (define OLLAMA_KV_CACHE_TYPE=q8_0, requiere Flash Attention) 
+- Elige solo CPU si tienes 16+ GB de RAM del sistema y tus tareas son por lotes o en segundo plano (análisis de documentos por la noche, resúmenes programados). La generación es más lenta en una CPU, algo aceptable para trabajo no interactivo que evita por completo el coste de una GPU.
+- Elige una GPU si necesitas chat o programación interactivos, y mantén todo el modelo en la VRAM. Ejecuta ollama ps y mira la columna Processor: 100% GPU significa que el modelo está entero en la GPU, mientras que un reparto como 48%/52% CPU/GPU significa que una parte se ejecuta desde la memoria del
+- Para el desglose completo de VRAM por nivel de GPU, consulta <a href="/es/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">cuánta VRAM necesita un LLM local</a>. Para la referencia completa de hardware, consulta la <a href="/es/local-llms/how-much-vram-local-llm" class=
+- Apple Silicon y memoria unificada
+- En un Mac con Apple silicon, la CPU y la GPU comparten un único conjunto de memoria unificada, cuyo tamaño ocupa el lugar de la VRAM. El [MacBook Air](https://www.apple.com/es/macbook-air/specs/) actual con el chip Apple M5 parte de 16 GB de memoria unificada, con 24 GB o 32 GB como opción (especifi
+- Respuestas rápidas sobre la RAM de los modelos 7B
+- ¿Bastan 8 GB de RAM del sistema para ejecutar un modelo 7B sin GPU?
+- A menudo sí, pero va justo. Un modelo 7B en Q4_K_M necesita unos 5–6 GB en total, y el sistema operativo y otras apps usan el resto; una guía de DEV Community cuenta 3 a 4 GB para el sistema y el navegador en un equipo de 8 GB (dato declarado por el autor). Cierra otras apps, mantén el contexto cort
+- 4,9 GB es la descarga de Ollama de llama3.1:8b (Q4_K_M, comprobada el 22 de diciembre de 2026). Suma unos 0,5 GB de una caché KV f16 de 4096 tokens (calculada con 32 capas, 8 cabezas KV y dimensión de cabeza 128) más los búferes de ejecución. La calculadora de ZAP-Hosting da 6,4 GB en total con un c
+- ¿Qué pasa cuando un modelo supera la VRAM disponible?
+- Ollama puede repartir un modelo entre la GPU y la memoria del sistema; ollama ps muestra entonces un reparto como 48%/52% CPU/GPU. El modelo sigue funcionando, pero la generación se ralentiza, y Plugable describe la penalización como enorme, a menudo de varias palabras por segundo a una o dos. Para 
+- ¿La inferencia con GPU es siempre mejor que con CPU?
+- No para todos los usos. Para tareas por lotes, procesamiento programado o uso no interactivo, la generación solo con CPU es aceptable y evita costes de GPU. Para chat o programación en tiempo real, una GPU o un chip Apple silicon genera tokens mucho más rápido; mira los ejemplos de velocidad con har
+- Sí, solo para los pesos: Mistral 7B v0.3 en Q4_K_M se descarga como 4,4 GB en Ollama, y params × 0,7 da unos 4,9 GB (una regla redondeada hacia arriba, porque llama.cpp mide Q4_K_M en unos 0,61 GB por cada mil millones de parámetros). La caché KV añade unos 0,5 GB con un contexto de 4096 tokens, así
+- ¿Cómo puedo reducir la memoria que usa un contexto largo?
+- Cuantiza la caché KV. Las preguntas frecuentes de Ollama mencionan q8_0 (aproximadamente la mitad de memoria que f16) y q4_0 (aproximadamente una cuarta parte, con una pérdida de precisión de pequeña a media que puede notarse con contextos grandes); define OLLAMA_KV_CACHE_TYPE antes de iniciar el se
+- ¿Un nombre como 30B-A3B significa que el modelo solo necesita 3B de memoria?
+- No. Un modelo de mezcla de expertos mantiene todos sus expertos en memoria. La ficha del modelo Qwen3-30B-A3B indica 30,5B parámetros en total y 3,3B activados por token, y la etiqueta qwen3:30b de Ollama es una descarga de 19 GB; la memoria necesaria sigue al total, no a los parámetros activados.
+- [¿Cuánta VRAM necesita un LLM local?](/es/prompt-bites/how-much-vram-for-local-llm)
+- [Requisitos de VRAM de un modelo 70B](/es/prompt-bites/vram-for-70b-model)
+- [Guía completa de VRAM para LLM locales](/es/local-llms/how-much-vram-local-llm)
+- [Comparativa Mistral Small 24B, Qwen 14B y Llama 8B](/es/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Mejor SSD para cargar modelos rápido](/es/prompt-bites/best-ssd-fast-model-loading)
+- [¿Se puede ejecutar RAG con 2 GB de RAM?](/es/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Biblioteca de Ollama: etiquetas de mistral](https://ollama.com/library/mistral/tags)
+- [Biblioteca de Ollama: etiquetas de llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Biblioteca de Ollama: etiquetas de llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca de Ollama: etiquetas de qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Biblioteca de Ollama: etiquetas de qwen3](https://ollama.com/library/qwen3/tags)
+- [Preguntas frecuentes de Ollama](https://docs.ollama.com/faq)
+- [config.json de Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json de Llama 3.1 8B (espejo de NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Ficha del modelo Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discusión 4167 de llama.cpp: rendimiento en Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculadora de VRAM para LLM de ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: cuánta RAM necesitas de verdad para LLM locales (en inglés)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: requisitos de VRAM de GPU para LLM locales (en inglés)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: especificaciones técnicas del MacBook Air](https://www.apple.com/es/macbook-air/specs/)
+- RAM para modelos 7B locais em 2026 | PromptQuorum
+- Um modelo 7B em Q4 tem 4–5 GB de pesos (Mistral 7B: 4,4 GB) e precisa de 5–6 GB no total com contexto, em RAM ou VRAM. Regra: params × 0,7. PromptQuorum.
+- Desenvolvedores que estimam os requisitos de hardware de LLMs locais
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Um modelo 7B em Q4 tem 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M é baixado com 4,4 GB no Ollama) e precisa de cerca de 5–6 GB de RAM ou VRAM no total com um contexto de 4K.</strong> CPU e GPU precisam da mesma quantidade; muda a velocidade.
+- A regra rápida para CPU e GPU
+- Memória por nível de quantização
+- O tamanho do contexto adiciona memória
+- Quando escolher CPU ou GPU
+- Apple Silicon e memória unificada
+- Um modelo 7B com quantização Q4 tem 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M é baixado com 4,4 GB no Ollama) e precisa de cerca de 5–6 GB de RAM ou VRAM no total com um contexto de 4K tokens. Regra prática: parâmetros do modelo em bilhões × 0,7 = GB aproximados em Q4. O total exato depende do modelo,
+- 7B Q4_K_M: arquivo de 4,4 GB, 5–6 GB com contexto
+- 7B Q5_K_M: arquivo de 5,1 GB, 6–7 GB com contexto
+- 7B Q8_0: arquivo de 7,7 GB, 8–9 GB com contexto
+- Um modelo 7B em Q4 precisa de cerca de 5–6 GB de RAM ou VRAM: o arquivo Mistral 7B v0.3 Q4_K_M tem 4,4 GB, e um contexto de 4K tokens adiciona cerca de 0,5 GB
+- Regra rápida: parâmetros em bilhões × 0,7 = GB aproximados em Q4; ela arredonda para cima os 0,61 GB por bilhão de parâmetros que o llama.cpp mede para Q4_K_M
+- A memória de contexto cresce com o tamanho: para o Mistral 7B v0.3 com cache f16, são cerca de 2,1 GB com 16K tokens e 4,3 GB com 32K, calculados a partir do config.json do modelo
+- As necessidades de RAM e de VRAM têm o mesmo tamanho; uma GPU acelera principalmente a geração, e um modelo que não cabe na VRAM roda em parte na CPU
+- Um modelo 7B com quantização Q4 precisa no total de cerca de 5–6 GB de RAM ou VRAM: aproximadamente 4–5 GB para os pesos mais o cache KV da janela de contexto.
+- Em termos simples: um modelo 7B em Q4 cabe com folga em 8 GB de memória, desde que o contexto seja curto e outros programas deixem alguma memória livre.
+- A memória total é o arquivo do modelo, mais o cache KV do contexto, mais os buffers de execução. É a mesma quantidade esteja ela na RAM do sistema (inferência só com CPU) ou na VRAM (inferência com GPU); o que muda é a velocidade. A [calculadora de VRAM da ZAP-Hosting](https://zap-hosting.com/en/too
+- A velocidade depende da largura de banda da memória e do hardware, não da quantidade de memória. Na tabela comunitária da [discussão 4167 do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B em Q4_0, commit 8e672ef do llama.cpp), a geração de tokens chega a 21,7 tokens por
+- A tabela lista os tamanhos de download Q4_K_M de modelos de exemplo da biblioteca do Ollama (conferidos em 22 de dezembro de 2026). Eles cobrem só os pesos: some a memória de contexto e os buffers de execução.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memória por nível de quantização
+- <strong>No Mistral 7B v0.3, os downloads do Ollama são de 4,4 GB em Q4_K_M, 5,1 GB em Q5_K_M e 7,7 GB em Q8_0, contra 14 GB em FP16.</strong> No Llama 3.1 8B, as mesmas três quantizações são 4,9 GB, 5,7 GB e 8,5 GB (páginas de tags da biblioteca do Ollama, conferidas em 22 de dezembro de 2026).
+- Um arquivo de “4 bits” é maior que parâmetros × 0,5 byte porque cada bloco de pesos também guarda valores de escala: o [README do quantize do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mede o Q4_K_M em 4,89 bits por peso no Llama 3.1 8B (cerca de 0,61 GB p
+- O tamanho do contexto adiciona memória
+- <strong>O cache KV guarda as chaves e os valores de cada token do contexto; por isso cresce de forma linear com o tamanho do contexto e se soma aos pesos.</strong> Seu tamanho é 2 × camadas × cabeças KV × dimensão da cabeça × tokens × bytes por valor.
+- Segundo o [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), o Mistral 7B v0.3 tem 32 camadas, 8 cabeças de chave/valor e dimensão de cabeça 128 (tamanho oculto de 4.096 com 32 cabeças de atenção), então um cache f16 precisa de 131.072 bytes por token. O [Llama 3.
+- O Ollama usa por padrão um contexto de 4096 tokens, e por isso esta página adota 4K como referência; as [perguntas frequentes do Ollama](https://docs.ollama.com/faq) explicam como mudá-lo. As mesmas perguntas dizem que um cache KV q8_0 (defina OLLAMA_KV_CACHE_TYPE=q8_0, exige Flash Attention) usa ce
+- Quando escolher CPU ou GPU
+- Escolha só CPU se você tem 16+ GB de RAM do sistema e suas tarefas são em lote ou em segundo plano (análise de documentos à noite, resumos agendados). A geração é mais lenta na CPU, o que é aceitável para trabalho não interativo e evita por completo o custo de uma GPU.
+- Escolha uma GPU se você precisa de chat ou programação interativos, e mantenha o modelo inteiro na VRAM. Execute ollama ps e veja a coluna Processor: 100% GPU significa que o modelo está todo na GPU, enquanto uma divisão como 48%/52% CPU/GPU significa que parte roda a partir da memória do sistema (p
+- Para o detalhamento completo de VRAM por nível de GPU, veja <a href="/pt/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">quanta VRAM um LLM local precisa</a>. Para a referência completa de hardware, veja o <a href="/pt/local-llms/how-much-vram-local-llm" class="text-pr
+- Apple Silicon e memória unificada
+- Em um Mac com Apple silicon, a CPU e a GPU compartilham um único pool de memória unificada, cujo tamanho ocupa o lugar da VRAM. O [MacBook Air](https://www.apple.com/br/macbook-air/specs/) atual com o chip Apple M5 começa em 16 GB de memória unificada, com 24 GB ou 32 GB como opção (especificações d
+- 8 GB de RAM do sistema bastam para rodar um modelo 7B sem GPU?
+- Muitas vezes sim, mas fica apertado. Um modelo 7B em Q4_K_M precisa de cerca de 5–6 GB no total, e o sistema operacional e outros apps usam o resto; um guia da DEV Community conta 3 a 4 GB para o sistema e o navegador em uma máquina de 8 GB (dado informado pelo autor). Feche outros apps, mantenha o 
+- 4,9 GB é o download do Ollama do llama3.1:8b (Q4_K_M, conferido em 22 de dezembro de 2026). Some cerca de 0,5 GB de um cache KV f16 de 4096 tokens (calculado com 32 camadas, 8 cabeças KV e dimensão de cabeça 128) mais os buffers de execução. A calculadora da ZAP-Hosting dá 6,4 GB no total com contex
+- O Ollama pode dividir um modelo entre a GPU e a memória do sistema; o ollama ps mostra então uma divisão como 48%/52% CPU/GPU. O modelo continua rodando, mas a geração fica mais lenta, e a Plugable descreve a perda como enorme, muitas vezes de várias palavras por segundo para uma ou duas. Para evita
+- A inferência com GPU é sempre melhor que com CPU?
+- Não para todos os usos. Para tarefas em lote, processamento agendado ou uso não interativo, a geração só com CPU é aceitável e evita custos de GPU. Para chat ou programação em tempo real, uma GPU ou um chip Apple silicon gera tokens bem mais rápido; veja os exemplos de velocidade com hardware nomead
+- Sim, só para os pesos: o Mistral 7B v0.3 em Q4_K_M é baixado com 4,4 GB no Ollama, e params × 0,7 dá cerca de 4,9 GB (uma regra arredondada para cima, pois o llama.cpp mede o Q4_K_M em cerca de 0,61 GB por bilhão de parâmetros). O cache KV adiciona cerca de 0,5 GB com contexto de 4096 tokens; então 
+- Como reduzir a memória que um contexto longo usa?
+- Quantize o cache KV. As perguntas frequentes do Ollama citam q8_0 (cerca de metade da memória do f16) e q4_0 (cerca de um quarto, com perda de precisão de pequena a média que pode aparecer em contextos grandes); defina OLLAMA_KV_CACHE_TYPE antes de iniciar o servidor, e note que é preciso Flash Atte
+- Um nome como 30B-A3B significa que o modelo precisa de apenas 3B de memória?
+- Não. Um modelo de mistura de especialistas mantém todos os especialistas na memória. A ficha do modelo Qwen3-30B-A3B indica 30,5B de parâmetros no total e 3,3B ativados por token, e a tag qwen3:30b do Ollama é um download de 19 GB; a memória necessária acompanha o total, não os parâmetros ativados.
+- [Quanta VRAM um LLM local precisa?](/pt/prompt-bites/how-much-vram-for-local-llm)
+- [Requisitos de VRAM de um modelo 70B](/pt/prompt-bites/vram-for-70b-model)
+- [Guia completo de VRAM para LLMs locais](/pt/local-llms/how-much-vram-local-llm)
+- [Comparação Mistral Small 24B, Qwen 14B e Llama 8B](/pt/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Melhor SSD para carregar modelos rápido](/pt/prompt-bites/best-ssd-fast-model-loading)
+- [Dá para rodar RAG com 2 GB de RAM?](/pt/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Biblioteca do Ollama: tags do mistral](https://ollama.com/library/mistral/tags)
+- [Biblioteca do Ollama: tags do llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Biblioteca do Ollama: tags do llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca do Ollama: tags do qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Biblioteca do Ollama: tags do qwen3](https://ollama.com/library/qwen3/tags)
+- [Perguntas frequentes do Ollama](https://docs.ollama.com/faq)
+- [config.json do Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json do Llama 3.1 8B (espelho da NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Ficha do modelo Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README do quantize do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discussão 4167 do llama.cpp: desempenho em Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculadora de VRAM para LLM da ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: de quanta RAM você realmente precisa para LLMs locais (em inglês)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: requisitos de VRAM de GPU para LLMs locais (em inglês)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: especificações técnicas do MacBook Air](https://www.apple.com/br/macbook-air/specs/)
+- نموذج 7B بتكميم Q4 أوزانه 4–5 GB (Mistral 7B: 4.4 GB) ويحتاج 5–6 GB إجمالاً مع السياق، في RAM أو VRAM. القاعدة: المعاملات × 0.7. PromptQuorum.
+- المطورون الذين يقدّرون متطلبات عتاد نماذج LLM المحلية
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>يبلغ حجم أوزان نموذج 7B بتكميم Q4 نحو 4–5 GB (ينزَّل Mistral 7B v0.3 Q4_K_M في Ollama بحجم 4.4 GB)، ويحتاج إجمالاً إلى نحو 5–6 GB من RAM أو VRAM مع سياق 4K.</strong> يحتاج المعالج CPU وبطاقة GPU إلى القدر نفسه؛ والفرق في السرعة.
+- القاعدة السريعة لـ CPU وGPU
+- الذاكرة حسب مستوى التكميم
+- Apple Silicon والذاكرة الموحدة
+- يبلغ حجم أوزان نموذج 7B بتكميم Q4 نحو 4–5 GB (ينزَّل Mistral 7B v0.3 Q4_K_M في Ollama بحجم 4.4 GB)، ويحتاج إجمالاً إلى نحو 5–6 GB من RAM أو VRAM مع سياق 4K رمز. القاعدة التقريبية: معاملات النموذج بالمليار × 0.7 = الحجم التقريبي بـ GB عند Q4. يعتمد الإجمالي الدقيق على النموذج والتكميم وطول السياق وبي
+- 7B بتكميم Q4_K_M: ملف 4.4 GB، و5–6 GB مع السياق
+- 7B بتكميم Q5_K_M: ملف 5.1 GB، و6–7 GB مع السياق
+- 7B بتكميم Q8_0: ملف 7.7 GB، و8–9 GB مع السياق
+- يحتاج نموذج 7B بتكميم Q4 إلى نحو 5–6 GB من RAM أو VRAM: ملف Mistral 7B v0.3 Q4_K_M حجمه 4.4 GB، ويضيف سياق 4K رمز نحو 0.5 GB
+- قاعدة سريعة: عدد المعاملات بالمليار × 0.7 = الحجم التقريبي بـ GB عند Q4؛ وهي تقريب إلى الأعلى للقيمة 0.61 GB لكل مليار معامل التي يقيسها llama.cpp لـ Q4_K_M
+- تنمو ذاكرة السياق مع الطول: في Mistral 7B v0.3 بذاكرة f16 المؤقتة نحو 2.1 GB عند 16K رمز و4.3 GB عند 32K، محسوبة من ملف config.json الخاص بالنموذج
+- احتياج RAM وVRAM متساوٍ في الحجم؛ وتسرّع بطاقة GPU التوليد أساساً، والنموذج الذي لا يتسع في VRAM يعمل جزئياً على CPU
+- يحتاج نموذج 7B بتكميم Q4 إجمالاً إلى نحو 5–6 GB من RAM أو VRAM: نحو 4–5 GB للأوزان إضافة إلى ذاكرة KV المؤقتة لنافذة السياق.
+- ببساطة: يتسع نموذج 7B بتكميم Q4 في ذاكرة 8 GB بهامش جيد، ما دام السياق قصيراً وتترك البرامج الأخرى بعض الذاكرة حرة.
+- القاعدة السريعة لـ CPU وGPU
+- الذاكرة الإجمالية هي ملف النموذج مضافاً إليه ذاكرة KV المؤقتة للسياق ومخازن التشغيل المؤقتة. وهي بالقدر نفسه سواء كانت في RAM النظام (استدلال بـ CPU فقط) أم في VRAM (استدلال بـ GPU)؛ والذي يتغير هو السرعة. تعرض [حاسبة VRAM من ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calc
+- تعتمد السرعة على عرض نطاق الذاكرة والعتاد، لا على حجم الذاكرة. في جدول القياسات المجتمعي ضمن [نقاش llama.cpp رقم 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (نموذج LLaMA 7B بتكميم Q4_0، الإيداع 8e672ef في llama.cpp) يصل توليد الرموز إلى 21.7 رمزاً في الثانية على Apple M2 بـ 8 أنوية
+- يسرد الجدول أحجام تنزيل Q4_K_M لنماذج مثال من مكتبة Ollama (تم التحقق في 22 ديسمبر 2026). وهي تغطي الأوزان فقط، فأضف إليها ذاكرة السياق ومخازن التشغيل.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- الذاكرة حسب مستوى التكميم
+- <strong>بالنسبة إلى Mistral 7B v0.3، تبلغ تنزيلات Ollama 4.4 GB عند Q4_K_M و5.1 GB عند Q5_K_M و7.7 GB عند Q8_0، مقابل 14 GB عند FP16.</strong> وفي Llama 3.1 8B تبلغ مستويات التكميم الثلاثة نفسها 4.9 GB و5.7 GB و8.5 GB (صفحات وسوم مكتبة Ollama، تم التحقق في 22 ديسمبر 2026).
+- ملف «4 بتات» أكبر من المعاملات × 0.5 بايت لأن كل كتلة أوزان تخزّن أيضاً قيم المقياس: يقيس [ملف README الخاص بـ quantize في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) تكميم Q4_K_M عند 4.89 بت لكل وزن في Llama 3.1 8B (نحو 0.61 GB لكل مليار معامل)، وQ5_K_M عن
+- <strong>تخزّن ذاكرة KV المؤقتة المفاتيح والقيم لكل رمز في السياق، لذا تنمو خطياً مع طول السياق وتُضاف فوق الأوزان.</strong> حجمها = 2 × الطبقات × رؤوس KV × بُعد الرأس × الرموز × البايتات لكل قيمة.
+- بحسب ملف [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)، يضم Mistral 7B v0.3 عدد 32 طبقة و8 رؤوس للمفاتيح/القيم وبُعد رأس 128 (حجم مخفي 4,096 على 32 رأس انتباه)، لذا تحتاج ذاكرة f16 المؤقتة إلى 131,072 بايت لكل رمز. ولدى [Llama 3.1 8B](https://huggingface.co/No
+- يستخدم Ollama سياقاً من 4096 رمزاً افتراضياً، ولهذا تعتمد هذه الصفحة 4K مرجعاً؛ وتشرح [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq) كيفية تغييره. وتذكر الأسئلة نفسها أن ذاكرة KV المؤقتة بصيغة q8_0 (اضبط OLLAMA_KV_CACHE_TYPE=q8_0، وتتطلب Flash Attention) تستخدم نحو نصف ذاكرة f16 مع فقدان ض
+- اختر CPU فقط إذا كان لديك 16 GB أو أكثر من RAM النظام وكانت مهامك دفعية أو في الخلفية (تحليل المستندات ليلاً، تلخيص مجدول). التوليد أبطأ على CPU، وهذا مقبول للأعمال غير التفاعلية ويجنّبك تكلفة GPU بالكامل.
+- اختر GPU إذا كنت تحتاج إلى دردشة أو برمجة تفاعلية، وأبقِ النموذج كاملاً في VRAM. شغّل ollama ps وانظر عمود Processor: تعني 100% GPU أن النموذج كله على GPU، بينما يعني توزيع مثل 48%/52% CPU/GPU أن جزءاً منه يعمل من ذاكرة النظام (الأسئلة الشائعة لـ Ollama).
+- للاطلاع على تفصيل VRAM الكامل حسب فئة GPU، راجع <a href="/ar/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">كم VRAM يحتاج نموذج LLM محلي</a>. وللمرجع الكامل للعتاد، راجع <a href="/ar/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">الدليل الكام
+- Apple Silicon والذاكرة الموحدة
+- في جهاز Mac بمعالج Apple silicon يتشارك CPU وGPU مجمّعاً واحداً من الذاكرة الموحدة، ويحل حجمه محل VRAM. يبدأ [MacBook Air](https://www.apple.com/macbook-air/specs/) الحالي بمعالج Apple M5 بذاكرة موحدة 16 GB، مع خيارين 24 GB أو 32 GB (مواصفات Apple، صفحة الولايات المتحدة بالإنجليزية، تم التحقق في 22 
+- إجابات سريعة عن ذاكرة نماذج 7B
+- هل تكفي 8 GB من RAM النظام لتشغيل نموذج 7B من دون GPU؟
+- غالباً نعم، لكن الهامش ضيق. يحتاج نموذج 7B بتكميم Q4_K_M إلى نحو 5–6 GB إجمالاً، ويستهلك نظام التشغيل والتطبيقات الأخرى الباقي؛ ويحتسب دليل على DEV Community ما بين 3 و4 GB لنظام التشغيل والمتصفح على جهاز 8 GB (بإفادة الكاتب نفسه). أغلق التطبيقات الأخرى، وأبقِ السياق قصيراً، وتوقع رموزاً بخانة واحدة
+- 4.9 GB هو تنزيل Ollama لـ llama3.1:8b (Q4_K_M، تم التحقق في 22 ديسمبر 2026). أضف نحو 0.5 GB لذاكرة KV المؤقتة بصيغة f16 لسياق 4096 رمزاً (محسوبة من 32 طبقة و8 رؤوس KV وبُعد رأس 128) زائد مخازن التشغيل. تذكر حاسبة ZAP-Hosting إجمالاً قدره 6.4 GB عند سياق 8K (الأوزان 4.6 GB، الذاكرة المؤقتة 1.0 GB، ال
+- يستطيع Ollama تقسيم النموذج بين GPU وذاكرة النظام؛ وعندها يعرض ollama ps توزيعاً مثل 48%/52% CPU/GPU. يستمر النموذج في العمل لكن التوليد يبطؤ، وتصف Plugable هذا التراجع بأنه كبير، وكثيراً ما ينزل من عدة كلمات في الثانية إلى كلمة أو اثنتين. لتجنب ذلك اختر تكميماً أصغر أو قلّل السياق عبر <code>/set pa
+- هل الاستدلال بـ GPU أفضل دائماً من CPU؟
+- ليس في كل حالة استخدام. في المهام الدفعية أو المعالجة المجدولة أو الاستخدام غير التفاعلي، يكون التوليد بـ CPU فقط مقبولاً ويتجنب تكاليف GPU. أما في الدردشة أو البرمجة الفورية فتولّد بطاقة GPU أو شريحة Apple silicon الرموز أسرع بكثير؛ راجع أمثلة السرعة بعتاد مسمّى أعلاه.
+- نعم، للأوزان وحدها: ينزَّل Mistral 7B v0.3 بتكميم Q4_K_M في Ollama بحجم 4.4 GB، وتعطي المعاملات × 0.7 نحو 4.9 GB (قاعدة مقرَّبة إلى الأعلى لأن llama.cpp يقيس Q4_K_M عند نحو 0.61 GB لكل مليار معامل). وتضيف ذاكرة KV المؤقتة نحو 0.5 GB عند سياق 4096 رمزاً، فخصص 5–6 GB من RAM أو VRAM الحرة إجمالاً.
+- كيف أقلل الذاكرة التي يستهلكها السياق الطويل؟
+- كمِّم ذاكرة KV المؤقتة. تذكر الأسئلة الشائعة لـ Ollama الصيغة q8_0 (نحو نصف ذاكرة f16) والصيغة q4_0 (نحو الربع، مع فقدان صغير إلى متوسط في الدقة قد يظهر في السياقات الكبيرة)؛ اضبط OLLAMA_KV_CACHE_TYPE قبل تشغيل الخادم، وانتبه إلى أنها تتطلب Flash Attention. كما يقلل تقصير السياق عبر num_ctx الذاكرة 
+- هل يعني اسم مثل 30B-A3B أن النموذج يحتاج إلى ذاكرة 3B فقط؟
+- لا. يحتفظ نموذج خليط الخبراء بجميع خبرائه في الذاكرة. تذكر بطاقة نموذج Qwen3-30B-A3B أن إجمالي معاملاته 30.5B وأن المفعّل لكل رمز 3.3B، ووسم qwen3:30b في Ollama تنزيله 19 GB؛ فاحتياج الذاكرة يتبع الإجمالي لا عدد المعاملات المفعّلة.
+- [كم VRAM يحتاج نموذج LLM محلي؟](/ar/prompt-bites/how-much-vram-for-local-llm)
+- [متطلبات VRAM لنموذج 70B](/ar/prompt-bites/vram-for-70b-model)
+- [الدليل الكامل لـ VRAM لنماذج LLM المحلية](/ar/local-llms/how-much-vram-local-llm)
+- [مقارنة Mistral Small 24B وQwen 14B وLlama 8B](/ar/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [أفضل SSD لتحميل النماذج بسرعة](/ar/prompt-bites/best-ssd-fast-model-loading)
+- [هل يمكن تشغيل RAG بذاكرة 2 GB؟](/ar/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [مكتبة Ollama: وسوم mistral](https://ollama.com/library/mistral/tags)
+- [مكتبة Ollama: وسوم llama3.1](https://ollama.com/library/llama3.1/tags)
+- [مكتبة Ollama: وسوم llama3.2](https://ollama.com/library/llama3.2/tags)
+- [مكتبة Ollama: وسوم qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [مكتبة Ollama: وسوم qwen3](https://ollama.com/library/qwen3/tags)
+- [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq)
+- [ملف config.json لنموذج Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [ملف config.json لنموذج Llama 3.1 8B (نسخة NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [بطاقة نموذج Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [ملف README الخاص بـ quantize في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [نقاش llama.cpp رقم 4167: الأداء على Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [حاسبة VRAM لنماذج LLM من ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: كم RAM تحتاج فعلاً لتشغيل LLM محلياً (بالإنجليزية)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: متطلبات VRAM لبطاقات GPU لنماذج LLM المحلية (بالإنجليزية)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: المواصفات التقنية لـ MacBook Air (بالإنجليزية)](https://www.apple.com/macbook-air/specs/)
+- 7B Q4 모델은 가중치 4~5 GB(Mistral 7B 4.4 GB), 컨텍스트 포함 총 5~6 GB의 RAM 또는 VRAM이 필요합니다. 공식: 파라미터 × 0.7. PromptQuorum.
+- 로컬 LLM의 하드웨어 요구사항을 가늠하는 개발자
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4 양자화 7B 모델은 가중치가 4~5 GB(Mistral 7B v0.3 Q4_K_M은 Ollama에서 4.4 GB 다운로드)이며, 4K 컨텍스트를 포함하면 총 5~6 GB의 RAM 또는 VRAM이 필요합니다.</strong> CPU와 GPU의 필요량은 같고, 속도만 다릅니다.
+- Q4 양자화 7B 모델은 가중치가 4~5 GB(Mistral 7B v0.3 Q4_K_M은 Ollama에서 4.4 GB 다운로드)이며, 4K 토큰 컨텍스트를 포함하면 총 5~6 GB의 RAM 또는 VRAM이 필요합니다. 계산 공식: 모델 파라미터(십억 단위) × 0.7 = Q4 기준 근사 GB. 정확한 총량은 모델, 양자화, 컨텍스트 길이, 실행 환경에 따라 달라집니다.
+- 7B Q4_K_M: 파일 4.4 GB, 컨텍스트 포함 5~6 GB
+- 7B Q5_K_M: 파일 5.1 GB, 컨텍스트 포함 6~7 GB
+- 7B Q8_0: 파일 7.7 GB, 컨텍스트 포함 8~9 GB
+- Q4 양자화 7B 모델에는 약 5~6 GB의 RAM 또는 VRAM이 필요합니다. Mistral 7B v0.3 Q4_K_M 파일은 4.4 GB이고, 4K 토큰 컨텍스트가 약 0.5 GB를 더합니다
+- 빠른 기준: 파라미터 수(십억 단위) × 0.7 = Q4 기준 근사 GB입니다. llama.cpp가 Q4_K_M에서 측정한 십억 파라미터당 0.61 GB를 올림한 값입니다
+- 컨텍스트 메모리는 길이에 따라 늘어납니다. f16 캐시를 쓰는 Mistral 7B v0.3에서는 모델의 config.json으로 계산한 값이 16K 토큰에서 약 2.1 GB, 32K에서 약 4.3 GB입니다
+- RAM과 VRAM의 필요량은 같은 크기입니다. GPU는 주로 생성 속도를 높이며, VRAM에 들어가지 않는 모델은 일부가 CPU에서 실행됩니다
+- Q4 양자화 7B 모델은 가중치 약 4~5 GB에 컨텍스트 윈도우용 KV 캐시를 더해 총 5~6 GB의 RAM 또는 VRAM이 필요합니다.
+- 쉽게 말해, 7B Q4 모델은 컨텍스트가 짧고 다른 프로그램이 메모리를 조금 비워 두면 8 GB 메모리에 여유 있게 들어갑니다.
+- 전체 메모리는 모델 파일, 컨텍스트용 KV 캐시, 실행 버퍼를 합한 값입니다. 시스템 RAM(CPU 전용 추론)에 있든 VRAM(GPU 추론)에 있든 양은 같고, 달라지는 것은 속도입니다. [ZAP-Hosting의 VRAM 계산기](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)가 계산 방식을 보여 줍니다. 실행 버퍼로 약 0.5 GB에 가중치의 5 %를 더하며, Llama 3.1 8B의 Q4_K_M, 8K 컨텍스트에서 6.4 GB로 제시합니다.
+- 속도는 메모리 용량이 아니라 메모리 대역폭과 하드웨어에 좌우됩니다. [llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)의 커뮤니티 벤치마크 표(LLaMA 7B Q4_0, llama.cpp 커밋 8e672ef)에서 토큰 생성 속도는 GPU 8코어 Apple M2에서 초당 21.7토큰, GPU 10코어 M4에서 24.1토큰입니다. CPU 전용 추론에 대해서는 [DEV Community의 한 가이드](https://dev.to/paveles
+- 표는 Ollama 라이브러리에 있는 예시 모델의 Q4_K_M 다운로드 크기입니다(2026년 12월 22일 확인). 가중치만의 크기이므로 컨텍스트 메모리와 실행 버퍼를 더해야 합니다.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3의 Ollama 다운로드는 Q4_K_M에서 4.4 GB, Q5_K_M에서 5.1 GB, Q8_0에서 7.7 GB이며, FP16의 14 GB와 대비됩니다.</strong> Llama 3.1 8B의 같은 세 양자화는 4.9 GB, 5.7 GB, 8.5 GB입니다(Ollama 라이브러리 태그 페이지, 2026년 12월 22일 확인).
+- "4비트" 파일이 파라미터 수 × 0.5바이트보다 큰 이유는 가중치 블록마다 스케일 값도 저장하기 때문입니다. [llama.cpp의 quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)는 Llama 3.1 8B에서 Q4_K_M을 가중치당 4.89비트(십억 파라미터당 약 0.61 GB), Q5_K_M을 5.70비트, Q8_0을 8.50비트로 측정합니다. 표의 총량은 PromptQuorum의 추정치(파일, 4K 토큰 f16 
+- <strong>KV 캐시는 컨텍스트의 모든 토큰에 대한 키와 값을 저장하므로 컨텍스트 길이에 비례해 늘어나며, 가중치 위에 더해집니다.</strong> 크기는 2 × 레이어 수 × KV 헤드 수 × 헤드 차원 × 토큰 수 × 값당 바이트 수입니다.
+- [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)에 따르면 Mistral 7B v0.3은 32개 레이어, 8개의 키/값 헤드, 헤드 차원 128(은닉 크기 4,096, 어텐션 헤드 32개)이므로 f16 캐시는 토큰당 131,072바이트가 필요합니다. [Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)(NousResear
+- Ollama의 기본 컨텍스트는 4096토큰이며, 이 페이지가 4K를 기준으로 삼는 이유입니다. 변경 방법은 [Ollama FAQ](https://docs.ollama.com/faq)에 나와 있습니다. 같은 FAQ에 따르면 q8_0 KV 캐시(OLLAMA_KV_CACHE_TYPE=q8_0 설정, Flash Attention 필요)는 f16의 약 절반 메모리를 쓰고 정밀도 손실은 매우 작으며, Qwen2 같은 일부 모델은 정밀도를 더 잃을 수 있습니다.
+- 시스템 RAM이 16 GB 이상이고 작업이 배치나 백그라운드 방식(야간 문서 분석, 예약 요약)이라면 CPU 전용을 선택하십시오. CPU에서는 생성이 느리지만 비대화형 작업에서는 허용할 만하며 GPU 비용이 전혀 들지 않습니다.
+- 대화형 채팅이나 코딩이 필요하면 GPU를 선택하고 모델 전체를 VRAM에 두십시오. ollama ps를 실행해 Processor 열을 확인합니다. 100% GPU는 모델이 전부 GPU에 있다는 뜻이고, 48%/52% CPU/GPU 같은 분할은 일부가 시스템 메모리에서 실행된다는 뜻입니다(Ollama FAQ).
+- GPU 등급별 VRAM 상세 내용은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">로컬 LLM에 필요한 VRAM</a>을, 전체 하드웨어 참고 자료는 <a href="/ko/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">로컬 LLM용 VRAM 전체 가이드</a>를 참고하십시오.
+- Apple 실리콘을 쓰는 Mac에서는 CPU와 GPU가 하나의 통합 메모리 풀을 공유하며, 그 용량이 VRAM을 대신합니다. Apple M5 칩을 탑재한 현재의 [MacBook Air](https://www.apple.com/kr/macbook-air/specs/)는 Apple Korea 사양 페이지 기준으로 통합 메모리 16 GB부터 시작하고 24 GB 또는 32 GB를 선택할 수 있습니다(2026년 12월 22일 확인). 7B Q4 모델은 이 풀에 여유 있게 들어가지만, macOS와 다른 앱도 같은 메모리를 쓰므로 여유를 남겨 
+- GPU 없이 7B 모델을 실행하려면 시스템 RAM 8 GB로 충분합니까?
+- 대체로 가능하지만 빠듯합니다. Q4_K_M 7B 모델은 총 5~6 GB가 필요하고 나머지는 운영체제와 다른 앱이 사용합니다. DEV Community의 한 가이드는 8 GB 기기에서 운영체제와 브라우저에 3~4 GB를 잡습니다(작성자 자체 보고). 다른 앱을 닫고 컨텍스트를 짧게 유지하며, CPU에서는 초당 한 자릿수 토큰을 예상하십시오. GPU 가속 옵션은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAM 가
+- Llama 3.1 8B에는 정확히 얼마의 VRAM이 필요합니까?
+- llama3.1:8b의 Ollama 다운로드는 4.9 GB입니다(Q4_K_M, 2026년 12월 22일 확인). 여기에 4096토큰 f16 KV 캐시 약 0.5 GB(32개 레이어, 8개 KV 헤드, 헤드 차원 128로 계산)와 실행 버퍼를 더합니다. ZAP-Hosting 계산기는 8K 컨텍스트에서 총 6.4 GB(가중치 4.6 GB, 캐시 1.0 GB, 버퍼 0.8 GB)를 제시하므로 약 5.5~6.5 GB를 잡으십시오.
+- 모델이 사용 가능한 VRAM을 넘으면 어떻게 됩니까?
+- Ollama는 모델을 GPU와 시스템 메모리에 나눠 올릴 수 있으며, 이때 ollama ps에 48%/52% CPU/GPU 같은 분할이 표시됩니다. 모델은 계속 실행되지만 생성이 느려지고, Plugable은 이 손실을 크다고 설명하며 흔히 초당 몇 단어에서 한두 단어로 떨어진다고 합니다. 피하려면 더 작은 양자화를 선택하거나 <code>/set parameter num_ctx 2048</code>로 컨텍스트를 줄이십시오.
+- 모든 용도에서 그렇지는 않습니다. 배치 작업, 예약 처리, 비대화형 사용에서는 CPU 전용 생성도 허용할 만하며 GPU 비용을 피할 수 있습니다. 실시간 채팅이나 코딩에서는 GPU나 Apple 실리콘 칩이 토큰을 훨씬 빠르게 생성합니다. 위의 하드웨어를 명시한 속도 예시를 참고하십시오.
+- 7B Q4 모델이 4~5 GB라는 기준은 맞습니까?
+- 가중치만 놓고 보면 맞습니다. Mistral 7B v0.3의 Q4_K_M은 Ollama에서 4.4 GB 다운로드이고, 파라미터 × 0.7은 약 4.9 GB입니다(llama.cpp가 Q4_K_M을 십억 파라미터당 약 0.61 GB로 측정하므로 올림한 기준입니다). 4096토큰 컨텍스트에서 KV 캐시가 약 0.5 GB를 더하므로 총 5~6 GB의 여유 RAM 또는 VRAM을 잡으십시오.
+- 긴 컨텍스트가 쓰는 메모리를 줄이려면 어떻게 합니까?
+- KV 캐시를 양자화하십시오. Ollama FAQ는 q8_0(f16의 약 절반 메모리)과 q4_0(약 4분의 1, 정밀도 손실은 작거나 중간 정도이며 큰 컨텍스트에서 드러날 수 있음)을 소개합니다. 서버를 시작하기 전에 OLLAMA_KV_CACHE_TYPE을 설정하고, Flash Attention이 필요하다는 점에 유의하십시오. num_ctx로 컨텍스트를 줄이면 캐시도 비례해서 줄어듭니다.
+- 30B-A3B 같은 이름은 모델이 3B만큼의 메모리만 필요하다는 뜻입니까?
+- 아닙니다. 전문가 혼합(MoE) 모델은 모든 전문가를 메모리에 둡니다. Qwen3-30B-A3B 모델 카드는 전체 305억 파라미터, 토큰당 활성 33억 파라미터라고 밝히며, Ollama의 qwen3:30b 태그는 19 GB 다운로드입니다. 필요한 메모리는 활성 수가 아니라 전체 수를 따릅니다.
+- [로컬 LLM에는 VRAM이 얼마나 필요합니까?](/ko/prompt-bites/how-much-vram-for-local-llm)
+- [70B 모델의 VRAM 요구사항](/ko/prompt-bites/vram-for-70b-model)
+- [로컬 LLM용 VRAM 전체 가이드](/ko/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B, Qwen 14B, Llama 8B 비교](/ko/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [모델을 빠르게 불러오는 데 알맞은 SSD](/ko/prompt-bites/best-ssd-fast-model-loading)
+- [RAM 2 GB에서 RAG를 실행할 수 있습니까?](/ko/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama 라이브러리: mistral 태그](https://ollama.com/library/mistral/tags)
+- [Ollama 라이브러리: llama3.1 태그](https://ollama.com/library/llama3.1/tags)
+- [Ollama 라이브러리: llama3.2 태그](https://ollama.com/library/llama3.2/tags)
+- [Ollama 라이브러리: qwen2.5 태그](https://ollama.com/library/qwen2.5/tags)
+- [Ollama 라이브러리: qwen3 태그](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json(NousResearch 미러)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B 모델 카드](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167: Apple 실리콘 성능](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM 계산기](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: 로컬 LLM에 RAM이 실제로 얼마나 필요한가(영어)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: 로컬 LLM의 GPU VRAM 요구사항(영어)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple Korea: MacBook Air 기술 사양](https://www.apple.com/kr/macbook-air/specs/)
+
+## 2026-12-22 (vs origin/main)
+- A 7B model at Q4 has 4–5 GB of weights (Mistral 7B: 4.4 GB) and needs 5–6 GB in total with context, in RAM or VRAM. Rule: params × 0.7. PromptQuorum.
+- <strong>A 7B model at Q4 has 4–5 GB of weights (Mistral 7B v0.3 Q4_K_M downloads as 4.4 GB in Ollama) and needs about 5–6 GB of RAM or VRAM in total with a 4K context.</strong> CPU and GPU need the same amount; speed differs.
+- The Quick Rule for CPU and GPU
+- Memory by Quantization Level
+- Context Length Adds Memory
+- When to Choose CPU vs GPU
+- Apple Silicon and Unified Memory
+- A 7B model at Q4 quantization has 4–5 GB of weights (Mistral 7B v0.3 Q4_K_M is a 4.4 GB download in Ollama) and needs roughly 5–6 GB of RAM or VRAM in total with a 4K-token context. Rule of thumb: model parameters in billions × 0.7 = approximate GB at Q4. The exact total depends on model, quantizati
+- 7B Q4_K_M: 4.4 GB file, 5–6 GB with context
+- 7B Q5_K_M: 5.1 GB file, 6–7 GB with context
+- 7B Q8_0: 7.7 GB file, 8–9 GB with context
+- A 7B model at Q4 needs about 5–6 GB of RAM or VRAM: the Mistral 7B v0.3 Q4_K_M file is 4.4 GB, and a 4K-token context adds about 0.5 GB
+- Quick rule: parameter count in billions × 0.7 = approximate GB at Q4; it rounds up from the 0.61 GB per billion parameters that llama.cpp measures for Q4_K_M
+- Context memory grows with length: for Mistral 7B v0.3 with an f16 cache it is about 2.1 GB at 16K tokens and 4.3 GB at 32K, calculated from the model\'s config.json
+- RAM and VRAM needs are the same size; a GPU mainly makes generation faster, and a model that does not fit in VRAM runs partly on the CPU
+- A 7B model at Q4 quantization needs about 5–6 GB of RAM or VRAM in total: roughly 4–5 GB for the weights plus the KV cache for the context window.
+- In plain terms: a 7B Q4 model fits in 8 GB of memory with room to spare, as long as the context stays short and other programs leave some memory free.
+- Total memory is the model file, plus the KV cache for the context, plus runtime buffers. It is the same amount whether it sits in system RAM (CPU-only inference) or in VRAM (GPU inference); what changes is speed. The [ZAP-Hosting VRAM calculator](https://zap-hosting.com/en/tools/pc-peripherals/llm-v
+- Speed depends on memory bandwidth and hardware, not on the amount of memory. In the community benchmark table in [llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B at Q4_0, llama.cpp commit 8e672ef), token generation reaches 21.7 tokens per second on an App
+- The table lists Q4_K_M download sizes of example models from the Ollama library (retrieved on 22 December 2026). They cover the weights only, so add context memory and runtime buffers.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memory by Quantization Level
+- <strong>For Mistral 7B v0.3, the Ollama downloads are 4.4 GB at Q4_K_M, 5.1 GB at Q5_K_M and 7.7 GB at Q8_0, against 14 GB at FP16.</strong> For Llama 3.1 8B the same three quantizations are 4.9 GB, 5.7 GB and 8.5 GB (Ollama tag pages, retrieved on 22 December 2026).
+- A "4-bit" file is larger than parameters × 0.5 bytes because each block of weights also stores scale values: the [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) measures Q4_K_M at 4.89 bits per weight for Llama 3.1 8B (about 0.61 GB per billion
+- Context Length Adds Memory
+- <strong>The KV cache stores keys and values for every token in the context, so it grows linearly with context length and sits on top of the weights.</strong> Its size is 2 × layers × KV heads × head dimension × tokens × bytes per value.
+- According to its [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 has 32 layers, a head dimension of 128 (hidden size 4,096 over 32 attention heads) and 8 key/value heads, so an f16 cache needs 131,072 bytes per token. [Llama 3.1 8B](https://hugg
+- Ollama uses a 4096-token context by default, which is why this page uses 4K as its reference; the [Ollama FAQ](https://docs.ollama.com/faq) explains how to change it. The same FAQ says a q8_0 KV cache (set OLLAMA_KV_CACHE_TYPE=q8_0, needs Flash Attention) uses about half the memory of f16 with a ver
+- Choose CPU-only when you have 16+ GB of system RAM and your tasks are batch or background (overnight document analysis, scheduled summarization). Generation is slower on a CPU, which is acceptable for non-interactive work and avoids GPU costs entirely.
+- Choose a GPU when you need interactive chat or coding, and keep the whole model in VRAM. Run ollama ps and check the Processor column: 100% GPU means the model sits entirely on the GPU, while a split such as 48%/52% CPU/GPU means part of it runs from system memory (Ollama FAQ).
+- Apple Silicon and Unified Memory
+- On a Mac with Apple silicon, the CPU and GPU share one pool of unified memory, so its size takes the place of VRAM. The current [MacBook Air](https://www.apple.com/macbook-air/specs/) with the Apple M5 chip starts at 16 GB of unified memory, with 24 GB or 32 GB as options (Apple specifications, retr
+- Often, but it is tight. A 7B model at Q4_K_M needs about 5–6 GB in total, and the operating system and other apps use the rest; one DEV Community guide counts 3 to 4 GB for the OS and browser on an 8 GB machine (self-reported). Close other apps, keep the context short and expect single-digit tokens 
+- 4.9 GB is the Ollama download for llama3.1:8b (Q4_K_M, retrieved on 22 December 2026). Add about 0.5 GB for a 4096-token f16 KV cache (calculated from 32 layers, 8 KV heads and head dimension 128) plus runtime buffers. The ZAP-Hosting calculator lists 6.4 GB in total at an 8K context (weights 4.6 GB
+- Ollama can split a model between the GPU and system memory; ollama ps then shows a split such as 48%/52% CPU/GPU. The model still runs, but generation slows down, and Plugable describes the penalty as massive, often from several words per second to one or two. To prevent it, choose a smaller quantiz
+- Not for every use case. For batch tasks, scheduled processing or non-interactive use, CPU-only generation is acceptable and avoids GPU costs. For real-time chat or coding, a GPU or an Apple silicon chip generates tokens much faster; see the speed examples above for named hardware.
+- Yes, for the weights alone: Mistral 7B v0.3 at Q4_K_M downloads as 4.4 GB in Ollama, and params × 0.7 gives about 4.9 GB (a rounded-up rule, since llama.cpp measures Q4_K_M at about 0.61 GB per billion parameters). The KV cache adds about 0.5 GB at a 4096-token context, so budget 5–6 GB of free RAM 
+- How can I reduce the memory a long context uses?
+- Quantize the KV cache. The Ollama FAQ lists q8_0 (about half the memory of f16) and q4_0 (about a quarter, with a small-to-medium loss in precision that may show at larger contexts); set OLLAMA_KV_CACHE_TYPE before starting the server, and note that it needs Flash Attention. Shortening the context w
+- Does a name like 30B-A3B mean the model needs only 3B of memory?
+- No. A mixture-of-experts model keeps all its experts in memory. The Qwen3-30B-A3B model card lists 30.5B parameters in total and 3.3B activated per token, and the qwen3:30b tag on Ollama is a 19 GB download, so the memory need follows the total, not the activated count.
+- [How Much VRAM Does a Local LLM Need?](/prompt-bites/how-much-vram-for-local-llm) -- how much VRAM a local LLM needs
+- [VRAM Requirements for a 70B Model](/prompt-bites/vram-for-70b-model) -- VRAM requirements for a 70B model
+- [Complete VRAM Guide for Local LLMs](/local-llms/how-much-vram-local-llm) -- complete VRAM guide for local LLMs
+- [Ollama library: mistral tags](https://ollama.com/library/mistral/tags)
+- [Ollama library: llama3.1 tags](https://ollama.com/library/llama3.1/tags)
+- [Ollama library: llama3.2 tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama library: qwen2.5 tags](https://ollama.com/library/qwen2.5/tags)
+- [Ollama library: qwen3 tags](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json (NousResearch mirror)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B model card](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167: Apple silicon performance](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM calculator](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: how much RAM do you really need to run LLMs locally](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: GPU VRAM requirements for local LLMs](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: MacBook Air technical specifications](https://www.apple.com/macbook-air/specs/)
+- Ein 7B-Modell bei Q4 hat 4–5 GB Gewichte (Mistral 7B: 4,4 GB) und braucht mit Kontext 5–6 GB RAM oder VRAM. Faustregel: Parameter × 0,7. PromptQuorum.
+- Entwickler, die den Hardware-Bedarf lokaler LLMs abschätzen
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Ein 7B-Modell bei Q4 hat 4–5 GB Gewichte (Mistral 7B v0.3 Q4_K_M ist in Ollama ein 4,4-GB-Download) und braucht mit 4K-Kontext insgesamt etwa 5–6 GB RAM oder VRAM.</strong> CPU und GPU brauchen gleich viel; die Geschwindigkeit unterscheidet sich.
+- Die Faustregel für CPU und GPU
+- Speicherbedarf nach Quantisierung
+- Kontextlänge kostet Speicher
+- Wann CPU, wann GPU wählen
+- Apple Silicon und Unified Memory
+- Ein 7B-Modell bei Q4-Quantisierung hat 4–5 GB Gewichte (Mistral 7B v0.3 Q4_K_M ist in Ollama ein 4,4-GB-Download) und braucht mit 4K-Token-Kontext insgesamt etwa 5–6 GB RAM oder VRAM. Daumenregel: Modellparameter in Milliarden × 0,7 = ungefähre GB bei Q4. Der genaue Wert hängt von Modell, Quantisier
+- 7B Q4_K_M: 4,4 GB Datei, 5–6 GB mit Kontext
+- 7B Q5_K_M: 5,1 GB Datei, 6–7 GB mit Kontext
+- 7B Q8_0: 7,7 GB Datei, 8–9 GB mit Kontext
+- Ein 7B-Modell bei Q4 braucht etwa 5–6 GB RAM oder VRAM: Die Datei von Mistral 7B v0.3 Q4_K_M hat 4,4 GB, und ein Kontext von 4K Tokens kommt mit etwa 0,5 GB dazu
+- Faustregel: Parameterzahl in Milliarden × 0,7 = ungefähre GB bei Q4; sie rundet die 0,61 GB je Milliarde Parameter auf, die llama.cpp für Q4_K_M misst
+- Der Kontextspeicher wächst mit der Länge: Bei Mistral 7B v0.3 mit f16-Cache sind es etwa 2,1 GB bei 16K Tokens und 4,3 GB bei 32K, berechnet aus der config.json des Modells
+- RAM und VRAM brauchen gleich viel; eine GPU macht vor allem die Generierung schneller, und ein Modell, das nicht in den VRAM passt, läuft teilweise auf der CPU
+- Ein 7B-Modell bei Q4-Quantisierung braucht insgesamt etwa 5–6 GB RAM oder VRAM: rund 4–5 GB für die Gewichte plus den KV-Cache für das Kontextfenster.
+- Einfach ausgedrückt: Ein 7B-Q4-Modell passt mit Reserve in 8 GB Speicher, solange der Kontext kurz bleibt und andere Programme etwas Speicher frei lassen.
+- Der Gesamtspeicher besteht aus der Modelldatei, dem KV-Cache für den Kontext und den Laufzeitpuffern. Er ist gleich groß, egal ob er im System-RAM (reine CPU-Inferenz) oder im VRAM (GPU-Inferenz) liegt; unterschiedlich ist die Geschwindigkeit. Der [VRAM-Rechner von ZAP-Hosting](https://zap-hosting.c
+- Die Geschwindigkeit hängt von Speicherbandbreite und Hardware ab, nicht von der Speichermenge. In der Community-Benchmarktabelle in [llama.cpp Discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B mit Q4_0, llama.cpp-Commit 8e672ef) erreicht die Token-Generierung 21,7 To
+- Die Tabelle zeigt die Q4_K_M-Downloadgrößen von Beispielmodellen aus der Ollama-Bibliothek (geprüft am 22. Dezember 2026). Sie gelten nur für die Gewichte; Kontextspeicher und Laufzeitpuffer kommen hinzu.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Speicherbedarf nach Quantisierung
+- <strong>Bei Mistral 7B v0.3 sind die Ollama-Downloads 4,4 GB bei Q4_K_M, 5,1 GB bei Q5_K_M und 7,7 GB bei Q8_0, gegenüber 14 GB bei FP16.</strong> Bei Llama 3.1 8B sind es für dieselben drei Quantisierungen 4,9 GB, 5,7 GB und 8,5 GB (Tag-Seiten der Ollama-Bibliothek, geprüft am 22. Dezember 2026).
+- Eine „4-Bit“-Datei ist größer als Parameter × 0,5 Byte, weil jeder Gewichtsblock zusätzlich Skalierungswerte speichert: Das [Quantize-README von llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) misst Q4_K_M bei Llama 3.1 8B mit 4,89 Bit pro Gewicht (etwa 0,61 GB
+- Kontextlänge kostet Speicher
+- <strong>Der KV-Cache speichert Keys und Values für jedes Token im Kontext, wächst daher linear mit der Kontextlänge und kommt zu den Gewichten hinzu.</strong> Seine Größe ist 2 × Schichten × KV-Köpfe × Kopfgröße × Tokens × Bytes pro Wert.
+- Laut [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json) hat Mistral 7B v0.3 32 Schichten, 8 Key/Value-Köpfe und eine Kopfgröße von 128 (Hidden Size 4.096 bei 32 Attention-Köpfen); ein f16-Cache braucht daher 131.072 Byte pro Token. [Llama 3.1 8B](https://huggingfac
+- Ollama verwendet standardmäßig einen Kontext von 4096 Tokens; deshalb dient 4K auf dieser Seite als Referenz. Wie sich das ändern lässt, erklärt die [Ollama-FAQ](https://docs.ollama.com/faq). Dieselbe FAQ nennt für einen q8_0-KV-Cache (OLLAMA_KV_CACHE_TYPE=q8_0 setzen, Flash Attention nötig) etwa de
+- Wählen Sie nur CPU, wenn Sie 16+ GB System-RAM haben und Ihre Aufgaben im Batch- oder Hintergrundmodus laufen (nächtliche Dokumentenanalyse, geplante Zusammenfassungen). Die Generierung ist auf der CPU langsamer, für nicht-interaktive Arbeit ist das akzeptabel und vermeidet GPU-Kosten vollständig.
+- Wählen Sie eine GPU, wenn Sie interaktiven Chat oder Coding benötigen, und halten Sie das gesamte Modell im VRAM. Führen Sie ollama ps aus und prüfen Sie die Spalte „Processor“: 100% GPU bedeutet, dass das Modell vollständig auf der GPU liegt; eine Aufteilung wie 48%/52% CPU/GPU heißt, dass ein Teil
+- Apple Silicon und Unified Memory
+- Bei einem Mac mit Apple Silicon teilen sich CPU und GPU einen gemeinsamen Speicherpool (Unified Memory); seine Größe ersetzt den VRAM. Das aktuelle [MacBook Air](https://www.apple.com/de/macbook-air/specs/) mit dem Apple M5 Chip startet mit 16 GB gemeinsamem Arbeitsspeicher, optional sind 24 GB oder
+- Oft ja, aber es ist knapp. Ein 7B-Modell bei Q4_K_M braucht insgesamt etwa 5–6 GB, den Rest belegen Betriebssystem und andere Apps; ein Leitfaden auf DEV Community rechnet auf einem 8-GB-Rechner mit 3 bis 4 GB für Betriebssystem und Browser (Eigenangabe). Schließen Sie andere Apps, halten Sie den Ko
+- 4,9 GB ist der Ollama-Download für llama3.1:8b (Q4_K_M, geprüft am 22. Dezember 2026). Addieren Sie etwa 0,5 GB für einen f16-KV-Cache bei 4096 Tokens (berechnet aus 32 Schichten, 8 KV-Köpfen und Kopfgröße 128) plus Laufzeitpuffer. Der ZAP-Hosting-Rechner nennt bei 8K Kontext insgesamt 6,4 GB (Gewic
+- Ollama kann ein Modell zwischen GPU und Systemspeicher aufteilen; ollama ps zeigt dann eine Aufteilung wie 48%/52% CPU/GPU. Das Modell läuft weiter, aber die Generierung wird langsamer, und Plugable beschreibt den Einbruch als massiv, oft von mehreren Wörtern pro Sekunde auf eines oder zwei. Um das 
+- Nicht für jeden Anwendungsfall. Für Batch-Aufgaben, geplante Verarbeitung oder nicht-interaktive Nutzung ist die Generierung nur mit CPU akzeptabel und vermeidet GPU-Kosten. Für Echtzeit-Chat oder Coding erzeugen eine GPU oder ein Apple-Silicon-Chip Tokens deutlich schneller; siehe die Geschwindigke
+- Ja, für die Gewichte allein: Mistral 7B v0.3 bei Q4_K_M ist in Ollama ein 4,4-GB-Download, und Parameter × 0,7 ergibt etwa 4,9 GB (eine aufgerundete Regel, da llama.cpp Q4_K_M mit etwa 0,61 GB je Milliarde Parameter misst). Der KV-Cache kommt bei 4096 Tokens Kontext mit etwa 0,5 GB dazu; planen Sie 
+- Wie lässt sich der Speicherbedarf eines langen Kontexts senken?
+- Quantisieren Sie den KV-Cache. Die Ollama-FAQ nennt q8_0 (etwa der halbe Speicher von f16) und q4_0 (etwa ein Viertel, mit geringem bis mittlerem Genauigkeitsverlust, der bei größeren Kontexten auffallen kann); setzen Sie OLLAMA_KV_CACHE_TYPE vor dem Start des Servers, und beachten Sie, dass Flash A
+- Heißt ein Name wie 30B-A3B, dass das Modell nur 3B Speicher braucht?
+- Nein. Ein Mixture-of-Experts-Modell hält alle Experten im Speicher. Die Modellkarte von Qwen3-30B-A3B nennt 30,5B Parameter insgesamt und 3,3B aktivierte je Token, und der Tag qwen3:30b ist in Ollama ein 19-GB-Download; der Speicherbedarf folgt also der Gesamtzahl, nicht der aktivierten.
+- [Wie viel VRAM braucht ein lokales LLM?](/de/prompt-bites/how-much-vram-for-local-llm)
+- [VRAM-Bedarf eines 70B-Modells](/de/prompt-bites/vram-for-70b-model)
+- [Vollständiger VRAM-Leitfaden für lokale LLMs](/de/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B vs Qwen 14B vs Llama 8B Vergleich](/de/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Beste SSD für schnelles Modellladen](/de/prompt-bites/best-ssd-fast-model-loading)
+- [Kann man RAG mit 2 GB RAM ausführen?](/de/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama-Bibliothek: mistral-Tags](https://ollama.com/library/mistral/tags)
+- [Ollama-Bibliothek: llama3.1-Tags](https://ollama.com/library/llama3.1/tags)
+- [Ollama-Bibliothek: llama3.2-Tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama-Bibliothek: qwen2.5-Tags](https://ollama.com/library/qwen2.5/tags)
+- [Ollama-Bibliothek: qwen3-Tags](https://ollama.com/library/qwen3/tags)
+- [Ollama-FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json (Spiegel von NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Modellkarte Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp Quantize-README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp Discussion 4167: Leistung auf Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM-VRAM-Rechner](https://zap-hosting.com/de/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: Wie viel RAM braucht man wirklich für lokale LLMs (englisch)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: GPU-VRAM-Anforderungen für lokale LLMs (englisch)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: Technische Daten MacBook Air](https://www.apple.com/de/macbook-air/specs/)
+- RAM modèle 7B local 2026 | Prompt Bites | PromptQuorum
+- Un modèle 7B en Q4 pèse 4–5 Go (Mistral 7B : 4,4 Go) et demande 5–6 Go au total avec le contexte, en RAM ou VRAM. Règle : params × 0,7. PromptQuorum.
+- Développeurs qui estiment les besoins matériels des LLM locaux
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Un modèle 7B en Q4 pèse 4–5 Go de poids (Mistral 7B v0.3 Q4_K_M : 4,4 Go dans Ollama) et demande environ 5–6 Go de RAM ou de VRAM avec un contexte de 4K.</strong> CPU et GPU ont besoin de la même quantité ; seule la vitesse change.
+- La règle rapide pour CPU et GPU
+- Mémoire selon la quantification
+- La longueur de contexte ajoute de la mémoire
+- Apple Silicon et mémoire unifiée
+- Un modèle 7B en quantification Q4 pèse 4–5 Go de poids (Mistral 7B v0.3 Q4_K_M se télécharge en 4,4 Go dans Ollama) et demande environ 5–6 Go de RAM ou de VRAM au total avec un contexte de 4K tokens. Règle pratique : paramètres du modèle en milliards × 0,7 = Go approximatifs en Q4. Le total exact dé
+- 7B Q4_K_M : fichier de 4,4 Go, 5–6 Go avec le contexte
+- 7B Q5_K_M : fichier de 5,1 Go, 6–7 Go avec le contexte
+- 7B Q8_0 : fichier de 7,7 Go, 8–9 Go avec le contexte
+- Un modèle 7B en Q4 demande environ 5–6 Go de RAM ou de VRAM : le fichier Mistral 7B v0.3 Q4_K_M pèse 4,4 Go, et un contexte de 4K tokens ajoute environ 0,5 Go
+- Règle rapide : nombre de paramètres en milliards × 0,7 = Go approximatifs en Q4 ; c’est un arrondi supérieur des 0,61 Go par milliard de paramètres que llama.cpp mesure pour Q4_K_M
+- La mémoire de contexte croît avec la longueur : pour Mistral 7B v0.3 avec un cache f16, environ 2,1 Go à 16K tokens et 4,3 Go à 32K, calculés d’après le config.json du modèle
+- Les besoins en RAM et en VRAM sont identiques ; un GPU accélère surtout la génération, et un modèle qui ne tient pas en VRAM s’exécute en partie sur le CPU
+- Un modèle 7B en quantification Q4 demande environ 5–6 Go de RAM ou de VRAM au total : environ 4–5 Go pour les poids, plus le cache KV de la fenêtre de contexte.
+- En clair : un modèle 7B en Q4 tient dans 8 Go de mémoire avec de la marge, tant que le contexte reste court et que les autres programmes laissent un peu de mémoire libre.
+- La mémoire totale est le fichier du modèle, plus le cache KV du contexte, plus les tampons d’exécution. Elle est identique qu’elle se trouve en RAM système (inférence CPU seule) ou en VRAM (inférence GPU) ; c’est la vitesse qui change. Le [calculateur de VRAM de ZAP-Hosting](https://zap-hosting.com/
+- La vitesse dépend de la bande passante mémoire et du matériel, pas de la quantité de mémoire. Dans le tableau de benchmarks communautaire de la [discussion 4167 de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B en Q4_0, commit llama.cpp 8e672ef), la génération de tokens
+- Le tableau liste les tailles de téléchargement Q4_K_M de modèles exemples de la bibliothèque Ollama (vérifiées le 22 décembre 2026). Elles ne couvrent que les poids : ajoutez la mémoire de contexte et les tampons d’exécution.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Mémoire selon la quantification
+- <strong>Pour Mistral 7B v0.3, les téléchargements Ollama pèsent 4,4 Go en Q4_K_M, 5,1 Go en Q5_K_M et 7,7 Go en Q8_0, contre 14 Go en FP16.</strong> Pour Llama 3.1 8B, les trois mêmes quantifications pèsent 4,9 Go, 5,7 Go et 8,5 Go (pages de tags de la bibliothèque Ollama, vérifiées le 22 décembre 2
+- Un fichier « 4 bits » est plus gros que paramètres × 0,5 octet, car chaque bloc de poids stocke aussi des valeurs d’échelle : le [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mesure Q4_K_M à 4,89 bits par poids sur Llama 3.1 8B (environ
+- La longueur de contexte ajoute de la mémoire
+- <strong>Le cache KV stocke les clés et les valeurs de chaque token du contexte ; il croît donc linéairement avec la longueur de contexte et s’ajoute aux poids.</strong> Sa taille est 2 × couches × têtes KV × dimension de tête × tokens × octets par valeur.
+- Selon son [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 a 32 couches, 8 têtes clé/valeur et une dimension de tête de 128 (taille cachée 4 096 pour 32 têtes d’attention) ; un cache f16 demande donc 131 072 octets par token. [Llama 3.1 8B](https
+- Ollama utilise par défaut un contexte de 4096 tokens, d’où la référence à 4K sur cette page ; la [FAQ d’Ollama](https://docs.ollama.com/faq) explique comment le modifier. Cette même FAQ indique qu’un cache KV q8_0 (OLLAMA_KV_CACHE_TYPE=q8_0, Flash Attention requis) utilise environ la moitié de la mé
+- Choisissez le CPU seul si vous disposez de 16+ Go de RAM système et que vos tâches sont en lot ou en arrière-plan (analyse de documents de nuit, résumés planifiés). La génération est plus lente sur un CPU, ce qui reste acceptable pour un travail non interactif et évite tout coût de GPU.
+- Choisissez un GPU pour le chat ou le code interactifs, et gardez tout le modèle en VRAM. Lancez ollama ps et regardez la colonne Processor : 100% GPU signifie que le modèle est entièrement sur le GPU, tandis qu’une répartition comme 48%/52% CPU/GPU signifie qu’une partie s’exécute depuis la mémoire 
+- Pour le détail complet de la VRAM par niveau de GPU, voir <a href="/fr/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">de combien de VRAM un LLM local a besoin</a>. Pour la référence matérielle complète, voir le <a href="/fr/local-llms/how-much-vram-local-llm" class="t
+- Apple Silicon et mémoire unifiée
+- Sur un Mac avec puce Apple, le CPU et le GPU partagent un même pool de mémoire unifiée, dont la taille remplace la VRAM. Le [MacBook Air](https://www.apple.com/fr/macbook-air/specs/) actuel avec la puce Apple M5 démarre à 16 Go de mémoire unifiée, avec 24 Go ou 32 Go en option (caractéristiques Appl
+- 8 Go de RAM système suffisent-ils pour exécuter un modèle 7B sans GPU ?
+- Souvent, mais c’est juste. Un modèle 7B en Q4_K_M demande environ 5–6 Go au total, et le système d’exploitation et les autres applications utilisent le reste ; un guide de DEV Community compte 3 à 4 Go pour le système et le navigateur sur une machine de 8 Go (donnée déclarée par l’auteur). Fermez le
+- De combien de VRAM Llama 3.1 8B a-t-il besoin exactement ?
+- 4,9 Go est le téléchargement Ollama de llama3.1:8b (Q4_K_M, vérifié le 22 décembre 2026). Ajoutez environ 0,5 Go pour un cache KV f16 de 4096 tokens (calculé à partir de 32 couches, 8 têtes KV et une dimension de tête de 128), plus les tampons d’exécution. Le calculateur de ZAP-Hosting indique 6,4 G
+- Que se passe-t-il quand un modèle dépasse la VRAM disponible ?
+- Ollama peut répartir un modèle entre le GPU et la mémoire système ; ollama ps affiche alors une répartition comme 48%/52% CPU/GPU. Le modèle s’exécute toujours, mais la génération ralentit, et Plugable décrit la pénalité comme massive, souvent de plusieurs mots par seconde à un ou deux. Pour l’évite
+- Pas pour tous les usages. Pour les tâches en lot, le traitement planifié ou l’usage non interactif, la génération sur CPU seul est acceptable et évite les coûts de GPU. Pour le chat ou le code en temps réel, un GPU ou une puce Apple génère les tokens bien plus vite ; voir les exemples de vitesse ave
+- La règle de 4–5 Go pour un modèle 7B en Q4 est-elle correcte ?
+- Oui, pour les poids seuls : Mistral 7B v0.3 en Q4_K_M se télécharge en 4,4 Go dans Ollama, et params × 0,7 donne environ 4,9 Go (une règle arrondie vers le haut, car llama.cpp mesure Q4_K_M à environ 0,61 Go par milliard de paramètres). Le cache KV ajoute environ 0,5 Go avec un contexte de 4096 toke
+- Comment réduire la mémoire qu’utilise un long contexte ?
+- Quantifiez le cache KV. La FAQ d’Ollama cite q8_0 (environ la moitié de la mémoire de f16) et q4_0 (environ un quart, avec une perte de précision faible à moyenne qui peut se voir sur de grands contextes) ; définissez OLLAMA_KV_CACHE_TYPE avant de démarrer le serveur, et notez que Flash Attention es
+- Un nom comme 30B-A3B signifie-t-il que le modèle n’a besoin que de 3B de mémoire ?
+- Non. Un modèle à mélange d’experts garde tous ses experts en mémoire. La fiche du modèle Qwen3-30B-A3B indique 30,5B paramètres au total et 3,3B activés par token, et le tag qwen3:30b d’Ollama est un téléchargement de 19 Go ; le besoin en mémoire suit donc le total, pas le nombre de paramètres activ
+- [De combien de VRAM un LLM local a-t-il besoin ?](/fr/prompt-bites/how-much-vram-for-local-llm)
+- [VRAM requise pour un modèle 70B](/fr/prompt-bites/vram-for-70b-model)
+- [Guide complet de la VRAM pour les LLM locaux](/fr/local-llms/how-much-vram-local-llm)
+- [Comparatif Mistral Small 24B, Qwen 14B et Llama 8B](/fr/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Meilleur SSD pour charger vite les modèles](/fr/prompt-bites/best-ssd-fast-model-loading)
+- [Peut-on exécuter du RAG avec 2 Go de RAM ?](/fr/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Bibliothèque Ollama : tags mistral](https://ollama.com/library/mistral/tags)
+- [Bibliothèque Ollama : tags llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Bibliothèque Ollama : tags llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Bibliothèque Ollama : tags qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Bibliothèque Ollama : tags qwen3](https://ollama.com/library/qwen3/tags)
+- [FAQ d’Ollama](https://docs.ollama.com/faq)
+- [config.json de Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json de Llama 3.1 8B (miroir NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Fiche du modèle Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discussion 4167 de llama.cpp : performances sur Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculateur de VRAM LLM de ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community : de combien de RAM avez-vous vraiment besoin pour les LLM locaux (en anglais)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable : besoins en VRAM des GPU pour les LLM locaux (en anglais)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple : caractéristiques techniques du MacBook Air](https://www.apple.com/fr/macbook-air/specs/)
+- 7BのRAMとVRAM 2026 | PromptQuorum
+- Q4の7Bモデルは重みが4〜5 GB（Mistral 7Bは4.4 GB）で、コンテキスト込みでRAMまたはVRAM合計5〜6 GB必要です。目安：パラメータ数×0.7。PromptQuorum。
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4の7Bモデルは重みが4〜5 GB（Mistral 7B v0.3 Q4_K_MはOllamaで4.4 GBのダウンロード）で、4Kコンテキストを含めると合計でRAMまたはVRAM約5〜6 GB必要です。</strong>CPUでもGPUでも必要量は同じで、違うのは速度です。
+- Q4量子化の7Bモデルは重みが4〜5 GB（Mistral 7B v0.3 Q4_K_MはOllamaで4.4 GBのダウンロード）で、4Kトークンのコンテキストを含めると合計でRAMまたはVRAM約5〜6 GB必要です。目安は「パラメータ数（十億）× 0.7 = Q4でのおよそのGB」です。正確な合計はモデル、量子化、コンテキスト長、実行環境によって変わります。
+- 7B Q4_K_M：ファイル4.4 GB、コンテキスト込みで5〜6 GB
+- 7B Q5_K_M：ファイル5.1 GB、コンテキスト込みで6〜7 GB
+- 7B Q8_0：ファイル7.7 GB、コンテキスト込みで8〜9 GB
+- Q4の7Bモデルに必要なRAMまたはVRAMは約5〜6 GBです。Mistral 7B v0.3 Q4_K_Mのファイルは4.4 GBで、4Kトークンのコンテキストが約0.5 GB加わります
+- 目安：パラメータ数（十億）× 0.7 = Q4でのおよそのGB。llama.cppがQ4_K_Mで測定している十億パラメータあたり0.61 GBを切り上げた値です
+- コンテキスト用メモリは長さに応じて増えます。f16キャッシュのMistral 7B v0.3では、モデルのconfig.jsonから計算して16Kトークンで約2.1 GB、32Kで約4.3 GBです
+- RAMとVRAMの必要量は同じ大きさです。GPUは主に生成を速くし、VRAMに収まらないモデルは一部がCPUで動きます
+- Q4量子化の7Bモデルは、重みの約4〜5 GBにコンテキストウィンドウ分のKVキャッシュを加えて、合計でRAMまたはVRAM約5〜6 GB必要です。
+- 簡単に言うと、7BのQ4モデルは、コンテキストが短く他のプログラムがメモリを少し空けていれば、8 GBのメモリに余裕を持って収まります。
+- 必要なメモリの合計は、モデルファイル、コンテキスト用のKVキャッシュ、実行時バッファの和です。システムRAM（CPUのみの推論）にあってもVRAM（GPU推論）にあっても量は同じで、変わるのは速度です。[ZAP-HostingのVRAM計算ツール](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)はこの計算を示しており、実行時バッファとして約0.5 GBに重みの5 %を加え、Llama 3.1 8BのQ4_K_M・8Kコンテキストで6.4 GBとしています。
+- 速度を決めるのはメモリ容量ではなく、メモリ帯域とハードウェアです。[llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)のコミュニティ製ベンチマーク表（LLaMA 7B Q4_0、llama.cppコミット8e672ef）では、トークン生成はGPU 8コアのApple M2で毎秒21.7トークン、GPU 10コアのM4で24.1トークンです。CPUのみの推論については、[DEV Communityのガイド](https://dev.to/pavelespitia/how-much-r
+- 表はOllamaライブラリにある例のモデルのQ4_K_Mダウンロードサイズです（2026年12月22日に確認）。重みだけの値なので、コンテキスト用メモリと実行時バッファを加えてください。
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3のOllamaダウンロードは、Q4_K_Mで4.4 GB、Q5_K_Mで5.1 GB、Q8_0で7.7 GBで、FP16の14 GBと比べて小さくなります。</strong>Llama 3.1 8Bでは、同じ3つの量子化で4.9 GB、5.7 GB、8.5 GBです（Ollamaライブラリのタグページ、2026年12月22日に確認）。
+- 「4ビット」のファイルがパラメータ数×0.5バイトより大きいのは、重みのブロックごとにスケール値も保存するためです。[llama.cppのquantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)は、Llama 3.1 8BでQ4_K_Mを1重みあたり4.89ビット（十億パラメータあたり約0.61 GB）、Q5_K_Mを5.70ビット、Q8_0を8.50ビットと測定しています。表の合計はPromptQuorumによる見積もり（ファイル、4Kトークンのf16 KVキャッシ
+- <strong>KVキャッシュはコンテキスト内の全トークンのキーと値を保存するため、コンテキスト長に比例して増え、重みに上乗せされます。</strong>サイズは「2 × 層数 × KVヘッド数 × ヘッド次元 × トークン数 × 1値あたりのバイト数」です。
+- [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)によると、Mistral 7B v0.3は32層、キー／バリューヘッド8個、ヘッド次元128（隠れ層サイズ4,096、アテンションヘッド32個）なので、f16キャッシュは1トークンあたり131,072バイトです。[Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)（NousResearchのミラーの
+- Ollamaの既定のコンテキストは4096トークンで、このページが4Kを基準にしているのはそのためです。変更方法は[OllamaのFAQ](https://docs.ollama.com/faq)にあります。同じFAQによると、q8_0のKVキャッシュ（OLLAMA_KV_CACHE_TYPE=q8_0を設定、Flash Attentionが必要）はf16の約半分のメモリで済み、精度の低下はごくわずかです。ただしQwen2などは精度がより下がる場合があるとされています。
+- システムRAMが16 GB以上あり、処理がバッチやバックグラウンド（夜間の文書解析、定期的な要約）なら、CPUのみで十分です。CPUでは生成が遅くなりますが、対話を伴わない作業なら許容でき、GPUの費用もかかりません。
+- 対話型のチャットやコーディングにはGPUを選び、モデル全体をVRAMに収めてください。ollama psを実行してProcessor列を確認します。100% GPUはモデルが完全にGPU上にあることを、48%/52% CPU/GPUのような表示は一部がシステムメモリから動いていることを意味します（OllamaのFAQ）。
+- GPU階層別のVRAMの詳細は<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">ローカルLLMに必要なVRAM</a>を、ハードウェアの完全なリファレンスは<a href="/ja/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">ローカルLLM向けVRAMの完全ガイド</a>をご覧ください。
+- Apple siliconを搭載したMacでは、CPUとGPUが1つのユニファイドメモリを共有し、その容量がVRAMの代わりになります。Apple M5チップ搭載の現行[MacBook Air](https://www.apple.com/jp/macbook-air/specs/)は、Apple Japanの仕様ページによるとユニファイドメモリ16 GBからで、24 GBまたは32 GBを選べます（2026年12月22日に確認）。7BのQ4モデルは余裕を持って収まりますが、macOSや他のアプリも同じメモリを使うため、余裕を残してください。
+- GPUなしで7Bモデルを動かすには、システムRAM 8 GBで足りますか？
+- 足りることが多いものの、余裕はありません。Q4_K_Mの7Bモデルは合計で約5〜6 GB必要で、残りをOSと他のアプリが使います。DEV Communityのガイドは8 GBのマシンでOSとブラウザに3〜4 GBを見込んでいます（筆者の自己申告）。他のアプリを閉じ、コンテキストを短くし、CPUでは毎秒1桁のトークンを想定してください。GPUで高速化する選択肢は<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAMガイド</a>をご覧ください。
+- llama3.1:8bのOllamaダウンロードは4.9 GBです（Q4_K_M、2026年12月22日に確認）。これに、4096トークンのf16 KVキャッシュ約0.5 GB（32層、KVヘッド8個、ヘッド次元128から計算）と実行時バッファを加えます。ZAP-Hostingの計算ツールは8Kコンテキストで合計6.4 GB（重み4.6 GB、キャッシュ1.0 GB、バッファ0.8 GB）としているので、およそ5.5〜6.5 GBを見込んでください。
+- Ollamaはモデルを分割して、GPUとシステムメモリの両方に載せられます。その場合、ollama psには48%/52% CPU/GPUのような分割が表示されます。モデルは動き続けますが生成は遅くなり、Plugableはこの低下を「大きく、多くの場合は毎秒数語から1〜2語まで落ちる」と述べています。避けるには、より小さい量子化を選ぶか、<code>/set parameter num_ctx 2048</code>でコンテキストを減らしてください。
+- すべての用途でそうとは限りません。バッチ処理、定期実行、対話を伴わない用途では、CPUのみの生成でも許容でき、GPUの費用がかかりません。リアルタイムのチャットやコーディングでは、GPUやApple siliconチップのほうがはるかに速くトークンを生成します。上のハードウェア名つきの速度の例をご覧ください。
+- 7BのQ4モデルは4〜5 GBという目安は正しいですか？
+- 重みだけなら正しいです。Mistral 7B v0.3のQ4_K_MはOllamaで4.4 GBのダウンロードで、パラメータ数×0.7では約4.9 GBになります（llama.cppがQ4_K_Mを十億パラメータあたり約0.61 GBと測定しているため、切り上げた目安です）。4096トークンのコンテキストではKVキャッシュが約0.5 GB加わるので、合計で空きRAMまたはVRAM 5〜6 GBを見込んでください。
+- 長いコンテキストで使うメモリを減らすにはどうすればよいですか？
+- KVキャッシュを量子化します。OllamaのFAQにはq8_0（f16の約半分のメモリ）とq4_0（約4分の1。精度の低下は小〜中程度で、大きなコンテキストでは目立つことがあります）が挙げられています。サーバーの起動前にOLLAMA_KV_CACHE_TYPEを設定し、Flash Attentionが必要な点に注意してください。num_ctxでコンテキストを短くしても、キャッシュは比例して小さくなります。
+- 30B-A3Bのような名前は、メモリが3B分で済むという意味ですか？
+- いいえ。Mixture-of-Expertsモデルはすべてのエキスパートをメモリに保持します。Qwen3-30B-A3Bのモデルカードは、合計305億パラメータ、トークンごとの有効パラメータ33億と記載しており、Ollamaのqwen3:30bタグは19 GBのダウンロードです。メモリの必要量は有効パラメータ数ではなく、合計に従います。
+- [ローカルLLMに必要なVRAMはどれくらいですか？](/ja/prompt-bites/how-much-vram-for-local-llm)
+- [70Bモデルに必要なVRAM](/ja/prompt-bites/vram-for-70b-model)
+- [ローカルLLM向けVRAMの完全ガイド](/ja/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B、Qwen 14B、Llama 8Bの比較](/ja/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [モデルの高速読み込みに向くSSD](/ja/prompt-bites/best-ssd-fast-model-loading)
+- [RAM 2 GBでRAGは動かせますか？](/ja/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollamaライブラリ：mistralのタグ](https://ollama.com/library/mistral/tags)
+- [Ollamaライブラリ：llama3.1のタグ](https://ollama.com/library/llama3.1/tags)
+- [Ollamaライブラリ：llama3.2のタグ](https://ollama.com/library/llama3.2/tags)
+- [Ollamaライブラリ：qwen2.5のタグ](https://ollama.com/library/qwen2.5/tags)
+- [Ollamaライブラリ：qwen3のタグ](https://ollama.com/library/qwen3/tags)
+- [OllamaのFAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3のconfig.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8Bのconfig.json（NousResearchのミラー）](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3Bのモデルカード](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cppのquantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167：Apple siliconでの性能](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM計算ツール](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community：ローカルLLMに本当に必要なRAM（英語）](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable：ローカルLLMのGPU VRAM要件（英語）](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple Japan：MacBook Airの技術仕様](https://www.apple.com/jp/macbook-air/specs/)
+- 7B模型RAM与显存需求 2026 | PromptQuorum
+- Q4量化的7B模型权重约4–5 GB（Mistral 7B为4.4 GB），含上下文共需5–6 GB内存或显存。规则：参数量×0.7。PromptQuorum解答。
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4量化的7B模型权重约4–5 GB（Mistral 7B v0.3 Q4_K_M在Ollama中下载为4.4 GB），含4K上下文后，内存（RAM）或显存（VRAM）合计约需5–6 GB。</strong>CPU和GPU所需容量相同，区别在速度。
+- Q4量化的7B模型权重约4–5 GB（Mistral 7B v0.3 Q4_K_M在Ollama中下载为4.4 GB），含4K token上下文后，内存（RAM）或显存（VRAM）合计约需5–6 GB。经验规则：模型参数量（十亿）× 0.7 = Q4下的大致GB数。确切总量取决于模型、量化、上下文长度和运行环境。
+- 7B Q4_K_M：文件4.4 GB，含上下文5–6 GB
+- 7B Q5_K_M：文件5.1 GB，含上下文6–7 GB
+- 7B Q8_0：文件7.7 GB，含上下文8–9 GB
+- Q4量化的7B模型约需5–6 GB内存或显存：Mistral 7B v0.3 Q4_K_M文件为4.4 GB，4K token上下文再增加约0.5 GB
+- 快速规则：参数量（十亿）× 0.7 = Q4下的大致GB数；这是对llama.cpp测得的Q4_K_M每十亿参数约0.61 GB的向上取整
+- 上下文内存随长度增长：Mistral 7B v0.3在f16缓存下，16K token约2.1 GB，32K约4.3 GB，由模型的config.json计算得出
+- 内存和显存的需求量相同；GPU主要让生成更快，装不进显存的模型会有一部分在CPU上运行
+- Q4量化的7B模型合计约需5–6 GB内存或显存：权重约4–5 GB，再加上上下文窗口的KV缓存。
+- 通俗地说：只要上下文不长，且其他程序留出一些内存，7B的Q4模型可以在8 GB内存中留有余量地运行。
+- 总内存等于模型文件、上下文的KV缓存和运行时缓冲区之和。无论放在系统内存（纯CPU推理）还是显存（GPU推理），容量都一样，区别在于速度。[ZAP-Hosting的显存计算器](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)展示了这一算法：运行时缓冲区按约0.5 GB加权重的5 %计算，并给出Llama 3.1 8B在Q4_K_M、8K上下文下为6.4 GB。
+- 速度取决于内存带宽和硬件，而不是内存容量。在[llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)的社区基准表中（LLaMA 7B Q4_0，llama.cpp提交8e672ef），token生成速度在8核GPU的Apple M2上为每秒21.7个token，在10核GPU的M4上为24.1个。关于纯CPU推理，一篇[DEV Community指南](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-
+- 下表列出Ollama库中示例模型的Q4_K_M下载大小（2026年12月22日核对）。它们只包含权重，还需加上上下文内存和运行时缓冲区。
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3在Ollama中的下载大小为：Q4_K_M 4.4 GB，Q5_K_M 5.1 GB，Q8_0 7.7 GB，而FP16为14 GB。</strong>Llama 3.1 8B的同样三种量化分别为4.9 GB、5.7 GB和8.5 GB（Ollama库标签页，2026年12月22日核对）。
+- “4位”文件比参数量×0.5字节更大，因为每个权重块还要存储缩放值：[llama.cpp的quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)在Llama 3.1 8B上测得Q4_K_M为每权重4.89位（约每十亿参数0.61 GB），Q5_K_M为5.70位，Q8_0为8.50位。表中的总量是PromptQuorum的估算（文件，加上4K token的f16 KV缓存约0.5 GB，再加运行时缓冲区），不是实测值。
+- <strong>KV缓存保存上下文中每个token的键和值，因此随上下文长度线性增长，叠加在权重之上。</strong>其大小为 2 × 层数 × KV头数 × 头维度 × token数 × 每个值的字节数。
+- 根据[config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)，Mistral 7B v0.3有32层、8个键/值头、头维度128（隐藏层大小4,096，32个注意力头），因此f16缓存每个token需要131,072字节。[Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)（NousResearch镜像的配置）的层数和头数相同。下表是PromptQuor
+- Ollama默认使用4096 token的上下文，因此本页以4K为基准；修改方法见[Ollama FAQ](https://docs.ollama.com/faq)。该FAQ还指出，q8_0的KV缓存（设置OLLAMA_KV_CACHE_TYPE=q8_0，需要Flash Attention）占用的内存约为f16的一半，精度损失很小，但某些模型（例如Qwen2）的精度损失可能更大。
+- 如果系统内存有16 GB以上，且任务是批处理或后台运行（夜间文档分析、定时摘要），可以只用CPU。CPU上生成较慢，但对非交互式工作可以接受，并且完全省去GPU成本。
+- 需要交互式聊天或编程时选择GPU，并让整个模型放入显存。运行ollama ps并查看Processor列：100% GPU表示模型完全在GPU上；48%/52% CPU/GPU这样的拆分表示一部分从系统内存中运行（Ollama FAQ）。
+- 按GPU档位划分的完整显存说明，请参阅<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">本地LLM需要多少显存</a>。完整的硬件参考，请参阅<a href="/zh/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">本地LLM显存完整指南</a>。
+- 在搭载Apple芯片的Mac上，CPU和GPU共享同一块统一内存，其容量就相当于显存。搭载Apple M5芯片的当前[MacBook Air](https://www.apple.com/macbook-air/specs/)起步为16 GB统一内存，可选24 GB或32 GB（Apple规格页，2026年12月22日核对）。7B的Q4模型可以在其中留有余量地运行，但macOS和其他应用使用的是同一块内存，请预留空间。
+- 通常够，但很紧张。Q4_K_M的7B模型合计约需5–6 GB，其余由操作系统和其他应用占用；一篇DEV Community指南在8 GB机器上为系统和浏览器预留3到4 GB（作者自述）。请关闭其他应用，保持较短的上下文，并预期CPU上每秒只有个位数的token。GPU加速方案见<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">显存指南</a>。
+- llama3.1:8b在Ollama中的下载大小为4.9 GB（Q4_K_M，2026年12月22日核对）。再加上4096 token的f16 KV缓存约0.5 GB（由32层、8个KV头、头维度128算出）和运行时缓冲区。ZAP-Hosting计算器在8K上下文下给出合计6.4 GB（权重4.6 GB、缓存1.0 GB、缓冲区0.8 GB），因此可预留约5.5–6.5 GB。
+- Ollama可以把模型拆分到GPU和系统内存；此时ollama ps会显示48%/52% CPU/GPU这样的拆分。模型仍能运行，但生成会变慢，Plugable称这种下降幅度很大，常常从每秒几个词降到一两个词。要避免这种情况，可选更小的量化，或用<code>/set parameter num_ctx 2048</code>缩小上下文。
+- 并非所有场景都是如此。对批处理、定时处理或非交互式使用，纯CPU生成可以接受，并省去GPU成本。对实时聊天或编程，GPU或Apple芯片生成token要快得多；参见上文标明硬件的速度示例。
+- 仅就权重而言是正确的：Mistral 7B v0.3的Q4_K_M在Ollama中下载为4.4 GB，而参数量×0.7约为4.9 GB（这是向上取整的规则，因为llama.cpp测得Q4_K_M约为每十亿参数0.61 GB）。在4096 token上下文下KV缓存再增加约0.5 GB，因此合计请预留5–6 GB的空闲内存或显存。
+- 量化KV缓存。Ollama FAQ列出了q8_0（约为f16内存的一半）和q4_0（约四分之一，精度损失为小到中等，上下文较大时可能显现）；请在启动服务器前设置OLLAMA_KV_CACHE_TYPE，并注意需要Flash Attention。用num_ctx缩短上下文，也会按比例减小缓存。
+- 像30B-A3B这样的名称，是否表示模型只需要3B的内存？
+- 不是。混合专家模型会把所有专家都保留在内存中。Qwen3-30B-A3B的模型卡写明总参数305亿、每个token激活33亿，Ollama上的qwen3:30b标签下载大小为19 GB，因此内存需求取决于总参数量，而不是激活参数量。
+- [本地LLM需要多少显存？](/zh/prompt-bites/how-much-vram-for-local-llm)
+- [70B模型的显存需求](/zh/prompt-bites/vram-for-70b-model)
+- [本地LLM显存完整指南](/zh/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B、Qwen 14B与Llama 8B对比](/zh/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [适合快速加载模型的SSD](/zh/prompt-bites/best-ssd-fast-model-loading)
+- [2 GB内存能运行RAG吗？](/zh/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama库：mistral标签](https://ollama.com/library/mistral/tags)
+- [Ollama库：llama3.1标签](https://ollama.com/library/llama3.1/tags)
+- [Ollama库：llama3.2标签](https://ollama.com/library/llama3.2/tags)
+- [Ollama库：qwen2.5标签](https://ollama.com/library/qwen2.5/tags)
+- [Ollama库：qwen3标签](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json（NousResearch镜像）](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B模型卡](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167：Apple芯片性能](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM显存计算器](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community：本地运行LLM到底需要多少内存（英文）](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable：本地LLM的GPU显存需求（英文）](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple：MacBook Air技术规格（美国页面，英文）](https://www.apple.com/macbook-air/specs/)
+- RAM para modelos 7B locales en 2026 | PromptQuorum
+- Un modelo 7B en Q4 pesa 4–5 GB (Mistral 7B: 4,4 GB) y necesita 5–6 GB en total con contexto, en RAM o VRAM. Regla: params × 0,7. PromptQuorum.
+- Desarrolladores que estiman los requisitos de hardware de los LLM locales
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Un modelo 7B en Q4 tiene 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M se descarga como 4,4 GB en Ollama) y necesita unos 5–6 GB de RAM o VRAM en total con un contexto de 4K.</strong> CPU y GPU necesitan lo mismo; cambia la velocidad.
+- La regla rápida para CPU y GPU
+- Memoria según la cuantización
+- La longitud de contexto añade memoria
+- Apple Silicon y memoria unificada
+- Un modelo 7B con cuantización Q4 tiene 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M se descarga como 4,4 GB en Ollama) y necesita unos 5–6 GB de RAM o VRAM en total con un contexto de 4K tokens. Regla práctica: parámetros del modelo en miles de millones × 0,7 = GB aproximados en Q4. El total exacto depen
+- 7B Q4_K_M: archivo de 4,4 GB, 5–6 GB con contexto
+- 7B Q5_K_M: archivo de 5,1 GB, 6–7 GB con contexto
+- 7B Q8_0: archivo de 7,7 GB, 8–9 GB con contexto
+- Un modelo 7B en Q4 necesita unos 5–6 GB de RAM o VRAM: el archivo Mistral 7B v0.3 Q4_K_M pesa 4,4 GB, y un contexto de 4K tokens añade unos 0,5 GB
+- Regla rápida: parámetros en miles de millones × 0,7 = GB aproximados en Q4; redondea hacia arriba los 0,61 GB por cada mil millones de parámetros que mide llama.cpp para Q4_K_M
+- La memoria de contexto crece con la longitud: para Mistral 7B v0.3 con caché f16 son unos 2,1 GB con 16K tokens y 4,3 GB con 32K, calculados a partir del config.json del modelo
+- Las necesidades de RAM y de VRAM son del mismo tamaño; una GPU sobre todo acelera la generación, y un modelo que no cabe en la VRAM se ejecuta en parte en la CPU
+- Un modelo 7B con cuantización Q4 necesita en total unos 5–6 GB de RAM o VRAM: unos 4–5 GB para los pesos más la caché KV de la ventana de contexto.
+- En palabras sencillas: un modelo 7B en Q4 cabe con holgura en 8 GB de memoria, siempre que el contexto sea corto y otros programas dejen algo de memoria libre.
+- La memoria total es el archivo del modelo, más la caché KV del contexto, más los búferes de ejecución. Es la misma cantidad si está en la RAM del sistema (inferencia solo con CPU) o en la VRAM (inferencia con GPU); lo que cambia es la velocidad. La [calculadora de VRAM de ZAP-Hosting](https://zap-ho
+- La velocidad depende del ancho de banda de memoria y del hardware, no de la cantidad de memoria. En la tabla comunitaria de la [discusión 4167 de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B en Q4_0, commit 8e672ef de llama.cpp), la generación de tokens llega a 21,7 t
+- La tabla recoge los tamaños de descarga Q4_K_M de modelos de ejemplo de la biblioteca de Ollama (comprobados el 22 de diciembre de 2026). Solo incluyen los pesos: suma la memoria de contexto y los búferes de ejecución.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memoria según la cuantización
+- <strong>En Mistral 7B v0.3, las descargas de Ollama son de 4,4 GB en Q4_K_M, 5,1 GB en Q5_K_M y 7,7 GB en Q8_0, frente a 14 GB en FP16.</strong> En Llama 3.1 8B, las mismas tres cuantizaciones son 4,9 GB, 5,7 GB y 8,5 GB (páginas de etiquetas de la biblioteca de Ollama, comprobadas el 22 de diciembr
+- Un archivo de «4 bits» es mayor que parámetros × 0,5 bytes porque cada bloque de pesos guarda también valores de escala: el [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mide Q4_K_M en 4,89 bits por peso en Llama 3.1 8B (unos 0,61 GB po
+- La longitud de contexto añade memoria
+- <strong>La caché KV guarda las claves y los valores de cada token del contexto, así que crece de forma lineal con la longitud de contexto y se suma a los pesos.</strong> Su tamaño es 2 × capas × cabezas KV × dimensión de cabeza × tokens × bytes por valor.
+- Según su [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 tiene 32 capas, 8 cabezas de clave/valor y una dimensión de cabeza de 128 (tamaño oculto de 4.096 con 32 cabezas de atención), de modo que una caché f16 necesita 131.072 bytes por token. [
+- Ollama usa por defecto un contexto de 4096 tokens, por eso esta página toma 4K como referencia; las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq) explican cómo cambiarlo. Esas mismas preguntas indican que una caché KV q8_0 (define OLLAMA_KV_CACHE_TYPE=q8_0, requiere Flash Attention) 
+- Elige solo CPU si tienes 16+ GB de RAM del sistema y tus tareas son por lotes o en segundo plano (análisis de documentos por la noche, resúmenes programados). La generación es más lenta en una CPU, algo aceptable para trabajo no interactivo que evita por completo el coste de una GPU.
+- Elige una GPU si necesitas chat o programación interactivos, y mantén todo el modelo en la VRAM. Ejecuta ollama ps y mira la columna Processor: 100% GPU significa que el modelo está entero en la GPU, mientras que un reparto como 48%/52% CPU/GPU significa que una parte se ejecuta desde la memoria del
+- Para el desglose completo de VRAM por nivel de GPU, consulta <a href="/es/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">cuánta VRAM necesita un LLM local</a>. Para la referencia completa de hardware, consulta la <a href="/es/local-llms/how-much-vram-local-llm" class=
+- Apple Silicon y memoria unificada
+- En un Mac con Apple silicon, la CPU y la GPU comparten un único conjunto de memoria unificada, cuyo tamaño ocupa el lugar de la VRAM. El [MacBook Air](https://www.apple.com/es/macbook-air/specs/) actual con el chip Apple M5 parte de 16 GB de memoria unificada, con 24 GB o 32 GB como opción (especifi
+- Respuestas rápidas sobre la RAM de los modelos 7B
+- ¿Bastan 8 GB de RAM del sistema para ejecutar un modelo 7B sin GPU?
+- A menudo sí, pero va justo. Un modelo 7B en Q4_K_M necesita unos 5–6 GB en total, y el sistema operativo y otras apps usan el resto; una guía de DEV Community cuenta 3 a 4 GB para el sistema y el navegador en un equipo de 8 GB (dato declarado por el autor). Cierra otras apps, mantén el contexto cort
+- 4,9 GB es la descarga de Ollama de llama3.1:8b (Q4_K_M, comprobada el 22 de diciembre de 2026). Suma unos 0,5 GB de una caché KV f16 de 4096 tokens (calculada con 32 capas, 8 cabezas KV y dimensión de cabeza 128) más los búferes de ejecución. La calculadora de ZAP-Hosting da 6,4 GB en total con un c
+- ¿Qué pasa cuando un modelo supera la VRAM disponible?
+- Ollama puede repartir un modelo entre la GPU y la memoria del sistema; ollama ps muestra entonces un reparto como 48%/52% CPU/GPU. El modelo sigue funcionando, pero la generación se ralentiza, y Plugable describe la penalización como enorme, a menudo de varias palabras por segundo a una o dos. Para 
+- ¿La inferencia con GPU es siempre mejor que con CPU?
+- No para todos los usos. Para tareas por lotes, procesamiento programado o uso no interactivo, la generación solo con CPU es aceptable y evita costes de GPU. Para chat o programación en tiempo real, una GPU o un chip Apple silicon genera tokens mucho más rápido; mira los ejemplos de velocidad con har
+- Sí, solo para los pesos: Mistral 7B v0.3 en Q4_K_M se descarga como 4,4 GB en Ollama, y params × 0,7 da unos 4,9 GB (una regla redondeada hacia arriba, porque llama.cpp mide Q4_K_M en unos 0,61 GB por cada mil millones de parámetros). La caché KV añade unos 0,5 GB con un contexto de 4096 tokens, así
+- ¿Cómo puedo reducir la memoria que usa un contexto largo?
+- Cuantiza la caché KV. Las preguntas frecuentes de Ollama mencionan q8_0 (aproximadamente la mitad de memoria que f16) y q4_0 (aproximadamente una cuarta parte, con una pérdida de precisión de pequeña a media que puede notarse con contextos grandes); define OLLAMA_KV_CACHE_TYPE antes de iniciar el se
+- ¿Un nombre como 30B-A3B significa que el modelo solo necesita 3B de memoria?
+- No. Un modelo de mezcla de expertos mantiene todos sus expertos en memoria. La ficha del modelo Qwen3-30B-A3B indica 30,5B parámetros en total y 3,3B activados por token, y la etiqueta qwen3:30b de Ollama es una descarga de 19 GB; la memoria necesaria sigue al total, no a los parámetros activados.
+- [¿Cuánta VRAM necesita un LLM local?](/es/prompt-bites/how-much-vram-for-local-llm)
+- [Requisitos de VRAM de un modelo 70B](/es/prompt-bites/vram-for-70b-model)
+- [Guía completa de VRAM para LLM locales](/es/local-llms/how-much-vram-local-llm)
+- [Comparativa Mistral Small 24B, Qwen 14B y Llama 8B](/es/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Mejor SSD para cargar modelos rápido](/es/prompt-bites/best-ssd-fast-model-loading)
+- [¿Se puede ejecutar RAG con 2 GB de RAM?](/es/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Biblioteca de Ollama: etiquetas de mistral](https://ollama.com/library/mistral/tags)
+- [Biblioteca de Ollama: etiquetas de llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Biblioteca de Ollama: etiquetas de llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca de Ollama: etiquetas de qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Biblioteca de Ollama: etiquetas de qwen3](https://ollama.com/library/qwen3/tags)
+- [Preguntas frecuentes de Ollama](https://docs.ollama.com/faq)
+- [config.json de Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json de Llama 3.1 8B (espejo de NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Ficha del modelo Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discusión 4167 de llama.cpp: rendimiento en Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculadora de VRAM para LLM de ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: cuánta RAM necesitas de verdad para LLM locales (en inglés)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: requisitos de VRAM de GPU para LLM locales (en inglés)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: especificaciones técnicas del MacBook Air](https://www.apple.com/es/macbook-air/specs/)
+- RAM para modelos 7B locais em 2026 | PromptQuorum
+- Um modelo 7B em Q4 tem 4–5 GB de pesos (Mistral 7B: 4,4 GB) e precisa de 5–6 GB no total com contexto, em RAM ou VRAM. Regra: params × 0,7. PromptQuorum.
+- Desenvolvedores que estimam os requisitos de hardware de LLMs locais
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Um modelo 7B em Q4 tem 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M é baixado com 4,4 GB no Ollama) e precisa de cerca de 5–6 GB de RAM ou VRAM no total com um contexto de 4K.</strong> CPU e GPU precisam da mesma quantidade; muda a velocidade.
+- A regra rápida para CPU e GPU
+- Memória por nível de quantização
+- O tamanho do contexto adiciona memória
+- Quando escolher CPU ou GPU
+- Apple Silicon e memória unificada
+- Um modelo 7B com quantização Q4 tem 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M é baixado com 4,4 GB no Ollama) e precisa de cerca de 5–6 GB de RAM ou VRAM no total com um contexto de 4K tokens. Regra prática: parâmetros do modelo em bilhões × 0,7 = GB aproximados em Q4. O total exato depende do modelo,
+- 7B Q4_K_M: arquivo de 4,4 GB, 5–6 GB com contexto
+- 7B Q5_K_M: arquivo de 5,1 GB, 6–7 GB com contexto
+- 7B Q8_0: arquivo de 7,7 GB, 8–9 GB com contexto
+- Um modelo 7B em Q4 precisa de cerca de 5–6 GB de RAM ou VRAM: o arquivo Mistral 7B v0.3 Q4_K_M tem 4,4 GB, e um contexto de 4K tokens adiciona cerca de 0,5 GB
+- Regra rápida: parâmetros em bilhões × 0,7 = GB aproximados em Q4; ela arredonda para cima os 0,61 GB por bilhão de parâmetros que o llama.cpp mede para Q4_K_M
+- A memória de contexto cresce com o tamanho: para o Mistral 7B v0.3 com cache f16, são cerca de 2,1 GB com 16K tokens e 4,3 GB com 32K, calculados a partir do config.json do modelo
+- As necessidades de RAM e de VRAM têm o mesmo tamanho; uma GPU acelera principalmente a geração, e um modelo que não cabe na VRAM roda em parte na CPU
+- Um modelo 7B com quantização Q4 precisa no total de cerca de 5–6 GB de RAM ou VRAM: aproximadamente 4–5 GB para os pesos mais o cache KV da janela de contexto.
+- Em termos simples: um modelo 7B em Q4 cabe com folga em 8 GB de memória, desde que o contexto seja curto e outros programas deixem alguma memória livre.
+- A memória total é o arquivo do modelo, mais o cache KV do contexto, mais os buffers de execução. É a mesma quantidade esteja ela na RAM do sistema (inferência só com CPU) ou na VRAM (inferência com GPU); o que muda é a velocidade. A [calculadora de VRAM da ZAP-Hosting](https://zap-hosting.com/en/too
+- A velocidade depende da largura de banda da memória e do hardware, não da quantidade de memória. Na tabela comunitária da [discussão 4167 do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B em Q4_0, commit 8e672ef do llama.cpp), a geração de tokens chega a 21,7 tokens por
+- A tabela lista os tamanhos de download Q4_K_M de modelos de exemplo da biblioteca do Ollama (conferidos em 22 de dezembro de 2026). Eles cobrem só os pesos: some a memória de contexto e os buffers de execução.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memória por nível de quantização
+- <strong>No Mistral 7B v0.3, os downloads do Ollama são de 4,4 GB em Q4_K_M, 5,1 GB em Q5_K_M e 7,7 GB em Q8_0, contra 14 GB em FP16.</strong> No Llama 3.1 8B, as mesmas três quantizações são 4,9 GB, 5,7 GB e 8,5 GB (páginas de tags da biblioteca do Ollama, conferidas em 22 de dezembro de 2026).
+- Um arquivo de “4 bits” é maior que parâmetros × 0,5 byte porque cada bloco de pesos também guarda valores de escala: o [README do quantize do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mede o Q4_K_M em 4,89 bits por peso no Llama 3.1 8B (cerca de 0,61 GB p
+- O tamanho do contexto adiciona memória
+- <strong>O cache KV guarda as chaves e os valores de cada token do contexto; por isso cresce de forma linear com o tamanho do contexto e se soma aos pesos.</strong> Seu tamanho é 2 × camadas × cabeças KV × dimensão da cabeça × tokens × bytes por valor.
+- Segundo o [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), o Mistral 7B v0.3 tem 32 camadas, 8 cabeças de chave/valor e dimensão de cabeça 128 (tamanho oculto de 4.096 com 32 cabeças de atenção), então um cache f16 precisa de 131.072 bytes por token. O [Llama 3.
+- O Ollama usa por padrão um contexto de 4096 tokens, e por isso esta página adota 4K como referência; as [perguntas frequentes do Ollama](https://docs.ollama.com/faq) explicam como mudá-lo. As mesmas perguntas dizem que um cache KV q8_0 (defina OLLAMA_KV_CACHE_TYPE=q8_0, exige Flash Attention) usa ce
+- Quando escolher CPU ou GPU
+- Escolha só CPU se você tem 16+ GB de RAM do sistema e suas tarefas são em lote ou em segundo plano (análise de documentos à noite, resumos agendados). A geração é mais lenta na CPU, o que é aceitável para trabalho não interativo e evita por completo o custo de uma GPU.
+- Escolha uma GPU se você precisa de chat ou programação interativos, e mantenha o modelo inteiro na VRAM. Execute ollama ps e veja a coluna Processor: 100% GPU significa que o modelo está todo na GPU, enquanto uma divisão como 48%/52% CPU/GPU significa que parte roda a partir da memória do sistema (p
+- Para o detalhamento completo de VRAM por nível de GPU, veja <a href="/pt/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">quanta VRAM um LLM local precisa</a>. Para a referência completa de hardware, veja o <a href="/pt/local-llms/how-much-vram-local-llm" class="text-pr
+- Apple Silicon e memória unificada
+- Em um Mac com Apple silicon, a CPU e a GPU compartilham um único pool de memória unificada, cujo tamanho ocupa o lugar da VRAM. O [MacBook Air](https://www.apple.com/br/macbook-air/specs/) atual com o chip Apple M5 começa em 16 GB de memória unificada, com 24 GB ou 32 GB como opção (especificações d
+- 8 GB de RAM do sistema bastam para rodar um modelo 7B sem GPU?
+- Muitas vezes sim, mas fica apertado. Um modelo 7B em Q4_K_M precisa de cerca de 5–6 GB no total, e o sistema operacional e outros apps usam o resto; um guia da DEV Community conta 3 a 4 GB para o sistema e o navegador em uma máquina de 8 GB (dado informado pelo autor). Feche outros apps, mantenha o 
+- 4,9 GB é o download do Ollama do llama3.1:8b (Q4_K_M, conferido em 22 de dezembro de 2026). Some cerca de 0,5 GB de um cache KV f16 de 4096 tokens (calculado com 32 camadas, 8 cabeças KV e dimensão de cabeça 128) mais os buffers de execução. A calculadora da ZAP-Hosting dá 6,4 GB no total com contex
+- O Ollama pode dividir um modelo entre a GPU e a memória do sistema; o ollama ps mostra então uma divisão como 48%/52% CPU/GPU. O modelo continua rodando, mas a geração fica mais lenta, e a Plugable descreve a perda como enorme, muitas vezes de várias palavras por segundo para uma ou duas. Para evita
+- A inferência com GPU é sempre melhor que com CPU?
+- Não para todos os usos. Para tarefas em lote, processamento agendado ou uso não interativo, a geração só com CPU é aceitável e evita custos de GPU. Para chat ou programação em tempo real, uma GPU ou um chip Apple silicon gera tokens bem mais rápido; veja os exemplos de velocidade com hardware nomead
+- Sim, só para os pesos: o Mistral 7B v0.3 em Q4_K_M é baixado com 4,4 GB no Ollama, e params × 0,7 dá cerca de 4,9 GB (uma regra arredondada para cima, pois o llama.cpp mede o Q4_K_M em cerca de 0,61 GB por bilhão de parâmetros). O cache KV adiciona cerca de 0,5 GB com contexto de 4096 tokens; então 
+- Como reduzir a memória que um contexto longo usa?
+- Quantize o cache KV. As perguntas frequentes do Ollama citam q8_0 (cerca de metade da memória do f16) e q4_0 (cerca de um quarto, com perda de precisão de pequena a média que pode aparecer em contextos grandes); defina OLLAMA_KV_CACHE_TYPE antes de iniciar o servidor, e note que é preciso Flash Atte
+- Um nome como 30B-A3B significa que o modelo precisa de apenas 3B de memória?
+- Não. Um modelo de mistura de especialistas mantém todos os especialistas na memória. A ficha do modelo Qwen3-30B-A3B indica 30,5B de parâmetros no total e 3,3B ativados por token, e a tag qwen3:30b do Ollama é um download de 19 GB; a memória necessária acompanha o total, não os parâmetros ativados.
+- [Quanta VRAM um LLM local precisa?](/pt/prompt-bites/how-much-vram-for-local-llm)
+- [Requisitos de VRAM de um modelo 70B](/pt/prompt-bites/vram-for-70b-model)
+- [Guia completo de VRAM para LLMs locais](/pt/local-llms/how-much-vram-local-llm)
+- [Comparação Mistral Small 24B, Qwen 14B e Llama 8B](/pt/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Melhor SSD para carregar modelos rápido](/pt/prompt-bites/best-ssd-fast-model-loading)
+- [Dá para rodar RAG com 2 GB de RAM?](/pt/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Biblioteca do Ollama: tags do mistral](https://ollama.com/library/mistral/tags)
+- [Biblioteca do Ollama: tags do llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Biblioteca do Ollama: tags do llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca do Ollama: tags do qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Biblioteca do Ollama: tags do qwen3](https://ollama.com/library/qwen3/tags)
+- [Perguntas frequentes do Ollama](https://docs.ollama.com/faq)
+- [config.json do Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json do Llama 3.1 8B (espelho da NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Ficha do modelo Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README do quantize do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discussão 4167 do llama.cpp: desempenho em Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculadora de VRAM para LLM da ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: de quanta RAM você realmente precisa para LLMs locais (em inglês)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: requisitos de VRAM de GPU para LLMs locais (em inglês)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: especificações técnicas do MacBook Air](https://www.apple.com/br/macbook-air/specs/)
+- نموذج 7B بتكميم Q4 أوزانه 4–5 GB (Mistral 7B: 4.4 GB) ويحتاج 5–6 GB إجمالاً مع السياق، في RAM أو VRAM. القاعدة: المعاملات × 0.7. PromptQuorum.
+- المطورون الذين يقدّرون متطلبات عتاد نماذج LLM المحلية
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>يبلغ حجم أوزان نموذج 7B بتكميم Q4 نحو 4–5 GB (ينزَّل Mistral 7B v0.3 Q4_K_M في Ollama بحجم 4.4 GB)، ويحتاج إجمالاً إلى نحو 5–6 GB من RAM أو VRAM مع سياق 4K.</strong> يحتاج المعالج CPU وبطاقة GPU إلى القدر نفسه؛ والفرق في السرعة.
+- القاعدة السريعة لـ CPU وGPU
+- الذاكرة حسب مستوى التكميم
+- Apple Silicon والذاكرة الموحدة
+- يبلغ حجم أوزان نموذج 7B بتكميم Q4 نحو 4–5 GB (ينزَّل Mistral 7B v0.3 Q4_K_M في Ollama بحجم 4.4 GB)، ويحتاج إجمالاً إلى نحو 5–6 GB من RAM أو VRAM مع سياق 4K رمز. القاعدة التقريبية: معاملات النموذج بالمليار × 0.7 = الحجم التقريبي بـ GB عند Q4. يعتمد الإجمالي الدقيق على النموذج والتكميم وطول السياق وبي
+- 7B بتكميم Q4_K_M: ملف 4.4 GB، و5–6 GB مع السياق
+- 7B بتكميم Q5_K_M: ملف 5.1 GB، و6–7 GB مع السياق
+- 7B بتكميم Q8_0: ملف 7.7 GB، و8–9 GB مع السياق
+- يحتاج نموذج 7B بتكميم Q4 إلى نحو 5–6 GB من RAM أو VRAM: ملف Mistral 7B v0.3 Q4_K_M حجمه 4.4 GB، ويضيف سياق 4K رمز نحو 0.5 GB
+- قاعدة سريعة: عدد المعاملات بالمليار × 0.7 = الحجم التقريبي بـ GB عند Q4؛ وهي تقريب إلى الأعلى للقيمة 0.61 GB لكل مليار معامل التي يقيسها llama.cpp لـ Q4_K_M
+- تنمو ذاكرة السياق مع الطول: في Mistral 7B v0.3 بذاكرة f16 المؤقتة نحو 2.1 GB عند 16K رمز و4.3 GB عند 32K، محسوبة من ملف config.json الخاص بالنموذج
+- احتياج RAM وVRAM متساوٍ في الحجم؛ وتسرّع بطاقة GPU التوليد أساساً، والنموذج الذي لا يتسع في VRAM يعمل جزئياً على CPU
+- يحتاج نموذج 7B بتكميم Q4 إجمالاً إلى نحو 5–6 GB من RAM أو VRAM: نحو 4–5 GB للأوزان إضافة إلى ذاكرة KV المؤقتة لنافذة السياق.
+- ببساطة: يتسع نموذج 7B بتكميم Q4 في ذاكرة 8 GB بهامش جيد، ما دام السياق قصيراً وتترك البرامج الأخرى بعض الذاكرة حرة.
+- القاعدة السريعة لـ CPU وGPU
+- الذاكرة الإجمالية هي ملف النموذج مضافاً إليه ذاكرة KV المؤقتة للسياق ومخازن التشغيل المؤقتة. وهي بالقدر نفسه سواء كانت في RAM النظام (استدلال بـ CPU فقط) أم في VRAM (استدلال بـ GPU)؛ والذي يتغير هو السرعة. تعرض [حاسبة VRAM من ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calc
+- تعتمد السرعة على عرض نطاق الذاكرة والعتاد، لا على حجم الذاكرة. في جدول القياسات المجتمعي ضمن [نقاش llama.cpp رقم 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (نموذج LLaMA 7B بتكميم Q4_0، الإيداع 8e672ef في llama.cpp) يصل توليد الرموز إلى 21.7 رمزاً في الثانية على Apple M2 بـ 8 أنوية
+- يسرد الجدول أحجام تنزيل Q4_K_M لنماذج مثال من مكتبة Ollama (تم التحقق في 22 ديسمبر 2026). وهي تغطي الأوزان فقط، فأضف إليها ذاكرة السياق ومخازن التشغيل.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- الذاكرة حسب مستوى التكميم
+- <strong>بالنسبة إلى Mistral 7B v0.3، تبلغ تنزيلات Ollama 4.4 GB عند Q4_K_M و5.1 GB عند Q5_K_M و7.7 GB عند Q8_0، مقابل 14 GB عند FP16.</strong> وفي Llama 3.1 8B تبلغ مستويات التكميم الثلاثة نفسها 4.9 GB و5.7 GB و8.5 GB (صفحات وسوم مكتبة Ollama، تم التحقق في 22 ديسمبر 2026).
+- ملف «4 بتات» أكبر من المعاملات × 0.5 بايت لأن كل كتلة أوزان تخزّن أيضاً قيم المقياس: يقيس [ملف README الخاص بـ quantize في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) تكميم Q4_K_M عند 4.89 بت لكل وزن في Llama 3.1 8B (نحو 0.61 GB لكل مليار معامل)، وQ5_K_M عن
+- <strong>تخزّن ذاكرة KV المؤقتة المفاتيح والقيم لكل رمز في السياق، لذا تنمو خطياً مع طول السياق وتُضاف فوق الأوزان.</strong> حجمها = 2 × الطبقات × رؤوس KV × بُعد الرأس × الرموز × البايتات لكل قيمة.
+- بحسب ملف [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)، يضم Mistral 7B v0.3 عدد 32 طبقة و8 رؤوس للمفاتيح/القيم وبُعد رأس 128 (حجم مخفي 4,096 على 32 رأس انتباه)، لذا تحتاج ذاكرة f16 المؤقتة إلى 131,072 بايت لكل رمز. ولدى [Llama 3.1 8B](https://huggingface.co/No
+- يستخدم Ollama سياقاً من 4096 رمزاً افتراضياً، ولهذا تعتمد هذه الصفحة 4K مرجعاً؛ وتشرح [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq) كيفية تغييره. وتذكر الأسئلة نفسها أن ذاكرة KV المؤقتة بصيغة q8_0 (اضبط OLLAMA_KV_CACHE_TYPE=q8_0، وتتطلب Flash Attention) تستخدم نحو نصف ذاكرة f16 مع فقدان ض
+- اختر CPU فقط إذا كان لديك 16 GB أو أكثر من RAM النظام وكانت مهامك دفعية أو في الخلفية (تحليل المستندات ليلاً، تلخيص مجدول). التوليد أبطأ على CPU، وهذا مقبول للأعمال غير التفاعلية ويجنّبك تكلفة GPU بالكامل.
+- اختر GPU إذا كنت تحتاج إلى دردشة أو برمجة تفاعلية، وأبقِ النموذج كاملاً في VRAM. شغّل ollama ps وانظر عمود Processor: تعني 100% GPU أن النموذج كله على GPU، بينما يعني توزيع مثل 48%/52% CPU/GPU أن جزءاً منه يعمل من ذاكرة النظام (الأسئلة الشائعة لـ Ollama).
+- للاطلاع على تفصيل VRAM الكامل حسب فئة GPU، راجع <a href="/ar/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">كم VRAM يحتاج نموذج LLM محلي</a>. وللمرجع الكامل للعتاد، راجع <a href="/ar/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">الدليل الكام
+- Apple Silicon والذاكرة الموحدة
+- في جهاز Mac بمعالج Apple silicon يتشارك CPU وGPU مجمّعاً واحداً من الذاكرة الموحدة، ويحل حجمه محل VRAM. يبدأ [MacBook Air](https://www.apple.com/macbook-air/specs/) الحالي بمعالج Apple M5 بذاكرة موحدة 16 GB، مع خيارين 24 GB أو 32 GB (مواصفات Apple، صفحة الولايات المتحدة بالإنجليزية، تم التحقق في 22 
+- إجابات سريعة عن ذاكرة نماذج 7B
+- هل تكفي 8 GB من RAM النظام لتشغيل نموذج 7B من دون GPU؟
+- غالباً نعم، لكن الهامش ضيق. يحتاج نموذج 7B بتكميم Q4_K_M إلى نحو 5–6 GB إجمالاً، ويستهلك نظام التشغيل والتطبيقات الأخرى الباقي؛ ويحتسب دليل على DEV Community ما بين 3 و4 GB لنظام التشغيل والمتصفح على جهاز 8 GB (بإفادة الكاتب نفسه). أغلق التطبيقات الأخرى، وأبقِ السياق قصيراً، وتوقع رموزاً بخانة واحدة
+- 4.9 GB هو تنزيل Ollama لـ llama3.1:8b (Q4_K_M، تم التحقق في 22 ديسمبر 2026). أضف نحو 0.5 GB لذاكرة KV المؤقتة بصيغة f16 لسياق 4096 رمزاً (محسوبة من 32 طبقة و8 رؤوس KV وبُعد رأس 128) زائد مخازن التشغيل. تذكر حاسبة ZAP-Hosting إجمالاً قدره 6.4 GB عند سياق 8K (الأوزان 4.6 GB، الذاكرة المؤقتة 1.0 GB، ال
+- يستطيع Ollama تقسيم النموذج بين GPU وذاكرة النظام؛ وعندها يعرض ollama ps توزيعاً مثل 48%/52% CPU/GPU. يستمر النموذج في العمل لكن التوليد يبطؤ، وتصف Plugable هذا التراجع بأنه كبير، وكثيراً ما ينزل من عدة كلمات في الثانية إلى كلمة أو اثنتين. لتجنب ذلك اختر تكميماً أصغر أو قلّل السياق عبر <code>/set pa
+- هل الاستدلال بـ GPU أفضل دائماً من CPU؟
+- ليس في كل حالة استخدام. في المهام الدفعية أو المعالجة المجدولة أو الاستخدام غير التفاعلي، يكون التوليد بـ CPU فقط مقبولاً ويتجنب تكاليف GPU. أما في الدردشة أو البرمجة الفورية فتولّد بطاقة GPU أو شريحة Apple silicon الرموز أسرع بكثير؛ راجع أمثلة السرعة بعتاد مسمّى أعلاه.
+- نعم، للأوزان وحدها: ينزَّل Mistral 7B v0.3 بتكميم Q4_K_M في Ollama بحجم 4.4 GB، وتعطي المعاملات × 0.7 نحو 4.9 GB (قاعدة مقرَّبة إلى الأعلى لأن llama.cpp يقيس Q4_K_M عند نحو 0.61 GB لكل مليار معامل). وتضيف ذاكرة KV المؤقتة نحو 0.5 GB عند سياق 4096 رمزاً، فخصص 5–6 GB من RAM أو VRAM الحرة إجمالاً.
+- كيف أقلل الذاكرة التي يستهلكها السياق الطويل؟
+- كمِّم ذاكرة KV المؤقتة. تذكر الأسئلة الشائعة لـ Ollama الصيغة q8_0 (نحو نصف ذاكرة f16) والصيغة q4_0 (نحو الربع، مع فقدان صغير إلى متوسط في الدقة قد يظهر في السياقات الكبيرة)؛ اضبط OLLAMA_KV_CACHE_TYPE قبل تشغيل الخادم، وانتبه إلى أنها تتطلب Flash Attention. كما يقلل تقصير السياق عبر num_ctx الذاكرة 
+- هل يعني اسم مثل 30B-A3B أن النموذج يحتاج إلى ذاكرة 3B فقط؟
+- لا. يحتفظ نموذج خليط الخبراء بجميع خبرائه في الذاكرة. تذكر بطاقة نموذج Qwen3-30B-A3B أن إجمالي معاملاته 30.5B وأن المفعّل لكل رمز 3.3B، ووسم qwen3:30b في Ollama تنزيله 19 GB؛ فاحتياج الذاكرة يتبع الإجمالي لا عدد المعاملات المفعّلة.
+- [كم VRAM يحتاج نموذج LLM محلي؟](/ar/prompt-bites/how-much-vram-for-local-llm)
+- [متطلبات VRAM لنموذج 70B](/ar/prompt-bites/vram-for-70b-model)
+- [الدليل الكامل لـ VRAM لنماذج LLM المحلية](/ar/local-llms/how-much-vram-local-llm)
+- [مقارنة Mistral Small 24B وQwen 14B وLlama 8B](/ar/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [أفضل SSD لتحميل النماذج بسرعة](/ar/prompt-bites/best-ssd-fast-model-loading)
+- [هل يمكن تشغيل RAG بذاكرة 2 GB؟](/ar/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [مكتبة Ollama: وسوم mistral](https://ollama.com/library/mistral/tags)
+- [مكتبة Ollama: وسوم llama3.1](https://ollama.com/library/llama3.1/tags)
+- [مكتبة Ollama: وسوم llama3.2](https://ollama.com/library/llama3.2/tags)
+- [مكتبة Ollama: وسوم qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [مكتبة Ollama: وسوم qwen3](https://ollama.com/library/qwen3/tags)
+- [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq)
+- [ملف config.json لنموذج Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [ملف config.json لنموذج Llama 3.1 8B (نسخة NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [بطاقة نموذج Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [ملف README الخاص بـ quantize في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [نقاش llama.cpp رقم 4167: الأداء على Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [حاسبة VRAM لنماذج LLM من ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: كم RAM تحتاج فعلاً لتشغيل LLM محلياً (بالإنجليزية)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: متطلبات VRAM لبطاقات GPU لنماذج LLM المحلية (بالإنجليزية)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: المواصفات التقنية لـ MacBook Air (بالإنجليزية)](https://www.apple.com/macbook-air/specs/)
+- 7B Q4 모델은 가중치 4~5 GB(Mistral 7B 4.4 GB), 컨텍스트 포함 총 5~6 GB의 RAM 또는 VRAM이 필요합니다. 공식: 파라미터 × 0.7. PromptQuorum.
+- 로컬 LLM의 하드웨어 요구사항을 가늠하는 개발자
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4 양자화 7B 모델은 가중치가 4~5 GB(Mistral 7B v0.3 Q4_K_M은 Ollama에서 4.4 GB 다운로드)이며, 4K 컨텍스트를 포함하면 총 5~6 GB의 RAM 또는 VRAM이 필요합니다.</strong> CPU와 GPU의 필요량은 같고, 속도만 다릅니다.
+- Q4 양자화 7B 모델은 가중치가 4~5 GB(Mistral 7B v0.3 Q4_K_M은 Ollama에서 4.4 GB 다운로드)이며, 4K 토큰 컨텍스트를 포함하면 총 5~6 GB의 RAM 또는 VRAM이 필요합니다. 계산 공식: 모델 파라미터(십억 단위) × 0.7 = Q4 기준 근사 GB. 정확한 총량은 모델, 양자화, 컨텍스트 길이, 실행 환경에 따라 달라집니다.
+- 7B Q4_K_M: 파일 4.4 GB, 컨텍스트 포함 5~6 GB
+- 7B Q5_K_M: 파일 5.1 GB, 컨텍스트 포함 6~7 GB
+- 7B Q8_0: 파일 7.7 GB, 컨텍스트 포함 8~9 GB
+- Q4 양자화 7B 모델에는 약 5~6 GB의 RAM 또는 VRAM이 필요합니다. Mistral 7B v0.3 Q4_K_M 파일은 4.4 GB이고, 4K 토큰 컨텍스트가 약 0.5 GB를 더합니다
+- 빠른 기준: 파라미터 수(십억 단위) × 0.7 = Q4 기준 근사 GB입니다. llama.cpp가 Q4_K_M에서 측정한 십억 파라미터당 0.61 GB를 올림한 값입니다
+- 컨텍스트 메모리는 길이에 따라 늘어납니다. f16 캐시를 쓰는 Mistral 7B v0.3에서는 모델의 config.json으로 계산한 값이 16K 토큰에서 약 2.1 GB, 32K에서 약 4.3 GB입니다
+- RAM과 VRAM의 필요량은 같은 크기입니다. GPU는 주로 생성 속도를 높이며, VRAM에 들어가지 않는 모델은 일부가 CPU에서 실행됩니다
+- Q4 양자화 7B 모델은 가중치 약 4~5 GB에 컨텍스트 윈도우용 KV 캐시를 더해 총 5~6 GB의 RAM 또는 VRAM이 필요합니다.
+- 쉽게 말해, 7B Q4 모델은 컨텍스트가 짧고 다른 프로그램이 메모리를 조금 비워 두면 8 GB 메모리에 여유 있게 들어갑니다.
+- 전체 메모리는 모델 파일, 컨텍스트용 KV 캐시, 실행 버퍼를 합한 값입니다. 시스템 RAM(CPU 전용 추론)에 있든 VRAM(GPU 추론)에 있든 양은 같고, 달라지는 것은 속도입니다. [ZAP-Hosting의 VRAM 계산기](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)가 계산 방식을 보여 줍니다. 실행 버퍼로 약 0.5 GB에 가중치의 5 %를 더하며, Llama 3.1 8B의 Q4_K_M, 8K 컨텍스트에서 6.4 GB로 제시합니다.
+- 속도는 메모리 용량이 아니라 메모리 대역폭과 하드웨어에 좌우됩니다. [llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)의 커뮤니티 벤치마크 표(LLaMA 7B Q4_0, llama.cpp 커밋 8e672ef)에서 토큰 생성 속도는 GPU 8코어 Apple M2에서 초당 21.7토큰, GPU 10코어 M4에서 24.1토큰입니다. CPU 전용 추론에 대해서는 [DEV Community의 한 가이드](https://dev.to/paveles
+- 표는 Ollama 라이브러리에 있는 예시 모델의 Q4_K_M 다운로드 크기입니다(2026년 12월 22일 확인). 가중치만의 크기이므로 컨텍스트 메모리와 실행 버퍼를 더해야 합니다.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3의 Ollama 다운로드는 Q4_K_M에서 4.4 GB, Q5_K_M에서 5.1 GB, Q8_0에서 7.7 GB이며, FP16의 14 GB와 대비됩니다.</strong> Llama 3.1 8B의 같은 세 양자화는 4.9 GB, 5.7 GB, 8.5 GB입니다(Ollama 라이브러리 태그 페이지, 2026년 12월 22일 확인).
+- "4비트" 파일이 파라미터 수 × 0.5바이트보다 큰 이유는 가중치 블록마다 스케일 값도 저장하기 때문입니다. [llama.cpp의 quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)는 Llama 3.1 8B에서 Q4_K_M을 가중치당 4.89비트(십억 파라미터당 약 0.61 GB), Q5_K_M을 5.70비트, Q8_0을 8.50비트로 측정합니다. 표의 총량은 PromptQuorum의 추정치(파일, 4K 토큰 f16 
+- <strong>KV 캐시는 컨텍스트의 모든 토큰에 대한 키와 값을 저장하므로 컨텍스트 길이에 비례해 늘어나며, 가중치 위에 더해집니다.</strong> 크기는 2 × 레이어 수 × KV 헤드 수 × 헤드 차원 × 토큰 수 × 값당 바이트 수입니다.
+- [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)에 따르면 Mistral 7B v0.3은 32개 레이어, 8개의 키/값 헤드, 헤드 차원 128(은닉 크기 4,096, 어텐션 헤드 32개)이므로 f16 캐시는 토큰당 131,072바이트가 필요합니다. [Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)(NousResear
+- Ollama의 기본 컨텍스트는 4096토큰이며, 이 페이지가 4K를 기준으로 삼는 이유입니다. 변경 방법은 [Ollama FAQ](https://docs.ollama.com/faq)에 나와 있습니다. 같은 FAQ에 따르면 q8_0 KV 캐시(OLLAMA_KV_CACHE_TYPE=q8_0 설정, Flash Attention 필요)는 f16의 약 절반 메모리를 쓰고 정밀도 손실은 매우 작으며, Qwen2 같은 일부 모델은 정밀도를 더 잃을 수 있습니다.
+- 시스템 RAM이 16 GB 이상이고 작업이 배치나 백그라운드 방식(야간 문서 분석, 예약 요약)이라면 CPU 전용을 선택하십시오. CPU에서는 생성이 느리지만 비대화형 작업에서는 허용할 만하며 GPU 비용이 전혀 들지 않습니다.
+- 대화형 채팅이나 코딩이 필요하면 GPU를 선택하고 모델 전체를 VRAM에 두십시오. ollama ps를 실행해 Processor 열을 확인합니다. 100% GPU는 모델이 전부 GPU에 있다는 뜻이고, 48%/52% CPU/GPU 같은 분할은 일부가 시스템 메모리에서 실행된다는 뜻입니다(Ollama FAQ).
+- GPU 등급별 VRAM 상세 내용은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">로컬 LLM에 필요한 VRAM</a>을, 전체 하드웨어 참고 자료는 <a href="/ko/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">로컬 LLM용 VRAM 전체 가이드</a>를 참고하십시오.
+- Apple 실리콘을 쓰는 Mac에서는 CPU와 GPU가 하나의 통합 메모리 풀을 공유하며, 그 용량이 VRAM을 대신합니다. Apple M5 칩을 탑재한 현재의 [MacBook Air](https://www.apple.com/kr/macbook-air/specs/)는 Apple Korea 사양 페이지 기준으로 통합 메모리 16 GB부터 시작하고 24 GB 또는 32 GB를 선택할 수 있습니다(2026년 12월 22일 확인). 7B Q4 모델은 이 풀에 여유 있게 들어가지만, macOS와 다른 앱도 같은 메모리를 쓰므로 여유를 남겨 
+- GPU 없이 7B 모델을 실행하려면 시스템 RAM 8 GB로 충분합니까?
+- 대체로 가능하지만 빠듯합니다. Q4_K_M 7B 모델은 총 5~6 GB가 필요하고 나머지는 운영체제와 다른 앱이 사용합니다. DEV Community의 한 가이드는 8 GB 기기에서 운영체제와 브라우저에 3~4 GB를 잡습니다(작성자 자체 보고). 다른 앱을 닫고 컨텍스트를 짧게 유지하며, CPU에서는 초당 한 자릿수 토큰을 예상하십시오. GPU 가속 옵션은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAM 가
+- Llama 3.1 8B에는 정확히 얼마의 VRAM이 필요합니까?
+- llama3.1:8b의 Ollama 다운로드는 4.9 GB입니다(Q4_K_M, 2026년 12월 22일 확인). 여기에 4096토큰 f16 KV 캐시 약 0.5 GB(32개 레이어, 8개 KV 헤드, 헤드 차원 128로 계산)와 실행 버퍼를 더합니다. ZAP-Hosting 계산기는 8K 컨텍스트에서 총 6.4 GB(가중치 4.6 GB, 캐시 1.0 GB, 버퍼 0.8 GB)를 제시하므로 약 5.5~6.5 GB를 잡으십시오.
+- 모델이 사용 가능한 VRAM을 넘으면 어떻게 됩니까?
+- Ollama는 모델을 GPU와 시스템 메모리에 나눠 올릴 수 있으며, 이때 ollama ps에 48%/52% CPU/GPU 같은 분할이 표시됩니다. 모델은 계속 실행되지만 생성이 느려지고, Plugable은 이 손실을 크다고 설명하며 흔히 초당 몇 단어에서 한두 단어로 떨어진다고 합니다. 피하려면 더 작은 양자화를 선택하거나 <code>/set parameter num_ctx 2048</code>로 컨텍스트를 줄이십시오.
+- 모든 용도에서 그렇지는 않습니다. 배치 작업, 예약 처리, 비대화형 사용에서는 CPU 전용 생성도 허용할 만하며 GPU 비용을 피할 수 있습니다. 실시간 채팅이나 코딩에서는 GPU나 Apple 실리콘 칩이 토큰을 훨씬 빠르게 생성합니다. 위의 하드웨어를 명시한 속도 예시를 참고하십시오.
+- 7B Q4 모델이 4~5 GB라는 기준은 맞습니까?
+- 가중치만 놓고 보면 맞습니다. Mistral 7B v0.3의 Q4_K_M은 Ollama에서 4.4 GB 다운로드이고, 파라미터 × 0.7은 약 4.9 GB입니다(llama.cpp가 Q4_K_M을 십억 파라미터당 약 0.61 GB로 측정하므로 올림한 기준입니다). 4096토큰 컨텍스트에서 KV 캐시가 약 0.5 GB를 더하므로 총 5~6 GB의 여유 RAM 또는 VRAM을 잡으십시오.
+- 긴 컨텍스트가 쓰는 메모리를 줄이려면 어떻게 합니까?
+- KV 캐시를 양자화하십시오. Ollama FAQ는 q8_0(f16의 약 절반 메모리)과 q4_0(약 4분의 1, 정밀도 손실은 작거나 중간 정도이며 큰 컨텍스트에서 드러날 수 있음)을 소개합니다. 서버를 시작하기 전에 OLLAMA_KV_CACHE_TYPE을 설정하고, Flash Attention이 필요하다는 점에 유의하십시오. num_ctx로 컨텍스트를 줄이면 캐시도 비례해서 줄어듭니다.
+- 30B-A3B 같은 이름은 모델이 3B만큼의 메모리만 필요하다는 뜻입니까?
+- 아닙니다. 전문가 혼합(MoE) 모델은 모든 전문가를 메모리에 둡니다. Qwen3-30B-A3B 모델 카드는 전체 305억 파라미터, 토큰당 활성 33억 파라미터라고 밝히며, Ollama의 qwen3:30b 태그는 19 GB 다운로드입니다. 필요한 메모리는 활성 수가 아니라 전체 수를 따릅니다.
+- [로컬 LLM에는 VRAM이 얼마나 필요합니까?](/ko/prompt-bites/how-much-vram-for-local-llm)
+- [70B 모델의 VRAM 요구사항](/ko/prompt-bites/vram-for-70b-model)
+- [로컬 LLM용 VRAM 전체 가이드](/ko/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B, Qwen 14B, Llama 8B 비교](/ko/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [모델을 빠르게 불러오는 데 알맞은 SSD](/ko/prompt-bites/best-ssd-fast-model-loading)
+- [RAM 2 GB에서 RAG를 실행할 수 있습니까?](/ko/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama 라이브러리: mistral 태그](https://ollama.com/library/mistral/tags)
+- [Ollama 라이브러리: llama3.1 태그](https://ollama.com/library/llama3.1/tags)
+- [Ollama 라이브러리: llama3.2 태그](https://ollama.com/library/llama3.2/tags)
+- [Ollama 라이브러리: qwen2.5 태그](https://ollama.com/library/qwen2.5/tags)
+- [Ollama 라이브러리: qwen3 태그](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json(NousResearch 미러)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B 모델 카드](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167: Apple 실리콘 성능](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM 계산기](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: 로컬 LLM에 RAM이 실제로 얼마나 필요한가(영어)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: 로컬 LLM의 GPU VRAM 요구사항(영어)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple Korea: MacBook Air 기술 사양](https://www.apple.com/kr/macbook-air/specs/)
+
+## 2026-12-22 (vs origin/main)
+- A 7B model at Q4 has 4–5 GB of weights (Mistral 7B: 4.4 GB) and needs 5–6 GB in total with context, in RAM or VRAM. Rule: params × 0.7. PromptQuorum.
+- <strong>A 7B model at Q4 has 4–5 GB of weights (Mistral 7B v0.3 Q4_K_M downloads as 4.4 GB in Ollama) and needs about 5–6 GB of RAM or VRAM in total with a 4K context.</strong> CPU and GPU need the same amount; speed differs.
+- The Quick Rule for CPU and GPU
+- Memory Requirements by Quantization Level
+- Context Length Adds Memory
+- When to Choose CPU vs GPU
+- Apple Silicon and Unified Memory
+- A 7B model at Q4 quantization has 4–5 GB of weights (Mistral 7B v0.3 Q4_K_M is a 4.4 GB download in Ollama) and needs roughly 5–6 GB of RAM or VRAM in total with a 4K-token context. Rule of thumb: model parameters in billions × 0.7 = approximate GB at Q4. The exact total depends on model, quantizati
+- 7B Q4_K_M: 4.4 GB file, 5–6 GB with context
+- 7B Q5_K_M: 5.1 GB file, 6–7 GB with context
+- 7B Q8_0: 7.7 GB file, 8–9 GB with context
+- A 7B model at Q4 needs about 5–6 GB of RAM or VRAM: the Mistral 7B v0.3 Q4_K_M file is 4.4 GB, and a 4K-token context adds about 0.5 GB
+- Quick rule: parameter count in billions × 0.7 = approximate GB at Q4; it rounds up from the 0.61 GB per billion parameters that llama.cpp measures for Q4_K_M
+- Context memory grows with length: for Mistral 7B v0.3 with an f16 cache it is about 2.1 GB at 16K tokens and 4.3 GB at 32K, calculated from the model\'s config.json
+- RAM and VRAM needs are the same size; a GPU mainly makes generation faster, and a model that does not fit in VRAM runs partly on the CPU
+- A 7B model at Q4 quantization needs about 5–6 GB of RAM or VRAM in total: roughly 4–5 GB for the weights plus the KV cache for the context window.
+- In plain terms: a 7B Q4 model fits in 8 GB of memory with room to spare, as long as the context stays short and other programs leave some memory free.
+- Total memory is the model file, plus the KV cache for the context, plus runtime buffers. It is the same amount whether it sits in system RAM (CPU-only inference) or in VRAM (GPU inference); what changes is speed. The [ZAP-Hosting VRAM calculator](https://zap-hosting.com/en/tools/pc-peripherals/llm-v
+- Speed depends on memory bandwidth and hardware, not on the amount of memory. In the community benchmark table in [llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B at Q4_0, llama.cpp commit 8e672ef), token generation reaches 21.7 tokens per second on an App
+- The table lists Q4_K_M download sizes of example models from the Ollama library (retrieved on 22 December 2026). They cover the weights only, so add context memory and runtime buffers.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memory Requirements by Quantization Level
+- <strong>For Mistral 7B v0.3, the Ollama downloads are 4.4 GB at Q4_K_M, 5.1 GB at Q5_K_M and 7.7 GB at Q8_0, against 14 GB at FP16.</strong> For Llama 3.1 8B the same three quantizations are 4.9 GB, 5.7 GB and 8.5 GB (Ollama tag pages, retrieved on 22 December 2026).
+- A "4-bit" file is larger than parameters × 0.5 bytes because each block of weights also stores scale values: the [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) measures Q4_K_M at 4.89 bits per weight for Llama 3.1 8B (about 0.61 GB per billion
+- Context Length Adds Memory
+- <strong>The KV cache stores keys and values for every token in the context, so it grows linearly with context length and sits on top of the weights.</strong> Its size is 2 × layers × KV heads × head dimension × tokens × bytes per value.
+- According to its [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 has 32 layers, a head dimension of 128 (hidden size 4,096 over 32 attention heads) and 8 key/value heads, so an f16 cache needs 131,072 bytes per token. [Llama 3.1 8B](https://hugg
+- Ollama uses a 4096-token context by default, which is why this page uses 4K as its reference; the [Ollama FAQ](https://docs.ollama.com/faq) explains how to change it. The same FAQ says a q8_0 KV cache (set OLLAMA_KV_CACHE_TYPE=q8_0, needs Flash Attention) uses about half the memory of f16 with a ver
+- Choose CPU-only when you have 16+ GB of system RAM and your tasks are batch or background (overnight document analysis, scheduled summarization). Generation is slower on a CPU, which is acceptable for non-interactive work and avoids GPU costs entirely.
+- Choose a GPU when you need interactive chat or coding, and keep the whole model in VRAM. Run ollama ps and check the Processor column: 100% GPU means the model sits entirely on the GPU, while a split such as 48%/52% CPU/GPU means part of it runs from system memory (Ollama FAQ).
+- Apple Silicon and Unified Memory
+- On a Mac with Apple silicon, the CPU and GPU share one pool of unified memory, so its size takes the place of VRAM. The current [MacBook Air](https://www.apple.com/macbook-air/specs/) with the Apple M5 chip starts at 16 GB of unified memory, with 24 GB or 32 GB as options (Apple specifications, retr
+- Often, but it is tight. A 7B model at Q4_K_M needs about 5–6 GB in total, and the operating system and other apps use the rest; one DEV Community guide counts 3 to 4 GB for the OS and browser on an 8 GB machine (self-reported). Close other apps, keep the context short and expect single-digit tokens 
+- 4.9 GB is the Ollama download for llama3.1:8b (Q4_K_M, retrieved on 22 December 2026). Add about 0.5 GB for a 4096-token f16 KV cache (calculated from 32 layers, 8 KV heads and head dimension 128) plus runtime buffers. The ZAP-Hosting calculator lists 6.4 GB in total at an 8K context (weights 4.6 GB
+- Ollama can split a model between the GPU and system memory; ollama ps then shows a split such as 48%/52% CPU/GPU. The model still runs, but generation slows down, and Plugable describes the penalty as massive, often from several words per second to one or two. To prevent it, choose a smaller quantiz
+- Not for every use case. For batch tasks, scheduled processing or non-interactive use, CPU-only generation is acceptable and avoids GPU costs. For real-time chat or coding, a GPU or an Apple silicon chip generates tokens much faster; see the speed examples above for named hardware.
+- Is the 4–5GB rule of thumb for a small 7B Q4 model correct?
+- Yes, for the weights alone: Mistral 7B v0.3 at Q4_K_M downloads as 4.4 GB in Ollama, and params × 0.7 gives about 4.9 GB (a rounded-up rule, since llama.cpp measures Q4_K_M at about 0.61 GB per billion parameters). The KV cache adds about 0.5 GB at a 4096-token context, so budget 5–6 GB of free RAM 
+- How can I reduce the memory a long context uses?
+- Quantize the KV cache. The Ollama FAQ lists q8_0 (about half the memory of f16) and q4_0 (about a quarter, with a small-to-medium loss in precision that may show at larger contexts); set OLLAMA_KV_CACHE_TYPE before starting the server, and note that it needs Flash Attention. Shortening the context w
+- Does a name like 30B-A3B mean the model needs only 3B of memory?
+- No. A mixture-of-experts model keeps all its experts in memory. The Qwen3-30B-A3B model card lists 30.5B parameters in total and 3.3B activated per token, and the qwen3:30b tag on Ollama is a 19 GB download, so the memory need follows the total, not the activated count.
+- [How Much VRAM Does a Local LLM Need?](/prompt-bites/how-much-vram-for-local-llm) -- how much VRAM a local LLM needs
+- [VRAM Requirements for a 70B Model](/prompt-bites/vram-for-70b-model) -- VRAM requirements for a 70B model
+- [Complete VRAM Guide for Local LLMs](/local-llms/how-much-vram-local-llm) -- complete VRAM guide for local LLMs
+- [Ollama library: mistral tags](https://ollama.com/library/mistral/tags)
+- [Ollama library: llama3.1 tags](https://ollama.com/library/llama3.1/tags)
+- [Ollama library: llama3.2 tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama library: qwen2.5 tags](https://ollama.com/library/qwen2.5/tags)
+- [Ollama library: qwen3 tags](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json (NousResearch mirror)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B model card](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167: Apple silicon performance](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM calculator](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: how much RAM do you really need to run LLMs locally](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: GPU VRAM requirements for local LLMs](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: MacBook Air technical specifications](https://www.apple.com/macbook-air/specs/)
+- Ein 7B-Modell bei Q4 hat 4–5 GB Gewichte (Mistral 7B: 4,4 GB) und braucht mit Kontext 5–6 GB RAM oder VRAM. Faustregel: Parameter × 0,7. PromptQuorum.
+- Entwickler, die den Hardware-Bedarf lokaler LLMs abschätzen
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Ein 7B-Modell bei Q4 hat 4–5 GB Gewichte (Mistral 7B v0.3 Q4_K_M ist in Ollama ein 4,4-GB-Download) und braucht mit 4K-Kontext insgesamt etwa 5–6 GB RAM oder VRAM.</strong> CPU und GPU brauchen gleich viel; die Geschwindigkeit unterscheidet sich.
+- Die Faustregel für CPU und GPU
+- Speicherbedarf nach Quantisierung
+- Kontextlänge kostet Speicher
+- Wann CPU, wann GPU wählen
+- Apple Silicon und Unified Memory
+- Ein 7B-Modell bei Q4-Quantisierung hat 4–5 GB Gewichte (Mistral 7B v0.3 Q4_K_M ist in Ollama ein 4,4-GB-Download) und braucht mit 4K-Token-Kontext insgesamt etwa 5–6 GB RAM oder VRAM. Daumenregel: Modellparameter in Milliarden × 0,7 = ungefähre GB bei Q4. Der genaue Wert hängt von Modell, Quantisier
+- 7B Q4_K_M: 4,4 GB Datei, 5–6 GB mit Kontext
+- 7B Q5_K_M: 5,1 GB Datei, 6–7 GB mit Kontext
+- 7B Q8_0: 7,7 GB Datei, 8–9 GB mit Kontext
+- Ein 7B-Modell bei Q4 braucht etwa 5–6 GB RAM oder VRAM: Die Datei von Mistral 7B v0.3 Q4_K_M hat 4,4 GB, und ein Kontext von 4K Tokens kommt mit etwa 0,5 GB dazu
+- Faustregel: Parameterzahl in Milliarden × 0,7 = ungefähre GB bei Q4; sie rundet die 0,61 GB je Milliarde Parameter auf, die llama.cpp für Q4_K_M misst
+- Der Kontextspeicher wächst mit der Länge: Bei Mistral 7B v0.3 mit f16-Cache sind es etwa 2,1 GB bei 16K Tokens und 4,3 GB bei 32K, berechnet aus der config.json des Modells
+- RAM und VRAM brauchen gleich viel; eine GPU macht vor allem die Generierung schneller, und ein Modell, das nicht in den VRAM passt, läuft teilweise auf der CPU
+- Ein 7B-Modell bei Q4-Quantisierung braucht insgesamt etwa 5–6 GB RAM oder VRAM: rund 4–5 GB für die Gewichte plus den KV-Cache für das Kontextfenster.
+- Einfach ausgedrückt: Ein 7B-Q4-Modell passt mit Reserve in 8 GB Speicher, solange der Kontext kurz bleibt und andere Programme etwas Speicher frei lassen.
+- Der Gesamtspeicher besteht aus der Modelldatei, dem KV-Cache für den Kontext und den Laufzeitpuffern. Er ist gleich groß, egal ob er im System-RAM (reine CPU-Inferenz) oder im VRAM (GPU-Inferenz) liegt; unterschiedlich ist die Geschwindigkeit. Der [VRAM-Rechner von ZAP-Hosting](https://zap-hosting.c
+- Die Geschwindigkeit hängt von Speicherbandbreite und Hardware ab, nicht von der Speichermenge. In der Community-Benchmarktabelle in [llama.cpp Discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B mit Q4_0, llama.cpp-Commit 8e672ef) erreicht die Token-Generierung 21,7 To
+- Die Tabelle zeigt die Q4_K_M-Downloadgrößen von Beispielmodellen aus der Ollama-Bibliothek (geprüft am 22. Dezember 2026). Sie gelten nur für die Gewichte; Kontextspeicher und Laufzeitpuffer kommen hinzu.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Speicherbedarf nach Quantisierung
+- <strong>Bei Mistral 7B v0.3 sind die Ollama-Downloads 4,4 GB bei Q4_K_M, 5,1 GB bei Q5_K_M und 7,7 GB bei Q8_0, gegenüber 14 GB bei FP16.</strong> Bei Llama 3.1 8B sind es für dieselben drei Quantisierungen 4,9 GB, 5,7 GB und 8,5 GB (Tag-Seiten der Ollama-Bibliothek, geprüft am 22. Dezember 2026).
+- Eine „4-Bit“-Datei ist größer als Parameter × 0,5 Byte, weil jeder Gewichtsblock zusätzlich Skalierungswerte speichert: Das [Quantize-README von llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) misst Q4_K_M bei Llama 3.1 8B mit 4,89 Bit pro Gewicht (etwa 0,61 GB
+- Kontextlänge kostet Speicher
+- <strong>Der KV-Cache speichert Keys und Values für jedes Token im Kontext, wächst daher linear mit der Kontextlänge und kommt zu den Gewichten hinzu.</strong> Seine Größe ist 2 × Schichten × KV-Köpfe × Kopfgröße × Tokens × Bytes pro Wert.
+- Laut [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json) hat Mistral 7B v0.3 32 Schichten, 8 Key/Value-Köpfe und eine Kopfgröße von 128 (Hidden Size 4.096 bei 32 Attention-Köpfen); ein f16-Cache braucht daher 131.072 Byte pro Token. [Llama 3.1 8B](https://huggingfac
+- Ollama verwendet standardmäßig einen Kontext von 4096 Tokens; deshalb dient 4K auf dieser Seite als Referenz. Wie sich das ändern lässt, erklärt die [Ollama-FAQ](https://docs.ollama.com/faq). Dieselbe FAQ nennt für einen q8_0-KV-Cache (OLLAMA_KV_CACHE_TYPE=q8_0 setzen, Flash Attention nötig) etwa de
+- Wählen Sie nur CPU, wenn Sie 16+ GB System-RAM haben und Ihre Aufgaben im Batch- oder Hintergrundmodus laufen (nächtliche Dokumentenanalyse, geplante Zusammenfassungen). Die Generierung ist auf der CPU langsamer, für nicht-interaktive Arbeit ist das akzeptabel und vermeidet GPU-Kosten vollständig.
+- Wählen Sie eine GPU, wenn Sie interaktiven Chat oder Coding benötigen, und halten Sie das gesamte Modell im VRAM. Führen Sie ollama ps aus und prüfen Sie die Spalte „Processor“: 100% GPU bedeutet, dass das Modell vollständig auf der GPU liegt; eine Aufteilung wie 48%/52% CPU/GPU heißt, dass ein Teil
+- Apple Silicon und Unified Memory
+- Bei einem Mac mit Apple Silicon teilen sich CPU und GPU einen gemeinsamen Speicherpool (Unified Memory); seine Größe ersetzt den VRAM. Das aktuelle [MacBook Air](https://www.apple.com/de/macbook-air/specs/) mit dem Apple M5 Chip startet mit 16 GB gemeinsamem Arbeitsspeicher, optional sind 24 GB oder
+- Oft ja, aber es ist knapp. Ein 7B-Modell bei Q4_K_M braucht insgesamt etwa 5–6 GB, den Rest belegen Betriebssystem und andere Apps; ein Leitfaden auf DEV Community rechnet auf einem 8-GB-Rechner mit 3 bis 4 GB für Betriebssystem und Browser (Eigenangabe). Schließen Sie andere Apps, halten Sie den Ko
+- 4,9 GB ist der Ollama-Download für llama3.1:8b (Q4_K_M, geprüft am 22. Dezember 2026). Addieren Sie etwa 0,5 GB für einen f16-KV-Cache bei 4096 Tokens (berechnet aus 32 Schichten, 8 KV-Köpfen und Kopfgröße 128) plus Laufzeitpuffer. Der ZAP-Hosting-Rechner nennt bei 8K Kontext insgesamt 6,4 GB (Gewic
+- Ollama kann ein Modell zwischen GPU und Systemspeicher aufteilen; ollama ps zeigt dann eine Aufteilung wie 48%/52% CPU/GPU. Das Modell läuft weiter, aber die Generierung wird langsamer, und Plugable beschreibt den Einbruch als massiv, oft von mehreren Wörtern pro Sekunde auf eines oder zwei. Um das 
+- Nicht für jeden Anwendungsfall. Für Batch-Aufgaben, geplante Verarbeitung oder nicht-interaktive Nutzung ist die Generierung nur mit CPU akzeptabel und vermeidet GPU-Kosten. Für Echtzeit-Chat oder Coding erzeugen eine GPU oder ein Apple-Silicon-Chip Tokens deutlich schneller; siehe die Geschwindigke
+- Ja, für die Gewichte allein: Mistral 7B v0.3 bei Q4_K_M ist in Ollama ein 4,4-GB-Download, und Parameter × 0,7 ergibt etwa 4,9 GB (eine aufgerundete Regel, da llama.cpp Q4_K_M mit etwa 0,61 GB je Milliarde Parameter misst). Der KV-Cache kommt bei 4096 Tokens Kontext mit etwa 0,5 GB dazu; planen Sie 
+- Wie lässt sich der Speicherbedarf eines langen Kontexts senken?
+- Quantisieren Sie den KV-Cache. Die Ollama-FAQ nennt q8_0 (etwa der halbe Speicher von f16) und q4_0 (etwa ein Viertel, mit geringem bis mittlerem Genauigkeitsverlust, der bei größeren Kontexten auffallen kann); setzen Sie OLLAMA_KV_CACHE_TYPE vor dem Start des Servers, und beachten Sie, dass Flash A
+- Heißt ein Name wie 30B-A3B, dass das Modell nur 3B Speicher braucht?
+- Nein. Ein Mixture-of-Experts-Modell hält alle Experten im Speicher. Die Modellkarte von Qwen3-30B-A3B nennt 30,5B Parameter insgesamt und 3,3B aktivierte je Token, und der Tag qwen3:30b ist in Ollama ein 19-GB-Download; der Speicherbedarf folgt also der Gesamtzahl, nicht der aktivierten.
+- [Wie viel VRAM braucht ein lokales LLM?](/de/prompt-bites/how-much-vram-for-local-llm)
+- [VRAM-Bedarf eines 70B-Modells](/de/prompt-bites/vram-for-70b-model)
+- [Vollständiger VRAM-Leitfaden für lokale LLMs](/de/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B vs Qwen 14B vs Llama 8B Vergleich](/de/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Beste SSD für schnelles Modellladen](/de/prompt-bites/best-ssd-fast-model-loading)
+- [Kann man RAG mit 2 GB RAM ausführen?](/de/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama-Bibliothek: mistral-Tags](https://ollama.com/library/mistral/tags)
+- [Ollama-Bibliothek: llama3.1-Tags](https://ollama.com/library/llama3.1/tags)
+- [Ollama-Bibliothek: llama3.2-Tags](https://ollama.com/library/llama3.2/tags)
+- [Ollama-Bibliothek: qwen2.5-Tags](https://ollama.com/library/qwen2.5/tags)
+- [Ollama-Bibliothek: qwen3-Tags](https://ollama.com/library/qwen3/tags)
+- [Ollama-FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json (Spiegel von NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Modellkarte Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp Quantize-README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp Discussion 4167: Leistung auf Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM-VRAM-Rechner](https://zap-hosting.com/de/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: Wie viel RAM braucht man wirklich für lokale LLMs (englisch)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: GPU-VRAM-Anforderungen für lokale LLMs (englisch)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: Technische Daten MacBook Air](https://www.apple.com/de/macbook-air/specs/)
+- RAM modèle 7B local 2026 | Prompt Bites | PromptQuorum
+- Un modèle 7B en Q4 pèse 4–5 Go (Mistral 7B : 4,4 Go) et demande 5–6 Go au total avec le contexte, en RAM ou VRAM. Règle : params × 0,7. PromptQuorum.
+- Développeurs qui estiment les besoins matériels des LLM locaux
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Un modèle 7B en Q4 pèse 4–5 Go de poids (Mistral 7B v0.3 Q4_K_M : 4,4 Go dans Ollama) et demande environ 5–6 Go de RAM ou de VRAM avec un contexte de 4K.</strong> CPU et GPU ont besoin de la même quantité ; seule la vitesse change.
+- La règle rapide pour CPU et GPU
+- Mémoire selon la quantification
+- La longueur de contexte ajoute de la mémoire
+- Apple Silicon et mémoire unifiée
+- Un modèle 7B en quantification Q4 pèse 4–5 Go de poids (Mistral 7B v0.3 Q4_K_M se télécharge en 4,4 Go dans Ollama) et demande environ 5–6 Go de RAM ou de VRAM au total avec un contexte de 4K tokens. Règle pratique : paramètres du modèle en milliards × 0,7 = Go approximatifs en Q4. Le total exact dé
+- 7B Q4_K_M : fichier de 4,4 Go, 5–6 Go avec le contexte
+- 7B Q5_K_M : fichier de 5,1 Go, 6–7 Go avec le contexte
+- 7B Q8_0 : fichier de 7,7 Go, 8–9 Go avec le contexte
+- Un modèle 7B en Q4 demande environ 5–6 Go de RAM ou de VRAM : le fichier Mistral 7B v0.3 Q4_K_M pèse 4,4 Go, et un contexte de 4K tokens ajoute environ 0,5 Go
+- Règle rapide : nombre de paramètres en milliards × 0,7 = Go approximatifs en Q4 ; c’est un arrondi supérieur des 0,61 Go par milliard de paramètres que llama.cpp mesure pour Q4_K_M
+- La mémoire de contexte croît avec la longueur : pour Mistral 7B v0.3 avec un cache f16, environ 2,1 Go à 16K tokens et 4,3 Go à 32K, calculés d’après le config.json du modèle
+- Les besoins en RAM et en VRAM sont identiques ; un GPU accélère surtout la génération, et un modèle qui ne tient pas en VRAM s’exécute en partie sur le CPU
+- Un modèle 7B en quantification Q4 demande environ 5–6 Go de RAM ou de VRAM au total : environ 4–5 Go pour les poids, plus le cache KV de la fenêtre de contexte.
+- En clair : un modèle 7B en Q4 tient dans 8 Go de mémoire avec de la marge, tant que le contexte reste court et que les autres programmes laissent un peu de mémoire libre.
+- La mémoire totale est le fichier du modèle, plus le cache KV du contexte, plus les tampons d’exécution. Elle est identique qu’elle se trouve en RAM système (inférence CPU seule) ou en VRAM (inférence GPU) ; c’est la vitesse qui change. Le [calculateur de VRAM de ZAP-Hosting](https://zap-hosting.com/
+- La vitesse dépend de la bande passante mémoire et du matériel, pas de la quantité de mémoire. Dans le tableau de benchmarks communautaire de la [discussion 4167 de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B en Q4_0, commit llama.cpp 8e672ef), la génération de tokens
+- Le tableau liste les tailles de téléchargement Q4_K_M de modèles exemples de la bibliothèque Ollama (vérifiées le 22 décembre 2026). Elles ne couvrent que les poids : ajoutez la mémoire de contexte et les tampons d’exécution.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Mémoire selon la quantification
+- <strong>Pour Mistral 7B v0.3, les téléchargements Ollama pèsent 4,4 Go en Q4_K_M, 5,1 Go en Q5_K_M et 7,7 Go en Q8_0, contre 14 Go en FP16.</strong> Pour Llama 3.1 8B, les trois mêmes quantifications pèsent 4,9 Go, 5,7 Go et 8,5 Go (pages de tags de la bibliothèque Ollama, vérifiées le 22 décembre 2
+- Un fichier « 4 bits » est plus gros que paramètres × 0,5 octet, car chaque bloc de poids stocke aussi des valeurs d’échelle : le [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mesure Q4_K_M à 4,89 bits par poids sur Llama 3.1 8B (environ
+- La longueur de contexte ajoute de la mémoire
+- <strong>Le cache KV stocke les clés et les valeurs de chaque token du contexte ; il croît donc linéairement avec la longueur de contexte et s’ajoute aux poids.</strong> Sa taille est 2 × couches × têtes KV × dimension de tête × tokens × octets par valeur.
+- Selon son [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 a 32 couches, 8 têtes clé/valeur et une dimension de tête de 128 (taille cachée 4 096 pour 32 têtes d’attention) ; un cache f16 demande donc 131 072 octets par token. [Llama 3.1 8B](https
+- Ollama utilise par défaut un contexte de 4096 tokens, d’où la référence à 4K sur cette page ; la [FAQ d’Ollama](https://docs.ollama.com/faq) explique comment le modifier. Cette même FAQ indique qu’un cache KV q8_0 (OLLAMA_KV_CACHE_TYPE=q8_0, Flash Attention requis) utilise environ la moitié de la mé
+- Choisissez le CPU seul si vous disposez de 16+ Go de RAM système et que vos tâches sont en lot ou en arrière-plan (analyse de documents de nuit, résumés planifiés). La génération est plus lente sur un CPU, ce qui reste acceptable pour un travail non interactif et évite tout coût de GPU.
+- Choisissez un GPU pour le chat ou le code interactifs, et gardez tout le modèle en VRAM. Lancez ollama ps et regardez la colonne Processor : 100% GPU signifie que le modèle est entièrement sur le GPU, tandis qu’une répartition comme 48%/52% CPU/GPU signifie qu’une partie s’exécute depuis la mémoire 
+- Pour le détail complet de la VRAM par niveau de GPU, voir <a href="/fr/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">de combien de VRAM un LLM local a besoin</a>. Pour la référence matérielle complète, voir le <a href="/fr/local-llms/how-much-vram-local-llm" class="t
+- Apple Silicon et mémoire unifiée
+- Sur un Mac avec puce Apple, le CPU et le GPU partagent un même pool de mémoire unifiée, dont la taille remplace la VRAM. Le [MacBook Air](https://www.apple.com/fr/macbook-air/specs/) actuel avec la puce Apple M5 démarre à 16 Go de mémoire unifiée, avec 24 Go ou 32 Go en option (caractéristiques Appl
+- 8 Go de RAM système suffisent-ils pour exécuter un modèle 7B sans GPU ?
+- Souvent, mais c’est juste. Un modèle 7B en Q4_K_M demande environ 5–6 Go au total, et le système d’exploitation et les autres applications utilisent le reste ; un guide de DEV Community compte 3 à 4 Go pour le système et le navigateur sur une machine de 8 Go (donnée déclarée par l’auteur). Fermez le
+- De combien de VRAM Llama 3.1 8B a-t-il besoin exactement ?
+- 4,9 Go est le téléchargement Ollama de llama3.1:8b (Q4_K_M, vérifié le 22 décembre 2026). Ajoutez environ 0,5 Go pour un cache KV f16 de 4096 tokens (calculé à partir de 32 couches, 8 têtes KV et une dimension de tête de 128), plus les tampons d’exécution. Le calculateur de ZAP-Hosting indique 6,4 G
+- Que se passe-t-il quand un modèle dépasse la VRAM disponible ?
+- Ollama peut répartir un modèle entre le GPU et la mémoire système ; ollama ps affiche alors une répartition comme 48%/52% CPU/GPU. Le modèle s’exécute toujours, mais la génération ralentit, et Plugable décrit la pénalité comme massive, souvent de plusieurs mots par seconde à un ou deux. Pour l’évite
+- Pas pour tous les usages. Pour les tâches en lot, le traitement planifié ou l’usage non interactif, la génération sur CPU seul est acceptable et évite les coûts de GPU. Pour le chat ou le code en temps réel, un GPU ou une puce Apple génère les tokens bien plus vite ; voir les exemples de vitesse ave
+- La règle de 4–5 Go pour un modèle 7B en Q4 est-elle correcte ?
+- Oui, pour les poids seuls : Mistral 7B v0.3 en Q4_K_M se télécharge en 4,4 Go dans Ollama, et params × 0,7 donne environ 4,9 Go (une règle arrondie vers le haut, car llama.cpp mesure Q4_K_M à environ 0,61 Go par milliard de paramètres). Le cache KV ajoute environ 0,5 Go avec un contexte de 4096 toke
+- Comment réduire la mémoire qu’utilise un long contexte ?
+- Quantifiez le cache KV. La FAQ d’Ollama cite q8_0 (environ la moitié de la mémoire de f16) et q4_0 (environ un quart, avec une perte de précision faible à moyenne qui peut se voir sur de grands contextes) ; définissez OLLAMA_KV_CACHE_TYPE avant de démarrer le serveur, et notez que Flash Attention es
+- Un nom comme 30B-A3B signifie-t-il que le modèle n’a besoin que de 3B de mémoire ?
+- Non. Un modèle à mélange d’experts garde tous ses experts en mémoire. La fiche du modèle Qwen3-30B-A3B indique 30,5B paramètres au total et 3,3B activés par token, et le tag qwen3:30b d’Ollama est un téléchargement de 19 Go ; le besoin en mémoire suit donc le total, pas le nombre de paramètres activ
+- [De combien de VRAM un LLM local a-t-il besoin ?](/fr/prompt-bites/how-much-vram-for-local-llm)
+- [VRAM requise pour un modèle 70B](/fr/prompt-bites/vram-for-70b-model)
+- [Guide complet de la VRAM pour les LLM locaux](/fr/local-llms/how-much-vram-local-llm)
+- [Comparatif Mistral Small 24B, Qwen 14B et Llama 8B](/fr/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Meilleur SSD pour charger vite les modèles](/fr/prompt-bites/best-ssd-fast-model-loading)
+- [Peut-on exécuter du RAG avec 2 Go de RAM ?](/fr/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Bibliothèque Ollama : tags mistral](https://ollama.com/library/mistral/tags)
+- [Bibliothèque Ollama : tags llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Bibliothèque Ollama : tags llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Bibliothèque Ollama : tags qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Bibliothèque Ollama : tags qwen3](https://ollama.com/library/qwen3/tags)
+- [FAQ d’Ollama](https://docs.ollama.com/faq)
+- [config.json de Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json de Llama 3.1 8B (miroir NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Fiche du modèle Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discussion 4167 de llama.cpp : performances sur Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculateur de VRAM LLM de ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community : de combien de RAM avez-vous vraiment besoin pour les LLM locaux (en anglais)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable : besoins en VRAM des GPU pour les LLM locaux (en anglais)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple : caractéristiques techniques du MacBook Air](https://www.apple.com/fr/macbook-air/specs/)
+- 7BのRAMとVRAM 2026 | PromptQuorum
+- Q4の7Bモデルは重みが4〜5 GB（Mistral 7Bは4.4 GB）で、コンテキスト込みでRAMまたはVRAM合計5〜6 GB必要です。目安：パラメータ数×0.7。PromptQuorum。
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4の7Bモデルは重みが4〜5 GB（Mistral 7B v0.3 Q4_K_MはOllamaで4.4 GBのダウンロード）で、4Kコンテキストを含めると合計でRAMまたはVRAM約5〜6 GB必要です。</strong>CPUでもGPUでも必要量は同じで、違うのは速度です。
+- Q4量子化の7Bモデルは重みが4〜5 GB（Mistral 7B v0.3 Q4_K_MはOllamaで4.4 GBのダウンロード）で、4Kトークンのコンテキストを含めると合計でRAMまたはVRAM約5〜6 GB必要です。目安は「パラメータ数（十億）× 0.7 = Q4でのおよそのGB」です。正確な合計はモデル、量子化、コンテキスト長、実行環境によって変わります。
+- 7B Q4_K_M：ファイル4.4 GB、コンテキスト込みで5〜6 GB
+- 7B Q5_K_M：ファイル5.1 GB、コンテキスト込みで6〜7 GB
+- 7B Q8_0：ファイル7.7 GB、コンテキスト込みで8〜9 GB
+- Q4の7Bモデルに必要なRAMまたはVRAMは約5〜6 GBです。Mistral 7B v0.3 Q4_K_Mのファイルは4.4 GBで、4Kトークンのコンテキストが約0.5 GB加わります
+- 目安：パラメータ数（十億）× 0.7 = Q4でのおよそのGB。llama.cppがQ4_K_Mで測定している十億パラメータあたり0.61 GBを切り上げた値です
+- コンテキスト用メモリは長さに応じて増えます。f16キャッシュのMistral 7B v0.3では、モデルのconfig.jsonから計算して16Kトークンで約2.1 GB、32Kで約4.3 GBです
+- RAMとVRAMの必要量は同じ大きさです。GPUは主に生成を速くし、VRAMに収まらないモデルは一部がCPUで動きます
+- Q4量子化の7Bモデルは、重みの約4〜5 GBにコンテキストウィンドウ分のKVキャッシュを加えて、合計でRAMまたはVRAM約5〜6 GB必要です。
+- 簡単に言うと、7BのQ4モデルは、コンテキストが短く他のプログラムがメモリを少し空けていれば、8 GBのメモリに余裕を持って収まります。
+- 必要なメモリの合計は、モデルファイル、コンテキスト用のKVキャッシュ、実行時バッファの和です。システムRAM（CPUのみの推論）にあってもVRAM（GPU推論）にあっても量は同じで、変わるのは速度です。[ZAP-HostingのVRAM計算ツール](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)はこの計算を示しており、実行時バッファとして約0.5 GBに重みの5 %を加え、Llama 3.1 8BのQ4_K_M・8Kコンテキストで6.4 GBとしています。
+- 速度を決めるのはメモリ容量ではなく、メモリ帯域とハードウェアです。[llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)のコミュニティ製ベンチマーク表（LLaMA 7B Q4_0、llama.cppコミット8e672ef）では、トークン生成はGPU 8コアのApple M2で毎秒21.7トークン、GPU 10コアのM4で24.1トークンです。CPUのみの推論については、[DEV Communityのガイド](https://dev.to/pavelespitia/how-much-r
+- 表はOllamaライブラリにある例のモデルのQ4_K_Mダウンロードサイズです（2026年12月22日に確認）。重みだけの値なので、コンテキスト用メモリと実行時バッファを加えてください。
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3のOllamaダウンロードは、Q4_K_Mで4.4 GB、Q5_K_Mで5.1 GB、Q8_0で7.7 GBで、FP16の14 GBと比べて小さくなります。</strong>Llama 3.1 8Bでは、同じ3つの量子化で4.9 GB、5.7 GB、8.5 GBです（Ollamaライブラリのタグページ、2026年12月22日に確認）。
+- 「4ビット」のファイルがパラメータ数×0.5バイトより大きいのは、重みのブロックごとにスケール値も保存するためです。[llama.cppのquantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)は、Llama 3.1 8BでQ4_K_Mを1重みあたり4.89ビット（十億パラメータあたり約0.61 GB）、Q5_K_Mを5.70ビット、Q8_0を8.50ビットと測定しています。表の合計はPromptQuorumによる見積もり（ファイル、4Kトークンのf16 KVキャッシ
+- <strong>KVキャッシュはコンテキスト内の全トークンのキーと値を保存するため、コンテキスト長に比例して増え、重みに上乗せされます。</strong>サイズは「2 × 層数 × KVヘッド数 × ヘッド次元 × トークン数 × 1値あたりのバイト数」です。
+- [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)によると、Mistral 7B v0.3は32層、キー／バリューヘッド8個、ヘッド次元128（隠れ層サイズ4,096、アテンションヘッド32個）なので、f16キャッシュは1トークンあたり131,072バイトです。[Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)（NousResearchのミラーの
+- Ollamaの既定のコンテキストは4096トークンで、このページが4Kを基準にしているのはそのためです。変更方法は[OllamaのFAQ](https://docs.ollama.com/faq)にあります。同じFAQによると、q8_0のKVキャッシュ（OLLAMA_KV_CACHE_TYPE=q8_0を設定、Flash Attentionが必要）はf16の約半分のメモリで済み、精度の低下はごくわずかです。ただしQwen2などは精度がより下がる場合があるとされています。
+- システムRAMが16 GB以上あり、処理がバッチやバックグラウンド（夜間の文書解析、定期的な要約）なら、CPUのみで十分です。CPUでは生成が遅くなりますが、対話を伴わない作業なら許容でき、GPUの費用もかかりません。
+- 対話型のチャットやコーディングにはGPUを選び、モデル全体をVRAMに収めてください。ollama psを実行してProcessor列を確認します。100% GPUはモデルが完全にGPU上にあることを、48%/52% CPU/GPUのような表示は一部がシステムメモリから動いていることを意味します（OllamaのFAQ）。
+- GPU階層別のVRAMの詳細は<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">ローカルLLMに必要なVRAM</a>を、ハードウェアの完全なリファレンスは<a href="/ja/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">ローカルLLM向けVRAMの完全ガイド</a>をご覧ください。
+- Apple siliconを搭載したMacでは、CPUとGPUが1つのユニファイドメモリを共有し、その容量がVRAMの代わりになります。Apple M5チップ搭載の現行[MacBook Air](https://www.apple.com/jp/macbook-air/specs/)は、Apple Japanの仕様ページによるとユニファイドメモリ16 GBからで、24 GBまたは32 GBを選べます（2026年12月22日に確認）。7BのQ4モデルは余裕を持って収まりますが、macOSや他のアプリも同じメモリを使うため、余裕を残してください。
+- GPUなしで7Bモデルを動かすには、システムRAM 8 GBで足りますか？
+- 足りることが多いものの、余裕はありません。Q4_K_Mの7Bモデルは合計で約5〜6 GB必要で、残りをOSと他のアプリが使います。DEV Communityのガイドは8 GBのマシンでOSとブラウザに3〜4 GBを見込んでいます（筆者の自己申告）。他のアプリを閉じ、コンテキストを短くし、CPUでは毎秒1桁のトークンを想定してください。GPUで高速化する選択肢は<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAMガイド</a>をご覧ください。
+- llama3.1:8bのOllamaダウンロードは4.9 GBです（Q4_K_M、2026年12月22日に確認）。これに、4096トークンのf16 KVキャッシュ約0.5 GB（32層、KVヘッド8個、ヘッド次元128から計算）と実行時バッファを加えます。ZAP-Hostingの計算ツールは8Kコンテキストで合計6.4 GB（重み4.6 GB、キャッシュ1.0 GB、バッファ0.8 GB）としているので、およそ5.5〜6.5 GBを見込んでください。
+- Ollamaはモデルを分割して、GPUとシステムメモリの両方に載せられます。その場合、ollama psには48%/52% CPU/GPUのような分割が表示されます。モデルは動き続けますが生成は遅くなり、Plugableはこの低下を「大きく、多くの場合は毎秒数語から1〜2語まで落ちる」と述べています。避けるには、より小さい量子化を選ぶか、<code>/set parameter num_ctx 2048</code>でコンテキストを減らしてください。
+- すべての用途でそうとは限りません。バッチ処理、定期実行、対話を伴わない用途では、CPUのみの生成でも許容でき、GPUの費用がかかりません。リアルタイムのチャットやコーディングでは、GPUやApple siliconチップのほうがはるかに速くトークンを生成します。上のハードウェア名つきの速度の例をご覧ください。
+- 7BのQ4モデルは4〜5 GBという目安は正しいですか？
+- 重みだけなら正しいです。Mistral 7B v0.3のQ4_K_MはOllamaで4.4 GBのダウンロードで、パラメータ数×0.7では約4.9 GBになります（llama.cppがQ4_K_Mを十億パラメータあたり約0.61 GBと測定しているため、切り上げた目安です）。4096トークンのコンテキストではKVキャッシュが約0.5 GB加わるので、合計で空きRAMまたはVRAM 5〜6 GBを見込んでください。
+- 長いコンテキストで使うメモリを減らすにはどうすればよいですか？
+- KVキャッシュを量子化します。OllamaのFAQにはq8_0（f16の約半分のメモリ）とq4_0（約4分の1。精度の低下は小〜中程度で、大きなコンテキストでは目立つことがあります）が挙げられています。サーバーの起動前にOLLAMA_KV_CACHE_TYPEを設定し、Flash Attentionが必要な点に注意してください。num_ctxでコンテキストを短くしても、キャッシュは比例して小さくなります。
+- 30B-A3Bのような名前は、メモリが3B分で済むという意味ですか？
+- いいえ。Mixture-of-Expertsモデルはすべてのエキスパートをメモリに保持します。Qwen3-30B-A3Bのモデルカードは、合計305億パラメータ、トークンごとの有効パラメータ33億と記載しており、Ollamaのqwen3:30bタグは19 GBのダウンロードです。メモリの必要量は有効パラメータ数ではなく、合計に従います。
+- [ローカルLLMに必要なVRAMはどれくらいですか？](/ja/prompt-bites/how-much-vram-for-local-llm)
+- [70Bモデルに必要なVRAM](/ja/prompt-bites/vram-for-70b-model)
+- [ローカルLLM向けVRAMの完全ガイド](/ja/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B、Qwen 14B、Llama 8Bの比較](/ja/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [モデルの高速読み込みに向くSSD](/ja/prompt-bites/best-ssd-fast-model-loading)
+- [RAM 2 GBでRAGは動かせますか？](/ja/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollamaライブラリ：mistralのタグ](https://ollama.com/library/mistral/tags)
+- [Ollamaライブラリ：llama3.1のタグ](https://ollama.com/library/llama3.1/tags)
+- [Ollamaライブラリ：llama3.2のタグ](https://ollama.com/library/llama3.2/tags)
+- [Ollamaライブラリ：qwen2.5のタグ](https://ollama.com/library/qwen2.5/tags)
+- [Ollamaライブラリ：qwen3のタグ](https://ollama.com/library/qwen3/tags)
+- [OllamaのFAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3のconfig.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8Bのconfig.json（NousResearchのミラー）](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3Bのモデルカード](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cppのquantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167：Apple siliconでの性能](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM計算ツール](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community：ローカルLLMに本当に必要なRAM（英語）](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable：ローカルLLMのGPU VRAM要件（英語）](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple Japan：MacBook Airの技術仕様](https://www.apple.com/jp/macbook-air/specs/)
+- 7B模型RAM与显存需求 2026 | PromptQuorum
+- Q4量化的7B模型权重约4–5 GB（Mistral 7B为4.4 GB），含上下文共需5–6 GB内存或显存。规则：参数量×0.7。PromptQuorum解答。
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4量化的7B模型权重约4–5 GB（Mistral 7B v0.3 Q4_K_M在Ollama中下载为4.4 GB），含4K上下文后，内存（RAM）或显存（VRAM）合计约需5–6 GB。</strong>CPU和GPU所需容量相同，区别在速度。
+- Q4量化的7B模型权重约4–5 GB（Mistral 7B v0.3 Q4_K_M在Ollama中下载为4.4 GB），含4K token上下文后，内存（RAM）或显存（VRAM）合计约需5–6 GB。经验规则：模型参数量（十亿）× 0.7 = Q4下的大致GB数。确切总量取决于模型、量化、上下文长度和运行环境。
+- 7B Q4_K_M：文件4.4 GB，含上下文5–6 GB
+- 7B Q5_K_M：文件5.1 GB，含上下文6–7 GB
+- 7B Q8_0：文件7.7 GB，含上下文8–9 GB
+- Q4量化的7B模型约需5–6 GB内存或显存：Mistral 7B v0.3 Q4_K_M文件为4.4 GB，4K token上下文再增加约0.5 GB
+- 快速规则：参数量（十亿）× 0.7 = Q4下的大致GB数；这是对llama.cpp测得的Q4_K_M每十亿参数约0.61 GB的向上取整
+- 上下文内存随长度增长：Mistral 7B v0.3在f16缓存下，16K token约2.1 GB，32K约4.3 GB，由模型的config.json计算得出
+- 内存和显存的需求量相同；GPU主要让生成更快，装不进显存的模型会有一部分在CPU上运行
+- Q4量化的7B模型合计约需5–6 GB内存或显存：权重约4–5 GB，再加上上下文窗口的KV缓存。
+- 通俗地说：只要上下文不长，且其他程序留出一些内存，7B的Q4模型可以在8 GB内存中留有余量地运行。
+- 总内存等于模型文件、上下文的KV缓存和运行时缓冲区之和。无论放在系统内存（纯CPU推理）还是显存（GPU推理），容量都一样，区别在于速度。[ZAP-Hosting的显存计算器](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)展示了这一算法：运行时缓冲区按约0.5 GB加权重的5 %计算，并给出Llama 3.1 8B在Q4_K_M、8K上下文下为6.4 GB。
+- 速度取决于内存带宽和硬件，而不是内存容量。在[llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)的社区基准表中（LLaMA 7B Q4_0，llama.cpp提交8e672ef），token生成速度在8核GPU的Apple M2上为每秒21.7个token，在10核GPU的M4上为24.1个。关于纯CPU推理，一篇[DEV Community指南](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-
+- 下表列出Ollama库中示例模型的Q4_K_M下载大小（2026年12月22日核对）。它们只包含权重，还需加上上下文内存和运行时缓冲区。
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3在Ollama中的下载大小为：Q4_K_M 4.4 GB，Q5_K_M 5.1 GB，Q8_0 7.7 GB，而FP16为14 GB。</strong>Llama 3.1 8B的同样三种量化分别为4.9 GB、5.7 GB和8.5 GB（Ollama库标签页，2026年12月22日核对）。
+- “4位”文件比参数量×0.5字节更大，因为每个权重块还要存储缩放值：[llama.cpp的quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)在Llama 3.1 8B上测得Q4_K_M为每权重4.89位（约每十亿参数0.61 GB），Q5_K_M为5.70位，Q8_0为8.50位。表中的总量是PromptQuorum的估算（文件，加上4K token的f16 KV缓存约0.5 GB，再加运行时缓冲区），不是实测值。
+- <strong>KV缓存保存上下文中每个token的键和值，因此随上下文长度线性增长，叠加在权重之上。</strong>其大小为 2 × 层数 × KV头数 × 头维度 × token数 × 每个值的字节数。
+- 根据[config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)，Mistral 7B v0.3有32层、8个键/值头、头维度128（隐藏层大小4,096，32个注意力头），因此f16缓存每个token需要131,072字节。[Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)（NousResearch镜像的配置）的层数和头数相同。下表是PromptQuor
+- Ollama默认使用4096 token的上下文，因此本页以4K为基准；修改方法见[Ollama FAQ](https://docs.ollama.com/faq)。该FAQ还指出，q8_0的KV缓存（设置OLLAMA_KV_CACHE_TYPE=q8_0，需要Flash Attention）占用的内存约为f16的一半，精度损失很小，但某些模型（例如Qwen2）的精度损失可能更大。
+- 如果系统内存有16 GB以上，且任务是批处理或后台运行（夜间文档分析、定时摘要），可以只用CPU。CPU上生成较慢，但对非交互式工作可以接受，并且完全省去GPU成本。
+- 需要交互式聊天或编程时选择GPU，并让整个模型放入显存。运行ollama ps并查看Processor列：100% GPU表示模型完全在GPU上；48%/52% CPU/GPU这样的拆分表示一部分从系统内存中运行（Ollama FAQ）。
+- 按GPU档位划分的完整显存说明，请参阅<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">本地LLM需要多少显存</a>。完整的硬件参考，请参阅<a href="/zh/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">本地LLM显存完整指南</a>。
+- 在搭载Apple芯片的Mac上，CPU和GPU共享同一块统一内存，其容量就相当于显存。搭载Apple M5芯片的当前[MacBook Air](https://www.apple.com/macbook-air/specs/)起步为16 GB统一内存，可选24 GB或32 GB（Apple规格页，2026年12月22日核对）。7B的Q4模型可以在其中留有余量地运行，但macOS和其他应用使用的是同一块内存，请预留空间。
+- 通常够，但很紧张。Q4_K_M的7B模型合计约需5–6 GB，其余由操作系统和其他应用占用；一篇DEV Community指南在8 GB机器上为系统和浏览器预留3到4 GB（作者自述）。请关闭其他应用，保持较短的上下文，并预期CPU上每秒只有个位数的token。GPU加速方案见<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">显存指南</a>。
+- llama3.1:8b在Ollama中的下载大小为4.9 GB（Q4_K_M，2026年12月22日核对）。再加上4096 token的f16 KV缓存约0.5 GB（由32层、8个KV头、头维度128算出）和运行时缓冲区。ZAP-Hosting计算器在8K上下文下给出合计6.4 GB（权重4.6 GB、缓存1.0 GB、缓冲区0.8 GB），因此可预留约5.5–6.5 GB。
+- Ollama可以把模型拆分到GPU和系统内存；此时ollama ps会显示48%/52% CPU/GPU这样的拆分。模型仍能运行，但生成会变慢，Plugable称这种下降幅度很大，常常从每秒几个词降到一两个词。要避免这种情况，可选更小的量化，或用<code>/set parameter num_ctx 2048</code>缩小上下文。
+- 并非所有场景都是如此。对批处理、定时处理或非交互式使用，纯CPU生成可以接受，并省去GPU成本。对实时聊天或编程，GPU或Apple芯片生成token要快得多；参见上文标明硬件的速度示例。
+- 7B模型需要多少显存？Q4占4–5 GB的经验规则正确吗？
+- 仅就权重而言是正确的：Mistral 7B v0.3的Q4_K_M在Ollama中下载为4.4 GB，而参数量×0.7约为4.9 GB（这是向上取整的规则，因为llama.cpp测得Q4_K_M约为每十亿参数0.61 GB）。在4096 token上下文下KV缓存再增加约0.5 GB，因此合计请预留5–6 GB的空闲内存或显存。
+- 量化KV缓存。Ollama FAQ列出了q8_0（约为f16内存的一半）和q4_0（约四分之一，精度损失为小到中等，上下文较大时可能显现）；请在启动服务器前设置OLLAMA_KV_CACHE_TYPE，并注意需要Flash Attention。用num_ctx缩短上下文，也会按比例减小缓存。
+- 像30B-A3B这样的名称，是否表示模型只需要3B的内存？
+- 不是。混合专家模型会把所有专家都保留在内存中。Qwen3-30B-A3B的模型卡写明总参数305亿、每个token激活33亿，Ollama上的qwen3:30b标签下载大小为19 GB，因此内存需求取决于总参数量，而不是激活参数量。
+- [本地LLM需要多少显存？](/zh/prompt-bites/how-much-vram-for-local-llm)
+- [70B模型的显存需求](/zh/prompt-bites/vram-for-70b-model)
+- [本地LLM显存完整指南](/zh/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B、Qwen 14B与Llama 8B对比](/zh/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [适合快速加载模型的SSD](/zh/prompt-bites/best-ssd-fast-model-loading)
+- [2 GB内存能运行RAG吗？](/zh/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama库：mistral标签](https://ollama.com/library/mistral/tags)
+- [Ollama库：llama3.1标签](https://ollama.com/library/llama3.1/tags)
+- [Ollama库：llama3.2标签](https://ollama.com/library/llama3.2/tags)
+- [Ollama库：qwen2.5标签](https://ollama.com/library/qwen2.5/tags)
+- [Ollama库：qwen3标签](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json（NousResearch镜像）](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B模型卡](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167：Apple芯片性能](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM显存计算器](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community：本地运行LLM到底需要多少内存（英文）](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable：本地LLM的GPU显存需求（英文）](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple：MacBook Air技术规格（美国页面，英文）](https://www.apple.com/macbook-air/specs/)
+- RAM para modelos 7B locales en 2026 | PromptQuorum
+- Un modelo 7B en Q4 pesa 4–5 GB (Mistral 7B: 4,4 GB) y necesita 5–6 GB en total con contexto, en RAM o VRAM. Regla: params × 0,7. PromptQuorum.
+- Desarrolladores que estiman los requisitos de hardware de los LLM locales
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Un modelo 7B en Q4 tiene 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M se descarga como 4,4 GB en Ollama) y necesita unos 5–6 GB de RAM o VRAM en total con un contexto de 4K.</strong> CPU y GPU necesitan lo mismo; cambia la velocidad.
+- La regla rápida para CPU y GPU
+- Memoria según la cuantización
+- La longitud de contexto añade memoria
+- Apple Silicon y memoria unificada
+- Un modelo 7B con cuantización Q4 tiene 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M se descarga como 4,4 GB en Ollama) y necesita unos 5–6 GB de RAM o VRAM en total con un contexto de 4K tokens. Regla práctica: parámetros del modelo en miles de millones × 0,7 = GB aproximados en Q4. El total exacto depen
+- 7B Q4_K_M: archivo de 4,4 GB, 5–6 GB con contexto
+- 7B Q5_K_M: archivo de 5,1 GB, 6–7 GB con contexto
+- 7B Q8_0: archivo de 7,7 GB, 8–9 GB con contexto
+- Un modelo 7B en Q4 necesita unos 5–6 GB de RAM o VRAM: el archivo Mistral 7B v0.3 Q4_K_M pesa 4,4 GB, y un contexto de 4K tokens añade unos 0,5 GB
+- Regla rápida: parámetros en miles de millones × 0,7 = GB aproximados en Q4; redondea hacia arriba los 0,61 GB por cada mil millones de parámetros que mide llama.cpp para Q4_K_M
+- La memoria de contexto crece con la longitud: para Mistral 7B v0.3 con caché f16 son unos 2,1 GB con 16K tokens y 4,3 GB con 32K, calculados a partir del config.json del modelo
+- Las necesidades de RAM y de VRAM son del mismo tamaño; una GPU sobre todo acelera la generación, y un modelo que no cabe en la VRAM se ejecuta en parte en la CPU
+- Un modelo 7B con cuantización Q4 necesita en total unos 5–6 GB de RAM o VRAM: unos 4–5 GB para los pesos más la caché KV de la ventana de contexto.
+- En palabras sencillas: un modelo 7B en Q4 cabe con holgura en 8 GB de memoria, siempre que el contexto sea corto y otros programas dejen algo de memoria libre.
+- La memoria total es el archivo del modelo, más la caché KV del contexto, más los búferes de ejecución. Es la misma cantidad si está en la RAM del sistema (inferencia solo con CPU) o en la VRAM (inferencia con GPU); lo que cambia es la velocidad. La [calculadora de VRAM de ZAP-Hosting](https://zap-ho
+- La velocidad depende del ancho de banda de memoria y del hardware, no de la cantidad de memoria. En la tabla comunitaria de la [discusión 4167 de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B en Q4_0, commit 8e672ef de llama.cpp), la generación de tokens llega a 21,7 t
+- La tabla recoge los tamaños de descarga Q4_K_M de modelos de ejemplo de la biblioteca de Ollama (comprobados el 22 de diciembre de 2026). Solo incluyen los pesos: suma la memoria de contexto y los búferes de ejecución.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memoria según la cuantización
+- <strong>En Mistral 7B v0.3, las descargas de Ollama son de 4,4 GB en Q4_K_M, 5,1 GB en Q5_K_M y 7,7 GB en Q8_0, frente a 14 GB en FP16.</strong> En Llama 3.1 8B, las mismas tres cuantizaciones son 4,9 GB, 5,7 GB y 8,5 GB (páginas de etiquetas de la biblioteca de Ollama, comprobadas el 22 de diciembr
+- Un archivo de «4 bits» es mayor que parámetros × 0,5 bytes porque cada bloque de pesos guarda también valores de escala: el [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mide Q4_K_M en 4,89 bits por peso en Llama 3.1 8B (unos 0,61 GB po
+- La longitud de contexto añade memoria
+- <strong>La caché KV guarda las claves y los valores de cada token del contexto, así que crece de forma lineal con la longitud de contexto y se suma a los pesos.</strong> Su tamaño es 2 × capas × cabezas KV × dimensión de cabeza × tokens × bytes por valor.
+- Según su [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), Mistral 7B v0.3 tiene 32 capas, 8 cabezas de clave/valor y una dimensión de cabeza de 128 (tamaño oculto de 4.096 con 32 cabezas de atención), de modo que una caché f16 necesita 131.072 bytes por token. [
+- Ollama usa por defecto un contexto de 4096 tokens, por eso esta página toma 4K como referencia; las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq) explican cómo cambiarlo. Esas mismas preguntas indican que una caché KV q8_0 (define OLLAMA_KV_CACHE_TYPE=q8_0, requiere Flash Attention) 
+- Elige solo CPU si tienes 16+ GB de RAM del sistema y tus tareas son por lotes o en segundo plano (análisis de documentos por la noche, resúmenes programados). La generación es más lenta en una CPU, algo aceptable para trabajo no interactivo que evita por completo el coste de una GPU.
+- Elige una GPU si necesitas chat o programación interactivos, y mantén todo el modelo en la VRAM. Ejecuta ollama ps y mira la columna Processor: 100% GPU significa que el modelo está entero en la GPU, mientras que un reparto como 48%/52% CPU/GPU significa que una parte se ejecuta desde la memoria del
+- Para el desglose completo de VRAM por nivel de GPU, consulta <a href="/es/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">cuánta VRAM necesita un LLM local</a>. Para la referencia completa de hardware, consulta la <a href="/es/local-llms/how-much-vram-local-llm" class=
+- Apple Silicon y memoria unificada
+- En un Mac con Apple silicon, la CPU y la GPU comparten un único conjunto de memoria unificada, cuyo tamaño ocupa el lugar de la VRAM. El [MacBook Air](https://www.apple.com/es/macbook-air/specs/) actual con el chip Apple M5 parte de 16 GB de memoria unificada, con 24 GB o 32 GB como opción (especifi
+- Respuestas rápidas sobre la RAM de los modelos 7B
+- ¿Bastan 8 GB de RAM del sistema para ejecutar un modelo 7B sin GPU?
+- A menudo sí, pero va justo. Un modelo 7B en Q4_K_M necesita unos 5–6 GB en total, y el sistema operativo y otras apps usan el resto; una guía de DEV Community cuenta 3 a 4 GB para el sistema y el navegador en un equipo de 8 GB (dato declarado por el autor). Cierra otras apps, mantén el contexto cort
+- 4,9 GB es la descarga de Ollama de llama3.1:8b (Q4_K_M, comprobada el 22 de diciembre de 2026). Suma unos 0,5 GB de una caché KV f16 de 4096 tokens (calculada con 32 capas, 8 cabezas KV y dimensión de cabeza 128) más los búferes de ejecución. La calculadora de ZAP-Hosting da 6,4 GB en total con un c
+- ¿Qué pasa cuando un modelo supera la VRAM disponible?
+- Ollama puede repartir un modelo entre la GPU y la memoria del sistema; ollama ps muestra entonces un reparto como 48%/52% CPU/GPU. El modelo sigue funcionando, pero la generación se ralentiza, y Plugable describe la penalización como enorme, a menudo de varias palabras por segundo a una o dos. Para 
+- ¿La inferencia con GPU es siempre mejor que con CPU?
+- No para todos los usos. Para tareas por lotes, procesamiento programado o uso no interactivo, la generación solo con CPU es aceptable y evita costes de GPU. Para chat o programación en tiempo real, una GPU o un chip Apple silicon genera tokens mucho más rápido; mira los ejemplos de velocidad con har
+- Sí, solo para los pesos: Mistral 7B v0.3 en Q4_K_M se descarga como 4,4 GB en Ollama, y params × 0,7 da unos 4,9 GB (una regla redondeada hacia arriba, porque llama.cpp mide Q4_K_M en unos 0,61 GB por cada mil millones de parámetros). La caché KV añade unos 0,5 GB con un contexto de 4096 tokens, así
+- ¿Cómo puedo reducir la memoria que usa un contexto largo?
+- Cuantiza la caché KV. Las preguntas frecuentes de Ollama mencionan q8_0 (aproximadamente la mitad de memoria que f16) y q4_0 (aproximadamente una cuarta parte, con una pérdida de precisión de pequeña a media que puede notarse con contextos grandes); define OLLAMA_KV_CACHE_TYPE antes de iniciar el se
+- ¿Un nombre como 30B-A3B significa que el modelo solo necesita 3B de memoria?
+- No. Un modelo de mezcla de expertos mantiene todos sus expertos en memoria. La ficha del modelo Qwen3-30B-A3B indica 30,5B parámetros en total y 3,3B activados por token, y la etiqueta qwen3:30b de Ollama es una descarga de 19 GB; la memoria necesaria sigue al total, no a los parámetros activados.
+- [¿Cuánta VRAM necesita un LLM local?](/es/prompt-bites/how-much-vram-for-local-llm)
+- [Requisitos de VRAM de un modelo 70B](/es/prompt-bites/vram-for-70b-model)
+- [Guía completa de VRAM para LLM locales](/es/local-llms/how-much-vram-local-llm)
+- [Comparativa Mistral Small 24B, Qwen 14B y Llama 8B](/es/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Mejor SSD para cargar modelos rápido](/es/prompt-bites/best-ssd-fast-model-loading)
+- [¿Se puede ejecutar RAG con 2 GB de RAM?](/es/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Biblioteca de Ollama: etiquetas de mistral](https://ollama.com/library/mistral/tags)
+- [Biblioteca de Ollama: etiquetas de llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Biblioteca de Ollama: etiquetas de llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca de Ollama: etiquetas de qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Biblioteca de Ollama: etiquetas de qwen3](https://ollama.com/library/qwen3/tags)
+- [Preguntas frecuentes de Ollama](https://docs.ollama.com/faq)
+- [config.json de Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json de Llama 3.1 8B (espejo de NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Ficha del modelo Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README de quantize de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discusión 4167 de llama.cpp: rendimiento en Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculadora de VRAM para LLM de ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: cuánta RAM necesitas de verdad para LLM locales (en inglés)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: requisitos de VRAM de GPU para LLM locales (en inglés)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: especificaciones técnicas del MacBook Air](https://www.apple.com/es/macbook-air/specs/)
+- RAM para modelos 7B locais em 2026 | PromptQuorum
+- Um modelo 7B em Q4 tem 4–5 GB de pesos (Mistral 7B: 4,4 GB) e precisa de 5–6 GB no total com contexto, em RAM ou VRAM. Regra: params × 0,7. PromptQuorum.
+- Desenvolvedores que estimam os requisitos de hardware de LLMs locais
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Um modelo 7B em Q4 tem 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M é baixado com 4,4 GB no Ollama) e precisa de cerca de 5–6 GB de RAM ou VRAM no total com um contexto de 4K.</strong> CPU e GPU precisam da mesma quantidade; muda a velocidade.
+- A regra rápida para CPU e GPU
+- Memória por nível de quantização
+- O tamanho do contexto adiciona memória
+- Quando escolher CPU ou GPU
+- Apple Silicon e memória unificada
+- Um modelo 7B com quantização Q4 tem 4–5 GB de pesos (Mistral 7B v0.3 Q4_K_M é baixado com 4,4 GB no Ollama) e precisa de cerca de 5–6 GB de RAM ou VRAM no total com um contexto de 4K tokens. Regra prática: parâmetros do modelo em bilhões × 0,7 = GB aproximados em Q4. O total exato depende do modelo,
+- 7B Q4_K_M: arquivo de 4,4 GB, 5–6 GB com contexto
+- 7B Q5_K_M: arquivo de 5,1 GB, 6–7 GB com contexto
+- 7B Q8_0: arquivo de 7,7 GB, 8–9 GB com contexto
+- Um modelo 7B em Q4 precisa de cerca de 5–6 GB de RAM ou VRAM: o arquivo Mistral 7B v0.3 Q4_K_M tem 4,4 GB, e um contexto de 4K tokens adiciona cerca de 0,5 GB
+- Regra rápida: parâmetros em bilhões × 0,7 = GB aproximados em Q4; ela arredonda para cima os 0,61 GB por bilhão de parâmetros que o llama.cpp mede para Q4_K_M
+- A memória de contexto cresce com o tamanho: para o Mistral 7B v0.3 com cache f16, são cerca de 2,1 GB com 16K tokens e 4,3 GB com 32K, calculados a partir do config.json do modelo
+- As necessidades de RAM e de VRAM têm o mesmo tamanho; uma GPU acelera principalmente a geração, e um modelo que não cabe na VRAM roda em parte na CPU
+- Um modelo 7B com quantização Q4 precisa no total de cerca de 5–6 GB de RAM ou VRAM: aproximadamente 4–5 GB para os pesos mais o cache KV da janela de contexto.
+- Em termos simples: um modelo 7B em Q4 cabe com folga em 8 GB de memória, desde que o contexto seja curto e outros programas deixem alguma memória livre.
+- A memória total é o arquivo do modelo, mais o cache KV do contexto, mais os buffers de execução. É a mesma quantidade esteja ela na RAM do sistema (inferência só com CPU) ou na VRAM (inferência com GPU); o que muda é a velocidade. A [calculadora de VRAM da ZAP-Hosting](https://zap-hosting.com/en/too
+- A velocidade depende da largura de banda da memória e do hardware, não da quantidade de memória. Na tabela comunitária da [discussão 4167 do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/4167) (LLaMA 7B em Q4_0, commit 8e672ef do llama.cpp), a geração de tokens chega a 21,7 tokens por
+- A tabela lista os tamanhos de download Q4_K_M de modelos de exemplo da biblioteca do Ollama (conferidos em 22 de dezembro de 2026). Eles cobrem só os pesos: some a memória de contexto e os buffers de execução.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- Memória por nível de quantização
+- <strong>No Mistral 7B v0.3, os downloads do Ollama são de 4,4 GB em Q4_K_M, 5,1 GB em Q5_K_M e 7,7 GB em Q8_0, contra 14 GB em FP16.</strong> No Llama 3.1 8B, as mesmas três quantizações são 4,9 GB, 5,7 GB e 8,5 GB (páginas de tags da biblioteca do Ollama, conferidas em 22 de dezembro de 2026).
+- Um arquivo de “4 bits” é maior que parâmetros × 0,5 byte porque cada bloco de pesos também guarda valores de escala: o [README do quantize do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) mede o Q4_K_M em 4,89 bits por peso no Llama 3.1 8B (cerca de 0,61 GB p
+- O tamanho do contexto adiciona memória
+- <strong>O cache KV guarda as chaves e os valores de cada token do contexto; por isso cresce de forma linear com o tamanho do contexto e se soma aos pesos.</strong> Seu tamanho é 2 × camadas × cabeças KV × dimensão da cabeça × tokens × bytes por valor.
+- Segundo o [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json), o Mistral 7B v0.3 tem 32 camadas, 8 cabeças de chave/valor e dimensão de cabeça 128 (tamanho oculto de 4.096 com 32 cabeças de atenção), então um cache f16 precisa de 131.072 bytes por token. O [Llama 3.
+- O Ollama usa por padrão um contexto de 4096 tokens, e por isso esta página adota 4K como referência; as [perguntas frequentes do Ollama](https://docs.ollama.com/faq) explicam como mudá-lo. As mesmas perguntas dizem que um cache KV q8_0 (defina OLLAMA_KV_CACHE_TYPE=q8_0, exige Flash Attention) usa ce
+- Quando escolher CPU ou GPU
+- Escolha só CPU se você tem 16+ GB de RAM do sistema e suas tarefas são em lote ou em segundo plano (análise de documentos à noite, resumos agendados). A geração é mais lenta na CPU, o que é aceitável para trabalho não interativo e evita por completo o custo de uma GPU.
+- Escolha uma GPU se você precisa de chat ou programação interativos, e mantenha o modelo inteiro na VRAM. Execute ollama ps e veja a coluna Processor: 100% GPU significa que o modelo está todo na GPU, enquanto uma divisão como 48%/52% CPU/GPU significa que parte roda a partir da memória do sistema (p
+- Para o detalhamento completo de VRAM por nível de GPU, veja <a href="/pt/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">quanta VRAM um LLM local precisa</a>. Para a referência completa de hardware, veja o <a href="/pt/local-llms/how-much-vram-local-llm" class="text-pr
+- Apple Silicon e memória unificada
+- Em um Mac com Apple silicon, a CPU e a GPU compartilham um único pool de memória unificada, cujo tamanho ocupa o lugar da VRAM. O [MacBook Air](https://www.apple.com/br/macbook-air/specs/) atual com o chip Apple M5 começa em 16 GB de memória unificada, com 24 GB ou 32 GB como opção (especificações d
+- 8 GB de RAM do sistema bastam para rodar um modelo 7B sem GPU?
+- Muitas vezes sim, mas fica apertado. Um modelo 7B em Q4_K_M precisa de cerca de 5–6 GB no total, e o sistema operacional e outros apps usam o resto; um guia da DEV Community conta 3 a 4 GB para o sistema e o navegador em uma máquina de 8 GB (dado informado pelo autor). Feche outros apps, mantenha o 
+- 4,9 GB é o download do Ollama do llama3.1:8b (Q4_K_M, conferido em 22 de dezembro de 2026). Some cerca de 0,5 GB de um cache KV f16 de 4096 tokens (calculado com 32 camadas, 8 cabeças KV e dimensão de cabeça 128) mais os buffers de execução. A calculadora da ZAP-Hosting dá 6,4 GB no total com contex
+- O Ollama pode dividir um modelo entre a GPU e a memória do sistema; o ollama ps mostra então uma divisão como 48%/52% CPU/GPU. O modelo continua rodando, mas a geração fica mais lenta, e a Plugable descreve a perda como enorme, muitas vezes de várias palavras por segundo para uma ou duas. Para evita
+- A inferência com GPU é sempre melhor que com CPU?
+- Não para todos os usos. Para tarefas em lote, processamento agendado ou uso não interativo, a geração só com CPU é aceitável e evita custos de GPU. Para chat ou programação em tempo real, uma GPU ou um chip Apple silicon gera tokens bem mais rápido; veja os exemplos de velocidade com hardware nomead
+- Sim, só para os pesos: o Mistral 7B v0.3 em Q4_K_M é baixado com 4,4 GB no Ollama, e params × 0,7 dá cerca de 4,9 GB (uma regra arredondada para cima, pois o llama.cpp mede o Q4_K_M em cerca de 0,61 GB por bilhão de parâmetros). O cache KV adiciona cerca de 0,5 GB com contexto de 4096 tokens; então 
+- Como reduzir a memória que um contexto longo usa?
+- Quantize o cache KV. As perguntas frequentes do Ollama citam q8_0 (cerca de metade da memória do f16) e q4_0 (cerca de um quarto, com perda de precisão de pequena a média que pode aparecer em contextos grandes); defina OLLAMA_KV_CACHE_TYPE antes de iniciar o servidor, e note que é preciso Flash Atte
+- Um nome como 30B-A3B significa que o modelo precisa de apenas 3B de memória?
+- Não. Um modelo de mistura de especialistas mantém todos os especialistas na memória. A ficha do modelo Qwen3-30B-A3B indica 30,5B de parâmetros no total e 3,3B ativados por token, e a tag qwen3:30b do Ollama é um download de 19 GB; a memória necessária acompanha o total, não os parâmetros ativados.
+- [Quanta VRAM um LLM local precisa?](/pt/prompt-bites/how-much-vram-for-local-llm)
+- [Requisitos de VRAM de um modelo 70B](/pt/prompt-bites/vram-for-70b-model)
+- [Guia completo de VRAM para LLMs locais](/pt/local-llms/how-much-vram-local-llm)
+- [Comparação Mistral Small 24B, Qwen 14B e Llama 8B](/pt/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [Melhor SSD para carregar modelos rápido](/pt/prompt-bites/best-ssd-fast-model-loading)
+- [Dá para rodar RAG com 2 GB de RAM?](/pt/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Biblioteca do Ollama: tags do mistral](https://ollama.com/library/mistral/tags)
+- [Biblioteca do Ollama: tags do llama3.1](https://ollama.com/library/llama3.1/tags)
+- [Biblioteca do Ollama: tags do llama3.2](https://ollama.com/library/llama3.2/tags)
+- [Biblioteca do Ollama: tags do qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [Biblioteca do Ollama: tags do qwen3](https://ollama.com/library/qwen3/tags)
+- [Perguntas frequentes do Ollama](https://docs.ollama.com/faq)
+- [config.json do Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [config.json do Llama 3.1 8B (espelho da NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Ficha do modelo Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [README do quantize do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [Discussão 4167 do llama.cpp: desempenho em Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [Calculadora de VRAM para LLM da ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: de quanta RAM você realmente precisa para LLMs locais (em inglês)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: requisitos de VRAM de GPU para LLMs locais (em inglês)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: especificações técnicas do MacBook Air](https://www.apple.com/br/macbook-air/specs/)
+- نموذج 7B بتكميم Q4 أوزانه 4–5 GB (Mistral 7B: 4.4 GB) ويحتاج 5–6 GB إجمالاً مع السياق، في RAM أو VRAM. القاعدة: المعاملات × 0.7. PromptQuorum.
+- المطورون الذين يقدّرون متطلبات عتاد نماذج LLM المحلية
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>يبلغ حجم أوزان نموذج 7B بتكميم Q4 نحو 4–5 GB (ينزَّل Mistral 7B v0.3 Q4_K_M في Ollama بحجم 4.4 GB)، ويحتاج إجمالاً إلى نحو 5–6 GB من RAM أو VRAM مع سياق 4K.</strong> يحتاج المعالج CPU وبطاقة GPU إلى القدر نفسه؛ والفرق في السرعة.
+- القاعدة السريعة لـ CPU وGPU
+- الذاكرة حسب مستوى التكميم
+- Apple Silicon والذاكرة الموحدة
+- يبلغ حجم أوزان نموذج 7B بتكميم Q4 نحو 4–5 GB (ينزَّل Mistral 7B v0.3 Q4_K_M في Ollama بحجم 4.4 GB)، ويحتاج إجمالاً إلى نحو 5–6 GB من RAM أو VRAM مع سياق 4K رمز. القاعدة التقريبية: معاملات النموذج بالمليار × 0.7 = الحجم التقريبي بـ GB عند Q4. يعتمد الإجمالي الدقيق على النموذج والتكميم وطول السياق وبي
+- 7B بتكميم Q4_K_M: ملف 4.4 GB، و5–6 GB مع السياق
+- 7B بتكميم Q5_K_M: ملف 5.1 GB، و6–7 GB مع السياق
+- 7B بتكميم Q8_0: ملف 7.7 GB، و8–9 GB مع السياق
+- يحتاج نموذج 7B بتكميم Q4 إلى نحو 5–6 GB من RAM أو VRAM: ملف Mistral 7B v0.3 Q4_K_M حجمه 4.4 GB، ويضيف سياق 4K رمز نحو 0.5 GB
+- قاعدة سريعة: عدد المعاملات بالمليار × 0.7 = الحجم التقريبي بـ GB عند Q4؛ وهي تقريب إلى الأعلى للقيمة 0.61 GB لكل مليار معامل التي يقيسها llama.cpp لـ Q4_K_M
+- تنمو ذاكرة السياق مع الطول: في Mistral 7B v0.3 بذاكرة f16 المؤقتة نحو 2.1 GB عند 16K رمز و4.3 GB عند 32K، محسوبة من ملف config.json الخاص بالنموذج
+- احتياج RAM وVRAM متساوٍ في الحجم؛ وتسرّع بطاقة GPU التوليد أساساً، والنموذج الذي لا يتسع في VRAM يعمل جزئياً على CPU
+- يحتاج نموذج 7B بتكميم Q4 إجمالاً إلى نحو 5–6 GB من RAM أو VRAM: نحو 4–5 GB للأوزان إضافة إلى ذاكرة KV المؤقتة لنافذة السياق.
+- ببساطة: يتسع نموذج 7B بتكميم Q4 في ذاكرة 8 GB بهامش جيد، ما دام السياق قصيراً وتترك البرامج الأخرى بعض الذاكرة حرة.
+- القاعدة السريعة لـ CPU وGPU
+- الذاكرة الإجمالية هي ملف النموذج مضافاً إليه ذاكرة KV المؤقتة للسياق ومخازن التشغيل المؤقتة. وهي بالقدر نفسه سواء كانت في RAM النظام (استدلال بـ CPU فقط) أم في VRAM (استدلال بـ GPU)؛ والذي يتغير هو السرعة. تعرض [حاسبة VRAM من ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calc
+- تعتمد السرعة على عرض نطاق الذاكرة والعتاد، لا على حجم الذاكرة. في جدول القياسات المجتمعي ضمن [نقاش llama.cpp رقم 4167](https://github.com/ggml-org/llama.cpp/discussions/4167) (نموذج LLaMA 7B بتكميم Q4_0، الإيداع 8e672ef في llama.cpp) يصل توليد الرموز إلى 21.7 رمزاً في الثانية على Apple M2 بـ 8 أنوية
+- يسرد الجدول أحجام تنزيل Q4_K_M لنماذج مثال من مكتبة Ollama (تم التحقق في 22 ديسمبر 2026). وهي تغطي الأوزان فقط، فأضف إليها ذاكرة السياق ومخازن التشغيل.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- الذاكرة حسب مستوى التكميم
+- <strong>بالنسبة إلى Mistral 7B v0.3، تبلغ تنزيلات Ollama 4.4 GB عند Q4_K_M و5.1 GB عند Q5_K_M و7.7 GB عند Q8_0، مقابل 14 GB عند FP16.</strong> وفي Llama 3.1 8B تبلغ مستويات التكميم الثلاثة نفسها 4.9 GB و5.7 GB و8.5 GB (صفحات وسوم مكتبة Ollama، تم التحقق في 22 ديسمبر 2026).
+- ملف «4 بتات» أكبر من المعاملات × 0.5 بايت لأن كل كتلة أوزان تخزّن أيضاً قيم المقياس: يقيس [ملف README الخاص بـ quantize في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) تكميم Q4_K_M عند 4.89 بت لكل وزن في Llama 3.1 8B (نحو 0.61 GB لكل مليار معامل)، وQ5_K_M عن
+- <strong>تخزّن ذاكرة KV المؤقتة المفاتيح والقيم لكل رمز في السياق، لذا تنمو خطياً مع طول السياق وتُضاف فوق الأوزان.</strong> حجمها = 2 × الطبقات × رؤوس KV × بُعد الرأس × الرموز × البايتات لكل قيمة.
+- بحسب ملف [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)، يضم Mistral 7B v0.3 عدد 32 طبقة و8 رؤوس للمفاتيح/القيم وبُعد رأس 128 (حجم مخفي 4,096 على 32 رأس انتباه)، لذا تحتاج ذاكرة f16 المؤقتة إلى 131,072 بايت لكل رمز. ولدى [Llama 3.1 8B](https://huggingface.co/No
+- يستخدم Ollama سياقاً من 4096 رمزاً افتراضياً، ولهذا تعتمد هذه الصفحة 4K مرجعاً؛ وتشرح [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq) كيفية تغييره. وتذكر الأسئلة نفسها أن ذاكرة KV المؤقتة بصيغة q8_0 (اضبط OLLAMA_KV_CACHE_TYPE=q8_0، وتتطلب Flash Attention) تستخدم نحو نصف ذاكرة f16 مع فقدان ض
+- اختر CPU فقط إذا كان لديك 16 GB أو أكثر من RAM النظام وكانت مهامك دفعية أو في الخلفية (تحليل المستندات ليلاً، تلخيص مجدول). التوليد أبطأ على CPU، وهذا مقبول للأعمال غير التفاعلية ويجنّبك تكلفة GPU بالكامل.
+- اختر GPU إذا كنت تحتاج إلى دردشة أو برمجة تفاعلية، وأبقِ النموذج كاملاً في VRAM. شغّل ollama ps وانظر عمود Processor: تعني 100% GPU أن النموذج كله على GPU، بينما يعني توزيع مثل 48%/52% CPU/GPU أن جزءاً منه يعمل من ذاكرة النظام (الأسئلة الشائعة لـ Ollama).
+- للاطلاع على تفصيل VRAM الكامل حسب فئة GPU، راجع <a href="/ar/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">كم VRAM يحتاج نموذج LLM محلي</a>. وللمرجع الكامل للعتاد، راجع <a href="/ar/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">الدليل الكام
+- Apple Silicon والذاكرة الموحدة
+- في جهاز Mac بمعالج Apple silicon يتشارك CPU وGPU مجمّعاً واحداً من الذاكرة الموحدة، ويحل حجمه محل VRAM. يبدأ [MacBook Air](https://www.apple.com/macbook-air/specs/) الحالي بمعالج Apple M5 بذاكرة موحدة 16 GB، مع خيارين 24 GB أو 32 GB (مواصفات Apple، صفحة الولايات المتحدة بالإنجليزية، تم التحقق في 22 
+- إجابات سريعة عن ذاكرة نماذج 7B
+- هل تكفي 8 GB من RAM النظام لتشغيل نموذج 7B من دون GPU؟
+- غالباً نعم، لكن الهامش ضيق. يحتاج نموذج 7B بتكميم Q4_K_M إلى نحو 5–6 GB إجمالاً، ويستهلك نظام التشغيل والتطبيقات الأخرى الباقي؛ ويحتسب دليل على DEV Community ما بين 3 و4 GB لنظام التشغيل والمتصفح على جهاز 8 GB (بإفادة الكاتب نفسه). أغلق التطبيقات الأخرى، وأبقِ السياق قصيراً، وتوقع رموزاً بخانة واحدة
+- 4.9 GB هو تنزيل Ollama لـ llama3.1:8b (Q4_K_M، تم التحقق في 22 ديسمبر 2026). أضف نحو 0.5 GB لذاكرة KV المؤقتة بصيغة f16 لسياق 4096 رمزاً (محسوبة من 32 طبقة و8 رؤوس KV وبُعد رأس 128) زائد مخازن التشغيل. تذكر حاسبة ZAP-Hosting إجمالاً قدره 6.4 GB عند سياق 8K (الأوزان 4.6 GB، الذاكرة المؤقتة 1.0 GB، ال
+- يستطيع Ollama تقسيم النموذج بين GPU وذاكرة النظام؛ وعندها يعرض ollama ps توزيعاً مثل 48%/52% CPU/GPU. يستمر النموذج في العمل لكن التوليد يبطؤ، وتصف Plugable هذا التراجع بأنه كبير، وكثيراً ما ينزل من عدة كلمات في الثانية إلى كلمة أو اثنتين. لتجنب ذلك اختر تكميماً أصغر أو قلّل السياق عبر <code>/set pa
+- هل الاستدلال بـ GPU أفضل دائماً من CPU؟
+- ليس في كل حالة استخدام. في المهام الدفعية أو المعالجة المجدولة أو الاستخدام غير التفاعلي، يكون التوليد بـ CPU فقط مقبولاً ويتجنب تكاليف GPU. أما في الدردشة أو البرمجة الفورية فتولّد بطاقة GPU أو شريحة Apple silicon الرموز أسرع بكثير؛ راجع أمثلة السرعة بعتاد مسمّى أعلاه.
+- نعم، للأوزان وحدها: ينزَّل Mistral 7B v0.3 بتكميم Q4_K_M في Ollama بحجم 4.4 GB، وتعطي المعاملات × 0.7 نحو 4.9 GB (قاعدة مقرَّبة إلى الأعلى لأن llama.cpp يقيس Q4_K_M عند نحو 0.61 GB لكل مليار معامل). وتضيف ذاكرة KV المؤقتة نحو 0.5 GB عند سياق 4096 رمزاً، فخصص 5–6 GB من RAM أو VRAM الحرة إجمالاً.
+- كيف أقلل الذاكرة التي يستهلكها السياق الطويل؟
+- كمِّم ذاكرة KV المؤقتة. تذكر الأسئلة الشائعة لـ Ollama الصيغة q8_0 (نحو نصف ذاكرة f16) والصيغة q4_0 (نحو الربع، مع فقدان صغير إلى متوسط في الدقة قد يظهر في السياقات الكبيرة)؛ اضبط OLLAMA_KV_CACHE_TYPE قبل تشغيل الخادم، وانتبه إلى أنها تتطلب Flash Attention. كما يقلل تقصير السياق عبر num_ctx الذاكرة 
+- هل يعني اسم مثل 30B-A3B أن النموذج يحتاج إلى ذاكرة 3B فقط؟
+- لا. يحتفظ نموذج خليط الخبراء بجميع خبرائه في الذاكرة. تذكر بطاقة نموذج Qwen3-30B-A3B أن إجمالي معاملاته 30.5B وأن المفعّل لكل رمز 3.3B، ووسم qwen3:30b في Ollama تنزيله 19 GB؛ فاحتياج الذاكرة يتبع الإجمالي لا عدد المعاملات المفعّلة.
+- [كم VRAM يحتاج نموذج LLM محلي؟](/ar/prompt-bites/how-much-vram-for-local-llm)
+- [متطلبات VRAM لنموذج 70B](/ar/prompt-bites/vram-for-70b-model)
+- [الدليل الكامل لـ VRAM لنماذج LLM المحلية](/ar/local-llms/how-much-vram-local-llm)
+- [مقارنة Mistral Small 24B وQwen 14B وLlama 8B](/ar/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [أفضل SSD لتحميل النماذج بسرعة](/ar/prompt-bites/best-ssd-fast-model-loading)
+- [هل يمكن تشغيل RAG بذاكرة 2 GB؟](/ar/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [مكتبة Ollama: وسوم mistral](https://ollama.com/library/mistral/tags)
+- [مكتبة Ollama: وسوم llama3.1](https://ollama.com/library/llama3.1/tags)
+- [مكتبة Ollama: وسوم llama3.2](https://ollama.com/library/llama3.2/tags)
+- [مكتبة Ollama: وسوم qwen2.5](https://ollama.com/library/qwen2.5/tags)
+- [مكتبة Ollama: وسوم qwen3](https://ollama.com/library/qwen3/tags)
+- [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq)
+- [ملف config.json لنموذج Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [ملف config.json لنموذج Llama 3.1 8B (نسخة NousResearch)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [بطاقة نموذج Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [ملف README الخاص بـ quantize في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [نقاش llama.cpp رقم 4167: الأداء على Apple silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [حاسبة VRAM لنماذج LLM من ZAP-Hosting](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: كم RAM تحتاج فعلاً لتشغيل LLM محلياً (بالإنجليزية)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: متطلبات VRAM لبطاقات GPU لنماذج LLM المحلية (بالإنجليزية)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple: المواصفات التقنية لـ MacBook Air (بالإنجليزية)](https://www.apple.com/macbook-air/specs/)
+- 7B Q4 모델은 가중치 4~5 GB(Mistral 7B 4.4 GB), 컨텍스트 포함 총 5~6 GB의 RAM 또는 VRAM이 필요합니다. 공식: 파라미터 × 0.7. PromptQuorum.
+- 로컬 LLM의 하드웨어 요구사항을 가늠하는 개발자
+- /local-llms/how-much-vram-local-llm
+- how-much-vram-for-local-llm
+- <strong>Q4 양자화 7B 모델은 가중치가 4~5 GB(Mistral 7B v0.3 Q4_K_M은 Ollama에서 4.4 GB 다운로드)이며, 4K 컨텍스트를 포함하면 총 5~6 GB의 RAM 또는 VRAM이 필요합니다.</strong> CPU와 GPU의 필요량은 같고, 속도만 다릅니다.
+- Q4 양자화 7B 모델은 가중치가 4~5 GB(Mistral 7B v0.3 Q4_K_M은 Ollama에서 4.4 GB 다운로드)이며, 4K 토큰 컨텍스트를 포함하면 총 5~6 GB의 RAM 또는 VRAM이 필요합니다. 계산 공식: 모델 파라미터(십억 단위) × 0.7 = Q4 기준 근사 GB. 정확한 총량은 모델, 양자화, 컨텍스트 길이, 실행 환경에 따라 달라집니다.
+- 7B Q4_K_M: 파일 4.4 GB, 컨텍스트 포함 5~6 GB
+- 7B Q5_K_M: 파일 5.1 GB, 컨텍스트 포함 6~7 GB
+- 7B Q8_0: 파일 7.7 GB, 컨텍스트 포함 8~9 GB
+- Q4 양자화 7B 모델에는 약 5~6 GB의 RAM 또는 VRAM이 필요합니다. Mistral 7B v0.3 Q4_K_M 파일은 4.4 GB이고, 4K 토큰 컨텍스트가 약 0.5 GB를 더합니다
+- 빠른 기준: 파라미터 수(십억 단위) × 0.7 = Q4 기준 근사 GB입니다. llama.cpp가 Q4_K_M에서 측정한 십억 파라미터당 0.61 GB를 올림한 값입니다
+- 컨텍스트 메모리는 길이에 따라 늘어납니다. f16 캐시를 쓰는 Mistral 7B v0.3에서는 모델의 config.json으로 계산한 값이 16K 토큰에서 약 2.1 GB, 32K에서 약 4.3 GB입니다
+- RAM과 VRAM의 필요량은 같은 크기입니다. GPU는 주로 생성 속도를 높이며, VRAM에 들어가지 않는 모델은 일부가 CPU에서 실행됩니다
+- Q4 양자화 7B 모델은 가중치 약 4~5 GB에 컨텍스트 윈도우용 KV 캐시를 더해 총 5~6 GB의 RAM 또는 VRAM이 필요합니다.
+- 쉽게 말해, 7B Q4 모델은 컨텍스트가 짧고 다른 프로그램이 메모리를 조금 비워 두면 8 GB 메모리에 여유 있게 들어갑니다.
+- 전체 메모리는 모델 파일, 컨텍스트용 KV 캐시, 실행 버퍼를 합한 값입니다. 시스템 RAM(CPU 전용 추론)에 있든 VRAM(GPU 추론)에 있든 양은 같고, 달라지는 것은 속도입니다. [ZAP-Hosting의 VRAM 계산기](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)가 계산 방식을 보여 줍니다. 실행 버퍼로 약 0.5 GB에 가중치의 5 %를 더하며, Llama 3.1 8B의 Q4_K_M, 8K 컨텍스트에서 6.4 GB로 제시합니다.
+- 속도는 메모리 용량이 아니라 메모리 대역폭과 하드웨어에 좌우됩니다. [llama.cpp discussion 4167](https://github.com/ggml-org/llama.cpp/discussions/4167)의 커뮤니티 벤치마크 표(LLaMA 7B Q4_0, llama.cpp 커밋 8e672ef)에서 토큰 생성 속도는 GPU 8코어 Apple M2에서 초당 21.7토큰, GPU 10코어 M4에서 24.1토큰입니다. CPU 전용 추론에 대해서는 [DEV Community의 한 가이드](https://dev.to/paveles
+- 표는 Ollama 라이브러리에 있는 예시 모델의 Q4_K_M 다운로드 크기입니다(2026년 12월 22일 확인). 가중치만의 크기이므로 컨텍스트 메모리와 실행 버퍼를 더해야 합니다.
+- llama3.2:3b-instruct-q4_K_M
+- mistral:7b-instruct-v0.3-q4_K_M
+- llama3.1:8b-instruct-q4_K_M
+- qwen2.5:14b-instruct-q4_K_M
+- <strong>Mistral 7B v0.3의 Ollama 다운로드는 Q4_K_M에서 4.4 GB, Q5_K_M에서 5.1 GB, Q8_0에서 7.7 GB이며, FP16의 14 GB와 대비됩니다.</strong> Llama 3.1 8B의 같은 세 양자화는 4.9 GB, 5.7 GB, 8.5 GB입니다(Ollama 라이브러리 태그 페이지, 2026년 12월 22일 확인).
+- "4비트" 파일이 파라미터 수 × 0.5바이트보다 큰 이유는 가중치 블록마다 스케일 값도 저장하기 때문입니다. [llama.cpp의 quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)는 Llama 3.1 8B에서 Q4_K_M을 가중치당 4.89비트(십억 파라미터당 약 0.61 GB), Q5_K_M을 5.70비트, Q8_0을 8.50비트로 측정합니다. 표의 총량은 PromptQuorum의 추정치(파일, 4K 토큰 f16 
+- <strong>KV 캐시는 컨텍스트의 모든 토큰에 대한 키와 값을 저장하므로 컨텍스트 길이에 비례해 늘어나며, 가중치 위에 더해집니다.</strong> 크기는 2 × 레이어 수 × KV 헤드 수 × 헤드 차원 × 토큰 수 × 값당 바이트 수입니다.
+- [config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)에 따르면 Mistral 7B v0.3은 32개 레이어, 8개의 키/값 헤드, 헤드 차원 128(은닉 크기 4,096, 어텐션 헤드 32개)이므로 f16 캐시는 토큰당 131,072바이트가 필요합니다. [Llama 3.1 8B](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)(NousResear
+- Ollama의 기본 컨텍스트는 4096토큰이며, 이 페이지가 4K를 기준으로 삼는 이유입니다. 변경 방법은 [Ollama FAQ](https://docs.ollama.com/faq)에 나와 있습니다. 같은 FAQ에 따르면 q8_0 KV 캐시(OLLAMA_KV_CACHE_TYPE=q8_0 설정, Flash Attention 필요)는 f16의 약 절반 메모리를 쓰고 정밀도 손실은 매우 작으며, Qwen2 같은 일부 모델은 정밀도를 더 잃을 수 있습니다.
+- 시스템 RAM이 16 GB 이상이고 작업이 배치나 백그라운드 방식(야간 문서 분석, 예약 요약)이라면 CPU 전용을 선택하십시오. CPU에서는 생성이 느리지만 비대화형 작업에서는 허용할 만하며 GPU 비용이 전혀 들지 않습니다.
+- 대화형 채팅이나 코딩이 필요하면 GPU를 선택하고 모델 전체를 VRAM에 두십시오. ollama ps를 실행해 Processor 열을 확인합니다. 100% GPU는 모델이 전부 GPU에 있다는 뜻이고, 48%/52% CPU/GPU 같은 분할은 일부가 시스템 메모리에서 실행된다는 뜻입니다(Ollama FAQ).
+- GPU 등급별 VRAM 상세 내용은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">로컬 LLM에 필요한 VRAM</a>을, 전체 하드웨어 참고 자료는 <a href="/ko/local-llms/how-much-vram-local-llm" class="text-primary hover:underline">로컬 LLM용 VRAM 전체 가이드</a>를 참고하십시오.
+- Apple 실리콘을 쓰는 Mac에서는 CPU와 GPU가 하나의 통합 메모리 풀을 공유하며, 그 용량이 VRAM을 대신합니다. Apple M5 칩을 탑재한 현재의 [MacBook Air](https://www.apple.com/kr/macbook-air/specs/)는 Apple Korea 사양 페이지 기준으로 통합 메모리 16 GB부터 시작하고 24 GB 또는 32 GB를 선택할 수 있습니다(2026년 12월 22일 확인). 7B Q4 모델은 이 풀에 여유 있게 들어가지만, macOS와 다른 앱도 같은 메모리를 쓰므로 여유를 남겨 
+- GPU 없이 7B 모델을 실행하려면 시스템 RAM 8 GB로 충분합니까?
+- 대체로 가능하지만 빠듯합니다. Q4_K_M 7B 모델은 총 5~6 GB가 필요하고 나머지는 운영체제와 다른 앱이 사용합니다. DEV Community의 한 가이드는 8 GB 기기에서 운영체제와 브라우저에 3~4 GB를 잡습니다(작성자 자체 보고). 다른 앱을 닫고 컨텍스트를 짧게 유지하며, CPU에서는 초당 한 자릿수 토큰을 예상하십시오. GPU 가속 옵션은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAM 가
+- Llama 3.1 8B에는 정확히 얼마의 VRAM이 필요합니까?
+- llama3.1:8b의 Ollama 다운로드는 4.9 GB입니다(Q4_K_M, 2026년 12월 22일 확인). 여기에 4096토큰 f16 KV 캐시 약 0.5 GB(32개 레이어, 8개 KV 헤드, 헤드 차원 128로 계산)와 실행 버퍼를 더합니다. ZAP-Hosting 계산기는 8K 컨텍스트에서 총 6.4 GB(가중치 4.6 GB, 캐시 1.0 GB, 버퍼 0.8 GB)를 제시하므로 약 5.5~6.5 GB를 잡으십시오.
+- 모델이 사용 가능한 VRAM을 넘으면 어떻게 됩니까?
+- Ollama는 모델을 GPU와 시스템 메모리에 나눠 올릴 수 있으며, 이때 ollama ps에 48%/52% CPU/GPU 같은 분할이 표시됩니다. 모델은 계속 실행되지만 생성이 느려지고, Plugable은 이 손실을 크다고 설명하며 흔히 초당 몇 단어에서 한두 단어로 떨어진다고 합니다. 피하려면 더 작은 양자화를 선택하거나 <code>/set parameter num_ctx 2048</code>로 컨텍스트를 줄이십시오.
+- 모든 용도에서 그렇지는 않습니다. 배치 작업, 예약 처리, 비대화형 사용에서는 CPU 전용 생성도 허용할 만하며 GPU 비용을 피할 수 있습니다. 실시간 채팅이나 코딩에서는 GPU나 Apple 실리콘 칩이 토큰을 훨씬 빠르게 생성합니다. 위의 하드웨어를 명시한 속도 예시를 참고하십시오.
+- 7B Q4 모델이 4~5 GB라는 기준은 맞습니까?
+- 가중치만 놓고 보면 맞습니다. Mistral 7B v0.3의 Q4_K_M은 Ollama에서 4.4 GB 다운로드이고, 파라미터 × 0.7은 약 4.9 GB입니다(llama.cpp가 Q4_K_M을 십억 파라미터당 약 0.61 GB로 측정하므로 올림한 기준입니다). 4096토큰 컨텍스트에서 KV 캐시가 약 0.5 GB를 더하므로 총 5~6 GB의 여유 RAM 또는 VRAM을 잡으십시오.
+- 긴 컨텍스트가 쓰는 메모리를 줄이려면 어떻게 합니까?
+- KV 캐시를 양자화하십시오. Ollama FAQ는 q8_0(f16의 약 절반 메모리)과 q4_0(약 4분의 1, 정밀도 손실은 작거나 중간 정도이며 큰 컨텍스트에서 드러날 수 있음)을 소개합니다. 서버를 시작하기 전에 OLLAMA_KV_CACHE_TYPE을 설정하고, Flash Attention이 필요하다는 점에 유의하십시오. num_ctx로 컨텍스트를 줄이면 캐시도 비례해서 줄어듭니다.
+- 30B-A3B 같은 이름은 모델이 3B만큼의 메모리만 필요하다는 뜻입니까?
+- 아닙니다. 전문가 혼합(MoE) 모델은 모든 전문가를 메모리에 둡니다. Qwen3-30B-A3B 모델 카드는 전체 305억 파라미터, 토큰당 활성 33억 파라미터라고 밝히며, Ollama의 qwen3:30b 태그는 19 GB 다운로드입니다. 필요한 메모리는 활성 수가 아니라 전체 수를 따릅니다.
+- [로컬 LLM에는 VRAM이 얼마나 필요합니까?](/ko/prompt-bites/how-much-vram-for-local-llm)
+- [70B 모델의 VRAM 요구사항](/ko/prompt-bites/vram-for-70b-model)
+- [로컬 LLM용 VRAM 전체 가이드](/ko/local-llms/how-much-vram-local-llm)
+- [Mistral Small 24B, Qwen 14B, Llama 8B 비교](/ko/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b)
+- [모델을 빠르게 불러오는 데 알맞은 SSD](/ko/prompt-bites/best-ssd-fast-model-loading)
+- [RAM 2 GB에서 RAG를 실행할 수 있습니까?](/ko/prompt-bites/can-you-run-rag-on-2gb-ram)
+- [Ollama 라이브러리: mistral 태그](https://ollama.com/library/mistral/tags)
+- [Ollama 라이브러리: llama3.1 태그](https://ollama.com/library/llama3.1/tags)
+- [Ollama 라이브러리: llama3.2 태그](https://ollama.com/library/llama3.2/tags)
+- [Ollama 라이브러리: qwen2.5 태그](https://ollama.com/library/qwen2.5/tags)
+- [Ollama 라이브러리: qwen3 태그](https://ollama.com/library/qwen3/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [Mistral-7B-v0.3 config.json](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json)
+- [Llama 3.1 8B config.json(NousResearch 미러)](https://huggingface.co/NousResearch/Meta-Llama-3.1-8B/blob/main/config.json)
+- [Qwen3-30B-A3B 모델 카드](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp discussion 4167: Apple 실리콘 성능](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- [ZAP-Hosting LLM VRAM 계산기](https://zap-hosting.com/en/tools/pc-peripherals/llm-vram-calculator)
+- [DEV Community: 로컬 LLM에 RAM이 실제로 얼마나 필요한가(영어)](https://dev.to/pavelespitia/how-much-ram-do-you-really-need-to-run-llms-locally-2026-benchmarks-3kd2)
+- [Plugable: 로컬 LLM의 GPU VRAM 요구사항(영어)](https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide)
+- [Apple Korea: MacBook Air 기술 사양](https://www.apple.com/kr/macbook-air/specs/)
