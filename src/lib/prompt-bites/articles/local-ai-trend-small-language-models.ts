@@ -530,7 +530,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'この変化は誰が予測していて、根拠はどの程度確かですか？',
-            a: 'Gartnerが最も明確な数値予測を公表しており（2025年4月：2027年までにタスク特化型の小型モデルの利用が汎用LLMの少なくとも3倍）、2025年のarXiv論文が技術面の根拠を示しています。どちらも予測または立場表明であり、測定された導入データではありません。日本については、ガートナージャパンの亦賀忠明氏が2025年4月に、日本企業の多くがRAGで精度面の壁に当たっており、今後は小型でタスク特化のモデルと、それを使うエージェントへの投資が増えるとの見方を示しています（<a href="https://atmarkit.itmedia.co.jp/ait/articles/2504/14/news048.html">@IT、2025年4月14日</a>）。',
+            a: 'Gartnerが最も明確な数値予測を公表しており（2025年4月：2027年までにタスク特化型の小型モデルの利用が汎用LLMの少なくとも3倍）、2025年のarXiv論文が技術面の根拠を示しています。どちらも予測または立場表明であり、測定された導入データではありません。日本については、ガートナージャパンの亦賀忠明氏が2025年4月に、日本企業の多くがRAGで精度面の壁に当たっており、今後は小型でタスク特化のモデルと、それを基にしたエージェントへの取り組みを強めていくとの見方を示しています（<a href="https://atmarkit.itmedia.co.jp/ait/articles/2504/14/news048.html">@IT、2025年4月14日</a>）。',
           },
           {
             q: 'これは大規模な汎用モデルの重要性が低下することを意味しますか？',
@@ -554,7 +554,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[Gartner：タスク特化型小型AIモデルの予測（2025年4月9日）](https://www.gartner.com/en/newsroom/press-releases/2025-04-09-gartner-predicts-by-2027-organizations-will-use-small-task-specific-ai-models-three-times-more-than-general-purpose-large-language-models) — 「利用3倍」予測の出典（CXOtodayの転載記事で確認）',
+          '[Gartner：タスク特化型小型AIモデルの予測（2025年4月9日）](https://www.gartner.com/en/newsroom/press-releases/2025-04-09-gartner-predicts-by-2027-organizations-will-use-small-task-specific-ai-models-three-times-more-than-general-purpose-large-language-models) — 「利用3倍」予測の出典（CXOtodayの転載記事を参照）',
           '[Google：Gemma 4発表記事（2026年4月2日）](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — サイズ、Apache 2.0、オンデバイスに関する説明',
           '[Hugging Face：Welcome Gemma 4（2026年4月2日）](https://huggingface.co/blog/gemma4) — TRLとUnsloth Studioのファインチューニング節',
           '[Qwen3.5-0.8Bモデルカード（Hugging Face）](https://huggingface.co/Qwen/Qwen3.5-0.8B) — Apache-2.0、262,144トークンのコンテキスト、想定用途',
@@ -1264,13 +1264,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Gartner: 작업 특화 소형 AI 모델 예측(2025년 4월 9일)](https://www.gartner.com/en/newsroom/press-releases/2025-04-09-gartner-predicts-by-2027-organizations-will-use-small-task-specific-ai-models-three-times-more-than-general-purpose-large-language-models) — 사용량 3배 예측의 출처(CXOtoday 전재 기사로 확인)',
+          '[Gartner: 작업 특화 소형 AI 모델 예측(2025년 4월 9일)](https://www.gartner.com/en/newsroom/press-releases/2025-04-09-gartner-predicts-by-2027-organizations-will-use-small-task-specific-ai-models-three-times-more-than-general-purpose-large-language-models) — 사용량 3배 예측의 출처(CXOtoday 전재 기사를 읽음)',
           '[Google: Gemma 4 출시 글(2026년 4월 2일)](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — 크기, Apache 2.0, 온디바이스 관련 설명',
           '[Hugging Face: Welcome Gemma 4(2026년 4월 2일)](https://huggingface.co/blog/gemma4) — TRL과 Unsloth Studio를 이용한 파인튜닝 항목',
           '[Qwen3.5-0.8B 모델 카드(Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-0.8B) — Apache-2.0, 262,144 토큰 컨텍스트, 의도된 용도',
           '[arXiv 2506.02153: Small Language Models are the Future of Agentic AI](https://arxiv.org/abs/2506.02153) — 엔지니어링 측면의 근거',
           '[InformationWeek: Small language models promise savings. Here\'s what happens later(2026년 10월 23일)](https://www.informationweek.com/machine-learning-ai/small-language-models-promise-savings-here-s-what-happens-later-) — 서비스 시작 이후 비용에 관한 실무자 증언',
-          '[Gartner: AI 플랫폼 및 모델 예측(2026년 7월 20일)](https://www.gartner.com/en/newsroom/press-releases/2026-07-20-gartner-forecasts-worldwide-ai-platforms-and-models-market-to-grow-63-percent-in-2026) — 도메인 특화 및 전문 모델 지출 증가(수치는 InformationWeek 보도 기준이며 Gartner 페이지는 확인하지 못함)',
+          '[Gartner: AI 플랫폼 및 모델 예측(2026년 7월 20일)](https://www.gartner.com/en/newsroom/press-releases/2026-07-20-gartner-forecasts-worldwide-ai-platforms-and-models-market-to-grow-63-percent-in-2026) — 도메인 특화 및 전문 모델 지출 증가(수치는 InformationWeek 보도 기준이며 Gartner 페이지는 열람하지 못함)',
           '[Google: Gemma 4 12B 출시 글(2026년 6월 3일)](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b/) — 중간 규모 모델, Apache 2.0, 로컬 메모리 관련 설명',
           '[Kakao: 경량 모델 Kanana-2 보도자료(2026년 7월 28일)](https://www.kakaocorp.com/page/detail/12089) — Hugging Face에 공개된 4개 모델, 라이선스, 온디바이스 및 토크나이저 관련 설명',
           '[@IT: Gartner Japan 발표(2025년 4월 14일, 일본어)](https://atmarkit.itmedia.co.jp/ait/articles/2504/14/news048.html) — 일본의 RAG 정확도에 대한 Gartner Japan 애널리스트의 발언',
