@@ -454,7 +454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: fd('2025-09-01', 'de') + ' — Demo-Workflow aktualisiert', whyItMatters: 'Die Commit-Nachricht lautet „Use latest version of Basic LLM Chain, to avoid fallback model issues".' },
           { title: fd('2026-01-06', 'de') + ' — Letzte Änderung an der Compose-Datei', whyItMatters: 'Der Commit „Skip demo import if workflows already exist" änderte die `docker-compose.yml`, sodass ein Neustart den Demo-Workflow nicht erneut in eine n8n-Instanz importiert, die bereits Workflows enthält.' },
           { title: lastUpdate('de') + ' — Letzter Commit im Standard-Branch', whyItMatters: 'Der Commit „Fixed broken link in the readme. No significant changes" betraf ausschließlich die `README.md`.' },
-          { title: fd('2026-12-05', 'de') + ' — Letzter Commit im nicht gemergten v2-Branch', whyItMatters: 'Ein Branch namens `self-hosted-ai-starter-kit-next` liegt 32 Commits vor `main` und keinen dahinter (GitHub-Vergleichsansicht, abgerufen am ' + fd('2026-12-22', 'de') + '). Sein erster Commit vom ' + fd('2026-11-12', 'de') + ' trägt den Titel „self-hosted-ai-starter-kit v2 initial migration“. Er ist nicht in `main` gemergt; der nächste Abschnitt fasst seine README zusammen.' },
+          { title: fd('2026-12-05', 'de') + ' — Letzter Commit im nicht gemergten v2-Branch', whyItMatters: 'Ein Branch namens `self-hosted-ai-starter-kit-next` liegt 32 Commits vor `main` und keinen dahinter (GitHub-Vergleichsansicht, abgerufen am ' + fd('2026-12-22', 'de') + '). Sein erster Commit vom ' + fd('2026-11-12', 'de') + ' trägt den Titel „self-hosted-ai-starter-kit v2 initial migration“. Er ist nicht in `main` gemergt; der nächste Abschnitt fasst sein README zusammen.' },
         ],
         note: 'Das Repository hat weder Releases noch Tags, es gibt also keine Kit-Version zum Vergleichen; den aktuellen Stand der Compose-Datei finden Sie im [offiziellen Repository](https://github.com/n8n-io/self-hosted-ai-starter-kit). Es zeigt ' + st.de(KIT) + ' Stars. Ein zweiter Branch im Repository, auf den zuletzt am ' + fd('2026-10-12', 'de') + ' gepusht wurde, ist nicht in `main` gemergt und nicht Teil der hier beschriebenen Vorlage.' + ' Ein neuerer Branch mit einer v2-Neufassung wird im nächsten Abschnitt beschrieben.',
       },
@@ -463,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Die nicht gemergte v2-Neufassung in einem separaten Branch',
         content: '**n8n baut im Branch `self-hosted-ai-starter-kit-next` eine v2 des Kits, und nichts davon ist bisher in `main`.** Das README des Branches (letzter Commit am ' + fd('2026-12-05', 'de') + ', abgerufen am ' + fd('2026-12-22', 'de') + ') beschreibt ein anderes Werkzeug als die oben besprochene Compose-Vorlage; jedes Detail unten kann sich vor einem Merge ändern oder `main` nie erreichen.',
         items: [
-          'Format: Die README nennt v2 einen „Open-Source-Docker-Compose-Dienstkatalog“, der von Tilt betrieben wird, statt einer einzelnen `docker-compose.yml`, die man mit einem Profil startet',
+          'Format: Das README nennt v2 einen „Open-Source-Docker-Compose-Dienstkatalog“, der von Tilt betrieben wird, statt einer einzelnen `docker-compose.yml`, die man mit einem Profil startet',
           'Werkzeuge: Ein Kommandozeilenwerkzeug `n8n-starter`, aufgerufen über pnpm, übernimmt Einrichtung, Konfiguration, Modellauswahl und Secrets; als Voraussetzungen nennt das README Docker Engine 25+, Docker Compose 2.24+, Tilt 0.37.7+, Node.js 24+ und pnpm 10',
           'n8n-Varianten: vier, von einem einzelnen Container mit SQLite bis zum Queue-Modus mit Workern und einer Enterprise-Lizenz-Option',
           'Modelle: Ollama oder vLLM stellen einen gemeinsamen Modellkatalog bereit (zum Zeitpunkt der Prüfung Qwen3.5 in 0,8B, 2B und 4B), optional mit einem LiteLLM-Gateway; die Hardware wird als `cpu-arm64`, `cpu-x86-64`, `gpu-nvidia` oder `gpu-amd` festgelegt',
@@ -640,8 +640,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Wer pflegt das Self-hosted AI Starter Kit?', a: 'Es wird von [n8n](https://n8n.io) kuratiert und veröffentlicht, dem Unternehmen hinter der n8n-Workflow-Automatisierungsplattform, als begleitende Ressource, die lokale KI-Workflows mit n8ns AI- und LangChain-Nodes zeigt.' },
           { q: 'Wird das Self-hosted AI Starter Kit noch gepflegt?', a: 'Der letzte Commit im Standard-Branch stammt vom ' + lastUpdate('de') + ' und korrigierte nur einen README-Link; die Compose-Datei wurde zuletzt am ' + fd('2026-01-06', 'de') + ' geändert. Das Repository hat weder Releases noch Tags, und n8ns Dokumentation erwähnt keine Einstellung des Kits. Prüfen Sie das Repository, bevor Sie sich darauf verlassen.' + ' Ein separater Branch mit einer v2-Neufassung hat neuere Commits (zuletzt vom ' + fd('2026-12-05', 'de') + '), ist aber nicht gemergt; siehe den v2-Abschnitt oben.' },
           { q: 'Läuft das Self-hosted AI Starter Kit auf einem Mac mit Apple Silicon?', a: 'Ja, aber Docker kann die Mac-GPU nicht nutzen. Das README nennt zwei Optionen: das gesamte Kit auf der CPU betreiben (`docker compose --profile cpu up`) oder Ollama direkt auf dem Mac installieren, `OLLAMA_HOST=host.docker.internal:11434` in der `.env` setzen, die Zugangsdaten „Local Ollama service" in n8n auf `http://host.docker.internal:11434/` umstellen und `docker compose up` ausführen.' },
-          { q: 'Wie aktualisiere ich das Self-hosted AI Starter Kit und sichere meine Daten?', a: 'Das README aktualisiert das Kit, indem sie die Images zieht und die Container neu anlegt: `docker compose --profile cpu pull`, dann `docker compose create && docker compose --profile cpu up` (mit Ihrem eigenen Profil). Die Images sind nicht festgelegt, daher kann ein Update auch n8n, Ollama und Qdrant auf neuere Versionen heben. Die Daten liegen in den benannten Volumes `postgres_storage`, `n8n_storage`, `qdrant_storage` und `ollama_storage`; sichern Sie sie vor dem Update. Bewahren Sie auch eine Kopie Ihrer `.env`-Datei auf: n8n [beschreibt](https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment) `N8N_ENCRYPTION_KEY` als den Schlüssel, der die Zugangsdaten in seiner Datenbank verschlüsselt.' },
-          { q: 'Gibt es eine v2 des Self-hosted AI Starter Kit?', a: 'Nicht in `main`. n8n entwickelt eine v2 im Branch `self-hosted-ai-starter-kit-next`, der 32 Commits vor `main` liegt; sein letzter Commit stammt vom ' + fd('2026-12-05', 'de') + ' (abgerufen am ' + fd('2026-12-22', 'de') + '). Sein README beschreibt einen von Tilt verwalteten Dienstkatalog mit einem Kommandozeilenwerkzeug `n8n-starter` statt einer einzelnen Compose-Datei. Er ist nicht gemergt, und PromptQuorum hat ihn nicht ausgeführt; der v2-Abschnitt oben fasst die README zusammen.' },
+          { q: 'Wie aktualisiere ich das Self-hosted AI Starter Kit und sichere meine Daten?', a: 'Laut README aktualisieren Sie das Kit, indem Sie die Images ziehen und die Container neu anlegen: `docker compose --profile cpu pull`, dann `docker compose create && docker compose --profile cpu up` (mit Ihrem eigenen Profil). Die Images sind nicht festgelegt, daher kann ein Update auch n8n, Ollama und Qdrant auf neuere Versionen heben. Die Daten liegen in den benannten Volumes `postgres_storage`, `n8n_storage`, `qdrant_storage` und `ollama_storage`; sichern Sie sie vor dem Update. Bewahren Sie auch eine Kopie Ihrer `.env`-Datei auf: n8n [beschreibt](https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment) `N8N_ENCRYPTION_KEY` als den Schlüssel, der die Zugangsdaten in seiner Datenbank verschlüsselt.' },
+          { q: 'Gibt es eine v2 des Self-hosted AI Starter Kit?', a: 'Nicht in `main`. n8n entwickelt eine v2 im Branch `self-hosted-ai-starter-kit-next`, der 32 Commits vor `main` liegt; sein letzter Commit stammt vom ' + fd('2026-12-05', 'de') + ' (abgerufen am ' + fd('2026-12-22', 'de') + '). Sein README beschreibt einen von Tilt verwalteten Dienstkatalog mit einem Kommandozeilenwerkzeug `n8n-starter` statt einer einzelnen Compose-Datei. Er ist nicht gemergt, und PromptQuorum hat ihn nicht ausgeführt; der v2-Abschnitt oben fasst das README zusammen.' },
           { q: 'Wo finde ich das Self-hosted AI Starter Kit auf GitHub?', a: 'Das Repository ist [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit), von n8n unter der Apache-2.0-Lizenz veröffentlicht und mit ' + st.de(KIT) + ' Stars. Klonen Sie `main` für die Compose-Vorlage. Das Repository hat weder Releases noch Tags, und die nicht gemergte v2-Arbeit liegt im Branch `self-hosted-ai-starter-kit-next`.' },
         ],
       },
@@ -798,18 +798,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Format : le README présente la v2 comme un « catalogue de services Docker Compose open source » piloté par Tilt, au lieu d\'un seul `docker-compose.yml` lancé avec un profil',
           'Outils : un outil en ligne de commande `n8n-starter`, exécuté via pnpm, gère l\'installation, la configuration, le choix des modèles et les secrets ; le README liste Docker Engine 25+, Docker Compose 2.24+, Tilt 0.37.7+, Node.js 24+ et pnpm 10 comme prérequis',
           'Variantes de n8n : quatre, d\'un seul conteneur sur SQLite jusqu\'au mode file d\'attente avec workers et une option de licence entreprise',
-          'Modèles : Ollama ou vLLM servent un catalogue de modèles partagé (Qwen3.5 en 0.8B, 2B et 4B à la consultation), avec une passerelle LiteLLM facultative ; le matériel se règle avec `cpu-arm64`, `cpu-x86-64`, `gpu-nvidia` ou `gpu-amd`',
+          'Modèles : Ollama ou vLLM servent un catalogue de modèles partagé (Qwen3.5 en 0.8B, 2B et 4B au moment de la consultation), avec une passerelle LiteLLM facultative ; le matériel se règle avec `cpu-arm64`, `cpu-x86-64`, `gpu-nvidia` ou `gpu-amd`',
           'Réseau et versions : Traefik est le seul service qui publie un port, sur `127.0.0.1`, et il route les autres à des adresses comme `n8n.localhost` ; les versions d\'images sont figées dans les fichiers `.env` de chaque service au lieu de `latest`',
           'Migration : le guide v1 passe dans un fichier historique, et un tableau « Coming from v1 » associe les anciens profils Compose au nouveau réglage `AI_RUNTIME`',
         ],
-        note: 'PromptQuorum n\'a pas exécuté la branche v2 : cette section reprend son README et les dates de ses commits. Qdrant y devient un service facultatif qui démarre à la demande, et l\'option n8n Assistant utilise un bac à sable Docker-in-Docker privilégié que n8n réserve au développement et aux tests. Pour le modèle stable, utilisez `main` et vérifiez vous-même la branche avant de vous fier à un détail.',
+        note: 'PromptQuorum n\'a pas exécuté la branche v2 : cette section reprend son README et les dates de ses commits. Qdrant y devient un service facultatif qui démarre à la demande, et l\'option n8n Assistant utilise un bac à sable Docker-in-Docker privilégié que n8n décrit comme réservé au développement et aux tests. Pour le modèle stable, utilisez `main` et vérifiez vous-même la branche avant de vous fier à un détail.',
       },
       features: {
         id: 'what-starter-kit-does',
         title: 'Que peut-on faire avec le Starter Kit ?',
         content: 'La valeur du starter kit réside dans ce que les services inclus font ensemble, pas dans une nouvelle fonctionnalité propre. Voici ce que chaque composant fait réellement, selon le [README GitHub officiel](https://github.com/n8n-io/self-hosted-ai-starter-kit).',
         items: [
-          '**Automatisation de workflows en local** — créer et exécuter des automatisations dans l\'éditeur visuel de n8n, en utilisant l\'une de ses plus de 400 intégrations ainsi que des nœuds IA/LangChain dédiés à la création d\'agents',
+          '**Automatisation de workflows en local** — créer et exécuter des automatisations dans l\'éditeur visuel de n8n, en utilisant n\'importe laquelle de ses plus de 400 intégrations ainsi que des nœuds IA/LangChain dédiés à la création d\'agents',
           '**Serveur API local** — chaque instance n8n incluse expose la propre [API REST](https://docs.n8n.io/connect/n8n-api/) de n8n, permettant de déclencher ou gérer des workflows par programmation depuis d\'autres services locaux, pas seulement depuis l\'interface de n8n',
           '**Inférence LLM locale** — Ollama exécute localement des modèles à poids ouverts (Llama, Qwen, Gemma, etc.) et se présente aux workflows n8n comme fournisseur de modèles, sans clé API externe ; le fichier compose télécharge automatiquement `llama3.2` au premier démarrage',
           '**Stockage vectoriel local pour le RAG** — Qdrant stocke et récupère les embeddings, et le kit crée dans n8n l\'identifiant « Local QdrantApi database » ; le workflow de démo fourni ne l\'utilise pas : un pipeline RAG se construit en ajoutant Qdrant comme magasin vectoriel dans votre propre workflow',
@@ -834,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: 'Déposez des fichiers dans le dossier monté `/data/shared`, puis construisez un workflow n8n qui surveille ce dossier (par exemple avec le nœud Local File Trigger), vectorise les nouveaux documents avec un modèle d\'embedding Ollama local et les indexe dans Qdrant pour une recherche ultérieure. Vous assemblez ce pipeline vous-même ; le kit fournit les services et les identifiants, pas le workflow.',
           },
           {
-            title: 'Étendre le workflow de base avec les plus de 400 intégrations de n8n',
+            title: 'Étendre le workflow de base avec plus de 400 intégrations de n8n',
             content: 'Partez du workflow de chat de démo préchargé, puis ajoutez des nœuds pour les services que vous utilisez déjà (e-mail, Slack, un CRM ou un webhook personnalisé) afin qu\'une réponse générée par un modèle local déclenche une action ailleurs — en s\'appuyant sur le catalogue d\'intégrations plus large de n8n au-dessus de la base IA locale du kit.',
           },
         ],
@@ -881,7 +881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Aspect': 'Ce qui est installé', 'Self-Hosted AI Starter Kit': 'n8n + Ollama + Qdrant + PostgreSQL, pré-connectés dans un seul docker-compose.yml', 'n8n seul (auto-hébergé)': 'n8n uniquement — voir le [test n8n](/power-local-llm/n8n-review) pour ses propres étapes d\'installation' },
           { 'Aspect': 'Inférence LLM locale', 'Self-Hosted AI Starter Kit': 'Incluse par défaut via Ollama fourni', 'n8n seul (auto-hébergé)': 'Non incluse ; un fournisseur de modèle (local ou cloud) est connecté manuellement' },
           { 'Aspect': 'Base vectorielle pour le RAG', 'Self-Hosted AI Starter Kit': 'Incluse par défaut via Qdrant fourni', 'n8n seul (auto-hébergé)': 'Non incluse ; une base vectorielle serait ajoutée et connectée soi-même' },
-          { 'Aspect': 'Workflow d\'exemple', 'Self-Hosted AI Starter Kit': 'Un workflow de chat de démo (Chat Trigger, Basic LLM Chain, Ollama) et des identifiants Ollama et Qdrant préconfigurés', 'n8n seul (auto-hébergé)': 'Démarre avec une canvas vide ; des modèles sont disponibles séparément dans la bibliothèque de modèles de n8n' },
+          { 'Aspect': 'Workflow d\'exemple', 'Self-Hosted AI Starter Kit': 'Un workflow de chat de démo (Chat Trigger, Basic LLM Chain, Ollama) et des identifiants Ollama et Qdrant préconfigurés', 'n8n seul (auto-hébergé)': 'Démarre avec un canevas vide ; des modèles sont disponibles séparément dans la bibliothèque de modèles de n8n' },
           { 'Aspect': 'Idéal pour', 'Self-Hosted AI Starter Kit': 'Obtenir en quelques minutes un environnement de workflow IA entièrement local, sans connecter les services manuellement', 'n8n seul (auto-hébergé)': 'Les équipes qui exploitent déjà leur propre infrastructure de modèles ou vectorielle et n\'ont besoin que de la couche d\'automatisation' },
         ],
         note: 'Si Ollama ou une base vectorielle tournent déjà ailleurs dans votre infrastructure, installer n8n seul et le connecter à vos services existants peut être plus simple que d\'adopter les versions incluses du starter kit. En partant de zéro, le starter kit supprime le travail d\'intégration.',
@@ -895,7 +895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Utilisez le Self-Hosted AI Starter Kit si',
             list: [
               'Vous souhaitez essayer des workflows IA locaux et agentiques (RAG, automatisations pilotées par modèle) sans installer et connecter manuellement un outil de workflow, un exécuteur de modèle et une base vectorielle séparément',
-              'Vous vous intéressez déjà à n8n et souhaitez un point de départ orienté IA plutôt qu\'une canvas de workflow vide',
+              'Vous vous intéressez déjà à n8n et souhaitez un point de départ orienté IA plutôt qu\'un canevas de workflow vide',
               'Vous voulez un workflow local de chat avec Ollama fonctionnel pour apprendre et le modifier, plutôt que de partir de zéro',
               'Vous avez besoin que chaque élément de la stack tourne sur votre propre infrastructure, sans clé API cloud requise pour démarrer',
               'Vous disposez d\'un GPU (Nvidia ou AMD sous Linux) et souhaitez un profil Compose préconfiguré qui l\'utilise pour l\'inférence locale',
@@ -919,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Le Self-hosted AI Starter Kit se situe dans l\'espace de l\'automatisation de workflows et des frameworks RAG, aux côtés de plusieurs autres options auto-hébergeables. Voici comment il se compare aux outils voisins — consultez le [Local LLM Software Directory](/directory) pour le catalogue complet, et le [comparatif dédié Starter Kit vs. n8n seul](#starter-kit-vs-n8n) ci-dessus pour le face-à-face le plus proche.',
         items: [
           '**[n8n](https://n8n.io)** — la plateforme d\'automatisation de workflows sur laquelle ce kit est construit ; voir le comparatif dédié ci-dessus et le [test n8n](/power-local-llm/n8n-review) complet pour ses propres modalités d\'installation et de licence.',
-          '**[LangChain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat)** — une application RAG et base de connaissances auto-hébergée dotée de sa propre interface intégrée, plutôt qu\'une canvas d\'automatisation de workflows généraliste ; voir le [test LangChain-Chatchat](/power-local-llm/langchain-chatchat-review) si une application de chat documentaire dédiée convient mieux qu\'un constructeur de workflows.',
+          '**[LangChain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat)** — une application RAG et base de connaissances auto-hébergée dotée de sa propre interface intégrée, plutôt qu\'un canevas d\'automatisation de workflows généraliste ; voir le [test LangChain-Chatchat](/power-local-llm/langchain-chatchat-review) si une application de chat documentaire dédiée convient mieux qu\'un constructeur de workflows.',
           '**[RAGFlow](https://github.com/infiniflow/ragflow)** — un moteur RAG de compréhension documentaire approfondie, axé sur l\'analyse de documents complexes (tableaux, mises en page) plus poussée qu\'un outil de workflow généraliste ; voir le [test RAGFlow](/power-local-llm/ragflow-document-understanding-rag-review).',
           '**[Haystack](https://haystack.deepset.ai)** — un framework RAG Python-first pour les développeurs qui préfèrent écrire directement le code du pipeline plutôt qu\'utiliser un constructeur de workflows visuel ; voir le [test Haystack](/power-local-llm/haystack-deepset-rag-framework-review).',
         ],
@@ -939,7 +939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: 'Le fournisseur de modèle par défaut et inclus dans le starter kit est Ollama, qui exécute les modèles entièrement en local. Il n\'inclut ni ne nécessite aucune clé API LLM cloud — pour ajouter un fournisseur cloud, cela se configure séparément à l\'intérieur d\'un workflow n8n.',
           },
           {
-            title: 'Erreur 3 : exécuter le profil `cpu` par défaut sur une machine dotée d\'une GPU performante',
+            title: 'Erreur 3 : exécuter le profil `cpu` par défaut sur une machine dotée d\'un GPU performant',
             content: 'Le fichier Compose fournit trois profils — `cpu`, `gpu-nvidia` et `gpu-amd` — et n\'en active aucun par défaut sans indication en ligne de commande. Lancer `docker compose --profile cpu up` sur une machine dotée d\'un GPU Nvidia ou AMD gaspille l\'accélération disponible ; utilisez plutôt le profil GPU correspondant. Sur un Mac Apple Silicon, aucun profil ne donne accès au GPU à Docker ; le README suggère d\'exécuter Ollama sur le Mac lui-même.',
           },
           {
@@ -972,7 +972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Qui maintient le Self-hosted AI Starter Kit ?', a: 'Il est conçu et publié par [n8n](https://n8n.io), l\'entreprise derrière la plateforme d\'automatisation de workflows n8n, comme ressource complémentaire illustrant des workflows IA locaux construits avec les nœuds IA et LangChain de n8n.' },
           { q: 'Le Self-hosted AI Starter Kit est-il encore maintenu ?', a: 'Le dernier commit de la branche par défaut date du ' + lastUpdate('fr') + ' et n\'a corrigé qu\'un lien du README ; le fichier compose a été modifié pour la dernière fois le ' + fd('2026-01-06', 'fr') + '. Le dépôt ne publie ni versions ni tags, et la documentation de n8n ne mentionne aucune dépréciation. Vérifiez le dépôt avant de vous y fier.' + ' Une branche distincte contenant une réécriture v2 compte des commits plus récents (le dernier datant du ' + fd('2026-12-05', 'fr') + ') mais n\'est pas fusionnée ; voir la section v2 ci-dessus.' },
           { q: 'Le Self-hosted AI Starter Kit fonctionne-t-il sur un Mac Apple Silicon ?', a: 'Oui, mais Docker ne peut pas exposer le GPU du Mac. Le README propose deux options : exécuter tout le kit sur CPU (`docker compose --profile cpu up`), ou installer Ollama sur le Mac, définir `OLLAMA_HOST=host.docker.internal:11434` dans `.env`, pointer l\'identifiant « Local Ollama service » de n8n vers `http://host.docker.internal:11434/` et lancer `docker compose up`.' },
-          { q: 'Comment mettre à jour le Self-hosted AI Starter Kit et sauvegarder mes données ?', a: 'Le README met le kit à jour en tirant les images puis en recréant les conteneurs : `docker compose --profile cpu pull`, puis `docker compose create && docker compose --profile cpu up` (avec votre propre profil). Les images ne sont pas figées : une mise à jour peut donc aussi faire passer n8n, Ollama et Qdrant à des versions plus récentes. Les données se trouvent dans les volumes nommés `postgres_storage`, `n8n_storage`, `qdrant_storage` et `ollama_storage` ; sauvegardez-les avant la mise à jour. Conservez aussi une copie de votre fichier `.env` : n8n [indique](https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment) que `N8N_ENCRYPTION_KEY` est la clé qui chiffre les identifiants stockés dans sa base de données.' },
+          { q: 'Comment mettre à jour le Self-hosted AI Starter Kit et sauvegarder mes données ?', a: 'D\'après le README, on met le kit à jour en tirant les images puis en recréant les conteneurs : `docker compose --profile cpu pull`, puis `docker compose create && docker compose --profile cpu up` (avec votre propre profil). Les images ne sont pas figées : une mise à jour peut donc aussi faire passer n8n, Ollama et Qdrant à des versions plus récentes. Les données se trouvent dans les volumes nommés `postgres_storage`, `n8n_storage`, `qdrant_storage` et `ollama_storage` ; sauvegardez-les avant la mise à jour. Conservez aussi une copie de votre fichier `.env` : n8n [indique](https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment) que `N8N_ENCRYPTION_KEY` est la clé qui chiffre les identifiants stockés dans sa base de données.' },
           { q: 'Existe-t-il une v2 du Self-hosted AI Starter Kit ?', a: 'Pas dans `main`. n8n développe une v2 sur la branche `self-hosted-ai-starter-kit-next`, qui a 32 commits d\'avance sur `main`, le dernier datant du ' + fd('2026-12-05', 'fr') + ' (consulté le ' + fd('2026-12-22', 'fr') + '). Son README décrit un catalogue de services piloté par Tilt, avec un outil en ligne de commande `n8n-starter` à la place d\'un fichier compose unique. Elle n\'est pas fusionnée et PromptQuorum ne l\'a pas exécutée ; la section v2 ci-dessus résume le README.' },
           { q: 'Où trouver le Self-hosted AI Starter Kit sur GitHub ?', a: 'Le dépôt est [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit), publié par n8n sous licence Apache-2.0, avec ' + st.fr(KIT) + ' étoiles. Clonez `main` pour obtenir le modèle compose. Le dépôt n\'a ni versions publiées ni tags, et le travail v2 non fusionné se trouve sur la branche `self-hosted-ai-starter-kit-next`.' },
         ],
@@ -996,7 +996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://docs.docker.com/engine/network/port-publishing/', title: 'Documentation Docker : publication des ports', description: 'Pourquoi les ports publiés sont accessibles de l\'extérieur par défaut.' },
           { url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues', title: 'Documentation n8n : problèmes courants du nœud Ollama Chat Model', description: 'Pourquoi localhost échoue entre conteneurs Docker.' },
           { url: 'https://github.com/n8n-io/n8n/releases', title: 'Versions de n8n sur GitHub', description: 'La dernière version de n8n au moment de la vérification des versions d\'images.' },
-          { url: 'https://github.com/ollama/ollama/releases', title: 'Versions de Ollama sur GitHub', description: 'La dernière version de Ollama au moment de la vérification des versions d\'images.' },
+          { url: 'https://github.com/ollama/ollama/releases', title: 'Versions d\'Ollama sur GitHub', description: 'La dernière version d\'Ollama au moment de la vérification des versions d\'images.' },
           { url: 'https://github.com/qdrant/qdrant/releases', title: 'Versions de Qdrant sur GitHub', description: 'La dernière version de Qdrant au moment de la vérification des versions d\'images.' },
         ],
       },
@@ -1006,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory 2026](/directory) — le catalogue complet des outils IA locaux auquel appartient cet article, incluant l\'entrée de ce starter kit aux côtés des autres outils RAG et de workflow évoqués ci-dessus.',
           '[Test n8n](/power-local-llm/n8n-review) — un test complet de la plateforme d\'automatisation de workflows autour de laquelle ce starter kit est construit, couvert dans le comparatif dédié ci-dessus.',
-          '[Test RAGFlow](/power-local-llm/ragflow-document-understanding-rag-review) — un moteur RAG dédié à la compréhension documentaire approfondie, si vous avez besoin de plus qu\'une canvas d\'automatisation de workflows.',
+          '[Test RAGFlow](/power-local-llm/ragflow-document-understanding-rag-review) — un moteur RAG dédié à la compréhension documentaire approfondie, si vous avez besoin de plus qu\'un canevas d\'automatisation de workflows.',
           '[RAG local sur vos PDF, étape par étape](/power-local-llm/local-rag-on-your-pdfs-step-by-step) — un guide pratique de RAG qui complète bien la configuration de base de données vectorielle locale offerte par ce kit.',
         ],
       },
@@ -1021,7 +1021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-09-19',
     dateModified: '2026-12-22',
     educationalLevel: 'Intermediate',
-    audience: 'Desarrolladores y self-hosters que quieren una stack docker-compose lista para crear workflows de IA local sin necesitar una API key en la nube',
+    audience: 'Desarrolladores y self-hosters que quieren un stack docker-compose listo para crear workflows de IA local sin necesitar una API key en la nube',
     primaryTerm: 'Self-hosted AI Starter Kit',
     title: 'Self-Hosted AI Starter Kit: análisis de n8n + Ollama + Qdrant en un solo archivo Compose',
     seoTitle: 'Self-hosted AI Starter Kit de n8n: análisis y límites',
@@ -1096,7 +1096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-starter-kit',
         title: '¿Qué es el n8n Self-Hosted AI Starter Kit?',
-        content: '**El Self-hosted AI Starter Kit es una plantilla de Docker Compose, no un software nuevo** — su propia [descripción en GitHub](https://github.com/n8n-io/self-hosted-ai-starter-kit) lo define como «an open, docker compose template» que ayuda a «inicializar rápidamente un entorno completo de desarrollo local de IA y low-code». Combina cuatro proyectos mantenidos por separado (n8n es de código disponible; Ollama, Qdrant y PostgreSQL son de código abierto) en una configuración ya conectada, de modo que obtienes una stack de IA local funcional sin instalar y conectar cada pieza manualmente.',
+        content: '**El Self-hosted AI Starter Kit es una plantilla de Docker Compose, no un software nuevo** — su propia [descripción en GitHub](https://github.com/n8n-io/self-hosted-ai-starter-kit) lo define como «an open, docker compose template» que ayuda a «inicializar rápidamente un entorno completo de desarrollo local de IA y low-code». Combina cuatro proyectos mantenidos por separado (n8n es de código disponible; Ollama, Qdrant y PostgreSQL son de código abierto) en una configuración ya conectada, de modo que obtienes un stack de IA local funcional sin instalar y conectar cada pieza manualmente.',
         items: [
           'Función principal: un `docker-compose.yml` y archivos de configuración de apoyo que inician n8n, Ollama, Qdrant y PostgreSQL juntos, pre-conectados en red para que puedan comunicarse entre sí',
           'n8n: una plataforma de automatización de workflows low-code con más de 400 integraciones y nodos de IA/LangChain dedicados para construir agentes y automatizaciones' + ' (la cifra procede del README; la página de inicio de n8n indica más de 500 integraciones nativas, consultada el ' + fd('2026-12-22', 'es') + ')',
@@ -1201,12 +1201,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Componente': 'Qdrant (incluido)', 'Licencia': 'Apache-2.0', 'Costo': 'Gratis' },
           { 'Componente': 'PostgreSQL (incluido)', 'Licencia': 'PostgreSQL License (permisiva)', 'Costo': 'Gratis' },
         ],
-        note: 'Ejecutar toda la stack no cuesta nada en licencias de software — solo tu propia infraestructura (cómputo, almacenamiento y opcionalmente una GPU) supone un costo real. Si amplías el workflow de n8n precargado para llamar a una API de LLM en la nube de pago o a una integración de terceros de pago, se aplica el precio propio de ese proveedor; el starter kit en sí no añade ningún recargo ni suscripción.',
+        note: 'Ejecutar todo el stack no cuesta nada en licencias de software — solo tu propia infraestructura (cómputo, almacenamiento y opcionalmente una GPU) supone un costo real. Si amplías el workflow de n8n precargado para llamar a una API de LLM en la nube de pago o a una integración de terceros de pago, se aplica el precio propio de ese proveedor; el starter kit en sí no añade ningún recargo ni suscripción.',
       },
       comparisonN8n: {
         id: 'starter-kit-vs-n8n',
         title: 'Self-Hosted AI Starter Kit vs. n8n solo',
-        content: '**El starter kit no sustituye a n8n — es n8n más una stack de IA local ya conectada a su alrededor.** La forma más clara de entender la diferencia es comparar lo que obtienes de fábrica frente a lo que tendrías que configurar tú mismo.',
+        content: '**El starter kit no sustituye a n8n — es n8n más un stack de IA local ya conectado a su alrededor.** La forma más clara de entender la diferencia es comparar lo que obtienes de fábrica frente a lo que tendrías que configurar tú mismo.',
         itemHeadings: true,
         columns: ['Aspecto', 'Self-Hosted AI Starter Kit', 'n8n solo (autoalojado)'],
         rows: [
@@ -1229,7 +1229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Quieres probar workflows de IA local y agénticos (RAG, automatizaciones impulsadas por modelo) sin instalar y conectar manualmente por separado una herramienta de workflows, un ejecutor de modelos y una base de datos vectorial',
               'Ya te interesa n8n y quieres un punto de partida centrado en IA en lugar de un lienzo de workflow en blanco',
               'Quieres un workflow local de chat con Ollama que funcione, para aprender y modificar, en lugar de empezar desde cero',
-              'Necesitas que cada pieza de la stack corra en tu propia infraestructura, sin necesitar una API key en la nube para empezar',
+              'Necesitas que cada pieza del stack corra en tu propia infraestructura, sin necesitar una API key en la nube para empezar',
               'Tienes una GPU (Nvidia o AMD en Linux) y quieres un perfil Compose ya configurado que la aproveche para inferencia local',
             ],
           },
@@ -1304,7 +1304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Quién mantiene el Self-hosted AI Starter Kit?', a: 'Está creado y publicado por [n8n](https://n8n.io), la empresa detrás de la plataforma de automatización de workflows n8n, como recurso complementario que muestra workflows de IA local construidos con los nodos de IA y LangChain de n8n.' },
           { q: '¿Sigue manteniéndose el Self-hosted AI Starter Kit?', a: 'El último commit de la rama principal es del ' + lastUpdate('es') + ' y solo corrigió un enlace del README; el archivo compose se modificó por última vez el ' + fd('2026-01-06', 'es') + '. El repositorio no publica versiones ni etiquetas, y la documentación de n8n no menciona ninguna retirada. Revisa el repositorio antes de depender de él.' + ' Una rama aparte con una reescritura v2 tiene commits más recientes (el último del ' + fd('2026-12-05', 'es') + '), pero no está fusionada; consulta la sección sobre la v2 más arriba.' },
           { q: '¿Funciona el Self-hosted AI Starter Kit en un Mac con Apple Silicon?', a: 'Sí, pero Docker no puede exponer la GPU del Mac. El README ofrece dos opciones: ejecutar todo el kit en CPU (`docker compose --profile cpu up`), o instalar Ollama en el Mac, definir `OLLAMA_HOST=host.docker.internal:11434` en `.env`, apuntar la credencial «Local Ollama service» de n8n a `http://host.docker.internal:11434/` y ejecutar `docker compose up`.' },
-          { q: '¿Cómo actualizo el Self-hosted AI Starter Kit y hago copia de seguridad de mis datos?', a: 'El README actualiza el kit descargando las imágenes y recreando los contenedores: `docker compose --profile cpu pull` y después `docker compose create && docker compose --profile cpu up` (con tu propio perfil). Las imágenes no están fijadas, así que una actualización también puede llevar n8n, Ollama y Qdrant a versiones más nuevas. Los datos están en los volúmenes con nombre `postgres_storage`, `n8n_storage`, `qdrant_storage` y `ollama_storage`; haz una copia antes de actualizar. Guarda también una copia de tu archivo `.env`: n8n [documenta](https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment) `N8N_ENCRYPTION_KEY` como la clave que cifra las credenciales de su base de datos.' },
+          { q: '¿Cómo actualizo el Self-hosted AI Starter Kit y hago copia de seguridad de mis datos?', a: 'Según el README, el kit se actualiza descargando las imágenes y recreando los contenedores: `docker compose --profile cpu pull` y después `docker compose create && docker compose --profile cpu up` (con tu propio perfil). Las imágenes no están fijadas, así que una actualización también puede llevar n8n, Ollama y Qdrant a versiones más nuevas. Los datos están en los volúmenes con nombre `postgres_storage`, `n8n_storage`, `qdrant_storage` y `ollama_storage`; haz una copia antes de actualizar. Guarda también una copia de tu archivo `.env`: n8n [documenta](https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment) `N8N_ENCRYPTION_KEY` como la clave que cifra las credenciales de su base de datos.' },
           { q: '¿Existe una v2 del Self-hosted AI Starter Kit?', a: 'No en `main`. n8n está desarrollando una v2 en la rama `self-hosted-ai-starter-kit-next`, que va 32 commits por delante de `main` y cuyo último commit es del ' + fd('2026-12-05', 'es') + ' (consultado el ' + fd('2026-12-22', 'es') + '). Su README describe un catálogo de servicios gestionado con Tilt y una herramienta de línea de comandos `n8n-starter` en lugar de un único archivo compose. No está fusionada y PromptQuorum no la ha ejecutado; la sección sobre la v2 de arriba resume el README.' },
           { q: '¿Dónde está el Self-hosted AI Starter Kit en GitHub?', a: 'El repositorio es [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit), publicado por n8n con licencia Apache-2.0 y con ' + st.es(KIT) + ' estrellas. Clona `main` para obtener la plantilla compose. El repositorio no tiene versiones publicadas ni etiquetas, y el trabajo de la v2, sin fusionar, está en la rama `self-hosted-ai-starter-kit-next`.' },
         ],
@@ -1600,7 +1600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erro 2: presumir que ele inclui um provedor de LLM na nuvem',
-            content: 'O provedor de modelo padrão e incluído no starter kit é o Ollama, que roda modelos inteiramente em local. Ele não inclui nem exige nenhuma API key de LLM na nuvem — se você quiser adicionar um provedor na nuvem, configura isso separadamente dentro de um workflow do n8n.',
+            content: 'O provedor de modelo padrão e incluído no starter kit é o Ollama, que roda modelos inteiramente localmente. Ele não inclui nem exige nenhuma API key de LLM na nuvem — se você quiser adicionar um provedor na nuvem, configura isso separadamente dentro de um workflow do n8n.',
           },
           {
             title: 'Erro 3: rodar o perfil `cpu` padrão em uma máquina com uma GPU capaz',
@@ -1615,7 +1615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: 'A documentação da n8n classifica o kit como «apenas para testes», e o README diz que ele não está totalmente otimizado para ambientes de produção. O `.env.example` incluído usa segredos de exemplo, e o arquivo compose publica as portas 5678, 11434 e 6333 no host; altere os segredos e revise as portas expostas antes de tornar a stack acessível além da sua própria máquina.' + ' O mesmo arquivo usa os valores de exemplo `N8N_ENCRYPTION_KEY=super-secret-key` e `N8N_USER_MANAGEMENT_JWT_SECRET=even-more-secret`, então troque os dois antes da primeira inicialização. As portas são publicadas sem endereço de host, e o Docker [documenta](https://docs.docker.com/engine/network/port-publishing/) que isso as abre em todos os endereços do host, possivelmente para o mundo externo. O arquivo compose da `main` também não adiciona proxy HTTPS, workers em modo de fila nem Redis.',
           },
           {
-            title: 'Erro 6: apontar o n8n para localhost no Ollama ou no Qdrant',
+            title: 'Erro 6: apontar o n8n para localhost ao acessar o Ollama ou o Qdrant',
             content: 'Dentro da rede do Compose, o n8n alcança os outros serviços pelo nome: o arquivo compose define `OLLAMA_HOST` como `ollama:11434` por padrão, então uma credencial nova deve usar `http://ollama:11434` para o Ollama e `http://qdrant:6333` para o Qdrant. A [documentação](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues) do n8n explica que, no Docker, cada container tem o seu próprio `localhost`, então uma credencial que aponta para `localhost` não consegue alcançar um serviço em outro container. A única exceção do README é o Ollama rodando em um Mac, que usa `host.docker.internal:11434`.',
           },
         ],
@@ -1636,8 +1636,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quem mantém o Self-hosted AI Starter Kit?', a: 'Ele é criado e publicado pela [n8n](https://n8n.io), a empresa por trás da plataforma de automação de workflows n8n, como um recurso complementar que mostra workflows de IA local construídos com os nós de IA e LangChain do n8n.' },
           { q: 'O Self-hosted AI Starter Kit ainda é mantido?', a: 'O último commit da branch padrão é de ' + lastUpdate('pt') + ' e apenas corrigiu um link do README; o arquivo compose foi alterado pela última vez em ' + fd('2026-01-06', 'pt') + '. O repositório não publica releases nem tags, e a documentação da n8n não menciona descontinuação. Confira o repositório antes de depender dele.' + ' Uma branch separada com uma reescrita v2 tem commits mais recentes (o último em ' + fd('2026-12-05', 'pt') + '), mas não foi mesclada; veja a seção sobre a v2 acima.' },
           { q: 'O Self-hosted AI Starter Kit roda em um Mac com Apple Silicon?', a: 'Sim, mas o Docker não consegue expor a GPU do Mac. O README oferece duas opções: rodar o kit inteiro na CPU (`docker compose --profile cpu up`) ou instalar o Ollama no Mac, definir `OLLAMA_HOST=host.docker.internal:11434` no `.env`, apontar a credencial «Local Ollama service» do n8n para `http://host.docker.internal:11434/` e executar `docker compose up`.' },
-          { q: 'Como atualizo o Self-hosted AI Starter Kit e faço backup dos meus dados?', a: 'O README atualiza o kit baixando as imagens e recriando os containers: `docker compose --profile cpu pull` e depois `docker compose create && docker compose --profile cpu up` (use o seu perfil). As imagens não são fixadas, então uma atualização também pode levar o n8n, o Ollama e o Qdrant a versões mais novas. Os dados ficam nos volumes nomeados `postgres_storage`, `n8n_storage`, `qdrant_storage` e `ollama_storage`; faça backup deles antes de atualizar. Guarde também uma cópia do seu arquivo `.env`: o n8n [documenta](https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment) o `N8N_ENCRYPTION_KEY` como a chave que criptografa as credenciais no banco de dados dele.' },
-          { q: 'Existe uma v2 do Self-hosted AI Starter Kit?', a: 'Não na `main`. O n8n desenvolve uma v2 na branch `self-hosted-ai-starter-kit-next`, que está 32 commits à frente da `main`, com o último commit em ' + fd('2026-12-05', 'pt') + ' (consultado em ' + fd('2026-12-22', 'pt') + '). O README dela descreve um catálogo de serviços gerenciado pelo Tilt, com uma ferramenta de linha de comando `n8n-starter` no lugar de um único arquivo compose. Ela não foi mesclada e a PromptQuorum não a executou; a seção sobre a v2 acima resume o README.' },
+          { q: 'Como atualizo o Self-hosted AI Starter Kit e faço backup dos meus dados?', a: 'Segundo o README, o kit é atualizado baixando as imagens e recriando os containers: `docker compose --profile cpu pull` e depois `docker compose create && docker compose --profile cpu up` (use o seu perfil). As imagens não são fixadas, então uma atualização também pode levar o n8n, o Ollama e o Qdrant a versões mais novas. Os dados ficam nos volumes nomeados `postgres_storage`, `n8n_storage`, `qdrant_storage` e `ollama_storage`; faça backup deles antes de atualizar. Guarde também uma cópia do seu arquivo `.env`: o n8n [documenta](https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment) o `N8N_ENCRYPTION_KEY` como a chave que criptografa as credenciais no banco de dados dele.' },
+          { q: 'Existe uma v2 do Self-hosted AI Starter Kit?', a: 'Não na `main`. A n8n desenvolve uma v2 na branch `self-hosted-ai-starter-kit-next`, que está 32 commits à frente da `main`, com o último commit em ' + fd('2026-12-05', 'pt') + ' (consultado em ' + fd('2026-12-22', 'pt') + '). O README dela descreve um catálogo de serviços gerenciado pelo Tilt, com uma ferramenta de linha de comando `n8n-starter` no lugar de um único arquivo compose. Ela não foi mesclada e a PromptQuorum não a executou; a seção sobre a v2 acima resume o README.' },
           { q: 'Onde fica o Self-hosted AI Starter Kit no GitHub?', a: 'O repositório é [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit), publicado pela n8n sob a licença Apache-2.0 e com ' + st.pt(KIT) + ' estrelas. Clone a `main` para obter o modelo compose. O repositório não tem releases nem tags, e o trabalho da v2, ainda não mesclado, está na branch `self-hosted-ai-starter-kit-next`.' },
         ],
       },
@@ -1719,7 +1719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'TL;DR', anchor: 'tldr' },
+      { label: '重要ポイント', anchor: 'tldr' },
       { label: 'n8n Self-Hosted AI Starter Kitとは？', anchor: 'what-is-starter-kit' },
       { label: 'スターターキットのプロジェクト履歴と最近の変更', anchor: 'starter-kit-history' },
       { label: '未マージのv2書き直し', anchor: 'v2-branch' },
@@ -1736,7 +1736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       tldr: {
         id: 'tldr',
-        title: 'TL;DR — 2026年のSelf-Hosted AI Starter Kit',
+        title: '重要ポイント — 2026年のSelf-Hosted AI Starter Kit',
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Self-hosted AI Starter Kitは、n8nが提供する無料でApache-2.0ライセンスのDocker Composeテンプレートで、n8n、Ollama、Qdrant、PostgreSQLを1つのコマンドにまとめ、クラウドAPIキーなしでローカルAIワークフローを構築できます。' },
@@ -2051,7 +2051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'TL;DR', anchor: 'tldr' },
+      { label: '核心要点', anchor: 'tldr' },
       { label: 'n8n Self-Hosted AI Starter Kit是什么？', anchor: 'what-is-starter-kit' },
       { label: 'Starter Kit的项目历史与近期变更', anchor: 'starter-kit-history' },
       { label: '尚未合并的v2重写', anchor: 'v2-branch' },
@@ -2068,7 +2068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       tldr: {
         id: 'tldr',
-        title: 'TL;DR — 2026年的Self-Hosted AI Starter Kit',
+        title: '核心要点 — 2026年的Self-Hosted AI Starter Kit',
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Self-hosted AI Starter Kit是n8n出品的免费、Apache-2.0许可的Docker Compose模板，把n8n、Ollama、Qdrant和PostgreSQL打包成一条命令，用于构建无需云API密钥的本地AI工作流。' },
@@ -2092,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-starter-kit',
         title: 'n8n Self-Hosted AI Starter Kit是什么？',
-        content: '**Self-hosted AI Starter Kit是一个Docker Compose模板，而不是一款全新的软件**——它自己的[GitHub简介](https://github.com/n8n-io/self-hosted-ai-starter-kit)也把它称为一个「开放的docker compose模板」，帮助你「快速初始化一套完整的本地AI与低代码开发环境」。它把四个各自独立维护的项目（n8n为源码可见，Ollama、Qdrant和PostgreSQL为开源）组合进一套预先接好线的配置中，让你无需手动逐一安装和组网就能拥有一套可用的本地AI技术栈。',
+        content: '**Self-hosted AI Starter Kit是一个Docker Compose模板，而不是一款全新的软件**——它自己的[GitHub简介](https://github.com/n8n-io/self-hosted-ai-starter-kit)也把它称为一个“开放的docker compose模板”，帮助你“快速初始化一套完整的本地AI与低代码开发环境”。它把四个各自独立维护的项目（n8n为源码可见，Ollama、Qdrant和PostgreSQL为开源）组合进一套预先接好线的配置中，让你无需手动逐一安装和组网就能拥有一套可用的本地AI技术栈。',
         items: [
           '核心功能：一份`docker-compose.yml`及配套配置文件，把n8n、Ollama、Qdrant和PostgreSQL一起启动并预先组网，使它们能互相通信',
           'n8n：一个低代码工作流自动化平台，拥有400多个集成，以及用于构建智能体和自动化的专用AI／LangChain节点' + '（该数字来自README；n8n官网首页列出500多个原生集成，查看于' + fd('2026-12-22', 'zh') + '）',
@@ -2130,7 +2130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '网络与版本：只有Traefik会发布端口（在`127.0.0.1`上），并把其他服务路由到`n8n.localhost`这类地址；镜像版本在各服务自己的`.env`文件中固定，而不是用`latest`',
           '迁移：v1的指南移到了旧版文件中，并用一张“Coming from v1”表格把旧的Compose profile对应到新的`AI_RUNTIME`设置',
         ],
-        note: 'PromptQuorum没有运行过v2分支：本节只是转述它的README和提交日期。在v2中，Qdrant成为按需启动的可选服务；可选的n8n Assistant使用一个特权Docker-in-Docker沙箱，n8n仅将其用于开发和测试。需要稳定的模板请使用`main`，并在依赖这里的任何细节之前自己检查该分支。',
+        note: 'PromptQuorum没有运行过v2分支：本节只是转述它的README和提交日期。在v2中，Qdrant成为按需启动的可选服务；可选的n8n Assistant使用一个特权Docker-in-Docker沙箱，n8n的文档称其仅适用于开发和测试。需要稳定的模板请使用`main`，并在依赖这里的任何细节之前自己检查该分支。',
       },
       features: {
         id: 'what-starter-kit-does',
@@ -2139,12 +2139,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**本地工作流自动化**——在n8n的可视化编辑器中构建并运行自动化，使用其400多个集成以及用于构建智能体的专用AI／LangChain节点',
           '**本地API服务器**——每个内置的n8n实例都暴露n8n自身的[REST API](https://docs.n8n.io/connect/n8n-api/)，可以从其他本地服务以编程方式触发或管理工作流，而不仅限于n8n界面',
-          '**本地LLM推理** — Ollama在本地运行开放权重模型（Llama、Qwen、Gemma等），作为模型提供方供n8n工作流使用，无需外部API密钥；compose文件会在首次启动时自动拉取`llama3.2`',
-          '**面向RAG的本地向量存储** — Qdrant负责存储和检索嵌入，套件会在n8n中预先创建“Local QdrantApi database”凭据；随附的演示工作流并不使用它，RAG流水线需要你在自己的工作流中把Qdrant作为向量存储来搭建',
+          '**本地LLM推理**——Ollama在本地运行开放权重模型（Llama、Qwen、Gemma等），作为模型提供方供n8n工作流使用，无需外部API密钥；compose文件会在首次启动时自动拉取`llama3.2`',
+          '**面向RAG的本地向量存储**——Qdrant负责存储和检索嵌入，套件会在n8n中预先创建“Local QdrantApi database”凭据；随附的演示工作流并不使用它，RAG流水线需要你在自己的工作流中把Qdrant作为向量存储来搭建',
           '**持久化工作流与凭据存储**——PostgreSQL支撑n8n自身的数据库，使工作流、凭据和执行历史在容器重启后依然保留',
           '**GPU加速profile**——独立的Compose profile（`cpu`、`gpu-nvidia`、`gpu-amd`）让Ollama在受支持的场景下使用可用的GPU硬件进行更快的本地推理',
-          '**共享文件访问** — 挂载的`/data/shared`文件夹让n8n可以通过Read/Write Files from Disk、Local File Trigger和Execute Command等节点读写本地文件，适合文档摄取类工作流',
-          '**预加载的演示工作流** — 套件在首次启动时导入一个工作流（“Demo workflow”：Chat Trigger、Basic LLM Chain，以及设置为`llama3.2:latest`的Ollama Chat Model）；打开它并使用Chat按钮即可与本地模型对话',
+          '**共享文件访问**——挂载的`/data/shared`文件夹让n8n可以通过Read/Write Files from Disk、Local File Trigger和Execute Command等节点读写本地文件，适合文档摄取类工作流',
+          '**预加载的演示工作流**——套件在首次启动时导入一个工作流（“Demo workflow”：Chat Trigger、Basic LLM Chain，以及设置为`llama3.2:latest`的Ollama Chat Model）；打开它并使用Chat按钮即可与本地模型对话',
         ],
         note: '默认情况下，打包的四项服务都在本地Docker容器中运行，Ollama的模型推理也完全在你自己的硬件上进行——这个套件不需要云API密钥。不过首次启动时，它会通过互联网下载容器镜像和`llama3.2`模型。由于n8n本身是一个通用自动化平台，而不是一个被锁死的纯本地工具，如果你愿意，仍然可以配置n8n工作流去调用外部API。',
       },
@@ -2314,7 +2314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/n8n-io/self-hosted-ai-starter-kit/commits/main', title: 'Self-hosted AI Starter Kit提交历史', description: '最后更新日期和本文时间线所依据的带日期提交记录。' },
           { url: 'https://github.com/n8n-io/self-hosted-ai-starter-kit/blob/main/docker-compose.yml', title: 'Self-hosted AI Starter Kit的docker-compose.yml', description: '包含本文所述镜像标签、端口、profile和演示导入的compose文件。' },
           { url: 'https://github.com/n8n-io/self-hosted-ai-starter-kit/blob/main/LICENSE', title: 'Self-hosted AI Starter Kit的LICENSE文件', description: '覆盖本模板的Apache-2.0许可证正文。' },
-          { url: 'https://n8n.io', title: 'n8n', description: '本套件所构建的工作流自动化平台n8n，以及整理维护本套件公司的官方主页。' },
+          { url: 'https://n8n.io', title: 'n8n', description: 'n8n官方主页：本套件所构建的工作流自动化平台，同时也是整理维护本套件的公司。' },
           { url: 'https://ollama.com', title: 'Ollama', description: '本starter kit中打包的本地LLM推理引擎。' },
           { url: 'https://qdrant.tech', title: 'Qdrant', description: '本starter kit中为RAG风格工作流打包的向量数据库。' },
           { url: 'https://docs.n8n.io/deploy/host-n8n', title: 'n8n自托管文档', description: '关于自托管n8n（本套件内使用的工作流层）的官方文档。' },
@@ -2383,7 +2383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'TL;DR', anchor: 'tldr' },
+      { label: 'النقاط الرئيسية', anchor: 'tldr' },
       { label: 'ما هو n8n Self-Hosted AI Starter Kit؟', anchor: 'what-is-starter-kit' },
       { label: 'تاريخ المشروع وآخر التغييرات في الحزمة', anchor: 'starter-kit-history' },
       { label: 'إعادة كتابة v2 غير المدمجة', anchor: 'v2-branch' },
@@ -2400,7 +2400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       tldr: {
         id: 'tldr',
-        title: 'TL;DR — Self-Hosted AI Starter Kit في 2026',
+        title: 'النقاط الرئيسية — Self-Hosted AI Starter Kit في 2026',
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'إن Self-hosted AI Starter Kit هو قالب Docker Compose مجاني مرخّص بموجب Apache-2.0 من n8n، يجمع بين n8n وOllama وQdrant وPostgreSQL في أمر واحد لبناء سير عمل ذكاء اصطناعي محلي دون الحاجة إلى مفتاح API سحابي.' },
@@ -2424,7 +2424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-starter-kit',
         title: 'ما هو n8n Self-Hosted AI Starter Kit؟',
-        content: '**إن Self-hosted AI Starter Kit هو قالب Docker Compose، وليس برنامجًا جديدًا** — فوصفه الخاص على [GitHub](https://github.com/n8n-io/self-hosted-ai-starter-kit) يسميه "قالب docker compose مفتوح" يساعدك على "تهيئة بيئة تطوير محلية شاملة للذكاء الاصطناعي والتطوير منخفض الكود بسرعة". فهو يجمع بين أربعة مشاريع مُدارة بشكل منفصل (n8n متاحة المصدر، أما Ollama وQdrant وPostgreSQL فمفتوحة المصدر) في تهيئة واحدة جاهزة الربط، فتحصل على حزمة ذكاء اصطناعي محلية عاملة دون تثبيت كل جزء وربطه شبكيًا بنفسك.',
+        content: '**إن Self-hosted AI Starter Kit هو قالب Docker Compose، وليس برنامجًا جديدًا** — فوصفه الخاص على [GitHub](https://github.com/n8n-io/self-hosted-ai-starter-kit) يسميه «قالب docker compose مفتوح» يساعدك على «تهيئة بيئة تطوير محلية شاملة للذكاء الاصطناعي والتطوير منخفض الكود بسرعة». فهو يجمع بين أربعة مشاريع مُدارة بشكل منفصل (n8n متاحة المصدر، أما Ollama وQdrant وPostgreSQL فمفتوحة المصدر) في تهيئة واحدة جاهزة الربط، فتحصل على حزمة ذكاء اصطناعي محلية عاملة دون تثبيت كل جزء وربطه شبكيًا بنفسك.',
         items: [
           'الوظيفة الأساسية: ملف `docker-compose.yml` وملفات تهيئة مساندة تُشغّل n8n وOllama وQdrant وPostgreSQL معًا، مع ربط شبكي مسبق يتيح لها التواصل فيما بينها',
           'n8n: منصة أتمتة سير عمل منخفضة الكود تضم أكثر من 400 تكامل وعُقد ذكاء اصطناعي/LangChain مخصصة لبناء الوكلاء والأتمتة' + ' (الرقم من README؛ وتذكر الصفحة الرئيسية لـ n8n أكثر من 500 تكامل أصلي، اطُّلع عليها في ' + fd('2026-12-22', 'ar') + ')',
@@ -2434,7 +2434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الجهة الناشرة: [n8n](https://n8n.io)، الشركة التي تقف خلف منصة أتمتة سير العمل n8n',
           'المستودع الرسمي: [github.com/n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) — مصدر خطوات التثبيت وتاريخ الإصدارات المستخدَمة في هذه المراجعة',
         ],
-        note: 'لأنه قالب مبني على مشاريع تُصان باستقلال، فإن ميزاته واستقراره مقيَّدان بتلك الأدوات: وتيرة إصدارات n8n، والنماذج التي يدعمها Ollama، وقدرات Qdrant نفسها. لا يوجد رقم إصدار منفصل لـ «starter kit»: يسحب ملف compose الصور `n8nio/n8n:latest` و`ollama/ollama:latest` و`qdrant/qdrant` (بلا وسم، أي `latest`) ويثبّت PostgreSQL وحده (`postgres:16-alpine`)، فتعتمد إصدارات المكوّنات على يوم السحب.' + ' وفي ' + fd('2026-12-22', 'ar') + ' كانت وسوم `latest` هذه تشير إلى n8n 3.6.8 وOllama 0.40.25 وQdrant 1.21.0 (أحدث الإصدارات على GitHub في ذلك اليوم)، بينما كان آخر تعديل على سير العمل التجريبي في ' + fd('2025-09-01', 'ar') + '. لم تعد PromptQuorum تشغيل العرض التجريبي بهذه الإصدارات، فاختبره بعد سحب الصور.',
+        note: 'لأنه قالب مبني على مشاريع تُصان باستقلال، فإن ميزاته واستقراره مقيَّدان بتلك الأدوات: وتيرة إصدارات n8n، والنماذج التي يدعمها Ollama، وقدرات Qdrant نفسها. لا يوجد رقم إصدار منفصل لـ «starter kit»: يسحب ملف compose الصور `n8nio/n8n:latest` و`ollama/ollama:latest` و`qdrant/qdrant` (بلا وسم، أي `latest`) ويثبّت PostgreSQL وحده (`postgres:16-alpine`)، فتعتمد إصدارات المكوّنات على يوم السحب.' + ' وفي ' + fd('2026-12-22', 'ar') + ' كانت وسوم `latest` هذه تشير إلى n8n 3.6.8 وOllama 0.40.25 وQdrant 1.21.0 (أحدث الإصدارات على GitHub في ذلك اليوم)، بينما كان آخر تعديل على سير العمل التجريبي في ' + fd('2025-09-01', 'ar') + '. لم تشغّل PromptQuorum العرض التجريبي مجددًا بهذه الإصدارات، فاختبره بعد سحب الصور.',
       },
       history: {
         id: 'starter-kit-history',
@@ -2469,7 +2469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ماذا يمكنك فعله باستخدام Starter Kit؟',
         content: 'تكمن قيمة الحزمة فيما تفعله الخدمات المُجمَّعة معًا، لا في وظيفة جديدة خاصة بها. فيما يلي ما يفعله كل جزء فعليًا، وفق [ملف README الرسمي على GitHub](https://github.com/n8n-io/self-hosted-ai-starter-kit).',
         items: [
-          '**أتمتة سير عمل محلية** — ابنِ وشغّل أتمتة في محرر n8n المرئي، باستخدام أي من تكاملاته الـ400+ إلى جانب عُقد ذكاء اصطناعي/LangChain مخصصة لبناء الوكلاء',
+          '**أتمتة سير عمل محلية** — ابنِ وشغّل أتمتة في محرر n8n المرئي، باستخدام أي من تكاملاته البالغ عددها أكثر من 400 إلى جانب عُقد ذكاء اصطناعي/LangChain مخصصة لبناء الوكلاء',
           '**خادم API محلي** — كل نسخة n8n مُجمَّعة تُتيح [واجهة REST API](https://docs.n8n.io/connect/n8n-api/) الخاصة بـn8n نفسها، ما يتيح تشغيل أو إدارة سير العمل برمجيًا من خدمات محلية أخرى، وليس فقط من واجهة n8n',
           '**استدلال LLM محلي** — يشغّل Ollama نماذج مفتوحة الأوزان (Llama وQwen وGemma وغيرها) محليًا ويتاح لسير عمل n8n كمزوّد نماذج دون مفتاح API خارجي؛ ويسحب ملف compose النموذج `llama3.2` تلقائيًا عند أول تشغيل',
           '**تخزين متجهات محلي لـ RAG** — يخزّن Qdrant المتجهات ويسترجعها، وتنشئ الحزمة في n8n بيانات الاعتماد «Local QdrantApi database»؛ سير العمل التجريبي المرفق لا يستخدمها، ويُبنى مسار RAG بإضافة Qdrant كمخزن متجهات في سير عملك الخاص',
@@ -2491,7 +2491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'بناء خط استيعاب مستندات باستخدام المجلد المشترك',
-            content: 'ضع الملفات في المجلد المُركَّب `/data/shared`، ثم ابنِ سير عمل n8n يراقب هذا المجلد (مثلًا بعقدة Local File Trigger)، ويولّد تمثيلات (embeddings) للمستندات الجديدة بنموذج تضمين محلي من Ollama ويفهرسها في Qdrant للاسترجاع لاحقًا. تجمّع هذا المسار بنفسك؛ فالحزمة توفّر الخدمات وبيانات الاعتماد لا سير العمل.',
+            content: 'ضع الملفات في المجلد المُركَّب `/data/shared`، ثم ابنِ سير عمل n8n يراقب هذا المجلد (مثلًا بعقدة Local File Trigger)، ويولّد تمثيلات (embeddings) للمستندات الجديدة بنموذج تضمين محلي من Ollama ويفهرسها في Qdrant للاسترجاع لاحقًا. عليك تجميع هذا المسار بنفسك؛ فالحزمة توفّر الخدمات وبيانات الاعتماد لا سير العمل.',
           },
           {
             title: 'توسيع سير العمل الأساسي باستخدام أكثر من 400 تكامل في n8n',
@@ -2524,7 +2524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['المكوّن', 'الترخيص', 'التكلفة'],
         rows: [
           { 'المكوّن': 'Self-hosted AI Starter Kit (هذا القالب)', 'الترخيص': 'Apache-2.0، وفق [ملف LICENSE في المستودع](https://github.com/n8n-io/self-hosted-ai-starter-kit/blob/main/LICENSE)', 'التكلفة': 'مجاني' },
-          { 'المكوّن': 'n8n (مُجمَّعة)', 'الترخيص': 'رخصة Sustainable Use (مصدر متاح، غير معتمدة من OSI) للاستخدام الذاتي الاستضافة؛ راجع [مراجعة n8n](/power-local-llm/n8n-review) لتفاصيل الترخيص الكاملة', 'التكلفة': 'مجاني للاستضافة الذاتية بموجب شروط ترخيص n8n' },
+          { 'المكوّن': 'n8n (مُجمَّعة)', 'الترخيص': 'رخصة Sustainable Use (مصدر متاح، غير معتمدة من OSI) للاستخدام المستضاف ذاتيًا؛ راجع [مراجعة n8n](/power-local-llm/n8n-review) لتفاصيل الترخيص الكاملة', 'التكلفة': 'مجاني للاستضافة الذاتية بموجب شروط ترخيص n8n' },
           { 'المكوّن': 'Ollama (مُجمَّعة)', 'الترخيص': 'MIT', 'التكلفة': 'مجاني' },
           { 'المكوّن': 'Qdrant (مُجمَّعة)', 'الترخيص': 'Apache-2.0', 'التكلفة': 'مجاني' },
           { 'المكوّن': 'PostgreSQL (مُجمَّعة)', 'الترخيص': 'PostgreSQL License (متساهلة)', 'التكلفة': 'مجاني' },
@@ -2715,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'TL;DR', anchor: 'tldr' },
+      { label: '핵심 내용', anchor: 'tldr' },
       { label: 'n8n Self-Hosted AI Starter Kit란 무엇인가?', anchor: 'what-is-starter-kit' },
       { label: '스타터 키트의 프로젝트 이력과 최근 변경 사항', anchor: 'starter-kit-history' },
       { label: '병합되지 않은 v2 재작성', anchor: 'v2-branch' },
@@ -2732,7 +2732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       tldr: {
         id: 'tldr',
-        title: 'TL;DR — 2026년의 Self-Hosted AI Starter Kit',
+        title: '핵심 내용 — 2026년의 Self-Hosted AI Starter Kit',
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Self-hosted AI Starter Kit는 n8n이 제공하는 무료의 Apache-2.0 라이선스 Docker Compose 템플릿으로, n8n, Ollama, Qdrant, PostgreSQL을 하나의 명령으로 묶어 클라우드 API 키 없는 로컬 AI 워크플로를 구축할 수 있게 합니다.' },
