@@ -44,7 +44,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Can Nutrient process my PDFs without sending them to a cloud?',
-        answer: 'Partly. The vendor says its PDF-to-Markdown CLI keeps documents on your computer and that Standard conversion works offline on text-based PDFs, and a macOS app runs the extraction engine on your Mac. Scans in the CLI need Vision mode, which requires a Nutrient sign-in. The hosted APIs run on Nutrient\'s servers. These are the vendor\'s statements; PromptQuorum has not tested them or inspected network traffic.',
+        answer: 'Partly. The vendor says its PDF-to-Markdown CLI keeps documents on your computer and that Standard conversion works offline on text-based PDFs, and a macOS app runs the extraction engine on your Mac. Scans in the CLI need Vision mode, which needs a Nutrient account, an API key or a CLI licence key. The hosted APIs run on Nutrient\'s servers. These are the vendor\'s statements; PromptQuorum has not tested them or inspected network traffic.',
         bullets: [
           'Input: the CLI reads PDFs; the cloud Data Extraction API also reads scans, images and Office files, per the vendor.',
           'Output: Markdown or plain text from the CLI; structured JSON from the Data Extraction API.',
@@ -137,7 +137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Is Nutrient?',
         content: [
           '**Nutrient sells software for viewing, editing, signing, redacting, OCR and data extraction in PDFs, in three forms: licensed SDKs with a self-hosted Document Engine, usage-based cloud APIs, and a command-line converter with a free Standard mode.** Per the vendor\'s [SDK page](https://www.nutrient.io/sdk/), the SDKs run on Web, iOS, Android, Flutter, React Native, MAUI, .NET, Python, Java and Node.js.',
-          'The name PSPDFKit still appears in the vendor\'s [legal page](https://www.nutrient.io/legal/impressum/), in the converter\'s npm package name and in its GitHub organisation. The legal page lists several companies doing business as Nutrient, with addresses in the United States, Austria, France and the United Kingdom; it does not say which one is the headquarters.',
+          'The name PSPDFKit still appears in the vendor\'s [legal page](https://www.nutrient.io/legal/impressum/), in the converter\'s npm package name and in its GitHub organisation. The legal page lists Nutrient at a Raleigh, US address first, followed by affiliates in Austria, France and the UK; its visible text does not label a headquarters, while its structured data calls the Raleigh address "Nutrient head office".',
         ],
       },
       getIt: {
@@ -223,7 +223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Licence and Pricing',
         content: [
           '**Nutrient is closed-source commercial software, and the price depends on the product: the SDKs are sold by quote, the cloud APIs are usage-based with a free monthly allowance, and the converter\'s Standard mode is free.**',
-          'SDK licences are yearly subscriptions covering access, updates and support, multi-year terms are possible, and the [SDK pricing page](https://www.nutrient.io/sdk/pricing/) offers a 30-day evaluation without payment information. No list price is published, and the page says the price depends on the components you license and on usage. The cloud APIs share one plan, priced in US dollars excluding tax; per the [API pricing page](https://www.nutrient.io/api/pricing/), read on 22 December 2026, Free costs $0 per month with $5 of usage and no card, Starter $75 per month ($67 per month billed yearly) with $90 of usage and Growth $275 per month ($247 per month billed yearly) with $345 of usage, while Enterprise is by quote. Vision conversion is listed at $5.80 per 1,000 pages.',
+          'SDK licences are yearly subscriptions covering access, updates and support, multi-year terms are possible, and the [SDK pricing page](https://www.nutrient.io/sdk/pricing/) offers a 30-day evaluation without payment information. No list price is published, and the page says the price depends on the components you license and on usage. The cloud APIs share one plan, priced in US dollars excluding tax; per the [API pricing page](https://www.nutrient.io/api/pricing/), read on 22 December 2026, Free costs $0 per month with $5 of usage and no card, Starter $75 per month ($67 per month billed yearly) with $90 of usage and Growth $275 per month ($247 per month billed yearly) with $345 of usage, while Enterprise is by quote. Vision conversion is listed at $5.80 per 1,000 pages. The page also lists bonus amounts next to the usage credits that it does not explain.',
           'The converter is under the proprietary [Nutrient PDF to Markdown License](https://github.com/PSPDFKit/pdf-to-markdown/blob/main/LICENSE.md): Standard conversion and the query command are free without limits, while organisations with more than 20 employees or more than USD 1,000,000 in annual gross revenue are excluded from free Vision access and must buy it. The licence also bars competitive use and requires a separate agreement to supply the engine inside products that customers operate.',
         ],
       },
@@ -234,9 +234,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Speed and accuracy.** All figures are the vendor\'s own; none were measured by PromptQuorum.',
           '**Data flow in practice.** The statements about local processing, offline use and telemetry come from vendor documents; no network traffic or binary was inspected.',
           '**Vision mode.** The converter\'s README says Vision runs locally and downloads models on first use (several hundred MB there, about 1 GB on the vendor\'s CLI overview page), while its guide says Vision requires an account, an API key or a CLI licence key and is billed per page; the sources do not say what is sent to Nutrient when Vision runs, and no network traffic was inspected.',
-          '**Headquarters.** The legal page lists companies in four countries and does not name one as the headquarters, while the vendor\'s AI Assistant licensing guide calls Nutrient an Austria-based company with Vienna as its place of jurisdiction.',
+          '**Headquarters.** The structured data of the legal page labels the Raleigh, US address "Nutrient head office", and its visible text lists Nutrient at that address first, followed by affiliates in Austria, France and the UK, without labelling a headquarters; the privacy policy names PSPDFKit GmbH, Vienna as controller for the cloud API, and the AI Assistant licensing guide says its place of jurisdiction is Vienna.',
           '**SDK prices.** No list prices are published; quotes depend on products, platforms and deployment.',
-          '**Bounding boxes.** The pages checked describe coordinates for the Data Extraction product and do not mention them for the free converter.',
+          '**Bounding boxes.** The Data Extraction pages describe coordinates for that product and do not mention them for the free converter.',
         ],
       },
       vsAlternatives: {
@@ -284,7 +284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is Nutrient the same as PSPDFKit?',
-            a: 'The legal page lists PSPDFKit GmbH as a company doing business as Nutrient, and PSPDFKit still appears in the converter\'s package name and GitHub organisation; the sources checked do not describe the renaming itself.',
+            a: 'The legal page lists PSPDFKit GmbH as a company doing business as Nutrient, and PSPDFKit still appears in the converter\'s package name and GitHub organisation; the vendor sources read do not describe the renaming itself.',
           },
           {
             q: 'Can I use the converter in a commercial product?',
@@ -292,7 +292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Do I need a Nutrient account to try it?',
-            a: 'Not for the converter\'s Standard mode, which needs no account. The macOS app and Vision mode need a sign-in, and the SDKs offer a 30-day evaluation.',
+            a: 'Not for the converter\'s Standard mode, which needs no account. The macOS app needs a Nutrient account, Vision mode needs an account, an API key or a CLI licence key, and the SDKs offer a 30-day evaluation.',
           },
           {
             q: 'How often do the SDKs get updates?',
@@ -315,7 +315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'Nutrient is a maintained, closed-source PDF platform whose converter has a free Standard mode for text-based PDFs, while scans, the macOS app, the Data Extraction API, the SDKs and Document Engine are paid or account-bound. Against that, its benchmarks are its own, its data-flow statements are untested here, its converter licence is proprietary, and its legal page names no single headquarters. It suits teams that already license PDF SDKs or want a vendor-supported parser; for open-source local parsing, compare [Docling](/power-local-llm/docling-review) or [Marker](/power-local-llm/marker-review).',
+        content: 'Nutrient is a maintained, closed-source PDF platform whose converter has a free Standard mode for text-based PDFs, while scans, the macOS app, the Data Extraction API, the SDKs and Document Engine are paid or account-bound. Against that, its benchmarks are its own, its data-flow statements are untested here, its converter licence is proprietary, and its legal page does not label a headquarters in its visible text. It suits teams that already license PDF SDKs or want a vendor-supported parser; for open-source local parsing, compare [Docling](/power-local-llm/docling-review) or [Marker](/power-local-llm/marker-review).',
       },
       sources: {
         id: 'sources',
@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Kann Nutrient meine PDFs verarbeiten, ohne sie an eine Cloud zu senden?',
-        answer: 'Teilweise. Laut Hersteller behält die PDF-zu-Markdown-CLI die Dokumente auf Ihrem Computer, und die Standard-Konvertierung funktioniert bei textbasierten PDFs offline; eine macOS-App führt die Extraktions-Engine auf Ihrem Mac aus. Für Scans braucht die CLI den Vision-Modus, der eine Nutrient-Anmeldung voraussetzt. Die gehosteten APIs laufen auf den Servern von Nutrient. Das sind Aussagen des Herstellers; PromptQuorum hat sie weder getestet noch den Netzwerkverkehr geprüft.',
+        answer: 'Teilweise. Laut Hersteller behält die PDF-zu-Markdown-CLI die Dokumente auf Ihrem Computer, und die Standard-Konvertierung funktioniert bei textbasierten PDFs offline; eine macOS-App führt die Extraktions-Engine auf Ihrem Mac aus. Für Scans braucht die CLI den Vision-Modus, der ein Nutrient-Konto, einen API-Schlüssel oder einen CLI-Lizenzschlüssel voraussetzt. Die gehosteten APIs laufen auf den Servern von Nutrient. Das sind Aussagen des Herstellers; PromptQuorum hat sie weder getestet noch den Netzwerkverkehr geprüft.',
         bullets: [
           'Eingabe: Die CLI liest PDFs; die Cloud-Data-Extraction-API liest laut Hersteller auch Scans, Bilder und Office-Dateien.',
           'Ausgabe: Markdown oder Klartext aus der CLI; strukturiertes JSON aus der Data Extraction API.',
@@ -534,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was ist Nutrient?',
         content: [
           '**Nutrient verkauft Software zum Anzeigen, Bearbeiten, Signieren, Schwärzen, für OCR und Datenextraktion in PDFs, in drei Formen: lizenzierte SDKs mit einer selbst gehosteten Document Engine, nutzungsbasierte Cloud-APIs und ein Kommandozeilen-Konverter mit kostenlosem Standard-Modus.** Laut der [SDK-Seite](https://www.nutrient.io/sdk/) des Herstellers laufen die SDKs auf Web, iOS, Android, Flutter, React Native, MAUI, .NET, Python, Java und Node.js.',
-          'Der Name PSPDFKit taucht weiterhin auf der [Rechtsseite](https://www.nutrient.io/legal/impressum/) des Herstellers, im npm-Paketnamen des Konverters und in dessen GitHub-Organisation auf. Die Rechtsseite führt mehrere Unternehmen auf, die als Nutrient auftreten, mit Adressen in den USA, Österreich, Frankreich und im Vereinigten Königreich; sie nennt nicht, welches davon der Hauptsitz ist.',
+          'Der Name PSPDFKit taucht weiterhin auf der [Rechtsseite](https://www.nutrient.io/legal/impressum/) des Herstellers, im npm-Paketnamen des Konverters und in dessen GitHub-Organisation auf. Die Rechtsseite nennt zuerst Nutrient an einer Adresse in Raleigh (USA), danach Gesellschaften in Österreich, Frankreich und im Vereinigten Königreich; ihr sichtbarer Text benennt keinen Hauptsitz, ihre strukturierten Daten bezeichnen die Adresse in Raleigh jedoch als „Nutrient head office“.',
         ],
       },
       getIt: {
@@ -620,7 +620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lizenz und Preis',
         content: [
           '**Nutrient ist proprietäre kommerzielle Software, und der Preis hängt vom Produkt ab: Die SDKs werden auf Anfrage verkauft, die Cloud-APIs nutzungsbasiert mit monatlichem Gratiskontingent abgerechnet, und der Standard-Modus des Konverters ist kostenlos.**',
-          'SDK-Lizenzen sind Jahresabonnements mit Zugang, Updates und Support, mehrjährige Laufzeiten sind möglich, und die [SDK-Preisseite](https://www.nutrient.io/sdk/pricing/) bietet eine 30-tägige Evaluierung ohne Zahlungsdaten. Ein Listenpreis wird nicht veröffentlicht; laut Seite hängt der Preis von den lizenzierten Komponenten und der Nutzung ab. Die Cloud-APIs teilen sich einen Tarif, in US-Dollar ohne Steuern; laut [API-Preisseite](https://www.nutrient.io/api/pricing/), gelesen am 22. Dezember 2026, kostet Free 0 US-Dollar pro Monat mit 5 US-Dollar Nutzungsguthaben und ohne Karte, Starter 75 US-Dollar pro Monat (67 US-Dollar pro Monat bei jährlicher Zahlung) mit 90 US-Dollar Guthaben und Growth 275 US-Dollar pro Monat (247 US-Dollar pro Monat bei jährlicher Zahlung) mit 345 US-Dollar Guthaben; Enterprise gibt es auf Anfrage. Die Vision-Konvertierung ist mit 5,80 US-Dollar pro 1.000 Seiten gelistet.',
+          'SDK-Lizenzen sind Jahresabonnements mit Zugang, Updates und Support, mehrjährige Laufzeiten sind möglich, und die [SDK-Preisseite](https://www.nutrient.io/sdk/pricing/) bietet eine 30-tägige Evaluierung ohne Zahlungsdaten. Ein Listenpreis wird nicht veröffentlicht; laut Seite hängt der Preis von den lizenzierten Komponenten und der Nutzung ab. Die Cloud-APIs teilen sich einen Tarif, in US-Dollar ohne Steuern; laut [API-Preisseite](https://www.nutrient.io/api/pricing/), gelesen am 22. Dezember 2026, kostet Free 0 US-Dollar pro Monat mit 5 US-Dollar Nutzungsguthaben und ohne Karte, Starter 75 US-Dollar pro Monat (67 US-Dollar pro Monat bei jährlicher Zahlung) mit 90 US-Dollar Guthaben und Growth 275 US-Dollar pro Monat (247 US-Dollar pro Monat bei jährlicher Zahlung) mit 345 US-Dollar Guthaben; Enterprise gibt es auf Anfrage. Die Vision-Konvertierung ist mit 5,80 US-Dollar pro 1.000 Seiten gelistet. Die Seite führt neben den Nutzungsguthaben auch Bonusbeträge auf, die sie nicht erklärt.',
           'Der Konverter steht unter der proprietären [Nutrient PDF to Markdown License](https://github.com/PSPDFKit/pdf-to-markdown/blob/main/LICENSE.md): Die Standard-Konvertierung und der Befehl query sind unbegrenzt kostenlos, während Organisationen mit mehr als 20 Beschäftigten oder mehr als 1.000.000 US-Dollar Jahresumsatz vom kostenlosen Vision-Zugang ausgeschlossen sind und ihn kaufen müssen. Die Lizenz untersagt außerdem wettbewerbliche Nutzung und verlangt eine gesonderte Vereinbarung, wenn die Engine in Produkten geliefert wird, die Kunden selbst betreiben.',
         ],
       },
@@ -631,9 +631,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Geschwindigkeit und Genauigkeit.** Alle Zahlen stammen vom Hersteller; PromptQuorum hat keine davon gemessen.',
           '**Datenfluss in der Praxis.** Die Aussagen zu lokaler Verarbeitung, Offline-Betrieb und Telemetrie stammen aus Herstellerdokumenten; Netzwerkverkehr und Binärdateien wurden nicht geprüft.',
           '**Vision-Modus.** Die README des Konverters sagt, Vision laufe lokal und lade beim ersten Einsatz Modelle herunter (dort einige hundert MB, auf der CLI-Übersicht des Herstellers etwa 1 GB), während die Anleitung ein Konto, einen API-Schlüssel oder einen CLI-Lizenzschlüssel verlangt und seitenweise abrechnet; die Quellen sagen nicht, was beim Ausführen von Vision an Nutrient gesendet wird, und es wurde kein Netzwerkverkehr geprüft.',
-          '**Hauptsitz.** Die Rechtsseite führt Unternehmen in vier Ländern auf und nennt keines als Hauptsitz, während die Lizenzanleitung des AI Assistant Nutrient ein in Österreich ansässiges Unternehmen mit Gerichtsstand Wien nennt.',
+          '**Hauptsitz.** Die strukturierten Daten der Rechtsseite bezeichnen die Adresse in Raleigh (USA) als „Nutrient head office“, und ihr sichtbarer Text nennt zuerst Nutrient an dieser Adresse, danach Gesellschaften in Österreich, Frankreich und im Vereinigten Königreich, ohne einen Hauptsitz zu benennen; die Datenschutzerklärung nennt die PSPDFKit GmbH, Wien, als Verantwortliche für die Cloud-API, und die Lizenzanleitung des AI Assistant nennt Wien als Gerichtsstand.',
           '**SDK-Preise.** Es gibt keine Listenpreise; Angebote hängen von Produkten, Plattformen und Bereitstellung ab.',
-          '**Bounding-Boxen.** Die geprüften Seiten beschreiben Koordinaten für das Data-Extraction-Produkt und erwähnen sie nicht für den kostenlosen Konverter.',
+          '**Bounding-Boxen.** Die Data-Extraction-Seiten beschreiben Koordinaten für dieses Produkt und erwähnen sie nicht für den kostenlosen Konverter.',
         ],
       },
       vsAlternatives: {
@@ -681,7 +681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist Nutrient dasselbe wie PSPDFKit?',
-            a: 'Die Rechtsseite führt die PSPDFKit GmbH als Unternehmen auf, das als Nutrient auftritt, und PSPDFKit steht weiterhin im Paketnamen und in der GitHub-Organisation des Konverters; die geprüften Quellen beschreiben die Umbenennung selbst nicht.',
+            a: 'Die Rechtsseite führt die PSPDFKit GmbH als Unternehmen auf, das als Nutrient auftritt, und PSPDFKit steht weiterhin im Paketnamen und in der GitHub-Organisation des Konverters; die gelesenen Quellen beschreiben die Umbenennung selbst nicht.',
           },
           {
             q: 'Darf ich den Konverter in einem kommerziellen Produkt einsetzen?',
@@ -689,7 +689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Brauche ich ein Nutrient-Konto zum Ausprobieren?',
-            a: 'Nicht für den Standard-Modus des Konverters, der kein Konto braucht. Die macOS-App und der Vision-Modus erfordern eine Anmeldung, und die SDKs bieten eine 30-tägige Evaluierung.',
+            a: 'Nicht für den Standard-Modus des Konverters, der kein Konto braucht. Die macOS-App braucht ein Nutrient-Konto, der Vision-Modus ein Konto, einen API-Schlüssel oder einen CLI-Lizenzschlüssel, und die SDKs bieten eine 30-tägige Evaluierung.',
           },
           {
             q: 'Wie oft erhalten die SDKs Updates?',
@@ -712,7 +712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Fazit',
-        content: 'Nutrient ist eine gepflegte, nicht quelloffene PDF-Plattform, deren Konverter einen kostenlosen Standard-Modus für textbasierte PDFs bietet, während Scans, die macOS-App, die Data Extraction API, die SDKs und die Document Engine kostenpflichtig oder kontogebunden sind. Dagegen sprechen eigene Benchmarks des Herstellers, hier ungeprüfte Aussagen zum Datenfluss, eine proprietäre Konverter-Lizenz und eine Rechtsseite ohne eindeutigen Hauptsitz. Es passt zu Teams, die bereits PDF-SDKs lizenzieren oder einen vom Hersteller unterstützten Parser wollen; für quelloffenes lokales Parsing vergleichen Sie [Docling](/de/power-local-llm/docling-review) oder [Marker](/de/power-local-llm/marker-review).',
+        content: 'Nutrient ist eine gepflegte, nicht quelloffene PDF-Plattform, deren Konverter einen kostenlosen Standard-Modus für textbasierte PDFs bietet, während Scans, die macOS-App, die Data Extraction API, die SDKs und die Document Engine kostenpflichtig oder kontogebunden sind. Dagegen sprechen eigene Benchmarks des Herstellers, hier ungeprüfte Aussagen zum Datenfluss, eine proprietäre Konverter-Lizenz und eine Rechtsseite, die im sichtbaren Text keinen Hauptsitz benennt. Es passt zu Teams, die bereits PDF-SDKs lizenzieren oder einen vom Hersteller unterstützten Parser wollen; für quelloffenes lokales Parsing vergleichen Sie [Docling](/de/power-local-llm/docling-review) oder [Marker](/de/power-local-llm/marker-review).',
       },
       sources: {
         id: 'sources',
@@ -838,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Nutrient peut-il traiter mes PDF sans les envoyer vers un cloud ?',
-        answer: 'En partie. L’éditeur indique que sa CLI PDF vers Markdown garde les documents sur votre ordinateur et que la conversion Standard fonctionne hors ligne sur les PDF avec couche de texte, et qu’une application macOS exécute le moteur d’extraction sur votre Mac. Pour les scans, la CLI exige le mode Vision, qui demande une connexion à un compte Nutrient. Les API hébergées tournent sur les serveurs de Nutrient. Ce sont des déclarations de l’éditeur ; PromptQuorum ne les a ni testées ni vérifiées par une analyse du trafic réseau.',
+        answer: 'En partie. L’éditeur indique que sa CLI PDF vers Markdown garde les documents sur votre ordinateur et que la conversion Standard fonctionne hors ligne sur les PDF avec couche de texte, et qu’une application macOS exécute le moteur d’extraction sur votre Mac. Pour les scans, la CLI exige le mode Vision, qui demande un compte Nutrient, une clé d’API ou une clé de licence CLI. Les API hébergées tournent sur les serveurs de Nutrient. Ce sont des déclarations de l’éditeur ; PromptQuorum ne les a ni testées ni vérifiées par une analyse du trafic réseau.',
         bullets: [
           'Entrée : la CLI lit les PDF ; l’API cloud Data Extraction lit aussi, selon l’éditeur, les scans, les images et les fichiers Office.',
           'Sortie : Markdown ou texte brut depuis la CLI ; JSON structuré depuis l’API Data Extraction.',
@@ -931,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qu’est-ce que Nutrient ?',
         content: [
           '**Nutrient vend des logiciels d’affichage, d’édition, de signature, de caviardage, d’OCR et d’extraction de données pour les PDF, sous trois formes : des SDK sous licence avec un Document Engine auto-hébergé, des API cloud facturées à l’usage et un convertisseur en ligne de commande au mode Standard gratuit.** D’après la [page SDK](https://www.nutrient.io/sdk/) de l’éditeur, les SDK fonctionnent sur Web, iOS, Android, Flutter, React Native, MAUI, .NET, Python, Java et Node.js.',
-          'Le nom PSPDFKit apparaît encore sur la [page légale](https://www.nutrient.io/legal/impressum/) de l’éditeur, dans le nom du paquet npm du convertisseur et dans son organisation GitHub. La page légale énumère plusieurs sociétés exerçant sous le nom Nutrient, avec des adresses aux États-Unis, en Autriche, en France et au Royaume-Uni ; elle ne dit pas laquelle est le siège.',
+          'Le nom PSPDFKit apparaît encore sur la [page légale](https://www.nutrient.io/legal/impressum/) de l’éditeur, dans le nom du paquet npm du convertisseur et dans son organisation GitHub. La page légale énumère d’abord Nutrient à une adresse de Raleigh (États-Unis), puis des sociétés affiliées en Autriche, en France et au Royaume-Uni ; son texte visible ne désigne pas de siège, tandis que ses données structurées qualifient l’adresse de Raleigh de « Nutrient head office ».',
         ],
       },
       getIt: {
@@ -1017,7 +1017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Licence et prix',
         content: [
           '**Nutrient est un logiciel commercial à code fermé, et le prix dépend du produit : les SDK se vendent sur devis, les API cloud sont facturées à l’usage avec une enveloppe mensuelle gratuite, et le mode Standard du convertisseur est gratuit.**',
-          'Les licences SDK sont des abonnements annuels incluant l’accès, les mises à jour et le support, avec des durées pluriannuelles possibles ; la [page de prix des SDK](https://www.nutrient.io/sdk/pricing/) propose une évaluation de 30 jours sans coordonnées de paiement. Aucun prix catalogue n’est publié, et la page indique que le prix dépend des composants sous licence et de l’usage. Les API cloud suivent un forfait commun, en dollars américains hors taxes ; d’après la [page de prix des API](https://www.nutrient.io/api/pricing/), lue le 22 décembre 2026, Free coûte 0 USD par mois avec 5 USD d’usage sans carte, Starter 75 USD par mois (67 USD par mois en facturation annuelle) avec 90 USD d’usage et Growth 275 USD par mois (247 USD par mois en facturation annuelle) avec 345 USD d’usage ; Enterprise est sur devis. La conversion Vision est listée à 5,80 USD pour 1 000 pages.',
+          'Les licences SDK sont des abonnements annuels incluant l’accès, les mises à jour et le support, avec des durées pluriannuelles possibles ; la [page de prix des SDK](https://www.nutrient.io/sdk/pricing/) propose une évaluation de 30 jours sans coordonnées de paiement. Aucun prix catalogue n’est publié, et la page indique que le prix dépend des composants sous licence et de l’usage. Les API cloud suivent un forfait commun, en dollars américains hors taxes ; d’après la [page de prix des API](https://www.nutrient.io/api/pricing/), lue le 22 décembre 2026, Free coûte 0 USD par mois avec 5 USD d’usage sans carte, Starter 75 USD par mois (67 USD par mois en facturation annuelle) avec 90 USD d’usage et Growth 275 USD par mois (247 USD par mois en facturation annuelle) avec 345 USD d’usage ; Enterprise est sur devis. La conversion Vision est listée à 5,80 USD pour 1 000 pages. La page indique aussi, à côté des crédits d’usage, des montants de bonus qu’elle n’explique pas.',
           'Le convertisseur relève de la [Nutrient PDF to Markdown License](https://github.com/PSPDFKit/pdf-to-markdown/blob/main/LICENSE.md), propriétaire : la conversion Standard et la commande query sont gratuites sans limite, tandis que les organisations de plus de 20 salariés ou de plus de 1 000 000 de dollars américains de chiffre d’affaires annuel brut sont exclues de l’accès gratuit à Vision et doivent l’acheter. La licence interdit aussi l’usage concurrentiel et exige un accord distinct pour fournir le moteur dans des produits que les clients exploitent.',
         ],
       },
@@ -1028,9 +1028,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Vitesse et précision.** Tous les chiffres viennent de l’éditeur ; PromptQuorum n’en a mesuré aucun.',
           '**Flux de données en pratique.** Les déclarations sur le traitement local, l’usage hors ligne et la télémétrie viennent de documents de l’éditeur ; ni le trafic réseau ni les binaires n’ont été inspectés.',
           '**Mode Vision.** Le README du convertisseur dit que Vision s’exécute en local et télécharge des modèles à la première utilisation (quelques centaines de Mo selon le README, environ 1 Go selon la présentation de la CLI de l’éditeur), alors que son guide exige un compte, une clé d’API ou une clé de licence CLI et facture à la page ; les sources ne disent pas ce qui est envoyé à Nutrient quand Vision s’exécute, et aucun trafic réseau n’a été inspecté.',
-          '**Siège.** La page légale énumère des sociétés dans quatre pays et n’en désigne aucune comme siège, tandis que le guide de licence d’AI Assistant décrit Nutrient comme une société basée en Autriche, dont le lieu de juridiction est Vienne.',
+          '**Siège.** Les données structurées de la page légale qualifient l’adresse de Raleigh (États-Unis) de « Nutrient head office », et son texte visible énumère d’abord Nutrient à cette adresse, puis des sociétés affiliées en Autriche, en France et au Royaume-Uni, sans désigner de siège ; la politique de confidentialité nomme PSPDFKit GmbH, Vienne, comme responsable du traitement pour l’API cloud, et le guide de licence d’AI Assistant indique que son lieu de juridiction est Vienne.',
           '**Prix des SDK.** Aucun prix public n’est publié ; les devis dépendent des produits, des plateformes et du déploiement.',
-          '**Cadres de délimitation.** Les pages consultées décrivent des coordonnées pour le produit Data Extraction et ne les mentionnent pas pour le convertisseur gratuit.',
+          '**Cadres de délimitation.** Les pages de Data Extraction décrivent des coordonnées pour ce produit et n’en mentionnent pas pour le convertisseur gratuit.',
         ],
       },
       vsAlternatives: {
@@ -1078,7 +1078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Nutrient est-il la même chose que PSPDFKit ?',
-            a: 'La page légale cite PSPDFKit GmbH comme société exerçant sous le nom Nutrient, et PSPDFKit figure toujours dans le nom du paquet et l’organisation GitHub du convertisseur ; les sources consultées ne décrivent pas le changement de nom lui-même.',
+            a: 'La page légale cite PSPDFKit GmbH comme société exerçant sous le nom Nutrient, et PSPDFKit figure toujours dans le nom du paquet et l’organisation GitHub du convertisseur ; les sources lues ne décrivent pas le changement de nom lui-même.',
           },
           {
             q: 'Puis-je utiliser le convertisseur dans un produit commercial ?',
@@ -1086,7 +1086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ai-je besoin d’un compte Nutrient pour essayer ?',
-            a: 'Pas pour le mode Standard du convertisseur, qui n’exige aucun compte. L’application macOS et le mode Vision demandent une connexion, et les SDK offrent une évaluation de 30 jours.',
+            a: 'Non pour le mode Standard du convertisseur, qui ne demande aucun compte. L’application macOS exige un compte Nutrient, le mode Vision un compte, une clé d’API ou une clé de licence CLI, et les SDK offrent une évaluation de 30 jours.',
           },
           {
             q: 'À quelle fréquence les SDK sont-ils mis à jour ?',
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'Nutrient est une plateforme PDF maintenue et à code fermé, dont le convertisseur offre un mode Standard gratuit pour les PDF avec couche de texte, tandis que les scans, l’application macOS, l’API Data Extraction, les SDK et Document Engine sont payants ou liés à un compte. En sens inverse, ses benchmarks sont les siens, ses déclarations sur le flux de données ne sont pas testées ici, la licence de son convertisseur est propriétaire et sa page légale ne désigne pas un siège unique. Il convient aux équipes qui concèdent déjà des SDK PDF ou veulent un analyseur soutenu par l’éditeur ; pour l’analyse locale open source, comparez [Docling](/fr/power-local-llm/docling-review) ou [Marker](/fr/power-local-llm/marker-review).',
+        content: 'Nutrient est une plateforme PDF maintenue et à code fermé, dont le convertisseur offre un mode Standard gratuit pour les PDF avec couche de texte, tandis que les scans, l’application macOS, l’API Data Extraction, les SDK et Document Engine sont payants ou liés à un compte. En sens inverse, ses benchmarks sont les siens, ses déclarations sur le flux de données ne sont pas testées ici, la licence de son convertisseur est propriétaire et le texte visible de sa page légale ne désigne pas de siège. Il convient aux équipes qui concèdent déjà des SDK PDF ou veulent un analyseur soutenu par l’éditeur ; pour l’analyse locale open source, comparez [Docling](/fr/power-local-llm/docling-review) ou [Marker](/fr/power-local-llm/marker-review).',
       },
       sources: {
         id: 'sources',
@@ -1235,7 +1235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'NutrientはPDFをクラウドに送らずに処理できますか？',
-        answer: '一部は可能です。提供元によると、PDFからMarkdownへのCLIは文書をお使いのコンピューター上に保ち、Standard変換はテキストを含むPDFならオフラインで動作し、macOSアプリは抽出エンジンをMac上で実行します。スキャン文書にはCLIでVisionモードが必要で、Nutrientへのサインインが求められます。ホスト型APIはNutrientのサーバー上で動作します。これらは提供元の説明であり、PromptQuorumは検証もネットワーク通信の確認もしていません。',
+        answer: '一部は可能です。提供元によると、PDFからMarkdownへのCLIは文書をお使いのコンピューター上に保ち、Standard変換はテキストを含むPDFならオフラインで動作し、macOSアプリは抽出エンジンをMac上で実行します。スキャン文書にはCLIでVisionモードが必要で、Nutrientのアカウント、APIキー、またはCLIライセンスキーが求められます。ホスト型APIはNutrientのサーバー上で動作します。これらは提供元の説明であり、PromptQuorumは検証もネットワーク通信の確認もしていません。',
         bullets: [
           '入力：CLIはPDFを読み取ります。クラウドのData Extraction APIは、提供元によると、スキャン文書、画像、Officeファイルも読み取ります。',
           '出力：CLIはMarkdownまたはプレーンテキスト、Data Extraction APIは構造化JSONを出力します。',
@@ -1328,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Nutrientとは',
         content: [
           '**Nutrientは、PDFの表示、編集、署名、墨消し、OCR、データ抽出のためのソフトウェアを、ライセンス制SDKとセルフホスト型Document Engine、従量課金のクラウドAPI、コマンドライン変換ツール（Standardモードは無料）という3つの形で提供しています。** 提供元の[SDKのページ](https://www.nutrient.io/sdk/)によると、SDKはWeb、iOS、Android、Flutter、React Native、MAUI、.NET、Python、Java、Node.jsで動作します。',
-          'PSPDFKitという名称は、提供元の[法的情報ページ](https://www.nutrient.io/legal/impressum/)、変換ツールのnpmパッケージ名、GitHub組織名に今も残っています。法的情報ページにはNutrientの名称で事業を行う複数の会社が米国、オーストリア、フランス、英国の住所とともに掲載されていますが、どこが本社かは同ページに記載がありません。',
+          'PSPDFKitという名称は、提供元の[法的情報ページ](https://www.nutrient.io/legal/impressum/)、変換ツールのnpmパッケージ名、GitHub組織名に今も残っています。法的情報ページは、まず米国ローリーの住所のNutrientを、続いてオーストリア、フランス、英国の関連会社を掲載しており、可視テキストでは本社を明示していませんが、構造化データはローリーの住所を「Nutrient head office」と表記しています。',
         ],
       },
       getIt: {
@@ -1412,7 +1412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ライセンスと価格',
         content: [
           '**Nutrientはクローズドソースの商用ソフトウェアで、価格は製品によって異なります。SDKは見積制、クラウドAPIは毎月の無料枠付きの従量課金、変換ツールのStandardモードは無料です。**',
-          'SDKのライセンスは、アクセス、アップデート、サポートを含む年間サブスクリプションで、複数年契約も可能です。[SDK料金ページ](https://www.nutrient.io/sdk/pricing/)は支払い情報なしの30日間の評価を提供しています。定価は公開されておらず、同ページによれば価格はライセンスするコンポーネントと利用状況によって変わります。クラウドAPIはすべてのAPIに共通の1つのプランで、米ドル建て・税別です。2026年12月22日に読み取った[APIの料金ページ](https://www.nutrient.io/api/pricing/)によれば、Freeは月0米ドルでカード不要の5米ドル分の利用枠付き、Starterは月75米ドル（年払いでは月67米ドル）で90米ドル分の利用枠付き、Growthは月275米ドル（年払いでは月247米ドル）で345米ドル分の利用枠付きで、Enterpriseは見積もりです。Vision変換は1,000ページあたり5.80米ドルと記載されています。',
+          'SDKのライセンスは、アクセス、アップデート、サポートを含む年間サブスクリプションで、複数年契約も可能です。[SDK料金ページ](https://www.nutrient.io/sdk/pricing/)は支払い情報なしの30日間の評価を提供しています。定価は公開されておらず、同ページによれば価格はライセンスするコンポーネントと利用状況によって変わります。クラウドAPIはすべてのAPIに共通の1つのプランで、米ドル建て・税別です。2026年12月22日に読み取った[APIの料金ページ](https://www.nutrient.io/api/pricing/)によれば、Freeは月0米ドルでカード不要の5米ドル分の利用枠付き、Starterは月75米ドル（年払いでは月67米ドル）で90米ドル分の利用枠付き、Growthは月275米ドル（年払いでは月247米ドル）で345米ドル分の利用枠付きで、Enterpriseは見積もりです。Vision変換は1,000ページあたり5.80米ドルと記載されています。同ページは利用枠のほかにボーナス額も記載していますが、その説明はありません。',
           '変換ツールは独自の[Nutrient PDF to Markdown License](https://github.com/PSPDFKit/pdf-to-markdown/blob/main/LICENSE.md)の下にあります。Standard変換とqueryコマンドは無制限に無料ですが、従業員が20人を超える、または年間総売上が1,000,000米ドルを超える組織はVisionの無料利用の対象外で、購入が必要です。ライセンスは競合する用途での利用も禁じ、顧客が運用する製品にエンジンを組み込んで提供する場合は別途の契約を求めています。',
         ],
       },
@@ -1423,9 +1423,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**速度と精度。** 数値はすべて提供元のもので、PromptQuorumは測定していません。',
           '**実際のデータの流れ。** ローカル処理、オフライン利用、テレメトリに関する記述は提供元の文書に基づくもので、ネットワーク通信やバイナリは確認していません。',
           '**Visionモード。** 変換ツールのREADMEはVisionがローカルで動作し、初回利用時にモデルをダウンロードすると述べています（READMEでは数百MB、提供元のCLI概要ページでは約1GB）。一方でガイドはアカウント、APIキー、またはCLIライセンスキーが必要でページ単位の課金になると述べています。Visionの実行時にNutrientへ何が送信されるかは資料に記載がなく、ネットワークトラフィックも確認していません。',
-          '**本社。** 法的情報ページには4か国の会社が掲載されており、本社を明示していません。一方、AI Assistantのライセンスガイドは、Nutrientをオーストリアに拠点を置く会社とし、管轄地をウィーンとしています。',
+          '**本社。** 法的情報ページの構造化データは米国ローリーの住所を「Nutrient head office」と表記しており、可視テキストはまずその住所のNutrientを、続いてオーストリア、フランス、英国の関連会社を挙げていますが、本社は明示していません。プライバシーポリシーはクラウドAPIの管理者としてウィーンのPSPDFKit GmbHを挙げ、AI Assistantのライセンスガイドは管轄地をウィーンとしています。',
           '**SDKの価格。** 定価は公開されておらず、見積は製品、プラットフォーム、導入形態によって変わります。',
-          '**バウンディングボックス。** 確認したページでは、座標はData Extractionの製品について説明されており、無料の変換ツールについては触れられていません。',
+          '**バウンディングボックス。** Data Extractionのページはこの製品について座標を説明しており、無料の変換ツールについては触れていません。',
         ],
       },
       vsAlternatives: {
@@ -1473,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'NutrientはPSPDFKitと同じものですか？',
-            a: '法務ページにはPSPDFKit GmbHがNutrientとして事業を行う会社として載っており、PSPDFKitは変換ツールのパッケージ名とGitHub組織名にも残っています。確認した情報源には名称変更そのものの説明はありません。',
+            a: '法務ページにはPSPDFKit GmbHがNutrientとして事業を行う会社として載っており、PSPDFKitは変換ツールのパッケージ名とGitHub組織名にも残っています。読み取った情報源には名称変更そのものの説明はありません。',
           },
           {
             q: '変換ツールを商用製品で使えますか？',
@@ -1481,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '試すのにNutrientのアカウントは必要ですか？',
-            a: '変換ツールのStandardモードにはアカウントは不要です。macOSアプリとVisionモードにはサインインが必要で、SDKには30日間の評価があります。',
+            a: '変換ツールのStandardモードにはアカウントは不要です。macOSアプリにはNutrientアカウントが、Visionモードにはアカウント、APIキー、またはCLIライセンスキーが必要で、SDKには30日間の評価があります。',
           },
           {
             q: 'SDKはどのくらいの頻度で更新されますか？',
@@ -1504,7 +1504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '総評',
-        content: 'Nutrientは更新が続くクローズドソースのPDFプラットフォームで、変換ツールのStandardモードはテキストを含むPDFに対して無料で使える一方、スキャン文書、macOSアプリ、Data Extraction API、SDK、Document Engineは有料またはアカウント必須です。反面、ベンチマークは自社のもので、データの流れに関する説明はここでは検証しておらず、変換ツールのライセンスは独自で、法務ページは本社を一つに特定していません。すでにPDF SDKのライセンスを持つチームや、提供元のサポートがあるパーサーを求めるチームに向いています。オープンソースのローカル解析なら[Docling](/ja/power-local-llm/docling-review)や[Marker](/ja/power-local-llm/marker-review)と比べてください。',
+        content: 'Nutrientは更新が続くクローズドソースのPDFプラットフォームで、変換ツールのStandardモードはテキストを含むPDFに対して無料で使える一方、スキャン文書、macOSアプリ、Data Extraction API、SDK、Document Engineは有料またはアカウント必須です。反面、ベンチマークは自社のもので、データの流れに関する説明はここでは検証しておらず、変換ツールのライセンスは独自で、法務ページの可視テキストは本社を明示していません。すでにPDF SDKのライセンスを持つチームや、提供元のサポートがあるパーサーを求めるチームに向いています。オープンソースのローカル解析なら[Docling](/ja/power-local-llm/docling-review)や[Marker](/ja/power-local-llm/marker-review)と比べてください。',
       },
       sources: {
         id: 'sources',
@@ -1630,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: 'Nutrient 能在不把 PDF 发送到云端的情况下处理文档吗？',
-        answer: '部分可以。供应商称其 PDF 转 Markdown CLI 会把文档保留在你的电脑上，Standard 转换对含文字层的 PDF 可离线运行，macOS 应用会在你的 Mac 上运行提取引擎。扫描件需要在 CLI 中使用 Vision 模式，而 Vision 需要登录 Nutrient。托管 API 运行在 Nutrient 的服务器上。这些都是供应商的说法；PromptQuorum 没有测试，也没有检查网络流量。',
+        answer: '部分可以。供应商称其 PDF 转 Markdown CLI 会把文档保留在你的电脑上，Standard 转换对含文字层的 PDF 可离线运行，macOS 应用会在你的 Mac 上运行提取引擎。扫描件需要在 CLI 中使用 Vision 模式，而 Vision 需要 Nutrient 账号、API 密钥或 CLI 许可证密钥。托管 API 运行在 Nutrient 的服务器上。这些都是供应商的说法；PromptQuorum 没有测试，也没有检查网络流量。',
         bullets: [
           '输入：CLI 读取 PDF；据供应商称，云端 Data Extraction API 还能读取扫描件、图片和 Office 文件。',
           '输出：CLI 输出 Markdown 或纯文本；Data Extraction API 输出结构化 JSON。',
@@ -1723,7 +1723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Nutrient 是什么？',
         content: [
           '**Nutrient 销售用于 PDF 查看、编辑、签名、涂黑、OCR 和数据提取的软件，分为三种形式：授权 SDK 加可自托管的 Document Engine、按用量计费的云 API，以及命令行转换工具（Standard 模式免费）。** 据供应商的 [SDK 页面](https://www.nutrient.io/sdk/)，这些 SDK 可在 Web、iOS、Android、Flutter、React Native、MAUI、.NET、Python、Java 和 Node.js 上运行。',
-          'PSPDFKit 这个名称仍出现在供应商的[法律声明页面](https://www.nutrient.io/legal/impressum/)、转换工具的 npm 包名和它的 GitHub 组织中。法律声明页面列出了多家以 Nutrient 名义经营的公司，地址分布在美国、奥地利、法国和英国；该页面没有说明哪一家是总部。',
+          'PSPDFKit 这个名称仍出现在供应商的[法律声明页面](https://www.nutrient.io/legal/impressum/)、转换工具的 npm 包名和它的 GitHub 组织中。该页面先列出位于美国罗利的 Nutrient，再列出奥地利、法国和英国的关联公司；其可见文字没有标明总部，而结构化数据把罗利的地址标为“Nutrient head office”。',
         ],
       },
       getIt: {
@@ -1807,7 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '许可证与价格',
         content: [
           '**Nutrient 是闭源商用软件，价格取决于产品：SDK 按报价销售，云 API 按用量计费并有每月免费额度，转换工具的 Standard 模式免费。**',
-          'SDK 许可证是包含访问、更新和支持的年度订阅，也可签多年期；[SDK 定价页](https://www.nutrient.io/sdk/pricing/)提供 30 天评估，无需填写付款信息。该页面不公布标价，并称价格取决于所授权的组件和使用量。云 API 对所有 API 使用同一个套餐，以美元计价、不含税；按 2026 年 12 月 22 日读取的 [API 定价页](https://www.nutrient.io/api/pricing/)，Free 每月 0 美元，含 5 美元用量、无需信用卡；Starter 每月 75 美元（按年付费为每月 67 美元），含 90 美元用量；Growth 每月 275 美元（按年付费为每月 247 美元），含 345 美元用量；Enterprise 需报价。Vision 转换标价为每 1,000 页 5.80 美元。',
+          'SDK 许可证是包含访问、更新和支持的年度订阅，也可签多年期；[SDK 定价页](https://www.nutrient.io/sdk/pricing/)提供 30 天评估，无需填写付款信息。该页面不公布标价，并称价格取决于所授权的组件和使用量。云 API 对所有 API 使用同一个套餐，以美元计价、不含税；按 2026 年 12 月 22 日读取的 [API 定价页](https://www.nutrient.io/api/pricing/)，Free 每月 0 美元，含 5 美元用量、无需信用卡；Starter 每月 75 美元（按年付费为每月 67 美元），含 90 美元用量；Growth 每月 275 美元（按年付费为每月 247 美元），含 345 美元用量；Enterprise 需报价。Vision 转换标价为每 1,000 页 5.80 美元。该页面在用量额度旁还列出了奖励金额，但没有加以说明。',
           '转换工具采用专有的 [Nutrient PDF to Markdown License](https://github.com/PSPDFKit/pdf-to-markdown/blob/main/LICENSE.md)：Standard 转换和 query 命令不限量免费，而员工超过 20 人或年度总收入超过 1,000,000 美元的组织不能免费使用 Vision，必须购买。该许可还禁止竞争性使用，并要求在向客户自行运营的产品中提供该引擎时另行签订协议。',
         ],
       },
@@ -1818,9 +1818,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**速度和准确率。** 所有数字都来自供应商，PromptQuorum 没有测量任何一项。',
           '**实际的数据流向。** 关于本地处理、离线使用和遥测的说法都来自供应商文档；没有检查网络流量或二进制文件。',
           '**Vision 模式。** 转换工具的 README 称 Vision 在本地运行，首次使用时会下载模型（README 中为数百 MB，供应商的 CLI 概览页中约为 1 GB），而其指南称使用 Vision 需要账号、API 密钥或 CLI 许可证密钥，并按页计费；资料没有说明运行 Vision 时会向 Nutrient 发送什么，也没有检查网络流量。',
-          '**总部。** 法律声明页面列出了四个国家的公司，没有指明总部；而 AI Assistant 的许可指南称 Nutrient 是一家位于奥地利的公司，管辖地为维也纳。',
+          '**总部。** 法律声明页面的结构化数据把美国罗利（Raleigh）的地址标为“Nutrient head office”，其可见文字先列出该地址的 Nutrient，再列出奥地利、法国和英国的关联公司，但没有标明总部；隐私政策称云 API 的数据控制者是维也纳的 PSPDFKit GmbH，AI Assistant 的许可指南则称其管辖地为维也纳。',
           '**SDK 价格。** 没有公布标价；报价取决于产品、平台和部署方式。',
-          '**边界框。** 查阅的页面只在 Data Extraction 产品中描述了坐标，没有提到免费的转换工具。',
+          '**边界框。** Data Extraction 的页面只为该产品描述了坐标，没有提到免费的转换工具。',
         ],
       },
       vsAlternatives: {
@@ -1868,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Nutrient 就是 PSPDFKit 吗？',
-            a: '法律页面把 PSPDFKit GmbH 列为以 Nutrient 名义经营的公司，PSPDFKit 也仍出现在转换工具的包名和 GitHub 组织名中；查阅的资料没有说明更名本身。',
+            a: '法律页面把 PSPDFKit GmbH 列为以 Nutrient 名义经营的公司，PSPDFKit 也仍出现在转换工具的包名和 GitHub 组织名中；读取的资料没有说明更名本身。',
           },
           {
             q: '可以在商用产品中使用转换工具吗？',
@@ -1876,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '试用需要 Nutrient 账号吗？',
-            a: '转换工具的 Standard 模式不需要账号。macOS 应用和 Vision 模式需要登录，SDK 提供 30 天评估。',
+            a: '转换工具的 Standard 模式不需要账号。macOS 应用需要 Nutrient 账号，Vision 模式需要账号、API 密钥或 CLI 许可证密钥，SDK 提供 30 天评估。',
           },
           {
             q: 'SDK 的更新频率如何？',
@@ -1899,7 +1899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '结论',
-        content: 'Nutrient 是持续维护的闭源 PDF 平台，其转换工具的 Standard 模式对含文字层的 PDF 免费，而扫描件、macOS 应用、Data Extraction API、SDK 和 Document Engine 则需要付费或绑定账号。不利之处在于：基准测试是供应商自己做的，数据流向的说法未在这里测试，转换工具的许可是专有的，法律页面也没有指明唯一的总部。它适合已经在授权 PDF SDK 的团队，或需要供应商提供支持的解析器；若想要开源的本地解析，请对比 [Docling](/zh/power-local-llm/docling-review) 或 [Marker](/zh/power-local-llm/marker-review)。',
+        content: 'Nutrient 是持续维护的闭源 PDF 平台，其转换工具的 Standard 模式对含文字层的 PDF 免费，而扫描件、macOS 应用、Data Extraction API、SDK 和 Document Engine 则需要付费或绑定账号。不利之处在于：基准测试是供应商自己做的，数据流向的说法未在这里测试，转换工具的许可是专有的，法律页面的可见文字也没有标明总部。它适合已经在授权 PDF SDK 的团队，或需要供应商提供支持的解析器；若想要开源的本地解析，请对比 [Docling](/zh/power-local-llm/docling-review) 或 [Marker](/zh/power-local-llm/marker-review)。',
       },
       sources: {
         id: 'sources',
@@ -2025,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Puede Nutrient procesar mis PDF sin enviarlos a una nube?',
-        answer: 'En parte. El proveedor dice que su CLI de PDF a Markdown mantiene los documentos en tu equipo y que la conversión Standard funciona sin conexión con PDF basados en texto, y que una aplicación de macOS ejecuta el motor de extracción en tu Mac. Para escaneos, la CLI necesita el modo Vision, que exige iniciar sesión en Nutrient. Las API alojadas se ejecutan en los servidores de Nutrient. Son afirmaciones del proveedor; PromptQuorum no las ha probado ni ha inspeccionado el tráfico de red.',
+        answer: 'En parte. El proveedor dice que su CLI de PDF a Markdown mantiene los documentos en tu equipo y que la conversión Standard funciona sin conexión con PDF basados en texto, y que una aplicación de macOS ejecuta el motor de extracción en tu Mac. Para escaneos, la CLI necesita el modo Vision, que exige una cuenta de Nutrient, una clave de API o una clave de licencia de la CLI. Las API alojadas se ejecutan en los servidores de Nutrient. Son afirmaciones del proveedor; PromptQuorum no las ha probado ni ha inspeccionado el tráfico de red.',
         bullets: [
           'Entrada: la CLI lee PDF; la API en la nube Data Extraction también lee, según el proveedor, escaneos, imágenes y archivos de Office.',
           'Salida: Markdown o texto sin formato desde la CLI; JSON estructurado desde la API Data Extraction.',
@@ -2118,7 +2118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué es Nutrient?',
         content: [
           '**Nutrient vende software para visualizar, editar, firmar y redactar PDF, y para OCR y extracción de datos, en tres formas: SDK con licencia con un Document Engine autoalojado, API en la nube con pago por uso y un conversor de línea de comandos con modo Standard gratuito.** Según la [página de SDK](https://www.nutrient.io/sdk/) del proveedor, los SDK funcionan en Web, iOS, Android, Flutter, React Native, MAUI, .NET, Python, Java y Node.js.',
-          'El nombre PSPDFKit sigue apareciendo en la [página legal](https://www.nutrient.io/legal/impressum/) del proveedor, en el nombre del paquete npm del conversor y en su organización de GitHub. La página legal enumera varias empresas que operan como Nutrient, con direcciones en Estados Unidos, Austria, Francia y Reino Unido; no indica cuál es la sede central.',
+          'El nombre PSPDFKit sigue apareciendo en la [página legal](https://www.nutrient.io/legal/impressum/) del proveedor, en el nombre del paquete npm del conversor y en su organización de GitHub. La página legal enumera primero a Nutrient en una dirección de Raleigh (EE. UU.) y después empresas afiliadas en Austria, Francia y Reino Unido; su texto visible no señala una sede, mientras que sus datos estructurados califican la dirección de Raleigh como «Nutrient head office».',
         ],
       },
       getIt: {
@@ -2204,7 +2204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Licencia y precio',
         content: [
           '**Nutrient es software comercial de código cerrado, y el precio depende del producto: los SDK se venden por cotización, las API en la nube se cobran por uso con una asignación mensual gratuita, y el modo Standard del conversor es gratuito.**',
-          'Las licencias de SDK son suscripciones anuales que incluyen acceso, actualizaciones y soporte, con plazos plurianuales posibles; la [página de precios de los SDK](https://www.nutrient.io/sdk/pricing/) ofrece una evaluación de 30 días sin datos de pago. No se publica precio de lista, y la página indica que el precio depende de los componentes con licencia y del uso. Las API en la nube tienen un plan común, en dólares estadounidenses sin impuestos; según la [página de precios de las API](https://www.nutrient.io/api/pricing/), leída el 22 de diciembre de 2026, Free cuesta 0 USD al mes con 5 USD de uso y sin tarjeta, Starter 75 USD al mes (67 USD al mes con pago anual) con 90 USD de uso y Growth 275 USD al mes (247 USD al mes con pago anual) con 345 USD de uso; Enterprise es a medida. La conversión Vision figura a 5,80 USD por 1000 páginas.',
+          'Las licencias de SDK son suscripciones anuales que incluyen acceso, actualizaciones y soporte, con plazos plurianuales posibles; la [página de precios de los SDK](https://www.nutrient.io/sdk/pricing/) ofrece una evaluación de 30 días sin datos de pago. No se publica precio de lista, y la página indica que el precio depende de los componentes con licencia y del uso. Las API en la nube tienen un plan común, en dólares estadounidenses sin impuestos; según la [página de precios de las API](https://www.nutrient.io/api/pricing/), leída el 22 de diciembre de 2026, Free cuesta 0 USD al mes con 5 USD de uso y sin tarjeta, Starter 75 USD al mes (67 USD al mes con pago anual) con 90 USD de uso y Growth 275 USD al mes (247 USD al mes con pago anual) con 345 USD de uso; Enterprise es a medida. La conversión Vision figura a 5,80 USD por 1.000 páginas. La página también muestra importes de bonificación junto al crédito de uso, sin explicarlos.',
           'El conversor se rige por la [Nutrient PDF to Markdown License](https://github.com/PSPDFKit/pdf-to-markdown/blob/main/LICENSE.md), propietaria: la conversión Standard y el comando query son gratuitos sin límites, mientras que las organizaciones con más de 20 empleados o más de 1.000.000 de dólares estadounidenses de ingresos brutos anuales quedan excluidas del acceso gratuito a Vision y deben comprarlo. La licencia también prohíbe el uso competitivo y exige un acuerdo aparte para suministrar el motor dentro de productos que operan los clientes.',
         ],
       },
@@ -2215,9 +2215,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Velocidad y precisión.** Todas las cifras son del proveedor; PromptQuorum no midió ninguna.',
           '**Flujo de datos en la práctica.** Las afirmaciones sobre procesamiento local, uso sin conexión y telemetría proceden de documentos del proveedor; no se inspeccionó el tráfico de red ni ningún binario.',
           '**Modo Vision.** El README del conversor dice que Vision se ejecuta en local y descarga modelos en el primer uso (unos cientos de MB según el README, cerca de 1 GB según la descripción de la CLI del proveedor), mientras que su guía exige una cuenta, una clave de API o una clave de licencia de la CLI y factura por página; las fuentes no dicen qué se envía a Nutrient cuando Vision se ejecuta, y no se inspeccionó el tráfico de red.',
-          '**Sede.** La página legal enumera empresas en cuatro países y no señala ninguna como sede, mientras que la guía de licencias de AI Assistant describe a Nutrient como una empresa con base en Austria y jurisdicción en Viena.',
+          '**Sede.** Los datos estructurados de la página legal califican la dirección de Raleigh (EE. UU.) como «Nutrient head office», y su texto visible enumera primero a Nutrient en esa dirección y después empresas afiliadas en Austria, Francia y Reino Unido, sin señalar una sede; la política de privacidad nombra a PSPDFKit GmbH, Viena, como responsable de la API en la nube, y la guía de licencias de AI Assistant indica que su jurisdicción es Viena.',
           '**Precios de los SDK.** No se publican precios de lista; las cotizaciones dependen de los productos, las plataformas y el despliegue.',
-          '**Cuadros delimitadores.** Las páginas consultadas describen coordenadas para el producto Data Extraction y no las mencionan para el conversor gratuito.',
+          '**Cuadros delimitadores.** Las páginas de Data Extraction describen coordenadas para ese producto y no las mencionan para el conversor gratuito.',
         ],
       },
       vsAlternatives: {
@@ -2265,7 +2265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Nutrient es lo mismo que PSPDFKit?',
-            a: 'La página legal enumera a PSPDFKit GmbH como una empresa que opera como Nutrient, y PSPDFKit sigue apareciendo en el nombre del paquete y en la organización de GitHub del conversor; las fuentes consultadas no describen el cambio de nombre en sí.',
+            a: 'La página legal enumera a PSPDFKit GmbH como una empresa que opera como Nutrient, y PSPDFKit sigue apareciendo en el nombre del paquete y en la organización de GitHub del conversor; las fuentes leídas no describen el cambio de nombre en sí.',
           },
           {
             q: '¿Puedo usar el conversor en un producto comercial?',
@@ -2273,7 +2273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Necesito una cuenta de Nutrient para probarlo?',
-            a: 'No para el modo Standard del conversor, que no necesita cuenta. La aplicación de macOS y el modo Vision exigen iniciar sesión, y los SDK ofrecen una evaluación de 30 días.',
+            a: 'No para el modo Standard del conversor, que no necesita cuenta. La aplicación de macOS necesita una cuenta de Nutrient, el modo Vision una cuenta, una clave de API o una clave de licencia de la CLI, y los SDK ofrecen una evaluación de 30 días.',
           },
           {
             q: '¿Con qué frecuencia se actualizan los SDK?',
@@ -2296,7 +2296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
-        content: 'Nutrient es una plataforma PDF mantenida y de código cerrado, cuyo conversor ofrece un modo Standard gratuito para PDF basados en texto, mientras que los escaneos, la aplicación de macOS, la API Data Extraction, los SDK y Document Engine son de pago o dependen de una cuenta. En contra, sus benchmarks son suyos, sus afirmaciones sobre el flujo de datos no se han probado aquí, la licencia de su conversor es propietaria y su página legal no señala una única sede central. Encaja con equipos que ya licencian SDK de PDF o quieren un analizador respaldado por el proveedor; para el análisis local de código abierto, compara [Docling](/es/power-local-llm/docling-review) o [Marker](/es/power-local-llm/marker-review).',
+        content: 'Nutrient es una plataforma PDF mantenida y de código cerrado, cuyo conversor ofrece un modo Standard gratuito para PDF basados en texto, mientras que los escaneos, la aplicación de macOS, la API Data Extraction, los SDK y Document Engine son de pago o dependen de una cuenta. En contra, sus benchmarks son suyos, sus afirmaciones sobre el flujo de datos no se han probado aquí, la licencia de su conversor es propietaria y el texto visible de su página legal no señala una sede central. Encaja con equipos que ya licencian SDK de PDF o quieren un analizador respaldado por el proveedor; para el análisis local de código abierto, compara [Docling](/es/power-local-llm/docling-review) o [Marker](/es/power-local-llm/marker-review).',
       },
       sources: {
         id: 'sources',
@@ -2422,7 +2422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'O Nutrient consegue processar meus PDFs sem enviá-los a uma nuvem?',
-        answer: 'Em parte. O fornecedor diz que a CLI de PDF para Markdown mantém os documentos no seu computador e que a conversão Standard funciona offline em PDFs com texto, e que um aplicativo para macOS executa o mecanismo de extração no seu Mac. Para digitalizações, a CLI precisa do modo Vision, que exige login na Nutrient. As APIs hospedadas rodam nos servidores da Nutrient. São afirmações do fornecedor; o PromptQuorum não as testou nem inspecionou o tráfego de rede.',
+        answer: 'Em parte. O fornecedor diz que a CLI de PDF para Markdown mantém os documentos no seu computador e que a conversão Standard funciona offline em PDFs com texto, e que um aplicativo para macOS executa o mecanismo de extração no seu Mac. Para digitalizações, a CLI precisa do modo Vision, que exige uma conta do Nutrient, uma chave de API ou uma chave de licença da CLI. As APIs hospedadas rodam nos servidores da Nutrient. São afirmações do fornecedor; o PromptQuorum não as testou nem inspecionou o tráfego de rede.',
         bullets: [
           'Entrada: a CLI lê PDFs; a API na nuvem Data Extraction também lê, segundo o fornecedor, digitalizações, imagens e arquivos do Office.',
           'Saída: Markdown ou texto simples da CLI; JSON estruturado da API Data Extraction.',
@@ -2515,7 +2515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o Nutrient?',
         content: [
           '**O Nutrient vende software para visualizar, editar, assinar e redigir PDFs, além de OCR e extração de dados, em três formas: SDKs licenciados com um Document Engine auto-hospedado, APIs na nuvem com cobrança por uso e um conversor de linha de comando com modo Standard gratuito.** Segundo a [página de SDKs](https://www.nutrient.io/sdk/) do fornecedor, os SDKs rodam em Web, iOS, Android, Flutter, React Native, MAUI, .NET, Python, Java e Node.js.',
-          'O nome PSPDFKit ainda aparece na [página legal](https://www.nutrient.io/legal/impressum/) do fornecedor, no nome do pacote npm do conversor e na organização dele no GitHub. A página legal lista várias empresas que atuam como Nutrient, com endereços nos Estados Unidos, na Áustria, na França e no Reino Unido; ela não diz qual delas é a sede.',
+          'O nome PSPDFKit ainda aparece na [página legal](https://www.nutrient.io/legal/impressum/) do fornecedor, no nome do pacote npm do conversor e na organização dele no GitHub. A página legal lista primeiro o Nutrient em um endereço de Raleigh (EUA) e depois afiliadas na Áustria, na França e no Reino Unido; o texto visível não indica uma sede, enquanto os dados estruturados classificam o endereço de Raleigh como “Nutrient head office”.',
         ],
       },
       getIt: {
@@ -2601,7 +2601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Licença e preço',
         content: [
           '**O Nutrient é software comercial de código fechado, e o preço depende do produto: os SDKs são vendidos sob cotação, as APIs na nuvem são cobradas por uso com uma franquia mensal gratuita, e o modo Standard do conversor é gratuito.**',
-          'As licenças de SDK são assinaturas anuais que incluem acesso, atualizações e suporte, com prazos plurianuais possíveis; a [página de preços dos SDKs](https://www.nutrient.io/sdk/pricing/) oferece avaliação de 30 dias sem dados de pagamento. Nenhum preço de tabela é publicado, e a página diz que o preço depende dos componentes licenciados e do uso. As APIs na nuvem têm um plano comum, em dólares americanos sem impostos; segundo a [página de preços das APIs](https://www.nutrient.io/api/pricing/), lida em 22 de dezembro de 2026, o Free custa 0 USD por mês com 5 USD de uso e sem cartão, o Starter 75 USD por mês (67 USD por mês no pagamento anual) com 90 USD de uso e o Growth 275 USD por mês (247 USD por mês no pagamento anual) com 345 USD de uso; o Enterprise é sob consulta. A conversão Vision está listada a 5,80 USD por 1.000 páginas.',
+          'As licenças de SDK são assinaturas anuais que incluem acesso, atualizações e suporte, com prazos plurianuais possíveis; a [página de preços dos SDKs](https://www.nutrient.io/sdk/pricing/) oferece avaliação de 30 dias sem dados de pagamento. Nenhum preço de tabela é publicado, e a página diz que o preço depende dos componentes licenciados e do uso. As APIs na nuvem têm um plano comum, em dólares americanos sem impostos; segundo a [página de preços das APIs](https://www.nutrient.io/api/pricing/), lida em 22 de dezembro de 2026, o Free custa 0 USD por mês com 5 USD de uso e sem cartão, o Starter 75 USD por mês (67 USD por mês no pagamento anual) com 90 USD de uso e o Growth 275 USD por mês (247 USD por mês no pagamento anual) com 345 USD de uso; o Enterprise é sob consulta. A conversão Vision está listada a 5,80 USD por 1.000 páginas. A página também mostra valores de bônus ao lado do crédito de uso, sem explicá-los.',
           'O conversor está sob a [Nutrient PDF to Markdown License](https://github.com/PSPDFKit/pdf-to-markdown/blob/main/LICENSE.md), proprietária: a conversão Standard e o comando query são gratuitos e sem limites, enquanto organizações com mais de 20 funcionários ou mais de 1.000.000 de dólares americanos de receita bruta anual ficam excluídas do acesso gratuito ao Vision e precisam comprá-lo. A licença também proíbe o uso concorrente e exige um acordo separado para fornecer o mecanismo dentro de produtos operados por clientes.',
         ],
       },
@@ -2612,9 +2612,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Velocidade e precisão.** Todos os números são do fornecedor; o PromptQuorum não mediu nenhum.',
           '**Fluxo de dados na prática.** As afirmações sobre processamento local, uso offline e telemetria vêm de documentos do fornecedor; não foram inspecionados tráfego de rede nem binários.',
           '**Modo Vision.** O README do conversor diz que o Vision roda localmente e baixa modelos no primeiro uso (algumas centenas de MB no README, cerca de 1 GB na visão geral da CLI do fornecedor), enquanto o guia exige uma conta, uma chave de API ou uma chave de licença da CLI e cobra por página; as fontes não dizem o que é enviado ao Nutrient quando o Vision roda, e nenhum tráfego de rede foi inspecionado.',
-          '**Sede.** A página legal lista empresas em quatro países e não indica nenhuma como sede, enquanto o guia de licenciamento do AI Assistant descreve o Nutrient como uma empresa sediada na Áustria, com foro em Viena.',
+          '**Sede.** Os dados estruturados da página legal classificam o endereço de Raleigh (EUA) como “Nutrient head office”, e o texto visível lista primeiro o Nutrient nesse endereço e depois afiliadas na Áustria, na França e no Reino Unido, sem indicar uma sede; a política de privacidade nomeia a PSPDFKit GmbH, Viena, como controladora da API na nuvem, e o guia de licenciamento do AI Assistant indica que o foro é Viena.',
           '**Preços dos SDKs.** Nenhum preço de tabela é publicado; as cotações dependem de produtos, plataformas e implantação.',
-          '**Caixas delimitadoras.** As páginas consultadas descrevem coordenadas para o produto Data Extraction e não as mencionam para o conversor gratuito.',
+          '**Caixas delimitadoras.** As páginas do Data Extraction descrevem coordenadas para esse produto e não as mencionam para o conversor gratuito.',
         ],
       },
       vsAlternatives: {
@@ -2662,7 +2662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Nutrient é o mesmo que o PSPDFKit?',
-            a: 'A página legal lista a PSPDFKit GmbH como uma empresa que atua como Nutrient, e PSPDFKit ainda aparece no nome do pacote e na organização do GitHub do conversor; as fontes consultadas não descrevem a mudança de nome em si.',
+            a: 'A página legal lista a PSPDFKit GmbH como uma empresa que atua como Nutrient, e PSPDFKit ainda aparece no nome do pacote e na organização do GitHub do conversor; as fontes lidas não descrevem a mudança de nome em si.',
           },
           {
             q: 'Posso usar o conversor em um produto comercial?',
@@ -2670,7 +2670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Preciso de uma conta da Nutrient para testar?',
-            a: 'Não para o modo Standard do conversor, que não exige conta. O aplicativo para macOS e o modo Vision exigem login, e os SDKs oferecem uma avaliação de 30 dias.',
+            a: 'Não para o modo Standard do conversor, que não precisa de conta. O app para macOS precisa de uma conta do Nutrient, o modo Vision de uma conta, uma chave de API ou uma chave de licença da CLI, e os SDKs oferecem avaliação de 30 dias.',
           },
           {
             q: 'Com que frequência os SDKs são atualizados?',
@@ -2693,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Veredito',
-        content: 'O Nutrient é uma plataforma PDF mantida e de código fechado, cujo conversor oferece um modo Standard gratuito para PDFs com texto, enquanto digitalizações, o aplicativo para macOS, a API Data Extraction, os SDKs e o Document Engine são pagos ou dependem de conta. Em contrapartida, seus benchmarks são próprios, suas afirmações sobre o fluxo de dados não foram testadas aqui, a licença do conversor é proprietária e a página legal não indica uma sede única. Serve para equipes que já licenciam SDKs de PDF ou querem um parser com suporte do fornecedor; para análise local de código aberto, compare o [Docling](/pt/power-local-llm/docling-review) ou o [Marker](/pt/power-local-llm/marker-review).',
+        content: 'O Nutrient é uma plataforma PDF mantida e de código fechado, cujo conversor oferece um modo Standard gratuito para PDFs com texto, enquanto digitalizações, o aplicativo para macOS, a API Data Extraction, os SDKs e o Document Engine são pagos ou dependem de conta. Em contrapartida, seus benchmarks são próprios, suas afirmações sobre o fluxo de dados não foram testadas aqui, a licença do conversor é proprietária e o texto visível da página legal não indica uma sede. Serve para equipes que já licenciam SDKs de PDF ou querem um parser com suporte do fornecedor; para análise local de código aberto, compare o [Docling](/pt/power-local-llm/docling-review) ou o [Marker](/pt/power-local-llm/marker-review).',
       },
       sources: {
         id: 'sources',
@@ -2819,7 +2819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'هل يستطيع Nutrient معالجة ملفات PDF لديّ دون إرسالها إلى سحابة؟',
-        answer: 'جزئيًا. يقول المزوّد إن أداة CLI لتحويل PDF إلى Markdown تُبقي المستندات على حاسوبك وإن التحويل بوضع Standard يعمل دون اتصال مع ملفات PDF النصية، وإن تطبيق macOS يشغّل محرّك الاستخراج على جهاز Mac لديك. أما المستندات الممسوحة ضوئيًا فتتطلب وضع Vision الذي يستلزم تسجيل الدخول إلى Nutrient. وتعمل الواجهات المستضافة على خوادم Nutrient. هذه أقوال المزوّد؛ ولم يختبرها PromptQuorum ولم يفحص حركة الشبكة.',
+        answer: 'جزئيًا. يقول المزوّد إن أداة CLI لتحويل PDF إلى Markdown تُبقي المستندات على حاسوبك وإن التحويل بوضع Standard يعمل دون اتصال مع ملفات PDF النصية، وإن تطبيق macOS يشغّل محرّك الاستخراج على جهاز Mac لديك. أما المستندات الممسوحة ضوئيًا فتتطلب وضع Vision الذي يستلزم حساب Nutrient أو مفتاح API أو مفتاح ترخيص CLI. وتعمل الواجهات المستضافة على خوادم Nutrient. هذه أقوال المزوّد؛ ولم يختبرها PromptQuorum ولم يفحص حركة الشبكة.',
         bullets: [
           'الإدخال: تقرأ أداة CLI ملفات PDF؛ وتقرأ واجهة Data Extraction السحابية أيضًا، بحسب المزوّد، المستندات الممسوحة والصور وملفات Office.',
           'الإخراج: Markdown أو نص عادي من أداة CLI؛ وJSON منظّم من واجهة Data Extraction.',
@@ -2912,7 +2912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو Nutrient؟',
         content: [
           '**يبيع Nutrient برمجيات لعرض ملفات PDF وتحريرها وتوقيعها وحجب أجزاء منها، وللتعرّف الضوئي على الحروف (OCR) واستخراج البيانات، بثلاث صيغ: حزم SDK مرخّصة مع Document Engine مستضاف ذاتيًا، وواجهات سحابية تُحاسَب حسب الاستخدام، ومحوّل سطر أوامر بوضع Standard مجاني.** بحسب [صفحة SDK](https://www.nutrient.io/sdk/) لدى المزوّد، تعمل حزم SDK على Web وiOS وAndroid وFlutter وReact Native وMAUI و.NET وPython وJava وNode.js.',
-          'ما زال اسم PSPDFKit يظهر في [الصفحة القانونية](https://www.nutrient.io/legal/impressum/) لدى المزوّد، وفي اسم حزمة npm الخاصة بالمحوّل، وفي مؤسسته على GitHub. وتسرد الصفحة القانونية عدة شركات تعمل باسم Nutrient، بعناوين في الولايات المتحدة والنمسا وفرنسا والمملكة المتحدة؛ ولا تذكر هذه الصفحة أيّها المقر الرئيسي.',
+          'ما زال اسم PSPDFKit يظهر في [الصفحة القانونية](https://www.nutrient.io/legal/impressum/) لدى المزوّد، وفي اسم حزمة npm الخاصة بالمحوّل، وفي مؤسسته على GitHub. وتسرد الصفحة القانونية أولًا Nutrient بعنوان في رالي (الولايات المتحدة) ثم شركات تابعة في النمسا وفرنسا والمملكة المتحدة؛ ولا يحدد نصها المرئي مقرًا رئيسيًا، بينما تصف بياناتها المنظّمة عنوان رالي بأنه "Nutrient head office".',
         ],
       },
       getIt: {
@@ -2998,7 +2998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الترخيص والتسعير',
         content: [
           '**Nutrient برمجيات تجارية مغلقة المصدر، ويتوقف السعر على المنتج: تُباع حزم SDK بعرض سعر، وتُحاسَب الواجهات السحابية حسب الاستخدام مع حصة شهرية مجانية، ووضع Standard في المحوّل مجاني.**',
-          'تراخيص SDK اشتراكات سنوية تشمل الوصول والتحديثات والدعم، مع إمكانية الاشتراك لعدة سنوات، وتقدّم [صفحة أسعار SDK](https://www.nutrient.io/sdk/pricing/) تقييمًا مدته 30 يومًا دون بيانات دفع؛ ولا يُنشر سعر قائمة، وتذكر الصفحة أن السعر يتوقف على المكوّنات المرخّصة والاستخدام. وللواجهات السحابية خطة واحدة لجميع الواجهات، بالدولار الأمريكي دون ضريبة؛ وبحسب [صفحة أسعار الواجهات](https://www.nutrient.io/api/pricing/) المقروءة في 22 ديسمبر 2026، تبلغ تكلفة Free 0 دولار شهريًا مع استخدام بقيمة 5 دولارات دون بطاقة، وStarter 75 دولارًا شهريًا (67 دولارًا شهريًا عند الدفع السنوي) مع استخدام بقيمة 90 دولارًا، وGrowth 275 دولارًا شهريًا (247 دولارًا شهريًا عند الدفع السنوي) مع استخدام بقيمة 345 دولارًا؛ أما Enterprise فبعرض سعر. ويُدرج تحويل Vision بسعر 5.80 دولار لكل 1,000 صفحة.',
+          'تراخيص SDK اشتراكات سنوية تشمل الوصول والتحديثات والدعم، مع إمكانية الاشتراك لعدة سنوات، وتقدّم [صفحة أسعار SDK](https://www.nutrient.io/sdk/pricing/) تقييمًا مدته 30 يومًا دون بيانات دفع؛ ولا يُنشر سعر قائمة، وتذكر الصفحة أن السعر يتوقف على المكوّنات المرخّصة والاستخدام. وللواجهات السحابية خطة واحدة لجميع الواجهات، بالدولار الأمريكي دون ضريبة؛ وبحسب [صفحة أسعار الواجهات](https://www.nutrient.io/api/pricing/) المقروءة في 22 ديسمبر 2026، تبلغ تكلفة Free 0 دولار شهريًا مع استخدام بقيمة 5 دولارات دون بطاقة، وStarter 75 دولارًا شهريًا (67 دولارًا شهريًا عند الدفع السنوي) مع استخدام بقيمة 90 دولارًا، وGrowth 275 دولارًا شهريًا (247 دولارًا شهريًا عند الدفع السنوي) مع استخدام بقيمة 345 دولارًا؛ أما Enterprise فبعرض سعر. ويُدرج تحويل Vision بسعر 5.80 دولار لكل 1,000 صفحة. وتُدرج الصفحة أيضًا مبالغ مكافآت بجانب رصيد الاستخدام دون أن تشرحها.',
           'يخضع المحوّل لترخيص [Nutrient PDF to Markdown License](https://github.com/PSPDFKit/pdf-to-markdown/blob/main/LICENSE.md) الاحتكاري: التحويل بوضع Standard وأمر query مجانيان دون حدود، بينما تُستثنى المؤسسات التي يزيد عدد موظفيها على 20 أو تتجاوز إيراداتها السنوية الإجمالية 1,000,000 دولار أمريكي من الوصول المجاني إلى Vision وعليها شراؤه. كما يمنع الترخيص الاستخدام التنافسي ويشترط اتفاقًا منفصلًا لتوريد المحرّك داخل منتجات يشغّلها العملاء.',
         ],
       },
@@ -3009,9 +3009,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**السرعة والدقة.** جميع الأرقام من المزوّد؛ ولم يقِس PromptQuorum أيًّا منها.',
           '**تدفق البيانات عمليًا.** الأقوال عن المعالجة المحلية والعمل دون اتصال والقياس عن بُعد مصدرها وثائق المزوّد؛ ولم تُفحص حركة الشبكة ولا الملفات التنفيذية.',
           '**وضع Vision.** يقول README الخاص بالمحوّل إن Vision يعمل محليًا ويحمّل نماذج عند أول استخدام (بضع مئات من الميغابايت في README، ونحو 1 غيغابايت في نظرة CLI العامة لدى المزوّد)، بينما يقول دليله إنه يتطلب حسابًا أو مفتاح API أو مفتاح ترخيص CLI ويُحاسَب لكل صفحة؛ ولا تذكر المصادر ما يُرسَل إلى Nutrient عند تشغيل Vision، ولم تُفحص حركة الشبكة.',
-          '**المقر الرئيسي.** تسرد الصفحة القانونية شركات في أربع دول ولا تحدد إحداها مقرًا رئيسيًا، بينما يصف دليل ترخيص AI Assistant شركة Nutrient بأنها شركة مقرها النمسا وأن مكان الاختصاص القضائي هو فيينا.',
+          '**المقر الرئيسي.** تصف البيانات المنظّمة في الصفحة القانونية عنوان رالي (الولايات المتحدة) بأنه "Nutrient head office"، ويسرد نصها المرئي أولًا Nutrient في هذا العنوان ثم شركات تابعة في النمسا وفرنسا والمملكة المتحدة دون أن يحدد مقرًا رئيسيًا؛ وتسمّي سياسة الخصوصية شركة PSPDFKit GmbH في فيينا جهةً مسؤولة عن الواجهة السحابية، ويذكر دليل ترخيص AI Assistant أن مكان الاختصاص القضائي هو فيينا.',
           '**أسعار SDK.** لا تُنشر أسعار قائمة؛ وتتوقف العروض على المنتجات والمنصات وطريقة النشر.',
-          '**مربعات الإحاطة.** تصف الصفحات التي روجعت الإحداثيات لمنتج Data Extraction ولا تذكرها للمحوّل المجاني.',
+          '**مربعات الإحاطة.** تصف صفحات Data Extraction الإحداثيات لهذا المنتج ولا تذكرها للمحوّل المجاني.',
         ],
       },
       vsAlternatives: {
@@ -3059,7 +3059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل Nutrient هو نفسه PSPDFKit؟',
-            a: 'تسرد الصفحة القانونية PSPDFKit GmbH كشركة تعمل باسم Nutrient، وما زال PSPDFKit يظهر في اسم حزمة المحوّل وفي مؤسسته على GitHub؛ ولا تصف المصادر التي روجعت عملية تغيير الاسم نفسها.',
+            a: 'تسرد الصفحة القانونية PSPDFKit GmbH كشركة تعمل باسم Nutrient، وما زال PSPDFKit يظهر في اسم حزمة المحوّل وفي مؤسسته على GitHub؛ ولا تصف المصادر التي قُرئت عملية تغيير الاسم نفسها.',
           },
           {
             q: 'هل يمكنني استخدام المحوّل في منتج تجاري؟',
@@ -3067,7 +3067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل أحتاج إلى حساب Nutrient للتجربة؟',
-            a: 'لا لوضع Standard في المحوّل، فهو لا يتطلب حسابًا. أما تطبيق macOS ووضع Vision فيتطلبان تسجيل الدخول، وتقدّم حزم SDK تقييمًا مدته 30 يومًا.',
+            a: 'ليس لوضع Standard في المحوّل، فهو لا يتطلب حسابًا. ويتطلب تطبيق macOS حساب Nutrient، ويتطلب وضع Vision حسابًا أو مفتاح API أو مفتاح ترخيص CLI، وتقدّم حزم SDK تقييمًا مدته 30 يومًا.',
           },
           {
             q: 'ما مدى تكرار تحديث حزم SDK؟',
@@ -3090,7 +3090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
-        content: 'Nutrient منصة PDF مغلقة المصدر ومحدَّثة باستمرار، يقدّم محوّلها وضع Standard مجانيًا لملفات PDF النصية، بينما المستندات الممسوحة وتطبيق macOS وواجهة Data Extraction وحزم SDK وDocument Engine إما مدفوعة أو مرتبطة بحساب. في المقابل، قياساته من إعداده، وأقواله عن تدفق البيانات لم تُختبر هنا، وترخيص محوّله احتكاري، وصفحته القانونية لا تحدد مقرًا رئيسيًا واحدًا. يناسب الفرق التي ترخّص حزم PDF بالفعل أو تريد محلّلًا يدعمه المزوّد؛ وللتحليل المحلي مفتوح المصدر قارن [Docling](/ar/power-local-llm/docling-review) أو [Marker](/ar/power-local-llm/marker-review).',
+        content: 'Nutrient منصة PDF مغلقة المصدر ومحدَّثة باستمرار، يقدّم محوّلها وضع Standard مجانيًا لملفات PDF النصية، بينما المستندات الممسوحة وتطبيق macOS وواجهة Data Extraction وحزم SDK وDocument Engine إما مدفوعة أو مرتبطة بحساب. في المقابل، قياساته من إعداده، وأقواله عن تدفق البيانات لم تُختبر هنا، وترخيص محوّله احتكاري، ولا يحدد النص المرئي لصفحته القانونية مقرًا رئيسيًا. يناسب الفرق التي ترخّص حزم PDF بالفعل أو تريد محلّلًا يدعمه المزوّد؛ وللتحليل المحلي مفتوح المصدر قارن [Docling](/ar/power-local-llm/docling-review) أو [Marker](/ar/power-local-llm/marker-review).',
       },
       sources: {
         id: 'sources',
@@ -3216,7 +3216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: 'Nutrient는 PDF를 클라우드로 보내지 않고 처리할 수 있나요?',
-        answer: '일부는 가능합니다. 공급업체에 따르면 PDF-Markdown CLI는 문서를 사용자의 컴퓨터에 두고, Standard 변환은 텍스트 기반 PDF에서 오프라인으로 동작하며, macOS 앱은 추출 엔진을 사용자의 Mac에서 실행합니다. 스캔 문서는 CLI에서 Vision 모드가 필요하며, Vision은 Nutrient 로그인이 필요합니다. 호스팅 API는 Nutrient의 서버에서 실행됩니다. 이는 공급업체의 설명이며, PromptQuorum은 이를 테스트하거나 네트워크 트래픽을 점검하지 않았습니다.',
+        answer: '일부는 가능합니다. 공급업체에 따르면 PDF-Markdown CLI는 문서를 사용자의 컴퓨터에 두고, Standard 변환은 텍스트 기반 PDF에서 오프라인으로 동작하며, macOS 앱은 추출 엔진을 사용자의 Mac에서 실행합니다. 스캔 문서는 CLI에서 Vision 모드가 필요하며, Vision은 Nutrient 계정, API 키 또는 CLI 라이선스 키가 필요합니다. 호스팅 API는 Nutrient의 서버에서 실행됩니다. 이는 공급업체의 설명이며, PromptQuorum은 이를 테스트하거나 네트워크 트래픽을 점검하지 않았습니다.',
         bullets: [
           '입력: CLI는 PDF를 읽고, 클라우드 Data Extraction API는 공급업체에 따르면 스캔 문서, 이미지, Office 파일도 읽습니다.',
           '출력: CLI는 Markdown 또는 일반 텍스트, Data Extraction API는 구조화된 JSON을 출력합니다.',
@@ -3309,7 +3309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Nutrient란?',
         content: [
           '**Nutrient는 PDF 보기, 편집, 서명, 가림, OCR, 데이터 추출용 소프트웨어를 세 가지 형태로 판매합니다. 자체 호스팅 Document Engine을 포함한 라이선스 SDK, 사용량 기반 클라우드 API, 명령줄 변환기(Standard 모드는 무료)입니다.** 공급업체의 [SDK 페이지](https://www.nutrient.io/sdk/)에 따르면 SDK는 Web, iOS, Android, Flutter, React Native, MAUI, .NET, Python, Java, Node.js에서 동작합니다.',
-          'PSPDFKit이라는 이름은 공급업체의 [법적 고지 페이지](https://www.nutrient.io/legal/impressum/), 변환기의 npm 패키지 이름, GitHub 조직 이름에 여전히 남아 있습니다. 법적 고지 페이지에는 Nutrient라는 이름으로 사업하는 여러 회사가 미국, 오스트리아, 프랑스, 영국 주소와 함께 나열되어 있으며, 어느 곳이 본사인지는 이 페이지에 나와 있지 않습니다.',
+          'PSPDFKit이라는 이름은 공급업체의 [법적 고지 페이지](https://www.nutrient.io/legal/impressum/), 변환기의 npm 패키지 이름, GitHub 조직 이름에 여전히 남아 있습니다. 이 페이지는 먼저 미국 롤리 주소의 Nutrient를, 이어 오스트리아·프랑스·영국의 계열사를 나열하며, 보이는 텍스트는 본사를 명시하지 않지만 구조화 데이터는 롤리 주소를 "Nutrient head office"로 표기합니다.',
         ],
       },
       getIt: {
@@ -3380,7 +3380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Markdown 및 텍스트 출력.** 변환기는 제목, 목록, 표, 읽기 순서를 담은 Markdown 또는 열과 간격을 유지하는 일반 텍스트를 만듭니다. Standard는 텍스트 기반 PDF에, Vision은 스캔 문서, 손글씨, 수식, 복잡한 레이아웃에 맞춰져 있습니다.',
           '**구조화 추출.** 클라우드 API와 SDK로 제공되는 Data Extraction은 사용자가 정의한 JSON 스키마에 따라 경계 상자, 일치 라벨, 신뢰도 점수가 붙은 값을 반환한다고 설명됩니다([Extract Studio 페이지](https://www.nutrient.io/api/data-extraction-api/macos-desktop-app/) 기준).',
-          '**OCR.** Document Engine에는 OCR이 포함되어 검색 가능한 PDF/A 파일을 생성하며, Web SDK의 OCR에는 Document Engine이 필요합니다. 공급업체의 OCR 페이지는 언어 수를 다르게 적고 있어, [Web SDK 페이지](https://www.nutrient.io/guides/web/ocr/)는 30개 이상, [Document Engine 페이지](https://www.nutrient.io/guides/document-engine/ocr/)는 120개 이상입니다.한국어 OCR의 경우 Web SDK OCR 페이지의 언어 목록에는 한국어가 없고, Document Engine의 [OCR 언어 목록](https://www.nutrient.io/guides/document-engine/ocr/language-support/)에는 한국어와 세로쓰기 한국어(kor, kor_vert)가 있습니다.',
+          '**OCR.** Document Engine에는 OCR이 포함되어 검색 가능한 PDF/A 파일을 생성하며, Web SDK의 OCR에는 Document Engine이 필요합니다. 공급업체의 OCR 페이지는 언어 수를 다르게 적고 있어, [Web SDK 페이지](https://www.nutrient.io/guides/web/ocr/)는 30개 이상, [Document Engine 페이지](https://www.nutrient.io/guides/document-engine/ocr/)는 120개 이상입니다. 한국어 OCR의 경우 Web SDK OCR 페이지의 언어 목록에는 한국어가 없고, Document Engine의 [OCR 언어 목록](https://www.nutrient.io/guides/document-engine/ocr/language-support/)에는 한국어와 세로쓰기 한국어(kor, kor_vert)가 있습니다.',
           '**자체 앱에서 보기·편집·서명.** SDK는 웹, 모바일, 서버 소프트웨어에 보기, 편집, 서명, 가림, 데이터 추출 기능을 더합니다.',
           '**구성 요소와 렌더링.** [SDK 가격 페이지](https://www.nutrient.io/sdk/pricing/)는 SDK를 뷰어와 구성 요소로 판매하며, 구성 요소에는 주석, 전자 서명과 디지털 서명, 문서 편집기, 양식 채우기, 양식 작성기, 가림 처리, 문서 비교, OCR, PDF 생성이 포함됩니다. 공급업체의 [Apryse 비교 페이지](https://www.nutrient.io/sdk/vs/apryse/)는 웹 뷰어가 최적화된 PDFium 포크를 기반으로 한다고 설명합니다. PromptQuorum은 렌더링 품질을 확인하지 않았습니다.',
           '**AI Assistant.** 공급업체는 [AI Assistant](https://www.nutrient.io/guides/ai-assistant/)를 문서 질의, 요약, 번역, 편집을 위한 서비스로 설명합니다. [라이선스 가이드](https://www.nutrient.io/guides/ai-assistant/about/licensing/)에 따르면 구독 방식으로 라이선스되며, 이를 사용하는 프런트엔드 SDK에도 라이선스가 필요합니다.',
@@ -3393,7 +3393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '라이선스와 가격',
         content: [
           '**Nutrient는 비공개 소스 상용 소프트웨어이며 가격은 제품마다 다릅니다. SDK는 견적제, 클라우드 API는 월 무료 사용량이 있는 사용량 기반, 변환기의 Standard 모드는 무료입니다.**',
-          'SDK 라이선스는 접근, 업데이트, 지원이 포함된 연간 구독이며 다년 계약도 가능하고, [SDK 가격 페이지](https://www.nutrient.io/sdk/pricing/)는 결제 정보 없이 30일 평가를 제공합니다. 정가는 공개되어 있지 않으며, 이 페이지는 가격이 라이선스하는 구성 요소와 사용량에 따라 달라진다고 밝힙니다. 클라우드 API는 모든 API에 공통인 하나의 요금제를 쓰며 미국 달러(USD) 기준, 세금 별도입니다. 2026년 12월 22일에 읽은 [API 가격 페이지](https://www.nutrient.io/api/pricing/)에 따르면 Free는 월 0달러에 카드 없이 5달러어치 사용량이 포함되고, Starter는 월 75달러(연간 결제 시 월 67달러)에 90달러어치 사용량, Growth는 월 275달러(연간 결제 시 월 247달러)에 345달러어치 사용량이 포함되며, Enterprise는 견적제입니다. Vision 변환은 1,000페이지당 5.80달러로 표시되어 있습니다.',
+          'SDK 라이선스는 접근, 업데이트, 지원이 포함된 연간 구독이며 다년 계약도 가능하고, [SDK 가격 페이지](https://www.nutrient.io/sdk/pricing/)는 결제 정보 없이 30일 평가를 제공합니다. 정가는 공개되어 있지 않으며, 이 페이지는 가격이 라이선스하는 구성 요소와 사용량에 따라 달라진다고 밝힙니다. 클라우드 API는 모든 API에 공통인 하나의 요금제를 쓰며 미국 달러(USD) 기준, 세금 별도입니다. 2026년 12월 22일에 읽은 [API 가격 페이지](https://www.nutrient.io/api/pricing/)에 따르면 Free는 월 0달러에 카드 없이 5달러어치 사용량이 포함되고, Starter는 월 75달러(연간 결제 시 월 67달러)에 90달러어치 사용량, Growth는 월 275달러(연간 결제 시 월 247달러)에 345달러어치 사용량이 포함되며, Enterprise는 견적제입니다. Vision 변환은 1,000페이지당 5.80달러로 표시되어 있습니다. 이 페이지는 사용량 옆에 보너스 금액도 표시하지만 설명하지는 않습니다.',
           '변환기는 독점 [Nutrient PDF to Markdown License](https://github.com/PSPDFKit/pdf-to-markdown/blob/main/LICENSE.md)를 따릅니다. Standard 변환과 query 명령은 제한 없이 무료이지만, 직원이 20명을 넘거나 연간 총매출이 1,000,000달러(USD)를 넘는 조직은 Vision 무료 이용에서 제외되어 구매해야 합니다. 라이선스는 경쟁 목적의 사용도 금지하며, 고객이 운영하는 제품 안에 엔진을 공급하려면 별도 계약이 필요하다고 규정합니다.',
         ],
       },
@@ -3404,9 +3404,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**속도와 정확도.** 모든 수치는 공급업체의 것이며 PromptQuorum은 어느 것도 측정하지 않았습니다.',
           '**실제 데이터 흐름.** 로컬 처리, 오프라인 사용, 텔레메트리에 관한 설명은 공급업체 문서에서 나온 것이며, 네트워크 트래픽이나 바이너리는 점검하지 않았습니다.',
           '**Vision 모드.** 변환기의 README는 Vision이 로컬에서 실행되며 처음 사용할 때 모델을 내려받는다고 하지만(README에는 수백 MB, 공급업체의 CLI 개요 페이지에는 약 1GB), 가이드는 계정, API 키 또는 CLI 라이선스 키가 필요하고 페이지 단위로 과금된다고 설명합니다. Vision을 실행할 때 Nutrient로 무엇이 전송되는지는 자료에 나와 있지 않으며, 네트워크 트래픽도 점검하지 않았습니다.',
-          '**본사.** 법적 고지 페이지에는 네 나라의 회사가 나열되어 있지만 어느 곳이 본사인지는 밝히지 않으며, AI Assistant 라이선스 가이드는 Nutrient를 오스트리아에 기반을 둔 회사이자 관할지를 빈으로 설명합니다.',
+          '**본사.** 법적 고지 페이지의 구조화 데이터는 미국 롤리 주소를 "Nutrient head office"로 표기하고, 보이는 텍스트는 먼저 그 주소의 Nutrient를, 이어 오스트리아·프랑스·영국의 계열사를 나열하지만 본사를 명시하지는 않습니다. 개인정보 처리방침은 클라우드 API의 관리자로 빈의 PSPDFKit GmbH를 지목하고, AI Assistant 라이선스 가이드는 관할지를 빈으로 설명합니다.',
           '**SDK 가격.** 정가는 공개되어 있지 않으며 견적은 제품, 플랫폼, 배포 방식에 따라 달라집니다.',
-          '**경계 상자.** 확인한 페이지는 Data Extraction 제품에 대해서만 좌표를 설명하고, 무료 변환기에 대해서는 언급하지 않습니다.',
+          '**경계 상자.** Data Extraction 페이지는 이 제품에 대해서만 좌표를 설명하고, 무료 변환기에 대해서는 언급하지 않습니다.',
         ],
       },
       vsAlternatives: {
@@ -3454,7 +3454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Nutrient는 PSPDFKit과 같은 것인가요?',
-            a: '법적 고지 페이지는 PSPDFKit GmbH를 Nutrient라는 이름으로 사업하는 회사로 나열하며, PSPDFKit은 변환기의 패키지 이름과 GitHub 조직에도 남아 있습니다. 확인한 출처는 이름 변경 자체를 설명하지 않습니다.',
+            a: '법적 고지 페이지는 PSPDFKit GmbH를 Nutrient라는 이름으로 사업하는 회사로 나열하며, PSPDFKit은 변환기의 패키지 이름과 GitHub 조직에도 남아 있습니다. 읽은 출처는 이름 변경 자체를 설명하지 않습니다.',
           },
           {
             q: '변환기를 상용 제품에서 사용할 수 있나요?',
@@ -3462,7 +3462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '써 보려면 Nutrient 계정이 필요한가요?',
-            a: '변환기의 Standard 모드에는 계정이 필요 없습니다. macOS 앱과 Vision 모드에는 로그인이 필요하고, SDK는 30일 평가를 제공합니다.',
+            a: '변환기의 Standard 모드에는 계정이 필요 없습니다. macOS 앱에는 Nutrient 계정이, Vision 모드에는 계정, API 키 또는 CLI 라이선스 키가 필요하고, SDK는 30일 평가를 제공합니다.',
           },
           {
             q: 'SDK는 얼마나 자주 업데이트되나요?',
@@ -3485,7 +3485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '총평',
-        content: 'Nutrient는 꾸준히 관리되는 비공개 소스 PDF 플랫폼으로, 변환기의 Standard 모드는 텍스트 기반 PDF에 무료이고, 스캔 문서, macOS 앱, Data Extraction API, SDK, Document Engine은 유료이거나 계정이 필요합니다. 반대로 벤치마크는 자체 것이고, 데이터 흐름에 관한 설명은 여기서 검증하지 않았으며, 변환기 라이선스는 독점이고, 법적 고지 페이지는 단일 본사를 밝히지 않습니다. 이미 PDF SDK 라이선스를 쓰는 팀이나 공급업체 지원이 있는 파서를 원하는 팀에 맞습니다. 오픈소스 로컬 파싱이 목적이라면 [Docling](/ko/power-local-llm/docling-review)이나 [Marker](/ko/power-local-llm/marker-review)와 비교해 보세요.',
+        content: 'Nutrient는 꾸준히 관리되는 비공개 소스 PDF 플랫폼으로, 변환기의 Standard 모드는 텍스트 기반 PDF에 무료이고, 스캔 문서, macOS 앱, Data Extraction API, SDK, Document Engine은 유료이거나 계정이 필요합니다. 반대로 벤치마크는 자체 것이고, 데이터 흐름에 관한 설명은 여기서 검증하지 않았으며, 변환기 라이선스는 독점이고, 법적 고지 페이지의 보이는 텍스트는 본사를 밝히지 않습니다. 이미 PDF SDK 라이선스를 쓰는 팀이나 공급업체 지원이 있는 파서를 원하는 팀에 맞습니다. 오픈소스 로컬 파싱이 목적이라면 [Docling](/ko/power-local-llm/docling-review)이나 [Marker](/ko/power-local-llm/marker-review)와 비교해 보세요.',
       },
       sources: {
         id: 'sources',
