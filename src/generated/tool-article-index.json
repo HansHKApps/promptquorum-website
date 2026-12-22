@@ -5658,7 +5658,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 253,
+    "totalCount": 254,
     "capped": true
   },
   "Piper TTS": {
@@ -7369,6 +7369,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "haplo-ai-review",
+        "title": "Haplo AI Review: Offline Chat and Image App for iPhone and Mac",
+        "url": "/power-local-llm/haplo-ai-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "lekh-ai-review",
         "title": "Lekh AI Review: On-Device AI Chat, Image Tools and a Local API Server for iPhone and iPad",
         "url": "/power-local-llm/lekh-ai-review",
@@ -7428,14 +7436,6 @@
         "slug": "galaxy-s26-local-ai-on-device-2026",
         "title": "Running Local AI on the Galaxy S26: On-Device AI Explained (2026)",
         "url": "/local-llms/galaxy-s26-local-ai-on-device-2026",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "controlnet-review",
-        "title": "ControlNet Review: Structural Control for Stable Diffusion",
-        "url": "/power-local-llm/controlnet-review",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
@@ -15313,14 +15313,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "miosub-review",
-        "title": "MioSub Review: AI Subtitle Editor Built on Gemini",
-        "url": "/power-local-llm/miosub-review",
+        "slug": "media-search-review",
+        "title": "Media Search Review: Offline AI Search for Photos, Videos and Documents on Android",
+        "url": "/power-local-llm/media-search-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 327,
+    "totalCount": 328,
     "capped": true
   },
   "Qdrant": {
@@ -16097,6 +16097,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "haplo-ai-review",
+        "title": "Haplo AI Review: Offline Chat and Image App for iPhone and Mac",
+        "url": "/power-local-llm/haplo-ai-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "mlxhub-review",
         "title": "MLXHub Review: On-Device MLX Chat and LAN Server for iPhone and iPad",
         "url": "/power-local-llm/mlxhub-review",
@@ -16125,14 +16133,6 @@
         "title": "On-Device AI Translator Review: Offline LLM Translation for iPhone",
         "url": "/power-local-llm/on-device-ai-translator-review",
         "dateModified": "2026-12-18",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "honey-llm-review",
-        "title": "Honey LLM Review: Offline AI Chat and Document Q&A for Android",
-        "url": "/power-local-llm/honey-llm-review",
-        "dateModified": "2026-12-15",
         "tier": "mentioned"
       }
     ],
@@ -16604,7 +16604,7 @@
         "slug": "haplo-ai-review",
         "title": "Haplo AI Review: Offline Chat and Image App for iPhone and Mac",
         "url": "/power-local-llm/haplo-ai-review",
-        "dateModified": "2026-10-24",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -18741,6 +18741,36 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Media Search": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "media-search-review",
+        "title": "Media Search Review: Offline AI Search for Photos, Videos and Documents on Android",
+        "url": "/power-local-llm/media-search-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "google-ai-edge-gallery-review",
+        "title": "Google AI Edge Gallery Review: Gemma 4 On-Device Chat for iPhone",
+        "url": "/power-local-llm/google-ai-edge-gallery-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "Arden": {
