@@ -1462,7 +1462,7 @@
     "title": "AI Code Review 2026: Best Tools Ranked (CodeRabbit, Greptile, Snyk) + Prompt Framework",
     "excerpt": "CodeRabbit vs Greptile vs Snyk vs Qodo compared: pricing, free tiers, self-hosting, Bitbucket support and vendor-reported bug catch rates of 44–82%.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1471,7 +1471,7 @@
     "title": "KI-Code-Review 2026: Die besten Tools im Ranking (CodeRabbit, Greptile, Snyk) + Prompt-Framework",
     "excerpt": "CodeRabbit vs Greptile vs Snyk vs Qodo im Vergleich: Preise, Gratis-Tarife, Self-Hosting, Bitbucket-Support und Erkennungsraten von 44–82% (Hersteller).",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/de/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1480,7 +1480,7 @@
     "title": "Révision de code par IA en 2026 : classement des outils (CodeRabbit, Greptile, Snyk) + framework de prompts",
     "excerpt": "CodeRabbit vs Greptile vs Snyk vs Qodo : tarifs, offres gratuites, auto-hébergement, Bitbucket et taux de détection de 44–82% annoncés par les éditeurs.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/fr/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1489,7 +1489,7 @@
     "title": "AI コードレビュー2026：おすすめツール比較（CodeRabbit、Greptile、Snyk）とプロンプトフレームワーク",
     "excerpt": "CodeRabbit、Greptile、Snyk、Qodoを比較。料金、無料枠、セルフホスト、Bitbucket対応、ベンダー報告のバグ検出率44～82%を解説します。",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/ja/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1498,7 +1498,7 @@
     "title": "AI 代码审查 2026：工具排名（CodeRabbit、Greptile、Snyk）与提示框架",
     "excerpt": "CodeRabbit、Greptile、Snyk、Qodo对比：价格、免费版、自托管、Bitbucket支持，以及厂商自测的44–82%缺陷检出率。",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/zh/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1507,7 +1507,7 @@
     "title": "Revisión de Código con IA 2026: Ranking de Herramientas (CodeRabbit, Greptile, Snyk) + Framework de Prompts",
     "excerpt": "CodeRabbit vs Greptile vs Snyk vs Qodo: precios, planes gratuitos, autohospedaje, Bitbucket y detección de bugs del 44–82 % según los proveedores.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/es/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1516,7 +1516,7 @@
     "title": "Revisão de Código com IA 2026: Melhores Ferramentas (CodeRabbit, Greptile, Snyk) + Framework de Prompts",
     "excerpt": "CodeRabbit vs Greptile vs Snyk vs Qodo: preços, planos gratuitos, auto-hospedagem, Bitbucket e taxas de detecção de 44–82% (dados dos fornecedores).",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/pt/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1525,7 +1525,7 @@
     "title": "مراجعة الكود بالذكاء الاصطناعي ⁨2026⁩: أفضل الأدوات مرتبة (⁨CodeRabbit⁩، ⁨Greptile⁩، ⁨Snyk⁩) + إطار التعليمات",
     "excerpt": "مقارنة ⁨CodeRabbit⁩ و⁨Greptile⁩ و⁨Snyk⁩ و⁨Qodo⁩: الأسعار والخطط المجانية والاستضافة الذاتية ومعدلات اكتشاف ⁨44–82%⁩ من المزوِّد.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/ar/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1534,7 +1534,7 @@
     "title": "AI 코드 리뷰 2026: 최고 도구 순위 (CodeRabbit, Greptile, Snyk) + 프롬프트 프레임워크",
     "excerpt": "CodeRabbit, Greptile, Snyk, Qodo 비교: 가격, 무료 플랜, 자체 호스팅, Bitbucket 지원, 벤더 보고 버그 탐지율 44–82%.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/ko/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -5591,81 +5591,81 @@
   {
     "lang": "en",
     "title": "Prompt Governance in Production: Roles, Review Gates, and Deployment Rules",
-    "excerpt": "Prompt governance best practices for production: 3 roles, 3 review gates, rollback, audit trails and tool options. Mapped to NIST AI RMF and EU AI Act.",
+    "excerpt": "Prompt governance for production: 3 roles, 3 review gates, rollback, audit trail and platform options, with pointers to NIST AI RMF and the EU AI Act.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/prompt-engineering/prompt-governance-in-production",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "de",
     "title": "Prompt-Governance in Produktion: Rollen, Review-Gates und Deployment-Regeln",
-    "excerpt": "Prompt-Governance in Produktion: 3 Rollen, 3 Review-Gates, Rollback, Audit-Trail und Tools. Orientiert an NIST AI RMF und EU AI Act.",
+    "excerpt": "Prompt-Governance in Produktion: 3 Rollen, 3 Review-Gates, Rollback, Audit-Trail und Plattformen, mit Hinweisen zu NIST AI RMF und EU AI Act.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/de/prompt-engineering/prompt-governance-in-production",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "fr",
     "title": "Gouvernance des prompts en production : rôles, gates de révision et règles de déploiement",
-    "excerpt": "Gouvernance des prompts en production : 3 rôles, 3 gates de révision, rollback, piste d'audit et outils. Reliée au NIST AI RMF et à l'EU AI Act.",
+    "excerpt": "Gouvernance des prompts en production : 3 rôles, 3 gates de revue, rollback, piste d'audit et plateformes, avec des repères sur le NIST AI RMF et l'AI Act.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/fr/prompt-engineering/prompt-governance-in-production",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ja",
     "title": "本番環境のPromptガバナンス：役割、レビューゲート、デプロイルール",
-    "excerpt": "本番Promptガバナンスの実践：3つの役割、3つのレビューゲート、ロールバック、監査証跡、ツール選び。NIST AI RMFとEU AI Actに対応づけて解説。",
+    "excerpt": "本番Promptガバナンスの実践：3つの役割、3つのレビューゲート、ロールバック、監査証跡、プラットフォーム選び。NIST AI RMFとEU AI Actへの参照付き。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/ja/prompt-engineering/prompt-governance-in-production",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "zh",
     "title": "生产环境中的Prompt治理：角色、审查门控与部署规则",
-    "excerpt": "生产环境Prompt治理最佳实践：3个角色、3道审查门控、回滚、审计记录与工具选型，并对照NIST AI RMF和EU AI Act。",
+    "excerpt": "生产环境Prompt治理实践：3个角色、3道审查门控、回滚流程、审计记录与平台选择，并附NIST AI RMF和欧盟AI法案的参考说明与链接。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/zh/prompt-engineering/prompt-governance-in-production",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "es",
     "title": "Gobernanza de prompts en producción: roles, gates de revisión y reglas de despliegue",
-    "excerpt": "Gobernanza de prompts en producción: 3 roles, 3 gates de revisión, rollback, auditoría y herramientas. Alineada con NIST AI RMF y EU AI Act.",
+    "excerpt": "Gobernanza de prompts en producción: 3 roles, 3 gates de revisión, rollback, auditoría y plataformas, con referencias a NIST AI RMF y a la Ley de IA.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/es/prompt-engineering/prompt-governance-in-production",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "pt",
     "title": "Governança de prompts em produção: papéis, gates de revisão e regras de implantação",
-    "excerpt": "Governança de prompts: 3 papéis, 3 gates de revisão, rollback, trilha de auditoria e ferramentas. Mapeado para NIST AI RMF e EU AI Act.",
+    "excerpt": "Governança de prompts em produção: 3 papéis, 3 gates de revisão, rollback, auditoria e plataformas, com referências ao NIST AI RMF e à Lei de IA da UE.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/pt/prompt-engineering/prompt-governance-in-production",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ar",
     "title": "حوكمة التعليمات في بيئة الإنتاج: الأدوار وبوابات المراجعة وقواعد النشر",
-    "excerpt": "أفضل ممارسات حوكمة التعليمات في الإنتاج: 3 أدوار و3 بوابات مراجعة وتراجع وسجلات تدقيق وأدوات. مواءمة مع NIST AI RMF وقانون الذكاء الاصطناعي الأوروبي.",
+    "excerpt": "حوكمة التعليمات في الإنتاج: 3 أدوار و3 بوابات مراجعة والتراجع وسجل التدقيق والمنصات، مع إشارات إلى NIST AI RMF وقانون الذكاء الاصطناعي الأوروبي.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/ar/prompt-engineering/prompt-governance-in-production",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ko",
     "title": "프로덕션 프롬프트 거버넌스: 역할, 검토 게이트, 배포 규칙",
-    "excerpt": "프로덕션 프롬프트 거버넌스: 3개 역할, 3개 검토 게이트, 롤백, 감사 추적, 도구 선택. NIST AI RMF 및 EU AI Act 연계.",
+    "excerpt": "프로덕션 프롬프트 거버넌스: 3개 역할, 3개 검토 게이트, 롤백, 감사 추적, 플랫폼 선택. NIST AI RMF와 EU AI Act 참고 정보 포함.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-22",
     "url": "/ko/prompt-engineering/prompt-governance-in-production",
     "cluster": "prompt-engineering"
   },
@@ -22924,8 +22924,8 @@
   },
   {
     "lang": "en",
-    "title": "Local LLM Apps & Software Directory: 520 Tools for Running AI Locally",
-    "excerpt": "Compare 520 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
+    "title": "Local LLM Apps & Software Directory: 528 Tools for Running AI Locally",
+    "excerpt": "Compare 528 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/directory",
@@ -22933,8 +22933,8 @@
   },
   {
     "lang": "de",
-    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 520 Apps zum lokalen Ausführen",
-    "excerpt": "Lokale KI Software im Vergleich: 520 LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
+    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 528 Apps zum lokalen Ausführen",
+    "excerpt": "Lokale KI Software im Vergleich: 528 LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/de/directory",
@@ -22942,8 +22942,8 @@
   },
   {
     "lang": "fr",
-    "title": "Répertoire des logiciels et outils LLM locaux : 520 apps pour exécuter l'IA en local",
-    "excerpt": "Comparez 520 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
+    "title": "Répertoire des logiciels et outils LLM locaux : 528 apps pour exécuter l'IA en local",
+    "excerpt": "Comparez 528 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/fr/directory",
@@ -22951,8 +22951,8 @@
   },
   {
     "lang": "ja",
-    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす520のアプリ＆ツール",
-    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを520件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
+    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす528のアプリ＆ツール",
+    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを528件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/ja/directory",
@@ -22960,8 +22960,8 @@
   },
   {
     "lang": "zh",
-    "title": "本地AI工具与LLM应用目录：520款软件，在本地运行AI",
-    "excerpt": "想知道本地AI有哪些工具？对比520款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。",
+    "title": "本地AI工具与LLM应用目录：528款软件，在本地运行AI",
+    "excerpt": "想知道本地AI有哪些工具？对比528款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/zh/directory",
@@ -22969,8 +22969,8 @@
   },
   {
     "lang": "es",
-    "title": "Directorio de herramientas y software de LLM local: 520 apps para ejecutar IA en local",
-    "excerpt": "Compara 520 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
+    "title": "Directorio de herramientas y software de LLM local: 528 apps para ejecutar IA en local",
+    "excerpt": "Compara 528 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/es/directory",
@@ -22978,8 +22978,8 @@
   },
   {
     "lang": "pt",
-    "title": "O diretório completo de software de IA e LLM local: 520 apps e ferramentas para executar IA localmente",
-    "excerpt": "Explore 520 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
+    "title": "O diretório completo de software de IA e LLM local: 528 apps e ferramentas para executar IA localmente",
+    "excerpt": "Explore 528 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/pt/directory",
@@ -22987,8 +22987,8 @@
   },
   {
     "lang": "ar",
-    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 520 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً",
-    "excerpt": "تصفّح 520 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
+    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 528 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً",
+    "excerpt": "تصفّح 528 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/ar/directory",
@@ -22996,8 +22996,8 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 520개 앱과 도구",
-    "excerpt": "로컬 LLM 프로그램과 로컬 AI 앱 520개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.",
+    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 528개 앱과 도구",
+    "excerpt": "로컬 LLM 프로그램과 로컬 AI 앱 528개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/ko/directory",
@@ -34021,6 +34021,87 @@
   },
   {
     "lang": "en",
+    "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
+    "excerpt": "VoxtMini is a free Mac voice input app with local-first MLX models, Apache-2.0 source and optional remote services. Sources checked, not hands-on tested.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/power-local-llm/voxtmini-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "VoxtMini Test: Kostenlose Spracheingabe für den Mac mit lokalen Modellen",
+    "excerpt": "VoxtMini ist eine kostenlose Spracheingabe-App für den Mac mit lokalen MLX-Modellen, Apache-2.0-Quellcode und optionalen Remote-Diensten. Quellen geprüft.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/de/power-local-llm/voxtmini-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de VoxtMini : saisie vocale gratuite pour Mac avec modèles locaux",
+    "excerpt": "VoxtMini est une appli gratuite de saisie vocale pour Mac avec modèles MLX locaux, code Apache-2.0 et services distants facultatifs. Sources vérifiées.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/fr/power-local-llm/voxtmini-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "VoxtMiniレビュー：ローカルモデルで動くMac向け無料音声入力",
+    "excerpt": "VoxtMiniはローカル優先のMLXモデルとApache-2.0ソースを備えたMac向け無料音声入力アプリで、リモートサービスは任意です。出典を確認済みで、実機テストはしていません。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ja/power-local-llm/voxtmini-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "VoxtMini 评测：使用本地模型的 Mac 免费语音输入",
+    "excerpt": "VoxtMini 是免费的 Mac 语音输入应用，默认使用 MLX 本地模型，源码为 Apache-2.0，远程服务可选。已核对来源，未做实机测试。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/zh/power-local-llm/voxtmini-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de VoxtMini: entrada de voz gratuita para Mac con modelos locales",
+    "excerpt": "VoxtMini es una app gratuita de entrada de voz para Mac con modelos MLX locales, código Apache-2.0 y servicios remotos opcionales. Fuentes revisadas.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/es/power-local-llm/voxtmini-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do VoxtMini: entrada de voz grátis para Mac com modelos locais",
+    "excerpt": "O VoxtMini é um app gratuito de entrada de voz para Mac com modelos MLX locais, código Apache-2.0 e serviços remotos opcionais. Fontes verificadas.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/pt/power-local-llm/voxtmini-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة VoxtMini: إدخال صوتي مجاني لماك بنماذج محلية",
+    "excerpt": "VoxtMini تطبيق مجاني للإدخال الصوتي على ماك بنماذج MLX محلية أولًا وشيفرة Apache-2.0 وخدمات بعيدة اختيارية. تم التحقق من المصادر دون اختبار عملي.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ar/power-local-llm/voxtmini-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "VoxtMini 리뷰: 로컬 모델을 쓰는 Mac용 무료 음성 입력",
+    "excerpt": "VoxtMini는 로컬 우선 MLX 모델과 Apache-2.0 소스를 갖춘 Mac용 무료 음성 입력 앱이며 원격 서비스는 선택입니다. 출처 확인, 직접 테스트 없음.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ko/power-local-llm/voxtmini-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Jarvis (Mac) Review: Offline Voice AI for macOS",
     "excerpt": "Jarvis (Mac) review: an indie macOS app running Whisper STT, local Llama 3.2 3B, and Kokoro TTS on Apple Metal. Requirements and who it fits.",
     "publishDate": "2026-09-04",
@@ -35237,7 +35318,7 @@
   {
     "lang": "en",
     "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-    "excerpt": "Compare 75 local voice tools side by side: text-to-speech, speech-to-text and real-time voice agents. Licenses, platforms, CPU use, API servers, voice cloning and more, from official project documentation.",
+    "excerpt": "Compare 78 local voice tools side by side: text-to-speech, speech-to-text and real-time voice agents. Licenses, platforms, CPU use, API servers, voice cloning and more, from official project documentation.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-11",
     "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -35246,7 +35327,7 @@
   {
     "lang": "de",
     "title": "Lokale Sprach- und Audio-Werkzeuge im Vergleich (2026): Text-zu-Sprache, Sprache-zu-Text und Sprachagenten",
-    "excerpt": "Vergleich von 75 lokalen Sprach-Werkzeugen: Text-zu-Sprache, Sprache-zu-Text und Echtzeit-Sprachagenten. Lizenzen, Plattformen, CPU-Nutzung, API-Server, Stimmklonen und mehr.",
+    "excerpt": "Vergleich von 78 lokalen Sprach-Werkzeugen: Text-zu-Sprache, Sprache-zu-Text und Echtzeit-Sprachagenten. Lizenzen, Plattformen, CPU-Nutzung, API-Server, Stimmklonen und mehr.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/local-llm-voice-audio-compared",
@@ -35255,7 +35336,7 @@
   {
     "lang": "fr",
     "title": "Outils vocaux locaux comparés (2026) : synthèse vocale, transcription et agents vocaux",
-    "excerpt": "Comparez 75 outils vocaux locaux : synthèse vocale, transcription et agents vocaux en temps réel. Licences, plateformes, usage CPU, serveurs API, clonage de voix, d'après la documentation officielle.",
+    "excerpt": "Comparez 78 outils vocaux locaux : synthèse vocale, transcription et agents vocaux en temps réel. Licences, plateformes, usage CPU, serveurs API, clonage de voix, d'après la documentation officielle.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/local-llm-voice-audio-compared",
@@ -35264,7 +35345,7 @@
   {
     "lang": "ja",
     "title": "ローカル音声・スピーチツール比較(2026):音声合成・音声認識・ボイスエージェント",
-    "excerpt": "ローカル音声ツール75種を並べて比較:音声合成、音声認識、リアルタイム・ボイスエージェント。ライセンス、対応プラットフォーム、CPU利用、APIサーバー、ボイスクローンなどを公式ドキュメントから整理。",
+    "excerpt": "ローカル音声ツール78種を並べて比較:音声合成、音声認識、リアルタイム・ボイスエージェント。ライセンス、対応プラットフォーム、CPU利用、APIサーバー、ボイスクローンなどを公式ドキュメントから整理。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/local-llm-voice-audio-compared",
@@ -35273,7 +35354,7 @@
   {
     "lang": "zh",
     "title": "本地语音工具对比(2026):语音合成、语音转文字与语音助手",
-    "excerpt": "并排对比75款本地语音工具:语音合成、语音转文字和实时语音助手。涵盖许可证、平台、CPU运行、API服务器、声音克隆等,均来自官方项目文档。",
+    "excerpt": "并排对比78款本地语音工具:语音合成、语音转文字和实时语音助手。涵盖许可证、平台、CPU运行、API服务器、声音克隆等,均来自官方项目文档。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/local-llm-voice-audio-compared",
@@ -35282,7 +35363,7 @@
   {
     "lang": "es",
     "title": "Herramientas locales de voz y habla comparadas (2026): texto a voz, voz a texto y agentes de voz",
-    "excerpt": "Compara 75 herramientas de voz locales: texto a voz, voz a texto y agentes de voz en tiempo real. Licencias, plataformas, uso de CPU, servidores API y clonación de voz, según la documentación oficial.",
+    "excerpt": "Compara 78 herramientas de voz locales: texto a voz, voz a texto y agentes de voz en tiempo real. Licencias, plataformas, uso de CPU, servidores API y clonación de voz, según la documentación oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/local-llm-voice-audio-compared",
@@ -35291,7 +35372,7 @@
   {
     "lang": "pt",
     "title": "Ferramentas locais de voz e fala comparadas (2026): síntese de voz, transcrição e agentes de voz",
-    "excerpt": "Compare 75 ferramentas locais de voz lado a lado: síntese de voz, transcrição e agentes de voz em tempo real. Licenças, plataformas, uso de CPU, servidores de API, clonagem de voz e mais, segundo a documentação oficial.",
+    "excerpt": "Compare 78 ferramentas locais de voz lado a lado: síntese de voz, transcrição e agentes de voz em tempo real. Licenças, plataformas, uso de CPU, servidores de API, clonagem de voz e mais, segundo a documentação oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/local-llm-voice-audio-compared",
@@ -35300,7 +35381,7 @@
   {
     "lang": "ar",
     "title": "مقارنة أدوات الصوت والكلام المحلية (2026): تحويل النص إلى كلام، وتحويل الكلام إلى نص، والوكلاء الصوتيون",
-    "excerpt": "قارن 75 أداة صوت محلية جنبًا إلى جنب: تحويل النص إلى كلام، وتحويل الكلام إلى نص، والوكلاء الصوتيون الفوريون. التراخيص والمنصات واستخدام CPU وخوادم API واستنساخ الصوت وغيرها، من وثائق المشاريع الرسمية.",
+    "excerpt": "قارن 78 أداة صوت محلية جنبًا إلى جنب: تحويل النص إلى كلام، وتحويل الكلام إلى نص، والوكلاء الصوتيون الفوريون. التراخيص والمنصات واستخدام CPU وخوادم API واستنساخ الصوت وغيرها، من وثائق المشاريع الرسمية.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/local-llm-voice-audio-compared",
@@ -35309,7 +35390,7 @@
   {
     "lang": "ko",
     "title": "로컬 음성·음성 인식 도구 비교(2026): 음성 합성, 음성 인식, 음성 에이전트",
-    "excerpt": "로컬 음성 도구 75개를 나란히 비교합니다: 음성 합성, 음성 인식, 실시간 음성 에이전트. 라이선스, 플랫폼, CPU 사용, API 서버, 음성 복제 등을 공식 문서 기준으로 정리했습니다.",
+    "excerpt": "로컬 음성 도구 78개를 나란히 비교합니다: 음성 합성, 음성 인식, 실시간 음성 에이전트. 라이선스, 플랫폼, CPU 사용, API 서버, 음성 복제 등을 공식 문서 기준으로 정리했습니다.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/local-llm-voice-audio-compared",
@@ -35318,7 +35399,7 @@
   {
     "lang": "en",
     "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
-    "excerpt": "Compare 50 local image tools side by side: image and video generation (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI and more) and vision and OCR models. Licenses, platforms, inpainting, extensions, API and more, from official documentation.",
+    "excerpt": "Compare 51 local image tools side by side: image and video generation (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI and more) and vision and OCR models. Licenses, platforms, inpainting, extensions, API and more, from official documentation.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/power-local-llm/local-llm-images-video-compared",
@@ -35327,7 +35408,7 @@
   {
     "lang": "de",
     "title": "Lokale Bild-, Video- und Vision-Tools im Vergleich (2026): Generierung, Vision und OCR",
-    "excerpt": "Vergleich von 50 lokalen Bild-Tools: Bild- und Videogenerierung (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI u. a.) sowie Vision- und OCR-Modelle. Lizenzen, Plattformen, Inpainting, Erweiterungen, API laut offizieller Dokumentation.",
+    "excerpt": "Vergleich von 51 lokalen Bild-Tools: Bild- und Videogenerierung (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI u. a.) sowie Vision- und OCR-Modelle. Lizenzen, Plattformen, Inpainting, Erweiterungen, API laut offizieller Dokumentation.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/de/power-local-llm/local-llm-images-video-compared",
@@ -35336,7 +35417,7 @@
   {
     "lang": "fr",
     "title": "Outils locaux d'image, de vidéo et de vision : comparatif (2026) — génération, vision et OCR",
-    "excerpt": "Comparez 50 outils d'image locaux : génération d'images et de vidéos (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI…) et modèles de vision et OCR. Licences, plateformes, inpainting, extensions, API, d'après la documentation officielle.",
+    "excerpt": "Comparez 51 outils d'image locaux : génération d'images et de vidéos (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI…) et modèles de vision et OCR. Licences, plateformes, inpainting, extensions, API, d'après la documentation officielle.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/fr/power-local-llm/local-llm-images-video-compared",
@@ -35345,7 +35426,7 @@
   {
     "lang": "ja",
     "title": "ローカル画像・動画・ビジョンツール比較(2026):生成、ビジョン、OCR",
-    "excerpt": "ローカル画像ツール50種を比較:画像・動画生成(AUTOMATIC1111、ComfyUI、Fooocus、InvokeAIなど)とビジョン・OCRモデル。ライセンス、対応OS、インペイント、拡張機能、APIなどを公式ドキュメントから整理。",
+    "excerpt": "ローカル画像ツール51種を比較:画像・動画生成(AUTOMATIC1111、ComfyUI、Fooocus、InvokeAIなど)とビジョン・OCRモデル。ライセンス、対応OS、インペイント、拡張機能、APIなどを公式ドキュメントから整理。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ja/power-local-llm/local-llm-images-video-compared",
@@ -35354,7 +35435,7 @@
   {
     "lang": "zh",
     "title": "本地图像、视频与视觉工具对比(2026):生成、视觉与OCR",
-    "excerpt": "并排对比50款本地图像工具:图像与视频生成(AUTOMATIC1111、ComfyUI、Fooocus、InvokeAI等)以及视觉与OCR模型。许可证、平台、局部重绘、扩展、API等,均来自官方文档。",
+    "excerpt": "并排对比51款本地图像工具:图像与视频生成(AUTOMATIC1111、ComfyUI、Fooocus、InvokeAI等)以及视觉与OCR模型。许可证、平台、局部重绘、扩展、API等,均来自官方文档。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/zh/power-local-llm/local-llm-images-video-compared",
@@ -35363,7 +35444,7 @@
   {
     "lang": "es",
     "title": "Herramientas locales de imagen, vídeo y visión comparadas (2026): generación, visión y OCR",
-    "excerpt": "Compara 50 herramientas locales de imagen: generación de imagen y vídeo (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI…) y modelos de visión y OCR. Licencias, plataformas y API, según la documentación oficial.",
+    "excerpt": "Compara 51 herramientas locales de imagen: generación de imagen y vídeo (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI…) y modelos de visión y OCR. Licencias, plataformas y API, según la documentación oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/es/power-local-llm/local-llm-images-video-compared",
@@ -35372,7 +35453,7 @@
   {
     "lang": "pt",
     "title": "Ferramentas locais de imagem, vídeo e visão comparadas (2026): geração, visão e OCR",
-    "excerpt": "Compare 50 ferramentas locais de imagem: geração de imagem e vídeo (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI e outras) e modelos de visão e OCR. Licenças, plataformas, inpainting, extensões e API, segundo a documentação oficial.",
+    "excerpt": "Compare 51 ferramentas locais de imagem: geração de imagem e vídeo (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI e outras) e modelos de visão e OCR. Licenças, plataformas, inpainting, extensões e API, segundo a documentação oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/pt/power-local-llm/local-llm-images-video-compared",
@@ -35381,7 +35462,7 @@
   {
     "lang": "ar",
     "title": "مقارنة أدوات الصور والفيديو والرؤية المحلية (2026): التوليد والرؤية وOCR",
-    "excerpt": "قارن 50 أداة صور محلية جنبًا إلى جنب: توليد الصور والفيديو (AUTOMATIC1111 وComfyUI وFooocus وInvokeAI وغيرها) ونماذج الرؤية وOCR. التراخيص والمنصات والطلاء الداخلي والإضافات وواجهة API، من الوثائق الرسمية.",
+    "excerpt": "قارن 51 أداة صور محلية جنبًا إلى جنب: توليد الصور والفيديو (AUTOMATIC1111 وComfyUI وFooocus وInvokeAI وغيرها) ونماذج الرؤية وOCR. التراخيص والمنصات والطلاء الداخلي والإضافات وواجهة API، من الوثائق الرسمية.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ar/power-local-llm/local-llm-images-video-compared",
@@ -35390,7 +35471,7 @@
   {
     "lang": "ko",
     "title": "로컬 이미지·영상·비전 도구 비교(2026): 생성, 비전, OCR",
-    "excerpt": "로컬 이미지 도구 50개를 나란히 비교합니다: 이미지·영상 생성(AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI 등)과 비전·OCR 모델. 라이선스, 플랫폼, 인페인팅, 확장, API를 공식 문서 기준으로 정리했습니다.",
+    "excerpt": "로컬 이미지 도구 51개를 나란히 비교합니다: 이미지·영상 생성(AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI 등)과 비전·OCR 모델. 라이선스, 플랫폼, 인페인팅, 확장, API를 공식 문서 기준으로 정리했습니다.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ko/power-local-llm/local-llm-images-video-compared",
@@ -35480,7 +35561,7 @@
   {
     "lang": "en",
     "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
-    "excerpt": "Compare 108 local knowledge and retrieval tools side by side: RAG frameworks, document chat, vector databases (Chroma, Milvus, Qdrant, Weaviate), notes plugins and search. Licenses, local LLM support, Docker, API, from official docs.",
+    "excerpt": "Compare 110 local knowledge and retrieval tools side by side: RAG frameworks, document chat, vector databases (Chroma, Milvus, Qdrant, Weaviate), notes plugins and search. Licenses, local LLM support, Docker, API, from official docs.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35489,7 +35570,7 @@
   {
     "lang": "de",
     "title": "Lokale Wissens- und Retrieval-Tools im Vergleich (2026): RAG, Dokumenten-Chat, Vektordatenbanken, Notizen und Suche",
-    "excerpt": "108 lokale Retrieval-Tools im Vergleich: RAG-Frameworks, Dokumenten-Chat, Vektordatenbanken, Notiz-Plugins und Suche. Lizenzen, lokale LLMs, Docker, API — aus offiziellen Docs.",
+    "excerpt": "110 lokale Retrieval-Tools im Vergleich: RAG-Frameworks, Dokumenten-Chat, Vektordatenbanken, Notiz-Plugins und Suche. Lizenzen, lokale LLMs, Docker, API — aus offiziellen Docs.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/de/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35498,7 +35579,7 @@
   {
     "lang": "fr",
     "title": "Outils locaux de connaissance et de recherche comparés (2026) : RAG, chat avec documents, bases vectorielles, notes et recherche",
-    "excerpt": "Comparez 108 outils locaux de connaissance et de recherche : frameworks RAG, chat de documents, bases vectorielles (Chroma, Milvus, Qdrant, Weaviate), plugins de notes et recherche. Licences, LLM locaux, Docker, API, d'après la documentation officielle.",
+    "excerpt": "Comparez 110 outils locaux de connaissance et de recherche : frameworks RAG, chat de documents, bases vectorielles (Chroma, Milvus, Qdrant, Weaviate), plugins de notes et recherche. Licences, LLM locaux, Docker, API, d'après la documentation officielle.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/fr/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35507,7 +35588,7 @@
   {
     "lang": "ja",
     "title": "ローカル知識・検索ツール比較(2026):RAG、ドキュメントチャット、ベクトルデータベース、ノート、検索",
-    "excerpt": "ローカルの知識・検索ツール108種を比較:RAGフレームワーク、ドキュメントチャット、ベクトルDB(Chroma、Milvus、Qdrant、Weaviate)、ノートプラグイン、検索。ライセンス、ローカルLLM対応、Docker、APIを公式ドキュメントから整理。",
+    "excerpt": "ローカルの知識・検索ツール110種を比較:RAGフレームワーク、ドキュメントチャット、ベクトルDB(Chroma、Milvus、Qdrant、Weaviate)、ノートプラグイン、検索。ライセンス、ローカルLLM対応、Docker、APIを公式ドキュメントから整理。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ja/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35516,7 +35597,7 @@
   {
     "lang": "zh",
     "title": "本地知识与检索工具对比(2026):RAG、文档对话、向量数据库、笔记与搜索",
-    "excerpt": "并排对比108款本地知识与检索工具:RAG框架、文档对话、向量数据库(Chroma、Milvus、Qdrant、Weaviate)、笔记插件与搜索。许可证、本地LLM支持、Docker、API,均取自官方文档。",
+    "excerpt": "并排对比110款本地知识与检索工具:RAG框架、文档对话、向量数据库(Chroma、Milvus、Qdrant、Weaviate)、笔记插件与搜索。许可证、本地LLM支持、Docker、API,均取自官方文档。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/zh/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35525,7 +35606,7 @@
   {
     "lang": "es",
     "title": "Herramientas locales de conocimiento y recuperación comparadas (2026): RAG, chat con documentos, bases de datos vectoriales, notas y búsqueda",
-    "excerpt": "Compara 108 herramientas locales de conocimiento y recuperación: frameworks RAG, chat con documentos, bases de datos vectoriales (Chroma, Milvus, Qdrant, Weaviate), plugins de notas y búsqueda. Licencias, LLM locales, Docker y API, según la documentación oficial.",
+    "excerpt": "Compara 110 herramientas locales de conocimiento y recuperación: frameworks RAG, chat con documentos, bases de datos vectoriales (Chroma, Milvus, Qdrant, Weaviate), plugins de notas y búsqueda. Licencias, LLM locales, Docker y API, según la documentación oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/es/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35534,7 +35615,7 @@
   {
     "lang": "pt",
     "title": "Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, chat com documentos, bancos de dados vetoriais, notas e busca",
-    "excerpt": "Compare 108 ferramentas locais de conhecimento e recuperação: frameworks RAG, chat com documentos, bancos vetoriais (Chroma, Milvus, Qdrant, Weaviate), plugins de notas e busca. Licenças, LLMs locais, Docker e API, segundo a documentação oficial.",
+    "excerpt": "Compare 110 ferramentas locais de conhecimento e recuperação: frameworks RAG, chat com documentos, bancos vetoriais (Chroma, Milvus, Qdrant, Weaviate), plugins de notas e busca. Licenças, LLMs locais, Docker e API, segundo a documentação oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/pt/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35543,7 +35624,7 @@
   {
     "lang": "ar",
     "title": "مقارنة أدوات المعرفة والاسترجاع المحلية (2026): RAG ومحادثة المستندات وقواعد البيانات المتجهية والملاحظات والبحث",
-    "excerpt": "قارن 108 أداة معرفة واسترجاع محلية: أطر RAG ومحادثة المستندات وقواعد البيانات المتجهية (Chroma وMilvus وQdrant وWeaviate) وإضافات الملاحظات والبحث. التراخيص ودعم النماذج المحلية وDocker وAPI من الوثائق الرسمية.",
+    "excerpt": "قارن 110 أداة معرفة واسترجاع محلية: أطر RAG ومحادثة المستندات وقواعد البيانات المتجهية (Chroma وMilvus وQdrant وWeaviate) وإضافات الملاحظات والبحث. التراخيص ودعم النماذج المحلية وDocker وAPI من الوثائق الرسمية.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ar/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35552,7 +35633,7 @@
   {
     "lang": "ko",
     "title": "로컬 지식·검색 도구 비교(2026): RAG, 문서 채팅, 벡터 데이터베이스, 노트, 검색",
-    "excerpt": "로컬 지식·검색 도구 108개 비교: RAG 프레임워크, 문서 채팅, 벡터 DB(Chroma, Milvus, Qdrant, Weaviate), 노트 플러그인, 검색. 라이선스, 로컬 LLM, Docker, API를 공식 문서 기준으로 정리했습니다.",
+    "excerpt": "로컬 지식·검색 도구 110개 비교: RAG 프레임워크, 문서 채팅, 벡터 DB(Chroma, Milvus, Qdrant, Weaviate), 노트 플러그인, 검색. 라이선스, 로컬 LLM, Docker, API를 공식 문서 기준으로 정리했습니다.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ko/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35642,7 +35723,7 @@
   {
     "lang": "en",
     "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-    "excerpt": "Compare 174 local chat apps and AI assistants side by side: desktop apps (LM Studio, Jan, GPT4All), phone apps, self-hosted web UIs (Open WebUI, LibreChat), assistants and roleplay tools. Licenses, MCP, Ollama, offline use, from official docs.",
+    "excerpt": "Compare 176 local chat apps and AI assistants side by side: desktop apps (LM Studio, Jan, GPT4All), phone apps, self-hosted web UIs (Open WebUI, LibreChat), assistants and roleplay tools. Licenses, MCP, Ollama, offline use, from official docs.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -35660,7 +35741,7 @@
   {
     "lang": "fr",
     "title": "Applications de chat IA locales et assistants : comparatif (2026) — bureau, mobile, auto-hébergé, assistants et jeu de rôle",
-    "excerpt": "Comparez 174 applications de chat IA locales et assistants : applications de bureau (LM Studio, Jan, GPT4All), mobiles, interfaces web auto-hébergées (Open WebUI, LibreChat), assistants et jeu de rôle. Licences, MCP, Ollama, hors ligne, d'après les docs officielles.",
+    "excerpt": "Comparez 176 applications de chat IA locales et assistants : applications de bureau (LM Studio, Jan, GPT4All), mobiles, interfaces web auto-hébergées (Open WebUI, LibreChat), assistants et jeu de rôle. Licences, MCP, Ollama, hors ligne, d'après les docs officielles.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/fr/power-local-llm/local-llm-chat-assistants-compared",
@@ -35669,7 +35750,7 @@
   {
     "lang": "ja",
     "title": "ローカルチャットアプリとAIアシスタント比較(2026):デスクトップ、モバイル、セルフホスト、アシスタント、ロールプレイ",
-    "excerpt": "ローカルチャットアプリとAIアシスタント174種を並べて比較:デスクトップ(LM Studio、Jan、GPT4All)、スマホ、セルフホストWeb UI(Open WebUI、LibreChat)、アシスタント、ロールプレイ。公式ドキュメントに基づくライセンス、MCP、Ollama、オフライン対応。",
+    "excerpt": "ローカルチャットアプリとAIアシスタント176種を並べて比較:デスクトップ(LM Studio、Jan、GPT4All)、スマホ、セルフホストWeb UI(Open WebUI、LibreChat)、アシスタント、ロールプレイ。公式ドキュメントに基づくライセンス、MCP、Ollama、オフライン対応。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ja/power-local-llm/local-llm-chat-assistants-compared",
@@ -35678,7 +35759,7 @@
   {
     "lang": "zh",
     "title": "本地聊天应用与助手对比(2026):桌面、手机、自托管、助手与角色扮演",
-    "excerpt": "并排对比174款本地聊天应用与AI助手:桌面应用(LM Studio、Jan、GPT4All)、手机应用、自托管网页界面(Open WebUI、LibreChat)、助手与角色扮演工具。许可证、MCP、Ollama、离线使用,均取自官方文档。",
+    "excerpt": "并排对比176款本地聊天应用与AI助手:桌面应用(LM Studio、Jan、GPT4All)、手机应用、自托管网页界面(Open WebUI、LibreChat)、助手与角色扮演工具。许可证、MCP、Ollama、离线使用,均取自官方文档。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/zh/power-local-llm/local-llm-chat-assistants-compared",
@@ -35687,7 +35768,7 @@
   {
     "lang": "es",
     "title": "Apps de chat y asistentes locales, comparados (2026): escritorio, móvil, autoalojados, asistentes y rol",
-    "excerpt": "Compara 174 apps de chat y asistentes de IA locales: escritorio (LM Studio, Jan, GPT4All), móvil, interfaces web autoalojadas (Open WebUI, LibreChat), asistentes y rol. Licencias, MCP, Ollama y uso offline, según la documentación oficial.",
+    "excerpt": "Compara 176 apps de chat y asistentes de IA locales: escritorio (LM Studio, Jan, GPT4All), móvil, interfaces web autoalojadas (Open WebUI, LibreChat), asistentes y rol. Licencias, MCP, Ollama y uso offline, según la documentación oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/es/power-local-llm/local-llm-chat-assistants-compared",
@@ -35696,7 +35777,7 @@
   {
     "lang": "pt",
     "title": "Apps de chat locais e assistentes comparados (2026): desktop, celular, self-hosted, assistentes e roleplay",
-    "excerpt": "Compare 174 apps de chat locais e assistentes de IA lado a lado: apps de desktop (LM Studio, Jan, GPT4All), apps de celular, interfaces web self-hosted (Open WebUI, LibreChat), assistentes e roleplay. Licenças, MCP, Ollama e uso offline, segundo a documentação oficial.",
+    "excerpt": "Compare 176 apps de chat locais e assistentes de IA lado a lado: apps de desktop (LM Studio, Jan, GPT4All), apps de celular, interfaces web self-hosted (Open WebUI, LibreChat), assistentes e roleplay. Licenças, MCP, Ollama e uso offline, segundo a documentação oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/pt/power-local-llm/local-llm-chat-assistants-compared",
@@ -35705,7 +35786,7 @@
   {
     "lang": "ar",
     "title": "مقارنة تطبيقات الدردشة والمساعدات المحلية (2026): سطح المكتب والجوال والاستضافة الذاتية والمساعدات ولعب الأدوار",
-    "excerpt": "قارن 174 تطبيق دردشة محليًا ومساعد ذكاء اصطناعي: تطبيقات سطح المكتب (LM Studio وJan وGPT4All) وتطبيقات الهاتف وواجهات الويب المستضافة ذاتيًا (Open WebUI وLibreChat) والمساعدات وأدوات لعب الأدوار. التراخيص وMCP وOllama والعمل دون اتصال، من الوثائق الرسمية.",
+    "excerpt": "قارن 176 تطبيق دردشة محليًا ومساعد ذكاء اصطناعي: تطبيقات سطح المكتب (LM Studio وJan وGPT4All) وتطبيقات الهاتف وواجهات الويب المستضافة ذاتيًا (Open WebUI وLibreChat) والمساعدات وأدوات لعب الأدوار. التراخيص وMCP وOllama والعمل دون اتصال، من الوثائق الرسمية.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ar/power-local-llm/local-llm-chat-assistants-compared",
@@ -35714,7 +35795,7 @@
   {
     "lang": "ko",
     "title": "로컬 채팅 앱·AI 어시스턴트 비교(2026): 데스크톱, 모바일, 셀프 호스팅, 어시스턴트, 롤플레이",
-    "excerpt": "로컬 채팅 앱과 AI 어시스턴트 174개를 비교합니다: 데스크톱 앱(LM Studio, Jan, GPT4All), 휴대폰 앱, 셀프 호스팅 웹 UI(Open WebUI, LibreChat), 어시스턴트, 롤플레이 도구. 라이선스, MCP, Ollama, 오프라인 사용을 공식 문서 기준으로 정리했습니다.",
+    "excerpt": "로컬 채팅 앱과 AI 어시스턴트 176개를 비교합니다: 데스크톱 앱(LM Studio, Jan, GPT4All), 휴대폰 앱, 셀프 호스팅 웹 UI(Open WebUI, LibreChat), 어시스턴트, 롤플레이 도구. 라이선스, MCP, Ollama, 오프라인 사용을 공식 문서 기준으로 정리했습니다.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ko/power-local-llm/local-llm-chat-assistants-compared",
@@ -35723,7 +35804,7 @@
   {
     "lang": "en",
     "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-    "excerpt": "Compare 111 local coding and agent tools side by side: coding assistants (Cline, Continue, Aider, Tabby), agent frameworks (CrewAI, LangGraph, AutoGen), autonomous agents and workflow builders (n8n, Dify). Local LLMs, MCP, VS Code, from official docs.",
+    "excerpt": "Compare 112 local coding and agent tools side by side: coding assistants (Cline, Continue, Aider, Tabby), agent frameworks (CrewAI, LangGraph, AutoGen), autonomous agents and workflow builders (n8n, Dify). Local LLMs, MCP, VS Code, from official docs.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/power-local-llm/local-llm-code-development-compared",
@@ -35732,7 +35813,7 @@
   {
     "lang": "de",
     "title": "Lokale Coding-Assistenten, Agenten und Workflow-Tools im Vergleich (2026): IDE-Plugins, Agent-Frameworks und autonome Agenten",
-    "excerpt": "Vergleich von 111 lokalen Coding- und Agenten-Tools: Coding-Assistenten (Cline, Continue, Aider, Tabby), Agent-Frameworks (CrewAI, LangGraph, AutoGen), autonome Agenten und Workflow-Builder (n8n, Dify). Lokale LLMs, MCP, VS Code laut offizieller Doku.",
+    "excerpt": "Vergleich von 112 lokalen Coding- und Agenten-Tools: Coding-Assistenten (Cline, Continue, Aider, Tabby), Agent-Frameworks (CrewAI, LangGraph, AutoGen), autonome Agenten und Workflow-Builder (n8n, Dify). Lokale LLMs, MCP, VS Code laut offizieller Doku.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/local-llm-code-development-compared",
@@ -35741,7 +35822,7 @@
   {
     "lang": "fr",
     "title": "Assistants de code, agents et outils de workflow locaux : comparatif (2026) — plugins IDE, frameworks d'agents et agents autonomes",
-    "excerpt": "Comparez 111 outils locaux de code et d'agents : assistants (Cline, Continue, Aider, Tabby), frameworks d'agents (CrewAI, LangGraph, AutoGen), agents autonomes et constructeurs de workflows (n8n, Dify). LLM locaux, MCP, VS Code, d'après les docs officielles.",
+    "excerpt": "Comparez 112 outils locaux de code et d'agents : assistants (Cline, Continue, Aider, Tabby), frameworks d'agents (CrewAI, LangGraph, AutoGen), agents autonomes et constructeurs de workflows (n8n, Dify). LLM locaux, MCP, VS Code, d'après les docs officielles.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/local-llm-code-development-compared",
@@ -35750,7 +35831,7 @@
   {
     "lang": "ja",
     "title": "ローカルのコーディングアシスタント・エージェント・ワークフローツール比較(2026):IDEプラグイン、エージェントフレームワーク、自律型エージェント",
-    "excerpt": "ローカルのコーディング/エージェントツール111件を比較:コーディングアシスタント(Cline、Continue、Aider、Tabby)、エージェントフレームワーク(CrewAI、LangGraph、AutoGen)、自律型エージェント、ワークフロービルダー(n8n、Dify)。公式ドキュメントに基づく。",
+    "excerpt": "ローカルのコーディング/エージェントツール112件を比較:コーディングアシスタント(Cline、Continue、Aider、Tabby)、エージェントフレームワーク(CrewAI、LangGraph、AutoGen)、自律型エージェント、ワークフロービルダー(n8n、Dify)。公式ドキュメントに基づく。",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/local-llm-code-development-compared",
@@ -35759,7 +35840,7 @@
   {
     "lang": "zh",
     "title": "本地编程助手、智能体与工作流工具对比(2026):IDE插件、智能体框架与自主智能体",
-    "excerpt": "并排对比111款本地编程与智能体工具:编程助手(Cline、Continue、Aider、Tabby)、智能体框架(CrewAI、LangGraph、AutoGen)、自主智能体与工作流构建器(n8n、Dify)。本地LLM、MCP、VS Code,数据来自官方文档。",
+    "excerpt": "并排对比112款本地编程与智能体工具:编程助手(Cline、Continue、Aider、Tabby)、智能体框架(CrewAI、LangGraph、AutoGen)、自主智能体与工作流构建器(n8n、Dify)。本地LLM、MCP、VS Code,数据来自官方文档。",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/local-llm-code-development-compared",
@@ -35768,7 +35849,7 @@
   {
     "lang": "es",
     "title": "Comparativa (2026) de asistentes de código, agentes y herramientas de flujo de trabajo locales: plugins de IDE, frameworks de agentes y agentes autónomos",
-    "excerpt": "Compara 111 herramientas locales de código y agentes: asistentes, frameworks, agentes autónomos y constructores de flujos (n8n, Dify), según la documentación oficial.",
+    "excerpt": "Compara 112 herramientas locales de código y agentes: asistentes, frameworks, agentes autónomos y constructores de flujos (n8n, Dify), según la documentación oficial.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/local-llm-code-development-compared",
@@ -35777,7 +35858,7 @@
   {
     "lang": "pt",
     "title": "Assistentes de código, agentes e ferramentas de fluxo de trabalho locais comparados (2026): plugins de IDE, frameworks de agentes e agentes autônomos",
-    "excerpt": "Compare 111 ferramentas locais de código e agentes: assistentes de código (Cline, Continue, Aider, Tabby), frameworks de agentes (CrewAI, LangGraph, AutoGen), agentes autônomos e construtores de fluxo (n8n, Dify). LLMs locais, MCP, VS Code.",
+    "excerpt": "Compare 112 ferramentas locais de código e agentes: assistentes de código (Cline, Continue, Aider, Tabby), frameworks de agentes (CrewAI, LangGraph, AutoGen), agentes autônomos e construtores de fluxo (n8n, Dify). LLMs locais, MCP, VS Code.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/local-llm-code-development-compared",
@@ -35786,7 +35867,7 @@
   {
     "lang": "ar",
     "title": "مقارنة مساعدات البرمجة المحلية والوكلاء وأدوات سير العمل (2026): إضافات IDE وأطر الوكلاء والوكلاء المستقلة",
-    "excerpt": "قارن 111 أداة برمجة ووكلاء محلية جنبًا إلى جنب: مساعدات البرمجة (Cline وContinue وAider وTabby)، وأطر الوكلاء (CrewAI وLangGraph وAutoGen)، والوكلاء المستقلة وأدوات سير العمل (n8n وDify). نماذج محلية وMCP وVS Code، من الوثائق الرسمية.",
+    "excerpt": "قارن 112 أداة برمجة ووكلاء محلية جنبًا إلى جنب: مساعدات البرمجة (Cline وContinue وAider وTabby)، وأطر الوكلاء (CrewAI وLangGraph وAutoGen)، والوكلاء المستقلة وأدوات سير العمل (n8n وDify). نماذج محلية وMCP وVS Code، من الوثائق الرسمية.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/local-llm-code-development-compared",
@@ -35795,7 +35876,7 @@
   {
     "lang": "ko",
     "title": "로컬 코딩 어시스턴트·에이전트·워크플로 도구 비교(2026): IDE 플러그인, 에이전트 프레임워크, 자율 에이전트",
-    "excerpt": "로컬 코딩·에이전트 도구 111개를 나란히 비교: 코딩 어시스턴트(Cline, Continue, Aider, Tabby), 에이전트 프레임워크(CrewAI, LangGraph, AutoGen), 자율 에이전트, 워크플로 빌더(n8n, Dify). 로컬 LLM, MCP, VS Code, 공식 문서 기준.",
+    "excerpt": "로컬 코딩·에이전트 도구 112개를 나란히 비교: 코딩 어시스턴트(Cline, Continue, Aider, Tabby), 에이전트 프레임워크(CrewAI, LangGraph, AutoGen), 자율 에이전트, 워크플로 빌더(n8n, Dify). 로컬 LLM, MCP, VS Code, 공식 문서 기준.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/local-llm-code-development-compared",
@@ -42688,6 +42769,87 @@
   },
   {
     "lang": "en",
+    "title": "Loyal Review (Formerly Underdog): Invite-Only Personal AI for Mac, Local by the Maker's Account",
+    "excerpt": "Loyal (formerly Underdog) is a free, invite-only personal AI for Mac. The maker says its models run on your computer. Access, licences, privacy and limits checked.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/power-local-llm/loyal-ai-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Loyal im Test (früher Underdog): Persönliche KI für den Mac nur auf Einladung, laut Hersteller lokal",
+    "excerpt": "Loyal (früher Underdog) ist eine kostenlose persönliche KI für den Mac, nur per Einladung. Laut Hersteller laufen die Modelle lokal. Zugang, Lizenzen, Datenschutz geprüft.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/de/power-local-llm/loyal-ai-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Loyal (ex-Underdog) : IA personnelle pour Mac sur invitation, locale selon l’éditeur",
+    "excerpt": "Loyal (ex-Underdog) est une IA personnelle gratuite pour Mac, sur invitation. L’éditeur dit que ses modèles tournent sur votre ordinateur. Accès, licences et confidentialité vérifiés.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/fr/power-local-llm/loyal-ai-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Loyal（旧Underdog）レビュー：招待制のMac向けパーソナルAI、メーカーによればローカル動作",
+    "excerpt": "Loyal（旧Underdog）は招待制の無料パーソナルAI（Mac向け）。メーカーによるとモデルはパソコン上で動作。入手方法、ライセンス、プライバシー、制約を確認しました。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ja/power-local-llm/loyal-ai-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Loyal（原名 Underdog）评测：仅限受邀的 Mac 个人 AI，据开发方称在本地运行",
+    "excerpt": "Loyal（原 Underdog）是免费的个人 AI，Mac 版仅限受邀使用。开发方称模型在你的电脑上运行。已核查获取方式、许可证、隐私与局限。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/zh/power-local-llm/loyal-ai-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Loyal (antes Underdog): IA personal para Mac solo con invitación, local según el desarrollador",
+    "excerpt": "Loyal (antes Underdog) es una IA personal gratuita para Mac, solo con invitación. El desarrollador dice que sus modelos se ejecutan en tu ordenador. Acceso, licencias y privacidad revisados.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/es/power-local-llm/loyal-ai-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Loyal (antigo Underdog): IA pessoal para Mac só por convite, local segundo o desenvolvedor",
+    "excerpt": "O Loyal (antes Underdog) é uma IA pessoal gratuita para Mac, só por convite. O desenvolvedor diz que os modelos rodam no seu computador. Acesso, licenças e privacidade verificados.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/pt/power-local-llm/loyal-ai-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Loyal (Underdog سابقًا): مساعد ذكاء اصطناعي شخصي لنظام Mac بالدعوة فقط، محلي بحسب المطوّر",
+    "excerpt": "Loyal (Underdog سابقًا) ذكاء اصطناعي شخصي مجاني لنظام Mac بالدعوة فقط. يقول المطوّر إن النماذج تعمل على حاسوبك. راجعنا الوصول والتراخيص والخصوصية والقيود.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ar/power-local-llm/loyal-ai-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Loyal(구 Underdog) 리뷰: 초대제 Mac용 개인 AI, 개발사에 따르면 로컬 실행",
+    "excerpt": "Loyal(구 Underdog)은 초대제 무료 개인 AI(Mac용)입니다. 개발사에 따르면 모델은 내 컴퓨터에서 실행됩니다. 이용 방법, 라이선스, 개인정보, 제약을 확인했습니다.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ko/power-local-llm/loyal-ai-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Vostlinx Review: Mac File Organizer With On-Device AI",
     "excerpt": "Vostlinx review: Mac app that links files, searches in plain language and reads aloud. Per the maker, it runs on-device. Beta, Apple silicon only.",
     "publishDate": "2026-12-08",
@@ -44146,6 +44308,87 @@
   },
   {
     "lang": "en",
+    "title": "Dicta (ActNow) Review: Mac Meeting Notes With On-Device Models",
+    "excerpt": "Dicta by ActNow is a paid Mac app for meeting recording, transcripts and summaries with models that run on the Mac, per the developer. Sources checked.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/power-local-llm/dicta-actnow-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Dicta (ActNow) Test: Mac-Meeting-Notizen mit Modellen auf dem Gerät",
+    "excerpt": "Dicta von ActNow ist eine kostenpflichtige Mac-App für Meeting-Aufnahmen, Transkripte und Zusammenfassungen mit Modellen auf dem Mac, laut Entwickler. Quellen geprüft.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/de/power-local-llm/dicta-actnow-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Dicta (ActNow) : notes de réunion sur Mac avec modèles sur l’appareil",
+    "excerpt": "Dicta d’ActNow est une appli Mac payante qui enregistre les réunions et produit transcriptions et résumés avec des modèles qui tournent sur le Mac, selon le développeur.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/fr/power-local-llm/dicta-actnow-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Dicta (ActNow) レビュー：端末上のモデルで使うMac会議ノート",
+    "excerpt": "ActNowのDictaは、開発元によるとMac上で動くモデルで会議の録音、文字起こし、要約を行う有料Macアプリです。公式情報を確認済み。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ja/power-local-llm/dicta-actnow-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Dicta (ActNow) 评测：用设备端模型做会议纪要的 Mac 应用",
+    "excerpt": "ActNow 的 Dicta 是付费 Mac 应用，据开发者称用在 Mac 上运行的模型录制会议、生成转写和摘要。已核对公开资料。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/zh/power-local-llm/dicta-actnow-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Dicta (ActNow): notas de reuniones en Mac con modelos en el dispositivo",
+    "excerpt": "Dicta de ActNow es una app de pago para Mac que graba reuniones y crea transcripciones y resúmenes con modelos que, según el desarrollador, corren en el Mac.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/es/power-local-llm/dicta-actnow-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Dicta (ActNow): notas de reuniões no Mac com modelos no dispositivo",
+    "excerpt": "O Dicta, da ActNow, é um app pago para Mac que grava reuniões e gera transcrições e resumos com modelos que, segundo o desenvolvedor, rodam no Mac.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/pt/power-local-llm/dicta-actnow-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Dicta (ActNow): ملاحظات اجتماعات على ماك بنماذج على الجهاز",
+    "excerpt": "Dicta من ActNow تطبيق ماك مدفوع يسجّل الاجتماعات وينتج نصوصًا وملخصات بنماذج تعمل على ماك بحسب المطوّر. المصادر مراجَعة.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ar/power-local-llm/dicta-actnow-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Dicta (ActNow) 리뷰: 기기 내 모델로 만드는 Mac 회의 노트",
+    "excerpt": "ActNow의 Dicta는 개발사에 따르면 Mac에서 실행되는 모델로 회의 녹음, 전사, 요약을 만드는 유료 Mac 앱입니다. 출처를 확인했습니다.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ko/power-local-llm/dicta-actnow-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Murmure Review: Free Offline Dictation for Windows, Mac and Linux",
     "excerpt": "Murmure is a free AGPL-3.0 dictation app for Windows, Mac and Linux with an on-device Parakeet model, 25 European languages, no telemetry. Sources checked.",
     "publishDate": "2026-12-22",
@@ -45600,6 +45843,87 @@
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "url": "/ko/power-local-llm/lekh-ai-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Colloqio Review: On-Device AI Companion and Mood Journal for iPhone and iPad",
+    "excerpt": "Colloqio is an iPhone and iPad AI companion with memory and a mood journal that runs on the device. Free with in-app purchases; no recent update. Privacy and limits checked.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/power-local-llm/colloqio-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Colloqio Test: KI-Begleiter und Stimmungstagebuch auf dem Gerät für iPhone und iPad",
+    "excerpt": "KI-Begleiter für iPhone und iPad mit Gedächtnis und Stimmungstagebuch auf dem Gerät. Gratis mit In-App-Käufen; kein aktuelles Update. Datenschutz und Grenzen geprüft.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/de/power-local-llm/colloqio-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Colloqio : compagnon IA et journal d’humeur sur l’appareil pour iPhone et iPad",
+    "excerpt": "Compagnon IA pour iPhone et iPad avec mémoire et journal d’humeur sur l’appareil. Gratuit avec achats intégrés ; pas de mise à jour récente. Confidentialité et limites vérifiées.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/fr/power-local-llm/colloqio-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Colloqioレビュー：iPhone・iPad向け、端末内で動くAIコンパニオンと気分ジャーナル",
+    "excerpt": "Colloqioは記憶機能と気分ジャーナルを備え、端末内で動くiPhone・iPad向けAIコンパニオンです。無料（アプリ内課金あり）。最近の更新なし。プライバシーと制約を確認しました。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ja/power-local-llm/colloqio-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Colloqio 评测：适用于 iPhone 和 iPad 的设备端 AI 陪伴与情绪日记",
+    "excerpt": "Colloqio 是适用于 iPhone 和 iPad 的 AI 陪伴应用，带记忆功能和情绪日记，在设备上运行。免费，含应用内购买，近期无更新。已核对隐私与限制。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/zh/power-local-llm/colloqio-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Colloqio: compañero de IA y diario de ánimo en el dispositivo para iPhone y iPad",
+    "excerpt": "Compañero de IA para iPhone y iPad con memoria y diario de ánimo en el dispositivo. Gratis con compras integradas; sin actualizaciones recientes. Privacidad y límites revisados.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/es/power-local-llm/colloqio-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Colloqio: companheiro de IA e diário de humor no dispositivo para iPhone e iPad",
+    "excerpt": "Companheiro de IA para iPhone e iPad com memória e diário de humor no dispositivo. Grátis com compras no app; sem atualização recente. Privacidade e limites verificados.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/pt/power-local-llm/colloqio-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Colloqio: رفيق ذكاء اصطناعي ويوميات مزاج على الجهاز لأجهزة iPhone وiPad",
+    "excerpt": "Colloqio رفيق ذكاء اصطناعي لأجهزة iPhone وiPad بذاكرة ويوميات مزاج يعمل على الجهاز. مجاني مع عمليات شراء داخل التطبيق دون تحديث حديث. تم التحقق من الخصوصية والحدود.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ar/power-local-llm/colloqio-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Colloqio 리뷰: iPhone·iPad용 기기 내 AI 컴패니언과 기분 일기",
+    "excerpt": "Colloqio는 기억 기능과 기분 일기를 갖추고 기기에서 실행되는 iPhone·iPad용 AI 컴패니언입니다. 무료(앱 내 구매), 최근 업데이트 없음. 개인정보와 한계를 확인했습니다.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ko/power-local-llm/colloqio-review",
     "cluster": "power-local-llm"
   },
   {
@@ -48520,6 +48844,87 @@
   },
   {
     "lang": "en",
+    "title": "OpenQodex Review: Open-Source AI Code Review Before You Push",
+    "excerpt": "OpenQodex runs scanners and a separate Claude Code or Codex reviewer before you push. Apache 2.0, setup, data flow, limits and the Qodo difference.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "OpenQodex Test: Quelloffenes KI-Code-Review vor dem Push",
+    "excerpt": "OpenQodex startet vor dem Push Scanner und einen separaten Claude-Code- oder Codex-Reviewer. Apache 2.0, Einrichtung, Datenfluss, Grenzen, Qodo-Abgrenzung.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/de/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test d'OpenQodex : revue de code IA libre avant le push",
+    "excerpt": "OpenQodex lance des scanners et un relecteur Claude Code ou Codex distinct avant le push. Apache 2.0, installation, données, limites, différence avec Qodo.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/fr/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "OpenQodexレビュー：プッシュ前のオープンソースAIコードレビュー",
+    "excerpt": "OpenQodexはプッシュ前にスキャナーと別のClaude Code／Codexレビュアーを実行します。Apache 2.0、導入、データの流れ、制限、Qodoとの違いを整理しました。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ja/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "OpenQodex 评测：推送前的开源 AI 代码评审",
+    "excerpt": "OpenQodex 在推送前运行扫描器和独立的 Claude Code 或 Codex 评审者。Apache 2.0，安装、数据流向、限制及与 Qodo 的区别。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/zh/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de OpenQodex: revisión de código con IA antes del push",
+    "excerpt": "OpenQodex ejecuta escáneres y un revisor aparte de Claude Code o Codex antes del push. Apache 2.0, instalación, datos, límites y diferencia con Qodo.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/es/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do OpenQodex: revisão de código com IA antes do push",
+    "excerpt": "O OpenQodex roda scanners e um revisor separado do Claude Code ou do Codex antes do push. Apache 2.0, instalação, dados, limites e diferença da Qodo.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/pt/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة OpenQodex: مراجعة كود مفتوحة المصدر بالذكاء الاصطناعي قبل الدفع",
+    "excerpt": "يشغّل OpenQodex ماسحات ومراجعًا منفصلًا من Claude Code أو Codex قبل الدفع. ترخيص Apache 2.0 والتثبيت وتدفق البيانات والقيود والفرق عن Qodo.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ar/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "OpenQodex 리뷰: 푸시 전 오픈소스 AI 코드 리뷰",
+    "excerpt": "OpenQodex는 푸시 전에 스캐너와 별도의 Claude Code 또는 Codex 리뷰어를 실행합니다. Apache 2.0, 설치, 데이터 흐름, 한계, Qodo와의 차이.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ko/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Fabric Review: AI Prompt Patterns in Your Terminal",
     "excerpt": "Fabric is an MIT-licensed command-line tool for reusable AI prompt patterns. It works with Ollama, LM Studio and cloud models. Setup, data flow, limits.",
     "publishDate": "2026-12-21",
@@ -50140,6 +50545,87 @@
   },
   {
     "lang": "en",
+    "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
+    "excerpt": "Refto is a Mac beta app that finds images, videos and PDFs by content, with AI that the maker says runs on the Mac. Price, privacy and limits checked.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/power-local-llm/refto-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Refto im Test: KI-Suche auf dem Gerät für Bilder, Videos und PDFs am Mac",
+    "excerpt": "Refto ist eine Mac-Beta-App, die Bilder, Videos und PDFs nach Inhalt findet; laut Hersteller läuft die KI auf dem Mac. Preis und Grenzen geprüft.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/de/power-local-llm/refto-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Refto : recherche IA sur l’appareil pour images, vidéos et PDF sur Mac",
+    "excerpt": "Refto est une appli Mac en bêta qui retrouve images, vidéos et PDF par leur contenu ; selon l’éditeur, l’IA s’exécute sur le Mac. Prix et limites.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/fr/power-local-llm/refto-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Refto レビュー：Macで画像・動画・PDFを探す端末内AI検索",
+    "excerpt": "ReftoはMac向けのベータ版アプリで、画像・動画・PDFを内容で検索します。メーカーによるとAIはMac上で動作。価格、プライバシー、制限を確認済み。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ja/power-local-llm/refto-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Refto 评测：在 Mac 上按内容查找图片、视频和 PDF 的本机 AI 搜索",
+    "excerpt": "Refto 是 Mac 测试版应用，按内容查找图片、视频和 PDF，据开发方介绍 AI 在 Mac 上运行。已核对价格、隐私与限制。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/zh/power-local-llm/refto-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Refto: búsqueda con IA en el dispositivo para imágenes, vídeos y PDF en Mac",
+    "excerpt": "Refto es una app beta para Mac que encuentra imágenes, vídeos y PDF por contenido; según el desarrollador, la IA se ejecuta en el Mac. Precio y límites.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/es/power-local-llm/refto-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Refto: busca com IA no dispositivo para imagens, vídeos e PDFs no Mac",
+    "excerpt": "O Refto é um app beta para Mac que encontra imagens, vídeos e PDFs pelo conteúdo; segundo o desenvolvedor, a IA roda no Mac. Preço e limites.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/pt/power-local-llm/refto-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Refto: بحث بالذكاء الاصطناعي على الجهاز للصور والفيديو وملفات PDF على Mac",
+    "excerpt": "Refto تطبيق Mac تجريبي يجد الصور والفيديو وملفات PDF بحسب المحتوى، بذكاء اصطناعي يعمل بحسب المطوّر على الـ Mac. السعر والخصوصية والحدود.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ar/power-local-llm/refto-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Refto 리뷰: Mac에서 이미지·영상·PDF를 찾는 기기 내 AI 검색",
+    "excerpt": "Refto는 이미지·영상·PDF를 내용으로 찾는 Mac 베타 앱으로, 개발사에 따르면 AI가 Mac에서 실행됩니다. 가격, 개인정보, 한계 확인.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ko/power-local-llm/refto-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Rin Chat Review: Free Desktop App for AI Roleplay and Character Chat",
     "excerpt": "Rin Chat review: free Windows and Linux roleplay app with encrypted cards, game-master dice and a card forge, using Ollama or any API. Limits inside.",
     "publishDate": "2026-11-21",
@@ -50384,9 +50870,9 @@
   {
     "lang": "en",
     "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
-    "excerpt": "OpenDataLoader PDF review: Apache 2.0 PDF parser for RAG. Needs Java 11+; default mode runs locally per the README. Benchmarks are the vendor's.",
+    "excerpt": "OpenDataLoader PDF review (also written Open Data Loader): Apache 2.0 parser with bounding boxes, Java 11+, local by default per its README.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/power-local-llm/opendataloader-pdf-review",
     "cluster": "power-local-llm"
   },
@@ -50395,16 +50881,16 @@
     "title": "OpenDataLoader-PDF-Rezension: quelloffener PDF-Parser für RAG",
     "excerpt": "OpenDataLoader-PDF-Rezension: PDF-Parser (Apache 2.0) für RAG. Braucht Java 11+; Standardmodus laut README lokal. Benchmarks vom Hersteller.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/de/power-local-llm/opendataloader-pdf-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
-    "title": "Test d’OpenDataLoader PDF : parseur PDF open source pour RAG",
-    "excerpt": "Test d’OpenDataLoader PDF : parseur Apache 2.0 pour RAG, sortie JSON. Java 11+ requis ; mode par défaut local selon le README. Benchmarks de l’éditeur.",
+    "title": "Avis sur OpenDataLoader PDF : parseur PDF open source pour RAG",
+    "excerpt": "Avis sur OpenDataLoader PDF : parseur Apache 2.0 pour RAG, sortie JSON. Java 11+ requis ; mode par défaut local selon le README. Benchmarks de l’éditeur.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/fr/power-local-llm/opendataloader-pdf-review",
     "cluster": "power-local-llm"
   },
@@ -50413,7 +50899,7 @@
     "title": "OpenDataLoader PDFレビュー：RAG向けオープンソースPDFパーサー",
     "excerpt": "OpenDataLoader PDFのレビュー。Apache 2.0のPDFパーサー。Java 11以上が必要。READMEではデフォルトモードはローカル動作。ベンチマークは提供元の数値。",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/ja/power-local-llm/opendataloader-pdf-review",
     "cluster": "power-local-llm"
   },
@@ -50422,7 +50908,7 @@
     "title": "OpenDataLoader PDF 评测：面向 RAG 的开源 PDF 解析器",
     "excerpt": "OpenDataLoader PDF 评测：Apache 2.0 开源 PDF 解析器，输出 JSON 和 Markdown。需要 Java 11 及以上；据 README，默认模式本地运行。基准测试数据来自开发方。",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/zh/power-local-llm/opendataloader-pdf-review",
     "cluster": "power-local-llm"
   },
@@ -50431,7 +50917,7 @@
     "title": "Reseña de OpenDataLoader PDF: parser de PDF de código abierto para RAG",
     "excerpt": "Reseña de OpenDataLoader PDF: parser Apache 2.0 para RAG. Requiere Java 11+; según el README, el modo predeterminado es local. Benchmarks del fabricante.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/es/power-local-llm/opendataloader-pdf-review",
     "cluster": "power-local-llm"
   },
@@ -50440,7 +50926,7 @@
     "title": "Análise do OpenDataLoader PDF: parser de PDF de código aberto para RAG",
     "excerpt": "Análise do OpenDataLoader PDF: parser Apache 2.0 para RAG com JSON. Exige Java 11+; segundo o README, o modo padrão é local. Benchmarks do fabricante.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/pt/power-local-llm/opendataloader-pdf-review",
     "cluster": "power-local-llm"
   },
@@ -50449,7 +50935,7 @@
     "title": "مراجعة OpenDataLoader PDF: محلّل PDF مفتوح المصدر لـ RAG",
     "excerpt": "مراجعة OpenDataLoader PDF: محلّل PDF بترخيص Apache 2.0 لـ RAG. يحتاج Java 11+؛ وفق README يعمل الوضع الافتراضي محليًا. القياسات من المطوّر.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/ar/power-local-llm/opendataloader-pdf-review",
     "cluster": "power-local-llm"
   },
@@ -50458,7 +50944,7 @@
     "title": "OpenDataLoader PDF 리뷰: RAG를 위한 오픈소스 PDF 파서",
     "excerpt": "OpenDataLoader PDF 리뷰: JSON 출력 Apache 2.0 PDF 파서. Java 11 이상 필요, README 기준 기본 모드는 로컬 실행. 벤치마크는 개발 측 수치입니다.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/ko/power-local-llm/opendataloader-pdf-review",
     "cluster": "power-local-llm"
   },
@@ -50627,27 +51113,27 @@
   {
     "lang": "en",
     "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
-    "excerpt": "Nutrient review: commercial PDF SDKs, cloud APIs and a PDF-to-Markdown CLI with a free Standard mode. What stays local, pricing and open questions.",
+    "excerpt": "Nutrient PDF SDK review: Document Engine, OCR, cloud APIs and a Markdown CLI. Data flow, published plan prices and what the vendor sources leave open.",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/power-local-llm/nutrient-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Nutrient Rezension: Kommerzielles PDF-SDK mit Markdown-Konverter",
-    "excerpt": "Nutrient im Test: kommerzielle PDF-SDKs und Cloud-APIs plus Markdown-CLI mit kostenlosem Standard-Modus. Was lokal bleibt, Preise und was offenbleibt.",
+    "excerpt": "Nutrient-Rezension: kommerzielle PDF-SDKs und Cloud-APIs plus Markdown-CLI mit kostenlosem Standard-Modus. Was lokal bleibt, Preise und was offenbleibt.",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/de/power-local-llm/nutrient-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
-    "title": "Test de Nutrient : SDK PDF commercial et convertisseur Markdown",
-    "excerpt": "Test de Nutrient : SDK PDF et API cloud commerciaux, CLI PDF vers Markdown à mode Standard gratuit. Ce qui reste en local, tarifs et zones d’ombre.",
+    "title": "Avis sur Nutrient : SDK PDF commercial et convertisseur Markdown",
+    "excerpt": "Avis sur Nutrient : SDK PDF et API cloud commerciaux, CLI PDF vers Markdown à mode Standard gratuit. Ce qui reste en local, tarifs et zones d’ombre.",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/fr/power-local-llm/nutrient-review",
     "cluster": "power-local-llm"
   },
@@ -50656,7 +51142,7 @@
     "title": "Nutrientレビュー：Markdown変換ツール付きの商用PDF SDK",
     "excerpt": "Nutrientレビュー：商用PDF SDKとクラウドAPI、Standardモードが無料のPDFからMarkdownへのCLI。ローカルに残るもの、価格、確認できなかった点を整理します。",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/ja/power-local-llm/nutrient-review",
     "cluster": "power-local-llm"
   },
@@ -50665,7 +51151,7 @@
     "title": "Nutrient 评测：附 Markdown 转换工具的商用 PDF SDK",
     "excerpt": "Nutrient 评测：商用 PDF SDK 与云 API，外加 Standard 模式免费的 PDF 转 Markdown CLI。哪些内容留在本地、如何定价，以及资料未能说明的部分。",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/zh/power-local-llm/nutrient-review",
     "cluster": "power-local-llm"
   },
@@ -50674,7 +51160,7 @@
     "title": "Reseña de Nutrient: SDK de PDF comercial y conversor Markdown",
     "excerpt": "Reseña de Nutrient: SDK de PDF y API en la nube comerciales y CLI de PDF a Markdown con modo Standard gratuito. Qué queda en local, precio y omisiones.",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/es/power-local-llm/nutrient-review",
     "cluster": "power-local-llm"
   },
@@ -50683,7 +51169,7 @@
     "title": "Análise do Nutrient: SDK de PDF comercial e conversor Markdown",
     "excerpt": "Análise do Nutrient: SDKs de PDF e APIs na nuvem comerciais e CLI de PDF para Markdown com modo Standard gratuito. O que fica local e o preço.",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/pt/power-local-llm/nutrient-review",
     "cluster": "power-local-llm"
   },
@@ -50692,7 +51178,7 @@
     "title": "مراجعة Nutrient: حزمة تطوير PDF تجارية مع محوّل Markdown",
     "excerpt": "مراجعة Nutrient: حزم PDF وواجهات سحابية تجارية مع أداة CLI لتحويل PDF إلى Markdown بوضع Standard مجاني. ما يبقى محليًا، والتسعير، وما تتركه المصادر.",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/ar/power-local-llm/nutrient-review",
     "cluster": "power-local-llm"
   },
@@ -50701,7 +51187,7 @@
     "title": "Nutrient 리뷰: Markdown 변환기를 갖춘 상용 PDF SDK",
     "excerpt": "Nutrient 리뷰: 상용 PDF SDK와 클라우드 API, Standard 모드가 무료인 PDF-Markdown CLI. 로컬에 남는 것, 가격, 출처가 밝히지 않은 부분을 정리했습니다.",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-22",
     "url": "/ko/power-local-llm/nutrient-review",
     "cluster": "power-local-llm"
   },
@@ -52411,7 +52897,7 @@
     "title": "Home-Gallery Review: Self-Hosted Photo Gallery With AI Search",
     "excerpt": "Home-Gallery review: free MIT-licensed self-hosted photo and video gallery with tagging and AI search. Binary or Docker setup, what the AI sends out.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-22",
     "url": "/power-local-llm/home-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -52420,16 +52906,16 @@
     "title": "Home-Gallery-Rezension: selbst gehostete Fotogalerie mit KI-Suche",
     "excerpt": "Home-Gallery-Rezension: kostenlose, MIT-lizenzierte Foto- und Videogalerie zum Selbsthosten mit Tags und KI-Suche. Einrichtung per Binärdatei oder Docker.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-22",
     "url": "/de/power-local-llm/home-gallery-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
-    "title": "Test de Home-Gallery : galerie photo auto-hébergée avec recherche par IA",
-    "excerpt": "Test de Home-Gallery : galerie photo et vidéo auto-hébergée, gratuite et MIT, avec étiquettes et recherche par IA. Installation par binaire ou Docker.",
+    "title": "Avis sur Home-Gallery : galerie photo auto-hébergée avec recherche par IA",
+    "excerpt": "Avis sur Home-Gallery : galerie photo et vidéo auto-hébergée, gratuite et MIT, avec étiquettes et recherche par IA. Installation par binaire ou Docker.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-22",
     "url": "/fr/power-local-llm/home-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -52438,7 +52924,7 @@
     "title": "Home-Galleryレビュー：AI検索付きセルフホスト型フォトギャラリー",
     "excerpt": "Home-Galleryのレビュー：タグ付けとAI検索を備えた、無料・MITライセンスのセルフホスト型写真・動画ギャラリー。バイナリまたはDockerで導入し、AIが送信するデータも解説します。",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-22",
     "url": "/ja/power-local-llm/home-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -52447,7 +52933,7 @@
     "title": "Home-Gallery 评测：支持 AI 搜索的自托管照片图库",
     "excerpt": "Home-Gallery 评测：免费、MIT 许可证的自托管照片与视频图库，支持标签和 AI 搜索。可用二进制文件或 Docker 部署，并说明 AI 功能会发送哪些数据。",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-22",
     "url": "/zh/power-local-llm/home-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -52456,7 +52942,7 @@
     "title": "Análisis de Home-Gallery: galería de fotos autoalojada con búsqueda por IA",
     "excerpt": "Análisis de Home-Gallery: galería autoalojada de fotos y vídeos, gratis y MIT, con etiquetas y búsqueda por IA. Instalación con binario o Docker.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-22",
     "url": "/es/power-local-llm/home-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -52465,7 +52951,7 @@
     "title": "Análise do Home-Gallery: galeria de fotos auto-hospedada com busca por IA",
     "excerpt": "Análise do Home-Gallery: galeria de fotos e vídeos auto-hospedada, grátis e MIT, com etiquetas e busca por IA. Instalação por binário ou Docker.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-22",
     "url": "/pt/power-local-llm/home-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -52474,7 +52960,7 @@
     "title": "مراجعة Home-Gallery: معرض صور مستضاف ذاتيًا مع بحث بالذكاء الاصطناعي",
     "excerpt": "مراجعة Home-Gallery: معرض صور وفيديو مجاني بترخيص MIT مستضاف ذاتيًا مع وسوم وبحث بالذكاء الاصطناعي. التثبيت بملف تنفيذي أو Docker وما تُرسله ميزاته.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-22",
     "url": "/ar/power-local-llm/home-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -52483,7 +52969,7 @@
     "title": "Home-Gallery 리뷰: AI 검색을 갖춘 셀프 호스팅 사진 갤러리",
     "excerpt": "Home-Gallery 리뷰: 태그와 AI 검색을 갖춘 무료 MIT 라이선스 셀프 호스팅 사진·동영상 갤러리. 바이너리 또는 Docker로 설치하고, AI가 보내는 데이터도 정리했습니다.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-22",
     "url": "/ko/power-local-llm/home-gallery-review",
     "cluster": "power-local-llm"
   },
@@ -53948,9 +54434,9 @@
   {
     "lang": "en",
     "title": "LocalMindAI Review: On-Device AI Companion for iPhone",
-    "excerpt": "LocalMindAI review: free iPhone and iPad AI companion with on-device chat, memory and documents. Models, ads and tips, data flow and open questions.",
+    "excerpt": "LocalMindAI review: free iPhone and iPad AI companion with on-device chat, memory and documents. Models, ads and tips, data flow and look-alike app names.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/power-local-llm/localmindai-review",
     "cluster": "power-local-llm"
   },
@@ -53959,16 +54445,16 @@
     "title": "LocalMindAI-Rezension: KI-Begleiter auf dem iPhone",
     "excerpt": "LocalMindAI-Rezension: kostenloser KI-Begleiter für iPhone und iPad mit Chat, Gedächtnis und Dokumenten auf dem Gerät. Modelle, Werbung, Datenfluss.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/de/power-local-llm/localmindai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
-    "title": "Test de LocalMindAI : compagnon IA sur l'iPhone",
-    "excerpt": "Test de LocalMindAI : compagnon IA gratuit pour iPhone et iPad avec chat, mémoire et documents sur l'appareil. Modèles, publicités, données.",
+    "title": "Avis sur LocalMindAI : compagnon IA sur l'iPhone",
+    "excerpt": "Avis sur LocalMindAI : compagnon IA gratuit pour iPhone et iPad avec chat, mémoire et documents sur l'appareil. Modèles, publicités, données.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/fr/power-local-llm/localmindai-review",
     "cluster": "power-local-llm"
   },
@@ -53977,7 +54463,7 @@
     "title": "LocalMindAIレビュー：iPhoneで動くオンデバイスAIコンパニオン",
     "excerpt": "LocalMindAIレビュー：端末内でチャット・記憶・資料読み取りを行う無料のiPhone・iPad向けAIコンパニオン。モデル、広告と応援、データの流れ、未確認事項を整理。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/ja/power-local-llm/localmindai-review",
     "cluster": "power-local-llm"
   },
@@ -53986,7 +54472,7 @@
     "title": "LocalMindAI 评测：iPhone 上的设备端 AI 伙伴",
     "excerpt": "LocalMindAI 评测：在设备上完成聊天、记忆和文档读取的免费 iPhone/iPad AI 伙伴应用。模型、广告与打赏、数据流向及尚未确认的问题。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/zh/power-local-llm/localmindai-review",
     "cluster": "power-local-llm"
   },
@@ -53995,7 +54481,7 @@
     "title": "Reseña de LocalMindAI: compañero de IA en el iPhone",
     "excerpt": "Reseña de LocalMindAI: compañero de IA gratuito para iPhone y iPad con chat, memoria y documentos en el dispositivo. Modelos, anuncios y datos.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/es/power-local-llm/localmindai-review",
     "cluster": "power-local-llm"
   },
@@ -54004,7 +54490,7 @@
     "title": "Análise do LocalMindAI: companheiro de IA no iPhone",
     "excerpt": "Análise do LocalMindAI: companheiro de IA gratuito para iPhone e iPad com chat, memória e documentos no aparelho. Modelos, anúncios e dados.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/pt/power-local-llm/localmindai-review",
     "cluster": "power-local-llm"
   },
@@ -54013,7 +54499,7 @@
     "title": "مراجعة LocalMindAI: رفيق ذكاء اصطناعي على الجهاز لـ iPhone",
     "excerpt": "مراجعة LocalMindAI: رفيق ذكاء اصطناعي مجاني لـ iPhone وiPad بدردشة وذاكرة ومستندات على الجهاز. النماذج والإعلانات وتدفق البيانات وما لم يُتحقق منه.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/ar/power-local-llm/localmindai-review",
     "cluster": "power-local-llm"
   },
@@ -54022,7 +54508,7 @@
     "title": "LocalMindAI 리뷰: iPhone용 온디바이스 AI 컴패니언",
     "excerpt": "LocalMindAI 리뷰: 기기 안에서 채팅·기억·문서 읽기를 하는 무료 iPhone·iPad AI 컴패니언. 모델, 광고와 응원, 데이터 흐름, 확인하지 못한 점을 정리했습니다.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/ko/power-local-llm/localmindai-review",
     "cluster": "power-local-llm"
   },
@@ -55725,6 +56211,87 @@
     "publishDate": "2026-11-18",
     "dateModified": "2026-11-18",
     "url": "/ko/power-local-llm/inbox-zero-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Inboxly Review: Mac Mail App With Local AI Sorting, Search and Drafts",
+    "excerpt": "Inboxly is a Mac mail beta whose AI, per the maker, runs on the Mac by default. Accounts, price, privacy and the optional remote model checked.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/power-local-llm/inboxly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Inboxly im Test: Mac-Mail-App mit lokaler KI für Sortierung, Suche und Entwürfe",
+    "excerpt": "Inboxly ist eine Mac-Mail-Beta, deren KI laut Hersteller standardmäßig auf dem Mac läuft. Konten, Preis, Datenschutz und optionales Remote-Modell geprüft.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/de/power-local-llm/inboxly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test d’Inboxly : appli de messagerie Mac avec IA locale pour trier, chercher et rédiger",
+    "excerpt": "Inboxly est une bêta de messagerie Mac dont l’IA, selon l’éditeur, s’exécute par défaut sur le Mac. Comptes, prix et confidentialité vérifiés.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/fr/power-local-llm/inboxly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Inboxlyレビュー：ローカルAIで仕分け・検索・下書きができるMacメールアプリ",
+    "excerpt": "InboxlyはMac向けメールのベータ版で、メーカーによるとAIは標準でMac上で動作。アカウント、料金、プライバシー、任意のリモートモデルを確認しました。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ja/power-local-llm/inboxly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Inboxly 评测：用本地 AI 分类、搜索和起草的 Mac 邮件应用",
+    "excerpt": "Inboxly 是 Mac 邮件测试版，据开发方称其 AI 默认在 Mac 上运行。已核查多账户支持、价格、隐私政策以及更新日志中可选的远程模型，并列出测试版的限制。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/zh/power-local-llm/inboxly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Inboxly: app de correo para Mac con IA local para ordenar, buscar y redactar",
+    "excerpt": "Inboxly es una beta de correo para Mac cuya IA, según el desarrollador, se ejecuta por defecto en el Mac. Cuentas, precio y privacidad revisados.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/es/power-local-llm/inboxly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Inboxly: app de e-mail para Mac com IA local para organizar, buscar e redigir",
+    "excerpt": "O Inboxly é um beta de e-mail para Mac cuja IA, segundo o desenvolvedor, roda por padrão no Mac. Contas, preço e privacidade verificados.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/pt/power-local-llm/inboxly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Inboxly: تطبيق بريد لنظام Mac بذكاء اصطناعي محلي للفرز والبحث والصياغة",
+    "excerpt": "Inboxly نسخة تجريبية لبريد Mac يعمل ذكاؤه الاصطناعي افتراضيًا على الـ Mac بحسب المطوّر. راجعنا الحسابات والسعر والخصوصية والنموذج البعيد الاختياري.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ar/power-local-llm/inboxly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Inboxly 리뷰: 로컬 AI로 분류·검색·초안 작성을 하는 Mac 메일 앱",
+    "excerpt": "Inboxly는 개발사에 따르면 AI가 기본적으로 Mac에서 실행되는 Mac 메일 베타 앱입니다. 계정, 가격, 개인정보, 선택형 원격 모델을 확인했습니다.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ko/power-local-llm/inboxly-review",
     "cluster": "power-local-llm"
   },
   {
@@ -58810,7 +59377,7 @@
     "title": "Local Operator Review: Free Desktop AI Agent for Your Computer",
     "excerpt": "Local Operator review: free MIT-licensed desktop AI agent for Mac, Windows and Linux. Local Ollama or hosted models, privacy and install; untested.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/power-local-llm/local-operator-review",
     "cluster": "power-local-llm"
   },
@@ -58819,16 +59386,16 @@
     "title": "Local-Operator-Rezension: Kostenloser KI-Agent für den Desktop",
     "excerpt": "Local-Operator-Rezension: kostenloser KI-Agent (MIT) für Mac, Windows und Linux. Lokales Ollama oder gehostete Modelle, Datenschutz, Version; ungetestet.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/de/power-local-llm/local-operator-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
-    "title": "Test de Local Operator : agent IA de bureau gratuit",
-    "excerpt": "Test de Local Operator : agent IA gratuit (MIT) pour Mac, Windows et Linux. Ollama local ou modèles hébergés, confidentialité, version ; non testé.",
+    "title": "Avis sur Local Operator : agent IA de bureau gratuit",
+    "excerpt": "Avis sur Local Operator : agent IA gratuit (MIT) pour Mac, Windows et Linux. Ollama local ou modèles hébergés, confidentialité, version ; non testé.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/fr/power-local-llm/local-operator-review",
     "cluster": "power-local-llm"
   },
@@ -58837,7 +59404,7 @@
     "title": "Local Operatorレビュー：自分のPCでコードを実行する無料AIエージェント",
     "excerpt": "Local Operatorレビュー：Mac・Windows・Linux向けのMITライセンスの無料AIエージェント。ローカルのOllamaやホスト型モデル、プライバシー、版数を解説（未検証）。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/ja/power-local-llm/local-operator-review",
     "cluster": "power-local-llm"
   },
@@ -58846,7 +59413,7 @@
     "title": "Local Operator 评测：在你电脑上运行代码的免费桌面 AI 智能体",
     "excerpt": "Local Operator 评测：适用于 Mac、Windows 和 Linux 的免费 MIT 许可 AI 智能体，支持本地 Ollama 与托管模型，涵盖隐私、版本与安装（未实测）。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/zh/power-local-llm/local-operator-review",
     "cluster": "power-local-llm"
   },
@@ -58855,7 +59422,7 @@
     "title": "Reseña de Local Operator: agente de IA de escritorio gratuito",
     "excerpt": "Reseña de Local Operator: agente de IA gratuito (MIT) para Mac, Windows y Linux. Ollama local o modelos alojados, privacidad y versión; sin probar.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/es/power-local-llm/local-operator-review",
     "cluster": "power-local-llm"
   },
@@ -58864,7 +59431,7 @@
     "title": "Análise do Local Operator: agente de IA de desktop gratuito",
     "excerpt": "Análise do Local Operator: agente de IA gratuito (MIT) para Mac, Windows e Linux. Ollama local ou modelos hospedados, privacidade e versão; sem teste.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/pt/power-local-llm/local-operator-review",
     "cluster": "power-local-llm"
   },
@@ -58873,7 +59440,7 @@
     "title": "مراجعة Local Operator: وكيل ذكاء اصطناعي مجاني يشغّل الشيفرة على حاسوبك",
     "excerpt": "مراجعة Local Operator: وكيل ذكاء اصطناعي مجاني برخصة MIT لأنظمة Mac وWindows وLinux. Ollama محلي أو نماذج مستضافة، والخصوصية والتثبيت؛ دون اختبار.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/ar/power-local-llm/local-operator-review",
     "cluster": "power-local-llm"
   },
@@ -58882,7 +59449,7 @@
     "title": "Local Operator 리뷰: 내 컴퓨터에서 코드를 실행하는 무료 AI 에이전트",
     "excerpt": "Local Operator 리뷰: Mac, Windows, Linux용 MIT 라이선스 무료 AI 에이전트. 로컬 Ollama와 호스팅 모델, 개인정보, 버전, 설치를 정리했습니다(미검증).",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-22",
     "url": "/ko/power-local-llm/local-operator-review",
     "cluster": "power-local-llm"
   },
@@ -69823,6 +70390,87 @@
   },
   {
     "lang": "en",
+    "title": "NativeMind Review: Local AI in Your Browser Through Ollama, With a Maintenance Warning",
+    "excerpt": "NativeMind review: open-source Chrome and Firefox extension for chatting about pages and PDFs with Ollama models. Maintenance warning. Not hands-on tested by us.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/power-local-llm/nativemind-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "NativeMind im Test-Check: Lokale KI im Browser über Ollama, mit Wartungswarnung",
+    "excerpt": "NativeMind Review: quelloffene Erweiterung für Chrome und Firefox, die mit Ollama-Modellen über Seiten und PDFs chattet. Wartungswarnung. Nicht selbst getestet.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/de/power-local-llm/nativemind-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Avis NativeMind : l’IA locale dans le navigateur via Ollama, avec un avertissement de maintenance",
+    "excerpt": "Avis NativeMind : extension open source pour Chrome et Firefox qui dialogue sur des pages et des PDF avec des modèles Ollama. Avertissement de maintenance. Non testé par nos soins.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/fr/power-local-llm/nativemind-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "NativeMindレビュー：Ollamaで動くブラウザ内ローカルAI（保守に関する警告つき）",
+    "excerpt": "NativeMindレビュー：Ollamaのモデルでページやpdfについて会話できるChrome・Firefox向けオープンソース拡張。保守に関する警告あり。当サイトによる実機検証は未実施です。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ja/power-local-llm/nativemind-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "NativeMind 评测：通过 Ollama 在浏览器中使用本地 AI（附维护警告）",
+    "excerpt": "NativeMind 评测：开源的 Chrome 和 Firefox 扩展，用 Ollama 模型与网页和 PDF 对话。含维护警告，我们未做实机测试。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/zh/power-local-llm/nativemind-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de NativeMind: IA local en el navegador con Ollama, con aviso de mantenimiento",
+    "excerpt": "Reseña de NativeMind: extensión de código abierto para Chrome y Firefox que conversa sobre páginas y PDF con modelos de Ollama. Aviso de mantenimiento. No probada por nosotros.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/es/power-local-llm/nativemind-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do NativeMind: IA local no navegador com Ollama, com aviso de manutenção",
+    "excerpt": "Análise do NativeMind: extensão de código aberto para Chrome e Firefox que conversa sobre páginas e PDFs com modelos do Ollama. Aviso de manutenção. Não testado por nós.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/pt/power-local-llm/nativemind-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة NativeMind: ذكاء اصطناعي محلي في المتصفح عبر Ollama مع تحذير صيانة",
+    "excerpt": "مراجعة NativeMind: إضافة مفتوحة المصدر لـ Chrome وFirefox تتحدث عن الصفحات وملفات PDF بنماذج Ollama. تحذير صيانة. لم نجرّبها بأنفسنا.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ar/power-local-llm/nativemind-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "NativeMind 리뷰: Ollama로 브라우저에서 쓰는 로컬 AI, 유지보수 경고 포함",
+    "excerpt": "NativeMind 리뷰: Ollama 모델로 웹페이지와 PDF에 대해 대화하는 Chrome·Firefox용 오픈소스 확장 프로그램. 유지보수 경고. 직접 테스트하지 않았습니다.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ko/power-local-llm/nativemind-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Atomic Review: A Self-Organizing Knowledge Base With a Local AI Option",
     "excerpt": "Atomic review: an open-source knowledge base for Markdown notes with AI search and chat. Cloud AI by default, local with Ollama. Not hands-on tested.",
     "publishDate": "2026-12-01",
@@ -74441,81 +75089,81 @@
   {
     "lang": "en",
     "title": "Best Quantization for 6 GB VRAM: Which Level Fits?",
-    "excerpt": "Pick Q4_K_M for 8B models on 6 GB VRAM: a 4.6–5.0 GB file plus a 4k-token KV cache still fits. Q5_K_M is tight; Q6_K and Q8_0 do not fit. Sizes sourced.",
+    "excerpt": "Q4_K_M should fit 8B LLMs on 6 GB VRAM by calculation: a 4.9–5.0 GB file plus 4k KV cache. Q5_K_M is tight; Q6_K and Q8_0 do not fit. Quality cost shown.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "de",
     "title": "Beste Quantisierung für 6 GB VRAM: Welche Stufe passt?",
-    "excerpt": "Q4_K_M für 8B-Modelle bei 6 GB VRAM: 4,6–5,0 GB Datei plus 4k-Token-KV-Cache passen noch. Q5_K_M ist knapp, Q6_K und Q8_0 passen nicht. Mit Quellen.",
+    "excerpt": "Q4_K_M sollte rechnerisch für 8B-LLMs auf 6 GB VRAM passen: 4,9–5,0 GB Datei plus 4k-KV-Cache. Q5_K_M ist knapp, Q6_K und Q8_0 nicht. Mit Qualitätskosten.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/de/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "fr",
     "title": "Meilleure quantisation pour 6 Go de VRAM : quel niveau choisir ?",
-    "excerpt": "Q4_K_M pour les modèles 8B avec 6 Go de VRAM : un fichier de 4.6–5.0 Go plus un cache KV de 4k tokens tient encore. Q5_K_M est juste ; Q6_K et Q8_0 non.",
+    "excerpt": "Q4_K_M devrait tenir, par le calcul, pour les LLM 8B avec 6 Go de VRAM : fichier de 4,9–5,0 Go plus cache KV de 4k. Q5_K_M est juste ; Q6_K et Q8_0 non.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/fr/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ja",
     "title": "6 GB VRAM に最適な量子化レベルは？",
-    "excerpt": "6 GB VRAMの8BモデルはQ4_K_Mが適合：4.6〜5.0 GBのファイルに4kトークンのKVキャッシュを足しても収まります。Q5_K_Mは余裕なし、Q6_K以上は不可。",
+    "excerpt": "6 GB VRAMの8B LLMはQ4_K_Mが計算上収まる見込み：4.9〜5.0 GBのファイルと4kのKVキャッシュ。Q5_K_Mは余裕なし、Q6_K以上は不可。品質コスト付き。",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/ja/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "zh",
     "title": "6 GB 显存最佳量化等级是哪个？",
-    "excerpt": "6 GB 显存跑 8B 模型选 Q4_K_M：4.6–5.0 GB 的文件加上 4k tokens 的 KV 缓存仍可容纳。Q5_K_M 余量很小，Q6_K 及以上放不下。",
+    "excerpt": "6 GB 显存跑 8B LLM，Q4_K_M 按计算应可容纳：4.9–5.0 GB 的文件加 4k KV 缓存。Q5_K_M 余量很小，Q6_K 及以上放不下。含各等级质量代价。",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/zh/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "es",
-    "title": "¿Mejor cuantización para 6 GB de VRAM: qué nivel cabe?",
-    "excerpt": "Q4_K_M para modelos 8B con 6 GB de VRAM: un archivo de 4.6–5.0 GB más una caché KV de 4k tokens aún cabe. Q5_K_M queda justo; Q6_K y Q8_0 no caben.",
+    "title": "Mejor cuantización para 6 GB de VRAM: ¿qué nivel cabe?",
+    "excerpt": "Q4_K_M debería caber, según el cálculo, en LLM de 8B con 6 GB de VRAM: archivo de 4,9–5,0 GB más caché KV de 4k. Q5_K_M queda justo; Q6_K y Q8_0 no caben.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/es/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "pt",
     "title": "Melhor quantização para 6 GB de VRAM: qual nível cabe?",
-    "excerpt": "Q4_K_M para modelos 8B com 6 GB de VRAM: um arquivo de 4.6–5.0 GB mais cache KV de 4k tokens ainda cabe. Q5_K_M fica apertado; Q6_K e Q8_0 não cabem.",
+    "excerpt": "Q4_K_M deve caber, pelo cálculo, em LLMs 8B com 6 GB de VRAM: arquivo de 4,9–5,0 GB mais cache KV de 4k. Q5_K_M fica apertado; Q6_K e Q8_0 não cabem.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/pt/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ar",
     "title": "أفضل تكميم لـ⁨6 GB VRAM⁩: أي مستوى يتسع؟",
-    "excerpt": "اختر Q4_K_M لنماذج 8B مع 6 GB VRAM: ملف بحجم 4.6–5.0 GB مع ذاكرة KV لسياق 4k رمز يتسع. Q5_K_M ضيق، و Q6_K و Q8_0 لا يتسعان.",
+    "excerpt": "من المتوقع حسابياً أن يتسع Q4_K_M لنماذج LLM بحجم 8B على 6 GB VRAM: ملف 4.9–5.0 GB مع KV بسياق 4k. Q5_K_M ضيق، و Q6_K و Q8_0 لا يتسعان.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/ar/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ko",
     "title": "6GB VRAM에 최적화된 양자화: 어떤 레벨이 적합한가?",
-    "excerpt": "6GB VRAM의 8B 모델에는 Q4_K_M이 적합합니다. 4.6~5.0GB 파일과 4k 토큰 KV 캐시가 들어갑니다. Q5_K_M은 여유가 없고 Q6_K 이상은 불가합니다.",
+    "excerpt": "6GB VRAM의 8B LLM에는 Q4_K_M이 계산상 들어갈 것으로 보입니다. 4.9~5.0GB 파일과 4k KV 캐시. Q5_K_M은 여유가 없고 Q6_K 이상은 불가합니다.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/ko/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
@@ -80273,82 +80921,82 @@
   {
     "lang": "en",
     "title": "Local AI Trends 2027, Part 3 of 10: Small Models Take Over the Boring Jobs",
-    "excerpt": "Gartner expects small task-specific models to see at least 3x the usage of general LLMs by 2027, and Gemma 4 and Qwen3.5 now make that practical on local hardware.",
+    "excerpt": "Gartner expects small task-specific models to see at least 3x the usage of general LLMs by 2027, and Gemma 4 and Qwen3.5 can run on local hardware.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-19",
-    "url": "/prompt-bites/local-ai-trend-2027-small-language-models",
+    "dateModified": "2026-12-22",
+    "url": "/prompt-bites/local-ai-trend-small-language-models",
     "cluster": "prompt-bites"
   },
   {
     "lang": "de",
     "title": "Local AI Trends 2027, Teil 3 von 10: Kleine Modelle übernehmen die Routineaufgaben",
-    "excerpt": "Gartner erwartet bis 2027 mindestens dreimal mehr Nutzung kleiner, aufgabenspezifischer Modelle als allgemeiner LLMs; Gemma 4 und Qwen3.5 machen das lokal praktikabel.",
+    "excerpt": "Gartner erwartet bis 2027 mindestens dreimal mehr Nutzung kleiner Spezialmodelle als allgemeiner LLMs; Gemma 4 und Qwen3.5 lassen sich lokal betreiben.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-19",
-    "url": "/de/prompt-bites/local-ai-trend-2027-small-language-models",
+    "dateModified": "2026-12-22",
+    "url": "/de/prompt-bites/local-ai-trend-small-language-models",
     "cluster": "prompt-bites"
   },
   {
     "lang": "fr",
     "title": "Tendances IA locale 2027, partie 3 sur 10 : les petits modèles reprennent les tâches répétitives",
-    "excerpt": "Gartner prévoit d'ici 2027 au moins trois fois plus d'usage des petits modèles spécialisés que des LLM généralistes ; Gemma 4 et Qwen3.5 le rendent possible en local.",
+    "excerpt": "Gartner prévoit pour 2027 au moins 3 fois plus d'usage de petits modèles spécialisés que de LLM généralistes ; Gemma 4 et Qwen3.5 peuvent tourner en local.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-19",
-    "url": "/fr/prompt-bites/local-ai-trend-2027-small-language-models",
+    "dateModified": "2026-12-22",
+    "url": "/fr/prompt-bites/local-ai-trend-small-language-models",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ja",
     "title": "ローカルAIトレンド2027、第3回/全10回：小型モデルが単調な業務を引き受ける",
-    "excerpt": "Gartnerは2027年までにタスク特化型の小型モデルの利用が汎用LLMの3倍以上になると予測。Gemma 4やQwen3.5でローカル運用も現実的になっています。",
+    "excerpt": "Gartnerは2027年までにタスク特化型の小型モデルの利用が汎用LLMの3倍以上になると予測。Gemma 4とQwen3.5はローカルで動作可能です。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-19",
-    "url": "/ja/prompt-bites/local-ai-trend-2027-small-language-models",
+    "dateModified": "2026-12-22",
+    "url": "/ja/prompt-bites/local-ai-trend-small-language-models",
     "cluster": "prompt-bites"
   },
   {
     "lang": "zh",
     "title": "2027本地AI趋势系列第3篇（共10篇）：小模型接管枯燥的日常任务",
-    "excerpt": "Gartner预测,到2027年企业对小型任务专用模型的使用量将至少是通用大模型的3倍;Gemma 4和Qwen3.5让这在本地硬件上变得可行。",
+    "excerpt": "Gartner预测,到2027年组织使用小型任务专用模型的频率至少是通用大模型的3倍;Gemma 4和Qwen3.5等开放模型可在本地硬件上运行,本文说明依据与限制。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-19",
-    "url": "/zh/prompt-bites/local-ai-trend-2027-small-language-models",
+    "dateModified": "2026-12-22",
+    "url": "/zh/prompt-bites/local-ai-trend-small-language-models",
     "cluster": "prompt-bites"
   },
   {
     "lang": "es",
     "title": "Tendencias de IA local 2027, parte 3 de 10: los modelos pequeños se hacen cargo de las tareas rutinarias",
-    "excerpt": "Gartner prevé que en 2027 se usarán modelos pequeños específicos por tarea al menos tres veces más que LLM generales; Gemma 4 y Qwen3.5 lo hacen viable en local.",
+    "excerpt": "Gartner prevé para 2027 al menos tres veces más uso de modelos pequeños especializados que de LLM generales; Gemma 4 y Qwen3.5 pueden funcionar en local.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-19",
-    "url": "/es/prompt-bites/local-ai-trend-2027-small-language-models",
+    "dateModified": "2026-12-22",
+    "url": "/es/prompt-bites/local-ai-trend-small-language-models",
     "cluster": "prompt-bites"
   },
   {
     "lang": "pt",
     "title": "Tendências de IA local 2027, parte 3 de 10: os modelos pequenos assumem as tarefas repetitivas",
-    "excerpt": "A Gartner prevê que, até 2027, modelos pequenos específicos por tarefa serão usados pelo menos 3 vezes mais que LLMs gerais; Gemma 4 e Qwen3.5 viabilizam isso.",
+    "excerpt": "A Gartner prevê para 2027 pelo menos três vezes mais uso de modelos pequenos especializados do que de LLMs gerais; Gemma 4 e Qwen3.5 podem rodar local.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-19",
-    "url": "/pt/prompt-bites/local-ai-trend-2027-small-language-models",
+    "dateModified": "2026-12-22",
+    "url": "/pt/prompt-bites/local-ai-trend-small-language-models",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ar",
     "title": "اتجاهات الذكاء الاصطناعي المحلي 2027، الجزء 3 من 10: النماذج الصغيرة تتولى المهام الروتينية",
-    "excerpt": "تتوقع Gartner أن تستخدم المؤسسات النماذج الصغيرة المخصصة للمهام بحلول 2027 ثلاثة أضعاف النماذج العامة على الأقل، وGemma 4 وQwen3.5 تجعل ذلك عمليًا محليًا.",
+    "excerpt": "تتوقع Gartner أن يبلغ استخدام النماذج الصغيرة المخصصة للمهام ثلاثة أضعاف النماذج العامة على الأقل بحلول 2027، ويمكن تشغيل Gemma 4 وQwen3.5 محليًا.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-19",
-    "url": "/ar/prompt-bites/local-ai-trend-2027-small-language-models",
+    "dateModified": "2026-12-22",
+    "url": "/ar/prompt-bites/local-ai-trend-small-language-models",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ko",
     "title": "로컬 AI 트렌드 2027, 10부작 중 3부: 소형 모델이 지루한 업무를 맡는다",
-    "excerpt": "Gartner는 2027년까지 작업 특화 소형 모델의 사용량이 범용 LLM의 3배 이상이 될 것으로 예측하며, Gemma 4와 Qwen3.5가 로컬 운영을 현실로 만듭니다.",
+    "excerpt": "Gartner는 2027년까지 작업 특화 소형 모델 사용이 범용 LLM의 3배 이상이 될 것으로 예측하며, Gemma 4와 Qwen3.5는 로컬에서 실행할 수 있습니다.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-19",
-    "url": "/ko/prompt-bites/local-ai-trend-2027-small-language-models",
+    "dateModified": "2026-12-22",
+    "url": "/ko/prompt-bites/local-ai-trend-small-language-models",
     "cluster": "prompt-bites"
   },
   {

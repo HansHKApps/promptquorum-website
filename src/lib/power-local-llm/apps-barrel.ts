@@ -42,6 +42,7 @@ import { app as app_open_felix } from './apps/open-felix'
 import { app as app_osaurus } from './apps/osaurus'
 import { app as app_bobe } from './apps/bobe'
 import { app as app_voxa } from './apps/voxa'
+import { app as app_voxtmini } from './apps/voxtmini'
 import { app as app_jarvis } from './apps/jarvis'
 import { app as app_open_webui } from './apps/open-webui'
 import { app as app_librechat } from './apps/librechat'
@@ -170,6 +171,7 @@ import { app as app_aiko } from './apps/aiko'
 import { app as app_weesper_transcribe } from './apps/weesper-transcribe'
 import { app as app_wafflenote } from './apps/wafflenote'
 import { app as app_thunai_edge } from './apps/thunai-edge'
+import { app as app_loyal_ai } from './apps/loyal-ai'
 import { app as app_vostlinx } from './apps/vostlinx'
 import { app as app_outlier } from './apps/outlier'
 import { app as app_readanydoc } from './apps/readanydoc'
@@ -188,6 +190,7 @@ import { app as app_docsgpt } from './apps/docsgpt'
 import { app as app_notely_voice } from './apps/notely-voice'
 import { app as app_voiceink } from './apps/voiceink'
 import { app as app_macparakeet } from './apps/macparakeet'
+import { app as app_dicta_actnow } from './apps/dicta-actnow'
 import { app as app_murmure } from './apps/murmure'
 import { app as app_voicetypr } from './apps/voicetypr'
 import { app as app_smart_second_brain } from './apps/smart-second-brain'
@@ -206,6 +209,7 @@ import { app as app_silverbullet } from './apps/silverbullet'
 import { app as app_netron } from './apps/netron'
 import { app as app_turnstone } from './apps/turnstone'
 import { app as app_lekh_ai } from './apps/lekh-ai'
+import { app as app_colloqio } from './apps/colloqio'
 import { app as app_local_by_base_compute } from './apps/local-by-base-compute'
 import { app as app_apfel } from './apps/apfel'
 import { app as app_docmost } from './apps/docmost'
@@ -253,6 +257,7 @@ import { app as app_sprich } from './apps/sprich'
 import { app as app_weesper_neon_flow } from './apps/weesper-neon-flow'
 import { app as app_whispy } from './apps/whispy'
 import { app as app_pixafind } from './apps/pixafind'
+import { app as app_refto } from './apps/refto'
 import { app as app_rin_chat } from './apps/rin-chat'
 import { app as app_sablate } from './apps/sablate'
 import { app as app_cocoindex } from './apps/cocoindex'
@@ -396,6 +401,7 @@ import { app as app_labelme } from './apps/labelme'
 import { app as app_openwork } from './apps/openwork'
 import { app as app_airi } from './apps/airi'
 import { app as app_inbox_zero } from './apps/inbox-zero'
+import { app as app_inboxly } from './apps/inboxly'
 import { app as app_browser_use } from './apps/browser-use'
 import { app as app_nanobrowser } from './apps/nanobrowser'
 import { app as app_pagegrok } from './apps/pagegrok'
@@ -464,6 +470,7 @@ import { app as app_llmfit } from './apps/llmfit'
 import { app as app_orca } from './apps/orca'
 import { app as app_valo } from './apps/valo'
 import { app as app_webbrain } from './apps/webbrain'
+import { app as app_nativemind } from './apps/nativemind'
 import { app as app_atomic } from './apps/atomic'
 import { app as app_reactive_resume } from './apps/reactive-resume'
 import { app as app_t3_code } from './apps/t3-code'
@@ -530,6 +537,7 @@ import { app as app_vow_ask_your_files } from './apps/vow-ask-your-files'
 import { app as app_indie_ingenuity_compass } from './apps/indie-ingenuity-compass'
 import { app as app_onetrainer } from './apps/onetrainer'
 import { app as app_pr_agent } from './apps/pr-agent'
+import { app as app_openqodex } from './apps/openqodex'
 import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 
@@ -566,6 +574,7 @@ export const localAiApps: ToolRecord[] = [
   app_osaurus,
   app_bobe,
   app_voxa,
+  app_voxtmini,
   app_jarvis,
   app_open_webui,
   app_librechat,
@@ -768,6 +777,7 @@ export const localAiApps: ToolRecord[] = [
   app_openwork,
   app_airi,
   app_inbox_zero,
+  app_inboxly,
   app_browser_use,
   app_nanobrowser,
   app_pagegrok,
@@ -835,6 +845,7 @@ export const localAiApps: ToolRecord[] = [
   app_orca,
   app_valo,
   app_webbrain,
+  app_nativemind,
   app_atomic,
   app_reactive_resume,
   app_t3_code,
@@ -936,6 +947,7 @@ export const localAiApps: ToolRecord[] = [
   app_weesper_transcribe,
   app_wafflenote,
   app_thunai_edge,
+  app_loyal_ai,
   app_vostlinx,
   app_outlier,
   app_readanydoc,
@@ -954,6 +966,7 @@ export const localAiApps: ToolRecord[] = [
   app_notely_voice,
   app_voiceink,
   app_macparakeet,
+  app_dicta_actnow,
   app_murmure,
   app_voicetypr,
   app_smart_second_brain,
@@ -972,6 +985,7 @@ export const localAiApps: ToolRecord[] = [
   app_netron,
   app_turnstone,
   app_lekh_ai,
+  app_colloqio,
   app_local_by_base_compute,
   app_apfel,
   app_docmost,
@@ -1019,6 +1033,7 @@ export const localAiApps: ToolRecord[] = [
   app_weesper_neon_flow,
   app_whispy,
   app_pixafind,
+  app_refto,
   app_rin_chat,
   app_sablate,
   app_cocoindex,
@@ -1052,6 +1067,7 @@ export const localAiApps: ToolRecord[] = [
   app_indie_ingenuity_compass,
   app_onetrainer,
   app_pr_agent,
+  app_openqodex,
   app_fabric,
   app_bolt_diy,
 ]

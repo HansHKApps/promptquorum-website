@@ -159,6 +159,11 @@
     "urlSlug": "voxa-review",
     "url": "/power-local-llm/voxa-review"
   },
+  "voxtmini": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voxtmini-review",
+    "url": "/power-local-llm/voxtmini-review"
+  },
   "jarvis": {
     "cluster": "power-local-llm",
     "urlSlug": "jarvis-mac-review",
@@ -1169,6 +1174,11 @@
     "urlSlug": "inbox-zero-review",
     "url": "/power-local-llm/inbox-zero-review"
   },
+  "inboxly": {
+    "cluster": "power-local-llm",
+    "urlSlug": "inboxly-review",
+    "url": "/power-local-llm/inboxly-review"
+  },
   "browser-use": {
     "cluster": "power-local-llm",
     "urlSlug": "browser-use-review",
@@ -1503,6 +1513,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "webbrain-review",
     "url": "/power-local-llm/webbrain-review"
+  },
+  "nativemind": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nativemind-review",
+    "url": "/power-local-llm/nativemind-review"
   },
   "atomic": {
     "cluster": "power-local-llm",
@@ -2009,6 +2024,11 @@
     "urlSlug": "thunai-edge-review",
     "url": "/power-local-llm/thunai-edge-review"
   },
+  "loyal-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "loyal-ai-review",
+    "url": "/power-local-llm/loyal-ai-review"
+  },
   "vostlinx": {
     "cluster": "power-local-llm",
     "urlSlug": "vostlinx-review",
@@ -2099,6 +2119,11 @@
     "urlSlug": "macparakeet-review",
     "url": "/power-local-llm/macparakeet-review"
   },
+  "dicta-actnow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dicta-actnow-review",
+    "url": "/power-local-llm/dicta-actnow-review"
+  },
   "murmure": {
     "cluster": "power-local-llm",
     "urlSlug": "murmure-review",
@@ -2188,6 +2213,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "lekh-ai-review",
     "url": "/power-local-llm/lekh-ai-review"
+  },
+  "colloqio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "colloqio-review",
+    "url": "/power-local-llm/colloqio-review"
   },
   "local-by-base-compute": {
     "cluster": "power-local-llm",
@@ -2419,6 +2449,11 @@
     "urlSlug": "pixafind-review",
     "url": "/power-local-llm/pixafind-review"
   },
+  "refto": {
+    "cluster": "power-local-llm",
+    "urlSlug": "refto-review",
+    "url": "/power-local-llm/refto-review"
+  },
   "rin-chat": {
     "cluster": "power-local-llm",
     "urlSlug": "rin-chat-review",
@@ -2573,6 +2608,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "pr-agent-review",
     "url": "/power-local-llm/pr-agent-review"
+  },
+  "openqodex": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openqodex-review",
+    "url": "/power-local-llm/openqodex-review"
   },
   "fabric": {
     "cluster": "power-local-llm",

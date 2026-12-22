@@ -14,6 +14,7 @@ import { article as a_bobe_review } from './articles/bobe-review'
 import { article as a_osaurus_ai_review } from './articles/osaurus-ai-review'
 import { article as a_hanoki_review } from './articles/hanoki-review'
 import { article as a_voxa_review } from './articles/voxa-review'
+import { article as a_voxtmini_review } from './articles/voxtmini-review'
 import { article as a_jarvis_mac_review } from './articles/jarvis-mac-review'
 import { article as a_locally_ai_review } from './articles/locally-ai-review'
 import { article as a_arbiter_local_ai_chat_review } from './articles/arbiter-local-ai-chat-review'
@@ -65,6 +66,7 @@ import { article as a_aiko_review } from './articles/aiko-review'
 import { article as a_weesper_transcribe_review } from './articles/weesper-transcribe-review'
 import { article as a_wafflenote_review } from './articles/wafflenote-review'
 import { article as a_thunai_edge_review } from './articles/thunai-edge-review'
+import { article as a_loyal_ai_review } from './articles/loyal-ai-review'
 import { article as a_vostlinx_review } from './articles/vostlinx-review'
 import { article as a_outlier_review } from './articles/outlier-review'
 import { article as a_readanydoc_review } from './articles/readanydoc-review'
@@ -83,6 +85,7 @@ import { article as a_docsgpt_review } from './articles/docsgpt-review'
 import { article as a_notely_voice_review } from './articles/notely-voice-review'
 import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_macparakeet_review } from './articles/macparakeet-review'
+import { article as a_dicta_actnow_review } from './articles/dicta-actnow-review'
 import { article as a_murmure_review } from './articles/murmure-review'
 import { article as a_voicetypr_review } from './articles/voicetypr-review'
 import { article as a_smart_second_brain_review } from './articles/smart-second-brain-review'
@@ -101,6 +104,7 @@ import { article as a_silverbullet_review } from './articles/silverbullet-review
 import { article as a_netron_review } from './articles/netron-review'
 import { article as a_turnstone_review } from './articles/turnstone-review'
 import { article as a_lekh_ai_review } from './articles/lekh-ai-review'
+import { article as a_colloqio_review } from './articles/colloqio-review'
 import { article as a_local_by_base_compute_review } from './articles/local-by-base-compute-review'
 import { article as a_apfel_review } from './articles/apfel-review'
 import { article as a_docmost_review } from './articles/docmost-review'
@@ -137,6 +141,7 @@ import { article as a_vow_ask_your_files_review } from './articles/vow-ask-your-
 import { article as a_indie_ingenuity_compass_review } from './articles/indie-ingenuity-compass-review'
 import { article as a_onetrainer_review } from './articles/onetrainer-review'
 import { article as a_pr_agent_review } from './articles/pr-agent-review'
+import { article as a_openqodex_review } from './articles/openqodex-review'
 import { article as a_fabric_review } from './articles/fabric-review'
 import { article as a_bolt_diy_review } from './articles/bolt-diy-review'
 import { article as a_librephotos_review } from './articles/librephotos-review'
@@ -157,6 +162,7 @@ import { article as a_sprich_review } from './articles/sprich-review'
 import { article as a_weesper_neon_flow_review } from './articles/weesper-neon-flow-review'
 import { article as a_whispy_review } from './articles/whispy-review'
 import { article as a_pixafind_review } from './articles/pixafind-review'
+import { article as a_refto_review } from './articles/refto-review'
 import { article as a_rin_chat_review } from './articles/rin-chat-review'
 import { article as a_sablate_review } from './articles/sablate-review'
 import { article as a_cocoindex_review } from './articles/cocoindex-review'
@@ -226,6 +232,7 @@ import { article as a_labelme_review } from './articles/labelme-review'
 import { article as a_openwork_review } from './articles/openwork-review'
 import { article as a_airi_review } from './articles/airi-review'
 import { article as a_inbox_zero_review } from './articles/inbox-zero-review'
+import { article as a_inboxly_review } from './articles/inboxly-review'
 import { article as a_browser_use_review } from './articles/browser-use-review'
 import { article as a_nanobrowser_review } from './articles/nanobrowser-review'
 import { article as a_pagegrok_review } from './articles/pagegrok-review'
@@ -629,6 +636,7 @@ import { article as a_llmfit_review } from './articles/llmfit-review'
 import { article as a_orca_review } from './articles/orca-review'
 import { article as a_valo_review } from './articles/valo-review'
 import { article as a_webbrain_review } from './articles/webbrain-review'
+import { article as a_nativemind_review } from './articles/nativemind-review'
 import { article as a_atomic_review } from './articles/atomic-review'
 import { article as a_reactive_resume_review } from './articles/reactive-resume-review'
 import { article as a_t3_code_review } from './articles/t3-code-review'
@@ -836,6 +844,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'osaurus-ai-review':                             a_osaurus_ai_review,
   'hanoki-review':                                 a_hanoki_review,
   'voxa-review':                                   a_voxa_review,
+  'voxtmini-review':                               a_voxtmini_review,
   'jarvis-mac-review':                             a_jarvis_mac_review,
   'locally-ai-review':                             a_locally_ai_review,
   'arbiter-local-ai-chat-review':                  a_arbiter_local_ai_chat_review,
@@ -959,6 +968,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'weesper-transcribe-review':                     a_weesper_transcribe_review,
   'wafflenote-review':                             a_wafflenote_review,
   'thunai-edge-review': a_thunai_edge_review,
+  'loyal-ai-review': a_loyal_ai_review,
   'vostlinx-review':                               a_vostlinx_review,
   'outlier-review':                                a_outlier_review,
   'readanydoc-review':                             a_readanydoc_review,
@@ -977,6 +987,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'notely-voice-review': a_notely_voice_review,
   'voiceink-review': a_voiceink_review,
   'macparakeet-review': a_macparakeet_review,
+  'dicta-actnow-review': a_dicta_actnow_review,
   'murmure-review': a_murmure_review,
   'voicetypr-review': a_voicetypr_review,
   'smart-second-brain-review': a_smart_second_brain_review,
@@ -995,6 +1006,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'netron-review': a_netron_review,
   'turnstone-review': a_turnstone_review,
   'lekh-ai-review': a_lekh_ai_review,
+  'colloqio-review': a_colloqio_review,
   'local-by-base-compute-review': a_local_by_base_compute_review,
   'apfel-review': a_apfel_review,
   'docmost-review': a_docmost_review,
@@ -1031,6 +1043,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'indie-ingenuity-compass-review': a_indie_ingenuity_compass_review,
   'onetrainer-review': a_onetrainer_review,
   'pr-agent-review': a_pr_agent_review,
+  'openqodex-review': a_openqodex_review,
   'fabric-review': a_fabric_review,
   'bolt-diy-review': a_bolt_diy_review,
   'librephotos-review': a_librephotos_review,
@@ -1051,6 +1064,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'weesper-neon-flow-review':                      a_weesper_neon_flow_review,
   'whispy-review':                                 a_whispy_review,
   'pixafind-review':                               a_pixafind_review,
+  'refto-review': a_refto_review,
   'rin-chat-review':                               a_rin_chat_review,
   'sablate-review':                                a_sablate_review,
   'cocoindex-review':                              a_cocoindex_review,
@@ -1120,6 +1134,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'openwork-review':                               a_openwork_review,
   'airi-review':                                   a_airi_review,
   'inbox-zero-review':                             a_inbox_zero_review,
+  'inboxly-review':                                a_inboxly_review,
   'browser-use-review':                            a_browser_use_review,
   'nanobrowser-review':                            a_nanobrowser_review,
   'pagegrok-review': a_pagegrok_review,
@@ -1308,6 +1323,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'orca-review':                                         a_orca_review,
   'valo-review':                                         a_valo_review,
   'webbrain-review':                                     a_webbrain_review,
+  'nativemind-review':                                   a_nativemind_review,
   'atomic-review':                                       a_atomic_review,
   'reactive-resume-review':                              a_reactive_resume_review,
   't3-code-review':                                      a_t3_code_review,

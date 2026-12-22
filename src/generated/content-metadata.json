@@ -3991,7 +3991,7 @@
       "images": []
     },
     "ai-code-review": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4970,8 +4970,8 @@
       "images": []
     },
     "prompt-governance-production": {
-      "dateModified": "2026-11-02",
-      "lastFactChecked": "2026-11-02 — EU AI Act Digital Omnibus (Regulation (EU) 2026/1744), Promptfoo/OpenAI announcement, PromptHub, Braintrust and Langfuse pricing and features re-checked against vendor pages",
+      "dateModified": "2026-12-22",
+      "lastFactChecked": "2026-12-22 — EU AI Act timeline changes (Regulation (EU) 2026/1744) read in secondary legal summaries; Promptfoo/OpenAI announcement, PromptHub, Braintrust and Langfuse pricing and features, Langfuse caching documentation and OWASP LLM07 read on 22 December 2026",
       "publishDate": "2026-05-02",
       "hasSections": true,
       "langs": [
@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 520 listed projects."
+          "title": "The 14 categories of the directory, covering 528 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -8991,6 +8991,24 @@
       ],
       "images": []
     },
+    "voxtmini-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "jarvis-mac-review": {
       "dateModified": "2026-12-13",
       "lastFactChecked": null,
@@ -10917,6 +10935,24 @@
       ],
       "images": []
     },
+    "loyal-ai-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "vostlinx-review": {
       "dateModified": "2026-12-08",
       "lastFactChecked": null,
@@ -11241,6 +11277,24 @@
       ],
       "images": []
     },
+    "dicta-actnow-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "murmure-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
@@ -11548,6 +11602,24 @@
       "images": []
     },
     "lekh-ai-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "colloqio-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
@@ -12213,6 +12285,24 @@
       ],
       "images": []
     },
+    "openqodex-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "fabric-review": {
       "dateModified": "2026-12-21",
       "lastFactChecked": null,
@@ -12573,6 +12663,24 @@
       ],
       "images": []
     },
+    "refto-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "rin-chat-review": {
       "dateModified": "2026-11-22",
       "lastFactChecked": null,
@@ -12628,7 +12736,7 @@
       "images": []
     },
     "opendataloader-pdf-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-11-15",
       "hasSections": true,
@@ -12682,7 +12790,7 @@
       "images": []
     },
     "nutrient-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -13078,7 +13186,7 @@
       "images": []
     },
     "home-gallery-review": {
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-30",
       "hasSections": true,
@@ -13420,7 +13528,7 @@
       "images": []
     },
     "localmindai-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13801,6 +13909,24 @@
       "dateModified": "2026-11-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "inboxly-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
       "hasSections": true,
       "langs": [
         "en",
@@ -14500,7 +14626,7 @@
       "images": []
     },
     "local-operator-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -16947,6 +17073,24 @@
       ],
       "images": []
     },
+    "nativemind-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "atomic-review": {
       "dateModified": "2026-12-01",
       "lastFactChecked": null,
@@ -18031,7 +18175,7 @@
       "images": []
     },
     "bestQuantization6gbVram": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-05-23",
       "hasSections": true,
@@ -19345,7 +19489,7 @@
       "images": []
     },
     "localAiTrend2027SmallLanguageModels": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
