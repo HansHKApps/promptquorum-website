@@ -1,0 +1,514 @@
+
+## 2026-12-22 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- GitHub repository ([github.com/weaviate/weaviate](https://github.com/weaviate/weaviate)) shows roughly 
+- Combines vector similarity search with BM25 keyword search in a single hybrid query, plus REST and gRPC APIs (GraphQL is deprecated)
+- GraphQL API Deprecation Timeline
+- weaviate-graphql-deprecation
+- Offers REST and gRPC APIs plus a GraphQL API that has been deprecated since October 26, 2026, with official client libraries for Python, TypeScript/JavaScript, Go, Java, and C#/.NET
+- GitHub repository shows roughly 
+-  stars and around 1,450 forks
+- Core function: a database that indexes vector embeddings alongside structured object data, queryable via REST or gRPC (the GraphQL API is deprecated)
+- Weaviate is licensed under a split model, not a single license: the core engine is BSD-3-Clause, while a defined set of features in the `wl/` directory require a separate, paid Weaviate License key. GitHub\'s repository metadata reports the overall license as "Other" because of this split — verify t
+- Namespaces isolate users\' resources and data on a shared cluster, a building block for multi-team deployments, per the [official GitHub releases page](https://github.com/weaviate/weaviate/releases). Namespaces are part of the Platform Edition and need a license key.
+- v1.41 — Namespaces with replication factor 3 and suspend
+- Released November 23, 2026: adds replication factor 3 and suspend support for namespaces, further HFresh index optimizations and advanced API key management, per the [official GitHub releases page](https://github.com/weaviate/weaviate/releases). The latest patch release is v1.41.3 (December 10, 2026
+- Version numbers and dates above come from Weaviate\'s [official GitHub releases page](https://github.com/weaviate/weaviate/releases) — check that page directly for anything shipped after this review\'s publish date, since Weaviate ships new point releases frequently, sometimes more than once a week.
+-  stars and around 1,450 forks. The latest release is v1.41.3 (December 10, 2026) and the repository was last pushed to on December 21, 2026 (GitHub, checked December 22, 2026), so the project is actively maintained and no stale-project warning applies.
+- **Language-specific tokenizers for BM25** — opt-in `kagome_ja` (Japanese), `kagome_kr` (Korean) and `gse_ch` (Chinese) tokenizers, enabled through environment variables, for keyword search in Japanese, Korean and Chinese text
+- `docker run -p 8080:8080 -p 50051:50051 cr.weaviate.io/semitechnologies/weaviate:1.41.3`
+- Requires a paid license key (`LICENSE_KEY` environment variable); a free 30-day Enterprise trial key is offered, Platform Edition is quoted by sales
+- Enterprise Edition: shard self-recovery, deduplicated backups and a support SLA. Platform Edition: everything in Enterprise plus namespaces. The gated scope follows the `wl/` directory, so check the [LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE) file and the [Enterprise Edition](h
+- Free plan at $0 (100,000 objects, 1 GB memory, 10 GB disk); Flex from $45/month; Premium on request — per the [pricing page](https://weaviate.io/pricing), checked December 22, 2026
+- A fully managed cluster with no self-hosting or license-key management required; separate from the self-hosted licensing model above. Flex bills vector dimensions from $0.00465 per million and storage from $0.12 per GiB, with backups billed on top
+- weaviate-graphql-deprecation
+- Weaviate GraphQL API Deprecation Timeline
+- **Weaviate deprecated its GraphQL API on October 26, 2026 and plans to switch it off on Weaviate Cloud by May 1, 2027; self-hosted versions released before that date keep it.** The dates below come from Weaviate\'s [GraphQL deprecation notice](https://weaviate.io/blog/graphql-api-deprecation).
+- Weaviate Cloud, September 30, 2026: new clusters are created without GraphQL
+- October 26, 2026: GraphQL is deprecated; nothing changes yet on Weaviate Cloud or in self-hosted Weaviate
+- Weaviate Cloud, December 1, 2026: GraphQL is switched off on clusters that have not used it in the previous 30 days
+- Weaviate Cloud, May 1, 2027: GraphQL is switched off on all remaining clusters
+- Self-hosted: every version released before May 1, 2027 keeps a working GraphQL API; the first minor release after that date disables it by default (it can be re-enabled), and a later release removes it, with no date given
+- Who is affected: raw GraphQL queries and older clients (Python v3, TypeScript v2, Java v5, Go v5 and earlier); the current Python, TypeScript, Java and C# clients use gRPC, and Go users should move to the v6 client
+- Once GraphQL is disabled, `POST /v1/graphql` returns HTTP 422 ("graphql api is disabled"). Self-hosted users can switch it off early with `DISABLE_GRAPHQL=true`. Check the [deprecation notice](https://weaviate.io/blog/graphql-api-deprecation) for changes after December 22, 2026.
+- REST and gRPC; GraphQL has been deprecated since October 26, 2026
+- If your priority is a database that also handles the retrieval-to-generation step in one query (generative search), Weaviate\'s feature set covers more ground out of the box. If your priority is a simpler, uniformly Apache-2.0-licensed core with no feature-gating to track, evaluate [Qdrant](/power-l
+- You want official gRPC-based client libraries for Python, TypeScript/JavaScript, Go, Java and C#/.NET (the GraphQL API is deprecated, see the deprecation timeline above)
+- Mistake 5: Building new code on the GraphQL API
+- Weaviate deprecated GraphQL on October 26, 2026 and plans to switch it off on Weaviate Cloud by May 1, 2027. New projects should use the official client libraries, which use gRPC, instead of raw GraphQL queries.
+- Yes, but it is deprecated. Weaviate exposes REST, gRPC and GraphQL APIs, and deprecated GraphQL on October 26, 2026: Weaviate Cloud switches it off by May 1, 2027, while self-hosted versions released before that date keep it. New projects should use the official client libraries for Python, TypeScri
+- Which Weaviate features need a license key?
+- Per Weaviate\'s edition pages, Community Edition (BSD-3-Clause) covers vector, hybrid and keyword search, structured filtering, vector compression, replication and backups with no time limit or usage cap. Enterprise Edition adds shard self-recovery and deduplicated backups plus a support SLA, unlock
+- Does Weaviate support keyword search in Japanese, Korean and Chinese?
+- Yes, through opt-in tokenizers. Weaviate\'s collection configuration lists `kagome_ja` for Japanese, `kagome_kr` for Korean and `gse_ch` for Chinese, each enabled with an environment variable (`ENABLE_TOKENIZER_KAGOME_JA`, `ENABLE_TOKENIZER_KAGOME_KR`, `ENABLE_TOKENIZER_GSE_CH`) because they are not
+- Weaviate\'s GitHub repository shows roughly 
+-  stars and around 1,450 forks — check the [live repository](https://github.com/weaviate/weaviate) for the current count, since it changes continuously.
+- https://weaviate.io/pricing
+- Official Weaviate Cloud plans, free-plan limits and usage-based rates.
+- https://weaviate.io/community-edition
+- Weaviate Community Edition
+- What the BSD-3-Clause Community Edition includes, with no time limit or usage cap.
+- https://weaviate.io/enterprise-edition
+- Weaviate Enterprise Edition
+- Enterprise features unlocked by a license key, and the free 30-day trial.
+- https://weaviate.io/platform-edition
+- Weaviate Platform Edition
+- The edition that adds namespaces on top of Enterprise Edition.
+- https://weaviate.io/blog/graphql-api-deprecation
+- Weaviate GraphQL API deprecation notice
+- The official timeline for deprecating the GraphQL API on Weaviate Cloud and in self-hosted Weaviate.
+- https://docs.weaviate.io/weaviate/config-refs/collections
+- Weaviate collection configuration reference
+- The list of tokenization options, including the opt-in Japanese, Korean and Chinese tokenizers.
+- Das GitHub-Repository ([github.com/weaviate/weaviate](https://github.com/weaviate/weaviate)) zeigt rund 
+- Kombiniert Vektor-Ähnlichkeitssuche mit BM25-Keyword-Suche in einer einzigen Hybrid-Abfrage, plus REST- und gRPC-APIs (GraphQL ist abgekündigt)
+- Zeitplan zur Abkündigung der GraphQL-API
+- weaviate-graphql-deprecation
+- Bietet REST- und gRPC-APIs sowie eine GraphQL-API, die seit dem 26. Oktober 2026 abgekündigt ist, mit offiziellen Client-Bibliotheken für Python, TypeScript/JavaScript, Go, Java und C#/.NET
+- Das GitHub-Repository zeigt rund 
+-  Sterne und rund 1.450 Forks
+- Kernfunktion: eine Datenbank, die Vektor-Embeddings zusammen mit strukturierten Objektdaten indexiert, abfragbar über REST oder gRPC (die GraphQL-API ist abgekündigt)
+- Weaviate ist unter einem geteilten Modell lizenziert, nicht unter einer einzigen Lizenz: Die Kern-Engine ist BSD-3-Clause, während ein definierter Satz von Funktionen im `wl/`-Verzeichnis einen separaten, kostenpflichtigen Weaviate-License-Schlüssel erfordert. GitHubs Repository-Metadaten weisen die
+- Namespaces trennen die Ressourcen und Daten verschiedener Nutzer auf einem gemeinsamen Cluster – ein Baustein für Bereitstellungen mit mehreren Teams, laut der [offiziellen GitHub-Releases-Seite](https://github.com/weaviate/weaviate/releases). Namespaces gehören zur Platform Edition und benötigen ei
+- v1.41 — Namespaces mit Replikationsfaktor 3 und Suspend
+- Erschien am 23. November 2026: ergänzt für Namespaces Replikationsfaktor 3 und Suspend-Unterstützung, weitere Optimierungen am HFresh-Index sowie eine erweiterte API-Key-Verwaltung, laut der [offiziellen GitHub-Releases-Seite](https://github.com/weaviate/weaviate/releases). Das aktuelle Patch-Releas
+- Versionsnummern und Daten oben stammen von Weaviates [offizieller GitHub-Releases-Seite](https://github.com/weaviate/weaviate/releases) — prüfen Sie diese Seite direkt für alles, was nach dem Veröffentlichungsdatum dieser Rezension erschienen ist, da Weaviate häufig neue Punkt-Releases liefert, teil
+-  Sterne und rund 1.450 Forks. Das aktuelle Release ist v1.41.3 (10. Dezember 2026); das Repository wurde zuletzt am 21. Dezember 2026 aktualisiert (GitHub, geprüft am 22. Dezember 2026), das Projekt wird also aktiv gepflegt und eine Warnung vor einem verwaisten Projekt entfällt.
+- **Sprachspezifische Tokenizer für BM25** — optionale Tokenizer `kagome_ja` (Japanisch), `kagome_kr` (Koreanisch) und `gse_ch` (Chinesisch), die per Umgebungsvariable aktiviert werden, für die Keyword-Suche in japanischen, koreanischen und chinesischen Texten
+- `docker run -p 8080:8080 -p 50051:50051 cr.weaviate.io/semitechnologies/weaviate:1.41.3`
+- Erfordert einen kostenpflichtigen Lizenzschlüssel (Umgebungsvariable `LICENSE_KEY`); für Enterprise gibt es einen kostenlosen 30-Tage-Testschlüssel, die Platform Edition wird über den Vertrieb angeboten
+- Enterprise Edition: Shard-Selbstwiederherstellung, deduplizierte Backups und ein Support-SLA. Platform Edition: alles aus Enterprise plus Namespaces. Der gesperrte Umfang folgt dem `wl/`-Verzeichnis; die aktuelle Liste steht in der Datei [LICENSE](https://github.com/weaviate/weaviate/blob/main/LICEN
+- Free-Plan für 0 $ (100.000 Objekte, 1 GB Arbeitsspeicher, 10 GB Festplatte); Flex ab 45 $/Monat; Premium auf Anfrage — laut [Preisseite](https://weaviate.io/pricing), geprüft am 22. Dezember 2026
+- Ein vollständig verwalteter Cluster ohne Self-Hosting oder Lizenzschlüssel-Verwaltung; getrennt vom oben beschriebenen Self-Hosted-Lizenzmodell. Flex berechnet Vektordimensionen ab 0,00465 $ pro Million und Speicher ab 0,12 $ pro GiB, Backups kommen hinzu
+- weaviate-graphql-deprecation
+- Zeitplan zur Abkündigung der Weaviate-GraphQL-API
+- **Weaviate hat seine GraphQL-API am 26. Oktober 2026 abgekündigt und plant, sie in Weaviate Cloud bis zum 1. Mai 2027 abzuschalten; selbst gehostete Versionen, die vor diesem Datum erscheinen, behalten sie.** Die folgenden Daten stammen aus Weaviates [Hinweis zur Abkündigung der GraphQL-API](https:/
+- Weaviate Cloud, 30. September 2026: Neue Cluster werden ohne GraphQL angelegt
+- 26. Oktober 2026: GraphQL ist abgekündigt; in Weaviate Cloud und in selbst gehostetem Weaviate ändert sich zunächst nichts
+- Weaviate Cloud, 1. Dezember 2026: GraphQL wird auf Clustern abgeschaltet, die es in den letzten 30 Tagen nicht genutzt haben
+- Weaviate Cloud, 1. Mai 2027: GraphQL wird auf allen übrigen Clustern abgeschaltet
+- Selbst gehostet: Jede vor dem 1. Mai 2027 veröffentlichte Version behält eine funktionierende GraphQL-API; das erste Minor-Release nach diesem Datum deaktiviert sie standardmäßig (sie lässt sich wieder aktivieren), ein späteres Release entfernt sie, ein Datum nennt Weaviate nicht
+- Wer betroffen ist: direkte GraphQL-Abfragen und ältere Clients (Python v3, TypeScript v2, Java v5, Go v5 und früher); die aktuellen Clients für Python, TypeScript, Java und C# nutzen gRPC, Go-Nutzer sollten auf den v6-Client wechseln
+- Ist GraphQL deaktiviert, liefert `POST /v1/graphql` den HTTP-Status 422 ("graphql api is disabled"). Selbst gehostete Instanzen lassen sich mit `DISABLE_GRAPHQL=true` schon vorab abschalten. Änderungen nach dem 22. Dezember 2026 stehen im [Hinweis zur Abkündigung](https://weaviate.io/blog/graphql-ap
+- REST und gRPC; GraphQL ist seit dem 26. Oktober 2026 abgekündigt
+- Wenn Ihre Priorität eine Datenbank ist, die auch den Schritt von Retrieval zu Generierung in einer Abfrage übernimmt (generative Suche), deckt Weaviates Funktionsumfang von Haus aus mehr ab. Wenn Ihre Priorität ein einfacherer, einheitlich Apache-2.0-lizenzierter Kern ohne zu verfolgende Feature-Spe
+- Sie offizielle, auf gRPC basierende Client-Bibliotheken für Python, TypeScript/JavaScript, Go, Java und C#/.NET wollen (die GraphQL-API ist abgekündigt, siehe den Zeitplan oben)
+- Fehler 5: Neuen Code auf der GraphQL-API aufbauen
+- Weaviate hat GraphQL am 26. Oktober 2026 abgekündigt und plant, es in Weaviate Cloud bis zum 1. Mai 2027 abzuschalten. Neue Projekte sollten statt direkter GraphQL-Abfragen die offiziellen Client-Bibliotheken nutzen, die gRPC verwenden.
+- Ja, aber sie ist abgekündigt. Weaviate stellt REST-, gRPC- und GraphQL-APIs bereit und hat GraphQL am 26. Oktober 2026 abgekündigt: Weaviate Cloud schaltet es bis zum 1. Mai 2027 ab, selbst gehostete Versionen, die vor diesem Datum erscheinen, behalten es. Neue Projekte sollten die offiziellen Clien
+- Welche Weaviate-Funktionen benötigen einen Lizenzschlüssel?
+- Laut Weaviates Editionsseiten deckt die Community Edition (BSD-3-Clause) Vektor-, Hybrid- und Keyword-Suche, strukturierte Filterung, Vektorkompression, Replikation und Backups ab, ohne Zeitlimit oder Nutzungsgrenze. Die Enterprise Edition ergänzt Shard-Selbstwiederherstellung und deduplizierte Back
+- Unterstützt Weaviate die Keyword-Suche auf Japanisch, Koreanisch und Chinesisch?
+- Ja, über optionale Tokenizer. Weaviates Collection-Konfiguration nennt `kagome_ja` für Japanisch, `kagome_kr` für Koreanisch und `gse_ch` für Chinesisch; jeder muss per Umgebungsvariable aktiviert werden (`ENABLE_TOKENIZER_KAGOME_JA`, `ENABLE_TOKENIZER_KAGOME_KR`, `ENABLE_TOKENIZER_GSE_CH`), weil si
+- Weaviates GitHub-Repository zeigt rund 
+-  Sterne und rund 1.450 Forks — die aktuelle Zahl im [Live-Repository](https://github.com/weaviate/weaviate) prüfen, da sie sich fortlaufend ändert.
+- https://weaviate.io/pricing
+- Offizielle Weaviate-Cloud-Pläne, Grenzen des Free-Plans und nutzungsbasierte Preise.
+- https://weaviate.io/community-edition
+- Weaviate Community Edition
+- Was die BSD-3-Clause-lizenzierte Community Edition enthält, ohne Zeitlimit oder Nutzungsgrenze.
+- https://weaviate.io/enterprise-edition
+- Weaviate Enterprise Edition
+- Enterprise-Funktionen, die per Lizenzschlüssel freigeschaltet werden, und der kostenlose 30-Tage-Test.
+- https://weaviate.io/platform-edition
+- Weaviate Platform Edition
+- Die Edition, die auf Enterprise zusätzlich Namespaces bietet.
+- https://weaviate.io/blog/graphql-api-deprecation
+- Weaviate: Hinweis zur Abkündigung der GraphQL-API
+- Der offizielle Zeitplan zur Abkündigung der GraphQL-API in Weaviate Cloud und in selbst gehostetem Weaviate.
+- https://docs.weaviate.io/weaviate/config-refs/collections
+- Weaviate-Referenz zur Collection-Konfiguration
+- Die Liste der Tokenisierungsoptionen, einschließlich der optionalen Tokenizer für Japanisch, Koreanisch und Chinesisch.
+- Le dépôt GitHub ([github.com/weaviate/weaviate](https://github.com/weaviate/weaviate)) affiche environ 
+- Combine la recherche par similarité vectorielle et la recherche par mots-clés BM25 en une seule requête hybride, avec des API REST et gRPC (GraphQL est déprécié)
+- Calendrier de dépréciation de l\'API GraphQL
+- weaviate-graphql-deprecation
+- Propose des API REST et gRPC ainsi qu\'une API GraphQL dépréciée depuis le 26 octobre 2026, avec des bibliothèques clientes officielles pour Python, TypeScript/JavaScript, Go, Java et C#/.NET
+- Le dépôt GitHub affiche environ 
+-  étoiles et environ 1 450 forks
+- Fonction principale : une base de données qui indexe des embeddings vectoriels aux côtés de données d\'objets structurées, interrogeable via REST ou gRPC (l\'API GraphQL est dépréciée)
+- Weaviate est distribué sous un modèle de licence scindé, et non sous une licence unique : le moteur central est sous BSD-3-Clause, tandis qu\'un ensemble défini de fonctionnalités du répertoire `wl/` nécessite une clé Weaviate License payante distincte. Les métadonnées du dépôt GitHub indiquent la l
+- Les Namespaces isolent les ressources et les données des utilisateurs sur un cluster partagé, une brique pour les déploiements multi-équipes, selon la [page officielle des releases GitHub](https://github.com/weaviate/weaviate/releases). Les Namespaces font partie de la Platform Edition et nécessiten
+- v1.41 — Namespaces avec facteur de réplication 3 et suspension
+- Publiée le 23 novembre 2026 : ajoute aux Namespaces le facteur de réplication 3 et la suspension, de nouvelles optimisations de l\'index HFresh et une gestion avancée des clés d\'API, selon la [page officielle des releases GitHub](https://github.com/weaviate/weaviate/releases). La dernière version c
+- Les numéros de version et dates ci-dessus proviennent de la [page officielle des releases GitHub](https://github.com/weaviate/weaviate/releases) de Weaviate — consultez-la directement pour tout ce qui a été publié après la date de publication de cet avis, Weaviate publiant fréquemment de nouvelles v
+-  étoiles et environ 1 450 forks. La dernière version est la v1.41.3 (10 décembre 2026) et le dépôt a reçu son dernier push le 21 décembre 2026 (GitHub, vérifié le 22 décembre 2026) : le projet est activement maintenu et aucun avertissement de projet inactif ne s\'applique.
+- **Tokeniseurs propres à chaque langue pour BM25** — tokeniseurs optionnels `kagome_ja` (japonais), `kagome_kr` (coréen) et `gse_ch` (chinois), activés par variables d\'environnement, pour la recherche par mots-clés dans des textes japonais, coréens et chinois
+- `docker run -p 8080:8080 -p 50051:50051 cr.weaviate.io/semitechnologies/weaviate:1.41.3`
+- Nécessite une clé de licence payante (variable d\'environnement `LICENSE_KEY`) ; une clé d\'essai Enterprise gratuite de 30 jours est proposée, la Platform Edition se fait sur devis
+- Enterprise Edition : auto-récupération des shards, sauvegardes dédupliquées et SLA de support. Platform Edition : tout Enterprise plus les Namespaces. Le périmètre verrouillé suit le répertoire `wl/` ; consultez le fichier [LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE) et la page 
+- Offre gratuite à 0 $ (100 000 objets, 1 Go de mémoire, 10 Go de disque) ; Flex dès 45 $/mois ; Premium sur demande — selon la [page de tarifs](https://weaviate.io/pricing), vérifiée le 22 décembre 2026
+- Un cluster entièrement géré, sans auto-hébergement ni gestion de clé de licence ; distinct du modèle de licence auto-hébergé ci-dessus. Flex facture les dimensions vectorielles dès 0,00465 $ par million et le stockage dès 0,12 $ par Gio, les sauvegardes étant facturées en plus
+- weaviate-graphql-deprecation
+- Calendrier de dépréciation de l\'API GraphQL de Weaviate
+- **Weaviate a déprécié son API GraphQL le 26 octobre 2026 et prévoit de la désactiver sur Weaviate Cloud d\'ici le 1er mai 2027 ; les versions auto-hébergées publiées avant cette date la conservent.** Les dates ci-dessous proviennent de l\'[avis de dépréciation GraphQL](https://weaviate.io/blog/graph
+- Weaviate Cloud, 30 septembre 2026 : les nouveaux clusters sont créés sans GraphQL
+- 26 octobre 2026 : GraphQL est déprécié ; rien ne change encore sur Weaviate Cloud ni dans Weaviate auto-hébergé
+- Weaviate Cloud, 1er décembre 2026 : GraphQL est désactivé sur les clusters qui ne l\'ont pas utilisé au cours des 30 derniers jours
+- Weaviate Cloud, 1er mai 2027 : GraphQL est désactivé sur tous les clusters restants
+- Auto-hébergé : toute version publiée avant le 1er mai 2027 conserve une API GraphQL fonctionnelle ; la première version mineure après cette date la désactive par défaut (elle peut être réactivée), et une version ultérieure la supprime, sans date annoncée
+- Qui est concerné : les requêtes GraphQL directes et les anciens clients (Python v3, TypeScript v2, Java v5, Go v5 et antérieurs) ; les clients actuels Python, TypeScript, Java et C# utilisent gRPC, et les utilisateurs de Go doivent passer au client v6
+- Une fois GraphQL désactivé, `POST /v1/graphql` renvoie le code HTTP 422 ("graphql api is disabled"). En auto-hébergé, `DISABLE_GRAPHQL=true` permet de le désactiver dès maintenant. Consultez l\'[avis de dépréciation](https://weaviate.io/blog/graphql-api-deprecation) pour les changements postérieurs 
+- REST et gRPC ; GraphQL est déprécié depuis le 26 octobre 2026
+- Si votre priorité est une base de données qui gère aussi l\'étape de génération à partir de la récupération en une seule requête (recherche générative), l\'ensemble de fonctionnalités de Weaviate couvre plus de terrain de série. Si votre priorité est un cœur plus simple, uniformément sous licence Ap
+- Vous voulez des bibliothèques clientes officielles basées sur gRPC pour Python, TypeScript/JavaScript, Go, Java et C#/.NET (l\'API GraphQL est dépréciée, voir le calendrier ci-dessus)
+- Erreur 5 : bâtir du nouveau code sur l\'API GraphQL
+- Weaviate a déprécié GraphQL le 26 octobre 2026 et prévoit de le désactiver sur Weaviate Cloud d\'ici le 1er mai 2027. Les nouveaux projets devraient utiliser les bibliothèques clientes officielles, qui reposent sur gRPC, plutôt que des requêtes GraphQL directes.
+- Oui, mais elle est dépréciée. Weaviate expose des API REST, gRPC et GraphQL, et a déprécié GraphQL le 26 octobre 2026 : Weaviate Cloud le désactive d\'ici le 1er mai 2027, tandis que les versions auto-hébergées publiées avant cette date le conservent. Les nouveaux projets devraient utiliser les bibl
+- Quelles fonctionnalités de Weaviate nécessitent une clé de licence ?
+- Selon les pages d\'édition de Weaviate, la Community Edition (BSD-3-Clause) couvre la recherche vectorielle, hybride et par mots-clés, le filtrage structuré, la compression vectorielle, la réplication et les sauvegardes, sans limite de durée ni d\'usage. L\'Enterprise Edition ajoute l\'auto-récupéra
+- Weaviate prend-il en charge la recherche par mots-clés en japonais, coréen et chinois ?
+- Oui, via des tokeniseurs optionnels. La configuration des collections de Weaviate recense `kagome_ja` pour le japonais, `kagome_kr` pour le coréen et `gse_ch` pour le chinois, chacun activé par une variable d\'environnement (`ENABLE_TOKENIZER_KAGOME_JA`, `ENABLE_TOKENIZER_KAGOME_KR`, `ENABLE_TOKENIZ
+- Le dépôt GitHub de Weaviate affiche environ 
+-  étoiles et environ 1 450 forks — vérifiez le [dépôt en direct](https://github.com/weaviate/weaviate) pour le nombre actuel, celui-ci changeant en continu.
+- https://weaviate.io/pricing
+- Offres officielles de Weaviate Cloud, limites de l\'offre gratuite et tarifs à l\'usage.
+- https://weaviate.io/community-edition
+- Weaviate Community Edition
+- Ce que comprend la Community Edition sous BSD-3-Clause, sans limite de durée ni d\'usage.
+- https://weaviate.io/enterprise-edition
+- Weaviate Enterprise Edition
+- Fonctions Enterprise débloquées par une clé de licence et essai gratuit de 30 jours.
+- https://weaviate.io/platform-edition
+- Weaviate Platform Edition
+- L\'édition qui ajoute les Namespaces à l\'Enterprise Edition.
+- https://weaviate.io/blog/graphql-api-deprecation
+- Avis de dépréciation de l\'API GraphQL de Weaviate
+- Le calendrier officiel de dépréciation de l\'API GraphQL sur Weaviate Cloud et en auto-hébergé.
+- https://docs.weaviate.io/weaviate/config-refs/collections
+- Référence de configuration des collections Weaviate
+- La liste des options de tokenisation, dont les tokeniseurs optionnels pour le japonais, le coréen et le chinois.
+- El repositorio en GitHub ([github.com/weaviate/weaviate](https://github.com/weaviate/weaviate)) muestra aproximadamente 
+- Combina la búsqueda por similitud vectorial con la búsqueda por palabras clave BM25 en una sola consulta híbrida, además de APIs REST y gRPC (GraphQL es obsoleto)
+- Calendario de obsolescencia de la API GraphQL
+- weaviate-graphql-deprecation
+- Ofrece APIs REST y gRPC, además de una API GraphQL obsoleta desde el 26 de octubre de 2026, con bibliotecas cliente oficiales para Python, TypeScript/JavaScript, Go, Java y C#/.NET
+- El repositorio en GitHub muestra aproximadamente 
+-  estrellas y unos 1.450 forks
+- Función principal: una base de datos que indexa embeddings vectoriales junto con datos de objetos estructurados, consultable vía REST o gRPC (la API GraphQL es obsoleta)
+- Weaviate tiene licencia bajo un modelo dividido, no bajo una única licencia: el motor principal es BSD-3-Clause, mientras que un conjunto definido de funciones en el directorio `wl/` requiere una clave de Weaviate License de pago independiente. Los metadatos del repositorio en GitHub reportan la lic
+- Los Namespaces aíslan los recursos y datos de los usuarios en un clúster compartido, una pieza para despliegues con varios equipos, según la [página oficial de releases en GitHub](https://github.com/weaviate/weaviate/releases). Los Namespaces forman parte de la Platform Edition y requieren una clave
+- v1.41 — Namespaces con factor de replicación 3 y suspensión
+- Publicada el 23 de noviembre de 2026: añade a los Namespaces el factor de replicación 3 y la suspensión, más optimizaciones del índice HFresh y gestión avanzada de claves de API, según la [página oficial de releases en GitHub](https://github.com/weaviate/weaviate/releases). La última versión de parc
+- Los números de versión y las fechas anteriores provienen de la [página oficial de releases en GitHub](https://github.com/weaviate/weaviate/releases) de Weaviate — consulta esa página directamente para cualquier novedad publicada después de la fecha de este análisis, ya que Weaviate lanza versiones p
+-  estrellas y unos 1.450 forks. La última versión es la v1.41.3 (10 de diciembre de 2026) y el repositorio recibió su último push el 21 de diciembre de 2026 (GitHub, comprobado el 22 de diciembre de 2026), así que el proyecto se mantiene activamente y no se aplica ninguna advertencia de proyecto inac
+- **Tokenizadores específicos por idioma para BM25** — tokenizadores opcionales `kagome_ja` (japonés), `kagome_kr` (coreano) y `gse_ch` (chino), que se activan con variables de entorno, para la búsqueda por palabras clave en textos en japonés, coreano y chino
+- `docker run -p 8080:8080 -p 50051:50051 cr.weaviate.io/semitechnologies/weaviate:1.41.3`
+- Requiere una clave de licencia de pago (variable de entorno `LICENSE_KEY`); se ofrece una clave de prueba Enterprise gratuita de 30 días y la Platform Edition se cotiza con ventas
+- Enterprise Edition: autorrecuperación de shards, copias de seguridad deduplicadas y un SLA de soporte. Platform Edition: todo lo de Enterprise más los Namespaces. El alcance bloqueado sigue el directorio `wl/`; consulta el archivo [LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE) y l
+- Plan gratuito a 0 $ (100.000 objetos, 1 GB de memoria, 10 GB de disco); Flex desde 45 $/mes; Premium bajo consulta — según la [página de precios](https://weaviate.io/pricing), comprobada el 22 de diciembre de 2026
+- Un clúster totalmente gestionado sin necesidad de autoalojamiento ni de gestionar la clave de licencia; independiente del modelo de licencia autoalojado descrito arriba. Flex factura las dimensiones vectoriales desde 0,00465 $ por millón y el almacenamiento desde 0,12 $ por GiB, con las copias de se
+- weaviate-graphql-deprecation
+- Calendario de obsolescencia de la API GraphQL de Weaviate
+- **Weaviate declaró obsoleta su API GraphQL el 26 de octubre de 2026 y prevé desactivarla en Weaviate Cloud antes del 1 de mayo de 2027; las versiones autoalojadas publicadas antes de esa fecha la conservan.** Las fechas siguientes proceden del [aviso de obsolescencia de GraphQL](https://weaviate.io/
+- Weaviate Cloud, 30 de septiembre de 2026: los clústeres nuevos se crean sin GraphQL
+- 26 de octubre de 2026: GraphQL pasa a ser obsoleto; por ahora no cambia nada en Weaviate Cloud ni en Weaviate autoalojado
+- Weaviate Cloud, 1 de diciembre de 2026: GraphQL se desactiva en los clústeres que no lo han usado en los últimos 30 días
+- Weaviate Cloud, 1 de mayo de 2027: GraphQL se desactiva en todos los clústeres restantes
+- Autoalojado: toda versión publicada antes del 1 de mayo de 2027 conserva una API GraphQL funcional; la primera versión menor posterior a esa fecha la desactiva por defecto (se puede reactivar) y una versión posterior la elimina, sin fecha indicada
+- A quién afecta: a las consultas GraphQL directas y a los clientes antiguos (Python v3, TypeScript v2, Java v5, Go v5 y anteriores); los clientes actuales de Python, TypeScript, Java y C# usan gRPC, y quienes usan Go deben pasar al cliente v6
+- Cuando GraphQL está desactivado, `POST /v1/graphql` devuelve HTTP 422 ("graphql api is disabled"). En autoalojado puedes desactivarlo antes con `DISABLE_GRAPHQL=true`. Consulta el [aviso de obsolescencia](https://weaviate.io/blog/graphql-api-deprecation) por si hay cambios posteriores al 22 de dicie
+- REST y gRPC; GraphQL es obsoleto desde el 26 de octubre de 2026
+- Si tu prioridad es una base de datos que también gestione el paso de recuperación a generación en una sola consulta (búsqueda generativa), el conjunto de funciones de Weaviate cubre más de serie. Si tu prioridad es un núcleo más simple, uniformemente licenciado bajo Apache-2.0 y sin funciones bloque
+- Quieres bibliotecas cliente oficiales basadas en gRPC para Python, TypeScript/JavaScript, Go, Java y C#/.NET (la API GraphQL es obsoleta, consulta el calendario anterior)
+- Error 5: Construir código nuevo sobre la API GraphQL
+- Weaviate declaró obsoleto GraphQL el 26 de octubre de 2026 y prevé desactivarlo en Weaviate Cloud antes del 1 de mayo de 2027. Los proyectos nuevos deberían usar las bibliotecas cliente oficiales, que emplean gRPC, en lugar de consultas GraphQL directas.
+- Sí, pero es obsoleta. Weaviate expone APIs REST, gRPC y GraphQL, y declaró obsoleto GraphQL el 26 de octubre de 2026: Weaviate Cloud lo desactiva antes del 1 de mayo de 2027, mientras que las versiones autoalojadas publicadas antes de esa fecha lo conservan. Los proyectos nuevos deberían usar las bi
+- ¿Qué funciones de Weaviate requieren una clave de licencia?
+- Según las páginas de ediciones de Weaviate, la Community Edition (BSD-3-Clause) cubre la búsqueda vectorial, híbrida y por palabras clave, el filtrado estructurado, la compresión vectorial, la replicación y las copias de seguridad, sin límite de tiempo ni de uso. La Enterprise Edition añade la autor
+- ¿Admite Weaviate la búsqueda por palabras clave en japonés, coreano y chino?
+- Sí, mediante tokenizadores opcionales. La configuración de colecciones de Weaviate enumera `kagome_ja` para japonés, `kagome_kr` para coreano y `gse_ch` para chino, cada uno activado con una variable de entorno (`ENABLE_TOKENIZER_KAGOME_JA`, `ENABLE_TOKENIZER_KAGOME_KR`, `ENABLE_TOKENIZER_GSE_CH`) p
+- El repositorio en GitHub de Weaviate muestra aproximadamente 
+-  estrellas y unos 1.450 forks — comprueba el [repositorio en vivo](https://github.com/weaviate/weaviate) para el número actual, ya que cambia continuamente.
+- https://weaviate.io/pricing
+- Planes oficiales de Weaviate Cloud, límites del plan gratuito y precios por uso.
+- https://weaviate.io/community-edition
+- Weaviate Community Edition
+- Qué incluye la Community Edition con licencia BSD-3-Clause, sin límite de tiempo ni de uso.
+- https://weaviate.io/enterprise-edition
+- Weaviate Enterprise Edition
+- Funciones Enterprise desbloqueadas con una clave de licencia y prueba gratuita de 30 días.
+- https://weaviate.io/platform-edition
+- Weaviate Platform Edition
+- La edición que añade los Namespaces a la Enterprise Edition.
+- https://weaviate.io/blog/graphql-api-deprecation
+- Aviso de obsolescencia de la API GraphQL de Weaviate
+- El calendario oficial de obsolescencia de la API GraphQL en Weaviate Cloud y en Weaviate autoalojado.
+- https://docs.weaviate.io/weaviate/config-refs/collections
+- Referencia de configuración de colecciones de Weaviate
+- La lista de opciones de tokenización, incluidos los tokenizadores opcionales para japonés, coreano y chino.
+- O repositório no GitHub ([github.com/weaviate/weaviate](https://github.com/weaviate/weaviate)) mostra cerca de 
+- Combina busca por similaridade vetorial com busca por palavras-chave BM25 em uma única consulta híbrida, além de APIs REST e gRPC (o GraphQL está descontinuado)
+- Cronograma de descontinuação da API GraphQL
+- weaviate-graphql-deprecation
+- Oferece APIs REST e gRPC, além de uma API GraphQL descontinuada desde 26 de outubro de 2026, com bibliotecas cliente oficiais para Python, TypeScript/JavaScript, Go, Java e C#/.NET
+- O repositório no GitHub mostra cerca de 
+-  estrelas e cerca de 1.450 forks
+- Função principal: um banco de dados que indexa embeddings vetoriais junto com dados de objetos estruturados, consultável via REST ou gRPC (a API GraphQL está descontinuada)
+- O Weaviate é licenciado sob um modelo dividido, não sob uma licença única: o motor principal é BSD-3-Clause, enquanto um conjunto definido de recursos no diretório `wl/` exige uma chave de Weaviate License paga separada. Os metadados do repositório no GitHub reportam a licença geral como "Other" por
+- Os Namespaces isolam os recursos e os dados dos usuários em um cluster compartilhado, uma peça para implantações com várias equipes, segundo a [página oficial de releases no GitHub](https://github.com/weaviate/weaviate/releases). Os Namespaces fazem parte da Platform Edition e exigem uma chave de li
+- v1.41 — Namespaces com fator de replicação 3 e suspensão
+- Lançada em 23 de novembro de 2026: adiciona aos Namespaces o fator de replicação 3 e a suspensão, mais otimizações do índice HFresh e gerenciamento avançado de chaves de API, segundo a [página oficial de releases no GitHub](https://github.com/weaviate/weaviate/releases). A versão de correção mais re
+- Os números de versão e datas acima vêm da [página oficial de releases no GitHub](https://github.com/weaviate/weaviate/releases) do Weaviate — consulte essa página diretamente para qualquer novidade lançada após a data de publicação desta análise, já que o Weaviate lança novas versões pontuais com fr
+-  estrelas e cerca de 1.450 forks. A versão mais recente é a v1.41.3 (10 de dezembro de 2026) e o repositório recebeu seu último push em 21 de dezembro de 2026 (GitHub, conferido em 22 de dezembro de 2026); o projeto é mantido ativamente e nenhum aviso de projeto inativo se aplica.
+- **Tokenizadores específicos por idioma para BM25** — tokenizadores opcionais `kagome_ja` (japonês), `kagome_kr` (coreano) e `gse_ch` (chinês), ativados por variáveis de ambiente, para busca por palavras-chave em textos em japonês, coreano e chinês
+- `docker run -p 8080:8080 -p 50051:50051 cr.weaviate.io/semitechnologies/weaviate:1.41.3`
+- Exige uma chave de licença paga (variável de ambiente `LICENSE_KEY`); há uma chave de teste Enterprise gratuita de 30 dias e a Platform Edition é cotada com vendas
+- Enterprise Edition: autorrecuperação de shards, backups deduplicados e um SLA de suporte. Platform Edition: tudo do Enterprise mais os Namespaces. O escopo bloqueado segue o diretório `wl/`; consulte o arquivo [LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE) e a página da [Enterpris
+- Plano gratuito por US$ 0 (100.000 objetos, 1 GB de memória, 10 GB de disco); Flex a partir de US$ 45/mês; Premium sob consulta — segundo a [página de preços](https://weaviate.io/pricing), conferida em 22 de dezembro de 2026
+- Um cluster totalmente gerenciado sem necessidade de auto-hospedagem ou gerenciamento de chave de licença; separado do modelo de licenciamento auto-hospedado acima. O Flex cobra dimensões vetoriais a partir de US$ 0,00465 por milhão e armazenamento a partir de US$ 0,12 por GiB, com backups cobrados à
+- weaviate-graphql-deprecation
+- Cronograma de descontinuação da API GraphQL do Weaviate
+- **O Weaviate descontinuou sua API GraphQL em 26 de outubro de 2026 e planeja desativá-la no Weaviate Cloud até 1º de maio de 2027; as versões auto-hospedadas lançadas antes dessa data a mantêm.** As datas abaixo vêm do [aviso de descontinuação do GraphQL](https://weaviate.io/blog/graphql-api-depreca
+- Weaviate Cloud, 30 de setembro de 2026: novos clusters são criados sem GraphQL
+- 26 de outubro de 2026: o GraphQL é descontinuado; por enquanto nada muda no Weaviate Cloud nem no Weaviate auto-hospedado
+- Weaviate Cloud, 1º de dezembro de 2026: o GraphQL é desativado nos clusters que não o usaram nos últimos 30 dias
+- Weaviate Cloud, 1º de maio de 2027: o GraphQL é desativado em todos os clusters restantes
+- Auto-hospedado: toda versão lançada antes de 1º de maio de 2027 mantém uma API GraphQL funcional; a primeira versão menor após essa data a desativa por padrão (é possível reativá-la) e uma versão posterior a remove, sem data informada
+- Quem é afetado: consultas GraphQL diretas e clientes antigos (Python v3, TypeScript v2, Java v5, Go v5 e anteriores); os clientes atuais de Python, TypeScript, Java e C# usam gRPC, e quem usa Go deve migrar para o cliente v6
+- Com o GraphQL desativado, `POST /v1/graphql` retorna HTTP 422 ("graphql api is disabled"). No auto-hospedado, `DISABLE_GRAPHQL=true` permite desativá-lo antes. Consulte o [aviso de descontinuação](https://weaviate.io/blog/graphql-api-deprecation) para mudanças posteriores a 22 de dezembro de 2026.
+- REST e gRPC; o GraphQL está descontinuado desde 26 de outubro de 2026
+- Se a sua prioridade é um banco de dados que também cuide da etapa de recuperação até geração em uma única consulta (busca generativa), o conjunto de recursos do Weaviate já cobre mais de fábrica. Se a sua prioridade é um núcleo mais simples, uniformemente licenciado sob Apache-2.0 e sem bloqueio de 
+- Você quer bibliotecas cliente oficiais baseadas em gRPC para Python, TypeScript/JavaScript, Go, Java e C#/.NET (a API GraphQL está descontinuada, veja o cronograma acima)
+- Erro 5: construir código novo sobre a API GraphQL
+- O Weaviate descontinuou o GraphQL em 26 de outubro de 2026 e planeja desativá-lo no Weaviate Cloud até 1º de maio de 2027. Projetos novos devem usar as bibliotecas cliente oficiais, que usam gRPC, em vez de consultas GraphQL diretas.
+- Sim, mas ela está descontinuada. O Weaviate expõe APIs REST, gRPC e GraphQL e descontinuou o GraphQL em 26 de outubro de 2026: o Weaviate Cloud o desativa até 1º de maio de 2027, enquanto as versões auto-hospedadas lançadas antes dessa data o mantêm. Projetos novos devem usar as bibliotecas cliente 
+- Quais recursos do Weaviate exigem uma chave de licença?
+- Segundo as páginas de edições do Weaviate, a Community Edition (BSD-3-Clause) cobre busca vetorial, híbrida e por palavras-chave, filtragem estruturada, compressão vetorial, replicação e backups, sem limite de tempo nem de uso. A Enterprise Edition adiciona a autorrecuperação de shards e os backups 
+- O Weaviate suporta busca por palavras-chave em japonês, coreano e chinês?
+- Sim, por meio de tokenizadores opcionais. A configuração de coleções do Weaviate lista `kagome_ja` para japonês, `kagome_kr` para coreano e `gse_ch` para chinês, cada um ativado por uma variável de ambiente (`ENABLE_TOKENIZER_KAGOME_JA`, `ENABLE_TOKENIZER_KAGOME_KR`, `ENABLE_TOKENIZER_GSE_CH`) porqu
+- O repositório do Weaviate no GitHub mostra cerca de 
+-  estrelas e cerca de 1.450 forks — confira o [repositório ao vivo](https://github.com/weaviate/weaviate) para o número atual, já que ele muda continuamente.
+- https://weaviate.io/pricing
+- Planos oficiais do Weaviate Cloud, limites do plano gratuito e preços por uso.
+- https://weaviate.io/community-edition
+- Weaviate Community Edition
+- O que a Community Edition sob BSD-3-Clause inclui, sem limite de tempo nem de uso.
+- https://weaviate.io/enterprise-edition
+- Weaviate Enterprise Edition
+- Recursos Enterprise liberados por chave de licença e teste gratuito de 30 dias.
+- https://weaviate.io/platform-edition
+- Weaviate Platform Edition
+- A edição que adiciona os Namespaces à Enterprise Edition.
+- https://weaviate.io/blog/graphql-api-deprecation
+- Aviso de descontinuação da API GraphQL do Weaviate
+- O cronograma oficial de descontinuação da API GraphQL no Weaviate Cloud e no Weaviate auto-hospedado.
+- https://docs.weaviate.io/weaviate/config-refs/collections
+- Referência de configuração de coleções do Weaviate
+- A lista de opções de tokenização, incluindo os tokenizadores opcionais para japonês, coreano e chinês.
+- GitHubリポジトリ（[github.com/weaviate/weaviate](https://github.com/weaviate/weaviate)）は約
+- ベクトル類似検索とBM25キーワード検索を単一のハイブリッドクエリで組み合わせ、REST・gRPC APIも提供（GraphQLは非推奨）
+- weaviate-graphql-deprecation
+- REST・gRPC APIに加え、2026年10月26日から非推奨のGraphQL APIを提供。Python、TypeScript/JavaScript、Go、Java、C#/.NET向け公式クライアントライブラリあり
+- コア機能: ベクトル埋め込みを構造化オブジェクトデータと共にインデックス化するデータベースで、RESTまたはgRPCでクエリ可能（GraphQL APIは非推奨）
+- Weaviateは単一ライセンスではなく分割モデルでライセンスされています。コアエンジンはBSD-3-Clauseですが、`wl/`ディレクトリ内の特定機能群は別途、有料のWeaviate Licenseキーが必要です。GitHubのリポジトリメタデータが全体のライセンスを「Other」と報告しているのはこの分割が理由です。ライセンスが自社の用途に関わる場合は、[LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE)および[LICENSE-BSD](https://github.com/weaviate/weaviate
+- [公式GitHubリリースページ](https://github.com/weaviate/weaviate/releases)によれば、Namespacesは共有クラスター上でユーザーごとのリソースとデータを分離し、複数チーム運用の基盤になる。NamespacesはPlatform Editionに含まれ、ライセンスキーが必要。
+- v1.41 — Namespacesのレプリケーション係数3とサスペンド
+- 2026年11月23日リリース。[公式GitHubリリースページ](https://github.com/weaviate/weaviate/releases)によれば、Namespacesのレプリケーション係数3とサスペンドへの対応、HFreshインデックスのさらなる最適化、APIキー管理の強化を追加。最新のパッチリリースはv1.41.3（2026年12月10日）。
+- 上記のバージョン番号と日付は、Weaviateの[公式GitHubリリースページ](https://github.com/weaviate/weaviate/releases)に基づいています。Weaviateは週に複数回リリースされることもあるほど頻繁にポイントリリースを出しているため、本レビューの公開日以降の内容は同ページで直接確認してください。リポジトリは約
+- スター、約1,450フォークです。最新リリースはv1.41.3（2026年12月10日）で、リポジトリの最終pushは2026年12月21日です（GitHub、2026年12月22日確認）。プロジェクトは活発に保守されており、更新停止の警告には該当しません。
+- **BM25向けの言語別トークナイザ** — `kagome_ja`（日本語）、`kagome_kr`（韓国語）、`gse_ch`（中国語）は任意で有効化するトークナイザで、環境変数で有効にし、日本語・韓国語・中国語テキストのキーワード検索に使用
+- `docker run -p 8080:8080 -p 50051:50051 cr.weaviate.io/semitechnologies/weaviate:1.41.3`
+- 有料ライセンスキー（`LICENSE_KEY`環境変数）が必要。Enterpriseには無料の30日間トライアルキーがあり、Platform Editionは営業経由の見積もり
+- Enterprise Edition：シャード自己回復、重複排除バックアップ、サポートSLA。Platform Edition：Enterpriseのすべてに加えてNamespaces。ゲート対象の範囲は`wl/`ディレクトリに従うため、最新の一覧は[LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE)ファイルと[Enterprise Edition](https://weaviate.io/enterprise-edition)ページで確認
+- 無料プランは0ドル（10万オブジェクト、メモリ1 GB、ディスク10 GB）、Flexは月45ドルから、Premiumは要問い合わせ — [料金ページ](https://weaviate.io/pricing)に基づく（2026年12月22日確認）
+- セルフホストやライセンスキー管理が不要な、完全マネージドのクラスタ。上記のセルフホストライセンスモデルとは別。Flexはベクトル次元が100万あたり0.00465ドルから、ストレージが1 GiBあたり0.12ドルから、バックアップは別料金
+- weaviate-graphql-deprecation
+- WeaviateのGraphQL API廃止スケジュール
+- **Weaviateは2026年10月26日にGraphQL APIを非推奨とし、Weaviate Cloudでは2027年5月1日までに停止する予定です。この日付より前にリリースされたセルフホスト版では引き続き利用できます。** 以下の日付はWeaviateの[GraphQL非推奨のお知らせ](https://weaviate.io/blog/graphql-api-deprecation)に基づきます。
+- Weaviate Cloud、2026年9月30日：新規クラスタはGraphQLなしで作成
+- 2026年10月26日：GraphQLを非推奨化。Weaviate Cloudとセルフホスト版では当面変更なし
+- Weaviate Cloud、2026年12月1日：直近30日間にGraphQLを使っていないクラスタでGraphQLを停止
+- Weaviate Cloud、2027年5月1日：残りのすべてのクラスタでGraphQLを停止
+- セルフホスト：2027年5月1日より前にリリースされた全バージョンでGraphQL APIは動作。この日付以降の最初のマイナーリリースで既定で無効化（再有効化は可能）され、その後のリリースで削除。削除時期は未公表
+- 影響を受けるケース：GraphQLクエリの直接送信と旧クライアント（Python v3、TypeScript v2、Java v5、Go v5以前）。現行のPython、TypeScript、Java、C#クライアントはgRPCを使用。Goはv6クライアントへの移行が必要
+- GraphQLが無効の場合、`POST /v1/graphql`はHTTP 422（"graphql api is disabled"）を返します。セルフホストでは`DISABLE_GRAPHQL=true`で先に無効化できます。2026年12月22日以降の変更は[お知らせ](https://weaviate.io/blog/graphql-api-deprecation)で確認してください。
+- REST、gRPC（GraphQLは2026年10月26日から非推奨）
+- 取得から生成までの工程（生成検索）を1つのクエリで処理できるデータベースを重視するなら、Weaviateの機能セットは標準で対応範囲が広くなります。機能ゲーティングを追跡する必要のない、よりシンプルで統一的にApache-2.0ライセンスのコアを重視するなら、[Qdrant](/power-local-llm/qdrant-review)を直接評価してください。どちらも活発に保守されているため、決定前に各プロジェクトの公式サイトで最新の機能と料金の詳細を確認してください。
+- Python、TypeScript/JavaScript、Go、Java、C#/.NET向けのgRPCベース公式クライアントライブラリを使いたい（GraphQL APIは非推奨。上記のスケジュール参照）
+- 間違い5: GraphQL APIの上に新しいコードを書く
+- Weaviateは2026年10月26日にGraphQLを非推奨とし、Weaviate Cloudでは2027年5月1日までに停止する予定です。新規プロジェクトでは、GraphQLクエリを直接送るのではなく、gRPCを使う公式クライアントライブラリを利用してください。
+- あります。ただし非推奨です。WeaviateはREST、gRPC、GraphQLのAPIを公開していますが、2026年10月26日にGraphQLを非推奨としました。Weaviate Cloudでは2027年5月1日までに停止され、この日付より前にリリースされたセルフホスト版では引き続き使えます。新規プロジェクトでは、Python、TypeScript/JavaScript、Go、Java、C#/.NET向けの公式クライアントライブラリを使ってください。上記のGraphQL廃止スケジュールも参照してください。
+- Weaviateでライセンスキーが必要な機能はどれですか？
+- Weaviateのエディション説明ページによれば、Community Edition（BSD-3-Clause）はベクトル検索、ハイブリッド検索、キーワード検索、構造化フィルタリング、ベクトル圧縮、レプリケーション、バックアップを、期間や利用量の制限なしで提供します。Enterprise Editionはシャード自己回復、重複排除バックアップ、サポートSLAを追加し、ライセンスキーで有効化されます。Weaviateは無料の30日間トライアルキーを提供しており、有効なライセンスがなければインスタンスはCommunity Editionとして動作を続けます。Platform EditionはEnt
+- Weaviateは日本語・韓国語・中国語のキーワード検索に対応していますか？
+- 対応しています。任意で有効化するトークナイザを使います。Weaviateのコレクション設定リファレンスには、日本語用の`kagome_ja`、韓国語用の`kagome_kr`、中国語用の`gse_ch`が載っており、いずれも既定では読み込まれないため、環境変数（`ENABLE_TOKENIZER_KAGOME_JA`、`ENABLE_TOKENIZER_KAGOME_KR`、`ENABLE_TOKENIZER_GSE_CH`）で有効にします。ドキュメントによれば、`gse`トークナイザは中国語テキストでは不適切なトークンを返すため、中国語には`gse_ch`を使ってください。ベクトル検索の品質
+- スター、約1,450フォークです。スター数は常に変動するため、最新の数値は[ライブリポジトリ](https://github.com/weaviate/weaviate)で確認してください。
+- https://weaviate.io/pricing
+- Weaviate Cloudの公式プラン、無料プランの上限、従量課金の単価。
+- https://weaviate.io/community-edition
+- Weaviate Community Edition
+- BSD-3-ClauseのCommunity Editionに含まれる機能。期間・利用量の制限なし。
+- https://weaviate.io/enterprise-edition
+- Weaviate Enterprise Edition
+- ライセンスキーで有効になるEnterprise機能と無料の30日間トライアル。
+- https://weaviate.io/platform-edition
+- Weaviate Platform Edition
+- Enterprise EditionにNamespacesを加えたエディション。
+- https://weaviate.io/blog/graphql-api-deprecation
+- WeaviateのGraphQL API非推奨のお知らせ
+- Weaviate Cloudとセルフホスト版でのGraphQL API廃止に関する公式スケジュール。
+- https://docs.weaviate.io/weaviate/config-refs/collections
+- トークナイズ設定の一覧。日本語・韓国語・中国語向けの任意トークナイザを含む。
+- GitHub仓库（[github.com/weaviate/weaviate](https://github.com/weaviate/weaviate)）约有
+- 在单次混合查询中结合向量相似度搜索与BM25关键词搜索，另提供REST和gRPC API（GraphQL已被弃用）
+- weaviate-graphql-deprecation
+- 提供REST和gRPC API，另有自2026年10月26日起被弃用的GraphQL API，并有Python、TypeScript/JavaScript、Go、Java和C#/.NET的官方客户端库
+- 核心功能：将向量嵌入与结构化对象数据一起索引的数据库，可通过REST或gRPC查询（GraphQL API已被弃用）
+- Weaviate采用分裂式授权模型，而非单一许可证：核心引擎为BSD-3-Clause，而`wl/`目录中一组特定功能则需要另一份付费的Weaviate License密钥。GitHub仓库元数据正是因为这种分裂而将整体许可证标记为"Other"——如果许可问题对你的用例很重要，请直接核实[LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE)和[LICENSE-BSD](https://github.com/weaviate/weaviate/blob/main/LICENSE-BSD)文件。Weaviate介绍了三个
+- 根据[官方GitHub发布页面](https://github.com/weaviate/weaviate/releases)，Namespaces在共享集群上隔离不同用户的资源和数据，为多团队部署提供基础。Namespaces属于Platform Edition，需要许可证密钥。
+- v1.41——带复制因子3与挂起功能的Namespaces
+- 于2026年11月23日发布：根据[官方GitHub发布页面](https://github.com/weaviate/weaviate/releases)，为Namespaces增加复制因子3与挂起支持，进一步优化HFresh索引，并增强API密钥管理。最新的补丁版本为v1.41.3（2026年12月10日）。
+- 以上版本号和日期均来自Weaviate[官方GitHub发布页面](https://github.com/weaviate/weaviate/releases)——由于Weaviate发布小版本非常频繁，有时一周不止一次，本评测发布日期之后的任何更新请直接查看该页面确认。该仓库约有
+- 颗星、约1,450次分叉。最新版本为v1.41.3（2026年12月10日），仓库最近一次推送在2026年12月21日（GitHub，2026年12月22日核实），项目仍在积极维护，不适用停更警告。
+- **面向BM25的语言专用分词器**——可选的`kagome_ja`（日语）、`kagome_kr`（韩语）和`gse_ch`（中文）分词器，通过环境变量启用，用于日语、韩语和中文文本的关键词搜索
+- `docker run -p 8080:8080 -p 50051:50051 cr.weaviate.io/semitechnologies/weaviate:1.41.3`
+- 需要付费许可证密钥（`LICENSE_KEY`环境变量）；Enterprise提供免费的30天试用密钥，Platform Edition需联系销售报价
+- Enterprise Edition：分片自恢复、去重备份和支持SLA。Platform Edition：包含Enterprise的全部功能并增加Namespaces。受限范围以`wl/`目录为准，最新清单请查看[LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE)文件和[Enterprise Edition](https://weaviate.io/enterprise-edition)页面
+- 免费方案0美元（10万个对象、1 GB内存、10 GB磁盘）；Flex每月45美元起；Premium需联系销售——依据[定价页面](https://weaviate.io/pricing)，2026年12月22日核实
+- 完全托管的集群，无需自托管或管理许可证密钥；与上述自托管授权模型相互独立。Flex的向量维度每百万0.00465美元起，存储每GiB 0.12美元起，备份另计
+- weaviate-graphql-deprecation
+- Weaviate GraphQL API弃用时间表
+- **Weaviate已于2026年10月26日宣布弃用GraphQL API，并计划最迟在2027年5月1日前于Weaviate Cloud中关闭；在该日期之前发布的自托管版本仍保留该功能。** 以下日期来自Weaviate的[GraphQL弃用公告](https://weaviate.io/blog/graphql-api-deprecation)。
+- Weaviate Cloud，2026年9月30日：新建集群不再带有GraphQL
+- 2026年10月26日：GraphQL被标记为弃用；Weaviate Cloud和自托管Weaviate暂时没有变化
+- Weaviate Cloud，2026年12月1日：在过去30天内未使用GraphQL的集群上关闭GraphQL
+- Weaviate Cloud，2027年5月1日：在所有剩余集群上关闭GraphQL
+- 自托管：在2027年5月1日之前发布的所有版本仍保留可用的GraphQL API；该日期之后的第一个次要版本将默认禁用它（可重新启用），之后的版本会将其移除，官方未给出日期
+- 受影响对象：直接发送GraphQL查询的用法以及旧版客户端（Python v3、TypeScript v2、Java v5、Go v5及更早版本）；当前的Python、TypeScript、Java和C#客户端使用gRPC，Go用户应迁移到v6客户端
+- GraphQL被禁用后，`POST /v1/graphql`会返回HTTP 422（"graphql api is disabled"）。自托管用户可通过`DISABLE_GRAPHQL=true`提前关闭。2026年12月22日之后的变更请查看[弃用公告](https://weaviate.io/blog/graphql-api-deprecation)。
+- REST和gRPC；GraphQL自2026年10月26日起被弃用
+- 如果你更看重一个能在单次查询中同时处理从检索到生成整个环节（生成式搜索）的数据库，Weaviate的功能集在开箱即用方面覆盖更广。如果你更看重一个更简单、统一采用Apache-2.0许可、无需追踪功能限制的核心，可以直接评估[Qdrant](/power-local-llm/qdrant-review)。两者都在积极维护中；做决定前请在各自官网核实最新的功能和定价详情。
+- 你需要基于gRPC的Python、TypeScript/JavaScript、Go、Java和C#/.NET官方客户端库（GraphQL API已被弃用，见上方时间表）
+- Weaviate已于2026年10月26日宣布弃用GraphQL，并计划最迟在2027年5月1日前于Weaviate Cloud中关闭。新项目应使用基于gRPC的官方客户端库，而不是直接发送GraphQL查询。
+- 有，但已被弃用。Weaviate提供REST、gRPC和GraphQL API，并已于2026年10月26日宣布弃用GraphQL：Weaviate Cloud将在2027年5月1日前关闭它，而在该日期之前发布的自托管版本仍保留。新项目应使用Python、TypeScript/JavaScript、Go、Java和C#/.NET的官方客户端库——参见上方的GraphQL弃用时间表。
+- 根据Weaviate的版本介绍页面，Community Edition（BSD-3-Clause）涵盖向量搜索、混合搜索、关键词搜索、结构化过滤、向量压缩、复制和备份，无时间或用量限制。Enterprise Edition增加分片自恢复和去重备份以及支持SLA，需通过许可证密钥解锁；Weaviate提供免费的30天试用密钥，没有有效许可证时实例会继续以Community Edition运行。Platform Edition在Enterprise基础上增加Namespaces。
+- Weaviate支持日语、韩语和中文的关键词搜索吗？
+- 支持，需使用可选的分词器。Weaviate的集合配置参考列出了日语的`kagome_ja`、韩语的`kagome_kr`和中文的`gse_ch`，它们默认不加载，需分别通过环境变量（`ENABLE_TOKENIZER_KAGOME_JA`、`ENABLE_TOKENIZER_KAGOME_KR`、`ENABLE_TOKENIZER_GSE_CH`）启用。文档提醒，`gse`分词器处理中文文本时会产生质量较差的词元，因此中文请使用`gse_ch`。向量搜索的质量取决于所选的嵌入模型，而不是这些分词器。
+- 颗星、约1,450次分叉——由于数字持续变化，最新数量请查看[实时仓库](https://github.com/weaviate/weaviate)。
+- https://weaviate.io/pricing
+- Weaviate Cloud的官方方案、免费方案限额和按用量计费的价格。
+- https://weaviate.io/community-edition
+- Weaviate Community Edition
+- BSD-3-Clause授权的Community Edition包含的内容，无时间或用量限制。
+- https://weaviate.io/enterprise-edition
+- Weaviate Enterprise Edition
+- 通过许可证密钥解锁的Enterprise功能及免费的30天试用。
+- https://weaviate.io/platform-edition
+- Weaviate Platform Edition
+- 在Enterprise Edition基础上增加Namespaces的版本。
+- https://weaviate.io/blog/graphql-api-deprecation
+- 关于Weaviate Cloud和自托管Weaviate中GraphQL API弃用的官方时间表。
+- https://docs.weaviate.io/weaviate/config-refs/collections
+- 分词选项列表，包括面向日语、韩语和中文的可选分词器。
+- يُظهر مستودع GitHub ([github.com/weaviate/weaviate](https://github.com/weaviate/weaviate)) نحو 
+- تجمع بين البحث بالتشابه المتجهي والبحث النصي BM25 في استعلام هجين واحد، إضافة إلى واجهتي REST وgRPC (واجهة GraphQL مُهمَلة)
+- الجدول الزمني لإهمال واجهة GraphQL
+- weaviate-graphql-deprecation
+- توفر واجهتي REST وgRPC إضافة إلى واجهة GraphQL المُهمَلة منذ 26 أكتوبر 2026، مع مكتبات عملاء رسمية لـ Python وTypeScript/JavaScript وGo وJava وC#/.NET
+- الوظيفة الأساسية: قاعدة بيانات تفهرس التضمينات المتجهية إلى جانب بيانات الكائن المهيكلة، ويمكن الاستعلام عنها عبر REST أو gRPC (واجهة GraphQL مُهمَلة)
+- تُرخَّص Weaviate بنموذج مقسّم، وليس ترخيصًا واحدًا: المحرك الأساسي مرخص بموجب BSD-3-Clause، بينما مجموعة محددة من الميزات في مجلد `wl/` تتطلب مفتاح ترخيص Weaviate License منفصل ومدفوع. تُبلغ بيانات GitHub الوصفية للمستودع عن الترخيص العام كـ"Other" بسبب هذا الانقسام — تحقق مباشرة من ملفَي [LICENSE](
+- وفقًا لـ[صفحة إصدارات GitHub الرسمية](https://github.com/weaviate/weaviate/releases)، تعزل Namespaces موارد المستخدمين وبياناتهم على عنقود مشترك، وهي لبنة أساسية لعمليات النشر متعددة الفرق. تنتمي Namespaces إلى Platform Edition وتتطلب مفتاح ترخيص.
+- الإصدار 1.41 — Namespaces بعامل نسخ 3 والتعليق
+- صدر في 23 نوفمبر 2026: وفقًا لـ[صفحة إصدارات GitHub الرسمية](https://github.com/weaviate/weaviate/releases)، أضاف عامل النسخ 3 ودعم التعليق إلى Namespaces، وتحسينات إضافية لفهرس HFresh، وإدارة متقدمة لمفاتيح API. أحدث إصدار تصحيحي هو v1.41.3 (10 ديسمبر 2026).
+- أرقام الإصدارات والتواريخ أعلاه مأخوذة من [صفحة إصدارات GitHub الرسمية](https://github.com/weaviate/weaviate/releases) الخاصة بـ Weaviate — تحقق مباشرة من تلك الصفحة بشأن أي شيء صدر بعد تاريخ نشر هذه المراجعة، إذ تصدر Weaviate إصدارات نقطية جديدة بشكل متكرر، أحيانًا أكثر من مرة أسبوعيًا. يُظهر المست
+-  نجمة وحوالي 1,450 تفرّع. أحدث إصدار هو v1.41.3 (10 ديسمبر 2026) وآخر دفع إلى المستودع كان في 21 ديسمبر 2026 (GitHub، جرى التحقق في 22 ديسمبر 2026)، أي أن المشروع مصان بنشاط ولا ينطبق تحذير المشروع المتوقف.
+- **محلّلات رموز خاصة بكل لغة لـ BM25** — محلّلات اختيارية `kagome_ja` (اليابانية) و`kagome_kr` (الكورية) و`gse_ch` (الصينية) تُفعَّل عبر متغيرات البيئة، للبحث بالكلمات المفتاحية في النصوص اليابانية والكورية والصينية
+- `docker run -p 8080:8080 -p 50051:50051 cr.weaviate.io/semitechnologies/weaviate:1.41.3`
+- تتطلب مفتاح ترخيص مدفوعًا (متغير بيئة `LICENSE_KEY`)؛ يتوفر مفتاح تجريبي مجاني لمدة 30 يومًا لـ Enterprise، أما Platform Edition فتُسعَّر عبر المبيعات
+- Enterprise Edition: الاسترداد الذاتي للشظايا والنسخ الاحتياطية منزوعة التكرار واتفاقية مستوى دعم. Platform Edition: كل ما في Enterprise إضافة إلى Namespaces. يتبع نطاق الميزات المقيّدة مجلد `wl/`؛ راجع ملف [LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE) وصفحة [Enterprise Edition](h
+- خطة مجانية بـ 0 دولار (100,000 كائن، ذاكرة 1 GB، قرص 10 GB)؛ Flex بدءًا من 45 دولارًا شهريًا؛ Premium عند الطلب — وفقًا لـ[صفحة الأسعار](https://weaviate.io/pricing)، جرى التحقق في 22 ديسمبر 2026
+- عنقود مُدار بالكامل دون حاجة لاستضافة ذاتية أو إدارة مفتاح ترخيص؛ منفصل عن نموذج الترخيص للاستضافة الذاتية أعلاه. تحتسب Flex الأبعاد المتجهية بدءًا من 0.00465 دولار لكل مليون والتخزين بدءًا من 0.12 دولار لكل GiB، مع احتساب النسخ الاحتياطية بشكل منفصل
+- weaviate-graphql-deprecation
+- الجدول الزمني لإهمال واجهة GraphQL في Weaviate
+- **أعلنت Weaviate إهمال واجهة GraphQL بتاريخ 26 أكتوبر 2026 وتخطط لإيقافها في Weaviate Cloud بحلول 1 مايو 2027؛ أما الإصدارات ذاتية الاستضافة الصادرة قبل ذلك التاريخ فتحتفظ بها.** التواريخ أدناه مأخوذة من [إشعار إهمال GraphQL](https://weaviate.io/blog/graphql-api-deprecation) الصادر عن Weaviate.
+- Weaviate Cloud، 30 سبتمبر 2026: تُنشأ العناقيد الجديدة بدون GraphQL
+- 26 أكتوبر 2026: إهمال GraphQL؛ لا يتغير شيء بعد في Weaviate Cloud أو في Weaviate ذاتي الاستضافة
+- Weaviate Cloud، 1 ديسمبر 2026: يُوقَف GraphQL على العناقيد التي لم تستخدمه خلال آخر 30 يومًا
+- Weaviate Cloud، 1 مايو 2027: يُوقَف GraphQL على جميع العناقيد المتبقية
+- الاستضافة الذاتية: تحتفظ كل نسخة صادرة قبل 1 مايو 2027 بواجهة GraphQL تعمل؛ وأول إصدار فرعي بعد ذلك التاريخ يعطّلها افتراضيًا (ويمكن إعادة تفعيلها)، ثم يزيلها إصدار لاحق دون ذكر تاريخ
+- من يتأثر: الاستعلامات المباشرة بـ GraphQL والعملاء الأقدم (Python v3 وTypeScript v2 وJava v5 وGo v5 وما قبلها)؛ أما عملاء Python وTypeScript وJava وC# الحاليون فيستخدمون gRPC، وعلى مستخدمي Go الانتقال إلى العميل v6
+- عند تعطيل GraphQL يُعيد `POST /v1/graphql` الرمز HTTP 422 ("graphql api is disabled"). يمكن لمستخدمي الاستضافة الذاتية تعطيله مبكرًا عبر `DISABLE_GRAPHQL=true`. راجع [إشعار الإهمال](https://weaviate.io/blog/graphql-api-deprecation) لمعرفة أي تغييرات بعد 22 ديسمبر 2026.
+- REST وgRPC؛ واجهة GraphQL مُهمَلة منذ 26 أكتوبر 2026
+- إذا كانت أولويتك قاعدة بيانات تتولى أيضًا خطوة الاسترجاع إلى التوليد في استعلام واحد (بحث توليدي)، فإن مجموعة ميزات Weaviate تغطي نطاقًا أوسع جاهزًا للاستخدام. أما إذا كانت أولويتك نواة أبسط وموحّدة الترخيص بموجب Apache-2.0 دون الحاجة لتتبّع تقييد الميزات، فقيّم [Qdrant](/power-local-llm/qdrant-revi
+- كنت تريد مكتبات عملاء رسمية قائمة على gRPC لـ Python وTypeScript/JavaScript وGo وJava وC#/.NET (واجهة GraphQL مُهمَلة، راجع الجدول الزمني أعلاه)
+- الخطأ الخامس: بناء شيفرة جديدة على واجهة GraphQL
+- أهملت Weaviate واجهة GraphQL في 26 أكتوبر 2026 وتخطط لإيقافها في Weaviate Cloud بحلول 1 مايو 2027. ينبغي للمشاريع الجديدة استخدام مكتبات العملاء الرسمية التي تعتمد gRPC بدلاً من استعلامات GraphQL المباشرة.
+- نعم، لكنها مُهمَلة. تعرض Weaviate واجهات REST وgRPC وGraphQL، وقد أهملت GraphQL في 26 أكتوبر 2026: ستوقفها Weaviate Cloud بحلول 1 مايو 2027، بينما تحتفظ بها الإصدارات ذاتية الاستضافة الصادرة قبل ذلك التاريخ. ينبغي للمشاريع الجديدة استخدام مكتبات العملاء الرسمية لـ Python وTypeScript/JavaScript وGo و
+- ما ميزات Weaviate التي تتطلب مفتاح ترخيص؟
+- وفقًا لصفحات الإصدارات لدى Weaviate، تغطي Community Edition (BSD-3-Clause) البحث المتجهي والهجين والنصي والتصفية البنيوية وضغط المتجهات والنسخ المتماثل والنسخ الاحتياطية دون حد زمني أو حد استخدام. تضيف Enterprise Edition الاسترداد الذاتي للشظايا والنسخ الاحتياطية منزوعة التكرار واتفاقية مستوى دعم، و
+- هل تدعم Weaviate البحث بالكلمات المفتاحية باليابانية والكورية والصينية؟
+- نعم، عبر محلّلات رموز اختيارية. يسرد مرجع إعدادات المجموعات في Weaviate المحلّل `kagome_ja` لليابانية و`kagome_kr` للكورية و`gse_ch` للصينية، ويُفعَّل كلٌّ منها بمتغير بيئة (`ENABLE_TOKENIZER_KAGOME_JA` و`ENABLE_TOKENIZER_KAGOME_KR` و`ENABLE_TOKENIZER_GSE_CH`) لأنها لا تُحمَّل افتراضيًا. تحذّر الوثا
+- يُظهر مستودع Weaviate على GitHub نحو 
+-  نجمة وحوالي 1,450 تفرّع — تحقق من [المستودع الحي](https://github.com/weaviate/weaviate) للعدد الحالي، إذ يتغير باستمرار.
+- https://weaviate.io/pricing
+- خطط Weaviate Cloud الرسمية وحدود الخطة المجانية وأسعار الاستخدام.
+- https://weaviate.io/community-edition
+- Weaviate Community Edition
+- ما تشمله Community Edition بترخيص BSD-3-Clause دون حد زمني أو حد استخدام.
+- https://weaviate.io/enterprise-edition
+- Weaviate Enterprise Edition
+- ميزات Enterprise التي يفتحها مفتاح الترخيص والنسخة التجريبية المجانية لمدة 30 يومًا.
+- https://weaviate.io/platform-edition
+- Weaviate Platform Edition
+- الإصدار الذي يضيف Namespaces فوق Enterprise Edition.
+- https://weaviate.io/blog/graphql-api-deprecation
+- إشعار إهمال واجهة GraphQL في Weaviate
+- الجدول الزمني الرسمي لإهمال واجهة GraphQL في Weaviate Cloud وفي Weaviate ذاتي الاستضافة.
+- https://docs.weaviate.io/weaviate/config-refs/collections
+- مرجع إعدادات المجموعات في Weaviate
+- قائمة خيارات تحليل الرموز، بما فيها المحلّلات الاختيارية لليابانية والكورية والصينية.
+- GitHub 저장소([github.com/weaviate/weaviate](https://github.com/weaviate/weaviate))는 약 
+- 벡터 유사도 검색과 BM25 키워드 검색을 단일 하이브리드 쿼리로 결합하며, REST, gRPC API도 제공(GraphQL은 지원 중단)
+- weaviate-graphql-deprecation
+- REST와 gRPC API에 더해 2026년 10월 26일부터 지원 중단된 GraphQL API를 제공하며, Python, TypeScript/JavaScript, Go, Java, C#/.NET용 공식 클라이언트 라이브러리 보유
+- 핵심 기능: 구조화된 객체 데이터와 함께 벡터 임베딩을 인덱싱하는 데이터베이스로, REST 또는 gRPC로 쿼리 가능(GraphQL API는 지원 중단)
+- Weaviate는 단일 라이선스가 아닌 분리형 모델로 라이선싱됩니다: 코어 엔진은 BSD-3-Clause이지만, `wl/` 디렉터리 내 특정 기능 집합은 별도의 유료 Weaviate License 키가 필요합니다. GitHub의 저장소 메타데이터가 전체 라이선스를 "Other"로 보고하는 것은 이 분리 구조 때문입니다. 라이선스가 사용 사례에 중요하다면 [LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE) 및 [LICENSE-BSD](https://github.com/
+- [공식 GitHub 릴리스 페이지](https://github.com/weaviate/weaviate/releases)에 따르면, Namespaces는 공유 클러스터에서 사용자별 리소스와 데이터를 분리하여 다중 팀 배포의 기반이 됨. Namespaces는 Platform Edition에 포함되며 라이선스 키가 필요함.
+- v1.41 — 복제 계수 3과 일시 중지를 지원하는 Namespaces
+- 2026년 11월 23일 출시. [공식 GitHub 릴리스 페이지](https://github.com/weaviate/weaviate/releases)에 따르면 Namespaces에 복제 계수 3과 일시 중지 지원, HFresh 인덱스 추가 최적화, 고급 API 키 관리가 추가됨. 최신 패치 릴리스는 v1.41.3(2026년 12월 10일).
+- 위 버전 번호와 날짜는 Weaviate의 [공식 GitHub 릴리스 페이지](https://github.com/weaviate/weaviate/releases)에서 가져온 것입니다. Weaviate는 때로는 주 1회 이상으로 매우 빈번하게 포인트 릴리스를 배포하므로, 이 리뷰의 게시일 이후 출시된 내용은 해당 페이지에서 직접 확인하세요. 이 저장소는 약 
+- 개의 스타와 약 1,450개의 포크를 보유하고 있습니다. 최신 릴리스는 v1.41.3(2026년 12월 10일)이며 저장소의 마지막 푸시는 2026년 12월 21일입니다(GitHub, 2026년 12월 22일 확인). 프로젝트가 활발히 유지 관리되고 있어 업데이트 중단 경고는 해당되지 않습니다.
+- **BM25용 언어별 토크나이저** — `kagome_ja`(일본어), `kagome_kr`(한국어), `gse_ch`(중국어) 토크나이저는 선택적으로 환경 변수로 활성화하며, 일본어·한국어·중국어 텍스트의 키워드 검색에 사용
+- `docker run -p 8080:8080 -p 50051:50051 cr.weaviate.io/semitechnologies/weaviate:1.41.3`
+- 유료 라이선스 키(`LICENSE_KEY` 환경 변수) 필요, Enterprise는 무료 30일 체험 키 제공, Platform Edition은 영업팀 견적
+- Enterprise Edition: 샤드 자가 복구, 중복 제거 백업, 지원 SLA. Platform Edition: Enterprise의 모든 기능에 Namespaces 추가. 제한 범위는 `wl/` 디렉터리를 따르므로 현재 목록은 [LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE) 파일과 [Enterprise Edition](https://weaviate.io/enterprise-edition) 페이지에서 확인
+- 무료 플랜 0달러(객체 10만 개, 메모리 1 GB, 디스크 10 GB), Flex 월 45달러부터, Premium은 문의 — [요금 페이지](https://weaviate.io/pricing) 기준(2026년 12월 22일 확인)
+- 셀프 호스팅이나 라이선스 키 관리가 전혀 필요 없는 완전 관리형 클러스터. 위의 셀프 호스팅 라이선스 모델과는 별개. Flex는 벡터 차원을 100만 개당 0.00465달러부터, 스토리지를 GiB당 0.12달러부터 청구하며 백업은 별도 청구
+- weaviate-graphql-deprecation
+- Weaviate GraphQL API 지원 중단 일정
+- **Weaviate는 2026년 10월 26일에 GraphQL API를 지원 중단(deprecated)으로 지정했으며, 2027년 5월 1일까지 Weaviate Cloud에서 종료할 계획입니다. 이 날짜 이전에 출시된 셀프 호스팅 버전은 계속 지원합니다.** 아래 날짜는 Weaviate의 [GraphQL 지원 중단 공지](https://weaviate.io/blog/graphql-api-deprecation)를 따릅니다.
+- Weaviate Cloud, 2026년 9월 30일: 신규 클러스터는 GraphQL 없이 생성
+- 2026년 10월 26일: GraphQL 지원 중단 지정, Weaviate Cloud와 셀프 호스팅 Weaviate는 아직 변경 없음
+- Weaviate Cloud, 2026년 12월 1일: 최근 30일간 GraphQL을 사용하지 않은 클러스터에서 GraphQL 종료
+- Weaviate Cloud, 2027년 5월 1일: 나머지 모든 클러스터에서 GraphQL 종료
+- 셀프 호스팅: 2027년 5월 1일 이전에 출시된 모든 버전은 GraphQL API가 계속 동작하며, 이 날짜 이후 첫 마이너 릴리스에서 기본적으로 비활성화(다시 활성화 가능)되고 이후 릴리스에서 제거되나 날짜는 공지되지 않음
+- 영향 대상: GraphQL 쿼리를 직접 보내는 경우와 이전 클라이언트(Python v3, TypeScript v2, Java v5, Go v5 이하), 현재 Python, TypeScript, Java, C# 클라이언트는 gRPC를 사용하며 Go 사용자는 v6 클라이언트로 옮겨야 함
+- GraphQL이 비활성화되면 `POST /v1/graphql`은 HTTP 422("graphql api is disabled")를 반환합니다. 셀프 호스팅에서는 `DISABLE_GRAPHQL=true`로 미리 끌 수 있습니다. 2026년 12월 22일 이후의 변경 사항은 [지원 중단 공지](https://weaviate.io/blog/graphql-api-deprecation)에서 확인하십시오.
+- REST, gRPC(GraphQL은 2026년 10월 26일부터 지원 중단)
+- 검색부터 생성까지의 단계(생성형 검색)를 하나의 쿼리로 처리하는 데이터베이스를 우선시한다면, Weaviate의 기능 세트는 기본적으로 더 넓은 범위를 다룹니다. 기능 제한을 추적할 필요가 없는, 더 단순하고 일관되게 Apache-2.0 라이선스인 코어를 우선시한다면 [Qdrant](/power-local-llm/qdrant-review)를 직접 평가해보세요. 둘 다 활발히 유지 관리되고 있으므로, 결정 전에 각 프로젝트의 공식 사이트에서 최신 기능 및 요금 세부 정보를 확인하세요.
+- Python, TypeScript/JavaScript, Go, Java, C#/.NET용 gRPC 기반 공식 클라이언트 라이브러리를 원하는 경우(GraphQL API는 지원 중단, 위의 일정 참조)
+- 실수 5: GraphQL API 위에 새 코드 작성하기
+- Weaviate는 2026년 10월 26일에 GraphQL을 지원 중단으로 지정했으며 2027년 5월 1일까지 Weaviate Cloud에서 종료할 계획입니다. 신규 프로젝트에서는 GraphQL 쿼리를 직접 보내는 대신 gRPC를 사용하는 공식 클라이언트 라이브러리를 사용하십시오.
+- 있습니다. 다만 지원 중단 상태입니다. Weaviate는 REST, gRPC, GraphQL API를 제공하며 2026년 10월 26일에 GraphQL을 지원 중단으로 지정했습니다. Weaviate Cloud는 2027년 5월 1일까지 이를 종료하고, 이 날짜 이전에 출시된 셀프 호스팅 버전은 계속 유지합니다. 신규 프로젝트에서는 Python, TypeScript/JavaScript, Go, Java, C#/.NET용 공식 클라이언트 라이브러리를 사용하십시오. 위의 GraphQL 지원 중단 일정도 참고하십시오.
+- Weaviate에서 라이선스 키가 필요한 기능은 무엇인가요?
+- Weaviate의 에디션 안내 페이지에 따르면 Community Edition(BSD-3-Clause)은 벡터 검색, 하이브리드 검색, 키워드 검색, 구조화 필터링, 벡터 압축, 복제, 백업을 기간이나 사용량 제한 없이 제공합니다. Enterprise Edition은 샤드 자가 복구, 중복 제거 백업, 지원 SLA를 추가하며 라이선스 키로 활성화합니다. Weaviate는 무료 30일 체험 키를 제공하고, 유효한 라이선스가 없으면 인스턴스는 Community Edition으로 계속 실행됩니다. Platform Edition은 Ente
+- Weaviate는 일본어, 한국어, 중국어 키워드 검색을 지원하나요?
+- 선택형 토크나이저로 지원합니다. Weaviate의 컬렉션 설정 문서에는 일본어용 `kagome_ja`, 한국어용 `kagome_kr`, 중국어용 `gse_ch`가 나와 있으며, 기본으로 로드되지 않으므로 각각 환경 변수(`ENABLE_TOKENIZER_KAGOME_JA`, `ENABLE_TOKENIZER_KAGOME_KR`, `ENABLE_TOKENIZER_GSE_CH`)로 활성화해야 합니다. 문서는 `gse` 토크나이저가 중국어 텍스트에서 품질이 낮은 토큰을 반환한다고 경고하므로 중국어에는 `gse_ch`를 사용하십시오. 벡터 검
+- 개의 스타와 약 1,450개의 포크를 보유하고 있습니다. 이 숫자는 계속 변동하므로 최신 수치는 [실시간 저장소](https://github.com/weaviate/weaviate)에서 확인하세요.
+- https://weaviate.io/pricing
+- Weaviate Cloud 공식 플랜, 무료 플랜 한도, 사용량 기반 단가.
+- https://weaviate.io/community-edition
+- Weaviate Community Edition
+- BSD-3-Clause Community Edition에 포함된 기능. 기간·사용량 제한 없음.
+- https://weaviate.io/enterprise-edition
+- Weaviate Enterprise Edition
+- 라이선스 키로 활성화되는 Enterprise 기능과 무료 30일 체험.
+- https://weaviate.io/platform-edition
+- Weaviate Platform Edition
+- Enterprise Edition에 Namespaces를 더한 에디션.
+- https://weaviate.io/blog/graphql-api-deprecation
+- Weaviate GraphQL API 지원 중단 공지
+- Weaviate Cloud와 셀프 호스팅 Weaviate의 GraphQL API 지원 중단에 관한 공식 일정.
+- https://docs.weaviate.io/weaviate/config-refs/collections
+- 일본어·한국어·중국어용 선택형 토크나이저를 포함한 토큰화 옵션 목록.
