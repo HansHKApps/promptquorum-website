@@ -2119,6 +2119,11 @@
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
   },
+  "row-bot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "row-bot-review",
+    "url": "/power-local-llm/row-bot-review"
+  },
   "chat2db": {
     "cluster": "power-local-llm",
     "urlSlug": "chat2db-review",

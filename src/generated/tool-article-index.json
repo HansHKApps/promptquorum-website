@@ -27,6 +27,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "row-bot-review",
+        "title": "Row-Bot Review: Local-First AI Assistant",
+        "url": "/power-local-llm/row-bot-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "weaviate-review",
         "title": "Weaviate Review: The Self-Hostable Vector Database for RAG",
         "url": "/power-local-llm/weaviate-review",
@@ -72,17 +80,9 @@
         "url": "/local-llms/llm-quantization-explained",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
-        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
-        "tier": "about"
       }
     ],
-    "totalCount": 446,
+    "totalCount": 447,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 225,
+    "totalCount": 226,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 123,
+    "totalCount": 124,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 218,
+    "totalCount": 219,
     "capped": true
   },
   "Atomic Chat": {
@@ -1988,7 +1988,7 @@
         "slug": "outlier-review",
         "title": "Outlier Review: Local AI Chat and Coding App for Mac",
         "url": "/power-local-llm/outlier-review",
-        "dateModified": "2026-12-18",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
@@ -15179,6 +15179,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "row-bot-review",
+        "title": "Row-Bot Review: Local-First AI Assistant",
+        "url": "/power-local-llm/row-bot-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -15208,17 +15216,9 @@
         "url": "/power-local-llm/voicely-review",
         "dateModified": "2026-12-21",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vow-ask-your-files-review",
-        "title": "Vow Ask Your Files Review: Local Document Search for Windows",
-        "url": "/power-local-llm/vow-ask-your-files-review",
-        "dateModified": "2026-12-21",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 318,
+    "totalCount": 319,
     "capped": true
   },
   "Qdrant": {
@@ -17482,7 +17482,7 @@
         "slug": "outlier-review",
         "title": "Outlier Review: Local AI Chat and Coding App for Mac",
         "url": "/power-local-llm/outlier-review",
-        "dateModified": "2026-12-18",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -18083,6 +18083,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Row-Bot": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "row-bot-review",
+        "title": "Row-Bot Review: Local-First AI Assistant",
+        "url": "/power-local-llm/row-bot-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Chat2DB": {
