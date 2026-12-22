@@ -731,6 +731,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'openwork-review':                          'openwork-review',
   'airi-review':                              'airi-review',
   'inbox-zero-review':                        'inbox-zero-review',
+  'inboxly-review':                           'inboxly-review',
   'browser-use-review':                       'browser-use-review',
   'nanobrowser-review':                       'nanobrowser-review',
   'pagegrok-review': 'pagegrok-review',
