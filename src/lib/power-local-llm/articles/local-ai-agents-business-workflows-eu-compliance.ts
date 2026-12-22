@@ -9,9 +9,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-22',
-    last_full_refresh: '2026-12-22',
-    next_refresh_due: '2027-06-22',
+    dateModified: '2026-12-23',
+    last_full_refresh: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     heroImage:
@@ -60,7 +60,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'In Germany, § 87(1) no. 6 BetrVG can give the works council a co-determination right over a system that can monitor employee behaviour or performance; § 203 StGB sets criminal liability for some professions that disclose client secrets.',
           'PromptQuorum read the primary texts on 22 December 2026; where it could not read a source, the text says so.',
         ],
-        updatedDate: '2026-12-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -137,7 +137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Architecture:** Ollama or vLLM + tool-calling model + agent runtime + audit log + RAG store, all on controller infrastructure.',
           '**Workflows covered:** document intake, email triage, meeting summary, compliance reporting, invoice processing.',
-          '**AI Act dates read on EUR-Lex:** Article 5 and Chapters I-II since 2 February 2025; Annex III high-risk rules from 2 December 2027; Annex I rules from 2 August 2028 (Regulation (EU) 2026/1744, Article 113 as amended).',
+          '**AI Act dates read on EUR-Lex:** Article 5 and Chapters I-II since 2 February 2025 (new points from 2 December 2026); Annex III high-risk rules from 2 December 2027; Annex I rules from 2 August 2028 (Regulation (EU) 2026/1744, Article 113 as amended).',
           '**PromptQuorum\'s reading of the 5 templates:** none is listed in Annex III by itself; each becomes an Annex III use if it is pointed at recruitment, performance monitoring or credit scoring of natural persons.',
           '**DPIA:** Article 35(1) GDPR requires one when the processing is likely to produce a high risk; Article 35(4) lets supervisory authorities publish lists. Article 26(9) AI Act ties the two for high-risk systems.',
           '**Log retention:** Article 26(6) AI Act sets at least six months for logs of high-risk systems under the deployer\'s control, unless other law provides otherwise; GDPR storage limitation (Article 5(1)(e)) applies to logs that contain personal data.',
@@ -209,7 +209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**The EU AI Act (Regulation (EU) 2024/1689) regulates by use, not by where a model runs.** PromptQuorum read the Official Journal text of the Act and of Regulation (EU) 2026/1744 on EUR-Lex on 22 December 2026. This is information, not legal advice.',
         items: [
-          '**Dates after Regulation (EU) 2026/1744.** Signed 8 July 2026, published 24 July 2026, in force on the third day after publication. Amended Article 113: Chapters I and II apply from 2 February 2025 (with the new points (ba), (bb) and paragraphs (1a), (1b) of Article 5 from 2 December 2026); Chapter III Sections 1 to 3 apply from 2 December 2027 for AI systems classified high-risk under Article 6(2) and Annex III, and from 2 August 2028 for Article 6(1) and Annex I. Providers whose generative AI systems were already on the market before 2 August 2026 have until 2 December 2026 to meet Article 50(2).',
+          '**Dates after Regulation (EU) 2026/1744.** Signed 8 July 2026, published 24 July 2026, in force on the third day after publication. Amended Article 113: Chapters I and II apply from 2 February 2025 (with the new points (ba), (bb) and paragraphs (1a), (1b) of Article 5 from 2 December 2026); Chapter III Sections 1 to 3 apply from 2 December 2027 for AI systems classified high-risk under Article 6(2) and Annex III, and from 2 August 2028 for Article 6(1) and Annex I. Providers whose generative AI systems were already on the market before 2 August 2026 had until 2 December 2026 to meet Article 50(2); that transition period has ended.',
           '**Article 4, AI literacy, as amended.** The amended Article 4(1) requires providers and deployers of AI systems to take measures that support AI literacy. The original text required measures \'to ensure, to their best extent, a sufficient level of AI literacy\' of staff.',
           '**Prohibited practices (Article 5).** They include AI systems that infer emotions of natural persons in the areas of workplace and education institutions, except for medical or safety reasons (Article 5(1)(f)), and social scoring (Article 5(1)(c)). Read Article 5 itself when assessing a use.',
           '**Annex III uses relevant to business teams.** Employment: AI systems intended for recruitment or selection, and to take decisions that affect the terms of work-related relationships, assign tasks depending on a person\'s behaviour or personal traits, or monitor and assess how people in such relationships perform and behave (point 4). Essential services: evaluating the creditworthiness of natural persons or establishing their credit score, except fraud detection (point 5(b)).',
@@ -280,8 +280,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Co-determination, § 87(1) no. 6 BetrVG.** The works council has a co-determination right over the introduction and use of technical devices designed to monitor employees\' behaviour or performance (§ 87(1) no. 6 BetrVG, quoted here in translation). In its decision of 16 July 2024 (1 ABR 16/23), the Federal Labour Court treated a device as \'bestimmt\' (designed) for monitoring where it is objectively suitable to collect behaviour or performance information about employees; the employer\'s intent is not decisive. Whether a particular agent qualifies depends on what it logs and how identifiable the data is.',
           '**Information and consultation on AI, § 90(1) no. 3 BetrVG.** The employer must inform the works council in good time about planned work procedures and workflows \'including the use of artificial intelligence\'. Under § 80(3) BetrVG, if the works council must assess the introduction or use of AI, consulting an expert is deemed necessary; § 95(2a) BetrVG extends the selection-guideline rules to cases where AI is used.',
           '**Practical consequence.** Involve the works council before choosing the system, define log scope and retention in a works agreement (Betriebsvereinbarung) and keep it with the technical documentation. A log that pairs prompt wording with a named employee is the most likely trigger. PromptQuorum did not find a published decision on the effect of a missing agreement on an AI rollout and therefore makes no statement on that.',
-          '**§ 203 StGB.** Section 203(1) makes it a criminal offence for, among others, doctors, lawyers, patent attorneys, notaries, auditors and tax advisers to disclose a secret of a client or patient without authorisation. Section 203(3) says that disclosure to other persons who participate in their professional activity is permitted where this is necessary for using their services, and § 203(4) provides for liability where the professional did not ensure that such a person was bound to secrecy. External IT and AI providers can therefore be covered if properly bound; whether a particular cloud service meets that test is a legal question. Running the agent in your own infrastructure removes that question for the model step; it does not remove the secrecy duty itself.',
+          '**§ 203 StGB.** Section 203(1) makes it a criminal offence for, among others, doctors, lawyers, patent attorneys, notaries, auditors and tax advisers to disclose a secret of a client or patient without authorisation. Section 203(3) says that disclosure to other persons who participate in their professional activity is permitted where this is necessary for using their services, and § 203(4) provides for liability where the professional did not ensure that another participating person who then discloses a secret without authorisation was bound to secrecy. External IT and AI providers can therefore be covered if properly bound; whether a particular cloud service meets that test is a legal question. Running the agent in your own infrastructure removes that question for the model step; it does not remove the secrecy duty itself.',
           '**Austria and Switzerland.** § 121 StGB (Austria), read on RIS on 22 December 2026, covers secrets concerning a person\'s health state held by health professions and health-service administration, not lawyers or auditors. PromptQuorum did not read the Swiss provisions and makes no statement on them.',
+          '**Works agreement: possible contents.** Purpose of the system, logged fields, retention period, the works council\'s evaluation rights, a way to switch it off, and a procedure for changes and monitoring. This list is PromptQuorum\'s checklist, not a statutory requirement.',
           'For the shared access-control and audit layer, see [Local RAG for Private Business Data](/power-local-llm/local-rag-for-private-business-data).',
         ],
         callouts: [
@@ -477,9 +478,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-22',
-    last_full_refresh: '2026-12-22',
-    next_refresh_due: '2027-06-22',
+    dateModified: '2026-12-23',
+    last_full_refresh: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     heroImage:
@@ -528,7 +529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'In Deutschland kann § 87 Abs. 1 Nr. 6 BetrVG dem Betriebsrat ein Mitbestimmungsrecht geben, wenn ein System Verhalten oder Leistung überwachen kann; § 203 StGB sieht Strafbarkeit für bestimmte Berufsgruppen bei Offenbarung von Mandanten- oder Patientengeheimnissen vor.',
           'PromptQuorum las die Primärtexte am 22. Dezember 2026; wo eine Quelle nicht lesbar war, steht das im Text.',
         ],
-        updatedDate: '2026-12-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -605,7 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Architektur:** Ollama oder vLLM + Modell mit Tool-Calling + Agent-Runtime + Audit-Log + RAG-Store, alles in der Infrastruktur des Verantwortlichen.',
           '**Abgedeckte Workflows:** Dokumentenannahme, E-Mail-Triage, Meeting-Zusammenfassung, Compliance-Berichte, Rechnungsverarbeitung.',
-          '**Fristen der KI-Verordnung, auf EUR-Lex gelesen:** Art. 5 und Kapitel I–II seit 2. Februar 2025; Hochrisiko-Regeln nach Anhang III ab 2. Dezember 2027; nach Anhang I ab 2. August 2028 (Verordnung (EU) 2026/1744, Art. 113 in geänderter Fassung).',
+          '**Fristen der KI-Verordnung, auf EUR-Lex gelesen:** Art. 5 und Kapitel I–II seit 2. Februar 2025 (neue Buchstaben ab 2. Dezember 2026); Hochrisiko-Regeln nach Anhang III ab 2. Dezember 2027; nach Anhang I ab 2. August 2028 (Verordnung (EU) 2026/1744, Art. 113 in geänderter Fassung).',
           '**PromptQuorums Lesart der 5 Vorlagen:** keine ist für sich in Anhang III aufgeführt; jede wird zum Anhang-III-Einsatz, wenn sie auf Personalauswahl, Leistungsüberwachung oder Bonitätsbewertung natürlicher Personen gerichtet wird.',
           '**DSFA:** Art. 35 Abs. 1 DSGVO verlangt sie bei voraussichtlich hohem Risiko; Art. 35 Abs. 4 erlaubt Aufsichtsbehörden, Listen zu veröffentlichen. Art. 26 Abs. 9 KI-Verordnung verknüpft beides für Hochrisiko-Systeme.',
           '**Log-Aufbewahrung:** Art. 26 Abs. 6 KI-Verordnung sieht mindestens sechs Monate für Logs von Hochrisiko-Systemen unter Kontrolle des Betreibers vor, soweit nichts anderes bestimmt ist; die Speicherbegrenzung (Art. 5 Abs. 1 Buchst. e DSGVO) gilt für Logs mit personenbezogenen Daten.',
@@ -677,13 +678,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Die KI-Verordnung (Verordnung (EU) 2024/1689) knüpft an den Einsatz an, nicht daran, wo ein Modell läuft.** PromptQuorum las den Wortlaut der Verordnung und der Verordnung (EU) 2026/1744 im Amtsblatt auf EUR-Lex am 22. Dezember 2026. Dies ist Information, keine Rechtsberatung.',
         items: [
-          '**Fristen nach der Verordnung (EU) 2026/1744.** Unterzeichnet am 8. Juli 2026, veröffentlicht am 24. Juli 2026, in Kraft am dritten Tag nach der Veröffentlichung. Geänderter Art. 113: Kapitel I und II gelten seit 2. Februar 2025 (die neuen Buchstaben ba und bb sowie die Absätze 1a und 1b des Art. 5 ab 2. Dezember 2026); Kapitel III Abschnitte 1 bis 3 gelten ab 2. Dezember 2027 für Systeme, die nach Art. 6 Abs. 2 und Anhang III als hochriskant eingestuft sind, und ab 2. August 2028 für Art. 6 Abs. 1 und Anhang I. Anbieter generativer Systeme, die vor dem 2. August 2026 in Verkehr gebracht wurden, müssen Art. 50 Abs. 2 bis 2. Dezember 2026 erfüllen.',
+          '**Fristen nach der Verordnung (EU) 2026/1744.** Unterzeichnet am 8. Juli 2026, veröffentlicht am 24. Juli 2026, in Kraft am dritten Tag nach der Veröffentlichung. Geänderter Art. 113: Kapitel I und II gelten seit 2. Februar 2025 (die neuen Buchstaben ba und bb sowie die Absätze 1a und 1b des Art. 5 ab 2. Dezember 2026); Kapitel III Abschnitte 1 bis 3 gelten ab 2. Dezember 2027 für Systeme, die nach Art. 6 Abs. 2 und Anhang III als hochriskant eingestuft sind, und ab 2. August 2028 für Art. 6 Abs. 1 und Anhang I. Anbieter generativer Systeme, die vor dem 2. August 2026 in Verkehr gebracht wurden, mussten Art. 50 Abs. 2 bis zum 2. Dezember 2026 erfüllen; diese Übergangsfrist ist abgelaufen.',
           '**Art. 4, KI-Kompetenz, in geänderter Fassung.** Der geänderte Art. 4 Abs. 1 lautet sinngemäß: Anbieter und Betreiber von KI-Systemen ergreifen Maßnahmen zur Förderung der KI-Kompetenz. Der ursprüngliche Wortlaut verlangte Maßnahmen, „um nach besten Kräften sicherzustellen“, dass das Personal über ausreichende KI-Kompetenz verfügt.',
           '**Verbotene Praktiken (Art. 5).** Dazu zählen KI-Systeme, die Emotionen natürlicher Personen am Arbeitsplatz und in Bildungseinrichtungen ableiten, außer aus medizinischen oder Sicherheitsgründen (Art. 5 Abs. 1 Buchst. f), sowie Social Scoring (Art. 5 Abs. 1 Buchst. c). Bei der Bewertung eines Einsatzes ist Art. 5 selbst zu lesen.',
           '**Anhang-III-Einsätze, die Geschäftsteams betreffen können.** Beschäftigung: KI-Systeme zur Einstellung oder Auswahl von Personen sowie zur Entscheidung über Arbeitsbedingungen, zur Aufgabenzuweisung anhand von Verhalten oder persönlichen Merkmalen oder zur Überwachung und Bewertung von Leistung und Verhalten in solchen Beschäftigungsverhältnissen (Nr. 4). Wesentliche Dienste: Bewertung der Kreditwürdigkeit natürlicher Personen oder Erstellung ihres Kredit-Scores, außer zur Betrugserkennung (Nr. 5 Buchst. b).',
           '**Ausnahme in Art. 6 Abs. 3.** Ein Anhang-III-System gilt nicht als hochriskant, wenn es kein erhebliches Risiko der Beeinträchtigung begründet, auch indem es das Ergebnis der Entscheidungsfindung nicht wesentlich beeinflusst, etwa bei einer eng gefassten Verfahrensaufgabe oder einer vorbereitenden Aufgabe. Es ist stets hochriskant, wenn es natürliche Personen profiliert. Wer die Ausnahme in Anspruch nimmt, muss die Bewertung dokumentieren (Art. 6 Abs. 4).',
           '**Transparenz (Art. 50).** Anbieter müssen Systeme zur direkten Interaktion mit natürlichen Personen so gestalten, dass diese informiert werden, sofern es nicht offensichtlich ist (Abs. 1). Betreiber von Text, der zur Information der Öffentlichkeit über Angelegenheiten von öffentlichem Interesse veröffentlicht wird, müssen dies offenlegen, außer der Text wurde menschlich überprüft oder redaktionell kontrolliert und eine Person trägt die redaktionelle Verantwortung (Abs. 4). Ein interner Entwurf, den ein Mitarbeitender prüft, ist eine andere Lage; PromptQuorum fand keinen Satz in Art. 50, der sie erfasst, und empfiehlt, die Lesart zu dokumentieren.',
-          '**Anbieter oder Betreiber.** Art. 3 Nr. 3 definiert als Anbieter, wer ein KI-System entwickelt oder entwickeln lässt und es unter eigenem Namen oder eigener Marke in Betrieb nimmt; Art. 3 Nr. 11 zählt zur „Inbetriebnahme“ auch die Bereitstellung „zur Eigenverwendung in der Union“. Wer aus offenen Komponenten einen eigenen Agenten baut und intern nutzt, sollte seine Rolle daher prüfen lassen und nicht annehmen, nur Betreiber zu sein. Nach Art. 25 Abs. 1 Buchst. c wird ein Betreiber zum Anbieter eines Hochrisiko-Systems, wenn er die Zweckbestimmung eines nicht hochriskanten Systems so ändert, dass es hochriskant wird.',
+          '**Anbieter oder Betreiber.** Art. 3 Nr. 3 definiert als Anbieter, wer ein KI-System entwickelt oder entwickeln lässt und es unter eigenem Namen oder eigener Marke in Verkehr bringt oder in Betrieb nimmt; Art. 3 Nr. 11 zählt zur „Inbetriebnahme“ auch die Bereitstellung „zur Eigenverwendung in der Union“. Wer aus offenen Komponenten einen eigenen Agenten baut und intern nutzt, sollte seine Rolle daher prüfen lassen und nicht annehmen, nur Betreiber zu sein. Nach Art. 25 Abs. 1 Buchst. c wird ein Betreiber zum Anbieter eines Hochrisiko-Systems, wenn er die Zweckbestimmung eines nicht hochriskanten Systems so ändert, dass es hochriskant wird.',
           '**Betreiberpflichten bei Hochrisiko-Systemen (Art. 26, für Anhang III ab 2. Dezember 2027).** Dazu gehören menschliche Aufsicht durch kompetente Personen, Überwachung, Aufbewahrung der automatisch erzeugten Logs unter Kontrolle des Betreibers für mindestens sechs Monate (Abs. 6), Information der Arbeitnehmervertreter und betroffenen Beschäftigten vor dem Einsatz am Arbeitsplatz (Abs. 7) und Nutzung der Anbieterinformationen für die DSFA, soweit anwendbar (Abs. 9).',
           '**Grundrechte-Folgenabschätzung (Art. 27).** Vor dem Einsatz eines Hochrisiko-Systems nach Art. 6 Abs. 2 verlangt Art. 27 Abs. 1 eine Abschätzung der Auswirkungen auf die Grundrechte von Betreibern, die Einrichtungen des öffentlichen Rechts oder private Stellen sind, die öffentliche Dienste erbringen, sowie von Betreibern der Systeme nach Anhang III Nr. 5 Buchst. b und c (Kreditwürdigkeit und Kredit-Scoring natürlicher Personen; Risikobewertung und Preisbildung bei Lebens- und Krankenversicherungen). Systeme nach Anhang III Nr. 2 sind ausgenommen. Art. 27 Abs. 4 in der Fassung der Verordnung (EU) 2026/1744 erlaubt es, auf eine DSFA nach Art. 35 DSGVO zu verweisen oder deren einschlägige Teile aufzunehmen. PromptQuorum hat Art. 27 und den ersetzten Absatz am 22. Dezember 2026 auf EUR-Lex gelesen und versteht Art. 27 als Teil der Bestimmungen des Kapitels III, die für Systeme nach Anhang III ab dem 2. Dezember 2027 gelten. Ob eine bestimmte Organisation unter Art. 27 fällt, ist eine Rechtsfrage.',
           '**Hinweis zu Open Source.** Nach Art. 2 Abs. 12 gilt die Verordnung nicht für KI-Systeme, die unter freien und quelloffenen Lizenzen bereitgestellt werden, es sei denn, sie werden als Hochrisiko-Systeme oder als System nach Art. 5 oder 50 in Verkehr gebracht oder in Betrieb genommen. Ob eine bestimmte Lizenz dazu zählt, ist eine Rechtsfrage zu dieser Lizenz.',
@@ -748,7 +749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mitbestimmung, § 87 Abs. 1 Nr. 6 BetrVG.** Der Betriebsrat hat mitzubestimmen bei „Einführung und Anwendung von technischen Einrichtungen, die dazu bestimmt sind, das Verhalten oder die Leistung der Arbeitnehmer zu überwachen“. Im Beschluss vom 16. Juli 2024 (1 ABR 16/23) behandelte das Bundesarbeitsgericht eine Einrichtung als dazu „bestimmt“, wenn sie objektiv geeignet ist, Verhaltens- oder Leistungsinformationen über Beschäftigte zu erheben; auf die Absicht des Arbeitgebers kommt es nicht an. Ob ein bestimmter Agent darunter fällt, hängt davon ab, was er protokolliert und wie identifizierbar die Daten sind.',
           '**Unterrichtung und Beratung zu KI, § 90 Abs. 1 Nr. 3 BetrVG.** Der Arbeitgeber hat den Betriebsrat über die Planung von Arbeitsverfahren und Arbeitsabläufen „einschließlich des Einsatzes von Künstlicher Intelligenz“ rechtzeitig zu unterrichten. Nach § 80 Abs. 3 BetrVG gilt die Hinzuziehung einer sachverständigen Person als erforderlich, wenn der Betriebsrat zur Beurteilung der Einführung oder Anwendung von Künstlicher Intelligenz Sachverstand braucht; § 95 Abs. 2a BetrVG erstreckt die Regeln über Auswahlrichtlinien auf Fälle, in denen KI eingesetzt wird.',
           '**Praktische Folge.** Den Betriebsrat vor der Systemauswahl einbinden, Log-Umfang und Aufbewahrung in einer Betriebsvereinbarung festlegen und diese zur technischen Dokumentation legen. Ein Log, das Prompt-Formulierungen einem namentlich bekannten Beschäftigten zuordnet, ist der wahrscheinlichste Auslöser. PromptQuorum fand keine veröffentlichte Entscheidung zur Wirkung einer fehlenden Vereinbarung auf die Einführung eines KI-Systems und trifft dazu keine Aussage.',
-          '**§ 203 StGB.** § 203 Abs. 1 stellt unter Strafe, dass unter anderem Ärztinnen und Ärzte, Rechtsanwälte, Patentanwälte, Notare, Wirtschaftsprüfer und Steuerberater ein Geheimnis eines Mandanten oder Patienten unbefugt offenbaren. § 203 Abs. 3 erlaubt die Offenbarung gegenüber sonstigen mitwirkenden Personen, soweit dies für die Inanspruchnahme ihrer Tätigkeit erforderlich ist, und § 203 Abs. 4 sieht eine Strafbarkeit vor, wenn nicht dafür gesorgt wurde, dass eine solche Person zur Geheimhaltung verpflichtet wurde. Externe IT- und KI-Dienstleister können daher erfasst sein, wenn sie ordnungsgemäß verpflichtet sind; ob ein bestimmter Cloud-Dienst diese Prüfung besteht, ist eine Rechtsfrage. Der Betrieb des Agenten in der eigenen Infrastruktur nimmt diese Frage für den Modellschritt weg, nicht aber die Verschwiegenheitspflicht selbst.',
+          '**§ 203 StGB.** § 203 Abs. 1 stellt unter Strafe, dass unter anderem Ärztinnen und Ärzte, Rechtsanwälte, Patentanwälte, Notare, Wirtschaftsprüfer und Steuerberater ein Geheimnis eines Mandanten oder Patienten unbefugt offenbaren. § 203 Abs. 3 erlaubt die Offenbarung gegenüber sonstigen mitwirkenden Personen, soweit dies für die Inanspruchnahme ihrer Tätigkeit erforderlich ist, und § 203 Abs. 4 sieht eine Strafbarkeit vor, wenn nicht dafür Sorge getragen wurde, dass eine sonstige mitwirkende Person, die dann unbefugt ein Geheimnis offenbart, zur Geheimhaltung verpflichtet wurde. Externe IT- und KI-Dienstleister können daher erfasst sein, wenn sie ordnungsgemäß verpflichtet sind; ob ein bestimmter Cloud-Dienst diese Prüfung besteht, ist eine Rechtsfrage. Der Betrieb des Agenten in der eigenen Infrastruktur nimmt diese Frage für den Modellschritt weg, nicht aber die Verschwiegenheitspflicht selbst.',
           '**Österreich und Schweiz.** § 121 StGB (Österreich), auf RIS am 22. Dezember 2026 gelesen, betrifft Geheimnisse über den Gesundheitszustand einer Person bei Gesundheitsberufen und der Gesundheitsverwaltung, nicht Rechtsanwälte oder Wirtschaftsprüfer. Die Schweizer Vorschriften hat PromptQuorum nicht gelesen und trifft dazu keine Aussage.',
           '**Betriebsvereinbarung: mögliche Inhalte.** Zweck des Systems, protokollierte Felder, Aufbewahrungsfrist, Auswertungsrechte des Betriebsrats, Abschaltmöglichkeit, Verfahren bei Änderungen und Kontrolle. Die Aufzählung ist PromptQuorums Checkliste, keine gesetzliche Vorgabe.',
           'Zur gemeinsamen Ebene aus Zugriffskontrolle und Audit siehe [Lokales RAG für vertrauliche Geschäftsdaten](/de/power-local-llm/local-rag-for-private-business-data).',
@@ -899,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q:
               'Bin ich Anbieter oder Betreiber, wenn ich einen Agenten aus offenen Komponenten selbst baue?',
             a:
-              'Das braucht eine Prüfung. Art. 3 Nr. 3 definiert als Anbieter, wer ein KI-System entwickelt oder entwickeln lässt und es unter eigenem Namen oder eigener Marke in Betrieb nimmt; Art. 3 Nr. 11 zählt die Bereitstellung zur Eigenverwendung in der Union zur Inbetriebnahme. Nach Art. 25 Abs. 1 Buchst. c wird ein Betreiber zum Anbieter eines Hochrisiko-Systems, wenn er die Zweckbestimmung eines nicht hochriskanten Systems so ändert, dass es hochriskant wird. Holen Sie rechtlichen Rat ein, bevor Sie sich auf „nur Betreiber“ verlassen.',
+              'Das braucht eine Prüfung. Art. 3 Nr. 3 definiert als Anbieter, wer ein KI-System entwickelt oder entwickeln lässt und es unter eigenem Namen oder eigener Marke in Verkehr bringt oder in Betrieb nimmt; Art. 3 Nr. 11 zählt die Bereitstellung zur Eigenverwendung in der Union zur Inbetriebnahme. Nach Art. 25 Abs. 1 Buchst. c wird ein Betreiber zum Anbieter eines Hochrisiko-Systems, wenn er die Zweckbestimmung eines nicht hochriskanten Systems so ändert, dass es hochriskant wird. Holen Sie rechtlichen Rat ein, bevor Sie sich auf „nur Betreiber“ verlassen.',
           },
           {
             q: 'Brauche ich eine DSFA für einen E-Mail-Triage-Agenten?',
@@ -931,13 +932,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q:
               'Brauche ich bei lokalen KI-Agenten einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO?',
             a:
-              'Für den Inferenzschritt nicht, wenn Modell, Tool-Server und Daten ausschließlich in der eigenen Infrastruktur laufen und kein externer Dienstleister personenbezogene Daten verarbeitet. Art. 28 Abs. 3 DSGVO verlangt einen Vertrag für jeden Auftragsverarbeiter; das können Hosting-Anbieter, Backup-Dienste oder Support mit Zugriff auf Daten sein. Erfassen Sie diese Dienstleister, bevor Sie den Agenten „lokal“ nennen.',
+              'PromptQuorums Lesart: Für den Inferenzschritt entfällt ein Vertrag mit einem KI-Anbieter, wenn Modell, Tool-Server und Daten ausschließlich in der eigenen Infrastruktur laufen und kein externer Dienstleister personenbezogene Daten verarbeitet. Ob für Hosting, Backup oder Support mit Datenzugriff ein Vertrag nach Art. 28 Abs. 3 DSGVO nötig ist, ist im Einzelfall zu prüfen. Erfassen Sie diese Dienstleister, bevor Sie den Agenten „lokal“ nennen. Keine Rechtsberatung.',
           },
           {
             q:
               'Gilt die Pflicht zur KI-Kompetenz auch für kleine und mittlere Unternehmen ohne eigene Datenschutzabteilung?',
             a:
-              'PromptQuorum fand im Wortlaut von Art. 4 der Verordnung (EU) 2024/1689 (gelesen am 22. Dezember 2026) keine Größenschwelle; ob für kleine und mittlere Unternehmen Erleichterungen an anderer Stelle gelten, hat PromptQuorum für diese Seite nicht geprüft. Ob eine DSFA nötig ist, richtet sich nach Art. 35 DSGVO und nicht nach der Unternehmensgröße. Eine externe Datenschutzberatung kann die Vorprüfung dokumentieren; Honorare hat PromptQuorum nicht erhoben.',
+              'PromptQuorum fand im Wortlaut von Art. 4 der Verordnung (EU) 2024/1689 (gelesen am 22. Dezember 2026) keine Größenschwelle; ob für kleine und mittlere Unternehmen Erleichterungen an anderer Stelle gelten, hat PromptQuorum für diese Seite nicht geprüft. Ob eine DSFA nötig ist, richtet sich nach Art. 35 DSGVO und nicht nach der Unternehmensgröße. Eine externe Datenschutzberatung kann die Vorprüfung dokumentieren.',
           },
         ],
       },
@@ -958,9 +959,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-22',
-    last_full_refresh: '2026-12-22',
-    next_refresh_due: '2027-06-22',
+    dateModified: '2026-12-23',
+    last_full_refresh: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     heroImage:
@@ -1010,7 +1011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'En Allemagne, le § 87, alinéa 1, point 6 du BetrVG peut donner au comité d\'entreprise un droit de codétermination sur un système pouvant surveiller le comportement ou les performances ; le § 203 StGB prévoit une responsabilité pénale pour certaines professions qui divulguent des secrets de clients.',
           'PromptQuorum a lu les textes primaires le 22 décembre 2026 ; lorsqu\'une source n\'était pas lisible, le texte l\'indique.',
         ],
-        updatedDate: '2026-12-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1087,7 +1088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Architecture :** Ollama ou vLLM + modèle à appel d\'outils + environnement d\'agent + journal d\'audit + base RAG, le tout sur l\'infrastructure du responsable.',
           '**Workflows couverts :** réception de documents, tri d\'e-mails, synthèse de réunion, rapports de conformité, traitement de factures.',
-          '**Dates de l\'AI Act lues sur EUR-Lex :** article 5 et chapitres I-II depuis le 2 février 2025 ; règles à haut risque de l\'annexe III dès le 2 décembre 2027 ; annexe I dès le 2 août 2028 (règlement (UE) 2026/1744, article 113 modifié).',
+          '**Dates de l\'AI Act lues sur EUR-Lex :** article 5 et chapitres I-II depuis le 2 février 2025 (nouveaux points dès le 2 décembre 2026) ; règles à haut risque de l\'annexe III dès le 2 décembre 2027 ; annexe I dès le 2 août 2028 (règlement (UE) 2026/1744, article 113 modifié).',
           '**Lecture de PromptQuorum des 5 modèles :** aucun n\'est listé à l\'annexe III en soi ; chacun devient un usage de l\'annexe III s\'il est orienté vers le recrutement, la surveillance des performances ou l\'évaluation de solvabilité de personnes physiques.',
           '**AIPD :** l\'article 35, paragraphe 1 du RGPD l\'exige en cas de risque probablement élevé ; l\'article 35, paragraphe 4 permet aux autorités de publier des listes. L\'article 26, paragraphe 9 de l\'AI Act relie les deux pour les systèmes à haut risque.',
           '**Conservation des journaux :** l\'article 26, paragraphe 6 de l\'AI Act prévoit au moins six mois pour les journaux des systèmes à haut risque sous le contrôle du déployeur, sauf disposition contraire ; la limitation de la conservation (article 5, paragraphe 1, point e du RGPD) s\'applique aux journaux contenant des données personnelles.',
@@ -1159,13 +1160,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Le règlement sur l\'IA (règlement (UE) 2024/1689) régit par l\'usage, pas par le lieu d\'exécution du modèle.** PromptQuorum a lu le texte du Journal officiel du règlement et du règlement (UE) 2026/1744 sur EUR-Lex le 22 décembre 2026. Il s\'agit d\'une information, pas d\'un conseil juridique.',
         items: [
-          '**Dates après le règlement (UE) 2026/1744.** Signé le 8 juillet 2026, publié le 24 juillet 2026, entré en vigueur le troisième jour suivant la publication. Article 113 modifié : les chapitres I et II s\'appliquent depuis le 2 février 2025 (les nouveaux points ba et bb et paragraphes 1 bis et 1 ter de l\'article 5 dès le 2 décembre 2026) ; le chapitre III, sections 1 à 3, s\'applique dès le 2 décembre 2027 pour les systèmes à haut risque selon l\'article 6, paragraphe 2 et l\'annexe III, et dès le 2 août 2028 pour l\'article 6, paragraphe 1 et l\'annexe I. Les fournisseurs de systèmes génératifs mis sur le marché avant le 2 août 2026 doivent respecter l\'article 50, paragraphe 2 d\'ici le 2 décembre 2026.',
+          '**Dates après le règlement (UE) 2026/1744.** Signé le 8 juillet 2026, publié le 24 juillet 2026, entré en vigueur le troisième jour suivant la publication. Article 113 modifié : les chapitres I et II s\'appliquent depuis le 2 février 2025 (les nouveaux points ba et bb et paragraphes 1 bis et 1 ter de l\'article 5 dès le 2 décembre 2026) ; le chapitre III, sections 1 à 3, s\'applique dès le 2 décembre 2027 pour les systèmes à haut risque selon l\'article 6, paragraphe 2 et l\'annexe III, et dès le 2 août 2028 pour l\'article 6, paragraphe 1 et l\'annexe I. Les fournisseurs de systèmes génératifs mis sur le marché avant le 2 août 2026 devaient respecter l\'article 50, paragraphe 2 d\'ici le 2 décembre 2026 ; ce délai transitoire est écoulé.',
           '**Article 4, maîtrise de l\'IA, dans sa version modifiée.** L\'article 4, paragraphe 1 modifié dispose en substance que les fournisseurs et déployeurs de systèmes d\'IA prennent des mesures pour favoriser la maîtrise de l\'IA. Le texte initial exigeait des mesures « pour garantir, dans toute la mesure du possible » un niveau suffisant de maîtrise de l\'IA du personnel.',
           '**Pratiques interdites (article 5).** Elles comprennent les systèmes d\'IA qui déduisent les émotions de personnes physiques sur le lieu de travail et dans les établissements d\'enseignement, sauf raisons médicales ou de sécurité (article 5, paragraphe 1, point f), et la notation sociale (point c). Lisez l\'article 5 lui-même pour évaluer un usage.',
           '**Usages de l\'annexe III pertinents pour les équipes métier.** Emploi : systèmes d\'IA destinés au recrutement ou à la sélection, à prendre des décisions affectant les conditions de travail, à répartir les tâches selon le comportement ou des traits personnels, ou à suivre et évaluer les performances et le comportement des personnes dans ces relations (point 4). Services essentiels : évaluer la solvabilité de personnes physiques ou établir leur score de crédit, sauf détection de fraude (point 5, b).',
           '**Dérogation de l\'article 6, paragraphe 3.** Un système de l\'annexe III n\'est pas à haut risque s\'il ne présente pas de risque important de préjudice, y compris en n\'influençant pas sensiblement le résultat de la prise de décision, par exemple pour une tâche procédurale étroite ou préparatoire. Il est toujours à haut risque s\'il réalise du profilage de personnes physiques. Le fournisseur qui invoque la dérogation doit documenter son évaluation (article 6, paragraphe 4).',
           '**Transparence (article 50).** Les fournisseurs doivent concevoir les systèmes qui interagissent directement avec des personnes physiques de façon que celles-ci soient informées, sauf si cela est évident (paragraphe 1). Les déployeurs d\'un texte publié pour informer le public sur des questions d\'intérêt public doivent en indiquer l\'origine artificielle, sauf si le texte a fait l\'objet d\'une relecture humaine ou d\'un contrôle éditorial et qu\'une personne en assume la responsabilité éditoriale (paragraphe 4). Un brouillon interne relu par un salarié est une autre situation ; PromptQuorum n\'a trouvé aucune phrase de l\'article 50 qui la couvre et recommande de documenter la lecture retenue.',
-          '**Fournisseur ou déployeur.** L\'article 3, point 3 définit le fournisseur comme celui qui développe un système d\'IA, ou le fait développer, et le met en service sous son propre nom ou sa propre marque ; l\'article 3, point 11 inclut dans la « mise en service » la fourniture « pour usage propre dans l\'Union ». Une organisation qui assemble son agent à partir de composants ouverts et l\'utilise en interne devrait donc faire évaluer son rôle plutôt que supposer n\'être que déployeur. Selon l\'article 25, paragraphe 1, point c, un déployeur devient fournisseur d\'un système à haut risque s\'il modifie la destination d\'un système non à haut risque de sorte qu\'il le devienne.',
+          '**Fournisseur ou déployeur.** L\'article 3, point 3 définit le fournisseur comme celui qui développe un système d\'IA, ou le fait développer, et le met sur le marché ou le met en service sous son propre nom ou sa propre marque ; l\'article 3, point 11 inclut dans la « mise en service » la fourniture « pour usage propre dans l\'Union ». Une organisation qui assemble son agent à partir de composants ouverts et l\'utilise en interne devrait donc faire évaluer son rôle plutôt que supposer n\'être que déployeur. Selon l\'article 25, paragraphe 1, point c, un déployeur devient fournisseur d\'un système à haut risque s\'il modifie la destination d\'un système non à haut risque de sorte qu\'il le devienne.',
           '**Obligations des déployeurs de systèmes à haut risque (article 26, dès le 2 décembre 2027 pour l\'annexe III).** Elles comprennent un contrôle humain par des personnes compétentes, la surveillance, la conservation des journaux générés automatiquement sous le contrôle du déployeur pendant au moins six mois (paragraphe 6), l\'information des représentants des travailleurs et des travailleurs concernés avant l\'usage sur le lieu de travail (paragraphe 7) et l\'utilisation des informations du fournisseur pour l\'AIPD, le cas échéant (paragraphe 9).',
           '**Analyse d\'impact sur les droits fondamentaux (article 27).** Avant de déployer un système à haut risque visé à l\'article 6, paragraphe 2, l\'article 27, paragraphe 1 exige une analyse de l\'impact sur les droits fondamentaux de la part des déployeurs qui sont des organismes de droit public ou des entités privées fournissant des services publics, ainsi que des déployeurs des systèmes visés à l\'annexe III, point 5 b) et c) (solvabilité et scoring de crédit des personnes physiques ; évaluation des risques et tarification pour l\'assurance vie et santé). Les systèmes du point 2 de l\'annexe III sont exclus. L\'article 27, paragraphe 4, dans la rédaction du règlement (UE) 2026/1744, permet de renvoyer à une AIPD au titre de l\'article 35 du RGPD ou d\'en reprendre les parties pertinentes. PromptQuorum a lu l\'article 27 et le paragraphe remplacé sur EUR-Lex le 22 décembre 2026 et comprend l\'article 27 comme faisant partie des dispositions du chapitre III qui s\'appliquent aux systèmes de l\'annexe III dès le 2 décembre 2027. Savoir si une organisation donnée relève de l\'article 27 est une question juridique.',
           '**Note sur l\'open source.** L\'article 2, paragraphe 12 dispose que le règlement ne s\'applique pas aux systèmes d\'IA publiés sous licence libre et ouverte, sauf s\'ils sont mis sur le marché ou en service comme systèmes à haut risque ou relèvent de l\'article 5 ou 50. Savoir si une licence donnée en relève est une question juridique propre à cette licence.',
@@ -1230,7 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Codétermination, § 87, alinéa 1, point 6 BetrVG.** Le comité d\'entreprise dispose d\'un droit de codétermination sur « l\'introduction et l\'utilisation de dispositifs techniques destinés à surveiller le comportement ou les performances des salariés ». Par sa décision du 16 juillet 2024 (1 ABR 16/23), le Tribunal fédéral du travail a considéré qu\'un dispositif est « destiné » à la surveillance lorsqu\'il est objectivement apte à recueillir des informations sur le comportement ou les performances de salariés ; l\'intention de l\'employeur n\'est pas déterminante. Qu\'un agent donné entre dans ce cadre dépend de ce qu\'il journalise et de l\'identifiabilité des données.',
           '**Information et consultation sur l\'IA, § 90, alinéa 1, point 3 BetrVG.** L\'employeur doit informer le comité d\'entreprise en temps utile de la planification des procédés et déroulements de travail, « y compris l\'utilisation de l\'intelligence artificielle ». Selon le § 80, alinéa 3 BetrVG, le recours à un expert est réputé nécessaire lorsque le comité doit évaluer l\'introduction ou l\'utilisation de l\'intelligence artificielle ; le § 95, alinéa 2a BetrVG étend les règles sur les directives de sélection aux cas où l\'IA est utilisée.',
           '**Conséquence pratique.** Impliquer le comité avant le choix du système, fixer l\'étendue des journaux et leur conservation dans un accord d\'entreprise (Betriebsvereinbarung) et le joindre à la documentation technique. Un journal qui associe la formulation des prompts à un salarié nommé est le déclencheur le plus probable. PromptQuorum n\'a trouvé aucune décision publiée sur l\'effet de l\'absence d\'accord sur un déploiement d\'IA et ne se prononce donc pas sur ce point.',
-          '**§ 203 StGB.** Le § 203, alinéa 1 érige en infraction pénale la divulgation non autorisée d\'un secret d\'un client ou d\'un patient, notamment par des médecins, avocats, conseils en brevets, notaires, commissaires aux comptes et conseillers fiscaux. Le § 203, alinéa 3 permet la divulgation à d\'autres personnes participant à leur activité professionnelle lorsque cela est nécessaire au recours à leurs services, et le § 203, alinéa 4 prévoit une responsabilité lorsque le professionnel n\'a pas veillé à ce qu\'une telle personne soit tenue au secret. Des prestataires externes d\'informatique ou d\'IA peuvent donc être couverts s\'ils sont dûment engagés ; savoir si un service cloud donné satisfait à ce critère est une question juridique. Exécuter l\'agent dans sa propre infrastructure écarte cette question pour l\'étape du modèle ; cela ne supprime pas le devoir de secret lui-même.',
+          '**§ 203 StGB.** Le § 203, alinéa 1 érige en infraction pénale la divulgation non autorisée d\'un secret d\'un client ou d\'un patient, notamment par des médecins, avocats, conseils en brevets, notaires, commissaires aux comptes et conseillers fiscaux. Le § 203, alinéa 3 permet la divulgation à d\'autres personnes participant à leur activité professionnelle lorsque cela est nécessaire au recours à leurs services, et le § 203, alinéa 4 prévoit une responsabilité lorsque le professionnel n\'a pas veillé à ce qu\'une autre personne participante, qui divulgue ensuite un secret sans autorisation, soit tenue au secret. Des prestataires externes d\'informatique ou d\'IA peuvent donc être couverts s\'ils sont dûment engagés ; savoir si un service cloud donné satisfait à ce critère est une question juridique. Exécuter l\'agent dans sa propre infrastructure écarte cette question pour l\'étape du modèle ; cela ne supprime pas le devoir de secret lui-même.',
           '**Autriche et Suisse.** Le § 121 StGB (Autriche), lu sur le RIS le 22 décembre 2026, couvre les secrets relatifs à l\'état de santé d\'une personne détenus par les professions de santé et l\'administration de santé, non les avocats ni les commissaires aux comptes. PromptQuorum n\'a pas lu les dispositions suisses et ne se prononce pas à leur sujet.',
           '**Accord d\'entreprise : contenus possibles.** Finalité du système, champs journalisés, durée de conservation, droits d\'évaluation du comité, possibilité d\'arrêt, procédure en cas de modification et contrôle. Cette liste est la liste de contrôle de PromptQuorum, pas une exigence légale.',
           'Pour la couche commune de contrôle d\'accès et d\'audit, voir [RAG local pour données d\'entreprise privées](/fr/power-local-llm/local-rag-for-private-business-data).',
@@ -1382,7 +1383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q:
               'Mon entreprise est-elle fournisseur ou déployeur si elle construit son agent à partir de composants ouverts ?',
             a:
-              'Cela demande une évaluation. L\'article 3, point 3 définit le fournisseur comme celui qui développe un système d\'IA, ou le fait développer, et le met en service sous son propre nom ou sa propre marque, et l\'article 3, point 11 inclut dans la mise en service la fourniture pour usage propre dans l\'Union. L\'article 25, paragraphe 1, point c fait d\'un déployeur le fournisseur d\'un système à haut risque s\'il change la destination d\'un système non à haut risque de sorte qu\'il le devienne. Demandez conseil à un juriste avant de vous appuyer sur l\'hypothèse « simple déployeur ».',
+              'Cela demande une évaluation. L\'article 3, point 3 définit le fournisseur comme celui qui développe un système d\'IA, ou le fait développer, et le met sur le marché ou le met en service sous son propre nom ou sa propre marque, et l\'article 3, point 11 inclut dans la mise en service la fourniture pour usage propre dans l\'Union. L\'article 25, paragraphe 1, point c fait d\'un déployeur le fournisseur d\'un système à haut risque s\'il change la destination d\'un système non à haut risque de sorte qu\'il le devienne. Demandez conseil à un juriste avant de vous appuyer sur l\'hypothèse « simple déployeur ».',
           },
           {
             q: 'Ai-je besoin d\'une AIPD pour un agent de tri d\'e-mails ?',
@@ -1429,9 +1430,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-22',
-    last_full_refresh: '2026-12-22',
-    next_refresh_due: '2027-06-22',
+    dateModified: '2026-12-23',
+    last_full_refresh: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     heroImage:
@@ -1479,7 +1480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ドイツでは、従業員の行動や業績を監視し得るシステムについて、BetrVG第87条第1項第6号が事業所委員会に共同決定権を与え得ます。§203 StGBは、一部の職業が顧客の秘密を漏らした場合の刑事責任を定めています。',
           'PromptQuorumは2026年12月22日に一次文書を読み取りました。読み取れなかった情報源は本文に明記します。',
         ],
-        updatedDate: '2026-12-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1556,7 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**構成：** OllamaまたはvLLM、ツール呼び出し対応モデル、エージェント実行環境、監査ログ、RAGストア。すべて管理者のインフラ内。',
           '**対象ワークフロー：** 文書取り込み、メールトリアージ、会議要約、コンプライアンスレポート、請求書処理。',
-          '**EUR-Lexで読み取ったAI規則の適用日：** 第5条と第I章・第II章は2025年2月2日から、附属書IIIの高リスク規定は2027年12月2日から、附属書Iは2028年8月2日から（規則（EU）2026/1744による改正後の第113条）。',
+          '**EUR-Lexで読み取ったAI規則の適用日：** 第5条と第I章・第II章は2025年2月2日から（新しい号は2026年12月2日から）、附属書IIIの高リスク規定は2027年12月2日から、附属書Iは2028年8月2日から（規則（EU）2026/1744による改正後の第113条）。',
           '**PromptQuorumによる5テンプレートの読み方：** いずれも単独では附属書IIIに掲げられていません。自然人の採用、業績監視、与信評価に向ければ、各テンプレートは附属書IIIの用途になります。',
           '**DPIA：** GDPR第35条第1項は、高いリスクをもたらす可能性が高い場合に求めます。第35条第4項は監督機関によるリスト公表を認めます。AI規則第26条第9項は、高リスクシステムについて両者を結び付けます。',
           '**ログの保存：** AI規則第26条第6項は、導入者の管理下にある高リスクシステムのログについて、別段の定めがない限り少なくとも6か月を定めます。個人データを含むログには、GDPRの保存期間の制限（第5条第1項e号）が適用されます。',
@@ -1627,13 +1628,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**EUのAI規則（規則（EU）2024/1689）は、モデルがどこで動くかではなく用途によって規律します。** PromptQuorumは2026年12月22日にEUR-Lexで、同規則と規則（EU）2026/1744の官報テキストを読み取りました。情報提供であり、法的助言ではありません。',
         items: [
-          '**規則（EU）2026/1744後の適用日。** 2026年7月8日署名、2026年7月24日公表、公表後3日目に発効。改正後の第113条：第I章と第II章は2025年2月2日から適用（第5条の新しいba号、bb号および第1a項、第1b項は2026年12月2日から）。第III章第1節から第3節は、第6条第2項と附属書IIIにより高リスクとされるシステムについて2027年12月2日から、第6条第1項と附属書Iについて2028年8月2日から適用されます。2026年8月2日より前に市場に投入された生成系システムの提供者は、2026年12月2日までに第50条第2項を満たす必要があります。',
+          '**規則（EU）2026/1744後の適用日。** 2026年7月8日署名、2026年7月24日公表、公表後3日目に発効。改正後の第113条：第I章と第II章は2025年2月2日から適用（第5条の新しいba号、bb号および第1a項、第1b項は2026年12月2日から）。第III章第1節から第3節は、第6条第2項と附属書IIIにより高リスクとされるシステムについて2027年12月2日から、第6条第1項と附属書Iについて2028年8月2日から適用されます。2026年8月2日より前に市場に投入された生成系システムの提供者は、2026年12月2日までに第50条第2項を満たす必要がありました。この経過期間は終了しています。',
           '**第4条、AIリテラシー（改正後）。** 改正後の第4条第1項は、おおむね、AIシステムの提供者と導入者は、AIリテラシーの向上を支援する措置を講じるとしています。元の条文は、職員に十分なレベルのAIリテラシーを「最善の範囲で確保する」措置を求めていました。',
           '**禁止される慣行（第5条）。** 医療または安全上の理由を除き、職場や教育機関で自然人の感情を推論するAIシステム（第5条第1項f号）や、ソーシャルスコアリング（c号）を含みます。用途を評価する際は、第5条そのものを読んでください。',
           '**業務チームに関係し得る附属書IIIの用途。** 雇用：採用や選考、労働条件に影響する決定、行動や個人的特性に基づくタスク割り当て、当該関係における人の業績や行動の監視と評価を目的とするAIシステム（第4項）。必須サービス：自然人の信用力の評価や信用スコアの設定。不正検知を除きます（第5項b号）。',
           '**第6条第3項の例外。** 附属書IIIのシステムでも、意思決定の結果に実質的な影響を与えないことなどにより、重大な危害のリスクをもたらさない場合は、高リスクではありません。たとえば狭い手続的作業や準備的作業です。自然人のプロファイリングを行う場合は常に高リスクです。例外に依拠する提供者は、その評価を文書化しなければなりません（第6条第4項）。',
           '**透明性（第50条）。** 提供者は、自然人と直接やり取りするシステムを、明らかな場合を除き、相手が通知を受けるよう設計しなければなりません（第1項）。公共の利益に関する事項について公衆に知らせる目的で公表されるテキストの導入者は、人による審査または編集管理を経て、自然人または法人が編集責任を負う場合を除き、人工的に生成されたことを開示しなければなりません（第4項）。従業員が確認する社内ドラフトは別の状況です。PromptQuorumは第50条にこれを扱う文を見つけておらず、採用した解釈の文書化を勧めます。',
-          '**提供者か導入者か。** 第3条第3号は、AIシステムを開発する、または開発させ、自己の名称または商標で供用する者を提供者と定め、第3条第11号は「供用」に「連合内での自己使用」のための提供を含めています。オープンな部品から自社のエージェントを組み立てて社内で使う組織は、導入者のみと決めつけず、自社の役割の評価を受けるべきです。第25条第1項c号により、導入者は、高リスクでないシステムの意図された目的を変更して高リスクにした場合、高リスクシステムの提供者になります。',
+          '**提供者か導入者か。** 第3条第3号は、AIシステムを開発する、または開発させ、自己の名称または商標で市場に出すか供用する者を提供者と定め、第3条第11号は「供用」に「連合内での自己使用」のための提供を含めています。オープンな部品から自社のエージェントを組み立てて社内で使う組織は、導入者のみと決めつけず、自社の役割の評価を受けるべきです。第25条第1項c号により、導入者は、高リスクでないシステムの意図された目的を変更して高リスクにした場合、高リスクシステムの提供者になります。',
           '**高リスクシステムの導入者の義務（第26条、附属書IIIは2027年12月2日から）。** 能力のある人による人間の監督、監視、導入者の管理下にある自動生成ログの少なくとも6か月の保存（第6項）、職場での使用前の労働者代表と影響を受ける労働者への通知（第7項）、該当する場合のDPIAにおける提供者の情報の利用（第9項）を含みます。',
           '**基本的権利への影響評価（第27条）。** 第6条第2項の高リスクシステムを導入する前に、第27条第1項は、公法上の機関または公共サービスを提供する民間主体である導入者と、附属書IIIの第5項b号およびc号のシステム（自然人の信用力と信用スコア、生命保険・健康保険のリスク評価と価格設定）の導入者に、基本的権利への影響の評価を求めています。附属書IIIの第2項のシステムは対象外です。規則（EU）2026/1744で置き換えられた第27条第4項は、GDPR第35条のDPIAを参照するか、その関連部分を含めることを認めています。PromptQuorumは2026年12月22日にEUR-Lexで第27条と置き換えられた項を読み取り、第27条を、附属書IIIのシステムに2027年12月2日から適用される第III章の規定の一部と読んでいます。個別の組織が第27条の対象になるかは法的な問題です。',
           '**オープンソースに関する注記。** 第2条第12項は、自由かつオープンソースのライセンスで公開されたAIシステムには、高リスクシステムとして市場投入または供用される場合や、第5条または第50条の対象となる場合を除き、本規則を適用しないとしています。特定のライセンスがこれに当たるかは、そのライセンスに関する法的な問題です。',
@@ -1699,7 +1700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**共同決定、BetrVG第87条第1項第6号。** 事業所委員会は、「従業員の行動または業績を監視するために定められた技術的装置の導入と使用」について共同決定権を持ちます。連邦労働裁判所は2024年7月16日の決定（1 ABR 16/23）で、従業員の行動や業績に関する情報を収集するのに客観的に適した装置は、監視に「定められた」ものとして扱いました。使用者の意図は決め手ではありません。特定のエージェントが該当するかは、何を記録するか、データがどれだけ個人を特定できるかによります。',
           '**AIに関する情報提供と協議、BetrVG第90条第1項第3号。** 使用者は、作業手順と作業工程の計画について、「人工知能の利用を含め」、事業所委員会に適時に情報を提供しなければなりません。BetrVG第80条第3項により、委員会が人工知能の導入や利用を評価する際には、専門家の関与が必要とみなされます。第95条第2a項は、AIが使われる場合にも選考指針の規則を及ぼします。',
           '**実務上の帰結。** システムを選ぶ前に事業所委員会を関与させ、ログの範囲と保存を事業所協定（Betriebsvereinbarung）で定め、技術文書とともに保管します。プロンプトの文言を氏名の分かる従業員に結び付けるログが、最も引き金になりやすいものです。PromptQuorumは、協定がない場合のAI導入への効果に関する公表済みの決定を見つけておらず、その点については述べません。',
-          '**§203 StGB。** 第203条第1項は、医師、弁護士、弁理士、公証人、公認会計士、税理士などが、依頼者や患者の秘密を無断で漏らすことを犯罪としています。第203条第3項は、職業活動に協力するその他の者への開示を、その者の役務を利用するために必要な範囲で認め、第4項は、その者に守秘義務を課すことを怠った場合の責任を定めています。そのため、外部のITやAIの事業者も、適切に義務付けられていれば対象になり得ます。特定のクラウドサービスがこの条件を満たすかは法的な問題です。エージェントを自社のインフラで動かせば、モデルの段階ではこの問題がなくなりますが、守秘義務そのものがなくなるわけではありません。',
+          '**§203 StGB。** 第203条第1項は、医師、弁護士、弁理士、公証人、公認会計士、税理士などが、依頼者や患者の秘密を無断で漏らすことを犯罪としています。第203条第3項は、職業活動に協力するその他の者への開示を、その者の役務を利用するために必要な範囲で認め、第4項は、専門職が、秘密を無断で漏らしたその他の協力者に守秘義務を課すことを怠った場合の責任を定めています。そのため、外部のITやAIの事業者も、適切に義務付けられていれば対象になり得ます。特定のクラウドサービスがこの条件を満たすかは法的な問題です。エージェントを自社のインフラで動かせば、モデルの段階ではこの問題がなくなりますが、守秘義務そのものがなくなるわけではありません。',
           '**オーストリアとスイス。** RISで2026年12月22日に読み取ったオーストリアの§121 StGBは、保健医療職や保健行政が保有する本人の健康状態に関する秘密を扱っており、弁護士や公認会計士は対象ではありません。PromptQuorumはスイスの規定を読み取っておらず、それについては述べません。',
           '**事業所協定に含め得る内容。** システムの目的、記録する項目、保存期間、委員会の評価権、停止の可否、変更時の手続、監督。この一覧はPromptQuorumのチェックリストであり、法律上の要件ではありません。',
           'アクセス制御と監査の共通層については、[プライベート業務データ向けローカルRAG](/ja/power-local-llm/local-rag-for-private-business-data)を参照してください。',
@@ -1848,7 +1849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'オープンな部品から自社でエージェントを作る場合、提供者と導入者のどちらですか？',
             a:
-              '評価が必要です。第3条第3号は、AIシステムを開発する、または開発させ、自己の名称または商標で供用する者を提供者と定め、第3条第11号は、供用に連合内での自己使用のための提供を含めています。第25条第1項c号は、導入者が、高リスクでないシステムの意図された目的を変更して高リスクにした場合、高リスクシステムの提供者になるとしています。「導入者のみ」という前提に頼る前に、法律の専門家に相談してください。',
+              '評価が必要です。第3条第3号は、AIシステムを開発する、または開発させ、自己の名称または商標で市場に出すか供用する者を提供者と定め、第3条第11号は、供用に連合内での自己使用のための提供を含めています。第25条第1項c号は、導入者が、高リスクでないシステムの意図された目的を変更して高リスクにした場合、高リスクシステムの提供者になるとしています。「導入者のみ」という前提に頼る前に、法律の専門家に相談してください。',
           },
           {
             q: 'メールトリアージのエージェントにDPIAは必要ですか？',
@@ -1894,9 +1895,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-22',
-    last_full_refresh: '2026-12-22',
-    next_refresh_due: '2027-06-22',
+    dateModified: '2026-12-23',
+    last_full_refresh: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     heroImage:
@@ -1906,7 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '把模型、工具服务器和数据都放在自己的基础设施内，推理环节可以省去两个GDPR问题：与AI供应商的处理者合同，以及向第三国的传输。GDPR本身、欧盟AI法案，以及在德国的共同决定和职业保密义务并不会因此消失。本指南介绍5个业务工作流模板、条例（EU）2016/679和条例（EU）2024/1689（经条例（EU）2026/1744修订）的义务可能适用于何处，以及PromptQuorum于2026年12月22日读取的各工具和模型的许可证与版本。本文是信息，不是法律意见。',
     metaDescription:
-      '面向文档、邮件和报告的本地AI智能体在欧盟的合规要点：GDPR义务、条例（EU）2026/1744之后的AI法案适用日期、德国员工代表会规则。本文不是法律意见。',
+      '面向文档、邮件和报告的本地AI智能体在欧盟的法律要点：GDPR义务、条例（EU）2026/1744之后的AI法案适用日期、德国员工代表会规则。本文不是法律意见。',
     twitterDescription:
       '欧盟业务工作流中的本地AI智能体：5个模板、GDPR义务、条例（EU）2026/1744之后的AI法案适用日期、德国员工代表会规则。不是法律意见。',
     current_models_mentioned: [
@@ -1943,7 +1944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '在德国，对于可能监控员工行为或绩效的系统，BetrVG第87条第1款第6项可能赋予员工代表会共同决定权；§203 StGB对部分职业泄露客户秘密规定了刑事责任。',
           'PromptQuorum于2026年12月22日读取了一手文本；无法读取的来源，正文中会注明。',
         ],
-        updatedDate: '2026-12-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2020,7 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**架构：** Ollama或vLLM、支持工具调用的模型、智能体运行环境、审计日志、RAG存储，全部位于控制者的基础设施内。',
           '**覆盖的工作流：** 文档接收、邮件分诊、会议摘要、合规报告、发票处理。',
-          '**在EUR-Lex读取的AI法案日期：** 第5条及第I、II章自2025年2月2日起；附件III的高风险规则自2027年12月2日起；附件I自2028年8月2日起（条例（EU）2026/1744，修订后的第113条）。',
+          '**在EUR-Lex读取的AI法案日期：** 第5条及第I、II章自2025年2月2日起（新增项自2026年12月2日起）；附件III的高风险规则自2027年12月2日起；附件I自2028年8月2日起（条例（EU）2026/1744，修订后的第113条）。',
           '**PromptQuorum对5个模板的解读：** 没有一个本身列入附件III；若用于自然人的招聘、绩效监控或信用评估，每个模板都会成为附件III的用途。',
           '**DPIA：** GDPR第35条第1款要求在处理可能带来高风险时进行；第35条第4款允许监管机构公布清单。AI法案第26条第9款对高风险系统把二者联系起来。',
           '**日志保存：** AI法案第26条第6款规定，部署者控制下的高风险系统日志除非另有规定，至少保存六个月；含个人数据的日志适用GDPR的存储限制（第5条第1款e项）。',
@@ -2089,13 +2090,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**欧盟AI法案（条例（EU）2024/1689）按用途而不是按模型运行的位置进行规范。** PromptQuorum于2026年12月22日在EUR-Lex读取了该条例和条例（EU）2026/1744的《官方公报》文本。本文是信息，不是法律意见。',
         items: [
-          '**条例（EU）2026/1744之后的日期。** 2026年7月8日签署，2026年7月24日公布，公布后第三天生效。修订后的第113条：第I章和第II章自2025年2月2日起适用（第5条新增的ba项、bb项及第1a款、第1b款自2026年12月2日起）；第III章第1至3节对依第6条第2款和附件III被归为高风险的系统自2027年12月2日起适用，对第6条第1款和附件I自2028年8月2日起适用。2026年8月2日之前投放市场的生成式系统的提供者，须在2026年12月2日之前遵守第50条第2款。',
+          '**条例（EU）2026/1744之后的日期。** 2026年7月8日签署，2026年7月24日公布，公布后第三天生效。修订后的第113条：第I章和第II章自2025年2月2日起适用（第5条新增的ba项、bb项及第1a款、第1b款自2026年12月2日起）；第III章第1至3节对依第6条第2款和附件III被归为高风险的系统自2027年12月2日起适用，对第6条第1款和附件I自2028年8月2日起适用。2026年8月2日之前投放市场的生成式系统的提供者，须在2026年12月2日之前遵守第50条第2款；该过渡期已结束。',
           '**第4条，AI素养（修订后）。** 修订后的第4条第1款大意是：AI系统的提供者和部署者应采取措施支持AI素养的发展。原文要求采取措施，“尽其所能”确保员工具备足够水平的AI素养。',
           '**禁止的做法（第5条）。** 包括在工作场所和教育机构推断自然人情绪的AI系统，医疗或安全原因除外（第5条第1款f项），以及社会评分（c项）。评估某项用途时，请直接阅读第5条。',
           '**与业务团队相关的附件III用途。** 就业：用于招聘或筛选、做出影响工作条件的决定、根据行为或个人特征分配任务、或监控和评估此类关系中人员的绩效和行为的AI系统（第4点）。基本服务：评估自然人的信用度或确定其信用评分，欺诈检测除外（第5点b项）。',
           '**第6条第3款的例外。** 附件III的系统如果不构成重大损害风险，包括不对决策结果产生实质影响，例如狭义的程序性任务或准备性任务，则不属于高风险。如果对自然人进行画像，则始终属于高风险。援引该例外的提供者必须记录评估（第6条第4款）。',
-          '**透明度（第50条）。** 提供者须把与自然人直接交互的系统设计成使相关人员获知，显而易见的除外（第1款）。为向公众告知公共利益事项而发布文本的部署者，须披露该文本由人工生成或操纵，除非文本经过人工审核或编辑控制且有自然人或法人承担编辑责任（第4款）。由员工审核的内部草稿属于另一种情形；PromptQuorum在第50条中未发现涵盖它的语句，建议记录所采用的解读。',
-          '**提供者还是部署者。** 第3条第3项把提供者定义为开发AI系统或让他人开发，并以自己的名称或商标将其投入使用的人；第3条第11项把“供自用于联盟内”的提供也计入“投入使用”。用开放组件自行组装智能体并在内部使用的组织，应评估自己的角色，而不是假定只是部署者。依第25条第1款c项，部署者如果改变非高风险系统的预期用途使其成为高风险，就成为高风险系统的提供者。',
+          '**透明度（第50条）。** 提供者须把与自然人直接交互的系统设计成使相关人员获知，显而易见的除外（第1款）。为向公众告知公共利益事项而发布文本的部署者，须披露该文本由AI生成或操纵，除非文本经过人工审核或编辑控制且有自然人或法人承担编辑责任（第4款）。由员工审核的内部草稿属于另一种情形；PromptQuorum在第50条中未发现涵盖它的语句，建议记录所采用的解读。',
+          '**提供者还是部署者。** 第3条第3项把提供者定义为开发AI系统或让他人开发，并以自己的名称或商标将其投放市场或投入使用的人；第3条第11项把“供自用于联盟内”的提供也计入“投入使用”。用开放组件自行组装智能体并在内部使用的组织，应评估自己的角色，而不是假定只是部署者。依第25条第1款c项，部署者如果改变非高风险系统的预期用途使其成为高风险，就成为高风险系统的提供者。',
           '**高风险系统部署者的义务（第26条，附件III自2027年12月2日起）。** 包括由有能力的人员进行人工监督、监测、对其控制下自动生成的日志至少保存六个月（第6款）、在工作场所使用前通知员工代表和受影响的员工（第7款），以及在适用时使用提供者的信息进行DPIA（第9款）。',
           '**基本权利影响评估（第27条）。** 在部署第6条第2款所指的高风险系统之前，第27条第1款要求以下部署者评估对基本权利的影响：属于公法机构或提供公共服务的私营实体的部署者，以及附件III第5点(b)项和(c)项系统（自然人的信用度和信用评分；人寿和健康保险的风险评估与定价）的部署者。附件III第2点的系统不在其列。经条例（EU）2026/1744替换的第27条第4款允许部署者交叉引用GDPR第35条的DPIA，或纳入其中的相关部分。PromptQuorum于2026年12月22日在EUR-Lex读取了第27条和被替换的款项，并将第27条理解为自2027年12月2日起适用于附件III系统的第III章规定的一部分。具体某个组织是否属于第27条的范围，是法律问题。',
           '**关于开源的说明。** 第2条第12款规定，本条例不适用于以免费开源许可证发布的AI系统，除非它们作为高风险系统投放市场或投入使用，或属于第5条或第50条。某一具体许可证是否符合，是关于该许可证的法律问题。',
@@ -2158,7 +2159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**共同决定，BetrVG第87条第1款第6项。** 员工代表会对“引入和使用旨在监控员工行为或绩效的技术设施”享有共同决定权。联邦劳动法院在2024年7月16日的裁判（1 ABR 16/23）中认为，如果设备客观上适于收集员工行为或绩效信息，即属“旨在”监控；雇主的意图并不决定。具体某个智能体是否落入其中，取决于它记录什么，以及数据的可识别程度。',
           '**关于AI的信息与协商，BetrVG第90条第1款第3项。** 雇主须就工作程序和工作流程的规划，“包括人工智能的使用”，及时向员工代表会提供信息。依BetrVG第80条第3款，员工代表会评估人工智能的引入或使用时，聘请专家被视为必要；第95条第2a款把选拔指引的规则扩展到使用AI的情形。',
           '**实际后果。** 在选定系统之前让员工代表会参与，把日志范围和保存期限写入企业协议（Betriebsvereinbarung），并与技术文档一并保存。把提示词措辞与具名员工配对的日志，是最可能的触发点。PromptQuorum没有找到关于缺少协议对AI上线影响的已公布裁判，因此对此不作陈述。',
-          '**§203 StGB。** 第203条第1款把医生、律师、专利代理人、公证人、审计师和税务顾问等未经授权泄露客户或患者秘密的行为规定为犯罪。第203条第3款允许在为使用其他参与职业活动的人员的服务所必需时向其披露，第4款规定，专业人员未确保此类人员负有保密义务的，须承担责任。因此，外部IT和AI服务商在受到适当约束时可能被涵盖；某一具体云服务是否通过该检验，是法律问题。在自有基础设施中运行智能体，可在模型环节消除该问题，但不消除保密义务本身。',
+          '**§203 StGB。** 第203条第1款把医生、律师、专利代理人、公证人、审计师和税务顾问等未经授权泄露客户或患者秘密的行为规定为犯罪。第203条第3款允许在为使用其他参与职业活动的人员的服务所必需时向其披露，第4款规定，专业人员未确保其他参与人员负有保密义务，而该人员随后未经授权泄露秘密的，须承担责任。因此，外部IT和AI服务商在受到适当约束时可能被涵盖；某一具体云服务是否通过该检验，是法律问题。在自有基础设施中运行智能体，可在模型环节消除该问题，但不消除保密义务本身。',
           '**奥地利与瑞士。** PromptQuorum于2026年12月22日在RIS读取的奥地利§121 StGB，涉及健康职业和卫生行政部门所掌握的关于个人健康状况的秘密，不涉及律师或审计师。PromptQuorum没有读取瑞士的规定，对其不作陈述。',
           '**企业协议可能包含的内容。** 系统目的、记录的字段、保存期限、员工代表会的评估权、可否关停、变更程序和监督。该清单是PromptQuorum的检查表，不是法定要求。',
           '关于访问控制与审计的共同层，参见[私有业务数据的本地RAG](/zh/power-local-llm/local-rag-for-private-business-data)。',
@@ -2306,7 +2307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '如果用开放组件自行构建智能体，我的公司是提供者还是部署者？',
             a:
-              '这需要评估。第3条第3项把提供者定义为开发AI系统或让他人开发，并以自己的名称或商标将其投入使用的人，第3条第11项把供自用于联盟内的提供计入投入使用。第25条第1款c项规定，部署者如果改变非高风险系统的预期用途使其成为高风险，就成为高风险系统的提供者。在依赖“仅为部署者”的假设之前，请咨询法律专业人士。',
+              '这需要评估。第3条第3项把提供者定义为开发AI系统或让他人开发，并以自己的名称或商标将其投放市场或投入使用的人，第3条第11项把供自用于联盟内的提供计入投入使用。第25条第1款c项规定，部署者如果改变非高风险系统的预期用途使其成为高风险，就成为高风险系统的提供者。在依赖“仅为部署者”的假设之前，请咨询法律专业人士。',
           },
           {
             q: '邮件分诊智能体需要做DPIA吗？',
@@ -2352,9 +2353,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-22',
-    last_full_refresh: '2026-12-22',
-    next_refresh_due: '2027-06-22',
+    dateModified: '2026-12-23',
+    last_full_refresh: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     heroImage:
@@ -2404,7 +2405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'En Alemania, el § 87, apartado 1, n.º 6 BetrVG puede dar al comité de empresa un derecho de codeterminación sobre un sistema que pueda supervisar el comportamiento o el rendimiento; el § 203 StGB prevé responsabilidad penal para ciertas profesiones que revelen secretos de clientes.',
           'PromptQuorum leyó los textos primarios el 22 de diciembre de 2026; donde no pudo leer una fuente, el texto lo indica.',
         ],
-        updatedDate: '2026-12-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2481,7 +2482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Arquitectura:** Ollama o vLLM + modelo con llamadas a herramientas + entorno de agente + registro de auditoría + almacén RAG, todo en la infraestructura del responsable.',
           '**Flujos cubiertos:** recepción de documentos, triaje de correo, resumen de reuniones, informes de cumplimiento, procesamiento de facturas.',
-          '**Fechas del AI Act leídas en EUR-Lex:** artículo 5 y capítulos I-II desde el 2 de febrero de 2025; reglas de alto riesgo del anexo III desde el 2 de diciembre de 2027; anexo I desde el 2 de agosto de 2028 (Reglamento (UE) 2026/1744, artículo 113 modificado).',
+          '**Fechas del AI Act leídas en EUR-Lex:** artículo 5 y capítulos I-II desde el 2 de febrero de 2025 (nuevas letras desde el 2 de diciembre de 2026); reglas de alto riesgo del anexo III desde el 2 de diciembre de 2027; anexo I desde el 2 de agosto de 2028 (Reglamento (UE) 2026/1744, artículo 113 modificado).',
           '**Lectura de PromptQuorum de las 5 plantillas:** ninguna figura en el anexo III por sí sola; cada una pasa a ser un uso del anexo III si se orienta a la contratación, la supervisión del rendimiento o la evaluación de solvencia de personas físicas.',
           '**EIPD:** el artículo 35, apartado 1 del GDPR la exige cuando el tratamiento probablemente entrañe un alto riesgo; el artículo 35, apartado 4 permite a las autoridades publicar listas. El artículo 26, apartado 9 del AI Act vincula ambos para los sistemas de alto riesgo.',
           '**Conservación de registros:** el artículo 26, apartado 6 del AI Act fija al menos seis meses para los registros de sistemas de alto riesgo bajo el control del responsable del despliegue, salvo disposición en contrario; la limitación del plazo de conservación (artículo 5, apartado 1, letra e del GDPR) se aplica a los registros con datos personales.',
@@ -2553,13 +2554,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**El Reglamento de IA (Reglamento (UE) 2024/1689) regula por el uso, no por dónde se ejecuta un modelo.** PromptQuorum leyó el texto del Diario Oficial del Reglamento y del Reglamento (UE) 2026/1744 en EUR-Lex el 22 de diciembre de 2026. Esto es información, no asesoramiento jurídico.',
         items: [
-          '**Fechas tras el Reglamento (UE) 2026/1744.** Firmado el 8 de julio de 2026, publicado el 24 de julio de 2026, en vigor el tercer día tras su publicación. Artículo 113 modificado: los capítulos I y II se aplican desde el 2 de febrero de 2025 (las nuevas letras ba y bb y los apartados 1 bis y 1 ter del artículo 5 desde el 2 de diciembre de 2026); el capítulo III, secciones 1 a 3, se aplica desde el 2 de diciembre de 2027 a los sistemas clasificados de alto riesgo según el artículo 6, apartado 2 y el anexo III, y desde el 2 de agosto de 2028 al artículo 6, apartado 1 y el anexo I. Los proveedores de sistemas generativos comercializados antes del 2 de agosto de 2026 deben cumplir el artículo 50, apartado 2 antes del 2 de diciembre de 2026.',
+          '**Fechas tras el Reglamento (UE) 2026/1744.** Firmado el 8 de julio de 2026, publicado el 24 de julio de 2026, en vigor el tercer día tras su publicación. Artículo 113 modificado: los capítulos I y II se aplican desde el 2 de febrero de 2025 (las nuevas letras ba y bb y los apartados 1 bis y 1 ter del artículo 5 desde el 2 de diciembre de 2026); el capítulo III, secciones 1 a 3, se aplica desde el 2 de diciembre de 2027 a los sistemas clasificados de alto riesgo según el artículo 6, apartado 2 y el anexo III, y desde el 2 de agosto de 2028 al artículo 6, apartado 1 y el anexo I. Los proveedores de sistemas generativos comercializados antes del 2 de agosto de 2026 debían cumplir el artículo 50, apartado 2 antes del 2 de diciembre de 2026; ese plazo transitorio ya ha terminado.',
           '**Artículo 4, alfabetización en IA, en su versión modificada.** El artículo 4, apartado 1 modificado dispone, en esencia, que los proveedores y responsables del despliegue de sistemas de IA adoptarán medidas para favorecer el desarrollo de la alfabetización en IA. El texto original exigía medidas «para garantizar, en la mayor medida posible» un nivel suficiente de alfabetización en IA del personal.',
           '**Prácticas prohibidas (artículo 5).** Incluyen los sistemas de IA que infieren emociones de personas físicas en los ámbitos laboral y educativo, salvo por motivos médicos o de seguridad (artículo 5, apartado 1, letra f), y la puntuación social (letra c). Lea el propio artículo 5 al evaluar un uso.',
           '**Usos del anexo III relevantes para equipos empresariales.** Empleo: sistemas de IA destinados a la contratación o selección, a adoptar decisiones que afecten a las condiciones laborales, a asignar tareas según el comportamiento o rasgos personales, o a supervisar y evaluar el rendimiento y el comportamiento de personas en esas relaciones (punto 4). Servicios esenciales: evaluar la solvencia de personas físicas o establecer su puntuación crediticia, salvo la detección de fraude (punto 5, letra b).',
           '**Excepción del artículo 6, apartado 3.** Un sistema del anexo III no es de alto riesgo si no plantea un riesgo significativo de daño, incluso por no influir materialmente en el resultado de la toma de decisiones, por ejemplo en una tarea de procedimiento limitada o preparatoria. Siempre es de alto riesgo si elabora perfiles de personas físicas. El proveedor que invoca la excepción debe documentar su evaluación (artículo 6, apartado 4).',
           '**Transparencia (artículo 50).** Los proveedores deben diseñar los sistemas que interactúan directamente con personas físicas de modo que estas sean informadas, salvo que resulte evidente (apartado 1). Los responsables del despliegue de un texto publicado para informar al público sobre asuntos de interés público deben revelar que se generó artificialmente, salvo que el texto haya sido objeto de revisión humana o control editorial y una persona asuma la responsabilidad editorial (apartado 4). Un borrador interno que revisa un empleado es otra situación; PromptQuorum no halló en el artículo 50 ninguna frase que la cubra y recomienda documentar la lectura adoptada.',
-          '**Proveedor o responsable del despliegue.** El artículo 3, punto 3 define al proveedor como quien desarrolla un sistema de IA, o lo hace desarrollar, y lo pone en servicio con su propio nombre o marca; el artículo 3, punto 11 incluye en la «puesta en servicio» el suministro «para uso propio en la Unión». Una organización que monta su agente con componentes abiertos y lo usa internamente debería, por tanto, hacer evaluar su papel en lugar de suponer que solo es responsable del despliegue. Según el artículo 25, apartado 1, letra c, un responsable del despliegue pasa a ser proveedor de un sistema de alto riesgo si modifica la finalidad prevista de un sistema que no lo es de modo que pase a serlo.',
+          '**Proveedor o responsable del despliegue.** El artículo 3, punto 3 define al proveedor como quien desarrolla un sistema de IA, o lo hace desarrollar, y lo introduce en el mercado o lo pone en servicio con su propio nombre o marca; el artículo 3, punto 11 incluye en la «puesta en servicio» el suministro «para uso propio en la Unión». Una organización que monta su agente con componentes abiertos y lo usa internamente debería, por tanto, hacer evaluar su papel en lugar de suponer que solo es responsable del despliegue. Según el artículo 25, apartado 1, letra c, un responsable del despliegue pasa a ser proveedor de un sistema de alto riesgo si modifica la finalidad prevista de un sistema que no lo es de modo que pase a serlo.',
           '**Obligaciones de los responsables del despliegue de sistemas de alto riesgo (artículo 26, desde el 2 de diciembre de 2027 para el anexo III).** Incluyen la supervisión humana por personas competentes, el seguimiento, la conservación de los registros generados automáticamente bajo su control durante al menos seis meses (apartado 6), la información a los representantes de los trabajadores y a los trabajadores afectados antes del uso en el lugar de trabajo (apartado 7) y el uso de la información del proveedor para la EIPD, cuando proceda (apartado 9).',
           '**Evaluación de impacto relativa a los derechos fundamentales (artículo 27).** Antes de desplegar un sistema de alto riesgo del artículo 6, apartado 2, el artículo 27, apartado 1 exige una evaluación del impacto en los derechos fundamentales a los responsables del despliegue que sean organismos de derecho público o entidades privadas que presten servicios públicos, así como a los responsables del despliegue de los sistemas del anexo III, punto 5, letras b) y c) (solvencia y puntuación crediticia de personas físicas; evaluación de riesgos y fijación de precios en seguros de vida y de salud). Los sistemas del punto 2 del anexo III quedan excluidos. El artículo 27, apartado 4, en la redacción del Reglamento (UE) 2026/1744, permite remitirse a una EIPD del artículo 35 del GDPR o incluir sus partes pertinentes. PromptQuorum leyó el artículo 27 y el apartado sustituido en EUR-Lex el 22 de diciembre de 2026 y entiende el artículo 27 como parte de las disposiciones del capítulo III que se aplican a los sistemas del anexo III desde el 2 de diciembre de 2027. Si una organización concreta entra en el artículo 27 es una cuestión jurídica.',
           '**Nota sobre código abierto.** El artículo 2, apartado 12 dice que el Reglamento no se aplica a los sistemas de IA publicados con licencias libres y de código abierto, salvo que se comercialicen o pongan en servicio como sistemas de alto riesgo o entren en el artículo 5 o 50. Si una licencia concreta cumple ese criterio es una cuestión jurídica sobre esa licencia.',
@@ -2624,7 +2625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Codeterminación, § 87, apartado 1, n.º 6 BetrVG.** El comité de empresa tiene derecho de codeterminación sobre «la introducción y el uso de dispositivos técnicos destinados a supervisar el comportamiento o el rendimiento de los trabajadores». En su resolución de 16 de julio de 2024 (1 ABR 16/23), el Tribunal Federal de Trabajo consideró un dispositivo «destinado» a la supervisión cuando es objetivamente idóneo para recoger información sobre el comportamiento o el rendimiento de los trabajadores; la intención del empleador no es decisiva. Que un agente concreto encaje depende de lo que registre y de lo identificables que sean los datos.',
           '**Información y consulta sobre IA, § 90, apartado 1, n.º 3 BetrVG.** El empleador debe informar a tiempo al comité de empresa sobre la planificación de procedimientos y procesos de trabajo, «incluido el uso de inteligencia artificial». Según el § 80, apartado 3 BetrVG, se considera necesario recurrir a un experto cuando el comité deba evaluar la introducción o el uso de inteligencia artificial; el § 95, apartado 2a BetrVG extiende las reglas sobre directrices de selección a los casos en que se use IA.',
           '**Consecuencia práctica.** Implique al comité antes de elegir el sistema, defina el alcance de los registros y su conservación en un acuerdo de empresa (Betriebsvereinbarung) y guárdelo con la documentación técnica. Un registro que empareje la redacción de los prompts con un empleado nombrado es el desencadenante más probable. PromptQuorum no encontró una resolución publicada sobre el efecto de la falta de acuerdo en un despliegue de IA y no hace ninguna afirmación al respecto.',
-          '**§ 203 StGB.** El § 203, apartado 1 tipifica como delito que, entre otros, médicos, abogados, agentes de patentes, notarios, auditores y asesores fiscales revelen sin autorización un secreto de un cliente o paciente. El § 203, apartado 3 permite la revelación a otras personas que colaboran en su actividad profesional cuando es necesaria para usar sus servicios, y el § 203, apartado 4 prevé responsabilidad cuando el profesional no se aseguró de que dicha persona estuviera obligada al secreto. Los proveedores externos de TI e IA pueden quedar cubiertos si están debidamente obligados; si un servicio en la nube concreto cumple esa prueba es una cuestión jurídica. Ejecutar el agente en la infraestructura propia elimina esa cuestión en el paso del modelo; no elimina el deber de secreto en sí.',
+          '**§ 203 StGB.** El § 203, apartado 1 tipifica como delito que, entre otros, médicos, abogados, agentes de patentes, notarios, auditores y asesores fiscales revelen sin autorización un secreto de un cliente o paciente. El § 203, apartado 3 permite la revelación a otras personas que colaboran en su actividad profesional cuando es necesaria para usar sus servicios, y el § 203, apartado 4 prevé responsabilidad cuando el profesional no se aseguró de que otra persona colaboradora, que luego revela un secreto sin autorización, estuviera obligada al secreto. Los proveedores externos de TI e IA pueden quedar cubiertos si están debidamente obligados; si un servicio en la nube concreto cumple esa prueba es una cuestión jurídica. Ejecutar el agente en la infraestructura propia elimina esa cuestión en el paso del modelo; no elimina el deber de secreto en sí.',
           '**Austria y Suiza.** El § 121 StGB (Austria), leído en RIS el 22 de diciembre de 2026, cubre los secretos sobre el estado de salud de una persona en poder de las profesiones sanitarias y de la administración sanitaria, no de abogados ni auditores. PromptQuorum no leyó las disposiciones suizas y no hace ninguna afirmación sobre ellas.',
           '**Acuerdo de empresa: posible contenido.** Finalidad del sistema, campos registrados, plazo de conservación, derechos de evaluación del comité, posibilidad de desconexión, procedimiento ante cambios y control. Esta lista es la lista de comprobación de PromptQuorum, no un requisito legal.',
           'Para la capa común de control de acceso y auditoría, véase [RAG local para datos empresariales privados](/es/power-local-llm/local-rag-for-private-business-data).',
@@ -2776,7 +2777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q:
               '¿Es mi empresa proveedor o responsable del despliegue si construye su propio agente con componentes abiertos?',
             a:
-              'Requiere una evaluación. El artículo 3, punto 3 define al proveedor como quien desarrolla un sistema de IA, o lo hace desarrollar, y lo pone en servicio con su propio nombre o marca, y el artículo 3, punto 11 incluye en la puesta en servicio el suministro para uso propio en la Unión. El artículo 25, apartado 1, letra c hace de un responsable del despliegue el proveedor de un sistema de alto riesgo si cambia la finalidad prevista de un sistema que no lo es de modo que pase a serlo. Consulte a un jurista antes de apoyarse en la suposición de «solo responsable del despliegue».',
+              'Requiere una evaluación. El artículo 3, punto 3 define al proveedor como quien desarrolla un sistema de IA, o lo hace desarrollar, y lo introduce en el mercado o lo pone en servicio con su propio nombre o marca, y el artículo 3, punto 11 incluye en la puesta en servicio el suministro para uso propio en la Unión. El artículo 25, apartado 1, letra c hace de un responsable del despliegue el proveedor de un sistema de alto riesgo si cambia la finalidad prevista de un sistema que no lo es de modo que pase a serlo. Consulte a un jurista antes de apoyarse en la suposición de «solo responsable del despliegue».',
           },
           {
             q: '¿Necesito una EIPD para un agente de triaje de correo?',
@@ -2824,22 +2825,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-22',
-    last_full_refresh: '2026-12-22',
-    next_refresh_due: '2027-06-22',
+    dateModified: '2026-12-23',
+    last_full_refresh: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     heroImage:
       '/images/local-ai-agents-business-workflows-eu-compliance-overview-hero-pt.webp',
     title:
       'Agentes de IA locais para fluxos de trabalho empresariais: guia de GDPR e EU AI Act 2026',
-    seoTitle: 'Agentes de IA locais em empresas: GDPR, LGPD e AI Act 2026',
+    seoTitle: 'Agentes de IA locais em empresas: GDPR e AI Act 2026',
     intro:
       'Quando o modelo, os servidores de ferramentas e os dados ficam na infraestrutura do controlador, duas questões do GDPR podem deixar de existir na etapa de inferência: um contrato de operador com um fornecedor de IA e uma transferência para um país terceiro. O próprio GDPR, o Regulamento de IA e, na Alemanha, a cogestão e os sigilos profissionais permanecem. Este guia descreve 5 modelos de fluxos de trabalho, onde podem incidir obrigações do Regulamento (UE) 2016/679 e do Regulamento (UE) 2024/1689 (alterado pelo Regulamento (UE) 2026/1744), e as licenças e versões das ferramentas e dos modelos que o PromptQuorum leu em 22 de dezembro de 2026. É informação, não aconselhamento jurídico.',
     metaDescription:
-      'Agentes de IA locais para documentos, e-mails e relatórios na UE: GDPR, LGPD e datas do AI Act após o Regulamento 2026/1744. Não é consultoria jurídica.',
+      'Agentes de IA locais para documentos, e-mails e relatórios na UE: obrigações do GDPR e datas do AI Act após o Reg. 2026/1744. Não é consultoria jurídica.',
     twitterDescription:
-      'Agentes de IA locais em fluxos empresariais da UE: 5 modelos, obrigações do GDPR, datas do AI Act após o Regulamento (UE) 2026/1744, LGPD. Não é aconselhamento jurídico.',
+      'Agentes de IA locais em fluxos empresariais da UE: 5 modelos, obrigações do GDPR, datas do AI Act após o Regulamento (UE) 2026/1744. Não é aconselhamento jurídico.',
     current_models_mentioned: [
       'Gemma 4 31B',
       'GLM-4.7 Flash',
@@ -2873,10 +2874,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A execução local muda quem é operador e para onde os dados fluem; não muda as obrigações do controlador sob o GDPR (artigos 5, 6, 30, 32, 35).',
           'As obrigações do Regulamento de IA dependem do uso. Usos do anexo III, como recrutamento ou monitoramento de desempenho, são de alto risco; essas regras valem a partir de 2 de dezembro de 2027 (Regulamento (UE) 2026/1744).',
           'Os artigos 4 (alfabetização em IA), 5 (práticas proibidas) e 50 (transparência) não foram adiados; o artigo 4 passou a exigir medidas para promover a alfabetização em IA.',
-          'Na Alemanha, o § 87, n.º 1, ponto 6 BetrVG pode dar ao conselho de empresa um direito de cogestão sobre um sistema capaz de monitorar comportamento ou desempenho; o § 203 StGB prevê responsabilidade penal para certas profissões que revelem segredos de clientes.',
+          'Na Alemanha, o § 87, nº 1, ponto 6 BetrVG pode dar ao conselho de empresa um direito de cogestão sobre um sistema capaz de monitorar comportamento ou desempenho; o § 203 StGB prevê responsabilidade penal para certas profissões que revelem segredos de clientes.',
           'O PromptQuorum leu os textos primários em 22 de dezembro de 2026; onde uma fonte não pôde ser lida, o texto informa.',
         ],
-        updatedDate: '2026-12-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2901,7 +2902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: '#ai-act',
       },
       {
-        label: 'Controles LGPD/GDPR para fluxos de trabalho de agentes',
+        label: 'Controles do GDPR para fluxos de trabalho de agentes',
         anchor: '#gdpr-controls',
       },
       {
@@ -2941,8 +2942,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A execução local muda o fluxo de dados, não as obrigações do controlador.** Na inferência local, não há operador de IA nem transferência para país terceiro. Base jurídica, minimização, segurança, registro e, se o artigo 35 se aplicar, uma avaliação de impacto permanecem.',
           '**5 modelos de fluxos de trabalho cobrem usos comuns:** recebimento e classificação de documentos, triagem de e-mails com rascunhos de resposta, resumo de reuniões e extração de ações, geração de relatórios de conformidade, processamento de faturas com conciliação de pedidos.',
           '**As datas do AI Act mudaram em 2026.** O Regulamento (UE) 2026/1744 (publicado em 24 de julho de 2026) adiou as regras de alto risco do anexo III para 2 de dezembro de 2027 e as do anexo I para 2 de agosto de 2028. As proibições do artigo 5, a transparência do artigo 50 e a alfabetização em IA do artigo 4 não foram adiadas.',
-          '**A classe de risco acompanha o uso.** O mesmo stack de agentes pode ser uma ferramenta empresarial geral ou, se apontado para recrutamento, monitoramento de desempenho ou avaliação de crédito de pessoas físicas, um uso do anexo III. Mudar a finalidade pode tornar o operador um fornecedor (artigo 25, n.º 1, alínea c).',
-          '**A Alemanha acrescenta duas camadas:** a cogestão do conselho de empresa (§ 87, n.º 1, ponto 6 BetrVG; § 90 BetrVG sobre informação acerca do planejamento de IA) e os sigilos profissionais (§ 203 StGB), incluindo suas regras sobre «outras pessoas colaboradoras».',
+          '**A classe de risco acompanha o uso.** O mesmo stack de agentes pode ser uma ferramenta empresarial geral ou, se apontado para recrutamento, monitoramento de desempenho ou avaliação de crédito de pessoas físicas, um uso do anexo III. Mudar a finalidade pode tornar o operador um fornecedor (artigo 25, nº 1, alínea c).',
+          '**A Alemanha acrescenta duas camadas:** a cogestão do conselho de empresa (§ 87, nº 1, ponto 6 BetrVG; § 90 BetrVG sobre informação acerca do planejamento de IA) e os sigilos profissionais (§ 203 StGB), incluindo suas regras sobre «outras pessoas colaboradoras».',
           '**Stack de referência:** Ollama ou vLLM servindo um modelo com chamada de ferramentas, um ambiente de agente com aprovação humana para gravações e envios (Cline, Goose no modo Manual Approval, n8n human-in-the-loop ou interrupções do LangGraph) e um registro de auditoria somente de acréscimo.',
           '**Três falhas comuns:** sem triagem de avaliação de impacto, dados pessoais e empresariais no mesmo espaço de trabalho do agente e sem portão de aprovação nas ações de saída.',
         ],
@@ -2953,10 +2954,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Arquitetura:** Ollama ou vLLM + modelo com chamada de ferramentas + ambiente de agente + registro de auditoria + repositório RAG, tudo na infraestrutura do controlador.',
           '**Fluxos cobertos:** recebimento de documentos, triagem de e-mails, resumo de reuniões, relatórios de conformidade, processamento de faturas.',
-          '**Datas do AI Act lidas na EUR-Lex:** artigo 5 e capítulos I-II desde 2 de fevereiro de 2025; regras de alto risco do anexo III a partir de 2 de dezembro de 2027; anexo I a partir de 2 de agosto de 2028 (Regulamento (UE) 2026/1744, artigo 113 alterado).',
+          '**Datas do AI Act lidas na EUR-Lex:** artigo 5 e capítulos I-II desde 2 de fevereiro de 2025 (novas alíneas a partir de 2 de dezembro de 2026); regras de alto risco do anexo III a partir de 2 de dezembro de 2027; anexo I a partir de 2 de agosto de 2028 (Regulamento (UE) 2026/1744, artigo 113 alterado).',
           '**Leitura do PromptQuorum dos 5 modelos:** nenhum consta do anexo III por si só; cada um passa a ser um uso do anexo III se apontado para recrutamento, monitoramento de desempenho ou avaliação de crédito de pessoas físicas.',
-          '**Avaliação de impacto (DPIA):** o artigo 35, n.º 1 do GDPR a exige quando o tratamento for suscetível de implicar um risco elevado; o artigo 35, n.º 4 permite que as autoridades publiquem listas. O artigo 26, n.º 9 do AI Act liga os dois para sistemas de alto risco.',
-          '**Retenção de registros:** o artigo 26, n.º 6 do AI Act prevê pelo menos seis meses para os registros de sistemas de alto risco sob controle do responsável pela implantação, salvo disposição em contrário; a limitação da conservação (artigo 5, n.º 1, alínea e do GDPR) vale para registros com dados pessoais.',
+          '**Avaliação de impacto (DPIA):** o artigo 35, nº 1 do GDPR a exige quando o tratamento for suscetível de implicar um risco elevado; o artigo 35, nº 4 permite que as autoridades publiquem listas. O artigo 26, nº 9 do AI Act liga os dois para sistemas de alto risco.',
+          '**Retenção de registros:** o artigo 26, nº 6 do AI Act prevê pelo menos seis meses para os registros de sistemas de alto risco sob controle do responsável pela implantação, salvo disposição em contrário; a limitação da conservação (artigo 5, nº 1, alínea e do GDPR) vale para registros com dados pessoais.',
           '**Tamanhos informados pelo Ollama:** gemma4:31b 19-20 GB, glm-4.7-flash 19 GB em q4_K_M, qwen3:32b 20 GB, llama3.3:70b 43 GB, llama3.2:3b 2,0 GB (páginas da biblioteca, lidas em 22 de dezembro de 2026).',
         ],
       },
@@ -2992,9 +2993,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Estes cinco modelos descrevem usos empresariais comuns.** Cada um é apresentado com gatilho, ferramentas, padrão de aprovação e as questões do AI Act e do GDPR a resolver antes de entrar em produção. As notas sobre o AI Act são a leitura do PromptQuorum do Regulamento (UE) 2024/1689, não uma classificação jurídica.',
         items: [
-          '**1. Recebimento e classificação de documentos.** Gatilho: PDF ou digitalização em uma pasta monitorada. Ferramentas: sistema de arquivos (leitura), OCR se necessário, classificador, banco de dados (gravação). Aprovação: automática para ler e classificar; manual para encaminhar quando um documento cita uma pessoa. AI Act: o considerando 53 cita a classificação de documentos recebidos em categorias como exemplo de tarefa processual restrita no sentido do artigo 6, n.º 3, mas essa derrogação vale apenas para sistemas do anexo III e nunca quando o sistema cria perfis de pessoas físicas. GDPR: triagem de avaliação de impacto.',
-          '**2. Triagem de e-mails com rascunhos de resposta.** Gatilho: nova mensagem em uma caixa monitorada. Ferramentas: IMAP ou API Graph (somente leitura), classificador, repositório de rascunhos (gravação). Aprovação: automática para classificar e redigir; uma pessoa envia. AI Act: o artigo 50, n.º 1 trata de sistemas destinados a interagir diretamente com pessoas físicas; rascunhos que uma pessoa revisa e envia não se enquadram de forma óbvia, então documente a leitura adotada. GDPR: uma caixa com dados de empregados ou candidatos exige triagem de avaliação de impacto e, na Alemanha, o envolvimento do conselho de empresa.',
-          '**3. Resumo de reuniões e extração de ações.** Gatilho: transcrição no armazenamento. Ferramentas: sistema de arquivos (leitura), resumidor, extrator, destino de saída (wiki ou API de acompanhamento). Aprovação: automática para o resumo; manual para itens publicados em sistemas externos. AI Act: não acrescente pontuação de sentimento ou emoção dos participantes; o artigo 5, n.º 1, alínea f proíbe sistemas de IA que inferem emoções de pessoas físicas no local de trabalho, salvo por razões médicas ou de segurança. GDPR: resolver a base jurídica da gravação e da transcrição antes do tratamento.',
+          '**1. Recebimento e classificação de documentos.** Gatilho: PDF ou digitalização em uma pasta monitorada. Ferramentas: sistema de arquivos (leitura), OCR se necessário, classificador, banco de dados (gravação). Aprovação: automática para ler e classificar; manual para encaminhar quando um documento cita uma pessoa. AI Act: o considerando 53 cita a classificação de documentos recebidos em categorias como exemplo de tarefa processual restrita no sentido do artigo 6, nº 3, mas essa derrogação vale apenas para sistemas do anexo III e nunca quando o sistema cria perfis de pessoas físicas. GDPR: triagem de avaliação de impacto.',
+          '**2. Triagem de e-mails com rascunhos de resposta.** Gatilho: nova mensagem em uma caixa monitorada. Ferramentas: IMAP ou API Graph (somente leitura), classificador, repositório de rascunhos (gravação). Aprovação: automática para classificar e redigir; uma pessoa envia. AI Act: o artigo 50, nº 1 trata de sistemas destinados a interagir diretamente com pessoas físicas; rascunhos que uma pessoa revisa e envia não se enquadram de forma óbvia, então documente a leitura adotada. GDPR: uma caixa com dados de empregados ou candidatos exige triagem de avaliação de impacto e, na Alemanha, o envolvimento do conselho de empresa.',
+          '**3. Resumo de reuniões e extração de ações.** Gatilho: transcrição no armazenamento. Ferramentas: sistema de arquivos (leitura), resumidor, extrator, destino de saída (wiki ou API de acompanhamento). Aprovação: automática para o resumo; manual para itens publicados em sistemas externos. AI Act: não acrescente pontuação de sentimento ou emoção dos participantes; o artigo 5, nº 1, alínea f proíbe sistemas de IA que inferem emoções de pessoas físicas no local de trabalho, salvo por razões médicas ou de segurança. GDPR: resolver a base jurídica da gravação e da transcrição antes do tratamento.',
           '**4. Geração de relatórios de conformidade.** Gatilho: agendamento. Ferramentas: banco de dados (leitura), modelos de relatório, renderizador, notificação ao revisor. Aprovação: automática para a extração; manual para o relatório publicado. AI Act: não é um uso do anexo III, a menos que o relatório avalie indivíduos. GDPR: verificar se os dados de origem têm base jurídica e finalidade documentadas. Combine com [saída estruturada e modo JSON](/pt/prompt-engineering/structured-output-and-json-mode).',
           '**5. Processamento e validação de faturas.** Gatilho: fatura na caixa do financeiro. Ferramentas: sistema de arquivos (leitura), OCR, ERP (leitura de pedido e fornecedor), fila de exceções (gravação). Aprovação: automática para extração e conciliação; manual para divergências, fornecedores novos e valores altos. AI Act: não é um uso do anexo III por si só. GDPR: faturas podem conter nomes e dados bancários de pessoas físicas; valem as mesmas regras de minimização e retenção de outros dados pessoais.',
           '**Padrão comum:** leituras podem ser aprovadas automaticamente; etapas que alteram sistemas externos ou afetam direitos de pessoas precisam de uma pessoa. O registro de auditoria anota cada decisão.',
@@ -3025,16 +3026,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**O Regulamento de IA (Regulamento (UE) 2024/1689) regula pelo uso, não por onde um modelo roda.** O PromptQuorum leu o texto do Jornal Oficial do Regulamento e do Regulamento (UE) 2026/1744 na EUR-Lex em 22 de dezembro de 2026. Isto é informação, não aconselhamento jurídico.',
         items: [
-          '**Datas após o Regulamento (UE) 2026/1744.** Assinado em 8 de julho de 2026, publicado em 24 de julho de 2026, em vigor no terceiro dia após a publicação. Artigo 113 alterado: os capítulos I e II valem desde 2 de fevereiro de 2025 (as novas alíneas ba e bb e os n.os 1-A e 1-B do artigo 5 a partir de 2 de dezembro de 2026); o capítulo III, seções 1 a 3, vale a partir de 2 de dezembro de 2027 para sistemas classificados como de alto risco conforme o artigo 6, n.º 2 e o anexo III, e a partir de 2 de agosto de 2028 para o artigo 6, n.º 1 e o anexo I. Fornecedores de sistemas generativos colocados no mercado antes de 2 de agosto de 2026 devem cumprir o artigo 50, n.º 2 até 2 de dezembro de 2026.',
-          '**Artigo 4, alfabetização em IA, na versão alterada.** O artigo 4, n.º 1 alterado dispõe, em essência, que fornecedores e responsáveis pela implantação de sistemas de IA tomam medidas para promover o desenvolvimento da alfabetização em IA. O texto original exigia medidas «para assegurar, na medida do possível» um nível suficiente de alfabetização em IA do pessoal.',
-          '**Práticas proibidas (artigo 5).** Incluem sistemas de IA que inferem emoções de pessoas físicas no local de trabalho e em instituições de ensino, salvo por razões médicas ou de segurança (artigo 5, n.º 1, alínea f), e a pontuação social (alínea c). Leia o próprio artigo 5 ao avaliar um uso.',
+          '**Datas após o Regulamento (UE) 2026/1744.** Assinado em 8 de julho de 2026, publicado em 24 de julho de 2026, em vigor no terceiro dia após a publicação. Artigo 113 alterado: os capítulos I e II valem desde 2 de fevereiro de 2025 (as novas alíneas ba e bb e os nºs 1-A e 1-B do artigo 5 a partir de 2 de dezembro de 2026); o capítulo III, seções 1 a 3, vale a partir de 2 de dezembro de 2027 para sistemas classificados como de alto risco conforme o artigo 6, nº 2 e o anexo III, e a partir de 2 de agosto de 2028 para o artigo 6, nº 1 e o anexo I. Fornecedores de sistemas generativos colocados no mercado antes de 2 de agosto de 2026 deviam cumprir o artigo 50, nº 2 até 2 de dezembro de 2026; esse prazo de transição terminou.',
+          '**Artigo 4, alfabetização em IA, na versão alterada.** O artigo 4, nº 1 alterado dispõe, em essência, que fornecedores e responsáveis pela implantação de sistemas de IA tomam medidas para promover o desenvolvimento da alfabetização em IA. O texto original exigia medidas «para assegurar, na medida do possível» um nível suficiente de alfabetização em IA do pessoal.',
+          '**Práticas proibidas (artigo 5).** Incluem sistemas de IA que inferem emoções de pessoas físicas no local de trabalho e em instituições de ensino, salvo por razões médicas ou de segurança (artigo 5, nº 1, alínea f), e a pontuação social (alínea c). Leia o próprio artigo 5 ao avaliar um uso.',
           '**Usos do anexo III relevantes para equipes empresariais.** Emprego: sistemas de IA destinados a recrutamento ou seleção, a tomar decisões que afetem as condições de trabalho, a atribuir tarefas com base em comportamento ou traços pessoais, ou a monitorar e avaliar o desempenho e o comportamento de pessoas nessas relações (ponto 4). Serviços essenciais: avaliar a solvabilidade de pessoas físicas ou estabelecer sua pontuação de crédito, exceto detecção de fraude (ponto 5, alínea b).',
-          '**Derrogação do artigo 6, n.º 3.** Um sistema do anexo III não é de alto risco se não representar risco significativo de dano, inclusive por não influenciar materialmente o resultado da tomada de decisão, por exemplo numa tarefa processual restrita ou preparatória. É sempre de alto risco se criar perfis de pessoas físicas. O fornecedor que invoca a derrogação deve documentar a avaliação (artigo 6, n.º 4).',
-          '**Transparência (artigo 50).** Os fornecedores devem projetar os sistemas que interagem diretamente com pessoas físicas de modo que elas sejam informadas, salvo se for óbvio (n.º 1). Os responsáveis pela implantação de um texto publicado para informar o público sobre assuntos de interesse público devem divulgar que foi gerado artificialmente, salvo se o texto tiver passado por revisão humana ou controle editorial e uma pessoa assumir a responsabilidade editorial (n.º 4). Um rascunho interno revisado por um empregado é outra situação; o PromptQuorum não encontrou no artigo 50 nenhuma frase que a cubra e recomenda documentar a leitura adotada.',
-          '**Fornecedor ou responsável pela implantação.** O artigo 3, ponto 3 define o fornecedor como quem desenvolve um sistema de IA, ou o manda desenvolver, e o põe em serviço sob o próprio nome ou marca; o artigo 3, ponto 11 inclui na «colocação em serviço» o fornecimento «para uso próprio na União». Uma organização que monta seu agente com componentes abertos e o usa internamente deveria, portanto, avaliar seu papel em vez de supor que é apenas responsável pela implantação. Pelo artigo 25, n.º 1, alínea c, um responsável pela implantação torna-se fornecedor de um sistema de alto risco se alterar a finalidade prevista de um sistema que não o é de modo que passe a sê-lo.',
-          '**Obrigações dos responsáveis pela implantação de sistemas de alto risco (artigo 26, a partir de 2 de dezembro de 2027 para o anexo III).** Incluem supervisão humana por pessoas competentes, monitoramento, conservação dos registros gerados automaticamente sob seu controle por pelo menos seis meses (n.º 6), informação aos representantes dos trabalhadores e aos trabalhadores afetados antes do uso no local de trabalho (n.º 7) e uso das informações do fornecedor para a avaliação de impacto, quando aplicável (n.º 9).',
-          '**Avaliação de impacto sobre os direitos fundamentais (artigo 27).** Antes de implantar um sistema de alto risco do artigo 6, n.º 2, o artigo 27, n.º 1 exige uma avaliação do impacto nos direitos fundamentais dos responsáveis pela implantação que sejam organismos de direito público ou entidades privadas que prestem serviços públicos, e dos responsáveis pela implantação dos sistemas do anexo III, ponto 5, alíneas b) e c) (solvabilidade e pontuação de crédito de pessoas físicas; avaliação de risco e fixação de preços em seguros de vida e de saúde). Os sistemas do ponto 2 do anexo III ficam excluídos. O artigo 27, n.º 4, na redação do Regulamento (UE) 2026/1744, permite remeter a uma avaliação de impacto do artigo 35 do GDPR ou incluir as suas partes pertinentes. O PromptQuorum leu o artigo 27 e o número substituído no EUR-Lex em 22 de dezembro de 2026 e entende o artigo 27 como parte das disposições do capítulo III que se aplicam aos sistemas do anexo III a partir de 2 de dezembro de 2027. Saber se uma organização concreta se enquadra no artigo 27 é uma questão jurídica.',
-          '**Nota sobre código aberto.** O artigo 2, n.º 12 diz que o Regulamento não se aplica a sistemas de IA divulgados sob licenças livres e de código aberto, salvo se forem colocados no mercado ou em serviço como sistemas de alto risco ou se enquadrarem no artigo 5 ou 50. Se uma licença específica atende a esse critério é uma questão jurídica sobre essa licença.',
+          '**Derrogação do artigo 6, nº 3.** Um sistema do anexo III não é de alto risco se não representar risco significativo de dano, inclusive por não influenciar materialmente o resultado da tomada de decisão, por exemplo numa tarefa processual restrita ou preparatória. É sempre de alto risco se criar perfis de pessoas físicas. O fornecedor que invoca a derrogação deve documentar a avaliação (artigo 6, nº 4).',
+          '**Transparência (artigo 50).** Os fornecedores devem projetar os sistemas que interagem diretamente com pessoas físicas de modo que elas sejam informadas, salvo se for óbvio (nº 1). Os responsáveis pela implantação de um texto publicado para informar o público sobre assuntos de interesse público devem divulgar que foi gerado artificialmente, salvo se o texto tiver passado por revisão humana ou controle editorial e uma pessoa assumir a responsabilidade editorial (nº 4). Um rascunho interno revisado por um empregado é outra situação; o PromptQuorum não encontrou no artigo 50 nenhuma frase que a cubra e recomenda documentar a leitura adotada.',
+          '**Fornecedor ou responsável pela implantação.** O artigo 3, ponto 3 define o fornecedor como quem desenvolve um sistema de IA, ou o manda desenvolver, e o coloca no mercado ou o põe em serviço sob o próprio nome ou marca; o artigo 3, ponto 11 inclui na «colocação em serviço» o fornecimento «para uso próprio na União». Uma organização que monta seu agente com componentes abertos e o usa internamente deveria, portanto, avaliar seu papel em vez de supor que é apenas responsável pela implantação. Pelo artigo 25, nº 1, alínea c, um responsável pela implantação torna-se fornecedor de um sistema de alto risco se alterar a finalidade prevista de um sistema que não o é de modo que passe a sê-lo.',
+          '**Obrigações dos responsáveis pela implantação de sistemas de alto risco (artigo 26, a partir de 2 de dezembro de 2027 para o anexo III).** Incluem supervisão humana por pessoas competentes, monitoramento, conservação dos registros gerados automaticamente sob seu controle por pelo menos seis meses (nº 6), informação aos representantes dos trabalhadores e aos trabalhadores afetados antes do uso no local de trabalho (nº 7) e uso das informações do fornecedor para a avaliação de impacto, quando aplicável (nº 9).',
+          '**Avaliação de impacto sobre os direitos fundamentais (artigo 27).** Antes de implantar um sistema de alto risco do artigo 6, nº 2, o artigo 27, nº 1 exige uma avaliação do impacto nos direitos fundamentais dos responsáveis pela implantação que sejam organismos de direito público ou entidades privadas que prestem serviços públicos, e dos responsáveis pela implantação dos sistemas do anexo III, ponto 5, alíneas b) e c) (solvabilidade e pontuação de crédito de pessoas físicas; avaliação de risco e fixação de preços em seguros de vida e de saúde). Os sistemas do ponto 2 do anexo III ficam excluídos. O artigo 27, nº 4, na redação do Regulamento (UE) 2026/1744, permite remeter a uma avaliação de impacto do artigo 35 do GDPR ou incluir as suas partes pertinentes. O PromptQuorum leu o artigo 27 e o número substituído no EUR-Lex em 22 de dezembro de 2026 e entende o artigo 27 como parte das disposições do capítulo III que se aplicam aos sistemas do anexo III a partir de 2 de dezembro de 2027. Saber se uma organização concreta se enquadra no artigo 27 é uma questão jurídica.',
+          '**Nota sobre código aberto.** O artigo 2, nº 12 diz que o Regulamento não se aplica a sistemas de IA divulgados sob licenças livres e de código aberto, salvo se forem colocados no mercado ou em serviço como sistemas de alto risco ou se enquadrarem no artigo 5 ou 50. Se uma licença específica atende a esse critério é uma questão jurídica sobre essa licença.',
         ],
         callouts: [
           {
@@ -3051,21 +3052,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gdprControls: {
         id: 'gdpr-controls',
-        title: 'Controles LGPD/GDPR para fluxos de trabalho de agentes',
+        title: 'Controles do GDPR para fluxos de trabalho de agentes',
         content:
           '**A execução local pode eliminar um fornecedor de IA como operador e uma transferência na etapa de inferência; as obrigações próprias do controlador sob o GDPR permanecem.** Seis controles cobrem a maioria dos fluxos de agentes. Os números de artigo referem-se ao Regulamento (UE) 2016/679, lido na EUR-Lex em 22 de dezembro de 2026.',
         items: [
           '**1. Base jurídica (artigo 6) e categorias especiais (artigo 9).** Documente a base de cada fluxo antes da implantação. Categorias especiais exigem uma condição do artigo 9 além de uma base do artigo 6. Para dados de empregados na Alemanha, veja a seção sobre o conselho de empresa.',
-          '**2. Princípios (artigo 5, n.º 1).** Minimização (c): o agente só deveria ver os dados pessoais de que a tarefa precisa, então filtre na camada de recuperação. Limitação da finalidade (b): um fluxo criado para faturas não deveria passar silenciosamente a avaliar pessoal. Limitação da conservação (e): prompts, saídas, vetores e registros com dados pessoais precisam de prazo de retenção.',
+          '**2. Princípios (artigo 5, nº 1).** Minimização (c): o agente só deveria ver os dados pessoais de que a tarefa precisa, então filtre na camada de recuperação. Limitação da finalidade (b): um fluxo criado para faturas não deveria passar silenciosamente a avaliar pessoal. Limitação da conservação (e): prompts, saídas, vetores e registros com dados pessoais precisam de prazo de retenção.',
           '**3. Segurança do tratamento (artigo 32).** Controle de acesso, criptografia, correções, isolamento de rede e plano de incidentes. Num modelo autohospedado, essas medidas recaem sobre o operador: gestão de vulnerabilidades, controle de acesso, isolamento de rede e atualizações de segurança. Trate o conteúdo que o agente lê como entrada não confiável; veja [injeção de prompt e segurança](/pt/prompt-engineering/prompt-injection-and-security).',
           '**4. Registro de atividades e registro de auditoria.** O artigo 30 exige um registro das atividades de tratamento. Um registro de agente deveria guardar carimbo de data e hora, pessoa que iniciou, pessoa que aprovou, identificador e versão do modelo, chamadas de ferramentas com argumentos e referência da saída, em armazenamento somente de acréscimo com proteção de integridade. Guardar o texto completo dos prompts ao lado da identidade de uma pessoa é uma decisão de minimização; um registro que vincule formulações a um empregado nomeado também pode acionar direitos do conselho de empresa na Alemanha.',
-          '**5. Avaliação de impacto (artigo 35).** Necessária antes do tratamento quando este for suscetível de implicar um risco elevado (n.º 1); o n.º 3 cita, entre outros, a avaliação sistemática e exaustiva de aspectos pessoais baseada em tratamento automatizado em que se fundamentem decisões, e o tratamento em grande escala de categorias especiais. As autoridades de controle publicam listas conforme o n.º 4. Se um agente de triagem de e-mails ou de recebimento precisa dela depende dos dados e das decisões; uma nota de triagem é uma prova barata nos dois casos. Para a ligação com o AI Act, veja o artigo 26, n.º 9.',
+          '**5. Avaliação de impacto (artigo 35).** Necessária antes do tratamento quando este for suscetível de implicar um risco elevado (nº 1); o nº 3 cita, entre outros, a avaliação sistemática e exaustiva de aspectos pessoais baseada em tratamento automatizado em que se fundamentem decisões, e o tratamento em grande escala de categorias especiais. As autoridades de controle publicam listas conforme o nº 4. Se um agente de triagem de e-mails ou de recebimento precisa dela depende dos dados e das decisões; uma nota de triagem é uma prova barata nos dois casos. Para a ligação com o AI Act, veja o artigo 26, nº 9.',
           '**6. Decisões automatizadas (artigo 22).** O titular tem o direito de não ficar sujeito a uma decisão tomada exclusivamente com base em tratamento automatizado que produza efeitos jurídicos ou o afete significativamente de forma similar. No processo C-634/21 (7 de dezembro de 2023), o Tribunal de Justiça decidiu que o estabelecimento automatizado de um valor de probabilidade por uma agência de informações de crédito é em si uma «decisão individual automatizada» quando um terceiro se baseia fortemente nesse valor para decidir sobre um contrato. Leitura do PromptQuorum: uma etapa de aprovação humana que apenas confirma a saída do agente deve ser avaliada à luz desse acórdão, sem presumir que ela tira o fluxo do artigo 22.',
           '**Permissões, memória e direitos dos titulares (BayLDA).** A autoridade bávara de proteção de dados (BayLDA) publica na sua página sobre IA orientações sobre agentes de IA; o PromptQuorum as leu em 22 de dezembro de 2026. Na leitura do PromptQuorum, a página diz que um agente deve acessar apenas os repositórios de dados e as funções de que a tarefa precisa, que o escopo de acesso deve ser definido antes do uso e que as permissões devem ser limitadas tecnicamente quando possível, por exemplo por repositório de dados, usuário, tarefa ou função. Para uma memória persistente, aponta a finalidade, a duração e a reutilização, e observa que guardar informações na memória de um agente não significa necessariamente que elas sejam usadas para treinar o modelo. Dados pessoais podem estar em interações armazenadas, memórias do agente, avaliações geradas e registros; por isso, pedidos de acesso, retificação e eliminação precisam conseguir alcançar esses locais. A página também diz que usar um agente não cria, por si só, a obrigação de fazer uma avaliação de impacto; isso depende do tratamento concreto, e o resultado deve ser documentado. É a opinião publicada de uma autoridade alemã, não uma decisão judicial.',
-          '**Desdobramento da avaliação de impacto (artigo 36).** Se uma avaliação de impacto indicar que o tratamento implicaria um risco elevado e o controlador não tiver tomado medidas para mitigá-lo, o artigo 36, n.º 1 exige consultar a autoridade de controle antes do tratamento. Segundo o artigo 36, n.º 2, a autoridade dá um parecer por escrito em até oito semanas após receber o pedido, prorrogáveis por seis semanas. Se uma triagem apontar nessa direção, é preciso prever esse tempo de espera antes do lançamento. O PromptQuorum não avaliou se algum fluxo de trabalho desta página chegaria a esse ponto.',
+          '**Desdobramento da avaliação de impacto (artigo 36).** Se uma avaliação de impacto indicar que o tratamento implicaria um risco elevado e o controlador não tiver tomado medidas para mitigá-lo, o artigo 36, nº 1 exige consultar a autoridade de controle antes do tratamento. Segundo o artigo 36, nº 2, a autoridade dá um parecer por escrito em até oito semanas após receber o pedido, prorrogáveis por seis semanas. Se uma triagem apontar nessa direção, é preciso prever esse tempo de espera antes do lançamento. O PromptQuorum não avaliou se algum fluxo de trabalho desta página chegaria a esse ponto.',
           '**Modelos e dados pessoais.** O Comitê Europeu para a Proteção de Dados adotou em 18 de dezembro de 2024 o parecer 28/2024 «sobre certos aspectos de proteção de dados relacionados ao tratamento de dados pessoais no contexto de modelos de IA» (título em inglês: «on certain data protection aspects related to the processing of personal data in the context of AI models»). O PromptQuorum leu apenas o título e a data, não as conclusões; leia-o ao avaliar a origem dos dados de treinamento de um modelo.',
           '**Normas setoriais.** Entidades financeiras e operadores de setores NIS2 podem ter obrigações adicionais de risco de TIC, por exemplo nos termos do [Regulamento (UE) 2022/2554 (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj/por) e da [Diretiva (UE) 2022/2555 (NIS2)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/por). O PromptQuorum não leu esses instrumentos para esta página.',
-          '**LGPD no Brasil.** Quem trata dados no Brasil está sujeito à LGPD (Lei n.º 13.709/2018), um regime distinto do GDPR, supervisionado pela [ANPD](https://www.gov.br/anpd/pt-br). O PromptQuorum não analisou a LGPD para esta página; as obrigações descritas aqui referem-se ao GDPR.',
+          '**LGPD no Brasil.** Quem trata dados no Brasil está sujeito à LGPD (Lei nº 13.709/2018), um regime distinto do GDPR, supervisionado pela [ANPD](https://www.gov.br/anpd/pt-br). O PromptQuorum não analisou a LGPD para esta página; as obrigações descritas aqui referem-se ao GDPR.',
           'Para a arquitetura do lado dos dados, veja [RAG local para dados empresariais privados](/pt/power-local-llm/local-rag-for-private-business-data).',
         ],
         snippetBlocks: [
@@ -3084,7 +3085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'warning',
             text:
-              'O artigo 35, n.º 1 diz que a avaliação é feita «antes do tratamento». Se um fluxo tocar dados de empregados, candidatos ou categorias especiais, faça a triagem de avaliação de impacto na fase de projeto.',
+              'O artigo 35, nº 1 diz que a avaliação é feita «antes do tratamento». Se um fluxo tocar dados de empregados, candidatos ou categorias especiais, faça a triagem de avaliação de impacto na fase de projeto.',
           },
         ],
       },
@@ -3094,10 +3095,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**O direito alemão acrescenta duas camadas além do GDPR e do AI Act.** O PromptQuorum leu os textos legais em gesetze-im-internet.de e uma decisão do Tribunal Federal do Trabalho em 22 de dezembro de 2026. Isto é informação, não aconselhamento jurídico; questões trabalhistas e penais exigem um advogado.',
         items: [
-          '**Cogestão, § 87, n.º 1, ponto 6 BetrVG.** O conselho de empresa tem direito de cogestão sobre «a introdução e o uso de dispositivos técnicos destinados a monitorar o comportamento ou o desempenho dos empregados». Na decisão de 16 de julho de 2024 (1 ABR 16/23), o Tribunal Federal do Trabalho tratou um dispositivo como «destinado» ao monitoramento quando é objetivamente apto a coletar informações sobre comportamento ou desempenho dos empregados; a intenção do empregador não é decisiva. Se um agente específico se enquadra depende do que ele registra e de quão identificáveis são os dados.',
-          '**Informação e consulta sobre IA, § 90, n.º 1, ponto 3 BetrVG.** O empregador deve informar o conselho de empresa a tempo sobre o planejamento de procedimentos e fluxos de trabalho, «incluindo o uso de inteligência artificial». Segundo o § 80, n.º 3 BetrVG, a consulta a um perito é considerada necessária quando o conselho precisa avaliar a introdução ou o uso de inteligência artificial; o § 95, n.º 2a BetrVG estende as regras sobre diretrizes de seleção aos casos em que se usa IA.',
+          '**Cogestão, § 87, nº 1, ponto 6 BetrVG.** O conselho de empresa tem direito de cogestão sobre «a introdução e o uso de dispositivos técnicos destinados a monitorar o comportamento ou o desempenho dos empregados». Na decisão de 16 de julho de 2024 (1 ABR 16/23), o Tribunal Federal do Trabalho tratou um dispositivo como «destinado» ao monitoramento quando é objetivamente apto a coletar informações sobre comportamento ou desempenho dos empregados; a intenção do empregador não é decisiva. Se um agente específico se enquadra depende do que ele registra e de quão identificáveis são os dados.',
+          '**Informação e consulta sobre IA, § 90, nº 1, ponto 3 BetrVG.** O empregador deve informar o conselho de empresa a tempo sobre o planejamento de procedimentos e fluxos de trabalho, «incluindo o uso de inteligência artificial». Segundo o § 80, nº 3 BetrVG, a consulta a um perito é considerada necessária quando o conselho precisa avaliar a introdução ou o uso de inteligência artificial; o § 95, nº 2a BetrVG estende as regras sobre diretrizes de seleção aos casos em que se usa IA.',
           '**Consequência prática.** Envolva o conselho antes de escolher o sistema, defina o escopo dos registros e sua retenção em um acordo de empresa (Betriebsvereinbarung) e guarde-o com a documentação técnica. Um registro que associe a redação dos prompts a um empregado nomeado é o gatilho mais provável. O PromptQuorum não encontrou decisão publicada sobre o efeito da falta de acordo na implantação de um sistema de IA e não faz afirmação a respeito.',
-          '**§ 203 StGB.** O § 203, n.º 1 tipifica como crime que, entre outros, médicos, advogados, agentes de patentes, notários, auditores e consultores fiscais revelem sem autorização um segredo de cliente ou paciente. O § 203, n.º 3 permite a revelação a outras pessoas que colaboram na atividade profissional quando necessária ao uso de seus serviços, e o § 203, n.º 4 prevê responsabilidade quando o profissional não providenciou que essa pessoa fosse obrigada ao sigilo. Prestadores externos de TI e de IA podem, portanto, ser abrangidos se estiverem devidamente obrigados; se um serviço de nuvem específico cumpre esse teste é uma questão jurídica. Executar o agente na infraestrutura própria elimina essa questão na etapa do modelo; não elimina o dever de sigilo em si.',
+          '**§ 203 StGB.** O § 203, nº 1 tipifica como crime que, entre outros, médicos, advogados, agentes de patentes, notários, auditores e consultores fiscais revelem sem autorização um segredo de cliente ou paciente. O § 203, nº 3 permite a revelação a outras pessoas que colaboram na atividade profissional quando necessária ao uso de seus serviços, e o § 203, nº 4 prevê responsabilidade quando o profissional não providenciou que outra pessoa colaboradora, que depois revela um segredo sem autorização, fosse obrigada ao sigilo. Prestadores externos de TI e de IA podem, portanto, ser abrangidos se estiverem devidamente obrigados; se um serviço de nuvem específico cumpre esse teste é uma questão jurídica. Executar o agente na infraestrutura própria elimina essa questão na etapa do modelo; não elimina o dever de sigilo em si.',
           '**Áustria e Suíça.** O § 121 StGB (Áustria), lido no RIS em 22 de dezembro de 2026, trata de segredos sobre o estado de saúde de uma pessoa em poder de profissões de saúde e da administração de saúde, não de advogados ou auditores. O PromptQuorum não leu as disposições suíças e não faz afirmação sobre elas.',
           '**Acordo de empresa: conteúdos possíveis.** Finalidade do sistema, campos registrados, prazo de retenção, direitos de avaliação do conselho, possibilidade de desligamento, procedimento em caso de alterações e controle. Esta lista é a lista de verificação do PromptQuorum, não uma exigência legal.',
           'Para a camada comum de controle de acesso e auditoria, veja [RAG local para dados empresariais privados](/pt/power-local-llm/local-rag-for-private-business-data).',
@@ -3196,7 +3197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title:
           'Erros frequentes ao implantar agentes locais em fluxos de trabalho empresariais da UE',
         items: [
-          '**Erro 1: sem triagem de avaliação de impacto.** O artigo 35, n.º 1 do GDPR coloca a avaliação antes do tratamento. Uma nota curta de triagem registra por que uma avaliação de impacto é ou não necessária.',
+          '**Erro 1: sem triagem de avaliação de impacto.** O artigo 35, nº 1 do GDPR coloca a avaliação antes do tratamento. Uma nota curta de triagem registra por que uma avaliação de impacto é ou não necessária.',
           '**Erro 2: uma dependência de nuvem dentro do stack «local».** OCR, embeddings, telemetria, canais de atualização, acesso de suporte ou um modelo hospedado de reserva podem enviar dados pessoais para fora. Mapeie cada fluxo de dados e teste a saída de rede, inclusive o que o agente faz quando o modelo local falha.',
           '**Erro 3: sem portão de aprovação em gravações e envios.** O padrão de alguns ambientes é agir sem perguntar (por exemplo, o modo Autonomous do Goose). Defina o modo de forma deliberada.',
           '**Erro 4: misturar dados pessoais e empresariais no mesmo espaço de trabalho.** Delimite o diretório de trabalho, o repositório de vetores e as credenciais por fluxo para poder demonstrar a limitação da finalidade.',
@@ -3209,18 +3210,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fontes',
         items: [
           '[Regulamento (UE) 2024/1689 (AI Act), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/por) — lido em 22 de dezembro de 2026: artigos 2, 3, 4, 5, 6, 25, 26, 50, 113 e anexo III.',
-          '[Regulamento (UE) 2026/1744 (Digital Omnibus sobre IA), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/por) — lido em 22 de dezembro de 2026: artigos 4 e 113 alterados e a transição do artigo 50, n.º 2.',
+          '[Regulamento (UE) 2026/1744 (Digital Omnibus sobre IA), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/por) — lido em 22 de dezembro de 2026: artigos 4 e 113 alterados e a transição do artigo 50, nº 2.',
           '[Regulamento (UE) 2016/679 (GDPR), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/por) — lido em 22 de dezembro de 2026: artigos 5, 6, 22, 30, 32 e 35.',
-          '[Tribunal de Justiça, C-634/21 (SCHUFA Holding), 7 de dezembro de 2023](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:62021CJ0634) — dispositivo sobre o artigo 22, n.º 1 do GDPR.',
+          '[Tribunal de Justiça, C-634/21 (SCHUFA Holding), 7 de dezembro de 2023](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:62021CJ0634) — dispositivo sobre o artigo 22, nº 1 do GDPR.',
           '[Página de procedimento COM(2025) 837, EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/HIS/?uri=CELEX:52025PC0837) — lida em 22 de dezembro de 2026: proposta listada, nenhum ato adotado.',
           '[Parecer 28/2024 do CEPD sobre modelos de IA](https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en) — apenas o título e a data de adoção (18 de dezembro de 2024) foram lidos.',
           '[§ 87 BetrVG](https://www.gesetze-im-internet.de/betrvg/__87.html), [§ 90 BetrVG](https://www.gesetze-im-internet.de/betrvg/__90.html), [§ 80 BetrVG](https://www.gesetze-im-internet.de/betrvg/__80.html), [§ 95 BetrVG](https://www.gesetze-im-internet.de/betrvg/__95.html) e [§ 203 StGB](https://www.gesetze-im-internet.de/stgb/__203.html) — lidos em 22 de dezembro de 2026.',
-          '[Tribunal Federal do Trabalho, 1 ABR 16/23, 16 de julho de 2024](https://www.bundesarbeitsgericht.de/entscheidung/1-abr-16-23/) — critério de aptidão objetiva segundo o § 87, n.º 1, ponto 6 BetrVG.',
+          '[Tribunal Federal do Trabalho, 1 ABR 16/23, 16 de julho de 2024](https://www.bundesarbeitsgericht.de/entscheidung/1-abr-16-23/) — critério de aptidão objetiva segundo o § 87, nº 1, ponto 6 BetrVG.',
           '[§ 121 StGB (Áustria), RIS](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=121) — lido em 22 de dezembro de 2026.',
           '[Conferência alemã de autoridades de proteção de dados (DSK): orientações sobre IA e proteção de dados](https://www.datenschutzkonferenz-online.de/orientierungshilfen.html) — lista lida em 22 de dezembro de 2026: orientação de maio de 2024, medidas técnicas e organizacionais de junho de 2025, RAG de outubro de 2025.',
           '[Central de ajuda da Mistral: onde os dados são armazenados](https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data) — lida em 22 de dezembro de 2026.',
           '[BayLDA, KI und Datenschutz (seção sobre agentes de IA)](https://www.lda.bayern.de/de/ki.html) — lido em 22 de dezembro de 2026; a página está em alemão e o resumo acima é a leitura do PromptQuorum.',
-          'Artigo 27 do Regulamento (UE) 2024/1689, a substituição do seu n.º 4 pelo Regulamento (UE) 2026/1744 e artigo 36 do Regulamento (UE) 2016/679 — lidos em 22 de dezembro de 2026 no EUR-Lex pelos três links acima.',
+          'Artigo 27 do Regulamento (UE) 2024/1689, a substituição do seu nº 4 pelo Regulamento (UE) 2026/1744 e artigo 36 do Regulamento (UE) 2016/679 — lidos em 22 de dezembro de 2026 no EUR-Lex pelos três links acima.',
           '[Cline](https://github.com/cline/cline), [Goose](https://github.com/aaif-goose/goose), [n8n](https://github.com/n8n-io/n8n), [LangGraph](https://github.com/langchain-ai/langgraph), [Ollama](https://github.com/ollama/ollama) e [vLLM](https://github.com/vllm-project/vllm) — versões e licenças lidas em 22 de dezembro de 2026; documentação em docs.cline.bot, goose-docs.ai e docs.n8n.io.',
           '[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — fora do direito da UE e não vinculante; sua estrutura Govern, Map, Measure, Manage pode servir de lista de verificação.',
         ],
@@ -3238,30 +3239,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q:
               'Quando valem as regras de alto risco do AI Act após o Digital Omnibus de 2026?',
             a:
-              'O Regulamento (UE) 2026/1744, publicado no Jornal Oficial em 24 de julho de 2026, alterou o artigo 113 do Regulamento (UE) 2024/1689: o capítulo III, seções 1 a 3, vale a partir de 2 de dezembro de 2027 para sistemas de alto risco conforme o artigo 6, n.º 2 e o anexo III, e a partir de 2 de agosto de 2028 para o artigo 6, n.º 1 e o anexo I. As proibições do artigo 5 e o artigo 50 não fazem parte desse adiamento.',
+              'O Regulamento (UE) 2026/1744, publicado no Jornal Oficial em 24 de julho de 2026, alterou o artigo 113 do Regulamento (UE) 2024/1689: o capítulo III, seções 1 a 3, vale a partir de 2 de dezembro de 2027 para sistemas de alto risco conforme o artigo 6, nº 2 e o anexo III, e a partir de 2 de agosto de 2028 para o artigo 6, nº 1 e o anexo I. As proibições do artigo 5 e o artigo 50 não fazem parte desse adiamento.',
           },
           {
             q: 'Quais fluxos de trabalho podem ser de alto risco sob o AI Act?',
             a:
-              'O anexo III lista os usos. Os que mais provavelmente atingem equipes empresariais estão em emprego (recrutamento ou seleção, decisões sobre condições de trabalho, atribuição de tarefas com base em comportamento ou traços, monitoramento e avaliação de desempenho) e na avaliação de solvabilidade de pessoas físicas. O artigo 6, n.º 3 prevê uma derrogação para algumas tarefas restritas ou preparatórias, mas não quando o sistema cria perfis de pessoas físicas. Leitura do PromptQuorum: os 5 modelos daqui não são, por si sós, usos do anexo III.',
+              'O anexo III lista os usos. Os que mais provavelmente atingem equipes empresariais estão em emprego (recrutamento ou seleção, decisões sobre condições de trabalho, atribuição de tarefas com base em comportamento ou traços, monitoramento e avaliação de desempenho) e na avaliação de solvabilidade de pessoas físicas. O artigo 6, nº 3 prevê uma derrogação para algumas tarefas restritas ou preparatórias, mas não quando o sistema cria perfis de pessoas físicas. Leitura do PromptQuorum: os 5 modelos daqui não são, por si sós, usos do anexo III.',
           },
           {
             q:
               'Minha empresa é fornecedora ou responsável pela implantação se constrói o próprio agente com componentes abertos?',
             a:
-              'Isso exige avaliação. O artigo 3, ponto 3 define o fornecedor como quem desenvolve um sistema de IA, ou o manda desenvolver, e o põe em serviço sob o próprio nome ou marca, e o artigo 3, ponto 11 inclui na colocação em serviço o fornecimento para uso próprio na União. O artigo 25, n.º 1, alínea c faz de um responsável pela implantação o fornecedor de um sistema de alto risco se mudar a finalidade prevista de um sistema que não o é de modo que passe a sê-lo. Procure aconselhamento jurídico antes de confiar na suposição de «apenas responsável pela implantação».',
+              'Isso exige avaliação. O artigo 3, ponto 3 define o fornecedor como quem desenvolve um sistema de IA, ou o manda desenvolver, e o coloca no mercado ou o põe em serviço sob o próprio nome ou marca, e o artigo 3, ponto 11 inclui na colocação em serviço o fornecimento para uso próprio na União. O artigo 25, nº 1, alínea c faz de um responsável pela implantação o fornecedor de um sistema de alto risco se mudar a finalidade prevista de um sistema que não o é de modo que passe a sê-lo. Procure aconselhamento jurídico antes de confiar na suposição de «apenas responsável pela implantação».',
           },
           {
             q:
               'Preciso de uma avaliação de impacto para um agente de triagem de e-mails?',
             a:
-              'Depende. O artigo 35, n.º 1 do GDPR a exige quando o tratamento for suscetível de implicar um risco elevado, e as autoridades de controle publicam listas conforme o artigo 35, n.º 4. Uma caixa com dados de empregados, candidatos ou categorias especiais atinge esse limiar com mais probabilidade do que uma caixa genérica info@. Uma nota de triagem escrita mostra como a decisão foi tomada.',
+              'Depende. O artigo 35, nº 1 do GDPR a exige quando o tratamento for suscetível de implicar um risco elevado, e as autoridades de controle publicam listas conforme o artigo 35, nº 4. Uma caixa com dados de empregados, candidatos ou categorias especiais atinge esse limiar com mais probabilidade do que uma caixa genérica info@. Uma nota de triagem escrita mostra como a decisão foi tomada.',
           },
           {
             q:
               'O conselho de empresa precisa ser envolvido quando um agente trata dados de empregados?',
             a:
-              'Na Alemanha, pode ser. O § 87, n.º 1, ponto 6 BetrVG dá ao conselho de empresa um direito de cogestão sobre dispositivos técnicos destinados a monitorar comportamento ou desempenho dos empregados, e na decisão 1 ABR 16/23 (16 de julho de 2024) o Tribunal Federal do Trabalho considerou decisiva a aptidão objetiva para o monitoramento. O § 90, n.º 1, ponto 3 BetrVG exige ainda informação sobre o uso planejado de IA. Consulte um advogado trabalhista sobre o seu sistema.',
+              'Na Alemanha, pode ser. O § 87, nº 1, ponto 6 BetrVG dá ao conselho de empresa um direito de cogestão sobre dispositivos técnicos destinados a monitorar comportamento ou desempenho dos empregados, e na decisão 1 ABR 16/23 (16 de julho de 2024) o Tribunal Federal do Trabalho considerou decisiva a aptidão objetiva para o monitoramento. O § 90, nº 1, ponto 3 BetrVG exige ainda informação sobre o uso planejado de IA. Consulte um advogado trabalhista sobre o seu sistema.',
           },
           {
             q: 'Um modelo em nuvem pode fazer parte de um fluxo de agente local?',
@@ -3271,7 +3272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Por quanto tempo os registros de agentes devem ser mantidos?',
             a:
-              'Não há um prazo único no GDPR. O artigo 26, n.º 6 do AI Act prevê pelo menos seis meses para os registros de sistemas de alto risco sob controle do responsável pela implantação, salvo disposição em contrário. Registros com dados pessoais devem ainda respeitar a limitação da conservação (artigo 5, n.º 1, alínea e do GDPR). Normas setoriais ou fiscais podem exigir retenção mais longa dos documentos empresariais subjacentes; verifique-as separadamente.',
+              'Não há um prazo único no GDPR. O artigo 26, nº 6 do AI Act prevê pelo menos seis meses para os registros de sistemas de alto risco sob controle do responsável pela implantação, salvo disposição em contrário. Registros com dados pessoais devem ainda respeitar a limitação da conservação (artigo 5, nº 1, alínea e do GDPR). Normas setoriais ou fiscais podem exigir retenção mais longa dos documentos empresariais subjacentes; verifique-as separadamente.',
           },
           {
             q: 'O que preciso fazer quanto à alfabetização em IA?',
@@ -3297,9 +3298,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-22',
-    last_full_refresh: '2026-12-22',
-    next_refresh_due: '2027-06-22',
+    dateModified: '2026-12-23',
+    last_full_refresh: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     heroImage:
@@ -3349,7 +3350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'في ألمانيا قد تمنح المادة 87 الفقرة 1 البند 6 من BetrVG مجلس العمال حق المشاركة في القرار بشأن نظام قادر على مراقبة سلوك العاملين أو أدائهم؛ وتقرر المادة 203 من StGB مسؤولية جنائية على بعض المهن التي تفشي أسرار العملاء.',
           'قرأ PromptQuorum النصوص الأولية في 22 ديسمبر 2026؛ وحيث تعذّرت قراءة مصدر يذكر النص ذلك.',
         ],
-        updatedDate: '2026-12-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -3426,7 +3427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**البنية:** Ollama أو vLLM + نموذج يدعم استدعاء الأدوات + بيئة وكيل + سجل تدقيق + مخزن RAG، كلها على بنية المسؤول التحتية.',
           '**سير العمل المشمول:** استقبال المستندات وفرز البريد وتلخيص الاجتماعات وتقارير الامتثال ومعالجة الفواتير.',
-          '**مواعيد AI Act كما قُرئت في EUR-Lex:** المادة 5 والفصلان I وII منذ 2 فبراير 2025؛ قواعد المخاطر العالية في الملحق III من 2 ديسمبر 2027؛ الملحق I من 2 أغسطس 2028 (اللائحة (EU) 2026/1744، المادة 113 المعدّلة).',
+          '**مواعيد AI Act كما قُرئت في EUR-Lex:** المادة 5 والفصلان I وII منذ 2 فبراير 2025 (والبنود الجديدة من 2 ديسمبر 2026)؛ قواعد المخاطر العالية في الملحق III من 2 ديسمبر 2027؛ الملحق I من 2 أغسطس 2028 (اللائحة (EU) 2026/1744، المادة 113 المعدّلة).',
           '**قراءة PromptQuorum للقوالب الخمسة:** لا يرد أي منها في الملحق III بذاته؛ ويصبح كل قالب استخدامًا من الملحق III إذا وُجّه إلى توظيف أشخاص طبيعيين أو مراقبة أدائهم أو تقييم ائتمانهم.',
           '**تقييم الأثر (DPIA):** تتطلبه المادة 35 الفقرة 1 من GDPR حين يُرجَّح أن تنتج المعالجة خطرًا مرتفعًا؛ وتتيح الفقرة 4 للسلطات نشر قوائم. وتربط المادة 26 الفقرة 9 من AI Act بينهما للأنظمة عالية المخاطر.',
           '**الاحتفاظ بالسجلات:** تحدد المادة 26 الفقرة 6 من AI Act ستة أشهر على الأقل لسجلات الأنظمة عالية المخاطر الخاضعة لسيطرة جهة النشر ما لم يُنص على خلاف ذلك؛ ويسري تحديد مدة التخزين (المادة 5 الفقرة 1 البند هـ من GDPR) على السجلات التي تحتوي بيانات شخصية.',
@@ -3498,13 +3499,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**تنظّم لائحة الذكاء الاصطناعي الأوروبية (اللائحة (EU) 2024/1689) بحسب الاستخدام لا بحسب مكان تشغيل النموذج.** قرأ PromptQuorum نص الجريدة الرسمية للائحة وللائحة (EU) 2026/1744 على EUR-Lex في 22 ديسمبر 2026. هذه معلومات وليست استشارة قانونية.',
         items: [
-          '**المواعيد بعد اللائحة (EU) 2026/1744.** وُقّعت في 8 يوليو 2026 ونُشرت في 24 يوليو 2026 ودخلت حيز النفاذ في اليوم الثالث بعد النشر. المادة 113 المعدّلة: يسري الفصلان I وII منذ 2 فبراير 2025 (والبندان الجديدان ba وbb والفقرتان 1a و1b من المادة 5 من 2 ديسمبر 2026)؛ ويسري الفصل III الأقسام 1 إلى 3 من 2 ديسمبر 2027 على الأنظمة المصنفة عالية المخاطر بموجب المادة 6 الفقرة 2 والملحق III، ومن 2 أغسطس 2028 على المادة 6 الفقرة 1 والملحق I. وعلى مزوّدي الأنظمة التوليدية الموضوعة في السوق قبل 2 أغسطس 2026 الامتثال للمادة 50 الفقرة 2 بحلول 2 ديسمبر 2026.',
+          '**المواعيد بعد اللائحة (EU) 2026/1744.** وُقّعت في 8 يوليو 2026 ونُشرت في 24 يوليو 2026 ودخلت حيز النفاذ في اليوم الثالث بعد النشر. المادة 113 المعدّلة: يسري الفصلان I وII منذ 2 فبراير 2025 (والبندان الجديدان ba وbb والفقرتان 1a و1b من المادة 5 من 2 ديسمبر 2026)؛ ويسري الفصل III الأقسام 1 إلى 3 من 2 ديسمبر 2027 على الأنظمة المصنفة عالية المخاطر بموجب المادة 6 الفقرة 2 والملحق III، ومن 2 أغسطس 2028 على المادة 6 الفقرة 1 والملحق I. وكان على مزوّدي الأنظمة التوليدية الموضوعة في السوق قبل 2 أغسطس 2026 الامتثال للمادة 50 الفقرة 2 بحلول 2 ديسمبر 2026؛ وقد انتهت هذه المهلة الانتقالية.',
           '**المادة 4، محو أمية الذكاء الاصطناعي، بصيغتها المعدّلة.** تنص الفقرة 1 المعدّلة من المادة 4 في جوهرها على أن مزوّدي أنظمة الذكاء الاصطناعي والجهات التي تنشرها يتخذون تدابير لدعم تنمية محو أمية الذكاء الاصطناعي. وكان النص الأصلي يتطلب تدابير «لضمان مستوى كافٍ من محو أمية الذكاء الاصطناعي لدى العاملين قدر المستطاع».',
           '**الممارسات المحظورة (المادة 5).** تشمل أنظمة الذكاء الاصطناعي التي تستدل على مشاعر أشخاص طبيعيين في مكان العمل والمؤسسات التعليمية، باستثناء الأسباب الطبية أو الأمنية (المادة 5 الفقرة 1 البند و)، والتصنيف الاجتماعي (البند ج). اقرأ المادة 5 نفسها عند تقييم أي استخدام.',
           '**استخدامات الملحق III ذات الصلة بالفرق المؤسسية.** التوظيف: أنظمة معدّة للتوظيف أو الاختيار، أو لاتخاذ قرارات تؤثر في شروط العمل، أو توزيع المهام بحسب السلوك أو السمات الشخصية، أو مراقبة أداء الأشخاص وسلوكهم وتقييمهما في هذه العلاقات (البند 4). الخدمات الأساسية: تقييم الجدارة الائتمانية لأشخاص طبيعيين أو تحديد درجتهم الائتمانية، باستثناء كشف الاحتيال (البند 5 الفقرة ب).',
           '**الاستثناء في المادة 6 الفقرة 3.** لا يُعدّ نظام من الملحق III عالي المخاطر إذا لم يشكّل خطرًا كبيرًا بالإضرار، بما في ذلك بعدم التأثير جوهريًا في نتيجة اتخاذ القرار، كمهمة إجرائية ضيقة أو مهمة تحضيرية. ويكون عالي المخاطر دائمًا إذا أجرى تنميطًا لأشخاص طبيعيين. وعلى المزوّد الذي يستند إلى الاستثناء توثيق تقييمه (المادة 6 الفقرة 4).',
           '**الشفافية (المادة 50).** على المزوّدين تصميم الأنظمة التي تتفاعل مباشرة مع أشخاص طبيعيين بحيث يُعلَم هؤلاء الأشخاص، ما لم يكن ذلك واضحًا (الفقرة 1). وعلى الجهات التي تنشر نصًا يُنشر بغرض إعلام الجمهور بمسائل ذات مصلحة عامة أن تفصح عن أنه مُولَّد اصطناعيًا، ما لم يخضع النص لمراجعة بشرية أو رقابة تحريرية ويتحمل شخص طبيعي أو اعتباري المسؤولية التحريرية (الفقرة 4). والمسودة الداخلية التي يراجعها موظف حالة مختلفة؛ ولم يجد PromptQuorum في المادة 50 جملة تشملها، ويوصي بتوثيق القراءة المعتمدة.',
-          '**مزوّد أم جهة نشر.** تعرّف المادة 3 البند 3 المزوّد بأنه من يطوّر نظام ذكاء اصطناعي أو يكلّف بتطويره ويضعه في الخدمة باسمه أو علامته التجارية؛ وتُدخل المادة 3 البند 11 في «وضع في الخدمة» التوريد «للاستخدام الذاتي في الاتحاد». لذا ينبغي للمنظمة التي تجمّع وكيلها من مكونات مفتوحة وتستخدمه داخليًا أن تقيّم دورها بدلًا من افتراض أنها جهة نشر فقط. وبموجب المادة 25 الفقرة 1 البند ج تصبح جهة النشر مزوّدًا لنظام عالي المخاطر إذا غيّرت الغرض المقصود لنظام غير عالي المخاطر بحيث يصبح عالي المخاطر.',
+          '**مزوّد أم جهة نشر.** تعرّف المادة 3 البند 3 المزوّد بأنه من يطوّر نظام ذكاء اصطناعي أو يكلّف بتطويره ويطرحه في السوق أو يضعه في الخدمة باسمه أو علامته التجارية؛ وتُدخل المادة 3 البند 11 في «وضع في الخدمة» التوريد «للاستخدام الذاتي في الاتحاد». لذا ينبغي للمنظمة التي تجمّع وكيلها من مكونات مفتوحة وتستخدمه داخليًا أن تقيّم دورها بدلًا من افتراض أنها جهة نشر فقط. وبموجب المادة 25 الفقرة 1 البند ج تصبح جهة النشر مزوّدًا لنظام عالي المخاطر إذا غيّرت الغرض المقصود لنظام غير عالي المخاطر بحيث يصبح عالي المخاطر.',
           '**التزامات جهات نشر الأنظمة عالية المخاطر (المادة 26، من 2 ديسمبر 2027 للملحق III).** تشمل الرقابة البشرية بأشخاص أكفاء والمراقبة وحفظ السجلات المولَّدة تلقائيًا الخاضعة لسيطرتها ستة أشهر على الأقل (الفقرة 6) وإعلام ممثلي العاملين والعاملين المتأثرين قبل الاستخدام في مكان العمل (الفقرة 7) واستخدام معلومات المزوّد لتقييم الأثر حيثما انطبق (الفقرة 9).',
           '**تقييم الأثر على الحقوق الأساسية (المادة 27).** قبل نشر نظام عالي المخاطر بموجب المادة 6 الفقرة 2، تشترط المادة 27 الفقرة 1 تقييم الأثر على الحقوق الأساسية من جهات النشر التي هي هيئات خاضعة للقانون العام أو كيانات خاصة تقدّم خدمات عامة، ومن جهات نشر الأنظمة الواردة في الملحق III البند 5 (ب) و(ج) (الجدارة الائتمانية والتصنيف الائتماني للأشخاص الطبيعيين؛ تقييم المخاطر والتسعير في التأمين على الحياة والتأمين الصحي). وتُستثنى أنظمة البند 2 من الملحق III. وتتيح المادة 27 الفقرة 4، بصيغتها المستبدلة باللائحة (EU) 2026/1744، الإحالة إلى تقييم الأثر وفق المادة 35 من GDPR أو تضمين أجزائه ذات الصلة. قرأ PromptQuorum المادة 27 والفقرة المستبدلة على EUR-Lex في 22 ديسمبر 2026، ويقرأ المادة 27 بوصفها جزءًا من أحكام الفصل III التي تسري على أنظمة الملحق III من 2 ديسمبر 2027. وكون منظمة بعينها تدخل في نطاق المادة 27 مسألة قانونية.',
           '**ملاحظة بشأن المصادر المفتوحة.** تنص المادة 2 الفقرة 12 على أن اللائحة لا تنطبق على أنظمة الذكاء الاصطناعي المطروحة برخص حرة ومفتوحة المصدر، ما لم تُطرح في السوق أو تُوضع في الخدمة بوصفها أنظمة عالية المخاطر أو تندرج في المادة 5 أو 50. وكون رخصة بعينها مستوفية لذلك مسألة قانونية تخص تلك الرخصة.',
@@ -3569,7 +3570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**المشاركة في القرار، المادة 87 الفقرة 1 البند 6 من BetrVG.** لمجلس العمال حق المشاركة في القرار بشأن «إدخال واستخدام منشآت تقنية معدّة لمراقبة سلوك العاملين أو أدائهم». وفي قرارها الصادر في 16 يوليو 2024 (1 ABR 16/23) عدّت المحكمة الاتحادية للعمل المنشأة «معدّة» للمراقبة إذا كانت صالحة موضوعيًا لجمع معلومات عن سلوك العاملين أو أدائهم؛ ولا تُعدّ نية صاحب العمل حاسمة. وانطباق ذلك على وكيل بعينه يتوقف على ما يسجله ومدى قابلية البيانات للتعريف بالأشخاص.',
           '**الإعلام والتشاور بشأن الذكاء الاصطناعي، المادة 90 الفقرة 1 البند 3 من BetrVG.** على صاحب العمل إعلام مجلس العمال في الوقت المناسب بتخطيط إجراءات العمل وسيره، «بما في ذلك استخدام الذكاء الاصطناعي». وبموجب المادة 80 الفقرة 3 من BetrVG يُعدّ الاستعانة بخبير ضرورية حين يحتاج المجلس إلى تقييم إدخال الذكاء الاصطناعي أو استخدامه؛ وتمدّ المادة 95 الفقرة 2a قواعد توجيهات الاختيار إلى حالات استخدام الذكاء الاصطناعي.',
           '**النتيجة العملية.** أشرك مجلس العمال قبل اختيار النظام، وحدّد نطاق السجلات ومدة الاحتفاظ في اتفاقية منشأة (Betriebsvereinbarung)، واحفظها مع الوثائق التقنية. والسجل الذي يقرن صياغة الأوامر بعامل معروف الاسم هو أرجح مُحفِّز. ولم يجد PromptQuorum قرارًا منشورًا بشأن أثر غياب الاتفاقية في إطلاق نظام ذكاء اصطناعي، ولذلك لا يقدّم أي تصريح في ذلك.',
-          '**المادة 203 من StGB.** تجرّم المادة 203 الفقرة 1 إفشاء أسرار العملاء أو المرضى دون إذن من أطباء ومحامين ووكلاء براءات وكتّاب عدل ومدققي حسابات ومستشاري ضرائب وغيرهم. وتجيز الفقرة 3 الإفضاء إلى أشخاص آخرين يشاركون في النشاط المهني متى كان ذلك ضروريًا للاستفادة من خدماتهم، وتقرر الفقرة 4 المسؤولية إذا لم يحرص المهني على إلزام هذا الشخص بالسرية. لذلك قد يشمل ذلك مزوّدي تقنية المعلومات والذكاء الاصطناعي الخارجيين إذا أُلزموا على النحو الواجب؛ وهل تجتاز خدمة سحابية بعينها هذا الاختبار مسألة قانونية. وتشغيل الوكيل في بنيتك التحتية يزيل هذه المسألة في خطوة النموذج، لكنه لا يزيل واجب السرية نفسه.',
+          '**المادة 203 من StGB.** تجرّم المادة 203 الفقرة 1 إفشاء أسرار العملاء أو المرضى دون إذن من أطباء ومحامين ووكلاء براءات وكتّاب عدل ومدققي حسابات ومستشاري ضرائب وغيرهم. وتجيز الفقرة 3 الإفضاء إلى أشخاص آخرين يشاركون في النشاط المهني متى كان ذلك ضروريًا للاستفادة من خدماتهم، وتقرر الفقرة 4 المسؤولية إذا لم يحرص المهني على إلزام شخص آخر مشارك بالسرية ثم أفشى هذا الشخص سرًا دون إذن. لذلك قد يشمل ذلك مزوّدي تقنية المعلومات والذكاء الاصطناعي الخارجيين إذا أُلزموا على النحو الواجب؛ وهل تجتاز خدمة سحابية بعينها هذا الاختبار مسألة قانونية. وتشغيل الوكيل في بنيتك التحتية يزيل هذه المسألة في خطوة النموذج، لكنه لا يزيل واجب السرية نفسه.',
           '**النمسا وسويسرا.** تتناول المادة 121 من StGB النمساوي، كما قُرئت على RIS في 22 ديسمبر 2026، الأسرار المتعلقة بحالة الشخص الصحية لدى المهن الصحية والإدارة الصحية، لا المحامين أو مدققي الحسابات. ولم يقرأ PromptQuorum الأحكام السويسرية ولا يدلي بتصريح بشأنها.',
           '**اتفاقية المنشأة: محتويات ممكنة.** غرض النظام والحقول المسجلة ومدة الاحتفاظ وحقوق المجلس في التقييم وإمكانية الإيقاف وإجراء التعديل والرقابة. هذه القائمة هي قائمة مراجعة PromptQuorum وليست شرطًا قانونيًا.',
           'للطبقة المشتركة من ضبط الوصول والتدقيق، راجع [RAG محلي للبيانات التجارية الخاصة](/ar/power-local-llm/local-rag-for-private-business-data).',
@@ -3719,7 +3720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'هل شركتي مزوّد أم جهة نشر إذا بنت وكيلها من مكونات مفتوحة؟',
             a:
-              'يحتاج ذلك إلى تقييم. تعرّف المادة 3 البند 3 المزوّد بأنه من يطوّر نظام ذكاء اصطناعي أو يكلّف بتطويره ويضعه في الخدمة باسمه أو علامته التجارية، وتُدخل المادة 3 البند 11 في وضع الخدمة التوريد للاستخدام الذاتي في الاتحاد. وتجعل المادة 25 الفقرة 1 البند ج جهة النشر مزوّدًا لنظام عالي المخاطر إذا غيّرت الغرض المقصود لنظام غير عالي المخاطر بحيث يصبح كذلك. استشر مختصًا قانونيًا قبل الاعتماد على افتراض «جهة نشر فقط».',
+              'يحتاج ذلك إلى تقييم. تعرّف المادة 3 البند 3 المزوّد بأنه من يطوّر نظام ذكاء اصطناعي أو يكلّف بتطويره ويطرحه في السوق أو يضعه في الخدمة باسمه أو علامته التجارية، وتُدخل المادة 3 البند 11 في وضع الخدمة التوريد للاستخدام الذاتي في الاتحاد. وتجعل المادة 25 الفقرة 1 البند ج جهة النشر مزوّدًا لنظام عالي المخاطر إذا غيّرت الغرض المقصود لنظام غير عالي المخاطر بحيث يصبح كذلك. استشر مختصًا قانونيًا قبل الاعتماد على افتراض «جهة نشر فقط».',
           },
           {
             q: 'هل أحتاج إلى تقييم أثر لوكيل فرز البريد؟',
@@ -3765,9 +3766,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-22',
-    last_full_refresh: '2026-12-22',
-    next_refresh_due: '2027-06-22',
+    dateModified: '2026-12-23',
+    last_full_refresh: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     heroImage:
@@ -3816,7 +3817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '독일에서는 근로자의 행동이나 성과를 감시할 수 있는 시스템에 대해 BetrVG 제87조 제1항 제6호가 사업장협의회에 공동결정권을 줄 수 있습니다. §203 StGB는 일부 직업이 고객의 비밀을 누설한 경우의 형사책임을 정합니다.',
           'PromptQuorum은 2026년 12월 22일에 1차 문서를 읽었습니다. 읽지 못한 출처는 본문에 명시합니다.',
         ],
-        updatedDate: '2026-12-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -3893,7 +3894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**아키텍처:** Ollama 또는 vLLM, 도구 호출 모델, 에이전트 실행 환경, 감사 로그, RAG 저장소. 모두 컨트롤러 인프라 안에 둡니다.',
           '**다루는 워크플로:** 문서 접수, 이메일 분류, 회의 요약, 컴플라이언스 보고서, 송장 처리.',
-          '**EUR-Lex에서 읽은 AI 규정 적용일:** 제5조와 제I장·제II장은 2025년 2월 2일부터, 부속서 III의 고위험 규정은 2027년 12월 2일부터, 부속서 I은 2028년 8월 2일부터(규정(EU) 2026/1744로 개정된 제113조).',
+          '**EUR-Lex에서 읽은 AI 규정 적용일:** 제5조와 제I장·제II장은 2025년 2월 2일부터(새 호는 2026년 12월 2일부터), 부속서 III의 고위험 규정은 2027년 12월 2일부터, 부속서 I은 2028년 8월 2일부터(규정(EU) 2026/1744로 개정된 제113조).',
           '**PromptQuorum이 5개 템플릿을 읽는 방식:** 어느 것도 단독으로는 부속서 III에 열거되지 않습니다. 자연인의 채용, 성과 모니터링, 신용 평가에 쓰이면 각 템플릿은 부속서 III의 용도가 됩니다.',
           '**DPIA:** GDPR 제35조 제1항은 높은 위험을 초래할 가능성이 큰 처리에 이를 요구합니다. 제35조 제4항은 감독기관의 목록 공표를 허용합니다. AI 규정 제26조 제9항은 고위험 시스템에 대해 둘을 연결합니다.',
           '**로그 보관:** AI 규정 제26조 제6항은 배포자의 통제 아래 있는 고위험 시스템 로그를 달리 정하지 않는 한 최소 6개월 보관하도록 정합니다. 개인 데이터가 든 로그에는 GDPR의 보관 기간 제한(제5조 제1항 e호)이 적용됩니다.',
@@ -3964,13 +3965,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**EU AI 규정(규정(EU) 2024/1689)은 모델이 어디서 실행되는지가 아니라 용도로 규율합니다.** PromptQuorum은 2026년 12월 22일에 EUR-Lex에서 이 규정과 규정(EU) 2026/1744의 관보 본문을 읽었습니다. 정보 제공이며 법률 자문이 아닙니다.',
         items: [
-          '**규정(EU) 2026/1744 이후의 적용일.** 2026년 7월 8일 서명, 2026년 7월 24일 공포, 공포 후 3일째 발효. 개정된 제113조: 제I장과 제II장은 2025년 2월 2일부터 적용됩니다(제5조의 새 ba호, bb호와 제1a항, 제1b항은 2026년 12월 2일부터). 제III장 제1절~제3절은 제6조 제2항과 부속서 III에 따라 고위험으로 분류된 시스템에 2027년 12월 2일부터, 제6조 제1항과 부속서 I에는 2028년 8월 2일부터 적용됩니다. 2026년 8월 2일 이전에 시장에 출시된 생성형 시스템의 제공자는 2026년 12월 2일까지 제50조 제2항을 충족해야 합니다.',
+          '**규정(EU) 2026/1744 이후의 적용일.** 2026년 7월 8일 서명, 2026년 7월 24일 공포, 공포 후 3일째 발효. 개정된 제113조: 제I장과 제II장은 2025년 2월 2일부터 적용됩니다(제5조의 새 ba호, bb호와 제1a항, 제1b항은 2026년 12월 2일부터). 제III장 제1절~제3절은 제6조 제2항과 부속서 III에 따라 고위험으로 분류된 시스템에 2027년 12월 2일부터, 제6조 제1항과 부속서 I에는 2028년 8월 2일부터 적용됩니다. 2026년 8월 2일 이전에 시장에 출시된 생성형 시스템의 제공자는 2026년 12월 2일까지 제50조 제2항을 충족해야 했습니다. 이 경과 기간은 끝났습니다.',
           '**제4조, AI 리터러시(개정).** 개정된 제4조 제1항은 대체로 AI 시스템의 제공자와 배포자가 AI 리터러시 개발을 지원하는 조치를 취한다고 정합니다. 원래 조문은 직원이 충분한 수준의 AI 리터러시를 갖추도록 \'최선의 범위에서 보장하는\' 조치를 요구했습니다.',
           '**금지 관행(제5조).** 의료나 안전상의 이유를 제외하고 직장과 교육기관에서 자연인의 감정을 추론하는 AI 시스템(제5조 제1항 f호)과 사회적 점수화(c호)가 포함됩니다. 용도를 평가할 때는 제5조 자체를 읽으십시오.',
           '**기업 팀과 관련될 수 있는 부속서 III의 용도.** 고용: 채용이나 선발, 근로 조건에 영향을 주는 결정, 행동이나 개인 특성에 따른 업무 배정, 해당 관계에서 사람의 성과와 행동의 모니터링과 평가를 목적으로 하는 AI 시스템(제4항). 필수 서비스: 자연인의 신용도 평가나 신용 점수 산정. 사기 탐지는 제외합니다(제5항 b호).',
           '**제6조 제3항의 예외.** 부속서 III의 시스템도 의사결정 결과에 실질적 영향을 주지 않는 등 중대한 피해 위험을 초래하지 않으면 고위험이 아닙니다. 예컨대 좁은 절차적 작업이나 준비 작업입니다. 자연인을 프로파일링하면 항상 고위험입니다. 예외에 의존하는 제공자는 평가를 문서화해야 합니다(제6조 제4항).',
           '**투명성(제50조).** 제공자는 자연인과 직접 상호작용하는 시스템을, 명백한 경우를 제외하고, 당사자가 알 수 있도록 설계해야 합니다(제1항). 공공의 이익에 관한 사안을 대중에게 알릴 목적으로 게시되는 텍스트의 배포자는, 사람의 검토나 편집 통제를 거치고 자연인이나 법인이 편집 책임을 지는 경우를 제외하고, 인공적으로 생성되었음을 공개해야 합니다(제4항). 직원이 검토하는 내부 초안은 다른 상황입니다. PromptQuorum은 제50조에서 이를 다루는 문장을 찾지 못했으며, 채택한 해석을 문서화할 것을 권합니다.',
-          '**제공자인가 배포자인가.** 제3조 제3호는 AI 시스템을 개발하거나 개발하게 하여 자신의 이름이나 상표로 사용에 들어가게 하는 자를 제공자로 정의하고, 제3조 제11호는 \'사용 개시\'에 \'연합 내 자체 사용\'을 위한 공급을 포함합니다. 개방형 구성 요소로 자체 에이전트를 조립해 내부에서 쓰는 조직은 배포자일 뿐이라고 가정하지 말고 자신의 역할을 평가받아야 합니다. 제25조 제1항 c호에 따라 배포자는 고위험이 아닌 시스템의 의도된 목적을 바꿔 고위험이 되게 하면 고위험 시스템의 제공자가 됩니다.',
+          '**제공자인가 배포자인가.** 제3조 제3호는 AI 시스템을 개발하거나 개발하게 하여 자신의 이름이나 상표로 시장에 출시하거나 사용에 들어가게 하는 자를 제공자로 정의하고, 제3조 제11호는 \'사용 개시\'에 \'연합 내 자체 사용\'을 위한 공급을 포함합니다. 개방형 구성 요소로 자체 에이전트를 조립해 내부에서 쓰는 조직은 배포자일 뿐이라고 가정하지 말고 자신의 역할을 평가받아야 합니다. 제25조 제1항 c호에 따라 배포자는 고위험이 아닌 시스템의 의도된 목적을 바꿔 고위험이 되게 하면 고위험 시스템의 제공자가 됩니다.',
           '**고위험 시스템 배포자의 의무(제26조, 부속서 III은 2027년 12월 2일부터).** 유능한 사람에 의한 인간 감독, 모니터링, 배포자의 통제 아래 자동 생성된 로그의 최소 6개월 보관(제6항), 직장에서 사용하기 전에 근로자 대표와 영향을 받는 근로자에게 알리는 일(제7항), 해당하는 경우 DPIA에 제공자의 정보를 사용하는 일(제9항)이 포함됩니다.',
           '**기본권 영향평가(제27조).** 제6조 제2항의 고위험 시스템을 배포하기 전에, 제27조 제1항은 공법상 기관이거나 공공 서비스를 제공하는 민간 주체인 배포자와, 부속서 III 제5호 (b)목·(c)목 시스템(자연인의 신용도와 신용 점수, 생명·건강보험의 위험 평가와 가격 책정)의 배포자에게 기본권에 미치는 영향의 평가를 요구합니다. 부속서 III 제2호의 시스템은 제외됩니다. 규정(EU) 2026/1744로 대체된 제27조 제4항은 GDPR 제35조의 DPIA를 상호 참조하거나 그 관련 부분을 포함하는 것을 허용합니다. PromptQuorum은 2026년 12월 22일에 EUR-Lex에서 제27조와 대체된 항을 읽었으며, 제27조를 부속서 III 시스템에 2027년 12월 2일부터 적용되는 제III장 규정의 일부로 읽습니다. 특정 조직이 제27조의 적용을 받는지는 법적 문제입니다.',
           '**오픈 소스에 관한 참고.** 제2조 제12항은 자유 오픈 소스 라이선스로 공개된 AI 시스템에는, 고위험 시스템으로 출시·사용되거나 제5조 또는 제50조에 해당하는 경우를 제외하고, 이 규정이 적용되지 않는다고 합니다. 특정 라이선스가 이에 해당하는지는 그 라이선스에 관한 법적 문제입니다.',
@@ -4005,7 +4006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**모델과 개인 데이터.** 유럽데이터보호이사회는 2024년 12월 18일에 의견 28/2024 \'AI 모델 맥락에서의 개인 데이터 처리에 관한 일정한 데이터 보호 측면에 관하여\'(영어 제목: on certain data protection aspects related to the processing of personal data in the context of AI models)를 채택했습니다. PromptQuorum이 읽은 것은 제목과 날짜뿐이며 결론은 읽지 않았습니다. 모델 학습 데이터의 출처를 평가할 때는 직접 읽으십시오.',
           '**업종별 규정.** 금융 기관과 NIS2 대상 부문의 사업자에게는 예컨대 [규정(EU) 2022/2554(DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng)와 [지침(EU) 2022/2555(NIS2)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng)에 따른 추가 ICT 위험 의무가 있을 수 있습니다. PromptQuorum은 이 페이지를 위해 이 법령들을 읽지 않았습니다.',
           '**한국 기업을 위한 참고.** 한국에서 개인정보를 처리하는 경우 개인정보 보호법과 개인정보보호위원회([PIPC](https://www.pipc.go.kr))의 감독이 별도로 적용될 수 있고, AI 기본법도 확인 대상일 수 있습니다. PromptQuorum은 이 페이지를 위해 이를 분석하지 않았으며, 여기에 적은 의무는 GDPR을 가리킵니다.',
-          '**개인정보보호위원회의 AI 에이전트 가이드라인 예고.** [뉴시스](https://www.newsis.com/view/NISX20261207_0003898871)는 2026년 12월 7일 보도에서, 개인정보보호위원회 위원장이 AI 에이전트의 개인정보 보호 가이드라인을 2026년 12월 중 공개할 계획이며, 에이전트는 맡은 일에 필요한 최소한의 개인정보에만 접근해야 한다고 말했다고 전했습니다. PromptQuorum이 2026년 12월 22일에 읽은 것은 이 보도뿐이며, 가이드라인 본문은 읽지 않았고 공개 여부도 확인하지 못했습니다. 공개되면 개인정보보호위원회의 원문을 직접 확인하십시오.',
+          '**개인정보보호위원회의 AI 에이전트 가이드라인 예고.** [뉴시스](https://www.newsis.com/view/NISX20261207_0003898871)는 2026년 12월 7일 보도에서, 개인정보보호위원회 위원장이 AI 에이전트의 개인정보 보호 가이드라인을 2026년 12월 중 공개할 계획이며, 예약·주문 대행 같은 업무에서는 에이전트가 그 일에 필요한 최소한의 개인정보에만 접근해야 한다고 말했다고 전했습니다. PromptQuorum이 2026년 12월 22일에 읽은 것은 이 보도뿐이며, 가이드라인 본문은 읽지 않았고 공개 여부도 확인하지 못했습니다. 공개되면 개인정보보호위원회의 원문을 직접 확인하십시오.',
           '데이터 측 아키텍처는 [비공개 업무 데이터를 위한 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data)를 참고하십시오.',
         ],
         snippetBlocks: [
@@ -4037,7 +4038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**공동결정, BetrVG 제87조 제1항 제6호.** 사업장협의회는 \'근로자의 행동이나 성과를 감시하기 위해 정해진 기술 장치의 도입과 사용\'에 공동결정권을 가집니다. 연방노동법원은 2024년 7월 16일 결정(1 ABR 16/23)에서, 근로자의 행동이나 성과 정보를 수집하기에 객관적으로 적합한 장치는 감시를 위해 \'정해진\' 것으로 보았습니다. 사용자의 의도는 결정적이지 않습니다. 특정 에이전트가 해당하는지는 무엇을 기록하는지와 데이터가 얼마나 식별 가능한지에 달려 있습니다.',
           '**AI에 관한 정보 제공과 협의, BetrVG 제90조 제1항 제3호.** 사용자는 작업 절차와 작업 흐름의 계획에 대해 \'인공지능의 사용을 포함하여\' 사업장협의회에 적시에 정보를 제공해야 합니다. BetrVG 제80조 제3항에 따라 협의회가 인공지능의 도입이나 사용을 평가해야 할 때는 전문가의 활용이 필요한 것으로 봅니다. 제95조 제2a항은 선발 지침 규칙을 AI가 사용되는 경우에도 확장합니다.',
           '**실무상의 결과.** 시스템을 고르기 전에 협의회를 참여시키고, 로그 범위와 보관을 사업장 협정(Betriebsvereinbarung)으로 정하고 기술 문서와 함께 보관하십시오. 프롬프트 문구를 이름이 알려진 근로자와 연결하는 로그가 가장 유력한 계기입니다. PromptQuorum은 협정이 없을 때 AI 도입에 미치는 효과에 관한 공표된 결정을 찾지 못했고, 그에 관해 진술하지 않습니다.',
-          '**§203 StGB.** 제203조 제1항은 의사, 변호사, 변리사, 공증인, 회계감사인, 세무사 등이 의뢰인이나 환자의 비밀을 무단으로 누설하는 것을 범죄로 정합니다. 제203조 제3항은 직업 활동에 협력하는 그 밖의 자에게 그 역무를 이용하는 데 필요한 범위에서 공개하는 것을 허용하고, 제4항은 전문직이 그 자에게 비밀유지 의무를 부과하도록 하지 않은 경우의 책임을 정합니다. 따라서 외부 IT·AI 서비스 제공자도 적절히 의무가 부과되었다면 포함될 수 있습니다. 특정 클라우드 서비스가 이 요건을 충족하는지는 법적 문제입니다. 에이전트를 자체 인프라에서 실행하면 모델 단계에서는 그 문제가 없어지지만, 비밀유지 의무 자체가 없어지지는 않습니다.',
+          '**§203 StGB.** 제203조 제1항은 의사, 변호사, 변리사, 공증인, 회계감사인, 세무사 등이 의뢰인이나 환자의 비밀을 무단으로 누설하는 것을 범죄로 정합니다. 제203조 제3항은 직업 활동에 협력하는 그 밖의 자에게 그 역무를 이용하는 데 필요한 범위에서 공개하는 것을 허용하고, 제4항은 전문직이, 이후 비밀을 무단으로 누설한 그 밖의 협력자에게 비밀유지 의무를 부과하도록 하지 않은 경우의 책임을 정합니다. 따라서 외부 IT·AI 서비스 제공자도 적절히 의무가 부과되었다면 포함될 수 있습니다. 특정 클라우드 서비스가 이 요건을 충족하는지는 법적 문제입니다. 에이전트를 자체 인프라에서 실행하면 모델 단계에서는 그 문제가 없어지지만, 비밀유지 의무 자체가 없어지지는 않습니다.',
           '**오스트리아와 스위스.** RIS에서 2026년 12월 22일에 읽은 오스트리아 §121 StGB는 보건 직업과 보건 행정이 보유한 개인의 건강 상태에 관한 비밀을 다루며, 변호사나 회계감사인은 대상이 아닙니다. PromptQuorum은 스위스 규정을 읽지 않았고 그에 관해 진술하지 않습니다.',
           '**사업장 협정에 담을 수 있는 내용.** 시스템의 목적, 기록하는 항목, 보관 기간, 협의회의 평가권, 중단 가능 여부, 변경 시 절차, 통제. 이 목록은 PromptQuorum의 체크리스트이며 법적 요건이 아닙니다.',
           '접근 통제와 감사의 공통 계층은 [비공개 업무 데이터를 위한 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data)를 참고하십시오.',
@@ -4187,7 +4188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '개방형 구성 요소로 자체 에이전트를 만들면 제공자입니까, 배포자입니까?',
             a:
-              '평가가 필요합니다. 제3조 제3호는 AI 시스템을 개발하거나 개발하게 하여 자신의 이름이나 상표로 사용에 들어가게 하는 자를 제공자로 정의하고, 제3조 제11호는 사용 개시에 연합 내 자체 사용을 위한 공급을 포함합니다. 제25조 제1항 c호는 배포자가 고위험이 아닌 시스템의 의도된 목적을 바꿔 고위험이 되게 하면 고위험 시스템의 제공자가 된다고 정합니다. \'배포자일 뿐\'이라는 가정에 의존하기 전에 법률 전문가와 상의하십시오.',
+              '평가가 필요합니다. 제3조 제3호는 AI 시스템을 개발하거나 개발하게 하여 자신의 이름이나 상표로 시장에 출시하거나 사용에 들어가게 하는 자를 제공자로 정의하고, 제3조 제11호는 사용 개시에 연합 내 자체 사용을 위한 공급을 포함합니다. 제25조 제1항 c호는 배포자가 고위험이 아닌 시스템의 의도된 목적을 바꿔 고위험이 되게 하면 고위험 시스템의 제공자가 된다고 정합니다. \'배포자일 뿐\'이라는 가정에 의존하기 전에 법률 전문가와 상의하십시오.',
           },
           {
             q: '이메일 분류 에이전트에 DPIA가 필요합니까?',
