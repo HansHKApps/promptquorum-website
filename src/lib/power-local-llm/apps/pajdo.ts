@@ -1,9 +1,11 @@
-// Local AI App Directory — Pajdo: Health & Fitness Buddy (layer: mobile / iOS, on-device health companion)
+// Local AI App Directory — Pajdo (layer: mobile / iOS, on-device health companion; renamed on the US App Store to "Fitness & Habit Tracker: Pajdo" in 1.5.1, 2026-11-14)
 // Added 2026-10-26 after the developer (Josip Markovic, also the maker of Castmates and Lyonesse) replied to outreach: "you can add both".
-// Verified 2026-10-26 against: the App Store listing and iTunes lookup record (id6811650058: seller JOSIP MARKOVIC, copyright
-// "Markovic Software", v1.3.3 released 2026-10-25, first release 2026-10-13, iOS/iPadOS 26.0+, free with in-app purchases),
+// Read 2026-12-22 against: the App Store listing, version history and iTunes lookup record (id6811650058: seller JOSIP MARKOVIC, copyright
+// "Markovic Software", v1.7 released 2026-12-06, first release 2026-10-13, iOS/iPadOS/watchOS 26.0+, 109.7 MB, free with in-app purchases),
 // the product site get-pajdo.app (features, plans, AI and privacy claims, 17 languages), its press page (Markovic Software, Croatia) and
-// its privacy policy (updated 2026-10-25: operator Markovic Software, obrt za usluge; Mixpanel with consent, EU storage; RevenueCat for purchase status).
+// its privacy policy (dated 2026-10-29: operator Markovic Software, obrt za usluge; Mixpanel with consent, EU storage; RevenueCat for purchase status).
+// HQ flag: the press page says "Made by: Markovic Software, Croatia" and the policy names Croatia's authority AZOP, so hqCountry is set to HR (owner rule 2026-11-15).
+// Not stale: last upstream update 2026-12-06 is 16 days before the 2026-12-22 read; the stale warning stays off.
 // The AI that answers questions is stated to be Apple Intelligence on the device; the site names no other model. No public source repository, so
 // licence is recorded as closed source and `engine` as builtin (the model is Apple's system model, not shipped by the app).
 // 2026-10-26: Josip Markovic reviewed the finished review by email and supplied a maker note, so `founder` + `founderReviewedDate` are set.
@@ -12,7 +14,7 @@ import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
   slug: 'pajdo',
-  name: 'Pajdo: Health & Fitness Buddy',
+  name: 'Pajdo',
   categories: ['health-wellness'], // own niche: no other app in the directory reads health data, so it is not filed under personal assistants,
   interfaces: ['mobile'],
   locality: 'local', // developer states health data, the math and the question answering stay on the iPhone (Apple Intelligence); no account, no cloud AI service
@@ -20,7 +22,7 @@ export const app: ToolRecord = {
   worksWith: ['Apple Intelligence', 'Apple Health'],
   engine: 'builtin', // answers come from Apple's on-device Apple Intelligence model; without it the app falls back to prewritten replies (website)
   license: 'Closed source',
-  price: 'freemium', // free tier (all eight moods, 5 questions/week); Pro monthly $7.99, yearly $39.99, lifetime $69.99 (US store, 2026-10-26)
+  price: 'freemium', // free tier (all eight moods, 5 questions/week); Pro monthly $7.99, yearly $39.99, lifetime $69.99 (US store, read 2026-12-22, unchanged since 2026-10-26)
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: false }, // needs a device that supports Apple Intelligence for AI answers; no RAM figure stated
   stars: null,
   addedDate: '2026-10-26',
@@ -28,11 +30,11 @@ export const app: ToolRecord = {
   uses: ['phone', 'chat'],
   url: 'get-pajdo.app',
   storeLinks: {
-    appStore: 'https://apps.apple.com/us/app/pajdo-health-fitness-buddy/id6811650058',
+    appStore: 'https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058',
     web: 'https://get-pajdo.app',
   },
   installEffort: 'installer',
-  installEvidence: 'App Store listing id6811650058 (free, iOS/iPadOS 26.0+, 91.8 MB, plus Apple Watch app), read 2026-10-26',
+  installEvidence: 'App Store listing id6811650058 (free, iOS/iPadOS/watchOS 26.0+, 109.7 MB, plus Apple Watch app), read 2026-12-22',
   tagline: {
     en: 'Apple Health companion for iPhone and Apple Watch that answers questions about your sleep and heart data with Apple Intelligence on the device',
     de: 'Apple-Health-Begleiter für iPhone und Apple Watch, der Fragen zu Schlaf- und Herzdaten mit Apple Intelligence direkt auf dem Gerät beantwortet',
@@ -47,14 +49,16 @@ export const app: ToolRecord = {
   // No `compare` block: Other & Niche has no comparison segment (nothing to compare it with). On-device answers (Apple Intelligence) are stated in the review.
   reviewSlug: 'pajdo-review',
   pqReview: {
-    date: '2026-10-26',
-    version: '1.3.3',
-    versionSourceUrl: 'https://apps.apple.com/us/app/pajdo-health-fitness-buddy/id6811650058',
+    date: '2026-12-22',
+    version: '1.7',
+    versionSourceUrl: 'https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058',
   },
-  verdict: 'Best for iPhone and Apple Watch owners who want Apple Health data explained in plain language with the questions answered on the device; limited by being closed source and only two weeks old, needing iOS 26, and by AI answers that depend on Apple Intelligence support.',
-  lastVerifiedDate: '2026-10-26',
-  lastUpstreamUpdate: '2026-10-25', // App Store version 1.3.3, currentVersionReleaseDate 2026-10-25T21:29:00Z via iTunes lookup, read 2026-10-26
-  lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/pajdo-health-fitness-buddy/id6811650058',
+  verdict: 'Best for iPhone and Apple Watch owners who want Apple Health data explained in plain language with the questions answered on the device; limited by being closed source and young (first released 13 October 2026), unrated on the App Store pages read on 22 December 2026, needing iOS 26, and by AI answers that depend on Apple Intelligence support.',
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-06', // App Store version 1.7, released 2026-12-06 per the US version history and iTunes lookup, read 2026-12-22
+  lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058',
+  hqCountry: 'HR', // "Made by: Markovic Software, Croatia" (press page); the privacy policy names Croatia's data protection authority AZOP
+  hqCountrySource: 'https://get-pajdo.app/press/',
   founderReviewedDate: '2026-10-26', // Josip Markovic (developer) reviewed the finished review draft and supplied corrections plus a maker note by email on 2026-10-26; drives the Founder-reviewed banner + star
   founder: {
     who: {
