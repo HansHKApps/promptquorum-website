@@ -125747,5 +125747,35 @@
       "period": "28d 2026-11-25..2026-12-22 (EN pos only; all 9 locale URLs summed impressions)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "90558e6b-89de-4228-9b19-3bbc3eec2c6a",
+    "slug": "/prompt-bites/best-local-llm-customer-support-chatbot",
+    "date": "2026-12-22T11:14:39.102Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Best Local LLM for Customer Support Chatbot | Prompt Bites",
+        "new": "Best Local LLM for Customer Support Chatbot 2026"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Pick a local LLM for a customer support chatbot: why consistent instruction-following beats parameter count, how to test candidates, and common mistakes.",
+        "new": "Pick a local LLM for a customer support chatbot: consistent instruction-following first, four Apache 2.0 models to test, tools, GDPR and AI Act basics."
+      }
+    ],
+    "reason": "Batch-3 full refresh: data-free meta (no usable GSC queries), year in seoTitle, four-model shortlist, tools, GDPR/AI Act section",
+    "queries": [
+      "로컬 llm 챗봇",
+      "local llm customer support chatbot"
+    ],
+    "baseline": {
+      "position": 29.4,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "EN 28d 2026-11-25..2026-12-22; 90d 2026-09-24..2026-12-22 (5 query rows, all locales)"
+    },
+    "deployedAt": null
   }
 ]
