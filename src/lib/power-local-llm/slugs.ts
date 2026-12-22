@@ -534,6 +534,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'weesper-neon-flow-review':               'weesper-neon-flow-review',
   'whispy-review':                          'whispy-review',
   'pixafind-review':                        'pixafind-review',
+  'refto-review': 'refto-review',
   'rin-chat-review':                        'rin-chat-review',
   'sablate-review':                         'sablate-review',
   'cocoindex-review':                       'cocoindex-review',

@@ -304,6 +304,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'weesper-neon-flow':                       'weesper-neon-flow',
   'whispy':                                  'whispy',
   'pixafind':                                'pixafind',
+  'refto': 'refto',
   'rin-chat':                                'rin-chat',
   'sablate':                                 'sablate',
   'cocoindex':                               'cocoindex',
