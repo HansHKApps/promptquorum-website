@@ -897,7 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'similar-names',
         title: 'Apps con nombres parecidos',
         content: [
-          '**Otras varias apps de App Store llevan «LocalMind» en el nombre, y esta reseña trata solo «LocalMindAI - IA en el móvil» de HIROTAKA SAKAIDA.** La tabla enumera algunas de las fichas que devolvió una búsqueda en la App Store de EE. UU. el 22 de diciembre de 2026; PromptQuorum no ha probado ninguna.',
+          '**Varias otras apps de App Store llevan «LocalMind» en el nombre, y esta reseña trata solo «LocalMindAI - IA en el móvil» de HIROTAKA SAKAIDA.** La tabla enumera algunas de las fichas que devolvió una búsqueda en la App Store de EE. UU. el 22 de diciembre de 2026; PromptQuorum no ha probado ninguna.',
         ],
         columns: ['App', 'Desarrollador', 'Relación'],
         rows: [
@@ -1004,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone', 'iPad'],
     leadAnswerBlock:
-      '**LocalMindAI (version 1.2.0, sortie le 31 octobre 2026) est une application gratuite de compagnon pour iPhone et iPad qui, selon son développeur, exécute chat, mémoire et lecture de documents sur l\'appareil.** PromptQuorum ne l\'a pas testée ; ce test s\'appuie sur les pages du développeur.',
+      '**LocalMindAI (version 1.2.0, sortie le 31 octobre 2026) est une application gratuite de compagnon pour iPhone et iPad qui, selon son développeur, exécute chat, mémoire et lecture de documents sur l\'appareil.** PromptQuorum ne l\'a pas testée ; cet avis s\'appuie sur les pages du développeur.',
     quickAnswerTop: {
       fr: {
         question: 'LocalMindAI fonctionne-t-elle vraiment sur l\'appareil ?',
