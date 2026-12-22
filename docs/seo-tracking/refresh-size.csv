@@ -1449,5 +1449,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/power-local-llm/sablate-review,3043,3827,1004,220,33.0,7.2,2,bcf45ee83,3e9ac0665
 2026-12-22,batch3,/prompt-bites/speculative-decoding-explained,1409,3641,2397,165,170.1,11.7,1,753edf16a,75ca75c4f
 2026-12-22,batch3,/prompt-bites/ollama-vs-vllm-vs-tgi,1592,2527,1003,68,63.0,4.3,1,14da26455,589db5ca7
+2026-12-22,batch3,https://www.promptquorum.com/smart-home/private-smart-home-gdpr,1868,2814,1337,391,71.6,20.9,1,29105257c,34ac243d4
+2026-12-22,batch3,/smart-home/private-smart-home-gdpr,1868,2814,1337,391,71.6,20.9,1,29105257c,5fad79879
 2026-12-22,batch3,/prompt-bites/best-local-llm-customer-support-chatbot,1192,2860,1736,68,145.6,5.7,1,4bc0849d5,e646531ec
 2026-12-22,batch3,/power-local-llm/mlxhub-review,3482,4376,1335,441,38.3,12.7,1,2f73518c6,83884a2be

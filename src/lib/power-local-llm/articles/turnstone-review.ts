@@ -203,6 +203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "details": {
         "id": "ai-and-limits",
+        "title": "AI and Limits",
         "content": [
           "**Turnstone's local-model routes are Ollama and OpenAI-compatible endpoints; the other providers listed are cloud accounts or API keys.** The facts page describes Ollama as local models on your computer that also work offline."
         ],
@@ -531,6 +532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "details": {
         "id": "ai-and-limits",
+        "title": "KI und Grenzen",
         "content": [
           "**Lokale Modelle laufen bei Turnstone über Ollama und OpenAI-kompatible Endpunkte; die übrigen genannten Anbieter sind Cloud-Konten oder API-Schlüssel.** Die Faktenseite beschreibt Ollama als lokale Modelle auf Ihrem Rechner, die auch offline funktionieren."
         ],
@@ -859,6 +861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "details": {
         "id": "ai-and-limits",
+        "title": "IA y límites",
         "content": [
           "**Las rutas de modelos locales de Turnstone son Ollama y los endpoints compatibles con OpenAI; los demás proveedores listados son cuentas en la nube o claves de API.** La página de datos describe Ollama como modelos locales en tu equipo que también funcionan sin conexión."
         ],
@@ -1187,6 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "details": {
         "id": "ai-and-limits",
+        "title": "IA et limites",
         "content": [
           "**Pour les modèles locaux, Turnstone passe par Ollama et les points d’accès compatibles OpenAI ; les autres fournisseurs listés sont des comptes cloud ou des clés d’API.** La page de faits décrit Ollama comme des modèles locaux sur votre ordinateur qui fonctionnent aussi hors ligne."
         ],
@@ -1515,6 +1519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "details": {
         "id": "ai-and-limits",
+        "title": "AIと制約",
         "content": [
           "**Turnstoneでローカルモデルを使う経路は、OllamaとOpenAI互換のエンドポイントです。ほかの対応プロバイダーはクラウドのアカウントかAPIキーです。**ファクトページは、Ollamaを「自分のPC上のローカルモデルで、オフラインでも動く」ものとして説明しています。"
         ],
@@ -1843,6 +1848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "details": {
         "id": "ai-and-limits",
+        "title": "AI 与限制",
         "content": [
           "**Turnstone 的本地模型途径是 Ollama 和兼容 OpenAI 的端点；列出的其他服务商都是云端账号或 API 密钥。**事实页面把 Ollama 描述为你电脑上的本地模型，离线也能工作。"
         ],
@@ -2171,6 +2177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "details": {
         "id": "ai-and-limits",
+        "title": "IA e limites",
         "content": [
           "**Os caminhos de modelos locais do Turnstone são o Ollama e endpoints compatíveis com a OpenAI; os demais provedores listados são contas na nuvem ou chaves de API.** A página de fatos descreve o Ollama como modelos locais no seu computador que também funcionam offline."
         ],
@@ -2499,6 +2506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "details": {
         "id": "ai-and-limits",
+        "title": "الذكاء الاصطناعي والحدود",
         "content": [
           "**مسارات النماذج المحلية في Turnstone هي Ollama ونقاط الوصول المتوافقة مع OpenAI؛ أما بقية المزوّدين المدرجين فهم حسابات سحابية أو مفاتيح API.** تصف صفحة الحقائق Ollama بأنه نماذج محلية على حاسوبك تعمل أيضًا دون اتصال."
         ],
@@ -2827,6 +2835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "details": {
         "id": "ai-and-limits",
+        "title": "AI와 한계",
         "content": [
           "**Turnstone에서 로컬 모델을 쓰는 경로는 Ollama와 OpenAI 호환 엔드포인트이며, 나머지 제공자는 클라우드 계정이나 API 키입니다.** 사실 페이지는 Ollama를 내 컴퓨터의 로컬 모델이며 오프라인에서도 동작한다고 설명합니다."
         ],

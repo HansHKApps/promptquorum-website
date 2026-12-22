@@ -2184,10 +2184,30 @@
     "urlSlug": "local-by-base-compute-review",
     "url": "/power-local-llm/local-by-base-compute-review"
   },
+  "apfel": {
+    "cluster": "power-local-llm",
+    "urlSlug": "apfel-review",
+    "url": "/power-local-llm/apfel-review"
+  },
   "docmost": {
     "cluster": "power-local-llm",
     "urlSlug": "docmost-review",
     "url": "/power-local-llm/docmost-review"
+  },
+  "mercury-cli": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mercury-cli-review",
+    "url": "/power-local-llm/mercury-cli-review"
+  },
+  "localbrief": {
+    "cluster": "power-local-llm",
+    "urlSlug": "localbrief-review",
+    "url": "/power-local-llm/localbrief-review"
+  },
+  "vegaflow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vegaflow-review",
+    "url": "/power-local-llm/vegaflow-review"
   },
   "localdive": {
     "cluster": "power-local-llm",
