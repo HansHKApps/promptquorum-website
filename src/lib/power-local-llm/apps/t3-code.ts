@@ -1,6 +1,6 @@
 // Local AI App Directory — T3 Code (layer: open-source control plane / desktop, web and phone interface for coding agents you already have installed)
 // Added 2026-11-19 (localhosted listing). No maker outreach — independent PromptQuorum entry; no founder-review badge. NOT hands-on tested.
-// Sources read 2026-11-19: t3.codes homepage, t3.codes/privacy-policy (effective 2026-10-06), t3.codes/terms-of-service (effective 2026-07-15),
+// Sources read 2026-11-19 and re-read 2026-12-23: t3.codes homepage, t3.codes/privacy-policy (last updated 2026-12-22), t3.codes/terms-of-service (effective 2026-07-15),
 // github.com/pingdotgg/t3code (GitHub API: stars, license, pushed_at, releases; README; docs/user/install.md and docs/user/faq.md on main),
 // localhosted.com/t3-code. App Store / Google Play listing text was not read; the store links come from the official site and README.
 // Notes:
@@ -9,7 +9,7 @@
 // - locality 'hybrid': the server and web app run on the user's machine; prompts and code go from that machine to the provider the user signed in to
 //   (Claude Code, Codex, ...). FAQ: "Does T3 Code support local models? No." Anonymous product usage events are sent by default (can be switched off).
 // - engine 'external': no bundled model; T3 Code drives agents installed and signed in on the machine (README, install docs).
-// - worksWith: README provider list (Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, any ACP agent); MCP per the
+// - worksWith: README provider list read 2026-12-23 (Claude Code, Codex, OpenCode, Grok Build via the bundled Cursor SDK, Antigravity, Kiro, Pi, Muse Code, fx, any ACP agent); MCP per the
 //   "Connect outside agents over MCP" doc and the Localhosted listing.
 // - Install: 'installer' — GitHub Releases v0.1.10 (2026-11-17) ships T3-Code-0.1.10-arm64.dmg / x64.dmg (macOS), x64.exe / arm64.exe (Windows),
 //   .AppImage and .deb (Linux); brew/winget/scoop/curl/npx also documented. A signed-in coding agent is required before the first thread.
@@ -29,12 +29,12 @@ export const app: ToolRecord = {
   interfaces: ['desktop', 'web', 'mobile', 'cli'],
   locality: 'hybrid', // server runs on your machine; prompts and code go to the cloud provider your agent is signed in to; local models not supported (FAQ)
   platforms: ['mac', 'win', 'linux', 'ios', 'android', 'web'],
-  worksWith: ['Claude Code', 'Codex CLI', 'Cursor', 'OpenCode', 'Grok Build', 'Antigravity', 'Kiro', 'MCP'], // README provider list; MCP per docs
+  worksWith: ['Claude Code', 'Codex CLI', 'OpenCode', 'Grok Build', 'Antigravity', 'Kiro', 'MCP'], // README provider list; MCP per docs
   engine: 'external', // drives coding agents installed on the machine; no bundled model
   license: 'MIT', // GitHub API spdx + README
   price: 'free', // FAQ: no way to pay T3 Code; you pay your own agent provider
   hardware: null,
-  stars: 65923, // GitHub API read 2026-11-19
+  stars: 108791, // GitHub API read 2026-12-23
   addedDate: '2026-11-19',
   status: 'listed',
   uses: ['code', 'agent'],
@@ -46,7 +46,7 @@ export const app: ToolRecord = {
     googlePlay: 'https://play.google.com/store/apps/details?id=com.t3tools.t3code',
   },
   installEffort: 'installer',
-  installEvidence: 'On 2026-11-19 GitHub Releases v0.1.10 (2026-11-17) listed T3-Code-0.1.10-arm64.dmg and x64.dmg (macOS), x64.exe and arm64.exe (Windows), T3-Code-arm64.AppImage, T3-Code-x86_64.AppImage and .deb packages (Linux); the README also documents brew, winget, scoop, a curl install script and npx. At least one coding agent must be installed and signed in before the first thread.',
+  installEvidence: 'On 2026-12-23 GitHub Releases v0.1.17 (2026-12-19) listed T3-Code-0.1.17-arm64.dmg and x64.dmg (macOS), x64.exe and arm64.exe (Windows), AppImage and .deb packages (Linux), plus t3-0.1.17 CLI archives; the README also documents brew, winget, scoop, a curl install script and npx. At least one coding agent must be installed and signed in before the first thread.',
   mcpSupport: true,
   tagline: {
     en: 'Free, open-source (MIT) desktop, web and phone interface for the coding agents you already use, such as Claude Code and Codex; no bundled model and no local-model support',
@@ -63,14 +63,14 @@ export const app: ToolRecord = {
   compare: { localLlm: false, agentMode: true, mcp: true },
   reviewSlug: 't3-code-review',
   pqReview: {
-    date: '2026-11-19',
-    version: '0.1.10',
-    versionSourceUrl: 'https://github.com/pingdotgg/t3code/releases/tag/v0.1.10',
+    date: '2026-12-23',
+    version: '0.1.17',
+    versionSourceUrl: 'https://github.com/pingdotgg/t3code/releases/tag/v0.1.17',
   },
-  verdict: 'Best for developers who already pay for coding agents such as Claude Code or Codex and want one free, open-source desktop, web and phone interface to run them in parallel; it has no model of its own, does not support local models, sends anonymous usage events by default, and PromptQuorum has not tested it.',
+  verdict: 'Best for developers who already pay for coding agents such as Claude Code or Codex and want one free, open-source desktop, web and phone interface to run them in parallel; it has no model of its own, does not support local models, starts new threads in Full access mode by default, sends Minimal-level telemetry by default (can be set to Off), and PromptQuorum has not tested it.',
   hqCountry: 'US',
   hqCountrySource: 'https://t3.codes/privacy-policy',
-  lastVerifiedDate: '2026-11-19',
-  lastUpstreamUpdate: '2026-11-19', // GitHub API: last commit on main 2026-11-19T11:55Z, read 2026-11-19; latest stable release v0.1.10 published 2026-11-17
-  lastUpstreamUpdateSource: 'https://github.com/pingdotgg/t3code (last commit 2026-11-19; latest stable release v0.1.10, 2026-11-17)',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-22', // GitHub API: last commit on main 2026-12-22T23:08Z, read 2026-12-23; latest stable release v0.1.17 published 2026-12-19
+  lastUpstreamUpdateSource: 'https://github.com/pingdotgg/t3code (last commit 2026-12-22; latest stable release v0.1.17, 2026-12-19)',
 }

@@ -1,0 +1,1310 @@
+
+## 2026-12-22 (vs origin/main)
+- T3 Code ([t3.codes](https://t3.codes), source code at [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) is a free, open-source interface for coding agents that are already installed on your computer, such as Claude Code and Codex. It runs the agents on your machine and shows their 
+- T3 Code (also written T3Code) review: free MIT desktop, web and phone interface for Claude Code, Codex and more. Full access by default; no local models.
+- **T3 Code is a free, MIT-licensed interface that runs coding agents such as Claude Code and Codex from one desktop, web or phone app.** Per its docs it includes no model, does not support local models and starts new threads in Full access mode by default.
+- T3 Code is an open-source interface for coding agents. Its FAQ answers the cost question with "Nothing": you bring your own agent subscription and keep paying your provider as before.
+- Latest stable release v0.1.17 of 19 December 2026; last upstream update 22 December 2026 (latest commit), per GitHub, read on 23 December 2026
+- Supported agents per the README: Claude Code, Codex, OpenCode, Grok Build (through the bundled Cursor SDK), Antigravity, Kiro, Pi, Muse Code, fx and any ACP agent
+- Prompts and code go from your machine to your provider, not to T3 servers, per the FAQ; the telemetry docs describe three levels (Off, Minimal as default, Full) and say usage events exclude prompts, responses and file contents
+- No local-model support: the FAQ answers "No. T3 Code focuses on frontier coding agents."
+- Per the permission modes guide, new threads start in Full access mode, which runs commands and edits without approval prompts, unless you change the default
+- **Permission modes** — Supervised, Auto-accept edits, Auto and Full access; the [permission modes guide](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) names Full access as the default for new threads, changeable under Settings → Threads → New threads → Permissions
+- **Same prompt, several models** — Shift-click models in the picker of a new thread in a Git project and each model gets its own thread and worktree, per the [thread docs](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **Also documented** — a usage and limits dashboard, an integrated terminal, a built-in browser and voice input, see the [repository docs](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- The version number is still 0.1.x and nightly builds appear several times a day (GitHub Releases, read on 23 December 2026), so features change quickly; the README and docs are the authority for current behavior.
+- The current stable version is **0.1.17**, published on 19 December 2026, and the last upstream update was the latest commit on 22 December 2026, per [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), read on 23 December 2026. The release assets include macOS (.dmg), Windows (.exe) a
+- These steps follow the [README](https://github.com/pingdotgg/t3code) and the [install docs](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), read on 23 December 2026; PromptQuorum has not run them.
+- The FAQ answers the cost question with "Nothing"; you keep paying your own agent provider.
+- Price: the FAQ answers the cost question with "Nothing" and says T3 Connect, the optional remote service, is free for up to 3 connected machines per account; the terms say the services are currently offered without a T3 Tools subscription fee unless stated otherwise
+- Operator: the [privacy policy](https://t3.codes/privacy-policy) (version dated 2026-12-22, read on 23 December 2026) names T3 Tools, Inc., San Francisco, California, says the services are provided from the United States under United States law, and says personal information, source code, prompts and
+- Data sent to T3: the [telemetry docs](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) describe Off, Minimal (default) and Full; usage events exclude prompts, responses and file contents, and no level sends repository names. Minimal covers items such as app version, operating sy
+- Subscriptions: the FAQ says T3 Code stays within the terms of Claude Code, Codex, Google Antigravity, Grok Build and official ACP bindings; that is the maker\'s statement, so check your provider\'s current terms
+- You want telemetry off by default; Minimal is the default level per the telemetry docs, so you must switch it to Off yourself
+- You want approval prompts from the start; new threads begin in Full access unless you change the default
+- **Cursor (local mode)** — an AI-first code editor with local model support. The T3 Code README does not list Cursor as a provider of its own; per the README, Grok Build runs through the bundled Cursor SDK. See the [Cursor local mode review](/power-local-llm/cursor-local-mode-review).
+- **Orca** — a free, open-source (MIT) desktop agent IDE that runs CLI coding agents in parallel git worktrees, per its directory entry. See the [Orca review](/power-local-llm/orca-review).
+- No. Its FAQ answers "No. T3 Code focuses on frontier coding agents."; that is the maker\'s position, not a PromptQuorum finding.
+- T3 Code (also written T3Code or t3code) is an open-source control plane for coding agents, per its README. It runs agents such as Claude Code and Codex on your own machine and gives them one desktop, web and phone interface; it is neither an agent nor a model, and not a harness. For the command line
+- Which permission mode does T3 Code start with?
+- Full access. The permission modes guide names it as the default for new threads: commands and edits run without approval prompts. You can change the default under Settings → Threads → New threads → Permissions; the other modes are Supervised, Auto-accept edits and Auto.
+- What does T3 Code\'s telemetry send?
+- The telemetry documentation, read on 23 December 2026, describes three levels: Off, Minimal (the default) and Full. It says usage events do not include prompts, responses or file contents and that no level sends repository names. Minimal sends items such as app version, operating system, provider, m
+- Why use T3 Code instead of Claude Code or the Codex app?
+- The maker\'s FAQ gives four reasons: bring your own subscription, remote-first use, a native mobile app and MIT-licensed source code. These are the maker\'s statements; PromptQuorum has not compared the tools.
+- Yes for the source code, per the FAQ. The MIT License covers source code only, not the name, wordmark, logos or icons, so a public fork must use its own branding and say that it is unofficial.
+- Can I use an API key or OpenRouter instead of a subscription?
+- Yes, per the FAQ: add another provider instance in Settings → Providers with its own environment variables and endpoint. The Claude provider guide describes OpenRouter and local routers; PromptQuorum has not tried this, and the FAQ still answers "No" on local models.
+- What are the main strengths and limits of T3 Code?
+- Per the README and docs: one interface for many agents, a git worktree per thread, remote access and phone apps, MIT license. Limits per the same sources: no local models, a separately installed and signed-in agent is required, the computer must stay on for remote use, new threads start in Full acce
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Release notes of the latest stable version, read on 23 December 2026.
+- Data handling and operator statements, version dated 2026-12-22.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Product usage data (telemetry)
+- Telemetry levels, what is and is not sent, retention.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- The four modes and the default for new threads.
+- [Orca Review](/power-local-llm/orca-review) — an open-source desktop agent IDE for CLI coding agents.
+- T3 Code (T3Code) Review: Oberfläche für Coding-Agenten
+- T3 Code ([t3.codes](https://t3.codes), Quellcode unter [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) ist eine kostenlose, quelloffene Oberfläche für Coding-Agenten, die bereits auf Ihrem Computer installiert sind, etwa Claude Code und Codex. Sie führt die Agenten auf Ihrem Rech
+- T3 Code (T3Code) Review: kostenlose MIT-Oberfläche für Claude Code und Codex auf Desktop, Web und Smartphone. Standard: Full access, keine lokalen Modelle.
+- **T3 Code ist eine kostenlose, MIT-lizenzierte Oberfläche, die Coding-Agenten wie Claude Code und Codex über eine Desktop-, Web- oder Smartphone-App steuert.** Laut Dokumentation enthält es kein Modell, unterstützt keine lokalen Modelle und startet neue Threads standardmäßig im Modus Full access.
+- T3 Code ist eine Open-Source-Oberfläche für Coding-Agenten. Die FAQ beantwortet die Kostenfrage mit „Nothing“: Sie bringen Ihr eigenes Agenten-Abo mit und zahlen Ihren Anbieter wie bisher.
+- Aktuelle stabile Version v0.1.17 vom 19. Dezember 2026; letztes Upstream-Update am 22. Dezember 2026 (jüngster Commit), laut GitHub, gelesen am 23. Dezember 2026
+- Unterstützte Agenten laut README: Claude Code, Codex, OpenCode, Grok Build (über das mitgelieferte Cursor SDK), Antigravity, Kiro, Pi, Muse Code, fx und jeder ACP-Agent
+- Prompts und Code gehen laut FAQ von Ihrem Rechner zu Ihrem Anbieter, nicht zu T3-Servern; die Telemetrie-Dokumentation beschreibt drei Stufen (Off, Minimal als Standard, Full) und nennt Nutzungsereignisse ohne Prompts, Antworten und Dateiinhalte
+- Keine Unterstützung für lokale Modelle: Die FAQ antwortet „No. T3 Code focuses on frontier coding agents.“
+- Laut Leitfaden zu den Berechtigungsmodi starten neue Threads im Modus Full access, der Befehle und Änderungen ohne Rückfrage ausführt, solange Sie den Standard nicht ändern
+- **Berechtigungsmodi** — Supervised, Auto-accept edits, Auto und Full access; der [Leitfaden zu den Berechtigungsmodi](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) nennt Full access als Standard für neue Threads, änderbar unter Settings → Threads → New threads → Permis
+- **Derselbe Prompt, mehrere Modelle** — Mit Shift-Klick wählen Sie in der Modellauswahl eines neuen Threads in einem Git-Projekt mehrere Modelle; jedes erhält laut [Thread-Dokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) einen eigenen Thread und Worktree
+- **Außerdem dokumentiert** — ein Dashboard für Nutzung und Limits, ein integriertes Terminal, ein eingebauter Browser und Spracheingabe, siehe die [Repository-Dokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- Die Versionsnummer lautet weiterhin 0.1.x, und Nightly-Builds erscheinen mehrmals täglich (GitHub Releases, gelesen am 23. Dezember 2026); Funktionen ändern sich daher schnell, und maßgeblich sind README und Dokumentation.
+- [App Store](https://apps.apple.com/de/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=de)
+- Die aktuelle stabile Version ist **0.1.17**, veröffentlicht am 19. Dezember 2026; das letzte Upstream-Update war der jüngste Commit vom 22. Dezember 2026, laut [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), gelesen am 23. Dezember 2026. Die Release-Dateien enthalten Builds für m
+- Diese Schritte folgen dem [README](https://github.com/pingdotgg/t3code) und der [Installationsdokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), gelesen am 23. Dezember 2026; PromptQuorum hat sie nicht ausgeführt.
+- Die FAQ beantwortet die Kostenfrage mit „Nothing“; Sie zahlen weiterhin Ihren eigenen Agenten-Anbieter.
+- Preis: Die FAQ beantwortet die Kostenfrage mit „Nothing“ und nennt T3 Connect, den optionalen Remote-Dienst, für bis zu 3 verbundene Rechner pro Konto kostenlos; laut Nutzungsbedingungen werden die Dienste derzeit ohne Abo-Gebühr von T3 Tools angeboten, sofern nicht ausdrücklich anders angegeben
+- Betreiber: Die [Datenschutzerklärung](https://t3.codes/privacy-policy) (zuletzt aktualisiert am 22.12.2026, gelesen am 23. Dezember 2026) nennt T3 Tools, Inc., San Francisco, Kalifornien, sagt, die Dienste würden aus den USA erbracht und unterlägen US-Recht, und sagt, personenbezogene Daten, Quellco
+- An T3 gesendete Daten: Die [Telemetrie-Dokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) beschreibt Off, Minimal (Standard) und Full; Nutzungsereignisse enthalten keine Prompts, Antworten oder Dateiinhalte, und keine Stufe sendet Repository-Namen. Minimal umfasst e
+- Abos: Laut FAQ bleibt T3 Code innerhalb der Nutzungsbedingungen von Claude Code, Codex, Google Antigravity, Grok Build und offiziellen ACP-Anbindungen; das ist die Aussage des Herstellers, prüfen Sie daher die aktuellen Bedingungen Ihres Anbieters
+- Sie möchten Telemetrie standardmäßig ausgeschaltet; laut Telemetrie-Dokumentation ist Minimal die Standardstufe, Sie müssen also selbst auf Off stellen
+- Sie möchten von Anfang an Rückfragen vor Aktionen; neue Threads starten in Full access, solange Sie den Standard nicht ändern
+- **Cursor (lokaler Modus)** — ein KI-zentrierter Code-Editor mit Unterstützung für lokale Modelle. Die README von T3 Code führt Cursor nicht als eigenen Anbieter auf; laut README läuft Grok Build über das mitgelieferte Cursor SDK. Siehe die [Review zum lokalen Cursor-Modus](/de/power-local-llm/cursor
+- **Orca** — eine kostenlose Open-Source-Agenten-IDE für den Desktop (MIT), die CLI-Coding-Agenten laut Verzeichniseintrag in parallelen Git-Worktrees ausführt. Siehe die [Orca-Review](/de/power-local-llm/orca-review).
+- Nein. Die FAQ antwortet „No. T3 Code focuses on frontier coding agents.“; das ist die Position des Herstellers, kein Ergebnis von PromptQuorum.
+- T3 Code (auch T3Code oder t3code geschrieben) ist laut README eine Open-Source-Steuerungsebene für Coding-Agenten. Es führt Agenten wie Claude Code und Codex auf Ihrem eigenen Rechner aus und bietet eine Oberfläche für Desktop, Web und Smartphone; es ist weder ein Agent noch ein Modell und kein Harn
+- Mit welchem Berechtigungsmodus startet T3 Code?
+- Mit Full access. Der Leitfaden zu den Berechtigungsmodi nennt ihn als Standard für neue Threads: Befehle und Änderungen laufen ohne Rückfrage. Den Standard ändern Sie unter Settings → Threads → New threads → Permissions; weitere Modi sind Supervised, Auto-accept edits und Auto.
+- Was sendet die Telemetrie von T3 Code?
+- Die Telemetrie-Dokumentation, gelesen am 23. Dezember 2026, beschreibt drei Stufen: Off, Minimal (Standard) und Full. Sie sagt, Nutzungsereignisse enthielten keine Prompts, Antworten oder Dateiinhalte und keine Stufe sende Repository-Namen. Minimal sendet etwa App-Version, Betriebssystem, Anbieter, 
+- Warum T3 Code statt Claude Code oder der Codex-App?
+- Die FAQ des Herstellers nennt vier Gründe: eigenes Abo mitbringen, Remote-first-Nutzung, eine native Smartphone-App und MIT-lizenzierter Quellcode. Das sind Aussagen des Herstellers; PromptQuorum hat die Werkzeuge nicht verglichen.
+- Den Quellcode ja, laut FAQ. Die MIT-Lizenz deckt nur den Quellcode ab, nicht Namen, Wortmarke, Logos oder Icons; ein öffentlicher Fork muss daher eigenes Branding nutzen und angeben, dass er inoffiziell ist.
+- Kann ich einen API-Schlüssel oder OpenRouter statt eines Abos nutzen?
+- Ja, laut FAQ: Fügen Sie unter Settings → Providers eine weitere Anbieter-Instanz mit eigenen Umgebungsvariablen und Endpunkt hinzu. Der Leitfaden zum Claude-Anbieter beschreibt OpenRouter und lokale Router; PromptQuorum hat das nicht ausprobiert, und bei lokalen Modellen antwortet die FAQ weiterhin 
+- Was sind die wichtigsten Stärken und Grenzen von T3 Code?
+- Laut README und Dokumentation: eine Oberfläche für viele Agenten, ein Git-Worktree pro Thread, Fernzugriff und Smartphone-Apps, MIT-Lizenz. Grenzen laut denselben Quellen: keine lokalen Modelle, ein separat installierter und angemeldeter Agent ist nötig, der Rechner muss bei Fernzugriff eingeschalte
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Release-Hinweise zur aktuellen stabilen Version, gelesen am 23. Dezember 2026.
+- Angaben zu Datenverarbeitung und Betreiber, zuletzt aktualisiert am 22.12.2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Produktnutzungsdaten (Telemetrie)
+- Telemetriestufen, was gesendet wird und was nicht, Aufbewahrung.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Die vier Modi und der Standard für neue Threads.
+- [Orca-Review](/de/power-local-llm/orca-review) — eine Open-Source-Agenten-IDE für den Desktop und CLI-Coding-Agenten.
+- Avis sur T3 Code : interface open source pour agents de codage
+- Avis sur T3 Code (T3Code) : interface d\'agents de code
+- T3 Code ([t3.codes](https://t3.codes), code source sur [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) est une interface gratuite et open source pour les agents de codage déjà installés sur votre ordinateur, comme Claude Code et Codex. Elle exécute les agents sur votre machine et
+- Avis sur T3 Code (T3Code) : interface MIT gratuite pour Claude Code et Codex, sur bureau, web et mobile. Full access par défaut ; pas de modèle local.
+- **T3 Code est une interface gratuite sous licence MIT qui pilote des agents de codage comme Claude Code et Codex depuis une seule application de bureau, web ou mobile.** Selon sa documentation, il n'inclut aucun modèle, ne prend pas en charge les modèles locaux et démarre les nouveaux fils en mode F
+- T3 Code est une interface open source pour agents de codage. Sa FAQ répond « Nothing » à la question du coût : vous apportez votre propre abonnement d\'agent et continuez à payer votre fournisseur comme avant.
+- Dernière version stable v0.1.17 du 19 décembre 2026 ; dernière mise à jour en amont le 22 décembre 2026 (dernier commit), d\'après GitHub, lu le 23 décembre 2026
+- Agents pris en charge d\'après le README : Claude Code, Codex, OpenCode, Grok Build (via le SDK Cursor fourni), Antigravity, Kiro, Pi, Muse Code, fx et tout agent ACP
+- D\'après la FAQ, les prompts et le code vont de votre machine à votre fournisseur, pas aux serveurs de T3 ; la documentation de télémétrie décrit trois niveaux (Off, Minimal par défaut, Full) et indique que les événements d\'usage excluent prompts, réponses et contenus de fichiers
+- Pas de prise en charge des modèles locaux : la FAQ répond « No. T3 Code focuses on frontier coding agents. »
+- D\'après le guide des modes d\'autorisation, les nouveaux fils démarrent en mode Full access, qui exécute commandes et modifications sans demande de validation, tant que vous ne changez pas le réglage par défaut
+- **Modes d\'autorisation** — Supervised, Auto-accept edits, Auto et Full access ; le [guide des modes d\'autorisation](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) indique Full access comme réglage par défaut des nouveaux fils, modifiable dans Settings → Threads → New 
+- **Même prompt, plusieurs modèles** — un Shift-clic dans le sélecteur de modèles d\'un nouveau fil d\'un projet Git en choisit plusieurs ; chacun reçoit son propre fil et son worktree, d\'après la [documentation des fils](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **Également documentés** — un tableau de bord d\'usage et de limites, un terminal intégré, un navigateur intégré et la saisie vocale, voir la [documentation du dépôt](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- Le numéro de version reste 0.1.x et des versions nocturnes paraissent plusieurs fois par jour (GitHub Releases, lu le 23 décembre 2026) ; les fonctions évoluent donc vite, et le README et la documentation font foi pour le comportement actuel.
+- [App Store](https://apps.apple.com/fr/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=fr)
+- La version stable actuelle est la **0.1.17**, publiée le 19 décembre 2026, et la dernière mise à jour en amont est le dernier commit du 22 décembre 2026, d\'après [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), lu le 23 décembre 2026. Les fichiers de la version incluent des build
+- Ces étapes suivent le [README](https://github.com/pingdotgg/t3code) et la [documentation d\'installation](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), lus le 23 décembre 2026 ; PromptQuorum ne les a pas exécutées.
+- La FAQ répond « Nothing » à la question du coût ; vous continuez à payer votre propre fournisseur d\'agent.
+- Prix : la FAQ répond « Nothing » à la question du coût et indique que T3 Connect, le service distant optionnel, est gratuit jusqu\'à 3 machines connectées par compte ; d\'après les conditions d\'utilisation, les services sont actuellement proposés sans frais d\'abonnement T3 Tools sauf mention contr
+- Éditeur : la [politique de confidentialité](https://t3.codes/privacy-policy) (dernière mise à jour le 22/12/2026, lue le 23 décembre 2026) nomme T3 Tools, Inc., San Francisco, Californie, indique que les services sont fournis depuis les États-Unis et régis par le droit américain, et déclare que les 
+- Données envoyées à T3 : la [documentation de télémétrie](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) décrit Off, Minimal (par défaut) et Full ; les événements d\'usage excluent prompts, réponses et contenus de fichiers, et aucun niveau n\'envoie de noms de dépôts. Minimal c
+- Abonnements : d\'après la FAQ, T3 Code reste dans les conditions de Claude Code, Codex, Google Antigravity, Grok Build et des liaisons ACP officielles ; c\'est la déclaration du créateur, consultez donc les conditions actuelles de votre fournisseur
+- Vous voulez que la télémétrie soit désactivée par défaut ; d\'après la documentation de télémétrie, Minimal est le niveau par défaut, il faut donc passer vous-même sur Off
+- Vous voulez des demandes de validation dès le départ ; les nouveaux fils démarrent en Full access tant que vous ne changez pas le réglage par défaut
+- **OpenCode** — un agent de codage open source axé sur le terminal, avec de nombreux fournisseurs de modèles, y compris locaux ; T3 Code le liste comme agent pris en charge. Voir le [avis sur OpenCode](/fr/power-local-llm/opencode-review).
+- **Cline** — un agent de codage autonome pour VS Code avec édition de fichiers ; il s\'exécute dans l\'éditeur plutôt que comme couche de contrôle séparée. Voir le [avis sur Cline](/fr/power-local-llm/cline-review).
+- **Cursor (mode local)** — un éditeur de code centré sur l\'IA avec prise en charge des modèles locaux. Le README de T3 Code ne liste pas Cursor comme fournisseur à part entière ; d\'après le README, Grok Build passe par le SDK Cursor fourni. Voir l\'[avis sur le mode local de Cursor](/fr/power-local
+- **Orca** — un IDE d\'agents de bureau gratuit et open source (MIT) qui exécute des agents de codage en ligne de commande dans des worktrees git parallèles, d\'après sa fiche du répertoire. Voir l\'[avis sur Orca](/fr/power-local-llm/orca-review).
+- Non. Sa FAQ répond « No. T3 Code focuses on frontier coding agents. » ; c\'est la position du créateur, pas une conclusion de PromptQuorum.
+- T3 Code (aussi écrit T3Code ou t3code) est, d\'après son README, un plan de contrôle open source pour agents de codage. Il exécute des agents comme Claude Code et Codex sur votre propre machine et leur donne une interface unique de bureau, web et mobile ; ce n\'est ni un agent ni un modèle, et pas u
+- Avec quel mode d\'autorisation T3 Code démarre-t-il ?
+- Avec Full access. Le guide des modes d\'autorisation le donne comme réglage par défaut des nouveaux fils : commandes et modifications s\'exécutent sans validation. Vous changez ce réglage dans Settings → Threads → New threads → Permissions ; les autres modes sont Supervised, Auto-accept edits et Aut
+- Qu\'envoie la télémétrie de T3 Code ?
+- La documentation de télémétrie, lue le 23 décembre 2026, décrit trois niveaux : Off, Minimal (par défaut) et Full. Elle indique que les événements d\'usage ne contiennent ni prompts, ni réponses, ni contenus de fichiers, et qu\'aucun niveau n\'envoie de noms de dépôts. Minimal envoie par exemple la 
+- Pourquoi T3 Code plutôt que Claude Code ou l\'application Codex ?
+- La FAQ du créateur donne quatre raisons : apporter son propre abonnement, un usage axé sur le distant, une application mobile native et un code source sous licence MIT. Ce sont des déclarations du créateur ; PromptQuorum n\'a pas comparé les outils.
+- Oui pour le code source, d\'après la FAQ. La licence MIT ne couvre que le code source, pas le nom, le logotype, les logos ni les icônes ; un fork public doit donc utiliser sa propre marque et indiquer qu\'il est non officiel.
+- Puis-je utiliser une clé d\'API ou OpenRouter plutôt qu\'un abonnement ?
+- Oui, d\'après la FAQ : ajoutez une autre instance de fournisseur dans Settings → Providers, avec ses propres variables d\'environnement et son propre point d\'accès. Le guide du fournisseur Claude décrit OpenRouter et les routeurs locaux ; PromptQuorum ne l\'a pas essayé, et la FAQ répond toujours «
+- Quels sont les principaux atouts et limites de T3 Code ?
+- D\'après le README et la documentation : une interface pour de nombreux agents, un worktree git par fil, l\'accès à distance et des applications mobiles, la licence MIT. Limites d\'après les mêmes sources : pas de modèles locaux, un agent installé et connecté à part est nécessaire, l\'ordinateur doi
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Notes de version de la dernière version stable, lues le 23 décembre 2026.
+- Traitement des données et déclarations de l\'éditeur, dernière mise à jour le 22/12/2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Données d\'usage du produit (télémétrie)
+- Niveaux de télémétrie, ce qui est envoyé ou non, conservation.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Les quatre modes et le réglage par défaut des nouveaux fils.
+- [Avis sur OpenCode](/fr/power-local-llm/opencode-review) — un agent de codage open source axé sur le terminal.
+- [Avis sur Cline](/fr/power-local-llm/cline-review) — un agent de codage autonome pour VS Code.
+- [Avis sur Orca](/fr/power-local-llm/orca-review) — un IDE d\'agents de bureau open source pour agents de codage en ligne de commande.
+- T3 Code（T3Code）レビュー：エージェント用OSS
+- T3 Code（[t3.codes](https://t3.codes)、ソースコードは[github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)）は、Claude CodeやCodexなど、既にコンピューターにインストールされているコーディングエージェントを操作するための、無料のオープンソースのインターフェースです。エージェントは手元のマシンで動作し、そのスレッドをデスクトップアプリ、Webアプリ、iOS・Androidアプリで表示します。このレビューでは、機能、インストール方法、ライセンス、価格とプライバシーに関する
+- T3 Code（T3Code）のレビュー。Claude CodeやCodexなどをデスクトップ・Web・スマホから操作できるMIT無料OSS。初期設定はFull access、ローカルモデルは非対応。
+- **T3 Codeは、Claude CodeやCodexなどのコーディングエージェントを、ひとつのデスクトップ・Web・スマホ用アプリから動かせる、無料でMITライセンスのインターフェースです。** ドキュメントによれば独自のモデルは含まず、ローカルモデルにも対応せず、新しいスレッドは初期設定でFull accessモードで始まります。
+- T3 Codeはコーディングエージェント用のオープンソースのインターフェースです。FAQは費用の質問に「Nothing」と答えており、ご自身のエージェントのサブスクリプションを持ち込み、これまでどおりプロバイダーに支払います。
+- 最新の安定版はv0.1.17（2026年12月19日）で、最後のアップストリーム更新は2026年12月22日（最新コミット）です。GitHubで2026年12月23日に読み取りました
+- READMEによる対応エージェント：Claude Code、Codex、OpenCode、Grok Build（同梱のCursor SDK経由）、Antigravity、Kiro、Pi、Muse Code、fx、およびACP対応の任意のエージェント
+- FAQによれば、プロンプトとコードはお使いのマシンからプロバイダーへ送られ、T3のサーバーには送られません。テレメトリのドキュメントは3段階（Off、既定のMinimal、Full）を説明し、利用イベントにはプロンプト、応答、ファイルの内容が含まれないと述べています
+- ローカルモデルには非対応で、FAQは「No. T3 Code focuses on frontier coding agents.」と答えています
+- 権限モードのガイドによれば、既定を変更しない限り、新しいスレッドはFull accessモード（承認の確認なしでコマンドの実行と編集を行うモード）で始まります
+- **権限モード** — Supervised、Auto-accept edits、Auto、Full accessの4種類です。[権限モードのガイド](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md)は新しいスレッドの既定をFull accessとしており、Settings → Threads → New threads → Permissionsで変更できます
+- **同じプロンプトを複数モデルで** — Gitプロジェクトの新しいスレッドでモデル選択をShiftクリックすると複数を選べ、[スレッドのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)によれば、モデルごとに別のスレッドとworktreeが作られます
+- **そのほかの文書化された機能** — 使用量と上限のダッシュボード、内蔵ターミナル、内蔵ブラウザ、音声入力があります。[リポジトリのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)を参照してください
+- バージョン番号はまだ0.1.xで、ナイトリービルドは1日に数回公開されているため（GitHub Releases、2026年12月23日に読み取り）機能の変化は速く、現在の挙動についてはREADMEとドキュメントが基準になります。
+- [App Store](https://apps.apple.com/jp/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=ja)
+- 現在の安定版は**0.1.17**で、2026年12月19日に公開されました。最後のアップストリーム更新は2026年12月22日の最新コミットです（[GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17)、2026年12月23日に読み取り）。リリースのファイルにはmacOS（.dmg）、Windows（.exe）、Linux（AppImageと.deb）のビルドが含まれます。インストールのドキュメントによれば、Intel Mac向けの`t3`コマンドライン実行ファイルはありませんが、デスクトップアプリは利用できます。A
+- 以下の手順は[README](https://github.com/pingdotgg/t3code)と[インストールのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md)に基づき、2026年12月23日に読み取ったものです。PromptQuorumは実行していません。
+- FAQは費用の質問に「Nothing」と答えており、引き続きご自身のエージェントのプロバイダーに支払います。
+- 価格：FAQは費用の質問に「Nothing」と答え、任意のリモートサービスT3 Connectは1アカウントあたり最大3台の接続マシンまで無料としています。利用規約によれば、明示がない限り、サービスは現在T3 Toolsのサブスクリプション料金なしで提供されています
+- 運営元：[プライバシーポリシー](https://t3.codes/privacy-policy)（2026-12-22更新、2026年12月23日に読み取り）は、カリフォルニア州サンフランシスコのT3 Tools, Inc.を挙げ、サービスは米国から提供され米国法に準拠すると述べています。また、個人情報、ソースコード、プロンプト、エージェントの応答をAIモデルの学習に使用しないと述べています
+- T3に送られるデータ：[テレメトリのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md)はOff、Minimal（既定）、Fullの3段階を説明しています。利用イベントにはプロンプト、応答、ファイルの内容は含まれず、どの段階でもリポジトリ名は送られないとのことです。Minimalはアプリのバージョン、OS、プロバイダー、モデル名、トークン数などをハッシュ化したIDとともに含みます。オフにする方法として`T3CODE_TELEMETRY_ENABLED=false`と`DO_NOT_TRACK=
+- サブスクリプション：FAQによれば、T3 CodeはClaude Code、Codex、Google Antigravity、Grok Build、公式ACP連携の規約の範囲内です。これは開発元の主張ですので、ご利用のプロバイダーの最新の規約を確認してください
+- テレメトリを初期設定でオフにしたい（テレメトリのドキュメントによれば既定はMinimalなので、ご自身でOffに切り替える必要があります）
+- 最初から承認の確認がほしい（既定を変更しない限り、新しいスレッドはFull accessで始まります）
+- **Cursor（ローカルモード）** — ローカルモデルに対応する、AI中心のコードエディターです。T3 CodeのREADMEはCursorを独立したプロバイダーとしては挙げておらず、READMEによればGrok Buildは同梱のCursor SDK経由で動作します。[Cursorローカルモードのレビュー](/ja/power-local-llm/cursor-local-mode-review)を参照してください。
+- **Orca** — ディレクトリの項目によれば、CLIのコーディングエージェントを並列のgit worktreeで動かす、無料のオープンソース（MIT）のデスクトップ版エージェントIDEです。[Orcaのレビュー](/ja/power-local-llm/orca-review)を参照してください。
+- いいえ。FAQは「No. T3 Code focuses on frontier coding agents.」と答えています。これは開発元の見解であり、PromptQuorumの調査結果ではありません。
+- いいえ。FAQによれば、スマホはリモコンです。作業を行うのはコンピューターで、起動したままにする必要があります。スマホアプリは日本の[App Store](https://apps.apple.com/jp/app/t3-code-remote-claude-more/id6787819824)でも配信されており、2026年12月23日に読み取った時点で価格は「無料」と表示されていました（バージョン2.6.2）。
+- T3 Code（T3Codeやt3codeとも表記されます）は、READMEによれば、コーディングエージェント用のオープンソースのコントロールプレーンです。Claude CodeやCodexなどのエージェントをお使いのマシンで動かし、デスクトップ・Web・スマホ用のひとつのインターフェースを与えます。エージェントでもモデルでもハーネスでもありません。コマンドライン用に`t3`コマンドがあります。
+- Full accessです。権限モードのガイドは、これを新しいスレッドの既定としており、コマンドの実行と編集が承認の確認なしで行われます。既定はSettings → Threads → New threads → Permissionsで変更でき、ほかのモードはSupervised、Auto-accept edits、Autoです。
+- 2026年12月23日に読み取ったテレメトリのドキュメントは、Off、Minimal（既定）、Fullの3段階を説明しています。利用イベントにはプロンプト、応答、ファイルの内容が含まれず、どの段階でもリポジトリ名は送られないと述べています。Minimalが送るのは、アプリのバージョン、OS、プロバイダー、モデル名、トークン数などです。段階はSettings → General → Privacy & telemetryで変更できます。
+- Claude CodeやCodexアプリではなくT3 Codeを使う理由は何ですか？
+- 開発元のFAQは4つの理由を挙げています。自分のサブスクリプションを持ち込めること、リモート優先の使い方、ネイティブのスマホアプリ、MITライセンスのソースコードです。これは開発元の主張であり、PromptQuorumはツールを比較していません。
+- FAQによれば、ソースコードについては可能です。MITライセンスが対象とするのはソースコードのみで、名称、ロゴタイプ、ロゴ、アイコンは含まれません。公開するフォークは独自のブランドを使い、非公式であることを明記する必要があります。
+- サブスクリプションの代わりにAPIキーやOpenRouterを使えますか？
+- FAQによれば可能です。Settings → Providersで、独自の環境変数とエンドポイントを持つ別のプロバイダーインスタンスを追加します。Claudeプロバイダーのガイドは、OpenRouterとローカルルーターについて説明していますが、PromptQuorumは試していません。ローカルモデルについてFAQは引き続き「No」と答えています。
+- READMEとドキュメントによれば、長所は、多数のエージェントをひとつのインターフェースで扱えること、スレッドごとのgit worktree、リモートアクセスとスマホアプリ、MITライセンスです。同じ資料による限界は、ローカルモデル非対応、別途インストールしてサインインしたエージェントが必要なこと、リモート利用ではコンピューターを起動したままにする必要があること、新しいスレッドがFull accessで始まること、バージョンがまだ0.1.xであることです。PromptQuorumはアプリを実際には試していません。
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- 最新の安定版のリリースノート（2026年12月23日に読み取り）。
+- データの扱いと運営元に関する記載（2026-12-22更新）。
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- テレメトリの段階、送信される内容とされない内容、保持期間。
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- [Orcaレビュー](/ja/power-local-llm/orca-review) — CLIコーディングエージェント向けのオープンソースのデスクトップ版エージェントIDE。
+- T3 Code（T3Code）评测：编码代理开源界面
+- T3 Code（[t3.codes](https://t3.codes)，源代码见 [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)）是一个免费开源的界面，用来操控已安装在您电脑上的编码代理，例如 Claude Code 和 Codex。它在您自己的机器上运行代理，并在桌面应用、网页应用以及 iOS 和 Android 应用中显示这些代理的会话线程。本评测涵盖它的功能、安装方式、许可证、定价与隐私声明，以及它与所操控代理的区别。PromptQuorum 没有实际测试过该应用；所有内容均来自开发方的网站、文档和 
+- T3 Code（T3Code）评测：MIT 许可的免费界面，可在桌面、网页和手机上操控 Claude Code、Codex 等代理。默认 Full access，不支持本地模型。
+- **T3 Code 是一个免费、MIT 许可的界面，让您通过同一个桌面、网页或手机应用运行 Claude Code 和 Codex 等编码代理。** 据其文档，它不自带模型，不支持本地模型，新线程默认以 Full access 模式开始。
+- T3 Code 是面向编码代理的开源界面。其 FAQ 对费用问题的回答是“Nothing”：您自带代理订阅，继续像以前一样向服务商付费。
+- 最新稳定版为 v0.1.17（2026 年 12 月 19 日）；上游最近一次更新是 2026 年 12 月 22 日（最新提交），据 GitHub，读取日期为 2026 年 12 月 23 日
+- README 列出的支持代理：Claude Code、Codex、OpenCode、Grok Build（通过内置的 Cursor SDK）、Antigravity、Kiro、Pi、Muse Code、fx，以及任何 ACP 代理
+- 据 FAQ，提示词和代码从您的机器发送给您的服务商，而不是发送到 T3 的服务器；遥测文档描述了三个级别（Off、默认的 Minimal、Full），并称使用事件不包含提示词、回复和文件内容
+- 不支持本地模型；FAQ 的回答是“No. T3 Code focuses on frontier coding agents.”
+- 据权限模式指南，除非您更改默认设置，新线程以 Full access 模式开始，即无需确认即可执行命令和编辑
+- **权限模式** — Supervised、Auto-accept edits、Auto 和 Full access 四种；[权限模式指南](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md)将 Full access 列为新线程的默认模式，可在 Settings → Threads → New threads → Permissions 中更改
+- **同一提示词，多个模型** — 在 Git 项目的新线程中按住 Shift 点击模型选择器可选多个模型；据[线程文档](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)，每个模型会获得独立的线程和 worktree
+- **其他有文档说明的功能** — 用量与限额面板、内置终端、内置浏览器和语音输入，参见[仓库文档](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- 版本号仍为 0.1.x，每日构建版每天发布多次（GitHub Releases，读取日期为 2026 年 12 月 23 日），功能变化很快；当前行为以 README 和文档为准。
+- [App Store](https://apps.apple.com/cn/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=zh-CN)
+- 当前稳定版本为 **0.1.17**，发布于 2026 年 12 月 19 日；上游最近一次更新是 2026 年 12 月 22 日的最新提交，来源为 [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17)，读取日期为 2026 年 12 月 23 日。发布文件包含 macOS（.dmg）、Windows（.exe）和 Linux（AppImage 与 .deb）构建。安装文档称 Intel Mac 没有 `t3` 命令行可执行文件，但可使用桌面应用。App Store 页面（版本 2.6.2，在中国区商店显示为免费
+- 以下步骤依据 [README](https://github.com/pingdotgg/t3code) 和[安装文档](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md)，读取日期为 2026 年 12 月 23 日；PromptQuorum 没有实际执行。
+- FAQ 对费用问题的回答是“Nothing”；您继续向自己的代理服务商付费。
+- 价格：FAQ 对费用问题的回答是“Nothing”，并称可选的远程服务 T3 Connect 每个账户最多 3 台已连接机器免费；据服务条款，除非明确另有说明，这些服务目前不收取 T3 Tools 的订阅费
+- 运营方：[隐私政策](https://t3.codes/privacy-policy)（2026-12-22 更新，读取日期为 2026 年 12 月 23 日）写明 T3 Tools, Inc.，地址为加利福尼亚州旧金山，并称服务由美国提供、受美国法律管辖；它还称个人信息、源代码、提示词和代理回复不会用于训练 AI 模型
+- 发送给 T3 的数据：[遥测文档](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md)描述了 Off、Minimal（默认）和 Full 三个级别；使用事件不包含提示词、回复和文件内容，任何级别都不发送仓库名称。Minimal 包含应用版本、操作系统、服务商、模型名称和 token 数量等，并使用哈希后的 ID；文档给出 `T3CODE_TELEMETRY_ENABLED=false` 和 `DO_NOT_TRACK=1` 用于关闭，并称使用事件的保留期为五年
+- 订阅：据 FAQ，T3 Code 符合 Claude Code、Codex、Google Antigravity、Grok Build 和官方 ACP 对接的条款；这是开发方的说法，请自行核对您的服务商当前条款
+- 您希望遥测默认关闭；据遥测文档，默认级别是 Minimal，需要您自己切换到 Off
+- 您希望一开始就有确认提示；除非您更改默认设置，新线程以 Full access 开始
+- **Cursor（本地模式）** — 支持本地模型、以 AI 为核心的代码编辑器。T3 Code 的 README 没有把 Cursor 列为独立的服务商；据 README，Grok Build 通过内置的 Cursor SDK 运行。参见 [Cursor 本地模式评测](/zh/power-local-llm/cursor-local-mode-review)。
+- **Orca** — 据目录条目，这是一款免费开源（MIT）的桌面代理 IDE，在并行的 git worktree 中运行命令行编码代理。参见 [Orca 评测](/zh/power-local-llm/orca-review)。
+- 不能。其 FAQ 回答“No. T3 Code focuses on frontier coding agents.”；这是开发方的立场，不是 PromptQuorum 的结论。
+- 据其 README，T3 Code（也写作 T3Code 或 t3code）是面向编码代理的开源控制平面。它在您自己的机器上运行 Claude Code 和 Codex 等代理，并提供统一的桌面、网页和手机界面；它不是代理，也不是模型，更不是 harness。命令行方面有 `t3` 命令。
+- Full access。权限模式指南将其列为新线程的默认模式：命令和编辑无需确认即可执行。可在 Settings → Threads → New threads → Permissions 中更改；其他模式为 Supervised、Auto-accept edits 和 Auto。
+- 2026 年 12 月 23 日读取的遥测文档描述了三个级别：Off、Minimal（默认）和 Full。文档称使用事件不包含提示词、回复和文件内容，任何级别都不发送仓库名称。Minimal 会发送应用版本、操作系统、服务商、模型名称和 token 数量等。级别可在 Settings → General → Privacy & telemetry 中更改。
+- 为什么用 T3 Code，而不是 Claude Code 或 Codex 应用？
+- 开发方的 FAQ 给出四个理由：自带订阅、以远程使用为先、原生手机应用，以及 MIT 许可的源代码。这些是开发方的说法；PromptQuorum 没有比较过这些工具。
+- 据 FAQ，源代码可以。MIT 许可只覆盖源代码，不包括名称、文字标志、徽标和图标；公开的 fork 必须使用自己的品牌，并注明它是非官方版本。
+- 可以用 API 密钥或 OpenRouter 代替订阅吗？
+- 据 FAQ 可以：在 Settings → Providers 中添加另一个服务商实例，配置它自己的环境变量和端点。Claude 服务商指南介绍了 OpenRouter 和本地路由器；PromptQuorum 没有试用过，而 FAQ 对本地模型的回答仍是“No”。
+- 据 README 和文档，优点包括：用一个界面管理多个代理、每个线程一个 git worktree、远程访问和手机应用、MIT 许可。同样来源提到的局限包括：不支持本地模型、需要另外安装并登录代理、远程使用时电脑必须保持开机、新线程以 Full access 开始，以及版本仍为 0.1.x。PromptQuorum 没有实际测试过该应用。
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- 最新稳定版的发布说明，读取日期为 2026 年 12 月 23 日。
+- 数据处理与运营方说明，2026-12-22 更新。
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- [Orca 评测](/zh/power-local-llm/orca-review) — 面向命令行编码代理的开源桌面代理 IDE。
+- Reseña de T3 Code (T3Code): interfaz para agentes
+- T3 Code ([t3.codes](https://t3.codes), código fuente en [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) es una interfaz gratuita y de código abierto para los agentes de programación que ya tienes instalados en tu ordenador, como Claude Code y Codex. Ejecuta los agentes en tu equi
+- Reseña de T3 Code (T3Code): interfaz gratuita MIT para Claude Code, Codex y más en escritorio, web y móvil. Full access por defecto; sin modelos locales.
+- **T3 Code es una interfaz gratuita con licencia MIT que maneja agentes de programación como Claude Code y Codex desde una sola aplicación de escritorio, web o móvil.** Según su documentación, no incluye ningún modelo, no admite modelos locales y, por defecto, inicia los hilos nuevos en modo Full acc
+- T3 Code es una interfaz de código abierto para agentes de programación. Su FAQ responde "Nothing" a la pregunta del coste: traes tu propia suscripción de agente y sigues pagando a tu proveedor como antes.
+- Última versión estable v0.1.17 del 19 de diciembre de 2026; última actualización del proyecto el 22 de diciembre de 2026 (commit más reciente), según GitHub, leído el 23 de diciembre de 2026
+- Agentes compatibles según el README: Claude Code, Codex, OpenCode, Grok Build (mediante el SDK de Cursor incluido), Antigravity, Kiro, Pi, Muse Code, fx y cualquier agente ACP
+- Según la FAQ, los prompts y el código van de tu equipo a tu proveedor, no a los servidores de T3; la documentación de telemetría describe tres niveles (Off, Minimal por defecto, Full) y dice que los eventos de uso excluyen prompts, respuestas y contenido de archivos
+- No hay compatibilidad con modelos locales: la FAQ responde "No. T3 Code focuses on frontier coding agents."
+- Según la guía de modos de permisos, los hilos nuevos empiezan en modo Full access, que ejecuta comandos y ediciones sin pedir aprobación, salvo que cambies el valor por defecto
+- **Modos de permisos** — Supervised, Auto-accept edits, Auto y Full access; la [guía de modos de permisos](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) indica Full access como valor por defecto de los hilos nuevos, que se cambia en Settings → Threads → New threads → Pe
+- **Mismo prompt, varios modelos** — con Shift+clic eliges varios modelos en el selector de un hilo nuevo de un proyecto Git; cada uno recibe su propio hilo y worktree, según la [documentación de hilos](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **También documentados** — un panel de uso y límites, un terminal integrado, un navegador integrado y entrada por voz, consulta la [documentación del repositorio](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- El número de versión sigue siendo 0.1.x y las compilaciones nocturnas aparecen varias veces al día (GitHub Releases, leído el 23 de diciembre de 2026), así que las funciones cambian rápido; el README y la documentación son la referencia del comportamiento actual.
+- [App Store](https://apps.apple.com/es/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=es)
+- La versión estable actual es la **0.1.17**, publicada el 19 de diciembre de 2026, y la última actualización del proyecto fue el commit más reciente del 22 de diciembre de 2026, según [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), leído el 23 de diciembre de 2026. Los archivos de
+- Estos pasos siguen el [README](https://github.com/pingdotgg/t3code) y la [documentación de instalación](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), leídos el 23 de diciembre de 2026; PromptQuorum no los ha ejecutado.
+- La FAQ responde "Nothing" a la pregunta del coste; sigues pagando a tu propio proveedor de agentes.
+- Precio: la FAQ responde "Nothing" a la pregunta del coste y dice que T3 Connect, el servicio remoto opcional, es gratuito hasta 3 equipos conectados por cuenta; según los términos, los servicios se ofrecen actualmente sin cuota de suscripción de T3 Tools salvo que se indique claramente lo contrario
+- Operador: la [política de privacidad](https://t3.codes/privacy-policy) (última actualización el 22/12/2026, leída el 23 de diciembre de 2026) nombra a T3 Tools, Inc., San Francisco, California, dice que los servicios se prestan desde Estados Unidos y se rigen por la ley estadounidense, y afirma que 
+- Datos enviados a T3: la [documentación de telemetría](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) describe Off, Minimal (por defecto) y Full; los eventos de uso excluyen prompts, respuestas y contenido de archivos, y ningún nivel envía nombres de repositorios. Minimal abarc
+- Suscripciones: según la FAQ, T3 Code cumple los términos de Claude Code, Codex, Google Antigravity, Grok Build y los enlaces ACP oficiales; es una afirmación del creador, así que consulta los términos actuales de tu proveedor
+- Quieres que la telemetría esté desactivada por defecto; según la documentación de telemetría, Minimal es el nivel por defecto, así que tendrías que cambiar tú a Off
+- Quieres peticiones de aprobación desde el principio; los hilos nuevos empiezan en Full access salvo que cambies el valor por defecto
+- **Cursor (modo local)** — un editor de código centrado en IA con compatibilidad con modelos locales. El README de T3 Code no lista Cursor como proveedor propio; según el README, Grok Build funciona mediante el SDK de Cursor incluido. Consulta la [reseña del modo local de Cursor](/es/power-local-llm/
+- **Orca** — un IDE de agentes de escritorio gratuito y de código abierto (MIT) que ejecuta agentes de programación de línea de comandos en worktrees de git paralelos, según su ficha del directorio. Consulta la [reseña de Orca](/es/power-local-llm/orca-review).
+- No. Su FAQ responde "No. T3 Code focuses on frontier coding agents."; es la postura del creador, no una conclusión de PromptQuorum.
+- T3 Code (también escrito T3Code o t3code) es, según su README, un plano de control de código abierto para agentes de programación. Ejecuta agentes como Claude Code y Codex en tu propio equipo y les da una interfaz de escritorio, web y móvil; no es un agente ni un modelo, y tampoco un harness. Para l
+- ¿Con qué modo de permisos empieza T3 Code?
+- Con Full access. La guía de modos de permisos lo indica como valor por defecto de los hilos nuevos: los comandos y las ediciones se ejecutan sin pedir aprobación. Puedes cambiarlo en Settings → Threads → New threads → Permissions; los otros modos son Supervised, Auto-accept edits y Auto.
+- ¿Qué envía la telemetría de T3 Code?
+- La documentación de telemetría, leída el 23 de diciembre de 2026, describe tres niveles: Off, Minimal (por defecto) y Full. Dice que los eventos de uso no incluyen prompts, respuestas ni contenido de archivos y que ningún nivel envía nombres de repositorios. Minimal envía, por ejemplo, la versión de
+- ¿Por qué usar T3 Code en lugar de Claude Code o la aplicación de Codex?
+- La FAQ del creador da cuatro motivos: traer tu propia suscripción, uso orientado a remoto, una aplicación móvil nativa y código fuente con licencia MIT. Son afirmaciones del creador; PromptQuorum no ha comparado las herramientas.
+- ¿Puedo hacer un fork de T3 Code?
+- Sí, del código fuente, según la FAQ. La licencia MIT cubre solo el código fuente, no el nombre, el logotipo, los logos ni los iconos; un fork público debe usar su propia marca e indicar que no es oficial.
+- ¿Puedo usar una clave de API u OpenRouter en lugar de una suscripción?
+- Sí, según la FAQ: añade otra instancia de proveedor en Settings → Providers con sus propias variables de entorno y su propio endpoint. La guía del proveedor Claude describe OpenRouter y los enrutadores locales; PromptQuorum no lo ha probado, y la FAQ sigue respondiendo "No" sobre los modelos locales
+- ¿Cuáles son las principales ventajas y límites de T3 Code?
+- Según el README y la documentación: una interfaz para muchos agentes, un worktree de git por hilo, acceso remoto y aplicaciones móviles, licencia MIT. Límites según las mismas fuentes: sin modelos locales, hace falta un agente instalado y con sesión iniciada aparte, el ordenador debe seguir encendid
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Notas de la última versión estable, leídas el 23 de diciembre de 2026.
+- Tratamiento de datos y declaraciones del operador, última actualización el 22/12/2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Datos de uso del producto (telemetría)
+- Niveles de telemetría, qué se envía y qué no, conservación.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Los cuatro modos y el valor por defecto de los hilos nuevos.
+- [Reseña de Orca](/es/power-local-llm/orca-review) — un IDE de agentes de escritorio de código abierto para agentes de programación de línea de comandos.
+- Análise do T3 Code (T3Code): interface de agentes
+- O T3 Code ([t3.codes](https://t3.codes), código-fonte em [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) é uma interface gratuita e de código aberto para agentes de programação que já estão instalados no seu computador, como Claude Code e Codex. Ele executa os agentes na sua máqu
+- Análise do T3 Code (T3Code): interface gratuita MIT para Claude Code e Codex no desktop, na web e no celular. Full access por padrão; sem modelos locais.
+- **O T3 Code é uma interface gratuita sob licença MIT que executa agentes de programação como Claude Code e Codex a partir de um único app de desktop, web ou celular.** Segundo a documentação, ele não inclui modelo, não oferece suporte a modelos locais e inicia novas threads em modo Full access por p
+- O T3 Code é uma interface de código aberto para agentes de programação. O FAQ responde "Nothing" à pergunta sobre custo: você traz sua própria assinatura de agente e continua pagando seu provedor como antes.
+- Última versão estável v0.1.17 de 19 de dezembro de 2026; última atualização upstream em 22 de dezembro de 2026 (commit mais recente), segundo o GitHub, lido em 23 de dezembro de 2026
+- Agentes compatíveis segundo o README: Claude Code, Codex, OpenCode, Grok Build (pelo SDK do Cursor incluído), Antigravity, Kiro, Pi, Muse Code, fx e qualquer agente ACP
+- Segundo o FAQ, prompts e código vão do seu computador para o seu provedor, não para servidores da T3; a documentação de telemetria descreve três níveis (Off, Minimal como padrão, Full) e diz que os eventos de uso excluem prompts, respostas e conteúdo de arquivos
+- Não há suporte a modelos locais: o FAQ responde "No. T3 Code focuses on frontier coding agents."
+- Segundo o guia de modos de permissão, novas threads começam no modo Full access, que executa comandos e edições sem pedir aprovação, a menos que você mude o padrão
+- **Modos de permissão** — Supervised, Auto-accept edits, Auto e Full access; o [guia de modos de permissão](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) indica Full access como padrão das novas threads, alterável em Settings → Threads → New threads → Permissions
+- **Mesmo prompt, vários modelos** — com Shift+clique você escolhe vários modelos no seletor de uma nova thread em um projeto Git; cada um recebe sua própria thread e worktree, segundo a [documentação de threads](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **Também documentados** — um painel de uso e limites, um terminal integrado, um navegador integrado e entrada por voz, veja a [documentação do repositório](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- O número da versão continua 0.1.x e builds noturnos aparecem várias vezes ao dia (GitHub Releases, lido em 23 de dezembro de 2026), então os recursos mudam rápido; o README e a documentação são a referência do comportamento atual.
+- [App Store](https://apps.apple.com/br/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=pt-BR)
+- A versão estável atual é a **0.1.17**, publicada em 19 de dezembro de 2026, e a última atualização upstream foi o commit mais recente de 22 de dezembro de 2026, segundo o [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), lido em 23 de dezembro de 2026. Os arquivos da versão incluem
+- Estes passos seguem o [README](https://github.com/pingdotgg/t3code) e a [documentação de instalação](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), lidos em 23 de dezembro de 2026; a PromptQuorum não os executou.
+- O FAQ responde "Nothing" à pergunta sobre custo; você continua pagando seu próprio provedor de agentes.
+- Preço: o FAQ responde "Nothing" à pergunta sobre custo e diz que o T3 Connect, o serviço remoto opcional, é gratuito para até 3 máquinas conectadas por conta; segundo os termos, os serviços são atualmente oferecidos sem taxa de assinatura da T3 Tools, salvo indicação clara em contrário
+- Operador: a [política de privacidade](https://t3.codes/privacy-policy) (última atualização em 22/12/2026, lida em 23 de dezembro de 2026) cita a T3 Tools, Inc., San Francisco, Califórnia, diz que os serviços são prestados a partir dos Estados Unidos e regidos pela lei americana, e afirma que dados p
+- Dados enviados à T3: a [documentação de telemetria](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) descreve Off, Minimal (padrão) e Full; os eventos de uso excluem prompts, respostas e conteúdo de arquivos, e nenhum nível envia nomes de repositórios. O Minimal abrange, por exe
+- Assinaturas: segundo o FAQ, o T3 Code respeita os termos do Claude Code, do Codex, do Google Antigravity, do Grok Build e das integrações ACP oficiais; é uma afirmação do criador, então confira os termos atuais do seu provedor
+- Você quer a telemetria desativada por padrão; segundo a documentação de telemetria, Minimal é o nível padrão, então você mesmo precisa mudar para Off
+- Você quer pedidos de aprovação desde o início; novas threads começam em Full access a menos que você mude o padrão
+- **Cursor (modo local)** — um editor de código centrado em IA com suporte a modelos locais. O README do T3 Code não lista o Cursor como provedor próprio; segundo o README, o Grok Build funciona pelo SDK do Cursor incluído. Veja a [análise do modo local do Cursor](/pt/power-local-llm/cursor-local-mode
+- **Orca** — uma IDE de agentes para desktop, gratuita e de código aberto (MIT), que executa agentes de programação de linha de comando em worktrees git paralelos, segundo sua ficha no diretório. Veja a [análise do Orca](/pt/power-local-llm/orca-review).
+- Não. O FAQ responde "No. T3 Code focuses on frontier coding agents."; é a posição do criador, não uma conclusão da PromptQuorum.
+- O T3 Code (também escrito T3Code ou t3code) é, segundo o README, um plano de controle de código aberto para agentes de programação. Ele executa agentes como Claude Code e Codex no seu próprio computador e dá a eles uma interface de desktop, web e celular; não é um agente nem um modelo, e também não 
+- Com qual modo de permissão o T3 Code começa?
+- Com Full access. O guia de modos de permissão o indica como padrão das novas threads: comandos e edições são executados sem pedir aprovação. Você muda isso em Settings → Threads → New threads → Permissions; os outros modos são Supervised, Auto-accept edits e Auto.
+- O que a telemetria do T3 Code envia?
+- A documentação de telemetria, lida em 23 de dezembro de 2026, descreve três níveis: Off, Minimal (padrão) e Full. Ela diz que os eventos de uso não incluem prompts, respostas nem conteúdo de arquivos e que nenhum nível envia nomes de repositórios. O Minimal envia, por exemplo, versão do app, sistema
+- Por que usar o T3 Code em vez do Claude Code ou do app do Codex?
+- O FAQ do criador dá quatro motivos: trazer sua própria assinatura, uso voltado ao remoto, um app de celular nativo e código-fonte sob licença MIT. São afirmações do criador; a PromptQuorum não comparou as ferramentas.
+- Posso fazer um fork do T3 Code?
+- Sim, do código-fonte, segundo o FAQ. A licença MIT cobre apenas o código-fonte, não o nome, a marca nominativa, os logotipos nem os ícones; um fork público precisa usar marca própria e informar que não é oficial.
+- Posso usar uma chave de API ou o OpenRouter em vez de uma assinatura?
+- Sim, segundo o FAQ: adicione outra instância de provedor em Settings → Providers com suas próprias variáveis de ambiente e seu próprio endpoint. O guia do provedor Claude descreve o OpenRouter e roteadores locais; a PromptQuorum não testou isso, e o FAQ continua respondendo "No" sobre modelos locais
+- Quais são os principais pontos fortes e limites do T3 Code?
+- Segundo o README e a documentação: uma interface para muitos agentes, um worktree git por thread, acesso remoto e apps de celular, licença MIT. Limites segundo as mesmas fontes: sem modelos locais, é preciso um agente instalado e conectado à parte, o computador precisa continuar ligado para o acesso
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Notas da última versão estável, lidas em 23 de dezembro de 2026.
+- Tratamento de dados e declarações do operador, última atualização em 22/12/2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Dados de uso do produto (telemetria)
+- Níveis de telemetria, o que é enviado ou não, retenção.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Os quatro modos e o padrão das novas threads.
+- [Análise do Orca](/pt/power-local-llm/orca-review) — uma IDE de agentes de código aberto para desktop e agentes de programação de linha de comando.
+- مراجعة T3 Code (T3Code): واجهة لوكلاء البرمجة
+- T3 Code ([t3.codes](https://t3.codes)، والشيفرة المصدرية على [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) واجهة مجانية ومفتوحة المصدر لوكلاء البرمجة المثبّتة بالفعل على حاسوبك، مثل Claude Code وCodex. يشغّل الوكلاء على جهازك ويعرض محادثاتها في تطبيق لسطح المكتب وتطبيق ويب وتطب
+- مراجعة T3 Code (T3Code): واجهة مجانية برخصة MIT لتشغيل Claude Code وCodex على سطح المكتب والويب والهاتف. الافتراضي Full access، بلا نماذج محلية.
+- **T3 Code واجهة مجانية برخصة MIT تتيح لك تشغيل وكلاء البرمجة مثل Claude Code وCodex من تطبيق واحد على سطح المكتب أو الويب أو الهاتف.** وفق وثائقه لا يتضمن نموذجًا خاصًا ولا يدعم النماذج المحلية، وتبدأ المحادثات الجديدة افتراضيًا بوضع Full access.
+- T3 Code واجهة مفتوحة المصدر لوكلاء البرمجة. تجيب الأسئلة الشائعة عن سؤال التكلفة بكلمة "Nothing": تأتي باشتراكك الخاص في الوكيل وتواصل الدفع لمزوّدك كما في السابق.
+- أحدث إصدار مستقر v0.1.17 بتاريخ 19 ديسمبر 2026؛ وآخر تحديث في المشروع الأصلي في 22 ديسمبر 2026 (أحدث إيداع)، وفق GitHub، وقُرئ في 23 ديسمبر 2026
+- الوكلاء المدعومون وفق README: Claude Code وCodex وOpenCode وGrok Build (عبر Cursor SDK المضمَّن) وAntigravity وKiro وPi وMuse Code وfx وأي وكيل ACP
+- وفق الأسئلة الشائعة تنتقل المطالبات والشيفرة من جهازك إلى مزوّدك لا إلى خوادم T3؛ وتصف وثائق القياس عن بُعد ثلاثة مستويات (Off وMinimal افتراضيًا وFull) وتقول إن أحداث الاستخدام لا تتضمن المطالبات ولا الردود ولا محتوى الملفات
+- لا يوجد دعم للنماذج المحلية؛ تجيب الأسئلة الشائعة: "No. T3 Code focuses on frontier coding agents."
+- وفق دليل أوضاع الأذونات تبدأ المحادثات الجديدة بوضع Full access الذي ينفّذ الأوامر والتعديلات دون طلب موافقة، ما لم تغيّر الإعداد الافتراضي
+- **أوضاع الأذونات** — Supervised وAuto-accept edits وAuto وFull access؛ يذكر [دليل أوضاع الأذونات](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) أن Full access هو الإعداد الافتراضي للمحادثات الجديدة، ويمكن تغييره من Settings → Threads → New threads → Permissions
+- **المطالبة نفسها، عدة نماذج** — النقر مع Shift على النماذج في أداة الاختيار عند بدء محادثة جديدة في مشروع Git يتيح اختيار عدة نماذج، ويحصل كل نموذج وفق [وثائق المحادثات](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) على محادثة وشجرة عمل مستقلتين
+- **ميزات موثّقة أخرى** — لوحة للاستخدام والحدود، وطرفية مدمجة، ومتصفح مدمج، وإدخال صوتي، راجع [وثائق المستودع](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- رقم الإصدار لا يزال 0.1.x وتُنشر نسخ ليلية عدة مرات يوميًا (GitHub Releases، قُرئت في 23 ديسمبر 2026)، لذا تتغير الميزات بسرعة؛ والمرجع للسلوك الحالي هو README والوثائق.
+- [App Store](https://apps.apple.com/sa/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=ar)
+- الإصدار المستقر الحالي هو **0.1.17** ونُشر في 19 ديسمبر 2026، وآخر تحديث في المشروع الأصلي كان أحدث إيداع بتاريخ 22 ديسمبر 2026، وفق [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17)، وقُرئ في 23 ديسمبر 2026. تتضمن ملفات الإصدار بنيات لأنظمة macOS (.dmg) وWindows (.exe) وLinux (AppI
+- تتبع هذه الخطوات [README](https://github.com/pingdotgg/t3code) و[وثائق التثبيت](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md) وقُرئتا في 23 ديسمبر 2026؛ ولم تنفّذها PromptQuorum.
+- تجيب الأسئلة الشائعة عن سؤال التكلفة بكلمة "Nothing"؛ وتواصل الدفع لمزوّد الوكيل الخاص بك.
+- السعر: تجيب الأسئلة الشائعة عن سؤال التكلفة بكلمة "Nothing" وتقول إن خدمة T3 Connect الاختيارية للوصول عن بُعد مجانية حتى 3 أجهزة متصلة لكل حساب؛ وتقول الشروط إن الخدمات تُقدَّم حاليًا دون رسوم اشتراك من T3 Tools ما لم يُذكر خلاف ذلك صراحةً
+- الجهة المشغّلة: تذكر [سياسة الخصوصية](https://t3.codes/privacy-policy) (آخر تحديث 2026-12-22، وقُرئت في 23 ديسمبر 2026) شركة T3 Tools, Inc. في سان فرانسيسكو بكاليفورنيا، وتقول إن الخدمات تُقدَّم من الولايات المتحدة وتخضع للقانون الأمريكي، وتقول أيضًا إن المعلومات الشخصية والشيفرة المصدرية والمطالبات
+- البيانات المرسلة إلى T3: تصف [وثائق القياس عن بُعد](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) المستويات Off وMinimal (الافتراضي) وFull؛ ولا تتضمن أحداث الاستخدام المطالبات ولا الردود ولا محتوى الملفات، ولا يرسل أي مستوى أسماء المستودعات. يشمل Minimal أمورًا مثل إصدار التط
+- الاشتراكات: تقول الأسئلة الشائعة إن T3 Code يلتزم بشروط Claude Code وCodex وGoogle Antigravity وGrok Build وروابط ACP الرسمية؛ وهذا قول المطوّر، فراجع الشروط الحالية لدى مزوّدك
+- تريد أن يكون القياس عن بُعد متوقفًا افتراضيًا؛ وفق الوثائق المستوى الافتراضي هو Minimal، فعليك التحويل إلى Off بنفسك
+- تريد طلبات موافقة من البداية؛ تبدأ المحادثات الجديدة بوضع Full access ما لم تغيّر الإعداد الافتراضي
+- **Cursor (الوضع المحلي)** — محرر شيفرة يضع الذكاء الاصطناعي في المقام الأول ويدعم النماذج المحلية. لا يدرج README الخاص بـ T3 Code تطبيق Cursor مزوّدًا مستقلًا، ووفق README يعمل Grok Build عبر Cursor SDK المضمَّن. راجع [مراجعة الوضع المحلي في Cursor](/ar/power-local-llm/cursor-local-mode-review).
+- **Orca** — وفق بطاقته في الدليل، بيئة تطوير مجانية ومفتوحة المصدر (MIT) لسطح المكتب تشغّل وكلاء البرمجة العاملة بسطر الأوامر في أشجار عمل git متوازية. راجع [مراجعة Orca](/ar/power-local-llm/orca-review).
+- لا. تجيب الأسئلة الشائعة: "No. T3 Code focuses on frontier coding agents."؛ وهذا موقف المطوّر لا نتيجة توصلت إليها PromptQuorum.
+- T3 Code (ويُكتب أيضًا T3Code أو t3code) هو وفق README منصة تحكم مفتوحة المصدر لوكلاء البرمجة. يشغّل وكلاء مثل Claude Code وCodex على جهازك ويمنحها واجهة واحدة لسطح المكتب والويب والهاتف؛ وهو ليس وكيلًا ولا نموذجًا ولا harness. ويوجد الأمر `t3` لسطر الأوامر.
+- بأي وضع أذونات يبدأ T3 Code؟
+- بوضع Full access. يذكره دليل أوضاع الأذونات إعدادًا افتراضيًا للمحادثات الجديدة: تُنفَّذ الأوامر والتعديلات دون طلب موافقة. يمكن تغييره من Settings → Threads → New threads → Permissions؛ والأوضاع الأخرى هي Supervised وAuto-accept edits وAuto.
+- ماذا يرسل القياس عن بُعد في T3 Code؟
+- تصف وثائق القياس عن بُعد، التي قُرئت في 23 ديسمبر 2026، ثلاثة مستويات: Off وMinimal (الافتراضي) وFull. وتقول إن أحداث الاستخدام لا تتضمن المطالبات ولا الردود ولا محتوى الملفات، وإن أي مستوى لا يرسل أسماء المستودعات. يرسل Minimal أمورًا مثل إصدار التطبيق ونظام التشغيل والمزوّد واسم النموذج وعدد الرمو
+- لماذا T3 Code بدلًا من Claude Code أو تطبيق Codex؟
+- تذكر الأسئلة الشائعة لدى المطوّر أربعة أسباب: إحضار اشتراكك الخاص، والاستخدام عن بُعد أولًا، وتطبيق هاتف أصلي، وشيفرة مصدرية برخصة MIT. وهذه أقوال المطوّر؛ ولم تقارن PromptQuorum بين الأدوات.
+- هل يمكنني عمل fork لـ T3 Code؟
+- نعم للشيفرة المصدرية، وفق الأسئلة الشائعة. تغطي رخصة MIT الشيفرة المصدرية فقط ولا تشمل الاسم والشعار والأيقونات؛ لذا يجب أن يستخدم أي fork علني علامته الخاصة ويذكر أنه غير رسمي.
+- هل يمكنني استخدام مفتاح API أو OpenRouter بدل الاشتراك؟
+- نعم وفق الأسئلة الشائعة: أضف نسخة مزوّد أخرى في Settings → Providers بمتغيرات بيئة ونقطة نهاية خاصة بها. يصف دليل مزوّد Claude خدمة OpenRouter والموجّهات المحلية؛ ولم تجرّب PromptQuorum ذلك، ولا تزال الأسئلة الشائعة تجيب بـ "No" عن النماذج المحلية.
+- ما أهم مزايا T3 Code وحدوده؟
+- وفق README والوثائق: واجهة واحدة لوكلاء كثيرين، وشجرة عمل git لكل محادثة، ووصول عن بُعد وتطبيقات هاتف، ورخصة MIT. والحدود وفق المصادر نفسها: لا نماذج محلية، والحاجة إلى وكيل مثبّت ومسجَّل الدخول بشكل منفصل، وبقاء الحاسوب قيد التشغيل عند الاستخدام عن بُعد، وبدء المحادثات الجديدة بوضع Full access، وكو
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- ملاحظات أحدث إصدار مستقر، قُرئت في 23 ديسمبر 2026.
+- معالجة البيانات وبيانات الجهة المشغّلة، آخر تحديث 2026-12-22.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- بيانات استخدام المنتج (القياس عن بُعد)
+- مستويات القياس عن بُعد وما يُرسل وما لا يُرسل ومدة الاحتفاظ.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- الأوضاع الأربعة والإعداد الافتراضي للمحادثات الجديدة.
+- [مراجعة Orca](/ar/power-local-llm/orca-review) — بيئة تطوير وكلاء مفتوحة المصدر لسطح المكتب لوكلاء البرمجة بسطر الأوامر.
+- T3 Code(T3Code) 리뷰: 오픈소스 에이전트 인터페이스
+- T3 Code([t3.codes](https://t3.codes), 소스 코드는 [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code))는 Claude Code, Codex처럼 이미 컴퓨터에 설치된 코딩 에이전트를 다루는 무료 오픈소스 인터페이스입니다. 에이전트를 사용자의 컴퓨터에서 실행하고, 그 스레드를 데스크톱 앱, 웹 앱, iOS·Android 앱에 보여 줍니다. 이 리뷰는 기능, 설치 방법, 라이선스, 가격과 개인정보 관련 설명, 그리고 제어 대상 에이전트와의 
+- T3 Code(T3Code) 리뷰: Claude Code, Codex 등을 데스크톱·웹·휴대폰에서 다루는 MIT 무료 인터페이스. 기본 권한 Full access, 로컬 모델 미지원.
+- **T3 Code는 Claude Code, Codex 같은 코딩 에이전트를 하나의 데스크톱·웹·휴대폰 앱에서 실행하게 해 주는 무료 MIT 라이선스 인터페이스입니다.** 문서에 따르면 자체 모델은 없고 로컬 모델도 지원하지 않으며, 새 스레드는 기본적으로 Full access 모드로 시작합니다.
+- T3 Code는 코딩 에이전트용 오픈소스 인터페이스입니다. FAQ는 비용 질문에 "Nothing"이라고 답하며, 본인의 에이전트 구독을 가져와 지금처럼 제공업체에 비용을 냅니다.
+- 최신 안정 버전은 v0.1.17(2026년 12월 19일)이며, 마지막 업스트림 업데이트는 2026년 12월 22일(최신 커밋)입니다. GitHub에서 2026년 12월 23일에 읽었습니다
+- README에 나온 지원 에이전트: Claude Code, Codex, OpenCode, Grok Build(번들된 Cursor SDK 사용), Antigravity, Kiro, Pi, Muse Code, fx, 그리고 모든 ACP 에이전트
+- FAQ에 따르면 프롬프트와 코드는 사용자의 컴퓨터에서 제공업체로 가며 T3 서버로는 가지 않습니다. 텔레메트리 문서는 세 단계(Off, 기본값인 Minimal, Full)를 설명하며 사용 이벤트에 프롬프트, 응답, 파일 내용이 포함되지 않는다고 밝힙니다
+- 로컬 모델은 지원하지 않으며, FAQ는 "No. T3 Code focuses on frontier coding agents."라고 답합니다
+- 권한 모드 가이드에 따르면 기본값을 바꾸지 않는 한 새 스레드는 승인 확인 없이 명령과 편집을 실행하는 Full access 모드로 시작합니다
+- **권한 모드** — Supervised, Auto-accept edits, Auto, Full access의 네 가지입니다. [권한 모드 가이드](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md)는 새 스레드의 기본값을 Full access로 밝히며, Settings → Threads → New threads → Permissions에서 바꿀 수 있습니다
+- **같은 프롬프트, 여러 모델** — Git 프로젝트의 새 스레드에서 모델 선택기를 Shift 클릭하면 여러 모델을 고를 수 있으며, [스레드 문서](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)에 따르면 모델마다 별도의 스레드와 worktree가 만들어집니다
+- **그 밖에 문서화된 기능** — 사용량·한도 대시보드, 내장 터미널, 내장 브라우저, 음성 입력이 있습니다. [저장소 문서](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)를 참고하십시오
+- 버전 번호는 아직 0.1.x이고 나이틀리 빌드가 하루에 여러 번 공개되므로(GitHub Releases, 2026년 12월 23일에 읽음) 기능이 빠르게 바뀌며, 현재 동작은 README와 문서가 기준입니다.
+- [App Store](https://apps.apple.com/kr/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=ko)
+- 현재 안정 버전은 **0.1.17**이며 2026년 12월 19일에 공개되었습니다. 마지막 업스트림 업데이트는 2026년 12월 22일의 최신 커밋입니다([GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), 2026년 12월 23일에 읽음). 릴리스 파일에는 macOS(.dmg), Windows(.exe), Linux(AppImage와 .deb) 빌드가 포함됩니다. 설치 문서에 따르면 Intel Mac용 `t3` 명령줄 실행 파일은 없지만 데스크톱 앱은 사용할 수 
+- 아래 단계는 [README](https://github.com/pingdotgg/t3code)와 [설치 문서](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md)를 따른 것으로 2026년 12월 23일에 읽었으며, PromptQuorum이 직접 실행해 보지는 않았습니다.
+- FAQ는 비용 질문에 "Nothing"이라고 답하며, 계속 본인의 에이전트 제공업체에 비용을 냅니다.
+- 가격: FAQ는 비용 질문에 "Nothing"이라고 답하며, 선택 사항인 원격 서비스 T3 Connect는 계정당 연결된 컴퓨터 3대까지 무료라고 밝힙니다. 이용 약관에 따르면 별도로 명시하지 않는 한 서비스는 현재 T3 Tools의 구독료 없이 제공됩니다
+- 운영사: [개인정보 처리방침](https://t3.codes/privacy-policy)(2026-12-22 갱신, 2026년 12월 23일에 읽음)은 캘리포니아주 샌프란시스코의 T3 Tools, Inc.를 명시하고 서비스가 미국에서 제공되며 미국 법의 적용을 받는다고 밝히며, 개인정보, 소스 코드, 프롬프트, 에이전트 응답을 AI 모델 학습에 사용하지 않는다고 밝힙니다
+- T3로 전송되는 데이터: [텔레메트리 문서](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md)는 Off, Minimal(기본값), Full 세 단계를 설명합니다. 사용 이벤트에는 프롬프트, 응답, 파일 내용이 포함되지 않으며 어느 단계에서도 저장소 이름은 전송되지 않는다고 합니다. Minimal에는 앱 버전, 운영체제, 제공업체, 모델 이름, 토큰 수 등이 해시된 ID와 함께 포함되며, 끄는 방법으로 `T3CODE_TELEMETRY_ENABLED=false`
+- 구독: FAQ에 따르면 T3 Code는 Claude Code, Codex, Google Antigravity, Grok Build, 공식 ACP 연동의 약관 범위 안에 있습니다. 이는 개발사의 주장이므로 사용 중인 제공업체의 최신 약관을 확인하십시오
+- 텔레메트리가 기본으로 꺼져 있기를 원합니다(텔레메트리 문서에 따르면 기본 단계는 Minimal이므로 직접 Off로 바꿔야 합니다)
+- 처음부터 승인 확인을 원합니다(기본값을 바꾸지 않는 한 새 스레드는 Full access로 시작합니다)
+- **Cursor(로컬 모드)** — 로컬 모델을 지원하는 AI 중심 코드 편집기입니다. T3 Code의 README는 Cursor를 독립된 제공업체로 나열하지 않으며, README에 따르면 Grok Build는 번들된 Cursor SDK로 동작합니다. [Cursor 로컬 모드 리뷰](/ko/power-local-llm/cursor-local-mode-review)를 참고하십시오.
+- **Orca** — 디렉터리 항목에 따르면 CLI 코딩 에이전트를 병렬 git worktree에서 실행하는 무료 오픈소스(MIT) 데스크톱 에이전트 IDE입니다. [Orca 리뷰](/ko/power-local-llm/orca-review)를 참고하십시오.
+- 아니요. FAQ는 "No. T3 Code focuses on frontier coding agents."라고 답합니다. 이는 개발사의 입장이며 PromptQuorum의 조사 결과가 아닙니다.
+- 아니요. FAQ에 따르면 휴대폰은 리모컨입니다. 작업은 컴퓨터가 수행하며 켜져 있어야 합니다. 휴대폰 앱은 한국 [App Store](https://apps.apple.com/kr/app/t3-code-remote-claude-more/id6787819824)에도 올라와 있으며, 2026년 12월 23일에 읽은 시점에 가격이 "무료"로 표시되었습니다(버전 2.6.2).
+- T3 Code(T3Code, t3code로도 표기)는 README에 따르면 코딩 에이전트용 오픈소스 컨트롤 플레인입니다. Claude Code, Codex 같은 에이전트를 사용자의 컴퓨터에서 실행하고 데스크톱·웹·휴대폰용 하나의 인터페이스를 제공합니다. 에이전트도, 모델도, 하네스도 아닙니다. 명령줄용으로 `t3` 명령이 있습니다.
+- T3 Code는 어떤 권한 모드로 시작합니까?
+- Full access입니다. 권한 모드 가이드는 이를 새 스레드의 기본값으로 밝히며, 명령과 편집이 승인 확인 없이 실행됩니다. Settings → Threads → New threads → Permissions에서 바꿀 수 있고, 다른 모드는 Supervised, Auto-accept edits, Auto입니다.
+- T3 Code의 텔레메트리는 무엇을 전송합니까?
+- 2026년 12월 23일에 읽은 텔레메트리 문서는 Off, Minimal(기본값), Full 세 단계를 설명합니다. 사용 이벤트에는 프롬프트, 응답, 파일 내용이 포함되지 않으며 어느 단계에서도 저장소 이름은 전송되지 않는다고 밝힙니다. Minimal은 앱 버전, 운영체제, 제공업체, 모델 이름, 토큰 수 등을 전송합니다. 단계는 Settings → General → Privacy & telemetry에서 바꿀 수 있습니다.
+- Claude Code나 Codex 앱 대신 T3 Code를 쓰는 이유는 무엇입니까?
+- 개발사의 FAQ는 네 가지를 듭니다. 본인의 구독을 그대로 쓸 수 있고, 원격 사용을 우선하며, 네이티브 휴대폰 앱이 있고, 소스 코드가 MIT 라이선스라는 점입니다. 이는 개발사의 주장이며 PromptQuorum은 도구들을 비교하지 않았습니다.
+- FAQ에 따르면 소스 코드는 가능합니다. MIT 라이선스는 소스 코드만 다루며 이름, 워드마크, 로고, 아이콘은 포함하지 않으므로, 공개 포크는 자체 브랜드를 쓰고 비공식임을 밝혀야 합니다.
+- 구독 대신 API 키나 OpenRouter를 쓸 수 있습니까?
+- FAQ에 따르면 가능합니다. Settings → Providers에서 자체 환경 변수와 엔드포인트를 가진 다른 제공업체 인스턴스를 추가합니다. Claude 제공업체 가이드는 OpenRouter와 로컬 라우터를 설명하지만 PromptQuorum은 시험해 보지 않았으며, 로컬 모델에 대해 FAQ는 여전히 "No"라고 답합니다.
+- README와 문서에 따르면 장점은 여러 에이전트를 하나의 인터페이스에서 다룰 수 있다는 점, 스레드마다 git worktree를 쓴다는 점, 원격 접속과 휴대폰 앱, MIT 라이선스입니다. 같은 자료에 따른 한계는 로컬 모델 미지원, 별도로 설치하고 로그인한 에이전트가 필요하다는 점, 원격 사용 시 컴퓨터를 켜 두어야 한다는 점, 새 스레드가 Full access로 시작한다는 점, 버전이 아직 0.1.x라는 점입니다. PromptQuorum은 앱을 직접 테스트하지 않았습니다.
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- 최신 안정 버전의 릴리스 노트(2026년 12월 23일에 읽음).
+- 데이터 처리와 운영사에 관한 설명(2026-12-22 갱신).
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- 텔레메트리 단계, 전송되는 내용과 되지 않는 내용, 보관 기간.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- [Orca 리뷰](/ko/power-local-llm/orca-review) — CLI 코딩 에이전트용 오픈소스 데스크톱 에이전트 IDE.
+
+## 2026-12-22 (vs origin/main)
+- T3 Code ([t3.codes](https://t3.codes), source code at [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) is a free, open-source interface for coding agents that are already installed on your computer, such as Claude Code and Codex. It runs the agents on your machine and shows their 
+- T3 Code (also written T3Code) review: free MIT desktop, web and phone interface for Claude Code, Codex and more. Full access by default; no local models.
+- **T3 Code is a free, MIT-licensed interface that runs coding agents such as Claude Code and Codex from one desktop, web or phone app.** Per its docs it includes no model, does not support local models and starts new threads in Full access mode by default.
+- T3 Code is an open-source interface for coding agents. Its FAQ answers the cost question with "Nothing": you bring your own agent subscription and keep paying your provider as before.
+- Latest stable release v0.1.17 of 19 December 2026; last upstream update 22 December 2026 (latest commit), per GitHub, read on 23 December 2026
+- Supported agents per the README: Claude Code, Codex, OpenCode, Grok Build (through the bundled Cursor SDK), Antigravity, Kiro, Pi, Muse Code, fx and any ACP agent
+- Prompts and code go from your machine to your provider, not to T3 servers, per the FAQ; the telemetry docs describe three levels (Off, Minimal as default, Full) and say usage events exclude prompts, responses and file contents
+- No local-model support: the FAQ answers "No. T3 Code focuses on frontier coding agents."
+- Per the permission modes guide, new threads start in Full access mode, which runs commands and edits without approval prompts, unless you change the default
+- **Permission modes** — Supervised, Auto-accept edits, Auto and Full access; the [permission modes guide](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) names Full access as the default for new threads, changeable under Settings → Threads → New threads → Permissions
+- **Same prompt, several models** — Shift-click models in the picker of a new thread in a Git project and each model gets its own thread and worktree, per the [thread docs](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **Also documented** — a usage and limits dashboard, an integrated terminal, a built-in browser and voice input, see the [repository docs](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- The version number is still 0.1.x and nightly builds appear several times a day (GitHub Releases, read on 23 December 2026), so features change quickly; the README and docs are the authority for current behavior.
+- The current stable version is **0.1.17**, published on 19 December 2026, and the last upstream update was the latest commit on 22 December 2026, per [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), read on 23 December 2026. The release assets include macOS (.dmg), Windows (.exe) a
+- These steps follow the [README](https://github.com/pingdotgg/t3code) and the [install docs](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), read on 23 December 2026; PromptQuorum has not run them.
+- The FAQ answers the cost question with "Nothing"; you keep paying your own agent provider.
+- Price: the FAQ answers the cost question with "Nothing" and says T3 Connect, the optional remote service, is free for up to 3 connected machines per account; the terms say the services are currently offered without a T3 Tools subscription fee unless stated otherwise
+- Operator: the [privacy policy](https://t3.codes/privacy-policy) (version dated 2026-12-22, read on 23 December 2026) names T3 Tools, Inc., San Francisco, California, says the services are provided from the United States under United States law, and says personal information, source code, prompts and
+- Data sent to T3: the [telemetry docs](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) describe Off, Minimal (default) and Full; usage events exclude prompts, responses and file contents, and no level sends repository names. Minimal covers items such as app version, operating sy
+- Subscriptions: the FAQ says T3 Code stays within the terms of Claude Code, Codex, Google Antigravity, Grok Build and official ACP bindings; that is the maker\'s statement, so check your provider\'s current terms
+- You want telemetry off by default; Minimal is the default level per the telemetry docs, so you must switch it to Off yourself
+- You want approval prompts from the start; new threads begin in Full access unless you change the default
+- **Cursor (local mode)** — an AI-first code editor with local model support. The T3 Code README does not list Cursor as a provider of its own; per the README, Grok Build runs through the bundled Cursor SDK. See the [Cursor local mode review](/power-local-llm/cursor-local-mode-review).
+- **Orca** — a free, open-source (MIT) desktop agent IDE that runs CLI coding agents in parallel git worktrees, per its directory entry. See the [Orca review](/power-local-llm/orca-review).
+- No. Its FAQ answers "No. T3 Code focuses on frontier coding agents."; that is the maker\'s position, not a PromptQuorum finding.
+- T3 Code (also written T3Code or t3code) is an open-source control plane for coding agents, per its README. It runs agents such as Claude Code and Codex on your own machine and gives them one desktop, web and phone interface; it is neither an agent nor a model, and not a harness. For the command line
+- Which permission mode does T3 Code start with?
+- Full access. The permission modes guide names it as the default for new threads: commands and edits run without approval prompts. You can change the default under Settings → Threads → New threads → Permissions; the other modes are Supervised, Auto-accept edits and Auto.
+- What does T3 Code\'s telemetry send?
+- The telemetry documentation, read on 23 December 2026, describes three levels: Off, Minimal (the default) and Full. It says usage events do not include prompts, responses or file contents and that no level sends repository names. Minimal sends items such as app version, operating system, provider, m
+- Why use T3 Code instead of Claude Code or the Codex app?
+- The maker\'s FAQ gives four reasons: bring your own subscription, remote-first use, a native mobile app and MIT-licensed source code. These are the maker\'s statements; PromptQuorum has not compared the tools.
+- Yes for the source code, per the FAQ. The MIT License covers source code only, not the name, wordmark, logos or icons, so a public fork must use its own branding and say that it is unofficial.
+- Can I use an API key or OpenRouter instead of a subscription?
+- Yes, per the FAQ: add another provider instance in Settings → Providers with its own environment variables and endpoint. The Claude provider guide describes OpenRouter and local routers; PromptQuorum has not tried this, and the FAQ still answers "No" on local models.
+- What are the main strengths and limits of T3 Code?
+- Per the README and docs: one interface for many agents, a git worktree per thread, remote access and phone apps, MIT license. Limits per the same sources: no local models, a separately installed and signed-in agent is required, the computer must stay on for remote use, new threads start in Full acce
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Release notes of the latest stable version, read on 23 December 2026.
+- Data handling and operator statements, version dated 2026-12-22.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Product usage data (telemetry)
+- Telemetry levels, what is and is not sent, retention.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- The four modes and the default for new threads.
+- [Orca Review](/power-local-llm/orca-review) — an open-source desktop agent IDE for CLI coding agents.
+- T3 Code (T3Code) Review: Oberfläche für Coding-Agenten
+- T3 Code ([t3.codes](https://t3.codes), Quellcode unter [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) ist eine kostenlose, quelloffene Bedienoberfläche für Agenten wie Claude Code und Codex, die bereits auf Ihrem Computer installiert sind. Sie führt die Agenten auf Ihrem Rechner
+- T3 Code (T3Code) Review: kostenlose MIT-Oberfläche für Claude Code und Codex auf Desktop, Web und Smartphone. Standard: Full access, keine lokalen Modelle.
+- **T3 Code ist eine kostenlose, MIT-lizenzierte Oberfläche, über die Sie Coding-Agenten wie Claude Code und Codex in einer Desktop-, Web- oder Smartphone-App steuern.** Laut Dokumentation enthält es kein Modell, unterstützt keine lokalen Modelle und startet neue Threads standardmäßig im Modus Full ac
+- T3 Code ist eine quelloffene Oberfläche für Coding-Agenten. Die FAQ beantwortet die Kostenfrage mit „Nothing“: Sie bringen Ihr eigenes Agenten-Abo mit und zahlen Ihren Anbieter wie bisher.
+- Aktuelle stabile Version v0.1.17 vom 19. Dezember 2026; letztes Upstream-Update am 22. Dezember 2026 (jüngster Commit), laut GitHub, gelesen am 23. Dezember 2026
+- Unterstützte Agenten laut README: Claude Code, Codex, OpenCode, Grok Build (über das mitgelieferte Cursor SDK), Antigravity, Kiro, Pi, Muse Code, fx und jeder ACP-Agent
+- Prompts und Code gehen laut FAQ von Ihrem Rechner zu Ihrem Anbieter, nicht zu T3-Servern; die Telemetrie-Dokumentation beschreibt drei Stufen (Off, Minimal als Standard, Full) und nennt Nutzungsereignisse ohne Prompts, Antworten und Dateiinhalte
+- Keine Unterstützung für lokale Modelle: Die FAQ antwortet „No. T3 Code focuses on frontier coding agents.“
+- Laut Leitfaden zu den Berechtigungsmodi starten neue Threads im Modus Full access, der Befehle und Änderungen ohne Rückfrage ausführt, solange Sie den Standard nicht ändern
+- **Berechtigungsmodi** — Supervised, Auto-accept edits, Auto und Full access; der [Leitfaden zu den Berechtigungsmodi](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) nennt Full access als Standard für neue Threads, änderbar unter Settings → Threads → New threads → Permis
+- **Derselbe Prompt, mehrere Modelle** — Mit Shift-Klick wählen Sie in der Modellauswahl eines neuen Threads in einem Git-Projekt mehrere Modelle; jedes erhält laut [Thread-Dokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) einen eigenen Thread und Worktree
+- **Außerdem dokumentiert** — ein Dashboard für Nutzung und Limits, ein integriertes Terminal, ein eingebauter Browser und Spracheingabe, siehe die [Repository-Dokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- Die Versionsnummer lautet weiterhin 0.1.x, und Nightly-Builds erscheinen mehrmals täglich (GitHub Releases, gelesen am 23. Dezember 2026); Funktionen ändern sich daher schnell, und maßgeblich sind README und Dokumentation.
+- [App Store](https://apps.apple.com/de/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=de)
+- Die aktuelle stabile Version ist **0.1.17**, veröffentlicht am 19. Dezember 2026; das letzte Upstream-Update war der jüngste Commit vom 22. Dezember 2026, laut [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), gelesen am 23. Dezember 2026. Die Release-Dateien enthalten Builds für m
+- Diese Schritte folgen dem [README](https://github.com/pingdotgg/t3code) und der [Installationsdokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), gelesen am 23. Dezember 2026; PromptQuorum hat sie nicht ausgeführt.
+- Die FAQ beantwortet die Kostenfrage mit „Nothing“; Sie zahlen weiterhin Ihren eigenen Agenten-Anbieter.
+- Preis: Die FAQ beantwortet die Kostenfrage mit „Nothing“ und nennt T3 Connect, den optionalen Remote-Dienst, für bis zu 3 verbundene Rechner pro Konto kostenlos; laut Nutzungsbedingungen werden die Dienste derzeit ohne Abo-Gebühr von T3 Tools angeboten, sofern nicht ausdrücklich anders angegeben
+- Betreiber: Die [Datenschutzerklärung](https://t3.codes/privacy-policy) (zuletzt aktualisiert am 22.12.2026, gelesen am 23. Dezember 2026) nennt T3 Tools, Inc., San Francisco, Kalifornien, sagt, die Dienste würden aus den USA erbracht und unterlägen US-Recht, und sagt, personenbezogene Daten, Quellco
+- An T3 gesendete Daten: Die [Telemetrie-Dokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) beschreibt Off, Minimal (Standard) und Full; Nutzungsereignisse enthalten keine Prompts, Antworten oder Dateiinhalte, und keine Stufe sendet Repository-Namen. Minimal umfasst e
+- Abos: Laut FAQ hält sich T3 Code an die Nutzungsbedingungen von Claude Code, Codex, Google Antigravity, Grok Build und offiziellen ACP-Anbindungen; das ist die Aussage des Herstellers, prüfen Sie daher die aktuellen Bedingungen Ihres Anbieters
+- Sie möchten Telemetrie standardmäßig ausgeschaltet; laut Telemetrie-Dokumentation ist Minimal die Standardstufe, Sie müssen also selbst auf Off stellen
+- Sie möchten von Anfang an Rückfragen vor Aktionen; neue Threads starten in Full access, solange Sie den Standard nicht ändern
+- **Cursor (lokaler Modus)** — ein KI-zentrierter Code-Editor mit Unterstützung für lokale Modelle. Die README von T3 Code führt Cursor nicht als eigenen Anbieter auf; laut README läuft Grok Build über das mitgelieferte Cursor SDK. Siehe die [Review zum lokalen Cursor-Modus](/de/power-local-llm/cursor
+- **Orca** — eine kostenlose Open-Source-Agenten-IDE für den Desktop (MIT), die CLI-Coding-Agenten laut Verzeichniseintrag in parallelen Git-Worktrees ausführt. Siehe die [Orca-Review](/de/power-local-llm/orca-review).
+- Nein. Die FAQ antwortet „No. T3 Code focuses on frontier coding agents.“; das ist die Position des Herstellers, kein Ergebnis von PromptQuorum.
+- T3 Code (auch T3Code oder t3code geschrieben) ist laut README eine Open-Source-Steuerungsebene für Coding-Agenten. Es führt Agenten wie Claude Code und Codex auf Ihrem eigenen Rechner aus und bietet eine Oberfläche für Desktop, Web und Smartphone; es ist weder ein Agent noch ein Modell und kein Harn
+- Mit welchem Berechtigungsmodus startet T3 Code?
+- Mit Full access. Der Leitfaden zu den Berechtigungsmodi nennt ihn als Standard für neue Threads: Befehle und Änderungen laufen ohne Rückfrage. Den Standard ändern Sie unter Settings → Threads → New threads → Permissions; weitere Modi sind Supervised, Auto-accept edits und Auto.
+- Was sendet die Telemetrie von T3 Code?
+- Die Telemetrie-Dokumentation, gelesen am 23. Dezember 2026, beschreibt drei Stufen: Off, Minimal (Standard) und Full. Sie sagt, Nutzungsereignisse enthielten keine Prompts, Antworten oder Dateiinhalte und keine Stufe sende Repository-Namen. Minimal sendet etwa App-Version, Betriebssystem, Anbieter, 
+- Warum T3 Code statt Claude Code oder der Codex-App?
+- Die FAQ des Herstellers nennt vier Gründe: eigenes Abo mitbringen, Remote-first-Nutzung, eine native Smartphone-App und MIT-lizenzierter Quellcode. Das sind Aussagen des Herstellers; PromptQuorum hat die Werkzeuge nicht verglichen.
+- Den Quellcode ja, laut FAQ. Die MIT-Lizenz deckt nur den Quellcode ab, nicht Namen, Wortmarke, Logos oder Icons; ein öffentlicher Fork muss daher eigenes Branding nutzen und angeben, dass er inoffiziell ist.
+- Kann ich einen API-Schlüssel oder OpenRouter statt eines Abos nutzen?
+- Ja, laut FAQ: Fügen Sie unter Settings → Providers eine weitere Anbieter-Instanz mit eigenen Umgebungsvariablen und Endpunkt hinzu. Der Leitfaden zum Claude-Anbieter beschreibt OpenRouter und lokale Router; PromptQuorum hat das nicht ausprobiert, und bei lokalen Modellen antwortet die FAQ weiterhin 
+- Was sind die wichtigsten Stärken und Grenzen von T3 Code?
+- Laut README und Dokumentation: eine Oberfläche für viele Agenten, ein Git-Worktree pro Thread, Fernzugriff und Smartphone-Apps, MIT-Lizenz. Grenzen laut denselben Quellen: keine lokalen Modelle, ein separat installierter und angemeldeter Agent ist nötig, der Rechner muss bei Fernzugriff eingeschalte
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Release-Hinweise zur aktuellen stabilen Version, gelesen am 23. Dezember 2026.
+- Angaben zu Datenverarbeitung und Betreiber, zuletzt aktualisiert am 22.12.2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Produktnutzungsdaten (Telemetrie)
+- Telemetriestufen, was gesendet wird und was nicht, Aufbewahrung.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Die vier Modi und der Standard für neue Threads.
+- [Orca-Review](/de/power-local-llm/orca-review) — eine Open-Source-Agenten-IDE für den Desktop und CLI-Coding-Agenten.
+- Avis sur T3 Code : interface open source pour agents de codage
+- Avis sur T3 Code (T3Code) : interface d\'agents de code
+- T3 Code ([t3.codes](https://t3.codes), code source sur [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) est une interface gratuite et open source pour les agents de codage déjà installés sur votre ordinateur, comme Claude Code et Codex. Elle exécute les agents sur votre machine et
+- Avis sur T3 Code (T3Code) : interface MIT gratuite pour Claude Code et Codex, sur bureau, web et mobile. Full access par défaut ; pas de modèle local.
+- **T3 Code est une interface gratuite sous licence MIT qui pilote des agents de codage comme Claude Code et Codex depuis une seule application de bureau, web ou mobile.** Selon sa documentation, il n'inclut aucun modèle, ne prend pas en charge les modèles locaux et démarre les nouveaux fils en mode F
+- T3 Code est une interface open source pour agents de codage. Sa FAQ répond « Nothing » à la question du coût : vous apportez votre propre abonnement d\'agent et continuez à payer votre fournisseur comme avant.
+- Dernière version stable v0.1.17 du 19 décembre 2026 ; dernière mise à jour en amont le 22 décembre 2026 (dernier commit), d\'après GitHub, lu le 23 décembre 2026
+- Agents pris en charge d\'après le README : Claude Code, Codex, OpenCode, Grok Build (via le SDK Cursor fourni), Antigravity, Kiro, Pi, Muse Code, fx et tout agent ACP
+- D\'après la FAQ, les prompts et le code vont de votre machine à votre fournisseur, pas aux serveurs de T3 ; la documentation de télémétrie décrit trois niveaux (Off, Minimal par défaut, Full) et indique que les événements d\'usage excluent prompts, réponses et contenus de fichiers
+- Pas de prise en charge des modèles locaux : la FAQ répond « No. T3 Code focuses on frontier coding agents. »
+- D\'après le guide des modes d\'autorisation, les nouveaux fils démarrent en mode Full access, qui exécute commandes et modifications sans demande de validation, tant que vous ne changez pas le réglage par défaut
+- **Modes d\'autorisation** — Supervised, Auto-accept edits, Auto et Full access ; le [guide des modes d\'autorisation](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) indique Full access comme réglage par défaut des nouveaux fils, modifiable dans Settings → Threads → New 
+- **Même prompt, plusieurs modèles** — un Shift-clic dans le sélecteur de modèles d\'un nouveau fil d\'un projet Git en choisit plusieurs ; chacun reçoit son propre fil et son worktree, d\'après la [documentation des fils](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **Également documentés** — un tableau de bord d\'usage et de limites, un terminal intégré, un navigateur intégré et la saisie vocale, voir la [documentation du dépôt](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- Le numéro de version reste 0.1.x et des versions nocturnes paraissent plusieurs fois par jour (GitHub Releases, lu le 23 décembre 2026) ; les fonctions évoluent donc vite, et le README et la documentation font foi pour le comportement actuel.
+- [App Store](https://apps.apple.com/fr/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=fr)
+- La version stable actuelle est la **0.1.17**, publiée le 19 décembre 2026, et la dernière mise à jour en amont est le dernier commit du 22 décembre 2026, d\'après [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), lu le 23 décembre 2026. Les fichiers de la version incluent des build
+- Ces étapes suivent le [README](https://github.com/pingdotgg/t3code) et la [documentation d\'installation](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), lus le 23 décembre 2026 ; PromptQuorum ne les a pas exécutées.
+- La FAQ répond « Nothing » à la question du coût ; vous continuez à payer votre propre fournisseur d\'agent.
+- Prix : la FAQ répond « Nothing » à la question du coût et indique que T3 Connect, le service distant optionnel, est gratuit jusqu\'à 3 machines connectées par compte ; d\'après les conditions d\'utilisation, les services sont actuellement proposés sans frais d\'abonnement T3 Tools sauf mention contr
+- Éditeur : la [politique de confidentialité](https://t3.codes/privacy-policy) (dernière mise à jour le 22/12/2026, lue le 23 décembre 2026) nomme T3 Tools, Inc., San Francisco, Californie, indique que les services sont fournis depuis les États-Unis et régis par le droit américain, et déclare que les 
+- Données envoyées à T3 : la [documentation de télémétrie](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) décrit Off, Minimal (par défaut) et Full ; les événements d\'usage excluent prompts, réponses et contenus de fichiers, et aucun niveau n\'envoie de noms de dépôts. Minimal c
+- Abonnements : d\'après la FAQ, T3 Code reste dans les conditions de Claude Code, Codex, Google Antigravity, Grok Build et des liaisons ACP officielles ; c\'est la déclaration du créateur, consultez donc les conditions actuelles de votre fournisseur
+- Vous voulez que la télémétrie soit désactivée par défaut ; d\'après la documentation de télémétrie, Minimal est le niveau par défaut, il faut donc passer vous-même sur Off
+- Vous voulez des demandes de validation dès le départ ; les nouveaux fils démarrent en Full access tant que vous ne changez pas le réglage par défaut
+- **OpenCode** — un agent de codage open source axé sur le terminal, avec de nombreux fournisseurs de modèles, y compris locaux ; T3 Code le liste comme agent pris en charge. Voir le [avis sur OpenCode](/fr/power-local-llm/opencode-review).
+- **Cline** — un agent de codage autonome pour VS Code avec édition de fichiers ; il s\'exécute dans l\'éditeur plutôt que comme couche de contrôle séparée. Voir le [avis sur Cline](/fr/power-local-llm/cline-review).
+- **Cursor (mode local)** — un éditeur de code centré sur l\'IA avec prise en charge des modèles locaux. Le README de T3 Code ne liste pas Cursor comme fournisseur à part entière ; d\'après le README, Grok Build passe par le SDK Cursor fourni. Voir l\'[avis sur le mode local de Cursor](/fr/power-local
+- **Orca** — un IDE d\'agents de bureau gratuit et open source (MIT) qui exécute des agents de codage en ligne de commande dans des worktrees git parallèles, d\'après sa fiche du répertoire. Voir l\'[avis sur Orca](/fr/power-local-llm/orca-review).
+- Non. Sa FAQ répond « No. T3 Code focuses on frontier coding agents. » ; c\'est la position du créateur, pas une conclusion de PromptQuorum.
+- T3 Code (aussi écrit T3Code ou t3code) est, d\'après son README, un plan de contrôle open source pour agents de codage. Il exécute des agents comme Claude Code et Codex sur votre propre machine et leur donne une interface unique de bureau, web et mobile ; ce n\'est ni un agent ni un modèle, et pas u
+- Avec quel mode d\'autorisation T3 Code démarre-t-il ?
+- Avec Full access. Le guide des modes d\'autorisation le donne comme réglage par défaut des nouveaux fils : commandes et modifications s\'exécutent sans validation. Vous changez ce réglage dans Settings → Threads → New threads → Permissions ; les autres modes sont Supervised, Auto-accept edits et Aut
+- Qu\'envoie la télémétrie de T3 Code ?
+- La documentation de télémétrie, lue le 23 décembre 2026, décrit trois niveaux : Off, Minimal (par défaut) et Full. Elle indique que les événements d\'usage ne contiennent ni prompts, ni réponses, ni contenus de fichiers, et qu\'aucun niveau n\'envoie de noms de dépôts. Minimal envoie par exemple la 
+- Pourquoi T3 Code plutôt que Claude Code ou l\'application Codex ?
+- La FAQ du créateur donne quatre raisons : apporter son propre abonnement, un usage axé sur le distant, une application mobile native et un code source sous licence MIT. Ce sont des déclarations du créateur ; PromptQuorum n\'a pas comparé les outils.
+- Oui pour le code source, d\'après la FAQ. La licence MIT ne couvre que le code source, pas le nom, le logotype, les logos ni les icônes ; un fork public doit donc utiliser sa propre marque et indiquer qu\'il est non officiel.
+- Puis-je utiliser une clé d\'API ou OpenRouter plutôt qu\'un abonnement ?
+- Oui, d\'après la FAQ : ajoutez une autre instance de fournisseur dans Settings → Providers, avec ses propres variables d\'environnement et son propre point d\'accès. Le guide du fournisseur Claude décrit OpenRouter et les routeurs locaux ; PromptQuorum ne l\'a pas essayé, et la FAQ répond toujours «
+- Quels sont les principaux atouts et limites de T3 Code ?
+- D\'après le README et la documentation : une interface pour de nombreux agents, un worktree git par fil, l\'accès à distance et des applications mobiles, la licence MIT. Limites d\'après les mêmes sources : pas de modèles locaux, un agent installé et connecté à part est nécessaire, l\'ordinateur doi
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Notes de version de la dernière version stable, lues le 23 décembre 2026.
+- Traitement des données et déclarations de l\'éditeur, dernière mise à jour le 22/12/2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Données d\'usage du produit (télémétrie)
+- Niveaux de télémétrie, ce qui est envoyé ou non, conservation.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Les quatre modes et le réglage par défaut des nouveaux fils.
+- [Avis sur OpenCode](/fr/power-local-llm/opencode-review) — un agent de codage open source axé sur le terminal.
+- [Avis sur Cline](/fr/power-local-llm/cline-review) — un agent de codage autonome pour VS Code.
+- [Avis sur Orca](/fr/power-local-llm/orca-review) — un IDE d\'agents de bureau open source pour agents de codage en ligne de commande.
+- T3 Code（T3Code）レビュー：エージェント用OSS
+- T3 Code（[t3.codes](https://t3.codes)、ソースコードは[github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)）は、Claude CodeやCodexなど、既にコンピューターにインストールされているコーディングエージェントを操作するための、無料のオープンソースのインターフェースです。エージェントは手元のマシンで動作し、そのスレッドをデスクトップアプリ、Webアプリ、iOS・Androidアプリで表示します。このレビューでは、機能、インストール方法、ライセンス、価格とプライバシーに関する
+- T3 Code（T3Code）のレビュー。Claude CodeやCodexなどをデスクトップ・Web・スマホから操作できるMIT無料OSS。初期設定はFull access、ローカルモデルは非対応。
+- **T3 Codeは、Claude CodeやCodexなどのコーディングエージェントを、ひとつのデスクトップ・Web・スマホ用アプリから動かせる、無料でMITライセンスのインターフェースです。** ドキュメントによれば独自のモデルは含まず、ローカルモデルにも対応せず、新しいスレッドは初期設定でFull accessモードで始まります。
+- T3 Codeはコーディングエージェント用のオープンソースのインターフェースです。FAQは費用の質問に「Nothing」と答えており、ご自身のエージェントのサブスクリプションを持ち込み、これまでどおりプロバイダーに支払います。
+- 最新の安定版はv0.1.17（2026年12月19日）で、最後のアップストリーム更新は2026年12月22日（最新コミット）です。GitHubで2026年12月23日に読み取りました
+- READMEによる対応エージェント：Claude Code、Codex、OpenCode、Grok Build（同梱のCursor SDK経由）、Antigravity、Kiro、Pi、Muse Code、fx、およびACP対応の任意のエージェント
+- FAQによれば、プロンプトとコードはお使いのマシンからプロバイダーへ送られ、T3のサーバーには送られません。テレメトリのドキュメントは3段階（Off、既定のMinimal、Full）を説明し、利用イベントにはプロンプト、応答、ファイルの内容が含まれないと述べています
+- ローカルモデルには非対応で、FAQは「No. T3 Code focuses on frontier coding agents.」と答えています
+- 権限モードのガイドによれば、既定を変更しない限り、新しいスレッドはFull accessモード（承認の確認なしでコマンドの実行と編集を行うモード）で始まります
+- **権限モード** — Supervised、Auto-accept edits、Auto、Full accessの4種類です。[権限モードのガイド](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md)は新しいスレッドの既定をFull accessとしており、Settings → Threads → New threads → Permissionsで変更できます
+- **同じプロンプトを複数モデルで** — Gitプロジェクトの新しいスレッドでモデル選択をShiftクリックすると複数を選べ、[スレッドのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)によれば、モデルごとに別のスレッドとworktreeが作られます
+- **そのほかの文書化された機能** — 使用量と上限のダッシュボード、内蔵ターミナル、内蔵ブラウザ、音声入力があります。[リポジトリのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)を参照してください
+- バージョン番号はまだ0.1.xで、ナイトリービルドは1日に数回公開されているため（GitHub Releases、2026年12月23日に読み取り）機能の変化は速く、現在の挙動についてはREADMEとドキュメントが基準になります。
+- [App Store](https://apps.apple.com/jp/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=ja)
+- 現在の安定版は**0.1.17**で、2026年12月19日に公開されました。最後のアップストリーム更新は2026年12月22日の最新コミットです（[GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17)、2026年12月23日に読み取り）。リリースのファイルにはmacOS（.dmg）、Windows（.exe）、Linux（AppImageと.deb）のビルドが含まれます。インストールのドキュメントによれば、Intel Mac向けの`t3`コマンドライン実行ファイルはありませんが、デスクトップアプリは利用できます。A
+- 以下の手順は[README](https://github.com/pingdotgg/t3code)と[インストールのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md)に基づき、2026年12月23日に読み取ったものです。PromptQuorumは実行していません。
+- FAQは費用の質問に「Nothing」と答えており、引き続きご自身のエージェントのプロバイダーに支払います。
+- 価格：FAQは費用の質問に「Nothing」と答え、任意のリモートサービスT3 Connectは1アカウントあたり最大3台の接続マシンまで無料としています。利用規約によれば、明示がない限り、サービスは現在T3 Toolsのサブスクリプション料金なしで提供されています
+- 運営元：[プライバシーポリシー](https://t3.codes/privacy-policy)（2026-12-22更新、2026年12月23日に読み取り）は、カリフォルニア州サンフランシスコのT3 Tools, Inc.を挙げ、サービスは米国から提供され米国法に準拠すると述べています。また、個人情報、ソースコード、プロンプト、エージェントの応答をAIモデルの学習に使用しないと述べています
+- T3に送られるデータ：[テレメトリのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md)はOff、Minimal（既定）、Fullの3段階を説明しています。利用イベントにはプロンプト、応答、ファイルの内容は含まれず、どの段階でもリポジトリ名は送られないとのことです。Minimalはアプリのバージョン、OS、プロバイダー、モデル名、トークン数などをハッシュ化したIDとともに含みます。オフにする方法として`T3CODE_TELEMETRY_ENABLED=false`と`DO_NOT_TRACK=
+- サブスクリプション：FAQによれば、T3 CodeはClaude Code、Codex、Google Antigravity、Grok Build、公式ACP連携の規約の範囲内です。これは開発元の主張ですので、ご利用のプロバイダーの最新の規約を確認してください
+- テレメトリを初期設定でオフにしたい（テレメトリのドキュメントによれば既定はMinimalなので、ご自身でOffに切り替える必要があります）
+- 最初から承認の確認がほしい（既定を変更しない限り、新しいスレッドはFull accessで始まります）
+- **Cursor（ローカルモード）** — ローカルモデルに対応する、AI中心のコードエディターです。T3 CodeのREADMEはCursorを独立したプロバイダーとしては挙げておらず、READMEによればGrok Buildは同梱のCursor SDK経由で動作します。[Cursorローカルモードのレビュー](/ja/power-local-llm/cursor-local-mode-review)を参照してください。
+- **Orca** — ディレクトリの項目によれば、CLIのコーディングエージェントを並列のgit worktreeで動かす、無料のオープンソース（MIT）のデスクトップ版エージェントIDEです。[Orcaのレビュー](/ja/power-local-llm/orca-review)を参照してください。
+- いいえ。FAQは「No. T3 Code focuses on frontier coding agents.」と答えています。これは開発元の見解であり、PromptQuorumの調査結果ではありません。
+- いいえ。FAQによれば、スマホはリモコンです。作業を行うのはコンピューターで、起動したままにする必要があります。スマホアプリは日本の[App Store](https://apps.apple.com/jp/app/t3-code-remote-claude-more/id6787819824)でも配信されており、2026年12月23日に読み取った時点で価格は「無料」と表示されていました（バージョン2.6.2）。
+- T3 Code（T3Codeやt3codeとも表記されます）は、READMEによれば、コーディングエージェント用のオープンソースのコントロールプレーンです。Claude CodeやCodexなどのエージェントをお使いのマシンで動かし、デスクトップ・Web・スマホ用のひとつのインターフェースを与えます。エージェントでもモデルでもハーネスでもありません。コマンドライン用に`t3`コマンドがあります。
+- Full accessです。権限モードのガイドは、これを新しいスレッドの既定としており、コマンドの実行と編集が承認の確認なしで行われます。既定はSettings → Threads → New threads → Permissionsで変更でき、ほかのモードはSupervised、Auto-accept edits、Autoです。
+- 2026年12月23日に読み取ったテレメトリのドキュメントは、Off、Minimal（既定）、Fullの3段階を説明しています。利用イベントにはプロンプト、応答、ファイルの内容が含まれず、どの段階でもリポジトリ名は送られないと述べています。Minimalが送るのは、アプリのバージョン、OS、プロバイダー、モデル名、トークン数などです。段階はSettings → General → Privacy & telemetryで変更できます。
+- Claude CodeやCodexアプリではなくT3 Codeを使う理由は何ですか？
+- 開発元のFAQは4つの理由を挙げています。自分のサブスクリプションを持ち込めること、リモート優先の使い方、ネイティブのスマホアプリ、MITライセンスのソースコードです。これは開発元の主張であり、PromptQuorumはツールを比較していません。
+- FAQによれば、ソースコードについては可能です。MITライセンスが対象とするのはソースコードのみで、名称、ロゴタイプ、ロゴ、アイコンは含まれません。公開するフォークは独自のブランドを使い、非公式であることを明記する必要があります。
+- サブスクリプションの代わりにAPIキーやOpenRouterを使えますか？
+- FAQによれば可能です。Settings → Providersで、独自の環境変数とエンドポイントを持つ別のプロバイダーインスタンスを追加します。Claudeプロバイダーのガイドは、OpenRouterとローカルルーターについて説明していますが、PromptQuorumは試していません。ローカルモデルについてFAQは引き続き「No」と答えています。
+- READMEとドキュメントによれば、長所は、多数のエージェントをひとつのインターフェースで扱えること、スレッドごとのgit worktree、リモートアクセスとスマホアプリ、MITライセンスです。同じ資料による限界は、ローカルモデル非対応、別途インストールしてサインインしたエージェントが必要なこと、リモート利用ではコンピューターを起動したままにする必要があること、新しいスレッドがFull accessで始まること、バージョンがまだ0.1.xであることです。PromptQuorumはアプリを実際には試していません。
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- 最新の安定版のリリースノート（2026年12月23日に読み取り）。
+- データの扱いと運営元に関する記載（2026-12-22更新）。
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- テレメトリの段階、送信される内容とされない内容、保持期間。
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- [Orcaレビュー](/ja/power-local-llm/orca-review) — CLIコーディングエージェント向けのオープンソースのデスクトップ版エージェントIDE。
+- T3 Code（T3Code）评测：编码代理开源界面
+- T3 Code（[t3.codes](https://t3.codes)，源代码见 [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)）是一个免费开源的界面，用来操控已安装在您电脑上的编码代理，例如 Claude Code 和 Codex。它在您自己的机器上运行代理，并在桌面应用、网页应用以及 iOS 和 Android 应用中显示这些代理的会话线程。本评测涵盖它的功能、安装方式、许可证、定价与隐私声明，以及它与所操控代理的区别。PromptQuorum 没有实际测试过该应用；所有内容均来自开发方的网站、文档和 
+- T3 Code（T3Code）评测：MIT 许可的免费界面，可在桌面、网页和手机上操控 Claude Code、Codex 等代理。默认 Full access，不支持本地模型。
+- **T3 Code 是一个免费、MIT 许可的界面，让您通过同一个桌面、网页或手机应用运行 Claude Code 和 Codex 等编码代理。** 据其文档，它不自带模型，不支持本地模型，新线程默认以 Full access 模式开始。
+- T3 Code 是面向编码代理的开源界面。其 FAQ 对费用问题的回答是“Nothing”：您自带代理订阅，继续像以前一样向服务商付费。
+- 最新稳定版为 v0.1.17（2026 年 12 月 19 日）；上游最近一次更新是 2026 年 12 月 22 日（最新提交），据 GitHub，读取日期为 2026 年 12 月 23 日
+- README 列出的支持代理：Claude Code、Codex、OpenCode、Grok Build（通过内置的 Cursor SDK）、Antigravity、Kiro、Pi、Muse Code、fx，以及任何 ACP 代理
+- 据 FAQ，提示词和代码从您的机器发送给您的服务商，而不是发送到 T3 的服务器；遥测文档描述了三个级别（Off、默认的 Minimal、Full），并称使用事件不包含提示词、回复和文件内容
+- 不支持本地模型；FAQ 的回答是“No. T3 Code focuses on frontier coding agents.”
+- 据权限模式指南，除非您更改默认设置，新线程以 Full access 模式开始，即无需确认即可执行命令和编辑
+- **权限模式** — Supervised、Auto-accept edits、Auto 和 Full access 四种；[权限模式指南](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md)将 Full access 列为新线程的默认模式，可在 Settings → Threads → New threads → Permissions 中更改
+- **同一提示词，多个模型** — 在 Git 项目的新线程中按住 Shift 点击模型选择器可选多个模型；据[线程文档](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)，每个模型会获得独立的线程和 worktree
+- **其他有文档说明的功能** — 用量与限额面板、内置终端、内置浏览器和语音输入，参见[仓库文档](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- 版本号仍为 0.1.x，每日构建版每天发布多次（GitHub Releases，读取日期为 2026 年 12 月 23 日），功能变化很快；当前行为以 README 和文档为准。
+- [App Store](https://apps.apple.com/cn/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=zh-CN)
+- 当前稳定版本为 **0.1.17**，发布于 2026 年 12 月 19 日；上游最近一次更新是 2026 年 12 月 22 日的最新提交，来源为 [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17)，读取日期为 2026 年 12 月 23 日。发布文件包含 macOS（.dmg）、Windows（.exe）和 Linux（AppImage 与 .deb）构建。安装文档称 Intel Mac 没有 `t3` 命令行可执行文件，但可使用桌面应用。App Store 页面（版本 2.6.2，在中国区商店显示为免费
+- 以下步骤依据 [README](https://github.com/pingdotgg/t3code) 和[安装文档](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md)，读取日期为 2026 年 12 月 23 日；PromptQuorum 没有实际执行。
+- FAQ 对费用问题的回答是“Nothing”；您继续向自己的代理服务商付费。
+- 价格：FAQ 对费用问题的回答是“Nothing”，并称可选的远程服务 T3 Connect 每个账户最多 3 台已连接机器免费；据服务条款，除非明确另有说明，这些服务目前不收取 T3 Tools 的订阅费
+- 运营方：[隐私政策](https://t3.codes/privacy-policy)（2026-12-22 更新，读取日期为 2026 年 12 月 23 日）写明 T3 Tools, Inc.，地址为加利福尼亚州旧金山，并称服务由美国提供、受美国法律管辖；它还称个人信息、源代码、提示词和代理回复不会用于训练 AI 模型
+- 发送给 T3 的数据：[遥测文档](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md)描述了 Off、Minimal（默认）和 Full 三个级别；使用事件不包含提示词、回复和文件内容，任何级别都不发送仓库名称。Minimal 包含应用版本、操作系统、服务商、模型名称和 token 数量等，并使用哈希后的 ID；文档给出 `T3CODE_TELEMETRY_ENABLED=false` 和 `DO_NOT_TRACK=1` 用于关闭，并称使用事件的保留期为五年
+- 订阅：据 FAQ，T3 Code 符合 Claude Code、Codex、Google Antigravity、Grok Build 和官方 ACP 对接的条款；这是开发方的说法，请自行核对您的服务商当前条款
+- 您希望遥测默认关闭；据遥测文档，默认级别是 Minimal，需要您自己切换到 Off
+- 您希望一开始就有确认提示；除非您更改默认设置，新线程以 Full access 开始
+- **Cursor（本地模式）** — 支持本地模型、以 AI 为核心的代码编辑器。T3 Code 的 README 没有把 Cursor 列为独立的服务商；据 README，Grok Build 通过内置的 Cursor SDK 运行。参见 [Cursor 本地模式评测](/zh/power-local-llm/cursor-local-mode-review)。
+- **Orca** — 据目录条目，这是一款免费开源（MIT）的桌面代理 IDE，在并行的 git worktree 中运行命令行编码代理。参见 [Orca 评测](/zh/power-local-llm/orca-review)。
+- 不能。其 FAQ 回答“No. T3 Code focuses on frontier coding agents.”；这是开发方的立场，不是 PromptQuorum 的结论。
+- 据其 README，T3 Code（也写作 T3Code 或 t3code）是面向编码代理的开源控制平面。它在您自己的机器上运行 Claude Code 和 Codex 等代理，并提供统一的桌面、网页和手机界面；它不是代理，也不是模型，更不是 harness。命令行方面有 `t3` 命令。
+- Full access。权限模式指南将其列为新线程的默认模式：命令和编辑无需确认即可执行。可在 Settings → Threads → New threads → Permissions 中更改；其他模式为 Supervised、Auto-accept edits 和 Auto。
+- 2026 年 12 月 23 日读取的遥测文档描述了三个级别：Off、Minimal（默认）和 Full。文档称使用事件不包含提示词、回复和文件内容，任何级别都不发送仓库名称。Minimal 会发送应用版本、操作系统、服务商、模型名称和 token 数量等。级别可在 Settings → General → Privacy & telemetry 中更改。
+- 为什么用 T3 Code，而不是 Claude Code 或 Codex 应用？
+- 开发方的 FAQ 给出四个理由：自带订阅、以远程使用为先、原生手机应用，以及 MIT 许可的源代码。这些是开发方的说法；PromptQuorum 没有比较过这些工具。
+- 据 FAQ，源代码可以。MIT 许可只覆盖源代码，不包括名称、文字标志、徽标和图标；公开的 fork 必须使用自己的品牌，并注明它是非官方版本。
+- 可以用 API 密钥或 OpenRouter 代替订阅吗？
+- 据 FAQ 可以：在 Settings → Providers 中添加另一个服务商实例，配置它自己的环境变量和端点。Claude 服务商指南介绍了 OpenRouter 和本地路由器；PromptQuorum 没有试用过，而 FAQ 对本地模型的回答仍是“No”。
+- 据 README 和文档，优点包括：用一个界面管理多个代理、每个线程一个 git worktree、远程访问和手机应用、MIT 许可。同样来源提到的局限包括：不支持本地模型、需要另外安装并登录代理、远程使用时电脑必须保持开机、新线程以 Full access 开始，以及版本仍为 0.1.x。PromptQuorum 没有实际测试过该应用。
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- 最新稳定版的发布说明，读取日期为 2026 年 12 月 23 日。
+- 数据处理与运营方说明，2026-12-22 更新。
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- [Orca 评测](/zh/power-local-llm/orca-review) — 面向命令行编码代理的开源桌面代理 IDE。
+- Reseña de T3 Code (T3Code): interfaz para agentes
+- T3 Code ([t3.codes](https://t3.codes), código fuente en [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) es una interfaz gratuita y de código abierto para los agentes de programación que ya tienes instalados en tu ordenador, como Claude Code y Codex. Ejecuta los agentes en tu equi
+- Reseña de T3 Code (T3Code): interfaz gratuita MIT para Claude Code, Codex y más en escritorio, web y móvil. Full access por defecto; sin modelos locales.
+- **T3 Code es una interfaz gratuita con licencia MIT que maneja agentes de programación como Claude Code y Codex desde una sola aplicación de escritorio, web o móvil.** Según su documentación, no incluye ningún modelo, no admite modelos locales y, por defecto, inicia los hilos nuevos en modo Full acc
+- T3 Code es una interfaz de código abierto para agentes de programación. Su FAQ responde "Nothing" a la pregunta del coste: traes tu propia suscripción de agente y sigues pagando a tu proveedor como antes.
+- Última versión estable v0.1.17 del 19 de diciembre de 2026; última actualización del proyecto el 22 de diciembre de 2026 (commit más reciente), según GitHub, leído el 23 de diciembre de 2026
+- Agentes compatibles según el README: Claude Code, Codex, OpenCode, Grok Build (mediante el SDK de Cursor incluido), Antigravity, Kiro, Pi, Muse Code, fx y cualquier agente ACP
+- Según la FAQ, los prompts y el código van de tu equipo a tu proveedor, no a los servidores de T3; la documentación de telemetría describe tres niveles (Off, Minimal por defecto, Full) y dice que los eventos de uso excluyen prompts, respuestas y contenido de archivos
+- No hay compatibilidad con modelos locales: la FAQ responde "No. T3 Code focuses on frontier coding agents."
+- Según la guía de modos de permisos, los hilos nuevos empiezan en modo Full access, que ejecuta comandos y ediciones sin pedir aprobación, salvo que cambies el valor por defecto
+- **Modos de permisos** — Supervised, Auto-accept edits, Auto y Full access; la [guía de modos de permisos](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) indica Full access como valor por defecto de los hilos nuevos, que se cambia en Settings → Threads → New threads → Pe
+- **Mismo prompt, varios modelos** — con Shift+clic eliges varios modelos en el selector de un hilo nuevo de un proyecto Git; cada uno recibe su propio hilo y worktree, según la [documentación de hilos](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **También documentados** — un panel de uso y límites, un terminal integrado, un navegador integrado y entrada por voz, consulta la [documentación del repositorio](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- El número de versión sigue siendo 0.1.x y las compilaciones nocturnas aparecen varias veces al día (GitHub Releases, leído el 23 de diciembre de 2026), así que las funciones cambian rápido; el README y la documentación son la referencia del comportamiento actual.
+- [App Store](https://apps.apple.com/es/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=es)
+- La versión estable actual es la **0.1.17**, publicada el 19 de diciembre de 2026, y la última actualización del proyecto fue el commit más reciente del 22 de diciembre de 2026, según [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), leído el 23 de diciembre de 2026. Los archivos de
+- Estos pasos siguen el [README](https://github.com/pingdotgg/t3code) y la [documentación de instalación](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), leídos el 23 de diciembre de 2026; PromptQuorum no los ha ejecutado.
+- La FAQ responde "Nothing" a la pregunta del coste; sigues pagando a tu propio proveedor de agentes.
+- Precio: la FAQ responde "Nothing" a la pregunta del coste y dice que T3 Connect, el servicio remoto opcional, es gratuito hasta 3 equipos conectados por cuenta; según los términos, los servicios se ofrecen actualmente sin cuota de suscripción de T3 Tools salvo que se indique claramente lo contrario
+- Operador: la [política de privacidad](https://t3.codes/privacy-policy) (última actualización el 22/12/2026, leída el 23 de diciembre de 2026) nombra a T3 Tools, Inc., San Francisco, California, dice que los servicios se prestan desde Estados Unidos y se rigen por la ley estadounidense, y afirma que 
+- Datos enviados a T3: la [documentación de telemetría](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) describe Off, Minimal (por defecto) y Full; los eventos de uso excluyen prompts, respuestas y contenido de archivos, y ningún nivel envía nombres de repositorios. Minimal abarc
+- Suscripciones: según la FAQ, T3 Code cumple los términos de Claude Code, Codex, Google Antigravity, Grok Build y los enlaces ACP oficiales; es una afirmación del creador, así que consulta los términos actuales de tu proveedor
+- Quieres que la telemetría esté desactivada por defecto; según la documentación de telemetría, Minimal es el nivel por defecto, así que tendrías que cambiar tú a Off
+- Quieres peticiones de aprobación desde el principio; los hilos nuevos empiezan en Full access salvo que cambies el valor por defecto
+- **Cursor (modo local)** — un editor de código centrado en IA con compatibilidad con modelos locales. El README de T3 Code no lista Cursor como proveedor propio; según el README, Grok Build funciona mediante el SDK de Cursor incluido. Consulta la [reseña del modo local de Cursor](/es/power-local-llm/
+- **Orca** — un IDE de agentes de escritorio gratuito y de código abierto (MIT) que ejecuta agentes de programación de línea de comandos en worktrees de git paralelos, según su ficha del directorio. Consulta la [reseña de Orca](/es/power-local-llm/orca-review).
+- No. Su FAQ responde "No. T3 Code focuses on frontier coding agents."; es la postura del creador, no una conclusión de PromptQuorum.
+- T3 Code (también escrito T3Code o t3code) es, según su README, un plano de control de código abierto para agentes de programación. Ejecuta agentes como Claude Code y Codex en tu propio equipo y les da una interfaz de escritorio, web y móvil; no es un agente ni un modelo, y tampoco un harness. Para l
+- ¿Con qué modo de permisos empieza T3 Code?
+- Con Full access. La guía de modos de permisos lo indica como valor por defecto de los hilos nuevos: los comandos y las ediciones se ejecutan sin pedir aprobación. Puedes cambiarlo en Settings → Threads → New threads → Permissions; los otros modos son Supervised, Auto-accept edits y Auto.
+- ¿Qué envía la telemetría de T3 Code?
+- La documentación de telemetría, leída el 23 de diciembre de 2026, describe tres niveles: Off, Minimal (por defecto) y Full. Dice que los eventos de uso no incluyen prompts, respuestas ni contenido de archivos y que ningún nivel envía nombres de repositorios. Minimal envía, por ejemplo, la versión de
+- ¿Por qué usar T3 Code en lugar de Claude Code o la aplicación de Codex?
+- La FAQ del creador da cuatro motivos: traer tu propia suscripción, uso orientado a remoto, una aplicación móvil nativa y código fuente con licencia MIT. Son afirmaciones del creador; PromptQuorum no ha comparado las herramientas.
+- ¿Puedo hacer un fork de T3 Code?
+- Sí, del código fuente, según la FAQ. La licencia MIT cubre solo el código fuente, no el nombre, el logotipo, los logos ni los iconos; un fork público debe usar su propia marca e indicar que no es oficial.
+- ¿Puedo usar una clave de API u OpenRouter en lugar de una suscripción?
+- Sí, según la FAQ: añade otra instancia de proveedor en Settings → Providers con sus propias variables de entorno y su propio endpoint. La guía del proveedor Claude describe OpenRouter y los enrutadores locales; PromptQuorum no lo ha probado, y la FAQ sigue respondiendo "No" sobre los modelos locales
+- ¿Cuáles son las principales ventajas y límites de T3 Code?
+- Según el README y la documentación: una interfaz para muchos agentes, un worktree de git por hilo, acceso remoto y aplicaciones móviles, licencia MIT. Límites según las mismas fuentes: sin modelos locales, hace falta un agente instalado y con sesión iniciada aparte, el ordenador debe seguir encendid
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Notas de la última versión estable, leídas el 23 de diciembre de 2026.
+- Tratamiento de datos y declaraciones del operador, última actualización el 22/12/2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Datos de uso del producto (telemetría)
+- Niveles de telemetría, qué se envía y qué no, conservación.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Los cuatro modos y el valor por defecto de los hilos nuevos.
+- [Reseña de Orca](/es/power-local-llm/orca-review) — un IDE de agentes de escritorio de código abierto para agentes de programación de línea de comandos.
+- Análise do T3 Code (T3Code): interface de agentes
+- O T3 Code ([t3.codes](https://t3.codes), código-fonte em [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) é uma interface gratuita e de código aberto para agentes de programação que já estão instalados no seu computador, como Claude Code e Codex. Ele executa os agentes na sua máqu
+- Análise do T3 Code (T3Code): interface gratuita MIT para Claude Code e Codex no desktop, na web e no celular. Full access por padrão; sem modelos locais.
+- **O T3 Code é uma interface gratuita sob licença MIT que executa agentes de programação como Claude Code e Codex a partir de um único app de desktop, web ou celular.** Segundo a documentação, ele não inclui modelo, não oferece suporte a modelos locais e inicia novas threads em modo Full access por p
+- O T3 Code é uma interface de código aberto para agentes de programação. O FAQ responde "Nothing" à pergunta sobre custo: você traz sua própria assinatura de agente e continua pagando seu provedor como antes.
+- Última versão estável v0.1.17 de 19 de dezembro de 2026; última atualização upstream em 22 de dezembro de 2026 (commit mais recente), segundo o GitHub, lido em 23 de dezembro de 2026
+- Agentes compatíveis segundo o README: Claude Code, Codex, OpenCode, Grok Build (pelo SDK do Cursor incluído), Antigravity, Kiro, Pi, Muse Code, fx e qualquer agente ACP
+- Segundo o FAQ, prompts e código vão do seu computador para o seu provedor, não para servidores da T3; a documentação de telemetria descreve três níveis (Off, Minimal como padrão, Full) e diz que os eventos de uso excluem prompts, respostas e conteúdo de arquivos
+- Não há suporte a modelos locais: o FAQ responde "No. T3 Code focuses on frontier coding agents."
+- Segundo o guia de modos de permissão, novas threads começam no modo Full access, que executa comandos e edições sem pedir aprovação, a menos que você mude o padrão
+- **Modos de permissão** — Supervised, Auto-accept edits, Auto e Full access; o [guia de modos de permissão](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) indica Full access como padrão das novas threads, alterável em Settings → Threads → New threads → Permissions
+- **Mesmo prompt, vários modelos** — com Shift+clique você escolhe vários modelos no seletor de uma nova thread em um projeto Git; cada um recebe sua própria thread e worktree, segundo a [documentação de threads](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **Também documentados** — um painel de uso e limites, um terminal integrado, um navegador integrado e entrada por voz, veja a [documentação do repositório](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- O número da versão continua 0.1.x e builds noturnos aparecem várias vezes ao dia (GitHub Releases, lido em 23 de dezembro de 2026), então os recursos mudam rápido; o README e a documentação são a referência do comportamento atual.
+- [App Store](https://apps.apple.com/br/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=pt-BR)
+- A versão estável atual é a **0.1.17**, publicada em 19 de dezembro de 2026, e a última atualização upstream foi o commit mais recente de 22 de dezembro de 2026, segundo o [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), lido em 23 de dezembro de 2026. Os arquivos da versão incluem
+- Estes passos seguem o [README](https://github.com/pingdotgg/t3code) e a [documentação de instalação](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), lidos em 23 de dezembro de 2026; a PromptQuorum não os executou.
+- O FAQ responde "Nothing" à pergunta sobre custo; você continua pagando seu próprio provedor de agentes.
+- Preço: o FAQ responde "Nothing" à pergunta sobre custo e diz que o T3 Connect, o serviço remoto opcional, é gratuito para até 3 máquinas conectadas por conta; segundo os termos, os serviços são atualmente oferecidos sem taxa de assinatura da T3 Tools, salvo indicação clara em contrário
+- Operador: a [política de privacidade](https://t3.codes/privacy-policy) (última atualização em 22/12/2026, lida em 23 de dezembro de 2026) cita a T3 Tools, Inc., San Francisco, Califórnia, diz que os serviços são prestados a partir dos Estados Unidos e regidos pela lei americana, e afirma que dados p
+- Dados enviados à T3: a [documentação de telemetria](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) descreve Off, Minimal (padrão) e Full; os eventos de uso excluem prompts, respostas e conteúdo de arquivos, e nenhum nível envia nomes de repositórios. O Minimal abrange, por exe
+- Assinaturas: segundo o FAQ, o T3 Code respeita os termos do Claude Code, do Codex, do Google Antigravity, do Grok Build e das integrações ACP oficiais; é uma afirmação do criador, então confira os termos atuais do seu provedor
+- Você quer a telemetria desativada por padrão; segundo a documentação de telemetria, Minimal é o nível padrão, então você mesmo precisa mudar para Off
+- Você quer pedidos de aprovação desde o início; novas threads começam em Full access a menos que você mude o padrão
+- **Cursor (modo local)** — um editor de código centrado em IA com suporte a modelos locais. O README do T3 Code não lista o Cursor como provedor próprio; segundo o README, o Grok Build funciona pelo SDK do Cursor incluído. Veja a [análise do modo local do Cursor](/pt/power-local-llm/cursor-local-mode
+- **Orca** — uma IDE de agentes para desktop, gratuita e de código aberto (MIT), que executa agentes de programação de linha de comando em worktrees git paralelos, segundo sua ficha no diretório. Veja a [análise do Orca](/pt/power-local-llm/orca-review).
+- Não. O FAQ responde "No. T3 Code focuses on frontier coding agents."; é a posição do criador, não uma conclusão da PromptQuorum.
+- O T3 Code (também escrito T3Code ou t3code) é, segundo o README, um plano de controle de código aberto para agentes de programação. Ele executa agentes como Claude Code e Codex no seu próprio computador e dá a eles uma interface de desktop, web e celular; não é um agente nem um modelo, e também não 
+- Com qual modo de permissão o T3 Code começa?
+- Com Full access. O guia de modos de permissão o indica como padrão das novas threads: comandos e edições são executados sem pedir aprovação. Você muda isso em Settings → Threads → New threads → Permissions; os outros modos são Supervised, Auto-accept edits e Auto.
+- O que a telemetria do T3 Code envia?
+- A documentação de telemetria, lida em 23 de dezembro de 2026, descreve três níveis: Off, Minimal (padrão) e Full. Ela diz que os eventos de uso não incluem prompts, respostas nem conteúdo de arquivos e que nenhum nível envia nomes de repositórios. O Minimal envia, por exemplo, versão do app, sistema
+- Por que usar o T3 Code em vez do Claude Code ou do app do Codex?
+- O FAQ do criador dá quatro motivos: trazer sua própria assinatura, uso voltado ao remoto, um app de celular nativo e código-fonte sob licença MIT. São afirmações do criador; a PromptQuorum não comparou as ferramentas.
+- Posso fazer um fork do T3 Code?
+- Sim, do código-fonte, segundo o FAQ. A licença MIT cobre apenas o código-fonte, não o nome, a marca nominativa, os logotipos nem os ícones; um fork público precisa usar marca própria e informar que não é oficial.
+- Posso usar uma chave de API ou o OpenRouter em vez de uma assinatura?
+- Sim, segundo o FAQ: adicione outra instância de provedor em Settings → Providers com suas próprias variáveis de ambiente e seu próprio endpoint. O guia do provedor Claude descreve o OpenRouter e roteadores locais; a PromptQuorum não testou isso, e o FAQ continua respondendo "No" sobre modelos locais
+- Quais são os principais pontos fortes e limites do T3 Code?
+- Segundo o README e a documentação: uma interface para muitos agentes, um worktree git por thread, acesso remoto e apps de celular, licença MIT. Limites segundo as mesmas fontes: sem modelos locais, é preciso um agente instalado e conectado à parte, o computador precisa continuar ligado para o acesso
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Notas da última versão estável, lidas em 23 de dezembro de 2026.
+- Tratamento de dados e declarações do operador, última atualização em 22/12/2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Dados de uso do produto (telemetria)
+- Níveis de telemetria, o que é enviado ou não, retenção.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Os quatro modos e o padrão das novas threads.
+- [Análise do Orca](/pt/power-local-llm/orca-review) — uma IDE de agentes de código aberto para desktop e agentes de programação de linha de comando.
+- مراجعة T3 Code (T3Code): واجهة لوكلاء البرمجة
+- T3 Code ([t3.codes](https://t3.codes)، والشيفرة المصدرية على [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) واجهة مجانية ومفتوحة المصدر لوكلاء البرمجة المثبّتة بالفعل على حاسوبك، مثل Claude Code وCodex. يشغّل الوكلاء على جهازك ويعرض محادثاتها في تطبيق لسطح المكتب وتطبيق ويب وتطب
+- مراجعة T3 Code (T3Code): واجهة مجانية برخصة MIT لتشغيل Claude Code وCodex على سطح المكتب والويب والهاتف. الافتراضي Full access، بلا نماذج محلية.
+- **T3 Code واجهة مجانية برخصة MIT تتيح لك تشغيل وكلاء البرمجة مثل Claude Code وCodex من تطبيق واحد على سطح المكتب أو الويب أو الهاتف.** وفق وثائقه لا يتضمن نموذجًا خاصًا ولا يدعم النماذج المحلية، وتبدأ المحادثات الجديدة افتراضيًا بوضع Full access.
+- T3 Code واجهة مفتوحة المصدر لوكلاء البرمجة. تجيب الأسئلة الشائعة عن سؤال التكلفة بكلمة "Nothing": تأتي باشتراكك الخاص في الوكيل وتواصل الدفع لمزوّدك كما في السابق.
+- أحدث إصدار مستقر v0.1.17 بتاريخ 19 ديسمبر 2026؛ وآخر تحديث في المشروع الأصلي في 22 ديسمبر 2026 (أحدث إيداع)، وفق GitHub، وقُرئ في 23 ديسمبر 2026
+- الوكلاء المدعومون وفق README: Claude Code وCodex وOpenCode وGrok Build (عبر Cursor SDK المضمَّن) وAntigravity وKiro وPi وMuse Code وfx وأي وكيل ACP
+- وفق الأسئلة الشائعة تنتقل المطالبات والشيفرة من جهازك إلى مزوّدك لا إلى خوادم T3؛ وتصف وثائق القياس عن بُعد ثلاثة مستويات (Off وMinimal افتراضيًا وFull) وتقول إن أحداث الاستخدام لا تتضمن المطالبات ولا الردود ولا محتوى الملفات
+- لا يوجد دعم للنماذج المحلية؛ تجيب الأسئلة الشائعة: "No. T3 Code focuses on frontier coding agents."
+- وفق دليل أوضاع الأذونات تبدأ المحادثات الجديدة بوضع Full access الذي ينفّذ الأوامر والتعديلات دون طلب موافقة، ما لم تغيّر الإعداد الافتراضي
+- **أوضاع الأذونات** — Supervised وAuto-accept edits وAuto وFull access؛ يذكر [دليل أوضاع الأذونات](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) أن Full access هو الإعداد الافتراضي للمحادثات الجديدة، ويمكن تغييره من Settings → Threads → New threads → Permissions
+- **المطالبة نفسها، عدة نماذج** — النقر مع Shift على النماذج في أداة الاختيار عند بدء محادثة جديدة في مشروع Git يتيح اختيار عدة نماذج، ويحصل كل نموذج وفق [وثائق المحادثات](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) على محادثة وشجرة عمل مستقلتين
+- **ميزات موثّقة أخرى** — لوحة للاستخدام والحدود، وطرفية مدمجة، ومتصفح مدمج، وإدخال صوتي، راجع [وثائق المستودع](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- رقم الإصدار لا يزال 0.1.x وتُنشر نسخ ليلية عدة مرات يوميًا (GitHub Releases، قُرئت في 23 ديسمبر 2026)، لذا تتغير الميزات بسرعة؛ والمرجع للسلوك الحالي هو README والوثائق.
+- [App Store](https://apps.apple.com/sa/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=ar)
+- الإصدار المستقر الحالي هو **0.1.17** ونُشر في 19 ديسمبر 2026، وآخر تحديث في المشروع الأصلي كان أحدث إيداع بتاريخ 22 ديسمبر 2026، وفق [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17)، وقُرئ في 23 ديسمبر 2026. تتضمن ملفات الإصدار بنيات لأنظمة macOS (.dmg) وWindows (.exe) وLinux (AppI
+- تتبع هذه الخطوات [README](https://github.com/pingdotgg/t3code) و[وثائق التثبيت](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md) وقُرئتا في 23 ديسمبر 2026؛ ولم تنفّذها PromptQuorum.
+- تجيب الأسئلة الشائعة عن سؤال التكلفة بكلمة "Nothing"؛ وتواصل الدفع لمزوّد الوكيل الخاص بك.
+- السعر: تجيب الأسئلة الشائعة عن سؤال التكلفة بكلمة "Nothing" وتقول إن خدمة T3 Connect الاختيارية للوصول عن بُعد مجانية حتى 3 أجهزة متصلة لكل حساب؛ وتقول الشروط إن الخدمات تُقدَّم حاليًا دون رسوم اشتراك من T3 Tools ما لم يُذكر خلاف ذلك صراحةً
+- الجهة المشغّلة: تذكر [سياسة الخصوصية](https://t3.codes/privacy-policy) (آخر تحديث 2026-12-22، وقُرئت في 23 ديسمبر 2026) شركة T3 Tools, Inc. في سان فرانسيسكو بكاليفورنيا، وتقول إن الخدمات تُقدَّم من الولايات المتحدة وتخضع للقانون الأمريكي، وتقول أيضًا إن المعلومات الشخصية والشيفرة المصدرية والمطالبات
+- البيانات المرسلة إلى T3: تصف [وثائق القياس عن بُعد](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) المستويات Off وMinimal (الافتراضي) وFull؛ ولا تتضمن أحداث الاستخدام المطالبات ولا الردود ولا محتوى الملفات، ولا يرسل أي مستوى أسماء المستودعات. يشمل Minimal أمورًا مثل إصدار التط
+- الاشتراكات: تقول الأسئلة الشائعة إن T3 Code يلتزم بشروط Claude Code وCodex وGoogle Antigravity وGrok Build وروابط ACP الرسمية؛ وهذا قول المطوّر، فراجع الشروط الحالية لدى مزوّدك
+- تريد أن يكون القياس عن بُعد متوقفًا افتراضيًا؛ وفق الوثائق المستوى الافتراضي هو Minimal، فعليك التحويل إلى Off بنفسك
+- تريد طلبات موافقة من البداية؛ تبدأ المحادثات الجديدة بوضع Full access ما لم تغيّر الإعداد الافتراضي
+- **Cursor (الوضع المحلي)** — محرر شيفرة يضع الذكاء الاصطناعي في المقام الأول ويدعم النماذج المحلية. لا يدرج README الخاص بـ T3 Code تطبيق Cursor مزوّدًا مستقلًا، ووفق README يعمل Grok Build عبر Cursor SDK المضمَّن. راجع [مراجعة الوضع المحلي في Cursor](/ar/power-local-llm/cursor-local-mode-review).
+- **Orca** — وفق بطاقته في الدليل، بيئة تطوير مجانية ومفتوحة المصدر (MIT) لسطح المكتب تشغّل وكلاء البرمجة العاملة بسطر الأوامر في أشجار عمل git متوازية. راجع [مراجعة Orca](/ar/power-local-llm/orca-review).
+- لا. تجيب الأسئلة الشائعة: "No. T3 Code focuses on frontier coding agents."؛ وهذا موقف المطوّر لا نتيجة توصلت إليها PromptQuorum.
+- T3 Code (ويُكتب أيضًا T3Code أو t3code) هو وفق README منصة تحكم مفتوحة المصدر لوكلاء البرمجة. يشغّل وكلاء مثل Claude Code وCodex على جهازك ويمنحها واجهة واحدة لسطح المكتب والويب والهاتف؛ وهو ليس وكيلًا ولا نموذجًا ولا harness. ويوجد الأمر `t3` لسطر الأوامر.
+- بأي وضع أذونات يبدأ T3 Code؟
+- بوضع Full access. يذكره دليل أوضاع الأذونات إعدادًا افتراضيًا للمحادثات الجديدة: تُنفَّذ الأوامر والتعديلات دون طلب موافقة. يمكن تغييره من Settings → Threads → New threads → Permissions؛ والأوضاع الأخرى هي Supervised وAuto-accept edits وAuto.
+- ماذا يرسل القياس عن بُعد في T3 Code؟
+- تصف وثائق القياس عن بُعد، التي قُرئت في 23 ديسمبر 2026، ثلاثة مستويات: Off وMinimal (الافتراضي) وFull. وتقول إن أحداث الاستخدام لا تتضمن المطالبات ولا الردود ولا محتوى الملفات، وإن أي مستوى لا يرسل أسماء المستودعات. يرسل Minimal أمورًا مثل إصدار التطبيق ونظام التشغيل والمزوّد واسم النموذج وعدد الرمو
+- لماذا T3 Code بدلًا من Claude Code أو تطبيق Codex؟
+- تذكر الأسئلة الشائعة لدى المطوّر أربعة أسباب: إحضار اشتراكك الخاص، والاستخدام عن بُعد أولًا، وتطبيق هاتف أصلي، وشيفرة مصدرية برخصة MIT. وهذه أقوال المطوّر؛ ولم تقارن PromptQuorum بين الأدوات.
+- هل يمكنني عمل fork لـ T3 Code؟
+- نعم للشيفرة المصدرية، وفق الأسئلة الشائعة. تغطي رخصة MIT الشيفرة المصدرية فقط ولا تشمل الاسم والشعار والأيقونات؛ لذا يجب أن يستخدم أي fork علني علامته الخاصة ويذكر أنه غير رسمي.
+- هل يمكنني استخدام مفتاح API أو OpenRouter بدل الاشتراك؟
+- نعم وفق الأسئلة الشائعة: أضف نسخة مزوّد أخرى في Settings → Providers بمتغيرات بيئة ونقطة نهاية خاصة بها. يصف دليل مزوّد Claude خدمة OpenRouter والموجّهات المحلية؛ ولم تجرّب PromptQuorum ذلك، ولا تزال الأسئلة الشائعة تجيب بـ "No" عن النماذج المحلية.
+- ما أهم مزايا T3 Code وحدوده؟
+- وفق README والوثائق: واجهة واحدة لوكلاء كثيرين، وشجرة عمل git لكل محادثة، ووصول عن بُعد وتطبيقات هاتف، ورخصة MIT. والحدود وفق المصادر نفسها: لا نماذج محلية، والحاجة إلى وكيل مثبّت ومسجَّل الدخول بشكل منفصل، وبقاء الحاسوب قيد التشغيل عند الاستخدام عن بُعد، وبدء المحادثات الجديدة بوضع Full access، وكو
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- ملاحظات أحدث إصدار مستقر، قُرئت في 23 ديسمبر 2026.
+- معالجة البيانات وبيانات الجهة المشغّلة، آخر تحديث 2026-12-22.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- بيانات استخدام المنتج (القياس عن بُعد)
+- مستويات القياس عن بُعد وما يُرسل وما لا يُرسل ومدة الاحتفاظ.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- الأوضاع الأربعة والإعداد الافتراضي للمحادثات الجديدة.
+- [مراجعة Orca](/ar/power-local-llm/orca-review) — بيئة تطوير وكلاء مفتوحة المصدر لسطح المكتب لوكلاء البرمجة بسطر الأوامر.
+- T3 Code(T3Code) 리뷰: 오픈소스 에이전트 인터페이스
+- T3 Code([t3.codes](https://t3.codes), 소스 코드는 [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code))는 Claude Code, Codex처럼 이미 컴퓨터에 설치된 코딩 에이전트를 다루는 무료 오픈소스 인터페이스입니다. 에이전트를 사용자의 컴퓨터에서 실행하고, 그 스레드를 데스크톱 앱, 웹 앱, iOS·Android 앱에 보여 줍니다. 이 리뷰는 기능, 설치 방법, 라이선스, 가격과 개인정보 관련 설명, 그리고 제어 대상 에이전트와의 
+- T3 Code(T3Code) 리뷰: Claude Code, Codex 등을 데스크톱·웹·휴대폰에서 다루는 MIT 무료 인터페이스. 기본 권한 Full access, 로컬 모델 미지원.
+- **T3 Code는 Claude Code, Codex 같은 코딩 에이전트를 하나의 데스크톱·웹·휴대폰 앱에서 실행하게 해 주는 무료 MIT 라이선스 인터페이스입니다.** 문서에 따르면 자체 모델은 없고 로컬 모델도 지원하지 않으며, 새 스레드는 기본적으로 Full access 모드로 시작합니다.
+- T3 Code는 코딩 에이전트용 오픈소스 인터페이스입니다. FAQ는 비용 질문에 "Nothing"이라고 답하며, 본인의 에이전트 구독을 가져와 지금처럼 제공업체에 비용을 냅니다.
+- 최신 안정 버전은 v0.1.17(2026년 12월 19일)이며, 마지막 업스트림 업데이트는 2026년 12월 22일(최신 커밋)입니다. GitHub에서 2026년 12월 23일에 읽었습니다
+- README에 나온 지원 에이전트: Claude Code, Codex, OpenCode, Grok Build(번들된 Cursor SDK 사용), Antigravity, Kiro, Pi, Muse Code, fx, 그리고 모든 ACP 에이전트
+- FAQ에 따르면 프롬프트와 코드는 사용자의 컴퓨터에서 제공업체로 가며 T3 서버로는 가지 않습니다. 텔레메트리 문서는 세 단계(Off, 기본값인 Minimal, Full)를 설명하며 사용 이벤트에 프롬프트, 응답, 파일 내용이 포함되지 않는다고 밝힙니다
+- 로컬 모델은 지원하지 않으며, FAQ는 "No. T3 Code focuses on frontier coding agents."라고 답합니다
+- 권한 모드 가이드에 따르면 기본값을 바꾸지 않는 한 새 스레드는 승인 확인 없이 명령과 편집을 실행하는 Full access 모드로 시작합니다
+- **권한 모드** — Supervised, Auto-accept edits, Auto, Full access의 네 가지입니다. [권한 모드 가이드](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md)는 새 스레드의 기본값을 Full access로 밝히며, Settings → Threads → New threads → Permissions에서 바꿀 수 있습니다
+- **같은 프롬프트, 여러 모델** — Git 프로젝트의 새 스레드에서 모델 선택기를 Shift 클릭하면 여러 모델을 고를 수 있으며, [스레드 문서](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)에 따르면 모델마다 별도의 스레드와 worktree가 만들어집니다
+- **그 밖에 문서화된 기능** — 사용량·한도 대시보드, 내장 터미널, 내장 브라우저, 음성 입력이 있습니다. [저장소 문서](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)를 참고하십시오
+- 버전 번호는 아직 0.1.x이고 나이틀리 빌드가 하루에 여러 번 공개되므로(GitHub Releases, 2026년 12월 23일에 읽음) 기능이 빠르게 바뀌며, 현재 동작은 README와 문서가 기준입니다.
+- [App Store](https://apps.apple.com/kr/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=ko)
+- 현재 안정 버전은 **0.1.17**이며 2026년 12월 19일에 공개되었습니다. 마지막 업스트림 업데이트는 2026년 12월 22일의 최신 커밋입니다([GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), 2026년 12월 23일에 읽음). 릴리스 파일에는 macOS(.dmg), Windows(.exe), Linux(AppImage와 .deb) 빌드가 포함됩니다. 설치 문서에 따르면 Intel Mac용 `t3` 명령줄 실행 파일은 없지만 데스크톱 앱은 사용할 수 
+- 아래 단계는 [README](https://github.com/pingdotgg/t3code)와 [설치 문서](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md)를 따른 것으로 2026년 12월 23일에 읽었으며, PromptQuorum이 직접 실행해 보지는 않았습니다.
+- FAQ는 비용 질문에 "Nothing"이라고 답하며, 계속 본인의 에이전트 제공업체에 비용을 냅니다.
+- 가격: FAQ는 비용 질문에 "Nothing"이라고 답하며, 선택 사항인 원격 서비스 T3 Connect는 계정당 연결된 컴퓨터 3대까지 무료라고 밝힙니다. 이용 약관에 따르면 별도로 명시하지 않는 한 서비스는 현재 T3 Tools의 구독료 없이 제공됩니다
+- 운영사: [개인정보 처리방침](https://t3.codes/privacy-policy)(2026-12-22 갱신, 2026년 12월 23일에 읽음)은 캘리포니아주 샌프란시스코의 T3 Tools, Inc.를 명시하고 서비스가 미국에서 제공되며 미국 법의 적용을 받는다고 밝히며, 개인정보, 소스 코드, 프롬프트, 에이전트 응답을 AI 모델 학습에 사용하지 않는다고 밝힙니다
+- T3로 전송되는 데이터: [텔레메트리 문서](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md)는 Off, Minimal(기본값), Full 세 단계를 설명합니다. 사용 이벤트에는 프롬프트, 응답, 파일 내용이 포함되지 않으며 어느 단계에서도 저장소 이름은 전송되지 않는다고 합니다. Minimal에는 앱 버전, 운영체제, 제공업체, 모델 이름, 토큰 수 등이 해시된 ID와 함께 포함되며, 끄는 방법으로 `T3CODE_TELEMETRY_ENABLED=false`
+- 구독: FAQ에 따르면 T3 Code는 Claude Code, Codex, Google Antigravity, Grok Build, 공식 ACP 연동의 약관 범위 안에 있습니다. 이는 개발사의 주장이므로 사용 중인 제공업체의 최신 약관을 확인하십시오
+- 텔레메트리가 기본으로 꺼져 있기를 원합니다(텔레메트리 문서에 따르면 기본 단계는 Minimal이므로 직접 Off로 바꿔야 합니다)
+- 처음부터 승인 확인을 원합니다(기본값을 바꾸지 않는 한 새 스레드는 Full access로 시작합니다)
+- **Cursor(로컬 모드)** — 로컬 모델을 지원하는 AI 중심 코드 편집기입니다. T3 Code의 README는 Cursor를 독립된 제공업체로 나열하지 않으며, README에 따르면 Grok Build는 번들된 Cursor SDK로 동작합니다. [Cursor 로컬 모드 리뷰](/ko/power-local-llm/cursor-local-mode-review)를 참고하십시오.
+- **Orca** — 디렉터리 항목에 따르면 CLI 코딩 에이전트를 병렬 git worktree에서 실행하는 무료 오픈소스(MIT) 데스크톱 에이전트 IDE입니다. [Orca 리뷰](/ko/power-local-llm/orca-review)를 참고하십시오.
+- 아니요. FAQ는 "No. T3 Code focuses on frontier coding agents."라고 답합니다. 이는 개발사의 입장이며 PromptQuorum의 조사 결과가 아닙니다.
+- 아니요. FAQ에 따르면 휴대폰은 리모컨입니다. 작업은 컴퓨터가 수행하며 켜져 있어야 합니다. 휴대폰 앱은 한국 [App Store](https://apps.apple.com/kr/app/t3-code-remote-claude-more/id6787819824)에도 올라와 있으며, 2026년 12월 23일에 읽은 시점에 가격이 "무료"로 표시되었습니다(버전 2.6.2).
+- T3 Code(T3Code, t3code로도 표기)는 README에 따르면 코딩 에이전트용 오픈소스 컨트롤 플레인입니다. Claude Code, Codex 같은 에이전트를 사용자의 컴퓨터에서 실행하고 데스크톱·웹·휴대폰용 하나의 인터페이스를 제공합니다. 에이전트도, 모델도, 하네스도 아닙니다. 명령줄용으로 `t3` 명령이 있습니다.
+- T3 Code는 어떤 권한 모드로 시작합니까?
+- Full access입니다. 권한 모드 가이드는 이를 새 스레드의 기본값으로 밝히며, 명령과 편집이 승인 확인 없이 실행됩니다. Settings → Threads → New threads → Permissions에서 바꿀 수 있고, 다른 모드는 Supervised, Auto-accept edits, Auto입니다.
+- T3 Code의 텔레메트리는 무엇을 전송합니까?
+- 2026년 12월 23일에 읽은 텔레메트리 문서는 Off, Minimal(기본값), Full 세 단계를 설명합니다. 사용 이벤트에는 프롬프트, 응답, 파일 내용이 포함되지 않으며 어느 단계에서도 저장소 이름은 전송되지 않는다고 밝힙니다. Minimal은 앱 버전, 운영체제, 제공업체, 모델 이름, 토큰 수 등을 전송합니다. 단계는 Settings → General → Privacy & telemetry에서 바꿀 수 있습니다.
+- Claude Code나 Codex 앱 대신 T3 Code를 쓰는 이유는 무엇입니까?
+- 개발사의 FAQ는 네 가지를 듭니다. 본인의 구독을 그대로 쓸 수 있고, 원격 사용을 우선하며, 네이티브 휴대폰 앱이 있고, 소스 코드가 MIT 라이선스라는 점입니다. 이는 개발사의 주장이며 PromptQuorum은 도구들을 비교하지 않았습니다.
+- FAQ에 따르면 소스 코드는 가능합니다. MIT 라이선스는 소스 코드만 다루며 이름, 워드마크, 로고, 아이콘은 포함하지 않으므로, 공개 포크는 자체 브랜드를 쓰고 비공식임을 밝혀야 합니다.
+- 구독 대신 API 키나 OpenRouter를 쓸 수 있습니까?
+- FAQ에 따르면 가능합니다. Settings → Providers에서 자체 환경 변수와 엔드포인트를 가진 다른 제공업체 인스턴스를 추가합니다. Claude 제공업체 가이드는 OpenRouter와 로컬 라우터를 설명하지만 PromptQuorum은 시험해 보지 않았으며, 로컬 모델에 대해 FAQ는 여전히 "No"라고 답합니다.
+- README와 문서에 따르면 장점은 여러 에이전트를 하나의 인터페이스에서 다룰 수 있다는 점, 스레드마다 git worktree를 쓴다는 점, 원격 접속과 휴대폰 앱, MIT 라이선스입니다. 같은 자료에 따른 한계는 로컬 모델 미지원, 별도로 설치하고 로그인한 에이전트가 필요하다는 점, 원격 사용 시 컴퓨터를 켜 두어야 한다는 점, 새 스레드가 Full access로 시작한다는 점, 버전이 아직 0.1.x라는 점입니다. PromptQuorum은 앱을 직접 테스트하지 않았습니다.
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- 최신 안정 버전의 릴리스 노트(2026년 12월 23일에 읽음).
+- 데이터 처리와 운영사에 관한 설명(2026-12-22 갱신).
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- 텔레메트리 단계, 전송되는 내용과 되지 않는 내용, 보관 기간.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- [Orca 리뷰](/ko/power-local-llm/orca-review) — CLI 코딩 에이전트용 오픈소스 데스크톱 에이전트 IDE.
+
+## 2026-12-22 (vs origin/main)
+- T3 Code ([t3.codes](https://t3.codes), source code at [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) is a free, open-source interface for coding agents that are already installed on your computer, such as Claude Code and Codex. It runs the agents on your machine and shows their 
+- T3 Code (also written T3Code) review: free MIT desktop, web and phone interface for Claude Code, Codex and more. Full access by default; no local models.
+- **T3 Code is a free, MIT-licensed interface that runs coding agents such as Claude Code and Codex from one desktop, web or phone app.** Per its docs it includes no model, does not support local models and starts new threads in Full access mode by default.
+- T3 Code is an open-source interface for coding agents. Its FAQ answers the cost question with "Nothing": you bring your own agent subscription and keep paying your provider as before.
+- Latest stable release v0.1.17 of 19 December 2026; last upstream update 22 December 2026 (latest commit), per GitHub, read on 23 December 2026
+- Supported agents per the README: Claude Code, Codex, OpenCode, Grok Build (through the bundled Cursor SDK), Antigravity, Kiro, Pi, Muse Code, fx and any ACP agent
+- Prompts and code go from your machine to your provider, not to T3 servers, per the FAQ; the telemetry docs describe three levels (Off, Minimal as default, Full) and say usage events exclude prompts, responses and file contents
+- No local-model support: the FAQ answers "No. T3 Code focuses on frontier coding agents."
+- Per the permission modes guide, new threads start in Full access mode, which runs commands and edits without approval prompts, unless you change the default
+- **Permission modes** — Supervised, Auto-accept edits, Auto and Full access; the [permission modes guide](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) names Full access as the default for new threads, changeable under Settings → Threads → New threads → Permissions
+- **Same prompt, several models** — Shift-click models in the picker of a new thread in a Git project and each model gets its own thread and worktree, per the [thread docs](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **Also documented** — a usage and limits dashboard, an integrated terminal, a built-in browser and voice input, see the [repository docs](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- The version number is still 0.1.x and nightly builds appear several times a day (GitHub Releases, read on 23 December 2026), so features change quickly; the README and docs are the authority for current behavior.
+- The current stable version is **0.1.17**, published on 19 December 2026, and the last upstream update was the latest commit on 22 December 2026, per [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), read on 23 December 2026. The release assets include macOS (.dmg), Windows (.exe) a
+- These steps follow the [README](https://github.com/pingdotgg/t3code) and the [install docs](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), read on 23 December 2026; PromptQuorum has not run them.
+- The FAQ answers the cost question with "Nothing"; you keep paying your own agent provider.
+- Price: the FAQ answers the cost question with "Nothing" and says T3 Connect, the optional remote service, is free for up to 3 connected machines per account; the terms say the services are currently offered without a T3 Tools subscription fee unless stated otherwise
+- Operator: the [privacy policy](https://t3.codes/privacy-policy) (version dated 2026-12-22, read on 23 December 2026) names T3 Tools, Inc., San Francisco, California, says the services are provided from the United States under United States law, and says personal information, source code, prompts and
+- Data sent to T3: the [telemetry docs](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) describe Off, Minimal (default) and Full; usage events exclude prompts, responses and file contents, and no level sends repository names. Minimal covers items such as app version, operating sy
+- Subscriptions: the FAQ says T3 Code stays within the terms of Claude Code, Codex, Google Antigravity, Grok Build and official ACP bindings; that is the maker\'s statement, so check your provider\'s current terms
+- You want telemetry off by default; Minimal is the default level per the telemetry docs, so you must switch it to Off yourself
+- You want approval prompts from the start; new threads begin in Full access unless you change the default
+- **Cursor (local mode)** — an AI-first code editor with local model support. The T3 Code README does not list Cursor as a provider of its own; per the README, Grok Build runs through the bundled Cursor SDK. See the [Cursor local mode review](/power-local-llm/cursor-local-mode-review).
+- **Orca** — a free, open-source (MIT) desktop agent IDE that runs CLI coding agents in parallel git worktrees, per its directory entry. See the [Orca review](/power-local-llm/orca-review).
+- No. Its FAQ answers "No. T3 Code focuses on frontier coding agents."; that is the maker\'s position, not a PromptQuorum finding.
+- T3 Code (also written T3Code or t3code) is an open-source control plane for coding agents, per its README. It runs agents such as Claude Code and Codex on your own machine and gives them one desktop, web and phone interface; it is neither an agent nor a model, and not a harness. For the command line
+- Which permission mode does T3 Code start with?
+- Full access. The permission modes guide names it as the default for new threads: commands and edits run without approval prompts. You can change the default under Settings → Threads → New threads → Permissions; the other modes are Supervised, Auto-accept edits and Auto.
+- What does T3 Code\'s telemetry send?
+- The telemetry documentation, read on 23 December 2026, describes three levels: Off, Minimal (the default) and Full. It says usage events do not include prompts, responses or file contents and that no level sends repository names. Minimal sends items such as app version, operating system, provider, m
+- Why use T3 Code instead of Claude Code or the Codex app?
+- The maker\'s FAQ gives four reasons: bring your own subscription, remote-first use, a native mobile app and MIT-licensed source code. These are the maker\'s statements; PromptQuorum has not compared the tools.
+- Yes for the source code, per the FAQ. The MIT License covers source code only, not the name, wordmark, logos or icons, so a public fork must use its own branding and say that it is unofficial.
+- Can I use an API key or OpenRouter instead of a subscription?
+- Yes, per the FAQ: add another provider instance in Settings → Providers with its own environment variables and endpoint. The Claude provider guide describes OpenRouter and local routers; PromptQuorum has not tried this, and the FAQ still answers "No" on local models.
+- What are the main strengths and limits of T3 Code?
+- Per the README and docs: one interface for many agents, a git worktree per thread, remote access and phone apps, MIT license. Limits per the same sources: no local models, a separately installed and signed-in agent is required, the computer must stay on for remote use, new threads start in Full acce
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Release notes of the latest stable version, read on 23 December 2026.
+- Data handling and operator statements, version dated 2026-12-22.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Product usage data (telemetry)
+- Telemetry levels, what is and is not sent, retention.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- The four modes and the default for new threads.
+- [Orca Review](/power-local-llm/orca-review) — an open-source desktop agent IDE for CLI coding agents.
+- T3 Code (T3Code) Review: Oberfläche für Coding-Agenten
+- T3 Code ([t3.codes](https://t3.codes), Quellcode unter [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) ist eine kostenlose, quelloffene Bedienoberfläche für Agenten wie Claude Code und Codex, die bereits auf Ihrem Computer installiert sind. Sie führt die Agenten auf Ihrem Rechner
+- T3 Code (T3Code) Review: kostenlose MIT-Oberfläche für Claude Code und Codex auf Desktop, Web und Smartphone. Standard: Full access, keine lokalen Modelle.
+- **T3 Code ist eine kostenlose, MIT-lizenzierte Oberfläche, über die Sie Coding-Agenten wie Claude Code und Codex in einer Desktop-, Web- oder Smartphone-App steuern.** Laut Dokumentation enthält es kein Modell, unterstützt keine lokalen Modelle und startet neue Threads standardmäßig im Modus Full ac
+- T3 Code ist eine quelloffene Oberfläche für Coding-Agenten. Die FAQ beantwortet die Kostenfrage mit „Nothing“: Sie bringen Ihr eigenes Agenten-Abo mit und zahlen Ihren Anbieter wie bisher.
+- Aktuelle stabile Version v0.1.17 vom 19. Dezember 2026; letztes Upstream-Update am 22. Dezember 2026 (jüngster Commit), laut GitHub, gelesen am 23. Dezember 2026
+- Unterstützte Agenten laut README: Claude Code, Codex, OpenCode, Grok Build (über das mitgelieferte Cursor SDK), Antigravity, Kiro, Pi, Muse Code, fx und jeder ACP-Agent
+- Prompts und Code gehen laut FAQ von Ihrem Rechner zu Ihrem Anbieter, nicht zu T3-Servern; die Telemetrie-Dokumentation beschreibt drei Stufen (Off, Minimal als Standard, Full) und nennt Nutzungsereignisse ohne Prompts, Antworten und Dateiinhalte
+- Keine Unterstützung für lokale Modelle: Die FAQ antwortet „No. T3 Code focuses on frontier coding agents.“
+- Laut Leitfaden zu den Berechtigungsmodi starten neue Threads im Modus Full access, der Befehle und Änderungen ohne Rückfrage ausführt, solange Sie den Standard nicht ändern
+- **Berechtigungsmodi** — Supervised, Auto-accept edits, Auto und Full access; der [Leitfaden zu den Berechtigungsmodi](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) nennt Full access als Standard für neue Threads, änderbar unter Settings → Threads → New threads → Permis
+- **Derselbe Prompt, mehrere Modelle** — Mit Shift-Klick wählen Sie in der Modellauswahl eines neuen Threads in einem Git-Projekt mehrere Modelle; jedes erhält laut [Thread-Dokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) einen eigenen Thread und Worktree
+- **Außerdem dokumentiert** — ein Dashboard für Nutzung und Limits, ein integriertes Terminal, ein eingebauter Browser und Spracheingabe, siehe die [Repository-Dokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- Die Versionsnummer lautet weiterhin 0.1.x, und Nightly-Builds erscheinen mehrmals täglich (GitHub Releases, gelesen am 23. Dezember 2026); Funktionen ändern sich daher schnell, und maßgeblich sind README und Dokumentation.
+- [App Store](https://apps.apple.com/de/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=de)
+- Die aktuelle stabile Version ist **0.1.17**, veröffentlicht am 19. Dezember 2026; das letzte Upstream-Update war der jüngste Commit vom 22. Dezember 2026, laut [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), gelesen am 23. Dezember 2026. Die Release-Dateien enthalten Builds für m
+- Diese Schritte folgen dem [README](https://github.com/pingdotgg/t3code) und der [Installationsdokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), gelesen am 23. Dezember 2026; PromptQuorum hat sie nicht ausgeführt.
+- Die FAQ beantwortet die Kostenfrage mit „Nothing“; Sie zahlen weiterhin Ihren eigenen Agenten-Anbieter.
+- Preis: Die FAQ beantwortet die Kostenfrage mit „Nothing“ und nennt T3 Connect, den optionalen Remote-Dienst, für bis zu 3 verbundene Rechner pro Konto kostenlos; laut Nutzungsbedingungen werden die Dienste derzeit ohne Abo-Gebühr von T3 Tools angeboten, sofern nicht ausdrücklich anders angegeben
+- Betreiber: Die [Datenschutzerklärung](https://t3.codes/privacy-policy) (zuletzt aktualisiert am 22.12.2026, gelesen am 23. Dezember 2026) nennt T3 Tools, Inc., San Francisco, Kalifornien, sagt, die Dienste würden aus den USA erbracht und unterlägen US-Recht, und sagt, personenbezogene Daten, Quellco
+- An T3 gesendete Daten: Die [Telemetrie-Dokumentation](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) beschreibt Off, Minimal (Standard) und Full; Nutzungsereignisse enthalten keine Prompts, Antworten oder Dateiinhalte, und keine Stufe sendet Repository-Namen. Minimal umfasst e
+- Abos: Laut FAQ hält sich T3 Code an die Nutzungsbedingungen von Claude Code, Codex, Google Antigravity, Grok Build und offiziellen ACP-Anbindungen; das ist die Aussage des Herstellers, prüfen Sie daher die aktuellen Bedingungen Ihres Anbieters
+- Sie möchten Telemetrie standardmäßig ausgeschaltet; laut Telemetrie-Dokumentation ist Minimal die Standardstufe, Sie müssen also selbst auf Off stellen
+- Sie möchten von Anfang an Rückfragen vor Aktionen; neue Threads starten in Full access, solange Sie den Standard nicht ändern
+- **Cursor (lokaler Modus)** — ein KI-zentrierter Code-Editor mit Unterstützung für lokale Modelle. Die README von T3 Code führt Cursor nicht als eigenen Anbieter auf; laut README läuft Grok Build über das mitgelieferte Cursor SDK. Siehe die [Review zum lokalen Cursor-Modus](/de/power-local-llm/cursor
+- **Orca** — eine kostenlose Open-Source-Agenten-IDE für den Desktop (MIT), die CLI-Coding-Agenten laut Verzeichniseintrag in parallelen Git-Worktrees ausführt. Siehe die [Orca-Review](/de/power-local-llm/orca-review).
+- Nein. Die FAQ antwortet „No. T3 Code focuses on frontier coding agents.“; das ist die Position des Herstellers, kein Ergebnis von PromptQuorum.
+- Was ist T3 Code und welche Agents steuert es?
+- T3 Code (auch T3Code oder t3code geschrieben) ist laut README eine Open-Source-Steuerungsebene für Coding-Agenten. Es führt Agents wie Claude Code und Codex auf Ihrem eigenen Rechner aus und bietet eine Oberfläche für Desktop, Web und Smartphone; es ist weder ein Agent noch ein Modell und kein Harne
+- Mit welchem Berechtigungsmodus startet T3 Code?
+- Mit Full access. Der Leitfaden zu den Berechtigungsmodi nennt ihn als Standard für neue Threads: Befehle und Änderungen laufen ohne Rückfrage. Den Standard ändern Sie unter Settings → Threads → New threads → Permissions; weitere Modi sind Supervised, Auto-accept edits und Auto.
+- Was sendet die Telemetrie von T3 Code?
+- Die Telemetrie-Dokumentation, gelesen am 23. Dezember 2026, beschreibt drei Stufen: Off, Minimal (Standard) und Full. Sie sagt, Nutzungsereignisse enthielten keine Prompts, Antworten oder Dateiinhalte und keine Stufe sende Repository-Namen. Minimal sendet etwa App-Version, Betriebssystem, Anbieter, 
+- Warum T3 Code statt Claude Code oder der Codex-App?
+- Die FAQ des Herstellers nennt vier Gründe: eigenes Abo mitbringen, Remote-first-Nutzung, eine native Smartphone-App und MIT-lizenzierter Quellcode. Das sind Aussagen des Herstellers; PromptQuorum hat die Werkzeuge nicht verglichen.
+- Den Quellcode ja, laut FAQ. Die MIT-Lizenz deckt nur den Quellcode ab, nicht Namen, Wortmarke, Logos oder Icons; ein öffentlicher Fork muss daher eigenes Branding nutzen und angeben, dass er inoffiziell ist.
+- Kann ich einen API-Schlüssel oder OpenRouter statt eines Abos nutzen?
+- Ja, laut FAQ: Fügen Sie unter Settings → Providers eine weitere Anbieter-Instanz mit eigenen Umgebungsvariablen und Endpunkt hinzu. Der Leitfaden zum Claude-Anbieter beschreibt OpenRouter und lokale Router; PromptQuorum hat das nicht ausprobiert, und bei lokalen Modellen antwortet die FAQ weiterhin 
+- Was sind die wichtigsten Stärken und Grenzen von T3 Code?
+- Laut README und Dokumentation: eine Oberfläche für viele Agenten, ein Git-Worktree pro Thread, Fernzugriff und Smartphone-Apps, MIT-Lizenz. Grenzen laut denselben Quellen: keine lokalen Modelle, ein separat installierter und angemeldeter Agent ist nötig, der Rechner muss bei Fernzugriff eingeschalte
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Release-Hinweise zur aktuellen stabilen Version, gelesen am 23. Dezember 2026.
+- Angaben zu Datenverarbeitung und Betreiber, zuletzt aktualisiert am 22.12.2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Produktnutzungsdaten (Telemetrie)
+- Telemetriestufen, was gesendet wird und was nicht, Aufbewahrung.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Die vier Modi und der Standard für neue Threads.
+- [Orca-Review](/de/power-local-llm/orca-review) — eine Open-Source-Agenten-IDE für den Desktop und CLI-Coding-Agenten.
+- Avis sur T3 Code : interface open source pour agents de codage
+- Avis sur T3 Code (T3Code) : interface d\'agents de code
+- T3 Code ([t3.codes](https://t3.codes), code source sur [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) est une interface gratuite et open source pour les agents de codage déjà installés sur votre ordinateur, comme Claude Code et Codex. Elle exécute les agents sur votre machine et
+- Avis sur T3 Code (T3Code) : interface MIT gratuite pour Claude Code et Codex, sur bureau, web et mobile. Full access par défaut ; pas de modèle local.
+- **T3 Code est une interface gratuite sous licence MIT qui pilote des agents de codage comme Claude Code et Codex depuis une seule application de bureau, web ou mobile.** D'après sa documentation, il n'inclut aucun modèle, ne gère pas les modèles locaux et démarre les nouveaux fils en Full access.
+- T3 Code est une interface open source pour agents de codage. Sa FAQ répond « Nothing » à la question du coût : vous apportez votre propre abonnement d\'agent et continuez à payer votre fournisseur comme avant.
+- Dernière version stable v0.1.17 du 19 décembre 2026 ; dernière mise à jour en amont le 22 décembre 2026 (dernier commit), d\'après GitHub, lu le 23 décembre 2026
+- Agents pris en charge d\'après le README : Claude Code, Codex, OpenCode, Grok Build (via le SDK Cursor fourni), Antigravity, Kiro, Pi, Muse Code, fx et tout agent ACP
+- D\'après la FAQ, les prompts et le code vont de votre machine à votre fournisseur, pas aux serveurs de T3 ; la documentation de télémétrie décrit trois niveaux (Off, Minimal par défaut, Full) et indique que les événements d\'usage excluent prompts, réponses et contenus de fichiers
+- Pas de prise en charge des modèles locaux : la FAQ répond « No. T3 Code focuses on frontier coding agents. »
+- D\'après le guide des modes d\'autorisation, les nouveaux fils démarrent en mode Full access, qui exécute commandes et modifications sans demande de validation, tant que vous ne changez pas le réglage par défaut
+- **Modes d\'autorisation** — Supervised, Auto-accept edits, Auto et Full access ; le [guide des modes d\'autorisation](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) indique Full access comme réglage par défaut des nouveaux fils, modifiable dans Settings → Threads → New 
+- **Même prompt, plusieurs modèles** — un Shift-clic dans le sélecteur de modèles d\'un nouveau fil d\'un projet Git en choisit plusieurs ; chacun reçoit son propre fil et son worktree, d\'après la [documentation des fils](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **Également documentés** — un tableau de bord d\'usage et de limites, un terminal intégré, un navigateur intégré et la saisie vocale, voir la [documentation du dépôt](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- Le numéro de version reste 0.1.x et des versions nocturnes paraissent plusieurs fois par jour (GitHub Releases, lu le 23 décembre 2026) ; les fonctions évoluent donc vite, et le README et la documentation font foi pour le comportement actuel.
+- [App Store](https://apps.apple.com/fr/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=fr)
+- La version stable actuelle est la **0.1.17**, publiée le 19 décembre 2026, et la dernière mise à jour en amont est le dernier commit du 22 décembre 2026, d\'après [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), lu le 23 décembre 2026. Les fichiers de la version incluent des build
+- Ces étapes suivent le [README](https://github.com/pingdotgg/t3code) et la [documentation d\'installation](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), lus le 23 décembre 2026 ; PromptQuorum ne les a pas exécutées.
+- La FAQ répond « Nothing » à la question du coût ; vous continuez à payer votre propre fournisseur d\'agent.
+- Prix : la FAQ répond « Nothing » à la question du coût et indique que T3 Connect, le service distant optionnel, est gratuit jusqu\'à 3 machines connectées par compte ; d\'après les conditions d\'utilisation, les services sont actuellement proposés sans frais d\'abonnement T3 Tools sauf mention contr
+- Éditeur : la [politique de confidentialité](https://t3.codes/privacy-policy) (dernière mise à jour le 22/12/2026, lue le 23 décembre 2026) nomme T3 Tools, Inc., San Francisco, Californie, indique que les services sont fournis depuis les États-Unis et régis par le droit américain, et déclare que les 
+- Données envoyées à T3 : la [documentation de télémétrie](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) décrit Off, Minimal (par défaut) et Full ; les événements d\'usage excluent prompts, réponses et contenus de fichiers, et aucun niveau n\'envoie de noms de dépôts. Minimal c
+- Abonnements : d\'après la FAQ, T3 Code reste dans les conditions de Claude Code, Codex, Google Antigravity, Grok Build et des liaisons ACP officielles ; c\'est la déclaration du créateur, consultez donc les conditions actuelles de votre fournisseur
+- Vous voulez que la télémétrie soit désactivée par défaut ; d\'après la documentation de télémétrie, Minimal est le niveau par défaut, il faut donc passer vous-même sur Off
+- Vous voulez des demandes de validation dès le départ ; les nouveaux fils démarrent en Full access tant que vous ne changez pas le réglage par défaut
+- **OpenCode** — un agent de codage open source axé sur le terminal, avec de nombreux fournisseurs de modèles, y compris locaux ; T3 Code le liste comme agent pris en charge. Voir le [avis sur OpenCode](/fr/power-local-llm/opencode-review).
+- **Cline** — un agent de codage autonome pour VS Code avec édition de fichiers ; il s\'exécute dans l\'éditeur plutôt que comme couche de contrôle séparée. Voir le [avis sur Cline](/fr/power-local-llm/cline-review).
+- **Cursor (mode local)** — un éditeur de code centré sur l\'IA avec prise en charge des modèles locaux. Le README de T3 Code ne liste pas Cursor comme fournisseur à part entière ; d\'après le README, Grok Build passe par le SDK Cursor fourni. Voir l\'[avis sur le mode local de Cursor](/fr/power-local
+- **Orca** — un IDE d\'agents de bureau gratuit et open source (MIT) qui exécute des agents de codage en ligne de commande dans des worktrees git parallèles, d\'après sa fiche du répertoire. Voir l\'[avis sur Orca](/fr/power-local-llm/orca-review).
+- Non. Sa FAQ répond « No. T3 Code focuses on frontier coding agents. » ; c\'est la position du créateur, pas une conclusion de PromptQuorum.
+- T3 Code (aussi écrit T3Code ou t3code) est, d\'après son README, un plan de contrôle open source pour agents de codage. Il exécute des agents comme Claude Code et Codex sur votre propre machine et leur donne une interface unique de bureau, web et mobile ; ce n\'est ni un agent ni un modèle, et pas u
+- Avec quel mode d\'autorisation T3 Code démarre-t-il ?
+- Avec Full access. Le guide des modes d\'autorisation le donne comme réglage par défaut des nouveaux fils : commandes et modifications s\'exécutent sans validation. Vous changez ce réglage dans Settings → Threads → New threads → Permissions ; les autres modes sont Supervised, Auto-accept edits et Aut
+- Qu\'envoie la télémétrie de T3 Code ?
+- La documentation de télémétrie, lue le 23 décembre 2026, décrit trois niveaux : Off, Minimal (par défaut) et Full. Elle indique que les événements d\'usage ne contiennent ni prompts, ni réponses, ni contenus de fichiers, et qu\'aucun niveau n\'envoie de noms de dépôts. Minimal envoie par exemple la 
+- Pourquoi T3 Code plutôt que Claude Code ou l\'application Codex ?
+- La FAQ du créateur donne quatre raisons : apporter son propre abonnement, un usage axé sur le distant, une application mobile native et un code source sous licence MIT. Ce sont des déclarations du créateur ; PromptQuorum n\'a pas comparé les outils.
+- Oui pour le code source, d\'après la FAQ. La licence MIT ne couvre que le code source, pas le nom, le logotype, les logos ni les icônes ; un fork public doit donc utiliser sa propre marque et indiquer qu\'il est non officiel.
+- Puis-je utiliser une clé d\'API ou OpenRouter plutôt qu\'un abonnement ?
+- Oui, d\'après la FAQ : ajoutez une autre instance de fournisseur dans Settings → Providers, avec ses propres variables d\'environnement et son propre point d\'accès. Le guide du fournisseur Claude décrit OpenRouter et les routeurs locaux ; PromptQuorum ne l\'a pas essayé, et la FAQ répond toujours «
+- Quels sont les principaux atouts et limites de T3 Code ?
+- D\'après le README et la documentation : une interface pour de nombreux agents, un worktree git par fil, l\'accès à distance et des applications mobiles, la licence MIT. Limites d\'après les mêmes sources : pas de modèles locaux, un agent installé et connecté à part est nécessaire, l\'ordinateur doi
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Notes de version de la dernière version stable, lues le 23 décembre 2026.
+- Traitement des données et déclarations de l\'éditeur, dernière mise à jour le 22/12/2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Données d\'usage du produit (télémétrie)
+- Niveaux de télémétrie, ce qui est envoyé ou non, conservation.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Les quatre modes et le réglage par défaut des nouveaux fils.
+- [Avis sur OpenCode](/fr/power-local-llm/opencode-review) — un agent de codage open source axé sur le terminal.
+- [Avis sur Cline](/fr/power-local-llm/cline-review) — un agent de codage autonome pour VS Code.
+- [Avis sur Orca](/fr/power-local-llm/orca-review) — un IDE d\'agents de bureau open source pour agents de codage en ligne de commande.
+- T3 Code（T3Code）レビュー：エージェント用OSS
+- T3 Code（[t3.codes](https://t3.codes)、ソースコードは[github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)）は、Claude CodeやCodexなど、既にコンピューターにインストールされているコーディングエージェントを操作するための、無料のオープンソースのインターフェースです。エージェントは手元のマシンで動作し、そのスレッドをデスクトップアプリ、Webアプリ、iOS・Androidアプリで表示します。このレビューでは、機能、インストール方法、ライセンス、価格とプライバシーに関する
+- T3 Code（T3Code）のレビュー。Claude CodeやCodexなどをデスクトップ・Web・スマホから操作できるMIT無料OSS。初期設定はFull access、ローカルモデルは非対応。
+- **T3 Codeは、Claude CodeやCodexなどのコーディングエージェントを、ひとつのデスクトップ・Web・スマホ用アプリから動かせる、無料でMITライセンスのインターフェースです。** ドキュメントによれば独自のモデルは含まず、ローカルモデルにも対応せず、新しいスレッドは初期設定でFull accessモードで始まります。
+- T3 Codeはコーディングエージェント用のオープンソースのインターフェースです。FAQは費用の質問に「Nothing」と答えており、ご自身のエージェントのサブスクリプションを持ち込み、これまでどおりプロバイダーに支払います。
+- 最新の安定版はv0.1.17（2026年12月19日）で、最後のアップストリーム更新は2026年12月22日（最新コミット）です。GitHubで2026年12月23日に読み取りました
+- READMEによる対応エージェント：Claude Code、Codex、OpenCode、Grok Build（同梱のCursor SDK経由）、Antigravity、Kiro、Pi、Muse Code、fx、およびACP対応の任意のエージェント
+- FAQによれば、プロンプトとコードはお使いのマシンからプロバイダーへ送られ、T3のサーバーには送られません。テレメトリのドキュメントは3段階（Off、既定のMinimal、Full）を説明し、利用イベントにはプロンプト、応答、ファイルの内容が含まれないと述べています
+- ローカルモデルには非対応で、FAQは「No. T3 Code focuses on frontier coding agents.」と答えています
+- 権限モードのガイドによれば、既定を変更しない限り、新しいスレッドはFull accessモード（承認の確認なしでコマンドの実行と編集を行うモード）で始まります
+- **権限モード** — Supervised、Auto-accept edits、Auto、Full accessの4種類です。[権限モードのガイド](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md)は新しいスレッドの既定をFull accessとしており、Settings → Threads → New threads → Permissionsで変更できます
+- **同じプロンプトを複数モデルで** — Gitプロジェクトの新しいスレッドでモデル選択をShiftクリックすると複数を選べ、[スレッドのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)によれば、モデルごとに別のスレッドとworktreeが作られます
+- **そのほかの文書化された機能** — 使用量と上限のダッシュボード、内蔵ターミナル、内蔵ブラウザ、音声入力があります。[リポジトリのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)を参照してください
+- バージョン番号はまだ0.1.xで、ナイトリービルドは1日に数回公開されているため（GitHub Releases、2026年12月23日に読み取り）機能の変化は速く、現在の挙動についてはREADMEとドキュメントが基準になります。
+- [App Store](https://apps.apple.com/jp/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=ja)
+- 現在の安定版は**0.1.17**で、2026年12月19日に公開されました。最後のアップストリーム更新は2026年12月22日の最新コミットです（[GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17)、2026年12月23日に読み取り）。リリースのファイルにはmacOS（.dmg）、Windows（.exe）、Linux（AppImageと.deb）のビルドが含まれます。インストールのドキュメントによれば、Intel Mac向けの`t3`コマンドライン実行ファイルはありませんが、デスクトップアプリは利用できます。A
+- 以下の手順は[README](https://github.com/pingdotgg/t3code)と[インストールのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md)に基づき、2026年12月23日に読み取ったものです。PromptQuorumは実行していません。
+- FAQは費用の質問に「Nothing」と答えており、引き続きご自身のエージェントのプロバイダーに支払います。
+- 価格：FAQは費用の質問に「Nothing」と答え、任意のリモートサービスT3 Connectは1アカウントあたり最大3台の接続マシンまで無料としています。利用規約によれば、明示がない限り、サービスは現在T3 Toolsのサブスクリプション料金なしで提供されています
+- 運営元：[プライバシーポリシー](https://t3.codes/privacy-policy)（2026-12-22更新、2026年12月23日に読み取り）は、カリフォルニア州サンフランシスコのT3 Tools, Inc.を挙げ、サービスは米国から提供され米国法に準拠すると述べています。また、個人情報、ソースコード、プロンプト、エージェントの応答をAIモデルの学習に使用しないと述べています
+- T3に送られるデータ：[テレメトリのドキュメント](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md)はOff、Minimal（既定）、Fullの3段階を説明しています。利用イベントにはプロンプト、応答、ファイルの内容は含まれず、どの段階でもリポジトリ名は送られないとのことです。Minimalはアプリのバージョン、OS、プロバイダー、モデル名、トークン数などをハッシュ化したIDとともに含みます。オフにする方法として`T3CODE_TELEMETRY_ENABLED=false`と`DO_NOT_TRACK=
+- サブスクリプション：FAQによれば、T3 CodeはClaude Code、Codex、Google Antigravity、Grok Build、公式ACP連携の規約の範囲内です。これは開発元の主張ですので、ご利用のプロバイダーの最新の規約を確認してください
+- テレメトリを初期設定でオフにしたい（テレメトリのドキュメントによれば既定はMinimalなので、ご自身でOffに切り替える必要があります）
+- 最初から承認の確認がほしい（既定を変更しない限り、新しいスレッドはFull accessで始まります）
+- **Cursor（ローカルモード）** — ローカルモデルに対応する、AI中心のコードエディターです。T3 CodeのREADMEはCursorを独立したプロバイダーとしては挙げておらず、READMEによればGrok Buildは同梱のCursor SDK経由で動作します。[Cursorローカルモードのレビュー](/ja/power-local-llm/cursor-local-mode-review)を参照してください。
+- **Orca** — ディレクトリの項目によれば、CLIのコーディングエージェントを並列のgit worktreeで動かす、無料のオープンソース（MIT）のデスクトップ版エージェントIDEです。[Orcaのレビュー](/ja/power-local-llm/orca-review)を参照してください。
+- いいえ。FAQは「No. T3 Code focuses on frontier coding agents.」と答えています。これは開発元の見解であり、PromptQuorumの調査結果ではありません。
+- いいえ。FAQによれば、スマホはリモコンです。作業を行うのはコンピューターで、起動したままにする必要があります。スマホアプリは日本の[App Store](https://apps.apple.com/jp/app/t3-code-remote-claude-more/id6787819824)でも配信されており、2026年12月23日に読み取った時点で価格は「無料」と表示されていました（バージョン2.6.2）。
+- T3 Code（T3Codeやt3codeとも表記されます）は、READMEによれば、コーディングエージェント用のオープンソースのコントロールプレーンです。Claude CodeやCodexなどのエージェントをお使いのマシンで動かし、デスクトップ・Web・スマホ用のひとつのインターフェースを与えます。エージェントでもモデルでもハーネスでもありません。コマンドライン用に`t3`コマンドがあります。
+- Full accessです。権限モードのガイドは、これを新しいスレッドの既定としており、コマンドの実行と編集が承認の確認なしで行われます。既定はSettings → Threads → New threads → Permissionsで変更でき、ほかのモードはSupervised、Auto-accept edits、Autoです。
+- 2026年12月23日に読み取ったテレメトリのドキュメントは、Off、Minimal（既定）、Fullの3段階を説明しています。利用イベントにはプロンプト、応答、ファイルの内容が含まれず、どの段階でもリポジトリ名は送られないと述べています。Minimalが送るのは、アプリのバージョン、OS、プロバイダー、モデル名、トークン数などです。段階はSettings → General → Privacy & telemetryで変更できます。
+- Claude CodeやCodexアプリではなくT3 Codeを使う理由は何ですか？
+- 開発元のFAQは4つの理由を挙げています。自分のサブスクリプションを持ち込めること、リモート優先の使い方、ネイティブのスマホアプリ、MITライセンスのソースコードです。これは開発元の主張であり、PromptQuorumはツールを比較していません。
+- FAQによれば、ソースコードについては可能です。MITライセンスが対象とするのはソースコードのみで、名称、ロゴタイプ、ロゴ、アイコンは含まれません。公開するフォークは独自のブランドを使い、非公式であることを明記する必要があります。
+- サブスクリプションの代わりにAPIキーやOpenRouterを使えますか？
+- FAQによれば可能です。Settings → Providersで、独自の環境変数とエンドポイントを持つ別のプロバイダーインスタンスを追加します。Claudeプロバイダーのガイドは、OpenRouterとローカルルーターについて説明していますが、PromptQuorumは試していません。ローカルモデルについてFAQは引き続き「No」と答えています。
+- READMEとドキュメントによれば、長所は、多数のエージェントをひとつのインターフェースで扱えること、スレッドごとのgit worktree、リモートアクセスとスマホアプリ、MITライセンスです。同じ資料による限界は、ローカルモデル非対応、別途インストールしてサインインしたエージェントが必要なこと、リモート利用ではコンピューターを起動したままにする必要があること、新しいスレッドがFull accessで始まること、バージョンがまだ0.1.xであることです。PromptQuorumはアプリを実際には試していません。
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- 最新の安定版のリリースノート（2026年12月23日に読み取り）。
+- データの扱いと運営元に関する記載（2026-12-22更新）。
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- テレメトリの段階、送信される内容とされない内容、保持期間。
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- [Orcaレビュー](/ja/power-local-llm/orca-review) — CLIコーディングエージェント向けのオープンソースのデスクトップ版エージェントIDE。
+- T3 Code（T3Code）评测：编码代理开源界面
+- T3 Code（[t3.codes](https://t3.codes)，源代码见 [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)）是一个免费开源的界面，用来操控已安装在您电脑上的编码代理，例如 Claude Code 和 Codex。它在您自己的机器上运行代理，并在桌面应用、网页应用以及 iOS 和 Android 应用中显示这些代理的会话线程。本评测涵盖它的功能、安装方式、许可证、定价与隐私声明，以及它与所操控代理的区别。PromptQuorum 没有实际测试过该应用；所有内容均来自开发方的网站、文档和 
+- T3 Code（T3Code）评测：MIT 许可的免费界面，可在桌面、网页和手机上操控 Claude Code、Codex 等代理。默认 Full access，不支持本地模型。
+- **T3 Code 是一个免费、MIT 许可的界面，让您通过同一个桌面、网页或手机应用运行 Claude Code 和 Codex 等编码代理。** 据其文档，它不自带模型，不支持本地模型，新线程默认以 Full access 模式开始。
+- T3 Code 是面向编码代理的开源界面。其 FAQ 对费用问题的回答是“Nothing”：您自带代理订阅，继续像以前一样向服务商付费。
+- 最新稳定版为 v0.1.17（2026 年 12 月 19 日）；上游最近一次更新是 2026 年 12 月 22 日（最新提交），据 GitHub，读取日期为 2026 年 12 月 23 日
+- README 列出的支持代理：Claude Code、Codex、OpenCode、Grok Build（通过内置的 Cursor SDK）、Antigravity、Kiro、Pi、Muse Code、fx，以及任何 ACP 代理
+- 据 FAQ，提示词和代码从您的机器发送给您的服务商，而不是发送到 T3 的服务器；遥测文档描述了三个级别（Off、默认的 Minimal、Full），并称使用事件不包含提示词、回复和文件内容
+- 不支持本地模型；FAQ 的回答是“No. T3 Code focuses on frontier coding agents.”
+- 据权限模式指南，除非您更改默认设置，新线程以 Full access 模式开始，即无需确认即可执行命令和编辑
+- **权限模式** — Supervised、Auto-accept edits、Auto 和 Full access 四种；[权限模式指南](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md)将 Full access 列为新线程的默认模式，可在 Settings → Threads → New threads → Permissions 中更改
+- **同一提示词，多个模型** — 在 Git 项目的新线程中按住 Shift 点击模型选择器可选多个模型；据[线程文档](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)，每个模型会获得独立的线程和 worktree
+- **其他有文档说明的功能** — 用量与限额面板、内置终端、内置浏览器和语音输入，参见[仓库文档](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- 版本号仍为 0.1.x，每日构建版每天发布多次（GitHub Releases，读取日期为 2026 年 12 月 23 日），功能变化很快；当前行为以 README 和文档为准。
+- [App Store](https://apps.apple.com/cn/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=zh-CN)
+- 当前稳定版本为 **0.1.17**，发布于 2026 年 12 月 19 日；上游最近一次更新是 2026 年 12 月 22 日的最新提交，来源为 [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17)，读取日期为 2026 年 12 月 23 日。发布文件包含 macOS（.dmg）、Windows（.exe）和 Linux（AppImage 与 .deb）构建。安装文档称 Intel Mac 没有 `t3` 命令行可执行文件，但可使用桌面应用。App Store 页面（版本 2.6.2，在中国区商店显示为免费
+- 以下步骤依据 [README](https://github.com/pingdotgg/t3code) 和[安装文档](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md)，读取日期为 2026 年 12 月 23 日；PromptQuorum 没有实际执行。
+- FAQ 对费用问题的回答是“Nothing”；您继续向自己的代理服务商付费。
+- 价格：FAQ 对费用问题的回答是“Nothing”，并称可选的远程服务 T3 Connect 每个账户最多 3 台已连接机器免费；据服务条款，除非明确另有说明，这些服务目前不收取 T3 Tools 的订阅费
+- 运营方：[隐私政策](https://t3.codes/privacy-policy)（2026-12-22 更新，读取日期为 2026 年 12 月 23 日）写明 T3 Tools, Inc.，地址为加利福尼亚州旧金山，并称服务由美国提供、受美国法律管辖；它还称个人信息、源代码、提示词和代理回复不会用于训练 AI 模型
+- 发送给 T3 的数据：[遥测文档](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md)描述了 Off、Minimal（默认）和 Full 三个级别；使用事件不包含提示词、回复和文件内容，任何级别都不发送仓库名称。Minimal 包含应用版本、操作系统、服务商、模型名称和 token 数量等，并使用哈希后的 ID；文档给出 `T3CODE_TELEMETRY_ENABLED=false` 和 `DO_NOT_TRACK=1` 用于关闭，并称使用事件的保留期为五年
+- 订阅：据 FAQ，T3 Code 符合 Claude Code、Codex、Google Antigravity、Grok Build 和官方 ACP 对接的条款；这是开发方的说法，请自行核对您的服务商当前条款
+- 您希望遥测默认关闭；据遥测文档，默认级别是 Minimal，需要您自己切换到 Off
+- 您希望一开始就有确认提示；除非您更改默认设置，新线程以 Full access 开始
+- **Cursor（本地模式）** — 支持本地模型、以 AI 为核心的代码编辑器。T3 Code 的 README 没有把 Cursor 列为独立的服务商；据 README，Grok Build 通过内置的 Cursor SDK 运行。参见 [Cursor 本地模式评测](/zh/power-local-llm/cursor-local-mode-review)。
+- **Orca** — 据目录条目，这是一款免费开源（MIT）的桌面代理 IDE，在并行的 git worktree 中运行命令行编码代理。参见 [Orca 评测](/zh/power-local-llm/orca-review)。
+- 不能。其 FAQ 回答“No. T3 Code focuses on frontier coding agents.”；这是开发方的立场，不是 PromptQuorum 的结论。
+- 据其 README，T3 Code（也写作 T3Code 或 t3code）是面向编码代理的开源控制平面。它在您自己的机器上运行 Claude Code 和 Codex 等代理，并提供统一的桌面、网页和手机界面；它不是代理，也不是模型，更不是 harness。命令行方面有 `t3` 命令。
+- Full access。权限模式指南将其列为新线程的默认模式：命令和编辑无需确认即可执行。可在 Settings → Threads → New threads → Permissions 中更改；其他模式为 Supervised、Auto-accept edits 和 Auto。
+- 2026 年 12 月 23 日读取的遥测文档描述了三个级别：Off、Minimal（默认）和 Full。文档称使用事件不包含提示词、回复和文件内容，任何级别都不发送仓库名称。Minimal 会发送应用版本、操作系统、服务商、模型名称和 token 数量等。级别可在 Settings → General → Privacy & telemetry 中更改。
+- 为什么用 T3 Code，而不是 Claude Code 或 Codex 应用？
+- 开发方的 FAQ 给出四个理由：自带订阅、以远程使用为先、原生手机应用，以及 MIT 许可的源代码。这些是开发方的说法；PromptQuorum 没有比较过这些工具。
+- 据 FAQ，源代码可以。MIT 许可只覆盖源代码，不包括名称、文字标志、徽标和图标；公开的 fork 必须使用自己的品牌，并注明它是非官方版本。
+- 可以用 API 密钥或 OpenRouter 代替订阅吗？
+- 据 FAQ 可以：在 Settings → Providers 中添加另一个服务商实例，配置它自己的环境变量和端点。Claude 服务商指南介绍了 OpenRouter 和本地路由器；PromptQuorum 没有试用过，而 FAQ 对本地模型的回答仍是“No”。
+- 据 README 和文档，优点包括：用一个界面管理多个代理、每个线程一个 git worktree、远程访问和手机应用、MIT 许可。同样来源提到的局限包括：不支持本地模型、需要另外安装并登录代理、远程使用时电脑必须保持开机、新线程以 Full access 开始，以及版本仍为 0.1.x。PromptQuorum 没有实际测试过该应用。
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- 最新稳定版的发布说明，读取日期为 2026 年 12 月 23 日。
+- 数据处理与运营方说明，2026-12-22 更新。
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- [Orca 评测](/zh/power-local-llm/orca-review) — 面向命令行编码代理的开源桌面代理 IDE。
+- Reseña de T3 Code (T3Code): interfaz para agentes
+- T3 Code ([t3.codes](https://t3.codes), código fuente en [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) es una interfaz gratuita y de código abierto para los agentes de programación que ya tienes instalados en tu ordenador, como Claude Code y Codex. Ejecuta los agentes en tu equi
+- Reseña de T3 Code (T3Code): interfaz gratuita MIT para Claude Code, Codex y más en escritorio, web y móvil. Full access por defecto; sin modelos locales.
+- **T3 Code es una interfaz gratuita con licencia MIT que maneja agentes de programación como Claude Code y Codex desde una sola aplicación de escritorio, web o móvil.** Según su documentación, no incluye ningún modelo, no admite modelos locales y, por defecto, inicia los hilos nuevos en modo Full acc
+- T3 Code es una interfaz de código abierto para agentes de programación. Su FAQ responde "Nothing" a la pregunta del coste: traes tu propia suscripción de agente y sigues pagando a tu proveedor como antes.
+- Última versión estable v0.1.17 del 19 de diciembre de 2026; última actualización del proyecto el 22 de diciembre de 2026 (commit más reciente), según GitHub, leído el 23 de diciembre de 2026
+- Agentes compatibles según el README: Claude Code, Codex, OpenCode, Grok Build (mediante el SDK de Cursor incluido), Antigravity, Kiro, Pi, Muse Code, fx y cualquier agente ACP
+- Según la FAQ, los prompts y el código van de tu equipo a tu proveedor, no a los servidores de T3; la documentación de telemetría describe tres niveles (Off, Minimal por defecto, Full) y dice que los eventos de uso excluyen prompts, respuestas y contenido de archivos
+- No hay compatibilidad con modelos locales: la FAQ responde "No. T3 Code focuses on frontier coding agents."
+- Según la guía de modos de permisos, los hilos nuevos empiezan en modo Full access, que ejecuta comandos y ediciones sin pedir aprobación, salvo que cambies el valor por defecto
+- **Modos de permisos** — Supervised, Auto-accept edits, Auto y Full access; la [guía de modos de permisos](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) indica Full access como valor por defecto de los hilos nuevos, que se cambia en Settings → Threads → New threads → Pe
+- **Mismo prompt, varios modelos** — con Shift+clic eliges varios modelos en el selector de un hilo nuevo de un proyecto Git; cada uno recibe su propio hilo y worktree, según la [documentación de hilos](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **También documentados** — un panel de uso y límites, un terminal integrado, un navegador integrado y entrada por voz, consulta la [documentación del repositorio](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- El número de versión sigue siendo 0.1.x y las compilaciones nocturnas aparecen varias veces al día (GitHub Releases, leído el 23 de diciembre de 2026), así que las funciones cambian rápido; el README y la documentación son la referencia del comportamiento actual.
+- [App Store](https://apps.apple.com/es/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=es)
+- La versión estable actual es la **0.1.17**, publicada el 19 de diciembre de 2026, y la última actualización del proyecto fue el commit más reciente del 22 de diciembre de 2026, según [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), leído el 23 de diciembre de 2026. Los archivos de
+- Estos pasos siguen el [README](https://github.com/pingdotgg/t3code) y la [documentación de instalación](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), leídos el 23 de diciembre de 2026; PromptQuorum no los ha ejecutado.
+- La FAQ responde "Nothing" a la pregunta del coste; sigues pagando a tu propio proveedor de agentes.
+- Precio: la FAQ responde "Nothing" a la pregunta del coste y dice que T3 Connect, el servicio remoto opcional, es gratuito hasta 3 equipos conectados por cuenta; según los términos, los servicios se ofrecen actualmente sin cuota de suscripción de T3 Tools salvo que se indique claramente lo contrario
+- Operador: la [política de privacidad](https://t3.codes/privacy-policy) (última actualización el 22/12/2026, leída el 23 de diciembre de 2026) nombra a T3 Tools, Inc., San Francisco, California, dice que los servicios se prestan desde Estados Unidos y se rigen por la ley estadounidense, y afirma que 
+- Datos enviados a T3: la [documentación de telemetría](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) describe Off, Minimal (por defecto) y Full; los eventos de uso excluyen prompts, respuestas y contenido de archivos, y ningún nivel envía nombres de repositorios. Minimal abarc
+- Suscripciones: según la FAQ, T3 Code cumple los términos de Claude Code, Codex, Google Antigravity, Grok Build y los enlaces ACP oficiales; es una afirmación del creador, así que consulta los términos actuales de tu proveedor
+- Quieres que la telemetría esté desactivada por defecto; según la documentación de telemetría, Minimal es el nivel por defecto, así que tendrías que cambiar tú a Off
+- Quieres peticiones de aprobación desde el principio; los hilos nuevos empiezan en Full access salvo que cambies el valor por defecto
+- **Cursor (modo local)** — un editor de código centrado en IA con compatibilidad con modelos locales. El README de T3 Code no lista Cursor como proveedor propio; según el README, Grok Build funciona mediante el SDK de Cursor incluido. Consulta la [reseña del modo local de Cursor](/es/power-local-llm/
+- **Orca** — un IDE de agentes de escritorio gratuito y de código abierto (MIT) que ejecuta agentes de programación de línea de comandos en worktrees de git paralelos, según su ficha del directorio. Consulta la [reseña de Orca](/es/power-local-llm/orca-review).
+- No. Su FAQ responde "No. T3 Code focuses on frontier coding agents."; es la postura del creador, no una conclusión de PromptQuorum.
+- T3 Code (también escrito T3Code o t3code) es, según su README, un plano de control de código abierto para agentes de programación. Ejecuta agentes como Claude Code y Codex en tu propio equipo y les da una interfaz de escritorio, web y móvil; no es un agente ni un modelo, y tampoco un harness. Para l
+- ¿Con qué modo de permisos empieza T3 Code?
+- Con Full access. La guía de modos de permisos lo indica como valor por defecto de los hilos nuevos: los comandos y las ediciones se ejecutan sin pedir aprobación. Puedes cambiarlo en Settings → Threads → New threads → Permissions; los otros modos son Supervised, Auto-accept edits y Auto.
+- ¿Qué envía la telemetría de T3 Code?
+- La documentación de telemetría, leída el 23 de diciembre de 2026, describe tres niveles: Off, Minimal (por defecto) y Full. Dice que los eventos de uso no incluyen prompts, respuestas ni contenido de archivos y que ningún nivel envía nombres de repositorios. Minimal envía, por ejemplo, la versión de
+- ¿Por qué usar T3 Code en lugar de Claude Code o la aplicación de Codex?
+- La FAQ del creador da cuatro motivos: traer tu propia suscripción, uso orientado a remoto, una aplicación móvil nativa y código fuente con licencia MIT. Son afirmaciones del creador; PromptQuorum no ha comparado las herramientas.
+- ¿Puedo hacer un fork de T3 Code?
+- Sí, del código fuente, según la FAQ. La licencia MIT cubre solo el código fuente, no el nombre, el logotipo, los logos ni los iconos; un fork público debe usar su propia marca e indicar que no es oficial.
+- ¿Puedo usar una clave de API u OpenRouter en lugar de una suscripción?
+- Sí, según la FAQ: añade otra instancia de proveedor en Settings → Providers con sus propias variables de entorno y su propio endpoint. La guía del proveedor Claude describe OpenRouter y los enrutadores locales; PromptQuorum no lo ha probado, y la FAQ sigue respondiendo "No" sobre los modelos locales
+- ¿Cuáles son las principales ventajas y límites de T3 Code?
+- Según el README y la documentación: una interfaz para muchos agentes, un worktree de git por hilo, acceso remoto y aplicaciones móviles, licencia MIT. Límites según las mismas fuentes: sin modelos locales, hace falta un agente instalado y con sesión iniciada aparte, el ordenador debe seguir encendid
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Notas de la última versión estable, leídas el 23 de diciembre de 2026.
+- Tratamiento de datos y declaraciones del operador, última actualización el 22/12/2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Datos de uso del producto (telemetría)
+- Niveles de telemetría, qué se envía y qué no, conservación.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Los cuatro modos y el valor por defecto de los hilos nuevos.
+- [Reseña de Orca](/es/power-local-llm/orca-review) — un IDE de agentes de escritorio de código abierto para agentes de programación de línea de comandos.
+- Análise do T3 Code (T3Code): interface de agentes
+- O T3 Code ([t3.codes](https://t3.codes), código-fonte em [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) é uma interface gratuita e de código aberto para agentes de programação que já estão instalados no seu computador, como Claude Code e Codex. Ele executa os agentes na sua máqu
+- Análise do T3 Code (T3Code): interface gratuita MIT para Claude Code e Codex no desktop, na web e no celular. Full access por padrão; sem modelos locais.
+- **O T3 Code é uma interface gratuita sob licença MIT que executa agentes de programação como Claude Code e Codex em um único app de desktop, web ou celular.** Segundo a documentação, não inclui modelo, não suporta modelos locais e inicia novas threads em Full access.
+- O T3 Code é uma interface de código aberto para agentes de programação. O FAQ responde "Nothing" à pergunta sobre custo: você traz sua própria assinatura de agente e continua pagando seu provedor como antes.
+- Última versão estável v0.1.17 de 19 de dezembro de 2026; última atualização upstream em 22 de dezembro de 2026 (commit mais recente), segundo o GitHub, lido em 23 de dezembro de 2026
+- Agentes compatíveis segundo o README: Claude Code, Codex, OpenCode, Grok Build (pelo SDK do Cursor incluído), Antigravity, Kiro, Pi, Muse Code, fx e qualquer agente ACP
+- Segundo o FAQ, prompts e código vão do seu computador para o seu provedor, não para servidores da T3; a documentação de telemetria descreve três níveis (Off, Minimal como padrão, Full) e diz que os eventos de uso excluem prompts, respostas e conteúdo de arquivos
+- Não há suporte a modelos locais: o FAQ responde "No. T3 Code focuses on frontier coding agents."
+- Segundo o guia de modos de permissão, novas threads começam no modo Full access, que executa comandos e edições sem pedir aprovação, a menos que você mude o padrão
+- **Modos de permissão** — Supervised, Auto-accept edits, Auto e Full access; o [guia de modos de permissão](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) indica Full access como padrão das novas threads, alterável em Settings → Threads → New threads → Permissions
+- **Mesmo prompt, vários modelos** — com Shift+clique você escolhe vários modelos no seletor de uma nova thread em um projeto Git; cada um recebe sua própria thread e worktree, segundo a [documentação de threads](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+- **Também documentados** — um painel de uso e limites, um terminal integrado, um navegador integrado e entrada por voz, veja a [documentação do repositório](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- O número da versão continua 0.1.x e builds noturnos aparecem várias vezes ao dia (GitHub Releases, lido em 23 de dezembro de 2026), então os recursos mudam rápido; o README e a documentação são a referência do comportamento atual.
+- [App Store](https://apps.apple.com/br/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=pt-BR)
+- A versão estável atual é a **0.1.17**, publicada em 19 de dezembro de 2026, e a última atualização upstream foi o commit mais recente de 22 de dezembro de 2026, segundo o [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), lido em 23 de dezembro de 2026. Os arquivos da versão incluem
+- Estes passos seguem o [README](https://github.com/pingdotgg/t3code) e a [documentação de instalação](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md), lidos em 23 de dezembro de 2026; a PromptQuorum não os executou.
+- O FAQ responde "Nothing" à pergunta sobre custo; você continua pagando seu próprio provedor de agentes.
+- Preço: o FAQ responde "Nothing" à pergunta sobre custo e diz que o T3 Connect, o serviço remoto opcional, é gratuito para até 3 máquinas conectadas por conta; segundo os termos, os serviços são atualmente oferecidos sem taxa de assinatura da T3 Tools, salvo indicação clara em contrário
+- Operador: a [política de privacidade](https://t3.codes/privacy-policy) (última atualização em 22/12/2026, lida em 23 de dezembro de 2026) cita a T3 Tools, Inc., San Francisco, Califórnia, diz que os serviços são prestados a partir dos Estados Unidos e regidos pela lei americana, e afirma que dados p
+- Dados enviados à T3: a [documentação de telemetria](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) descreve Off, Minimal (padrão) e Full; os eventos de uso excluem prompts, respostas e conteúdo de arquivos, e nenhum nível envia nomes de repositórios. O Minimal abrange, por exe
+- Assinaturas: segundo o FAQ, o T3 Code respeita os termos do Claude Code, do Codex, do Google Antigravity, do Grok Build e das integrações ACP oficiais; é uma afirmação do criador, então confira os termos atuais do seu provedor
+- Você quer a telemetria desativada por padrão; segundo a documentação de telemetria, Minimal é o nível padrão, então você mesmo precisa mudar para Off
+- Você quer pedidos de aprovação desde o início; novas threads começam em Full access a menos que você mude o padrão
+- **Cursor (modo local)** — um editor de código centrado em IA com suporte a modelos locais. O README do T3 Code não lista o Cursor como provedor próprio; segundo o README, o Grok Build funciona pelo SDK do Cursor incluído. Veja a [análise do modo local do Cursor](/pt/power-local-llm/cursor-local-mode
+- **Orca** — uma IDE de agentes para desktop, gratuita e de código aberto (MIT), que executa agentes de programação de linha de comando em worktrees git paralelos, segundo sua ficha no diretório. Veja a [análise do Orca](/pt/power-local-llm/orca-review).
+- Não. O FAQ responde "No. T3 Code focuses on frontier coding agents."; é a posição do criador, não uma conclusão da PromptQuorum.
+- O T3 Code (também escrito T3Code ou t3code) é, segundo o README, um plano de controle de código aberto para agentes de programação. Ele executa agentes como Claude Code e Codex no seu próprio computador e dá a eles uma interface de desktop, web e celular; não é um agente nem um modelo, e também não 
+- Com qual modo de permissão o T3 Code começa?
+- Com Full access. O guia de modos de permissão o indica como padrão das novas threads: comandos e edições são executados sem pedir aprovação. Você muda isso em Settings → Threads → New threads → Permissions; os outros modos são Supervised, Auto-accept edits e Auto.
+- O que a telemetria do T3 Code envia?
+- A documentação de telemetria, lida em 23 de dezembro de 2026, descreve três níveis: Off, Minimal (padrão) e Full. Ela diz que os eventos de uso não incluem prompts, respostas nem conteúdo de arquivos e que nenhum nível envia nomes de repositórios. O Minimal envia, por exemplo, versão do app, sistema
+- Por que usar o T3 Code em vez do Claude Code ou do app do Codex?
+- O FAQ do criador dá quatro motivos: trazer sua própria assinatura, uso voltado ao remoto, um app de celular nativo e código-fonte sob licença MIT. São afirmações do criador; a PromptQuorum não comparou as ferramentas.
+- Posso fazer um fork do T3 Code?
+- Sim, do código-fonte, segundo o FAQ. A licença MIT cobre apenas o código-fonte, não o nome, a marca nominativa, os logotipos nem os ícones; um fork público precisa usar marca própria e informar que não é oficial.
+- Posso usar uma chave de API ou o OpenRouter em vez de uma assinatura?
+- Sim, segundo o FAQ: adicione outra instância de provedor em Settings → Providers com suas próprias variáveis de ambiente e seu próprio endpoint. O guia do provedor Claude descreve o OpenRouter e roteadores locais; a PromptQuorum não testou isso, e o FAQ continua respondendo "No" sobre modelos locais
+- Quais são os principais pontos fortes e limites do T3 Code?
+- Segundo o README e a documentação: uma interface para muitos agentes, um worktree git por thread, acesso remoto e apps de celular, licença MIT. Limites segundo as mesmas fontes: sem modelos locais, é preciso um agente instalado e conectado à parte, o computador precisa continuar ligado para o acesso
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- Notas da última versão estável, lidas em 23 de dezembro de 2026.
+- Tratamento de dados e declarações do operador, última atualização em 22/12/2026.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- Dados de uso do produto (telemetria)
+- Níveis de telemetria, o que é enviado ou não, retenção.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- Os quatro modos e o padrão das novas threads.
+- [Análise do Orca](/pt/power-local-llm/orca-review) — uma IDE de agentes de código aberto para desktop e agentes de programação de linha de comando.
+- مراجعة T3 Code (T3Code): واجهة لوكلاء البرمجة
+- T3 Code ([t3.codes](https://t3.codes)، والشيفرة المصدرية على [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)) واجهة مجانية ومفتوحة المصدر لوكلاء البرمجة المثبّتة بالفعل على حاسوبك، مثل Claude Code وCodex. يشغّل الوكلاء على جهازك ويعرض محادثاتها في تطبيق لسطح المكتب وتطبيق ويب وتطب
+- مراجعة T3 Code (T3Code): واجهة مجانية برخصة MIT لتشغيل Claude Code وCodex على سطح المكتب والويب والهاتف. الافتراضي Full access، بلا نماذج محلية.
+- **T3 Code واجهة مجانية برخصة MIT تتيح لك تشغيل وكلاء البرمجة مثل Claude Code وCodex من تطبيق واحد على سطح المكتب أو الويب أو الهاتف.** وفق وثائقه لا يتضمن نموذجًا خاصًا ولا يدعم النماذج المحلية، وتبدأ المحادثات الجديدة افتراضيًا بوضع Full access.
+- T3 Code واجهة مفتوحة المصدر لوكلاء البرمجة. تجيب الأسئلة الشائعة عن سؤال التكلفة بكلمة "Nothing": تأتي باشتراكك الخاص في الوكيل وتواصل الدفع لمزوّدك كما في السابق.
+- أحدث إصدار مستقر v0.1.17 بتاريخ 19 ديسمبر 2026؛ وآخر تحديث في المشروع الأصلي في 22 ديسمبر 2026 (أحدث إيداع)، وفق GitHub، وقُرئ في 23 ديسمبر 2026
+- الوكلاء المدعومون وفق README: Claude Code وCodex وOpenCode وGrok Build (عبر Cursor SDK المضمَّن) وAntigravity وKiro وPi وMuse Code وfx وأي وكيل ACP
+- وفق الأسئلة الشائعة تنتقل المطالبات والشيفرة من جهازك إلى مزوّدك لا إلى خوادم T3؛ وتصف وثائق القياس عن بُعد ثلاثة مستويات (Off وMinimal افتراضيًا وFull) وتقول إن أحداث الاستخدام لا تتضمن المطالبات ولا الردود ولا محتوى الملفات
+- لا يوجد دعم للنماذج المحلية؛ تجيب الأسئلة الشائعة: "No. T3 Code focuses on frontier coding agents."
+- وفق دليل أوضاع الأذونات تبدأ المحادثات الجديدة بوضع Full access الذي ينفّذ الأوامر والتعديلات دون طلب موافقة، ما لم تغيّر الإعداد الافتراضي
+- **أوضاع الأذونات** — Supervised وAuto-accept edits وAuto وFull access؛ يذكر [دليل أوضاع الأذونات](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) أن Full access هو الإعداد الافتراضي للمحادثات الجديدة، ويمكن تغييره من Settings → Threads → New threads → Permissions
+- **المطالبة نفسها، عدة نماذج** — النقر مع Shift على النماذج في أداة الاختيار عند بدء محادثة جديدة في مشروع Git يتيح اختيار عدة نماذج، ويحصل كل نموذج وفق [وثائق المحادثات](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) على محادثة وشجرة عمل مستقلتين
+- **ميزات موثّقة أخرى** — لوحة للاستخدام والحدود، وطرفية مدمجة، ومتصفح مدمج، وإدخال صوتي، راجع [وثائق المستودع](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+- رقم الإصدار لا يزال 0.1.x وتُنشر نسخ ليلية عدة مرات يوميًا (GitHub Releases، قُرئت في 23 ديسمبر 2026)، لذا تتغير الميزات بسرعة؛ والمرجع للسلوك الحالي هو README والوثائق.
+- [App Store](https://apps.apple.com/sa/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=ar)
+- الإصدار المستقر الحالي هو **0.1.17** ونُشر في 19 ديسمبر 2026، وآخر تحديث في المشروع الأصلي كان أحدث إيداع بتاريخ 22 ديسمبر 2026، وفق [GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17)، وقُرئ في 23 ديسمبر 2026. تتضمن ملفات الإصدار بنيات لأنظمة macOS (.dmg) وWindows (.exe) وLinux (AppI
+- تتبع هذه الخطوات [README](https://github.com/pingdotgg/t3code) و[وثائق التثبيت](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md) وقُرئتا في 23 ديسمبر 2026؛ ولم تنفّذها PromptQuorum.
+- تجيب الأسئلة الشائعة عن سؤال التكلفة بكلمة "Nothing"؛ وتواصل الدفع لمزوّد الوكيل الخاص بك.
+- السعر: تجيب الأسئلة الشائعة عن سؤال التكلفة بكلمة "Nothing" وتقول إن خدمة T3 Connect الاختيارية للوصول عن بُعد مجانية حتى 3 أجهزة متصلة لكل حساب؛ وتقول الشروط إن الخدمات تُقدَّم حاليًا دون رسوم اشتراك من T3 Tools ما لم يُذكر خلاف ذلك صراحةً
+- الجهة المشغّلة: تذكر [سياسة الخصوصية](https://t3.codes/privacy-policy) (آخر تحديث 2026-12-22، وقُرئت في 23 ديسمبر 2026) شركة T3 Tools, Inc. في سان فرانسيسكو بكاليفورنيا، وتقول إن الخدمات تُقدَّم من الولايات المتحدة وتخضع للقانون الأمريكي، وتقول أيضًا إن المعلومات الشخصية والشيفرة المصدرية والمطالبات
+- البيانات المرسلة إلى T3: تصف [وثائق القياس عن بُعد](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) المستويات Off وMinimal (الافتراضي) وFull؛ ولا تتضمن أحداث الاستخدام المطالبات ولا الردود ولا محتوى الملفات، ولا يرسل أي مستوى أسماء المستودعات. يشمل Minimal أمورًا مثل إصدار التط
+- الاشتراكات: تقول الأسئلة الشائعة إن T3 Code يلتزم بشروط Claude Code وCodex وGoogle Antigravity وGrok Build وروابط ACP الرسمية؛ وهذا قول المطوّر، فراجع الشروط الحالية لدى مزوّدك
+- تريد أن يكون القياس عن بُعد متوقفًا افتراضيًا؛ وفق الوثائق المستوى الافتراضي هو Minimal، فعليك التحويل إلى Off بنفسك
+- تريد طلبات موافقة من البداية؛ تبدأ المحادثات الجديدة بوضع Full access ما لم تغيّر الإعداد الافتراضي
+- **Cursor (الوضع المحلي)** — محرر شيفرة يضع الذكاء الاصطناعي في المقام الأول ويدعم النماذج المحلية. لا يدرج README الخاص بـ T3 Code تطبيق Cursor مزوّدًا مستقلًا، ووفق README يعمل Grok Build عبر Cursor SDK المضمَّن. راجع [مراجعة الوضع المحلي في Cursor](/ar/power-local-llm/cursor-local-mode-review).
+- **Orca** — وفق بطاقته في الدليل، بيئة تطوير مجانية ومفتوحة المصدر (MIT) لسطح المكتب تشغّل وكلاء البرمجة العاملة بسطر الأوامر في أشجار عمل git متوازية. راجع [مراجعة Orca](/ar/power-local-llm/orca-review).
+- لا. تجيب الأسئلة الشائعة: "No. T3 Code focuses on frontier coding agents."؛ وهذا موقف المطوّر لا نتيجة توصلت إليها PromptQuorum.
+- T3 Code (ويُكتب أيضًا T3Code أو t3code) هو وفق README منصة تحكم مفتوحة المصدر لوكلاء البرمجة. يشغّل وكلاء مثل Claude Code وCodex على جهازك ويمنحها واجهة واحدة لسطح المكتب والويب والهاتف؛ وهو ليس وكيلًا ولا نموذجًا ولا harness. ويوجد الأمر `t3` لسطر الأوامر.
+- بأي وضع أذونات يبدأ T3 Code؟
+- بوضع Full access. يذكره دليل أوضاع الأذونات إعدادًا افتراضيًا للمحادثات الجديدة: تُنفَّذ الأوامر والتعديلات دون طلب موافقة. يمكن تغييره من Settings → Threads → New threads → Permissions؛ والأوضاع الأخرى هي Supervised وAuto-accept edits وAuto.
+- ماذا يرسل القياس عن بُعد في T3 Code؟
+- تصف وثائق القياس عن بُعد، التي قُرئت في 23 ديسمبر 2026، ثلاثة مستويات: Off وMinimal (الافتراضي) وFull. وتقول إن أحداث الاستخدام لا تتضمن المطالبات ولا الردود ولا محتوى الملفات، وإن أي مستوى لا يرسل أسماء المستودعات. يرسل Minimal أمورًا مثل إصدار التطبيق ونظام التشغيل والمزوّد واسم النموذج وعدد الرمو
+- لماذا T3 Code بدلًا من Claude Code أو تطبيق Codex؟
+- تذكر الأسئلة الشائعة لدى المطوّر أربعة أسباب: إحضار اشتراكك الخاص، والاستخدام عن بُعد أولًا، وتطبيق هاتف أصلي، وشيفرة مصدرية برخصة MIT. وهذه أقوال المطوّر؛ ولم تقارن PromptQuorum بين الأدوات.
+- هل يمكنني عمل fork لـ T3 Code؟
+- نعم للشيفرة المصدرية، وفق الأسئلة الشائعة. تغطي رخصة MIT الشيفرة المصدرية فقط ولا تشمل الاسم والشعار والأيقونات؛ لذا يجب أن يستخدم أي fork علني علامته الخاصة ويذكر أنه غير رسمي.
+- هل يمكنني استخدام مفتاح API أو OpenRouter بدل الاشتراك؟
+- نعم وفق الأسئلة الشائعة: أضف نسخة مزوّد أخرى في Settings → Providers بمتغيرات بيئة ونقطة نهاية خاصة بها. يصف دليل مزوّد Claude خدمة OpenRouter والموجّهات المحلية؛ ولم تجرّب PromptQuorum ذلك، ولا تزال الأسئلة الشائعة تجيب بـ "No" عن النماذج المحلية.
+- ما أهم مزايا T3 Code وحدوده؟
+- وفق README والوثائق: واجهة واحدة لوكلاء كثيرين، وشجرة عمل git لكل محادثة، ووصول عن بُعد وتطبيقات هاتف، ورخصة MIT. والحدود وفق المصادر نفسها: لا نماذج محلية، والحاجة إلى وكيل مثبّت ومسجَّل الدخول بشكل منفصل، وبقاء الحاسوب قيد التشغيل عند الاستخدام عن بُعد، وبدء المحادثات الجديدة بوضع Full access، وكو
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- ملاحظات أحدث إصدار مستقر، قُرئت في 23 ديسمبر 2026.
+- معالجة البيانات وبيانات الجهة المشغّلة، آخر تحديث 2026-12-22.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- بيانات استخدام المنتج (القياس عن بُعد)
+- مستويات القياس عن بُعد وما يُرسل وما لا يُرسل ومدة الاحتفاظ.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- الأوضاع الأربعة والإعداد الافتراضي للمحادثات الجديدة.
+- [مراجعة Orca](/ar/power-local-llm/orca-review) — بيئة تطوير وكلاء مفتوحة المصدر لسطح المكتب لوكلاء البرمجة بسطر الأوامر.
+- T3 Code(T3Code) 리뷰: 오픈소스 에이전트 인터페이스
+- T3 Code([t3.codes](https://t3.codes), 소스 코드는 [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code))는 Claude Code, Codex처럼 이미 컴퓨터에 설치된 코딩 에이전트를 다루는 무료 오픈소스 인터페이스입니다. 에이전트를 사용자의 컴퓨터에서 실행하고, 그 스레드를 데스크톱 앱, 웹 앱, iOS·Android 앱에 보여 줍니다. 이 리뷰는 기능, 설치 방법, 라이선스, 가격과 개인정보 관련 설명, 그리고 제어 대상 에이전트와의 
+- T3 Code(T3Code) 리뷰: Claude Code, Codex 등을 데스크톱·웹·휴대폰에서 다루는 MIT 무료 인터페이스. 기본 권한 Full access, 로컬 모델 미지원.
+- **T3 Code는 Claude Code, Codex 같은 코딩 에이전트를 하나의 데스크톱·웹·휴대폰 앱에서 실행하게 해 주는 무료 MIT 라이선스 인터페이스입니다.** 문서에 따르면 자체 모델은 없고 로컬 모델도 지원하지 않으며, 새 스레드는 기본적으로 Full access 모드로 시작합니다.
+- T3 Code는 코딩 에이전트용 오픈소스 인터페이스입니다. FAQ는 비용 질문에 "Nothing"이라고 답하며, 본인의 에이전트 구독을 가져와 지금처럼 제공업체에 비용을 냅니다.
+- 최신 안정 버전은 v0.1.17(2026년 12월 19일)이며, 마지막 업스트림 업데이트는 2026년 12월 22일(최신 커밋)입니다. GitHub에서 2026년 12월 23일에 읽었습니다
+- README에 나온 지원 에이전트: Claude Code, Codex, OpenCode, Grok Build(번들된 Cursor SDK 사용), Antigravity, Kiro, Pi, Muse Code, fx, 그리고 모든 ACP 에이전트
+- FAQ에 따르면 프롬프트와 코드는 사용자의 컴퓨터에서 제공업체로 가며 T3 서버로는 가지 않습니다. 텔레메트리 문서는 세 단계(Off, 기본값인 Minimal, Full)를 설명하며 사용 이벤트에 프롬프트, 응답, 파일 내용이 포함되지 않는다고 밝힙니다
+- 로컬 모델은 지원하지 않으며, FAQ는 "No. T3 Code focuses on frontier coding agents."라고 답합니다
+- 권한 모드 가이드에 따르면 기본값을 바꾸지 않는 한 새 스레드는 승인 확인 없이 명령과 편집을 실행하는 Full access 모드로 시작합니다
+- **권한 모드** — Supervised, Auto-accept edits, Auto, Full access의 네 가지입니다. [권한 모드 가이드](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md)는 새 스레드의 기본값을 Full access로 밝히며, Settings → Threads → New threads → Permissions에서 바꿀 수 있습니다
+- **같은 프롬프트, 여러 모델** — Git 프로젝트의 새 스레드에서 모델 선택기를 Shift 클릭하면 여러 모델을 고를 수 있으며, [스레드 문서](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)에 따르면 모델마다 별도의 스레드와 worktree가 만들어집니다
+- **그 밖에 문서화된 기능** — 사용량·한도 대시보드, 내장 터미널, 내장 브라우저, 음성 입력이 있습니다. [저장소 문서](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)를 참고하십시오
+- 버전 번호는 아직 0.1.x이고 나이틀리 빌드가 하루에 여러 번 공개되므로(GitHub Releases, 2026년 12월 23일에 읽음) 기능이 빠르게 바뀌며, 현재 동작은 README와 문서가 기준입니다.
+- [App Store](https://apps.apple.com/kr/app/t3-code-remote-claude-more/id6787819824)
+- [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code&hl=ko)
+- 현재 안정 버전은 **0.1.17**이며 2026년 12월 19일에 공개되었습니다. 마지막 업스트림 업데이트는 2026년 12월 22일의 최신 커밋입니다([GitHub](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17), 2026년 12월 23일에 읽음). 릴리스 파일에는 macOS(.dmg), Windows(.exe), Linux(AppImage와 .deb) 빌드가 포함됩니다. 설치 문서에 따르면 Intel Mac용 `t3` 명령줄 실행 파일은 없지만 데스크톱 앱은 사용할 수 
+- 아래 단계는 [README](https://github.com/pingdotgg/t3code)와 [설치 문서](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md)를 따른 것으로 2026년 12월 23일에 읽었으며, PromptQuorum이 직접 실행해 보지는 않았습니다.
+- FAQ는 비용 질문에 "Nothing"이라고 답하며, 계속 본인의 에이전트 제공업체에 비용을 냅니다.
+- 가격: FAQ는 비용 질문에 "Nothing"이라고 답하며, 선택 사항인 원격 서비스 T3 Connect는 계정당 연결된 컴퓨터 3대까지 무료라고 밝힙니다. 이용 약관에 따르면 별도로 명시하지 않는 한 서비스는 현재 T3 Tools의 구독료 없이 제공됩니다
+- 운영사: [개인정보 처리방침](https://t3.codes/privacy-policy)(2026-12-22 갱신, 2026년 12월 23일에 읽음)은 캘리포니아주 샌프란시스코의 T3 Tools, Inc.를 명시하고 서비스가 미국에서 제공되며 미국 법의 적용을 받는다고 밝히며, 개인정보, 소스 코드, 프롬프트, 에이전트 응답을 AI 모델 학습에 사용하지 않는다고 밝힙니다
+- T3로 전송되는 데이터: [텔레메트리 문서](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md)는 Off, Minimal(기본값), Full 세 단계를 설명합니다. 사용 이벤트에는 프롬프트, 응답, 파일 내용이 포함되지 않으며 어느 단계에서도 저장소 이름은 전송되지 않는다고 합니다. Minimal에는 앱 버전, 운영체제, 제공업체, 모델 이름, 토큰 수 등이 해시된 ID와 함께 포함되며, 끄는 방법으로 `T3CODE_TELEMETRY_ENABLED=false`
+- 구독: FAQ에 따르면 T3 Code는 Claude Code, Codex, Google Antigravity, Grok Build, 공식 ACP 연동의 약관 범위 안에 있습니다. 이는 개발사의 주장이므로 사용 중인 제공업체의 최신 약관을 확인하십시오
+- 텔레메트리가 기본으로 꺼져 있기를 원합니다(텔레메트리 문서에 따르면 기본 단계는 Minimal이므로 직접 Off로 바꿔야 합니다)
+- 처음부터 승인 확인을 원합니다(기본값을 바꾸지 않는 한 새 스레드는 Full access로 시작합니다)
+- **Cursor(로컬 모드)** — 로컬 모델을 지원하는 AI 중심 코드 편집기입니다. T3 Code의 README는 Cursor를 독립된 제공업체로 나열하지 않으며, README에 따르면 Grok Build는 번들된 Cursor SDK로 동작합니다. [Cursor 로컬 모드 리뷰](/ko/power-local-llm/cursor-local-mode-review)를 참고하십시오.
+- **Orca** — 디렉터리 항목에 따르면 CLI 코딩 에이전트를 병렬 git worktree에서 실행하는 무료 오픈소스(MIT) 데스크톱 에이전트 IDE입니다. [Orca 리뷰](/ko/power-local-llm/orca-review)를 참고하십시오.
+- 아니요. FAQ는 "No. T3 Code focuses on frontier coding agents."라고 답합니다. 이는 개발사의 입장이며 PromptQuorum의 조사 결과가 아닙니다.
+- 아니요. FAQ에 따르면 휴대폰은 리모컨입니다. 작업은 컴퓨터가 수행하며 켜져 있어야 합니다. 휴대폰 앱은 한국 [App Store](https://apps.apple.com/kr/app/t3-code-remote-claude-more/id6787819824)에도 올라와 있으며, 2026년 12월 23일에 읽은 시점에 가격이 "무료"로 표시되었습니다(버전 2.6.2).
+- T3 Code(T3Code, t3code로도 표기)는 README에 따르면 코딩 에이전트용 오픈소스 컨트롤 플레인입니다. Claude Code, Codex 같은 에이전트를 사용자의 컴퓨터에서 실행하고 데스크톱·웹·휴대폰용 하나의 인터페이스를 제공합니다. 에이전트도, 모델도, 하네스도 아닙니다. 명령줄용으로 `t3` 명령이 있습니다.
+- T3 Code는 어떤 권한 모드로 시작합니까?
+- Full access입니다. 권한 모드 가이드는 이를 새 스레드의 기본값으로 밝히며, 명령과 편집이 승인 확인 없이 실행됩니다. Settings → Threads → New threads → Permissions에서 바꿀 수 있고, 다른 모드는 Supervised, Auto-accept edits, Auto입니다.
+- T3 Code의 텔레메트리는 무엇을 전송합니까?
+- 2026년 12월 23일에 읽은 텔레메트리 문서는 Off, Minimal(기본값), Full 세 단계를 설명합니다. 사용 이벤트에는 프롬프트, 응답, 파일 내용이 포함되지 않으며 어느 단계에서도 저장소 이름은 전송되지 않는다고 밝힙니다. Minimal은 앱 버전, 운영체제, 제공업체, 모델 이름, 토큰 수 등을 전송합니다. 단계는 Settings → General → Privacy & telemetry에서 바꿀 수 있습니다.
+- Claude Code나 Codex 앱 대신 T3 Code를 쓰는 이유는 무엇입니까?
+- 개발사의 FAQ는 네 가지를 듭니다. 본인의 구독을 그대로 쓸 수 있고, 원격 사용을 우선하며, 네이티브 휴대폰 앱이 있고, 소스 코드가 MIT 라이선스라는 점입니다. 이는 개발사의 주장이며 PromptQuorum은 도구들을 비교하지 않았습니다.
+- FAQ에 따르면 소스 코드는 가능합니다. MIT 라이선스는 소스 코드만 다루며 이름, 워드마크, 로고, 아이콘은 포함하지 않으므로, 공개 포크는 자체 브랜드를 쓰고 비공식임을 밝혀야 합니다.
+- 구독 대신 API 키나 OpenRouter를 쓸 수 있습니까?
+- FAQ에 따르면 가능합니다. Settings → Providers에서 자체 환경 변수와 엔드포인트를 가진 다른 제공업체 인스턴스를 추가합니다. Claude 제공업체 가이드는 OpenRouter와 로컬 라우터를 설명하지만 PromptQuorum은 시험해 보지 않았으며, 로컬 모델에 대해 FAQ는 여전히 "No"라고 답합니다.
+- T3Code 후기가 있습니까? 장점과 한계는 무엇입니까?
+- PromptQuorum은 앱을 직접 테스트하지 않아 사용 후기는 제공하지 않으며, 아래는 문서 기준입니다. README와 문서에 따르면 장점은 여러 에이전트를 하나의 인터페이스에서 다룰 수 있다는 점, 스레드마다 git worktree를 쓴다는 점, 원격 접속과 휴대폰 앱, MIT 라이선스입니다. 같은 자료에 따른 한계는 로컬 모델 미지원, 별도로 설치하고 로그인한 에이전트가 필요하다는 점, 원격 사용 시 컴퓨터를 켜 두어야 한다는 점, 새 스레드가 Full access로 시작한다는 점, 버전이 아직 0.1.x라는 점입니다.
+- https://github.com/pingdotgg/t3code/releases/tag/v0.1.17
+- 최신 안정 버전의 릴리스 노트(2026년 12월 23일에 읽음).
+- 데이터 처리와 운영사에 관한 설명(2026-12-22 갱신).
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md
+- 텔레메트리 단계, 전송되는 내용과 되지 않는 내용, 보관 기간.
+- https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md
+- [Orca 리뷰](/ko/power-local-llm/orca-review) — CLI 코딩 에이전트용 오픈소스 데스크톱 에이전트 IDE.
