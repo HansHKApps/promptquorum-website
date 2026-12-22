@@ -2638,5 +2638,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "photonix-review",
     "url": "/power-local-llm/photonix-review"
+  },
+  "lingarr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lingarr-review",
+    "url": "/power-local-llm/lingarr-review"
   }
 }

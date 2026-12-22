@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 469,
+    "totalCount": 470,
     "capped": true
   },
   "llama.cpp": {
@@ -340,7 +340,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 27,
     "capped": true
   },
   "TensorRT-LLM": {
@@ -14067,6 +14067,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "lingarr-review",
+        "title": "Lingarr Review: Self-Hosted Subtitle Translation with Local AI",
+        "url": "/power-local-llm/lingarr-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "argos-translate-review",
         "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
         "url": "/power-local-llm/argos-translate-review",
@@ -14082,7 +14090,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Humla": {
@@ -21014,6 +21022,20 @@
         "slug": "photonix-review",
         "title": "Photonix Review: Self-Hosted Photo Manager with Local AI",
         "url": "/power-local-llm/photonix-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Lingarr": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "lingarr-review",
+        "title": "Lingarr Review: Self-Hosted Subtitle Translation with Local AI",
+        "url": "/power-local-llm/lingarr-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }

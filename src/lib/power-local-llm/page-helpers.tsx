@@ -1306,6 +1306,7 @@ const HUB_THEMES: Array<{
       'translate-books-with-llms-review',
       'argos-translate-review',
       'libretranslate-review',
+      'lingarr-review',
       'linguister-review',
       'presenton-review',
       'genoffice-review',
