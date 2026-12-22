@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/haplo-ai-review-hero-en.webp",
     "title": "Haplo AI Review: Offline Chat and Image App for iPhone and Mac",
     "seoTitle": "Haplo AI Review: Offline AI Chat for iPhone and Mac",
-    "intro": "Haplo AI is an app for iPhone, iPad and Mac from Haplo, LLC, an independent software company founded in 2021. According to its App Store listing and its maker, you download open language models and run chat, image input and image generation on the device, without an account. This review reflects the store listing, the maker's website, its privacy policy and two guides on its blog, as read on 22 December 2026.",
+    "intro": "Haplo AI is an app for iPhone, iPad and Mac from Haplo, LLC, which describes itself as an independent software company founded in 2021. According to its App Store listing and its maker, you download open language models and run chat, image input and image generation on the device, without an account. This review reflects the store listing, the maker's website, its privacy policy and two guides on its blog, as read on 22 December 2026.",
     "metaDescription": "Haplo AI review: iPhone, iPad and Mac app that downloads open models and runs chat and images on the device. Price, privacy and what is unverified.",
     "twitterDescription": "Haplo AI review: a closed-source iPhone and Mac app that runs open models on the device. What the listing, the maker and its privacy policy say, and where the sources disagree.",
     "audience": "iPhone and Mac owners who want to know whether Haplo AI really runs on the device, what it costs and which privacy claims the sources support.",
@@ -163,7 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Models.** Downloaded once from Hugging Face. The maker's guides describe a catalog from about 100 MB to about 5.7 GB on iPhone, filtered by the device's memory, with models such as Qwen, Phi-4-mini, Ministral 3 and SmolLM, run as 4-bit GGUF files with llama.cpp.",
-          "**Apple's model.** The maker's guides say the app also lists Apple's own on-device model on an iPhone with Apple Intelligence and iOS 26 or later, and on a Mac with macOS 26 or later and Apple Intelligence turned on.",
+          "**Apple's model.** The maker's iPhone guide says that on an Apple Intelligence iPhone running iOS 26 or later the app lists Apple's model as \"Apple Intelligence\" in its model picker, ready once Apple Intelligence is turned on; its Mac guide says the app can also use Apple's own on-device model on macOS 26 or later with Apple Intelligence turned on.",
           "**Images.** Image input uses a small vision model. Image generation uses models such as Stable Diffusion 2.1 Base and 1.5, and on phones with 8 GB of RAM or more larger ones such as Z-Image-Turbo.",
           "**What goes online.** Model downloads and the tools covered under privacy."
         ],
@@ -179,11 +179,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Platform": "iPhone and iPad",
-            "Where to get it": "[App Store](https://apps.apple.com/us/app/id6746702574) (iOS or iPadOS 17.0 or later; one universal listing)"
+            "Where to get it": "[App Store](https://apps.apple.com/us/app/id6746702574)"
           },
           {
             "Platform": "Mac",
-            "Where to get it": "[Mac App Store](https://apps.apple.com/us/app/id6746702574) (same listing; macOS 15.0 or later and an Apple M1 chip or newer)"
+            "Where to get it": "[Mac App Store](https://apps.apple.com/us/app/id6746702574)"
           },
           {
             "Platform": "Android and Windows",
@@ -191,21 +191,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Platform": "Website",
-            "Where to get it": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai) (the maker's product page)"
+            "Where to get it": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai)"
           },
           {
             "Platform": "Privacy policy",
-            "Where to get it": "[Haplo privacy policy](https://www.haploapp.com/PrivacyPolicy) (effective 15 November 2026)"
+            "Where to get it": "[Haplo privacy policy](https://www.haploapp.com/PrivacyPolicy)"
           }
         ],
-        "note": "Version reviewed: 2.9, released on 8 November 2026; this is the app's most recent update, so no stale warning applies. The notes for the current version name a fix for a crash when a downloaded model starts its first answer, a what's-new screen after big updates and no more rating prompts; the entries in the version history carry only a generic note about bug fixes and feature enhancements."
+        "note": "iPhone and iPad: iOS or iPadOS 17.0 or later; one universal listing. Mac: same listing; macOS 15.0 or later and an Apple M1 chip or newer. Website: the maker's product page. Privacy policy: effective 15 November 2026. Version reviewed: 2.9, released on 8 November 2026; this is the app's most recent update, so no stale warning applies. The notes for the current version name a fix for a crash when a downloaded model starts its first answer, a what's-new screen after big updates and no more rating prompts; the entries in the version history carry only a generic note about bug fixes and feature enhancements."
       },
       "pricing": {
         "id": "pricing",
         "title": "Pricing",
         "content": [
-          "**The store listing and the maker disagree on whether there is a subscription, so check the listing before buying.** The US listing shows a $5.99 purchase price and two in-app purchases called Haplo AI Premium, $1.99 per month and $12.99 per year, without saying what Premium unlocks. The maker's product page says \"$5.99 once, with no subscription\", its help page lists Haplo AI among one-time purchases with no subscription, its Mac guide (31 October 2026 edition) says the same, and the store description says \"One-time purchase. No subscription.\"",
-          "Other storefronts list a purchase price too (€6.99 in Germany and Spain, ¥1,000 in Japan, ₩9,900 in Korea, R$ 39.90 in Brazil) and two Premium amounts of their own; the French storefront did not list the app when read on 22 December 2026. Prices can change. According to the maker, one purchase covers iPhone, iPad and Mac."
+          "**The store listing and the maker disagree on whether there is a subscription, so check the listing before buying.** On 22 December 2026 the US listing shows a $5.99 purchase price and two in-app purchases called Haplo AI Premium, $1.99 per month and $12.99 per year, without saying what Premium unlocks. The maker's product page says \"$5.99 once, with no subscription\", its help page lists Haplo AI among one-time purchases with no subscription, its Mac guide (31 October 2026 edition) says the same, and the store description says \"One-time purchase. No subscription.\"",
+          "On the same date, other storefronts also listed a purchase price (€6.99 in Germany and Spain, ¥1,000 in Japan, ₩9,900 in Korea, R$ 39.90 in Brazil) and two Premium amounts of their own, and the French storefront did not list the app. Prices can change. According to the maker, one purchase covers iPhone, iPad and Mac."
         ]
       },
       "features": {
@@ -274,13 +274,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy Policy and Data Flow",
         "content": [
-          "**The App Store privacy label says \"Data Not Collected\", which Apple marks as not verified by Apple, and the maker's policy (effective 15 November 2026) says Haplo AI sends Haplo nothing about you and contains no analytics or advertising SDKs.** Chats and generated images are saved on the device, and the policy says Haplo does not use your content to train any model.",
+          "**The App Store privacy label says \"Data Not Collected\", which Apple marks as not verified by Apple, and the maker's policy (effective 15 November 2026) says Haplo AI sends Haplo nothing about you and contains no analytics or advertising SDKs.** Chats and generated images are saved on the device, and the policy says Haplo does not use your content to train any model, naming as the exception the content that the web search, maps and browser tools send to other services.",
           "Data does leave the device in these ways: model downloads from Hugging Face, which sees the download request and your IP address but not your prompts; a model-list request to haploapp.com carrying the device type, app version numbers and device memory; and the tools. Web search goes to DuckDuckGo (Bing if that fails) and loads the top result pages, Maps sends a search term plus your location or a named place to Apple, and the Browser tool visits the sites a task needs and can fill in and submit their forms. When an answer cites web sources, Google's icon service loads the site logos and so sees the site names. The tools send content out whenever they run, including when Automatic Tools starts one. Health data can be read so you can ask about it; the policy says it stays on the device."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Both the label and the policy are statements by the maker. The app is closed source and PromptQuorum has not inspected network traffic. The store description advises keeping online tools disabled for an offline session; confirm what leaves the device before sending sensitive prompts to the tools."
+            "text": "Both the label and the policy are statements by the maker. The app is closed source and PromptQuorum has not inspected network traffic. The store description advises keeping online tools disabled for an offline session; confirm what leaves the device before sending sensitive prompts to the tools. The German, Spanish, Japanese, Korean and Brazilian store descriptions say there is no tracking, no cloud and no third-party access, without the online-tools exception that the US listing and the policy state."
           }
         ]
       },
@@ -372,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Will Haplo AI run on an older iPhone?",
-            "a": "The maker's guide offers only models that fit the phone's memory, from six small ones on 4 GB iPhones. A US review of 19 September 2025 reports crashes and slow replies on an iPhone 13, and the developer's reply suggests lowering the Processing Power setting."
+            "a": "The maker's guide offers only models that fit the phone's memory, from six small ones on 4 GB iPhones. A [US review of 19 September 2025](https://apps.apple.com/us/app/haplo-ai-offline-private-ai/id6746702574?see-all=reviews) reports crashes and slow replies on an iPhone 13, and the developer's reply suggests lowering the Processing Power setting."
           },
           {
             "q": "Can other apps use Haplo AI's models?",
@@ -387,7 +387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Haplo AI is an actively updated app from an independent studio that bundles open models, image input and image generation for iPhone and Mac. Its limits are closed source, only 78 US ratings, a subscription question that the listing and the maker answer differently, and tools that send data out. It suits readers who want a ready-made offline assistant; anyone who needs open source should compare [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Private Mind](/power-local-llm/private-mind-review)."
+        "content": "Haplo AI bundles open models, image input and image generation for iPhone and Mac, and received four updates between 22 October and 8 November 2026, the latest being version 2.9. Its limits are closed source, only 78 US ratings, a subscription question that the listing and the maker answer differently, and tools that send data out. It suits readers who want a ready-made offline assistant; anyone who needs open source should compare [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Private Mind](/power-local-llm/private-mind-review)."
       },
       "sources": {
         "id": "sources",
@@ -494,7 +494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/haplo-ai-review-hero-de.webp",
     "title": "Haplo-AI-Rezension: Offline-Chat und Bild-App für iPhone und Mac",
     "seoTitle": "Haplo-AI-Rezension: Offline-KI-Chat für iPhone und Mac",
-    "intro": "Haplo AI ist eine App für iPhone, iPad und Mac von Haplo, LLC, einem unabhängigen Softwareunternehmen, das 2021 gegründet wurde. Laut App-Store-Eintrag und Hersteller laden Sie offene Sprachmodelle herunter und führen Chat, Bildeingabe und Bilderzeugung auf dem Gerät aus, ohne Konto. Diese Rezension gibt den Store-Eintrag, die Website des Herstellers, seine Datenschutzerklärung und zwei Leitfäden seines Blogs wieder, wie am 22. Dezember 2026 geprüft.",
+    "intro": "Haplo AI ist eine App für iPhone, iPad und Mac von Haplo, LLC, das sich laut eigener Angabe als unabhängiges, 2021 gegründetes Softwareunternehmen beschreibt. Laut App-Store-Eintrag und Hersteller laden Sie offene Sprachmodelle herunter und führen Chat, Bildeingabe und Bilderzeugung auf dem Gerät aus, ohne Konto. Diese Rezension gibt den Store-Eintrag, die Website des Herstellers, seine Datenschutzerklärung und zwei Leitfäden seines Blogs wieder, wie am 22. Dezember 2026 geprüft.",
     "metaDescription": "Haplo-AI-Rezension: iPhone-, iPad- und Mac-App, die offene Modelle lädt und Chat und Bilder auf dem Gerät ausführt. Preis, Datenschutz und Ungeprüftes.",
     "twitterDescription": "Haplo-AI-Rezension: eine nicht quelloffene iPhone- und Mac-App, die offene Modelle auf dem Gerät ausführt. Was Eintrag, Hersteller und Datenschutzerklärung sagen und wo sich die Quellen widersprechen.",
     "audience": "iPhone- und Mac-Nutzer, die wissen möchten, ob Haplo AI wirklich auf dem Gerät läuft, was die App kostet und welche Datenschutzangaben die Quellen stützen.",
@@ -636,7 +636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Modelle.** Einmal von Hugging Face geladen. Die Leitfäden des Herstellers beschreiben einen Katalog von rund 100 MB bis rund 5,7 GB auf dem iPhone, nach Gerätespeicher gefiltert, mit Modellen wie Qwen, Phi-4-mini, Ministral 3 und SmolLM, ausgeführt als 4-Bit-GGUF-Dateien mit llama.cpp.",
-          "**Apples Modell.** Laut den Leitfäden des Herstellers listet die App auch Apples eigenes Modell auf dem Gerät, auf einem iPhone mit Apple Intelligence und iOS 26 oder neuer sowie auf einem Mac mit macOS 26 oder neuer und aktivierter Apple Intelligence.",
+          "**Apples Modell.** Laut iPhone-Leitfaden des Herstellers listet die App auf einem iPhone mit Apple Intelligence unter iOS 26 oder neuer Apples Modell als „Apple Intelligence“ in der Modellauswahl, einsatzbereit, sobald Apple Intelligence eingeschaltet ist; laut Mac-Leitfaden kann sie unter macOS 26 oder neuer mit eingeschalteter Apple Intelligence auch Apples eigenes Modell auf dem Gerät nutzen.",
           "**Bilder.** Die Bildeingabe nutzt ein kleines Bildverständnis-Modell. Die Bilderzeugung nutzt Modelle wie Stable Diffusion 2.1 Base und 1.5, auf Telefonen mit 8 GB RAM oder mehr auch größere wie Z-Image-Turbo.",
           "**Was online geht.** Modell-Downloads und die Werkzeuge, die im Abschnitt zum Datenschutz behandelt werden."
         ],
@@ -652,11 +652,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Plattform": "iPhone und iPad",
-            "Bezugsquelle": "[App Store](https://apps.apple.com/de/app/id6746702574) (iOS oder iPadOS 17.0 und neuer; ein gemeinsamer Eintrag)"
+            "Bezugsquelle": "[App Store](https://apps.apple.com/de/app/id6746702574)"
           },
           {
             "Plattform": "Mac",
-            "Bezugsquelle": "[Mac App Store](https://apps.apple.com/de/app/id6746702574) (derselbe Eintrag; macOS 15.0 und neuer sowie Apple-M1-Chip oder besser)"
+            "Bezugsquelle": "[Mac App Store](https://apps.apple.com/de/app/id6746702574)"
           },
           {
             "Plattform": "Android und Windows",
@@ -664,21 +664,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plattform": "Website",
-            "Bezugsquelle": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai) (Produktseite des Herstellers)"
+            "Bezugsquelle": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai)"
           },
           {
             "Plattform": "Datenschutzerklärung",
-            "Bezugsquelle": "[Datenschutzerklärung von Haplo](https://www.haploapp.com/PrivacyPolicy) (gültig ab 15. November 2026)"
+            "Bezugsquelle": "[Datenschutzerklärung von Haplo](https://www.haploapp.com/PrivacyPolicy)"
           }
         ],
-        "note": "Geprüfte Version: 2.9, veröffentlicht am 8. November 2026; das ist das jüngste Update der App, daher gilt keine Warnung vor fehlender Pflege. Die Hinweise zur aktuellen Version nennen die Behebung eines Absturzes, wenn ein geladenes Modell seine erste Antwort beginnt, einen Neuigkeiten-Bildschirm nach größeren Updates und keine Bewertungsaufforderung mehr; die Einträge im Versionsverlauf tragen nur einen allgemeinen Hinweis zu Fehlerbehebungen und Funktionsverbesserungen."
+        "note": "iPhone und iPad: iOS oder iPadOS 17.0 und neuer; ein gemeinsamer Eintrag. Mac: derselbe Eintrag; macOS 15.0 und neuer sowie Apple-M1-Chip oder besser. Website: Produktseite des Herstellers. Datenschutzerklärung: gültig ab 15. November 2026. Geprüfte Version: 2.9, veröffentlicht am 8. November 2026; das ist das jüngste Update der App, daher gilt keine Warnung vor fehlender Pflege. Die Hinweise zur aktuellen Version nennen die Behebung eines Absturzes, wenn ein geladenes Modell seine erste Antwort beginnt, einen Neuigkeiten-Bildschirm nach größeren Updates und keine Bewertungsaufforderung mehr; die Einträge im Versionsverlauf tragen nur einen allgemeinen Hinweis zu Fehlerbehebungen und Funktionsverbesserungen."
       },
       "pricing": {
         "id": "pricing",
         "title": "Preise",
         "content": [
-          "**Store-Eintrag und Hersteller widersprechen sich bei der Frage, ob es ein Abo gibt; prüfen Sie daher den Eintrag vor dem Kauf.** Der deutsche Eintrag zeigt einen Kaufpreis von 6,99 € und zwei In-App-Käufe namens Haplo AI Premium (1,99 € und 14,99 €), ohne zu sagen, was Premium freischaltet; der US-Eintrag nennt 5,99 $ sowie Premium zu 1,99 $ pro Monat oder 12,99 $ pro Jahr. Die Produktseite des Herstellers sagt „$5.99 once, with no subscription“, seine Hilfeseite zählt Haplo AI zu den Einmalkäufen ohne Abo, sein Mac-Leitfaden (aktualisiert am 31. Oktober 2026) sagt dasselbe, und die Store-Beschreibung sagt „One-time purchase. No subscription.“",
-          "Auch andere Storefronts nennen einen Kaufpreis (6,99 € in Spanien, ¥1.000 in Japan, ₩9.900 in Korea, R$ 39,90 in Brasilien) und zwei Premium-Beträge; der französische Store führte die App bei der Prüfung am 22. Dezember 2026 nicht. Preise können sich ändern. Laut Hersteller gilt ein Kauf für iPhone, iPad und Mac."
+          "**Store-Eintrag und Hersteller widersprechen sich bei der Frage, ob es ein Abo gibt; prüfen Sie daher den Eintrag vor dem Kauf.** Am 22. Dezember 2026 zeigte der deutsche Eintrag einen Kaufpreis von 6,99 € und zwei In-App-Käufe namens Haplo AI Premium (1,99 € und 14,99 €), ohne zu sagen, was Premium freischaltet; der US-Eintrag nennt 5,99 $ sowie Premium zu 1,99 $ pro Monat oder 12,99 $ pro Jahr. Die Produktseite des Herstellers sagt „$5.99 once, with no subscription“, seine Hilfeseite zählt Haplo AI zu den Einmalkäufen ohne Abo, sein Mac-Leitfaden (aktualisiert am 31. Oktober 2026) sagt dasselbe, und die Store-Beschreibung sagt „One-time purchase. No subscription.“",
+          "Am selben Tag nannten auch andere Storefronts einen Kaufpreis (6,99 € in Spanien, ¥1.000 in Japan, ₩9.900 in Korea, R$ 39,90 in Brasilien) und zwei Premium-Beträge; der französische Store führte die App nicht. Preise können sich ändern. Laut Hersteller gilt ein Kauf für iPhone, iPad und Mac."
         ]
       },
       "features": {
@@ -747,7 +747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutzerklärung und Datenfluss",
         "content": [
-          "**Das Datenschutzlabel im App Store lautet „Daten werden nicht erfasst“, was Apple als nicht von Apple geprüft kennzeichnet, und die Erklärung des Herstellers (gültig ab 15. November 2026) sagt, Haplo AI sende Haplo nichts über Sie und enthalte keine Analyse- oder Werbe-SDKs.** Chats und erzeugte Bilder werden auf dem Gerät gespeichert, und laut Erklärung nutzt Haplo Ihre Inhalte nicht zum Training eines Modells.",
+          "**Das Datenschutzlabel im App Store lautet „Daten werden nicht erfasst“, was Apple als nicht von Apple geprüft kennzeichnet, und die Erklärung des Herstellers (gültig ab 15. November 2026) sagt, Haplo AI sende Haplo nichts über Sie und enthalte keine Analyse- oder Werbe-SDKs.** Chats und erzeugte Bilder werden auf dem Gerät gespeichert, und laut Erklärung nutzt Haplo Ihre Inhalte nicht zum Training eines Modells; als Ausnahme nennt sie die Inhalte, die Websuche, Karten und Browser-Werkzeug an andere Dienste senden.",
           "Daten verlassen das Gerät auf diesen Wegen: Modell-Downloads von Hugging Face, das die Download-Anfrage und Ihre IP-Adresse sieht, aber nicht Ihre Eingaben; eine Modelllisten-Anfrage an haploapp.com mit Gerätetyp, App-Versionsnummern und Gerätespeicher; sowie die Werkzeuge. Die Websuche geht an DuckDuckGo (ersatzweise Bing) und lädt die obersten Ergebnisseiten, Karten sendet einen Suchbegriff plus Ihren Standort oder einen genannten Ort an Apple, und das Browser-Werkzeug besucht die Seiten, die eine Aufgabe braucht, und kann deren Formulare ausfüllen und absenden. Zitiert eine Antwort Webquellen, lädt der Icon-Dienst von Google die Seiten-Logos und sieht damit die Seitennamen. Die Werkzeuge senden bei jedem Einsatz Inhalte nach außen, auch wenn „Automatic Tools“ eines startet. Gesundheitsdaten können gelesen werden, damit Sie danach fragen können; laut Erklärung bleiben sie auf dem Gerät."
         ],
         "callouts": [
@@ -845,7 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Läuft Haplo AI auf einem älteren iPhone?",
-            "a": "Der Leitfaden des Herstellers bietet nur Modelle, die in den Gerätespeicher passen, auf iPhones mit 4 GB sechs kleine. Eine US-Bewertung vom 19. September 2025 berichtet von Abstürzen und langsamen Antworten auf einem iPhone 13; die Antwort des Entwicklers empfiehlt, die Einstellung „Processing Power“ zu senken."
+            "a": "Der Leitfaden des Herstellers bietet nur Modelle, die in den Gerätespeicher passen, auf iPhones mit 4 GB sechs kleine. Eine [US-Bewertung vom 19. September 2025](https://apps.apple.com/us/app/haplo-ai-offline-private-ai/id6746702574?see-all=reviews) berichtet von Abstürzen und langsamen Antworten auf einem iPhone 13; die Antwort des Entwicklers empfiehlt, die Einstellung „Processing Power“ zu senken."
           },
           {
             "q": "Können andere Apps die Modelle von Haplo AI nutzen?",
@@ -860,7 +860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Haplo AI ist eine aktiv aktualisierte App eines unabhängigen Studios, die offene Modelle, Bildeingabe und Bilderzeugung für iPhone und Mac bündelt. Grenzen sind der nicht quelloffene Code, nur 78 US-Bewertungen, eine Abo-Frage, die Eintrag und Hersteller unterschiedlich beantworten, und Werkzeuge, die Daten nach außen senden. Die App eignet sich für Leser, die einen fertigen Offline-Assistenten wollen; wer Open Source braucht, sollte [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Private Mind](/de/power-local-llm/private-mind-review) vergleichen."
+        "content": "Haplo AI bündelt offene Modelle, Bildeingabe und Bilderzeugung für iPhone und Mac und erhielt zwischen dem 22. Oktober und dem 8. November 2026 vier Updates, zuletzt Version 2.9. Grenzen sind der nicht quelloffene Code, nur 78 US-Bewertungen, eine Abo-Frage, die Eintrag und Hersteller unterschiedlich beantworten, und Werkzeuge, die Daten nach außen senden. Die App eignet sich für Leser, die einen fertigen Offline-Assistenten wollen; wer Open Source braucht, sollte [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Private Mind](/de/power-local-llm/private-mind-review) vergleichen."
       },
       "sources": {
         "id": "sources",
@@ -899,7 +899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/haplo-ai-review-hero-es.webp",
     "title": "Reseña de Haplo AI: app de chat e imágenes sin conexión para iPhone y Mac",
     "seoTitle": "Reseña de Haplo AI: chat de IA offline en iPhone y Mac",
-    "intro": "Haplo AI es una app para iPhone, iPad y Mac de Haplo, LLC, una empresa de software independiente fundada en 2021. Según su ficha de la App Store y su creador, descargas modelos de lenguaje abiertos y ejecutas chat, entrada de imágenes y generación de imágenes en el dispositivo, sin cuenta. Esta reseña recoge la ficha de la tienda, el sitio web del creador, su política de privacidad y dos guías de su blog, comprobados el 22 de diciembre de 2026.",
+    "intro": "Haplo AI es una app para iPhone, iPad y Mac de Haplo, LLC, que se describe a sí misma como una empresa de software independiente fundada en 2021. Según su ficha de la App Store y su creador, descargas modelos de lenguaje abiertos y ejecutas chat, entrada de imágenes y generación de imágenes en el dispositivo, sin cuenta. Esta reseña recoge la ficha de la tienda, el sitio web del creador, su política de privacidad y dos guías de su blog, comprobados el 22 de diciembre de 2026.",
     "metaDescription": "Reseña de Haplo AI: app para iPhone, iPad y Mac que ejecuta chat e imágenes con modelos abiertos en el dispositivo. Precio, privacidad y dudas.",
     "twitterDescription": "Reseña de Haplo AI: una app de código cerrado para iPhone y Mac que ejecuta modelos abiertos en el dispositivo. Qué dicen la ficha, el creador y su política de privacidad, y dónde discrepan las fuentes.",
     "audience": "Usuarios de iPhone y Mac que quieren saber si Haplo AI funciona de verdad en el dispositivo, cuánto cuesta y qué afirmaciones de privacidad respaldan las fuentes.",
@@ -1041,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Modelos.** Se descargan una vez desde Hugging Face. Las guías del creador describen un catálogo de unos 100 MB a unos 5.7 GB en iPhone, filtrado según la memoria del dispositivo, con modelos como Qwen, Phi-4-mini, Ministral 3 y SmolLM, ejecutados como archivos GGUF de 4 bits con llama.cpp.",
-          "**Modelo de Apple.** Según las guías del creador, la app también lista el modelo propio de Apple en el dispositivo, en un iPhone con Apple Intelligence e iOS 26 o posterior y en un Mac con macOS 26 o posterior y Apple Intelligence activada.",
+          "**Modelo de Apple.** Según la guía para iPhone del creador, en un iPhone con Apple Intelligence e iOS 26 o posterior la app muestra el modelo de Apple como «Apple Intelligence» en su selector de modelos, listo cuando Apple Intelligence está activada; según su guía para Mac, también puede usar el modelo propio de Apple en el dispositivo con macOS 26 o posterior y Apple Intelligence activada.",
           "**Imágenes.** La entrada de imágenes usa un pequeño modelo de visión. La generación usa modelos como Stable Diffusion 2.1 Base y 1.5 y, en teléfonos con 8 GB de RAM o más, otros mayores como Z-Image-Turbo.",
           "**Qué sale a internet.** Las descargas de modelos y las herramientas que se tratan en la sección de privacidad."
         ],
@@ -1057,11 +1057,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Plataforma": "iPhone y iPad",
-            "Dónde conseguirla": "[App Store](https://apps.apple.com/es/app/id6746702574) (iOS o iPadOS 17.0 o posterior; una ficha universal)"
+            "Dónde conseguirla": "[App Store](https://apps.apple.com/es/app/id6746702574)"
           },
           {
             "Plataforma": "Mac",
-            "Dónde conseguirla": "[Mac App Store](https://apps.apple.com/es/app/id6746702574) (misma ficha; macOS 15.0 o posterior y chip Apple M1 o superior)"
+            "Dónde conseguirla": "[Mac App Store](https://apps.apple.com/es/app/id6746702574)"
           },
           {
             "Plataforma": "Android y Windows",
@@ -1069,21 +1069,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plataforma": "Sitio web",
-            "Dónde conseguirla": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai) (página del producto del creador)"
+            "Dónde conseguirla": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai)"
           },
           {
             "Plataforma": "Política de privacidad",
-            "Dónde conseguirla": "[Política de privacidad de Haplo](https://www.haploapp.com/PrivacyPolicy) (en vigor desde el 15 de noviembre de 2026)"
+            "Dónde conseguirla": "[Política de privacidad de Haplo](https://www.haploapp.com/PrivacyPolicy)"
           }
         ],
-        "note": "Versión revisada: 2.9, publicada el 8 de noviembre de 2026; es la actualización más reciente de la app, por lo que no se aplica ninguna advertencia de falta de mantenimiento. Las notas de la versión actual mencionan la corrección de un cierre inesperado cuando un modelo descargado empieza su primera respuesta, una pantalla de novedades tras grandes actualizaciones y que ya no se pide una valoración; las entradas del historial de versiones llevan solo una nota genérica sobre correcciones y mejoras."
+        "note": "iPhone y iPad: iOS o iPadOS 17.0 o posterior; una ficha universal. Mac: misma ficha; macOS 15.0 o posterior y chip Apple M1 o superior. Sitio web: página del producto del creador. Política de privacidad: en vigor desde el 15 de noviembre de 2026. Versión revisada: 2.9, publicada el 8 de noviembre de 2026; es la actualización más reciente de la app, por lo que no se aplica ninguna advertencia de falta de mantenimiento. Las notas de la versión actual mencionan la corrección de un cierre inesperado cuando un modelo descargado empieza su primera respuesta, una pantalla de novedades tras grandes actualizaciones y que ya no se pide una valoración; las entradas del historial de versiones llevan solo una nota genérica sobre correcciones y mejoras."
       },
       "pricing": {
         "id": "pricing",
         "title": "Precio",
         "content": [
-          "**La ficha de la tienda y el creador discrepan sobre si hay suscripción, así que consulta la ficha antes de comprar.** La ficha de España muestra un precio de compra de 6,99 € y dos compras dentro de la app llamadas Haplo AI Premium (1,99 € y 14,99 €), sin decir qué desbloquea Premium; la ficha de EE. UU. muestra $5.99 y Premium a $1.99 al mes o $12.99 al año. La página de producto del creador dice «$5.99 once, with no subscription», su página de ayuda incluye Haplo AI entre las compras únicas sin suscripción, su guía para Mac (actualizada el 31 de octubre de 2026) dice lo mismo, y la descripción de la tienda dice «One-time purchase. No subscription.»",
-          "Otras tiendas también indican un precio de compra (6,99 € en Alemania, ¥1,000 en Japón, ₩9,900 en Corea, R$ 39,90 en Brasil) y dos importes Premium propios; la tienda francesa no incluía la app al comprobarlo el 22 de diciembre de 2026. Los precios pueden cambiar. Según el creador, una compra cubre iPhone, iPad y Mac."
+          "**La ficha de la tienda y el creador discrepan sobre si hay suscripción, así que consulta la ficha antes de comprar.** El 22 de diciembre de 2026 la ficha de España mostraba un precio de compra de 6,99 € y dos compras dentro de la app llamadas Haplo AI Premium (1,99 € y 14,99 €), sin decir qué desbloquea Premium; la ficha de EE. UU. muestra $5.99 y Premium a $1.99 al mes o $12.99 al año. La página de producto del creador dice «$5.99 once, with no subscription», su página de ayuda incluye Haplo AI entre las compras únicas sin suscripción, su guía para Mac (actualizada el 31 de octubre de 2026) dice lo mismo, y la descripción de la tienda dice «One-time purchase. No subscription.»",
+          "Ese mismo día, otras tiendas también indicaban un precio de compra (6,99 € en Alemania, 1.000 ¥ en Japón, 9.900 ₩ en Corea, R$ 39,90 en Brasil) y dos importes Premium propios, y la tienda francesa no incluía la app. Los precios pueden cambiar. Según el creador, una compra cubre iPhone, iPad y Mac."
         ]
       },
       "features": {
@@ -1123,27 +1123,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Memoria del equipo": "8 GB (iPhone)",
             "Ejemplos": "iPhone 15 Pro, familia 16, 17",
-            "Modelos de texto": "Añade Phi-4-mini y Qwen3-4B (2,5 GB)"
+            "Modelos de texto": "Añade Phi-4-mini y Qwen3-4B (2.5 GB)"
           },
           {
             "Memoria del equipo": "12 GB (iPhone)",
             "Ejemplos": "iPhone 17 Pro, Pro Max, Air",
-            "Modelos de texto": "Añade Qwen3.5-4B y Qwen3.5-9B (5,3 GB)"
+            "Modelos de texto": "Añade Qwen3.5-4B y Qwen3.5-9B (5.3 GB)"
           },
           {
             "Memoria del equipo": "8 GB (Mac)",
             "Ejemplos": "Mac con Apple silicon",
-            "Modelos de texto": "13 de 16 modelos, archivos de hasta 2,5 GB"
+            "Modelos de texto": "13 de 16 modelos, archivos de hasta 2.5 GB"
           },
           {
             "Memoria del equipo": "16 o 24 GB (Mac)",
             "Ejemplos": "Mac con Apple silicon",
-            "Modelos de texto": "15 de 16, hasta Qwen3.5-9B (5,3 GB)"
+            "Modelos de texto": "15 de 16, hasta Qwen3.5-9B (5.3 GB)"
           },
           {
             "Memoria del equipo": "32 GB o más (Mac)",
             "Ejemplos": "Mac con Apple silicon",
-            "Modelos de texto": "Los 16, incl. Qwen3.6-27B (16,5 GB)"
+            "Modelos de texto": "Los 16, incl. Qwen3.6-27B (16.5 GB)"
           }
         ],
         "note": "Según las guías del creador: las filas de iPhone proceden de su guía para iPhone (actualizada el 31 de octubre de 2026, con tamaños de memoria que el creador toma de MacRumors) y las de Mac, de su guía para Mac, escrita para la versión 2.5, que sugiere Qwen3-4B en cualquier Mac. Los modelos que no caben aparecen atenuados y marcados «Incompatible with device». Versiones posteriores pueden listar otros modelos; PromptQuorum no abrió la app."
@@ -1152,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Política de privacidad y flujo de datos",
         "content": [
-          "**La etiqueta de privacidad de la App Store dice «Datos no recopilados», que Apple marca como no verificado por Apple, y la política del creador (en vigor desde el 15 de noviembre de 2026) dice que Haplo AI no envía nada sobre ti a Haplo y no contiene SDK de analítica ni de publicidad.** Los chats y las imágenes generadas se guardan en el dispositivo, y la política dice que Haplo no usa tu contenido para entrenar ningún modelo.",
+          "**La etiqueta de privacidad de la App Store dice «Datos no recopilados», que Apple marca como no verificado por Apple, y la política del creador (en vigor desde el 15 de noviembre de 2026) dice que Haplo AI no envía nada sobre ti a Haplo y no contiene SDK de analítica ni de publicidad.** Los chats y las imágenes generadas se guardan en el dispositivo, y la política dice que Haplo no usa tu contenido para entrenar ningún modelo; como excepción cita el contenido que las herramientas de búsqueda web, mapas y navegador envían a otros servicios.",
           "Los datos salen del dispositivo de estas formas: las descargas de modelos desde Hugging Face, que ve la solicitud de descarga y tu dirección IP pero no tus mensajes; una consulta de la lista de modelos a haploapp.com con el tipo de dispositivo, los números de versión de la app y la memoria del equipo; y las herramientas. La búsqueda web va a DuckDuckGo (a Bing si falla) y carga las primeras páginas de resultados, Mapas envía un término de búsqueda más tu ubicación o un lugar indicado a Apple, y la herramienta Navegador visita los sitios que necesita una tarea y puede rellenar y enviar sus formularios. Cuando una respuesta cita fuentes web, el servicio de iconos de Google carga los logotipos de los sitios y ve así sus nombres. Las herramientas envían contenido al exterior cada vez que se ejecutan, también cuando «Automatic Tools» inicia una. Los datos de salud se pueden leer para que preguntes por ellos; según la política, permanecen en el dispositivo."
         ],
         "callouts": [
@@ -1250,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Funcionará Haplo AI en un iPhone antiguo?",
-            "a": "La guía del creador solo ofrece modelos que caben en la memoria del teléfono, seis pequeños en los iPhone de 4 GB. Una valoración de EE. UU. del 19 de septiembre de 2025 cuenta cierres y respuestas lentas en un iPhone 13, y la respuesta del desarrollador sugiere bajar el ajuste «Processing Power»."
+            "a": "La guía del creador solo ofrece modelos que caben en la memoria del teléfono, seis pequeños en los iPhone de 4 GB. Una [valoración de EE. UU. del 19 de septiembre de 2025](https://apps.apple.com/us/app/haplo-ai-offline-private-ai/id6746702574?see-all=reviews) cuenta cierres y respuestas lentas en un iPhone 13, y la respuesta del desarrollador sugiere bajar el ajuste «Processing Power»."
           },
           {
             "q": "¿Pueden otras apps usar los modelos de Haplo AI?",
@@ -1265,7 +1265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Haplo AI es una app actualizada con frecuencia de un estudio independiente que reúne modelos abiertos, entrada de imágenes y generación de imágenes para iPhone y Mac. Sus límites son el código cerrado, solo 78 valoraciones en EE. UU., una duda sobre la suscripción que la ficha y el creador responden de forma distinta y herramientas que envían datos al exterior. Encaja con quien quiere un asistente sin conexión ya listo; quien necesite código abierto debería comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Private Mind](/es/power-local-llm/private-mind-review)."
+        "content": "Haplo AI reúne modelos abiertos, entrada de imágenes y generación de imágenes para iPhone y Mac, y recibió cuatro actualizaciones entre el 22 de octubre y el 8 de noviembre de 2026, la última la versión 2.9. Sus límites son el código cerrado, solo 78 valoraciones en EE. UU., una duda sobre la suscripción que la ficha y el creador responden de forma distinta y herramientas que envían datos al exterior. Encaja con quien quiere un asistente sin conexión ya listo; quien necesite código abierto debería comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Private Mind](/es/power-local-llm/private-mind-review)."
       },
       "sources": {
         "id": "sources",
@@ -1304,7 +1304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/haplo-ai-review-hero-fr.webp",
     "title": "Test de Haplo AI : appli de chat et d’images hors ligne pour iPhone et Mac",
     "seoTitle": "Test de Haplo AI : chat IA hors ligne sur iPhone et Mac",
-    "intro": "Haplo AI est une application pour iPhone, iPad et Mac éditée par Haplo, LLC, une entreprise de logiciels indépendante fondée en 2021. Selon sa fiche App Store et son éditeur, vous téléchargez des modèles de langage ouverts et exécutez chat, entrée d’images et génération d’images sur l’appareil, sans compte. Ce test reprend la fiche du store, le site de l’éditeur, sa politique de confidentialité et deux guides de son blog, consultés le 22 décembre 2026.",
+    "intro": "Haplo AI est une application pour iPhone, iPad et Mac éditée par Haplo, LLC, qui se décrit comme une entreprise de logiciels indépendante fondée en 2021. Selon sa fiche App Store et son éditeur, vous téléchargez des modèles de langage ouverts et exécutez chat, entrée d’images et génération d’images sur l’appareil, sans compte. Ce test reprend la fiche du store, le site de l’éditeur, sa politique de confidentialité et deux guides de son blog, consultés le 22 décembre 2026.",
     "metaDescription": "Test de Haplo AI : appli iPhone, iPad et Mac qui exécute chat et images avec des modèles ouverts sur l’appareil. Prix, confidentialité, doutes.",
     "twitterDescription": "Test de Haplo AI : une appli iPhone et Mac à code fermé qui exécute des modèles ouverts sur l’appareil. Ce que disent la fiche, l’éditeur et sa politique de confidentialité, et où les sources divergent.",
     "audience": "Utilisateurs d’iPhone et de Mac qui veulent savoir si Haplo AI fonctionne vraiment sur l’appareil, ce qu’elle coûte et quelles affirmations de confidentialité les sources étayent.",
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Modèles.** Téléchargés une fois depuis Hugging Face. Les guides de l’éditeur décrivent un catalogue d’environ 100 Mo à environ 5.7 Go sur iPhone, filtré selon la mémoire de l’appareil, avec des modèles comme Qwen, Phi-4-mini, Ministral 3 et SmolLM, exécutés en fichiers GGUF 4 bits avec llama.cpp.",
-          "**Le modèle d’Apple.** Selon les guides de l’éditeur, l’appli liste aussi le modèle propre à Apple sur l’appareil, sur un iPhone avec Apple Intelligence et iOS 26 ou ultérieur, et sur un Mac avec macOS 26 ou ultérieur et Apple Intelligence activée.",
+          "**Le modèle d’Apple.** Selon le guide iPhone de l’éditeur, sur un iPhone avec Apple Intelligence sous iOS 26 ou ultérieur, l’appli affiche le modèle d’Apple sous le nom « Apple Intelligence » dans son sélecteur de modèles, prêt une fois Apple Intelligence activée ; selon son guide Mac, elle peut aussi utiliser le modèle d’Apple sur l’appareil sous macOS 26 ou ultérieur avec Apple Intelligence activée.",
           "**Images.** L’entrée d’images utilise un petit modèle de vision. La génération utilise des modèles comme Stable Diffusion 2.1 Base et 1.5 et, sur les téléphones avec 8 Go de RAM ou plus, de plus grands comme Z-Image-Turbo.",
           "**Ce qui passe en ligne.** Les téléchargements de modèles et les outils traités dans la section confidentialité."
         ],
@@ -1462,11 +1462,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Plateforme": "iPhone et iPad",
-            "Où l’obtenir": "[App Store](https://apps.apple.com/us/app/id6746702574) (iOS ou iPadOS 17.0 et ultérieur ; une fiche universelle)"
+            "Où l’obtenir": "[App Store](https://apps.apple.com/us/app/id6746702574)"
           },
           {
             "Plateforme": "Mac",
-            "Où l’obtenir": "[Mac App Store](https://apps.apple.com/us/app/id6746702574) (même fiche ; macOS 15.0 et ultérieur et puce Apple M1 ou plus récente)"
+            "Où l’obtenir": "[Mac App Store](https://apps.apple.com/us/app/id6746702574)"
           },
           {
             "Plateforme": "Android et Windows",
@@ -1474,21 +1474,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plateforme": "Site web",
-            "Où l’obtenir": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai) (page produit de l’éditeur)"
+            "Où l’obtenir": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai)"
           },
           {
             "Plateforme": "Politique de confidentialité",
-            "Où l’obtenir": "[Politique de confidentialité de Haplo](https://www.haploapp.com/PrivacyPolicy) (en vigueur depuis le 15 novembre 2026)"
+            "Où l’obtenir": "[Politique de confidentialité de Haplo](https://www.haploapp.com/PrivacyPolicy)"
           }
         ],
-        "note": "Version examinée : 2.9, publiée le 8 novembre 2026 ; c’est la mise à jour la plus récente de l’appli, aucun avertissement d’abandon ne s’applique donc. Les notes de la version actuelle mentionnent la correction d’un plantage quand un modèle téléchargé commence sa première réponse, un écran des nouveautés après les grosses mises à jour et la fin des demandes de notation ; les entrées de l’historique des versions ne portent qu’une note générique sur des corrections et des améliorations."
+        "note": "iPhone et iPad: iOS ou iPadOS 17.0 et ultérieur ; une fiche universelle. Mac: même fiche ; macOS 15.0 et ultérieur et puce Apple M1 ou plus récente. Site web: page produit de l’éditeur. Politique de confidentialité: en vigueur depuis le 15 novembre 2026. Version examinée : 2.9, publiée le 8 novembre 2026 ; c’est la mise à jour la plus récente de l’appli, aucun avertissement d’abandon ne s’applique donc. Les notes de la version actuelle mentionnent la correction d’un plantage quand un modèle téléchargé commence sa première réponse, un écran des nouveautés après les grosses mises à jour et la fin des demandes de notation ; les entrées de l’historique des versions ne portent qu’une note générique sur des corrections et des améliorations."
       },
       "pricing": {
         "id": "pricing",
         "title": "Tarifs",
         "content": [
-          "**La fiche du store et l’éditeur divergent sur l’existence d’un abonnement : consultez la fiche avant d’acheter.** La fiche américaine affiche un prix d’achat de 5.99 $ et deux achats intégrés nommés Haplo AI Premium, 1.99 $ par mois et 12.99 $ par an, sans dire ce que Premium débloque. La page produit de l’éditeur dit « $5.99 once, with no subscription », sa page d’aide range Haplo AI parmi les achats uniques sans abonnement, son guide Mac (mis à jour le 31 octobre 2026) dit la même chose, et la description du store dit « One-time purchase. No subscription. »",
-          "D’autres storefronts affichent aussi un prix d’achat (6,99 € en Allemagne et en Espagne, ¥1,000 au Japon, ₩9,900 en Corée, R$ 39,90 au Brésil) et deux montants Premium qui leur sont propres ; le store français ne proposait pas l’appli lors de la vérification du 22 décembre 2026. Les prix peuvent changer. Selon l’éditeur, un seul achat couvre iPhone, iPad et Mac."
+          "**La fiche du store et l’éditeur divergent sur l’existence d’un abonnement : consultez la fiche avant d’acheter.** Le 22 décembre 2026, la fiche américaine affichait un prix d’achat de 5,99 $ et deux achats intégrés nommés Haplo AI Premium, 1,99 $ par mois et 12,99 $ par an, sans dire ce que Premium débloque. La page produit de l’éditeur dit « $5.99 once, with no subscription », sa page d’aide range Haplo AI parmi les achats uniques sans abonnement, son guide Mac (mis à jour le 31 octobre 2026) dit la même chose, et la description du store dit « One-time purchase. No subscription. »",
+          "Le même jour, d’autres storefronts affichaient aussi un prix d’achat (6,99 € en Allemagne et en Espagne, 1 000 ¥ au Japon, 9 900 ₩ en Corée, R$ 39,90 au Brésil) et deux montants Premium qui leur sont propres, et le store français ne proposait pas l’appli. Les prix peuvent changer. Selon l’éditeur, un seul achat couvre iPhone, iPad et Mac."
         ]
       },
       "features": {
@@ -1528,27 +1528,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Mémoire de l’appareil": "8 Go (iPhone)",
             "Exemples": "iPhone 15 Pro, gamme 16, 17",
-            "Modèles de texte proposés": "Ajoute Phi-4-mini et Qwen3-4B (2,5 Go)"
+            "Modèles de texte proposés": "Ajoute Phi-4-mini et Qwen3-4B (2.5 Go)"
           },
           {
             "Mémoire de l’appareil": "12 Go (iPhone)",
             "Exemples": "iPhone 17 Pro, Pro Max, Air",
-            "Modèles de texte proposés": "Ajoute Qwen3.5-4B et Qwen3.5-9B (5,3 Go)"
+            "Modèles de texte proposés": "Ajoute Qwen3.5-4B et Qwen3.5-9B (5.3 Go)"
           },
           {
             "Mémoire de l’appareil": "8 Go (Mac)",
             "Exemples": "Mac Apple silicon",
-            "Modèles de texte proposés": "13 modèles sur 16, fichiers jusqu’à 2,5 Go"
+            "Modèles de texte proposés": "13 modèles sur 16, fichiers jusqu’à 2.5 Go"
           },
           {
             "Mémoire de l’appareil": "16 ou 24 Go (Mac)",
             "Exemples": "Mac Apple silicon",
-            "Modèles de texte proposés": "15 sur 16, jusqu’à Qwen3.5-9B (5,3 Go)"
+            "Modèles de texte proposés": "15 sur 16, jusqu’à Qwen3.5-9B (5.3 Go)"
           },
           {
             "Mémoire de l’appareil": "32 Go ou plus (Mac)",
             "Exemples": "Mac Apple silicon",
-            "Modèles de texte proposés": "Les 16, dont Qwen3.6-27B (16,5 Go)"
+            "Modèles de texte proposés": "Les 16, dont Qwen3.6-27B (16.5 Go)"
           }
         ],
         "note": "Selon les guides de l’éditeur : les lignes iPhone viennent de son guide iPhone (mis à jour le 31 octobre 2026, avec des tailles de mémoire que l’éditeur reprend de MacRumors), les lignes Mac de son guide Mac, écrit pour la version 2.5, qui conseille Qwen3-4B sur tous les Mac. Les modèles qui ne tiennent pas sont grisés et marqués « Incompatible with device ». Les versions suivantes peuvent lister d’autres modèles ; PromptQuorum n’a pas ouvert l’appli."
@@ -1557,13 +1557,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Politique de confidentialité et flux de données",
         "content": [
-          "**L’étiquette de confidentialité de l’App Store indique « Données non collectées », ce qu’Apple signale comme non vérifié par Apple, et la politique de l’éditeur (en vigueur depuis le 15 novembre 2026) dit que Haplo AI n’envoie rien sur vous à Haplo et ne contient aucun SDK d’analyse ni de publicité.** Les conversations et les images générées sont enregistrées sur l’appareil, et la politique dit que Haplo n’utilise pas votre contenu pour entraîner un modèle.",
+          "**L’étiquette de confidentialité de l’App Store indique « Données non collectées », ce qu’Apple signale comme non vérifié par Apple, et la politique de l’éditeur (en vigueur depuis le 15 novembre 2026) dit que Haplo AI n’envoie rien sur vous à Haplo et ne contient aucun SDK d’analyse ni de publicité.** Les conversations et les images générées sont enregistrées sur l’appareil, et la politique dit que Haplo n’utilise pas votre contenu pour entraîner un modèle ; elle cite comme exception le contenu que les outils de recherche web, de cartes et de navigateur envoient à d’autres services.",
           "Des données quittent l’appareil de ces façons : les téléchargements de modèles depuis Hugging Face, qui voit la demande de téléchargement et votre adresse IP mais pas vos requêtes ; une demande de liste de modèles à haploapp.com avec le type d’appareil, les numéros de version de l’appli et la mémoire de l’appareil ; et les outils. La recherche web passe par DuckDuckGo (Bing en cas d’échec) et charge les premières pages de résultats, Cartes envoie un terme de recherche plus votre position ou un lieu nommé à Apple, et l’outil Navigateur visite les sites dont une tâche a besoin et peut remplir et envoyer leurs formulaires. Quand une réponse cite des sources web, le service d’icônes de Google charge les logos des sites et voit donc leurs noms. Les outils envoient du contenu à l’extérieur à chaque exécution, y compris quand « Automatic Tools » en lance un. Les données de santé peuvent être lues pour que vous puissiez les interroger ; selon la politique, elles restent sur l’appareil."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "L’étiquette et la politique sont des déclarations de l’éditeur. L’appli est à code fermé et PromptQuorum n’a pas inspecté le trafic réseau. La description du store conseille de laisser les outils en ligne désactivés pour une session hors ligne ; vérifiez ce qui quitte l’appareil avant d’envoyer des requêtes sensibles aux outils."
+            "text": "L’étiquette et la politique sont des déclarations de l’éditeur. L’appli est à code fermé et PromptQuorum n’a pas inspecté le trafic réseau. La description du store conseille de laisser les outils en ligne désactivés pour une session hors ligne ; vérifiez ce qui quitte l’appareil avant d’envoyer des requêtes sensibles aux outils. Les descriptions des stores allemand, espagnol, japonais, coréen et brésilien disent qu’il n’y a ni suivi, ni cloud, ni accès de tiers, sans mentionner l’exception des outils en ligne que signalent la fiche américaine et la politique."
           }
         ]
       },
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Haplo AI fonctionnera-t-elle sur un ancien iPhone ?",
-            "a": "Le guide de l’éditeur ne propose que des modèles qui tiennent dans la mémoire du téléphone, six petits sur les iPhone de 4 Go. Un avis américain du 19 septembre 2025 signale des plantages et des réponses lentes sur un iPhone 13, et la réponse du développeur suggère de baisser le réglage « Processing Power »."
+            "a": "Le guide de l’éditeur ne propose que des modèles qui tiennent dans la mémoire du téléphone, six petits sur les iPhone de 4 Go. Un [avis américain du 19 septembre 2025](https://apps.apple.com/us/app/haplo-ai-offline-private-ai/id6746702574?see-all=reviews) signale des plantages et des réponses lentes sur un iPhone 13, et la réponse du développeur suggère de baisser le réglage « Processing Power »."
           },
           {
             "q": "D’autres applis peuvent-elles utiliser les modèles de Haplo AI ?",
@@ -1670,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Haplo AI est une appli régulièrement mise à jour par un studio indépendant, qui réunit modèles ouverts, entrée d’images et génération d’images pour iPhone et Mac. Ses limites : le code fermé, seulement 78 notes américaines, une question d’abonnement à laquelle la fiche et l’éditeur répondent différemment, et des outils qui envoient des données à l’extérieur. Elle convient à qui veut un assistant hors ligne prêt à l’emploi ; qui a besoin de l’open source comparera [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Private Mind](/fr/power-local-llm/private-mind-review)."
+        "content": "Haplo AI réunit modèles ouverts, entrée d’images et génération d’images pour iPhone et Mac, et a reçu quatre mises à jour entre le 22 octobre et le 8 novembre 2026, la dernière étant la version 2.9. Ses limites : le code fermé, seulement 78 notes américaines, une question d’abonnement à laquelle la fiche et l’éditeur répondent différemment, et des outils qui envoient des données à l’extérieur. Elle convient à qui veut un assistant hors ligne prêt à l’emploi ; qui a besoin de l’open source comparera [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Private Mind](/fr/power-local-llm/private-mind-review)."
       },
       "sources": {
         "id": "sources",
@@ -1709,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/haplo-ai-review-hero-ja.webp",
     "title": "Haplo AIレビュー：iPhoneとMacで使えるオフラインのチャット・画像アプリ",
     "seoTitle": "Haplo AIレビュー：iPhone・Mac向けオフラインAI",
-    "intro": "Haplo AIは、2021年創業の独立系ソフトウェア会社Haplo, LLCが公開するiPhone・iPad・Mac向けアプリです。App Storeの掲載情報と開発元によると、オープンな言語モデルをダウンロードし、チャット、画像入力、画像生成をアカウントなしで端末内で実行します。本レビューは、ストアの掲載情報、開発元のサイト、プライバシーポリシー、ブログの解説記事2本を2026年12月22日に確認した内容に基づきます。",
+    "intro": "Haplo AIは、自らを2021年創業の独立系ソフトウェア会社と説明するHaplo, LLCが公開するiPhone・iPad・Mac向けアプリです。App Storeの掲載情報と開発元によると、オープンな言語モデルをダウンロードし、チャット、画像入力、画像生成をアカウントなしで端末内で実行します。本レビューは、ストアの掲載情報、開発元のサイト、プライバシーポリシー、ブログの解説記事2本を2026年12月22日に確認した内容に基づきます。",
     "metaDescription": "Haplo AIレビュー：オープンモデルを端末にダウンロードし、チャットと画像を端末内で実行するiPhone・iPad・Mac向けアプリ。価格、プライバシー、未確認事項。",
     "twitterDescription": "Haplo AIレビュー：オープンモデルを端末内で動かすクローズドソースのiPhone・Macアプリ。掲載情報、開発元、プライバシーポリシーの内容と、情報源が食い違う点を整理します。",
     "audience": "Haplo AIが本当に端末内で動くのか、費用はいくらか、プライバシーに関するどの主張が情報源で裏付けられるのかを知りたいiPhone・Macユーザー向けです。",
@@ -1851,7 +1851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**モデル。** Hugging Faceから一度ダウンロードします。開発元の解説記事によると、カタログはiPhoneで約100 MBから約5.7 GBまで、端末のメモリに応じて絞り込まれます。Qwen、Phi-4-mini、Ministral 3、SmolLMなどが、llama.cppで4ビットGGUFファイルとして実行されます。",
-          "**Appleのモデル。** 開発元の解説記事によると、Apple IntelligenceとiOS 26以降を備えたiPhone、およびmacOS 26以降でApple IntelligenceをオンにしたMacでは、Apple自身の端末内モデルも選べます。",
+          "**Appleのモデル。** 開発元のiPhone向け解説記事によると、iOS 26以降のApple Intelligence対応iPhoneでは、モデル選択画面にApple自身のモデルが「Apple Intelligence」として表示され、Apple Intelligenceをオンにすると使えます。Mac向け解説記事では、macOS 26以降でApple IntelligenceをオンにしたMacでも、Apple自身の端末内モデルを使えるとしています。",
           "**画像。** 画像入力は小型のビジョンモデルを使います。画像生成にはStable Diffusion 2.1 Baseや1.5などを使い、RAM 8 GB以上のスマートフォンではZ-Image-Turboなどの大きなモデルも使えます。",
           "**ネットに出るもの。** モデルのダウンロードと、プライバシーの項で扱うツールです。"
         ],
@@ -1867,11 +1867,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "プラットフォーム": "iPhone・iPad",
-            "入手先": "[App Store](https://apps.apple.com/jp/app/id6746702574)（iOS・iPadOS 17.0以降、共通の1ページ）"
+            "入手先": "[App Store](https://apps.apple.com/jp/app/id6746702574)"
           },
           {
             "プラットフォーム": "Mac",
-            "入手先": "[Mac App Store](https://apps.apple.com/jp/app/id6746702574)（同じページ。macOS 15.0以降、Apple M1以降のチップ）"
+            "入手先": "[Mac App Store](https://apps.apple.com/jp/app/id6746702574)"
           },
           {
             "プラットフォーム": "AndroidとWindows",
@@ -1879,21 +1879,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "プラットフォーム": "ウェブサイト",
-            "入手先": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai)（開発元の製品ページ）"
+            "入手先": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai)"
           },
           {
             "プラットフォーム": "プライバシーポリシー",
-            "入手先": "[Haploのプライバシーポリシー](https://www.haploapp.com/PrivacyPolicy)（2026年11月15日施行）"
+            "入手先": "[Haploのプライバシーポリシー](https://www.haploapp.com/PrivacyPolicy)"
           }
         ],
-        "note": "確認したバージョン：2.9（2026年11月8日公開）。これがアプリの最新の更新のため、更新停止の警告は付けません。現行バージョンの更新内容には、ダウンロード済みモデルが最初の回答を始めるときのクラッシュの修正、大きな更新後に新機能を表示する画面、起動時の評価依頼の廃止が挙がっています。バージョン履歴の各項目は不具合修正と機能改善という定型文だけです。"
+        "note": "iPhone・iPad: iOS・iPadOS 17.0以降、共通の1ページ。Mac: 同じページ。macOS 15.0以降、Apple M1以降のチップ。ウェブサイト: 開発元の製品ページ。プライバシーポリシー: 2026年11月15日施行。確認したバージョン：2.9（2026年11月8日公開）。これがアプリの最新の更新のため、更新停止の警告は付けません。現行バージョンの更新内容には、ダウンロード済みモデルが最初の回答を始めるときのクラッシュの修正、大きな更新後に新機能を表示する画面、起動時の評価依頼の廃止が挙がっています。バージョン履歴の各項目は不具合修正と機能改善という定型文だけです。"
       },
       "pricing": {
         "id": "pricing",
         "title": "価格",
         "content": [
-          "**ストアの掲載情報と開発元で定期購入の有無の説明が食い違うため、購入前に掲載情報を確認してください。** 日本のストアでは購入価格が¥1,000で、Haplo AI Premiumというアプリ内課金が¥300と¥2,000の2種類表示されていますが、Premiumで何が解放されるかは書かれていません（評価は3件、平均2.3）。米国の掲載情報は$5.99で、Premiumは月額$1.99、年額$12.99です。開発元の製品ページは「$5.99 once, with no subscription」、ヘルプページはHaplo AIを定期購入のない買い切りに含め、Mac向け解説記事（2026年10月31日更新）も同じ内容で、ストアの説明文は「One-time purchase. No subscription.」としています。",
-          "ほかのストアにも購入価格があり（ドイツとスペインは6,99 €、韓国は₩9,900、ブラジルはR$ 39,90）、Premiumの金額も各ストアで異なります。2026年12月22日の確認時点でフランスのストアにはアプリが掲載されていませんでした。価格は変わることがあります。開発元によると、1回の購入でiPhone、iPad、Macに対応します。"
+          "**ストアの掲載情報と開発元で定期購入の有無の説明が食い違うため、購入前に掲載情報を確認してください。** 2026年12月22日時点で、日本のストアでは購入価格が¥1,000で、Haplo AI Premiumというアプリ内課金が¥300と¥2,000の2種類表示されていますが、Premiumで何が解放されるかは書かれていません（評価は3件、平均2.3）。米国の掲載情報は$5.99で、Premiumは月額$1.99、年額$12.99です。開発元の製品ページは「$5.99 once, with no subscription」、ヘルプページはHaplo AIを定期購入のない買い切りに含め、Mac向け解説記事（2026年10月31日更新）も同じ内容で、ストアの説明文は「One-time purchase. No subscription.」としています。",
+          "同日時点で、ほかのストアにも購入価格があり（ドイツとスペインは6,99 €、韓国は₩9,900、ブラジルはR$ 39,90）、Premiumの金額も各ストアで異なります。フランスのストアにはアプリが掲載されていませんでした。価格は変わることがあります。開発元によると、1回の購入でiPhone、iPad、Macに対応します。"
         ]
       },
       "features": {
@@ -1962,7 +1962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーポリシーとデータの流れ",
         "content": [
-          "**App Storeのプライバシーラベルは「データ収集なし」で、Appleはこれを未検証と表示しています。開発元のポリシー（2026年11月15日施行）は、Haplo AIがHaploにあなたの情報を一切送らず、分析や広告のSDKも含まないとしています。** チャットと生成画像は端末に保存され、ポリシーによればHaploはコンテンツをモデルの学習に使いません。",
+          "**App Storeのプライバシーラベルは「データ収集なし」で、Appleはこれを未検証と表示しています。開発元のポリシー（2026年11月15日施行）は、Haplo AIがHaploにあなたの情報を一切送らず、分析や広告のSDKも含まないとしています。** チャットと生成画像は端末に保存され、ポリシーによればHaploはコンテンツをモデルの学習に使いませんが、例外としてWeb検索・マップ・ブラウザのツールが他のサービスへ送る内容を挙げています。",
           "データが端末の外へ出る経路は次のとおりです。Hugging Faceからのモデルのダウンロード（ダウンロード要求とIPアドレスは見えますが、プロンプトは見えません）、haploapp.comへのモデル一覧の要求（端末の種類、アプリのバージョン番号、端末のメモリを含む）、そしてツールです。Web検索はDuckDuckGo（失敗した場合はBing）に送られ、上位の結果ページを読み込みます。マップは検索語と現在地または指定した場所をAppleに送り、ブラウザツールはタスクに必要なサイトを開き、そのフォームに入力して送信できます。回答がWebの情報源を引用するとき、Googleのアイコンサービスがサイトのロゴを読み込むため、サイト名が見えます。ツールは実行されるたびに内容を外部へ送り、Automatic Toolsがツールを起動する場合も同じです。ヘルスケアのデータは質問のために読み取られることがあり、ポリシーによれば端末内にとどまります。"
         ],
         "callouts": [
@@ -2060,7 +2060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "古いiPhoneでもHaplo AIは動きますか？",
-            "a": "開発元の解説記事では、端末のメモリに収まるモデルだけが表示され、4GBのiPhoneでは小さな6本です。2025年9月19日付けの米国レビューにはiPhone 13でのクラッシュと応答の遅さが書かれ、開発者は返信で「Processing Power」の設定を下げるよう案内しています。"
+            "a": "開発元の解説記事では、端末のメモリに収まるモデルだけが表示され、4GBのiPhoneでは小さな6本です。[2025年9月19日付けの米国レビュー](https://apps.apple.com/us/app/haplo-ai-offline-private-ai/id6746702574?see-all=reviews)にはiPhone 13でのクラッシュと応答の遅さが書かれ、開発者は返信で「Processing Power」の設定を下げるよう案内しています。"
           },
           {
             "q": "ほかのアプリからHaplo AIのモデルを使えますか？",
@@ -2075,7 +2075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "結論",
-        "content": "Haplo AIは、独立系スタジオが活発に更新しているアプリで、オープンなモデル、画像入力、画像生成をiPhoneとMac向けにまとめています。弱点は、クローズドソースであること、米国の評価が78件にとどまること、定期購入について掲載情報と開発元の説明が異なること、データを外部へ送るツールがあることです。すぐ使えるオフラインアシスタントを求める方に向いています。オープンソースが必須なら[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)や[Private Mind](/ja/power-local-llm/private-mind-review)を比べてください。"
+        "content": "Haplo AIは、オープンなモデル、画像入力、画像生成をiPhoneとMac向けにまとめたアプリで、2026年10月22日から11月8日までに4回更新され、最新はバージョン2.9です。弱点は、クローズドソースであること、米国の評価が78件にとどまること、定期購入について掲載情報と開発元の説明が異なること、データを外部へ送るツールがあることです。すぐ使えるオフラインアシスタントを求める方に向いています。オープンソースが必須なら[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)や[Private Mind](/ja/power-local-llm/private-mind-review)を比べてください。"
       },
       "sources": {
         "id": "sources",
@@ -2114,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/haplo-ai-review-hero-pt.webp",
     "title": "Análise do Haplo AI: app de chat e imagens offline para iPhone e Mac",
     "seoTitle": "Análise do Haplo AI: chat de IA offline no iPhone e Mac",
-    "intro": "O Haplo AI é um app para iPhone, iPad e Mac da Haplo, LLC, uma empresa de software independente fundada em 2021. Segundo a página da App Store e o criador, você baixa modelos de linguagem abertos e executa chat, entrada de imagens e geração de imagens no aparelho, sem conta. Esta análise reflete a página da loja, o site do criador, a política de privacidade e dois guias do blog dele, verificados em 22 de dezembro de 2026.",
+    "intro": "O Haplo AI é um app para iPhone, iPad e Mac da Haplo, LLC, que se descreve como uma empresa de software independente fundada em 2021. Segundo a página da App Store e o criador, você baixa modelos de linguagem abertos e executa chat, entrada de imagens e geração de imagens no aparelho, sem conta. Esta análise reflete a página da loja, o site do criador, a política de privacidade e dois guias do blog dele, verificados em 22 de dezembro de 2026.",
     "metaDescription": "Análise do Haplo AI: app para iPhone, iPad e Mac que roda chat e imagens com modelos abertos no aparelho. Preço, privacidade e pontos em aberto.",
     "twitterDescription": "Análise do Haplo AI: um app de código fechado para iPhone e Mac que executa modelos abertos no aparelho. O que dizem a página, o criador e a política de privacidade, e onde as fontes divergem.",
     "audience": "Usuários de iPhone e Mac que querem saber se o Haplo AI realmente roda no aparelho, quanto custa e quais afirmações de privacidade as fontes sustentam.",
@@ -2256,7 +2256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Modelos.** Baixados uma vez do Hugging Face. Os guias do criador descrevem um catálogo de cerca de 100 MB a cerca de 5.7 GB no iPhone, filtrado pela memória do aparelho, com modelos como Qwen, Phi-4-mini, Ministral 3 e SmolLM, executados como arquivos GGUF de 4 bits com llama.cpp.",
-          "**Modelo da Apple.** Segundo os guias do criador, o app também lista o modelo próprio da Apple no aparelho, em um iPhone com Apple Intelligence e iOS 26 ou posterior e em um Mac com macOS 26 ou posterior e Apple Intelligence ativada.",
+          "**Modelo da Apple.** Segundo o guia para iPhone do criador, em um iPhone com Apple Intelligence e iOS 26 ou posterior o app lista o modelo da Apple como “Apple Intelligence” no seletor de modelos, pronto quando a Apple Intelligence está ativada; segundo o guia para Mac, ele também pode usar o modelo próprio da Apple no aparelho com macOS 26 ou posterior e Apple Intelligence ativada.",
           "**Imagens.** A entrada de imagens usa um pequeno modelo de visão. A geração usa modelos como Stable Diffusion 2.1 Base e 1.5 e, em celulares com 8 GB de RAM ou mais, outros maiores, como Z-Image-Turbo.",
           "**O que vai para a internet.** Os downloads de modelos e as ferramentas tratadas na seção de privacidade."
         ],
@@ -2272,11 +2272,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Plataforma": "iPhone e iPad",
-            "Onde obter": "[App Store](https://apps.apple.com/br/app/id6746702574) (iOS ou iPadOS 17.0 ou posterior; uma página universal)"
+            "Onde obter": "[App Store](https://apps.apple.com/br/app/id6746702574)"
           },
           {
             "Plataforma": "Mac",
-            "Onde obter": "[Mac App Store](https://apps.apple.com/br/app/id6746702574) (mesma página; macOS 15.0 ou posterior e chip Apple M1 ou mais novo)"
+            "Onde obter": "[Mac App Store](https://apps.apple.com/br/app/id6746702574)"
           },
           {
             "Plataforma": "Android e Windows",
@@ -2284,21 +2284,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plataforma": "Site",
-            "Onde obter": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai) (página do produto do criador)"
+            "Onde obter": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai)"
           },
           {
             "Plataforma": "Política de privacidade",
-            "Onde obter": "[Política de privacidade da Haplo](https://www.haploapp.com/PrivacyPolicy) (em vigor desde 15 de novembro de 2026)"
+            "Onde obter": "[Política de privacidade da Haplo](https://www.haploapp.com/PrivacyPolicy)"
           }
         ],
-        "note": "Versão analisada: 2.9, lançada em 8 de novembro de 2026; é a atualização mais recente do app, portanto não se aplica aviso de falta de manutenção. As notas da versão atual citam a correção de uma falha quando um modelo baixado começa sua primeira resposta, uma tela de novidades após grandes atualizações e o fim dos pedidos de avaliação; as entradas do histórico de versões trazem só uma nota genérica sobre correções e melhorias."
+        "note": "iPhone e iPad: iOS ou iPadOS 17.0 ou posterior; uma página universal. Mac: mesma página; macOS 15.0 ou posterior e chip Apple M1 ou mais novo. Site: página do produto do criador. Política de privacidade: em vigor desde 15 de novembro de 2026. Versão analisada: 2.9, lançada em 8 de novembro de 2026; é a atualização mais recente do app, portanto não se aplica aviso de falta de manutenção. As notas da versão atual citam a correção de uma falha quando um modelo baixado começa sua primeira resposta, uma tela de novidades após grandes atualizações e o fim dos pedidos de avaliação; as entradas do histórico de versões trazem só uma nota genérica sobre correções e melhorias."
       },
       "pricing": {
         "id": "pricing",
         "title": "Preço",
         "content": [
-          "**A página da loja e o criador divergem sobre haver ou não assinatura, então confira a página antes de comprar.** A página do Brasil mostra um preço de compra de R$ 39,90 e duas compras no app chamadas Haplo AI Premium (R$ 12,90 e R$ 79,90), sem dizer o que o Premium libera; a página dos EUA mostra US$ 5.99 e o Premium por US$ 1.99 ao mês ou US$ 12.99 ao ano. A página do produto do criador diz “$5.99 once, with no subscription”, a página de ajuda dele inclui o Haplo AI entre as compras únicas sem assinatura, o guia para Mac (atualizado em 31 de outubro de 2026) diz o mesmo, e a descrição da loja diz “One-time purchase. No subscription.”",
-          "Outras lojas também listam um preço de compra (€ 6,99 na Alemanha e na Espanha, ¥1,000 no Japão, ₩9,900 na Coreia) e dois valores Premium próprios; a loja francesa não listava o app na verificação de 22 de dezembro de 2026. Os preços podem mudar. Segundo o criador, uma compra cobre iPhone, iPad e Mac."
+          "**A página da loja e o criador divergem sobre haver ou não assinatura, então confira a página antes de comprar.** Em 22 de dezembro de 2026, a página do Brasil mostrava um preço de compra de R$ 39,90 e duas compras no app chamadas Haplo AI Premium (R$ 12,90 e R$ 79,90), sem dizer o que o Premium libera; a página dos EUA mostra US$ 5,99 e o Premium por US$ 1,99 ao mês ou US$ 12,99 ao ano. A página do produto do criador diz “$5.99 once, with no subscription”, a página de ajuda dele inclui o Haplo AI entre as compras únicas sem assinatura, o guia para Mac (atualizado em 31 de outubro de 2026) diz o mesmo, e a descrição da loja diz “One-time purchase. No subscription.”",
+          "Na mesma data, outras lojas também listavam um preço de compra (€ 6,99 na Alemanha e na Espanha, ¥ 1.000 no Japão, ₩ 9.900 na Coreia) e dois valores Premium próprios, e a loja francesa não listava o app. Os preços podem mudar. Segundo o criador, uma compra cobre iPhone, iPad e Mac."
         ]
       },
       "features": {
@@ -2338,27 +2338,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Memória do aparelho": "8 GB (iPhone)",
             "Exemplos": "iPhone 15 Pro, linha 16, 17",
-            "Modelos de texto": "Inclui Phi-4-mini e Qwen3-4B (2,5 GB)"
+            "Modelos de texto": "Inclui Phi-4-mini e Qwen3-4B (2.5 GB)"
           },
           {
             "Memória do aparelho": "12 GB (iPhone)",
             "Exemplos": "iPhone 17 Pro, Pro Max, Air",
-            "Modelos de texto": "Inclui Qwen3.5-4B e Qwen3.5-9B (5,3 GB)"
+            "Modelos de texto": "Inclui Qwen3.5-4B e Qwen3.5-9B (5.3 GB)"
           },
           {
             "Memória do aparelho": "8 GB (Mac)",
             "Exemplos": "Mac com Apple silicon",
-            "Modelos de texto": "13 de 16 modelos, arquivos de até 2,5 GB"
+            "Modelos de texto": "13 de 16 modelos, arquivos de até 2.5 GB"
           },
           {
             "Memória do aparelho": "16 ou 24 GB (Mac)",
             "Exemplos": "Mac com Apple silicon",
-            "Modelos de texto": "15 de 16, até o Qwen3.5-9B (5,3 GB)"
+            "Modelos de texto": "15 de 16, até o Qwen3.5-9B (5.3 GB)"
           },
           {
             "Memória do aparelho": "32 GB ou mais (Mac)",
             "Exemplos": "Mac com Apple silicon",
-            "Modelos de texto": "Todos os 16, incl. Qwen3.6-27B (16,5 GB)"
+            "Modelos de texto": "Todos os 16, incl. Qwen3.6-27B (16.5 GB)"
           }
         ],
         "note": "Segundo os guias do criador: as linhas de iPhone vêm do guia para iPhone (atualizado em 31 de outubro de 2026, com tamanhos de memória que o criador toma da MacRumors) e as de Mac, do guia para Mac, escrito para a versão 2.5, que sugere o Qwen3-4B em qualquer Mac. Modelos que não cabem aparecem esmaecidos e marcados “Incompatible with device”. Versões posteriores podem listar outros modelos; a PromptQuorum não abriu o app."
@@ -2367,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Política de privacidade e fluxo de dados",
         "content": [
-          "**O rótulo de privacidade da App Store diz “Dados não coletados”, que a Apple marca como não verificado pela Apple, e a política do criador (em vigor desde 15 de novembro de 2026) diz que o Haplo AI não envia nada sobre você à Haplo e não contém SDKs de análise nem de publicidade.** Os chats e as imagens geradas ficam salvos no aparelho, e a política diz que a Haplo não usa seu conteúdo para treinar nenhum modelo.",
+          "**O rótulo de privacidade da App Store diz “Dados não coletados”, que a Apple marca como não verificado pela Apple, e a política do criador (em vigor desde 15 de novembro de 2026) diz que o Haplo AI não envia nada sobre você à Haplo e não contém SDKs de análise nem de publicidade.** Os chats e as imagens geradas ficam salvos no aparelho, e a política diz que a Haplo não usa seu conteúdo para treinar nenhum modelo; como exceção, cita o conteúdo que as ferramentas de busca na web, mapas e navegador enviam a outros serviços.",
           "Os dados saem do aparelho destes modos: downloads de modelos do Hugging Face, que vê o pedido de download e seu endereço IP, mas não seus prompts; uma consulta da lista de modelos a haploapp.com com o tipo de aparelho, os números de versão do app e a memória do aparelho; e as ferramentas. A busca na web vai ao DuckDuckGo (ao Bing se falhar) e carrega as primeiras páginas de resultado, Mapas envia um termo de busca mais sua localização ou um lugar citado à Apple, e a ferramenta Navegador visita os sites de que uma tarefa precisa e pode preencher e enviar seus formulários. Quando uma resposta cita fontes da web, o serviço de ícones do Google carrega os logotipos dos sites e vê, assim, os nomes deles. As ferramentas enviam conteúdo para fora sempre que rodam, inclusive quando o “Automatic Tools” inicia uma. Dados de saúde podem ser lidos para que você pergunte sobre eles; segundo a política, ficam no aparelho."
         ],
         "callouts": [
@@ -2465,7 +2465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Haplo AI roda em um iPhone mais antigo?",
-            "a": "O guia do criador só oferece modelos que cabem na memória do telefone, seis pequenos nos iPhones de 4 GB. Uma avaliação dos EUA de 19 de setembro de 2025 relata falhas e respostas lentas em um iPhone 13, e a resposta do desenvolvedor sugere reduzir o ajuste “Processing Power”."
+            "a": "O guia do criador só oferece modelos que cabem na memória do telefone, seis pequenos nos iPhones de 4 GB. Uma [avaliação dos EUA de 19 de setembro de 2025](https://apps.apple.com/us/app/haplo-ai-offline-private-ai/id6746702574?see-all=reviews) relata falhas e respostas lentas em um iPhone 13, e a resposta do desenvolvedor sugere reduzir o ajuste “Processing Power”."
           },
           {
             "q": "Outros apps podem usar os modelos do Haplo AI?",
@@ -2480,7 +2480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O Haplo AI é um app atualizado com frequência por um estúdio independente, que reúne modelos abertos, entrada de imagens e geração de imagens para iPhone e Mac. Seus limites são o código fechado, só 78 avaliações nos EUA, uma dúvida sobre assinatura que a página da loja e o criador respondem de forma diferente e ferramentas que enviam dados para fora. Serve a quem quer um assistente offline pronto; quem precisa de código aberto deve comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou o [Private Mind](/pt/power-local-llm/private-mind-review)."
+        "content": "O Haplo AI reúne modelos abertos, entrada de imagens e geração de imagens para iPhone e Mac e recebeu quatro atualizações entre 22 de outubro e 8 de novembro de 2026, a última sendo a versão 2.9. Seus limites são o código fechado, só 78 avaliações nos EUA, uma dúvida sobre assinatura que a página da loja e o criador respondem de forma diferente e ferramentas que enviam dados para fora. Serve a quem quer um assistente offline pronto; quem precisa de código aberto deve comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou o [Private Mind](/pt/power-local-llm/private-mind-review)."
       },
       "sources": {
         "id": "sources",
@@ -2519,7 +2519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/haplo-ai-review-hero-ar.webp",
     "title": "مراجعة Haplo AI: تطبيق دردشة وصور دون اتصال لأجهزة iPhone وMac",
     "seoTitle": "مراجعة Haplo AI: دردشة ذكاء اصطناعي دون اتصال لـ iPhone",
-    "intro": "Haplo AI تطبيق لأجهزة iPhone وiPad وMac من شركة Haplo, LLC، وهي شركة برمجيات مستقلة تأسست عام 2021. بحسب صفحة التطبيق في App Store وصانعه، تنزّل نماذج لغوية مفتوحة وتشغّل الدردشة وإدخال الصور وتوليدها على الجهاز دون حساب. تعتمد هذه المراجعة على صفحة المتجر وموقع الصانع وسياسة الخصوصية ودليلين من مدوّنته، وقد روجعت بتاريخ 22 ديسمبر 2026.",
+    "intro": "Haplo AI تطبيق لأجهزة iPhone وiPad وMac من شركة Haplo, LLC، التي تصف نفسها بأنها شركة برمجيات مستقلة تأسست عام 2021. بحسب صفحة التطبيق في App Store وصانعه، تنزّل نماذج لغوية مفتوحة وتشغّل الدردشة وإدخال الصور وتوليدها على الجهاز دون حساب. تعتمد هذه المراجعة على صفحة المتجر وموقع الصانع وسياسة الخصوصية ودليلين من مدوّنته، وقد روجعت بتاريخ 22 ديسمبر 2026.",
     "metaDescription": "مراجعة Haplo AI: تطبيق لأجهزة iPhone وiPad وMac ينزّل نماذج مفتوحة ويشغّل الدردشة والصور على الجهاز. السعر والخصوصية وما لم يُتحقق منه بعد، كله هنا.",
     "twitterDescription": "مراجعة Haplo AI: تطبيق مغلق المصدر لأجهزة iPhone وMac يشغّل نماذج مفتوحة على الجهاز. ما تقوله صفحة المتجر والصانع وسياسة الخصوصية، وأين تتعارض المصادر.",
     "audience": "مستخدمو iPhone وMac الذين يريدون معرفة هل يعمل Haplo AI فعلًا على الجهاز، وكم يكلّف، وأي ادعاءات خصوصية تدعمها المصادر.",
@@ -2661,7 +2661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**النماذج.** تُنزَّل مرة واحدة من Hugging Face. تصف أدلة الصانع كتالوجًا من نحو 100 MB إلى نحو 5.7 GB على iPhone، تُصفّى بحسب ذاكرة الجهاز، مع نماذج مثل Qwen وPhi-4-mini وMinistral 3 وSmolLM، وتُشغَّل كملفات GGUF بدقة 4 بت عبر llama.cpp.",
-          "**نموذج Apple.** بحسب أدلة الصانع، يعرض التطبيق أيضًا نموذج Apple نفسه على الجهاز، على iPhone يدعم Apple Intelligence مع iOS 26 أو أحدث، وعلى Mac بنظام macOS 26 أو أحدث مع تفعيل Apple Intelligence.",
+          "**نموذج Apple.** بحسب دليل iPhone لدى الصانع، يعرض التطبيق على iPhone يدعم Apple Intelligence مع iOS 26 أو أحدث نموذج Apple باسم «Apple Intelligence» في قائمة اختيار النماذج، وهو جاهز بمجرد تشغيل Apple Intelligence؛ وبحسب دليل Mac لديه يمكنه أيضًا استخدام نموذج Apple نفسه على الجهاز مع macOS 26 أو أحدث وتشغيل Apple Intelligence.",
           "**الصور.** يستخدم إدخال الصور نموذج رؤية صغيرًا. ويستخدم التوليد نماذج مثل Stable Diffusion 2.1 Base و1.5، وعلى الهواتف ذات ذاكرة 8 GB أو أكثر نماذج أكبر مثل Z-Image-Turbo.",
           "**ما يخرج إلى الإنترنت.** تنزيلات النماذج والأدوات المعالجة في قسم الخصوصية."
         ],
@@ -2677,11 +2677,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "المنصة": "iPhone وiPad",
-            "مكان الحصول عليه": "[App Store](https://apps.apple.com/us/app/id6746702574) (iOS أو iPadOS 17.0 أو أحدث؛ صفحة واحدة موحّدة)"
+            "مكان الحصول عليه": "[App Store](https://apps.apple.com/us/app/id6746702574)"
           },
           {
             "المنصة": "Mac",
-            "مكان الحصول عليه": "[Mac App Store](https://apps.apple.com/us/app/id6746702574) (الصفحة نفسها؛ macOS 15.0 أو أحدث ومعالج Apple M1 أو أحدث)"
+            "مكان الحصول عليه": "[Mac App Store](https://apps.apple.com/us/app/id6746702574)"
           },
           {
             "المنصة": "Android وWindows",
@@ -2689,21 +2689,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "المنصة": "الموقع",
-            "مكان الحصول عليه": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai) (صفحة منتج الصانع)"
+            "مكان الحصول عليه": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai)"
           },
           {
             "المنصة": "سياسة الخصوصية",
-            "مكان الحصول عليه": "[سياسة خصوصية Haplo](https://www.haploapp.com/PrivacyPolicy) (سارية منذ 15 نوفمبر 2026)"
+            "مكان الحصول عليه": "[سياسة خصوصية Haplo](https://www.haploapp.com/PrivacyPolicy)"
           }
         ],
-        "note": "الإصدار الذي روجع: 2.9، صدر في 8 نوفمبر 2026؛ وهو آخر تحديث للتطبيق، لذا لا ينطبق تحذير انقطاع الصيانة. تذكر ملاحظات الإصدار الحالي إصلاح عطل يقع عندما يبدأ نموذج منزَّل إجابته الأولى، وشاشة للمستجدات بعد التحديثات الكبيرة، وإيقاف طلب التقييم؛ أما مدخلات سجل الإصدارات فتحمل ملاحظة عامة فقط عن إصلاح الأخطاء وتحسين الميزات."
+        "note": "iPhone وiPad: iOS أو iPadOS 17.0 أو أحدث؛ صفحة واحدة موحّدة. Mac: الصفحة نفسها؛ macOS 15.0 أو أحدث ومعالج Apple M1 أو أحدث. الموقع: صفحة منتج الصانع. سياسة الخصوصية: سارية منذ 15 نوفمبر 2026. الإصدار الذي روجع: 2.9، صدر في 8 نوفمبر 2026؛ وهو آخر تحديث للتطبيق، لذا لا ينطبق تحذير انقطاع الصيانة. تذكر ملاحظات الإصدار الحالي إصلاح عطل يقع عندما يبدأ نموذج منزَّل إجابته الأولى، وشاشة للمستجدات بعد التحديثات الكبيرة، وإيقاف طلب التقييم؛ أما مدخلات سجل الإصدارات فتحمل ملاحظة عامة فقط عن إصلاح الأخطاء وتحسين الميزات."
       },
       "pricing": {
         "id": "pricing",
         "title": "السعر",
         "content": [
-          "**تختلف صفحة المتجر والصانع في وجود اشتراك من عدمه، فراجع الصفحة قبل الشراء.** تعرض صفحة الولايات المتحدة سعر شراء قدره $5.99 وعمليتي شراء داخل التطبيق باسم Haplo AI Premium بسعر $1.99 شهريًا و$12.99 سنويًا، دون أن تذكر ما الذي يفتحه Premium. وتقول صفحة منتج الصانع «$5.99 once, with no subscription»، وتدرج صفحة المساعدة لديه Haplo AI ضمن المشتريات لمرة واحدة بلا اشتراك، ويقول دليل Mac (حُدّث في 31 أكتوبر 2026) الشيء نفسه، ويقول وصف المتجر «One-time purchase. No subscription.»",
-          "تعرض متاجر أخرى سعر شراء أيضًا (6.99 € في ألمانيا وإسبانيا، ¥1,000 في اليابان، ₩9,900 في كوريا، R$ 39.90 في البرازيل) ومبلغين لـ Premium خاصين بكل متجر؛ ولم يكن التطبيق مدرجًا في المتجر الفرنسي عند الفحص في 22 ديسمبر 2026. قد تتغير الأسعار. وبحسب الصانع، تغطي عملية شراء واحدة iPhone وiPad وMac."
+          "**تختلف صفحة المتجر والصانع في وجود اشتراك من عدمه، فراجع الصفحة قبل الشراء.** في 22 ديسمبر 2026 تعرض صفحة الولايات المتحدة سعر شراء قدره $5.99 وعمليتي شراء داخل التطبيق باسم Haplo AI Premium بسعر $1.99 شهريًا و$12.99 سنويًا، دون أن تذكر ما الذي يفتحه Premium. وتقول صفحة منتج الصانع «$5.99 once, with no subscription»، وتدرج صفحة المساعدة لديه Haplo AI ضمن المشتريات لمرة واحدة بلا اشتراك، ويقول دليل Mac (حُدّث في 31 أكتوبر 2026) الشيء نفسه، ويقول وصف المتجر «One-time purchase. No subscription.»",
+          "وفي التاريخ نفسه عرضت متاجر أخرى سعر شراء أيضًا (6.99 € في ألمانيا وإسبانيا، ¥1,000 في اليابان، ₩9,900 في كوريا، R$ 39.90 في البرازيل) ومبلغين لـ Premium خاصين بكل متجر؛ ولم يكن التطبيق مدرجًا في المتجر الفرنسي. قد تتغير الأسعار. وبحسب الصانع، تغطي عملية شراء واحدة iPhone وiPad وMac."
         ]
       },
       "features": {
@@ -2772,13 +2772,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "سياسة الخصوصية وتدفق البيانات",
         "content": [
-          "**تقول بطاقة الخصوصية في App Store «لم تُجمع بيانات»، وتشير Apple إلى أن هذه المعلومة لم تتحقق منها، وتقول سياسة الصانع (سارية منذ 15 نوفمبر 2026) إن Haplo AI لا يرسل إلى Haplo أي شيء عنك ولا يتضمن حزم SDK للتحليلات أو الإعلانات.** تُحفظ المحادثات والصور المولّدة على الجهاز، وتقول السياسة إن Haplo لا يستخدم محتواك لتدريب أي نموذج.",
+          "**تقول بطاقة الخصوصية في App Store «لم تُجمع بيانات»، وتشير Apple إلى أن هذه المعلومة لم تتحقق منها، وتقول سياسة الصانع (سارية منذ 15 نوفمبر 2026) إن Haplo AI لا يرسل إلى Haplo أي شيء عنك ولا يتضمن حزم SDK للتحليلات أو الإعلانات.** تُحفظ المحادثات والصور المولّدة على الجهاز، وتقول السياسة إن Haplo لا يستخدم محتواك لتدريب أي نموذج، وتذكر استثناءً هو المحتوى الذي ترسله أدوات البحث في الويب والخرائط والمتصفح إلى خدمات أخرى.",
           "تغادر البيانات الجهاز بهذه الطرق: تنزيل النماذج من Hugging Face، الذي يرى طلب التنزيل وعنوان IP لكنه لا يرى ما تكتبه؛ وطلب قائمة النماذج إلى haploapp.com ويحمل نوع الجهاز وأرقام إصدارات التطبيق وذاكرة الجهاز؛ والأدوات. يذهب البحث في الويب إلى DuckDuckGo (أو إلى Bing إذا فشل) ويحمّل صفحات النتائج الأولى، وترسل الخرائط عبارة البحث مع موقعك أو مكانًا مسمّى إلى Apple، وتزور أداة المتصفح المواقع التي تحتاجها المهمة ويمكنها ملء نماذجها وإرسالها. وعندما تستشهد الإجابة بمصادر ويب تحمّل خدمة الأيقونات من Google شعارات المواقع فترى أسماءها. وترسل الأدوات محتوى إلى الخارج كلما عملت، بما في ذلك حين تبدأ «Automatic Tools» إحداها. ويمكن قراءة بيانات الصحة لتسأل عنها؛ وتقول السياسة إنها تبقى على الجهاز."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "البطاقة والسياسة كلتاهما من إفادات الصانع. التطبيق مغلق المصدر ولم تفحص PromptQuorum حركة الشبكة. ينصح وصف المتجر بإبقاء الأدوات المتصلة بالإنترنت معطّلة في جلسة دون اتصال؛ تحقّق مما يغادر الجهاز قبل إرسال طلبات حساسة إلى الأدوات."
+            "text": "البطاقة والسياسة كلتاهما من إفادات الصانع. التطبيق مغلق المصدر ولم تفحص PromptQuorum حركة الشبكة. ينصح وصف المتجر بإبقاء الأدوات المتصلة بالإنترنت معطّلة في جلسة دون اتصال؛ تحقّق مما يغادر الجهاز قبل إرسال طلبات حساسة إلى الأدوات. تقول أوصاف المتاجر الألمانية والإسبانية واليابانية والكورية والبرازيلية إنه لا تتبع ولا سحابة ولا وصول لأطراف ثالثة، دون ذكر استثناء الأدوات المتصلة بالإنترنت الذي تذكره صفحة الولايات المتحدة والسياسة."
           }
         ]
       },
@@ -2870,7 +2870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يعمل Haplo AI على iPhone قديم؟",
-            "a": "يعرض دليل الصانع فقط النماذج التي تناسب ذاكرة الهاتف، وهي ستة نماذج صغيرة على أجهزة iPhone بذاكرة 4 غيغابايت. ويذكر تقييم أمريكي بتاريخ 19 سبتمبر 2025 أعطالًا وبطء ردود على iPhone 13، ويقترح رد المطوّر خفض إعداد «Processing Power»."
+            "a": "يعرض دليل الصانع فقط النماذج التي تناسب ذاكرة الهاتف، وهي ستة نماذج صغيرة على أجهزة iPhone بذاكرة 4 غيغابايت. ويذكر [تقييم أمريكي بتاريخ 19 سبتمبر 2025](https://apps.apple.com/us/app/haplo-ai-offline-private-ai/id6746702574?see-all=reviews) أعطالًا وبطء ردود على iPhone 13، ويقترح رد المطوّر خفض إعداد «Processing Power»."
           },
           {
             "q": "هل تستطيع تطبيقات أخرى استخدام نماذج Haplo AI؟",
@@ -2885,7 +2885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "Haplo AI تطبيق يُحدَّث بنشاط من استوديو مستقل، ويجمع نماذج مفتوحة وإدخال الصور وتوليدها لأجهزة iPhone وMac. حدوده أنه مغلق المصدر، وأن تقييماته الأمريكية 78 فقط، وأن صفحة المتجر والصانع يجيبان بشكل مختلف عن سؤال الاشتراك، وأن أدواته ترسل بيانات إلى الخارج. يناسب من يريد مساعدًا جاهزًا دون اتصال؛ ومن يحتاج إلى المصدر المفتوح فليقارن [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Private Mind](/ar/power-local-llm/private-mind-review)."
+        "content": "يجمع Haplo AI نماذج مفتوحة وإدخال الصور وتوليدها لأجهزة iPhone وMac، وتلقى أربعة تحديثات بين 22 أكتوبر و8 نوفمبر 2026، كان آخرها الإصدار 2.9. حدوده أنه مغلق المصدر، وأن تقييماته الأمريكية 78 فقط، وأن صفحة المتجر والصانع يجيبان بشكل مختلف عن سؤال الاشتراك، وأن أدواته ترسل بيانات إلى الخارج. يناسب من يريد مساعدًا جاهزًا دون اتصال؛ ومن يحتاج إلى المصدر المفتوح فليقارن [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Private Mind](/ar/power-local-llm/private-mind-review)."
       },
       "sources": {
         "id": "sources",
@@ -2924,7 +2924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/haplo-ai-review-hero-zh.webp",
     "title": "Haplo AI 评测：适用于 iPhone 和 Mac 的离线聊天与图像应用",
     "seoTitle": "Haplo AI 评测：iPhone 与 Mac 离线聊天",
-    "intro": "Haplo AI 是 Haplo, LLC 推出的 iPhone、iPad 和 Mac 应用，该公司是2021年成立的独立软件公司。据 App Store 页面和开发者介绍，你可以下载开放语言模型，在设备上运行聊天、图像输入和图像生成，无需账号。本评测依据商店页面、开发者网站、隐私政策以及其博客上的两篇指南，核查日期为2026年12月22日。",
+    "intro": "Haplo AI 是 Haplo, LLC 推出的 iPhone、iPad 和 Mac 应用，该公司自称是2021年成立的独立软件公司。据 App Store 页面和开发者介绍，你可以下载开放语言模型，在设备上运行聊天、图像输入和图像生成，无需账号。本评测依据商店页面、开发者网站、隐私政策以及其博客上的两篇指南，核查日期为2026年12月22日。",
     "metaDescription": "Haplo AI 评测：可下载开放模型并在设备上运行聊天与图像的 iPhone、iPad 和 Mac 应用。价格、隐私政策以及哪些说法未能核实。",
     "twitterDescription": "Haplo AI 评测：一款在设备上运行开放模型的闭源 iPhone 和 Mac 应用。商店页面、开发者和隐私政策怎么说，以及各来源在哪些地方不一致。",
     "audience": "想了解 Haplo AI 是否真的在设备上运行、费用多少、哪些隐私说法有来源支持的 iPhone 和 Mac 用户。",
@@ -3066,7 +3066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**模型。** 从 Hugging Face 一次性下载。开发者的指南描述了一个目录，在 iPhone 上大小从约100 MB到约5.7 GB，按设备内存筛选，包括 Qwen、Phi-4-mini、Ministral 3 和 SmolLM 等模型，以4位 GGUF 文件通过 llama.cpp 运行。",
-          "**苹果自家模型。** 据开发者的指南，在支持 Apple Intelligence 且系统为 iOS 26 及以上的 iPhone 上，以及在 macOS 26 及以上并开启 Apple Intelligence 的 Mac 上，该应用也会列出苹果自家的设备端模型。",
+          "**苹果自家模型。** 据开发者的 iPhone 指南，在运行 iOS 26 及以上、支持 Apple Intelligence 的 iPhone 上，该应用会在模型选择器中把苹果的模型列为“Apple Intelligence”，开启 Apple Intelligence 后即可使用；据其 Mac 指南，在 macOS 26 及以上并开启 Apple Intelligence 的 Mac 上，也可使用苹果自家的设备端模型。",
           "**图像。** 图像输入使用一个小型视觉模型。图像生成使用 Stable Diffusion 2.1 Base 和 1.5 等模型，在 8 GB 及以上内存的手机上还可使用 Z-Image-Turbo 等更大的模型。",
           "**哪些内容会联网。** 模型下载，以及隐私部分说明的工具。"
         ],
@@ -3082,11 +3082,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "平台": "iPhone 和 iPad",
-            "获取途径": "[App Store](https://apps.apple.com/us/app/id6746702574)（iOS 或 iPadOS 17.0 及以上；同一通用页面）"
+            "获取途径": "[App Store](https://apps.apple.com/us/app/id6746702574)"
           },
           {
             "平台": "Mac",
-            "获取途径": "[Mac App Store](https://apps.apple.com/us/app/id6746702574)（同一页面；macOS 15.0 及以上，Apple M1 或更新芯片）"
+            "获取途径": "[Mac App Store](https://apps.apple.com/us/app/id6746702574)"
           },
           {
             "平台": "Android 和 Windows",
@@ -3094,21 +3094,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "平台": "网站",
-            "获取途径": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai)（开发者的产品页）"
+            "获取途径": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai)"
           },
           {
             "平台": "隐私政策",
-            "获取途径": "[Haplo 隐私政策](https://www.haploapp.com/PrivacyPolicy)（2026年11月15日生效）"
+            "获取途径": "[Haplo 隐私政策](https://www.haploapp.com/PrivacyPolicy)"
           }
         ],
-        "note": "评测版本：2.9，发布于2026年11月8日；这是应用的最新更新，因此不适用停止维护警告。当前版本的更新说明提到修复已下载模型开始首次回答时的崩溃、大更新后显示新功能的界面，以及不再弹出评分请求；版本历史中的各条记录只有关于错误修复和功能改进的通用说明。"
+        "note": "iPhone 和 iPad: iOS 或 iPadOS 17.0 及以上；同一通用页面。Mac: 同一页面；macOS 15.0 及以上，Apple M1 或更新芯片。网站: 开发者的产品页。隐私政策: 2026年11月15日生效。评测版本：2.9，发布于2026年11月8日；这是应用的最新更新，因此不适用停止维护警告。当前版本的更新说明提到修复已下载模型开始首次回答时的崩溃、大更新后显示新功能的界面，以及不再弹出评分请求；版本历史中的各条记录只有关于错误修复和功能改进的通用说明。"
       },
       "pricing": {
         "id": "pricing",
         "title": "价格",
         "content": [
-          "**商店页面与开发者对是否有订阅说法不一，购买前请先查看商店页面。** 美国页面显示购买价 $5.99，另有两个名为 Haplo AI Premium 的内购项目，每月 $1.99 或每年 $12.99，但没有说明 Premium 解锁什么。开发者的产品页写着“$5.99 once, with no subscription”，帮助页把 Haplo AI 归入无需订阅的一次性购买，其 Mac 指南（2026年10月31日更新）说法相同，商店描述则写着“One-time purchase. No subscription.”",
-          "其他地区商店也标有购买价（德国和西班牙 €6.99，日本 ¥1,000，韩国 ₩9,900，巴西 R$ 39.90）以及各自的两个 Premium 金额；2026年12月22日核查时法国商店未上架该应用。价格可能变动。据开发者称，一次购买即覆盖 iPhone、iPad 和 Mac。"
+          "**商店页面与开发者对是否有订阅说法不一，购买前请先查看商店页面。** 2026年12月22日，美国页面显示购买价 $5.99，另有两个名为 Haplo AI Premium 的内购项目，每月 $1.99 或每年 $12.99，但没有说明 Premium 解锁什么。开发者的产品页写着“$5.99 once, with no subscription”，帮助页把 Haplo AI 归入无需订阅的一次性购买，其 Mac 指南（2026年10月31日更新）说法相同，商店描述则写着“One-time purchase. No subscription.”",
+          "同一天，其他地区商店也标有购买价（德国和西班牙 €6.99，日本 ¥1,000，韩国 ₩9,900，巴西 R$ 39.90）以及各自的两个 Premium 金额；法国商店未上架该应用。价格可能变动。据开发者称，一次购买即覆盖 iPhone、iPad 和 Mac。"
         ]
       },
       "features": {
@@ -3177,13 +3177,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私政策与数据流向",
         "content": [
-          "**App Store 隐私标签写着“未收集数据”，苹果注明该信息未经苹果核实；开发者的政策（2026年11月15日生效）称 Haplo AI 不会向 Haplo 发送任何关于你的信息，也不含分析或广告 SDK。** 聊天内容和生成的图像保存在设备上，政策还称 Haplo 不会用你的内容训练任何模型。",
+          "**App Store 隐私标签写着“未收集数据”，苹果注明该信息未经苹果核实；开发者的政策（2026年11月15日生效）称 Haplo AI 不会向 Haplo 发送任何关于你的信息，也不含分析或广告 SDK。** 聊天内容和生成的图像保存在设备上，政策还称 Haplo 不会用你的内容训练任何模型，并把网页搜索、地图和浏览器工具发往其他服务的内容列为例外。",
           "数据会通过以下途径离开设备：从 Hugging Face 下载模型（它能看到下载请求和你的 IP 地址，但看不到你的提示词）；向 haploapp.com 发送的模型列表请求（含设备类型、应用版本号和设备内存）；以及各类工具。网页搜索发往 DuckDuckGo（失败时改用 Bing）并加载排名靠前的结果页面，地图会把搜索词加上你的位置或指定地点发给苹果，浏览器工具会访问任务所需的网站，并可填写和提交其表单。当回答引用网页来源时，谷歌的图标服务会加载这些网站的标志，因此能看到网站名称。工具每次运行都会把内容发往外部，包括由 Automatic Tools 启动时。健康数据可被读取，以便你就此提问；据政策，它留在设备上。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "标签和政策都是开发者自己的说法。该应用是闭源的，PromptQuorum 没有检查网络流量。商店描述建议离线使用时关闭联网工具；向工具发送敏感内容之前，请先确认有哪些内容会离开设备。"
+            "text": "标签和政策都是开发者自己的说法。该应用是闭源的，PromptQuorum 没有检查网络流量。商店描述建议离线使用时关闭联网工具；向工具发送敏感内容之前，请先确认有哪些内容会离开设备。德国、西班牙、日本、韩国和巴西商店的描述称没有追踪、没有云端、没有第三方访问，没有提到美国页面和政策所说的联网工具例外。"
           }
         ]
       },
@@ -3275,7 +3275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Haplo AI 能在旧款 iPhone 上运行吗？",
-            "a": "开发者的指南只提供内存装得下的模型，4 GB 的 iPhone 上是 6 个小模型。2025年9月19日的一条美国评价提到在 iPhone 13 上崩溃且回复很慢，开发者的回复建议调低“Processing Power”设置。"
+            "a": "开发者的指南只提供内存装得下的模型，4 GB 的 iPhone 上是 6 个小模型。[2025年9月19日的一条美国评价](https://apps.apple.com/us/app/haplo-ai-offline-private-ai/id6746702574?see-all=reviews)提到在 iPhone 13 上崩溃且回复很慢，开发者的回复建议调低“Processing Power”设置。"
           },
           {
             "q": "其他应用能调用 Haplo AI 的模型吗？",
@@ -3290,7 +3290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "Haplo AI 是一家独立工作室持续更新的应用，把开放模型、图像输入和图像生成整合到 iPhone 和 Mac 上。它的局限是闭源、美国只有 78 个评分、商店页面与开发者对订阅问题的说法不同，以及会向外发送数据的工具。适合想要一款现成离线助手的读者；需要开源的读者应比较 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。"
+        "content": "Haplo AI 把开放模型、图像输入和图像生成整合到 iPhone 和 Mac 上，2026年10月22日至11月8日期间收到四次更新，最新为版本 2.9。它的局限是闭源、美国只有 78 个评分、商店页面与开发者对订阅问题的说法不同，以及会向外发送数据的工具。适合想要一款现成离线助手的读者；需要开源的读者应比较 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。"
       },
       "sources": {
         "id": "sources",
@@ -3329,7 +3329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/haplo-ai-review-hero-ko.webp",
     "title": "Haplo AI 리뷰: iPhone·Mac용 오프라인 채팅·이미지 앱",
     "seoTitle": "Haplo AI 리뷰: iPhone·Mac 오프라인 AI 채팅",
-    "intro": "Haplo AI는 2021년에 설립된 독립 소프트웨어 회사 Haplo, LLC가 만든 iPhone·iPad·Mac용 앱입니다. App Store 정보와 개발사에 따르면 오픈 언어 모델을 내려받아 채팅, 이미지 입력, 이미지 생성을 계정 없이 기기에서 실행합니다. 이 리뷰는 스토어 페이지, 개발사 웹사이트, 개인정보 처리방침, 블로그의 안내 글 두 편을 2026년 12월 22일에 확인한 내용을 바탕으로 합니다.",
+    "intro": "Haplo AI는 스스로를 2021년에 설립된 독립 소프트웨어 회사라고 소개하는 Haplo, LLC가 만든 iPhone·iPad·Mac용 앱입니다. App Store 정보와 개발사에 따르면 오픈 언어 모델을 내려받아 채팅, 이미지 입력, 이미지 생성을 계정 없이 기기에서 실행합니다. 이 리뷰는 스토어 페이지, 개발사 웹사이트, 개인정보 처리방침, 블로그의 안내 글 두 편을 2026년 12월 22일에 확인한 내용을 바탕으로 합니다.",
     "metaDescription": "Haplo AI 리뷰: 오픈 모델을 내려받아 채팅과 이미지를 기기에서 실행하는 iPhone·iPad·Mac 앱. 가격, 개인정보, 확인하지 못한 점.",
     "twitterDescription": "Haplo AI 리뷰: 오픈 모델을 기기에서 실행하는 클로즈드 소스 iPhone·Mac 앱. 스토어 페이지, 개발사, 개인정보 처리방침의 설명과 출처 간 불일치를 정리합니다.",
     "audience": "Haplo AI가 정말 기기에서 실행되는지, 비용은 얼마인지, 어떤 개인정보 주장이 출처로 뒷받침되는지 알고 싶은 iPhone·Mac 사용자를 위한 글입니다.",
@@ -3471,7 +3471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**모델.** Hugging Face에서 한 번 내려받습니다. 개발사 안내 글은 iPhone에서 약 100 MB부터 약 5.7 GB까지의 카탈로그를 기기 메모리에 맞춰 걸러 보여 주며, Qwen, Phi-4-mini, Ministral 3, SmolLM 같은 모델을 4비트 GGUF 파일로 llama.cpp에서 실행한다고 설명합니다.",
-          "**Apple의 모델.** 개발사 안내 글에 따르면 Apple Intelligence와 iOS 26 이상을 갖춘 iPhone, 그리고 macOS 26 이상에서 Apple Intelligence를 켠 Mac에서는 Apple이 만든 온디바이스 모델도 목록에 나옵니다.",
+          "**Apple의 모델.** 개발사 iPhone 안내 글에 따르면 iOS 26 이상을 실행하는 Apple Intelligence iPhone에서는 모델 선택기에 Apple의 모델이 'Apple Intelligence'로 표시되며 Apple Intelligence를 켜면 바로 쓸 수 있습니다. Mac 안내 글에 따르면 macOS 26 이상에서 Apple Intelligence를 켠 Mac에서도 Apple이 만든 온디바이스 모델을 쓸 수 있습니다.",
           "**이미지.** 이미지 입력은 작은 비전 모델을 사용합니다. 이미지 생성은 Stable Diffusion 2.1 Base와 1.5 같은 모델을 쓰며, RAM 8 GB 이상 휴대폰에서는 Z-Image-Turbo 같은 더 큰 모델도 씁니다.",
           "**인터넷으로 나가는 것.** 모델 다운로드와 개인정보 항목에서 다루는 도구입니다."
         ],
@@ -3487,11 +3487,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "플랫폼": "iPhone·iPad",
-            "받는 곳": "[App Store](https://apps.apple.com/kr/app/id6746702574) (iOS·iPadOS 17.0 이상, 통합 페이지 하나)"
+            "받는 곳": "[App Store](https://apps.apple.com/kr/app/id6746702574)"
           },
           {
             "플랫폼": "Mac",
-            "받는 곳": "[Mac App Store](https://apps.apple.com/kr/app/id6746702574) (같은 페이지, macOS 15.0 이상, Apple M1 이상 칩)"
+            "받는 곳": "[Mac App Store](https://apps.apple.com/kr/app/id6746702574)"
           },
           {
             "플랫폼": "Android·Windows",
@@ -3499,21 +3499,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "플랫폼": "웹사이트",
-            "받는 곳": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai) (개발사의 제품 페이지)"
+            "받는 곳": "[haploapp.com/haplo_ai](https://www.haploapp.com/haplo_ai)"
           },
           {
             "플랫폼": "개인정보 처리방침",
-            "받는 곳": "[Haplo 개인정보 처리방침](https://www.haploapp.com/PrivacyPolicy) (2026년 11월 15일 시행)"
+            "받는 곳": "[Haplo 개인정보 처리방침](https://www.haploapp.com/PrivacyPolicy)"
           }
         ],
-        "note": "확인한 버전: 2026년 11월 8일에 출시된 2.9입니다. 앱의 최신 업데이트이므로 유지 관리 중단 경고는 적용되지 않습니다. 현재 버전의 업데이트 내용에는 내려받은 모델이 첫 답변을 시작할 때의 충돌 수정, 큰 업데이트 뒤 새 기능을 보여 주는 화면, 더 이상 평점을 요청하지 않는 변경이 나와 있습니다. 버전 기록의 각 항목에는 버그 수정과 기능 개선이라는 일반 문구만 있습니다."
+        "note": "iPhone·iPad: iOS·iPadOS 17.0 이상, 통합 페이지 하나. Mac: 같은 페이지, macOS 15.0 이상, Apple M1 이상 칩. 웹사이트: 개발사의 제품 페이지. 개인정보 처리방침: 2026년 11월 15일 시행. 확인한 버전: 2026년 11월 8일에 출시된 2.9입니다. 앱의 최신 업데이트이므로 유지 관리 중단 경고는 적용되지 않습니다. 현재 버전의 업데이트 내용에는 내려받은 모델이 첫 답변을 시작할 때의 충돌 수정, 큰 업데이트 뒤 새 기능을 보여 주는 화면, 더 이상 평점을 요청하지 않는 변경이 나와 있습니다. 버전 기록의 각 항목에는 버그 수정과 기능 개선이라는 일반 문구만 있습니다."
       },
       "pricing": {
         "id": "pricing",
         "title": "가격",
         "content": [
-          "**스토어 페이지와 개발사가 구독 여부를 다르게 설명하므로 구매 전에 스토어 페이지를 확인해야 합니다.** 한국 스토어에는 구매 가격 ₩9,900과 Haplo AI Premium이라는 앱 내 구입 ₩3,300, ₩22,000이 표시되며 Premium이 무엇을 여는지는 적혀 있지 않습니다(연령 등급 19+, 평점 1개, 5.0). 미국 페이지에는 $5.99와 월 $1.99, 연 $12.99의 Premium이 있습니다. 개발사 제품 페이지는 '$5.99 once, with no subscription'이라 하고, 도움말 페이지는 Haplo AI를 구독 없는 일회성 구매로 분류하며, Mac 안내 글(2026년 10월 31일 업데이트)도 같은 내용이고, 스토어 설명에는 'One-time purchase. No subscription.'이라고 적혀 있습니다.",
-          "다른 국가 스토어에도 구매 가격이 있고(독일·스페인 6,99 €, 일본 ¥1,000, 브라질 R$ 39,90) Premium 금액도 스토어마다 다릅니다. 2026년 12월 22일 확인 시점에 프랑스 스토어에는 앱이 올라 있지 않았습니다. 가격은 바뀔 수 있습니다. 개발사에 따르면 한 번의 구매로 iPhone, iPad, Mac을 모두 쓸 수 있습니다."
+          "**스토어 페이지와 개발사가 구독 여부를 다르게 설명하므로 구매 전에 스토어 페이지를 확인해야 합니다.** 2026년 12월 22일 기준으로 한국 스토어에는 구매 가격 ₩9,900과 Haplo AI Premium이라는 앱 내 구입 ₩3,300, ₩22,000이 표시되며 Premium이 무엇을 여는지는 적혀 있지 않습니다(평점 1개, 5.0). 미국 페이지에는 $5.99와 월 $1.99, 연 $12.99의 Premium이 있습니다. 개발사 제품 페이지는 '$5.99 once, with no subscription'이라 하고, 도움말 페이지는 Haplo AI를 구독 없는 일회성 구매로 분류하며, Mac 안내 글(2026년 10월 31일 업데이트)도 같은 내용이고, 스토어 설명에는 'One-time purchase. No subscription.'이라고 적혀 있습니다.",
+          "같은 날짜 기준으로 다른 국가 스토어에도 구매 가격이 있고(독일·스페인 6,99 €, 일본 ¥1,000, 브라질 R$ 39,90) Premium 금액도 스토어마다 다릅니다. 프랑스 스토어에는 앱이 올라 있지 않았습니다. 가격은 바뀔 수 있습니다. 개발사에 따르면 한 번의 구매로 iPhone, iPad, Mac을 모두 쓸 수 있습니다."
         ]
       },
       "features": {
@@ -3582,7 +3582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보 처리방침과 데이터 흐름",
         "content": [
-          "**App Store 개인정보 라벨은 '데이터 수집 안 함'이며 Apple은 이를 Apple이 확인하지 않은 정보로 표시합니다. 개발사 방침(2026년 11월 15일 시행)은 Haplo AI가 Haplo에 사용자 정보를 보내지 않으며 분석이나 광고 SDK도 포함하지 않는다고 밝힙니다.** 채팅과 생성된 이미지는 기기에 저장되고, 방침에 따르면 Haplo는 콘텐츠를 어떤 모델의 학습에도 쓰지 않습니다.",
+          "**App Store 개인정보 라벨은 '데이터 수집 안 함'이며 Apple은 이를 Apple이 확인하지 않은 정보로 표시합니다. 개발사 방침(2026년 11월 15일 시행)은 Haplo AI가 Haplo에 사용자 정보를 보내지 않으며 분석이나 광고 SDK도 포함하지 않는다고 밝힙니다.** 채팅과 생성된 이미지는 기기에 저장되고, 방침에 따르면 Haplo는 콘텐츠를 어떤 모델의 학습에도 쓰지 않으며, 예외로 웹 검색·지도·브라우저 도구가 다른 서비스로 보내는 내용을 듭니다.",
           "데이터는 다음 경로로 기기를 떠납니다. Hugging Face에서 모델을 내려받을 때(다운로드 요청과 IP 주소는 보이지만 프롬프트는 보이지 않음), haploapp.com으로 보내는 모델 목록 요청(기기 종류, 앱 버전 번호, 기기 메모리 포함), 그리고 도구입니다. 웹 검색은 DuckDuckGo(실패하면 Bing)로 가서 상위 결과 페이지를 불러오고, 지도는 검색어와 사용자의 위치 또는 지정한 장소를 Apple에 보내며, 브라우저 도구는 작업에 필요한 사이트를 방문해 그 양식을 채우고 제출할 수 있습니다. 답변이 웹 출처를 인용하면 Google의 아이콘 서비스가 사이트 로고를 불러오므로 사이트 이름이 보입니다. 도구는 실행될 때마다 내용을 외부로 보내며, Automatic Tools가 도구를 시작할 때도 마찬가지입니다. 건강 데이터는 질문을 위해 읽을 수 있으며, 방침에 따르면 기기에 남습니다."
         ],
         "callouts": [
@@ -3680,7 +3680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "오래된 iPhone에서도 Haplo AI가 실행되나요?",
-            "a": "개발사 안내 글에 따르면 기기 메모리에 맞는 모델만 제공되며, 4GB iPhone에서는 작은 모델 6개입니다. 2025년 9월 19일자 미국 후기에는 iPhone 13에서의 충돌과 느린 응답이 적혀 있고, 개발자 답변은 'Processing Power' 설정을 낮추라고 안내합니다."
+            "a": "개발사 안내 글에 따르면 기기 메모리에 맞는 모델만 제공되며, 4GB iPhone에서는 작은 모델 6개입니다. [2025년 9월 19일자 미국 후기](https://apps.apple.com/us/app/haplo-ai-offline-private-ai/id6746702574?see-all=reviews)에는 iPhone 13에서의 충돌과 느린 응답이 적혀 있고, 개발자 답변은 'Processing Power' 설정을 낮추라고 안내합니다."
           },
           {
             "q": "다른 앱이 Haplo AI의 모델을 쓸 수 있나요?",
@@ -3695,7 +3695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "Haplo AI는 독립 스튜디오가 활발히 업데이트하는 앱으로, 오픈 모델, 이미지 입력, 이미지 생성을 iPhone과 Mac용으로 묶었습니다. 한계는 클로즈드 소스라는 점, 미국 평점이 78개뿐이라는 점, 구독에 대해 스토어 페이지와 개발사의 설명이 다르다는 점, 데이터를 외부로 보내는 도구가 있다는 점입니다. 바로 쓸 수 있는 오프라인 어시스턴트를 원하는 분께 맞습니다. 오픈 소스가 필요하다면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)나 [Private Mind](/ko/power-local-llm/private-mind-review)를 비교해 보세요."
+        "content": "Haplo AI는 오픈 모델, 이미지 입력, 이미지 생성을 iPhone과 Mac용으로 묶었으며, 2026년 10월 22일부터 11월 8일까지 네 차례 업데이트를 받았고 최신은 버전 2.9입니다. 한계는 클로즈드 소스라는 점, 미국 평점이 78개뿐이라는 점, 구독에 대해 스토어 페이지와 개발사의 설명이 다르다는 점, 데이터를 외부로 보내는 도구가 있다는 점입니다. 바로 쓸 수 있는 오프라인 어시스턴트를 원하는 분께 맞습니다. 오픈 소스가 필요하다면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)나 [Private Mind](/ko/power-local-llm/private-mind-review)를 비교해 보세요."
       },
       "sources": {
         "id": "sources",

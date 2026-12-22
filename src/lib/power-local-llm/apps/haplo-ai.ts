@@ -17,7 +17,7 @@
 // REFRESH 2026-12-22 (re-read from primary sources): v2.9 released 2026-11-08 (iTunes lookup currentVersionReleaseDate; updates since 2.5: 2.6 Oct 30, 2.8 Nov 1,
 // 2.9 Nov 8), 44 days old => no stale warning. Current-version notes: crash fix on a model's first answer, what's-new screen, no rating prompt. Ratings: US 78 (3.97),
 // DE 7 (2.9), ES 2 (1.0), JP 3 (2.3), KR 1 (5.0), BR 4 (4.0). Purchase prices unchanged (US $5.99, DE/ES 6,99 EUR, JP JPY 1,000, KR KRW 9,900, BR R$ 39,90; FR none);
-// Premium unchanged (US $1.99/$12.99, DE/ES 1,99/14,99 EUR, JP JPY 300/2,000, KR KRW 3,300/22,000, BR R$ 12,90/79,90); KR age rating 19+, JP 18+.
+// Premium unchanged (US $1.99/$12.99, DE/ES 1,99/14,99 EUR, JP JPY 300/2,000, KR KRW 3,300/22,000, BR R$ 12,90/79,90); store pages show age rating 18+ (KR 19+), the iTunes lookup API says 17+; the review text states no age rating.
 // PRICE CONFLICT now listing vs maker: the listing still shows the two Premium in-app purchases without saying what they unlock, while the maker's product page
 // ("$5.99 once, with no subscription"), help page (one-time purchases with no subscription), Mac guide (updated 2026-10-31) and the listing's own description say no subscription.
 // Maker: About page = independent software company founded 2021 (one-developer wording dropped, no longer verifiable); About says ten apps, policy says eleven. Privacy policy effective
