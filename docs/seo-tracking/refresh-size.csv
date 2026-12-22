@@ -1473,4 +1473,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/smart-home/smart-home-privacy-risks,2303,4418,2370,255,102.9,11.1,0,cccbdf17c,644451ab9
 2026-12-22,batch3,/power-local-llm/home-gallery-review,2183,3146,1156,193,53.0,8.8,1,e4311b87b,e96310256
 2026-12-22,batch3,/power-local-llm/idefics-review,3221,3477,1739,1483,54.0,46.0,0,0a829bd56,daad7cf24
-2026-12-22,batch3,/prompt-engineering/prompt-engineering-for-developers-workflow,2286,2823,587,50,25.7,2.2,0,7cd29941e,c8530f6a2
+2026-12-22,batch3,/prompt-engineering/prompt-engineering-for-developers-workflow,2286,2880,657,63,28.7,2.8,0,7cd29941e,69115c91b
