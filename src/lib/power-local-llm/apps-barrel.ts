@@ -200,6 +200,7 @@ import { app as app_airunner } from './apps/airunner'
 import { app as app_orcah_studio } from './apps/orcah-studio'
 import { app as app_affine } from './apps/affine'
 import { app as app_grist } from './apps/grist'
+import { app as app_netron } from './apps/netron'
 import { app as app_pygpt } from './apps/pygpt'
 import { app as app_qownnotes } from './apps/qownnotes'
 import { app as app_kelivo } from './apps/kelivo'
@@ -947,6 +948,7 @@ export const localAiApps: ToolRecord[] = [
   app_orcah_studio,
   app_affine,
   app_grist,
+  app_netron,
   app_pygpt,
   app_qownnotes,
   app_kelivo,

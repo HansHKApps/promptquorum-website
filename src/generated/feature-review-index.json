@@ -2159,6 +2159,11 @@
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
   },
+  "netron": {
+    "cluster": "power-local-llm",
+    "urlSlug": "netron-review",
+    "url": "/power-local-llm/netron-review"
+  },
   "pygpt": {
     "cluster": "power-local-llm",
     "urlSlug": "pygpt-review",
