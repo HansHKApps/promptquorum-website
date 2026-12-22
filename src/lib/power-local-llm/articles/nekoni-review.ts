@@ -62,7 +62,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni (iPhone app 2.0; repository commit 24 October 2026) is a self-hosted AI agent that runs on a computer you own and that you chat with from an iPhone or browser.** It is free and MIT-licensed; PromptQuorum read its sources on 22 December 2026 without testing it.',
+      '**Nekoni (iPhone app 2.0; repository commit 24 October 2026) is a self-hosted AI agent that runs on a computer you own and that you chat with from an iPhone or browser.** It is free and MIT-licensed; PromptQuorum read its sources without testing it.',
     quickAnswerTop: {
       en: {
         question: 'Does Nekoni keep my chats on my own hardware?',
@@ -104,7 +104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'You run one install command at home, scan a QR code with your phone, and then chat with a local model, ask questions about your documents and schedule recurring prompts from anywhere.' },
         ],
         items: [
-          'Maintenance: the repository\'s latest commit is dated 24 October 2026, 59 days before PromptQuorum read it on 22 December 2026, so no stale-project warning applies; the only tagged release is v0.1.0 from 27 March 2026 and iPhone app 2.0 is dated 6 April 2026.',
+          'Maintenance: the repository\'s latest commit is dated 24 October 2026, so no stale-project warning applies (it appears after 90 days without an update); the only tagged release is v0.1.0 from 27 March 2026 and iPhone app 2.0 is dated 6 April 2026.',
           'Install: one command on macOS or Linux (Windows through WSL2) that sets up Docker, Ollama and a model of roughly 4 GB.',
           'Clients: an iPhone app on the App Store and a browser app; Android is listed as coming soon.',
           'Cost: free, with the code under the MIT license.',
@@ -184,7 +184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Data Flow and Privacy',
         content: [
-          '**The privacy policy, dated 21 March 2026, says the app and the developer collect no messages, name, email, location, analytics or advertising data.** The App Store listing shows the privacy label "Data Not Collected" and notes that Apple has not verified the developer\'s answers. Chat history is stored on the iPhone, the Ed25519 identity key sits in the iOS Keychain, and documents and logs stay on the machine that runs the agent.',
+          '**The privacy policy, dated 21 March 2026, says the app and the developer collect no messages, name, email, location, analytics or advertising data.** The App Store listing shows the privacy label "Data Not Collected" and notes that Apple has not verified the developer\'s answers. According to the policy, chat history is stored on the iPhone, the Ed25519 identity key sits in the iOS Keychain, and documents and logs stay on the machine that runs the agent.',
           'The project describes one public component, a signalling server that it operates. According to the policy it exchanges only the WebRTC set-up data (SDP and ICE) and does not log or store data beyond the active session; after connecting, messages travel over an encrypted channel between phone and agent. The security documentation adds that every signalling message is signed and that a four-step mutual authentication runs before the agent accepts a message. The camera is used only to scan the pairing QR code.',
           'Two details go beyond the policy text. The project\'s security policy file says chat traffic is encrypted end to end over the WebRTC data channel using DTLS. And in the three source files PromptQuorum read (the agent\'s peer.py and the useWebRTC.ts files of the iPhone and web apps), the WebRTC configuration lists Google\'s public STUN server stun.l.google.com:19302 and no relay (TURN) server; in WebRTC a STUN server is typically used to learn a device\'s public network address. The privacy policy names only signal.nekoni.dev.',
         ],
@@ -349,7 +349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni (iPhone-App 2.0; Commit vom 24. Oktober 2026) ist ein selbst gehosteter KI-Agent auf Ihrem eigenen Rechner, den Sie per iPhone oder Browser nutzen.** Kostenlos und MIT-lizenziert; PromptQuorum las die Quellen am 22. Dezember 2026, ohne ihn zu testen.',
+      '**Nekoni (iPhone-App 2.0; Commit vom 24. Oktober 2026) ist ein selbst gehosteter KI-Agent auf Ihrem eigenen Rechner, den Sie per iPhone oder Browser nutzen.** Kostenlos und MIT-lizenziert; PromptQuorum las die Quellen, ohne ihn zu testen.',
     quickAnswerTop: {
       de: {
         question: 'Bleiben meine Chats bei Nekoni auf meiner eigenen Hardware?',
@@ -391,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Sie führen zu Hause einen Installationsbefehl aus, scannen mit dem Telefon einen QR-Code und chatten dann von überall mit einem lokalen Modell, stellen Fragen zu Ihren Dokumenten und planen wiederkehrende Prompts.' },
         ],
         items: [
-          'Pflege: Der jüngste Commit des Repositorys trägt das Datum 24. Oktober 2026, 59 Tage bevor PromptQuorum es am 22. Dezember 2026 gelesen hat; ein Warnhinweis für veraltete Projekte entfällt daher. Der einzige getaggte Release ist v0.1.0 vom 27. März 2026, die iPhone-App 2.0 trägt das Datum 6. April 2026.',
+          'Pflege: Der jüngste Commit des Repositorys trägt das Datum 24. Oktober 2026, daher entfällt der Warnhinweis für veraltete Projekte (er erscheint nach 90 Tagen ohne Update). Der einzige getaggte Release ist v0.1.0 vom 27. März 2026, die iPhone-App 2.0 trägt das Datum 6. April 2026.',
           'Installation: ein Befehl unter macOS oder Linux (Windows über WSL2), der Docker, Ollama und ein Modell von rund 4 GB einrichtet.',
           'Clients: eine iPhone-App im App Store und eine Browser-App; Android ist als „coming soon“ angekündigt.',
           'Kosten: kostenlos, der Code steht unter der MIT-Lizenz.',
@@ -471,7 +471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenfluss und Datenschutz',
         content: [
-          '**Laut Datenschutzerklärung vom 21. März 2026 erheben App und Entwickler keine Nachrichten, Namen, E-Mail-Adressen, Standortdaten, Analysen oder Werbedaten.** Der App-Store-Eintrag zeigt das Datenschutzlabel „Data Not Collected“ und vermerkt, dass Apple die Angaben des Entwicklers nicht überprüft hat. Der Chatverlauf liegt auf dem iPhone, der Ed25519-Identitätsschlüssel im iOS-Schlüsselbund, und Dokumente und Protokolle bleiben auf dem Rechner, auf dem der Agent läuft.',
+          '**Laut Datenschutzerklärung vom 21. März 2026 erheben App und Entwickler keine Nachrichten, Namen, E-Mail-Adressen, Standortdaten, Analysen oder Werbedaten.** Der App-Store-Eintrag zeigt das Datenschutzlabel „Data Not Collected“ und vermerkt, dass Apple die Angaben des Entwicklers nicht überprüft hat. Laut Richtlinie liegt der Chatverlauf auf dem iPhone, der Ed25519-Identitätsschlüssel im iOS-Schlüsselbund, und Dokumente und Protokolle bleiben auf dem Rechner, auf dem der Agent läuft.',
           'Als einzige öffentliche Komponente nennt das Projekt einen von ihm betriebenen Signalisierungsserver. Laut Erklärung tauscht er nur die WebRTC-Verbindungsdaten (SDP und ICE) aus und protokolliert oder speichert nichts über die aktive Sitzung hinaus; nach dem Verbindungsaufbau laufen Nachrichten über einen verschlüsselten Kanal zwischen Telefon und Agent. Die Sicherheitsdokumentation ergänzt, dass jede Signalisierungsnachricht signiert ist und vor der Annahme einer Nachricht eine vierstufige gegenseitige Authentifizierung stattfindet. Die Kamera dient nur zum Scannen des Kopplungs-QR-Codes.',
           'Zwei Angaben gehen über den Text der Erklärung hinaus. Die Sicherheitsrichtlinie des Projekts sagt, der Chat-Verkehr sei über den WebRTC-Datenkanal per DTLS Ende-zu-Ende verschlüsselt. Und in den drei Quelldateien, die PromptQuorum gelesen hat (peer.py des Agenten sowie die useWebRTC.ts-Dateien der iPhone- und der Web-App), nennt die WebRTC-Konfiguration Googles öffentlichen STUN-Server stun.l.google.com:19302 und keinen Relay-Server (TURN); in WebRTC dient ein STUN-Server typischerweise dazu, die öffentliche Netzwerkadresse eines Geräts zu ermitteln. Die Datenschutzerklärung nennt nur signal.nekoni.dev.',
         ],
@@ -604,7 +604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni (app de iPhone 2.0; commit del 24 de octubre de 2026) es un agente de IA autoalojado en tu propio ordenador, accesible desde un iPhone o un navegador.** Es gratuito y de licencia MIT; PromptQuorum leyó sus fuentes el 22 de diciembre de 2026 sin probarlo.',
+      '**Nekoni (app de iPhone 2.0; commit del 24 de octubre de 2026) es un agente de IA autoalojado en tu propio ordenador, accesible desde un iPhone o un navegador.** Es gratuito y de licencia MIT; PromptQuorum leyó sus fuentes sin probarlo.',
     quickAnswerTop: {
       es: {
         question: '¿Nekoni mantiene mis chats en mi propio hardware?',
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Ejecutas un comando de instalación en casa, escaneas un código QR con el teléfono y luego chateas desde cualquier lugar con un modelo local, haces preguntas sobre tus documentos y programas prompts recurrentes.' },
         ],
         items: [
-          'Mantenimiento: el último commit del repositorio lleva fecha del 24 de octubre de 2026, 59 días antes de que PromptQuorum lo leyera el 22 de diciembre de 2026, por lo que no se aplica advertencia de proyecto abandonado; la única versión etiquetada es la v0.1.0 del 27 de marzo de 2026 y la app de iPhone 2.0 es del 6 de abril de 2026.',
+          'Mantenimiento: el último commit del repositorio lleva fecha del 24 de octubre de 2026, por lo que no se aplica advertencia de proyecto abandonado (aparece tras 90 días sin actualización); la única versión etiquetada es la v0.1.0 del 27 de marzo de 2026 y la app de iPhone 2.0 es del 6 de abril de 2026.',
           'Instalación: un comando en macOS o Linux (Windows mediante WSL2) que configura Docker, Ollama y un modelo de unos 4 GB.',
           'Clientes: una app de iPhone en App Store y una app de navegador; Android figura como «próximamente».',
           'Coste: gratis, con el código bajo licencia MIT.',
@@ -726,7 +726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flujo de datos y privacidad',
         content: [
-          '**La política de privacidad, con fecha del 21 de marzo de 2026, dice que la app y el desarrollador no recopilan mensajes, nombre, correo, ubicación, analíticas ni datos publicitarios.** La ficha de App Store muestra la etiqueta de privacidad «Data Not Collected» e indica que Apple no ha verificado las respuestas del desarrollador. El historial de chat se guarda en el iPhone, la clave de identidad Ed25519 está en el llavero de iOS, y los documentos y registros permanecen en la máquina que ejecuta el agente.',
+          '**La política de privacidad, con fecha del 21 de marzo de 2026, dice que la app y el desarrollador no recopilan mensajes, nombre, correo, ubicación, analíticas ni datos publicitarios.** La ficha de App Store muestra la etiqueta de privacidad «Data Not Collected» e indica que Apple no ha verificado las respuestas del desarrollador. Según la política, el historial de chat se guarda en el iPhone, la clave de identidad Ed25519 está en el llavero de iOS, y los documentos y registros permanecen en la máquina que ejecuta el agente.',
           'El proyecto describe un único componente público: un servidor de señalización que opera él mismo. Según la política solo intercambia los datos de establecimiento de WebRTC (SDP e ICE) y no registra ni almacena datos más allá de la sesión activa; tras conectar, los mensajes viajan por un canal cifrado entre teléfono y agente. La documentación de seguridad añade que cada mensaje de señalización va firmado y que antes de aceptar un mensaje se ejecuta una autenticación mutua de cuatro pasos. La cámara solo se usa para escanear el código QR de vinculación.',
           'Dos datos van más allá del texto de la política. El archivo de política de seguridad del proyecto dice que el tráfico del chat va cifrado de extremo a extremo por el canal de datos WebRTC mediante DTLS. Y en los tres archivos fuente que PromptQuorum leyó (el peer.py del agente y los useWebRTC.ts de las apps de iPhone y web), la configuración de WebRTC cita el servidor STUN público de Google stun.l.google.com:19302 y ningún servidor de retransmisión (TURN); en WebRTC un servidor STUN suele usarse para conocer la dirección de red pública de un dispositivo. La política de privacidad solo nombra signal.nekoni.dev.',
         ],
@@ -859,7 +859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni (appli iPhone 2.0 ; commit du 24 octobre 2026) est un agent IA auto-hébergé sur votre propre ordinateur, accessible depuis un iPhone ou un navigateur.** Gratuit, sous licence MIT ; PromptQuorum a lu ses sources le 22 décembre 2026 sans le tester.',
+      '**Nekoni (appli iPhone 2.0 ; commit du 24 octobre 2026) est un agent IA auto-hébergé sur votre propre ordinateur, accessible depuis un iPhone ou un navigateur.** Gratuit, sous licence MIT ; PromptQuorum a lu ses sources sans le tester.',
     quickAnswerTop: {
       fr: {
         question: 'Nekoni garde-t-il mes conversations sur mon propre matériel ?',
@@ -901,7 +901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Vous lancez une commande d’installation chez vous, scannez un code QR avec le téléphone, puis discutez de n’importe où avec un modèle local, posez des questions sur vos documents et planifiez des prompts récurrents.' },
         ],
         items: [
-          'Maintenance : le dernier commit du dépôt date du 24 octobre 2026, soit 59 jours avant la lecture de PromptQuorum le 22 décembre 2026 ; aucun avertissement de projet délaissé ne s’applique. La seule version étiquetée est la v0.1.0 du 27 mars 2026 et l’appli iPhone 2.0 date du 6 avril 2026.',
+          'Maintenance : le dernier commit du dépôt date du 24 octobre 2026 ; aucun avertissement de projet délaissé ne s’applique (il apparaît après 90 jours sans mise à jour). La seule version étiquetée est la v0.1.0 du 27 mars 2026 et l’appli iPhone 2.0 date du 6 avril 2026.',
           'Installation : une commande sous macOS ou Linux (Windows via WSL2) qui met en place Docker, Ollama et un modèle d’environ 4 Go.',
           'Clients : une appli iPhone sur l’App Store et une appli de navigateur ; Android est annoncé comme « bientôt disponible ».',
           'Coût : gratuit, code sous licence MIT.',
@@ -981,7 +981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flux de données et confidentialité',
         content: [
-          '**La politique de confidentialité, datée du 21 mars 2026, indique que l’appli et le développeur ne collectent ni messages, ni nom, ni e-mail, ni position, ni mesures d’audience, ni données publicitaires.** La fiche App Store affiche l’étiquette de confidentialité « Data Not Collected » et précise qu’Apple n’a pas vérifié les réponses du développeur. L’historique de discussion est stocké sur l’iPhone, la clé d’identité Ed25519 se trouve dans le trousseau iOS, et les documents et journaux restent sur la machine qui exécute l’agent.',
+          '**La politique de confidentialité, datée du 21 mars 2026, indique que l’appli et le développeur ne collectent ni messages, ni nom, ni e-mail, ni position, ni mesures d’audience, ni données publicitaires.** La fiche App Store affiche l’étiquette de confidentialité « Data Not Collected » et précise qu’Apple n’a pas vérifié les réponses du développeur. Selon la politique, l’historique de discussion est stocké sur l’iPhone, la clé d’identité Ed25519 se trouve dans le trousseau iOS, et les documents et journaux restent sur la machine qui exécute l’agent.',
           'Le projet décrit un seul composant public : un serveur de signalisation qu’il exploite. Selon la politique, il n’échange que les données d’établissement WebRTC (SDP et ICE) et ne journalise ni ne conserve de données au-delà de la session active ; une fois connectés, les messages circulent par un canal chiffré entre le téléphone et l’agent. La documentation de sécurité ajoute que chaque message de signalisation est signé et qu’une authentification mutuelle en quatre étapes a lieu avant que l’agent n’accepte un message. L’appareil photo ne sert qu’à scanner le code QR d’association.',
           'Deux points vont au-delà du texte de la politique. Le fichier de politique de sécurité du projet indique que le trafic de discussion est chiffré de bout en bout sur le canal de données WebRTC avec DTLS. Et dans les trois fichiers source lus par PromptQuorum (le peer.py de l’agent et les useWebRTC.ts des applis iPhone et web), la configuration WebRTC mentionne le serveur STUN public de Google stun.l.google.com:19302 et aucun serveur de relais (TURN) ; en WebRTC, un serveur STUN sert typiquement à connaître l’adresse réseau publique d’un appareil. La politique de confidentialité ne nomme que signal.nekoni.dev.',
         ],
@@ -1114,7 +1114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni（iPhoneアプリ2.0、リポジトリのコミットは2026年10月24日）は、自分が所有するパソコンで動かし、iPhoneやブラウザからチャットするセルフホスト型AIエージェントです。** 無料でMITライセンスです。PromptQuorumは2026年12月22日に情報源を読み取りましたが、試用はしていません。',
+      '**Nekoni（iPhoneアプリ2.0、リポジトリのコミットは2026年10月24日）は、自分が所有するパソコンで動かし、iPhoneやブラウザからチャットするセルフホスト型AIエージェントです。** 無料でMITライセンスです。PromptQuorumは情報源を読みましたが、試用はしていません。',
     quickAnswerTop: {
       ja: {
         question: 'Nekoniでは会話が自分のハードウェアの外に出ませんか？',
@@ -1156,7 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '自宅でインストールコマンドを1回実行し、スマートフォンでQRコードを読み取れば、あとはどこからでもローカルモデルとチャットし、文書について質問し、定期実行のプロンプトを設定できます。' },
         ],
         items: [
-          'メンテナンス：リポジトリの最新コミットは2026年10月24日付で、PromptQuorumが2026年12月22日に読み取る59日前です。そのため更新停止の警告は表示しません。タグ付きリリースはv0.1.0（2026年3月27日）のみで、iPhoneアプリ2.0は2026年4月6日付です。',
+          'メンテナンス：リポジトリの最新コミットは2026年10月24日付のため、更新停止の警告は表示しません（最終更新から90日を超えると表示）。タグ付きリリースはv0.1.0（2026年3月27日）のみで、iPhoneアプリ2.0は2026年4月6日付です。',
           'インストール：macOSまたはLinux（WindowsはWSL2経由）で、Docker、Ollama、約4GBのモデルをまとめて用意するコマンド1つです。',
           'クライアント：App StoreのiPhoneアプリとブラウザアプリ。Androidは「coming soon」と記載されています。',
           '費用：無料で、コードはMITライセンスです。',
@@ -1236,7 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'データの流れとプライバシー',
         content: [
-          '**2026年3月21日付のプライバシーポリシーによると、アプリと開発者はメッセージ、氏名、メールアドレス、位置情報、解析データ、広告データを収集しません。** App Storeの掲載情報にはプライバシーラベル「Data Not Collected」が表示され、開発者の回答をAppleは検証していないと注記されています。チャット履歴はiPhone内に、Ed25519の識別キーはiOSのキーチェーンに保存され、文書とログはエージェントを動かすマシンに残ります。',
+          '**2026年3月21日付のプライバシーポリシーによると、アプリと開発者はメッセージ、氏名、メールアドレス、位置情報、解析データ、広告データを収集しません。** App Storeの掲載情報にはプライバシーラベル「Data Not Collected」が表示され、開発者の回答をAppleは検証していないと注記されています。ポリシーによると、チャット履歴はiPhone内に、Ed25519の識別キーはiOSのキーチェーンに保存され、文書とログはエージェントを動かすマシンに残ります。',
           'プロジェクトの説明では、公開されているコンポーネントはプロジェクトが運用するシグナリングサーバー1つです。ポリシーによれば、交換するのはWebRTCの接続設定データ（SDPとICE）のみで、アクティブなセッションを超えてデータを記録・保存しません。接続後のメッセージは、スマートフォンとエージェントの間の暗号化されたチャネルを通ります。セキュリティ文書には、すべてのシグナリングメッセージに署名があり、エージェントがメッセージを受け付ける前に4段階の相互認証が行われるとあります。カメラはペアリング用QRコードの読み取りにのみ使われます。',
           'ポリシー本文を超える点が2つあります。プロジェクトのセキュリティポリシーのファイルには、チャット通信はWebRTCのデータチャネル上でDTLSにより端から端まで暗号化されるとあります。また、PromptQuorumが読み取った3つのソースファイル（エージェントのpeer.pyと、iPhoneアプリおよびWebアプリのuseWebRTC.ts）のWebRTC設定には、GoogleのSTUNサーバーstun.l.google.com:19302が記載され、中継（TURN）サーバーは見当たりませんでした。WebRTCでは、STUNサーバーは通常、端末の公開ネットワークアドレスを知るために使われます。プライバシーポリシーが名指ししているのはsignal.nekoni.devだけです。',
         ],
@@ -1247,7 +1247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       projectActivity: {
         id: 'project-activity',
         title: 'プロジェクトの活動状況',
-        content: ['**リポジトリの最新コミットは2026年10月24日付で、PromptQuorumが2026年12月22日に読み取る59日前です。PromptQuorumは、最終更新から90日を超えると更新停止の警告を表示します。**'],
+        content: ['**リポジトリの最新コミットは2026年10月24日付で、PromptQuorumが2026年12月22日に読み取った時点から59日前です。PromptQuorumは、最終更新から90日を超えると更新停止の警告を表示します。**'],
         items: [
           '**リポジトリ。** 2026年3月21日に作成され、コントリビューターは1人、タグ付きリリースはv0.1.0（2026年3月27日）のみで、ダウンロードできるファイルはありません（GitHub、2026年12月22日に読み取り）。',
           '**最新のコミット。** 2026年10月23日と24日のコミットは、シグナリングサーバーのデプロイ用スクリプトを変更し、2つのDockerfileとpackage.jsonで修正版のNode.jsバージョンを固定しています。コミットメッセージにはCVE-2026-111497とあります。機能追加やドキュメント変更を伴う最新のコミットは2026年4月20日と21日付です（Doclingによる文書解析）。',
@@ -1369,7 +1369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**O Nekoni (app de iPhone 2.0; commit de 24 de outubro de 2026) é um agente de IA auto-hospedado no seu próprio computador, acessível pelo iPhone ou pelo navegador.** Gratuito, com licença MIT; a PromptQuorum leu suas fontes em 22 de dezembro de 2026 sem testá-lo.',
+      '**O Nekoni (app de iPhone 2.0; commit de 24 de outubro de 2026) é um agente de IA auto-hospedado no seu próprio computador, acessível pelo iPhone ou pelo navegador.** Gratuito, com licença MIT; a PromptQuorum leu suas fontes sem testá-lo.',
     quickAnswerTop: {
       pt: {
         question: 'O Nekoni mantém minhas conversas no meu próprio hardware?',
@@ -1411,7 +1411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Você roda um comando de instalação em casa, escaneia um QR code com o celular e depois conversa de qualquer lugar com um modelo local, faz perguntas sobre seus documentos e agenda prompts recorrentes.' },
         ],
         items: [
-          'Manutenção: o último commit do repositório é de 24 de outubro de 2026, 59 dias antes de a PromptQuorum o ler em 22 de dezembro de 2026, portanto não se aplica aviso de projeto parado. A única versão marcada é a v0.1.0, de 27 de março de 2026, e o app de iPhone 2.0 é de 6 de abril de 2026.',
+          'Manutenção: o último commit do repositório é de 24 de outubro de 2026, portanto não se aplica aviso de projeto parado (ele aparece após 90 dias sem atualização). A única versão marcada é a v0.1.0, de 27 de março de 2026, e o app de iPhone 2.0 é de 6 de abril de 2026.',
           'Instalação: um comando no macOS ou Linux (Windows via WSL2) que configura Docker, Ollama e um modelo de cerca de 4 GB.',
           'Clientes: um app de iPhone na App Store e um app de navegador; o Android consta como «em breve».',
           'Custo: grátis, com o código sob licença MIT.',
@@ -1466,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       gettingStarted: {
         id: 'getting-started',
         title: 'Como começar',
-        content: ['**Os passos seguem o README e o guia de instalação do projeto; o PromptQuorum não os executou.**'],
+        content: ['**Os passos seguem o README e o guia de instalação do projeto; a PromptQuorum não os executou.**'],
         numberedItems: [
           { title: 'Execute o instalador', whyItMatters: 'Em um terminal no seu Mac ou computador Linux, rode o comando de instalação da tabela «Onde obter»; ele baixa o modelo padrão e inicia o agente e o painel.' },
           { title: 'Abra o painel', whyItMatters: 'Abra o painel na porta 8080 desse computador e troque o login padrão; a documentação lista admin e nekoni como padrão e orienta a trocar a senha.' },
@@ -1491,12 +1491,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Fluxo de dados e privacidade',
         content: [
-          '**A política de privacidade, de 21 de março de 2026, diz que o app e o desenvolvedor não coletam mensagens, nome, e-mail, localização, dados de análise nem de publicidade.** A página da App Store mostra o rótulo de privacidade “Data Not Collected” e informa que a Apple não verificou as respostas do desenvolvedor. O histórico de conversas fica no iPhone, a chave de identidade Ed25519 fica no Keychain do iOS, e documentos e logs permanecem na máquina que executa o agente.',
+          '**A política de privacidade, de 21 de março de 2026, diz que o app e o desenvolvedor não coletam mensagens, nome, e-mail, localização, dados de análise nem de publicidade.** A página da App Store mostra o rótulo de privacidade “Data Not Collected” e informa que a Apple não verificou as respostas do desenvolvedor. Segundo a política, o histórico de conversas fica no iPhone, a chave de identidade Ed25519 fica no Keychain do iOS, e documentos e logs permanecem na máquina que executa o agente.',
           'O projeto descreve um único componente público: um servidor de sinalização que ele mesmo opera. Segundo a política, ele troca apenas os dados de estabelecimento do WebRTC (SDP e ICE) e não registra nem armazena dados além da sessão ativa; depois de conectadas, as mensagens trafegam por um canal criptografado entre celular e agente. A documentação de segurança acrescenta que cada mensagem de sinalização é assinada e que uma autenticação mútua em quatro etapas ocorre antes de o agente aceitar qualquer mensagem. A câmera é usada apenas para escanear o QR code de pareamento.',
           'Dois detalhes vão além do texto da política. O arquivo de política de segurança do projeto diz que o tráfego do chat é criptografado de ponta a ponta pelo canal de dados WebRTC com DTLS. E nos três arquivos-fonte que a PromptQuorum leu (o peer.py do agente e os useWebRTC.ts dos apps de iPhone e web), a configuração do WebRTC lista o servidor STUN público do Google stun.l.google.com:19302 e nenhum servidor de retransmissão (TURN); no WebRTC, um servidor STUN costuma servir para descobrir o endereço de rede público de um dispositivo. A política de privacidade cita apenas signal.nekoni.dev.',
         ],
         callouts: [
-          { type: 'note', text: 'Estas são declarações do próprio projeto, não resultados de auditoria, e o PromptQuorum não inspecionou o tráfego de rede. A política fala do app móvel e não menciona o app de navegador hospedado.' },
+          { type: 'note', text: 'Estas são declarações do próprio projeto, não resultados de auditoria, e a PromptQuorum não inspecionou o tráfego de rede. A política fala do app móvel e não menciona o app de navegador hospedado.' },
         ],
       },
       projectActivity: {
@@ -1524,9 +1524,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'O que a PromptQuorum não conseguiu verificar',
         items: [
-          '**Velocidade e qualidade.** O PromptQuorum não executou o agente; por isso qualidade das respostas, tempo de resposta e carga no seu computador não são avaliados, e a documentação não indica hardware mínimo.',
+          '**Velocidade e qualidade.** A PromptQuorum não executou o agente; por isso qualidade das respostas, tempo de resposta e carga no seu computador não são avaliados, e a documentação não indica hardware mínimo.',
           '**Estabilidade da conexão.** O projeto diz que telefone e agente se conectam diretamente; a PromptQuorum não encontrou servidor de retransmissão (TURN) nos três arquivos-fonte que leu e não testou se as conexões funcionam a partir de outras redes ou de redes restritivas.',
-          '**Segurança.** O desenho da autenticação está documentado, mas nenhuma auditoria independente é listada no repositório nem no site, e o PromptQuorum não revisou o código.',
+          '**Segurança.** O desenho da autenticação está documentado, mas nenhuma auditoria independente é listada no repositório nem no site, e a PromptQuorum não revisou o código.',
           '**Maturidade do projeto.** O repositório foi criado em março de 2026, mostra uma única versão etiquetada e lista um colaborador; a manutenção de longo prazo é, portanto, desconhecida.',
           '**Avaliações.** A página da App Store dos EUA não mostrava avaliações de usuários em 22 de dezembro de 2026.',
           '**Cobertura independente.** A PromptQuorum pesquisou em inglês, coreano, japonês e alemão em 22 de dezembro de 2026 e não encontrou nenhuma análise prática do Nekoni além das páginas do próprio projeto e das da PromptQuorum; a publicação Show HN é o anúncio do próprio projeto.',
@@ -1550,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'O Nekoni funciona no Windows ou no Android?', a: 'O README oferece suporte ao agente no Windows apenas via WSL2, e o site lista o app Android como «coming soon», sem data. O app de navegador é a alternativa ao app de iPhone.' },
-          { q: 'Qual modelo o Nekoni usa?', a: 'O padrão é o llama3.2, obtido pelo Ollama. Alterar a configuração OLLAMA_MODEL e executar make pull troca para outro modelo do Ollama; o PromptQuorum não testou outros modelos.' },
+          { q: 'Qual modelo o Nekoni usa?', a: 'O padrão é o llama3.2, obtido pelo Ollama. Alterar a configuração OLLAMA_MODEL e executar make pull troca para outro modelo do Ollama; a PromptQuorum não testou outros modelos.' },
           { q: 'Precisa de conexão com a internet?', a: 'A inferência e o armazenamento são locais, mas telefone e agente se encontram pelo servidor de sinalização público do projeto, e os arquivos-fonte lidos pela PromptQuorum listam também o servidor STUN público do Google; por isso os dois precisam de acesso à internet quando você se conecta de fora de casa.' },
           { q: 'Quais idiomas o Nekoni suporta?', a: 'A Meta, criadora do modelo padrão Llama 3.2, lista inglês, alemão, francês, italiano, português, híndi, espanhol e tailandês como idiomas oficialmente suportados e diz que o modelo foi treinado com mais idiomas do que esses oito. Japonês, coreano, chinês e árabe não estão nessa lista, e a PromptQuorum não testou nenhum modelo. A App Store indica a interface do app de iPhone apenas em inglês; com OLLAMA_MODEL é possível escolher outro modelo do Ollama.' },
           { q: 'Meu computador precisa ficar ligado para o Nekoni funcionar?', a: 'Segundo o documento de arquitetura do projeto, o agente se conecta para fora ao servidor de sinalização e o telefone chega a ele por essa conexão; por isso o agente precisa estar rodando no seu computador enquanto você conversa. Os documentos de instalação e de arquitetura lidos pela PromptQuorum não descrevem nenhuma opção hospedada, e a PromptQuorum não testou o comportamento em repouso.' },
@@ -1624,7 +1624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni (تطبيق iPhone الإصدار 2.0، وإيداع المستودع في 24 أكتوبر 2026) وكيل ذكاء اصطناعي مستضاف ذاتيًا يعمل على حاسوب تملكه وتتحدث معه من iPhone أو من المتصفح.** وهو مجاني بترخيص MIT؛ وقد قرأت PromptQuorum مصادره في 22 ديسمبر 2026 دون تجربته.',
+      '**Nekoni (تطبيق iPhone الإصدار 2.0، وإيداع المستودع في 24 أكتوبر 2026) وكيل ذكاء اصطناعي مستضاف ذاتيًا يعمل على حاسوب تملكه وتتحدث معه من iPhone أو من المتصفح.** وهو مجاني بترخيص MIT؛ وقد قرأت PromptQuorum مصادره دون تجربته.',
     quickAnswerTop: {
       ar: {
         question: 'هل يُبقي Nekoni محادثاتي على عتادي الخاص؟',
@@ -1666,7 +1666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'تشغّل أمر تثبيت واحدًا في المنزل، وتمسح رمز QR بهاتفك، ثم تتحدث من أي مكان مع نموذج محلي، وتسأل عن مستنداتك، وتجدول أوامر متكررة.' },
         ],
         items: [
-          'الصيانة: تاريخ آخر إيداع في المستودع هو 24 أكتوبر 2026، أي قبل 59 يومًا من قراءة PromptQuorum له في 22 ديسمبر 2026، لذا لا يظهر تحذير المشروع المتوقف. الإصدار الوحيد الموسوم هو v0.1.0 بتاريخ 27 مارس 2026، وتاريخ تطبيق iPhone 2.0 هو 6 أبريل 2026.',
+          'الصيانة: تاريخ آخر إيداع في المستودع هو 24 أكتوبر 2026، لذا لا يظهر تحذير المشروع المتوقف (يظهر بعد 90 يومًا دون تحديث). الإصدار الوحيد الموسوم هو v0.1.0 بتاريخ 27 مارس 2026، وتاريخ تطبيق iPhone 2.0 هو 6 أبريل 2026.',
           'التثبيت: أمر واحد على macOS أو Linux (وعلى Windows عبر WSL2) يُعدّ Docker وOllama ونموذجًا بحجم نحو 4 GB.',
           'العملاء: تطبيق iPhone في App Store وتطبيق متصفح؛ ويُذكر Android على أنه «قريبًا».',
           'التكلفة: مجاني، والشيفرة بترخيص MIT.',
@@ -1746,7 +1746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'تدفق البيانات والخصوصية',
         content: [
-          '**تقول سياسة الخصوصية بتاريخ 21 مارس 2026 إن التطبيق والمطوّر لا يجمعان الرسائل ولا الاسم ولا البريد الإلكتروني ولا الموقع ولا بيانات التحليلات ولا بيانات الإعلانات.** وتعرض صفحة App Store ملصق الخصوصية «Data Not Collected» مع ملاحظة أن Apple لم تتحقق من إجابات المطوّر. يُخزَّن سجل المحادثات على iPhone، ويوجد مفتاح الهوية Ed25519 في سلسلة مفاتيح iOS، وتبقى المستندات والسجلات على الجهاز الذي يشغّل الوكيل.',
+          '**تقول سياسة الخصوصية بتاريخ 21 مارس 2026 إن التطبيق والمطوّر لا يجمعان الرسائل ولا الاسم ولا البريد الإلكتروني ولا الموقع ولا بيانات التحليلات ولا بيانات الإعلانات.** وتعرض صفحة App Store ملصق الخصوصية «Data Not Collected» مع ملاحظة أن Apple لم تتحقق من إجابات المطوّر. بحسب السياسة، يُخزَّن سجل المحادثات على iPhone، ويوجد مفتاح الهوية Ed25519 في سلسلة مفاتيح iOS، وتبقى المستندات والسجلات على الجهاز الذي يشغّل الوكيل.',
           'يصف المشروع مكوّنًا عامًا واحدًا هو خادم إشارات يديره. بحسب السياسة فهو يتبادل بيانات إعداد WebRTC فقط (SDP وICE) ولا يسجّل ولا يخزّن بيانات بعد انتهاء الجلسة النشطة؛ وبعد الاتصال تنتقل الرسائل عبر قناة مشفّرة بين الهاتف والوكيل. وتضيف وثائق الأمان أن كل رسالة إشارات موقّعة وأن مصادقة متبادلة من أربع خطوات تجري قبل أن يقبل الوكيل أي رسالة. ولا تُستخدم الكاميرا إلا لمسح رمز QR الخاص بالاقتران.',
           'هناك تفصيلان يتجاوزان نص السياسة. يقول ملف سياسة الأمان في المشروع إن حركة المحادثة مشفّرة من طرف إلى طرف عبر قناة بيانات WebRTC باستخدام DTLS. وفي ملفات المصدر الثلاثة التي قرأتها PromptQuorum (ملف peer.py للوكيل وملفا useWebRTC.ts لتطبيقي iPhone والويب)، تذكر إعدادات WebRTC خادم STUN العام من Google وهو stun.l.google.com:19302 ولا تذكر خادم ترحيل (TURN)؛ وفي WebRTC يُستخدم خادم STUN عادةً لمعرفة عنوان الشبكة العام للجهاز. أما سياسة الخصوصية فلا تذكر سوى signal.nekoni.dev.',
         ],
@@ -1879,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni（iPhone 应用 2.0，仓库提交日期 2026 年 10 月 24 日）是一个自托管 AI 智能体，运行在你自己的电脑上，你可以从 iPhone 或浏览器与它对话。** 它免费、采用 MIT 许可证；PromptQuorum 于 2026 年 12 月 22 日读取了其来源，但未进行测试。',
+      '**Nekoni（iPhone 应用 2.0，仓库提交日期 2026 年 10 月 24 日）是一个自托管 AI 智能体，运行在你自己的电脑上，你可以从 iPhone 或浏览器与它对话。** 它免费、采用 MIT 许可证；PromptQuorum 阅读了其来源，但未进行测试。',
     quickAnswerTop: {
       zh: {
         question: 'Nekoni 会把我的对话留在自己的硬件上吗？',
@@ -1921,7 +1921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '你在家里运行一条安装命令，用手机扫描二维码，之后就能随时随地与本地模型对话、就文档提问，并安排定期运行的提示词。' },
         ],
         items: [
-          '维护情况：仓库最新一次提交的日期为 2026 年 10 月 24 日，比 PromptQuorum 于 2026 年 12 月 22 日读取早 59 天，因此不显示项目停更警告。唯一带标签的发布版本是 2026 年 3 月 27 日的 v0.1.0，iPhone 应用 2.0 的日期为 2026 年 4 月 6 日。',
+          '维护情况：仓库最新一次提交的日期为 2026 年 10 月 24 日，因此不显示项目停更警告（超过 90 天未更新才会显示）。唯一带标签的发布版本是 2026 年 3 月 27 日的 v0.1.0，iPhone 应用 2.0 的日期为 2026 年 4 月 6 日。',
           '安装：在 macOS 或 Linux（Windows 通过 WSL2）上用一条命令配置 Docker、Ollama 和约 4 GB 的模型。',
           '客户端：App Store 上的 iPhone 应用和一个浏览器应用；网站标注 Android 版“即将推出”。',
           '费用：免费，代码采用 MIT 许可证。',
@@ -2001,7 +2001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '数据流向与隐私',
         content: [
-          '**日期为 2026 年 3 月 21 日的隐私政策称，应用和开发者不收集消息、姓名、电子邮件、位置、分析数据或广告数据。** App Store 页面显示隐私标签 “Data Not Collected”，并注明 Apple 未验证开发者的回答。聊天记录保存在 iPhone 上，Ed25519 身份密钥存放在 iOS 钥匙串中，文档和日志留在运行智能体的机器上。',
+          '**日期为 2026 年 3 月 21 日的隐私政策称，应用和开发者不收集消息、姓名、电子邮件、位置、分析数据或广告数据。** App Store 页面显示隐私标签 “Data Not Collected”，并注明 Apple 未验证开发者的回答。据该政策，聊天记录保存在 iPhone 上，Ed25519 身份密钥存放在 iOS 钥匙串中，文档和日志留在运行智能体的机器上。',
           '项目称其唯一的公共组件是自己运营的信令服务器。据政策所述，它只交换 WebRTC 建立连接所需的数据（SDP 和 ICE），不记录也不保存超出当前会话的数据；连接建立后，消息经手机与智能体之间的加密通道传输。安全文档补充说，每条信令消息都带签名，智能体接受消息前会先完成四步双向认证。相机仅用于扫描配对二维码。',
           '有两点超出了政策正文。项目的安全政策文件称，聊天流量通过 WebRTC 数据通道使用 DTLS 进行端到端加密。此外，在 PromptQuorum 读取的三个源文件（智能体的 peer.py 以及 iPhone 应用和网页应用的 useWebRTC.ts）中，WebRTC 配置列出了 Google 的公共 STUN 服务器 stun.l.google.com:19302，没有中继（TURN）服务器；在 WebRTC 中，STUN 服务器通常用于获知设备的公网地址。隐私政策只提到 signal.nekoni.dev。',
         ],
@@ -2134,7 +2134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni(iPhone 앱 2.0, 저장소 커밋 2026년 10월 24일)는 내가 소유한 컴퓨터에서 실행하고 iPhone이나 브라우저로 대화하는 셀프 호스팅 AI 에이전트입니다.** 무료이며 MIT 라이선스입니다. PromptQuorum은 2026년 12월 22일에 출처를 읽었지만 사용해 보지는 않았습니다.',
+      '**Nekoni(iPhone 앱 2.0, 저장소 커밋 2026년 10월 24일)는 내가 소유한 컴퓨터에서 실행하고 iPhone이나 브라우저로 대화하는 셀프 호스팅 AI 에이전트입니다.** 무료이며 MIT 라이선스입니다. PromptQuorum은 출처를 읽었지만 사용해 보지는 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Nekoni는 내 대화를 내 하드웨어 안에만 보관합니까?',
@@ -2176,7 +2176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '집에서 설치 명령을 한 번 실행하고 휴대폰으로 QR 코드를 스캔하면, 이후 어디서든 로컬 모델과 대화하고, 문서에 대해 질문하고, 반복 실행할 프롬프트를 예약할 수 있습니다.' },
         ],
         items: [
-          '유지보수: 저장소의 최신 커밋은 2026년 10월 24일자로, PromptQuorum이 2026년 12월 22일에 읽기 59일 전입니다. 따라서 방치 프로젝트 경고는 표시하지 않습니다. 태그가 붙은 릴리스는 2026년 3월 27일의 v0.1.0뿐이며, iPhone 앱 2.0은 2026년 4월 6일자입니다.',
+          '유지보수: 저장소의 최신 커밋은 2026년 10월 24일자이므로 방치 프로젝트 경고는 표시하지 않습니다(마지막 업데이트가 90일을 넘으면 표시). 태그가 붙은 릴리스는 2026년 3월 27일의 v0.1.0뿐이며, iPhone 앱 2.0은 2026년 4월 6일자입니다.',
           '설치: macOS 또는 Linux(Windows는 WSL2 경유)에서 Docker, Ollama, 약 4GB 모델을 설정하는 명령 한 줄입니다.',
           '클라이언트: App Store의 iPhone 앱과 브라우저 앱이 있으며, Android는 “coming soon”으로 표기되어 있습니다.',
           '비용: 무료이며 코드는 MIT 라이선스입니다.',
@@ -2256,7 +2256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '데이터 흐름과 개인정보',
         content: [
-          '**2026년 3월 21일자 개인정보 처리방침에 따르면 앱과 개발자는 메시지, 이름, 이메일, 위치, 분석 데이터, 광고 데이터를 수집하지 않습니다.** App Store 정보에는 개인정보 라벨 "Data Not Collected"가 표시되며, 개발자의 응답을 Apple이 검증하지 않았다는 안내가 붙어 있습니다. 채팅 기록은 iPhone에, Ed25519 식별 키는 iOS 키체인에 저장되고, 문서와 로그는 에이전트를 실행하는 기기에 남습니다.',
+          '**2026년 3월 21일자 개인정보 처리방침에 따르면 앱과 개발자는 메시지, 이름, 이메일, 위치, 분석 데이터, 광고 데이터를 수집하지 않습니다.** App Store 정보에는 개인정보 라벨 "Data Not Collected"가 표시되며, 개발자의 응답을 Apple이 검증하지 않았다는 안내가 붙어 있습니다. 처리방침에 따르면 채팅 기록은 iPhone에, Ed25519 식별 키는 iOS 키체인에 저장되고, 문서와 로그는 에이전트를 실행하는 기기에 남습니다.',
           '프로젝트는 공개 구성 요소로 자체 운영하는 시그널링 서버 하나를 듭니다. 방침에 따르면 WebRTC 연결 설정 데이터(SDP와 ICE)만 교환하며 활성 세션 이후에는 데이터를 기록하거나 저장하지 않습니다. 연결 후 메시지는 휴대폰과 에이전트 사이의 암호화된 채널로 전달됩니다. 보안 문서는 모든 시그널링 메시지에 서명이 있고, 에이전트가 메시지를 받기 전에 4단계 상호 인증이 수행된다고 덧붙입니다. 카메라는 페어링 QR 코드를 스캔하는 데만 사용됩니다.',
           '처리방침 본문을 넘어서는 내용이 두 가지 있습니다. 프로젝트의 보안 정책 파일은 채팅 트래픽이 WebRTC 데이터 채널에서 DTLS로 종단 간 암호화된다고 밝힙니다. 또 PromptQuorum이 읽은 소스 파일 세 개(에이전트의 peer.py와 iPhone 앱 및 웹 앱의 useWebRTC.ts)의 WebRTC 설정에는 Google의 공개 STUN 서버 stun.l.google.com:19302가 적혀 있고 중계(TURN) 서버는 없습니다. WebRTC에서 STUN 서버는 보통 기기의 공개 네트워크 주소를 알아내는 데 쓰입니다. 개인정보 처리방침이 언급하는 것은 signal.nekoni.dev뿐입니다.',
         ],
@@ -2267,7 +2267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       projectActivity: {
         id: 'project-activity',
         title: '프로젝트 활동 현황',
-        content: ['**저장소의 최신 커밋은 2026년 10월 24일자로, PromptQuorum이 2026년 12월 22일에 읽기 59일 전입니다. PromptQuorum은 마지막 업데이트가 90일을 넘으면 방치 프로젝트 경고를 표시합니다.**'],
+        content: ['**저장소의 최신 커밋은 2026년 10월 24일자로, PromptQuorum이 2026년 12월 22일에 읽은 시점보다 59일 앞섭니다. PromptQuorum은 마지막 업데이트가 90일을 넘으면 방치 프로젝트 경고를 표시합니다.**'],
         items: [
           '**저장소.** 2026년 3월 21일에 생성되었고 기여자는 1명이며, 태그된 릴리스는 2026년 3월 27일의 v0.1.0 하나뿐이고 내려받을 파일은 없습니다(GitHub, 2026년 12월 22일에 읽음).',
           '**최신 커밋.** 2026년 10월 23일과 24일의 커밋은 시그널링 서버의 배포 스크립트를 수정하고, 두 Dockerfile과 package.json에 패치된 Node.js 버전을 고정합니다. 커밋 메시지는 CVE-2026-111497을 언급합니다. 기능을 추가하거나 문서를 바꾼 가장 최근 커밋은 2026년 4월 20일과 21일자입니다(Docling 문서 분석).',
