@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -126480,6 +126480,82 @@
       "clicks": 0,
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "df6442d5-2b44-4d5a-8b43-96b7cbd664be",
+    "slug": "/prompt-bites/is-balcony-solar-legal-vermont",
+    "date": "2026-12-22T18:06:41.479Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Is Balcony Solar Legal in Vermont? | Prompt Bites | PromptQuorum",
+        "new": "Is Plug-In Solar Legal in Vermont? Act 149 Rules, 1,200 W"
+      }
+    ],
+    "reason": "Full refresh batch 3: rewritten from Act 149 enacted text; title framed on plug-in solar and Vermont law queries",
+    "queries": [
+      "vermont plug in solar law",
+      "balcony solar vermont",
+      "is plug in solar legal in vermont"
+    ],
+    "baseline": {
+      "position": 9.97,
+      "impressions": 86,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24 to 2026-12-22 (90d, EN)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fe4d7388-78d2-4a71-ba37-48c7296cd6fa",
+    "slug": "/prompt-bites/is-balcony-solar-legal-vermont",
+    "date": "2026-12-22T18:06:41.630Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Yes — in effect since July 1, 2026 under S.202/H.598. 1,200W cap, UL 3700 certification explicitly required, net metering excluded. Quick answer from PromptQuorum.",
+        "new": "Vermont Act 149 (S.202) took effect July 1, 2026: 1,200 W cap per meter, smart meter needed, UL 3700 in the definition, no net metering. Quick answer."
+      }
+    ],
+    "reason": "Full refresh batch 3: meta description now names Act 149 (S.202), 1,200 W cap, smart meter, UL 3700, net metering; H.598 label removed",
+    "queries": [
+      "vermont plug in solar law",
+      "balcony solar vermont",
+      "is plug in solar legal in vermont"
+    ],
+    "baseline": {
+      "position": 9.97,
+      "impressions": 86,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24 to 2026-12-22 (90d, EN)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e59e7f6f-70cb-482b-a0ad-3f0b6ca30ae6",
+    "slug": "/power-local-llm/iimagine-desktop-review",
+    "date": "2026-12-22T19:29:59.003Z",
+    "fields": [
+      {
+        "field": "leadAnswerBlock",
+        "old": "IIMAGINE Desktop (version 0.1.2, released 31 August 2026) is an open-source desktop chat app ... treats cloud providers as optional",
+        "new": "IIMAGINE Desktop 0.1.2 (released 31 August 2026) ... GitHub shows no update since, so it may be unmaintained"
+      }
+    ],
+    "reason": "Full refresh: GitHub re-read 2026-12-22, stale-update warning (113 days), hedged unconfirmed claims, read-form dates, DE/FR titles and heroes without Test wording",
+    "queries": [
+      "iimagine"
+    ],
+    "baseline": {
+      "position": 9.54,
+      "impressions": 201,
+      "clicks": 1,
+      "ctr": 0.004975124378109453,
+      "period": "90d to 2026-12-22"
     },
     "deployedAt": null
   }
