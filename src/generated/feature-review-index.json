@@ -2099,6 +2099,16 @@
     "urlSlug": "voicetypr-review",
     "url": "/power-local-llm/voicetypr-review"
   },
+  "smartsub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "smartsub-review",
+    "url": "/power-local-llm/smartsub-review"
+  },
+  "note-companion": {
+    "cluster": "power-local-llm",
+    "urlSlug": "note-companion-review",
+    "url": "/power-local-llm/note-companion-review"
+  },
   "appflowy": {
     "cluster": "power-local-llm",
     "urlSlug": "appflowy-review",
@@ -2109,6 +2119,11 @@
     "urlSlug": "airunner-review",
     "url": "/power-local-llm/airunner-review"
   },
+  "orcah-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "orcah-studio-review",
+    "url": "/power-local-llm/orcah-studio-review"
+  },
   "affine": {
     "cluster": "power-local-llm",
     "urlSlug": "affine-review",
@@ -2118,6 +2133,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
+  },
+  "row-bot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "row-bot-review",
+    "url": "/power-local-llm/row-bot-review"
   },
   "chat2db": {
     "cluster": "power-local-llm",

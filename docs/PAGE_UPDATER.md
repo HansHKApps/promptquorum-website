@@ -350,9 +350,22 @@ When working with `pt`, it MUST be **Brazilian Portuguese** (pt-BR — você for
 **Language update rules:**
 - Model names, benchmark names, ollama commands, and VRAM numbers are language-independent — copy exactly
 - Translate updated prose sections following the **geo-translation** guide (the authoritative per-language localization spec)
-- Do NOT re-translate unchanged sections — only translate what actually changed
+- Do NOT re-translate unchanged sections — only translate what actually changed. **Two exceptions, checked across the whole locale block on every run (owner rule 2026-12-22): prices (R1/R2) and the ja/ko local example (R3), below.**
 - Update `dateModified` in all language versions
 - Regional context sections (EU/GDPR, France/CNIL, Japan/METI, China Data Security Law, Brazil/LGPD, Gulf/PDPL) may need language-specific updates — apply only where the article is fundamentally about compliance or data governance
+
+#### Localization minimum (R1-R6, owner rule 2026-12-22, HARD)
+
+Full text and the research sources: `docs/geo-translation.md` (*Currency Localization*, *Local Example for ja and ko*, *Report Lines*). Where this differs from an older line in this file, this wins. Do these in every run that touches an article, in this order:
+
+1. **Count the dollar prices in the EN block** (`grep -c '\$[0-9]'` on the block). No price → currency is `n/a` for all locales, go to step 4.
+2. **R1/R2 Currency, whole block, every cluster.** For `de`, `fr`, `es`, `ja`, `pt` and **`ko`**, read the **entire** locale block, unchanged sections included, and make every retail or hardware price a **researched local retail price** in that locale's currency (de/fr/es EUR, ja JPY, pt BRL, ko KRW) — never a converted rate. `zh`, `ar` and `en` stay USD. Vendor prices billed only in USD (SaaS plans, API prices) stay USD; if the article has only those, add it to `scripts/local-currency-allowlist.json` with a reason. If no local price can be verified, keep USD and add the canonical fallback note from `docs/geo-translation.md`, and list the product in the report.
+   - If the owner's price hold (UPDATE RULE) is on, do not research new prices: use the fallback note and list the page for the next quarterly round.
+3. **R3 Local example for `ja` and `ko`.** Adapt at least one existing example, FAQ answer or paragraph in each of the two blocks to that market (local shop, app-store price, language behaviour, local tool). No new sections or fields, no invented facts, name the source in the report; nothing verifiable → `local-example: none found`.
+4. **R5 Shop links.** Keep links on the country-routing path (`/go/<offer>`). Never hard-code a national shop in place of a routed link.
+5. **R4 Law:** unchanged. Local law goes only into compliance and data-governance articles.
+6. **Run the check:** `node scripts/validate-local-currency.mjs src/lib/<cluster>/articles/<slug>.ts --strict` must exit 0. It prints the per-locale `currency:` lines for the report. `npm run check:page-updater` runs it for every changed article. `npm run local-currency:backlog` lists the articles still open (add `--clicks <gsc-pages.csv>` to order by clicks; SEO holdout pages are skipped).
+7. **Report the R6 lines** in Step 6. A report without them is incomplete.
 
 ### Step 5.5: Structural Parity Across Languages (MANDATORY — fix, don't just flag)
 
@@ -361,7 +374,7 @@ If, at any point during the refresh, a language block is found to be missing sec
 **Rule:** When a page update reveals that DE/ES/FR/JA/ZH/PT/AR/KO blocks are missing sections (e.g. `benchmarkTable`, `methodology`, `vramGuide`, `decisionMatrix`, `softwareCompat`, `powerAndCooling`) or have fewer FAQ entries than the most complete language block, bring every active language up to parity as part of that same page update:
 
 1. Treat the fullest existing block (usually EN) as the structural source of truth for that page.
-2. For each active language missing a section, author it via the **geo-translation** guide (do not machine-translate verbatim — localize per the guide's per-language rules, e.g. pt-BR vocabulary, RTL handling for ar).
+2. For each active language missing a section, author it via the **geo-translation** guide (do not machine-translate verbatim — localize per the guide's per-language rules, e.g. pt-BR vocabulary, RTL handling for ar, local currency per R1).
 3. Bring FAQ counts up to match — if EN has 7 FAQs and DE has 4, add the missing 3 FAQ entries to DE (translated/localized, not stubbed).
 4. Re-run Step 4 (Consistency Check) and the Verification Command against every language block, not just EN, once parity is restored.
 5. Only skip a language if it is explicitly reserved/unauthored per the current active-language list in this file and `CLAUDE.md` — do not fabricate content for a language that has no content at all yet; that is a separate "author this language" task, not a parity fix.
@@ -428,6 +441,9 @@ After completing the update, output a section-by-section report:
 ## Update Report: [page-slug]
 - Risk gate: [PASS n/10 / REVIEW — HIGH items listed below / BLOCK → fixed, re-run PASS]
 - geo-translation: APPLIED — read docs/geo-translation.md this session; per-locale quality table below [or: N/A — no non-EN text authored]
+- Localization currency (R1/R2, whole block): de ok | fr ok | es fallback | ja ok | pt ok | ko ok | zh n/a | ar n/a — paste `validate-local-currency` output [allowlisted: reason]
+- Currency fallbacks: [locale — product — reason] | none
+- Localization local-example (R3): ja added | present | none found; ko added | present | none found — source for each "added"
 - GSC data reviewed: [date range], [X] queries, [Y] impressions, [Z] clicks
 - Top GSC query gaps addressed: [list queries that were missing from content]
 - Query coverage: [n] of [m] top queries at grade A before → [n'] after (`scripts/query-coverage.mjs`); fix plan: [path or N/A — no GSC data]
@@ -509,6 +525,11 @@ This report serves as the audit trail for the update and prevents the "I think I
 **Why it fails:** these phrases repeat the unverified or incorrect claim, signal editorial unreliability, and persist in JSON-LD and AI-scraped text. A reader — or an AI answer engine — encountering "an earlier version cited X" now knows both the wrong figure X and the correction; the wrong figure is in the indexed content.
 **Fix:** edit silently. Remove the old claim and write the correct claim as if it were always there. Never explain what was removed or reference what a previous version said. If the correction is material enough to warrant disclosure (factual error affecting a purchasing decision), use a separate `{ type: 'note', text: '...' }` callout stating the current correct fact without mentioning the error. See `scripts/validate-edit-history-phrases.mjs` for automated detection.
 
+### 12. Unchanged-Section Price Skip
+**Wrong:** refreshing the prices in EN, translating only the changed sentences, and leaving the old USD amounts in the unchanged sections of the de, fr, es, ja, pt and ko blocks ("do not re-translate unchanged sections").
+**Why it fails:** the 2026-12-22 count found local currency in only 14-32% of the blocks of articles that show prices in English. The reader in Tokyo or Seoul sees dollar prices that are wrong for their market, and the page reads as translated, not localized.
+**Fix:** Step 5 *Localization minimum*: the whole locale block is checked for prices on every run, and `scripts/validate-local-currency.mjs` fails the run when a locale has neither its currency nor the fallback note.
+
 ---
 
 ## Batch and Delegated Refresh Runs
@@ -527,14 +548,15 @@ A premise-check finding that saves a full refresh is a good outcome — log it i
 
 ### b. The agent brief carries the gates
 
-Every brief for a writing agent must include, in full:
+Every brief for a writing agent must include, in full (five elements):
 
 - The risk-pattern table (§Step 5.7 — Risk patterns the independent reviews actually found)
 - The translation gate reminder (`docs/geo-translation.md` must be opened and applied; `geo-translation: APPLIED` must appear in the report)
 - The freshness tier decision tree (evergreen / semi_annual / annual; workflow pages are evergreen, model/price/ranking pages are not)
 - The commit rules (see §d below)
+- The localization minimum R1-R6 (Step 5 *Localization minimum*; the brief template carries the text)
 
-Use `docs/REFRESH_BRIEF_TEMPLATE.md` as the canonical starting point for every brief. Do not send a brief that omits any of these four elements — an agent that does not receive the gates will not apply them.
+Use `docs/REFRESH_BRIEF_TEMPLATE.md` as the canonical starting point for every brief. Do not send a brief that omits any of these five elements — an agent that does not receive the gates will not apply them.
 
 ### c. Independent review (mandatory for every batch)
 
@@ -730,11 +752,11 @@ Rules:
 A run is not done until this passes. Run it before writing the report:
 
 ```bash
-npm run check:page-updater          # articles refreshed in the last 3 days
+npm run check:page-updater          # articles refreshed in the last 3 days + local-currency check on changed articles
 npm run test:article-skin           # same-DOM guard for the hub skin
 ```
 
-- Any `INCOMPLETE` line is a failed run: fix it (usually Step 4.9, `designSkin: 'hub'` in all 9 locales) and re-run. Never hand back a "done" with an open line.
+- Any `INCOMPLETE` line is a failed run: fix it (usually Step 4.9, `designSkin: 'hub'` in all 9 locales, or Step 5 *Localization minimum* for a missing local currency) and re-run. The local-currency line is the one check in `check:page-updater` that also fails the exit code. Never hand back a "done" with an open line.
 - **Every 3rd page-updater run** (count them in the update report: "Run N since last sweep") also run the full sweep: `npm run check:page-updater -- --all`. It checks `designSkin` parity (all 9 locales or none) across every article in a skin-supporting cluster.
 - **No risk-checker report, no completion:** the Update Report must contain the risk-checker skill's gate line and score for every changed article file (Step 5.7). Missing or "manual" = INCOMPLETE.
 - Put both outputs in the Update Report under "Completion check".
@@ -794,3 +816,4 @@ Add one-line entries after every batch run. If a lesson can be automated, add a 
 | 2026-11-20 | Brazil/China/US-battery pages had fresh status notes with contradicting stale body — Anti-Pattern 10 | Anti-pattern 10 documented |
 | 2026-11-20 | "an earlier version of this profile cited…" / "untraceable" phrases left in published text | validate-edit-history-phrases.mjs |
 | 2026-11-22 | local-llm-workstation-build described NVLink on RTX 4090s, quoted unmeasured 70B tok/s and concurrent-user counts, priced a used 4090 pair far below the tracked single-card price, and carried 4 diagrams, a slide deck and 9 heroes with the same wrong numbers; hand-written schema/faqSchema blocks had drifted from visible copy | Rewrote against NVIDIA/AMD/Apple/Ollama primary sources; dropped hand-written schema blocks (auto-generated from visible content), diagrams and deck; Step 4.5 now caught mislinked sibling captions ("Under $1,000" pointing at the workstation page) |
+| 2026-12-22 | Local currency present in only 14-32% of non-EN blocks that show prices in EN (ko never required); "do not re-translate unchanged sections" left old USD prices in place; no currency validator existed | R1-R6 in geo-translation.md and Step 5 *Localization minimum*; `scripts/validate-local-currency.mjs` (strict on changed files via `check:page-updater`, `--list` backlog); Anti-Pattern 12; brief template carries the rules |
