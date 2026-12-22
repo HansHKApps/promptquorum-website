@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 478 listed projects."
+          "title": "The 14 categories of the directory, covering 479 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11206,6 +11206,24 @@
       "images": []
     },
     "murmure-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "voicetypr-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
@@ -20208,8 +20226,8 @@
       ],
       "images": []
     },
-    "balcony-solar-payback-worth-it-2026": {
-      "dateModified": "2026-10-19",
+    "balcony-solar-payback-worth-it": {
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,

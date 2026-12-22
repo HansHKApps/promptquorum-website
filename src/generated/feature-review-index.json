@@ -2094,6 +2094,11 @@
     "urlSlug": "murmure-review",
     "url": "/power-local-llm/murmure-review"
   },
+  "voicetypr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voicetypr-review",
+    "url": "/power-local-llm/voicetypr-review"
+  },
   "affine": {
     "cluster": "power-local-llm",
     "urlSlug": "affine-review",

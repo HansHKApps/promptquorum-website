@@ -70,7 +70,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Cost Comparison',
         content: [
           '**Balcony solar costs a small fraction of rooftop solar upfront, because it covers far less generating capacity and needs no professional installation, permits, or structural work.** Rooftop solar costs substantially more upfront but is sized to meaningfully offset — sometimes fully offset — a home\'s total electricity use, which balcony solar was never designed to do.',
-          'For current pricing specific to your market, see the [balcony solar kit buyer\'s guide](/balcony-solar/best-balcony-solar-kits-2026) and the [payback estimator](/balcony-solar/balcony-solar-payback-worth-it-2026) — this page intentionally avoids citing specific dollar figures since rooftop quotes vary enormously by installer, region, and system size, and would date quickly.',
+          'For current pricing specific to your market, see the [balcony solar kit buyer\'s guide](/balcony-solar/best-balcony-solar-kits-2026) and the [payback estimator](/balcony-solar/balcony-solar-payback-worth-it) — this page intentionally avoids citing specific dollar figures since rooftop quotes vary enormously by installer, region, and system size, and would date quickly.',
         ],
       },
       incentives: {
@@ -217,7 +217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comparación de costos',
         content: [
           '**La solar de balcón cuesta una pequeña fracción de la solar en el tejado por adelantado, porque cubre mucha menos capacidad de generación y no necesita instalación profesional, permisos ni obra estructural.** La solar en el tejado cuesta bastante más por adelantado, pero está dimensionada para compensar de forma significativa — a veces por completo — el consumo eléctrico total de una vivienda, algo para lo que la solar de balcón nunca fue diseñada.',
-          'Para precios actuales específicos de tu mercado, consulta la [guía de compra de kits de solar de balcón](/es/balcony-solar/best-balcony-solar-kits-2026) y el [calculador de retorno de inversión](/es/balcony-solar/balcony-solar-payback-worth-it-2026) — esta página evita intencionalmente citar cifras concretas en dólares, ya que los presupuestos de solar en tejado varían enormemente según el instalador, la región y el tamaño del sistema, y quedarían desactualizados rápidamente.',
+          'Para precios actuales específicos de tu mercado, consulta la [guía de compra de kits de solar de balcón](/es/balcony-solar/best-balcony-solar-kits-2026) y el [calculador de retorno de inversión](/es/balcony-solar/balcony-solar-payback-worth-it) — esta página evita intencionalmente citar cifras concretas en dólares, ya que los presupuestos de solar en tejado varían enormemente según el instalador, la región y el tamaño del sistema, y quedarían desactualizados rápidamente.',
         ],
       },
       incentives: {
@@ -365,7 +365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comparação de custos',
         content: [
           '**A solar de varanda custa uma pequena fração da solar no telhado inicialmente, porque cobre muito menos capacidade de geração e não exige instalação profissional, licenças ou obra estrutural.** A solar no telhado custa bem mais inicialmente, mas é dimensionada para compensar de forma significativa — às vezes totalmente — o consumo elétrico total de uma casa, algo que a solar de varanda nunca foi projetada para fazer.',
-          'Para preços atuais específicos do seu mercado, consulte o [guia de compra de kits de solar de varanda](/pt/balcony-solar/best-balcony-solar-kits-2026) e a [calculadora de retorno do investimento](/pt/balcony-solar/balcony-solar-payback-worth-it-2026) — esta página evita propositalmente citar valores exatos em dólares, já que os orçamentos de solar no telhado variam muito conforme o instalador, a região e o tamanho do sistema, e ficariam desatualizados rapidamente.',
+          'Para preços atuais específicos do seu mercado, consulte o [guia de compra de kits de solar de varanda](/pt/balcony-solar/best-balcony-solar-kits-2026) e a [calculadora de retorno do investimento](/pt/balcony-solar/balcony-solar-payback-worth-it) — esta página evita propositalmente citar valores exatos em dólares, já que os orçamentos de solar no telhado variam muito conforme o instalador, a região e o tamanho do sistema, e ficariam desatualizados rapidamente.',
         ],
       },
       incentives: {
@@ -513,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'مقارنة التكلفة',
         content: [
           '**تكلف الطاقة الشمسية للشرفة جزءًا صغيرًا فقط من تكلفة الطاقة الشمسية للسطح مقدمًا، لأنها تغطي سعة توليد أقل بكثير ولا تحتاج إلى تركيب احترافي أو تصاريح أو أعمال إنشائية.** تكلف الطاقة الشمسية للسطح أكثر بكثير مقدمًا، لكنها مصممة لتعويض جزء كبير — وأحيانًا كامل — استهلاك الكهرباء في المنزل، وهو أمر لم تُصمَّم الطاقة الشمسية للشرفة له أصلاً.',
-          'للاطلاع على الأسعار الحالية الخاصة بسوقك، راجع [دليل شراء أطقم الطاقة الشمسية للشرفة](/ar/balcony-solar/best-balcony-solar-kits-2026) و[أداة حساب فترة الاسترداد](/ar/balcony-solar/balcony-solar-payback-worth-it-2026) — تتجنب هذه الصفحة عمدًا ذكر أرقام دولارية محددة لأن عروض أسعار الطاقة الشمسية للسطح تختلف بشكل كبير حسب المُركِّب والمنطقة وحجم النظام، وستصبح قديمة بسرعة.',
+          'للاطلاع على الأسعار الحالية الخاصة بسوقك، راجع [دليل شراء أطقم الطاقة الشمسية للشرفة](/ar/balcony-solar/best-balcony-solar-kits-2026) و[أداة حساب فترة الاسترداد](/ar/balcony-solar/balcony-solar-payback-worth-it) — تتجنب هذه الصفحة عمدًا ذكر أرقام دولارية محددة لأن عروض أسعار الطاقة الشمسية للسطح تختلف بشكل كبير حسب المُركِّب والمنطقة وحجم النظام، وستصبح قديمة بسرعة.',
         ],
       },
       incentives: {
@@ -662,7 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'コスト比較',
         content: [
           '**バルコニーソーラーは、発電容量がはるかに小さく、プロによる施工や許可、構造工事が不要なため、初期費用は屋根置きソーラーのごく一部で済みます。** 屋根置きソーラーは初期費用が大幅に高くなりますが、家全体の電力使用量を意味のある形で、時には完全に相殺できるようにサイズ設計されています。これはバルコニーソーラーが元々目指していない目的です。',
-          'お住まいの市場に特化した現行価格については、[バルコニーソーラーキット購入ガイド](/ja/balcony-solar/best-balcony-solar-kits-2026)と[回収期間の見積もりツール](/ja/balcony-solar/balcony-solar-payback-worth-it-2026)をご覧ください。このページでは、屋根置きの見積もりが施工業者・地域・システムサイズによって大きく異なり、すぐに古くなってしまうため、意図的に具体的な金額の記載を避けています。',
+          'お住まいの市場に特化した現行価格については、[バルコニーソーラーキット購入ガイド](/ja/balcony-solar/best-balcony-solar-kits-2026)と[回収期間の見積もりツール](/ja/balcony-solar/balcony-solar-payback-worth-it)をご覧ください。このページでは、屋根置きの見積もりが施工業者・地域・システムサイズによって大きく異なり、すぐに古くなってしまうため、意図的に具体的な金額の記載を避けています。',
         ],
       },
       incentives: {
@@ -811,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '成本比较',
         content: [
           '**阳台光伏的前期成本只是屋顶光伏的一小部分，因为它覆盖的发电容量小得多，也不需要专业安装、许可证或结构性工程。** 屋顶光伏的前期成本要高得多，但其设计规模能够有意义地抵消——有时甚至完全抵消——一个家庭的全部用电量，而这是阳台光伏从未打算实现的目标。',
-          '关于你所在市场的当前定价，请参阅[阳台光伏套件购买指南](/zh/balcony-solar/best-balcony-solar-kits-2026)和[回本估算工具](/zh/balcony-solar/balcony-solar-payback-worth-it-2026)——本页有意避免引用具体的美元数字，因为屋顶光伏报价因安装商、地区和系统规模而异，且很快就会过时。',
+          '关于你所在市场的当前定价，请参阅[阳台光伏套件购买指南](/zh/balcony-solar/best-balcony-solar-kits-2026)和[回本估算工具](/zh/balcony-solar/balcony-solar-payback-worth-it)——本页有意避免引用具体的美元数字，因为屋顶光伏报价因安装商、地区和系统规模而异，且很快就会过时。',
         ],
       },
       incentives: {
@@ -960,7 +960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comparaison des coûts',
         content: [
           '**Le solaire de balcon coûte une petite fraction du prix initial du solaire de toiture, car il couvre une capacité de production bien moindre et ne nécessite ni installation professionnelle, ni permis, ni travaux structurels.** Le solaire de toiture coûte nettement plus cher au départ mais est dimensionné pour compenser de manière significative — parfois totalement — la consommation électrique totale d\'un foyer, ce que le solaire de balcon n\'a jamais été conçu pour faire.',
-          'Pour une tarification actuelle spécifique à votre marché, consultez le [guide d\'achat de kits solaires de balcon](/fr/balcony-solar/best-balcony-solar-kits-2026) et l\'[estimateur d\'amortissement](/fr/balcony-solar/balcony-solar-payback-worth-it-2026) — cette page évite volontairement de citer des montants précis, car les devis pour le solaire de toiture varient énormément selon l\'installateur, la région et la taille du système, et deviendraient rapidement obsolètes.',
+          'Pour une tarification actuelle spécifique à votre marché, consultez le [guide d\'achat de kits solaires de balcon](/fr/balcony-solar/best-balcony-solar-kits-2026) et l\'[estimateur d\'amortissement](/fr/balcony-solar/balcony-solar-payback-worth-it) — cette page évite volontairement de citer des montants précis, car les devis pour le solaire de toiture varient énormément selon l\'installateur, la région et la taille du système, et deviendraient rapidement obsolètes.',
         ],
       },
       incentives: {
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '비용 비교',
         content: [
           '**발코니 태양광은 발전 용량이 훨씬 적고 전문 설치, 허가, 구조 작업이 필요 없기 때문에 초기 비용이 지붕 태양광의 일부에 불과합니다.** 지붕 태양광은 초기 비용이 상당히 높지만, 가구의 전체 전력 사용량을 의미 있게 — 때로는 완전히 — 상쇄하도록 설계되어 있으며, 이는 발코니 태양광이 애초에 목표로 하지 않는 부분입니다.',
-          '해당 시장에 특화된 현재 가격은 [발코니 태양광 키트 구매 가이드](/ko/balcony-solar/best-balcony-solar-kits-2026)와 [투자회수 추정 도구](/ko/balcony-solar/balcony-solar-payback-worth-it-2026)를 참고하십시오 — 지붕 태양광 견적은 설치업체, 지역, 시스템 규모에 따라 크게 달라지고 금방 오래된 정보가 되기 때문에, 이 페이지는 의도적으로 구체적인 금액을 인용하지 않습니다.',
+          '해당 시장에 특화된 현재 가격은 [발코니 태양광 키트 구매 가이드](/ko/balcony-solar/best-balcony-solar-kits-2026)와 [투자회수 추정 도구](/ko/balcony-solar/balcony-solar-payback-worth-it)를 참고하십시오 — 지붕 태양광 견적은 설치업체, 지역, 시스템 규모에 따라 크게 달라지고 금방 오래된 정보가 되기 때문에, 이 페이지는 의도적으로 구체적인 금액을 인용하지 않습니다.',
         ],
       },
       incentives: {
@@ -1258,7 +1258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Kostenvergleich',
         content: [
           '**Ein Balkonkraftwerk kostet einen Bruchteil einer Dachanlage, weil es eine viel geringere Erzeugungskapazität abdeckt und keine professionelle Installation, keine Genehmigungen und keine Strukturarbeiten erfordert.** Eine Dachanlage kostet erheblich mehr, ist aber so dimensioniert, dass sie einen großen Teil — manchmal den gesamten — Strombedarf eines Haushalts deckt, was ein Balkonkraftwerk nie leisten soll.',
-          'Aktuelle Marktpreise finden Sie im [Balkonkraftwerk-Kaufratgeber](/de/balcony-solar/best-balcony-solar-kits-2026) und im [Amortisationsrechner](/de/balcony-solar/balcony-solar-payback-worth-it-2026) — diese Seite vermeidet bewusst konkrete Eurobeträge, da Dachanlagen-Angebote je nach Anbieter, Region und Systemgröße stark variieren und schnell veralten.',
+          'Aktuelle Marktpreise finden Sie im [Balkonkraftwerk-Kaufratgeber](/de/balcony-solar/best-balcony-solar-kits-2026) und im [Amortisationsrechner](/de/balcony-solar/balcony-solar-payback-worth-it) — diese Seite vermeidet bewusst konkrete Eurobeträge, da Dachanlagen-Angebote je nach Anbieter, Region und Systemgröße stark variieren und schnell veralten.',
         ],
       },
       incentives: {
