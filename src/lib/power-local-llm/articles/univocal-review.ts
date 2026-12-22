@@ -41,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'Apple Silicon',
     ],
-    leadAnswerBlock: "**Univocal is a Mac app with no published source code that reads selected text aloud and types your dictation, and its maker says both run on your own Apple silicon Mac with nothing sent anywhere.** It costs $39 once after a 14-day free trial, with no subscription. The changelog lists version 0.3.41 from 19 December 2026 as the newest release. This review rests on the maker's public website, changelog and privacy page, read on 22 December 2026; the one first-hand session is in the linked hands-on test.",
+    leadAnswerBlock: '**Univocal is a Mac app with no published source code that reads selected text aloud and types your dictation; its maker says both run on your Apple silicon Mac.** It costs $39 once after a 14-day trial; the changelog lists version 0.3.41, dated 19 December 2026.',
     quickAnswerTop: {
       en: {
         question: 'Is Univocal a local read-aloud and dictation app?',
@@ -443,7 +443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Univocal ist eine Mac-App ohne veröffentlichten Quellcode, die markierten Text laut vorliest und Ihr Diktat tippt; laut Hersteller laufen beide Funktionen auf Ihrem eigenen Apple-silicon-Mac, ohne dass etwas irgendwohin gesendet wird.** Sie kostet nach 14 Tagen kostenloser Testphase einmalig 39 $, ohne Abo. Das Änderungsprotokoll nennt Version 0.3.41 vom 19. Dezember 2026 als neueste. Diese Rezension stützt sich auf Website, Änderungsprotokoll und Datenschutzerklärung des Herstellers, gelesen am 22. Dezember 2026; die eine Sitzung aus erster Hand steht im verlinkten Praxistest.',
+    leadAnswerBlock: '**Univocal ist eine Mac-App ohne veröffentlichten Quellcode, die markierten Text vorliest und Ihr Diktat tippt; laut Hersteller laufen beide Funktionen auf Ihrem Apple-silicon-Mac.** Sie kostet nach 14 Tagen Testphase einmalig 39 $; das Änderungsprotokoll nennt Version 0.3.41 vom 19. Dezember 2026.',
     quickAnswerTop: {
       de: {
         question: 'Ist Univocal eine lokale App zum Vorlesen und Diktieren?',
@@ -845,7 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'Apple Silicon',
     ],
-    leadAnswerBlock: "**Univocal est une application Mac dont le code source n'est pas publié et qui lit à voix haute le texte sélectionné et saisit votre dictée ; selon son éditeur, les deux fonctions s'exécutent sur votre propre Mac Apple silicon, sans rien envoyer ailleurs.** Elle coûte 39 $ en achat unique après un essai gratuit de 14 jours, sans abonnement. Le journal des modifications indique la version 0.3.41, du 19 décembre 2026, comme la plus récente. Cet avis s'appuie sur le site public de l'éditeur, son journal des modifications et sa politique de confidentialité, lus le 22 décembre 2026 ; la seule session de première main figure dans le test pratique lié.",
+    leadAnswerBlock: "**Univocal est une application Mac, sans code source publié, qui lit le texte sélectionné à voix haute et saisit votre dictée ; selon son éditeur, tout s'exécute sur votre Mac Apple silicon.** 39 $ une fois après 14 jours d'essai ; version 0.3.41 du 19 décembre 2026.",
     quickAnswerTop: {
       fr: {
         question: "Univocal est-elle une application locale de lecture à voix haute et de dictée ?",
@@ -2067,7 +2067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Univocal es una app para Mac sin código fuente publicado que lee en voz alta el texto seleccionado y escribe tu dictado, y su fabricante afirma que ambas funciones se ejecutan en tu propio Mac con Apple silicon sin enviar nada a ningún sitio.** Cuesta 39 $ de pago único tras una prueba gratuita de 14 días, sin suscripción. El registro de cambios lista la versión 0.3.41, del 19 de diciembre de 2026, como la más reciente. Esta reseña se basa en la web pública, el registro de cambios y la política de privacidad del fabricante, leídos el 22 de diciembre de 2026; la única sesión de primera mano está en la prueba práctica enlazada.',
+    leadAnswerBlock: '**Univocal es una app para Mac sin código publicado que lee en voz alta el texto seleccionado y escribe tu dictado; según su fabricante, todo corre en tu Mac con Apple silicon.** 39 $ únicos tras 14 días de prueba; versión 0.3.41 del 19 de diciembre de 2026.',
     quickAnswerTop: {
       es: {
         question: '¿Es Univocal una app local de lectura en voz alta y dictado?',
@@ -2469,7 +2469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**O Univocal é um app para Mac sem código-fonte publicado que lê em voz alta o texto selecionado e digita o seu ditado, e o fabricante afirma que os dois funcionam no seu próprio Mac com Apple silicon, sem enviar nada para lugar nenhum.** Custa US$ 39 únicos após um teste grátis de 14 dias, sem assinatura. O changelog lista a versão 0.3.41, de 19 de dezembro de 2026, como a mais recente. Esta análise se baseia no site público, no changelog e na política de privacidade do fabricante, lidos em 22 de dezembro de 2026; a única sessão prática está no teste prático vinculado.',
+    leadAnswerBlock: '**O Univocal é um app para Mac sem código-fonte publicado que lê em voz alta o texto selecionado e digita seu ditado; segundo o fabricante, tudo roda no seu Mac Apple silicon.** US$ 39 únicos após 14 dias de teste; versão 0.3.41, de 19 de dezembro de 2026.',
     quickAnswerTop: {
       pt: {
         question: 'O Univocal é um app local de leitura em voz alta e ditado?',
@@ -2871,7 +2871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Univocal تطبيق لأجهزة Mac دون شيفرة مصدرية منشورة يقرأ النص المحدد بصوت مسموع ويكتب ما تمليه، ويقول مطوّره إن الوظيفتين تعملان على جهاز Mac لديك بمعالج Apple silicon دون إرسال أي شيء إلى أي جهة.** يكلّف $39 لمرة واحدة بعد تجربة مجانية لمدة 14 يومًا، دون اشتراك. ويذكر سجل التغييرات أن أحدث إصدار هو 0.3.41 الصادر في 19 ديسمبر 2026. تعتمد هذه المراجعة على الموقع العام للمطوّر وسجل التغييرات وسياسة الخصوصية، وقد قُرئت في 22 ديسمبر 2026؛ أما الجلسة الوحيدة من التجربة المباشرة فموجودة في الاختبار العملي المرتبط.',
+    leadAnswerBlock: '**Univocal تطبيق لأجهزة Mac دون شيفرة مصدرية منشورة يقرأ النص المحدد بصوت مسموع ويكتب ما تمليه، ويقول مطوّره إن الوظيفتين تعملان على جهاز Mac لديك بمعالج Apple silicon.** يكلّف $39 لمرة واحدة بعد تجربة 14 يومًا؛ ويذكر سجل التغييرات الإصدار 0.3.41 الصادر في 19 ديسمبر 2026.',
     quickAnswerTop: {
       ar: {
         question: 'هل Univocal تطبيق محلي للقراءة الصوتية والإملاء؟',
