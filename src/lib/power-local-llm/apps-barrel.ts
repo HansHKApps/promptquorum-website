@@ -203,6 +203,7 @@ import { app as app_grist } from './apps/grist'
 import { app as app_silverbullet } from './apps/silverbullet'
 import { app as app_netron } from './apps/netron'
 import { app as app_turnstone } from './apps/turnstone'
+import { app as app_lekh_ai } from './apps/lekh-ai'
 import { app as app_docmost } from './apps/docmost'
 import { app as app_kiln } from './apps/kiln'
 import { app as app_pygpt } from './apps/pygpt'
@@ -955,6 +956,7 @@ export const localAiApps: ToolRecord[] = [
   app_silverbullet,
   app_netron,
   app_turnstone,
+  app_lekh_ai,
   app_docmost,
   app_kiln,
   app_pygpt,
