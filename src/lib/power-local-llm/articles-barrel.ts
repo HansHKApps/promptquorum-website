@@ -101,6 +101,7 @@ import { article as a_netron_review } from './articles/netron-review'
 import { article as a_turnstone_review } from './articles/turnstone-review'
 import { article as a_lekh_ai_review } from './articles/lekh-ai-review'
 import { article as a_docmost_review } from './articles/docmost-review'
+import { article as a_localdive_review } from './articles/localdive-review'
 import { article as a_dux_review } from './articles/dux-review'
 import { article as a_openflowkit_review } from './articles/openflowkit-review'
 import { article as a_kiln_review } from './articles/kiln-review'
@@ -983,6 +984,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'turnstone-review': a_turnstone_review,
   'lekh-ai-review': a_lekh_ai_review,
   'docmost-review': a_docmost_review,
+  'localdive-review': a_localdive_review,
   'dux-review': a_dux_review,
   'openflowkit-review': a_openflowkit_review,
   'kiln-review': a_kiln_review,
