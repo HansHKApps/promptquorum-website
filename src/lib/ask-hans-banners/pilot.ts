@@ -64,7 +64,7 @@ export const ASK_HANS_BANNER_GROUPS: Readonly<Record<string, AskHansBannerEntry>
   '/power-local-llm/linkwarden-review': { top: true, variant: 'A' },
   '/power-local-llm/nekoni-review': { top: true, variant: 'B' },
   '/power-local-llm/llm-studio-go-review': { top: true, variant: 'C' },
-  '/prompt-bites/local-ai-trend-2027-local-agentic-ai': { top: true, variant: 'D' },
+  '/prompt-bites/local-ai-trend-local-agentic-ai': { top: true, variant: 'D' },
   '/power-local-llm/compactifai-app-review': { top: true, variant: 'A' },
   '/prompt-engineering/prompts-to-repeatable-workflows': { top: true, variant: 'B' },
   // wave 2 (2026-12-06): 43 more groups, see the header
@@ -356,6 +356,6 @@ export const ASK_HANS_BANNER_CONTROLS: Readonly<Record<string, string>> = {
   '/power-local-llm/webbrain-review': '/power-local-llm/lexora-review',
   '/power-local-llm/atomic-review': '/power-local-llm/linkwarden-review',
   '/power-local-llm/rowboat-review': '/power-local-llm/nekoni-review',
-  '/prompt-bites/best-quantization-6gb-vram': '/prompt-bites/local-ai-trend-2027-local-agentic-ai',
+  '/prompt-bites/best-quantization-6gb-vram': '/prompt-bites/local-ai-trend-local-agentic-ai',
   '/prompt-engineering/control-the-output': '/prompt-engineering/prompts-to-repeatable-workflows',
 }

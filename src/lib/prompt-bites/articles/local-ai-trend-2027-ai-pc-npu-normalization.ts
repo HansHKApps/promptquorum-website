@@ -8,7 +8,7 @@ const SIBLING_BITES = [
   'local-ai-trend-2027-frontier-desktop-ai',
   'local-ai-trend-2027-hybrid-local-cloud-routing',
   'local-ai-trend-2027-ai-nas-home-server',
-  'local-ai-trend-2027-local-agentic-ai',
+  'local-ai-trend-local-agentic-ai',
   'local-ai-trend-2027-data-sovereignty-compliance',
   'local-ai-trend-2027-no-code-fine-tuning',
 ]
@@ -101,7 +101,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>The hardware question is settled; two questions remain open for 2027: when AI PC volume recovers, and whether popular inference tools use the NPU by default.</strong> On volume, Omdia expects PC shipments to fall 24% in Q4 2026 and 7% in 2027, IDC now expects no memory relief before the second half of 2028, and Gartner has already moved its 50% AI PC milestone to 2028, so treat any new share target as a forecast that has already changed once.',
           'On software, the signals to watch are an NPU entry appearing in Ollama\'s hardware documentation, the Hexagon backend leaving experimental status, and a popular tool choosing the NPU without manual setup. Until one of these happens, an NPU on the spec sheet does not translate into faster local chat.',
           'For buyers today the guidance is unchanged: evaluate CPU and integrated-GPU inference for the model sizes you plan to run, and prioritize RAM capacity, because IDC\'s December forecast says PC average selling prices rose 20% in the first three quarters of 2026, will be up 34.8% year on year in Q4 and rise another 15.7% in 2027, and it does not expect them to return to 2025 levels. Treat the NPU TOPS figure as a platform-certification detail.',
-          'For adjacent angles in this series, see Part 5 on [frontier desktop AI](/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) and Part 8 on [local agentic AI](/prompt-bites/local-ai-trend-2027-local-agentic-ai), both of which depend on similar hardware-vs-software timing questions.',
+          'For adjacent angles in this series, see Part 5 on [frontier desktop AI](/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) and Part 8 on [local agentic AI](/prompt-bites/local-ai-trend-local-agentic-ai), both of which depend on similar hardware-vs-software timing questions.',
         ],
       },
       faq: {
@@ -257,7 +257,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Die Hardwarefrage ist geklärt; zwei Fragen bleiben für 2027 offen: wann sich das KI-PC-Volumen erholt und ob gängige Inferenz-Tools die NPU standardmäßig nutzen.</strong> Beim Volumen erwartet Omdia einen Rückgang der PC-Auslieferungen um 24 % im 4. Quartal 2026 und um 7 % im Jahr 2027, IDC erwartet nun vor der zweiten Hälfte 2028 keine Entspannung beim Speicher, und Gartner hat seine Marke von 50 % KI-PCs bereits auf 2028 verschoben – behandeln Sie jedes neue Anteilsziel daher als Prognose, die sich schon einmal geändert hat.',
           'Bei der Software sind folgende Signale zu beobachten: ein NPU-Eintrag erscheint in Ollamas Hardware-Dokumentation, das Hexagon-Backend verlässt den experimentellen Status, und ein gängiges Tool wählt die NPU ohne manuelle Einrichtung. Solange nichts davon eintritt, führt eine NPU im Datenblatt nicht zu schnellerem lokalem Chat.',
           'Für Käufer gilt heute unverändert: Bewerten Sie die CPU- und integrierte-GPU-Inferenz für die geplanten Modellgrößen und priorisieren Sie die RAM-Kapazität, denn laut IDC-Prognose vom Dezember lagen die durchschnittlichen PC-Verkaufspreise in den ersten drei Quartalen 2026 um 20 % höher, sollen im 4. Quartal um 34,8 % über dem Vorjahr liegen und 2027 um weitere 15,7 % steigen; eine Rückkehr auf das Niveau von 2025 erwartet IDC nicht. Behandeln Sie die NPU-TOPS-Zahl als Plattform-Zertifizierungsdetail.',
-          'Für angrenzende Perspektiven dieser Serie siehe Teil 5 zu [Frontier-Desktop-KI](/de/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) und Teil 8 zu [lokaler agentischer KI](/de/prompt-bites/local-ai-trend-2027-local-agentic-ai), die beide von ähnlichen Zeitfragen zwischen Hardware und Software abhängen.',
+          'Für angrenzende Perspektiven dieser Serie siehe Teil 5 zu [Frontier-Desktop-KI](/de/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) und Teil 8 zu [lokaler agentischer KI](/de/prompt-bites/local-ai-trend-local-agentic-ai), die beide von ähnlichen Zeitfragen zwischen Hardware und Software abhängen.',
         ],
       },
       faq: {
@@ -418,7 +418,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>La question du matériel est réglée ; deux questions restent ouvertes pour 2027 : quand le volume de PC IA va se redresser, et si les outils d\'inférence courants utiliseront le NPU par défaut.</strong> Sur le volume, Omdia attend une baisse des livraisons de PC de 24 % au 4e trimestre 2026 et de 7 % en 2027, IDC n\'attend désormais aucun soulagement de la mémoire avant le second semestre 2028, et Gartner a déjà repoussé à 2028 son jalon de 50 % de PC IA : considérez donc tout nouvel objectif de part comme une prévision qui a déjà changé une fois.',
           'Côté logiciel, les signaux à surveiller sont l\'apparition d\'une entrée NPU dans la documentation matérielle d\'Ollama, la sortie du backend Hexagon du statut expérimental et un outil courant qui choisit le NPU sans réglage manuel. Tant que rien de cela n\'arrive, un NPU sur la fiche technique ne se traduit pas par un chat local plus rapide.',
           'Pour les acheteurs d\'aujourd\'hui, le conseil reste le même : évaluez l\'inférence CPU et GPU intégré pour les tailles de modèles que vous prévoyez d\'exécuter, et privilégiez la capacité de RAM, car, selon la prévision de décembre d\'IDC, les prix de vente moyens des PC ont augmenté de 20 % sur les trois premiers trimestres 2026, seront en hausse de 34,8 % sur un an au 4e trimestre et augmenteront encore de 15,7 % en 2027, sans retour attendu aux niveaux de 2025. Traitez la valeur en TOPS du NPU comme un détail de certification de plateforme.',
-          'Pour des angles connexes de cette série, voir la Partie 5 sur l\'[IA de bureau de pointe](/fr/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) et la Partie 8 sur l\'[IA agentique locale](/fr/prompt-bites/local-ai-trend-2027-local-agentic-ai), qui dépendent toutes deux de questions de calendrier similaires entre matériel et logiciel.',
+          'Pour des angles connexes de cette série, voir la Partie 5 sur l\'[IA de bureau de pointe](/fr/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) et la Partie 8 sur l\'[IA agentique locale](/fr/prompt-bites/local-ai-trend-local-agentic-ai), qui dépendent toutes deux de questions de calendrier similaires entre matériel et logiciel.',
         ],
       },
       faq: {
@@ -574,7 +574,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>ハードウェアの問いは決着しました。2027年に向けて残る問いは二つです。AI PCの出荷量がいつ回復するか、そして主流の推論ツールがNPUを標準で使うようになるかどうかです。</strong> 出荷量については、Omdiaが2026年第4四半期に24%減、2027年に7%減を予想し、IDCは現在、2028年後半より前のメモリの緩和を見込んでおらず、GartnerはAI PC 50%の目標をすでに2028年に先送りしました。新しいシェア目標は、すでに一度変わった予測として扱ってください。',
           'ソフトウェアで注目すべきシグナルは、Ollamaのハードウェア資料にNPUの項目が現れること、Hexagonバックエンドが実験的の表示を外れること、そして主流のツールが手動設定なしでNPUを選ぶことです。これらが実現するまでは、スペック表のNPUがローカルチャットの高速化につながることはありません。',
           '今日の購入検討者への指針は変わりません。実際に運用予定のモデルサイズについてCPUと統合GPUの推論性能を評価し、RAM容量を優先してください。IDCの12月の予測によると、PCの平均販売価格は2026年の第1〜第3四半期に20%上昇し、第4四半期は前年同期比34.8%高、2027年はさらに15.7%上昇し、2025年の水準には戻らない見通しだからです。NPUのTOPS値はプラットフォーム認証の詳細情報として扱ってください。',
-          'このシリーズの関連する観点については、[フロンティアデスクトップAI](/ja/prompt-bites/local-ai-trend-2027-frontier-desktop-ai)を扱う第5回、[ローカルエージェント型AI](/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai)を扱う第8回もご覧ください。どちらもハードウェアとソフトウェアの間の同様のタイミング問題に左右されます。',
+          'このシリーズの関連する観点については、[フロンティアデスクトップAI](/ja/prompt-bites/local-ai-trend-2027-frontier-desktop-ai)を扱う第5回、[ローカルエージェント型AI](/ja/prompt-bites/local-ai-trend-local-agentic-ai)を扱う第8回もご覧ください。どちらもハードウェアとソフトウェアの間の同様のタイミング問題に左右されます。',
         ],
       },
       faq: {
@@ -735,7 +735,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>硬件问题已经定论;2027年仍有两个问题悬而未决:AI PC出货量何时恢复,以及主流推理工具是否会默认使用NPU。</strong> 在出货量上,Omdia预计2026年第四季度PC出货下降24%、2027年下降7%,IDC现在预计内存在2028年下半年之前不会缓解,Gartner已把50%的AI PC里程碑推迟到2028年,因此任何新的占比目标都应视为一个已经变动过一次的预测。',
           '在软件方面,值得关注的信号是:Ollama的硬件文档中出现NPU条目,Hexagon后端摆脱实验性状态,以及某个主流工具无需手动设置就选用NPU。在这些发生之前,规格表上的NPU不会转化为更快的本地聊天。',
           '对今天的买家来说,建议没有变:根据你计划运行的模型规模评估CPU和集成GPU的推理性能,并优先考虑内存容量,因为IDC 12月的预测称,2026年前三季度PC平均售价已上涨20%,第四季度将同比上涨34.8%,2027年再上涨15.7%,且预计不会回到2025年的水平。把NPU的TOPS数值当作平台认证细节即可。',
-          '本系列的相关角度,可参阅第5篇[前沿桌面AI](/zh/prompt-bites/local-ai-trend-2027-frontier-desktop-ai)和第8篇[本地智能体AI](/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai),二者都取决于类似的硬件与软件时间线问题。',
+          '本系列的相关角度,可参阅第5篇[前沿桌面AI](/zh/prompt-bites/local-ai-trend-2027-frontier-desktop-ai)和第8篇[本地智能体AI](/zh/prompt-bites/local-ai-trend-local-agentic-ai),二者都取决于类似的硬件与软件时间线问题。',
         ],
       },
       faq: {
@@ -891,7 +891,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>La cuestión del hardware está resuelta; quedan abiertas dos preguntas para 2027: cuándo se recupera el volumen de PC con IA y si las herramientas de inferencia más usadas utilizan la NPU por defecto.</strong> En cuanto al volumen, Omdia espera una caída de los envíos de PC del 24 % en el cuarto trimestre de 2026 y del 7 % en 2027, IDC ya no espera alivio de la memoria antes del segundo semestre de 2028, y Gartner ya ha movido a 2028 su hito del 50 % de PC con IA, así que trata cualquier nuevo objetivo de cuota como una previsión que ya cambió una vez.',
           'En software, las señales que hay que vigilar son que aparezca una entrada de NPU en la documentación de hardware de Ollama, que el backend Hexagon deje el estado experimental y que una herramienta popular elija la NPU sin configuración manual. Hasta que ocurra algo de esto, una NPU en la hoja de especificaciones no se traduce en un chat local más rápido.',
           'Para quienes compran hoy, la orientación no cambia: evalúa la inferencia de CPU y GPU integrada para los tamaños de modelo que planeas ejecutar y prioriza la capacidad de RAM, porque, según la previsión de diciembre de IDC, el precio medio de venta de los PC subió un 20 % en los tres primeros trimestres de 2026, subirá un 34,8 % interanual en el cuarto y otro 15,7 % en 2027, y no se espera que vuelva a los niveles de 2025. Trata la cifra de TOPS de la NPU como un detalle de certificación de plataforma.',
-          'Para ángulos relacionados en esta serie, ver la Parte 5 sobre [IA de escritorio de vanguardia](/es/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) y la Parte 8 sobre [IA agéntica local](/es/prompt-bites/local-ai-trend-2027-local-agentic-ai), ambas dependientes de cuestiones de sincronización similares entre hardware y software.',
+          'Para ángulos relacionados en esta serie, ver la Parte 5 sobre [IA de escritorio de vanguardia](/es/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) y la Parte 8 sobre [IA agéntica local](/es/prompt-bites/local-ai-trend-local-agentic-ai), ambas dependientes de cuestiones de sincronización similares entre hardware y software.',
         ],
       },
       faq: {
@@ -1047,7 +1047,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>A questão do hardware está resolvida; duas perguntas continuam em aberto para 2027: quando o volume de PCs com IA se recupera e se as ferramentas de inferência mais usadas passam a usar a NPU por padrão.</strong> Quanto ao volume, a Omdia espera queda de 24% nos embarques de PCs no quarto trimestre de 2026 e de 7% em 2027, a IDC agora não espera alívio da memória antes do segundo semestre de 2028, e a Gartner já moveu para 2028 sua marca de 50% de PCs com IA, então trate qualquer nova meta de participação como uma previsão que já mudou uma vez.',
           'No software, os sinais a observar são uma entrada de NPU aparecer na documentação de hardware do Ollama, o backend Hexagon deixar o status experimental e uma ferramenta popular escolher a NPU sem configuração manual. Até que algo disso aconteça, uma NPU na ficha técnica não se traduz em chat local mais rápido.',
           'Para quem compra hoje, a orientação não mudou: avalie a inferência de CPU e GPU integrada para os tamanhos de modelo que você pretende rodar e priorize a capacidade de RAM, porque, segundo a previsão de dezembro da IDC, o preço médio de venda dos PCs subiu 20% nos três primeiros trimestres de 2026, deve subir 34,8% em relação ao ano anterior no quarto e mais 15,7% em 2027, sem voltar aos níveis de 2025. Trate o número de TOPS da NPU como um detalhe de certificação de plataforma.',
-          'Para ângulos relacionados nesta série, veja a Parte 5 sobre [IA de desktop de ponta](/pt/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) e a Parte 8 sobre [IA agêntica local](/pt/prompt-bites/local-ai-trend-2027-local-agentic-ai), ambas dependentes de questões de tempo semelhantes entre hardware e software.',
+          'Para ângulos relacionados nesta série, veja a Parte 5 sobre [IA de desktop de ponta](/pt/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) e a Parte 8 sobre [IA agêntica local](/pt/prompt-bites/local-ai-trend-local-agentic-ai), ambas dependentes de questões de tempo semelhantes entre hardware e software.',
         ],
       },
       faq: {
@@ -1203,7 +1203,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>مسألة الأجهزة حُسمت؛ وتبقى مسألتان مفتوحتان لعام 2027: متى يتعافى حجم أجهزة الكمبيوتر الذكية، وهل ستستخدم أدوات الاستدلال الشائعة NPU افتراضيًا.</strong> فيما يخص الحجم، تتوقع Omdia انخفاض شحنات الحواسيب 24% في الربع الرابع 2026 و7% في 2027، وتتوقع IDC الآن ألا تنفرج أزمة الذاكرة قبل النصف الثاني من 2028، وقد نقلت Gartner بالفعل محطة 50% لأجهزة الكمبيوتر الذكية إلى 2028، لذا تعامل مع أي هدف حصة جديد على أنه توقع تغيّر مرة من قبل.',
           'وفي البرمجيات، الإشارات التي ينبغي مراقبتها هي: ظهور بند NPU في وثائق عتاد Ollama، وخروج واجهة Hexagon الخلفية من الحالة التجريبية، واختيار أداة شائعة لوحدة NPU دون إعداد يدوي. وإلى أن يحدث شيء من ذلك، لن تتحول NPU الموجودة في ورقة المواصفات إلى دردشة محلية أسرع.',
           'بالنسبة لمن يشتري اليوم، لم تتغير التوصية: قيّم استدلال CPU وGPU المدمجة لأحجام النماذج التي تخطط لتشغيلها، وأعطِ الأولوية لسعة RAM، لأن توقع IDC الصادر في ديسمبر يفيد بأن متوسط أسعار بيع الحواسيب ارتفع 20% في الأرباع الثلاثة الأولى من 2026، وسيرتفع 34.8% على أساس سنوي في الربع الرابع ثم 15.7% أخرى في 2027، ولا تتوقع IDC عودته إلى مستويات 2025. وتعامل مع رقم TOPS الخاص بـ NPU على أنه تفصيل لشهادة المنصة.',
-          'بالنسبة للزوايا ذات الصلة في هذه السلسلة، راجع الجزء 5 حول [الذكاء الاصطناعي المتطور لسطح المكتب](/ar/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) والجزء 8 حول [الذكاء الاصطناعي الوكيلي المحلي](/ar/prompt-bites/local-ai-trend-2027-local-agentic-ai)، وكلاهما يعتمد على أسئلة توقيت مماثلة بين الأجهزة والبرمجيات.',
+          'بالنسبة للزوايا ذات الصلة في هذه السلسلة، راجع الجزء 5 حول [الذكاء الاصطناعي المتطور لسطح المكتب](/ar/prompt-bites/local-ai-trend-2027-frontier-desktop-ai) والجزء 8 حول [الذكاء الاصطناعي الوكيلي المحلي](/ar/prompt-bites/local-ai-trend-local-agentic-ai)، وكلاهما يعتمد على أسئلة توقيت مماثلة بين الأجهزة والبرمجيات.',
         ],
       },
       faq: {
@@ -1359,7 +1359,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>하드웨어 질문은 결론이 났고, 2027년을 향해서는 두 가지 질문이 남아 있습니다. AI PC 물량이 언제 회복되는지, 그리고 주류 추론 도구가 NPU를 기본으로 사용하게 되는지입니다.</strong> 물량 측면에서 Omdia는 PC 출하량이 2026년 4분기에 24%, 2027년에 7% 줄 것으로 예상하고, IDC는 이제 2028년 하반기 이전에는 메모리 완화를 예상하지 않으며, Gartner는 AI PC 50% 이정표를 이미 2028년으로 옮겼습니다. 따라서 새로운 점유율 목표는 이미 한 번 바뀐 전망으로 취급하십시오.',
           '소프트웨어에서 지켜볼 신호는 Ollama의 하드웨어 문서에 NPU 항목이 나타나는 것, Hexagon 백엔드가 실험적 상태를 벗어나는 것, 그리고 주류 도구가 수동 설정 없이 NPU를 선택하는 것입니다. 이런 일이 일어나기 전까지는 사양표의 NPU가 더 빠른 로컬 채팅으로 이어지지 않습니다.',
           '오늘 구매하는 분께 드리는 지침은 그대로입니다. 실제로 운영할 모델 크기에 대해 CPU와 통합 GPU 추론 성능을 평가하고 RAM 용량을 우선시하십시오. IDC의 12월 전망에 따르면 PC 평균 판매 가격은 2026년 1~3분기에 20% 올랐고, 4분기에는 전년 대비 34.8%, 2027년에는 15.7% 더 오르며, 2025년 수준으로 돌아가지 않을 것으로 보기 때문입니다. NPU의 TOPS 수치는 플랫폼 인증 세부사항으로 취급하십시오.',
-          '이 시리즈의 관련 관점으로는, [프론티어 데스크톱 AI](/ko/prompt-bites/local-ai-trend-2027-frontier-desktop-ai)를 다루는 5편과 [로컬 에이전틱 AI](/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai)을 다루는 8편을 참고하세요. 둘 다 하드웨어와 소프트웨어 간의 비슷한 타이밍 문제에 좌우됩니다.',
+          '이 시리즈의 관련 관점으로는, [프론티어 데스크톱 AI](/ko/prompt-bites/local-ai-trend-2027-frontier-desktop-ai)를 다루는 5편과 [로컬 에이전틱 AI](/ko/prompt-bites/local-ai-trend-local-agentic-ai)을 다루는 8편을 참고하세요. 둘 다 하드웨어와 소프트웨어 간의 비슷한 타이밍 문제에 좌우됩니다.',
         ],
       },
       faq: {

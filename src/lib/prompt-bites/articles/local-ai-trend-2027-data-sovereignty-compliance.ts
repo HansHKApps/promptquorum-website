@@ -9,7 +9,7 @@ const siblingBites = [
   'local-ai-trend-2027-frontier-desktop-ai',
   'local-ai-trend-2027-hybrid-local-cloud-routing',
   'local-ai-trend-2027-ai-nas-home-server',
-  'local-ai-trend-2027-local-agentic-ai',
+  'local-ai-trend-local-agentic-ai',
   'local-ai-trend-2027-no-code-fine-tuning',
 ]
 

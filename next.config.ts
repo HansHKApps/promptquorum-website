@@ -102,6 +102,17 @@ const nextConfig: NextConfig = {
         destination: '/:lang/prompt-bites/local-ai-trend-small-language-models',
         permanent: true,
       },
+      // Year dropped from the slug (2026-12-22): local-ai-trend-2027-local-agentic-ai -> local-ai-trend-local-agentic-ai (all 9 locales).
+      {
+        source: '/prompt-bites/local-ai-trend-2027-local-agentic-ai',
+        destination: '/prompt-bites/local-ai-trend-local-agentic-ai',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/prompt-bites/local-ai-trend-2027-local-agentic-ai',
+        destination: '/:lang/prompt-bites/local-ai-trend-local-agentic-ai',
+        permanent: true,
+      },
       // Year dropped from the slug (2026-12-22): balcony-solar-payback-worth-it-2026 -> balcony-solar-payback-worth-it (all 9 locales).
       {
         source: '/balcony-solar/balcony-solar-payback-worth-it-2026',

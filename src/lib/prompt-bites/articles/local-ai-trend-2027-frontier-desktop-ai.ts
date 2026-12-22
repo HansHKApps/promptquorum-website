@@ -24,7 +24,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -65,7 +65,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "**Unified memory is now the desktop AI tier, and three vendors ship it.** Apple announced the Mac Studio with M5 Max and M5 Ultra on August 25, 2026, and it shipped on September 22. The M5 Ultra offers up to 512 GB of unified memory at 1.2 TB/s and starts at $5,499 with 96 GB; the M5 Max reaches 128 GB at up to 614 GB/s from $2,499 ([Apple](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)). Apple says the 512 GB configuration is coming in late October, so it had not shipped by October 19, and we found no published price for it.",
           "NVIDIA's DGX Spark (128 GB, 273 GB/s) and AMD's Ryzen AI Max+ 395 \"Strix Halo\" mini PCs sit in the 128 GB class, and Ryzen AI Max+ 495 systems with up to 192 GB are on pre-order or shipping in batches, according to [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/). On October 2, NVIDIA raised the 128 GB DGX Spark to $6,950, about 75% above its price a year earlier, and added a 64 GB version at around $4,999 through partners ([The Register](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)).",
-          "This is Part 5 of PromptQuorum's 10-part Local AI Trends 2027 series. See also [hybrid local-cloud routing](/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [AI NAS home servers](/prompt-bites/local-ai-trend-2027-ai-nas-home-server), and [local agentic AI](/prompt-bites/local-ai-trend-2027-local-agentic-ai) for other shifts arriving alongside this one.",
+          "This is Part 5 of PromptQuorum's 10-part Local AI Trends 2027 series. See also [hybrid local-cloud routing](/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [AI NAS home servers](/prompt-bites/local-ai-trend-2027-ai-nas-home-server), and [local agentic AI](/prompt-bites/local-ai-trend-local-agentic-ai) for other shifts arriving alongside this one.",
         ],
         items: [
           "Use a unified-memory desktop workstation if you need to load quantized open-weight models of roughly 100B to 700B parameters that a 32 GB gaming GPU cannot hold, entirely offline.",
@@ -221,7 +221,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -262,7 +262,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "**Unified Memory ist inzwischen die Desktop-KI-Stufe, und drei Hersteller liefern sie.** Apple stellte den Mac Studio mit M5 Max und M5 Ultra am 25. August 2026 vor, ausgeliefert wird er seit dem 22. September. Der M5 Ultra bietet bis zu 512 GB Unified Memory bei 1,2 TB/s und startet mit 96 GB bei $5.499; der M5 Max erreicht 128 GB bei bis zu 614 GB/s ab $2.499 ([Apple](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)). Laut Apple erscheint die 512-GB-Konfiguration Ende Oktober, war also am 19. Oktober noch nicht lieferbar; einen veröffentlichten Preis dafür haben wir nicht gefunden. Alle Preise in diesem Beitrag sind US-Preise.",
           "NVIDIAs DGX Spark (128 GB, 273 GB/s) und AMDs Mini-PCs mit Ryzen AI Max+ 395 „Strix Halo“ liegen in der 128-GB-Klasse; Systeme mit Ryzen AI Max+ 495 und bis zu 192 GB sind laut [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/) vorbestellbar oder werden in Chargen ausgeliefert. Am 2. Oktober hob NVIDIA die 128-GB-DGX-Spark auf $6.950 an, rund 75 % über dem Vorjahrespreis, und ergänzte eine 64-GB-Version für etwa $4.999 über Partner ([The Register](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)).",
-          'Dies ist Teil 5 der 10-teiligen Local-AI-Trends-2027-Serie von PromptQuorum. Siehe auch [hybrides Lokal-Cloud-Routing](/de/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [KI-NAS-Heimserver](/de/prompt-bites/local-ai-trend-2027-ai-nas-home-server) und [lokale agentische KI](/de/prompt-bites/local-ai-trend-2027-local-agentic-ai) für weitere parallele Entwicklungen.',
+          'Dies ist Teil 5 der 10-teiligen Local-AI-Trends-2027-Serie von PromptQuorum. Siehe auch [hybrides Lokal-Cloud-Routing](/de/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [KI-NAS-Heimserver](/de/prompt-bites/local-ai-trend-2027-ai-nas-home-server) und [lokale agentische KI](/de/prompt-bites/local-ai-trend-local-agentic-ai) für weitere parallele Entwicklungen.',
         ],
         items: [
           "Nutzen Sie eine Desktop-Workstation mit Unified Memory, wenn Sie quantisierte offene Modelle mit etwa 100 bis 700 Mrd. Parametern laden müssen, die eine 32-GB-Gaming-GPU nicht fasst – vollständig offline.",
@@ -418,7 +418,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -459,7 +459,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "**La mémoire unifiée est désormais le niveau de bureau pour l'IA, et trois fabricants la proposent.** Apple a annoncé le Mac Studio avec M5 Max et M5 Ultra le 25 août 2026, livré depuis le 22 septembre. Le M5 Ultra offre jusqu'à 512 Go de mémoire unifiée à 1.2 To/s et démarre à 5 499 $ avec 96 Go ; le M5 Max atteint 128 Go jusqu'à 614 Go/s à partir de 2 499 $ ([Apple](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)). Selon Apple, la configuration 512 Go arrive fin octobre ; elle n'était donc pas livrée au 19 octobre, et nous n'avons trouvé aucun prix publié. Tous les prix de cet article sont des prix américains.",
           "La DGX Spark de NVIDIA (128 Go, 273 Go/s) et les mini-PC AMD Ryzen AI Max+ 395 « Strix Halo » se situent dans la classe 128 Go ; des systèmes Ryzen AI Max+ 495 jusqu'à 192 Go sont, selon [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), en précommande ou livrés par lots. Le 2 octobre, NVIDIA a porté la DGX Spark 128 Go à 6 950 $, soit environ 75 % de plus qu'un an plus tôt, et ajouté une version 64 Go autour de 4 999 $ via des partenaires ([The Register](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)).",
-          "Ceci est la partie 5 de la série en 10 parties Tendances IA locale 2027 de PromptQuorum. Voir aussi [le routage hybride local-cloud](/fr/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [les serveurs NAS domestiques IA](/fr/prompt-bites/local-ai-trend-2027-ai-nas-home-server) et [l'IA agentique locale](/fr/prompt-bites/local-ai-trend-2027-local-agentic-ai) pour d'autres évolutions parallèles.",
+          "Ceci est la partie 5 de la série en 10 parties Tendances IA locale 2027 de PromptQuorum. Voir aussi [le routage hybride local-cloud](/fr/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [les serveurs NAS domestiques IA](/fr/prompt-bites/local-ai-trend-2027-ai-nas-home-server) et [l'IA agentique locale](/fr/prompt-bites/local-ai-trend-local-agentic-ai) pour d'autres évolutions parallèles.",
         ],
         items: [
           "Utilisez une station de bureau à mémoire unifiée si vous devez charger des modèles ouverts quantifiés d'environ 100 à 700 Md de paramètres qu'un GPU gaming de 32 Go ne peut pas contenir, entièrement hors ligne.",
@@ -615,7 +615,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -656,7 +656,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "**ユニファイドメモリはデスクトップAI層となり、3社が提供しています。**Appleは2026年8月25日にM5 MaxとM5 Ultra搭載のMac Studioを発表し、9月22日に出荷されました。M5 Ultraは最大512 GBのユニファイドメモリを1.2 TB/sで備え、96 GBモデルが$5,499から、M5 Maxは最大614 GB/sで128 GBまで対応し$2,499からです([Apple](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/))。Appleによると512 GB構成は10月下旬に登場予定で、10月19日時点では未出荷であり、公表価格も確認できませんでした。本記事の価格はすべて米国価格です。",
           "NVIDIAのDGX Spark(128 GB、273 GB/s)と、AMD Ryzen AI Max+ 395「Strix Halo」搭載のミニPCは128 GBクラスに位置し、最大192 GBのRyzen AI Max+ 495搭載システムも[ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)によると予約受付中またはロット単位で出荷されています。NVIDIAは10月2日に128 GB版DGX Sparkを$6,950へ引き上げ(前年より約75%高)、パートナー経由で約$4,999の64 GB版も追加しました([The Register](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622))。",
-          'これはPromptQuorumのローカルAIトレンド2027シリーズ(全10回)の第5回です。並行して起きている他の変化については、[ハイブリッドなローカル・クラウドルーティング](/ja/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)、[AI NASホームサーバー](/ja/prompt-bites/local-ai-trend-2027-ai-nas-home-server)、[ローカルエージェント型AI](/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai)も参照してください。',
+          'これはPromptQuorumのローカルAIトレンド2027シリーズ(全10回)の第5回です。並行して起きている他の変化については、[ハイブリッドなローカル・クラウドルーティング](/ja/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)、[AI NASホームサーバー](/ja/prompt-bites/local-ai-trend-2027-ai-nas-home-server)、[ローカルエージェント型AI](/ja/prompt-bites/local-ai-trend-local-agentic-ai)も参照してください。',
         ],
         items: [
           "32 GBのゲーミングGPUには載らない、約1000億〜7000億パラメータの量子化済みオープンウェイトモデルを完全オフラインで読み込みたい場合は、ユニファイドメモリ搭載のデスクトップワークステーションを使いましょう。",
@@ -812,7 +812,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -853,7 +853,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "**统一内存如今就是桌面AI级别,而且有三家厂商在出货。**苹果于2026年8月25日发布搭载 M5 Max 和 M5 Ultra 的 Mac Studio,并于9月22日发货。M5 Ultra 最高提供512 GB统一内存,带宽1.2 TB/s,96 GB版起价$5,499;M5 Max 最高128 GB,带宽最高614 GB/s,起价$2,499([Apple](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/))。苹果表示512 GB配置将于10月下旬推出,因此截至10月19日尚未发货,我们也未找到公布的价格。本文所有价格均为美国价格。",
           "NVIDIA DGX Spark(128 GB,273 GB/s)和搭载 AMD Ryzen AI Max+ 395“Strix Halo”的迷你PC处于128 GB级别,据 [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/),最高192 GB的 Ryzen AI Max+ 495 系统处于预订或分批发货状态。10月2日,NVIDIA 将128 GB DGX Spark 涨至$6,950,比一年前高约75%,并通过合作伙伴新增了约$4,999的64 GB版本([The Register](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622))。",
-          '这是PromptQuorum"本地AI趋势2027"系列(共10部分)的第5部分。有关同期出现的其他变化,另请参阅[混合本地-云路由](/zh/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)、[AI NAS家庭服务器](/zh/prompt-bites/local-ai-trend-2027-ai-nas-home-server)和[本地代理式AI](/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai)。',
+          '这是PromptQuorum"本地AI趋势2027"系列(共10部分)的第5部分。有关同期出现的其他变化,另请参阅[混合本地-云路由](/zh/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)、[AI NAS家庭服务器](/zh/prompt-bites/local-ai-trend-2027-ai-nas-home-server)和[本地代理式AI](/zh/prompt-bites/local-ai-trend-local-agentic-ai)。',
         ],
         items: [
           "如果您需要完全离线加载约1000亿至7000亿参数、32 GB游戏显卡装不下的量化开放权重模型,请使用统一内存桌面工作站。",
@@ -1009,7 +1009,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -1050,7 +1050,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "**La memoria unificada es ahora el nivel de IA de escritorio, y tres fabricantes la ofrecen.** Apple anunció el Mac Studio con M5 Max y M5 Ultra el 25 de agosto de 2026, y se entregó el 22 de septiembre. El M5 Ultra ofrece hasta 512 GB de memoria unificada a 1.2 TB/s y parte de $5,499 con 96 GB; el M5 Max llega a 128 GB con hasta 614 GB/s desde $2,499 ([Apple](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)). Según Apple, la configuración de 512 GB llegará a finales de octubre, así que no se había entregado el 19 de octubre, y no encontramos un precio publicado. Todos los precios de este artículo son de EE. UU.; los precios en tu país pueden variar según impuestos locales.",
           "La DGX Spark de NVIDIA (128 GB, 273 GB/s) y los miniPC AMD Ryzen AI Max+ 395 «Strix Halo» se sitúan en la clase de 128 GB, y según [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), los sistemas Ryzen AI Max+ 495 de hasta 192 GB están en preventa o se envían por lotes. El 2 de octubre, NVIDIA subió la DGX Spark de 128 GB a $6,950, cerca de un 75 % más que un año antes, y añadió una versión de 64 GB por unos $4,999 a través de socios ([The Register](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)).",
-          'Esta es la parte 5 de la serie de 10 partes Tendencias de IA local 2027 de PromptQuorum. Ver también [el enrutamiento híbrido local-nube](/es/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [los servidores NAS domésticos con IA](/es/prompt-bites/local-ai-trend-2027-ai-nas-home-server) y [la IA agéntica local](/es/prompt-bites/local-ai-trend-2027-local-agentic-ai) para otros cambios que llegan en paralelo a este.',
+          'Esta es la parte 5 de la serie de 10 partes Tendencias de IA local 2027 de PromptQuorum. Ver también [el enrutamiento híbrido local-nube](/es/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [los servidores NAS domésticos con IA](/es/prompt-bites/local-ai-trend-2027-ai-nas-home-server) y [la IA agéntica local](/es/prompt-bites/local-ai-trend-local-agentic-ai) para otros cambios que llegan en paralelo a este.',
         ],
         items: [
           "Usa una estación de escritorio con memoria unificada si necesitas cargar modelos abiertos cuantizados de unos 100 a 700 mil millones de parámetros que una GPU gaming de 32 GB no puede alojar, totalmente sin conexión.",
@@ -1206,7 +1206,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -1247,7 +1247,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "**A memória unificada agora é o nível de IA para desktop, e três fabricantes a oferecem.** A Apple anunciou o Mac Studio com M5 Max e M5 Ultra em 25 de agosto de 2026, e ele passou a ser entregue em 22 de setembro. O M5 Ultra oferece até 512 GB de memória unificada a 1.2 TB/s e começa em US$ 5.499 com 96 GB; o M5 Max chega a 128 GB com até 614 GB/s a partir de US$ 2.499 ([Apple](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)). Segundo a Apple, a configuração de 512 GB chega no fim de outubro, então ainda não era entregue em 19 de outubro, e não encontramos um preço publicado. Todos os preços deste artigo são dos EUA; os preços no Brasil podem variar bastante devido a impostos de importação.",
           "A DGX Spark da NVIDIA (128 GB, 273 GB/s) e os mini PCs AMD Ryzen AI Max+ 395 \"Strix Halo\" ficam na classe de 128 GB, e sistemas Ryzen AI Max+ 495 com até 192 GB estão em pré-venda ou sendo enviados em lotes, segundo o [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/). Em 2 de outubro, a NVIDIA elevou a DGX Spark de 128 GB para US$ 6.950, cerca de 75% acima do preço de um ano antes, e acrescentou uma versão de 64 GB por cerca de US$ 4.999 por meio de parceiros ([The Register](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)).",
-          'Esta é a parte 5 da série de 10 partes Tendências de IA local 2027 da PromptQuorum. Veja também [roteamento híbrido local-nuvem](/pt/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [servidores NAS domésticos com IA](/pt/prompt-bites/local-ai-trend-2027-ai-nas-home-server) e [IA agêntica local](/pt/prompt-bites/local-ai-trend-2027-local-agentic-ai) para outras mudanças que chegam em paralelo a esta.',
+          'Esta é a parte 5 da série de 10 partes Tendências de IA local 2027 da PromptQuorum. Veja também [roteamento híbrido local-nuvem](/pt/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [servidores NAS domésticos com IA](/pt/prompt-bites/local-ai-trend-2027-ai-nas-home-server) e [IA agêntica local](/pt/prompt-bites/local-ai-trend-local-agentic-ai) para outras mudanças que chegam em paralelo a esta.',
         ],
         items: [
           "Use uma estação de trabalho desktop com memória unificada se você precisa carregar modelos abertos quantizados de cerca de 100 a 700 bilhões de parâmetros que uma placa de vídeo gamer de 32 GB não comporta, totalmente offline.",
@@ -1403,7 +1403,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -1444,7 +1444,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "**الذاكرة الموحدة هي الآن فئة الذكاء الاصطناعي المكتبي، وتقدمها ثلاث شركات.** أعلنت Apple عن Mac Studio بمعالجي M5 Max وM5 Ultra في 25 أغسطس 2026، وبدأ شحنه في 22 سبتمبر. يوفّر M5 Ultra حتى 512 GB من الذاكرة الموحدة بسرعة 1.2 TB/s ويبدأ سعره من $5,499 مع 96 GB؛ ويصل M5 Max إلى 128 GB بسرعة تصل إلى 614 GB/s بدءاً من $2,499 ([Apple](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)). وتقول Apple إن تهيئة 512 GB ستصل في أواخر أكتوبر، أي أنها لم تُشحن حتى 19 أكتوبر، ولم نجد سعراً منشوراً لها. جميع الأسعار في هذا المقال هي أسعار الولايات المتحدة، وقد تختلف الأسعار في بلدك بحسب الأسواق والرسوم.",
           "يقع جهاز NVIDIA DGX Spark (128 GB، 273 GB/s) وأجهزة AMD المصغّرة Ryzen AI Max+ 395 «Strix Halo» في فئة 128 GB، وأُفيد بأن أنظمة Ryzen AI Max+ 495 بسعة تصل إلى 192 GB متاحة للطلب المسبق أو تُشحن على دفعات، بحسب [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/). وفي 2 أكتوبر رفعت NVIDIA سعر DGX Spark بسعة 128 GB إلى $6,950، أي نحو 75% فوق سعره قبل عام، وأضافت نسخة بسعة 64 GB بنحو $4,999 عبر شركاء ([The Register](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)).",
-          'هذا هو الجزء 5 من سلسلة PromptQuorum المكوّنة من 10 أجزاء بعنوان اتجاهات الذكاء الاصطناعي المحلي 2027. راجع أيضًا [التوجيه الهجين بين المحلي والسحابي](/ar/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)، و[خوادم NAS المنزلية للذكاء الاصطناعي](/ar/prompt-bites/local-ai-trend-2027-ai-nas-home-server)، و[الذكاء الاصطناعي الوكيلي المحلي](/ar/prompt-bites/local-ai-trend-2027-local-agentic-ai) لتحولات أخرى تصل بالتوازي مع هذا التحول.',
+          'هذا هو الجزء 5 من سلسلة PromptQuorum المكوّنة من 10 أجزاء بعنوان اتجاهات الذكاء الاصطناعي المحلي 2027. راجع أيضًا [التوجيه الهجين بين المحلي والسحابي](/ar/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)، و[خوادم NAS المنزلية للذكاء الاصطناعي](/ar/prompt-bites/local-ai-trend-2027-ai-nas-home-server)، و[الذكاء الاصطناعي الوكيلي المحلي](/ar/prompt-bites/local-ai-trend-local-agentic-ai) لتحولات أخرى تصل بالتوازي مع هذا التحول.',
         ],
         items: [
           "استخدم محطة عمل مكتبية بذاكرة موحدة إذا كنت تحتاج إلى تحميل نماذج مفتوحة مكمَّمة بين 100 و700 مليار معامل تقريباً لا تتسع في بطاقة ألعاب بسعة 32 GB، وبلا اتصال بالإنترنت بالكامل.",
@@ -1600,7 +1600,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-hybrid-local-cloud-routing',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
@@ -1641,7 +1641,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "**통합 메모리가 이제 데스크톱 AI 계층이며, 세 제조사가 이를 출하합니다.** Apple은 2026년 8월 25일 M5 Max와 M5 Ultra를 탑재한 Mac Studio를 발표했고 9월 22일에 출하되었습니다. M5 Ultra는 최대 512 GB 통합 메모리를 1.2 TB/s로 제공하며 96 GB 모델이 $5,499부터 시작합니다. M5 Max는 최대 614 GB/s로 128 GB까지 지원하며 $2,499부터입니다([Apple](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)). Apple에 따르면 512 GB 구성은 10월 말에 나오므로 10월 19일 기준으로는 출하되지 않았고, 공개된 가격도 찾지 못했습니다. 이 글의 모든 가격은 미국 가격입니다.",
           "NVIDIA의 DGX Spark(128 GB, 273 GB/s)와 AMD Ryzen AI Max+ 395 \"Strix Halo\" 미니 PC는 128 GB급에 해당하며, 최대 192 GB의 Ryzen AI Max+ 495 시스템은 [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)에 따르면 예약 주문 중이거나 순차적으로 출하되고 있습니다. NVIDIA는 10월 2일 128 GB DGX Spark를 $6,950으로 인상해 1년 전보다 약 75% 높아졌고, 파트너를 통해 약 $4,999의 64 GB 버전도 추가했습니다([The Register](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)).",
-          '이 글은 PromptQuorum의 10부작 로컬 AI 트렌드 2027 시리즈의 5부입니다. 이와 함께 진행되는 다른 변화에 대해서는 [하이브리드 로컬-클라우드 라우팅](/ko/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [AI NAS 홈 서버](/ko/prompt-bites/local-ai-trend-2027-ai-nas-home-server), [로컬 에이전틱 AI](/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai)도 참고하세요.',
+          '이 글은 PromptQuorum의 10부작 로컬 AI 트렌드 2027 시리즈의 5부입니다. 이와 함께 진행되는 다른 변화에 대해서는 [하이브리드 로컬-클라우드 라우팅](/ko/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [AI NAS 홈 서버](/ko/prompt-bites/local-ai-trend-2027-ai-nas-home-server), [로컬 에이전틱 AI](/ko/prompt-bites/local-ai-trend-local-agentic-ai)도 참고하세요.',
         ],
         items: [
           "32 GB 게이밍 GPU로는 담을 수 없는 약 1,000억~7,000억 파라미터의 양자화된 오픈 웨이트 모델을 완전히 오프라인으로 불러와야 한다면 통합 메모리 데스크톱 워크스테이션을 사용하십시오.",

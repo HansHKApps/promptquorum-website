@@ -34,12 +34,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>This is Part 6 of 10 in the Local AI Trends 2027 series: hybrid local-cloud routing is moving from hand-built glue code toward packaged products — Gartner published a Market Guide for AI Gateways on 13 October 2025, and tools such as LiteLLM, OpenRouter\'s Auto Router and Ollama\'s cloud models already route requests between models and between local and cloud.</strong> Instead of every team writing its own request-size or queue-depth routing logic, a distinct market of routing-layer products and AI gateway vendors is forming — sold, priced and supported like any other infrastructure category — although a packaged product that decides per request between your own hardware and the cloud is still largely a forecast. See Part 7, <a href="/prompt-bites/local-ai-trend-2027-ai-nas-home-server">AI NAS and Home Servers</a>, and Part 8, <a href="/prompt-bites/local-ai-trend-2027-local-agentic-ai">Local Agentic AI</a>, for related infrastructure shifts in this series.',
+    leadAnswerBlock: '<strong>This is Part 6 of 10 in the Local AI Trends 2027 series: hybrid local-cloud routing is moving from hand-built glue code toward packaged products — Gartner published a Market Guide for AI Gateways on 13 October 2025, and tools such as LiteLLM, OpenRouter\'s Auto Router and Ollama\'s cloud models already route requests between models and between local and cloud.</strong> Instead of every team writing its own request-size or queue-depth routing logic, a distinct market of routing-layer products and AI gateway vendors is forming — sold, priced and supported like any other infrastructure category — although a packaged product that decides per request between your own hardware and the cloud is still largely a forecast. See Part 7, <a href="/prompt-bites/local-ai-trend-2027-ai-nas-home-server">AI NAS and Home Servers</a>, and Part 8, <a href="/prompt-bites/local-ai-trend-local-agentic-ai">Local Agentic AI</a>, for related infrastructure shifts in this series.',
     quickAnswerTop: {
       en: {
         question: 'Will hybrid local-cloud LLM routing become a packaged product category by 2027?',
@@ -151,12 +151,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Dies ist Teil 6 von 10 der Serie Local AI Trends 2027: Hybrides Lokal-Cloud-Routing wandert von selbstgebautem Glue-Code zu fertigen Produkten — Gartner hat am 13. Oktober 2025 einen Market Guide for AI Gateways veröffentlicht, und Werkzeuge wie LiteLLM, der Auto Router von OpenRouter und die Cloud-Modelle von Ollama leiten Anfragen bereits zwischen Modellen sowie zwischen lokal und Cloud weiter.</strong> Statt dass jedes Team eigene Routing-Logik nach Anfragegröße oder Warteschlangentiefe schreibt, bildet sich ein eigener Markt aus Routing-Layer-Produkten und KI-Gateway-Anbietern — verkauft, bepreist und unterstützt wie jede andere Infrastrukturkategorie —, auch wenn ein fertiges Produkt, das pro Anfrage zwischen eigener Hardware und Cloud entscheidet, noch überwiegend eine Prognose ist. Siehe Teil 7, <a href="/de/prompt-bites/local-ai-trend-2027-ai-nas-home-server">AI NAS und Heimserver</a>, und Teil 8, <a href="/de/prompt-bites/local-ai-trend-2027-local-agentic-ai">Lokale agentische KI</a>, für verwandte Infrastrukturtrends dieser Serie.',
+    leadAnswerBlock: '<strong>Dies ist Teil 6 von 10 der Serie Local AI Trends 2027: Hybrides Lokal-Cloud-Routing wandert von selbstgebautem Glue-Code zu fertigen Produkten — Gartner hat am 13. Oktober 2025 einen Market Guide for AI Gateways veröffentlicht, und Werkzeuge wie LiteLLM, der Auto Router von OpenRouter und die Cloud-Modelle von Ollama leiten Anfragen bereits zwischen Modellen sowie zwischen lokal und Cloud weiter.</strong> Statt dass jedes Team eigene Routing-Logik nach Anfragegröße oder Warteschlangentiefe schreibt, bildet sich ein eigener Markt aus Routing-Layer-Produkten und KI-Gateway-Anbietern — verkauft, bepreist und unterstützt wie jede andere Infrastrukturkategorie —, auch wenn ein fertiges Produkt, das pro Anfrage zwischen eigener Hardware und Cloud entscheidet, noch überwiegend eine Prognose ist. Siehe Teil 7, <a href="/de/prompt-bites/local-ai-trend-2027-ai-nas-home-server">AI NAS und Heimserver</a>, und Teil 8, <a href="/de/prompt-bites/local-ai-trend-local-agentic-ai">Lokale agentische KI</a>, für verwandte Infrastrukturtrends dieser Serie.',
     quickAnswerTop: {
       de: {
         question: 'Wird hybrides Lokal-Cloud-LLM-Routing bis 2027 zu einer eigenen Produktkategorie?',
@@ -268,12 +268,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Ceci est la partie 6 sur 10 de la série Tendances IA locale 2027 : le routage hybride local-cloud passe du code d\'assemblage artisanal à des produits packagés — Gartner a publié un Market Guide for AI Gateways le 13 octobre 2025, et des outils comme LiteLLM, l\'Auto Router d\'OpenRouter et les modèles cloud d\'Ollama routent déjà les requêtes entre modèles et entre local et cloud.</strong> Au lieu que chaque équipe écrive sa propre logique de routage selon la taille des requêtes ou la profondeur de file d\'attente, un marché distinct de produits de couche de routage et de fournisseurs de passerelles d\'IA se forme — vendus, tarifés et supportés comme n\'importe quelle catégorie d\'infrastructure —, même si un produit packagé qui décide à chaque requête entre votre propre matériel et le cloud reste largement une prévision. Voir la partie 7, <a href="/fr/prompt-bites/local-ai-trend-2027-ai-nas-home-server">NAS IA et serveurs domestiques</a>, et la partie 8, <a href="/fr/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agentique locale</a>, pour des évolutions d\'infrastructure connexes de cette série.',
+    leadAnswerBlock: '<strong>Ceci est la partie 6 sur 10 de la série Tendances IA locale 2027 : le routage hybride local-cloud passe du code d\'assemblage artisanal à des produits packagés — Gartner a publié un Market Guide for AI Gateways le 13 octobre 2025, et des outils comme LiteLLM, l\'Auto Router d\'OpenRouter et les modèles cloud d\'Ollama routent déjà les requêtes entre modèles et entre local et cloud.</strong> Au lieu que chaque équipe écrive sa propre logique de routage selon la taille des requêtes ou la profondeur de file d\'attente, un marché distinct de produits de couche de routage et de fournisseurs de passerelles d\'IA se forme — vendus, tarifés et supportés comme n\'importe quelle catégorie d\'infrastructure —, même si un produit packagé qui décide à chaque requête entre votre propre matériel et le cloud reste largement une prévision. Voir la partie 7, <a href="/fr/prompt-bites/local-ai-trend-2027-ai-nas-home-server">NAS IA et serveurs domestiques</a>, et la partie 8, <a href="/fr/prompt-bites/local-ai-trend-local-agentic-ai">IA agentique locale</a>, pour des évolutions d\'infrastructure connexes de cette série.',
     quickAnswerTop: {
       fr: {
         question: 'Le routage hybride local-cloud pour LLM deviendra-t-il une catégorie de produits packagés d\'ici 2027 ?',
@@ -385,12 +385,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>本稿はローカルAIトレンド2027シリーズ全10回中の第6回です。ローカルとクラウドのハイブリッドルーティングは、手作りの接続コードからパッケージ製品へ移りつつあります。Gartnerは2025年10月13日にAIゲートウェイのMarket Guideを公開しており、LiteLLM、OpenRouterのAuto Router、Ollamaのクラウドモデルなどのツールは、モデル間、そしてローカルとクラウド間でリクエストを既にルーティングしています。</strong> 各チームがリクエストサイズやキュー深度に基づく独自のルーティングロジックを書く代わりに、ルーティング層の製品とAIゲートウェイベンダーによる独立した市場が形成されつつあり、他のインフラカテゴリと同様に販売・価格設定・サポートされます。ただし、自社ハードウェアとクラウドのどちらで処理するかをリクエストごとに判断するパッケージ製品は、現時点ではまだ大部分が予測です。シリーズの関連するインフラの変化として、第7回の<a href="/ja/prompt-bites/local-ai-trend-2027-ai-nas-home-server">AI NASとホームサーバー</a>と第8回の<a href="/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai">ローカルエージェンティックAI</a>もご覧ください。',
+    leadAnswerBlock: '<strong>本稿はローカルAIトレンド2027シリーズ全10回中の第6回です。ローカルとクラウドのハイブリッドルーティングは、手作りの接続コードからパッケージ製品へ移りつつあります。Gartnerは2025年10月13日にAIゲートウェイのMarket Guideを公開しており、LiteLLM、OpenRouterのAuto Router、Ollamaのクラウドモデルなどのツールは、モデル間、そしてローカルとクラウド間でリクエストを既にルーティングしています。</strong> 各チームがリクエストサイズやキュー深度に基づく独自のルーティングロジックを書く代わりに、ルーティング層の製品とAIゲートウェイベンダーによる独立した市場が形成されつつあり、他のインフラカテゴリと同様に販売・価格設定・サポートされます。ただし、自社ハードウェアとクラウドのどちらで処理するかをリクエストごとに判断するパッケージ製品は、現時点ではまだ大部分が予測です。シリーズの関連するインフラの変化として、第7回の<a href="/ja/prompt-bites/local-ai-trend-2027-ai-nas-home-server">AI NASとホームサーバー</a>と第8回の<a href="/ja/prompt-bites/local-ai-trend-local-agentic-ai">ローカルエージェンティックAI</a>もご覧ください。',
     quickAnswerTop: {
       ja: {
         question: 'ハイブリッドなローカル・クラウドLLMルーティングは2027年までにパッケージ化された製品カテゴリになりますか？',
@@ -502,12 +502,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>本文是"2027本地AI趋势"系列共10篇中的第6篇:混合本地-云端路由正从手工编写的粘合代码转向打包的产品——Gartner于2025年10月13日发布了AI网关市场指南(Market Guide for AI Gateways),而LiteLLM、OpenRouter的Auto Router和Ollama的云端模型等工具已在模型之间以及本地与云端之间路由请求。</strong> 与其让每个团队自行编写基于请求大小或队列深度的路由逻辑,一个独立的路由层产品和AI网关供应商市场正在形成——像任何其他基础设施类别一样被销售、定价和提供支持——不过,能够针对每个请求在自有硬件与云端之间做出决定的打包产品,目前在很大程度上仍是预测。有关本系列中相关的基础设施变化,请参见第7篇<a href="/zh/prompt-bites/local-ai-trend-2027-ai-nas-home-server">AI NAS与家庭服务器</a>和第8篇<a href="/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai">本地智能体AI</a>。',
+    leadAnswerBlock: '<strong>本文是"2027本地AI趋势"系列共10篇中的第6篇:混合本地-云端路由正从手工编写的粘合代码转向打包的产品——Gartner于2025年10月13日发布了AI网关市场指南(Market Guide for AI Gateways),而LiteLLM、OpenRouter的Auto Router和Ollama的云端模型等工具已在模型之间以及本地与云端之间路由请求。</strong> 与其让每个团队自行编写基于请求大小或队列深度的路由逻辑,一个独立的路由层产品和AI网关供应商市场正在形成——像任何其他基础设施类别一样被销售、定价和提供支持——不过,能够针对每个请求在自有硬件与云端之间做出决定的打包产品,目前在很大程度上仍是预测。有关本系列中相关的基础设施变化,请参见第7篇<a href="/zh/prompt-bites/local-ai-trend-2027-ai-nas-home-server">AI NAS与家庭服务器</a>和第8篇<a href="/zh/prompt-bites/local-ai-trend-local-agentic-ai">本地智能体AI</a>。',
     quickAnswerTop: {
       zh: {
         question: '混合本地-云端LLM路由会在2027年前成为打包的产品类别吗？',
@@ -619,12 +619,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Esta es la parte 6 de 10 de la serie Tendencias de IA local 2027: el enrutamiento híbrido local-nube está pasando del código artesanal a productos empaquetados — Gartner publicó un Market Guide for AI Gateways el 13 de octubre de 2025, y herramientas como LiteLLM, el Auto Router de OpenRouter y los modelos en la nube de Ollama ya enrutan solicitudes entre modelos y entre local y nube.</strong> En lugar de que cada equipo escriba su propia lógica de enrutamiento por tamaño de solicitud o profundidad de cola, se está formando un mercado distinto de productos de capa de enrutamiento y proveedores de gateway de IA — vendidos, con precio y soporte como cualquier otra categoría de infraestructura —, aunque un producto empaquetado que decida en cada solicitud entre tu propio hardware y la nube sigue siendo en buena parte una previsión. Consulta la parte 7, <a href="/es/prompt-bites/local-ai-trend-2027-ai-nas-home-server">NAS de IA y servidores domésticos</a>, y la parte 8, <a href="/es/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agéntica local</a>, para ver cambios de infraestructura relacionados de esta serie.',
+    leadAnswerBlock: '<strong>Esta es la parte 6 de 10 de la serie Tendencias de IA local 2027: el enrutamiento híbrido local-nube está pasando del código artesanal a productos empaquetados — Gartner publicó un Market Guide for AI Gateways el 13 de octubre de 2025, y herramientas como LiteLLM, el Auto Router de OpenRouter y los modelos en la nube de Ollama ya enrutan solicitudes entre modelos y entre local y nube.</strong> En lugar de que cada equipo escriba su propia lógica de enrutamiento por tamaño de solicitud o profundidad de cola, se está formando un mercado distinto de productos de capa de enrutamiento y proveedores de gateway de IA — vendidos, con precio y soporte como cualquier otra categoría de infraestructura —, aunque un producto empaquetado que decida en cada solicitud entre tu propio hardware y la nube sigue siendo en buena parte una previsión. Consulta la parte 7, <a href="/es/prompt-bites/local-ai-trend-2027-ai-nas-home-server">NAS de IA y servidores domésticos</a>, y la parte 8, <a href="/es/prompt-bites/local-ai-trend-local-agentic-ai">IA agéntica local</a>, para ver cambios de infraestructura relacionados de esta serie.',
     quickAnswerTop: {
       es: {
         question: '¿El enrutamiento híbrido local-nube para LLM se convertirá en una categoría de producto empaquetada para 2027?',
@@ -736,12 +736,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Esta é a parte 6 de 10 da série Tendências de IA local 2027: o roteamento híbrido local-nuvem está saindo do código artesanal para produtos empacotados — a Gartner publicou um Market Guide for AI Gateways em 13 de outubro de 2025, e ferramentas como LiteLLM, o Auto Router do OpenRouter e os modelos em nuvem do Ollama já roteiam requisições entre modelos e entre local e nuvem.</strong> Em vez de cada equipe escrever sua própria lógica de roteamento por tamanho de requisição ou profundidade de fila, está se formando um mercado distinto de produtos de camada de roteamento e fornecedores de gateway de IA — vendidos, precificados e com suporte como qualquer outra categoria de infraestrutura —, embora um produto empacotado que decida a cada requisição entre o seu próprio hardware e a nuvem ainda seja em grande parte uma previsão. Veja a parte 7, <a href="/pt/prompt-bites/local-ai-trend-2027-ai-nas-home-server">NAS de IA e servidores domésticos</a>, e a parte 8, <a href="/pt/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agêntica local</a>, para mudanças de infraestrutura relacionadas nesta série.',
+    leadAnswerBlock: '<strong>Esta é a parte 6 de 10 da série Tendências de IA local 2027: o roteamento híbrido local-nuvem está saindo do código artesanal para produtos empacotados — a Gartner publicou um Market Guide for AI Gateways em 13 de outubro de 2025, e ferramentas como LiteLLM, o Auto Router do OpenRouter e os modelos em nuvem do Ollama já roteiam requisições entre modelos e entre local e nuvem.</strong> Em vez de cada equipe escrever sua própria lógica de roteamento por tamanho de requisição ou profundidade de fila, está se formando um mercado distinto de produtos de camada de roteamento e fornecedores de gateway de IA — vendidos, precificados e com suporte como qualquer outra categoria de infraestrutura —, embora um produto empacotado que decida a cada requisição entre o seu próprio hardware e a nuvem ainda seja em grande parte uma previsão. Veja a parte 7, <a href="/pt/prompt-bites/local-ai-trend-2027-ai-nas-home-server">NAS de IA e servidores domésticos</a>, e a parte 8, <a href="/pt/prompt-bites/local-ai-trend-local-agentic-ai">IA agêntica local</a>, para mudanças de infraestrutura relacionadas nesta série.',
     quickAnswerTop: {
       pt: {
         question: 'O roteamento híbrido local-nuvem para LLM vai se tornar uma categoria de produto empacotada até 2027?',
@@ -853,12 +853,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>هذا هو الجزء 6 من 10 في سلسلة اتجاهات الذكاء الاصطناعي المحلي 2027: ينتقل التوجيه الهجين بين المحلي والسحابي من شيفرة لصق مبنية يدويًا إلى منتجات جاهزة — فقد نشرت Gartner دليل السوق الخاص ببوابات الذكاء الاصطناعي (Market Guide for AI Gateways) في 13 أكتوبر 2025، وتوجّه أدوات مثل LiteLLM وAuto Router من OpenRouter ونماذج Ollama السحابية الطلبات فعلًا بين النماذج وبين المحلي والسحابي.</strong> فبدلاً من أن يكتب كل فريق منطق توجيه خاصًا به بحسب حجم الطلب أو عمق الطابور، تتشكل سوق مستقلة لمنتجات طبقة التوجيه ومزودي بوابات الذكاء الاصطناعي — تُباع وتُسعَّر وتُدعَم كأي فئة بنية تحتية أخرى — وإن كان المنتج الجاهز الذي يقرر لكل طلب بين عتادك الخاص والسحابة لا يزال في معظمه توقعًا. راجع الجزء 7، <a href="/ar/prompt-bites/local-ai-trend-2027-ai-nas-home-server">وحدات تخزين NAS للذكاء الاصطناعي والخوادم المنزلية</a>، والجزء 8، <a href="/ar/prompt-bites/local-ai-trend-2027-local-agentic-ai">الذكاء الاصطناعي العميل المحلي</a>، لمعرفة تحولات البنية التحتية ذات الصلة في هذه السلسلة.',
+    leadAnswerBlock: '<strong>هذا هو الجزء 6 من 10 في سلسلة اتجاهات الذكاء الاصطناعي المحلي 2027: ينتقل التوجيه الهجين بين المحلي والسحابي من شيفرة لصق مبنية يدويًا إلى منتجات جاهزة — فقد نشرت Gartner دليل السوق الخاص ببوابات الذكاء الاصطناعي (Market Guide for AI Gateways) في 13 أكتوبر 2025، وتوجّه أدوات مثل LiteLLM وAuto Router من OpenRouter ونماذج Ollama السحابية الطلبات فعلًا بين النماذج وبين المحلي والسحابي.</strong> فبدلاً من أن يكتب كل فريق منطق توجيه خاصًا به بحسب حجم الطلب أو عمق الطابور، تتشكل سوق مستقلة لمنتجات طبقة التوجيه ومزودي بوابات الذكاء الاصطناعي — تُباع وتُسعَّر وتُدعَم كأي فئة بنية تحتية أخرى — وإن كان المنتج الجاهز الذي يقرر لكل طلب بين عتادك الخاص والسحابة لا يزال في معظمه توقعًا. راجع الجزء 7، <a href="/ar/prompt-bites/local-ai-trend-2027-ai-nas-home-server">وحدات تخزين NAS للذكاء الاصطناعي والخوادم المنزلية</a>، والجزء 8، <a href="/ar/prompt-bites/local-ai-trend-local-agentic-ai">الذكاء الاصطناعي العميل المحلي</a>، لمعرفة تحولات البنية التحتية ذات الصلة في هذه السلسلة.',
     quickAnswerTop: {
       ar: {
         question: 'هل سيصبح التوجيه الهجين بين النماذج اللغوية المحلية والسحابية فئة منتجات جاهزة بحلول 2027؟',
@@ -970,12 +970,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'local-ai-trend-2027-private-rag',
       'local-ai-trend-2027-frontier-desktop-ai',
       'local-ai-trend-2027-ai-nas-home-server',
-      'local-ai-trend-2027-local-agentic-ai',
+      'local-ai-trend-local-agentic-ai',
       'local-ai-trend-2027-data-sovereignty-compliance',
       'local-ai-trend-2027-no-code-fine-tuning',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>이 글은 로컬 AI 트렌드 2027 시리즈 전 10부 중 6부입니다. 로컬-클라우드 하이브리드 라우팅은 수작업으로 만든 연결 코드에서 패키지 제품으로 옮겨 가고 있습니다. Gartner는 2025년 10월 13일 AI 게이트웨이 마켓 가이드(Market Guide for AI Gateways)를 발표했고, LiteLLM, OpenRouter의 Auto Router, Ollama의 클라우드 모델 같은 도구는 이미 모델 간, 그리고 로컬과 클라우드 간에 요청을 라우팅하고 있습니다.</strong> 각 팀이 요청 크기나 큐 깊이에 따른 라우팅 로직을 직접 작성하는 대신, 라우팅 계층 제품과 AI 게이트웨이 벤더로 이루어진 독립된 시장이 형성되고 있으며, 다른 인프라 카테고리와 마찬가지로 판매·가격 책정·지원이 이루어집니다. 다만 요청마다 자체 하드웨어와 클라우드 중 어디서 처리할지 결정하는 패키지 제품은 아직 대부분 예측 단계입니다. 이 시리즈의 관련 인프라 변화로 7부 <a href="/ko/prompt-bites/local-ai-trend-2027-ai-nas-home-server">AI NAS 및 홈 서버</a>와 8부 <a href="/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai">로컬 에이전틱 AI</a>도 참고하세요.',
+    leadAnswerBlock: '<strong>이 글은 로컬 AI 트렌드 2027 시리즈 전 10부 중 6부입니다. 로컬-클라우드 하이브리드 라우팅은 수작업으로 만든 연결 코드에서 패키지 제품으로 옮겨 가고 있습니다. Gartner는 2025년 10월 13일 AI 게이트웨이 마켓 가이드(Market Guide for AI Gateways)를 발표했고, LiteLLM, OpenRouter의 Auto Router, Ollama의 클라우드 모델 같은 도구는 이미 모델 간, 그리고 로컬과 클라우드 간에 요청을 라우팅하고 있습니다.</strong> 각 팀이 요청 크기나 큐 깊이에 따른 라우팅 로직을 직접 작성하는 대신, 라우팅 계층 제품과 AI 게이트웨이 벤더로 이루어진 독립된 시장이 형성되고 있으며, 다른 인프라 카테고리와 마찬가지로 판매·가격 책정·지원이 이루어집니다. 다만 요청마다 자체 하드웨어와 클라우드 중 어디서 처리할지 결정하는 패키지 제품은 아직 대부분 예측 단계입니다. 이 시리즈의 관련 인프라 변화로 7부 <a href="/ko/prompt-bites/local-ai-trend-2027-ai-nas-home-server">AI NAS 및 홈 서버</a>와 8부 <a href="/ko/prompt-bites/local-ai-trend-local-agentic-ai">로컬 에이전틱 AI</a>도 참고하세요.',
     quickAnswerTop: {
       ko: {
         question: '하이브리드 로컬-클라우드 LLM 라우팅이 2027년까지 패키지화된 제품 카테고리가 될까요?',

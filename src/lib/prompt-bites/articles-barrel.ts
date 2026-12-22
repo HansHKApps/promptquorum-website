@@ -138,7 +138,7 @@ import { article as localAiTrend2027PrivateRag } from './articles/local-ai-trend
 import { article as localAiTrend2027FrontierDesktopAi } from './articles/local-ai-trend-2027-frontier-desktop-ai'
 import { article as localAiTrend2027HybridLocalCloudRouting } from './articles/local-ai-trend-2027-hybrid-local-cloud-routing'
 import { article as localAiTrend2027AiNasHomeServer } from './articles/local-ai-trend-2027-ai-nas-home-server'
-import { article as localAiTrend2027LocalAgenticAi } from './articles/local-ai-trend-2027-local-agentic-ai'
+import { article as localAiTrend2027LocalAgenticAi } from './articles/local-ai-trend-local-agentic-ai'
 import { article as localAiTrend2027DataSovereigntyCompliance } from './articles/local-ai-trend-2027-data-sovereignty-compliance'
 import { article as localAiTrend2027NoCodeFineTuning } from './articles/local-ai-trend-2027-no-code-fine-tuning'
 
