@@ -1103,6 +1103,7 @@ const HUB_THEMES: Array<{
       'halo-review',
       'sentient-os-review',
       'turnstone-review',
+      'local-by-base-compute-review',
       'rowboat-review',
       'locul-review',
       'metagpt-review',

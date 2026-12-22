@@ -2179,6 +2179,11 @@
     "urlSlug": "lekh-ai-review",
     "url": "/power-local-llm/lekh-ai-review"
   },
+  "local-by-base-compute": {
+    "cluster": "power-local-llm",
+    "urlSlug": "local-by-base-compute-review",
+    "url": "/power-local-llm/local-by-base-compute-review"
+  },
   "docmost": {
     "cluster": "power-local-llm",
     "urlSlug": "docmost-review",
