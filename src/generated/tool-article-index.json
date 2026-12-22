@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 454,
+    "totalCount": 455,
     "capped": true
   },
   "llama.cpp": {
@@ -18323,6 +18323,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "5ire": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "5ire-review",
+        "title": "5ire Review: Desktop AI Assistant and MCP Client With a Local Knowledge Base",
+        "url": "/power-local-llm/5ire-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Kangaroo": {

@@ -2159,6 +2159,11 @@
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
   },
+  "5ire": {
+    "cluster": "power-local-llm",
+    "urlSlug": "5ire-review",
+    "url": "/power-local-llm/5ire-review"
+  },
   "kangaroo": {
     "cluster": "power-local-llm",
     "urlSlug": "kangaroo-review",
