@@ -14,6 +14,7 @@ import { article as a_bobe_review } from './articles/bobe-review'
 import { article as a_osaurus_ai_review } from './articles/osaurus-ai-review'
 import { article as a_hanoki_review } from './articles/hanoki-review'
 import { article as a_voxa_review } from './articles/voxa-review'
+import { article as a_voxtmini_review } from './articles/voxtmini-review'
 import { article as a_jarvis_mac_review } from './articles/jarvis-mac-review'
 import { article as a_locally_ai_review } from './articles/locally-ai-review'
 import { article as a_arbiter_local_ai_chat_review } from './articles/arbiter-local-ai-chat-review'
@@ -84,6 +85,7 @@ import { article as a_docsgpt_review } from './articles/docsgpt-review'
 import { article as a_notely_voice_review } from './articles/notely-voice-review'
 import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_macparakeet_review } from './articles/macparakeet-review'
+import { article as a_dicta_actnow_review } from './articles/dicta-actnow-review'
 import { article as a_murmure_review } from './articles/murmure-review'
 import { article as a_voicetypr_review } from './articles/voicetypr-review'
 import { article as a_smart_second_brain_review } from './articles/smart-second-brain-review'
@@ -841,6 +843,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'osaurus-ai-review':                             a_osaurus_ai_review,
   'hanoki-review':                                 a_hanoki_review,
   'voxa-review':                                   a_voxa_review,
+  'voxtmini-review':                               a_voxtmini_review,
   'jarvis-mac-review':                             a_jarvis_mac_review,
   'locally-ai-review':                             a_locally_ai_review,
   'arbiter-local-ai-chat-review':                  a_arbiter_local_ai_chat_review,
@@ -983,6 +986,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'notely-voice-review': a_notely_voice_review,
   'voiceink-review': a_voiceink_review,
   'macparakeet-review': a_macparakeet_review,
+  'dicta-actnow-review': a_dicta_actnow_review,
   'murmure-review': a_murmure_review,
   'voicetypr-review': a_voicetypr_review,
   'smart-second-brain-review': a_smart_second_brain_review,

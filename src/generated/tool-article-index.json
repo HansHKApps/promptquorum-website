@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 468,
+    "totalCount": 469,
     "capped": true
   },
   "llama.cpp": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 225,
+    "totalCount": 226,
     "capped": true
   },
   "Atomic Chat": {
@@ -2077,6 +2077,28 @@
       }
     ],
     "totalCount": 7,
+    "capped": false
+  },
+  "VoxtMini": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "voxtmini-review",
+        "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
+        "url": "/power-local-llm/voxtmini-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Jarvis": {
@@ -5635,6 +5657,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dicta-actnow-review",
+        "title": "Dicta (ActNow) Review: Mac Meeting Notes With On-Device Models",
+        "url": "/power-local-llm/dicta-actnow-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kelivo-review",
         "title": "Kelivo Review: Open-Source LLM Chat Client for iPhone, Android and Desktop",
         "url": "/power-local-llm/kelivo-review",
@@ -5656,17 +5686,9 @@
         "url": "/power-local-llm/local-operator-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "localbrief-review",
-        "title": "LocalBrief Review: Offline AI Meeting Recorder for iPhone and Mac with On-Device Transcription and Briefs",
-        "url": "/power-local-llm/localbrief-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 257,
+    "totalCount": 259,
     "capped": true
   },
   "Piper TTS": {
@@ -18066,6 +18088,28 @@
         "slug": "macparakeet-review",
         "title": "MacParakeet Review: Free Mac Dictation and Meeting Recorder",
         "url": "/power-local-llm/macparakeet-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Dicta (ActNow)": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dicta-actnow-review",
+        "title": "Dicta (ActNow) Review: Mac Meeting Notes With On-Device Models",
+        "url": "/power-local-llm/dicta-actnow-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       },
