@@ -1696,7 +1696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'OpenDataLoader PDF 是什么？',
         content: [
           '**OpenDataLoader PDF 把 PDF 转换为面向 AI 的数据：用于分块的 Markdown、用于标注来源的带边界框 JSON、HTML，或带注释的 PDF。** 它能识别标题、表格、列表和阅读顺序，JSON 中保留标题层级、字体以及每个元素的位置。它以库的形式提供，带有 Python、Node.js 和 Java SDK 以及一个命令行工具。',
-          '开发方是 GitHub 组织 opendataloader-project，网站页脚写着“© 2026 OpenDataLoader”。主页称无障碍方面的工作是与 Hancom 以及 Dual Lab（主页称其为 veraPDF 的开发者之一）一起完成的；它并没有说解析器由 Hancom 制作。资料没有说明由哪个法律实体维护该项目。另一款企业产品 Hancom Data Loader README 标注为“Coming Soon”，不属于开源核心。',
+          '开发方是 GitHub 组织 opendataloader-project，网站页脚写着“© 2026 OpenDataLoader”。主页称无障碍方面的工作是与 Hancom 以及 Dual Lab（主页称其为 veraPDF 的开发者之一）一起完成的；它并没有说解析器由 Hancom 制作。资料没有说明由哪个法律实体维护该项目。另一款企业产品 Hancom Data Loader 在 README 中标注为“Coming Soon”，不属于开源核心。',
           '自 2.6.0 版起，无障碍自动标记不再属于这个软件包：根据发布说明，带标签 PDF 的输出已移到独立项目 [OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure)，该项目采用 Apache 2.0 许可，其 README 称由 Hancom 与 Dual Lab 共同开发。核心部分的 README 没有提到任何公司；2026 年 3 月 12 日的韩国媒体报道（[Byline Network](https://byline.network/2026/03/12-553/)、[Money Today](https://www.mt.co.kr/stock/2026/03/12/2026031210029674766)）称 Hancom 是 OpenDataLoader PDF 2.0 的发布方，本评测将其视为媒体报道，而非项目自己的声明。',
         ],
       },
