@@ -59,6 +59,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kiln-review",
+        "title": "Kiln Review: Free AI Workbench for Evals, Synthetic Data and Fine-Tuning",
+        "url": "/power-local-llm/kiln-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "langchain-review",
         "title": "LangChain Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/langchain-review",
@@ -70,14 +78,6 @@
         "slug": "linkwarden-review",
         "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
         "url": "/power-local-llm/linkwarden-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "orcah-studio-review",
-        "title": "Orcah Studio Review (formerly Edit Mind): Local Video Search for Mac and Docker",
-        "url": "/power-local-llm/orcah-studio-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
@@ -108,6 +108,14 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kiln-review",
+        "title": "Kiln Review: Free AI Workbench for Evals, Synthetic Data and Fine-Tuning",
+        "url": "/power-local-llm/kiln-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       },
@@ -158,17 +166,9 @@
         "url": "/local-llms/local-ai-engines-compared",
         "dateModified": "2026-12-19",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "chaterminal-review",
-        "title": "Mobile LM Server Review: Android App for Local Models and a Phone-Hosted API",
-        "url": "/power-local-llm/chaterminal-review",
-        "dateModified": "2026-12-19",
-        "tier": "about"
       }
     ],
-    "totalCount": 228,
+    "totalCount": 229,
     "capped": true
   },
   "vLLM": {
@@ -186,6 +186,14 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kiln-review",
+        "title": "Kiln Review: Free AI Workbench for Evals, Synthetic Data and Fine-Tuning",
+        "url": "/power-local-llm/kiln-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       },
@@ -244,17 +252,9 @@
         "url": "/power-local-llm/llama-cpp-explained",
         "dateModified": "2026-12-18",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "marker-review",
-        "title": "Marker Review: PDF-to-Markdown Converter with OCR and Table Extraction",
-        "url": "/power-local-llm/marker-review",
-        "dateModified": "2026-12-18",
-        "tier": "about"
       }
     ],
-    "totalCount": 125,
+    "totalCount": 126,
     "capped": true
   },
   "LocalAI": {
@@ -8984,7 +8984,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 35,
+    "totalCount": 36,
     "capped": true
   },
   "MaxKB": {
@@ -18427,6 +18427,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Kiln": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kiln-review",
+        "title": "Kiln Review: Free AI Workbench for Evals, Synthetic Data and Fine-Tuning",
+        "url": "/power-local-llm/kiln-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "PyGPT": {
