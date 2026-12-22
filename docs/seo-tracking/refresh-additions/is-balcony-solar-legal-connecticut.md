@@ -1,0 +1,2111 @@
+
+## 2026-12-22 (vs origin/main)
+- CT Balcony Solar: Legal in Connecticut? | Prompt Bites
+- CT balcony solar law: Public Act 26-127 (HB 5340) exempts plug-in solar up to 1,200 W from utility interconnection deals since Oct 2026. Not legal advice.
+- **Connecticut (CT) Public Act 26-127 (HB 5340), in effect since October 1, 2026, exempts plug-in solar devices of up to 1,200 W from utility interconnection agreements if they meet its conditions: UL certification, UL 1741, one device per meter and code compliance.**
+- Conditionally. According to Public Act 26-127, signed on June 4, 2026 per the legislature\'s bill history, Section 9 has applied since October 1, 2026 and exempts qualifying plug-in solar devices from utility interconnection agreements. Building and fire codes and local rules still apply. Not legal 
+- Up to 1,200 W through a standard 120 V outlet, one device per meter
+- Conditions in the Act: UL or equivalent lab certification, UL 1741, a feature that stops backfeed during an outage, a consumer warning about excess generation
+- The utility may not require approval, fees or extra equipment; state building and fire codes and local ordinances still apply
+- The Act has no HOA or landlord provision, so check your lease or HOA rules
+- The Connecticut General Assembly\'s bill history lists HB 5340 (Public Act 26-127) as signed by the Governor on June 4, 2026; its plug-in solar section, Section 9, took effect on October 1, 2026.
+- A qualifying device is not permanently affixed, delivers up to 1,200 W, is designed for a standard 120 V outlet behind the meter, is certified by UL or an equivalent lab to UL 1741, and cannot energize the building during an outage; only one such device per meter is exempt.
+- The Act names UL 1741, not UL 3700. Press reports disagree on whether component-level certification is enough, and PromptQuorum found no update to the state building and fire codes for these devices when it searched on December 22, 2026.
+- The Act contains no HOA or landlord provision and sets no payment for exported power; its required consumer warning says excess generation can be charged as usage.
+- Is Balcony or Plug-In Solar Legal in Connecticut (CT)? What Section 9 Requires
+- <strong>According to Section 9 of Connecticut Public Act 26-127 (text read on December 22, 2026), a "portable solar generation device" is a solar photovoltaic device that is not permanently affixed to a structure, has a maximum output of 1,200 watts and is designed to connect through a standard 120-
+- A device that meets these conditions is exempt from interconnection-agreement requirements set by the Public Utilities Regulatory Authority, provided no more than one such device is used behind a meter. The electric utility may not require approval, charge a fee (beyond charges from the device\'s ow
+- The Act has no HOA or landlord provision, so a lease or HOA rule can still limit where you mount a panel. This page is general information, not legal advice; read the Act and ask your utility and local building official.
+- Plug-in section effective
+- October 1, 2026 (Section 9)
+- 1,200 W, standard 120 V outlet
+- UL or equivalent lab; UL 1741
+- Building, fire codes, local rules apply
+- Warning: may be billed as usage
+- Can You Buy a Compliant Plug-In Kit in Connecticut Yet?
+- <strong>The Act requires UL or equivalent-lab certification and UL 1741 and does not name UL 3700; whether a kit built from separately certified parts meets that wording is disputed in press coverage.</strong> CT Mirror (October 22, 2026) quoted a nonprofit seller saying component-level certificatio
+- EcoFlow\'s US product page (read on December 22, 2026) lists the STREAM Ultra at USD 1,499 (regular price USD 1,599) with several bundles shown as sold out, and says the product may currently be installed as plug-in solar in Utah, Maryland, Connecticut and Colorado. That is the vendor\'s own stateme
+- Savings depend on how much output you use at home. The EIA Electric Power Monthly (Table 5.6.A) lists an average Connecticut residential price of 25.26 cents per kWh for October 2026 (preliminary), so each 100 kWh used at home displaces about $25 of purchases at that average price. Under the Act\'s 
+- <strong>Ready to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary 
+- What Is Still Unsettled for Connecticut Plug-In Solar?
+- <strong>When PromptQuorum searched on December 22, 2026, it found no updated Connecticut building or fire code for plug-in devices and no 2027-session bill to amend Section 9.</strong> CT Mirror reported on October 22, 2026 that the state Department of Administrative Services gave no timeline for co
+- According to the same report, an Eversource spokeswoman said the utility wants only approved equipment, with safety protections built in, connected to its grid. No Eversource or United Illuminating page about plug-in devices turned up in PromptQuorum\'s search. Whether a given setup is lawful depend
+- Is plug-in solar legal in Connecticut (CT) right now?
+- According to Public Act 26-127, Section 9 has applied since October 1, 2026 and exempts qualifying devices (up to 1,200 W, UL-certified, one per meter) from utility interconnection agreements; building and fire codes and local rules still apply. Press reports describe confusion over certification an
+- Is a UL 3700 certificate required in Connecticut?
+- The Act (text read on December 22, 2026) names UL or an equivalent nationally recognized lab and UL 1741, and does not mention UL 3700. Press reports disagree on whether component-level certification is enough, so check the certificate of any kit you plan to buy.
+- Do I have to tell my utility about a plug-in solar device in Connecticut?
+- The Act says the utility may not require approval, fees or extra equipment for a qualifying device and sets no notification requirement. The device must still carry the consumer warning about excess generation. If in doubt, ask your utility.
+- Can my HOA or landlord in Connecticut ban balcony solar?
+- The Act has no HOA or landlord provision, so a lease or HOA rule may still restrict it; check yours. For how Colorado handles this, see the <a href="/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Colorado balcony solar page</a>.
+- Can I sell excess power back to the grid in Connecticut?
+- The Act sets no payment for exported power. Its required warning says excess generation will be charged as usage unless the customer\'s meter allows net metering, and CT Mirror reports that older meters may not register exported power correctly. Ask your utility about your meter.
+- Why is Connecticut\'s plug-in solar rule part of a bigger bill?
+- Public Act 26-127, titled "An Act Concerning Renewable Power Generation", also directs the utility regulator to develop successor solar programs, orders a study of solar leasing and sales protections and sets up an agrivoltaics program; Section 9 is its plug-in section.
+- [Connecticut General Assembly: HB 5340 bill status, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — title, bill history and signing entry, read on December 22, 2026
+- [Public Act 26-127, enrolled text (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — Sections 9 and 10, effective October 1, 2026, read on December 22, 2026
+- [Governor Lamont: press release, July 15, 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — announces the signed act
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, October 22, 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — code status, certification dispute, utility comments
+- [pv magazine USA: Hoymiles system-level UL 3700 certification, December 17, 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — company-reported certification by CSA Group
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Connecticut residential average price, October 2026 (preliminary)
+- [EcoFlow US: STREAM Ultra product page](https://us.ecoflow.com/products/stream-ultra) — price and vendor statement on permitted states, read on December 22, 2026
+- Balkonsolar in Connecticut: Ist es legal? | Prompt Bites
+- Connecticuts Public Act 26-127 (HB 5340) befreit Steckersolar bis 1.200 W seit 1. Oktober 2026 von Netzanschlussvereinbarungen. Keine Rechtsberatung.
+- **Connecticuts Public Act 26-127 (HB 5340), seit dem 1. Oktober 2026 in Kraft, befreit Steckersolar-Geräte bis 1.200 W von Netzanschlussvereinbarungen, wenn sie die Bedingungen des Gesetzes erfüllen: UL-Zertifizierung, UL 1741, ein Gerät pro Zähler und Einhaltung der Bauvorschriften.**
+- Bedingt. Laut Public Act 26-127, nach dem Gesetzgebungsverlauf am 4. Juni 2026 unterzeichnet, gilt Abschnitt 9 seit dem 1. Oktober 2026 und befreit qualifizierte Steckersolar-Geräte von Netzanschlussvereinbarungen. Bau- und Brandschutzvorschriften sowie örtliche Regeln gelten weiter. Keine Rechtsber
+- Bis 1.200 W an einer normalen 120-V-Steckdose, ein Gerät pro Zähler
+- Bedingungen des Gesetzes: UL- oder gleichwertige Laborzertifizierung, UL 1741, eine Funktion gegen Rückspeisung bei Stromausfall, ein Verbraucherhinweis zu überschüssigem Strom
+- Der Versorger darf keine Genehmigung, Gebühren oder Zusatzgeräte verlangen; Bau- und Brandschutzvorschriften des Staates und örtliche Regeln gelten weiter
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, prüfen Sie also Mietvertrag oder HOA-Regeln
+- Der Gesetzgebungsverlauf der Connecticut General Assembly führt HB 5340 (Public Act 26-127) als am 4. Juni 2026 vom Gouverneur unterzeichnet; der Steckersolar-Abschnitt, Abschnitt 9, ist am 1. Oktober 2026 in Kraft getreten.
+- Ein qualifizierendes Gerät ist nicht fest mit dem Gebäude verbunden, liefert bis zu 1.200 W, ist für eine normale 120-V-Steckdose hinter dem Zähler ausgelegt, ist von UL oder einem gleichwertigen Labor nach UL 1741 zertifiziert und darf bei einem Stromausfall das Gebäude nicht speisen; befreit ist n
+- Das Gesetz nennt UL 1741, nicht UL 3700. Presseberichte widersprechen sich, ob eine Zertifizierung einzelner Komponenten genügt, und PromptQuorum fand bei der Suche am 22. Dezember 2026 keine Aktualisierung der staatlichen Bau- und Brandschutzvorschriften für diese Geräte.
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern und sieht keine Vergütung für eingespeisten Strom vor; der vorgeschriebene Verbraucherhinweis besagt, dass überschüssiger Strom als Verbrauch berechnet werden kann.
+- Ist Steckersolar in Connecticut legal? Was Abschnitt 9 verlangt
+- <strong>Nach Abschnitt 9 des Connecticut Public Act 26-127 (Text gelesen am 22. Dezember 2026) ist ein „portable solar generation device“ ein Photovoltaikgerät, das nicht fest mit einem Bauwerk verbunden ist, höchstens 1.200 Watt leistet und für den Anschluss über eine normale 120-Volt-Steckdose hin
+- Ein Gerät, das diese Bedingungen erfüllt, ist von den Anforderungen an Netzanschlussvereinbarungen der Public Utilities Regulatory Authority ausgenommen, sofern hinter einem Zähler höchstens ein solches Gerät betrieben wird. Der Stromversorger darf keine Genehmigung verlangen, keine Gebühr erheben (
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, sodass ein Mietvertrag oder eine HOA-Regel weiterhin einschränken kann, wo Sie ein Panel anbringen. Diese Seite ist eine allgemeine Information und keine Rechtsberatung; lesen Sie das Gesetz und fragen Sie Ihren Versorger und die örtliche Bau
+- Unterzeichnet (Gesetzgebungsverlauf)
+- 1. Oktober 2026 (Abschnitt 9)
+- 1.200 W, normale 120-V-Steckdose
+- Versorger darf nichts verlangen
+- UL oder gleichwertiges Labor; UL 1741
+- Bau-, Brandschutz-, örtliche Regeln gelten
+- Hinweis: kann als Verbrauch gelten
+- Gibt es in Connecticut schon ein konformes Steckersolar-Set zu kaufen?
+- <strong>Das Gesetz verlangt eine Zertifizierung durch UL oder ein gleichwertiges Labor sowie UL 1741 und nennt UL 3700 nicht; ob ein Set aus einzeln zertifizierten Teilen diesen Wortlaut erfüllt, ist in der Presse umstritten.</strong> CT Mirror (22. Oktober 2026) zitierte einen gemeinnützigen Anbiet
+- Die US-Produktseite von EcoFlow (gelesen am 22. Dezember 2026) führt das STREAM Ultra mit 1.499 US-Dollar (regulärer Preis 1.599 US-Dollar), mehrere Bundles sind als ausverkauft markiert, und nennt die Installation als Steckersolar-Gerät derzeit in Utah, Maryland, Connecticut und Colorado zulässig. 
+- Die Ersparnis hängt davon ab, wie viel Ertrag Sie zu Hause selbst nutzen. Der Electric Power Monthly der EIA (Tabelle 5.6.A) nennt für Oktober 2026 einen durchschnittlichen Haushaltspreis in Connecticut von 25,26 Cent pro kWh (vorläufig); je 100 kWh, die Sie zu Hause verbrauchen, ersetzen damit zu d
+- <strong>Bereit, Hardware zu vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-bal
+- Was ist bei Steckersolar in Connecticut noch ungeklärt?
+- <strong>Bei der Suche von PromptQuorum am 22. Dezember 2026 fanden sich weder eine aktualisierte Bau- oder Brandschutzvorschrift in Connecticut für Steckersolar-Geräte noch ein Gesetzentwurf der Sitzung 2027 zur Änderung von Abschnitt 9.</strong> CT Mirror berichtete am 22. Oktober 2026, die Landesb
+- Laut demselben Bericht sagte eine Sprecherin von Eversource, nur zugelassene Geräte mit eingebauten Sicherheitsfunktionen sollten an das Netz angeschlossen werden. Eine Seite von Eversource oder United Illuminating zu Steckersolar-Geräten fand PromptQuorum bei der Suche nicht. Ob ein bestimmter Aufb
+- Ist Steckersolar in Connecticut derzeit legal?
+- Laut Public Act 26-127 gilt Abschnitt 9 seit dem 1. Oktober 2026 und befreit qualifizierte Geräte (bis 1.200 W, UL-zertifiziert, eines pro Zähler) von Netzanschlussvereinbarungen; Bau- und Brandschutzvorschriften und örtliche Regeln gelten weiter. Presseberichte beschreiben Unklarheit bei Zertifizie
+- Ist in Connecticut ein UL-3700-Zertifikat vorgeschrieben?
+- Das Gesetz (Text gelesen am 22. Dezember 2026) nennt UL oder ein gleichwertiges national anerkanntes Labor sowie UL 1741 und erwähnt UL 3700 nicht. Presseberichte widersprechen sich, ob eine Zertifizierung einzelner Komponenten genügt; prüfen Sie daher das Zertifikat jedes Sets, das Sie kaufen möcht
+- Muss ich ein Steckersolar-Gerät in Connecticut meinem Versorger melden?
+- Laut Gesetz darf der Versorger für ein qualifizierendes Gerät keine Genehmigung, Gebühren oder Zusatzgeräte verlangen, und eine Meldepflicht sieht der Text nicht vor. Das Gerät muss aber den Verbraucherhinweis zu überschüssigem Strom tragen. Fragen Sie im Zweifel Ihren Versorger.
+- Kann meine HOA oder mein Vermieter in Connecticut Balkonsolar verbieten?
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, daher kann ein Mietvertrag oder eine HOA-Regel es weiterhin einschränken; prüfen Sie Ihre. Wie Colorado das handhabt, sehen Sie auf der <a href="/de/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Seite zu B
+- Das Gesetz sieht keine Vergütung für eingespeisten Strom vor. Der vorgeschriebene Hinweis besagt, dass überschüssiger Strom als Verbrauch berechnet wird, sofern der Zähler des Kunden kein Net Metering erlaubt, und CT Mirror berichtet, ältere Zähler erfassten eingespeisten Strom möglicherweise nicht 
+- Warum ist Connecticuts Steckersolar-Regel Teil eines größeren Gesetzes?
+- Der Public Act 26-127 mit dem Titel „An Act Concerning Renewable Power Generation“ weist außerdem die Regulierungsbehörde an, Nachfolgeprogramme für Solarförderung zu entwickeln, ordnet eine Studie zum Schutz bei Solar-Leasing und -Verkauf an und richtet ein Agrivoltaik-Programm ein; Abschnitt 9 ist
+- [Connecticut General Assembly: Status von HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — Titel, Gesetzgebungsverlauf und Unterzeichnungseintrag, gelesen am 22. Dezember 2026
+- [Public Act 26-127, Gesetzestext (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — Abschnitte 9 und 10, in Kraft ab 1. Oktober 2026, gelesen am 22. Dezember 2026
+- [Gouverneur Lamont: Pressemitteilung vom 15. Juli 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — kündigt das unterzeichnete Gesetz an
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22. Oktober 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — Stand der Vorschriften, Zertifizierungsstreit, Äußerungen des Versorgers
+- [pv magazine USA: Hoymiles, UL-3700-Zertifizierung auf Systemebene, 17. Dezember 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — vom Unternehmen gemeldete Zertifizierung durch CSA Group
+- [U.S. Energy Information Administration: Electric Power Monthly, Tabelle 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — durchschnittlicher Haushaltspreis in Connecticut, Oktober 2026 (vorläufig)
+- [EcoFlow US: Produktseite STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — Preis und Herstelleraussage zu zulässigen Bundesstaaten, gelesen am 22. Dezember 2026
+- Solaire de balcon au Connecticut : légal ? | Prompt Bites
+- La loi 26-127 du Connecticut (HB 5340) exempte le solaire enfichable jusqu\'à 1 200 W d\'accord d\'interconnexion depuis oct. 2026. Pas un avis juridique.
+- **La loi 26-127 du Connecticut (Public Act 26-127, HB 5340), en vigueur depuis le 1er octobre 2026, exempte d\'accord d\'interconnexion les appareils solaires enfichables jusqu\'à 1 200 W qui remplissent ses conditions : certification UL, UL 1741, un appareil par compteur et respect des codes.**
+- Sous conditions. Selon le Public Act 26-127, signé le 4 juin 2026 d\'après l\'historique législatif, la section 9 s\'applique depuis le 1er octobre 2026 et exempte les appareils solaires enfichables qualifiés d\'accord d\'interconnexion avec le fournisseur d\'électricité. Les codes du bâtiment et de
+- Jusqu\'à 1 200 W sur une prise standard de 120 V, un appareil par compteur
+- Conditions de la loi : certification UL ou d\'un laboratoire équivalent, UL 1741, une fonction empêchant l\'injection pendant une coupure, un avertissement au consommateur sur l\'énergie excédentaire
+- Le fournisseur ne peut exiger ni accord, ni frais, ni équipement supplémentaire ; les codes du bâtiment et de sécurité incendie de l\'État et les règlements locaux restent applicables
+- La loi ne contient aucune disposition sur les copropriétés ou les propriétaires bailleurs : vérifiez votre bail ou le règlement de copropriété
+- L\'historique de l\'Assemblée générale du Connecticut indique que le HB 5340 (Public Act 26-127) a été signé par le gouverneur le 4 juin 2026 ; sa section sur le solaire enfichable, la section 9, est entrée en vigueur le 1er octobre 2026.
+- Un appareil qualifié n\'est pas fixé de façon permanente, délivre jusqu\'à 1 200 W, est conçu pour une prise standard de 120 V derrière le compteur, est certifié par UL ou un laboratoire équivalent selon UL 1741 et ne peut pas alimenter le bâtiment pendant une panne ; un seul appareil de ce type par
+- La loi cite UL 1741, pas UL 3700. Les articles de presse divergent sur la question de savoir si une certification au niveau des composants suffit, et PromptQuorum n\'a trouvé aucune mise à jour des codes du bâtiment et de sécurité incendie de l\'État pour ces appareils lors de sa recherche du 22 déc
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs et ne prévoit aucune rémunération de l\'énergie injectée ; l\'avertissement au consommateur qu\'elle impose indique que l\'énergie excédentaire peut être facturée comme consommation.
+- Le solaire enfichable est-il légal au Connecticut ? Ce qu\'exige la section 9
+- <strong>Selon la section 9 du Public Act 26-127 du Connecticut (texte lu le 22 décembre 2026), un « portable solar generation device » est un dispositif photovoltaïque qui n\'est pas fixé de façon permanente à une structure, a une puissance maximale de 1 200 watts et est conçu pour se brancher sur u
+- Un appareil qui remplit ces conditions est exempté des exigences d\'accord d\'interconnexion fixées par la Public Utilities Regulatory Authority, à condition qu\'un seul appareil de ce type soit utilisé derrière un compteur. Le fournisseur d\'électricité ne peut ni exiger d\'autorisation, ni facture
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs ; un bail ou un règlement de copropriété peut donc encore limiter l\'endroit où vous fixez un panneau. Cette page est une information générale, pas un avis juridique ; lisez la loi et interrogez votre fournisseur d\'électric
+- 1er octobre 2026 (section 9)
+- 1 200 W, prise standard de 120 V
+- Le fournisseur ne peut les exiger
+- UL ou labo équivalent ; UL 1741
+- Codes du bâtiment, incendie, règles locales
+- Avertissement : peut être facturée
+- Aucune disposition dans la loi
+- Peut-on déjà acheter un kit enfichable conforme au Connecticut ?
+- <strong>La loi exige une certification par UL ou un laboratoire équivalent ainsi que UL 1741 et ne cite pas UL 3700 ; la presse est partagée sur la question de savoir si un kit composé de pièces certifiées séparément satisfait à ce texte.</strong> CT Mirror (22 octobre 2026) a cité un vendeur à but 
+- La page produit américaine d\'EcoFlow (lue le 22 décembre 2026) affiche le STREAM Ultra à 1 499 dollars US (prix normal 1 599 dollars US), plusieurs lots étant indiqués comme épuisés, et indique que l\'installation enfichable du produit est actuellement autorisée dans l\'Utah, le Maryland, le Connec
+- Les économies dépendent de la part de la production que vous consommez chez vous. L\'Electric Power Monthly de l\'EIA (tableau 5.6.A) indique un prix résidentiel moyen de 25,26 cents par kWh dans le Connecticut en octobre 2026 (provisoire) ; chaque tranche de 100 kWh consommée chez vous remplace don
+- <strong>Prêt à comparer le matériel ?</strong> Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">meilleurs choix de batteries domestiques US pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure
+- Que reste-t-il d\'incertain pour le solaire enfichable au Connecticut ?
+- <strong>Lors de sa recherche du 22 décembre 2026, PromptQuorum n\'a trouvé ni code du bâtiment ou de sécurité incendie mis à jour pour les appareils enfichables au Connecticut, ni projet de loi de la session 2027 modifiant la section 9.</strong> CT Mirror a rapporté le 22 octobre 2026 que le Departm
+- Selon le même article, une porte-parole d\'Eversource a déclaré que seuls des appareils approuvés dotés de dispositifs de sécurité intégrés devraient être raccordés au réseau. PromptQuorum n\'a trouvé lors de sa recherche aucune page d\'Eversource ou de United Illuminating sur les appareils enfichab
+- Le solaire enfichable est-il légal dans le Connecticut actuellement ?
+- Selon le Public Act 26-127, la section 9 s\'applique depuis le 1er octobre 2026 et exempte les appareils qualifiés (jusqu\'à 1 200 W, certifiés UL, un par compteur) d\'accord d\'interconnexion ; les codes du bâtiment et de sécurité incendie et les règles locales restent applicables. La presse décrit
+- Un certificat UL 3700 est-il exigé dans le Connecticut ?
+- La loi (texte lu le 22 décembre 2026) cite UL ou un laboratoire équivalent reconnu au niveau national ainsi que UL 1741, et ne mentionne pas UL 3700. La presse diverge sur la question de savoir si une certification au niveau des composants suffit ; vérifiez donc le certificat de tout kit que vous co
+- Dois-je informer mon fournisseur d\'électricité d\'un appareil solaire enfichable dans le Connecticut ?
+- Selon la loi, le fournisseur ne peut exiger ni autorisation, ni frais, ni équipement supplémentaire pour un appareil qualifié, et le texte ne prévoit aucune obligation de déclaration. L\'appareil doit toutefois porter l\'avertissement au consommateur sur l\'énergie excédentaire. En cas de doute, int
+- Ma copropriété ou mon bailleur dans le Connecticut peut-il interdire le solaire de balcon ?
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs ; un bail ou un règlement de copropriété peut donc encore le restreindre, vérifiez les vôtres. Pour voir comment le Colorado traite ce point, consultez la <a href="/fr/prompt-bites/is-balcony-solar-legal-colorado" class="tex
+- La loi ne prévoit aucune rémunération de l\'énergie injectée. L\'avertissement imposé indique que l\'énergie excédentaire est facturée comme consommation, sauf si le compteur du client permet la compensation nette, et CT Mirror rapporte que des compteurs anciens peuvent ne pas enregistrer correcteme
+- Pourquoi la règle sur le solaire enfichable du Connecticut fait-elle partie d\'une loi plus large ?
+- Le Public Act 26-127, intitulé « An Act Concerning Renewable Power Generation », charge aussi le régulateur de l\'électricité d\'élaborer des programmes solaires successeurs, ordonne une étude sur la protection des clients en matière de location et de vente de systèmes solaires et crée un programme 
+- [Connecticut General Assembly : état du HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — titre, historique et mention de la signature, lu le 22 décembre 2026
+- [Public Act 26-127, texte promulgué (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — sections 9 et 10, en vigueur le 1er octobre 2026, lu le 22 décembre 2026
+- [Gouverneur Lamont : communiqué du 15 juillet 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — annonce la loi signée
+- [CT Mirror : Are plug-in solar panels legal? Confusion abounds in CT, 22 octobre 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — état des codes, désaccord sur la certification, déclarations du fournisseur
+- [pv magazine USA : Hoymiles, certification UL 3700 au niveau du système, 17 décembre 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certification par CSA Group annoncée par l\'entreprise
+- [U.S. Energy Information Administration : Electric Power Monthly, tableau 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiel moyen dans le Connecticut, octobre 2026 (provisoire)
+- [EcoFlow US : page produit STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — prix et déclaration du fabricant sur les États autorisés, lus le 22 décembre 2026
+- コネチカット州のバルコニーソーラーは合法？条件と注意点
+- コネチカット州のPublic Act 26-127（HB 5340）は、1,200Wまでのプラグイン式ソーラーを2026年10月1日から系統連系契約の対象外としています。法的助言ではありません。
+- **コネチカット州のPublic Act 26-127（HB 5340）は2026年10月1日から施行されており、1,200Wまでのプラグイン式ソーラー機器を、UL認証、UL 1741、1メーターにつき1台、建築基準への適合という条件を満たす場合に限り、系統連系契約の対象外としています。**
+- 条件付きです。議会の法案履歴では2026年6月4日に署名されたPublic Act 26-127によると、第9条は2026年10月1日から適用され、条件を満たすプラグイン式ソーラー機器を電力会社との系統連系契約の対象外としています。建築・消防規則と地域の規則は引き続き適用されます。法的助言ではありません。
+- 標準の120Vコンセントで最大1,200W、1メーターにつき1台
+- 法律上の条件：ULまたは同等の試験機関による認証、UL 1741、停電時に建物へ送電しない機能、余剰電力に関する消費者向け警告
+- 電力会社は承認・手数料・追加機器を要求できません。州の建築・消防規則と地域の条例は引き続き適用されます
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約を確認してください
+- コネチカット州議会の法案履歴によると、HB 5340（Public Act 26-127）は2026年6月4日に知事が署名しました。プラグイン式ソーラーを扱う第9条は2026年10月1日に施行されました。
+- 対象機器は、建物に恒久的に固定されず、出力が最大1,200Wで、メーターの内側にある標準の120Vコンセントに接続する設計で、ULまたは同等の試験機関がUL 1741に基づいて認証し、停電時に建物へ送電しないものです。免除されるのは1メーターにつき1台のみです。
+- この法律が挙げているのはUL 3700ではなくUL 1741です。部品単位の認証で足りるかどうかは報道で見解が分かれており、2026年12月22日にPromptQuorumが検索した時点では、これらの機器向けの州建築・消防規則の更新は見つかりませんでした。
+- この法律にはHOAや家主に関する規定がなく、逆潮流分への支払いも定めていません。義務付けられた消費者向け警告は、余剰電力が使用量として課金される可能性があると述べています。
+- コネチカット州でプラグイン式ソーラーは合法ですか？第9条の要件
+- <strong>コネチカット州Public Act 26-127の第9条（2026年12月22日に読み取った条文）によると、「portable solar generation device」とは、構造物に恒久的に固定されず、最大出力が1,200ワットで、顧客のメーターの内側にある標準の120ボルトコンセントに接続するよう設計された太陽光発電機器です。</strong> この法律はさらに条件を定めています。主に顧客自身の消費の一部を賄う目的であること、州建築基準、全米電気規程（NFPA 70）、IEEE 1547を満たすこと、Underwriters Laboratoriesまたは同等の全国的
+- これらの条件を満たす機器は、メーターの内側で使用する機器が1台以下である場合に限り、公益事業規制当局（PURA）が定める系統連系契約の要件から除外されます。電力会社は、承認の取得を求めること、手数料を課すこと（機器自体の使用に伴う料金を除く）、追加の制御装置を設置させることができず、機器による損害や傷害について責任を負いません。この法律は、州建築基準、消防安全規則、州消防予防規則、地域の条例から機器を免除するものではないと明記しています。同じく2026年10月1日に施行された第10条は、建築・消防の規則担当者に、次回の改正で安全な設置のための規定を検討するよう求めています。
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約によってパネルの設置場所が制限される可能性があります。このページは一般的な情報であり法的助言ではありません。法律の条文を読み、電力会社と地元の建築担当部署に確認してください。
+- コネチカット州で適合するプラグイン式キットはもう購入できますか？
+- <strong>この法律が求めるのはULまたは同等の試験機関による認証とUL 1741で、UL 3700は挙げていません。個別に認証された部品で組んだキットがこの文言を満たすかどうかは、報道で意見が分かれています。</strong> CT Mirror（2026年10月22日）は、部品単位の認証で市販のほとんどのキットが対象になるという非営利の販売団体の見解と、認証済み部品を組み合わせたシステムが自動的に認証済みになるわけではないというUL Solutionsの幹部の発言を伝えました。pv magazine USAは2026年12月17日、Hoymilesがプラグイン式キットとして初のシステム
+- EcoFlowの米国向け製品ページ（2026年12月22日に読み取ったもの）はSTREAM Ultraを1,499米ドル（通常価格1,599米ドル）で掲載し、複数のセットを売り切れと表示しています。また、この製品のプラグイン式設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると記しています。これはメーカー自身の説明であり、PromptQuorumは法律の条件に照らして製品を確認していません。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。
+- 節約額は、発電した電力のうち自宅で使う量によって決まります。米国エネルギー情報局（EIA）のElectric Power Monthly（表5.6.A）は、2026年10月のコネチカット州の住宅用平均価格を1kWhあたり25.26セント（暫定値）としており、この平均価格では、自宅で使う100kWhにつき約25米ドルの購入電力を置き換える計算になります。法律が義務付ける警告のとおり、余剰分はクレジットされず使用量として課金される可能性があります。
+- <strong>ハードウェアを比較しますか？</strong> <a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国製ホームバッテリーの現行おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow対Anker対Zendureの
+- コネチカット州のプラグイン式ソーラーで未解決のことは何ですか？
+- <strong>2026年12月22日にPromptQuorumが検索した時点では、プラグイン式機器向けに更新されたコネチカット州の建築・消防規則も、第9条を改正する2027年会期の法案も見つかりませんでした。</strong> CT Mirrorは2026年10月22日に、州の行政サービス局が規則改正の時期を示さなかったこと、新しいコンセントの設置や回路の変更には許可と検査が必要であること、地元の建築担当官と消防署が規則を執行していることを報じました。消防長協会の代表はCT Mirrorに、専用の規則がなければ地元当局はこれらの機器を確認できないと述べ、法案の起草者の一人であるノーム・ニーダ
+- 同じ記事によると、Eversourceの広報担当者は、承認済みで安全機能を内蔵した機器だけを系統に接続すべきだと述べました。EversourceやUnited Illuminatingのプラグイン式機器に関するページは、PromptQuorumの検索では見つかりませんでした。個々の設置が適法かどうかは、機器、コンセント、建物、自治体によって異なります。設置前に電力会社と地元の建築担当部署に確認してください。
+- コネチカット州で今、プラグイン式ソーラーは合法ですか？
+- Public Act 26-127によると、第9条は2026年10月1日から適用され、条件を満たす機器（1,200Wまで、UL認証済み、1メーターにつき1台）を系統連系契約の対象外としています。建築・消防規則と地域の規則は引き続き適用されます。報道は、認証と規則をめぐる混乱を伝えています。法的助言ではありません。
+- コネチカット州ではUL 3700の証明書が必要ですか？
+- この法律（2026年12月22日に読み取った条文）が挙げているのはULまたは同等の全国的に認められた試験機関とUL 1741で、UL 3700には触れていません。部品単位の認証で足りるかどうかは報道で意見が分かれているため、購入予定のキットの証明書を確認してください。
+- コネチカット州でプラグイン式ソーラー機器を電力会社に届け出る必要がありますか？
+- 法律によると、電力会社は条件を満たす機器について承認、手数料、追加機器を要求できず、条文に届出義務の定めはありません。ただし、機器には余剰電力に関する消費者向け警告が必要です。不明な場合は電力会社に確認してください。
+- コネチカット州でHOAや家主はバルコニーソーラーを禁止できますか？
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約で制限される可能性があります。ご自身の契約や規約を確認してください。コロラド州の扱いについては、<a href="/ja/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">コロラド州のバルコニーソーラーのページ</a>をご覧ください。
+- この法律は、逆潮流分への支払いを定めていません。義務付けられた警告は、顧客のメーターがネットメータリングに対応していない限り、余剰電力は使用量として課金されると述べています。CT Mirrorは、古いメーターでは逆潮流分が正しく記録されない可能性があると報じています。お使いのメーターについては電力会社に確認してください。
+- なぜコネチカット州のプラグイン式ソーラー規定はより大きな法律の一部なのですか？
+- 「An Act Concerning Renewable Power Generation」と題するPublic Act 26-127は、公益事業規制当局に後継のソーラープログラムの策定を指示し、ソーラーのリースと販売における保護に関する調査を命じ、アグリボルタイクスのプログラムも設けています。第9条がそのプラグイン式ソーラーに関する部分です。
+- [コネチカット州議会：HB 5340の審議状況、Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 名称、法案履歴、署名の記載（2026年12月22日に読み取った）
+- [Public Act 26-127 制定条文（PDF）](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 第9条・第10条、2026年10月1日施行（2026年12月22日に読み取った）
+- [ラモント知事：2026年7月15日のプレスリリース](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 署名された法律の発表
+- [CT Mirror：Are plug-in solar panels legal? Confusion abounds in CT（2026年10月22日）](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 規則の状況、認証をめぐる意見の相違、電力会社のコメント
+- [pv magazine USA：Hoymilesのシステムレベル UL 3700認証（2026年12月17日）](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 同社が報告したCSA Groupによる認証
+- [米国エネルギー情報局：Electric Power Monthly、表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — コネチカット州の住宅用平均価格、2026年10月（暫定値）
+- [EcoFlow US：STREAM Ultra製品ページ](https://us.ecoflow.com/products/stream-ultra) — 価格と、設置が認められる州に関するメーカーの説明（2026年12月22日に読み取った）
+- 康涅狄格州阳台太阳能合法吗？ | Prompt Bites
+- 康涅狄格州第26-127号公共法案（HB 5340）自2026年10月1日起，将不超过1,200W的插电式太阳能设备排除在并网协议要求之外。不构成法律意见。
+- **康涅狄格州第26-127号公共法案（HB 5340）自2026年10月1日起生效，规定不超过1,200W的插电式太阳能设备，只要满足UL认证、UL 1741、每个电表一台以及符合建筑规范等条件，即可不受并网协议要求约束。**
+- 有条件。根据立法机构的法案记录于2026年6月4日签署的第26-127号公共法案，第9条自2026年10月1日起适用，使符合条件的插电式太阳能设备不受电力公司并网协议要求约束。建筑和消防规范以及地方规定仍然适用。不构成法律意见。
+- 通过标准120V插座最高1,200W，每个电表一台
+- 法案条件：UL或同等实验室认证、UL 1741、停电时防止向建筑反向供电的功能、关于多余电量的消费者警示
+- 电力公司不得要求批准、收费或额外设备；州建筑和消防规范及地方条例仍然适用
+- 该法案没有关于HOA或房东的条款，请查看你的租约或HOA规则
+- 康涅狄格州议会的法案记录显示，HB 5340（第26-127号公共法案）于2026年6月4日由州长签署；其中涉及插电式太阳能的第9条于2026年10月1日生效。
+- 符合条件的设备不得永久固定，输出不超过1,200W，设计用于电表后侧的标准120V插座，经UL或同等实验室按UL 1741认证，且停电时不能向建筑供电；每个电表只有一台此类设备可获豁免。
+- 该法案列明的是UL 1741，而不是UL 3700。媒体报道对仅做部件级认证是否足够存在分歧；2026年12月22日PromptQuorum检索时，未发现针对这类设备的州建筑和消防规范有更新。
+- 该法案没有关于HOA或房东的条款，也没有规定对输出电量付费；其要求的消费者警示称，多余电量可能按用电量计费。
+- <strong>根据康涅狄格州第26-127号公共法案第9条（2026年12月22日阅读的文本），“portable solar generation device”是指不永久固定在建筑结构上、最大输出为1,200瓦、设计为通过客户电表后侧的标准120伏插座连接的光伏发电设备。</strong> 该法案还附加了条件：设备主要用于抵消客户自身的部分用电；符合州建筑规范、美国国家电气规范（NFPA 70）和IEEE 1547；经Underwriters Laboratories或同等的全国认可检测实验室认证并符合UL 1741；具备停电时防止其向建筑供电的功能；并带有消费者警示，说明除非客户的电表
+- 满足这些条件的设备，在电表后侧使用的此类设备不超过一台的前提下，不受公用事业监管机构（PURA）规定的并网协议要求约束。电力公司不得要求事先批准、收取费用（设备自身使用产生的费用除外）或加装控制装置，也不对设备造成的损害或伤害承担责任。该法案明确表示，它并不使设备免于遵守州建筑规范、消防安全规范、州消防预防规范或地方条例。同样自2026年10月1日起生效的第10条，要求规范主管部门在下一次修订中考虑安全安装的相关条款。
+- 该法案没有关于HOA或房东的条款，因此租约或HOA规则仍可能限制你安装面板的位置。本页为一般信息，不构成法律意见；请阅读法案原文，并咨询你的电力公司和当地建筑主管部门。
+- <strong>该法案要求UL或同等实验室认证以及UL 1741，并未点名UL 3700；由分别认证的部件组成的套件是否符合这一措辞，媒体报道中存在争议。</strong> CT Mirror（2026年10月22日）引述一家非营利销售机构的说法，称部件级认证涵盖市面上大多数套件，同时引述UL Solutions一位高管的话，称由已认证部件组装的系统并不自动获得认证。pv magazine USA于2026年12月17日报道，Hoymiles称其获得了插电式套件的首个系统级UL 3700认证，由CSA Group颁发，仅限所列型号和部件。PromptQuorum没有见到该证书，也没有核实任何产
+- EcoFlow美国产品页面（2026年12月22日阅读）将STREAM Ultra标价为1,499美元（原价1,599美元），多个套装显示为售罄，并称该产品的插电式安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准。这是厂商自己的说法；PromptQuorum没有对照该法案的条件核查这款产品。
+- 节省多少取决于你在家中实际使用多少发电量。美国能源信息署（EIA）的《电力月报》（表5.6.A）给出的2026年10月康涅狄格州居民平均电价为每千瓦时25.26美分（初步数据），按这一平均价格，家中每使用100千瓦时就相当于少购买约25美元的电力。按该法案要求的消费者警示，多余的发电量可能按用电量计费，而不是获得抵扣。
+- <strong>想比较硬件？</strong> 可参考<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家庭电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow对比Anker对比Zendure生态系统比较</a>——这只是产品链
+- <strong>2026年12月22日PromptQuorum检索时，没有发现针对插电式设备更新的康涅狄格州建筑或消防规范，也没有发现修改第9条的2027年会期法案。</strong> CT Mirror于2026年10月22日报道，州行政服务部没有给出修订规范的时间表，安装新插座或改动线路需要许可和检查，地方建筑官员和消防官员负责执行这些规范。消防官员协会的一位代表对CT Mirror表示，没有专门的规范，地方官员就无法检查这些设备；该法案的作者之一、参议员诺姆·尼德尔曼（Norm Needleman）表示，他愿意进一步完善该法律。
+- 同一篇报道称，Eversource的一位发言人表示，只有经批准且内置安全功能的设备才应接入电网。PromptQuorum检索时，没有找到Eversource或United Illuminating关于插电式设备的页面。某一具体安装是否合法，取决于设备、插座、建筑和所在城镇；安装前请向你的电力公司和当地建筑主管部门确认。
+- 根据第26-127号公共法案，第9条自2026年10月1日起适用，使符合条件的设备（不超过1,200W、经UL认证、每个电表一台）不受并网协议要求约束；建筑和消防规范及地方规定仍然适用。媒体报道称认证和规范方面存在混乱。不构成法律意见。
+- 该法案（2026年12月22日阅读的文本）列明的是UL或同等的全国认可实验室以及UL 1741，并未提及UL 3700。媒体报道对仅做部件级认证是否足够存在分歧，因此请查看你打算购买的套件的证书。
+- 在康涅狄格州，我需要向电力公司申报插电式太阳能设备吗？
+- 根据该法案，电力公司不得对符合条件的设备要求批准、收费或额外设备，文本中也没有申报义务。但设备必须带有关于多余电量的消费者警示。如有疑问，请询问你的电力公司。
+- 该法案没有关于HOA或房东的条款，因此租约或HOA规则仍可能加以限制，请查看你自己的规定。想了解科罗拉多州如何处理，请参见<a href="/zh/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">科罗拉多州阳台太阳能页面</a>。
+- 该法案没有规定对输出电量付费。其要求的警示称，除非客户的电表允许净计量，否则多余电量将按用电量计费；CT Mirror报道称，较旧的电表可能无法正确记录输出的电量。请向电力公司咨询你的电表情况。
+- 为什么康涅狄格州的插电式太阳能规定属于一项更大的法案？
+- 题为“An Act Concerning Renewable Power Generation”的第26-127号公共法案，还指示电力监管机构制定后续太阳能计划，要求研究太阳能租赁和销售方面的保护措施，并设立农业光伏计划；第9条是其中关于插电式太阳能的部分。
+- [康涅狄格州议会：HB 5340法案状态，第26-127号公共法案](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 名称、法案记录和签署条目（2026年12月22日阅读）
+- [第26-127号公共法案正式文本（PDF）](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 第9条和第10条，自2026年10月1日起生效（2026年12月22日阅读）
+- [拉蒙特州长：2026年7月15日新闻稿](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 宣布已签署的法案
+- [CT Mirror：Are plug-in solar panels legal? Confusion abounds in CT（2026年10月22日）](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 规范现状、认证争议、电力公司的说法
+- [pv magazine USA：Hoymiles系统级UL 3700认证（2026年12月17日）](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 公司称由CSA Group颁发的认证
+- [美国能源信息署：《电力月报》表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 康涅狄格州居民平均电价，2026年10月（初步数据）
+- [EcoFlow美国：STREAM Ultra产品页面](https://us.ecoflow.com/products/stream-ultra) — 价格以及厂商关于获准州的说法（2026年12月22日阅读）
+- Solar de balcón en Connecticut: ¿es legal? | Prompt Bites
+- La Public Act 26-127 de Connecticut (HB 5340) exime a la solar enchufable de hasta 1.200 W de interconexión desde el 1 oct. 2026. No es asesoría legal.
+- **La Public Act 26-127 de Connecticut (HB 5340), en vigor desde el 1 de octubre de 2026, exime de acuerdos de interconexión a los dispositivos solares enchufables de hasta 1.200 W que cumplan sus condiciones: certificación UL, UL 1741, un dispositivo por contador y cumplimiento de los códigos.**
+- Con condiciones. Según la Public Act 26-127, firmada el 4 de junio de 2026 según el historial legislativo, la sección 9 se aplica desde el 1 de octubre de 2026 y exime a los dispositivos solares enchufables que cumplan los requisitos de los acuerdos de interconexión con la compañía eléctrica. Los có
+- Hasta 1.200 W en un enchufe estándar de 120 V, un dispositivo por contador
+- Condiciones de la ley: certificación UL o de un laboratorio equivalente, UL 1741, una función que evite la inyección durante un apagón, una advertencia al consumidor sobre el excedente
+- La compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales; los códigos de construcción y de incendios del estado y las ordenanzas locales siguen aplicándose
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores: revisa tu contrato de alquiler o el reglamento de tu HOA
+- El historial de la Asamblea General de Connecticut indica que la HB 5340 (Public Act 26-127) fue firmada por el gobernador el 4 de junio de 2026; su sección sobre solar enchufable, la sección 9, entró en vigor el 1 de octubre de 2026.
+- Un dispositivo que cumple los requisitos no está fijado de forma permanente, entrega hasta 1.200 W, está diseñado para un enchufe estándar de 120 V detrás del contador, está certificado por UL o un laboratorio equivalente según UL 1741 y no puede alimentar el edificio durante un apagón; solo se exim
+- La ley menciona UL 1741, no UL 3700. Los reportes de prensa discrepan sobre si basta una certificación a nivel de componentes, y PromptQuorum no encontró ninguna actualización de los códigos de construcción y de incendios del estado para estos dispositivos en su búsqueda del 22 de diciembre de 2026.
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores y no establece pago por la energía exportada; la advertencia al consumidor que exige indica que el excedente puede facturarse como consumo.
+- ¿Es legal la solar enchufable en Connecticut? Qué exige la sección 9
+- <strong>Según la sección 9 de la Public Act 26-127 de Connecticut (texto leído el 22 de diciembre de 2026), un «portable solar generation device» es un dispositivo fotovoltaico que no está fijado de forma permanente a una estructura, tiene una potencia máxima de 1.200 vatios y está diseñado para con
+- Un dispositivo que cumpla estas condiciones queda exento de los requisitos de acuerdo de interconexión fijados por la Public Utilities Regulatory Authority, siempre que no se use más de uno detrás de un contador. La compañía eléctrica no puede exigir aprobación, cobrar cargos (salvo los que genere e
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores, así que un contrato de alquiler o el reglamento de una HOA aún puede limitar dónde colocas un panel. Esta página es información general, no asesoría legal; lee la ley y consulta a tu compañía eléctrica y a la oficina local de construc
+- 1 de octubre de 2026 (sección 9)
+- 1.200 W, enchufe estándar de 120 V
+- Dispositivos por contador
+- La compañía no puede exigirlos
+- UL o laboratorio equivalente; UL 1741
+- Rigen códigos de construcción, incendios y locales
+- Advertencia: puede facturarse como consumo
+- Sin disposición en la ley
+- ¿Ya se puede comprar un kit enchufable conforme en Connecticut?
+- <strong>La ley exige certificación por UL o un laboratorio equivalente y UL 1741, y no menciona UL 3700; si un kit formado por piezas certificadas por separado cumple ese texto es motivo de disputa en la prensa.</strong> CT Mirror (22 de octubre de 2026) citó a un vendedor sin fines de lucro que afi
+- La página de producto de EcoFlow para EE. UU. (leída el 22 de diciembre de 2026) indica el STREAM Ultra a 1.499 dólares estadounidenses (precio habitual 1.599 dólares), con varios paquetes marcados como agotados, y afirma que la instalación enchufable del producto está permitida actualmente en Utah,
+- El ahorro depende de cuánta producción uses en casa. El Electric Power Monthly de la EIA (tabla 5.6.A) indica un precio residencial medio en Connecticut de 25,26 centavos de dólar por kWh en octubre de 2026 (provisional), de modo que cada 100 kWh que consumas en casa sustituyen unos 25 dólares de co
+- <strong>¿Listo para comparar equipos?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anke
+- ¿Qué sigue sin resolverse en la solar enchufable de Connecticut?
+- <strong>En su búsqueda del 22 de diciembre de 2026, PromptQuorum no encontró ningún código de construcción o de incendios actualizado de Connecticut para dispositivos enchufables ni ningún proyecto de ley de la sesión de 2027 que modifique la sección 9.</strong> CT Mirror informó el 22 de octubre de
+- Según el mismo reportaje, una portavoz de Eversource dijo que solo deberían conectarse a la red dispositivos aprobados con funciones de seguridad integradas. En su búsqueda, PromptQuorum no encontró ninguna página de Eversource ni de United Illuminating sobre dispositivos enchufables. Que una instal
+- ¿Es legal ahora mismo la solar enchufable en Connecticut?
+- Según la Public Act 26-127, la sección 9 se aplica desde el 1 de octubre de 2026 y exime a los dispositivos que cumplan los requisitos (hasta 1.200 W, certificados por UL, uno por contador) de los acuerdos de interconexión; los códigos de construcción y de incendios y las normas locales siguen aplic
+- ¿Se exige un certificado UL 3700 en Connecticut?
+- La ley (texto leído el 22 de diciembre de 2026) menciona UL o un laboratorio equivalente reconocido a nivel nacional y UL 1741, y no menciona UL 3700. La prensa discrepa sobre si basta la certificación a nivel de componentes, así que revisa el certificado de cualquier kit que pienses comprar.
+- ¿Tengo que avisar a mi compañía eléctrica de un dispositivo solar enchufable en Connecticut?
+- Según la ley, la compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales para un dispositivo que cumpla los requisitos, y el texto no establece ninguna obligación de notificación. El dispositivo debe llevar, eso sí, la advertencia al consumidor sobre el excedente. Si tienes duda
+- ¿Pueden mi HOA o mi arrendador en Connecticut prohibir la energía solar de balcón?
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores, así que un contrato de alquiler o el reglamento de una HOA aún pueden restringirla; revisa los tuyos. Para ver cómo lo trata Colorado, consulta la <a href="/es/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:un
+- La ley no establece ningún pago por la energía exportada. La advertencia exigida indica que el excedente se factura como consumo salvo que el contador del cliente permita la medición neta, y CT Mirror informa de que los contadores antiguos pueden no registrar bien la energía exportada. Pregunta a tu
+- ¿Por qué la norma de solar enchufable de Connecticut forma parte de una ley más grande?
+- La Public Act 26-127, titulada «An Act Concerning Renewable Power Generation», también encarga al regulador eléctrico que desarrolle programas solares sucesores, ordena un estudio sobre la protección en el arrendamiento y la venta de sistemas solares y crea un programa de agrovoltaica; la sección 9 
+- [Connecticut General Assembly: estado de la HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — título, historial y anotación de la firma, leído el 22 de diciembre de 2026
+- [Public Act 26-127, texto promulgado (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — secciones 9 y 10, en vigor desde el 1 de octubre de 2026, leído el 22 de diciembre de 2026
+- [Gobernador Lamont: comunicado del 15 de julio de 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — anuncia la ley firmada
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22 de octubre de 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — estado de los códigos, disputa sobre la certificación, comentarios de la compañía eléctrica
+- [pv magazine USA: Hoymiles, certificación UL 3700 a nivel de sistema, 17 de diciembre de 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certificación de CSA Group comunicada por la empresa
+- [U.S. Energy Information Administration: Electric Power Monthly, tabla 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — precio residencial medio en Connecticut, octubre de 2026 (provisional)
+- [EcoFlow EE. UU.: página de producto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — precio y declaración del fabricante sobre los estados permitidos, leídos el 22 de diciembre de 2026
+- Solar de varanda em Connecticut: é legal? | Prompt Bites
+- Desde 1º/10/2026, a Public Act 26-127 de Connecticut (HB 5340) isenta solar plug-in de até 1.200 W de acordo de interconexão. Não é consultoria jurídica.
+- **A Public Act 26-127 de Connecticut (HB 5340), em vigor desde 1º de outubro de 2026, isenta de acordos de interconexão os dispositivos solares plug-in de até 1.200 W que cumpram suas condições: certificação UL, UL 1741, um dispositivo por medidor e conformidade com os códigos de obras.**
+- Com condições. Segundo a Public Act 26-127, sancionada em 4 de junho de 2026 conforme o histórico legislativo, a seção 9 vale desde 1º de outubro de 2026 e isenta os dispositivos solares plug-in que cumpram os requisitos de acordos de interconexão com a concessionária. Os códigos de obras e de incên
+- Até 1.200 W em uma tomada padrão de 120 V, um dispositivo por medidor
+- Condições da lei: certificação UL ou de laboratório equivalente, UL 1741, um recurso que impeça a injeção durante uma queda de energia, um aviso ao consumidor sobre o excedente
+- A concessionária não pode exigir aprovação, taxas nem equipamentos extras; os códigos de obras e de incêndio do estado e as normas locais continuam valendo
+- A lei não traz nenhuma disposição sobre HOA ou locadores: confira seu contrato de aluguel ou o regulamento da HOA
+- O histórico da Assembleia Geral de Connecticut registra a HB 5340 (Public Act 26-127) como sancionada pelo governador em 4 de junho de 2026; a seção sobre energia solar plug-in, a seção 9, entrou em vigor em 1º de outubro de 2026.
+- Um dispositivo que atende aos requisitos não é fixado de forma permanente, fornece até 1.200 W, foi projetado para uma tomada padrão de 120 V atrás do medidor, é certificado pela UL ou por um laboratório equivalente conforme a UL 1741 e não pode energizar o edifício durante uma queda de energia; só 
+- A lei cita a UL 1741, não a UL 3700. Reportagens divergem sobre se basta a certificação por componente, e a PromptQuorum não encontrou nenhuma atualização dos códigos de obras e de incêndio do estado para esses dispositivos na busca de 22 de dezembro de 2026.
+- A lei não traz nenhuma disposição sobre HOA ou locadores e não prevê pagamento pela energia exportada; o aviso ao consumidor que ela exige diz que o excedente pode ser cobrado como consumo.
+- A energia solar plug-in é legal em Connecticut? O que a seção 9 exige
+- <strong>Segundo a seção 9 da Public Act 26-127 de Connecticut (texto lido em 22 de dezembro de 2026), um «portable solar generation device» é um dispositivo fotovoltaico que não é fixado de forma permanente a uma estrutura, tem potência máxima de 1.200 watts e foi projetado para ser ligado por uma t
+- Um dispositivo que atenda a essas condições é isento dos requisitos de acordo de interconexão definidos pela Public Utilities Regulatory Authority, desde que não mais de um desses dispositivos seja usado atrás de um medidor. A concessionária não pode exigir aprovação, cobrar taxa (exceto os encargos
+- A lei não traz nenhuma disposição sobre HOA ou locadores, então um contrato de aluguel ou o regulamento de uma HOA ainda pode limitar onde você instala um painel. Esta página é informação geral, não aconselhamento jurídico; leia a lei e consulte sua concessionária e o órgão local de obras.
+- 1º de outubro de 2026 (seção 9)
+- 1.200 W, tomada padrão de 120 V
+- A concessionária não pode exigir
+- UL ou laboratório equivalente; UL 1741
+- Valem códigos de obras, incêndio e locais
+- Aviso: pode ser cobrado como consumo
+- Já dá para comprar um kit plug-in em conformidade em Connecticut?
+- <strong>A lei exige certificação pela UL ou por um laboratório equivalente e a UL 1741, e não cita a UL 3700; se um kit montado com peças certificadas separadamente atende a esse texto é motivo de disputa na imprensa.</strong> A CT Mirror (22 de outubro de 2026) citou um vendedor sem fins lucrativos
+- A página de produto da EcoFlow para os EUA (lida em 22 de dezembro de 2026) lista o STREAM Ultra por US$ 1.499 (preço regular US$ 1.599), com vários pacotes marcados como esgotados, e afirma que a instalação plug-in do produto é permitida atualmente em Utah, Maryland, Connecticut e Colorado. Essa é 
+- A economia depende de quanto da produção você usa em casa. O Electric Power Monthly da EIA (tabela 5.6.A) indica um preço residencial médio em Connecticut de 25,26 centavos de dólar por kWh em outubro de 2026 (preliminar), de modo que cada 100 kWh usados em casa substituem cerca de US$ 25 em compras
+- <strong>Pronto para comparar equipamentos?</strong> Confira as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">escolhas atuais de baterias domésticas dos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs
+- O que ainda não está resolvido na energia solar plug-in de Connecticut?
+- <strong>Na busca de 22 de dezembro de 2026, a PromptQuorum não encontrou nenhum código de obras ou de incêndio atualizado de Connecticut para dispositivos plug-in nem nenhum projeto de lei da sessão de 2027 que altere a seção 9.</strong> A CT Mirror informou em 22 de outubro de 2026 que o Department
+- Segundo a mesma reportagem, uma porta-voz da Eversource disse que apenas dispositivos aprovados, com recursos de segurança integrados, devem ser ligados à rede. Na busca, a PromptQuorum não encontrou nenhuma página da Eversource nem da United Illuminating sobre dispositivos plug-in. Se uma instalaçã
+- A energia solar plug-in é legal em Connecticut agora?
+- Segundo a Public Act 26-127, a seção 9 vale desde 1º de outubro de 2026 e isenta os dispositivos que cumpram os requisitos (até 1.200 W, certificados pela UL, um por medidor) de acordos de interconexão; os códigos de obras e de incêndio e as regras locais continuam valendo. A imprensa descreve confu
+- Um certificado UL 3700 é exigido em Connecticut?
+- A lei (texto lido em 22 de dezembro de 2026) cita a UL ou um laboratório equivalente reconhecido nacionalmente e a UL 1741, e não menciona a UL 3700. A imprensa diverge sobre se basta a certificação por componente, então confira o certificado de qualquer kit que pretenda comprar.
+- Preciso avisar minha concessionária sobre um dispositivo solar plug-in em Connecticut?
+- Segundo a lei, a concessionária não pode exigir aprovação, taxas nem equipamentos extras para um dispositivo que cumpra os requisitos, e o texto não prevê nenhuma obrigação de notificação. O dispositivo deve, porém, trazer o aviso ao consumidor sobre o excedente. Em caso de dúvida, pergunte à sua co
+- Minha HOA ou meu locador em Connecticut pode proibir energia solar de varanda?
+- A lei não traz nenhuma disposição sobre HOA ou locadores, então um contrato de aluguel ou o regulamento de uma HOA ainda pode restringi-la; confira os seus. Para ver como o Colorado trata o assunto, veja a <a href="/pt/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline
+- A lei não prevê pagamento pela energia exportada. O aviso exigido diz que o excedente é cobrado como consumo, a menos que o medidor do cliente permita net metering, e a CT Mirror informa que medidores antigos podem não registrar corretamente a energia exportada. Pergunte à sua concessionária sobre o
+- Por que a regra de solar plug-in de Connecticut faz parte de uma lei maior?
+- A Public Act 26-127, intitulada «An Act Concerning Renewable Power Generation», também determina que o regulador de energia desenvolva programas solares sucessores, ordena um estudo sobre proteções no arrendamento e na venda de sistemas solares e cria um programa de agrovoltaica; a seção 9 é a sua p
+- [Connecticut General Assembly: situação da HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — título, histórico e registro da sanção, lido em 22 de dezembro de 2026
+- [Public Act 26-127, texto promulgado (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — seções 9 e 10, em vigor desde 1º de outubro de 2026, lido em 22 de dezembro de 2026
+- [Governador Lamont: comunicado de 15 de julho de 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — anuncia a lei sancionada
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22 de outubro de 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — situação dos códigos, disputa sobre a certificação, comentários da concessionária
+- [pv magazine USA: Hoymiles, certificação UL 3700 em nível de sistema, 17 de dezembro de 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certificação da CSA Group informada pela empresa
+- [U.S. Energy Information Administration: Electric Power Monthly, tabela 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — preço residencial médio em Connecticut, outubro de 2026 (preliminar)
+- [EcoFlow EUA: página do produto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — preço e declaração do fabricante sobre os estados permitidos, lidos em 22 de dezembro de 2026
+- الطاقة الشمسية للشرفات في كونيتيكت: هل هي قانونية؟
+- قانون كونيتيكت Public Act 26-127 (HB 5340) يعفي الأجهزة الشمسية القابلة للتوصيل حتى 1,200 واط من اتفاقيات الربط منذ 1 أكتوبر 2026. ليست مشورة قانونية.
+- **يعفي قانون كونيتيكت Public Act 26-127 (HB 5340)، النافذ منذ 1 أكتوبر 2026، الأجهزة الشمسية القابلة للتوصيل بقدرة حتى 1,200 واط من اتفاقيات الربط بالشبكة إذا استوفت شروطه: اعتماد UL، والمعيار UL 1741، وجهازًا واحدًا لكل عداد، والامتثال لمدونات البناء.**
+- بشروط. وفقًا لقانون Public Act 26-127 الذي وُقّع في 4 يونيو 2026 بحسب السجل التشريعي، تسري المادة 9 منذ 1 أكتوبر 2026 وتعفي الأجهزة الشمسية القابلة للتوصيل المستوفية للشروط من اتفاقيات الربط مع شركة الكهرباء. وتظل مدونات البناء والحريق والقواعد المحلية سارية. ليست استشارة قانونية.
+- حتى 1,200 واط عبر مقبس قياسي بجهد 120 فولت، وجهاز واحد لكل عداد
+- شروط القانون: اعتماد UL أو مختبر معادل، والمعيار UL 1741، وميزة تمنع التغذية العكسية أثناء انقطاع التيار، وتحذير للمستهلك بشأن الكهرباء الفائضة
+- لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية؛ وتظل مدونات البناء والحريق في الولاية والأنظمة المحلية سارية
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك (HOA) أو المؤجّرين، فتحقق من عقد الإيجار أو لوائح الجمعية
+- يسجّل السجل التشريعي للجمعية العامة في كونيتيكت أن HB 5340 (Public Act 26-127) وقّعه الحاكم في 4 يونيو 2026؛ وبدأ سريان قسم الطاقة الشمسية القابلة للتوصيل فيه، وهو المادة 9، في 1 أكتوبر 2026.
+- الجهاز المؤهل غير مثبّت بصورة دائمة، وقدرته حتى 1,200 واط، ومصمَّم لمقبس قياسي بجهد 120 فولت خلف العداد، ومعتمد من UL أو مختبر معادل وفق UL 1741، ولا يستطيع تغذية المبنى أثناء انقطاع التيار؛ ويُعفى جهاز واحد فقط من هذا النوع لكل عداد.
+- يذكر القانون UL 1741 وليس UL 3700. وتختلف التقارير الصحفية حول ما إذا كان اعتماد المكوّنات كل على حدة كافيًا، ولم تجد PromptQuorum أي تحديث لمدونات البناء والحريق في الولاية لهذه الأجهزة عند بحثها في 22 ديسمبر 2026.
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين ولا يحدد مقابلًا للطاقة المصدَّرة؛ ويقول التحذير الذي يفرضه على المستهلك إن الكهرباء الفائضة قد تُحتسب استهلاكًا.
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في كونيتيكت؟ ما الذي تتطلبه المادة 9
+- <strong>وفقًا للمادة 9 من قانون كونيتيكت Public Act 26-127 (النص المقروء في 22 ديسمبر 2026)، فإن «portable solar generation device» هو جهاز توليد كهروضوئي غير مثبّت بصورة دائمة في هيكل، وأقصى قدرة له 1,200 واط، ومصمَّم للتوصيل عبر مقبس قياسي بجهد 120 فولت خلف عداد العميل.</strong> ويضيف القانون شروط
+- يُعفى الجهاز المستوفي لهذه الشروط من متطلبات اتفاقيات الربط التي تحددها هيئة تنظيم المرافق العامة (PURA)، بشرط ألا يُستخدم خلف العداد الواحد أكثر من جهاز واحد من هذا النوع. ولا يجوز لشركة الكهرباء اشتراط الحصول على موافقة، ولا فرض رسوم (باستثناء ما ينتج عن استخدام الجهاز نفسه)، ولا إضافة أدوات تحكم،
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين، لذلك قد يظل عقد الإيجار أو لائحة الجمعية يقيّد مكان تركيب اللوح. هذه الصفحة معلومات عامة وليست استشارة قانونية؛ اقرأ القانون واسأل شركة الكهرباء وجهة البناء المحلية.
+- سريان قسم الطاقة القابلة للتوصيل
+- 1,200 واط، مقبس قياسي 120 فولت
+- لا يجوز لشركة الكهرباء اشتراطها
+- UL أو مختبر معادل؛ UL 1741
+- تسري مدونات البناء والحريق والمحلية
+- تحذير: قد تُحتسب استهلاكًا
+- هل يمكن شراء مجموعة قابلة للتوصيل مطابقة في كونيتيكت الآن؟
+- <strong>يشترط القانون اعتماد UL أو مختبر معادل والمعيار UL 1741 ولا يذكر UL 3700؛ أما ما إذا كانت مجموعة مكوّنة من أجزاء معتمدة كل على حدة تستوفي هذه الصياغة فمحل خلاف في التغطية الصحفية.</strong> نقلت CT Mirror (22 أكتوبر 2026) عن بائع غير ربحي قوله إن اعتماد المكوّنات يغطي معظم المجموعات المعروضة 
+- تدرج صفحة منتج EcoFlow الأمريكية (قُرئت في 22 ديسمبر 2026) جهاز STREAM Ultra بسعر 1,499 دولارًا أمريكيًا (السعر المعتاد 1,599 دولارًا) مع عرض عدة حزم على أنها نفدت، وتذكر أن التركيب القابل للتوصيل لهذا المنتج مسموح حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو. هذا تصريح من الشركة المصنّعة نفسها؛ ولم
+- يعتمد التوفير على مقدار الإنتاج الذي تستخدمه في منزلك. تذكر النشرة الشهرية للكهرباء (Electric Power Monthly) الصادرة عن EIA (الجدول 5.6.A) متوسط سعر سكني في كونيتيكت قدره 25.26 سنتًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي)، وبهذا المتوسط يعوّض كل 100 كيلوواط ساعة تستخدمها في المنزل نحو 25 دولارًا من 
+- <strong>هل تريد مقارنة الأجهزة؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل اختيارات بطاريات المنزل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class
+- ما الذي ما زال غير محسوم في الطاقة الشمسية القابلة للتوصيل في كونيتيكت؟
+- <strong>عند بحث PromptQuorum في 22 ديسمبر 2026 لم تجد مدونة بناء أو حريق محدّثة في كونيتيكت للأجهزة القابلة للتوصيل، ولا مشروع قانون في دورة 2027 يعدّل المادة 9.</strong> أفادت CT Mirror في 22 أكتوبر 2026 بأن إدارة الخدمات الإدارية في الولاية لم تحدد جدولًا زمنيًا لتغيير المدونات، وبأن تركيب مقبس جد
+- وبحسب التقرير نفسه، قالت متحدثة باسم Eversource إنه ينبغي ألا يُوصل بالشبكة إلا الأجهزة المعتمدة المزوّدة بميزات أمان مدمجة. ولم تجد PromptQuorum في بحثها أي صفحة لدى Eversource أو United Illuminating عن الأجهزة القابلة للتوصيل. وتتوقف مشروعية أي تركيب بعينه على الجهاز والمقبس والمبنى والبلدة؛ فتأكد
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في كونيتيكت الآن؟
+- وفقًا لقانون Public Act 26-127، تسري المادة 9 منذ 1 أكتوبر 2026 وتعفي الأجهزة المستوفية للشروط (حتى 1,200 واط، ومعتمدة من UL، وجهاز واحد لكل عداد) من اتفاقيات الربط؛ وتظل مدونات البناء والحريق والقواعد المحلية سارية. وتصف التقارير الصحفية ارتباكًا بشأن الاعتماد والمدونات. ليست استشارة قانونية.
+- هل شهادة UL 3700 مطلوبة في كونيتيكت؟
+- يذكر القانون (النص المقروء في 22 ديسمبر 2026) UL أو مختبرًا معادلًا معترفًا به وطنيًا والمعيار UL 1741، ولا يشير إلى UL 3700. وتختلف التقارير الصحفية حول ما إذا كان اعتماد المكوّنات كل على حدة كافيًا، لذا تحقق من شهادة أي مجموعة تنوي شراءها.
+- هل يجب أن أبلغ شركة الكهرباء بجهاز شمسي قابل للتوصيل في كونيتيكت؟
+- وفقًا للقانون، لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية للجهاز المؤهل، ولا ينص النص على التزام بالإخطار. لكن يجب أن يحمل الجهاز تحذير المستهلك بشأن الكهرباء الفائضة. وإذا كنت في شك فاسأل شركة الكهرباء.
+- هل يمكن لجمعية الملاك أو المؤجّر في كونيتيكت حظر الطاقة الشمسية للشرفات؟
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين، لذلك قد يظل عقد الإيجار أو لائحة الجمعية يقيّدها؛ فتحقق مما يخصك. ولمعرفة كيف تعالج كولورادو ذلك، راجع <a href="/ar/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">صفحة الطاقة الشمسية للشرفات في كولورادو</a>.
+- لا يحدد القانون مقابلًا للطاقة المصدَّرة. ويقول التحذير المفروض إن الكهرباء الفائضة تُحتسب استهلاكًا ما لم يسمح عداد العميل بالقياس الصافي، وتفيد CT Mirror بأن العدادات القديمة قد لا تسجّل الطاقة المصدَّرة بشكل صحيح. اسأل شركة الكهرباء عن عدادك.
+- لماذا تُعدّ قاعدة الطاقة الشمسية القابلة للتوصيل في كونيتيكت جزءًا من قانون أكبر؟
+- يوجّه قانون Public Act 26-127، المعنون «An Act Concerning Renewable Power Generation»، الجهة المنظِّمة للكهرباء أيضًا إلى وضع برامج شمسية لاحقة، ويأمر بدراسة حول الحماية في تأجير الأنظمة الشمسية وبيعها، وينشئ برنامجًا للطاقة الكهروضوئية الزراعية؛ والمادة 9 هي الجزء الخاص بالطاقة الشمسية القابلة للتو
+- [الجمعية العامة في كونيتيكت: حالة HB 5340، قانون Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — العنوان والسجل التشريعي وقيد التوقيع، قُرئ في 22 ديسمبر 2026
+- [Public Act 26-127، النص المقرّ (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — المادتان 9 و10، نافذتان منذ 1 أكتوبر 2026، قُرئ في 22 ديسمبر 2026
+- [الحاكم لامونت: بيان صحفي في 15 يوليو 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — يعلن القانون الموقَّع
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT، 22 أكتوبر 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — وضع المدونات والخلاف حول الاعتماد وتعليقات شركة الكهرباء
+- [pv magazine USA: اعتماد UL 3700 على مستوى النظام لدى Hoymiles، 17 ديسمبر 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — اعتماد من CSA Group أعلنت عنه الشركة
+- [إدارة معلومات الطاقة الأمريكية: Electric Power Monthly، الجدول 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — متوسط السعر السكني في كونيتيكت، أكتوبر 2026 (أولي)
+- [EcoFlow الولايات المتحدة: صفحة منتج STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — السعر وتصريح الشركة المصنّعة عن الولايات المسموح بها، قُرئا في 22 ديسمبر 2026
+- 코네티컷주 발코니 태양광, 합법입니까? | Prompt Bites
+- 코네티컷주 Public Act 26-127(HB 5340)은 1,200W 이하 플러그인 태양광을 2026년 10월 1일부터 계통 연계 계약 대상에서 제외합니다. 법률 자문이 아닙니다.
+- **코네티컷주 Public Act 26-127(HB 5340)은 2026년 10월 1일부터 시행 중이며, 1,200W 이하 플러그인 태양광 기기가 UL 인증, UL 1741, 계량기당 1대, 건축 규정 준수라는 조건을 충족하면 전력회사와의 계통 연계 계약 대상에서 제외한다고 규정합니다.**
+- 조건부입니다. 의회 법안 이력상 2026년 6월 4일에 서명된 Public Act 26-127에 따르면, 제9조는 2026년 10월 1일부터 적용되며 요건을 갖춘 플러그인 태양광 기기를 전력회사와의 계통 연계 계약 대상에서 제외합니다. 건축·소방 규정과 지역 규칙은 계속 적용됩니다. 법률 자문이 아닙니다.
+- 표준 120V 콘센트로 최대 1,200W, 계량기당 1대
+- 법률상 조건: UL 또는 동등한 시험기관 인증, UL 1741, 정전 시 역송전을 막는 기능, 잉여 전력에 관한 소비자 경고
+- 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없으며, 주 건축·소방 규정과 지역 조례는 계속 적용됩니다
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약을 확인하십시오
+- 코네티컷 주의회의 법안 이력에는 HB 5340(Public Act 26-127)이 2026년 6월 4일 주지사 서명으로 기록되어 있으며, 플러그인 태양광을 다루는 제9조는 2026년 10월 1일에 시행되었습니다.
+- 요건을 갖춘 기기는 구조물에 영구 고정되지 않고, 출력이 최대 1,200W이며, 계량기 안쪽의 표준 120V 콘센트에 연결하도록 설계되고, UL 또는 동등한 시험기관이 UL 1741에 따라 인증했으며, 정전 시 건물에 전력을 공급하지 않아야 합니다. 면제되는 것은 계량기당 1대뿐입니다.
+- 이 법이 명시하는 것은 UL 3700이 아니라 UL 1741입니다. 부품 단위 인증으로 충분한지에 대해서는 보도가 엇갈리며, 2026년 12월 22일 PromptQuorum가 검색한 시점에는 이러한 기기를 위한 주 건축·소방 규정의 개정이 확인되지 않았습니다.
+- 이 법에는 HOA나 임대인에 관한 규정이 없고 역송 전력에 대한 대가도 정하지 않습니다. 법이 요구하는 소비자 경고는 잉여 전력이 사용량으로 청구될 수 있다고 밝힙니다.
+- 코네티컷주에서 플러그인 태양광은 합법입니까? 제9조의 요건
+- <strong>코네티컷주 Public Act 26-127 제9조(2026년 12월 22일에 읽은 조문)에 따르면, "portable solar generation device"는 구조물에 영구 고정되지 않고, 최대 출력이 1,200와트이며, 고객 계량기 안쪽의 표준 120볼트 콘센트로 연결하도록 설계된 태양광 발전 기기입니다.</strong> 이 법은 다음 조건을 덧붙입니다. 주로 고객 자신의 소비 일부를 상쇄하기 위한 기기일 것, 주 건축 규정(State Building Code), 전기 규정(NFPA 70), IEEE 1547을
+- 이 조건을 충족하는 기기는, 계량기 안쪽에서 사용하는 기기가 1대 이하인 경우에 한해, 공익사업규제당국(PURA)이 정한 계통 연계 계약 요건에서 제외됩니다. 전력회사는 승인을 요구하거나, 수수료를 부과하거나(기기 사용 자체에서 발생하는 요금은 제외), 추가 제어 장치를 설치하게 할 수 없으며, 기기로 인한 손해나 부상에 책임을 지지 않습니다. 이 법은 기기가 주 건축 규정, 소방 안전 규정, 주 화재 예방 규정, 지역 조례에서 면제되는 것은 아니라고 명시합니다. 마찬가지로 2026년 10월 1일부터 시행되는 제10조는 규정 담당자
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약이 패널 설치 위치를 제한할 수 있습니다. 이 페이지는 일반 정보이며 법률 자문이 아닙니다. 법 조문을 읽고 전력회사와 지역 건축 담당 부서에 문의하십시오.
+- 코네티컷주에서 규정에 맞는 플러그인 키트를 이미 구매할 수 있습니까?
+- <strong>이 법이 요구하는 것은 UL 또는 동등한 시험기관의 인증과 UL 1741이며 UL 3700은 명시하지 않습니다. 따로 인증된 부품으로 구성한 키트가 이 문구를 충족하는지는 보도에서 다툼이 있습니다.</strong> CT Mirror(2026년 10월 22일)는 부품 단위 인증이 시판 키트 대부분을 포괄한다는 비영리 판매 단체의 주장과, 인증된 부품으로 조립한 시스템이 자동으로 인증되는 것은 아니라는 UL Solutions 임원의 발언을 전했습니다. pv magazine USA는 2026년 12월 17일, Hoymile
+- EcoFlow 미국 제품 페이지(2026년 12월 22일에 읽은 내용)는 STREAM Ultra를 1,499달러(정가 1,599달러)로 표시하며 여러 번들을 품절로 표시하고, 이 제품의 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 밝힙니다. 이는 제조사 자신의 설명이며, PromptQuorum는 법의 조건에 비추어 이 제품을 확인하지 않았습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.
+- 절감액은 생산한 전력 중 집에서 쓰는 양에 따라 달라집니다. 미국 에너지정보청(EIA)의 Electric Power Monthly(표 5.6.A)는 2026년 10월 코네티컷주 주거용 평균 가격을 kWh당 25.26센트(잠정치)로 제시하며, 이 평균 가격이라면 집에서 쓰는 100kWh마다 약 25달러어치의 전력 구매를 대체하는 셈입니다. 법이 요구하는 소비자 경고에 따라 잉여 전력은 크레디트로 적립되지 않고 사용량으로 청구될 수 있습니다.
+- <strong>하드웨어를 비교해 보시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 현재 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow 대 Anker 대 Z
+- 코네티컷주 플러그인 태양광에서 아직 정리되지 않은 것은 무엇입니까?
+- <strong>2026년 12월 22일 PromptQuorum가 검색한 시점에는 플러그인 기기를 위해 개정된 코네티컷주 건축·소방 규정도, 제9조를 수정하는 2027년 회기 법안도 확인되지 않았습니다.</strong> CT Mirror는 2026년 10월 22일, 주 행정서비스국이 규정 개정 일정을 밝히지 않았고, 새 콘센트 설치나 회로 변경에는 허가와 검사가 필요하며, 지역 건축 담당관과 소방 책임자가 규정을 집행한다고 보도했습니다. 소방 책임자 협회의 한 대표는 CT Mirror에 전용 규정이 없으면 지역 당국이 이러한 기기를 
+- 같은 기사에 따르면 Eversource 대변인은 승인되고 안전 기능이 내장된 기기만 전력망에 연결되어야 한다고 말했습니다. Eversource나 United Illuminating의 플러그인 기기 관련 페이지는 PromptQuorum의 검색에서 확인되지 않았습니다. 특정 설치가 적법한지는 기기, 콘센트, 건물, 지자체에 따라 달라지므로 설치 전에 전력회사와 지역 건축 담당 부서에 확인하십시오.
+- 지금 코네티컷주에서 플러그인 태양광은 합법입니까?
+- Public Act 26-127에 따르면 제9조는 2026년 10월 1일부터 적용되며, 요건을 갖춘 기기(1,200W 이하, UL 인증, 계량기당 1대)를 계통 연계 계약 대상에서 제외합니다. 건축·소방 규정과 지역 규칙은 계속 적용됩니다. 보도는 인증과 규정을 둘러싼 혼선을 전하고 있습니다. 법률 자문이 아닙니다.
+- 코네티컷주에서는 UL 3700 인증서가 필요합니까?
+- 이 법(2026년 12월 22일에 읽은 조문)이 명시하는 것은 UL 또는 동등한 전국 공인 시험기관과 UL 1741이며, UL 3700은 언급하지 않습니다. 부품 단위 인증으로 충분한지에 대해서는 보도가 엇갈리므로, 구매하려는 키트의 인증서를 확인하십시오.
+- 코네티컷주에서 플러그인 태양광 기기를 전력회사에 신고해야 합니까?
+- 법에 따르면 전력회사는 요건을 갖춘 기기에 대해 승인, 수수료, 추가 장비를 요구할 수 없으며, 조문에 신고 의무는 없습니다. 다만 기기에는 잉여 전력에 관한 소비자 경고가 있어야 합니다. 확실하지 않다면 전력회사에 문의하십시오.
+- 코네티컷주의 HOA나 임대인이 발코니 태양광을 금지할 수 있습니까?
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약이 이를 제한할 수 있습니다. 본인의 계약서와 규약을 확인하십시오. 콜로라도주가 이 문제를 어떻게 다루는지는 <a href="/ko/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">콜로라도주 발코니 태양광 페이지</a>를 참고하십시오.
+- 이 법은 역송 전력에 대한 대가를 정하지 않습니다. 의무 경고는 고객의 계량기가 넷 미터링을 허용하지 않는 한 잉여 전력이 사용량으로 청구된다고 밝히며, CT Mirror는 오래된 계량기가 역송 전력을 제대로 기록하지 못할 수 있다고 보도했습니다. 본인의 계량기에 대해서는 전력회사에 문의하십시오.
+- 왜 코네티컷주의 플러그인 태양광 규정은 더 큰 법안의 일부입니까?
+- "An Act Concerning Renewable Power Generation"이라는 제목의 Public Act 26-127은 전력 규제 당국에 후속 태양광 프로그램 마련을 지시하고, 태양광 리스·판매 관련 보호에 대한 연구를 명하며, 영농형 태양광(agrivoltaics) 프로그램도 신설합니다. 제9조가 그중 플러그인 태양광 부분입니다.
+- [코네티컷 주의회: HB 5340 진행 상황, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 제목, 법안 이력, 서명 기록(2026년 12월 22일에 읽음)
+- [Public Act 26-127 제정 조문(PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 제9조·제10조, 2026년 10월 1일 시행(2026년 12월 22일에 읽음)
+- [라몬트 주지사: 2026년 7월 15일 보도자료](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 서명된 법의 발표
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT(2026년 10월 22일)](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 규정 현황, 인증 논란, 전력회사 발언
+- [pv magazine USA: Hoymiles 시스템 수준 UL 3700 인증(2026년 12월 17일)](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 회사가 밝힌 CSA Group 인증
+- [미국 에너지정보청: Electric Power Monthly, 표 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 코네티컷주 주거용 평균 가격, 2026년 10월(잠정치)
+- [EcoFlow 미국: STREAM Ultra 제품 페이지](https://us.ecoflow.com/products/stream-ultra) — 가격과 허용 주에 관한 제조사 설명(2026년 12월 22일에 읽음)
+
+## 2026-12-22 (vs origin/main)
+- CT Balcony Solar: Legal in Connecticut? | Prompt Bites
+- CT balcony solar law: Public Act 26-127 (HB 5340) exempts plug-in solar up to 1,200 W from utility interconnection deals since Oct 2026. Not legal advice.
+- **Connecticut (CT) Public Act 26-127 (HB 5340), in effect since October 1, 2026, exempts plug-in solar devices of up to 1,200 W from utility interconnection agreements if they meet its conditions: UL certification, UL 1741, one device per meter and code compliance.**
+- Conditionally. According to Public Act 26-127, signed on June 4, 2026 per the legislature\'s bill history, Section 9 has applied since October 1, 2026 and exempts qualifying plug-in solar devices from utility interconnection agreements. Building and fire codes and local rules still apply. Not legal 
+- Up to 1,200 W through a standard 120 V outlet, one device per meter
+- Conditions in the Act: UL or equivalent lab certification, UL 1741, a feature that stops backfeed during an outage, a consumer warning about excess generation
+- The utility may not require approval, fees or extra equipment; state building and fire codes and local ordinances still apply
+- The Act has no HOA or landlord provision, so check your lease or HOA rules
+- The Connecticut General Assembly\'s bill history lists HB 5340 (Public Act 26-127) as signed by the Governor on June 4, 2026; its plug-in solar section, Section 9, took effect on October 1, 2026.
+- A qualifying device is not permanently affixed, delivers up to 1,200 W, is designed for a standard 120 V outlet behind the meter, is certified by UL or an equivalent lab to UL 1741, and cannot energize the building during an outage; only one such device per meter is exempt.
+- The Act names UL 1741, not UL 3700. Press reports disagree on whether component-level certification is enough, and PromptQuorum found no update to the state building and fire codes for these devices when it searched on December 22, 2026.
+- The Act contains no HOA or landlord provision and sets no payment for exported power; its required consumer warning says excess generation can be charged as usage.
+- Is Balcony or Plug-In Solar Legal in Connecticut (CT)? What Section 9 Requires
+- <strong>According to Section 9 of Connecticut Public Act 26-127 (text read on December 22, 2026), a "portable solar generation device" is a solar photovoltaic device that is not permanently affixed to a structure, has a maximum output of 1,200 watts and is designed to connect through a standard 120-
+- A device that meets these conditions is exempt from interconnection-agreement requirements set by the Public Utilities Regulatory Authority, provided no more than one such device is used behind a meter. The electric utility may not require approval, charge a fee (beyond charges from the device\'s ow
+- The Act has no HOA or landlord provision, so a lease or HOA rule can still limit where you mount a panel. This page is general information, not legal advice; read the Act and ask your utility and local building official.
+- Plug-in section effective
+- October 1, 2026 (Section 9)
+- 1,200 W, standard 120 V outlet
+- UL or equivalent lab; UL 1741
+- Building, fire codes, local rules apply
+- Warning: may be billed as usage
+- Can You Buy a Compliant Plug-In Kit in Connecticut Yet?
+- Check EcoFlow STREAM Ultra on Amazon
+- <strong>The Act requires UL or equivalent-lab certification and UL 1741 and does not name UL 3700; whether a kit built from separately certified parts meets that wording is disputed in press coverage.</strong> CT Mirror (October 22, 2026) quoted a nonprofit seller saying component-level certificatio
+- EcoFlow\'s US product page (read on December 22, 2026) lists the STREAM Ultra at USD 1,499 (regular price USD 1,599) with several bundles shown as sold out, and says the product may currently be installed as plug-in solar in Utah, Maryland, Connecticut and Colorado. That is the vendor\'s own stateme
+- Savings depend on how much output you use at home. The EIA Electric Power Monthly (Table 5.6.A) lists an average Connecticut residential price of 25.26 cents per kWh for October 2026 (preliminary), so each 100 kWh used at home displaces about $25 of purchases at that average price. Under the Act\'s 
+- <strong>Ready to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary 
+- What Is Still Unsettled for Connecticut Plug-In Solar?
+- <strong>CT Mirror reported on October 22, 2026 that Connecticut\'s state building and fire code updates were stalled after lawmakers rejected proposed revisions in April, and that the state Department of Administrative Services (DAS) gave no timeline for code changes.</strong> The same report says i
+- The same report says an Eversource spokeswoman said that only approved devices with safety features built in should be connected to the electric grid, and that certification testing is under way. Whether a given setup is lawful depends on the device, the outlet, the building and the town, so confirm
+- Is plug-in solar legal in Connecticut (CT) right now?
+- According to Public Act 26-127, Section 9 has applied since October 1, 2026 and exempts qualifying devices (up to 1,200 W, UL-certified, one per meter) from utility interconnection agreements; building and fire codes and local rules still apply. Press reports describe confusion over certification an
+- Is a UL 3700 certificate required in Connecticut?
+- The Act (text read on December 22, 2026) names UL or an equivalent nationally recognized lab and UL 1741, and does not mention UL 3700. Press reports disagree on whether component-level certification is enough, so check the certificate of any kit you plan to buy.
+- Do I have to tell my utility about a plug-in solar device in Connecticut?
+- Section 9 says the utility may not require approval, fees or extra equipment for a qualifying device, and it contains no notification requirement. The device must still carry the consumer warning about excess generation. If in doubt, ask your utility.
+- Can my HOA or landlord in Connecticut ban balcony solar?
+- The Act has no HOA or landlord provision, so a lease or HOA rule may still restrict it; check yours. For how Colorado handles this, see the <a href="/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Colorado balcony solar page</a>.
+- Can I sell excess power back to the grid in Connecticut?
+- The Act sets no payment for exported power. Its required warning says excess generation will be charged as usage unless the customer\'s meter allows net metering, and CT Mirror reports that older meters may not register exported power correctly. Ask your utility about your meter.
+- Why is Connecticut\'s plug-in solar rule part of a bigger bill?
+- Public Act 26-127, titled "An Act Concerning Renewable Power Generation", also directs the utility regulator to establish successor solar programs, sets up a Connecticut Green Bank pilot incentive program for home energy storage and orders a feasibility study of an incentive program for agrivoltaics
+- [Connecticut General Assembly: HB 5340 bill status, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — title, bill history and signing entry, read on December 22, 2026
+- [Public Act 26-127, enrolled text (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — Sections 9 and 10, effective October 1, 2026, read on December 22, 2026
+- [Governor Lamont: press release, July 15, 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — announces the signed act
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, October 22, 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — code status, certification dispute, utility comments
+- [pv magazine USA: Hoymiles system-level UL 3700 certification, December 17, 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — company-reported certification by CSA Group
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Connecticut residential average price, October 2026 (preliminary)
+- [EcoFlow US: STREAM Ultra product page](https://us.ecoflow.com/products/stream-ultra) — price and vendor statement on permitted states, read on December 22, 2026
+- Balkonsolar in Connecticut: Ist es legal? | Prompt Bites
+- Connecticuts Public Act 26-127 (HB 5340) befreit Steckersolar bis 1.200 W seit 1. Oktober 2026 von Netzanschlussvereinbarungen. Keine Rechtsberatung.
+- **Connecticuts Public Act 26-127 (HB 5340), seit dem 1. Oktober 2026 in Kraft, befreit Steckersolar-Geräte bis 1.200 W von Netzanschlussvereinbarungen, wenn sie die Bedingungen des Gesetzes erfüllen: UL-Zertifizierung, UL 1741, ein Gerät pro Zähler und Einhaltung der Bauvorschriften.**
+- Bedingt. Laut Public Act 26-127, nach dem Gesetzgebungsverlauf am 4. Juni 2026 unterzeichnet, gilt Abschnitt 9 seit dem 1. Oktober 2026 und befreit qualifizierte Steckersolar-Geräte von Netzanschlussvereinbarungen. Bau- und Brandschutzvorschriften sowie örtliche Regeln gelten weiter. Keine Rechtsber
+- Bis 1.200 W an einer normalen 120-V-Steckdose, ein Gerät pro Zähler
+- Bedingungen des Gesetzes: UL- oder gleichwertige Laborzertifizierung, UL 1741, eine Funktion gegen Rückspeisung bei Stromausfall, ein Verbraucherhinweis zu überschüssigem Strom
+- Der Versorger darf keine Genehmigung, Gebühren oder Zusatzgeräte verlangen; Bau- und Brandschutzvorschriften des Staates und örtliche Regeln gelten weiter
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, prüfen Sie also Mietvertrag oder HOA-Regeln
+- Der Gesetzgebungsverlauf der Connecticut General Assembly führt HB 5340 (Public Act 26-127) als am 4. Juni 2026 vom Gouverneur unterzeichnet; der Steckersolar-Abschnitt, Abschnitt 9, ist am 1. Oktober 2026 in Kraft getreten.
+- Ein qualifizierendes Gerät ist nicht fest mit dem Gebäude verbunden, liefert bis zu 1.200 W, ist für eine normale 120-V-Steckdose hinter dem Zähler ausgelegt, ist von UL oder einem gleichwertigen Labor nach UL 1741 zertifiziert und darf bei einem Stromausfall das Gebäude nicht speisen; befreit ist n
+- Das Gesetz nennt UL 1741, nicht UL 3700. Presseberichte widersprechen sich, ob eine Zertifizierung einzelner Komponenten genügt, und PromptQuorum fand bei der Suche am 22. Dezember 2026 keine Aktualisierung der staatlichen Bau- und Brandschutzvorschriften für diese Geräte.
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern und sieht keine Vergütung für eingespeisten Strom vor; der vorgeschriebene Verbraucherhinweis besagt, dass überschüssiger Strom als Verbrauch berechnet werden kann.
+- Ist Steckersolar in Connecticut legal? Was Abschnitt 9 verlangt
+- <strong>Nach Abschnitt 9 des Connecticut Public Act 26-127 (Text gelesen am 22. Dezember 2026) ist ein „portable solar generation device“ ein Photovoltaikgerät, das nicht fest mit einem Bauwerk verbunden ist, höchstens 1.200 Watt leistet und für den Anschluss über eine normale 120-Volt-Steckdose hin
+- Ein Gerät, das diese Bedingungen erfüllt, ist von den Anforderungen an Netzanschlussvereinbarungen der Public Utilities Regulatory Authority ausgenommen, sofern hinter einem Zähler höchstens ein solches Gerät betrieben wird. Der Stromversorger darf keine Genehmigung verlangen, keine Gebühr erheben (
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, sodass ein Mietvertrag oder eine HOA-Regel weiterhin einschränken kann, wo Sie ein Panel anbringen. Diese Seite ist eine allgemeine Information und keine Rechtsberatung; lesen Sie das Gesetz und fragen Sie Ihren Versorger und die örtliche Bau
+- Unterzeichnet (Gesetzgebungsverlauf)
+- 1. Oktober 2026 (Abschnitt 9)
+- 1.200 W, normale 120-V-Steckdose
+- Versorger darf beides nicht verlangen
+- UL oder gleichwertiges Labor; UL 1741
+- Bau-, Brandschutz-, örtliche Regeln gelten
+- Hinweis: kann als Verbrauch gelten
+- Gibt es in Connecticut schon ein konformes Steckersolar-Set zu kaufen?
+- EcoFlow STREAM Ultra bei Amazon ansehen
+- <strong>Das Gesetz verlangt eine Zertifizierung durch UL oder ein gleichwertiges Labor sowie UL 1741 und nennt UL 3700 nicht; ob ein Set aus einzeln zertifizierten Teilen diesen Wortlaut erfüllt, ist in der Presse umstritten.</strong> CT Mirror (22. Oktober 2026) zitierte einen gemeinnützigen Anbiet
+- Die US-Produktseite von EcoFlow (gelesen am 22. Dezember 2026) führt das STREAM Ultra mit 1.499 US-Dollar (regulärer Preis 1.599 US-Dollar), mehrere Bundles sind als ausverkauft markiert, und nennt die Installation als Steckersolar-Gerät derzeit in Utah, Maryland, Connecticut und Colorado zulässig. 
+- Die Ersparnis hängt davon ab, wie viel Ertrag Sie zu Hause selbst nutzen. Der Electric Power Monthly der EIA (Tabelle 5.6.A) nennt für Oktober 2026 einen durchschnittlichen Haushaltspreis in Connecticut von 25,26 Cent pro kWh (vorläufig); je 100 kWh, die Sie zu Hause verbrauchen, ersetzen damit zu d
+- <strong>Bereit, Hardware zu vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-bal
+- Was ist bei Steckersolar in Connecticut noch ungeklärt?
+- <strong>CT Mirror berichtete am 22. Oktober 2026, dass die Aktualisierung der Bau- und Brandschutzvorschriften Connecticuts stockt, nachdem die Abgeordneten im April vorgeschlagene Änderungen abgelehnt hatten, und dass das Department of Administrative Services (DAS) des Bundesstaats keinen Zeitplan 
+- Laut demselben Bericht sagte eine Sprecherin von Eversource, nur zugelassene Geräte mit eingebauten Sicherheitsfunktionen sollten an das Stromnetz angeschlossen werden, und die Zertifizierungsprüfungen liefen. Ob ein bestimmter Aufbau rechtmäßig ist, hängt vom Gerät, der Steckdose, dem Gebäude und d
+- Ist Steckersolar in Connecticut derzeit legal?
+- Laut Public Act 26-127 gilt Abschnitt 9 seit dem 1. Oktober 2026 und befreit qualifizierte Geräte (bis 1.200 W, UL-zertifiziert, eines pro Zähler) von Netzanschlussvereinbarungen; Bau- und Brandschutzvorschriften und örtliche Regeln gelten weiter. Presseberichte beschreiben Unklarheit bei Zertifizie
+- Ist in Connecticut ein UL-3700-Zertifikat vorgeschrieben?
+- Das Gesetz (Text gelesen am 22. Dezember 2026) nennt UL oder ein gleichwertiges national anerkanntes Labor sowie UL 1741 und erwähnt UL 3700 nicht. Presseberichte widersprechen sich, ob eine Zertifizierung einzelner Komponenten genügt; prüfen Sie daher das Zertifikat jedes Sets, das Sie kaufen möcht
+- Muss ich ein Steckersolar-Gerät in Connecticut meinem Versorger melden?
+- Nach Abschnitt 9 darf der Versorger für ein qualifizierendes Gerät keine Genehmigung, Gebühren oder Zusatzgeräte verlangen, und er enthält keine Meldepflicht. Das Gerät muss aber den Verbraucherhinweis zu überschüssigem Strom tragen. Fragen Sie im Zweifel Ihren Versorger.
+- Kann meine HOA oder mein Vermieter in Connecticut Balkonsolar verbieten?
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, daher kann ein Mietvertrag oder eine HOA-Regel es weiterhin einschränken; prüfen Sie Ihre. Wie Colorado das handhabt, sehen Sie auf der <a href="/de/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Seite zu B
+- Das Gesetz sieht keine Vergütung für eingespeisten Strom vor. Der vorgeschriebene Hinweis besagt, dass überschüssiger Strom als Verbrauch berechnet wird, sofern der Zähler des Kunden kein Net Metering erlaubt, und CT Mirror berichtet, ältere Zähler erfassten eingespeisten Strom möglicherweise nicht 
+- Warum ist Connecticuts Steckersolar-Regel Teil eines größeren Gesetzes?
+- Der Public Act 26-127 mit dem Titel „An Act Concerning Renewable Power Generation“ weist außerdem die Regulierungsbehörde an, Nachfolgeprogramme für Solarförderung zu entwickeln, richtet ein Pilotförderprogramm der Connecticut Green Bank für Heimspeicher ein und ordnet eine Machbarkeitsstudie zu ein
+- [Connecticut General Assembly: Status von HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — Titel, Gesetzgebungsverlauf und Unterzeichnungseintrag, gelesen am 22. Dezember 2026
+- [Public Act 26-127, Gesetzestext (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — Abschnitte 9 und 10, in Kraft ab 1. Oktober 2026, gelesen am 22. Dezember 2026
+- [Gouverneur Lamont: Pressemitteilung vom 15. Juli 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — kündigt das unterzeichnete Gesetz an
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22. Oktober 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — Stand der Vorschriften, Zertifizierungsstreit, Äußerungen des Versorgers
+- [pv magazine USA: Hoymiles, UL-3700-Zertifizierung auf Systemebene, 17. Dezember 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — vom Unternehmen gemeldete Zertifizierung durch CSA Group
+- [U.S. Energy Information Administration: Electric Power Monthly, Tabelle 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — durchschnittlicher Haushaltspreis in Connecticut, Oktober 2026 (vorläufig)
+- [EcoFlow US: Produktseite STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — Preis und Herstelleraussage zu zulässigen Bundesstaaten, gelesen am 22. Dezember 2026
+- Solaire de balcon au Connecticut : légal ? | Prompt Bites
+- La loi 26-127 du Connecticut (HB 5340) exempte le solaire enfichable jusqu\'à 1 200 W d\'accord d\'interconnexion depuis oct. 2026. Pas un avis juridique.
+- **La loi 26-127 du Connecticut (Public Act 26-127, HB 5340), en vigueur depuis le 1er octobre 2026, exempte d\'accord d\'interconnexion les appareils solaires enfichables jusqu\'à 1 200 W qui remplissent ses conditions : certification UL, UL 1741, un appareil par compteur et respect des codes.**
+- Sous conditions. Selon le Public Act 26-127, signé le 4 juin 2026 d\'après l\'historique législatif, la section 9 s\'applique depuis le 1er octobre 2026 et exempte les appareils solaires enfichables qualifiés d\'accord d\'interconnexion avec le fournisseur d\'électricité. Les codes du bâtiment et de
+- Jusqu\'à 1 200 W sur une prise standard de 120 V, un appareil par compteur
+- Conditions de la loi : certification UL ou d\'un laboratoire équivalent, UL 1741, une fonction empêchant l\'injection pendant une coupure, un avertissement au consommateur sur l\'énergie excédentaire
+- Le fournisseur ne peut exiger ni accord, ni frais, ni équipement supplémentaire ; les codes du bâtiment et de sécurité incendie de l\'État et les règlements locaux restent applicables
+- La loi ne contient aucune disposition sur les copropriétés ou les propriétaires bailleurs : vérifiez votre bail ou le règlement de copropriété
+- L\'historique de l\'Assemblée générale du Connecticut indique que le HB 5340 (Public Act 26-127) a été signé par le gouverneur le 4 juin 2026 ; sa section sur le solaire enfichable, la section 9, est entrée en vigueur le 1er octobre 2026.
+- Un appareil qualifié n\'est pas fixé de façon permanente, délivre jusqu\'à 1 200 W, est conçu pour une prise standard de 120 V derrière le compteur, est certifié par UL ou un laboratoire équivalent selon UL 1741 et ne peut pas alimenter le bâtiment pendant une panne ; un seul appareil de ce type par
+- La loi cite UL 1741, pas UL 3700. Les articles de presse divergent sur la question de savoir si une certification au niveau des composants suffit, et PromptQuorum n\'a trouvé aucune mise à jour des codes du bâtiment et de sécurité incendie de l\'État pour ces appareils lors de sa recherche du 22 déc
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs et ne prévoit aucune rémunération de l\'énergie injectée ; l\'avertissement au consommateur qu\'elle impose indique que l\'énergie excédentaire peut être facturée comme consommation.
+- Le solaire enfichable est-il légal au Connecticut ? Ce qu\'exige la section 9
+- <strong>Selon la section 9 du Public Act 26-127 du Connecticut (texte lu le 22 décembre 2026), un « portable solar generation device » est un dispositif photovoltaïque qui n\'est pas fixé de façon permanente à une structure, a une puissance maximale de 1 200 watts et est conçu pour se brancher sur u
+- Un appareil qui remplit ces conditions est exempté des exigences d\'accord d\'interconnexion fixées par la Public Utilities Regulatory Authority, à condition qu\'un seul appareil de ce type soit utilisé derrière un compteur. Le fournisseur d\'électricité ne peut ni exiger d\'autorisation, ni facture
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs ; un bail ou un règlement de copropriété peut donc encore limiter l\'endroit où vous fixez un panneau. Cette page est une information générale, pas un avis juridique ; lisez la loi et interrogez votre fournisseur d\'électric
+- 1er octobre 2026 (section 9)
+- 1 200 W, prise standard de 120 V
+- Le fournisseur ne peut les exiger
+- UL ou labo équivalent ; UL 1741
+- Codes du bâtiment, incendie, règles locales
+- Avertissement : peut être facturée
+- Aucune disposition dans la loi
+- Peut-on déjà acheter un kit enfichable conforme au Connecticut ?
+- Voir l\'EcoFlow STREAM Ultra sur Amazon
+- <strong>La loi exige une certification par UL ou un laboratoire équivalent ainsi que UL 1741 et ne cite pas UL 3700 ; la presse est partagée sur la question de savoir si un kit composé de pièces certifiées séparément satisfait à ce texte.</strong> CT Mirror (22 octobre 2026) a cité un vendeur à but 
+- La page produit américaine d\'EcoFlow (lue le 22 décembre 2026) affiche le STREAM Ultra à 1 499 dollars US (prix normal 1 599 dollars US), plusieurs lots étant indiqués comme épuisés, et indique que l\'installation enfichable du produit est actuellement autorisée dans l\'Utah, le Maryland, le Connec
+- Les économies dépendent de la part de la production que vous consommez chez vous. L\'Electric Power Monthly de l\'EIA (tableau 5.6.A) indique un prix résidentiel moyen de 25,26 cents par kWh dans le Connecticut en octobre 2026 (provisoire) ; chaque tranche de 100 kWh consommée chez vous remplace don
+- <strong>Prêt à comparer le matériel ?</strong> Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">meilleurs choix de batteries domestiques US pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure
+- Que reste-t-il d\'incertain pour le solaire enfichable au Connecticut ?
+- <strong>CT Mirror a rapporté le 22 octobre 2026 que la mise à jour des codes du bâtiment et de sécurité incendie du Connecticut était bloquée depuis que les élus avaient rejeté en avril des révisions proposées, et que le Department of Administrative Services (DAS) de l\'État n\'avait donné aucun cal
+- Selon le même article, une porte-parole d\'Eversource a déclaré que seuls des appareils approuvés dotés de dispositifs de sécurité intégrés devraient être raccordés au réseau électrique, et que des essais de certification sont en cours. La licéité d\'une installation donnée dépend de l\'appareil, de
+- Le solaire enfichable est-il légal dans le Connecticut actuellement ?
+- Selon le Public Act 26-127, la section 9 s\'applique depuis le 1er octobre 2026 et exempte les appareils qualifiés (jusqu\'à 1 200 W, certifiés UL, un par compteur) d\'accord d\'interconnexion ; les codes du bâtiment et de sécurité incendie et les règles locales restent applicables. La presse décrit
+- Un certificat UL 3700 est-il exigé dans le Connecticut ?
+- La loi (texte lu le 22 décembre 2026) cite UL ou un laboratoire équivalent reconnu au niveau national ainsi que UL 1741, et ne mentionne pas UL 3700. La presse diverge sur la question de savoir si une certification au niveau des composants suffit ; vérifiez donc le certificat de tout kit que vous co
+- Dois-je informer mon fournisseur d\'électricité d\'un appareil solaire enfichable dans le Connecticut ?
+- Selon la section 9, le fournisseur ne peut exiger ni autorisation, ni frais, ni équipement supplémentaire pour un appareil qualifié, et elle ne contient aucune obligation de déclaration. L\'appareil doit toutefois porter l\'avertissement au consommateur sur l\'énergie excédentaire. En cas de doute, 
+- Ma copropriété ou mon bailleur dans le Connecticut peut-il interdire le solaire de balcon ?
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs ; un bail ou un règlement de copropriété peut donc encore le restreindre, vérifiez les vôtres. Pour voir comment le Colorado traite ce point, consultez la <a href="/fr/prompt-bites/is-balcony-solar-legal-colorado" class="tex
+- La loi ne prévoit aucune rémunération de l\'énergie injectée. L\'avertissement imposé indique que l\'énergie excédentaire est facturée comme consommation, sauf si le compteur du client permet la compensation nette, et CT Mirror rapporte que des compteurs anciens peuvent ne pas enregistrer correcteme
+- Pourquoi la règle sur le solaire enfichable du Connecticut fait-elle partie d\'une loi plus large ?
+- Le Public Act 26-127, intitulé « An Act Concerning Renewable Power Generation », charge aussi le régulateur de l\'électricité d\'élaborer des programmes solaires successeurs, crée un programme pilote d\'incitation de la Connecticut Green Bank pour le stockage d\'énergie résidentiel et ordonne une ét
+- [Connecticut General Assembly : état du HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — titre, historique et mention de la signature, lu le 22 décembre 2026
+- [Public Act 26-127, texte promulgué (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — sections 9 et 10, en vigueur le 1er octobre 2026, lu le 22 décembre 2026
+- [Gouverneur Lamont : communiqué du 15 juillet 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — annonce la loi signée
+- [CT Mirror : Are plug-in solar panels legal? Confusion abounds in CT, 22 octobre 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — état des codes, désaccord sur la certification, déclarations du fournisseur
+- [pv magazine USA : Hoymiles, certification UL 3700 au niveau du système, 17 décembre 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certification par CSA Group annoncée par l\'entreprise
+- [U.S. Energy Information Administration : Electric Power Monthly, tableau 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiel moyen dans le Connecticut, octobre 2026 (provisoire)
+- [EcoFlow US : page produit STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — prix et déclaration du fabricant sur les États autorisés, lus le 22 décembre 2026
+- コネチカット州のバルコニーソーラーは合法？条件と注意点
+- コネチカット州のPublic Act 26-127（HB 5340）は、1,200Wまでのプラグイン式ソーラーを2026年10月1日から系統連系契約の対象外としています。法的助言ではありません。
+- **コネチカット州のPublic Act 26-127（HB 5340）は2026年10月1日から施行されており、1,200Wまでのプラグイン式ソーラー機器を、UL認証、UL 1741、1メーターにつき1台、建築基準への適合という条件を満たす場合に限り、系統連系契約の対象外としています。**
+- 条件付きです。議会の法案履歴では2026年6月4日に署名されたPublic Act 26-127によると、第9条は2026年10月1日から適用され、条件を満たすプラグイン式ソーラー機器を電力会社との系統連系契約の対象外としています。建築・消防規則と地域の規則は引き続き適用されます。法的助言ではありません。
+- 標準の120Vコンセントで最大1,200W、1メーターにつき1台
+- 法律上の条件：ULまたは同等の試験機関による認証、UL 1741、停電時に建物へ送電しない機能、余剰電力に関する消費者向け警告
+- 電力会社は承認・手数料・追加機器を要求できません。州の建築・消防規則と地域の条例は引き続き適用されます
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約を確認してください
+- コネチカット州議会の法案履歴によると、HB 5340（Public Act 26-127）は2026年6月4日に知事が署名しました。プラグイン式ソーラーを扱う第9条は2026年10月1日に施行されました。
+- 対象機器は、建物に恒久的に固定されず、出力が最大1,200Wで、メーターの内側にある標準の120Vコンセントに接続する設計で、ULまたは同等の試験機関がUL 1741に基づいて認証し、停電時に建物へ送電しないものです。免除されるのは1メーターにつき1台のみです。
+- この法律が挙げているのはUL 3700ではなくUL 1741です。部品単位の認証で足りるかどうかは報道で見解が分かれており、2026年12月22日にPromptQuorumが検索した時点では、これらの機器向けの州建築・消防規則の更新は見つかりませんでした。
+- この法律にはHOAや家主に関する規定がなく、逆潮流分への支払いも定めていません。義務付けられた消費者向け警告は、余剰電力が使用量として課金される可能性があると述べています。
+- コネチカット州でプラグイン式ソーラーは合法ですか？第9条の要件
+- <strong>コネチカット州Public Act 26-127の第9条（2026年12月22日に読み取った条文）によると、「portable solar generation device」とは、構造物に恒久的に固定されず、最大出力が1,200ワットで、顧客のメーターの内側にある標準の120ボルトコンセントに接続するよう設計された太陽光発電機器です。</strong> この法律はさらに条件を定めています。主に顧客自身の消費の一部を賄う目的であること、州建築基準、全米電気規程（NFPA 70）、IEEE 1547を満たすこと、Underwriters Laboratoriesまたは同等の全国的
+- これらの条件を満たす機器は、メーターの内側で使用する機器が1台以下である場合に限り、公益事業規制当局（PURA）が定める系統連系契約の要件から除外されます。電力会社は、承認の取得を求めること、手数料を課すこと（機器自体の使用に伴う料金を除く）、追加の制御装置を設置させることができず、機器による損害や傷害について責任を負いません。この法律は、州建築基準、消防安全規則、州消防予防規則、地域の条例から機器を免除するものではないと明記しています。同じく2026年10月1日に施行された第10条は、建築・消防の規則担当者に、次回の改正で安全な設置のための規定を検討するよう求めています。
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約によってパネルの設置場所が制限される可能性があります。このページは一般的な情報であり法的助言ではありません。法律の条文を読み、電力会社と地元の建築担当部署に確認してください。
+- コネチカット州で適合するプラグイン式キットはもう購入できますか？
+- AmazonでEcoFlow STREAM Ultraを見る
+- <strong>この法律が求めるのはULまたは同等の試験機関による認証とUL 1741で、UL 3700は挙げていません。個別に認証された部品で組んだキットがこの文言を満たすかどうかは、報道で意見が分かれています。</strong> CT Mirror（2026年10月22日）は、部品単位の認証で市販のほとんどのキットが対象になるという非営利の販売団体の見解と、認証済み部品を組み合わせたシステムが自動的に認証済みになるわけではないというUL Solutionsの幹部の発言を伝えました。pv magazine USAは2026年12月17日、Hoymilesがプラグイン式キットとして初のシステム
+- EcoFlowの米国向け製品ページ（2026年12月22日に読み取ったもの）はSTREAM Ultraを1,499米ドル（通常価格1,599米ドル）で掲載し、複数のセットを売り切れと表示しています。また、この製品のプラグイン式設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると記しています。これはメーカー自身の説明であり、PromptQuorumは法律の条件に照らして製品を確認していません。同じページは脚注で、ユタ州のH.B. 340による制限のため、この製品の販売とプラグアンドプレイ設置はユタ州内に限られ、購入者が適用される法令を順守する全責任を負うとも記しています
+- 節約額は、発電した電力のうち自宅で使う量によって決まります。米国エネルギー情報局（EIA）のElectric Power Monthly（表5.6.A）は、2026年10月のコネチカット州の住宅用平均価格を1kWhあたり25.26セント（暫定値）としており、この平均価格では、自宅で使う100kWhにつき約25米ドルの購入電力を置き換える計算になります。法律が義務付ける警告のとおり、余剰分はクレジットされず使用量として課金される可能性があります。
+- <strong>ハードウェアを比較しますか？</strong> <a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国製ホームバッテリーの現行おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow対Anker対Zendureの
+- コネチカット州のプラグイン式ソーラーで未解決のことは何ですか？
+- <strong>CT Mirrorは2026年10月22日に、4月に議員が改正案を否決して以降、コネチカット州の建築・消防規則の更新が止まっており、州の行政サービス局（DAS）は規則改正の時期を示していないと報じました。</strong> 同じ記事によると、新しいコンセントの設置や回路の変更には許可と検査が必要で、規則の執行は各自治体の建築担当官と消防署が担っています。消防長協会（Connecticut Fire Marshals Association）の代表はCT Mirrorに、州の新しい規則がなければ地元当局はこれらの機器が安全基準を満たしているか確認できないと述べ、「Until a 
+- 同じ記事によると、Eversourceの広報担当者は、承認され安全機能を内蔵した機器だけを電力系統に接続すべきであり、認証機関との試験が進められていると述べました。個々の設置が適法かどうかは、機器、コンセント、建物、自治体によって異なります。設置前に電力会社と地元の建築担当部署に確認してください。このページは、機器や設置が電気的に安全かどうかを評価するものではありません。DASはCT Mirrorに、すべての機器や設置が安全で規則に適合していると一律に保証することはできないと述べています。
+- コネチカット州で今、プラグイン式ソーラーは合法ですか？
+- Public Act 26-127によると、第9条は2026年10月1日から適用され、条件を満たす機器（1,200Wまで、UL認証済み、1メーターにつき1台）を系統連系契約の対象外としています。建築・消防規則と地域の規則は引き続き適用されます。報道は、認証と規則をめぐる混乱を伝えています。法的助言ではありません。
+- コネチカット州ではUL 3700の証明書が必要ですか？
+- この法律（2026年12月22日に読み取った条文）が挙げているのはULまたは同等の全国的に認められた試験機関とUL 1741で、UL 3700には触れていません。部品単位の認証で足りるかどうかは報道で意見が分かれているため、購入予定のキットの証明書を確認してください。
+- コネチカット州でプラグイン式ソーラー機器を電力会社に届け出る必要がありますか？
+- 第9条によると、電力会社は条件を満たす機器について承認、手数料、追加機器を要求できず、同条に届出義務の定めはありません。ただし、機器には余剰電力に関する消費者向け警告が必要です。不明な場合は電力会社に確認してください。
+- コネチカット州でHOAや家主はバルコニーソーラーを禁止できますか？
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約で制限される可能性があります。ご自身の契約や規約を確認してください。コロラド州の扱いについては、<a href="/ja/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">コロラド州のバルコニーソーラーのページ</a>をご覧ください。
+- この法律は、逆潮流分への支払いを定めていません。義務付けられた警告は、顧客のメーターがネットメータリングに対応していない限り、余剰電力は使用量として課金されると述べています。CT Mirrorは、古いメーターでは逆潮流分が正しく記録されない可能性があると報じています。お使いのメーターについては電力会社に確認してください。
+- なぜコネチカット州のプラグイン式ソーラー規定はより大きな法律の一部なのですか？
+- 「An Act Concerning Renewable Power Generation」と題するPublic Act 26-127は、公益事業規制当局に後継のソーラープログラムの策定を指示し、コネチカット・グリーンバンクによる家庭用蓄電のパイロット支援プログラムを設け、アグリボルタイクス向け支援プログラムの実現可能性調査を命じています。第9条がそのプラグイン式ソーラーに関する部分です。
+- [コネチカット州議会：HB 5340の審議状況、Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 名称、法案履歴、署名の記載（2026年12月22日に読み取った）
+- [Public Act 26-127 制定条文（PDF）](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 第9条・第10条、2026年10月1日施行（2026年12月22日に読み取った）
+- [ラモント知事：2026年7月15日のプレスリリース](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 署名された法律の発表
+- [CT Mirror：Are plug-in solar panels legal? Confusion abounds in CT（2026年10月22日）](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 規則の状況、認証をめぐる意見の相違、電力会社のコメント
+- [pv magazine USA：Hoymilesのシステムレベル UL 3700認証（2026年12月17日）](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 同社が報告したCSA Groupによる認証
+- [米国エネルギー情報局：Electric Power Monthly、表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — コネチカット州の住宅用平均価格、2026年10月（暫定値）
+- [EcoFlow US：STREAM Ultra製品ページ](https://us.ecoflow.com/products/stream-ultra) — 価格と、設置が認められる州に関するメーカーの説明（2026年12月22日に読み取った）
+- 康涅狄格州阳台太阳能合法吗？ | Prompt Bites
+- 康涅狄格州第26-127号公共法案（HB 5340）自2026年10月1日起，将不超过1,200W的插电式太阳能设备排除在并网协议要求之外。不构成法律意见。
+- **康涅狄格州第26-127号公共法案（HB 5340）自2026年10月1日起生效，规定不超过1,200W的插电式太阳能设备，只要满足UL认证、UL 1741、每个电表一台以及符合建筑规范等条件，即可不受并网协议要求约束。**
+- 有条件。根据立法机构的法案记录于2026年6月4日签署的第26-127号公共法案，第9条自2026年10月1日起适用，使符合条件的插电式太阳能设备不受电力公司并网协议要求约束。建筑和消防规范以及地方规定仍然适用。不构成法律意见。
+- 通过标准120V插座最高1,200W，每个电表一台
+- 法案条件：UL或同等实验室认证、UL 1741、停电时防止向建筑反向供电的功能、关于多余电量的消费者警示
+- 电力公司不得要求批准、收费或额外设备；州建筑和消防规范及地方条例仍然适用
+- 该法案没有关于HOA或房东的条款，请查看你的租约或HOA规则
+- 康涅狄格州议会的法案记录显示，HB 5340（第26-127号公共法案）于2026年6月4日由州长签署；其中涉及插电式太阳能的第9条于2026年10月1日生效。
+- 符合条件的设备不得永久固定，输出不超过1,200W，设计用于电表后侧的标准120V插座，经UL或同等实验室按UL 1741认证，且停电时不能向建筑供电；每个电表只有一台此类设备可获豁免。
+- 该法案列明的是UL 1741，而不是UL 3700。媒体报道对仅做部件级认证是否足够存在分歧；2026年12月22日PromptQuorum检索时，未发现针对这类设备的州建筑和消防规范有更新。
+- 该法案没有关于HOA或房东的条款，也没有规定对输出电量付费；其要求的消费者警示称，多余电量可能按用电量计费。
+- <strong>根据康涅狄格州第26-127号公共法案第9条（2026年12月22日阅读的文本），“portable solar generation device”是指不永久固定在建筑结构上、最大输出为1,200瓦、设计为通过客户电表后侧的标准120伏插座连接的光伏发电设备。</strong> 该法案还附加了条件：设备主要用于抵消客户自身的部分用电；符合州建筑规范、美国国家电气规范（NFPA 70）和IEEE 1547；经Underwriters Laboratories或同等的全国认可检测实验室认证并符合UL 1741；具备停电时防止其向建筑供电的功能；并带有消费者警示，说明除非客户的电表
+- 满足这些条件的设备，在电表后侧使用的此类设备不超过一台的前提下，不受公用事业监管机构（PURA）规定的并网协议要求约束。电力公司不得要求事先批准、收取费用（设备自身使用产生的费用除外）或加装控制装置，也不对设备造成的损害或伤害承担责任。该法案明确表示，它并不使设备免于遵守州建筑规范、消防安全规范、州消防预防规范或地方条例。同样自2026年10月1日起生效的第10条，要求规范主管部门在下一次修订中考虑安全安装的相关条款。
+- 该法案没有关于HOA或房东的条款，因此租约或HOA规则仍可能限制你安装面板的位置。本页为一般信息，不构成法律意见；请阅读法案原文，并咨询你的电力公司和当地建筑主管部门。
+- 在 Amazon 查看 EcoFlow STREAM Ultra
+- <strong>该法案要求UL或同等实验室认证以及UL 1741，并未点名UL 3700；由分别认证的部件组成的套件是否符合这一措辞，媒体报道中存在争议。</strong> CT Mirror（2026年10月22日）引述一家非营利销售机构的说法，称部件级认证涵盖市面上大多数套件，同时引述UL Solutions一位高管的话，称由已认证部件组装的系统并不自动获得认证。pv magazine USA于2026年12月17日报道，Hoymiles称其获得了插电式套件的首个系统级UL 3700认证，由CSA Group颁发，仅限所列型号和部件。PromptQuorum没有见到该证书，也没有核实任何产
+- EcoFlow美国产品页面（2026年12月22日阅读）将STREAM Ultra标价为1,499美元（原价1,599美元），多个套装显示为售罄，并称该产品的插电式安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准。这是厂商自己的说法；PromptQuorum没有对照该法案的条件核查这款产品。 同一页面还在脚注中说明，由于犹他州H.B. 340的限制，该产品仅可在犹他州销售和即插即用安装，买家须自行负责遵守适用的法律法规。
+- 节省多少取决于你在家中实际使用多少发电量。美国能源信息署（EIA）的《电力月报》（表5.6.A）给出的2026年10月康涅狄格州居民平均电价为每千瓦时25.26美分（初步数据），按这一平均价格，家中每使用100千瓦时就相当于少购买约25美元的电力。按该法案要求的消费者警示，多余的发电量可能按用电量计费，而不是获得抵扣。
+- <strong>想比较硬件？</strong> 可参考<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家庭电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow对比Anker对比Zendure生态系统比较</a>——这只是产品链
+- <strong>CT Mirror于2026年10月22日报道，自4月议员否决了拟议的修订以来，康涅狄格州建筑和消防规范的更新陷入停滞，州行政服务部（DAS）没有给出修订规范的时间表。</strong> 同一篇报道称，安装新插座或改动线路需要许可和检查，规范由各城镇的建筑检查人员和消防官员执行。康涅狄格州消防官员协会（Connecticut Fire Marshals Association）的一位代表对CT Mirror表示，没有新的州规范，地方官员就无法确保这些设备符合安全标准，并说：“Until a code is passed, it\'s not legal in Connectic
+- 同一篇报道称，Eversource的一位发言人表示，只有经批准且内置安全功能的设备才应接入电网，认证机构的测试正在进行。某一具体安装是否合法，取决于设备、插座、建筑和所在城镇；安装前请向你的电力公司和当地建筑主管部门确认。本页不评估任何设备或安装在电气上是否安全；DAS对CT Mirror表示，无法一概保证每一台设备或每一处安装都安全或符合规范。
+- 根据第26-127号公共法案，第9条自2026年10月1日起适用，使符合条件的设备（不超过1,200W、经UL认证、每个电表一台）不受并网协议要求约束；建筑和消防规范及地方规定仍然适用。媒体报道称认证和规范方面存在混乱。不构成法律意见。
+- 该法案（2026年12月22日阅读的文本）列明的是UL或同等的全国认可实验室以及UL 1741，并未提及UL 3700。媒体报道对仅做部件级认证是否足够存在分歧，因此请查看你打算购买的套件的证书。
+- 在康涅狄格州，我需要向电力公司申报插电式太阳能设备吗？
+- 根据第9条，电力公司不得对符合条件的设备要求批准、收费或额外设备，该条也没有申报义务。但设备必须带有关于多余电量的消费者警示。如有疑问，请询问你的电力公司。
+- 该法案没有关于HOA或房东的条款，因此租约或HOA规则仍可能加以限制，请查看你自己的规定。想了解科罗拉多州如何处理，请参见<a href="/zh/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">科罗拉多州阳台太阳能页面</a>。
+- 该法案没有规定对输出电量付费。其要求的警示称，除非客户的电表允许净计量，否则多余电量将按用电量计费；CT Mirror报道称，较旧的电表可能无法正确记录输出的电量。请向电力公司咨询你的电表情况。
+- 为什么康涅狄格州的插电式太阳能规定属于一项更大的法案？
+- 题为“An Act Concerning Renewable Power Generation”的第26-127号公共法案，还指示电力监管机构制定后续太阳能计划，设立由康涅狄格绿色银行（Connecticut Green Bank）负责的家用储能试点激励计划，并要求对农业光伏激励计划的可行性开展研究；第9条是其中关于插电式太阳能的部分。
+- [康涅狄格州议会：HB 5340法案状态，第26-127号公共法案](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 名称、法案记录和签署条目（2026年12月22日阅读）
+- [第26-127号公共法案正式文本（PDF）](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 第9条和第10条，自2026年10月1日起生效（2026年12月22日阅读）
+- [拉蒙特州长：2026年7月15日新闻稿](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 宣布已签署的法案
+- [CT Mirror：Are plug-in solar panels legal? Confusion abounds in CT（2026年10月22日）](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 规范现状、认证争议、电力公司的说法
+- [pv magazine USA：Hoymiles系统级UL 3700认证（2026年12月17日）](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 公司称由CSA Group颁发的认证
+- [美国能源信息署：《电力月报》表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 康涅狄格州居民平均电价，2026年10月（初步数据）
+- [EcoFlow美国：STREAM Ultra产品页面](https://us.ecoflow.com/products/stream-ultra) — 价格以及厂商关于获准州的说法（2026年12月22日阅读）
+- Solar de balcón en Connecticut: ¿es legal? | Prompt Bites
+- La Public Act 26-127 de Connecticut (HB 5340) exime a la solar enchufable de hasta 1.200 W de interconexión desde el 1 oct. 2026. No es asesoría legal.
+- **La Public Act 26-127 de Connecticut (HB 5340), en vigor desde el 1 de octubre de 2026, exime de acuerdos de interconexión a los dispositivos solares enchufables de hasta 1.200 W que cumplan sus condiciones: certificación UL, UL 1741, un dispositivo por contador y cumplimiento de los códigos.**
+- Con condiciones. Según la Public Act 26-127, firmada el 4 de junio de 2026 según el historial legislativo, la sección 9 se aplica desde el 1 de octubre de 2026 y exime a los dispositivos solares enchufables que cumplan los requisitos de los acuerdos de interconexión con la compañía eléctrica. Los có
+- Hasta 1.200 W en un enchufe estándar de 120 V, un dispositivo por contador
+- Condiciones de la ley: certificación UL o de un laboratorio equivalente, UL 1741, una función que evite la inyección durante un apagón, una advertencia al consumidor sobre el excedente
+- La compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales; los códigos de construcción y de incendios del estado y las ordenanzas locales siguen aplicándose
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores: revisa tu contrato de alquiler o el reglamento de tu HOA
+- El historial de la Asamblea General de Connecticut indica que la HB 5340 (Public Act 26-127) fue firmada por el gobernador el 4 de junio de 2026; su sección sobre solar enchufable, la sección 9, entró en vigor el 1 de octubre de 2026.
+- Un dispositivo que cumple los requisitos no está fijado de forma permanente, entrega hasta 1.200 W, está diseñado para un enchufe estándar de 120 V detrás del contador, está certificado por UL o un laboratorio equivalente según UL 1741 y no puede alimentar el edificio durante un apagón; solo se exim
+- La ley menciona UL 1741, no UL 3700. Los reportes de prensa discrepan sobre si basta una certificación a nivel de componentes, y PromptQuorum no encontró ninguna actualización de los códigos de construcción y de incendios del estado para estos dispositivos en su búsqueda del 22 de diciembre de 2026.
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores y no establece pago por la energía exportada; la advertencia al consumidor que exige indica que el excedente puede facturarse como consumo.
+- ¿Es legal la solar enchufable en Connecticut? Qué exige la sección 9
+- <strong>Según la sección 9 de la Public Act 26-127 de Connecticut (texto leído el 22 de diciembre de 2026), un «portable solar generation device» es un dispositivo fotovoltaico que no está fijado de forma permanente a una estructura, tiene una potencia máxima de 1.200 vatios y está diseñado para con
+- Un dispositivo que cumpla estas condiciones queda exento de los requisitos de acuerdo de interconexión fijados por la Public Utilities Regulatory Authority, siempre que no se use más de uno detrás de un contador. La compañía eléctrica no puede exigir aprobación, cobrar cargos (salvo los que genere e
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores, así que un contrato de alquiler o el reglamento de una HOA aún puede limitar dónde colocas un panel. Esta página es información general, no asesoría legal; lee la ley y consulta a tu compañía eléctrica y a la oficina local de construc
+- 1 de octubre de 2026 (sección 9)
+- 1.200 W, enchufe estándar de 120 V
+- Dispositivos por contador
+- La compañía no puede exigirlos
+- UL o laboratorio equivalente; UL 1741
+- Rigen códigos de construcción, incendios y locales
+- Advertencia: puede facturarse como consumo
+- Sin disposición en la ley
+- ¿Ya se puede comprar un kit enchufable conforme en Connecticut?
+- Ver el EcoFlow STREAM Ultra en Amazon
+- <strong>La ley exige certificación por UL o un laboratorio equivalente y UL 1741, y no menciona UL 3700; si un kit formado por piezas certificadas por separado cumple ese texto es motivo de disputa en la prensa.</strong> CT Mirror (22 de octubre de 2026) citó a un vendedor sin fines de lucro que afi
+- La página de producto de EcoFlow para EE. UU. (leída el 22 de diciembre de 2026) indica el STREAM Ultra a 1.499 dólares estadounidenses (precio habitual 1.599 dólares), con varios paquetes marcados como agotados, y afirma que la instalación enchufable del producto está permitida actualmente en Utah,
+- El ahorro depende de cuánta producción uses en casa. El Electric Power Monthly de la EIA (tabla 5.6.A) indica un precio residencial medio en Connecticut de 25,26 centavos de dólar por kWh en octubre de 2026 (provisional), de modo que cada 100 kWh que consumas en casa sustituyen unos 25 dólares de co
+- <strong>¿Listo para comparar equipos?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anke
+- ¿Qué sigue sin resolverse en la solar enchufable de Connecticut?
+- <strong>CT Mirror informó el 22 de octubre de 2026 de que la actualización de los códigos de construcción y de incendios de Connecticut estaba estancada tras rechazar los legisladores en abril las revisiones propuestas, y de que el Department of Administrative Services (DAS) del estado no dio plazos
+- Según el mismo reportaje, una portavoz de Eversource dijo que solo deberían conectarse a la red eléctrica dispositivos aprobados con funciones de seguridad integradas, y que se están realizando pruebas de certificación. Que una instalación concreta sea lícita depende del dispositivo, del enchufe, de
+- ¿Es legal ahora mismo la solar enchufable en Connecticut?
+- Según la Public Act 26-127, la sección 9 se aplica desde el 1 de octubre de 2026 y exime a los dispositivos que cumplan los requisitos (hasta 1.200 W, certificados por UL, uno por contador) de los acuerdos de interconexión; los códigos de construcción y de incendios y las normas locales siguen aplic
+- ¿Se exige un certificado UL 3700 en Connecticut?
+- La ley (texto leído el 22 de diciembre de 2026) menciona UL o un laboratorio equivalente reconocido a nivel nacional y UL 1741, y no menciona UL 3700. La prensa discrepa sobre si basta la certificación a nivel de componentes, así que revisa el certificado de cualquier kit que pienses comprar.
+- ¿Tengo que avisar a mi compañía eléctrica de un dispositivo solar enchufable en Connecticut?
+- Según la sección 9, la compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales para un dispositivo que cumpla los requisitos, y no contiene ninguna obligación de notificación. El dispositivo debe llevar, eso sí, la advertencia al consumidor sobre el excedente. Si tienes dudas, p
+- ¿Pueden mi HOA o mi arrendador en Connecticut prohibir la energía solar de balcón?
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores, así que un contrato de alquiler o el reglamento de una HOA aún pueden restringirla; revisa los tuyos. Para ver cómo lo trata Colorado, consulta la <a href="/es/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:un
+- La ley no establece ningún pago por la energía exportada. La advertencia exigida indica que el excedente se factura como consumo salvo que el contador del cliente permita la medición neta, y CT Mirror informa de que los contadores antiguos pueden no registrar bien la energía exportada. Pregunta a tu
+- ¿Por qué la norma de solar enchufable de Connecticut forma parte de una ley más grande?
+- La Public Act 26-127, titulada «An Act Concerning Renewable Power Generation», también encarga al regulador eléctrico que desarrolle programas solares sucesores, crea un programa piloto de incentivos de la Connecticut Green Bank para almacenamiento de energía residencial y ordena un estudio de viabi
+- [Connecticut General Assembly: estado de la HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — título, historial y anotación de la firma, leído el 22 de diciembre de 2026
+- [Public Act 26-127, texto promulgado (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — secciones 9 y 10, en vigor desde el 1 de octubre de 2026, leído el 22 de diciembre de 2026
+- [Gobernador Lamont: comunicado del 15 de julio de 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — anuncia la ley firmada
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22 de octubre de 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — estado de los códigos, disputa sobre la certificación, comentarios de la compañía eléctrica
+- [pv magazine USA: Hoymiles, certificación UL 3700 a nivel de sistema, 17 de diciembre de 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certificación de CSA Group comunicada por la empresa
+- [U.S. Energy Information Administration: Electric Power Monthly, tabla 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — precio residencial medio en Connecticut, octubre de 2026 (provisional)
+- [EcoFlow EE. UU.: página de producto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — precio y declaración del fabricante sobre los estados permitidos, leídos el 22 de diciembre de 2026
+- Solar de varanda em Connecticut: é legal? | Prompt Bites
+- Desde 1º/10/2026, a Public Act 26-127 de Connecticut (HB 5340) isenta solar plug-in de até 1.200 W de acordo de interconexão. Não é consultoria jurídica.
+- **A Public Act 26-127 de Connecticut (HB 5340), em vigor desde 1º de outubro de 2026, isenta de acordos de interconexão os dispositivos solares plug-in de até 1.200 W que cumpram suas condições: certificação UL, UL 1741, um dispositivo por medidor e conformidade com os códigos de obras.**
+- Com condições. Segundo a Public Act 26-127, sancionada em 4 de junho de 2026 conforme o histórico legislativo, a seção 9 vale desde 1º de outubro de 2026 e isenta os dispositivos solares plug-in que cumpram os requisitos de acordos de interconexão com a concessionária. Os códigos de obras e de incên
+- Até 1.200 W em uma tomada padrão de 120 V, um dispositivo por medidor
+- Condições da lei: certificação UL ou de laboratório equivalente, UL 1741, um recurso que impeça a injeção durante uma queda de energia, um aviso ao consumidor sobre o excedente
+- A concessionária não pode exigir aprovação, taxas nem equipamentos extras; os códigos de obras e de incêndio do estado e as normas locais continuam valendo
+- A lei não traz nenhuma disposição sobre HOA ou locadores: confira seu contrato de aluguel ou o regulamento da HOA
+- O histórico da Assembleia Geral de Connecticut registra a HB 5340 (Public Act 26-127) como sancionada pelo governador em 4 de junho de 2026; a seção sobre energia solar plug-in, a seção 9, entrou em vigor em 1º de outubro de 2026.
+- Um dispositivo que atende aos requisitos não é fixado de forma permanente, fornece até 1.200 W, foi projetado para uma tomada padrão de 120 V atrás do medidor, é certificado pela UL ou por um laboratório equivalente conforme a UL 1741 e não pode energizar o edifício durante uma queda de energia; só 
+- A lei cita a UL 1741, não a UL 3700. Reportagens divergem sobre se basta a certificação por componente, e a PromptQuorum não encontrou nenhuma atualização dos códigos de obras e de incêndio do estado para esses dispositivos na busca de 22 de dezembro de 2026.
+- A lei não traz nenhuma disposição sobre HOA ou locadores e não prevê pagamento pela energia exportada; o aviso ao consumidor que ela exige diz que o excedente pode ser cobrado como consumo.
+- A energia solar plug-in é legal em Connecticut? O que a seção 9 exige
+- <strong>Segundo a seção 9 da Public Act 26-127 de Connecticut (texto lido em 22 de dezembro de 2026), um «portable solar generation device» é um dispositivo fotovoltaico que não é fixado de forma permanente a uma estrutura, tem potência máxima de 1.200 watts e foi projetado para ser ligado por uma t
+- Um dispositivo que atenda a essas condições é isento dos requisitos de acordo de interconexão definidos pela Public Utilities Regulatory Authority, desde que não mais de um desses dispositivos seja usado atrás de um medidor. A concessionária não pode exigir aprovação, cobrar taxa (exceto os encargos
+- A lei não traz nenhuma disposição sobre HOA ou locadores, então um contrato de aluguel ou o regulamento de uma HOA ainda pode limitar onde você instala um painel. Esta página é informação geral, não aconselhamento jurídico; leia a lei e consulte sua concessionária e o órgão local de obras.
+- 1º de outubro de 2026 (seção 9)
+- 1.200 W, tomada padrão de 120 V
+- A concessionária não pode exigir
+- UL ou laboratório equivalente; UL 1741
+- Valem códigos de obras, incêndio e locais
+- Aviso: pode ser cobrado como consumo
+- Já dá para comprar um kit plug-in em conformidade em Connecticut?
+- Ver o EcoFlow STREAM Ultra na Amazon
+- <strong>A lei exige certificação pela UL ou por um laboratório equivalente e a UL 1741, e não cita a UL 3700; se um kit montado com peças certificadas separadamente atende a esse texto é motivo de disputa na imprensa.</strong> A CT Mirror (22 de outubro de 2026) citou um vendedor sem fins lucrativos
+- A página de produto da EcoFlow para os EUA (lida em 22 de dezembro de 2026) lista o STREAM Ultra por US$ 1.499 (preço regular US$ 1.599), com vários pacotes marcados como esgotados, e afirma que a instalação plug-in do produto é permitida atualmente em Utah, Maryland, Connecticut e Colorado. Essa é 
+- A economia depende de quanto da produção você usa em casa. O Electric Power Monthly da EIA (tabela 5.6.A) indica um preço residencial médio em Connecticut de 25,26 centavos de dólar por kWh em outubro de 2026 (preliminar), de modo que cada 100 kWh usados em casa substituem cerca de US$ 25 em compras
+- <strong>Pronto para comparar equipamentos?</strong> Confira as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">escolhas atuais de baterias domésticas dos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs
+- O que ainda não está resolvido na energia solar plug-in de Connecticut?
+- <strong>A CT Mirror informou em 22 de outubro de 2026 que a atualização dos códigos de obras e de incêndio de Connecticut estava paralisada depois que os legisladores rejeitaram em abril as revisões propostas, e que o Department of Administrative Services (DAS) do estado não deu prazo para mudar os 
+- Segundo a mesma reportagem, uma porta-voz da Eversource disse que apenas dispositivos aprovados, com recursos de segurança integrados, devem ser ligados à rede elétrica, e que testes de certificação estão em andamento. Se uma instalação específica é lícita depende do dispositivo, da tomada, do edifí
+- A energia solar plug-in é legal em Connecticut agora?
+- Segundo a Public Act 26-127, a seção 9 vale desde 1º de outubro de 2026 e isenta os dispositivos que cumpram os requisitos (até 1.200 W, certificados pela UL, um por medidor) de acordos de interconexão; os códigos de obras e de incêndio e as regras locais continuam valendo. A imprensa descreve confu
+- Um certificado UL 3700 é exigido em Connecticut?
+- A lei (texto lido em 22 de dezembro de 2026) cita a UL ou um laboratório equivalente reconhecido nacionalmente e a UL 1741, e não menciona a UL 3700. A imprensa diverge sobre se basta a certificação por componente, então confira o certificado de qualquer kit que pretenda comprar.
+- Preciso avisar minha concessionária sobre um dispositivo solar plug-in em Connecticut?
+- Segundo a seção 9, a concessionária não pode exigir aprovação, taxas nem equipamentos extras para um dispositivo que cumpra os requisitos, e ela não contém nenhuma obrigação de notificação. O dispositivo deve, porém, trazer o aviso ao consumidor sobre o excedente. Em caso de dúvida, pergunte à sua c
+- Minha HOA ou meu locador em Connecticut pode proibir energia solar de varanda?
+- A lei não traz nenhuma disposição sobre HOA ou locadores, então um contrato de aluguel ou o regulamento de uma HOA ainda pode restringi-la; confira os seus. Para ver como o Colorado trata o assunto, veja a <a href="/pt/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline
+- A lei não prevê pagamento pela energia exportada. O aviso exigido diz que o excedente é cobrado como consumo, a menos que o medidor do cliente permita net metering, e a CT Mirror informa que medidores antigos podem não registrar corretamente a energia exportada. Pergunte à sua concessionária sobre o
+- Por que a regra de solar plug-in de Connecticut faz parte de uma lei maior?
+- A Public Act 26-127, intitulada «An Act Concerning Renewable Power Generation», também determina que o regulador de energia desenvolva programas solares sucessores, cria um programa-piloto de incentivos do Connecticut Green Bank para armazenamento de energia residencial e ordena um estudo de viabili
+- [Connecticut General Assembly: situação da HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — título, histórico e registro da sanção, lido em 22 de dezembro de 2026
+- [Public Act 26-127, texto promulgado (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — seções 9 e 10, em vigor desde 1º de outubro de 2026, lido em 22 de dezembro de 2026
+- [Governador Lamont: comunicado de 15 de julho de 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — anuncia a lei sancionada
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22 de outubro de 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — situação dos códigos, disputa sobre a certificação, comentários da concessionária
+- [pv magazine USA: Hoymiles, certificação UL 3700 em nível de sistema, 17 de dezembro de 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certificação da CSA Group informada pela empresa
+- [U.S. Energy Information Administration: Electric Power Monthly, tabela 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — preço residencial médio em Connecticut, outubro de 2026 (preliminar)
+- [EcoFlow EUA: página do produto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — preço e declaração do fabricante sobre os estados permitidos, lidos em 22 de dezembro de 2026
+- الطاقة الشمسية للشرفات في كونيتيكت: هل هي قانونية؟
+- قانون كونيتيكت Public Act 26-127 (HB 5340) يعفي الأجهزة الشمسية القابلة للتوصيل حتى 1,200 واط من اتفاقيات الربط منذ 1 أكتوبر 2026. ليست مشورة قانونية.
+- **يعفي قانون كونيتيكت Public Act 26-127 (HB 5340)، النافذ منذ 1 أكتوبر 2026، الأجهزة الشمسية القابلة للتوصيل بقدرة حتى 1,200 واط من اتفاقيات الربط بالشبكة إذا استوفت شروطه: اعتماد UL، والمعيار UL 1741، وجهازًا واحدًا لكل عداد، والامتثال لمدونات البناء.**
+- بشروط. وفقًا لقانون Public Act 26-127 الذي وُقّع في 4 يونيو 2026 بحسب السجل التشريعي، تسري المادة 9 منذ 1 أكتوبر 2026 وتعفي الأجهزة الشمسية القابلة للتوصيل المستوفية للشروط من اتفاقيات الربط مع شركة الكهرباء. وتظل مدونات البناء والحريق والقواعد المحلية سارية. ليست استشارة قانونية.
+- حتى 1,200 واط عبر مقبس قياسي بجهد 120 فولت، وجهاز واحد لكل عداد
+- شروط القانون: اعتماد UL أو مختبر معادل، والمعيار UL 1741، وميزة تمنع التغذية العكسية أثناء انقطاع التيار، وتحذير للمستهلك بشأن الكهرباء الفائضة
+- لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية؛ وتظل مدونات البناء والحريق في الولاية والأنظمة المحلية سارية
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك (HOA) أو المؤجّرين، فتحقق من عقد الإيجار أو لوائح الجمعية
+- يسجّل السجل التشريعي للجمعية العامة في كونيتيكت أن HB 5340 (Public Act 26-127) وقّعه الحاكم في 4 يونيو 2026؛ وبدأ سريان قسم الطاقة الشمسية القابلة للتوصيل فيه، وهو المادة 9، في 1 أكتوبر 2026.
+- الجهاز المؤهل غير مثبّت بصورة دائمة، وقدرته حتى 1,200 واط، ومصمَّم لمقبس قياسي بجهد 120 فولت خلف العداد، ومعتمد من UL أو مختبر معادل وفق UL 1741، ولا يستطيع تغذية المبنى أثناء انقطاع التيار؛ ويُعفى جهاز واحد فقط من هذا النوع لكل عداد.
+- يذكر القانون UL 1741 وليس UL 3700. وتختلف التقارير الصحفية حول ما إذا كان اعتماد المكوّنات كل على حدة كافيًا، ولم تجد PromptQuorum أي تحديث لمدونات البناء والحريق في الولاية لهذه الأجهزة عند بحثها في 22 ديسمبر 2026.
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين ولا يحدد مقابلًا للطاقة المصدَّرة؛ ويقول التحذير الذي يفرضه على المستهلك إن الكهرباء الفائضة قد تُحتسب استهلاكًا.
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في كونيتيكت؟ ما الذي تتطلبه المادة 9
+- <strong>وفقًا للمادة 9 من قانون كونيتيكت Public Act 26-127 (النص المقروء في 22 ديسمبر 2026)، فإن «portable solar generation device» هو جهاز توليد كهروضوئي غير مثبّت بصورة دائمة في هيكل، وأقصى قدرة له 1,200 واط، ومصمَّم للتوصيل عبر مقبس قياسي بجهد 120 فولت خلف عداد العميل.</strong> ويضيف القانون شروط
+- يُعفى الجهاز المستوفي لهذه الشروط من متطلبات اتفاقيات الربط التي تحددها هيئة تنظيم المرافق العامة (PURA)، بشرط ألا يُستخدم خلف العداد الواحد أكثر من جهاز واحد من هذا النوع. ولا يجوز لشركة الكهرباء اشتراط الحصول على موافقة، ولا فرض رسوم (باستثناء ما ينتج عن استخدام الجهاز نفسه)، ولا إضافة أدوات تحكم،
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين، لذلك قد يظل عقد الإيجار أو لائحة الجمعية يقيّد مكان تركيب اللوح. هذه الصفحة معلومات عامة وليست استشارة قانونية؛ اقرأ القانون واسأل شركة الكهرباء وجهة البناء المحلية.
+- سريان قسم الطاقة القابلة للتوصيل
+- 1,200 واط، مقبس قياسي 120 فولت
+- لا يجوز لشركة الكهرباء اشتراطها
+- UL أو مختبر معادل؛ UL 1741
+- تسري مدونات البناء والحريق والمحلية
+- تحذير: قد تُحتسب استهلاكًا
+- هل يمكن شراء مجموعة قابلة للتوصيل مطابقة في كونيتيكت الآن؟
+- اطّلع على EcoFlow STREAM Ultra على أمازون
+- <strong>يشترط القانون اعتماد UL أو مختبر معادل والمعيار UL 1741 ولا يذكر UL 3700؛ أما ما إذا كانت مجموعة مكوّنة من أجزاء معتمدة كل على حدة تستوفي هذه الصياغة فمحل خلاف في التغطية الصحفية.</strong> نقلت CT Mirror (22 أكتوبر 2026) عن بائع غير ربحي قوله إن اعتماد المكوّنات يغطي معظم المجموعات المعروضة 
+- تدرج صفحة منتج EcoFlow الأمريكية (قُرئت في 22 ديسمبر 2026) جهاز STREAM Ultra بسعر 1,499 دولارًا أمريكيًا (السعر المعتاد 1,599 دولارًا) مع عرض عدة حزم على أنها نفدت، وتذكر أن التركيب القابل للتوصيل لهذا المنتج مسموح حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو. هذا تصريح من الشركة المصنّعة نفسها؛ ولم
+- يعتمد التوفير على مقدار الإنتاج الذي تستخدمه في منزلك. تذكر النشرة الشهرية للكهرباء (Electric Power Monthly) الصادرة عن EIA (الجدول 5.6.A) متوسط سعر سكني في كونيتيكت قدره 25.26 سنتًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي)، وبهذا المتوسط يعوّض كل 100 كيلوواط ساعة تستخدمها في المنزل نحو 25 دولارًا من 
+- <strong>هل تريد مقارنة الأجهزة؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل اختيارات بطاريات المنزل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class
+- ما الذي ما زال غير محسوم في الطاقة الشمسية القابلة للتوصيل في كونيتيكت؟
+- <strong>أفادت CT Mirror في 22 أكتوبر 2026 بأن تحديث مدونات البناء والحريق في كونيتيكت متوقف بعد أن رفض المشرّعون في أبريل التعديلات المقترحة، وبأن إدارة الخدمات الإدارية (DAS) في الولاية لم تحدد جدولًا زمنيًا لتغيير المدونات.</strong> وبحسب التقرير نفسه، يتطلب تركيب مقبس جديد أو تعديل دائرة كهربائية
+- وبحسب التقرير نفسه، قالت متحدثة باسم Eversource إنه ينبغي ألا يُوصل بالشبكة الكهربائية إلا الأجهزة المعتمدة المزوّدة بميزات أمان مدمجة، وإن اختبارات الاعتماد جارية. وتتوقف مشروعية أي تركيب بعينه على الجهاز والمقبس والمبنى والبلدة؛ فتأكد من شركة الكهرباء وجهة البناء المحلية قبل التركيب. لا تقيّم هذه 
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في كونيتيكت الآن؟
+- وفقًا لقانون Public Act 26-127، تسري المادة 9 منذ 1 أكتوبر 2026 وتعفي الأجهزة المستوفية للشروط (حتى 1,200 واط، ومعتمدة من UL، وجهاز واحد لكل عداد) من اتفاقيات الربط؛ وتظل مدونات البناء والحريق والقواعد المحلية سارية. وتصف التقارير الصحفية ارتباكًا بشأن الاعتماد والمدونات. ليست استشارة قانونية.
+- هل شهادة UL 3700 مطلوبة في كونيتيكت؟
+- يذكر القانون (النص المقروء في 22 ديسمبر 2026) UL أو مختبرًا معادلًا معترفًا به وطنيًا والمعيار UL 1741، ولا يشير إلى UL 3700. وتختلف التقارير الصحفية حول ما إذا كان اعتماد المكوّنات كل على حدة كافيًا، لذا تحقق من شهادة أي مجموعة تنوي شراءها.
+- هل يجب أن أبلغ شركة الكهرباء بجهاز شمسي قابل للتوصيل في كونيتيكت؟
+- وفقًا للمادة 9، لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية للجهاز المؤهل، ولا تتضمن المادة أي التزام بالإخطار. لكن يجب أن يحمل الجهاز تحذير المستهلك بشأن الكهرباء الفائضة. وإذا كنت في شك فاسأل شركة الكهرباء.
+- هل يمكن لجمعية الملاك أو المؤجّر في كونيتيكت حظر الطاقة الشمسية للشرفات؟
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين، لذلك قد يظل عقد الإيجار أو لائحة الجمعية يقيّدها؛ فتحقق مما يخصك. ولمعرفة كيف تعالج كولورادو ذلك، راجع <a href="/ar/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">صفحة الطاقة الشمسية للشرفات في كولورادو</a>.
+- لا يحدد القانون مقابلًا للطاقة المصدَّرة. ويقول التحذير المفروض إن الكهرباء الفائضة تُحتسب استهلاكًا ما لم يسمح عداد العميل بالقياس الصافي، وتفيد CT Mirror بأن العدادات القديمة قد لا تسجّل الطاقة المصدَّرة بشكل صحيح. اسأل شركة الكهرباء عن عدادك.
+- لماذا تُعدّ قاعدة الطاقة الشمسية القابلة للتوصيل في كونيتيكت جزءًا من قانون أكبر؟
+- يوجّه قانون Public Act 26-127، المعنون «An Act Concerning Renewable Power Generation»، الجهة المنظِّمة للكهرباء أيضًا إلى وضع برامج شمسية لاحقة، وينشئ برنامجًا تجريبيًا للحوافز لدى Connecticut Green Bank لتخزين الطاقة المنزلي، ويأمر بدراسة جدوى برنامج حوافز للطاقة الكهروضوئية الزراعية؛ والمادة 9 هي 
+- [الجمعية العامة في كونيتيكت: حالة HB 5340، قانون Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — العنوان والسجل التشريعي وقيد التوقيع، قُرئ في 22 ديسمبر 2026
+- [Public Act 26-127، النص المقرّ (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — المادتان 9 و10، نافذتان منذ 1 أكتوبر 2026، قُرئ في 22 ديسمبر 2026
+- [الحاكم لامونت: بيان صحفي في 15 يوليو 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — يعلن القانون الموقَّع
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT، 22 أكتوبر 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — وضع المدونات والخلاف حول الاعتماد وتعليقات شركة الكهرباء
+- [pv magazine USA: اعتماد UL 3700 على مستوى النظام لدى Hoymiles، 17 ديسمبر 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — اعتماد من CSA Group أعلنت عنه الشركة
+- [إدارة معلومات الطاقة الأمريكية: Electric Power Monthly، الجدول 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — متوسط السعر السكني في كونيتيكت، أكتوبر 2026 (أولي)
+- [EcoFlow الولايات المتحدة: صفحة منتج STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — السعر وتصريح الشركة المصنّعة عن الولايات المسموح بها، قُرئا في 22 ديسمبر 2026
+- 코네티컷주 발코니 태양광, 합법입니까? | Prompt Bites
+- 코네티컷주 Public Act 26-127(HB 5340)은 1,200W 이하 플러그인 태양광을 2026년 10월 1일부터 계통 연계 계약 대상에서 제외합니다. 법률 자문이 아닙니다.
+- **코네티컷주 Public Act 26-127(HB 5340)은 2026년 10월 1일부터 시행 중이며, 1,200W 이하 플러그인 태양광 기기가 UL 인증, UL 1741, 계량기당 1대, 건축 규정 준수라는 조건을 충족하면 전력회사와의 계통 연계 계약 대상에서 제외한다고 규정합니다.**
+- 조건부입니다. 의회 법안 이력상 2026년 6월 4일에 서명된 Public Act 26-127에 따르면, 제9조는 2026년 10월 1일부터 적용되며 요건을 갖춘 플러그인 태양광 기기를 전력회사와의 계통 연계 계약 대상에서 제외합니다. 건축·소방 규정과 지역 규칙은 계속 적용됩니다. 법률 자문이 아닙니다.
+- 표준 120V 콘센트로 최대 1,200W, 계량기당 1대
+- 법률상 조건: UL 또는 동등한 시험기관 인증, UL 1741, 정전 시 역송전을 막는 기능, 잉여 전력에 관한 소비자 경고
+- 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없으며, 주 건축·소방 규정과 지역 조례는 계속 적용됩니다
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약을 확인하십시오
+- 코네티컷 주의회의 법안 이력에는 HB 5340(Public Act 26-127)이 2026년 6월 4일 주지사 서명으로 기록되어 있으며, 플러그인 태양광을 다루는 제9조는 2026년 10월 1일에 시행되었습니다.
+- 요건을 갖춘 기기는 구조물에 영구 고정되지 않고, 출력이 최대 1,200W이며, 계량기 안쪽의 표준 120V 콘센트에 연결하도록 설계되고, UL 또는 동등한 시험기관이 UL 1741에 따라 인증했으며, 정전 시 건물에 전력을 공급하지 않아야 합니다. 면제되는 것은 계량기당 1대뿐입니다.
+- 이 법이 명시하는 것은 UL 3700이 아니라 UL 1741입니다. 부품 단위 인증으로 충분한지에 대해서는 보도가 엇갈리며, 2026년 12월 22일 PromptQuorum가 검색한 시점에는 이러한 기기를 위한 주 건축·소방 규정의 개정이 확인되지 않았습니다.
+- 이 법에는 HOA나 임대인에 관한 규정이 없고 역송 전력에 대한 대가도 정하지 않습니다. 법이 요구하는 소비자 경고는 잉여 전력이 사용량으로 청구될 수 있다고 밝힙니다.
+- 코네티컷주에서 플러그인 태양광은 합법입니까? 제9조의 요건
+- <strong>코네티컷주 Public Act 26-127 제9조(2026년 12월 22일에 읽은 조문)에 따르면, "portable solar generation device"는 구조물에 영구 고정되지 않고, 최대 출력이 1,200와트이며, 고객 계량기 안쪽의 표준 120볼트 콘센트로 연결하도록 설계된 태양광 발전 기기입니다.</strong> 이 법은 다음 조건을 덧붙입니다. 주로 고객 자신의 소비 일부를 상쇄하기 위한 기기일 것, 주 건축 규정(State Building Code), 전기 규정(NFPA 70), IEEE 1547을
+- 이 조건을 충족하는 기기는, 계량기 안쪽에서 사용하는 기기가 1대 이하인 경우에 한해, 공익사업규제당국(PURA)이 정한 계통 연계 계약 요건에서 제외됩니다. 전력회사는 승인을 요구하거나, 수수료를 부과하거나(기기 사용 자체에서 발생하는 요금은 제외), 추가 제어 장치를 설치하게 할 수 없으며, 기기로 인한 손해나 부상에 책임을 지지 않습니다. 이 법은 기기가 주 건축 규정, 소방 안전 규정, 주 화재 예방 규정, 지역 조례에서 면제되는 것은 아니라고 명시합니다. 마찬가지로 2026년 10월 1일부터 시행되는 제10조는 규정 담당자
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약이 패널 설치 위치를 제한할 수 있습니다. 이 페이지는 일반 정보이며 법률 자문이 아닙니다. 법 조문을 읽고 전력회사와 지역 건축 담당 부서에 문의하십시오.
+- 코네티컷주에서 규정에 맞는 플러그인 키트를 이미 구매할 수 있습니까?
+- Amazon에서 EcoFlow STREAM Ultra 보기
+- <strong>이 법이 요구하는 것은 UL 또는 동등한 시험기관의 인증과 UL 1741이며 UL 3700은 명시하지 않습니다. 따로 인증된 부품으로 구성한 키트가 이 문구를 충족하는지는 보도에서 다툼이 있습니다.</strong> CT Mirror(2026년 10월 22일)는 부품 단위 인증이 시판 키트 대부분을 포괄한다는 비영리 판매 단체의 주장과, 인증된 부품으로 조립한 시스템이 자동으로 인증되는 것은 아니라는 UL Solutions 임원의 발언을 전했습니다. pv magazine USA는 2026년 12월 17일, Hoymile
+- EcoFlow 미국 제품 페이지(2026년 12월 22일에 읽은 내용)는 STREAM Ultra를 1,499달러(정가 1,599달러)로 표시하며 여러 번들을 품절로 표시하고, 이 제품의 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 밝힙니다. 이는 제조사 자신의 설명이며, PromptQuorum는 법의 조건에 비추어 이 제품을 확인하지 않았습니다. 같은 페이지는 각주에서 유타주 H.B. 340의 제한 때문에 이 제품의 판매와 플러그앤플레이 설치가 유타주에서만 가능하며, 구매자가 해당 법규를 준수할 책임을 
+- 절감액은 생산한 전력 중 집에서 쓰는 양에 따라 달라집니다. 미국 에너지정보청(EIA)의 Electric Power Monthly(표 5.6.A)는 2026년 10월 코네티컷주 주거용 평균 가격을 kWh당 25.26센트(잠정치)로 제시하며, 이 평균 가격이라면 집에서 쓰는 100kWh마다 약 25달러어치의 전력 구매를 대체하는 셈입니다. 법이 요구하는 소비자 경고에 따라 잉여 전력은 크레디트로 적립되지 않고 사용량으로 청구될 수 있습니다.
+- <strong>하드웨어를 비교해 보시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 현재 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow 대 Anker 대 Z
+- 코네티컷주 플러그인 태양광에서 아직 정리되지 않은 것은 무엇입니까?
+- <strong>CT Mirror는 2026년 10월 22일, 4월에 의원들이 제안된 개정안을 부결한 뒤 코네티컷주 건축·소방 규정 갱신이 멈춰 있으며, 주 행정서비스국(DAS)이 규정 개정 일정을 밝히지 않았다고 보도했습니다.</strong> 같은 기사에 따르면 새 콘센트 설치나 회로 변경에는 허가와 검사가 필요하며, 규정 집행은 각 지자체의 건축 담당관과 소방 책임자가 맡습니다. 코네티컷 소방 책임자 협회(Connecticut Fire Marshals Association)의 한 대표는 CT Mirror에 주 차원의 새 규정이 없
+- 같은 기사에 따르면 Eversource 대변인은 승인되고 안전 기능이 내장된 기기만 전력망에 연결되어야 하며 인증 기관과의 시험이 진행 중이라고 말했습니다. 특정 설치가 적법한지는 기기, 콘센트, 건물, 지자체에 따라 달라지므로 설치 전에 전력회사와 지역 건축 담당 부서에 확인하십시오. 이 페이지는 어떤 기기나 설치가 전기적으로 안전한지를 평가하지 않습니다. DAS는 CT Mirror에 모든 기기와 설치가 안전하거나 규정에 적합하다고 일괄적으로 보증할 수는 없다고 말했습니다.
+- 지금 코네티컷주에서 플러그인 태양광은 합법입니까?
+- Public Act 26-127에 따르면 제9조는 2026년 10월 1일부터 적용되며, 요건을 갖춘 기기(1,200W 이하, UL 인증, 계량기당 1대)를 계통 연계 계약 대상에서 제외합니다. 건축·소방 규정과 지역 규칙은 계속 적용됩니다. 보도는 인증과 규정을 둘러싼 혼선을 전하고 있습니다. 법률 자문이 아닙니다.
+- 코네티컷주에서는 UL 3700 인증서가 필요합니까?
+- 이 법(2026년 12월 22일에 읽은 조문)이 명시하는 것은 UL 또는 동등한 전국 공인 시험기관과 UL 1741이며, UL 3700은 언급하지 않습니다. 부품 단위 인증으로 충분한지에 대해서는 보도가 엇갈리므로, 구매하려는 키트의 인증서를 확인하십시오.
+- 코네티컷주에서 플러그인 태양광 기기를 전력회사에 신고해야 합니까?
+- 제9조에 따르면 전력회사는 요건을 갖춘 기기에 대해 승인, 수수료, 추가 장비를 요구할 수 없으며, 이 조항에는 신고 의무가 없습니다. 다만 기기에는 잉여 전력에 관한 소비자 경고가 있어야 합니다. 확실하지 않다면 전력회사에 문의하십시오.
+- 코네티컷주의 HOA나 임대인이 발코니 태양광을 금지할 수 있습니까?
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약이 이를 제한할 수 있습니다. 본인의 계약서와 규약을 확인하십시오. 콜로라도주가 이 문제를 어떻게 다루는지는 <a href="/ko/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">콜로라도주 발코니 태양광 페이지</a>를 참고하십시오.
+- 이 법은 역송 전력에 대한 대가를 정하지 않습니다. 의무 경고는 고객의 계량기가 넷 미터링을 허용하지 않는 한 잉여 전력이 사용량으로 청구된다고 밝히며, CT Mirror는 오래된 계량기가 역송 전력을 제대로 기록하지 못할 수 있다고 보도했습니다. 본인의 계량기에 대해서는 전력회사에 문의하십시오.
+- 왜 코네티컷주의 플러그인 태양광 규정은 더 큰 법안의 일부입니까?
+- "An Act Concerning Renewable Power Generation"이라는 제목의 Public Act 26-127은 전력 규제 당국에 후속 태양광 프로그램 마련을 지시하고, 코네티컷 그린뱅크(Connecticut Green Bank)의 가정용 에너지저장 시범 인센티브 프로그램을 설치하며, 영농형 태양광(agrivoltaics) 인센티브 프로그램의 타당성 연구를 명합니다. 제9조가 그중 플러그인 태양광 부분입니다.
+- [코네티컷 주의회: HB 5340 진행 상황, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 제목, 법안 이력, 서명 기록(2026년 12월 22일에 읽음)
+- [Public Act 26-127 제정 조문(PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 제9조·제10조, 2026년 10월 1일 시행(2026년 12월 22일에 읽음)
+- [라몬트 주지사: 2026년 7월 15일 보도자료](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 서명된 법의 발표
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT(2026년 10월 22일)](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 규정 현황, 인증 논란, 전력회사 발언
+- [pv magazine USA: Hoymiles 시스템 수준 UL 3700 인증(2026년 12월 17일)](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 회사가 밝힌 CSA Group 인증
+- [미국 에너지정보청: Electric Power Monthly, 표 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 코네티컷주 주거용 평균 가격, 2026년 10월(잠정치)
+- [EcoFlow 미국: STREAM Ultra 제품 페이지](https://us.ecoflow.com/products/stream-ultra) — 가격과 허용 주에 관한 제조사 설명(2026년 12월 22일에 읽음)
+
+## 2026-12-22 (vs origin/main)
+- CT Balcony Solar: Legal in Connecticut? | Prompt Bites
+- CT balcony solar law: Public Act 26-127 (HB 5340) exempts plug-in solar up to 1,200 W from utility interconnection deals since Oct 2026. Not legal advice.
+- **Connecticut (CT) Public Act 26-127 (HB 5340), in effect since October 1, 2026, exempts plug-in solar devices of up to 1,200 W from utility interconnection agreements if they meet its conditions: UL certification, UL 1741, one device per meter and code compliance.**
+- Conditionally. According to Public Act 26-127, signed on June 4, 2026 per the legislature\'s bill history, Section 9 has applied since October 1, 2026 and exempts qualifying plug-in solar devices from utility interconnection agreements. Building and fire codes and local rules still apply. Not legal 
+- Up to 1,200 W through a standard 120 V outlet, one device per meter
+- Conditions in the Act: UL or equivalent lab certification, UL 1741, a feature that stops backfeed during an outage, a consumer warning about excess generation
+- The utility may not require approval, fees or extra equipment; state building and fire codes and local ordinances still apply
+- The Act has no HOA or landlord provision, so check your lease or HOA rules
+- The Connecticut General Assembly\'s bill history lists HB 5340 (Public Act 26-127) as signed by the Governor on June 4, 2026; its plug-in solar section, Section 9, took effect on October 1, 2026.
+- A qualifying device is not permanently affixed, delivers up to 1,200 W, is designed for a standard 120 V outlet behind the meter, is certified by UL or an equivalent lab to UL 1741, and cannot energize the building during an outage; only one such device per meter is exempt.
+- The Act names UL 1741, not UL 3700. Press reports disagree on whether component-level certification is enough, and PromptQuorum found no update to the state building and fire codes for these devices when it searched on December 22, 2026.
+- The Act contains no HOA or landlord provision and sets no payment for exported power; its required consumer warning says excess generation can be charged as usage.
+- Is Balcony or Plug-In Solar Legal in Connecticut (CT)? What Section 9 Requires
+- <strong>According to Section 9 of Connecticut Public Act 26-127 (text read on December 22, 2026), a "portable solar generation device" is a solar photovoltaic device that is not permanently affixed to a structure, has a maximum output of 1,200 watts and is designed to connect through a standard 120-
+- A device that meets these conditions is exempt from interconnection-agreement requirements set by the Public Utilities Regulatory Authority, provided no more than one such device is used behind a meter. The electric utility may not require approval, charge a fee (beyond charges from the device\'s ow
+- The Act has no HOA or landlord provision, so a lease or HOA rule can still limit where you mount a panel. This page is general information, not legal advice; read the Act and ask your utility and local building official.
+- Plug-in section effective
+- October 1, 2026 (Section 9)
+- 1,200 W, standard 120 V outlet
+- UL or equivalent lab; UL 1741
+- Building, fire codes, local rules apply
+- Warning: may be billed as usage
+- Can You Buy a Compliant Plug-In Kit in Connecticut Yet?
+- Check EcoFlow STREAM Ultra on Amazon
+- <strong>The Act requires UL or equivalent-lab certification and UL 1741 and does not name UL 3700; whether a kit built from separately certified parts meets that wording is disputed in press coverage.</strong> CT Mirror (October 22, 2026) quoted a nonprofit seller saying component-level certificatio
+- EcoFlow\'s US product page (read on December 22, 2026) lists the STREAM Ultra at USD 1,499 (regular price USD 1,599) with several bundles shown as sold out, and says the product may currently be installed as plug-in solar in Utah, Maryland, Connecticut and Colorado. That is the vendor\'s own stateme
+- Savings depend on how much output you use at home. The EIA Electric Power Monthly (Table 5.6.A) lists an average Connecticut residential price of 25.26 cents per kWh for October 2026 (preliminary), so each 100 kWh used at home displaces about $25 of purchases at that average price. Under the Act\'s 
+- <strong>Ready to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary 
+- What Is Still Unsettled for Connecticut Plug-In Solar?
+- <strong>CT Mirror reported on October 22, 2026 that Connecticut\'s state building and fire code updates were stalled after lawmakers rejected proposed revisions in April, and that the state Department of Administrative Services (DAS) gave no timeline for code changes.</strong> The same report says i
+- The same report says an Eversource spokeswoman said that only approved devices with safety features built in should be connected to the electric grid, and that certification testing is under way. Whether a given setup is lawful depends on the device, the outlet, the building and the town, so confirm
+- Is plug-in solar legal in Connecticut (CT) right now?
+- According to Public Act 26-127, Section 9 has applied since October 1, 2026 and exempts qualifying devices (up to 1,200 W, UL-certified, one per meter) from utility interconnection agreements; building and fire codes and local rules still apply. Press reports describe confusion over certification an
+- Is a UL 3700 certificate required in Connecticut?
+- The Act (text read on December 22, 2026) names UL or an equivalent nationally recognized lab and UL 1741, and does not mention UL 3700. Press reports disagree on whether component-level certification is enough, so check the certificate of any kit you plan to buy.
+- Do I have to tell my utility about a plug-in solar device in Connecticut?
+- Section 9 says the utility may not require approval, fees or extra equipment for a qualifying device, and it contains no notification requirement. The device must still carry the consumer warning about excess generation. If in doubt, ask your utility.
+- Can my HOA or landlord in Connecticut ban balcony solar?
+- The Act has no HOA or landlord provision, so a lease or HOA rule may still restrict it; check yours. For how Colorado handles this, see the <a href="/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Colorado balcony solar page</a>.
+- Can I sell excess power back to the grid in Connecticut?
+- The Act sets no payment for exported power. Its required warning says excess generation will be charged as usage unless the customer\'s meter allows net metering, and CT Mirror reports that older meters may not register exported power correctly. Ask your utility about your meter.
+- Why is Connecticut\'s plug-in solar rule part of a bigger bill?
+- Public Act 26-127, titled "An Act Concerning Renewable Power Generation", also directs the utility regulator to establish successor solar programs, sets up a Connecticut Green Bank pilot incentive program for home energy storage and orders a feasibility study of an incentive program for agrivoltaics
+- [Connecticut General Assembly: HB 5340 bill status, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — title, bill history and signing entry, read on December 22, 2026
+- [Public Act 26-127, enrolled text (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — Sections 9 and 10, effective October 1, 2026, read on December 22, 2026
+- [Governor Lamont: press release, July 15, 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — announces the signed act
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, October 22, 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — code status, certification dispute, utility comments
+- [pv magazine USA: Hoymiles system-level UL 3700 certification, December 17, 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — company-reported certification by CSA Group
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Connecticut residential average price, October 2026 (preliminary)
+- [EcoFlow US: STREAM Ultra product page](https://us.ecoflow.com/products/stream-ultra) — price and vendor statement on permitted states, read on December 22, 2026
+- Balkonsolar in Connecticut: Ist es legal? | Prompt Bites
+- Connecticuts Public Act 26-127 (HB 5340) befreit Steckersolar bis 1.200 W seit 1. Oktober 2026 von Netzanschlussvereinbarungen. Keine Rechtsberatung.
+- **Connecticuts Public Act 26-127 (HB 5340), seit dem 1. Oktober 2026 in Kraft, befreit Steckersolar-Geräte bis 1.200 W von Netzanschlussvereinbarungen, wenn sie die Bedingungen des Gesetzes erfüllen: UL-Zertifizierung, UL 1741, ein Gerät pro Zähler und Einhaltung der Bauvorschriften.**
+- Bedingt. Laut Public Act 26-127, nach dem Gesetzgebungsverlauf am 4. Juni 2026 unterzeichnet, gilt Abschnitt 9 seit dem 1. Oktober 2026 und befreit qualifizierte Steckersolar-Geräte von Netzanschlussvereinbarungen. Bau- und Brandschutzvorschriften sowie örtliche Regeln gelten weiter. Keine Rechtsber
+- Bis 1.200 W an einer normalen 120-V-Steckdose, ein Gerät pro Zähler
+- Bedingungen des Gesetzes: UL- oder gleichwertige Laborzertifizierung, UL 1741, eine Funktion gegen Rückspeisung bei Stromausfall, ein Verbraucherhinweis zu überschüssigem Strom
+- Der Versorger darf keine Genehmigung, Gebühren oder Zusatzgeräte verlangen; Bau- und Brandschutzvorschriften des Staates und örtliche Regeln gelten weiter
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, prüfen Sie also Mietvertrag oder HOA-Regeln
+- Der Gesetzgebungsverlauf der Connecticut General Assembly führt HB 5340 (Public Act 26-127) als am 4. Juni 2026 vom Gouverneur unterzeichnet; der Steckersolar-Abschnitt, Abschnitt 9, ist am 1. Oktober 2026 in Kraft getreten.
+- Ein qualifizierendes Gerät ist nicht fest mit dem Gebäude verbunden, liefert bis zu 1.200 W, ist für eine normale 120-V-Steckdose hinter dem Zähler ausgelegt, ist von UL oder einem gleichwertigen Labor nach UL 1741 zertifiziert und darf bei einem Stromausfall das Gebäude nicht speisen; befreit ist n
+- Das Gesetz nennt UL 1741, nicht UL 3700. Presseberichte widersprechen sich, ob eine Zertifizierung einzelner Komponenten genügt, und PromptQuorum fand bei der Suche am 22. Dezember 2026 keine Aktualisierung der staatlichen Bau- und Brandschutzvorschriften für diese Geräte.
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern und sieht keine Vergütung für eingespeisten Strom vor; der vorgeschriebene Verbraucherhinweis besagt, dass überschüssiger Strom als Verbrauch berechnet werden kann.
+- Ist Steckersolar in Connecticut legal? Was Abschnitt 9 verlangt
+- <strong>Nach Abschnitt 9 des Connecticut Public Act 26-127 (Text gelesen am 22. Dezember 2026) ist ein „portable solar generation device“ ein Photovoltaikgerät, das nicht fest mit einem Bauwerk verbunden ist, höchstens 1.200 Watt leistet und für den Anschluss über eine normale 120-Volt-Steckdose hin
+- Ein Gerät, das diese Bedingungen erfüllt, ist von den Anforderungen an Netzanschlussvereinbarungen der Public Utilities Regulatory Authority ausgenommen, sofern hinter einem Zähler höchstens ein solches Gerät betrieben wird. Der Stromversorger darf keine Genehmigung verlangen, keine Gebühr erheben (
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, sodass ein Mietvertrag oder eine HOA-Regel weiterhin einschränken kann, wo Sie ein Panel anbringen. Diese Seite ist eine allgemeine Information und keine Rechtsberatung; lesen Sie das Gesetz und fragen Sie Ihren Versorger und die örtliche Bau
+- Unterzeichnet (Gesetzgebungsverlauf)
+- 1. Oktober 2026 (Abschnitt 9)
+- 1.200 W, normale 120-V-Steckdose
+- Versorger darf beides nicht verlangen
+- UL oder gleichwertiges Labor; UL 1741
+- Bau-, Brandschutz-, örtliche Regeln gelten
+- Hinweis: kann als Verbrauch gelten
+- Gibt es in Connecticut schon ein konformes Steckersolar-Set zu kaufen?
+- EcoFlow STREAM Ultra bei Amazon ansehen
+- <strong>Das Gesetz verlangt eine Zertifizierung durch UL oder ein gleichwertiges Labor sowie UL 1741 und nennt UL 3700 nicht; ob ein Set aus einzeln zertifizierten Teilen diesen Wortlaut erfüllt, ist in der Presse umstritten.</strong> CT Mirror (22. Oktober 2026) zitierte einen gemeinnützigen Anbiet
+- Die US-Produktseite von EcoFlow (gelesen am 22. Dezember 2026) führt das STREAM Ultra mit 1.499 US-Dollar (regulärer Preis 1.599 US-Dollar), mehrere Bundles sind als ausverkauft markiert, und nennt die Installation als Steckersolar-Gerät derzeit in Utah, Maryland, Connecticut und Colorado zulässig. 
+- Die Ersparnis hängt davon ab, wie viel Ertrag Sie zu Hause selbst nutzen. Der Electric Power Monthly der EIA (Tabelle 5.6.A) nennt für Oktober 2026 einen durchschnittlichen Haushaltspreis in Connecticut von 25,26 Cent pro kWh (vorläufig); je 100 kWh, die Sie zu Hause verbrauchen, ersetzen damit zu d
+- <strong>Bereit, Hardware zu vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-bal
+- Was ist bei Steckersolar in Connecticut noch ungeklärt?
+- <strong>CT Mirror berichtete am 22. Oktober 2026, dass die Aktualisierung der Bau- und Brandschutzvorschriften Connecticuts stockt, nachdem die Abgeordneten im April vorgeschlagene Änderungen abgelehnt hatten, und dass das Department of Administrative Services (DAS) des Bundesstaats keinen Zeitplan 
+- Laut demselben Bericht sagte eine Sprecherin von Eversource, nur zugelassene Geräte mit eingebauten Sicherheitsfunktionen sollten an das Stromnetz angeschlossen werden, und die Zertifizierungsprüfungen liefen. Ob ein bestimmter Aufbau rechtmäßig ist, hängt vom Gerät, der Steckdose, dem Gebäude und d
+- Ist Steckersolar in Connecticut derzeit legal?
+- Laut Public Act 26-127 gilt Abschnitt 9 seit dem 1. Oktober 2026 und befreit qualifizierte Geräte (bis 1.200 W, UL-zertifiziert, eines pro Zähler) von Netzanschlussvereinbarungen; Bau- und Brandschutzvorschriften und örtliche Regeln gelten weiter. Presseberichte beschreiben Unklarheit bei Zertifizie
+- Ist in Connecticut ein UL-3700-Zertifikat vorgeschrieben?
+- Das Gesetz (Text gelesen am 22. Dezember 2026) nennt UL oder ein gleichwertiges national anerkanntes Labor sowie UL 1741 und erwähnt UL 3700 nicht. Presseberichte widersprechen sich, ob eine Zertifizierung einzelner Komponenten genügt; prüfen Sie daher das Zertifikat jedes Sets, das Sie kaufen möcht
+- Muss ich ein Steckersolar-Gerät in Connecticut meinem Versorger melden?
+- Nach Abschnitt 9 darf der Versorger für ein qualifizierendes Gerät keine Genehmigung, Gebühren oder Zusatzgeräte verlangen, und er enthält keine Meldepflicht. Das Gerät muss aber den Verbraucherhinweis zu überschüssigem Strom tragen. Fragen Sie im Zweifel Ihren Versorger.
+- Kann meine HOA oder mein Vermieter in Connecticut Balkonsolar verbieten?
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, daher kann ein Mietvertrag oder eine HOA-Regel es weiterhin einschränken; prüfen Sie Ihre. Wie Colorado das handhabt, sehen Sie auf der <a href="/de/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Seite zu B
+- Das Gesetz sieht keine Vergütung für eingespeisten Strom vor. Der vorgeschriebene Hinweis besagt, dass überschüssiger Strom als Verbrauch berechnet wird, sofern der Zähler des Kunden kein Net Metering erlaubt, und CT Mirror berichtet, ältere Zähler erfassten eingespeisten Strom möglicherweise nicht 
+- Warum ist Connecticuts Steckersolar-Regel Teil eines größeren Gesetzes?
+- Der Public Act 26-127 mit dem Titel „An Act Concerning Renewable Power Generation“ weist außerdem die Regulierungsbehörde an, Nachfolgeprogramme für Solarförderung zu entwickeln, richtet ein Pilotförderprogramm der Connecticut Green Bank für Heimspeicher ein und ordnet eine Machbarkeitsstudie zu ein
+- [Connecticut General Assembly: Status von HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — Titel, Gesetzgebungsverlauf und Unterzeichnungseintrag, gelesen am 22. Dezember 2026
+- [Public Act 26-127, Gesetzestext (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — Abschnitte 9 und 10, in Kraft ab 1. Oktober 2026, gelesen am 22. Dezember 2026
+- [Gouverneur Lamont: Pressemitteilung vom 15. Juli 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — kündigt das unterzeichnete Gesetz an
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22. Oktober 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — Stand der Vorschriften, Zertifizierungsstreit, Äußerungen des Versorgers
+- [pv magazine USA: Hoymiles, UL-3700-Zertifizierung auf Systemebene, 17. Dezember 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — vom Unternehmen gemeldete Zertifizierung durch CSA Group
+- [U.S. Energy Information Administration: Electric Power Monthly, Tabelle 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — durchschnittlicher Haushaltspreis in Connecticut, Oktober 2026 (vorläufig)
+- [EcoFlow US: Produktseite STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — Preis und Herstelleraussage zu zulässigen Bundesstaaten, gelesen am 22. Dezember 2026
+- Solaire de balcon au Connecticut : légal ? | Prompt Bites
+- La loi 26-127 du Connecticut (HB 5340) exempte le solaire enfichable jusqu\'à 1 200 W d\'accord d\'interconnexion depuis oct. 2026. Pas un avis juridique.
+- **La loi 26-127 du Connecticut (Public Act 26-127, HB 5340), en vigueur depuis le 1er octobre 2026, exempte d\'accord d\'interconnexion les appareils solaires enfichables jusqu\'à 1 200 W qui remplissent ses conditions : certification UL, UL 1741, un appareil par compteur et respect des codes.**
+- Sous conditions. Selon le Public Act 26-127, signé le 4 juin 2026 d\'après l\'historique législatif, la section 9 s\'applique depuis le 1er octobre 2026 et exempte les appareils solaires enfichables qualifiés d\'accord d\'interconnexion avec le fournisseur d\'électricité. Les codes du bâtiment et de
+- Jusqu\'à 1 200 W sur une prise standard de 120 V, un appareil par compteur
+- Conditions de la loi : certification UL ou d\'un laboratoire équivalent, UL 1741, une fonction empêchant l\'injection pendant une coupure, un avertissement au consommateur sur l\'énergie excédentaire
+- Le fournisseur ne peut exiger ni accord, ni frais, ni équipement supplémentaire ; les codes du bâtiment et de sécurité incendie de l\'État et les règlements locaux restent applicables
+- La loi ne contient aucune disposition sur les copropriétés ou les propriétaires bailleurs : vérifiez votre bail ou le règlement de copropriété
+- L\'historique de l\'Assemblée générale du Connecticut indique que le HB 5340 (Public Act 26-127) a été signé par le gouverneur le 4 juin 2026 ; sa section sur le solaire enfichable, la section 9, est entrée en vigueur le 1er octobre 2026.
+- Un appareil qualifié n\'est pas fixé de façon permanente, délivre jusqu\'à 1 200 W, est conçu pour une prise standard de 120 V derrière le compteur, est certifié par UL ou un laboratoire équivalent selon UL 1741 et ne peut pas alimenter le bâtiment pendant une panne ; un seul appareil de ce type par
+- La loi cite UL 1741, pas UL 3700. Les articles de presse divergent sur la question de savoir si une certification au niveau des composants suffit, et PromptQuorum n\'a trouvé aucune mise à jour des codes du bâtiment et de sécurité incendie de l\'État pour ces appareils lors de sa recherche du 22 déc
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs et ne prévoit aucune rémunération de l\'énergie injectée ; l\'avertissement au consommateur qu\'elle impose indique que l\'énergie excédentaire peut être facturée comme consommation.
+- Le solaire enfichable est-il légal au Connecticut ? Ce qu\'exige la section 9
+- <strong>Selon la section 9 du Public Act 26-127 du Connecticut (texte lu le 22 décembre 2026), un « portable solar generation device » est un dispositif photovoltaïque qui n\'est pas fixé de façon permanente à une structure, a une puissance maximale de 1 200 watts et est conçu pour se brancher sur u
+- Un appareil qui remplit ces conditions est exempté des exigences d\'accord d\'interconnexion fixées par la Public Utilities Regulatory Authority, à condition qu\'un seul appareil de ce type soit utilisé derrière un compteur. Le fournisseur d\'électricité ne peut ni exiger d\'autorisation, ni facture
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs ; un bail ou un règlement de copropriété peut donc encore limiter l\'endroit où vous fixez un panneau. Cette page est une information générale, pas un avis juridique ; lisez la loi et interrogez votre fournisseur d\'électric
+- 1er octobre 2026 (section 9)
+- 1 200 W, prise standard de 120 V
+- Le fournisseur ne peut les exiger
+- UL ou labo équivalent ; UL 1741
+- Codes du bâtiment, incendie, règles locales
+- Avertissement : peut être facturée
+- Aucune disposition dans la loi
+- Peut-on déjà acheter un kit enfichable conforme au Connecticut ?
+- Voir l\'EcoFlow STREAM Ultra sur Amazon
+- <strong>La loi exige une certification par UL ou un laboratoire équivalent ainsi que UL 1741 et ne cite pas UL 3700 ; la presse est partagée sur la question de savoir si un kit composé de pièces certifiées séparément satisfait à ce texte.</strong> CT Mirror (22 octobre 2026) a cité un vendeur à but 
+- La page produit américaine d\'EcoFlow (lue le 22 décembre 2026) affiche le STREAM Ultra à 1 499 dollars US (prix normal 1 599 dollars US), plusieurs lots étant indiqués comme épuisés, et indique que l\'installation enfichable du produit est actuellement autorisée dans l\'Utah, le Maryland, le Connec
+- Les économies dépendent de la part de la production que vous consommez chez vous. L\'Electric Power Monthly de l\'EIA (tableau 5.6.A) indique un prix résidentiel moyen de 25,26 cents par kWh dans le Connecticut en octobre 2026 (provisoire) ; chaque tranche de 100 kWh consommée chez vous remplace don
+- <strong>Prêt à comparer le matériel ?</strong> Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">meilleurs choix de batteries domestiques US pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure
+- Que reste-t-il d\'incertain pour le solaire enfichable au Connecticut ?
+- <strong>CT Mirror a rapporté le 22 octobre 2026 que la mise à jour des codes du bâtiment et de sécurité incendie du Connecticut était bloquée depuis que les élus avaient rejeté en avril des révisions proposées, et que le Department of Administrative Services (DAS) de l\'État n\'avait donné aucun cal
+- Selon le même article, une porte-parole d\'Eversource a déclaré que seuls des appareils approuvés dotés de dispositifs de sécurité intégrés devraient être raccordés au réseau électrique, et que des essais de certification sont en cours. La licéité d\'une installation donnée dépend de l\'appareil, de
+- Le solaire enfichable est-il légal dans le Connecticut actuellement ?
+- Selon le Public Act 26-127, la section 9 s\'applique depuis le 1er octobre 2026 et exempte les appareils qualifiés (jusqu\'à 1 200 W, certifiés UL, un par compteur) d\'accord d\'interconnexion ; les codes du bâtiment et de sécurité incendie et les règles locales restent applicables. La presse décrit
+- Un certificat UL 3700 est-il exigé dans le Connecticut ?
+- La loi (texte lu le 22 décembre 2026) cite UL ou un laboratoire équivalent reconnu au niveau national ainsi que UL 1741, et ne mentionne pas UL 3700. La presse diverge sur la question de savoir si une certification au niveau des composants suffit ; vérifiez donc le certificat de tout kit que vous co
+- Dois-je informer mon fournisseur d\'électricité d\'un appareil solaire enfichable dans le Connecticut ?
+- Selon la section 9, le fournisseur ne peut exiger ni autorisation, ni frais, ni équipement supplémentaire pour un appareil qualifié, et elle ne contient aucune obligation de déclaration. L\'appareil doit toutefois porter l\'avertissement au consommateur sur l\'énergie excédentaire. En cas de doute, 
+- Ma copropriété ou mon bailleur dans le Connecticut peut-il interdire le solaire de balcon ?
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs ; un bail ou un règlement de copropriété peut donc encore le restreindre, vérifiez les vôtres. Pour voir comment le Colorado traite ce point, consultez la <a href="/fr/prompt-bites/is-balcony-solar-legal-colorado" class="tex
+- La loi ne prévoit aucune rémunération de l\'énergie injectée. L\'avertissement imposé indique que l\'énergie excédentaire est facturée comme consommation, sauf si le compteur du client permet la compensation nette, et CT Mirror rapporte que des compteurs anciens peuvent ne pas enregistrer correcteme
+- Pourquoi la règle sur le solaire enfichable du Connecticut fait-elle partie d\'une loi plus large ?
+- Le Public Act 26-127, intitulé « An Act Concerning Renewable Power Generation », charge aussi le régulateur de l\'électricité d\'élaborer des programmes solaires successeurs, crée un programme pilote d\'incitation de la Connecticut Green Bank pour le stockage d\'énergie résidentiel et ordonne une ét
+- [Connecticut General Assembly : état du HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — titre, historique et mention de la signature, lu le 22 décembre 2026
+- [Public Act 26-127, texte promulgué (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — sections 9 et 10, en vigueur le 1er octobre 2026, lu le 22 décembre 2026
+- [Gouverneur Lamont : communiqué du 15 juillet 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — annonce la loi signée
+- [CT Mirror : Are plug-in solar panels legal? Confusion abounds in CT, 22 octobre 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — état des codes, désaccord sur la certification, déclarations du fournisseur
+- [pv magazine USA : Hoymiles, certification UL 3700 au niveau du système, 17 décembre 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certification par CSA Group annoncée par l\'entreprise
+- [U.S. Energy Information Administration : Electric Power Monthly, tableau 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiel moyen dans le Connecticut, octobre 2026 (provisoire)
+- [EcoFlow US : page produit STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — prix et déclaration du fabricant sur les États autorisés, lus le 22 décembre 2026
+- コネチカット州のバルコニーソーラーは合法？条件と注意点
+- コネチカット州のPublic Act 26-127（HB 5340）は、1,200Wまでのプラグイン式ソーラーを2026年10月1日から系統連系契約の対象外としています。法的助言ではありません。
+- **コネチカット州のPublic Act 26-127（HB 5340）は2026年10月1日から施行されており、1,200Wまでのプラグイン式ソーラー機器を、UL認証、UL 1741、1メーターにつき1台、建築基準への適合という条件を満たす場合に限り、系統連系契約の対象外としています。**
+- 条件付きです。議会の法案履歴では2026年6月4日に署名されたPublic Act 26-127によると、第9条は2026年10月1日から適用され、条件を満たすプラグイン式ソーラー機器を電力会社との系統連系契約の対象外としています。建築・消防規則と地域の規則は引き続き適用されます。法的助言ではありません。
+- 標準の120Vコンセントで最大1,200W、1メーターにつき1台
+- 法律上の条件：ULまたは同等の試験機関による認証、UL 1741、停電時に建物へ送電しない機能、余剰電力に関する消費者向け警告
+- 電力会社は承認・手数料・追加機器を要求できません。州の建築・消防規則と地域の条例は引き続き適用されます
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約を確認してください
+- コネチカット州議会の法案履歴によると、HB 5340（Public Act 26-127）は2026年6月4日に知事が署名しました。プラグイン式ソーラーを扱う第9条は2026年10月1日に施行されました。
+- 対象機器は、建物に恒久的に固定されず、出力が最大1,200Wで、メーターの内側にある標準の120Vコンセントに接続する設計で、ULまたは同等の試験機関がUL 1741に基づいて認証し、停電時に建物へ送電しないものです。免除されるのは1メーターにつき1台のみです。
+- この法律が挙げているのはUL 3700ではなくUL 1741です。部品単位の認証で足りるかどうかは報道で見解が分かれており、2026年12月22日にPromptQuorumが検索した時点では、これらの機器向けの州建築・消防規則の更新は見つかりませんでした。
+- この法律にはHOAや家主に関する規定がなく、逆潮流分への支払いも定めていません。義務付けられた消費者向け警告は、余剰電力が使用量として課金される可能性があると述べています。
+- コネチカット州でプラグイン式ソーラーは合法ですか？第9条の要件
+- <strong>コネチカット州Public Act 26-127の第9条（2026年12月22日に読み取った条文）によると、「portable solar generation device」とは、構造物に恒久的に固定されず、最大出力が1,200ワットで、顧客のメーターの内側にある標準の120ボルトコンセントに接続するよう設計された太陽光発電機器です。</strong> この法律はさらに条件を定めています。主に顧客自身の消費の一部を賄う目的であること、州建築基準、全米電気規程（NFPA 70）、IEEE 1547を満たすこと、Underwriters Laboratoriesまたは同等の全国的
+- これらの条件を満たす機器は、メーターの内側で使用する機器が1台以下である場合に限り、公益事業規制当局（PURA）が定める系統連系契約の要件から除外されます。電力会社は、承認の取得を求めること、手数料を課すこと（機器自体の使用に伴う料金を除く）、追加の制御装置を設置させることができず、機器による損害や傷害について責任を負いません。この法律は、州建築基準、消防安全規則、州消防予防規則、地域の条例から機器を免除するものではないと明記しています。同じく2026年10月1日に施行された第10条は、建築・消防の規則担当者に、次回の改正で安全な設置のための規定を検討するよう求めています。
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約によってパネルの設置場所が制限される可能性があります。このページは一般的な情報であり法的助言ではありません。法律の条文を読み、電力会社と地元の建築担当部署に確認してください。
+- コネチカット州で適合するプラグイン式キットはもう購入できますか？
+- AmazonでEcoFlow STREAM Ultraを見る
+- <strong>この法律が求めるのはULまたは同等の試験機関による認証とUL 1741で、UL 3700は挙げていません。個別に認証された部品で組んだキットがこの文言を満たすかどうかは、報道で意見が分かれています。</strong> CT Mirror（2026年10月22日）は、部品単位の認証で市販のほとんどのキットが対象になるという非営利の販売団体の見解と、認証済み部品を組み合わせたシステムが自動的に認証済みになるわけではないというUL Solutionsの幹部の発言を伝えました。pv magazine USAは2026年12月17日、Hoymilesがプラグイン式キットとして初のシステム
+- EcoFlowの米国向け製品ページ（2026年12月22日に読み取ったもの）はSTREAM Ultraを1,499米ドル（通常価格1,599米ドル）で掲載し、複数のセットを売り切れと表示しています。また、この製品のプラグイン式設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると記しています。これはメーカー自身の説明であり、PromptQuorumは法律の条件に照らして製品を確認していません。同じページは脚注で、ユタ州のH.B. 340による制限のため、この製品の販売とプラグアンドプレイ設置はユタ州内に限られ、購入者が適用される法令を順守する全責任を負うとも記しています
+- 節約額は、発電した電力のうち自宅で使う量によって決まります。米国エネルギー情報局（EIA）のElectric Power Monthly（表5.6.A）は、2026年10月のコネチカット州の住宅用平均価格を1kWhあたり25.26セント（暫定値）としており、この平均価格では、自宅で使う100kWhにつき約25米ドルの購入電力を置き換える計算になります。法律が義務付ける警告のとおり、余剰分はクレジットされず使用量として課金される可能性があります。
+- <strong>ハードウェアを比較しますか？</strong> <a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国製ホームバッテリーの現行おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow対Anker対Zendureの
+- コネチカット州のプラグイン式ソーラーで未解決のことは何ですか？
+- <strong>CT Mirrorは2026年10月22日に、4月に議員が改正案を否決して以降、コネチカット州の建築・消防規則の更新が止まっており、州の行政サービス局（DAS）は規則改正の時期を示していないと報じました。</strong> 同じ記事によると、新しいコンセントの設置や回路の変更には許可と検査が必要で、規則の執行は各自治体の建築担当官と消防署が担っています。消防長協会（Connecticut Fire Marshals Association）の代表はCT Mirrorに、州の新しい規則がなければ地元当局はこれらの機器が安全基準を満たしているか確認できないと述べ、「Until a 
+- 同じ記事によると、Eversourceの広報担当者は、承認され安全機能を内蔵した機器だけを電力系統に接続すべきであり、認証機関との試験が進められていると述べました。個々の設置が適法かどうかは、機器、コンセント、建物、自治体によって異なります。設置前に電力会社と地元の建築担当部署に確認してください。このページは、機器や設置が電気的に安全かどうかを評価するものではありません。DASはCT Mirrorに、すべての機器や設置が安全で規則に適合していると一律に保証することはできないと述べています。
+- コネチカット州で今、プラグイン式ソーラーは合法ですか？
+- Public Act 26-127によると、第9条は2026年10月1日から適用され、条件を満たす機器（1,200Wまで、UL認証済み、1メーターにつき1台）を系統連系契約の対象外としています。建築・消防規則と地域の規則は引き続き適用されます。報道は、認証と規則をめぐる混乱を伝えています。法的助言ではありません。
+- コネチカット州ではUL 3700の証明書が必要ですか？
+- この法律（2026年12月22日に読み取った条文）が挙げているのはULまたは同等の全国的に認められた試験機関とUL 1741で、UL 3700には触れていません。部品単位の認証で足りるかどうかは報道で意見が分かれているため、購入予定のキットの証明書を確認してください。
+- コネチカット州でプラグイン式ソーラー機器を電力会社に届け出る必要がありますか？
+- 第9条によると、電力会社は条件を満たす機器について承認、手数料、追加機器を要求できず、同条に届出義務の定めはありません。ただし、機器には余剰電力に関する消費者向け警告が必要です。不明な場合は電力会社に確認してください。
+- コネチカット州でHOAや家主はバルコニーソーラーを禁止できますか？
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約で制限される可能性があります。ご自身の契約や規約を確認してください。コロラド州の扱いについては、<a href="/ja/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">コロラド州のバルコニーソーラーのページ</a>をご覧ください。
+- この法律は、逆潮流分への支払いを定めていません。義務付けられた警告は、顧客のメーターがネットメータリングに対応していない限り、余剰電力は使用量として課金されると述べています。CT Mirrorは、古いメーターでは逆潮流分が正しく記録されない可能性があると報じています。お使いのメーターについては電力会社に確認してください。
+- なぜコネチカット州のプラグイン式ソーラー規定はより大きな法律の一部なのですか？
+- 「An Act Concerning Renewable Power Generation」と題するPublic Act 26-127は、公益事業規制当局に後継のソーラープログラムの策定を指示し、コネチカット・グリーンバンクによる家庭用蓄電のパイロット支援プログラムを設け、アグリボルタイクス向け支援プログラムの実現可能性調査を命じています。第9条がそのプラグイン式ソーラーに関する部分です。
+- [コネチカット州議会：HB 5340の審議状況、Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 名称、法案履歴、署名の記載（2026年12月22日に読み取った）
+- [Public Act 26-127 制定条文（PDF）](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 第9条・第10条、2026年10月1日施行（2026年12月22日に読み取った）
+- [ラモント知事：2026年7月15日のプレスリリース](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 署名された法律の発表
+- [CT Mirror：Are plug-in solar panels legal? Confusion abounds in CT（2026年10月22日）](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 規則の状況、認証をめぐる意見の相違、電力会社のコメント
+- [pv magazine USA：Hoymilesのシステムレベル UL 3700認証（2026年12月17日）](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 同社が報告したCSA Groupによる認証
+- [米国エネルギー情報局：Electric Power Monthly、表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — コネチカット州の住宅用平均価格、2026年10月（暫定値）
+- [EcoFlow US：STREAM Ultra製品ページ](https://us.ecoflow.com/products/stream-ultra) — 価格と、設置が認められる州に関するメーカーの説明（2026年12月22日に読み取った）
+- 康涅狄格州阳台太阳能合法吗？ | Prompt Bites
+- 康涅狄格州第26-127号公共法案（HB 5340）自2026年10月1日起，将不超过1,200W的插电式太阳能设备排除在并网协议要求之外。不构成法律意见。
+- **康涅狄格州第26-127号公共法案（HB 5340）自2026年10月1日起生效，规定不超过1,200W的插电式太阳能设备，只要满足UL认证、UL 1741、每个电表一台以及符合建筑规范等条件，即可不受并网协议要求约束。**
+- 有条件。根据立法机构的法案记录于2026年6月4日签署的第26-127号公共法案，第9条自2026年10月1日起适用，使符合条件的插电式太阳能设备不受电力公司并网协议要求约束。建筑和消防规范以及地方规定仍然适用。不构成法律意见。
+- 通过标准120V插座最高1,200W，每个电表一台
+- 法案条件：UL或同等实验室认证、UL 1741、停电时防止向建筑反向供电的功能、关于多余电量的消费者警示
+- 电力公司不得要求批准、收费或额外设备；州建筑和消防规范及地方条例仍然适用
+- 该法案没有关于HOA或房东的条款，请查看你的租约或HOA规则
+- 康涅狄格州议会的法案记录显示，HB 5340（第26-127号公共法案）于2026年6月4日由州长签署；其中涉及插电式太阳能的第9条于2026年10月1日生效。
+- 符合条件的设备不得永久固定，输出不超过1,200W，设计用于电表后侧的标准120V插座，经UL或同等实验室按UL 1741认证，且停电时不能向建筑供电；每个电表只有一台此类设备可获豁免。
+- 该法案列明的是UL 1741，而不是UL 3700。媒体报道对仅做部件级认证是否足够存在分歧；2026年12月22日PromptQuorum检索时，未发现针对这类设备的州建筑和消防规范有更新。
+- 该法案没有关于HOA或房东的条款，也没有规定对输出电量付费；其要求的消费者警示称，多余电量可能按用电量计费。
+- <strong>根据康涅狄格州第26-127号公共法案第9条（2026年12月22日阅读的文本），“portable solar generation device”是指不永久固定在建筑结构上、最大输出为1,200瓦、设计为通过客户电表后侧的标准120伏插座连接的光伏发电设备。</strong> 该法案还附加了条件：设备主要用于抵消客户自身的部分用电；符合州建筑规范、美国国家电气规范（NFPA 70）和IEEE 1547；经Underwriters Laboratories或同等的全国认可检测实验室认证并符合UL 1741；具备停电时防止其向建筑供电的功能；并带有消费者警示，说明除非客户的电表
+- 满足这些条件的设备，在电表后侧使用的此类设备不超过一台的前提下，不受公用事业监管机构（PURA）规定的并网协议要求约束。电力公司不得要求事先批准、收取费用（设备自身使用产生的费用除外）或加装控制装置，也不对设备造成的损害或伤害承担责任。该法案明确表示，它并不使设备免于遵守州建筑规范、消防安全规范、州消防预防规范或地方条例。同样自2026年10月1日起生效的第10条，要求规范主管部门在下一次修订中考虑安全安装的相关条款。
+- 该法案没有关于HOA或房东的条款，因此租约或HOA规则仍可能限制你安装面板的位置。本页为一般信息，不构成法律意见；请阅读法案原文，并咨询你的电力公司和当地建筑主管部门。
+- 在 Amazon 查看 EcoFlow STREAM Ultra
+- <strong>该法案要求UL或同等实验室认证以及UL 1741，并未点名UL 3700；由分别认证的部件组成的套件是否符合这一措辞，媒体报道中存在争议。</strong> CT Mirror（2026年10月22日）引述一家非营利销售机构的说法，称部件级认证涵盖市面上大多数套件，同时引述UL Solutions一位高管的话，称由已认证部件组装的系统并不自动获得认证。pv magazine USA于2026年12月17日报道，Hoymiles称其获得了插电式套件的首个系统级UL 3700认证，由CSA Group颁发，仅限所列型号和部件。PromptQuorum没有见到该证书，也没有核实任何产
+- EcoFlow美国产品页面（2026年12月22日阅读）将STREAM Ultra标价为1,499美元（原价1,599美元），多个套装显示为售罄，并称该产品的插电式安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准。这是厂商自己的说法；PromptQuorum没有对照该法案的条件核查这款产品。 同一页面还在脚注中说明，由于犹他州H.B. 340的限制，该产品仅可在犹他州销售和即插即用安装，买家须自行负责遵守适用的法律法规。
+- 节省多少取决于你在家中实际使用多少发电量。美国能源信息署（EIA）的《电力月报》（表5.6.A）给出的2026年10月康涅狄格州居民平均电价为每千瓦时25.26美分（初步数据），按这一平均价格，家中每使用100千瓦时就相当于少购买约25美元的电力。按该法案要求的消费者警示，多余的发电量可能按用电量计费，而不是获得抵扣。
+- <strong>想比较硬件？</strong> 可参考<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家庭电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow对比Anker对比Zendure生态系统比较</a>——这只是产品链
+- <strong>CT Mirror于2026年10月22日报道，自4月议员否决了拟议的修订以来，康涅狄格州建筑和消防规范的更新陷入停滞，州行政服务部（DAS）没有给出修订规范的时间表。</strong> 同一篇报道称，安装新插座或改动线路需要许可和检查，规范由各城镇的建筑检查人员和消防官员执行。康涅狄格州消防官员协会（Connecticut Fire Marshals Association）的一位代表对CT Mirror表示，没有新的州规范，地方官员就无法确保这些设备符合安全标准，并说：“Until a code is passed, it\'s not legal in Connectic
+- 同一篇报道称，Eversource的一位发言人表示，只有经批准且内置安全功能的设备才应接入电网，认证机构的测试正在进行。某一具体安装是否合法，取决于设备、插座、建筑和所在城镇；安装前请向你的电力公司和当地建筑主管部门确认。本页不评估任何设备或安装在电气上是否安全；DAS对CT Mirror表示，无法一概保证每一台设备或每一处安装都安全或符合规范。
+- 根据第26-127号公共法案，第9条自2026年10月1日起适用，使符合条件的设备（不超过1,200W、经UL认证、每个电表一台）不受并网协议要求约束；建筑和消防规范及地方规定仍然适用。媒体报道称认证和规范方面存在混乱。不构成法律意见。
+- 该法案（2026年12月22日阅读的文本）列明的是UL或同等的全国认可实验室以及UL 1741，并未提及UL 3700。媒体报道对仅做部件级认证是否足够存在分歧，因此请查看你打算购买的套件的证书。
+- 在康涅狄格州，我需要向电力公司申报插电式太阳能设备吗？
+- 根据第9条，电力公司不得对符合条件的设备要求批准、收费或额外设备，该条也没有申报义务。但设备必须带有关于多余电量的消费者警示。如有疑问，请询问你的电力公司。
+- 该法案没有关于HOA或房东的条款，因此租约或HOA规则仍可能加以限制，请查看你自己的规定。想了解科罗拉多州如何处理，请参见<a href="/zh/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">科罗拉多州阳台太阳能页面</a>。
+- 该法案没有规定对输出电量付费。其要求的警示称，除非客户的电表允许净计量，否则多余电量将按用电量计费；CT Mirror报道称，较旧的电表可能无法正确记录输出的电量。请向电力公司咨询你的电表情况。
+- 为什么康涅狄格州的插电式太阳能规定属于一项更大的法案？
+- 题为“An Act Concerning Renewable Power Generation”的第26-127号公共法案，还指示电力监管机构制定后续太阳能计划，设立由康涅狄格绿色银行（Connecticut Green Bank）负责的家用储能试点激励计划，并要求对农业光伏激励计划的可行性开展研究；第9条是其中关于插电式太阳能的部分。
+- [康涅狄格州议会：HB 5340法案状态，第26-127号公共法案](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 名称、法案记录和签署条目（2026年12月22日阅读）
+- [第26-127号公共法案正式文本（PDF）](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 第9条和第10条，自2026年10月1日起生效（2026年12月22日阅读）
+- [拉蒙特州长：2026年7月15日新闻稿](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 宣布已签署的法案
+- [CT Mirror：Are plug-in solar panels legal? Confusion abounds in CT（2026年10月22日）](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 规范现状、认证争议、电力公司的说法
+- [pv magazine USA：Hoymiles系统级UL 3700认证（2026年12月17日）](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 公司称由CSA Group颁发的认证
+- [美国能源信息署：《电力月报》表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 康涅狄格州居民平均电价，2026年10月（初步数据）
+- [EcoFlow美国：STREAM Ultra产品页面](https://us.ecoflow.com/products/stream-ultra) — 价格以及厂商关于获准州的说法（2026年12月22日阅读）
+- Solar de balcón en Connecticut: ¿es legal? | Prompt Bites
+- La Public Act 26-127 de Connecticut (HB 5340) exime a la solar enchufable de hasta 1.200 W de interconexión desde el 1 oct. 2026. No es asesoría legal.
+- **La Public Act 26-127 de Connecticut (HB 5340), en vigor desde el 1 de octubre de 2026, exime de acuerdos de interconexión a los dispositivos solares enchufables de hasta 1.200 W que cumplan sus condiciones: certificación UL, UL 1741, un dispositivo por contador y cumplimiento de los códigos.**
+- Con condiciones. Según la Public Act 26-127, firmada el 4 de junio de 2026 según el historial legislativo, la sección 9 se aplica desde el 1 de octubre de 2026 y exime a los dispositivos solares enchufables que cumplan los requisitos de los acuerdos de interconexión con la compañía eléctrica. Los có
+- Hasta 1.200 W en un enchufe estándar de 120 V, un dispositivo por contador
+- Condiciones de la ley: certificación UL o de un laboratorio equivalente, UL 1741, una función que evite la inyección durante un apagón, una advertencia al consumidor sobre el excedente
+- La compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales; los códigos de construcción y de incendios del estado y las ordenanzas locales siguen aplicándose
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores: revisa tu contrato de alquiler o el reglamento de tu HOA
+- El historial de la Asamblea General de Connecticut indica que la HB 5340 (Public Act 26-127) fue firmada por el gobernador el 4 de junio de 2026; su sección sobre solar enchufable, la sección 9, entró en vigor el 1 de octubre de 2026.
+- Un dispositivo que cumple los requisitos no está fijado de forma permanente, entrega hasta 1.200 W, está diseñado para un enchufe estándar de 120 V detrás del contador, está certificado por UL o un laboratorio equivalente según UL 1741 y no puede alimentar el edificio durante un apagón; solo se exim
+- La ley menciona UL 1741, no UL 3700. Los reportes de prensa discrepan sobre si basta una certificación a nivel de componentes, y PromptQuorum no encontró ninguna actualización de los códigos de construcción y de incendios del estado para estos dispositivos en su búsqueda del 22 de diciembre de 2026.
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores y no establece pago por la energía exportada; la advertencia al consumidor que exige indica que el excedente puede facturarse como consumo.
+- ¿Es legal la solar enchufable en Connecticut? Qué exige la sección 9
+- <strong>Según la sección 9 de la Public Act 26-127 de Connecticut (texto leído el 22 de diciembre de 2026), un «portable solar generation device» es un dispositivo fotovoltaico que no está fijado de forma permanente a una estructura, tiene una potencia máxima de 1.200 vatios y está diseñado para con
+- Un dispositivo que cumpla estas condiciones queda exento de los requisitos de acuerdo de interconexión fijados por la Public Utilities Regulatory Authority, siempre que no se use más de uno detrás de un contador. La compañía eléctrica no puede exigir aprobación, cobrar cargos (salvo los que genere e
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores, así que un contrato de alquiler o el reglamento de una HOA aún puede limitar dónde colocas un panel. Esta página es información general, no asesoría legal; lee la ley y consulta a tu compañía eléctrica y a la oficina local de construc
+- 1 de octubre de 2026 (sección 9)
+- 1.200 W, enchufe estándar de 120 V
+- Dispositivos por contador
+- La compañía no puede exigirlos
+- UL o laboratorio equivalente; UL 1741
+- Rigen códigos de construcción, incendios y locales
+- Advertencia: puede facturarse como consumo
+- Sin disposición en la ley
+- ¿Ya se puede comprar un kit enchufable conforme en Connecticut?
+- Ver el EcoFlow STREAM Ultra en Amazon
+- <strong>La ley exige certificación por UL o un laboratorio equivalente y UL 1741, y no menciona UL 3700; si un kit formado por piezas certificadas por separado cumple ese texto es motivo de disputa en la prensa.</strong> CT Mirror (22 de octubre de 2026) citó a un vendedor sin fines de lucro que afi
+- La página de producto de EcoFlow para EE. UU. (leída el 22 de diciembre de 2026) indica el STREAM Ultra a 1.499 dólares estadounidenses (precio habitual 1.599 dólares), con varios paquetes marcados como agotados, y afirma que la instalación enchufable del producto está permitida actualmente en Utah,
+- El ahorro depende de cuánta producción uses en casa. El Electric Power Monthly de la EIA (tabla 5.6.A) indica un precio residencial medio en Connecticut de 25,26 centavos de dólar por kWh en octubre de 2026 (provisional), de modo que cada 100 kWh que consumas en casa sustituyen unos 25 dólares de co
+- <strong>¿Listo para comparar equipos?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anke
+- ¿Qué sigue sin resolverse en la solar enchufable de Connecticut?
+- <strong>CT Mirror informó el 22 de octubre de 2026 de que la actualización de los códigos de construcción y de incendios de Connecticut estaba estancada tras rechazar los legisladores en abril las revisiones propuestas, y de que el Department of Administrative Services (DAS) del estado no dio plazos
+- Según el mismo reportaje, una portavoz de Eversource dijo que solo deberían conectarse a la red eléctrica dispositivos aprobados con funciones de seguridad integradas, y que se están realizando pruebas de certificación. Que una instalación concreta sea lícita depende del dispositivo, del enchufe, de
+- ¿Es legal ahora mismo la solar enchufable en Connecticut?
+- Según la Public Act 26-127, la sección 9 se aplica desde el 1 de octubre de 2026 y exime a los dispositivos que cumplan los requisitos (hasta 1.200 W, certificados por UL, uno por contador) de los acuerdos de interconexión; los códigos de construcción y de incendios y las normas locales siguen aplic
+- ¿Se exige un certificado UL 3700 en Connecticut?
+- La ley (texto leído el 22 de diciembre de 2026) menciona UL o un laboratorio equivalente reconocido a nivel nacional y UL 1741, y no menciona UL 3700. La prensa discrepa sobre si basta la certificación a nivel de componentes, así que revisa el certificado de cualquier kit que pienses comprar.
+- ¿Tengo que avisar a mi compañía eléctrica de un dispositivo solar enchufable en Connecticut?
+- Según la sección 9, la compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales para un dispositivo que cumpla los requisitos, y no contiene ninguna obligación de notificación. El dispositivo debe llevar, eso sí, la advertencia al consumidor sobre el excedente. Si tienes dudas, p
+- ¿Pueden mi HOA o mi arrendador en Connecticut prohibir la energía solar de balcón?
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores, así que un contrato de alquiler o el reglamento de una HOA aún pueden restringirla; revisa los tuyos. Para ver cómo lo trata Colorado, consulta la <a href="/es/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:un
+- La ley no establece ningún pago por la energía exportada. La advertencia exigida indica que el excedente se factura como consumo salvo que el contador del cliente permita la medición neta, y CT Mirror informa de que los contadores antiguos pueden no registrar bien la energía exportada. Pregunta a tu
+- ¿Por qué la norma de solar enchufable de Connecticut forma parte de una ley más grande?
+- La Public Act 26-127, titulada «An Act Concerning Renewable Power Generation», también encarga al regulador eléctrico que desarrolle programas solares sucesores, crea un programa piloto de incentivos de la Connecticut Green Bank para almacenamiento de energía residencial y ordena un estudio de viabi
+- [Connecticut General Assembly: estado de la HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — título, historial y anotación de la firma, leído el 22 de diciembre de 2026
+- [Public Act 26-127, texto promulgado (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — secciones 9 y 10, en vigor desde el 1 de octubre de 2026, leído el 22 de diciembre de 2026
+- [Gobernador Lamont: comunicado del 15 de julio de 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — anuncia la ley firmada
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22 de octubre de 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — estado de los códigos, disputa sobre la certificación, comentarios de la compañía eléctrica
+- [pv magazine USA: Hoymiles, certificación UL 3700 a nivel de sistema, 17 de diciembre de 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certificación de CSA Group comunicada por la empresa
+- [U.S. Energy Information Administration: Electric Power Monthly, tabla 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — precio residencial medio en Connecticut, octubre de 2026 (provisional)
+- [EcoFlow EE. UU.: página de producto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — precio y declaración del fabricante sobre los estados permitidos, leídos el 22 de diciembre de 2026
+- Solar de varanda em Connecticut: é legal? | Prompt Bites
+- Desde 1º/10/2026, a Public Act 26-127 de Connecticut (HB 5340) isenta solar plug-in de até 1.200 W de acordo de interconexão. Não é consultoria jurídica.
+- **A Public Act 26-127 de Connecticut (HB 5340), em vigor desde 1º de outubro de 2026, isenta de acordos de interconexão os dispositivos solares plug-in de até 1.200 W que cumpram suas condições: certificação UL, UL 1741, um dispositivo por medidor e conformidade com os códigos de obras.**
+- Com condições. Segundo a Public Act 26-127, sancionada em 4 de junho de 2026 conforme o histórico legislativo, a seção 9 vale desde 1º de outubro de 2026 e isenta os dispositivos solares plug-in que cumpram os requisitos de acordos de interconexão com a concessionária. Os códigos de obras e de incên
+- Até 1.200 W em uma tomada padrão de 120 V, um dispositivo por medidor
+- Condições da lei: certificação UL ou de laboratório equivalente, UL 1741, um recurso que impeça a injeção durante uma queda de energia, um aviso ao consumidor sobre o excedente
+- A concessionária não pode exigir aprovação, taxas nem equipamentos extras; os códigos de obras e de incêndio do estado e as normas locais continuam valendo
+- A lei não traz nenhuma disposição sobre HOA ou locadores: confira seu contrato de aluguel ou o regulamento da HOA
+- O histórico da Assembleia Geral de Connecticut registra a HB 5340 (Public Act 26-127) como sancionada pelo governador em 4 de junho de 2026; a seção sobre energia solar plug-in, a seção 9, entrou em vigor em 1º de outubro de 2026.
+- Um dispositivo que atende aos requisitos não é fixado de forma permanente, fornece até 1.200 W, foi projetado para uma tomada padrão de 120 V atrás do medidor, é certificado pela UL ou por um laboratório equivalente conforme a UL 1741 e não pode energizar o edifício durante uma queda de energia; só 
+- A lei cita a UL 1741, não a UL 3700. Reportagens divergem sobre se basta a certificação por componente, e a PromptQuorum não encontrou nenhuma atualização dos códigos de obras e de incêndio do estado para esses dispositivos na busca de 22 de dezembro de 2026.
+- A lei não traz nenhuma disposição sobre HOA ou locadores e não prevê pagamento pela energia exportada; o aviso ao consumidor que ela exige diz que o excedente pode ser cobrado como consumo.
+- A energia solar plug-in é legal em Connecticut? O que a seção 9 exige
+- <strong>Segundo a seção 9 da Public Act 26-127 de Connecticut (texto lido em 22 de dezembro de 2026), um «portable solar generation device» é um dispositivo fotovoltaico que não é fixado de forma permanente a uma estrutura, tem potência máxima de 1.200 watts e foi projetado para ser ligado por uma t
+- Um dispositivo que atenda a essas condições é isento dos requisitos de acordo de interconexão definidos pela Public Utilities Regulatory Authority, desde que não mais de um desses dispositivos seja usado atrás de um medidor. A concessionária não pode exigir aprovação, cobrar taxa (exceto os encargos
+- A lei não traz nenhuma disposição sobre HOA ou locadores, então um contrato de aluguel ou o regulamento de uma HOA ainda pode limitar onde você instala um painel. Esta página é informação geral, não aconselhamento jurídico; leia a lei e consulte sua concessionária e o órgão local de obras.
+- 1º de outubro de 2026 (seção 9)
+- 1.200 W, tomada padrão de 120 V
+- A concessionária não pode exigir
+- UL ou laboratório equivalente; UL 1741
+- Valem códigos de obras, incêndio e locais
+- Aviso: pode ser cobrado como consumo
+- Já dá para comprar um kit plug-in em conformidade em Connecticut?
+- Ver o EcoFlow STREAM Ultra na Amazon
+- <strong>A lei exige certificação pela UL ou por um laboratório equivalente e a UL 1741, e não cita a UL 3700; se um kit montado com peças certificadas separadamente atende a esse texto é motivo de disputa na imprensa.</strong> A CT Mirror (22 de outubro de 2026) citou um vendedor sem fins lucrativos
+- A página de produto da EcoFlow para os EUA (lida em 22 de dezembro de 2026) lista o STREAM Ultra por US$ 1.499 (preço regular US$ 1.599), com vários pacotes marcados como esgotados, e afirma que a instalação plug-in do produto é permitida atualmente em Utah, Maryland, Connecticut e Colorado. Essa é 
+- A economia depende de quanto da produção você usa em casa. O Electric Power Monthly da EIA (tabela 5.6.A) indica um preço residencial médio em Connecticut de 25,26 centavos de dólar por kWh em outubro de 2026 (preliminar), de modo que cada 100 kWh usados em casa substituem cerca de US$ 25 em compras
+- <strong>Pronto para comparar equipamentos?</strong> Confira as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">escolhas atuais de baterias domésticas dos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs
+- O que ainda não está resolvido na energia solar plug-in de Connecticut?
+- <strong>A CT Mirror informou em 22 de outubro de 2026 que a atualização dos códigos de obras e de incêndio de Connecticut estava paralisada depois que os legisladores rejeitaram em abril as revisões propostas, e que o Department of Administrative Services (DAS) do estado não deu prazo para mudar os 
+- Segundo a mesma reportagem, uma porta-voz da Eversource disse que apenas dispositivos aprovados, com recursos de segurança integrados, devem ser ligados à rede elétrica, e que testes de certificação estão em andamento. Se uma instalação específica é lícita depende do dispositivo, da tomada, do edifí
+- A energia solar plug-in é legal em Connecticut agora?
+- Segundo a Public Act 26-127, a seção 9 vale desde 1º de outubro de 2026 e isenta os dispositivos que cumpram os requisitos (até 1.200 W, certificados pela UL, um por medidor) de acordos de interconexão; os códigos de obras e de incêndio e as regras locais continuam valendo. A imprensa descreve confu
+- Um certificado UL 3700 é exigido em Connecticut?
+- A lei (texto lido em 22 de dezembro de 2026) cita a UL ou um laboratório equivalente reconhecido nacionalmente e a UL 1741, e não menciona a UL 3700. A imprensa diverge sobre se basta a certificação por componente, então confira o certificado de qualquer kit que pretenda comprar.
+- Preciso avisar minha concessionária sobre um dispositivo solar plug-in em Connecticut?
+- Segundo a seção 9, a concessionária não pode exigir aprovação, taxas nem equipamentos extras para um dispositivo que cumpra os requisitos, e ela não contém nenhuma obrigação de notificação. O dispositivo deve, porém, trazer o aviso ao consumidor sobre o excedente. Em caso de dúvida, pergunte à sua c
+- Minha HOA ou meu locador em Connecticut pode proibir energia solar de varanda?
+- A lei não traz nenhuma disposição sobre HOA ou locadores, então um contrato de aluguel ou o regulamento de uma HOA ainda pode restringi-la; confira os seus. Para ver como o Colorado trata o assunto, veja a <a href="/pt/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline
+- A lei não prevê pagamento pela energia exportada. O aviso exigido diz que o excedente é cobrado como consumo, a menos que o medidor do cliente permita net metering, e a CT Mirror informa que medidores antigos podem não registrar corretamente a energia exportada. Pergunte à sua concessionária sobre o
+- Por que a regra de solar plug-in de Connecticut faz parte de uma lei maior?
+- A Public Act 26-127, intitulada «An Act Concerning Renewable Power Generation», também determina que o regulador de energia desenvolva programas solares sucessores, cria um programa-piloto de incentivos do Connecticut Green Bank para armazenamento de energia residencial e ordena um estudo de viabili
+- [Connecticut General Assembly: situação da HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — título, histórico e registro da sanção, lido em 22 de dezembro de 2026
+- [Public Act 26-127, texto promulgado (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — seções 9 e 10, em vigor desde 1º de outubro de 2026, lido em 22 de dezembro de 2026
+- [Governador Lamont: comunicado de 15 de julho de 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — anuncia a lei sancionada
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22 de outubro de 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — situação dos códigos, disputa sobre a certificação, comentários da concessionária
+- [pv magazine USA: Hoymiles, certificação UL 3700 em nível de sistema, 17 de dezembro de 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certificação da CSA Group informada pela empresa
+- [U.S. Energy Information Administration: Electric Power Monthly, tabela 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — preço residencial médio em Connecticut, outubro de 2026 (preliminar)
+- [EcoFlow EUA: página do produto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — preço e declaração do fabricante sobre os estados permitidos, lidos em 22 de dezembro de 2026
+- الطاقة الشمسية للشرفات في كونيتيكت: هل هي قانونية؟
+- قانون كونيتيكت Public Act 26-127 (HB 5340) يعفي الأجهزة الشمسية القابلة للتوصيل حتى 1,200 واط من اتفاقيات الربط منذ 1 أكتوبر 2026. ليست مشورة قانونية.
+- **يعفي قانون كونيتيكت Public Act 26-127 (HB 5340)، النافذ منذ 1 أكتوبر 2026، الأجهزة الشمسية القابلة للتوصيل بقدرة حتى 1,200 واط من اتفاقيات الربط بالشبكة إذا استوفت شروطه: اعتماد UL، والمعيار UL 1741، وجهازًا واحدًا لكل عداد، والامتثال لمدونات البناء.**
+- بشروط. وفقًا لقانون Public Act 26-127 الذي وُقّع في 4 يونيو 2026 بحسب السجل التشريعي، تسري المادة 9 منذ 1 أكتوبر 2026 وتعفي الأجهزة الشمسية القابلة للتوصيل المستوفية للشروط من اتفاقيات الربط مع شركة الكهرباء. وتظل مدونات البناء والحريق والقواعد المحلية سارية. ليست استشارة قانونية.
+- حتى 1,200 واط عبر مقبس قياسي بجهد 120 فولت، وجهاز واحد لكل عداد
+- شروط القانون: اعتماد UL أو مختبر معادل، والمعيار UL 1741، وميزة تمنع التغذية العكسية أثناء انقطاع التيار، وتحذير للمستهلك بشأن الكهرباء الفائضة
+- لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية؛ وتظل مدونات البناء والحريق في الولاية والأنظمة المحلية سارية
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك (HOA) أو المؤجّرين، فتحقق من عقد الإيجار أو لوائح الجمعية
+- يسجّل السجل التشريعي للجمعية العامة في كونيتيكت أن HB 5340 (Public Act 26-127) وقّعه الحاكم في 4 يونيو 2026؛ وبدأ سريان قسم الطاقة الشمسية القابلة للتوصيل فيه، وهو المادة 9، في 1 أكتوبر 2026.
+- الجهاز المؤهل غير مثبّت بصورة دائمة، وقدرته حتى 1,200 واط، ومصمَّم لمقبس قياسي بجهد 120 فولت خلف العداد، ومعتمد من UL أو مختبر معادل وفق UL 1741، ولا يستطيع تغذية المبنى أثناء انقطاع التيار؛ ويُعفى جهاز واحد فقط من هذا النوع لكل عداد.
+- يذكر القانون UL 1741 وليس UL 3700. وتختلف التقارير الصحفية حول ما إذا كان اعتماد المكوّنات كل على حدة كافيًا، ولم تجد PromptQuorum أي تحديث لمدونات البناء والحريق في الولاية لهذه الأجهزة عند بحثها في 22 ديسمبر 2026.
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين ولا يحدد مقابلًا للطاقة المصدَّرة؛ ويقول التحذير الذي يفرضه على المستهلك إن الكهرباء الفائضة قد تُحتسب استهلاكًا.
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في كونيتيكت؟ ما الذي تتطلبه المادة 9
+- <strong>وفقًا للمادة 9 من قانون كونيتيكت Public Act 26-127 (النص المقروء في 22 ديسمبر 2026)، فإن «portable solar generation device» هو جهاز توليد كهروضوئي غير مثبّت بصورة دائمة في هيكل، وأقصى قدرة له 1,200 واط، ومصمَّم للتوصيل عبر مقبس قياسي بجهد 120 فولت خلف عداد العميل.</strong> ويضيف القانون شروط
+- يُعفى الجهاز المستوفي لهذه الشروط من متطلبات اتفاقيات الربط التي تحددها هيئة تنظيم المرافق العامة (PURA)، بشرط ألا يُستخدم خلف العداد الواحد أكثر من جهاز واحد من هذا النوع. ولا يجوز لشركة الكهرباء اشتراط الحصول على موافقة، ولا فرض رسوم (باستثناء ما ينتج عن استخدام الجهاز نفسه)، ولا إضافة أدوات تحكم،
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين، لذلك قد يظل عقد الإيجار أو لائحة الجمعية يقيّد مكان تركيب اللوح. هذه الصفحة معلومات عامة وليست استشارة قانونية؛ اقرأ القانون واسأل شركة الكهرباء وجهة البناء المحلية.
+- سريان قسم الطاقة القابلة للتوصيل
+- 1,200 واط، مقبس قياسي 120 فولت
+- لا يجوز لشركة الكهرباء اشتراطها
+- UL أو مختبر معادل؛ UL 1741
+- تسري مدونات البناء والحريق والمحلية
+- تحذير: قد تُحتسب استهلاكًا
+- هل يمكن شراء مجموعة قابلة للتوصيل مطابقة في كونيتيكت الآن؟
+- اطّلع على EcoFlow STREAM Ultra على أمازون
+- <strong>يشترط القانون اعتماد UL أو مختبر معادل والمعيار UL 1741 ولا يذكر UL 3700؛ أما ما إذا كانت مجموعة مكوّنة من أجزاء معتمدة كل على حدة تستوفي هذه الصياغة فمحل خلاف في التغطية الصحفية.</strong> نقلت CT Mirror (22 أكتوبر 2026) عن بائع غير ربحي قوله إن اعتماد المكوّنات يغطي معظم المجموعات المعروضة 
+- تدرج صفحة منتج EcoFlow الأمريكية (قُرئت في 22 ديسمبر 2026) جهاز STREAM Ultra بسعر 1,499 دولارًا أمريكيًا (السعر المعتاد 1,599 دولارًا) مع عرض عدة حزم على أنها نفدت، وتذكر أن التركيب القابل للتوصيل لهذا المنتج مسموح حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو. هذا تصريح من الشركة المصنّعة نفسها؛ ولم
+- يعتمد التوفير على مقدار الإنتاج الذي تستخدمه في منزلك. تذكر النشرة الشهرية للكهرباء (Electric Power Monthly) الصادرة عن EIA (الجدول 5.6.A) متوسط سعر سكني في كونيتيكت قدره 25.26 سنتًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي)، وبهذا المتوسط يعوّض كل 100 كيلوواط ساعة تستخدمها في المنزل نحو 25 دولارًا من 
+- <strong>هل تريد مقارنة الأجهزة؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل اختيارات بطاريات المنزل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class
+- ما الذي ما زال غير محسوم في الطاقة الشمسية القابلة للتوصيل في كونيتيكت؟
+- <strong>أفادت CT Mirror في 22 أكتوبر 2026 بأن تحديث مدونات البناء والحريق في كونيتيكت متوقف بعد أن رفض المشرّعون في أبريل التعديلات المقترحة، وبأن إدارة الخدمات الإدارية (DAS) في الولاية لم تحدد جدولًا زمنيًا لتغيير المدونات.</strong> وبحسب التقرير نفسه، يتطلب تركيب مقبس جديد أو تعديل دائرة كهربائية
+- وبحسب التقرير نفسه، قالت متحدثة باسم Eversource إنه ينبغي ألا يُوصل بالشبكة الكهربائية إلا الأجهزة المعتمدة المزوّدة بميزات أمان مدمجة، وإن اختبارات الاعتماد جارية. وتتوقف مشروعية أي تركيب بعينه على الجهاز والمقبس والمبنى والبلدة؛ فتأكد من شركة الكهرباء وجهة البناء المحلية قبل التركيب. لا تقيّم هذه 
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في كونيتيكت الآن؟
+- وفقًا لقانون Public Act 26-127، تسري المادة 9 منذ 1 أكتوبر 2026 وتعفي الأجهزة المستوفية للشروط (حتى 1,200 واط، ومعتمدة من UL، وجهاز واحد لكل عداد) من اتفاقيات الربط؛ وتظل مدونات البناء والحريق والقواعد المحلية سارية. وتصف التقارير الصحفية ارتباكًا بشأن الاعتماد والمدونات. ليست استشارة قانونية.
+- هل شهادة UL 3700 مطلوبة في كونيتيكت؟
+- يذكر القانون (النص المقروء في 22 ديسمبر 2026) UL أو مختبرًا معادلًا معترفًا به وطنيًا والمعيار UL 1741، ولا يشير إلى UL 3700. وتختلف التقارير الصحفية حول ما إذا كان اعتماد المكوّنات كل على حدة كافيًا، لذا تحقق من شهادة أي مجموعة تنوي شراءها.
+- هل يجب أن أبلغ شركة الكهرباء بجهاز شمسي قابل للتوصيل في كونيتيكت؟
+- وفقًا للمادة 9، لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية للجهاز المؤهل، ولا تتضمن المادة أي التزام بالإخطار. لكن يجب أن يحمل الجهاز تحذير المستهلك بشأن الكهرباء الفائضة. وإذا كنت في شك فاسأل شركة الكهرباء.
+- هل يمكن لجمعية الملاك أو المؤجّر في كونيتيكت حظر الطاقة الشمسية للشرفات؟
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين، لذلك قد يظل عقد الإيجار أو لائحة الجمعية يقيّدها؛ فتحقق مما يخصك. ولمعرفة كيف تعالج كولورادو ذلك، راجع <a href="/ar/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">صفحة الطاقة الشمسية للشرفات في كولورادو</a>.
+- لا يحدد القانون مقابلًا للطاقة المصدَّرة. ويقول التحذير المفروض إن الكهرباء الفائضة تُحتسب استهلاكًا ما لم يسمح عداد العميل بالقياس الصافي، وتفيد CT Mirror بأن العدادات القديمة قد لا تسجّل الطاقة المصدَّرة بشكل صحيح. اسأل شركة الكهرباء عن عدادك.
+- لماذا تُعدّ قاعدة الطاقة الشمسية القابلة للتوصيل في كونيتيكت جزءًا من قانون أكبر؟
+- يوجّه قانون Public Act 26-127، المعنون «An Act Concerning Renewable Power Generation»، الجهة المنظِّمة للكهرباء أيضًا إلى وضع برامج شمسية لاحقة، وينشئ برنامجًا تجريبيًا للحوافز لدى Connecticut Green Bank لتخزين الطاقة المنزلي، ويأمر بدراسة جدوى برنامج حوافز للطاقة الكهروضوئية الزراعية؛ والمادة 9 هي 
+- [الجمعية العامة في كونيتيكت: حالة HB 5340، قانون Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — العنوان والسجل التشريعي وقيد التوقيع، قُرئ في 22 ديسمبر 2026
+- [Public Act 26-127، النص المقرّ (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — المادتان 9 و10، نافذتان منذ 1 أكتوبر 2026، قُرئ في 22 ديسمبر 2026
+- [الحاكم لامونت: بيان صحفي في 15 يوليو 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — يعلن القانون الموقَّع
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT، 22 أكتوبر 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — وضع المدونات والخلاف حول الاعتماد وتعليقات شركة الكهرباء
+- [pv magazine USA: اعتماد UL 3700 على مستوى النظام لدى Hoymiles، 17 ديسمبر 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — اعتماد من CSA Group أعلنت عنه الشركة
+- [إدارة معلومات الطاقة الأمريكية: Electric Power Monthly، الجدول 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — متوسط السعر السكني في كونيتيكت، أكتوبر 2026 (أولي)
+- [EcoFlow الولايات المتحدة: صفحة منتج STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — السعر وتصريح الشركة المصنّعة عن الولايات المسموح بها، قُرئا في 22 ديسمبر 2026
+- 코네티컷주 발코니 태양광, 합법입니까? | Prompt Bites
+- 코네티컷주 Public Act 26-127(HB 5340)은 1,200W 이하 플러그인 태양광을 2026년 10월 1일부터 계통 연계 계약 대상에서 제외합니다. 법률 자문이 아닙니다.
+- **코네티컷주 Public Act 26-127(HB 5340)은 2026년 10월 1일부터 시행 중이며, 1,200W 이하 플러그인 태양광 기기가 UL 인증, UL 1741, 계량기당 1대, 건축 규정 준수라는 조건을 충족하면 전력회사와의 계통 연계 계약 대상에서 제외한다고 규정합니다.**
+- 조건부입니다. 의회 법안 이력상 2026년 6월 4일에 서명된 Public Act 26-127에 따르면, 제9조는 2026년 10월 1일부터 적용되며 요건을 갖춘 플러그인 태양광 기기를 전력회사와의 계통 연계 계약 대상에서 제외합니다. 건축·소방 규정과 지역 규칙은 계속 적용됩니다. 법률 자문이 아닙니다.
+- 표준 120V 콘센트로 최대 1,200W, 계량기당 1대
+- 법률상 조건: UL 또는 동등한 시험기관 인증, UL 1741, 정전 시 역송전을 막는 기능, 잉여 전력에 관한 소비자 경고
+- 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없으며, 주 건축·소방 규정과 지역 조례는 계속 적용됩니다
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약을 확인하십시오
+- 코네티컷 주의회의 법안 이력에는 HB 5340(Public Act 26-127)이 2026년 6월 4일 주지사 서명으로 기록되어 있으며, 플러그인 태양광을 다루는 제9조는 2026년 10월 1일에 시행되었습니다.
+- 요건을 갖춘 기기는 구조물에 영구 고정되지 않고, 출력이 최대 1,200W이며, 계량기 안쪽의 표준 120V 콘센트에 연결하도록 설계되고, UL 또는 동등한 시험기관이 UL 1741에 따라 인증했으며, 정전 시 건물에 전력을 공급하지 않아야 합니다. 면제되는 것은 계량기당 1대뿐입니다.
+- 이 법이 명시하는 것은 UL 3700이 아니라 UL 1741입니다. 부품 단위 인증으로 충분한지에 대해서는 보도가 엇갈리며, 2026년 12월 22일 PromptQuorum가 검색한 시점에는 이러한 기기를 위한 주 건축·소방 규정의 개정이 확인되지 않았습니다.
+- 이 법에는 HOA나 임대인에 관한 규정이 없고 역송 전력에 대한 대가도 정하지 않습니다. 법이 요구하는 소비자 경고는 잉여 전력이 사용량으로 청구될 수 있다고 밝힙니다.
+- 코네티컷주에서 플러그인 태양광은 합법입니까? 제9조의 요건
+- <strong>코네티컷주 Public Act 26-127 제9조(2026년 12월 22일에 읽은 조문)에 따르면, "portable solar generation device"는 구조물에 영구 고정되지 않고, 최대 출력이 1,200와트이며, 고객 계량기 안쪽의 표준 120볼트 콘센트로 연결하도록 설계된 태양광 발전 기기입니다.</strong> 이 법은 다음 조건을 덧붙입니다. 주로 고객 자신의 소비 일부를 상쇄하기 위한 기기일 것, 주 건축 규정(State Building Code), 전기 규정(NFPA 70), IEEE 1547을
+- 이 조건을 충족하는 기기는, 계량기 안쪽에서 사용하는 기기가 1대 이하인 경우에 한해, 공익사업규제당국(PURA)이 정한 계통 연계 계약 요건에서 제외됩니다. 전력회사는 승인을 요구하거나, 수수료를 부과하거나(기기 사용 자체에서 발생하는 요금은 제외), 추가 제어 장치를 설치하게 할 수 없으며, 기기로 인한 손해나 부상에 책임을 지지 않습니다. 이 법은 기기가 주 건축 규정, 소방 안전 규정, 주 화재 예방 규정, 지역 조례에서 면제되는 것은 아니라고 명시합니다. 마찬가지로 2026년 10월 1일부터 시행되는 제10조는 규정 담당자
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약이 패널 설치 위치를 제한할 수 있습니다. 이 페이지는 일반 정보이며 법률 자문이 아닙니다. 법 조문을 읽고 전력회사와 지역 건축 담당 부서에 문의하십시오.
+- 코네티컷주에서 규정에 맞는 플러그인 키트를 이미 구매할 수 있습니까?
+- Amazon에서 EcoFlow STREAM Ultra 보기
+- <strong>이 법이 요구하는 것은 UL 또는 동등한 시험기관의 인증과 UL 1741이며 UL 3700은 명시하지 않습니다. 따로 인증된 부품으로 구성한 키트가 이 문구를 충족하는지는 보도에서 다툼이 있습니다.</strong> CT Mirror(2026년 10월 22일)는 부품 단위 인증이 시판 키트 대부분을 포괄한다는 비영리 판매 단체의 주장과, 인증된 부품으로 조립한 시스템이 자동으로 인증되는 것은 아니라는 UL Solutions 임원의 발언을 전했습니다. pv magazine USA는 2026년 12월 17일, Hoymile
+- EcoFlow 미국 제품 페이지(2026년 12월 22일에 읽은 내용)는 STREAM Ultra를 1,499달러(정가 1,599달러)로 표시하며 여러 번들을 품절로 표시하고, 이 제품의 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 밝힙니다. 이는 제조사 자신의 설명이며, PromptQuorum는 법의 조건에 비추어 이 제품을 확인하지 않았습니다. 같은 페이지는 각주에서 유타주 H.B. 340의 제한 때문에 이 제품의 판매와 플러그앤플레이 설치가 유타주에서만 가능하며, 구매자가 해당 법규를 준수할 책임을 
+- 절감액은 생산한 전력 중 집에서 쓰는 양에 따라 달라집니다. 미국 에너지정보청(EIA)의 Electric Power Monthly(표 5.6.A)는 2026년 10월 코네티컷주 주거용 평균 가격을 kWh당 25.26센트(잠정치)로 제시하며, 이 평균 가격이라면 집에서 쓰는 100kWh마다 약 25달러어치의 전력 구매를 대체하는 셈입니다. 법이 요구하는 소비자 경고에 따라 잉여 전력은 크레디트로 적립되지 않고 사용량으로 청구될 수 있습니다.
+- <strong>하드웨어를 비교해 보시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 현재 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow 대 Anker 대 Z
+- 코네티컷주 플러그인 태양광에서 아직 정리되지 않은 것은 무엇입니까?
+- <strong>CT Mirror는 2026년 10월 22일, 4월에 의원들이 제안된 개정안을 부결한 뒤 코네티컷주 건축·소방 규정 갱신이 멈춰 있으며, 주 행정서비스국(DAS)이 규정 개정 일정을 밝히지 않았다고 보도했습니다.</strong> 같은 기사에 따르면 새 콘센트 설치나 회로 변경에는 허가와 검사가 필요하며, 규정 집행은 각 지자체의 건축 담당관과 소방 책임자가 맡습니다. 코네티컷 소방 책임자 협회(Connecticut Fire Marshals Association)의 한 대표는 CT Mirror에 주 차원의 새 규정이 없
+- 같은 기사에 따르면 Eversource 대변인은 승인되고 안전 기능이 내장된 기기만 전력망에 연결되어야 하며 인증 기관과의 시험이 진행 중이라고 말했습니다. 특정 설치가 적법한지는 기기, 콘센트, 건물, 지자체에 따라 달라지므로 설치 전에 전력회사와 지역 건축 담당 부서에 확인하십시오. 이 페이지는 어떤 기기나 설치가 전기적으로 안전한지를 평가하지 않습니다. DAS는 CT Mirror에 모든 기기와 설치가 안전하거나 규정에 적합하다고 일괄적으로 보증할 수는 없다고 말했습니다.
+- 지금 코네티컷주에서 플러그인 태양광은 합법입니까?
+- Public Act 26-127에 따르면 제9조는 2026년 10월 1일부터 적용되며, 요건을 갖춘 기기(1,200W 이하, UL 인증, 계량기당 1대)를 계통 연계 계약 대상에서 제외합니다. 건축·소방 규정과 지역 규칙은 계속 적용됩니다. 보도는 인증과 규정을 둘러싼 혼선을 전하고 있습니다. 법률 자문이 아닙니다.
+- 코네티컷주에서는 UL 3700 인증서가 필요합니까?
+- 이 법(2026년 12월 22일에 읽은 조문)이 명시하는 것은 UL 또는 동등한 전국 공인 시험기관과 UL 1741이며, UL 3700은 언급하지 않습니다. 부품 단위 인증으로 충분한지에 대해서는 보도가 엇갈리므로, 구매하려는 키트의 인증서를 확인하십시오.
+- 코네티컷주에서 플러그인 태양광 기기를 전력회사에 신고해야 합니까?
+- 제9조에 따르면 전력회사는 요건을 갖춘 기기에 대해 승인, 수수료, 추가 장비를 요구할 수 없으며, 이 조항에는 신고 의무가 없습니다. 다만 기기에는 잉여 전력에 관한 소비자 경고가 있어야 합니다. 확실하지 않다면 전력회사에 문의하십시오.
+- 코네티컷주의 HOA나 임대인이 발코니 태양광을 금지할 수 있습니까?
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약이 이를 제한할 수 있습니다. 본인의 계약서와 규약을 확인하십시오. 콜로라도주가 이 문제를 어떻게 다루는지는 <a href="/ko/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">콜로라도주 발코니 태양광 페이지</a>를 참고하십시오.
+- 이 법은 역송 전력에 대한 대가를 정하지 않습니다. 의무 경고는 고객의 계량기가 넷 미터링을 허용하지 않는 한 잉여 전력이 사용량으로 청구된다고 밝히며, CT Mirror는 오래된 계량기가 역송 전력을 제대로 기록하지 못할 수 있다고 보도했습니다. 본인의 계량기에 대해서는 전력회사에 문의하십시오.
+- 왜 코네티컷주의 플러그인 태양광 규정은 더 큰 법안의 일부입니까?
+- "An Act Concerning Renewable Power Generation"이라는 제목의 Public Act 26-127은 전력 규제 당국에 후속 태양광 프로그램 마련을 지시하고, 코네티컷 그린뱅크(Connecticut Green Bank)의 가정용 에너지저장 시범 인센티브 프로그램을 설치하며, 영농형 태양광(agrivoltaics) 인센티브 프로그램의 타당성 연구를 명합니다. 제9조가 그중 플러그인 태양광 부분입니다.
+- [코네티컷 주의회: HB 5340 진행 상황, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 제목, 법안 이력, 서명 기록(2026년 12월 22일에 읽음)
+- [Public Act 26-127 제정 조문(PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 제9조·제10조, 2026년 10월 1일 시행(2026년 12월 22일에 읽음)
+- [라몬트 주지사: 2026년 7월 15일 보도자료](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 서명된 법의 발표
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT(2026년 10월 22일)](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 규정 현황, 인증 논란, 전력회사 발언
+- [pv magazine USA: Hoymiles 시스템 수준 UL 3700 인증(2026년 12월 17일)](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 회사가 밝힌 CSA Group 인증
+- [미국 에너지정보청: Electric Power Monthly, 표 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 코네티컷주 주거용 평균 가격, 2026년 10월(잠정치)
+- [EcoFlow 미국: STREAM Ultra 제품 페이지](https://us.ecoflow.com/products/stream-ultra) — 가격과 허용 주에 관한 제조사 설명(2026년 12월 22일에 읽음)
+
+## 2026-12-22 (vs origin/main)
+- CT Balcony Solar: Legal in Connecticut? | Prompt Bites
+- CT balcony solar law: Public Act 26-127 (HB 5340) exempts plug-in solar up to 1,200 W from utility interconnection deals since Oct 2026. Not legal advice.
+- **Connecticut (CT) Public Act 26-127 (HB 5340), in effect since October 1, 2026, exempts plug-in solar devices of up to 1,200 W from utility interconnection agreements if they meet its conditions: UL certification, UL 1741, one device per meter and code compliance.**
+- Conditionally. According to Public Act 26-127, signed on June 4, 2026 per the legislature\'s bill history, Section 9 has applied since October 1, 2026 and exempts qualifying plug-in solar devices from utility interconnection agreements. Building and fire codes and local rules still apply. Not legal 
+- Up to 1,200 W through a standard 120 V outlet, one device per meter
+- Conditions in the Act: UL or equivalent lab certification, UL 1741, a feature that stops backfeed during an outage, a consumer warning about excess generation
+- The utility may not require approval, fees or extra equipment; state building and fire codes and local ordinances still apply
+- The Act has no HOA or landlord provision, so check your lease or HOA rules
+- The Connecticut General Assembly\'s bill history lists HB 5340 (Public Act 26-127) as signed by the Governor on June 4, 2026; its plug-in solar section, Section 9, took effect on October 1, 2026.
+- A qualifying device is not permanently affixed, delivers up to 1,200 W, is designed for a standard 120 V outlet behind the meter, is certified by UL or an equivalent lab to UL 1741, and cannot energize the building during an outage; only one such device per meter is exempt.
+- The Act names UL 1741, not UL 3700. Press reports disagree on whether component-level certification is enough, and CT Mirror reported on October 22, 2026 that updates to the state building and fire codes are stalled with no timeline from the state Department of Administrative Services.
+- The Act contains no HOA or landlord provision and sets no payment for exported power; its required consumer warning says excess generation can be charged as usage.
+- Is Balcony or Plug-In Solar Legal in Connecticut (CT)? What Section 9 Requires
+- <strong>According to Section 9 of Connecticut Public Act 26-127 (text read on December 22, 2026), a "portable solar generation device" is a solar photovoltaic device that is not permanently affixed to a structure, has a maximum output of 1,200 watts and is designed to connect through a standard 120-
+- A device that meets these conditions is exempt from interconnection-agreement requirements set by the Public Utilities Regulatory Authority, provided no more than one such device is used behind a meter. The electric utility may not require approval, charge a fee (beyond charges from the device\'s ow
+- The Act has no HOA or landlord provision, so a lease or HOA rule can still limit where you mount a panel. This page is general information, not legal advice; read the Act and ask your utility and local building official.
+- Plug-in section effective
+- October 1, 2026 (Section 9)
+- 1,200 W, standard 120 V outlet
+- UL or equivalent lab; UL 1741
+- Building, fire codes, local rules apply
+- Warning: may be billed as usage
+- Can You Buy a Compliant Plug-In Kit in Connecticut Yet?
+- Check EcoFlow STREAM Ultra on Amazon
+- <strong>The Act requires UL or equivalent-lab certification and UL 1741 and does not name UL 3700; whether a kit built from separately certified parts meets that wording is disputed in press coverage.</strong> CT Mirror (October 22, 2026) quoted a nonprofit seller saying component-level certificatio
+- EcoFlow\'s US product page (read on December 22, 2026) lists the STREAM Ultra at USD 1,499 (regular price USD 1,599) with several bundles shown as sold out, and says the product may currently be installed as plug-in solar in Utah, Maryland, Connecticut and Colorado. That is the vendor\'s own stateme
+- Savings depend on how much output you use at home. The EIA Electric Power Monthly (Table 5.6.A) lists an average Connecticut residential price of 25.26 cents per kWh for October 2026 (preliminary), so each 100 kWh used at home displaces about $25 of purchases at that average price. Under the Act\'s 
+- <strong>Ready to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary 
+- What Is Still Unsettled for Connecticut Plug-In Solar?
+- <strong>CT Mirror reported on October 22, 2026 that Connecticut\'s state building and fire code updates were stalled after lawmakers rejected proposed revisions in April over an unrelated issue (road access for fire trucks), and that the state Department of Administrative Services (DAS) gave no time
+- The same report says an Eversource spokeswoman said that only approved devices with safety features built in should be connected to the electric grid, and that, as she understands it, testing is taking place with certification agencies. Whether a given setup is lawful depends on the device, the outl
+- Is plug-in solar legal in Connecticut (CT) right now?
+- According to Public Act 26-127, Section 9 has applied since October 1, 2026 and exempts qualifying devices (up to 1,200 W, UL-certified, one per meter) from utility interconnection agreements; building and fire codes and local rules still apply. Press reports describe confusion over certification an
+- Is a UL 3700 certificate required in Connecticut?
+- The Act (text read on December 22, 2026) names UL or an equivalent nationally recognized lab and UL 1741, and does not mention UL 3700. Press reports disagree on whether component-level certification is enough, so check the certificate of any kit you plan to buy.
+- Do I have to tell my utility about a plug-in solar device in Connecticut?
+- Section 9 says the utility may not require approval, fees or extra equipment for a qualifying device, and it contains no notification requirement. The device must still carry the consumer warning about excess generation. If in doubt, ask your utility.
+- Can my HOA or landlord in Connecticut ban balcony solar?
+- The Act has no HOA or landlord provision, so a lease or HOA rule may still restrict it; check yours. For how Colorado handles this, see the <a href="/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Colorado balcony solar page</a>.
+- Can I sell excess power back to the grid in Connecticut?
+- The Act sets no payment for exported power. Its required warning says excess generation will be charged as usage unless the customer\'s meter allows net metering, and CT Mirror reports that older meters may not register exported power correctly. Ask your utility about your meter.
+- Why is Connecticut\'s plug-in solar rule part of a bigger bill?
+- Public Act 26-127, titled "An Act Concerning Renewable Power Generation", also directs the utility regulator to establish successor solar programs, sets up a Connecticut Green Bank pilot incentive program for home energy storage and orders a feasibility study of an incentive program for agrivoltaics
+- [Connecticut General Assembly: HB 5340 bill status, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — title, bill history and signing entry, read on December 22, 2026
+- [Public Act 26-127, enrolled text (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — Sections 9 and 10, effective October 1, 2026, read on December 22, 2026
+- [Governor Lamont: press release, July 15, 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — announces the signed act
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, October 22, 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — code status, certification dispute, utility comments
+- [pv magazine USA: Hoymiles system-level UL 3700 certification, December 17, 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — company-reported certification by CSA Group
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Connecticut residential average price, October 2026 (preliminary)
+- [EcoFlow US: STREAM Ultra product page](https://us.ecoflow.com/products/stream-ultra) — price and vendor statement on permitted states, read on December 22, 2026
+- Balkonsolar in Connecticut: Ist es legal? | Prompt Bites
+- Connecticuts Public Act 26-127 (HB 5340) befreit Steckersolar bis 1.200 W seit 1. Oktober 2026 von Netzanschlussvereinbarungen. Keine Rechtsberatung.
+- **Connecticuts Public Act 26-127 (HB 5340), seit dem 1. Oktober 2026 in Kraft, befreit Steckersolar-Geräte bis 1.200 W von Netzanschlussvereinbarungen, wenn sie die Bedingungen des Gesetzes erfüllen: UL-Zertifizierung, UL 1741, ein Gerät pro Zähler und Einhaltung der Bauvorschriften.**
+- Bedingt. Laut Public Act 26-127, nach dem Gesetzgebungsverlauf am 4. Juni 2026 unterzeichnet, gilt Abschnitt 9 seit dem 1. Oktober 2026 und befreit qualifizierte Steckersolar-Geräte von Netzanschlussvereinbarungen. Bau- und Brandschutzvorschriften sowie örtliche Regeln gelten weiter. Keine Rechtsber
+- Bis 1.200 W an einer normalen 120-V-Steckdose, ein Gerät pro Zähler
+- Bedingungen des Gesetzes: UL- oder gleichwertige Laborzertifizierung, UL 1741, eine Funktion gegen Rückspeisung bei Stromausfall, ein Verbraucherhinweis zu überschüssigem Strom
+- Der Versorger darf keine Genehmigung, Gebühren oder Zusatzgeräte verlangen; Bau- und Brandschutzvorschriften des Staates und örtliche Regeln gelten weiter
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, prüfen Sie also Mietvertrag oder HOA-Regeln
+- Der Gesetzgebungsverlauf der Connecticut General Assembly führt HB 5340 (Public Act 26-127) als am 4. Juni 2026 vom Gouverneur unterzeichnet; der Steckersolar-Abschnitt, Abschnitt 9, ist am 1. Oktober 2026 in Kraft getreten.
+- Ein qualifizierendes Gerät ist nicht fest mit dem Gebäude verbunden, liefert bis zu 1.200 W, ist für eine normale 120-V-Steckdose hinter dem Zähler ausgelegt, ist von UL oder einem gleichwertigen Labor nach UL 1741 zertifiziert und darf bei einem Stromausfall das Gebäude nicht speisen; befreit ist n
+- Das Gesetz nennt UL 1741, nicht UL 3700. Presseberichte widersprechen sich, ob eine Zertifizierung einzelner Komponenten genügt, und CT Mirror berichtete am 22. Oktober 2026, die Aktualisierung der staatlichen Bau- und Brandschutzvorschriften stocke, ohne dass das Department of Administrative Servic
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern und sieht keine Vergütung für eingespeisten Strom vor; der vorgeschriebene Verbraucherhinweis besagt, dass überschüssiger Strom als Verbrauch berechnet werden kann.
+- Ist Steckersolar in Connecticut legal? Was Abschnitt 9 verlangt
+- <strong>Nach Abschnitt 9 des Connecticut Public Act 26-127 (Text gelesen am 22. Dezember 2026) ist ein „portable solar generation device“ ein Photovoltaikgerät, das nicht fest mit einem Bauwerk verbunden ist, höchstens 1.200 Watt leistet und für den Anschluss über eine normale 120-Volt-Steckdose hin
+- Ein Gerät, das diese Bedingungen erfüllt, ist von den Anforderungen an Netzanschlussvereinbarungen der Public Utilities Regulatory Authority ausgenommen, sofern hinter einem Zähler höchstens ein solches Gerät betrieben wird. Der Stromversorger darf keine Genehmigung verlangen, keine Gebühr erheben (
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, sodass ein Mietvertrag oder eine HOA-Regel weiterhin einschränken kann, wo Sie ein Panel anbringen. Diese Seite ist eine allgemeine Information und keine Rechtsberatung; lesen Sie das Gesetz und fragen Sie Ihren Versorger und die örtliche Bau
+- Unterzeichnet (Gesetzgebungsverlauf)
+- 1. Oktober 2026 (Abschnitt 9)
+- 1.200 W, normale 120-V-Steckdose
+- Versorger darf beides nicht verlangen
+- UL oder gleichwertiges Labor; UL 1741
+- Bau-, Brandschutz-, örtliche Regeln gelten
+- Hinweis: kann als Verbrauch gelten
+- Gibt es in Connecticut schon ein konformes Steckersolar-Set zu kaufen?
+- EcoFlow STREAM Ultra bei Amazon ansehen
+- <strong>Das Gesetz verlangt eine Zertifizierung durch UL oder ein gleichwertiges Labor sowie UL 1741 und nennt UL 3700 nicht; ob ein Set aus einzeln zertifizierten Teilen diesen Wortlaut erfüllt, ist in der Presse umstritten.</strong> CT Mirror (22. Oktober 2026) zitierte einen gemeinnützigen Anbiet
+- Die US-Produktseite von EcoFlow (gelesen am 22. Dezember 2026) führt das STREAM Ultra mit 1.499 US-Dollar (regulärer Preis 1.599 US-Dollar), mehrere Bundles sind als ausverkauft markiert, und nennt die Installation als Steckersolar-Gerät derzeit in Utah, Maryland, Connecticut und Colorado zulässig. 
+- Die Ersparnis hängt davon ab, wie viel Ertrag Sie zu Hause selbst nutzen. Der Electric Power Monthly der EIA (Tabelle 5.6.A) nennt für Oktober 2026 einen durchschnittlichen Haushaltspreis in Connecticut von 25,26 Cent pro kWh (vorläufig); je 100 kWh, die Sie zu Hause verbrauchen, ersetzen damit zu d
+- <strong>Bereit, Hardware zu vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-bal
+- Was ist bei Steckersolar in Connecticut noch ungeklärt?
+- <strong>CT Mirror berichtete am 22. Oktober 2026, dass die Aktualisierung der Bau- und Brandschutzvorschriften Connecticuts stockt, nachdem die Abgeordneten im April vorgeschlagene Änderungen wegen eines davon unabhängigen Streits (Zufahrt für Feuerwehrfahrzeuge) abgelehnt hatten, und dass das Depar
+- Laut demselben Bericht sagte eine Sprecherin von Eversource, nur zugelassene Geräte mit eingebauten Sicherheitsfunktionen sollten an das Stromnetz angeschlossen werden, und nach ihrem Verständnis fänden Tests mit Zertifizierungsstellen statt. Ob ein bestimmter Aufbau rechtmäßig ist, hängt vom Gerät,
+- Ist Steckersolar in Connecticut derzeit legal?
+- Laut Public Act 26-127 gilt Abschnitt 9 seit dem 1. Oktober 2026 und befreit qualifizierte Geräte (bis 1.200 W, UL-zertifiziert, eines pro Zähler) von Netzanschlussvereinbarungen; Bau- und Brandschutzvorschriften und örtliche Regeln gelten weiter. Presseberichte beschreiben Unklarheit bei Zertifizie
+- Ist in Connecticut ein UL-3700-Zertifikat vorgeschrieben?
+- Das Gesetz (Text gelesen am 22. Dezember 2026) nennt UL oder ein gleichwertiges national anerkanntes Labor sowie UL 1741 und erwähnt UL 3700 nicht. Presseberichte widersprechen sich, ob eine Zertifizierung einzelner Komponenten genügt; prüfen Sie daher das Zertifikat jedes Sets, das Sie kaufen möcht
+- Muss ich ein Steckersolar-Gerät in Connecticut meinem Versorger melden?
+- Nach Abschnitt 9 darf der Versorger für ein qualifizierendes Gerät keine Genehmigung, Gebühren oder Zusatzgeräte verlangen, und er enthält keine Meldepflicht. Das Gerät muss aber den Verbraucherhinweis zu überschüssigem Strom tragen. Fragen Sie im Zweifel Ihren Versorger.
+- Kann meine HOA oder mein Vermieter in Connecticut Balkonsolar verbieten?
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, daher kann ein Mietvertrag oder eine HOA-Regel es weiterhin einschränken; prüfen Sie Ihre. Wie Colorado das handhabt, sehen Sie auf der <a href="/de/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Seite zu B
+- Das Gesetz sieht keine Vergütung für eingespeisten Strom vor. Der vorgeschriebene Hinweis besagt, dass überschüssiger Strom als Verbrauch berechnet wird, sofern der Zähler des Kunden kein Net Metering erlaubt, und CT Mirror berichtet, ältere Zähler erfassten eingespeisten Strom möglicherweise nicht 
+- Warum ist Connecticuts Steckersolar-Regel Teil eines größeren Gesetzes?
+- Der Public Act 26-127 mit dem Titel „An Act Concerning Renewable Power Generation“ weist außerdem die Regulierungsbehörde an, Nachfolgeprogramme für Solarförderung zu entwickeln, richtet ein Pilotförderprogramm der Connecticut Green Bank für Heimspeicher ein und ordnet eine Machbarkeitsstudie zu ein
+- [Connecticut General Assembly: Status von HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — Titel, Gesetzgebungsverlauf und Unterzeichnungseintrag, gelesen am 22. Dezember 2026
+- [Public Act 26-127, Gesetzestext (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — Abschnitte 9 und 10, in Kraft ab 1. Oktober 2026, gelesen am 22. Dezember 2026
+- [Gouverneur Lamont: Pressemitteilung vom 15. Juli 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — kündigt das unterzeichnete Gesetz an
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22. Oktober 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — Stand der Vorschriften, Zertifizierungsstreit, Äußerungen des Versorgers
+- [pv magazine USA: Hoymiles, UL-3700-Zertifizierung auf Systemebene, 17. Dezember 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — vom Unternehmen gemeldete Zertifizierung durch CSA Group
+- [U.S. Energy Information Administration: Electric Power Monthly, Tabelle 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — durchschnittlicher Haushaltspreis in Connecticut, Oktober 2026 (vorläufig)
+- [EcoFlow US: Produktseite STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — Preis und Herstelleraussage zu zulässigen Bundesstaaten, gelesen am 22. Dezember 2026
+- Solaire de balcon au Connecticut : légal ? | Prompt Bites
+- La loi 26-127 du Connecticut (HB 5340) exempte le solaire enfichable jusqu\'à 1 200 W d\'accord d\'interconnexion depuis oct. 2026. Pas un avis juridique.
+- **La loi 26-127 du Connecticut (Public Act 26-127, HB 5340), en vigueur depuis le 1er octobre 2026, exempte d\'accord d\'interconnexion les appareils solaires enfichables jusqu\'à 1 200 W qui remplissent ses conditions : certification UL, UL 1741, un appareil par compteur et respect des codes.**
+- Sous conditions. Selon le Public Act 26-127, signé le 4 juin 2026 d\'après l\'historique législatif, la section 9 s\'applique depuis le 1er octobre 2026 et exempte les appareils solaires enfichables qualifiés d\'accord d\'interconnexion avec le fournisseur d\'électricité. Les codes du bâtiment et de
+- Jusqu\'à 1 200 W sur une prise standard de 120 V, un appareil par compteur
+- Conditions de la loi : certification UL ou d\'un laboratoire équivalent, UL 1741, une fonction empêchant l\'injection pendant une coupure, un avertissement au consommateur sur l\'énergie excédentaire
+- Le fournisseur ne peut exiger ni accord, ni frais, ni équipement supplémentaire ; les codes du bâtiment et de sécurité incendie de l\'État et les règlements locaux restent applicables
+- La loi ne contient aucune disposition sur les copropriétés ou les propriétaires bailleurs : vérifiez votre bail ou le règlement de copropriété
+- L\'historique de l\'Assemblée générale du Connecticut indique que le HB 5340 (Public Act 26-127) a été signé par le gouverneur le 4 juin 2026 ; sa section sur le solaire enfichable, la section 9, est entrée en vigueur le 1er octobre 2026.
+- Un appareil qualifié n\'est pas fixé de façon permanente, délivre jusqu\'à 1 200 W, est conçu pour une prise standard de 120 V derrière le compteur, est certifié par UL ou un laboratoire équivalent selon UL 1741 et ne peut pas alimenter le bâtiment pendant une panne ; un seul appareil de ce type par
+- La loi cite UL 1741, pas UL 3700. Les articles de presse divergent sur la question de savoir si une certification au niveau des composants suffit, et CT Mirror a rapporté le 22 octobre 2026 que la mise à jour des codes du bâtiment et de sécurité incendie de l\'État était bloquée, sans calendrier du 
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs et ne prévoit aucune rémunération de l\'énergie injectée ; l\'avertissement au consommateur qu\'elle impose indique que l\'énergie excédentaire peut être facturée comme consommation.
+- Le solaire enfichable est-il légal au Connecticut ? Ce qu\'exige la section 9
+- <strong>Selon la section 9 du Public Act 26-127 du Connecticut (texte lu le 22 décembre 2026), un « portable solar generation device » est un dispositif photovoltaïque qui n\'est pas fixé de façon permanente à une structure, a une puissance maximale de 1 200 watts et est conçu pour se brancher sur u
+- Un appareil qui remplit ces conditions est exempté des exigences d\'accord d\'interconnexion fixées par la Public Utilities Regulatory Authority, à condition qu\'un seul appareil de ce type soit utilisé derrière un compteur. Le fournisseur d\'électricité ne peut ni exiger d\'autorisation, ni facture
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs ; un bail ou un règlement de copropriété peut donc encore limiter l\'endroit où vous fixez un panneau. Cette page est une information générale, pas un avis juridique ; lisez la loi et interrogez votre fournisseur d\'électric
+- 1er octobre 2026 (section 9)
+- 1 200 W, prise standard de 120 V
+- Le fournisseur ne peut les exiger
+- UL ou labo équivalent ; UL 1741
+- Codes du bâtiment, incendie, règles locales
+- Avertissement : peut être facturée
+- Aucune disposition dans la loi
+- Peut-on déjà acheter un kit enfichable conforme au Connecticut ?
+- Voir l\'EcoFlow STREAM Ultra sur Amazon
+- <strong>La loi exige une certification par UL ou un laboratoire équivalent ainsi que UL 1741 et ne cite pas UL 3700 ; la presse est partagée sur la question de savoir si un kit composé de pièces certifiées séparément satisfait à ce texte.</strong> CT Mirror (22 octobre 2026) a cité un vendeur à but 
+- La page produit américaine d\'EcoFlow (lue le 22 décembre 2026) affiche le STREAM Ultra à 1 499 dollars US (prix normal 1 599 dollars US), plusieurs lots étant indiqués comme épuisés, et indique que l\'installation enfichable du produit est actuellement autorisée dans l\'Utah, le Maryland, le Connec
+- Les économies dépendent de la part de la production que vous consommez chez vous. L\'Electric Power Monthly de l\'EIA (tableau 5.6.A) indique un prix résidentiel moyen de 25,26 cents par kWh dans le Connecticut en octobre 2026 (provisoire) ; chaque tranche de 100 kWh consommée chez vous remplace don
+- <strong>Prêt à comparer le matériel ?</strong> Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">meilleurs choix de batteries domestiques US pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure
+- Que reste-t-il d\'incertain pour le solaire enfichable au Connecticut ?
+- <strong>CT Mirror a rapporté le 22 octobre 2026 que la mise à jour des codes du bâtiment et de sécurité incendie du Connecticut était bloquée depuis que les élus avaient rejeté en avril des révisions proposées à la suite d\'un désaccord sans rapport (l\'accès des camions de pompiers aux routes), et 
+- Selon le même article, une porte-parole d\'Eversource a déclaré que seuls des appareils approuvés dotés de dispositifs de sécurité intégrés devraient être raccordés au réseau électrique, et que, selon ce qu\'elle comprend, des essais ont lieu avec des organismes de certification. La licéité d\'une i
+- Le solaire enfichable est-il légal dans le Connecticut actuellement ?
+- Selon le Public Act 26-127, la section 9 s\'applique depuis le 1er octobre 2026 et exempte les appareils qualifiés (jusqu\'à 1 200 W, certifiés UL, un par compteur) d\'accord d\'interconnexion ; les codes du bâtiment et de sécurité incendie et les règles locales restent applicables. La presse décrit
+- Un certificat UL 3700 est-il exigé dans le Connecticut ?
+- La loi (texte lu le 22 décembre 2026) cite UL ou un laboratoire équivalent reconnu au niveau national ainsi que UL 1741, et ne mentionne pas UL 3700. La presse diverge sur la question de savoir si une certification au niveau des composants suffit ; vérifiez donc le certificat de tout kit que vous co
+- Dois-je informer mon fournisseur d\'électricité d\'un appareil solaire enfichable dans le Connecticut ?
+- Selon la section 9, le fournisseur ne peut exiger ni autorisation, ni frais, ni équipement supplémentaire pour un appareil qualifié, et elle ne contient aucune obligation de déclaration. L\'appareil doit toutefois porter l\'avertissement au consommateur sur l\'énergie excédentaire. En cas de doute, 
+- Ma copropriété ou mon bailleur dans le Connecticut peut-il interdire le solaire de balcon ?
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs ; un bail ou un règlement de copropriété peut donc encore le restreindre, vérifiez les vôtres. Pour voir comment le Colorado traite ce point, consultez la <a href="/fr/prompt-bites/is-balcony-solar-legal-colorado" class="tex
+- La loi ne prévoit aucune rémunération de l\'énergie injectée. L\'avertissement imposé indique que l\'énergie excédentaire est facturée comme consommation, sauf si le compteur du client permet la compensation nette, et CT Mirror rapporte que des compteurs anciens peuvent ne pas enregistrer correcteme
+- Pourquoi la règle sur le solaire enfichable du Connecticut fait-elle partie d\'une loi plus large ?
+- Le Public Act 26-127, intitulé « An Act Concerning Renewable Power Generation », charge aussi le régulateur de l\'électricité d\'élaborer des programmes solaires successeurs, crée un programme pilote d\'incitation de la Connecticut Green Bank pour le stockage d\'énergie résidentiel et ordonne une ét
+- [Connecticut General Assembly : état du HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — titre, historique et mention de la signature, lu le 22 décembre 2026
+- [Public Act 26-127, texte promulgué (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — sections 9 et 10, en vigueur le 1er octobre 2026, lu le 22 décembre 2026
+- [Gouverneur Lamont : communiqué du 15 juillet 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — annonce la loi signée
+- [CT Mirror : Are plug-in solar panels legal? Confusion abounds in CT, 22 octobre 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — état des codes, désaccord sur la certification, déclarations du fournisseur
+- [pv magazine USA : Hoymiles, certification UL 3700 au niveau du système, 17 décembre 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certification par CSA Group annoncée par l\'entreprise
+- [U.S. Energy Information Administration : Electric Power Monthly, tableau 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiel moyen dans le Connecticut, octobre 2026 (provisoire)
+- [EcoFlow US : page produit STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — prix et déclaration du fabricant sur les États autorisés, lus le 22 décembre 2026
+- コネチカット州のバルコニーソーラーは合法？条件と注意点
+- コネチカット州のPublic Act 26-127（HB 5340）は、1,200Wまでのプラグイン式ソーラーを2026年10月1日から系統連系契約の対象外としています。法的助言ではありません。
+- **コネチカット州のPublic Act 26-127（HB 5340）は2026年10月1日から施行されており、1,200Wまでのプラグイン式ソーラー機器を、UL認証、UL 1741、1メーターにつき1台、建築基準への適合という条件を満たす場合に限り、系統連系契約の対象外としています。**
+- 条件付きです。議会の法案履歴では2026年6月4日に署名されたPublic Act 26-127によると、第9条は2026年10月1日から適用され、条件を満たすプラグイン式ソーラー機器を電力会社との系統連系契約の対象外としています。建築・消防規則と地域の規則は引き続き適用されます。法的助言ではありません。
+- 標準の120Vコンセントで最大1,200W、1メーターにつき1台
+- 法律上の条件：ULまたは同等の試験機関による認証、UL 1741、停電時に建物へ送電しない機能、余剰電力に関する消費者向け警告
+- 電力会社は承認・手数料・追加機器を要求できません。州の建築・消防規則と地域の条例は引き続き適用されます
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約を確認してください
+- コネチカット州議会の法案履歴によると、HB 5340（Public Act 26-127）は2026年6月4日に知事が署名しました。プラグイン式ソーラーを扱う第9条は2026年10月1日に施行されました。
+- 対象機器は、建物に恒久的に固定されず、出力が最大1,200Wで、メーターの内側にある標準の120Vコンセントに接続する設計で、ULまたは同等の試験機関がUL 1741に基づいて認証し、停電時に建物へ送電しないものです。免除されるのは1メーターにつき1台のみです。
+- この法律が挙げているのはUL 3700ではなくUL 1741です。部品単位の認証で足りるかどうかは報道で見解が分かれており、CT Mirrorは2026年10月22日に、州の建築・消防規則の更新が止まっており、行政サービス局（DAS）が時期を示していないと報じました。
+- この法律にはHOAや家主に関する規定がなく、逆潮流分への支払いも定めていません。義務付けられた消費者向け警告は、余剰電力が使用量として課金される可能性があると述べています。
+- コネチカット州でプラグイン式ソーラーは合法ですか？第9条の要件
+- <strong>コネチカット州Public Act 26-127の第9条（2026年12月22日に読み取った条文）によると、「portable solar generation device」とは、構造物に恒久的に固定されず、最大出力が1,200ワットで、顧客のメーターの内側にある標準の120ボルトコンセントに接続するよう設計された太陽光発電機器です。</strong>この法律はさらに条件を定めています。主に顧客自身の消費の一部を賄う目的であること、州建築基準、全米電気規程（NFPA 70）、IEEE 1547を満たすこと、Underwriters Laboratoriesまたは同等の全国的に
+- これらの条件を満たす機器は、メーターの内側で使用する機器が1台以下である場合に限り、公益事業規制当局（PURA）が定める系統連系契約の要件から除外されます。電力会社は、承認の取得を求めること、手数料を課すこと（機器自体の使用に伴う料金を除く）、追加の制御装置を設置させることができず、機器による損害や傷害について責任を負いません。この法律は、州建築基準、消防安全規則、州消防予防規則、地域の条例から機器を免除するものではないと明記しています。同じく2026年10月1日に施行された第10条は、建築・消防の規則担当者に、次回の改正で安全な設置のための規定を検討するよう求めています。
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約によってパネルの設置場所が制限される可能性があります。このページは一般的な情報であり法的助言ではありません。法律の条文を読み、電力会社と地元の建築担当部署に確認してください。
+- コネチカット州で適合するプラグイン式キットはもう購入できますか？
+- AmazonでEcoFlow STREAM Ultraを見る
+- <strong>この法律が求めるのはULまたは同等の試験機関による認証とUL 1741で、UL 3700は挙げていません。個別に認証された部品で組んだキットがこの文言を満たすかどうかは、報道で意見が分かれています。</strong>CT Mirror（2026年10月22日）は、部品単位の認証で市販のほとんどのキットが対象になるという非営利の販売団体の見解と、認証済み部品を組み合わせたシステムが自動的に認証済みになるわけではないというUL Solutionsの幹部の発言を伝えました。pv magazine USAは2026年12月17日、Hoymilesがプラグイン式キットとして初のシステムレ
+- EcoFlowの米国向け製品ページ（2026年12月22日に読み取ったもの）はSTREAM Ultraを1,499米ドル（通常価格1,599米ドル）で掲載し、複数のセットを売り切れと表示しています。また、この製品のプラグイン式設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると記しています。これはメーカー自身の説明であり、PromptQuorumは法律の条件に照らして製品を確認していません。同じページは脚注で、ユタ州のH.B. 340による制限のため、この製品の販売とプラグアンドプレイ設置はユタ州内に限られ、購入者が適用される法令を順守する全責任を負うとも記しています
+- 節約額は、発電した電力のうち自宅で使う量によって決まります。米国エネルギー情報局（EIA）のElectric Power Monthly（表5.6.A）は、2026年10月のコネチカット州の住宅用平均価格を1kWhあたり25.26セント（暫定値）としており、この平均価格では、自宅で使う100kWhにつき約25米ドルの購入電力を置き換える計算になります。法律が義務付ける警告のとおり、余剰分はクレジットされず使用量として課金される可能性があります。
+- <strong>ハードウェアを比較しますか？</strong> <a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国製ホームバッテリーの現行おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow対Anker対Zendureの
+- コネチカット州のプラグイン式ソーラーで未解決のことは何ですか？
+- <strong>CT Mirrorは2026年10月22日に、4月に議員が、消防車の通行路をめぐる無関係な意見の対立を理由に改正案を否決して以降、コネチカット州の建築・消防規則の更新が止まっており、州の行政サービス局（DAS）は規則改正の時期を示していないと報じました。</strong>同じ記事によると、新しいコンセントの設置や回路の変更には許可と検査が必要で、規則の執行は各自治体の建築担当官と消防署が担っています。消防長協会（Connecticut Fire Marshals Association）の代表はCT Mirrorに、州の新しい規則がなければ地元当局はこれらの機器が安全基準を満た
+- 同じ記事によると、Eversourceの広報担当者は、承認され安全機能を内蔵した機器だけを電力系統に接続すべきであり、自身の理解では認証機関との試験が行われていると述べました。個々の設置が適法かどうかは、機器、コンセント、建物、自治体によって異なります。設置前に電力会社と地元の建築担当部署に確認してください。このページは、機器や設置が電気的に安全かどうかを評価するものではありません。DASはCT Mirrorに、すべての機器や設置が安全で規則に適合していると一律に保証することはできないと述べています。
+- コネチカット州で今、プラグイン式ソーラーは合法ですか？
+- Public Act 26-127によると、第9条は2026年10月1日から適用され、条件を満たす機器（1,200Wまで、UL認証済み、1メーターにつき1台）を系統連系契約の対象外としています。建築・消防規則と地域の規則は引き続き適用されます。報道は、認証と規則をめぐる混乱を伝えています。法的助言ではありません。
+- コネチカット州ではUL 3700の証明書が必要ですか？
+- この法律（2026年12月22日に読み取った条文）が挙げているのはULまたは同等の全国的に認められた試験機関とUL 1741で、UL 3700には触れていません。部品単位の認証で足りるかどうかは報道で意見が分かれているため、購入予定のキットの証明書を確認してください。
+- コネチカット州でプラグイン式ソーラー機器を電力会社に届け出る必要がありますか？
+- 第9条によると、電力会社は条件を満たす機器について承認、手数料、追加機器を要求できず、同条に届出義務の定めはありません。ただし、機器には余剰電力に関する消費者向け警告が必要です。不明な場合は電力会社に確認してください。
+- コネチカット州でHOAや家主はバルコニーソーラーを禁止できますか？
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約で制限される可能性があります。ご自身の契約や規約を確認してください。コロラド州の扱いについては、<a href="/ja/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">コロラド州のバルコニーソーラーのページ</a>をご覧ください。
+- この法律は、逆潮流分への支払いを定めていません。義務付けられた警告は、顧客のメーターがネットメータリングに対応していない限り、余剰電力は使用量として課金されると述べています。CT Mirrorは、古いメーターでは逆潮流分が正しく記録されない可能性があると報じています。お使いのメーターについては電力会社に確認してください。
+- なぜコネチカット州のプラグイン式ソーラー規定はより大きな法律の一部なのですか？
+- 「An Act Concerning Renewable Power Generation」と題するPublic Act 26-127は、公益事業規制当局に後継のソーラープログラムの策定を指示し、コネチカット・グリーンバンクによる家庭用蓄電のパイロット支援プログラムを設け、アグリボルタイクス向け支援プログラムの実現可能性調査を命じています。第9条がそのプラグイン式ソーラーに関する部分です。
+- [コネチカット州議会：HB 5340の審議状況、Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 名称、法案履歴、署名の記載（2026年12月22日に読み取った）
+- [Public Act 26-127 制定条文（PDF）](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 第9条・第10条、2026年10月1日施行（2026年12月22日に読み取った）
+- [ラモント知事：2026年7月15日のプレスリリース](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 署名された法律の発表
+- [CT Mirror：Are plug-in solar panels legal? Confusion abounds in CT（2026年10月22日）](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 規則の状況、認証をめぐる意見の相違、電力会社のコメント
+- [pv magazine USA：Hoymilesのシステムレベル UL 3700認証（2026年12月17日）](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 同社が報告したCSA Groupによる認証
+- [米国エネルギー情報局：Electric Power Monthly、表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — コネチカット州の住宅用平均価格、2026年10月（暫定値）
+- [EcoFlow US：STREAM Ultra製品ページ](https://us.ecoflow.com/products/stream-ultra) — 価格と、設置が認められる州に関するメーカーの説明（2026年12月22日に読み取った）
+- 康涅狄格州阳台太阳能合法吗？ | Prompt Bites
+- 康涅狄格州第26-127号公共法案（HB 5340）自2026年10月1日起，将不超过1,200W的插电式太阳能设备排除在并网协议要求之外。不构成法律意见。
+- **康涅狄格州第26-127号公共法案（HB 5340）自2026年10月1日起生效，规定不超过1,200W的插电式太阳能设备，只要满足UL认证、UL 1741、每个电表一台以及符合建筑规范等条件，即可不受并网协议要求约束。**
+- 有条件。根据立法机构的法案记录于2026年6月4日签署的第26-127号公共法案，第9条自2026年10月1日起适用，使符合条件的插电式太阳能设备不受电力公司并网协议要求约束。建筑和消防规范以及地方规定仍然适用。不构成法律意见。
+- 通过标准120V插座最高1,200W，每个电表一台
+- 法案条件：UL或同等实验室认证、UL 1741、停电时防止向建筑反向供电的功能、关于多余电量的消费者警示
+- 电力公司不得要求批准、收费或额外设备；州建筑和消防规范及地方条例仍然适用
+- 该法案没有关于HOA或房东的条款，请查看你的租约或HOA规则
+- 康涅狄格州议会的法案记录显示，HB 5340（第26-127号公共法案）于2026年6月4日由州长签署；其中涉及插电式太阳能的第9条于2026年10月1日生效。
+- 符合条件的设备不得永久固定，输出不超过1,200W，设计用于电表后侧的标准120V插座，经UL或同等实验室按UL 1741认证，且停电时不能向建筑供电；每个电表只有一台此类设备可获豁免。
+- 该法案列明的是UL 1741，而不是UL 3700。媒体报道对仅做部件级认证是否足够存在分歧；CT Mirror于2026年10月22日报道，州建筑和消防规范的更新陷入停滞，州行政服务部（DAS）没有给出时间表。
+- 该法案没有关于HOA或房东的条款，也没有规定对输出电量付费；其要求的消费者警示称，多余电量可能按用电量计费。
+- <strong>根据康涅狄格州第26-127号公共法案第9条（2026年12月22日阅读的文本），“portable solar generation device”是指不永久固定在建筑结构上、最大输出为1,200瓦、设计为通过客户电表后侧的标准120伏插座连接的光伏发电设备。</strong>该法案还附加了条件：设备主要用于抵消客户自身的部分用电；符合州建筑规范、美国国家电气规范（NFPA 70）和IEEE 1547；经Underwriters Laboratories或同等的全国认可检测实验室认证并符合UL 1741；具备停电时防止其向建筑供电的功能；并带有消费者警示，说明除非客户的电表允
+- 满足这些条件的设备，在电表后侧使用的此类设备不超过一台的前提下，不受公用事业监管机构（PURA）规定的并网协议要求约束。电力公司不得要求事先批准、收取费用（设备自身使用产生的费用除外）或加装控制装置，也不对设备造成的损害或伤害承担责任。该法案明确表示，它并不使设备免于遵守州建筑规范、消防安全规范、州消防预防规范或地方条例。同样自2026年10月1日起生效的第10条，要求规范主管部门在下一次修订中考虑安全安装的相关条款。
+- 该法案没有关于HOA或房东的条款，因此租约或HOA规则仍可能限制你安装面板的位置。本页为一般信息，不构成法律意见；请阅读法案原文，并咨询你的电力公司和当地建筑主管部门。
+- 在 Amazon 查看 EcoFlow STREAM Ultra
+- <strong>该法案要求UL或同等实验室认证以及UL 1741，并未点名UL 3700；由分别认证的部件组成的套件是否符合这一措辞，媒体报道中存在争议。</strong>CT Mirror（2026年10月22日）引述一家非营利销售机构的说法，称部件级认证涵盖市面上大多数套件，同时引述UL Solutions一位高管的话，称由已认证部件组装的系统并不自动获得认证。pv magazine USA于2026年12月17日报道，Hoymiles称其获得了插电式套件的首个系统级UL 3700认证，由CSA Group颁发，仅限所列型号和部件。PromptQuorum没有见到该证书，也没有核实任何产品
+- EcoFlow美国产品页面（2026年12月22日阅读）将STREAM Ultra标价为1,499美元（原价1,599美元），多个套装显示为售罄，并称该产品的插电式安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准。这是厂商自己的说法；PromptQuorum没有对照该法案的条件核查这款产品。同一页面还在脚注中说明，由于犹他州H.B. 340的限制，该产品仅可在犹他州销售和即插即用安装，买家须自行负责遵守适用的法律法规。
+- 节省多少取决于你在家中实际使用多少发电量。美国能源信息署（EIA）的《电力月报》（表5.6.A）给出的2026年10月康涅狄格州居民平均电价为每千瓦时25.26美分（初步数据），按这一平均价格，家中每使用100千瓦时就相当于少购买约25美元的电力。按该法案要求的消费者警示，多余的发电量可能按用电量计费，而不是获得抵扣。
+- <strong>想比较硬件？</strong>可参考<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家庭电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow对比Anker对比Zendure生态系统比较</a>——这只是产品链接
+- <strong>CT Mirror于2026年10月22日报道，自4月议员因一个无关的分歧（消防车通行道路问题）否决了拟议的修订以来，康涅狄格州建筑和消防规范的更新陷入停滞，州行政服务部（DAS）没有给出修订规范的时间表。</strong>同一篇报道称，安装新插座或改动线路需要许可和检查，规范由各城镇的建筑检查人员和消防官员执行。康涅狄格州消防官员协会（Connecticut Fire Marshals Association）的一位代表对CT Mirror表示，没有新的州规范，地方官员就无法确保这些设备符合安全标准，并说：“Until a code is passed, it\'s not 
+- 同一篇报道称，Eversource的一位发言人表示，只有经批准且内置安全功能的设备才应接入电网，据她了解，认证机构的测试正在进行。某一具体安装是否合法，取决于设备、插座、建筑和所在城镇；安装前请向你的电力公司和当地建筑主管部门确认。本页不评估任何设备或安装在电气上是否安全；DAS对CT Mirror表示，无法一概保证每一台设备或每一处安装都安全或符合规范。
+- 根据第26-127号公共法案，第9条自2026年10月1日起适用，使符合条件的设备（不超过1,200W、经UL认证、每个电表一台）不受并网协议要求约束；建筑和消防规范及地方规定仍然适用。媒体报道称认证和规范方面存在混乱。不构成法律意见。
+- 该法案（2026年12月22日阅读的文本）列明的是UL或同等的全国认可实验室以及UL 1741，并未提及UL 3700。媒体报道对仅做部件级认证是否足够存在分歧，因此请查看你打算购买的套件的证书。
+- 在康涅狄格州，我需要向电力公司申报插电式太阳能设备吗？
+- 根据第9条，电力公司不得对符合条件的设备要求批准、收费或额外设备，该条也没有申报义务。但设备必须带有关于多余电量的消费者警示。如有疑问，请询问你的电力公司。
+- 该法案没有关于HOA或房东的条款，因此租约或HOA规则仍可能加以限制，请查看你自己的规定。想了解科罗拉多州如何处理，请参见<a href="/zh/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">科罗拉多州阳台太阳能页面</a>。
+- 该法案没有规定对输出电量付费。其要求的警示称，除非客户的电表允许净计量，否则多余电量将按用电量计费；CT Mirror报道称，较旧的电表可能无法正确记录输出的电量。请向电力公司咨询你的电表情况。
+- 为什么康涅狄格州的插电式太阳能规定属于一项更大的法案？
+- 题为“An Act Concerning Renewable Power Generation”的第26-127号公共法案，还指示电力监管机构制定后续太阳能计划，设立由康涅狄格绿色银行（Connecticut Green Bank）负责的家用储能试点激励计划，并要求对农业光伏激励计划的可行性开展研究；第9条是其中关于插电式太阳能的部分。
+- [康涅狄格州议会：HB 5340法案状态，第26-127号公共法案](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 名称、法案记录和签署条目（2026年12月22日阅读）
+- [第26-127号公共法案正式文本（PDF）](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 第9条和第10条，自2026年10月1日起生效（2026年12月22日阅读）
+- [拉蒙特州长：2026年7月15日新闻稿](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 宣布已签署的法案
+- [CT Mirror：Are plug-in solar panels legal? Confusion abounds in CT（2026年10月22日）](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 规范现状、认证争议、电力公司的说法
+- [pv magazine USA：Hoymiles系统级UL 3700认证（2026年12月17日）](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 公司称由CSA Group颁发的认证
+- [美国能源信息署：《电力月报》表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 康涅狄格州居民平均电价，2026年10月（初步数据）
+- [EcoFlow美国：STREAM Ultra产品页面](https://us.ecoflow.com/products/stream-ultra) — 价格以及厂商关于获准州的说法（2026年12月22日阅读）
+- Solar de balcón en Connecticut: ¿es legal? | Prompt Bites
+- La Public Act 26-127 de Connecticut (HB 5340) exime a la solar enchufable de hasta 1.200 W de interconexión desde el 1 oct. 2026. No es asesoría legal.
+- **La Public Act 26-127 de Connecticut (HB 5340), en vigor desde el 1 de octubre de 2026, exime de acuerdos de interconexión a los dispositivos solares enchufables de hasta 1.200 W que cumplan sus condiciones: certificación UL, UL 1741, un dispositivo por contador y cumplimiento de los códigos.**
+- Con condiciones. Según la Public Act 26-127, firmada el 4 de junio de 2026 según el historial legislativo, la sección 9 se aplica desde el 1 de octubre de 2026 y exime a los dispositivos solares enchufables que cumplan los requisitos de los acuerdos de interconexión con la compañía eléctrica. Los có
+- Hasta 1.200 W en un enchufe estándar de 120 V, un dispositivo por contador
+- Condiciones de la ley: certificación UL o de un laboratorio equivalente, UL 1741, una función que evite la inyección durante un apagón, una advertencia al consumidor sobre el excedente
+- La compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales; los códigos de construcción y de incendios del estado y las ordenanzas locales siguen aplicándose
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores: revisa tu contrato de alquiler o el reglamento de tu HOA
+- El historial de la Asamblea General de Connecticut indica que la HB 5340 (Public Act 26-127) fue firmada por el gobernador el 4 de junio de 2026; su sección sobre solar enchufable, la sección 9, entró en vigor el 1 de octubre de 2026.
+- Un dispositivo que cumple los requisitos no está fijado de forma permanente, entrega hasta 1.200 W, está diseñado para un enchufe estándar de 120 V detrás del contador, está certificado por UL o un laboratorio equivalente según UL 1741 y no puede alimentar el edificio durante un apagón; solo se exim
+- La ley menciona UL 1741, no UL 3700. Los reportes de prensa discrepan sobre si basta una certificación a nivel de componentes, y CT Mirror informó el 22 de octubre de 2026 de que la actualización de los códigos de construcción y de incendios del estado está estancada, sin plazos del Department of Ad
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores y no establece pago por la energía exportada; la advertencia al consumidor que exige indica que el excedente puede facturarse como consumo.
+- ¿Es legal la solar enchufable en Connecticut? Qué exige la sección 9
+- <strong>Según la sección 9 de la Public Act 26-127 de Connecticut (texto leído el 22 de diciembre de 2026), un «portable solar generation device» es un dispositivo fotovoltaico que no está fijado de forma permanente a una estructura, tiene una potencia máxima de 1.200 vatios y está diseñado para con
+- Un dispositivo que cumpla estas condiciones queda exento de los requisitos de acuerdo de interconexión fijados por la Public Utilities Regulatory Authority, siempre que no se use más de uno detrás de un contador. La compañía eléctrica no puede exigir aprobación, cobrar cargos (salvo los que genere e
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores, así que un contrato de alquiler o el reglamento de una HOA aún puede limitar dónde colocas un panel. Esta página es información general, no asesoría legal; lee la ley y consulta a tu compañía eléctrica y a la oficina local de construc
+- 1 de octubre de 2026 (sección 9)
+- 1.200 W, enchufe estándar de 120 V
+- Dispositivos por contador
+- La compañía no puede exigirlos
+- UL o laboratorio equivalente; UL 1741
+- Rigen códigos de construcción, incendios y locales
+- Advertencia: puede facturarse como consumo
+- Sin disposición en la ley
+- ¿Ya se puede comprar un kit enchufable conforme en Connecticut?
+- Ver el EcoFlow STREAM Ultra en Amazon
+- <strong>La ley exige certificación por UL o un laboratorio equivalente y UL 1741, y no menciona UL 3700; si un kit formado por piezas certificadas por separado cumple ese texto es motivo de disputa en la prensa.</strong> CT Mirror (22 de octubre de 2026) citó a un vendedor sin fines de lucro que afi
+- La página de producto de EcoFlow para EE. UU. (leída el 22 de diciembre de 2026) indica el STREAM Ultra a 1.499 dólares estadounidenses (precio habitual 1.599 dólares), con varios paquetes marcados como agotados, y afirma que la instalación enchufable del producto está permitida actualmente en Utah,
+- El ahorro depende de cuánta producción uses en casa. El Electric Power Monthly de la EIA (tabla 5.6.A) indica un precio residencial medio en Connecticut de 25,26 centavos de dólar por kWh en octubre de 2026 (provisional), de modo que cada 100 kWh que consumas en casa sustituyen unos 25 dólares de co
+- <strong>¿Listo para comparar equipos?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anke
+- ¿Qué sigue sin resolverse en la solar enchufable de Connecticut?
+- <strong>CT Mirror informó el 22 de octubre de 2026 de que la actualización de los códigos de construcción y de incendios de Connecticut estaba estancada tras rechazar los legisladores en abril las revisiones propuestas por un desacuerdo ajeno al tema (el acceso de los camiones de bomberos a las call
+- Según el mismo reportaje, una portavoz de Eversource dijo que solo deberían conectarse a la red eléctrica dispositivos aprobados con funciones de seguridad integradas, y que, según entiende, se están realizando pruebas con organismos de certificación. Que una instalación concreta sea lícita depende 
+- ¿Es legal ahora mismo la solar enchufable en Connecticut?
+- Según la Public Act 26-127, la sección 9 se aplica desde el 1 de octubre de 2026 y exime a los dispositivos que cumplan los requisitos (hasta 1.200 W, certificados por UL, uno por contador) de los acuerdos de interconexión; los códigos de construcción y de incendios y las normas locales siguen aplic
+- ¿Se exige un certificado UL 3700 en Connecticut?
+- La ley (texto leído el 22 de diciembre de 2026) menciona UL o un laboratorio equivalente reconocido a nivel nacional y UL 1741, y no menciona UL 3700. La prensa discrepa sobre si basta la certificación a nivel de componentes, así que revisa el certificado de cualquier kit que pienses comprar.
+- ¿Tengo que avisar a mi compañía eléctrica de un dispositivo solar enchufable en Connecticut?
+- Según la sección 9, la compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales para un dispositivo que cumpla los requisitos, y no contiene ninguna obligación de notificación. El dispositivo debe llevar, eso sí, la advertencia al consumidor sobre el excedente. Si tienes dudas, p
+- ¿Pueden mi HOA o mi arrendador en Connecticut prohibir la energía solar de balcón?
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores, así que un contrato de alquiler o el reglamento de una HOA aún pueden restringirla; revisa los tuyos. Para ver cómo lo trata Colorado, consulta la <a href="/es/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:un
+- La ley no establece ningún pago por la energía exportada. La advertencia exigida indica que el excedente se factura como consumo salvo que el contador del cliente permita la medición neta, y CT Mirror informa de que los contadores antiguos pueden no registrar bien la energía exportada. Pregunta a tu
+- ¿Por qué la norma de solar enchufable de Connecticut forma parte de una ley más grande?
+- La Public Act 26-127, titulada «An Act Concerning Renewable Power Generation», también encarga al regulador eléctrico que desarrolle programas solares sucesores, crea un programa piloto de incentivos de la Connecticut Green Bank para almacenamiento de energía residencial y ordena un estudio de viabi
+- [Connecticut General Assembly: estado de la HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — título, historial y anotación de la firma, leído el 22 de diciembre de 2026
+- [Public Act 26-127, texto promulgado (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — secciones 9 y 10, en vigor desde el 1 de octubre de 2026, leído el 22 de diciembre de 2026
+- [Gobernador Lamont: comunicado del 15 de julio de 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — anuncia la ley firmada
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22 de octubre de 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — estado de los códigos, disputa sobre la certificación, comentarios de la compañía eléctrica
+- [pv magazine USA: Hoymiles, certificación UL 3700 a nivel de sistema, 17 de diciembre de 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certificación de CSA Group comunicada por la empresa
+- [U.S. Energy Information Administration: Electric Power Monthly, tabla 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — precio residencial medio en Connecticut, octubre de 2026 (provisional)
+- [EcoFlow EE. UU.: página de producto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — precio y declaración del fabricante sobre los estados permitidos, leídos el 22 de diciembre de 2026
+- Solar de varanda em Connecticut: é legal? | Prompt Bites
+- Desde 1º/10/2026, a Public Act 26-127 de Connecticut (HB 5340) isenta solar plug-in de até 1.200 W de acordo de interconexão. Não é consultoria jurídica.
+- **A Public Act 26-127 de Connecticut (HB 5340), em vigor desde 1º de outubro de 2026, isenta de acordos de interconexão os dispositivos solares plug-in de até 1.200 W que cumpram suas condições: certificação UL, UL 1741, um dispositivo por medidor e conformidade com os códigos de obras.**
+- Com condições. Segundo a Public Act 26-127, sancionada em 4 de junho de 2026 conforme o histórico legislativo, a seção 9 vale desde 1º de outubro de 2026 e isenta os dispositivos solares plug-in que cumpram os requisitos de acordos de interconexão com a concessionária. Os códigos de obras e de incên
+- Até 1.200 W em uma tomada padrão de 120 V, um dispositivo por medidor
+- Condições da lei: certificação UL ou de laboratório equivalente, UL 1741, um recurso que impeça a injeção durante uma queda de energia, um aviso ao consumidor sobre o excedente
+- A concessionária não pode exigir aprovação, taxas nem equipamentos extras; os códigos de obras e de incêndio do estado e as normas locais continuam valendo
+- A lei não traz nenhuma disposição sobre HOA ou locadores: confira seu contrato de aluguel ou o regulamento da HOA
+- O histórico da Assembleia Geral de Connecticut registra a HB 5340 (Public Act 26-127) como sancionada pelo governador em 4 de junho de 2026; a seção sobre energia solar plug-in, a seção 9, entrou em vigor em 1º de outubro de 2026.
+- Um dispositivo que atende aos requisitos não é fixado de forma permanente, fornece até 1.200 W, foi projetado para uma tomada padrão de 120 V atrás do medidor, é certificado pela UL ou por um laboratório equivalente conforme a UL 1741 e não pode energizar o edifício durante uma queda de energia; só 
+- A lei cita a UL 1741, não a UL 3700. Reportagens divergem sobre se basta a certificação por componente, e a CT Mirror informou em 22 de outubro de 2026 que a atualização dos códigos de obras e de incêndio do estado está paralisada, sem prazo do Department of Administrative Services.
+- A lei não traz nenhuma disposição sobre HOA ou locadores e não prevê pagamento pela energia exportada; o aviso ao consumidor que ela exige diz que o excedente pode ser cobrado como consumo.
+- A energia solar plug-in é legal em Connecticut? O que a seção 9 exige
+- <strong>Segundo a seção 9 da Public Act 26-127 de Connecticut (texto lido em 22 de dezembro de 2026), um «portable solar generation device» é um dispositivo fotovoltaico que não é fixado de forma permanente a uma estrutura, tem potência máxima de 1.200 watts e foi projetado para ser ligado por uma t
+- Um dispositivo que atenda a essas condições é isento dos requisitos de acordo de interconexão definidos pela Public Utilities Regulatory Authority, desde que não mais de um desses dispositivos seja usado atrás de um medidor. A concessionária não pode exigir aprovação, cobrar taxa (exceto os encargos
+- A lei não traz nenhuma disposição sobre HOA ou locadores, então um contrato de aluguel ou o regulamento de uma HOA ainda pode limitar onde você instala um painel. Esta página é informação geral, não aconselhamento jurídico; leia a lei e consulte sua concessionária e o órgão local de obras.
+- 1º de outubro de 2026 (seção 9)
+- 1.200 W, tomada padrão de 120 V
+- A concessionária não pode exigir
+- UL ou laboratório equivalente; UL 1741
+- Valem códigos de obras, incêndio e locais
+- Aviso: pode ser cobrado como consumo
+- Já dá para comprar um kit plug-in em conformidade em Connecticut?
+- Ver o EcoFlow STREAM Ultra na Amazon
+- <strong>A lei exige certificação pela UL ou por um laboratório equivalente e a UL 1741, e não cita a UL 3700; se um kit montado com peças certificadas separadamente atende a esse texto é motivo de disputa na imprensa.</strong> A CT Mirror (22 de outubro de 2026) citou um vendedor sem fins lucrativos
+- A página de produto da EcoFlow para os EUA (lida em 22 de dezembro de 2026) lista o STREAM Ultra por US$ 1.499 (preço regular US$ 1.599), com vários pacotes marcados como esgotados, e afirma que a instalação plug-in do produto é permitida atualmente em Utah, Maryland, Connecticut e Colorado. Essa é 
+- A economia depende de quanto da produção você usa em casa. O Electric Power Monthly da EIA (tabela 5.6.A) indica um preço residencial médio em Connecticut de 25,26 centavos de dólar por kWh em outubro de 2026 (preliminar), de modo que cada 100 kWh usados em casa substituem cerca de US$ 25 em compras
+- <strong>Pronto para comparar equipamentos?</strong> Confira as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">escolhas atuais de baterias domésticas dos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs
+- O que ainda não está resolvido na energia solar plug-in de Connecticut?
+- <strong>A CT Mirror informou em 22 de outubro de 2026 que a atualização dos códigos de obras e de incêndio de Connecticut estava paralisada depois que os legisladores rejeitaram em abril as revisões propostas por causa de uma divergência sem relação com o tema (o acesso de caminhões de bombeiros às 
+- Segundo a mesma reportagem, uma porta-voz da Eversource disse que apenas dispositivos aprovados, com recursos de segurança integrados, devem ser ligados à rede elétrica, e que, pelo que ela entende, testes estão sendo realizados com órgãos de certificação. Se uma instalação específica é lícita depen
+- A energia solar plug-in é legal em Connecticut agora?
+- Segundo a Public Act 26-127, a seção 9 vale desde 1º de outubro de 2026 e isenta os dispositivos que cumpram os requisitos (até 1.200 W, certificados pela UL, um por medidor) de acordos de interconexão; os códigos de obras e de incêndio e as regras locais continuam valendo. A imprensa descreve confu
+- Um certificado UL 3700 é exigido em Connecticut?
+- A lei (texto lido em 22 de dezembro de 2026) cita a UL ou um laboratório equivalente reconhecido nacionalmente e a UL 1741, e não menciona a UL 3700. A imprensa diverge sobre se basta a certificação por componente, então confira o certificado de qualquer kit que pretenda comprar.
+- Preciso avisar minha concessionária sobre um dispositivo solar plug-in em Connecticut?
+- Segundo a seção 9, a concessionária não pode exigir aprovação, taxas nem equipamentos extras para um dispositivo que cumpra os requisitos, e ela não contém nenhuma obrigação de notificação. O dispositivo deve, porém, trazer o aviso ao consumidor sobre o excedente. Em caso de dúvida, pergunte à sua c
+- Minha HOA ou meu locador em Connecticut pode proibir energia solar de varanda?
+- A lei não traz nenhuma disposição sobre HOA ou locadores, então um contrato de aluguel ou o regulamento de uma HOA ainda pode restringi-la; confira os seus. Para ver como o Colorado trata o assunto, veja a <a href="/pt/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline
+- A lei não prevê pagamento pela energia exportada. O aviso exigido diz que o excedente é cobrado como consumo, a menos que o medidor do cliente permita net metering, e a CT Mirror informa que medidores antigos podem não registrar corretamente a energia exportada. Pergunte à sua concessionária sobre o
+- Por que a regra de solar plug-in de Connecticut faz parte de uma lei maior?
+- A Public Act 26-127, intitulada «An Act Concerning Renewable Power Generation», também determina que o regulador de energia desenvolva programas solares sucessores, cria um programa-piloto de incentivos do Connecticut Green Bank para armazenamento de energia residencial e ordena um estudo de viabili
+- [Connecticut General Assembly: situação da HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — título, histórico e registro da sanção, lido em 22 de dezembro de 2026
+- [Public Act 26-127, texto promulgado (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — seções 9 e 10, em vigor desde 1º de outubro de 2026, lido em 22 de dezembro de 2026
+- [Governador Lamont: comunicado de 15 de julho de 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — anuncia a lei sancionada
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22 de outubro de 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — situação dos códigos, disputa sobre a certificação, comentários da concessionária
+- [pv magazine USA: Hoymiles, certificação UL 3700 em nível de sistema, 17 de dezembro de 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certificação da CSA Group informada pela empresa
+- [U.S. Energy Information Administration: Electric Power Monthly, tabela 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — preço residencial médio em Connecticut, outubro de 2026 (preliminar)
+- [EcoFlow EUA: página do produto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — preço e declaração do fabricante sobre os estados permitidos, lidos em 22 de dezembro de 2026
+- الطاقة الشمسية للشرفات في كونيتيكت: هل هي قانونية؟
+- قانون كونيتيكت Public Act 26-127 (HB 5340) يعفي الأجهزة الشمسية القابلة للتوصيل حتى 1,200 واط من اتفاقيات الربط منذ 1 أكتوبر 2026. ليست مشورة قانونية.
+- **يعفي قانون كونيتيكت Public Act 26-127 (HB 5340)، النافذ منذ 1 أكتوبر 2026، الأجهزة الشمسية القابلة للتوصيل بقدرة حتى 1,200 واط من اتفاقيات الربط بالشبكة إذا استوفت شروطه: اعتماد UL، والمعيار UL 1741، وجهازًا واحدًا لكل عداد، والامتثال لمدونات البناء.**
+- بشروط. وفقًا لقانون Public Act 26-127 الذي وُقّع في 4 يونيو 2026 بحسب السجل التشريعي، تسري المادة 9 منذ 1 أكتوبر 2026 وتعفي الأجهزة الشمسية القابلة للتوصيل المستوفية للشروط من اتفاقيات الربط مع شركة الكهرباء. وتظل مدونات البناء والحريق والقواعد المحلية سارية. ليست استشارة قانونية.
+- حتى 1,200 واط عبر مقبس قياسي بجهد 120 فولت، وجهاز واحد لكل عداد
+- شروط القانون: اعتماد UL أو مختبر معادل، والمعيار UL 1741، وميزة تمنع التغذية العكسية أثناء انقطاع التيار، وتحذير للمستهلك بشأن الكهرباء الفائضة
+- لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية؛ وتظل مدونات البناء والحريق في الولاية والأنظمة المحلية سارية
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك (HOA) أو المؤجّرين، فتحقق من عقد الإيجار أو لوائح الجمعية
+- يسجّل السجل التشريعي للجمعية العامة في كونيتيكت أن HB 5340 (Public Act 26-127) وقّعه الحاكم في 4 يونيو 2026؛ وبدأ سريان قسم الطاقة الشمسية القابلة للتوصيل فيه، وهو المادة 9، في 1 أكتوبر 2026.
+- الجهاز المؤهل غير مثبّت بصورة دائمة، وقدرته حتى 1,200 واط، ومصمَّم لمقبس قياسي بجهد 120 فولت خلف العداد، ومعتمد من UL أو مختبر معادل وفق UL 1741، ولا يستطيع تغذية المبنى أثناء انقطاع التيار؛ ويُعفى جهاز واحد فقط من هذا النوع لكل عداد.
+- يذكر القانون UL 1741 وليس UL 3700. وتختلف التقارير الصحفية حول ما إذا كان اعتماد المكوّنات كل على حدة كافيًا، وأفادت CT Mirror في 22 أكتوبر 2026 بأن تحديث مدونات البناء والحريق في الولاية متوقف دون جدول زمني من إدارة الخدمات الإدارية (DAS).
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين ولا يحدد مقابلًا للطاقة المصدَّرة؛ ويقول التحذير الذي يفرضه على المستهلك إن الكهرباء الفائضة قد تُحتسب استهلاكًا.
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في كونيتيكت؟ ما الذي تتطلبه المادة 9
+- <strong>وفقًا للمادة 9 من قانون كونيتيكت Public Act 26-127 (النص المقروء في 22 ديسمبر 2026)، فإن «portable solar generation device» هو جهاز توليد كهروضوئي غير مثبّت بصورة دائمة في هيكل، وأقصى قدرة له 1,200 واط، ومصمَّم للتوصيل عبر مقبس قياسي بجهد 120 فولت خلف عداد العميل.</strong> ويضيف القانون شروط
+- يُعفى الجهاز المستوفي لهذه الشروط من متطلبات اتفاقيات الربط التي تحددها هيئة تنظيم المرافق العامة (PURA)، بشرط ألا يُستخدم خلف العداد الواحد أكثر من جهاز واحد من هذا النوع. ولا يجوز لشركة الكهرباء اشتراط الحصول على موافقة، ولا فرض رسوم (باستثناء ما ينتج عن استخدام الجهاز نفسه)، ولا إضافة أدوات تحكم،
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين، لذلك قد يظل عقد الإيجار أو لائحة الجمعية يقيّد مكان تركيب اللوح. هذه الصفحة معلومات عامة وليست استشارة قانونية؛ اقرأ القانون واسأل شركة الكهرباء وجهة البناء المحلية.
+- سريان قسم الطاقة القابلة للتوصيل
+- 1,200 واط، مقبس قياسي 120 فولت
+- لا يجوز لشركة الكهرباء اشتراطها
+- UL أو مختبر معادل؛ UL 1741
+- تسري مدونات البناء والحريق والمحلية
+- تحذير: قد تُحتسب استهلاكًا
+- هل يمكن شراء مجموعة قابلة للتوصيل مطابقة في كونيتيكت الآن؟
+- اطّلع على EcoFlow STREAM Ultra على أمازون
+- <strong>يشترط القانون اعتماد UL أو مختبر معادل والمعيار UL 1741 ولا يذكر UL 3700؛ أما ما إذا كانت مجموعة مكوّنة من أجزاء معتمدة كل على حدة تستوفي هذه الصياغة فمحل خلاف في التغطية الصحفية.</strong> نقلت CT Mirror (22 أكتوبر 2026) عن بائع غير ربحي قوله إن اعتماد المكوّنات يغطي معظم المجموعات المعروضة 
+- تدرج صفحة منتج EcoFlow الأمريكية (قُرئت في 22 ديسمبر 2026) جهاز STREAM Ultra بسعر 1,499 دولارًا أمريكيًا (السعر المعتاد 1,599 دولارًا) مع عرض عدة حزم على أنها نفدت، وتذكر أن التركيب القابل للتوصيل لهذا المنتج مسموح حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو. هذا تصريح من الشركة المصنّعة نفسها؛ ولم
+- يعتمد التوفير على مقدار الإنتاج الذي تستخدمه في منزلك. تذكر النشرة الشهرية للكهرباء (Electric Power Monthly) الصادرة عن EIA (الجدول 5.6.A) متوسط سعر سكني في كونيتيكت قدره 25.26 سنتًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي)، وبهذا المتوسط يعوّض كل 100 كيلوواط ساعة تستخدمها في المنزل نحو 25 دولارًا من 
+- <strong>هل تريد مقارنة الأجهزة؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل اختيارات بطاريات المنزل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class
+- ما الذي ما زال غير محسوم في الطاقة الشمسية القابلة للتوصيل في كونيتيكت؟
+- <strong>أفادت CT Mirror في 22 أكتوبر 2026 بأن تحديث مدونات البناء والحريق في كونيتيكت متوقف بعد أن رفض المشرّعون في أبريل التعديلات المقترحة بسبب خلاف لا صلة له بالموضوع (وصول سيارات الإطفاء إلى الطرق)، وبأن إدارة الخدمات الإدارية (DAS) في الولاية لم تحدد جدولًا زمنيًا لتغيير المدونات.</strong> وبحس
+- وبحسب التقرير نفسه، قالت متحدثة باسم Eversource إنه ينبغي ألا يُوصل بالشبكة الكهربائية إلا الأجهزة المعتمدة المزوّدة بميزات أمان مدمجة، وإن الاختبارات، بحسب ما تفهمه، تجري مع جهات الاعتماد. وتتوقف مشروعية أي تركيب بعينه على الجهاز والمقبس والمبنى والبلدة؛ فتأكد من شركة الكهرباء وجهة البناء المحلية ق
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في كونيتيكت الآن؟
+- وفقًا لقانون Public Act 26-127، تسري المادة 9 منذ 1 أكتوبر 2026 وتعفي الأجهزة المستوفية للشروط (حتى 1,200 واط، ومعتمدة من UL، وجهاز واحد لكل عداد) من اتفاقيات الربط؛ وتظل مدونات البناء والحريق والقواعد المحلية سارية. وتصف التقارير الصحفية ارتباكًا بشأن الاعتماد والمدونات. ليست استشارة قانونية.
+- هل شهادة UL 3700 مطلوبة في كونيتيكت؟
+- يذكر القانون (النص المقروء في 22 ديسمبر 2026) UL أو مختبرًا معادلًا معترفًا به وطنيًا والمعيار UL 1741، ولا يشير إلى UL 3700. وتختلف التقارير الصحفية حول ما إذا كان اعتماد المكوّنات كل على حدة كافيًا، لذا تحقق من شهادة أي مجموعة تنوي شراءها.
+- هل يجب أن أبلغ شركة الكهرباء بجهاز شمسي قابل للتوصيل في كونيتيكت؟
+- وفقًا للمادة 9، لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية للجهاز المؤهل، ولا تتضمن المادة أي التزام بالإخطار. لكن يجب أن يحمل الجهاز تحذير المستهلك بشأن الكهرباء الفائضة. وإذا كنت في شك فاسأل شركة الكهرباء.
+- هل يمكن لجمعية الملاك أو المؤجّر في كونيتيكت حظر الطاقة الشمسية للشرفات؟
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين، لذلك قد يظل عقد الإيجار أو لائحة الجمعية يقيّدها؛ فتحقق مما يخصك. ولمعرفة كيف تعالج كولورادو ذلك، راجع <a href="/ar/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">صفحة الطاقة الشمسية للشرفات في كولورادو</a>.
+- لا يحدد القانون مقابلًا للطاقة المصدَّرة. ويقول التحذير المفروض إن الكهرباء الفائضة تُحتسب استهلاكًا ما لم يسمح عداد العميل بالقياس الصافي، وتفيد CT Mirror بأن العدادات القديمة قد لا تسجّل الطاقة المصدَّرة بشكل صحيح. اسأل شركة الكهرباء عن عدادك.
+- لماذا تُعدّ قاعدة الطاقة الشمسية القابلة للتوصيل في كونيتيكت جزءًا من قانون أكبر؟
+- يوجّه قانون Public Act 26-127، المعنون «An Act Concerning Renewable Power Generation»، الجهة المنظِّمة للكهرباء أيضًا إلى وضع برامج شمسية لاحقة، وينشئ برنامجًا تجريبيًا للحوافز لدى Connecticut Green Bank لتخزين الطاقة المنزلي، ويأمر بدراسة جدوى برنامج حوافز للطاقة الكهروضوئية الزراعية؛ والمادة 9 هي 
+- [الجمعية العامة في كونيتيكت: حالة HB 5340، قانون Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — العنوان والسجل التشريعي وقيد التوقيع، قُرئ في 22 ديسمبر 2026
+- [Public Act 26-127، النص المقرّ (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — المادتان 9 و10، نافذتان منذ 1 أكتوبر 2026، قُرئ في 22 ديسمبر 2026
+- [الحاكم لامونت: بيان صحفي في 15 يوليو 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — يعلن القانون الموقَّع
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT، 22 أكتوبر 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — وضع المدونات والخلاف حول الاعتماد وتعليقات شركة الكهرباء
+- [pv magazine USA: اعتماد UL 3700 على مستوى النظام لدى Hoymiles، 17 ديسمبر 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — اعتماد من CSA Group أعلنت عنه الشركة
+- [إدارة معلومات الطاقة الأمريكية: Electric Power Monthly، الجدول 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — متوسط السعر السكني في كونيتيكت، أكتوبر 2026 (أولي)
+- [EcoFlow الولايات المتحدة: صفحة منتج STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — السعر وتصريح الشركة المصنّعة عن الولايات المسموح بها، قُرئا في 22 ديسمبر 2026
+- 코네티컷주 발코니 태양광, 합법입니까? | Prompt Bites
+- 코네티컷주 Public Act 26-127(HB 5340)은 1,200W 이하 플러그인 태양광을 2026년 10월 1일부터 계통 연계 계약 대상에서 제외합니다. 법률 자문이 아닙니다.
+- **코네티컷주 Public Act 26-127(HB 5340)은 2026년 10월 1일부터 시행 중이며, 1,200W 이하 플러그인 태양광 기기가 UL 인증, UL 1741, 계량기당 1대, 건축 규정 준수라는 조건을 충족하면 전력회사와의 계통 연계 계약 대상에서 제외한다고 규정합니다.**
+- 조건부입니다. 의회 법안 이력상 2026년 6월 4일에 서명된 Public Act 26-127에 따르면, 제9조는 2026년 10월 1일부터 적용되며 요건을 갖춘 플러그인 태양광 기기를 전력회사와의 계통 연계 계약 대상에서 제외합니다. 건축·소방 규정과 지역 규칙은 계속 적용됩니다. 법률 자문이 아닙니다.
+- 표준 120V 콘센트로 최대 1,200W, 계량기당 1대
+- 법률상 조건: UL 또는 동등한 시험기관 인증, UL 1741, 정전 시 역송전을 막는 기능, 잉여 전력에 관한 소비자 경고
+- 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없으며, 주 건축·소방 규정과 지역 조례는 계속 적용됩니다
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약을 확인하십시오
+- 코네티컷 주의회의 법안 이력에는 HB 5340(Public Act 26-127)이 2026년 6월 4일 주지사 서명으로 기록되어 있으며, 플러그인 태양광을 다루는 제9조는 2026년 10월 1일에 시행되었습니다.
+- 요건을 갖춘 기기는 구조물에 영구 고정되지 않고, 출력이 최대 1,200W이며, 계량기 안쪽의 표준 120V 콘센트에 연결하도록 설계되고, UL 또는 동등한 시험기관이 UL 1741에 따라 인증했으며, 정전 시 건물에 전력을 공급하지 않아야 합니다. 면제되는 것은 계량기당 1대뿐입니다.
+- 이 법이 명시하는 것은 UL 3700이 아니라 UL 1741입니다. 부품 단위 인증으로 충분한지에 대해서는 보도가 엇갈리며, CT Mirror는 2026년 10월 22일 주 건축·소방 규정 갱신이 멈춰 있고 주 행정서비스국(DAS)이 일정을 밝히지 않았다고 보도했습니다.
+- 이 법에는 HOA나 임대인에 관한 규정이 없고 역송 전력에 대한 대가도 정하지 않습니다. 법이 요구하는 소비자 경고는 잉여 전력이 사용량으로 청구될 수 있다고 밝힙니다.
+- 코네티컷주에서 플러그인 태양광은 합법입니까? 제9조의 요건
+- <strong>코네티컷주 Public Act 26-127 제9조(2026년 12월 22일에 읽은 조문)에 따르면, "portable solar generation device"는 구조물에 영구 고정되지 않고, 최대 출력이 1,200와트이며, 고객 계량기 안쪽의 표준 120볼트 콘센트로 연결하도록 설계된 태양광 발전 기기입니다.</strong> 이 법은 다음 조건을 덧붙입니다. 주로 고객 자신의 소비 일부를 상쇄하기 위한 기기일 것, 주 건축 규정(State Building Code), 전기 규정(NFPA 70), IEEE 1547을
+- 이 조건을 충족하는 기기는, 계량기 안쪽에서 사용하는 기기가 1대 이하인 경우에 한해, 공익사업규제당국(PURA)이 정한 계통 연계 계약 요건에서 제외됩니다. 전력회사는 승인을 요구하거나, 수수료를 부과하거나(기기 사용 자체에서 발생하는 요금은 제외), 추가 제어 장치를 설치하게 할 수 없으며, 기기로 인한 손해나 부상에 책임을 지지 않습니다. 이 법은 기기가 주 건축 규정, 소방 안전 규정, 주 화재 예방 규정, 지역 조례에서 면제되는 것은 아니라고 명시합니다. 마찬가지로 2026년 10월 1일부터 시행되는 제10조는 규정 담당자
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약이 패널 설치 위치를 제한할 수 있습니다. 이 페이지는 일반 정보이며 법률 자문이 아닙니다. 법 조문을 읽고 전력회사와 지역 건축 담당 부서에 문의하십시오.
+- 코네티컷주에서 규정에 맞는 플러그인 키트를 이미 구매할 수 있습니까?
+- Amazon에서 EcoFlow STREAM Ultra 보기
+- <strong>이 법이 요구하는 것은 UL 또는 동등한 시험기관의 인증과 UL 1741이며 UL 3700은 명시하지 않습니다. 따로 인증된 부품으로 구성한 키트가 이 문구를 충족하는지는 보도에서 다툼이 있습니다.</strong> CT Mirror(2026년 10월 22일)는 부품 단위 인증이 시판 키트 대부분을 포괄한다는 비영리 판매 단체의 주장과, 인증된 부품으로 조립한 시스템이 자동으로 인증되는 것은 아니라는 UL Solutions 임원의 발언을 전했습니다. pv magazine USA는 2026년 12월 17일, Hoymile
+- EcoFlow 미국 제품 페이지(2026년 12월 22일에 읽은 내용)는 STREAM Ultra를 1,499달러(정가 1,599달러)로 표시하며 여러 번들을 품절로 표시하고, 이 제품의 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 밝힙니다. 이는 제조사 자신의 설명이며, PromptQuorum는 법의 조건에 비추어 이 제품을 확인하지 않았습니다. 같은 페이지는 각주에서 유타주 H.B. 340의 제한 때문에 이 제품의 판매와 플러그앤플레이 설치가 유타주에서만 가능하며, 구매자가 해당 법규를 준수할 책임을 
+- 절감액은 생산한 전력 중 집에서 쓰는 양에 따라 달라집니다. 미국 에너지정보청(EIA)의 Electric Power Monthly(표 5.6.A)는 2026년 10월 코네티컷주 주거용 평균 가격을 kWh당 25.26센트(잠정치)로 제시하며, 이 평균 가격이라면 집에서 쓰는 100kWh마다 약 25달러어치의 전력 구매를 대체하는 셈입니다. 법이 요구하는 소비자 경고에 따라 잉여 전력은 크레디트로 적립되지 않고 사용량으로 청구될 수 있습니다.
+- <strong>하드웨어를 비교해 보시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 현재 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow 대 Anker 대 Z
+- 코네티컷주 플러그인 태양광에서 아직 정리되지 않은 것은 무엇입니까?
+- <strong>CT Mirror는 2026년 10월 22일, 4월에 의원들이 소방차 도로 접근을 둘러싼 무관한 쟁점 때문에 개정안을 부결한 뒤 코네티컷주 건축·소방 규정 갱신이 멈춰 있으며, 주 행정서비스국(DAS)이 규정 개정 일정을 밝히지 않았다고 보도했습니다.</strong> 같은 기사에 따르면 새 콘센트 설치나 회로 변경에는 허가와 검사가 필요하며, 규정 집행은 각 지자체의 건축 담당관과 소방 책임자가 맡습니다. 코네티컷 소방 책임자 협회(Connecticut Fire Marshals Association)의 한 대표는 CT
+- 같은 기사에 따르면 Eversource 대변인은 승인되고 안전 기능이 내장된 기기만 전력망에 연결되어야 하며 자신이 이해하기로는 인증 기관과의 시험이 진행되고 있다고 말했습니다. 특정 설치가 적법한지는 기기, 콘센트, 건물, 지자체에 따라 달라지므로 설치 전에 전력회사와 지역 건축 담당 부서에 확인하십시오. 이 페이지는 어떤 기기나 설치가 전기적으로 안전한지를 평가하지 않습니다. DAS는 CT Mirror에 모든 기기와 설치가 안전하거나 규정에 적합하다고 일괄적으로 보증할 수는 없다고 말했습니다.
+- 지금 코네티컷주에서 플러그인 태양광은 합법입니까?
+- Public Act 26-127에 따르면 제9조는 2026년 10월 1일부터 적용되며, 요건을 갖춘 기기(1,200W 이하, UL 인증, 계량기당 1대)를 계통 연계 계약 대상에서 제외합니다. 건축·소방 규정과 지역 규칙은 계속 적용됩니다. 보도는 인증과 규정을 둘러싼 혼선을 전하고 있습니다. 법률 자문이 아닙니다.
+- 코네티컷주에서는 UL 3700 인증서가 필요합니까?
+- 이 법(2026년 12월 22일에 읽은 조문)이 명시하는 것은 UL 또는 동등한 전국 공인 시험기관과 UL 1741이며, UL 3700은 언급하지 않습니다. 부품 단위 인증으로 충분한지에 대해서는 보도가 엇갈리므로, 구매하려는 키트의 인증서를 확인하십시오.
+- 코네티컷주에서 플러그인 태양광 기기를 전력회사에 신고해야 합니까?
+- 제9조에 따르면 전력회사는 요건을 갖춘 기기에 대해 승인, 수수료, 추가 장비를 요구할 수 없으며, 이 조항에는 신고 의무가 없습니다. 다만 기기에는 잉여 전력에 관한 소비자 경고가 있어야 합니다. 확실하지 않다면 전력회사에 문의하십시오.
+- 코네티컷주의 HOA나 임대인이 발코니 태양광을 금지할 수 있습니까?
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약이 이를 제한할 수 있습니다. 본인의 계약서와 규약을 확인하십시오. 콜로라도주가 이 문제를 어떻게 다루는지는 <a href="/ko/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">콜로라도주 발코니 태양광 페이지</a>를 참고하십시오.
+- 이 법은 역송 전력에 대한 대가를 정하지 않습니다. 의무 경고는 고객의 계량기가 넷 미터링을 허용하지 않는 한 잉여 전력이 사용량으로 청구된다고 밝히며, CT Mirror는 오래된 계량기가 역송 전력을 제대로 기록하지 못할 수 있다고 보도했습니다. 본인의 계량기에 대해서는 전력회사에 문의하십시오.
+- 왜 코네티컷주의 플러그인 태양광 규정은 더 큰 법안의 일부입니까?
+- "An Act Concerning Renewable Power Generation"이라는 제목의 Public Act 26-127은 전력 규제 당국에 후속 태양광 프로그램 마련을 지시하고, 코네티컷 그린뱅크(Connecticut Green Bank)의 가정용 에너지저장 시범 인센티브 프로그램을 설치하며, 영농형 태양광(agrivoltaics) 인센티브 프로그램의 타당성 연구를 명합니다. 제9조가 그중 플러그인 태양광 부분입니다.
+- [코네티컷 주의회: HB 5340 진행 상황, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 제목, 법안 이력, 서명 기록(2026년 12월 22일에 읽음)
+- [Public Act 26-127 제정 조문(PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 제9조·제10조, 2026년 10월 1일 시행(2026년 12월 22일에 읽음)
+- [라몬트 주지사: 2026년 7월 15일 보도자료](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 서명된 법의 발표
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT(2026년 10월 22일)](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 규정 현황, 인증 논란, 전력회사 발언
+- [pv magazine USA: Hoymiles 시스템 수준 UL 3700 인증(2026년 12월 17일)](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 회사가 밝힌 CSA Group 인증
+- [미국 에너지정보청: Electric Power Monthly, 표 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 코네티컷주 주거용 평균 가격, 2026년 10월(잠정치)
+- [EcoFlow 미국: STREAM Ultra 제품 페이지](https://us.ecoflow.com/products/stream-ultra) — 가격과 허용 주에 관한 제조사 설명(2026년 12월 22일에 읽음)
+
+## 2026-12-22 (vs origin/main)
+- CT Balcony Solar: Legal in Connecticut? | Prompt Bites
+- CT balcony solar law: Public Act 26-127 (HB 5340) exempts plug-in solar up to 1,200 W from utility interconnection deals since Oct 2026. Not legal advice.
+- **Connecticut (CT) Public Act 26-127 (HB 5340), in effect since October 1, 2026, exempts plug-in solar devices of up to 1,200 W from utility interconnection agreements if they meet its conditions: UL certification, UL 1741, one device per meter and code compliance.**
+- Conditionally. According to Public Act 26-127, signed on June 4, 2026 per the legislature\'s bill history, Section 9 has applied since October 1, 2026 and exempts qualifying plug-in solar devices from utility interconnection agreements. Building and fire codes and local rules still apply. Not legal 
+- Up to 1,200 W through a standard 120 V outlet, one device per meter
+- Conditions in the Act: UL or equivalent lab certification, UL 1741, a feature that stops backfeed during an outage, a consumer warning about excess generation
+- The utility may not require approval, fees or extra equipment; state building and fire codes and local ordinances still apply
+- The Act has no HOA or landlord provision, so check your lease or HOA rules
+- The Connecticut General Assembly\'s bill history lists HB 5340 (Public Act 26-127) as signed by the Governor on June 4, 2026; its plug-in solar section, Section 9, took effect on October 1, 2026.
+- A qualifying device is not permanently affixed, delivers up to 1,200 W, is designed for a standard 120 V outlet behind the meter, is certified by UL or an equivalent lab to UL 1741, and cannot energize the building during an outage; only one such device per meter is exempt.
+- The Act names UL 1741, not UL 3700. Press reports disagree on whether component-level certification is enough, and CT Mirror reported on October 22, 2026 that updates to the state building and fire codes are stalled with no timeline from the state Department of Administrative Services.
+- The Act contains no HOA or landlord provision and sets no payment for exported power; its required consumer warning says excess generation can be charged as usage.
+- Is Balcony or Plug-In Solar Legal in Connecticut (CT)? What Section 9 Requires
+- <strong>According to Section 9 of Connecticut Public Act 26-127 (text read on December 22, 2026), a "portable solar generation device" is a solar photovoltaic device that is not permanently affixed to a structure, has a maximum output of 1,200 watts and is designed to connect through a standard 120-
+- A device that meets these conditions is exempt from interconnection-agreement requirements set by the Public Utilities Regulatory Authority, provided no more than one such device is used behind a meter. The electric utility may not require approval, charge a fee (beyond charges from the device\'s ow
+- The Act has no HOA or landlord provision, so a lease or HOA rule can still limit where you mount a panel. This page is general information, not legal advice; read the Act and ask your utility and local building official.
+- Plug-in section effective
+- October 1, 2026 (Section 9)
+- 1,200 W, standard 120 V outlet
+- UL or equivalent lab; UL 1741
+- Building, fire codes, local rules apply
+- Warning: may be billed as usage
+- Can You Buy a Compliant Plug-In Kit in Connecticut Yet?
+- Check EcoFlow STREAM Ultra on Amazon
+- <strong>The Act requires UL or equivalent-lab certification and UL 1741 and does not name UL 3700; whether a kit built from separately certified parts meets that wording is disputed in press coverage.</strong> CT Mirror (October 22, 2026) quoted a nonprofit seller saying component-level certificatio
+- EcoFlow\'s US product page (read on December 22, 2026) lists the STREAM Ultra at USD 1,499 (regular price USD 1,599) with several bundles shown as sold out, and says the product may currently be installed as plug-in solar in Utah, Maryland, Connecticut and Colorado. That is the vendor\'s own stateme
+- Savings depend on how much output you use at home. The EIA Electric Power Monthly (Table 5.6.A) lists an average Connecticut residential price of 25.26 cents per kWh for October 2026 (preliminary), so each 100 kWh used at home displaces about $25 of purchases at that average price. Under the Act\'s 
+- <strong>Ready to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary 
+- What Is Still Unsettled for Connecticut Plug-In Solar?
+- <strong>CT Mirror reported on October 22, 2026 that Connecticut\'s state building and fire code updates were stalled after lawmakers rejected proposed revisions in April over a disagreement on an unrelated matter, fire trucks\' access to roads, and that the state Department of Administrative Service
+- The same report says an Eversource spokeswoman said that only approved devices with safety features built in should be connected to the electric grid, and that, as she understands it, testing is taking place with certification agencies. Whether a given setup is lawful depends on the device, the outl
+- Is plug-in solar legal in Connecticut (CT) right now?
+- According to Public Act 26-127, Section 9 has applied since October 1, 2026 and exempts qualifying devices (up to 1,200 W, UL-certified, one per meter) from utility interconnection agreements; building and fire codes and local rules still apply. Press reports describe confusion over certification an
+- Is a UL 3700 certificate required in Connecticut?
+- The Act (text read on December 22, 2026) names UL or an equivalent nationally recognized lab and UL 1741, and does not mention UL 3700. Press reports disagree on whether component-level certification is enough, so check the certificate of any kit you plan to buy.
+- Do I have to tell my utility about a plug-in solar device in Connecticut?
+- Section 9 says the utility may not require approval, fees or extra equipment for a qualifying device, and it contains no notification requirement. The device must still carry the consumer warning about excess generation. If in doubt, ask your utility.
+- Can my HOA or landlord in Connecticut ban balcony solar?
+- The Act has no HOA or landlord provision, so a lease or HOA rule may still restrict it; check yours. For how Colorado handles this, see the <a href="/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Colorado balcony solar page</a>.
+- Can I sell excess power back to the grid in Connecticut?
+- The Act sets no payment for exported power. Its required warning says excess generation will be charged as usage unless the customer\'s meter allows net metering, and CT Mirror reports that older meters may not register exported power correctly. Ask your utility about your meter.
+- Why is Connecticut\'s plug-in solar rule part of a bigger bill?
+- Public Act 26-127, titled "An Act Concerning Renewable Power Generation", also directs the utility regulator to establish successor solar programs, sets up a Connecticut Green Bank pilot incentive program for home energy storage and orders a feasibility study of an incentive program for agrivoltaics
+- [Connecticut General Assembly: HB 5340 bill status, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — title, bill history and signing entry, read on December 22, 2026
+- [Public Act 26-127, enrolled text (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — Sections 9 and 10, effective October 1, 2026, read on December 22, 2026
+- [Governor Lamont: press release, July 15, 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — announces the signed act
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, October 22, 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — code status, certification dispute, utility comments
+- [pv magazine USA: Hoymiles system-level UL 3700 certification, December 17, 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — company-reported certification by CSA Group
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Connecticut residential average price, October 2026 (preliminary)
+- [EcoFlow US: STREAM Ultra product page](https://us.ecoflow.com/products/stream-ultra) — price and vendor statement on permitted states, read on December 22, 2026
+- Balkonsolar in Connecticut: Ist es legal? | Prompt Bites
+- Connecticuts Public Act 26-127 (HB 5340) befreit Steckersolar bis 1.200 W seit 1. Oktober 2026 von Netzanschlussvereinbarungen. Keine Rechtsberatung.
+- **Connecticuts Public Act 26-127 (HB 5340), seit dem 1. Oktober 2026 in Kraft, befreit Steckersolar-Geräte bis 1.200 W von Netzanschlussvereinbarungen, wenn sie die Bedingungen des Gesetzes erfüllen: UL-Zertifizierung, UL 1741, ein Gerät pro Zähler und Einhaltung der Bauvorschriften.**
+- Bedingt. Laut Public Act 26-127, nach dem Gesetzgebungsverlauf am 4. Juni 2026 unterzeichnet, gilt Abschnitt 9 seit dem 1. Oktober 2026 und befreit qualifizierte Steckersolar-Geräte von Netzanschlussvereinbarungen. Bau- und Brandschutzvorschriften sowie örtliche Regeln gelten weiter. Keine Rechtsber
+- Bis 1.200 W an einer normalen 120-V-Steckdose, ein Gerät pro Zähler
+- Bedingungen des Gesetzes: UL- oder gleichwertige Laborzertifizierung, UL 1741, eine Funktion gegen Rückspeisung bei Stromausfall, ein Verbraucherhinweis zu überschüssigem Strom
+- Der Versorger darf keine Genehmigung, Gebühren oder Zusatzgeräte verlangen; Bau- und Brandschutzvorschriften des Staates und örtliche Regeln gelten weiter
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, prüfen Sie also Mietvertrag oder HOA-Regeln
+- Der Gesetzgebungsverlauf der Connecticut General Assembly führt HB 5340 (Public Act 26-127) als am 4. Juni 2026 vom Gouverneur unterzeichnet; der Steckersolar-Abschnitt, Abschnitt 9, ist am 1. Oktober 2026 in Kraft getreten.
+- Ein qualifizierendes Gerät ist nicht fest mit dem Gebäude verbunden, liefert bis zu 1.200 W, ist für eine normale 120-V-Steckdose hinter dem Zähler ausgelegt, ist von UL oder einem gleichwertigen Labor nach UL 1741 zertifiziert und darf bei einem Stromausfall das Gebäude nicht speisen; befreit ist n
+- Das Gesetz nennt UL 1741, nicht UL 3700. Presseberichte widersprechen sich, ob eine Zertifizierung einzelner Komponenten genügt, und CT Mirror berichtete am 22. Oktober 2026, die Aktualisierung der staatlichen Bau- und Brandschutzvorschriften stocke, ohne dass das Department of Administrative Servic
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern und sieht keine Vergütung für eingespeisten Strom vor; der vorgeschriebene Verbraucherhinweis besagt, dass überschüssiger Strom als Verbrauch berechnet werden kann.
+- Ist Steckersolar in Connecticut legal? Was Abschnitt 9 verlangt
+- <strong>Nach Abschnitt 9 des Connecticut Public Act 26-127 (Text gelesen am 22. Dezember 2026) ist ein „portable solar generation device“ ein Photovoltaikgerät, das nicht fest mit einem Bauwerk verbunden ist, höchstens 1.200 Watt leistet und für den Anschluss über eine normale 120-Volt-Steckdose hin
+- Ein Gerät, das diese Bedingungen erfüllt, ist von den Anforderungen an Netzanschlussvereinbarungen der Public Utilities Regulatory Authority ausgenommen, sofern hinter einem Zähler höchstens ein solches Gerät betrieben wird. Der Stromversorger darf keine Genehmigung verlangen, keine Gebühr erheben (
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, sodass ein Mietvertrag oder eine HOA-Regel weiterhin einschränken kann, wo Sie ein Panel anbringen. Diese Seite ist eine allgemeine Information und keine Rechtsberatung; lesen Sie das Gesetz und fragen Sie Ihren Versorger und die örtliche Bau
+- Unterzeichnet (Gesetzgebungsverlauf)
+- 1. Oktober 2026 (Abschnitt 9)
+- 1.200 W, normale 120-V-Steckdose
+- Versorger darf beides nicht verlangen
+- UL oder gleichwertiges Labor; UL 1741
+- Bau-, Brandschutz-, örtliche Regeln gelten
+- Hinweis: kann als Verbrauch gelten
+- Gibt es in Connecticut schon ein konformes Steckersolar-Set zu kaufen?
+- EcoFlow STREAM Ultra bei Amazon ansehen
+- <strong>Das Gesetz verlangt eine Zertifizierung durch UL oder ein gleichwertiges Labor sowie UL 1741 und nennt UL 3700 nicht; ob ein Set aus einzeln zertifizierten Teilen diesen Wortlaut erfüllt, ist in der Presse umstritten.</strong> CT Mirror (22. Oktober 2026) zitierte einen gemeinnützigen Anbiet
+- Die US-Produktseite von EcoFlow (gelesen am 22. Dezember 2026) führt das STREAM Ultra mit 1.499 US-Dollar (regulärer Preis 1.599 US-Dollar), mehrere Bundles sind als ausverkauft markiert, und nennt die Installation als Steckersolar-Gerät derzeit in Utah, Maryland, Connecticut und Colorado zulässig. 
+- Die Ersparnis hängt davon ab, wie viel Ertrag Sie zu Hause selbst nutzen. Der Electric Power Monthly der EIA (Tabelle 5.6.A) nennt für Oktober 2026 einen durchschnittlichen Haushaltspreis in Connecticut von 25,26 Cent pro kWh (vorläufig); je 100 kWh, die Sie zu Hause verbrauchen, ersetzen damit zu d
+- <strong>Bereit, Hardware zu vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-bal
+- Was ist bei Steckersolar in Connecticut noch ungeklärt?
+- <strong>CT Mirror berichtete am 22. Oktober 2026, dass die Aktualisierung der Bau- und Brandschutzvorschriften Connecticuts stockt, nachdem die Abgeordneten im April vorgeschlagene Änderungen wegen eines davon unabhängigen Streits (Zufahrt für Feuerwehrfahrzeuge) abgelehnt hatten, und dass das Depar
+- Laut demselben Bericht sagte eine Sprecherin von Eversource, nur zugelassene Geräte mit eingebauten Sicherheitsfunktionen sollten an das Stromnetz angeschlossen werden, und nach ihrem Verständnis fänden Tests mit Zertifizierungsstellen statt. Ob ein bestimmter Aufbau rechtmäßig ist, hängt vom Gerät,
+- Ist Steckersolar in Connecticut derzeit legal?
+- Laut Public Act 26-127 gilt Abschnitt 9 seit dem 1. Oktober 2026 und befreit qualifizierte Geräte (bis 1.200 W, UL-zertifiziert, eines pro Zähler) von Netzanschlussvereinbarungen; Bau- und Brandschutzvorschriften und örtliche Regeln gelten weiter. Presseberichte beschreiben Unklarheit bei Zertifizie
+- Ist in Connecticut ein UL-3700-Zertifikat vorgeschrieben?
+- Das Gesetz (Text gelesen am 22. Dezember 2026) nennt UL oder ein gleichwertiges national anerkanntes Labor sowie UL 1741 und erwähnt UL 3700 nicht. Presseberichte widersprechen sich, ob eine Zertifizierung einzelner Komponenten genügt; prüfen Sie daher das Zertifikat jedes Sets, das Sie kaufen möcht
+- Muss ich ein Steckersolar-Gerät in Connecticut meinem Versorger melden?
+- Nach Abschnitt 9 darf der Versorger für ein qualifizierendes Gerät keine Genehmigung, Gebühren oder Zusatzgeräte verlangen, und er enthält keine Meldepflicht. Das Gerät muss aber den Verbraucherhinweis zu überschüssigem Strom tragen. Fragen Sie im Zweifel Ihren Versorger.
+- Kann meine HOA oder mein Vermieter in Connecticut Balkonsolar verbieten?
+- Das Gesetz enthält keine Regelung zu HOA oder Vermietern, daher kann ein Mietvertrag oder eine HOA-Regel es weiterhin einschränken; prüfen Sie Ihre. Wie Colorado das handhabt, sehen Sie auf der <a href="/de/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Seite zu B
+- Das Gesetz sieht keine Vergütung für eingespeisten Strom vor. Der vorgeschriebene Hinweis besagt, dass überschüssiger Strom als Verbrauch berechnet wird, sofern der Zähler des Kunden kein Net Metering erlaubt, und CT Mirror berichtet, ältere Zähler erfassten eingespeisten Strom möglicherweise nicht 
+- Warum ist Connecticuts Steckersolar-Regel Teil eines größeren Gesetzes?
+- Der Public Act 26-127 mit dem Titel „An Act Concerning Renewable Power Generation“ weist außerdem die Regulierungsbehörde an, Nachfolgeprogramme für Solarförderung zu entwickeln, richtet ein Pilotförderprogramm der Connecticut Green Bank für Heimspeicher ein und ordnet eine Machbarkeitsstudie zu ein
+- [Connecticut General Assembly: Status von HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — Titel, Gesetzgebungsverlauf und Unterzeichnungseintrag, gelesen am 22. Dezember 2026
+- [Public Act 26-127, Gesetzestext (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — Abschnitte 9 und 10, in Kraft ab 1. Oktober 2026, gelesen am 22. Dezember 2026
+- [Gouverneur Lamont: Pressemitteilung vom 15. Juli 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — kündigt das unterzeichnete Gesetz an
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22. Oktober 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — Stand der Vorschriften, Zertifizierungsstreit, Äußerungen des Versorgers
+- [pv magazine USA: Hoymiles, UL-3700-Zertifizierung auf Systemebene, 17. Dezember 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — vom Unternehmen gemeldete Zertifizierung durch CSA Group
+- [U.S. Energy Information Administration: Electric Power Monthly, Tabelle 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — durchschnittlicher Haushaltspreis in Connecticut, Oktober 2026 (vorläufig)
+- [EcoFlow US: Produktseite STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — Preis und Herstelleraussage zu zulässigen Bundesstaaten, gelesen am 22. Dezember 2026
+- Solaire de balcon au Connecticut : légal ? | Prompt Bites
+- La loi 26-127 du Connecticut (HB 5340) exempte le solaire enfichable jusqu\'à 1 200 W d\'accord d\'interconnexion depuis oct. 2026. Pas un avis juridique.
+- **La loi 26-127 du Connecticut (Public Act 26-127, HB 5340), en vigueur depuis le 1er octobre 2026, exempte d\'accord d\'interconnexion les appareils solaires enfichables jusqu\'à 1 200 W qui remplissent ses conditions : certification UL, UL 1741, un appareil par compteur et respect des codes.**
+- Sous conditions. Selon le Public Act 26-127, signé le 4 juin 2026 d\'après l\'historique législatif, la section 9 s\'applique depuis le 1er octobre 2026 et exempte les appareils solaires enfichables qualifiés d\'accord d\'interconnexion avec le fournisseur d\'électricité. Les codes du bâtiment et de
+- Jusqu\'à 1 200 W sur une prise standard de 120 V, un appareil par compteur
+- Conditions de la loi : certification UL ou d\'un laboratoire équivalent, UL 1741, une fonction empêchant l\'injection pendant une coupure, un avertissement au consommateur sur l\'énergie excédentaire
+- Le fournisseur ne peut exiger ni accord, ni frais, ni équipement supplémentaire ; les codes du bâtiment et de sécurité incendie de l\'État et les règlements locaux restent applicables
+- La loi ne contient aucune disposition sur les copropriétés ou les propriétaires bailleurs : vérifiez votre bail ou le règlement de copropriété
+- L\'historique de l\'Assemblée générale du Connecticut indique que le HB 5340 (Public Act 26-127) a été signé par le gouverneur le 4 juin 2026 ; sa section sur le solaire enfichable, la section 9, est entrée en vigueur le 1er octobre 2026.
+- Un appareil qualifié n\'est pas fixé de façon permanente, délivre jusqu\'à 1 200 W, est conçu pour une prise standard de 120 V derrière le compteur, est certifié par UL ou un laboratoire équivalent selon UL 1741 et ne peut pas alimenter le bâtiment pendant une panne ; un seul appareil de ce type par
+- La loi cite UL 1741, pas UL 3700. Les articles de presse divergent sur la question de savoir si une certification au niveau des composants suffit, et CT Mirror a rapporté le 22 octobre 2026 que la mise à jour des codes du bâtiment et de sécurité incendie de l\'État était bloquée, sans calendrier du 
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs et ne prévoit aucune rémunération de l\'énergie injectée ; l\'avertissement au consommateur qu\'elle impose indique que l\'énergie excédentaire peut être facturée comme consommation.
+- Le solaire enfichable est-il légal au Connecticut ? Ce qu\'exige la section 9
+- <strong>Selon la section 9 du Public Act 26-127 du Connecticut (texte lu le 22 décembre 2026), un « portable solar generation device » est un dispositif photovoltaïque qui n\'est pas fixé de façon permanente à une structure, a une puissance maximale de 1 200 watts et est conçu pour se brancher sur u
+- Un appareil qui remplit ces conditions est exempté des exigences d\'accord d\'interconnexion fixées par la Public Utilities Regulatory Authority, à condition qu\'un seul appareil de ce type soit utilisé derrière un compteur. Le fournisseur d\'électricité ne peut ni exiger d\'autorisation, ni facture
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs ; un bail ou un règlement de copropriété peut donc encore limiter l\'endroit où vous fixez un panneau. Cette page est une information générale, pas un avis juridique ; lisez la loi et interrogez votre fournisseur d\'électric
+- 1er octobre 2026 (section 9)
+- 1 200 W, prise standard de 120 V
+- Le fournisseur ne peut les exiger
+- UL ou labo équivalent ; UL 1741
+- Codes du bâtiment, incendie, règles locales
+- Avertissement : peut être facturée
+- Aucune disposition dans la loi
+- Peut-on déjà acheter un kit enfichable conforme au Connecticut ?
+- Voir l\'EcoFlow STREAM Ultra sur Amazon
+- <strong>La loi exige une certification par UL ou un laboratoire équivalent ainsi que UL 1741 et ne cite pas UL 3700 ; la presse est partagée sur la question de savoir si un kit composé de pièces certifiées séparément satisfait à ce texte.</strong> CT Mirror (22 octobre 2026) a cité un vendeur à but 
+- La page produit américaine d\'EcoFlow (lue le 22 décembre 2026) affiche le STREAM Ultra à 1 499 dollars US (prix normal 1 599 dollars US), plusieurs lots étant indiqués comme épuisés, et indique que l\'installation enfichable du produit est actuellement autorisée dans l\'Utah, le Maryland, le Connec
+- Les économies dépendent de la part de la production que vous consommez chez vous. L\'Electric Power Monthly de l\'EIA (tableau 5.6.A) indique un prix résidentiel moyen de 25,26 cents par kWh dans le Connecticut en octobre 2026 (provisoire) ; chaque tranche de 100 kWh consommée chez vous remplace don
+- <strong>Prêt à comparer le matériel ?</strong> Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">meilleurs choix de batteries domestiques US pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure
+- Que reste-t-il d\'incertain pour le solaire enfichable au Connecticut ?
+- <strong>CT Mirror a rapporté le 22 octobre 2026 que la mise à jour des codes du bâtiment et de sécurité incendie du Connecticut était bloquée depuis que les élus avaient rejeté en avril des révisions proposées à la suite d\'un désaccord sans rapport (l\'accès des camions de pompiers aux routes), et 
+- Selon le même article, une porte-parole d\'Eversource a déclaré que seuls des appareils approuvés dotés de dispositifs de sécurité intégrés devraient être raccordés au réseau électrique, et que, selon ce qu\'elle comprend, des essais ont lieu avec des organismes de certification. La licéité d\'une i
+- Le solaire enfichable est-il légal dans le Connecticut actuellement ?
+- Selon le Public Act 26-127, la section 9 s\'applique depuis le 1er octobre 2026 et exempte les appareils qualifiés (jusqu\'à 1 200 W, certifiés UL, un par compteur) d\'accord d\'interconnexion ; les codes du bâtiment et de sécurité incendie et les règles locales restent applicables. La presse décrit
+- Un certificat UL 3700 est-il exigé dans le Connecticut ?
+- La loi (texte lu le 22 décembre 2026) cite UL ou un laboratoire équivalent reconnu au niveau national ainsi que UL 1741, et ne mentionne pas UL 3700. La presse diverge sur la question de savoir si une certification au niveau des composants suffit ; vérifiez donc le certificat de tout kit que vous co
+- Dois-je informer mon fournisseur d\'électricité d\'un appareil solaire enfichable dans le Connecticut ?
+- Selon la section 9, le fournisseur ne peut exiger ni autorisation, ni frais, ni équipement supplémentaire pour un appareil qualifié, et elle ne contient aucune obligation de déclaration. L\'appareil doit toutefois porter l\'avertissement au consommateur sur l\'énergie excédentaire. En cas de doute, 
+- Ma copropriété ou mon bailleur dans le Connecticut peut-il interdire le solaire de balcon ?
+- La loi ne contient aucune disposition sur les copropriétés ou les bailleurs ; un bail ou un règlement de copropriété peut donc encore le restreindre, vérifiez les vôtres. Pour voir comment le Colorado traite ce point, consultez la <a href="/fr/prompt-bites/is-balcony-solar-legal-colorado" class="tex
+- La loi ne prévoit aucune rémunération de l\'énergie injectée. L\'avertissement imposé indique que l\'énergie excédentaire est facturée comme consommation, sauf si le compteur du client permet la compensation nette, et CT Mirror rapporte que des compteurs anciens peuvent ne pas enregistrer correcteme
+- Pourquoi la règle sur le solaire enfichable du Connecticut fait-elle partie d\'une loi plus large ?
+- Le Public Act 26-127, intitulé « An Act Concerning Renewable Power Generation », charge aussi le régulateur de l\'électricité d\'élaborer des programmes solaires successeurs, crée un programme pilote d\'incitation de la Connecticut Green Bank pour le stockage d\'énergie résidentiel et ordonne une ét
+- [Connecticut General Assembly : état du HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — titre, historique et mention de la signature, lu le 22 décembre 2026
+- [Public Act 26-127, texte promulgué (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — sections 9 et 10, en vigueur le 1er octobre 2026, lu le 22 décembre 2026
+- [Gouverneur Lamont : communiqué du 15 juillet 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — annonce la loi signée
+- [CT Mirror : Are plug-in solar panels legal? Confusion abounds in CT, 22 octobre 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — état des codes, désaccord sur la certification, déclarations du fournisseur
+- [pv magazine USA : Hoymiles, certification UL 3700 au niveau du système, 17 décembre 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certification par CSA Group annoncée par l\'entreprise
+- [U.S. Energy Information Administration : Electric Power Monthly, tableau 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiel moyen dans le Connecticut, octobre 2026 (provisoire)
+- [EcoFlow US : page produit STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — prix et déclaration du fabricant sur les États autorisés, lus le 22 décembre 2026
+- コネチカット州のバルコニーソーラーは合法？条件と注意点
+- コネチカット州のPublic Act 26-127（HB 5340）は、1,200Wまでのプラグイン式ソーラーを2026年10月1日から系統連系契約の対象外としています。法的助言ではありません。
+- **コネチカット州のPublic Act 26-127（HB 5340）は2026年10月1日から施行されており、1,200Wまでのプラグイン式ソーラー機器を、UL認証、UL 1741、1メーターにつき1台、建築基準への適合という条件を満たす場合に限り、系統連系契約の対象外としています。**
+- 条件付きです。議会の法案履歴では2026年6月4日に署名されたPublic Act 26-127によると、第9条は2026年10月1日から適用され、条件を満たすプラグイン式ソーラー機器を電力会社との系統連系契約の対象外としています。建築・消防規則と地域の規則は引き続き適用されます。法的助言ではありません。
+- 標準の120Vコンセントで最大1,200W、1メーターにつき1台
+- 法律上の条件：ULまたは同等の試験機関による認証、UL 1741、停電時に建物へ送電しない機能、余剰電力に関する消費者向け警告
+- 電力会社は承認・手数料・追加機器を要求できません。州の建築・消防規則と地域の条例は引き続き適用されます
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約を確認してください
+- コネチカット州議会の法案履歴によると、HB 5340（Public Act 26-127）は2026年6月4日に知事が署名しました。プラグイン式ソーラーを扱う第9条は2026年10月1日に施行されました。
+- 対象機器は、建物に恒久的に固定されず、出力が最大1,200Wで、メーターの内側にある標準の120Vコンセントに接続する設計で、ULまたは同等の試験機関がUL 1741に基づいて認証し、停電時に建物へ送電しないものです。免除されるのは1メーターにつき1台のみです。
+- この法律が挙げているのはUL 3700ではなくUL 1741です。部品単位の認証で足りるかどうかは報道で見解が分かれており、CT Mirrorは2026年10月22日に、州の建築・消防規則の更新が止まっており、行政サービス局（DAS）が時期を示していないと報じました。
+- この法律にはHOAや家主に関する規定がなく、逆潮流分への支払いも定めていません。義務付けられた消費者向け警告は、余剰電力が使用量として課金される可能性があると述べています。
+- コネチカット州でプラグイン式ソーラーは合法ですか？第9条の要件
+- <strong>コネチカット州Public Act 26-127の第9条（2026年12月22日に読み取った条文）によると、「portable solar generation device」とは、構造物に恒久的に固定されず、最大出力が1,200ワットで、顧客のメーターの内側にある標準の120ボルトコンセントに接続するよう設計された太陽光発電機器です。</strong>この法律はさらに条件を定めています。主に顧客自身の消費の一部を賄う目的であること、州建築基準、全米電気規程（NFPA 70）、IEEE 1547を満たすこと、Underwriters Laboratoriesまたは同等の全国的に
+- これらの条件を満たす機器は、メーターの内側で使用する機器が1台以下である場合に限り、公益事業規制当局（PURA）が定める系統連系契約の要件から除外されます。電力会社は、承認の取得を求めること、手数料を課すこと（機器自体の使用に伴う料金を除く）、追加の制御装置を設置させることができず、機器による損害や傷害について責任を負いません。この法律は、州建築基準、消防安全規則、州消防予防規則、地域の条例から機器を免除するものではないと明記しています。同じく2026年10月1日に施行された第10条は、建築・消防の規則担当者に、次回の改正で安全な設置のための規定を検討するよう求めています。
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約によってパネルの設置場所が制限される可能性があります。このページは一般的な情報であり法的助言ではありません。法律の条文を読み、電力会社と地元の建築担当部署に確認してください。
+- コネチカット州で適合するプラグイン式キットはもう購入できますか？
+- AmazonでEcoFlow STREAM Ultraを見る
+- <strong>この法律が求めるのはULまたは同等の試験機関による認証とUL 1741で、UL 3700は挙げていません。個別に認証された部品で組んだキットがこの文言を満たすかどうかは、報道で意見が分かれています。</strong>CT Mirror（2026年10月22日）は、部品単位の認証で市販のほとんどのキットが対象になるという非営利の販売団体の見解と、認証済み部品を組み合わせたシステムが自動的に認証済みになるわけではないというUL Solutionsの幹部の発言を伝えました。pv magazine USAは2026年12月17日、Hoymilesがプラグイン式キットとして初のシステムレ
+- EcoFlowの米国向け製品ページ（2026年12月22日に読み取ったもの）はSTREAM Ultraを1,499米ドル（通常価格1,599米ドル）で掲載し、複数のセットを売り切れと表示しています。また、この製品のプラグイン式設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると記しています。これはメーカー自身の説明であり、PromptQuorumは法律の条件に照らして製品を確認していません。同じページは脚注で、ユタ州のH.B. 340による制限のため、この製品の販売とプラグアンドプレイ設置はユタ州内に限られ、購入者が適用される法令を順守する全責任を負うとも記しています
+- 節約額は、発電した電力のうち自宅で使う量によって決まります。米国エネルギー情報局（EIA）のElectric Power Monthly（表5.6.A）は、2026年10月のコネチカット州の住宅用平均価格を1kWhあたり25.26セント（暫定値）としており、この平均価格では、自宅で使う100kWhにつき約25米ドルの購入電力を置き換える計算になります。法律が義務付ける警告のとおり、余剰分はクレジットされず使用量として課金される可能性があります。
+- <strong>ハードウェアを比較しますか？</strong> <a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国製ホームバッテリーの現行おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow対Anker対Zendureの
+- コネチカット州のプラグイン式ソーラーで未解決のことは何ですか？
+- <strong>CT Mirrorは2026年10月22日に、4月に議員が、消防車の通行路をめぐる無関係な意見の対立を理由に改正案を否決して以降、コネチカット州の建築・消防規則の更新が止まっており、州の行政サービス局（DAS）は規則改正の時期を示していないと報じました。</strong>同じ記事によると、新しいコンセントの設置や回路の変更には許可と検査が必要で、規則の執行は各自治体の建築担当官と消防署が担っています。消防長協会（Connecticut Fire Marshals Association）の代表はCT Mirrorに、州の新しい規則がなければ地元当局はこれらの機器が安全基準を満た
+- 同じ記事によると、Eversourceの広報担当者は、承認され安全機能を内蔵した機器だけを電力系統に接続すべきであり、自身の理解では認証機関との試験が行われていると述べました。個々の設置が適法かどうかは、機器、コンセント、建物、自治体によって異なります。設置前に電力会社と地元の建築担当部署に確認してください。このページは、機器や設置が電気的に安全かどうかを評価するものではありません。DASはCT Mirrorに、すべての機器や設置が安全で規則に適合していると一律に保証することはできないと述べています。
+- コネチカット州で今、プラグイン式ソーラーは合法ですか？
+- Public Act 26-127によると、第9条は2026年10月1日から適用され、条件を満たす機器（1,200Wまで、UL認証済み、1メーターにつき1台）を系統連系契約の対象外としています。建築・消防規則と地域の規則は引き続き適用されます。報道は、認証と規則をめぐる混乱を伝えています。法的助言ではありません。
+- コネチカット州ではUL 3700の証明書が必要ですか？
+- この法律（2026年12月22日に読み取った条文）が挙げているのはULまたは同等の全国的に認められた試験機関とUL 1741で、UL 3700には触れていません。部品単位の認証で足りるかどうかは報道で意見が分かれているため、購入予定のキットの証明書を確認してください。
+- コネチカット州でプラグイン式ソーラー機器を電力会社に届け出る必要がありますか？
+- 第9条によると、電力会社は条件を満たす機器について承認、手数料、追加機器を要求できず、同条に届出義務の定めはありません。ただし、機器には余剰電力に関する消費者向け警告が必要です。不明な場合は電力会社に確認してください。
+- コネチカット州でHOAや家主はバルコニーソーラーを禁止できますか？
+- この法律にはHOAや家主に関する規定がないため、賃貸契約やHOA規約で制限される可能性があります。ご自身の契約や規約を確認してください。コロラド州の扱いについては、<a href="/ja/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">コロラド州のバルコニーソーラーのページ</a>をご覧ください。
+- この法律は、逆潮流分への支払いを定めていません。義務付けられた警告は、顧客のメーターがネットメータリングに対応していない限り、余剰電力は使用量として課金されると述べています。CT Mirrorは、古いメーターでは逆潮流分が正しく記録されない可能性があると報じています。お使いのメーターについては電力会社に確認してください。
+- なぜコネチカット州のプラグイン式ソーラー規定はより大きな法律の一部なのですか？
+- 「An Act Concerning Renewable Power Generation」と題するPublic Act 26-127は、公益事業規制当局に後継のソーラープログラムの策定を指示し、コネチカット・グリーンバンクによる家庭用蓄電のパイロット支援プログラムを設け、アグリボルタイクス向け支援プログラムの実現可能性調査を命じています。第9条がそのプラグイン式ソーラーに関する部分です。
+- [コネチカット州議会：HB 5340の審議状況、Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 名称、法案履歴、署名の記載（2026年12月22日に読み取った）
+- [Public Act 26-127 制定条文（PDF）](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 第9条・第10条、2026年10月1日施行（2026年12月22日に読み取った）
+- [ラモント知事：2026年7月15日のプレスリリース](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 署名された法律の発表
+- [CT Mirror：Are plug-in solar panels legal? Confusion abounds in CT（2026年10月22日）](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 規則の状況、認証をめぐる意見の相違、電力会社のコメント
+- [pv magazine USA：Hoymilesのシステムレベル UL 3700認証（2026年12月17日）](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 同社が報告したCSA Groupによる認証
+- [米国エネルギー情報局：Electric Power Monthly、表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — コネチカット州の住宅用平均価格、2026年10月（暫定値）
+- [EcoFlow US：STREAM Ultra製品ページ](https://us.ecoflow.com/products/stream-ultra) — 価格と、設置が認められる州に関するメーカーの説明（2026年12月22日に読み取った）
+- 康涅狄格州阳台太阳能合法吗？ | Prompt Bites
+- 康涅狄格州第26-127号公共法案（HB 5340）自2026年10月1日起，将不超过1,200W的插电式太阳能设备排除在并网协议要求之外。不构成法律意见。
+- **康涅狄格州第26-127号公共法案（HB 5340）自2026年10月1日起生效，规定不超过1,200W的插电式太阳能设备，只要满足UL认证、UL 1741、每个电表一台以及符合建筑规范等条件，即可不受并网协议要求约束。**
+- 有条件。根据立法机构的法案记录于2026年6月4日签署的第26-127号公共法案，第9条自2026年10月1日起适用，使符合条件的插电式太阳能设备不受电力公司并网协议要求约束。建筑和消防规范以及地方规定仍然适用。不构成法律意见。
+- 通过标准120V插座最高1,200W，每个电表一台
+- 法案条件：UL或同等实验室认证、UL 1741、停电时防止向建筑反向供电的功能、关于多余电量的消费者警示
+- 电力公司不得要求批准、收费或额外设备；州建筑和消防规范及地方条例仍然适用
+- 该法案没有关于HOA或房东的条款，请查看你的租约或HOA规则
+- 康涅狄格州议会的法案记录显示，HB 5340（第26-127号公共法案）于2026年6月4日由州长签署；其中涉及插电式太阳能的第9条于2026年10月1日生效。
+- 符合条件的设备不得永久固定，输出不超过1,200W，设计用于电表后侧的标准120V插座，经UL或同等实验室按UL 1741认证，且停电时不能向建筑供电；每个电表只有一台此类设备可获豁免。
+- 该法案列明的是UL 1741，而不是UL 3700。媒体报道对仅做部件级认证是否足够存在分歧；CT Mirror于2026年10月22日报道，州建筑和消防规范的更新陷入停滞，州行政服务部（DAS）没有给出时间表。
+- 该法案没有关于HOA或房东的条款，也没有规定对输出电量付费；其要求的消费者警示称，多余电量可能按用电量计费。
+- <strong>根据康涅狄格州第26-127号公共法案第9条（2026年12月22日阅读的文本），“portable solar generation device”是指不永久固定在建筑结构上、最大输出为1,200瓦、设计为通过客户电表后侧的标准120伏插座连接的光伏发电设备。</strong>该法案还附加了条件：设备主要用于抵消客户自身的部分用电；符合州建筑规范、美国国家电气规范（NFPA 70）和IEEE 1547；经Underwriters Laboratories或同等的全国认可检测实验室认证并符合UL 1741；具备停电时防止其向建筑供电的功能；并带有消费者警示，说明除非客户的电表允
+- 满足这些条件的设备，在电表后侧使用的此类设备不超过一台的前提下，不受公用事业监管机构（PURA）规定的并网协议要求约束。电力公司不得要求事先批准、收取费用（设备自身使用产生的费用除外）或加装控制装置，也不对设备造成的损害或伤害承担责任。该法案明确表示，它并不使设备免于遵守州建筑规范、消防安全规范、州消防预防规范或地方条例。同样自2026年10月1日起生效的第10条，要求规范主管部门在下一次修订中考虑安全安装的相关条款。
+- 该法案没有关于HOA或房东的条款，因此租约或HOA规则仍可能限制你安装面板的位置。本页为一般信息，不构成法律意见；请阅读法案原文，并咨询你的电力公司和当地建筑主管部门。
+- 在 Amazon 查看 EcoFlow STREAM Ultra
+- <strong>该法案要求UL或同等实验室认证以及UL 1741，并未点名UL 3700；由分别认证的部件组成的套件是否符合这一措辞，媒体报道中存在争议。</strong>CT Mirror（2026年10月22日）引述一家非营利销售机构的说法，称部件级认证涵盖市面上大多数套件，同时引述UL Solutions一位高管的话，称由已认证部件组装的系统并不自动获得认证。pv magazine USA于2026年12月17日报道，Hoymiles称其获得了插电式套件的首个系统级UL 3700认证，由CSA Group颁发，仅限所列型号和部件。PromptQuorum没有见到该证书，也没有核实任何产品
+- EcoFlow美国产品页面（2026年12月22日阅读）将STREAM Ultra标价为1,499美元（原价1,599美元），多个套装显示为售罄，并称该产品的插电式安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准。这是厂商自己的说法；PromptQuorum没有对照该法案的条件核查这款产品。同一页面还在脚注中说明，由于犹他州H.B. 340的限制，该产品仅可在犹他州销售和即插即用安装，买家须自行负责遵守适用的法律法规。
+- 节省多少取决于你在家中实际使用多少发电量。美国能源信息署（EIA）的《电力月报》（表5.6.A）给出的2026年10月康涅狄格州居民平均电价为每千瓦时25.26美分（初步数据），按这一平均价格，家中每使用100千瓦时就相当于少购买约25美元的电力。按该法案要求的消费者警示，多余的发电量可能按用电量计费，而不是获得抵扣。
+- <strong>想比较硬件？</strong>可参考<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家庭电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow对比Anker对比Zendure生态系统比较</a>——这只是产品链接
+- <strong>CT Mirror于2026年10月22日报道，自4月议员因一个无关的分歧（消防车通行道路问题）否决了拟议的修订以来，康涅狄格州建筑和消防规范的更新陷入停滞，州行政服务部（DAS）没有给出修订规范的时间表。</strong>同一篇报道称，安装新插座或改动线路需要许可和检查，规范由各城镇的建筑检查人员和消防官员执行。康涅狄格州消防官员协会（Connecticut Fire Marshals Association）的一位代表对CT Mirror表示，没有新的州规范，地方官员就无法确保这些设备符合安全标准，并说：“Until a code is passed, it\'s not 
+- 同一篇报道称，Eversource的一位发言人表示，只有经批准且内置安全功能的设备才应接入电网，据她了解，认证机构的测试正在进行。某一具体安装是否合法，取决于设备、插座、建筑和所在城镇；安装前请向你的电力公司和当地建筑主管部门确认。本页不评估任何设备或安装在电气上是否安全；DAS对CT Mirror表示，无法一概保证每一台设备或每一处安装都安全或符合规范。
+- 根据第26-127号公共法案，第9条自2026年10月1日起适用，使符合条件的设备（不超过1,200W、经UL认证、每个电表一台）不受并网协议要求约束；建筑和消防规范及地方规定仍然适用。媒体报道称认证和规范方面存在混乱。不构成法律意见。
+- 该法案（2026年12月22日阅读的文本）列明的是UL或同等的全国认可实验室以及UL 1741，并未提及UL 3700。媒体报道对仅做部件级认证是否足够存在分歧，因此请查看你打算购买的套件的证书。
+- 在康涅狄格州，我需要向电力公司申报插电式太阳能设备吗？
+- 根据第9条，电力公司不得对符合条件的设备要求批准、收费或额外设备，该条也没有申报义务。但设备必须带有关于多余电量的消费者警示。如有疑问，请询问你的电力公司。
+- 该法案没有关于HOA或房东的条款，因此租约或HOA规则仍可能加以限制，请查看你自己的规定。想了解科罗拉多州如何处理，请参见<a href="/zh/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">科罗拉多州阳台太阳能页面</a>。
+- 该法案没有规定对输出电量付费。其要求的警示称，除非客户的电表允许净计量，否则多余电量将按用电量计费；CT Mirror报道称，较旧的电表可能无法正确记录输出的电量。请向电力公司咨询你的电表情况。
+- 为什么康涅狄格州的插电式太阳能规定属于一项更大的法案？
+- 题为“An Act Concerning Renewable Power Generation”的第26-127号公共法案，还指示电力监管机构制定后续太阳能计划，设立由康涅狄格绿色银行（Connecticut Green Bank）负责的家用储能试点激励计划，并要求对农业光伏激励计划的可行性开展研究；第9条是其中关于插电式太阳能的部分。
+- [康涅狄格州议会：HB 5340法案状态，第26-127号公共法案](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 名称、法案记录和签署条目（2026年12月22日阅读）
+- [第26-127号公共法案正式文本（PDF）](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 第9条和第10条，自2026年10月1日起生效（2026年12月22日阅读）
+- [拉蒙特州长：2026年7月15日新闻稿](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 宣布已签署的法案
+- [CT Mirror：Are plug-in solar panels legal? Confusion abounds in CT（2026年10月22日）](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 规范现状、认证争议、电力公司的说法
+- [pv magazine USA：Hoymiles系统级UL 3700认证（2026年12月17日）](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 公司称由CSA Group颁发的认证
+- [美国能源信息署：《电力月报》表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 康涅狄格州居民平均电价，2026年10月（初步数据）
+- [EcoFlow美国：STREAM Ultra产品页面](https://us.ecoflow.com/products/stream-ultra) — 价格以及厂商关于获准州的说法（2026年12月22日阅读）
+- Solar de balcón en Connecticut: ¿es legal? | Prompt Bites
+- La Public Act 26-127 de Connecticut (HB 5340) exime a la solar enchufable de hasta 1.200 W de interconexión desde el 1 oct. 2026. No es asesoría legal.
+- **La Public Act 26-127 de Connecticut (HB 5340), en vigor desde el 1 de octubre de 2026, exime de acuerdos de interconexión a los dispositivos solares enchufables de hasta 1.200 W que cumplan sus condiciones: certificación UL, UL 1741, un dispositivo por contador y cumplimiento de los códigos.**
+- Con condiciones. Según la Public Act 26-127, firmada el 4 de junio de 2026 según el historial legislativo, la sección 9 se aplica desde el 1 de octubre de 2026 y exime a los dispositivos solares enchufables que cumplan los requisitos de los acuerdos de interconexión con la compañía eléctrica. Los có
+- Hasta 1.200 W en un enchufe estándar de 120 V, un dispositivo por contador
+- Condiciones de la ley: certificación UL o de un laboratorio equivalente, UL 1741, una función que evite la inyección durante un apagón, una advertencia al consumidor sobre el excedente
+- La compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales; los códigos de construcción y de incendios del estado y las ordenanzas locales siguen aplicándose
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores: revisa tu contrato de alquiler o el reglamento de tu HOA
+- El historial de la Asamblea General de Connecticut indica que la HB 5340 (Public Act 26-127) fue firmada por el gobernador el 4 de junio de 2026; su sección sobre solar enchufable, la sección 9, entró en vigor el 1 de octubre de 2026.
+- Un dispositivo que cumple los requisitos no está fijado de forma permanente, entrega hasta 1.200 W, está diseñado para un enchufe estándar de 120 V detrás del contador, está certificado por UL o un laboratorio equivalente según UL 1741 y no puede alimentar el edificio durante un apagón; solo se exim
+- La ley menciona UL 1741, no UL 3700. Los reportes de prensa discrepan sobre si basta una certificación a nivel de componentes, y CT Mirror informó el 22 de octubre de 2026 de que la actualización de los códigos de construcción y de incendios del estado está estancada, sin plazos del Department of Ad
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores y no establece pago por la energía exportada; la advertencia al consumidor que exige indica que el excedente puede facturarse como consumo.
+- ¿Es legal la solar enchufable en Connecticut? Qué exige la sección 9
+- <strong>Según la sección 9 de la Public Act 26-127 de Connecticut (texto leído el 22 de diciembre de 2026), un «portable solar generation device» es un dispositivo fotovoltaico que no está fijado de forma permanente a una estructura, tiene una potencia máxima de 1.200 vatios y está diseñado para con
+- Un dispositivo que cumpla estas condiciones queda exento de los requisitos de acuerdo de interconexión fijados por la Public Utilities Regulatory Authority, siempre que no se use más de uno detrás de un contador. La compañía eléctrica no puede exigir aprobación, cobrar cargos (salvo los que genere e
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores, así que un contrato de alquiler o el reglamento de una HOA aún puede limitar dónde colocas un panel. Esta página es información general, no asesoría legal; lee la ley y consulta a tu compañía eléctrica y a la oficina local de construc
+- 1 de octubre de 2026 (sección 9)
+- 1.200 W, enchufe estándar de 120 V
+- Dispositivos por contador
+- La compañía no puede exigirlos
+- UL o laboratorio equivalente; UL 1741
+- Rigen códigos de construcción, incendios y locales
+- Advertencia: puede facturarse como consumo
+- Sin disposición en la ley
+- ¿Ya se puede comprar un kit enchufable conforme en Connecticut?
+- Ver el EcoFlow STREAM Ultra en Amazon
+- <strong>La ley exige certificación por UL o un laboratorio equivalente y UL 1741, y no menciona UL 3700; si un kit formado por piezas certificadas por separado cumple ese texto es motivo de disputa en la prensa.</strong> CT Mirror (22 de octubre de 2026) citó a un vendedor sin fines de lucro que afi
+- La página de producto de EcoFlow para EE. UU. (leída el 22 de diciembre de 2026) indica el STREAM Ultra a 1.499 dólares estadounidenses (precio habitual 1.599 dólares), con varios paquetes marcados como agotados, y afirma que la instalación enchufable del producto está permitida actualmente en Utah,
+- El ahorro depende de cuánta producción uses en casa. El Electric Power Monthly de la EIA (tabla 5.6.A) indica un precio residencial medio en Connecticut de 25,26 centavos de dólar por kWh en octubre de 2026 (provisional), de modo que cada 100 kWh que consumas en casa sustituyen unos 25 dólares de co
+- <strong>¿Listo para comparar equipos?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anke
+- ¿Qué sigue sin resolverse en la solar enchufable de Connecticut?
+- <strong>CT Mirror informó el 22 de octubre de 2026 de que la actualización de los códigos de construcción y de incendios de Connecticut estaba estancada tras rechazar los legisladores en abril las revisiones propuestas por un desacuerdo ajeno al tema (el acceso de los camiones de bomberos a las call
+- Según el mismo reportaje, una portavoz de Eversource dijo que solo deberían conectarse a la red eléctrica dispositivos aprobados con funciones de seguridad integradas, y que, según entiende, se están realizando pruebas con organismos de certificación. Que una instalación concreta sea lícita depende 
+- ¿Es legal ahora mismo la solar enchufable en Connecticut?
+- Según la Public Act 26-127, la sección 9 se aplica desde el 1 de octubre de 2026 y exime a los dispositivos que cumplan los requisitos (hasta 1.200 W, certificados por UL, uno por contador) de los acuerdos de interconexión; los códigos de construcción y de incendios y las normas locales siguen aplic
+- ¿Se exige un certificado UL 3700 en Connecticut?
+- La ley (texto leído el 22 de diciembre de 2026) menciona UL o un laboratorio equivalente reconocido a nivel nacional y UL 1741, y no menciona UL 3700. La prensa discrepa sobre si basta la certificación a nivel de componentes, así que revisa el certificado de cualquier kit que pienses comprar.
+- ¿Tengo que avisar a mi compañía eléctrica de un dispositivo solar enchufable en Connecticut?
+- Según la sección 9, la compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales para un dispositivo que cumpla los requisitos, y no contiene ninguna obligación de notificación. El dispositivo debe llevar, eso sí, la advertencia al consumidor sobre el excedente. Si tienes dudas, p
+- ¿Pueden mi HOA o mi arrendador en Connecticut prohibir la energía solar de balcón?
+- La ley no contiene ninguna disposición sobre HOA ni arrendadores, así que un contrato de alquiler o el reglamento de una HOA aún pueden restringirla; revisa los tuyos. Para ver cómo lo trata Colorado, consulta la <a href="/es/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:un
+- La ley no establece ningún pago por la energía exportada. La advertencia exigida indica que el excedente se factura como consumo salvo que el contador del cliente permita la medición neta, y CT Mirror informa de que los contadores antiguos pueden no registrar bien la energía exportada. Pregunta a tu
+- ¿Por qué la norma de solar enchufable de Connecticut forma parte de una ley más grande?
+- La Public Act 26-127, titulada «An Act Concerning Renewable Power Generation», también encarga al regulador eléctrico que desarrolle programas solares sucesores, crea un programa piloto de incentivos de la Connecticut Green Bank para almacenamiento de energía residencial y ordena un estudio de viabi
+- [Connecticut General Assembly: estado de la HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — título, historial y anotación de la firma, leído el 22 de diciembre de 2026
+- [Public Act 26-127, texto promulgado (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — secciones 9 y 10, en vigor desde el 1 de octubre de 2026, leído el 22 de diciembre de 2026
+- [Gobernador Lamont: comunicado del 15 de julio de 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — anuncia la ley firmada
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22 de octubre de 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — estado de los códigos, disputa sobre la certificación, comentarios de la compañía eléctrica
+- [pv magazine USA: Hoymiles, certificación UL 3700 a nivel de sistema, 17 de diciembre de 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certificación de CSA Group comunicada por la empresa
+- [U.S. Energy Information Administration: Electric Power Monthly, tabla 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — precio residencial medio en Connecticut, octubre de 2026 (provisional)
+- [EcoFlow EE. UU.: página de producto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — precio y declaración del fabricante sobre los estados permitidos, leídos el 22 de diciembre de 2026
+- Solar de varanda em Connecticut: é legal? | Prompt Bites
+- Desde 1º/10/2026, a Public Act 26-127 de Connecticut (HB 5340) isenta solar plug-in de até 1.200 W de acordo de interconexão. Não é consultoria jurídica.
+- **A Public Act 26-127 de Connecticut (HB 5340), em vigor desde 1º de outubro de 2026, isenta de acordos de interconexão os dispositivos solares plug-in de até 1.200 W que cumpram suas condições: certificação UL, UL 1741, um dispositivo por medidor e conformidade com os códigos de obras.**
+- Com condições. Segundo a Public Act 26-127, sancionada em 4 de junho de 2026 conforme o histórico legislativo, a seção 9 vale desde 1º de outubro de 2026 e isenta os dispositivos solares plug-in que cumpram os requisitos de acordos de interconexão com a concessionária. Os códigos de obras e de incên
+- Até 1.200 W em uma tomada padrão de 120 V, um dispositivo por medidor
+- Condições da lei: certificação UL ou de laboratório equivalente, UL 1741, um recurso que impeça a injeção durante uma queda de energia, um aviso ao consumidor sobre o excedente
+- A concessionária não pode exigir aprovação, taxas nem equipamentos extras; os códigos de obras e de incêndio do estado e as normas locais continuam valendo
+- A lei não traz nenhuma disposição sobre HOA ou locadores: confira seu contrato de aluguel ou o regulamento da HOA
+- O histórico da Assembleia Geral de Connecticut registra a HB 5340 (Public Act 26-127) como sancionada pelo governador em 4 de junho de 2026; a seção sobre energia solar plug-in, a seção 9, entrou em vigor em 1º de outubro de 2026.
+- Um dispositivo que atende aos requisitos não é fixado de forma permanente, fornece até 1.200 W, foi projetado para uma tomada padrão de 120 V atrás do medidor, é certificado pela UL ou por um laboratório equivalente conforme a UL 1741 e não pode energizar o edifício durante uma queda de energia; só 
+- A lei cita a UL 1741, não a UL 3700. Reportagens divergem sobre se basta a certificação por componente, e a CT Mirror informou em 22 de outubro de 2026 que a atualização dos códigos de obras e de incêndio do estado está paralisada, sem prazo do Department of Administrative Services.
+- A lei não traz nenhuma disposição sobre HOA ou locadores e não prevê pagamento pela energia exportada; o aviso ao consumidor que ela exige diz que o excedente pode ser cobrado como consumo.
+- A energia solar plug-in é legal em Connecticut? O que a seção 9 exige
+- <strong>Segundo a seção 9 da Public Act 26-127 de Connecticut (texto lido em 22 de dezembro de 2026), um «portable solar generation device» é um dispositivo fotovoltaico que não é fixado de forma permanente a uma estrutura, tem potência máxima de 1.200 watts e foi projetado para ser ligado por uma t
+- Um dispositivo que atenda a essas condições é isento dos requisitos de acordo de interconexão definidos pela Public Utilities Regulatory Authority, desde que não mais de um desses dispositivos seja usado atrás de um medidor. A concessionária não pode exigir aprovação, cobrar taxa (exceto os encargos
+- A lei não traz nenhuma disposição sobre HOA ou locadores, então um contrato de aluguel ou o regulamento de uma HOA ainda pode limitar onde você instala um painel. Esta página é informação geral, não aconselhamento jurídico; leia a lei e consulte sua concessionária e o órgão local de obras.
+- 1º de outubro de 2026 (seção 9)
+- 1.200 W, tomada padrão de 120 V
+- A concessionária não pode exigir
+- UL ou laboratório equivalente; UL 1741
+- Valem códigos de obras, incêndio e locais
+- Aviso: pode ser cobrado como consumo
+- Já dá para comprar um kit plug-in em conformidade em Connecticut?
+- Ver o EcoFlow STREAM Ultra na Amazon
+- <strong>A lei exige certificação pela UL ou por um laboratório equivalente e a UL 1741, e não cita a UL 3700; se um kit montado com peças certificadas separadamente atende a esse texto é motivo de disputa na imprensa.</strong> A CT Mirror (22 de outubro de 2026) citou um vendedor sem fins lucrativos
+- A página de produto da EcoFlow para os EUA (lida em 22 de dezembro de 2026) lista o STREAM Ultra por US$ 1.499 (preço regular US$ 1.599), com vários pacotes marcados como esgotados, e afirma que a instalação plug-in do produto é permitida atualmente em Utah, Maryland, Connecticut e Colorado. Essa é 
+- A economia depende de quanto da produção você usa em casa. O Electric Power Monthly da EIA (tabela 5.6.A) indica um preço residencial médio em Connecticut de 25,26 centavos de dólar por kWh em outubro de 2026 (preliminar), de modo que cada 100 kWh usados em casa substituem cerca de US$ 25 em compras
+- <strong>Pronto para comparar equipamentos?</strong> Confira as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">escolhas atuais de baterias domésticas dos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs
+- O que ainda não está resolvido na energia solar plug-in de Connecticut?
+- <strong>A CT Mirror informou em 22 de outubro de 2026 que a atualização dos códigos de obras e de incêndio de Connecticut estava paralisada depois que os legisladores rejeitaram em abril as revisões propostas por causa de uma divergência sem relação com o tema (o acesso de caminhões de bombeiros às 
+- Segundo a mesma reportagem, uma porta-voz da Eversource disse que apenas dispositivos aprovados, com recursos de segurança integrados, devem ser ligados à rede elétrica, e que, pelo que ela entende, testes estão sendo realizados com órgãos de certificação. Se uma instalação específica é lícita depen
+- A energia solar plug-in é legal em Connecticut agora?
+- Segundo a Public Act 26-127, a seção 9 vale desde 1º de outubro de 2026 e isenta os dispositivos que cumpram os requisitos (até 1.200 W, certificados pela UL, um por medidor) de acordos de interconexão; os códigos de obras e de incêndio e as regras locais continuam valendo. A imprensa descreve confu
+- Um certificado UL 3700 é exigido em Connecticut?
+- A lei (texto lido em 22 de dezembro de 2026) cita a UL ou um laboratório equivalente reconhecido nacionalmente e a UL 1741, e não menciona a UL 3700. A imprensa diverge sobre se basta a certificação por componente, então confira o certificado de qualquer kit que pretenda comprar.
+- Preciso avisar minha concessionária sobre um dispositivo solar plug-in em Connecticut?
+- Segundo a seção 9, a concessionária não pode exigir aprovação, taxas nem equipamentos extras para um dispositivo que cumpra os requisitos, e ela não contém nenhuma obrigação de notificação. O dispositivo deve, porém, trazer o aviso ao consumidor sobre o excedente. Em caso de dúvida, pergunte à sua c
+- Minha HOA ou meu locador em Connecticut pode proibir energia solar de varanda?
+- A lei não traz nenhuma disposição sobre HOA ou locadores, então um contrato de aluguel ou o regulamento de uma HOA ainda pode restringi-la; confira os seus. Para ver como o Colorado trata o assunto, veja a <a href="/pt/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline
+- A lei não prevê pagamento pela energia exportada. O aviso exigido diz que o excedente é cobrado como consumo, a menos que o medidor do cliente permita net metering, e a CT Mirror informa que medidores antigos podem não registrar corretamente a energia exportada. Pergunte à sua concessionária sobre o
+- Por que a regra de solar plug-in de Connecticut faz parte de uma lei maior?
+- A Public Act 26-127, intitulada «An Act Concerning Renewable Power Generation», também determina que o regulador de energia desenvolva programas solares sucessores, cria um programa-piloto de incentivos do Connecticut Green Bank para armazenamento de energia residencial e ordena um estudo de viabili
+- [Connecticut General Assembly: situação da HB 5340, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — título, histórico e registro da sanção, lido em 22 de dezembro de 2026
+- [Public Act 26-127, texto promulgado (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — seções 9 e 10, em vigor desde 1º de outubro de 2026, lido em 22 de dezembro de 2026
+- [Governador Lamont: comunicado de 15 de julho de 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — anuncia a lei sancionada
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT, 22 de outubro de 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — situação dos códigos, disputa sobre a certificação, comentários da concessionária
+- [pv magazine USA: Hoymiles, certificação UL 3700 em nível de sistema, 17 de dezembro de 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — certificação da CSA Group informada pela empresa
+- [U.S. Energy Information Administration: Electric Power Monthly, tabela 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — preço residencial médio em Connecticut, outubro de 2026 (preliminar)
+- [EcoFlow EUA: página do produto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — preço e declaração do fabricante sobre os estados permitidos, lidos em 22 de dezembro de 2026
+- الطاقة الشمسية للشرفات في كونيتيكت: هل هي قانونية؟
+- قانون كونيتيكت Public Act 26-127 (HB 5340) يعفي الأجهزة الشمسية القابلة للتوصيل حتى 1,200 واط من اتفاقيات الربط منذ 1 أكتوبر 2026. ليست مشورة قانونية.
+- **يعفي قانون كونيتيكت Public Act 26-127 (HB 5340)، النافذ منذ 1 أكتوبر 2026، الأجهزة الشمسية القابلة للتوصيل بقدرة حتى 1,200 واط من اتفاقيات الربط بالشبكة إذا استوفت شروطه: اعتماد UL، والمعيار UL 1741، وجهازًا واحدًا لكل عداد، والامتثال لمدونات البناء.**
+- بشروط. وفقًا لقانون Public Act 26-127 الذي وُقّع في 4 يونيو 2026 بحسب السجل التشريعي، تسري المادة 9 منذ 1 أكتوبر 2026 وتعفي الأجهزة الشمسية القابلة للتوصيل المستوفية للشروط من اتفاقيات الربط مع شركة الكهرباء. وتظل مدونات البناء والحريق والقواعد المحلية سارية. ليست استشارة قانونية.
+- حتى 1,200 واط عبر مقبس قياسي بجهد 120 فولت، وجهاز واحد لكل عداد
+- شروط القانون: اعتماد UL أو مختبر معادل، والمعيار UL 1741، وميزة تمنع التغذية العكسية أثناء انقطاع التيار، وتحذير للمستهلك بشأن الكهرباء الفائضة
+- لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية؛ وتظل مدونات البناء والحريق في الولاية والأنظمة المحلية سارية
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك (HOA) أو المؤجّرين، فتحقق من عقد الإيجار أو لوائح الجمعية
+- يسجّل السجل التشريعي للجمعية العامة في كونيتيكت أن HB 5340 (Public Act 26-127) وقّعه الحاكم في 4 يونيو 2026؛ وبدأ سريان قسم الطاقة الشمسية القابلة للتوصيل فيه، وهو المادة 9، في 1 أكتوبر 2026.
+- الجهاز المؤهل غير مثبّت بصورة دائمة، وقدرته حتى 1,200 واط، ومصمَّم لمقبس قياسي بجهد 120 فولت خلف العداد، ومعتمد من UL أو مختبر معادل وفق UL 1741، ولا يستطيع تغذية المبنى أثناء انقطاع التيار؛ ويُعفى جهاز واحد فقط من هذا النوع لكل عداد.
+- يذكر القانون UL 1741 وليس UL 3700. وتختلف التقارير الصحفية حول ما إذا كان اعتماد المكوّنات كل على حدة كافيًا، وأفادت CT Mirror في 22 أكتوبر 2026 بأن تحديث مدونات البناء والحريق في الولاية متوقف دون جدول زمني من إدارة الخدمات الإدارية (DAS).
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين ولا يحدد مقابلًا للطاقة المصدَّرة؛ ويقول التحذير الذي يفرضه على المستهلك إن الكهرباء الفائضة قد تُحتسب استهلاكًا.
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في كونيتيكت؟ ما الذي تتطلبه المادة 9
+- <strong>وفقًا للمادة 9 من قانون كونيتيكت Public Act 26-127 (النص المقروء في 22 ديسمبر 2026)، فإن «portable solar generation device» هو جهاز توليد كهروضوئي غير مثبّت بصورة دائمة في هيكل، وأقصى قدرة له 1,200 واط، ومصمَّم للتوصيل عبر مقبس قياسي بجهد 120 فولت خلف عداد العميل.</strong> ويضيف القانون شروط
+- يُعفى الجهاز المستوفي لهذه الشروط من متطلبات اتفاقيات الربط التي تحددها هيئة تنظيم المرافق العامة (PURA)، بشرط ألا يُستخدم خلف العداد الواحد أكثر من جهاز واحد من هذا النوع. ولا يجوز لشركة الكهرباء اشتراط الحصول على موافقة، ولا فرض رسوم (باستثناء ما ينتج عن استخدام الجهاز نفسه)، ولا إضافة أدوات تحكم،
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين، لذلك قد يظل عقد الإيجار أو لائحة الجمعية يقيّد مكان تركيب اللوح. هذه الصفحة معلومات عامة وليست استشارة قانونية؛ اقرأ القانون واسأل شركة الكهرباء وجهة البناء المحلية.
+- سريان قسم الطاقة القابلة للتوصيل
+- 1,200 واط، مقبس قياسي 120 فولت
+- لا يجوز لشركة الكهرباء اشتراطها
+- UL أو مختبر معادل؛ UL 1741
+- تسري مدونات البناء والحريق والمحلية
+- تحذير: قد تُحتسب استهلاكًا
+- هل يمكن شراء مجموعة قابلة للتوصيل مطابقة في كونيتيكت الآن؟
+- اطّلع على EcoFlow STREAM Ultra على أمازون
+- <strong>يشترط القانون اعتماد UL أو مختبر معادل والمعيار UL 1741 ولا يذكر UL 3700؛ أما ما إذا كانت مجموعة مكوّنة من أجزاء معتمدة كل على حدة تستوفي هذه الصياغة فمحل خلاف في التغطية الصحفية.</strong> نقلت CT Mirror (22 أكتوبر 2026) عن بائع غير ربحي قوله إن اعتماد المكوّنات يغطي معظم المجموعات المعروضة 
+- تدرج صفحة منتج EcoFlow الأمريكية (قُرئت في 22 ديسمبر 2026) جهاز STREAM Ultra بسعر 1,499 دولارًا أمريكيًا (السعر المعتاد 1,599 دولارًا) مع عرض عدة حزم على أنها نفدت، وتذكر أن التركيب القابل للتوصيل لهذا المنتج مسموح حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو. هذا تصريح من الشركة المصنّعة نفسها؛ ولم
+- يعتمد التوفير على مقدار الإنتاج الذي تستخدمه في منزلك. تذكر النشرة الشهرية للكهرباء (Electric Power Monthly) الصادرة عن EIA (الجدول 5.6.A) متوسط سعر سكني في كونيتيكت قدره 25.26 سنتًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي)، وبهذا المتوسط يعوّض كل 100 كيلوواط ساعة تستخدمها في المنزل نحو 25 دولارًا من 
+- <strong>هل تريد مقارنة الأجهزة؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل اختيارات بطاريات المنزل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class
+- ما الذي ما زال غير محسوم في الطاقة الشمسية القابلة للتوصيل في كونيتيكت؟
+- <strong>أفادت CT Mirror في 22 أكتوبر 2026 بأن تحديث مدونات البناء والحريق في كونيتيكت متوقف بعد أن رفض المشرّعون في أبريل التعديلات المقترحة بسبب خلاف لا صلة له بالموضوع (وصول سيارات الإطفاء إلى الطرق)، وبأن إدارة الخدمات الإدارية (DAS) في الولاية لم تحدد جدولًا زمنيًا لتغيير المدونات.</strong> وبحس
+- وبحسب التقرير نفسه، قالت متحدثة باسم Eversource إنه ينبغي ألا يُوصل بالشبكة الكهربائية إلا الأجهزة المعتمدة المزوّدة بميزات أمان مدمجة، وإن الاختبارات، بحسب ما تفهمه، تجري مع جهات الاعتماد. وتتوقف مشروعية أي تركيب بعينه على الجهاز والمقبس والمبنى والبلدة؛ فتأكد من شركة الكهرباء وجهة البناء المحلية ق
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في كونيتيكت الآن؟
+- وفقًا لقانون Public Act 26-127، تسري المادة 9 منذ 1 أكتوبر 2026 وتعفي الأجهزة المستوفية للشروط (حتى 1,200 واط، ومعتمدة من UL، وجهاز واحد لكل عداد) من اتفاقيات الربط؛ وتظل مدونات البناء والحريق والقواعد المحلية سارية. وتصف التقارير الصحفية ارتباكًا بشأن الاعتماد والمدونات. ليست استشارة قانونية.
+- هل شهادة UL 3700 مطلوبة في كونيتيكت؟
+- يذكر القانون (النص المقروء في 22 ديسمبر 2026) UL أو مختبرًا معادلًا معترفًا به وطنيًا والمعيار UL 1741، ولا يشير إلى UL 3700. وتختلف التقارير الصحفية حول ما إذا كان اعتماد المكوّنات كل على حدة كافيًا، لذا تحقق من شهادة أي مجموعة تنوي شراءها.
+- هل يجب أن أبلغ شركة الكهرباء بجهاز شمسي قابل للتوصيل في كونيتيكت؟
+- وفقًا للمادة 9، لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية للجهاز المؤهل، ولا تتضمن المادة أي التزام بالإخطار. لكن يجب أن يحمل الجهاز تحذير المستهلك بشأن الكهرباء الفائضة. وإذا كنت في شك فاسأل شركة الكهرباء.
+- هل يمكن لجمعية الملاك أو المؤجّر في كونيتيكت حظر الطاقة الشمسية للشرفات؟
+- لا يتضمن القانون أي حكم بشأن جمعيات الملاك أو المؤجّرين، لذلك قد يظل عقد الإيجار أو لائحة الجمعية يقيّدها؛ فتحقق مما يخصك. ولمعرفة كيف تعالج كولورادو ذلك، راجع <a href="/ar/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">صفحة الطاقة الشمسية للشرفات في كولورادو</a>.
+- لا يحدد القانون مقابلًا للطاقة المصدَّرة. ويقول التحذير المفروض إن الكهرباء الفائضة تُحتسب استهلاكًا ما لم يسمح عداد العميل بالقياس الصافي، وتفيد CT Mirror بأن العدادات القديمة قد لا تسجّل الطاقة المصدَّرة بشكل صحيح. اسأل شركة الكهرباء عن عدادك.
+- لماذا تُعدّ قاعدة الطاقة الشمسية القابلة للتوصيل في كونيتيكت جزءًا من قانون أكبر؟
+- يوجّه قانون Public Act 26-127، المعنون «An Act Concerning Renewable Power Generation»، الجهة المنظِّمة للكهرباء أيضًا إلى وضع برامج شمسية لاحقة، وينشئ برنامجًا تجريبيًا للحوافز لدى Connecticut Green Bank لتخزين الطاقة المنزلي، ويأمر بدراسة جدوى برنامج حوافز للطاقة الكهروضوئية الزراعية؛ والمادة 9 هي 
+- [الجمعية العامة في كونيتيكت: حالة HB 5340، قانون Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — العنوان والسجل التشريعي وقيد التوقيع، قُرئ في 22 ديسمبر 2026
+- [Public Act 26-127، النص المقرّ (PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — المادتان 9 و10، نافذتان منذ 1 أكتوبر 2026، قُرئ في 22 ديسمبر 2026
+- [الحاكم لامونت: بيان صحفي في 15 يوليو 2026](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — يعلن القانون الموقَّع
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT، 22 أكتوبر 2026](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — وضع المدونات والخلاف حول الاعتماد وتعليقات شركة الكهرباء
+- [pv magazine USA: اعتماد UL 3700 على مستوى النظام لدى Hoymiles، 17 ديسمبر 2026](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — اعتماد من CSA Group أعلنت عنه الشركة
+- [إدارة معلومات الطاقة الأمريكية: Electric Power Monthly، الجدول 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — متوسط السعر السكني في كونيتيكت، أكتوبر 2026 (أولي)
+- [EcoFlow الولايات المتحدة: صفحة منتج STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — السعر وتصريح الشركة المصنّعة عن الولايات المسموح بها، قُرئا في 22 ديسمبر 2026
+- 코네티컷주 발코니 태양광, 합법입니까? | Prompt Bites
+- 코네티컷주 Public Act 26-127(HB 5340)은 1,200W 이하 플러그인 태양광을 2026년 10월 1일부터 계통 연계 계약 대상에서 제외합니다. 법률 자문이 아닙니다.
+- **코네티컷주 Public Act 26-127(HB 5340)은 2026년 10월 1일부터 시행 중이며, 1,200W 이하 플러그인 태양광 기기가 UL 인증, UL 1741, 계량기당 1대, 건축 규정 준수라는 조건을 충족하면 전력회사와의 계통 연계 계약 대상에서 제외한다고 규정합니다.**
+- 조건부입니다. 의회 법안 이력상 2026년 6월 4일에 서명된 Public Act 26-127에 따르면, 제9조는 2026년 10월 1일부터 적용되며 요건을 갖춘 플러그인 태양광 기기를 전력회사와의 계통 연계 계약 대상에서 제외합니다. 건축·소방 규정과 지역 규칙은 계속 적용됩니다. 법률 자문이 아닙니다.
+- 표준 120V 콘센트로 최대 1,200W, 계량기당 1대
+- 법률상 조건: UL 또는 동등한 시험기관 인증, UL 1741, 정전 시 역송전을 막는 기능, 잉여 전력에 관한 소비자 경고
+- 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없으며, 주 건축·소방 규정과 지역 조례는 계속 적용됩니다
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약을 확인하십시오
+- 코네티컷 주의회의 법안 이력에는 HB 5340(Public Act 26-127)이 2026년 6월 4일 주지사 서명으로 기록되어 있으며, 플러그인 태양광을 다루는 제9조는 2026년 10월 1일에 시행되었습니다.
+- 요건을 갖춘 기기는 구조물에 영구 고정되지 않고, 출력이 최대 1,200W이며, 계량기 안쪽의 표준 120V 콘센트에 연결하도록 설계되고, UL 또는 동등한 시험기관이 UL 1741에 따라 인증했으며, 정전 시 건물에 전력을 공급하지 않아야 합니다. 면제되는 것은 계량기당 1대뿐입니다.
+- 이 법이 명시하는 것은 UL 3700이 아니라 UL 1741입니다. 부품 단위 인증으로 충분한지에 대해서는 보도가 엇갈리며, CT Mirror는 2026년 10월 22일 주 건축·소방 규정 갱신이 멈춰 있고 주 행정서비스국(DAS)이 일정을 밝히지 않았다고 보도했습니다.
+- 이 법에는 HOA나 임대인에 관한 규정이 없고 역송 전력에 대한 대가도 정하지 않습니다. 법이 요구하는 소비자 경고는 잉여 전력이 사용량으로 청구될 수 있다고 밝힙니다.
+- 코네티컷주에서 플러그인 태양광은 합법입니까? 제9조의 요건
+- <strong>코네티컷주 Public Act 26-127 제9조(2026년 12월 22일에 읽은 조문)에 따르면, "portable solar generation device"는 구조물에 영구 고정되지 않고, 최대 출력이 1,200와트이며, 고객 계량기 안쪽의 표준 120볼트 콘센트로 연결하도록 설계된 태양광 발전 기기입니다.</strong> 이 법은 다음 조건을 덧붙입니다. 주로 고객 자신의 소비 일부를 상쇄하기 위한 기기일 것, 주 건축 규정(State Building Code), 전기 규정(NFPA 70), IEEE 1547을
+- 이 조건을 충족하는 기기는, 계량기 안쪽에서 사용하는 기기가 1대 이하인 경우에 한해, 공익사업규제당국(PURA)이 정한 계통 연계 계약 요건에서 제외됩니다. 전력회사는 승인을 요구하거나, 수수료를 부과하거나(기기 사용 자체에서 발생하는 요금은 제외), 추가 제어 장치를 설치하게 할 수 없으며, 기기로 인한 손해나 부상에 책임을 지지 않습니다. 이 법은 기기가 주 건축 규정, 소방 안전 규정, 주 화재 예방 규정, 지역 조례에서 면제되는 것은 아니라고 명시합니다. 마찬가지로 2026년 10월 1일부터 시행되는 제10조는 규정 담당자
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약이 패널 설치 위치를 제한할 수 있습니다. 이 페이지는 일반 정보이며 법률 자문이 아닙니다. 법 조문을 읽고 전력회사와 지역 건축 담당 부서에 문의하십시오.
+- 코네티컷주에서 규정에 맞는 플러그인 키트를 이미 구매할 수 있습니까?
+- Amazon에서 EcoFlow STREAM Ultra 보기
+- <strong>이 법이 요구하는 것은 UL 또는 동등한 시험기관의 인증과 UL 1741이며 UL 3700은 명시하지 않습니다. 따로 인증된 부품으로 구성한 키트가 이 문구를 충족하는지는 보도에서 다툼이 있습니다.</strong> CT Mirror(2026년 10월 22일)는 부품 단위 인증이 시판 키트 대부분을 포괄한다는 비영리 판매 단체의 주장과, 인증된 부품으로 조립한 시스템이 자동으로 인증되는 것은 아니라는 UL Solutions 임원의 발언을 전했습니다. pv magazine USA는 2026년 12월 17일, Hoymile
+- EcoFlow 미국 제품 페이지(2026년 12월 22일에 읽은 내용)는 STREAM Ultra를 1,499달러(정가 1,599달러)로 표시하며 여러 번들을 품절로 표시하고, 이 제품의 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 밝힙니다. 이는 제조사 자신의 설명이며, PromptQuorum는 법의 조건에 비추어 이 제품을 확인하지 않았습니다. 같은 페이지는 각주에서 유타주 H.B. 340의 제한 때문에 이 제품의 판매와 플러그앤플레이 설치가 유타주에서만 가능하며, 구매자가 해당 법규를 준수할 책임을 
+- 절감액은 생산한 전력 중 집에서 쓰는 양에 따라 달라집니다. 미국 에너지정보청(EIA)의 Electric Power Monthly(표 5.6.A)는 2026년 10월 코네티컷주 주거용 평균 가격을 kWh당 25.26센트(잠정치)로 제시하며, 이 평균 가격이라면 집에서 쓰는 100kWh마다 약 25달러어치의 전력 구매를 대체하는 셈입니다. 법이 요구하는 소비자 경고에 따라 잉여 전력은 크레디트로 적립되지 않고 사용량으로 청구될 수 있습니다.
+- <strong>하드웨어를 비교해 보시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 현재 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow 대 Anker 대 Z
+- 코네티컷주 플러그인 태양광에서 아직 정리되지 않은 것은 무엇입니까?
+- <strong>CT Mirror는 2026년 10월 22일, 4월에 의원들이 소방차 도로 접근을 둘러싼 무관한 쟁점 때문에 개정안을 부결한 뒤 코네티컷주 건축·소방 규정 갱신이 멈춰 있으며, 주 행정서비스국(DAS)이 규정 개정 일정을 밝히지 않았다고 보도했습니다.</strong> 같은 기사에 따르면 새 콘센트 설치나 회로 변경에는 허가와 검사가 필요하며, 규정 집행은 각 지자체의 건축 담당관과 소방 책임자가 맡습니다. 코네티컷 소방 책임자 협회(Connecticut Fire Marshals Association)의 한 대표는 CT
+- 같은 기사에 따르면 Eversource 대변인은 승인되고 안전 기능이 내장된 기기만 전력망에 연결되어야 하며 자신이 이해하기로는 인증 기관과의 시험이 진행되고 있다고 말했습니다. 특정 설치가 적법한지는 기기, 콘센트, 건물, 지자체에 따라 달라지므로 설치 전에 전력회사와 지역 건축 담당 부서에 확인하십시오. 이 페이지는 어떤 기기나 설치가 전기적으로 안전한지를 평가하지 않습니다. DAS는 CT Mirror에 모든 기기와 설치가 안전하거나 규정에 적합하다고 일괄적으로 보증할 수는 없다고 말했습니다.
+- 지금 코네티컷주에서 플러그인 태양광은 합법입니까?
+- Public Act 26-127에 따르면 제9조는 2026년 10월 1일부터 적용되며, 요건을 갖춘 기기(1,200W 이하, UL 인증, 계량기당 1대)를 계통 연계 계약 대상에서 제외합니다. 건축·소방 규정과 지역 규칙은 계속 적용됩니다. 보도는 인증과 규정을 둘러싼 혼선을 전하고 있습니다. 법률 자문이 아닙니다.
+- 코네티컷주에서는 UL 3700 인증서가 필요합니까?
+- 이 법(2026년 12월 22일에 읽은 조문)이 명시하는 것은 UL 또는 동등한 전국 공인 시험기관과 UL 1741이며, UL 3700은 언급하지 않습니다. 부품 단위 인증으로 충분한지에 대해서는 보도가 엇갈리므로, 구매하려는 키트의 인증서를 확인하십시오.
+- 코네티컷주에서 플러그인 태양광 기기를 전력회사에 신고해야 합니까?
+- 제9조에 따르면 전력회사는 요건을 갖춘 기기에 대해 승인, 수수료, 추가 장비를 요구할 수 없으며, 이 조항에는 신고 의무가 없습니다. 다만 기기에는 잉여 전력에 관한 소비자 경고가 있어야 합니다. 확실하지 않다면 전력회사에 문의하십시오.
+- 코네티컷주의 HOA나 임대인이 발코니 태양광을 금지할 수 있습니까?
+- 이 법에는 HOA나 임대인에 관한 규정이 없으므로 임대 계약서나 HOA 규약이 이를 제한할 수 있습니다. 본인의 계약서와 규약을 확인하십시오. 콜로라도주가 이 문제를 어떻게 다루는지는 <a href="/ko/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">콜로라도주 발코니 태양광 페이지</a>를 참고하십시오.
+- 이 법은 역송 전력에 대한 대가를 정하지 않습니다. 의무 경고는 고객의 계량기가 넷 미터링을 허용하지 않는 한 잉여 전력이 사용량으로 청구된다고 밝히며, CT Mirror는 오래된 계량기가 역송 전력을 제대로 기록하지 못할 수 있다고 보도했습니다. 본인의 계량기에 대해서는 전력회사에 문의하십시오.
+- 왜 코네티컷주의 플러그인 태양광 규정은 더 큰 법안의 일부입니까?
+- "An Act Concerning Renewable Power Generation"이라는 제목의 Public Act 26-127은 전력 규제 당국에 후속 태양광 프로그램 마련을 지시하고, 코네티컷 그린뱅크(Connecticut Green Bank)의 가정용 에너지저장 시범 인센티브 프로그램을 설치하며, 영농형 태양광(agrivoltaics) 인센티브 프로그램의 타당성 연구를 명합니다. 제9조가 그중 플러그인 태양광 부분입니다.
+- [코네티컷 주의회: HB 5340 진행 상황, Public Act 26-127](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5340) — 제목, 법안 이력, 서명 기록(2026년 12월 22일에 읽음)
+- [Public Act 26-127 제정 조문(PDF)](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF) — 제9조·제10조, 2026년 10월 1일 시행(2026년 12월 22일에 읽음)
+- [라몬트 주지사: 2026년 7월 15일 보도자료](https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-signs-legislation-making-renewable-energy-more-affordable-and-easier-to-access) — 서명된 법의 발표
+- [CT Mirror: Are plug-in solar panels legal? Confusion abounds in CT(2026년 10월 22일)](https://ctmirror.org/2026/10/22/plug-in-solar-legal-ct/) — 규정 현황, 인증 논란, 전력회사 발언
+- [pv magazine USA: Hoymiles 시스템 수준 UL 3700 인증(2026년 12월 17일)](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 회사가 밝힌 CSA Group 인증
+- [미국 에너지정보청: Electric Power Monthly, 표 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 코네티컷주 주거용 평균 가격, 2026년 10월(잠정치)
+- [EcoFlow 미국: STREAM Ultra 제품 페이지](https://us.ecoflow.com/products/stream-ultra) — 가격과 허용 주에 관한 제조사 설명(2026년 12월 22일에 읽음)

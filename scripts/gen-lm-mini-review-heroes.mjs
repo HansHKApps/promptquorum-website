@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Hero generator for lm-mini-review (all 9 locales). Sparse poster: localized title + 3 hand-written highlights + facts
-// (price, license, platform) taken from src/lib/power-local-llm/apps/lm-mini.ts.
+// (price, license, platform) taken from src/lib/power-local-llm/apps/lm-mini.ts (open core MIT, iOS/Android/macOS, 2026-12-22 refresh).
 import fs from 'fs'
 import path from 'path'
 import sharp from 'sharp'
@@ -19,15 +19,15 @@ const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
 const L = {
-  en: { hl: ['On-device and home-server AI', 'iPhone, iPad and Mac', 'Closed source, free download'], price: 'Price', priceV: 'Free + purchases', lic: 'License', licV: 'Closed source', plat: 'Platforms', platV: 'iOS, iPadOS, macOS', footer: 'PromptQuorum Guide' },
-  de: { hl: ['KI auf dem Gerät und am Heimserver', 'iPhone, iPad und Mac', 'Nicht quelloffen, kostenloser Download'], price: 'Preis', priceV: 'Gratis + Käufe', lic: 'Lizenz', licV: 'Closed Source', plat: 'Plattformen', platV: 'iOS, iPadOS, macOS', footer: 'PromptQuorum-Leitfaden' },
-  fr: { hl: ['IA sur l’appareil et sur serveur perso', 'iPhone, iPad et Mac', 'Code fermé, téléchargement gratuit'], price: 'Prix', priceV: 'Gratuit + achats', lic: 'Licence', licV: 'Code fermé', plat: 'Plateformes', platV: 'iOS, iPadOS, macOS', footer: 'Guide PromptQuorum' },
-  es: { hl: ['IA en el dispositivo y en tu servidor', 'iPhone, iPad y Mac', 'Código cerrado, descarga gratuita'], price: 'Precio', priceV: 'Gratis + compras', lic: 'Licencia', licV: 'Código cerrado', plat: 'Plataformas', platV: 'iOS, iPadOS, macOS', footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['端末内AIと自宅サーバーAI', 'iPhone・iPad・Mac対応', 'ソース非公開・無料DL'], price: '価格', priceV: '無料+課金', lic: 'ライセンス', licV: 'クローズドソース', plat: '対応プラットフォーム', platV: 'iOS・iPadOS・macOS', footer: 'PromptQuorumガイド' },
-  zh: { hl: ['设备端与家用服务器 AI', '支持 iPhone、iPad 和 Mac', '闭源，免费下载'], price: '价格', priceV: '免费 + 内购', lic: '许可证', licV: '闭源', plat: '支持平台', platV: 'iOS、iPadOS、macOS', footer: 'PromptQuorum 指南' },
-  pt: { hl: ['IA no aparelho e em servidor próprio', 'iPhone, iPad e Mac', 'Código fechado, download grátis'], price: 'Preço', priceV: 'Grátis + compras', lic: 'Licença', licV: 'Código fechado', plat: 'Plataformas', platV: 'iOS, iPadOS, macOS', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['ذكاء اصطناعي على الجهاز وخادمك', 'iPhone، iPad، Mac', 'مغلق المصدر وتنزيل مجاني'], price: 'السعر', priceV: 'مجاني + مشتريات', lic: 'الترخيص', licV: 'مغلق المصدر', plat: 'المنصات', platV: 'iOS، iPadOS، macOS', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['기기 내·홈 서버 AI', 'iPhone·iPad·Mac 지원', '클로즈드 소스, 무료 다운로드'], price: '가격', priceV: '무료 + 앱 내 구입', lic: '라이선스', licV: '클로즈드 소스', plat: '플랫폼', platV: 'iOS, iPadOS, macOS', footer: 'PromptQuorum 가이드' },
+  en: { hl: ['On-device and home-server AI', 'iPhone, iPad, Android and Mac', 'MIT core, free download'], price: 'Price', priceV: 'Free + purchases', lic: 'License', licV: 'MIT core, Pro closed', plat: 'Platforms', platV: 'iOS, Android, macOS', footer: 'PromptQuorum Guide' },
+  de: { hl: ['KI auf dem Gerät und am Heimserver', 'iPhone, iPad, Android und Mac', 'MIT-Kern, kostenloser Download'], price: 'Preis', priceV: 'Gratis + Käufe', lic: 'Lizenz', licV: 'MIT-Kern, Pro geschlossen', plat: 'Plattformen', platV: 'iOS, Android, macOS', footer: 'PromptQuorum-Leitfaden' },
+  fr: { hl: ['IA sur l’appareil et sur serveur perso', 'iPhone, iPad, Android et Mac', 'Noyau MIT, téléchargement gratuit'], price: 'Prix', priceV: 'Gratuit + achats', lic: 'Licence', licV: 'Noyau MIT, Pro fermé', plat: 'Plateformes', platV: 'iOS, Android, macOS', footer: 'Guide PromptQuorum' },
+  es: { hl: ['IA en el dispositivo y en tu servidor', 'iPhone, iPad, Android y Mac', 'Núcleo MIT, descarga gratuita'], price: 'Precio', priceV: 'Gratis + compras', lic: 'Licencia', licV: 'Núcleo MIT, Pro cerrado', plat: 'Plataformas', platV: 'iOS, Android, macOS', footer: 'Guía de PromptQuorum' },
+  ja: { hl: ['端末内AIと自宅サーバーAI', 'iOS・Android・Mac対応', 'MITコア・無料DL'], price: '価格', priceV: '無料+課金', lic: 'ライセンス', licV: 'MITコア、Pro非公開', plat: '対応プラットフォーム', platV: 'iOS・Android・macOS', footer: 'PromptQuorumガイド' },
+  zh: { hl: ['设备端与家用服务器 AI', '支持 iOS、Android 和 Mac', 'MIT 核心，免费下载'], price: '价格', priceV: '免费 + 内购', lic: '许可证', licV: 'MIT 核心，Pro 闭源', plat: '支持平台', platV: 'iOS、Android、macOS', footer: 'PromptQuorum 指南' },
+  pt: { hl: ['IA no aparelho e em servidor próprio', 'iPhone, iPad, Android e Mac', 'Núcleo MIT, download grátis'], price: 'Preço', priceV: 'Grátis + compras', lic: 'Licença', licV: 'Núcleo MIT, Pro fechado', plat: 'Plataformas', platV: 'iOS, Android, macOS', footer: 'Guia PromptQuorum' },
+  ar: { hl: ['ذكاء اصطناعي على الجهاز وخادمك', 'iPhone، iPad، Android، Mac', 'نواة MIT وتنزيل مجاني'], price: 'السعر', priceV: 'مجاني + مشتريات', lic: 'الترخيص', licV: 'نواة MIT وPro مغلق', plat: 'المنصات', platV: 'iOS، Android، macOS', footer: 'دليل PromptQuorum' },
+  ko: { hl: ['기기 내·홈 서버 AI', 'iOS·Android·Mac 지원', 'MIT 코어, 무료 다운로드'], price: '가격', priceV: '무료 + 앱 내 구입', lic: '라이선스', licV: 'MIT 코어, Pro 비공개', plat: '플랫폼', platV: 'iOS, Android, macOS', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0

@@ -401,6 +401,7 @@ import { app as app_labelme } from './apps/labelme'
 import { app as app_openwork } from './apps/openwork'
 import { app as app_airi } from './apps/airi'
 import { app as app_inbox_zero } from './apps/inbox-zero'
+import { app as app_inboxly } from './apps/inboxly'
 import { app as app_browser_use } from './apps/browser-use'
 import { app as app_nanobrowser } from './apps/nanobrowser'
 import { app as app_pagegrok } from './apps/pagegrok'
@@ -470,6 +471,7 @@ import { app as app_orca } from './apps/orca'
 import { app as app_valo } from './apps/valo'
 import { app as app_webbrain } from './apps/webbrain'
 import { app as app_nativemind } from './apps/nativemind'
+import { app as app_audiosmith } from './apps/audiosmith'
 import { app as app_atomic } from './apps/atomic'
 import { app as app_reactive_resume } from './apps/reactive-resume'
 import { app as app_t3_code } from './apps/t3-code'
@@ -536,6 +538,7 @@ import { app as app_vow_ask_your_files } from './apps/vow-ask-your-files'
 import { app as app_indie_ingenuity_compass } from './apps/indie-ingenuity-compass'
 import { app as app_onetrainer } from './apps/onetrainer'
 import { app as app_pr_agent } from './apps/pr-agent'
+import { app as app_openqodex } from './apps/openqodex'
 import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 
@@ -775,6 +778,7 @@ export const localAiApps: ToolRecord[] = [
   app_openwork,
   app_airi,
   app_inbox_zero,
+  app_inboxly,
   app_browser_use,
   app_nanobrowser,
   app_pagegrok,
@@ -843,6 +847,7 @@ export const localAiApps: ToolRecord[] = [
   app_valo,
   app_webbrain,
   app_nativemind,
+  app_audiosmith,
   app_atomic,
   app_reactive_resume,
   app_t3_code,
@@ -1064,6 +1069,7 @@ export const localAiApps: ToolRecord[] = [
   app_indie_ingenuity_compass,
   app_onetrainer,
   app_pr_agent,
+  app_openqodex,
   app_fabric,
   app_bolt_diy,
 ]

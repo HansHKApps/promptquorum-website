@@ -54,7 +54,7 @@ export const BALCONY_SOLAR_SLUG_TO_KEY: Record<string, string> = {
   // how-balcony-solar-became-legal-in-the-us.ts and balcony-solar-legal-us-states.ts
   'balcony-solar-battery-storage-standard-2027':  'balcony-solar-battery-storage-standard-2027',   // BSOL-26
   'eu-800w-balcony-solar-standard-2027':          'eu-800w-balcony-solar-standard-2027',           // BSOL-27
-  'balcony-solar-housing-associations-b2b-2027':  'balcony-solar-housing-associations-b2b-2027',   // BSOL-28
+  'balcony-solar-housing-associations-b2b':  'balcony-solar-housing-associations-b2b',   // BSOL-28
   'net-metering-rollback-balcony-solar-2027':     'net-metering-rollback-balcony-solar-2027',      // BSOL-29
 
   // TIER 5 — Country expansion (noindex until authorized — see published.ts)
