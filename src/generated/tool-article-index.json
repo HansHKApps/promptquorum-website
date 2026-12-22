@@ -97,6 +97,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "arden-review",
+        "title": "Arden Review: Open-Source Personal AI Assistant for Apple Silicon Macs",
+        "url": "/power-local-llm/arden-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/continue-dev-vs-cline-vs-aider-local",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-20",
-        "tier": "about"
       }
     ],
-    "totalCount": 230,
+    "totalCount": 231,
     "capped": true
   },
   "vLLM": {
@@ -15179,6 +15179,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "arden-review",
+        "title": "Arden Review: Open-Source Personal AI Assistant for Apple Silicon Macs",
+        "url": "/power-local-llm/arden-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -15224,17 +15232,9 @@
         "url": "/power-local-llm/miosub-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "note-companion-review",
-        "title": "Note Companion Review: Obsidian Plugin With Cloud Subscription or Self-Hosted Backend",
-        "url": "/power-local-llm/note-companion-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 326,
+    "totalCount": 327,
     "capped": true
   },
   "Qdrant": {
@@ -18619,6 +18619,36 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Arden": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "arden-review",
+        "title": "Arden Review: Open-Source Personal AI Assistant for Apple Silicon Macs",
+        "url": "/power-local-llm/arden-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "OpenFlowKit": {

@@ -2219,6 +2219,11 @@
     "urlSlug": "dux-review",
     "url": "/power-local-llm/dux-review"
   },
+  "arden": {
+    "cluster": "power-local-llm",
+    "urlSlug": "arden-review",
+    "url": "/power-local-llm/arden-review"
+  },
   "openflowkit": {
     "cluster": "power-local-llm",
     "urlSlug": "openflowkit-review",
