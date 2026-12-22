@@ -2174,6 +2174,11 @@
     "urlSlug": "docmost-review",
     "url": "/power-local-llm/docmost-review"
   },
+  "openflowkit": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openflowkit-review",
+    "url": "/power-local-llm/openflowkit-review"
+  },
   "kiln": {
     "cluster": "power-local-llm",
     "urlSlug": "kiln-review",

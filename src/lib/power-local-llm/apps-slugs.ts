@@ -256,6 +256,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'silverbullet': 'silverbullet',
   'netron': 'netron',
   'docmost': 'docmost',
+  'openflowkit': 'openflowkit',
   'kiln': 'kiln',
   'pygpt': 'pygpt',
   'qownnotes': 'qownnotes',
