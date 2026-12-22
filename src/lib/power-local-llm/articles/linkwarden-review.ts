@@ -753,7 +753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['phi3:mini-4k'],
     current_hardware_mentioned: ['Docker', 'PostgreSQL', 'Meilisearch'],
-    leadAnswerBlock: '**Linkwarden (versión 2.17.0, publicada el 10 de noviembre de 2026) es un gestor de marcadores con licencia AGPL-3.0 que archiva una copia de cada página que guardas y puede etiquetar enlaces con un modelo de IA que tú configuras.** Puedes alojarlo gratis tú mismo o usar la edición Cloud de pago.',
+    leadAnswerBlock: '**Linkwarden (versión 2.17.0, publicada el 10 de noviembre de 2026) es un gestor de marcadores con licencia AGPL-3.0 que archiva una copia de cada página que guardas y puede etiquetar enlaces con un modelo de IA que configuras.** Puedes alojarlo gratis tú mismo o usar la edición Cloud de pago.',
     quickAnswerTop: {
       es: {
         question: '¿Puede Linkwarden etiquetar marcadores con un modelo local de Ollama?',
