@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Notely Voice Review: Voice Notes on Your Phone and Live Translator",
     "seoTitle": "Notely Voice Review: On-Device Voice Notes for Phones",
     "intro": "Notely Voice is a voice note taker for iPhone and Android that transcribes on the device, with a live translator that uses the cloud. It exists as an open-source Android build and as a proprietary store version. This review covers both versions, prices, what stays on the phone and what to compare.",
-    "metaDescription": "Notely Voice transcribes voice notes on your phone in 100+ languages; live translation uses the cloud. GPL-3.0 F-Droid build, store version, prices, privacy.",
+    "metaDescription": "Notely Voice transcribes voice notes on your phone in 100+ languages; live translation uses the cloud. GPL-3.0 F-Droid build, store version, prices.",
     "twitterDescription": "Notely Voice review: on-device voice notes for iPhone and Android, cloud live translation. Sources checked, not hands-on tested.",
     "audience": "People who want to dictate and transcribe notes on a phone, with transcription on the device, and who want to know which parts of the app go online.",
     "readTime": "5 min read",
@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "en": {
         "question": "Does Notely Voice keep my audio on the phone?",
-        "answer": "Note taking, on-device transcription and Face to face translation stay on the phone. Cloud transcription, summaries, Conference and Conversation sessions and connected AI assistants send data online.",
+        "answer": "According to the maker, note taking, on-device transcription and Face to face translation stay on the phone. Cloud transcription, summaries, Conference and Conversation sessions and connected AI assistants send data online.",
         "bullets": [
           "The open-source build (GPL-3.0) is Android only; the store version also runs on iPhone.",
           "Free tier available; a one-time purchase costs $49.99 and subscriptions cost more.",
@@ -248,7 +248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**On-device features keep audio and text on the phone; several other features do not.** PromptQuorum did not inspect the traffic."
+          "**The maker says on-device features keep audio and text on the phone; several other features do not.** PromptQuorum did not inspect the traffic."
         ],
         "items": [
           "The privacy policy says notes are stored in a local database on the device.",
@@ -348,9 +348,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/notely-voice-review-hero-de.webp",
     "title": "Notely Voice Test: Sprachnotizen auf dem Handy und Live-Übersetzer",
-    "seoTitle": "Notely Voice Test: Sprachnotizen auf dem Gerät",
+    "seoTitle": "Notely Voice Test: Sprachnotizen direkt auf dem Gerät",
     "intro": "Notely Voice ist eine Sprachnotiz-App für iPhone und Android, die auf dem Gerät transkribiert, plus ein Live-Übersetzer, der die Cloud nutzt. Es gibt sie als Open-Source-Build für Android und als proprietäre Store-Version. Dieser Test behandelt beide Versionen, Preise, was auf dem Handy bleibt und was sich zum Vergleich lohnt.",
-    "metaDescription": "Notely Voice transkribiert Sprachnotizen auf dem Handy in 100+ Sprachen; der Live-Übersetzer nutzt die Cloud. GPL-3.0-Build, Store-Version, Preise, Datenschutz.",
+    "metaDescription": "Notely Voice transkribiert Sprachnotizen auf dem Handy in 100+ Sprachen; der Live-Übersetzer nutzt die Cloud. GPL-3.0-Build, Store-Version, Preise.",
     "twitterDescription": "Notely Voice im Test: Sprachnotizen auf dem Gerät für iPhone und Android, Live-Übersetzung per Cloud. Quellen geprüft, nicht selbst getestet.",
     "audience": "Menschen, die Notizen auf dem Handy diktieren und transkribieren wollen, mit Transkription auf dem Gerät, und wissen möchten, welche Teile der App online gehen.",
     "readTime": "5 Min. Lesezeit",
@@ -370,7 +370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "de": {
         "question": "Bleibt mein Audio mit Notely Voice auf dem Handy?",
-        "answer": "Notizen, Transkription auf dem Gerät und die Face-to-face-Übersetzung bleiben auf dem Handy. Cloud-Transkription, Zusammenfassungen, Conference- und Conversation-Sitzungen sowie verbundene KI-Assistenten senden Daten online.",
+        "answer": "Laut Hersteller bleiben Notizen, Transkription auf dem Gerät und die Face-to-face-Übersetzung auf dem Handy. Cloud-Transkription, Zusammenfassungen, Conference- und Conversation-Sitzungen sowie verbundene KI-Assistenten senden Daten online.",
         "bullets": [
           "Der Open-Source-Build (GPL-3.0) gibt es nur für Android; die Store-Version läuft auch auf dem iPhone.",
           "Es gibt eine kostenlose Stufe; ein Einmalkauf kostet 49,99 USD, Abos kosten mehr.",
@@ -580,7 +580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Funktionen auf dem Gerät halten Audio und Text auf dem Handy; mehrere andere Funktionen tun das nicht.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Laut Hersteller halten Funktionen auf dem Gerät Audio und Text auf dem Handy; mehrere andere Funktionen tun das nicht.** PromptQuorum hat den Datenverkehr nicht untersucht."
         ],
         "items": [
           "Laut Datenschutzerklärung liegen Notizen in einer lokalen Datenbank auf dem Gerät.",
@@ -680,9 +680,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/notely-voice-review-hero-es.webp",
     "title": "Reseña de Notely Voice: notas de voz en el móvil y traductor en vivo",
-    "seoTitle": "Notely Voice: notas de voz en el propio móvil",
+    "seoTitle": "Notely Voice: notas de voz transcritas en el propio móvil",
     "intro": "Notely Voice es una app de notas de voz para iPhone y Android que transcribe en el dispositivo, con un traductor en vivo que usa la nube. Existe como build de código abierto para Android y como versión propietaria de las tiendas. Esta reseña cubre ambas versiones, los precios, qué se queda en el móvil y qué comparar.",
-    "metaDescription": "Notely Voice transcribe notas de voz en tu móvil en más de 100 idiomas; la traducción en vivo usa la nube. Build GPL-3.0, versión de tienda, precios, privacidad.",
+    "metaDescription": "Notely Voice transcribe notas de voz en tu móvil en más de 100 idiomas; la traducción en vivo usa la nube. Build GPL-3.0, versión de tienda y precios.",
     "twitterDescription": "Reseña de Notely Voice: notas de voz en el dispositivo para iPhone y Android, traducción en vivo en la nube. Fuentes revisadas, sin pruebas prácticas.",
     "audience": "Personas que quieren dictar y transcribir notas en el móvil, con transcripción en el dispositivo, y saber qué partes de la app van a internet.",
     "readTime": "5 min de lectura",
@@ -702,10 +702,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "es": {
         "question": "¿Notely Voice mantiene mi audio en el móvil?",
-        "answer": "Las notas, la transcripción en el dispositivo y la traducción cara a cara se quedan en el móvil. La transcripción en la nube, los resúmenes, las sesiones Conference y Conversation y los asistentes de IA conectados envían datos a internet.",
+        "answer": "Según el fabricante, las notas, la transcripción en el dispositivo y la traducción cara a cara se quedan en el móvil. La transcripción en la nube, los resúmenes, las sesiones Conference y Conversation y los asistentes de IA conectados envían datos a internet.",
         "bullets": [
           "El build de código abierto (GPL-3.0) es solo para Android; la versión de tienda también funciona en iPhone.",
-          "Hay un nivel gratuito; una compra única cuesta 49.99 USD y las suscripciones cuestan más.",
+          "Hay un nivel gratuito; una compra única cuesta 49,99 USD y las suscripciones cuestan más.",
           "El traductor en vivo solo está en la versión propietaria de las tiendas."
         ],
         "updatedDate": "2026-12-21"
@@ -852,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Precio",
-            "Notely Voice": "Nivel gratuito; 49.99 USD una vez; suscripciones"
+            "Notely Voice": "Nivel gratuito; 49,99 USD una vez; suscripciones"
           },
           {
             "Atributo": "Empresa",
@@ -912,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Las funciones en el dispositivo mantienen el audio y el texto en el móvil; varias otras no.** PromptQuorum no inspeccionó el tráfico."
+          "**Según el fabricante, las funciones en el dispositivo mantienen el audio y el texto en el móvil; varias otras no.** PromptQuorum no inspeccionó el tráfico."
         ],
         "items": [
           "La política de privacidad dice que las notas se guardan en una base de datos local del dispositivo.",
@@ -937,7 +937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Herramienta": "Notely Voice",
             "Elígela si": "Quieres notas de voz en el móvil con traducción en vivo opcional",
-            "Precio": "Nivel gratuito; 49.99 USD una vez"
+            "Precio": "Nivel gratuito; 49,99 USD una vez"
           },
           {
             "Herramienta": "[Whisper Notes](/es/power-local-llm/whisper-notes-review)",
@@ -957,7 +957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Notely Voice es gratis?",
-            "a": "Hay un nivel gratuito con notas, importación y exportación y una hora de sesiones en vivo. Private AI y Cloud AI son de pago, y una compra única cuesta 49.99 USD."
+            "a": "Hay un nivel gratuito con notas, importación y exportación y una hora de sesiones en vivo. Private AI y Cloud AI son de pago, y una compra única cuesta 49,99 USD."
           },
           {
             "q": "¿Notely Voice es de código abierto?",
@@ -1012,9 +1012,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/notely-voice-review-hero-fr.webp",
     "title": "Test de Notely Voice : notes vocales sur le téléphone et traducteur en direct",
-    "seoTitle": "Notely Voice : notes vocales sur l’appareil",
+    "seoTitle": "Notely Voice : notes vocales transcrites sur l’appareil",
     "intro": "Notely Voice est une appli de notes vocales pour iPhone et Android qui transcrit sur l’appareil, avec un traducteur en direct qui passe par le cloud. Elle existe en build open source pour Android et en version propriétaire des stores. Ce test couvre les deux versions, les prix, ce qui reste sur le téléphone et ce qu’il faut comparer.",
-    "metaDescription": "Notely Voice transcrit vos notes vocales sur le téléphone en plus de 100 langues ; la traduction en direct passe par le cloud. Build GPL-3.0, version store, prix.",
+    "metaDescription": "Notely Voice transcrit vos notes vocales sur le téléphone en plus de 100 langues ; la traduction en direct passe par le cloud. Build GPL-3.0, prix.",
     "twitterDescription": "Test de Notely Voice : notes vocales sur l’appareil pour iPhone et Android, traduction en direct via le cloud. Sources vérifiées, pas d’essai pratique.",
     "audience": "Personnes qui veulent dicter et transcrire des notes sur téléphone, avec une transcription sur l’appareil, et savoir quelles parties de l’appli passent par Internet.",
     "readTime": "5 min de lecture",
@@ -1034,10 +1034,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "fr": {
         "question": "Notely Voice garde-t-il mon audio sur le téléphone ?",
-        "answer": "Les notes, la transcription sur l’appareil et la traduction en face à face restent sur le téléphone. La transcription cloud, les résumés, les sessions Conference et Conversation et les assistants d’IA connectés envoient des données en ligne.",
+        "answer": "Selon l’éditeur, les notes, la transcription sur l’appareil et la traduction en face à face restent sur le téléphone. La transcription cloud, les résumés, les sessions Conference et Conversation et les assistants d’IA connectés envoient des données en ligne.",
         "bullets": [
           "Le build open source (GPL-3.0) n’existe que pour Android ; la version store fonctionne aussi sur iPhone.",
-          "Une offre gratuite existe ; un achat unique coûte 49.99 USD et les abonnements coûtent plus.",
+          "Une offre gratuite existe ; un achat unique coûte 49,99 USD et les abonnements coûtent plus.",
           "Le traducteur en direct n’est que dans la version propriétaire des stores."
         ],
         "updatedDate": "2026-12-21"
@@ -1184,7 +1184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Prix",
-            "Notely Voice": "Offre gratuite ; 49.99 USD une fois ; abonnements"
+            "Notely Voice": "Offre gratuite ; 49,99 USD une fois ; abonnements"
           },
           {
             "Critère": "Entreprise",
@@ -1244,7 +1244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Les fonctions sur l’appareil gardent l’audio et le texte sur le téléphone ; plusieurs autres non.** PromptQuorum n’a pas inspecté le trafic."
+          "**Selon l’éditeur, les fonctions sur l’appareil gardent l’audio et le texte sur le téléphone ; plusieurs autres non.** PromptQuorum n’a pas inspecté le trafic."
         ],
         "items": [
           "La politique de confidentialité indique que les notes sont stockées dans une base de données locale sur l’appareil.",
@@ -1269,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Outil": "Notely Voice",
             "À choisir si": "Vous voulez des notes vocales sur téléphone avec traduction en direct facultative",
-            "Prix": "Offre gratuite ; 49.99 USD une fois"
+            "Prix": "Offre gratuite ; 49,99 USD une fois"
           },
           {
             "Outil": "[Whisper Notes](/fr/power-local-llm/whisper-notes-review)",
@@ -1289,7 +1289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Notely Voice est-il gratuit ?",
-            "a": "Une offre gratuite comprend la prise de notes, l’import, l’export et une heure de sessions en direct. Private AI et Cloud AI sont payants, et un achat unique coûte 49.99 USD."
+            "a": "Une offre gratuite comprend la prise de notes, l’import, l’export et une heure de sessions en direct. Private AI et Cloud AI sont payants, et un achat unique coûte 49,99 USD."
           },
           {
             "q": "Notely Voice est-il open source ?",
@@ -1366,7 +1366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ja": {
         "question": "Notely Voiceは音声を端末内にとどめますか？",
-        "answer": "メモ作成、端末内の文字起こし、対面翻訳は端末内で完結します。クラウドの文字起こし、要約、Conference／Conversationセッション、連携したAIアシスタントはデータをオンラインに送ります。",
+        "answer": "メーカーによると、メモ作成、端末内の文字起こし、対面翻訳は端末内で完結します。クラウドの文字起こし、要約、Conference／Conversationセッション、連携したAIアシスタントはデータをオンラインに送ります。",
         "bullets": [
           "オープンソース版（GPL-3.0）はAndroidのみで、ストア版はiPhoneでも動きます。",
           "無料プランがあり、買い切りは49.99ドル、サブスクリプションはそれ以上です。",
@@ -1576,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**端末内の機能では音声とテキストが端末に残りますが、そうでない機能もいくつかあります。** PromptQuorumは通信内容を調べていません。"
+          "**メーカーによると、端末内の機能では音声とテキストが端末に残りますが、そうでない機能もいくつかあります。** PromptQuorumは通信内容を調べていません。"
         ],
         "items": [
           "プライバシーポリシーは、メモが端末内のローカルデータベースに保存されると述べています。",
@@ -1676,9 +1676,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/notely-voice-review-hero-zh.webp",
     "title": "Notely Voice 评测：手机语音笔记与实时翻译",
-    "seoTitle": "Notely Voice 评测：在手机上转写的语音笔记",
+    "seoTitle": "Notely Voice 评测：在手机上转写的语音笔记应用",
     "intro": "Notely Voice 是面向 iPhone 和 Android 的语音笔记应用，在设备上转写，实时翻译则走云端。它有开源的 Android 版本，也有专有的应用商店版本。本文介绍两个版本、价格、哪些数据留在手机上，以及可对比的工具。",
-    "metaDescription": "Notely Voice 在手机上以 100 多种语言转写语音笔记，实时翻译使用云端。GPL-3.0 版本、商店版本、价格与隐私一文讲清。",
+    "metaDescription": "Notely Voice 在手机上以 100 多种语言转写语音笔记，实时翻译使用云端。GPL-3.0 版本、商店版本、价格与隐私一文讲清，含 Android 与 iPhone。",
     "twitterDescription": "Notely Voice 评测：iPhone 与 Android 设备端语音笔记，实时翻译走云端。已核对来源，未亲自上手测试。",
     "audience": "想在手机上口述并转写笔记、希望在设备上完成转写，并想知道应用哪些部分会联网的用户。",
     "readTime": "阅读约5分钟",
@@ -1698,7 +1698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "zh": {
         "question": "Notely Voice 会把我的音频留在手机上吗？",
-        "answer": "记笔记、设备端转写和面对面翻译都留在手机上。云端转写、摘要、Conference 与 Conversation 会话以及已连接的 AI 助手会把数据发送到网上。",
+        "answer": "厂商称，记笔记、设备端转写和面对面翻译都留在手机上。云端转写、摘要、Conference 与 Conversation 会话以及已连接的 AI 助手会把数据发送到网上。",
         "bullets": [
           "开源版本（GPL-3.0）仅限 Android；商店版本也支持 iPhone。",
           "有免费档；一次性购买为 49.99 美元，订阅价格更高。",
@@ -1908,7 +1908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**设备端功能让音频和文字留在手机上，但另有几项功能并非如此。** PromptQuorum 没有检查网络流量。"
+          "**厂商称，设备端功能让音频和文字留在手机上，但另有几项功能并非如此。** PromptQuorum 没有检查网络流量。"
         ],
         "items": [
           "隐私政策称，笔记存储在设备上的本地数据库中。",
@@ -2010,7 +2010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Análise do Notely Voice: notas de voz no celular e tradutor ao vivo",
     "seoTitle": "Notely Voice: notas de voz transcritas no celular",
     "intro": "O Notely Voice é um app de notas de voz para iPhone e Android que transcreve no dispositivo, com um tradutor ao vivo que usa a nuvem. Existe como build de código aberto para Android e como versão proprietária das lojas. Esta análise cobre as duas versões, os preços, o que fica no celular e o que comparar.",
-    "metaDescription": "O Notely Voice transcreve notas de voz no celular em mais de 100 idiomas; a tradução ao vivo usa a nuvem. Build GPL-3.0, versão das lojas, preços e privacidade.",
+    "metaDescription": "O Notely Voice transcreve notas de voz no celular em mais de 100 idiomas; a tradução ao vivo usa a nuvem. Build GPL-3.0, versão das lojas e preços.",
     "twitterDescription": "Análise do Notely Voice: notas de voz no dispositivo para iPhone e Android, tradução ao vivo na nuvem. Fontes conferidas, sem teste prático.",
     "audience": "Pessoas que querem ditar e transcrever notas no celular, com transcrição no dispositivo, e saber quais partes do app vão para a internet.",
     "readTime": "5 min de leitura",
@@ -2030,10 +2030,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "pt": {
         "question": "O Notely Voice mantém meu áudio no celular?",
-        "answer": "As notas, a transcrição no dispositivo e a tradução cara a cara ficam no celular. A transcrição na nuvem, os resumos, as sessões Conference e Conversation e os assistentes de IA conectados enviam dados para a internet.",
+        "answer": "Segundo o fabricante, as notas, a transcrição no dispositivo e a tradução cara a cara ficam no celular. A transcrição na nuvem, os resumos, as sessões Conference e Conversation e os assistentes de IA conectados enviam dados para a internet.",
         "bullets": [
           "O build de código aberto (GPL-3.0) é só para Android; a versão das lojas também roda no iPhone.",
-          "Há um nível gratuito; uma compra única custa 49.99 USD e as assinaturas custam mais.",
+          "Há um nível gratuito; uma compra única custa 49,99 USD e as assinaturas custam mais.",
           "O tradutor ao vivo existe apenas na versão proprietária das lojas."
         ],
         "updatedDate": "2026-12-21"
@@ -2180,7 +2180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Preço",
-            "Notely Voice": "Nível gratuito; 49.99 USD uma vez; assinaturas"
+            "Notely Voice": "Nível gratuito; 49,99 USD uma vez; assinaturas"
           },
           {
             "Atributo": "Empresa",
@@ -2240,7 +2240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Os recursos no dispositivo mantêm áudio e texto no celular; vários outros não.** O PromptQuorum não inspecionou o tráfego."
+          "**Segundo o fabricante, os recursos no dispositivo mantêm áudio e texto no celular; vários outros não.** O PromptQuorum não inspecionou o tráfego."
         ],
         "items": [
           "A política de privacidade diz que as notas ficam em um banco de dados local no dispositivo.",
@@ -2265,7 +2265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Ferramenta": "Notely Voice",
             "Escolha se": "Você quer notas de voz no celular com tradução ao vivo opcional",
-            "Preço": "Nível gratuito; 49.99 USD uma vez"
+            "Preço": "Nível gratuito; 49,99 USD uma vez"
           },
           {
             "Ferramenta": "[Whisper Notes](/pt/power-local-llm/whisper-notes-review)",
@@ -2285,7 +2285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "O Notely Voice é gratuito?",
-            "a": "Há um nível gratuito com notas, importação e exportação e uma hora de sessões ao vivo. Private AI e Cloud AI são pagos, e uma compra única custa 49.99 USD."
+            "a": "Há um nível gratuito com notas, importação e exportação e uma hora de sessões ao vivo. Private AI e Cloud AI são pagos, e uma compra única custa 49,99 USD."
           },
           {
             "q": "O Notely Voice é de código aberto?",
@@ -2362,7 +2362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ar": {
         "question": "هل يُبقي Notely Voice الصوت على الهاتف؟",
-        "answer": "تبقى الملاحظات والتفريغ على الجهاز والترجمة وجهًا لوجه على الهاتف. أما التفريغ السحابي والملخصات وجلسات Conference وConversation ومساعدو الذكاء الاصطناعي المتصلون فترسل بيانات عبر الإنترنت.",
+        "answer": "بحسب المطوّر، تبقى الملاحظات والتفريغ على الجهاز والترجمة وجهًا لوجه على الهاتف. أما التفريغ السحابي والملخصات وجلسات Conference وConversation ومساعدو الذكاء الاصطناعي المتصلون فترسل بيانات عبر الإنترنت.",
         "bullets": [
           "النسخة مفتوحة المصدر (GPL-3.0) لـ Android فقط، ونسخة المتاجر تعمل أيضًا على iPhone.",
           "توجد فئة مجانية؛ الشراء لمرة واحدة بسعر 49.99 دولارًا والاشتراكات أغلى.",
@@ -2572,7 +2572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**تُبقي ميزات الجهاز الصوت والنص على الهاتف، لكن عدة ميزات أخرى لا تفعل.** لم يفحص PromptQuorum حركة البيانات."
+          "**بحسب المطوّر، تُبقي ميزات الجهاز الصوت والنص على الهاتف، لكن عدة ميزات أخرى لا تفعل.** لم يفحص PromptQuorum حركة البيانات."
         ],
         "items": [
           "تقول سياسة الخصوصية إن الملاحظات تُخزَّن في قاعدة بيانات محلية على الجهاز.",
@@ -2694,7 +2694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ko": {
         "question": "Notely Voice는 오디오를 휴대폰에 남깁니까?",
-        "answer": "노트 작성, 기기 내 받아쓰기, 대면 번역은 휴대폰에 남습니다. 클라우드 받아쓰기, 요약, Conference·Conversation 세션, 연결한 AI 어시스턴트는 데이터를 온라인으로 보냅니다.",
+        "answer": "제조사에 따르면 노트 작성, 기기 내 받아쓰기, 대면 번역은 휴대폰에 남습니다. 클라우드 받아쓰기, 요약, Conference·Conversation 세션, 연결한 AI 어시스턴트는 데이터를 온라인으로 보냅니다.",
         "bullets": [
           "오픈소스 빌드(GPL-3.0)는 Android 전용이고, 스토어 버전은 iPhone에서도 동작합니다.",
           "무료 등급이 있으며 일회성 구매는 49.99달러, 구독은 그보다 비쌉니다.",
@@ -2904,7 +2904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**기기 내 기능은 오디오와 텍스트를 휴대폰에 남기지만, 그렇지 않은 기능도 여럿 있습니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**제조사에 따르면 기기 내 기능은 오디오와 텍스트를 휴대폰에 남기지만, 그렇지 않은 기능도 여럿 있습니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
         ],
         "items": [
           "개인정보 처리방침은 노트가 기기의 로컬 데이터베이스에 저장된다고 밝힙니다.",
