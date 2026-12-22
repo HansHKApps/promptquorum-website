@@ -75,9 +75,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "linkwarden-review",
-        "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
-        "url": "/power-local-llm/linkwarden-review",
+        "slug": "libredb-studio-review",
+        "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
+        "url": "/power-local-llm/libredb-studio-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
@@ -3207,6 +3207,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "libredb-studio-review",
+        "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
+        "url": "/power-local-llm/libredb-studio-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kilo-code-review",
         "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
         "url": "/power-local-llm/kilo-code-review",
@@ -3251,14 +3259,6 @@
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
         "dateModified": "2026-12-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "sourcegraph-cody-review",
-        "title": "Sourcegraph Cody Review: Now Enterprise-Only, After Spinning Off Amp",
-        "url": "/power-local-llm/sourcegraph-cody-review",
-        "dateModified": "2026-11-21",
         "tier": "mentioned"
       }
     ],
@@ -11248,7 +11248,7 @@
         "slug": "libredb-studio-review",
         "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
         "url": "/power-local-llm/libredb-studio-review",
-        "dateModified": "2026-10-23",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -15305,22 +15305,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "linkwarden-review",
-        "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
-        "url": "/power-local-llm/linkwarden-review",
+        "slug": "libredb-studio-review",
+        "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
+        "url": "/power-local-llm/libredb-studio-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "media-search-review",
-        "title": "Media Search Review: Offline AI Search for Photos, Videos and Documents on Android",
-        "url": "/power-local-llm/media-search-review",
+        "slug": "linkwarden-review",
+        "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
+        "url": "/power-local-llm/linkwarden-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 328,
+    "totalCount": 329,
     "capped": true
   },
   "Qdrant": {
@@ -19098,9 +19098,17 @@
         "url": "/power-local-llm/chat2db-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "libredb-studio-review",
+        "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
+        "url": "/power-local-llm/libredb-studio-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Pinokio": {
