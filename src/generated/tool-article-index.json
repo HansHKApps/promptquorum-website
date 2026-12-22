@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 456,
+    "totalCount": 457,
     "capped": true
   },
   "llama.cpp": {
@@ -18318,6 +18318,20 @@
         "slug": "grist-review",
         "title": "Grist Review: Open-Source Relational Spreadsheet",
         "url": "/power-local-llm/grist-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "5ire": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "5ire-review",
+        "title": "5ire Review: Desktop AI Assistant and MCP Client With a Local Knowledge Base",
+        "url": "/power-local-llm/5ire-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
