@@ -65,7 +65,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           bullets: [
             'Free on the [App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) and on [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini); a Pro tier is sold as in-app purchases.',
             'Latest version 1.11.1, released on 20 December 2026 (App Store version history, read on 22 December 2026).',
-            'The core is on [GitHub](https://github.com/slim-elephant/lm-mini) under the MIT licence; Pro features and the store builds are closed, per the maker.',
+            'The core is on [GitHub](https://github.com/slim-elephant/lm-mini) under the MIT licence; Pro features and the official store builds contain closed components, per the maker.',
           ],
           updatedDate: '2026-12',
         },
@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'who-should-use',
         },
         {
-          label: 'What We Could Not Verify',
+          label: 'What PromptQuorum Could Not Verify',
           anchor: 'who-should-not-use',
         },
         {
@@ -209,7 +209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               Platform: 'Mac',
               'Where to get it':
-                '[LM Mini Home](https://lmmini.com/download.html) or the same App Store listing (macOS 14.0 or later)',
+                '[LM Mini Home](https://lmmini.com/download.html) or App Store (macOS 14.0+)',
             },
             {
               Platform: 'Windows and Linux',
@@ -241,14 +241,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Pricing',
           content: [
             '**LM Mini is a free download with a Pro tier sold as in-app purchases: $4.99 per month, $29.99 per year or $119.99 once for lifetime access, as the [US App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) showed on 22 December 2026.**',
-            'Prices differ by storefront and can change. The lmmini.com terms (6 October 2026) say lifetime access lasts "for as long as we commercially offer and maintain" the app, and that hosted features may be modified or discontinued with reasonable notice. The next section lists what Pro covers.',
+            'Prices differ by storefront and can change. The lmmini.com terms (6 October 2026) tie lifetime access to the period in which the app is "commercially" offered and maintained, and say hosted features may be modified or discontinued with reasonable notice. The next section lists what Pro covers.',
           ],
         },
         openCore: {
           id: 'open-core',
           title: 'Free Core and Pro Features',
           content: [
-            '**The maker publishes the free core under the MIT licence on [GitHub](https://github.com/slim-elephant/lm-mini); Pro features and the official store builds are closed.** The README calls the repository "an exported snapshot" in which the Pro code is replaced by stubs, and the lmmini.com terms say the LM Mini name and logo are proprietary.',
+            '**The maker publishes the free core under the MIT licence on [GitHub](https://github.com/slim-elephant/lm-mini); Pro features and the official store builds contain closed components, per the maker.** The README calls the repository "an exported snapshot" in which the Pro code is replaced by stubs, and the lmmini.com terms say the LM Mini name and logo are proprietary.',
           ],
           columns: [
             'Area',
@@ -316,14 +316,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**LM Mini has two privacy policies with different dates, and the App Store privacy label says "Data Not Collected", as declared by the developer.**',
             'The policy linked from the App Store (neuro9.net, dated 16 August 2025) says the app does not collect, store or transmit personal data to external servers or third parties, that all processing happens between your device and your local LM Studio server, and that there are no third-party analytics or advertising services. It predates on-device models, Ollama, remote access and cloud providers.',
-            'The lmmini.com policy (dated 6 October 2026) says chats stay local by default and that ordinary chat goes to the backend you configure, not to an LM Mini server. It says the relay forwards encrypted packets and does not store chats, and that iCloud sync and an encrypted backup with your own passphrase are optional. It also says the store apps may connect to Google Firebase, with an anonymous account ID and Firebase Analytics events such as app opens, platform, paywall views and first purchase, "not chat text or prompts", and that builds compiled from source ship without Firebase configuration.',
+            'The lmmini.com policy (dated 6 October 2026) says chats stay local by default and that ordinary chat goes to the backend you configure, not to an LM Mini server. It says the relay forwards encrypted packets and does not store chats, and that iCloud sync and an encrypted backup with your own passphrase are optional. It also says the store apps may connect to Google Firebase, with an account ID the policy calls anonymous and Firebase Analytics events such as app opens, platform, paywall views and first purchase, "not chat text or prompts", and that builds compiled from source ship without Firebase configuration.',
             'Google Play\'s Data safety section, as provided by the developer, says no data is collected or shared with third parties.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'The core source code is public, but the Pro features and the store builds are closed, and PromptQuorum has not inspected network traffic. The lmmini.com policy lists Firebase Analytics while the App Store label says "Data Not Collected"; this review cannot say how the two fit together. Anyone using cloud providers, remote access or backups should confirm in the app which data leaves the device.',
+                'The core source code is public, but, per the maker, the Pro features and the official store builds contain closed components, and PromptQuorum has not inspected network traffic. The lmmini.com policy lists Firebase Analytics while the App Store label says "Data Not Collected"; this review cannot say how the two fit together. Anyone using cloud providers, remote access or backups should confirm in the app which data leaves the device.',
             },
           ],
         },
@@ -339,12 +339,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
-          title: 'What We Could Not Verify',
+          title: 'What PromptQuorum Could Not Verify',
           items: [
             '**Hands-on behavior.** This review did not time answers, test offline use or measure battery and storage.',
             '**Which build gates which feature.** PromptQuorum did not check which Pro features the store apps lock. The sources also give different counts of free starter models: the GitHub README says six, the lmmini.com docs, download and open-source pages say four, and its getting-started page says six.',
             '**Remote relay and analytics.** The lmmini.com policy describes an encrypted relay and Firebase Analytics without chat text. PromptQuorum did not test the routing or the encryption, and the App Store label says "Data Not Collected".',
-            '**Setup friction and paywall complaints.** App Store reviews describe problems: iOS never asked for local network access (9 March 2026); a desktop companion app is required, which the developer calls not true (15 July 2026); the app is full of subscription prompts, to which the developer replies that LM Studio chat is free (10 August 2026). Google Play reviews say local models are paywalled, which the developer disputes (6 October 2026), and that Pro is overpriced (4 November 2026).',
+            '**Setup friction and paywall complaints.** App Store reviews describe problems: iOS never asked for local network access (9 March 2026); a desktop companion app is required, which the developer calls not true (15 July 2026); the app is full of subscription prompts, to which the developer replies that LM Studio chat is free (10 August 2026). A Google Play review says local models are paywalled, which the developer disputes (6 October 2026); another review says Pro is overpriced (4 November 2026).',
             '**The Mac build.** The App Store listing covers iPhone, iPad and Mac, while lmmini.com names LM Mini Home as the main Mac download; PromptQuorum did not compare the two.',
             '**Languages.** The App Store lists English only, the README names English, German, Spanish, French, Russian and Chinese, and version 1.11.1 added Danish and Esperanto.',
             '**Lifetime access.** The terms tie it to the period the maker commercially offers and maintains the app.',
@@ -436,7 +436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'Verdict',
           content:
-            'LM Mini is a feature-rich chat client for iPhone, iPad, Android and Mac that treats "local" as a spectrum: models on the phone, models on your own computer, a remote route to it and optional cloud APIs. The App Store version history shows 25 releases from 8 September to 20 December 2026. In its favour, per the sources, are a public MIT core and a documented Free and Pro split. Its limits are closed Pro features and store builds, an App Store privacy policy that dates from August 2025, a Firebase Analytics statement next to a "Data Not Collected" label, and reviews that report setup and paywall friction. It suits readers who already run LM Studio, Ollama or Jan AI; anyone who wants a fully open-source on-device app should compare [Private Mind](/power-local-llm/private-mind-review) or [PocketPal AI](/power-local-llm/pocketpal-ai-review), and anyone who wants LM Studio\'s own mobile app should read the [Locally AI review](/power-local-llm/locally-ai-review).',
+            'LM Mini is a feature-rich chat client for iPhone, iPad, Android and Mac that treats "local" as a spectrum: models on the phone, models on your own computer, a remote route to it and optional cloud APIs. The App Store version history lists the latest 25 releases, 8 September to 20 December 2026. In its favour, per the sources, are a public MIT core and a documented Free and Pro split. Its limits are closed components in the Pro features and store builds, an App Store privacy policy that dates from August 2025, a Firebase Analytics statement next to a "Data Not Collected" label, and reviews that report setup and paywall friction. It suits readers who already run LM Studio, Ollama or Jan AI; anyone who wants a fully open-source on-device app should compare [Private Mind](/power-local-llm/private-mind-review) or [PocketPal AI](/power-local-llm/pocketpal-ai-review), and anyone who wants LM Studio\'s own mobile app should read the [Locally AI review](/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
@@ -592,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           bullets: [
             'Kostenlos im [App Store](https://apps.apple.com/de/app/lm-mini/id6751125309) und bei [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=de); eine Pro-Stufe wird als In-App-Kauf angeboten.',
             'Neueste Version 1.11.1, veröffentlicht am 20. Dezember 2026 (Versionsverlauf im App Store, gelesen am 22. Dezember 2026).',
-            'Der Kern liegt auf [GitHub](https://github.com/slim-elephant/lm-mini) unter der MIT-Lizenz; Pro-Funktionen und die Store-Builds sind laut Entwickler geschlossen.',
+            'Der Kern liegt auf [GitHub](https://github.com/slim-elephant/lm-mini) unter der MIT-Lizenz; Pro-Funktionen und die offiziellen Store-Builds enthalten laut Entwickler geschlossene Komponenten.',
           ],
           updatedDate: '2026-12',
         },
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'who-should-use',
         },
         {
-          label: 'Was wir nicht überprüfen konnten',
+          label: 'Was PromptQuorum nicht überprüfen konnte',
           anchor: 'who-should-not-use',
         },
         {
@@ -722,7 +722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               Plattform: 'iPhone und iPad',
               Bezugsquelle:
-                '[App Store](https://apps.apple.com/de/app/lm-mini/id6751125309) (kostenloser Download, iOS oder iPadOS 16.0 und neuer)',
+                '[App Store](https://apps.apple.com/de/app/lm-mini/id6751125309) (kostenlos, iOS oder iPadOS 16.0 und neuer)',
             },
             {
               Plattform: 'Apple Watch',
@@ -736,11 +736,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               Plattform: 'Mac',
               Bezugsquelle:
-                '[LM Mini Home](https://lmmini.com/download.html) oder derselbe App-Store-Eintrag (macOS 14.0 und neuer)',
+                '[LM Mini Home](https://lmmini.com/download.html) oder App Store (macOS 14.0 und neuer)',
             },
             {
               Plattform: 'Windows und Linux',
-              Bezugsquelle: 'Connect-Begleitprogramm nur für den Fernzugriff, laut lmmini.com',
+              Bezugsquelle: 'Connect nur für Fernzugriff, laut lmmini.com',
             },
             {
               Plattform: 'Quellcode',
@@ -775,7 +775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'open-core',
           title: 'Kostenloser Kern und Pro-Funktionen',
           content: [
-            '**Der Entwickler veröffentlicht den kostenlosen Kern unter der MIT-Lizenz auf [GitHub](https://github.com/slim-elephant/lm-mini); Pro-Funktionen und die offiziellen Store-Builds sind geschlossen.** Das README nennt das Repository einen „exported snapshot“, in dem der Pro-Code durch Platzhalter ersetzt ist, und laut den Nutzungsbedingungen auf lmmini.com sind Name und Logo von LM Mini proprietär.',
+            '**Der Entwickler veröffentlicht den kostenlosen Kern unter der MIT-Lizenz auf [GitHub](https://github.com/slim-elephant/lm-mini); Pro-Funktionen und die offiziellen Store-Builds enthalten geschlossene Komponenten.** Das README nennt das Repository einen „exported snapshot“, in dem der Pro-Code durch Platzhalter ersetzt ist, und laut den Nutzungsbedingungen auf lmmini.com sind Name und Logo von LM Mini proprietär.',
           ],
           columns: [
             'Bereich',
@@ -843,14 +843,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**LM Mini hat zwei Datenschutzerklärungen mit unterschiedlichem Datum, und das Datenschutzlabel im App Store lautet „Daten werden nicht erfasst“, wie vom Entwickler angegeben.**',
             'Die vom App Store verlinkte Erklärung (neuro9.net, datiert vom 16. August 2025) sagt, die App erhebe, speichere oder übertrage keine personenbezogenen Daten an externe Server oder Dritte, die gesamte Verarbeitung finde zwischen Ihrem Gerät und Ihrem lokalen LM-Studio-Server statt, und es gebe keine Analyse- oder Werbedienste von Dritten. Sie stammt aus der Zeit vor Modellen auf dem Gerät, Ollama, Fernzugriff und Cloud-Anbietern.',
-            'Die Erklärung auf lmmini.com (datiert vom 6. Oktober 2026) sagt, Chats blieben standardmäßig lokal, und normale Chats gingen an das von Ihnen eingerichtete Backend, nicht an einen LM-Mini-Server. Das Relay leite verschlüsselte Pakete weiter und speichere keine Chats, und iCloud-Sync sowie ein verschlüsseltes Backup mit eigener Passphrase seien optional. Außerdem könnten sich die Store-Apps mit Google Firebase verbinden, mit einer anonymen Konto-ID und Firebase-Analytics-Ereignissen wie App-Starts, Plattform, Paywall-Aufrufen und Erstkauf, „nicht Chattext oder Prompts“ (sinngemäß); aus dem Quelltext selbst gebaute Versionen enthielten keine Firebase-Konfiguration.',
+            'Die Erklärung auf lmmini.com (datiert vom 6. Oktober 2026) sagt, Chats blieben standardmäßig lokal, und normale Chats gingen an das von Ihnen eingerichtete Backend, nicht an einen LM-Mini-Server. Das Relay leite verschlüsselte Pakete weiter und speichere keine Chats, und iCloud-Sync sowie ein verschlüsseltes Backup mit eigener Passphrase seien optional. Außerdem könnten sich die Store-Apps mit Google Firebase verbinden, mit einer Konto-ID, die die Erklärung als anonym bezeichnet und Firebase-Analytics-Ereignissen wie App-Starts, Plattform, Paywall-Aufrufen und Erstkauf, „nicht Chattext oder Prompts“ (sinngemäß); aus dem Quelltext selbst gebaute Versionen enthielten keine Firebase-Konfiguration.',
             'Der Abschnitt „Datensicherheit“ bei Google Play sagt laut Entwicklerangabe, es würden keine Daten erhoben oder an Dritte weitergegeben.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'Der Kern-Quellcode ist öffentlich, die Pro-Funktionen und die Store-Builds aber sind geschlossen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die Erklärung auf lmmini.com nennt Firebase Analytics, während das App-Store-Label „Daten werden nicht erfasst“ lautet; wie beides zusammenpasst, kann diese Rezension nicht sagen. Wer Cloud-Anbieter, Fernzugriff oder Backups nutzt, sollte in der App prüfen, welche Daten das Gerät verlassen.',
+                'Der Kern-Quellcode ist öffentlich, die Pro-Funktionen und die offiziellen Store-Builds enthalten laut Entwickler aber geschlossene Komponenten, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die Erklärung auf lmmini.com nennt Firebase Analytics, während das App-Store-Label „Daten werden nicht erfasst“ lautet; wie beides zusammenpasst, kann diese Rezension nicht sagen. Wer Cloud-Anbieter, Fernzugriff oder Backups nutzt, sollte in der App prüfen, welche Daten das Gerät verlassen.',
             },
           ],
         },
@@ -866,12 +866,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
-          title: 'Was wir nicht überprüfen konnten',
+          title: 'Was PromptQuorum nicht überprüfen konnte',
           items: [
             '**Praktisches Verhalten.** Diese Rezension hat weder Antwortzeiten gemessen noch die Offline-Nutzung getestet oder Akku- und Speicherverbrauch ermittelt.',
             '**Welche Version welche Funktion sperrt.** PromptQuorum hat nicht geprüft, welche Pro-Funktionen die Store-Apps sperren. Die Quellen nennen außerdem unterschiedlich viele kostenlose Startmodelle: Das GitHub-README sagt sechs, die Seiten Docs, Download und Open Source auf lmmini.com sagen vier, und die Seite „Getting started“ sagt sechs.',
             '**Fernzugriffs-Relay und Analysen.** Die Erklärung auf lmmini.com beschreibt ein verschlüsseltes Relay und Firebase Analytics ohne Chattext. PromptQuorum hat weder die Leitung noch die Verschlüsselung getestet, und das App-Store-Label lautet „Daten werden nicht erfasst“.',
-            '**Einrichtungshürden und Kritik an der Bezahlschranke.** App-Store-Bewertungen schildern Probleme: iOS habe nie nach dem Zugriff auf das lokale Netzwerk gefragt (9. März 2026); eine Desktop-Begleit-App sei nötig, was der Entwickler als unwahr zurückweist (15. Juli 2026); die App sei voller Abo-Hinweise, worauf der Entwickler antwortet, der Chat mit LM Studio sei kostenlos (10. August 2026). Rezensionen bei Google Play sagen, lokale Modelle stünden hinter einer Bezahlschranke, was der Entwickler bestreitet (6. Oktober 2026), und Pro sei zu teuer (4. November 2026).',
+            '**Einrichtungshürden und Kritik an der Bezahlschranke.** App-Store-Bewertungen schildern Probleme: iOS habe nie nach dem Zugriff auf das lokale Netzwerk gefragt (9. März 2026); eine Desktop-Begleit-App sei nötig, was der Entwickler als unwahr zurückweist (15. Juli 2026); die App sei voller Abo-Hinweise, worauf der Entwickler antwortet, der Chat mit LM Studio sei kostenlos (10. August 2026). Eine Rezension bei Google Play sagt, lokale Modelle stünden hinter einer Bezahlschranke, was der Entwickler bestreitet (6. Oktober 2026); eine andere sagt, Pro sei zu teuer (4. November 2026).',
             '**Der Mac-Build.** Der App-Store-Eintrag deckt iPhone, iPad und Mac ab, während lmmini.com LM Mini Home als Haupt-Download für den Mac nennt; PromptQuorum hat beide nicht verglichen.',
             '**Sprachen.** Der App Store nennt nur Englisch, das README nennt Englisch, Deutsch, Spanisch, Französisch, Russisch und Chinesisch, und Version 1.11.1 ergänzte Dänisch und Esperanto.',
             '**Lebenslanger Zugriff.** Die Nutzungsbedingungen knüpfen ihn an die Zeit, in der der Entwickler die App kommerziell anbietet und pflegt.',
@@ -963,7 +963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'Fazit',
           content:
-            'LM Mini ist ein funktionsreicher Chat-Client für iPhone, iPad, Android und Mac, der „lokal“ als Spektrum versteht: Modelle auf dem Telefon, Modelle auf dem eigenen Computer, ein Fernzugriff darauf und optionale Cloud-APIs. Der Versionsverlauf im App Store zeigt 25 Versionen vom 8. September bis zum 20. Dezember 2026. Für die App sprechen laut den Quellen ein öffentlicher MIT-Kern und eine dokumentierte Trennung von Free und Pro. Grenzen sind geschlossene Pro-Funktionen und Store-Builds, eine vom App Store verlinkte Datenschutzerklärung vom August 2025, eine Firebase-Analytics-Angabe neben dem Label „Daten werden nicht erfasst“ und Rezensionen, die Einrichtungs- und Bezahlschranken-Probleme melden. Sie eignet sich für Leser, die bereits LM Studio, Ollama oder Jan AI betreiben; wer eine vollständig quelloffene App auf dem Gerät sucht, sollte [Private Mind](/de/power-local-llm/private-mind-review) oder [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen, und wer die eigene mobile App von LM Studio möchte, liest die [Rezension zu Locally AI](/de/power-local-llm/locally-ai-review).',
+            'LM Mini ist ein funktionsreicher Chat-Client für iPhone, iPad, Android und Mac, der „lokal“ als Spektrum versteht: Modelle auf dem Telefon, Modelle auf dem eigenen Computer, ein Fernzugriff darauf und optionale Cloud-APIs. Der Versionsverlauf im App Store listet die letzten 25 Versionen, 8. September bis 20. Dezember 2026. Für die App sprechen laut den Quellen ein öffentlicher MIT-Kern und eine dokumentierte Trennung von Free und Pro. Grenzen sind geschlossene Komponenten in den Pro-Funktionen und Store-Builds, eine vom App Store verlinkte Datenschutzerklärung vom August 2025, eine Firebase-Analytics-Angabe neben dem Label „Daten werden nicht erfasst“ und Rezensionen, die Einrichtungs- und Bezahlschranken-Probleme melden. Sie eignet sich für Leser, die bereits LM Studio, Ollama oder Jan AI betreiben; wer eine vollständig quelloffene App auf dem Gerät sucht, sollte [Private Mind](/de/power-local-llm/private-mind-review) oder [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen, und wer die eigene mobile App von LM Studio möchte, liest die [Rezension zu Locally AI](/de/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
@@ -1050,7 +1050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           bullets: [
             'Gratis en la [App Store](https://apps.apple.com/es/app/lm-mini/id6751125309) y en [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=es); un nivel Pro se vende como compras dentro de la app.',
             'Última versión 1.11.1, publicada el 20 de diciembre de 2026 (historial de versiones de la App Store, leído el 22 de diciembre de 2026).',
-            'El núcleo está en [GitHub](https://github.com/slim-elephant/lm-mini) con licencia MIT; las funciones Pro y las versiones de las tiendas son cerradas, según el desarrollador.',
+            'El núcleo está en [GitHub](https://github.com/slim-elephant/lm-mini) con licencia MIT; las funciones Pro y las versiones oficiales de las tiendas contienen componentes cerrados, según el desarrollador.',
           ],
           updatedDate: '2026-12',
         },
@@ -1093,7 +1093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'who-should-use',
         },
         {
-          label: 'Lo que no pudimos verificar',
+          label: 'Lo que PromptQuorum no pudo verificar',
           anchor: 'who-should-not-use',
         },
         {
@@ -1194,11 +1194,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               Plataforma: 'Mac',
               'Dónde obtenerla':
-                '[LM Mini Home](https://lmmini.com/download.html) o la misma ficha de la App Store (macOS 14.0 o posterior)',
+                '[LM Mini Home](https://lmmini.com/download.html) o App Store (macOS 14.0 o posterior)',
             },
             {
               Plataforma: 'Windows y Linux',
-              'Dónde obtenerla': 'Complemento Connect solo para acceso remoto, según lmmini.com',
+              'Dónde obtenerla': 'Connect solo para acceso remoto, según lmmini.com',
             },
             {
               Plataforma: 'Código fuente',
@@ -1233,7 +1233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'open-core',
           title: 'Núcleo gratuito y funciones Pro',
           content: [
-            '**El desarrollador publica el núcleo gratuito con licencia MIT en [GitHub](https://github.com/slim-elephant/lm-mini); las funciones Pro y las versiones oficiales de las tiendas son cerradas.** El README llama al repositorio un «exported snapshot» en el que el código Pro se sustituye por marcadores, y según las condiciones de lmmini.com el nombre y el logotipo de LM Mini son propietarios.',
+            '**El desarrollador publica el núcleo gratuito con licencia MIT en [GitHub](https://github.com/slim-elephant/lm-mini); las funciones Pro y las versiones oficiales de las tiendas contienen componentes cerrados.** El README llama al repositorio un «exported snapshot» en el que el código Pro se sustituye por marcadores, y según las condiciones de lmmini.com el nombre y el logotipo de LM Mini son propietarios.',
           ],
           columns: [
             'Área',
@@ -1301,14 +1301,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**LM Mini tiene dos políticas de privacidad con fechas distintas, y la etiqueta de privacidad de la App Store dice «Datos no recopilados», según declara el desarrollador.**',
             'La política enlazada desde la App Store (neuro9.net, con fecha del 16 de agosto de 2025) dice que la app no recopila, almacena ni transmite datos personales a servidores externos ni a terceros, que todo el procesamiento ocurre entre tu dispositivo y tu servidor local de LM Studio, y que no hay servicios de analítica ni de publicidad de terceros. Es anterior a los modelos en el dispositivo, Ollama, el acceso remoto y los proveedores en la nube.',
-            'La política de lmmini.com (con fecha del 6 de octubre de 2026) dice que los chats se quedan en local por defecto y que el chat normal va al backend que configuras, no a un servidor de LM Mini. Dice que el relé reenvía paquetes cifrados y no guarda chats, y que la sincronización con iCloud y una copia cifrada con tu propia frase de contraseña son opcionales. También dice que las apps de las tiendas pueden conectarse a Google Firebase, con un ID de cuenta anónimo y eventos de Firebase Analytics como aperturas de la app, plataforma, vistas del muro de pago y primera compra, «no el texto de los chats ni los prompts» (en sentido aproximado), y que las versiones compiladas desde el código fuente se entregan sin configuración de Firebase.',
+            'La política de lmmini.com (con fecha del 6 de octubre de 2026) dice que los chats se quedan en local por defecto y que el chat normal va al backend que configuras, no a un servidor de LM Mini. Dice que el relé reenvía paquetes cifrados y no guarda chats, y que la sincronización con iCloud y una copia cifrada con tu propia frase de contraseña son opcionales. También dice que las apps de las tiendas pueden conectarse a Google Firebase, con un ID de cuenta que la política califica de anónimo y eventos de Firebase Analytics como aperturas de la app, plataforma, vistas del muro de pago y primera compra, «no el texto de los chats ni los prompts» (en sentido aproximado), y que las versiones compiladas desde el código fuente se entregan sin configuración de Firebase.',
             'La sección «Seguridad de los datos» de Google Play dice, según declara el desarrollador, que no se recopilan datos ni se comparten con terceros.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'El código fuente del núcleo es público, pero las funciones Pro y las versiones de las tiendas son cerradas, y PromptQuorum no ha inspeccionado el tráfico de red. La política de lmmini.com cita Firebase Analytics mientras que la etiqueta de la App Store dice «Datos no recopilados»; esta reseña no puede decir cómo encajan ambas cosas. Quien use proveedores en la nube, acceso remoto o copias de seguridad debería comprobar en la app qué datos salen del dispositivo.',
+                'El código fuente del núcleo es público, pero, según el desarrollador, las funciones Pro y las versiones oficiales de las tiendas contienen componentes cerrados, y PromptQuorum no ha inspeccionado el tráfico de red. La política de lmmini.com cita Firebase Analytics mientras que la etiqueta de la App Store dice «Datos no recopilados»; esta reseña no puede decir cómo encajan ambas cosas. Quien use proveedores en la nube, acceso remoto o copias de seguridad debería comprobar en la app qué datos salen del dispositivo.',
             },
           ],
         },
@@ -1324,12 +1324,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
-          title: 'Lo que no pudimos verificar',
+          title: 'Lo que PromptQuorum no pudo verificar',
           items: [
             '**Comportamiento en uso real.** Esta reseña no midió tiempos de respuesta, no probó el uso sin conexión ni midió batería y almacenamiento.',
             '**Qué versión bloquea qué función.** PromptQuorum no comprobó qué funciones Pro bloquean las apps de las tiendas. Además, las fuentes dan cifras distintas de modelos iniciales gratuitos: el README de GitHub dice seis, las páginas de documentación, descarga y código abierto de lmmini.com dicen cuatro, y su página «Getting started» dice seis.',
             '**Relé remoto y analítica.** La política de lmmini.com describe un relé cifrado y Firebase Analytics sin texto de chat. PromptQuorum no probó el enrutamiento ni el cifrado, y la etiqueta de la App Store dice «Datos no recopilados».',
-            '**Problemas de configuración y quejas sobre el muro de pago.** Reseñas de la App Store describen problemas: iOS nunca pidió acceso a la red local (9 de marzo de 2026); hace falta una app de escritorio complementaria, lo que el desarrollador califica de falso (15 de julio de 2026); la app está llena de avisos de suscripción, a lo que el desarrollador responde que el chat con LM Studio es gratuito (10 de agosto de 2026). Reseñas de Google Play dicen que los modelos locales están tras un muro de pago, algo que el desarrollador discute (6 de octubre de 2026), y que Pro es caro (4 de noviembre de 2026).',
+            '**Problemas de configuración y quejas sobre el muro de pago.** Reseñas de la App Store describen problemas: iOS nunca pidió acceso a la red local (9 de marzo de 2026); hace falta una app de escritorio complementaria, lo que el desarrollador califica de falso (15 de julio de 2026); la app está llena de avisos de suscripción, a lo que el desarrollador responde que el chat con LM Studio es gratuito (10 de agosto de 2026). Una reseña de Google Play dice que los modelos locales están tras un muro de pago, algo que el desarrollador discute (6 de octubre de 2026); otra dice que Pro es caro (4 de noviembre de 2026).',
             '**La versión para Mac.** La ficha de la App Store cubre iPhone, iPad y Mac, mientras que lmmini.com señala LM Mini Home como la descarga principal para Mac; PromptQuorum no comparó ambas.',
             '**Idiomas.** La App Store indica solo inglés, el README nombra inglés, alemán, español, francés, ruso y chino, y la versión 1.11.1 añadió danés y esperanto.',
             '**Acceso de por vida.** Las condiciones lo vinculan al periodo en que el desarrollador ofrece y mantiene la app comercialmente.',
@@ -1421,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'Veredicto',
           content:
-            'LM Mini es un cliente de chat con muchas funciones para iPhone, iPad, Android y Mac que trata lo «local» como un espectro: modelos en el teléfono, modelos en tu propio ordenador, una ruta remota hacia él y APIs en la nube opcionales. El historial de versiones de la App Store muestra 25 versiones entre el 8 de septiembre y el 20 de diciembre de 2026. A su favor, según las fuentes, hay un núcleo MIT público y una separación documentada entre Free y Pro. Sus límites son las funciones Pro y las versiones de las tiendas cerradas, una política de privacidad enlazada desde la App Store que data de agosto de 2025, una mención de Firebase Analytics junto a una etiqueta «Datos no recopilados» y reseñas que informan de problemas de configuración y del muro de pago. Encaja con quien ya usa LM Studio, Ollama o Jan AI; quien quiera una app totalmente de código abierto en el dispositivo debería comparar [Private Mind](/es/power-local-llm/private-mind-review) o [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), y quien quiera la app móvil propia de LM Studio puede leer la [reseña de Locally AI](/es/power-local-llm/locally-ai-review).',
+            'LM Mini es un cliente de chat con muchas funciones para iPhone, iPad, Android y Mac que trata lo «local» como un espectro: modelos en el teléfono, modelos en tu propio ordenador, una ruta remota hacia él y APIs en la nube opcionales. El historial de versiones de la App Store enumera las últimas 25 versiones, del 8 de septiembre al 20 de diciembre de 2026. A su favor, según las fuentes, hay un núcleo MIT público y una separación documentada entre Free y Pro. Sus límites son los componentes cerrados de las funciones Pro y de las versiones de las tiendas, una política de privacidad enlazada desde la App Store que data de agosto de 2025, una mención de Firebase Analytics junto a una etiqueta «Datos no recopilados» y reseñas que informan de problemas de configuración y del muro de pago. Encaja con quien ya usa LM Studio, Ollama o Jan AI; quien quiera una app totalmente de código abierto en el dispositivo debería comparar [Private Mind](/es/power-local-llm/private-mind-review) o [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), y quien quiera la app móvil propia de LM Studio puede leer la [reseña de Locally AI](/es/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
@@ -1465,22 +1465,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       theme: 'Mobile & Edge LLMs',
       heroImage: '/images/lm-mini-review-hero-fr.webp',
       title:
-        'Test de LM Mini : appli de chat pour iPhone avec IA sur l’appareil et sur votre serveur',
-      seoTitle: 'Test de LM Mini : IA sur l’appareil et serveur perso',
+        'Avis sur LM Mini : appli de chat pour iPhone avec IA sur l’appareil et sur votre serveur',
+      seoTitle: 'Avis sur LM Mini : IA sur l’appareil et serveur perso',
       intro:
-        'LM Mini est une appli de chat gratuite pour iPhone, iPad, Android et Mac du développeur Sultan Haider. Selon sa fiche App Store, elle peut exécuter des modèles sur l’appareil, se connecter à LM Studio, Ollama, Jan AI ou oMLX sur votre propre ordinateur, ou atteindre cet ordinateur à distance. Son éditeur publie le noyau sous licence MIT et garde les fonctions Pro fermées. La version 1.11.1 est sortie le 20 décembre 2026. Ce test reprend les fiches des boutiques, le site web et le dépôt GitHub du développeur ainsi que ses deux politiques de confidentialité, lus le 22 décembre 2026.',
+        'LM Mini est une appli de chat gratuite pour iPhone, iPad, Android et Mac du développeur Sultan Haider. Selon sa fiche App Store, elle peut exécuter des modèles sur l’appareil, se connecter à LM Studio, Ollama, Jan AI ou oMLX sur votre propre ordinateur, ou atteindre cet ordinateur à distance. Son éditeur publie le noyau sous licence MIT et garde les fonctions Pro fermées. La version 1.11.1 est sortie le 20 décembre 2026. Cet avis reprend les fiches des boutiques, le site web et le dépôt GitHub du développeur ainsi que ses deux politiques de confidentialité, lus le 22 décembre 2026.',
       metaDescription:
-        'Test de LM Mini : appli de chat pour iPhone, iPad, Android et Mac, modèles sur l’appareil et LM Studio ou Ollama. Noyau MIT, niveau Pro, confidentialité.',
+        'Avis sur LM Mini : appli de chat pour iPhone, iPad, Android et Mac, modèles sur l’appareil et LM Studio ou Ollama. Noyau MIT, niveau Pro, confidentialité.',
       twitterDescription:
-        'Test de LM Mini : une appli de chat qui associe modèles sur l’appareil, votre propre serveur LM Studio ou Ollama et API cloud facultatives. Noyau sous licence MIT selon son éditeur, fonctions Pro fermées. Où tournent vos chats, et ce qui n’est pas vérifié.',
+        'Avis sur LM Mini : une appli de chat qui associe modèles sur l’appareil, votre propre serveur LM Studio ou Ollama et API cloud facultatives. Noyau sous licence MIT selon son éditeur, fonctions Pro fermées. Où tournent vos chats, et ce qui n’est pas vérifié.',
       audience:
         'Utilisateurs d’iPhone, d’iPad et d’Android qui veulent savoir si LM Mini est vraiment locale, quels modes gardent les chats sur leur propre matériel, ce qui est open source et ce qui exige Pro, et ce que les sources confirment ou non.',
       readTime: '8 min de lecture',
       educationalLevel: 'Beginner',
       affiliateDisclosure: false,
-      primaryTerm: 'test LM Mini',
+      primaryTerm: 'avis LM Mini',
       targetKeywords: [
-        'test lm mini',
+        'avis lm mini',
         'lm mini iphone',
         'lm mini android',
         'lm mini open source',
@@ -1508,7 +1508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           bullets: [
             'Gratuite sur l’[App Store](https://apps.apple.com/fr/app/lm-mini/id6751125309) et sur [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=fr) ; un niveau Pro est vendu en achat intégré.',
             'Dernière version 1.11.1, publiée le 20 décembre 2026 (historique des versions de l’App Store, lu le 22 décembre 2026).',
-            'Le noyau est sur [GitHub](https://github.com/slim-elephant/lm-mini) sous licence MIT ; les fonctions Pro et les versions des boutiques sont fermées, selon l’éditeur.',
+            'Le noyau est sur [GitHub](https://github.com/slim-elephant/lm-mini) sous licence MIT ; les fonctions Pro et les versions officielles des boutiques contiennent des composants fermés, selon l’éditeur.',
           ],
           updatedDate: '2026-12',
         },
@@ -1551,7 +1551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'who-should-use',
         },
         {
-          label: 'Ce que nous n’avons pas pu vérifier',
+          label: 'Ce que PromptQuorum n’a pas pu vérifier',
           anchor: 'who-should-not-use',
         },
         {
@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               type: 'note',
               text:
-                'Ce test repose sur les fiches App Store de sept boutiques, la fiche Google Play, le site lmmini.com de l’éditeur (page open source, politique de confidentialité, conditions, documentation), le README GitHub et l’ancienne politique de confidentialité de neuro9.net, le tout lu le 22 décembre 2026. Il n’a comporté ni usage pratique, ni inspection du réseau, ni benchmark, et l’éditeur n’a pas été sollicité pour un commentaire.',
+                'Cet avis repose sur les fiches App Store de sept boutiques, la fiche Google Play, le site lmmini.com de l’éditeur (page open source, politique de confidentialité, conditions, documentation), le README GitHub et l’ancienne politique de confidentialité de neuro9.net, le tout lu le 22 décembre 2026. Il n’a comporté ni usage pratique, ni inspection du réseau, ni benchmark, et l’éditeur n’a pas été sollicité pour un commentaire.',
             },
           ],
         },
@@ -1638,7 +1638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               Plateforme: 'iPhone et iPad',
               'Où la trouver':
-                '[App Store](https://apps.apple.com/fr/app/lm-mini/id6751125309) (téléchargement gratuit, iOS ou iPadOS 16.0 ou ultérieur)',
+                '[App Store](https://apps.apple.com/fr/app/lm-mini/id6751125309) (gratuit, iOS ou iPadOS 16.0 ou ultérieur)',
             },
             {
               Plateforme: 'Apple Watch',
@@ -1652,11 +1652,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               Plateforme: 'Mac',
               'Où la trouver':
-                '[LM Mini Home](https://lmmini.com/download.html) ou la même fiche App Store (macOS 14.0 ou ultérieur)',
+                '[LM Mini Home](https://lmmini.com/download.html) ou App Store (macOS 14.0 ou ultérieur)',
             },
             {
               Plateforme: 'Windows et Linux',
-              'Où la trouver': 'Complément Connect pour l’accès distant seulement, selon lmmini.com',
+              'Où la trouver': 'Connect pour l’accès distant, selon lmmini.com',
             },
             {
               Plateforme: 'Code source',
@@ -1691,7 +1691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'open-core',
           title: 'Noyau gratuit et fonctions Pro',
           content: [
-            '**L’éditeur publie le noyau gratuit sous licence MIT sur [GitHub](https://github.com/slim-elephant/lm-mini) ; les fonctions Pro et les versions officielles des boutiques sont fermées.** Le README qualifie le dépôt d’« exported snapshot » dans lequel le code Pro est remplacé par des substituts, et selon les conditions de lmmini.com le nom et le logo de LM Mini sont propriétaires.',
+            '**L’éditeur publie le noyau gratuit sous licence MIT sur [GitHub](https://github.com/slim-elephant/lm-mini) ; les fonctions Pro et les versions officielles des boutiques contiennent des composants fermés.** Le README qualifie le dépôt d’« exported snapshot » dans lequel le code Pro est remplacé par des substituts, et selon les conditions de lmmini.com le nom et le logo de LM Mini sont propriétaires.',
           ],
           columns: [
             'Domaine',
@@ -1759,14 +1759,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**LM Mini a deux politiques de confidentialité de dates différentes, et l’étiquette de confidentialité de l’App Store indique « Données non collectées », telle que déclarée par le développeur.**',
             'La politique liée depuis l’App Store (neuro9.net, datée du 16 août 2025) indique que l’appli ne collecte, ne stocke ni ne transmet de données personnelles à des serveurs externes ou à des tiers, que tout le traitement se fait entre votre appareil et votre serveur LM Studio local, et qu’il n’y a ni analyse ni publicité de tiers. Elle date d’avant les modèles sur l’appareil, Ollama, l’accès distant et les fournisseurs cloud.',
-            'La politique de lmmini.com (datée du 6 octobre 2026) indique que les chats restent locaux par défaut et que le chat ordinaire va vers le serveur que vous configurez, pas vers un serveur LM Mini. Elle dit que le relais transmet des paquets chiffrés et ne stocke pas les chats, et que la synchronisation iCloud et une sauvegarde chiffrée avec votre propre phrase secrète sont facultatives. Elle ajoute que les applis des boutiques peuvent se connecter à Google Firebase, avec un identifiant de compte anonyme et des événements Firebase Analytics comme les ouvertures de l’appli, la plateforme, les vues du paywall et le premier achat, « pas le texte des chats ni les prompts » (formulation approchante), et que les versions compilées depuis le code source sont livrées sans configuration Firebase.',
+            'La politique de lmmini.com (datée du 6 octobre 2026) indique que les chats restent locaux par défaut et que le chat ordinaire va vers le serveur que vous configurez, pas vers un serveur LM Mini. Elle dit que le relais transmet des paquets chiffrés et ne stocke pas les chats, et que la synchronisation iCloud et une sauvegarde chiffrée avec votre propre phrase secrète sont facultatives. Elle ajoute que les applis des boutiques peuvent se connecter à Google Firebase, avec un identifiant de compte que la politique qualifie d’anonyme et des événements Firebase Analytics comme les ouvertures de l’appli, la plateforme, les vues du paywall et le premier achat, « pas le texte des chats ni les prompts » (formulation approchante), et que les versions compilées depuis le code source sont livrées sans configuration Firebase.',
             'La section « Sécurité des données » de Google Play indique, selon le développeur, qu’aucune donnée n’est collectée ni partagée avec des tiers.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'Le code source du noyau est public, mais les fonctions Pro et les versions des boutiques sont fermées, et PromptQuorum n’a pas inspecté le trafic réseau. La politique de lmmini.com mentionne Firebase Analytics alors que l’étiquette de l’App Store indique « Données non collectées » ; ce test ne peut pas dire comment les deux s’articulent. Quiconque utilise des fournisseurs cloud, l’accès distant ou les sauvegardes devrait vérifier dans l’appli quelles données quittent l’appareil.',
+                'Le code source du noyau est public, mais, selon l’éditeur, les fonctions Pro et les versions officielles des boutiques contiennent des composants fermés, et PromptQuorum n’a pas inspecté le trafic réseau. La politique de lmmini.com mentionne Firebase Analytics alors que l’étiquette de l’App Store indique « Données non collectées » ; cet avis ne peut pas dire comment les deux s’articulent. Quiconque utilise des fournisseurs cloud, l’accès distant ou les sauvegardes devrait vérifier dans l’appli quelles données quittent l’appareil.',
             },
           ],
         },
@@ -1782,12 +1782,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
-          title: 'Ce que nous n’avons pas pu vérifier',
+          title: 'Ce que PromptQuorum n’a pas pu vérifier',
           items: [
-            '**Le comportement à l’usage.** Ce test n’a ni chronométré les réponses, ni testé l’usage hors ligne, ni mesuré la batterie et le stockage.',
+            '**Le comportement à l’usage.** Cet avis n’a ni chronométré les réponses, ni testé l’usage hors ligne, ni mesuré la batterie et le stockage.',
             '**Quelle version verrouille quelle fonction.** PromptQuorum n’a pas vérifié quelles fonctions Pro les applis des boutiques verrouillent. Les sources donnent aussi des nombres différents de modèles de départ gratuits : le README GitHub en cite six, les pages docs, téléchargement et open source de lmmini.com en citent quatre, et sa page « Getting started » en cite six.',
             '**Relais distant et analyses.** La politique de lmmini.com décrit un relais chiffré et Firebase Analytics sans texte de chat. PromptQuorum n’a testé ni l’acheminement ni le chiffrement, et l’étiquette de l’App Store indique « Données non collectées ».',
-            '**Difficultés de configuration et plaintes sur le paywall.** Des avis de l’App Store décrivent des problèmes : iOS n’a jamais demandé l’accès au réseau local (9 mars 2026) ; une appli de bureau complémentaire serait nécessaire, ce que le développeur dit faux (15 juillet 2026) ; l’appli est pleine d’invites d’abonnement, à quoi le développeur répond que le chat avec LM Studio est gratuit (10 août 2026). Des avis de Google Play disent que les modèles locaux sont derrière un paywall, ce que le développeur conteste (6 octobre 2026), et que Pro est trop cher (4 novembre 2026).',
+            '**Difficultés de configuration et plaintes sur le paywall.** Des avis de l’App Store décrivent des problèmes : iOS n’a jamais demandé l’accès au réseau local (9 mars 2026) ; une appli de bureau complémentaire serait nécessaire, ce que le développeur dit faux (15 juillet 2026) ; l’appli est pleine d’invites d’abonnement, à quoi le développeur répond que le chat avec LM Studio est gratuit (10 août 2026). Un avis de Google Play dit que les modèles locaux sont derrière un paywall, ce que le développeur conteste (6 octobre 2026) ; un autre dit que Pro est trop cher (4 novembre 2026).',
             '**La version Mac.** La fiche de l’App Store couvre iPhone, iPad et Mac, alors que lmmini.com désigne LM Mini Home comme principal téléchargement Mac ; PromptQuorum n’a pas comparé les deux.',
             '**Langues.** L’App Store n’indique que l’anglais, le README cite l’anglais, l’allemand, l’espagnol, le français, le russe et le chinois, et la version 1.11.1 a ajouté le danois et l’espéranto.',
             '**Accès à vie.** Les conditions le lient à la période pendant laquelle l’éditeur propose et maintient l’appli commercialement.',
@@ -1842,7 +1842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
           ],
           note:
-            'Les lignes résument les tests PromptQuorum liés, qui ont lu la fiche propre à chaque appli ; les informations sur les concurrents changent souvent, vérifiez le prix, la licence et les plateformes actuels sur la fiche de chaque appli. LM Link est en préversion et exige un compte LM Studio, d’après le [blog de LM Studio](https://lmstudio.ai/blog/locally-lm-link), lu le 22 décembre 2026.',
+            'Les lignes résument les avis PromptQuorum liés, qui ont lu la fiche propre à chaque appli ; les informations sur les concurrents changent souvent, vérifiez le prix, la licence et les plateformes actuels sur la fiche de chaque appli. LM Link est en préversion et exige un compte LM Studio, d’après le [blog de LM Studio](https://lmstudio.ai/blog/locally-lm-link), lu le 22 décembre 2026.',
         },
         faq: {
           id: 'faq',
@@ -1866,7 +1866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               q: 'Comment LM Mini se situe-t-elle par rapport à Locally AI et LM Link ?',
               a:
-                'Locally AI est l’appli mobile propre à LM Studio, et LM Link, annoncé le 4 juin 2026, la relie à votre ordinateur avec un chiffrement de bout en bout ; LM Studio parle d’une préversion qui exige un compte LM Studio. Selon sa fiche, LM Mini se connecte aussi à Ollama, Jan AI et oMLX et vend un niveau Pro. Voir le [test de Locally AI](/fr/power-local-llm/locally-ai-review).',
+                'Locally AI est l’appli mobile propre à LM Studio, et LM Link, annoncé le 4 juin 2026, la relie à votre ordinateur avec un chiffrement de bout en bout ; LM Studio parle d’une préversion qui exige un compte LM Studio. Selon sa fiche, LM Mini se connecte aussi à Ollama, Jan AI et oMLX et vend un niveau Pro. Voir l’[avis sur Locally AI](/fr/power-local-llm/locally-ai-review).',
             },
             {
               q: 'Qu’est-ce que le chat avec Apple Intelligence dans LM Mini ?',
@@ -1879,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'Verdict',
           content:
-            'LM Mini est un client de chat riche en fonctions pour iPhone, iPad, Android et Mac qui traite le « local » comme un spectre : modèles sur le téléphone, modèles sur votre propre ordinateur, une voie distante vers lui et des API cloud facultatives. L’historique des versions de l’App Store montre 25 versions du 8 septembre au 20 décembre 2026. En sa faveur, selon les sources, un noyau MIT public et une séparation documentée entre Free et Pro. Ses limites : des fonctions Pro et des versions de boutique fermées, une politique de confidentialité liée depuis l’App Store qui date d’août 2025, une mention de Firebase Analytics à côté d’une étiquette « Données non collectées », et des avis qui signalent des frictions de configuration et de paywall. Elle convient à ceux qui font déjà tourner LM Studio, Ollama ou Jan AI ; qui veut une appli entièrement open source sur l’appareil comparera [Private Mind](/fr/power-local-llm/private-mind-review) ou [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), et qui veut l’appli mobile propre à LM Studio lira le [test de Locally AI](/fr/power-local-llm/locally-ai-review).',
+            'LM Mini est un client de chat riche en fonctions pour iPhone, iPad, Android et Mac qui traite le « local » comme un spectre : modèles sur le téléphone, modèles sur votre propre ordinateur, une voie distante vers lui et des API cloud facultatives. L’historique des versions de l’App Store liste les 25 dernières versions, du 8 septembre au 20 décembre 2026. En sa faveur, selon les sources, un noyau MIT public et une séparation documentée entre Free et Pro. Ses limites : des composants fermés dans les fonctions Pro et les versions de boutique, une politique de confidentialité liée depuis l’App Store qui date d’août 2025, une mention de Firebase Analytics à côté d’une étiquette « Données non collectées », et des avis qui signalent des frictions de configuration et de paywall. Elle convient à ceux qui font déjà tourner LM Studio, Ollama ou Jan AI ; qui veut une appli entièrement open source sur l’appareil comparera [Private Mind](/fr/power-local-llm/private-mind-review) ou [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), et qui veut l’appli mobile propre à LM Studio lira l’[avis sur Locally AI](/fr/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
@@ -1900,16 +1900,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Lectures complémentaires',
           items: [
-            '[Test de Locally AI](/fr/power-local-llm/locally-ai-review) — l’appli mobile officielle de LM Studio, avec LM Link vers votre ordinateur.',
-            '[Test de Chapper](/fr/power-local-llm/chapper-review) — un client freemium pour iPhone et iPad pour serveurs LM Studio et Ollama.',
-            '[Test d’Enchanted](/fr/power-local-llm/enchanted-review) — un client Ollama gratuit sous licence Apache 2.0 pour iPhone et Mac.',
-            '[Test de PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — un client de chat gratuit et open source sur l’appareil pour iOS et Android.',
-            '[Test de Private Mind](/fr/power-local-llm/private-mind-review) — une appli de chat hors ligne gratuite sous licence MIT pour iPhone et Android.',
-            '[Test d’AnythingLLM Mobile](/fr/power-local-llm/anythingllm-mobile-review) — un client mobile pour un espace de travail AnythingLLM local.',
-            '[Test de LM Studio](/fr/power-local-llm/lm-studio-review) — l’appli de bureau à laquelle LM Mini se connecte.',
-            '[Test d’Ollama](/fr/power-local-llm/ollama-review) — le serveur de modèles local que LM Mini peut utiliser.',
+            '[Avis sur Locally AI](/fr/power-local-llm/locally-ai-review) — l’appli mobile officielle de LM Studio, avec LM Link vers votre ordinateur.',
+            '[Avis sur Chapper](/fr/power-local-llm/chapper-review) — un client freemium pour iPhone et iPad pour serveurs LM Studio et Ollama.',
+            '[Avis sur Enchanted](/fr/power-local-llm/enchanted-review) — un client Ollama gratuit sous licence Apache 2.0 pour iPhone et Mac.',
+            '[Avis sur PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — un client de chat gratuit et open source sur l’appareil pour iOS et Android.',
+            '[Avis sur Private Mind](/fr/power-local-llm/private-mind-review) — une appli de chat hors ligne gratuite sous licence MIT pour iPhone et Android.',
+            '[Avis sur AnythingLLM Mobile](/fr/power-local-llm/anythingllm-mobile-review) — un client mobile pour un espace de travail AnythingLLM local.',
+            '[Avis sur LM Studio](/fr/power-local-llm/lm-studio-review) — l’appli de bureau à laquelle LM Mini se connecte.',
+            '[Avis sur Ollama](/fr/power-local-llm/ollama-review) — le serveur de modèles local que LM Mini peut utiliser.',
             '[Les meilleures applis de LLM locaux pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama plus large pour iPhone.',
-            '[Test de Phantasm](/fr/power-local-llm/phantasm-review) — un client de chat gratuit pour iPhone vers votre propre serveur Ollama, vLLM ou llama.cpp, sans compte selon le développeur.',
+            '[Avis sur Phantasm](/fr/power-local-llm/phantasm-review) — un client de chat gratuit pour iPhone vers votre propre serveur Ollama, vLLM ou llama.cpp, sans compte selon le développeur.',
           ],
         },
       },
@@ -1965,7 +1965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           bullets: [
             '[App Store](https://apps.apple.com/jp/app/lm-mini/id6751125309)と[Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ja)で無料。Proプランはアプリ内課金です。',
             '最新バージョンは1.11.1で、2026年12月20日に公開されました(App Storeのバージョン履歴、2026年12月22日に読み取り)。',
-            '開発者によれば、コアは[GitHub](https://github.com/slim-elephant/lm-mini)でMITライセンス、Pro機能とストア版は非公開です。',
+            '開発者によれば、コアは[GitHub](https://github.com/slim-elephant/lm-mini)でMITライセンス。Pro機能と公式ストア版には非公開のコンポーネントが含まれます。',
           ],
           updatedDate: '2026-12',
         },
@@ -2008,7 +2008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'who-should-use',
         },
         {
-          label: '確認できなかった点',
+          label: 'PromptQuorumが確認できなかった点',
           anchor: 'who-should-not-use',
         },
         {
@@ -2148,7 +2148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'open-core',
           title: '無料コアとPro機能',
           content: [
-            '**開発者は無料のコアを[GitHub](https://github.com/slim-elephant/lm-mini)でMITライセンスの下に公開しており、Pro機能と公式ストア版は非公開です。** READMEはこのリポジトリを「exported snapshot」と呼び、Pro部分はスタブに置き換えられていると説明しています。lmmini.comの利用規約によれば、LM Miniの名称とロゴは独自のものです。',
+            '**開発者は無料のコアを[GitHub](https://github.com/slim-elephant/lm-mini)でMITライセンスの下に公開しており、Pro機能と公式ストア版には非公開のコンポーネントが含まれます。** READMEはこのリポジトリを「exported snapshot」と呼び、Pro部分はスタブに置き換えられていると説明しています。lmmini.comの利用規約によれば、LM Miniの名称とロゴは独自のものです。',
           ],
           columns: [
             '分野',
@@ -2216,14 +2216,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**LM Miniには日付の異なる2つのプライバシーポリシーがあり、App Storeのプライバシーラベルは、開発者の申告として「データ収集なし」です。**',
             'App Storeからリンクされているポリシー(neuro9.net、2025年8月16日付)は、アプリが個人データを外部サーバーや第三者に収集・保存・送信せず、すべての処理は端末とローカルのLM Studioサーバーの間で行われ、第三者の分析や広告サービスはないと述べています。端末内モデル、Ollama、リモートアクセス、クラウド事業者が登場する前のものです。',
-            'lmmini.comのポリシー(2026年10月6日付)は、チャットは既定でローカルにとどまり、通常のチャットは設定したバックエンドに送られてLM Miniのサーバーには送られないと述べています。リレーは暗号化されたパケットを中継してチャットを保存せず、iCloud同期と自分のパスフレーズによる暗号化バックアップは任意だとしています。さらに、ストア版のアプリはGoogle Firebaseに接続することがあり、匿名のアカウントID、アプリの起動、プラットフォーム、課金画面の表示、初回購入などのFirebase Analyticsイベントを扱うが「チャットの本文やプロンプトは含まない」(趣旨)とし、ソースからビルドしたものにはFirebaseの設定が含まれないとしています。',
+            'lmmini.comのポリシー(2026年10月6日付)は、チャットは既定でローカルにとどまり、通常のチャットは設定したバックエンドに送られてLM Miniのサーバーには送られないと述べています。リレーは暗号化されたパケットを中継してチャットを保存せず、iCloud同期と自分のパスフレーズによる暗号化バックアップは任意だとしています。さらに、ストア版のアプリはGoogle Firebaseに接続することがあり、ポリシーが匿名とするアカウントID、アプリの起動、プラットフォーム、課金画面の表示、初回購入などのFirebase Analyticsイベントを扱うが「チャットの本文やプロンプトは含まない」(趣旨)とし、ソースからビルドしたものにはFirebaseの設定が含まれないとしています。',
             'Google Playの「データ セーフティ」は、開発者の申告として、データの収集も第三者との共有もないとしています。',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'コアのソースコードは公開されていますが、Pro機能とストア版は非公開で、PromptQuorumは通信を検査していません。lmmini.comのポリシーはFirebase Analyticsを挙げる一方、App Storeのラベルは「データ収集なし」としており、本レビューはその両立について判断できません。クラウド事業者、リモートアクセス、バックアップを使う場合は、どのデータが端末の外に出るかをアプリ内で確認してください。',
+                'コアのソースコードは公開されていますが、開発者によれば、Pro機能と公式ストア版には非公開のコンポーネントが含まれ、PromptQuorumは通信を検査していません。lmmini.comのポリシーはFirebase Analyticsを挙げる一方、App Storeのラベルは「データ収集なし」としており、本レビューはその両立について判断できません。クラウド事業者、リモートアクセス、バックアップを使う場合は、どのデータが端末の外に出るかをアプリ内で確認してください。',
             },
           ],
         },
@@ -2239,7 +2239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
-          title: '確認できなかった点',
+          title: 'PromptQuorumが確認できなかった点',
           items: [
             '**実際の動作。** 本レビューでは、応答時間の計測、オフライン利用のテスト、バッテリーやストレージの測定は行っていません。',
             '**どのビルドがどの機能を制限しているか。** ストア版のアプリがどのPro機能を制限しているかは確認していません。無料のスターターモデルの数も情報源で異なり、GitHubのREADMEは6つ、lmmini.comのドキュメント、ダウンロード、オープンソースの各ページは4つ、Getting startedのページは6つとしています。',
@@ -2336,7 +2336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: '結論',
           content:
-            'LM Miniは、iPhone、iPad、Android、Mac向けの機能豊富なチャットクライアントで、「ローカル」を幅のあるものとして扱います。スマートフォン上のモデル、自分のコンピューター上のモデル、そこへのリモート経路、任意のクラウドAPIです。App Storeのバージョン履歴には、2026年9月8日から12月20日までの25回のリリースが載っています。情報源によれば、公開されたMITコアと、FreeとProの区分が文書化されている点は評価できます。限界は、非公開のPro機能とストア版、2025年8月付のApp Storeのプライバシーポリシー、「データ収集なし」のラベルと並ぶFirebase Analyticsの記載、そしてセットアップや課金に関する不満のレビューです。すでにLM Studio、Ollama、Jan AIを使っている方に向いています。完全なオープンソースの端末内アプリを求める方は[Private Mind](/ja/power-local-llm/private-mind-review)か[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)を、LM Studio公式のモバイルアプリを求める方は[Locally AIのレビュー](/ja/power-local-llm/locally-ai-review)をご覧ください。',
+            'LM Miniは、iPhone、iPad、Android、Mac向けの機能豊富なチャットクライアントで、「ローカル」を幅のあるものとして扱います。スマートフォン上のモデル、自分のコンピューター上のモデル、そこへのリモート経路、任意のクラウドAPIです。App Storeのバージョン履歴には、直近25回のリリース(2026年9月8日から12月20日)が載っています。情報源によれば、公開されたMITコアと、FreeとProの区分が文書化されている点は評価できます。限界は、Pro機能とストア版に含まれる非公開のコンポーネント、2025年8月付のApp Storeのプライバシーポリシー、「データ収集なし」のラベルと並ぶFirebase Analyticsの記載、そしてセットアップや課金に関する不満のレビューです。すでにLM Studio、Ollama、Jan AIを使っている方に向いています。完全なオープンソースの端末内アプリを求める方は[Private Mind](/ja/power-local-llm/private-mind-review)か[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)を、LM Studio公式のモバイルアプリを求める方は[Locally AIのレビュー](/ja/power-local-llm/locally-ai-review)をご覧ください。',
         },
         sources: {
           id: 'sources',
@@ -2423,7 +2423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           bullets: [
             'Grátis na [App Store](https://apps.apple.com/br/app/lm-mini/id6751125309) e no [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=pt_BR); um plano Pro é vendido como compra dentro do app.',
             'Versão mais recente 1.11.1, lançada em 20 de dezembro de 2026 (histórico de versões da App Store, lido em 22 de dezembro de 2026).',
-            'O núcleo está no [GitHub](https://github.com/slim-elephant/lm-mini) sob a licença MIT; os recursos Pro e as versões das lojas são fechados, segundo o desenvolvedor.',
+            'O núcleo está no [GitHub](https://github.com/slim-elephant/lm-mini) sob a licença MIT; os recursos Pro e as versões oficiais das lojas contêm componentes fechados, segundo o desenvolvedor.',
           ],
           updatedDate: '2026-12',
         },
@@ -2466,7 +2466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'who-should-use',
         },
         {
-          label: 'O que não conseguimos verificar',
+          label: 'O que o PromptQuorum não conseguiu verificar',
           anchor: 'who-should-not-use',
         },
         {
@@ -2553,7 +2553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               Plataforma: 'iPhone e iPad',
               'Onde obter':
-                '[App Store](https://apps.apple.com/br/app/lm-mini/id6751125309) (download gratuito, iOS ou iPadOS 16.0 ou posterior)',
+                '[App Store](https://apps.apple.com/br/app/lm-mini/id6751125309) (gratuito, iOS ou iPadOS 16.0 ou posterior)',
             },
             {
               Plataforma: 'Apple Watch',
@@ -2567,11 +2567,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               Plataforma: 'Mac',
               'Onde obter':
-                '[LM Mini Home](https://lmmini.com/download.html) ou a mesma página da App Store (macOS 14.0 ou posterior)',
+                '[LM Mini Home](https://lmmini.com/download.html) ou App Store (macOS 14.0 ou posterior)',
             },
             {
               Plataforma: 'Windows e Linux',
-              'Onde obter': 'Complemento Connect só para acesso remoto, segundo o lmmini.com',
+              'Onde obter': 'Connect só para acesso remoto, segundo o lmmini.com',
             },
             {
               Plataforma: 'Código-fonte',
@@ -2606,7 +2606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'open-core',
           title: 'Núcleo gratuito e recursos Pro',
           content: [
-            '**O desenvolvedor publica o núcleo gratuito sob a licença MIT no [GitHub](https://github.com/slim-elephant/lm-mini); os recursos Pro e as versões oficiais das lojas são fechados.** O README chama o repositório de “exported snapshot”, no qual o código Pro é substituído por stubs, e segundo os termos do lmmini.com o nome e o logotipo do LM Mini são proprietários.',
+            '**O desenvolvedor publica o núcleo gratuito sob a licença MIT no [GitHub](https://github.com/slim-elephant/lm-mini); os recursos Pro e as versões oficiais das lojas contêm componentes fechados.** O README chama o repositório de “exported snapshot”, no qual o código Pro é substituído por stubs, e segundo os termos do lmmini.com o nome e o logotipo do LM Mini são proprietários.',
           ],
           columns: [
             'Área',
@@ -2674,14 +2674,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**O LM Mini tem duas políticas de privacidade com datas diferentes, e o rótulo de privacidade da App Store diz “Dados não coletados”, conforme declarado pelo desenvolvedor.**',
             'A política ligada pela App Store (neuro9.net, datada de 16 de agosto de 2025) diz que o app não coleta, armazena nem transmite dados pessoais a servidores externos ou terceiros, que todo o processamento ocorre entre o seu aparelho e o seu servidor local do LM Studio, e que não há serviços de análise ou publicidade de terceiros. Ela é anterior aos modelos no aparelho, ao Ollama, ao acesso remoto e aos provedores de nuvem.',
-            'A política do lmmini.com (datada de 6 de outubro de 2026) diz que os chats ficam locais por padrão e que o chat comum vai para o backend que você configura, não para um servidor do LM Mini. Diz que o relay encaminha pacotes criptografados e não armazena chats, e que a sincronização com o iCloud e um backup criptografado com a sua própria senha são opcionais. Diz ainda que os apps das lojas podem se conectar ao Google Firebase, com um ID de conta anônimo e eventos do Firebase Analytics como aberturas do app, plataforma, visualizações da tela de assinatura e primeira compra, “não o texto dos chats nem os prompts” (em sentido aproximado), e que as versões compiladas a partir do código-fonte vêm sem configuração do Firebase.',
+            'A política do lmmini.com (datada de 6 de outubro de 2026) diz que os chats ficam locais por padrão e que o chat comum vai para o backend que você configura, não para um servidor do LM Mini. Diz que o relay encaminha pacotes criptografados e não armazena chats, e que a sincronização com o iCloud e um backup criptografado com a sua própria senha são opcionais. Diz ainda que os apps das lojas podem se conectar ao Google Firebase, com um ID de conta que a política chama de anônimo e eventos do Firebase Analytics como aberturas do app, plataforma, visualizações da tela de assinatura e primeira compra, “não o texto dos chats nem os prompts” (em sentido aproximado), e que as versões compiladas a partir do código-fonte vêm sem configuração do Firebase.',
             'A seção “Segurança dos dados” do Google Play diz, conforme declarado pelo desenvolvedor, que nenhum dado é coletado nem compartilhado com terceiros.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'O código-fonte do núcleo é público, mas os recursos Pro e as versões das lojas são fechados, e o PromptQuorum não inspecionou o tráfego de rede. A política do lmmini.com cita o Firebase Analytics, enquanto o rótulo da App Store diz “Dados não coletados”; esta análise não sabe dizer como as duas coisas se conciliam. Quem usar provedores de nuvem, acesso remoto ou backups deve confirmar no app quais dados saem do aparelho.',
+                'O código-fonte do núcleo é público, mas, segundo o desenvolvedor, os recursos Pro e as versões oficiais das lojas contêm componentes fechados, e o PromptQuorum não inspecionou o tráfego de rede. A política do lmmini.com cita o Firebase Analytics, enquanto o rótulo da App Store diz “Dados não coletados”; esta análise não sabe dizer como as duas coisas se conciliam. Quem usar provedores de nuvem, acesso remoto ou backups deve confirmar no app quais dados saem do aparelho.',
             },
           ],
         },
@@ -2697,12 +2697,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
-          title: 'O que não conseguimos verificar',
+          title: 'O que o PromptQuorum não conseguiu verificar',
           items: [
             '**Comportamento no uso real.** Esta análise não mediu tempos de resposta, não testou o uso offline nem mediu bateria e armazenamento.',
             '**Qual versão bloqueia qual recurso.** O PromptQuorum não verificou quais recursos Pro os apps das lojas bloqueiam. As fontes também divergem no número de modelos iniciais gratuitos: o README do GitHub diz seis, as páginas de documentação, download e código aberto do lmmini.com dizem quatro, e a página “Getting started” diz seis.',
             '**Relay remoto e análise.** A política do lmmini.com descreve um relay criptografado e o Firebase Analytics sem texto de chat. O PromptQuorum não testou o roteamento nem a criptografia, e o rótulo da App Store diz “Dados não coletados”.',
-            '**Atritos de configuração e queixas sobre a tela de assinatura.** Avaliações na App Store descrevem problemas: o iOS nunca pediu acesso à rede local (9 de março de 2026); é preciso um app de desktop complementar, o que o desenvolvedor chama de falso (15 de julho de 2026); o app está cheio de avisos de assinatura, ao que o desenvolvedor responde que o chat com o LM Studio é gratuito (10 de agosto de 2026). Avaliações no Google Play dizem que os modelos locais estão atrás de um paywall, o que o desenvolvedor contesta (6 de outubro de 2026), e que o Pro é caro demais (4 de novembro de 2026).',
+            '**Atritos de configuração e queixas sobre a tela de assinatura.** Avaliações na App Store descrevem problemas: o iOS nunca pediu acesso à rede local (9 de março de 2026); é preciso um app de desktop complementar, o que o desenvolvedor chama de falso (15 de julho de 2026); o app está cheio de avisos de assinatura, ao que o desenvolvedor responde que o chat com o LM Studio é gratuito (10 de agosto de 2026). Uma avaliação no Google Play diz que os modelos locais estão atrás de um paywall, o que o desenvolvedor contesta (6 de outubro de 2026); outra diz que o Pro é caro demais (4 de novembro de 2026).',
             '**A versão para Mac.** A página da App Store cobre iPhone, iPad e Mac, enquanto o lmmini.com aponta o LM Mini Home como o principal download para Mac; o PromptQuorum não comparou os dois.',
             '**Idiomas.** A App Store lista só inglês, o README cita inglês, alemão, espanhol, francês, russo e chinês, e a versão 1.11.1 acrescentou dinamarquês e esperanto.',
             '**Acesso vitalício.** Os termos o vinculam ao período em que o desenvolvedor oferece e mantém o app comercialmente.',
@@ -2794,7 +2794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'Veredito',
           content:
-            'O LM Mini é um cliente de chat rico em recursos para iPhone, iPad, Android e Mac que trata o “local” como um espectro: modelos no celular, modelos no seu próprio computador, um caminho remoto até ele e APIs de nuvem opcionais. O histórico de versões da App Store mostra 25 versões entre 8 de setembro e 20 de dezembro de 2026. A favor dele, segundo as fontes, estão um núcleo MIT público e uma divisão documentada entre Free e Pro. Os limites são recursos Pro e versões de loja fechados, uma política de privacidade ligada pela App Store que data de agosto de 2025, uma menção ao Firebase Analytics ao lado de um rótulo “Dados não coletados” e avaliações que relatam atritos de configuração e de paywall. Serve a quem já usa o LM Studio, Ollama ou Jan AI; quem quer um app totalmente de código aberto no aparelho deve comparar o [Private Mind](/pt/power-local-llm/private-mind-review) ou o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), e quem quer o app móvel do próprio LM Studio pode ler a [análise do Locally AI](/pt/power-local-llm/locally-ai-review).',
+            'O LM Mini é um cliente de chat rico em recursos para iPhone, iPad, Android e Mac que trata o “local” como um espectro: modelos no celular, modelos no seu próprio computador, um caminho remoto até ele e APIs de nuvem opcionais. O histórico de versões da App Store lista as 25 últimas versões, de 8 de setembro a 20 de dezembro de 2026. A favor dele, segundo as fontes, estão um núcleo MIT público e uma divisão documentada entre Free e Pro. Os limites são componentes fechados nos recursos Pro e nas versões de loja, uma política de privacidade ligada pela App Store que data de agosto de 2025, uma menção ao Firebase Analytics ao lado de um rótulo “Dados não coletados” e avaliações que relatam atritos de configuração e de paywall. Serve a quem já usa o LM Studio, Ollama ou Jan AI; quem quer um app totalmente de código aberto no aparelho deve comparar o [Private Mind](/pt/power-local-llm/private-mind-review) ou o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), e quem quer o app móvel do próprio LM Studio pode ler a [análise do Locally AI](/pt/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
@@ -2881,7 +2881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           bullets: [
             'مجاني على [App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) وعلى [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ar)، وتُباع فئة Pro كمشتريات داخل التطبيق.',
             'أحدث إصدار 1.11.1 صدر في 20 ديسمبر 2026 (سجل إصدارات App Store، قُرئ في 22 ديسمبر 2026).',
-            'النواة على [GitHub](https://github.com/slim-elephant/lm-mini) بترخيص MIT، أما ميزات Pro ونسخ المتاجر فمغلقة بحسب المطوّر.',
+            'النواة على [GitHub](https://github.com/slim-elephant/lm-mini) بترخيص MIT، أما ميزات Pro ونسخ المتاجر الرسمية فتحتوي بحسب المطوّر على مكوّنات مغلقة.',
           ],
           updatedDate: '2026-12',
         },
@@ -2924,7 +2924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'who-should-use',
         },
         {
-          label: 'ما لم نتمكن من التحقق منه',
+          label: 'ما لم تتمكن PromptQuorum من التحقق منه',
           anchor: 'who-should-not-use',
         },
         {
@@ -2966,7 +2966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
           ],
           items: [
-            'المطوّر: Sultan Haider، ويعرض App Store العبارة “© 2026 Neuro9”. صدر أول إصدار في 20 سبتمبر 2025، وكان بتاريخ للمشروع الإصدار 1.11.1 في 20 ديسمبر 2026، بحسب سجل إصدارات App Store الذي قُرئ في 22 ديسمبر 2026.',
+            'المطوّر: Sultan Haider، ويعرض App Store العبارة “© 2026 Neuro9”. صدر أول إصدار في 20 سبتمبر 2025، وكان آخر تحديث للمشروع هو الإصدار 1.11.1 في 20 ديسمبر 2026، بحسب سجل إصدارات App Store الذي قُرئ في 22 ديسمبر 2026.',
             'الانتشار: في 22 ديسمبر 2026 عرض App Store الأمريكي تقييم 4.4 نجمة من 173 تقييماً، وعرض Google Play تقييم 3.7 من 50 مراجعة مع تنزيلات “1K+”.',
             'المنصات: iOS وiPadOS 16.0 أو أحدث وmacOS 14.0 أو أحدث وwatchOS 10.0 أو أحدث بحسب App Store، وAndroid 7.0 أو أحدث بحسب lmmini.com؛ أما Windows وLinux فعبر مرحّل مساعد فقط.',
             'الشيفرة: النواة على GitHub بترخيص MIT؛ وبحسب المطوّر تحتوي ميزات Pro ونسخ المتاجر الرسمية على مكوّنات مغلقة.',
@@ -3050,7 +3050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
           ],
           note:
-            'الإصدار المعتمد: 1.11.1 الصادر في 20 ديسمبر 2026، وهو بتاريخ للمشروع عُثر عليه، لذا لا ينطبق تحذير الإهمال. يتطلب الوضع المتصل تشغيل LM Studio أو Ollama أو Jan AI أو oMLX على حاسوب. بحسب ملاحظات الإصدار أضاف 1.11.1 اللغتين الدنماركية والإسبرانتو وعناوين IP المجرّدة ومعلومات التشغيل للنماذج على الجهاز؛ وأضاف 1.11.0 (13 ديسمبر 2026) وضع Task الذي يتصفح فيه النموذج الويب في نافذة عائمة ويعيد جدول بيانات أو ملف PDF، وإدخال الصور للنماذج المرئية على الجهاز. وتطبيق Connect لنظام Mac متوقف رسمياً ويعمل حتى 31 ديسمبر 2026 بحسب lmmini.com.',
+            'الإصدار المعتمد: 1.11.1 الصادر في 20 ديسمبر 2026، وهو آخر تحديث للمشروع عُثر عليه، لذا لا ينطبق تحذير الإهمال. يتطلب الوضع المتصل تشغيل LM Studio أو Ollama أو Jan AI أو oMLX على حاسوب. بحسب ملاحظات الإصدار أضاف 1.11.1 اللغتين الدنماركية والإسبرانتو وعناوين IP المجرّدة ومعلومات التشغيل للنماذج على الجهاز؛ وأضاف 1.11.0 (13 ديسمبر 2026) وضع Task الذي يتصفح فيه النموذج الويب في نافذة عائمة ويعيد جدول بيانات أو ملف PDF، وإدخال الصور للنماذج المرئية على الجهاز. وتطبيق Connect لنظام Mac متوقف رسمياً ويعمل حتى 31 ديسمبر 2026 بحسب lmmini.com.',
         },
         pricing: {
           id: 'pricing',
@@ -3064,7 +3064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'open-core',
           title: 'النواة المجانية وميزات Pro',
           content: [
-            '**ينشر المطوّر النواة المجانية بترخيص MIT على [GitHub](https://github.com/slim-elephant/lm-mini)، أما ميزات Pro ونسخ المتاجر الرسمية فمغلقة.** يصف ملف README المستودع بأنه “exported snapshot” استُبدلت فيه شيفرة Pro بأجزاء بديلة، وبحسب شروط lmmini.com فإن اسم LM Mini وشعاره مملوكان ملكية خاصة.',
+            '**ينشر المطوّر النواة المجانية بترخيص MIT على [GitHub](https://github.com/slim-elephant/lm-mini)، أما ميزات Pro ونسخ المتاجر الرسمية فتحتوي على مكوّنات مغلقة.** يصف ملف README المستودع بأنه “exported snapshot” استُبدلت فيه شيفرة Pro بأجزاء بديلة، وبحسب شروط lmmini.com فإن اسم LM Mini وشعاره مملوكان ملكية خاصة.',
           ],
           columns: [
             'المجال',
@@ -3132,14 +3132,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**لدى LM Mini سياستا خصوصية بتاريخين مختلفين، وتصف بطاقة الخصوصية في App Store التطبيق بأنه “Data Not Collected” بحسب إقرار المطوّر.**',
             'تقول السياسة المرتبطة من App Store (neuro9.net، بتاريخ 16 أغسطس 2025) إن التطبيق لا يجمع بيانات شخصية ولا يخزّنها ولا ينقلها إلى خوادم خارجية أو أطراف ثالثة، وإن كل المعالجة تجري بين جهازك وخادم LM Studio المحلي، وإنه لا توجد خدمات تحليلات أو إعلانات من أطراف ثالثة. وهي أسبق من النماذج على الجهاز وOllama والوصول البعيد ومزوّدي السحابة.',
-            'تقول سياسة lmmini.com (بتاريخ 6 أكتوبر 2026) إن المحادثات تبقى محلية افتراضياً وإن الدردشة العادية تذهب إلى الخادم الذي تُعدّه لا إلى خادم تابع لـ LM Mini. وتقول إن المرحّل يمرّر حزماً مشفّرة ولا يخزّن المحادثات، وإن مزامنة iCloud والنسخة الاحتياطية المشفّرة بعبارة مرور خاصة بك اختياريتان. وتضيف أن تطبيقات المتاجر قد تتصل بـ Google Firebase بمعرّف حساب مجهول وأحداث Firebase Analytics مثل فتح التطبيق والمنصة ومشاهدات شاشة الاشتراك وأول عملية شراء، “وليس نص المحادثات أو الأوامر” (بمعنى تقريبي)، وإن النسخ المبنية من الشيفرة المصدرية تأتي دون إعداد Firebase.',
+            'تقول سياسة lmmini.com (بتاريخ 6 أكتوبر 2026) إن المحادثات تبقى محلية افتراضياً وإن الدردشة العادية تذهب إلى الخادم الذي تُعدّه لا إلى خادم تابع لـ LM Mini. وتقول إن المرحّل يمرّر حزماً مشفّرة ولا يخزّن المحادثات، وإن مزامنة iCloud والنسخة الاحتياطية المشفّرة بعبارة مرور خاصة بك اختياريتان. وتضيف أن تطبيقات المتاجر قد تتصل بـ Google Firebase بمعرّف حساب تصفه السياسة بأنه مجهول وأحداث Firebase Analytics مثل فتح التطبيق والمنصة ومشاهدات شاشة الاشتراك وأول عملية شراء، “وليس نص المحادثات أو الأوامر” (بمعنى تقريبي)، وإن النسخ المبنية من الشيفرة المصدرية تأتي دون إعداد Firebase.',
             'ويقول قسم “أمان البيانات” في Google Play، بحسب إقرار المطوّر، إنه لا تُجمع بيانات ولا تُشارك مع أطراف ثالثة.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                'شيفرة النواة علنية، لكن ميزات Pro ونسخ المتاجر مغلقة، ولم تفحص PromptQuorum حركة الشبكة. تذكر سياسة lmmini.com أداة Firebase Analytics بينما تقول بطاقة App Store “Data Not Collected”، ولا تستطيع هذه المراجعة تحديد كيف يجتمع الأمران. على من يستخدم مزوّدي السحابة أو الوصول البعيد أو النسخ الاحتياطية أن يتحقق داخل التطبيق من البيانات التي تغادر الجهاز.',
+                'شيفرة النواة علنية، لكن ميزات Pro ونسخ المتاجر الرسمية تحتوي بحسب المطوّر على مكوّنات مغلقة، ولم تفحص PromptQuorum حركة الشبكة. تذكر سياسة lmmini.com أداة Firebase Analytics بينما تقول بطاقة App Store “Data Not Collected”، ولا تستطيع هذه المراجعة تحديد كيف يجتمع الأمران. على من يستخدم مزوّدي السحابة أو الوصول البعيد أو النسخ الاحتياطية أن يتحقق داخل التطبيق من البيانات التي تغادر الجهاز.',
             },
           ],
         },
@@ -3155,12 +3155,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
-          title: 'ما لم نتمكن من التحقق منه',
+          title: 'ما لم تتمكن PromptQuorum من التحقق منه',
           items: [
             '**السلوك العملي.** لم تقِس هذه المراجعة زمن الإجابة ولم تختبر الاستخدام دون اتصال ولم تقِس البطارية والتخزين.',
             '**أي نسخة تقفل أي ميزة.** لم تتحقق PromptQuorum من ميزات Pro التي تقفلها تطبيقات المتاجر. كما تعطي المصادر أعداداً مختلفة للنماذج الأولية المجانية: يقول README على GitHub ستة، وتقول صفحات التوثيق والتنزيل والمصدر المفتوح في lmmini.com أربعة، وتقول صفحة Getting started ستة.',
             '**المرحّل البعيد والتحليلات.** تصف سياسة lmmini.com مرحّلاً مشفّراً وأداة Firebase Analytics دون نص المحادثات. لم تختبر PromptQuorum المسار ولا التشفير، وتقول بطاقة App Store “Data Not Collected”.',
-            '**صعوبات الإعداد وشكاوى جدار الدفع.** تصف مراجعات App Store مشكلات: لم يطلب iOS قط الوصول إلى الشبكة المحلية (9 مارس 2026)؛ وأن تطبيق سطح مكتب مساعداً مطلوب، وهو ما يصفه المطوّر بأنه غير صحيح (15 يوليو 2026)؛ وأن التطبيق مليء بتنبيهات الاشتراك، ويرد المطوّر بأن الدردشة مع LM Studio مجانية (10 أغسطس 2026). وتقول مراجعات Google Play إن النماذج المحلية خلف جدار دفع، وهو ما ينفيه المطوّر (6 أكتوبر 2026)، وإن Pro مرتفع السعر (4 نوفمبر 2026).',
+            '**صعوبات الإعداد وشكاوى جدار الدفع.** تصف مراجعات App Store مشكلات: لم يطلب iOS قط الوصول إلى الشبكة المحلية (9 مارس 2026)؛ وأن تطبيق سطح مكتب مساعداً مطلوب، وهو ما يصفه المطوّر بأنه غير صحيح (15 يوليو 2026)؛ وأن التطبيق مليء بتنبيهات الاشتراك، ويرد المطوّر بأن الدردشة مع LM Studio مجانية (10 أغسطس 2026). وتقول إحدى مراجعات Google Play إن النماذج المحلية خلف جدار دفع، وهو ما ينفيه المطوّر (6 أكتوبر 2026)، وتقول مراجعة أخرى إن Pro مرتفع السعر (4 نوفمبر 2026).',
             '**نسخة Mac.** تغطي صفحة App Store أجهزة iPhone وiPad وMac، بينما يذكر lmmini.com أن LM Mini Home هو التنزيل الرئيسي لـ Mac؛ ولم تقارن PromptQuorum بينهما.',
             '**اللغات.** يذكر App Store الإنجليزية فقط، ويذكر README الإنجليزية والألمانية والإسبانية والفرنسية والروسية والصينية، وأضاف الإصدار 1.11.1 الدنماركية والإسبرانتو.',
             '**الوصول مدى الحياة.** تربطه الشروط بالمدة التي يعرض فيها المطوّر التطبيق ويصونه تجارياً.',
@@ -3252,7 +3252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: 'الخلاصة',
           content:
-            'LM Mini عميل دردشة غني بالميزات لأجهزة iPhone وiPad وAndroid وMac، ويتعامل مع “المحلي” بوصفه طيفاً: نماذج على الهاتف ونماذج على حاسوبك الخاص ومسار بعيد إليه وواجهات سحابية اختيارية. ويُظهر سجل إصدارات App Store 25 إصداراً بين 8 سبتمبر و20 ديسمبر 2026. ومما يحسب له بحسب المصادر نواة MIT علنية وفصل موثّق بين Free وPro. أما حدوده فميزات Pro ونسخ المتاجر المغلقة، وسياسة خصوصية مرتبطة من App Store يعود تاريخها إلى أغسطس 2025، وذكر Firebase Analytics بجانب بطاقة “Data Not Collected”، ومراجعات تذكر صعوبات الإعداد وجدار الدفع. يناسب من يشغّل LM Studio أو Ollama أو Jan AI بالفعل؛ ومن يريد تطبيقاً مفتوح المصدر بالكامل على الجهاز فليقارن [Private Mind](/ar/power-local-llm/private-mind-review) أو [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)، ومن يريد تطبيق LM Studio نفسه للجوال فليقرأ [مراجعة Locally AI](/ar/power-local-llm/locally-ai-review).',
+            'LM Mini عميل دردشة غني بالميزات لأجهزة iPhone وiPad وAndroid وMac، ويتعامل مع “المحلي” بوصفه طيفاً: نماذج على الهاتف ونماذج على حاسوبك الخاص ومسار بعيد إليه وواجهات سحابية اختيارية. ويسرد سجل إصدارات App Store آخر 25 إصداراً، من 8 سبتمبر إلى 20 ديسمبر 2026. ومما يحسب له بحسب المصادر نواة MIT علنية وفصل موثّق بين Free وPro. أما حدوده فالمكوّنات المغلقة في ميزات Pro ونسخ المتاجر، وسياسة خصوصية مرتبطة من App Store يعود تاريخها إلى أغسطس 2025، وذكر Firebase Analytics بجانب بطاقة “Data Not Collected”، ومراجعات تذكر صعوبات الإعداد وجدار الدفع. يناسب من يشغّل LM Studio أو Ollama أو Jan AI بالفعل؛ ومن يريد تطبيقاً مفتوح المصدر بالكامل على الجهاز فليقارن [Private Mind](/ar/power-local-llm/private-mind-review) أو [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)، ومن يريد تطبيق LM Studio نفسه للجوال فليقرأ [مراجعة Locally AI](/ar/power-local-llm/locally-ai-review).',
         },
         sources: {
           id: 'sources',
@@ -3338,7 +3338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           bullets: [
             '在 [App Store](https://apps.apple.com/us/app/lm-mini/id6751125309) 和 [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=zh_CN) 免费下载，Pro 档位以应用内购买出售。',
             '最新版本为 1.11.1，发布于 2026 年 12 月 20 日（App Store 版本记录，2026 年 12 月 22 日读取）。',
-            '据开发者称，核心在 [GitHub](https://github.com/slim-elephant/lm-mini) 上采用 MIT 许可证；Pro 功能和商店版本不公开。',
+            '据开发者称，核心在 [GitHub](https://github.com/slim-elephant/lm-mini) 上采用 MIT 许可证；Pro 功能和官方商店版本包含不公开的组件。',
           ],
           updatedDate: '2026-12',
         },
@@ -3381,7 +3381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'who-should-use',
         },
         {
-          label: '我们无法核实的内容',
+          label: 'PromptQuorum 无法核实的内容',
           anchor: 'who-should-not-use',
         },
         {
@@ -3521,7 +3521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'open-core',
           title: '免费核心与 Pro 功能',
           content: [
-            '**开发者在 [GitHub](https://github.com/slim-elephant/lm-mini) 上以 MIT 许可证发布免费核心，Pro 功能和官方商店版本不公开。** README 称该仓库是“exported snapshot”，其中的 Pro 代码已替换为占位实现；据 lmmini.com 的条款，LM Mini 的名称和标志为专有。',
+            '**开发者在 [GitHub](https://github.com/slim-elephant/lm-mini) 上以 MIT 许可证发布免费核心，Pro 功能和官方商店版本包含不公开的组件。** README 称该仓库是“exported snapshot”，其中的 Pro 代码已替换为占位实现；据 lmmini.com 的条款，LM Mini 的名称和标志为专有。',
           ],
           columns: [
             '领域',
@@ -3589,14 +3589,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**LM Mini 有两份日期不同的隐私政策，App Store 的隐私标签按开发者申报显示“未收集数据”。**',
             'App Store 链接的政策（neuro9.net，日期为 2025 年 8 月 16 日）称，应用不会收集、存储或向外部服务器或第三方传输个人数据，所有处理都在你的设备与本地 LM Studio 服务器之间进行，也没有第三方分析或广告服务。它早于设备端模型、Ollama、远程访问和云端服务商。',
-            'lmmini.com 的政策（日期为 2026 年 10 月 6 日）称，聊天默认保留在本地，普通聊天发送到你配置的后端，而不是 LM Mini 的服务器；中继转发加密数据包且不存储聊天；iCloud 同步和用你自己的口令加密的备份是可选的。政策还称，商店版应用可能连接 Google Firebase，使用匿名账户 ID 和 Firebase Analytics 事件，如应用打开、平台、付费页面浏览和首次购买，“不包含聊天文本或提示词”（大意）；从源代码自行构建的版本不带 Firebase 配置。',
+            'lmmini.com 的政策（日期为 2026 年 10 月 6 日）称，聊天默认保留在本地，普通聊天发送到你配置的后端，而不是 LM Mini 的服务器；中继转发加密数据包且不存储聊天；iCloud 同步和用你自己的口令加密的备份是可选的。政策还称，商店版应用可能连接 Google Firebase，使用政策称为匿名的账户 ID 和 Firebase Analytics 事件，如应用打开、平台、付费页面浏览和首次购买，“不包含聊天文本或提示词”（大意）；从源代码自行构建的版本不带 Firebase 配置。',
             'Google Play 的“数据安全”部分按开发者申报称，没有收集数据，也没有与第三方共享数据。',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                '核心源代码是公开的，但 Pro 功能和商店版本不公开，PromptQuorum 也没有检查网络流量。lmmini.com 的政策列出了 Firebase Analytics，而 App Store 标签显示“未收集数据”；本评测无法说明二者如何并存。使用云端服务商、远程访问或备份的用户，应在应用内确认哪些数据会离开设备。',
+                '核心源代码是公开的，但据开发者称，Pro 功能和官方商店版本包含不公开的组件，PromptQuorum 也没有检查网络流量。lmmini.com 的政策列出了 Firebase Analytics，而 App Store 标签显示“未收集数据”；本评测无法说明二者如何并存。使用云端服务商、远程访问或备份的用户，应在应用内确认哪些数据会离开设备。',
             },
           ],
         },
@@ -3612,12 +3612,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
-          title: '我们无法核实的内容',
+          title: 'PromptQuorum 无法核实的内容',
           items: [
             '**实际使用表现。** 本评测没有计时响应、测试离线使用，也没有测量电量和存储占用。',
             '**哪个版本锁定哪些功能。** PromptQuorum 没有核实商店版应用锁定了哪些 Pro 功能。各来源给出的免费入门模型数量也不一致：GitHub README 称六个，lmmini.com 的文档、下载和开源页面称四个，其 Getting started 页面称六个。',
             '**远程中继与分析。** lmmini.com 的政策描述了加密中继和不含聊天文本的 Firebase Analytics。PromptQuorum 没有测试路由或加密，App Store 标签显示“未收集数据”。',
-            '**设置障碍与付费墙投诉。** App Store 评价描述了一些问题：iOS 从未请求本地网络访问（2026 年 3 月 9 日）；需要桌面配套应用，开发者称这不属实（2026 年 7 月 15 日）；应用充满订阅提示，开发者回复称与 LM Studio 聊天是免费的（2026 年 8 月 10 日）。Google Play 评价称本地模型被付费墙挡住，开发者对此表示异议（2026 年 10 月 6 日），并称 Pro 价格过高（2026 年 11 月 4 日）。',
+            '**设置障碍与付费墙投诉。** App Store 评价描述了一些问题：iOS 从未请求本地网络访问（2026 年 3 月 9 日）；需要桌面配套应用，开发者称这不属实（2026 年 7 月 15 日）；应用充满订阅提示，开发者回复称与 LM Studio 聊天是免费的（2026 年 8 月 10 日）。一条 Google Play 评价称本地模型被付费墙挡住，开发者对此表示异议（2026 年 10 月 6 日）；另一条评价称 Pro 价格过高（2026 年 11 月 4 日）。',
             '**Mac 版本。** App Store 页面涵盖 iPhone、iPad 和 Mac，而 lmmini.com 将 LM Mini Home 列为 Mac 的主要下载；PromptQuorum 没有对比两者。',
             '**语言。** App Store 只列出英语，README 列出英语、德语、西班牙语、法语、俄语和中文，1.11.1 版增加了丹麦语和世界语。',
             '**买断使用权。** 条款将其与开发者商业性地提供并维护该应用的期间挂钩。',
@@ -3709,7 +3709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: '结论',
           content:
-            'LM Mini 是适用于 iPhone、iPad、Android 和 Mac、功能丰富的聊天客户端，它把“本地”看作一个连续范围：手机上的模型、你自己电脑上的模型、通往它的远程路径以及可选的云端 API。App Store 的版本记录显示，2026 年 9 月 8 日至 12 月 20 日共有 25 个版本。据各来源，值得肯定的是公开的 MIT 核心和有文档说明的 Free 与 Pro 划分。局限在于 Pro 功能和商店版本不公开、App Store 链接的隐私政策日期为 2025 年 8 月、Firebase Analytics 的说明与“未收集数据”标签并存，以及反映设置和付费墙障碍的评价。它适合已经在运行 LM Studio、Ollama 或 Jan AI 的读者；想要完全开源的设备端应用，请对比 [Private Mind](/zh/power-local-llm/private-mind-review) 或 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)；想要 LM Studio 自己的移动应用，请阅读 [Locally AI 评测](/zh/power-local-llm/locally-ai-review)。',
+            'LM Mini 是适用于 iPhone、iPad、Android 和 Mac、功能丰富的聊天客户端，它把“本地”看作一个连续范围：手机上的模型、你自己电脑上的模型、通往它的远程路径以及可选的云端 API。App Store 的版本记录列出最近 25 个版本，时间为 2026 年 9 月 8 日至 12 月 20 日。据各来源，值得肯定的是公开的 MIT 核心和有文档说明的 Free 与 Pro 划分。局限在于 Pro 功能和商店版本中不公开的组件、App Store 链接的隐私政策日期为 2025 年 8 月、Firebase Analytics 的说明与“未收集数据”标签并存，以及反映设置和付费墙障碍的评价。它适合已经在运行 LM Studio、Ollama 或 Jan AI 的读者；想要完全开源的设备端应用，请对比 [Private Mind](/zh/power-local-llm/private-mind-review) 或 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)；想要 LM Studio 自己的移动应用，请阅读 [Locally AI 评测](/zh/power-local-llm/locally-ai-review)。',
         },
         sources: {
           id: 'sources',
@@ -3795,7 +3795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           bullets: [
             '[App Store](https://apps.apple.com/kr/app/lm-mini/id6751125309)와 [Google Play](https://play.google.com/store/apps/details?id=net.neuro9.lmmini&hl=ko)에서 무료이며, Pro 등급은 앱 내 구입으로 판매됩니다.',
             '최신 버전은 1.11.1로 2026년 12월 20일에 나왔습니다(App Store 버전 기록, 2026년 12월 22일에 읽음).',
-            '개발자에 따르면 코어는 [GitHub](https://github.com/slim-elephant/lm-mini)에서 MIT 라이선스이고, Pro 기능과 스토어 빌드는 비공개입니다.',
+            '개발자에 따르면 코어는 [GitHub](https://github.com/slim-elephant/lm-mini)에서 MIT 라이선스입니다. Pro 기능과 공식 스토어 빌드에는 비공개 구성요소가 들어 있습니다.',
           ],
           updatedDate: '2026-12',
         },
@@ -3838,7 +3838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           anchor: 'who-should-use',
         },
         {
-          label: '확인하지 못한 사항',
+          label: 'PromptQuorum이 확인하지 못한 사항',
           anchor: 'who-should-not-use',
         },
         {
@@ -3978,7 +3978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'open-core',
           title: '무료 코어와 Pro 기능',
           content: [
-            '**개발자는 무료 코어를 [GitHub](https://github.com/slim-elephant/lm-mini)에서 MIT 라이선스로 공개하며, Pro 기능과 공식 스토어 빌드는 비공개입니다.** README는 이 저장소를 Pro 코드가 스텁으로 대체된 “exported snapshot”이라고 설명하고, lmmini.com 약관에 따르면 LM Mini 이름과 로고는 독점 자산입니다.',
+            '**개발자는 무료 코어를 [GitHub](https://github.com/slim-elephant/lm-mini)에서 MIT 라이선스로 공개하며, Pro 기능과 공식 스토어 빌드에는 비공개 구성요소가 들어 있습니다.** README는 이 저장소를 Pro 코드가 스텁으로 대체된 “exported snapshot”이라고 설명하고, lmmini.com 약관에 따르면 LM Mini 이름과 로고는 독점 자산입니다.',
           ],
           columns: [
             '영역',
@@ -4046,14 +4046,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**LM Mini에는 날짜가 다른 두 개의 개인정보 처리방침이 있으며, App Store 개인정보 라벨은 개발자의 신고에 따라 “데이터 수집 없음”입니다.**',
             'App Store에 연결된 방침(neuro9.net, 2025년 8월 16일자)은 앱이 개인 데이터를 외부 서버나 제3자에게 수집·저장·전송하지 않고, 모든 처리가 기기와 로컬 LM Studio 서버 사이에서 이뤄지며, 제3자 분석이나 광고 서비스가 없다고 밝힙니다. 이 방침은 기기 내 모델, Ollama, 원격 접속, 클라우드 제공업체가 등장하기 전의 것입니다.',
-            'lmmini.com 방침(2026년 10월 6일자)은 채팅이 기본적으로 로컬에 남고, 일반 채팅은 LM Mini 서버가 아니라 직접 설정한 백엔드로 간다고 밝힙니다. 릴레이는 암호화된 패킷을 전달할 뿐 채팅을 저장하지 않으며, iCloud 동기화와 직접 정한 암호문구로 암호화한 백업은 선택 사항이라고 합니다. 또한 스토어 앱은 Google Firebase에 연결할 수 있고, 익명 계정 ID와 앱 실행, 플랫폼, 결제 화면 조회, 첫 구매 같은 Firebase Analytics 이벤트를 쓰지만 “채팅 텍스트나 프롬프트는 아님”(취지)이라고 하며, 소스에서 직접 빌드한 버전에는 Firebase 설정이 없다고 합니다.',
+            'lmmini.com 방침(2026년 10월 6일자)은 채팅이 기본적으로 로컬에 남고, 일반 채팅은 LM Mini 서버가 아니라 직접 설정한 백엔드로 간다고 밝힙니다. 릴레이는 암호화된 패킷을 전달할 뿐 채팅을 저장하지 않으며, iCloud 동기화와 직접 정한 암호문구로 암호화한 백업은 선택 사항이라고 합니다. 또한 스토어 앱은 Google Firebase에 연결할 수 있고, 정책이 익명이라고 하는 계정 ID와 앱 실행, 플랫폼, 결제 화면 조회, 첫 구매 같은 Firebase Analytics 이벤트를 쓰지만 “채팅 텍스트나 프롬프트는 아님”(취지)이라고 하며, 소스에서 직접 빌드한 버전에는 Firebase 설정이 없다고 합니다.',
             'Google Play의 “데이터 보안” 섹션은 개발자의 신고에 따라 수집되는 데이터도, 제3자와 공유되는 데이터도 없다고 밝힙니다.',
           ],
           callouts: [
             {
               type: 'note',
               text:
-                '코어 소스 코드는 공개되어 있지만 Pro 기능과 스토어 빌드는 비공개이며, PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. lmmini.com 방침은 Firebase Analytics를 언급하는데 App Store 라벨은 “데이터 수집 없음”이라고 하므로, 이 리뷰는 두 내용이 어떻게 양립하는지 판단할 수 없습니다. 클라우드 제공업체, 원격 접속, 백업을 쓰는 분은 어떤 데이터가 기기 밖으로 나가는지 앱 안에서 확인하세요.',
+                '코어 소스 코드는 공개되어 있지만 개발자에 따르면 Pro 기능과 공식 스토어 빌드에는 비공개 구성요소가 들어 있으며, PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. lmmini.com 방침은 Firebase Analytics를 언급하는데 App Store 라벨은 “데이터 수집 없음”이라고 하므로, 이 리뷰는 두 내용이 어떻게 양립하는지 판단할 수 없습니다. 클라우드 제공업체, 원격 접속, 백업을 쓰는 분은 어떤 데이터가 기기 밖으로 나가는지 앱 안에서 확인하세요.',
             },
           ],
         },
@@ -4069,7 +4069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         whoShouldNotUse: {
           id: 'who-should-not-use',
-          title: '확인하지 못한 사항',
+          title: 'PromptQuorum이 확인하지 못한 사항',
           items: [
             '**실제 사용 동작.** 이 리뷰는 응답 시간을 재거나 오프라인 사용을 테스트하거나 배터리와 저장 공간을 측정하지 않았습니다.',
             '**어떤 빌드가 어떤 기능을 잠그는지.** 스토어 앱이 어떤 Pro 기능을 잠그는지는 확인하지 않았습니다. 무료 스타터 모델 수도 출처마다 다릅니다. GitHub README는 6개, lmmini.com의 문서·다운로드·오픈소스 페이지는 4개, Getting started 페이지는 6개라고 합니다.',
@@ -4166,7 +4166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'verdict',
           title: '결론',
           content:
-            'LM Mini는 iPhone, iPad, Android, Mac용의 기능이 풍부한 채팅 클라이언트로, “로컬”을 하나의 스펙트럼으로 다룹니다. 휴대폰의 모델, 내 컴퓨터의 모델, 그곳으로 가는 원격 경로, 선택형 클라우드 API입니다. App Store 버전 기록에는 2026년 9월 8일부터 12월 20일까지 25개 릴리스가 있습니다. 출처에 따르면 공개된 MIT 코어와 문서화된 Free와 Pro 구분은 강점입니다. 한계는 비공개인 Pro 기능과 스토어 빌드, 2025년 8월자 App Store 연결 개인정보 방침, “데이터 수집 없음” 라벨과 나란히 있는 Firebase Analytics 언급, 설정과 결제 화면 불만을 전하는 리뷰입니다. 이미 LM Studio, Ollama, Jan AI를 운영하는 독자에게 맞습니다. 완전한 오픈소스 기기 내 앱을 찾는다면 [Private Mind](/ko/power-local-llm/private-mind-review)나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)를, LM Studio의 공식 모바일 앱을 원한다면 [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review)를 보세요.',
+            'LM Mini는 iPhone, iPad, Android, Mac용의 기능이 풍부한 채팅 클라이언트로, “로컬”을 하나의 스펙트럼으로 다룹니다. 휴대폰의 모델, 내 컴퓨터의 모델, 그곳으로 가는 원격 경로, 선택형 클라우드 API입니다. App Store 버전 기록에는 최근 25개 릴리스가 2026년 9월 8일부터 12월 20일까지 나열되어 있습니다. 출처에 따르면 공개된 MIT 코어와 문서화된 Free와 Pro 구분은 강점입니다. 한계는 Pro 기능과 스토어 빌드에 들어 있는 비공개 구성요소, 2025년 8월자 App Store 연결 개인정보 방침, “데이터 수집 없음” 라벨과 나란히 있는 Firebase Analytics 언급, 설정과 결제 화면 불만을 전하는 리뷰입니다. 이미 LM Studio, Ollama, Jan AI를 운영하는 독자에게 맞습니다. 완전한 오픈소스 기기 내 앱을 찾는다면 [Private Mind](/ko/power-local-llm/private-mind-review)나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)를, LM Studio의 공식 모바일 앱을 원한다면 [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review)를 보세요.',
         },
         sources: {
           id: 'sources',

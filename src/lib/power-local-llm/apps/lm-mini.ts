@@ -25,7 +25,7 @@ export const app: ToolRecord = {
   platforms: ['ios', 'ipados', 'mac', 'android'], // iPhone and iPad (iOS 16+), Android 7.0+ (Google Play, per lmmini.com), Mac via the App Store listing (macOS 14+) and LM Mini Home; Apple Watch (watchOS 10+) too; Windows/Linux only through the Connect relay companion
   worksWith: ['LM Studio', 'Ollama', 'Jan', 'oMLX', 'ComfyUI', 'Automatic1111', 'SearXNG', 'OpenAI', 'OpenRouter', 'Mistral', 'DeepSeek', 'Google Gemini'],
   engine: 'both', // downloads and runs models on the phone itself AND connects to external servers; the on-device runtime is not named
-  license: 'MIT (core); Pro features and store builds closed', // GitHub slim-elephant/lm-mini is MIT, an exported snapshot with Pro stubs (lmmini.com/open-source.html)
+  license: 'MIT (core); Pro components in store builds closed', // GitHub slim-elephant/lm-mini is MIT, an exported snapshot with Pro stubs (lmmini.com/open-source.html)
   price: 'freemium', // free download; in-app purchases (US storefront: $4.99 monthly, $29.99 yearly, $119.99 lifetime)
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // on-device: "enough free storage and memory for the model you pick"; connected: the server's hardware
   stars: 7, // GitHub slim-elephant/lm-mini, read 2026-12-22
@@ -63,7 +63,7 @@ export const app: ToolRecord = {
     version: '1.11.1',
     versionSourceUrl: 'https://apps.apple.com/us/app/lm-mini/id6751125309',
   },
-  verdict: 'Worth a look for iPhone, iPad and Android users who already run LM Studio, Ollama or Jan at home and want one app for that and for on-device chat, if they accept closed Pro features and store builds, an App Store privacy policy that dates from August 2025 and a Firebase Analytics statement next to a "Data Not Collected" label.',
+  verdict: 'Worth a look for iPhone, iPad and Android users who already run LM Studio, Ollama or Jan at home and want one app for that and for on-device chat, if they accept closed components in the Pro features and store builds, an App Store privacy policy that dates from August 2025 and a Firebase Analytics statement next to a "Data Not Collected" label.',
   lastVerifiedDate: '2026-12-22',
   lastUpstreamUpdate: '2026-12-20', // App Store version history: 1.11.1 released 2026-12-20 (newer than the GitHub push 2026-12-19 and Google Play update 2026-12-18)
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/lm-mini/id6751125309',
