@@ -2159,6 +2159,11 @@
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
   },
+  "silverbullet": {
+    "cluster": "power-local-llm",
+    "urlSlug": "silverbullet-review",
+    "url": "/power-local-llm/silverbullet-review"
+  },
   "netron": {
     "cluster": "power-local-llm",
     "urlSlug": "netron-review",
