@@ -8,7 +8,7 @@ export const app: ToolRecord = {
   name: 'Weaviate',
   categories: ['vector-databases'],
   interfaces: ['cli', 'library', 'web'],
-  locality: 'local', // fully self-hostable server; Weaviate Cloud is a separate managed offering, verified 2026-09-18
+  locality: 'local', // fully self-hostable server; Weaviate Cloud is a separate managed offering, read on 2026-09-18
   platforms: ['selfhosted'], // researched 2026-11-01 — docs.weaviate.io/deploy: Docker / Kubernetes; no native Windows support per the docs
   worksWith: ['LangChain', 'LlamaIndex'],
   engine: 'library',
@@ -32,7 +32,7 @@ export const app: ToolRecord = {
     ko: '벡터 검색과 구조화된 필터링을 결합한 AI·RAG 애플리케이션용 오픈소스 벡터 데이터베이스',
   },
   reviewSlug: 'weaviate-review', // dedicated PromptQuorum review — added 2026-09-19
-  // Comparison attributes: each value verified against the project's official README/site on 2026-09-20 and re-checked against weaviate.io edition and pricing pages on 2026-12-22 (no change); a missing key = not stated there, never false.
+  // Comparison attributes: each value read from the project's official README/site on 2026-09-20 and read again on weaviate.io edition and pricing pages on 2026-12-22 (no change); a missing key = not stated there, never false.
   compare: { dockerDeploy: true, hybridSearch: true, metadataFilter: true, clustered: true, managedCloud: true },
   lastVerifiedDate: '2026-12-22',
   lastUpstreamUpdate: '2026-12-21', // GitHub API pushed_at 2026-12-21 (latest release v1.41.3 on 2026-12-10), read 2026-12-22
