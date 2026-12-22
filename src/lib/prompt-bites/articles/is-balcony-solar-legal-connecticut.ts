@@ -13,8 +13,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/is-balcony-solar-legal-connecticut-overview-hero-en.webp',
     title: 'Is Balcony Solar Legal in Connecticut?',
     dateModified: '2026-12-22',
-    seoTitle: 'Balcony Solar in Connecticut: Is It Legal? | Prompt Bites',
-    metaDescription: 'Connecticut Public Act 26-127 (HB 5340) exempts plug-in solar up to 1,200 W from utility interconnection agreements since Oct 1, 2026. Not legal advice.',
+    seoTitle: 'CT Balcony Solar: Legal in Connecticut? | Prompt Bites',
+    metaDescription: 'CT balcony solar law: Public Act 26-127 (HB 5340) exempts plug-in solar up to 1,200 W from utility interconnection deals since Oct 2026. Not legal advice.',
     publishDate: '2026-07-16',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'is-balcony-solar-legal-new-york',
     ],
     is_living_page: false,
-    leadAnswerBlock: '**Connecticut Public Act 26-127 (HB 5340), in effect since October 1, 2026, exempts plug-in solar devices of up to 1,200 W from utility interconnection agreements if they meet its conditions: UL certification, UL 1741, one device per meter and code compliance.**',
+    leadAnswerBlock: '**Connecticut (CT) Public Act 26-127 (HB 5340), in effect since October 1, 2026, exempts plug-in solar devices of up to 1,200 W from utility interconnection agreements if they meet its conditions: UL certification, UL 1741, one device per meter and code compliance.**',
     quickAnswerTop: {
       en: {
         question: 'Is balcony solar legal in Connecticut?',
@@ -64,7 +64,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
       },
       body1: {
-        title: 'Is Plug-In Solar Legal in Connecticut? What Section 9 Requires',
+        title: 'Is Balcony or Plug-In Solar Legal in Connecticut (CT)? What Section 9 Requires',
         content: [
           '<strong>According to Section 9 of Connecticut Public Act 26-127 (text read on December 22, 2026), a "portable solar generation device" is a solar photovoltaic device that is not permanently affixed to a structure, has a maximum output of 1,200 watts and is designed to connect through a standard 120-volt outlet behind the customer\'s meter.</strong> The Act adds conditions: the device is meant mainly to offset part of the customer\'s own consumption, meets the State Building Code, the National Electrical Code (NFPA 70) and IEEE 1547, holds a certification from Underwriters Laboratories, or a comparable lab recognized nationally, and meets UL 1741, includes a feature that stops it from energizing the building during a power outage, and carries a consumer warning that excess generation is charged as usage unless the customer\'s meter allows net metering.',
           'A device that meets these conditions is exempt from interconnection-agreement requirements set by the Public Utilities Regulatory Authority, provided no more than one such device is used behind a meter. The electric utility may not require approval, charge a fee (beyond charges from the device\'s own use) or add controls, and it is not liable for damage or injury caused by the device. The Act states that it does not exempt devices from the State Building Code, the Fire Safety Code, the State Fire Prevention Code or local ordinances. Section 10, also effective October 1, 2026, tells code officials to consider safe-installation provisions in their next code amendments.',
@@ -114,7 +114,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Quick Answers About Connecticut Balcony Solar',
         faqs: [
           {
-            q: 'Is plug-in solar legal in Connecticut right now?',
+            q: 'Is plug-in solar legal in Connecticut (CT) right now?',
             a: 'According to Public Act 26-127, Section 9 has applied since October 1, 2026 and exempts qualifying devices (up to 1,200 W, UL-certified, one per meter) from utility interconnection agreements; building and fire codes and local rules still apply. Press reports describe confusion over certification and codes. Not legal advice.',
           },
           {
