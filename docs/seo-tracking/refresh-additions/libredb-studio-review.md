@@ -1,0 +1,550 @@
+
+## 2026-12-22 (vs origin/main)
+- LibreDB Studio is an MIT-licensed database editor at [libredb.org](https://libredb.org) that runs in the browser and is deployed next to your data with Docker, npx or a package manager. It connects to 41 database engines through one interface and adds an optional AI layer that can use a local Ollama
+- **LibreDB Studio is a free, self-hosted SQL editor that, by its own description, connects to 41 database engines from one browser tab and can send AI questions to a local Ollama model.** The AI stays off until you configure a model.
+- Yes, according to its README and security page: you can point it at Ollama, LM Studio or any OpenAI-compatible endpoint, and with no model configured the AI is switched off. The project also lists 51 models it measured for Agent mode, all but one as Ollama tags; PromptQuorum did not test any of them
+- Hosted models such as Gemini or OpenAI see your query and schema, and in Agent mode up to 200 rows per read.
+- Reach: one interface for 41 engines by the website\'s count (the README\'s provider list now names 44), from PostgreSQL, MySQL and SQLite to MongoDB, Redis, ClickHouse and Kubernetes.
+- Agent: the read-only database agent runs only on engines that allow it; the website lists seven, and the 1.3.0 release notes add thirteen more, including Kafka, Prometheus and Trino.
+- Version: 2.5.0 was released on 20 December 2026 (1.0.0 on 17 October 2026), and the repository last received a commit on 22 December 2026.
+- This review is based on the official website, its security page, the public GitHub repository and its documentation, checked on 22 December 2026. It involved no hands-on use, benchmarking or security testing.
+- `code --install-extension libredb.libredb-studio`
+- Version reviewed: 2.5.0, released on 20 December 2026; the repository last received a commit on 22 December 2026 (1.0.0 was released on 17 October 2026). A terminal is required except for the Linux desktop app, and Docker or Node.js 24+ must be available for the first two rows. The README also lists
+- The separate LibreDB Platform, a self-hosted layer for governing database access, is "paid beyond 4 seats", with a free licence for 1 admin and 3 users for 12 months. Per its page it is source-available under the Elastic License 2.0 and does not start without a licence key. The page gives no price a
+- Cloud AI providers bill separately: Gemini, OpenAI and similar APIs are charged by the provider, while a local Ollama model costs only your own hardware. The README states that Studio is MIT-licensed and that one dependency, elkjs, is under EPL-2.0.
+- **The editor is the core product; the AI layer sits on top and stays off until you configure a model.** The items below come from the README, the website and the project\'s documentation.
+- **Editor.** Schema-aware autocomplete, tabs and saved queries, a command palette, visual EXPLAIN plans where the engine supports them, interactive ER diagrams, schema diff with generated migration SQL, and a results grid with filters, a pivot table, charts and CSV, JSON or SQL export.
+- **Engines.** 41 engines through one interface by the website\'s count; the README\'s provider list, generated from the bundled packages, names 44 entries, including the embedded LibreDB store. They include PostgreSQL, MySQL, Oracle, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Snowflake, 
+- **Database agent.** In the README\'s description you state an objective, the agent drafts SQL, reads the results and writes a report whose claims cite them. The agent guide says it is read-only: writes are refused by the engine\'s read-only session or by Studio before they are sent, and on PostgreSQ
+- **Agent coverage.** Agent mode runs only on engines whose provider package grants it. The website lists seven (PostgreSQL, MySQL and MariaDB, SQLite, DuckDB, SQL Server, MongoDB and Kubernetes) and says Oracle and Couchbase have none; the 1.3.0 release notes of 10 November 2026 add reads on 13 more 
+- **Local models.** The project publishes a roster of 51 models that passed its own Agent-mode measurement (six surfaces, five consecutive passing runs each, against its sample database), all but one as Ollama tags such as qwen3:4b, qwen2.5:7b, gemma4:12b and gpt-oss:20b. The measured timings come fro
+- **Storage.** By default (`STORAGE_PROVIDER=local`) connections, saved queries and history live in the browser\'s localStorage; `sqlite` or `postgres` moves them to the server with a private workspace per signed-in user. In a container the SQLite file needs a volume or it is lost when the container i
+- **Governance.** OIDC single sign-on with PKCE, local accounts with two-factor codes and passkeys, role-based access control, an audit log and an MCP server that is off by default; AI-agent and MCP operations appear in the audit trail.
+- **With no model configured there is no agent and no AI feature, so, according to the project\'s data-flow guide, nothing goes to a model provider; with Ollama or a custom endpoint configured, the AI is on even without an API key.** Every model request goes to the one provider you configure. In Agent
+- The security page recommends running the AI against a local Ollama or LM Studio for sensitive data. It also lists its own limits: connection details, including database passwords and SSH keys, sit unencrypted in the browser\'s localStorage whichever storage provider is set. With sqlite or postgres s
+- **The local-model path.** The project lists 51 models that passed its own Agent-mode measurement, run on one Apple M5 Max with 64 GB (project-reported); PromptQuorum ran none of them. The project itself says the measurement does not cover other databases, larger schemas or whether the SQL was right,
+- **Product telemetry.** The privacy policy covers only the website. The data-flow guide says the server\'s other outbound connections go to hosts the operator configures (databases, OIDC issuer, model provider), apart from OpenAI\'s default address and, for npx, a once-per-version download from GitHu
+- **Engine depth.** The website notes per-engine limits, such as no EXPLAIN action on SQL Server or no agent on Oracle; none of the engines was exercised.
+- **Upgrades.** The release notes for 2.0.0 to 2.4.0 list required steps such as store backups; no upgrade was run.
+- **Third-party listings.** The README says database projects list Studio in their documentation; MariaDB\'s page, for example, calls it third-party software that MariaDB does not test, validate or support.
+- [DBeaver](https://github.com/dbeaver/dbeaver)
+- Desktop application (multi-platform)
+- Free Community / Apache 2.0; Pro versions
+- A database client you install on each machine, a better fit if you want no server to run; per its README the Community AI chat offers OpenAI (custom endpoint) and Copilot, and native Ollama support is listed for Pro versions
+- [Chat2DB](/power-local-llm/chat2db-review)
+- Desktop (macOS, Windows, Linux), Docker
+- Community free / source-available
+- AI database client with installers for macOS and Windows, which LibreDB Studio lacks; per its LICENSE the Community edition from 5.3.0 is a modified Apache 2.0 with extra conditions, and its AI uses a model you connect yourself
+- DBeaver and Chat2DB are database clients like LibreDB Studio; Tabby, Continue.dev, Cline and Aider are not database editors but the closest reviewed tools in the same directory category, all built around AI help for code. Competitor details change often; confirm each app\'s current price, license an
+- Not by default: with no model configured the AI is off. If you choose Gemini or OpenAI, the query and schema context go to that provider, and in Agent mode so do the rows each read returns (up to 200).
+- Agent mode runs only on engines whose provider package allows it: the website lists PostgreSQL, MySQL and MariaDB, SQLite, DuckDB, SQL Server, MongoDB and Kubernetes, and the 1.3.0 release notes add thirteen more, such as Kafka, Prometheus and Trino. On every other engine Plan mode still drafts SQL 
+- The Studio is MIT-licensed, which permits commercial use; the separate Platform governance layer is source-available under the Elastic License 2.0 and paid beyond 4 seats.
+- Which local models does the project list for Agent mode?
+- Its documentation lists 51 models that passed its own measurement, all but one as Ollama tags, among them qwen3:4b, qwen2.5:7b, gemma4:12b and gpt-oss:20b. The timings come from one Apple M5 Max with 64 GB, and PromptQuorum did not reproduce them.
+- What should I do before upgrading from 1.x to 2.x?
+- Back up server storage first: per the 2.0.0 release notes, 1.3.0 cannot read credentials saved by 2.x, and a connection with no TLS mode is now opened with certificate verification where the engine offers it. The 2.4.0 notes add steps for OIDC installs.
+- LibreDB Studio is a broad, open-source SQL editor with an AI layer that is optional and can be pointed at a local model. The sources describe it clearly, including its own security limits, and the Studio license is plain MIT. The project moves fast, from 1.0.0 on 17 October to 2.5.0 on 20 December 2
+- [LibreDB Studio website](https://libredb.org) — product description, engines, license and distribution channels, checked 22 December 2026.
+- [LibreDB security model](https://libredb.org/security/) — authentication, credential storage and AI data flow, checked 22 December 2026.
+- [LibreDB Platform page](https://libredb.org/platform/) — the paid governance layer, its license and its free tier, checked 22 December 2026.
+- [libredb/libredb-studio on GitHub](https://github.com/libredb/libredb-studio) — README, license and repository activity, checked 22 December 2026.
+- [LibreDB Studio releases](https://github.com/libredb/libredb-studio/releases) — release notes from 1.0.0 to 2.5.0 (20 December 2026), checked 22 December 2026.
+- [Agent data flow](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_DATA_FLOW.md) — what a model provider receives, checked 22 December 2026.
+- [Agent guide](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_GUIDE.md) — modes, workflows and limits, checked 22 December 2026.
+- [Models in Agent mode](https://github.com/libredb/libredb-studio/blob/main/docs/llms/README.md) — the project\'s list of 51 measured models, checked 22 December 2026.
+- [Storage guide](https://github.com/libredb/libredb-studio/blob/main/docs/STORAGE.md) — browser, SQLite and PostgreSQL storage, checked 22 December 2026.
+- [LibreDB Studio for VS Code](https://marketplace.visualstudio.com/items?itemName=libredb.libredb-studio) — marketplace listing, checked 22 December 2026.
+- [PostgreSQL project news item](https://www.postgresql.org/about/news/libredb-studio-an-open-source-self-hosted-sql-ide-for-postgresql-in-the-browser-3368/) — posted by LibreDB on 20 August 2026 (release 0.12.0), describing read-only runs on PostgreSQL.
+- [MariaDB documentation: LibreDB Studio](https://mariadb.com/docs/server/clients-and-utilities/graphical-and-enhanced-clients/libredb-studio) — describes it as third-party software, checked 22 December 2026.
+- [Linuxiac](https://linuxiac.com/meet-libredb-studio-a-new-open-source-self-hosted-sql-ide/) — news article of 9 September 2026 citing 16 engines.
+- [Noted](https://noted.lol/p/65351b49-26c0-4f20-96df-09cd248d71a0/) — article of 3 October 2026 whose title cites 46 databases.
+- [DBeaver on GitHub](https://github.com/dbeaver/dbeaver) — README with license and AI providers, checked 22 December 2026.
+- [Chat2DB on GitHub](https://github.com/OtterMind/Chat2DB) — license and platforms, checked 22 December 2026.
+- [Chat2DB Review](/power-local-llm/chat2db-review) — an AI database client with desktop installers.
+- LibreDB Studio ist ein MIT-lizenzierter Datenbank-Editor unter [libredb.org](https://libredb.org), der im Browser läuft und mit Docker, npx oder einem Paketmanager direkt neben Ihren Daten betrieben wird. Er verbindet 41 Datenbank-Engines über eine einzige Oberfläche und ergänzt eine optionale KI-Sc
+- **LibreDB Studio ist ein kostenloser, selbst gehosteter SQL-Editor, der sich laut eigener Beschreibung aus einem Browser-Tab mit 41 Datenbank-Engines verbindet und KI-Fragen an ein lokales Ollama-Modell schicken kann.** Die KI bleibt aus, bis Sie ein Modell einrichten.
+- Ja, laut README und Sicherheitsseite: Sie können es auf Ollama, LM Studio oder jeden OpenAI-kompatiblen Endpunkt richten, und ohne konfiguriertes Modell ist die KI abgeschaltet. Das Projekt listet außerdem 51 Modelle, die es für den Agent-Modus gemessen hat, alle bis auf eines als Ollama-Tags; Promp
+- Gehostete Modelle wie Gemini oder OpenAI sehen Ihre Abfrage und das Schema, im Agent-Modus zusätzlich bis zu 200 Zeilen pro Lesezugriff.
+- Reichweite: eine Oberfläche für 41 Engines nach Zählung der Website (die Anbieterliste der README nennt inzwischen 44), von PostgreSQL, MySQL und SQLite bis MongoDB, Redis, ClickHouse und Kubernetes.
+- Agent: Der schreibgeschützte Datenbank-Agent läuft nur auf Engines, die ihn erlauben; die Website nennt sieben, und die Versionshinweise zu 1.3.0 ergänzen dreizehn weitere, darunter Kafka, Prometheus und Trino.
+- Version: 2.5.0 erschien am 20. Dezember 2026 (1.0.0 am 17. Oktober 2026), und das Repository erhielt zuletzt am 22. Dezember 2026 einen Commit.
+- Diese Rezension beruht auf der offiziellen Website, der Sicherheitsseite, dem öffentlichen GitHub-Repository und der Dokumentation, geprüft am 22. Dezember 2026. Es gab keine praktische Nutzung, keine Benchmarks und keine Sicherheitstests.
+- `code --install-extension libredb.libredb-studio`
+- Geprüfte Version: 2.5.0, veröffentlicht am 20. Dezember 2026; das Repository erhielt zuletzt am 22. Dezember 2026 einen Commit (1.0.0 erschien am 17. Oktober 2026). Außer für die Linux-Desktop-App ist ein Terminal nötig, und für die ersten beiden Zeilen müssen Docker beziehungsweise Node.js 24+ vorh
+- Die separate LibreDB Platform, eine selbst gehostete Schicht zur Steuerung des Datenbankzugriffs, ist „paid beyond 4 seats“, mit einer kostenlosen Lizenz für 1 Admin und 3 Nutzer für 12 Monate. Laut ihrer Seite ist sie quellverfügbar unter der Elastic License 2.0 und startet nicht ohne Lizenzschlüss
+- Cloud-KI-Anbieter rechnen separat ab: Gemini, OpenAI und ähnliche APIs werden vom Anbieter berechnet, ein lokales Ollama-Modell kostet nur Ihre eigene Hardware. Die README erklärt, Studio stehe unter der MIT-Lizenz und eine Abhängigkeit, elkjs, unter EPL-2.0.
+- **Der Editor ist das Kernprodukt; die KI-Schicht sitzt darüber und bleibt aus, bis Sie ein Modell konfigurieren.** Die folgenden Punkte stammen aus der README, der Website und der Dokumentation des Projekts.
+- **Editor.** Schemabewusste Autovervollständigung, Tabs und gespeicherte Abfragen, Befehlspalette, grafische EXPLAIN-Pläne, wo die Engine sie unterstützt, interaktive ER-Diagramme, Schema-Diff mit erzeugtem Migrations-SQL sowie ein Ergebnisraster mit Filtern, Pivot-Tabelle, Diagrammen und Export als 
+- **Engines.** 41 Engines über eine Oberfläche nach Zählung der Website; die aus den gebündelten Paketen erzeugte Anbieterliste der README nennt 44 Einträge, darunter den eingebetteten LibreDB-Speicher. Dazu gehören PostgreSQL, MySQL, Oracle, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Sno
+- **Datenbank-Agent.** Laut README beschreiben Sie ein Ziel, der Agent entwirft SQL, liest die Ergebnisse und schreibt einen Bericht, der sie belegt. Laut Agent-Leitfaden ist er schreibgeschützt: Schreibzugriffe werden von der schreibgeschützten Sitzung der Engine oder von Studio abgewiesen, bevor sie
+- **Agent-Abdeckung.** Der Agent-Modus läuft nur auf Engines, deren Anbieterpaket ihn freigibt. Die Website nennt sieben (PostgreSQL, MySQL und MariaDB, SQLite, DuckDB, SQL Server, MongoDB und Kubernetes) und führt Oracle und Couchbase ohne Agent auf; die Versionshinweise zu 1.3.0 vom 10. November 202
+- **Lokale Modelle.** Das Projekt veröffentlicht eine Liste von 51 Modellen, die seine eigene Messung für den Agent-Modus bestanden haben (sechs Aufgaben, je fünf aufeinanderfolgende Durchläufe, gegen die mitgelieferte Beispieldatenbank), alle bis auf eines als Ollama-Tags wie qwen3:4b, qwen2.5:7b, ge
+- **Speicherung.** Standardmäßig (`STORAGE_PROVIDER=local`) liegen Verbindungen, gespeicherte Abfragen und Verlauf im localStorage des Browsers; `sqlite` oder `postgres` verlagert sie mit einem eigenen Arbeitsbereich pro angemeldeter Person auf den Server. In einem Container braucht die SQLite-Datei l
+- **Governance.** OIDC-Single-Sign-on mit PKCE, lokale Konten mit Zwei-Faktor-Codes und Passkeys, rollenbasierte Zugriffskontrolle, ein Audit-Log und ein MCP-Server, der standardmäßig ausgeschaltet ist; Vorgänge von KI-Agent und MCP erscheinen im Audit-Trail.
+- **Ohne konfiguriertes Modell gibt es weder Agent noch KI-Funktion, sodass laut Datenfluss-Leitfaden des Projekts nichts an einen Modellanbieter geht; ist Ollama oder ein eigener Endpunkt konfiguriert, ist die KI auch ohne API-Schlüssel aktiv.** Jede Modellanfrage geht an den einen Anbieter, den Sie 
+- Die Sicherheitsseite empfiehlt, die KI bei sensiblen Daten gegen ein lokales Ollama oder LM Studio laufen zu lassen. Sie nennt auch eigene Grenzen: Verbindungsdaten, einschließlich Datenbankpasswörtern und SSH-Schlüsseln, liegen unabhängig vom Speicheranbieter unverschlüsselt im localStorage des Bro
+- **Der Weg über lokale Modelle.** Das Projekt listet 51 Modelle, die seine eigene Messung für den Agent-Modus bestanden haben, ausgeführt auf einem Apple M5 Max mit 64 GB (projektseitig berichtet); PromptQuorum hat keines davon ausgeführt. Das Projekt selbst sagt, die Messung decke weder andere Daten
+- **Produkt-Telemetrie.** Die Datenschutzerklärung betrifft nur die Website. Laut Datenfluss-Leitfaden gehen die übrigen ausgehenden Verbindungen des Servers an Hosts, die der Betreiber konfiguriert (Datenbanken, OIDC-Aussteller, Modellanbieter), abgesehen von der Standardadresse von OpenAI und, bei n
+- **Tiefe pro Engine.** Die Website nennt Einschränkungen je Engine, etwa keine EXPLAIN-Aktion bei SQL Server oder keinen Agent bei Oracle; keine der Engines wurde ausprobiert.
+- **Upgrades.** Die Versionshinweise zu 2.0.0 bis 2.4.0 nennen erforderliche Schritte wie Sicherungen des Speichers; ein Upgrade wurde nicht durchgeführt.
+- **Listungen Dritter.** Die README sagt, Datenbankprojekte führen Studio in ihrer Dokumentation auf; die Seite von MariaDB nennt es zum Beispiel Software von Drittanbietern, die MariaDB nicht testet, validiert oder unterstützt.
+- [DBeaver](https://github.com/dbeaver/dbeaver)
+- Desktop-Anwendung (plattformübergreifend)
+- Kostenlos (Community) / Apache 2.0; Pro-Versionen
+- Ein Datenbank-Client, den Sie auf jedem Rechner installieren, besser geeignet, wenn Sie keinen Server betreiben wollen; laut README bietet der KI-Chat der Community-Version OpenAI (eigener Endpunkt) und Copilot, native Ollama-Unterstützung ist für Pro-Versionen aufgeführt
+- [Chat2DB](/de/power-local-llm/chat2db-review)
+- Desktop (macOS, Windows, Linux), Docker
+- Community kostenlos / quellverfügbar
+- KI-Datenbank-Client mit Installern für macOS und Windows, die LibreDB Studio nicht hat; laut LICENSE ist die Community-Version ab 5.3.0 eine modifizierte Apache 2.0 mit Zusatzbedingungen, und seine KI nutzt ein Modell, das Sie selbst anbinden
+- DBeaver und Chat2DB sind wie LibreDB Studio Datenbank-Clients; Tabby, Continue.dev, Cline und Aider sind keine Datenbank-Editoren, sondern die nächstliegenden rezensierten Werkzeuge derselben Verzeichniskategorie, alle auf KI-Hilfe für Code ausgelegt. Details der Wettbewerber ändern sich oft; prüfen
+- Standardmäßig nicht: Ohne konfiguriertes Modell ist die KI aus. Wählen Sie Gemini oder OpenAI, gehen Abfrage und Schema-Kontext an diesen Anbieter, im Agent-Modus auch die Zeilen, die jeder Lesezugriff liefert (bis zu 200).
+- Der Agent-Modus läuft nur auf Engines, deren Anbieterpaket ihn erlaubt: Die Website nennt PostgreSQL, MySQL und MariaDB, SQLite, DuckDB, SQL Server, MongoDB und Kubernetes, und die Versionshinweise zu 1.3.0 ergänzen dreizehn weitere, etwa Kafka, Prometheus und Trino. Auf allen anderen Engines entwir
+- Studio steht unter der MIT-Lizenz, die kommerzielle Nutzung erlaubt; die separate Governance-Schicht Platform ist quellverfügbar unter der Elastic License 2.0 und ab 5 Plätzen kostenpflichtig.
+- Welche lokalen Modelle listet das Projekt für den Agent-Modus?
+- Seine Dokumentation listet 51 Modelle, die die eigene Messung bestanden haben, alle bis auf eines als Ollama-Tags, darunter qwen3:4b, qwen2.5:7b, gemma4:12b und gpt-oss:20b. Die Zeiten stammen von einem Apple M5 Max mit 64 GB, und PromptQuorum hat sie nicht nachgemessen.
+- Was sollte ich vor einem Upgrade von 1.x auf 2.x tun?
+- Sichern Sie zuerst den Server-Speicher: Laut Versionshinweisen zu 2.0.0 kann 1.3.0 von 2.x gespeicherte Zugangsdaten nicht lesen, und eine Verbindung ohne TLS-Modus wird nun, wo die Engine es anbietet, mit Zertifikatsprüfung geöffnet. Die Hinweise zu 2.4.0 ergänzen Schritte für OIDC-Installationen.
+- LibreDB Studio ist ein breit aufgestellter, quelloffener SQL-Editor mit einer optionalen KI-Schicht, die sich auf ein lokales Modell richten lässt. Die Quellen beschreiben ihn klar, einschließlich seiner eigenen Sicherheitsgrenzen, und die Studio-Lizenz ist schlicht MIT. Das Projekt entwickelt sich 
+- [LibreDB-Studio-Website](https://libredb.org) — Produktbeschreibung, Engines, Lizenz und Vertriebswege, geprüft am 22. Dezember 2026.
+- [LibreDB-Sicherheitsmodell](https://libredb.org/security/) — Authentifizierung, Speicherung von Zugangsdaten und KI-Datenfluss, geprüft am 22. Dezember 2026.
+- [LibreDB-Platform-Seite](https://libredb.org/platform/) — die kostenpflichtige Governance-Schicht, ihre Lizenz und ihre kostenlose Stufe, geprüft am 22. Dezember 2026.
+- [libredb/libredb-studio auf GitHub](https://github.com/libredb/libredb-studio) — README, Lizenz und Repository-Aktivität, geprüft am 22. Dezember 2026.
+- [LibreDB-Studio-Releases](https://github.com/libredb/libredb-studio/releases) — Versionshinweise von 1.0.0 bis 2.5.0 (20. Dezember 2026), geprüft am 22. Dezember 2026.
+- [Agent-Datenfluss](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_DATA_FLOW.md) — was ein Modellanbieter erhält, geprüft am 22. Dezember 2026.
+- [Agent-Leitfaden](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_GUIDE.md) — Modi, Workflows und Grenzen, geprüft am 22. Dezember 2026.
+- [Modelle im Agent-Modus](https://github.com/libredb/libredb-studio/blob/main/docs/llms/README.md) — die Liste des Projekts mit 51 gemessenen Modellen, geprüft am 22. Dezember 2026.
+- [Speicher-Leitfaden](https://github.com/libredb/libredb-studio/blob/main/docs/STORAGE.md) — Speicherung im Browser, in SQLite und in PostgreSQL, geprüft am 22. Dezember 2026.
+- [LibreDB Studio für VS Code](https://marketplace.visualstudio.com/items?itemName=libredb.libredb-studio) — Marketplace-Eintrag, geprüft am 22. Dezember 2026.
+- [Meldung des PostgreSQL-Projekts](https://www.postgresql.org/about/news/libredb-studio-an-open-source-self-hosted-sql-ide-for-postgresql-in-the-browser-3368/) — von LibreDB am 20. August 2026 veröffentlicht (Version 0.12.0), beschreibt schreibgeschützte Läufe auf PostgreSQL.
+- [MariaDB-Dokumentation: LibreDB Studio](https://mariadb.com/docs/server/clients-and-utilities/graphical-and-enhanced-clients/libredb-studio) — beschreibt es als Software von Drittanbietern, geprüft am 22. Dezember 2026.
+- [Linuxiac](https://linuxiac.com/meet-libredb-studio-a-new-open-source-self-hosted-sql-ide/) — Nachrichtenartikel vom 9. September 2026 mit 16 Engines.
+- [Noted](https://noted.lol/p/65351b49-26c0-4f20-96df-09cd248d71a0/) — Artikel vom 3. Oktober 2026, dessen Titel 46 Datenbanken nennt.
+- [DBeaver auf GitHub](https://github.com/dbeaver/dbeaver) — README mit Lizenz und KI-Anbietern, geprüft am 22. Dezember 2026.
+- [Chat2DB auf GitHub](https://github.com/OtterMind/Chat2DB) — Lizenz und Plattformen, geprüft am 22. Dezember 2026.
+- [Chat2DB-Rezension](/de/power-local-llm/chat2db-review) — ein KI-Datenbank-Client mit Desktop-Installern.
+- LibreDB Studio es un editor de bases de datos con licencia MIT en [libredb.org](https://libredb.org) que funciona en el navegador y se despliega junto a tus datos con Docker, npx o un gestor de paquetes. Se conecta a 41 motores de bases de datos mediante una sola interfaz y añade una capa de IA opci
+- **LibreDB Studio es un editor SQL gratuito y autoalojado que, según su propia descripción, se conecta a 41 motores de bases de datos desde una sola pestaña del navegador y puede enviar preguntas de IA a un modelo local de Ollama.** La IA permanece apagada hasta que configuras un modelo.
+- Sí, según su README y su página de seguridad: puedes apuntarlo a Ollama, LM Studio o cualquier endpoint compatible con OpenAI, y sin modelo configurado la IA está desactivada. El proyecto también lista 51 modelos que midió para el modo Agent, todos menos uno como etiquetas de Ollama; PromptQuorum no
+- Los modelos alojados como Gemini u OpenAI ven tu consulta y el esquema, y en modo Agent hasta 200 filas por lectura.
+- Alcance: una sola interfaz para 41 motores según el recuento del sitio (la lista de proveedores del README ya nombra 44), de PostgreSQL, MySQL y SQLite a MongoDB, Redis, ClickHouse y Kubernetes.
+- Agente: el agente de base de datos de solo lectura funciona solo en los motores que lo permiten; el sitio enumera siete, y las notas de la versión 1.3.0 añaden trece más, entre ellos Kafka, Prometheus y Trino.
+- Versión: la 2.5.0 salió el 20 de diciembre de 2026 (la 1.0.0 el 17 de octubre de 2026), y el repositorio recibió su último commit el 22 de diciembre de 2026.
+- Esta reseña se basa en el sitio web oficial, su página de seguridad, el repositorio público de GitHub y su documentación, comprobados el 22 de diciembre de 2026. No incluyó uso práctico, pruebas de rendimiento ni pruebas de seguridad.
+- `code --install-extension libredb.libredb-studio`
+- Versión revisada: 2.5.0, publicada el 20 de diciembre de 2026; el repositorio recibió su último commit el 22 de diciembre de 2026 (la 1.0.0 salió el 17 de octubre de 2026). Hace falta un terminal, salvo para la aplicación de escritorio de Linux, y Docker o Node.js 24+ debe estar disponible para las 
+- LibreDB Platform, aparte, una capa autoalojada para gobernar el acceso a las bases de datos, es «paid beyond 4 seats», con una licencia gratuita para 1 administrador y 3 usuarios durante 12 meses. Según su página, es de código disponible bajo la Elastic License 2.0 y no arranca sin una clave de lice
+- Los proveedores de IA en la nube facturan aparte: las API de Gemini, OpenAI y similares las cobra el proveedor, mientras que un modelo local de Ollama solo cuesta tu propio hardware. El README indica que Studio tiene licencia MIT y que una dependencia, elkjs, está bajo EPL-2.0.
+- **El editor es el producto principal; la capa de IA se sitúa encima y permanece apagada hasta que configuras un modelo.** Los puntos siguientes proceden del README, del sitio web y de la documentación del proyecto.
+- **Editor.** Autocompletado consciente del esquema, pestañas y consultas guardadas, paleta de comandos, planes EXPLAIN visuales cuando el motor los admite, diagramas ER interactivos, diferencias de esquema con SQL de migración generado y una cuadrícula de resultados con filtros, tabla dinámica, gráfi
+- **Motores.** 41 motores mediante una sola interfaz según el recuento del sitio; la lista de proveedores del README, generada a partir de los paquetes incluidos, nombra 44 entradas, incluido el almacén LibreDB integrado. Entre ellos están PostgreSQL, MySQL, Oracle, SQL Server, SQLite, DuckDB, MongoDB
+- **Agente de base de datos.** Según el README, indicas un objetivo, el agente redacta SQL, lee los resultados y escribe un informe cuyas afirmaciones los citan. La guía del agente dice que es de solo lectura: las escrituras las rechaza la sesión de solo lectura del motor o Studio antes de enviarse, y
+- **Cobertura del agente.** El modo Agent solo funciona en los motores cuyo paquete de proveedor lo concede. El sitio enumera siete (PostgreSQL, MySQL y MariaDB, SQLite, DuckDB, SQL Server, MongoDB y Kubernetes) y dice que Oracle y Couchbase no tienen; las notas de la 1.3.0 del 10 de noviembre de 2026
+- **Modelos locales.** El proyecto publica una lista de 51 modelos que superaron su propia medición del modo Agent (seis superficies, cinco ejecuciones superadas consecutivas cada una, con su base de datos de ejemplo), todos menos uno como etiquetas de Ollama, como qwen3:4b, qwen2.5:7b, gemma4:12b y g
+- **Almacenamiento.** Por defecto (`STORAGE_PROVIDER=local`) las conexiones, las consultas guardadas y el historial viven en el localStorage del navegador; `sqlite` o `postgres` los traslada al servidor con un espacio de trabajo privado por usuario con sesión iniciada. En un contenedor, el archivo SQL
+- **Gobernanza.** Inicio de sesión único OIDC con PKCE, cuentas locales con códigos de dos factores y passkeys, control de acceso basado en roles, registro de auditoría y un servidor MCP desactivado por defecto; las operaciones del agente de IA y de MCP aparecen en la pista de auditoría.
+- **Sin modelo configurado no hay agente ni función de IA, así que, según la guía de flujo de datos del proyecto, nada sale hacia un proveedor de modelos; con Ollama o un endpoint personalizado configurado, la IA está activa incluso sin clave de API.** Cada solicitud al modelo va al único proveedor qu
+- La página de seguridad recomienda ejecutar la IA contra un Ollama o LM Studio local con datos sensibles. También enumera sus propios límites: los datos de conexión, incluidas las contraseñas de bases de datos y las claves SSH, quedan sin cifrar en el localStorage del navegador sea cual sea el provee
+- **La vía de los modelos locales.** El proyecto lista 51 modelos que superaron su propia medición del modo Agent, ejecutada en un solo Apple M5 Max con 64 GB (según el proyecto); PromptQuorum no ejecutó ninguno. El propio proyecto dice que la medición no cubre otras bases de datos, esquemas mayores n
+- **Telemetría del producto.** La política de privacidad cubre solo el sitio. Según la guía de flujo de datos, las demás conexiones salientes del servidor van a hosts que configura el operador (bases de datos, emisor OIDC, proveedor de modelos), salvo la dirección por defecto de OpenAI y, con npx, una
+- **Profundidad por motor.** El sitio señala límites por motor, como la ausencia de acción EXPLAIN en SQL Server o de agente en Oracle; no se ejercitó ninguno de los motores.
+- **Actualizaciones.** Las notas de la 2.0.0 a la 2.4.0 listan pasos obligatorios como copias del almacenamiento; no se hizo ninguna actualización.
+- **Listados de terceros.** El README dice que proyectos de bases de datos citan Studio en su documentación; la página de MariaDB, por ejemplo, lo llama software de terceros que MariaDB no prueba, valida ni soporta.
+- [DBeaver](https://github.com/dbeaver/dbeaver)
+- Aplicación de escritorio (multiplataforma)
+- Gratis (Community) / Apache 2.0; versiones Pro
+- Un cliente de bases de datos que instalas en cada equipo, más adecuado si no quieres ejecutar un servidor; según su README, el chat de IA de Community ofrece OpenAI (endpoint personalizado) y Copilot, y el soporte nativo de Ollama figura para las versiones Pro
+- [Chat2DB](/es/power-local-llm/chat2db-review)
+- Escritorio (macOS, Windows, Linux), Docker
+- Community gratis / código disponible
+- Cliente de bases de datos con IA e instaladores para macOS y Windows, que LibreDB Studio no tiene; según su LICENSE, la edición Community desde la 5.3.0 es una Apache 2.0 modificada con condiciones adicionales, y su IA usa un modelo que conectas tú mismo
+- DBeaver y Chat2DB son clientes de bases de datos como LibreDB Studio; Tabby, Continue.dev, Cline y Aider no son editores de bases de datos, sino las herramientas reseñadas más cercanas de la misma categoría del directorio, todas pensadas para ayuda de IA con el código. Los detalles de la competencia
+- No por defecto: sin modelo configurado, la IA está apagada. Si eliges Gemini u OpenAI, la consulta y el contexto del esquema van a ese proveedor, y en modo Agent también las filas que devuelve cada lectura (hasta 200).
+- El modo Agent solo funciona en los motores cuyo paquete de proveedor lo permite: el sitio enumera PostgreSQL, MySQL y MariaDB, SQLite, DuckDB, SQL Server, MongoDB y Kubernetes, y las notas de la 1.3.0 añaden trece más, como Kafka, Prometheus y Trino. En los demás motores, el modo Plan sigue redactan
+- ¿LibreDB Studio es gratis para uso comercial?
+- Studio tiene licencia MIT, que permite el uso comercial; la capa de gobernanza Platform, aparte, es de código disponible bajo la Elastic License 2.0 y de pago a partir de 5 puestos.
+- ¿Qué modelos locales lista el proyecto para el modo Agent?
+- Su documentación lista 51 modelos que superaron su propia medición, todos menos uno como etiquetas de Ollama, entre ellos qwen3:4b, qwen2.5:7b, gemma4:12b y gpt-oss:20b. Los tiempos proceden de un solo Apple M5 Max con 64 GB, y PromptQuorum no los reprodujo.
+- ¿Qué debo hacer antes de actualizar de la 1.x a la 2.x?
+- Haz primero una copia del almacenamiento del servidor: según las notas de la 2.0.0, la 1.3.0 no puede leer las credenciales guardadas por la 2.x, y una conexión sin modo TLS ahora se abre con verificación del certificado cuando el motor lo ofrece. Las notas de la 2.4.0 añaden pasos para instalacione
+- LibreDB Studio es un editor SQL de código abierto muy amplio, con una capa de IA opcional que se puede apuntar a un modelo local. Las fuentes lo describen con claridad, incluidos sus propios límites de seguridad, y la licencia de Studio es una simple MIT. El proyecto avanza rápido, de la 1.0.0 el 17
+- [Sitio web de LibreDB Studio](https://libredb.org) — descripción del producto, motores, licencia y canales de distribución, comprobado el 22 de diciembre de 2026.
+- [Modelo de seguridad de LibreDB](https://libredb.org/security/) — autenticación, almacenamiento de credenciales y flujo de datos de la IA, comprobado el 22 de diciembre de 2026.
+- [Página de LibreDB Platform](https://libredb.org/platform/) — la capa de gobernanza de pago, su licencia y su nivel gratuito, comprobado el 22 de diciembre de 2026.
+- [libredb/libredb-studio en GitHub](https://github.com/libredb/libredb-studio) — README, licencia y actividad del repositorio, comprobado el 22 de diciembre de 2026.
+- [Versiones de LibreDB Studio](https://github.com/libredb/libredb-studio/releases) — notas de versión de la 1.0.0 a la 2.5.0 (20 de diciembre de 2026), comprobado el 22 de diciembre de 2026.
+- [Flujo de datos del agente](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_DATA_FLOW.md) — lo que recibe un proveedor de modelos, comprobado el 22 de diciembre de 2026.
+- [Guía del agente](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_GUIDE.md) — modos, flujos de trabajo y límites, comprobado el 22 de diciembre de 2026.
+- [Modelos en modo Agent](https://github.com/libredb/libredb-studio/blob/main/docs/llms/README.md) — la lista del proyecto de 51 modelos medidos, comprobado el 22 de diciembre de 2026.
+- [Guía de almacenamiento](https://github.com/libredb/libredb-studio/blob/main/docs/STORAGE.md) — almacenamiento en el navegador, SQLite y PostgreSQL, comprobado el 22 de diciembre de 2026.
+- [LibreDB Studio para VS Code](https://marketplace.visualstudio.com/items?itemName=libredb.libredb-studio) — ficha del marketplace, comprobado el 22 de diciembre de 2026.
+- [Noticia del proyecto PostgreSQL](https://www.postgresql.org/about/news/libredb-studio-an-open-source-self-hosted-sql-ide-for-postgresql-in-the-browser-3368/) — publicada por LibreDB el 20 de agosto de 2026 (versión 0.12.0), describe ejecuciones de solo lectura en PostgreSQL.
+- [Documentación de MariaDB: LibreDB Studio](https://mariadb.com/docs/server/clients-and-utilities/graphical-and-enhanced-clients/libredb-studio) — lo describe como software de terceros, comprobado el 22 de diciembre de 2026.
+- [Linuxiac](https://linuxiac.com/meet-libredb-studio-a-new-open-source-self-hosted-sql-ide/) — artículo de noticias del 9 de septiembre de 2026 que cita 16 motores.
+- [Noted](https://noted.lol/p/65351b49-26c0-4f20-96df-09cd248d71a0/) — artículo del 3 de octubre de 2026 cuyo título cita 46 bases de datos.
+- [DBeaver en GitHub](https://github.com/dbeaver/dbeaver) — README con licencia y proveedores de IA, comprobado el 22 de diciembre de 2026.
+- [Chat2DB en GitHub](https://github.com/OtterMind/Chat2DB) — licencia y plataformas, comprobado el 22 de diciembre de 2026.
+- [Reseña de Chat2DB](/es/power-local-llm/chat2db-review) — un cliente de bases de datos con IA e instaladores de escritorio.
+- LibreDB Studio est un éditeur de bases de données sous licence MIT, disponible sur [libredb.org](https://libredb.org), qui fonctionne dans le navigateur et se déploie à côté de vos données avec Docker, npx ou un gestionnaire de paquets. Il se connecte à 41 moteurs de bases de données via une seule i
+- **LibreDB Studio est un éditeur SQL gratuit et auto-hébergé qui, selon sa description, se connecte à 41 moteurs de bases de données depuis un seul onglet et peut envoyer ses questions d\'IA à un modèle Ollama local.** L\'IA reste désactivée tant que vous ne configurez pas de modèle.
+- Oui, d\'après son README et sa page de sécurité : vous pouvez le pointer vers Ollama, LM Studio ou tout point d\'accès compatible OpenAI, et sans modèle configuré l\'IA est désactivée. Le projet liste aussi 51 modèles mesurés pour le mode Agent, tous sauf un sous forme de tags Ollama ; PromptQuorum 
+- Les modèles hébergés comme Gemini ou OpenAI voient votre requête et le schéma, et en mode Agent jusqu\'à 200 lignes par lecture.
+- Portée : une seule interface pour 41 moteurs selon le décompte du site (la liste des fournisseurs du README en nomme désormais 44), de PostgreSQL, MySQL et SQLite à MongoDB, Redis, ClickHouse et Kubernetes.
+- Agent : l\'agent de base de données en lecture seule ne tourne que sur les moteurs qui l\'autorisent ; le site en cite sept, et les notes de version 1.3.0 en ajoutent treize, dont Kafka, Prometheus et Trino.
+- Version : la 2.5.0 est sortie le 20 décembre 2026 (la 1.0.0 le 17 octobre 2026), et le dépôt a reçu son dernier commit le 22 décembre 2026.
+- Ce test s\'appuie sur le site officiel, sa page de sécurité, le dépôt GitHub public et sa documentation, vérifiés le 22 décembre 2026. Il n\'a impliqué ni utilisation pratique, ni benchmark, ni test de sécurité.
+- `code --install-extension libredb.libredb-studio`
+- Version examinée : 2.5.0, publiée le 20 décembre 2026 ; le dépôt a reçu son dernier commit le 22 décembre 2026 (la 1.0.0 date du 17 octobre 2026). Un terminal est nécessaire, sauf pour l\'application de bureau Linux, et Docker ou Node.js 24+ doit être disponible pour les deux premières lignes. Le RE
+- La LibreDB Platform, distincte, une couche auto-hébergée de gouvernance de l\'accès aux bases, est « paid beyond 4 seats », avec une licence gratuite pour 1 administrateur et 3 utilisateurs pendant 12 mois. Selon sa page, elle est à code source disponible sous Elastic License 2.0 et ne démarre pas s
+- Les fournisseurs d\'IA cloud facturent à part : les API Gemini, OpenAI et similaires sont facturées par le fournisseur, tandis qu\'un modèle Ollama local ne coûte que votre propre matériel. Le README indique que Studio est sous licence MIT et qu\'une dépendance, elkjs, est sous EPL-2.0.
+- **L\'éditeur est le produit principal ; la couche d\'IA vient par-dessus et reste désactivée tant que vous ne configurez pas de modèle.** Les points ci-dessous proviennent du README, du site et de la documentation du projet.
+- **Éditeur.** Autocomplétion tenant compte du schéma, onglets et requêtes enregistrées, palette de commandes, plans EXPLAIN visuels lorsque le moteur les prend en charge, diagrammes ER interactifs, comparaison de schémas avec SQL de migration généré, et grille de résultats avec filtres, tableau crois
+- **Moteurs.** 41 moteurs via une seule interface selon le décompte du site ; la liste des fournisseurs du README, générée à partir des paquets inclus, compte 44 entrées, dont le stockage LibreDB embarqué. On y trouve PostgreSQL, MySQL, Oracle, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, S
+- **Agent de base de données.** Selon le README, vous énoncez un objectif, l\'agent rédige du SQL, lit les résultats et écrit un rapport dont les affirmations les citent. Le guide de l\'agent le dit en lecture seule : les écritures sont refusées par la session en lecture seule du moteur ou par Studio 
+- **Couverture de l\'agent.** Le mode Agent ne tourne que sur les moteurs dont le paquet fournisseur l\'accorde. Le site en cite sept (PostgreSQL, MySQL et MariaDB, SQLite, DuckDB, SQL Server, MongoDB et Kubernetes) et indique qu\'Oracle et Couchbase n\'en ont pas ; les notes de la 1.3.0 du 10 novembr
+- **Modèles locaux.** Le projet publie une liste de 51 modèles ayant réussi sa propre mesure du mode Agent (six surfaces, cinq exécutions réussies consécutives chacune, sur sa base d\'exemple), tous sauf un sous forme de tags Ollama comme qwen3:4b, qwen2.5:7b, gemma4:12b et gpt-oss:20b. Les temps mesu
+- **Stockage.** Par défaut (`STORAGE_PROVIDER=local`), connexions, requêtes enregistrées et historique restent dans le localStorage du navigateur ; `sqlite` ou `postgres` les déplace sur le serveur, avec un espace de travail privé par utilisateur connecté. Dans un conteneur, le fichier SQLite a besoin
+- **Gouvernance.** Authentification unique OIDC avec PKCE, comptes locaux avec codes à deux facteurs et clés d\'accès, contrôle d\'accès par rôles, journal d\'audit et serveur MCP désactivé par défaut ; les opérations de l\'agent d\'IA et de MCP apparaissent dans la piste d\'audit.
+- **Sans modèle configuré, il n\'y a ni agent ni fonction d\'IA, donc, selon le guide du flux de données du projet, rien ne part vers un fournisseur de modèle ; avec Ollama ou un point d\'accès personnalisé configuré, l\'IA est active même sans clé d\'API.** Chaque requête au modèle va au seul fournis
+- La page de sécurité recommande d\'exécuter l\'IA avec un Ollama ou un LM Studio local pour les données sensibles. Elle liste aussi ses propres limites : les détails de connexion, y compris mots de passe de bases et clés SSH, restent non chiffrés dans le localStorage du navigateur quel que soit le fo
+- **Le chemin des modèles locaux.** Le projet liste 51 modèles ayant réussi sa propre mesure du mode Agent, exécutée sur un seul Apple M5 Max avec 64 Go (rapporté par le projet) ; PromptQuorum n\'en a exécuté aucun. Le projet dit lui-même que la mesure ne couvre ni d\'autres bases, ni des schémas plus
+- **Télémétrie du produit.** La politique de confidentialité ne couvre que le site. Selon le guide du flux de données, les autres connexions sortantes du serveur vont vers des hôtes que l\'exploitant configure (bases, émetteur OIDC, fournisseur de modèle), hors l\'adresse par défaut d\'OpenAI et, pour
+- **Profondeur par moteur.** Le site note des limites par moteur, comme l\'absence d\'action EXPLAIN sur SQL Server ou d\'agent sur Oracle ; aucun des moteurs n\'a été exercé.
+- **Mises à niveau.** Les notes de version de la 2.0.0 à la 2.4.0 listent des étapes obligatoires comme les sauvegardes du stockage ; aucune mise à niveau n\'a été effectuée.
+- **Listes de tiers.** Le README dit que des projets de bases de données citent Studio dans leur documentation ; la page de MariaDB, par exemple, le décrit comme un logiciel tiers que MariaDB ne teste, ne valide ni ne prend en charge.
+- [DBeaver](https://github.com/dbeaver/dbeaver)
+- Application de bureau (multiplateforme)
+- Gratuit (Community) / Apache 2.0 ; versions Pro
+- Client de base de données à installer sur chaque poste, mieux adapté si vous ne voulez pas exploiter de serveur ; selon son README, le chat IA de la Community propose OpenAI (point d\'accès personnalisé) et Copilot, et la prise en charge native d\'Ollama est citée pour les versions Pro
+- [Chat2DB](/fr/power-local-llm/chat2db-review)
+- Bureau (macOS, Windows, Linux), Docker
+- Community gratuite / code source disponible
+- Client de base de données avec IA et installeurs pour macOS et Windows, que LibreDB Studio n\'a pas ; selon sa LICENSE, l\'édition Community depuis la 5.3.0 est une Apache 2.0 modifiée avec conditions supplémentaires, et son IA utilise un modèle que vous connectez vous-même
+- DBeaver et Chat2DB sont des clients de bases de données comme LibreDB Studio ; Tabby, Continue.dev, Cline et Aider ne sont pas des éditeurs de bases, mais les outils testés les plus proches dans la même catégorie du répertoire, tous conçus pour l\'aide d\'IA au code. Les détails des concurrents chan
+- Pas par défaut : sans modèle configuré, l\'IA est désactivée. Si vous choisissez Gemini ou OpenAI, la requête et le contexte du schéma partent chez ce fournisseur, et en mode Agent les lignes renvoyées par chaque lecture aussi (200 au plus).
+- Quelles bases de données l\'agent d\'IA peut-il lire ?
+- Le mode Agent ne tourne que sur les moteurs dont le paquet fournisseur l\'autorise : le site cite PostgreSQL, MySQL et MariaDB, SQLite, DuckDB, SQL Server, MongoDB et Kubernetes, et les notes de la 1.3.0 en ajoutent treize, comme Kafka, Prometheus et Trino. Sur les autres moteurs, le mode Plan rédig
+- Studio est sous licence MIT, qui autorise l\'usage commercial ; la couche de gouvernance Platform, distincte, est à code source disponible sous Elastic License 2.0 et payante au-delà de 4 postes.
+- Quels modèles locaux le projet liste-t-il pour le mode Agent ?
+- Sa documentation liste 51 modèles ayant réussi sa propre mesure, tous sauf un sous forme de tags Ollama, dont qwen3:4b, qwen2.5:7b, gemma4:12b et gpt-oss:20b. Les temps viennent d\'un seul Apple M5 Max avec 64 Go, et PromptQuorum ne les a pas reproduits.
+- Que faire avant de passer de la 1.x à la 2.x ?
+- Sauvegardez d\'abord le stockage serveur : selon les notes de la 2.0.0, la 1.3.0 ne peut pas lire les identifiants enregistrés par la 2.x, et une connexion sans mode TLS est désormais ouverte avec vérification du certificat lorsque le moteur le propose. Les notes de la 2.4.0 ajoutent des étapes pour
+- LibreDB Studio est un éditeur SQL open source très large, doté d\'une couche d\'IA facultative qu\'on peut diriger vers un modèle local. Les sources le décrivent clairement, y compris ses propres limites de sécurité, et la licence de Studio est une simple MIT. Le projet avance vite, de la 1.0.0 le 1
+- [Site web de LibreDB Studio](https://libredb.org) — description du produit, moteurs, licence et canaux de distribution, vérifié le 22 décembre 2026.
+- [Modèle de sécurité de LibreDB](https://libredb.org/security/) — authentification, stockage des identifiants et flux de données de l\'IA, vérifié le 22 décembre 2026.
+- [Politique de confidentialité de LibreDB](https://libredb.org/privacy-policy/) — données du site, exploitant et conservation ; dernière mise à jour le 19 octobre 2026.
+- [Page LibreDB Platform](https://libredb.org/platform/) — la couche de gouvernance payante, sa licence et son niveau gratuit, vérifié le 22 décembre 2026.
+- [libredb/libredb-studio sur GitHub](https://github.com/libredb/libredb-studio) — README, licence et activité du dépôt, vérifié le 22 décembre 2026.
+- [Versions de LibreDB Studio](https://github.com/libredb/libredb-studio/releases) — notes de version de la 1.0.0 à la 2.5.0 (20 décembre 2026), vérifié le 22 décembre 2026.
+- [Flux de données de l\'agent](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_DATA_FLOW.md) — ce qu\'un fournisseur de modèle reçoit, vérifié le 22 décembre 2026.
+- [Guide de l\'agent](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_GUIDE.md) — modes, workflows et limites, vérifié le 22 décembre 2026.
+- [Modèles du mode Agent](https://github.com/libredb/libredb-studio/blob/main/docs/llms/README.md) — la liste du projet de 51 modèles mesurés, vérifié le 22 décembre 2026.
+- [Guide du stockage](https://github.com/libredb/libredb-studio/blob/main/docs/STORAGE.md) — stockage dans le navigateur, SQLite et PostgreSQL, vérifié le 22 décembre 2026.
+- [LibreDB Studio pour VS Code](https://marketplace.visualstudio.com/items?itemName=libredb.libredb-studio) — fiche du marketplace, vérifié le 22 décembre 2026.
+- [Annonce du projet PostgreSQL](https://www.postgresql.org/about/news/libredb-studio-an-open-source-self-hosted-sql-ide-for-postgresql-in-the-browser-3368/) — publié par LibreDB le 20 août 2026 (version 0.12.0), décrit des exécutions en lecture seule sur PostgreSQL.
+- [Documentation MariaDB : LibreDB Studio](https://mariadb.com/docs/server/clients-and-utilities/graphical-and-enhanced-clients/libredb-studio) — le décrit comme un logiciel tiers, vérifié le 22 décembre 2026.
+- [Linuxiac](https://linuxiac.com/meet-libredb-studio-a-new-open-source-self-hosted-sql-ide/) — article d\'actualité du 9 septembre 2026 citant 16 moteurs.
+- [Noted](https://noted.lol/p/65351b49-26c0-4f20-96df-09cd248d71a0/) — article du 3 octobre 2026 dont le titre cite 46 bases de données.
+- [DBeaver sur GitHub](https://github.com/dbeaver/dbeaver) — README avec licence et fournisseurs d\'IA, vérifié le 22 décembre 2026.
+- [Chat2DB sur GitHub](https://github.com/OtterMind/Chat2DB) — licence et plateformes, vérifié le 22 décembre 2026.
+- [Test de Chat2DB](/fr/power-local-llm/chat2db-review) — un client de bases de données avec IA et installeurs de bureau.
+- LibreDB Studioは、[libredb.org](https://libredb.org)で提供されるMITライセンスのデータベースエディタです。ブラウザで動作し、Docker、npx、パッケージマネージャーでデータの隣にデプロイします。41種類のデータベースエンジンを1つの画面で扱え、クラウドAPIの代わりにローカルのOllamaモデルを使える任意のAI機能が加わります。このレビューは、2026年12月22日（バージョン2.5.0）に確認した公式サイト、セキュリティページ、公開GitHubリポジトリ、ドキュメントの内容をまとめたもので、PromptQuorumは実際には試していませ
+- **LibreDB Studioは、無料でセルフホストできるSQLエディタで、公式の説明によれば1つのブラウザタブから41種類のデータベースエンジンに接続し、AIへの質問をローカルのOllamaモデルに送れます。** モデルを設定するまでAIはオフのままです。
+- はい。READMEとセキュリティページによれば、Ollama、LM Studio、またはOpenAI互換のエンドポイントを指定でき、モデルを設定しなければAIは無効です。プロジェクトはAgentモード向けに測定した51モデルも公開しており、1つを除いてすべてOllamaのタグです。PromptQuorumはどれも試していません。
+- GeminiやOpenAIなどのホスト型モデルには、クエリとスキーマが渡り、Agentモードでは1回の読み取りあたり最大200行も渡ります。
+- 対応範囲：サイトの数え方では41エンジンを1つの画面で扱えます（READMEのプロバイダー一覧は現在44件）。PostgreSQL、MySQL、SQLiteからMongoDB、Redis、ClickHouse、Kubernetesまで対応します。
+- エージェント：読み取り専用のデータベースエージェントは、許可しているエンジンでのみ動きます。サイトは7つを挙げ、1.3.0のリリースノートはKafka、Prometheus、Trinoなど13を追加しています。
+- バージョン：2.5.0は2026年12月20日に公開され（1.0.0は2026年10月17日）、リポジトリの最新コミットは2026年12月22日です。
+- このレビューは、2026年12月22日に確認した公式サイト、セキュリティページ、公開GitHubリポジトリ、ドキュメントに基づいています。実機での利用、ベンチマーク、セキュリティテストは行っていません。
+- `code --install-extension libredb.libredb-studio`
+- 確認したバージョン：2.5.0（2026年12月20日公開）。リポジトリの最新コミットは2026年12月22日です（1.0.0は2026年10月17日公開）。Linuxデスクトップアプリ以外はターミナルが必要で、最初の2行ではDockerまたはNode.js 24以上が必要です。READMEにはHelm、Snap、debとrpmのパッケージ、OpenShiftオペレーター、ワンクリックデプロイも載っていますが、試していません。1.xからアップグレードする前にリリースノートを読んでください。2.0.0ではサーバーストレージのバックアップが求められ、1.3.0は2.xが保存した認証情報を読めません
+- 別製品のLibreDB Platformは、データベースへのアクセスを管理するセルフホスト型の層で、「paid beyond 4 seats」とされ、管理者1人とユーザー3人までは12か月間無料のライセンスがあります。ページによればElastic License 2.0のソース公開型で、ライセンスキーがないと起動しません。ページに価格はなく、必要な席数に応じて見積もりが送られると書かれています。
+- クラウドAIプロバイダーの料金は別です。GeminiやOpenAIなどのAPIはプロバイダーが課金し、ローカルのOllamaモデルでは自分のハードウェア費用だけがかかります。READMEはStudioがMITライセンスで、依存関係の1つであるelkjsはEPL-2.0だと述べています。
+- **エディタが中核の製品で、AI層はその上に載り、モデルを設定するまでオフのままです。** 以下はREADME、サイト、プロジェクトのドキュメントに基づきます。
+- **エディタ。** スキーマを認識するオートコンプリート、タブと保存済みクエリ、コマンドパレット、エンジンが対応していれば視覚的なEXPLAINプラン、対話型ER図、移行SQLを生成するスキーマ差分、フィルター・ピボットテーブル・グラフ・CSV/JSON/SQLエクスポート付きの結果グリッド。
+- **エンジン。** サイトの数え方では1つの画面で41エンジン。同梱パッケージから生成されるREADMEのプロバイダー一覧は、組み込みのLibreDBストアを含む44件です。PostgreSQL、MySQL、Oracle、SQL Server、SQLite、DuckDB、MongoDB、Redis、ClickHouse、Snowflake、BigQuery、Kafka、Kubernetesなどがあり、Kafka、Prometheus、Kubernetesのように設計上読み取り専用のものも多くあります。2026年秋のサードパーティ記事は16または46エンジンとしていますが、数えた時期と方法が違い
+- **データベースエージェント。** READMEの説明では、目的を伝えるとエージェントがSQLを作成し、結果を読み、結果を引用したレポートを書きます。エージェントガイドによれば読み取り専用で、書き込みはエンジンの読み取り専用セッションまたはStudioが送信前に拒否します。PostgreSQLについては、プロジェクトがpostgresql.orgに載せたニュースが読み取り専用トランザクション（BEGIN READ ONLY）を説明しています。1回の実行は18〜45文と、読み取り1回あたり200行までに制限され、推奨した内容を実行することはありませんが、例外が1つあります。Analyze実行の回
+- **エージェントの対象範囲。** Agentモードは、プロバイダーパッケージが許可するエンジンでのみ動きます。サイトは7つ（PostgreSQL、MySQLとMariaDB、SQLite、DuckDB、SQL Server、MongoDB、Kubernetes）を挙げ、OracleとCouchbaseにはないと述べています。2026年11月10日の1.3.0リリースノートは、Kafka、Prometheus、Trinoを含むさらに13エンジンでの読み取りを追加しています。サイトのフッターはまだバージョン1.2.0を表示しているため、サイトの一覧は遅れている可能性があります。
+- **ローカルモデル。** プロジェクトは、自身のAgentモード測定（6つの面、それぞれ5回連続で合格、同梱のサンプルデータベース使用）に合格した51モデルの一覧を公開しており、1つを除いてすべてqwen3:4b、qwen2.5:7b、gemma4:12b、gpt-oss:20bのようなOllamaタグです。測定時間は、64 GBのApple M5 Max 1台と、Ollama 0.32.13および0.33.0によるものです。プロジェクトはこれを下限と呼び、合否だけが他の環境に当てはまると述べています。これはプロジェクト自身の報告で、PromptQuorumは再現していません。
+- **ストレージ。** 既定（`STORAGE_PROVIDER=local`）では、接続、保存済みクエリ、履歴はブラウザのlocalStorageにあります。`sqlite`または`postgres`にすると、サインインしたユーザーごとの非公開ワークスペースとしてサーバーに保存されます。ストレージガイドによれば、コンテナではSQLiteファイルにボリュームが必要で、ないとコンテナの入れ替え時に失われます。
+- **ガバナンス。** PKCE対応のOIDCシングルサインオン、2要素コードとパスキー対応のローカルアカウント、ロールベースのアクセス制御、監査ログ、既定でオフのMCPサーバー。AIエージェントとMCPの操作は監査証跡に記録されます。
+- **モデルを設定しなければエージェントもAI機能もないため、プロジェクトのデータフローガイドによれば、モデルプロバイダーには何も送られません。OllamaやカスタムエンドポイントをAPIキーなしで設定すると、AIは有効になります。** モデルへのリクエストはすべて、設定した1つのプロバイダーに送られます。Agentモードでは、そのプロバイダーに目的、最大6,000文字のスキーマ一覧、オブジェクト間の関係（名前のみ）、モデルが求める読み取りごとに最大200行が渡ります。ガイドによれば、データベースの認証情報は送られません。ホスト型モデルについて、セキュリティページは「the cloud LLM 
+- セキュリティページは、機密データにはローカルのOllamaまたはLM StudioでAIを動かすよう勧めています。自身の制限も挙げています。データベースのパスワードやSSHキーを含む接続情報は、どのストレージプロバイダーでもブラウザのlocalStorageに暗号化されずに残ります。sqliteまたはpostgresのストレージでは、サーバー側のコピーはAES-256-GCMで暗号化されますが、ストレージAPIは保存済みパスワードを本人に平文で返します。envモードのローカルログインではパスワードがハッシュなしで比較され、機密列の表示マスキングは画面上の機能であってセキュリティ境界ではありませ
+- **ローカルモデルでの利用。** プロジェクトは自身のAgentモード測定に合格した51モデルを挙げており、測定は64 GBのApple M5 Max 1台で行われました（プロジェクトの報告）。PromptQuorumはどれも動かしていません。プロジェクト自身が、測定は他のデータベース、より大きなスキーマ、SQLが正しかったかどうかを対象にしていないと述べており、お使いのハードウェアで使えるSQLが得られるかは未検証です。
+- **製品のテレメトリ。** プライバシーポリシーはサイトのみが対象です。データフローガイドによれば、サーバーのその他の外部接続は、運営者が設定したホスト（データベース、OIDC発行元、モデルプロバイダー）に向かい、OpenAIの既定アドレスと、npxでのバージョンごとに1回のGitHubからのダウンロードは例外です。PromptQuorumはネットワーク通信を調べていません。
+- **エンジンごとの深さ。** サイトは、SQL ServerにEXPLAINアクションがない、Oracleにエージェントがないなど、エンジンごとの制限を記しています。どのエンジンも試していません。
+- **アップグレード。** 2.0.0から2.4.0のリリースノートには、ストレージのバックアップなど必要な手順が載っていますが、アップグレードは実行していません。
+- **第三者の掲載。** READMEは、データベース関連プロジェクトが自身のドキュメントでStudioを紹介していると述べています。たとえばMariaDBのページは、MariaDBがテスト、検証、サポートをしない第三者のソフトウェアと記しています。
+- [DBeaver](https://github.com/dbeaver/dbeaver)
+- 無料（Community）/ Apache 2.0、Pro版あり
+- 各PCにインストールするデータベースクライアントで、サーバーを動かしたくない場合に向きます。READMEによれば、CommunityのAIチャットはOpenAI（カスタムエンドポイント）とCopilotに対応し、OllamaのネイティブサポートはPro版に記載
+- [Chat2DB](/ja/power-local-llm/chat2db-review)
+- デスクトップ（macOS、Windows、Linux）、Docker
+- macOSとWindows用のインストーラーを持つAI対応データベースクライアントで、LibreDB StudioにはLinux以外のデスクトップ版がありません。LICENSEによれば、5.3.0以降のCommunity版は追加条件付きの改変Apache 2.0で、AIは自分で接続したモデルを使います
+- DBeaverとChat2DBはLibreDB Studioと同じデータベースクライアントです。Tabby、Continue.dev、Cline、Aiderはデータベースエディタではありませんが、同じディレクトリカテゴリーでレビュー済みの最も近いツールで、いずれもコードのAI支援が中心です。競合の情報は頻繁に変わるため、価格、ライセンス、対応プラットフォームは各アプリのページで確認してください（DBeaverとChat2DBの情報は2026年12月22日に確認）。
+- 既定では送りません。モデルを設定しなければAIはオフです。GeminiやOpenAIを選ぶと、クエリとスキーマの文脈がそのプロバイダーに渡り、Agentモードでは各読み取りが返す行（最大200行）も渡ります。
+- Agentモードは、プロバイダーパッケージが許可するエンジンでのみ動きます。サイトはPostgreSQL、MySQLとMariaDB、SQLite、DuckDB、SQL Server、MongoDB、Kubernetesを挙げ、1.3.0のリリースノートはKafka、Prometheus、Trinoなど13を追加しています。その他のエンジンでも、Planモードは自分で実行するSQLを作成します。
+- StudioはMITライセンスで商用利用が可能です。別製品のガバナンス層Platformは、Elastic License 2.0のソース公開型で、5席目から有料です。
+- Agentモード向けに、プロジェクトはどのローカルモデルを挙げていますか？
+- ドキュメントには、自身の測定に合格した51モデルが挙げられており、1つを除いてOllamaタグで、qwen3:4b、qwen2.5:7b、gemma4:12b、gpt-oss:20bなどがあります。時間は64 GBのApple M5 Max 1台によるもので、PromptQuorumは再現していません。
+- 1.xから2.xへアップグレードする前に何をすべきですか？
+- 先にサーバーストレージをバックアップしてください。2.0.0のリリースノートによれば、1.3.0は2.xが保存した認証情報を読めず、TLSモード未指定の接続は、エンジンが対応していれば証明書検証ありで開かれるようになりました。2.4.0のノートにはOIDC環境向けの手順も追加されています。
+- LibreDB Studioは、多くのエンジンに対応するオープンソースのSQLエディタで、AI層は任意で、ローカルモデルを指定できます。情報源は、自身のセキュリティ上の制限も含めて明確に説明しており、StudioのライセンスはシンプルなMITです。プロジェクトの動きは速く、2026年10月17日の1.0.0から12月20日の2.5.0まで、アップグレード時に対応が必要なリリースがいくつかあるため、更新前にリリースノートを読んでください。多数のエンジンに1つのセルフホスト型エディタを求めるチームに向きます。ローカルAIの利用、テレメトリ、日常の使い心地は未検証で、エージェントは許可するエンジンで
+- [LibreDB Studio公式サイト](https://libredb.org) — 製品説明、エンジン、ライセンス、配布方法（2026年12月22日確認）。
+- [LibreDBのセキュリティモデル](https://libredb.org/security/) — 認証、認証情報の保存、AIのデータフロー（2026年12月22日確認）。
+- [LibreDB Platformのページ](https://libredb.org/platform/) — 有料のガバナンス層、そのライセンスと無料枠（2026年12月22日確認）。
+- [GitHubのlibredb/libredb-studio](https://github.com/libredb/libredb-studio) — README、ライセンス、リポジトリの動き（2026年12月22日確認）。
+- [LibreDB Studioのリリース](https://github.com/libredb/libredb-studio/releases) — 1.0.0から2.5.0（2026年12月20日）までのリリースノート（2026年12月22日確認）。
+- [エージェントのデータフロー](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_DATA_FLOW.md) — モデルプロバイダーが受け取る内容（2026年12月22日確認）。
+- [エージェントガイド](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_GUIDE.md) — モード、ワークフロー、制限（2026年12月22日確認）。
+- [Agentモードのモデル](https://github.com/libredb/libredb-studio/blob/main/docs/llms/README.md) — プロジェクトが測定した51モデルの一覧（2026年12月22日確認）。
+- [ストレージガイド](https://github.com/libredb/libredb-studio/blob/main/docs/STORAGE.md) — ブラウザ、SQLite、PostgreSQLのストレージ（2026年12月22日確認）。
+- [VS Code向けLibreDB Studio](https://marketplace.visualstudio.com/items?itemName=libredb.libredb-studio) — マーケットプレイスの掲載ページ（2026年12月22日確認）。
+- [PostgreSQLプロジェクトのニュース](https://www.postgresql.org/about/news/libredb-studio-an-open-source-self-hosted-sql-ide-for-postgresql-in-the-browser-3368/) — 2026年8月20日にLibreDBが投稿（バージョン0.12.0）、PostgreSQLでの読み取り専用実行を説明。
+- [MariaDBドキュメント：LibreDB Studio](https://mariadb.com/docs/server/clients-and-utilities/graphical-and-enhanced-clients/libredb-studio) — 第三者のソフトウェアとして説明（2026年12月22日確認）。
+- [Linuxiac](https://linuxiac.com/meet-libredb-studio-a-new-open-source-self-hosted-sql-ide/) — 2026年9月9日のニュース記事で、16エンジンと記載。
+- [Noted](https://noted.lol/p/65351b49-26c0-4f20-96df-09cd248d71a0/) — 2026年10月3日の記事で、タイトルに46データベースと記載。
+- [GitHubのDBeaver](https://github.com/dbeaver/dbeaver) — ライセンスとAIプロバイダーを記載したREADME（2026年12月22日確認）。
+- [GitHubのChat2DB](https://github.com/OtterMind/Chat2DB) — ライセンスとプラットフォーム（2026年12月22日確認）。
+- [Chat2DBレビュー](/ja/power-local-llm/chat2db-review) — デスクトップ版インストーラーを備えたAI対応データベースクライアント。
+- O LibreDB Studio é um editor de bancos de dados com licença MIT em [libredb.org](https://libredb.org) que roda no navegador e é implantado ao lado dos seus dados com Docker, npx ou um gerenciador de pacotes. Ele se conecta a 41 mecanismos de bancos de dados por uma única interface e acrescenta uma c
+- **O LibreDB Studio é um editor SQL gratuito e auto-hospedado que, segundo sua descrição, conecta-se a 41 mecanismos de bancos de dados em uma única aba e pode enviar perguntas de IA a um modelo local do Ollama.** A IA fica desligada até você configurar um modelo.
+- Sim, segundo o README e a página de segurança: você pode apontá-lo para o Ollama, o LM Studio ou qualquer endpoint compatível com a OpenAI, e sem modelo configurado a IA fica desativada. O projeto também lista 51 modelos que mediu para o modo Agent, todos menos um como tags do Ollama; a PromptQuorum
+- Modelos hospedados como Gemini ou OpenAI veem sua consulta e o esquema e, no modo Agent, até 200 linhas por leitura.
+- Alcance: uma interface para 41 mecanismos pela contagem do site (a lista de provedores do README já nomeia 44), do PostgreSQL, MySQL e SQLite ao MongoDB, Redis, ClickHouse e Kubernetes.
+- Agente: o agente de banco de dados somente leitura roda apenas nos mecanismos que o permitem; o site lista sete, e as notas da versão 1.3.0 acrescentam treze, incluindo Kafka, Prometheus e Trino.
+- Versão: a 2.5.0 foi lançada em 20 de dezembro de 2026 (a 1.0.0 em 17 de outubro de 2026), e o repositório recebeu o último commit em 22 de dezembro de 2026.
+- Esta análise se baseia no site oficial, na página de segurança, no repositório público do GitHub e na documentação, verificados em 22 de dezembro de 2026. Não envolveu uso prático, benchmarks nem testes de segurança.
+- `code --install-extension libredb.libredb-studio`
+- Versão analisada: 2.5.0, lançada em 20 de dezembro de 2026; o repositório recebeu o último commit em 22 de dezembro de 2026 (a 1.0.0 saiu em 17 de outubro de 2026). É preciso um terminal, exceto no aplicativo desktop do Linux, e Docker ou Node.js 24+ deve estar disponível para as duas primeiras linh
+- O LibreDB Platform, separado, uma camada auto-hospedada para governar o acesso aos bancos de dados, é "paid beyond 4 seats", com licença gratuita para 1 administrador e 3 usuários por 12 meses. Segundo a página, tem código-fonte disponível sob a Elastic License 2.0 e não inicia sem uma chave de lice
+- Provedores de IA na nuvem cobram à parte: as APIs do Gemini, da OpenAI e semelhantes são cobradas pelo provedor, enquanto um modelo local do Ollama custa apenas o seu próprio hardware. O README informa que o Studio tem licença MIT e que uma dependência, elkjs, está sob EPL-2.0.
+- **O editor é o produto principal; a camada de IA fica por cima e permanece desligada até você configurar um modelo.** Os itens abaixo vêm do README, do site e da documentação do projeto.
+- **Editor.** Autocompletar ciente do esquema, abas e consultas salvas, paleta de comandos, planos EXPLAIN visuais quando o mecanismo os suporta, diagramas ER interativos, comparação de esquemas com SQL de migração gerado e uma grade de resultados com filtros, tabela dinâmica, gráficos e exportação em
+- **Mecanismos.** 41 mecanismos por uma única interface pela contagem do site; a lista de provedores do README, gerada a partir dos pacotes incluídos, nomeia 44 entradas, incluindo o armazenamento LibreDB embutido. Entre eles estão PostgreSQL, MySQL, Oracle, SQL Server, SQLite, DuckDB, MongoDB, Redis,
+- **Agente de banco de dados.** Segundo o README, você declara um objetivo, o agente redige SQL, lê os resultados e escreve um relatório cujas afirmações os citam. O guia do agente diz que ele é somente leitura: escritas são recusadas pela sessão somente leitura do mecanismo ou pelo Studio antes de se
+- **Cobertura do agente.** O modo Agent roda apenas nos mecanismos cujo pacote de provedor o concede. O site lista sete (PostgreSQL, MySQL e MariaDB, SQLite, DuckDB, SQL Server, MongoDB e Kubernetes) e diz que Oracle e Couchbase não têm; as notas da 1.3.0 de 10 de novembro de 2026 acrescentam leituras
+- **Modelos locais.** O projeto publica uma lista de 51 modelos que passaram na sua própria medição do modo Agent (seis superfícies, cinco execuções aprovadas consecutivas cada, com o banco de dados de exemplo), todos menos um como tags do Ollama, como qwen3:4b, qwen2.5:7b, gemma4:12b e gpt-oss:20b. O
+- **Armazenamento.** Por padrão (`STORAGE_PROVIDER=local`), conexões, consultas salvas e histórico ficam no localStorage do navegador; `sqlite` ou `postgres` os move para o servidor, com um espaço de trabalho privado por usuário autenticado. Em um contêiner, o arquivo SQLite precisa de um volume ou é 
+- **Governança.** Login único OIDC com PKCE, contas locais com códigos de dois fatores e passkeys, controle de acesso baseado em funções, log de auditoria e um servidor MCP desativado por padrão; as operações do agente de IA e do MCP aparecem na trilha de auditoria.
+- **Sem modelo configurado não há agente nem recurso de IA, então, segundo o guia de fluxo de dados do projeto, nada vai para um provedor de modelos; com Ollama ou um endpoint personalizado configurado, a IA fica ativa mesmo sem chave de API.** Cada solicitação ao modelo vai para o único provedor que 
+- A página de segurança recomenda rodar a IA contra um Ollama ou LM Studio local com dados sensíveis. Ela também lista os próprios limites: os dados de conexão, incluindo senhas de bancos de dados e chaves SSH, ficam sem criptografia no localStorage do navegador, qualquer que seja o provedor de armaze
+- **O caminho dos modelos locais.** O projeto lista 51 modelos que passaram na sua própria medição do modo Agent, executada em um único Apple M5 Max com 64 GB (informado pelo projeto); a PromptQuorum não executou nenhum. O próprio projeto diz que a medição não cobre outros bancos de dados, esquemas ma
+- **Telemetria do produto.** A política de privacidade cobre apenas o site. Segundo o guia de fluxo de dados, as demais conexões de saída do servidor vão para hosts que o operador configura (bancos de dados, emissor OIDC, provedor de modelos), exceto o endereço padrão da OpenAI e, no npx, um download 
+- **Profundidade por mecanismo.** O site informa limites por mecanismo, como a falta de ação EXPLAIN no SQL Server ou de agente no Oracle; nenhum dos mecanismos foi exercitado.
+- **Atualizações.** As notas da 2.0.0 à 2.4.0 listam etapas obrigatórias, como backups do armazenamento; nenhuma atualização foi feita.
+- **Listagens de terceiros.** O README diz que projetos de bancos de dados citam o Studio em sua documentação; a página do MariaDB, por exemplo, o chama de software de terceiros que o MariaDB não testa, valida nem suporta.
+- [DBeaver](https://github.com/dbeaver/dbeaver)
+- Aplicativo desktop (multiplataforma)
+- Grátis (Community) / Apache 2.0; versões Pro
+- Um cliente de banco de dados que você instala em cada máquina, mais adequado se você não quer rodar um servidor; segundo o README, o chat de IA da Community oferece OpenAI (endpoint personalizado) e Copilot, e o suporte nativo ao Ollama consta nas versões Pro
+- [Chat2DB](/pt/power-local-llm/chat2db-review)
+- Desktop (macOS, Windows, Linux), Docker
+- Community grátis / código-fonte disponível
+- Cliente de banco de dados com IA e instaladores para macOS e Windows, que o LibreDB Studio não tem; segundo a LICENSE, a edição Community a partir da 5.3.0 é uma Apache 2.0 modificada com condições adicionais, e sua IA usa um modelo que você conecta por conta própria
+- DBeaver e Chat2DB são clientes de banco de dados como o LibreDB Studio; Tabby, Continue.dev, Cline e Aider não são editores de banco de dados, mas as ferramentas analisadas mais próximas da mesma categoria do diretório, todas voltadas à ajuda de IA para código. Detalhes dos concorrentes mudam com fr
+- Não por padrão: sem modelo configurado, a IA fica desligada. Se você escolher Gemini ou OpenAI, a consulta e o contexto do esquema vão para esse provedor e, no modo Agent, também as linhas que cada leitura retorna (até 200).
+- Quais bancos de dados o agente de IA pode ler?
+- O modo Agent roda apenas nos mecanismos cujo pacote de provedor o permite: o site lista PostgreSQL, MySQL e MariaDB, SQLite, DuckDB, SQL Server, MongoDB e Kubernetes, e as notas da 1.3.0 acrescentam treze, como Kafka, Prometheus e Trino. Nos demais mecanismos, o modo Plan ainda redige SQL para você 
+- O Studio tem licença MIT, que permite uso comercial; a camada de governança Platform, separada, tem código-fonte disponível sob a Elastic License 2.0 e é paga a partir de 5 assentos.
+- Quais modelos locais o projeto lista para o modo Agent?
+- A documentação lista 51 modelos que passaram na própria medição, todos menos um como tags do Ollama, entre eles qwen3:4b, qwen2.5:7b, gemma4:12b e gpt-oss:20b. Os tempos vêm de um único Apple M5 Max com 64 GB, e a PromptQuorum não os reproduziu.
+- O que fazer antes de atualizar da 1.x para a 2.x?
+- Faça primeiro um backup do armazenamento do servidor: segundo as notas da 2.0.0, a 1.3.0 não consegue ler as credenciais salvas pela 2.x, e uma conexão sem modo TLS agora é aberta com verificação de certificado quando o mecanismo a oferece. As notas da 2.4.0 acrescentam etapas para instalações OIDC.
+- O LibreDB Studio é um editor SQL de código aberto amplo, com uma camada de IA opcional que pode ser apontada para um modelo local. As fontes o descrevem com clareza, incluindo os próprios limites de segurança, e a licença do Studio é a simples MIT. O projeto avança rápido, da 1.0.0 em 17 de outubro 
+- [Site do LibreDB Studio](https://libredb.org) — descrição do produto, mecanismos, licença e canais de distribuição, verificado em 22 de dezembro de 2026.
+- [Modelo de segurança do LibreDB](https://libredb.org/security/) — autenticação, armazenamento de credenciais e fluxo de dados da IA, verificado em 22 de dezembro de 2026.
+- [Política de privacidade do LibreDB](https://libredb.org/privacy-policy/) — dados do site, operador e retenção; última atualização em 19 de outubro de 2026.
+- [Página do LibreDB Platform](https://libredb.org/platform/) — a camada de governança paga, sua licença e seu nível gratuito, verificado em 22 de dezembro de 2026.
+- [libredb/libredb-studio no GitHub](https://github.com/libredb/libredb-studio) — README, licença e atividade do repositório, verificado em 22 de dezembro de 2026.
+- [Versões do LibreDB Studio](https://github.com/libredb/libredb-studio/releases) — notas de versão da 1.0.0 à 2.5.0 (20 de dezembro de 2026), verificado em 22 de dezembro de 2026.
+- [Fluxo de dados do agente](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_DATA_FLOW.md) — o que um provedor de modelos recebe, verificado em 22 de dezembro de 2026.
+- [Guia do agente](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_GUIDE.md) — modos, fluxos de trabalho e limites, verificado em 22 de dezembro de 2026.
+- [Modelos no modo Agent](https://github.com/libredb/libredb-studio/blob/main/docs/llms/README.md) — a lista do projeto com 51 modelos medidos, verificado em 22 de dezembro de 2026.
+- [Guia de armazenamento](https://github.com/libredb/libredb-studio/blob/main/docs/STORAGE.md) — armazenamento no navegador, SQLite e PostgreSQL, verificado em 22 de dezembro de 2026.
+- [LibreDB Studio para VS Code](https://marketplace.visualstudio.com/items?itemName=libredb.libredb-studio) — página do marketplace, verificado em 22 de dezembro de 2026.
+- [Notícia do projeto PostgreSQL](https://www.postgresql.org/about/news/libredb-studio-an-open-source-self-hosted-sql-ide-for-postgresql-in-the-browser-3368/) — publicada pelo LibreDB em 20 de agosto de 2026 (versão 0.12.0), descreve execuções somente leitura no PostgreSQL.
+- [Documentação do MariaDB: LibreDB Studio](https://mariadb.com/docs/server/clients-and-utilities/graphical-and-enhanced-clients/libredb-studio) — descreve-o como software de terceiros, verificado em 22 de dezembro de 2026.
+- [Linuxiac](https://linuxiac.com/meet-libredb-studio-a-new-open-source-self-hosted-sql-ide/) — artigo de notícias de 9 de setembro de 2026 que cita 16 mecanismos.
+- [Noted](https://noted.lol/p/65351b49-26c0-4f20-96df-09cd248d71a0/) — artigo de 3 de outubro de 2026 cujo título cita 46 bancos de dados.
+- [DBeaver no GitHub](https://github.com/dbeaver/dbeaver) — README com licença e provedores de IA, verificado em 22 de dezembro de 2026.
+- [Chat2DB no GitHub](https://github.com/OtterMind/Chat2DB) — licença e plataformas, verificado em 22 de dezembro de 2026.
+- [Análise do Chat2DB](/pt/power-local-llm/chat2db-review) — um cliente de banco de dados com IA e instaladores desktop.
+- LibreDB Studio محرّر قواعد بيانات بترخيص MIT على [libredb.org](https://libredb.org) يعمل في المتصفح ويُنشر بجوار بياناتك عبر Docker أو npx أو مدير حزم. يربط 41 محرك قواعد بيانات بواجهة واحدة ويضيف طبقة ذكاء اصطناعي اختيارية يمكنها استخدام نموذج Ollama محلي بدلاً من واجهة API سحابية. تعكس هذه المراجع
+- **LibreDB Studio محرّر SQL مجاني ومستضاف ذاتيًا يتصل، بحسب وصفه، بـ41 محرك قواعد بيانات من علامة تبويب واحدة في المتصفح، ويمكنه إرسال أسئلة الذكاء الاصطناعي إلى نموذج Ollama محلي.** يبقى الذكاء الاصطناعي متوقفًا حتى تضبط نموذجًا.
+- نعم، بحسب README وصفحة الأمان: يمكنك توجيهه إلى Ollama أو LM Studio أو أي نقطة نهاية متوافقة مع OpenAI، وعند عدم ضبط نموذج يبقى الذكاء الاصطناعي معطّلًا. ويسرد المشروع أيضًا 51 نموذجًا قاسها لوضع Agent، جميعها وسوم Ollama عدا واحد؛ ولم تختبر PromptQuorum أيًّا منها.
+- النماذج المستضافة مثل Gemini أو OpenAI ترى استعلامك والمخطط، وفي وضع Agent ما يصل إلى 200 صف لكل قراءة.
+- النطاق: واجهة واحدة لـ41 محركًا بحسب عدّ الموقع (وقائمة المزوّدين في README تذكر الآن 44)، من PostgreSQL وMySQL وSQLite إلى MongoDB وRedis وClickHouse وKubernetes.
+- الوكيل: يعمل وكيل قواعد البيانات للقراءة فقط على المحركات التي تسمح به؛ يذكر الموقع سبعة، وتضيف ملاحظات الإصدار 1.3.0 ثلاثة عشر محركًا أخرى، منها Kafka وPrometheus وTrino.
+- الإصدار: صدر 2.5.0 في 20 ديسمبر 2026 (و1.0.0 في 17 أكتوبر 2026)، وتلقى المستودع آخر commit في 22 ديسمبر 2026.
+- تستند هذه المراجعة إلى الموقع الرسمي وصفحة الأمان ومستودع GitHub العام وتوثيقه، وقد فُحصت في 22 ديسمبر 2026. ولم تتضمن استخدامًا عمليًا أو اختبارات أداء أو اختبارات أمان.
+- `code --install-extension libredb.libredb-studio`
+- الإصدار الذي رُوجع: 2.5.0، صدر في 20 ديسمبر 2026؛ وتلقى المستودع آخر commit في 22 ديسمبر 2026 (صدر 1.0.0 في 17 أكتوبر 2026). يلزم استخدام الطرفية إلا مع تطبيق سطح مكتب Linux، ويجب توفر Docker أو Node.js 24+ للصفين الأولين. ويذكر README أيضًا Helm وSnap وحزم deb وrpm ومشغّل OpenShift وعمليات نشر بنقر
+- أما LibreDB Platform المنفصل، وهو طبقة مستضافة ذاتيًا لحوكمة الوصول إلى قواعد البيانات، فهو «paid beyond 4 seats»، مع ترخيص مجاني لمسؤول واحد و3 مستخدمين لمدة 12 شهرًا. وبحسب صفحته فهو متاح المصدر بموجب Elastic License 2.0 ولا يعمل دون مفتاح ترخيص. ولا تذكر الصفحة سعرًا، وتقول إن عرض سعر يُرسل بحسب 
+- يحاسب مزوّدو الذكاء الاصطناعي السحابيون على حدة: تُحاسب واجهات Gemini وOpenAI وما شابهها لدى المزوّد، بينما يكلّف نموذج Ollama المحلي عتادك الخاص فقط. ويذكر README أن Studio بترخيص MIT وأن اعتمادًا واحدًا، هو elkjs، بترخيص EPL-2.0.
+- **المحرّر هو المنتج الأساسي؛ وطبقة الذكاء الاصطناعي فوقه وتبقى متوقفة حتى تضبط نموذجًا.** تأتي البنود التالية من README والموقع وتوثيق المشروع.
+- **المحرّر.** إكمال تلقائي يعرف المخطط، وعلامات تبويب واستعلامات محفوظة، ولوحة أوامر، وخطط EXPLAIN مرئية حيثما يدعمها المحرك، ومخططات ER تفاعلية، ومقارنة مخططات مع SQL ترحيل مولَّد، وشبكة نتائج بمرشحات وجدول محوري ورسوم بيانية وتصدير إلى CSV أو JSON أو SQL.
+- **المحركات.** 41 محركًا بواجهة واحدة بحسب عدّ الموقع؛ وقائمة المزوّدين في README، المولَّدة من الحزم المضمّنة، تذكر 44 بندًا، منها مخزن LibreDB المدمج. ومنها PostgreSQL وMySQL وOracle وSQL Server وSQLite وDuckDB وMongoDB وRedis وClickHouse وSnowflake وBigQuery وKafka وKubernetes، وكثير منها للقراءة 
+- **وكيل قواعد البيانات.** بحسب وصف README، تذكر هدفًا فيصوغ الوكيل SQL ويقرأ النتائج ويكتب تقريرًا تستشهد ادعاءاته بها. ويقول دليل الوكيل إنه للقراءة فقط: ترفض جلسة القراءة فقط في المحرك أو Studio أي كتابة قبل إرسالها، وفي PostgreSQL يصف خبر المشروع على postgresql.org معاملة للقراءة فقط (BEGIN READ O
+- **تغطية الوكيل.** يعمل وضع Agent فقط على المحركات التي تمنحه حزمة المزوّد الخاصة بها. يذكر الموقع سبعة (PostgreSQL وMySQL وMariaDB وSQLite وDuckDB وSQL Server وMongoDB وKubernetes) ويقول إن Oracle وCouchbase بلا وكيل؛ وتضيف ملاحظات 1.3.0 بتاريخ 10 نوفمبر 2026 قراءات على 13 محركًا آخر، منها Kafka وPr
+- **النماذج المحلية.** ينشر المشروع قائمة بـ51 نموذجًا اجتازت قياسه الخاص لوضع Agent (ست واجهات، وخمس مرات نجاح متتالية لكل منها، على قاعدة بياناته النموذجية)، جميعها وسوم Ollama عدا واحد، مثل qwen3:4b وqwen2.5:7b وgemma4:12b وgpt-oss:20b. وتأتي الأزمنة المقيسة من جهاز Apple M5 Max واحد بذاكرة 64 GB و
+- **التخزين.** افتراضيًا (`STORAGE_PROVIDER=local`) تبقى الاتصالات والاستعلامات المحفوظة والسجل في localStorage بالمتصفح؛ وينقلها `sqlite` أو `postgres` إلى الخادم بمساحة عمل خاصة لكل مستخدم مسجَّل الدخول. وفي الحاوية يحتاج ملف SQLite إلى volume وإلا ضاع عند استبدال الحاوية، بحسب دليل التخزين.
+- **الحوكمة.** تسجيل دخول موحّد عبر OIDC مع PKCE، وحسابات محلية برموز ثنائية العامل ومفاتيح مرور، وتحكم بالوصول حسب الأدوار، وسجل تدقيق، وخادم MCP متوقف افتراضيًا؛ وتظهر عمليات وكيل الذكاء الاصطناعي وMCP في مسار التدقيق.
+- **عند عدم ضبط نموذج لا يوجد وكيل ولا ميزة ذكاء اصطناعي، وبحسب دليل تدفق البيانات في المشروع لا يُرسل شيء إلى مزوّد نماذج؛ وعند ضبط Ollama أو نقطة نهاية مخصصة يعمل الذكاء الاصطناعي حتى دون مفتاح API.** كل طلب إلى النموذج يذهب إلى المزوّد الواحد الذي تضبطه. وفي وضع Agent يتلقى هذا المزوّد هدفك وجرد ال
+- توصي صفحة الأمان بتشغيل الذكاء الاصطناعي على Ollama أو LM Studio محليين مع البيانات الحساسة. وتسرد أيضًا حدودها: تبقى تفاصيل الاتصال، ومنها كلمات مرور قواعد البيانات ومفاتيح SSH، غير مشفّرة في localStorage بالمتصفح أيًّا كان مزوّد التخزين. ومع تخزين sqlite أو postgres تُشفَّر نسخة الخادم بـAES-256-G
+- **مسار النماذج المحلية.** يسرد المشروع 51 نموذجًا اجتازت قياسه الخاص لوضع Agent، جرى على جهاز Apple M5 Max واحد بذاكرة 64 GB (بحسب المشروع)؛ ولم تشغّل PromptQuorum أيًّا منها. ويقول المشروع نفسه إن القياس لا يشمل قواعد بيانات أخرى ولا مخططات أكبر ولا صحة SQL، لذا يبقى الحصول على SQL مفيد على عتادك غ
+- **القياس عن بُعد للمنتج.** تغطي سياسة الخصوصية الموقع وحده. وبحسب دليل تدفق البيانات تذهب اتصالات الخادم الصادرة الأخرى إلى مضيفين يضبطهم المشغّل (قواعد البيانات، مُصدر OIDC، مزوّد النماذج)، عدا العنوان الافتراضي لـOpenAI وتنزيلًا واحدًا لكل إصدار من GitHub عند استخدام npx؛ ولم تفحص PromptQuorum حرك
+- **عمق كل محرك.** يذكر الموقع حدودًا لكل محرك، مثل غياب إجراء EXPLAIN في SQL Server أو الوكيل في Oracle؛ ولم يُجرَّب أي من المحركات.
+- **الترقيات.** تسرد ملاحظات الإصدارات من 2.0.0 إلى 2.4.0 خطوات مطلوبة مثل نسخ التخزين الاحتياطية؛ ولم تُجرَ أي ترقية.
+- **إدراجات الجهات الخارجية.** يقول README إن مشاريع قواعد البيانات تذكر Studio في توثيقها؛ فصفحة MariaDB مثلًا تصفه ببرنامج من جهة خارجية لا تختبره MariaDB ولا تتحقق منه ولا تدعمه.
+- [DBeaver](https://github.com/dbeaver/dbeaver)
+- تطبيق سطح مكتب (متعدد المنصات)
+- مجاني (Community) / Apache 2.0؛ نسخ Pro
+- عميل قواعد بيانات تثبّته على كل جهاز، أنسب إن لم ترد تشغيل خادم؛ وبحسب README تقدّم دردشة الذكاء الاصطناعي في Community خيار OpenAI (نقطة نهاية مخصصة) وCopilot، ويُذكر دعم Ollama الأصلي في نسخ Pro
+- [Chat2DB](/ar/power-local-llm/chat2db-review)
+- سطح المكتب (macOS وWindows وLinux)، Docker
+- Community مجاني / متاح المصدر
+- عميل قواعد بيانات بالذكاء الاصطناعي بمثبّتات لـmacOS وWindows، وهو ما يفتقر إليه LibreDB Studio خارج Linux؛ وبحسب LICENSE فإن إصدار Community منذ 5.3.0 هو Apache 2.0 معدّل بشروط إضافية، ويستخدم ذكاؤه الاصطناعي نموذجًا تربطه بنفسك
+- DBeaver وChat2DB عميلان لقواعد البيانات مثل LibreDB Studio؛ أما Tabby وContinue.dev وCline وAider فليست محررات قواعد بيانات، بل أقرب الأدوات التي راجعناها في فئة الدليل نفسها، وكلها مبنية على مساعدة الذكاء الاصطناعي في الشيفرة. تتغير تفاصيل المنافسين كثيرًا؛ تأكد من السعر والترخيص والمنصات الحالية ف
+- ليس افتراضيًا: عند عدم ضبط نموذج يبقى الذكاء الاصطناعي متوقفًا. وإن اخترت Gemini أو OpenAI ذهب الاستعلام وسياق المخطط إلى ذلك المزوّد، وفي وضع Agent تذهب أيضًا الصفوف التي تعيدها كل قراءة (حتى 200).
+- يعمل وضع Agent فقط على المحركات التي تسمح بها حزمة المزوّد الخاصة بها: يذكر الموقع PostgreSQL وMySQL وMariaDB وSQLite وDuckDB وSQL Server وMongoDB وKubernetes، وتضيف ملاحظات 1.3.0 ثلاثة عشر أخرى مثل Kafka وPrometheus وTrino. وعلى المحركات الأخرى يصوغ وضع Plan عبارات SQL لتنفذها بنفسك.
+- Studio بترخيص MIT الذي يسمح بالاستخدام التجاري؛ أما طبقة الحوكمة المنفصلة Platform فمتاحة المصدر بموجب Elastic License 2.0 وبمقابل بدءًا من المقعد الخامس.
+- ما النماذج المحلية التي يسردها المشروع لوضع Agent؟
+- يسرد توثيقه 51 نموذجًا اجتازت قياسه الخاص، جميعها وسوم Ollama عدا واحد، منها qwen3:4b وqwen2.5:7b وgemma4:12b وgpt-oss:20b. وتأتي الأزمنة من جهاز Apple M5 Max واحد بذاكرة 64 GB، ولم تعيد PromptQuorum إنتاجها.
+- ماذا أفعل قبل الترقية من 1.x إلى 2.x؟
+- انسخ تخزين الخادم احتياطيًا أولًا: بحسب ملاحظات 2.0.0 لا يستطيع 1.3.0 قراءة بيانات الاعتماد التي يحفظها 2.x، وصار الاتصال بلا وضع TLS يُفتح بالتحقق من الشهادة حيثما يوفره المحرك. وتضيف ملاحظات 2.4.0 خطوات لتثبيتات OIDC.
+- LibreDB Studio محرّر SQL مفتوح المصدر واسع التغطية بطبقة ذكاء اصطناعي اختيارية يمكن توجيهها إلى نموذج محلي. تصفه المصادر بوضوح، بما في ذلك حدوده الأمنية الخاصة، وترخيص Studio هو MIT البسيط. ويتحرك المشروع بسرعة، من 1.0.0 في 17 أكتوبر إلى 2.5.0 في 20 ديسمبر 2026، مع عدة إصدارات تتطلب إجراءات عند التر
+- [موقع LibreDB Studio](https://libredb.org) — وصف المنتج والمحركات والترخيص وقنوات التوزيع، فُحص في 22 ديسمبر 2026.
+- [نموذج أمان LibreDB](https://libredb.org/security/) — المصادقة وتخزين بيانات الاعتماد وتدفق بيانات الذكاء الاصطناعي، فُحص في 22 ديسمبر 2026.
+- [سياسة خصوصية LibreDB](https://libredb.org/privacy-policy/) — بيانات الموقع والجهة المشغّلة ومدة الاحتفاظ؛ آخر تحديث في 19 أكتوبر 2026.
+- [صفحة LibreDB Platform](https://libredb.org/platform/) — طبقة الحوكمة المدفوعة وترخيصها ومستواها المجاني، فُحص في 22 ديسمبر 2026.
+- [libredb/libredb-studio على GitHub](https://github.com/libredb/libredb-studio) — README والترخيص ونشاط المستودع، فُحص في 22 ديسمبر 2026.
+- [إصدارات LibreDB Studio](https://github.com/libredb/libredb-studio/releases) — ملاحظات الإصدارات من 1.0.0 إلى 2.5.0 (20 ديسمبر 2026)، فُحص في 22 ديسمبر 2026.
+- [تدفق بيانات الوكيل](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_DATA_FLOW.md) — ما يتلقاه مزوّد النماذج، فُحص في 22 ديسمبر 2026.
+- [دليل الوكيل](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_GUIDE.md) — الأوضاع وسير العمل والحدود، فُحص في 22 ديسمبر 2026.
+- [النماذج في وضع Agent](https://github.com/libredb/libredb-studio/blob/main/docs/llms/README.md) — قائمة المشروع بـ51 نموذجًا مقيسًا، فُحص في 22 ديسمبر 2026.
+- [دليل التخزين](https://github.com/libredb/libredb-studio/blob/main/docs/STORAGE.md) — التخزين في المتصفح وSQLite وPostgreSQL، فُحص في 22 ديسمبر 2026.
+- [LibreDB Studio لـVS Code](https://marketplace.visualstudio.com/items?itemName=libredb.libredb-studio) — صفحة المتجر، فُحص في 22 ديسمبر 2026.
+- [خبر مشروع PostgreSQL](https://www.postgresql.org/about/news/libredb-studio-an-open-source-self-hosted-sql-ide-for-postgresql-in-the-browser-3368/) — نشرها LibreDB في 20 أغسطس 2026 (الإصدار 0.12.0)، تصف تشغيلات للقراءة فقط على PostgreSQL.
+- [توثيق MariaDB: LibreDB Studio](https://mariadb.com/docs/server/clients-and-utilities/graphical-and-enhanced-clients/libredb-studio) — تصفه ببرنامج من جهة خارجية، فُحص في 22 ديسمبر 2026.
+- [Linuxiac](https://linuxiac.com/meet-libredb-studio-a-new-open-source-self-hosted-sql-ide/) — مقال إخباري بتاريخ 9 سبتمبر 2026 يذكر 16 محركًا.
+- [Noted](https://noted.lol/p/65351b49-26c0-4f20-96df-09cd248d71a0/) — مقال بتاريخ 3 أكتوبر 2026 يذكر عنوانه 46 قاعدة بيانات.
+- [DBeaver على GitHub](https://github.com/dbeaver/dbeaver) — README مع الترخيص ومزوّدي الذكاء الاصطناعي، فُحص في 22 ديسمبر 2026.
+- [Chat2DB على GitHub](https://github.com/OtterMind/Chat2DB) — الترخيص والمنصات، فُحص في 22 ديسمبر 2026.
+- [مراجعة Chat2DB](/ar/power-local-llm/chat2db-review) — عميل قواعد بيانات بالذكاء الاصطناعي بمثبّتات لسطح المكتب.
+- LibreDB Studio是一款采用MIT许可证的数据库编辑器，网址为[libredb.org](https://libredb.org)，在浏览器中运行，可通过Docker、npx或包管理器部署在数据旁边。它用同一界面连接41种数据库引擎，并提供可选的AI层，可使用本地Ollama模型而不是云端API。本评测依据2026年12月22日（版本2.5.0）查阅的官网、安全页面、公开GitHub仓库及其文档；PromptQuorum未实际试用该软件。
+- **LibreDB Studio是一款免费、可自托管的SQL编辑器，据其自述，可在一个浏览器标签页中连接41种数据库引擎，并能把AI提问发送给本地Ollama模型。** 在配置模型之前，AI保持关闭。
+- 可以，依据其README和安全页面：你可以把它指向Ollama、LM Studio或任何兼容OpenAI的端点，未配置模型时AI处于关闭状态。该项目还列出了它为Agent模式测量过的51个模型，除一个外都是Ollama标签；PromptQuorum没有测试其中任何一个。
+- Gemini或OpenAI等托管模型会看到你的查询和架构，在Agent模式下每次读取还会看到最多200行。
+- 覆盖范围：按官网统计，一个界面可连接41种引擎（README的提供方列表现已列出44项），从PostgreSQL、MySQL、SQLite到MongoDB、Redis、ClickHouse和Kubernetes。
+- 智能体：只读数据库智能体仅在允许它的引擎上运行；官网列出七种，1.3.0的发布说明又增加了十三种，包括Kafka、Prometheus和Trino。
+- 版本：2.5.0发布于2026年12月20日（1.0.0发布于2026年10月17日），仓库最近一次提交在2026年12月22日。
+- 本评测依据官方网站、安全页面、公开GitHub仓库及其文档，查阅日期为2026年12月22日。未进行实际使用、基准测试或安全测试。
+- `code --install-extension libredb.libredb-studio`
+- 评测版本：2.5.0，发布于2026年12月20日；仓库最近一次提交在2026年12月22日（1.0.0发布于2026年10月17日）。除Linux桌面应用外都需要终端，前两行还需要Docker或Node.js 24+。README还列出Helm、Snap、deb和rpm软件包、OpenShift Operator以及一键部署，这些均未测试。从1.x升级前请先阅读发布说明：2.0.0要求先备份服务器存储，因为1.3.0无法读取2.x保存的凭据；未指定TLS模式的连接，现在在引擎支持时会以证书验证（`verify-full`）打开；2.4.0的说明为OIDC安装补充了步骤。官网称安全修复只提供给
+- 另有独立的LibreDB Platform，一个用于管理数据库访问的自托管层，属于“paid beyond 4 seats”，1名管理员和3名用户可获得12个月免费许可。据其页面，它采用Elastic License 2.0的源码可用许可，没有许可证密钥无法启动。页面未给出价格，称会按所需席位数发送报价。
+- 云端AI服务商另行计费：Gemini、OpenAI等API由服务商收费，而本地Ollama模型只花费你自己的硬件。README称Studio采用MIT许可证，其中一个依赖elkjs采用EPL-2.0。
+- **编辑器是核心产品；AI层叠加在其上，在你配置模型之前保持关闭。** 以下内容来自README、官网和项目文档。
+- **编辑器。** 感知架构的自动补全、标签页与已保存查询、命令面板、引擎支持时的可视化EXPLAIN计划、交互式ER图、可生成迁移SQL的架构对比，以及带筛选、数据透视表、图表和CSV、JSON、SQL导出的结果网格。
+- **引擎。** 按官网统计，一个界面可连接41种引擎；README中由内置软件包生成的提供方列表有44项，包括内嵌的LibreDB存储。其中有PostgreSQL、MySQL、Oracle、SQL Server、SQLite、DuckDB、MongoDB、Redis、ClickHouse、Snowflake、BigQuery、Kafka和Kubernetes，许多引擎在设计上是只读的，例如Kafka、Prometheus和Kubernetes。2026年秋季的第三方文章称有16种或46种引擎，统计时间和方式各不相同；自2.0.0起，每种引擎都来自各自的提供方软件包。
+- **数据库智能体。** 按README的描述，你说明目标，智能体起草SQL、读取结果，并写出引用这些结果的报告。智能体指南称它是只读的：写入会在发送前被引擎的只读会话或Studio拒绝；在PostgreSQL上，项目在postgresql.org发布的新闻描述了只读事务（BEGIN READ ONLY）。一次运行限制在18到45条语句、每次读取200行，并且不会执行它所推荐的内容，只有一个例外：针对Analyze运行结果的可选自动执行，每次运行都需要你同意。Agent模式需要能调用工具的模型；只起草一条语句供你自己运行的Plan模式，在每个连接上都可打开。
+- **智能体覆盖范围。** Agent模式只在其提供方软件包允许的引擎上运行。官网列出七种（PostgreSQL、MySQL和MariaDB、SQLite、DuckDB、SQL Server、MongoDB和Kubernetes），并称Oracle和Couchbase没有；2026年11月10日的1.3.0发布说明又增加了13种引擎的读取，包括Kafka、Prometheus和Trino。官网页脚仍显示1.2.0版，因此其列表可能滞后。
+- **本地模型。** 项目公布了通过其自身Agent模式测量的51个模型（六个界面，各连续通过五次，使用其示例数据库），除一个外都是Ollama标签，例如qwen3:4b、qwen2.5:7b、gemma4:12b和gpt-oss:20b。测得的时间来自一台64 GB的Apple M5 Max，以及Ollama 0.32.13和0.33.0；项目称这是下限，只有通过与否可以迁移。这是项目自己的报告，PromptQuorum没有复现。
+- **存储。** 默认（`STORAGE_PROVIDER=local`）下，连接、已保存查询和历史记录保存在浏览器的localStorage中；改用`sqlite`或`postgres`后，它们保存到服务器，并为每个已登录用户提供私有工作区。据存储指南，在容器中SQLite文件需要卷，否则更换容器时会丢失。
+- **治理。** 带PKCE的OIDC单点登录、带双因素验证码和通行密钥的本地账户、基于角色的访问控制、审计日志，以及默认关闭的MCP服务器；AI智能体和MCP的操作会出现在审计记录中。
+- **未配置模型时没有智能体，也没有AI功能，因此据项目的数据流指南，没有任何内容会发送给模型服务商；配置了Ollama或自定义端点时，即使没有API密钥，AI也会启用。** 每个模型请求都只发往你配置的那一个服务商。在Agent模式下，该服务商会收到你的目标、最多6,000个字符的架构清单、对象之间的关系（仅名称），以及模型每次请求读取时最多200行；指南称数据库凭据从不发送。使用托管模型时，安全页面写道“the cloud LLM sees the query”。数据分析器的AI摘要还会发送每列的最小值和最大值，这些是你数据中的真实值。
+- 安全页面建议处理敏感数据时让AI运行在本地Ollama或LM Studio上。它也列出了自身的局限：无论使用哪种存储提供方，包括数据库密码和SSH密钥在内的连接信息都以未加密形式留在浏览器的localStorage中。使用sqlite或postgres存储时，服务器上的副本以AES-256-GCM加密，但存储API会把已保存的密码以明文返回给其所有者。env模式的本地登录对密码不做哈希就比较，敏感列的显示掩码只是屏幕层面的功能，不是安全边界。官网的隐私政策只涵盖官网本身，官网在同意后会加载Google Analytics和Meta Pixel。
+- **本地模型路径。** 项目列出51个通过其自身Agent模式测量的模型，测量在一台64 GB的Apple M5 Max上进行（项目自述）；PromptQuorum没有运行其中任何一个。项目自己说明，该测量不涵盖其他数据库、更大的架构，也不涵盖SQL是否正确，因此在你的硬件上能否得到可用的SQL仍未测试。
+- **产品遥测。** 隐私政策只涵盖官网。据数据流指南，服务器的其他对外连接都发往运营方配置的主机（数据库、OIDC颁发方、模型服务商），OpenAI的默认地址以及npx每个版本一次的GitHub下载除外；PromptQuorum没有检查网络流量。
+- **各引擎的深度。** 官网注明了各引擎的限制，例如SQL Server没有EXPLAIN操作、Oracle没有智能体；这些引擎均未实际使用。
+- **升级。** 2.0.0到2.4.0的发布说明列出了必需的步骤，例如存储备份；未执行任何升级。
+- **第三方列表。** README称有数据库项目在其文档中列出Studio；例如MariaDB的页面称其为第三方软件，MariaDB不对其进行测试、验证或支持。
+- [DBeaver](https://github.com/dbeaver/dbeaver)
+- 免费（Community）/ Apache 2.0；另有Pro版
+- 需在每台机器上安装的数据库客户端，不想运行服务器时更合适；据其README，Community版的AI聊天支持OpenAI（自定义端点）和Copilot，原生Ollama支持列在Pro版中
+- [Chat2DB](/zh/power-local-llm/chat2db-review)
+- 桌面（macOS、Windows、Linux）、Docker
+- 带AI的数据库客户端，提供macOS和Windows安装包，而LibreDB Studio在Linux以外没有；据其LICENSE，5.3.0起的Community版是附加条件的修改版Apache 2.0，其AI使用你自己连接的模型
+- DBeaver和Chat2DB与LibreDB Studio一样是数据库客户端；Tabby、Continue.dev、Cline和Aider不是数据库编辑器，而是同一目录类别中已评测的最接近的工具，都围绕代码的AI辅助。竞品信息经常变化；请在各应用自己的页面确认当前价格、许可证和平台（DBeaver和Chat2DB的信息查阅于2026年12月22日）。
+- 默认不会：未配置模型时AI处于关闭状态。若选择Gemini或OpenAI，查询和架构上下文会发送给该服务商，在Agent模式下每次读取返回的行（最多200行）也会发送。
+- Agent模式只在其提供方软件包允许的引擎上运行：官网列出PostgreSQL、MySQL和MariaDB、SQLite、DuckDB、SQL Server、MongoDB和Kubernetes，1.3.0的发布说明又增加了十三种，例如Kafka、Prometheus和Trino。在其他引擎上，Plan模式仍会起草SQL，由你自己运行。
+- Studio采用MIT许可证，允许商用；另有独立的治理层Platform，采用Elastic License 2.0的源码可用许可，超过4个席位需付费。
+- 其文档列出了通过自身测量的51个模型，除一个外都是Ollama标签，包括qwen3:4b、qwen2.5:7b、gemma4:12b和gpt-oss:20b。时间来自一台64 GB的Apple M5 Max，PromptQuorum没有复现。
+- 先备份服务器存储：据2.0.0的发布说明，1.3.0无法读取2.x保存的凭据，未指定TLS模式的连接现在在引擎支持时会以证书验证打开。2.4.0的说明为OIDC安装补充了步骤。
+- LibreDB Studio是一款覆盖面很广的开源SQL编辑器，AI层可选，并可指向本地模型。各来源对它的描述很清楚，包括它自己的安全局限，Studio的许可证是简单的MIT。项目推进很快，从10月17日的1.0.0到2026年12月20日的2.5.0，有数个版本在升级时需要操作，所以更新前请先阅读发布说明。它适合想用一个自托管编辑器连接多种引擎的团队；本地AI路径、遥测和日常使用质量均未测试，智能体也只在允许它的引擎上运行。如果你要的是代码的AI辅助而不是数据库工具，可比较[Tabby](/zh/power-local-llm/tabby-review)或[Continue.dev](/zh
+- [LibreDB Studio官网](https://libredb.org) — 产品说明、引擎、许可证和分发渠道，查阅于2026年12月22日。
+- [LibreDB安全模型](https://libredb.org/security/) — 认证、凭据存储和AI数据流，查阅于2026年12月22日。
+- [LibreDB Platform页面](https://libredb.org/platform/) — 付费治理层、其许可证和免费档，查阅于2026年12月22日。
+- [GitHub上的libredb/libredb-studio](https://github.com/libredb/libredb-studio) — README、许可证和仓库活动，查阅于2026年12月22日。
+- [LibreDB Studio发布](https://github.com/libredb/libredb-studio/releases) — 从1.0.0到2.5.0（2026年12月20日）的发布说明，查阅于2026年12月22日。
+- [智能体数据流](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_DATA_FLOW.md) — 模型服务商会收到什么，查阅于2026年12月22日。
+- [智能体指南](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_GUIDE.md) — 模式、工作流和限制，查阅于2026年12月22日。
+- [Agent模式中的模型](https://github.com/libredb/libredb-studio/blob/main/docs/llms/README.md) — 项目列出的51个测量过的模型，查阅于2026年12月22日。
+- [存储指南](https://github.com/libredb/libredb-studio/blob/main/docs/STORAGE.md) — 浏览器、SQLite和PostgreSQL存储，查阅于2026年12月22日。
+- [适用于VS Code的LibreDB Studio](https://marketplace.visualstudio.com/items?itemName=libredb.libredb-studio) — 应用市场页面，查阅于2026年12月22日。
+- [PostgreSQL项目新闻](https://www.postgresql.org/about/news/libredb-studio-an-open-source-self-hosted-sql-ide-for-postgresql-in-the-browser-3368/) — LibreDB于2026年8月20日发布（0.12.0版），描述PostgreSQL上的只读运行。
+- [MariaDB文档：LibreDB Studio](https://mariadb.com/docs/server/clients-and-utilities/graphical-and-enhanced-clients/libredb-studio) — 称其为第三方软件，查阅于2026年12月22日。
+- [Linuxiac](https://linuxiac.com/meet-libredb-studio-a-new-open-source-self-hosted-sql-ide/) — 2026年9月9日的新闻文章，称有16种引擎。
+- [Noted](https://noted.lol/p/65351b49-26c0-4f20-96df-09cd248d71a0/) — 2026年10月3日的文章，标题称有46个数据库。
+- [GitHub上的DBeaver](https://github.com/dbeaver/dbeaver) — 含许可证和AI服务商信息的README，查阅于2026年12月22日。
+- [GitHub上的Chat2DB](https://github.com/OtterMind/Chat2DB) — 许可证和平台，查阅于2026年12月22日。
+- [Chat2DB 评测](/zh/power-local-llm/chat2db-review) — 带桌面安装包的AI数据库客户端。
+- LibreDB Studio는 [libredb.org](https://libredb.org)에서 제공하는 MIT 라이선스의 데이터베이스 에디터로, 브라우저에서 실행되며 Docker, npx 또는 패키지 관리자로 데이터 옆에 배포합니다. 41개 데이터베이스 엔진을 하나의 화면으로 연결하고, 클라우드 API 대신 로컬 Ollama 모델을 쓸 수 있는 선택형 AI 계층을 더합니다. 이 리뷰는 2026년 12월 22일(버전 2.5.0)에 확인한 공식 웹사이트, 보안 페이지, 공개 GitHub 저장소와 문서를 바탕으로 하며, PromptQuo
+- **LibreDB Studio는 무료로 직접 호스팅하는 SQL 에디터로, 자체 설명에 따르면 브라우저 탭 하나에서 41개 데이터베이스 엔진에 연결하고 AI 질문을 로컬 Ollama 모델로 보낼 수 있습니다.** 모델을 설정하기 전까지 AI는 꺼져 있습니다.
+- 네, README와 보안 페이지에 따르면 Ollama, LM Studio 또는 OpenAI 호환 엔드포인트를 지정할 수 있고, 모델을 설정하지 않으면 AI는 꺼집니다. 프로젝트는 Agent 모드용으로 측정한 51개 모델도 공개하며, 하나를 제외하고 모두 Ollama 태그입니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- Gemini나 OpenAI 같은 호스팅 모델은 쿼리와 스키마를 보고, Agent 모드에서는 읽기 한 번당 최대 200행도 봅니다.
+- 범위: 사이트 집계로는 41개 엔진을 하나의 화면으로 다룹니다(README의 제공자 목록은 이제 44개). PostgreSQL, MySQL, SQLite부터 MongoDB, Redis, ClickHouse, Kubernetes까지 지원합니다.
+- 에이전트: 읽기 전용 데이터베이스 에이전트는 허용하는 엔진에서만 동작합니다. 사이트는 7개를 꼽고, 1.3.0 릴리스 노트는 Kafka, Prometheus, Trino를 포함해 13개를 더했습니다.
+- 버전: 2.5.0은 2026년 12월 20일에 출시되었고(1.0.0은 2026년 10월 17일), 저장소의 마지막 커밋은 2026년 12월 22일입니다.
+- 이 리뷰는 2026년 12월 22일에 확인한 공식 웹사이트, 보안 페이지, 공개 GitHub 저장소와 문서를 바탕으로 합니다. 직접 사용, 벤치마크, 보안 테스트는 하지 않았습니다.
+- `code --install-extension libredb.libredb-studio`
+- 확인한 버전: 2.5.0(2026년 12월 20일 출시). 저장소의 마지막 커밋은 2026년 12월 22일입니다(1.0.0은 2026년 10월 17일 출시). Linux 데스크톱 앱을 제외하면 터미널이 필요하고, 처음 두 행에는 Docker 또는 Node.js 24 이상이 필요합니다. README는 Helm, Snap, deb·rpm 패키지, OpenShift 오퍼레이터, 원클릭 배포도 언급하지만 테스트하지 않았습니다. 1.x에서 업그레이드하기 전에 릴리스 노트를 읽으세요. 2.0.0은 서버 저장소 백업을 요구하는데, 1.3.0이 
+- 별도 제품인 LibreDB Platform은 데이터베이스 접근을 관리하는 직접 호스팅 계층으로, "paid beyond 4 seats"이며 관리자 1명과 사용자 3명은 12개월 동안 무료 라이선스가 있습니다. 페이지에 따르면 Elastic License 2.0의 소스 공개형이고 라이선스 키 없이는 시작되지 않습니다. 페이지에는 가격이 없고, 필요한 좌석 수에 맞춰 견적을 보낸다고 적혀 있습니다.
+- 클라우드 AI 제공자는 별도로 청구합니다. Gemini, OpenAI 등의 API는 제공자가 요금을 부과하고, 로컬 Ollama 모델은 본인의 하드웨어 비용만 듭니다. README는 Studio가 MIT 라이선스이고 의존성 하나인 elkjs는 EPL-2.0이라고 밝힙니다.
+- **에디터가 핵심 제품이고, AI 계층은 그 위에 얹히며 모델을 설정하기 전까지 꺼져 있습니다.** 아래 항목은 README, 웹사이트, 프로젝트 문서에서 가져왔습니다.
+- **에디터.** 스키마를 인식하는 자동 완성, 탭과 저장된 쿼리, 명령 팔레트, 엔진이 지원하면 시각적 EXPLAIN 플랜, 대화형 ER 다이어그램, 마이그레이션 SQL을 생성하는 스키마 비교, 필터·피벗 테이블·차트·CSV/JSON/SQL 내보내기가 있는 결과 그리드.
+- **엔진.** 사이트 집계로는 하나의 화면에서 41개 엔진. 포함된 패키지로 생성되는 README의 제공자 목록은 내장 LibreDB 저장소를 포함해 44개 항목입니다. PostgreSQL, MySQL, Oracle, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Snowflake, BigQuery, Kafka, Kubernetes 등이 있고, Kafka, Prometheus, Kubernetes처럼 설계상 읽기 전용인 것도 많습니다. 2026년 가을의 제3자 기사는 16개 또는
+- **데이터베이스 에이전트.** README 설명에 따르면 목표를 말하면 에이전트가 SQL을 작성하고, 결과를 읽고, 결과를 인용하는 보고서를 씁니다. 에이전트 가이드는 읽기 전용이라고 하며, 쓰기는 엔진의 읽기 전용 세션이나 Studio가 전송 전에 거부합니다. PostgreSQL에서는 프로젝트가 postgresql.org에 올린 소식이 읽기 전용 트랜잭션(BEGIN READ ONLY)을 설명합니다. 한 번의 실행은 18~45개 문과 읽기당 200행으로 제한되며, 권장한 내용을 실행하지는 않지만 예외가 하나 있습니다. Analyze
+- **에이전트 지원 범위.** Agent 모드는 제공자 패키지가 허용하는 엔진에서만 동작합니다. 사이트는 7개(PostgreSQL, MySQL과 MariaDB, SQLite, DuckDB, SQL Server, MongoDB, Kubernetes)를 꼽고 Oracle과 Couchbase에는 없다고 합니다. 2026년 11월 10일의 1.3.0 릴리스 노트는 Kafka, Prometheus, Trino를 포함해 13개 엔진의 읽기를 더했습니다. 사이트 푸터는 아직 1.2.0을 표시하므로 사이트 목록이 뒤처졌을 수 있습니다.
+- **로컬 모델.** 프로젝트는 자체 Agent 모드 측정(여섯 개 화면, 각각 연속 다섯 번 통과, 자체 샘플 데이터베이스 사용)을 통과한 51개 모델 목록을 공개하며, 하나를 제외하고 모두 qwen3:4b, qwen2.5:7b, gemma4:12b, gpt-oss:20b 같은 Ollama 태그입니다. 측정 시간은 64 GB Apple M5 Max 한 대와 Ollama 0.32.13, 0.33.0에서 나온 것입니다. 프로젝트는 이를 하한이라 부르며 통과 여부만 다른 환경에 적용된다고 말합니다. 이는 프로젝트의 보고이며 PromptQ
+- **저장소.** 기본값(`STORAGE_PROVIDER=local`)에서는 연결, 저장된 쿼리, 기록이 브라우저의 localStorage에 있습니다. `sqlite` 또는 `postgres`를 쓰면 로그인한 사용자별 비공개 워크스페이스로 서버에 저장됩니다. 저장소 가이드에 따르면 컨테이너에서는 SQLite 파일에 볼륨이 필요하며, 없으면 컨테이너를 교체할 때 사라집니다.
+- **거버넌스.** PKCE를 지원하는 OIDC 싱글 사인온, 2단계 코드와 패스키가 있는 로컬 계정, 역할 기반 접근 제어, 감사 로그, 기본값이 꺼짐인 MCP 서버. AI 에이전트와 MCP 작업은 감사 기록에 나타납니다.
+- **모델을 설정하지 않으면 에이전트도 AI 기능도 없으므로, 프로젝트의 데이터 흐름 가이드에 따르면 모델 제공자에게 아무것도 전송되지 않습니다. Ollama나 사용자 지정 엔드포인트를 설정하면 API 키가 없어도 AI가 켜집니다.** 모델 요청은 모두 설정한 하나의 제공자로 갑니다. Agent 모드에서 그 제공자는 목표, 최대 6,000자의 스키마 목록, 객체 간 관계(이름만), 모델이 요청하는 읽기마다 최대 200행을 받습니다. 가이드에 따르면 데이터베이스 자격 증명은 전송되지 않습니다. 호스팅 모델에 대해 보안 페이지는 "the
+- 보안 페이지는 민감한 데이터에는 로컬 Ollama나 LM Studio로 AI를 실행하라고 권합니다. 자체 한계도 적고 있습니다. 데이터베이스 비밀번호와 SSH 키를 포함한 연결 정보는 어떤 저장소 제공자를 쓰든 브라우저 localStorage에 암호화되지 않은 채 남습니다. sqlite나 postgres 저장소에서는 서버 쪽 사본이 AES-256-GCM으로 암호화되지만, 저장소 API는 저장된 비밀번호를 소유자에게 평문으로 돌려줍니다. env 모드의 로컬 로그인에서는 비밀번호가 해시 없이 비교되고, 민감한 열의 화면 마스킹은 화면 
+- **로컬 모델 경로.** 프로젝트는 자체 Agent 모드 측정을 통과한 51개 모델을 나열하며, 측정은 64 GB Apple M5 Max 한 대에서 이뤄졌습니다(프로젝트 보고). PromptQuorum은 어느 것도 실행하지 않았습니다. 프로젝트 스스로 이 측정이 다른 데이터베이스, 더 큰 스키마, SQL의 정확성은 다루지 않는다고 말하므로, 사용자의 하드웨어에서 쓸 만한 SQL이 나오는지는 테스트되지 않았습니다.
+- **제품 원격 측정.** 개인정보 처리방침은 사이트만 다룹니다. 데이터 흐름 가이드에 따르면 서버의 다른 외부 연결은 운영자가 설정한 호스트(데이터베이스, OIDC 발급자, 모델 제공자)로 가며, OpenAI의 기본 주소와 npx의 버전당 한 번 GitHub 다운로드는 예외입니다. PromptQuorum은 네트워크 트래픽을 살펴보지 않았습니다.
+- **엔진별 깊이.** 사이트는 SQL Server에 EXPLAIN 동작이 없고 Oracle에 에이전트가 없는 것처럼 엔진별 한계를 적고 있습니다. 어느 엔진도 실제로 써 보지 않았습니다.
+- **업그레이드.** 2.0.0부터 2.4.0까지의 릴리스 노트에는 저장소 백업 같은 필수 단계가 있으며, 업그레이드는 실행하지 않았습니다.
+- **제3자 등재.** README는 데이터베이스 프로젝트가 문서에 Studio를 올린다고 하며, 예를 들어 MariaDB 페이지는 MariaDB가 테스트, 검증, 지원하지 않는 제3자 소프트웨어라고 설명합니다.
+- [DBeaver](https://github.com/dbeaver/dbeaver)
+- 무료(Community) / Apache 2.0, Pro 버전 있음
+- 각 PC에 설치하는 데이터베이스 클라이언트로, 서버를 운영하고 싶지 않다면 더 적합합니다. README에 따르면 Community의 AI 채팅은 OpenAI(사용자 지정 엔드포인트)와 Copilot을 지원하고, Ollama 기본 지원은 Pro 버전에 있다고 합니다
+- [Chat2DB](/ko/power-local-llm/chat2db-review)
+- 데스크톱(macOS, Windows, Linux), Docker
+- macOS와 Windows용 설치 파일이 있는 AI 데이터베이스 클라이언트로, LibreDB Studio에는 Linux 외 데스크톱 앱이 없습니다. LICENSE에 따르면 5.3.0 이후 Community 판은 추가 조건이 붙은 수정 Apache 2.0이며, AI는 직접 연결한 모델을 씁니다
+- DBeaver와 Chat2DB는 LibreDB Studio처럼 데이터베이스 클라이언트입니다. Tabby, Continue.dev, Cline, Aider는 데이터베이스 에디터가 아니라 같은 디렉터리 카테고리에서 리뷰한 가장 가까운 도구로, 모두 코드에 대한 AI 지원을 중심으로 합니다. 경쟁 제품 정보는 자주 바뀌므로 가격, 라이선스, 플랫폼은 각 앱의 페이지에서 확인하세요(DBeaver와 Chat2DB 정보는 2026년 12월 22일에 확인).
+- 기본값으로는 보내지 않습니다. 모델을 설정하지 않으면 AI는 꺼져 있습니다. Gemini나 OpenAI를 선택하면 쿼리와 스키마 맥락이 그 제공자에게 가고, Agent 모드에서는 각 읽기가 반환하는 행(최대 200행)도 갑니다.
+- Agent 모드는 제공자 패키지가 허용하는 엔진에서만 동작합니다. 사이트는 PostgreSQL, MySQL과 MariaDB, SQLite, DuckDB, SQL Server, MongoDB, Kubernetes를 꼽고, 1.3.0 릴리스 노트는 Kafka, Prometheus, Trino 등 13개를 더했습니다. 다른 엔진에서도 Plan 모드는 직접 실행할 SQL을 작성합니다.
+- Studio는 상업적 사용을 허용하는 MIT 라이선스입니다. 별도의 거버넌스 계층 Platform은 Elastic License 2.0의 소스 공개형이며 5번째 좌석부터 유료입니다.
+- 프로젝트는 Agent 모드용으로 어떤 로컬 모델을 나열하나요?
+- 문서는 자체 측정을 통과한 51개 모델을 나열하며, 하나를 제외하고 Ollama 태그이고 qwen3:4b, qwen2.5:7b, gemma4:12b, gpt-oss:20b 등이 있습니다. 시간은 64 GB Apple M5 Max 한 대에서 나온 것이며 PromptQuorum은 재현하지 않았습니다.
+- 1.x에서 2.x로 업그레이드하기 전에 무엇을 해야 하나요?
+- 먼저 서버 저장소를 백업하세요. 2.0.0 릴리스 노트에 따르면 1.3.0은 2.x가 저장한 자격 증명을 읽지 못하고, TLS 모드가 없는 연결은 엔진이 지원하면 이제 인증서 검증으로 열립니다. 2.4.0 노트는 OIDC 설치용 단계를 더했습니다.
+- LibreDB Studio는 폭넓은 오픈소스 SQL 에디터이며, AI 계층은 선택형이고 로컬 모델을 지정할 수 있습니다. 출처들은 자체 보안 한계를 포함해 이를 분명하게 설명하고, Studio의 라이선스는 단순한 MIT입니다. 프로젝트는 빠르게 움직여 10월 17일의 1.0.0에서 2026년 12월 20일의 2.5.0까지 업그레이드 때 조치가 필요한 릴리스가 여러 번 있었으므로, 업데이트 전에 릴리스 노트를 읽으세요. 많은 엔진을 위해 직접 호스팅하는 에디터 하나를 원하는 팀에 맞습니다. 로컬 AI 경로, 원격 측정, 일상 사용 품
+- [LibreDB Studio 웹사이트](https://libredb.org) — 제품 설명, 엔진, 라이선스, 배포 채널(2026년 12월 22일 확인).
+- [LibreDB 보안 모델](https://libredb.org/security/) — 인증, 자격 증명 저장, AI 데이터 흐름(2026년 12월 22일 확인).
+- [LibreDB 개인정보 처리방침](https://libredb.org/privacy-policy/) — 사이트 데이터, 운영자, 보관 기간(최종 업데이트 2026년 10월 19일).
+- [LibreDB Platform 페이지](https://libredb.org/platform/) — 유료 거버넌스 계층, 라이선스, 무료 구간(2026년 12월 22일 확인).
+- [GitHub의 libredb/libredb-studio](https://github.com/libredb/libredb-studio) — README, 라이선스, 저장소 활동(2026년 12월 22일 확인).
+- [LibreDB Studio 릴리스](https://github.com/libredb/libredb-studio/releases) — 1.0.0부터 2.5.0(2026년 12월 20일)까지의 릴리스 노트(2026년 12월 22일 확인).
+- [에이전트 데이터 흐름](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_DATA_FLOW.md) — 모델 제공자가 받는 내용(2026년 12월 22일 확인).
+- [에이전트 가이드](https://github.com/libredb/libredb-studio/blob/main/docs/AGENT_GUIDE.md) — 모드, 워크플로, 한계(2026년 12월 22일 확인).
+- [Agent 모드의 모델](https://github.com/libredb/libredb-studio/blob/main/docs/llms/README.md) — 프로젝트가 측정한 51개 모델 목록(2026년 12월 22일 확인).
+- [저장소 가이드](https://github.com/libredb/libredb-studio/blob/main/docs/STORAGE.md) — 브라우저, SQLite, PostgreSQL 저장소(2026년 12월 22일 확인).
+- [VS Code용 LibreDB Studio](https://marketplace.visualstudio.com/items?itemName=libredb.libredb-studio) — 마켓플레이스 등록 페이지(2026년 12월 22일 확인).
+- [PostgreSQL 프로젝트 소식](https://www.postgresql.org/about/news/libredb-studio-an-open-source-self-hosted-sql-ide-for-postgresql-in-the-browser-3368/) — 2026년 8월 20일 LibreDB가 게시(버전 0.12.0), PostgreSQL에서의 읽기 전용 실행을 설명.
+- [MariaDB 문서: LibreDB Studio](https://mariadb.com/docs/server/clients-and-utilities/graphical-and-enhanced-clients/libredb-studio) — 제3자 소프트웨어로 설명(2026년 12월 22일 확인).
+- [Linuxiac](https://linuxiac.com/meet-libredb-studio-a-new-open-source-self-hosted-sql-ide/) — 2026년 9월 9일 뉴스 기사로 16개 엔진을 언급.
+- [Noted](https://noted.lol/p/65351b49-26c0-4f20-96df-09cd248d71a0/) — 2026년 10월 3일 기사로 제목에 46개 데이터베이스를 언급.
+- [GitHub의 DBeaver](https://github.com/dbeaver/dbeaver) — 라이선스와 AI 제공자가 담긴 README(2026년 12월 22일 확인).
+- [GitHub의 Chat2DB](https://github.com/OtterMind/Chat2DB) — 라이선스와 플랫폼(2026년 12월 22일 확인).
+- [Chat2DB 리뷰](/ko/power-local-llm/chat2db-review) — 데스크톱 설치 파일이 있는 AI 데이터베이스 클라이언트.

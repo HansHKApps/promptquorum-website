@@ -1,6 +1,6 @@
 // Local AI App Directory — LibreDB Studio (layer: code-development — browser-based SQL IDE with an optional AI agent that can run on a local Ollama model)
 // Added 2026-10-23 on the owner's request (found via localhosted.com). All facts below read from libredb.org (home, security model, privacy policy,
-// platform page) and github.com/libredb/libredb-studio (README, package.json, Releases, GitHub API) on 2026-10-23 — no hands-on testing.
+// platform page) and github.com/libredb/libredb-studio (README, package.json, Releases, GitHub API) on 2026-10-23 and re-checked on 2026-12-22 (version 2.5.0; docs/AGENT_DATA_FLOW.md, AGENT_GUIDE.md, llms/README.md, STORAGE.md) — no hands-on testing.
 // LibreDB Studio is primarily a database editor; it qualifies for the directory on its AI features (Plan/Agent mode, query explainer, data profiler),
 // which accept Gemini, OpenAI, a local Ollama model or any OpenAI-compatible endpoint (LM Studio, LiteLLM, vLLM). With no LLM_* setting the AI is off.
 
@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'MIT', // README + GitHub API license field (spdx MIT), read 2026-10-23; libredb.org: "MIT license. All of it, nothing held back." The separate LibreDB Platform governance layer is paid beyond 4 seats
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // the editor is a Node.js web app; any local AI model runs on the user's own Ollama or OpenAI-compatible server — read 2026-10-23
-  stars: 1267, // github.com/libredb/libredb-studio via GitHub API, read 2026-10-23
+  stars: 1424, // github.com/libredb/libredb-studio via GitHub API, read 2026-12-22
   addedDate: '2026-10-23',
   status: 'listed',
   uses: ['code', 'agent', 'docs'],
@@ -46,12 +46,12 @@ export const app: ToolRecord = {
   // autocomplete is left unset: the schema-aware Monaco completion is not stated to be AI inline completion.
   compare: { localLlm: true, ollama: true, vscode: false, jetbrains: false, agentMode: true, mcp: true },
   pqReview: {
-    date: '2026-10-23',
-    version: '1.0.0',
-    versionSourceUrl: 'https://github.com/libredb/libredb-studio/releases/tag/1.0.0',
+    date: '2026-12-22',
+    version: '2.5.0',
+    versionSourceUrl: 'https://github.com/libredb/libredb-studio/releases/tag/2.5.0',
   },
-  verdict: 'Best for teams that want one self-hosted, MIT-licensed SQL editor across many database engines and are happy to point its optional AI at a local Ollama model; limited by Agent mode reading only seven engines, a Node.js/Docker setup instead of a plain installer on macOS and Windows, and AI claims that were not tested.',
-  lastVerifiedDate: '2026-10-23',
-  lastUpstreamUpdate: '2026-10-23', // GitHub: newest release libredb-studio-0.1.102 published 2026-10-23T18:41:20Z, latest push 2026-10-23T20:27:33Z (feature release 1.0.0 on 2026-10-17), read via the GitHub API 2026-10-23
+  verdict: 'Best for teams that want one self-hosted, MIT-licensed SQL editor across many database engines and are happy to point its optional AI at a local Ollama model; limited by Agent mode running only on engines that allow it (seven on the website, thirteen more in the 1.3.0 release notes), a Node.js/Docker setup instead of a plain installer on macOS and Windows, upgrades that need action (back up server storage before 2.0.0), and AI claims that were not tested.',
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-22', // GitHub: latest push 2026-12-22T13:40:32Z, last commit 2026-12-22T13:21:58Z, newest release 2.5.0 published 2026-12-20 (Helm chart 0.1.139 on 2026-12-21), read via the GitHub API 2026-12-22
   lastUpstreamUpdateSource: 'https://github.com/libredb/libredb-studio/releases',
 }
