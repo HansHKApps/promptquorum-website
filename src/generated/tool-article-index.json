@@ -5470,7 +5470,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 38,
+    "totalCount": 39,
     "capped": true
   },
   "faster-whisper": {
@@ -12520,7 +12520,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 116,
+    "totalCount": 117,
     "capped": true
   },
   "Sokuji": {
@@ -15171,6 +15171,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "miosub-review",
+        "title": "MioSub Review: AI Subtitle Editor Built on Gemini",
+        "url": "/power-local-llm/miosub-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "note-companion-review",
         "title": "Note Companion Review: Obsidian Plugin With Cloud Subscription or Self-Hosted Backend",
         "url": "/power-local-llm/note-companion-review",
@@ -15208,17 +15216,9 @@
         "url": "/power-local-llm/local-llm-train-operate-compared",
         "dateModified": "2026-12-21",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "notely-voice-review",
-        "title": "Notely Voice Review: Voice Notes on Your Phone and Live Translator",
-        "url": "/power-local-llm/notely-voice-review",
-        "dateModified": "2026-12-21",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 319,
+    "totalCount": 320,
     "capped": true
   },
   "Qdrant": {
@@ -17941,6 +17941,20 @@
     "totalCount": 2,
     "capped": false
   },
+  "MioSub": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "miosub-review",
+        "title": "MioSub Review: AI Subtitle Editor Built on Gemini",
+        "url": "/power-local-llm/miosub-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "SmartSub": {
     "articles": [
       {
@@ -18011,6 +18025,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "run-ai-on-tablet-ipad-android",
         "title": "Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
         "url": "/power-local-llm/run-ai-on-tablet-ipad-android",
@@ -18018,7 +18048,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 4,
     "capped": false
   },
   "Orcah Studio": {

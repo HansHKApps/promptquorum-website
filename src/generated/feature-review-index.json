@@ -2099,6 +2099,11 @@
     "urlSlug": "voicetypr-review",
     "url": "/power-local-llm/voicetypr-review"
   },
+  "miosub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "miosub-review",
+    "url": "/power-local-llm/miosub-review"
+  },
   "smartsub": {
     "cluster": "power-local-llm",
     "urlSlug": "smartsub-review",
