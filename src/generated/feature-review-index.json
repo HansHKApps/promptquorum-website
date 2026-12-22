@@ -459,6 +459,11 @@
     "urlSlug": "faster-whisper-review",
     "url": "/power-local-llm/faster-whisper-review"
   },
+  "voz": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voz-review",
+    "url": "/power-local-llm/voz-review"
+  },
   "piper-tts": {
     "cluster": "power-local-llm",
     "urlSlug": "piper-tts-review",

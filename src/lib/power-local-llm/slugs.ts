@@ -296,6 +296,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'voicebox-review':                         'voicebox-review',
   'krita-ai-diffusion-review':               'krita-ai-diffusion-review',
   'faster-whisper-review':                   'faster-whisper-review',
+  'voz-review':                              'voz-review',
   'dograh-review':                           'dograh-review',
   'exo-review':                              'exo-review',
   'piper-tts-review':                        'piper-tts-review',

@@ -1381,6 +1381,7 @@ const HUB_THEMES: Array<{
       'coqui-tts-review',
       'faster-whisper-review',
       'speechbrain-review',
+      'voz-review',
       'idefics-review',
       'kokoro-vs-elevenlabs',
       'llava-review',
