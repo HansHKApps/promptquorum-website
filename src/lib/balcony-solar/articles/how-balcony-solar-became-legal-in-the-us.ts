@@ -265,7 +265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Is Balcony Solar Legal in My State? US State-by-State Guide](/balcony-solar/balcony-solar-legal-us-states) — the quick-lookup table for all 10 signed states plus pending ones',
           '[What Is Balcony Solar?](/balcony-solar/what-is-balcony-solar) — how these systems work and what they cost before you check your state\'s legal status',
-          '[Balcony Solar: Is It Worth It? Payback & ROI in 2026](/balcony-solar/balcony-solar-payback-worth-it-2026) — savings math once your state legalizes it',
+          '[Balcony Solar: Is It Worth It? Payback & ROI in 2026](/balcony-solar/balcony-solar-payback-worth-it) — savings math once your state legalizes it',
           '[Is Balcony Solar Legal? Country-by-Country Guide](/balcony-solar/is-balcony-solar-legal-country-guide) — how the US compares to Germany, Spain, and the rest of the world',
         ],
       },
@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Ist Balkonkraftwerk in meinem Bundesstaat legal? US-Leitfaden nach Bundesstaaten](/de/balcony-solar/balcony-solar-legal-us-states) — die Schnellübersicht für alle 10 unterzeichneten Bundesstaaten sowie die anhängigen',
           '[Was ist ein Balkonkraftwerk?](/de/balcony-solar/what-is-balcony-solar) — wie diese Systeme funktionieren und was sie kosten, bevor Sie den Rechtsstatus Ihres Bundesstaats prüfen',
-          '[Balkonkraftwerk: Lohnt es sich? Amortisation & Rendite 2026](/de/balcony-solar/balcony-solar-payback-worth-it-2026) — die Ersparnisrechnung, sobald Ihr Bundesstaat es legalisiert',
+          '[Balkonkraftwerk: Lohnt es sich? Amortisation & Rendite 2026](/de/balcony-solar/balcony-solar-payback-worth-it) — die Ersparnisrechnung, sobald Ihr Bundesstaat es legalisiert',
           '[Ist Balkonkraftwerk legal? Länderübersicht](/de/balcony-solar/is-balcony-solar-legal-country-guide) — wie die USA im Vergleich zu Deutschland, Spanien und dem Rest der Welt abschneiden',
         ],
       },
@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Le solaire de balcon est-il légal dans mon État ? Guide État par État aux États-Unis](/fr/balcony-solar/balcony-solar-legal-us-states) — le tableau de référence rapide pour les 10 États signataires ainsi que ceux en attente',
           '[Qu\'est-ce que le solaire de balcon ?](/fr/balcony-solar/what-is-balcony-solar) — comment fonctionnent ces systèmes et ce qu\'ils coûtent, avant de vérifier le statut légal de votre État',
-          '[Solaire de balcon : est-ce rentable ? Retour sur investissement en 2026](/fr/balcony-solar/balcony-solar-payback-worth-it-2026) — le calcul des économies une fois votre État conforme légalement',
+          '[Solaire de balcon : est-ce rentable ? Retour sur investissement en 2026](/fr/balcony-solar/balcony-solar-payback-worth-it) — le calcul des économies une fois votre État conforme légalement',
           '[Le solaire de balcon est-il légal ? Guide pays par pays](/fr/balcony-solar/is-balcony-solar-legal-country-guide) — comment les États-Unis se comparent à l\'Allemagne, à l\'Espagne et au reste du monde',
         ],
       },
@@ -1071,7 +1071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[¿Es legal el balcony solar en mi estado? Guía estado por estado en EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) — la tabla de consulta rápida para los 10 estados firmantes más los pendientes',
           '[¿Qué es el balcony solar?](/es/balcony-solar/what-is-balcony-solar) — cómo funcionan estos sistemas y cuánto cuestan antes de revisar el estado legal en tu estado',
-          '[Balcony solar: ¿vale la pena? Retorno de inversión en 2026](/es/balcony-solar/balcony-solar-payback-worth-it-2026) — el cálculo de ahorro una vez que tu estado lo legalice',
+          '[Balcony solar: ¿vale la pena? Retorno de inversión en 2026](/es/balcony-solar/balcony-solar-payback-worth-it) — el cálculo de ahorro una vez que tu estado lo legalice',
           '[¿Es legal el balcony solar? Guía país por país](/es/balcony-solar/is-balcony-solar-legal-country-guide) — cómo se compara EE. UU. con Alemania, España y el resto del mundo',
         ],
       },
@@ -1340,7 +1340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[A energia solar de varanda é legal no meu estado? Guia estado a estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) — a tabela de consulta rápida para os 10 estados sancionadores, além dos pendentes',
           '[O que é energia solar de varanda?](/pt/balcony-solar/what-is-balcony-solar) — como esses sistemas funcionam e quanto custam antes de você verificar o status legal do seu estado',
-          '[Energia solar de varanda: vale a pena? Retorno e ROI em 2026](/pt/balcony-solar/balcony-solar-payback-worth-it-2026) — os cálculos de economia depois que o seu estado a legaliza',
+          '[Energia solar de varanda: vale a pena? Retorno e ROI em 2026](/pt/balcony-solar/balcony-solar-payback-worth-it) — os cálculos de economia depois que o seu estado a legaliza',
           '[A energia solar de varanda é legal? Guia por país](/pt/balcony-solar/is-balcony-solar-legal-country-guide) — como os EUA se comparam à Alemanha, Espanha e ao restante do mundo',
         ],
       },
@@ -1609,7 +1609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[هل الطاقة الشمسية للشرفات قانونية في ولايتي؟ دليل الولايات الأمريكية واحدة تلو الأخرى](/ar/balcony-solar/balcony-solar-legal-us-states) — الجدول السريع لجميع الولايات العشر الموقَّعة بالإضافة إلى المعلَّقة',
           '[ما هي الطاقة الشمسية للشرفات؟](/ar/balcony-solar/what-is-balcony-solar) — كيف تعمل هذه الأنظمة وما تكلفتها قبل التحقق من الوضع القانوني في ولايتك',
-          '[الطاقة الشمسية للشرفات: هل تستحق العناء؟ فترة الاسترداد والعائد على الاستثمار في 2026](/ar/balcony-solar/balcony-solar-payback-worth-it-2026) — حسابات التوفير بمجرد أن تُقنّنها ولايتك',
+          '[الطاقة الشمسية للشرفات: هل تستحق العناء؟ فترة الاسترداد والعائد على الاستثمار في 2026](/ar/balcony-solar/balcony-solar-payback-worth-it) — حسابات التوفير بمجرد أن تُقنّنها ولايتك',
           '[هل الطاقة الشمسية للشرفات قانونية؟ دليل حسب الدولة](/ar/balcony-solar/is-balcony-solar-legal-country-guide) — كيف تُقارَن الولايات المتحدة بألمانيا وإسبانيا وبقية العالم',
         ],
       },
@@ -1878,7 +1878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[バルコニーソーラーは自分の州で合法? 米国州別ガイド](/ja/balcony-solar/balcony-solar-legal-us-states) — 署名済み10州と審議中の州をまとめたクイック早見表',
           '[バルコニーソーラーとは?](/ja/balcony-solar/what-is-balcony-solar) — 自分の州の法的状況を確認する前に知っておきたい、仕組みと費用',
-          '[バルコニーソーラーは元が取れる? 2026年の投資回収とROI](/ja/balcony-solar/balcony-solar-payback-worth-it-2026) — 自分の州で合法化された後の節約額の計算方法',
+          '[バルコニーソーラーは元が取れる? 2026年の投資回収とROI](/ja/balcony-solar/balcony-solar-payback-worth-it) — 自分の州で合法化された後の節約額の計算方法',
           '[バルコニーソーラーは合法? 国別ガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide) — 米国がドイツ、スペイン、その他の国々とどう違うか',
         ],
       },
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[阳台光伏在我所在的州合法吗?美国各州指南](/zh/balcony-solar/balcony-solar-legal-us-states) — 涵盖全部10个已签署州及待批州的快速查询表',
           '[什么是阳台光伏?](/zh/balcony-solar/what-is-balcony-solar) — 在核实你所在州的法律状态之前,先了解这类系统的工作原理和成本',
-          '[阳台光伏值得买吗?2026年回本与投资回报率分析](/zh/balcony-solar/balcony-solar-payback-worth-it-2026) — 你所在州合法化后的省钱测算',
+          '[阳台光伏值得买吗?2026年回本与投资回报率分析](/zh/balcony-solar/balcony-solar-payback-worth-it) — 你所在州合法化后的省钱测算',
           '[阳台光伏合法吗?各国指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide) — 美国与德国、西班牙及世界其他地区的对比',
         ],
       },
@@ -2416,7 +2416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[내 주에서 발코니 태양광은 합법인가요? 미국 주별 가이드](/ko/balcony-solar/balcony-solar-legal-us-states) — 서명 완료된 10개 주와 계류 중인 주까지 빠르게 확인할 수 있는 표',
           '[발코니 태양광이란 무엇인가?](/ko/balcony-solar/what-is-balcony-solar) — 자신의 주 법적 상태를 확인하기 전에 알아야 할 시스템 작동 원리와 비용',
-          '[발코니 태양광, 투자할 가치가 있을까? 2026년 회수 기간과 ROI](/ko/balcony-solar/balcony-solar-payback-worth-it-2026) — 자신의 주가 합법화된 이후의 절감 효과 계산',
+          '[발코니 태양광, 투자할 가치가 있을까? 2026년 회수 기간과 ROI](/ko/balcony-solar/balcony-solar-payback-worth-it) — 자신의 주가 합법화된 이후의 절감 효과 계산',
           '[발코니 태양광은 합법인가? 국가별 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide) — 미국이 독일, 스페인, 그 외 국가들과 어떻게 비교되는지',
         ],
       },

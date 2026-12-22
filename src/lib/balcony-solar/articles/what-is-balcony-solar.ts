@@ -143,7 +143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         links: [
           { url: '/balcony-solar/best-balcony-solar-kits-2026', title: 'Best Balcony Solar Kits', description: 'Current buyer\'s guide with pricing by category' },
-          { url: '/balcony-solar/balcony-solar-payback-worth-it-2026', title: 'Is Balcony Solar Worth It? Payback Explained', description: 'Country-by-country payback estimates' },
+          { url: '/balcony-solar/balcony-solar-payback-worth-it', title: 'Is Balcony Solar Worth It? Payback Explained', description: 'Country-by-country payback estimates' },
         ],
       },
       faqSection: {
@@ -319,7 +319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         links: [
           { url: '/es/balcony-solar/best-balcony-solar-kits-2026', title: 'Los mejores kits de energía solar de balcón', description: 'Guía de compra actualizada con precios por categoría' },
-          { url: '/es/balcony-solar/balcony-solar-payback-worth-it-2026', title: '¿Merece la pena la energía solar de balcón? Amortización explicada', description: 'Estimaciones de amortización país por país' },
+          { url: '/es/balcony-solar/balcony-solar-payback-worth-it', title: '¿Merece la pena la energía solar de balcón? Amortización explicada', description: 'Estimaciones de amortización país por país' },
         ],
       },
       faqSection: {
@@ -495,7 +495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         links: [
           { url: '/pt/balcony-solar/best-balcony-solar-kits-2026', title: 'Melhores Kits de Energia Solar de Varanda', description: 'Guia de compra atualizado com preços por categoria' },
-          { url: '/pt/balcony-solar/balcony-solar-payback-worth-it-2026', title: 'Vale a Pena a Energia Solar de Varanda? Retorno Explicado', description: 'Estimativas de retorno país por país' },
+          { url: '/pt/balcony-solar/balcony-solar-payback-worth-it', title: 'Vale a Pena a Energia Solar de Varanda? Retorno Explicado', description: 'Estimativas de retorno país por país' },
         ],
       },
       faqSection: {
@@ -671,7 +671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         links: [
           { url: '/ar/balcony-solar/best-balcony-solar-kits-2026', title: 'أفضل أطقم الطاقة الشمسية للشرفة', description: 'دليل شراء محدث مع الأسعار حسب الفئة' },
-          { url: '/ar/balcony-solar/balcony-solar-payback-worth-it-2026', title: 'هل تستحق الطاقة الشمسية للشرفة الاستثمار؟ شرح فترة الاسترداد', description: 'تقديرات فترة الاسترداد حسب كل دولة' },
+          { url: '/ar/balcony-solar/balcony-solar-payback-worth-it', title: 'هل تستحق الطاقة الشمسية للشرفة الاستثمار؟ شرح فترة الاسترداد', description: 'تقديرات فترة الاسترداد حسب كل دولة' },
         ],
       },
       faqSection: {
@@ -847,7 +847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         links: [
           { url: '/ja/balcony-solar/best-balcony-solar-kits-2026', title: 'おすすめのバルコニーソーラーキット', description: 'カテゴリー別価格を含む最新の購入ガイド' },
-          { url: '/ja/balcony-solar/balcony-solar-payback-worth-it-2026', title: 'バルコニーソーラーは元が取れるか?回収期間を解説', description: '国別の回収期間の見積もり' },
+          { url: '/ja/balcony-solar/balcony-solar-payback-worth-it', title: 'バルコニーソーラーは元が取れるか?回収期間を解説', description: '国別の回収期間の見積もり' },
         ],
       },
       faqSection: {
@@ -1022,7 +1022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         links: [
           { url: '/zh/balcony-solar/best-balcony-solar-kits-2026', title: '最佳阳台光伏套件推荐', description: '最新购买指南,按类别列出价格' },
-          { url: '/zh/balcony-solar/balcony-solar-payback-worth-it-2026', title: '阳台光伏值得投资吗?回本周期解析', description: '各国回本周期估算' },
+          { url: '/zh/balcony-solar/balcony-solar-payback-worth-it', title: '阳台光伏值得投资吗?回本周期解析', description: '各国回本周期估算' },
         ],
       },
       faqSection: {
@@ -1197,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         links: [
           { url: '/fr/balcony-solar/best-balcony-solar-kits-2026', title: 'Meilleurs kits solaires de balcon', description: 'Guide d\'achat actualisé avec les prix par catégorie' },
-          { url: '/fr/balcony-solar/balcony-solar-payback-worth-it-2026', title: 'Le solaire de balcon en vaut-il la peine ? Retour sur investissement expliqué', description: 'Estimations de retour sur investissement pays par pays' },
+          { url: '/fr/balcony-solar/balcony-solar-payback-worth-it', title: 'Le solaire de balcon en vaut-il la peine ? Retour sur investissement expliqué', description: 'Estimations de retour sur investissement pays par pays' },
         ],
       },
       faqSection: {
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         links: [
           { url: '/ko/balcony-solar/best-balcony-solar-kits-2026', title: '베란다 태양광 키트 추천', description: '카테고리별 가격을 포함한 최신 구매 가이드' },
-          { url: '/ko/balcony-solar/balcony-solar-payback-worth-it-2026', title: '베란다 태양광, 투자할 가치가 있을까? 회수 기간 분석', description: '국가별 회수 기간 추정치' },
+          { url: '/ko/balcony-solar/balcony-solar-payback-worth-it', title: '베란다 태양광, 투자할 가치가 있을까? 회수 기간 분석', description: '국가별 회수 기간 추정치' },
         ],
       },
       faqSection: {
@@ -1548,7 +1548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         links: [
           { url: '/balcony-solar/best-balcony-solar-kits-2026', title: 'Die besten Balkonkraftwerk-Sets', description: 'Aktueller Kaufratgeber mit Preisen nach Kategorie' },
-          { url: '/balcony-solar/balcony-solar-payback-worth-it-2026', title: 'Lohnt sich ein Balkonkraftwerk? Amortisation erklärt', description: 'Amortisationsschätzungen nach Land' },
+          { url: '/balcony-solar/balcony-solar-payback-worth-it', title: 'Lohnt sich ein Balkonkraftwerk? Amortisation erklärt', description: 'Amortisationsschätzungen nach Land' },
         ],
       },
       faqSection: {

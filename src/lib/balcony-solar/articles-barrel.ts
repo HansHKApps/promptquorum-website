@@ -42,7 +42,7 @@ import { article as a_balcony_solar_south_korea } from './articles/balcony-solar
 // TIER 4 — Long-tail / conversion support (BSOL-17..20) — all 4 authored (EN-only so far)
 import { article as a_ecoflow_vs_anker_vs_zendure_balcony_solar } from './articles/ecoflow-vs-anker-vs-zendure-balcony-solar'
 import { article as a_do_you_need_a_battery_balcony_solar } from './articles/do-you-need-a-battery-balcony-solar'
-import { article as a_balcony_solar_payback_worth_it_2026 } from './articles/balcony-solar-payback-worth-it-2026'
+import { article as a_balcony_solar_payback_worth_it } from './articles/balcony-solar-payback-worth-it'
 import { article as a_balcony_solar_not_producing_power_fixes } from './articles/balcony-solar-not-producing-power-fixes'
 
 // TIER 4 — US-specific commercial pages (BSOL-21)
@@ -130,7 +130,7 @@ export const balconySolarContent: Record<string, Partial<Record<Language, LLMArt
   // TIER 4 — Long-tail / conversion support (all 4 authored, EN-only)
   'ecoflow-vs-anker-vs-zendure-balcony-solar': a_ecoflow_vs_anker_vs_zendure_balcony_solar,
   'do-you-need-a-battery-balcony-solar':       a_do_you_need_a_battery_balcony_solar,
-  'balcony-solar-payback-worth-it-2026':       a_balcony_solar_payback_worth_it_2026,
+  'balcony-solar-payback-worth-it':       a_balcony_solar_payback_worth_it,
   'balcony-solar-not-producing-power-fixes':   a_balcony_solar_not_producing_power_fixes,
 
   // TIER 4 — US-specific commercial pages
