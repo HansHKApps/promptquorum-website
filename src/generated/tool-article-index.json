@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 463,
+    "totalCount": 464,
     "capped": true
   },
   "llama.cpp": {
@@ -5315,6 +5315,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "localdive-review",
+        "title": "localdive Review: Open-Source Voice Computer-Use Agent with Local Models for Mac, Windows and Linux",
+        "url": "/power-local-llm/localdive-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "skales-review",
         "title": "Skales Review: AI Agent App With Your Own Key or Local Models",
         "url": "/power-local-llm/skales-review",
@@ -5344,17 +5352,9 @@
         "url": "/power-local-llm/omlx-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "phone-harness-review",
-        "title": "Phone Harness Review: Let a Coding Agent Use Your iPhone or Android Phone",
-        "url": "/power-local-llm/phone-harness-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "Msty Go": {
@@ -18483,6 +18483,28 @@
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "localdive": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "localdive-review",
+        "title": "localdive Review: Open-Source Voice Computer-Use Agent with Local Models for Mac, Windows and Linux",
+        "url": "/power-local-llm/localdive-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],

@@ -1,0 +1,922 @@
+
+## 2026-12-22 (vs origin/main)
+- Speculative Decoding Explained 2026 | Prompt Bites
+- Speculative decoding explained: how a draft model speeds up local LLMs, what published speedups measured, and support in llama.cpp, Ollama and vLLM.
+- <strong>Speculative decoding speeds up inference by using a small, fast draft model to propose several tokens at once, which a larger target model then verifies in one parallel pass instead of generating each token sequentially.</strong> Accepted guesses make generation faster while the target model
+- Reported Speedups and Their Setups
+- EAGLE, Medusa, Lookahead and MTP
+- Output is designed to match the target model: the original paper reports an unchanged output distribution, though hardware numerics can still cause small differences.
+- The method is designed to leave the target model\'s output unchanged; the original paper reports an identical output distribution
+- The draft model needs the target model\'s vocabulary: LM Studio\'s documentation requires a shared vocabulary, and llama.cpp\'s source checks that the two match
+- Reported speedups come with a named model, machine and setup, so no generic multiplier applies; see the table of sources
+- Settings and flag names differ by tool and have changed over time, for example llama.cpp replaced --draft-max with --spec-draft-n-max
+- The speedup relies on spare compute: when the hardware is limited by memory bandwidth, as in single-user decoding, checking several tokens in one pass costs little more than producing one. The [vLLM documentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/) describes the method as
+- The [original paper](https://arxiv.org/abs/2211.17192) states that the scheme leaves the output distribution unchanged. In practice, the vLLM documentation calls its standard rejection sampler theoretically lossless up to hardware numerical precision and notes that outputs can differ across runs or 
+- Drafts from the same model family usually earn higher acceptance because they share training data and tokenization with the target. Size matters in both directions: a draft that is too small guesses poorly, while one that is too large is slow enough to cancel the gain. The [LM Studio documentation](
+- How many tokens the draft proposes per step matters as well. llama.cpp\'s --spec-draft-n-max defaults to 3, and in the ELYZA test listed below, vLLM ran slower with more than 4 draft tokens than at 4 (25.79 tokens/s at 8 draft tokens, still above the 18.90 tokens/s baseline). Samsung SDS Research, a
+- Use speculative decoding when generating code, structured data, or other predictable text, where the draft model\'s guesses are accepted at a high rate and the speedup is largest. Use it when you are already inference-bound on generation speed rather than prompt-processing speed, since speculative d
+- Expect smaller gains on a busy server. The [vLLM documentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/) says gains depend on model family, traffic, hardware and sampling, and the [TensorRT-LLM documentation](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.h
+- Reported Speedups Depend on Model, Hardware and Setup
+- <strong>Published speedups differ widely because each figure comes from one model pair, one machine and one test; none of them is a general multiplier.</strong> The table lists what each source reports and what it ran on. The ELYZA row comes from a Japanese company\'s engineering blog.
+- [Leviathan et al.](https://arxiv.org/abs/2211.17192)
+- T5-XXL + T5-small, batch 1, one TPU-v4
+- 3.4x at temp 0, 2.6x at temp 1 (translation)
+- [Chen et al.](https://arxiv.org/abs/2302.01318)
+- Chinchilla 70B, distributed (hardware not in abstract)
+- [EAGLE (preprint)](https://arxiv.org/abs/2401.15077)
+- LLaMA2-Chat 70B (hardware not in abstract)
+- [Medusa (preprint)](https://arxiv.org/abs/2401.10774)
+- Medusa-1 and Medusa-2 heads (hardware not in abstract)
+- over 2.2x (Medusa-1), 2.3-3.6x (Medusa-2)
+- [Lookahead decoding](https://arxiv.org/abs/2402.02057)
+- MT-Bench; code completion on several GPUs
+- up to 1.8x; up to 4x with multi-GPU scaling
+- [Prompt lookup (repo)](https://github.com/apoorvumang/prompt-lookup-decoding)
+- Mistral-7B-Instruct, one A100 40GB, greedy
+- about 2.4x on summarization/QA (author-run)
+- [ELYZA blog](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- vLLM, 8x L4, Llama 3.2 1B draft, 100 JA tasks
+- 18.90 to 32.25 tokens/s at 4 draft tokens (1.7x)
+- **Papers and preprints:** the first five rows are the authors\' own experiments, read from each paper\'s arXiv page (for Leviathan et al., from the full text). Where the abstract names no hardware, the table says so; read the full paper for the exact setup.
+- **ELYZA:** the blog post tested vLLM v0.8.2 with a Llama 3.2 1B draft (FP8-quantized by ELYZA) on its own 100-task Japanese Q&A benchmark at concurrency 1. More than 4 draft tokens ran slower than at 4 (25.79 tokens/s at 8 and 24.13 at 10, still above the 18.90 tokens/s baseline), and a GPT-4o judge
+- EAGLE, Medusa, Lookahead and MTP Change Where the Draft Comes From
+- <strong>Most newer methods keep the draft-and-verify loop and change who produces the draft.</strong> Each needs engine support, and some need a model trained for the purpose.
+- **Draft model:** a separate small model, as in the original papers. llama.cpp calls this method draft-simple.
+- **[EAGLE](https://arxiv.org/abs/2401.15077) and EAGLE-3:** a small draft head that reads the target model\'s hidden states and is trained for one specific target model. llama.cpp lists draft-eagle3, vLLM lists EAGLE, and TensorRT-LLM documents EAGLE.
+- **[Medusa](https://arxiv.org/abs/2401.10774):** extra decoding heads added to the target model itself instead of a separate draft model; Medusa-2 needs a special training recipe according to the paper. The TensorRT-LLM page documents Medusa for Vicuna models only.
+- **[Lookahead decoding](https://arxiv.org/abs/2402.02057):** needs no auxiliary model or data store according to its abstract; the TensorRT-LLM page documents it.
+- **MTP (multi-token prediction):** uses prediction heads built into the main model. llama.cpp lists draft-mtp, and the [Ollama v0.32.6 release notes](https://github.com/ollama/ollama/releases/tag/v0.32.6) (4 August 2026) say its MLX engine uses the model\'s MTP head automatically for Qwen3.5 on Apple
+- **Prompt lookup and n-gram:** no model at all, covered in the draftless section below.
+- Each Tool Documents Speculative Decoding Differently
+- <strong>llama.cpp, LM Studio, vLLM, MLX-LM and TensorRT-LLM document speculative decoding; Ollama documents one setting, and its release notes mention drafters for some models.</strong> The details below come from each project\'s own documentation, release notes or source code, not from tests by Pro
+- -md with --spec-type draft-simple
+- --spec-draft-n-max (default 3)
+- Some models, per release notes
+- draft_num_predict (default 4)
+- Draft Model in the chat sidebar
+- Power User mode or higher
+- --speculative-config (JSON)
+- --num-draft-tokens (default 3)
+- Draft-Target-Model, EAGLE and others
+- Small batch sizes help most
+- **llama.cpp:** the [speculative decoding documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) selects the method with --spec-type (default none), including draft-simple for a separate draft model, draft-eagle3, draft-mtp and several ngram types. The draft model comes
+- **llama.cpp vocabulary check:** the [source code](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp) compares vocabulary type, special tokens, vocabulary size (a small difference is tolerated) and token text from an early token ID onward before it accepts a draft model.
+- **Ollama:** the [Modelfile documentation](https://docs.ollama.com/modelfile) lists draft_num_predict, the maximum number of draft tokens per step when a draft model is available (4 by default for separate draft models; 0 disables drafting). Release notes mention drafters for specific models: [v0.40.
+- **LM Studio:** the [documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding) asks for Power User mode or higher and a draft model that shares the main model\'s vocabulary. It suggests a draft of up to 1B for a 7B main model, 3B for 14B and 7B for 32B, and lists no draft size for a 
+- **vLLM:** the [feature page](https://docs.vllm.ai/en/latest/features/speculative_decoding/) lists EAGLE, MTP, draft model, n-gram and suffix decoding and sets them through --speculative-config, for example vllm serve <target-model> --speculative-config \'{"method": "draft_model", "model": "<draft-mo
+- **MLX-LM:** mlx_lm.generate takes --draft-model and --num-draft-tokens (default 3 in the [source](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)). The [v2 server notes](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md) list speculative decoding as not supported 
+- **TensorRT-LLM:** the [documentation page](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html) covers Draft-Target-Model, NGram, Medusa, ReDrafter, EAGLE and Lookahead. The page shows a 2025 last-updated stamp and names no release version, so check it against your installed ver
+- The draft model needs the target model\'s vocabulary. The [LM Studio documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding) says the draft must share the main model\'s vocabulary, and llama.cpp\'s [source code](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.
+- The tools in the table above support speculative decoding natively — the setup typically requires specifying both the target model and the draft model at launch, with no changes needed to how you prompt the model.
+- In LM Studio, the feature lives in the chat sidebar: switch to Power User mode or higher, load the main model, then pick a Draft Model under Speculative Decoding. Per the [LM Studio documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding), the draft must share the main model\'s voc
+- These methods need no second model, but they only pay off when the output repeats earlier text — editing a document, refactoring code, quoting from the context, or summarizing with copied phrases. llama.cpp supports several n-gram variants, describes ngram-mod as lightweight (about 16 MB), and gives
+- The [prompt lookup decoding repository](https://github.com/apoorvumang/prompt-lookup-decoding) states 2x-4x on input-grounded tasks as its headline claim; its measured figure is about 2.4x on summarization and context QA (one A100 40GB, Mistral-7B-Instruct, greedy decoding, run by its author), and i
+- It is designed not to: the target model checks every token, and the original paper reports an unchanged output distribution. Small numerical differences can still appear, since the vLLM documentation notes that outputs can differ across runs or batch sizes and the llama.cpp documentation advises gre
+- Yes — you need to load both the draft model and the target model simultaneously, so total VRAM use is higher than running the target model alone. The draft model is chosen to be small specifically to keep this overhead manageable. Draftless methods such as n-gram speculation need no second model.
+- No — LM Studio\'s documentation says the draft must share the main model\'s vocabulary, and llama.cpp\'s source code checks that the two vocabularies match before it accepts a draft. In practice, this usually means using a smaller model from the same model family as the target.
+- The speedup depends heavily on how often the draft model\'s guesses are accepted, which varies by content type — predictable text (code, structured output) sees a larger speedup than open-ended creative text. There is no single fixed multiplier: the original paper reports 3.4x for one T5 model pair 
+- There is no authoritative threshold; the official documentation names none. Community guides quote different figures, and the real number depends on hardware, draft size, and content type. Measure on your own workload — llama.cpp prints acceptance statistics, and its documentation shows an example l
+- Does Ollama support speculative decoding?
+- For some models, but its documentation describes only one setting. The Modelfile documentation lists draft_num_predict (4 by default for separate draft models, 0 disables drafting), and release notes mention drafters for specific models: v0.40.7 (18 October 2026) says llama-server infers the draft t
+- What are EAGLE, Medusa and lookahead decoding?
+- They are other ways to produce the draft tokens. EAGLE adds a small draft head trained for one target model, Medusa adds extra decoding heads to the target model, and lookahead decoding needs no auxiliary model. Each paper reports its own speedups on its own setup (see the table above). Support diff
+- Why does speculative decoding help less on a busy server?
+- The method relies on spare compute during memory-bound decoding. The vLLM documentation aims it at medium-to-low request rates, and the TensorRT-LLM page says benefits are most pronounced when the GPU is underutilized, typically at small batch sizes. When many requests are batched, less spare capaci
+- Why does the --draft-max flag no longer work in llama.cpp?
+- The llama.cpp server README lists --draft, --draft-n and --draft-max as replaced by --spec-draft-n-max (default 3) and --draft-min as replaced by --spec-draft-n-min. The method itself is chosen with --spec-type. Guides written for older builds may still show the old names.
+- [llama.cpp speculative decoding documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [llama.cpp speculative.cpp source](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)
+- [Ollama Modelfile documentation](https://docs.ollama.com/modelfile)
+- [Ollama release v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)
+- [Ollama release v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6)
+- [Ollama issue 5800](https://github.com/ollama/ollama/issues/5800)
+- [Ollama issue 20348](https://github.com/ollama/ollama/issues/20348)
+- [LM Studio speculative decoding documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding)
+- [LM Studio changelog](https://lmstudio.ai/changelog)
+- [vLLM speculative decoding documentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/)
+- [MLX-LM generate.py](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)
+- [MLX-LM SERVER_V2.md](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)
+- [TensorRT-LLM speculative decoding documentation](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)
+- [Leviathan et al. paper, arXiv 2211.17192](https://arxiv.org/abs/2211.17192)
+- [Chen et al. paper, arXiv 2302.01318](https://arxiv.org/abs/2302.01318)
+- [EAGLE paper](https://arxiv.org/abs/2401.15077)
+- [Medusa paper](https://arxiv.org/abs/2401.10774)
+- [Lookahead decoding paper](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup decoding repository](https://github.com/apoorvumang/prompt-lookup-decoding)
+- [ELYZA engineering blog (Japanese)](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- [Samsung SDS Research blog on DSDE](https://www.samsungsds.com/en/research-blog/llm-tail-latency-speculative-decoding-dsde.html)
+- Spekulatives Dekodieren erklärt 2026 | Prompt Bites
+- Spekulatives Dekodieren erklärt: wie ein Draft-Modell lokale LLMs beschleunigt, was Speedups belegen und wie llama.cpp, Ollama und vLLM es unterstützen.
+- <strong>Spekulatives Dekodieren beschleunigt die Inferenz, indem ein kleines, schnelles Draft-Modell mehrere Tokens auf einmal vorschlägt, die ein größeres Zielmodell dann in einem einzigen parallelen Durchgang prüft, statt jedes Token sequenziell zu erzeugen.</strong> Richtig geratene Vorschläge be
+- Berichtete Speedups und ihre Setups
+- EAGLE, Medusa, Lookahead und MTP
+- Die Ausgabe soll der des Zielmodells entsprechen: Das Originalpapier berichtet eine unveränderte Ausgabeverteilung, kleine Abweichungen durch Hardware-Numerik sind aber möglich.
+- Das Verfahren soll die Ausgabe des Zielmodells unverändert lassen; das Originalpapier berichtet eine identische Ausgabeverteilung
+- Das Draft-Modell braucht das Vokabular des Zielmodells: Die LM-Studio-Dokumentation verlangt ein gemeinsames Vokabular, und der llama.cpp-Quellcode prüft, ob beide übereinstimmen
+- Berichtete Speedups nennen jeweils Modell, Rechner und Setup, einen allgemeinen Faktor gibt es daher nicht; siehe die Tabelle der Quellen
+- Einstellungen und Flag-Namen unterscheiden sich je Tool und haben sich geändert, etwa ersetzt llama.cpp --draft-max durch --spec-draft-n-max
+- Der Gewinn beruht auf freier Rechenleistung: Wenn die Hardware durch die Speicherbandbreite begrenzt ist, wie beim Dekodieren für einen einzelnen Nutzer, kostet die Prüfung mehrerer Tokens in einem Durchgang kaum mehr als die Erzeugung eines einzigen. Die [vLLM-Dokumentation](https://docs.vllm.ai/en
+- Das [Originalpapier](https://arxiv.org/abs/2211.17192) hält fest, dass das Verfahren die Ausgabeverteilung unverändert lässt. In der Praxis nennt die vLLM-Dokumentation ihren Standard-Rejection-Sampler theoretisch verlustfrei bis auf die numerische Genauigkeit der Hardware und weist darauf hin, dass
+- Drafts aus derselben Modellfamilie erreichen meist eine höhere Akzeptanz, weil sie Trainingsdaten und Tokenisierung mit dem Zielmodell teilen. Die Größe wirkt in beide Richtungen: Ein zu kleines Draft-Modell rät schlecht, ein zu großes ist so langsam, dass es den Gewinn aufhebt. Die [LM-Studio-Dokum
+- Auch die Zahl der Tokens, die das Draft-Modell pro Schritt vorschlägt, zählt. --spec-draft-n-max in llama.cpp steht standardmäßig auf 3, und im unten aufgeführten ELYZA-Test lief vLLM mit mehr als 4 Draft-Tokens langsamer als mit 4 (25,79 Tokens/s bei 8 Draft-Tokens, weiterhin über der Basislinie vo
+- Setzen Sie spekulatives Dekodieren ein, wenn Sie Code, strukturierte Daten oder anderen vorhersehbaren Text erzeugen, bei dem die Vorschläge des Draft-Modells häufig akzeptiert werden und der Geschwindigkeitsgewinn am größten ist. Nutzen Sie es, wenn Sie bereits durch die Generierungsgeschwindigkeit
+- Auf einem ausgelasteten Server fällt der Gewinn kleiner aus. Laut [vLLM-Dokumentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/) hängt er von Modellfamilie, Verkehr, Hardware und Sampling ab, und laut [TensorRT-LLM-Dokumentation](https://nvidia.github.io/TensorRT-LLM/advanced/sp
+- Berichtete Speedups hängen von Modell, Hardware und Setup ab
+- <strong>Veröffentlichte Speedups unterscheiden sich stark, weil jede Zahl aus einem Modellpaar, einem Rechner und einem Test stammt; keine davon ist ein allgemeiner Faktor.</strong> Die Tabelle nennt, was jede Quelle berichtet und worauf sie lief. Die ELYZA-Zeile stammt aus dem Engineering-Blog eine
+- [Leviathan et al.](https://arxiv.org/abs/2211.17192)
+- T5-XXL + T5-small, Batch 1, eine TPU-v4
+- 3,4x bei Temp. 0, 2,6x bei Temp. 1 (Übersetzung)
+- [Chen et al.](https://arxiv.org/abs/2302.01318)
+- Chinchilla 70B, verteilt (Hardware nicht im Abstract)
+- [EAGLE (Preprint)](https://arxiv.org/abs/2401.15077)
+- LLaMA2-Chat 70B (Hardware nicht im Abstract)
+- [Medusa (Preprint)](https://arxiv.org/abs/2401.10774)
+- Medusa-1- und Medusa-2-Heads (Hardware nicht im Abstract)
+- über 2,2x (Medusa-1), 2,3-3,6x (Medusa-2)
+- [Lookahead Decoding](https://arxiv.org/abs/2402.02057)
+- MT-Bench; Code-Vervollständigung auf mehreren GPUs
+- bis 1,8x; bis 4x mit Multi-GPU-Skalierung
+- [Prompt Lookup (Repo)](https://github.com/apoorvumang/prompt-lookup-decoding)
+- Mistral-7B-Instruct, eine A100 40GB, Greedy
+- etwa 2,4x bei Zusammenfassung/QA (vom Autor gemessen)
+- [ELYZA-Blog](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- vLLM, 8x L4, Llama 3.2 1B als Draft, 100 JA-Aufgaben
+- 18,90 auf 32,25 Tokens/s bei 4 Draft-Tokens (1,7x)
+- **Papiere und Preprints:** Die ersten fünf Zeilen sind die eigenen Experimente der Autoren, gelesen auf der arXiv-Seite des jeweiligen Papiers (bei Leviathan et al. im Volltext). Wo das Abstract keine Hardware nennt, steht das in der Tabelle; das genaue Setup steht im vollständigen Papier.
+- **ELYZA:** Der Blogbeitrag testete vLLM v0.8.2 mit einem Llama-3.2-1B-Draft (von ELYZA auf FP8 quantisiert) auf dem eigenen Benchmark mit 100 japanischen Frage-Antwort-Aufgaben bei Parallelität 1. Mehr als 4 Draft-Tokens liefen langsamer als 4 (25,79 Tokens/s bei 8 und 24,13 bei 10, weiterhin über d
+- EAGLE, Medusa, Lookahead und MTP ändern, woher der Entwurf kommt
+- <strong>Die meisten neueren Verfahren behalten die Schleife aus Entwurf und Prüfung und ändern, wer den Entwurf liefert.</strong> Jedes braucht Unterstützung der Engine, und manche brauchen ein eigens trainiertes Modell.
+- **Draft-Modell:** ein eigenes kleines Modell wie in den Originalpapieren. llama.cpp nennt dieses Verfahren draft-simple.
+- **[EAGLE](https://arxiv.org/abs/2401.15077) und EAGLE-3:** ein kleiner Draft-Kopf, der die versteckten Zustände des Zielmodells liest und für ein bestimmtes Zielmodell trainiert wird. llama.cpp führt draft-eagle3, vLLM führt EAGLE, und TensorRT-LLM dokumentiert EAGLE.
+- **[Medusa](https://arxiv.org/abs/2401.10774):** zusätzliche Dekodier-Köpfe am Zielmodell selbst statt eines separaten Draft-Modells; Medusa-2 braucht laut Papier ein spezielles Trainingsrezept. Die TensorRT-LLM-Seite dokumentiert Medusa nur für Vicuna-Modelle.
+- **[Lookahead Decoding](https://arxiv.org/abs/2402.02057):** braucht laut Abstract weder ein Hilfsmodell noch einen Datenspeicher; die TensorRT-LLM-Seite dokumentiert es.
+- **MTP (Multi-Token-Prediction):** nutzt Vorhersage-Köpfe, die im Hauptmodell eingebaut sind. llama.cpp führt draft-mtp, und laut [Ollama-Release-Notes v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6) (4. August 2026) nutzt die MLX-Engine automatisch den MTP-Kopf des Modells für Qwen3.
+- **Prompt Lookup und N-Gramm:** gar kein Modell, siehe den Abschnitt zur Spekulation ohne Draft-Modell weiter unten.
+- Jedes Tool dokumentiert spekulatives Dekodieren anders
+- <strong>llama.cpp, LM Studio, vLLM, MLX-LM und TensorRT-LLM dokumentieren spekulatives Dekodieren; Ollama dokumentiert eine Einstellung, und die Release Notes erwähnen Drafter für einige Modelle.</strong> Die Angaben unten stammen aus der Dokumentation, den Release Notes oder dem Quellcode des jewei
+- -md mit --spec-type draft-simple
+- --spec-draft-n-max (Standard 3)
+- Einige Modelle laut Release Notes
+- draft_num_predict (Standard 4)
+- Draft-Modell in der Chat-Seitenleiste
+- Power-User-Modus oder höher
+- --speculative-config (JSON)
+- --num-draft-tokens (Standard 3)
+- Draft-Target-Model, EAGLE und weitere
+- Kleine Batch-Größen helfen am meisten
+- **llama.cpp:** Die [Dokumentation zum spekulativen Dekodieren](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) wählt das Verfahren mit --spec-type (Standard none), darunter draft-simple für ein separates Draft-Modell, draft-eagle3, draft-mtp und mehrere ngram-Typen. Das Draft-
+- **llama.cpp-Vokabularprüfung:** Der [Quellcode](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp) vergleicht Vokabulartyp, Sondertokens, Vokabulargröße (ein kleiner Unterschied wird toleriert) und Tokentext ab einer frühen Token-ID, bevor er ein Draft-Modell akzeptiert.
+- **Ollama:** Die [Modelfile-Dokumentation](https://docs.ollama.com/modelfile) nennt draft_num_predict, die maximale Zahl an Draft-Tokens pro Schritt, wenn ein Draft-Modell verfügbar ist (Standard 4 für separate Draft-Modelle; 0 schaltet das Drafting ab). Release Notes erwähnen Drafter für einzelne Mo
+- **LM Studio:** Die [Dokumentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding) verlangt den Power-User-Modus oder höher und ein Draft-Modell mit dem Vokabular des Hauptmodells. Sie empfiehlt einen Draft von bis zu 1B für ein 7B-Hauptmodell, 3B für 14B und 7B für 32B und nennt für ein
+- **vLLM:** Die [Feature-Seite](https://docs.vllm.ai/en/latest/features/speculative_decoding/) führt EAGLE, MTP, Draft-Modell, N-Gramm und Suffix-Decoding auf und setzt sie über --speculative-config, zum Beispiel vllm serve <target-model> --speculative-config \'{"method": "draft_model", "model": "<dra
+- **MLX-LM:** mlx_lm.generate akzeptiert --draft-model und --num-draft-tokens (Standard 3 im [Quellcode](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)). Die [Notizen zum v2-Server](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md) führen spekulatives Dekodieren a
+- **TensorRT-LLM:** Die [Dokumentationsseite](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html) behandelt Draft-Target-Model, NGram, Medusa, ReDrafter, EAGLE und Lookahead. Die Seite zeigt einen Aktualisierungsstempel von 2025 und nennt keine Release-Version; prüfen Sie sie dah
+- Das Draft-Modell braucht das Vokabular des Zielmodells. Laut [LM-Studio-Dokumentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding) muss es dasselbe Vokabular wie das Hauptmodell verwenden, und der [Quellcode](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp) v
+- Die Tools in der Tabelle oben unterstützen spekulatives Dekodieren nativ — die Einrichtung erfordert in der Regel nur die Angabe von Ziel- und Draft-Modell beim Start, ohne Änderungen daran, wie Sie das Modell anschließend prompten.
+- In LM Studio finden Sie die Funktion in der Chat-Seitenleiste: Wechseln Sie in den Power-User-Modus oder höher, laden Sie das Hauptmodell und wählen Sie unter „Speculative Decoding“ ein Draft-Modell aus. Laut [LM-Studio-Dokumentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding) muss 
+- Diese Verfahren benötigen kein zweites Modell, lohnen sich aber nur, wenn die Ausgabe früheren Text wiederholt — etwa beim Überarbeiten eines Dokuments, beim Refactoring von Code, beim Zitieren aus dem Kontext oder bei Zusammenfassungen mit übernommenen Formulierungen. llama.cpp unterstützt mehrere 
+- Das [Prompt-Lookup-Decoding-Repository](https://github.com/apoorvumang/prompt-lookup-decoding) nennt 2x-4x bei Aufgaben, deren Ausgabe an die Eingabe angelehnt ist, als Kernaussage; der gemessene Wert liegt bei etwa 2,4x für Zusammenfassung und kontextbasierte Fragebeantwortung (eine A100 40GB, Mist
+- Das Verfahren soll es nicht: Das Zielmodell prüft jedes Token, und das Originalpapier berichtet eine unveränderte Ausgabeverteilung. Kleine numerische Abweichungen sind dennoch möglich, denn die vLLM-Dokumentation weist darauf hin, dass Ausgaben je nach Durchlauf oder Batch-Größe abweichen können, u
+- Ja — Sie müssen Draft- und Zielmodell gleichzeitig laden, sodass der gesamte VRAM-Bedarf höher ist als beim alleinigen Betrieb des Zielmodells. Das Draft-Modell wird bewusst klein gewählt, um diesen Mehraufwand handhabbar zu halten. Verfahren ohne Draft-Modell, etwa N-Gramm-Spekulation, brauchen kei
+- Nein — laut LM-Studio-Dokumentation muss das Draft-Modell dasselbe Vokabular wie das Hauptmodell verwenden, und der llama.cpp-Quellcode prüft, ob beide Vokabulare übereinstimmen, bevor er ein Draft-Modell akzeptiert. In der Praxis bedeutet das meist ein kleineres Modell aus derselben Modellfamilie w
+- Der Geschwindigkeitsgewinn hängt stark davon ab, wie oft die Vorschläge des Draft-Modells akzeptiert werden, was je nach Inhaltstyp variiert — vorhersehbarer Text (Code, strukturierte Ausgabe) profitiert mehr als offener kreativer Text. Es gibt keinen festen Multiplikator: Das Originalpapier bericht
+- Es gibt keinen verbindlichen Schwellenwert; die offizielle Dokumentation nennt keinen. Community-Leitfäden nennen unterschiedliche Werte, und der tatsächliche Wert hängt von Hardware, Draft-Größe und Inhaltstyp ab. Messen Sie mit Ihrer eigenen Arbeitslast — llama.cpp gibt Akzeptanzstatistiken aus, u
+- Unterstützt Ollama spekulatives Dekodieren?
+- Für einige Modelle, aber die Dokumentation beschreibt nur eine Einstellung. Die Modelfile-Dokumentation nennt draft_num_predict (Standard 4 für separate Draft-Modelle, 0 schaltet das Drafting ab), und Release Notes erwähnen Drafter für einzelne Modelle: v0.40.7 (18. Oktober 2026) nennt, dass llama-s
+- Was sind EAGLE, Medusa und Lookahead Decoding?
+- Es sind andere Wege, die Draft-Tokens zu erzeugen. EAGLE ergänzt einen kleinen Draft-Kopf, der für ein Zielmodell trainiert wird, Medusa fügt dem Zielmodell zusätzliche Dekodier-Köpfe hinzu, und Lookahead Decoding braucht kein Hilfsmodell. Jedes Papier berichtet eigene Speedups für das eigene Setup 
+- Warum hilft spekulatives Dekodieren auf einem ausgelasteten Server weniger?
+- Das Verfahren nutzt freie Rechenleistung beim speicherlastigen Dekodieren. Die vLLM-Dokumentation richtet es an mittlere bis niedrige Anfrageraten, und die TensorRT-LLM-Seite nennt den Nutzen am größten, wenn die GPU nicht ausgelastet ist, typischerweise bei kleinen Batch-Größen. Werden viele Anfrag
+- Warum funktioniert das Flag --draft-max in llama.cpp nicht mehr?
+- Die llama.cpp-Server-README führt --draft, --draft-n und --draft-max als ersetzt durch --spec-draft-n-max (Standard 3) auf und --draft-min als ersetzt durch --spec-draft-n-min. Das Verfahren selbst wählt --spec-type. Anleitungen für ältere Builds zeigen womöglich noch die alten Namen.
+- [llama.cpp speculative decoding documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [llama.cpp speculative.cpp source](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)
+- [Ollama Modelfile documentation](https://docs.ollama.com/modelfile)
+- [Ollama release v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)
+- [Ollama release v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6)
+- [Ollama issue 5800](https://github.com/ollama/ollama/issues/5800)
+- [Ollama issue 20348](https://github.com/ollama/ollama/issues/20348)
+- [LM Studio speculative decoding documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding)
+- [LM Studio changelog](https://lmstudio.ai/changelog)
+- [vLLM speculative decoding documentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/)
+- [MLX-LM generate.py](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)
+- [MLX-LM SERVER_V2.md](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)
+- [TensorRT-LLM speculative decoding documentation](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)
+- [Leviathan et al. paper, arXiv 2211.17192](https://arxiv.org/abs/2211.17192)
+- [Chen et al. paper, arXiv 2302.01318](https://arxiv.org/abs/2302.01318)
+- [EAGLE paper](https://arxiv.org/abs/2401.15077)
+- [Medusa paper](https://arxiv.org/abs/2401.10774)
+- [Lookahead decoding paper](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup decoding repository](https://github.com/apoorvumang/prompt-lookup-decoding)
+- [ELYZA engineering blog (Japanese)](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- [Samsung SDS Research blog on DSDE](https://www.samsungsds.com/en/research-blog/llm-tail-latency-speculative-decoding-dsde.html)
+- Le décodage spéculatif expliqué 2026 | Prompt Bites
+- Décodage spéculatif expliqué : comment un brouillon accélère les LLM locaux, ce que mesurent les gains publiés et le support de llama.cpp, Ollama et vLLM.
+- <strong>Le décodage spéculatif accélère l'inférence : un petit modèle de brouillon rapide propose plusieurs tokens à la fois, qu'un modèle cible plus grand vérifie en une seule passe parallèle plutôt que token par token.</strong> Les propositions acceptées accélèrent la génération, le modèle cible v
+- Accélérations rapportées et leurs configurations
+- EAGLE, Medusa, Lookahead et MTP
+- Prise en charge par outil
+- Spéculation sans brouillon (Prompt Lookup)
+- La sortie est conçue pour correspondre à celle du modèle cible : l'article d'origine rapporte une distribution de sortie inchangée, mais la numérique du matériel peut encore causer de petits écarts.
+- La méthode est conçue pour laisser la sortie du modèle cible inchangée ; l\'article d\'origine rapporte une distribution de sortie identique
+- Le modèle de brouillon a besoin du vocabulaire du modèle cible : la documentation de LM Studio exige un vocabulaire commun, et le code source de llama.cpp vérifie que les deux correspondent
+- Les accélérations rapportées précisent chacune un modèle, une machine et une configuration : aucun multiplicateur général n\'existe, voir le tableau des sources
+- Les réglages et les noms d\'options varient selon l\'outil et ont changé, par exemple llama.cpp remplace --draft-max par --spec-draft-n-max
+- Le gain repose sur de la puissance de calcul disponible : quand le matériel est limité par la bande passante mémoire, comme pour un seul utilisateur, vérifier plusieurs tokens en une passe coûte à peine plus que d'en produire un. La [documentation de vLLM](https://docs.vllm.ai/en/latest/features/spe
+- L'[article d'origine](https://arxiv.org/abs/2211.17192) indique que le schéma laisse la distribution de sortie inchangée. En pratique, la documentation de vLLM qualifie son échantillonneur de rejet standard de théoriquement sans perte, à la précision numérique du matériel près, et note que les sorti
+- Les brouillons de la même famille de modèles obtiennent généralement un meilleur taux d\'acceptation, car ils partagent données d\'entraînement et tokenisation avec le modèle cible. La taille joue dans les deux sens : un brouillon trop petit devine mal, un brouillon trop grand est assez lent pour an
+- Le nombre de tokens proposés par le brouillon à chaque étape compte aussi. --spec-draft-n-max vaut 3 par défaut dans llama.cpp, et dans le test d\'ELYZA listé plus bas, vLLM a été plus lent au-delà de 4 tokens de brouillon qu\'avec 4 (25,79 tokens/s avec 8, toujours au-dessus de la référence de 18,9
+- Utilisez le décodage spéculatif pour générer du code, des données structurées ou tout autre texte prévisible, où les propositions du modèle de brouillon sont acceptées à un taux élevé et le gain de vitesse est maximal. Utilisez-le lorsque vous êtes déjà limité par la vitesse de génération plutôt que
+- Attendez-vous à des gains plus faibles sur un serveur occupé. La [documentation de vLLM](https://docs.vllm.ai/en/latest/features/speculative_decoding/) indique que les gains dépendent de la famille de modèles, du trafic, du matériel et de l'échantillonnage, et la [documentation de TensorRT-LLM](http
+- Les accélérations rapportées dépendent du modèle, du matériel et de la configuration
+- <strong>Les accélérations publiées varient beaucoup, car chaque chiffre vient d\'une paire de modèles, d\'une machine et d\'un test ; aucun n\'est un multiplicateur général.</strong> Le tableau indique ce que chaque source rapporte et sur quoi elle tournait. La ligne ELYZA provient du blog technique
+- [Leviathan et al.](https://arxiv.org/abs/2211.17192)
+- T5-XXL + T5-small, lot de 1, un TPU-v4
+- 3,4x à temp. 0, 2,6x à temp. 1 (traduction)
+- [Chen et al.](https://arxiv.org/abs/2302.01318)
+- Chinchilla 70B, distribué (matériel absent du résumé)
+- [EAGLE (preprint)](https://arxiv.org/abs/2401.15077)
+- LLaMA2-Chat 70B (matériel absent du résumé)
+- [Medusa (preprint)](https://arxiv.org/abs/2401.10774)
+- têtes Medusa-1 et Medusa-2 (matériel absent du résumé)
+- plus de 2,2x (Medusa-1), 2,3-3,6x (Medusa-2)
+- [Lookahead decoding](https://arxiv.org/abs/2402.02057)
+- MT-Bench ; complétion de code sur plusieurs GPU
+- jusqu\'à 1,8x ; jusqu\'à 4x en multi-GPU
+- [Prompt lookup (dépôt)](https://github.com/apoorvumang/prompt-lookup-decoding)
+- Mistral-7B-Instruct, un A100 40GB, glouton
+- environ 2,4x en résumé/QR (mesuré par l\'auteur)
+- [Blog ELYZA](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- vLLM, 8x L4, brouillon Llama 3.2 1B, 100 tâches JA
+- 18,90 à 32,25 tokens/s avec 4 tokens (1,7x)
+- **Articles et preprints :** les cinq premières lignes sont les expériences propres aux auteurs, lues sur la page arXiv de chaque article (pour Leviathan et al., dans le texte complet). Quand le résumé ne nomme aucun matériel, le tableau l\'indique ; la configuration exacte se trouve dans l\'article 
+- **ELYZA :** le billet de blog a testé vLLM v0.8.2 avec un brouillon Llama 3.2 1B (quantifié en FP8 par ELYZA) sur son propre benchmark de 100 tâches de questions-réponses en japonais, à concurrence 1. Au-delà de 4 tokens de brouillon, c\'était plus lent qu\'avec 4 (25,79 tokens/s avec 8 et 24,13 ave
+- EAGLE, Medusa, Lookahead et MTP changent l\'origine du brouillon
+- <strong>La plupart des méthodes récentes gardent la boucle brouillon-vérification et changent qui produit le brouillon.</strong> Chacune demande une prise en charge par le moteur, et certaines exigent un modèle entraîné pour cela.
+- **Modèle de brouillon :** un petit modèle séparé, comme dans les articles d\'origine. llama.cpp appelle cette méthode draft-simple.
+- **[EAGLE](https://arxiv.org/abs/2401.15077) et EAGLE-3 :** une petite tête de brouillon qui lit les états cachés du modèle cible et qui est entraînée pour un modèle cible précis. llama.cpp liste draft-eagle3, vLLM liste EAGLE et TensorRT-LLM documente EAGLE.
+- **[Medusa](https://arxiv.org/abs/2401.10774) :** des têtes de décodage supplémentaires ajoutées au modèle cible lui-même, sans modèle de brouillon séparé ; Medusa-2 exige selon l\'article une recette d\'entraînement spéciale. La page de TensorRT-LLM ne documente Medusa que pour les modèles Vicuna.
+- **[Lookahead decoding](https://arxiv.org/abs/2402.02057) :** ne demande ni modèle auxiliaire ni magasin de données d\'après son résumé ; la page de TensorRT-LLM le documente.
+- **MTP (multi-token prediction) :** utilise des têtes de prédiction intégrées au modèle principal. llama.cpp liste draft-mtp, et les [notes de version Ollama v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6) (4 août 2026) indiquent que son moteur MLX utilise automatiquement la tête MTP 
+- **Prompt lookup et n-gram :** aucun modèle, voir la section sur la spéculation sans brouillon plus bas.
+- Chaque outil documente le décodage spéculatif à sa façon
+- <strong>llama.cpp, LM Studio, vLLM, MLX-LM et TensorRT-LLM documentent le décodage spéculatif ; Ollama documente un réglage, et ses notes de version mentionnent des brouillons pour certains modèles.</strong> Les détails ci-dessous viennent de la documentation, des notes de version ou du code source 
+- -md avec --spec-type draft-simple
+- --spec-draft-n-max (défaut 3)
+- Certains modèles (notes de version)
+- draft_num_predict (défaut 4)
+- Modèle de brouillon dans la barre latérale
+- Mode Power User ou supérieur
+- --speculative-config (JSON)
+- --num-draft-tokens (défaut 3)
+- Draft-Target-Model, EAGLE et autres
+- Les petits lots aident le plus
+- **llama.cpp :** la [documentation du décodage spéculatif](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) choisit la méthode avec --spec-type (défaut none), dont draft-simple pour un modèle de brouillon séparé, draft-eagle3, draft-mtp et plusieurs types ngram. Le modèle de bro
+- **Vérification du vocabulaire dans llama.cpp :** le [code source](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp) compare le type de vocabulaire, les tokens spéciaux, la taille du vocabulaire (un petit écart est toléré) et le texte des tokens à partir d\'un ID de token préc
+- **Ollama :** la [documentation du Modelfile](https://docs.ollama.com/modelfile) liste draft_num_predict, le nombre maximal de tokens de brouillon par étape quand un modèle de brouillon est disponible (4 par défaut pour les modèles de brouillon séparés ; 0 désactive le brouillon). Les notes de versio
+- **LM Studio :** la [documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding) demande le mode Power User ou supérieur et un modèle de brouillon partageant le vocabulaire du modèle principal. Elle suggère un brouillon jusqu\'à 1B pour un modèle principal 7B, 3B pour 14B et 7B pour 32
+- **vLLM :** la [page de la fonctionnalité](https://docs.vllm.ai/en/latest/features/speculative_decoding/) liste EAGLE, MTP, modèle de brouillon, n-gram et suffix decoding et les règle via --speculative-config, par exemple vllm serve <target-model> --speculative-config \'{"method": "draft_model", "mod
+- **MLX-LM :** mlx_lm.generate accepte --draft-model et --num-draft-tokens (3 par défaut dans le [code source](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)). Les [notes du serveur v2](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md) indiquent que le décodage sp
+- **TensorRT-LLM :** la [page de documentation](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html) couvre Draft-Target-Model, NGram, Medusa, ReDrafter, EAGLE et Lookahead. La page affiche une date de mise à jour de 2025 et ne nomme aucune version ; vérifiez-la donc par rapport à
+- Le modèle de brouillon a besoin du vocabulaire du modèle cible. D'après la [documentation de LM Studio](https://lmstudio.ai/docs/app/advanced/speculative-decoding), il doit partager le vocabulaire du modèle principal, et le [code source](https://github.com/ggml-org/llama.cpp/blob/master/common/specu
+- Les outils du tableau ci-dessus prennent en charge nativement le décodage spéculatif — la configuration nécessite généralement de spécifier à la fois le modèle cible et le modèle de brouillon au lancement, sans modifier la façon dont vous formulez vos prompts.
+- Dans LM Studio, la fonction se trouve dans la barre latérale du chat : passez en mode Power User ou supérieur, chargez le modèle principal, puis choisissez un modèle de brouillon sous « Speculative Decoding ». D\'après la [documentation de LM Studio](https://lmstudio.ai/docs/app/advanced/speculative
+- Ces méthodes ne demandent pas de second modèle, mais elles ne sont rentables que lorsque la sortie reprend un texte antérieur — modification d\'un document, refactorisation de code, citation du contexte ou résumé avec des formulations reprises. llama.cpp prend en charge plusieurs variantes n-gram, d
+- Le [dépôt prompt lookup decoding](https://github.com/apoorvumang/prompt-lookup-decoding) annonce 2x à 4x sur des tâches dont la sortie s\'appuie sur l\'entrée comme affirmation principale ; la valeur mesurée est d\'environ 2,4x en résumé et en questions-réponses sur contexte (un A100 40GB, Mistral-7
+- La méthode est conçue pour que non : le modèle cible vérifie chaque token, et l'article d'origine rapporte une distribution de sortie inchangée. De petits écarts numériques restent possibles, car la documentation de vLLM note que les sorties peuvent différer d'une exécution ou d'une taille de lot à 
+- Oui — vous devez charger simultanément le modèle de brouillon et le modèle cible, donc l'utilisation totale de VRAM est plus élevée que pour le modèle cible seul. Le modèle de brouillon est délibérément choisi petit pour limiter cette surcharge. Les méthodes sans brouillon, comme la spéculation n-gr
+- Non — d'après la documentation de LM Studio, le brouillon doit partager le vocabulaire du modèle principal, et le code source de llama.cpp vérifie que les deux vocabulaires correspondent avant d'accepter un brouillon. En pratique, cela signifie généralement utiliser un modèle plus petit de la même f
+- Le gain dépend fortement de la fréquence à laquelle les propositions du modèle de brouillon sont acceptées, ce qui varie selon le type de contenu — le texte prévisible (code, sortie structurée) profite d'un gain plus important que le texte créatif ouvert. Il n'existe pas de multiplicateur fixe : l'a
+- Il n\'existe pas de seuil de référence ; la documentation officielle n\'en cite aucun. Les guides communautaires avancent des chiffres différents, et la valeur réelle dépend du matériel, de la taille du brouillon et du type de contenu. Mesurez sur votre propre charge de travail — llama.cpp affiche d
+- Ollama prend-il en charge le décodage spéculatif ?
+- Pour certains modèles, mais sa documentation ne décrit qu\'un réglage. La documentation du Modelfile liste draft_num_predict (4 par défaut pour les modèles de brouillon séparés, 0 désactive le brouillon), et les notes de version mentionnent des brouillons pour certains modèles : la v0.40.7 (18 octob
+- Que sont EAGLE, Medusa et le lookahead decoding ?
+- Ce sont d\'autres façons de produire les tokens de brouillon. EAGLE ajoute une petite tête de brouillon entraînée pour un modèle cible, Medusa ajoute des têtes de décodage au modèle cible et le lookahead decoding n\'a besoin d\'aucun modèle auxiliaire. Chaque article rapporte ses propres accélératio
+- Pourquoi le décodage spéculatif aide-t-il moins sur un serveur occupé ?
+- La méthode s\'appuie sur de la puissance de calcul disponible pendant un décodage limité par la mémoire. La documentation de vLLM la destine à un débit de requêtes moyen à faible, et la page de TensorRT-LLM indique que les bénéfices sont les plus marqués quand le GPU est sous-utilisé, typiquement av
+- Pourquoi l\'option --draft-max ne fonctionne-t-elle plus dans llama.cpp ?
+- Le README du serveur llama.cpp indique que --draft, --draft-n et --draft-max sont remplacés par --spec-draft-n-max (3 par défaut) et --draft-min par --spec-draft-n-min. La méthode elle-même se choisit avec --spec-type. Les guides écrits pour d\'anciennes versions peuvent encore montrer les anciens n
+- [llama.cpp speculative decoding documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [llama.cpp speculative.cpp source](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)
+- [Ollama Modelfile documentation](https://docs.ollama.com/modelfile)
+- [Ollama release v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)
+- [Ollama release v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6)
+- [Ollama issue 5800](https://github.com/ollama/ollama/issues/5800)
+- [Ollama issue 20348](https://github.com/ollama/ollama/issues/20348)
+- [LM Studio speculative decoding documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding)
+- [LM Studio changelog](https://lmstudio.ai/changelog)
+- [vLLM speculative decoding documentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/)
+- [MLX-LM generate.py](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)
+- [MLX-LM SERVER_V2.md](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)
+- [TensorRT-LLM speculative decoding documentation](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)
+- [Leviathan et al. paper, arXiv 2211.17192](https://arxiv.org/abs/2211.17192)
+- [Chen et al. paper, arXiv 2302.01318](https://arxiv.org/abs/2302.01318)
+- [EAGLE paper](https://arxiv.org/abs/2401.15077)
+- [Medusa paper](https://arxiv.org/abs/2401.10774)
+- [Lookahead decoding paper](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup decoding repository](https://github.com/apoorvumang/prompt-lookup-decoding)
+- [ELYZA engineering blog (Japanese)](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- [Samsung SDS Research blog on DSDE](https://www.samsungsds.com/en/research-blog/llm-tail-latency-speculative-decoding-dsde.html)
+- 投機的デコーディング解説 2026 | Prompt Bites
+- 投機的デコーディングとは何か、ドラフトモデルでローカルLLMを高速化する仕組み、報告された速度向上の条件、llama.cppやOllamaなどの対応状況を解説します。
+- <strong>投機的デコーディングは、小さく高速なドラフトモデルが複数のトークンをまとめて提案し、より大きなターゲットモデルがそれらを1回の並列パスで検証することで推論を高速化します。トークンを1つずつ逐次生成する場合と比べて高速です。</strong>ドラフトモデルの予測が採用されれば生成は速くなり、ターゲットモデルが各トークンを引き続き検証します。
+- EAGLE・Medusa・Lookahead・MTP
+- 出力はターゲットモデルと同じになるよう設計されています。元の論文は出力分布が変わらないと報告していますが、ハードウェアの数値演算によるわずかな差は生じえます。
+- この手法はターゲットモデルの出力を変えないよう設計されており、元の論文は出力分布が同一だと報告している
+- ドラフトモデルにはターゲットモデルの語彙が必要。LM Studioのドキュメントは語彙の共有を求めており、llama.cppのソースコードは両者の一致を確認している
+- 報告されている速度向上はそれぞれモデル・マシン・構成が明記されたもので、一般的な倍率は存在しない。出典の表を参照
+- 設定やフラグ名はツールごとに異なり、変更もされている（例：llama.cppは --draft-max を --spec-draft-n-max に置き換えた）
+- 速度向上は演算能力の余裕に依存します。単一ユーザーのデコードのようにハードウェアがメモリ帯域で制限されている場合、複数トークンを1回のパスで検証するコストは、1トークンを生成するコストをわずかに上回る程度です。[vLLMのドキュメント](https://docs.vllm.ai/en/latest/features/speculative_decoding/)は、この手法をリクエスト率が中程度から低い、メモリ律速のワークロード向けと説明しています。ターゲットモデルに最終決定権があるため、ドラフトの誤った予測は生成に要したわずかな時間を消費するだけで、出力に採用されることはありません。
+- [元の論文](https://arxiv.org/abs/2211.17192)は、この方式が出力分布を変えないと述べています。実際には、vLLMのドキュメントは標準のリジェクションサンプラーをハードウェアの数値精度の範囲内で理論上ロスレスとしつつ、出力が実行ごとやバッチサイズごとに異なりうると記しており、llama.cppのドキュメントは出力の完全一致が必要な場合に貪欲サンプリングを使うよう勧めています。
+- 同じモデルファミリーのドラフトは、学習データとトークン化をターゲットと共有するため、受け入れ率が高くなりやすい傾向があります。サイズは大きすぎても小さすぎても問題です。小さすぎると予測が外れ、大きすぎると遅くなって効果を打ち消します。[LM Studioのドキュメント](https://lmstudio.ai/docs/app/advanced/speculative-decoding)では、7Bクラスのメインモデルには最大1B、14Bクラスには最大3B、32Bクラスには最大7Bのドラフトを組み合わせることを提案しており、3Bクラスのメインモデルにはドラフトのサイズを挙げていません。llama
+- ドラフトが1ステップで提案するトークン数も重要です。llama.cppの --spec-draft-n-max の既定値は3で、下の表にある日本のELYZAのテストでは、vLLMでドラフトトークンを4個より多くすると、4個の場合より遅くなりました（8個で25.79トークン/秒、ベースラインの18.90トークン/秒は上回っています）。ELYZAは自社の日本語タスク100問のベンチマークで、約1.7倍（18.90から32.25トークン/秒）を報告しています。また韓国のSamsung SDS Researchは[DSDE論文のブログ](https://www.samsungsds.com/en/re
+- コードや構造化データなど、予測しやすいテキストを生成する場合に投機的デコーディングを使いましょう。ドラフトモデルの提案が高い割合で採用され、速度向上が最大になります。プロンプト処理速度ではなく生成速度がボトルネックになっている場合にも有効です。投機的デコーディングが高速化するのはトークンごとの生成ステップであり、プロンプト処理ではないためです。
+- 負荷の高いサーバーでは効果が小さくなります。[vLLMのドキュメント](https://docs.vllm.ai/en/latest/features/speculative_decoding/)は、効果がモデルファミリー、トラフィック、ハードウェア、サンプリングに依存するとし、[TensorRT-LLMのドキュメント](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)は、GPUに余裕がある、通常は小さなバッチサイズのときに効果が最も顕著になるとしています。[LM Studioのドキュメント](h
+- 報告された速度向上はモデル・ハードウェア・構成に左右される
+- <strong>公表されている速度向上は、それぞれ1組のモデル、1台のマシン、1つのテストに基づくため大きく異なり、一般的な倍率を示すものはありません。</strong>表には、各出典の報告内容と実行環境を示します。ELYZAの行は、日本企業のエンジニアリングブログによるものです。
+- [Leviathanら](https://arxiv.org/abs/2211.17192)
+- T5-XXL＋T5-small、バッチ1、TPU-v4 1基
+- [Chenら](https://arxiv.org/abs/2302.01318)
+- Chinchilla 70B、分散環境（ハード名は要旨になし）
+- [EAGLE（プレプリント）](https://arxiv.org/abs/2401.15077)
+- LLaMA2-Chat 70B（ハード名は要旨になし）
+- [Medusa（プレプリント）](https://arxiv.org/abs/2401.10774)
+- Medusa-1/2ヘッド（ハード名は要旨になし）
+- Medusa-1は2.2倍超、Medusa-2は2.3〜3.6倍
+- [Lookahead decoding](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup（リポジトリ）](https://github.com/apoorvumang/prompt-lookup-decoding)
+- Mistral-7B-Instruct、A100 40GB 1枚、貪欲
+- [ELYZAのブログ](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- vLLM、L4×8、Llama 3.2 1Bドラフト、日本語100問
+- 18.90→32.25トークン/秒（4トークン、1.7倍）
+- **論文とプレプリント：**最初の5行は著者自身の実験で、各論文のarXivページから読み取りました（Leviathanらは本文から）。要旨にハードウェア名がない場合は表にその旨を記しました。正確な構成は論文本文で確認してください。
+- **ELYZA：**このブログ記事は、日本語の質問応答100問という自社ベンチマークで、Llama 3.2 1Bのドラフト（ELYZAがFP8に量子化）を使ったvLLM v0.8.2を同時実行数1でテストしています。ドラフトトークンを4個より多くすると4個の場合より遅くなり（8個で25.79、10個で24.13トークン/秒。ベースラインの18.90トークン/秒は上回っています）、GPT-4oによる評価スコアはほとんど変わりませんでした（投機なしで約4.06、投機ありで約4.00）。記事のテスト項目にはターゲットモデル名の記載がありません。
+- EAGLE・Medusa・Lookahead・MTPはドラフトの出どころが異なる
+- <strong>新しい方式の多くは、ドラフトと検証のループを保ったまま、ドラフトを作る主体を変えています。</strong>いずれもエンジン側の対応が必要で、専用に学習したモデルを要するものもあります。
+- **ドラフトモデル：**元の論文と同じ、独立した小型モデルです。llama.cppではこの方式を draft-simple と呼びます。
+- **[EAGLE](https://arxiv.org/abs/2401.15077)とEAGLE-3：**ターゲットモデルの隠れ状態を読む小さなドラフトヘッドで、特定のターゲットモデル向けに学習されます。llama.cppは draft-eagle3、vLLMとTensorRT-LLMはEAGLEに対応しています。
+- **[Medusa](https://arxiv.org/abs/2401.10774)：**独立したドラフトモデルの代わりに、ターゲットモデル自体へデコードヘッドを追加します。論文によればMedusa-2には専用の学習手順が必要です。TensorRT-LLMのページはMedusaをVicunaモデルのみで記載しています。
+- **[Lookahead decoding](https://arxiv.org/abs/2402.02057)：**要旨によれば補助モデルもデータストアも不要で、TensorRT-LLMのページに記載があります。
+- **MTP（マルチトークン予測）：**メインモデルに組み込まれた予測ヘッドを使います。llama.cppは draft-mtp に対応し、[Ollama v0.32.6のリリースノート](https://github.com/ollama/ollama/releases/tag/v0.32.6)（2026年8月4日）は、MLXエンジンがApple GPU上のQwen3.5でモデルのMTPヘッドを自動的に使うと記しています。
+- **Prompt Lookupとn-gram：**モデルを使いません。下のドラフトなしの投機のセクションで扱います。
+- <strong>llama.cpp、LM Studio、vLLM、MLX-LM、TensorRT-LLMは投機的デコーディングを文書化しており、Ollamaは1つの設定を文書化しており、リリースノートには一部モデルのドラフターへの言及があります。</strong>以下の内容は各プロジェクトのドキュメント、リリースノート、ソースコードによるもので、PromptQuorumによるテストではありません。
+- -md と --spec-type draft-simple
+- --speculative-config（JSON）
+- Draft-Target-Model、EAGLEなど
+- **llama.cpp：**[投機的デコーディングのドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)は、--spec-type（既定none）で方式を選びます。独立したドラフトモデル用の draft-simple、draft-eagle3、draft-mtp、複数の ngram 系があります。ドラフトモデルは --spec-draft-model（-md）で指定します。[サーバーのREADME](https://github.com/ggml-org/llama.cpp/blob/mas
+- **llama.cppの語彙チェック：**[ソースコード](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)は、ドラフトモデルを受け入れる前に、語彙の種類、特殊トークン、語彙サイズ（小さな差は許容）、初期のトークンIDから先のトークンテキストを比較します。
+- **Ollama：**[Modelfileのドキュメント](https://docs.ollama.com/modelfile)には draft_num_predict があり、ドラフトモデルが使える場合の1ステップあたりの最大ドラフトトークン数です（独立したドラフトモデルでは既定4、0でドラフトを無効化）。リリースノートには一部モデル向けのドラフターへの言及があります。[v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)（2026年10月18日）は、llama-serverがより多くのドラフトモデルでドラフトの種類を
+- **LM Studio：**[ドキュメント](https://lmstudio.ai/docs/app/advanced/speculative-decoding)は、Power Userモード以上と、メインモデルと同じ語彙を持つドラフトモデルを求めています。7Bのメインモデルには最大1B、14Bには3B、32Bには7Bのドラフトを提案し、3Bのメインモデルにはドラフトのサイズを挙げていません。[変更履歴](https://lmstudio.ai/changelog)の2026年10月29日のエントリに「Speculative decoding for MLX models」とあります。
+- **vLLM：**[機能ページ](https://docs.vllm.ai/en/latest/features/speculative_decoding/)はEAGLE、MTP、ドラフトモデル、n-gram、suffix decodingを挙げ、--speculative-config で設定します（例：vllm serve <target-model> --speculative-config \'{"method": "draft_model", "model": "<draft-model>", "num_speculative_tokens": 5}\'）。--speculative
+- **MLX-LM：**mlx_lm.generate は --draft-model と --num-draft-tokens を受け付けます（[ソース](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)では既定3）。[v2サーバーのメモ](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)には、投機的デコーディングは未対応と記されています。
+- **TensorRT-LLM：**[ドキュメントページ](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)は、Draft-Target-Model、NGram、Medusa、ReDrafter、EAGLE、Lookaheadを扱っています。ページの最終更新表示は2025年で、リリースバージョンの記載はないため、お使いのバージョンと照らして確認してください。
+- ドラフトモデルにはターゲットモデルの語彙が必要です。[LM Studioのドキュメント](https://lmstudio.ai/docs/app/advanced/speculative-decoding)はドラフトがメインモデルと同じ語彙を持つ必要があるとしており、llama.cppの[ソースコード](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)は、ドラフトを受け入れる前に語彙の種類、特殊トークン、トークンのテキストを比較します。そのため、異なるファミリーの組み合わせはこの確認で弾かれるこ
+- 上の表のツールは、投機的デコーディングをネイティブにサポートしています。セットアップでは通常、起動時にターゲットモデルとドラフトモデルの両方を指定するだけでよく、プロンプトの書き方を変える必要はありません。
+- LM Studioでは、チャットのサイドバーから設定します。Power User モード以上に切り替え、メインモデルを読み込み、「Speculative Decoding」でドラフトモデルを選びます。[LM Studioのドキュメント](https://lmstudio.ai/docs/app/advanced/speculative-decoding)によると、ドラフトはメインモデルと同じ語彙を持つ必要があります。llama.cppでは、ターゲットモデルと並べて -md オプションでドラフトモデルを指定し、--spec-type で方式を指定します（例：llama-server -m tar
+- これらの方式は2つ目のモデルが不要ですが、出力が過去のテキストを繰り返す場合にしか効果がありません。文書の編集、コードのリファクタリング、コンテキストからの引用、フレーズを引き写す要約などが該当します。llama.cppは複数の n-gram 方式に対応しており、ngram-mod を軽量（約16MB）と説明しており、ドラフトモデルも設定されている場合はドラフトなしの方式が優先されます。
+- [prompt lookup decodingのリポジトリ](https://github.com/apoorvumang/prompt-lookup-decoding)は、入力に基づくタスクで2倍から4倍という数値を主な主張として掲げています。実測値は、要約とコンテキストQAで約2.4倍です（A100 40GB 1枚、Mistral-7B-Instruct、貪欲デコード、作者自身が実行）。サンプリングは未検証としています。vLLMでは、同じ考え方を ngram 方式（prompt_lookup_min と prompt_lookup_max）として提供しています。
+- そうならないよう設計されています。ターゲットモデルがすべてのトークンを検証し、元の論文は出力分布が変わらないと報告しています。ただし数値上のわずかな差は生じえます。vLLMのドキュメントは出力が実行ごとやバッチサイズごとに異なりうると記し、llama.cppのドキュメントは完全一致が必要な場合に貪欲サンプリングを使うよう勧めています。
+- はい — ドラフトモデルとターゲットモデルを同時にロードする必要があるため、ターゲットモデル単体を実行する場合よりVRAM使用量は増えます。このオーバーヘッドを管理しやすくするため、ドラフトモデルは意図的に小さいものが選ばれます。n-gram 投機のようなドラフトなしの方式では、2つ目のモデルは不要です。
+- いいえ — LM Studioのドキュメントはドラフトがメインモデルと同じ語彙を持つ必要があるとしており、llama.cppのソースコードはドラフトを受け入れる前に両者の語彙が一致するか確認します。実際には、ターゲットと同じモデルファミリーの小型モデルを使うのが一般的です。
+- 速度向上の度合いは、ドラフトモデルの提案がどれくらいの頻度で採用されるかに大きく依存し、コンテンツの種類によって変わります。コードや構造化出力のような予測しやすいテキストは、自由な創作テキストより速度向上が大きくなります。固定の倍率はありません。元の論文はT5のモデルペア（翻訳、温度0）でバッチサイズ1、TPU-v4上で3.4倍を報告し、ELYZAはL4 GPU 8枚のvLLMで約1.7倍を報告しています。実際の利得は自分のワークロードでテストして確認してください。
+- 決まった基準値はなく、公式ドキュメントにも記載はありません。コミュニティのガイドによって挙げる数値は異なり、実際の値はハードウェア、ドラフトのサイズ、コンテンツの種類によって変わります。ご自身のワークロードで測定してください。llama.cppは受け入れ率の統計を表示し、そのドキュメントには生成297トークン中171トークンが受け入れられた例（0.57576）が載っています。これは形式を示す例であり、ベンチマークではありません。
+- Ollamaは投機的デコーディングに対応していますか？
+- 一部のモデルでは対応していますが、ドキュメントに記載されている設定は1つだけです。Modelfileのドキュメントには draft_num_predict があり（独立したドラフトモデルでは既定4、0でドラフトを無効化）、リリースノートには一部モデル向けのドラフターへの言及があります。v0.40.7（2026年10月18日）はllama-serverがより多くのドラフトモデルでドラフトの種類を自動判別すると記し、v0.32.6（2026年8月4日）はMLXエンジンがApple GPU上のQwen3.5でMTPヘッドを使うと記しています。一般的な要望「Enable speculative dec
+- EAGLE、Medusa、lookahead decodingとは何ですか？
+- ドラフトトークンを作る別の方法です。EAGLEはターゲットモデル向けに学習した小さなドラフトヘッドを追加し、Medusaはターゲットモデルにデコードヘッドを追加し、lookahead decodingは補助モデルを必要としません。各論文は、それぞれ自分の構成での速度向上を報告しています（上の表を参照）。対応状況はツールで異なり、llama.cppはEAGLE-3とMTP、vLLMはEAGLEとMTP、TensorRT-LLMはEAGLE、Medusa（Vicunaモデルのみ）、lookaheadを記載しています。
+- 負荷の高いサーバーで投機的デコーディングの効果が小さくなるのはなぜですか？
+- この手法は、メモリ律速のデコード中にある演算の余裕を利用します。vLLMのドキュメントはリクエスト率が中程度から低い場合を対象とし、TensorRT-LLMのページはGPUに余裕がある、通常は小さなバッチサイズのときに効果が最も顕著になるとしています。多数のリクエストをまとめて処理すると余裕が減るため、効果も小さくなると考えられます。
+- llama.cppで --draft-max フラグが使えなくなったのはなぜですか？
+- llama.cppのサーバーREADMEでは、--draft、--draft-n、--draft-max は --spec-draft-n-max（既定3）に、--draft-min は --spec-draft-n-min に置き換えられたと記されています。方式そのものは --spec-type で選びます。古いビルド向けのガイドには、旧名称が残っている場合があります。
+- [llama.cpp speculative decoding documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [llama.cpp speculative.cpp source](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)
+- [Ollama Modelfile documentation](https://docs.ollama.com/modelfile)
+- [Ollama release v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)
+- [Ollama release v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6)
+- [Ollama issue 5800](https://github.com/ollama/ollama/issues/5800)
+- [Ollama issue 20348](https://github.com/ollama/ollama/issues/20348)
+- [LM Studio speculative decoding documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding)
+- [LM Studio changelog](https://lmstudio.ai/changelog)
+- [vLLM speculative decoding documentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/)
+- [MLX-LM generate.py](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)
+- [MLX-LM SERVER_V2.md](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)
+- [TensorRT-LLM speculative decoding documentation](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)
+- [Leviathan et al. paper, arXiv 2211.17192](https://arxiv.org/abs/2211.17192)
+- [Chen et al. paper, arXiv 2302.01318](https://arxiv.org/abs/2302.01318)
+- [EAGLE paper](https://arxiv.org/abs/2401.15077)
+- [Medusa paper](https://arxiv.org/abs/2401.10774)
+- [Lookahead decoding paper](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup decoding repository](https://github.com/apoorvumang/prompt-lookup-decoding)
+- [ELYZAのエンジニアリングブログ](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- [Samsung SDS Research blog on DSDE](https://www.samsungsds.com/en/research-blog/llm-tail-latency-speculative-decoding-dsde.html)
+- 推测解码详解 2026 | Prompt Bites
+- 推测解码详解：草稿模型如何加速本地LLM、已发表加速比的测试条件，以及llama.cpp、Ollama、vLLM和LM Studio的支持情况。
+- <strong>推测解码通过让一个小而快的草稿模型一次性提出多个候选词元，再由更大的目标模型在一次并行计算中统一验证，而不是逐个词元顺序生成，从而加速推理。</strong>当草稿模型的猜测被采纳时，生成速度会提升，目标模型仍会检查每个词元。
+- EAGLE、Medusa、Lookahead 与 MTP
+- 输出被设计为与目标模型一致：原始论文报告输出分布不变，但硬件数值运算仍可能造成细微差异。
+- 该方法被设计为不改变目标模型的输出；原始论文报告输出分布相同
+- 草稿模型需要目标模型的词表：LM Studio 文档要求共享词表，llama.cpp 的源代码会检查两者是否一致
+- 已报告的加速比都注明了具体的模型、机器和配置，因此不存在通用倍数，详见来源表格
+- 设置和参数名因工具而异且已有变化，例如 llama.cpp 用 --spec-draft-n-max 取代了 --draft-max
+- 加速依赖闲置的算力：当硬件受内存带宽限制时（例如单用户解码），一次并行验证多个词元的开销只比生成一个词元略高。[vLLM 文档](https://docs.vllm.ai/en/latest/features/speculative_decoding/)将该方法定位于请求速率中到低、受内存限制的工作负载。目标模型始终拥有最终决定权，草稿模型的错误猜测只会浪费生成它所花的很短时间，绝不会被采纳进最终输出。
+- [原始论文](https://arxiv.org/abs/2211.17192)指出该方案不改变输出分布。在实际中，vLLM 文档称其标准拒绝采样器在硬件数值精度范围内理论上无损，并说明输出可能因运行或批大小不同而有差异；llama.cpp 文档建议在需要输出完全一致时使用贪心采样。
+- 接受率，即目标模型保留的草稿词元所占的比例，决定了生成能加快多少。接受率高，意味着目标模型每进行一次开销较大的计算就能产出多个词元；接受率低，则大部分草稿工作被丢弃，加速效果会缩小甚至消失。
+- 同一模型系列的草稿模型与目标模型共享训练数据和分词方式，通常接受率更高。草稿模型的大小过大或过小都不行：太小则猜测不准，太大则速度太慢，会抵消收益。[LM Studio 文档](https://lmstudio.ai/docs/app/advanced/speculative-decoding)建议：7B 级主模型搭配最大 1B 的草稿模型，14B 级搭配最大 3B，32B 级搭配最大 7B；未给出 3B 级主模型对应的草稿大小。llama.cpp 会输出接受率统计，因此可以用自己的提示词测量实际接受率。
+- 草稿模型每步提出多少个词元同样重要。llama.cpp 的 --spec-draft-n-max 默认值为 3；在下文列出的日本 ELYZA 测试中，草稿词元超过 4 个时 vLLM 的速度低于 4 个时的结果（8 个时 25.79 词元/秒，仍高于 18.90 词元/秒的基线）。韩国 IT 服务公司 Samsung SDS Research 在其[关于 DSDE 论文的博客](https://www.samsungsds.com/en/research-blog/llm-tail-latency-speculative-decoding-dsde.html)中指出，固定长度存在局限：代码生成
+- 在生成代码、结构化数据或其他可预测文本时使用推测解码，此时草稿模型的猜测采纳率高，加速效果最明显。当生成速度而非提示处理速度是瓶颈时也适合使用，因为推测解码加速的是逐词元生成这一步骤，而不是提示处理。
+- 在繁忙的服务器上，收益会变小。[vLLM 文档](https://docs.vllm.ai/en/latest/features/speculative_decoding/)指出收益取决于模型系列、流量、硬件和采样方式，[TensorRT-LLM 文档](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)指出在 GPU 未被充分利用时（通常是小批大小）收益最为明显。[LM Studio 文档](https://lmstudio.ai/docs/app/advanced/speculative-dec
+- <strong>已发表的加速比差异很大，因为每个数字都来自一组模型、一台机器和一次测试，没有一个是通用倍数。</strong>下表列出各来源报告的结果及其运行环境。ELYZA 一行来自一家日本公司的工程博客。
+- [Leviathan 等](https://arxiv.org/abs/2211.17192)
+- T5-XXL + T5-small，批大小 1，单个 TPU-v4
+- 温度 0 时 3.4 倍，温度 1 时 2.6 倍（翻译）
+- [Chen 等](https://arxiv.org/abs/2302.01318)
+- Chinchilla 70B，分布式（摘要未写硬件）
+- [EAGLE（预印本）](https://arxiv.org/abs/2401.15077)
+- [Medusa（预印本）](https://arxiv.org/abs/2401.10774)
+- Medusa-1 超过 2.2 倍，Medusa-2 为 2.3–3.6 倍
+- [Lookahead decoding](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup（仓库）](https://github.com/apoorvumang/prompt-lookup-decoding)
+- Mistral-7B-Instruct，单张 A100 40GB，贪心
+- [ELYZA 博客](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- vLLM，8 张 L4，Llama 3.2 1B 草稿，100 道日语题
+- 18.90 到 32.25 词元/秒（4 个草稿词元，1.7 倍）
+- **论文与预印本：**前五行是作者自己的实验，取自各论文的 arXiv 页面（Leviathan 等取自全文）。摘要未写明硬件的地方，表中已注明；确切配置请阅读论文全文。
+- **ELYZA：**该博客文章在自有的 100 道日语问答基准上，以并发数 1 测试了使用 Llama 3.2 1B 草稿模型（由 ELYZA 量化为 FP8）的 vLLM v0.8.2。草稿词元超过 4 个时速度低于 4 个时的结果（8 个时 25.79、10 个时 24.13 词元/秒，仍高于 18.90 词元/秒的基线），GPT-4o 评分几乎没有变化（未使用推测约 4.06，使用推测约 4.00）。文章的测试部分没有写明目标模型。
+- EAGLE、Medusa、Lookahead 与 MTP 改变了草稿的来源
+- <strong>较新的方法大多保留“草稿加验证”的循环，只是改变由谁来产生草稿。</strong>它们都需要推理引擎支持，有些还需要为此专门训练的模型。
+- **草稿模型：**如原始论文那样，使用独立的小模型。llama.cpp 将这种方法称为 draft-simple。
+- **[EAGLE](https://arxiv.org/abs/2401.15077) 与 EAGLE-3：**一个读取目标模型隐藏状态的小型草稿头，针对特定目标模型训练。llama.cpp 列出 draft-eagle3，vLLM 和 TensorRT-LLM 支持 EAGLE。
+- **[Medusa](https://arxiv.org/abs/2401.10774)：**在目标模型自身上添加额外的解码头，而不使用独立草稿模型；据论文，Medusa-2 需要特殊的训练方案。TensorRT-LLM 页面仅记录了面向 Vicuna 模型的 Medusa。
+- **[Lookahead decoding](https://arxiv.org/abs/2402.02057)：**据其摘要，不需要辅助模型或数据存储；TensorRT-LLM 页面有记载。
+- **MTP（多词元预测）：**使用主模型内置的预测头。llama.cpp 列出 draft-mtp；[Ollama v0.32.6 发布说明](https://github.com/ollama/ollama/releases/tag/v0.32.6)（2026年8月4日）称其 MLX 引擎会在 Apple GPU 上为 Qwen3.5 自动使用该模型的 MTP 头。
+- **Prompt Lookup 与 n-gram：**完全不用模型，见下文无草稿模型的推测一节。
+- <strong>llama.cpp、LM Studio、vLLM、MLX-LM 和 TensorRT-LLM 都有推测解码的文档；Ollama 只记录了一项设置，其发布说明提到了部分模型的草稿器。</strong>以下细节来自各项目自己的文档、发布说明或源代码，并非 PromptQuorum 的测试结果。
+- -md 配合 --spec-type draft-simple
+- --speculative-config（JSON）
+- Draft-Target-Model、EAGLE 等
+- **llama.cpp：**[推测解码文档](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)通过 --spec-type（默认 none）选择方法，包括用于独立草稿模型的 draft-simple、draft-eagle3、draft-mtp 和多种 ngram 类型。草稿模型通过 --spec-draft-model（-md）指定。在[服务器 README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.m
+- **llama.cpp 的词表检查：**[源代码](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)在接受草稿模型之前，会比较词表类型、特殊词元、词表大小（允许小幅差异）以及从靠前的词元 ID 起的词元文本。
+- **Ollama：**[Modelfile 文档](https://docs.ollama.com/modelfile)列出 draft_num_predict，即有草稿模型可用时每步的最大草稿词元数（独立草稿模型默认 4；设为 0 则禁用草稿）。发布说明提到了部分模型的草稿器：[v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)（2026年10月18日）称 llama-server 现在能为更多草稿模型自动推断草稿类型。通用请求[“Enable speculative decoding”](https://githu
+- **LM Studio：**[文档](https://lmstudio.ai/docs/app/advanced/speculative-decoding)要求 Power User 模式或更高，以及与主模型共享词表的草稿模型。它建议 7B 主模型搭配最大 1B 的草稿，14B 搭配 3B，32B 搭配 7B，未给出 3B 主模型对应的草稿大小。[更新日志](https://lmstudio.ai/changelog)在 2026年10月29日的条目中列有“Speculative decoding for MLX models”。
+- **vLLM：**[功能页面](https://docs.vllm.ai/en/latest/features/speculative_decoding/)列出 EAGLE、MTP、草稿模型、n-gram 和后缀解码，并通过 --speculative-config 设置，例如 vllm serve <target-model> --speculative-config \'{"method": "draft_model", "model": "<draft-model>", "num_speculative_tokens": 5}\'。使用 --speculative-model 的旧指南与
+- **MLX-LM：**mlx_lm.generate 接受 --draft-model 和 --num-draft-tokens（[源代码](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)中默认为 3）。[v2 服务器说明](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)将推测解码列为尚不支持。
+- **TensorRT-LLM：**[文档页面](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)涵盖 Draft-Target-Model、NGram、Medusa、ReDrafter、EAGLE 和 Lookahead。该页面标注的最后更新年份为 2025 年，且未写明发布版本，请对照你安装的版本核实。
+- 草稿模型需要目标模型的词表。根据 [LM Studio 文档](https://lmstudio.ai/docs/app/advanced/speculative-decoding)，草稿模型必须与主模型共享词表；llama.cpp 的[源代码](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)会在接受草稿模型之前比较词表类型、特殊词元和词元文本，因此不同系列的组合通常过不了这一检查。最常见的配置是使用与目标模型同系列的更小模型（例如，用同系列的1B级模型为13B级目标模型担任草稿模型）。
+- 上表中的工具原生支持推测解码 —— 配置通常只需在启动时同时指定目标模型和草稿模型，无需改变提示词的写法。
+- 在 LM Studio 中，该功能位于聊天侧边栏：切换到 Power User 模式或更高，加载主模型，然后在“Speculative Decoding”下选择草稿模型。根据 [LM Studio 文档](https://lmstudio.ai/docs/app/advanced/speculative-decoding)，草稿模型必须与主模型共享词表。在 llama.cpp 中，用 -md 选项在目标模型旁指定草稿模型，并用 --spec-type 指定方法，例如 llama-server -m target.gguf -md draft.gguf --spec-type draft-sim
+- 有些方法完全不需要草稿模型。Prompt Lookup 和 n-gram 推测会在已有的提示词和已生成文本中查找重复模式，并提出上次跟在该模式之后的词元；目标模型随后像使用草稿模型时一样进行验证。
+- 这些方法不需要第二个模型，但只有在输出会重复前文时才有收益，例如编辑文档、重构代码、引用上下文内容，或使用原文措辞的摘要。llama.cpp 支持多种 n-gram 变体；llama.cpp 将 ngram-mod 描述为轻量级（约 16 MB）；如果同时配置了草稿模型，无草稿方法优先。
+- [prompt lookup decoding 仓库](https://github.com/apoorvumang/prompt-lookup-decoding)将输入相关任务上 2 到 4 倍的加速作为核心主张；其实测数据是在摘要和基于上下文的问答上约 2.4 倍（单张 A100 40GB、Mistral-7B-Instruct、贪心解码，由其作者自行运行），并注明采样未经测试。vLLM 以 ngram 方法（prompt_lookup_min 和 prompt_lookup_max）提供同样的思路。
+- 该方法被设计为不会：目标模型会检查每个词元，原始论文报告输出分布不变。细微的数值差异仍可能出现，因为 vLLM 文档说明输出可能因运行或批大小不同而有差异，llama.cpp 文档建议在需要完全一致时使用贪心采样。
+- 需要 —— 你需要同时加载草稿模型和目标模型，因此总显存占用高于单独运行目标模型。草稿模型之所以选得小，正是为了让这部分额外开销保持可控。n-gram 推测这类无草稿方法不需要第二个模型。
+- 不可以 —— 根据 LM Studio 文档，草稿模型必须与主模型共享词表，llama.cpp 的源代码会在接受草稿模型之前检查两者词表是否一致。实际操作中，通常使用与目标模型同一系列的小型模型。
+- 加速幅度很大程度上取决于草稿模型的猜测被采纳的频率，而这又因内容类型而异 —— 可预测的文本（代码、结构化输出）比开放式创意文本获得的加速更明显。没有固定统一的倍数：原始论文报告某个 T5 模型组合（翻译、温度 0）在批大小 1、单个 TPU-v4 上为 3.4 倍，ELYZA 报告在 8 张 L4 GPU 上使用 vLLM 约为 1.7 倍。请在自己的实际工作负载上测试以了解真实收益。
+- 没有权威的阈值，官方文档也没有给出。各社区指南给出的数值不一，实际数值取决于硬件、草稿模型大小和内容类型。请用自己的工作负载测量——llama.cpp 会输出接受率统计，其文档给出的示例行为生成 297 个词元中接受 171 个（0.57576），这只是展示格式，并非基准测试。
+- 部分模型支持，但其文档只记录了一项设置。Modelfile 文档列出 draft_num_predict（独立草稿模型默认 4，设为 0 则禁用草稿），发布说明提到了部分模型的草稿器：v0.40.7（2026年10月18日）称 llama-server 能为更多草稿模型自动推断草稿类型，v0.32.6（2026年8月4日）称 MLX 引擎在 Apple GPU 上为 Qwen3.5 使用 MTP 头。通用请求“Enable speculative decoding”（issue 5800，2024年7月19日提出）仍未关闭，issue 20348（2026年12月10日提出）要求为 Model
+- EAGLE、Medusa 和 lookahead decoding 是什么？
+- 它们是产生草稿词元的其他方式。EAGLE 增加一个为目标模型训练的小型草稿头，Medusa 在目标模型上增加额外的解码头，lookahead decoding 不需要辅助模型。各篇论文报告的是各自配置下的加速比（见上表）。各工具的支持情况不同：llama.cpp 列出 EAGLE-3 和 MTP，vLLM 列出 EAGLE 和 MTP，TensorRT-LLM 记载 EAGLE、Medusa（仅限 Vicuna 模型）和 lookahead。
+- 该方法依赖受内存限制的解码过程中闲置的算力。vLLM 文档将其定位于请求速率中到低的场景，TensorRT-LLM 页面指出在 GPU 未被充分利用时（通常是小批大小）收益最明显。当大量请求被合并处理时，闲置算力减少，收益预计也会缩小。
+- 为什么 llama.cpp 中的 --draft-max 参数不再起作用？
+- llama.cpp 服务器 README 列出 --draft、--draft-n 和 --draft-max 已被 --spec-draft-n-max（默认 3）取代，--draft-min 已被 --spec-draft-n-min 取代。方法本身通过 --spec-type 选择。针对旧版本编写的指南可能仍显示旧名称。
+- [llama.cpp speculative decoding documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [llama.cpp speculative.cpp source](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)
+- [Ollama Modelfile documentation](https://docs.ollama.com/modelfile)
+- [Ollama release v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)
+- [Ollama release v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6)
+- [Ollama issue 5800](https://github.com/ollama/ollama/issues/5800)
+- [Ollama issue 20348](https://github.com/ollama/ollama/issues/20348)
+- [LM Studio speculative decoding documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding)
+- [LM Studio changelog](https://lmstudio.ai/changelog)
+- [vLLM speculative decoding documentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/)
+- [MLX-LM generate.py](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)
+- [MLX-LM SERVER_V2.md](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)
+- [TensorRT-LLM speculative decoding documentation](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)
+- [Leviathan et al. paper, arXiv 2211.17192](https://arxiv.org/abs/2211.17192)
+- [Chen et al. paper, arXiv 2302.01318](https://arxiv.org/abs/2302.01318)
+- [EAGLE paper](https://arxiv.org/abs/2401.15077)
+- [Medusa paper](https://arxiv.org/abs/2401.10774)
+- [Lookahead decoding paper](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup decoding repository](https://github.com/apoorvumang/prompt-lookup-decoding)
+- [ELYZA 工程博客（日语）](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- [Samsung SDS Research blog on DSDE](https://www.samsungsds.com/en/research-blog/llm-tail-latency-speculative-decoding-dsde.html)
+- Decodificación especulativa explicada 2026 | Prompt Bites
+- Decodificación especulativa explicada: cómo un borrador acelera los LLM locales, qué miden las mejoras publicadas y su soporte en llama.cpp, Ollama y vLLM.
+- <strong>La decodificación especulativa acelera la inferencia: un modelo borrador pequeño propone varios tokens a la vez y un modelo objetivo más grande los verifica en un único paso paralelo, en vez de generar cada token por separado.</strong> Las propuestas aceptadas aceleran la generación y el obj
+- Aceleraciones publicadas y sus configuraciones
+- EAGLE, Medusa, Lookahead y MTP
+- Soporte en cada herramienta
+- Especulación sin borrador (Prompt Lookup)
+- La salida está diseñada para coincidir con la del modelo objetivo: el artículo original informa de una distribución de salida sin cambios, aunque la numérica del hardware puede causar pequeñas diferencias.
+- El método está diseñado para dejar sin cambios la salida del modelo objetivo; el artículo original informa de una distribución de salida idéntica
+- El modelo borrador necesita el vocabulario del modelo objetivo: la documentación de LM Studio exige un vocabulario compartido y el código fuente de llama.cpp comprueba que ambos coincidan
+- Las aceleraciones publicadas indican cada una un modelo, una máquina y una configuración, así que no existe un multiplicador general; consulta la tabla de fuentes
+- Los ajustes y los nombres de las opciones varían según la herramienta y han cambiado, por ejemplo llama.cpp sustituyó --draft-max por --spec-draft-n-max
+- La mejora depende de que sobre capacidad de cálculo: cuando el hardware está limitado por el ancho de banda de memoria, como en la decodificación para un solo usuario, verificar varios tokens en un paso cuesta poco más que producir uno. La [documentación de vLLM](https://docs.vllm.ai/en/latest/featu
+- El [artículo original](https://arxiv.org/abs/2211.17192) afirma que el esquema deja sin cambios la distribución de salida. En la práctica, la documentación de vLLM califica su muestreador de rechazo estándar de teóricamente sin pérdidas hasta la precisión numérica del hardware y señala que las salid
+- Los borradores de la misma familia de modelos suelen lograr una mayor aceptación porque comparten datos de entrenamiento y tokenización con el modelo objetivo. El tamaño importa en ambos sentidos: un borrador demasiado pequeño adivina mal, y uno demasiado grande es tan lento que anula la ganancia. L
+- El número de tokens que propone el borrador en cada paso también importa. --spec-draft-n-max vale 3 por defecto en llama.cpp, y en la prueba de ELYZA que aparece más abajo, vLLM fue más lento con más de 4 tokens de borrador que con 4 (25,79 tokens/s con 8, aún por encima de la referencia de 18,90 to
+- Usa la decodificación especulativa al generar código, datos estructurados u otro texto predecible, donde las propuestas del modelo borrador se aceptan con alta frecuencia y la mejora de velocidad es mayor. Úsala cuando ya estés limitado por la velocidad de generación y no por el procesamiento del pr
+- Espera ganancias menores en un servidor ocupado. La [documentación de vLLM](https://docs.vllm.ai/en/latest/features/speculative_decoding/) indica que las ganancias dependen de la familia de modelos, el tráfico, el hardware y el muestreo, y la [documentación de TensorRT-LLM](https://nvidia.github.io/
+- Las aceleraciones publicadas dependen del modelo, el hardware y la configuración
+- <strong>Las aceleraciones publicadas varían mucho porque cada cifra procede de un par de modelos, una máquina y una prueba; ninguna es un multiplicador general.</strong> La tabla indica qué informa cada fuente y en qué se ejecutó. La fila de ELYZA procede del blog de ingeniería de una empresa japone
+- [Leviathan et al.](https://arxiv.org/abs/2211.17192)
+- T5-XXL + T5-small, lote 1, una TPU-v4
+- 3,4x con temp. 0, 2,6x con temp. 1 (traducción)
+- [Chen et al.](https://arxiv.org/abs/2302.01318)
+- Chinchilla 70B, distribuido (hardware no en el resumen)
+- [EAGLE (preprint)](https://arxiv.org/abs/2401.15077)
+- LLaMA2-Chat 70B (hardware no en el resumen)
+- [Medusa (preprint)](https://arxiv.org/abs/2401.10774)
+- Cabezas Medusa-1 y Medusa-2 (hardware no en el resumen)
+- más de 2,2x (Medusa-1), 2,3-3,6x (Medusa-2)
+- [Lookahead decoding](https://arxiv.org/abs/2402.02057)
+- MT-Bench; código en varias GPU
+- hasta 1,8x; hasta 4x con varias GPU
+- [Prompt lookup (repo)](https://github.com/apoorvumang/prompt-lookup-decoding)
+- Mistral-7B-Instruct, una A100 40GB, voraz
+- unas 2,4x en resumen/QA (medido por el autor)
+- [Blog de ELYZA](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- vLLM, 8x L4, borrador Llama 3.2 1B, 100 tareas JA
+- de 18,90 a 32,25 tokens/s con 4 tokens (1,7x)
+- **Artículos y preprints:** las cinco primeras filas son los experimentos propios de los autores, leídos en la página arXiv de cada artículo (en el caso de Leviathan et al., en el texto completo). Cuando el resumen no nombra hardware, la tabla lo indica; la configuración exacta está en el artículo co
+- **ELYZA:** la entrada del blog probó vLLM v0.8.2 con un borrador Llama 3.2 1B (cuantizado a FP8 por ELYZA) en su propio benchmark de 100 tareas de preguntas y respuestas en japonés, con concurrencia 1. Con más de 4 tokens de borrador fue más lento que con 4 (25,79 tokens/s con 8 y 24,13 con 10, aún 
+- EAGLE, Medusa, Lookahead y MTP cambian de dónde viene el borrador
+- <strong>La mayoría de los métodos nuevos mantienen el bucle de borrador y verificación y cambian quién produce el borrador.</strong> Cada uno necesita soporte del motor, y algunos requieren un modelo entrenado para ello.
+- **Modelo borrador:** un modelo pequeño aparte, como en los artículos originales. llama.cpp llama a este método draft-simple.
+- **[EAGLE](https://arxiv.org/abs/2401.15077) y EAGLE-3:** una pequeña cabeza de borrador que lee los estados ocultos del modelo objetivo y se entrena para un modelo objetivo concreto. llama.cpp lista draft-eagle3, vLLM lista EAGLE y TensorRT-LLM documenta EAGLE.
+- **[Medusa](https://arxiv.org/abs/2401.10774):** cabezas de decodificación adicionales en el propio modelo objetivo en lugar de un modelo borrador aparte; según el artículo, Medusa-2 necesita una receta de entrenamiento especial. La página de TensorRT-LLM documenta Medusa solo para modelos Vicuna.
+- **[Lookahead decoding](https://arxiv.org/abs/2402.02057):** según su resumen, no necesita modelo auxiliar ni almacén de datos; la página de TensorRT-LLM lo documenta.
+- **MTP (predicción de varios tokens):** usa cabezas de predicción integradas en el modelo principal. llama.cpp lista draft-mtp, y las [notas de la versión v0.32.6 de Ollama](https://github.com/ollama/ollama/releases/tag/v0.32.6) (4 de agosto de 2026) indican que su motor MLX usa automáticamente la ca
+- **Prompt lookup y n-gram:** ningún modelo; se tratan en la sección de especulación sin borrador más abajo.
+- Cada herramienta documenta la decodificación especulativa a su manera
+- <strong>llama.cpp, LM Studio, vLLM, MLX-LM y TensorRT-LLM documentan la decodificación especulativa; Ollama documenta un ajuste, y sus notas de versión mencionan borradores para algunos modelos.</strong> Los detalles siguientes proceden de la documentación, las notas de versión o el código fuente de
+- -md con --spec-type draft-simple
+- --spec-draft-n-max (por defecto 3)
+- Algunos modelos (notas de versión)
+- draft_num_predict (por defecto 4)
+- Modelo borrador en la barra lateral
+- Modo Power User o superior
+- --speculative-config (JSON)
+- --num-draft-tokens (por defecto 3)
+- Draft-Target-Model, EAGLE y otros
+- Los lotes pequeños ayudan más
+- **llama.cpp:** la [documentación de decodificación especulativa](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) elige el método con --spec-type (por defecto none), con draft-simple para un modelo borrador aparte, draft-eagle3, draft-mtp y varios tipos ngram. El modelo borrado
+- **Comprobación de vocabulario en llama.cpp:** el [código fuente](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp) compara el tipo de vocabulario, los tokens especiales, el tamaño del vocabulario (se tolera una diferencia pequeña) y el texto de los tokens a partir de un ID de
+- **Ollama:** la [documentación del Modelfile](https://docs.ollama.com/modelfile) lista draft_num_predict, el número máximo de tokens de borrador por paso cuando hay un modelo borrador disponible (4 por defecto para modelos borrador independientes; 0 desactiva el borrador). Las notas de versión mencio
+- **LM Studio:** la [documentación](https://lmstudio.ai/docs/app/advanced/speculative-decoding) pide el modo Power User o superior y un modelo borrador que comparta el vocabulario del modelo principal. Sugiere un borrador de hasta 1B para un modelo principal de 7B, 3B para 14B y 7B para 32B, y no indi
+- **vLLM:** la [página de la función](https://docs.vllm.ai/en/latest/features/speculative_decoding/) lista EAGLE, MTP, modelo borrador, n-gram y suffix decoding y los configura con --speculative-config, por ejemplo vllm serve <target-model> --speculative-config \'{"method": "draft_model", "model": "<d
+- **MLX-LM:** mlx_lm.generate acepta --draft-model y --num-draft-tokens (3 por defecto en el [código fuente](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)). Las [notas del servidor v2](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md) indican que la decodificació
+- **TensorRT-LLM:** la [página de documentación](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html) cubre Draft-Target-Model, NGram, Medusa, ReDrafter, EAGLE y Lookahead. La página muestra una fecha de última actualización de 2025 y no nombra ninguna versión, así que compruébala
+- El modelo borrador necesita el vocabulario del modelo objetivo. Según la [documentación de LM Studio](https://lmstudio.ai/docs/app/advanced/speculative-decoding), debe compartir el vocabulario del modelo principal, y el [código fuente](https://github.com/ggml-org/llama.cpp/blob/master/common/specula
+- Las herramientas de la tabla anterior admiten la decodificación especulativa de forma nativa: la configuración normalmente solo requiere indicar tanto el modelo objetivo como el modelo borrador al iniciar, sin cambios en cómo escribes tus prompts.
+- En LM Studio, la función está en la barra lateral del chat: cambia al modo Power User o superior, carga el modelo principal y elige un modelo borrador en «Speculative Decoding». Según la [documentación de LM Studio](https://lmstudio.ai/docs/app/advanced/speculative-decoding), debe compartir el vocab
+- Estos métodos no requieren un segundo modelo, pero solo compensan cuando la salida repite texto anterior: editar un documento, refactorizar código, citar el contexto o resumir reutilizando frases. llama.cpp admite varias variantes n-gram, describe ngram-mod como ligero (unos 16 MB) y da prioridad a 
+- El [repositorio de prompt lookup decoding](https://github.com/apoorvumang/prompt-lookup-decoding) presenta 2x a 4x en tareas cuya salida se apoya en la entrada como afirmación principal; la cifra medida es de aproximadamente 2,4x en resumen y preguntas y respuestas sobre contexto (una A100 40GB, Mis
+- Está diseñada para que no: el modelo objetivo verifica cada token y el artículo original informa de una distribución de salida sin cambios. Aun así pueden aparecer pequeñas diferencias numéricas, ya que la documentación de vLLM señala que las salidas pueden diferir entre ejecuciones o tamaños de lot
+- Sí: necesitas cargar tanto el modelo borrador como el modelo objetivo simultáneamente, por lo que el uso total de VRAM es mayor que ejecutar solo el modelo objetivo. El modelo borrador se elige deliberadamente pequeño para mantener manejable esta sobrecarga. Los métodos sin borrador, como la especul
+- No: según la documentación de LM Studio, el borrador debe compartir el vocabulario del modelo principal, y el código fuente de llama.cpp comprueba que ambos vocabularios coincidan antes de aceptar un borrador. En la práctica, esto suele significar usar un modelo más pequeño de la misma familia que e
+- La mejora depende en gran medida de la frecuencia con la que se aceptan las propuestas del modelo borrador, que varía según el tipo de contenido: el texto predecible (código, salida estructurada) obtiene una mejora mayor que el texto creativo abierto. No hay un multiplicador fijo: el artículo origin
+- No hay un umbral oficial; la documentación oficial no cita ninguno. Las guías de la comunidad citan cifras distintas, y el valor real depende del hardware, del tamaño del borrador y del tipo de contenido. Mide con tu propia carga de trabajo: llama.cpp muestra estadísticas de aceptación, y su documen
+- ¿Ollama admite la decodificación especulativa?
+- Para algunos modelos, pero su documentación describe un solo ajuste. La documentación del Modelfile lista draft_num_predict (4 por defecto para modelos borrador independientes, 0 desactiva el borrador), y las notas de versión mencionan borradores para modelos concretos: la v0.40.7 (18 de octubre de 
+- ¿Qué son EAGLE, Medusa y lookahead decoding?
+- Son otras formas de producir los tokens de borrador. EAGLE añade una pequeña cabeza de borrador entrenada para un modelo objetivo, Medusa añade cabezas de decodificación extra al modelo objetivo y lookahead decoding no necesita modelo auxiliar. Cada artículo informa de sus propias aceleraciones en s
+- ¿Por qué la decodificación especulativa ayuda menos en un servidor ocupado?
+- El método se apoya en la capacidad de cálculo sobrante durante una decodificación limitada por memoria. La documentación de vLLM lo orienta a tasas de peticiones medias o bajas, y la página de TensorRT-LLM dice que los beneficios son más marcados cuando la GPU está infrautilizada, normalmente con lo
+- ¿Por qué la opción --draft-max ya no funciona en llama.cpp?
+- El README del servidor de llama.cpp indica que --draft, --draft-n y --draft-max se sustituyen por --spec-draft-n-max (3 por defecto) y --draft-min por --spec-draft-n-min. El método se elige con --spec-type. Las guías escritas para compilaciones antiguas pueden seguir mostrando los nombres anteriores
+- [llama.cpp speculative decoding documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [llama.cpp speculative.cpp source](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)
+- [Ollama Modelfile documentation](https://docs.ollama.com/modelfile)
+- [Ollama release v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)
+- [Ollama release v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6)
+- [Ollama issue 5800](https://github.com/ollama/ollama/issues/5800)
+- [Ollama issue 20348](https://github.com/ollama/ollama/issues/20348)
+- [LM Studio speculative decoding documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding)
+- [LM Studio changelog](https://lmstudio.ai/changelog)
+- [vLLM speculative decoding documentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/)
+- [MLX-LM generate.py](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)
+- [MLX-LM SERVER_V2.md](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)
+- [TensorRT-LLM speculative decoding documentation](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)
+- [Leviathan et al. paper, arXiv 2211.17192](https://arxiv.org/abs/2211.17192)
+- [Chen et al. paper, arXiv 2302.01318](https://arxiv.org/abs/2302.01318)
+- [EAGLE paper](https://arxiv.org/abs/2401.15077)
+- [Medusa paper](https://arxiv.org/abs/2401.10774)
+- [Lookahead decoding paper](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup decoding repository](https://github.com/apoorvumang/prompt-lookup-decoding)
+- [Blog de ingeniería de ELYZA (japonés)](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- [Samsung SDS Research blog on DSDE](https://www.samsungsds.com/en/research-blog/llm-tail-latency-speculative-decoding-dsde.html)
+- Decodificação especulativa explicada 2026 | Prompt Bites
+- Decodificação especulativa explicada: como um rascunho acelera LLMs locais, o que as acelerações publicadas medem e o suporte no llama.cpp, Ollama e vLLM.
+- <strong>A decodificação especulativa acelera a inferência: um modelo rascunho pequeno propõe vários tokens de uma vez e um modelo alvo maior os verifica em uma única passagem paralela, em vez de gerar token por token.</strong> As propostas aceitas aceleram a geração, e o modelo alvo verifica cada to
+- Acelerações relatadas e suas configurações
+- EAGLE, Medusa, Lookahead e MTP
+- Suporte em cada ferramenta
+- Especulação sem rascunho (Prompt Lookup)
+- A saída foi projetada para corresponder à do modelo alvo: o artigo original relata uma distribuição de saída inalterada, embora a numérica do hardware ainda possa causar pequenas diferenças.
+- O método foi projetado para deixar a saída do modelo alvo inalterada; o artigo original relata uma distribuição de saída idêntica
+- O modelo rascunho precisa do vocabulário do modelo alvo: a documentação do LM Studio exige um vocabulário compartilhado e o código-fonte do llama.cpp verifica se os dois coincidem
+- As acelerações relatadas indicam cada uma um modelo, uma máquina e uma configuração, então não existe um multiplicador geral; veja a tabela de fontes
+- Ajustes e nomes de opções variam conforme a ferramenta e mudaram com o tempo, por exemplo o llama.cpp substituiu --draft-max por --spec-draft-n-max
+- O ganho depende de capacidade de cálculo ociosa: quando o hardware é limitado pela largura de banda da memória, como na decodificação para um único usuário, verificar vários tokens em uma passagem custa pouco mais do que produzir um. A [documentação do vLLM](https://docs.vllm.ai/en/latest/features/s
+- O [artigo original](https://arxiv.org/abs/2211.17192) afirma que o esquema deixa a distribuição de saída inalterada. Na prática, a documentação do vLLM chama seu amostrador de rejeição padrão de teoricamente sem perdas até a precisão numérica do hardware e observa que as saídas podem variar entre ex
+- Rascunhos da mesma família de modelos costumam ter maior aceitação porque compartilham dados de treinamento e tokenização com o modelo alvo. O tamanho importa nos dois sentidos: um rascunho pequeno demais adivinha mal, e um grande demais é lento o bastante para anular o ganho. A [documentação do LM 
+- O número de tokens que o rascunho propõe por etapa também importa. O --spec-draft-n-max do llama.cpp vale 3 por padrão e, no teste da ELYZA listado mais abaixo, o vLLM ficou mais lento com mais de 4 tokens de rascunho do que com 4 (25,79 tokens/s com 8, ainda acima da referência de 18,90 tokens/s). 
+- Use decodificação especulativa ao gerar código, dados estruturados ou outro texto previsível, onde os chutes do modelo rascunho são aceitos com alta frequência e o ganho de velocidade é maior. Use-a quando você já estiver limitado pela velocidade de geração, e não pelo processamento do prompt, já qu
+- Espere ganhos menores em um servidor ocupado. A [documentação do vLLM](https://docs.vllm.ai/en/latest/features/speculative_decoding/) diz que os ganhos dependem da família do modelo, do tráfego, do hardware e da amostragem, e a [documentação do TensorRT-LLM](https://nvidia.github.io/TensorRT-LLM/adv
+- As acelerações relatadas dependem do modelo, do hardware e da configuração
+- <strong>As acelerações publicadas variam muito porque cada número vem de um par de modelos, uma máquina e um teste; nenhum é um multiplicador geral.</strong> A tabela mostra o que cada fonte relata e em que rodou. A linha da ELYZA vem do blog de engenharia de uma empresa japonesa.
+- [Leviathan et al.](https://arxiv.org/abs/2211.17192)
+- T5-XXL + T5-small, lote 1, uma TPU-v4
+- 3,4x com temp. 0, 2,6x com temp. 1 (tradução)
+- [Chen et al.](https://arxiv.org/abs/2302.01318)
+- Chinchilla 70B, distribuído (hardware fora do resumo)
+- [EAGLE (preprint)](https://arxiv.org/abs/2401.15077)
+- LLaMA2-Chat 70B (hardware fora do resumo)
+- [Medusa (preprint)](https://arxiv.org/abs/2401.10774)
+- Cabeças Medusa-1 e Medusa-2 (hardware fora do resumo)
+- mais de 2,2x (Medusa-1), 2,3-3,6x (Medusa-2)
+- [Lookahead decoding](https://arxiv.org/abs/2402.02057)
+- MT-Bench; código em várias GPUs
+- até 1,8x; até 4x com várias GPUs
+- [Prompt lookup (repo)](https://github.com/apoorvumang/prompt-lookup-decoding)
+- Mistral-7B-Instruct, uma A100 40GB, guloso
+- cerca de 2,4x em resumo/QA (medido pelo autor)
+- [Blog da ELYZA](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- vLLM, 8x L4, rascunho Llama 3.2 1B, 100 tarefas JA
+- de 18,90 a 32,25 tokens/s com 4 tokens (1,7x)
+- **Artigos e preprints:** as cinco primeiras linhas são os experimentos dos próprios autores, lidos na página arXiv de cada artigo (no caso de Leviathan et al., no texto completo). Quando o resumo não cita hardware, a tabela informa; a configuração exata está no artigo completo.
+- **ELYZA:** o post do blog testou o vLLM v0.8.2 com um rascunho Llama 3.2 1B (quantizado em FP8 pela ELYZA) em seu próprio benchmark de 100 tarefas de perguntas e respostas em japonês, com concorrência 1. Com mais de 4 tokens de rascunho ficou mais lento do que com 4 (25,79 tokens/s com 8 e 24,13 com
+- EAGLE, Medusa, Lookahead e MTP mudam de onde vem o rascunho
+- <strong>A maioria dos métodos mais novos mantém o ciclo de rascunho e verificação e muda quem produz o rascunho.</strong> Cada um precisa de suporte do motor, e alguns exigem um modelo treinado para isso.
+- **Modelo rascunho:** um modelo pequeno separado, como nos artigos originais. O llama.cpp chama esse método de draft-simple.
+- **[EAGLE](https://arxiv.org/abs/2401.15077) e EAGLE-3:** uma pequena cabeça de rascunho que lê os estados ocultos do modelo alvo e é treinada para um modelo alvo específico. O llama.cpp lista draft-eagle3, o vLLM lista EAGLE e o TensorRT-LLM documenta EAGLE.
+- **[Medusa](https://arxiv.org/abs/2401.10774):** cabeças de decodificação extras no próprio modelo alvo, em vez de um modelo rascunho separado; segundo o artigo, o Medusa-2 exige uma receita de treinamento especial. A página do TensorRT-LLM documenta o Medusa só para modelos Vicuna.
+- **[Lookahead decoding](https://arxiv.org/abs/2402.02057):** segundo o resumo, não precisa de modelo auxiliar nem de armazenamento de dados; a página do TensorRT-LLM o documenta.
+- **MTP (previsão de vários tokens):** usa cabeças de previsão embutidas no modelo principal. O llama.cpp lista draft-mtp, e as [notas de versão v0.32.6 do Ollama](https://github.com/ollama/ollama/releases/tag/v0.32.6) (4 de agosto de 2026) dizem que seu motor MLX usa automaticamente a cabeça MTP do m
+- **Prompt lookup e n-gram:** nenhum modelo; tratados na seção de especulação sem rascunho mais abaixo.
+- Cada ferramenta documenta a decodificação especulativa de um jeito
+- <strong>llama.cpp, LM Studio, vLLM, MLX-LM e TensorRT-LLM documentam a decodificação especulativa; o Ollama documenta um ajuste, e as notas de versão citam rascunhos para alguns modelos.</strong> Os detalhes abaixo vêm da documentação, das notas de versão ou do código-fonte de cada projeto, não de t
+- -md com --spec-type draft-simple
+- --spec-draft-n-max (padrão 3)
+- Alguns modelos (notas de versão)
+- draft_num_predict (padrão 4)
+- Modelo rascunho na barra lateral
+- Modo Power User ou superior
+- --speculative-config (JSON)
+- --num-draft-tokens (padrão 3)
+- Draft-Target-Model, EAGLE e outros
+- Lotes pequenos ajudam mais
+- **llama.cpp:** a [documentação de decodificação especulativa](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) escolhe o método com --spec-type (padrão none), incluindo draft-simple para um modelo rascunho separado, draft-eagle3, draft-mtp e vários tipos ngram. O modelo rascunh
+- **Verificação de vocabulário no llama.cpp:** o [código-fonte](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp) compara o tipo de vocabulário, os tokens especiais, o tamanho do vocabulário (tolera uma diferença pequena) e o texto dos tokens a partir de um ID de token inicial 
+- **Ollama:** a [documentação do Modelfile](https://docs.ollama.com/modelfile) lista draft_num_predict, o número máximo de tokens de rascunho por etapa quando há um modelo rascunho disponível (4 por padrão para modelos rascunho separados; 0 desativa o rascunho). As notas de versão citam rascunhos para
+- **LM Studio:** a [documentação](https://lmstudio.ai/docs/app/advanced/speculative-decoding) pede o modo Power User ou superior e um modelo rascunho que compartilhe o vocabulário do modelo principal. Ela sugere um rascunho de até 1B para um modelo principal de 7B, 3B para 14B e 7B para 32B, e não ind
+- **vLLM:** a [página do recurso](https://docs.vllm.ai/en/latest/features/speculative_decoding/) lista EAGLE, MTP, modelo rascunho, n-gram e suffix decoding e os configura com --speculative-config, por exemplo vllm serve <target-model> --speculative-config \'{"method": "draft_model", "model": "<draft-
+- **MLX-LM:** o mlx_lm.generate aceita --draft-model e --num-draft-tokens (padrão 3 no [código-fonte](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)). As [notas do servidor v2](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md) listam a decodificação especulativa c
+- **TensorRT-LLM:** a [página de documentação](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html) cobre Draft-Target-Model, NGram, Medusa, ReDrafter, EAGLE e Lookahead. A página mostra uma data de última atualização de 2025 e não cita versão, então confira com a versão que você 
+- O modelo rascunho precisa do vocabulário do modelo alvo. Segundo a [documentação do LM Studio](https://lmstudio.ai/docs/app/advanced/speculative-decoding), ele precisa compartilhar o vocabulário do modelo principal, e o [código-fonte](https://github.com/ggml-org/llama.cpp/blob/master/common/speculat
+- As ferramentas da tabela acima suportam decodificação especulativa nativamente — a configuração normalmente exige apenas especificar o modelo alvo e o modelo rascunho na inicialização, sem mudanças em como você escreve os prompts.
+- No LM Studio, o recurso fica na barra lateral do chat: mude para o modo Power User ou superior, carregue o modelo principal e escolha um modelo rascunho em “Speculative Decoding”. Segundo a [documentação do LM Studio](https://lmstudio.ai/docs/app/advanced/speculative-decoding), ele precisa compartil
+- Esses métodos não exigem um segundo modelo, mas só compensam quando a saída repete texto anterior — editar um documento, refatorar código, citar o contexto ou resumir reaproveitando trechos. O llama.cpp oferece suporte a várias variantes n-gram, descreve o ngram-mod como leve (cerca de 16 MB) e dá p
+- O [repositório do prompt lookup decoding](https://github.com/apoorvumang/prompt-lookup-decoding) apresenta 2x a 4x em tarefas cuja saída se apoia na entrada como afirmação principal; o valor medido é de cerca de 2,4x em resumo e perguntas e respostas sobre contexto (uma A100 40GB, Mistral-7B-Instruc
+- Ela foi projetada para não reduzir: o modelo alvo verifica cada token e o artigo original relata uma distribuição de saída inalterada. Ainda podem surgir pequenas diferenças numéricas, pois a documentação do vLLM observa que as saídas podem variar entre execuções ou tamanhos de lote, e a do llama.cp
+- Sim — você precisa carregar o modelo rascunho e o modelo alvo simultaneamente, então o uso total de VRAM é maior do que rodar só o modelo alvo. O modelo rascunho é escolhido pequeno de propósito para manter essa sobrecarga administrável. Métodos sem rascunho, como a especulação n-gram, não precisam 
+- Não — segundo a documentação do LM Studio, o rascunho precisa compartilhar o vocabulário do modelo principal, e o código-fonte do llama.cpp verifica se os dois vocabulários coincidem antes de aceitar um rascunho. Na prática, isso geralmente significa usar um modelo menor da mesma família do modelo a
+- O ganho depende muito da frequência com que os chutes do modelo rascunho são aceitos, o que varia conforme o tipo de conteúdo — texto previsível (código, saída estruturada) tem um ganho maior do que texto criativo aberto. Não existe um multiplicador fixo: o artigo original relata 3,4x para um par de
+- Não existe um limite oficial; a documentação oficial não cita nenhum. Os guias da comunidade citam números diferentes, e o valor real depende do hardware, do tamanho do rascunho e do tipo de conteúdo. Meça com a sua própria carga de trabalho — o llama.cpp exibe estatísticas de aceitação, e sua docum
+- O Ollama suporta decodificação especulativa?
+- Em alguns modelos, mas a documentação descreve só um ajuste. A documentação do Modelfile lista draft_num_predict (4 por padrão para modelos rascunho separados, 0 desativa o rascunho), e as notas de versão citam rascunhos para modelos específicos: a v0.40.7 (18 de outubro de 2026) diz que o llama-ser
+- O que são EAGLE, Medusa e lookahead decoding?
+- São outras formas de produzir os tokens de rascunho. O EAGLE adiciona uma pequena cabeça de rascunho treinada para um modelo alvo, o Medusa adiciona cabeças de decodificação extras ao modelo alvo e o lookahead decoding não precisa de modelo auxiliar. Cada artigo relata suas próprias acelerações na p
+- Por que a decodificação especulativa ajuda menos em um servidor ocupado?
+- O método se apoia em capacidade de cálculo ociosa durante a decodificação limitada por memória. A documentação do vLLM o direciona a taxas de requisição médias a baixas, e a página do TensorRT-LLM diz que os benefícios são mais marcantes quando a GPU está subutilizada, normalmente com lotes pequenos
+- Por que a opção --draft-max não funciona mais no llama.cpp?
+- O README do servidor do llama.cpp lista --draft, --draft-n e --draft-max como substituídos por --spec-draft-n-max (padrão 3) e --draft-min por --spec-draft-n-min. O método em si é escolhido com --spec-type. Guias escritos para builds antigos podem ainda mostrar os nomes antigos.
+- [llama.cpp speculative decoding documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [llama.cpp speculative.cpp source](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)
+- [Ollama Modelfile documentation](https://docs.ollama.com/modelfile)
+- [Ollama release v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)
+- [Ollama release v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6)
+- [Ollama issue 5800](https://github.com/ollama/ollama/issues/5800)
+- [Ollama issue 20348](https://github.com/ollama/ollama/issues/20348)
+- [LM Studio speculative decoding documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding)
+- [LM Studio changelog](https://lmstudio.ai/changelog)
+- [vLLM speculative decoding documentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/)
+- [MLX-LM generate.py](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)
+- [MLX-LM SERVER_V2.md](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)
+- [TensorRT-LLM speculative decoding documentation](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)
+- [Leviathan et al. paper, arXiv 2211.17192](https://arxiv.org/abs/2211.17192)
+- [Chen et al. paper, arXiv 2302.01318](https://arxiv.org/abs/2302.01318)
+- [EAGLE paper](https://arxiv.org/abs/2401.15077)
+- [Medusa paper](https://arxiv.org/abs/2401.10774)
+- [Lookahead decoding paper](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup decoding repository](https://github.com/apoorvumang/prompt-lookup-decoding)
+- [Blog de engenharia da ELYZA (japonês)](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- [Samsung SDS Research blog on DSDE](https://www.samsungsds.com/en/research-blog/llm-tail-latency-speculative-decoding-dsde.html)
+- شرح فك التشفير التخميني 2026 | Prompt Bites
+- شرح فك التشفير التخميني: كيف يسرّع نموذج المسودة النماذج المحلية، وما الذي تقيسه التسريعات المنشورة، ومدى دعم llama.cpp وOllama وvLLM له.
+- <strong>يسرّع فك التشفير التخميني عملية الاستدلال: يقترح نموذج مسودة (draft model) صغير وسريع عدة رموز (tokens) دفعة واحدة، ثم يتحقق منها نموذج هدف (target model) أكبر في تمريرة واحدة متوازية بدلًا من توليد كل رمز على حدة.</strong> تسرّع التخمينات المقبولة التوليد، ويواصل نموذج الهدف التحقق من كل رم
+- التسريعات المُبلَّغ عنها وإعداداتها
+- EAGLE وMedusa وLookahead وMTP
+- التخمين بلا مسودة (Prompt Lookup)
+- صُمّمت الطريقة لتبقى مخرجاتها مطابقة لمخرجات نموذج الهدف: تُبلّغ الورقة الأصلية عن توزيع إخراج لم يتغيّر، مع أن العمليات الرقمية في العتاد قد تُحدث فروقًا طفيفة.
+- صُمّمت الطريقة لتترك إخراج نموذج الهدف دون تغيير؛ وتُبلّغ الورقة الأصلية عن توزيع إخراج مطابق
+- يحتاج نموذج المسودة إلى مفردات نموذج الهدف: تشترط وثائق LM Studio مفردات مشتركة، ويتحقق الكود المصدري لـ llama.cpp من تطابقهما
+- تذكر التسريعات المُبلَّغ عنها نموذجًا وجهازًا وإعدادًا محددًا لكل منها، لذا لا يوجد معامل عام؛ راجع جدول المصادر
+- تختلف الإعدادات وأسماء الخيارات من أداة إلى أخرى وقد تغيّرت بمرور الوقت، فمثلًا استبدل llama.cpp الخيار --draft-max بـ --spec-draft-n-max
+- يعتمد المكسب على قدرة حسابية فائضة: حين يكون العتاد مقيّدًا بعرض نطاق الذاكرة، كما في فك التشفير لمستخدم واحد، فإن التحقق من عدة رموز في تمريرة واحدة يكلّف أكثر بقليل من إنتاج رمز واحد. تصف [وثائق vLLM](https://docs.vllm.ai/en/latest/features/speculative_decoding/) الطريقة بأنها موجهة لأعباء العمل ا
+- تنص [الورقة الأصلية](https://arxiv.org/abs/2211.17192) على أن الطريقة تترك توزيع الإخراج دون تغيير. وعمليًا، تصف وثائق vLLM أداة أخذ العينات الرافضة القياسية فيها بأنها نظريًا بلا فقد حتى حدود الدقة الرقمية للعتاد، وتشير إلى أن المخرجات قد تختلف بين التشغيلات أو أحجام الدفعات؛ وتنصح وثائق llama.cpp 
+- تحقق المسودات من نفس عائلة النماذج معدل قبول أعلى عادةً لأنها تشترك مع نموذج الهدف في بيانات التدريب والتجزئة إلى رموز. وللحجم تأثير في الاتجاهين: المسودة الصغيرة جدًا تخمّن بشكل سيئ، والكبيرة جدًا بطيئة بما يكفي لإلغاء المكسب. تقترح [وثائق LM Studio](https://lmstudio.ai/docs/app/advanced/speculativ
+- يهم أيضًا عدد الرموز التي تقترحها المسودة في كل خطوة. القيمة الافتراضية لـ --spec-draft-n-max في llama.cpp هي 3، وفي اختبار ELYZA المذكور أدناه كان vLLM أبطأ عند أكثر من 4 رموز مسودة مما كان عند 4 (25.79 رمزًا/ث عند 8 رموز، وهو ما زال فوق خط الأساس البالغ 18.90 رمزًا/ث). وتذكر Samsung SDS Research، 
+- استخدم فك التشفير التخميني عند توليد الأكواد البرمجية أو البيانات المهيكلة أو أي نص آخر قابل للتنبؤ، حيث تُقبل تخمينات نموذج المسودة بمعدل مرتفع وتكون الزيادة في السرعة أكبر ما يمكن. استخدمه عندما تكون سرعة التوليد هي القيد الفعلي وليس سرعة معالجة الطلب (prompt)، لأن فك التشفير التخميني يسرّع خطوة ا
+- توقّع مكاسب أقل على خادم مزدحم. تذكر [وثائق vLLM](https://docs.vllm.ai/en/latest/features/speculative_decoding/) أن المكاسب تعتمد على عائلة النموذج وحركة الطلبات والعتاد وطريقة أخذ العينات، وتذكر [وثائق TensorRT-LLM](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html) أن الفوائ
+- التسريعات المُبلَّغ عنها تعتمد على النموذج والعتاد والإعداد
+- <strong>تختلف التسريعات المنشورة كثيرًا لأن كل رقم يأتي من زوج نماذج وجهاز واحد واختبار واحد؛ ولا يمثل أي منها معاملًا عامًا.</strong> يعرض الجدول ما تبلّغ عنه كل جهة وما شغّلته عليه. صف ELYZA مأخوذ من مدونة هندسية لشركة يابانية.
+- [Leviathan وآخرون](https://arxiv.org/abs/2211.17192)
+- T5-XXL مع T5-small، دفعة 1، وحدة TPU-v4
+- 3.4x عند حرارة 0، و2.6x عند حرارة 1 (ترجمة)
+- [Chen وآخرون](https://arxiv.org/abs/2302.01318)
+- Chinchilla 70B، موزّع (العتاد غير مذكور بالملخص)
+- [EAGLE (نسخة أولية)](https://arxiv.org/abs/2401.15077)
+- LLaMA2-Chat 70B (العتاد غير مذكور بالملخص)
+- تسريع زمن الاستجابة 2.7-3.5x
+- [Medusa (نسخة أولية)](https://arxiv.org/abs/2401.10774)
+- رؤوس Medusa-1 وMedusa-2 (العتاد غير مذكور)
+- أكثر من 2.2x (Medusa-1)، و2.3-3.6x (Medusa-2)
+- [Lookahead decoding](https://arxiv.org/abs/2402.02057)
+- MT-Bench؛ إكمال الكود على عدة GPU
+- حتى 1.8x؛ وحتى 4x مع عدة GPU
+- [Prompt lookup (المستودع)](https://github.com/apoorvumang/prompt-lookup-decoding)
+- Mistral-7B-Instruct، A100 40GB، جشع
+- نحو 2.4x في التلخيص/الأسئلة (قاسه المؤلف)
+- [مدونة ELYZA](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- vLLM، 8x L4، مسودة Llama 3.2 1B، 100 مهمة
+- من 18.90 إلى 32.25 رمزًا/ث بـ 4 رموز (1.7x)
+- **الأوراق والنسخ الأولية:** الصفوف الخمسة الأولى هي تجارب المؤلفين أنفسهم، قُرئت من صفحة arXiv لكل ورقة (ومن النص الكامل في حالة Leviathan وآخرين). حيث لا يذكر الملخص العتاد يشير الجدول إلى ذلك؛ والإعداد الدقيق في الورقة الكاملة.
+- **ELYZA:** اختبرت تدوينة المدونة vLLM v0.8.2 مع مسودة Llama 3.2 1B (كمّمتها ELYZA إلى FP8) على اختبارها الخاص من 100 مهمة أسئلة وأجوبة باليابانية بتزامن 1. كان الأداء أبطأ مع أكثر من 4 رموز مسودة مما كان عند 4 (25.79 رمزًا/ث عند 8 و24.13 عند 10، وهو ما زال فوق خط الأساس البالغ 18.90 رمزًا/ث)، ولم تت
+- EAGLE وMedusa وLookahead وMTP تغيّر مصدر المسودة
+- <strong>تحتفظ معظم الطرق الأحدث بحلقة المسودة والتحقق وتغيّر الجهة التي تنتج المسودة.</strong> تحتاج كل منها إلى دعم من المحرك، وبعضها يحتاج إلى نموذج مدرَّب لهذا الغرض.
+- **نموذج المسودة:** نموذج صغير منفصل كما في الأوراق الأصلية. يسمي llama.cpp هذه الطريقة draft-simple.
+- **[EAGLE](https://arxiv.org/abs/2401.15077) وEAGLE-3:** رأس مسودة صغير يقرأ الحالات المخفية لنموذج الهدف ويُدرَّب لنموذج هدف محدد. يدرج llama.cpp الخيار draft-eagle3، ويدرج vLLM وTensorRT-LLM دعم EAGLE.
+- **[Medusa](https://arxiv.org/abs/2401.10774):** رؤوس فك تشفير إضافية تُضاف إلى نموذج الهدف نفسه بدل نموذج مسودة منفصل؛ ووفق الورقة يحتاج Medusa-2 إلى وصفة تدريب خاصة. وتوثّق صفحة TensorRT-LLM هذه الطريقة لنماذج Vicuna فقط.
+- **[Lookahead decoding](https://arxiv.org/abs/2402.02057):** لا يحتاج وفق ملخصه إلى نموذج مساعد أو مخزن بيانات؛ وتوثّقه صفحة TensorRT-LLM.
+- **MTP (التنبؤ بعدة رموز):** يستخدم رؤوس تنبؤ مدمجة في النموذج الرئيسي. يدرج llama.cpp الخيار draft-mtp، وتذكر [ملاحظات إصدار Ollama v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6) (4 أغسطس 2026) أن محرك MLX فيه يستخدم رأس MTP للنموذج تلقائيًا مع Qwen3.5 على وحدات Apple GPU.
+- **Prompt lookup وn-gram:** بلا نموذج على الإطلاق، ويُشرحان في قسم التخمين بلا مسودة أدناه.
+- كل أداة توثّق فك التشفير التخميني بطريقتها
+- <strong>توثّق llama.cpp وLM Studio وvLLM وMLX-LM وTensorRT-LLM فك التشفير التخميني؛ أما Ollama فتوثّق إعدادًا واحدًا، وتذكر ملاحظات إصداراتها مسودات لبعض النماذج.</strong> التفاصيل أدناه مأخوذة من وثائق كل مشروع أو ملاحظات إصداره أو كوده المصدري، وليست من اختبارات أجرتها PromptQuorum.
+- -md مع --spec-type draft-simple
+- --spec-draft-n-max (الافتراضي 3)
+- بعض النماذج (ملاحظات الإصدار)
+- draft_num_predict (الافتراضي 4)
+- نموذج مسودة في الشريط الجانبي
+- --speculative-config (JSON)
+- --num-draft-tokens (الافتراضي 3)
+- Draft-Target-Model وEAGLE وغيرهما
+- **llama.cpp:** تختار [وثائق فك التشفير التخميني](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md) الطريقة عبر --spec-type (الافتراضي none)، ومنها draft-simple لنموذج مسودة منفصل وdraft-eagle3 وdraft-mtp وعدة أنواع ngram. يأتي نموذج المسودة من --spec-draft-model (-md). وفي [READ
+- **فحص المفردات في llama.cpp:** يقارن [الكود المصدري](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp) نوع المفردات والرموز الخاصة وحجم المفردات (يُتسامح مع فارق صغير) ونص الرموز من معرّف رمز مبكر فصاعدًا قبل أن يقبل نموذج مسودة.
+- **Ollama:** تدرج [وثائق Modelfile](https://docs.ollama.com/modelfile) الخيار draft_num_predict، وهو الحد الأقصى لعدد رموز المسودة في الخطوة عند توفر نموذج مسودة (الافتراضي 4 لنماذج المسودة المنفصلة؛ والقيمة 0 تعطّل المسودة). وتذكر ملاحظات الإصدارات مسودات لنماذج بعينها: تذكر [v0.40.7](https://github
+- **LM Studio:** تشترط [الوثائق](https://lmstudio.ai/docs/app/advanced/speculative-decoding) وضع Power User أو أعلى ونموذج مسودة يشترك في المفردات مع النموذج الرئيسي. وتقترح مسودة حتى 1B لنموذج رئيسي من 7B، و3B لنموذج 14B، و7B لنموذج 32B، ولا تذكر حجم مسودة لنموذج رئيسي من 3B. ويدرج [سجل التغييرات](ht
+- **vLLM:** تدرج [صفحة الميزة](https://docs.vllm.ai/en/latest/features/speculative_decoding/) كلًا من EAGLE وMTP ونموذج المسودة وn-gram وsuffix decoding وتضبطها عبر --speculative-config، مثل vllm serve <target-model> --speculative-config \'{"method": "draft_model", "model": "<draft-model>", "num_specu
+- **MLX-LM:** يقبل mlx_lm.generate الخيارين --draft-model و--num-draft-tokens (الافتراضي 3 في [الكود المصدري](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)). وتدرج [ملاحظات الخادم v2](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md) فك التشفير التخميني على أنه غ
+- **TensorRT-LLM:** تغطي [صفحة الوثائق](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html) كلًا من Draft-Target-Model وNGram وMedusa وReDrafter وEAGLE وLookahead. وتحمل الصفحة تاريخ آخر تحديث يعود إلى 2025 ولا تذكر رقم إصدار، فتحقق منها مقابل الإصدار المثبّت لديك.
+- يحتاج نموذج المسودة إلى مفردات نموذج الهدف. وفق [وثائق LM Studio](https://lmstudio.ai/docs/app/advanced/speculative-decoding)، يجب أن يشترك نموذج المسودة في المفردات مع النموذج الرئيسي، ويقارن [الكود المصدري](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp) لـ llama.cpp نوع 
+- تدعم الأدوات الواردة في الجدول أعلاه فك التشفير التخميني بشكل أصلي — ويتطلب الإعداد عادةً تحديد كل من نموذج الهدف ونموذج المسودة عند التشغيل، دون أي تغيير في طريقة صياغة طلباتك (prompts).
+- في LM Studio توجد الميزة في الشريط الجانبي للمحادثة: انتقل إلى وضع Power User أو أعلى، وحمّل النموذج الرئيسي، ثم اختر نموذج مسودة ضمن «Speculative Decoding». وفق [وثائق LM Studio](https://lmstudio.ai/docs/app/advanced/speculative-decoding)، يجب أن يشترك نموذج المسودة في المفردات مع النموذج الرئيسي. 
+- لا تحتاج هذه الطرق إلى نموذج ثانٍ، لكنها لا تفيد إلا عندما يكرر الإخراج نصًا سابقًا — مثل تحرير مستند، أو إعادة هيكلة الكود، أو الاقتباس من السياق، أو التلخيص مع نسخ عبارات. يدعم llama.cpp عدة متغيرات من n-gram، ويصف ngram-mod بأنه خفيف (نحو 16 ميغابايت)، وتكون الأولوية للطرق بلا مسودة إذا كان نموذج
+- يُبلّغ [مستودع prompt lookup decoding](https://github.com/apoorvumang/prompt-lookup-decoding) عن تسريع من 2x إلى 4x في المهام المعتمدة على المُدخل بوصفه ادعاءه الرئيسي؛ أما الرقم المقيس فهو نحو 2.4x في التلخيص والأسئلة المبنية على السياق (وحدة A100 40GB واحدة، Mistral-7B-Instruct، فك تشفير جشع، شغّل
+- صُمّم ليتجنب ذلك: يتحقق نموذج الهدف من كل رمز، وتُبلّغ الورقة الأصلية عن توزيع إخراج لم يتغيّر. ومع ذلك قد تظهر فروق رقمية طفيفة، إذ تشير وثائق vLLM إلى أن المخرجات قد تختلف بين التشغيلات أو أحجام الدفعات، وتنصح وثائق llama.cpp باستخدام أخذ العينات الجشع عند الحاجة إلى تطابق تام.
+- نعم — تحتاج إلى تحميل نموذج المسودة ونموذج الهدف في آن واحد، لذا يكون إجمالي استخدام VRAM أعلى من تشغيل نموذج الهدف بمفرده. يُختار نموذج المسودة ليكون صغيرًا عمدًا لإبقاء هذا العبء الإضافي قابلًا للإدارة. والطرق بلا مسودة، مثل التخمين بطريقة n-gram، لا تحتاج إلى نموذج ثانٍ.
+- لا — تذكر وثائق LM Studio أن نموذج المسودة يجب أن يشترك في المفردات مع النموذج الرئيسي، ويتحقق الكود المصدري لـ llama.cpp من تطابق المفردات قبل قبول مسودة. عمليًا، يعني هذا عادةً استخدام نموذج أصغر من نفس عائلة نموذج الهدف.
+- تعتمد الزيادة في السرعة بشكل كبير على معدل قبول تخمينات نموذج المسودة، والذي يختلف باختلاف نوع المحتوى — إذ يحقق النص القابل للتنبؤ (الأكواد البرمجية، الإخراج المهيكل) زيادة أكبر مقارنة بالنص الإبداعي المفتوح. لا يوجد معامل ثابت: تُبلّغ الورقة الأصلية عن 3.4x لزوج نماذج T5 (ترجمة، حرارة 0) بحجم دفعة
+- لا يوجد حد مرجعي؛ فالوثائق الرسمية لا تذكر أي رقم. تذكر أدلة المجتمع أرقامًا مختلفة، والقيمة الفعلية تعتمد على العتاد وحجم المسودة ونوع المحتوى. قِس على عبء العمل الخاص بك — يعرض llama.cpp إحصاءات القبول، وتعرض وثائقه سطرًا توضيحيًا فيه 171 رمزًا مقبولًا من 297 مولّدًا (0.57576)؛ وهو يوضح الصيغة فقط
+- هل يدعم Ollama فك التشفير التخميني؟
+- لبعض النماذج، لكن وثائقه تصف إعدادًا واحدًا فقط. تدرج وثائق Modelfile الخيار draft_num_predict (الافتراضي 4 لنماذج المسودة المنفصلة، و0 يعطّل المسودة)، وتذكر ملاحظات الإصدارات مسودات لنماذج بعينها: تذكر v0.40.7 (18 أكتوبر 2026) أن llama-server يستنتج نوع المسودة لعدد أكبر من النماذج، وتذكر v0.32.6 (
+- ما هي EAGLE وMedusa وlookahead decoding؟
+- هي طرق أخرى لإنتاج رموز المسودة. تضيف EAGLE رأس مسودة صغيرًا مدرَّبًا لنموذج هدف، وتضيف Medusa رؤوس فك تشفير إضافية إلى نموذج الهدف، ولا يحتاج lookahead decoding إلى نموذج مساعد. تُبلّغ كل ورقة عن تسريعاتها في إعدادها الخاص (انظر الجدول أعلاه). ويختلف الدعم باختلاف الأداة: يدرج llama.cpp الخيارين EA
+- لماذا يفيد فك التشفير التخميني أقل على خادم مزدحم؟
+- تعتمد الطريقة على قدرة حسابية فائضة أثناء فك التشفير المقيّد بالذاكرة. توجّه وثائق vLLM الميزة إلى معدلات الطلبات المتوسطة إلى المنخفضة، وتذكر صفحة TensorRT-LLM أن الفوائد تكون أوضح عندما لا تُستغل وحدة GPU بالكامل، وعادةً مع أحجام الدفعات الصغيرة. وعند تجميع طلبات كثيرة تقل السعة الفائضة، لذا يُتوق
+- لماذا لم يعد الخيار --draft-max يعمل في llama.cpp؟
+- يدرج README خادم llama.cpp الخيارات --draft و--draft-n و--draft-max على أنها مستبدلة بـ --spec-draft-n-max (الافتراضي 3)، والخيار --draft-min مستبدلًا بـ --spec-draft-n-min. وتُختار الطريقة نفسها عبر --spec-type. وقد تعرض الأدلة المكتوبة للإصدارات القديمة الأسماء السابقة.
+- [llama.cpp speculative decoding documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [llama.cpp speculative.cpp source](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)
+- [Ollama Modelfile documentation](https://docs.ollama.com/modelfile)
+- [Ollama release v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)
+- [Ollama release v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6)
+- [Ollama issue 5800](https://github.com/ollama/ollama/issues/5800)
+- [Ollama issue 20348](https://github.com/ollama/ollama/issues/20348)
+- [LM Studio speculative decoding documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding)
+- [LM Studio changelog](https://lmstudio.ai/changelog)
+- [vLLM speculative decoding documentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/)
+- [MLX-LM generate.py](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)
+- [MLX-LM SERVER_V2.md](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)
+- [TensorRT-LLM speculative decoding documentation](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)
+- [Leviathan et al. paper, arXiv 2211.17192](https://arxiv.org/abs/2211.17192)
+- [Chen et al. paper, arXiv 2302.01318](https://arxiv.org/abs/2302.01318)
+- [EAGLE paper](https://arxiv.org/abs/2401.15077)
+- [Medusa paper](https://arxiv.org/abs/2401.10774)
+- [Lookahead decoding paper](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup decoding repository](https://github.com/apoorvumang/prompt-lookup-decoding)
+- [مدونة ELYZA الهندسية (باليابانية)](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- [Samsung SDS Research blog on DSDE](https://www.samsungsds.com/en/research-blog/llm-tail-latency-speculative-decoding-dsde.html)
+- 추측 디코딩 뜻·설명 2026 | Prompt Bites
+- 추측 디코딩(Speculative Decoding) 뜻과 원리, 보고된 속도 향상의 측정 조건, llama.cpp·Ollama·vLLM 지원 현황을 정리했습니다.
+- <strong>추측 디코딩은 작고 빠른 드래프트 모델이 여러 토큰을 한 번에 제안하고, 더 큰 타깃 모델이 이를 순차적으로 하나씩 생성하는 대신 하나의 병렬 패스에서 검증하도록 하여 추론 속도를 높입니다.</strong> 드래프트 모델의 예측이 채택되면 생성 속도가 빨라지며, 타깃 모델이 모든 토큰을 계속 검증합니다.
+- EAGLE·Medusa·Lookahead·MTP
+- 출력은 타깃 모델과 같도록 설계되어 있습니다. 원 논문은 출력 분포가 달라지지 않는다고 보고하지만, 하드웨어의 수치 연산 때문에 미세한 차이는 생길 수 있습니다.
+- 이 방식은 타깃 모델의 출력을 바꾸지 않도록 설계되었으며, 원 논문은 출력 분포가 동일하다고 보고합니다
+- 드래프트 모델에는 타깃 모델의 어휘가 필요합니다. LM Studio 문서는 어휘 공유를 요구하고, llama.cpp 소스 코드는 두 어휘가 일치하는지 확인합니다
+- 보고된 속도 향상은 각각 모델, 기기, 구성이 명시된 수치이므로 일반적인 배율은 없습니다. 출처 표를 참고하십시오
+- 설정과 플래그 이름은 도구마다 다르고 바뀌기도 했습니다. 예를 들어 llama.cpp는 --draft-max를 --spec-draft-n-max로 대체했습니다
+- 속도 향상은 남는 연산 여력에 기대고 있습니다. 단일 사용자 디코딩처럼 하드웨어가 메모리 대역폭에 제한되는 경우, 여러 토큰을 한 번에 검증하는 비용은 토큰 하나를 만드는 비용보다 조금 큰 정도입니다. [vLLM 문서](https://docs.vllm.ai/en/latest/features/speculative_decoding/)는 이 방식을 요청률이 중간에서 낮은 메모리 병목 워크로드를 겨냥한 것으로 설명합니다. 최종 결정권은 타깃 모델에 있으므로, 드래프트의 잘못된 추측은 생성에 든 짧은 시간만 소모할 뿐 출력에 채택되지 않습니
+- [원 논문](https://arxiv.org/abs/2211.17192)은 이 방식이 출력 분포를 바꾸지 않는다고 밝힙니다. 실제로 vLLM 문서는 표준 거부 샘플러를 하드웨어 수치 정밀도 범위 안에서 이론상 손실이 없다고 설명하면서 실행이나 배치 크기에 따라 출력이 달라질 수 있다고 적고, llama.cpp 문서는 출력이 정확히 일치해야 할 때 그리디 샘플링을 쓰라고 안내합니다.
+- 같은 모델 계열의 드래프트는 학습 데이터와 토큰화를 타깃과 공유하므로 대체로 수락률이 높습니다. 크기는 양쪽 모두에서 중요합니다. 너무 작으면 예측이 빗나가고, 너무 크면 느려져서 이득이 상쇄됩니다. [LM Studio 문서](https://lmstudio.ai/docs/app/advanced/speculative-decoding)는 7B급 메인 모델에는 최대 1B, 14B급에는 최대 3B, 32B급에는 최대 7B 드래프트를 짝지을 것을 제안하며, 3B급 메인 모델에 대해서는 드래프트 크기를 제시하지 않습니다. llama.cpp는 
+- 드래프트가 단계마다 제안하는 토큰 수도 중요합니다. llama.cpp의 --spec-draft-n-max 기본값은 3이며, 아래에 나오는 ELYZA 테스트에서는 드래프트 토큰이 4개를 넘으면 vLLM이 4개일 때보다 느려졌습니다(8개에서 25.79 토큰/초로, 기준선 18.90 토큰/초보다는 여전히 빠름). 국내 기업인 삼성SDS의 연구 블로그는 [DSDE 논문 소개 글](https://www.samsungsds.com/kr/research-blog/llm-tail-latency-speculative-decoding-dsde.htm
+- 코드, 구조화된 데이터 등 예측 가능한 텍스트를 생성할 때 추측 디코딩을 사용하십시오. 드래프트 모델의 제안이 높은 비율로 채택되어 속도 향상이 가장 큽니다. 프롬프트 처리 속도가 아니라 생성 속도가 이미 병목인 경우에도 사용하십시오. 추측 디코딩이 가속하는 것은 프롬프트 처리가 아니라 토큰 단위 생성 단계이기 때문입니다.
+- 부하가 큰 서버에서는 효과가 줄어듭니다. [vLLM 문서](https://docs.vllm.ai/en/latest/features/speculative_decoding/)는 효과가 모델 계열, 트래픽, 하드웨어, 샘플링에 따라 달라진다고 하고, [TensorRT-LLM 문서](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)는 GPU에 여유가 있을 때, 보통 작은 배치 크기에서 효과가 가장 뚜렷하다고 합니다. [LM Studio 문서](https://
+- 보고된 속도 향상은 모델, 하드웨어, 구성에 따라 달라집니다
+- <strong>공개된 속도 향상은 각각 하나의 모델 쌍, 하나의 기기, 하나의 테스트에서 나온 수치라서 크게 다르며, 어느 것도 일반적인 배율이 아닙니다.</strong> 표에는 각 출처가 보고한 내용과 실행 환경을 정리했습니다. ELYZA 행은 일본 기업의 엔지니어링 블로그에서 가져왔습니다.
+- [Leviathan 외](https://arxiv.org/abs/2211.17192)
+- T5-XXL + T5-small, 배치 1, TPU-v4 1개
+- 온도 0에서 3.4배, 온도 1에서 2.6배(번역)
+- [Chen 외](https://arxiv.org/abs/2302.01318)
+- Chinchilla 70B, 분산(초록에 하드웨어 없음)
+- [EAGLE(프리프린트)](https://arxiv.org/abs/2401.15077)
+- LLaMA2-Chat 70B(초록에 하드웨어 없음)
+- [Medusa(프리프린트)](https://arxiv.org/abs/2401.10774)
+- Medusa-1/2 헤드(초록에 하드웨어 없음)
+- Medusa-1 2.2배 초과, Medusa-2 2.3~3.6배
+- [Lookahead decoding](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup(저장소)](https://github.com/apoorvumang/prompt-lookup-decoding)
+- Mistral-7B-Instruct, A100 40GB 1장, 그리디
+- [ELYZA 블로그](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- vLLM, L4 8장, Llama 3.2 1B 드래프트, 일본어 100문항
+- 18.90에서 32.25 토큰/초(4토큰, 1.7배)
+- **논문과 프리프린트:** 앞의 다섯 행은 저자가 직접 수행한 실험으로, 각 논문의 arXiv 페이지에서 읽은 내용입니다(Leviathan 외는 본문 기준). 초록에 하드웨어가 없으면 표에 그렇게 적었으니, 정확한 구성은 논문 본문을 확인하십시오.
+- **ELYZA:** 이 블로그 글은 일본어 질의응답 100문항으로 이루어진 자체 벤치마크에서 Llama 3.2 1B 드래프트(ELYZA가 FP8로 양자화)를 쓴 vLLM v0.8.2를 동시 요청 1로 테스트했습니다. 드래프트 토큰이 4개를 넘으면 4개일 때보다 느려졌고(8개에서 25.79, 10개에서 24.13 토큰/초이며 기준선 18.90 토큰/초보다는 빠릅니다), GPT-4o 평가 점수는 거의 달라지지 않았습니다(추측 없이 약 4.06, 추측 사용 시 약 4.00). 글의 테스트 항목에는 타깃 모델이 명시되어 있지 않습니다.
+- EAGLE, Medusa, Lookahead, MTP는 드래프트의 출처를 바꿉니다
+- <strong>최근 방식 대부분은 드래프트와 검증이라는 순환 구조를 유지하고, 드래프트를 만드는 주체를 바꿉니다.</strong> 모두 엔진의 지원이 필요하며, 일부는 이를 위해 따로 학습한 모델이 필요합니다.
+- **드래프트 모델:** 원 논문처럼 별도의 소형 모델을 씁니다. llama.cpp는 이 방식을 draft-simple이라고 부릅니다.
+- **[EAGLE](https://arxiv.org/abs/2401.15077)와 EAGLE-3:** 타깃 모델의 은닉 상태를 읽는 작은 드래프트 헤드이며, 특정 타깃 모델용으로 학습합니다. llama.cpp는 draft-eagle3를, vLLM과 TensorRT-LLM은 EAGLE을 지원 목록에 올려 두었습니다.
+- **[Medusa](https://arxiv.org/abs/2401.10774):** 별도의 드래프트 모델 대신 타깃 모델 자체에 디코딩 헤드를 추가합니다. 논문에 따르면 Medusa-2에는 특별한 학습 방법이 필요합니다. TensorRT-LLM 페이지는 Medusa를 Vicuna 모델에 한해 문서화합니다.
+- **[Lookahead decoding](https://arxiv.org/abs/2402.02057):** 초록에 따르면 보조 모델이나 데이터 저장소가 필요 없으며, TensorRT-LLM 페이지에 문서화되어 있습니다.
+- **MTP(다중 토큰 예측):** 메인 모델에 내장된 예측 헤드를 씁니다. llama.cpp는 draft-mtp를 지원하며, [Ollama v0.32.6 릴리스 노트](https://github.com/ollama/ollama/releases/tag/v0.32.6)(2026년 8월 4일)는 MLX 엔진이 Apple GPU의 Qwen3.5에서 모델의 MTP 헤드를 자동으로 쓴다고 밝힙니다.
+- **Prompt lookup과 n-gram:** 모델이 전혀 필요 없으며, 아래 드래프트 없는 추측 섹션에서 다룹니다.
+- 추측 디코딩은 도구마다 문서화 방식이 다릅니다
+- <strong>llama.cpp, LM Studio, vLLM, MLX-LM, TensorRT-LLM은 추측 디코딩을 문서화하고 있으며, Ollama는 설정 하나를 문서화하며, 릴리스 노트에서 일부 모델의 드래프터를 언급합니다.</strong> 아래 내용은 각 프로젝트의 문서, 릴리스 노트, 소스 코드에서 가져온 것이며 PromptQuorum의 테스트가 아닙니다.
+- -md와 --spec-type draft-simple
+- --speculative-config(JSON)
+- Draft-Target-Model, EAGLE 등
+- **llama.cpp:** [추측 디코딩 문서](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)는 --spec-type(기본 none)으로 방식을 고르며, 별도 드래프트 모델용 draft-simple, draft-eagle3, draft-mtp, 여러 ngram 유형이 있습니다. 드래프트 모델은 --spec-draft-model(-md)로 지정합니다. [서버 README](https://github.com/ggml-org/llama.cpp/blob/mas
+- **llama.cpp 어휘 검사:** [소스 코드](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)는 드래프트 모델을 받아들이기 전에 어휘 유형, 특수 토큰, 어휘 크기(작은 차이는 허용), 초기 토큰 ID 이후의 토큰 텍스트를 비교합니다.
+- **Ollama:** [Modelfile 문서](https://docs.ollama.com/modelfile)에는 draft_num_predict가 있으며, 드래프트 모델을 쓸 수 있을 때 단계당 최대 드래프트 토큰 수입니다(별도 드래프트 모델은 기본 4, 0이면 드래프트 비활성화). 릴리스 노트에는 일부 모델용 드래프터가 언급됩니다. [v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)(2026년 10월 18일)은 llama-server가 더 많은 드래프트 모델에서 드
+- **LM Studio:** [문서](https://lmstudio.ai/docs/app/advanced/speculative-decoding)는 Power User 모드 이상과, 메인 모델과 같은 어휘를 가진 드래프트 모델을 요구합니다. 7B 메인 모델에는 최대 1B, 14B에는 3B, 32B에는 7B 드래프트를 제안하며, 3B 메인 모델에 대해서는 드래프트 크기를 제시하지 않습니다. [변경 내역](https://lmstudio.ai/changelog)의 2026년 10월 29일 항목에 "Speculative decoding for
+- **vLLM:** [기능 페이지](https://docs.vllm.ai/en/latest/features/speculative_decoding/)는 EAGLE, MTP, 드래프트 모델, n-gram, suffix decoding을 나열하고 --speculative-config로 설정합니다. 예: vllm serve <target-model> --speculative-config \'{"method": "draft_model", "model": "<draft-model>", "num_speculative_tokens": 5}\'. -
+- **MLX-LM:** mlx_lm.generate는 --draft-model과 --num-draft-tokens를 받습니다([소스](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)에서 기본 3). [v2 서버 노트](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)는 추측 디코딩을 아직 지원하지 않는 것으로 적고 있습니다.
+- **TensorRT-LLM:** [문서 페이지](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)는 Draft-Target-Model, NGram, Medusa, ReDrafter, EAGLE, Lookahead를 다룹니다. 이 페이지의 최종 수정 표시는 2025년이고 릴리스 버전은 적혀 있지 않으므로, 설치한 버전과 대조해 확인하십시오.
+- 드래프트 모델에는 타깃 모델의 어휘가 필요합니다. [LM Studio 문서](https://lmstudio.ai/docs/app/advanced/speculative-decoding)에 따르면 드래프트는 메인 모델과 같은 어휘를 가져야 하며, llama.cpp의 [소스 코드](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)는 드래프트를 받아들이기 전에 어휘 유형, 특수 토큰, 토큰 텍스트를 비교하므로 서로 다른 계열의 조합은 대체로 이 검사를 통과하
+- 위 표의 도구들이 추측 디코딩을 기본적으로 지원합니다 — 설정은 보통 실행 시 타깃 모델과 드래프트 모델을 함께 지정하기만 하면 되며, 프롬프트를 작성하는 방식은 바꿀 필요가 없습니다.
+- LM Studio에서는 채팅 사이드바에서 설정합니다. Power User 모드 이상으로 전환하고 메인 모델을 불러온 뒤 \'Speculative Decoding\'에서 드래프트 모델을 선택합니다. [LM Studio 문서](https://lmstudio.ai/docs/app/advanced/speculative-decoding)에 따르면 드래프트는 메인 모델과 같은 어휘를 가져야 합니다. llama.cpp에서는 타깃 모델과 함께 -md 옵션으로 드래프트 모델을 지정하고 --spec-type으로 방식을 지정합니다. 예: llama-s
+- 이 방식은 두 번째 모델이 필요 없지만, 출력이 앞선 텍스트를 반복할 때만 효과가 있습니다. 문서 편집, 코드 리팩터링, 컨텍스트 인용, 문구를 그대로 가져오는 요약 등이 해당합니다. llama.cpp는 여러 n-gram 변형을 지원하며, ngram-mod를 가벼운 방식(약 16MB)으로 설명하며, 드래프트 모델도 설정되어 있으면 드래프트 없는 방식이 우선합니다.
+- [prompt lookup decoding 저장소](https://github.com/apoorvumang/prompt-lookup-decoding)는 입력에 기반한 작업에서 2배에서 4배를 핵심 주장으로 내세우며, 실측값은 요약과 컨텍스트 기반 질의응답에서 약 2.4배입니다(A100 40GB 한 장, Mistral-7B-Instruct, 그리디 디코딩, 작성자가 직접 실행). 샘플링은 시험하지 않았다고 밝힙니다. vLLM은 같은 아이디어를 ngram 방식(prompt_lookup_min, prompt_lookup_max)으로 제공
+- 그렇지 않도록 설계되어 있습니다. 타깃 모델이 모든 토큰을 검증하며 원 논문은 출력 분포가 달라지지 않는다고 보고합니다. 다만 미세한 수치 차이는 생길 수 있는데, vLLM 문서는 실행이나 배치 크기에 따라 출력이 달라질 수 있다고 적고 llama.cpp 문서는 정확한 일치가 필요하면 그리디 샘플링을 쓰라고 안내합니다.
+- 예 — 드래프트 모델과 타깃 모델을 동시에 로드해야 하므로 전체 VRAM 사용량이 타깃 모델만 실행할 때보다 높습니다. 이 오버헤드를 관리 가능한 수준으로 유지하기 위해 드래프트 모델은 의도적으로 작게 선택됩니다. n-gram 추측 같은 드래프트 없는 방식은 두 번째 모델이 필요 없습니다.
+- 아닙니다 — LM Studio 문서는 드래프트가 메인 모델과 같은 어휘를 가져야 한다고 하며, llama.cpp 소스 코드는 드래프트를 받아들이기 전에 두 어휘가 일치하는지 확인합니다. 실제로는 보통 타깃 모델과 같은 계열의 더 작은 모델을 사용하는 것을 의미합니다.
+- 속도 향상 정도는 드래프트 모델의 제안이 채택되는 빈도에 크게 좌우되며, 이는 콘텐츠 유형에 따라 달라집니다 — 코드나 구조화된 출력처럼 예측 가능한 텍스트는 개방형 창작 텍스트보다 더 큰 향상을 보입니다. 고정된 단일 배율은 없습니다. 원 논문은 T5 모델 쌍(번역, 온도 0)에서 배치 크기 1, TPU-v4 기준 3.4배를 보고했고, ELYZA는 L4 GPU 8장의 vLLM에서 약 1.7배를 보고했습니다. 실제 이득을 확인하려면 자신의 워크로드로 직접 테스트해 보십시오.
+- 공인된 기준값은 없으며 공식 문서에도 언급이 없습니다. 커뮤니티 가이드마다 제시하는 수치가 다르며, 실제 값은 하드웨어, 드래프트 크기, 콘텐츠 유형에 따라 달라집니다. 직접 사용하는 워크로드로 측정하십시오. llama.cpp는 수락률 통계를 출력하며, 문서에는 생성된 297개 토큰 중 171개가 수락된 예시 줄(0.57576)이 실려 있습니다. 이는 출력 형식을 보여 주는 예시이며 벤치마크가 아닙니다.
+- 일부 모델에서는 지원하지만, 문서에 설명된 설정은 하나뿐입니다. Modelfile 문서에는 draft_num_predict가 있고(별도 드래프트 모델은 기본 4, 0이면 드래프트 비활성화), 릴리스 노트에는 일부 모델용 드래프터가 언급됩니다. v0.40.7(2026년 10월 18일)은 llama-server가 더 많은 드래프트 모델에서 드래프트 유형을 자동으로 추정한다고 밝히고, v0.32.6(2026년 8월 4일)은 MLX 엔진이 Apple GPU의 Qwen3.5에서 MTP 헤드를 쓴다고 밝힙니다. 일반 요청 "Enable spe
+- EAGLE, Medusa, lookahead decoding은 무엇입니까?
+- 드래프트 토큰을 만드는 다른 방법입니다. EAGLE은 타깃 모델용으로 학습한 작은 드래프트 헤드를 추가하고, Medusa는 타깃 모델에 디코딩 헤드를 추가하며, lookahead decoding은 보조 모델이 필요 없습니다. 각 논문은 자신의 구성에서 얻은 속도 향상을 보고합니다(위 표 참고). 지원 현황은 도구마다 다릅니다. llama.cpp는 EAGLE-3와 MTP, vLLM은 EAGLE과 MTP, TensorRT-LLM은 EAGLE, Medusa(Vicuna 모델만), lookahead를 나열합니다.
+- 부하가 큰 서버에서는 추측 디코딩의 효과가 왜 줄어듭니까?
+- 이 방식은 메모리 병목 디코딩 중 남는 연산 여력에 기댑니다. vLLM 문서는 요청률이 중간에서 낮은 경우를 겨냥하고, TensorRT-LLM 페이지는 GPU에 여유가 있을 때, 보통 작은 배치 크기에서 효과가 가장 뚜렷하다고 합니다. 많은 요청을 묶어 처리하면 남는 여력이 줄어들므로 이득도 줄어들 것으로 예상됩니다.
+- llama.cpp에서 --draft-max 플래그가 더 이상 동작하지 않는 이유는 무엇입니까?
+- llama.cpp 서버 README는 --draft, --draft-n, --draft-max가 --spec-draft-n-max(기본 3)로, --draft-min이 --spec-draft-n-min으로 대체되었다고 안내합니다. 방식 자체는 --spec-type으로 고릅니다. 오래된 빌드용 가이드에는 이전 이름이 남아 있을 수 있습니다.
+- [llama.cpp speculative decoding documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md)
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [llama.cpp speculative.cpp source](https://github.com/ggml-org/llama.cpp/blob/master/common/speculative.cpp)
+- [Ollama Modelfile documentation](https://docs.ollama.com/modelfile)
+- [Ollama release v0.40.7](https://github.com/ollama/ollama/releases/tag/v0.40.7)
+- [Ollama release v0.32.6](https://github.com/ollama/ollama/releases/tag/v0.32.6)
+- [Ollama issue 5800](https://github.com/ollama/ollama/issues/5800)
+- [Ollama issue 20348](https://github.com/ollama/ollama/issues/20348)
+- [LM Studio speculative decoding documentation](https://lmstudio.ai/docs/app/advanced/speculative-decoding)
+- [LM Studio changelog](https://lmstudio.ai/changelog)
+- [vLLM speculative decoding documentation](https://docs.vllm.ai/en/latest/features/speculative_decoding/)
+- [MLX-LM generate.py](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py)
+- [MLX-LM SERVER_V2.md](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md)
+- [TensorRT-LLM speculative decoding documentation](https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html)
+- [Leviathan et al. paper, arXiv 2211.17192](https://arxiv.org/abs/2211.17192)
+- [Chen et al. paper, arXiv 2302.01318](https://arxiv.org/abs/2302.01318)
+- [EAGLE paper](https://arxiv.org/abs/2401.15077)
+- [Medusa paper](https://arxiv.org/abs/2401.10774)
+- [Lookahead decoding paper](https://arxiv.org/abs/2402.02057)
+- [Prompt lookup decoding repository](https://github.com/apoorvumang/prompt-lookup-decoding)
+- [ELYZA 엔지니어링 블로그(일본어)](https://zenn.dev/elyza/articles/4e0b45a8c11220)
+- [삼성SDS 연구 블로그 DSDE 소개](https://www.samsungsds.com/kr/research-blog/llm-tail-latency-speculative-decoding-dsde.html)

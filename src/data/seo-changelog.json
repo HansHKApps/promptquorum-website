@@ -125747,5 +125747,34 @@
       "period": "28d 2026-11-25..2026-12-22 (EN pos only; all 9 locale URLs summed impressions)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "657b87a2-2774-43f1-b682-5bb7bc006927",
+    "slug": "/prompt-bites/speculative-decoding-explained",
+    "date": "2026-12-22T10:52:10.328Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription (en)",
+        "old": "Speculative Decoding Explained | Prompt Bites",
+        "new": "Speculative Decoding Explained 2026 | Prompt Bites"
+      }
+    ],
+    "reason": "Batch-3 full refresh: tool support table (llama.cpp, Ollama, LM Studio, vLLM, MLX-LM, TensorRT-LLM), reported speedups with setups, EAGLE/Medusa/lookahead/MTP, 4 new FAQs, attributed claims, meta rewritten for ollama / llama.cpp / draft model queries",
+    "queries": [
+      "speculative decoding",
+      "ollama speculative decoding",
+      "how does speculative decoding work",
+      "llama.cpp speculative decoding draft model",
+      "lmstudio speculative decoding",
+      "prompt lookup decoding"
+    ],
+    "baseline": {
+      "position": 7.92,
+      "impressions": 532,
+      "clicks": 5,
+      "ctr": 0.009398496240601503,
+      "period": "90d 2026-09-24..2026-12-22 (EN page; 28d 2026-11-25..2026-12-22: 269 imp, 0 clicks, pos 9.74)"
+    },
+    "deployedAt": null
   }
 ]

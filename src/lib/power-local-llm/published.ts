@@ -912,6 +912,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'lekh-ai-review',
   'local-by-base-compute-review',
   'docmost-review',
+  'localdive-review',
   'dux-review',
   'openflowkit-review',
   'kiln-review',
