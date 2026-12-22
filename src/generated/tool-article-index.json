@@ -18341,6 +18341,20 @@
     "totalCount": 1,
     "capped": false
   },
+  "Netron": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "netron-review",
+        "title": "Netron Review: Free Neural Network Model Viewer for Browser and Desktop",
+        "url": "/power-local-llm/netron-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Docmost": {
     "articles": [
       {
@@ -18350,9 +18364,17 @@
         "url": "/power-local-llm/docmost-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "PyGPT": {
