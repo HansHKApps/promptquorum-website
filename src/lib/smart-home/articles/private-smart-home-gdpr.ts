@@ -959,7 +959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '스마트홈 데이터(재실, 녹음, 영상)는 PIPA 하에서 개인 데이터입니다.',
           '클라우드 처리에는 서비스에 따라 처리수탁자 또는 개인정보처리자인 제조사가 개입합니다.',
-          '2026년 3월 10일 공포된 개정 개인정보 보호법(법률 제21445호)은 2026년 9월 11일부터 시행 중입니다. 뉴시스 보도에 따르면 개인정보보호위원회는 반복적이거나 중대한 위반에 대해 전체 매출액의 최대 10%까지 과징금을 부과할 수 있다고 밝혔으며, 이는 제조사 같은 사업자에게 해당합니다 ([국가법령정보센터](https://www.law.go.kr/법령/개인정보보호법), [뉴시스](https://www.newsis.com/view/NISX20260309_0003540588)).',
+          '2026년 3월 10일 공포된 개정 개인정보 보호법(법률 제21445호)은 2026년 9월 11일부터 시행 중입니다. 뉴시스 보도에 따르면 개인정보보호위원회는 반복적이거나 중대한 위반에 대해 전체 매출액의 최대 10%까지 과징금을 부과할 수 있다고 밝혔으며, 이는 제조사 같은 사업자에게도 적용될 수 있습니다 ([국가법령정보센터](https://www.law.go.kr/법령/개인정보보호법), [뉴시스](https://www.newsis.com/view/NISX20260309_0003540588)).',
           '로컬 처리는 로컬로 실행되는 기능에서 외부 수탁자 없이 데이터를 사용자 쪽에 둡니다.',
         ],
       },
@@ -1119,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**Une maison connectée locale peut soutenir la minimisation des données du RGPD, car les données d\'appareils, de voix et de caméra peuvent rester sur votre matériel.** Le cloud, l\'accès à distance et les caméras qui filment l\'espace public peuvent ramener des obligations.',
     quickAnswerTop: {
       fr: {
-        question: 'Une maison connectée locale facilite-t-elle la conformité au RGPD ?',
+        question: 'Une maison connectée locale est-elle respectueuse du RGPD ?',
         answer:
           'Cela peut aider, mais ce n\'est pas automatique. Traiter les données d\'appareils, de voix et de caméra sur votre propre matériel soutient la minimisation des données du RGPD et évite un sous-traitant cloud pour ces fonctions. Les fonctions cloud, l\'accès à distance et les caméras qui filment l\'espace public ou la propriété d\'un voisin peuvent ramener des obligations du RGPD.',
         bullets: [
@@ -1556,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**Uma casa inteligente local pode apoiar a minimização de dados do GDPR e da LGPD, porque os dados de dispositivos, voz e câmera podem ficar no seu hardware.** Nuvem, acesso remoto e câmeras que gravam espaço público podem trazer obrigações de volta.',
     quickAnswerTop: {
       pt: {
-        question: 'Uma casa inteligente local ajuda na conformidade com a LGPD e o GDPR?',
+        question: 'Uma casa inteligente local respeita melhor a privacidade segundo a LGPD e o GDPR?',
         answer:
           'Pode ajudar, mas não é automático. Processar os dados de dispositivos, voz e câmera no seu próprio hardware apoia a minimização de dados — princípio presente no GDPR (UE) e na LGPD (Brasil) — e evita um operador na nuvem nessas funções. Recursos na nuvem, acesso remoto e câmeras que gravam espaço público ou a propriedade de um vizinho podem trazer as obrigações de volta.',
         bullets: [
@@ -1774,7 +1774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**本地智能家居可以支持 GDPR 的数据最小化等原则，因为设备、语音和摄像头数据可以留在你家中的硬件上。** 但云端功能、远程访问，以及拍摄公共空间或邻居房产的摄像头，仍可能让 GDPR 义务重新适用。',
     quickAnswerTop: {
       zh: {
-        question: '本地智能家居对 GDPR 合规有帮助吗？',
+        question: '本地智能家居对 GDPR 友好吗？',
         answer:
           '有帮助，但不会自动合规。在你自己的硬件上处理设备、语音和摄像头数据，有助于 GDPR 的数据最小化，并让这些功能无需云端处理方。但云端功能、远程访问，以及拍摄公共空间或邻居房产的摄像头，仍可能让 GDPR 义务重新适用。',
         bullets: [
