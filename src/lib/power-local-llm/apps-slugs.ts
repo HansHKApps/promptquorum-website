@@ -241,6 +241,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'macparakeet': 'macparakeet',
   'murmure': 'murmure',
   'voicetypr': 'voicetypr',
+  'smart-second-brain': 'smart-second-brain',
   'note-companion': 'note-companion',
   'appflowy': 'appflowy',
   'affine': 'affine',

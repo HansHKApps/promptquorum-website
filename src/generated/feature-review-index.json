@@ -2099,6 +2099,11 @@
     "urlSlug": "voicetypr-review",
     "url": "/power-local-llm/voicetypr-review"
   },
+  "smart-second-brain": {
+    "cluster": "power-local-llm",
+    "urlSlug": "smart-second-brain-review",
+    "url": "/power-local-llm/smart-second-brain-review"
+  },
   "note-companion": {
     "cluster": "power-local-llm",
     "urlSlug": "note-companion-review",

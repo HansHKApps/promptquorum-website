@@ -1335,6 +1335,7 @@ const HUB_THEMES: Array<{
       'macparakeet-review',
       'murmure-review',
       'voicetypr-review',
+      'smart-second-brain-review',
       'note-companion-review',
       'appflowy-review',
       'affine-review',
