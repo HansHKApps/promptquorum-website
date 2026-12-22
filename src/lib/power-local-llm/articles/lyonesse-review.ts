@@ -1375,7 +1375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — transcription locale avec Whisper et Parakeet sur Mac.',
           '[Test de Meetily](/fr/power-local-llm/meetily-review) — notes de réunion open source avec modèles locaux.',
           '[Test de Castmates](/fr/power-local-llm/castmates-review) — une application de chat de personnages hors ligne pour iPhone, du même vendeur App Store.',
-          '[Test de Pajdo](/fr/power-local-llm/pajdo-review) — un compagnon Apple Santé du même développeur, dont les questions sont traitées sur l\'iPhone.',
+          '[Avis sur Pajdo](/fr/power-local-llm/pajdo-review) — un compagnon Apple Santé du même développeur, dont les questions sont traitées sur l\'iPhone.',
           '[Comparatif des outils voix et audio](/fr/power-local-llm/local-llm-voice-audio-compared) — le comparatif de catégorie auquel appartient ce test.',
           '[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
         ],

@@ -153,7 +153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Local Smart Home Energy Management](/smart-home/local-smart-home-energy-management-2027) — the overview this article extends',
+          '[Local Smart Home Energy Management](/smart-home/local-smart-home-energy-management) — the overview this article extends',
           '[Matter Integration for Solar Inverters and Heat Pumps](/smart-home/matter-solar-inverter-heat-pump-integration) — exposing battery/inverter state to Home Assistant',
           '[Best Balcony Solar Home Battery (US)](/balcony-solar/best-balcony-solar-home-battery-us-2026) — cross-cluster: current battery hardware and pricing',
           '[Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar) — cross-cluster: battery sizing fundamentals',
@@ -334,7 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Themen',
         items: [
-          '[Lokales Energiemanagement im Smart Home](/de/smart-home/local-smart-home-energy-management-2027) — der Überblick, den dieser Artikel erweitert',
+          '[Lokales Energiemanagement im Smart Home](/de/smart-home/local-smart-home-energy-management) — der Überblick, den dieser Artikel erweitert',
           '[Matter-Integration für Solarwechselrichter und Wärmepumpen](/de/smart-home/matter-solar-inverter-heat-pump-integration) — Batterie-/Wechselrichterstatus an Home Assistant offenlegen',
           '[Beste Balkonsolar-Hausbatterie (USA)](/de/balcony-solar/best-balcony-solar-home-battery-us-2026) — clusterübergreifend: aktuelle Batteriehardware und Preise',
           '[Brauchen Sie eine Batterie für Balkonsolar?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) — clusterübergreifend: Grundlagen der Batteriedimensionierung',
@@ -515,7 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Gestion locale de l\'énergie dans la maison connectée](/fr/smart-home/local-smart-home-energy-management-2027) — la synthèse que cet article prolonge',
+          '[Gestion locale de l\'énergie dans la maison connectée](/fr/smart-home/local-smart-home-energy-management) — la synthèse que cet article prolonge',
           '[Intégration Matter pour onduleurs solaires et pompes à chaleur](/fr/smart-home/matter-solar-inverter-heat-pump-integration) — exposer l\'état batterie/onduleur à Home Assistant',
           '[Meilleure batterie domestique solaire de balcon (États-Unis)](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026) — inter-cluster : matériel de batterie actuel et prix',
           '[Avez-vous besoin d\'une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) — inter-cluster : fondamentaux du dimensionnement de batterie',
@@ -696,7 +696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[ローカルなスマートホームのエネルギー管理](/ja/smart-home/local-smart-home-energy-management-2027) — 本記事が拡張する概要記事',
+          '[ローカルなスマートホームのエネルギー管理](/ja/smart-home/local-smart-home-energy-management) — 本記事が拡張する概要記事',
           '[太陽光インバーターとヒートポンプのMatter連携](/ja/smart-home/matter-solar-inverter-heat-pump-integration) — バッテリー/インバーターの状態をHome Assistantに公開する',
           '[ベストなバルコニーソーラー用家庭用バッテリー（米国）](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026) — クラスター横断：現行のバッテリーハードウェアと価格',
           '[バルコニーソーラーにバッテリーは必要か？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar) — クラスター横断：バッテリー規模決定の基礎',
@@ -877,7 +877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '延伸阅读',
         items: [
-          '[本地智能家居能源管理](/zh/smart-home/local-smart-home-energy-management-2027) — 本文所延伸的概览',
+          '[本地智能家居能源管理](/zh/smart-home/local-smart-home-energy-management) — 本文所延伸的概览',
           '[太阳能逆变器与热泵的Matter集成](/zh/smart-home/matter-solar-inverter-heat-pump-integration) — 向Home Assistant公开电池/逆变器状态',
           '[美国阳台光伏家用电池推荐](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026) — 跨专题：现行电池硬件与价格',
           '[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar) — 跨专题：电池选型基础',
@@ -1058,7 +1058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Gestión local de energía en el hogar inteligente](/es/smart-home/local-smart-home-energy-management-2027) — el resumen que este artículo extiende',
+          '[Gestión local de energía en el hogar inteligente](/es/smart-home/local-smart-home-energy-management) — el resumen que este artículo extiende',
           '[Integración Matter para inversores solares y bombas de calor](/es/smart-home/matter-solar-inverter-heat-pump-integration) — exponer el estado de batería/inversor a Home Assistant',
           '[Mejor batería doméstica solar de balcón (EE. UU.)](/es/balcony-solar/best-balcony-solar-home-battery-us-2026) — entre clústers: hardware de batería actual y precios',
           '[¿Necesitas una batería para el solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) — entre clústers: fundamentos del dimensionamiento de batería',
@@ -1239,7 +1239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Gestão local de energia na casa inteligente](/pt/smart-home/local-smart-home-energy-management-2027) — a visão geral que este artigo estende',
+          '[Gestão local de energia na casa inteligente](/pt/smart-home/local-smart-home-energy-management) — a visão geral que este artigo estende',
           '[Integração Matter para inversores solares e bombas de calor](/pt/smart-home/matter-solar-inverter-heat-pump-integration) — expondo o estado de bateria/inversor ao Home Assistant',
           '[Melhor bateria doméstica de energia solar de varanda (EUA)](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026) — entre clusters: hardware de bateria atual e preços',
           '[Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) — entre clusters: fundamentos de dimensionamento de bateria',
@@ -1420,7 +1420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[إدارة الطاقة المحلية في المنزل الذكي](/ar/smart-home/local-smart-home-energy-management-2027) — النظرة العامة التي يمتد منها هذا المقال',
+          '[إدارة الطاقة المحلية في المنزل الذكي](/ar/smart-home/local-smart-home-energy-management) — النظرة العامة التي يمتد منها هذا المقال',
           '[دمج Matter للعاكسات الشمسية ومضخات الحرارة](/ar/smart-home/matter-solar-inverter-heat-pump-integration) — كشف حالة البطارية/العاكس لـ Home Assistant',
           '[أفضل بطارية منزلية للطاقة الشمسية للشرفة (الولايات المتحدة)](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026) — عبر المجموعات: أجهزة البطارية الحالية والأسعار',
           '[هل تحتاج بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar) — عبر المجموعات: أساسيات تحديد حجم البطارية',
@@ -1601,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 자료',
         items: [
-          '[로컬 스마트홈 에너지 관리](/ko/smart-home/local-smart-home-energy-management-2027) — 이 글이 확장하는 개요',
+          '[로컬 스마트홈 에너지 관리](/ko/smart-home/local-smart-home-energy-management) — 이 글이 확장하는 개요',
           '[태양광 인버터와 히트펌프를 위한 Matter 연동](/ko/smart-home/matter-solar-inverter-heat-pump-integration) — 배터리/인버터 상태를 Home Assistant에 노출하기',
           '[최고의 발코니 태양광 가정용 배터리(미국)](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026) — 클러스터 간: 현재 배터리 하드웨어와 가격',
           '[발코니 태양광에 배터리가 필요한가요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar) — 클러스터 간: 배터리 규모 결정 기초',
