@@ -1357,6 +1357,7 @@ const HUB_THEMES: Array<{
       'localbrief-review',
       'vegaflow-review',
       'localdive-review',
+      'arden-review',
       'dux-review',
       'openflowkit-review',
       'kiln-review',
