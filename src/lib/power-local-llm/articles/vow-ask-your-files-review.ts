@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-en.webp",
     "title": "Vow Ask Your Files Review: Local Document Search for Windows",
-    "seoTitle": "Vow Ask Your Files Review: Local Document Q&A",
+    "seoTitle": "Vow Ask Your Files Review: Local Document Q&A App",
     "intro": "**Vow Ask Your Files is a closed-source Windows app that searches a folder of your documents and shows the passage and file behind each answer.** This review covers what it does, what the free tier limits, what leaves your PC and how it compares.",
     "metaDescription": "Vow Ask Your Files answers questions from a folder on a Windows PC and cites the file and passage. Free tier, one-time Unlimited price and limits.",
     "twitterDescription": "Vow Ask Your Files review: Windows document search with cited passages. Sources checked, not hands-on tested.",
@@ -260,7 +260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**The vendor states that your documents never leave the PC.** PromptQuorum did not inspect the app's network traffic."
         ],
         "items": [
-          "The privacy policy says the app may contact license.xto.au with an anonymous identifier of your PC to check the daily allowance and to activate Unlimited.",
+          "The privacy policy says the app may contact [license.xto.au](https://license.xto.au) with an anonymous identifier of your PC to check the daily allowance and to activate Unlimited.",
           "For Unlimited, the policy lists the licence key, your email address and the activated PCs as stored records. Card payments go through Stripe.",
           "Written answers use an Ollama installation you set up yourself. The vendor says the app never downloads a model itself."
         ]
@@ -599,7 +599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Laut Anbieter verlassen Ihre Dokumente den PC nicht.** PromptQuorum hat den Netzwerkverkehr der App nicht untersucht."
         ],
         "items": [
-          "Laut Datenschutzerklärung kann die App license.xto.au mit einer anonymen PC-Kennung kontaktieren, um das Tageskontingent zu prüfen und Unlimited zu aktivieren.",
+          "Laut Datenschutzerklärung kann die App [license.xto.au](https://license.xto.au) mit einer anonymen PC-Kennung kontaktieren, um das Tageskontingent zu prüfen und Unlimited zu aktivieren.",
           "Für Unlimited nennt die Erklärung Lizenzschlüssel, E-Mail-Adresse und aktivierte PCs als gespeicherte Daten. Kartenzahlungen laufen über Stripe.",
           "Ausformulierte Antworten nutzen eine selbst eingerichtete Ollama-Installation. Laut Anbieter lädt die App selbst kein Modell herunter."
         ]
@@ -695,9 +695,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-es.webp",
     "title": "Reseña de Vow Ask Your Files: búsqueda local de documentos en Windows",
-    "seoTitle": "Vow Ask Your Files: reseña de búsqueda local",
+    "seoTitle": "Vow Ask Your Files: reseña de búsqueda local en PC",
     "intro": "**Vow Ask Your Files es una app de Windows de código cerrado que busca en una carpeta de documentos y muestra el fragmento y el archivo de cada respuesta.** Esta reseña explica qué hace, qué limita el plan gratis, qué sale de tu PC y cómo se compara.",
-    "metaDescription": "Vow Ask Your Files responde preguntas desde una carpeta en tu PC con Windows y cita archivo y fragmento. Plan gratis, pago único y límites.",
+    "metaDescription": "Vow Ask Your Files responde preguntas desde una carpeta en tu PC con Windows y cita archivo y fragmento. Plan gratis, pago único y límites claros.",
     "twitterDescription": "Reseña de Vow Ask Your Files: búsqueda de documentos en Windows con citas. Fuentes revisadas, sin prueba práctica.",
     "audience": "Usuarios de Windows que quieren respuestas de sus propios archivos con la fuente visible, sin montar antes un servidor de modelos.",
     "readTime": "5 min de lectura",
@@ -938,7 +938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**El proveedor afirma que tus documentos nunca salen del PC.** PromptQuorum no ha inspeccionado el tráfico de red de la app."
         ],
         "items": [
-          "La política de privacidad indica que la app puede contactar con license.xto.au con un identificador anónimo del PC para comprobar el cupo diario y activar Unlimited.",
+          "La política de privacidad indica que la app puede contactar con [license.xto.au](https://license.xto.au) con un identificador anónimo del PC para comprobar el cupo diario y activar Unlimited.",
           "Para Unlimited, la política enumera como datos guardados la clave de licencia, tu correo y los PC activados. Los pagos con tarjeta pasan por Stripe.",
           "Las respuestas redactadas usan una instalación de Ollama que configuras tú. El proveedor dice que la app nunca descarga modelos por sí sola."
         ]
@@ -1277,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**L’éditeur affirme que vos documents ne quittent jamais le PC.** PromptQuorum n’a pas analysé le trafic réseau de l’application."
         ],
         "items": [
-          "La politique de confidentialité indique que l’application peut contacter license.xto.au avec un identifiant anonyme du PC pour vérifier le quota quotidien et activer Unlimited.",
+          "La politique de confidentialité indique que l’application peut contacter [license.xto.au](https://license.xto.au) avec un identifiant anonyme du PC pour vérifier le quota quotidien et activer Unlimited.",
           "Pour Unlimited, elle cite comme données conservées la clé de licence, votre e-mail et les PC activés. Les paiements par carte passent par Stripe.",
           "Les réponses rédigées utilisent un Ollama que vous installez vous-même. L’éditeur dit que l’application ne télécharge jamais de modèle."
         ]
@@ -1616,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**開発元は、文書がPCの外に出ることはないと説明しています。** PromptQuorumはアプリの通信内容を調べていません。"
         ],
         "items": [
-          "プライバシーポリシーによると、1日の利用枠の確認とUnlimitedの有効化のため、匿名のPC識別子をlicense.xto.auに送る場合があります。",
+          "プライバシーポリシーによると、1日の利用枠の確認とUnlimitedの有効化のため、匿名のPC識別子を[license.xto.au](https://license.xto.au)に送る場合があります。",
           "Unlimitedでは、ライセンスキー、メールアドレス、有効化したPCが保存対象として挙げられています。カード決済はStripe経由です。",
           "文章での回答には自分で導入したOllamaを使います。開発元によると、アプリがモデルを自動でダウンロードすることはありません。"
         ]
@@ -1712,7 +1712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-pt.webp",
     "title": "Análise do Vow Ask Your Files: busca local em documentos no Windows",
-    "seoTitle": "Vow Ask Your Files: análise da busca local",
+    "seoTitle": "Vow Ask Your Files: análise da busca local no PC",
     "intro": "**O Vow Ask Your Files é um app para Windows de código fechado que pesquisa uma pasta de documentos e mostra o trecho e o arquivo de cada resposta.** Esta análise explica o que ele faz, os limites do plano grátis, o que sai do seu PC e como ele se compara.",
     "metaDescription": "O Vow Ask Your Files responde perguntas a partir de uma pasta no PC com Windows e cita arquivo e trecho. Plano grátis, preço único e limites.",
     "twitterDescription": "Análise do Vow Ask Your Files: busca em documentos no Windows com trechos citados. Fontes conferidas, sem teste prático.",
@@ -1955,7 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**O fornecedor afirma que seus documentos nunca saem do PC.** A PromptQuorum não inspecionou o tráfego de rede do app."
         ],
         "items": [
-          "A política de privacidade diz que o app pode contatar license.xto.au com um identificador anônimo do PC para verificar a cota diária e ativar o Unlimited.",
+          "A política de privacidade diz que o app pode contatar [license.xto.au](https://license.xto.au) com um identificador anônimo do PC para verificar a cota diária e ativar o Unlimited.",
           "No Unlimited, a política lista como registros a chave de licença, seu e-mail e os PCs ativados. Pagamentos com cartão passam pelo Stripe.",
           "As respostas redigidas usam um Ollama que você mesmo instala. O fornecedor diz que o app nunca baixa modelos sozinho."
         ]
@@ -2051,9 +2051,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-ar.webp",
     "title": "مراجعة Vow Ask Your Files: البحث المحلي في المستندات على Windows",
-    "seoTitle": "مراجعة Vow Ask Your Files: بحث محلي",
+    "seoTitle": "مراجعة Vow Ask Your Files: بحث محلي في المستندات",
     "intro": "**Vow Ask Your Files تطبيق Windows مغلق المصدر يبحث في مجلد مستندات ويعرض المقطع والملف خلف كل إجابة.** تعرض هذه المراجعة وظائفه وحدود الخطة المجانية وما يغادر حاسوبك ومقارنته بالبدائل.",
-    "metaDescription": "يجيب Vow Ask Your Files عن الأسئلة من مجلد على حاسوب Windows ويذكر الملف والمقطع. الخطة المجانية والسعر لمرة واحدة والحدود.",
+    "metaDescription": "يجيب Vow Ask Your Files عن الأسئلة من مجلد على حاسوب Windows ويذكر الملف والمقطع. الخطة المجانية والسعر لمرة واحدة والحدود التي ينبغي معرفتها.",
     "twitterDescription": "مراجعة Vow Ask Your Files: بحث في مستندات Windows مع اقتباس المقاطع. المصادر مراجعة دون اختبار عملي.",
     "audience": "مستخدمو Windows الراغبون في إجابات من ملفاتهم مع مصدر ظاهر، دون إعداد خادم نماذج أولًا.",
     "readTime": "5 دقائق للقراءة",
@@ -2294,7 +2294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**يقول المطوّر إن مستنداتك لا تغادر الحاسوب أبدًا.** لم تفحص PromptQuorum حركة الشبكة للتطبيق."
         ],
         "items": [
-          "تذكر سياسة الخصوصية أن التطبيق قد يتصل بـ license.xto.au بمعرّف مجهول للحاسوب للتحقق من الحصة اليومية وتفعيل Unlimited.",
+          "تذكر سياسة الخصوصية أن التطبيق قد يتصل بـ [license.xto.au](https://license.xto.au) بمعرّف مجهول للحاسوب للتحقق من الحصة اليومية وتفعيل Unlimited.",
           "في Unlimited تُذكر ضمن السجلات المحفوظة: مفتاح الترخيص وبريدك والحواسيب المفعّلة. وتمر مدفوعات البطاقات عبر Stripe.",
           "تستخدم الإجابات المصاغة تثبيت Ollama تعدّه بنفسك. ويقول المطوّر إن التطبيق لا ينزّل نموذجًا من تلقاء نفسه."
         ]
@@ -2390,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-zh.webp",
     "title": "Vow Ask Your Files评测：Windows本地文档搜索工具",
-    "seoTitle": "Vow Ask Your Files评测：本地文档问答",
+    "seoTitle": "Vow Ask Your Files评测：本地文档问答工具",
     "intro": "**Vow Ask Your Files是一款闭源的Windows应用，可搜索文档文件夹，并为每个回答显示原文段落和文件。** 本文介绍其功能、免费版限制、哪些数据会离开电脑以及替代方案。",
     "metaDescription": "Vow Ask Your Files在Windows电脑上根据文件夹内容回答问题，并标明文件和原文段落。本文说明免费额度、一次性价格与限制。",
     "twitterDescription": "Vow Ask Your Files评测：带原文引用的Windows文档搜索。已核对来源，未做实测。",
@@ -2633,7 +2633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**厂商称您的文档绝不离开电脑。** PromptQuorum未检查该应用的网络流量。"
         ],
         "items": [
-          "隐私政策称，应用可能携带匿名电脑标识联系license.xto.au，以核对每日额度并激活Unlimited。",
+          "隐私政策称，应用可能携带匿名电脑标识联系[license.xto.au](https://license.xto.au)，以核对每日额度并激活Unlimited。",
           "对于Unlimited，政策列出会保存授权密钥、邮箱和已激活的电脑。银行卡付款经由Stripe处理。",
           "生成式回答使用您自行安装的Ollama。厂商称应用本身从不下载模型。"
         ]
@@ -2972,7 +2972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**개발사는 문서가 PC를 벗어나지 않는다고 밝힙니다.** PromptQuorum은 앱의 네트워크 트래픽을 조사하지 않았습니다."
         ],
         "items": [
-          "개인정보처리방침에 따르면 일일 한도 확인과 Unlimited 활성화를 위해 익명 PC 식별자로 license.xto.au에 접속할 수 있습니다.",
+          "개인정보처리방침에 따르면 일일 한도 확인과 Unlimited 활성화를 위해 익명 PC 식별자로 [license.xto.au](https://license.xto.au)에 접속할 수 있습니다.",
           "Unlimited의 경우 라이선스 키, 이메일 주소, 활성화한 PC가 저장 항목으로 안내됩니다. 카드 결제는 Stripe를 거칩니다.",
           "문장형 답변은 직접 설치한 Ollama를 사용합니다. 개발사에 따르면 앱이 스스로 모델을 내려받지 않습니다."
         ]

@@ -1435,3 +1435,5 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-21,maker-update,/power-local-llm/zero1llm-review,2206,2161,890,935,40.3,42.4,1,651d72821,
 2026-12-21,maker-update,/power-local-llm/best-local-llm-apps-android-2026,8809,9000,193,2,2.2,0.0,,651d72821,
 2026-12-22,b3,/power-local-llm/on-device-llm-review,1978,2943,1046,81,52.9,4.1,2,6b73cac5d,24f95e858
+2026-12-22,batch3,https://www.promptquorum.com/balcony-solar/balcony-solar-payback-worth-it-2026,1874,2384,544,34,29.0,1.8,2,fb5a1ec58,236765400
+2026-12-22,batch3,/power-local-llm/linkwarden-review,2410,3032,681,59,28.3,2.4,2,dc2e73e3b,046b9b609

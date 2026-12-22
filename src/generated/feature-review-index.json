@@ -2084,10 +2084,35 @@
     "urlSlug": "voiceink-review",
     "url": "/power-local-llm/voiceink-review"
   },
+  "macparakeet": {
+    "cluster": "power-local-llm",
+    "urlSlug": "macparakeet-review",
+    "url": "/power-local-llm/macparakeet-review"
+  },
+  "murmure": {
+    "cluster": "power-local-llm",
+    "urlSlug": "murmure-review",
+    "url": "/power-local-llm/murmure-review"
+  },
+  "voicetypr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voicetypr-review",
+    "url": "/power-local-llm/voicetypr-review"
+  },
   "affine": {
     "cluster": "power-local-llm",
     "urlSlug": "affine-review",
     "url": "/power-local-llm/affine-review"
+  },
+  "chat2db": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chat2db-review",
+    "url": "/power-local-llm/chat2db-review"
+  },
+  "pinokio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pinokio-review",
+    "url": "/power-local-llm/pinokio-review"
   },
   "deepchat": {
     "cluster": "power-local-llm",
