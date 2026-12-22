@@ -897,6 +897,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'appflowy-review',
   'affine-review',
   'grist-review',
+  'row-bot-review',
   'chat2db-review',
   'pinokio-review',
   'deepchat-review',
