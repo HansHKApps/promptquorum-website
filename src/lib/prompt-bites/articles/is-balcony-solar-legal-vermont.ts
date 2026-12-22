@@ -45,7 +45,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Act 149 (S.202) signed June 16, 2026; in effect since July 1, 2026 (Sec. 6 of the Act)',
           'Cap of 1,200 W combined inverter capacity per electric meter; smart meter required',
-          'UL 3700 is part of the Act\'s device definition; PromptQuorum could not confirm a certified kit on sale for Vermont (read December 22, 2026)',
+          'UL 3700 is part of the Act\'s device definition; PromptQuorum could not confirm a certified kit on sale for Vermont',
         ],
         updatedDate: '2026-12',
       },
@@ -59,13 +59,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Under 30 V.S.A. § 256(a), a customer may install plug-in photovoltaic devices of up to 1,200 W combined inverter capacity per electric meter, and only on systems that use smart meters.',
           'A compliant installation needs no interconnection agreement, no prior utility approval and no utility fee (§ 256(b)-(c)); net metering is excluded (§ 256(e)).',
           'Tenants give the landlord at least 10 days\' notice (§ 256(g)); the Act also reaches deed covenants (27 V.S.A. § 544) and municipal zoning bylaws (24 V.S.A. § 4413(g)).',
-          'The Act\'s device definition names UL 3700 or an equivalent certification. Hoymiles announced a system-level UL 3700 certification on December 16, 2026; PromptQuorum could not confirm that a certified kit is on sale for Vermont.',
+          'The Act\'s device definition names UL 3700 or an equivalent certification. Hoymiles said on December 16, 2026 that it had obtained a system-level UL 3700 certification; PromptQuorum could not confirm that a certified kit is on sale for Vermont.',
         ],
       },
       body1: {
         title: 'What Does Vermont Act 149 (S.202) Require?',
         content: [
-          '<strong>Vermont Act 149 adds 30 V.S.A. § 256, which lets a customer install one or more plug-in photovoltaic devices per electric meter, up to 1,200 W combined inverter capacity, and only on systems that use smart meters.</strong> According to § 256(b)-(c), such an installation is not subject to the § 248 review (certificate of public good), needs no interconnection agreement with the utility, and the utility may not require its approval, an installation fee or extra controls beyond what the device integrates. Under § 256(d), a utility may still recover costs of service overloading caused by a device.',
+          '<strong>Vermont Act 149 adds 30 V.S.A. § 256, which lets a customer install one or more plug-in photovoltaic devices per electric meter, up to 1,200 W combined inverter capacity, and only on systems that use smart meters.</strong> According to § 256(b)-(c), such an installation is not subject to the § 248 review, needs no interconnection agreement with the utility, and the utility may not require its approval, an installation fee or extra controls beyond what the device integrates. Under § 256(d), a utility may still recover costs of service overloading caused by a device.',
           'The Act\'s definition (30 V.S.A. § 201(9)) covers a device that is designed to connect through a cord plugged into a receptacle, has a feature that stops it from energizing the building\'s wiring during an outage, complies with UL 3700 by UL Solutions or an equivalent certification by another Nationally Recognized Testing Laboratory (NRTL), is installed and operated in line with IEEE 1547-2018 or a successor standard, and connects to a building that is connected to the grid. PromptQuorum read the text of the Act as enacted on December 22, 2026, from an Internet Archive copy of the enrolled PDF (captured August 7, 2026), because the legislature’s site refused automated access.',
         ],
         columns: ['Field', 'Vermont Act 149 (S.202)'],
@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Smart Meters, Utilities and House Wiring',
         content: [
-          '<strong>Section 256(a) says plug-in devices shall only be connected to systems using smart meters.</strong> PromptQuorum did not find a list of which Vermont customers have one, so ask your utility, for example Green Mountain Power, Vermont Electric Cooperative or Burlington Electric Department. A search limited to those utilities’ websites on December 22, 2026 returned no page on plug-in solar; PromptQuorum did not read those sites page by page. The Act text has no utility-notice requirement, and VECAN, a Vermont advocacy group, reports the same.',
+          '<strong>Section 256(a) says plug-in devices shall only be connected to systems using smart meters.</strong> PromptQuorum did not find a list of which Vermont customers have one, so ask your utility, for example Green Mountain Power, Vermont Electric Cooperative or Burlington Electric Department. A search limited to those utilities’ websites returned no page on plug-in solar; PromptQuorum did not read those sites page by page. The Act text has no utility-notice requirement, and VECAN, a Vermont advocacy group, reports the same.',
           'The Act text has no dedicated-circuit or electrician-installation requirement; § 256(a) asks that the device is temporarily but securely attached to the ground or a structure. Vermont Public reported on April 20, 2026 that electricians raised fire concerns about older wiring and that electrical workers and firefighters had asked for a dedicated circuit while the bill was pending. UL Solutions lists overcurrent, backfeed and GFCI compatibility among its residential safety concerns for plug-in photovoltaic systems (webinar page dated March 18, 2026). A licensed electrician can check the circuit before anything is plugged in.',
         ],
       },
@@ -111,7 +111,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: [
           '<strong>The Act\'s definition requires UL 3700 certification by UL Solutions or an equivalent NRTL, so the date a certified kit exists matters.</strong> UL Solutions announced its UL 3700 program on January 8, 2026 and describes UL 3700 as an Outline of Investigation. Hoymiles announced on December 16, 2026 what it calls the first system-level UL 3700 certification for a plug-in kit. pv magazine USA (December 17, 2026) names CSA Group as the certifier, lists a fixed set of components and reports microinverter-level certifications from other vendors; a microinverter certificate alone does not cover a full kit. Hoymiles’ own release names the certifier only as “UL”; PromptQuorum could not resolve the difference. PromptQuorum did not read the certificate itself.',
-          'PromptQuorum could not confirm that any certified kit is on sale for Vermont homes. EcoFlow\'s US product page for the STREAM Ultra (read December 22, 2026) lists plug-in installation as permitted in Utah, Maryland, Connecticut and Colorado, not Vermont, and showed the product as sold out. A footnote on the same page limits both the sale and the plug-and-play installation of this product to Utah, which does not match that four-state list; PromptQuorum could not resolve the difference. The link above is a plain product link, not a claim that any kit is certified or available in Vermont.',
+          'PromptQuorum could not confirm that any certified kit is on sale for Vermont homes. EcoFlow\'s US product page for the STREAM Ultra lists plug-in installation as permitted in Utah, Maryland, Connecticut and Colorado, not Vermont, and showed the product as sold out. A footnote on the same page limits both the sale and the plug-and-play installation of this product to Utah, which does not match that four-state list; PromptQuorum could not resolve the difference. The link above is a plain product link, not a claim that any kit is certified or available in Vermont.',
           'For the National Electrical Code, pv magazine USA (op-ed by the founders of GismoPower, October 28, 2026) says the code has no definition for plug-in solar. NFPA published six proposed Tentative Interim Amendments (Nos. 1951 to 1956) on October 22, 2026; NFPA memos dated December 3, 2026 state that each did not pass the Code-Making Panel 4 ballot, with an appeal closing date of December 8, 2026. PromptQuorum did not find whether an appeal was filed, or which NEC edition Vermont enforces.',
           '<strong>Want to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow vs. Anker vs. Zendure ecosystem comparison</a>.',
         ],
@@ -119,7 +119,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body5: {
         title: 'What Can a Vermont Household Expect to Save?',
         content: [
-          '<strong>Savings come only from electricity the household uses while the device produces, because § 256(e) pays nothing for exports.</strong> The US Energy Information Administration lists a Vermont average residential price of 25.77 cents per kWh for October 2026 and 24.65 cents for October 2025 (Electric Power Monthly, Table 5.6.A, read December 22, 2026). PromptQuorum has no Vermont yield figure, because output depends on roof, balcony orientation, shade and season.',
+          '<strong>Savings come from electricity the household uses while the device produces, because § 256(e) pays nothing for exports.</strong> The US Energy Information Administration lists a Vermont average residential price of 25.77 cents per kWh for October 2026 (preliminary) and 24.65 cents for October 2025 (Electric Power Monthly, Table 5.6.A). PromptQuorum has no Vermont yield figure, because output depends on roof, balcony orientation, shade and season.',
         ],
       },
       faq: {
@@ -170,7 +170,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Sources',
         items: [
           '[Vermont General Assembly: Act 149 (S.202) as enacted](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — statute text, signed June 16, 2026, effective July 1, 2026',
-          '[Internet Archive copy of Act 149 as enacted](http://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — PDF copy captured August 7, 2026, the file PromptQuorum read',
+          '[Internet Archive copy of Act 149 as enacted](https://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — PDF copy captured August 7, 2026, the file PromptQuorum read',
+          '[Internet Archive copy of the H.598 status page](https://web.archive.org/web/20260910091221/https://legislature.vermont.gov/bill/status/2026/H.598) — capture of September 10, 2026',
+          '[Internet Archive copy of the S.202 status page](https://web.archive.org/web/20261204061000/https://legislature.vermont.gov/bill/status/2026/S.202) — capture of December 4, 2026',
           '[Vermont General Assembly: S.202 bill status](https://legislature.vermont.gov/bill/status/2026/S.202) — signed by the Governor June 16, 2026',
           '[Vermont General Assembly: H.598 bill status](https://legislature.vermont.gov/bill/status/2026/H.598) — referred to committee January 7, 2026',
           '[UL Solutions: UL 3700 program announcement](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — January 8, 2026',
@@ -181,7 +183,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[pv magazine USA: NEC has no definition for plug-in solar](https://pv-magazine-usa.com/2026/10/28/our-national-electrical-code-has-no-definition-for-plug-in-solar-six-amendments-would-give-it-one/) — op-ed by the founders of GismoPower, October 28, 2026',
           '[Vermont Public: plug-in solar panels in New England](https://www.vermontpublic.org/local-news/2026-04-20/plug-in-solar-panels-new-england) — April 20, 2026',
           '[VECAN: plug-in solar in Vermont](https://www.vecan.net/energynews/plug-in-solar-coming-soon-to-a-porch-balcony-or-backyard-near-you) — summary of Act 149 for customers',
-          '[EcoFlow: STREAM Ultra US product page](https://us.ecoflow.com/products/stream-ultra) — states listed for plug-in installation, read December 22, 2026',
+          '[EcoFlow: STREAM Ultra US product page](https://us.ecoflow.com/products/stream-ultra) — states listed for plug-in installation',
           '[US EIA: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — average residential price by state, October 2026',
         ],
       },
@@ -224,7 +226,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Act 149 (S.202) am 16. Juni 2026 unterzeichnet; seit 1. Juli 2026 in Kraft (Sec. 6 des Gesetzes)',
           'Obergrenze von 1.200 W gesamter Wechselrichterleistung je Stromzähler; Smart Meter erforderlich',
-          'UL 3700 gehört zur Gerätedefinition des Gesetzes; PromptQuorum konnte kein zertifiziertes Set im Verkauf für Vermont bestätigen (gelesen am 22. Dezember 2026)',
+          'UL 3700 gehört zur Gerätedefinition des Gesetzes; PromptQuorum konnte kein zertifiziertes Set im Verkauf für Vermont bestätigen',
         ],
         updatedDate: '2026-12',
       },
@@ -238,13 +240,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Nach 30 V.S.A. § 256(a) darf ein Kunde Plug-in-Photovoltaikgeräte mit bis zu 1.200 W gesamter Wechselrichterleistung je Stromzähler installieren, und zwar nur an Anlagen mit Smart Metern.',
           'Eine gesetzeskonforme Installation braucht keine Netzanschlussvereinbarung, keine vorherige Zustimmung des Versorgers und keine Gebühr (§ 256(b)-(c)); Net Metering ist ausgeschlossen (§ 256(e)).',
           'Mieter informieren den Vermieter mindestens 10 Tage vorher (§ 256(g)); das Gesetz betrifft außerdem Grundstücksvereinbarungen (27 V.S.A. § 544) und kommunale Bebauungsvorschriften (24 V.S.A. § 4413(g)).',
-          'Die Gerätedefinition des Gesetzes nennt UL 3700 oder eine gleichwertige Zertifizierung. Hoymiles gab am 16. Dezember 2026 eine UL-3700-Zertifizierung auf Systemebene bekannt; PromptQuorum konnte nicht bestätigen, dass ein zertifiziertes Set für Vermont im Verkauf ist.',
+          'Die Gerätedefinition des Gesetzes nennt UL 3700 oder eine gleichwertige Zertifizierung. Hoymiles erklärte am 16. Dezember 2026, eine UL-3700-Zertifizierung auf Systemebene erhalten zu haben; PromptQuorum konnte nicht bestätigen, dass ein zertifiziertes Set für Vermont im Verkauf ist.',
         ],
       },
       body1: {
         title: 'Was schreibt Vermonts Act 149 (S.202) vor?',
         content: [
-          '<strong>Vermonts Act 149 fügt 30 V.S.A. § 256 hinzu: Ein Kunde darf je Stromzähler ein oder mehrere Plug-in-Photovoltaikgeräte mit bis zu 1.200 W gesamter Wechselrichterleistung installieren, und zwar nur an Anlagen mit Smart Metern.</strong> Nach § 256(b)-(c) unterliegt eine solche Installation nicht dem Verfahren nach § 248 (Certificate of Public Good), braucht keine Netzanschlussvereinbarung mit dem Versorger, und der Versorger darf weder seine Zustimmung, eine Installationsgebühr noch zusätzliche Steuerungen über das im Gerät Integrierte hinaus verlangen. Nach § 256(d) darf ein Versorger Kosten einer Überlastung des Anschlusses durch ein Gerät weiterhin geltend machen.',
+          '<strong>Vermonts Act 149 fügt 30 V.S.A. § 256 hinzu: Ein Kunde darf je Stromzähler ein oder mehrere Plug-in-Photovoltaikgeräte mit bis zu 1.200 W gesamter Wechselrichterleistung installieren, und zwar nur an Anlagen mit Smart Metern.</strong> Nach § 256(b)-(c) unterliegt eine solche Installation nicht dem Verfahren nach § 248, braucht keine Netzanschlussvereinbarung mit dem Versorger, und der Versorger darf weder seine Zustimmung, eine Installationsgebühr noch zusätzliche Steuerungen über das im Gerät Integrierte hinaus verlangen. Nach § 256(d) darf ein Versorger Kosten einer Überlastung des Anschlusses durch ein Gerät weiterhin geltend machen.',
           'Die Definition des Gesetzes (30 V.S.A. § 201(9)) erfasst ein Gerät, das für den Anschluss über ein in eine Steckdose gestecktes Kabel ausgelegt ist, über eine Funktion verhindert, bei einem Stromausfall das Gebäudenetz unter Spannung zu setzen, UL 3700 von UL Solutions oder eine gleichwertige Zertifizierung eines anderen Nationally Recognized Testing Laboratory (NRTL) erfüllt, nach IEEE 1547-2018 oder einem Nachfolgestandard installiert und betrieben wird und an ein Gebäude mit Netzanschluss angeschlossen ist. PromptQuorum hat den verabschiedeten Gesetzestext am 22. Dezember 2026 anhand einer Kopie des PDF im Internet Archive (erfasst am 7. August 2026) gelesen, weil die Website der Legislative automatisierte Zugriffe abwies.',
         ],
         columns: ['Feld', 'Vermont Act 149 (S.202)'],
@@ -273,7 +275,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Smart Meter, Versorger und Hausverkabelung',
         content: [
-          '<strong>Nach § 256(a) dürfen Plug-in-Geräte nur an Anlagen angeschlossen werden, die Smart Meter nutzen.</strong> PromptQuorum hat keine Liste gefunden, welche Kunden in Vermont einen haben; fragen Sie Ihren Versorger, zum Beispiel Green Mountain Power, Vermont Electric Cooperative oder Burlington Electric Department. Eine auf die Websites dieser Versorger beschränkte Suche am 22. Dezember 2026 lieferte keine Seite zu Plug-in-Solar; PromptQuorum hat diese Websites nicht Seite für Seite gelesen. Der Gesetzestext enthält keine Meldepflicht gegenüber dem Versorger, und VECAN, eine Interessengruppe in Vermont, berichtet dasselbe.',
+          '<strong>Nach § 256(a) dürfen Plug-in-Geräte nur an Anlagen angeschlossen werden, die Smart Meter nutzen.</strong> PromptQuorum hat keine Liste gefunden, welche Kunden in Vermont einen haben; fragen Sie Ihren Versorger, zum Beispiel Green Mountain Power, Vermont Electric Cooperative oder Burlington Electric Department. Eine auf die Websites dieser Versorger beschränkte Suche lieferte keine Seite zu Plug-in-Solar; PromptQuorum hat diese Websites nicht Seite für Seite gelesen. Der Gesetzestext enthält keine Meldepflicht gegenüber dem Versorger, und VECAN, eine Interessengruppe in Vermont, berichtet dasselbe.',
           'Der Gesetzestext enthält keine Pflicht zu einem eigenen Stromkreis oder zur Installation durch eine Elektrofachkraft; § 256(a) verlangt, dass das Gerät vorübergehend, aber sicher am Boden oder an einer Struktur befestigt ist. Vermont Public berichtete am 20. April 2026, Elektriker hätten Brandrisiken bei älterer Verkabelung angesprochen, und Elektroarbeiter und Feuerwehrleute hätten während des Gesetzgebungsverfahrens einen eigenen Stromkreis gefordert. UL Solutions nennt Überstrom, Rückspeisung und die Verträglichkeit mit FI-Schutzschaltern (GFCI) als Sicherheitsbedenken für Plug-in-Photovoltaiksysteme im Wohnbereich (Webinar-Seite vom 18. März 2026). Eine Elektrofachkraft kann den Stromkreis prüfen, bevor etwas eingesteckt wird.',
         ],
       },
@@ -285,12 +287,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'EcoFlow STREAM Ultra bei Amazon ansehen',
+            label: 'Preis der EcoFlow STREAM Ultra bei Amazon ansehen',
           },
         ],
         content: [
           '<strong>Die Definition des Gesetzes verlangt eine UL-3700-Zertifizierung durch UL Solutions oder ein gleichwertiges NRTL; deshalb ist wichtig, ab wann ein zertifiziertes Set existiert.</strong> UL Solutions kündigte sein UL-3700-Programm am 8. Januar 2026 an und beschreibt UL 3700 als Outline of Investigation. Hoymiles gab am 16. Dezember 2026 bekannt, was das Unternehmen als erste UL-3700-Zertifizierung auf Systemebene für ein Plug-in-Set bezeichnet. pv magazine USA (17. Dezember 2026) nennt CSA Group als Zertifizierer, listet eine feste Komponentenauswahl und berichtet über Zertifizierungen von Mikrowechselrichtern anderer Hersteller; ein Zertifikat nur für den Mikrowechselrichter deckt kein komplettes Set ab. Die Mitteilung von Hoymiles selbst nennt den Zertifizierer nur als „UL“; PromptQuorum konnte die Abweichung nicht auflösen. PromptQuorum hat das Zertifikat selbst nicht gelesen.',
-          'PromptQuorum konnte nicht bestätigen, dass ein zertifiziertes Set für Haushalte in Vermont im Verkauf ist. EcoFlows US-Produktseite zum STREAM Ultra (gelesen am 22. Dezember 2026) nennt die Plug-in-Installation als zulässig in Utah, Maryland, Connecticut und Colorado, nicht in Vermont, und zeigte das Produkt als ausverkauft. Eine Fußnote auf derselben Seite besagt, das Produkt sei nur in Utah zum Kauf und für die Plug-and-Play-Installation verfügbar, was nicht zu dieser Vier-Staaten-Liste passt; PromptQuorum konnte die Abweichung nicht auflösen. Der Link oben ist ein reiner Produktlink und keine Aussage, dass ein Set in Vermont zertifiziert oder erhältlich ist.',
+          'PromptQuorum konnte nicht bestätigen, dass ein zertifiziertes Set für Haushalte in Vermont im Verkauf ist. EcoFlows US-Produktseite zum STREAM Ultra nennt die Plug-in-Installation als zulässig in Utah, Maryland, Connecticut und Colorado, nicht in Vermont, und zeigte das Produkt als ausverkauft. Eine Fußnote auf derselben Seite besagt, das Produkt sei nur in Utah zum Kauf und für die Plug-and-Play-Installation verfügbar, was nicht zu dieser Vier-Staaten-Liste passt; PromptQuorum konnte die Abweichung nicht auflösen. Der Link oben ist ein reiner Produktlink und keine Aussage, dass ein Set in Vermont zertifiziert oder erhältlich ist.',
           'Zum National Electrical Code schreibt pv magazine USA (Gastbeitrag der GismoPower-Gründer vom 28. Oktober 2026), der Code enthalte keine Definition für Plug-in-Solar. NFPA veröffentlichte am 22. Oktober 2026 sechs vorgeschlagene Tentative Interim Amendments (Nr. 1951 bis 1956); NFPA-Memos vom 3. Dezember 2026 halten fest, dass keines die Abstimmung im Code-Making Panel 4 bestanden hat, mit einer Einspruchsfrist bis zum 8. Dezember 2026. PromptQuorum hat nicht gefunden, ob Einspruch eingelegt wurde oder welche NEC-Ausgabe Vermont anwendet.',
           '<strong>Hardware vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">Ökosystemvergleich EcoFlow vs. Anker vs. Zendure</a> an.',
         ],
@@ -298,7 +300,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body5: {
         title: 'Was kann ein Haushalt in Vermont sparen?',
         content: [
-          '<strong>Ersparnis entsteht nur durch Strom, den der Haushalt verbraucht, während das Gerät erzeugt, weil § 256(e) für Einspeisung nichts vergütet.</strong> Die US-Energieinformationsbehörde EIA nennt für Vermont einen durchschnittlichen Haushaltsstrompreis von 25,77 Cent je kWh für Oktober 2026 und 24,65 Cent für Oktober 2025 (Electric Power Monthly, Tabelle 5.6.A, gelesen am 22. Dezember 2026). PromptQuorum hat keinen Ertragswert für Vermont, denn die Leistung hängt von Dach oder Balkonausrichtung, Verschattung und Jahreszeit ab.',
+          '<strong>Ersparnis entsteht durch Strom, den der Haushalt verbraucht, während das Gerät erzeugt, weil § 256(e) für Einspeisung nichts vergütet.</strong> Die US-Energieinformationsbehörde EIA nennt für Vermont einen durchschnittlichen Haushaltsstrompreis von 25,77 Cent je kWh für Oktober 2026 (vorläufig) und 24,65 Cent für Oktober 2025 (Electric Power Monthly, Tabelle 5.6.A). PromptQuorum hat keinen Ertragswert für Vermont, denn die Leistung hängt von Dach oder Balkonausrichtung, Verschattung und Jahreszeit ab.',
         ],
       },
       faq: {
@@ -349,7 +351,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Quellen',
         items: [
           '[Vermont General Assembly: Act 149 (S.202) in der verabschiedeten Fassung](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — Gesetzestext, unterzeichnet am 16. Juni 2026, in Kraft seit 1. Juli 2026',
-          '[Internet-Archive-Kopie von Act 149 in der verabschiedeten Fassung](http://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — PDF-Kopie vom 7. August 2026, die Datei, die PromptQuorum gelesen hat',
+          '[Internet-Archive-Kopie von Act 149 in der verabschiedeten Fassung](https://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — PDF-Kopie vom 7. August 2026, die Datei, die PromptQuorum gelesen hat',
+          '[Kopie der Statusseite von H.598 im Internet Archive](https://web.archive.org/web/20260910091221/https://legislature.vermont.gov/bill/status/2026/H.598) — Erfassung vom 10. September 2026',
+          '[Kopie der Statusseite von S.202 im Internet Archive](https://web.archive.org/web/20261204061000/https://legislature.vermont.gov/bill/status/2026/S.202) — Erfassung vom 4. Dezember 2026',
           '[Vermont General Assembly: Status von S.202](https://legislature.vermont.gov/bill/status/2026/S.202) — vom Gouverneur am 16. Juni 2026 unterzeichnet',
           '[Vermont General Assembly: Status von H.598](https://legislature.vermont.gov/bill/status/2026/H.598) — am 7. Januar 2026 an einen Ausschuss überwiesen',
           '[UL Solutions: Ankündigung des UL-3700-Programms](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 8. Januar 2026',
@@ -360,7 +364,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[pv magazine USA: Der NEC enthält keine Definition für Plug-in-Solar](https://pv-magazine-usa.com/2026/10/28/our-national-electrical-code-has-no-definition-for-plug-in-solar-six-amendments-would-give-it-one/) — Gastbeitrag der GismoPower-Gründer, 28. Oktober 2026',
           '[Vermont Public: Plug-in-Solarmodule in Neuengland](https://www.vermontpublic.org/local-news/2026-04-20/plug-in-solar-panels-new-england) — 20. April 2026',
           '[VECAN: Plug-in-Solar in Vermont](https://www.vecan.net/energynews/plug-in-solar-coming-soon-to-a-porch-balcony-or-backyard-near-you) — Zusammenfassung von Act 149 für Kunden',
-          '[EcoFlow: US-Produktseite zum STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — genannte Bundesstaaten für die Plug-in-Installation, gelesen am 22. Dezember 2026',
+          '[EcoFlow: US-Produktseite zum STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — genannte Bundesstaaten für die Plug-in-Installation',
           '[US-EIA: Electric Power Monthly, Tabelle 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — durchschnittlicher Haushaltsstrompreis nach Bundesstaat, Oktober 2026',
         ],
       },
@@ -403,7 +407,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           "Act 149 (S.202) signé le 16 juin 2026 ; en vigueur depuis le 1er juillet 2026 (section 6 de la loi)",
           "Plafond de 1 200 W de capacité d'onduleur cumulée par compteur électrique ; compteur intelligent requis",
-          "UL 3700 fait partie de la définition de la loi ; PromptQuorum n'a pas pu confirmer de kit certifié en vente pour le Vermont (lu le 22 décembre 2026)",
+          "UL 3700 fait partie de la définition de la loi ; PromptQuorum n'a pas pu confirmer de kit certifié en vente pour le Vermont",
         ],
         updatedDate: '2026-12',
       },
@@ -417,13 +421,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           "Selon 30 V.S.A. § 256(a), un client peut installer des dispositifs photovoltaïques enfichables jusqu'à 1 200 W de capacité d'onduleur cumulée par compteur électrique, uniquement sur des installations dotées de compteurs intelligents.",
           "Une installation conforme n'exige ni convention d'interconnexion, ni accord préalable du fournisseur, ni frais (§ 256(b)-(c)) ; le net metering est exclu (§ 256(e)).",
           "Les locataires préviennent le propriétaire au moins 10 jours à l'avance (§ 256(g)) ; la loi touche aussi les clauses de lotissement (27 V.S.A. § 544) et les règlements d'urbanisme communaux (24 V.S.A. § 4413(g)).",
-          "La définition de la loi nomme UL 3700 ou une certification équivalente. Hoymiles a annoncé le 16 décembre 2026 une certification UL 3700 au niveau du système ; PromptQuorum n'a pas pu confirmer qu'un kit certifié est en vente pour le Vermont.",
+          "La définition de la loi nomme UL 3700 ou une certification équivalente. Hoymiles a déclaré le 16 décembre 2026 avoir obtenu une certification UL 3700 au niveau du système ; PromptQuorum n'a pas pu confirmer qu'un kit certifié est en vente pour le Vermont.",
         ],
       },
       body1: {
         title: "Que prévoit l'Act 149 (S.202) du Vermont ?",
         content: [
-          "<strong>L'Act 149 du Vermont ajoute 30 V.S.A. § 256 : un client peut installer un ou plusieurs dispositifs photovoltaïques enfichables par compteur électrique, jusqu'à 1 200 W de capacité d'onduleur cumulée, uniquement sur des installations dotées de compteurs intelligents.</strong> Selon § 256(b)-(c), une telle installation n'est pas soumise à l'examen du § 248 (certificate of public good), n'exige pas de convention d'interconnexion avec le fournisseur, et celui-ci ne peut exiger ni son accord, ni des frais d'installation, ni des commandes supplémentaires au-delà de ce que le dispositif intègre. Selon § 256(d), un fournisseur peut toujours récupérer les coûts d'une surcharge du branchement causée par un dispositif.",
+          "<strong>L'Act 149 du Vermont ajoute 30 V.S.A. § 256 : un client peut installer un ou plusieurs dispositifs photovoltaïques enfichables par compteur électrique, jusqu'à 1 200 W de capacité d'onduleur cumulée, uniquement sur des installations dotées de compteurs intelligents.</strong> Selon § 256(b)-(c), une telle installation n'est pas soumise à l'examen du § 248, n'exige pas de convention d'interconnexion avec le fournisseur, et celui-ci ne peut exiger ni son accord, ni des frais d'installation, ni des commandes supplémentaires au-delà de ce que le dispositif intègre. Selon § 256(d), un fournisseur peut toujours récupérer les coûts d'une surcharge du branchement causée par un dispositif.",
           "La définition de la loi (30 V.S.A. § 201(9)) couvre un dispositif conçu pour se raccorder par un cordon branché dans une prise, doté d'une fonction qui l'empêche de mettre sous tension le réseau du bâtiment pendant une coupure, conforme à UL 3700 de UL Solutions ou à une certification équivalente d'un autre Nationally Recognized Testing Laboratory (NRTL), installé et exploité selon IEEE 1547-2018 ou une norme successeur, et raccordé à un bâtiment lui-même relié au réseau. PromptQuorum a lu le texte adopté le 22 décembre 2026 d’après une copie du PDF dans l’Internet Archive (capturée le 7 août 2026), car le site de la législature refusait les accès automatisés.",
         ],
         columns: ['Champ', 'Vermont Act 149 (S.202)'],
@@ -452,7 +456,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Compteurs intelligents, fournisseurs et câblage du logement',
         content: [
-          "<strong>Selon § 256(a), les dispositifs enfichables ne se raccordent qu'à des installations utilisant des compteurs intelligents.</strong> PromptQuorum n'a pas trouvé de liste des clients du Vermont qui en ont un ; interrogez votre fournisseur, par exemple Green Mountain Power, Vermont Electric Cooperative ou Burlington Electric Department. Une recherche limitée aux sites de ces fournisseurs le 22 décembre 2026 n’a renvoyé aucune page sur le solaire enfichable ; PromptQuorum n’a pas lu ces sites page par page. Le texte de la loi ne comporte aucune obligation d'informer le fournisseur, et VECAN, un groupe de défense du Vermont, le rapporte aussi.",
+          "<strong>Selon § 256(a), les dispositifs enfichables ne se raccordent qu'à des installations utilisant des compteurs intelligents.</strong> PromptQuorum n'a pas trouvé de liste des clients du Vermont qui en ont un ; interrogez votre fournisseur, par exemple Green Mountain Power, Vermont Electric Cooperative ou Burlington Electric Department. Une recherche limitée aux sites de ces fournisseurs n’a renvoyé aucune page sur le solaire enfichable ; PromptQuorum n’a pas lu ces sites page par page. Le texte de la loi ne comporte aucune obligation d'informer le fournisseur, et VECAN, un groupe de défense du Vermont, le rapporte aussi.",
           "Le texte de la loi ne comporte ni circuit dédié ni installation par un électricien obligatoires ; § 256(a) demande que le dispositif soit fixé de façon temporaire mais sûre au sol ou à une structure. Vermont Public a rapporté le 20 avril 2026 que des électriciens avaient évoqué des risques d'incendie avec un câblage ancien et que des électriciens du secteur et des pompiers avaient demandé un circuit dédié pendant l'examen du projet. UL Solutions cite la surintensité, le retour d'énergie et la compatibilité avec les disjoncteurs différentiels (GFCI) parmi ses préoccupations de sécurité résidentielle pour les systèmes photovoltaïques enfichables (page de webinaire du 18 mars 2026). Un électricien agréé peut vérifier le circuit avant de brancher quoi que ce soit.",
         ],
       },
@@ -464,12 +468,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: "Voir l'EcoFlow STREAM Ultra sur Amazon",
+            label: "Voir le prix de l'EcoFlow STREAM Ultra sur Amazon",
           },
         ],
         content: [
           "<strong>La définition de la loi exige une certification UL 3700 par UL Solutions ou un NRTL équivalent ; la date à laquelle un kit certifié existe compte donc.</strong> UL Solutions a annoncé son programme UL 3700 le 8 janvier 2026 et décrit UL 3700 comme un Outline of Investigation. Hoymiles a annoncé le 16 décembre 2026 ce qu'elle présente comme la première certification UL 3700 au niveau du système pour un kit enfichable. pv magazine USA (17 décembre 2026) nomme CSA Group comme certificateur, liste un ensemble fixe de composants et rapporte des certifications de micro-onduleurs d'autres fabricants ; un certificat limité au micro-onduleur ne couvre pas un kit complet. Le communiqué de Hoymiles lui-même ne nomme le certificateur que « UL » ; PromptQuorum n’a pas pu lever cet écart. PromptQuorum n'a pas lu le certificat lui-même.",
-          "PromptQuorum n'a pas pu confirmer qu'un kit certifié est en vente pour les foyers du Vermont. La page produit américaine d'EcoFlow pour le STREAM Ultra (lue le 22 décembre 2026) indique l'installation enfichable comme autorisée dans l'Utah, le Maryland, le Connecticut et le Colorado, pas dans le Vermont, et affichait le produit comme épuisé. Une note de bas de page de la même page indique que le produit n’est disponible à la vente et à l’installation plug-and-play que dans l’Utah, ce qui ne correspond pas à cette liste de quatre États ; PromptQuorum n’a pas pu lever cet écart. Le lien ci-dessus est un simple lien produit, pas une affirmation qu'un kit est certifié ou disponible dans le Vermont.",
+          "PromptQuorum n'a pas pu confirmer qu'un kit certifié est en vente pour les foyers du Vermont. La page produit américaine d'EcoFlow pour le STREAM Ultra indique l'installation enfichable comme autorisée dans l'Utah, le Maryland, le Connecticut et le Colorado, pas dans le Vermont, et affichait le produit comme épuisé. Une note de bas de page de la même page indique que le produit n’est disponible à la vente et à l’installation plug-and-play que dans l’Utah, ce qui ne correspond pas à cette liste de quatre États ; PromptQuorum n’a pas pu lever cet écart. Le lien ci-dessus est un simple lien produit, pas une affirmation qu'un kit est certifié ou disponible dans le Vermont.",
           "Pour le National Electrical Code, pv magazine USA (tribune des fondateurs de GismoPower, 28 octobre 2026) écrit que le code ne définit pas le solaire enfichable. NFPA a publié le 22 octobre 2026 six Tentative Interim Amendments proposés (nos 1951 à 1956) ; des notes de NFPA datées du 3 décembre 2026 indiquent qu'aucun n'a réussi le vote du Code-Making Panel 4, avec une date limite de recours au 8 décembre 2026. PromptQuorum n'a pas trouvé si un recours a été déposé, ni quelle édition du NEC le Vermont applique.",
           "<strong>Comparer du matériel ?</strong> Consultez les <a href='/fr/balcony-solar/best-balcony-solar-home-battery-us-2026' class='text-primary hover:underline'>meilleurs choix de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href='/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar' class='text-primary hover:underline'>comparaison des écosystèmes EcoFlow, Anker et Zendure</a>.",
         ],
@@ -477,7 +481,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body5: {
         title: 'Combien un foyer du Vermont peut-il économiser ?',
         content: [
-          "<strong>L'économie vient uniquement de l'électricité que le foyer consomme pendant que le dispositif produit, car § 256(e) ne paie rien pour l'injection.</strong> L'Energy Information Administration américaine indique pour le Vermont un prix résidentiel moyen de 25,77 cents par kWh en octobre 2026 et de 24,65 cents en octobre 2025 (Electric Power Monthly, tableau 5.6.A, lu le 22 décembre 2026). PromptQuorum n'a pas de chiffre de production pour le Vermont, car le rendement dépend de l'orientation du toit ou du balcon, de l'ombre et de la saison.",
+          "<strong>L'économie vient de l'électricité que le foyer consomme pendant que le dispositif produit, car § 256(e) ne paie rien pour l'injection.</strong> L'Energy Information Administration américaine indique pour le Vermont un prix résidentiel moyen de 25,77 cents par kWh en octobre 2026 (provisoire) et de 24,65 cents en octobre 2025 (Electric Power Monthly, tableau 5.6.A). PromptQuorum n'a pas de chiffre de production pour le Vermont, car le rendement dépend de l'orientation du toit ou du balcon, de l'ombre et de la saison.",
         ],
       },
       faq: {
@@ -528,7 +532,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Sources',
         items: [
           "[Vermont General Assembly : Act 149 (S.202) tel qu'adopté](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — texte de loi, signé le 16 juin 2026, en vigueur le 1er juillet 2026",
-          "[Copie Internet Archive de l'Act 149 tel qu'adopté](http://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — copie du PDF du 7 août 2026, le fichier lu par PromptQuorum",
+          "[Copie Internet Archive de l'Act 149 tel qu'adopté](https://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — copie du PDF du 7 août 2026, le fichier lu par PromptQuorum",
+          '[Copie de la page d’état de H.598 dans l’Internet Archive](https://web.archive.org/web/20260910091221/https://legislature.vermont.gov/bill/status/2026/H.598) — capture du 10 septembre 2026',
+          '[Copie de la page d’état de S.202 dans l’Internet Archive](https://web.archive.org/web/20261204061000/https://legislature.vermont.gov/bill/status/2026/S.202) — capture du 4 décembre 2026',
           "[Vermont General Assembly : statut de S.202](https://legislature.vermont.gov/bill/status/2026/S.202) — signé par le gouverneur le 16 juin 2026",
           "[Vermont General Assembly : statut de H.598](https://legislature.vermont.gov/bill/status/2026/H.598) — renvoyé en commission le 7 janvier 2026",
           "[UL Solutions : annonce du programme UL 3700](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 8 janvier 2026",
@@ -539,7 +545,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           "[pv magazine USA : le NEC ne définit pas le solaire enfichable](https://pv-magazine-usa.com/2026/10/28/our-national-electrical-code-has-no-definition-for-plug-in-solar-six-amendments-would-give-it-one/) — tribune des fondateurs de GismoPower, 28 octobre 2026",
           "[Vermont Public : panneaux solaires enfichables en Nouvelle-Angleterre](https://www.vermontpublic.org/local-news/2026-04-20/plug-in-solar-panels-new-england) — 20 avril 2026",
           "[VECAN : le solaire enfichable dans le Vermont](https://www.vecan.net/energynews/plug-in-solar-coming-soon-to-a-porch-balcony-or-backyard-near-you) — résumé de l'Act 149 pour les clients",
-          "[EcoFlow : page produit américaine du STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — États indiqués pour l'installation enfichable, lue le 22 décembre 2026",
+          "[EcoFlow : page produit américaine du STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — États indiqués pour l'installation enfichable",
           "[US EIA : Electric Power Monthly, tableau 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — prix résidentiel moyen par État, octobre 2026",
         ],
       },
@@ -582,7 +588,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Act 149（S.202）は2026年6月16日に署名され、2026年7月1日から施行（同法第6条）',
           '電気メーター1台あたりインバーター容量の合計1,200Wが上限。スマートメーターが必要',
-          'UL 3700は同法の機器の定義に含まれる。PromptQuorumは、バーモント州向けに販売されている認証済みキットを確認できていません（2026年12月22日に読み取り）',
+          'UL 3700は同法の機器の定義に含まれる。PromptQuorumは、バーモント州向けに販売されている認証済みキットを確認できていません',
         ],
         updatedDate: '2026-12',
       },
@@ -596,13 +602,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '30 V.S.A. § 256(a)により、顧客は電気メーター1台あたりインバーター容量の合計1,200Wまでのプラグイン型太陽光機器を設置でき、スマートメーターを使う設備に限られます。',
           '条件を満たす設置には、系統連系契約、事前の電力会社の承認、電力会社への手数料が不要です（§ 256(b)-(c)）。ネットメータリングは対象外です（§ 256(e)）。',
           '賃借人は家主に10日以上前に通知します（§ 256(g)）。同法は、土地・建物に付随する制限（27 V.S.A. § 544）と自治体のゾーニング条例（24 V.S.A. § 4413(g)）にも及びます。',
-          '同法の機器の定義は、UL 3700またはそれと同等の認証を挙げています。Hoymilesは2026年12月16日、システムレベルのUL 3700認証を発表しました。PromptQuorumは、バーモント州向けに認証済みキットが販売されているとは確認できていません。',
+          '同法の機器の定義は、UL 3700またはそれと同等の認証を挙げています。Hoymilesは2026年12月16日、システムレベルのUL 3700認証を取得したと発表しました。PromptQuorumは、バーモント州向けに認証済みキットが販売されているとは確認できていません。',
         ],
       },
       body1: {
         title: 'バーモント州のAct 149（S.202）は何を定めているか？',
         content: [
-          '<strong>バーモント州のAct 149は30 V.S.A. § 256を追加し、顧客が電気メーター1台あたり1台以上のプラグイン型太陽光機器を、インバーター容量の合計1,200Wまで設置できるとしています。対象はスマートメーターを使う設備に限られます。</strong> § 256(b)-(c)によれば、この設置は§ 248の審査（公益事業認可）の対象外で、電力会社との系統連系契約は不要です。電力会社は、承認、設置手数料、機器に組み込まれているもの以外の追加制御を求められません。§ 256(d)により、機器による引込線の過負荷に伴う費用を電力会社が回収することは引き続き可能です。',
+          '<strong>バーモント州のAct 149は30 V.S.A. § 256を追加し、顧客が電気メーター1台あたり1台以上のプラグイン型太陽光機器を、インバーター容量の合計1,200Wまで設置できるとしています。対象はスマートメーターを使う設備に限られます。</strong> § 256(b)-(c)によれば、この設置は§ 248の審査の対象外で、電力会社との系統連系契約は不要です。電力会社は、承認、設置手数料、機器に組み込まれているもの以外の追加制御を求められません。§ 256(d)により、機器による引込線の過負荷に伴う費用を電力会社が回収することは引き続き可能です。',
           '同法の定義（30 V.S.A. § 201(9)）は、コンセントに差し込むコードで建物の電気設備に接続するよう設計され、停電時に建物の配線へ通電しない機能を備え、UL SolutionsによるUL 3700または他のNationally Recognized Testing Laboratory（NRTL）による同等の認証を満たし、IEEE 1547-2018またはその後継規格に沿って設置・運用され、系統に接続された建物に接続される機器を対象とします。PromptQuorumは、州議会のサイトが自動アクセスを拒否したため、制定された条文を、Internet Archiveにある同PDFの保存コピー（2026年8月7日取得）で2026年12月22日に読み取りました。',
         ],
         columns: ['項目', 'バーモント州 Act 149（S.202）'],
@@ -631,7 +637,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'スマートメーター、電力会社、住宅の配線',
         content: [
-          '<strong>§ 256(a)は、プラグイン型機器をスマートメーターを使う設備にのみ接続できると定めています。</strong> PromptQuorumは、バーモント州のどの顧客がスマートメーターを持つかの一覧を見つけられませんでした。Green Mountain Power、Vermont Electric Cooperative、Burlington Electric Departmentなど、お客様の電力会社にご確認ください。2026年12月22日にこれらの電力会社のサイトに限定して検索しましたが、プラグイン型太陽光のページは出てきませんでした。PromptQuorumはこれらのサイトをページごとには読んでいません。法文には電力会社への通知義務はなく、バーモント州の支援団体VECANも同じ内容を伝えています。',
+          '<strong>§ 256(a)は、プラグイン型機器をスマートメーターを使う設備にのみ接続できると定めています。</strong> PromptQuorumは、バーモント州のどの顧客がスマートメーターを持つかの一覧を見つけられませんでした。Green Mountain Power、Vermont Electric Cooperative、Burlington Electric Departmentなど、お客様の電力会社にご確認ください。これらの電力会社のサイトに限定して検索しましたが、プラグイン型太陽光のページは出てきませんでした。PromptQuorumはこれらのサイトをページごとには読んでいません。法文には電力会社への通知義務はなく、バーモント州の支援団体VECANも同じ内容を伝えています。',
           '法文には、専用回路の設置や電気技術者による設置の要件はありません。§ 256(a)は、機器が地面または構造物に一時的かつ確実に固定されることを求めています。Vermont Publicは2026年4月20日、電気技術者が古い配線による火災リスクを指摘し、法案審議中に電気工事従事者と消防士が専用回路を求めていたと報じました。UL Solutionsは、住宅向けプラグイン型太陽光システムの安全上の懸念として、過電流、逆流、GFCI（漏電遮断器）との適合性を挙げています（2026年3月18日付のウェビナーページ）。何かを差し込む前に、有資格の電気技術者が回路を確認できます。',
         ],
       },
@@ -643,12 +649,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'AmazonでEcoFlow STREAM Ultraを見る',
+            label: 'AmazonでEcoFlow STREAM Ultraの価格を見る',
           },
         ],
         content: [
           '<strong>同法の定義は、UL Solutionsまたはそれと同等のNRTLによるUL 3700認証を求めているため、認証済みキットがいつ存在するかが重要です。</strong> UL Solutionsは2026年1月8日にUL 3700プログラムを発表し、UL 3700をOutline of Investigationと説明しています。Hoymilesは2026年12月16日、プラグイン型キット初のシステムレベルUL 3700認証と称するものを発表しました。pv magazine USA（2026年12月17日）は認証機関をCSA Groupとし、決まった構成部品を挙げ、他社のマイクロインバーター単体の認証も伝えています。マイクロインバーターだけの認証は、キット全体をカバーしません。Hoymiles自身の発表は認証機関を「UL」とだけ記しており、PromptQuorumはこの食い違いを解消できませんでした。PromptQuorumは認証書そのものは読んでいません。',
-          'PromptQuorumは、バーモント州の家庭向けに認証済みキットが販売されているとは確認できていません。EcoFlowの米国向けSTREAM Ultra製品ページ（2026年12月22日に読み取り）は、プラグイン設置が可能な州としてユタ、メリーランド、コネチカット、コロラドを挙げており、バーモントは含まれず、製品は売り切れ表示でした。同ページの脚注には、この製品はユタ州でのみ販売およびプラグアンドプレイ設置が可能とあり、4州のリストと一致しません。PromptQuorumはこの食い違いを解消できませんでした。上のリンクは通常の製品リンクであり、どのキットもバーモント州で認証済みまたは購入可能だという主張ではありません。',
+          'PromptQuorumは、バーモント州の家庭向けに認証済みキットが販売されているとは確認できていません。EcoFlowの米国向けSTREAM Ultra製品ページは、プラグイン設置が可能な州としてユタ、メリーランド、コネチカット、コロラドを挙げており、バーモントは含まれず、製品は売り切れ表示でした。同ページの脚注には、この製品はユタ州でのみ販売およびプラグアンドプレイ設置が可能とあり、4州のリストと一致しません。PromptQuorumはこの食い違いを解消できませんでした。上のリンクは通常の製品リンクであり、どのキットもバーモント州で認証済みまたは購入可能だという主張ではありません。',
           'National Electrical Codeについて、pv magazine USA（GismoPower創業者による2026年10月28日の寄稿）は、同規格にプラグイン型太陽光の定義はないと述べています。NFPAは2026年10月22日に、提案段階のTentative Interim Amendment 6件（No. 1951〜1956）を公表しました。2026年12月3日付のNFPAのメモは、いずれもCode-Making Panel 4の投票を通過しなかったと記し、異議申し立ての期限は2026年12月8日でした。PromptQuorumは、異議申し立てがあったかどうか、またバーモント州がNECのどの版を採用しているかを見つけられませんでした。',
           '<strong>機器を比較しますか？</strong> <a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国製ホームバッテリーの最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。',
         ],
@@ -656,7 +662,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body5: {
         title: 'バーモント州の家庭はどれくらい節約できるか？',
         content: [
-          '<strong>§ 256(e)は逆潮流分に対価を支払わないため、節約になるのは、機器が発電している間に家庭で使った電力だけです。</strong> 米国エネルギー情報局（EIA）は、バーモント州の住宅用平均電力価格を、2026年10月は1kWhあたり25.77セント、2025年10月は24.65セントとしています（Electric Power Monthly、表5.6.A、2026年12月22日に読み取り）。発電量は屋根やバルコニーの向き、日陰、季節に左右されるため、PromptQuorumはバーモント州向けの発電量の数値を持っていません。',
+          '<strong>§ 256(e)は逆潮流分に対価を支払わないため、節約になるのは、機器が発電している間に家庭で使った電力分です。</strong> 米国エネルギー情報局（EIA）は、バーモント州の住宅用平均電力価格を、2026年10月は1kWhあたり25.77セント（暫定値）、2025年10月は24.65セントとしています（Electric Power Monthly、表5.6.A）。発電量は屋根やバルコニーの向き、日陰、季節に左右されるため、PromptQuorumはバーモント州向けの発電量の数値を持っていません。',
         ],
       },
       faq: {
@@ -707,7 +713,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '出典',
         items: [
           '[Vermont General Assembly：Act 149（S.202）制定版](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — 法文。2026年6月16日署名、2026年7月1日施行',
-          '[Act 149制定版のInternet Archive写し](http://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — 2026年8月7日取得のPDF写し。PromptQuorumが読んだファイル',
+          '[Act 149制定版のInternet Archive写し](https://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — 2026年8月7日取得のPDF写し。PromptQuorumが読んだファイル',
+          '[H.598の進行状況ページのInternet Archive保存コピー](https://web.archive.org/web/20260910091221/https://legislature.vermont.gov/bill/status/2026/H.598) — 2026年9月10日取得',
+          '[S.202の進行状況ページのInternet Archive保存コピー](https://web.archive.org/web/20261204061000/https://legislature.vermont.gov/bill/status/2026/S.202) — 2026年12月4日取得',
           '[Vermont General Assembly：S.202の状況](https://legislature.vermont.gov/bill/status/2026/S.202) — 2026年6月16日に知事が署名',
           '[Vermont General Assembly：H.598の状況](https://legislature.vermont.gov/bill/status/2026/H.598) — 2026年1月7日に委員会へ付託',
           '[UL Solutions：UL 3700プログラムの発表](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 2026年1月8日',
@@ -718,7 +726,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[pv magazine USA：NECにプラグイン型太陽光の定義はない](https://pv-magazine-usa.com/2026/10/28/our-national-electrical-code-has-no-definition-for-plug-in-solar-six-amendments-would-give-it-one/) — GismoPower創業者による寄稿、2026年10月28日',
           '[Vermont Public：ニューイングランドのプラグイン型ソーラーパネル](https://www.vermontpublic.org/local-news/2026-04-20/plug-in-solar-panels-new-england) — 2026年4月20日',
           '[VECAN：バーモント州のプラグイン型太陽光](https://www.vecan.net/energynews/plug-in-solar-coming-soon-to-a-porch-balcony-or-backyard-near-you) — 顧客向けのAct 149の要約',
-          '[EcoFlow：STREAM Ultraの米国製品ページ](https://us.ecoflow.com/products/stream-ultra) — プラグイン設置が可能な州の記載、2026年12月22日に読み取り',
+          '[EcoFlow：STREAM Ultraの米国製品ページ](https://us.ecoflow.com/products/stream-ultra) — プラグイン設置が可能な州の記載',
           '[米国EIA：Electric Power Monthly、表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — 州別の住宅用平均価格、2026年10月',
         ],
       },
@@ -761,7 +769,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Act 149（S.202）于2026年6月16日签署，自2026年7月1日起生效（该法第6条）',
           '每个电表逆变器总容量上限1,200W；需要智能电表',
-          'UL 3700属于该法的设备定义；PromptQuorum无法确认有已认证的套件在佛蒙特州销售（2026年12月22日读取）',
+          'UL 3700属于该法的设备定义；PromptQuorum无法确认有已认证的套件在佛蒙特州销售',
         ],
         updatedDate: '2026-12',
       },
@@ -775,13 +783,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '根据30 V.S.A. § 256(a)，用户可为每个电表安装逆变器总容量最高1,200W的插电式光伏设备，且仅限使用智能电表的系统。',
           '符合规定的安装无需并网协议、无需事先获得电力公司批准、无需向电力公司缴费（§ 256(b)-(c)）；净计量不适用（§ 256(e)）。',
           '租户须至少提前10天通知房东（§ 256(g)）；该法还涉及地契限制条款（27 V.S.A. § 544）和市政分区条例（24 V.S.A. § 4413(g)）。',
-          '该法的设备定义提到UL 3700或同等认证。Hoymiles于2026年12月16日宣布获得系统级UL 3700认证；PromptQuorum无法确认有已认证的套件在佛蒙特州销售。',
+          '该法的设备定义提到UL 3700或同等认证。Hoymiles于2026年12月16日称已获得系统级UL 3700认证；PromptQuorum无法确认有已认证的套件在佛蒙特州销售。',
         ],
       },
       body1: {
         title: '佛蒙特州Act 149（S.202）有哪些要求？',
         content: [
-          '<strong>佛蒙特州Act 149新增了30 V.S.A. § 256：用户可为每个电表安装一台或多台插电式光伏设备，逆变器总容量最高1,200W，且仅限使用智能电表的系统。</strong> 依据§ 256(b)-(c)，此类安装不受§ 248审查（公共利益证书）约束，无需与电力公司签订并网协议，电力公司不得要求其批准、安装费用或设备自带功能之外的额外控制装置。依据§ 256(d)，电力公司仍可就设备造成的供电线路过载收回相关费用。',
+          '<strong>佛蒙特州Act 149新增了30 V.S.A. § 256：用户可为每个电表安装一台或多台插电式光伏设备，逆变器总容量最高1,200W，且仅限使用智能电表的系统。</strong> 依据§ 256(b)-(c)，此类安装不受§ 248审查约束，无需与电力公司签订并网协议，电力公司不得要求其批准、安装费用或设备自带功能之外的额外控制装置。依据§ 256(d)，电力公司仍可就设备造成的供电线路过载收回相关费用。',
           '该法的定义（30 V.S.A. § 201(9)）涵盖这样的设备：设计为通过插入插座的电源线连接到建筑电气系统；具备在停电时防止向建筑配线送电的功能；符合UL Solutions的UL 3700，或其他国家认可测试实验室（NRTL）的同等认证；按IEEE 1547-2018或其后续标准安装和运行；并连接到已接入电网的建筑。由于州议会网站拒绝自动访问，PromptQuorum于2026年12月22日通过Internet Archive上该PDF的存档副本（2026年8月7日抓取）读取了已颁布的法律文本。',
         ],
         columns: ['项目', '佛蒙特州 Act 149（S.202）'],
@@ -810,7 +818,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: '智能电表、电力公司与住宅线路',
         content: [
-          '<strong>§ 256(a)规定，插电式设备只能连接到使用智能电表的系统。</strong> PromptQuorum没有找到佛蒙特州哪些用户装有智能电表的清单，请向您的电力公司咨询，例如Green Mountain Power、Vermont Electric Cooperative或Burlington Electric Department。2026年12月22日仅限这些电力公司网站的搜索没有返回插电式太阳能页面；PromptQuorum没有逐页阅读这些网站。法律文本没有要求通知电力公司，佛蒙特州倡导组织VECAN也有同样的说法。',
+          '<strong>§ 256(a)规定，插电式设备只能连接到使用智能电表的系统。</strong> PromptQuorum没有找到佛蒙特州哪些用户装有智能电表的清单，请向您的电力公司咨询，例如Green Mountain Power、Vermont Electric Cooperative或Burlington Electric Department。仅限这些电力公司网站的搜索没有返回插电式太阳能页面；PromptQuorum没有逐页阅读这些网站。法律文本没有要求通知电力公司，佛蒙特州倡导组织VECAN也有同样的说法。',
           '法律文本没有专用回路或由电工安装的要求；§ 256(a)要求设备临时但牢固地固定在地面或结构上。Vermont Public于2026年4月20日报道，电工对老旧线路的火灾风险表示担忧，电气工人和消防员在法案审议期间曾要求设置专用回路。UL Solutions把过电流、电流倒灌和与GFCI（漏电保护器）的兼容性列为住宅插电式光伏系统的安全顾虑（2026年3月18日的网络研讨会页面）。在插上任何设备之前，有执照的电工可以检查该回路。',
         ],
       },
@@ -822,12 +830,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: '在 Amazon 查看 EcoFlow STREAM Ultra',
+            label: '在 Amazon 查看 EcoFlow STREAM Ultra 价格',
           },
         ],
         content: [
           '<strong>该法的定义要求获得UL Solutions或同等NRTL的UL 3700认证，因此已认证套件何时出现很重要。</strong> UL Solutions于2026年1月8日宣布其UL 3700计划，并将UL 3700描述为Outline of Investigation。Hoymiles于2026年12月16日宣布了其称为首个插电式套件系统级UL 3700认证的结果。pv magazine USA（2026年12月17日）称认证机构为CSA Group，列出了一组固定的组件，并报道了其他厂商微型逆变器层面的认证；仅有微型逆变器认证并不涵盖整套系统。Hoymiles自己的新闻稿仅将认证机构写作“UL”，PromptQuorum无法厘清这一差异。PromptQuorum没有读取认证证书本身。',
-          'PromptQuorum无法确认有已认证的套件在佛蒙特州家庭销售。EcoFlow美国站STREAM Ultra产品页（2026年12月22日读取）列出允许插电安装的州为犹他州、马里兰州、康涅狄格州和科罗拉多州，不含佛蒙特州，并显示该产品已售罄。同一页面的脚注称，该产品仅在犹他州可销售和即插即用安装，这与上述四州名单不一致；PromptQuorum无法厘清这一差异。上面的链接只是普通产品链接，并不表示任何套件在佛蒙特州已获认证或可购买。',
+          'PromptQuorum无法确认有已认证的套件在佛蒙特州家庭销售。EcoFlow美国站STREAM Ultra产品页列出允许插电安装的州为犹他州、马里兰州、康涅狄格州和科罗拉多州，不含佛蒙特州，并显示该产品已售罄。同一页面的脚注称，该产品仅在犹他州可销售和即插即用安装，这与上述四州名单不一致；PromptQuorum无法厘清这一差异。上面的链接只是普通产品链接，并不表示任何套件在佛蒙特州已获认证或可购买。',
           '关于国家电气规范（National Electrical Code），pv magazine USA（GismoPower创始人于2026年10月28日发表的评论文章）称该规范没有插电式太阳能的定义。NFPA于2026年10月22日公布了六项拟议的Tentative Interim Amendments（编号1951至1956）；NFPA 2026年12月3日的备忘录指出，这些提案均未通过Code-Making Panel 4的投票，上诉截止日期为2026年12月8日。PromptQuorum没有找到是否有人提出上诉，也没有找到佛蒙特州适用NEC的哪个版本。',
           '<strong>想比较硬件吗？</strong> 参见<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">当前美国阳台太阳能家庭电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow对比Anker对比Zendure生态系统对比</a>。',
         ],
@@ -835,7 +843,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body5: {
         title: '佛蒙特州家庭能节省多少？',
         content: [
-          '<strong>由于§ 256(e)不为馈入电网的电量付费，节省的只是设备发电期间家庭自己用掉的电量。</strong> 美国能源信息署（EIA）列出佛蒙特州住宅平均电价：2026年10月为每千瓦时25.77美分，2025年10月为24.65美分（Electric Power Monthly，表5.6.A，2026年12月22日读取）。发电量取决于屋顶或阳台朝向、遮挡和季节，因此PromptQuorum没有佛蒙特州的发电量数字。',
+          '<strong>由于§ 256(e)不为馈入电网的电量付费，节省的是设备发电期间家庭自己用掉的电量。</strong> 美国能源信息署（EIA）列出佛蒙特州住宅平均电价：2026年10月为每千瓦时25.77美分（初步数据），2025年10月为24.65美分（Electric Power Monthly，表5.6.A）。发电量取决于屋顶或阳台朝向、遮挡和季节，因此PromptQuorum没有佛蒙特州的发电量数字。',
         ],
       },
       faq: {
@@ -886,7 +894,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '来源',
         items: [
           '[Vermont General Assembly：Act 149（S.202）颁布版](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — 法律文本，2026年6月16日签署，2026年7月1日生效',
-          '[Act 149颁布版的Internet Archive副本](http://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — 2026年8月7日抓取的PDF副本，即PromptQuorum读取的文件',
+          '[Act 149颁布版的Internet Archive副本](https://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — 2026年8月7日抓取的PDF副本，即PromptQuorum读取的文件',
+          '[H.598状态页面的Internet Archive存档副本](https://web.archive.org/web/20260910091221/https://legislature.vermont.gov/bill/status/2026/H.598) — 2026年9月10日抓取',
+          '[S.202状态页面的Internet Archive存档副本](https://web.archive.org/web/20261204061000/https://legislature.vermont.gov/bill/status/2026/S.202) — 2026年12月4日抓取',
           '[Vermont General Assembly：S.202状态](https://legislature.vermont.gov/bill/status/2026/S.202) — 州长于2026年6月16日签署',
           '[Vermont General Assembly：H.598状态](https://legislature.vermont.gov/bill/status/2026/H.598) — 2026年1月7日转交委员会',
           '[UL Solutions：UL 3700计划发布](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 2026年1月8日',
@@ -897,7 +907,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[pv magazine USA：NEC没有插电式太阳能的定义](https://pv-magazine-usa.com/2026/10/28/our-national-electrical-code-has-no-definition-for-plug-in-solar-six-amendments-would-give-it-one/) — GismoPower创始人的评论文章，2026年10月28日',
           '[Vermont Public：新英格兰的插电式太阳能板](https://www.vermontpublic.org/local-news/2026-04-20/plug-in-solar-panels-new-england) — 2026年4月20日',
           '[VECAN：佛蒙特州的插电式太阳能](https://www.vecan.net/energynews/plug-in-solar-coming-soon-to-a-porch-balcony-or-backyard-near-you) — 面向用户的Act 149摘要',
-          '[EcoFlow：STREAM Ultra美国产品页](https://us.ecoflow.com/products/stream-ultra) — 列出的允许插电安装的州，2026年12月22日读取',
+          '[EcoFlow：STREAM Ultra美国产品页](https://us.ecoflow.com/products/stream-ultra) — 列出的允许插电安装的州',
           '[美国EIA：Electric Power Monthly，表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — 各州住宅平均电价，2026年10月',
         ],
       },
@@ -940,7 +950,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Act 149 (S.202) firmada el 16 de junio de 2026; vigente desde el 1 de julio de 2026 (sección 6 de la ley)',
           'Tope de 1.200 W de capacidad de inversor combinada por contador eléctrico; contador inteligente obligatorio',
-          'UL 3700 forma parte de la definición de dispositivo de la ley; PromptQuorum no pudo confirmar un kit certificado a la venta para Vermont (leído el 22 de diciembre de 2026)',
+          'UL 3700 forma parte de la definición de dispositivo de la ley; PromptQuorum no pudo confirmar un kit certificado a la venta para Vermont',
         ],
         updatedDate: '2026-12',
       },
@@ -954,13 +964,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Según 30 V.S.A. § 256(a), un cliente puede instalar dispositivos fotovoltaicos enchufables de hasta 1.200 W de capacidad de inversor combinada por contador eléctrico, y solo en sistemas con contadores inteligentes.',
           'Una instalación conforme no necesita acuerdo de interconexión, ni aprobación previa de la compañía eléctrica, ni tarifa alguna (§ 256(b)-(c)); el net metering queda excluido (§ 256(e)).',
           'Los inquilinos avisan al arrendador con al menos 10 días de antelación (§ 256(g)); la ley alcanza también a las restricciones de escritura (27 V.S.A. § 544) y a las ordenanzas municipales de zonificación (24 V.S.A. § 4413(g)).',
-          'La definición de dispositivo de la ley nombra UL 3700 o una certificación equivalente. Hoymiles anunció el 16 de diciembre de 2026 una certificación UL 3700 a nivel de sistema; PromptQuorum no pudo confirmar que haya un kit certificado a la venta para Vermont.',
+          'La definición de dispositivo de la ley nombra UL 3700 o una certificación equivalente. Hoymiles dijo el 16 de diciembre de 2026 que había obtenido una certificación UL 3700 a nivel de sistema; PromptQuorum no pudo confirmar que haya un kit certificado a la venta para Vermont.',
         ],
       },
       body1: {
         title: '¿Qué exige la Act 149 (S.202) de Vermont?',
         content: [
-          '<strong>La Act 149 de Vermont añade 30 V.S.A. § 256: un cliente puede instalar uno o varios dispositivos fotovoltaicos enchufables por contador eléctrico, hasta 1.200 W de capacidad de inversor combinada, y solo en sistemas con contadores inteligentes.</strong> Según § 256(b)-(c), esa instalación no está sujeta a la revisión del § 248 (certificate of public good), no necesita acuerdo de interconexión con la compañía, y esta no puede exigir su aprobación, una tarifa de instalación ni controles adicionales más allá de lo que integra el dispositivo. Según § 256(d), la compañía aún puede recuperar los costes de una sobrecarga del servicio causada por un dispositivo.',
+          '<strong>La Act 149 de Vermont añade 30 V.S.A. § 256: un cliente puede instalar uno o varios dispositivos fotovoltaicos enchufables por contador eléctrico, hasta 1.200 W de capacidad de inversor combinada, y solo en sistemas con contadores inteligentes.</strong> Según § 256(b)-(c), esa instalación no está sujeta a la revisión del § 248, no necesita acuerdo de interconexión con la compañía, y esta no puede exigir su aprobación, una tarifa de instalación ni controles adicionales más allá de lo que integra el dispositivo. Según § 256(d), la compañía aún puede recuperar los costes de una sobrecarga del servicio causada por un dispositivo.',
           'La definición de la ley (30 V.S.A. § 201(9)) abarca un dispositivo diseñado para conectarse mediante un cable enchufado a una toma, con una función que impide energizar la instalación del edificio durante un apagón, que cumple UL 3700 de UL Solutions o una certificación equivalente de otro Nationally Recognized Testing Laboratory (NRTL), que se instala y opera conforme a IEEE 1547-2018 o una norma sucesora, y que se conecta a un edificio conectado a la red. PromptQuorum leyó el texto promulgado el 22 de diciembre de 2026 a partir de una copia del PDF en Internet Archive (capturada el 7 de agosto de 2026), porque el sitio de la legislatura rechazaba los accesos automatizados.',
         ],
         columns: ['Campo', 'Vermont Act 149 (S.202)'],
@@ -989,7 +999,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Contadores inteligentes, compañías eléctricas y cableado de la vivienda',
         content: [
-          '<strong>Según § 256(a), los dispositivos enchufables solo se conectan a sistemas con contadores inteligentes.</strong> PromptQuorum no encontró una lista de qué clientes de Vermont tienen uno, así que pregunta a tu compañía, por ejemplo Green Mountain Power, Vermont Electric Cooperative o Burlington Electric Department. Una búsqueda limitada a los sitios de esas compañías el 22 de diciembre de 2026 no devolvió ninguna página sobre solar enchufable; PromptQuorum no leyó esos sitios página por página. El texto de la ley no contiene obligación de avisar a la compañía, y VECAN, un grupo de defensa de Vermont, lo indica igual.',
+          '<strong>Según § 256(a), los dispositivos enchufables solo se conectan a sistemas con contadores inteligentes.</strong> PromptQuorum no encontró una lista de qué clientes de Vermont tienen uno, así que pregunta a tu compañía, por ejemplo Green Mountain Power, Vermont Electric Cooperative o Burlington Electric Department. Una búsqueda limitada a los sitios de esas compañías no devolvió ninguna página sobre solar enchufable; PromptQuorum no leyó esos sitios página por página. El texto de la ley no contiene obligación de avisar a la compañía, y VECAN, un grupo de defensa de Vermont, lo indica igual.',
           'El texto de la ley no exige un circuito dedicado ni la instalación por un electricista; § 256(a) pide que el dispositivo esté fijado de forma temporal pero segura al suelo o a una estructura. Vermont Public informó el 20 de abril de 2026 de que electricistas plantearon riesgos de incendio con cableado antiguo y de que trabajadores eléctricos y bomberos pidieron un circuito dedicado mientras el proyecto estaba en trámite. UL Solutions cita la sobrecorriente, la inyección inversa y la compatibilidad con los interruptores diferenciales (GFCI) entre sus preocupaciones de seguridad residencial para los sistemas fotovoltaicos enchufables (página de seminario web del 18 de marzo de 2026). Un electricista con licencia puede revisar el circuito antes de enchufar nada.',
         ],
       },
@@ -1001,12 +1011,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'Ver el EcoFlow STREAM Ultra en Amazon',
+            label: 'Ver el precio del EcoFlow STREAM Ultra en Amazon',
           },
         ],
         content: [
           '<strong>La definición de la ley exige la certificación UL 3700 de UL Solutions o de un NRTL equivalente, por lo que importa desde cuándo existe un kit certificado.</strong> UL Solutions anunció su programa UL 3700 el 8 de enero de 2026 y describe UL 3700 como un Outline of Investigation. Hoymiles anunció el 16 de diciembre de 2026 lo que presenta como la primera certificación UL 3700 a nivel de sistema para un kit enchufable. pv magazine USA (17 de diciembre de 2026) nombra a CSA Group como certificador, enumera un conjunto fijo de componentes e informa de certificaciones de microinversores de otros fabricantes; un certificado solo del microinversor no cubre un kit completo. El comunicado de Hoymiles nombra al certificador solo como «UL»; PromptQuorum no pudo resolver la diferencia. PromptQuorum no leyó el certificado en sí.',
-          'PromptQuorum no pudo confirmar que haya un kit certificado a la venta para hogares de Vermont. La página de producto de EcoFlow en EE. UU. para el STREAM Ultra (leída el 22 de diciembre de 2026) indica la instalación enchufable como permitida en Utah, Maryland, Connecticut y Colorado, no en Vermont, y mostraba el producto como agotado. Una nota al pie de la misma página dice que el producto solo está disponible para la venta y la instalación plug-and-play en Utah, lo que no coincide con esa lista de cuatro estados; PromptQuorum no pudo resolver la diferencia. El enlace de arriba es un simple enlace de producto, no una afirmación de que algún kit esté certificado o disponible en Vermont.',
+          'PromptQuorum no pudo confirmar que haya un kit certificado a la venta para hogares de Vermont. La página de producto de EcoFlow en EE. UU. para el STREAM Ultra indica la instalación enchufable como permitida en Utah, Maryland, Connecticut y Colorado, no en Vermont, y mostraba el producto como agotado. Una nota al pie de la misma página dice que el producto solo está disponible para la venta y la instalación plug-and-play en Utah, lo que no coincide con esa lista de cuatro estados; PromptQuorum no pudo resolver la diferencia. El enlace de arriba es un simple enlace de producto, no una afirmación de que algún kit esté certificado o disponible en Vermont.',
           'Sobre el National Electrical Code, pv magazine USA (artículo de opinión de los fundadores de GismoPower, 28 de octubre de 2026) afirma que el código no define la energía solar enchufable. NFPA publicó el 22 de octubre de 2026 seis Tentative Interim Amendments propuestas (n.º 1951 a 1956); notas de NFPA fechadas el 3 de diciembre de 2026 indican que ninguna superó la votación del Code-Making Panel 4, con fecha límite de apelación el 8 de diciembre de 2026. PromptQuorum no encontró si se presentó alguna apelación ni qué edición del NEC aplica Vermont.',
           '<strong>¿Quieres comparar hardware?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">opciones actuales de baterías domésticas en EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparación de ecosistemas EcoFlow vs. Anker vs. Zendure</a>.',
         ],
@@ -1014,7 +1024,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body5: {
         title: '¿Cuánto puede ahorrar un hogar de Vermont?',
         content: [
-          '<strong>El ahorro llega solo de la electricidad que el hogar consume mientras el dispositivo produce, porque § 256(e) no paga nada por lo exportado.</strong> La Administración de Información Energética de EE. UU. (EIA) indica para Vermont un precio residencial medio de 25,77 centavos de dólar por kWh en octubre de 2026 y de 24,65 en octubre de 2025 (Electric Power Monthly, tabla 5.6.A, leída el 22 de diciembre de 2026). PromptQuorum no tiene una cifra de producción para Vermont, porque el rendimiento depende de la orientación del tejado o del balcón, la sombra y la estación.',
+          '<strong>El ahorro llega de la electricidad que el hogar consume mientras el dispositivo produce, porque § 256(e) no paga nada por lo exportado.</strong> La Administración de Información Energética de EE. UU. (EIA) indica para Vermont un precio residencial medio de 25,77 centavos de dólar por kWh en octubre de 2026 (preliminar) y de 24,65 en octubre de 2025 (Electric Power Monthly, tabla 5.6.A). PromptQuorum no tiene una cifra de producción para Vermont, porque el rendimiento depende de la orientación del tejado o del balcón, la sombra y la estación.',
         ],
       },
       faq: {
@@ -1065,7 +1075,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Fuentes',
         items: [
           '[Vermont General Assembly: Act 149 (S.202) promulgada](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — texto legal, firmada el 16 de junio de 2026, vigente desde el 1 de julio de 2026',
-          '[Copia de Internet Archive de la Act 149 promulgada](http://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — copia del PDF del 7 de agosto de 2026, el archivo que leyó PromptQuorum',
+          '[Copia de Internet Archive de la Act 149 promulgada](https://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — copia del PDF del 7 de agosto de 2026, el archivo que leyó PromptQuorum',
+          '[Copia en Internet Archive de la página de estado de H.598](https://web.archive.org/web/20260910091221/https://legislature.vermont.gov/bill/status/2026/H.598) — captura del 10 de septiembre de 2026',
+          '[Copia en Internet Archive de la página de estado de S.202](https://web.archive.org/web/20261204061000/https://legislature.vermont.gov/bill/status/2026/S.202) — captura del 4 de diciembre de 2026',
           '[Vermont General Assembly: estado de S.202](https://legislature.vermont.gov/bill/status/2026/S.202) — firmada por el gobernador el 16 de junio de 2026',
           '[Vermont General Assembly: estado de H.598](https://legislature.vermont.gov/bill/status/2026/H.598) — remitido a comisión el 7 de enero de 2026',
           '[UL Solutions: anuncio del programa UL 3700](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 8 de enero de 2026',
@@ -1076,7 +1088,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[pv magazine USA: el NEC no define el solar enchufable](https://pv-magazine-usa.com/2026/10/28/our-national-electrical-code-has-no-definition-for-plug-in-solar-six-amendments-would-give-it-one/) — artículo de opinión de los fundadores de GismoPower, 28 de octubre de 2026',
           '[Vermont Public: paneles solares enchufables en Nueva Inglaterra](https://www.vermontpublic.org/local-news/2026-04-20/plug-in-solar-panels-new-england) — 20 de abril de 2026',
           '[VECAN: solar enchufable en Vermont](https://www.vecan.net/energynews/plug-in-solar-coming-soon-to-a-porch-balcony-or-backyard-near-you) — resumen de la Act 149 para clientes',
-          '[EcoFlow: página de producto del STREAM Ultra en EE. UU.](https://us.ecoflow.com/products/stream-ultra) — estados indicados para la instalación enchufable, leída el 22 de diciembre de 2026',
+          '[EcoFlow: página de producto del STREAM Ultra en EE. UU.](https://us.ecoflow.com/products/stream-ultra) — estados indicados para la instalación enchufable',
           '[EIA de EE. UU.: Electric Power Monthly, tabla 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — precio residencial medio por estado, octubre de 2026',
         ],
       },
@@ -1095,7 +1107,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-22',
     current_hardware_mentioned: ['EcoFlow STREAM Ultra'],
     educationalLevel: 'Intermediate',
-    audience: 'Inquilinos e proprietários nos EUA que verificam se a energia solar de varanda é legal em Vermont',
+    audience: 'Inquilinos e proprietários nos EUA que querem saber se a energia solar de varanda é legal em Vermont',
     affiliateDisclosure: true,
     parentArticle: '/pt/balcony-solar/balcony-solar-legal-us-states',
     siblingBites: [
@@ -1119,7 +1131,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Act 149 (S.202) sancionada em 16 de junho de 2026; em vigor desde 1º de julho de 2026 (seção 6 da lei)',
           'Limite de 1.200 W de capacidade de inversor combinada por medidor elétrico; medidor inteligente obrigatório',
-          'UL 3700 faz parte da definição de dispositivo da lei; a PromptQuorum não conseguiu confirmar um kit certificado à venda para Vermont (lido em 22 de dezembro de 2026)',
+          'UL 3700 faz parte da definição de dispositivo da lei; a PromptQuorum não conseguiu confirmar um kit certificado à venda para Vermont',
         ],
         updatedDate: '2026-12',
       },
@@ -1133,13 +1145,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Segundo 30 V.S.A. § 256(a), um cliente pode instalar dispositivos fotovoltaicos plug-in de até 1.200 W de capacidade de inversor combinada por medidor elétrico, e somente em sistemas com medidores inteligentes.',
           'Uma instalação conforme não precisa de acordo de interconexão, de aprovação prévia da concessionária nem de taxa (§ 256(b)-(c)); o net metering fica excluído (§ 256(e)).',
           'Inquilinos avisam o locador com pelo menos 10 dias de antecedência (§ 256(g)); a lei alcança também restrições em escrituras (27 V.S.A. § 544) e leis municipais de zoneamento (24 V.S.A. § 4413(g)).',
-          'A definição de dispositivo da lei cita UL 3700 ou uma certificação equivalente. A Hoymiles anunciou em 16 de dezembro de 2026 uma certificação UL 3700 em nível de sistema; a PromptQuorum não conseguiu confirmar que haja um kit certificado à venda para Vermont.',
+          'A definição de dispositivo da lei cita UL 3700 ou uma certificação equivalente. A Hoymiles disse em 16 de dezembro de 2026 ter obtido uma certificação UL 3700 em nível de sistema; a PromptQuorum não conseguiu confirmar que haja um kit certificado à venda para Vermont.',
         ],
       },
       body1: {
         title: 'O que exige a Act 149 (S.202) de Vermont?',
         content: [
-          '<strong>A Act 149 de Vermont acrescenta 30 V.S.A. § 256: um cliente pode instalar um ou mais dispositivos fotovoltaicos plug-in por medidor elétrico, até 1.200 W de capacidade de inversor combinada, e somente em sistemas com medidores inteligentes.</strong> Conforme § 256(b)-(c), essa instalação não está sujeita à revisão do § 248 (certificate of public good), dispensa acordo de interconexão com a concessionária, e esta não pode exigir sua aprovação, uma taxa de instalação nem controles adicionais além do que o dispositivo já integra. Conforme § 256(d), a concessionária ainda pode recuperar os custos de uma sobrecarga do serviço causada por um dispositivo.',
+          '<strong>A Act 149 de Vermont acrescenta 30 V.S.A. § 256: um cliente pode instalar um ou mais dispositivos fotovoltaicos plug-in por medidor elétrico, até 1.200 W de capacidade de inversor combinada, e somente em sistemas com medidores inteligentes.</strong> Conforme § 256(b)-(c), essa instalação não está sujeita à revisão do § 248, dispensa acordo de interconexão com a concessionária, e esta não pode exigir sua aprovação, uma taxa de instalação nem controles adicionais além do que o dispositivo já integra. Conforme § 256(d), a concessionária ainda pode recuperar os custos de uma sobrecarga do serviço causada por um dispositivo.',
           'A definição da lei (30 V.S.A. § 201(9)) abrange um dispositivo projetado para ligar-se por um cabo a uma tomada, com um recurso que impede energizar a fiação do edifício durante uma queda de energia, que cumpre UL 3700 da UL Solutions ou uma certificação equivalente de outro Nationally Recognized Testing Laboratory (NRTL), que é instalado e operado conforme IEEE 1547-2018 ou uma norma sucessora, e que se conecta a um edifício ligado à rede. A PromptQuorum leu o texto promulgado em 22 de dezembro de 2026 a partir de uma cópia do PDF no Internet Archive (capturada em 7 de agosto de 2026), porque o site do legislativo recusava acessos automatizados.',
         ],
         columns: ['Campo', 'Vermont Act 149 (S.202)'],
@@ -1168,7 +1180,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Medidores inteligentes, concessionárias e fiação da casa',
         content: [
-          '<strong>Conforme § 256(a), dispositivos plug-in só se ligam a sistemas com medidores inteligentes.</strong> A PromptQuorum não encontrou uma lista de quais clientes de Vermont têm um, então pergunte à sua concessionária, por exemplo Green Mountain Power, Vermont Electric Cooperative ou Burlington Electric Department. Uma busca limitada aos sites dessas concessionárias em 22 de dezembro de 2026 não retornou nenhuma página sobre solar plug-in; a PromptQuorum não leu esses sites página por página. O texto da lei não contém obrigação de avisar a concessionária, e a VECAN, um grupo de defesa de Vermont, indica o mesmo.',
+          '<strong>Conforme § 256(a), dispositivos plug-in só se ligam a sistemas com medidores inteligentes.</strong> A PromptQuorum não encontrou uma lista de quais clientes de Vermont têm um, então pergunte à sua concessionária, por exemplo Green Mountain Power, Vermont Electric Cooperative ou Burlington Electric Department. Uma busca limitada aos sites dessas concessionárias não retornou nenhuma página sobre solar plug-in; a PromptQuorum não leu esses sites página por página. O texto da lei não contém obrigação de avisar a concessionária, e a VECAN, um grupo de defesa de Vermont, indica o mesmo.',
           'O texto da lei não exige um circuito dedicado nem instalação por eletricista; § 256(a) pede que o dispositivo seja fixado de forma temporária, porém segura, ao solo ou a uma estrutura. A Vermont Public informou em 20 de abril de 2026 que eletricistas levantaram riscos de incêndio com fiação antiga e que trabalhadores elétricos e bombeiros pediram um circuito dedicado enquanto o projeto tramitava. A UL Solutions cita sobrecorrente, retroalimentação e compatibilidade com disjuntores diferenciais (GFCI) entre suas preocupações de segurança residencial para sistemas fotovoltaicos plug-in (página de webinar de 18 de março de 2026). Um eletricista licenciado pode revisar o circuito antes de ligar qualquer coisa.',
         ],
       },
@@ -1180,12 +1192,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'Ver o EcoFlow STREAM Ultra na Amazon',
+            label: 'Ver o preço do EcoFlow STREAM Ultra na Amazon',
           },
         ],
         content: [
           '<strong>A definição da lei exige certificação UL 3700 da UL Solutions ou de um NRTL equivalente, por isso importa desde quando existe um kit certificado.</strong> A UL Solutions anunciou seu programa UL 3700 em 8 de janeiro de 2026 e descreve a UL 3700 como um Outline of Investigation. A Hoymiles anunciou em 16 de dezembro de 2026 o que apresenta como a primeira certificação UL 3700 em nível de sistema para um kit plug-in. A pv magazine USA (17 de dezembro de 2026) nomeia a CSA Group como certificadora, lista um conjunto fixo de componentes e relata certificações de microinversores de outros fabricantes; um certificado apenas do microinversor não cobre um kit completo. O comunicado da própria Hoymiles nomeia o certificador apenas como “UL”; a PromptQuorum não conseguiu esclarecer a diferença. A PromptQuorum não leu o certificado em si.',
-          'A PromptQuorum não conseguiu confirmar que haja um kit certificado à venda para lares de Vermont. A página de produto da EcoFlow nos EUA para o STREAM Ultra (lida em 22 de dezembro de 2026) indica a instalação plug-in como permitida em Utah, Maryland, Connecticut e Colorado, não em Vermont, e mostrava o produto como esgotado. Uma nota de rodapé da mesma página diz que o produto só está disponível para venda e instalação plug-and-play em Utah, o que não corresponde a essa lista de quatro estados; a PromptQuorum não conseguiu esclarecer a diferença. O link acima é um simples link de produto, não uma afirmação de que algum kit esteja certificado ou disponível em Vermont.',
+          'A PromptQuorum não conseguiu confirmar que haja um kit certificado à venda para lares de Vermont. A página de produto da EcoFlow nos EUA para o STREAM Ultra indica a instalação plug-in como permitida em Utah, Maryland, Connecticut e Colorado, não em Vermont, e mostrava o produto como esgotado. Uma nota de rodapé da mesma página diz que o produto só está disponível para venda e instalação plug-and-play em Utah, o que não corresponde a essa lista de quatro estados; a PromptQuorum não conseguiu esclarecer a diferença. O link acima é um simples link de produto, não uma afirmação de que algum kit esteja certificado ou disponível em Vermont.',
           'Sobre o National Electrical Code, a pv magazine USA (artigo de opinião dos fundadores da GismoPower, 28 de outubro de 2026) afirma que o código não define a energia solar plug-in. A NFPA publicou em 22 de outubro de 2026 seis Tentative Interim Amendments propostas (n.º 1951 a 1956); notas da NFPA datadas de 3 de dezembro de 2026 indicam que nenhuma passou na votação do Code-Making Panel 4, com prazo de recurso em 8 de dezembro de 2026. A PromptQuorum não encontrou se algum recurso foi apresentado nem qual edição do NEC Vermont aplica.',
           '<strong>Quer comparar equipamentos?</strong> Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">opções atuais de baterias residenciais nos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparação de ecossistemas EcoFlow vs. Anker vs. Zendure</a>.',
         ],
@@ -1193,7 +1205,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body5: {
         title: 'Quanto um lar de Vermont pode economizar?',
         content: [
-          '<strong>A economia vem apenas da eletricidade que a casa consome enquanto o dispositivo produz, porque § 256(e) não paga nada pelo que é exportado.</strong> A Administração de Informação de Energia dos EUA (EIA) indica para Vermont um preço residencial médio de 25,77 centavos de dólar por kWh em outubro de 2026 e de 24,65 em outubro de 2025 (Electric Power Monthly, tabela 5.6.A, lida em 22 de dezembro de 2026). A PromptQuorum não tem um número de produção para Vermont, porque o rendimento depende da orientação do telhado ou da varanda, da sombra e da estação.',
+          '<strong>A economia vem da eletricidade que a casa consome enquanto o dispositivo produz, porque § 256(e) não paga nada pelo que é exportado.</strong> A Administração de Informação de Energia dos EUA (EIA) indica para Vermont um preço residencial médio de 25,77 centavos de dólar por kWh em outubro de 2026 (preliminar) e de 24,65 em outubro de 2025 (Electric Power Monthly, tabela 5.6.A). A PromptQuorum não tem um número de produção para Vermont, porque o rendimento depende da orientação do telhado ou da varanda, da sombra e da estação.',
         ],
       },
       faq: {
@@ -1244,7 +1256,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Fontes',
         items: [
           '[Vermont General Assembly: Act 149 (S.202) promulgada](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — texto legal, sancionada em 16 de junho de 2026, em vigor desde 1º de julho de 2026',
-          '[Cópia do Internet Archive da Act 149 promulgada](http://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — cópia do PDF de 7 de agosto de 2026, o arquivo lido pela PromptQuorum',
+          '[Cópia do Internet Archive da Act 149 promulgada](https://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — cópia do PDF de 7 de agosto de 2026, o arquivo lido pela PromptQuorum',
+          '[Cópia no Internet Archive da página de status do H.598](https://web.archive.org/web/20260910091221/https://legislature.vermont.gov/bill/status/2026/H.598) — captura de 10 de setembro de 2026',
+          '[Cópia no Internet Archive da página de status do S.202](https://web.archive.org/web/20261204061000/https://legislature.vermont.gov/bill/status/2026/S.202) — captura de 4 de dezembro de 2026',
           '[Vermont General Assembly: status do S.202](https://legislature.vermont.gov/bill/status/2026/S.202) — sancionado pelo governador em 16 de junho de 2026',
           '[Vermont General Assembly: status do H.598](https://legislature.vermont.gov/bill/status/2026/H.598) — enviado a uma comissão em 7 de janeiro de 2026',
           '[UL Solutions: anúncio do programa UL 3700](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 8 de janeiro de 2026',
@@ -1255,7 +1269,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[pv magazine USA: o NEC não define solar plug-in](https://pv-magazine-usa.com/2026/10/28/our-national-electrical-code-has-no-definition-for-plug-in-solar-six-amendments-would-give-it-one/) — artigo de opinião dos fundadores da GismoPower, 28 de outubro de 2026',
           '[Vermont Public: painéis solares plug-in na Nova Inglaterra](https://www.vermontpublic.org/local-news/2026-04-20/plug-in-solar-panels-new-england) — 20 de abril de 2026',
           '[VECAN: solar plug-in em Vermont](https://www.vecan.net/energynews/plug-in-solar-coming-soon-to-a-porch-balcony-or-backyard-near-you) — resumo da Act 149 para clientes',
-          '[EcoFlow: página de produto do STREAM Ultra nos EUA](https://us.ecoflow.com/products/stream-ultra) — estados indicados para instalação plug-in, lida em 22 de dezembro de 2026',
+          '[EcoFlow: página de produto do STREAM Ultra nos EUA](https://us.ecoflow.com/products/stream-ultra) — estados indicados para instalação plug-in',
           '[EIA dos EUA: Electric Power Monthly, tabela 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — preço residencial médio por estado, outubro de 2026',
         ],
       },
@@ -1274,7 +1288,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-22',
     current_hardware_mentioned: ['EcoFlow STREAM Ultra'],
     educationalLevel: 'Intermediate',
-    audience: 'المستأجرون وأصحاب المنازل في الولايات المتحدة الذين يتحققون من قانونية الطاقة الشمسية للشرفات في فيرمونت',
+    audience: 'المستأجرون وأصحاب المنازل في الولايات المتحدة الذين يتحققون مما إذا كانت الطاقة الشمسية للشرفات قانونية في فيرمونت',
     affiliateDisclosure: true,
     parentArticle: '/ar/balcony-solar/balcony-solar-legal-us-states',
     siblingBites: [
@@ -1298,7 +1312,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'وُقّع قانون Act 149 (S.202) في 16 يونيو 2026 وهو ساري منذ 1 يوليو 2026 (المادة 6 من القانون)',
           'حد 1,200 واط من سعة العاكس المجمّعة لكل عداد كهربائي؛ والعداد الذكي مطلوب',
-          'UL 3700 جزء من تعريف الجهاز في القانون؛ ولم تتمكن PromptQuorum من تأكيد وجود مجموعة معتمدة معروضة للبيع في فيرمونت (قُرئ في 22 ديسمبر 2026)',
+          'UL 3700 جزء من تعريف الجهاز في القانون؛ ولم تتمكن PromptQuorum من تأكيد وجود مجموعة معتمدة معروضة للبيع في فيرمونت',
         ],
         updatedDate: '2026-12',
       },
@@ -1312,13 +1326,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'بموجب 30 V.S.A. § 256(a) يجوز للعميل تركيب أجهزة كهروضوئية قابلة للتوصيل حتى 1,200 واط من سعة العاكس المجمّعة لكل عداد كهربائي، وفي الأنظمة ذات العدادات الذكية فقط.',
           'لا يحتاج التركيب المطابق إلى اتفاقية ربط ولا إلى موافقة مسبقة من شركة الكهرباء ولا إلى رسوم (§ 256(b)-(c))؛ والقياس الصافي مستثنى (§ 256(e)).',
           'يُخطر المستأجرون المؤجّر قبل 10 أيام على الأقل (§ 256(g))؛ ويمتد القانون أيضًا إلى قيود صكوك الملكية (27 V.S.A. § 544) ولوائح التقسيم البلدية (24 V.S.A. § 4413(g)).',
-          'يذكر تعريف الجهاز في القانون UL 3700 أو شهادة معادلة. وأعلنت Hoymiles في 16 ديسمبر 2026 شهادة UL 3700 على مستوى النظام؛ ولم تتمكن PromptQuorum من تأكيد وجود مجموعة معتمدة معروضة للبيع في فيرمونت.',
+          'يذكر تعريف الجهاز في القانون UL 3700 أو شهادة معادلة. وقالت Hoymiles في 16 ديسمبر 2026 إنها حصلت على شهادة UL 3700 على مستوى النظام؛ ولم تتمكن PromptQuorum من تأكيد وجود مجموعة معتمدة معروضة للبيع في فيرمونت.',
         ],
       },
       body1: {
         title: 'ماذا يشترط قانون Act 149 (S.202) في فيرمونت؟',
         content: [
-          '<strong>يضيف قانون Act 149 في فيرمونت المادة 30 V.S.A. § 256 التي تتيح للعميل تركيب جهاز كهروضوئي قابل للتوصيل أو أكثر لكل عداد كهربائي، حتى 1,200 واط من سعة العاكس المجمّعة، وفي الأنظمة ذات العدادات الذكية فقط.</strong> وفق § 256(b)-(c) لا يخضع هذا التركيب لمراجعة § 248 (شهادة المصلحة العامة)، ولا يحتاج إلى اتفاقية ربط مع شركة الكهرباء، ولا يجوز للشركة أن تشترط موافقتها أو رسم تركيب أو ضوابط إضافية تتجاوز ما يتضمنه الجهاز. ووفق § 256(d) يجوز للشركة أن تسترد تكاليف الحمل الزائد على الخدمة الذي يسببه جهاز.',
+          '<strong>يضيف قانون Act 149 في فيرمونت المادة 30 V.S.A. § 256 التي تتيح للعميل تركيب جهاز كهروضوئي قابل للتوصيل أو أكثر لكل عداد كهربائي، حتى 1,200 واط من سعة العاكس المجمّعة، وفي الأنظمة ذات العدادات الذكية فقط.</strong> وفق § 256(b)-(c) لا يخضع هذا التركيب لمراجعة § 248، ولا يحتاج إلى اتفاقية ربط مع شركة الكهرباء، ولا يجوز للشركة أن تشترط موافقتها أو رسم تركيب أو ضوابط إضافية تتجاوز ما يتضمنه الجهاز. ووفق § 256(d) يجوز للشركة أن تسترد تكاليف الحمل الزائد على الخدمة الذي يسببه جهاز.',
           'يشمل تعريف القانون (30 V.S.A. § 201(9)) جهازًا مصممًا للاتصال بمقبس عبر سلك، وفيه ميزة تمنعه من تغذية أسلاك المبنى أثناء انقطاع التيار، ويستوفي UL 3700 الصادر عن UL Solutions أو شهادة معادلة من مختبر اختبار معترف به وطنيًا (NRTL) آخر، ويُركَّب ويُشغَّل وفق IEEE 1547-2018 أو معيار لاحق له، ويتصل بمبنى موصول بالشبكة. وقد قرأت PromptQuorum النص المُصدَر في 22 ديسمبر 2026 من نسخة ملف PDF المحفوظة في Internet Archive (التُقطت في 7 أغسطس 2026)، لأن موقع الهيئة التشريعية كان يرفض الوصول الآلي.',
         ],
         columns: ['الحقل', 'Vermont Act 149 (S.202)'],
@@ -1347,7 +1361,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'العدادات الذكية وشركات الكهرباء وأسلاك المنزل',
         content: [
-          '<strong>وفق § 256(a) لا تُوصَّل الأجهزة القابلة للتوصيل إلا بأنظمة ذات عدادات ذكية.</strong> لم تجد PromptQuorum قائمة بالعملاء في فيرمونت الذين لديهم عداد ذكي، فاسأل شركتك، مثل Green Mountain Power أو Vermont Electric Cooperative أو Burlington Electric Department. ولم يُظهر بحث مقصور على مواقع هذه الشركات في 22 ديسمبر 2026 أي صفحة عن الطاقة الشمسية القابلة للتوصيل؛ ولم تقرأ PromptQuorum هذه المواقع صفحة صفحة. ولا يتضمن نص القانون التزامًا بإخطار الشركة، وتذكر VECAN، وهي جهة مناصرة في فيرمونت، الأمر نفسه.',
+          '<strong>وفق § 256(a) لا تُوصَّل الأجهزة القابلة للتوصيل إلا بأنظمة ذات عدادات ذكية.</strong> لم تجد PromptQuorum قائمة بالعملاء في فيرمونت الذين لديهم عداد ذكي، فاسأل شركتك، مثل Green Mountain Power أو Vermont Electric Cooperative أو Burlington Electric Department. ولم يُظهر بحث مقصور على مواقع هذه الشركات أي صفحة عن الطاقة الشمسية القابلة للتوصيل؛ ولم تقرأ PromptQuorum هذه المواقع صفحة صفحة. ولا يتضمن نص القانون التزامًا بإخطار الشركة، وتذكر VECAN، وهي جهة مناصرة في فيرمونت، الأمر نفسه.',
           'لا يشترط نص القانون دائرة مخصصة ولا تركيبًا بواسطة كهربائي؛ ويطلب § 256(a) أن يكون الجهاز مثبتًا بشكل مؤقت لكن آمن بالأرض أو بمنشأة. وذكرت Vermont Public في 20 أبريل 2026 أن كهربائيين أثاروا مخاطر الحريق مع الأسلاك القديمة، وأن عمال الكهرباء ورجال الإطفاء طالبوا بدائرة مخصصة أثناء نظر المشروع. وتذكر UL Solutions التيار الزائد والتغذية العكسية وتوافق قواطع التسرب الأرضي (GFCI) ضمن مخاوفها بشأن السلامة السكنية للأنظمة الكهروضوئية القابلة للتوصيل (صفحة ندوة عبر الإنترنت بتاريخ 18 مارس 2026). ويمكن لكهربائي مرخص أن يفحص الدائرة قبل توصيل أي شيء.',
         ],
       },
@@ -1359,12 +1373,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'عرض EcoFlow STREAM Ultra على أمازون',
+            label: 'عرض سعر EcoFlow STREAM Ultra على أمازون',
           },
         ],
         content: [
           '<strong>يشترط تعريف القانون شهادة UL 3700 من UL Solutions أو من NRTL معادل، ولذلك يهم متى توجد مجموعة معتمدة.</strong> أعلنت UL Solutions برنامج UL 3700 في 8 يناير 2026 وتصف UL 3700 بأنه Outline of Investigation. وأعلنت Hoymiles في 16 ديسمبر 2026 ما تقدمه على أنه أول شهادة UL 3700 على مستوى النظام لمجموعة قابلة للتوصيل. وتذكر pv magazine USA (17 ديسمبر 2026) أن جهة الاعتماد هي CSA Group، وتسرد مجموعة ثابتة من المكونات، وتنقل شهادات للعاكسات الصغيرة لدى مصنّعين آخرين؛ وشهادة للعاكس الصغير وحده لا تغطي مجموعة كاملة. أما بيان Hoymiles نفسه فيذكر جهة الاعتماد باسم «UL» فقط؛ ولم تتمكن PromptQuorum من حسم هذا الاختلاف. ولم تقرأ PromptQuorum الشهادة نفسها.',
-          'لم تتمكن PromptQuorum من تأكيد وجود مجموعة معتمدة معروضة للبيع لمنازل فيرمونت. وتذكر صفحة منتج EcoFlow الأمريكية لـ STREAM Ultra (قُرئت في 22 ديسمبر 2026) أن التركيب القابل للتوصيل مسموح في يوتا وميريلاند وكونيتيكت وكولورادو، وليس في فيرمونت، وكان المنتج معروضًا بوصفه نافدًا. وتذكر حاشية في الصفحة نفسها أن المنتج متاح للبيع وللتركيب بالتوصيل المباشر في يوتا فقط، وهذا لا يطابق قائمة الولايات الأربع؛ ولم تتمكن PromptQuorum من حسم هذا الاختلاف. والرابط أعلاه رابط منتج عادي، لا ادعاء بأن أي مجموعة معتمدة أو متاحة في فيرمونت.',
+          'لم تتمكن PromptQuorum من تأكيد وجود مجموعة معتمدة معروضة للبيع لمنازل فيرمونت. وتذكر صفحة منتج EcoFlow الأمريكية لـ STREAM Ultra أن التركيب القابل للتوصيل مسموح في يوتا وميريلاند وكونيتيكت وكولورادو، وليس في فيرمونت، وكان المنتج معروضًا بوصفه نافدًا. وتذكر حاشية في الصفحة نفسها أن المنتج متاح للبيع وللتركيب بالتوصيل المباشر في يوتا فقط، وهذا لا يطابق قائمة الولايات الأربع؛ ولم تتمكن PromptQuorum من حسم هذا الاختلاف. والرابط أعلاه رابط منتج عادي، لا ادعاء بأن أي مجموعة معتمدة أو متاحة في فيرمونت.',
           'وبخصوص National Electrical Code، تذكر pv magazine USA (مقال رأي لمؤسسي GismoPower، 28 أكتوبر 2026) أن المدونة لا تعرّف الطاقة الشمسية القابلة للتوصيل. ونشرت NFPA في 22 أكتوبر 2026 ست تعديلات مؤقتة مقترحة (Tentative Interim Amendments، الأرقام 1951 إلى 1956)؛ وتفيد مذكرات NFPA المؤرخة 3 ديسمبر 2026 بأن أيًّا منها لم يجتز تصويت Code-Making Panel 4، مع موعد نهائي للاستئناف في 8 ديسمبر 2026. ولم تجد PromptQuorum ما إذا قُدّم أي استئناف ولا أي إصدار من NEC تطبّقه فيرمونت.',
           '<strong>تريد مقارنة المعدات؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">الخيارات الحالية لبطاريات المنازل في الولايات المتحدة للطاقة الشمسية للشرفات</a> أو على <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">مقارنة منظومات EcoFlow وAnker وZendure</a>.',
         ],
@@ -1372,7 +1386,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body5: {
         title: 'كم يمكن أن يوفّر منزل في فيرمونت؟',
         content: [
-          '<strong>لا يأتي التوفير إلا من الكهرباء التي يستهلكها المنزل أثناء إنتاج الجهاز، لأن § 256(e) لا يدفع شيئًا مقابل الفائض المصدَّر.</strong> تذكر إدارة معلومات الطاقة الأمريكية (EIA) لفيرمونت متوسط سعر سكني قدره 25.77 سنتًا أمريكيًا لكل كيلوواط ساعة في أكتوبر 2026 و24.65 في أكتوبر 2025 (Electric Power Monthly، الجدول 5.6.A، قُرئ في 22 ديسمبر 2026). وليس لدى PromptQuorum رقم إنتاج لفيرمونت، لأن المردود يتوقف على اتجاه السطح أو الشرفة والظل والفصل.',
+          '<strong>يأتي التوفير من الكهرباء التي يستهلكها المنزل أثناء إنتاج الجهاز، لأن § 256(e) لا يدفع شيئًا مقابل الفائض المصدَّر.</strong> تذكر إدارة معلومات الطاقة الأمريكية (EIA) لفيرمونت متوسط سعر سكني قدره 25.77 سنتًا أمريكيًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي) و24.65 في أكتوبر 2025 (Electric Power Monthly، الجدول 5.6.A). وليس لدى PromptQuorum رقم إنتاج لفيرمونت، لأن المردود يتوقف على اتجاه السطح أو الشرفة والظل والفصل.',
         ],
       },
       faq: {
@@ -1423,7 +1437,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'المصادر',
         items: [
           '[الجمعية العامة لفيرمونت: قانون Act 149 (S.202) بصيغته المُصدَرة](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — النص القانوني، وُقّع في 16 يونيو 2026، ساري منذ 1 يوليو 2026',
-          '[نسخة Internet Archive من Act 149 المُصدَر](http://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — نسخة ملف PDF بتاريخ 7 أغسطس 2026، وهي الملف الذي قرأته PromptQuorum',
+          '[نسخة Internet Archive من Act 149 المُصدَر](https://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — نسخة ملف PDF بتاريخ 7 أغسطس 2026، وهي الملف الذي قرأته PromptQuorum',
+          '[نسخة Internet Archive من صفحة حالة H.598](https://web.archive.org/web/20260910091221/https://legislature.vermont.gov/bill/status/2026/H.598) — التُقطت في 10 سبتمبر 2026',
+          '[نسخة Internet Archive من صفحة حالة S.202](https://web.archive.org/web/20261204061000/https://legislature.vermont.gov/bill/status/2026/S.202) — التُقطت في 4 ديسمبر 2026',
           '[الجمعية العامة لفيرمونت: حالة S.202](https://legislature.vermont.gov/bill/status/2026/S.202) — وقّعه الحاكم في 16 يونيو 2026',
           '[الجمعية العامة لفيرمونت: حالة H.598](https://legislature.vermont.gov/bill/status/2026/H.598) — أُحيل إلى لجنة في 7 يناير 2026',
           '[UL Solutions: إعلان برنامج UL 3700](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 8 يناير 2026',
@@ -1434,7 +1450,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[pv magazine USA: لا تعريف للطاقة الشمسية القابلة للتوصيل في NEC](https://pv-magazine-usa.com/2026/10/28/our-national-electrical-code-has-no-definition-for-plug-in-solar-six-amendments-would-give-it-one/) — مقال رأي لمؤسسي GismoPower، 28 أكتوبر 2026',
           '[Vermont Public: ألواح شمسية قابلة للتوصيل في نيو إنجلاند](https://www.vermontpublic.org/local-news/2026-04-20/plug-in-solar-panels-new-england) — 20 أبريل 2026',
           '[VECAN: الطاقة الشمسية القابلة للتوصيل في فيرمونت](https://www.vecan.net/energynews/plug-in-solar-coming-soon-to-a-porch-balcony-or-backyard-near-you) — ملخص Act 149 للعملاء',
-          '[EcoFlow: صفحة منتج STREAM Ultra الأمريكية](https://us.ecoflow.com/products/stream-ultra) — الولايات المذكورة للتركيب القابل للتوصيل، قُرئت في 22 ديسمبر 2026',
+          '[EcoFlow: صفحة منتج STREAM Ultra الأمريكية](https://us.ecoflow.com/products/stream-ultra) — الولايات المذكورة للتركيب القابل للتوصيل',
           '[EIA الأمريكية: Electric Power Monthly، الجدول 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — متوسط السعر السكني حسب الولاية، أكتوبر 2026',
         ],
       },
@@ -1477,7 +1493,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Act 149(S.202)는 2026년 6월 16일 서명되어 2026년 7월 1일부터 시행 중입니다(법 제6조)',
           '전기 계량기당 합산 인버터 용량 1,200W 상한, 스마트 계량기 필수',
-          'UL 3700은 법의 장치 정의에 포함됩니다. PromptQuorum은 버몬트용으로 판매 중인 인증 키트를 확인하지 못했습니다(2026년 12월 22일 읽음)',
+          'UL 3700은 법의 장치 정의에 포함됩니다. PromptQuorum은 버몬트용으로 판매 중인 인증 키트를 확인하지 못했습니다',
         ],
         updatedDate: '2026-12',
       },
@@ -1491,13 +1507,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '30 V.S.A. § 256(a)에 따르면 고객은 전기 계량기당 합산 인버터 용량 1,200W까지의 플러그인 태양광 장치를 설치할 수 있으며, 스마트 계량기를 쓰는 시스템에서만 가능합니다.',
           '요건을 충족한 설치에는 연계 계약, 전력회사의 사전 승인, 전력회사 수수료가 필요하지 않습니다(§ 256(b)-(c)). 넷미터링은 제외됩니다(§ 256(e)).',
           '세입자는 집주인에게 최소 10일 전에 통지해야 합니다(§ 256(g)). 이 법은 증서상의 제한 약정(27 V.S.A. § 544)과 지자체 용도지역 조례(24 V.S.A. § 4413(g))에도 미칩니다.',
-          '법의 장치 정의는 UL 3700 또는 동등한 인증을 명시합니다. Hoymiles는 2026년 12월 16일 시스템 단위 UL 3700 인증을 발표했으며, PromptQuorum은 버몬트용으로 판매 중인 인증 키트를 확인하지 못했습니다.',
+          '법의 장치 정의는 UL 3700 또는 동등한 인증을 명시합니다. Hoymiles는 2026년 12월 16일 시스템 단위 UL 3700 인증을 취득했다고 밝혔으며, PromptQuorum은 버몬트용으로 판매 중인 인증 키트를 확인하지 못했습니다.',
         ],
       },
       body1: {
         title: '버몬트 Act 149(S.202)는 무엇을 요구하는가?',
         content: [
-          '<strong>버몬트 Act 149는 30 V.S.A. § 256을 추가하여, 고객이 전기 계량기당 하나 이상의 플러그인 태양광 장치를 합산 인버터 용량 1,200W까지 설치할 수 있게 하며, 스마트 계량기를 쓰는 시스템에서만 가능합니다.</strong> § 256(b)-(c)에 따르면 이러한 설치는 § 248 심사(공익 인증서)의 대상이 아니고, 전력회사와의 연계 계약이 필요 없으며, 전력회사는 승인, 설치 수수료, 장치에 내장된 것을 넘는 추가 제어를 요구할 수 없습니다. § 256(d)에 따라 전력회사는 장치로 인한 서비스 과부하 비용을 회수할 수 있습니다.',
+          '<strong>버몬트 Act 149는 30 V.S.A. § 256을 추가하여, 고객이 전기 계량기당 하나 이상의 플러그인 태양광 장치를 합산 인버터 용량 1,200W까지 설치할 수 있게 하며, 스마트 계량기를 쓰는 시스템에서만 가능합니다.</strong> § 256(b)-(c)에 따르면 이러한 설치는 § 248 심사의 대상이 아니고, 전력회사와의 연계 계약이 필요 없으며, 전력회사는 승인, 설치 수수료, 장치에 내장된 것을 넘는 추가 제어를 요구할 수 없습니다. § 256(d)에 따라 전력회사는 장치로 인한 서비스 과부하 비용을 회수할 수 있습니다.',
           '법의 정의(30 V.S.A. § 201(9))는 콘센트에 꽂는 코드로 연결하도록 설계되고, 정전 중 건물 배선에 전기를 흘려보내지 않는 기능이 있으며, UL Solutions의 UL 3700 또는 다른 국가공인시험소(NRTL)의 동등한 인증을 충족하고, IEEE 1547-2018 또는 그 후속 표준에 따라 설치·운영되며, 전력망에 연결된 건물에 연결되는 장치를 대상으로 합니다. PromptQuorum은 주 의회 사이트가 자동 접속을 거부했으므로, 공포된 법 조문을 Internet Archive에 보관된 PDF 사본(2026년 8월 7일 수집)으로 2026년 12월 22일에 읽었습니다.',
         ],
         columns: ['항목', 'Vermont Act 149 (S.202)'],
@@ -1526,7 +1542,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: '스마트 계량기, 전력회사, 주택 배선',
         content: [
-          '<strong>§ 256(a)에 따르면 플러그인 장치는 스마트 계량기를 쓰는 시스템에만 연결합니다.</strong> PromptQuorum은 버몬트에서 어떤 고객이 스마트 계량기를 쓰는지 알려 주는 목록을 찾지 못했으므로, Green Mountain Power, Vermont Electric Cooperative, Burlington Electric Department 같은 해당 전력회사에 문의하십시오. 2026년 12월 22일 이 전력회사들의 사이트로 한정해 검색했지만 플러그인 태양광 페이지는 나오지 않았으며, PromptQuorum은 이 사이트들을 페이지별로 읽지는 않았습니다. 법 조문에는 전력회사에 통지할 의무가 없으며, 버몬트의 옹호 단체 VECAN도 같은 내용을 안내합니다.',
+          '<strong>§ 256(a)에 따르면 플러그인 장치는 스마트 계량기를 쓰는 시스템에만 연결합니다.</strong> PromptQuorum은 버몬트에서 어떤 고객이 스마트 계량기를 쓰는지 알려 주는 목록을 찾지 못했으므로, Green Mountain Power, Vermont Electric Cooperative, Burlington Electric Department 같은 해당 전력회사에 문의하십시오. 이 전력회사들의 사이트로 한정해 검색했지만 플러그인 태양광 페이지는 나오지 않았으며, PromptQuorum은 이 사이트들을 페이지별로 읽지는 않았습니다. 법 조문에는 전력회사에 통지할 의무가 없으며, 버몬트의 옹호 단체 VECAN도 같은 내용을 안내합니다.',
           '법 조문은 전용 회로나 전기 기술자의 설치를 요구하지 않으며, § 256(a)는 장치가 지면 또는 구조물에 임시로 그러나 안전하게 부착되도록 요구합니다. Vermont Public은 2026년 4월 20일, 전기 기술자들이 오래된 배선에서의 화재 위험을 제기했고 법안이 심의되는 동안 전기 노동자와 소방관이 전용 회로를 요구했다고 보도했습니다. UL Solutions는 플러그인 태양광 시스템의 주거 안전 우려로 과전류, 역류, 누전 차단기(GFCI) 호환성을 듭니다(2026년 3월 18일자 웨비나 페이지). 면허 있는 전기 기술자가 연결하기 전에 회로를 점검할 수 있습니다.',
         ],
       },
@@ -1538,12 +1554,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: '아마존에서 EcoFlow STREAM Ultra 보기',
+            label: '아마존에서 EcoFlow STREAM Ultra 가격 보기',
           },
         ],
         content: [
           '<strong>법의 정의는 UL Solutions의 UL 3700 또는 동등한 NRTL 인증을 요구하므로, 인증 키트가 언제부터 존재하는지가 중요합니다.</strong> UL Solutions는 2026년 1월 8일 UL 3700 프로그램을 발표했고 UL 3700을 Outline of Investigation으로 설명합니다. Hoymiles는 2026년 12월 16일 플러그인 키트에 대한 최초의 시스템 단위 UL 3700 인증이라고 밝힌 내용을 발표했습니다. pv magazine USA(2026년 12월 17일)는 인증 기관으로 CSA Group을 지목하고 고정된 구성 요소 목록을 제시하며 다른 제조사의 마이크로인버터 인증도 보도합니다. 마이크로인버터만의 인증서는 완제품 키트를 포괄하지 않습니다. Hoymiles 자체 발표문은 인증 기관을 “UL”로만 적고 있으며, PromptQuorum은 이 차이를 해소하지 못했습니다. PromptQuorum은 인증서 자체를 읽지 못했습니다.',
-          'PromptQuorum은 버몬트 가정용으로 판매 중인 인증 키트를 확인하지 못했습니다. EcoFlow 미국 STREAM Ultra 제품 페이지(2026년 12월 22일 읽음)는 플러그인 설치가 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 안내하며 버몬트는 포함하지 않았고, 제품은 품절로 표시되어 있었습니다. 같은 페이지의 각주에는 이 제품이 유타에서만 판매 및 플러그 앤드 플레이 설치가 가능하다고 되어 있어, 네 개 주 목록과 일치하지 않습니다. PromptQuorum은 이 차이를 해소하지 못했습니다. 위 링크는 단순한 제품 링크이며, 어떤 키트가 버몬트에서 인증되었거나 구입 가능하다는 주장이 아닙니다.',
+          'PromptQuorum은 버몬트 가정용으로 판매 중인 인증 키트를 확인하지 못했습니다. EcoFlow 미국 STREAM Ultra 제품 페이지는 플러그인 설치가 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 안내하며 버몬트는 포함하지 않았고, 제품은 품절로 표시되어 있었습니다. 같은 페이지의 각주에는 이 제품이 유타에서만 판매 및 플러그 앤드 플레이 설치가 가능하다고 되어 있어, 네 개 주 목록과 일치하지 않습니다. PromptQuorum은 이 차이를 해소하지 못했습니다. 위 링크는 단순한 제품 링크이며, 어떤 키트가 버몬트에서 인증되었거나 구입 가능하다는 주장이 아닙니다.',
           '전기 규정(National Electrical Code)에 관해 pv magazine USA(GismoPower 공동 창업자 기고문, 2026년 10월 28일)는 이 규정이 플러그인 태양광을 정의하지 않는다고 밝힙니다. NFPA는 2026년 10월 22일 여섯 건의 Tentative Interim Amendment 제안(1951~1956번)을 공개했으며, 2026년 12월 3일자 NFPA 메모에 따르면 어느 것도 Code-Making Panel 4 투표를 통과하지 못했고 이의 신청 마감은 2026년 12월 8일이었습니다. PromptQuorum은 이의 신청이 제기되었는지, 버몬트가 어느 NEC 판을 시행하는지 확인하지 못했습니다.',
           '<strong>장비를 비교해 보고 싶으십니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">베란다 태양광용 미국 가정용 배터리의 현재 선택지</a>나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 비교</a>를 참고하십시오.',
         ],
@@ -1551,7 +1567,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body5: {
         title: '버몬트 가정은 얼마나 절약할 수 있는가?',
         content: [
-          '<strong>§ 256(e)는 역송한 전력에 대해 아무것도 지급하지 않으므로, 절약은 장치가 발전하는 동안 가정이 소비하는 전기에서만 생깁니다.</strong> 미국 에너지정보청(EIA)은 버몬트의 주거용 평균 가격을 2026년 10월 kWh당 25.77센트, 2025년 10월 24.65센트로 제시합니다(Electric Power Monthly, 표 5.6.A, 2026년 12월 22일 읽음). 발전량은 지붕 또는 베란다의 방향, 그늘, 계절에 따라 달라지므로 PromptQuorum에는 버몬트의 발전량 수치가 없습니다.',
+          '<strong>§ 256(e)는 역송한 전력에 대해 아무것도 지급하지 않으므로, 절약은 장치가 발전하는 동안 가정이 소비하는 전기에서 생깁니다.</strong> 미국 에너지정보청(EIA)은 버몬트의 주거용 평균 가격을 2026년 10월 kWh당 25.77센트(잠정치), 2025년 10월 24.65센트로 제시합니다(Electric Power Monthly, 표 5.6.A). 발전량은 지붕 또는 베란다의 방향, 그늘, 계절에 따라 달라지므로 PromptQuorum에는 버몬트의 발전량 수치가 없습니다.',
         ],
       },
       faq: {
@@ -1602,7 +1618,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '출처',
         items: [
           '[Vermont General Assembly: 공포된 Act 149(S.202)](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — 법 조문, 2026년 6월 16일 서명, 2026년 7월 1일 시행',
-          '[Internet Archive의 공포된 Act 149 사본](http://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — 2026년 8월 7일자 PDF 사본, PromptQuorum이 읽은 파일',
+          '[Internet Archive의 공포된 Act 149 사본](https://web.archive.org/web/20260807090320/https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) — 2026년 8월 7일자 PDF 사본, PromptQuorum이 읽은 파일',
+          '[H.598 진행 상황 페이지의 Internet Archive 사본](https://web.archive.org/web/20260910091221/https://legislature.vermont.gov/bill/status/2026/H.598) — 2026년 9월 10일 수집',
+          '[S.202 진행 상황 페이지의 Internet Archive 사본](https://web.archive.org/web/20261204061000/https://legislature.vermont.gov/bill/status/2026/S.202) — 2026년 12월 4일 수집',
           '[Vermont General Assembly: S.202 진행 상황](https://legislature.vermont.gov/bill/status/2026/S.202) — 2026년 6월 16일 주지사 서명',
           '[Vermont General Assembly: H.598 진행 상황](https://legislature.vermont.gov/bill/status/2026/H.598) — 2026년 1월 7일 위원회 회부',
           '[UL Solutions: UL 3700 프로그램 발표](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 2026년 1월 8일',
@@ -1613,7 +1631,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[pv magazine USA: NEC에는 플러그인 태양광 정의가 없음](https://pv-magazine-usa.com/2026/10/28/our-national-electrical-code-has-no-definition-for-plug-in-solar-six-amendments-would-give-it-one/) — GismoPower 공동 창업자 기고문, 2026년 10월 28일',
           '[Vermont Public: 뉴잉글랜드의 플러그인 태양광 패널](https://www.vermontpublic.org/local-news/2026-04-20/plug-in-solar-panels-new-england) — 2026년 4월 20일',
           '[VECAN: 버몬트의 플러그인 태양광](https://www.vecan.net/energynews/plug-in-solar-coming-soon-to-a-porch-balcony-or-backyard-near-you) — 고객용 Act 149 요약',
-          '[EcoFlow: 미국 STREAM Ultra 제품 페이지](https://us.ecoflow.com/products/stream-ultra) — 플러그인 설치가 안내된 주, 2026년 12월 22일 읽음',
+          '[EcoFlow: 미국 STREAM Ultra 제품 페이지](https://us.ecoflow.com/products/stream-ultra) — 플러그인 설치가 안내된 주',
           '[미국 EIA: Electric Power Monthly, 표 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — 주별 주거용 평균 가격, 2026년 10월',
         ],
       },
