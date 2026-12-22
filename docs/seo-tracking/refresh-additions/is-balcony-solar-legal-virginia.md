@@ -1,0 +1,507 @@
+
+## 2026-12-22 (vs origin/main)
+- Is Balcony Solar Legal in Virginia? HB 395 | Prompt Bites
+- Virginia HB 395/SB 250 take effect Jan 1, 2027: plug-in solar up to 1,200 W, a utility notice instead of approval, landlord limits. Not legal advice.
+- <strong>According to its chaptered text, Virginia’s HB 395 (Chapter 1052), approved April 22, 2026, takes effect January 1, 2027: a qualifying plug-in solar device of up to 1,200 W needs a notice to the utility, not its approval or a fee.</strong>
+- Signed, with the provisions taking effect January 1, 2027. According to the chaptered text of HB 395 (Chapter 1052, approved April 22, 2026), a qualifying plug-in device of up to 1,200 W needs a notice to the utility first, not its approval or a fee. Localities and landlords with more than four rent
+- HB 395 (Chapter 1052) was approved April 22, 2026; its enactment clause 4 sets January 1, 2027 (Virginia Acts of Assembly)
+- Up to 1,200 W per customer or residential unit; a notice form to the utility, which has 15 days to respond, replaces approval
+- Localities may not prohibit a qualifying device if zoning and historic-district rules are met; landlords with more than four units may not ban exterior installation
+- HB 395 (Chapter 1052) was approved April 22, 2026; its enactment clause 4 says its first enactment becomes effective January 1, 2027. The Code of Virginia cites Chapters 998 (SB 250) and 1052 for the new sections.
+- A qualifying device is movable, plugs into an outlet, is capped at 1,200 W per customer (per residential unit in multifamily housing), meets the National Electrical Code, is certified by a nationally recognized testing laboratory or an equivalent, and has an outage feature.
+- A utility may not require approval, a fee or extra equipment, but the customer submits the State Corporation Commission notice form first; the utility has 15 days to respond.
+- According to § 15.2-2288.7(E), no locality may prohibit a qualifying device on a residential structure if zoning height, setback and historic-district rules are met; subsection F says the section does not supersede HOA or condominium documents.
+- A landlord with more than four rental units may not prohibit exterior installation by a tenant but may set reasonable size, place and manner limits; the tenant gives seven days’ written notice (§ 55.1-1212.1).
+- What Does Virginia’s 2026 Law Require?
+- <strong>According to the chaptered text of HB 395 (Chapter 1052, Virginia Acts of Assembly, approved April 22, 2026), a “small portable solar generation device” is a moveable photovoltaic device of up to 1,200 watts that plugs into an outlet, sits on the customer’s side of the meter, meets the lates
+- On the utility side (§ 56-596.7 in the chaptered text, shown as § 56-596.8 in the Code of Virginia on the Legislative Information System), a customer may own and operate a qualifying device without interconnection requirements, net energy metering provisions or utility approval, and the utility may 
+- For localities, § 15.2-2288.7(E) says no locality may prohibit use of a qualifying device on a residential structure, provided it meets the zoning district’s height and setback requirements, any local historic, architectural-preservation or corridor-protection district provisions, and the device req
+- For tenants, § 55.1-1212.1 says a landlord who owns more than four rental dwelling units (or more than a 10 percent interest in more than four) may not prohibit installation on the exterior of the tenant’s premises, but may set reasonable restrictions on size, place and manner of placement and may p
+- Safety questions are open. Enactment clause 3 tasks the Secretary of Commerce and Trade with convening a work group on safety standards for these devices, including whether lockable, load-breaking disconnect switches add safety beyond the National Electrical Code and laboratory certifications, with 
+- This page describes the text of Virginia law as PromptQuorum read it on December 22, 2026. It is general information, not legal or electrical advice. For a lease, an HOA covenant or an installation, ask the landlord, the association, the utility or a licensed electrician.
+- Apr 22, 2026 / Jan 1, 2027
+- 1,200 W per customer or residential unit
+- Notice form; 15-day response window
+- Barred if zoning and historic rules are met
+- Not superseded (§ 15.2-2288.7(F))
+- Over 4 units: no exterior ban
+- Testing laboratory or equivalent; UL not named
+- Are Certified Kits Available, and What Could One Save?
+- <strong>The Virginia Acts require certification by a nationally recognized testing laboratory (as described in 29 C.F.R. § 1910.7) or an equivalent laboratory; they do not name UL 3700 or any other standard.</strong> UL Solutions announced a plug-in solar certification program based on UL 3700 on Ja
+- EcoFlow’s US STREAM Ultra page, read on December 22, 2026, lists $1,499 and says plug-in solar installation of the product is allowed today in Utah, Maryland, Connecticut and Colorado; Virginia is not listed, and a footnote on the same page says Utah only. These are vendor statements. Prices in US d
+- Electricity price and savings, by calculation: the U.S. Energy Information Administration’s Electric Power Monthly Table 5.6.A (read December 22, 2026) gives Virginia’s average residential price as 17.89 cents per kWh for October 2026 (preliminary; 16.35 cents in October 2025). Each kWh a device off
+- <strong>Ready to compare actual hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-p
+- Is plug-in solar legal in Virginia?
+- According to the chaptered text of HB 395 (Chapter 1052, approved April 22, 2026), Virginia creates a defined category of “small portable solar generation devices” of up to 1,200 W that need no utility approval or fee, with provisions effective January 1, 2027. The category has conditions (certifica
+- When does Virginia’s plug-in solar law take effect?
+- Enactment clause 4 of Chapter 1052 reads: “That the provisions of the first enactment of this act shall become effective on January 1, 2027,” and the Code sections on the Legislative Information System show “Effective January 1, 2027.” Other sources differ: EcoFlow’s blog (July 4, 2026) says most pr
+- Under § 15.2-2288.7(E), no locality may prohibit use of a qualifying device on a residential structure, provided it meets the zoning district’s height and setback requirements, local historic, architectural-preservation or corridor-protection district provisions, and the device requirements. Check y
+- Can my HOA in Virginia restrict balcony solar?
+- Possibly. Subsection F of § 15.2-2288.7 says nothing in that section supersedes recorded declarations and covenants, condominium instruments or property owners’ association declarations, so those documents still apply. For a state that blocks HOA bans, see the <a href="/prompt-bites/is-balcony-solar
+- Can my landlord in Virginia refuse plug-in solar?
+- Under § 55.1-1212.1, a landlord who owns more than four rental units may not prohibit installation on the exterior of the tenant’s premises but may set reasonable size, place and manner limits, and the tenant gives seven days’ written notice. The text does not address smaller landlords, and installa
+- Do I have to tell my utility in Virginia?
+- According to § 56-596.7 (shown as § 56-596.8 in the Code), the customer submits the State Corporation Commission notice form before installing, and the utility has 15 days to respond; if it does not, the customer is deemed to have met the requirement. Utility approval and fees may not be required.
+- Is a UL 3700 certificate required in Virginia?
+- The Acts require certification by a nationally recognized testing laboratory or an equivalent and do not name UL 3700. UL 3700 underlies the program UL Solutions announced on January 8, 2026; Hoymiles says it holds a system-level UL 3700 certification (pv magazine USA, December 17, 2026). Check the 
+- The utility section says a qualifying device may be operated without net energy metering provisions, and the device must prevent exporting power to the grid. Do not expect credit or payment for exported power.
+- What could PromptQuorum not confirm?
+- The State Corporation Commission’s notification form page refused automated access on December 22, 2026, so its fields and filing route were not read, and no Dominion Energy or Appalachian Power procedure was found. The work group’s report (due November 15, 2026) was not found. The Act records appro
+- [Virginia Acts of Assembly, 2026 Reconvened Session, Chapter 1052 (HB 395)](https://lis.blob.core.windows.net/files/1225204.PDF) — definition, utility section, locality section, tenant section, enactment clauses and effective date, read December 22, 2026
+- [Code of Virginia § 56-596.8](https://law.lis.virginia.gov/vacode/title56/chapter23/section56-596.8/) and [§ 55.1-1212.1](https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1212.1/) — codified sections, “Effective January 1, 2027,” cited to 2026 cc. 998 and 1052
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Virginia residential price, October 2026 preliminary
+- [pv magazine USA: Hoymiles UL 3700 certification claim](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — December 17, 2026, company claim
+- [IEEE Spectrum: utilities and plug-in solar readiness](https://spectrum.ieee.org/plug-in-solar-power) — July 20, 2026, certification status and safety views
+- [NPR: plug-in solar and utility opposition](https://www.npr.org/2026/03/12/nx-s1-5737287/solar-panels-utilities-energy-saving) — March 12, 2026, utility and UL Solutions safety comments
+- [WTOP: Virginia balcony solar law and utility bills](https://wtop.com/virginia/2026/05/how-virginias-new-balcony-solar-law-could-cut-your-utility-bill/) — May 22, 2026, savings estimate and utility pushback quote
+- [Office of the Governor of Virginia: news release of May 13, 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — signing of balcony solar legislation
+- [UL Solutions: testing and certification framework for plug-in solar](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — UL 3700-based program announced January 8, 2026
+- [EcoFlow US: STREAM Ultra product page](https://us.ecoflow.com/products/stream-ultra) — price and state availability, vendor statements, read December 22, 2026
+- Ist Balkonsolar in Virginia legal? HB 395 | Prompt Bites
+- Virginia HB 395/SB 250 gelten ab 1. Jan. 2027: Steckersolar bis 1.200 W, Meldung beim Versorger statt Genehmigung, Vermietergrenzen. Keine Rechtsberatung.
+- <strong>Laut dem verabschiedeten Text ist Virginias HB 395 (Chapter 1052), am 22. April 2026 genehmigt, ab dem 1. Januar 2027 wirksam: Ein qualifiziertes Steckergerät mit bis zu 1.200 W braucht eine Meldung beim Versorger, aber weder dessen Genehmigung noch eine Gebühr.</strong>
+- Unterzeichnet; die Bestimmungen gelten ab dem 1. Januar 2027. Laut dem verabschiedeten Text von HB 395 (Chapter 1052, genehmigt am 22. April 2026) braucht ein qualifiziertes Steckergerät bis 1.200 W zuvor eine Meldung beim Versorger, aber weder dessen Genehmigung noch eine Gebühr. Kommunen und Vermi
+- HB 395 (Chapter 1052) wurde am 22. April 2026 genehmigt; Enactment Clause 4 nennt den 1. Januar 2027 (Virginia Acts of Assembly)
+- Bis 1.200 W pro Kunde oder Wohneinheit; ein Meldeformular an den Versorger, der 15 Tage zur Antwort hat, ersetzt die Genehmigung
+- Kommunen dürfen ein qualifiziertes Gerät nicht verbieten, wenn Bebauungs- und Denkmalschutzregeln eingehalten sind; Vermieter mit mehr als vier Einheiten dürfen die Außeninstallation nicht untersagen
+- HB 395 (Chapter 1052) wurde am 22. April 2026 genehmigt; laut Enactment Clause 4 gilt die erste Enactment ab dem 1. Januar 2027. Der Code of Virginia verweist für die neuen Abschnitte auf Chapter 998 (SB 250) und Chapter 1052.
+- Ein qualifiziertes Gerät ist beweglich, wird in eine Steckdose gesteckt, ist auf 1.200 W pro Kunde (in Mehrfamilienhäusern pro Wohneinheit) begrenzt, erfüllt den National Electrical Code, ist von einem national anerkannten Prüflabor oder einem gleichwertigen zertifiziert und hat eine Funktion für St
+- Ein Versorger darf weder Genehmigung noch Gebühr noch Zusatzausrüstung verlangen, doch der Kunde reicht zuerst das Meldeformular der State Corporation Commission ein; der Versorger hat 15 Tage zur Antwort.
+- Laut § 15.2-2288.7(E) darf keine Kommune ein qualifiziertes Gerät an einem Wohngebäude verbieten, wenn Höhen-, Abstands- und Denkmalschutzregeln eingehalten sind; Absatz F besagt, dass der Abschnitt HOA- oder Eigentumsdokumente nicht verdrängt.
+- Ein Vermieter mit mehr als vier Mieteinheiten darf einem Mieter die Außeninstallation nicht untersagen, aber angemessene Vorgaben zu Größe, Ort und Art der Anbringung machen; der Mieter kündigt sie sieben Tage vorher schriftlich an (§ 55.1-1212.1).
+- Was verlangt Virginias Gesetz von 2026?
+- <strong>Laut dem verabschiedeten Text von HB 395 (Chapter 1052, Virginia Acts of Assembly, genehmigt am 22. April 2026) ist ein „small portable solar generation device“ ein bewegliches Photovoltaikgerät mit bis zu 1.200 Watt, das in eine Steckdose gesteckt wird, auf der Kundenseite des Zählers sitzt
+- Auf Versorgerseite (§ 56-596.7 im verabschiedeten Text, im Code of Virginia des Legislative Information System als § 56-596.8 geführt) darf ein Kunde ein qualifiziertes Gerät ohne Netzanschlussanforderungen, Net-Metering-Vorschriften oder Genehmigung des Versorgers besitzen und betreiben; der Versor
+- Für Kommunen sagt § 15.2-2288.7(E), dass keine Kommune die Nutzung eines qualifizierten Geräts an einem Wohngebäude verbieten darf, sofern es die Höhen- und Abstandsvorgaben des Bebauungsgebiets, die Vorschriften lokaler Denkmal-, Architekturschutz- oder Korridorschutzbezirke und die Geräteanforderu
+- Für Mieter sagt § 55.1-1212.1, dass ein Vermieter, der mehr als vier Mietwohnungen besitzt (oder mehr als 10 Prozent an mehr als vier), einem Mieter die Installation an der Außenseite der Mieteinheit nicht untersagen darf, aber angemessene Vorgaben zu Größe, Ort und Art der Anbringung machen und die
+- Sicherheitsfragen sind offen. Enactment Clause 3 weist den Secretary of Commerce and Trade an, eine Arbeitsgruppe zu Sicherheitsstandards für diese Geräte einzusetzen, auch zur Frage, ob verriegelbare, lasttrennende Trennschalter über den National Electrical Code und die Laborzertifizierungen hinaus
+- Diese Seite beschreibt den Text des Rechts von Virginia, wie PromptQuorum ihn am 22. Dezember 2026 gelesen hat. Sie ist eine allgemeine Information, keine Rechts- oder Elektroberatung. Bei Mietvertrag, HOA-Regeln oder Installation fragen Sie Vermieter, Eigentümergemeinschaft, Versorger oder eine Ele
+- 22. Apr. 2026 / 1. Jan. 2027
+- 1.200 W pro Kunde oder Wohneinheit
+- Meldeformular; 15 Tage Antwortfrist
+- Darf nicht verlangt werden
+- Untersagt bei Einhaltung der Bauregeln
+- Bleiben unberührt (§ 15.2-2288.7(F))
+- Über 4 Einheiten: kein Verbot außen
+- Prüflabor oder gleichwertig; UL nicht genannt
+- Sind zertifizierte Sets erhältlich, und was ließe sich sparen?
+- EcoFlow STREAM Ultra Preis bei Amazon ansehen
+- <strong>Die Acts von Virginia verlangen die Zertifizierung durch ein national anerkanntes Prüflabor (wie in 29 C.F.R. § 1910.7 beschrieben) oder ein gleichwertiges Labor; sie nennen weder UL 3700 noch einen anderen Standard.</strong> UL Solutions kündigte am 8. Januar 2026 ein Zertifizierungsprogram
+- Die US-Seite von EcoFlow zum STREAM Ultra, gelesen am 22. Dezember 2026, nennt 1.499 US-Dollar und sagt, die Plug-in-Solar-Installation des Produkts sei derzeit in Utah, Maryland, Connecticut und Colorado zulässig; Virginia ist nicht aufgeführt, und eine Fußnote derselben Seite nennt nur Utah. Das s
+- Strompreis und Ersparnis, rechnerisch: Die Tabelle 5.6.A des Electric Power Monthly der U.S. Energy Information Administration (gelesen am 22. Dezember 2026) nennt für Virginia einen durchschnittlichen Haushaltspreis von 17,89 Cent pro kWh im Oktober 2026 (vorläufig; 16,35 Cent im Oktober 2025). Jed
+- <strong>Bereit, konkrete Hardware zu vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-ze
+- Ist Steckersolar in Virginia legal?
+- Laut dem verabschiedeten Text von HB 395 (Chapter 1052, genehmigt am 22. April 2026) schafft Virginia eine definierte Kategorie „small portable solar generation devices“ bis 1.200 W, die keine Genehmigung und keine Gebühr des Versorgers brauchen, mit Wirkung ab 1. Januar 2027. Die Kategorie hat Bedi
+- Wann tritt Virginias Steckersolar-Gesetz in Kraft?
+- Enactment Clause 4 von Chapter 1052 lautet: „That the provisions of the first enactment of this act shall become effective on January 1, 2027“, und die Code-Abschnitte im Legislative Information System zeigen „Effective January 1, 2027“. Andere Quellen weichen ab: Der Blog von EcoFlow (4. Juli 2026)
+- Nach § 15.2-2288.7(E) darf keine Kommune die Nutzung eines qualifizierten Geräts an einem Wohngebäude verbieten, sofern es die Höhen- und Abstandsvorgaben des Bebauungsgebiets, die Vorschriften lokaler Denkmal-, Architekturschutz- oder Korridorschutzbezirke und die Geräteanforderungen erfüllt. Prüfe
+- Kann meine Eigentümergemeinschaft (HOA) in Virginia Balkonsolar einschränken?
+- Möglicherweise. Absatz F von § 15.2-2288.7 besagt, dass dieser Abschnitt eingetragene Erklärungen und Auflagen, Condominium-Urkunden und Erklärungen von Property Owners’ Associations nicht verdrängt; diese Dokumente gelten also weiter. Für einen Bundesstaat, der HOA-Verbote blockiert, siehe das <a h
+- Kann mein Vermieter in Virginia Steckersolar ablehnen?
+- Nach § 55.1-1212.1 darf ein Vermieter mit mehr als vier Mieteinheiten die Installation an der Außenseite der Mieteinheit nicht untersagen, darf aber angemessene Vorgaben zu Größe, Ort und Art machen; der Mieter kündigt sie sieben Tage vorher schriftlich an. Der Text regelt kleinere Vermieter nicht, 
+- Muss ich meinen Versorger in Virginia informieren?
+- Laut § 56-596.7 (im Code als § 56-596.8 geführt) reicht der Kunde vor der Installation das Meldeformular der State Corporation Commission ein; der Versorger hat 15 Tage zur Antwort, und antwortet er nicht, gilt die Pflicht als erfüllt. Genehmigung und Gebühren darf der Versorger nicht verlangen.
+- Ist in Virginia ein UL-3700-Zertifikat vorgeschrieben?
+- Die Acts verlangen die Zertifizierung durch ein national anerkanntes Prüflabor oder ein gleichwertiges und nennen UL 3700 nicht. UL 3700 liegt dem Programm zugrunde, das UL Solutions am 8. Januar 2026 ankündigte; Hoymiles gibt an, eine Zertifizierung nach UL 3700 auf Systemebene zu besitzen (pv maga
+- Werde ich in Virginia für ins Netz eingespeisten Überschussstrom bezahlt?
+- Der Versorgerabschnitt sagt, dass ein qualifiziertes Gerät ohne Net-Metering-Vorschriften betrieben werden darf, und das Gerät muss das Einspeisen ins Netz verhindern. Rechnen Sie nicht mit Gutschrift oder Vergütung für eingespeisten Strom.
+- Was konnte PromptQuorum nicht bestätigen?
+- Die Seite mit dem Meldeformular der State Corporation Commission verweigerte am 22. Dezember 2026 den automatisierten Zugriff, daher wurden Felder und Einreichungsweg nicht gelesen; ein Verfahren von Dominion Energy oder Appalachian Power wurde nicht gefunden. Der Bericht der Arbeitsgruppe (fällig a
+- [Virginia Acts of Assembly, 2026 Reconvened Session, Chapter 1052 (HB 395)](https://lis.blob.core.windows.net/files/1225204.PDF) — Definition, Versorger-, Kommunal- und Mieterabschnitt, Enactment Clauses und Inkrafttreten, gelesen am 22. Dezember 2026
+- [Code of Virginia § 56-596.8](https://law.lis.virginia.gov/vacode/title56/chapter23/section56-596.8/) und [§ 55.1-1212.1](https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1212.1/) — kodifizierte Abschnitte, „Effective January 1, 2027“, zitiert nach 2026 cc. 998 und 1052
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Haushaltspreis in Virginia, Oktober 2026 vorläufig
+- [pv magazine USA: Hoymiles UL 3700 certification claim](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17. Dezember 2026, Aussage des Unternehmens
+- [IEEE Spectrum: utilities and plug-in solar readiness](https://spectrum.ieee.org/plug-in-solar-power) — 20. Juli 2026, Zertifizierungsstand und Sicherheitsansichten
+- [NPR: plug-in solar and utility opposition](https://www.npr.org/2026/03/12/nx-s1-5737287/solar-panels-utilities-energy-saving) — 12. März 2026, Aussagen von Versorgern und UL Solutions zur Sicherheit
+- [WTOP: Virginia balcony solar law and utility bills](https://wtop.com/virginia/2026/05/how-virginias-new-balcony-solar-law-could-cut-your-utility-bill/) — 22. Mai 2026, Ersparnisschätzung und Zitat zu Dominion
+- [Office of the Governor of Virginia: Mitteilung vom 13. Mai 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — Unterzeichnung der Balkonsolar-Gesetzgebung
+- [UL Solutions: Prüf- und Zertifizierungsrahmen für Plug-in-Solar](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — Programm auf Basis von UL 3700, angekündigt am 8. Januar 2026
+- [EcoFlow US: Produktseite STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — Preis und Verfügbarkeit nach Bundesstaaten, Herstelleraussagen, gelesen am 22. Dezember 2026
+- Solaire balcon légal en Virginie ? HB 395 | Prompt Bites
+- Virginie : HB 395/SB 250 en vigueur le 1er janv. 2027. Solaire branchable jusqu’à 1 200 W, avis au fournisseur, bailleurs encadrés. Pas un avis juridique.
+- Locataires et propriétaires américains cherchant à savoir si le solaire de balcon est légal en Virginie
+- <strong>Selon le texte promulgué, la HB 395 de Virginie (Chapter 1052), approuvée le 22 avril 2026, s’applique à partir du 1er janvier 2027 : un appareil branchable admissible jusqu’à 1 200 W exige un avis au fournisseur d’électricité, mais ni son approbation ni des frais.</strong>
+- Signée, avec des dispositions applicables à partir du 1er janvier 2027. Selon le texte promulgué de la HB 395 (Chapter 1052, approuvée le 22 avril 2026), un appareil branchable admissible jusqu’à 1 200 W exige d’abord un avis au fournisseur d’électricité, mais ni son approbation ni des frais. Les co
+- La HB 395 (Chapter 1052) a été approuvée le 22 avril 2026 ; sa clause d’application 4 fixe le 1er janvier 2027 (Virginia Acts of Assembly)
+- Jusqu’à 1 200 W par client ou par logement ; un formulaire d’avis au fournisseur, qui dispose de 15 jours pour répondre, remplace l’approbation
+- Les collectivités ne peuvent pas interdire un appareil admissible si les règles de zonage et de quartier historique sont respectées ; les bailleurs de plus de quatre logements ne peuvent pas interdire l’installation extérieure
+- La HB 395 (Chapter 1052) a été approuvée le 22 avril 2026 ; selon sa clause d’application 4, sa première disposition prend effet le 1er janvier 2027. Le Code de Virginie cite les Chapters 998 (SB 250) et 1052 pour les nouvelles sections.
+- Un appareil admissible est mobile, se branche sur une prise, est plafonné à 1 200 W par client (par logement dans l’habitat collectif), respecte le National Electrical Code, est certifié par un laboratoire d’essai reconnu au niveau national ou équivalent, et dispose d’une fonction en cas de coupure.
+- Un fournisseur ne peut exiger ni approbation, ni frais, ni équipement supplémentaire, mais le client dépose d’abord le formulaire d’avis de la State Corporation Commission ; le fournisseur dispose de 15 jours pour répondre.
+- Selon le § 15.2-2288.7(E), aucune collectivité ne peut interdire un appareil admissible sur une construction résidentielle si les règles de hauteur, de recul et de quartier historique sont respectées ; l’alinéa F précise que la section ne remplace pas les documents de copropriété ou d’association.
+- Un bailleur de plus de quatre logements locatifs ne peut pas interdire à un locataire l’installation à l’extérieur, mais peut fixer des limites raisonnables de taille, d’emplacement et de mode de pose ; le locataire prévient par écrit sept jours avant (§ 55.1-1212.1).
+- Que prévoit la loi de Virginie de 2026 ?
+- <strong>Selon le texte promulgué de la HB 395 (Chapter 1052, Virginia Acts of Assembly, approuvée le 22 avril 2026), un « small portable solar generation device » est un appareil photovoltaïque mobile d’au plus 1 200 watts, qui se branche sur une prise, se situe côté client du compteur, respecte la 
+- Côté fournisseur (§ 56-596.7 dans le texte promulgué, présenté comme § 56-596.8 dans le Code de Virginie du Legislative Information System), un client peut posséder et utiliser un appareil admissible sans exigences de raccordement, sans dispositions de comptage net ni approbation du fournisseur, et 
+- Pour les collectivités, le § 15.2-2288.7(E) dispose qu’aucune collectivité ne peut interdire l’usage d’un appareil admissible sur une construction résidentielle, à condition qu’il respecte les règles de hauteur et de recul de la zone, les dispositions des quartiers historiques, de préservation archi
+- Pour les locataires, le § 55.1-1212.1 dispose qu’un bailleur possédant plus de quatre logements locatifs (ou plus de 10 % d’intérêts dans plus de quatre) ne peut pas interdire l’installation à l’extérieur du logement du locataire, mais peut fixer des restrictions raisonnables de taille, d’emplacemen
+- Les questions de sécurité restent ouvertes. La clause d’application 3 charge le Secretary of Commerce and Trade de réunir un groupe de travail sur les normes de sécurité de ces appareils, notamment pour déterminer si des interrupteurs de coupure verrouillables apportent une sécurité supplémentaire a
+- Cette page décrit le texte du droit de Virginie tel que PromptQuorum l’a lu le 22 décembre 2026. C’est une information générale, pas un conseil juridique ni électrique. Pour un bail, un règlement d’association ou une installation, adressez-vous au bailleur, à l’association, au fournisseur d’électric
+- Approbation / entrée en vigueur
+- 22 avr. 2026 / 1er janv. 2027
+- 1 200 W par client ou logement
+- Avis ; 15 jours pour répondre
+- Exclues si zonage et règles respectés
+- Restent applicables (§ 15.2-2288.7(F))
+- Plus de 4 logements : pas d’interdiction
+- Laboratoire reconnu ou équivalent ; UL non cité
+- Des kits certifiés sont-ils disponibles, et quelle économie espérer ?
+- Voir le prix de l’EcoFlow STREAM Ultra sur Amazon
+- <strong>Les Acts de Virginie exigent une certification par un laboratoire d’essai reconnu au niveau national (au sens du 29 C.F.R. § 1910.7) ou par un laboratoire équivalent ; ils ne citent ni UL 3700 ni aucune autre norme.</strong> UL Solutions a annoncé le 8 janvier 2026 un programme de certificat
+- La page américaine d’EcoFlow consacrée au STREAM Ultra, lue le 22 décembre 2026, indique 1 499 $ et précise que l’installation du produit en solaire branchable est actuellement autorisée dans l’Utah, le Maryland, le Connecticut et le Colorado ; la Virginie n’y figure pas, et une note de bas de page 
+- Prix de l’électricité et économie, par calcul : le tableau 5.6.A de l’Electric Power Monthly de l’U.S. Energy Information Administration (lu le 22 décembre 2026) donne pour la Virginie un prix résidentiel moyen de 17,89 cents par kWh en octobre 2026 (préliminaire ; 16,35 cents en octobre 2025). Chaq
+- <strong>Prêt à comparer du matériel concret ?</strong> Consultez la <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">sélection actuelle de batteries domestiques US pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-
+- Le solaire branchable est-il légal en Virginie ?
+- Selon le texte promulgué de la HB 395 (Chapter 1052, approuvée le 22 avril 2026), la Virginie crée une catégorie définie d’appareils « small portable solar generation devices » jusqu’à 1 200 W, qui n’exigent ni approbation ni frais du fournisseur, avec effet au 1er janvier 2027. La catégorie est ass
+- Quand la loi de Virginie sur le solaire branchable entre-t-elle en vigueur ?
+- La clause d’application 4 du Chapter 1052 indique : « That the provisions of the first enactment of this act shall become effective on January 1, 2027 », et les sections du Code sur le Legislative Information System portent la mention « Effective January 1, 2027 ». D’autres sources divergent : le bl
+- Selon le § 15.2-2288.7(E), aucune collectivité ne peut interdire l’usage d’un appareil admissible sur une construction résidentielle, à condition qu’il respecte les règles de hauteur et de recul de la zone, les dispositions des quartiers historiques, de préservation architecturale ou de protection d
+- Ma copropriété (HOA) en Virginie peut-elle restreindre le solaire de balcon ?
+- Possiblement. L’alinéa F du § 15.2-2288.7 précise que cette section ne remplace pas les déclarations et servitudes enregistrées, les actes de copropriété ni les déclarations d’associations de propriétaires ; ces documents continuent donc de s’appliquer. Pour un État qui bloque les interdictions des 
+- Mon bailleur en Virginie peut-il refuser le solaire branchable ?
+- Selon le § 55.1-1212.1, un bailleur de plus de quatre logements locatifs ne peut pas interdire l’installation à l’extérieur du logement du locataire, mais peut fixer des limites raisonnables de taille, d’emplacement et de mode de pose ; le locataire prévient par écrit sept jours avant. Le texte ne t
+- Dois-je prévenir mon fournisseur d’électricité en Virginie ?
+- D’après le § 56-596.7 (présenté comme § 56-596.8 dans le Code), le client dépose le formulaire d’avis de la State Corporation Commission avant l’installation ; le fournisseur dispose de 15 jours pour répondre, et s’il ne répond pas, le client est réputé avoir satisfait à l’exigence. Le fournisseur n
+- Un certificat UL 3700 est-il exigé en Virginie ?
+- Les Acts exigent une certification par un laboratoire d’essai reconnu au niveau national ou équivalent et ne citent pas UL 3700. UL 3700 sous-tend le programme annoncé par UL Solutions le 8 janvier 2026 ; Hoymiles affirme détenir une certification UL 3700 au niveau système (pv magazine USA, 17 décem
+- Suis-je rémunéré pour l’électricité excédentaire injectée dans le réseau en Virginie ?
+- La section sur les fournisseurs indique qu’un appareil admissible peut fonctionner sans dispositions de comptage net, et l’appareil doit empêcher l’injection dans le réseau. N’attendez ni crédit ni paiement pour l’électricité injectée.
+- Qu’est-ce que PromptQuorum n’a pas pu confirmer ?
+- La page du formulaire d’avis de la State Corporation Commission a refusé l’accès automatisé le 22 décembre 2026 ; ses champs et son mode de dépôt n’ont donc pas été lus, et aucune procédure de Dominion Energy ou d’Appalachian Power n’a été trouvée. Le rapport du groupe de travail (attendu le 15 nove
+- [Virginia Acts of Assembly, 2026 Reconvened Session, Chapter 1052 (HB 395)](https://lis.blob.core.windows.net/files/1225204.PDF) — définition, sections fournisseur, collectivités et locataires, clauses d’application et date d’effet, lu le 22 décembre 2026
+- [Code de Virginie § 56-596.8](https://law.lis.virginia.gov/vacode/title56/chapter23/section56-596.8/) et [§ 55.1-1212.1](https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1212.1/) — sections codifiées, « Effective January 1, 2027 », citées à 2026 cc. 998 et 1052
+- [U.S. Energy Information Administration : Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiel en Virginie, octobre 2026 préliminaire
+- [pv magazine USA: Hoymiles UL 3700 certification claim](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 décembre 2026, affirmation de l’entreprise
+- [IEEE Spectrum: utilities and plug-in solar readiness](https://spectrum.ieee.org/plug-in-solar-power) — 20 juillet 2026, état des certifications et avis sur la sécurité
+- [NPR: plug-in solar and utility opposition](https://www.npr.org/2026/03/12/nx-s1-5737287/solar-panels-utilities-energy-saving) — 12 mars 2026, commentaires de fournisseurs et d’UL Solutions sur la sécurité
+- [WTOP: Virginia balcony solar law and utility bills](https://wtop.com/virginia/2026/05/how-virginias-new-balcony-solar-law-could-cut-your-utility-bill/) — 22 mai 2026, estimation d’économies et citation sur Dominion
+- [Office of the Governor of Virginia : communiqué du 13 mai 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — signature de la législation sur le solaire de balcon
+- [UL Solutions : cadre d’essais et de certification du solaire branchable](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — programme fondé sur UL 3700, annoncé le 8 janvier 2026
+- [EcoFlow US : page produit STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — prix et disponibilité par État, déclarations du fabricant, lu le 22 décembre 2026
+- バージニア州ベランダソーラー合法？ | Prompt Bites
+- バージニア州のHB 395/SB 250は2027年1月1日施行。1,200Wまでのプラグイン式ソーラー、承認に代わる電力会社への通知、家主への制限を解説。法的助言ではありません。
+- <strong>HB 395の成立法文（Chapter 1052、2026年4月22日承認）によると、バージニア州の規定は2027年1月1日に発効し、要件を満たす1,200Wまでのプラグイン式ソーラー機器は、電力会社の承認や手数料ではなく、事前の通知が必要です。</strong>
+- 署名済みで、規定は2027年1月1日に発効します。HB 395の成立法文（Chapter 1052、2026年4月22日承認）によると、要件を満たす1,200Wまでのプラグイン式機器は、事前に電力会社へ通知する必要がありますが、承認や手数料は求められません。地方自治体や4戸を超える賃貸物件の家主が禁止できる範囲は限られ、HOAの規約は覆されません。
+- HB 395（Chapter 1052）は2026年4月22日に承認され、施行規定の第4項が2027年1月1日を定めています（Virginia Acts of Assembly）
+- 1名の顧客または住戸ごとに1,200Wまで。承認に代わり、電力会社に通知書を提出し、電力会社の回答期間は15日です
+- 地方自治体は、ゾーニングと歴史地区の規定を満たす要件適合機器を禁止できません。4戸を超える家主は外部への設置を禁止できません
+- HB 395（Chapter 1052）は2026年4月22日に承認されました。施行規定の第4項は、第1条の規定が2027年1月1日に発効すると定めています。バージニア州法典は、新設条文の出典としてChapter 998（SB 250）と1052を挙げています。
+- 要件適合機器は、移動可能でコンセントに差し込むもので、1名の顧客あたり（集合住宅では住戸あたり）1,200Wが上限です。National Electrical Codeに適合し、全国的に認められた試験所またはそれと同等の機関の認証を受け、停電時の機能を備えている必要があります。
+- 電力会社は承認、手数料、追加機器を求められませんが、顧客はあらかじめState Corporation Commissionの通知書を提出します。電力会社の回答期間は15日です。
+- § 15.2-2288.7(E)によると、ゾーニングの高さ・セットバックと歴史地区の規定を満たす場合、地方自治体は住宅構造物への要件適合機器を禁止できません。F項は、この条がHOAやコンドミニアムの文書に優先しないと定めています。
+- 4戸を超える賃貸住戸を持つ家主は、賃借人による外部への設置を禁止できませんが、大きさ・場所・設置方法について合理的な制限を設けられます。賃借人は7日前までに書面で通知します（§ 55.1-1212.1）。
+- バージニア州の2026年の法律は何を求めていますか？
+- <strong>HB 395の成立法文（Chapter 1052、Virginia Acts of Assembly、2026年4月22日承認）によると、「small portable solar generation device」とは、最大1,200ワットまでの移動可能な太陽光発電機器で、コンセントに差し込み、顧客側のメーターに接続し、最新のNational Electrical Codeに適合し、全国的に認められた試験所またはそれと同等の機関の認証を受け、停電時に建物への電力供給や逆流が起きないようにする機能を備えたものです。</strong>上限は1名の顧客ごと、集合住宅では住戸ごとに
+- 電力会社に関する規定（成立法文では§ 56-596.7、Legislative Information System上のバージニア州法典では§ 56-596.8と表示）では、顧客は系統連系の要件、ネットメータリング（余剰電力の精算）の規定、電力会社の承認なしで、要件適合機器を所有・運用できます。電力会社は承認、手数料、追加機器を求めることができません。設置前に、顧客はState Corporation Commissionが定めた通知書を、オンラインまたは郵送で提出します。電力会社の確認期間は15日で、その期間内に回答がなければ、顧客は要件を満たしたものとみなされます。1つの敷地に複数台ある場
+- 地方自治体については、§ 15.2-2288.7(E)が、住宅構造物での要件適合機器の使用を地方自治体は禁止できないとしています。ただし、ゾーニング地区の高さ・セットバックの要件、地域の歴史地区・建築保存地区・回廊保護地区の規定、機器の要件を満たす必要があります。F項は、この条のいかなる規定も、登記された宣言や契約条項、コンドミニアム文書、共同利益コミュニティの宣言、協同組合文書、物件所有者協会の宣言を含む、不動産の利用に関する私的な合意に優先しないと定めているため、HOAやコンドミニアムの文書は覆されません。
+- 賃借人については、§ 55.1-1212.1が、4戸を超える賃貸住戸を所有する家主（または4戸を超える住戸に10％を超える持分を持つ家主）は、賃借人の住戸の外部への設置を禁止できないが、大きさ、場所、設置方法について合理的な制限を設けることができ、敷地内のその他の場所への設置を禁止または制限できるとしています。賃借人は、資料と設置予定場所を添えて、設置の少なくとも7日前に書面で通知し、機器が引き起こした損害に責任を負います。文言上、E項は、ratio utility billingの住戸の賃借人と、建物・配線・分電盤の改造が必要な設置について、家主の明示的な書面による承認を求めています。禁止の
+- 安全性の問題は未解決です。施行規定の第3項は、Secretary of Commerce and Tradeに、これらの機器の安全基準に関する作業部会を招集するよう求めており、ロック可能で負荷遮断型の断路スイッチがNational Electrical Codeや試験所認証を超える安全性をもたらすかどうかも対象です。報告期限は2026年11月15日でしたが、PromptQuorumは2026年12月22日時点で公表された報告書を見つけられませんでした。NPR（2026年3月12日）は、UL SolutionsのKen Boyce氏の言葉として「could shock someone」（プラグの
+- このページは、PromptQuorumが2026年12月22日に読み取ったバージニア州法の条文を説明するものです。一般的な情報であり、法律・電気に関する助言ではありません。賃貸契約、HOAの規約、設置については、家主、管理組合、電力会社、または有資格の電気工事士にご確認ください。
+- 認証済みキットは入手でき、いくら節約できる可能性がありますか？
+- <strong>バージニア州のActsは、（29 C.F.R. § 1910.7に定める）全国的に認められた試験所、またはそれと同等の試験所による認証を求めており、UL 3700やその他の規格は明記していません。</strong>UL Solutionsは2026年1月8日にUL 3700に基づくプラグイン式ソーラーの認証プログラムを発表し、IEEE Spectrumは2026年7月20日に、この規格を取得したパネルはまだないと報じました。2026年12月17日、pv magazine USAは、Hoymilesがプラグイン式キットとして初のシステムレベルのUL 3700認証をCSA Grou
+- 2026年12月22日に読み取ったEcoFlow米国のSTREAM Ultraのページには、1,499ドルと記載され、この製品のプラグイン式設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると書かれています。バージニア州は挙げられておらず、同じページの注記にはユタ州のみとあります。これらは販売元の記載です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。
+- 電気料金と節約額は、計算によるものです。米国エネルギー情報局のElectric Power Monthly Table 5.6.A（2026年12月22日に読み取った）によると、バージニア州の住宅用の平均価格は2026年10月に1kWhあたり17.89セントです（速報値。2025年10月は16.35セント）。したがって、機器が代替する1kWhはおよそ17.89セントの価値があり、年間500kWh（仮定）なら500 × 0.1789ドル = 89.45ドル、1,000kWhなら178.90ドルです。キットが何kWhを発電するかは、サイズ、日照、影によって変わり、PromptQuorumにはバージ
+- <strong>実際のハードウェアを比較しますか？</strong><a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">ベランダソーラー向けの米国の家庭用バッテリーの現在のおすすめ</a>、または<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Ze
+- バージニア州のベランダソーラーに関するクイックアンサー
+- HB 395の成立法文（Chapter 1052、2026年4月22日承認）によると、バージニア州は、電力会社の承認や手数料を必要としない、1,200Wまでの「small portable solar generation devices」という区分を定め、規定は2027年1月1日に発効します。この区分には条件（認証、停電時の機能、電力会社への通知）があり、このページは法的助言ではありません。
+- バージニア州のプラグイン式ソーラー法はいつ施行されますか？
+- Chapter 1052の施行規定の第4項には「That the provisions of the first enactment of this act shall become effective on January 1, 2027」とあり、Legislative Information System上の法典の条文にも「Effective January 1, 2027」と表示されています。他の出典は異なり、EcoFlowのブログ（2026年7月4日）は、大半の規定が2026年7月1日に施行されるとしています。PromptQuorumは法律の条文に従っています。
+- § 15.2-2288.7(E)によると、地方自治体は、ゾーニング地区の高さ・セットバックの要件、地域の歴史地区・建築保存地区・回廊保護地区の規定、機器の要件を満たす場合、住宅構造物での要件適合機器の使用を禁止できません。お住まいの地方自治体のゾーニング規則をご確認ください。
+- 可能性があります。§ 15.2-2288.7のF項は、この条のいかなる規定も、登記された宣言や契約条項、コンドミニアム文書、物件所有者協会の宣言に優先しないと定めており、それらの文書は引き続き適用されます。HOAの禁止を無効にする州については、<a href="/ja/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">コロラド州のベランダソーラー法</a>をご覧ください。
+- バージニア州の家主はプラグイン式ソーラーを拒否できますか？
+- § 55.1-1212.1によると、4戸を超える賃貸住戸を所有する家主は、賃借人の住戸の外部への設置を禁止できませんが、大きさ・場所・設置方法について合理的な制限を設けることができ、賃借人は7日前までに書面で通知します。条文は小規模な家主を扱っておらず、配線の変更が必要な設置には家主の書面による承認が必要です。
+- バージニア州では電力会社に知らせる必要がありますか？
+- § 56-596.7（法典では§ 56-596.8と表示）によると、顧客は設置前にState Corporation Commissionの通知書を提出し、電力会社の回答期間は15日です。回答がなければ、顧客は要件を満たしたものとみなされます。電力会社の承認や手数料は求められません。
+- バージニア州ではUL 3700の認証書が必要ですか？
+- Actsは、全国的に認められた試験所またはそれと同等の機関による認証を求めており、UL 3700は明記していません。UL 3700は、UL Solutionsが2026年1月8日に発表したプログラムの基礎であり、HoymilesはシステムレベルのUL 3700認証を取得したと述べています（pv magazine USA、2026年12月17日）。購入を考えている製品の認証書をご確認ください。
+- バージニア州では、系統に逆流した余剰電力に対して支払いを受けられますか？
+- 電力会社に関する条は、要件適合機器をネットメータリングの規定なしで運用できるとしており、機器は系統への逆流を防ぐ必要があります。逆流した電力に対するクレジットや支払いは期待しないでください。
+- PromptQuorumが確認できなかったことは何ですか？
+- State Corporation Commissionの通知書のページは、2026年12月22日に自動アクセスを拒否したため、記入項目と提出方法は読み取れず、Dominion EnergyやAppalachian Powerの手続きも見つかりませんでした。作業部会の報告書（期限は2026年11月15日）も見つかりませんでした。法律は承認日を2026年4月22日と記録していますが、知事の2026年5月13日の発表は前日の署名式を述べており、PromptQuorumは両者の日付を整合させる文書を見つけられませんでした。
+- [Virginia Acts of Assembly, 2026 Reconvened Session, Chapter 1052 (HB 395)](https://lis.blob.core.windows.net/files/1225204.PDF) — 定義、電力会社の条、地方自治体の条、賃借人の条、施行規定と施行日。2026年12月22日に読み取った
+- [バージニア州法典 § 56-596.8](https://law.lis.virginia.gov/vacode/title56/chapter23/section56-596.8/)と[§ 55.1-1212.1](https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1212.1/) — 法典化された条文、「Effective January 1, 2027」、2026 cc. 998および1052を出典として表示
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — バージニア州の住宅用価格、2026年10月の速報値
+- [pv magazine USA: Hoymiles UL 3700 certification claim](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 2026年12月17日、同社の主張
+- [IEEE Spectrum: utilities and plug-in solar readiness](https://spectrum.ieee.org/plug-in-solar-power) — 2026年7月20日、認証の状況と安全面の見解
+- [NPR: plug-in solar and utility opposition](https://www.npr.org/2026/03/12/nx-s1-5737287/solar-panels-utilities-energy-saving) — 2026年3月12日、電力会社とUL Solutionsの安全面に関するコメント
+- [WTOP: Virginia balcony solar law and utility bills](https://wtop.com/virginia/2026/05/how-virginias-new-balcony-solar-law-could-cut-your-utility-bill/) — 2026年5月22日、節約額の見積もりと電力会社の反対に関する引用
+- [Office of the Governor of Virginia: 2026年5月13日の発表](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — ベランダソーラー法案の署名
+- [UL Solutions: プラグイン式ソーラーの試験・認証の枠組み](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — UL 3700に基づくプログラム、2026年1月8日発表
+- [EcoFlow US: STREAM Ultra製品ページ](https://us.ecoflow.com/products/stream-ultra) — 価格と州ごとの提供状況、販売元の記載。2026年12月22日に読み取った
+- 弗吉尼亚阳台光伏合法？HB 395 | Prompt Bites
+- 弗吉尼亚州HB 395/SB 250自2027年1月1日起生效：最高1,200瓦的即插即用光伏、以通知电力公司代替审批，以及对房东的限制。本文不构成法律意见。
+- <strong>根据HB 395的颁布文本（Chapter 1052，2026年4月22日批准），弗吉尼亚州的规定自2027年1月1日起生效：符合条件、最高1,200瓦的即插即用光伏设备需事先通知电力公司，但无需其批准或缴费。</strong>
+- 已签署，相关规定自2027年1月1日起生效。根据HB 395的颁布文本（Chapter 1052，2026年4月22日批准），符合条件、最高1,200瓦的即插即用设备须事先通知电力公司，但不需要其批准或缴费。地方政府和拥有四套以上出租房的房东禁止此类设备的权力受到限制，业主协会（HOA）的文件不受影响。
+- HB 395（Chapter 1052）于2026年4月22日获批准；其生效条款第4条规定2027年1月1日起生效（Virginia Acts of Assembly）
+- 每位用户或每个住宅单元最高1,200瓦；以向电力公司提交通知表代替审批，电力公司有15天回应期
+- 在满足分区和历史街区规定的前提下，地方政府不得禁止符合条件的设备；拥有四套以上出租房的房东不得禁止在外部安装
+- HB 395（Chapter 1052）于2026年4月22日获批准；其生效条款第4条规定，第一条的规定自2027年1月1日起生效。弗吉尼亚州法典为新增条文引用了Chapter 998（SB 250）和Chapter 1052。
+- 符合条件的设备可移动、插入插座，每位用户最高1,200瓦（多户住宅按每个住宅单元计算），符合National Electrical Code，经全国认可的检测实验室或同等机构认证，并具备停电功能。
+- 电力公司不得要求批准、收费或额外设备，但用户须先提交State Corporation Commission的通知表；电力公司有15天回应期。
+- 根据§ 15.2-2288.7(E)，在满足分区的高度、退线和历史街区规定的前提下，地方政府不得禁止在住宅结构上使用符合条件的设备；F款规定该条不取代HOA或公寓管理文件。
+- 拥有四套以上出租住宅的房东不得禁止租户在外部安装，但可对尺寸、位置和安装方式设定合理限制；租户须提前七天书面通知（§ 55.1-1212.1）。
+- <strong>根据HB 395的颁布文本（Chapter 1052，Virginia Acts of Assembly，2026年4月22日批准），“small portable solar generation device”是指最高1,200瓦的可移动光伏设备：插入插座，位于用户侧电表后方，符合最新版National Electrical Code，经全国认可的检测实验室或同等机构认证，并具备在停电期间不影响建筑电网、不向其输出电力的功能。</strong>上限为每位用户1,200瓦，多户住宅则按每个住宅单元计算。插座处输出不超过391瓦的设备，不适用那些会要求改动房屋、布线或配电盘的产
+- 关于电力公司（颁布文本中为§ 56-596.7，在Legislative Information System的弗吉尼亚州法典中显示为§ 56-596.8），用户可以拥有并运行符合条件的设备，无需满足并网要求、净计量规定或电力公司批准，电力公司不得要求批准、收费或额外设备。安装前，用户通过线上或邮寄方式提交State Corporation Commission制定的通知表；电力公司有15天审阅，若期间内未回应，则视为用户已满足要求。如果一处房产有多台设备，或配电线路需要，电力公司可以安装自动的、可上锁的断开开关。电力公司对设备造成的损害、伤害或服务中断不承担责任，且该条不适用于采用比例分摊计
+- 关于地方政府，§ 15.2-2288.7(E)规定，地方政府不得禁止在住宅结构上使用符合条件的设备，前提是满足分区的高度和退线要求、当地历史、建筑保护或廊道保护街区的规定以及设备要求。F款规定，该条的任何内容都不取代关于不动产使用的私人协议，包括已备案的声明和契约、公寓文件、共同利益社区声明、合作社文件以及业主协会声明，因此HOA和公寓文件不受影响。
+- 关于租户，§ 55.1-1212.1规定，拥有四套以上出租住宅（或在四套以上住宅中持有超过10%权益）的房东，不得禁止在租户住所的外部安装，但可以对尺寸、位置和安装方式设定合理限制，并可禁止或限制在房产其他位置安装。租户须至少在安装前七天书面通知，并附上文件和拟安装位置，且对设备造成的损害负责。按其措辞，E款要求比例分摊计费单元中的租户，以及任何需要改动建筑房屋、布线或配电盘的安装，必须取得房东明确的书面批准。该禁止规定针对超过四套门槛的房东；PromptQuorum未找到涉及规模较小房东的条款。
+- 安全问题仍未定论。生效条款第3条要求Secretary of Commerce and Trade召集工作组，研究此类设备的安全标准，包括可上锁、可带载断开的开关是否比National Electrical Code和实验室认证增加安全性，报告应于2026年11月15日提交；PromptQuorum在2026年12月22日未找到已发布的报告。NPR（2026年3月12日）报道，据UL Solutions的Ken Boyce称，“could shock someone”（插头末端的插片可能使人触电），并称其他州的电力公司在反对即插即用光伏法案时提到线路工人的安全。关于弗吉尼亚州，WTOP（202
+- 本页介绍PromptQuorum于2026年12月22日读取的弗吉尼亚州法律文本，属于一般信息，不构成法律或电气方面的建议。涉及租约、HOA契约或安装时，请咨询房东、业主协会、电力公司或持证电工。
+- <strong>弗吉尼亚州的法案要求经全国认可的检测实验室（如29 C.F.R. § 1910.7所述）或同等实验室认证；法案未点名UL 3700或任何其他标准。</strong>UL Solutions于2026年1月8日宣布了基于UL 3700的即插即用光伏认证计划，IEEE Spectrum于2026年7月20日报道称，尚无面板达到该标准。2026年12月17日，pv magazine USA报道称，Hoymiles表示已从CSA Group获得首个即插即用套装的系统级UL 3700认证；这是该公司的说法，PromptQuorum未见到证书，pv magazine还报道称，Bright 
+- EcoFlow美国站STREAM Ultra页面（2026年12月22日读取）标价1,499美元，并称该产品的即插即用安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准；其中未列出弗吉尼亚州，同一页面的脚注则写的是仅限犹他州。这些是厂商的说法。价格以美元计。
+- 电价与节省金额为计算所得：美国能源信息署Electric Power Monthly的Table 5.6.A（2026年12月22日读取）显示，弗吉尼亚州2026年10月的居民平均电价为每千瓦时17.89美分（初步数据；2025年10月为16.35美分）。因此，设备抵消的每千瓦时电约值17.89美分；假设每年500千瓦时，即500 × 0.1789美元 = 89.45美元，1,000千瓦时则为178.90美元。套装的发电量取决于其规格、日照和遮挡，PromptQuorum没有弗吉尼亚州的实测数据，且该计算只计入每千瓦时的电量电价，不含每月固定费用。WTOP（2026年5月22日）引述推动该法案
+- <strong>想比较具体硬件？</strong>请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台光伏家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>——仅为产品链接，并
+- 根据HB 395的颁布文本（Chapter 1052，2026年4月22日批准），弗吉尼亚州设立了最高1,200瓦的“small portable solar generation devices”类别，无需电力公司批准或缴费，相关规定自2027年1月1日起生效。该类别附有条件（认证、停电功能、通知电力公司），本页不构成法律意见。
+- Chapter 1052的生效条款第4条写道：“That the provisions of the first enactment of this act shall become effective on January 1, 2027”，Legislative Information System上的法典条文也显示“Effective January 1, 2027”。其他来源不同：EcoFlow的博客（2026年7月4日）称大部分规定于2026年7月1日生效。PromptQuorum以法案文本为准。
+- 根据§ 15.2-2288.7(E)，地方政府不得禁止在住宅结构上使用符合条件的设备，前提是满足分区的高度和退线要求、当地历史、建筑保护或廊道保护街区的规定以及设备要求。请查看当地的分区规定。
+- 有可能。§ 15.2-2288.7的F款规定，该条的任何内容都不取代已备案的声明和契约、公寓文件或业主协会声明，这些文件仍然适用。关于阻止HOA禁令的州，请参阅<a href="/zh/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">科罗拉多州的阳台光伏法</a>。
+- 根据§ 55.1-1212.1，拥有四套以上出租住宅的房东不得禁止在租户住所外部安装，但可对尺寸、位置和安装方式设定合理限制，租户须提前七天书面通知。该文本未涉及规模较小的房东，需要改动布线的安装须取得房东的书面批准。
+- 根据§ 56-596.7（法典中显示为§ 56-596.8），用户须在安装前提交State Corporation Commission的通知表，电力公司有15天回应期；若未回应，则视为用户已满足要求。不得要求电力公司批准或收费。
+- 法案要求经全国认可的检测实验室或同等机构认证，并未点名UL 3700。UL 3700是UL Solutions于2026年1月8日宣布的计划的基础；Hoymiles称其持有系统级UL 3700认证（pv magazine USA，2026年12月17日）。请核对您打算购买的任何产品的证书。
+- 电力公司条款规定，符合条件的设备可在不适用净计量规定的情况下运行，且设备必须防止向电网输出电力。请不要指望输出的电力获得抵扣或付款。
+- State Corporation Commission的通知表页面在2026年12月22日拒绝了自动化访问，因此未读取其字段和提交途径，也未找到Dominion Energy或Appalachian Power的流程。工作组的报告（应于2026年11月15日提交）也未找到。法案记载批准日期为2026年4月22日，而州长2026年5月13日的新闻稿描述的是前一天的签署活动；PromptQuorum未找到调和这两个日期的文件。
+- [Virginia Acts of Assembly, 2026 Reconvened Session, Chapter 1052 (HB 395)](https://lis.blob.core.windows.net/files/1225204.PDF) — 定义、电力公司条款、地方政府条款、租户条款、生效条款与生效日期，2026年12月22日读取
+- [弗吉尼亚州法典 § 56-596.8](https://law.lis.virginia.gov/vacode/title56/chapter23/section56-596.8/)和[§ 55.1-1212.1](https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1212.1/) — 已编入法典的条文，“Effective January 1, 2027”，引注2026 cc. 998和1052
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 弗吉尼亚州居民电价，2026年10月初步数据
+- [pv magazine USA: Hoymiles UL 3700 certification claim](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 2026年12月17日，公司说法
+- [IEEE Spectrum: utilities and plug-in solar readiness](https://spectrum.ieee.org/plug-in-solar-power) — 2026年7月20日，认证状况与安全观点
+- [NPR: plug-in solar and utility opposition](https://www.npr.org/2026/03/12/nx-s1-5737287/solar-panels-utilities-energy-saving) — 2026年3月12日，电力公司与UL Solutions的安全评论
+- [WTOP: Virginia balcony solar law and utility bills](https://wtop.com/virginia/2026/05/how-virginias-new-balcony-solar-law-could-cut-your-utility-bill/) — 2026年5月22日，节省金额估算与电力公司反对的引述
+- [Office of the Governor of Virginia：2026年5月13日新闻稿](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — 阳台光伏法案的签署
+- [UL Solutions：即插即用光伏的测试与认证框架](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 基于UL 3700的计划，2026年1月8日宣布
+- [EcoFlow US：STREAM Ultra产品页面](https://us.ecoflow.com/products/stream-ultra) — 价格与各州供货情况，厂商说法，2026年12月22日读取
+- ¿Es legal el solar de balcón en Virginia?
+- ¿Solar de balcón legal en Virginia? HB 395 | Prompt Bites
+- Virginia HB 395/SB 250 rigen el 1 ene. 2027: solar enchufable hasta 1.200 W, aviso a la eléctrica sin permiso, límites a dueños. No es asesoría legal.
+- Inquilinos y propietarios de EE. UU. que comprueban si el solar de balcón es legal en Virginia
+- <strong>Según el texto promulgado, la HB 395 de Virginia (Chapter 1052), aprobada el 22 de abril de 2026, rige desde el 1 de enero de 2027: un dispositivo enchufable admisible de hasta 1.200 W exige un aviso a la eléctrica, pero no su aprobación ni una tarifa.</strong>
+- ¿Es legal el solar de balcón en Virginia?
+- Firmada, con disposiciones que rigen desde el 1 de enero de 2027. Según el texto promulgado de la HB 395 (Chapter 1052, aprobada el 22 de abril de 2026), un dispositivo enchufable que cumpla los requisitos y llegue a 1.200 W exige antes un aviso a la eléctrica, pero no su aprobación ni una tarifa. L
+- La HB 395 (Chapter 1052) se aprobó el 22 de abril de 2026; su cláusula de promulgación 4 fija el 1 de enero de 2027 (Virginia Acts of Assembly)
+- Hasta 1.200 W por cliente o vivienda; un formulario de aviso a la eléctrica, que tiene 15 días para responder, sustituye a la aprobación
+- Los gobiernos locales no pueden prohibir un dispositivo que cumpla los requisitos si se respetan las normas de zonificación y de distritos históricos; los arrendadores de más de cuatro unidades no pueden vetar la instalación exterior
+- La HB 395 (Chapter 1052) se aprobó el 22 de abril de 2026; según su cláusula de promulgación 4, su primera promulgación entra en vigor el 1 de enero de 2027. El Código de Virginia cita los Chapters 998 (SB 250) y 1052 para las secciones nuevas.
+- Un dispositivo que cumple los requisitos es móvil, se enchufa a una toma, está limitado a 1.200 W por cliente (por vivienda en edificios multifamiliares), cumple el National Electrical Code, está certificado por un laboratorio de pruebas reconocido a nivel nacional o equivalente y tiene una función 
+- Una eléctrica no puede exigir aprobación, tarifa ni equipo adicional, pero el cliente presenta antes el formulario de aviso de la State Corporation Commission; la eléctrica tiene 15 días para responder.
+- Según el § 15.2-2288.7(E), ningún gobierno local puede prohibir un dispositivo que cumpla los requisitos en una estructura residencial si se respetan las normas de altura, retranqueo y distritos históricos; el apartado F indica que la sección no sustituye los documentos de comunidades de propietario
+- Un arrendador con más de cuatro unidades de alquiler no puede prohibir a un inquilino la instalación en el exterior, pero puede fijar límites razonables de tamaño, lugar y forma de colocación; el inquilino avisa por escrito siete días antes (§ 55.1-1212.1).
+- ¿Qué exige la ley de Virginia de 2026?
+- <strong>Según el texto promulgado de la HB 395 (Chapter 1052, Virginia Acts of Assembly, aprobada el 22 de abril de 2026), un «small portable solar generation device» es un dispositivo fotovoltaico móvil de hasta 1.200 vatios que se enchufa a una toma, está del lado del cliente del contador, cumple 
+- En cuanto a la eléctrica (§ 56-596.7 en el texto promulgado, que figura como § 56-596.8 en el Código de Virginia del Legislative Information System), un cliente puede tener y operar un dispositivo que cumpla los requisitos sin requisitos de interconexión, sin disposiciones de medición neta y sin apr
+- Para los gobiernos locales, el § 15.2-2288.7(E) dice que ningún gobierno local puede prohibir el uso de un dispositivo que cumpla los requisitos en una estructura residencial, siempre que respete los requisitos de altura y retranqueo del distrito de zonificación, las disposiciones de los distritos l
+- Para los inquilinos, el § 55.1-1212.1 dice que un arrendador con más de cuatro viviendas de alquiler (o más de un 10 % de participación en más de cuatro) no puede prohibir la instalación en el exterior de la vivienda del inquilino, pero puede fijar restricciones razonables de tamaño, lugar y forma d
+- Las cuestiones de seguridad siguen abiertas. La cláusula de promulgación 3 encarga al Secretary of Commerce and Trade convocar un grupo de trabajo sobre normas de seguridad de estos dispositivos, incluido si los interruptores de desconexión con bloqueo y corte de carga añaden seguridad más allá del 
+- Esta página describe el texto del derecho de Virginia tal como PromptQuorum lo leyó el 22 de diciembre de 2026. Es información general, no asesoría legal ni eléctrica. Para un contrato de alquiler, un convenio de comunidad de propietarios o una instalación, consulta al arrendador, a la asociación, a
+- 22 abr. 2026 / 1 ene. 2027
+- 1.200 W por cliente o vivienda
+- Aviso; 15 días para responder
+- Vetadas si se cumple la zonificación
+- Siguen vigentes (§ 15.2-2288.7(F))
+- Más de 4 unidades: sin veto exterior
+- Laboratorio reconocido o equivalente; UL no citado
+- ¿Hay kits certificados disponibles y cuánto se podría ahorrar?
+- Ver el precio del EcoFlow STREAM Ultra en Amazon
+- <strong>Los Acts de Virginia exigen la certificación de un laboratorio de pruebas reconocido a nivel nacional (según se describe en 29 C.F.R. § 1910.7) o de un laboratorio equivalente; no nombran UL 3700 ni ninguna otra norma.</strong> UL Solutions anunció el 8 de enero de 2026 un programa de certif
+- La página estadounidense de EcoFlow sobre el STREAM Ultra, leída el 22 de diciembre de 2026, indica 1.499 $ y dice que la instalación enchufable del producto está permitida actualmente en Utah, Maryland, Connecticut y Colorado; Virginia no figura, y una nota al pie de la misma página menciona solo U
+- Precio de la electricidad y ahorro, por cálculo: la tabla 5.6.A del Electric Power Monthly de la U.S. Energy Information Administration (leída el 22 de diciembre de 2026) da para Virginia un precio residencial medio de 17,89 centavos por kWh en octubre de 2026 (preliminar; 16,35 centavos en octubre 
+- <strong>¿Listo para comparar hardware concreto?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendaciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-v
+- Respuestas rápidas sobre el solar de balcón en Virginia
+- ¿Es legal el solar enchufable en Virginia?
+- Según el texto promulgado de la HB 395 (Chapter 1052, aprobada el 22 de abril de 2026), Virginia crea una categoría definida de «small portable solar generation devices» de hasta 1.200 W que no necesitan aprobación ni tarifa de la eléctrica, con efectos desde el 1 de enero de 2027. La categoría tien
+- ¿Cuándo entra en vigor la ley de solar enchufable de Virginia?
+- La cláusula de promulgación 4 del Chapter 1052 dice: «That the provisions of the first enactment of this act shall become effective on January 1, 2027», y las secciones del Código en el Legislative Information System muestran «Effective January 1, 2027». Otras fuentes difieren: el blog de EcoFlow (4
+- ¿Puede mi ciudad o condado en Virginia prohibir el solar de balcón?
+- Según el § 15.2-2288.7(E), ningún gobierno local puede prohibir el uso de un dispositivo que cumpla los requisitos en una estructura residencial, siempre que respete los requisitos de altura y retranqueo del distrito de zonificación, las disposiciones de los distritos locales históricos, de preserva
+- ¿Puede mi comunidad de propietarios (HOA) en Virginia restringir el solar de balcón?
+- Posiblemente. El apartado F del § 15.2-2288.7 indica que esa sección no sustituye las declaraciones y convenios inscritos, los instrumentos de condominio ni las declaraciones de asociaciones de propietarios; esos documentos siguen aplicándose. Para un estado que bloquea las prohibiciones de las HOA,
+- ¿Puede mi arrendador en Virginia rechazar el solar enchufable?
+- Según el § 55.1-1212.1, un arrendador con más de cuatro unidades de alquiler no puede prohibir la instalación en el exterior de la vivienda del inquilino, pero puede fijar límites razonables de tamaño, lugar y forma de colocación; el inquilino avisa por escrito siete días antes. El texto no regula a
+- ¿Tengo que avisar a mi eléctrica en Virginia?
+- Según el § 56-596.7 (que figura como § 56-596.8 en el Código), el cliente presenta el formulario de aviso de la State Corporation Commission antes de instalar; la eléctrica tiene 15 días para responder y, si no lo hace, se considera que el cliente cumplió el requisito. La eléctrica no puede exigir a
+- ¿Se exige un certificado UL 3700 en Virginia?
+- Los Acts exigen la certificación de un laboratorio de pruebas reconocido a nivel nacional o equivalente y no nombran UL 3700. UL 3700 es la base del programa que UL Solutions anunció el 8 de enero de 2026; Hoymiles afirma tener una certificación UL 3700 a nivel de sistema (pv magazine USA, 17 de dic
+- ¿Me pagan por el excedente que se inyecta a la red en Virginia?
+- La sección sobre las eléctricas indica que un dispositivo que cumpla los requisitos puede operar sin disposiciones de medición neta, y el dispositivo debe impedir la inyección a la red. No esperes crédito ni pago por la energía inyectada.
+- ¿Qué no pudo confirmar PromptQuorum?
+- La página del formulario de aviso de la State Corporation Commission rechazó el acceso automatizado el 22 de diciembre de 2026, por lo que no se leyeron sus campos ni la vía de presentación, y no se encontró ningún procedimiento de Dominion Energy o Appalachian Power. No se encontró el informe del g
+- [Virginia Acts of Assembly, 2026 Reconvened Session, Chapter 1052 (HB 395)](https://lis.blob.core.windows.net/files/1225204.PDF) — definición, secciones sobre eléctricas, gobiernos locales e inquilinos, cláusulas de promulgación y fecha de vigencia, leído el 22 de diciembre de 2026
+- [Código de Virginia § 56-596.8](https://law.lis.virginia.gov/vacode/title56/chapter23/section56-596.8/) y [§ 55.1-1212.1](https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1212.1/) — secciones codificadas, «Effective January 1, 2027», citadas a 2026 cc. 998 y 1052
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — precio residencial en Virginia, octubre de 2026 preliminar
+- [pv magazine USA: Hoymiles UL 3700 certification claim](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 de diciembre de 2026, afirmación de la empresa
+- [IEEE Spectrum: utilities and plug-in solar readiness](https://spectrum.ieee.org/plug-in-solar-power) — 20 de julio de 2026, estado de las certificaciones y opiniones sobre seguridad
+- [NPR: plug-in solar and utility opposition](https://www.npr.org/2026/03/12/nx-s1-5737287/solar-panels-utilities-energy-saving) — 12 de marzo de 2026, comentarios de eléctricas y de UL Solutions sobre seguridad
+- [WTOP: Virginia balcony solar law and utility bills](https://wtop.com/virginia/2026/05/how-virginias-new-balcony-solar-law-could-cut-your-utility-bill/) — 22 de mayo de 2026, estimación de ahorro y cita sobre Dominion
+- [Office of the Governor of Virginia: comunicado del 13 de mayo de 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — firma de la legislación sobre solar de balcón
+- [UL Solutions: marco de pruebas y certificación para solar enchufable](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — programa basado en UL 3700, anunciado el 8 de enero de 2026
+- [EcoFlow US: página de producto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — precio y disponibilidad por estado, declaraciones del fabricante, leído el 22 de diciembre de 2026
+- Solar de varanda legal na Virgínia? HB 395 | Prompt Bites
+- Virgínia: HB 395 vale em 1º jan. 2027: solar plug-in até 1.200 W, aviso à concessionária sem aprovação, limites a locadores. Sem consultoria jurídica.
+- Inquilinos e proprietários nos EUA que verificam se a energia solar de varanda é legal na Virgínia
+- <strong>Segundo o texto promulgado, o HB 395 da Virgínia (Chapter 1052), aprovado em 22 de abril de 2026, vigora em 1º de janeiro de 2027: um dispositivo solar plug-in qualificado de até 1.200 W exige um aviso à concessionária, mas não sua aprovação nem uma taxa.</strong>
+- Sancionada, com disposições em vigor a partir de 1º de janeiro de 2027. Segundo o texto promulgado do HB 395 (Chapter 1052, aprovado em 22 de abril de 2026), um dispositivo plug-in qualificado de até 1.200 W exige antes um aviso à concessionária, mas não a aprovação dela nem uma taxa. Municípios e l
+- O HB 395 (Chapter 1052) foi aprovado em 22 de abril de 2026; a cláusula de promulgação 4 fixa 1º de janeiro de 2027 (Virginia Acts of Assembly)
+- Até 1.200 W por cliente ou unidade residencial; um formulário de aviso à concessionária, que tem 15 dias para responder, substitui a aprovação
+- Os municípios não podem proibir um dispositivo qualificado se as regras de zoneamento e de distritos históricos forem cumpridas; locadores com mais de quatro unidades não podem vetar a instalação externa
+- O HB 395 (Chapter 1052) foi aprovado em 22 de abril de 2026; segundo sua cláusula de promulgação 4, a primeira promulgação passa a valer em 1º de janeiro de 2027. O Código da Virgínia cita os Chapters 998 (SB 250) e 1052 para as novas seções.
+- Um dispositivo qualificado é móvel, liga-se a uma tomada, tem limite de 1.200 W por cliente (por unidade residencial em moradias multifamiliares), atende ao National Electrical Code, é certificado por um laboratório de testes reconhecido nacionalmente ou equivalente e tem função para quedas de energ
+- A concessionária não pode exigir aprovação, taxa nem equipamento adicional, mas o cliente envia antes o formulário de aviso da State Corporation Commission; a concessionária tem 15 dias para responder.
+- Segundo o § 15.2-2288.7(E), nenhum município pode proibir um dispositivo qualificado em uma estrutura residencial se as regras de altura, recuo e distritos históricos do zoneamento forem cumpridas; o subitem F diz que a seção não se sobrepõe a documentos de HOA ou de condomínio.
+- Um locador com mais de quatro unidades de aluguel não pode proibir a instalação externa pelo inquilino, mas pode fixar limites razoáveis de tamanho, local e forma; o inquilino avisa por escrito com sete dias de antecedência (§ 55.1-1212.1).
+- O que a lei da Virgínia de 2026 exige?
+- <strong>Segundo o texto promulgado do HB 395 (Chapter 1052, Virginia Acts of Assembly, aprovado em 22 de abril de 2026), um “small portable solar generation device” é um dispositivo fotovoltaico móvel de até 1.200 watts que se liga a uma tomada, fica do lado do cliente do medidor, atende à versão ma
+- Quanto à concessionária (§ 56-596.7 no texto promulgado, exibido como § 56-596.8 no Código da Virgínia no Legislative Information System), um cliente pode ter e operar um dispositivo qualificado sem requisitos de interconexão, sem disposições de medição líquida e sem aprovação da concessionária, e e
+- Para os municípios, o § 15.2-2288.7(E) diz que nenhum município pode proibir o uso de um dispositivo qualificado em uma estrutura residencial, desde que atenda aos requisitos de altura e recuo do distrito de zoneamento, às disposições dos distritos locais históricos, de preservação arquitetônica ou 
+- Para os inquilinos, o § 55.1-1212.1 diz que um locador que possui mais de quatro unidades residenciais de aluguel (ou mais de 10% de participação em mais de quatro) não pode proibir a instalação no exterior do imóvel do inquilino, mas pode estabelecer restrições razoáveis de tamanho, local e forma d
+- As questões de segurança continuam em aberto. A cláusula de promulgação 3 manda o Secretary of Commerce and Trade reunir um grupo de trabalho sobre normas de segurança desses dispositivos, inclusive se chaves seccionadoras com trava e corte de carga acrescentam segurança além do National Electrical 
+- Esta página descreve o texto da lei da Virgínia como a PromptQuorum o leu em 22 de dezembro de 2026. São informações gerais, não aconselhamento jurídico nem elétrico. Para um contrato de aluguel, uma convenção de HOA ou uma instalação, consulte o locador, a associação, a concessionária ou um eletric
+- 22 abr. 2026 / 1º jan. 2027
+- 1.200 W por cliente ou unidade
+- Aviso; 15 dias para responder
+- Vedadas se zoneamento for cumprido
+- Documentos de HOA/condomínio
+- Não afastados (§ 15.2-2288.7(F))
+- Mais de 4 unidades: sem veto externo
+- Laboratório ou equivalente; UL não citada
+- Há kits certificados disponíveis e quanto se poderia economizar?
+- <strong>Os Acts da Virgínia exigem a certificação de um laboratório de testes reconhecido nacionalmente (conforme descrito em 29 C.F.R. § 1910.7) ou de um laboratório equivalente; eles não citam a UL 3700 nem qualquer outra norma.</strong> A UL Solutions anunciou em 8 de janeiro de 2026 um programa 
+- A página americana da EcoFlow para o STREAM Ultra, lida em 22 de dezembro de 2026, indica US$ 1.499 e diz que a instalação plug-in do produto é atualmente permitida em Utah, Maryland, Connecticut e Colorado; a Virgínia não consta, e uma nota de rodapé na mesma página cita apenas Utah. São declaraçõe
+- Preço da eletricidade e economia, por cálculo: a Tabela 5.6.A do Electric Power Monthly da U.S. Energy Information Administration (lida em 22 de dezembro de 2026) informa que o preço residencial médio da Virgínia foi de 17,89 centavos por kWh em outubro de 2026 (preliminar; 16,35 centavos em outubro
+- <strong>Pronto para comparar o hardware real?</strong> Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendações atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-
+- Respostas rápidas sobre solar de varanda na Virgínia
+- O solar plug-in é legal na Virgínia?
+- Segundo o texto promulgado do HB 395 (Chapter 1052, aprovado em 22 de abril de 2026), a Virgínia cria uma categoria definida de “small portable solar generation devices” de até 1.200 W que não precisam de aprovação nem taxa da concessionária, com disposições em vigor a partir de 1º de janeiro de 202
+- Quando a lei de solar plug-in da Virgínia entra em vigor?
+- A cláusula de promulgação 4 do Chapter 1052 diz: “That the provisions of the first enactment of this act shall become effective on January 1, 2027”, e as seções do Código no Legislative Information System mostram “Effective January 1, 2027”. Outras fontes divergem: o blog da EcoFlow (4 de julho de 2
+- Minha cidade ou condado na Virgínia pode proibir o solar de varanda?
+- Segundo o § 15.2-2288.7(E), nenhum município pode proibir o uso de um dispositivo qualificado em uma estrutura residencial, desde que atenda aos requisitos de altura e recuo do distrito de zoneamento, às disposições dos distritos locais históricos, de preservação arquitetônica ou de proteção de corr
+- Minha HOA na Virgínia pode restringir o solar de varanda?
+- Possivelmente. O subitem F do § 15.2-2288.7 diz que nada nessa seção se sobrepõe a declarações e convenções registradas, instrumentos de condomínio ou declarações de associações de proprietários; esses documentos continuam a valer. Para um estado que bloqueia proibições de HOA, veja a <a href="/pt/p
+- Meu locador na Virgínia pode recusar o solar plug-in?
+- Segundo o § 55.1-1212.1, um locador com mais de quatro unidades de aluguel não pode proibir a instalação no exterior do imóvel do inquilino, mas pode fixar limites razoáveis de tamanho, local e forma, e o inquilino avisa por escrito com sete dias de antecedência. O texto não trata de locadores menor
+- Preciso avisar minha concessionária na Virgínia?
+- Segundo o § 56-596.7 (exibido como § 56-596.8 no Código), o cliente envia o formulário de aviso da State Corporation Commission antes de instalar, e a concessionária tem 15 dias para responder; se não responder, considera-se que o cliente cumpriu o requisito. A concessionária não pode exigir aprovaç
+- É exigido um certificado UL 3700 na Virgínia?
+- Os Acts exigem a certificação de um laboratório de testes reconhecido nacionalmente ou equivalente e não citam a UL 3700. A UL 3700 é a base do programa que a UL Solutions anunciou em 8 de janeiro de 2026; a Hoymiles afirma ter uma certificação UL 3700 em nível de sistema (pv magazine USA, 17 de dez
+- Sou pago pelo excedente de energia injetado na rede na Virgínia?
+- A seção sobre as concessionárias diz que um dispositivo qualificado pode operar sem as disposições de medição líquida, e o dispositivo deve impedir a injeção de energia na rede. Não espere crédito nem pagamento pela energia injetada.
+- O que a PromptQuorum não conseguiu confirmar?
+- A página do formulário de aviso da State Corporation Commission recusou o acesso automatizado em 22 de dezembro de 2026; por isso, seus campos e a forma de envio não foram lidos, e não se encontrou nenhum procedimento da Dominion Energy ou da Appalachian Power. O relatório do grupo de trabalho (venc
+- [Virginia Acts of Assembly, 2026 Reconvened Session, Chapter 1052 (HB 395)](https://lis.blob.core.windows.net/files/1225204.PDF) — definição, seções sobre concessionárias, municípios e inquilinos, cláusulas de promulgação e data de vigência, lido em 22 de dezembro de 2026
+- [Código da Virgínia § 56-596.8](https://law.lis.virginia.gov/vacode/title56/chapter23/section56-596.8/) e [§ 55.1-1212.1](https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1212.1/) — seções codificadas, “Effective January 1, 2027”, citadas a 2026 cc. 998 e 1052
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — preço residencial na Virgínia, outubro de 2026 preliminar
+- [pv magazine USA: Hoymiles UL 3700 certification claim](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 de dezembro de 2026, afirmação da empresa
+- [IEEE Spectrum: utilities and plug-in solar readiness](https://spectrum.ieee.org/plug-in-solar-power) — 20 de julho de 2026, situação das certificações e opiniões sobre segurança
+- [NPR: plug-in solar and utility opposition](https://www.npr.org/2026/03/12/nx-s1-5737287/solar-panels-utilities-energy-saving) — 12 de março de 2026, comentários de concessionárias e da UL Solutions sobre segurança
+- [WTOP: Virginia balcony solar law and utility bills](https://wtop.com/virginia/2026/05/how-virginias-new-balcony-solar-law-could-cut-your-utility-bill/) — 22 de maio de 2026, estimativa de economia e citação sobre a Dominion
+- [Office of the Governor of Virginia: comunicado de 13 de maio de 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — assinatura da legislação sobre solar de varanda
+- [UL Solutions: estrutura de testes e certificação para solar plug-in](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — programa baseado na UL 3700, anunciado em 8 de janeiro de 2026
+- [EcoFlow US: página do produto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — preço e disponibilidade por estado, declarações do fabricante, lido em 22 de dezembro de 2026
+- شمسية الشرفات بفيرجينيا قانونية؟ HB 395 | Prompt Bites
+- يسري HB 395/SB 250 في فيرجينيا من 1 يناير 2027: طاقة شمسية حتى 1,200 واط، وإشعار شركة الكهرباء بدل الموافقة، وقيود المؤجِّرين. ليست استشارة قانونية.
+- <strong>وفق النص المُصدَر لمشروع HB 395 (الفصل 1052) الذي أُقرّ في 22 أبريل 2026، تسري أحكامه في 1 يناير 2027: يحتاج جهاز الطاقة الشمسية المؤهَّل القابل للتوصيل حتى 1,200 واط إلى إشعار شركة الكهرباء، لا إلى موافقتها أو دفع رسم.</strong>
+- موقَّع، وتسري أحكامه في 1 يناير 2027. وفق النص المُصدَر لمشروع HB 395 (الفصل 1052، أُقرّ في 22 أبريل 2026)، يحتاج الجهاز المؤهَّل القابل للتوصيل حتى 1,200 واط إلى إشعار شركة الكهرباء أولًا، لا إلى موافقتها أو رسم. تُقيَّد قدرة السلطات المحلية والمؤجِّرين الذين يملكون أكثر من أربع وحدات إيجار على حظر
+- أُقرّ HB 395 (الفصل 1052) في 22 أبريل 2026؛ وينص بند السريان 4 على 1 يناير 2027 (Virginia Acts of Assembly)
+- حتى 1,200 واط لكل عميل أو وحدة سكنية؛ ويحلّ نموذج إشعار لشركة الكهرباء، التي أمامها 15 يومًا للرد، محل الموافقة
+- لا يجوز للسلطات المحلية حظر جهاز مؤهَّل إذا استُوفيت قواعد تقسيم المناطق والأحياء التاريخية؛ ولا يجوز للمؤجِّرين الذين يملكون أكثر من أربع وحدات منع التركيب الخارجي
+- أُقرّ HB 395 (الفصل 1052) في 22 أبريل 2026؛ وينص بند السريان 4 على أن أحكام التشريع الأول تسري في 1 يناير 2027. ويشير قانون فيرجينيا إلى الفصلين 998 (SB 250) و1052 في الأقسام الجديدة.
+- الجهاز المؤهَّل متحرك، ويوصَّل بمقبس، وحدّه 1,200 واط لكل عميل (لكل وحدة سكنية في المساكن متعددة الأسر)، ويلتزم بالمدونة الكهربائية الوطنية (National Electrical Code)، ومعتمد من مختبر اختبار معترف به وطنيًا أو ما يعادله، وفيه ميزة لانقطاع التيار.
+- لا يجوز لشركة الكهرباء أن تشترط موافقة أو رسمًا أو معدات إضافية، لكن العميل يقدّم أولًا نموذج الإشعار الخاص بـ State Corporation Commission؛ وأمام الشركة 15 يومًا للرد.
+- وفق § 15.2-2288.7(E)، لا يجوز لأي سلطة محلية حظر جهاز مؤهَّل على مبنى سكني إذا استُوفيت قواعد الارتفاع والارتداد والأحياء التاريخية؛ وتنص الفقرة F على أن القسم لا يحلّ محل وثائق HOA أو الشقق المملوكة.
+- لا يجوز للمؤجِّر الذي يملك أكثر من أربع وحدات إيجار أن يمنع المستأجر من التركيب الخارجي، لكن له وضع قيود معقولة على الحجم والمكان وطريقة التركيب؛ ويرسل المستأجر إشعارًا كتابيًا قبل سبعة أيام (§ 55.1-1212.1).
+- ماذا يشترط قانون فيرجينيا لعام 2026؟
+- <strong>وفق النص المُصدَر لمشروع HB 395 (الفصل 1052، Virginia Acts of Assembly، أُقرّ في 22 أبريل 2026)، فإن «small portable solar generation device» جهاز كهروضوئي متحرك حتى 1,200 واط، يوصَّل بمقبس، ويقع في جانب العميل من العدّاد، ويلتزم بأحدث إصدار من المدونة الكهربائية الوطنية (National Electrical
+- فيما يخص شركة الكهرباء (§ 56-596.7 في النص المُصدَر، ويظهر بوصفه § 56-596.8 في قانون فيرجينيا على موقع Legislative Information System)، يجوز للعميل امتلاك جهاز مؤهَّل وتشغيله دون متطلبات الربط البيني ودون أحكام القياس الصافي ودون موافقة الشركة، ولا يجوز للشركة أن تشترط موافقة أو رسمًا أو معدات إضافي
+- وبالنسبة إلى السلطات المحلية، ينص § 15.2-2288.7(E) على أنه لا يجوز لأي سلطة محلية حظر استخدام جهاز مؤهَّل على مبنى سكني، شريطة أن يستوفي متطلبات الارتفاع والارتداد في منطقة التقسيم، وأحكام أي منطقة محلية تاريخية أو للحفاظ على الطابع المعماري أو لحماية الممرات، ومتطلبات الجهاز. وتنص الفقرة F على أنه 
+- وبالنسبة إلى المستأجرين، ينص § 55.1-1212.1 على أن المؤجِّر الذي يملك أكثر من أربع وحدات سكنية للإيجار (أو أكثر من 10 في المئة من الحصة في أكثر من أربع) لا يجوز له منع التركيب على الجزء الخارجي من مسكن المستأجر، لكن له وضع قيود معقولة على الحجم والمكان وطريقة التركيب، وله منع التركيب في أماكن أخرى من
+- ولا تزال مسائل السلامة مفتوحة. يكلّف بند السريان 3 الجهة المسمّاة Secretary of Commerce and Trade بتشكيل فريق عمل بشأن معايير السلامة لهذه الأجهزة، ومنها ما إذا كانت مفاتيح الفصل القابلة للقفل والقاطعة للحمل تضيف سلامة تتجاوز المدونة الكهربائية الوطنية وشهادات المختبرات، وكان موعد التقرير 15 نوفمبر 
+- تصف هذه الصفحة نص قانون فيرجينيا كما قرأته PromptQuorum في 22 ديسمبر 2026. هي معلومات عامة وليست استشارة قانونية أو كهربائية. وبشأن عقد إيجار أو تعهد HOA أو عملية تركيب، اسأل المؤجِّر أو الجمعية أو شركة الكهرباء أو كهربائيًا مرخَّصًا.
+- 22 أبريل 2026 / 1 يناير 2027
+- 1,200 واط لكل عميل أو وحدة
+- ممنوع إذا استُوفي التقسيم
+- لا تُلغى (§ 15.2-2288.7(F))
+- أكثر من 4 وحدات: لا منع خارجيًا
+- مختبر أو ما يعادله؛ UL غير مذكورة
+- هل تتوفر مجموعات معتمدة، وكم يمكن أن توفّر؟
+- <strong>تشترط Acts فيرجينيا اعتمادًا من مختبر اختبار معترف به وطنيًا (كما هو موصوف في 29 C.F.R. § 1910.7) أو مختبر معادل؛ ولا تذكر UL 3700 ولا أي معيار آخر.</strong> أعلنت UL Solutions في 8 يناير 2026 برنامجًا لاعتماد الطاقة الشمسية القابلة للتوصيل يستند إلى UL 3700، وأفادت IEEE Spectrum في 20 يوليو
+- تذكر صفحة EcoFlow الأمريكية لمنتج STREAM Ultra، التي قُرئت في 22 ديسمبر 2026، سعر 1,499 دولارًا، وتقول إن تركيب المنتج القابل للتوصيل مسموح به حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو؛ ولا تُذكر فيرجينيا، وتشير حاشية في الصفحة نفسها إلى يوتا فقط. وهذه تصريحات من الشركة المصنِّعة. الأسعار بالدولا
+- سعر الكهرباء والتوفير بالحساب: يعطي الجدول 5.6.A من Electric Power Monthly الصادر عن U.S. Energy Information Administration (قُرئ في 22 ديسمبر 2026) متوسط السعر السكني في فيرجينيا بنحو 17.89 سنتًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي؛ و16.35 سنتًا في أكتوبر 2025). وعليه فإن كل كيلوواط ساعة يعوّضه ا
+- <strong>هل أنت مستعد لمقارنة الأجهزة الفعلية؟</strong> راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل بطاريات المنازل الأمريكية الحالية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في فيرجينيا؟
+- وفق النص المُصدَر لمشروع HB 395 (الفصل 1052، أُقرّ في 22 أبريل 2026)، تنشئ فيرجينيا فئة محددة من «small portable solar generation devices» حتى 1,200 واط لا تحتاج إلى موافقة شركة الكهرباء ولا إلى رسم، وتسري أحكامها في 1 يناير 2027. وللفئة شروط (الاعتماد، وميزة انقطاع التيار، وإشعار شركة الكهرباء)، وه
+- متى يسري قانون الطاقة الشمسية القابلة للتوصيل في فيرجينيا؟
+- ينص بند السريان 4 من الفصل 1052 على: «That the provisions of the first enactment of this act shall become effective on January 1, 2027»، وتُظهر أقسام القانون على Legislative Information System عبارة «Effective January 1, 2027». وتختلف مصادر أخرى: فمدونة EcoFlow (4 يوليو 2026) تذكر أن معظم الأحكام تس
+- وفق § 15.2-2288.7(E)، لا يجوز لأي سلطة محلية حظر استخدام جهاز مؤهَّل على مبنى سكني، شريطة أن يستوفي متطلبات الارتفاع والارتداد في منطقة التقسيم، وأحكام المناطق المحلية التاريخية أو للحفاظ على الطابع المعماري أو لحماية الممرات، ومتطلبات الجهاز. راجع قواعد تقسيم المناطق لدى سلطتك المحلية.
+- هل يمكن لجمعية ملاك المنازل (HOA) في فيرجينيا تقييد الطاقة الشمسية للشرفات؟
+- ربما. تنص الفقرة F من § 15.2-2288.7 على أنه لا شيء في ذلك القسم يحلّ محل الإعلانات والتعهدات المسجّلة أو وثائق الشقق المملوكة أو إعلانات جمعيات ملاك العقارات، ولذلك تظل هذه الوثائق سارية. وبشأن ولاية تمنع حظر HOA، راجع <a href="/ar/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary ho
+- هل يمكن لمؤجِّري في فيرجينيا رفض الطاقة الشمسية القابلة للتوصيل؟
+- وفق § 55.1-1212.1، لا يجوز للمؤجِّر الذي يملك أكثر من أربع وحدات إيجار منع التركيب على الجزء الخارجي من مسكن المستأجر، لكن له وضع قيود معقولة على الحجم والمكان وطريقة التركيب، ويرسل المستأجر إشعارًا كتابيًا قبل سبعة أيام. ولا يتناول النص المؤجِّرين الأصغر، وأي تركيب يتطلب تغييرات في الأسلاك يحتاج إل
+- هل عليّ إبلاغ شركة الكهرباء في فيرجينيا؟
+- وفق § 56-596.7 (ويظهر بوصفه § 56-596.8 في القانون)، يقدّم العميل نموذج الإشعار الخاص بـ State Corporation Commission قبل التركيب، وأمام شركة الكهرباء 15 يومًا للرد؛ وإن لم ترد اعتُبر العميل مستوفيًا للشرط. ولا يجوز اشتراط موافقة الشركة أو رسوم.
+- هل شهادة UL 3700 مطلوبة في فيرجينيا؟
+- تشترط Acts اعتمادًا من مختبر اختبار معترف به وطنيًا أو ما يعادله، ولا تذكر UL 3700. تقوم على UL 3700 البرنامج الذي أعلنته UL Solutions في 8 يناير 2026؛ وتقول Hoymiles إن لديها اعتماد UL 3700 على مستوى النظام (pv magazine USA، 17 ديسمبر 2026). تحقق من شهادة أي منتج تنوي شراءه.
+- هل أُعوَّض عن الطاقة الفائضة المضخوخة إلى الشبكة في فيرجينيا؟
+- ينص القسم المتعلق بشركات الكهرباء على أن الجهاز المؤهَّل يجوز تشغيله دون أحكام القياس الصافي، وعلى الجهاز أن يمنع ضخ الطاقة إلى الشبكة. لا تتوقع رصيدًا أو دفعًا مقابل الطاقة المضخوخة.
+- ما الذي لم تستطع PromptQuorum تأكيده؟
+- رفضت صفحة نموذج الإشعار لدى State Corporation Commission الوصول الآلي في 22 ديسمبر 2026، فلم تُقرأ حقولها ولا مسار تقديمها، ولم يُعثر على إجراء لدى Dominion Energy أو Appalachian Power. ولم يُعثر على تقرير فريق العمل (موعده 15 نوفمبر 2026). ويسجّل القانون الإقرار في 22 أبريل 2026، بينما يصف بيان الح
+- [Virginia Acts of Assembly, 2026 Reconvened Session, Chapter 1052 (HB 395)](https://lis.blob.core.windows.net/files/1225204.PDF) — التعريف وأقسام شركات الكهرباء والسلطات المحلية والمستأجرين وبنود السريان وتاريخ النفاذ، قُرئ في 22 ديسمبر 2026
+- [قانون فيرجينيا § 56-596.8](https://law.lis.virginia.gov/vacode/title56/chapter23/section56-596.8/) و[§ 55.1-1212.1](https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1212.1/) — الأقسام المقنَّنة، «Effective January 1, 2027»، مع الإحالة إلى 2026 cc. 998 و1052
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — السعر السكني في فيرجينيا، بيانات أولية لأكتوبر 2026
+- [pv magazine USA: Hoymiles UL 3700 certification claim](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 ديسمبر 2026، ادّعاء الشركة
+- [IEEE Spectrum: utilities and plug-in solar readiness](https://spectrum.ieee.org/plug-in-solar-power) — 20 يوليو 2026، حالة الاعتماد وآراء السلامة
+- [NPR: plug-in solar and utility opposition](https://www.npr.org/2026/03/12/nx-s1-5737287/solar-panels-utilities-energy-saving) — 12 مارس 2026، تعليقات شركات الكهرباء وUL Solutions بشأن السلامة
+- [WTOP: Virginia balcony solar law and utility bills](https://wtop.com/virginia/2026/05/how-virginias-new-balcony-solar-law-could-cut-your-utility-bill/) — 22 مايو 2026، تقدير التوفير واقتباس عن معارضة Dominion
+- [Office of the Governor of Virginia: بيان 13 مايو 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — توقيع تشريع الطاقة الشمسية للشرفات
+- [UL Solutions: إطار الاختبار والاعتماد للطاقة الشمسية القابلة للتوصيل](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — برنامج مستند إلى UL 3700، أُعلن في 8 يناير 2026
+- [EcoFlow US: صفحة منتج STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — السعر والتوافر حسب الولاية، تصريحات الشركة المصنِّعة، قُرئت في 22 ديسمبر 2026
+- 버지니아 베란다 태양광 합법? HB 395 | Prompt Bites
+- 버지니아주 HB 395/SB 250은 2027년 1월 1일 시행됩니다. 1,200W 이하 플러그인 태양광, 승인 대신 전력회사 통지, 임대인 제한을 정리했습니다. 법률 자문이 아닙니다.
+- 버지니아주에서 베란다 태양광이 합법인지 확인하는 미국의 세입자와 주택 소유자
+- <strong>HB 395 성립 법문(Chapter 1052, 2026년 4월 22일 승인)에 따르면 버지니아주의 규정은 2027년 1월 1일에 시행되며, 요건을 충족하는 1,200W 이하 플러그인 태양광 기기는 전력회사의 승인이나 수수료가 아니라 사전 통지가 필요합니다.</strong>
+- 서명되었으며, 규정은 2027년 1월 1일부터 시행됩니다. HB 395 성립 법문(Chapter 1052, 2026년 4월 22일 승인)에 따르면, 요건을 충족하는 1,200W 이하 플러그인 기기는 먼저 전력회사에 통지해야 하지만 승인이나 수수료는 요구되지 않습니다. 지방 정부와 임대 주택을 4채 넘게 가진 임대인이 금지할 수 있는 범위는 제한되며, HOA 문서는 무효가 되지 않습니다.
+- HB 395(Chapter 1052)는 2026년 4월 22일 승인되었고, 시행 조항 4가 2027년 1월 1일을 정합니다(Virginia Acts of Assembly)
+- 고객 또는 주거 단위당 1,200W까지, 승인 대신 전력회사에 통지서를 제출하며 전력회사의 회신 기한은 15일입니다
+- 구역 지정과 역사 지구 규정을 지키면 지방 정부는 요건 충족 기기를 금지할 수 없고, 4채를 넘게 가진 임대인은 외부 설치를 금지할 수 없습니다
+- HB 395(Chapter 1052)는 2026년 4월 22일 승인되었으며, 시행 조항 4는 첫 번째 제정 규정이 2027년 1월 1일부터 효력을 갖는다고 정합니다. 버지니아주 법전은 새 조항의 출처로 Chapter 998(SB 250)과 1052를 인용합니다.
+- 요건 충족 기기는 이동 가능하고 콘센트에 꽂으며, 고객당(다세대 주택에서는 주거 단위당) 1,200W가 한도입니다. National Electrical Code를 충족하고, 전국적으로 인정받는 시험소 또는 그에 상응하는 기관의 인증을 받아야 하며, 정전 시 기능을 갖춰야 합니다.
+- 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없지만, 고객은 먼저 State Corporation Commission의 통지서를 제출합니다. 전력회사의 회신 기한은 15일입니다.
+- § 15.2-2288.7(E)에 따르면, 구역 지정의 높이·후퇴 거리와 역사 지구 규정을 충족하는 경우 지방 정부는 주거 구조물에 설치하는 요건 충족 기기를 금지할 수 없습니다. F항은 이 조항이 HOA나 콘도미니엄 문서에 우선하지 않는다고 정합니다.
+- 임대 주택을 4채 넘게 가진 임대인은 세입자의 외부 설치를 금지할 수 없지만, 크기·위치·설치 방식에 대해 합리적인 제한을 둘 수 있습니다. 세입자는 7일 전에 서면으로 통지합니다(§ 55.1-1212.1).
+- 2026년 버지니아주 법은 무엇을 요구하나요?
+- <strong>HB 395 성립 법문(Chapter 1052, Virginia Acts of Assembly, 2026년 4월 22일 승인)에 따르면 “small portable solar generation device”는 최대 1,200와트의 이동 가능한 태양광 기기로, 콘센트에 꽂고, 고객 쪽 계량기 측에 있으며, 최신 National Electrical Code를 충족하고, 전국적으로 인정받는 시험소 또는 그에 상응하는 기관의 인증을 받았으며, 정전 중 건물 전력에 영향을 주거나 전력을 내보내지 않게 하는 기능을 갖춘 기기입
+- 전력회사와 관련해서는(성립 법문의 § 56-596.7이며, Legislative Information System의 버지니아주 법전에는 § 56-596.8로 표시됨), 고객은 계통 연계 요건, 순계량(net metering) 규정, 전력회사의 승인 없이 요건 충족 기기를 소유하고 운영할 수 있으며, 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없습니다. 설치 전에 고객은 State Corporation Commission이 정한 통지서를 온라인 또는 우편으로 제출합니다. 전력회사는 15일 안에 검토해야 하며, 그 기간에 회신하
+- 지방 정부에 대해서는 § 15.2-2288.7(E)가, 지방 정부는 주거 구조물에서 요건 충족 기기의 사용을 금지할 수 없다고 규정합니다. 다만 구역 지정 지구의 높이·후퇴 거리 요건, 지역 역사·건축 보존·회랑 보호 지구의 규정, 기기 요건을 충족해야 합니다. F항은 이 조항의 어떤 내용도, 등기된 선언과 약정, 콘도미니엄 문서, 공동 이익 커뮤니티 선언, 협동조합 문서, 재산 소유자 협회 선언을 포함해 부동산 사용에 관한 사적 합의에 우선하지 않는다고 하므로, HOA와 콘도미니엄 문서는 무효가 되지 않습니다.
+- 세입자에 대해서는 § 55.1-1212.1이, 임대 주택을 4채 넘게 소유한 임대인(또는 4채를 넘는 주택에 10퍼센트를 넘는 지분을 가진 임대인)은 세입자 주거지의 외부 설치를 금지할 수 없지만, 크기·위치·설치 방식에 대한 합리적인 제한을 둘 수 있고 부지의 다른 곳에 대한 설치는 금지하거나 제한할 수 있다고 규정합니다. 세입자는 설치 최소 7일 전에 서류와 설치 예정 위치를 첨부해 서면으로 통지하고, 기기가 일으킨 손해에 책임을 집니다. 문언상 E항은 ratio utility billing 주택의 세입자와, 건물·배선·배전반의
+- 안전 문제는 아직 열려 있습니다. 시행 조항 3은 Secretary of Commerce and Trade가 이러한 기기의 안전 기준에 관한 작업반을 소집하도록 하며, 잠금 가능한 부하 차단 스위치가 National Electrical Code와 시험소 인증을 넘는 안전을 더하는지도 다룹니다. 보고서 기한은 2026년 11월 15일이었으나, PromptQuorum은 2026년 12월 22일 기준으로 공개된 보고서를 찾지 못했습니다. NPR(2026년 3월 12일)은 UL Solutions의 Ken Boyce가 “could shock
+- 이 페이지는 PromptQuorum이 2026년 12월 22일에 읽은 버지니아주 법의 문언을 설명합니다. 일반 정보이며 법률 또는 전기 자문이 아닙니다. 임대 계약, HOA 약정, 설치에 관해서는 임대인, 협회, 전력회사 또는 자격을 갖춘 전기 기술자에게 문의하십시오.
+- 2026년 4월 22일 / 2027년 1월 1일
+- 우선하지 않음(§ 15.2-2288.7(F))
+- 인증된 키트를 구할 수 있고, 얼마나 절약할 수 있나요?
+- <strong>버지니아주 Acts는 (29 C.F.R. § 1910.7에 설명된) 전국적으로 인정받는 시험소 또는 그에 상응하는 시험소의 인증을 요구하며, UL 3700이나 다른 규격은 명시하지 않습니다.</strong> UL Solutions는 2026년 1월 8일 UL 3700에 기반한 플러그인 태양광 인증 프로그램을 발표했고, IEEE Spectrum은 2026년 7월 20일 이 규격을 획득한 패널이 아직 없다고 보도했습니다. 2026년 12월 17일 pv magazine USA는 Hoymiles가 플러그인 키트로는 처음으로 
+- 2026년 12월 22일에 읽은 EcoFlow 미국 STREAM Ultra 페이지에는 1,499달러로 표시되어 있고, 이 제품의 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 적혀 있습니다. 버지니아는 나열되지 않았으며, 같은 페이지의 각주에는 유타만 언급됩니다. 이는 판매사의 진술입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.
+- 전기 요금과 절약액은 계산에 따른 것입니다. 미국 에너지정보청의 Electric Power Monthly Table 5.6.A(2026년 12월 22일에 읽음)에 따르면 버지니아의 2026년 10월 주거용 평균 요금은 kWh당 17.89센트입니다(잠정치, 2025년 10월은 16.35센트). 따라서 기기가 대체하는 1kWh는 약 17.89센트의 가치가 있으며, 연 500kWh(가정)는 500 × 0.1789달러 = 89.45달러, 1,000kWh는 178.90달러입니다. 키트가 몇 kWh를 생산하는지는 크기, 일조, 그림자에 달려 
+- <strong>실제 하드웨어를 비교하시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">베란다 태양광용 미국 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendu
+- HB 395 성립 법문(Chapter 1052, 2026년 4월 22일 승인)에 따르면 버지니아주는 전력회사의 승인이나 수수료가 필요 없는 1,200W 이하의 “small portable solar generation devices”라는 범주를 만들며, 규정은 2027년 1월 1일부터 시행됩니다. 이 범주에는 조건(인증, 정전 시 기능, 전력회사 통지)이 있으며, 이 페이지는 법률 자문이 아닙니다.
+- 버지니아주 플러그인 태양광 법은 언제 시행되나요?
+- Chapter 1052의 시행 조항 4는 “That the provisions of the first enactment of this act shall become effective on January 1, 2027”이라고 하며, Legislative Information System의 법전 조항에도 “Effective January 1, 2027”이 표시됩니다. 다른 출처는 다릅니다. EcoFlow 블로그(2026년 7월 4일)는 대부분의 규정이 2026년 7월 1일에 시행된다고 합니다. PromptQuorum은 법의 문언을 따릅
+- 버지니아주의 시나 카운티가 베란다 태양광을 금지할 수 있나요?
+- § 15.2-2288.7(E)에 따르면, 구역 지정 지구의 높이·후퇴 거리 요건, 지역 역사·건축 보존·회랑 보호 지구의 규정, 기기 요건을 충족하는 경우 지방 정부는 주거 구조물에서 요건 충족 기기의 사용을 금지할 수 없습니다. 거주지 지방 정부의 구역 규정을 확인하십시오.
+- 버지니아주의 HOA가 베란다 태양광을 제한할 수 있나요?
+- 가능성이 있습니다. § 15.2-2288.7의 F항은 이 조항의 어떤 내용도 등기된 선언과 약정, 콘도미니엄 문서, 재산 소유자 협회 선언에 우선하지 않는다고 하므로, 그 문서들은 계속 적용됩니다. HOA 금지를 막는 주는 <a href="/ko/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">콜로라도주 베란다 태양광 법</a>을 참고하십시오.
+- 버지니아주의 임대인이 플러그인 태양광을 거부할 수 있나요?
+- § 55.1-1212.1에 따르면 임대 주택을 4채 넘게 소유한 임대인은 세입자 주거지의 외부 설치를 금지할 수 없지만, 크기·위치·설치 방식에 대해 합리적인 제한을 둘 수 있고, 세입자는 7일 전에 서면으로 통지합니다. 이 문언은 더 작은 임대인을 다루지 않으며, 배선 변경이 필요한 설치는 임대인의 서면 승인이 필요합니다.
+- § 56-596.7(법전에는 § 56-596.8로 표시)에 따르면 고객은 설치 전에 State Corporation Commission의 통지서를 제출하고, 전력회사의 회신 기한은 15일이며, 회신하지 않으면 고객이 요건을 충족한 것으로 봅니다. 전력회사의 승인이나 수수료는 요구할 수 없습니다.
+- 버지니아주에서는 UL 3700 인증서가 필요한가요?
+- Acts는 전국적으로 인정받는 시험소 또는 그에 상응하는 기관의 인증을 요구하며 UL 3700은 명시하지 않습니다. UL 3700은 UL Solutions가 2026년 1월 8일 발표한 프로그램의 바탕이고, Hoymiles는 시스템 수준의 UL 3700 인증을 받았다고 주장합니다(pv magazine USA, 2026년 12월 17일). 구매하려는 제품의 인증서를 확인하십시오.
+- 버지니아주에서 전력망으로 내보낸 잉여 전력에 대해 보상을 받나요?
+- 전력회사 조항은 요건 충족 기기를 순계량 규정 없이 운영할 수 있다고 하며, 기기는 전력망으로의 전력 송출을 막아야 합니다. 내보낸 전력에 대한 크레딧이나 지급을 기대하지 마십시오.
+- PromptQuorum이 확인하지 못한 것은 무엇인가요?
+- State Corporation Commission의 통지서 페이지는 2026년 12월 22일 자동 접근을 거부해 항목과 제출 경로를 읽지 못했고, Dominion Energy나 Appalachian Power의 절차도 찾지 못했습니다. 작업반 보고서(기한 2026년 11월 15일)도 찾지 못했습니다. 법은 승인일을 2026년 4월 22일로 기록하지만 주지사의 2026년 5월 13일 보도자료는 전날의 서명 행사를 설명하며, PromptQuorum은 두 날짜를 조정하는 문서를 찾지 못했습니다.
+- [Virginia Acts of Assembly, 2026 Reconvened Session, Chapter 1052 (HB 395)](https://lis.blob.core.windows.net/files/1225204.PDF) — 정의, 전력회사 조항, 지방 정부 조항, 세입자 조항, 시행 조항과 시행일, 2026년 12월 22일에 읽음
+- [버지니아주 법전 § 56-596.8](https://law.lis.virginia.gov/vacode/title56/chapter23/section56-596.8/) 및 [§ 55.1-1212.1](https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1212.1/) — 법전화된 조항, “Effective January 1, 2027”, 2026 cc. 998 및 1052 인용
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 버지니아 주거용 요금, 2026년 10월 잠정치
+- [pv magazine USA: Hoymiles UL 3700 certification claim](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 2026년 12월 17일, 회사의 주장
+- [IEEE Spectrum: utilities and plug-in solar readiness](https://spectrum.ieee.org/plug-in-solar-power) — 2026년 7월 20일, 인증 현황과 안전 관련 견해
+- [NPR: plug-in solar and utility opposition](https://www.npr.org/2026/03/12/nx-s1-5737287/solar-panels-utilities-energy-saving) — 2026년 3월 12일, 전력회사와 UL Solutions의 안전 관련 발언
+- [WTOP: Virginia balcony solar law and utility bills](https://wtop.com/virginia/2026/05/how-virginias-new-balcony-solar-law-could-cut-your-utility-bill/) — 2026년 5월 22일, 절약액 추정과 전력회사 반발 인용
+- [Office of the Governor of Virginia: 2026년 5월 13일 보도자료](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — 베란다 태양광 법안 서명
+- [UL Solutions: 플러그인 태양광 시험·인증 체계](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — UL 3700 기반 프로그램, 2026년 1월 8일 발표
+- [EcoFlow US: STREAM Ultra 제품 페이지](https://us.ecoflow.com/products/stream-ultra) — 가격과 주별 제공 현황, 판매사의 진술, 2026년 12월 22일에 읽음
