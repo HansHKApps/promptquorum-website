@@ -2099,6 +2099,11 @@
     "urlSlug": "voicetypr-review",
     "url": "/power-local-llm/voicetypr-review"
   },
+  "miosub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "miosub-review",
+    "url": "/power-local-llm/miosub-review"
+  },
   "appflowy": {
     "cluster": "power-local-llm",
     "urlSlug": "appflowy-review",

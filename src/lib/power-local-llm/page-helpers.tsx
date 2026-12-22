@@ -1335,6 +1335,7 @@ const HUB_THEMES: Array<{
       'macparakeet-review',
       'murmure-review',
       'voicetypr-review',
+      'miosub-review',
       'appflowy-review',
       'affine-review',
       'grist-review',

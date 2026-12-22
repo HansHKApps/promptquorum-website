@@ -5470,7 +5470,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 36,
+    "totalCount": 37,
     "capped": true
   },
   "faster-whisper": {
@@ -12520,7 +12520,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 115,
+    "totalCount": 116,
     "capped": true
   },
   "Sokuji": {
@@ -15171,6 +15171,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "miosub-review",
+        "title": "MioSub Review: AI Subtitle Editor Built on Gemini",
+        "url": "/power-local-llm/miosub-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -15208,17 +15216,9 @@
         "url": "/power-local-llm/vow-ask-your-files-review",
         "dateModified": "2026-12-21",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "zero1llm-review",
-        "title": "Zero1LLM Review: Local Chat App with Web Search and Browser Control",
-        "url": "/power-local-llm/zero1llm-review",
-        "dateModified": "2026-12-21",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 317,
+    "totalCount": 318,
     "capped": true
   },
   "Qdrant": {
@@ -17926,6 +17926,28 @@
         "slug": "voicetypr-review",
         "title": "VoiceTypr Review: Offline Dictation for Mac and Windows, Pay Once",
         "url": "/power-local-llm/voicetypr-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "MioSub": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "miosub-review",
+        "title": "MioSub Review: AI Subtitle Editor Built on Gemini",
+        "url": "/power-local-llm/miosub-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       },
