@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: 'Is Balcony Solar Legal in Virginia?',
     dateModified: '2026-12-22',
     seoTitle: 'Is Balcony Solar Legal in Virginia? HB 395 | Prompt Bites',
-    metaDescription: 'Virginia HB 395/SB 250 take effect Jan 1, 2027: plug-in solar up to 1,200 W, a utility notice instead of approval, landlord limits. Not legal advice.',
+    metaDescription: 'Virginia HB 395/SB 250 take effect Jan 1, 2027 per the Act: plug-in solar up to 1,200 W, utility notice not approval, landlord limits. Not legal advice.',
     publishDate: '2026-07-16',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
@@ -56,7 +56,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'A qualifying device is movable, plugs into an outlet, is capped at 1,200 W per customer (per residential unit in multifamily housing), meets the National Electrical Code, is certified by a nationally recognized testing laboratory or an equivalent, and has an outage feature.',
           'A utility may not require approval, a fee or extra equipment, but the customer submits the State Corporation Commission notice form first; the utility has 15 days to respond.',
           'According to § 15.2-2288.7(E), no locality may prohibit a qualifying device on a residential structure if zoning height, setback and historic-district rules are met; subsection F says the section does not supersede HOA or condominium documents.',
-          'A landlord with more than four rental units may not prohibit exterior installation by a tenant but may set reasonable size, place and manner limits; the tenant gives seven days’ written notice (§ 55.1-1212.1).',
+          'A landlord with more than four rental units may not prohibit exterior installation by a tenant but may set reasonable size, place and manner limits; the tenant gives seven days’ written notice (§ 55.1-1212.1). A tenant in a ratio-utility-billing unit also needs the landlord’s express written approval (subsection E), so the answer can differ there.',
         ],
       },
       body1: {
@@ -113,7 +113,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'When does Virginia’s plug-in solar law take effect?',
-            a: 'Enactment clause 4 of Chapter 1052 reads: “That the provisions of the first enactment of this act shall become effective on January 1, 2027,” and the Code sections on the Legislative Information System show “Effective January 1, 2027.” Other sources differ: EcoFlow’s blog (July 4, 2026) says most provisions take effect July 1, 2026. PromptQuorum follows the Act’s text.',
+            a: 'Enactment clause 4 of Chapter 1052 reads: “That the provisions of the first enactment of this act shall become effective on January 1, 2027,” and the Code sections on the Legislative Information System show “Effective January 1, 2027.” Other sources differ: EcoFlow’s blog (July 3, 2026) says core protections take effect July 1, 2026 and the notification process and safety standards on January 1, 2027. PromptQuorum follows the Act’s text.',
           },
           {
             q: 'Can my city or county in Virginia ban balcony solar?',
@@ -125,7 +125,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Can my landlord in Virginia refuse plug-in solar?',
-            a: 'Under § 55.1-1212.1, a landlord who owns more than four rental units may not prohibit installation on the exterior of the tenant’s premises but may set reasonable size, place and manner limits, and the tenant gives seven days’ written notice. The text does not address smaller landlords, and installations needing wiring changes need the landlord’s written approval.',
+            a: 'Under § 55.1-1212.1, a landlord who owns more than four rental units may not prohibit installation on the exterior of the tenant’s premises but may set reasonable size, place and manner limits, and the tenant gives seven days’ written notice. The text does not address smaller landlords, and installations needing wiring changes need the landlord’s written approval. A tenant in a ratio-utility-billing unit also needs the landlord’s express written approval (subsection E), so the answer can differ there.',
           },
           {
             q: 'Do I have to tell my utility in Virginia?',
@@ -137,7 +137,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Do I get paid for excess power exported to the grid in Virginia?',
-            a: 'The utility section says a qualifying device may be operated without net energy metering provisions, and the device must prevent exporting power to the grid. Do not expect credit or payment for exported power.',
+            a: 'The utility section says a qualifying device may be operated without net energy metering provisions or any other provision requiring reimbursement, and the device must include a feature that prevents it from exporting power or affecting the building’s electrical system during a power outage. The text provides no credit or payment for exported power; do not expect any.',
           },
           {
             q: 'What could PromptQuorum not confirm?',
@@ -159,6 +159,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Office of the Governor of Virginia: news release of May 13, 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — signing of balcony solar legislation',
           '[UL Solutions: testing and certification framework for plug-in solar](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — UL 3700-based program announced January 8, 2026',
           '[EcoFlow US: STREAM Ultra product page](https://us.ecoflow.com/products/stream-ultra) — price and state availability, vendor statements, read December 22, 2026',
+          '[EcoFlow US blog: plug-and-play solar in Virginia](https://www.ecoflow.com/us/blog/plug-and-play-solar-virginia) — vendor statement on effective dates, dated July 3, 2026, read December 22, 2026',
         ],
       },
     },
@@ -215,7 +216,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Ein qualifiziertes Gerät ist beweglich, wird in eine Steckdose gesteckt, ist auf 1.200 W pro Kunde (in Mehrfamilienhäusern pro Wohneinheit) begrenzt, erfüllt den National Electrical Code, ist von einem national anerkannten Prüflabor oder einem gleichwertigen zertifiziert und hat eine Funktion für Stromausfälle.',
           'Ein Versorger darf weder Genehmigung noch Gebühr noch Zusatzausrüstung verlangen, doch der Kunde reicht zuerst das Meldeformular der State Corporation Commission ein; der Versorger hat 15 Tage zur Antwort.',
           'Laut § 15.2-2288.7(E) darf keine Kommune ein qualifiziertes Gerät an einem Wohngebäude verbieten, wenn Höhen-, Abstands- und Denkmalschutzregeln eingehalten sind; Absatz F besagt, dass der Abschnitt HOA- oder Eigentumsdokumente nicht verdrängt.',
-          'Ein Vermieter mit mehr als vier Mieteinheiten darf einem Mieter die Außeninstallation nicht untersagen, aber angemessene Vorgaben zu Größe, Ort und Art der Anbringung machen; der Mieter kündigt sie sieben Tage vorher schriftlich an (§ 55.1-1212.1).',
+          'Ein Vermieter mit mehr als vier Mieteinheiten darf einem Mieter die Außeninstallation nicht untersagen, aber angemessene Vorgaben zu Größe, Ort und Art der Anbringung machen; der Mieter kündigt sie sieben Tage vorher schriftlich an (§ 55.1-1212.1). Mieter in Einheiten mit Ratio Utility Billing brauchen zudem die ausdrückliche schriftliche Zustimmung des Vermieters (Absatz E); dort kann die Antwort anders ausfallen.',
         ],
       },
       body1: {
@@ -225,7 +226,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Auf Versorgerseite (§ 56-596.7 im verabschiedeten Text, im Code of Virginia des Legislative Information System als § 56-596.8 geführt) darf ein Kunde ein qualifiziertes Gerät ohne Netzanschlussanforderungen, Net-Metering-Vorschriften oder Genehmigung des Versorgers besitzen und betreiben; der Versorger darf weder Genehmigung noch Gebühr noch Zusatzausrüstung verlangen. Vor der Installation reicht der Kunde das von der State Corporation Commission festgelegte Meldeformular online oder per Post ein; der Versorger hat 15 Tage zur Prüfung, und antwortet er in dieser Frist nicht, gilt die Meldepflicht als erfüllt. Bei mehr als einem Gerät auf einem Grundstück oder wenn der Verteilkreis es verlangt, darf der Versorger einen automatischen, verriegelbaren Trennschalter einbauen. Versorger haften nicht für Schäden, Verletzungen oder Versorgungsunterbrechungen durch ein Gerät, und der Abschnitt gilt nicht für Mietwohnungen mit Ratio Utility Billing.',
           'Für Kommunen sagt § 15.2-2288.7(E), dass keine Kommune die Nutzung eines qualifizierten Geräts an einem Wohngebäude verbieten darf, sofern es die Höhen- und Abstandsvorgaben des Bebauungsgebiets, die Vorschriften lokaler Denkmal-, Architekturschutz- oder Korridorschutzbezirke und die Geräteanforderungen erfüllt. Absatz F besagt, dass dieser Abschnitt private Vereinbarungen zur Nutzung von Grundstücken nicht verdrängt, darunter eingetragene Erklärungen und Auflagen, Condominium-Urkunden, Erklärungen von Common-Interest-Communities, Genossenschaftsurkunden und Erklärungen von Property Owners’ Associations; HOA- und Condominium-Dokumente bleiben also unberührt.',
           'Für Mieter sagt § 55.1-1212.1, dass ein Vermieter, der mehr als vier Mietwohnungen besitzt (oder mehr als 10 Prozent an mehr als vier), einem Mieter die Installation an der Außenseite der Mieteinheit nicht untersagen darf, aber angemessene Vorgaben zu Größe, Ort und Art der Anbringung machen und die Installation an anderen Stellen des Grundstücks verbieten oder beschränken darf. Der Mieter kündigt mindestens sieben Tage vor der Installation schriftlich an, mit Unterlagen und geplantem Standort, und haftet für Schäden durch das Gerät. Nach dem Wortlaut verlangt Absatz E die ausdrückliche schriftliche Zustimmung des Vermieters für Mieter in Einheiten mit Ratio Utility Billing und für jede Installation, die Änderungen an Räumen, Verkabelung oder Schaltschränken des Gebäudes erfordern würde. Das Verbot ist für Vermieter oberhalb der Vier-Einheiten-Schwelle formuliert; PromptQuorum fand keine Regelung für kleinere Vermieter.',
-          'Sicherheitsfragen sind offen. Enactment Clause 3 weist den Secretary of Commerce and Trade an, eine Arbeitsgruppe zu Sicherheitsstandards für diese Geräte einzusetzen, auch zur Frage, ob verriegelbare, lasttrennende Trennschalter über den National Electrical Code und die Laborzertifizierungen hinaus Sicherheit bringen; der Bericht war bis 15. November 2026 fällig, PromptQuorum fand am 22. Dezember 2026 keinen veröffentlichten Bericht. NPR (12. März 2026) berichtete, könnten laut Ken Boyce von UL Solutions die Kontaktstifte des Steckers jemandem einen Stromschlag versetzen („could shock someone“), und dass Versorger in anderen Bundesstaaten die Sicherheit von Netzarbeitern gegen Plug-in-Solar-Gesetze anführen. Für Virginia zitierte WTOP (22. Mai 2026) die Befürworterin Jamie Bacon mit „a little pushback from Dominion“ während des Gesetzgebungsverfahrens; PromptQuorum fand keine Stellungnahme und kein Verfahren von Dominion Energy oder Appalachian Power für diese Geräte.',
+          'Sicherheitsfragen sind offen. Enactment Clause 3 weist den Secretary of Commerce and Trade an, eine Arbeitsgruppe zu Sicherheitsstandards für diese Geräte einzusetzen, auch zur Frage, ob verriegelbare, lasttrennende Trennschalter über den National Electrical Code und die Laborzertifizierungen hinaus Sicherheit bringen; der Bericht war bis 15. November 2026 fällig, PromptQuorum fand am 22. Dezember 2026 keinen veröffentlichten Bericht. NPR (12. März 2026) berichtete, dass laut Ken Boyce von UL Solutions die Kontaktstifte des Steckers jemandem einen Stromschlag versetzen könnten („could shock someone“), und dass Versorger in anderen Bundesstaaten die Sicherheit von Netzarbeitern gegen Plug-in-Solar-Gesetze anführen. Für Virginia zitierte WTOP (22. Mai 2026) die Befürworterin Jamie Bacon mit „a little pushback from Dominion“ während des Gesetzgebungsverfahrens; PromptQuorum fand keine Stellungnahme und kein Verfahren von Dominion Energy oder Appalachian Power für diese Geräte.',
         ],
         callouts: [
           { type: 'note', text: 'Diese Seite beschreibt den Text des Rechts von Virginia, wie PromptQuorum ihn am 22. Dezember 2026 gelesen hat. Sie ist eine allgemeine Information, keine Rechts- oder Elektroberatung. Bei Mietvertrag, HOA-Regeln oder Installation fragen Sie Vermieter, Eigentümergemeinschaft, Versorger oder eine Elektrofachkraft.' },
@@ -272,7 +273,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Wann tritt Virginias Steckersolar-Gesetz in Kraft?',
-            a: 'Enactment Clause 4 von Chapter 1052 lautet: „That the provisions of the first enactment of this act shall become effective on January 1, 2027“, und die Code-Abschnitte im Legislative Information System zeigen „Effective January 1, 2027“. Andere Quellen weichen ab: Der Blog von EcoFlow (4. Juli 2026) nennt für die meisten Bestimmungen den 1. Juli 2026. PromptQuorum folgt dem Text des Gesetzes.',
+            a: 'Enactment Clause 4 von Chapter 1052 lautet: „That the provisions of the first enactment of this act shall become effective on January 1, 2027“, und die Code-Abschnitte im Legislative Information System zeigen „Effective January 1, 2027“. Andere Quellen weichen ab: Der Blog von EcoFlow (3. Juli 2026) nennt für die Kernschutzregeln den 1. Juli 2026 und für das Meldeverfahren und die Sicherheitsstandards den 1. Januar 2027. PromptQuorum folgt dem Text des Gesetzes.',
           },
           {
             q: 'Kann meine Stadt oder mein Landkreis in Virginia Balkonsolar verbieten?',
@@ -284,7 +285,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Kann mein Vermieter in Virginia Steckersolar ablehnen?',
-            a: 'Nach § 55.1-1212.1 darf ein Vermieter mit mehr als vier Mieteinheiten die Installation an der Außenseite der Mieteinheit nicht untersagen, darf aber angemessene Vorgaben zu Größe, Ort und Art machen; der Mieter kündigt sie sieben Tage vorher schriftlich an. Der Text regelt kleinere Vermieter nicht, und Installationen mit Änderungen an der Verkabelung brauchen die schriftliche Zustimmung des Vermieters.',
+            a: 'Nach § 55.1-1212.1 darf ein Vermieter mit mehr als vier Mieteinheiten die Installation an der Außenseite der Mieteinheit nicht untersagen, darf aber angemessene Vorgaben zu Größe, Ort und Art machen; der Mieter kündigt sie sieben Tage vorher schriftlich an. Der Text regelt kleinere Vermieter nicht, und Installationen mit Änderungen an der Verkabelung brauchen die schriftliche Zustimmung des Vermieters. Mieter in Einheiten mit Ratio Utility Billing brauchen zudem die ausdrückliche schriftliche Zustimmung des Vermieters (Absatz E); dort kann die Antwort anders ausfallen.',
           },
           {
             q: 'Muss ich meinen Versorger in Virginia informieren?',
@@ -296,7 +297,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Werde ich in Virginia für ins Netz eingespeisten Überschussstrom bezahlt?',
-            a: 'Der Versorgerabschnitt sagt, dass ein qualifiziertes Gerät ohne Net-Metering-Vorschriften betrieben werden darf, und das Gerät muss das Einspeisen ins Netz verhindern. Rechnen Sie nicht mit Gutschrift oder Vergütung für eingespeisten Strom.',
+            a: 'Der Versorgerabschnitt sagt, dass ein qualifiziertes Gerät ohne Net-Metering-Vorschriften und ohne andere Vorschriften zur Vergütung betrieben werden darf; das Gerät muss eine Funktion haben, die bei einem Stromausfall das Einspeisen und eine Beeinflussung des Gebäudenetzes verhindert. Der Text sieht keine Gutschrift oder Vergütung für eingespeisten Strom vor; rechnen Sie nicht damit.',
           },
           {
             q: 'Was konnte PromptQuorum nicht bestätigen?',
@@ -318,6 +319,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Office of the Governor of Virginia: Mitteilung vom 13. Mai 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — Unterzeichnung der Balkonsolar-Gesetzgebung',
           '[UL Solutions: Prüf- und Zertifizierungsrahmen für Plug-in-Solar](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — Programm auf Basis von UL 3700, angekündigt am 8. Januar 2026',
           '[EcoFlow US: Produktseite STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — Preis und Verfügbarkeit nach Bundesstaaten, Herstelleraussagen, gelesen am 22. Dezember 2026',
+          '[EcoFlow US blog: plug-and-play solar in Virginia](https://www.ecoflow.com/us/blog/plug-and-play-solar-virginia) — Herstelleraussage zu den Inkrafttretensdaten, datiert 3. Juli 2026, gelesen am 22. Dezember 2026',
         ],
       },
     },
@@ -374,7 +376,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Un appareil admissible est mobile, se branche sur une prise, est plafonné à 1 200 W par client (par logement dans l’habitat collectif), respecte le National Electrical Code, est certifié par un laboratoire d’essai reconnu au niveau national ou équivalent, et dispose d’une fonction en cas de coupure.',
           'Un fournisseur ne peut exiger ni approbation, ni frais, ni équipement supplémentaire, mais le client dépose d’abord le formulaire d’avis de la State Corporation Commission ; le fournisseur dispose de 15 jours pour répondre.',
           'Selon le § 15.2-2288.7(E), aucune collectivité ne peut interdire un appareil admissible sur une construction résidentielle si les règles de hauteur, de recul et de quartier historique sont respectées ; l’alinéa F précise que la section ne remplace pas les documents de copropriété ou d’association.',
-          'Un bailleur de plus de quatre logements locatifs ne peut pas interdire à un locataire l’installation à l’extérieur, mais peut fixer des limites raisonnables de taille, d’emplacement et de mode de pose ; le locataire prévient par écrit sept jours avant (§ 55.1-1212.1).',
+          'Un bailleur de plus de quatre logements locatifs ne peut pas interdire à un locataire l’installation à l’extérieur, mais peut fixer des limites raisonnables de taille, d’emplacement et de mode de pose ; le locataire prévient par écrit sept jours avant (§ 55.1-1212.1). Un locataire d’un logement soumis au ratio utility billing a en outre besoin de l’accord écrit exprès du bailleur (alinéa E) ; la réponse peut donc différer.',
         ],
       },
       body1: {
@@ -431,7 +433,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quand la loi de Virginie sur le solaire branchable entre-t-elle en vigueur ?',
-            a: 'La clause d’application 4 du Chapter 1052 indique : « That the provisions of the first enactment of this act shall become effective on January 1, 2027 », et les sections du Code sur le Legislative Information System portent la mention « Effective January 1, 2027 ». D’autres sources divergent : le blog d’EcoFlow (4 juillet 2026) donne le 1er juillet 2026 pour la plupart des dispositions. PromptQuorum suit le texte de la loi.',
+            a: 'La clause d’application 4 du Chapter 1052 indique : « That the provisions of the first enactment of this act shall become effective on January 1, 2027 », et les sections du Code sur le Legislative Information System portent la mention « Effective January 1, 2027 ». D’autres sources divergent : le blog d’EcoFlow (3 juillet 2026) indique le 1er juillet 2026 pour les protections principales, et le 1er janvier 2027 pour la procédure de notification et les normes de sécurité. PromptQuorum suit le texte de la loi.',
           },
           {
             q: 'Ma ville ou mon comté en Virginie peut-il interdire le solaire de balcon ?',
@@ -443,7 +445,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Mon bailleur en Virginie peut-il refuser le solaire branchable ?',
-            a: 'Selon le § 55.1-1212.1, un bailleur de plus de quatre logements locatifs ne peut pas interdire l’installation à l’extérieur du logement du locataire, mais peut fixer des limites raisonnables de taille, d’emplacement et de mode de pose ; le locataire prévient par écrit sept jours avant. Le texte ne traite pas les plus petits bailleurs, et une installation qui exige de modifier le câblage nécessite l’accord écrit du bailleur.',
+            a: 'Selon le § 55.1-1212.1, un bailleur de plus de quatre logements locatifs ne peut pas interdire l’installation à l’extérieur du logement du locataire, mais peut fixer des limites raisonnables de taille, d’emplacement et de mode de pose ; le locataire prévient par écrit sept jours avant. Le texte ne traite pas les plus petits bailleurs, et une installation qui exige de modifier le câblage nécessite l’accord écrit du bailleur. Un locataire d’un logement soumis au ratio utility billing a en outre besoin de l’accord écrit exprès du bailleur (alinéa E) ; la réponse peut donc différer.',
           },
           {
             q: 'Dois-je prévenir mon fournisseur d’électricité en Virginie ?',
@@ -455,7 +457,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Suis-je rémunéré pour l’électricité excédentaire injectée dans le réseau en Virginie ?',
-            a: 'La section sur les fournisseurs indique qu’un appareil admissible peut fonctionner sans dispositions de comptage net, et l’appareil doit empêcher l’injection dans le réseau. N’attendez ni crédit ni paiement pour l’électricité injectée.',
+            a: 'La section sur les fournisseurs indique qu’un appareil admissible peut fonctionner sans dispositions de comptage net ni autre disposition imposant un remboursement ; l’appareil doit avoir une fonction qui l’empêche d’injecter de l’électricité ou d’affecter le réseau du bâtiment pendant une coupure. Le texte ne prévoit ni crédit ni paiement pour l’électricité injectée ; n’en attendez pas.',
           },
           {
             q: 'Qu’est-ce que PromptQuorum n’a pas pu confirmer ?',
@@ -477,6 +479,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Office of the Governor of Virginia : communiqué du 13 mai 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — signature de la législation sur le solaire de balcon',
           '[UL Solutions : cadre d’essais et de certification du solaire branchable](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — programme fondé sur UL 3700, annoncé le 8 janvier 2026',
           '[EcoFlow US : page produit STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — prix et disponibilité par État, déclarations du fabricant, lu le 22 décembre 2026',
+          '[EcoFlow US blog : plug-and-play solar in Virginia](https://www.ecoflow.com/us/blog/plug-and-play-solar-virginia) — déclaration du fabricant sur les dates d’application, datée du 3 juillet 2026, lu le 22 décembre 2026',
         ],
       },
     },
@@ -518,7 +521,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         answer: '署名済みで、規定は2027年1月1日に発効します。HB 395の成立法文（Chapter 1052、2026年4月22日承認）によると、要件を満たす1,200Wまでのプラグイン式機器は、事前に電力会社へ通知する必要がありますが、承認や手数料は求められません。地方自治体や4戸を超える賃貸物件の家主が禁止できる範囲は限られ、HOAの規約は覆されません。',
         bullets: [
           'HB 395（Chapter 1052）は2026年4月22日に承認され、施行規定の第4項が2027年1月1日を定めています（Virginia Acts of Assembly）',
-          '1名の顧客または住戸ごとに1,200Wまで。承認に代わり、電力会社に通知書を提出し、電力会社の回答期間は15日です',
+          '顧客または住戸ごとに1,200Wまで。承認に代わり、電力会社に通知書を提出し、電力会社の回答期間は15日です',
           '地方自治体は、ゾーニングと歴史地区の規定を満たす要件適合機器を禁止できません。4戸を超える家主は外部への設置を禁止できません',
         ],
         updatedDate: '2026-12',
@@ -530,16 +533,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'HB 395（Chapter 1052）は2026年4月22日に承認されました。施行規定の第4項は、第1条の規定が2027年1月1日に発効すると定めています。バージニア州法典は、新設条文の出典としてChapter 998（SB 250）と1052を挙げています。',
-          '要件適合機器は、移動可能でコンセントに差し込むもので、1名の顧客あたり（集合住宅では住戸あたり）1,200Wが上限です。National Electrical Codeに適合し、全国的に認められた試験所またはそれと同等の機関の認証を受け、停電時の機能を備えている必要があります。',
+          '要件適合機器は、移動可能でコンセントに差し込むもので、顧客あたり（集合住宅では住戸あたり）1,200Wが上限です。National Electrical Codeに適合し、全国的に認められた試験所またはそれと同等の機関の認証を受け、停電時の機能を備えている必要があります。',
           '電力会社は承認、手数料、追加機器を求められませんが、顧客はあらかじめState Corporation Commissionの通知書を提出します。電力会社の回答期間は15日です。',
           '§ 15.2-2288.7(E)によると、ゾーニングの高さ・セットバックと歴史地区の規定を満たす場合、地方自治体は住宅構造物への要件適合機器を禁止できません。F項は、この条がHOAやコンドミニアムの文書に優先しないと定めています。',
-          '4戸を超える賃貸住戸を持つ家主は、賃借人による外部への設置を禁止できませんが、大きさ・場所・設置方法について合理的な制限を設けられます。賃借人は7日前までに書面で通知します（§ 55.1-1212.1）。',
+          '4戸を超える賃貸住戸を持つ家主は、賃借人による外部への設置を禁止できませんが、大きさ・場所・設置方法について合理的な制限を設けられます。賃借人は7日前までに書面で通知します（§ 55.1-1212.1）。 ratio utility billingの住戸の賃借人は、家主の明示的な書面による承認も必要です（E項）。この場合は答えが異なることがあります。',
         ],
       },
       body1: {
         title: 'バージニア州の2026年の法律は何を求めていますか？',
         content: [
-          '<strong>HB 395の成立法文（Chapter 1052、Virginia Acts of Assembly、2026年4月22日承認）によると、「small portable solar generation device」とは、最大1,200ワットまでの移動可能な太陽光発電機器で、コンセントに差し込み、顧客側のメーターに接続し、最新のNational Electrical Codeに適合し、全国的に認められた試験所またはそれと同等の機関の認証を受け、停電時に建物への電力供給や逆流が起きないようにする機能を備えたものです。</strong>上限は1名の顧客ごと、集合住宅では住戸ごとに1,200Wです。コンセントでの出力が391W以下の機器は、建物・配線・分電盤の改造が必要になる製品リスティング規定の適用が除外されています。',
+          '<strong>HB 395の成立法文（Chapter 1052、Virginia Acts of Assembly、2026年4月22日承認）によると、「small portable solar generation device」とは、最大1,200ワットまでの移動可能な太陽光発電機器で、コンセントに差し込み、顧客側のメーターに接続し、最新のNational Electrical Codeに適合し、全国的に認められた試験所またはそれと同等の機関の認証を受け、停電時に建物への電力供給や逆流が起きないようにする機能を備えたものです。</strong>上限は顧客ごと、集合住宅では住戸ごとに1,200Wです。コンセントでの出力が391W以下の機器は、建物・配線・分電盤の改造が必要になる製品リスティング規定の適用が除外されています。',
           '電力会社に関する規定（成立法文では§ 56-596.7、Legislative Information System上のバージニア州法典では§ 56-596.8と表示）では、顧客は系統連系の要件、ネットメータリング（余剰電力の精算）の規定、電力会社の承認なしで、要件適合機器を所有・運用できます。電力会社は承認、手数料、追加機器を求めることができません。設置前に、顧客はState Corporation Commissionが定めた通知書を、オンラインまたは郵送で提出します。電力会社の確認期間は15日で、その期間内に回答がなければ、顧客は要件を満たしたものとみなされます。1つの敷地に複数台ある場合や、配電回路が必要とする場合は、電力会社が自動式でロック可能な断路スイッチを設置できます。電力会社は機器が引き起こした損害、負傷、供給中断について責任を負わず、この条は比例配分式の光熱費請求（ratio utility billing）が適用される賃貸住戸には適用されません。',
           '地方自治体については、§ 15.2-2288.7(E)が、住宅構造物での要件適合機器の使用を地方自治体は禁止できないとしています。ただし、ゾーニング地区の高さ・セットバックの要件、地域の歴史地区・建築保存地区・回廊保護地区の規定、機器の要件を満たす必要があります。F項は、この条のいかなる規定も、登記された宣言や契約条項、コンドミニアム文書、共同利益コミュニティの宣言、協同組合文書、物件所有者協会の宣言を含む、不動産の利用に関する私的な合意に優先しないと定めているため、HOAやコンドミニアムの文書は覆されません。',
           '賃借人については、§ 55.1-1212.1が、4戸を超える賃貸住戸を所有する家主（または4戸を超える住戸に10％を超える持分を持つ家主）は、賃借人の住戸の外部への設置を禁止できないが、大きさ、場所、設置方法について合理的な制限を設けることができ、敷地内のその他の場所への設置を禁止または制限できるとしています。賃借人は、資料と設置予定場所を添えて、設置の少なくとも7日前に書面で通知し、機器が引き起こした損害に責任を負います。文言上、E項は、ratio utility billingの住戸の賃借人と、建物・配線・分電盤の改造が必要な設置について、家主の明示的な書面による承認を求めています。禁止の規定は4戸の基準を超える家主を対象としており、PromptQuorumは、それより小規模な家主を扱う規定を見つけられませんでした。',
@@ -590,7 +593,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'バージニア州のプラグイン式ソーラー法はいつ施行されますか？',
-            a: 'Chapter 1052の施行規定の第4項には「That the provisions of the first enactment of this act shall become effective on January 1, 2027」とあり、Legislative Information System上の法典の条文にも「Effective January 1, 2027」と表示されています。他の出典は異なり、EcoFlowのブログ（2026年7月4日）は、大半の規定が2026年7月1日に施行されるとしています。PromptQuorumは法律の条文に従っています。',
+            a: 'Chapter 1052の施行規定の第4項には「That the provisions of the first enactment of this act shall become effective on January 1, 2027」とあり、Legislative Information System上の法典の条文にも「Effective January 1, 2027」と表示されています。他の出典は異なり、EcoFlowのブログ（2026年7月3日）は、主要な保護規定は2026年7月1日に、通知手続きと安全基準は2027年1月1日に施行されるとしています。PromptQuorumは法律の条文に従っています。',
           },
           {
             q: 'バージニア州の市や郡はベランダソーラーを禁止できますか？',
@@ -602,7 +605,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'バージニア州の家主はプラグイン式ソーラーを拒否できますか？',
-            a: '§ 55.1-1212.1によると、4戸を超える賃貸住戸を所有する家主は、賃借人の住戸の外部への設置を禁止できませんが、大きさ・場所・設置方法について合理的な制限を設けることができ、賃借人は7日前までに書面で通知します。条文は小規模な家主を扱っておらず、配線の変更が必要な設置には家主の書面による承認が必要です。',
+            a: '§ 55.1-1212.1によると、4戸を超える賃貸住戸を所有する家主は、賃借人の住戸の外部への設置を禁止できませんが、大きさ・場所・設置方法について合理的な制限を設けることができ、賃借人は7日前までに書面で通知します。条文は小規模な家主を扱っておらず、配線の変更が必要な設置には家主の書面による承認が必要です。 ratio utility billingの住戸の賃借人は、家主の明示的な書面による承認も必要です（E項）。この場合は答えが異なることがあります。',
           },
           {
             q: 'バージニア州では電力会社に知らせる必要がありますか？',
@@ -614,7 +617,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'バージニア州では、系統に逆流した余剰電力に対して支払いを受けられますか？',
-            a: '電力会社に関する条は、要件適合機器をネットメータリングの規定なしで運用できるとしており、機器は系統への逆流を防ぐ必要があります。逆流した電力に対するクレジットや支払いは期待しないでください。',
+            a: '電力会社に関する条は、要件適合機器をネットメータリングの規定や、払い戻しを求めるその他の規定なしで運用できるとしており、機器には停電時に電力を逆流させたり建物の電気系統に影響したりしないようにする機能が必要です。条文は逆流した電力へのクレジットや支払いを定めていないため、期待しないでください。',
           },
           {
             q: 'PromptQuorumが確認できなかったことは何ですか？',
@@ -636,6 +639,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Office of the Governor of Virginia: 2026年5月13日の発表](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — ベランダソーラー法案の署名',
           '[UL Solutions: プラグイン式ソーラーの試験・認証の枠組み](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — UL 3700に基づくプログラム、2026年1月8日発表',
           '[EcoFlow US: STREAM Ultra製品ページ](https://us.ecoflow.com/products/stream-ultra) — 価格と州ごとの提供状況、販売元の記載。2026年12月22日に読み取った',
+          '[EcoFlow US blog: plug-and-play solar in Virginia](https://www.ecoflow.com/us/blog/plug-and-play-solar-virginia) — 施行日に関する販売元の記載、2026年7月3日付。2026年12月22日に読み取った',
         ],
       },
     },
@@ -644,9 +648,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'US Balcony Solar Regulation',
     heroImage: '/images/is-balcony-solar-legal-virginia-overview-hero-zh.webp',
-    title: '弗吉尼亚州的阳台光伏合法吗？',
+    title: '弗吉尼亚州的阳台太阳能合法吗？',
     dateModified: '2026-12-22',
-    seoTitle: '弗吉尼亚阳台光伏合法？HB 395 | Prompt Bites',
+    seoTitle: '弗吉尼亚州阳台太阳能合法吗？| Prompt Bites',
     metaDescription: '弗吉尼亚州HB 395/SB 250自2027年1月1日起生效：最高1,200瓦的即插即用光伏、以通知电力公司代替审批，以及对房东的限制。本文不构成法律意见。',
     publishDate: '2026-07-16',
     freshness_tier: 'semi_annual',
@@ -654,7 +658,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     last_full_refresh: '2026-12-22',
     current_hardware_mentioned: ['EcoFlow STREAM Ultra'],
     educationalLevel: 'Intermediate',
-    audience: '查询弗吉尼亚州阳台光伏是否合法的美国租户和房主',
+    audience: '查询弗吉尼亚州阳台太阳能是否合法的美国租户和房主',
     affiliateDisclosure: true,
     parentArticle: '/zh/balcony-solar/balcony-solar-legal-us-states',
     siblingBites: [
@@ -673,7 +677,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     leadAnswerBlock: '<strong>根据HB 395的颁布文本（Chapter 1052，2026年4月22日批准），弗吉尼亚州的规定自2027年1月1日起生效：符合条件、最高1,200瓦的即插即用光伏设备需事先通知电力公司，但无需其批准或缴费。</strong>',
     quickAnswerTop: {
       zh: {
-        question: '弗吉尼亚州的阳台光伏合法吗？',
+        question: '弗吉尼亚州的阳台太阳能合法吗？',
         answer: '已签署，相关规定自2027年1月1日起生效。根据HB 395的颁布文本（Chapter 1052，2026年4月22日批准），符合条件、最高1,200瓦的即插即用设备须事先通知电力公司，但不需要其批准或缴费。地方政府和拥有四套以上出租房的房东禁止此类设备的权力受到限制，业主协会（HOA）的文件不受影响。',
         bullets: [
           'HB 395（Chapter 1052）于2026年4月22日获批准；其生效条款第4条规定2027年1月1日起生效（Virginia Acts of Assembly）',
@@ -692,7 +696,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '符合条件的设备可移动、插入插座，每位用户最高1,200瓦（多户住宅按每个住宅单元计算），符合National Electrical Code，经全国认可的检测实验室或同等机构认证，并具备停电功能。',
           '电力公司不得要求批准、收费或额外设备，但用户须先提交State Corporation Commission的通知表；电力公司有15天回应期。',
           '根据§ 15.2-2288.7(E)，在满足分区的高度、退线和历史街区规定的前提下，地方政府不得禁止在住宅结构上使用符合条件的设备；F款规定该条不取代HOA或公寓管理文件。',
-          '拥有四套以上出租住宅的房东不得禁止租户在外部安装，但可对尺寸、位置和安装方式设定合理限制；租户须提前七天书面通知（§ 55.1-1212.1）。',
+          '拥有四套以上出租住宅的房东不得禁止租户在外部安装，但可对尺寸、位置和安装方式设定合理限制；租户须提前七天书面通知（§ 55.1-1212.1）。 采用比例分摊计费（ratio utility billing）单元中的租户，还须取得房东明确的书面批准（E款），因此答案可能不同。',
         ],
       },
       body1: {
@@ -734,14 +738,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: [
           '<strong>弗吉尼亚州的法案要求经全国认可的检测实验室（如29 C.F.R. § 1910.7所述）或同等实验室认证；法案未点名UL 3700或任何其他标准。</strong>UL Solutions于2026年1月8日宣布了基于UL 3700的即插即用光伏认证计划，IEEE Spectrum于2026年7月20日报道称，尚无面板达到该标准。2026年12月17日，pv magazine USA报道称，Hoymiles表示已从CSA Group获得首个即插即用套装的系统级UL 3700认证；这是该公司的说法，PromptQuorum未见到证书，pv magazine还报道称，Bright Saver计划在销售该套装前由其技术团队进行审查。',
-          'EcoFlow美国站STREAM Ultra页面（2026年12月22日读取）标价1,499美元，并称该产品的即插即用安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准；其中未列出弗吉尼亚州，同一页面的脚注则写的是仅限犹他州。这些是厂商的说法。价格以美元计。',
+          'EcoFlow美国站STREAM Ultra页面（2026年12月22日读取）标价1,499美元，并称该产品的即插即用安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准；其中未列出弗吉尼亚州，同一页面的脚注则写的是仅限犹他州。这些是厂商的说法。价格以美元计；在中国大陆的价格可能不同。',
           '电价与节省金额为计算所得：美国能源信息署Electric Power Monthly的Table 5.6.A（2026年12月22日读取）显示，弗吉尼亚州2026年10月的居民平均电价为每千瓦时17.89美分（初步数据；2025年10月为16.35美分）。因此，设备抵消的每千瓦时电约值17.89美分；假设每年500千瓦时，即500 × 0.1789美元 = 89.45美元，1,000千瓦时则为178.90美元。套装的发电量取决于其规格、日照和遮挡，PromptQuorum没有弗吉尼亚州的实测数据，且该计算只计入每千瓦时的电量电价，不含每月固定费用。WTOP（2026年5月22日）引述推动该法案的Jamie Bacon的话，称小型系统可能“maybe $20 to $30 a month”：每年240至360美元，按17.89美分折合1,340至2,010千瓦时，应与具体套装的额定输出对照。',
-          '<strong>想比较具体硬件？</strong>请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台光伏家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>——仅为产品链接，并不表示任何具体套装已获认证或可在弗吉尼亚州销售使用。',
+          '<strong>想比较具体硬件？</strong>请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>——仅为产品链接，并不表示任何具体套装已获认证或可在弗吉尼亚州销售使用。',
         ],
       },
       faq: {
         id: 'faq',
-        title: '关于弗吉尼亚州阳台光伏的快速解答',
+        title: '关于弗吉尼亚州阳台太阳能的快速解答',
         faqs: [
           {
             q: '弗吉尼亚州的即插即用光伏合法吗？',
@@ -749,19 +753,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '弗吉尼亚州的即插即用光伏法何时生效？',
-            a: 'Chapter 1052的生效条款第4条写道：“That the provisions of the first enactment of this act shall become effective on January 1, 2027”，Legislative Information System上的法典条文也显示“Effective January 1, 2027”。其他来源不同：EcoFlow的博客（2026年7月4日）称大部分规定于2026年7月1日生效。PromptQuorum以法案文本为准。',
+            a: 'Chapter 1052的生效条款第4条写道：“That the provisions of the first enactment of this act shall become effective on January 1, 2027”，Legislative Information System上的法典条文也显示“Effective January 1, 2027”。其他来源不同：EcoFlow的博客（2026年7月3日）称核心保护条款于2026年7月1日生效，通知流程和安全标准于2027年1月1日生效。PromptQuorum以法案文本为准。',
           },
           {
-            q: '弗吉尼亚州的市或县可以禁止阳台光伏吗？',
+            q: '弗吉尼亚州的市或县可以禁止阳台太阳能吗？',
             a: '根据§ 15.2-2288.7(E)，地方政府不得禁止在住宅结构上使用符合条件的设备，前提是满足分区的高度和退线要求、当地历史、建筑保护或廊道保护街区的规定以及设备要求。请查看当地的分区规定。',
           },
           {
-            q: '弗吉尼亚州的HOA可以限制阳台光伏吗？',
-            a: '有可能。§ 15.2-2288.7的F款规定，该条的任何内容都不取代已备案的声明和契约、公寓文件或业主协会声明，这些文件仍然适用。关于阻止HOA禁令的州，请参阅<a href="/zh/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">科罗拉多州的阳台光伏法</a>。',
+            q: '弗吉尼亚州的HOA可以限制阳台太阳能吗？',
+            a: '有可能。§ 15.2-2288.7的F款规定，该条的任何内容都不取代已备案的声明和契约、公寓文件或业主协会声明，这些文件仍然适用。关于阻止HOA禁令的州，请参阅<a href="/zh/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">科罗拉多州的阳台太阳能法</a>。',
           },
           {
             q: '弗吉尼亚州的房东可以拒绝即插即用光伏吗？',
-            a: '根据§ 55.1-1212.1，拥有四套以上出租住宅的房东不得禁止在租户住所外部安装，但可对尺寸、位置和安装方式设定合理限制，租户须提前七天书面通知。该文本未涉及规模较小的房东，需要改动布线的安装须取得房东的书面批准。',
+            a: '根据§ 55.1-1212.1，拥有四套以上出租住宅的房东不得禁止在租户住所外部安装，但可对尺寸、位置和安装方式设定合理限制，租户须提前七天书面通知。该文本未涉及规模较小的房东，需要改动布线的安装须取得房东的书面批准。 采用比例分摊计费（ratio utility billing）单元中的租户，还须取得房东明确的书面批准（E款），因此答案可能不同。',
           },
           {
             q: '在弗吉尼亚州我必须通知电力公司吗？',
@@ -773,7 +777,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '在弗吉尼亚州，向电网输出的多余电力能获得付款吗？',
-            a: '电力公司条款规定，符合条件的设备可在不适用净计量规定的情况下运行，且设备必须防止向电网输出电力。请不要指望输出的电力获得抵扣或付款。',
+            a: '电力公司条款规定，符合条件的设备可在不适用净计量规定及其他要求补偿的规定的情况下运行，且设备须具备在停电期间不向电网输出电力、不影响建筑电气系统的功能。该文本未规定对输出电力的抵扣或付款，请不要指望获得。',
           },
           {
             q: 'PromptQuorum有哪些内容未能确认？',
@@ -792,9 +796,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[IEEE Spectrum: utilities and plug-in solar readiness](https://spectrum.ieee.org/plug-in-solar-power) — 2026年7月20日，认证状况与安全观点',
           '[NPR: plug-in solar and utility opposition](https://www.npr.org/2026/03/12/nx-s1-5737287/solar-panels-utilities-energy-saving) — 2026年3月12日，电力公司与UL Solutions的安全评论',
           '[WTOP: Virginia balcony solar law and utility bills](https://wtop.com/virginia/2026/05/how-virginias-new-balcony-solar-law-could-cut-your-utility-bill/) — 2026年5月22日，节省金额估算与电力公司反对的引述',
-          '[Office of the Governor of Virginia：2026年5月13日新闻稿](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — 阳台光伏法案的签署',
+          '[Office of the Governor of Virginia：2026年5月13日新闻稿](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — 阳台太阳能法案的签署',
           '[UL Solutions：即插即用光伏的测试与认证框架](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 基于UL 3700的计划，2026年1月8日宣布',
           '[EcoFlow US：STREAM Ultra产品页面](https://us.ecoflow.com/products/stream-ultra) — 价格与各州供货情况，厂商说法，2026年12月22日读取',
+          '[EcoFlow US blog: plug-and-play solar in Virginia](https://www.ecoflow.com/us/blog/plug-and-play-solar-virginia) — 厂商关于生效日期的说法，日期为2026年7月3日，2026年12月22日读取',
         ],
       },
     },
@@ -833,7 +838,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Es legal el solar de balcón en Virginia?',
-        answer: 'Firmada, con disposiciones que rigen desde el 1 de enero de 2027. Según el texto promulgado de la HB 395 (Chapter 1052, aprobada el 22 de abril de 2026), un dispositivo enchufable que cumpla los requisitos y llegue a 1.200 W exige antes un aviso a la eléctrica, pero no su aprobación ni una tarifa. Los gobiernos locales y los arrendadores de más de cuatro unidades solo pueden prohibirlo con límites; los documentos de las comunidades de propietarios siguen vigentes.',
+        answer: 'Firmada, con disposiciones que rigen desde el 1 de enero de 2027. Según el texto promulgado de la HB 395 (Chapter 1052, aprobada el 22 de abril de 2026), un dispositivo enchufable que cumpla los requisitos, de hasta 1.200 W, exige antes un aviso a la eléctrica, pero no su aprobación ni una tarifa. Los gobiernos locales y los arrendadores de más de cuatro unidades solo pueden prohibirlo con límites; los documentos de las comunidades de propietarios siguen vigentes.',
         bullets: [
           'La HB 395 (Chapter 1052) se aprobó el 22 de abril de 2026; su cláusula de promulgación 4 fija el 1 de enero de 2027 (Virginia Acts of Assembly)',
           'Hasta 1.200 W por cliente o vivienda; un formulario de aviso a la eléctrica, que tiene 15 días para responder, sustituye a la aprobación',
@@ -851,7 +856,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Un dispositivo que cumple los requisitos es móvil, se enchufa a una toma, está limitado a 1.200 W por cliente (por vivienda en edificios multifamiliares), cumple el National Electrical Code, está certificado por un laboratorio de pruebas reconocido a nivel nacional o equivalente y tiene una función para cortes de suministro.',
           'Una eléctrica no puede exigir aprobación, tarifa ni equipo adicional, pero el cliente presenta antes el formulario de aviso de la State Corporation Commission; la eléctrica tiene 15 días para responder.',
           'Según el § 15.2-2288.7(E), ningún gobierno local puede prohibir un dispositivo que cumpla los requisitos en una estructura residencial si se respetan las normas de altura, retranqueo y distritos históricos; el apartado F indica que la sección no sustituye los documentos de comunidades de propietarios o condominios.',
-          'Un arrendador con más de cuatro unidades de alquiler no puede prohibir a un inquilino la instalación en el exterior, pero puede fijar límites razonables de tamaño, lugar y forma de colocación; el inquilino avisa por escrito siete días antes (§ 55.1-1212.1).',
+          'Un arrendador con más de cuatro unidades de alquiler no puede prohibir a un inquilino la instalación en el exterior, pero puede fijar límites razonables de tamaño, lugar y forma de colocación; el inquilino avisa por escrito siete días antes (§ 55.1-1212.1). Un inquilino en una unidad con ratio utility billing necesita además la aprobación escrita expresa del arrendador (apartado E), por lo que la respuesta puede variar.',
         ],
       },
       body1: {
@@ -893,7 +898,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: [
           '<strong>Los Acts de Virginia exigen la certificación de un laboratorio de pruebas reconocido a nivel nacional (según se describe en 29 C.F.R. § 1910.7) o de un laboratorio equivalente; no nombran UL 3700 ni ninguna otra norma.</strong> UL Solutions anunció el 8 de enero de 2026 un programa de certificación de solar enchufable basado en UL 3700, e IEEE Spectrum informó el 20 de julio de 2026 de que ningún panel había alcanzado aún la norma. El 17 de diciembre de 2026, pv magazine USA informó de que Hoymiles afirma haber obtenido de CSA Group la primera certificación UL 3700 a nivel de sistema para un kit enchufable; es una afirmación de la empresa, PromptQuorum no ha visto el certificado, y según pv magazine, Bright Saver planea que su equipo técnico revise la certificación antes de vender el kit.',
-          'La página estadounidense de EcoFlow sobre el STREAM Ultra, leída el 22 de diciembre de 2026, indica 1.499 $ y dice que la instalación enchufable del producto está permitida actualmente en Utah, Maryland, Connecticut y Colorado; Virginia no figura, y una nota al pie de la misma página menciona solo Utah. Son declaraciones del fabricante. Los precios en tu país pueden variar según impuestos locales.',
+          'La página estadounidense de EcoFlow sobre el STREAM Ultra, leída el 22 de diciembre de 2026, indica 1.499 $ y dice que la instalación enchufable del producto está permitida actualmente en Utah, Maryland, Connecticut y Colorado; Virginia no figura, y una nota al pie de la misma página menciona solo Utah. Son declaraciones del fabricante. Los precios en tu país pueden variar.',
           'Precio de la electricidad y ahorro, por cálculo: la tabla 5.6.A del Electric Power Monthly de la U.S. Energy Information Administration (leída el 22 de diciembre de 2026) da para Virginia un precio residencial medio de 17,89 centavos por kWh en octubre de 2026 (preliminar; 16,35 centavos en octubre de 2025). Cada kWh que un dispositivo sustituye vale, por tanto, unos 17,89 centavos; 500 kWh al año (supuesto) son 500 × 0,1789 $ = 89,45 $, y 1.000 kWh son 178,90 $. Cuántos kWh produce un kit depende de su tamaño, del sol y de las sombras, PromptQuorum no tiene mediciones de Virginia, y el cálculo cuenta solo el precio de la energía por kWh, no los cargos fijos mensuales. WTOP (22 de mayo de 2026) citó a Jamie Bacon, que impulsó la ley, según quien un sistema pequeño podría ahorrar «maybe $20 to $30 a month»: 240 a 360 $ al año equivalen a 1.340 a 2.010 kWh a 17,89 centavos, una cifra que conviene comparar con la potencia nominal del kit concreto.',
           '<strong>¿Listo para comparar hardware concreto?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendaciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparación del ecosistema EcoFlow vs. Anker vs. Zendure</a> — simples enlaces de producto, no una afirmación de que un kit concreto esté certificado o se venda para su uso en Virginia.',
         ],
@@ -908,7 +913,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Cuándo entra en vigor la ley de solar enchufable de Virginia?',
-            a: 'La cláusula de promulgación 4 del Chapter 1052 dice: «That the provisions of the first enactment of this act shall become effective on January 1, 2027», y las secciones del Código en el Legislative Information System muestran «Effective January 1, 2027». Otras fuentes difieren: el blog de EcoFlow (4 de julio de 2026) indica el 1 de julio de 2026 para la mayoría de las disposiciones. PromptQuorum sigue el texto de la ley.',
+            a: 'La cláusula de promulgación 4 del Chapter 1052 dice: «That the provisions of the first enactment of this act shall become effective on January 1, 2027», y las secciones del Código en el Legislative Information System muestran «Effective January 1, 2027». Otras fuentes difieren: el blog de EcoFlow (3 de julio de 2026) indica el 1 de julio de 2026 para las protecciones principales y el 1 de enero de 2027 para el proceso de notificación y las normas de seguridad. PromptQuorum sigue el texto de la ley.',
           },
           {
             q: '¿Puede mi ciudad o condado en Virginia prohibir el solar de balcón?',
@@ -920,7 +925,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Puede mi arrendador en Virginia rechazar el solar enchufable?',
-            a: 'Según el § 55.1-1212.1, un arrendador con más de cuatro unidades de alquiler no puede prohibir la instalación en el exterior de la vivienda del inquilino, pero puede fijar límites razonables de tamaño, lugar y forma de colocación; el inquilino avisa por escrito siete días antes. El texto no regula a los arrendadores más pequeños, y una instalación que exija cambiar el cableado necesita la aprobación escrita del arrendador.',
+            a: 'Según el § 55.1-1212.1, un arrendador con más de cuatro unidades de alquiler no puede prohibir la instalación en el exterior de la vivienda del inquilino, pero puede fijar límites razonables de tamaño, lugar y forma de colocación; el inquilino avisa por escrito siete días antes. El texto no regula a los arrendadores más pequeños, y una instalación que exija cambiar el cableado necesita la aprobación escrita del arrendador. Un inquilino en una unidad con ratio utility billing necesita además la aprobación escrita expresa del arrendador (apartado E), por lo que la respuesta puede variar.',
           },
           {
             q: '¿Tengo que avisar a mi eléctrica en Virginia?',
@@ -932,7 +937,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Me pagan por el excedente que se inyecta a la red en Virginia?',
-            a: 'La sección sobre las eléctricas indica que un dispositivo que cumpla los requisitos puede operar sin disposiciones de medición neta, y el dispositivo debe impedir la inyección a la red. No esperes crédito ni pago por la energía inyectada.',
+            a: 'La sección sobre las eléctricas indica que un dispositivo que cumpla los requisitos puede operar sin disposiciones de medición neta ni otras que exijan reembolso, y debe tener una función que le impida inyectar energía o afectar al sistema eléctrico del edificio durante un corte. El texto no prevé crédito ni pago por la energía inyectada; no lo esperes.',
           },
           {
             q: '¿Qué no pudo confirmar PromptQuorum?',
@@ -954,6 +959,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Office of the Governor of Virginia: comunicado del 13 de mayo de 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — firma de la legislación sobre solar de balcón',
           '[UL Solutions: marco de pruebas y certificación para solar enchufable](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — programa basado en UL 3700, anunciado el 8 de enero de 2026',
           '[EcoFlow US: página de producto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — precio y disponibilidad por estado, declaraciones del fabricante, leído el 22 de diciembre de 2026',
+          '[EcoFlow US blog: plug-and-play solar in Virginia](https://www.ecoflow.com/us/blog/plug-and-play-solar-virginia) — declaración del fabricante sobre las fechas de entrada en vigor, con fecha del 3 de julio de 2026, leído el 22 de diciembre de 2026',
         ],
       },
     },
@@ -1010,7 +1016,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Um dispositivo qualificado é móvel, liga-se a uma tomada, tem limite de 1.200 W por cliente (por unidade residencial em moradias multifamiliares), atende ao National Electrical Code, é certificado por um laboratório de testes reconhecido nacionalmente ou equivalente e tem função para quedas de energia.',
           'A concessionária não pode exigir aprovação, taxa nem equipamento adicional, mas o cliente envia antes o formulário de aviso da State Corporation Commission; a concessionária tem 15 dias para responder.',
           'Segundo o § 15.2-2288.7(E), nenhum município pode proibir um dispositivo qualificado em uma estrutura residencial se as regras de altura, recuo e distritos históricos do zoneamento forem cumpridas; o subitem F diz que a seção não se sobrepõe a documentos de HOA ou de condomínio.',
-          'Um locador com mais de quatro unidades de aluguel não pode proibir a instalação externa pelo inquilino, mas pode fixar limites razoáveis de tamanho, local e forma; o inquilino avisa por escrito com sete dias de antecedência (§ 55.1-1212.1).',
+          'Um locador com mais de quatro unidades de aluguel não pode proibir a instalação externa pelo inquilino, mas pode fixar limites razoáveis de tamanho, local e forma; o inquilino avisa por escrito com sete dias de antecedência (§ 55.1-1212.1). Um inquilino em unidade com ratio utility billing precisa ainda da aprovação expressa e por escrito do locador (subitem E), então a resposta pode variar.',
         ],
       },
       body1: {
@@ -1052,7 +1058,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: [
           '<strong>Os Acts da Virgínia exigem a certificação de um laboratório de testes reconhecido nacionalmente (conforme descrito em 29 C.F.R. § 1910.7) ou de um laboratório equivalente; eles não citam a UL 3700 nem qualquer outra norma.</strong> A UL Solutions anunciou em 8 de janeiro de 2026 um programa de certificação de solar plug-in baseado na UL 3700, e a IEEE Spectrum informou em 20 de julho de 2026 que nenhum painel havia atingido a norma. Em 17 de dezembro de 2026, a pv magazine USA informou que a Hoymiles afirma ter obtido da CSA Group a primeira certificação UL 3700 em nível de sistema para um kit plug-in; é uma afirmação da empresa, a PromptQuorum não viu o certificado e, segundo a pv magazine, a Bright Saver pretende que sua equipe técnica o analise antes de vender o kit.',
-          'A página americana da EcoFlow para o STREAM Ultra, lida em 22 de dezembro de 2026, indica US$ 1.499 e diz que a instalação plug-in do produto é atualmente permitida em Utah, Maryland, Connecticut e Colorado; a Virgínia não consta, e uma nota de rodapé na mesma página cita apenas Utah. São declarações do fabricante. Os preços no Brasil podem variar bastante devido a impostos de importação.',
+          'A página americana da EcoFlow para o STREAM Ultra, lida em 22 de dezembro de 2026, indica US$ 1.499 e diz que a instalação plug-in do produto é atualmente permitida em Utah, Maryland, Connecticut e Colorado; a Virgínia não consta, e uma nota de rodapé na mesma página cita apenas Utah. São declarações do fabricante. Os preços no Brasil podem variar.',
           'Preço da eletricidade e economia, por cálculo: a Tabela 5.6.A do Electric Power Monthly da U.S. Energy Information Administration (lida em 22 de dezembro de 2026) informa que o preço residencial médio da Virgínia foi de 17,89 centavos por kWh em outubro de 2026 (preliminar; 16,35 centavos em outubro de 2025). Cada kWh que um dispositivo substitui vale, portanto, cerca de 17,89 centavos; 500 kWh por ano (suposição) são 500 × US$ 0,1789 = US$ 89,45, e 1.000 kWh são US$ 178,90. Quantos kWh um kit produz depende do tamanho, do sol e do sombreamento, a PromptQuorum não tem medições da Virgínia, e o cálculo considera apenas o preço da energia por kWh, não as cobranças fixas mensais. A WTOP (22 de maio de 2026) citou Jamie Bacon, que fez lobby pelo projeto, dizendo que um sistema pequeno poderia economizar “maybe $20 to $30 a month”: US$ 240 a US$ 360 por ano equivalem a 1.340 a 2.010 kWh a 17,89 centavos, um número a comparar com a potência nominal do kit específico.',
           '<strong>Pronto para comparar o hardware real?</strong> Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendações atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparação dos ecossistemas EcoFlow, Anker e Zendure</a> — links simples de produtos, não uma afirmação de que algum kit específico seja certificado ou vendido para uso na Virgínia.',
         ],
@@ -1067,7 +1073,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quando a lei de solar plug-in da Virgínia entra em vigor?',
-            a: 'A cláusula de promulgação 4 do Chapter 1052 diz: “That the provisions of the first enactment of this act shall become effective on January 1, 2027”, e as seções do Código no Legislative Information System mostram “Effective January 1, 2027”. Outras fontes divergem: o blog da EcoFlow (4 de julho de 2026) indica 1º de julho de 2026 para a maioria das disposições. A PromptQuorum segue o texto da lei.',
+            a: 'A cláusula de promulgação 4 do Chapter 1052 diz: “That the provisions of the first enactment of this act shall become effective on January 1, 2027”, e as seções do Código no Legislative Information System mostram “Effective January 1, 2027”. Outras fontes divergem: o blog da EcoFlow (3 de julho de 2026) indica 1º de julho de 2026 para as proteções principais e 1º de janeiro de 2027 para o processo de notificação e as normas de segurança. A PromptQuorum segue o texto da lei.',
           },
           {
             q: 'Minha cidade ou condado na Virgínia pode proibir o solar de varanda?',
@@ -1079,7 +1085,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Meu locador na Virgínia pode recusar o solar plug-in?',
-            a: 'Segundo o § 55.1-1212.1, um locador com mais de quatro unidades de aluguel não pode proibir a instalação no exterior do imóvel do inquilino, mas pode fixar limites razoáveis de tamanho, local e forma, e o inquilino avisa por escrito com sete dias de antecedência. O texto não trata de locadores menores, e uma instalação que exija mudanças na fiação precisa de aprovação por escrito do locador.',
+            a: 'Segundo o § 55.1-1212.1, um locador com mais de quatro unidades de aluguel não pode proibir a instalação no exterior do imóvel do inquilino, mas pode fixar limites razoáveis de tamanho, local e forma, e o inquilino avisa por escrito com sete dias de antecedência. O texto não trata de locadores menores, e uma instalação que exija mudanças na fiação precisa de aprovação por escrito do locador. Um inquilino em unidade com ratio utility billing precisa ainda da aprovação expressa e por escrito do locador (subitem E), então a resposta pode variar.',
           },
           {
             q: 'Preciso avisar minha concessionária na Virgínia?',
@@ -1091,7 +1097,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Sou pago pelo excedente de energia injetado na rede na Virgínia?',
-            a: 'A seção sobre as concessionárias diz que um dispositivo qualificado pode operar sem as disposições de medição líquida, e o dispositivo deve impedir a injeção de energia na rede. Não espere crédito nem pagamento pela energia injetada.',
+            a: 'A seção sobre as concessionárias diz que um dispositivo qualificado pode operar sem as disposições de medição líquida nem outras que exijam reembolso, e deve ter uma função que impeça a injeção de energia ou a interferência no sistema elétrico do edifício durante uma queda de energia. O texto não prevê crédito nem pagamento pela energia injetada; não conte com isso.',
           },
           {
             q: 'O que a PromptQuorum não conseguiu confirmar?',
@@ -1113,6 +1119,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Office of the Governor of Virginia: comunicado de 13 de maio de 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — assinatura da legislação sobre solar de varanda',
           '[UL Solutions: estrutura de testes e certificação para solar plug-in](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — programa baseado na UL 3700, anunciado em 8 de janeiro de 2026',
           '[EcoFlow US: página do produto STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — preço e disponibilidade por estado, declarações do fabricante, lido em 22 de dezembro de 2026',
+          '[EcoFlow US blog: plug-and-play solar in Virginia](https://www.ecoflow.com/us/blog/plug-and-play-solar-virginia) — declaração do fabricante sobre as datas de vigência, datada de 3 de julho de 2026, lido em 22 de dezembro de 2026',
         ],
       },
     },
@@ -1169,7 +1176,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'الجهاز المؤهَّل متحرك، ويوصَّل بمقبس، وحدّه 1,200 واط لكل عميل (لكل وحدة سكنية في المساكن متعددة الأسر)، ويلتزم بالمدونة الكهربائية الوطنية (National Electrical Code)، ومعتمد من مختبر اختبار معترف به وطنيًا أو ما يعادله، وفيه ميزة لانقطاع التيار.',
           'لا يجوز لشركة الكهرباء أن تشترط موافقة أو رسمًا أو معدات إضافية، لكن العميل يقدّم أولًا نموذج الإشعار الخاص بـ State Corporation Commission؛ وأمام الشركة 15 يومًا للرد.',
           'وفق § 15.2-2288.7(E)، لا يجوز لأي سلطة محلية حظر جهاز مؤهَّل على مبنى سكني إذا استُوفيت قواعد الارتفاع والارتداد والأحياء التاريخية؛ وتنص الفقرة F على أن القسم لا يحلّ محل وثائق HOA أو الشقق المملوكة.',
-          'لا يجوز للمؤجِّر الذي يملك أكثر من أربع وحدات إيجار أن يمنع المستأجر من التركيب الخارجي، لكن له وضع قيود معقولة على الحجم والمكان وطريقة التركيب؛ ويرسل المستأجر إشعارًا كتابيًا قبل سبعة أيام (§ 55.1-1212.1).',
+          'لا يجوز للمؤجِّر الذي يملك أكثر من أربع وحدات إيجار أن يمنع المستأجر من التركيب الخارجي، لكن له وضع قيود معقولة على الحجم والمكان وطريقة التركيب؛ ويرسل المستأجر إشعارًا كتابيًا قبل سبعة أيام (§ 55.1-1212.1). كما يحتاج المستأجر في وحدة خاضعة لـ ratio utility billing إلى موافقة المؤجِّر الكتابية الصريحة (الفقرة E)، وقد تختلف الإجابة هناك.',
         ],
       },
       body1: {
@@ -1211,8 +1218,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: [
           '<strong>تشترط Acts فيرجينيا اعتمادًا من مختبر اختبار معترف به وطنيًا (كما هو موصوف في 29 C.F.R. § 1910.7) أو مختبر معادل؛ ولا تذكر UL 3700 ولا أي معيار آخر.</strong> أعلنت UL Solutions في 8 يناير 2026 برنامجًا لاعتماد الطاقة الشمسية القابلة للتوصيل يستند إلى UL 3700، وأفادت IEEE Spectrum في 20 يوليو 2026 بأن أي لوح لم يستوفِ المعيار بعد. وفي 17 ديسمبر 2026 أفادت pv magazine USA بأن Hoymiles تقول إنها حصلت من CSA Group على أول اعتماد UL 3700 على مستوى النظام لمجموعة قابلة للتوصيل؛ وهذا ادّعاء الشركة، ولم تطّلع PromptQuorum على الشهادة، وبحسب pv magazine تعتزم Bright Saver أن يراجعها فريقها التقني قبل بيع المجموعة.',
-          'تذكر صفحة EcoFlow الأمريكية لمنتج STREAM Ultra، التي قُرئت في 22 ديسمبر 2026، سعر 1,499 دولارًا، وتقول إن تركيب المنتج القابل للتوصيل مسموح به حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو؛ ولا تُذكر فيرجينيا، وتشير حاشية في الصفحة نفسها إلى يوتا فقط. وهذه تصريحات من الشركة المصنِّعة. الأسعار بالدولار الأمريكي.',
-          'سعر الكهرباء والتوفير بالحساب: يعطي الجدول 5.6.A من Electric Power Monthly الصادر عن U.S. Energy Information Administration (قُرئ في 22 ديسمبر 2026) متوسط السعر السكني في فيرجينيا بنحو 17.89 سنتًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي؛ و16.35 سنتًا في أكتوبر 2025). وعليه فإن كل كيلوواط ساعة يعوّضه الجهاز تساوي نحو 17.89 سنتًا؛ وافتراض 500 كيلوواط ساعة سنويًا يعني 500 × 0.1789 دولارًا = 89.45 دولارًا، و1,000 كيلوواط ساعة تعني 178.90 دولارًا. ويتوقف إنتاج المجموعة من الكيلوواط ساعة على حجمها والشمس والتظليل، وليست لدى PromptQuorum قياسات من فيرجينيا، ولا يحتسب الحساب سوى سعر الطاقة لكل كيلوواط ساعة دون الرسوم الشهرية الثابتة. ونقلت WTOP (22 مايو 2026) عن جيمي بيكون، الذي ضغط من أجل المشروع، قوله إن نظامًا صغيرًا قد يوفّر «maybe $20 to $30 a month»: أي 240 إلى 360 دولارًا سنويًا، وهو ما يعادل 1,340 إلى 2,010 كيلوواط ساعة بسعر 17.89 سنتًا، وهو رقم ينبغي مقارنته بالقدرة المقنَّنة للمجموعة المحددة.',
+          'تذكر صفحة EcoFlow الأمريكية لمنتج STREAM Ultra، التي قُرئت في 22 ديسمبر 2026، سعر 1,499 دولارًا، وتقول إن تركيب المنتج القابل للتوصيل مسموح به حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو؛ ولا تُذكر فيرجينيا، وتشير حاشية في الصفحة نفسها إلى يوتا فقط. وهذه تصريحات من الشركة المصنِّعة. الأسعار بالدولار الأمريكي؛ وقد تختلف الأسعار في بلدك.',
+          'سعر الكهرباء والتوفير بالحساب: يعطي الجدول 5.6.A من Electric Power Monthly الصادر عن U.S. Energy Information Administration (قُرئ في 22 ديسمبر 2026) متوسط السعر السكني في فيرجينيا بنحو 17.89 سنتًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي؛ و16.35 سنتًا في أكتوبر 2025). وعليه فإن كل كيلوواط ساعة يعوّضه الجهاز تساوي نحو 17.89 سنتًا؛ وافتراض 500 كيلوواط ساعة سنويًا يعني 500 × 0.1789 دولارًا = 89.45 دولارًا، و1,000 كيلوواط ساعة تعني 178.90 دولارًا. ويتوقف إنتاج المجموعة من الكيلوواط ساعة على حجمها والشمس والتظليل، وليست لدى PromptQuorum قياسات من فيرجينيا، ولا يحتسب الحساب سوى سعر الطاقة لكل كيلوواط ساعة دون الرسوم الشهرية الثابتة. ونقلت WTOP (22 مايو 2026) عن جيمي بيكون، التي ضغطت من أجل المشروع، قوله إن نظامًا صغيرًا قد يوفّر «maybe $20 to $30 a month»: أي 240 إلى 360 دولارًا سنويًا، وهو ما يعادل 1,340 إلى 2,010 كيلوواط ساعة بسعر 17.89 سنتًا، وهو رقم ينبغي مقارنته بالقدرة المقنَّنة للمجموعة المحددة.',
           '<strong>هل أنت مستعد لمقارنة الأجهزة الفعلية؟</strong> راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل بطاريات المنازل الأمريكية الحالية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">مقارنة منظومات EcoFlow وAnker وZendure</a> — روابط منتجات بسيطة، وليست ادّعاءً بأن أي مجموعة محددة معتمدة أو تُباع للاستخدام في فيرجينيا.',
         ],
       },
@@ -1226,7 +1233,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'متى يسري قانون الطاقة الشمسية القابلة للتوصيل في فيرجينيا؟',
-            a: 'ينص بند السريان 4 من الفصل 1052 على: «That the provisions of the first enactment of this act shall become effective on January 1, 2027»، وتُظهر أقسام القانون على Legislative Information System عبارة «Effective January 1, 2027». وتختلف مصادر أخرى: فمدونة EcoFlow (4 يوليو 2026) تذكر أن معظم الأحكام تسري في 1 يوليو 2026. وتتبع PromptQuorum نص القانون.',
+            a: 'ينص بند السريان 4 من الفصل 1052 على: «That the provisions of the first enactment of this act shall become effective on January 1, 2027»، وتُظهر أقسام القانون على Legislative Information System عبارة «Effective January 1, 2027». وتختلف مصادر أخرى: فمدونة EcoFlow (3 يوليو 2026) تذكر أن الحمايات الأساسية تسري في 1 يوليو 2026، وأن إجراء الإشعار ومعايير السلامة يسريان في 1 يناير 2027. وتتبع PromptQuorum نص القانون.',
           },
           {
             q: 'هل يمكن لمدينتي أو مقاطعتي في فيرجينيا حظر الطاقة الشمسية للشرفات؟',
@@ -1238,7 +1245,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يمكن لمؤجِّري في فيرجينيا رفض الطاقة الشمسية القابلة للتوصيل؟',
-            a: 'وفق § 55.1-1212.1، لا يجوز للمؤجِّر الذي يملك أكثر من أربع وحدات إيجار منع التركيب على الجزء الخارجي من مسكن المستأجر، لكن له وضع قيود معقولة على الحجم والمكان وطريقة التركيب، ويرسل المستأجر إشعارًا كتابيًا قبل سبعة أيام. ولا يتناول النص المؤجِّرين الأصغر، وأي تركيب يتطلب تغييرات في الأسلاك يحتاج إلى موافقة المؤجِّر الكتابية.',
+            a: 'وفق § 55.1-1212.1، لا يجوز للمؤجِّر الذي يملك أكثر من أربع وحدات إيجار منع التركيب على الجزء الخارجي من مسكن المستأجر، لكن له وضع قيود معقولة على الحجم والمكان وطريقة التركيب، ويرسل المستأجر إشعارًا كتابيًا قبل سبعة أيام. ولا يتناول النص المؤجِّرين الأصغر، وأي تركيب يتطلب تغييرات في الأسلاك يحتاج إلى موافقة المؤجِّر الكتابية. كما يحتاج المستأجر في وحدة خاضعة لـ ratio utility billing إلى موافقة المؤجِّر الكتابية الصريحة (الفقرة E)، وقد تختلف الإجابة هناك.',
           },
           {
             q: 'هل عليّ إبلاغ شركة الكهرباء في فيرجينيا؟',
@@ -1250,7 +1257,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل أُعوَّض عن الطاقة الفائضة المضخوخة إلى الشبكة في فيرجينيا؟',
-            a: 'ينص القسم المتعلق بشركات الكهرباء على أن الجهاز المؤهَّل يجوز تشغيله دون أحكام القياس الصافي، وعلى الجهاز أن يمنع ضخ الطاقة إلى الشبكة. لا تتوقع رصيدًا أو دفعًا مقابل الطاقة المضخوخة.',
+            a: 'ينص القسم المتعلق بشركات الكهرباء على أن الجهاز المؤهَّل يجوز تشغيله دون أحكام القياس الصافي أو أي حكم آخر يشترط التعويض، وعلى الجهاز أن يتضمن ميزة تمنعه من ضخ الطاقة أو التأثير في النظام الكهربائي للمبنى أثناء انقطاع التيار. ولا ينص النص على رصيد أو دفعة مقابل الطاقة المضخوخة؛ فلا تتوقع ذلك.',
           },
           {
             q: 'ما الذي لم تستطع PromptQuorum تأكيده؟',
@@ -1272,6 +1279,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Office of the Governor of Virginia: بيان 13 مايو 2026](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — توقيع تشريع الطاقة الشمسية للشرفات',
           '[UL Solutions: إطار الاختبار والاعتماد للطاقة الشمسية القابلة للتوصيل](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — برنامج مستند إلى UL 3700، أُعلن في 8 يناير 2026',
           '[EcoFlow US: صفحة منتج STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — السعر والتوافر حسب الولاية، تصريحات الشركة المصنِّعة، قُرئت في 22 ديسمبر 2026',
+          '[EcoFlow US blog: plug-and-play solar in Virginia](https://www.ecoflow.com/us/blog/plug-and-play-solar-virginia) — تصريح من الشركة المصنِّعة بشأن تواريخ السريان، مؤرخ في 3 يوليو 2026، قُرئ في 22 ديسمبر 2026',
         ],
       },
     },
@@ -1280,9 +1288,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'US Balcony Solar Regulation',
     heroImage: '/images/is-balcony-solar-legal-virginia-overview-hero-ko.webp',
-    title: '버지니아주에서 베란다 태양광은 합법인가요?',
+    title: '버지니아주에서 발코니 태양광은 합법인가요?',
     dateModified: '2026-12-22',
-    seoTitle: '버지니아 베란다 태양광 합법? HB 395 | Prompt Bites',
+    seoTitle: '버지니아 발코니 태양광 합법? HB 395 | Prompt Bites',
     metaDescription: '버지니아주 HB 395/SB 250은 2027년 1월 1일 시행됩니다. 1,200W 이하 플러그인 태양광, 승인 대신 전력회사 통지, 임대인 제한을 정리했습니다. 법률 자문이 아닙니다.',
     publishDate: '2026-07-16',
     freshness_tier: 'semi_annual',
@@ -1290,7 +1298,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     last_full_refresh: '2026-12-22',
     current_hardware_mentioned: ['EcoFlow STREAM Ultra'],
     educationalLevel: 'Intermediate',
-    audience: '버지니아주에서 베란다 태양광이 합법인지 확인하는 미국의 세입자와 주택 소유자',
+    audience: '버지니아주에서 발코니 태양광이 합법인지 확인하는 미국의 세입자와 주택 소유자',
     affiliateDisclosure: true,
     parentArticle: '/ko/balcony-solar/balcony-solar-legal-us-states',
     siblingBites: [
@@ -1309,7 +1317,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     leadAnswerBlock: '<strong>HB 395 성립 법문(Chapter 1052, 2026년 4월 22일 승인)에 따르면 버지니아주의 규정은 2027년 1월 1일에 시행되며, 요건을 충족하는 1,200W 이하 플러그인 태양광 기기는 전력회사의 승인이나 수수료가 아니라 사전 통지가 필요합니다.</strong>',
     quickAnswerTop: {
       ko: {
-        question: '버지니아주에서 베란다 태양광은 합법인가요?',
+        question: '버지니아주에서 발코니 태양광은 합법인가요?',
         answer: '서명되었으며, 규정은 2027년 1월 1일부터 시행됩니다. HB 395 성립 법문(Chapter 1052, 2026년 4월 22일 승인)에 따르면, 요건을 충족하는 1,200W 이하 플러그인 기기는 먼저 전력회사에 통지해야 하지만 승인이나 수수료는 요구되지 않습니다. 지방 정부와 임대 주택을 4채 넘게 가진 임대인이 금지할 수 있는 범위는 제한되며, HOA 문서는 무효가 되지 않습니다.',
         bullets: [
           'HB 395(Chapter 1052)는 2026년 4월 22일 승인되었고, 시행 조항 4가 2027년 1월 1일을 정합니다(Virginia Acts of Assembly)',
@@ -1328,7 +1336,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '요건 충족 기기는 이동 가능하고 콘센트에 꽂으며, 고객당(다세대 주택에서는 주거 단위당) 1,200W가 한도입니다. National Electrical Code를 충족하고, 전국적으로 인정받는 시험소 또는 그에 상응하는 기관의 인증을 받아야 하며, 정전 시 기능을 갖춰야 합니다.',
           '전력회사는 승인, 수수료, 추가 장비를 요구할 수 없지만, 고객은 먼저 State Corporation Commission의 통지서를 제출합니다. 전력회사의 회신 기한은 15일입니다.',
           '§ 15.2-2288.7(E)에 따르면, 구역 지정의 높이·후퇴 거리와 역사 지구 규정을 충족하는 경우 지방 정부는 주거 구조물에 설치하는 요건 충족 기기를 금지할 수 없습니다. F항은 이 조항이 HOA나 콘도미니엄 문서에 우선하지 않는다고 정합니다.',
-          '임대 주택을 4채 넘게 가진 임대인은 세입자의 외부 설치를 금지할 수 없지만, 크기·위치·설치 방식에 대해 합리적인 제한을 둘 수 있습니다. 세입자는 7일 전에 서면으로 통지합니다(§ 55.1-1212.1).',
+          '임대 주택을 4채 넘게 가진 임대인은 세입자의 외부 설치를 금지할 수 없지만, 크기·위치·설치 방식에 대해 합리적인 제한을 둘 수 있습니다. 세입자는 7일 전에 서면으로 통지합니다(§ 55.1-1212.1). ratio utility billing 주택의 세입자는 임대인의 명시적인 서면 승인도 필요합니다(E항). 이 경우 답이 달라질 수 있습니다.',
         ],
       },
       body1: {
@@ -1372,12 +1380,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>버지니아주 Acts는 (29 C.F.R. § 1910.7에 설명된) 전국적으로 인정받는 시험소 또는 그에 상응하는 시험소의 인증을 요구하며, UL 3700이나 다른 규격은 명시하지 않습니다.</strong> UL Solutions는 2026년 1월 8일 UL 3700에 기반한 플러그인 태양광 인증 프로그램을 발표했고, IEEE Spectrum은 2026년 7월 20일 이 규격을 획득한 패널이 아직 없다고 보도했습니다. 2026년 12월 17일 pv magazine USA는 Hoymiles가 플러그인 키트로는 처음으로 시스템 수준의 UL 3700 인증을 CSA Group에서 받았다고 주장한다고 보도했습니다. 이는 회사의 주장이며 PromptQuorum은 인증서를 확인하지 못했고, pv magazine에 따르면 Bright Saver는 키트를 판매하기 전에 기술팀이 이를 검토할 계획입니다.',
           '2026년 12월 22일에 읽은 EcoFlow 미국 STREAM Ultra 페이지에는 1,499달러로 표시되어 있고, 이 제품의 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 적혀 있습니다. 버지니아는 나열되지 않았으며, 같은 페이지의 각주에는 유타만 언급됩니다. 이는 판매사의 진술입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
           '전기 요금과 절약액은 계산에 따른 것입니다. 미국 에너지정보청의 Electric Power Monthly Table 5.6.A(2026년 12월 22일에 읽음)에 따르면 버지니아의 2026년 10월 주거용 평균 요금은 kWh당 17.89센트입니다(잠정치, 2025년 10월은 16.35센트). 따라서 기기가 대체하는 1kWh는 약 17.89센트의 가치가 있으며, 연 500kWh(가정)는 500 × 0.1789달러 = 89.45달러, 1,000kWh는 178.90달러입니다. 키트가 몇 kWh를 생산하는지는 크기, 일조, 그림자에 달려 있고, PromptQuorum에는 버지니아의 실측값이 없으며, 이 계산은 월 고정 요금이 아니라 kWh당 전력량 요금만 반영합니다. WTOP(2026년 5월 22일)는 법안을 추진한 Jamie Bacon이 작은 시스템이 “maybe $20 to $30 a month”를 절약할 수 있다고 말했다고 인용했습니다. 연 240~360달러는 17.89센트 기준 1,340~2,010kWh에 해당하며, 특정 키트의 정격 출력과 비교해 볼 숫자입니다.',
-          '<strong>실제 하드웨어를 비교하시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">베란다 태양광용 미국 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한 제품 링크이며, 특정 키트가 인증되었거나 버지니아에서 사용하도록 판매된다는 주장이 아닙니다.',
+          '<strong>실제 하드웨어를 비교하시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한 제품 링크이며, 특정 키트가 인증되었거나 버지니아에서 사용하도록 판매된다는 주장이 아닙니다.',
         ],
       },
       faq: {
         id: 'faq',
-        title: '버지니아주 베란다 태양광 빠른 답변',
+        title: '버지니아주 발코니 태양광 빠른 답변',
         faqs: [
           {
             q: '버지니아주에서 플러그인 태양광은 합법인가요?',
@@ -1385,19 +1393,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '버지니아주 플러그인 태양광 법은 언제 시행되나요?',
-            a: 'Chapter 1052의 시행 조항 4는 “That the provisions of the first enactment of this act shall become effective on January 1, 2027”이라고 하며, Legislative Information System의 법전 조항에도 “Effective January 1, 2027”이 표시됩니다. 다른 출처는 다릅니다. EcoFlow 블로그(2026년 7월 4일)는 대부분의 규정이 2026년 7월 1일에 시행된다고 합니다. PromptQuorum은 법의 문언을 따릅니다.',
+            a: 'Chapter 1052의 시행 조항 4는 “That the provisions of the first enactment of this act shall become effective on January 1, 2027”이라고 하며, Legislative Information System의 법전 조항에도 “Effective January 1, 2027”이 표시됩니다. 다른 출처는 다릅니다. EcoFlow 블로그(2026년 7월 3일)는 핵심 보호 규정은 2026년 7월 1일에, 통지 절차와 안전 기준은 2027년 1월 1일에 시행된다고 합니다. PromptQuorum은 법의 문언을 따릅니다.',
           },
           {
-            q: '버지니아주의 시나 카운티가 베란다 태양광을 금지할 수 있나요?',
+            q: '버지니아주의 시나 카운티가 발코니 태양광을 금지할 수 있나요?',
             a: '§ 15.2-2288.7(E)에 따르면, 구역 지정 지구의 높이·후퇴 거리 요건, 지역 역사·건축 보존·회랑 보호 지구의 규정, 기기 요건을 충족하는 경우 지방 정부는 주거 구조물에서 요건 충족 기기의 사용을 금지할 수 없습니다. 거주지 지방 정부의 구역 규정을 확인하십시오.',
           },
           {
-            q: '버지니아주의 HOA가 베란다 태양광을 제한할 수 있나요?',
-            a: '가능성이 있습니다. § 15.2-2288.7의 F항은 이 조항의 어떤 내용도 등기된 선언과 약정, 콘도미니엄 문서, 재산 소유자 협회 선언에 우선하지 않는다고 하므로, 그 문서들은 계속 적용됩니다. HOA 금지를 막는 주는 <a href="/ko/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">콜로라도주 베란다 태양광 법</a>을 참고하십시오.',
+            q: '버지니아주의 HOA가 발코니 태양광을 제한할 수 있나요?',
+            a: '가능성이 있습니다. § 15.2-2288.7의 F항은 이 조항의 어떤 내용도 등기된 선언과 약정, 콘도미니엄 문서, 재산 소유자 협회 선언에 우선하지 않는다고 하므로, 그 문서들은 계속 적용됩니다. HOA 금지를 막는 주는 <a href="/ko/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">콜로라도주 발코니 태양광 법</a>을 참고하십시오.',
           },
           {
             q: '버지니아주의 임대인이 플러그인 태양광을 거부할 수 있나요?',
-            a: '§ 55.1-1212.1에 따르면 임대 주택을 4채 넘게 소유한 임대인은 세입자 주거지의 외부 설치를 금지할 수 없지만, 크기·위치·설치 방식에 대해 합리적인 제한을 둘 수 있고, 세입자는 7일 전에 서면으로 통지합니다. 이 문언은 더 작은 임대인을 다루지 않으며, 배선 변경이 필요한 설치는 임대인의 서면 승인이 필요합니다.',
+            a: '§ 55.1-1212.1에 따르면 임대 주택을 4채 넘게 소유한 임대인은 세입자 주거지의 외부 설치를 금지할 수 없지만, 크기·위치·설치 방식에 대해 합리적인 제한을 둘 수 있고, 세입자는 7일 전에 서면으로 통지합니다. 이 문언은 더 작은 임대인을 다루지 않으며, 배선 변경이 필요한 설치는 임대인의 서면 승인이 필요합니다. ratio utility billing 주택의 세입자는 임대인의 명시적인 서면 승인도 필요합니다(E항). 이 경우 답이 달라질 수 있습니다.',
           },
           {
             q: '버지니아주에서 전력회사에 알려야 하나요?',
@@ -1409,7 +1417,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '버지니아주에서 전력망으로 내보낸 잉여 전력에 대해 보상을 받나요?',
-            a: '전력회사 조항은 요건 충족 기기를 순계량 규정 없이 운영할 수 있다고 하며, 기기는 전력망으로의 전력 송출을 막아야 합니다. 내보낸 전력에 대한 크레딧이나 지급을 기대하지 마십시오.',
+            a: '전력회사 조항은 요건 충족 기기를 순계량 규정이나 보상을 요구하는 다른 규정 없이 운영할 수 있다고 하며, 기기는 정전 중 전력을 내보내거나 건물 전기 계통에 영향을 주지 않게 하는 기능을 갖춰야 합니다. 문언은 내보낸 전력에 대한 크레딧이나 지급을 규정하지 않으므로 기대하지 마십시오.',
           },
           {
             q: 'PromptQuorum이 확인하지 못한 것은 무엇인가요?',
@@ -1428,9 +1436,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[IEEE Spectrum: utilities and plug-in solar readiness](https://spectrum.ieee.org/plug-in-solar-power) — 2026년 7월 20일, 인증 현황과 안전 관련 견해',
           '[NPR: plug-in solar and utility opposition](https://www.npr.org/2026/03/12/nx-s1-5737287/solar-panels-utilities-energy-saving) — 2026년 3월 12일, 전력회사와 UL Solutions의 안전 관련 발언',
           '[WTOP: Virginia balcony solar law and utility bills](https://wtop.com/virginia/2026/05/how-virginias-new-balcony-solar-law-could-cut-your-utility-bill/) — 2026년 5월 22일, 절약액 추정과 전력회사 반발 인용',
-          '[Office of the Governor of Virginia: 2026년 5월 13일 보도자료](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — 베란다 태양광 법안 서명',
+          '[Office of the Governor of Virginia: 2026년 5월 13일 보도자료](https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117710-en.html) — 발코니 태양광 법안 서명',
           '[UL Solutions: 플러그인 태양광 시험·인증 체계](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — UL 3700 기반 프로그램, 2026년 1월 8일 발표',
           '[EcoFlow US: STREAM Ultra 제품 페이지](https://us.ecoflow.com/products/stream-ultra) — 가격과 주별 제공 현황, 판매사의 진술, 2026년 12월 22일에 읽음',
+          '[EcoFlow US blog: plug-and-play solar in Virginia](https://www.ecoflow.com/us/blog/plug-and-play-solar-virginia) — 시행일에 관한 판매사의 진술, 2026년 7월 3일자, 2026년 12월 22일에 읽음',
         ],
       },
     },
