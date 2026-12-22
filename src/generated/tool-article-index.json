@@ -18325,6 +18325,20 @@
     "totalCount": 1,
     "capped": false
   },
+  "Applio": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "applio-review",
+        "title": "Applio Review: Free Open-Source Voice Conversion Suite for Your Own Machine",
+        "url": "/power-local-llm/applio-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "chaiNNer": {
     "articles": [
       {

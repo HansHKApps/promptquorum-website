@@ -2159,6 +2159,11 @@
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
   },
+  "applio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "applio-review",
+    "url": "/power-local-llm/applio-review"
+  },
   "chainner": {
     "cluster": "power-local-llm",
     "urlSlug": "chainner-review",
