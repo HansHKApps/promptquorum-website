@@ -44,12 +44,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Ollama', 'LM Studio', 'vLLM', 'llama.cpp'],
     current_hardware_mentioned: ['Apple silicon', 'x86_64'],
     leadAnswerBlock:
-      '**Local Operator (desktop app 0.80.3, released on 22 December 2026) is a free, MIT-licensed desktop app whose AI agents write and run code on your own computer.** Per the maker\'s FAQ, hosted models also receive the conversation and any file content the agent reads.',
+      '**Local Operator (desktop app 0.80.3, 22 December 2026) is a free, MIT-licensed desktop app whose AI agents write and run code on your computer.** Per the maker\'s FAQ, a hosted model receives the parts of the task it needs, including file content that becomes part of the conversation.',
     quickAnswerTop: {
       en: {
         question: 'Does Local Operator keep my data on my computer?',
         answer:
-          'Only with a local model. Per the maker\'s FAQ, hosted models receive the conversation and any file content the agent reads, while a local model server such as Ollama keeps both on the machine. The agent also searches the web by default, which you can switch off.',
+          'Only with a local model. Per the maker\'s FAQ, a hosted model receives the parts of the task it needs, including file content that becomes part of the conversation, while a local model server such as Ollama keeps the conversation on the machine. The agent also searches the web by default, which you can switch off.',
         bullets: [
           'You ask in plain language; per the README, writes, shell commands and scheduled wakes ask first and show the exact command.',
           'Per the maker\'s site, every step leaves a receipt in the conversation.',
@@ -112,13 +112,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [ 'Option', 'How to get it' ],
         rows: [
-          { 'Option': 'macOS', 'How to get it': '[Desktop app on GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest): .dmg for Apple silicon and for Intel' },
-          { 'Option': 'Windows', 'How to get it': 'Same release page: .exe installer for x64, for Arm64 or a combined one' },
-          { 'Option': 'Linux (x86_64)', 'How to get it': 'Same release page: .AppImage, .deb and .rpm; there is no Arm64 Linux build' },
-          { 'Option': 'Terminal', 'How to get it': '`npx local-operator-ui` (needs Node.js 22.13.1 or newer)' },
+          { 'Option': 'macOS', 'How to get it': '[GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest): .dmg for Apple silicon and Intel' },
+          { 'Option': 'Windows', 'How to get it': 'Same release page: .exe for x64, Arm64 or combined' },
+          { 'Option': 'Linux (x86_64)', 'How to get it': 'Same page: .AppImage, .deb, .rpm; no Arm64 Linux build' },
+          { 'Option': 'Terminal', 'How to get it': '`npx local-operator-ui` (Node.js 22.13.1 or newer)' },
           { 'Option': 'Website', 'How to get it': '[local-operator.com](https://local-operator.com)' },
           { 'Option': 'Privacy policy', 'How to get it': '[local-operator.com/privacy-policy](https://local-operator.com/privacy-policy)' },
-          { 'Option': 'Source code', 'How to get it': 'MIT license: [local-operator](https://github.com/damianvtran/local-operator) (agent runtime) and [local-operator-ui](https://github.com/damianvtran/local-operator-ui) (desktop app)' },
+          { 'Option': 'Source code', 'How to get it': 'MIT: [agent runtime](https://github.com/damianvtran/local-operator) and [desktop app](https://github.com/damianvtran/local-operator-ui)' },
         ],
         note: 'Version read: desktop app 0.80.3, released on 22 December 2026 per its GitHub release, on top of agent runtime 0.130.9. The website\'s download page listed 0.80.2, published on the same day. Per the download page, the app updates itself from GitHub Releases.',
       },
@@ -202,10 +202,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Data Flow and Privacy',
         content: [
-          '**Per the maker\'s FAQ, hosted models receive the conversation and any file content the agent reads; only a local model server keeps both on your machine.** The docs add that there is no Local Operator cloud holding your sessions and no account to create before the first prompt; Radient\'s cloud services are separate and optional.',
-          'Web search is on by default according to the README, and can be switched off with `lop search off`; fetching web pages has its own switch. By default a command the agent runs can see your environment variables.',
+          '**Per the maker\'s FAQ, a hosted model receives the parts of the task it needs, including file content that becomes part of the conversation; with a local model server such as Ollama the conversation stays on your machine.** The docs add that there is no Local Operator cloud holding your sessions and no account to create before the first prompt; Radient\'s cloud services are separate and optional.',
+          'Per the repository\'s safety guide, web search is on by default and can be switched off with `lop search off`; fetching web pages has its own switch. By default a command the agent runs can see your environment variables.',
           'Per the download page, settings, saved keys and conversation history live in `~/.local-operator`, and files the agents create go to `~/local-operator-home`.',
-          'The privacy policy of Radient Inc., effective 24 November 2026, lists account details such as name and email when you opt into the cloud platform, user content including data processed by AI agents through its services, device, usage and log data, and website cookies. It states that no personal information was sold or shared in the preceding 12 months.',
+          'The privacy policy of Radient Inc., effective 24 November 2026, lists account details such as name and email when you opt into the cloud platform, user content including data processed by AI agents through its services, device, usage and log data, and website cookies. It states that, as defined by the CCPA/CPRA, it has not sold or shared personal information in the preceding 12 months.',
         ],
         callouts: [
           { type: 'note', text: 'These are the maker\'s declarations, not audit results. PromptQuorum has not inspected the app\'s network traffic or confirmed which data each setting stops.' },
@@ -262,7 +262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can a hosted model see my files?',
-            a: 'Yes, the parts the agent reads. Per the maker\'s FAQ, hosted models receive the conversation and any file content the agent reads to answer; a local model keeps them on the machine.',
+            a: 'Only what becomes part of the conversation. Per the maker\'s FAQ, a hosted model receives the parts of the task it needs, including file content that becomes part of the conversation; a local model server keeps the conversation on the machine.',
           },
           {
             q: 'Does it control my Mac apps?',
@@ -278,7 +278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Local Operator is a frequently released, MIT-licensed way to run code-writing agents on your own computer, with approval before file writes and commands by default and the option to use a local Ollama model. Against that, it is untested here, a hosted model receives the conversation and any file content the agent reads, the download page describes the Windows installer as unsigned, and the project ships so often that this review will age quickly. It suits Mac, Windows and Linux users who want a graphical agent for their own files and will check the version, the model setting, the web-search setting and any Mac desktop-control permission before trusting it with anything sensitive.',
+          'Local Operator is a frequently released, MIT-licensed way to run code-writing agents on your own computer, with approval before file writes and commands by default and the option to use a local Ollama model. Against that, it is untested here, a hosted model receives the parts of the task it needs, including file content that becomes part of the conversation, the download page describes the Windows installer as unsigned, and the project ships so often that this review will age quickly. It suits Mac, Windows and Linux users who want a graphical agent for their own files and will check the version, the model setting, the web-search setting and any Mac desktop-control permission before trusting it with anything sensitive.',
       },
       sources: {
         id: 'sources',
@@ -287,7 +287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local Operator website](https://local-operator.com) — home page, download page, voice page, privacy and pricing sections, read on 22 December 2026.',
           '[Local Operator documentation](https://docs.local-operator.com) — Computer use, voice and FAQ pages, read on 22 December 2026.',
           '[local-operator-ui releases](https://github.com/damianvtran/local-operator-ui/releases) — desktop app 0.80.3 and its installer files, published on 22 December 2026.',
-          '[local-operator repository](https://github.com/damianvtran/local-operator) — README, MIT license and agent runtime 0.130.9, read on 22 December 2026.',
+          '[local-operator repository](https://github.com/damianvtran/local-operator) — README, safety guide, MIT license and agent runtime 0.130.9, read on 22 December 2026.',
           '[Privacy policy](https://local-operator.com/privacy-policy) — data collection and sharing, policy dated 24 November 2026.',
         ],
       },
@@ -373,12 +373,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Ollama', 'LM Studio', 'vLLM', 'llama.cpp'],
     current_hardware_mentioned: ['Apple silicon', 'x86_64'],
     leadAnswerBlock:
-      '**Local Operator (Desktop-App 0.80.3, veröffentlicht am 22. Dezember 2026) ist eine kostenlose Desktop-App unter MIT-Lizenz, deren KI-Agenten auf Ihrem eigenen Rechner Code schreiben und ausführen.** Laut FAQ des Herstellers erhalten gehostete Modelle zudem die Unterhaltung und alle Dateiinhalte, die der Agent liest.',
+      '**Local Operator (Desktop-App 0.80.3, 22. Dezember 2026) ist eine kostenlose Desktop-App unter MIT-Lizenz, deren KI-Agenten auf Ihrem Rechner Code schreiben und ausführen.** Laut FAQ des Herstellers erhält ein gehostetes Modell die Teile der Aufgabe, die es braucht, auch Dateiinhalte, die Teil der Unterhaltung werden.',
     quickAnswerTop: {
       de: {
         question: 'Behält Local Operator meine Daten auf meinem Rechner?',
         answer:
-          'Nur mit einem lokalen Modell. Laut FAQ des Herstellers erhalten gehostete Modelle die Unterhaltung und alle Dateiinhalte, die der Agent liest, während ein lokaler Modellserver wie Ollama beides auf dem Rechner behält. Der Agent sucht außerdem standardmäßig im Web, was sich abschalten lässt.',
+          'Nur mit einem lokalen Modell. Laut FAQ des Herstellers erhält ein gehostetes Modell die Teile der Aufgabe, die es braucht, auch Dateiinhalte, die Teil der Unterhaltung werden, während ein lokaler Modellserver wie Ollama die Unterhaltung auf dem Rechner behält. Der Agent sucht außerdem standardmäßig im Web, was sich abschalten lässt.',
         bullets: [
           'Sie fragen in normaler Sprache; laut README fragen Schreibvorgänge, Shell-Befehle und geplante Aufweckungen zuerst nach und zeigen den genauen Befehl.',
           'Laut Website des Herstellers hinterlässt jeder Schritt einen Beleg in der Unterhaltung.',
@@ -441,13 +441,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [ 'Option', 'So erhalten Sie sie' ],
         rows: [
-          { 'Option': 'macOS', 'So erhalten Sie sie': '[Desktop-App auf GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest): .dmg für Apple Silicon und für Intel' },
-          { 'Option': 'Windows', 'So erhalten Sie sie': 'Gleiche Release-Seite: .exe-Installer für x64, für Arm64 oder kombiniert' },
-          { 'Option': 'Linux (x86_64)', 'So erhalten Sie sie': 'Gleiche Release-Seite: .AppImage, .deb und .rpm; es gibt keinen Arm64-Linux-Build' },
-          { 'Option': 'Terminal', 'So erhalten Sie sie': '`npx local-operator-ui` (erfordert Node.js 22.13.1 oder neuer)' },
+          { 'Option': 'macOS', 'So erhalten Sie sie': '[GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest): .dmg für Apple Silicon und Intel' },
+          { 'Option': 'Windows', 'So erhalten Sie sie': 'Gleiche Release-Seite: .exe für x64, Arm64 oder kombiniert' },
+          { 'Option': 'Linux (x86_64)', 'So erhalten Sie sie': 'Gleiche Seite: .AppImage, .deb, .rpm; kein Arm64-Build' },
+          { 'Option': 'Terminal', 'So erhalten Sie sie': '`npx local-operator-ui` (Node.js 22.13.1 oder neuer)' },
           { 'Option': 'Website', 'So erhalten Sie sie': '[local-operator.com](https://local-operator.com)' },
           { 'Option': 'Datenschutzerklärung', 'So erhalten Sie sie': '[local-operator.com/privacy-policy](https://local-operator.com/privacy-policy)' },
-          { 'Option': 'Quellcode', 'So erhalten Sie sie': 'MIT-Lizenz: [local-operator](https://github.com/damianvtran/local-operator) (Agenten-Laufzeit) und [local-operator-ui](https://github.com/damianvtran/local-operator-ui) (Desktop-App)' },
+          { 'Option': 'Quellcode', 'So erhalten Sie sie': 'MIT: [Agenten-Laufzeit](https://github.com/damianvtran/local-operator) und [Desktop-App](https://github.com/damianvtran/local-operator-ui)' },
         ],
         note: 'Gelesene Version: Desktop-App 0.80.3, laut GitHub-Release am 22. Dezember 2026 veröffentlicht, auf Basis der Agenten-Laufzeit 0.130.9. Die Download-Seite der Website nannte am selben Tag die Version 0.80.2. Laut Download-Seite aktualisiert sich die App selbst über GitHub Releases.',
       },
@@ -531,10 +531,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenfluss und Datenschutz',
         content: [
-          '**Laut FAQ des Herstellers erhalten gehostete Modelle die Unterhaltung und alle Dateiinhalte, die der Agent liest; nur ein lokaler Modellserver hält beides auf Ihrem Rechner.** Die Dokumentation ergänzt, dass keine Local-Operator-Cloud Ihre Sitzungen speichert und vor dem ersten Prompt kein Konto nötig ist; die Cloud-Dienste von Radient sind getrennt und optional.',
-          'Die Websuche ist laut README standardmäßig aktiv und lässt sich mit `lop search off` abschalten; das Abrufen von Webseiten hat einen eigenen Schalter. Standardmäßig kann ein vom Agenten ausgeführter Befehl Ihre Umgebungsvariablen sehen.',
+          '**Laut FAQ des Herstellers erhält ein gehostetes Modell die Teile der Aufgabe, die es braucht, auch Dateiinhalte, die Teil der Unterhaltung werden; mit einem lokalen Modellserver wie Ollama bleibt die Unterhaltung auf Ihrem Rechner.** Die Dokumentation ergänzt, dass keine Local-Operator-Cloud Ihre Sitzungen speichert und vor dem ersten Prompt kein Konto nötig ist; die Cloud-Dienste von Radient sind getrennt und optional.',
+          'Laut Sicherheitsleitfaden im Repository ist die Websuche standardmäßig aktiv und lässt sich mit `lop search off` abschalten; das Abrufen von Webseiten hat einen eigenen Schalter. Standardmäßig kann ein vom Agenten ausgeführter Befehl Ihre Umgebungsvariablen sehen.',
           'Laut Download-Seite liegen Einstellungen, gespeicherte Schlüssel und Unterhaltungsverlauf in `~/.local-operator`, und von den Agenten erzeugte Dateien landen in `~/local-operator-home`.',
-          'Die Datenschutzerklärung von Radient Inc., gültig seit 24. November 2026, nennt Kontodaten wie Name und E-Mail bei Nutzung der Cloud-Plattform, Nutzerinhalte einschließlich der Daten, die KI-Agenten über die Dienste verarbeiten, Geräte-, Nutzungs- und Protokolldaten sowie Website-Cookies. Sie gibt an, dass in den vorangegangenen 12 Monaten keine personenbezogenen Daten verkauft oder weitergegeben wurden.',
+          'Die Datenschutzerklärung von Radient Inc., gültig seit 24. November 2026, nennt Kontodaten wie Name und E-Mail bei Nutzung der Cloud-Plattform, Nutzerinhalte einschließlich der Daten, die KI-Agenten über die Dienste verarbeiten, Geräte-, Nutzungs- und Protokolldaten sowie Website-Cookies. Sie gibt an, in den vorangegangenen 12 Monaten keine personenbezogenen Daten im Sinne des CCPA/CPRA verkauft oder weitergegeben zu haben.',
         ],
         callouts: [
           { type: 'note', text: 'Das sind Erklärungen des Herstellers, keine Prüfergebnisse. PromptQuorum hat den Netzwerkverkehr der App nicht untersucht und nicht bestätigt, welche Daten die einzelnen Einstellungen verhindern.' },
@@ -591,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ein gehostetes Modell meine Dateien sehen?',
-            a: 'Ja, die Teile, die der Agent liest. Laut FAQ des Herstellers erhalten gehostete Modelle die Unterhaltung und alle Dateiinhalte, die der Agent zum Antworten liest; ein lokales Modell hält sie auf dem Rechner.',
+            a: 'Nur das, was Teil der Unterhaltung wird. Laut FAQ des Herstellers erhält ein gehostetes Modell die Teile der Aufgabe, die es braucht, auch Dateiinhalte, die Teil der Unterhaltung werden; ein lokaler Modellserver hält die Unterhaltung auf dem Rechner.',
           },
           {
             q: 'Steuert die App meine Mac-Programme?',
@@ -607,7 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Local Operator ist ein häufig veröffentlichter, MIT-lizenzierter Weg, codeschreibende Agenten auf dem eigenen Rechner laufen zu lassen, standardmäßig mit Freigabe vor Dateischreibvorgängen und Befehlen und mit der Option auf ein lokales Ollama-Modell. Dagegen steht: Die App ist hier ungetestet, ein gehostetes Modell erhält die Unterhaltung und alle Dateiinhalte, die der Agent liest, die Download-Seite beschreibt den Windows-Installer als unsigniert, und das Projekt veröffentlicht so oft, dass diese Rezension schnell altert. Sie passt zu Mac-, Windows- und Linux-Nutzern, die einen grafischen Agenten für eigene Dateien wollen und vor sensiblen Aufgaben Version, Modelleinstellung, Websuche-Einstellung und eine etwaige Mac-Desktopberechtigung prüfen.',
+          'Local Operator ist ein häufig veröffentlichter, MIT-lizenzierter Weg, codeschreibende Agenten auf dem eigenen Rechner laufen zu lassen, standardmäßig mit Freigabe vor Dateischreibvorgängen und Befehlen und mit der Option auf ein lokales Ollama-Modell. Dagegen steht: Die App ist hier ungetestet, ein gehostetes Modell erhält die Teile der Aufgabe, die es braucht, auch Dateiinhalte, die Teil der Unterhaltung werden, die Download-Seite beschreibt den Windows-Installer als unsigniert, und das Projekt veröffentlicht so oft, dass diese Rezension schnell altert. Sie passt zu Mac-, Windows- und Linux-Nutzern, die einen grafischen Agenten für eigene Dateien wollen und vor sensiblen Aufgaben Version, Modelleinstellung, Websuche-Einstellung und eine etwaige Mac-Desktopberechtigung prüfen.',
       },
       sources: {
         id: 'sources',
@@ -616,7 +616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Website von Local Operator](https://local-operator.com) — Startseite, Download-Seite, Sprachseite, Datenschutz- und Preisbereiche, gelesen am 22. Dezember 2026.',
           '[Dokumentation von Local Operator](https://docs.local-operator.com) — Seiten zu Computer-Steuerung, Sprache und FAQ, gelesen am 22. Dezember 2026.',
           '[Releases von local-operator-ui](https://github.com/damianvtran/local-operator-ui/releases) — Desktop-App 0.80.3 und ihre Installationsdateien, veröffentlicht am 22. Dezember 2026.',
-          '[Repository local-operator](https://github.com/damianvtran/local-operator) — README, MIT-Lizenz und Agenten-Laufzeit 0.130.9, gelesen am 22. Dezember 2026.',
+          '[Repository local-operator](https://github.com/damianvtran/local-operator) — README, Sicherheitsleitfaden, MIT-Lizenz und Agenten-Laufzeit 0.130.9, gelesen am 22. Dezember 2026.',
           '[Datenschutzerklärung](https://local-operator.com/privacy-policy) — Datenerhebung und Weitergabe, Erklärung vom 24. November 2026.',
         ],
       },
@@ -670,12 +670,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Ollama', 'LM Studio', 'vLLM', 'llama.cpp'],
     current_hardware_mentioned: ['Apple silicon', 'x86_64'],
     leadAnswerBlock:
-      '**Local Operator (versión 0.80.3, del 22 de diciembre de 2026) es una app de escritorio gratuita con licencia MIT cuyos agentes de IA escriben y ejecutan código en tu ordenador.** Según el FAQ del fabricante, los modelos alojados reciben la conversación y los archivos que lee el agente.',
+      '**Local Operator (0.80.3) es una app de escritorio gratuita con licencia MIT cuyos agentes de IA escriben y ejecutan código en tu ordenador.** Según el FAQ del fabricante, un modelo alojado recibe lo que necesita de la tarea, incluido el contenido de archivos que entra en la conversación.',
     quickAnswerTop: {
       es: {
         question: '¿Local Operator mantiene mis datos en mi ordenador?',
         answer:
-          'Solo con un modelo local. Según las preguntas frecuentes del fabricante, los modelos alojados reciben la conversación y el contenido de los archivos que lee el agente, mientras que un servidor de modelos local como Ollama mantiene ambos en el equipo. El agente también busca en la web de forma predeterminada, algo que se puede desactivar.',
+          'Solo con un modelo local. Según las preguntas frecuentes del fabricante, un modelo alojado recibe las partes de la tarea que necesita, incluido el contenido de archivos que pasa a formar parte de la conversación, mientras que un servidor de modelos local como Ollama mantiene la conversación en el equipo. El agente también busca en la web de forma predeterminada, algo que se puede desactivar.',
         bullets: [
           'Pides en lenguaje normal; según el README, las escrituras, los comandos de shell y los despertares programados preguntan antes y muestran el comando exacto.',
           'Según el sitio del fabricante, cada paso deja un recibo en la conversación.',
@@ -738,13 +738,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [ 'Opción', 'Cómo conseguirlo' ],
         rows: [
-          { 'Opción': 'macOS', 'Cómo conseguirlo': '[App de escritorio en GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest): .dmg para Apple silicon y para Intel' },
-          { 'Opción': 'Windows', 'Cómo conseguirlo': 'Misma página de versiones: instalador .exe para x64, para Arm64 o combinado' },
-          { 'Opción': 'Linux (x86_64)', 'Cómo conseguirlo': 'Misma página de versiones: .AppImage, .deb y .rpm; no hay compilación de Linux para Arm64' },
-          { 'Opción': 'Terminal', 'Cómo conseguirlo': '`npx local-operator-ui` (requiere Node.js 22.13.1 o posterior)' },
+          { 'Opción': 'macOS', 'Cómo conseguirlo': '[GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest): .dmg para Apple silicon e Intel' },
+          { 'Opción': 'Windows', 'Cómo conseguirlo': 'Misma página: .exe para x64, Arm64 o combinado' },
+          { 'Opción': 'Linux (x86_64)', 'Cómo conseguirlo': 'Misma página: .AppImage, .deb, .rpm; sin build Arm64' },
+          { 'Opción': 'Terminal', 'Cómo conseguirlo': '`npx local-operator-ui` (Node.js 22.13.1 o posterior)' },
           { 'Opción': 'Sitio web', 'Cómo conseguirlo': '[local-operator.com](https://local-operator.com)' },
           { 'Opción': 'Política de privacidad', 'Cómo conseguirlo': '[local-operator.com/privacy-policy](https://local-operator.com/privacy-policy)' },
-          { 'Opción': 'Código fuente', 'Cómo conseguirlo': 'Licencia MIT: [local-operator](https://github.com/damianvtran/local-operator) (motor de agentes) y [local-operator-ui](https://github.com/damianvtran/local-operator-ui) (app de escritorio)' },
+          { 'Opción': 'Código fuente', 'Cómo conseguirlo': 'MIT: [motor de agentes](https://github.com/damianvtran/local-operator) y [app de escritorio](https://github.com/damianvtran/local-operator-ui)' },
         ],
         note: 'Versión leída: app de escritorio 0.80.3, publicada el 22 de diciembre de 2026 según su versión de GitHub, sobre el motor de agentes 0.130.9. La página de descarga del sitio indicaba la 0.80.2 ese mismo día. Según la página de descarga, la app se actualiza sola desde GitHub Releases.',
       },
@@ -828,10 +828,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flujo de datos y privacidad',
         content: [
-          '**Según las preguntas frecuentes del fabricante, los modelos alojados reciben la conversación y el contenido de los archivos que lee el agente; solo un servidor de modelos local mantiene ambos en tu equipo.** La documentación añade que no hay una nube de Local Operator que guarde tus sesiones ni una cuenta que crear antes del primer prompt; los servicios en la nube de Radient son aparte y opcionales.',
-          'La búsqueda web está activada de forma predeterminada según el README y se puede desactivar con `lop search off`; la descarga de páginas web tiene su propio interruptor. De forma predeterminada, un comando que ejecuta el agente puede ver tus variables de entorno.',
+          '**Según las preguntas frecuentes del fabricante, un modelo alojado recibe las partes de la tarea que necesita, incluido el contenido de archivos que pasa a formar parte de la conversación; con un servidor de modelos local como Ollama la conversación se queda en tu equipo.** La documentación añade que no hay una nube de Local Operator que guarde tus sesiones ni una cuenta que crear antes del primer prompt; los servicios en la nube de Radient son aparte y opcionales.',
+          'Según la guía de seguridad del repositorio, la búsqueda web está activada de forma predeterminada y se puede desactivar con `lop search off`; la descarga de páginas web tiene su propio interruptor. De forma predeterminada, un comando que ejecuta el agente puede ver tus variables de entorno.',
           'Según la página de descarga, los ajustes, las claves guardadas y el historial de conversaciones se guardan en `~/.local-operator`, y los archivos que crean los agentes van a `~/local-operator-home`.',
-          'La política de privacidad de Radient Inc., en vigor desde el 24 de noviembre de 2026, enumera datos de cuenta como nombre y correo al optar por la plataforma en la nube, contenido del usuario incluidos los datos que procesan los agentes de IA a través de sus servicios, datos de dispositivo, uso y registros, y cookies del sitio web. Indica que no se vendió ni compartió información personal en los 12 meses anteriores.',
+          'La política de privacidad de Radient Inc., en vigor desde el 24 de noviembre de 2026, enumera datos de cuenta como nombre y correo al optar por la plataforma en la nube, contenido del usuario incluidos los datos que procesan los agentes de IA a través de sus servicios, datos de dispositivo, uso y registros, y cookies del sitio web. Indica que, según la definición de la CCPA/CPRA, no ha vendido ni compartido información personal en los 12 meses anteriores.',
         ],
         callouts: [
           { type: 'note', text: 'Son declaraciones del fabricante, no resultados de una auditoría. PromptQuorum no inspeccionó el tráfico de red de la app ni confirmó qué datos impide cada ajuste.' },
@@ -888,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puede un modelo alojado ver mis archivos?',
-            a: 'Sí, las partes que lee el agente. Según las preguntas frecuentes del fabricante, los modelos alojados reciben la conversación y el contenido de los archivos que el agente lee para responder; un modelo local los mantiene en el equipo.',
+            a: 'Solo lo que pasa a formar parte de la conversación. Según las preguntas frecuentes del fabricante, un modelo alojado recibe las partes de la tarea que necesita, incluido el contenido de archivos que pasa a formar parte de la conversación; un servidor de modelos local mantiene la conversación en el equipo.',
           },
           {
             q: '¿Controla las apps de mi Mac?',
@@ -904,7 +904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Local Operator es una forma, con versiones frecuentes y licencia MIT, de ejecutar agentes que escriben código en tu propio ordenador, con aprobación antes de escribir archivos y ejecutar comandos de forma predeterminada y la opción de usar un modelo local de Ollama. En contra, no se ha probado aquí, un modelo alojado recibe la conversación y el contenido de los archivos que lee el agente, la página de descarga describe el instalador de Windows como sin firmar y el proyecto publica tan a menudo que esta reseña envejecerá rápido. Sirve a usuarios de Mac, Windows y Linux que quieren un agente gráfico para sus propios archivos y que revisarán la versión, el ajuste del modelo, el de la búsqueda web y cualquier permiso de control del escritorio del Mac antes de confiarle algo sensible.',
+          'Local Operator es una forma, con versiones frecuentes y licencia MIT, de ejecutar agentes que escriben código en tu propio ordenador, con aprobación antes de escribir archivos y ejecutar comandos de forma predeterminada y la opción de usar un modelo local de Ollama. En contra, no se ha probado aquí, un modelo alojado recibe las partes de la tarea que necesita, incluido el contenido de archivos que pasa a formar parte de la conversación, la página de descarga describe el instalador de Windows como sin firmar y el proyecto publica tan a menudo que esta reseña envejecerá rápido. Sirve a usuarios de Mac, Windows y Linux que quieren un agente gráfico para sus propios archivos y que revisarán la versión, el ajuste del modelo, el de la búsqueda web y cualquier permiso de control del escritorio del Mac antes de confiarle algo sensible.',
       },
       sources: {
         id: 'sources',
@@ -913,7 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Sitio web de Local Operator](https://local-operator.com) — página de inicio, página de descarga, página de voz, secciones de privacidad y precios, leídos el 22 de diciembre de 2026.',
           '[Documentación de Local Operator](https://docs.local-operator.com) — páginas de control del ordenador, voz y preguntas frecuentes, leídas el 22 de diciembre de 2026.',
           '[Versiones de local-operator-ui](https://github.com/damianvtran/local-operator-ui/releases) — app de escritorio 0.80.3 y sus archivos de instalación, publicada el 22 de diciembre de 2026.',
-          '[Repositorio local-operator](https://github.com/damianvtran/local-operator) — README, licencia MIT y motor de agentes 0.130.9, leídos el 22 de diciembre de 2026.',
+          '[Repositorio local-operator](https://github.com/damianvtran/local-operator) — README, guía de seguridad, licencia MIT y motor de agentes 0.130.9, leídos el 22 de diciembre de 2026.',
           '[Política de privacidad](https://local-operator.com/privacy-policy) — recogida y uso compartido de datos, política con fecha del 24 de noviembre de 2026.',
         ],
       },
@@ -941,22 +941,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/local-operator-review-hero-fr.webp',
-    title: 'Test de Local Operator : agent IA de bureau gratuit',
-    seoTitle: 'Test de Local Operator : appli d’agents IA gratuite',
+    title: 'Avis sur Local Operator : agent IA de bureau gratuit',
+    seoTitle: 'Avis sur Local Operator : appli d’agents IA gratuite',
     intro:
-      'Local Operator est une appli de bureau gratuite sous licence MIT, éditée par [Radient Inc.](https://radienthq.com), dans laquelle des agents IA, seuls ou en équipe, planifient une tâche puis écrivent et exécutent du code sur votre propre Mac, PC Windows ou Linux. Le modèle peut être un modèle Ollama local, vos propres clés d’API ou le Radient Pass hébergé de l’éditeur. Ce test s’appuie sur le site et la documentation de l’éditeur, ses deux dépôts GitHub et sa politique de confidentialité, lus le 22 décembre 2026 ; PromptQuorum n’a pas testé l’appli en pratique.',
+      'Local Operator est une appli de bureau gratuite sous licence MIT, éditée par [Radient Inc.](https://radienthq.com), dans laquelle des agents IA, seuls ou en équipe, planifient une tâche puis écrivent et exécutent du code sur votre propre Mac, PC Windows ou Linux. Le modèle peut être un modèle Ollama local, vos propres clés d’API ou le Radient Pass hébergé de l’éditeur. Cet avis s’appuie sur le site et la documentation de l’éditeur, ses deux dépôts GitHub et sa politique de confidentialité, lus le 22 décembre 2026 ; PromptQuorum n’a pas testé l’appli en pratique.',
     metaDescription:
-      'Test de Local Operator : agent IA gratuit (MIT) pour Mac, Windows et Linux. Ollama local ou modèles hébergés, confidentialité, version ; non testé.',
+      'Avis sur Local Operator : agent IA gratuit (MIT) pour Mac, Windows et Linux. Ollama local ou modèles hébergés, confidentialité, version ; non testé.',
     twitterDescription:
-      'Test de Local Operator : un agent de bureau gratuit et open source qui exécute du code sur votre ordinateur avec un modèle local ou hébergé. Ce que les sources confirment ou non.',
+      'Avis sur Local Operator : un agent de bureau gratuit et open source qui exécute du code sur votre ordinateur avec un modèle local ou hébergé. Ce que les sources confirment ou non.',
     audience:
       'Utilisateurs de Mac, Windows et Linux qui veulent un agent IA soumis à validation pour leurs propres fichiers et doivent savoir ce qui reste sur l’ordinateur, ce que voit le fournisseur du modèle et ce que les sources laissent ouvert.',
     readTime: '7 min de lecture',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
-    primaryTerm: 'test Local Operator',
+    primaryTerm: 'avis Local Operator',
     targetKeywords: [
-      'test local operator',
+      'avis local operator',
       'local operator agent ia',
       'local operator ollama',
       'agent ia de bureau open source',
@@ -967,12 +967,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Ollama', 'LM Studio', 'vLLM', 'llama.cpp'],
     current_hardware_mentioned: ['Apple silicon', 'x86_64'],
     leadAnswerBlock:
-      '**Local Operator (version 0.80.3, publiée le 22 décembre 2026) est une appli de bureau gratuite sous licence MIT dont les agents IA écrivent et exécutent du code sur votre ordinateur.** D’après la FAQ de l’éditeur, les modèles hébergés reçoivent aussi la conversation et les fichiers que l’agent lit.',
+      '**Local Operator (0.80.3) est une appli de bureau gratuite sous licence MIT dont les agents IA écrivent et exécutent du code sur votre ordinateur.** D’après la FAQ de l’éditeur, un modèle hébergé reçoit ce dont il a besoin, y compris les contenus de fichiers intégrés à la conversation.',
     quickAnswerTop: {
       fr: {
         question: 'Local Operator garde-t-il mes données sur mon ordinateur ?',
         answer:
-          'Seulement avec un modèle local. D’après la FAQ de l’éditeur, les modèles hébergés reçoivent la conversation et le contenu des fichiers que l’agent lit, tandis qu’un serveur de modèles local comme Ollama garde les deux sur la machine. L’agent effectue aussi des recherches web par défaut, ce qui se désactive.',
+          'Seulement avec un modèle local. D’après la FAQ de l’éditeur, un modèle hébergé reçoit les parties de la tâche dont il a besoin, y compris le contenu de fichiers qui fait partie de la conversation, tandis qu’un serveur de modèles local comme Ollama garde la conversation sur la machine. L’agent effectue aussi des recherches web par défaut, ce qui se désactive.',
         bullets: [
           'Vous demandez en langage courant ; d’après le README, les écritures, les commandes shell et les réveils planifiés demandent d’abord et montrent la commande exacte.',
           'D’après le site de l’éditeur, chaque étape laisse un reçu dans la conversation.',
@@ -1016,7 +1016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Éditeur : Radient Inc., les deux dépôts étant publiés sous licence MIT.',
         ],
         callouts: [
-          { type: 'note', text: 'Ce test s’appuie sur le site et la documentation de l’éditeur, ses dépôts GitHub et sa politique de confidentialité, lus le 22 décembre 2026. PromptQuorum n’a ni installé ni exécuté l’appli : la qualité des résultats et la vitesse ne sont donc pas évaluées.' },
+          { type: 'note', text: 'Cet avis s’appuie sur le site et la documentation de l’éditeur, ses dépôts GitHub et sa politique de confidentialité, lus le 22 décembre 2026. PromptQuorum n’a ni installé ni exécuté l’appli : la qualité des résultats et la vitesse ne sont donc pas évaluées.' },
         ],
       },
       overview: {
@@ -1035,13 +1035,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [ 'Option', 'Comment l’obtenir' ],
         rows: [
-          { 'Option': 'macOS', 'Comment l’obtenir': '[Appli de bureau sur GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest) : .dmg pour Apple silicon et pour Intel' },
-          { 'Option': 'Windows', 'Comment l’obtenir': 'Même page de versions : installateur .exe pour x64, pour Arm64 ou combiné' },
-          { 'Option': 'Linux (x86_64)', 'Comment l’obtenir': 'Même page de versions : .AppImage, .deb et .rpm ; il n’existe pas de build Linux Arm64' },
-          { 'Option': 'Terminal', 'Comment l’obtenir': '`npx local-operator-ui` (nécessite Node.js 22.13.1 ou plus récent)' },
+          { 'Option': 'macOS', 'Comment l’obtenir': '[GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest) : .dmg pour Apple silicon et Intel' },
+          { 'Option': 'Windows', 'Comment l’obtenir': 'Même page : .exe pour x64, Arm64 ou combiné' },
+          { 'Option': 'Linux (x86_64)', 'Comment l’obtenir': 'Même page : .AppImage, .deb, .rpm ; pas de build Arm64' },
+          { 'Option': 'Terminal', 'Comment l’obtenir': '`npx local-operator-ui` (Node.js 22.13.1 ou plus récent)' },
           { 'Option': 'Site web', 'Comment l’obtenir': '[local-operator.com](https://local-operator.com)' },
           { 'Option': 'Politique de confidentialité', 'Comment l’obtenir': '[local-operator.com/privacy-policy](https://local-operator.com/privacy-policy)' },
-          { 'Option': 'Code source', 'Comment l’obtenir': 'Licence MIT : [local-operator](https://github.com/damianvtran/local-operator) (moteur d’agents) et [local-operator-ui](https://github.com/damianvtran/local-operator-ui) (appli de bureau)' },
+          { 'Option': 'Code source', 'Comment l’obtenir': 'MIT : [moteur d’agents](https://github.com/damianvtran/local-operator) et [appli de bureau](https://github.com/damianvtran/local-operator-ui)' },
         ],
         note: 'Version lue : appli de bureau 0.80.3, publiée le 22 décembre 2026 d’après sa version GitHub, sur le moteur d’agents 0.130.9. La page de téléchargement du site indiquait la version 0.80.2 le même jour. D’après cette page, l’appli se met à jour seule depuis GitHub Releases.',
       },
@@ -1103,7 +1103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Autres accès.** Les serveurs MCP sont pris en charge. Outre l’appli de bureau, le README cite l’appli de terminal `lop`, les exécutions sans interface avec `lop exec`, un serveur d’API local avec `lop serve` et une extension Chrome.',
           '**Accès depuis le téléphone.** `lop mobile` démarre un relais web pour votre téléphone, joignable via Cloudflare Tunnel ou Tailscale ; le README décrit des applis natives iOS et Android comme en développement, et elles ne sont dans aucune boutique.',
         ],
-        note: 'Le relais téléphone, l’extension Chrome et le maillage exigent une configuration supplémentaire que ce test n’a pas examinée.',
+        note: 'Le relais téléphone, l’extension Chrome et le maillage exigent une configuration supplémentaire que cet avis n’a pas examinée.',
       },
       computerUse: {
         id: 'computer-use',
@@ -1125,10 +1125,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flux de données et confidentialité',
         content: [
-          '**D’après la FAQ de l’éditeur, les modèles hébergés reçoivent la conversation et le contenu des fichiers que l’agent lit ; seul un serveur de modèles local garde les deux sur votre machine.** La documentation ajoute qu’aucun cloud Local Operator ne conserve vos sessions et qu’aucun compte n’est à créer avant la première requête ; les services cloud de Radient sont distincts et facultatifs.',
-          'La recherche web est active par défaut d’après le README et se désactive avec `lop search off` ; la récupération de pages web a son propre interrupteur. Par défaut, une commande exécutée par l’agent peut voir vos variables d’environnement.',
+          '**D’après la FAQ de l’éditeur, un modèle hébergé reçoit les parties de la tâche dont il a besoin, y compris le contenu de fichiers qui fait partie de la conversation ; avec un serveur de modèles local comme Ollama, la conversation reste sur votre machine.** La documentation ajoute qu’aucun cloud Local Operator ne conserve vos sessions et qu’aucun compte n’est à créer avant la première requête ; les services cloud de Radient sont distincts et facultatifs.',
+          'D’après le guide de sécurité du dépôt, la recherche web est active par défaut et se désactive avec `lop search off` ; la récupération de pages web a son propre interrupteur. Par défaut, une commande exécutée par l’agent peut voir vos variables d’environnement.',
           'D’après la page de téléchargement, les réglages, les clés enregistrées et l’historique des conversations se trouvent dans `~/.local-operator`, et les fichiers créés par les agents vont dans `~/local-operator-home`.',
-          'La politique de confidentialité de Radient Inc., en vigueur depuis le 24 novembre 2026, cite des données de compte comme le nom et l’e-mail en cas d’adhésion à la plateforme cloud, le contenu des utilisateurs dont les données traitées par des agents IA via ses services, des données d’appareil, d’usage et de journaux, ainsi que des cookies du site. Elle indique qu’aucune information personnelle n’a été vendue ni partagée au cours des 12 mois précédents.',
+          'La politique de confidentialité de Radient Inc., en vigueur depuis le 24 novembre 2026, cite des données de compte comme le nom et l’e-mail en cas d’adhésion à la plateforme cloud, le contenu des utilisateurs dont les données traitées par des agents IA via ses services, des données d’appareil, d’usage et de journaux, ainsi que des cookies du site. Elle indique que, au sens de la CCPA/CPRA, elle n’a ni vendu ni partagé d’informations personnelles au cours des 12 mois précédents.',
         ],
         callouts: [
           { type: 'note', text: 'Ce sont des déclarations de l’éditeur, pas des résultats d’audit. PromptQuorum n’a pas inspecté le trafic réseau de l’appli ni confirmé quelles données chaque réglage empêche.' },
@@ -1152,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Les garde-fous.** D’après le site, un garde-fou intégré contrôle les commandes de suppression et refuse celle visant votre dossier personnel ou la configuration de l’appli ; la fiabilité de ce garde-fou et des demandes de confirmation n’a pas été testée.',
           '**Signature du code.** La page de téléchargement indique que l’installateur Windows n’est pas encore signé avec un certificat reconnu par Windows, alors que le README de l’appli de bureau décrit les builds Windows et macOS comme signés. Les deux sources divergent et aucun installateur n’a été vérifié.',
           '**Où vont les données.** La documentation indique qu’aucun cloud Local Operator ne conserve vos sessions, tandis que la politique de confidentialité cite des données que Radient peut collecter pour ses services facultatifs ; le trafic réseau n’a pas été inspecté, la frontière entre les deux relève donc de la description de l’éditeur.',
-          '**Dérive des versions.** L’appli de bureau et le moteur d’agents ont tous deux publié des versions le 22 décembre 2026 : les fonctions peuvent changer entre votre téléchargement et ce test.',
+          '**Dérive des versions.** L’appli de bureau et le moteur d’agents ont tous deux publié des versions le 22 décembre 2026 : les fonctions peuvent changer entre votre téléchargement et cet avis.',
         ],
       },
       vsAlternatives: {
@@ -1165,7 +1165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Application': '[Agent Zero](/fr/power-local-llm/agent-zero-review)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': 'Agent auto-hébergé exécuté dans Docker avec une interface web plutôt qu’un installateur natif' },
           { 'Application': '[Nanobot](/fr/power-local-llm/nanobot-review)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': 'Agent personnel auto-hébergé avec mémoire persistante, outils MCP et intégrations d’applis de messagerie, utilisé via le web ou la ligne de commande' },
         ],
-        note: 'Ce sont les tests PromptQuorum du même segment ; vérifiez le prix, la licence et les plateformes actuels sur le site de chaque appli.',
+        note: 'Ce sont les avis PromptQuorum du même segment ; vérifiez le prix, la licence et les plateformes actuels sur le site de chaque appli.',
       },
       faq: {
         id: 'faq',
@@ -1185,7 +1185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Un modèle hébergé peut-il voir mes fichiers ?',
-            a: 'Oui, les parties que l’agent lit. D’après la FAQ de l’éditeur, les modèles hébergés reçoivent la conversation et le contenu des fichiers que l’agent lit pour répondre ; un modèle local les garde sur la machine.',
+            a: 'Seulement ce qui fait partie de la conversation. D’après la FAQ de l’éditeur, un modèle hébergé reçoit les parties de la tâche dont il a besoin, y compris le contenu de fichiers qui fait partie de la conversation ; un serveur de modèles local garde la conversation sur la machine.',
           },
           {
             q: 'Pilote-t-il les applis de mon Mac ?',
@@ -1201,7 +1201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Local Operator est une façon, avec des versions fréquentes et une licence MIT, de faire tourner des agents qui écrivent du code sur votre propre ordinateur, avec une validation avant toute écriture de fichier ou commande par défaut et la possibilité d’utiliser un modèle Ollama local. En contrepartie, il n’a pas été testé ici, un modèle hébergé reçoit la conversation et le contenu des fichiers que l’agent lit, la page de téléchargement décrit l’installateur Windows comme non signé, et le projet publie si souvent que ce test vieillira vite. Il convient aux utilisateurs de Mac, Windows et Linux qui veulent un agent graphique pour leurs propres fichiers et qui vérifieront la version, le réglage du modèle, celui de la recherche web et toute autorisation de contrôle du bureau Mac avant de lui confier des données sensibles.',
+          'Local Operator est une façon, avec des versions fréquentes et une licence MIT, de faire tourner des agents qui écrivent du code sur votre propre ordinateur, avec une validation avant toute écriture de fichier ou commande par défaut et la possibilité d’utiliser un modèle Ollama local. En contrepartie, il n’a pas été testé ici, un modèle hébergé reçoit les parties de la tâche dont il a besoin, y compris le contenu de fichiers qui fait partie de la conversation, la page de téléchargement décrit l’installateur Windows comme non signé, et le projet publie si souvent que cet avis vieillira vite. Il convient aux utilisateurs de Mac, Windows et Linux qui veulent un agent graphique pour leurs propres fichiers et qui vérifieront la version, le réglage du modèle, celui de la recherche web et toute autorisation de contrôle du bureau Mac avant de lui confier des données sensibles.',
       },
       sources: {
         id: 'sources',
@@ -1210,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Site de Local Operator](https://local-operator.com) — page d’accueil, page de téléchargement, page voix, sections confidentialité et tarifs, lus le 22 décembre 2026.',
           '[Documentation de Local Operator](https://docs.local-operator.com) — pages sur le contrôle de l’ordinateur, la voix et la FAQ, lues le 22 décembre 2026.',
           '[Versions de local-operator-ui](https://github.com/damianvtran/local-operator-ui/releases) — appli de bureau 0.80.3 et ses fichiers d’installation, publiée le 22 décembre 2026.',
-          '[Dépôt local-operator](https://github.com/damianvtran/local-operator) — README, licence MIT et moteur d’agents 0.130.9, lus le 22 décembre 2026.',
+          '[Dépôt local-operator](https://github.com/damianvtran/local-operator) — README, guide de sécurité, licence MIT et moteur d’agents 0.130.9, lus le 22 décembre 2026.',
           '[Politique de confidentialité](https://local-operator.com/privacy-policy) — collecte et partage des données, politique datée du 24 novembre 2026.',
         ],
       },
@@ -1218,13 +1218,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Test d’Open Interpreter](/fr/power-local-llm/open-interpreter-review) — un agent de code en terminal pour modèles ouverts, réécrit en Rust.',
-          '[Test de Goose](/fr/power-local-llm/goose-review) — un agent local-first avec appli de bureau, CLI et API.',
-          '[Test d’OpenClaw](/fr/power-local-llm/openclaw-review) — une passerelle d’agents qui vous joint via des applis de messagerie.',
-          '[Test de Hermes Agent](/fr/power-local-llm/hermes-agent-review) — un agent auto-hébergeable avec mémoire persistante et compétences qu’il écrit lui-même.',
-          '[Test d’OpenHands](/fr/power-local-llm/openhands-review) — une plateforme auto-hébergée d’agents de programmation autonomes.',
-          '[Test d’Agent Zero](/fr/power-local-llm/agent-zero-review) — un agent auto-hébergé qui s’exécute dans Docker.',
-          '[Test de Nanobot](/fr/power-local-llm/nanobot-review) — un agent personnel auto-hébergé avec mémoire persistante.',
+          '[Avis sur Open Interpreter](/fr/power-local-llm/open-interpreter-review) — un agent de code en terminal pour modèles ouverts, réécrit en Rust.',
+          '[Avis sur Goose](/fr/power-local-llm/goose-review) — un agent local-first avec appli de bureau, CLI et API.',
+          '[Avis sur OpenClaw](/fr/power-local-llm/openclaw-review) — une passerelle d’agents qui vous joint via des applis de messagerie.',
+          '[Avis sur Hermes Agent](/fr/power-local-llm/hermes-agent-review) — un agent auto-hébergeable avec mémoire persistante et compétences qu’il écrit lui-même.',
+          '[Avis sur OpenHands](/fr/power-local-llm/openhands-review) — une plateforme auto-hébergée d’agents de programmation autonomes.',
+          '[Avis sur Agent Zero](/fr/power-local-llm/agent-zero-review) — un agent auto-hébergé qui s’exécute dans Docker.',
+          '[Avis sur Nanobot](/fr/power-local-llm/nanobot-review) — un agent personnel auto-hébergé avec mémoire persistante.',
           '[Répertoire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
         ],
       },
@@ -1264,12 +1264,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Ollama', 'LM Studio', 'vLLM', 'llama.cpp'],
     current_hardware_mentioned: ['Apple silicon', 'x86_64'],
     leadAnswerBlock:
-      '**Local Operator（デスクトップアプリ0.80.3、2026年12月22日リリース）は、AIエージェントが自分のPC上でコードを書いて実行する、MITライセンスの無料デスクトップアプリです。** 開発元のFAQによると、ホスト型モデルは会話に加えて、エージェントが読み取ったファイルの内容も受け取ります。',
+      '**Local Operator（デスクトップアプリ0.80.3、2026年12月22日）は、AIエージェントが自分のPC上でコードを書いて実行する、MITライセンスの無料デスクトップアプリです。** 開発元のFAQによると、ホスト型モデルは、会話の一部となったファイルの内容を含め、作業に必要な部分を受け取ります。',
     quickAnswerTop: {
       ja: {
         question: 'Local Operatorはデータを自分のPCに留めますか？',
         answer:
-          'ローカルモデルを使う場合のみです。開発元のFAQによると、ホスト型モデルは会話とエージェントが読み取ったファイルの内容を受け取り、Ollamaなどのローカルモデルサーバーなら両方がPC内に留まります。エージェントは既定でウェブ検索も行いますが、オフにできます。',
+          'ローカルモデルを使う場合のみです。開発元のFAQによると、ホスト型モデルは、会話の一部となったファイルの内容を含め、作業に必要な部分を受け取り、Ollamaなどのローカルモデルサーバーなら会話はPC内に留まります。エージェントは既定でウェブ検索も行いますが、オフにできます。',
         bullets: [
           '普通の言葉で依頼すると、READMEによれば、書き込み、シェルコマンド、スケジュールされた起動は事前に確認を求め、正確なコマンドを示します。',
           '開発元のサイトによると、各ステップは会話にレシートとして残ります。',
@@ -1332,13 +1332,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [ '項目', '入手方法' ],
         rows: [
-          { '項目': 'macOS', '入手方法': '[GitHub Releasesのデスクトップアプリ](https://github.com/damianvtran/local-operator-ui/releases/latest)：Apple silicon用とIntel用の.dmg' },
-          { '項目': 'Windows', '入手方法': '同じリリースページ：x64用、Arm64用、または統合版の.exeインストーラー' },
-          { '項目': 'Linux（x86_64）', '入手方法': '同じリリースページ：.AppImage、.deb、.rpm。Arm64向けLinuxビルドはありません' },
-          { '項目': 'ターミナル', '入手方法': '`npx local-operator-ui`（Node.js 22.13.1以降が必要）' },
+          { '項目': 'macOS', '入手方法': '[GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest)：Apple silicon・Intel用の.dmg' },
+          { '項目': 'Windows', '入手方法': '同じページ：x64、Arm64、統合版の.exe' },
+          { '項目': 'Linux（x86_64）', '入手方法': '同じページ：.AppImage、.deb、.rpm（Arm64版なし）' },
+          { '項目': 'ターミナル', '入手方法': '`npx local-operator-ui`（Node.js 22.13.1以降）' },
           { '項目': 'ウェブサイト', '入手方法': '[local-operator.com](https://local-operator.com)' },
           { '項目': 'プライバシーポリシー', '入手方法': '[local-operator.com/privacy-policy](https://local-operator.com/privacy-policy)' },
-          { '項目': 'ソースコード', '入手方法': 'MITライセンス：[local-operator](https://github.com/damianvtran/local-operator)（エージェント実行基盤）と[local-operator-ui](https://github.com/damianvtran/local-operator-ui)（デスクトップアプリ）' },
+          { '項目': 'ソースコード', '入手方法': 'MIT：[実行基盤](https://github.com/damianvtran/local-operator)と[デスクトップアプリ](https://github.com/damianvtran/local-operator-ui)' },
         ],
         note: '読み取った版：デスクトップアプリ0.80.3（GitHubのリリースによると2026年12月22日公開）、エージェント実行基盤は0.130.9です。サイトのダウンロードページには同日付で0.80.2が掲載されていました。ダウンロードページによると、アプリはGitHub Releasesから自動更新されます。',
       },
@@ -1422,10 +1422,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'データの流れとプライバシー',
         content: [
-          '**開発元のFAQによると、ホスト型モデルは会話とエージェントが読み取ったファイルの内容を受け取り、両方を自分のマシンに留められるのはローカルのモデルサーバーだけです。** ドキュメントは、セッションを保管するLocal Operatorのクラウドはなく、最初のプロンプトの前にアカウントを作る必要もないと補足しています。Radientのクラウドサービスは別で、任意です。',
-          'READMEによると、ウェブ検索は既定でオンで、`lop search off`でオフにできます。ウェブページの取得には別のスイッチがあります。既定では、エージェントが実行するコマンドは環境変数を参照できます。',
+          '**開発元のFAQによると、ホスト型モデルは、会話の一部となったファイルの内容を含め、作業に必要な部分を受け取ります。Ollamaなどのローカルのモデルサーバーなら、会話は自分のマシンに留まります。** ドキュメントは、セッションを保管するLocal Operatorのクラウドはなく、最初のプロンプトの前にアカウントを作る必要もないと補足しています。Radientのクラウドサービスは別で、任意です。',
+          'リポジトリのセーフティガイドによると、ウェブ検索は既定でオンで、`lop search off`でオフにできます。ウェブページの取得には別のスイッチがあります。既定では、エージェントが実行するコマンドは環境変数を参照できます。',
           'ダウンロードページによると、設定、保存されたキー、会話履歴は`~/.local-operator`にあり、エージェントが作成したファイルは`~/local-operator-home`に置かれます。',
-          'Radient Inc.のプライバシーポリシー（2026年11月24日施行）は、クラウドプラットフォームを選んだ場合の氏名やメールアドレスなどのアカウント情報、サービスを通じてAIエージェントが処理するデータを含むユーザーコンテンツ、デバイス・利用・ログのデータ、ウェブサイトのCookieを挙げています。直近12か月に個人情報を販売・共有していないとも記しています。',
+          'Radient Inc.のプライバシーポリシー（2026年11月24日施行）は、クラウドプラットフォームを選んだ場合の氏名やメールアドレスなどのアカウント情報、サービスを通じてAIエージェントが処理するデータを含むユーザーコンテンツ、デバイス・利用・ログのデータ、ウェブサイトのCookieを挙げています。直近12か月に、CCPA/CPRAで定義される個人情報の販売・共有は行っていないとも記しています。',
         ],
         callouts: [
           { type: 'note', text: 'これらは開発元の表明であり、監査結果ではありません。PromptQuorumはアプリのネットワーク通信を調べておらず、各設定がどのデータを止めるかも確認していません。' },
@@ -1482,7 +1482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ホスト型モデルは自分のファイルを見られますか？',
-            a: 'エージェントが読み取った部分は見られます。開発元のFAQによると、ホスト型モデルは会話と、回答のためにエージェントが読み取ったファイルの内容を受け取ります。ローカルモデルならそれらはPC内に留まります。',
+            a: '会話の一部になった内容だけです。開発元のFAQによると、ホスト型モデルは、会話の一部となったファイルの内容を含め、作業に必要な部分を受け取ります。ローカルのモデルサーバーなら会話はPC内に留まります。',
           },
           {
             q: 'Macのアプリを操作しますか？',
@@ -1498,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'Local Operatorは、リリースが頻繁でMITライセンスのもと、コードを書くエージェントを自分のPC上で動かせるツールです。既定ではファイルの書き込みやコマンドの実行の前に承認があり、ローカルのOllamaモデルも使えます。一方で、ここでは未検証であること、ホスト型モデルは会話とエージェントが読み取ったファイルの内容を受け取ること、ダウンロードページがWindows版インストーラーを未署名と説明していること、そしてリリースが頻繁なためこのレビューがすぐ古くなることが欠点です。自分のファイルに使えるGUIのエージェントを求めるMac、Windows、Linuxユーザーに向いており、機密性の高い作業を任せる前にバージョン、モデル設定、ウェブ検索設定、Macのデスクトップ操作の許可を確認する方に適しています。',
+          'Local Operatorは、リリースが頻繁でMITライセンスのもと、コードを書くエージェントを自分のPC上で動かせるツールです。既定ではファイルの書き込みやコマンドの実行の前に承認があり、ローカルのOllamaモデルも使えます。一方で、ここでは未検証であること、ホスト型モデルは、会話の一部となったファイルの内容を含め、作業に必要な部分を受け取ること、ダウンロードページがWindows版インストーラーを未署名と説明していること、そしてリリースが頻繁なためこのレビューがすぐ古くなることが欠点です。自分のファイルに使えるGUIのエージェントを求めるMac、Windows、Linuxユーザーに向いており、機密性の高い作業を任せる前にバージョン、モデル設定、ウェブ検索設定、Macのデスクトップ操作の許可を確認する方に適しています。',
       },
       sources: {
         id: 'sources',
@@ -1507,7 +1507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local Operatorのウェブサイト](https://local-operator.com) — ホーム、ダウンロードページ、音声ページ、プライバシーと料金のセクション。2026年12月22日に読み取りました。',
           '[Local Operatorのドキュメント](https://docs.local-operator.com) — コンピューター操作、音声、FAQのページ。2026年12月22日に読み取りました。',
           '[local-operator-uiのリリース](https://github.com/damianvtran/local-operator-ui/releases) — デスクトップアプリ0.80.3とそのインストールファイル。2026年12月22日公開。',
-          '[local-operatorリポジトリ](https://github.com/damianvtran/local-operator) — README、MITライセンス、エージェント実行基盤0.130.9。2026年12月22日に読み取りました。',
+          '[local-operatorリポジトリ](https://github.com/damianvtran/local-operator) — README、セーフティガイド、MITライセンス、エージェント実行基盤0.130.9。2026年12月22日に読み取りました。',
           '[プライバシーポリシー](https://local-operator.com/privacy-policy) — データの収集と共有。2026年11月24日付のポリシー。',
         ],
       },
@@ -1561,12 +1561,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Ollama', 'LM Studio', 'vLLM', 'llama.cpp'],
     current_hardware_mentioned: ['Apple silicon', 'x86_64'],
     leadAnswerBlock:
-      '**O Local Operator (versão 0.80.3, de 22 de dezembro de 2026) é um app de desktop gratuito, com licença MIT, cujos agentes de IA escrevem e executam código no seu computador.** Segundo o FAQ do fabricante, modelos hospedados recebem a conversa e os arquivos que o agente lê.',
+      '**O Local Operator (versão 0.80.3) é um app de desktop gratuito, com licença MIT, cujos agentes de IA escrevem e executam código no seu computador.** Segundo o FAQ do fabricante, um modelo hospedado recebe o que precisa da tarefa, incluindo o conteúdo de arquivos que entra na conversa.',
     quickAnswerTop: {
       pt: {
         question: 'O Local Operator mantém meus dados no meu computador?',
         answer:
-          'Só com um modelo local. Segundo o FAQ do fabricante, modelos hospedados recebem a conversa e o conteúdo dos arquivos que o agente lê, enquanto um servidor de modelos local como o Ollama mantém os dois na máquina. O agente também pesquisa na web por padrão, o que pode ser desativado.',
+          'Só com um modelo local. Segundo o FAQ do fabricante, um modelo hospedado recebe as partes da tarefa de que precisa, incluindo o conteúdo de arquivos que passa a fazer parte da conversa, enquanto um servidor de modelos local como o Ollama mantém a conversa na máquina. O agente também pesquisa na web por padrão, o que pode ser desativado.',
         bullets: [
           'Você pede em linguagem comum; segundo o README, gravações, comandos de shell e despertares agendados perguntam antes e mostram o comando exato.',
           'Segundo o site do fabricante, cada passo deixa um recibo na conversa.',
@@ -1629,13 +1629,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [ 'Opção', 'Onde obter' ],
         rows: [
-          { 'Opção': 'macOS', 'Onde obter': '[App de desktop no GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest): .dmg para Apple silicon e para Intel' },
-          { 'Opção': 'Windows', 'Onde obter': 'Mesma página de versões: instalador .exe para x64, para Arm64 ou combinado' },
-          { 'Opção': 'Linux (x86_64)', 'Onde obter': 'Mesma página de versões: .AppImage, .deb e .rpm; não existe build de Linux para Arm64' },
-          { 'Opção': 'Terminal', 'Onde obter': '`npx local-operator-ui` (requer Node.js 22.13.1 ou mais recente)' },
+          { 'Opção': 'macOS', 'Onde obter': '[GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest): .dmg para Apple silicon e Intel' },
+          { 'Opção': 'Windows', 'Onde obter': 'Mesma página: .exe para x64, Arm64 ou combinado' },
+          { 'Opção': 'Linux (x86_64)', 'Onde obter': 'Mesma página: .AppImage, .deb, .rpm; sem build Arm64' },
+          { 'Opção': 'Terminal', 'Onde obter': '`npx local-operator-ui` (Node.js 22.13.1 ou mais recente)' },
           { 'Opção': 'Site', 'Onde obter': '[local-operator.com](https://local-operator.com)' },
           { 'Opção': 'Política de privacidade', 'Onde obter': '[local-operator.com/privacy-policy](https://local-operator.com/privacy-policy)' },
-          { 'Opção': 'Código-fonte', 'Onde obter': 'Licença MIT: [local-operator](https://github.com/damianvtran/local-operator) (motor de agentes) e [local-operator-ui](https://github.com/damianvtran/local-operator-ui) (app de desktop)' },
+          { 'Opção': 'Código-fonte', 'Onde obter': 'MIT: [motor de agentes](https://github.com/damianvtran/local-operator) e [app de desktop](https://github.com/damianvtran/local-operator-ui)' },
         ],
         note: 'Versão lida: app de desktop 0.80.3, lançado em 22 de dezembro de 2026 segundo seu release no GitHub, sobre o motor de agentes 0.130.9. A página de download do site indicava a versão 0.80.2 no mesmo dia. Segundo essa página, o app se atualiza sozinho pelo GitHub Releases.',
       },
@@ -1719,10 +1719,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Fluxo de dados e privacidade',
         content: [
-          '**Segundo o FAQ do fabricante, modelos hospedados recebem a conversa e o conteúdo dos arquivos que o agente lê; só um servidor de modelos local mantém os dois na sua máquina.** A documentação acrescenta que não há uma nuvem do Local Operator guardando suas sessões nem conta a criar antes do primeiro prompt; os serviços em nuvem da Radient são separados e opcionais.',
-          'A pesquisa na web vem ativada por padrão, segundo o README, e pode ser desligada com `lop search off`; a busca de páginas web tem um interruptor próprio. Por padrão, um comando executado pelo agente pode ver suas variáveis de ambiente.',
+          '**Segundo o FAQ do fabricante, um modelo hospedado recebe as partes da tarefa de que precisa, incluindo o conteúdo de arquivos que passa a fazer parte da conversa; com um servidor de modelos local como o Ollama, a conversa fica na sua máquina.** A documentação acrescenta que não há uma nuvem do Local Operator guardando suas sessões nem conta a criar antes do primeiro prompt; os serviços em nuvem da Radient são separados e opcionais.',
+          'Segundo o guia de segurança do repositório, a pesquisa na web vem ativada por padrão e pode ser desligada com `lop search off`; a busca de páginas web tem um interruptor próprio. Por padrão, um comando executado pelo agente pode ver suas variáveis de ambiente.',
           'Segundo a página de download, configurações, chaves salvas e histórico de conversas ficam em `~/.local-operator`, e os arquivos criados pelos agentes vão para `~/local-operator-home`.',
-          'A política de privacidade da Radient Inc., em vigor desde 24 de novembro de 2026, lista dados de conta como nome e e-mail ao optar pela plataforma em nuvem, conteúdo do usuário incluindo dados processados por agentes de IA por meio de seus serviços, dados de dispositivo, de uso e de logs, e cookies do site. Ela afirma que nenhuma informação pessoal foi vendida ou compartilhada nos 12 meses anteriores.',
+          'A política de privacidade da Radient Inc., em vigor desde 24 de novembro de 2026, lista dados de conta como nome e e-mail ao optar pela plataforma em nuvem, conteúdo do usuário incluindo dados processados por agentes de IA por meio de seus serviços, dados de dispositivo, de uso e de logs, e cookies do site. Ela afirma que, conforme definido pela CCPA/CPRA, não vendeu nem compartilhou informações pessoais nos 12 meses anteriores.',
         ],
         callouts: [
           { type: 'note', text: 'São declarações do fabricante, não resultados de auditoria. A PromptQuorum não inspecionou o tráfego de rede do app nem confirmou quais dados cada configuração impede.' },
@@ -1779,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Um modelo hospedado pode ver meus arquivos?',
-            a: 'Sim, as partes que o agente lê. Segundo o FAQ do fabricante, modelos hospedados recebem a conversa e o conteúdo dos arquivos que o agente lê para responder; um modelo local os mantém na máquina.',
+            a: 'Só o que passa a fazer parte da conversa. Segundo o FAQ do fabricante, um modelo hospedado recebe as partes da tarefa de que precisa, incluindo o conteúdo de arquivos que passa a fazer parte da conversa; um servidor de modelos local mantém a conversa na máquina.',
           },
           {
             q: 'Ele controla os apps do meu Mac?',
@@ -1795,7 +1795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'O Local Operator é uma forma, com lançamentos frequentes e licença MIT, de rodar agentes que escrevem código no seu próprio computador, com aprovação antes de gravar arquivos e executar comandos por padrão e a opção de usar um modelo local do Ollama. Em contrapartida, não foi testado aqui, um modelo hospedado recebe a conversa e o conteúdo dos arquivos que o agente lê, a página de download descreve o instalador do Windows como sem assinatura e o projeto publica com tanta frequência que esta análise vai envelhecer rápido. Serve para usuários de Mac, Windows e Linux que querem um agente gráfico para os próprios arquivos e que vão conferir a versão, a configuração do modelo, a da pesquisa na web e qualquer permissão de controle da área de trabalho do Mac antes de confiar a ele algo sensível.',
+          'O Local Operator é uma forma, com lançamentos frequentes e licença MIT, de rodar agentes que escrevem código no seu próprio computador, com aprovação antes de gravar arquivos e executar comandos por padrão e a opção de usar um modelo local do Ollama. Em contrapartida, não foi testado aqui, um modelo hospedado recebe as partes da tarefa de que precisa, incluindo o conteúdo de arquivos que passa a fazer parte da conversa, a página de download descreve o instalador do Windows como sem assinatura e o projeto publica com tanta frequência que esta análise vai envelhecer rápido. Serve para usuários de Mac, Windows e Linux que querem um agente gráfico para os próprios arquivos e que vão conferir a versão, a configuração do modelo, a da pesquisa na web e qualquer permissão de controle da área de trabalho do Mac antes de confiar a ele algo sensível.',
       },
       sources: {
         id: 'sources',
@@ -1804,7 +1804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Site do Local Operator](https://local-operator.com) — página inicial, página de download, página de voz, seções de privacidade e preços, lidos em 22 de dezembro de 2026.',
           '[Documentação do Local Operator](https://docs.local-operator.com) — páginas de controle do computador, voz e FAQ, lidas em 22 de dezembro de 2026.',
           '[Releases do local-operator-ui](https://github.com/damianvtran/local-operator-ui/releases) — app de desktop 0.80.3 e seus arquivos de instalação, publicados em 22 de dezembro de 2026.',
-          '[Repositório local-operator](https://github.com/damianvtran/local-operator) — README, licença MIT e motor de agentes 0.130.9, lidos em 22 de dezembro de 2026.',
+          '[Repositório local-operator](https://github.com/damianvtran/local-operator) — README, guia de segurança, licença MIT e motor de agentes 0.130.9, lidos em 22 de dezembro de 2026.',
           '[Política de privacidade](https://local-operator.com/privacy-policy) — coleta e compartilhamento de dados, política datada de 24 de novembro de 2026.',
         ],
       },
@@ -1858,12 +1858,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Ollama', 'LM Studio', 'vLLM', 'llama.cpp'],
     current_hardware_mentioned: ['Apple silicon', 'x86_64'],
     leadAnswerBlock:
-      '**Local Operator (تطبيق سطح المكتب بالإصدار 0.80.3، صدر في 22 ديسمبر 2026) تطبيق سطح مكتب مجاني برخصة MIT تكتب وكلاؤه الشيفرة وتنفّذها على حاسوبك.** وبحسب الأسئلة الشائعة لدى الشركة، تتلقى النماذج المستضافة أيضًا المحادثة ومحتوى الملفات التي يقرؤها الوكيل.',
+      '**Local Operator (تطبيق سطح المكتب 0.80.3، 22 ديسمبر 2026) تطبيق سطح مكتب مجاني برخصة MIT تكتب وكلاؤه الشيفرة وتنفّذها على حاسوبك.** وبحسب الأسئلة الشائعة لدى الشركة، يتلقى النموذج المستضاف الأجزاء التي يحتاجها من المهمة، بما فيها محتوى الملفات الذي يصبح جزءًا من المحادثة.',
     quickAnswerTop: {
       ar: {
         question: 'هل يُبقي Local Operator بياناتي على حاسوبي؟',
         answer:
-          'مع نموذج محلي فقط. بحسب الأسئلة الشائعة لدى الشركة، تتلقى النماذج المستضافة المحادثة ومحتوى الملفات التي يقرؤها الوكيل، بينما يُبقي خادم نماذج محلي مثل Ollama الاثنين على الجهاز. كما يبحث الوكيل في الويب افتراضيًا ويمكن إيقاف ذلك.',
+          'مع نموذج محلي فقط. بحسب الأسئلة الشائعة لدى الشركة، يتلقى النموذج المستضاف الأجزاء التي يحتاجها من المهمة، بما فيها محتوى الملفات الذي يصبح جزءًا من المحادثة، بينما يُبقي خادم نماذج محلي مثل Ollama المحادثة على الجهاز. كما يبحث الوكيل في الويب افتراضيًا ويمكن إيقاف ذلك.',
         bullets: [
           'تطلب بلغتك العادية؛ وبحسب README تسأل عمليات الكتابة وأوامر الصدفة وعمليات الإيقاظ المجدولة أولًا وتعرض الأمر بدقة.',
           'بحسب موقع الشركة، تترك كل خطوة إيصالًا في المحادثة.',
@@ -1926,13 +1926,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [ 'الخيار', 'مصدر الحصول عليه' ],
         rows: [
-          { 'الخيار': 'macOS', 'مصدر الحصول عليه': '[تطبيق سطح المكتب على GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest): ملف ‎.dmg لمعالجات Apple silicon ولمعالجات Intel' },
-          { 'الخيار': 'Windows', 'مصدر الحصول عليه': 'صفحة الإصدارات نفسها: مثبّت ‎.exe لمعمارية x64 أو Arm64 أو مثبّت مشترك' },
-          { 'الخيار': 'Linux (x86_64)', 'مصدر الحصول عليه': 'صفحة الإصدارات نفسها: ‎.AppImage و‎.deb و‎.rpm؛ ولا يوجد بناء لـ Linux على Arm64' },
+          { 'الخيار': 'macOS', 'مصدر الحصول عليه': '[GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest): ملف ‎.dmg لـ Apple silicon وIntel' },
+          { 'الخيار': 'Windows', 'مصدر الحصول عليه': 'الصفحة نفسها: ‎.exe لمعمارية x64 أو Arm64 أو مشترك' },
+          { 'الخيار': 'Linux (x86_64)', 'مصدر الحصول عليه': 'الصفحة نفسها: ‎.AppImage و‎.deb و‎.rpm؛ دون بناء Arm64' },
           { 'الخيار': 'الطرفية', 'مصدر الحصول عليه': '`npx local-operator-ui` (يتطلب Node.js 22.13.1 أو أحدث)' },
           { 'الخيار': 'الموقع', 'مصدر الحصول عليه': '[local-operator.com](https://local-operator.com)' },
           { 'الخيار': 'سياسة الخصوصية', 'مصدر الحصول عليه': '[local-operator.com/privacy-policy](https://local-operator.com/privacy-policy)' },
-          { 'الخيار': 'الشيفرة المصدرية', 'مصدر الحصول عليه': 'رخصة MIT: ‏[local-operator](https://github.com/damianvtran/local-operator) (محرك الوكلاء) و[local-operator-ui](https://github.com/damianvtran/local-operator-ui) (تطبيق سطح المكتب)' },
+          { 'الخيار': 'الشيفرة المصدرية', 'مصدر الحصول عليه': 'MIT: ‏[المحرك](https://github.com/damianvtran/local-operator) و[التطبيق](https://github.com/damianvtran/local-operator-ui)' },
         ],
         note: 'الإصدار المقروء: تطبيق سطح المكتب 0.80.3، صدر في 22 ديسمبر 2026 بحسب إصداره على GitHub، فوق محرك الوكلاء 0.130.9. وكانت صفحة التنزيل في الموقع تذكر الإصدار 0.80.2 في اليوم نفسه. وبحسب صفحة التنزيل يحدّث التطبيق نفسه من GitHub Releases.',
       },
@@ -2005,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**إذن نظام واسع.** تقول الوثائق إن إذن macOS واسع: فبعد منحه يستطيع الوكلاء استخدام أي تطبيق عدا ما تحظره وبعض التطبيقات المحمية دائمًا، دون موافقة macOS منفصلة لكل تطبيق. أما مطالبات الأمان وحقول كلمات المرور ومديرو كلمات المرور وإعدادات النظام فهي محمية دائمًا.',
           '**المقاطعة.** بحسب الوثائق، يقاطع تحريك الفأرة أو الضغط على مفتاح الوكيلَ؛ وإذن تسجيل الشاشة اختياري.',
-          '**الإملاء يستخدم خدمة سحابية.** بحسب صفحة الصوت لدى الشركة، حتى مع نموذج محلي ترسل النسخ الدفعي التسجيل كاملًا، بما فيه الأصوات القريبة، إلى ElevenLabs عبر Radient أو عبر مفتاح ElevenLabs الخاص بك.',
+          '**الإملاء يستخدم خدمة سحابية.** بحسب صفحة الصوت لدى الشركة، حتى مع نموذج محلي يُرسل التفريغ النصي الدفعي التسجيل كاملًا، بما فيه الأصوات القريبة، إلى ElevenLabs عبر Radient أو عبر مفتاح ElevenLabs الخاص بك.',
           '**Voice Lock.** بحسب الوثائق، يتطلب التسجيل بخيار «صوتي فقط» حساب Radient شخصيًا ويخزّن بصمة صوتية مشفّرة؛ وتحذفها Radient بعد 18 شهرًا من عدم النشاط، ويمكنك اختيار حذف الملف. أما الإملاء العادي و«المتحدث الأول» فلا ينشئان بصمة صوتية.',
         ],
         callouts: [
@@ -2016,10 +2016,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'تدفق البيانات والخصوصية',
         content: [
-          '**بحسب الأسئلة الشائعة لدى الشركة، تتلقى النماذج المستضافة المحادثة ومحتوى الملفات التي يقرؤها الوكيل؛ ولا يُبقي الاثنين على جهازك إلا خادم نماذج محلي.** وتضيف الوثائق أنه لا توجد سحابة لـ Local Operator تحتفظ بجلساتك ولا حساب يلزم إنشاؤه قبل أول طلب؛ أما خدمات Radient السحابية فمنفصلة واختيارية.',
-          'البحث في الويب مفعّل افتراضيًا بحسب README ويمكن إيقافه بالأمر `lop search off`، ولجلب صفحات الويب مفتاح مستقل. وافتراضيًا يستطيع الأمر الذي ينفّذه الوكيل رؤية متغيرات البيئة لديك.',
+          '**بحسب الأسئلة الشائعة لدى الشركة، يتلقى النموذج المستضاف الأجزاء التي يحتاجها من المهمة، بما فيها محتوى الملفات الذي يصبح جزءًا من المحادثة؛ ومع خادم نماذج محلي مثل Ollama تبقى المحادثة على جهازك.** وتضيف الوثائق أنه لا توجد سحابة لـ Local Operator تحتفظ بجلساتك ولا حساب يلزم إنشاؤه قبل أول طلب؛ أما خدمات Radient السحابية فمنفصلة واختيارية.',
+          'البحث في الويب مفعّل افتراضيًا بحسب دليل الأمان في المستودع ويمكن إيقافه بالأمر `lop search off`، ولجلب صفحات الويب مفتاح مستقل. وافتراضيًا يستطيع الأمر الذي ينفّذه الوكيل رؤية متغيرات البيئة لديك.',
           'بحسب صفحة التنزيل، توجد الإعدادات والمفاتيح المحفوظة وسجل المحادثات في `~/.local-operator`، وتُحفظ الملفات التي ينشئها الوكلاء في `~/local-operator-home`.',
-          'تعدّد سياسة الخصوصية لدى Radient Inc.، السارية من 24 نوفمبر 2026، بيانات الحساب مثل الاسم والبريد الإلكتروني عند اختيار المنصة السحابية، ومحتوى المستخدم بما فيه البيانات التي تعالجها وكلاء الذكاء الاصطناعي عبر خدماتها، وبيانات الجهاز والاستخدام والسجلات، وملفات تعريف الارتباط للموقع. وتذكر أنه لم تُبع أو تُشارك أي معلومات شخصية خلال الأشهر الـ12 السابقة.',
+          'تعدّد سياسة الخصوصية لدى Radient Inc.، السارية من 24 نوفمبر 2026، بيانات الحساب مثل الاسم والبريد الإلكتروني عند اختيار المنصة السحابية، ومحتوى المستخدم بما فيه البيانات التي تعالجها وكلاء الذكاء الاصطناعي عبر خدماتها، وبيانات الجهاز والاستخدام والسجلات، وملفات تعريف الارتباط للموقع. وتذكر أنها لم تبع ولم تشارك معلومات شخصية، بحسب تعريف CCPA/CPRA، خلال الأشهر الـ12 السابقة.',
         ],
         callouts: [
           { type: 'note', text: 'هذه إفادات من الشركة وليست نتائج تدقيق. لم تفحص PromptQuorum حركة الشبكة للتطبيق ولم تتأكد من البيانات التي يمنعها كل إعداد.' },
@@ -2040,7 +2040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**جودة المهام وسرعتها.** لم تشغّل PromptQuorum التطبيق، لذا لم تُعَد أمثلة الشركة، مثل مهمة الفواتير.',
           '**نتائج النماذج المحلية.** لا تذكر المصادر حدًّا أدنى للنموذج أو العتاد لعمل وكيل مفيد، ولم تُجرَّب النماذج المحلية.',
-          '**آليات الحماية.** بحسب الموقع، تفحص آلية حماية مدمجة أوامر الحذف وترفض أي أمر موجّه إلى مجلدك الرئيسي أو إلى إعدادات التطبيق؛ ولم تُختبر موثوقية ذلك ولا موثوقية مطالبات الموافقة.',
+          '**آليات الحماية.** بحسب الموقع، تفحص آلية حماية مدمجة أوامر الحذف وترفض أمر حذف موجّهًا إلى مجلدك الرئيسي أو إلى إعدادات التطبيق؛ ولم تُختبر موثوقية ذلك ولا موثوقية مطالبات الموافقة.',
           '**توقيع الشيفرة.** تقول صفحة التنزيل إن مثبّت Windows لم يُوقَّع بعد بشهادة يعترف بها Windows، بينما يصف README تطبيق سطح المكتب إصدارات Windows وmacOS بأنها موقَّعة. والمصدران يختلفان، ولم يُفحص أي مثبّت.',
           '**أين تذهب البيانات.** تقول الوثائق إنه لا توجد سحابة لـ Local Operator تحتفظ بجلساتك، بينما تعدّد سياسة الخصوصية بيانات قد تجمعها Radient لخدماتها الاختيارية؛ ولم تُفحص حركة الشبكة، فالحدّ الفاصل بين الأمرين هو وصف الشركة.',
           '**اختلاف الإصدارات.** أصدر تطبيق سطح المكتب ومحرك الوكلاء إصدارات في 22 ديسمبر 2026، فقد تتغير الميزات بين تنزيلك وهذه المراجعة.',
@@ -2076,7 +2076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يستطيع نموذج مستضاف رؤية ملفاتي؟',
-            a: 'نعم، الأجزاء التي يقرؤها الوكيل. بحسب الأسئلة الشائعة لدى الشركة، تتلقى النماذج المستضافة المحادثة ومحتوى الملفات التي يقرؤها الوكيل للإجابة؛ أما النموذج المحلي فيُبقيها على الجهاز.',
+            a: 'فقط ما يصبح جزءًا من المحادثة. بحسب الأسئلة الشائعة لدى الشركة، يتلقى النموذج المستضاف الأجزاء التي يحتاجها من المهمة، بما فيها محتوى الملفات الذي يصبح جزءًا من المحادثة؛ أما خادم النماذج المحلي فيُبقي المحادثة على الجهاز.',
           },
           {
             q: 'هل يتحكم في تطبيقات Mac لديّ؟',
@@ -2092,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'Local Operator طريقة بإصدارات متكررة ورخصة MIT لتشغيل وكلاء يكتبون الشيفرة على حاسوبك، مع موافقة قبل كتابة الملفات وتنفيذ الأوامر افتراضيًا وإمكانية استخدام نموذج Ollama محلي. في المقابل لم يُختبر هنا، والنموذج المستضاف يتلقى المحادثة ومحتوى الملفات التي يقرؤها الوكيل، وتصف صفحة التنزيل مثبّت Windows بأنه غير موقَّع، والمشروع يُصدر بوتيرة تجعل هذه المراجعة تتقادم سريعًا. يناسب مستخدمي Mac وWindows وLinux الذين يريدون وكيلًا رسوميًا لملفاتهم ويتحققون من الإصدار وإعداد النموذج وإعداد البحث في الويب وأي إذن للتحكم بسطح مكتب Mac قبل أن يأتمنوه على أي شيء حساس.',
+          'Local Operator طريقة بإصدارات متكررة ورخصة MIT لتشغيل وكلاء يكتبون الشيفرة على حاسوبك، مع موافقة قبل كتابة الملفات وتنفيذ الأوامر افتراضيًا وإمكانية استخدام نموذج Ollama محلي. في المقابل لم يُختبر هنا، والنموذج المستضاف يتلقى الأجزاء التي يحتاجها من المهمة، بما فيها محتوى الملفات الذي يصبح جزءًا من المحادثة، وتصف صفحة التنزيل مثبّت Windows بأنه غير موقَّع، والمشروع يُصدر بوتيرة تجعل هذه المراجعة تتقادم سريعًا. يناسب مستخدمي Mac وWindows وLinux الذين يريدون وكيلًا رسوميًا لملفاتهم ويتحققون من الإصدار وإعداد النموذج وإعداد البحث في الويب وأي إذن للتحكم بسطح مكتب Mac قبل أن يأتمنوه على أي شيء حساس.',
       },
       sources: {
         id: 'sources',
@@ -2101,7 +2101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[موقع Local Operator](https://local-operator.com) — الصفحة الرئيسية وصفحة التنزيل وصفحة الصوت وقسما الخصوصية والتسعير، قُرئت في 22 ديسمبر 2026.',
           '[وثائق Local Operator](https://docs.local-operator.com) — صفحات التحكم بالحاسوب والصوت والأسئلة الشائعة، قُرئت في 22 ديسمبر 2026.',
           '[إصدارات local-operator-ui](https://github.com/damianvtran/local-operator-ui/releases) — تطبيق سطح المكتب 0.80.3 وملفات تثبيته، نُشر في 22 ديسمبر 2026.',
-          '[مستودع local-operator](https://github.com/damianvtran/local-operator) — README ورخصة MIT ومحرك الوكلاء 0.130.9، قُرئت في 22 ديسمبر 2026.',
+          '[مستودع local-operator](https://github.com/damianvtran/local-operator) — README ودليل الأمان ورخصة MIT ومحرك الوكلاء 0.130.9، قُرئت في 22 ديسمبر 2026.',
           '[سياسة الخصوصية](https://local-operator.com/privacy-policy) — جمع البيانات ومشاركتها، سياسة مؤرخة في 24 نوفمبر 2026.',
         ],
       },
@@ -2155,12 +2155,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Ollama', 'LM Studio', 'vLLM', 'llama.cpp'],
     current_hardware_mentioned: ['Apple silicon', 'x86_64'],
     leadAnswerBlock:
-      '**Local Operator（桌面应用 0.80.3 版，2026 年 12 月 22 日发布）是一款免费、采用 MIT 许可证的桌面应用，其 AI 智能体在你自己的电脑上编写并运行代码。** 据厂商常见问题所述，托管模型还会收到对话内容以及智能体读取的文件内容。',
+      '**Local Operator（桌面应用 0.80.3 版，2026 年 12 月 22 日）是一款免费、采用 MIT 许可证的桌面应用，其 AI 智能体在你自己的电脑上编写并运行代码。** 据厂商常见问题所述，托管模型会收到完成任务所需的部分，包括成为对话一部分的文件内容。',
     quickAnswerTop: {
       zh: {
         question: 'Local Operator 会把我的数据留在电脑上吗？',
         answer:
-          '只有使用本地模型时才会。据厂商常见问题所述，托管模型会收到对话内容和智能体读取的文件内容，而 Ollama 等本地模型服务器会把两者都留在本机。智能体默认还会联网搜索，可以关闭。',
+          '只有使用本地模型时才会。据厂商常见问题所述，托管模型会收到完成任务所需的部分，包括成为对话一部分的文件内容，而 Ollama 等本地模型服务器会把对话留在本机。智能体默认还会联网搜索，可以关闭。',
         bullets: [
           '你用日常语言提出需求；据 README，写入、shell 命令和定时唤醒会先询问并显示完整命令。',
           '据厂商网站，每一步都会在对话中留下记录。',
@@ -2223,13 +2223,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [ '选项', '获取方式' ],
         rows: [
-          { '选项': 'macOS', '获取方式': '[GitHub Releases 上的桌面应用](https://github.com/damianvtran/local-operator-ui/releases/latest)：Apple 芯片版和 Intel 版 .dmg' },
-          { '选项': 'Windows', '获取方式': '同一发布页：x64、Arm64 或二合一的 .exe 安装程序' },
-          { '选项': 'Linux（x86_64）', '获取方式': '同一发布页：.AppImage、.deb 和 .rpm；没有 Arm64 的 Linux 构建' },
+          { '选项': 'macOS', '获取方式': '[GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest)：Apple 芯片版和 Intel 版 .dmg' },
+          { '选项': 'Windows', '获取方式': '同一页面：x64、Arm64 或二合一 .exe' },
+          { '选项': 'Linux（x86_64）', '获取方式': '同一页面：.AppImage、.deb、.rpm；无 Arm64 构建' },
           { '选项': '终端', '获取方式': '`npx local-operator-ui`（需要 Node.js 22.13.1 或更高版本）' },
           { '选项': '官方网站', '获取方式': '[local-operator.com](https://local-operator.com)' },
           { '选项': '隐私政策', '获取方式': '[local-operator.com/privacy-policy](https://local-operator.com/privacy-policy)' },
-          { '选项': '源代码', '获取方式': 'MIT 许可证：[local-operator](https://github.com/damianvtran/local-operator)（智能体运行时）和 [local-operator-ui](https://github.com/damianvtran/local-operator-ui)（桌面应用）' },
+          { '选项': '源代码', '获取方式': 'MIT：[智能体运行时](https://github.com/damianvtran/local-operator)和[桌面应用](https://github.com/damianvtran/local-operator-ui)' },
         ],
         note: '读取到的版本：桌面应用 0.80.3（据 GitHub 发布页，2026 年 12 月 22 日发布），基于智能体运行时 0.130.9。官网下载页当天列出的是 0.80.2。据下载页，应用会通过 GitHub Releases 自行更新。',
       },
@@ -2313,10 +2313,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '数据流向与隐私',
         content: [
-          '**据厂商常见问题所述，托管模型会收到对话内容和智能体读取的文件内容；只有本地模型服务器才会把两者都留在你的机器上。** 文档补充说，没有保存你会话的 Local Operator 云，在发出第一个提示前也无需创建账户；Radient 的云服务是独立且可选的。',
-          '据 README，联网搜索默认开启，可用 `lop search off` 关闭；抓取网页另有单独开关。默认情况下，智能体运行的命令可以看到你的环境变量。',
+          '**据厂商常见问题所述，托管模型会收到完成任务所需的部分，包括成为对话一部分的文件内容；使用 Ollama 等本地模型服务器时，对话留在你的机器上。** 文档补充说，没有保存你会话的 Local Operator 云，在发出第一个提示前也无需创建账户；Radient 的云服务是独立且可选的。',
+          '据仓库中的安全指南，联网搜索默认开启，可用 `lop search off` 关闭；抓取网页另有单独开关。默认情况下，智能体运行的命令可以看到你的环境变量。',
           '据下载页，设置、已保存的密钥和对话历史位于 `~/.local-operator`，智能体创建的文件放在 `~/local-operator-home`。',
-          'Radient Inc. 的隐私政策（2026 年 11 月 24 日生效）列出：选择云平台时的姓名和电子邮件等账户信息，包括 AI 智能体通过其服务处理的数据在内的用户内容，设备、使用和日志数据，以及网站 Cookie。政策称，在此前 12 个月内未出售或共享个人信息。',
+          'Radient Inc. 的隐私政策（2026 年 11 月 24 日生效）列出：选择云平台时的姓名和电子邮件等账户信息，包括 AI 智能体通过其服务处理的数据在内的用户内容，设备、使用和日志数据，以及网站 Cookie。政策称，在此前 12 个月内，按 CCPA/CPRA 的定义，未出售或共享个人信息。',
         ],
         callouts: [
           { type: 'note', text: '以上是厂商的声明，而非审计结果。PromptQuorum 未检查该应用的网络流量，也未确认每项设置究竟会阻止哪些数据。' },
@@ -2337,7 +2337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**任务质量与速度。** PromptQuorum 未运行该应用，厂商的示例（如发票整理）未被复现。',
           '**本地模型的效果。** 来源没有给出有效完成智能体工作所需的最低模型或硬件，我们也没有试用本地模型。',
-          '**防护机制。** 据官网，内置防护会检查删除命令，并拒绝指向你的主文件夹或应用配置的命令；这一机制和审批提示的可靠程度未经测试。',
+          '**防护机制。** 据官网，内置防护会检查删除命令，并拒绝指向你的主文件夹或应用配置的删除命令；这一机制和审批提示的可靠程度未经测试。',
           '**代码签名。** 下载页称 Windows 安装程序尚未使用 Windows 认可的证书签名，而桌面应用的 README 把 Windows 和 macOS 构建描述为已签名。两处说法不一致，我们也未检查任何安装程序。',
           '**数据去向。** 文档称没有保存你会话的 Local Operator 云，而隐私政策列出了 Radient 可能为其可选服务收集的数据；我们未检查网络流量，因此两者之间的界线只是厂商的描述。',
           '**版本漂移。** 桌面应用和智能体运行时都在 2026 年 12 月 22 日发布了版本，因此从你下载到本评测之间，功能可能已经变化。',
@@ -2373,7 +2373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '托管模型能看到我的文件吗？',
-            a: '能看到智能体读取的部分。据厂商常见问题所述，托管模型会收到对话内容和智能体为回答而读取的文件内容；本地模型则把它们留在本机。',
+            a: '只能看到成为对话一部分的内容。据厂商常见问题所述，托管模型会收到完成任务所需的部分，包括成为对话一部分的文件内容；本地模型服务器则把对话留在本机。',
           },
           {
             q: '它会控制我的 Mac 应用吗？',
@@ -2389,7 +2389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'Local Operator 是一种发布频繁、采用 MIT 许可证的方式，让会写代码的智能体在你自己的电脑上运行，默认在写入文件和执行命令之前有审批步骤，也可以使用本地 Ollama 模型。不足之处在于：本文未实测，托管模型会收到对话内容和智能体读取的文件内容，下载页把 Windows 安装程序描述为未签名，而且项目发布太频繁，本评测很快就会过时。它适合想用图形界面智能体处理自己文件的 Mac、Windows 和 Linux 用户，并且需要在交给它敏感事务前先检查版本、模型设置、联网搜索设置以及任何 Mac 桌面控制权限。',
+          'Local Operator 是一种发布频繁、采用 MIT 许可证的方式，让会写代码的智能体在你自己的电脑上运行，默认在写入文件和执行命令之前有审批步骤，也可以使用本地 Ollama 模型。不足之处在于：本文未实测，托管模型会收到完成任务所需的部分，包括成为对话一部分的文件内容，下载页把 Windows 安装程序描述为未签名，而且项目发布太频繁，本评测很快就会过时。它适合想用图形界面智能体处理自己文件的 Mac、Windows 和 Linux 用户，并且需要在交给它敏感事务前先检查版本、模型设置、联网搜索设置以及任何 Mac 桌面控制权限。',
       },
       sources: {
         id: 'sources',
@@ -2398,7 +2398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local Operator 官网](https://local-operator.com) — 首页、下载页、语音页，隐私与定价部分，2026 年 12 月 22 日读取。',
           '[Local Operator 文档](https://docs.local-operator.com) — 电脑控制、语音和常见问题页面，2026 年 12 月 22 日读取。',
           '[local-operator-ui 发布页](https://github.com/damianvtran/local-operator-ui/releases) — 桌面应用 0.80.3 及其安装文件，2026 年 12 月 22 日发布。',
-          '[local-operator 仓库](https://github.com/damianvtran/local-operator) — README、MIT 许可证和智能体运行时 0.130.9，2026 年 12 月 22 日读取。',
+          '[local-operator 仓库](https://github.com/damianvtran/local-operator) — README、安全指南、MIT 许可证和智能体运行时 0.130.9，2026 年 12 月 22 日读取。',
           '[隐私政策](https://local-operator.com/privacy-policy) — 数据收集与共享，政策日期为 2026 年 11 月 24 日。',
         ],
       },
@@ -2452,12 +2452,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Ollama', 'LM Studio', 'vLLM', 'llama.cpp'],
     current_hardware_mentioned: ['Apple silicon', 'x86_64'],
     leadAnswerBlock:
-      '**Local Operator(데스크톱 앱 0.80.3, 2026년 12월 22일 릴리스)는 AI 에이전트가 내 컴퓨터에서 코드를 작성해 실행하는 MIT 라이선스의 무료 데스크톱 앱입니다.** 제작사 FAQ에 따르면 호스팅 모델은 대화뿐 아니라 에이전트가 읽은 파일 내용도 함께 받습니다.',
+      '**Local Operator(데스크톱 앱 0.80.3, 2026년 12월 22일)는 AI 에이전트가 내 컴퓨터에서 코드를 작성해 실행하는 MIT 라이선스의 무료 데스크톱 앱입니다.** 제작사 FAQ에 따르면 호스팅 모델은 대화의 일부가 되는 파일 내용까지 포함해 작업에 필요한 부분을 받습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Local Operator는 내 데이터를 내 컴퓨터에 보관합니까?',
         answer:
-          '로컬 모델을 쓸 때만 그렇습니다. 제작사 FAQ에 따르면 호스팅 모델은 대화와 에이전트가 읽은 파일 내용을 받고, Ollama 같은 로컬 모델 서버는 둘 다 컴퓨터 안에 둡니다. 에이전트는 기본적으로 웹 검색도 하며, 이는 끌 수 있습니다.',
+          '로컬 모델을 쓸 때만 그렇습니다. 제작사 FAQ에 따르면 호스팅 모델은 대화의 일부가 되는 파일 내용까지 포함해 작업에 필요한 부분을 받고, Ollama 같은 로컬 모델 서버는 대화를 컴퓨터 안에 둡니다. 에이전트는 기본적으로 웹 검색도 하며, 이는 끌 수 있습니다.',
         bullets: [
           '일상 언어로 요청하면 README에 따라 쓰기, 셸 명령, 예약된 깨우기는 먼저 확인을 요청하고 정확한 명령을 보여 줍니다.',
           '제작사 사이트에 따르면 모든 단계가 대화에 영수증으로 남습니다.',
@@ -2520,13 +2520,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [ '옵션', '입수 방법' ],
         rows: [
-          { '옵션': 'macOS', '입수 방법': '[GitHub Releases의 데스크톱 앱](https://github.com/damianvtran/local-operator-ui/releases/latest): Apple silicon용과 Intel용 .dmg' },
-          { '옵션': 'Windows', '입수 방법': '같은 릴리스 페이지: x64용, Arm64용 또는 통합 .exe 설치 프로그램' },
-          { '옵션': 'Linux(x86_64)', '입수 방법': '같은 릴리스 페이지: .AppImage, .deb, .rpm. Arm64용 Linux 빌드는 없음' },
-          { '옵션': '터미널', '입수 방법': '`npx local-operator-ui` (Node.js 22.13.1 이상 필요)' },
+          { '옵션': 'macOS', '입수 방법': '[GitHub Releases](https://github.com/damianvtran/local-operator-ui/releases/latest): Apple silicon·Intel용 .dmg' },
+          { '옵션': 'Windows', '입수 방법': '같은 페이지: x64, Arm64 또는 통합 .exe' },
+          { '옵션': 'Linux(x86_64)', '입수 방법': '같은 페이지: .AppImage, .deb, .rpm (Arm64 빌드 없음)' },
+          { '옵션': '터미널', '입수 방법': '`npx local-operator-ui` (Node.js 22.13.1 이상)' },
           { '옵션': '웹사이트', '입수 방법': '[local-operator.com](https://local-operator.com)' },
           { '옵션': '개인정보 처리방침', '입수 방법': '[local-operator.com/privacy-policy](https://local-operator.com/privacy-policy)' },
-          { '옵션': '소스 코드', '입수 방법': 'MIT 라이선스: [local-operator](https://github.com/damianvtran/local-operator)(에이전트 런타임), [local-operator-ui](https://github.com/damianvtran/local-operator-ui)(데스크톱 앱)' },
+          { '옵션': '소스 코드', '입수 방법': 'MIT: [런타임](https://github.com/damianvtran/local-operator), [데스크톱 앱](https://github.com/damianvtran/local-operator-ui)' },
         ],
         note: '읽은 버전: 데스크톱 앱 0.80.3(GitHub 릴리스 기준 2026년 12월 22일 공개), 에이전트 런타임 0.130.9. 사이트 다운로드 페이지는 같은 날 0.80.2를 표시했습니다. 다운로드 페이지에 따르면 앱은 GitHub Releases에서 스스로 업데이트합니다.',
       },
@@ -2610,10 +2610,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '데이터 흐름과 개인정보',
         content: [
-          '**제작사 FAQ에 따르면 호스팅 모델은 대화와 에이전트가 읽은 파일 내용을 받으며, 둘 다 내 컴퓨터에 두는 것은 로컬 모델 서버뿐입니다.** 문서는 세션을 보관하는 Local Operator 클라우드가 없고 첫 프롬프트 전에 계정을 만들 필요도 없다고 덧붙입니다. Radient의 클라우드 서비스는 별개이며 선택 사항입니다.',
-          'README에 따르면 웹 검색은 기본으로 켜져 있으며 `lop search off`로 끌 수 있습니다. 웹 페이지 가져오기에는 별도의 스위치가 있습니다. 기본적으로 에이전트가 실행하는 명령은 환경 변수를 볼 수 있습니다.',
+          '**제작사 FAQ에 따르면 호스팅 모델은 대화의 일부가 되는 파일 내용까지 포함해 작업에 필요한 부분을 받으며, Ollama 같은 로컬 모델 서버를 쓰면 대화는 내 컴퓨터에 남습니다.** 문서는 세션을 보관하는 Local Operator 클라우드가 없고 첫 프롬프트 전에 계정을 만들 필요도 없다고 덧붙입니다. Radient의 클라우드 서비스는 별개이며 선택 사항입니다.',
+          '저장소의 안전 가이드에 따르면 웹 검색은 기본으로 켜져 있으며 `lop search off`로 끌 수 있습니다. 웹 페이지 가져오기에는 별도의 스위치가 있습니다. 기본적으로 에이전트가 실행하는 명령은 환경 변수를 볼 수 있습니다.',
           '다운로드 페이지에 따르면 설정, 저장된 키, 대화 기록은 `~/.local-operator`에 있고, 에이전트가 만든 파일은 `~/local-operator-home`에 저장됩니다.',
-          'Radient Inc.의 개인정보 처리방침(2026년 11월 24일 시행)은 클라우드 플랫폼을 택할 때의 이름과 이메일 같은 계정 정보, 서비스를 통해 AI 에이전트가 처리하는 데이터를 포함한 사용자 콘텐츠, 기기·사용·로그 데이터, 웹사이트 쿠키를 나열합니다. 직전 12개월 동안 개인정보를 판매하거나 공유하지 않았다고도 밝힙니다.',
+          'Radient Inc.의 개인정보 처리방침(2026년 11월 24일 시행)은 클라우드 플랫폼을 택할 때의 이름과 이메일 같은 계정 정보, 서비스를 통해 AI 에이전트가 처리하는 데이터를 포함한 사용자 콘텐츠, 기기·사용·로그 데이터, 웹사이트 쿠키를 나열합니다. 직전 12개월 동안 CCPA/CPRA에서 정의하는 개인정보를 판매하거나 공유하지 않았다고도 밝힙니다.',
         ],
         callouts: [
           { type: 'note', text: '이는 제작사의 선언이며 감사 결과가 아닙니다. PromptQuorum은 앱의 네트워크 트래픽을 검사하지 않았고, 각 설정이 어떤 데이터를 막는지도 확인하지 않았습니다.' },
@@ -2634,7 +2634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**작업 품질과 속도.** PromptQuorum은 앱을 실행하지 않았으므로 송장 작업 같은 제작사의 예시는 재현하지 않았습니다.',
           '**로컬 모델의 결과.** 쓸 만한 에이전트 작업에 필요한 최소 모델이나 하드웨어는 출처에 없으며, 로컬 모델도 시험하지 않았습니다.',
-          '**안전장치.** 사이트에 따르면 내장 안전장치가 삭제 명령을 점검하고 홈 폴더나 앱 설정을 겨냥한 명령은 거부합니다. 이 장치와 승인 확인이 얼마나 확실히 작동하는지는 테스트하지 않았습니다.',
+          '**안전장치.** 사이트에 따르면 내장 안전장치가 삭제 명령을 점검하고 홈 폴더나 앱 설정을 겨냥한 삭제 명령은 거부합니다. 이 장치와 승인 확인이 얼마나 확실히 작동하는지는 테스트하지 않았습니다.',
           '**코드 서명.** 다운로드 페이지는 Windows 설치 프로그램이 아직 Windows가 인정하는 인증서로 서명되지 않았다고 하지만, 데스크톱 앱 README는 Windows와 macOS 빌드를 서명된 것으로 설명합니다. 두 출처가 서로 다르며, 설치 프로그램은 확인하지 않았습니다.',
           '**데이터의 행선지.** 문서는 세션을 보관하는 Local Operator 클라우드가 없다고 하지만 개인정보 처리방침은 Radient가 선택 서비스를 위해 수집할 수 있는 데이터를 나열합니다. 네트워크 트래픽은 검사하지 않았으므로 둘 사이의 경계는 제작사의 설명입니다.',
           '**버전 불일치.** 데스크톱 앱과 에이전트 런타임이 모두 2026년 12월 22일에 릴리스되었으므로, 다운로드 시점과 이 리뷰 사이에 기능이 바뀔 수 있습니다.',
@@ -2670,7 +2670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '호스팅 모델이 내 파일을 볼 수 있습니까?',
-            a: '에이전트가 읽은 부분은 볼 수 있습니다. 제작사 FAQ에 따르면 호스팅 모델은 대화와 답변을 위해 에이전트가 읽은 파일 내용을 받습니다. 로컬 모델은 이를 컴퓨터 안에 둡니다.',
+            a: '대화의 일부가 되는 내용만 볼 수 있습니다. 제작사 FAQ에 따르면 호스팅 모델은 대화의 일부가 되는 파일 내용까지 포함해 작업에 필요한 부분을 받습니다. 로컬 모델 서버는 대화를 컴퓨터 안에 둡니다.',
           },
           {
             q: '내 Mac 앱을 제어합니까?',
@@ -2686,7 +2686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'Local Operator는 릴리스가 잦고 MIT 라이선스인 방식으로, 코드를 작성하는 에이전트를 내 컴퓨터에서 실행하게 해 줍니다. 기본적으로 파일을 쓰거나 명령을 실행하기 전에 승인 단계가 있고 로컬 Ollama 모델도 쓸 수 있습니다. 반면 여기서는 테스트하지 않았고, 호스팅 모델은 대화와 에이전트가 읽은 파일 내용을 받으며, 다운로드 페이지는 Windows 설치 프로그램을 서명되지 않은 것으로 설명하고, 릴리스가 워낙 잦아 이 리뷰가 금방 낡을 것입니다. 자신의 파일에 쓸 그래픽 에이전트를 원하며, 민감한 일을 맡기기 전에 버전, 모델 설정, 웹 검색 설정, Mac 데스크톱 제어 권한을 확인할 Mac, Windows, Linux 사용자에게 맞습니다.',
+          'Local Operator는 릴리스가 잦고 MIT 라이선스인 방식으로, 코드를 작성하는 에이전트를 내 컴퓨터에서 실행하게 해 줍니다. 기본적으로 파일을 쓰거나 명령을 실행하기 전에 승인 단계가 있고 로컬 Ollama 모델도 쓸 수 있습니다. 반면 여기서는 테스트하지 않았고, 호스팅 모델은 대화의 일부가 되는 파일 내용까지 포함해 작업에 필요한 부분을 받으며, 다운로드 페이지는 Windows 설치 프로그램을 서명되지 않은 것으로 설명하고, 릴리스가 워낙 잦아 이 리뷰가 금방 낡을 것입니다. 자신의 파일에 쓸 그래픽 에이전트를 원하며, 민감한 일을 맡기기 전에 버전, 모델 설정, 웹 검색 설정, Mac 데스크톱 제어 권한을 확인할 Mac, Windows, Linux 사용자에게 맞습니다.',
       },
       sources: {
         id: 'sources',
@@ -2695,7 +2695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local Operator 웹사이트](https://local-operator.com) — 홈, 다운로드 페이지, 음성 페이지, 개인정보와 요금 섹션. 2026년 12월 22일에 읽음.',
           '[Local Operator 문서](https://docs.local-operator.com) — 컴퓨터 제어, 음성, FAQ 페이지. 2026년 12월 22일에 읽음.',
           '[local-operator-ui 릴리스](https://github.com/damianvtran/local-operator-ui/releases) — 데스크톱 앱 0.80.3과 설치 파일. 2026년 12월 22일 공개.',
-          '[local-operator 저장소](https://github.com/damianvtran/local-operator) — README, MIT 라이선스, 에이전트 런타임 0.130.9. 2026년 12월 22일에 읽음.',
+          '[local-operator 저장소](https://github.com/damianvtran/local-operator) — README, 안전 가이드, MIT 라이선스, 에이전트 런타임 0.130.9. 2026년 12월 22일에 읽음.',
           '[개인정보 처리방침](https://local-operator.com/privacy-policy) — 데이터 수집과 공유. 2026년 11월 24일자 방침.',
         ],
       },

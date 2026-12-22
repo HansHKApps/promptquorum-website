@@ -60,7 +60,7 @@ export const app: ToolRecord = {
     version: '0.80.3',
     versionSourceUrl: 'https://github.com/damianvtran/local-operator-ui/releases/tag/v0.80.3',
   },
-  verdict: 'Worth a look for Mac, Windows and Linux users who want a free, approval-gated agent that works on their own files and can run entirely on a local Ollama model, if they accept that a hosted model receives the conversation and any file content the agent reads, and that the project ships frequent releases.',
+  verdict: 'Worth a look for Mac, Windows and Linux users who want a free, approval-gated agent that works on their own files and can run on a local Ollama model, if they accept that a hosted model receives the parts of the task it needs, including file content that becomes part of the conversation, and that the project ships frequent releases.',
   lastVerifiedDate: '2026-12-22',
   lastUpstreamUpdate: '2026-12-22', // desktop app v0.80.3 published 2026-12-22T07:42Z; core v0.130.9 published 2026-12-22T15:07Z
   lastUpstreamUpdateSource: 'https://github.com/damianvtran/local-operator-ui/releases/tag/v0.80.3',
