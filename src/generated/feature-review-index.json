@@ -2099,6 +2099,56 @@
     "urlSlug": "voicetypr-review",
     "url": "/power-local-llm/voicetypr-review"
   },
+  "smart-second-brain": {
+    "cluster": "power-local-llm",
+    "urlSlug": "smart-second-brain-review",
+    "url": "/power-local-llm/smart-second-brain-review"
+  },
+  "openchatcut": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openchatcut-review",
+    "url": "/power-local-llm/openchatcut-review"
+  },
+  "miosub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "miosub-review",
+    "url": "/power-local-llm/miosub-review"
+  },
+  "smartsub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "smartsub-review",
+    "url": "/power-local-llm/smartsub-review"
+  },
+  "note-companion": {
+    "cluster": "power-local-llm",
+    "urlSlug": "note-companion-review",
+    "url": "/power-local-llm/note-companion-review"
+  },
+  "appflowy": {
+    "cluster": "power-local-llm",
+    "urlSlug": "appflowy-review",
+    "url": "/power-local-llm/appflowy-review"
+  },
+  "everywhere": {
+    "cluster": "power-local-llm",
+    "urlSlug": "everywhere-review",
+    "url": "/power-local-llm/everywhere-review"
+  },
+  "notegen": {
+    "cluster": "power-local-llm",
+    "urlSlug": "notegen-review",
+    "url": "/power-local-llm/notegen-review"
+  },
+  "airunner": {
+    "cluster": "power-local-llm",
+    "urlSlug": "airunner-review",
+    "url": "/power-local-llm/airunner-review"
+  },
+  "orcah-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "orcah-studio-review",
+    "url": "/power-local-llm/orcah-studio-review"
+  },
   "affine": {
     "cluster": "power-local-llm",
     "urlSlug": "affine-review",
@@ -2108,6 +2158,21 @@
     "cluster": "power-local-llm",
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
+  },
+  "kangaroo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kangaroo-review",
+    "url": "/power-local-llm/kangaroo-review"
+  },
+  "codepilot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "codepilot-review",
+    "url": "/power-local-llm/codepilot-review"
+  },
+  "row-bot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "row-bot-review",
+    "url": "/power-local-llm/row-bot-review"
   },
   "chat2db": {
     "cluster": "power-local-llm",
