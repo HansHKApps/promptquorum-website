@@ -459,6 +459,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a:
               'Article 4 of Regulation (EU) 2024/1689, as replaced by Regulation (EU) 2026/1744, requires providers and deployers to take measures that support AI literacy. Keep a record of the measures taken, for example training on prompt injection and on what the agent may and may not do.',
           },
+          {
+            q:
+              'Do local AI agents need a data processing agreement under Article 28 GDPR?',
+            a:
+              'PromptQuorum\'s reading: for the inference step, no contract with an AI vendor arises where model, tool servers and data run only in the controller\'s own infrastructure and no external service provider processes personal data. Whether hosting, backup or support with data access needs an Article 28(3) contract has to be assessed case by case. List these providers before you call the agent ‘local’. Not legal advice.',
+          },
+          {
+            q:
+              'Does the AI literacy duty also apply to small and medium-sized enterprises without a data protection department?',
+            a:
+              'PromptQuorum found no size threshold in the wording of Article 4 of Regulation (EU) 2024/1689 (read on 22 December 2026); whether relief for small and medium-sized enterprises applies elsewhere, PromptQuorum has not examined for this page. Whether a DPIA is needed depends on Article 35 GDPR, not on company size. External data protection advice can document the screening.',
+          },
         ],
       },
       relatedReading: {
@@ -1411,6 +1423,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a:
               'L\'article 4 du règlement (UE) 2024/1689, tel que remplacé par le règlement (UE) 2026/1744, prévoit que les fournisseurs et déployeurs prennent des mesures pour favoriser la maîtrise de l\'IA. Conservez une trace des mesures prises, par exemple une formation à l\'injection de prompt et à ce que l\'agent peut et ne peut pas faire.',
           },
+          {
+            q:
+              'Un contrat de sous-traitance selon l\'article 28 du RGPD est-il nécessaire pour des agents IA locaux ?',
+            a:
+              'Lecture de PromptQuorum : pour l\'étape d\'inférence, aucun contrat avec un fournisseur d\'IA n\'existe lorsque le modèle, les serveurs d\'outils et les données fonctionnent uniquement dans l\'infrastructure propre du responsable de traitement et qu\'aucun prestataire externe ne traite de données personnelles. La nécessité d\'un contrat au titre de l\'article 28, paragraphe 3 du RGPD pour l\'hébergement, la sauvegarde ou l\'assistance avec accès aux données doit être appréciée au cas par cas. Recensez ces prestataires avant de qualifier l\'agent de « local ». Ceci n\'est pas un conseil juridique.',
+          },
+          {
+            q:
+              'L\'obligation de maîtrise de l\'IA s\'applique-t-elle aussi aux petites et moyennes entreprises sans service de protection des données ?',
+            a:
+              'Dans le texte de l\'article 4 du règlement (UE) 2024/1689 (lu le 22 décembre 2026), PromptQuorum n\'a trouvé aucun seuil de taille ; PromptQuorum n\'a pas examiné, pour cette page, si des allègements pour les petites et moyennes entreprises existent ailleurs. La nécessité d\'une AIPD relève de l\'article 35 du RGPD et non de la taille de l\'entreprise. Un conseil externe en protection des données peut documenter l\'analyse préalable.',
+          },
         ],
       },
       relatedReading: {
@@ -1876,6 +1900,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a:
               '規則（EU）2024/1689の第4条は、規則（EU）2026/1744により置き換えられた後、提供者と導入者がAIリテラシーの向上を支援する措置を講じると定めています。プロンプトインジェクションや、エージェントにできること・できないことの研修など、講じた措置の記録を残してください。',
           },
+          {
+            q:
+              'ローカルAIエージェントでも、GDPR第28条に基づく処理委託契約は必要ですか？',
+            a:
+              'PromptQuorumの読み方：モデル、ツールサーバー、データが管理者自身のインフラ内だけで動き、外部の事業者が個人データを処理しない場合、推論の段階ではAIベンダーとの契約は生じません。ホスティング、バックアップ、データにアクセスするサポートについてGDPR第28条第3項の契約が必要かどうかは、個別に判断する必要があります。エージェントを「ローカル」と呼ぶ前に、これらの事業者を洗い出してください。法的助言ではありません。',
+          },
+          {
+            q:
+              '専任のデータ保護部門がない中小企業にも、AIリテラシーの義務は適用されますか？',
+            a:
+              'PromptQuorumは、規則（EU）2024/1689第4条の条文（2026年12月22日に読み取った）に規模の基準を見つけられませんでした。中小企業に対する軽減措置が別の箇所にあるかどうかは、PromptQuorumはこのページのために調べていません。DPIAが必要かどうかはGDPR第35条によって決まり、企業規模では決まりません。外部のデータ保護の専門家が事前審査を文書化する手助けができます。',
+          },
         ],
       },
       relatedReading: {
@@ -2333,6 +2369,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '关于AI素养我需要做什么？',
             a:
               '条例（EU）2024/1689的第4条经条例（EU）2026/1744替换后规定，提供者和部署者应采取措施支持AI素养的发展。请保留所采取措施的记录，例如关于提示词注入以及智能体能做什么、不能做什么的培训。',
+          },
+          {
+            q:
+              '本地AI智能体需要依据GDPR第28条签订处理者合同吗？',
+            a:
+              'PromptQuorum的解读：当模型、工具服务器和数据只在控制者自己的基础设施内运行，且没有外部服务提供者处理个人数据时，推理环节不会产生与AI供应商之间的合同。托管、备份或可访问数据的支持服务是否需要GDPR第28条第3款所指的合同，应逐案评估。在称智能体为“本地”之前，请先梳理这些服务提供者。这不是法律意见。',
+          },
+          {
+            q:
+              '没有专门数据保护部门的中小企业，是否也适用AI素养义务？',
+            a:
+              'PromptQuorum在条例（EU）2024/1689第4条的文本（2026年12月22日读取）中没有找到规模门槛；中小企业在其他条款中是否有减轻措施，PromptQuorum没有为本页研究。是否需要DPIA取决于GDPR第35条，而不是企业规模。外部数据保护顾问可以记录这一筛查。',
           },
         ],
       },
@@ -2805,6 +2853,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Qué debo hacer sobre la alfabetización en IA?',
             a:
               'El artículo 4 del Reglamento (UE) 2024/1689, tal como lo sustituye el Reglamento (UE) 2026/1744, dispone que los proveedores y responsables del despliegue adopten medidas para favorecer el desarrollo de la alfabetización en IA. Conserve constancia de las medidas adoptadas, por ejemplo formación sobre inyección de prompts y sobre lo que el agente puede y no puede hacer.',
+          },
+          {
+            q:
+              '¿Necesito un contrato de encargado del tratamiento según el artículo 28 del GDPR con agentes de IA locales?',
+            a:
+              'Lectura de PromptQuorum: para el paso de inferencia no surge un contrato con un proveedor de IA cuando el modelo, los servidores de herramientas y los datos funcionan solo en la infraestructura propia del responsable y ningún proveedor externo trata datos personales. Si el alojamiento, la copia de seguridad o el soporte con acceso a datos necesitan un contrato conforme al artículo 28, apartado 3 del GDPR, debe evaluarse caso por caso. Conviene registrar a esos proveedores antes de llamar «local» al agente. No es asesoramiento jurídico.',
+          },
+          {
+            q:
+              '¿Se aplica la obligación de alfabetización en IA también a pequeñas y medianas empresas sin departamento de protección de datos?',
+            a:
+              'En el texto del artículo 4 del Reglamento (UE) 2024/1689 (leído el 22 de diciembre de 2026), PromptQuorum no encontró ningún umbral de tamaño; si existen exenciones para pequeñas y medianas empresas en otro lugar, PromptQuorum no lo ha examinado para esta página. Si hace falta una EIPD depende del artículo 35 del GDPR y no del tamaño de la empresa. Un asesoramiento externo en protección de datos puede documentar la evaluación previa.',
           },
         ],
       },
@@ -3279,6 +3339,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a:
               'O artigo 4 do Regulamento (UE) 2024/1689, como substituído pelo Regulamento (UE) 2026/1744, dispõe que fornecedores e responsáveis pela implantação tomam medidas para promover o desenvolvimento da alfabetização em IA. Mantenha registro das medidas adotadas, por exemplo treinamento sobre injeção de prompt e sobre o que o agente pode e não pode fazer.',
           },
+          {
+            q:
+              'Preciso de um contrato de operador conforme o artigo 28 do GDPR com agentes de IA locais?',
+            a:
+              'Leitura do PromptQuorum: para a etapa de inferência, não surge contrato com um fornecedor de IA quando o modelo, os servidores de ferramentas e os dados funcionam apenas na infraestrutura própria do controlador e nenhum prestador externo trata dados pessoais. Se hospedagem, backup ou suporte com acesso a dados exigem um contrato conforme o artigo 28, nº 3 do GDPR, é preciso avaliar caso a caso. Convém registrar esses prestadores antes de chamar o agente de “local”. Não é aconselhamento jurídico.',
+          },
+          {
+            q:
+              'A obrigação de alfabetização em IA vale também para pequenas e médias empresas sem departamento de proteção de dados?',
+            a:
+              'No texto do artigo 4 do Regulamento (UE) 2024/1689 (lido em 22 de dezembro de 2026), o PromptQuorum não encontrou nenhum limite de tamanho; se existem alívios para pequenas e médias empresas em outro ponto, o PromptQuorum não examinou para esta página. A necessidade de uma avaliação de impacto depende do artigo 35 do GDPR, e não do tamanho da empresa. Uma consultoria externa de proteção de dados pode documentar a análise preliminar.',
+          },
         ],
       },
       relatedReading: {
@@ -3747,6 +3819,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a:
               'تنص المادة 4 من اللائحة (EU) 2024/1689، بعد استبدالها باللائحة (EU) 2026/1744، على أن المزوّدين وجهات النشر يتخذون تدابير لدعم تنمية محو أمية الذكاء الاصطناعي. احتفظ بسجل للتدابير المتخذة، مثل التدريب على حقن الأوامر وعلى ما يجوز للوكيل فعله وما لا يجوز.',
           },
+          {
+            q:
+              'هل أحتاج إلى عقد معالجة بموجب المادة 28 من GDPR مع وكلاء الذكاء الاصطناعي المحلي؟',
+            a:
+              'قراءة PromptQuorum: في خطوة الاستدلال لا ينشأ عقد مع مورّد ذكاء اصطناعي إذا كان النموذج وخوادم الأدوات والبيانات تعمل داخل بنية المسؤول عن المعالجة التحتية وحدها ولا يعالج أي مزوّد خدمة خارجي بيانات شخصية. أما ما إذا كانت الاستضافة أو النسخ الاحتياطي أو الدعم مع الوصول إلى البيانات تتطلب عقدًا بموجب المادة 28 الفقرة 3 من GDPR فيجب تقييمه حالة بحالة. يُستحسن تسجيل هؤلاء المزوّدين قبل وصف الوكيل بأنه «محلي». هذه ليست استشارة قانونية.',
+          },
+          {
+            q:
+              'هل يسري واجب محو أمية الذكاء الاصطناعي على الشركات الصغيرة والمتوسطة التي ليس لديها قسم لحماية البيانات؟',
+            a:
+              'لم يجد PromptQuorum في نص المادة 4 من اللائحة (EU) 2024/1689 (قُرئ في 22 ديسمبر 2026) أي حد للحجم؛ أما ما إذا كانت هناك تيسيرات للشركات الصغيرة والمتوسطة في موضع آخر فلم يفحصه PromptQuorum لهذه الصفحة. وتحديد الحاجة إلى تقييم الأثر يخضع للمادة 35 من GDPR لا لحجم الشركة. ويمكن لاستشارة خارجية في حماية البيانات أن توثّق الفحص الأولي.',
+          },
         ],
       },
       relatedReading: {
@@ -4214,6 +4298,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'AI 리터러시에 대해 무엇을 해야 합니까?',
             a:
               '규정(EU) 2026/1744로 대체된 규정(EU) 2024/1689 제4조는 제공자와 배포자가 AI 리터러시 개발을 지원하는 조치를 취한다고 정합니다. 프롬프트 인젝션이나 에이전트가 할 수 있는 일과 할 수 없는 일에 관한 교육 등, 취한 조치의 기록을 남기십시오.',
+          },
+          {
+            q:
+              '로컬 AI 에이전트에도 GDPR 제28조에 따른 처리 계약이 필요합니까?',
+            a:
+              'PromptQuorum의 해석: 모델, 도구 서버, 데이터가 컨트롤러 자체 인프라 안에서만 실행되고 외부 서비스 제공자가 개인 데이터를 처리하지 않는다면, 추론 단계에서는 AI 공급업체와의 계약이 생기지 않습니다. 호스팅, 백업, 데이터 접근이 있는 지원에 GDPR 제28조 제3항의 계약이 필요한지는 개별적으로 판단해야 합니다. 에이전트를 “로컬”이라고 부르기 전에 이러한 서비스 제공자를 파악해 두십시오. 법률 자문이 아닙니다.',
+          },
+          {
+            q:
+              '데이터 보호 전담 부서가 없는 중소기업에도 AI 리터러시 의무가 적용됩니까?',
+            a:
+              'PromptQuorum은 규정(EU) 2024/1689 제4조의 문언(2026년 12월 22일에 읽음)에서 규모 기준을 찾지 못했습니다. 중소기업에 대한 완화 규정이 다른 곳에 있는지는 PromptQuorum이 이 페이지를 위해 살펴보지 않았습니다. DPIA가 필요한지는 GDPR 제35조에 따라 정해지며 기업 규모에 따라 정해지지 않습니다. 외부 데이터 보호 전문가가 사전 검토를 문서화하는 데 도움을 줄 수 있습니다.',
           },
         ],
       },
