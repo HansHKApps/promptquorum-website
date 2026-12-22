@@ -995,6 +995,7 @@ const HUB_THEMES: Array<{
       'nutrient-review',
       'unstructured-review',
       'stirling-pdf-review',
+      'snapotter-review',
     ],
   },
   {
@@ -1308,6 +1309,7 @@ const HUB_THEMES: Array<{
       'translate-books-with-llms-review',
       'argos-translate-review',
       'libretranslate-review',
+      'lingarr-review',
       'linguister-review',
       'presenton-review',
       'genoffice-review',
@@ -1475,6 +1477,7 @@ const HUB_THEMES: Array<{
       'librephotos-review',
       'ente-photos-review',
       'immich-review',
+      'photonix-review',
       'facet-review',
       'home-gallery-review',
       'excire-foto-review',
