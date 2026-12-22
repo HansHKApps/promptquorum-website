@@ -260,6 +260,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'local-by-base-compute': 'local-by-base-compute',
   'apfel': 'apfel',
   'docmost': 'docmost',
+  'localsr': 'localsr',
   'mercury-cli': 'mercury-cli',
   'localbrief': 'localbrief',
   'vegaflow': 'vegaflow',
