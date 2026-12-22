@@ -239,6 +239,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'notely-voice': 'notely-voice',
   'voiceink': 'voiceink',
   'macparakeet': 'macparakeet',
+  'murmure': 'murmure',
   'affine': 'affine',
   'deepchat': 'deepchat',
   'frigate': 'frigate',

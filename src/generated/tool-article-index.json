@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 440,
+    "totalCount": 441,
     "capped": true
   },
   "llama.cpp": {
@@ -17892,6 +17892,28 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Murmure": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "murmure-review",
+        "title": "Murmure Review: Free Offline Dictation for Windows, Mac and Linux",
+        "url": "/power-local-llm/murmure-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 2,
