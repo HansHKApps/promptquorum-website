@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 231,
+    "totalCount": 232,
     "capped": true
   },
   "vLLM": {
@@ -5658,7 +5658,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 254,
+    "totalCount": 255,
     "capped": true
   },
   "Piper TTS": {
@@ -5953,6 +5953,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "loyal-ai-review",
+        "title": "Loyal Review (Formerly Underdog): Invite-Only Personal AI for Mac, Local by the Maker's Account",
+        "url": "/power-local-llm/loyal-ai-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-tts-mac",
         "title": "Best Local TTS Engine for Mac (2026): What Actually Uses Apple Silicon",
         "url": "/power-local-llm/best-local-tts-mac",
@@ -6014,17 +6022,9 @@
         "url": "/power-local-llm/coqui-tts-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "open-llm-vtuber-review",
-        "title": "Open-LLM-VTuber Review: Self-Hosted Voice Chat with a Live2D Avatar",
-        "url": "/power-local-llm/open-llm-vtuber-review",
-        "dateModified": "2026-12-12",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "StyleTTS 2": {

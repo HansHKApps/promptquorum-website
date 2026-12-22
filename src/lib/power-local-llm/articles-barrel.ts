@@ -65,6 +65,7 @@ import { article as a_aiko_review } from './articles/aiko-review'
 import { article as a_weesper_transcribe_review } from './articles/weesper-transcribe-review'
 import { article as a_wafflenote_review } from './articles/wafflenote-review'
 import { article as a_thunai_edge_review } from './articles/thunai-edge-review'
+import { article as a_loyal_ai_review } from './articles/loyal-ai-review'
 import { article as a_vostlinx_review } from './articles/vostlinx-review'
 import { article as a_outlier_review } from './articles/outlier-review'
 import { article as a_readanydoc_review } from './articles/readanydoc-review'
@@ -959,6 +960,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'weesper-transcribe-review':                     a_weesper_transcribe_review,
   'wafflenote-review':                             a_wafflenote_review,
   'thunai-edge-review': a_thunai_edge_review,
+  'loyal-ai-review': a_loyal_ai_review,
   'vostlinx-review':                               a_vostlinx_review,
   'outlier-review':                                a_outlier_review,
   'readanydoc-review':                             a_readanydoc_review,
