@@ -1434,8 +1434,12 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-11-27,hist-2026-11-27,/balcony-solar,376,375,8,9,2.1,2.4,,8209a349c,3dac1e679
 2026-12-21,maker-update,/power-local-llm/zero1llm-review,2206,2161,890,935,40.3,42.4,1,651d72821,
 2026-12-21,maker-update,/power-local-llm/best-local-llm-apps-android-2026,8809,9000,193,2,2.2,0.0,,651d72821,
+2026-12-22,batch3,https://www.promptquorum.com/power-local-llm/langchain-review,3399,4355,1064,108,31.3,3.2,2,5e41299d5,a9990f441
 2026-12-22,b3,/power-local-llm/on-device-llm-review,1978,2943,1046,81,52.9,4.1,2,6b73cac5d,24f95e858
 2026-12-22,batch3,https://www.promptquorum.com/balcony-solar/balcony-solar-payback-worth-it-2026,1874,2384,544,34,29.0,1.8,2,fb5a1ec58,236765400
 2026-12-22,batch3,/power-local-llm/linkwarden-review,2410,3032,681,59,28.3,2.4,2,dc2e73e3b,046b9b609
+2026-12-22,batch3,/power-local-llm/self-hosted-ai-starter-kit-review,4493,5633,1164,24,25.9,0.5,2,c2d18e976,63679a7f8
 2026-12-22,batch3,/power-local-llm/weaviate-review,4068,4884,876,60,21.5,1.5,2,c2d18e976,66751a5a0
 2026-12-22,batch3,/prompt-bites/q4-k-m-vs-q8-0,909,1576,748,81,82.3,8.9,2,95ed2efc5,024c780ad
+2026-12-22,snug-0.1.4,/power-local-llm/snug-protocol-review,4329,5551,1447,225,33.4,5.2,0,c379fa1e8,aac111089
+2026-12-22,founder-2026-12-22,/power-local-llm/vow-ask-your-files-review,1429,1664,243,8,17.0,0.6,,d9960dabc,f32f956ad
