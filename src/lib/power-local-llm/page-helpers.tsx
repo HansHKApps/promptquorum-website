@@ -1339,6 +1339,7 @@ const HUB_THEMES: Array<{
       'smartsub-review',
       'note-companion-review',
       'appflowy-review',
+      'everywhere-review',
       'airunner-review',
       'orcah-studio-review',
       'affine-review',

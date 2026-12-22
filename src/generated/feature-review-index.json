@@ -2119,6 +2119,11 @@
     "urlSlug": "appflowy-review",
     "url": "/power-local-llm/appflowy-review"
   },
+  "everywhere": {
+    "cluster": "power-local-llm",
+    "urlSlug": "everywhere-review",
+    "url": "/power-local-llm/everywhere-review"
+  },
   "airunner": {
     "cluster": "power-local-llm",
     "urlSlug": "airunner-review",
