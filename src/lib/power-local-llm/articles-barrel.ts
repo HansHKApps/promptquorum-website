@@ -103,6 +103,7 @@ import { article as a_lekh_ai_review } from './articles/lekh-ai-review'
 import { article as a_local_by_base_compute_review } from './articles/local-by-base-compute-review'
 import { article as a_apfel_review } from './articles/apfel-review'
 import { article as a_docmost_review } from './articles/docmost-review'
+import { article as a_localsr_review } from './articles/localsr-review'
 import { article as a_mercury_cli_review } from './articles/mercury-cli-review'
 import { article as a_localbrief_review } from './articles/localbrief-review'
 import { article as a_vegaflow_review } from './articles/vegaflow-review'
@@ -991,6 +992,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-by-base-compute-review': a_local_by_base_compute_review,
   'apfel-review': a_apfel_review,
   'docmost-review': a_docmost_review,
+  'localsr-review': a_localsr_review,
   'mercury-cli-review': a_mercury_cli_review,
   'localbrief-review': a_localbrief_review,
   'vegaflow-review': a_vegaflow_review,
