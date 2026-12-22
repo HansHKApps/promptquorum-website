@@ -258,6 +258,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'turnstone': 'turnstone',
   'lekh-ai': 'lekh-ai',
   'local-by-base-compute': 'local-by-base-compute',
+  'apfel': 'apfel',
   'docmost': 'docmost',
   'localdive': 'localdive',
   'dux': 'dux',

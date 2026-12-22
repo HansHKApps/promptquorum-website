@@ -865,6 +865,7 @@ const HUB_THEMES: Array<{
       'clawrouter-review',
       'cc-switch-review',
       'kserve-review',
+      'apfel-review',
       'shimmy-review',
       'lorax-review',
       'rapid-mlx-review',
