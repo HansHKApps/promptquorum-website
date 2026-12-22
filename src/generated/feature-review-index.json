@@ -2159,6 +2159,11 @@
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
   },
+  "qownnotes": {
+    "cluster": "power-local-llm",
+    "urlSlug": "qownnotes-review",
+    "url": "/power-local-llm/qownnotes-review"
+  },
   "kelivo": {
     "cluster": "power-local-llm",
     "urlSlug": "kelivo-review",
