@@ -18341,6 +18341,20 @@
     "totalCount": 1,
     "capped": false
   },
+  "SilverBullet": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "silverbullet-review",
+        "title": "SilverBullet Review: Markdown Knowledge Base with Optional Local Semantic Search and an MCP Server",
+        "url": "/power-local-llm/silverbullet-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Netron": {
     "articles": [
       {
