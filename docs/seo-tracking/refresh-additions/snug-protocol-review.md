@@ -1,0 +1,576 @@
+
+## 2026-12-22 (vs d9960dabc)
+- @/lib/power-local-llm/app-facts
+- What Is Snug Protocol? Portable AI-Built Apps Explained
+- Snug Protocol ([snugprotocol.org](https://snugprotocol.org)) is an open specification for small apps that an AI agent builds from a description, that borrow the host\'s AI model at runtime, and that keep their data in one file the user owns. This feature explains the design, covers what version 0.1.
+- What is Snug Protocol? An open protocol for AI-built apps kept in a portable .snug file: how it works, Mac app 0.1.4, security and what is unproven.
+- What is Snug Protocol? An early open protocol for AI-built personal apps kept in a portable .snug file. How it works, version 0.1.4, security and open questions.
+- **Snug Protocol is an open, MIT-licensed specification for small AI-built apps that borrow their host\'s AI model at runtime and keep their data in one portable file the user owns.** It is early: specification 1.3, macOS app 0.1.4 (released 25 October 2026), and no independent adoption shown.
+- Hosted models, including a ChatGPT plan since version 0.1.4, still receive whatever an app sends them
+- The specification is at version 1.3 (12 October 2026) in the project\'s specification repository; the maker describes the implementation as pre-1.0
+- The macOS app is at version 0.1.4 (25 October 2026), which adds a ChatGPT-plan sign-in, scheduled runs, user-approved reads between apps and home-network access; none of it was tested here
+- **In plain terms:** you describe a small tool, such as a budget tracker or a reading log, an AI agent builds it, and the tool and everything it records stay in one file on your disk; the project\'s site names budget trackers, reading logs, personal CRMs and family organizers as typical examples
+- **The specification has seven parts, and each one fixes a different layer of how apps, hosts and the user file interact.** Version 1.3, dated 12 October 2026, is published in the [specification repository](https://github.com/snugprotocol/spec); the [documentation site](https://snugprotocol.org/docs/
+- **Part VI, access between apps:** how one app can read another app\'s tables, or change them if the user allows it, only under a grant the user creates; added in 1.1, widened in 1.2 and 1.3, and described here from the specification\'s overview of the model
+- **Part VII, conformance:** what a compatible implementation must do; its text was not read for this feature
+- In the 1.3 stability table, Parts I to V are normative, Part VI is normative from 1.1 and was widened in 1.2 and 1.3, and the section on standing approvals (§17) is the one part marked provisional.
+- **An app is one HTML file that talks to its host through typed frames; specification 1.3 defines fifteen, all published as JSON Schemas.** The concept page and the project\'s home page still list thirteen frames in six families; the two additional frames are the access pair added in 1.1. The app nev
+- **Access between apps:** `snug:access-request` and `snug:access-response`, with which a reader app asks to read, and if the user allows it change, rows that another app holds, under a grant the user creates on the host\'s own screen
+- **Maturity:** version 0.1.4, one maintainer, no second host and no independent audit, so portability between hosts is unproven
+- **Version 0.1.4 of the macOS app, released on 25 October 2026, adds a ChatGPT-plan sign-in, scheduled runs, user-approved reads between apps and access to home-network devices.** The items below come from the notes published with the release; none of these features was tested here.
+- **ChatGPT plan (preview):** sign in with an existing ChatGPT account from the welcome screen or Settings, and apps then run on that plan; the user picks a model and a thinking level from those the plan offers
+- **Schedules:** a morning forecast, a weekly summary or an hourly check can run on its own, whether or not its app is open, and report inside Snug or with a Mac notification. Schedules run while Snug itself is open; for a run that came due while it was closed, the user chooses to be asked, to run onc
+- **Reads between apps:** an app can read another app\'s data only when the user allows it, for a chosen time (while it is open, a day, a week or until stopped); every read is logged and can be stopped at any moment. According to the release notes, an app\'s access is read-only, while the specificatio
+- **Cross-app chat:** the chat knows what other apps share with the current one, can fetch fresh data before it answers and can propose a change to another app, which happens only on approval and comes with an undo
+- **Home network:** apps can reach devices by IP address over plain http, such as a Home Assistant hub or a Shelly switch; the notes say the rule meant to allow this never matched before. Secure https connections work on any port
+- **Fix:** the chat beside an app keeps its message box in view instead of pushing it below the bottom of the window
+- Source: the notes in the [v0.1.4 release on GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4). The project\'s threat model, version 3.15 of 21 December 2026, covers the ChatGPT-plan mode, scheduling and access between apps.
+- **ChatGPT plan (since 0.1.4):** a third option signs in with the user\'s own ChatGPT account, so requests go to OpenAI under that account; this is a hosted path, and the release notes say the user\'s ChatGPT data controls apply
+- **Data use on that route:** the project\'s threat model notes that OpenAI\'s documents do not state which training or retention rules govern it, and tells users to assume their ChatGPT data controls apply
+- **Credentials:** keys are stored in your own .snug file and attached by your machine rather than by a Snug server, according to the download page; the ChatGPT-plan sign-in is the exception, kept in a separate file beside the user file, outside the passphrase protection and not encrypted, according t
+- **Snug documents its security design in a public threat model, but that document is the project\'s own and no independent audit was found.** The threat model, version 3.15 of 21 December 2026, says it makes no claim of formal verification, external audit or bug bounty and calls the project solo-main
+- **Plain http:** the desktop app\'s native fetch allows plain http only to private-network addresses, and https on any port but not to loopback or link-local addresses
+- **Between apps:** an app reads another app\'s tables only under a grant the user creates on the host\'s own screen, on a scratch copy with credential columns withheld, logged on the source app\'s history and revocable from either app or Settings; the specification adds optional writes that are journ
+- **Accepted risks:** the document lists residual risks, among them that third parties\' messages can reach an LLM when an app reads a messaging store, that one integrity check catches a partial copy but not another process running as the same user, and that the ChatGPT-plan session file is plaintext 
+- **Updates:** the app checks github.com for a new version each time it starts, which can be turned off in Settings; update files are signed and nothing installs without a click, according to the download page and the project\'s privacy statement
+- [Snug.dmg](https://snugprotocol.org/download/), version 0.1.4
+- [Specification 1.3](https://github.com/snugprotocol/spec)
+- [docs/threat-model.md](https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md)
+- [v0.1.4 on GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)
+- Read on 22 December 2026: macOS app 0.1.4, released 25 October 2026 (the in-app notes list 24 October), after 0.1.3 on 5 September 2026. No later app release exists, but the newest change in the repository is dated 22 December 2026. The download page states no price and no minimum macOS version and 
+- **The specification is published and versioned, but the surrounding ecosystem is a single project.** The repository was created on 31 July 2026, and the macOS app had five releases between 25 August and 25 October 2026, none since.
+- Version 1.3 (12 October 2026) in the spec repository; the docs site shows 1.0
+- macOS app 0.1.4 (25 October 2026); pre-1.0 per the maker
+- Five, from 25 August to 25 October 2026; none since
+-  stars, 0 forks, 10 open issues, 9 open pull requests
+- None found; the threat model is self-published and claims none
+- GitHub counts were read on 22 December 2026 and will change.
+- **Hands-on behavior:** PromptQuorum has not installed or run the macOS app or the Playground, so the 0.1.4 features (ChatGPT-plan sign-in, schedules, reads between apps, home-network access) are described from the project\'s own notes only
+- **Security:** no independent audit or penetration test, which the threat model itself does not claim; that document is about 260,000 characters long and was read only in part
+- **Specification depth:** Part IV and the concept pages were read in full; for 1.3 the specification\'s header, stability table, frame list and Part VI model were read, but not the other parts, and only the schemas for two frames were checked. The documentation site still describes specification 1.0 
+- No evidence supports that yet. It is better described as an emerging open protocol with one maintainer and a published, versioned specification (version 1.3).
+- Each message is a versioned JSON frame with a type such as snug:app-message, a request ID, the app ID and an action. The specification publishes a JSON Schema for every frame type (15 in specification 1.3; the documentation\'s concept page still lists 13), but its docs show no sample message, so the
+- What is Snug, in plain words?
+- Snug is a set of rules for small apps that an AI builds for you. The app, its data and its chat history live in one file on your computer, and whichever program opens the file supplies the AI. It is a protocol, so Snug is neither an AI model nor a single app.
+- Where is the Snug source code on GitHub?
+- The reference implementation, including the macOS app, is at [github.com/snugprotocol/snug](https://github.com/snugprotocol/snug) under the MIT license. The specification and its JSON Schemas are at [github.com/snugprotocol/spec](https://github.com/snugprotocol/spec).
+- What changed in Snug 0.1.4?
+- Version 0.1.4 of the macOS app, released on 25 October 2026, added a sign-in with a ChatGPT plan, scheduled runs, user-approved reads between apps and access to home-network devices over plain http. These are the release notes\' claims; PromptQuorum did not test them.
+- Does signing in with a ChatGPT plan keep Snug local?
+- No. With a ChatGPT plan, requests go to OpenAI under your ChatGPT account, so it is a hosted path. Only a local OpenAI-compatible endpoint, such as a model served through Ollama, keeps inference on your own machine.
+- Can one Snug app read another app\'s data?
+- Only under a grant that you create on the host\'s own screen, for a time you choose, with every read logged and revocable. According to the 0.1.4 release notes the access is read-only; the specification also defines optional writes that can be undone.
+- https://github.com/snugprotocol/spec
+- Snug Specification Repository
+- Specification 1.3 (SPEC.md), the JSON Schemas and the whitepaper.
+- https://github.com/snugprotocol/snug/releases/tag/v0.1.4
+- The release page and notes for version 0.1.4 of the macOS app.
+- https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md
+- The project\'s own threat model, version 3.15.
+- Snug Protocol is an early open protocol for AI-built personal apps stored in a portable .snug file. How it works, local-model use, security design, what version 0.1.4 added, and what is unproven.
+- Das Snug Protocol ([snugprotocol.org](https://snugprotocol.org)) ist eine offene Spezifikation für kleine Apps, die ein KI-Agent aus einer Beschreibung erstellt, die zur Laufzeit das KI-Modell des Hosts mitnutzen und deren Daten in einer einzigen Datei liegen, die dem Nutzer gehört. Dieser Beitrag e
+- **Das Snug Protocol ist eine offene, MIT-lizenzierte Spezifikation für kleine KI-erstellte Apps, die zur Laufzeit das KI-Modell ihres Hosts mitnutzen und ihre Daten in einer portablen Datei halten, die dem Nutzer gehört.** Es ist noch früh: Spezifikation 1.3, macOS-App 0.1.4 (veröffentlicht am 25. O
+- MIT-lizenzierter Code; das Projekt nennt keinen Preis für die macOS-App
+- Gehostete Modelle, seit Version 0.1.4 auch ein ChatGPT-Abo, erhalten weiterhin alles, was eine App ihnen sendet
+- Was Version 0.1.4 ergänzt hat
+- Die Spezifikation liegt in Version 1.3 (12. Oktober 2026) im Spezifikations-Repository des Projekts vor; der Entwickler beschreibt die Implementierung als Pre-1.0
+- Die macOS-App liegt in Version 0.1.4 (25. Oktober 2026) vor; sie ergänzt die Anmeldung mit einem ChatGPT-Abo, geplante Ausführungen, vom Nutzer freigegebenes Lesen zwischen Apps und Zugriff auf das Heimnetz; nichts davon wurde hier getestet
+- **In einfachen Worten:** Sie beschreiben ein kleines Werkzeug, etwa einen Ausgaben-Tracker oder ein Leselogbuch, ein KI-Agent baut es, und das Werkzeug samt allem, was es aufzeichnet, bleibt in einer einzigen Datei auf Ihrer Festplatte; die Website des Projekts nennt Budget-Tracker, Leselogs, persön
+- **Die Spezifikation besteht aus sieben Teilen, und jeder legt eine andere Ebene fest, auf der Apps, Hosts und die Nutzerdatei zusammenspielen.** Version 1.3 vom 12. Oktober 2026 ist im [Spezifikations-Repository](https://github.com/snugprotocol/spec) veröffentlicht; die [Dokumentationsseite](https:/
+- **Teil VI, Zugriff zwischen Apps:** wie eine App die Tabellen einer anderen App lesen oder, wenn der Nutzer es erlaubt, ändern kann, und zwar nur mit einer Freigabe, die der Nutzer erteilt; in 1.1 hinzugekommen, in 1.2 und 1.3 erweitert und hier nach der Übersicht der Spezifikation über das Modell b
+- **Teil VII, Konformität:** was eine kompatible Implementierung leisten muss; der Text wurde für diesen Beitrag nicht gelesen
+- In der Stabilitätstabelle von 1.3 sind die Teile I bis V normativ, Teil VI ist ab 1.1 normativ und wurde in 1.2 und 1.3 erweitert, und der Abschnitt zu dauerhaften Freigaben (§17) ist der einzige als vorläufig gekennzeichnete Teil.
+- **Eine App ist eine einzelne HTML-Datei, die über typisierte Frames mit ihrem Host spricht; Spezifikation 1.3 definiert fünfzehn, alle als JSON-Schemas veröffentlicht.** Die Konzeptseite und die Startseite des Projekts listen weiterhin dreizehn Frames in sechs Familien; die zwei zusätzlichen Frames 
+- **Zugriff zwischen Apps:** `snug:access-request` und `snug:access-response`, mit denen eine lesende App darum bittet, Zeilen einer anderen App zu lesen und, wenn der Nutzer es erlaubt, zu ändern, und zwar mit einer Freigabe, die der Nutzer auf dem eigenen Bildschirm des Hosts erteilt
+- **Reife:** Version 0.1.4, ein Maintainer, kein zweiter Host und kein unabhängiges Audit, sodass die Portabilität zwischen Hosts unbelegt ist
+- Was Version 0.1.4 ergänzt hat
+- **Version 0.1.4 der macOS-App, veröffentlicht am 25. Oktober 2026, ergänzt die Anmeldung mit einem ChatGPT-Abo, geplante Ausführungen, vom Nutzer freigegebenes Lesen zwischen Apps und Zugriff auf Geräte im Heimnetz.** Die folgenden Punkte stammen aus den mit dem Release veröffentlichten Hinweisen; k
+- **ChatGPT-Abo (Vorschau):** Anmeldung mit einem bestehenden ChatGPT-Konto auf dem Willkommensbildschirm oder in den Einstellungen; die Apps laufen dann auf diesem Abo, und der Nutzer wählt ein Modell und eine Denkstufe aus dem Angebot des Abos
+- **Zeitpläne:** Eine Morgenvorhersage, eine Wochenzusammenfassung oder eine stündliche Prüfung kann von selbst laufen, unabhängig davon, ob die zugehörige App geöffnet ist, und meldet sich in Snug oder per Mac-Benachrichtigung. Zeitpläne laufen, solange Snug selbst geöffnet ist; bei einem Lauf, der f
+- **Lesen zwischen Apps:** Eine App kann die Daten einer anderen App nur lesen, wenn der Nutzer es erlaubt, für einen gewählten Zeitraum (solange sie geöffnet ist, einen Tag, eine Woche oder bis zum Widerruf); jeder Lesevorgang wird protokolliert und lässt sich jederzeit stoppen. Laut den Release Note
+- **App-übergreifender Chat:** Der Chat weiß, was andere Apps mit der aktuellen teilen, kann vor der Antwort frische Daten abrufen und eine Änderung an einer anderen App vorschlagen, die erst nach Freigabe erfolgt und mit einer Rückgängig-Funktion kommt
+- **Heimnetz:** Apps können Geräte per IP-Adresse über einfaches http erreichen, etwa einen Home-Assistant-Hub oder einen Shelly-Schalter; laut den Hinweisen traf die dafür gedachte Regel bisher nie zu. Sichere https-Verbindungen funktionieren auf jedem Port
+- **Fehlerbehebung:** Der Chat neben einer App hält sein Nachrichtenfeld im Blick, statt es unter den unteren Fensterrand zu schieben
+- Quelle: die Hinweise im [Release v0.1.4 auf GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4). Das Threat Model des Projekts, Version 3.15 vom 21. Dezember 2026, behandelt den ChatGPT-Abo-Modus, Zeitpläne und den Zugriff zwischen Apps.
+- **ChatGPT-Abo (seit 0.1.4):** Als dritte Möglichkeit meldet sich die App mit dem eigenen ChatGPT-Konto des Nutzers an, sodass Anfragen unter diesem Konto an OpenAI gehen; das ist ein gehosteter Weg, und laut den Release Notes gelten die ChatGPT-Datenschutzeinstellungen des Nutzers
+- **Datennutzung auf diesem Weg:** Laut Threat Model des Projekts legen die Dokumente von OpenAI nicht fest, welche Regeln zu Training oder Speicherung hierfür gelten; Nutzern wird geraten, davon auszugehen, dass ihre ChatGPT-Datenschutzeinstellungen gelten
+- **Zugangsdaten:** Schlüssel liegen laut Download-Seite in Ihrer eigenen .snug-Datei und werden von Ihrem Rechner statt von einem Snug-Server angehängt; die Anmeldung mit dem ChatGPT-Abo ist laut Threat Model die Ausnahme: Sie liegt in einer separaten Datei neben der Nutzerdatei, außerhalb des Passph
+- **Snug dokumentiert sein Sicherheitsdesign in einem öffentlichen Threat Model, doch dieses Dokument stammt vom Projekt selbst, und ein unabhängiges Audit wurde nicht gefunden.** Das Threat Model, Version 3.15 vom 21. Dezember 2026, erklärt, dass es keine formale Verifikation, kein externes Audit und
+- **Einfaches http:** Der native Fetch der Desktop-App erlaubt einfaches http nur zu Adressen im privaten Netz und https auf jedem Port, aber nicht zu Loopback- oder Link-Local-Adressen
+- **Zwischen Apps:** Eine App liest die Tabellen einer anderen App nur mit einer Freigabe, die der Nutzer auf dem eigenen Bildschirm des Hosts erteilt, auf einer Arbeitskopie, bei der Spalten mit Zugangsdaten zurückgehalten werden, protokolliert im Verlauf der Quell-App und widerrufbar aus beiden Apps
+- **Akzeptierte Risiken:** Das Dokument listet Restrisiken auf, darunter, dass Nachrichten Dritter ein LLM erreichen können, wenn eine App einen Nachrichtenspeicher liest, dass eine Integritätsprüfung eine Teilkopie erkennt, aber keinen anderen Prozess, der unter demselben Benutzerkonto läuft, und das
+- **Updates:** Die App prüft bei jedem Start auf github.com, ob es eine neue Version gibt; das lässt sich in den Einstellungen abschalten. Update-Dateien sind signiert, und nichts wird ohne Klick installiert, laut Download-Seite und Datenschutzerklärung des Projekts
+- [Snug.dmg](https://snugprotocol.org/download/), Version 0.1.4
+- [Spezifikation 1.3](https://github.com/snugprotocol/spec)
+- [docs/threat-model.md](https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md)
+- [v0.1.4 auf GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)
+- Gelesen am 22. Dezember 2026: macOS-App 0.1.4, veröffentlicht am 25. Oktober 2026 (die In-App-Hinweise nennen den 24. Oktober), nach 0.1.3 am 5. September 2026. Eine spätere App-Version gibt es nicht, das Repository wurde aber zuletzt am 22. Dezember 2026 aktualisiert. Die Download-Seite nennt weder
+- **Die Spezifikation ist veröffentlicht und versioniert, das Umfeld besteht jedoch aus einem einzigen Projekt.** Das Repository wurde am 31. Juli 2026 angelegt, und die macOS-App erhielt zwischen dem 25. August und dem 25. Oktober 2026 fünf Releases, seither keines.
+- Version 1.3 (12. Oktober 2026) im Spezifikations-Repository; die Doku-Seite zeigt 1.0
+- macOS-App 0.1.4 (25. Oktober 2026); laut Entwickler Pre-1.0
+- Fünf, vom 25. August bis 25. Oktober 2026; seither keines
+-  Sterne, 0 Forks, 10 offene Issues, 9 offene Pull Requests
+- Letzte Repository-Aktualisierung
+- Keines gefunden; Threat Model selbst veröffentlicht, ohne Audit-Anspruch
+- Die GitHub-Zahlen wurden am 22. Dezember 2026 abgelesen und werden sich ändern.
+- **Verhalten im Praxistest:** PromptQuorum hat weder die macOS-App noch den Playground installiert oder ausgeführt; die Funktionen von 0.1.4 (Anmeldung mit ChatGPT-Abo, Zeitpläne, Lesen zwischen Apps, Zugriff auf das Heimnetz) sind daher nur nach den eigenen Hinweisen des Projekts beschrieben
+- **Sicherheit:** kein unabhängiges Audit und kein Penetrationstest, was das Threat Model selbst auch nicht beansprucht; das Dokument umfasst rund 260.000 Zeichen und wurde nur teilweise gelesen
+- **Tiefe der Spezifikation:** Teil IV und die Konzeptseiten wurden vollständig gelesen; für 1.3 wurden der Kopf, die Stabilitätstabelle, die Frame-Liste und das Modell von Teil VI gelesen, nicht aber die übrigen Teile, und es wurden nur die Schemas für zwei Frames geprüft. Die Dokumentationsseite bes
+- Dafür gibt es bislang keine Belege. Treffender ist die Beschreibung als entstehendes offenes Protokoll mit einem Maintainer und einer veröffentlichten, versionierten Spezifikation (Version 1.3).
+- Jede Nachricht ist ein versionierter JSON-Frame mit einem Typ wie snug:app-message, einer Anfrage-ID, der App-ID und einer Aktion. Die Spezifikation veröffentlicht ein JSON-Schema für jeden Frame-Typ (15 in Spezifikation 1.3; die Konzeptseite der Dokumentation listet weiterhin 13), zeigt in ihrer Do
+- Was ist Snug in einfachen Worten?
+- Snug ist ein Regelwerk für kleine Apps, die eine KI für Sie baut. Die App, ihre Daten und ihr Chatverlauf liegen in einer einzigen Datei auf Ihrem Computer, und das Programm, das die Datei öffnet, stellt die KI bereit. Es ist ein Protokoll; Snug ist also weder ein KI-Modell noch eine einzelne App.
+- Wo liegt der Snug-Quellcode auf GitHub?
+- Die Referenzimplementierung samt macOS-App liegt unter [github.com/snugprotocol/snug](https://github.com/snugprotocol/snug) und steht unter der MIT-Lizenz. Die Spezifikation und ihre JSON-Schemas liegen unter [github.com/snugprotocol/spec](https://github.com/snugprotocol/spec).
+- Was hat sich in Snug 0.1.4 geändert?
+- Version 0.1.4 der macOS-App, veröffentlicht am 25. Oktober 2026, ergänzte die Anmeldung mit einem ChatGPT-Abo, geplante Ausführungen, vom Nutzer freigegebenes Lesen zwischen Apps und Zugriff auf Geräte im Heimnetz über einfaches http. Das sind Angaben der Release Notes; PromptQuorum hat sie nicht ge
+- Bleibt Snug lokal, wenn ich mich mit einem ChatGPT-Abo anmelde?
+- Nein. Mit einem ChatGPT-Abo gehen Anfragen unter Ihrem ChatGPT-Konto an OpenAI, es ist also ein gehosteter Weg. Nur ein lokaler OpenAI-kompatibler Endpunkt, etwa ein über Ollama bereitgestelltes Modell, hält die Inferenz auf Ihrem eigenen Rechner.
+- Kann eine Snug-App die Daten einer anderen App lesen?
+- Nur mit einer Freigabe, die Sie auf dem eigenen Bildschirm des Hosts erteilen, für eine von Ihnen gewählte Zeit, wobei jeder Lesevorgang protokolliert wird und widerrufbar ist. Laut den Release Notes zu 0.1.4 ist der Zugriff nur lesend; die Spezifikation definiert außerdem optionale Schreibzugriffe,
+- https://github.com/snugprotocol/spec
+- Snug-Spezifikations-Repository
+- Spezifikation 1.3 (SPEC.md), die JSON-Schemas und das Whitepaper.
+- https://github.com/snugprotocol/snug/releases/tag/v0.1.4
+- Die Release-Seite und die Hinweise zu Version 0.1.4 der macOS-App.
+- https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md
+- Das eigene Threat Model des Projekts, Version 3.15.
+- Snug Protocol ([snugprotocol.org](https://snugprotocol.org)) est une spécification ouverte pour de petites applications qu\'un agent IA construit à partir d\'une description, qui empruntent le modèle d\'IA de l\'hôte pendant leur exécution et qui conservent leurs données dans un seul fichier apparte
+- **Snug Protocol est une spécification ouverte, sous licence MIT, pour de petites applications créées par IA qui empruntent le modèle d\'IA de leur hôte et gardent leurs données dans un seul fichier portable appartenant à l\'utilisateur.** Projet récent : spécification 1.3, application macOS 0.1.4, a
+- Les modèles hébergés, y compris un abonnement ChatGPT depuis la version 0.1.4, reçoivent toujours tout ce qu\'une application leur envoie
+- Ce qu\'a ajouté la version 0.1.4
+- La spécification est à la version 1.3 (12 octobre 2026) dans le dépôt de spécification du projet ; le créateur décrit l\'implémentation comme antérieure à la 1.0
+- L\'application macOS est à la version 0.1.4 (25 octobre 2026), qui ajoute une connexion avec un abonnement ChatGPT, des exécutions planifiées, la lecture entre applications approuvée par l\'utilisateur et l\'accès au réseau domestique ; rien de tout cela n\'a été testé ici
+- **En termes simples :** vous décrivez un petit outil, par exemple un suivi de budget ou un journal de lecture, un agent IA le construit, et l\'outil avec tout ce qu\'il enregistre reste dans un seul fichier sur votre disque ; le site du projet cite les suivis de budget, les journaux de lecture, les 
+- **La spécification comprend sept parties, et chacune fixe une couche différente de l\'interaction entre applications, hôtes et fichier utilisateur.** La version 1.3, datée du 12 octobre 2026, est publiée dans le [dépôt de la spécification](https://github.com/snugprotocol/spec) ; le [site de document
+- **Partie VI, l\'accès entre applications :** comment une application peut lire les tables d\'une autre, ou les modifier si l\'utilisateur l\'autorise, uniquement au titre d\'une autorisation que l\'utilisateur crée ; ajoutée en 1.1, élargie en 1.2 et 1.3, et décrite ici d\'après la présentation du m
+- **Partie VII, la conformité :** ce qu\'une implémentation compatible doit faire ; son texte n\'a pas été lu pour cet article
+- Dans le tableau de stabilité de la 1.3, les parties I à V sont normatives, la partie VI est normative à partir de la 1.1 et a été élargie en 1.2 et 1.3, et la section sur les approbations permanentes (§17) est la seule partie marquée comme provisoire.
+- **Une application est un seul fichier HTML qui dialogue avec son hôte par des trames typées ; la spécification 1.3 en définit quinze, toutes publiées sous forme de schémas JSON.** La page de concepts et la page d\'accueil du projet en recensent toujours treize, en six familles ; les deux trames supp
+- **Accès entre applications :** `snug:access-request` et `snug:access-response`, par lesquelles une application lectrice demande à lire, et si l\'utilisateur l\'autorise à modifier, des lignes qu\'une autre application détient, au titre d\'une autorisation que l\'utilisateur crée sur l\'écran propre 
+- **Maturité :** version 0.1.4, un seul mainteneur, aucun second hôte et aucun audit indépendant ; la portabilité entre hôtes n\'est donc pas prouvée
+- Ce qu\'a ajouté la version 0.1.4
+- **La version 0.1.4 de l\'application macOS, publiée le 25 octobre 2026, ajoute une connexion avec un abonnement ChatGPT, des exécutions planifiées, la lecture entre applications approuvée par l\'utilisateur et l\'accès aux appareils du réseau domestique.** Les points ci-dessous proviennent des notes
+- **Abonnement ChatGPT (aperçu) :** connexion avec un compte ChatGPT existant depuis l\'écran d\'accueil ou les Réglages ; les applications fonctionnent alors sur cet abonnement, et l\'utilisateur choisit un modèle et un niveau de réflexion parmi ceux que l\'abonnement propose
+- **Planifications :** une prévision du matin, un résumé hebdomadaire ou une vérification horaire peut s\'exécuter seul, que son application soit ouverte ou non, et signaler le résultat dans Snug ou par une notification Mac. Les planifications s\'exécutent tant que Snug lui-même est ouvert ; pour une 
+- **Lecture entre applications :** une application ne peut lire les données d\'une autre que si l\'utilisateur l\'autorise, pour une durée choisie (tant qu\'elle est ouverte, un jour, une semaine ou jusqu\'à arrêt) ; chaque lecture est journalisée et peut être arrêtée à tout moment. D\'après les notes
+- **Conversation entre applications :** la conversation sait ce que d\'autres applications partagent avec l\'application en cours, peut récupérer des données fraîches avant de répondre et peut proposer une modification d\'une autre application, qui n\'a lieu qu\'après approbation et s\'accompagne d\'u
+- **Réseau domestique :** les applications peuvent joindre des appareils par leur adresse IP en http simple, par exemple un hub Home Assistant ou un interrupteur Shelly ; d\'après les notes, la règle censée l\'autoriser ne correspondait jamais auparavant. Les connexions https sécurisées fonctionnent s
+- **Correctif :** la conversation à côté d\'une application garde sa zone de saisie visible au lieu de la repousser sous le bas de la fenêtre
+- Source : les notes de la [version v0.1.4 sur GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4). Le modèle de menaces du projet, version 3.15 du 21 décembre 2026, couvre le mode abonnement ChatGPT, la planification et l\'accès entre applications.
+- **Abonnement ChatGPT (depuis la 0.1.4) :** une troisième option se connecte avec le propre compte ChatGPT de l\'utilisateur, de sorte que les requêtes partent vers OpenAI sous ce compte ; c\'est une voie hébergée, et selon les notes de version les réglages de données ChatGPT de l\'utilisateur s\'app
+- **Usage des données sur cette voie :** le modèle de menaces du projet relève que les documents d\'OpenAI n\'indiquent pas quelles règles d\'entraînement ou de conservation s\'appliquent, et invite les utilisateurs à supposer que leurs réglages de données ChatGPT s\'appliquent
+- **Identifiants :** les clés sont stockées dans votre propre fichier .snug et jointes aux requêtes par votre machine plutôt que par un serveur Snug, d\'après la page de téléchargement ; la connexion avec un abonnement ChatGPT fait exception, d\'après le modèle de menaces : elle est conservée dans un 
+- **Snug documente sa conception de la sécurité dans un modèle de menaces public, mais ce document émane du projet lui-même et aucun audit indépendant n\'a été trouvé.** Le modèle de menaces, version 3.15 du 21 décembre 2026, indique qu\'il ne revendique ni vérification formelle, ni audit externe, ni 
+- **http simple :** le fetch natif de l\'application de bureau n\'autorise le http simple que vers les adresses de réseau privé, et le https sur n\'importe quel port, mais pas vers les adresses de bouclage ni de lien local
+- **Entre applications :** une application ne lit les tables d\'une autre qu\'au titre d\'une autorisation que l\'utilisateur crée sur l\'écran propre à l\'hôte, sur une copie de travail dont les colonnes d\'identifiants sont retenues, journalisée dans l\'historique de l\'application source et révocab
+- **Risques acceptés :** le document énumère des risques résiduels, notamment que les messages de tiers peuvent parvenir à un LLM lorsqu\'une application lit une messagerie, qu\'un contrôle d\'intégrité détecte une copie partielle mais pas un autre processus exécuté sous le même utilisateur, et que le
+- **Mises à jour :** l\'application vérifie sur github.com à chaque démarrage si une nouvelle version existe, ce qui peut être désactivé dans les Réglages ; les fichiers de mise à jour sont signés et rien ne s\'installe sans un clic, d\'après la page de téléchargement et la déclaration de confidential
+- [Snug.dmg](https://snugprotocol.org/download/), version 0.1.4
+- [Spécification 1.3](https://github.com/snugprotocol/spec)
+- [docs/threat-model.md](https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md)
+- [v0.1.4 sur GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)
+- Relevé le 22 décembre 2026 : application macOS 0.1.4, publiée le 25 octobre 2026 (les notes intégrées indiquent le 24 octobre), après la 0.1.3 du 5 septembre 2026. Il n\'existe pas de version plus récente de l\'application, mais le dépôt a été mis à jour pour la dernière fois le 22 décembre 2026. La
+- **La spécification est publiée et versionnée, mais l\'écosystème qui l\'entoure se réduit à un seul projet.** Le dépôt a été créé le 31 juillet 2026, et l\'application macOS a connu cinq versions entre le 25 août et le 25 octobre 2026, aucune depuis.
+- Version 1.3 (12 octobre 2026) dans le dépôt de la spécification ; le site de documentation affiche la 1.0
+- App macOS 0.1.4 (25 octobre 2026) ; pré-1.0 selon le créateur
+- Cinq, du 25 août au 25 octobre 2026 ; aucune depuis
+-  étoiles, 0 fork, 10 tickets ouverts, 9 pull requests ouvertes
+- Dernière mise à jour du dépôt
+- Aucun trouvé ; modèle de menaces auto-publié, sans prétention d\'audit
+- Les chiffres GitHub ont été relevés le 22 décembre 2026 et évolueront.
+- **Comportement en pratique :** PromptQuorum n\'a installé ni exécuté l\'application macOS ni le Playground ; les fonctions de la 0.1.4 (connexion avec un abonnement ChatGPT, planifications, lecture entre applications, accès au réseau domestique) ne sont donc décrites que d\'après les notes du projet
+- **Sécurité :** aucun audit indépendant ni test d\'intrusion, ce que le modèle de menaces ne revendique d\'ailleurs pas ; ce document compte environ 260 000 caractères et n\'a été lu que partiellement
+- **Profondeur de la spécification :** la partie IV et les pages de concepts ont été lues en entier ; pour la 1.3, l\'en-tête, le tableau de stabilité, la liste des trames et le modèle de la partie VI ont été lus, mais pas les autres parties, et seuls les schémas de deux trames ont été vérifiés. Le si
+- Rien ne l\'indique pour l\'instant. Il vaut mieux le décrire comme un protocole ouvert émergent, avec un seul mainteneur et une spécification publiée et versionnée (version 1.3).
+- Chaque message est une trame JSON versionnée avec un type tel que snug:app-message, un identifiant de requête, l\'identifiant de l\'application et une action. La spécification publie un schéma JSON pour chaque type de trame (15 dans la spécification 1.3 ; la page de concepts de la documentation en r
+- Qu\'est-ce que Snug, en termes simples ?
+- Snug est un ensemble de règles pour de petites applications qu\'une IA construit pour vous. L\'application, ses données et l\'historique de ses conversations vivent dans un seul fichier sur votre ordinateur, et le programme qui ouvre ce fichier fournit l\'IA. C\'est un protocole : Snug n\'est donc n
+- Où trouver le code source de Snug sur GitHub ?
+- L\'implémentation de référence, application macOS comprise, se trouve sur [github.com/snugprotocol/snug](https://github.com/snugprotocol/snug) sous licence MIT. La spécification et ses schémas JSON sont sur [github.com/snugprotocol/spec](https://github.com/snugprotocol/spec).
+- Qu\'est-ce qui a changé dans Snug 0.1.4 ?
+- La version 0.1.4 de l\'application macOS, publiée le 25 octobre 2026, a ajouté une connexion avec un abonnement ChatGPT, des exécutions planifiées, la lecture entre applications approuvée par l\'utilisateur et l\'accès aux appareils du réseau domestique en http simple. Ce sont les affirmations des n
+- Se connecter avec un abonnement ChatGPT garde-t-il Snug en local ?
+- Non. Avec un abonnement ChatGPT, les requêtes partent vers OpenAI sous votre compte ChatGPT : c\'est une voie hébergée. Seul un point d\'accès local compatible OpenAI, comme un modèle servi via Ollama, garde l\'inférence sur votre propre machine.
+- Une application Snug peut-elle lire les données d\'une autre ?
+- Seulement au titre d\'une autorisation que vous créez sur l\'écran propre à l\'hôte, pour une durée de votre choix, chaque lecture étant journalisée et révocable. D\'après les notes de version de la 0.1.4, l\'accès est en lecture seule ; la spécification définit aussi des écritures facultatives qui 
+- https://github.com/snugprotocol/spec
+- Dépôt de la spécification Snug
+- Spécification 1.3 (SPEC.md), les schémas JSON et le livre blanc.
+- https://github.com/snugprotocol/snug/releases/tag/v0.1.4
+- La page de version et les notes de la version 0.1.4 de l\'application macOS.
+- https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md
+- Modèle de menaces de Snug
+- Le modèle de menaces du projet lui-même, version 3.15.
+- Snug Protocol ([snugprotocol.org](https://snugprotocol.org)) es una especificación abierta para apps pequeñas que un agente de IA crea a partir de una descripción, que toman prestado el modelo de IA del host mientras se ejecutan y que guardan sus datos en un único archivo propiedad del usuario. Este
+- **Snug Protocol es una especificación abierta, con licencia MIT, para apps pequeñas creadas con IA que toman prestado el modelo de IA de su host y guardan sus datos en un único archivo portátil del usuario.** Aún es temprano: especificación 1.3, app macOS 0.1.4, sin adopción independiente demostrada
+- Los modelos alojados, incluido un plan de ChatGPT desde la versión 0.1.4, siguen recibiendo todo lo que una app les envía
+- Qué añadió la versión 0.1.4
+- La especificación está en la versión 1.3 (12 de octubre de 2026) en el repositorio de especificación del proyecto; la persona creadora describe la implementación como anterior a la 1.0
+- La app de macOS está en la versión 0.1.4 (25 de octubre de 2026), que añade el inicio de sesión con un plan de ChatGPT, ejecuciones programadas, lecturas entre apps aprobadas por el usuario y acceso a la red doméstica; nada de esto se probó aquí
+- **En palabras sencillas:** describes una herramienta pequeña, como un control de gastos o un registro de lecturas, un agente de IA la crea, y la herramienta con todo lo que registra se queda en un único archivo de tu disco; el sitio del proyecto cita los controles de gastos, los registros de lectura
+- **La especificación tiene siete partes, y cada una fija una capa distinta de cómo interactúan las apps, los hosts y el archivo del usuario.** La versión 1.3, del 12 de octubre de 2026, se publica en el [repositorio de la especificación](https://github.com/snugprotocol/spec); el [sitio de documentaci
+- **Parte VI, acceso entre apps:** cómo una app puede leer las tablas de otra, o modificarlas si el usuario lo permite, solo bajo una concesión que crea el usuario; añadida en la 1.1, ampliada en la 1.2 y la 1.3 y descrita aquí según la visión general del modelo en la especificación
+- **Parte VII, conformidad:** lo que debe cumplir una implementación compatible; su texto no se leyó para este análisis
+- En la tabla de estabilidad de la 1.3, las Partes I a V son normativas, la Parte VI es normativa desde la 1.1 y se amplió en la 1.2 y la 1.3, y la sección sobre aprobaciones permanentes (§17) es la única parte marcada como provisional.
+- **Una app es un único archivo HTML que habla con su host mediante frames tipados; la especificación 1.3 define quince, todos publicados como JSON Schemas.** La página de conceptos y la página de inicio del proyecto siguen enumerando trece frames en seis familias; los dos frames adicionales son el pa
+- **Acceso entre apps:** `snug:access-request` y `snug:access-response`, con los que una app lectora pide leer, y si el usuario lo permite modificar, filas que guarda otra app, bajo una concesión que el usuario crea en la pantalla propia del host
+- **Madurez:** versión 0.1.4, un solo responsable, ningún segundo host y ninguna auditoría independiente, así que la portabilidad entre hosts no está demostrada
+- Qué añadió la versión 0.1.4
+- **La versión 0.1.4 de la app para macOS, publicada el 25 de octubre de 2026, añade el inicio de sesión con un plan de ChatGPT, ejecuciones programadas, lecturas entre apps aprobadas por el usuario y acceso a dispositivos de la red doméstica.** Los puntos siguientes proceden de las notas publicadas c
+- **Plan de ChatGPT (vista previa):** inicia sesión con una cuenta de ChatGPT existente desde la pantalla de bienvenida o los Ajustes, y las apps se ejecutan entonces con ese plan; el usuario elige un modelo y un nivel de razonamiento entre los que ofrece el plan
+- **Programaciones:** un pronóstico matinal, un resumen semanal o una comprobación cada hora pueden ejecutarse solos, esté o no abierta su app, y avisar dentro de Snug o con una notificación del Mac. Las programaciones se ejecutan mientras Snug está abierto; si una ejecución venció con Snug cerrado, e
+- **Lecturas entre apps:** una app solo puede leer los datos de otra cuando el usuario lo permite, durante el tiempo elegido (mientras está abierta, un día, una semana o hasta que se detenga); cada lectura queda registrada y se puede detener en cualquier momento. Según las notas de la versión, el acce
+- **Chat entre apps:** el chat sabe qué comparten otras apps con la actual, puede obtener datos recientes antes de responder y puede proponer un cambio en otra app, que solo se aplica con aprobación y viene con un deshacer
+- **Red doméstica:** las apps pueden llegar a dispositivos por su dirección IP mediante http simple, como un hub de Home Assistant o un interruptor Shelly; las notas dicen que la regla pensada para permitirlo nunca coincidía antes. Las conexiones https seguras funcionan en cualquier puerto
+- **Corrección:** el chat junto a una app mantiene visible su cuadro de mensaje en lugar de empujarlo bajo el borde inferior de la ventana
+- Fuente: las notas de la [versión v0.1.4 en GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4). El modelo de amenazas del proyecto, versión 3.15 del 21 de diciembre de 2026, cubre el modo con plan de ChatGPT, la programación y el acceso entre apps.
+- **Plan de ChatGPT (desde la 0.1.4):** una tercera opción inicia sesión con la propia cuenta de ChatGPT del usuario, de modo que las peticiones van a OpenAI bajo esa cuenta; es una vía alojada, y según las notas de la versión se aplican los controles de datos de ChatGPT del usuario
+- **Uso de los datos en esa vía:** el modelo de amenazas del proyecto señala que los documentos de OpenAI no indican qué reglas de entrenamiento o conservación se aplican, y recomienda a los usuarios dar por hecho que se aplican sus controles de datos de ChatGPT
+- **Credenciales:** las claves se guardan en tu propio archivo .snug y las adjunta tu equipo, no un servidor de Snug, según la página de descarga; el inicio de sesión con el plan de ChatGPT es la excepción, según el modelo de amenazas: se guarda en un archivo aparte junto al archivo del usuario, fuera
+- **Snug documenta su diseño de seguridad en un modelo de amenazas público, pero ese documento es del propio proyecto y no se encontró ninguna auditoría independiente.** El modelo de amenazas, versión 3.15 del 21 de diciembre de 2026, afirma que no pretende contar con verificación formal, auditoría ex
+- **http simple:** el fetch nativo de la app de escritorio permite http simple solo hacia direcciones de red privada, y https en cualquier puerto, pero no hacia direcciones de loopback ni de enlace local
+- **Entre apps:** una app lee las tablas de otra solo bajo una concesión que el usuario crea en la pantalla propia del host, sobre una copia de trabajo con las columnas de credenciales retenidas, registrada en el historial de la app de origen y revocable desde cualquiera de las dos apps o desde los Aj
+- **Riesgos aceptados:** el documento enumera riesgos residuales, entre ellos que los mensajes de terceros pueden llegar a un LLM cuando una app lee un almacén de mensajería, que una comprobación de integridad detecta una copia parcial, pero no otro proceso que se ejecute como el mismo usuario, y que 
+- **Actualizaciones:** la app comprueba en github.com si hay una versión nueva cada vez que se inicia, algo que se puede desactivar en los Ajustes; los archivos de actualización están firmados y no se instala nada sin un clic, según la página de descarga y la declaración de privacidad del proyecto
+- [Snug.dmg](https://snugprotocol.org/download/), versión 0.1.4
+- [Especificación 1.3](https://github.com/snugprotocol/spec)
+- [docs/threat-model.md](https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md)
+- [v0.1.4 en GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)
+- Consultado el 22 de diciembre de 2026: app de macOS 0.1.4, publicada el 25 de octubre de 2026 (las notas integradas indican el 24 de octubre), después de la 0.1.3 del 5 de septiembre de 2026. No existe una versión posterior de la app, pero el repositorio se actualizó por última vez el 22 de diciembr
+- **La especificación está publicada y versionada, pero el ecosistema que la rodea es un único proyecto.** El repositorio se creó el 31 de julio de 2026 y la app para macOS tuvo cinco versiones entre el 25 de agosto y el 25 de octubre de 2026, ninguna desde entonces.
+- Versión 1.3 (12 de octubre de 2026) en el repositorio; el sitio de docs muestra la 1.0
+- App macOS 0.1.4 (25 de octubre de 2026); pre-1.0 según el creador
+- Cinco, del 25 de agosto al 25 de octubre de 2026; ninguna desde entonces
+-  estrellas, 0 forks, 10 issues abiertos, 9 pull requests abiertas
+- Última actualización del repositorio
+- Ninguna; modelo de amenazas autopublicado, sin pretensión de auditoría
+- Las cifras de GitHub se consultaron el 22 de diciembre de 2026 y cambiarán.
+- **Comportamiento en la práctica:** PromptQuorum no ha instalado ni ejecutado la app de macOS ni el Playground, así que las funciones de la 0.1.4 (inicio de sesión con plan de ChatGPT, programaciones, lecturas entre apps, acceso a la red doméstica) se describen solo según las notas del propio proyect
+- **Seguridad:** ninguna auditoría independiente ni prueba de penetración, algo que el propio modelo de amenazas tampoco pretende; ese documento tiene unos 260.000 caracteres y solo se leyó en parte
+- **Profundidad de la especificación:** la Parte IV y las páginas de conceptos se leyeron completas; de la 1.3 se leyeron la cabecera, la tabla de estabilidad, la lista de frames y el modelo de la Parte VI, pero no las demás partes, y solo se comprobaron los esquemas de dos frames. El sitio de documen
+- Todavía no hay pruebas de ello. Es mejor describirlo como un protocolo abierto emergente, con un solo responsable y una especificación publicada y versionada (versión 1.3).
+- Cada mensaje es un frame JSON versionado con un tipo como snug:app-message, un ID de petición, el ID de la app y una acción. La especificación publica un JSON Schema para cada tipo de frame (15 en la especificación 1.3; la página de conceptos de la documentación aún enumera 13), pero su documentació
+- ¿Qué es Snug, en palabras sencillas?
+- Snug es un conjunto de reglas para apps pequeñas que una IA crea para ti. La app, sus datos y el historial de sus chats viven en un único archivo de tu equipo, y el programa que abre ese archivo aporta la IA. Es un protocolo, así que Snug no es ni un modelo de IA ni una app concreta.
+- ¿Dónde está el código fuente de Snug en GitHub?
+- La implementación de referencia, incluida la app de macOS, está en [github.com/snugprotocol/snug](https://github.com/snugprotocol/snug) con licencia MIT. La especificación y sus JSON Schemas están en [github.com/snugprotocol/spec](https://github.com/snugprotocol/spec).
+- ¿Qué cambió en Snug 0.1.4?
+- La versión 0.1.4 de la app de macOS, publicada el 25 de octubre de 2026, añadió el inicio de sesión con un plan de ChatGPT, ejecuciones programadas, lecturas entre apps aprobadas por el usuario y acceso a dispositivos de la red doméstica mediante http simple. Son afirmaciones de las notas de la vers
+- ¿Iniciar sesión con un plan de ChatGPT mantiene Snug en local?
+- No. Con un plan de ChatGPT, las peticiones van a OpenAI bajo tu cuenta de ChatGPT, así que es una vía alojada. Solo un endpoint local compatible con OpenAI, como un modelo servido con Ollama, mantiene la inferencia en tu propio equipo.
+- ¿Puede una app de Snug leer los datos de otra?
+- Solo bajo una concesión que tú creas en la pantalla propia del host, durante el tiempo que elijas, con cada lectura registrada y revocable. Según las notas de la versión 0.1.4, el acceso es de solo lectura; la especificación también define escrituras opcionales que se pueden deshacer.
+- https://github.com/snugprotocol/spec
+- Repositorio de la especificación de Snug
+- Especificación 1.3 (SPEC.md), los JSON Schemas y el whitepaper.
+- https://github.com/snugprotocol/snug/releases/tag/v0.1.4
+- La página de la versión y las notas de la versión 0.1.4 de la app de macOS.
+- https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md
+- Modelo de amenazas de Snug
+- El modelo de amenazas del propio proyecto, versión 3.15.
+- O Snug Protocol ([snugprotocol.org](https://snugprotocol.org)) é uma especificação aberta para pequenos apps que um agente de IA cria a partir de uma descrição, que usam o modelo de IA do host em tempo de execução e que guardam seus dados em um único arquivo pertencente ao usuário. Este artigo expli
+- **O Snug Protocol é uma especificação aberta, com licença MIT, para pequenos apps criados por IA que usam o modelo de IA do host e guardam seus dados em um único arquivo portátil do usuário.** Ainda é recente: especificação 1.3, app macOS 0.1.4, sem adoção independente comprovada.
+- Modelos hospedados, inclusive um plano do ChatGPT desde a versão 0.1.4, continuam recebendo tudo o que um app envia a eles
+- O que a versão 0.1.4 acrescentou
+- A especificação está na versão 1.3 (12 de outubro de 2026) no repositório de especificação do projeto; quem a criou descreve a implementação como anterior à 1.0
+- O app para macOS está na versão 0.1.4 (25 de outubro de 2026), que acrescenta o login com um plano do ChatGPT, execuções agendadas, leituras entre apps aprovadas pelo usuário e acesso à rede doméstica; nada disso foi testado aqui
+- **Em termos simples:** você descreve uma pequena ferramenta, como um controle de orçamento ou um diário de leitura, um agente de IA a cria, e a ferramenta e tudo o que ela registra ficam em um único arquivo no seu disco; o site do projeto cita como exemplos típicos controles de orçamento, diários de
+- **A especificação tem sete partes, e cada uma define uma camada diferente da interação entre apps, hosts e o arquivo do usuário.** A versão 1.3, de 12 de outubro de 2026, está publicada no [repositório da especificação](https://github.com/snugprotocol/spec); o [site de documentação](https://snugprot
+- **Parte VI, acesso entre apps:** como um app pode ler as tabelas de outro, ou alterá-las se o usuário permitir, apenas sob uma concessão criada pelo usuário; adicionada na 1.1 e ampliada nas versões 1.2 e 1.3, e descrita aqui a partir da visão geral do modelo na especificação
+- **Parte VII, conformidade:** o que uma implementação compatível precisa fazer; o texto dela não foi lido para este artigo
+- Na tabela de estabilidade da 1.3, as Partes I a V são normativas, a Parte VI é normativa desde a 1.1 e foi ampliada nas versões 1.2 e 1.3, e a seção sobre aprovações permanentes (§17) é a única parte marcada como provisória.
+- **Um app é um único arquivo HTML que conversa com o host por meio de frames tipados; a especificação 1.3 define quinze, todos publicados como JSON Schemas.** A página de conceitos e a página inicial do projeto ainda listam treze frames em seis famílias; os dois frames adicionais são o par de acesso,
+- **Acesso entre apps:** `snug:access-request` e `snug:access-response`, com os quais um app leitor pede para ler, e, se o usuário permitir, alterar, linhas que outro app guarda, sob uma concessão criada pelo usuário na tela do próprio host
+- **Maturidade:** versão 0.1.4, um mantenedor, nenhum segundo host e nenhuma auditoria independente, então a portabilidade entre hosts não está comprovada
+- O que a versão 0.1.4 acrescentou
+- **A versão 0.1.4 do app para macOS, lançada em 25 de outubro de 2026, acrescenta o login com um plano do ChatGPT, execuções agendadas, leituras entre apps aprovadas pelo usuário e acesso a dispositivos da rede doméstica.** Os itens abaixo vêm das notas publicadas com o lançamento; nenhum desses recu
+- **Plano do ChatGPT (prévia):** faça login com uma conta existente do ChatGPT na tela de boas-vindas ou em Configurações, e os apps passam a rodar nesse plano; o usuário escolhe um modelo e um nível de raciocínio entre os que o plano oferece
+- **Agendamentos:** uma previsão matinal, um resumo semanal ou uma verificação por hora podem rodar sozinhos, com o app aberto ou não, e informar o resultado dentro do Snug ou por uma notificação do Mac. Os agendamentos rodam enquanto o próprio Snug está aberto; para uma execução que venceu com ele fe
+- **Leituras entre apps:** um app só lê os dados de outro quando o usuário permite, por um período escolhido (enquanto estiver aberto, um dia, uma semana ou até ser interrompido); cada leitura é registrada e pode ser interrompida a qualquer momento. Segundo as notas do lançamento, o acesso de um app é
+- **Chat entre apps:** o chat sabe o que os outros apps compartilham com o atual, pode buscar dados atualizados antes de responder e pode propor uma alteração em outro app, o que só acontece com aprovação e vem com a opção de desfazer
+- **Rede doméstica:** os apps podem alcançar dispositivos pelo endereço IP em http simples, como um hub do Home Assistant ou um interruptor Shelly; as notas dizem que a regra destinada a permitir isso nunca correspondia antes. Conexões seguras https funcionam em qualquer porta
+- **Correção:** o chat ao lado de um app mantém a caixa de mensagem à vista, em vez de empurrá-la para baixo da borda da janela
+- Fonte: as notas do [lançamento v0.1.4 no GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4). O modelo de ameaças do projeto, versão 3.15 de 21 de dezembro de 2026, cobre o modo de plano do ChatGPT, os agendamentos e o acesso entre apps.
+- **Plano do ChatGPT (desde a 0.1.4):** uma terceira opção faz login com a própria conta do ChatGPT do usuário, de modo que as requisições vão para a OpenAI sob essa conta; é um caminho hospedado, e as notas do lançamento dizem que valem os controles de dados do ChatGPT do usuário
+- **Uso dos dados nessa rota:** o modelo de ameaças do projeto observa que os documentos da OpenAI não informam quais regras de treinamento ou de retenção valem para ela, e orienta os usuários a presumir que valem seus controles de dados do ChatGPT
+- **Credenciais:** as chaves ficam guardadas no seu próprio arquivo .snug e são anexadas pela sua máquina, e não por um servidor do Snug, segundo a página de download; o login do plano do ChatGPT é a exceção, guardado em um arquivo separado ao lado do arquivo do usuário, fora da proteção por senha e s
+- **O Snug documenta seu design de segurança em um modelo de ameaças público, mas esse documento é do próprio projeto e nenhuma auditoria independente foi encontrada.** O modelo de ameaças, versão 3.15 de 21 de dezembro de 2026, diz que não afirma verificação formal, auditoria externa nem programa de 
+- **http simples:** o fetch nativo do app de desktop só admite http simples para endereços de rede privada, e https em qualquer porta, mas não para endereços de loopback nem de link-local
+- **Entre apps:** um app só lê as tabelas de outro sob uma concessão criada pelo usuário na tela do próprio host, em uma cópia temporária com as colunas de credenciais omitidas, registrada no histórico do app de origem e revogável por qualquer um dos apps ou em Configurações; a especificação acrescent
+- **Riscos aceitos:** o documento lista riscos residuais, entre eles o de que mensagens de terceiros podem chegar a um LLM quando um app lê um armazenamento de mensagens, o de que uma verificação de integridade detecta uma cópia parcial, mas não outro processo executado pelo mesmo usuário, e o de que 
+- **Atualizações:** o app consulta o github.com em busca de uma nova versão a cada inicialização, o que pode ser desativado em Configurações; os arquivos de atualização são assinados e nada é instalado sem um clique, segundo a página de download e a declaração de privacidade do projeto
+- [Snug.dmg](https://snugprotocol.org/download/), versão 0.1.4
+- [Especificação 1.3](https://github.com/snugprotocol/spec)
+- [docs/threat-model.md](https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md)
+- [v0.1.4 no GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)
+- Lido em 22 de dezembro de 2026: app para macOS 0.1.4, lançado em 25 de outubro de 2026 (as notas dentro do app indicam 24 de outubro), depois da 0.1.3, de 5 de setembro de 2026. Não existe lançamento posterior do app, mas o repositório foi atualizado pela última vez em 22 de dezembro de 2026. A pági
+- **A especificação está publicada e versionada, mas o ecossistema ao redor é um único projeto.** O repositório foi criado em 31 de julho de 2026, e o app para macOS teve cinco lançamentos entre 25 de agosto e 25 de outubro de 2026, nenhum desde então.
+- Versão 1.3 (12 de outubro de 2026) no repositório da especificação; o site de documentação mostra a 1.0
+- App macOS 0.1.4 (25 de outubro de 2026); pré-1.0 segundo quem a criou
+- Cinco, de 25 de agosto a 25 de outubro de 2026; nenhum desde então
+-  estrelas, 0 forks, 10 issues abertas, 9 pull requests abertos
+- Última atualização do repositório
+- Nenhuma encontrada; o modelo de ameaças é autopublicado e não afirma nenhuma
+- Os números do GitHub foram lidos em 22 de dezembro de 2026 e vão mudar.
+- **Comportamento na prática:** a PromptQuorum não instalou nem executou o app para macOS nem o Playground, então os recursos da 0.1.4 (login com plano do ChatGPT, agendamentos, leituras entre apps, acesso à rede doméstica) são descritos apenas a partir das notas do próprio projeto
+- **Segurança:** nenhuma auditoria independente ou teste de intrusão, o que o próprio modelo de ameaças não afirma ter; esse documento tem cerca de 260.000 caracteres e foi lido apenas em parte
+- **Profundidade da especificação:** a Parte IV e as páginas de conceitos foram lidas na íntegra; quanto à 1.3, foram lidos o cabeçalho, a tabela de estabilidade, a lista de frames e o modelo da Parte VI da especificação, mas não as outras partes, e só os schemas de dois frames foram conferidos. O sit
+- Ainda não há evidência disso. É mais correto descrevê-lo como um protocolo aberto emergente, com uma única pessoa mantenedora e uma especificação publicada e versionada (versão 1.3).
+- Cada mensagem é um frame JSON versionado, com um tipo como snug:app-message, um ID de requisição, o ID do app e uma ação. A especificação publica um JSON Schema para cada tipo de frame (15 na especificação 1.3; a página de conceitos da documentação ainda lista 13), mas a documentação não mostra nenh
+- O que é o Snug, em palavras simples?
+- O Snug é um conjunto de regras para pequenos apps que uma IA cria para você. O app, os dados dele e o histórico de conversa ficam em um único arquivo no seu computador, e o programa que abre o arquivo fornece a IA. É um protocolo, portanto o Snug não é um modelo de IA nem um app único.
+- Onde está o código-fonte do Snug no GitHub?
+- A implementação de referência, incluindo o app para macOS, está em [github.com/snugprotocol/snug](https://github.com/snugprotocol/snug), sob a licença MIT. A especificação e seus JSON Schemas estão em [github.com/snugprotocol/spec](https://github.com/snugprotocol/spec).
+- O que mudou no Snug 0.1.4?
+- A versão 0.1.4 do app para macOS, lançada em 25 de outubro de 2026, acrescentou o login com um plano do ChatGPT, execuções agendadas, leituras entre apps aprovadas pelo usuário e acesso a dispositivos da rede doméstica por http simples. São afirmações das notas do lançamento; a PromptQuorum não as t
+- Entrar com um plano do ChatGPT mantém o Snug local?
+- Não. Com um plano do ChatGPT, as requisições vão para a OpenAI sob a sua conta do ChatGPT, então é um caminho hospedado. Só um endpoint local compatível com a OpenAI, como um modelo servido pelo Ollama, mantém a inferência na sua própria máquina.
+- Um app do Snug pode ler os dados de outro app?
+- Somente sob uma concessão que você cria na tela do próprio host, por um período que você escolhe, com cada leitura registrada e revogável. Segundo as notas do lançamento 0.1.4, o acesso é somente leitura; a especificação também define gravações opcionais que podem ser desfeitas.
+- https://github.com/snugprotocol/spec
+- Repositório da especificação do Snug
+- Especificação 1.3 (SPEC.md), os JSON Schemas e o whitepaper.
+- https://github.com/snugprotocol/snug/releases/tag/v0.1.4
+- A página e as notas do lançamento da versão 0.1.4 do app para macOS.
+- https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md
+- Modelo de ameaças do Snug
+- O modelo de ameaças do próprio projeto, versão 3.15.
+- Snug Protocol([snugprotocol.org](https://snugprotocol.org))は、小さなアプリのためのオープンな仕様です。このアプリはAIエージェントが説明文から作り、実行時にはホストのAIモデルを借り、データはユーザーが所有する1つのファイルに保存します。この特集では設計を解説し、macOSアプリのバージョン0.1.4で加わった内容を紹介したうえで、プロジェクトが文書化している内容と、まだ裏付けのない内容を切り分けます。
+- **Snug Protocolは、MITライセンスのオープンな仕様です。ホストプログラム内で動く小さなAI製アプリが、実行中はホストのAIモデルを借り、データはユーザーが所有する持ち運び可能な1つのファイルに保存します。** まだ初期段階です。仕様のリポジトリはバージョン1.3、macOSアプリはバージョン0.1.4(2026年10月25日リリース)で、第三者による採用は確認されていません。
+- ホスト型モデルは、バージョン0.1.4以降のChatGPTプランも含め、アプリが送った内容をそのまま受け取ります
+- 仕様はプロジェクトの仕様リポジトリでバージョン1.3(2026年10月12日)です。作者は実装を1.0より前の段階と説明しています
+- macOSアプリはバージョン0.1.4(2026年10月25日)で、ChatGPTプランでのサインイン、スケジュール実行、ユーザーが承認するアプリ間の読み取り、ホームネットワークへのアクセスが加わりました。いずれもここでは検証していません
+- **わかりやすく言うと:** 家計簿や読書記録のような小さなツールを言葉で説明すると、AIエージェントがそれを作り、そのツールと記録内容のすべてがディスク上の1つのファイルに収まります。プロジェクトのサイトは、典型例として家計簿、読書記録、個人用CRM、家族向けの予定管理を挙げています
+- **仕様は7つのパートからなり、それぞれがアプリ、ホスト、ユーザーファイルのやり取りの異なる層を定めています。** 2026年10月12日付のバージョン1.3は[仕様リポジトリ](https://github.com/snugprotocol/spec)で公開されています。[ドキュメントサイト](https://snugprotocol.org/docs/spec/)にはまだ6パートのバージョン1.0が表示されています。以下のパート一覧はリポジトリのSPEC.mdに沿っています。この特集では、パートIVと概念ページを全文読み、1.3については冒頭部分、安定性の表、フレームの一覧、パートVIのモ
+- **パートVI、アプリ間のアクセス:** あるアプリが、ユーザーが作成した許可の範囲内でのみ、別のアプリのテーブルを読み取り、ユーザーが認めれば変更もできる仕組み。1.1で追加され、1.2と1.3で拡張されました。ここでは仕様のモデル概要に基づいて紹介しています
+- **パートVII、適合性:** 互換性のある実装が満たすべきこと。この特集では本文を読んでいません
+- 1.3の安定性の表では、パートIからVが規範的で、パートVIは1.1から規範的となり1.2と1.3で拡張されました。常時承認に関する節(§17)だけが暫定とされています。
+- **アプリは1つのHTMLファイルで、型付きフレームを通じてホストとやり取りします。仕様1.3は15種類を定め、すべてJSON Schemaとして公開されています。** 概念ページとプロジェクトのトップページには、6つのファミリーにわたる13種類のフレームが今も載っています。追加の2種類は、1.1で加わったアクセスのペアです。アプリがネットワークやモデルプロバイダーに直接触れることはありません。
+- **アプリ間のアクセス:** `snug:access-request`と`snug:access-response`。読み取り側のアプリが、ホスト自身の画面でユーザーが作成した許可のもとで、別のアプリが保持する行の読み取りを、ユーザーが認めれば変更も求めるために使います
+- **成熟度:** バージョン0.1.4、メンテナーは1人、2つ目のホストも独立した監査もないため、ホスト間の可搬性は裏付けがありません
+- **2026年10月25日にリリースされたmacOSアプリのバージョン0.1.4では、ChatGPTプランでのサインイン、スケジュール実行、ユーザーが承認するアプリ間の読み取り、ホームネットワーク内の機器へのアクセスが加わりました。** 以下の項目はリリースに添えられたノートに基づいており、これらの機能はいずれもここでは検証していません。
+- **ChatGPTプラン(プレビュー):** ウェルカム画面または設定から既存のChatGPTアカウントでサインインすると、アプリがそのプランで動きます。ユーザーはプランが提供するモデルと思考レベルを選べます
+- **スケジュール:** 朝の予報、週次の要約、1時間ごとのチェックなどを、アプリが開いているかどうかにかかわらず自動で実行し、Snug内またはMacの通知で知らせます。スケジュールはSnug自体が開いている間に動きます。Snugが閉じている間に実行時刻を迎えた分については、確認する、開いたときに1回実行する、スキップする、のいずれかを選べます
+- **アプリ間の読み取り:** アプリが別のアプリのデータを読めるのは、ユーザーが許可した場合のみで、期間は選べます(開いている間、1日、1週間、停止するまで)。読み取りはすべて記録され、いつでも止められます。リリースノートによれば、アプリのアクセスは読み取り専用です。一方、仕様には取り消し可能な任意の書き込みも定められています
+- **アプリ間チャット:** チャットは、ほかのアプリが現在のアプリと共有している内容を把握し、回答の前に最新のデータを取得でき、別のアプリへの変更を提案できます。変更は承認があったときだけ行われ、元に戻せます
+- **ホームネットワーク:** アプリは、Home Assistantのハブ、Shellyのスイッチなどの機器に、IPアドレスで平文のhttp経由でアクセスできます。ノートによれば、これを許可するはずだったルールは以前は一致しませんでした。安全なhttps接続は任意のポートで使えます
+- **修正:** アプリの横のチャットで、メッセージ入力欄がウィンドウの下端の外に押し出されず、表示されたままになります
+- 出典:[GitHubのv0.1.4リリース](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)のノート。プロジェクトの脅威モデル(2026年12月21日付のバージョン3.15)は、ChatGPTプランのモード、スケジュール、アプリ間のアクセスを扱っています。
+- **ChatGPTプラン(0.1.4以降):** 3つ目の選択肢として、ユーザー自身のChatGPTアカウントでサインインします。リクエストはそのアカウントでOpenAIに送られるため、ホスト型の経路です。リリースノートによれば、ユーザーのChatGPTのデータ管理設定が適用されます
+- **この経路でのデータの扱い:** プロジェクトの脅威モデルは、OpenAIの文書にはこの経路にどの学習・保持ルールが適用されるかが書かれていないと指摘し、ユーザーにはChatGPTのデータ管理設定が適用されるものと想定するよう促しています
+- **認証情報:** ダウンロードページによると、キーは自分の.snugファイルに保存され、Snugのサーバーではなく自分のマシンが付与します。ChatGPTプランのサインインは例外で、脅威モデルによれば、ユーザーファイルの隣の別ファイルに保存され、パスフレーズによる保護の対象外で、暗号化もされません
+- **Snugはセキュリティ設計を公開の脅威モデルで文書化していますが、その文書はプロジェクト自身のもので、独立した監査は見つかっていません。** 2026年12月21日付のバージョン3.15の脅威モデルは、形式検証、外部監査、バグバウンティのいずれも主張しないと述べ、プロジェクトを1人で保守していると説明しています。以下は、文書が述べている内容であり、検証した結果ではありません。
+- **平文のhttp:** デスクトップアプリのネイティブfetchが平文のhttpを認めるのはプライベートネットワークのアドレスだけです。httpsは任意のポートで使えますが、ループバックとリンクローカルのアドレスには使えません
+- **アプリ間:** アプリが別のアプリのテーブルを読めるのは、ホスト自身の画面でユーザーが作成した許可の範囲内に限られます。読み取りは認証情報の列を除いた一時的なコピーに対して行われ、元のアプリの履歴に記録され、どちらのアプリからでも、または設定から取り消せます。仕様にはさらに、ジャーナルに記録され元に戻せる任意の書き込みも定められています
+- **受け入れられたリスク:** 文書は残存リスクを挙げています。たとえば、アプリがメッセージの保存領域を読む場合に第三者のメッセージがLLMに届きうること、1つの整合性チェックは部分的なコピーを検出できても同じユーザーとして動く別のプロセスは検出できないこと、ChatGPTプランのセッションファイルは保存時に平文で、同じユーザーとして動くどのプロセスからも読めることなどです
+- **アップデート:** アプリは起動のたびにgithub.comで新しいバージョンを確認します(設定でオフにできます)。ダウンロードページとプロジェクトのプライバシーに関する記述によると、更新ファイルは署名されており、クリックなしにインストールされることはありません
+- [Snug.dmg](https://snugprotocol.org/download/)、0.1.4版
+- [仕様1.3](https://github.com/snugprotocol/spec)
+- [docs/threat-model.md](https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md)
+- [GitHubのv0.1.4](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)
+- 2026年12月22日に確認:macOSアプリは0.1.4で、2026年10月25日にリリースされています(アプリ内のノートでは10月24日)。その前の0.1.3は2026年9月5日です。これより新しいアプリのリリースはありませんが、リポジトリ自体の最終更新は2026年12月22日です。ダウンロードページには価格と最低限のmacOSバージョンが記載されておらず、公証(notarization)の詳細もありません。更新ファイルは署名されていると書かれています。プロジェクトはPlaygroundを、データをブラウザ内に保持するデモと位置づけており、プライベートな運用環境とはしていません。
+- **仕様は公開されバージョン管理されていますが、周辺のエコシステムは単一のプロジェクトにとどまります。** リポジトリが作成されたのは2026年7月31日で、macOSアプリは2026年8月25日から10月25日までに5回リリースされ、その後はありません。
+- 仕様リポジトリでバージョン1.3(2026年10月12日)。ドキュメントサイトは1.0のまま
+- macOSアプリ0.1.4(2026年10月25日)。作者によれば1.0より前
+- 5回(2026年8月25日から10月25日)。その後はなし
+- 、フォーク0、未解決のIssue 10件、未解決のプルリクエスト9件
+- 見当たらず。脅威モデルは自己公開で、監査は主張していない
+- GitHubの数値は2026年12月22日に読み取ったもので、今後変わります。
+- **実際の動作:** PromptQuorumは、macOSアプリもPlaygroundもインストールや実行をしていません。そのため0.1.4の機能(ChatGPTプランでのサインイン、スケジュール、アプリ間の読み取り、ホームネットワークへのアクセス)は、プロジェクト自身のノートだけに基づいて説明しています
+- **セキュリティ:** 独立した監査もペネトレーションテストも見つかっていません(脅威モデル自体もそれらを主張していません)。この文書は約26万字あり、一部しか読んでいません
+- **仕様の読み込みの深さ:** パートIVと概念ページは全文を読みました。1.3については、仕様の冒頭部分、安定性の表、フレームの一覧、パートVIのモデルを読みましたが、ほかのパートは読んでおらず、スキーマを確認したのは2つのフレームだけです。ドキュメントサイトは今も仕様1.0と13種類のフレームを説明しているため、1.3の詳細は仕様リポジトリに基づきます
+- まだそれを裏付ける証拠はありません。メンテナーが1人で、バージョン付きの仕様(バージョン1.3)を公開している、新興のオープンプロトコルと呼ぶのが適切です。
+- 各メッセージは、snug:app-messageなどのタイプ、リクエストID、アプリID、アクションを持つ、バージョン付きのJSONフレームです。仕様はフレームの種類ごとにJSON Schemaを公開しています(仕様1.3では15種類。ドキュメントの概念ページには今も13種類が載っています)が、ドキュメントにはメッセージのサンプルがないため、この特集の例は架空の値を使っています。
+- Snugは、AIがあなたのために作る小さなアプリのための決まりごとです。アプリ、そのデータ、チャットの履歴は、あなたのコンピューター上の1つのファイルに収まり、そのファイルを開くプログラムがAIを提供します。Snugはプロトコルであり、AIモデルでも単一のアプリでもありません。
+- SnugのソースコードはGitHubのどこにありますか?
+- macOSアプリを含むリファレンス実装は、MITライセンスで[github.com/snugprotocol/snug](https://github.com/snugprotocol/snug)にあります。仕様とそのJSON Schemaは[github.com/snugprotocol/spec](https://github.com/snugprotocol/spec)にあります。
+- 2026年10月25日にリリースされたmacOSアプリのバージョン0.1.4では、ChatGPTプランでのサインイン、スケジュール実行、ユーザーが承認するアプリ間の読み取り、平文httpでのホームネットワーク機器へのアクセスが加わりました。これはリリースノートの記述であり、PromptQuorumは検証していません。
+- ChatGPTプランでサインインしてもSnugはローカルのままですか?
+- いいえ。ChatGPTプランでは、リクエストはあなたのChatGPTアカウントでOpenAIに送られるため、ホスト型の経路です。推論を自分のマシン上にとどめられるのは、Ollamaで提供するモデルのような、OpenAI互換のローカルエンドポイントだけです。
+- Snugのアプリは別のアプリのデータを読めますか?
+- ホスト自身の画面であなたが作成した許可のもとで、あなたが選んだ期間に限り、読み取りのたびに記録され、取り消せる形でのみ可能です。0.1.4のリリースノートによれば、アクセスは読み取り専用です。仕様には、取り消し可能な任意の書き込みも定められています。
+- https://github.com/snugprotocol/spec
+- 仕様1.3(SPEC.md)、JSON Schema、ホワイトペーパー。
+- https://github.com/snugprotocol/snug/releases/tag/v0.1.4
+- macOSアプリのバージョン0.1.4のリリースページとノート。
+- https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md
+- プロジェクト自身の脅威モデル、バージョン3.15。
+- Snug Protocol([snugprotocol.org](https://snugprotocol.org))是一项开放规范,面向由 AI 智能体根据描述构建的小型应用:这些应用在运行时借用宿主程序的 AI 模型,并把数据保存在用户自己拥有的单个文件中。本文先解释其设计,再介绍 macOS 应用 0.1.4 版新增的内容,最后区分哪些内容有项目文档记载,哪些仍未得到证实。
+- **Snug Protocol 是一项采用 MIT 许可的开放规范,面向由 AI 构建的小型应用:这些应用在宿主程序内运行,运行时借用宿主的 AI 模型,并把数据保存在用户拥有的单个可移植文件中。** 它尚处早期:规范仓库为 1.3 版,macOS 应用为 0.1.4 版(2026 年 10 月 25 日发布),尚未见到独立的采用案例。
+- 托管模型(包括自 0.1.4 版起可用的 ChatGPT 套餐)仍会收到应用发给它的全部内容
+- 规范在项目的规范仓库中为 1.3 版(2026 年 10 月 12 日);开发者称其实现仍属 1.0 之前的版本
+- macOS 应用为 0.1.4 版(2026 年 10 月 25 日),新增了使用 ChatGPT 套餐登录、定时运行、经用户批准的应用间读取以及家庭网络访问;本文均未对这些功能进行测试
+- **通俗地说:** 你描述一个小工具,例如记账工具或阅读记录,AI 智能体把它构建出来,这个工具及其记录的全部内容都保存在你磁盘上的一个文件中;项目网站列举的典型例子有记账工具、阅读记录、个人 CRM 和家庭日程管理
+- **规范共有七个部分,每个部分规定应用、宿主与用户文件交互的不同层面。** 2026 年 10 月 12 日的 1.3 版发布在[规范仓库](https://github.com/snugprotocol/spec)中;[文档网站](https://snugprotocol.org/docs/spec/)仍显示只有六个部分的 1.0 版。下面的部分列表依据的是仓库中的 SPEC.md。本文通读了第四部分和各概念页面;对于 1.3 版,读了文件头、稳定性表、帧列表和第六部分的模型。
+- **第六部分,应用间访问:** 一个应用如何读取另一个应用的数据表,在用户允许时还可修改,且只能在用户创建的授权之下进行;1.1 版加入,1.2 版和 1.3 版扩展,此处依据规范对该模型的概述介绍
+- **第七部分,一致性:** 兼容的实现必须做到什么;本文没有阅读其正文
+- 在 1.3 版的稳定性表中,第一至第五部分为规范性内容,第六部分自 1.1 版起为规范性内容,并在 1.2 版和 1.3 版中扩展,关于常驻批准的章节(§17)是唯一标注为暂定的部分。
+- **一个应用就是一个 HTML 文件,通过带类型的帧与宿主通信;规范 1.3 版定义了十五种,均以 JSON Schema 形式发布。** 概念页面和项目主页仍列出分属六个系列的十三种帧;新增的两种是 1.1 版加入的访问帧对。应用从不直接接触网络或模型提供商。
+- **应用间访问:** `snug:access-request` 与 `snug:access-response`,读取方应用借此请求读取另一个应用保存的行,在用户允许时还可修改,且须在用户于宿主自己的界面上创建的授权之下进行
+- **成熟度:** 0.1.4 版,仅一位维护者,没有第二个宿主,也没有独立审计,因此宿主之间的可移植性尚未得到证实
+- **macOS 应用 0.1.4 版于 2026 年 10 月 25 日发布,新增了使用 ChatGPT 套餐登录、定时运行、经用户批准的应用间读取以及对家庭网络设备的访问。** 以下各项来自随版本发布的说明;本文均未对这些功能进行测试。
+- **ChatGPT 套餐(预览):** 在欢迎界面或设置中用现有的 ChatGPT 账号登录,应用即在该套餐上运行;用户可从套餐提供的模型中选择模型和思考级别
+- **定时任务:** 早间预报、每周摘要或每小时检查可以自行运行,无论其应用是否打开,并在 Snug 内或通过 Mac 通知汇报。定时任务在 Snug 本身打开时运行;对于在 Snug 关闭期间到期的任务,用户可选择询问、打开时运行一次或跳过
+- **应用间读取:** 只有在用户允许时,一个应用才能读取另一个应用的数据,期限由用户选择(打开期间、一天、一周或直到停止);每次读取都会被记录,并可随时停止。据发布说明,应用的访问是只读的,而规范还定义了可撤销的可选写入
+- **跨应用聊天:** 聊天能了解其他应用与当前应用共享了什么,可在回答前获取最新数据,并可提议修改另一个应用;修改只在获得批准后进行,并附带撤销功能
+- **家庭网络:** 应用可以通过 IP 地址以明文 http 访问设备,例如 Home Assistant 中枢或 Shelly 开关;说明称,原本用于允许这一点的规则此前从未匹配。安全的 https 连接可用于任意端口
+- **修复:** 应用旁的聊天会让消息输入框保持在视野内,而不是被推到窗口底边之下
+- 来源:[GitHub 上的 v0.1.4 发布](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)中的说明。项目的威胁模型(2026 年 12 月 21 日的 3.15 版)涵盖 ChatGPT 套餐模式、定时任务和应用间访问。
+- **ChatGPT 套餐(自 0.1.4 版起):** 第三种选择是用用户自己的 ChatGPT 账号登录,请求会以该账号发送给 OpenAI;这是托管路径,发布说明称适用用户的 ChatGPT 数据控制设置
+- **该路径上的数据使用:** 项目的威胁模型指出,OpenAI 的文档没有说明该路径适用哪些训练或保留规则,并提示用户应假定适用其 ChatGPT 数据控制设置
+- **凭据:** 据下载页面所述,密钥保存在你自己的 .snug 文件中,由你的机器而非 Snug 服务器附加;ChatGPT 套餐登录是例外,据威胁模型所述,它保存在用户文件旁的单独文件中,不受口令保护,也未加密
+- **Snug 在公开的威胁模型中记录了其安全设计,但该文档出自项目自身,也未发现独立审计。** 2026 年 12 月 21 日的 3.15 版威胁模型称,它不声称经过形式化验证、外部审计或漏洞赏金,并称该项目由一人维护。以下各点是该文档的陈述,而非经过测试的结论。
+- **明文 http:** 桌面应用的原生 fetch 只允许对私有网络地址使用明文 http;https 可用于任意端口,但不适用于回环地址和链路本地地址
+- **应用间:** 一个应用只能在用户于宿主自己的界面上创建的授权之下读取另一个应用的数据表,读取的是去除凭据列的临时副本,会记录在源应用的历史中,并可从任一应用或设置中撤销;规范还补充了可选的写入,这些写入会记入日志并可撤销
+- **已接受的风险:** 文档列出了残余风险,其中包括:应用读取消息存储时,第三方的消息可能到达 LLM;一项完整性检查能发现不完整的副本,却发现不了以同一用户身份运行的另一个进程;ChatGPT 套餐的会话文件以明文保存在磁盘上,任何以同一用户身份运行的进程都能读取
+- **更新:** 应用每次启动时都会到 github.com 检查新版本,可在设置中关闭;据下载页面和项目的隐私声明,更新文件带有签名,未经点击不会安装任何内容
+- [Snug.dmg](https://snugprotocol.org/download/),0.1.4 版
+- [规范 1.3 版](https://github.com/snugprotocol/spec)
+- [docs/threat-model.md](https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md)
+- [GitHub 上的 v0.1.4](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)
+- 已于 2026 年 12 月 22 日查阅:macOS 应用为 0.1.4 版,发布于 2026 年 10 月 25 日(应用内说明标注为 10 月 24 日),此前的 0.1.3 版发布于 2026 年 9 月 5 日。此后没有更新的应用版本,但仓库本身最近一次更新在 2026 年 12 月 22 日。下载页面未说明价格和最低 macOS 版本,也没有公证(notarization)详情;页面称更新文件带有签名。项目称 Playground 是将数据保存在浏览器中的演示,而非私有部署。
+- **规范已发布并有版本号,但周边生态目前只有这一个项目。** 仓库创建于 2026 年 7 月 31 日,macOS 应用在 2026 年 8 月 25 日至 10 月 25 日之间发布了五个版本,此后没有新版本。
+- 规范仓库中为 1.3 版(2026 年 10 月 12 日);文档网站仍显示 1.0
+- macOS 应用 0.1.4(2026 年 10 月 25 日);据开发者称为 1.0 之前
+- 五个版本,2026 年 8 月 25 日至 10 月 25 日;此后没有
+-  个星标、0 个 fork、10 个未关闭 issue、9 个未合并的拉取请求
+- GitHub 数据读取于 2026 年 12 月 22 日,之后会发生变化。
+- **实际使用表现:** PromptQuorum 未安装或运行过 macOS 应用或 Playground,因此 0.1.4 版的功能(ChatGPT 套餐登录、定时任务、应用间读取、家庭网络访问)仅依据项目自己的说明介绍
+- **安全性:** 没有独立审计或渗透测试(威胁模型本身也不声称有);该文档约有 26 万字符,只读了一部分
+- **规范深度:** 第四部分和各概念页面通读了全文;对于 1.3 版,读了规范的文件头、稳定性表、帧列表和第六部分的模型,但没有读其他部分,并且只核对了两种帧的模式。文档网站仍在描述 1.0 版规范和十三种帧,因此 1.3 版的细节依据规范仓库
+- 目前没有证据支持这一点。更准确的说法是:它是一个新兴的开放协议,只有一位维护者,并发布了带版本号的规范(1.3 版)。
+- 每条消息都是一个带版本的 JSON 帧,包含 snug:app-message 之类的类型、请求 ID、应用 ID 和一个动作。规范为每种帧类型发布了 JSON Schema(规范 1.3 版中有 15 种;文档的概念页面仍列出 13 种),但文档中没有示例消息,因此本文中的示例使用的是虚构的值。
+- Snug 是一套规则,面向由 AI 为你构建的小型应用。应用、它的数据和聊天记录都保存在你电脑上的一个文件中,打开该文件的程序提供 AI。它是一个协议,因此 Snug 既不是 AI 模型,也不是某个单一的应用。
+- 参考实现(包括 macOS 应用)位于 [github.com/snugprotocol/snug](https://github.com/snugprotocol/snug),采用 MIT 许可。规范及其 JSON Schema 位于 [github.com/snugprotocol/spec](https://github.com/snugprotocol/spec)。
+- macOS 应用 0.1.4 版于 2026 年 10 月 25 日发布,新增了使用 ChatGPT 套餐登录、定时运行、经用户批准的应用间读取,以及通过明文 http 访问家庭网络设备。这些是发布说明中的说法;PromptQuorum 未对其进行测试。
+- 用 ChatGPT 套餐登录,Snug 还是本地的吗?
+- 不是。使用 ChatGPT 套餐时,请求会以你的 ChatGPT 账号发送给 OpenAI,因此这是托管路径。只有兼容 OpenAI 的本地端点(例如通过 Ollama 提供的模型)才能让推理留在你自己的机器上。
+- 只能在你于宿主自己的界面上创建的授权之下,在你选择的期限内,并且每次读取都会被记录、可以撤销。据 0.1.4 版发布说明,访问是只读的;规范还定义了可撤销的可选写入。
+- https://github.com/snugprotocol/spec
+- 规范 1.3 版(SPEC.md)、JSON Schema 和白皮书。
+- https://github.com/snugprotocol/snug/releases/tag/v0.1.4
+- macOS 应用 0.1.4 版的发布页面和说明。
+- https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md
+- شرح Snug Protocol: تطبيقات محمولة بالذكاء الاصطناعي
+- Snug Protocol ([snugprotocol.org](https://snugprotocol.org)) مواصفة مفتوحة لتطبيقات صغيرة يبنيها وكيل ذكاء اصطناعي انطلاقاً من وصف نصي، وتستعير نموذج الذكاء الاصطناعي الخاص بالمضيف أثناء التشغيل، وتحفظ بياناتها في ملف واحد يملكه المستخدم. يشرح هذا الموضوع التصميم، ويستعرض ما أضافه الإصدار 0.1.4 من ت
+- **Snug Protocol مواصفة مفتوحة بترخيص MIT لتطبيقات صغيرة يبنيها الذكاء الاصطناعي وتستعير نموذج الذكاء الاصطناعي الخاص بمضيفها أثناء التشغيل وتحفظ بياناتها في ملف واحد محمول يملكه المستخدم.** المشروع في مرحلة مبكرة: المواصفة 1.3 وتطبيق macOS 0.1.4 ولم يثبت وجود اعتماد مستقل.
+- تظل النماذج المستضافة، ومنها خطة ChatGPT منذ الإصدار 0.1.4، تتلقى كل ما يرسله إليها التطبيق
+- المواصفة بالإصدار 1.3 (12 أكتوبر 2026) في مستودع المواصفة التابع للمشروع؛ ويصف المطوّر التنفيذ بأنه ما قبل 1.0
+- تطبيق macOS بالإصدار 0.1.4 (25 أكتوبر 2026)، وقد أضاف تسجيل الدخول بخطة ChatGPT والتشغيل المجدول وقراءة البيانات بين التطبيقات بموافقة المستخدم والوصول إلى الشبكة المنزلية؛ ولم يُختبر أي من ذلك هنا
+- **بعبارة بسيطة:** تصف أداة صغيرة، مثل متتبع للميزانية أو سجل للقراءة، فيبنيها وكيل ذكاء اصطناعي، وتبقى الأداة وكل ما تسجّله في ملف واحد على قرصك؛ ويذكر موقع المشروع أمثلة نموذجية منها متتبعات الميزانية وسجلات القراءة وأنظمة إدارة العلاقات الشخصية (CRM) ومنظّمات شؤون الأسرة
+- **للمواصفة سبعة أجزاء، يحدد كل منها طبقة مختلفة من تفاعل التطبيقات والمضيفات وملف المستخدم.** الإصدار 1.3 بتاريخ 12 أكتوبر 2026 منشور في [مستودع المواصفة](https://github.com/snugprotocol/spec)؛ أما [موقع الوثائق](https://snugprotocol.org/docs/spec/) فما زال يعرض الإصدار 1.0 بستة أجزاء. وتتبع قائمة ا
+- **الجزء السادس، الوصول بين التطبيقات:** كيف يستطيع تطبيق قراءة جداول تطبيق آخر، أو تعديلها إن سمح المستخدم، ولا يكون ذلك إلا بموجب إذن ينشئه المستخدم؛ أُضيف في 1.1 وتوسّع في 1.2 و1.3، ويُوصف هنا استناداً إلى نظرة المواصفة العامة على هذا النموذج
+- **الجزء السابع، المطابقة:** ما يجب أن يفعله أي تنفيذ متوافق؛ ولم يُقرأ نصه لإعداد هذا الموضوع
+- في جدول الاستقرار للإصدار 1.3، الأجزاء من الأول إلى الخامس إلزامية، والجزء السادس إلزامي منذ 1.1 وتوسّع في 1.2 و1.3، والقسم الخاص بالموافقات الدائمة (§17) هو الجزء الوحيد الموسوم بأنه مؤقت.
+- **التطبيق ملف HTML واحد يخاطب مضيفه عبر إطارات مصنّفة؛ وتعرّف المواصفة 1.3 خمسة عشر إطاراً، تُنشر كلها بوصفها مخططات JSON Schema.** ما زالت صفحة المفاهيم والصفحة الرئيسية للمشروع تسردان ثلاثة عشر إطاراً في ست عائلات؛ والإطاران الإضافيان هما زوج الوصول الذي أُضيف في 1.1. ولا يلمس التطبيق الشبكة ولا م
+- **الوصول بين التطبيقات:** `snug:access-request` و`snug:access-response`، وبهما يطلب تطبيق قارئ قراءة صفوف يحتفظ بها تطبيق آخر، وتعديلها إن سمح المستخدم، بموجب إذن ينشئه المستخدم على شاشة المضيف نفسه
+- **النضج:** الإصدار 0.1.4 ومشرف واحد ولا مضيف ثانٍ ولا تدقيق مستقل، فالنقل بين المضيفات لم يثبت
+- **أضاف الإصدار 0.1.4 من تطبيق macOS، الصادر في 25 أكتوبر 2026، تسجيل الدخول بخطة ChatGPT والتشغيل المجدول وقراءة البيانات بين التطبيقات بموافقة المستخدم والوصول إلى أجهزة الشبكة المنزلية.** تأتي البنود التالية من الملاحظات المنشورة مع الإصدار؛ ولم تُختبر أي من هذه الميزات هنا.
+- **خطة ChatGPT (معاينة):** سجّل الدخول بحساب ChatGPT قائم من شاشة الترحيب أو من الإعدادات، فتعمل التطبيقات على تلك الخطة؛ ويختار المستخدم نموذجاً ومستوى تفكير من بين ما تقدمه الخطة
+- **الجداول الزمنية:** يمكن لتوقعات الصباح أو الملخص الأسبوعي أو الفحص كل ساعة أن تعمل من تلقاء نفسها، سواء كان تطبيقها مفتوحاً أم لا، وأن تبلغ بالنتيجة داخل Snug أو بإشعار على Mac. وتعمل الجداول الزمنية أثناء فتح Snug نفسه؛ وفي حالة تشغيل حان موعده وهو مغلق، يختار المستخدم أن يُسأل أو أن يُنفَّذ مرة 
+- **القراءة بين التطبيقات:** لا يقرأ تطبيق بيانات تطبيق آخر إلا إذا سمح المستخدم، لمدة يختارها (أثناء فتحه أو يوماً أو أسبوعاً أو حتى الإيقاف)؛ وتُسجَّل كل قراءة ويمكن إيقافها في أي لحظة. وبحسب ملاحظات الإصدار، يقتصر وصول التطبيق على القراءة، بينما تعرّف المواصفة أيضاً كتابات اختيارية يمكن التراجع عنه
+- **محادثة عبر التطبيقات:** تعرف المحادثة ما تشاركه التطبيقات الأخرى مع التطبيق الحالي، ويمكنها جلب بيانات حديثة قبل أن تجيب، واقتراح تعديل على تطبيق آخر، ولا يحدث ذلك إلا بعد الموافقة ومعه خيار التراجع
+- **الشبكة المنزلية:** يمكن للتطبيقات الوصول إلى أجهزة بعنوان IP عبر http عادي، مثل مركز Home Assistant أو مفتاح Shelly؛ وتقول الملاحظات إن القاعدة المقصود بها السماح بذلك لم تكن تطابق شيئاً من قبل. وتعمل اتصالات https الآمنة على أي منفذ
+- **إصلاح:** تبقى محادثة التطبيق الجانبية محتفظة بصندوق الرسالة ظاهراً بدلاً من دفعه تحت حافة النافذة
+- المصدر: ملاحظات [إصدار v0.1.4 على GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4). ويغطي نموذج التهديدات الخاص بالمشروع، الإصدار 3.15 بتاريخ 21 ديسمبر 2026، وضع خطة ChatGPT والجداول الزمنية والوصول بين التطبيقات.
+- **خطة ChatGPT (منذ 0.1.4):** خيار ثالث يسجّل الدخول بحساب ChatGPT الخاص بالمستخدم، فتذهب الطلبات إلى OpenAI بموجب ذلك الحساب؛ وهو مسار مستضاف، وتقول ملاحظات الإصدار إن إعدادات التحكم في بيانات ChatGPT لدى المستخدم هي التي تسري
+- **استخدام البيانات على هذا المسار:** يشير نموذج التهديدات الخاص بالمشروع إلى أن وثائق OpenAI لا تذكر قواعد التدريب أو الاحتفاظ التي تحكم هذا المسار، ويطلب من المستخدمين افتراض أن إعدادات التحكم في بيانات ChatGPT لديهم هي السارية
+- **بيانات الاعتماد:** تُخزَّن المفاتيح في ملف .snug الخاص بك ويرفقها جهازك لا خادم تابع لـ Snug، بحسب صفحة التنزيل؛ ويُستثنى من ذلك تسجيل الدخول بخطة ChatGPT، إذ يُحفظ بحسب نموذج التهديدات في ملف منفصل بجوار ملف المستخدم، خارج الحماية بعبارة المرور ودون تشفير
+- **يوثّق Snug تصميم الأمان في نموذج تهديدات (threat model) منشور علناً، لكن هذه الوثيقة من إعداد المشروع نفسه ولم يُعثر على تدقيق مستقل.** يذكر نموذج التهديدات، الإصدار 3.15 بتاريخ 21 ديسمبر 2026، أنه لا يدّعي تحققاً رسمياً ولا تدقيقاً خارجياً ولا برنامج مكافآت للثغرات، ويصف المشروع بأن شخصاً واحداً 
+- **http العادي:** لا يسمح الجلب الأصلي (native fetch) في تطبيق سطح المكتب بـ http العادي إلا لعناوين الشبكات الخاصة، ويسمح بـ https على أي منفذ لكن ليس لعناوين loopback ولا link-local
+- **بين التطبيقات:** لا يقرأ تطبيق جداول تطبيق آخر إلا بموجب إذن ينشئه المستخدم على شاشة المضيف نفسه، وعلى نسخة مؤقتة تُحجب منها أعمدة بيانات الاعتماد، وتُسجَّل في سجل التطبيق المصدر ويمكن سحبها من أي من التطبيقين أو من الإعدادات؛ وتضيف المواصفة كتابات اختيارية تُدوَّن في سجل ويمكن التراجع عنها
+- **المخاطر المقبولة:** تسرد الوثيقة مخاطر متبقية، منها أن رسائل أطراف ثالثة قد تصل إلى نموذج لغوي (LLM) عندما يقرأ تطبيق مخزن رسائل، وأن فحص سلامة واحداً يكتشف نسخة جزئية لكنه لا يكتشف عملية أخرى تعمل بالمستخدم نفسه، وأن ملف جلسة خطة ChatGPT نص عادي على القرص ويمكن لأي عملية تعمل بالمستخدم نفسه قراءت
+- **التحديثات:** يتحقق التطبيق من github.com بحثاً عن إصدار جديد عند كل تشغيل، ويمكن إيقاف ذلك من الإعدادات؛ وملفات التحديث موقَّعة ولا يُثبَّت شيء دون نقرة، بحسب صفحة التنزيل وبيان الخصوصية الخاص بالمشروع
+- [Snug.dmg](https://snugprotocol.org/download/)، الإصدار 0.1.4
+- [المواصفة 1.3](https://github.com/snugprotocol/spec)
+- [docs/threat-model.md](https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md)
+- [v0.1.4 على GitHub](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)
+- جرت القراءة في 22 ديسمبر 2026: تطبيق macOS بالإصدار 0.1.4 صدر في 25 أكتوبر 2026 (وتذكر الملاحظات داخل التطبيق 24 أكتوبر)، بعد الإصدار 0.1.3 الصادر في 5 سبتمبر 2026. لا يوجد إصدار لاحق للتطبيق، لكن المستودع نفسه حُدِّث آخر مرة في 22 ديسمبر 2026. لا تذكر صفحة التنزيل سعراً ولا حداً أدنى لإصدار macOS و
+- **المواصفة منشورة وذات إصدارات، لكن المنظومة المحيطة بها مشروع واحد.** أُنشئ المستودع في 31 يوليو 2026، وصدرت لتطبيق macOS خمسة إصدارات بين 25 أغسطس و25 أكتوبر 2026، ولم يصدر شيء بعدها.
+- الإصدار 1.3 (12 أكتوبر 2026) في مستودع المواصفة؛ ويعرض موقع الوثائق 1.0
+- تطبيق macOS 0.1.4 (25 أكتوبر 2026)؛ ما قبل 1.0 بحسب المطوّر
+- خمسة، من 25 أغسطس إلى 25 أكتوبر 2026؛ ولا شيء بعدها
+- ، النسخ المتفرعة: 0، المسائل المفتوحة: 10، طلبات الدمج المفتوحة: 9
+- لم نجد؛ ونموذج التهديدات من نشر المشروع ولا يدّعي تدقيقاً
+- قُرئت أعداد GitHub في 22 ديسمبر 2026 وستتغير.
+- **السلوك العملي:** لم تثبّت PromptQuorum تطبيق macOS أو Playground ولم تشغّلهما، ولذلك تُوصف ميزات 0.1.4 (تسجيل الدخول بخطة ChatGPT والجداول الزمنية والقراءة بين التطبيقات والوصول إلى الشبكة المنزلية) استناداً إلى ملاحظات المشروع نفسه فقط
+- **الأمان:** لا يوجد تدقيق مستقل ولا اختبار اختراق، وهو ما لا يدّعيه نموذج التهديدات نفسه؛ وتبلغ هذه الوثيقة نحو 260,000 حرف ولم يُقرأ منها إلا جزء
+- **عمق المواصفة:** قُرئ الجزء الرابع وصفحات المفاهيم كاملةً؛ وقُرئ من 1.3 ترويسة المواصفة وجدول الاستقرار وقائمة الإطارات ونموذج الجزء السادس، ولم تُقرأ الأجزاء الأخرى، ولم يُفحص سوى مخطط إطارين اثنين. ولا يزال موقع الوثائق يصف المواصفة 1.0 وثلاثة عشر إطاراً، لذلك تستند تفاصيل 1.3 إلى مستودع المواصفة
+- لا يوجد دليل على ذلك حتى الآن. الأدق وصفه ببروتوكول مفتوح ناشئ له مشرف واحد ومواصفة منشورة ذات إصدارات (الإصدار 1.3).
+- كل رسالة إطار JSON ذو إصدار، له نوع مثل snug:app-message ومعرّف طلب ومعرّف التطبيق وإجراء. تنشر المواصفة مخطط JSON Schema لكل أنواع الإطارات (15 في المواصفة 1.3، بينما لا تزال صفحة المفاهيم في الوثائق تسرد 13)، لكن وثائقها لا تعرض رسالة نموذجية، ولذلك يستخدم المثال في هذا الموضوع قيماً مختلقة.
+- Snug مجموعة قواعد لتطبيقات صغيرة يبنيها لك الذكاء الاصطناعي. يعيش التطبيق وبياناته وسجل محادثته في ملف واحد على حاسوبك، ويوفّر البرنامج الذي يفتح الملف الذكاء الاصطناعي. وهو بروتوكول، فلا هو نموذج ذكاء اصطناعي ولا تطبيق واحد.
+- أين الشيفرة المصدرية لـ Snug على GitHub؟
+- التنفيذ المرجعي، ومنه تطبيق macOS، في [github.com/snugprotocol/snug](https://github.com/snugprotocol/snug) بترخيص MIT. أما المواصفة ومخططات JSON Schema الخاصة بها ففي [github.com/snugprotocol/spec](https://github.com/snugprotocol/spec).
+- ما الذي تغيّر في Snug 0.1.4؟
+- أضاف الإصدار 0.1.4 من تطبيق macOS، الصادر في 25 أكتوبر 2026، تسجيل الدخول بخطة ChatGPT والتشغيل المجدول وقراءة البيانات بين التطبيقات بموافقة المستخدم والوصول إلى أجهزة الشبكة المنزلية عبر http عادي. هذه ادعاءات ملاحظات الإصدار؛ ولم تختبرها PromptQuorum.
+- هل يبقى Snug محلياً عند تسجيل الدخول بخطة ChatGPT؟
+- لا. مع خطة ChatGPT تذهب الطلبات إلى OpenAI بموجب حساب ChatGPT الخاص بك، فهو مسار مستضاف. ولا يُبقي الاستدلال على جهازك إلا نقطة نهاية محلية متوافقة مع OpenAI، مثل نموذج يُشغَّل عبر Ollama.
+- هل يستطيع تطبيق Snug قراءة بيانات تطبيق آخر؟
+- فقط بموجب إذن تنشئه أنت على شاشة المضيف نفسه، ولمدة تختارها، مع تسجيل كل قراءة وإمكانية سحب الإذن. وبحسب ملاحظات الإصدار 0.1.4 فالوصول للقراءة فقط؛ وتعرّف المواصفة أيضاً كتابات اختيارية يمكن التراجع عنها.
+- https://github.com/snugprotocol/spec
+- المواصفة 1.3 (SPEC.md) ومخططات JSON Schema والورقة البيضاء.
+- https://github.com/snugprotocol/snug/releases/tag/v0.1.4
+- صفحة الإصدار وملاحظاته للإصدار 0.1.4 من تطبيق macOS.
+- https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md
+- نموذج التهديدات الخاص بالمشروع نفسه، الإصدار 3.15.
+- Snug Protocol([snugprotocol.org](https://snugprotocol.org))은 AI 에이전트가 설명을 바탕으로 만들고, 실행 중에는 호스트의 AI 모델을 빌려 쓰며, 데이터를 사용자가 소유한 하나의 파일에 보관하는 소형 앱을 위한 개방형 사양입니다. 이 글은 설계를 설명하고, macOS 앱 버전 0.1.4에서 추가된 내용을 다룬 다음, 프로젝트가 문서로 밝힌 내용과 아직 입증되지 않은 내용을 구분합니다.
+- **Snug Protocol은 호스트 프로그램 안에서 실행되고, 실행 중에는 호스트의 AI 모델을 빌려 쓰며, 데이터를 사용자가 소유한 하나의 이식 가능한 파일에 보관하는 소형 AI 제작 앱을 위한 개방형 MIT 라이선스 사양입니다.** 아직 초기 단계입니다. 사양 저장소는 버전 1.3이고, macOS 앱은 버전 0.1.4(2026년 10월 25일 출시)이며, 독립적인 채택 사례는 확인되지 않았습니다.
+- 호스팅 모델은 버전 0.1.4부터 지원되는 ChatGPT 플랜을 포함해 앱이 보내는 내용을 그대로 받음
+- 사양은 프로젝트의 사양 저장소에서 버전 1.3(2026년 10월 12일)이며, 제작자는 구현을 1.0 이전 단계로 설명함
+- macOS 앱은 버전 0.1.4(2026년 10월 25일)로, ChatGPT 플랜 로그인, 예약 실행, 사용자가 승인하는 앱 간 읽기, 홈 네트워크 접근이 추가되었으며 여기서는 어느 것도 테스트하지 않음
+- **쉽게 말하면:** 가계부나 독서 기록 같은 작은 도구를 설명하면 AI 에이전트가 만들어 주고, 그 도구와 도구가 기록하는 모든 내용이 디스크의 파일 하나에 보관됩니다. 프로젝트 사이트는 대표적인 예로 가계부, 독서 기록, 개인용 CRM, 가족 일정 관리 도구를 듭니다
+- **사양은 일곱 부분으로 이루어지며, 각 부분은 앱, 호스트, 사용자 파일이 상호작용하는 방식의 서로 다른 계층을 규정합니다.** 2026년 10월 12일자 버전 1.3은 [사양 저장소](https://github.com/snugprotocol/spec)에 공개되어 있으며, [문서 사이트](https://snugprotocol.org/docs/spec/)에는 여섯 부분으로 된 버전 1.0이 아직 표시됩니다. 아래 부분 목록은 저장소의 SPEC.md를 따릅니다. 이 글을 쓰면서 Part IV와 개념 페이지는 전체를 읽었고, 1.3에 
+- **Part VI, 앱 간 접근:** 한 앱이 사용자가 만든 권한 부여가 있을 때에만 다른 앱의 테이블을 읽고, 사용자가 허용하면 변경도 할 수 있는 방식입니다. 1.1에서 추가되었고 1.2와 1.3에서 확대되었으며, 여기서는 사양의 모델 개요를 바탕으로 기술했습니다
+- **Part VII, 적합성:** 호환되는 구현이 해야 할 일을 다루며, 이 글을 쓰면서 본문은 읽지 않았습니다
+- 1.3의 안정성 표에서 Part I~V는 규범이고, Part VI는 1.1부터 규범이며 1.2와 1.3에서 확대되었고, 상시 승인(standing approvals)에 관한 절(§17)만 잠정(provisional)으로 표시되어 있습니다.
+- **앱은 유형별 프레임을 통해 호스트와 통신하는 하나의 HTML 파일이며, 사양 1.3은 15가지를 정의하고 모두 JSON Schema로 공개합니다.** 개념 페이지와 프로젝트 홈페이지에는 여섯 계열의 프레임 13개가 아직 나열되어 있으며, 추가된 두 프레임은 1.1에서 더해진 접근 프레임 쌍입니다. 앱은 네트워크나 모델 제공자에 직접 접근하지 않습니다.
+- **앱 간 접근:** `snug:access-request`와 `snug:access-response`로, 읽는 쪽 앱이 호스트 자체 화면에서 사용자가 만든 권한 부여에 따라 다른 앱이 보유한 행을 읽고, 사용자가 허용하면 변경도 요청합니다
+- **성숙도:** 버전 0.1.4, 유지 관리자 한 명, 두 번째 호스트와 독립적인 감사가 없으므로 호스트 간 이식성은 입증되지 않았습니다
+- **2026년 10월 25일에 출시된 macOS 앱 버전 0.1.4에는 ChatGPT 플랜 로그인, 예약 실행, 사용자가 승인하는 앱 간 읽기, 홈 네트워크 기기 접근이 추가되었습니다.** 아래 항목은 릴리스와 함께 게시된 노트를 바탕으로 한 것이며, 이 기능들은 여기서 테스트하지 않았습니다.
+- **ChatGPT 플랜(미리보기):** 시작 화면이나 설정에서 기존 ChatGPT 계정으로 로그인하면 앱이 그 플랜으로 실행됩니다. 사용자는 플랜이 제공하는 모델과 사고 수준 중에서 고릅니다
+- **예약 실행:** 아침 예보, 주간 요약, 매시간 점검 같은 작업이 앱이 열려 있는지와 관계없이 스스로 실행되고, Snug 안에서 또는 Mac 알림으로 알려 줍니다. 예약은 Snug 자체가 열려 있는 동안 실행되며, Snug가 닫혀 있는 사이에 실행 시각이 된 작업은 사용자가 물어보기, 열 때 한 번 실행, 건너뛰기 중에서 고릅니다
+- **앱 간 읽기:** 앱은 사용자가 허용한 경우에만, 사용자가 고른 기간(열려 있는 동안, 하루, 일주일, 중지할 때까지) 동안 다른 앱의 데이터를 읽을 수 있습니다. 모든 읽기는 기록되며 언제든 중지할 수 있습니다. 릴리스 노트에 따르면 앱의 접근은 읽기 전용이지만, 사양은 되돌릴 수 있는 선택적 쓰기도 정의합니다
+- **앱 간 채팅:** 채팅은 다른 앱이 현재 앱과 공유하는 내용을 알고, 답하기 전에 최신 데이터를 가져올 수 있으며, 다른 앱에 대한 변경을 제안할 수 있습니다. 변경은 승인한 경우에만 이루어지고 되돌리기가 함께 제공됩니다
+- **홈 네트워크:** 앱은 Home Assistant 허브나 Shelly 스위치 같은 기기에 IP 주소로 일반 http를 통해 접근할 수 있습니다. 노트에 따르면 이를 허용하려던 규칙이 이전에는 한 번도 일치하지 않았습니다. 보안 https 연결은 모든 포트에서 작동합니다
+- **수정:** 앱 옆의 채팅에서 메시지 입력란이 창 아래쪽 밖으로 밀려나지 않고 계속 보입니다
+- 출처: [GitHub의 v0.1.4 릴리스](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)의 노트. 2026년 12월 21일자 버전 3.15인 프로젝트의 위협 모델은 ChatGPT 플랜 모드, 예약 실행, 앱 간 접근을 다룹니다.
+- **ChatGPT 플랜(0.1.4부터):** 세 번째 선택지는 사용자 본인의 ChatGPT 계정으로 로그인하는 방식이며, 요청은 그 계정으로 OpenAI에 전송됩니다. 호스팅 경로이며, 릴리스 노트에 따르면 사용자의 ChatGPT 데이터 제어 설정이 적용됩니다
+- **이 경로의 데이터 사용:** 프로젝트의 위협 모델은 OpenAI 문서에 이 경로에 어떤 학습·보관 규칙이 적용되는지 명시되어 있지 않다고 지적하며, 사용자의 ChatGPT 데이터 제어 설정이 적용된다고 가정하라고 안내합니다
+- **자격 증명:** 다운로드 페이지에 따르면 키는 사용자의 .snug 파일에 저장되며, Snug 서버가 아니라 사용자의 컴퓨터가 첨부합니다. ChatGPT 플랜 로그인은 예외로, 위협 모델에 따르면 사용자 파일 옆의 별도 파일에 저장되며 암호문 보호 대상이 아니고 암호화되지도 않습니다
+- **Snug는 공개 위협 모델에 보안 설계를 문서화했지만, 이 문서는 프로젝트가 직접 작성한 것이며 독립적인 감사는 확인되지 않았습니다.** 2026년 12월 21일자 버전 3.15의 위협 모델은 공식 검증, 외부 감사, 버그 바운티를 주장하지 않는다고 밝히며 프로젝트를 한 사람이 유지 관리한다고 설명합니다. 아래 내용은 문서가 밝힌 사항이며, 직접 테스트한 결과가 아닙니다.
+- **일반 http:** 데스크톱 앱의 네이티브 fetch는 일반 http를 사설 네트워크 주소에만 허용하며, https는 모든 포트에서 허용하지만 루프백과 링크 로컬 주소에는 허용하지 않습니다
+- **앱 간:** 앱은 호스트 자체 화면에서 사용자가 만든 권한 부여가 있을 때에만 다른 앱의 테이블을 읽을 수 있습니다. 읽기는 자격 증명 열을 제외한 임시 사본에서 이루어지고, 원본 앱의 이력에 기록되며, 어느 앱에서든 또는 설정에서 철회할 수 있습니다. 사양은 여기에 저널에 기록되고 되돌릴 수 있는 선택적 쓰기를 더합니다
+- **수용된 위험:** 문서는 잔존 위험을 나열하며, 그중에는 앱이 메시지 저장소를 읽을 때 제3자의 메시지가 LLM에 전달될 수 있다는 점, 하나의 무결성 검사가 부분 복사본은 잡아내지만 같은 사용자로 실행되는 다른 프로세스는 잡아내지 못한다는 점, ChatGPT 플랜 세션 파일이 디스크에 평문으로 저장되어 같은 사용자로 실행되는 모든 프로세스가 읽을 수 있다는 점이 있습니다
+- **업데이트:** 앱은 시작할 때마다 github.com에서 새 버전을 확인하며, 설정에서 끌 수 있습니다. 다운로드 페이지와 프로젝트의 개인정보 설명에 따르면 업데이트 파일은 서명되어 있고 클릭 없이는 아무것도 설치되지 않습니다
+- [Snug.dmg](https://snugprotocol.org/download/), 버전 0.1.4
+- [사양 1.3](https://github.com/snugprotocol/spec)
+- [docs/threat-model.md](https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md)
+- [GitHub의 v0.1.4](https://github.com/snugprotocol/snug/releases/tag/v0.1.4)
+- 2026년 12월 22일에 확인했습니다. macOS 앱은 0.1.4이며 2026년 10월 25일에 출시되었고(앱 안의 노트에는 10월 24일로 표시됨), 그 이전의 0.1.3은 2026년 9월 5일에 출시되었습니다. 이후의 앱 릴리스는 없지만 저장소 자체는 2026년 12월 22일에 마지막으로 업데이트되었습니다. 다운로드 페이지는 가격과 최소 macOS 버전을 명시하지 않으며 공증(notarization) 관련 정보도 없고, 업데이트 파일은 서명되어 있다고 밝힙니다. 프로젝트는 Playground를 데이터를 브라우저에 보관하는 데모
+- **사양은 공개되어 버전이 관리되지만, 이를 둘러싼 생태계는 프로젝트 하나뿐입니다.** 저장소는 2026년 7월 31일에 만들어졌고, macOS 앱은 2026년 8월 25일부터 10월 25일 사이에 다섯 차례 출시되었으며 그 이후로는 없습니다.
+- 사양 저장소에서 버전 1.3(2026년 10월 12일). 문서 사이트에는 1.0 표시
+- macOS 앱 0.1.4(2026년 10월 25일), 제작자에 따르면 1.0 이전
+- 다섯 차례(2026년 8월 25일~10월 25일), 이후 없음
+- 개, 포크 0개, 열린 이슈 10개, 열린 풀 리퀘스트 9개
+- 확인되지 않음, 위협 모델은 자체 공개이며 감사를 주장하지 않음
+- GitHub 수치는 2026년 12월 22일에 확인한 것이며 앞으로 달라집니다.
+- **직접 사용 시 동작:** PromptQuorum은 macOS 앱이나 Playground를 설치하거나 실행하지 않았으므로, 0.1.4 기능(ChatGPT 플랜 로그인, 예약 실행, 앱 간 읽기, 홈 네트워크 접근)은 프로젝트 자체 노트만을 바탕으로 설명합니다
+- **보안:** 독립적인 감사나 침투 테스트는 없었으며(위협 모델 자체도 이를 주장하지 않습니다), 이 문서는 약 26만 자 분량으로 일부만 읽었습니다
+- **사양 검토 깊이:** Part IV와 개념 페이지는 전체를 읽었고, 1.3에 대해서는 사양의 머리글, 안정성 표, 프레임 목록, Part VI 모델을 읽었지만 나머지 부분은 읽지 않았으며, 프레임 두 개의 스키마만 확인했습니다. 문서 사이트는 여전히 사양 1.0과 프레임 13개를 설명하므로, 1.3 세부 내용은 사양 저장소를 근거로 합니다
+- 아직 그렇게 볼 근거가 없습니다. 유지 관리자가 한 명이고 버전이 매겨진 사양(버전 1.3)이 공개된 신생 개방형 프로토콜이라고 설명하는 편이 더 적절합니다.
+- 각 메시지는 snug:app-message 같은 유형, 요청 ID, 앱 ID, 액션을 담은 버전이 지정된 JSON 프레임입니다. 사양은 모든 프레임 유형(사양 1.3에는 15가지이며 문서의 개념 페이지에는 아직 13가지가 나열됨)에 대한 JSON Schema를 공개하지만 문서에는 샘플 메시지가 없으므로, 이 글의 예시는 임의로 만든 값을 사용합니다.
+- Snug가 무엇인지 쉬운 말로 설명해 주십시오.
+- Snug는 AI가 대신 만들어 주는 소형 앱을 위한 규칙 모음입니다. 앱, 앱의 데이터, 채팅 이력이 컴퓨터의 파일 하나에 담기고, 그 파일을 여는 프로그램이 AI를 제공합니다. Snug는 프로토콜이므로 AI 모델도, 단일 앱도 아닙니다.
+- Snug 소스 코드는 GitHub 어디에 있습니까?
+- macOS 앱을 포함한 참조 구현은 MIT 라이선스로 [github.com/snugprotocol/snug](https://github.com/snugprotocol/snug)에 있습니다. 사양과 JSON Schema는 [github.com/snugprotocol/spec](https://github.com/snugprotocol/spec)에 있습니다.
+- 2026년 10월 25일에 출시된 macOS 앱 버전 0.1.4에는 ChatGPT 플랜 로그인, 예약 실행, 사용자가 승인하는 앱 간 읽기, 일반 http를 통한 홈 네트워크 기기 접근이 추가되었습니다. 이는 릴리스 노트의 주장이며 PromptQuorum은 테스트하지 않았습니다.
+- ChatGPT 플랜으로 로그인해도 Snug가 로컬로 유지됩니까?
+- 아니요. ChatGPT 플랜에서는 요청이 사용자의 ChatGPT 계정으로 OpenAI에 전송되므로 호스팅 경로입니다. 추론을 내 컴퓨터에 두는 것은 Ollama로 서빙하는 모델 같은 OpenAI 호환 로컬 엔드포인트뿐입니다.
+- Snug 앱이 다른 앱의 데이터를 읽을 수 있습니까?
+- 사용자가 호스트 자체 화면에서 만든 권한 부여가 있을 때, 사용자가 고른 기간 동안에만 가능하며, 모든 읽기가 기록되고 철회할 수 있습니다. 0.1.4 릴리스 노트에 따르면 접근은 읽기 전용이며, 사양은 되돌릴 수 있는 선택적 쓰기도 정의합니다.
+- https://github.com/snugprotocol/spec
+- 사양 1.3(SPEC.md), JSON Schema, 백서.
+- https://github.com/snugprotocol/snug/releases/tag/v0.1.4
+- macOS 앱 버전 0.1.4의 릴리스 페이지와 노트.
+- https://github.com/snugprotocol/snug/blob/main/docs/threat-model.md
