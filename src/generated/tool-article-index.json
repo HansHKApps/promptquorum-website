@@ -27,6 +27,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "snug-protocol-review",
+        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
+        "url": "/power-local-llm/snug-protocol-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "weaviate-review",
         "title": "Weaviate Review: The Self-Hostable Vector Database for RAG",
         "url": "/power-local-llm/weaviate-review",
@@ -70,14 +78,6 @@
         "slug": "llm-quantization-explained",
         "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
         "url": "/local-llms/llm-quantization-explained",
-        "dateModified": "2026-12-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
-        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
         "dateModified": "2026-12-20",
         "tier": "about"
       }
@@ -3883,17 +3883,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "autogpt-local-review-2026",
-        "title": "AutoGPT Review: Classic Agent vs. Hosted Platform",
-        "url": "/power-local-llm/autogpt-local-review",
-        "dateModified": "2026-12-15",
+        "slug": "snug-protocol-review",
+        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
+        "url": "/power-local-llm/snug-protocol-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "longmemory-review",
-        "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
-        "url": "/power-local-llm/longmemory-review",
+        "slug": "autogpt-local-review-2026",
+        "title": "AutoGPT Review: Classic Agent vs. Hosted Platform",
+        "url": "/power-local-llm/autogpt-local-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
       }
@@ -3961,6 +3961,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "snug-protocol-review",
+        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
+        "url": "/power-local-llm/snug-protocol-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "longmemory-review",
         "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
         "url": "/power-local-llm/longmemory-review",
@@ -3973,14 +3981,6 @@
         "title": "n8n Review: AI Workflow Automation With Local Ollama Support",
         "url": "/power-local-llm/n8n-review",
         "dateModified": "2026-12-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "snug-protocol-review",
-        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
-        "url": "/power-local-llm/snug-protocol-review",
-        "dateModified": "2026-10-18",
         "tier": "mentioned"
       }
     ],
@@ -13447,18 +13447,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-run-serve-compared",
-        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
-        "url": "/power-local-llm/local-llm-run-serve-compared",
-        "dateModified": "2026-12-12",
+        "slug": "snug-protocol-review",
+        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
+        "url": "/power-local-llm/snug-protocol-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "snug-protocol-review",
-        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
-        "url": "/power-local-llm/snug-protocol-review",
-        "dateModified": "2026-10-18",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
     ],
@@ -15171,6 +15171,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "snug-protocol-review",
+        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
+        "url": "/power-local-llm/snug-protocol-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -15206,14 +15214,6 @@
         "slug": "vow-ask-your-files-review",
         "title": "Vow Ask Your Files Review: Local Document Search for Windows",
         "url": "/power-local-llm/vow-ask-your-files-review",
-        "dateModified": "2026-12-21",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "zero1llm-review",
-        "title": "Zero1LLM Review: Local Chat App with Web Search and Browser Control",
-        "url": "/power-local-llm/zero1llm-review",
         "dateModified": "2026-12-21",
         "tier": "mentioned"
       }
@@ -16258,7 +16258,7 @@
         "slug": "snug-protocol-review",
         "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
         "url": "/power-local-llm/snug-protocol-review",
-        "dateModified": "2026-10-18",
+        "dateModified": "2026-12-22",
         "tier": "about"
       }
     ],

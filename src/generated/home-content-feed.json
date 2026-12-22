@@ -41393,9 +41393,9 @@
   {
     "lang": "en",
     "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
-    "excerpt": "Snug Protocol is an early open protocol for AI-built apps kept in a portable .snug file: how it works, local models, security design and what is unproven.",
+    "excerpt": "What is Snug Protocol? An open protocol for AI-built apps kept in a portable .snug file: how it works, Mac app 0.1.4, security and what is unproven.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-22",
     "url": "/power-local-llm/snug-protocol-review",
     "cluster": "power-local-llm"
   },
@@ -41404,7 +41404,7 @@
     "title": "Snug Protocol: Portable, KI-erstellte persönliche Apps erklärt",
     "excerpt": "Snug Protocol: frühes offenes Protokoll für KI-erstellte Apps in einer portablen .snug-Datei. Funktionsweise, lokale Modelle, Sicherheit, offene Fragen.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-22",
     "url": "/de/power-local-llm/snug-protocol-review",
     "cluster": "power-local-llm"
   },
@@ -41413,7 +41413,7 @@
     "title": "Snug Protocol : applications personnelles portables créées par IA, expliquées",
     "excerpt": "Snug Protocol est un protocole ouvert récent pour des applications créées par IA, stockées dans un fichier .snug portable : fonctionnement, limites.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-22",
     "url": "/fr/power-local-llm/snug-protocol-review",
     "cluster": "power-local-llm"
   },
@@ -41422,7 +41422,7 @@
     "title": "Snug Protocol解説:持ち運べるAI製の個人用アプリ",
     "excerpt": "Snug Protocolは、AI製アプリを持ち運べる.snugファイルに保存する初期のオープンプロトコルです。仕組み、ローカルモデル、セキュリティ設計、未検証の点を解説します。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-22",
     "url": "/ja/power-local-llm/snug-protocol-review",
     "cluster": "power-local-llm"
   },
@@ -41431,7 +41431,7 @@
     "title": "Snug Protocol 详解:可移植的 AI 构建个人应用",
     "excerpt": "Snug Protocol 是早期开放协议,让 AI 构建的应用保存在可移植的 .snug 文件中。本文介绍其工作方式、本地模型、安全设计及未经证实之处。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-22",
     "url": "/zh/power-local-llm/snug-protocol-review",
     "cluster": "power-local-llm"
   },
@@ -41440,7 +41440,7 @@
     "title": "Snug Protocol: apps personales portátiles creadas con IA, explicado",
     "excerpt": "Snug Protocol es un protocolo abierto y temprano para apps creadas con IA en un archivo .snug portátil: cómo funciona, modelos locales, seguridad y dudas.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-22",
     "url": "/es/power-local-llm/snug-protocol-review",
     "cluster": "power-local-llm"
   },
@@ -41449,7 +41449,7 @@
     "title": "Snug Protocol: apps pessoais portáteis criados por IA, explicados",
     "excerpt": "Snug Protocol: protocolo aberto e recente para apps criados por IA em um arquivo .snug portátil. Como funciona, segurança e o que não está provado.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-22",
     "url": "/pt/power-local-llm/snug-protocol-review",
     "cluster": "power-local-llm"
   },
@@ -41458,7 +41458,7 @@
     "title": "Snug Protocol: تطبيقات شخصية محمولة يبنيها الذكاء الاصطناعي، شرح مفصّل",
     "excerpt": "Snug Protocol بروتوكول مفتوح ناشئ لتطبيقات يبنيها الذكاء الاصطناعي في ملف .snug محمول: طريقة عمله والنماذج المحلية وتصميم الأمان وما لم يثبت.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-22",
     "url": "/ar/power-local-llm/snug-protocol-review",
     "cluster": "power-local-llm"
   },
@@ -41467,7 +41467,7 @@
     "title": "Snug Protocol: 이식 가능한 AI 제작 개인 앱 해설",
     "excerpt": "Snug Protocol은 이식 가능한 .snug 파일에 담는 AI 제작 앱을 위한 초기 개방형 프로토콜입니다. 작동 방식, 로컬 모델, 보안 설계, 미검증 사항을 정리했습니다.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-22",
     "url": "/ko/power-local-llm/snug-protocol-review",
     "cluster": "power-local-llm"
   },
