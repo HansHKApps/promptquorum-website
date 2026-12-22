@@ -20,6 +20,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/local-llms/gdpr-llm-risk-comparison-2026',
     siblingBites: ['is-qwen-gdpr-compliant', 'can-local-llm-help-gdpr'],
     is_living_page: false,
+    leadAnswerBlock: '**In PromptQuorum\'s assessment, the DeepSeek API is among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores personal data in China, and the EU has no adequacy decision for China.** Local open-weight models send no prompts to DeepSeek.',
     quickAnswerTop: {
       en: {
         question: 'Is DeepSeek GDPR safe to use?',
@@ -96,7 +97,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Why the DeepSeek API Is High-Risk Under GDPR',
         content: [
-          '<strong>In PromptQuorum\'s assessment, the DeepSeek API is among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores personal data in China, and the EU has no adequacy decision for China.</strong>',
           'Three factors compound for the DeepSeek API. First: according to DeepSeek\'s privacy policy (version of 10 February 2026), the operator Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collects, processes and stores personal data in the People\'s Republic of China, so each API call from the EU is a transfer to a third country under GDPR Chapter V (Article 44 onward). Second: there is no EU adequacy decision for China (unlike the US, which has the EU-US Data Privacy Framework). Third: Chinese law, notably the National Intelligence Law and the Data Security Law alongside PIPL, can oblige organisations to cooperate with state authorities, and the policy says DeepSeek may share data with law enforcement agencies and public authorities where it believes this necessary to comply with law, legal process or government requests.',
           'Standard Contractual Clauses (SCCs) are one transfer tool under Article 46 GDPR. After Schrems II, the exporter must also assess in a Transfer Impact Assessment (TIA) whether the destination country\'s law lets the clauses protect the data in practice. The EDPB\'s Recommendations 01/2020 (version 2.0, 18 June 2021) state that where no supplementary measure can ensure essentially equivalent protection, you must avoid, suspend or terminate the transfer. Whether a TIA for China can be passed for sensitive data is doubtful, because Chinese disclosure duties may conflict with contractual protection. That is a point for your data protection officer to assess, not a finding by an authority.',
           'This applies to any personal data in prompts: HR records, customer information, medical notes, legal correspondence. If prompts contain such data, sending them to the DeepSeek API creates regulatory exposure that SCCs alone may not resolve. Prompts without personal data, such as public text, raise a smaller GDPR issue.',
@@ -178,6 +178,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     dateModified: '2026-12-22',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
+    leadAnswerBlock: '**Nach Einschätzung von PromptQuorum gehört die DeepSeek-API zu den riskantesten Optionen für DSGVO-regulierte Daten: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss.** Lokale Open-Weight-Modelle senden keine Prompts an DeepSeek.',
     quickAnswerTop: {
       de: {
         question: 'Ist DeepSeek DSGVO-sicher?',
@@ -204,7 +205,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Warum die DeepSeek-API unter der DSGVO hohes Risiko birgt',
         content: [
-          '<strong>Nach Einschätzung von PromptQuorum gehört die DeepSeek-API zu den riskantesten Optionen für DSGVO-regulierte Daten: Laut Datenschutzerklärung speichert DeepSeek personenbezogene Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss.</strong>',
           'Drei Faktoren wirken bei der DeepSeek-API zusammen. Erstens: Laut Datenschutzerklärung von DeepSeek (Stand 10. Februar 2026) erhebt, verarbeitet und speichert die Betreiberin Hangzhou DeepSeek Artificial Intelligence Co., Ltd. personenbezogene Daten in der Volksrepublik China, sodass jeder API-Aufruf aus der EU eine Übermittlung in ein Drittland nach Kapitel V DSGVO (ab Art. 44) ist. Zweitens: Für China gibt es keinen EU-Angemessenheitsbeschluss (anders als für die USA mit dem EU-US Data Privacy Framework). Drittens: Chinesisches Recht, insbesondere das Nachrichtendienstgesetz und das Datensicherheitsgesetz neben dem PIPL, kann Organisationen zur Zusammenarbeit mit staatlichen Stellen verpflichten, und laut Datenschutzerklärung darf DeepSeek Daten an Strafverfolgungs- und andere Behörden weitergeben, wenn es dies für erforderlich hält, um Gesetze, Gerichtsverfahren oder behördliche Anfragen zu erfüllen.',
           'Standardvertragsklauseln (SCC) sind ein Übermittlungsinstrument nach Art. 46 DSGVO. Nach Schrems II muss der Exporteur zusätzlich in einer Transferfolgenabschätzung (TFA) prüfen, ob das Recht des Ziellands den Schutz der Daten durch die Klauseln in der Praxis zulässt. Die EDSA-Empfehlungen 01/2020 (Version 2.0 vom 18. Juni 2021) besagen: Wenn keine ergänzende Maßnahme ein im Wesentlichen gleichwertiges Schutzniveau sicherstellen kann, muss die Übermittlung vermieden, ausgesetzt oder beendet werden. Ob eine TFA für China bei sensiblen Daten bestanden werden kann, ist zweifelhaft, weil chinesische Offenlegungspflichten mit vertraglichem Schutz kollidieren können. Das ist von Ihrer bzw. Ihrem Datenschutzbeauftragten zu beurteilen und keine Feststellung einer Behörde.',
           'Das gilt für alle personenbezogenen Daten in Prompts: Personalakten, Kundendaten, medizinische Notizen, Rechtskorrespondenz. Enthalten Prompts solche Daten, entsteht beim Senden an die DeepSeek-API ein regulatorisches Risiko, das SCC allein möglicherweise nicht beseitigen. Prompts ohne Personenbezug, etwa öffentliche Texte, werfen ein kleineres DSGVO-Problem auf.',
@@ -286,6 +286,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     dateModified: '2026-12-22',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
+    leadAnswerBlock: '**Selon l\'évaluation de PromptQuorum, l\'API DeepSeek figure parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données en Chine, sans décision d\'adéquation de l\'UE.** Les modèles open-weight en local n\'envoient aucun prompt à DeepSeek.',
     quickAnswerTop: {
       fr: {
         question: 'DeepSeek est-il sûr au regard du RGPD ?',
@@ -312,7 +313,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Pourquoi l\'API DeepSeek est à haut risque sous le RGPD',
         content: [
-          '<strong>Selon l\'évaluation de PromptQuorum, l\'API DeepSeek figure parmi les options les plus risquées pour les données soumises au RGPD : selon sa politique, DeepSeek stocke les données personnelles en Chine, et l\'UE n\'a pas de décision d\'adéquation pour la Chine.</strong>',
           'Trois facteurs se cumulent pour l\'API DeepSeek. Premièrement : selon la politique de confidentialité de DeepSeek (version du 10 février 2026), l\'exploitant Hangzhou DeepSeek Artificial Intelligence Co., Ltd. collecte, traite et stocke les données personnelles en République populaire de Chine, si bien que chaque appel API depuis l\'UE est un transfert vers un pays tiers au sens du chapitre V du RGPD (article 44 et suivants). Deuxièmement : l\'UE n\'a pas de décision d\'adéquation pour la Chine (contrairement aux États-Unis, avec le EU-US Data Privacy Framework). Troisièmement : le droit chinois, notamment la loi sur le renseignement national et la loi sur la sécurité des données en plus de la PIPL, peut obliger les organisations à coopérer avec les autorités, et la politique indique que DeepSeek peut partager des données avec les forces de l\'ordre et les autorités publiques lorsqu\'elle estime cela nécessaire pour respecter la loi, une procédure judiciaire ou des demandes gouvernementales.',
           'Les clauses contractuelles types (CCT) sont un instrument de transfert prévu à l\'article 46 du RGPD. Depuis Schrems II, l\'exportateur doit aussi évaluer, dans une évaluation d\'impact du transfert (EIT), si le droit du pays de destination permet aux clauses de protéger réellement les données. Les recommandations 01/2020 du CEPD (version 2.0 du 18 juin 2021) indiquent que, si aucune mesure supplémentaire ne peut garantir un niveau de protection essentiellement équivalent, il faut éviter, suspendre ou mettre fin au transfert. Qu\'une EIT pour la Chine puisse être validée pour des données sensibles est douteux, car les obligations chinoises de divulgation peuvent entrer en conflit avec la protection contractuelle. C\'est à votre délégué à la protection des données d\'en juger ; ce n\'est pas une constatation d\'une autorité.',
           'Cela vaut pour toutes les données personnelles contenues dans les prompts : dossiers RH, données clients, notes médicales, correspondance juridique. Si vos prompts en contiennent, leur envoi à l\'API DeepSeek crée une exposition réglementaire que les CCT seules peuvent ne pas résoudre. Des prompts sans données personnelles, comme un texte public, posent un problème RGPD plus limité.',
@@ -394,6 +394,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     dateModified: '2026-12-22',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
+    leadAnswerBlock: '**PromptQuorumの評価では、DeepSeek APIはGDPR規制対象データにとって最もリスクの高い選択肢の一つです。DeepSeekのプライバシーポリシーによれば個人データは中国に保存され、中国にはEUの十分性認定がありません。** ローカルのオープンウェイトモデルはプロンプトをDeepSeekに送りません。',
     quickAnswerTop: {
       ja: {
         question: 'DeepSeekはGDPR的に安全ですか？',
@@ -420,7 +421,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'DeepSeek APIがGDPR下で高リスクな理由',
         content: [
-          '<strong>PromptQuorumの評価では、DeepSeek APIはGDPR規制対象データにとって最もリスクの高い選択肢の一つです。DeepSeekのプライバシーポリシーによれば個人データは中国に保存され、中国にはEUの十分性認定がありません。</strong>',
           'DeepSeek APIでは3つの要因が重なります。第一：DeepSeekのプライバシーポリシー（2026年2月10日版）によれば、運営会社Hangzhou DeepSeek Artificial Intelligence Co., Ltd.は個人データを中華人民共和国内で収集・処理・保存するため、EUからのAPI呼び出しはすべてGDPR第5章（第44条以下）の第三国移転になります。第二：中国にはEUの十分性認定がありません（EU-USデータプライバシーフレームワークのある米国とは異なります）。第三：中国法は、PIPLに加えて特に国家情報法とデータセキュリティ法により、組織に国家機関への協力を義務付けることがあり、同ポリシーは、法令・法的手続・政府の要請に従うために必要と信じる場合、DeepSeekが法執行機関や公的機関とデータを共有し得ると述べています。',
           '標準契約条項（SCC）はGDPR第46条の移転手段の一つです。Schrems II以降、輸出者は、移転先国の法律によって条項が実際にデータを保護できるかを、移転影響評価（TIA）で評価する必要もあります。EDPBの勧告01/2020（2021年6月18日、バージョン2.0）は、実質的に同等の保護を確保できる補完的措置がない場合、移転を避け、停止し、または終了しなければならないとしています。中国について機微データでTIAを通過できるかは疑問です。中国法上の開示義務が契約上の保護と衝突し得るためです。これはデータ保護責任者が評価すべき事項であり、当局の認定ではありません。',
           'これはプロンプトに含まれるすべての個人データ（人事記録、顧客情報、医療メモ、法的書類）に当てはまります。そうしたデータをDeepSeek APIに送ると、SCCだけでは解消できない規制上のリスクが生じ得ます。公開テキストなど個人データを含まないプロンプトでは、GDPR上の問題は小さくなります。',
@@ -502,6 +502,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     dateModified: '2026-12-22',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
+    leadAnswerBlock: '**按PromptQuorum的评估，DeepSeek API是GDPR监管数据中风险最高的选项之一：据DeepSeek的隐私政策，个人数据存储在中国，而欧盟对中国没有充分性认定。** 本地运行的开源权重模型不会向DeepSeek发送提示词。',
     quickAnswerTop: {
       zh: {
         question: 'DeepSeek在GDPR方面安全吗？',
@@ -528,7 +529,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'DeepSeek API在GDPR下高风险的原因',
         content: [
-          '<strong>按PromptQuorum的评估，DeepSeek API是GDPR监管数据中风险最高的选项之一：据DeepSeek的隐私政策，个人数据存储在中国，而欧盟对中国没有充分性认定。</strong>',
           'DeepSeek API有三个叠加因素。第一：据DeepSeek的隐私政策（2026年2月10日版），运营方Hangzhou DeepSeek Artificial Intelligence Co., Ltd.在中华人民共和国境内收集、处理并存储个人数据，因此来自欧盟的每次API调用都构成GDPR第五章（第44条起）所指的第三国传输。第二：欧盟对中国没有充分性认定（与拥有欧美数据隐私框架的美国不同）。第三：中国法律，尤其是《国家情报法》和《数据安全法》以及PIPL，可以要求组织配合国家机关；该政策称，DeepSeek在其认为为遵守法律、法律程序或政府要求所必需时，可与执法机构和公共机关共享数据。',
           '标准合同条款（SCCs）是GDPR第46条规定的传输工具之一。Schrems II之后，数据输出方还必须通过传输影响评估（TIA）评估目的地国法律是否使这些条款在实践中真正保护数据。EDPB第01/2020号建议（2021年6月18日，2.0版）指出，如果没有任何补充措施能够确保实质等同的保护水平，就必须避免、中止或终止该传输。针对中国的TIA能否在敏感数据上通过，存在疑问，因为中国的披露义务可能与合同保护相冲突。这应由您的数据保护官评估，并非监管机构的结论。',
           '这适用于提示词中的所有个人数据：HR记录、客户信息、医疗笔记、法律文件。如果提示词包含此类数据，发送到DeepSeek API会产生SCCs单独可能无法解决的监管风险。不含个人数据的提示词（如公开文本）带来的GDPR问题较小。',
@@ -610,6 +610,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     dateModified: '2026-12-22',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
+    leadAnswerBlock: '**Na avaliação da PromptQuorum, a API do DeepSeek está entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, armazena dados na China, e a UE não tem decisão de adequação para a China.** Pesos abertos executados localmente não enviam prompts ao DeepSeek.',
     quickAnswerTop: {
       pt: {
         question: 'O DeepSeek é seguro para uso sob o RGPD?',
@@ -636,7 +637,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Por que a API do DeepSeek tem alto risco sob o RGPD',
         content: [
-          '<strong>Na avaliação da PromptQuorum, a API do DeepSeek está entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados pessoais na China, e a UE não tem decisão de adequação para a China.</strong>',
           'Três fatores se acumulam na API do DeepSeek. Primeiro: segundo a política de privacidade do DeepSeek (versão de 10 de fevereiro de 2026), a operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. coleta, trata e armazena dados pessoais na República Popular da China, de modo que cada chamada à API a partir da UE é uma transferência para país terceiro conforme o capítulo V do RGPD (artigo 44 e seguintes). Segundo: a UE não tem decisão de adequação para a China (ao contrário dos EUA, que têm o Quadro de Privacidade de Dados UE-EUA). Terceiro: a legislação chinesa, em especial a Lei de Inteligência Nacional e a Lei de Segurança de Dados além da PIPL, pode obrigar organizações a cooperar com autoridades estatais, e a política afirma que o DeepSeek pode compartilhar dados com autoridades policiais e públicas quando considerar necessário para cumprir a lei, um processo legal ou solicitações governamentais.',
           'As Cláusulas Contratuais Padrão (CCT) são um instrumento de transferência do artigo 46 do RGPD. Após o Schrems II, o exportador deve ainda avaliar, em uma Avaliação de Impacto da Transferência (AIT), se a lei do país de destino permite que as cláusulas protejam de fato os dados. As Recomendações 01/2020 do CEPD (versão 2.0, de 18 de junho de 2021) afirmam que, se nenhuma medida suplementar puder garantir um nível de proteção essencialmente equivalente, é preciso evitar, suspender ou encerrar a transferência. É duvidoso que uma AIT para a China possa ser superada com dados sensíveis, porque deveres chineses de divulgação podem colidir com a proteção contratual. Essa é uma avaliação para o seu encarregado de proteção de dados, não uma conclusão de uma autoridade.',
           'Isso vale para qualquer dado pessoal nos prompts: registros de RH, informações de clientes, notas médicas, correspondência jurídica. Se seus prompts contiverem esses dados, enviá-los à API do DeepSeek cria exposição regulatória que as CCT sozinhas podem não resolver. Prompts sem dados pessoais, como um texto público, levantam um problema menor de RGPD.',
@@ -718,6 +718,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     dateModified: '2026-12-22',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
+    leadAnswerBlock: '**Según la valoración de PromptQuorum, la API de DeepSeek figura entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, almacena datos en China, y la UE no tiene decisión de adecuación para China.** Los pesos abiertos en local no envían prompts a DeepSeek.',
     quickAnswerTop: {
       es: {
         question: '¿Es seguro usar DeepSeek bajo el RGPD?',
@@ -744,7 +745,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Por qué la API de DeepSeek tiene alto riesgo bajo el RGPD',
         content: [
-          '<strong>Según la valoración de PromptQuorum, la API de DeepSeek figura entre las opciones de mayor riesgo para datos sujetos al RGPD: según su política, DeepSeek almacena datos personales en China, y la UE no tiene decisión de adecuación para China.</strong>',
           'En la API de DeepSeek se acumulan tres factores. Primero: según la política de privacidad de DeepSeek (versión del 10 de febrero de 2026), la operadora Hangzhou DeepSeek Artificial Intelligence Co., Ltd. recopila, trata y almacena datos personales en la República Popular China, de modo que cada llamada a la API desde la UE es una transferencia a un tercer país según el capítulo V del RGPD (artículo 44 y siguientes). Segundo: la UE no tiene decisión de adecuación para China (a diferencia de EE. UU., con el Marco de Privacidad de Datos UE-EE. UU.). Tercero: la legislación china, en particular la Ley de Inteligencia Nacional y la Ley de Seguridad de Datos además de la PIPL, puede obligar a las organizaciones a cooperar con las autoridades estatales, y la política indica que DeepSeek puede compartir datos con las fuerzas de seguridad y las autoridades públicas cuando lo considere necesario para cumplir la ley, un procedimiento legal o solicitudes gubernamentales.',
           'Las Cláusulas Contractuales Tipo (CCT) son un instrumento de transferencia del artículo 46 del RGPD. Tras Schrems II, el exportador debe además evaluar, en una evaluación de impacto de la transferencia (EIT), si el derecho del país de destino permite que las cláusulas protejan realmente los datos. Las Recomendaciones 01/2020 del CEPD (versión 2.0, 18 de junio de 2021) indican que, si ninguna medida suplementaria puede garantizar un nivel de protección esencialmente equivalente, debes evitar, suspender o poner fin a la transferencia. Que una EIT para China pueda superarse con datos sensibles es dudoso, porque los deberes chinos de divulgación pueden chocar con la protección contractual. Es una valoración para tu delegado de protección de datos, no una conclusión de una autoridad.',
           'Esto se aplica a cualquier dato personal en los prompts: registros de RR. HH., información de clientes, notas médicas, correspondencia legal. Si tus prompts contienen estos datos, enviarlos a la API de DeepSeek crea una exposición regulatoria que las CCT por sí solas pueden no resolver. Los prompts sin datos personales, como un texto público, plantean un problema menor de RGPD.',
@@ -826,6 +826,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     dateModified: '2026-12-22',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-22',
+    leadAnswerBlock: '**بحسب تقييم PromptQuorum تُعد واجهة DeepSeek البرمجية من أعلى الخيارات خطورة على البيانات الخاضعة لـ GDPR: فبحسب سياسة الخصوصية تُخزّن DeepSeek البيانات الشخصية في الصين، ولا يوجد قرار كفاية أوروبي للصين.** والنماذج مفتوحة الأوزان المشغّلة محلياً لا ترسل مطالبات إلى DeepSeek.',
     quickAnswerTop: {
       ar: {
         question: 'هل استخدام DeepSeek آمن وفق اللائحة الأوروبية لحماية البيانات GDPR؟',
@@ -852,7 +853,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'لماذا تُشكّل واجهة DeepSeek البرمجية خطراً مرتفعاً وفق GDPR',
         content: [
-          '<strong>بحسب تقييم PromptQuorum تُعد واجهة DeepSeek البرمجية من أعلى الخيارات خطورة على البيانات الخاضعة لـ GDPR: فبحسب سياسة الخصوصية تُخزّن DeepSeek البيانات الشخصية في الصين، ولا يوجد قرار كفاية أوروبي للصين.</strong>',
           'تتراكم ثلاثة عوامل في واجهة DeepSeek البرمجية. أولاً: بحسب سياسة خصوصية DeepSeek (نسخة 10 فبراير 2026) تجمع الجهة المشغّلة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. البيانات الشخصية وتعالجها وتخزّنها في جمهورية الصين الشعبية، فيكون كل استدعاء API من الاتحاد الأوروبي نقلاً إلى بلد ثالث وفق الفصل الخامس من GDPR (المادة 44 وما بعدها). ثانياً: لا يوجد قرار كفاية أوروبي للصين (بخلاف الولايات المتحدة التي لديها إطار خصوصية البيانات بين الاتحاد الأوروبي والولايات المتحدة). ثالثاً: قد يُلزم القانون الصيني، ولا سيما قانون الاستخبارات الوطنية وقانون أمن البيانات إلى جانب PIPL، المنظمات بالتعاون مع السلطات الحكومية، وتذكر السياسة أن DeepSeek قد تشارك البيانات مع جهات إنفاذ القانون والسلطات العامة حين ترى ذلك ضرورياً للامتثال للقانون أو لإجراء قانوني أو لطلبات حكومية.',
           'البنود التعاقدية القياسية (SCCs) أداة نقل بموجب المادة 46 من GDPR. وبعد حكم Schrems II يجب على المصدِّر أيضاً أن يقيّم في تقييم أثر النقل (TIA) ما إذا كان قانون البلد المقصود يتيح لهذه البنود حماية البيانات فعلياً. وتنص توصيات EDPB رقم 01/2020 (الإصدار 2.0 بتاريخ 18 يونيو 2021) على أنه إذا لم يوجد إجراء تكميلي يضمن مستوى حماية معادلاً في جوهره، فيجب تجنّب النقل أو تعليقه أو إنهاؤه. ويُشكك في إمكانية اجتياز TIA للصين مع البيانات الحساسة، لأن واجبات الكشف الصينية قد تتعارض مع الحماية التعاقدية. وهذا تقييم يعود إلى مسؤول حماية البيانات لديك، وليس استنتاجاً صادراً عن سلطة.',
           'ينطبق هذا على أي بيانات شخصية في المطالبات: سجلات الموارد البشرية، معلومات العملاء، الملاحظات الطبية، المراسلات القانونية. وإذا احتوت مطالباتك على شيء من هذا، فإن إرسالها إلى واجهة DeepSeek البرمجية يُنشئ تعرضاً تنظيمياً قد لا تعالجه SCCs وحدها. أما المطالبات الخالية من البيانات الشخصية، كالنص العام، فتثير مشكلة أقل في GDPR.',
@@ -942,6 +942,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'DeepSeek API 위험성',
       'GDPR LLM 비교',
     ],
+    leadAnswerBlock: '**PromptQuorum의 평가에서 DeepSeek API는 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나입니다. 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하며, 중국에 대한 EU 적정성 결정이 없습니다.** 로컬 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않습니다.',
     quickAnswerTop: {
       ko: {
         question: 'DeepSeek는 GDPR에 안전하게 사용할 수 있습니까?',
@@ -1006,7 +1007,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'DeepSeek API가 GDPR에서 고위험인 이유',
         content: [
-          '<strong>PromptQuorum의 평가에서 DeepSeek API는 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나입니다. 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하며, 중국에 대한 EU 적정성 결정이 없습니다.</strong>',
           'DeepSeek API에는 세 가지 요인이 겹칩니다. 첫째: DeepSeek의 개인정보 처리방침(2026년 2월 10일판)에 따르면 운영 법인 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.는 개인정보를 중화인민공화국 내에서 수집·처리·저장하므로, EU에서 보내는 모든 API 호출은 GDPR 제5장(제44조 이하)의 제3국 이전이 됩니다. 둘째: 중국에는 EU 적정성 결정이 없습니다(EU-미국 데이터 프라이버시 프레임워크가 있는 미국과 다름). 셋째: 중국 법률은 PIPL 외에도 특히 국가정보법과 데이터보안법을 통해 조직에 국가 기관과의 협력을 의무화할 수 있으며, 처리방침은 DeepSeek가 법률, 법적 절차 또는 정부 요청을 준수하는 데 필요하다고 믿는 경우 법 집행 기관 및 공공기관과 데이터를 공유할 수 있다고 밝히고 있습니다.',
           '표준 계약 조항(SCCs)은 GDPR 제46조에 따른 이전 수단의 하나입니다. Schrems II 이후 수출자는 이전 영향 평가(TIA)에서 대상 국가의 법이 조항에 의한 데이터 보호를 실제로 가능하게 하는지도 평가해야 합니다. EDPB 권고 01/2020(2021년 6월 18일, 버전 2.0)은 본질적으로 동등한 보호 수준을 보장할 수 있는 보완 조치가 없다면 이전을 피하거나 중단하거나 종료해야 한다고 밝히고 있습니다. 중국에 대한 TIA가 민감 데이터에서 통과될 수 있는지는 의문입니다. 중국의 공개 의무가 계약상 보호와 충돌할 수 있기 때문입니다. 이는 데이터 보호 책임자가 평가할 사항이며 당국의 판단이 아닙니다.',
           '이는 프롬프트에 포함된 모든 개인정보에 적용됩니다: HR 기록, 고객 정보, 의료 메모, 법적 서신. 프롬프트에 이러한 데이터가 포함되어 있다면 DeepSeek API로 보내는 것은 SCCs만으로는 해결되지 않을 수 있는 규제 노출을 만듭니다. 공개 텍스트처럼 개인정보가 없는 프롬프트는 GDPR 문제가 더 작습니다.',
