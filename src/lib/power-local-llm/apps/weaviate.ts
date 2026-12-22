@@ -15,7 +15,7 @@ export const app: ToolRecord = {
   license: 'BSD-3-Clause (core), Weaviate License for gated features in the wl/ directory (requires a license key)', // GitHub reports license "Other" — repo LICENSE dual-licenses core code under BSD-3-Clause and select features under the proprietary Weaviate License, verified 2026-09-18
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true },
-  stars: 17005, // github.com/weaviate/weaviate, GitHub API 2026-12-22
+  stars: 17010, // github.com/weaviate/weaviate, GitHub API 2026-12-22
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['build', 'docs'],

@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -126556,6 +126556,34 @@
       "clicks": 1,
       "ctr": 0.004975124378109453,
       "period": "90d to 2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "09959119-723b-4276-95a5-700535b75db6",
+    "slug": "/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma",
+    "date": "2026-12-22T20:38:12.727Z",
+    "fields": [
+      {
+        "field": "seoTitle (9 locales) + body refresh + 3 FAQs",
+        "old": "Pinecone vs Weaviate vs Qdrant vs Chroma: Vector Database Comparison (2026) (EN title unchanged; seoTitle per-locale length fixes)",
+        "new": "seoTitle EN: Pinecone vs Weaviate vs Qdrant vs Chroma Compared (2026); body refreshed"
+      }
+    ],
+    "reason": "Full refresh 2026-12-22: facts re-read from primary sources (Chroma Cloud wind-down, Qdrant free tier credit card, Weaviate license, Pinecone/Weaviate/Qdrant pricing); seoTitle adjusted to locale length budgets in all 9 locales; 3 new FAQs for switching Weaviate to Chroma, Qdrant free cluster credit card, Chroma Cloud status",
+    "queries": [
+      "switching from weaviate to chroma",
+      "vector database comparison",
+      "does qdrant's free cluster require a credit card?",
+      "qdrant vs weaviate pricing: which gives better value?",
+      "pinecone vs weaviate vs chroma"
+    ],
+    "baseline": {
+      "position": 6.13,
+      "impressions": 1390,
+      "clicks": 1,
+      "ctr": 0.0007194244604316547,
+      "period": "90d 2026-09-24 to 2026-12-22"
     },
     "deployedAt": null
   }

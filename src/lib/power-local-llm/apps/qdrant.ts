@@ -15,7 +15,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true },
-  stars: 35383, // github.com/qdrant/qdrant, verified 2026-09-18
+  stars: 36142, // github.com/qdrant/qdrant, verified 2026-09-18
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['build', 'docs'],
