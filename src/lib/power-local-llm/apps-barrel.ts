@@ -189,6 +189,7 @@ import { app as app_docsgpt } from './apps/docsgpt'
 import { app as app_notely_voice } from './apps/notely-voice'
 import { app as app_voiceink } from './apps/voiceink'
 import { app as app_macparakeet } from './apps/macparakeet'
+import { app as app_dicta_actnow } from './apps/dicta-actnow'
 import { app as app_murmure } from './apps/murmure'
 import { app as app_voicetypr } from './apps/voicetypr'
 import { app as app_smart_second_brain } from './apps/smart-second-brain'
@@ -960,6 +961,7 @@ export const localAiApps: ToolRecord[] = [
   app_notely_voice,
   app_voiceink,
   app_macparakeet,
+  app_dicta_actnow,
   app_murmure,
   app_voicetypr,
   app_smart_second_brain,

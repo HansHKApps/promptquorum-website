@@ -2109,6 +2109,11 @@
     "urlSlug": "macparakeet-review",
     "url": "/power-local-llm/macparakeet-review"
   },
+  "dicta-actnow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dicta-actnow-review",
+    "url": "/power-local-llm/dicta-actnow-review"
+  },
   "murmure": {
     "cluster": "power-local-llm",
     "urlSlug": "murmure-review",
