@@ -97,6 +97,7 @@ import { article as a_orcah_studio_review } from './articles/orcah-studio-review
 import { article as a_affine_review } from './articles/affine-review'
 import { article as a_grist_review } from './articles/grist-review'
 import { article as a_5ire_review } from './articles/5ire-review'
+import { article as a_short_video_factory_review } from './articles/short-video-factory-review'
 import { article as a_kangaroo_review } from './articles/kangaroo-review'
 import { article as a_codepilot_review } from './articles/codepilot-review'
 import { article as a_row_bot_review } from './articles/row-bot-review'
@@ -965,6 +966,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'affine-review': a_affine_review,
   'grist-review': a_grist_review,
   '5ire-review': a_5ire_review,
+  'short-video-factory-review': a_short_video_factory_review,
   'kangaroo-review': a_kangaroo_review,
   'codepilot-review': a_codepilot_review,
   'row-bot-review': a_row_bot_review,

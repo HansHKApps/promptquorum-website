@@ -10,6 +10,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "codepilot-review",
         "title": "CodePilot Review: Multi-Model AI Agent Desktop Client",
@@ -67,22 +75,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "snug-protocol-review",
-        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
-        "url": "/power-local-llm/snug-protocol-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "weaviate-review",
-        "title": "Weaviate Review: The Self-Hostable Vector Database for RAG",
-        "url": "/power-local-llm/weaviate-review",
+        "slug": "short-video-factory-review",
+        "title": "AI Short Video Factory Review: Open-Source Short Video Maker with Local or Cloud Script Models",
+        "url": "/power-local-llm/short-video-factory-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
     ],
-    "totalCount": 455,
+    "totalCount": 456,
     "capped": true
   },
   "llama.cpp": {
@@ -93,6 +93,14 @@
         "title": "llama.cpp: What It Is, How to Install, First Command",
         "url": "/power-local-llm/llama-cpp-explained",
         "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "ramen-review",
+        "title": "RAMen Review: Local llama.cpp Session Memory, Plans and Privacy",
+        "url": "/power-local-llm/ramen-review",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -156,14 +164,6 @@
         "slug": "chaterminal-review",
         "title": "Mobile LM Server Review: Android App for Local Models and a Phone-Hosted API",
         "url": "/power-local-llm/chaterminal-review",
-        "dateModified": "2026-12-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-behind-firewall-offline-2026",
-        "title": "Local AI Behind a Firewall: Offline Setup Guide 2026",
-        "url": "/power-local-llm/local-ai-behind-firewall-offline-2026",
         "dateModified": "2026-12-19",
         "tier": "about"
       }
@@ -340,7 +340,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 25,
+    "totalCount": 26,
     "capped": true
   },
   "TensorRT-LLM": {
@@ -715,14 +715,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "skales-review",
-        "title": "Skales Review: AI Agent App With Your Own Key or Local Models",
-        "url": "/power-local-llm/skales-review",
-        "dateModified": "2026-12-19",
+        "slug": "ramen-review",
+        "title": "RAMen Review: Local llama.cpp Session Memory, Plans and Privacy",
+        "url": "/power-local-llm/ramen-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 20,
+    "totalCount": 21,
     "capped": true
   },
   "Llamafile": {
@@ -738,9 +738,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
@@ -876,6 +876,22 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "short-video-factory-review",
+        "title": "AI Short Video Factory Review: Open-Source Short Video Maker with Local or Cloud Script Models",
+        "url": "/power-local-llm/short-video-factory-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
@@ -909,14 +925,6 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
-        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
         "slug": "nextchat-review",
         "title": "NextChat Review 2026: Lightweight, One-Click-Deploy Chat UI",
         "url": "/local-llms/nextchat-review",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "deepchat-review",
-        "title": "DeepChat Review: Desktop Client for Local and Cloud AI",
-        "url": "/power-local-llm/deepchat-review",
-        "dateModified": "2026-12-20",
-        "tier": "about"
       }
     ],
-    "totalCount": 221,
+    "totalCount": 222,
     "capped": true
   },
   "Atomic Chat": {
@@ -2514,9 +2514,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -2576,9 +2576,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -2630,9 +2630,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -2676,9 +2676,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -2758,9 +2758,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -10962,6 +10962,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "appflowy-review",
         "title": "AppFlowy Review: Open-Source Notes and Projects Workspace with Optional Self-Hosting",
@@ -10999,14 +11007,6 @@
         "title": "Notely Voice Review: Voice Notes on Your Phone and Live Translator",
         "url": "/power-local-llm/notely-voice-review",
         "dateModified": "2026-12-21",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
-        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
         "tier": "mentioned"
       },
       {
@@ -11558,9 +11558,9 @@
       {
         "cluster": "power-local-llm",
         "slug": "ramen-review",
-        "title": "RAMen Review: Local Session Memory for llama.cpp, With a Free Plan",
+        "title": "RAMen Review: Local llama.cpp Session Memory, Plans and Privacy",
         "url": "/power-local-llm/ramen-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -12834,6 +12834,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "surfsense-review",
         "title": "SurfSense Review: Open-Source Desktop NotebookLM Alternative",
@@ -12896,17 +12904,9 @@
         "url": "/power-local-llm/localmind-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "msty-review",
-        "title": "Msty Review: Local + Cloud Chat in One Desktop App",
-        "url": "/power-local-llm/msty-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Linkwarden": {
@@ -15146,6 +15146,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "appflowy-review",
         "title": "AppFlowy Review: Open-Source Notes and Projects Workspace with Optional Self-Hosting",
@@ -15203,22 +15211,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "row-bot-review",
-        "title": "Row-Bot Review: Local-First AI Assistant",
-        "url": "/power-local-llm/row-bot-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "snug-protocol-review",
-        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
-        "url": "/power-local-llm/snug-protocol-review",
+        "slug": "ramen-review",
+        "title": "RAMen Review: Local llama.cpp Session Memory, Plans and Privacy",
+        "url": "/power-local-llm/ramen-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 322,
+    "totalCount": 323,
     "capped": true
   },
   "Qdrant": {
@@ -18325,26 +18325,18 @@
     "totalCount": 1,
     "capped": false
   },
-  "5ire": {
+  "AI Short Video Factory": {
     "articles": [
       {
         "cluster": "power-local-llm",
-        "slug": "5ire-review",
-        "title": "5ire Review: Desktop AI Assistant and MCP Client With a Local Knowledge Base",
-        "url": "/power-local-llm/5ire-review",
+        "slug": "short-video-factory-review",
+        "title": "AI Short Video Factory Review: Open-Source Short Video Maker with Local or Cloud Script Models",
+        "url": "/power-local-llm/short-video-factory-review",
         "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-11-20",
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 1,
     "capped": false
   },
   "Kangaroo": {
