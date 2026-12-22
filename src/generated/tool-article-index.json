@@ -15171,6 +15171,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "vow-ask-your-files-review",
+        "title": "Vow Ask Your Files Review: Local Document Search for Windows",
+        "url": "/power-local-llm/vow-ask-your-files-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -15198,14 +15206,6 @@
         "slug": "voicely-review",
         "title": "Voicely Review: Dictation With a Local Privacy Mode",
         "url": "/power-local-llm/voicely-review",
-        "dateModified": "2026-12-21",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vow-ask-your-files-review",
-        "title": "Vow Ask Your Files Review: Local Document Search for Windows",
-        "url": "/power-local-llm/vow-ask-your-files-review",
         "dateModified": "2026-12-21",
         "tier": "mentioned"
       },
@@ -19546,7 +19546,7 @@
         "slug": "vow-ask-your-files-review",
         "title": "Vow Ask Your Files Review: Local Document Search for Windows",
         "url": "/power-local-llm/vow-ask-your-files-review",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
