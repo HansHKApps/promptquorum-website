@@ -229,6 +229,7 @@ import { article as a_labelme_review } from './articles/labelme-review'
 import { article as a_openwork_review } from './articles/openwork-review'
 import { article as a_airi_review } from './articles/airi-review'
 import { article as a_inbox_zero_review } from './articles/inbox-zero-review'
+import { article as a_inboxly_review } from './articles/inboxly-review'
 import { article as a_browser_use_review } from './articles/browser-use-review'
 import { article as a_nanobrowser_review } from './articles/nanobrowser-review'
 import { article as a_pagegrok_review } from './articles/pagegrok-review'
@@ -1127,6 +1128,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'openwork-review':                               a_openwork_review,
   'airi-review':                                   a_airi_review,
   'inbox-zero-review':                             a_inbox_zero_review,
+  'inboxly-review':                                a_inboxly_review,
   'browser-use-review':                            a_browser_use_review,
   'nanobrowser-review':                            a_nanobrowser_review,
   'pagegrok-review': a_pagegrok_review,

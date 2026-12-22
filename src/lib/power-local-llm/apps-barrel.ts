@@ -399,6 +399,7 @@ import { app as app_labelme } from './apps/labelme'
 import { app as app_openwork } from './apps/openwork'
 import { app as app_airi } from './apps/airi'
 import { app as app_inbox_zero } from './apps/inbox-zero'
+import { app as app_inboxly } from './apps/inboxly'
 import { app as app_browser_use } from './apps/browser-use'
 import { app as app_nanobrowser } from './apps/nanobrowser'
 import { app as app_pagegrok } from './apps/pagegrok'
@@ -772,6 +773,7 @@ export const localAiApps: ToolRecord[] = [
   app_openwork,
   app_airi,
   app_inbox_zero,
+  app_inboxly,
   app_browser_use,
   app_nanobrowser,
   app_pagegrok,

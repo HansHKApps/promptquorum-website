@@ -661,6 +661,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'openwork-review',
   'airi-review',
   'inbox-zero-review',
+  'inboxly-review',
   'browser-use-review',
   'nanobrowser-review',
   'pagegrok-review',

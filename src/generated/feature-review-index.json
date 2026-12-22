@@ -1169,6 +1169,11 @@
     "urlSlug": "inbox-zero-review",
     "url": "/power-local-llm/inbox-zero-review"
   },
+  "inboxly": {
+    "cluster": "power-local-llm",
+    "urlSlug": "inboxly-review",
+    "url": "/power-local-llm/inboxly-review"
+  },
   "browser-use": {
     "cluster": "power-local-llm",
     "urlSlug": "browser-use-review",
