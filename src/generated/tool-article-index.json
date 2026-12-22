@@ -43,6 +43,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "brave-leo-review",
+        "title": "Brave Leo Review: Browser AI Assistant with Local Models",
+        "url": "/power-local-llm/brave-leo-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "codepilot-review",
         "title": "CodePilot Review: Multi-Model AI Agent Desktop Client",
         "url": "/power-local-llm/codepilot-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/idefics-review",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kiln-review",
-        "title": "Kiln Review: Free AI Workbench for Evals, Synthetic Data and Fine-Tuning",
-        "url": "/power-local-llm/kiln-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
       }
     ],
-    "totalCount": 472,
+    "totalCount": 475,
     "capped": true
   },
   "llama.cpp": {
@@ -909,6 +909,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "lobsterai-review",
+        "title": "LobsterAI Review: Desktop AI Agent for Files and Tasks",
+        "url": "/power-local-llm/lobsterai-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "perfect-memory-review",
         "title": "Perfect Memory AI Review: Searchable Screen and Meeting Memory",
         "url": "/power-local-llm/perfect-memory-review",
@@ -938,17 +946,9 @@
         "url": "/local-llms/best-ai-coding-assistant-local-llm",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "llm-quantization-explained",
-        "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-        "url": "/local-llms/llm-quantization-explained",
-        "dateModified": "2026-12-20",
-        "tier": "about"
       }
     ],
-    "totalCount": 226,
+    "totalCount": 228,
     "capped": true
   },
   "Atomic Chat": {
@@ -11174,7 +11174,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 48,
+    "totalCount": 49,
     "capped": true
   },
   "FluidVoice": {
@@ -17757,6 +17757,72 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Brave Leo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "brave-leo-review",
+        "title": "Brave Leo Review: Browser AI Assistant with Local Models",
+        "url": "/power-local-llm/brave-leo-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "QwenPaw": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "qwenpaw-review",
+        "title": "QwenPaw Review: Personal AI Agent with a Local Runtime",
+        "url": "/power-local-llm/qwenpaw-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "LobsterAI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "lobsterai-review",
+        "title": "LobsterAI Review: Desktop AI Agent for Files and Tasks",
+        "url": "/power-local-llm/lobsterai-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "Vostlinx": {

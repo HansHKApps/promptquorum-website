@@ -936,6 +936,7 @@ const HUB_THEMES: Array<{
       'sidekick-review',
       'lastbrowser-review',
       'browseros-review',
+      'brave-leo-review',
       'nativemind-review',
       'alpaca-review',
     ],
@@ -1139,6 +1140,8 @@ const HUB_THEMES: Array<{
       'kition-review',
       'openwork-review',
       'paperclip-review',
+      'qwenpaw-review',
+      'lobsterai-review',
     ],
   },
   {

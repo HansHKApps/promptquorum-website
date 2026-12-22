@@ -2034,6 +2034,21 @@
     "urlSlug": "loyal-ai-review",
     "url": "/power-local-llm/loyal-ai-review"
   },
+  "brave-leo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "brave-leo-review",
+    "url": "/power-local-llm/brave-leo-review"
+  },
+  "qwenpaw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "qwenpaw-review",
+    "url": "/power-local-llm/qwenpaw-review"
+  },
+  "lobsterai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lobsterai-review",
+    "url": "/power-local-llm/lobsterai-review"
+  },
   "vostlinx": {
     "cluster": "power-local-llm",
     "urlSlug": "vostlinx-review",
