@@ -2129,6 +2129,11 @@
     "urlSlug": "appflowy-review",
     "url": "/power-local-llm/appflowy-review"
   },
+  "everywhere": {
+    "cluster": "power-local-llm",
+    "urlSlug": "everywhere-review",
+    "url": "/power-local-llm/everywhere-review"
+  },
   "notegen": {
     "cluster": "power-local-llm",
     "urlSlug": "notegen-review",

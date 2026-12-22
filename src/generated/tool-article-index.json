@@ -19,6 +19,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "everywhere-review",
+        "title": "Everywhere Review: Desktop AI Agent That Reads Your Active Window",
+        "url": "/power-local-llm/everywhere-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "langchain-review",
         "title": "LangChain Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/langchain-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/weaviate-review",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
-        "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
-        "tier": "about"
       }
     ],
-    "totalCount": 453,
+    "totalCount": 454,
     "capped": true
   },
   "llama.cpp": {
@@ -15155,6 +15155,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "everywhere-review",
+        "title": "Everywhere Review: Desktop AI Agent That Reads Your Active Window",
+        "url": "/power-local-llm/everywhere-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "langchain-review",
         "title": "LangChain Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/langchain-review",
@@ -15208,17 +15216,9 @@
         "url": "/power-local-llm/snug-protocol-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vow-ask-your-files-review",
-        "title": "Vow Ask Your Files Review: Local Document Search for Windows",
-        "url": "/power-local-llm/vow-ask-your-files-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 321,
+    "totalCount": 322,
     "capped": true
   },
   "Qdrant": {
@@ -18056,6 +18056,92 @@
     ],
     "totalCount": 2,
     "capped": false
+  },
+  "Everywhere": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "everywhere-review",
+        "title": "Everywhere Review: Desktop AI Agent That Reads Your Active Window",
+        "url": "/power-local-llm/everywhere-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "us-state-ai-employment-laws-compliance",
+        "title": "US State AI Employment Laws: What Actually Applies to Your Hiring Process",
+        "url": "/power-local-llm/us-state-ai-employment-laws-compliance",
+        "dateModified": "2026-12-19",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-on-android-guide",
+        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
+        "url": "/power-local-llm/local-ai-on-android-guide",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "cursor-local-mode-review",
+        "title": "Cursor (Now Grok Build) \"Local Mode\": Does It Really Run Local Models?",
+        "url": "/power-local-llm/cursor-local-mode-review",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "izwi-review",
+        "title": "Izwi Review: Local Voice AI for TTS, STT, and Cloning",
+        "url": "/power-local-llm/izwi-review",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-electricity-cost-balcony-solar-2026",
+        "title": "What Running a Local LLM Costs in Electricity — and Can Balcony Solar Offset It? (2026)",
+        "url": "/power-local-llm/local-llm-electricity-cost-balcony-solar",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-tts-mac",
+        "title": "Best Local TTS Engine for Mac (2026): What Actually Uses Apple Silicon",
+        "url": "/power-local-llm/best-local-tts-mac",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-tts-for-ollama",
+        "title": "Best TTS for Ollama (2026): Adding Voice Output to a Local LLM Setup",
+        "url": "/power-local-llm/best-tts-for-ollama",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "lm-studio-vs-jan-vs-gpt4all-2026",
+        "title": "LM Studio vs Jan vs GPT4All: Which Local AI App Wins in 2026",
+        "url": "/power-local-llm/lm-studio-vs-jan-vs-gpt4all",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "oriveo-review",
+        "title": "Oriveo Review: Bring-Your-Own-Key Multi-Model AI Chat",
+        "url": "/power-local-llm/oriveo-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 14,
+    "capped": true
   },
   "NoteGen": {
     "articles": [
