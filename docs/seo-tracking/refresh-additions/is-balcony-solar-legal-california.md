@@ -29,12 +29,12 @@
 - No interconnection agreement, approval, fee, extra gear
 - Utility may require an online form; not approval
 - Section 8531 repealed Jan 1, 2030 per bill text
-- From Jan 1, 2030, non-compliant devices not sold
+- From 2030: no sale lacking code, certification, isolation
 - <strong>Not legal or electrical advice.</strong> This page summarizes public documents read on 22 December 2026. Check the current statute text, and ask your utility, a licensed electrician or an attorney before relying on it.
 - Reports Disagree on Whether Compliant Kits Are Available
 - <strong>The bill requires certification as a plug-in photovoltaic system by UL or an equivalent nationally recognized testing laboratory (NRTL) and does not name UL 3700.</strong> Sources disagree about what exists today, so treat any "California-ready" label as a claim to check against the certific
 - KQED (published September 30, 2026, revised October 5) reported that the plug-in products sold today fall short of the bill\'s requirements, that buyers must still register current systems as rooftop solar, and that models meeting the state standards are expected in spring or mid-2027. Engadget (Oct
-- The PG&E page, read on 22 December 2026, says batteries are not covered by the exemption and still need interconnection, that energy sent to the grid earns no bill credits, that a plug-in device gives no backup power in an outage, and that customers can submit the online notification form from Janua
+- The PG&E page, read on 22 December 2026, says batteries are not covered by the exemption and still need interconnection, that energy sent to the grid earns no bill credits, that a plug-in device gives no backup power in an outage, and that it plans to provide a simple online notification form from J
 - The EcoFlow STREAM Ultra, linked here as an example product, was listed on EcoFlow\'s US page on 22 December 2026 at $1,499 on sale ($1,599 regular), with all variants shown as sold out or pre-order; the page names Utah, Maryland, Connecticut and Colorado in one place and Utah only in another, and s
 - For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
 - The Bill Text Is Silent on Leases and HOAs
@@ -43,7 +43,7 @@
 - California Civil Code section 714 limits private restrictions on solar energy systems and allows reasonable ones. PromptQuorum read only a 2017-2018 third-party copy of that section on 22 December 2026 and could not confirm whether the current text reaches plug-in balcony devices. Ask your HOA, buil
 - <strong>Not legal advice.</strong> Whether a lease or HOA rule can restrict a balcony device depends on the document and on current law; get written permission before installing.
 - California\'s Residential Rate Is the Highest of the States Covered Here
-- <strong>The U.S. Energy Information Administration lists California\'s average residential electricity price at 32.78 cents per kWh for October 2026 (preliminary data, Electric Power Monthly Table 5.6.A, released November 24, 2026), against 12.78 for Utah, about 2.6 times as much.</strong> Among the
+- <strong>The U.S. Energy Information Administration lists California\'s average residential electricity price at 32.78 cents per kWh for October 2026 (preliminary data, Electric Power Monthly Table 5.6.A, released December 22, 2026), against 12.78 for Utah, about 2.6 times as much.</strong> Among the
 - Savings figures differ by source, and none comes from a PromptQuorum measurement. Senator Wiener\'s office cited up to $450 a year, KQED reported proponents\' estimates of up to $500, and PG&E gives roughly $50 to $800 a year for a 1.2 kW device, depending on use. KQED put kit prices at about $300 t
 - pv magazine USA advises using an outlet that is dedicated or carries little other load, avoiding extension cords and power strips, informing your insurer, and asking an electrician to inspect the circuit first in an older home.
 - SB 868 is signed, and PG&E says the new pathway starts on January 1, 2027; the chaptered text states no start date. KQED reported that products on the market today still have to be registered as rooftop solar. This is not legal advice.
@@ -54,11 +54,11 @@
 - Is UL 3700 required in California?
 - The chaptered text requires certification as a plug-in photovoltaic system by UL or an equivalent nationally recognized testing laboratory (NRTL) and does not name UL 3700. KQED reported that one such certification, from UL, exists today; check the certificate of any product you plan to buy.
 - Do I have to register my plug-in solar kit with my utility?
-- Section 8531 lets a utility require notice through a simple online registration form with address, make, model and size, but not approval, fees or extra equipment. PG&E says its online form opens on January 1, 2027. Engadget reported that no registration is needed, so ask your utility.
+- Section 8531 lets a utility require notice through a simple online registration form with address, make, model and size, but not approval, fees or extra equipment. PG&E says it plans to open its online form on January 1, 2027. Engadget reported that no registration is needed, so ask your utility.
 - Can my landlord or HOA ban balcony solar in California?
 - The bill text does not address leases or HOAs. pv magazine USA states that the law does not override a lease or CC&Rs and advises written permission; Civil Code section 714 may also matter. Ask an attorney or your HOA. This is not legal advice.
 - Is the SB 868 exemption permanent?
-- No. Under the bill text, section 8531 is repealed on January 1, 2030, and from that date section 8532 bars the sale of plug-in devices that lack the required certification and isolation feature. pv magazine USA notes the exemption expires unless the Legislature extends it.
+- No. Under the bill text, section 8531 is repealed on January 1, 2030, and from that date section 8532 bars the sale of receptacle-connected plug-in devices that lack the required code compliance, certification or isolation feature. pv magazine USA notes the exemption expires unless the Legislature e
 - [Plug-In Solar Laws by US State](/balcony-solar/balcony-solar-legal-us-states) -- state-by-state overview
 - [Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar-legal-utah) -- how Utah HB 340 compares
 - [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks
@@ -107,12 +107,12 @@
 - Keine Vereinbarung, Genehmigung, Gebühr, Zusatzgerät
 - Online-Formular möglich; keine Genehmigung
 - Abschnitt 8531 laut Text am 1.1.2030 aufgehoben
-- Ab 1.1.2030 keine nicht konformen Geräte
+- Ab 2030 kein Verkauf ohne Norm, Zertifikat, Trennung
 - <strong>Keine Rechts- oder Elektroberatung.</strong> Diese Seite fasst öffentliche Dokumente zusammen, die am 22. Dezember 2026 gelesen wurden. Prüfen Sie den aktuellen Gesetzestext und fragen Sie Ihren Netzbetreiber, eine Elektrofachkraft oder einen Anwalt, bevor Sie sich darauf verlassen.
 - Berichte widersprechen sich, ob konforme Sets erhältlich sind
 - <strong>Das Gesetz verlangt die Zertifizierung als Plug-in-Photovoltaiksystem durch UL oder ein gleichwertiges, national anerkanntes Prüflabor (NRTL) und nennt UL 3700 nicht.</strong> Die Quellen sind sich uneinig, was heute existiert; behandeln Sie daher jede Angabe „für Kalifornien geeignet“ als B
 - KQED (veröffentlicht am 30. September 2026, überarbeitet am 5. Oktober) berichtete, dass die heute angebotenen Plug-in-Produkte die Anforderungen des Gesetzes noch nicht erfüllen, dass Käufer vorhandene Anlagen weiterhin wie Dachanlagen anmelden müssen und dass Modelle nach dem Landesstandard im Frü
-- Die PG&E-Seite, gelesen am 22. Dezember 2026, nennt: Batterien fallen nicht unter die Ausnahme und brauchen weiterhin einen Netzanschluss, ins Netz gespeiste Energie bringt keine Gutschrift, ein Plug-in-Gerät liefert bei einem Stromausfall keinen Notstrom, und Kunden können das Online-Meldeformular 
+- Die PG&E-Seite, gelesen am 22. Dezember 2026, nennt: Batterien fallen nicht unter die Ausnahme und brauchen weiterhin einen Netzanschluss, ins Netz gespeiste Energie bringt keine Gutschrift, ein Plug-in-Gerät liefert bei einem Stromausfall keinen Notstrom, und PG&E will ab dem 1. Januar 2027 ein ein
 - Das EcoFlow STREAM Ultra, hier als Beispielprodukt verlinkt, war am 22. Dezember 2026 auf der US-Seite von EcoFlow mit 1.499 US-Dollar im Angebot (1.599 US-Dollar regulär) gelistet, alle Varianten als ausverkauft oder zur Vorbestellung; die Seite nennt an einer Stelle Utah, Maryland, Connecticut und
 - Hardware-Optionen finden Sie bei den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary h
 - Der Gesetzestext schweigt zu Mietverträgen und Eigentümergemeinschaften
@@ -121,9 +121,9 @@
 - Abschnitt 714 des California Civil Code begrenzt private Beschränkungen für Solaranlagen und erlaubt angemessene Beschränkungen. PromptQuorum hat am 22. Dezember 2026 nur eine Fremdkopie dieses Abschnitts aus den Jahren 2017 bis 2018 gelesen und konnte nicht bestätigen, ob der aktuelle Text Plug-in-
 - <strong>Keine Rechtsberatung.</strong> Ob ein Mietvertrag oder eine HOA-Regel ein Balkongerät beschränken darf, hängt vom Dokument und vom geltenden Recht ab; holen Sie vor der Installation eine schriftliche Erlaubnis ein.
 - Kaliforniens Haushaltsstrompreis ist der höchste der hier behandelten Staaten
-- <strong>Die US-Energiebehörde EIA nennt für Kalifornien einen durchschnittlichen Haushaltsstrompreis von 32,78 Cent je kWh im Oktober 2026 (vorläufige Daten, Electric Power Monthly Table 5.6.A, veröffentlicht am 24. November 2026), gegenüber 12,78 in Utah, etwa das 2,6-Fache.</strong> Unter den Staa
+- <strong>Die US-Energiebehörde EIA nennt für Kalifornien einen durchschnittlichen Haushaltsstrompreis von 32,78 Cent je kWh im Oktober 2026 (vorläufige Daten, Electric Power Monthly Table 5.6.A, veröffentlicht am 22. Dezember 2026), gegenüber 12,78 in Utah, etwa das 2,6-Fache.</strong> Unter den Staa
 - Die Angaben zur Ersparnis unterscheiden sich je nach Quelle, und keine stammt aus einer Messung von PromptQuorum. Das Büro von Senator Wiener nannte bis zu 450 US-Dollar pro Jahr, KQED berichtete von Schätzungen der Befürworter von bis zu 500 US-Dollar, und PG&E nennt je nach Nutzung etwa 50 bis 800
-- pv magazine USA rät, ein Set an eine eigene oder wenig belastete Steckdose anzuschließen, nie über Verlängerungskabel oder Steckdosenleiste, den Versicherer zu informieren und in einem älteren Haus zuerst den Stromkreis von einer Elektrofachkraft prüfen zu lassen.
+- pv magazine USA rät, ein Set an eine eigene oder wenig belastete Steckdose anzuschließen, Verlängerungskabel sowie Steckdosenleisten zu meiden, den Versicherer zu informieren und in einem älteren Haus zuerst den Stromkreis von einer Elektrofachkraft prüfen zu lassen.
 - Kurze Antworten zum Balkonkraftwerk in Kalifornien
 - Ist ein Balkonkraftwerk in Kalifornien derzeit legal?
 - SB 868 ist unterzeichnet, und PG&E nennt den 1. Januar 2027 als Beginn des neuen Wegs; der Gesetzestext nennt kein Startdatum. KQED berichtete, dass heute erhältliche Produkte weiterhin wie Dachanlagen angemeldet werden müssen. Das ist keine Rechtsberatung.
@@ -134,11 +134,11 @@
 - Ist UL 3700 in Kalifornien Pflicht?
 - Der Gesetzestext verlangt die Zertifizierung als Plug-in-Photovoltaiksystem durch UL oder ein gleichwertiges, national anerkanntes Prüflabor (NRTL) und nennt UL 3700 nicht. KQED berichtete, dass heute eine solche Zertifizierung von UL existiert; prüfen Sie das Zertifikat jedes Produkts, das Sie kauf
 - Muss ich mein Plug-in-Solarset beim Netzbetreiber anmelden?
-- Abschnitt 8531 erlaubt dem Netzbetreiber, eine Meldung über ein einfaches Online-Formular mit Adresse, Marke, Modell und Größe zu verlangen, aber keine Genehmigung, Gebühren oder Zusatzausrüstung. PG&E gibt an, das Online-Formular öffne am 1. Januar 2027. Engadget berichtete, es sei keine Anmeldung 
+- Abschnitt 8531 erlaubt dem Netzbetreiber, eine Meldung über ein einfaches Online-Formular mit Adresse, Marke, Modell und Größe zu verlangen, aber keine Genehmigung, Gebühren oder Zusatzausrüstung. PG&E gibt an, das Online-Formular am 1. Januar 2027 öffnen zu wollen. Engadget berichtete, es sei keine
 - Kann mein Vermieter oder meine HOA ein Balkonkraftwerk in Kalifornien verbieten?
 - Der Gesetzestext behandelt Mietverträge und HOAs nicht. pv magazine USA gibt an, das Gesetz hebe weder Mietvertrag noch CC&Rs auf, und rät zur schriftlichen Erlaubnis; auch Civil Code Abschnitt 714 kann eine Rolle spielen. Fragen Sie einen Anwalt oder Ihre HOA. Das ist keine Rechtsberatung.
 - Ist die Ausnahme in SB 868 dauerhaft?
-- Nein. Laut Gesetzestext wird Abschnitt 8531 am 1. Januar 2030 aufgehoben, und ab diesem Datum untersagt Abschnitt 8532 den Verkauf von Plug-in-Geräten ohne die vorgeschriebene Zertifizierung und Trennfunktion. pv magazine USA weist darauf hin, dass die Ausnahme ausläuft, sofern die Legislative sie n
+- Nein. Laut Gesetzestext wird Abschnitt 8531 am 1. Januar 2030 aufgehoben, und ab diesem Datum untersagt Abschnitt 8532 den Verkauf von über eine Steckdose angeschlossenen Plug-in-Geräten, denen die vorgeschriebene Normkonformität, Zertifizierung oder Trennfunktion fehlt. pv magazine USA weist darauf
 - [Plug-in-Solar-Gesetze nach US-Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states)
 - [Ist Balkonsolar in Utah legal?](/de/prompt-bites/is-balcony-solar-legal-utah)
 - [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026)
@@ -184,12 +184,12 @@
 - Sin acuerdo, aprobación, tarifa ni equipo extra
 - Puede pedir formulario en línea; no aprobación
 - Sección 8531 derogada el 1/1/2030 según el texto
-- Desde 1/1/2030, sin venta de dispositivos no conformes
+- Desde 2030, sin venta sin norma, certificado ni aislamiento
 - <strong>No es asesoramiento jurídico ni eléctrico.</strong> Esta página resume documentos públicos leídos el 22 de diciembre de 2026. Consulta el texto vigente de la ley y pregunta a tu compañía eléctrica, a un electricista autorizado o a un abogado antes de basarte en ella.
 - Los informes discrepan sobre si ya hay kits conformes
 - <strong>La ley exige la certificación como sistema fotovoltaico enchufable por UL o por un laboratorio de pruebas equivalente reconocido a nivel nacional (NRTL) y no menciona UL 3700.</strong> Las fuentes no coinciden sobre lo que existe hoy, así que trata cualquier etiqueta de "listo para Californi
 - KQED (publicado el 30 de septiembre de 2026 y revisado el 5 de octubre) informó de que los productos enchufables a la venta aún no cumplen los requisitos de la ley, de que los compradores deben seguir registrando los sistemas actuales como instalaciones de tejado y de que se esperan modelos conforme
-- La página de PG&E, leída el 22 de diciembre de 2026, indica que las baterías no están cubiertas por la excepción y siguen necesitando interconexión, que la energía enviada a la red no genera créditos en la factura, que un dispositivo enchufable no ofrece energía de respaldo en un apagón y que los cl
+- La página de PG&E, leída el 22 de diciembre de 2026, indica que las baterías no están cubiertas por la excepción y siguen necesitando interconexión, que la energía enviada a la red no genera créditos en la factura, que un dispositivo enchufable no ofrece energía de respaldo en un apagón y que prevé 
 - El EcoFlow STREAM Ultra, enlazado aquí como producto de ejemplo, figuraba el 22 de diciembre de 2026 en la página de EcoFlow para EE. UU. a 1.499 USD en oferta (1.599 USD el precio habitual), con todas las variantes como agotadas o en reserva; la página nombra Utah, Maryland, Connecticut y Colorado 
 - Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">baterías domésticas actuales en EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" cla
 - El texto de la ley no dice nada sobre contratos de alquiler ni comunidades de propietarios
@@ -198,9 +198,9 @@
 - La sección 714 del Civil Code de California limita las restricciones privadas a los sistemas de energía solar y permite las razonables. PromptQuorum leyó el 22 de diciembre de 2026 solo una copia de terceros de esa sección de 2017-2018 y no pudo confirmar si el texto actual alcanza a los dispositivo
 - <strong>No es asesoramiento jurídico.</strong> Que un contrato de alquiler o una norma de la HOA puedan restringir un dispositivo de balcón depende del documento y de la ley vigente; consigue un permiso por escrito antes de instalarlo.
 - La tarifa residencial de California es la más alta de los estados tratados aquí
-- <strong>La Administración de Información Energética de EE. UU. (EIA) indica para California un precio medio de la electricidad residencial de 32,78 centavos por kWh en octubre de 2026 (datos preliminares, Electric Power Monthly, tabla 5.6.A, publicada el 24 de noviembre de 2026), frente a 12,78 en U
+- <strong>La Administración de Información Energética de EE. UU. (EIA) indica para California un precio medio de la electricidad residencial de 32,78 centavos por kWh en octubre de 2026 (datos preliminares, Electric Power Monthly, tabla 5.6.A, publicada el 22 de diciembre de 2026), frente a 12,78 en U
 - Las cifras de ahorro difieren según la fuente y ninguna procede de una medición de PromptQuorum. La oficina del senador Wiener citó hasta 450 USD al año, KQED recogió estimaciones de los impulsores de hasta 500 USD y PG&E indica entre unos 50 y 800 USD al año para un dispositivo de 1,2 kW, según el 
-- pv magazine USA aconseja conectar el kit a un enchufe dedicado o poco cargado, nunca a un alargador ni a una regleta, avisar a la aseguradora y, en una casa antigua, pedir antes a un electricista que revise el circuito.
+- pv magazine USA aconseja conectar el kit a un enchufe dedicado o poco cargado, evitar alargadores y regletas, avisar a la aseguradora y, en una casa antigua, pedir antes a un electricista que revise el circuito.
 - ¿Es legal ahora mismo la energía solar de balcón en California?
 - El SB 868 está firmado y PG&E indica el 1 de enero de 2027 como inicio de la nueva vía; el texto aprobado no fija fecha de inicio. KQED informó de que los productos a la venta hoy deben registrarse todavía como instalaciones de tejado. Esto no es asesoramiento jurídico.
 - ¿Firmó Newsom la ley de solar enchufable?
@@ -210,11 +210,11 @@
 - ¿Es obligatorio UL 3700 en California?
 - El texto aprobado exige la certificación como sistema fotovoltaico enchufable por UL o por un laboratorio de pruebas equivalente reconocido a nivel nacional (NRTL) y no menciona UL 3700. KQED informó de que hoy existe una certificación de ese tipo, de UL; comprueba el certificado de cualquier produc
 - ¿Tengo que registrar mi kit solar enchufable en mi compañía eléctrica?
-- La sección 8531 permite que la compañía eléctrica pida un aviso mediante un formulario en línea sencillo con dirección, marca, modelo y tamaño, pero no aprobación, tarifas ni equipo adicional. PG&E indica que su formulario en línea abre el 1 de enero de 2027. Engadget informó de que no hace falta re
+- La sección 8531 permite que la compañía eléctrica pida un aviso mediante un formulario en línea sencillo con dirección, marca, modelo y tamaño, pero no aprobación, tarifas ni equipo adicional. PG&E indica que prevé abrir su formulario en línea el 1 de enero de 2027. Engadget informó de que no hace f
 - ¿Pueden mi casero o mi HOA prohibir la energía solar de balcón en California?
 - El texto de la ley no trata los alquileres ni las HOA. pv magazine USA afirma que la ley no anula un contrato de alquiler ni los CC&R y aconseja pedir permiso por escrito; la sección 714 del Civil Code también puede ser relevante. Consulta a un abogado o a tu HOA. Esto no es asesoramiento jurídico.
 - ¿Es permanente la excepción del SB 868?
-- No. Según el texto de la ley, la sección 8531 se deroga el 1 de enero de 2030 y, desde esa fecha, la sección 8532 prohíbe vender dispositivos enchufables que no tengan la certificación y la función de aislamiento exigidas. pv magazine USA señala que la excepción expira salvo que la Legislatura la pr
+- No. Según el texto de la ley, la sección 8531 se deroga el 1 de enero de 2030 y, desde esa fecha, la sección 8532 prohíbe vender dispositivos enchufables conectados a un enchufe que no cumplan la normativa eléctrica, la certificación o la función de aislamiento exigidas. pv magazine USA señala que l
 - [Leyes de solar enchufable por estado de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states)
 - [¿Es legal la energía solar de balcón en Utah?](/es/prompt-bites/is-balcony-solar-legal-utah)
 - [Mejores baterías domésticas para energía solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026)
@@ -259,7 +259,7 @@
 - Ni accord, ni approbation, ni frais, ni matériel
 - Formulaire en ligne possible ; pas d’approbation
 - Section 8531 abrogée le 01/01/2030 selon le texte
-- Dès 01/01/2030, appareils non conformes interdits
+- Dès 2030, vente interdite sans norme, certificat, isolation
 - <strong>Ni conseil juridique ni conseil électrique.</strong> Cette page résume des documents publics lus le 22 décembre 2026. Vérifiez le texte de loi en vigueur et interrogez votre distributeur, un électricien agréé ou un avocat avant de vous y fier.
 - Les sources divergent sur la disponibilité de kits conformes
 - Voir le prix de l’EcoFlow STREAM Ultra sur Amazon
@@ -274,9 +274,9 @@
 - La section 714 du Civil Code de Californie limite les restrictions privées aux installations solaires et admet les restrictions raisonnables. PromptQuorum n’a lu le 22 décembre 2026 qu’une copie tierce de 2017-2018 de cette section et n’a pas pu confirmer si le texte actuel couvre les appareils enfi
 - <strong>Pas un conseil juridique.</strong> La possibilité pour un bail ou une règle de HOA de restreindre un appareil de balcon dépend du document et du droit en vigueur ; obtenez une autorisation écrite avant l’installation.
 - Le tarif résidentiel californien est le plus élevé des États traités ici
-- <strong>L’Energy Information Administration américaine (EIA) indique pour la Californie un prix moyen de l’électricité résidentielle de 32,78 cents par kWh en octobre 2026 (données préliminaires, Electric Power Monthly, tableau 5.6.A, publié le 24 novembre 2026), contre 12,78 pour l’Utah, soit envir
+- <strong>L’Energy Information Administration américaine (EIA) indique pour la Californie un prix moyen de l’électricité résidentielle de 32,78 cents par kWh en octobre 2026 (données préliminaires, Electric Power Monthly, tableau 5.6.A, publié le 22 décembre 2026), contre 12,78 pour l’Utah, soit envir
 - Les chiffres d’économies varient selon la source et aucun ne provient d’une mesure de PromptQuorum. Le bureau du sénateur Wiener citait jusqu’à 450 USD par an, KQED a rapporté des estimations de partisans allant jusqu’à 500 USD, et PG&E indique environ 50 à 800 USD par an pour un appareil de 1,2 kW 
-- pv magazine USA conseille de brancher un kit sur une prise dédiée ou peu chargée, jamais sur une rallonge ni une multiprise, de prévenir l’assureur et, dans une maison ancienne, de faire d’abord examiner le circuit par un électricien.
+- pv magazine USA conseille de brancher un kit sur une prise dédiée ou peu chargée, en évitant rallonges et multiprises, de prévenir l’assureur et, dans une maison ancienne, de faire d’abord examiner le circuit par un électricien.
 - Le solaire de balcon est-il légal en Californie en ce moment ?
 - Le SB 868 est signé et PG&E donne le 1er janvier 2027 comme début de la nouvelle voie ; le texte promulgué ne fixe aucune date de début. KQED a rapporté que les produits vendus aujourd’hui doivent encore être déclarés comme des installations en toiture. Ceci n’est pas un conseil juridique.
 - Newsom a-t-il signé la loi sur le solaire enfichable ?
@@ -286,11 +286,11 @@
 - UL 3700 est-il obligatoire en Californie ?
 - Le texte promulgué exige une certification comme système photovoltaïque enfichable par UL ou un laboratoire d’essai équivalent reconnu au niveau national (NRTL) et ne nomme pas UL 3700. KQED a rapporté qu’une telle certification, d’UL, existe aujourd’hui ; vérifiez le certificat de tout produit que 
 - Dois-je déclarer mon kit solaire enfichable à mon distributeur ?
-- La section 8531 permet au distributeur d’exiger un avis par un simple formulaire en ligne avec adresse, marque, modèle et puissance, mais pas d’approbation, de frais ni d’équipement supplémentaire. PG&E indique que son formulaire en ligne ouvre le 1er janvier 2027. Engadget a rapporté qu’aucune décl
+- La section 8531 permet au distributeur d’exiger un avis par un simple formulaire en ligne avec adresse, marque, modèle et puissance, mais pas d’approbation, de frais ni d’équipement supplémentaire. PG&E indique prévoir l’ouverture de son formulaire en ligne le 1er janvier 2027. Engadget a rapporté q
 - Mon propriétaire ou ma HOA peuvent-ils interdire le solaire de balcon en Californie ?
 - Le texte de loi ne traite ni des baux ni des HOA. pv magazine USA indique que la loi n’annule ni un bail ni les CC&R et conseille une autorisation écrite ; la section 714 du Civil Code peut aussi jouer. Interrogez un avocat ou votre HOA. Ceci n’est pas un conseil juridique.
 - L’exemption du SB 868 est-elle permanente ?
-- Non. Selon le texte de loi, la section 8531 est abrogée le 1er janvier 2030 et, à partir de cette date, la section 8532 interdit la vente d’appareils enfichables qui n’ont pas la certification et la fonction d’isolation exigées. pv magazine USA note que l’exemption expire sauf prolongation par la Lé
+- Non. Selon le texte de loi, la section 8531 est abrogée le 1er janvier 2030 et, à partir de cette date, la section 8532 interdit la vente d’appareils enfichables branchés sur prise qui ne respectent pas les codes électriques, la certification ou la fonction d’isolation exigés. pv magazine USA note q
 - [Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states)
 - [Le solaire de balcon est-il légal dans l’Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah)
 - [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026)
@@ -304,7 +304,7 @@
 - [Engadget : Balcony solar installations will soon be legal in California](https://engadget.com/2275466/california-legalizes-balcony-plug-in-solar) — informations sur la certification et UL 3700, lu le 22 décembre 2026
 - [pv magazine USA : what homeowners should know](https://pv-magazine-usa.com/2026/10/21/california-legalized-balcony-solar-heres-what-homeowners-should-know/) — baux, circuits et assurance, lu le 22 décembre 2026
 - [pv magazine USA : affirmation de Hoymiles sur UL 3700](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — affirmation du fabricant, lue le 22 décembre 2026
-- [U.S. EIA : Electric Power Monthly, tableau 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5 6_a) — prix résidentiels, données préliminaires d’octobre 2026, lu le 22 décembre 2026
+- [U.S. EIA : Electric Power Monthly, tableau 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiels, données préliminaires d’octobre 2026, lu le 22 décembre 2026
 - [EcoFlow États-Unis : STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — prix et disponibilité, lu le 22 décembre 2026
 - [California Civil Code, section 714](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=714) — le site officiel bloque les accès automatisés ; seule une copie tierce de 2017-2018 a été lue
 - カリフォルニア州のバルコニーソーラーは合法？SB 868
@@ -326,10 +326,11 @@
 - SB 868は1,200Wの上限と認証要件を定めている
 - <strong>SB 868（2026年法律第985章）は公益事業法（Public Utilities Code）に第8530条から第8532条を加えるもので、2026年9月30日にニューサム知事が承認しました。</strong>知事室とウィーナー上院議員の事務所は、この法案を「Plug and Play Solar Act」と呼んでいます。PromptQuorumは、議会のサイトが自動アクセスを遮断するため、公式記録の第三者による写しで成立した条文と経過を2026年12月22日に読み取り、知事の発表文とPG&Eの顧客向けページは直接読み取りました。
 - <strong>成立した条文には開始日の記載がなく、PG&Eは2027年1月1日としています。</strong>経過によると、下院は2026年8月25日に73対0で可決し、上院は8月26日に36対4で同意しました。ウィーナー上院議員の事務所は、それ以前の上院の採決を35対1と伝えています。
+- 2030年以降、規格・認証・切り離し機能のない機器は販売不可
 - <strong>法的助言でも電気工事の助言でもありません。</strong>このページは2026年12月22日に読み取った公開文書を要約したものです。頼る前に、現行の条文を確認し、電力会社、有資格の電気工事士、または弁護士に相談してください。
-- <strong>法律は、ULまたは同等の全国的に認められた試験機関 (NRTL)によるプラグイン式太陽光発電システムとしての認証を求めており、UL 3700の名称は挙げていません。</strong>現在何が存在するかは情報源によって食い違うため、「カリフォルニア対応」という表示は、証明書で確かめるべき主張として扱ってください。
+- <strong>法律は、ULまたは同等の全国的に認められた試験機関（NRTL）によるプラグイン式太陽光発電システムとしての認証を求めており、UL 3700の名称は挙げていません。</strong>現在何が存在するかは情報源によって食い違うため、「カリフォルニア対応」という表示は、証明書で確かめるべき主張として扱ってください。
 - KQED（2026年9月30日公開、10月5日改訂）は、市販のプラグイン式製品はまだ法律の要件を満たしておらず、購入者は現行のシステムを屋根設置型として登録する必要があり、州の基準を満たすモデルは2027年の春または年央に登場する見込みだと報じました。Engadget（10月2日）は、Hoymiles、APsystems、Mangoの一部製品がUL 3700の認証を受けており、UL 3700は独自仕様の非NEMAプラグを求めるため電気工事士が必要になる場合があると報じました。pv magazine USA（2026年12月17日）は、Hoymilesがプラグイン式キットとして初のシステムレベル
-- PG&Eのページ（2026年12月22日に読み取り）によると、蓄電池は除外の対象外で引き続き系統連系が必要であり、系統に送った電力には料金のクレジットがなく、プラグイン式機器は停電時にバックアップ電源を供給せず、顧客は2027年1月1日からオンラインの届出フォームを提出できます。PromptQuorumは、その日付時点でSCE、SDG&E、CPUCの同等の顧客向けページを見つけられませんでした。
+- PG&Eのページ（2026年12月22日に読み取り）によると、蓄電池は除外の対象外で引き続き系統連系が必要であり、系統に送った電力には料金のクレジットがなく、プラグイン式機器は停電時にバックアップ電源を供給せず、PG&Eは2027年1月1日からオンラインの届出フォームを提供する予定です。PromptQuorumは、その日付時点でSCE、SDG&E、CPUCの同等の顧客向けページを見つけられませんでした。
 - ここに例として掲載したEcoFlow STREAM Ultraは、2026年12月22日にEcoFlowの米国ページでセール価格1,499米ドル（通常1,599米ドル）で掲載され、全バリエーションが売り切れまたは予約受付と表示されていました。ページはユタ州、メリーランド州、コネチカット州、コロラド州を挙げる箇所とユタ州だけを挙げる箇所があり、カリフォルニア州に関する記載はありません。価格は地域や為替によって異なります。この掲載は、製品がカリフォルニア州で認証済みまたは許可されているという主張ではありません。
 - ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用ホームバッテリーの現在のおすすめ</a>や、<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧くださ
 - 法案の条文は賃貸契約や管理組合について何も定めていない
@@ -338,7 +339,7 @@
 - カリフォルニア州民法第714条は、太陽光発電システムに対する私的な制限を制約し、合理的な制限は認めています。PromptQuorumは、2026年12月22日に2017年から2018年の第三者による写ししか読めておらず、現行の条文がプラグイン式のバルコニー機器に及ぶかどうかは確認できていません。HOA、建物の管理者、または弁護士に確認してください。
 - <strong>法的助言ではありません。</strong>賃貸契約やHOAの規則がバルコニー機器を制限できるかは、文書の内容と現行法によって決まります。設置前に書面で許可を得てください。
 - カリフォルニア州の家庭用電気料金は本ページで扱う州で最も高い
-- <strong>米国エネルギー情報局（EIA）は、カリフォルニア州の2026年10月の家庭用電気料金の平均を1kWhあたり32.78セントとしており（速報値、Electric Power Monthly表5.6.A、2026年11月24日公開）、ユタ州の12.78セントの約2.6倍です。</strong>PromptQuorumの州別シリーズで扱う州の中では、この表でカリフォルニア州が最も高い値でした。
+- <strong>米国エネルギー情報局（EIA）は、カリフォルニア州の2026年10月の家庭用電気料金の平均を1kWhあたり32.78セントとしており（速報値、Electric Power Monthly表5.6.A、2026年12月22日公開）、ユタ州の12.78セントの約2.6倍です。</strong>PromptQuorumの州別シリーズで扱う州の中では、この表でカリフォルニア州が最も高い値でした。
 - 節約額は情報源によって異なり、PromptQuorumが測定した数字はありません。ウィーナー上院議員の事務所は年間最大450米ドル、KQEDは推進側の見積もりとして最大500米ドル、PG&Eは1.2kWの機器で使い方により年間およそ50～800米ドルとしています。KQEDはキットの価格をおよそ300～2,200米ドルとしています。PG&Eによると、系統に送った電力には料金のクレジットがありません。
 - pv magazine USAは、キットは専用または負荷の軽いコンセントにつなぎ、延長コードやテーブルタップは使わず、保険会社に知らせ、古い住宅ではまず電気工事士に回路を見てもらうよう勧めています。
 - 日本の状況は異なります。ギズモード・ジャパン（2026年10月27日）は、東京都の委託調査「プラグインソーラーの実装に向けた基礎調査」の報告書を引いて、日本では太陽光の電気は専用の配線でつなぐのが前提で、コンセントにそのまま挿すことは認められていないと伝えています。詳しくは<a href="/ja/balcony-solar/balcony-solar-japan-status-2027" class="text-primary hover:underline">日本のバルコニーソーラーの現状</a>をご覧ください。PromptQuorumは東京都の報告書そのものは読んでいません。
@@ -348,12 +349,12 @@
 - はい。知事室は2026年9月30日にニューサム知事がSB 868に署名したと発表し、経過には2026年法律第985章として記録されています。
 - SB 868はプラグイン式太陽光機器に何を求めていますか？
 - 成立した条文は、携帯型太陽光発電装置を、1住戸あたりの交流出力の合計が最大1,200Wで、コンセントに接続し、全米電気工事規程とカリフォルニア電気規程に適合し、ULまたは同等の試験機関からプラグイン式太陽光発電システムとして認証され、停電時に建物から切り離す認証済みの機能を備えたものと定義しています。
-- 成立した条文は、ULまたは同等の全国的に認められた試験機関 (NRTL)によるプラグイン式太陽光発電システムとしての認証を求めており、UL 3700の名称は挙げていません。KQEDは、現在ULによるそのような認証が1つ存在すると報じました。購入予定の製品の証明書をご確認ください。
+- 成立した条文は、ULまたは同等の全国的に認められた試験機関（NRTL）によるプラグイン式太陽光発電システムとしての認証を求めており、UL 3700の名称は挙げていません。KQEDは、現在ULによるそのような認証が1つ存在すると報じました。購入予定の製品の証明書をご確認ください。
 - プラグイン式太陽光キットを電力会社に登録する必要がありますか？
-- 第8531条は、電力会社が住所、メーカー、型式、容量を記入する簡単なオンライン登録フォームによる届出を求めることを認めていますが、承認、手数料、追加機器は求められません。PG&Eはオンラインフォームが2027年1月1日に開くとしています。Engadgetは登録は不要だと報じたため、電力会社に確認してください。
+- 第8531条は、電力会社が住所、メーカー、型式、容量を記入する簡単なオンライン登録フォームによる届出を求めることを認めていますが、承認、手数料、追加機器は求められません。PG&Eはオンラインフォームを2027年1月1日に開く予定としています。Engadgetは登録は不要だと報じたため、電力会社に確認してください。
 - 家主やHOAはカリフォルニア州でバルコニーソーラーを禁止できますか？
 - 条文は賃貸契約やHOAを扱っていません。pv magazine USAは、この法律は賃貸契約やCC&Rを上書きしないと述べ、書面での許可を勧めています。民法第714条も関係する可能性があります。弁護士またはHOAに確認してください。これは法的助言ではありません。
-- いいえ。条文によると、第8531条は2030年1月1日に廃止され、その日以降は第8532条が、必要な認証と切り離し機能のないプラグイン式機器の販売を禁じます。pv magazine USAは、議会が延長しなければ除外は失効すると指摘しています。
+- いいえ。条文によると、第8531条は2030年1月1日に廃止され、その日以降は第8532条が、コンセントに接続するプラグイン式機器のうち、電気規程への適合、認証、切り離し機能のいずれかを満たさないものの販売を禁じます。pv magazine USAは、議会が延長しなければ除外は失効すると指摘しています。
 - [米国の州別プラグイン式太陽光の法律](/ja/balcony-solar/balcony-solar-legal-us-states)
 - [ユタ州でバルコニーソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-utah)
 - [米国向けバルコニーソーラー用ホームバッテリーのおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026)
@@ -387,26 +388,27 @@
 - 简单来说：法律已签署，PG&E给出的启动日期是2027年1月1日，套装要符合条件，需要即插即用太阳能认证和停电隔离功能；租约或业主协会是另一回事。
 - <strong>SB 868（2026年法规第985章）在《公用事业法典》（Public Utilities Code）中增加第8530至8532条，并于2026年9月30日获州长纽森批准。</strong>州长办公室和魏纳参议员办公室称其为“Plug and Play Solar Act”。由于立法机构网站屏蔽自动访问，PromptQuorum于2026年12月22日在官方记录的第三方副本中读取了通过的文本和立法进程，并直接读取了州长新闻稿和PG&E的客户页面。
 - <strong>通过的文本未写明开始日期；PG&E称新途径自2027年1月1日起启动。</strong>据立法进程记录，众议院于2026年8月25日以73比0通过，参议院于8月26日以36比4表示同意；魏纳参议员办公室称较早的参议院投票为35比1。
+- 自2030年起，缺少规范、认证或隔离功能的设备不得销售
 - <strong>不构成法律或电气方面的建议。</strong>本页汇总了2026年12月22日读取的公开文件。依赖前请核对现行法律文本，并向公用事业公司、持证电工或律师咨询。
-- <strong>法案要求设备经UL或同等的国家认可检测实验室 (NRTL)认证为即插即用光伏系统，并未点名UL 3700。</strong>各来源对目前市面上有什么说法不一，因此对任何“适用于加州”的标注，都应当作需要对照证书核实的说法。
+- <strong>法案要求设备经UL或同等的国家认可检测实验室（NRTL）认证为即插即用光伏系统，并未点名UL 3700。</strong>各来源对目前市面上有什么说法不一，因此对任何“适用于加州”的标注，都应当作需要对照证书核实的说法。
 - KQED（2026年9月30日发布，10月5日修订）报道称，市面上的即插即用产品尚不符合法案要求，买家仍须将现有系统按屋顶光伏登记，符合州标准的型号预计在2027年春季或年中上市。Engadget（10月2日）报道称，Hoymiles、APsystems和Mango的少数产品已通过UL 3700认证，而UL 3700要求专门配置的非NEMA插头，可能需要电工。pv magazine USA（2026年12月17日）报道称，Hoymiles表示已取得首个即插即用套装的系统级UL 3700认证，由CSA Group针对一组限定的光伏板、微型逆变器和保护装置签发。PromptQuorum未核实任何证
-- PG&E页面（2026年12月22日读取）称：电池不在豁免范围内，仍需并网；送入电网的电量没有账单抵扣；即插即用设备在停电时不提供备用电力；客户可自2027年1月1日起提交在线通知表。PromptQuorum在该日期未找到SCE、SDG&E或CPUC的同类客户页面。
+- PG&E页面（2026年12月22日读取）称：电池不在豁免范围内，仍需并网；送入电网的电量没有账单抵扣；即插即用设备在停电时不提供备用电力；PG&E计划自2027年1月1日起提供在线通知表。PromptQuorum在该日期未找到SCE、SDG&E或CPUC的同类客户页面。
 - 此处作为示例产品链接的EcoFlow STREAM Ultra，在2026年12月22日的EcoFlow美国页面上标价1,499美元促销价（原价1,599美元），所有版本显示为售罄或预订；页面在一处列出犹他州、马里兰州、康涅狄格州和科罗拉多州，另一处只列出犹他州，并无关于加州的说明。该页面列示不代表产品已在加州获得认证或被允许使用。
 - 如需比较硬件，请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通产品链接，并不表示任何套装已在加州获得认
 - <strong>PromptQuorum读取的SB 868通过文本并未提及房东、租约或业主协会（HOA）。</strong>其豁免涉及的是客户与公用事业公司之间的关系（第8531条）。
 - pv magazine USA于2026年10月21日发布的指南称，该法律不会推翻租约、CC&R（住宅区规约）或楼宇规则，并建议取得书面许可。
 - 加州《民法典》第714条限制对太阳能系统的私人限制，并允许合理的限制。PromptQuorum于2026年12月22日仅读取了该条2017至2018年的第三方副本，无法确认现行文本是否涵盖即插即用阳台设备。请咨询您的HOA、楼宇管理方或律师。
 - <strong>不构成法律建议。</strong>租约或HOA规则能否限制阳台设备，取决于具体文件和现行法律；安装前请先取得书面许可。
-- <strong>美国能源信息署（EIA）列出加州2026年10月的居民平均电价为每千瓦时32.78美分（初步数据，《电力月报》表5.6.A，2026年11月24日发布），犹他州为12.78美分，约为后者的2.6倍。</strong>在PromptQuorum各州系列涉及的州中，加州在该表中最高。
+- <strong>美国能源信息署（EIA）列出加州2026年10月的居民平均电价为每千瓦时32.78美分（初步数据，《电力月报》表5.6.A，2026年12月22日发布），犹他州为12.78美分，约为后者的2.6倍。</strong>在PromptQuorum各州系列涉及的州中，加州在该表中最高。
 - 节省金额因来源而异，且没有一项来自PromptQuorum的测量。魏纳参议员办公室称每年最多450美元，KQED报道支持者估计最多500美元，PG&E则称1.2千瓦的设备视使用情况每年约节省50至800美元。KQED称套装价格约为300至2,200美元。据PG&E称，送入电网的电量没有账单抵扣。
-- pv magazine USA建议将套装接入专用或负载较轻的插座，切勿使用延长线或排插，告知保险公司，在老房子里先请电工检查线路。
+- pv magazine USA建议将套装接入专用或负载较轻的插座，避免使用延长线或排插，告知保险公司，在老房子里先请电工检查线路。
 - SB 868已签署，PG&E称新途径自2027年1月1日起启动；通过的文本未写明开始日期。KQED报道称，目前在售的产品仍须按屋顶光伏登记。以上不构成法律意见。
 - 签署了。州长办公室于2026年9月30日宣布纽森签署SB 868，立法进程将其记录为2026年法规第985章。
 - 通过的文本将便携式太阳能发电设备定义为：每户聚合交流输出最高1,200瓦，通过插座连接，符合《国家电气规范》和《加州电气规范》，经UL或同等实验室认证为即插即用光伏系统，并带有在停电时与建筑隔离的认证功能。
-- 通过的文本要求设备经UL或同等的国家认可检测实验室 (NRTL)认证为即插即用光伏系统，并未点名UL 3700。KQED报道称目前存在一项来自UL的此类认证；请核对您打算购买的产品的证书。
-- 第8531条允许公用事业公司要求通过简单的在线登记表通知，填写地址、品牌、型号和容量，但不得要求批准、收费或额外设备。PG&E称其在线表格于2027年1月1日开放。Engadget报道称无需登记，请向您的公用事业公司确认。
+- 通过的文本要求设备经UL或同等的国家认可检测实验室（NRTL）认证为即插即用光伏系统，并未点名UL 3700。KQED报道称目前存在一项来自UL的此类认证；请核对您打算购买的产品的证书。
+- 第8531条允许公用事业公司要求通过简单的在线登记表通知，填写地址、品牌、型号和容量，但不得要求批准、收费或额外设备。PG&E称计划于2027年1月1日开放其在线表格。Engadget报道称无需登记，请向您的公用事业公司确认。
 - 法案文本未涉及租约或HOA。pv magazine USA称该法律不会推翻租约或CC&R，并建议取得书面许可；《民法典》第714条也可能相关。请咨询律师或您的HOA。以上不构成法律意见。
-- 不是。按法案文本，第8531条于2030年1月1日废止，自该日起第8532条禁止销售不具备所需认证和隔离功能的即插即用设备。pv magazine USA指出，除非立法机构延长，否则该豁免将到期。
+- 不是。按法案文本，第8531条于2030年1月1日废止，自该日起第8532条禁止销售通过插座连接、但不满足电气规范、认证或隔离功能要求的即插即用设备。pv magazine USA指出，除非立法机构延长，否则该豁免将到期。
 - [美国各州即插即用太阳能法律](/zh/balcony-solar/balcony-solar-legal-us-states)
 - [犹他州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah)
 - [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026)
@@ -452,12 +454,12 @@
 - Sem acordo, aprovação, taxa nem equipamento extra
 - Pode exigir formulário on-line; não aprovação
 - Seção 8531 revogada em 1/1/2030 pelo texto
-- Desde 1/1/2030, sem venda de dispositivos não conformes
+- Desde 2030, sem venda sem norma, certificado e isolamento
 - <strong>Não é aconselhamento jurídico nem elétrico.</strong> Esta página resume documentos públicos lidos em 22 de dezembro de 2026. Confira o texto vigente da lei e consulte sua distribuidora, um eletricista habilitado ou um advogado antes de se basear nela.
 - Os relatos divergem sobre kits conformes já estarem à venda
 - <strong>A lei exige certificação como sistema fotovoltaico plug-in pela UL ou por um laboratório de testes equivalente reconhecido nacionalmente (NRTL) e não cita a UL 3700.</strong> As fontes divergem sobre o que existe hoje; por isso, trate qualquer selo de "pronto para a Califórnia" como uma afir
 - A KQED (publicada em 30 de setembro de 2026 e revisada em 5 de outubro) relatou que os produtos plug-in à venda ainda não atendem aos requisitos da lei, que os compradores devem continuar registrando os sistemas atuais como instalações de telhado e que modelos conformes ao padrão estadual são espera
-- A página da PG&E, lida em 22 de dezembro de 2026, diz que as baterias não são cobertas pela isenção e continuam precisando de interconexão, que a energia enviada à rede não gera créditos na conta, que um dispositivo plug-in não fornece energia de reserva em uma queda de energia e que os clientes pod
+- A página da PG&E, lida em 22 de dezembro de 2026, diz que as baterias não são cobertas pela isenção e continuam precisando de interconexão, que a energia enviada à rede não gera créditos na conta, que um dispositivo plug-in não fornece energia de reserva em uma queda de energia e que planeja oferece
 - O EcoFlow STREAM Ultra, indicado aqui como produto de exemplo, constava em 22 de dezembro de 2026 na página dos EUA da EcoFlow por 1.499 USD em promoção (1.599 USD no preço normal), com todas as variações como esgotadas ou em pré-venda; a página cita Utah, Maryland, Connecticut e Colorado em um pont
 - Para ver opções de hardware, consulte as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">baterias residenciais atuais nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="t
 - O texto da lei não diz nada sobre aluguéis e condomínios
@@ -466,9 +468,9 @@
 - A seção 714 do Civil Code da Califórnia limita restrições privadas a sistemas de energia solar e permite as razoáveis. A PromptQuorum leu em 22 de dezembro de 2026 apenas uma cópia de terceiros dessa seção, de 2017-2018, e não conseguiu confirmar se o texto atual alcança dispositivos plug-in de vara
 - <strong>Não é aconselhamento jurídico.</strong> Se um contrato de locação ou uma regra da HOA pode restringir um dispositivo de varanda depende do documento e da lei vigente; obtenha permissão por escrito antes de instalar.
 - A tarifa residencial da Califórnia é a mais alta entre os estados tratados aqui
-- <strong>A Administração de Informações de Energia dos EUA (EIA) indica para a Califórnia um preço médio residencial de 32,78 centavos por kWh em outubro de 2026 (dados preliminares, Electric Power Monthly, tabela 5.6.A, publicada em 24 de novembro de 2026), contra 12,78 em Utah, cerca de 2,6 vezes m
+- <strong>A Administração de Informações de Energia dos EUA (EIA) indica para a Califórnia um preço médio residencial de 32,78 centavos por kWh em outubro de 2026 (dados preliminares, Electric Power Monthly, tabela 5.6.A, publicada em 22 de dezembro de 2026), contra 12,78 em Utah, cerca de 2,6 vezes m
 - Os valores de economia variam conforme a fonte, e nenhum vem de uma medição da PromptQuorum. O gabinete do senador Wiener citou até 450 USD por ano, a KQED relatou estimativas de defensores de até 500 USD, e a PG&E indica cerca de 50 a 800 USD por ano para um dispositivo de 1,2 kW, conforme o uso. A
-- A pv magazine USA aconselha ligar o kit a uma tomada dedicada ou pouco carregada, nunca a uma extensão ou régua de tomadas, avisar a seguradora e, em uma casa antiga, pedir antes a um eletricista que examine o circuito.
+- A pv magazine USA aconselha ligar o kit a uma tomada dedicada ou pouco carregada, evitando extensões e réguas de tomadas, avisar a seguradora e, em uma casa antiga, pedir antes a um eletricista que examine o circuito.
 - O SB 868 foi sancionado, e a PG&E indica 1º de janeiro de 2027 como início do novo caminho; o texto aprovado não fixa data de início. A KQED relatou que os produtos à venda hoje ainda precisam ser registrados como instalações de telhado. Isto não é aconselhamento jurídico.
 - Newsom sancionou o projeto de solar plug-in?
 - Sim. O gabinete do governador anunciou em 30 de setembro de 2026 que o governador Newsom sancionou o SB 868, e o histórico o registra como Chapter 985, Statutes of 2026.
@@ -477,11 +479,11 @@
 - A UL 3700 é obrigatória na Califórnia?
 - O texto aprovado exige certificação como sistema fotovoltaico plug-in pela UL ou por um laboratório de testes equivalente reconhecido nacionalmente (NRTL) e não cita a UL 3700. A KQED relatou que hoje existe uma certificação desse tipo, da UL; confira o certificado de qualquer produto que pretenda c
 - Preciso registrar meu kit solar plug-in na distribuidora?
-- A seção 8531 permite que a distribuidora exija um aviso por um formulário on-line simples com endereço, marca, modelo e tamanho, mas não aprovação, taxas nem equipamento adicional. A PG&E diz que seu formulário on-line abre em 1º de janeiro de 2027. A Engadget relatou que não é preciso registro; por
+- A seção 8531 permite que a distribuidora exija um aviso por um formulário on-line simples com endereço, marca, modelo e tamanho, mas não aprovação, taxas nem equipamento adicional. A PG&E diz planejar abrir seu formulário on-line em 1º de janeiro de 2027. A Engadget relatou que não é preciso registr
 - Meu locador ou minha HOA podem proibir a energia solar de varanda na Califórnia?
 - O texto da lei não trata de aluguéis nem de HOA. A pv magazine USA afirma que a lei não anula um contrato de locação nem os CC&R e aconselha pedir permissão por escrito; a seção 714 do Civil Code também pode ser relevante. Consulte um advogado ou sua HOA. Isto não é aconselhamento jurídico.
 - A isenção do SB 868 é permanente?
-- Não. Pelo texto da lei, a seção 8531 é revogada em 1º de janeiro de 2030 e, a partir dessa data, a seção 8532 proíbe a venda de dispositivos plug-in sem a certificação e a função de isolamento exigidas. A pv magazine USA observa que a isenção expira, a menos que a Legislatura a prorrogue.
+- Não. Pelo texto da lei, a seção 8531 é revogada em 1º de janeiro de 2030 e, a partir dessa data, a seção 8532 proíbe a venda de dispositivos plug-in ligados a uma tomada que não atendam às normas elétricas, à certificação ou à função de isolamento exigidas. A pv magazine USA observa que a isenção ex
 - [Leis de solar plug-in por estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states)
 - [A energia solar de varanda é legal em Utah?](/pt/prompt-bites/is-balcony-solar-legal-utah)
 - [Melhores baterias residenciais para energia solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026)
@@ -527,13 +529,13 @@
 - لا اتفاقية ولا موافقة ولا رسوم ولا معدات
 - يجوز نموذج إلكتروني؛ دون موافقة
 - المادة 8531 تُلغى في 1 يناير 2030 وفق النص
-- من 1 يناير 2030 يُحظر بيع الأجهزة غير المطابقة
+- من 2030 يُحظر بيع ما يفتقر إلى المعيار والاعتماد والعزل
 - <strong>ليست استشارة قانونية أو كهربائية.</strong> تلخص هذه الصفحة وثائق عامة قُرئت في 22 ديسمبر 2026. راجع نص القانون الحالي، واسأل شركة الكهرباء أو كهربائيًّا مرخصًا أو محاميًا قبل الاعتماد عليها.
 - تتضارب التقارير حول توفر مجموعات مطابقة
 - تحقّق من سعر EcoFlow STREAM Ultra على Amazon
 - <strong>يشترط القانون اعتماد الجهاز كنظام كهروضوئي بالقابس من UL أو من مختبر اختبار مكافئ معترف به وطنيًّا (NRTL)، ولا يذكر UL 3700.</strong> تختلف المصادر في ما هو موجود اليوم، لذا تعامل مع أي وسم «جاهز لكاليفورنيا» بوصفه ادعاءً يجب مطابقته مع الشهادة.
 - ذكرت KQED (نُشرت في 30 سبتمبر 2026 وعُدّلت في 5 أكتوبر) أن منتجات القابس المتوفرة في السوق لا تستوفي بعد متطلبات القانون، وأن على المشترين مواصلة تسجيل الأنظمة الحالية كأنظمة أسطح، وأن النماذج المطابقة لمعيار الولاية متوقعة في الربيع أو منتصف 2027. وذكرت Engadget (2 أكتوبر) أن عددًا قليلًا من منتجات
-- تذكر صفحة PG&E، المقروءة في 22 ديسمبر 2026، أن البطاريات غير مشمولة بالإعفاء وما زالت تحتاج إلى ربط بالشبكة، وأن الطاقة المرسلة إلى الشبكة لا تمنح رصيدًا في الفاتورة، وأن الجهاز بالقابس لا يوفر طاقة احتياطية عند الانقطاع، وأن العملاء يمكنهم تقديم نموذج الإخطار عبر الإنترنت ابتداءً من 1 يناير 2027. ل
+- تذكر صفحة PG&E، المقروءة في 22 ديسمبر 2026، أن البطاريات غير مشمولة بالإعفاء وما زالت تحتاج إلى ربط بالشبكة، وأن الطاقة المرسلة إلى الشبكة لا تمنح رصيدًا في الفاتورة، وأن الجهاز بالقابس لا يوفر طاقة احتياطية عند الانقطاع، وأنها تخطط لتوفير نموذج إخطار بسيط عبر الإنترنت ابتداءً من 1 يناير 2027. لم تج
 - كان EcoFlow STREAM Ultra، المرتبط هنا كمنتج مثال، مدرجًا في 22 ديسمبر 2026 على صفحة EcoFlow الأمريكية بسعر 1,499 دولارًا في العرض (1,599 دولارًا السعر العادي)، وجميع الإصدارات معروضة نافدة أو للحجز المسبق؛ وتذكر الصفحة يوتا وماريلاند وكونيتيكت وكولورادو في موضع ويوتا وحدها في موضع آخر، ولا تتضمن أي 
 - لمعرفة خيارات الأجهزة، اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل بطاريات المنازل الحالية في الولايات المتحدة للطاقة الشمسية للشرفات</a> أو على <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="te
 - نص القانون لا يذكر عقود الإيجار ولا جمعيات الملّاك
@@ -542,9 +544,9 @@
 - تقيّد المادة 714 من Civil Code في كاليفورنيا القيود الخاصة على أنظمة الطاقة الشمسية وتجيز القيود المعقولة. لم تقرأ PromptQuorum في 22 ديسمبر 2026 سوى نسخة من جهة خارجية لهذه المادة تعود إلى 2017-2018، ولم تستطع تأكيد ما إذا كان النص الحالي يشمل أجهزة الشرفات بالقابس. اسأل جمعية الملّاك أو مدير المبن
 - <strong>ليست استشارة قانونية.</strong> يعتمد جواز تقييد عقد الإيجار أو قاعدة HOA لجهاز الشرفة على الوثيقة وعلى القانون الحالي؛ احصل على إذن مكتوب قبل التركيب.
 - سعر الكهرباء السكني في كاليفورنيا هو الأعلى بين الولايات المشمولة هنا
-- <strong>تورد إدارة معلومات الطاقة الأمريكية (EIA) متوسط سعر الكهرباء السكني في كاليفورنيا عند 32.78 سنتًا للكيلوواط ساعة في أكتوبر 2026 (بيانات أولية، Electric Power Monthly، الجدول 5.6.A، صدر في 24 نوفمبر 2026)، مقابل 12.78 في يوتا، أي نحو 2.6 ضعفًا.</strong> ومن بين ولايات سلسلة الولايات لدى Promp
+- <strong>تورد إدارة معلومات الطاقة الأمريكية (EIA) متوسط سعر الكهرباء السكني في كاليفورنيا عند 32.78 سنتًا للكيلوواط ساعة في أكتوبر 2026 (بيانات أولية، Electric Power Monthly، الجدول 5.6.A، صدر في 22 ديسمبر 2026)، مقابل 12.78 في يوتا، أي نحو 2.6 ضعفًا.</strong> ومن بين ولايات سلسلة الولايات لدى Promp
 - تختلف أرقام التوفير باختلاف المصدر، ولا يأتي أي منها من قياس أجرته PromptQuorum. ذكر مكتب السيناتور وينر حتى 450 دولارًا في السنة، ونقلت KQED تقديرات المؤيدين بحتى 500 دولار، وتذكر PG&E نحو 50 إلى 800 دولار في السنة لجهاز بقدرة 1.2 كيلوواط بحسب الاستخدام. وقدّرت KQED أسعار الأطقم بنحو 300 إلى 2,200 
-- تنصح pv magazine USA بتوصيل الطقم بمقبس مخصص أو قليل الحمل، وعدم استخدام وصلة تمديد أو مشترك كهربائي أبدًا، وإبلاغ شركة التأمين، وأن يفحص كهربائي الدائرة أولًا في المنازل القديمة.
+- تنصح pv magazine USA بتوصيل الطقم بمقبس مخصص أو قليل الحمل، وتجنب وصلات التمديد والمشترك الكهربائي، وإبلاغ شركة التأمين، وأن يفحص كهربائي الدائرة أولًا في المنازل القديمة.
 - قانون SB 868 موقَّع، وتذكر PG&E أن المسار الجديد يبدأ في 1 يناير 2027؛ ولا يحدد النص الصادر تاريخ بدء. ذكرت KQED أن المنتجات المتوفرة اليوم ما زال يجب تسجيلها كأنظمة أسطح. هذه ليست استشارة قانونية.
 - هل وقّع نيوسوم قانون الطاقة الشمسية بالقابس؟
 - نعم. أعلن مكتب الحاكم في 30 سبتمبر 2026 أن الحاكم نيوسوم وقّع SB 868، ويسجله سجل المشروع باسم الفصل 985 من تشريعات 2026.
@@ -553,10 +555,10 @@
 - هل UL 3700 مطلوبة في كاليفورنيا؟
 - يشترط النص الصادر اعتماد الجهاز كنظام كهروضوئي بالقابس من UL أو من مختبر اختبار مكافئ معترف به وطنيًّا (NRTL)، ولا يذكر UL 3700. ذكرت KQED أن شهادة واحدة من هذا النوع، من UL، موجودة اليوم؛ فتحقق من شهادة أي منتج تنوي شراءه.
 - هل يجب أن أسجّل طقم الطاقة الشمسية بالقابس لدى شركة الكهرباء؟
-- تتيح المادة 8531 لشركة الكهرباء أن تطلب إخطارًا عبر نموذج تسجيل بسيط على الإنترنت يتضمن العنوان والعلامة والطراز والحجم، لكن لا يجوز طلب موافقة أو رسوم أو معدات إضافية. تذكر PG&E أن نموذجها الإلكتروني يُفتح في 1 يناير 2027. وذكرت Engadget أنه لا حاجة إلى تسجيل، لذا اسأل شركة الكهرباء.
+- تتيح المادة 8531 لشركة الكهرباء أن تطلب إخطارًا عبر نموذج تسجيل بسيط على الإنترنت يتضمن العنوان والعلامة والطراز والحجم، لكن لا يجوز طلب موافقة أو رسوم أو معدات إضافية. تذكر PG&E أنها تخطط لفتح نموذجها الإلكتروني في 1 يناير 2027. وذكرت Engadget أنه لا حاجة إلى تسجيل، لذا اسأل شركة الكهرباء.
 - هل يستطيع المؤجر أو جمعية الملّاك منع الطاقة الشمسية للشرفات في كاليفورنيا؟
 - لا يتناول نص القانون عقود الإيجار ولا جمعيات الملّاك. تذكر pv magazine USA أن القانون لا يلغي عقد الإيجار ولا لوائح CC&R وتنصح بإذن مكتوب؛ وقد تكون المادة 714 من Civil Code ذات صلة أيضًا. اسأل محاميًا أو جمعية الملّاك. هذه ليست استشارة قانونية.
-- لا. وفق نص القانون تُلغى المادة 8531 في 1 يناير 2030، ومنذ ذلك التاريخ تحظر المادة 8532 بيع أجهزة القابس التي تفتقر إلى الاعتماد وميزة العزل المطلوبين. وتشير pv magazine USA إلى أن الإعفاء ينتهي ما لم تمدده الهيئة التشريعية.
+- لا. وفق نص القانون تُلغى المادة 8531 في 1 يناير 2030، ومنذ ذلك التاريخ تحظر المادة 8532 بيع أجهزة القابس المتصلة عبر مقبس التي لا تستوفي الاشتراطات الكهربائية أو الاعتماد أو ميزة العزل المطلوبة. وتشير pv magazine USA إلى أن الإعفاء ينتهي ما لم تمدده الهيئة التشريعية.
 - [قوانين الطاقة الشمسية بالقابس حسب الولاية الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states)
 - [هل الطاقة الشمسية للشرفات قانونية في يوتا؟](/ar/prompt-bites/is-balcony-solar-legal-utah)
 - [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026)
@@ -596,13 +598,13 @@
 - <strong>확정된 조문에는 시작일이 적혀 있지 않으며, PG&E는 2027년 1월 1일로 안내합니다.</strong> 진행 경과에 따르면 하원은 2026년 8월 25일 73대 0으로 통과시켰고 상원은 8월 26일 36대 4로 동의했습니다. 위너 상원의원실은 그 이전의 상원 표결을 35대 1로 전했습니다.
 - 조문에 없음. PG&E는 2027년 1월 1일
 - 조문상 제8531조는 2030년 1월 1일 폐지
-- 2030년 1월 1일부터 부적합 기기 판매 금지
+- 2030년부터 규정·인증·분리 기능 없는 기기 판매 금지
 - <strong>법률 자문도, 전기 공사 자문도 아닙니다.</strong> 이 페이지는 2026년 12월 22일에 읽은 공개 문서를 요약한 것입니다. 의존하기 전에 현행 조문을 확인하고 전력회사, 자격을 갖춘 전기 기사 또는 변호사에게 문의하십시오.
 - 요건을 갖춘 키트가 판매 중인지는 보도마다 엇갈린다
 - Amazon에서 EcoFlow STREAM Ultra 가격 확인
-- <strong>법은 UL 또는 동등한 전국 공인 시험기관 (NRTL)의 플러그인 태양광 시스템 인증을 요구하며 UL 3700을 명시하지 않습니다.</strong> 현재 무엇이 존재하는지는 출처마다 엇갈리므로, "캘리포니아 대응"이라는 표시는 인증서로 확인해야 하는 주장으로 취급하십시오.
+- <strong>법은 UL 또는 동등한 전국 공인 시험기관(NRTL)의 플러그인 태양광 시스템 인증을 요구하며 UL 3700을 명시하지 않습니다.</strong> 현재 무엇이 존재하는지는 출처마다 엇갈리므로, "캘리포니아 대응"이라는 표시는 인증서로 확인해야 하는 주장으로 취급하십시오.
 - KQED(2026년 9월 30일 게시, 10월 5일 수정)는 시판 중인 플러그인 제품이 아직 법의 요건을 충족하지 않으며, 구매자는 기존 시스템을 계속 지붕 설치형으로 등록해야 하고, 주 기준을 충족하는 모델은 2027년 봄 또는 중반에 나올 것으로 예상된다고 보도했습니다. Engadget(10월 2일)은 Hoymiles, APsystems, Mango의 일부 제품이 UL 3700 인증을 받았고, UL 3700은 별도 구성의 비NEMA 플러그를 요구하므로 전기 기사가 필요할 수 있다고 보도했습니다. pv magazine USA(20
-- PG&E 페이지(2026년 12월 22일에 읽음)에 따르면 배터리는 예외 대상이 아니며 여전히 계통 연계가 필요하고, 계통으로 보낸 전력에는 요금 크레딧이 없으며, 플러그인 기기는 정전 시 백업 전력을 제공하지 않고, 고객은 2027년 1월 1일부터 온라인 신고 양식을 제출할 수 있습니다. PromptQuorum은 그 날짜에 SCE, SDG&E, CPUC의 동등한 고객용 페이지를 찾지 못했습니다.
+- PG&E 페이지(2026년 12월 22일에 읽음)에 따르면 배터리는 예외 대상이 아니며 여전히 계통 연계가 필요하고, 계통으로 보낸 전력에는 요금 크레딧이 없으며, 플러그인 기기는 정전 시 백업 전력을 제공하지 않고, PG&E는 2027년 1월 1일부터 온라인 신고 양식을 제공할 계획입니다. PromptQuorum은 그 날짜에 SCE, SDG&E, CPUC의 동등한 고객용 페이지를 찾지 못했습니다.
 - 예시 제품으로 연결한 EcoFlow STREAM Ultra는 2026년 12월 22일 EcoFlow 미국 페이지에서 할인가 1,499 USD(정가 1,599 USD)로 표시되었고, 모든 옵션이 품절 또는 예약 주문으로 표시되었습니다. 이 페이지는 한 곳에서는 유타, 메릴랜드, 코네티컷, 콜로라도를, 다른 곳에서는 유타만 언급하며 캘리포니아에 관한 표시는 없습니다. 한국에서의 가격은 다를 수 있습니다. 이 목록은 제품이 캘리포니아주에서 인증되었거나 허용된다는 주장이 아닙니다.
 - 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 비교</a>를 참고하십시오. 일반 제품
 - 법안 조문은 임대차 계약과 입주자 조합을 언급하지 않는다
@@ -611,22 +613,22 @@
 - 캘리포니아주 민법(Civil Code) 제714조는 태양광 시스템에 대한 사적 제한을 제약하며 합리적인 제한은 허용합니다. PromptQuorum은 2026년 12월 22일에 이 조항의 2017~2018년 제3자 사본만 읽었으며, 현행 조문이 플러그인 발코니 기기에 적용되는지는 확인하지 못했습니다. HOA, 건물 관리자 또는 변호사에게 문의하십시오.
 - <strong>법률 자문이 아닙니다.</strong> 임대차 계약이나 HOA 규칙이 발코니 기기를 제한할 수 있는지는 문서의 내용과 현행법에 따라 달라집니다. 설치 전에 서면 허가를 받으십시오.
 - 캘리포니아주의 주택용 전기요금은 이 시리즈에서 다루는 주 가운데 가장 높다
-- <strong>미국 에너지정보청(EIA)은 캘리포니아주의 2026년 10월 주택용 전기요금 평균을 kWh당 32.78센트로 집계했으며(잠정 자료, Electric Power Monthly 표 5.6.A, 2026년 11월 24일 공개), 유타주의 12.78센트보다 약 2.6배 높습니다.</strong> PromptQuorum의 주별 시리즈에서 다루는 주 가운데 이 표에서는 캘리포니아주가 가장 높았습니다.
+- <strong>미국 에너지정보청(EIA)은 캘리포니아주의 2026년 10월 주택용 전기요금 평균을 kWh당 32.78센트로 집계했으며(잠정 자료, Electric Power Monthly 표 5.6.A, 2026년 12월 22일 공개), 유타주의 12.78센트보다 약 2.6배 높습니다.</strong> PromptQuorum의 주별 시리즈에서 다루는 주 가운데 이 표에서는 캘리포니아주가 가장 높았습니다.
 - 절감액은 출처마다 다르며, PromptQuorum이 직접 측정한 수치는 없습니다. 위너 상원의원실은 연간 최대 450 USD, KQED는 추진 측의 추정으로 최대 500 USD, PG&E는 1.2kW 기기 기준 사용 방식에 따라 연간 약 50~800 USD를 제시했습니다. KQED는 키트 가격을 약 300~2,200 USD로 전했습니다. PG&E에 따르면 계통으로 보낸 전력에는 요금 크레딧이 없습니다.
 - pv magazine USA는 키트를 전용 또는 부하가 적은 콘센트에 연결하고 연장 코드나 멀티탭은 쓰지 말며, 보험사에 알리고, 오래된 주택에서는 먼저 전기 기사에게 회로를 점검받을 것을 권합니다.
-- 한국의 상황은 다릅니다. 한국에너지공단 신재생에너지센터는 2026년 6월 15일 「2026년도 주택, 건물, 가정형(베란다) 태양광 지원사업」 참여기업 추가모집 공고를 게시했으며, 모집 기간은 6월 16일부터 19일까지였습니다. 공고는 <a href="https://www.knrec.or.kr/biz/pds/notice/view.do?no=6645" class="text-primary hover:underline">한국에너지공단 신재생에너지센터 공지사항</a>에서 2026년 12월 22일에 읽었습니다. 자세한 내용은 <a href=
+- 한국에 관해서는 다음 공고를 읽었습니다. 한국에너지공단 신재생에너지센터는 2026년 6월 15일 「2026년도 주택, 건물, 가정형(베란다) 태양광 지원사업」에 참여할 기업의 추가모집 공고를 게시했으며, 접수 기간은 6월 16일부터 19일까지였습니다. 이 공고는 가구가 아니라 참여기업을 모집하는 것이며, PromptQuorum은 첨부된 공고문은 읽지 않았습니다. 공고 페이지는 <a href="https://www.knrec.or.kr/biz/pds/notice/view.do?no=6645" class="text-primary hov
 - 캘리포니아주에서 발코니 태양광은 지금 합법입니까?
 - SB 868은 서명되었고 PG&E는 새 절차의 시작일을 2027년 1월 1일로 안내합니다. 확정된 조문에는 시작일이 적혀 있지 않습니다. KQED는 현재 판매 중인 제품은 여전히 지붕 설치형으로 등록해야 한다고 보도했습니다. 이 내용은 법률 자문이 아닙니다.
 - 뉴섬 주지사는 플러그인 태양광 법안에 서명했습니까?
 - 예. 주지사실은 2026년 9월 30일 뉴섬 주지사가 SB 868에 서명했다고 발표했으며, 진행 경과에는 2026년 법령 제985장으로 기록되어 있습니다.
 - SB 868은 플러그인 태양광 기기에 무엇을 요구합니까?
 - 확정된 조문은 휴대용 태양광 발전 기기를 가구당 교류 출력 합계가 최대 1,200W이고, 콘센트로 연결하며, 전국 전기 규정(NEC)과 캘리포니아 전기 규정을 충족하고, UL 또는 동등한 시험기관에서 플러그인 태양광 시스템으로 인증받았으며, 정전 시 건물과 분리하는 인증된 기능을 갖춘 것으로 정의합니다.
-- 확정된 조문은 UL 또는 동등한 전국 공인 시험기관 (NRTL)의 플러그인 태양광 시스템 인증을 요구하며 UL 3700을 명시하지 않습니다. KQED는 현재 UL의 그러한 인증이 하나 있다고 보도했습니다. 구매하려는 제품의 인증서를 확인하십시오.
+- 확정된 조문은 UL 또는 동등한 전국 공인 시험기관(NRTL)의 플러그인 태양광 시스템 인증을 요구하며 UL 3700을 명시하지 않습니다. KQED는 현재 UL의 그러한 인증이 하나 있다고 보도했습니다. 구매하려는 제품의 인증서를 확인하십시오.
 - 플러그인 태양광 키트를 전력회사에 등록해야 합니까?
-- 제8531조는 전력회사가 주소, 제조사, 모델, 용량을 적는 간단한 온라인 등록 양식으로 신고를 요구하는 것은 허용하지만, 승인, 수수료, 추가 장비는 요구할 수 없습니다. PG&E는 온라인 양식이 2027년 1월 1일에 열린다고 안내합니다. Engadget은 등록이 필요 없다고 보도했으므로 전력회사에 문의하십시오.
+- 제8531조는 전력회사가 주소, 제조사, 모델, 용량을 적는 간단한 온라인 등록 양식으로 신고를 요구하는 것은 허용하지만, 승인, 수수료, 추가 장비는 요구할 수 없습니다. PG&E는 온라인 양식을 2027년 1월 1일에 열 계획이라고 안내합니다. Engadget은 등록이 필요 없다고 보도했으므로 전력회사에 문의하십시오.
 - 집주인이나 HOA가 캘리포니아주에서 발코니 태양광을 금지할 수 있습니까?
 - 조문은 임대차 계약이나 HOA를 다루지 않습니다. pv magazine USA는 이 법이 임대차 계약이나 CC&R을 무효로 하지 않는다고 설명하며 서면 허가를 권합니다. 민법 제714조도 관련될 수 있습니다. 변호사 또는 HOA에 문의하십시오. 이 내용은 법률 자문이 아닙니다.
-- 아닙니다. 조문에 따르면 제8531조는 2030년 1월 1일에 폐지되며, 그 날부터 제8532조는 필요한 인증과 분리 기능이 없는 플러그인 기기의 판매를 금지합니다. pv magazine USA는 입법부가 연장하지 않으면 예외가 만료된다고 지적합니다.
+- 아닙니다. 조문에 따르면 제8531조는 2030년 1월 1일에 폐지되며, 그 날부터 제8532조는 콘센트로 연결하는 플러그인 기기 중 전기 규정, 인증 또는 분리 기능 요건을 충족하지 못하는 것의 판매를 금지합니다. pv magazine USA는 입법부가 연장하지 않으면 예외가 만료된다고 지적합니다.
 - [미국 주별 플러그인 태양광 법](/ko/balcony-solar/balcony-solar-legal-us-states)
 - [유타주에서 발코니 태양광은 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-utah)
 - [미국 발코니 태양광용 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026)
@@ -643,5 +645,5 @@
 - [pv magazine USA: Hoymiles의 UL 3700 인증 주장](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 제조사의 주장, 2026년 12월 22일에 읽음
 - [미국 EIA: Electric Power Monthly 표 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 주택용 요금, 2026년 10월 잠정 자료, 2026년 12월 22일에 읽음
 - [EcoFlow 미국: STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — 가격과 재고, 2026년 12월 22일에 읽음
-- [한국에너지공단 신재생에너지센터: 2026년도 주택, 건물, 가정형(베란다) 태양광 지원사업 참여기업 추가모집 공고](https://www.knrec.or.kr/biz/pds/notice/view.do?no=6645) — 공고일 2026년 6월 15일, 2026년 12월 22일에 읽음
+- [한국에너지공단 신재생에너지센터: 2026년 신재생에너지 보급사업 참여기업 추가모집 공고 및 참여제안 접수 안내](https://www.knrec.or.kr/biz/pds/notice/view.do?no=6645) — 공고일 2026년 6월 15일, 2026년 12월 22일에 읽음
 - [캘리포니아주 민법 제714조](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=714) — 공식 사이트는 자동 접속을 차단. 2017~2018년 제3자 사본만 읽음
