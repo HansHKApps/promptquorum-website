@@ -1343,6 +1343,7 @@ const HUB_THEMES: Array<{
       'orcah-studio-review',
       'affine-review',
       'grist-review',
+      'codepilot-review',
       'row-bot-review',
       'chat2db-review',
       'pinokio-review',
