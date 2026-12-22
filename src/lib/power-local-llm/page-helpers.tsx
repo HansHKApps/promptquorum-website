@@ -1339,6 +1339,7 @@ const HUB_THEMES: Array<{
       'appflowy-review',
       'affine-review',
       'grist-review',
+      'codepilot-review',
       'row-bot-review',
       'chat2db-review',
       'pinokio-review',

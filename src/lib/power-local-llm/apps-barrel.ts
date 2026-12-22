@@ -192,6 +192,7 @@ import { app as app_note_companion } from './apps/note-companion'
 import { app as app_appflowy } from './apps/appflowy'
 import { app as app_affine } from './apps/affine'
 import { app as app_grist } from './apps/grist'
+import { app as app_codepilot } from './apps/codepilot'
 import { app as app_row_bot } from './apps/row-bot'
 import { app as app_chat2db } from './apps/chat2db'
 import { app as app_pinokio } from './apps/pinokio'
@@ -922,6 +923,7 @@ export const localAiApps: ToolRecord[] = [
   app_appflowy,
   app_affine,
   app_grist,
+  app_codepilot,
   app_row_bot,
   app_chat2db,
   app_pinokio,

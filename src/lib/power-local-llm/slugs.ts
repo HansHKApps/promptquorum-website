@@ -461,6 +461,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'appflowy-review': 'appflowy-review',
   'affine-review': 'affine-review',
   'grist-review': 'grist-review',
+  'codepilot-review': 'codepilot-review',
   'row-bot-review': 'row-bot-review',
   'chat2db-review': 'chat2db-review',
   'pinokio-review': 'pinokio-review',
