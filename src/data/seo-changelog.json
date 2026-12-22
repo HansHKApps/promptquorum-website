@@ -125657,5 +125657,37 @@
       "period": "2026-11-25..2026-12-22 (28d)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "d581260c-ed0d-4079-bd58-86d3b41d1d9c",
+    "slug": "/prompt-bites/is-deepseek-gdpr-safe",
+    "date": "2026-12-22T09:35:47.692Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription (9 locales)",
+        "old": "Is DeepSeek GDPR Compliant? API vs Local Weights 2026 | Ist DeepSeek DSGVO-konform? | DeepSeek sûr pour le RGPD 2026 ? | DeepSeekはGDPR安全？2026",
+        "new": "Is DeepSeek GDPR Compliant? API vs Local Weights 2026 | Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026 | DeepSeek est-il conforme au RGPD ? API vs local 2026 | DeepSeekのGDPR危険性｜APIとローカル比較"
+      }
+    ],
+    "reason": "Batch 3 full refresh: attributed regulator status (Garante 2025-01-30, Berlin 2025-06-27 + annual report 2025), licence corrections, meta budgets and query-gap wording in 9 locales",
+    "queries": [
+      "deepseek gdpr compliance",
+      "is deepseek safe",
+      "ist deepseek sicher",
+      "deepseek datenschutz risiko",
+      "deepseek es seguro",
+      "deepseek es segura?",
+      "comment utiliser deepseek en entreprise sans que les données partent en chine ?",
+      "deepseek 危険性",
+      "deepseek gdpr"
+    ],
+    "baseline": {
+      "position": 10.8,
+      "impressions": 231,
+      "clicks": 1,
+      "ctr": 0.004329004329004329,
+      "period": "28d 2026-11-25..2026-12-22 (EN pos only; all 9 locale URLs summed impressions)"
+    },
+    "deployedAt": null
   }
 ]
