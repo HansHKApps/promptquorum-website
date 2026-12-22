@@ -1,0 +1,2125 @@
+
+## 2026-12-22 (vs origin/main)
+- Sablate is a freemium, proprietary subtitle app for Windows and Mac: you drop in a video and, per its maker, it transcribes the speech with OpenAI's Whisper model on your own computer, adds translation layers, lets you edit the timing, and burns styled captions into the video. This review covers wha
+- **Sablate is a proprietary subtitle app for Windows and Mac that, per its maker, transcribes, translates and renders captions on your own computer without uploading your video.** It still uses the network for updates, license checks and usage statistics that the maker describes as anonymous. A free 
+- According to its maker, yes: transcription runs with Whisper (faster-whisper, and whisper.cpp on Apple Silicon Macs), offline translation with Argos and caption rendering with ffmpeg, all on your Windows PC or Mac, and audio and video are not uploaded to the maker. Cloud engines such as OpenAI, Elev
+- Drop in a video or audio file, get a timed transcript, add translation layers, edit in a timeline, then export .srt, .vtt, .txt, .ass, .m4a audio or a burned-in .mp4.
+- Four Whisper quality tiers from Fast (78 MB) to Best (3.09 GB); an NVIDIA GPU or an Apple Silicon Mac's graphics chip is used automatically, otherwise the CPU.
+- Editing tools added in versions 1.2 and 1.3: Cuts removes silences and filler sounds, and Clean up voice turns down fan and room noise.
+- License and maker: proprietary, with no public source repository found; made by FuumiSoft, per the website's About page. The pages name no country; per the developer it is a small studio in Turkey (not independently verified).
+- Price: free for videos up to 10 minutes, Pro for $29 once or $5.99 a month, with a 30-day refund on the one-time license; checked on 22 December 2026, listed in US dollars.
+- Maintenance: version 1.4.3 was released on 7 December 2026, the 11th release since the launch on 1 September 2026, so the project is actively updated but young.
+- [Download for Windows](https://sablate.com/download) — .exe, Windows 10 64-bit or newer, about 235 MB and about 0.9 GB of disk per the download page; a Microsoft Store listing is also offered
+- No public source repository found
+- 1.4.3, released 7 December 2026 (changelog)
+- Proprietary; no public source repository found
+- On your computer with faster-whisper (whisper.cpp on Apple Silicon Macs), Argos and ffmpeg; internet for downloads, updates, license checks and statistics
+- Yes, slower without an NVIDIA GPU or an Apple Silicon Mac
+- Per the website's About page, Sablate is made by FuumiSoft, which also lists FileArbor, Vidray and Purge Uninstaller; the pages PromptQuorum read name no country. The developer, Furkan Bağcı, describes FuumiSoft as a small independent software studio in Turkey, which PromptQuorum has not verified in
+- **Local transcription.** Whisper in four tiers (faster-whisper, plus whisper.cpp on Apple Silicon Macs per the pricing page), with automatic NVIDIA GPU acceleration on Windows, Metal acceleration on Apple Silicon Macs and a CPU fallback.
+- **Cuts (version 1.2).** Finds silences, music, background noise and filler sounds such as "um"; you keep or drop each part, and picture, sound and subtitles are cut together.
+- **Clean up voice (version 1.3).** Turns down fan, air-conditioning, traffic and room noise on your computer, with a 10-second before-and-after preview and audio-only .m4a export.
+- **Interface languages.** English and Turkish, plus Simplified Chinese since version 1.4.0, per the changelog.
+- **The app runs Whisper through faster-whisper, with four tiers.** The documentation names Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) and Best (large-v3, 3.09 GB); the download page gives a range of 75 MB to 2.9 GB. Per the developer, both describe the same files
+- An NVIDIA GPU is used automatically on Windows, and its CUDA runtime downloads on first use. The download page lists Metal GPU acceleration on Apple Silicon Macs and the CPU on Intel Macs, and the changelog for version 1.1.0 says transcription on Apple Silicon Macs became 3 to 4 times faster in the 
+- **The privacy policy says the desktop application processes your media locally and that your audio and video files are not uploaded to the maker.** The policy is dated December 2026. If you switch on a cloud provider with your own key, the audio or text goes straight from your machine to that provid
+- The network is still used elsewhere. The documentation lists five kinds of outbound call: an update check every few hours, a license check about once a day on Pro, a lookup of the current Pro price when the buying screen opens, anonymous usage statistics and an optional feature-suggestion form. The 
+- It is a freemium, proprietary product. Free covers videos up to 10 minutes and 3 jobs a month with a credit line or corner mark on exports; the documentation adds that the first job past the 10-minute limit runs at any length. Pro costs $29 once or $5.99 a month and is active on one device at a time
+- Not advice: this section summarizes what the maker's pages say about privacy, license and price, read on 22 December 2026. It is not security, privacy-compliance, legal or purchase advice, and PromptQuorum has not verified the claims. Check the maker's current privacy policy and terms, and ask a qua
+- Furkan Bağcı, the developer of Sablate at FuumiSoft, read this review and wrote that he checked it against the Sablate pages and found nothing technically wrong. He added who makes the app (now stated above) and explained that the model sizes on the documentation page and the download page describe 
+- No public source repository was found, so the claim cannot be checked; update, license and statistics calls still use the network.
+- Argos language packs are per pair and no pair count is stated; no accuracy figures are published, and the terms call automatic output inherently imperfect.
+- Eleven releases between 1 September and 7 December 2026.
+- A young product with no independent hands-on reviews found; the changelog shows frequent fixes.
+- Whisper, translation and styled burn-in in one app; proprietary
+- $24 once (US price, checked 22 December 2026), proprietary
+- **Anyone who needs speaker labels, live captions or human-checked transcripts.** The maker lists speaker labels as not supported and describes a file-based workflow; the pages PromptQuorum read do not mention live captioning, and the terms call automatic output inherently imperfect.
+- **Anyone who needs auditable software.** No public source repository was found, so the privacy claims cannot be inspected.
+- The maker says yes, once the speech model and any Argos language packs are downloaded. A Pro license needs one connection to activate; after that the app checks the license about once a day when online and, per the docs, keeps working when it cannot. Updates and usage statistics also need a connecti
+- The privacy policy says your audio and video are not uploaded to the maker, except when you enable a cloud engine with your own key, in which case audio or text goes to that provider. No public source repository was found and PromptQuorum did not inspect network traffic; this is the maker's statemen
+- Yes: the free plan has no account or credit card, but it limits video length to 10 minutes and jobs to 3 a month; per the documentation, the first job past the 10-minute limit runs at any length. No separate trial is mentioned.
+- The website's About page says Sablate is made by FuumiSoft, which also makes FileArbor, Vidray and Purge Uninstaller. The pages PromptQuorum read name no country; the developer, Furkan Bağcı, describes FuumiSoft as a small independent studio in Turkey, which PromptQuorum has not verified independent
+- Are the subtitles accurate enough to publish without checking?
+- The maker publishes no accuracy figures, and its terms call automatic transcription and machine translation inherently imperfect, so read the text and the timing before you publish. Reviews of other Whisper-based apps describe similar limits: a German magazine reported sentences repeated at pauses a
+- How does Sablate differ from cloud subtitle tools?
+- Browser-based tools such as [Kapwing](https://www.kapwing.com/subtitles/add-subtitles) take an uploaded file, limit free usage and, per their page, add a watermark to free exports, but they detect several speakers automatically. Sablate keeps the work on your computer, per its maker, and has no spea
+- Sablate is a good fit if you want to turn video on a Windows PC or Mac into translated, styled, burned-in captions where, per the maker, the work stays on your own computer, and you accept proprietary software. It has a usable free tier, a one-time Pro price and a recent release (version 1.4.3, 7 De
+- The caveats are scope and verifiability: no Linux or mobile version, no speaker labels, no public source repository, a maker (FuumiSoft) whose country only the developer names, privacy claims that PromptQuorum could not check and a product that launched on 1 September 2026. Try the free plan on a sh
+- [Changelog](https://sablate.com/changelog) — version history; version 1.4.3 dated 7 December 2026.
+- [Privacy policy](https://sablate.com/legal/privacy) — data handling, dated December 2026.
+- [About page](https://sablate.com/about) — maker name.
+- [Pricing page](https://sablate.com/pricing) — plans and prices, checked 22 December 2026.
+- [Kapwing: auto subtitle generator](https://www.kapwing.com/subtitles/add-subtitles) — a browser-based competitor, used for the cloud comparison.
+- [Macwelt: audio to text with Whisper apps](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023 German magazine guide to a different Whisper app.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024 Japanese magazine test of a different Whisper app.
+- Sablate ist eine proprietäre Freemium-App für Windows und Mac: Sie ziehen ein Video hinein, die App transkribiert laut Hersteller die Sprache mit OpenAIs Whisper-Modell auf Ihrem eigenen Computer, ergänzt Übersetzungsebenen, lässt Sie das Timing bearbeiten und brennt gestaltete Untertitel ins Video 
+- **Sablate ist eine proprietäre Untertitel-App für Windows und Mac, die laut Hersteller auf Ihrem eigenen Computer transkribiert, übersetzt und Untertitel rendert ohne Ihr Video hochzuladen.** Das Netzwerk nutzt es dennoch für Updates, Lizenzprüfungen und eine Nutzungsstatistik, die der Hersteller al
+- Laut Hersteller ja: Die Transkription läuft mit Whisper (faster-whisper, auf Macs mit Apple Silicon whisper.cpp), die Offline-Übersetzung mit Argos und das Rendern der Untertitel mit ffmpeg, alles auf Ihrem Windows-PC oder Mac, und Audio und Video werden nicht an den Hersteller hochgeladen. Cloud-Di
+- Video- oder Audiodatei hineinziehen, ein zeitgestempeltes Transkript erhalten, Übersetzungsebenen ergänzen, in einer Zeitleiste bearbeiten und dann .srt, .vtt, .txt, .ass, .m4a-Audio oder ein eingebranntes .mp4 exportieren.
+- Vier Whisper-Qualitätsstufen von Fast (78 MB) bis Best (3,09 GB); eine NVIDIA-GPU oder die Grafikeinheit eines Macs mit Apple Silicon wird automatisch genutzt, sonst die CPU.
+- Bearbeitungswerkzeuge der Versionen 1.2 und 1.3: Cuts entfernt Stille und Füllgeräusche, und Clean up voice dämpft Lüfter- und Raumgeräusche.
+- Lizenz und Hersteller: proprietär, ohne öffentliches Quellcode-Repository; laut About-Seite der Website von FuumiSoft. Die Seiten nennen kein Land; laut Entwickler ist es ein kleines Studio in der Türkei (nicht unabhängig geprüft).
+- Preis: kostenlos für Videos bis 10 Minuten, Pro für $29 einmalig oder $5.99 im Monat, mit 30 Tagen Erstattungsmöglichkeit auf die Einmal-Lizenz laut Hersteller; geprüft am 22. Dezember 2026, Preise in US-Dollar.
+- Pflege: Version 1.4.3 erschien am 7. Dezember 2026 und ist das 11. Release seit dem Start am 1. September 2026, das Projekt wird also aktiv aktualisiert, ist aber jung.
+- [Download für Windows](https://sablate.com/de/download) — .exe, Windows 10 64-Bit oder neuer, etwa 235 MB und etwa 0,9 GB Speicherplatz laut Download-Seite; zusätzlich gibt es einen Eintrag im Microsoft Store
+- [Download für Mac](https://sablate.com/de/download) — .dmg, macOS 12 oder neuer, getrennte Builds für Apple Silicon und Intel
+- [Tarife ansehen](https://sablate.com/de/pricing) — kein Konto und keine Kreditkarte
+- [Änderungsprotokoll](https://sablate.com/de/changelog)
+- [sablate.com](https://sablate.com/de)
+- [Datenschutzerklärung von Sablate](https://sablate.com/de/legal/privacy)
+- Kein öffentliches Quellcode-Repository gefunden
+- 1.4.3, veröffentlicht am 7. Dezember 2026 (Änderungsprotokoll)
+- Proprietär; kein öffentliches Quellcode-Repository gefunden
+- Auf Ihrem Computer mit faster-whisper (auf Macs mit Apple Silicon whisper.cpp), Argos und ffmpeg; Internet für Downloads, Updates, Lizenzprüfungen und Statistik
+- Ja, ohne NVIDIA-GPU oder Apple-Silicon-Mac langsamer
+- Laut der About-Seite der Website stammt Sablate von FuumiSoft, das auch FileArbor, Vidray und Purge Uninstaller anbietet; die von PromptQuorum gelesenen Seiten nennen kein Land. Der Entwickler Furkan Bağcı beschreibt FuumiSoft als kleines unabhängiges Softwarestudio in der Türkei, was PromptQuorum n
+- Laden Sie auf der [Download-Seite](https://sablate.com/de/download) die Windows-.exe oder die Mac-.dmg herunter; der kostenlose Tarif braucht kein Konto.
+- **Lokale Transkription.** Whisper in vier Stufen (faster-whisper, auf Macs mit Apple Silicon laut Preisseite zusätzlich whisper.cpp), unter Windows mit automatischer NVIDIA-GPU-Beschleunigung, auf Macs mit Apple Silicon mit Metal-Beschleunigung und CPU-Ausweichlösung.
+- **Cuts (Version 1.2).** Findet Stille, Musik, Hintergrundgeräusche und Füllgeräusche wie „um“ und „uh“; Sie behalten oder verwerfen jeden Abschnitt, und Bild, Ton und Untertitel werden gemeinsam geschnitten.
+- **Clean up voice (Version 1.3).** Dämpft Lüfter-, Klimaanlagen-, Verkehrs- und Raumgeräusche auf Ihrem Computer, mit einer 10-Sekunden-Vorschau vorher und nachher und einem Export nur des Tons als .m4a.
+- **Oberflächensprachen.** Englisch und Türkisch, seit Version 1.4.0 laut Änderungsprotokoll auch vereinfachtes Chinesisch.
+- **Die App führt Whisper über faster-whisper aus, mit vier Stufen.** Die Dokumentation nennt Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1,62 GB) und Best (large-v3, 3,09 GB); die Download-Seite nennt eine Spanne von 75 MB bis 2,9 GB. Laut Entwickler beschreiben beide dies
+- Eine NVIDIA-GPU wird unter Windows automatisch genutzt, und ihre CUDA-Laufzeit wird beim ersten Einsatz heruntergeladen. Die Download-Seite nennt Metal-GPU-Beschleunigung auf Macs mit Apple Silicon und die CPU auf Intel-Macs, und laut Änderungsprotokoll zu Version 1.1.0 wurde die Transkription auf A
+- **Die Datenschutzerklärung sagt, die Desktop-Anwendung verarbeite Ihre Medien lokal, und Ihre Audio- und Videodateien würden nicht an den Hersteller hochgeladen.** Die Erklärung ist auf Dezember 2026 datiert. Wenn Sie einen Cloud-Anbieter mit Ihrem eigenen Schlüssel aktivieren, gehen Audio oder Text
+- Das Netzwerk wird dennoch an anderer Stelle genutzt. Die Dokumentation nennt fünf Arten ausgehender Aufrufe: eine Update-Prüfung alle paar Stunden, eine Lizenzprüfung etwa einmal täglich in Pro, eine Abfrage des aktuellen Pro-Preises beim Öffnen des Kaufbildschirms, anonyme Nutzungsstatistik und ein
+- Es ist ein proprietäres Freemium-Produkt. Kostenlos deckt Videos bis 10 Minuten und 3 Aufträge im Monat ab, mit einem Credit-Hinweis oder einer Eckenmarkierung auf den Exporten; laut Dokumentation läuft der erste Auftrag über 10 Minuten hinaus in beliebiger Länge. Pro kostet $29 einmalig oder $5.99 
+- Kein Rat: Dieser Abschnitt fasst zusammen, was die Seiten des Herstellers zu Datenschutz, Lizenz und Preis sagen (gelesen am 22. Dezember 2026). Er ist keine Sicherheits-, Datenschutz-, Rechts- oder Kaufberatung, und PromptQuorum hat die Angaben nicht geprüft. Lesen Sie die aktuelle Datenschutzerklä
+- Furkan Bağcı, Entwickler von Sablate bei FuumiSoft, hat diese Rezension gelesen und geschrieben, er habe sie mit den Sablate-Seiten abgeglichen und nichts technisch Falsches gefunden. Er ergänzte, wer hinter der App steht (jetzt oben genannt), und erklärte, dass die Modellgrößen auf der Dokumentatio
+- Es wurde kein öffentliches Quellcode-Repository gefunden, die Aussage lässt sich also nicht prüfen; Update-, Lizenz- und Statistik-Aufrufe nutzen weiterhin das Netzwerk.
+- Argos-Sprachpakete gibt es pro Paar, und die Zahl der Paare wird nicht genannt; Genauigkeitswerte werden nicht veröffentlicht, und die Nutzungsbedingungen nennen automatische Ergebnisse grundsätzlich fehlerbehaftet.
+- Elf Releases zwischen dem 1. September und dem 7. Dezember 2026.
+- Ein junges Produkt, zu dem keine unabhängigen Praxisberichte gefunden wurden; das Änderungsprotokoll zeigt häufige Korrekturen.
+- Whisper, Übersetzung und gestaltetes Einbrennen in einer App; proprietär
+- 29 € einmalig (App Store DE, 22.12.2026), proprietär
+- **Alle, die Sprecherzuordnung, Live-Untertitel oder von Menschen geprüfte Transkripte brauchen.** Der Hersteller führt Sprecherzuordnung als nicht unterstützt auf und beschreibt einen dateibasierten Ablauf; Live-Untertitel werden auf den gelesenen Seiten nicht erwähnt, und die Nutzungsbedingungen ne
+- **Alle, die prüfbare Software brauchen.** Es wurde kein öffentliches Quellcode-Repository gefunden, daher lassen sich die Datenschutzaussagen nicht einsehen.
+- Der Hersteller sagt ja, sobald das Sprachmodell und alle Argos-Sprachpakete heruntergeladen sind. Eine Pro-Lizenz braucht einmal eine Verbindung zur Aktivierung; danach prüft die App die Lizenz etwa einmal täglich, wenn sie online ist, und arbeitet laut Dokumentation auch ohne Verbindung weiter. Upd
+- Laut Datenschutzerklärung werden Ihre Audio- und Videodateien nicht an den Hersteller hochgeladen, außer wenn Sie einen Cloud-Dienst mit Ihrem eigenen Schlüssel aktivieren; dann gehen Audio oder Text an diesen Anbieter. Ein öffentliches Quellcode-Repository wurde nicht gefunden, und PromptQuorum hat
+- Ja: Der kostenlose Tarif braucht kein Konto und keine Kreditkarte, begrenzt aber die Videolänge auf 10 Minuten und die Aufträge auf 3 im Monat; laut Dokumentation läuft der erste Auftrag über 10 Minuten hinaus in beliebiger Länge. Eine eigene Testphase wird nicht erwähnt.
+- Laut About-Seite der Website wird Sablate von FuumiSoft hergestellt, das auch FileArbor, Vidray und Purge Uninstaller entwickelt. Die von PromptQuorum gelesenen Seiten nennen kein Land; der Entwickler Furkan Bağcı beschreibt FuumiSoft als kleines unabhängiges Studio in der Türkei, was PromptQuorum n
+- Sind die Untertitel genau genug, um sie ungeprüft zu veröffentlichen?
+- Der Hersteller veröffentlicht keine Genauigkeitswerte, und seine Nutzungsbedingungen nennen automatische Transkription und maschinelle Übersetzung grundsätzlich fehlerbehaftet; prüfen Sie Text und Timing daher vor der Veröffentlichung. Berichte über andere Whisper-basierte Apps beschreiben ähnliche 
+- Wie unterscheidet sich Sablate von Cloud-Untertitel-Diensten?
+- Browserbasierte Dienste wie [Kapwing](https://www.kapwing.com/de/subtitles/add-subtitles) nehmen eine hochgeladene Datei entgegen, begrenzen die kostenlose Nutzung und setzen laut ihrer Seite ein Wasserzeichen auf kostenlose Exporte, erkennen aber mehrere Sprecher automatisch. Sablate hält die Arbei
+- Sablate passt, wenn Sie Videos auf einem Windows-PC oder Mac in übersetzte, gestaltete, eingebrannte Untertitel verwandeln möchten, wobei die Arbeit laut Hersteller auf Ihrem eigenen Computer bleibt, und wenn Sie proprietäre Software akzeptieren. Es gibt einen nutzbaren kostenlosen Tarif, einen einm
+- Die Einschränkungen betreffen Umfang und Überprüfbarkeit: keine Version für Linux oder Mobilgeräte, keine Sprecherzuordnung, kein öffentliches Quellcode-Repository, ein Hersteller (FuumiSoft), dessen Land nur der Entwickler nennt, Datenschutzaussagen, die PromptQuorum nicht prüfen konnte, und ein Pr
+- [Website von Sablate](https://sablate.com/de) — Funktionen und Preise.
+- [Download-Seite](https://sablate.com/de/download) — Plattformen und Systemanforderungen.
+- [Dokumentation](https://sablate.com/de/docs) — Modelle, Formate, Netzwerkaufrufe und FAQ.
+- [Änderungsprotokoll](https://sablate.com/de/changelog) — Versionsverlauf; Version 1.4.3 vom 7. Dezember 2026.
+- [Datenschutzerklärung](https://sablate.com/de/legal/privacy) — Umgang mit Daten, datiert auf Dezember 2026.
+- [Nutzungsbedingungen](https://sablate.com/de/legal/terms) — Lizenz, Rückgabe und Gerätebedingungen.
+- [Über-uns-Seite](https://sablate.com/about) — Herstellername.
+- [Preisseite](https://sablate.com/pricing) — Tarife und Preise, geprüft am 22. Dezember 2026.
+- [Kapwing: automatischer Untertitelgenerator](https://www.kapwing.com/de/subtitles/add-subtitles) — ein browserbasierter Wettbewerber, für den Cloud-Vergleich genutzt.
+- [Macwelt: Audio zu Text mit Whisper-Apps](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — deutscher Magazin-Ratgeber von 2023 zu einer anderen Whisper-App.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — japanischer Magazin-Test von 2024 zu einer anderen Whisper-App.
+- Selon son éditeur, oui : la transcription s'exécute avec Whisper (faster-whisper, et whisper.cpp sur les Mac Apple Silicon), la traduction hors ligne avec Argos et le rendu des sous-titres avec ffmpeg, le tout sur votre PC Windows ou votre Mac, et l'audio et la vidéo ne sont pas envoyés à l’éditeur.
+- Déposez un fichier vidéo ou audio, obtenez une transcription minutée, ajoutez des couches de traduction, modifiez-la sur une timeline, puis exportez en .srt, .vtt, .txt, .ass, en audio .m4a ou en .mp4 avec sous-titres incrustés.
+- Quatre niveaux de qualité Whisper, de Fast (78 Mo) à Best (3,09 Go) ; un GPU NVIDIA ou la puce graphique d'un Mac Apple Silicon est utilisé automatiquement, sinon le processeur.
+- Outils d'édition ajoutés dans les versions 1.2 et 1.3 : Cuts supprime les silences et les bruits de remplissage, et Clean up voice atténue le bruit de ventilateur et de pièce.
+- Licence et éditeur : propriétaire, sans dépôt de code source public trouvé ; édité par FuumiSoft, selon la page À propos du site. Les pages n'indiquent aucun pays ; selon le développeur, c'est un petit studio en Turquie (non vérifié de façon indépendante).
+- Prix : gratuit pour les vidéos jusqu'à 10 minutes, Pro à $29 une fois ou $5.99 par mois, avec un remboursement sous 30 jours sur la licence unique ; vérifié le 22 décembre 2026, prix en dollars américains.
+- Maintenance : la version 1.4.3 est sortie le 7 décembre 2026, la 11e depuis le lancement du 1er septembre 2026 ; le projet est donc mis à jour activement, mais il est jeune.
+- [Télécharger pour Windows](https://sablate.com/fr/download) — .exe, Windows 10 64 bits ou ultérieur, environ 235 Mo et environ 0,9 Go de disque selon la page de téléchargement ; une fiche Microsoft Store est aussi proposée
+- [Télécharger pour Mac](https://sablate.com/fr/download) — .dmg, macOS 12 ou ultérieur, versions distinctes pour Apple Silicon et Intel
+- [Voir les formules](https://sablate.com/fr/pricing) — sans compte et sans carte bancaire
+- [Journal des modifications](https://sablate.com/fr/changelog)
+- [sablate.com](https://sablate.com/fr)
+- [Politique de confidentialité de Sablate](https://sablate.com/fr/legal/privacy)
+- Aucun dépôt de code source public trouvé
+- 1.4.3, publiée le 7 décembre 2026 (journal des modifications)
+- Propriétaire ; aucun dépôt de code source public trouvé
+- Sur votre ordinateur avec faster-whisper (whisper.cpp sur les Mac Apple Silicon), Argos et ffmpeg ; Internet pour les téléchargements, les mises à jour, les vérifications de licence et les statistiques
+- Oui, plus lent sans GPU NVIDIA ni Mac Apple Silicon
+- Selon la page À propos du site, Sablate est édité par FuumiSoft, qui propose aussi FileArbor, Vidray et Purge Uninstaller ; les pages lues par PromptQuorum n'indiquent aucun pays. Le développeur, Furkan Bağcı, décrit FuumiSoft comme un petit studio de logiciels indépendant en Turquie, ce que PromptQ
+- Téléchargez le .exe pour Windows ou le .dmg pour Mac depuis la [page de téléchargement](https://sablate.com/fr/download) ; l'offre gratuite ne demande aucun compte.
+- **Transcription locale.** Whisper en quatre niveaux (faster-whisper, et whisper.cpp sur les Mac Apple Silicon selon la page des tarifs), avec accélération automatique par GPU NVIDIA sous Windows, accélération Metal sur les Mac Apple Silicon et repli sur le processeur.
+- **Cuts (version 1.2).** Repère les silences, la musique, les bruits de fond et les bruits de remplissage comme « um » et « uh » ; vous gardez ou écartez chaque partie, et l'image, le son et les sous-titres sont coupés ensemble.
+- **Clean up voice (version 1.3).** Atténue le bruit de ventilateur, de climatisation, de circulation et de pièce sur votre ordinateur, avec un aperçu avant/après de 10 secondes et un export audio seul en .m4a.
+- **Langues de l'interface.** Anglais et turc, plus le chinois simplifié depuis la version 1.4.0, selon le journal des modifications.
+- **L'application exécute Whisper via faster-whisper, avec quatre niveaux.** La documentation cite Fast (tiny, 78 Mo), Balanced (small, 486 Mo), Accurate (large-v3-turbo, 1,62 Go) et Best (large-v3, 3,09 Go) ; la page de téléchargement donne une plage de 75 Mo à 2,9 Go. Selon le développeur, les deux 
+- Un GPU NVIDIA est utilisé automatiquement sous Windows et son runtime CUDA se télécharge à la première utilisation. La page de téléchargement indique l'accélération GPU Metal sur les Mac Apple Silicon et le processeur sur les Mac Intel ; selon le journal des modifications de la version 1.1.0, la tra
+- **La politique de confidentialité indique que l'application de bureau traite vos médias localement et que vos fichiers audio et vidéo ne sont pas envoyés à l'éditeur.** La politique est datée de décembre 2026. Si vous activez un fournisseur cloud avec votre propre clé, l'audio ou le texte part direc
+- Le réseau reste pourtant utilisé ailleurs. La documentation mentionne cinq types d'appels sortants : une vérification de mise à jour toutes les quelques heures, une vérification de licence environ une fois par jour sur Pro, une consultation du prix actuel de Pro à l'ouverture de l'écran d'achat, des
+- C'est un produit freemium et propriétaire. L'offre gratuite couvre les vidéos jusqu'à 10 minutes et 3 tâches par mois, avec une mention de crédit ou une marque dans un coin des exports ; selon la documentation, la première tâche dépassant 10 minutes s'exécute quelle que soit sa durée. Pro coûte $29 
+- Pas un conseil : cette section résume ce que disent les pages de l'éditeur sur la confidentialité, la licence et le prix (lues le 22 décembre 2026). Elle ne constitue ni un conseil de sécurité, de conformité en matière de données, juridique ou d'achat, et PromptQuorum n'a pas vérifié ces affirmation
+- Furkan Bağcı, développeur de Sablate chez FuumiSoft, a lu ce test et écrit l'avoir comparé aux pages de Sablate sans y trouver d'erreur technique. Il a précisé qui édite l'application (désormais indiqué plus haut) et expliqué que les tailles de modèles de la page de documentation et de la page de té
+- Aucun dépôt de code source public n'a été trouvé, l'affirmation ne peut donc pas être vérifiée ; les appels de mise à jour, de licence et de statistiques utilisent tout de même le réseau.
+- Les packs de langue Argos sont par paire et aucun nombre de paires n'est indiqué ; aucun chiffre de précision n'est publié, et les conditions qualifient les résultats automatiques d'intrinsèquement imparfaits.
+- Onze versions entre le 1er septembre et le 7 décembre 2026.
+- Un produit jeune, sans test pratique indépendant trouvé ; le journal des modifications montre des correctifs fréquents.
+- Whisper, traduction et incrustation stylisée dans une seule application ; propriétaire
+- 29 € une fois (App Store FR, 22/12/2026), propriétaire
+- **Quiconque a besoin d'étiquettes de locuteurs, de sous-titres en direct ou de transcriptions vérifiées par un humain.** L’éditeur indique que les étiquettes de locuteurs ne sont pas prises en charge et décrit un flux de travail par fichiers ; les pages lues ne mentionnent pas le sous-titrage en dir
+- **Quiconque a besoin d'un logiciel auditable.** Aucun dépôt de code source public n'a été trouvé, les affirmations de confidentialité ne peuvent donc pas être inspectées.
+- L'éditeur dit que oui, une fois le modèle vocal et les éventuels packs de langue Argos téléchargés. Une licence Pro exige une connexion une seule fois pour l'activation ; ensuite l'application vérifie la licence environ une fois par jour lorsqu'elle est en ligne et, selon la documentation, continue 
+- La politique de confidentialité indique que vos fichiers audio et vidéo ne sont pas envoyés à l'éditeur, sauf si vous activez un moteur cloud avec votre propre clé ; l'audio ou le texte part alors vers ce fournisseur. Aucun dépôt de code source public n'a été trouvé et PromptQuorum n'a pas inspecté 
+- Oui : l'offre gratuite n'exige ni compte ni carte bancaire, mais elle limite la durée des vidéos à 10 minutes et les tâches à 3 par mois ; selon la documentation, la première tâche dépassant 10 minutes s'exécute quelle que soit sa durée. Aucun essai distinct n'est mentionné.
+- Selon la page À propos du site, Sablate est édité par FuumiSoft, qui produit aussi FileArbor, Vidray et Purge Uninstaller. Les pages lues par PromptQuorum n'indiquent aucun pays ; le développeur, Furkan Bağcı, décrit FuumiSoft comme un petit studio indépendant en Turquie, ce que PromptQuorum n'a pas
+- Les sous-titres sont-ils assez précis pour être publiés sans relecture ?
+- L'éditeur ne publie aucun chiffre de précision, et ses conditions d'utilisation qualifient la transcription automatique et la traduction automatique d'intrinsèquement imparfaites : relisez le texte et le minutage avant de publier. Des articles sur d'autres applications fondées sur Whisper décrivent 
+- En quoi Sablate diffère-t-il des outils de sous-titrage en ligne ?
+- Les outils dans le navigateur comme [Kapwing](https://www.kapwing.com/fr/subtitles/add-subtitles) reçoivent un fichier envoyé en ligne, limitent l'usage gratuit et, selon leur page, ajoutent un filigrane aux exports gratuits, mais détectent automatiquement plusieurs locuteurs. Sablate garde le trava
+- Sablate convient si vous voulez transformer une vidéo sur un PC Windows ou un Mac en sous-titres traduits, stylisés et incrustés où, selon l'éditeur, le travail reste sur votre propre ordinateur, et si vous acceptez un logiciel propriétaire. Il propose une offre gratuite utilisable, un prix Pro uniq
+- Les réserves tiennent à la portée et à la vérifiabilité : pas de version Linux ni mobile, pas d'étiquettes de locuteurs, aucun dépôt de code source public, un éditeur (FuumiSoft) dont seul le développeur nomme le pays, des affirmations de confidentialité que PromptQuorum n'a pas pu vérifier et un pr
+- [Site de Sablate](https://sablate.com/fr) — fonctions et tarifs.
+- [Page de téléchargement](https://sablate.com/fr/download) — plateformes et configuration requise.
+- [Documentation](https://sablate.com/fr/docs) — modèles, formats, appels réseau et FAQ.
+- [Journal des modifications](https://sablate.com/fr/changelog) — historique des versions ; version 1.4.3 datée du 7 décembre 2026.
+- [Politique de confidentialité](https://sablate.com/fr/legal/privacy) — traitement des données, datée de décembre 2026.
+- [Conditions d'utilisation](https://sablate.com/fr/legal/terms) — licence, remboursement et conditions relatives aux appareils.
+- [Page À propos](https://sablate.com/about) — nom de l'éditeur.
+- [Page des tarifs](https://sablate.com/pricing) — formules et prix, vérifiés le 22 décembre 2026.
+- [Kapwing : générateur de sous-titres automatique](https://www.kapwing.com/fr/subtitles/add-subtitles) — un concurrent dans le navigateur, utilisé pour la comparaison avec le cloud.
+- [Macwelt : audio vers texte avec des applications Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guide d'un magazine allemand de 2023 sur une autre application Whisper.
+- [PC Watch : Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — test d'un magazine japonais de 2024 sur une autre application Whisper.
+- Sablate es una app de subtítulos freemium y propietaria para Windows y Mac: arrastras un vídeo, transcribe, según su fabricante, el habla con el modelo Whisper de OpenAI en tu propio ordenador, añade capas de traducción, te deja editar los tiempos e incrusta en el vídeo subtítulos con estilo. Esta r
+- **Sablate es una app de subtítulos propietaria para Windows y Mac que, según su fabricante, transcribe, traduce y genera los subtítulos en tu propio ordenador sin subir tu vídeo.** Aun así usa la red para actualizaciones, comprobaciones de licencia y estadísticas de uso que el fabricante describe co
+- Según su fabricante, sí: la transcripción se ejecuta con Whisper (faster-whisper, y whisper.cpp en los Mac con Apple Silicon), la traducción sin conexión con Argos y la generación de subtítulos con ffmpeg, todo en tu PC con Windows o tu Mac, y el audio y el vídeo no se envían al fabricante. Los moto
+- Arrastra un archivo de vídeo o audio, obtén una transcripción con tiempos, añade capas de traducción, edítala en una línea de tiempo y exporta .srt, .vtt, .txt, .ass, audio .m4a o un .mp4 con los subtítulos incrustados.
+- Cuatro niveles de calidad de Whisper, de Fast (78 MB) a Best (3.09 GB); una GPU NVIDIA o el chip gráfico de un Mac con Apple Silicon se usa automáticamente, y si no, la CPU.
+- Herramientas de edición añadidas en las versiones 1.2 y 1.3: Cuts quita silencios y muletillas, y Clean up voice atenúa el ruido de ventilador y de sala.
+- Licencia y fabricante: propietaria, sin repositorio público de código fuente encontrado; la publica FuumiSoft, según la página Acerca de la web. Las páginas no indican ningún país; según el desarrollador, es un pequeño estudio en Turquía (no verificado de forma independiente).
+- Precio: gratis para vídeos de hasta 10 minutos, Pro por $29 una sola vez o $5.99 al mes, con devolución de 30 días en la licencia de pago único; comprobado el 22 de diciembre de 2026, precios en dólares estadounidenses.
+- Mantenimiento: la versión 1.4.3 salió el 7 de diciembre de 2026, la undécima desde el lanzamiento del 1 de septiembre de 2026; el proyecto se actualiza de forma activa, pero es joven.
+- [Descargar para Windows](https://sablate.com/es/download) — .exe, Windows 10 de 64 bits o posterior, unos 235 MB y unos 0.9 GB de disco según la página de descarga; también hay una ficha en Microsoft Store
+- [Descargar para Mac](https://sablate.com/es/download) — .dmg, macOS 12 o posterior, compilaciones separadas para Apple Silicon e Intel
+- [Ver los planes](https://sablate.com/es/pricing) — sin cuenta y sin tarjeta de crédito
+- [Registro de cambios](https://sablate.com/es/changelog)
+- [sablate.com](https://sablate.com/es)
+- [Política de privacidad de Sablate](https://sablate.com/es/legal/privacy)
+- No se encontró ningún repositorio público de código fuente
+- 1.4.3, publicada el 7 de diciembre de 2026 (registro de cambios)
+- Propietaria; no se encontró ningún repositorio público de código fuente
+- En tu ordenador con faster-whisper (whisper.cpp en Mac con Apple Silicon), Argos y ffmpeg; internet para descargas, actualizaciones, comprobaciones de licencia y estadísticas
+- Sí, más lento sin una GPU NVIDIA ni un Mac con Apple Silicon
+- Según la página Acerca de la web, Sablate lo publica FuumiSoft, que también ofrece FileArbor, Vidray y Purge Uninstaller; las páginas que leyó PromptQuorum no indican ningún país. El desarrollador, Furkan Bağcı, describe FuumiSoft como un pequeño estudio de software independiente en Turquía, algo qu
+- Descarga el .exe para Windows o el .dmg para Mac desde la [página de descarga](https://sablate.com/es/download); el plan gratuito no necesita cuenta.
+- **Transcripción local.** Whisper en cuatro niveles (faster-whisper, y whisper.cpp en los Mac con Apple Silicon según la página de precios), con aceleración automática por GPU NVIDIA en Windows, aceleración Metal en los Mac con Apple Silicon y uso de la CPU como alternativa.
+- **Cuts (versión 1.2).** Detecta silencios, música, ruido de fondo y muletillas como «um» y «uh»; tú conservas o descartas cada tramo, y la imagen, el sonido y los subtítulos se cortan juntos.
+- **Clean up voice (versión 1.3).** Atenúa el ruido de ventilador, aire acondicionado, tráfico y sala en tu ordenador, con una vista previa antes/después de 10 segundos y una exportación solo de audio en .m4a.
+- **Idiomas de la interfaz.** Inglés y turco, y chino simplificado desde la versión 1.4.0, según el registro de cambios.
+- **La app ejecuta Whisper mediante faster-whisper, con cuatro niveles.** La documentación cita Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) y Best (large-v3, 3.09 GB); la página de descarga da un intervalo de 75 MB a 2.9 GB. Según el desarrollador, ambas describen 
+- Una GPU NVIDIA se usa automáticamente en Windows y su entorno de ejecución CUDA se descarga la primera vez. La página de descarga indica aceleración por GPU con Metal en los Mac con Apple Silicon y CPU en los Mac con Intel; según el registro de cambios de la versión 1.1.0, la transcripción en Mac co
+- **La política de privacidad dice que la aplicación de escritorio procesa tus archivos multimedia en local y que los archivos de audio y vídeo no se envían al fabricante.** La política tiene fecha de diciembre de 2026. Si activas un proveedor en la nube con tu propia clave, el audio o el texto va dir
+- Internet se sigue usando en otros puntos. La documentación enumera cinco tipos de llamadas salientes: una comprobación de actualizaciones cada pocas horas, una comprobación de licencia aproximadamente una vez al día en Pro, una consulta del precio actual de Pro al abrir la pantalla de compra, estadí
+- Es un producto freemium y propietario. El plan gratuito cubre vídeos de hasta 10 minutos y 3 trabajos al mes, con una línea de créditos o una marca en la esquina de las exportaciones; según la documentación, el primer trabajo de más de 10 minutos se ejecuta sea cual sea su duración. Pro cuesta $29 u
+- No es un consejo: esta sección resume lo que dicen las páginas del fabricante sobre privacidad, licencia y precio (leídas el 22 de diciembre de 2026). No constituye asesoramiento de seguridad, de protección de datos, jurídico ni de compra, y PromptQuorum no ha verificado estas afirmaciones. Consulta
+- Furkan Bağcı, desarrollador de Sablate en FuumiSoft, leyó esta reseña y escribió que la contrastó con las páginas de Sablate y no encontró nada técnicamente incorrecto. Añadió quién crea la app (ahora indicado arriba) y explicó que los tamaños de modelo de la página de documentación y de la de desca
+- No se encontró ningún repositorio público de código fuente, así que la afirmación no se puede comprobar; las llamadas de actualización, licencia y estadísticas siguen usando la red.
+- Los paquetes de idioma de Argos son por par y no se indica cuántos pares hay; no se publican cifras de precisión, y las condiciones describen los resultados automáticos como inherentemente imperfectos.
+- Once versiones entre el 1 de septiembre y el 7 de diciembre de 2026.
+- Un producto joven, sin pruebas prácticas independientes encontradas; el registro de cambios muestra correcciones frecuentes.
+- Whisper, traducción e incrustación con estilo en una sola app; propietaria
+- €29 único (App Store ES, 22/12/2026), propietaria
+- **Quien necesite etiquetas de hablante o subtítulos en directo.** El fabricante indica que las etiquetas de hablante no son compatibles y describe un flujo basado en archivos; las páginas que leímos no mencionan los subtítulos en directo, y las condiciones describen los resultados automáticos como i
+- **Quien necesite software auditable.** No se encontró ningún repositorio público de código fuente, así que las afirmaciones de privacidad no se pueden inspeccionar.
+- El fabricante dice que sí, una vez descargados el modelo de voz y los paquetes de idioma de Argos que necesites. Una licencia Pro necesita conexión una sola vez para activarse; después la app comprueba la licencia aproximadamente una vez al día cuando hay conexión y, según la documentación, sigue fu
+- La política de privacidad dice que tus archivos de audio y vídeo no se envían al fabricante, salvo cuando activas un motor en la nube con tu propia clave; entonces el audio o el texto va a ese proveedor. No se encontró ningún repositorio público de código fuente y PromptQuorum no inspeccionó el tráf
+- Sí: el plan gratuito no requiere cuenta ni tarjeta de crédito, pero limita la duración del vídeo a 10 minutos y los trabajos a 3 al mes; según la documentación, el primer trabajo de más de 10 minutos se ejecuta sea cual sea su duración. No se menciona ninguna prueba aparte.
+- Según la página Acerca de la web, Sablate lo publica FuumiSoft, que también hace FileArbor, Vidray y Purge Uninstaller. Las páginas que leyó PromptQuorum no indican ningún país; el desarrollador, Furkan Bağcı, describe FuumiSoft como un pequeño estudio independiente en Turquía, algo que PromptQuorum
+- ¿Son los subtítulos lo bastante precisos para publicarlos sin revisar?
+- El fabricante no publica cifras de precisión, y sus condiciones de uso describen la transcripción automática y la traducción automática como inherentemente imperfectas: revisa el texto y los tiempos antes de publicar. Artículos sobre otras apps basadas en Whisper describen límites parecidos: una rev
+- ¿En qué se diferencia Sablate de las herramientas de subtítulos en línea?
+- Las herramientas en el navegador como [Kapwing](https://www.kapwing.com/es/subtitles/add-subtitles) reciben un archivo subido en línea, limitan el uso gratuito y, según su página, añaden marca de agua a las exportaciones gratuitas, pero detectan automáticamente a varios hablantes. Sablate mantiene e
+- Sablate encaja si quieres convertir vídeo en un PC con Windows o un Mac en subtítulos traducidos, con estilo e incrustados donde, según el fabricante, el trabajo se queda en tu propio ordenador, y aceptas software propietario. Tiene un plan gratuito utilizable, un precio Pro de pago único y una vers
+- Las advertencias son el alcance y la verificabilidad: sin versión para Linux ni móvil, sin etiquetas de hablante, ningún repositorio público de código fuente, un fabricante (FuumiSoft) cuyo país solo indica el desarrollador, afirmaciones de privacidad que PromptQuorum no pudo comprobar y un producto
+- [Web de Sablate](https://sablate.com/es) — funciones y precios.
+- [Página de descarga](https://sablate.com/es/download) — plataformas y requisitos del sistema.
+- [Documentación](https://sablate.com/es/docs) — modelos, formatos, llamadas de red y preguntas frecuentes.
+- [Registro de cambios](https://sablate.com/es/changelog) — historial de versiones; versión 1.4.3 con fecha del 7 de diciembre de 2026.
+- [Política de privacidad](https://sablate.com/es/legal/privacy) — tratamiento de datos, con fecha de diciembre de 2026.
+- [Condiciones de uso](https://sablate.com/es/legal/terms) — licencia, devolución y condiciones por dispositivo.
+- [Página Acerca de](https://sablate.com/about) — nombre del fabricante.
+- [Página de precios](https://sablate.com/pricing) — planes y precios, comprobados el 22 de diciembre de 2026.
+- [Kapwing: generador de subtítulos automático](https://www.kapwing.com/es/subtitles/add-subtitles) — un competidor en el navegador, usado para la comparación con la nube.
+- [Macwelt: de audio a texto con apps Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guía de una revista alemana de 2023 sobre otra app Whisper.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — prueba de una revista japonesa de 2024 sobre otra app Whisper.
+- Sablateは、Windows・Mac向けのフリーミアムのプロプライエタリ字幕アプリです。動画を取り込むと、開発元によれば、お使いのコンピューター上でOpenAIのWhisperモデルが音声を文字起こしし、翻訳レイヤーを追加し、タイミングを編集して、スタイル付きの字幕を動画に焼き込めます。このレビューでは、開発元の公式サイト、変更履歴、プライバシーポリシーが示している点、ページ同士で食い違っている点、ディレクトリ内の他の字幕・文字起こしツールとの比較をまとめます。
+- **Sablateは、Windows・Mac向けのプロプライエタリの字幕アプリで、開発元によると、文字起こし、翻訳、字幕のレンダリングをお使いのコンピューター上で行い、動画をアップロードしません。** ただし、アップデート、ライセンス確認、開発元が匿名と説明している利用統計にはネットワークを使います。 無料版は10分までの動画に対応し、Proは$29の買い切り、または月$5.99です。このレビューは、開発元の公開ウェブサイト、変更履歴、ドキュメント、プライバシーポリシーに基づいており、実機での検証は行っていません。
+- 開発元によると、はい。文字起こしはWhisper（faster-whisper、Apple SiliconのMacではwhisper.cpp）、オフライン翻訳はArgos、字幕のレンダリングはffmpegで、すべてWindows PCまたはMac上で実行され、音声と動画は開発元に送信されません。OpenAI、ElevenLabs、DeepL、Claudeなどのクラウドエンジンは任意で、Pro限定、ご自身のAPIキーが必要です。ただし、アプリはアップデート確認、1日1回のProライセンス確認、Pro価格の取得、開発元が匿名と説明している利用統計の送信を行います。公開されているソースコードのリポジ
+- 動画または音声ファイルを取り込むと、タイミング付きの文字起こしが得られます。翻訳レイヤーを追加し、タイムラインで編集して、.srt、.vtt、.txt、.ass、音声のみの.m4a、または字幕焼き込み済みの.mp4として書き出せます。
+- Whisperの品質ティアはFast（78MB）からBest（3.09GB）まで4段階で、NVIDIA GPUまたはApple SiliconのMacのGPUが自動的に使われ、なければCPUで動作します。
+- バージョン1.2と1.3で編集ツールが加わりました。Cutsは無音とフィラー（えー、あのー等）を除去し、Clean up voiceはファンや室内のノイズを抑えます。
+- ライセンスと開発元：プロプライエタリで、公開ソースリポジトリは見つかりませんでした。公式サイトのAboutページによると、開発はFuumiSoftです。ページには国の記載がなく、開発者によるとトルコの小規模なスタジオです（独自には確認していません）。
+- 価格：10分までの動画は無料、Proは$29の買い切りまたは月$5.99で、買い切りライセンスには30日間の返金対応があります。2026年12月22日に確認、価格は米ドル表示です。
+- メンテナンス：バージョン1.4.3が2026年12月7日にリリースされ、2026年9月1日の公開から数えて11回目です。継続的に更新されていますが、新しい製品です。
+- [Windows版をダウンロード](https://sablate.com/ja/download) — .exe、Windows 10 64ビット以降、ダウンロードページによると約235MB、ディスク使用量は約0.9GB。Microsoft Storeの掲載もあります
+- [Mac版をダウンロード](https://sablate.com/ja/download) — .dmg、macOS 12以降、Apple Silicon版とIntel版は別ビルド
+- [プランを見る](https://sablate.com/ja/pricing) — アカウントとクレジットカードは不要
+- [変更履歴](https://sablate.com/ja/changelog)
+- [sablate.com](https://sablate.com/ja)
+- [Sablateのプライバシーポリシー](https://sablate.com/ja/legal/privacy)
+- 1.4.3、2026年12月7日リリース（変更履歴）
+- プロプライエタリ。公開ソースリポジトリは見つかりませんでした
+- お使いのPC上でfaster-whisper（Apple SiliconのMacではwhisper.cpp）、Argos、ffmpeg。ダウンロード、アップデート、ライセンス確認、利用統計にはインターネット
+- はい。NVIDIA GPUやApple SiliconのMacがないと遅くなる
+- 公式サイトのAboutページによると、SablateはFuumiSoftが開発しており、同社はFileArbor、Vidray、Purge Uninstallerも手がけています。PromptQuorumが確認したページには国の記載がありません。開発者のFurkan Bağcı氏は、FuumiSoftをトルコの小規模な独立系スタジオと説明しており、PromptQuorumは独自には確認していません。ドキュメントによると、YouTubeからのダウンロード、吹き替え、音声生成、自動クリップ、話者ラベルには対応しません。一方、Cuts機能はご自身の動画から無音とフィラーを除去します。
+- [ダウンロードページ](https://sablate.com/ja/download)からWindows用の.exeまたはMac用の.dmgを入手します。無料プランにアカウントは不要です。
+- **ローカルでの文字起こし。** Whisperを4ティアで提供します（料金ページによると、faster-whisperに加え、Apple SiliconのMacではwhisper.cpp）。WindowsではNVIDIA GPU、Apple SiliconのMacではMetalのGPU加速を自動で利用し、CPUにもフォールバックします。
+- **Cuts（バージョン1.2）。** 無音、音楽、背景ノイズ、「um」「uh」のようなフィラーを検出し、パートごとに残すか外すかを選べます。映像、音声、字幕は一緒にカットされます。
+- **Clean up voice（バージョン1.3）。** ファン、エアコン、交通、室内のノイズをお使いのコンピューター上で抑え、10秒のビフォー・アフタープレビューと.m4aの音声のみの書き出しに対応します。
+- **インターフェース言語。** 英語とトルコ語に加え、変更履歴によるとバージョン1.4.0から簡体字中国語に対応しています。
+- **アプリはfaster-whisper経由でWhisperを実行し、ティアは4種類です。** ドキュメントには、Fast（tiny、78MB）、Balanced（small、486MB）、Accurate（large-v3-turbo、1.62GB）、Best（large-v3、3.09GB）が挙げられており、ダウンロードページでは75MBから2.9GBの範囲とされています。開発者によると、どちらも同じファイルを指しており、ドキュメントは10進単位、ダウンロードページは2進単位で表記しています。無料版にはFastとBalancedが含まれ、ProでAccurateとBestが加わります。ドキ
+- NVIDIA GPUはWindowsで自動的に使われ、CUDAランタイムは初回利用時にダウンロードされます。ダウンロードページには、Apple SiliconのMacではMetalのGPU加速、IntelのMacではCPUとあります。バージョン1.1.0の変更履歴によると、Apple SiliconのMacでの文字起こしは、開発元自身のM4での検証で3〜4倍高速になりました。対応GPUがない場合はCPUで動作します。サイトにRAMやGPUの最低要件の記載はなく、ダウンロードページによるとWindows版アプリのディスク使用量は約0.9GBで、音声認識モデルが75MB〜2.9GB加わります。サイ
+- **プライバシーポリシーには、デスクトップアプリケーションはメディアをローカルで処理し、音声と動画ファイルは開発元に送信されないと記載されています。** ポリシーの日付は2026年12月です。ご自身のキーでクラウドプロバイダーを有効にした場合、音声またはテキストはお使いのマシンからそのプロバイダーへ直接送られ、プロバイダーの規約が適用されます。アプリはその時点でその旨を表示します。
+- それ以外の場面でもネットワークは使われます。ドキュメントには、5種類の外部通信が挙げられています。数時間ごとのアップデート確認、Proでの約1日1回のライセンス確認、購入画面を開いたときのPro現行価格の取得、匿名の利用統計、任意の機能提案フォームです。統計はEUのPostHogに送られ、ポリシーによると、端末に保存されるランダムなID、アプリのバージョン、システムとプロセッサの種類、インストール方法、アプリとシステムの言語、プラン、GPUの有無、モデル・話し言葉・エラーの種類などのジョブイベントが含まれます。ポリシーでは、音声、動画、文字起こし結果、ファイル名、フォルダーのパス、用語集、キー
+- フリーミアムのプロプライエタリ製品です。無料版は10分までの動画、月3ジョブまでで、書き出しにはクレジット表記または角のマークが付きます。ドキュメントによると、10分を超える最初の1ジョブは長さに関係なく実行されます。Proは$29の買い切りまたは月$5.99で、同時に有効にできるのは1台です。サイトによると、Proのアップデートは無料です。価格は2026年12月22日に確認したもので、サイトの各言語ページでは米ドル表示のままで、円建ての価格はありません。VAT（付加価値税）には触れていません。買い切りライセンスには30日間の返金対応がありますが、月額の支払いは返金されません。利用規約は、自動
+- 助言ではありません：このセクションは、プライバシー、ライセンス、価格について開発元のページに書かれている内容（2026年12月22日に確認）をまとめたものです。セキュリティ、データ保護、法律、購入に関する助言ではなく、PromptQuorumはこれらの主張を検証していません。開発元の最新のプライバシーポリシーと利用規約をご確認ください。組織や国のルールが関わる場合は、専門家にご相談ください。
+- SablateをFuumiSoftで開発しているFurkan Bağcı氏は、このレビューを読み、Sablateのページと照らし合わせて技術的な誤りは見つからなかったと書いています。氏はアプリの開発元（上記に反映済み）を補足し、ドキュメントとダウンロードページのモデルサイズは同じファイルを10進単位と2進単位で表したものだと説明しました。以下のメモは開発者本人の言葉であり、PromptQuorumの独立した評価ではありません。PromptQuorumはこのアプリを実行していません。氏が確認したのは2026年11月6日公開の版で、2026年12月22日のこの更新は氏による確認を受けていません。
+- 公開されているソースコードのリポジトリは見つからず、主張は検証できません。アップデート、ライセンス、統計の通信にはネットワークが使われます。
+- Argosの言語パックはペアごとで、ペア数は記載がなく、精度の数値も公開されていません。利用規約は自動結果を本質的に不完全としています。
+- 2026年9月1日から12月7日までに11回のリリースがありました。
+- まだ新しい製品で、第三者による実機検証は見つかりませんでした。変更履歴には頻繁な修正が載っています。
+- Whisper、翻訳、スタイル付き焼き込みを1つのアプリで。プロプライエタリ
+- ¥4,000の買い切り（日本のApp Store、2026年12月22日確認）、プロプライエタリ
+- **話者ラベルやライブ字幕が必要な人。** 開発元は話者ラベルを非対応としており、ファイルベースの作業を前提としています。確認したページにライブ字幕の記載はなく、利用規約は自動結果を本質的に不完全としています。
+- **監査可能なソフトウェアが必要な人。** 公開されているソースコードのリポジトリは見つからず、プライバシーの主張は検証できません。
+- 開発元によると、音声認識モデルとArgosの言語パックをダウンロードしたあとは使えます。Proライセンスは有効化のときだけ1回接続が必要で、その後はオンラインのときに約1日1回ライセンスを確認し、ドキュメントによると、接続がなくてもアプリは動作し続けます。アップデートと利用統計にも接続が必要です。PromptQuorumはオフラインでの動作を検証していません。
+- プライバシーポリシーには、ご自身のキーでクラウドエンジンを有効にした場合を除き、音声と動画ファイルは開発元に送信されないと記載されています。その場合は音声またはテキストがそのプロバイダーに送られます。公開されているソースコードのリポジトリは見つからず、PromptQuorumはネットワーク通信を調べていません。これは開発元の説明であり、セキュリティ上の助言ではありません。
+- はい。無料プランはアカウントもクレジットカードも不要ですが、動画の長さは10分まで、ジョブは月3回までに制限されます。ドキュメントによると、10分を超える最初の1ジョブは長さに関係なく実行されます。別枠の体験版についての記載はありません。
+- 公式サイトのAboutページによると、SablateはFuumiSoftが開発しており、同社はFileArbor、Vidray、Purge Uninstallerも手がけています。PromptQuorumが確認したページには国の記載がなく、開発者のFurkan Bağcı氏はFuumiSoftをトルコの小規模な独立系スタジオと説明しています。PromptQuorumは独自には確認していません。
+- 開発元は精度の数値を公開しておらず、利用規約も自動文字起こしと機械翻訳には本質的に不完全な点があるとしているため、公開前に文字とタイミングを確認してください。日本語では、Whisper Notesのガイドが、1行は約21文字まで、最大2行、1つの字幕は最長7秒という目安を示しています。Sablateのドキュメントでは1行を最大42文字で分割できるとされていますが、サイトは全角文字の数え方を説明していないため、日本語の字幕では行の長さを確認してください。別のWhisperアプリを検証したPC Watch（2024年）は、小さなモデルでは「CO2」を「C4-2」と誤認識したが、Large(V3)で
+- Sablateはクラウド型の字幕ツールと何が違いますか？
+- [Kapwing](https://www.kapwing.com/ja/subtitles/add-subtitles)のようなブラウザー型のツールは、オンラインにアップロードしたファイルを受け取り、無料での利用に制限があり、同社のページによると無料の書き出しにはウォーターマークが付きますが、複数話者を自動で検出します。Sablateは、開発元によると作業をお使いのコンピューター上にとどめ、話者ラベルはありません。録画をどこに送ってよいか、話者ラベルが必要かどうかで選んでください。
+- WindowsまたはMacの動画を、開発元によると作業が自分のコンピューター上にとどまる形で、翻訳済みでスタイル付きの焼き込み字幕にしたく、プロプライエタリのソフトを受け入れられる方にSablateは向いています。使いやすい無料版、買い切りのPro価格、最近のリリース（2026年12月7日のバージョン1.4.3）があります。
+- 注意点は対応範囲と検証可能性です。Linux版とモバイル版がなく、話者ラベルがなく、公開されているソースコードのリポジトリは見つからず、開発元（FuumiSoft）の国を挙げているのは開発者だけで、プライバシーの主張はPromptQuorumでは確認できず、製品も2026年9月1日に公開されたばかりです。購入前に、短いクリップで無料プランをお試しいただき、公開前にすべての字幕を確認してください。
+- [Sablate公式サイト](https://sablate.com/ja) — 機能と価格。
+- [ダウンロードページ](https://sablate.com/ja/download) — 対応プラットフォームとシステム要件。
+- [ドキュメント](https://sablate.com/ja/docs) — モデル、形式、ネットワーク通信、FAQ。
+- [変更履歴](https://sablate.com/ja/changelog) — バージョン履歴。バージョン1.4.3は2026年12月7日付。
+- [プライバシーポリシー](https://sablate.com/ja/legal/privacy) — データの取り扱い。2026年12月付。
+- [利用規約](https://sablate.com/ja/legal/terms) — ライセンス、返金、デバイスに関する規約。
+- [Aboutページ](https://sablate.com/about) — 開発元の名称。
+- [料金ページ](https://sablate.com/pricing) — プランと価格。2026年12月22日に確認。
+- [Kapwing：自動字幕ジェネレーター](https://www.kapwing.com/ja/subtitles/add-subtitles) — クラウド比較に使ったブラウザー型の競合ツール。
+- [Whisper Notes：動画からSRTへ（オフライン）](https://whispernotes.app/ja/video-to-srt-offline) — 日本語字幕の行の長さの目安。
+- [PC Watch：Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024年の日本のメディアによる別のWhisperアプリの検証。
+- [Macwelt：WhisperアプリでAudioからテキストへ](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023年のドイツの雑誌による別のWhisperアプリのガイド。
+- Sablate是一款适用于Windows和Mac的免费增值的专有字幕应用：你拖入视频，据开发者称，它在你自己的电脑上用OpenAI的Whisper模型转写语音，叠加翻译层，让你编辑时间轴，并把带样式的字幕压制进视频。本评测梳理其官网、更新日志和隐私政策记载的内容、这些页面之间互相矛盾之处，以及它与目录中其他字幕和转录工具的对比。
+- **Sablate是一款适用于Windows和Mac的专有字幕应用，据其开发者称，转写、翻译和字幕渲染都在你自己的电脑上完成，不会上传你的视频。** 但更新、许可证检查和开发者称为匿名的使用统计仍会使用网络。 免费版支持最长10分钟的视频，Pro版一次性$29，或每月$5.99。本评测依据开发者公开的官网、更新日志、文档和隐私政策，并非实际上手测试。
+- 据其开发者称，是：转写用Whisper（faster-whisper，Apple芯片的Mac上用whisper.cpp），离线翻译用Argos，字幕渲染用ffmpeg，全部在你的Windows电脑或Mac上运行，音频和视频不会发送给开发者。OpenAI、ElevenLabs、DeepL和Claude等云端引擎是可选项，仅限Pro版，并且需要你自己的API密钥。应用仍会检查更新、每天进行一次Pro许可证检查、查询Pro价格，并发送开发者称为匿名的使用统计。我们没有找到公开的源代码仓库，PromptQuorum也没有检查网络流量，因此这一说法出自开发者自己。
+- 拖入视频或音频文件，得到带时间轴的转写文本，叠加翻译层，在时间轴上编辑，然后导出.srt、.vtt、.txt、.ass、纯音频.m4a或压制好字幕的.mp4。
+- 四档Whisper质量，从Fast（78 MB）到Best（3.09 GB）；有NVIDIA GPU或Apple芯片Mac的GPU时自动使用，否则使用CPU。
+- 1.2和1.3版新增编辑工具：Cuts去除静音和口头禅，Clean up voice降低风扇和房间噪声。
+- 许可与开发者：专有软件，没有找到公开的源代码仓库；据官网“关于”页面，由FuumiSoft开发。页面没有说明所在国家；据开发者称，这是土耳其的一家小型工作室（未经独立核实）。
+- 价格：最长10分钟的视频免费，Pro版一次性$29或每月$5.99，一次性许可证提供30天退款；2026年12月22日核对，价格以美元标示。
+- 维护状态：版本1.4.3于2026年12月7日发布，是自2026年9月1日上线以来的第11个版本；项目仍在积极更新，但还很年轻。
+- [下载Windows版](https://sablate.com/zh/download) — .exe，Windows 10 64位或更高版本，据下载页面约235 MB，磁盘占用约0.9 GB；另有Microsoft Store页面
+- [下载Mac版](https://sablate.com/zh/download) — .dmg，macOS 12或更高版本，Apple Silicon和Intel分别提供安装包
+- [查看方案](https://sablate.com/zh/pricing) — 无需账户，无需信用卡
+- [更新日志](https://sablate.com/zh/changelog)
+- [sablate.com](https://sablate.com/zh)
+- [Sablate隐私政策](https://sablate.com/zh/legal/privacy)
+- 在你的电脑上用faster-whisper（Apple芯片的Mac上用whisper.cpp）、Argos和ffmpeg运行；下载、更新、许可证检查和使用统计需要联网
+- 可以，没有NVIDIA GPU或Apple芯片Mac时较慢
+- 据官网“关于”页面，Sablate由FuumiSoft开发，该公司还开发FileArbor、Vidray和Purge Uninstaller；PromptQuorum阅读的页面没有说明所在国家。开发者Furkan Bağcı称FuumiSoft是土耳其的一家独立小型工作室，PromptQuorum未独立核实。据文档，Sablate不支持从YouTube下载、配音、生成语音、自动剪辑或标注说话人；其Cuts模式只是去除你自己视频里的静音和口头禅。
+- 从[下载页面](https://sablate.com/zh/download)下载Windows版的.exe或Mac版的.dmg；免费方案无需账户。
+- **本地转写。** Whisper分四档（据价格页面，使用faster-whisper，Apple芯片的Mac上使用whisper.cpp），在Windows上自动使用NVIDIA GPU加速，在Apple芯片的Mac上使用Metal加速，并可回退到CPU。
+- **Cuts（1.2版）。** 检测静音、音乐、背景噪声和“um”“uh”之类的口头禅；你可以逐段保留或剔除，画面、声音和字幕会一起剪切。
+- **Clean up voice（1.3版）。** 在你的电脑上降低风扇、空调、交通和房间噪声，提供10秒的前后对比预览，并可导出纯音频.m4a。
+- **界面语言。** 英语和土耳其语，据更新日志，自1.4.0版起新增简体中文。
+- **应用通过faster-whisper运行Whisper，分四档。** 文档列出Fast（tiny，78 MB）、Balanced（small，486 MB）、Accurate（large-v3-turbo，1.62 GB）和Best（large-v3，3.09 GB）；下载页面给出的范围是75 MB到2.9 GB。据开发者称，两者指的是同一批文件：文档按十进制单位计算，下载页面按二进制单位计算。免费版包含Fast和Balanced，Pro版增加Accurate和Best；据文档，大多数用户使用Accurate即可。
+- 有NVIDIA GPU时会在Windows上自动使用，其CUDA运行库在首次使用时下载。下载页面称Apple芯片的Mac使用Metal GPU加速，Intel的Mac使用CPU；据1.1.0版更新日志，在开发者自己用M4做的测试中，Apple芯片Mac上的转写快了3到4倍。没有受支持的GPU时应用在CPU上运行。官网没有给出内存或GPU的最低要求；据下载页面，Windows应用约占用0.9 GB磁盘空间，语音模型另占75 MB到2.9 GB。官网称受支持的GPU可使转写速度比CPU快约5到10倍；PromptQuorum没有测量速度或准确度。
+- **隐私政策称，桌面应用在本地处理你的媒体，音频和视频文件不会发送给开发者。** 该政策的日期为2026年12月。如果你使用自己的密钥启用云端服务商，音频或文字会按其条款直接从你的电脑发送到该服务商，应用会在那一刻予以提示。
+- 网络在其他方面仍会用到。文档列出五类对外请求：每隔几小时一次的更新检查、Pro版大约每天一次的许可证检查、打开购买界面时查询Pro当前价格、匿名使用统计，以及一个可选的功能建议表单。统计数据发送到欧盟的PostHog，据政策称包含保存在电脑上的随机标识符、应用版本、系统和处理器类型、安装方式、应用和系统语言、方案、是否有GPU，以及模型、口语语言和错误类型等任务事件；政策称不会发送音频、视频、转写文本、文件名、文件夹路径、词汇表、密钥和错误文本。政策还提到用于支付的Polar、可选登录的Google、事务邮件的Gmail SMTP和用于资讯邮件的法兰克福Amazon SES。我们阅读的页面没有
+- 这是免费增值的专有产品。免费版支持最长10分钟的视频，每月3个任务，导出内容带有署名行或角标；据文档，第一个超过10分钟的任务不论多长都会运行。Pro版一次性$29或每月$5.99，同一时间只能在一台设备上启用；据官网，Pro版更新免费。价格于2026年12月22日核对，官网各语言页面均以美元标价，没有人民币价格；没有提及增值税。一次性许可证提供30天退款；月付不予退款。使用条款称自动转写和机器翻译本质上并不完美，发布前请检查文字。
+- 非建议：本节概述开发者页面对隐私、许可和价格的说法（2026年12月22日阅读）。它不构成安全、数据保护、法律或购买建议，PromptQuorum也没有验证这些说法。请查阅开发者当前的隐私政策和使用条款；如果你所在的机构或国家有相关规定，请咨询专业人士。
+- FuumiSoft的Sablate开发者Furkan Bağcı阅读了这篇评测，并写道他对照Sablate的页面核对后，没有发现技术上的错误。他补充了应用的开发方（已在上文注明），并说明文档页和下载页上的模型大小指的是同一批文件，只是分别使用十进制和二进制单位。以下备注是开发者本人的话，并非PromptQuorum的独立评估；PromptQuorum没有运行过这款应用。他阅读的是2026年11月6日发布的版本；2026年12月22日的这次更新尚未经他审阅。
+- 没有找到公开的源代码仓库，因此该说法无法核实；更新、许可证和统计请求仍会使用网络。
+- Argos语言包按语言对提供，未说明语言对的数量；没有公布准确度数据，使用条款称自动结果本质上并不完美。
+- 2026年9月1日至12月7日之间发布了11个版本。
+- 产品还很年轻，没有找到独立的上手评测；更新日志显示修复频繁。
+- Whisper、翻译和带样式的压制集于一个应用；专有
+- 一次性$24（美国价格，2026年12月22日核对），专有
+- **需要说话人标注或实时字幕的人。** 开发者将说话人标注列为不支持，并描述的是基于文件的工作流程；我们阅读的页面没有提到实时字幕，使用条款称自动结果本质上并不完美。
+- **需要可审计软件的人。** 没有找到公开的源代码仓库，隐私说法无法检验。
+- 开发者称可以，前提是语音模型和所需的Argos语言包已下载。Pro许可证只需联网激活一次；之后联网时应用大约每天检查一次许可证，据文档，没有网络应用也能继续工作。更新和使用统计同样需要联网。PromptQuorum没有在离线状态下测试。
+- 隐私政策称，音频和视频文件不会发送给开发者，除非你使用自己的密钥启用云端引擎，那时音频或文字会发送到该服务商。我们没有找到公开的源代码仓库，PromptQuorum也没有检查网络流量；这是开发者的说法，不构成安全建议。
+- 可以：免费方案无需账户或信用卡，但视频长度限制为10分钟，每月最多3个任务；据文档，第一个超过10分钟的任务不论多长都会运行。没有提到单独的试用期。
+- 据官网“关于”页面，Sablate由FuumiSoft开发，该公司还开发FileArbor、Vidray和Purge Uninstaller。PromptQuorum阅读的页面没有说明所在国家；开发者Furkan Bağcı称FuumiSoft是土耳其的一家独立小型工作室，PromptQuorum未独立核实。
+- 开发者没有公布准确度数据，其使用条款称自动转写和机器翻译本质上并不完美：发布前请检查文字和时间轴。关于其他基于Whisper的应用的文章也描述了类似的局限：一家德国杂志指出停顿处会出现重复句子，也没有区分说话人（Macwelt，2023年）；一家日本杂志发现，小模型会误识别大模型能正确转写的词（PC Watch，2024年）。PromptQuorum没有测量过Sablate。
+- [Kapwing](https://www.kapwing.com/subtitles/add-subtitles)这类浏览器工具接收在线上传的文件，限制免费使用，并且据其页面，免费导出带有水印，但可以自动检测多个说话人。据开发者称，Sablate把工作留在你的电脑上，没有说话人标注。请根据你的录像可以发送到哪里、是否需要说话人标注来选择。
+- 如果你想把Windows电脑或Mac上的视频变成经过翻译、带样式的压制字幕，并且据开发者称整个过程都留在你自己的电脑上，同时你接受专有软件，Sablate是个合适的选择。它有可用的免费版、一次性Pro价格和较新的版本（2026年12月7日的1.4.3版）。
+- 需要注意的是适用范围和可验证性：没有Linux或移动版本、没有说话人标注、没有找到公开的源代码仓库、开发者（FuumiSoft）所在国家只有开发者本人提到、PromptQuorum无法核实隐私说法，而且产品于2026年9月1日才上线。购买前请先用免费方案处理一小段视频，并在发布前检查每一条字幕。
+- [Sablate官网](https://sablate.com/zh) — 功能和价格。
+- [下载页面](https://sablate.com/zh/download) — 平台和系统要求。
+- [文档](https://sablate.com/zh/docs) — 模型、格式、网络请求和常见问题。
+- [更新日志](https://sablate.com/zh/changelog) — 版本历史；版本1.4.3的日期为2026年12月7日。
+- [隐私政策](https://sablate.com/zh/legal/privacy) — 数据处理，日期为2026年12月。
+- [使用条款](https://sablate.com/zh/legal/terms) — 许可、退款和设备条款。
+- [关于页面](https://sablate.com/about) — 开发方名称。
+- [价格页面](https://sablate.com/pricing) — 方案和价格，2026年12月22日核对。
+- [Kapwing：自动字幕生成器](https://www.kapwing.com/subtitles/add-subtitles) — 浏览器端竞品，用于与云端工具的对比。
+- [Macwelt：用Whisper应用把音频转成文字](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023年德国杂志对另一款Whisper应用的指南。
+- [PC Watch：Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024年日本杂志对另一款Whisper应用的测试。
+- O Sablate é um app de legendas freemium e proprietário para Windows e Mac: você solta um vídeo, ele transcreve, segundo o fabricante, a fala com o modelo Whisper da OpenAI no seu próprio computador, adiciona camadas de tradução, permite editar a sincronia e grava legendas estilizadas no vídeo. Esta 
+- **O Sablate é um app de legendas proprietário para Windows e Mac que, segundo o fabricante, transcreve, traduz e renderiza legendas no seu próprio computador sem enviar o seu vídeo.** Ainda assim, usa a rede para atualizações, verificações de licença e estatísticas de uso que o fabricante descreve c
+- Segundo o fabricante, sim: a transcrição roda com o Whisper (faster-whisper, e whisper.cpp nos Macs com Apple Silicon), a tradução offline com o Argos e a renderização das legendas com o ffmpeg, tudo no seu PC com Windows ou Mac, e áudio e vídeo não são enviados ao fabricante. Mecanismos na nuvem co
+- Solte um arquivo de vídeo ou áudio, receba uma transcrição com marcação de tempo, adicione camadas de tradução, edite na linha do tempo e exporte .srt, .vtt, .txt, .ass, áudio .m4a ou um .mp4 com as legendas gravadas.
+- Quatro níveis de qualidade do Whisper, do Fast (78 MB) ao Best (3.09 GB); uma GPU NVIDIA ou a GPU de um Mac com Apple Silicon é usada automaticamente, senão a CPU.
+- Ferramentas de edição adicionadas nas versões 1.2 e 1.3: o Cuts remove silêncios e vícios de linguagem, e o Clean up voice reduz o ruído de ventilador e de ambiente.
+- Licença e fabricante: proprietário, sem repositório público de código-fonte encontrado; feito pela FuumiSoft, segundo a página Sobre do site. As páginas não indicam nenhum país; segundo o desenvolvedor, é um pequeno estúdio na Turquia (não verificado de forma independente).
+- Preço: grátis para vídeos de até 10 minutos, Pro por $29 únicos ou $5.99 por mês, com reembolso de 30 dias na licença única; conferido em 22 de dezembro de 2026, preços em dólares americanos.
+- Manutenção: a versão 1.4.3 saiu em 7 de dezembro de 2026, a 11ª desde o lançamento em 1º de setembro de 2026; o projeto recebe atualizações ativamente, mas é jovem.
+- [Baixar para Windows](https://sablate.com/pt/download) — .exe, Windows 10 de 64 bits ou mais recente, cerca de 235 MB e cerca de 0.9 GB de disco segundo a página de download; também há uma página na Microsoft Store
+- [Baixar para Mac](https://sablate.com/pt/download) — .dmg, macOS 12 ou mais recente, versões separadas para Apple Silicon e Intel
+- [Ver os planos](https://sablate.com/pt/pricing) — sem conta e sem cartão de crédito
+- [Changelog](https://sablate.com/pt/changelog)
+- [sablate.com](https://sablate.com/pt)
+- [Política de privacidade do Sablate](https://sablate.com/pt/legal/privacy)
+- Nenhum repositório público de código-fonte encontrado
+- 1.4.3, lançada em 7 de dezembro de 2026 (changelog)
+- Proprietária; nenhum repositório público de código-fonte encontrado
+- No seu computador com faster-whisper (whisper.cpp em Macs com Apple Silicon), Argos e ffmpeg; internet para downloads, atualizações, verificações de licença e estatísticas
+- Sim, mais lento sem uma GPU NVIDIA ou um Mac com Apple Silicon
+- Segundo a página Sobre do site, o Sablate é feito pela FuumiSoft, que também oferece FileArbor, Vidray e Purge Uninstaller; as páginas que o PromptQuorum leu não indicam nenhum país. O desenvolvedor, Furkan Bağcı, descreve a FuumiSoft como um pequeno estúdio independente na Turquia, o que o PromptQu
+- Baixe o .exe para Windows ou o .dmg para Mac na [página de download](https://sablate.com/pt/download); o plano grátis não exige conta.
+- **Transcrição local.** Whisper em quatro níveis (faster-whisper, e whisper.cpp nos Macs com Apple Silicon segundo a página de preços), com aceleração automática por GPU NVIDIA no Windows, aceleração Metal nos Macs com Apple Silicon e alternativa na CPU.
+- **Cuts (versão 1.2).** Detecta silêncios, música, ruído de fundo e vícios como “um” e “uh”; você mantém ou descarta cada trecho, e imagem, som e legendas são cortados juntos.
+- **Clean up voice (versão 1.3).** Reduz o ruído de ventilador, ar-condicionado, trânsito e ambiente no seu computador, com uma prévia antes/depois de 10 segundos e exportação só de áudio em .m4a.
+- **Idiomas da interface.** Inglês e turco, e chinês simplificado desde a versão 1.4.0, segundo o changelog.
+- **O app executa o Whisper pelo faster-whisper, com quatro níveis.** A documentação cita Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) e Best (large-v3, 3.09 GB); a página de download indica uma faixa de 75 MB a 2.9 GB. Segundo o desenvolvedor, ambas descrevem os me
+- Uma GPU NVIDIA é usada automaticamente no Windows e o runtime CUDA dela é baixado no primeiro uso. A página de download indica aceleração por GPU com Metal nos Macs com Apple Silicon e CPU nos Macs Intel; segundo o changelog da versão 1.1.0, a transcrição em Macs com Apple Silicon ficou de 3 a 4 vez
+- **A política de privacidade diz que o aplicativo de desktop processa a sua mídia localmente e que arquivos de áudio e vídeo não são enviados ao fabricante.** A política é datada de dezembro de 2026. Se você ativar um provedor na nuvem com a sua própria chave, o áudio ou o texto vai direto da sua máq
+- A rede ainda é usada em outros pontos. A documentação lista cinco tipos de chamadas de saída: uma verificação de atualização a cada poucas horas, uma verificação de licença cerca de uma vez por dia no Pro, uma consulta do preço atual do Pro ao abrir a tela de compra, estatísticas de uso anônimas e u
+- É um produto freemium e proprietário. O plano grátis cobre vídeos de até 10 minutos e 3 trabalhos por mês, com uma linha de crédito ou marca no canto das exportações; segundo a documentação, o primeiro trabalho com mais de 10 minutos roda independentemente da duração. O Pro custa $29 únicos ou $5.99
+- Não é aconselhamento: esta seção resume o que as páginas do fabricante dizem sobre privacidade, licença e preço (lidas em 22 de dezembro de 2026). Não constitui aconselhamento de segurança, de proteção de dados, jurídico ou de compra, e o PromptQuorum não verificou essas afirmações. Consulte a polít
+- Furkan Bağcı, desenvolvedor do Sablate na FuumiSoft, leu esta análise e escreveu que a comparou com as páginas do Sablate e não encontrou nada tecnicamente errado. Ele acrescentou quem faz o app (agora indicado acima) e explicou que os tamanhos de modelo na página de documentação e na de download de
+- Nenhum repositório público de código-fonte foi encontrado, então a afirmação não pode ser verificada; as chamadas de atualização, licença e estatísticas ainda usam a rede.
+- Os pacotes de idioma do Argos são por par e nenhum número de pares é informado; não há números de precisão publicados, e os termos descrevem os resultados automáticos como inerentemente imperfeitos.
+- Onze versões entre 1º de setembro e 7 de dezembro de 2026.
+- Um produto jovem, sem testes práticos independentes encontrados; o changelog mostra correções frequentes.
+- Whisper, tradução e gravação estilizada em um único app; proprietário
+- R$ 149,90 únicos (App Store BR, 22/12/2026), proprietário
+- **Quem precisa de identificação de falantes ou legendas ao vivo.** O fabricante lista a identificação de falantes como não suportada e descreve um fluxo baseado em arquivos; as páginas que lemos não mencionam legendas ao vivo, e os termos descrevem os resultados automáticos como inerentemente imperf
+- **Quem precisa de software auditável.** Nenhum repositório público de código-fonte foi encontrado, então as afirmações de privacidade não podem ser inspecionadas.
+- O fabricante diz que sim, depois que o modelo de fala e os pacotes de idioma do Argos forem baixados. Uma licença Pro precisa de conexão uma única vez para ativar; depois o app verifica a licença cerca de uma vez por dia quando está online e, segundo a documentação, continua funcionando sem conexão.
+- A política de privacidade diz que seus arquivos de áudio e vídeo não são enviados ao fabricante, exceto quando você ativa um mecanismo na nuvem com a sua própria chave; nesse caso o áudio ou o texto vai para esse provedor. Nenhum repositório público de código-fonte foi encontrado e o PromptQuorum nã
+- Sim: o plano grátis não exige conta nem cartão de crédito, mas limita o vídeo a 10 minutos e os trabalhos a 3 por mês; segundo a documentação, o primeiro trabalho com mais de 10 minutos roda independentemente da duração. Nenhum teste separado é mencionado.
+- Segundo a página Sobre do site, o Sablate é feito pela FuumiSoft, que também faz FileArbor, Vidray e Purge Uninstaller. As páginas que o PromptQuorum leu não indicam nenhum país; o desenvolvedor, Furkan Bağcı, descreve a FuumiSoft como um pequeno estúdio independente na Turquia, o que o PromptQuorum
+- As legendas são precisas o bastante para publicar sem revisar?
+- O fabricante não publica números de precisão, e seus termos de uso descrevem a transcrição automática e a tradução automática como inerentemente imperfeitas: revise o texto e a sincronia antes de publicar. Artigos sobre outros apps baseados em Whisper descrevem limites parecidos: uma revista alemã a
+- Em que o Sablate difere das ferramentas de legenda online?
+- Ferramentas no navegador como o [Kapwing](https://www.kapwing.com/pt/subtitles/add-subtitles) recebem um arquivo enviado online, limitam o uso gratuito e, segundo a página delas, colocam marca d'água nas exportações gratuitas, mas detectam vários falantes automaticamente. O Sablate mantém o trabalho
+- O Sablate serve bem se você quer transformar vídeos de um PC com Windows ou Mac em legendas traduzidas, estilizadas e gravadas no vídeo em que, segundo o fabricante, o trabalho fica no seu próprio computador, e aceita software proprietário. Ele tem um plano grátis utilizável, um preço Pro único e um
+- As ressalvas são o alcance e a verificabilidade: sem versão para Linux ou celular, sem identificação de falantes, nenhum repositório público de código-fonte, um fabricante (FuumiSoft) cujo país só o desenvolvedor cita, afirmações de privacidade que o PromptQuorum não pôde verificar e um produto lanç
+- [Site do Sablate](https://sablate.com/pt) — recursos e preços.
+- [Página de download](https://sablate.com/pt/download) — plataformas e requisitos do sistema.
+- [Documentação](https://sablate.com/pt/docs) — modelos, formatos, chamadas de rede e FAQ.
+- [Changelog](https://sablate.com/pt/changelog) — histórico de versões; versão 1.4.3 de 7 de dezembro de 2026.
+- [Política de privacidade](https://sablate.com/pt/legal/privacy) — tratamento de dados, datada de dezembro de 2026.
+- [Termos de uso](https://sablate.com/pt/legal/terms) — licença, reembolso e termos de dispositivos.
+- [Página Sobre](https://sablate.com/about) — nome do fabricante.
+- [Página de preços](https://sablate.com/pricing) — planos e preços, conferidos em 22 de dezembro de 2026.
+- [Kapwing: gerador automático de legendas](https://www.kapwing.com/pt/subtitles/add-subtitles) — um concorrente no navegador, usado na comparação com a nuvem.
+- [Macwelt: de áudio para texto com apps Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guia de uma revista alemã de 2023 sobre outro app Whisper.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — teste de uma revista japonesa de 2024 sobre outro app Whisper.
+- Sablate تطبيق ترجمات نصية مجاني جزئيًا ومملوك لأجهزة Windows وMac: تضع فيديو فيه، فيحوّل، بحسب مطوّره، الكلام إلى نص بنموذج Whisper من OpenAI على حاسوبك، ويضيف طبقات ترجمة، ويتيح لك تعديل التوقيت، ثم يدمج ترجمات منسّقة الشكل في الفيديو. تلخّص هذه المراجعة ما يوثّقه موقع المطوّر وسجل التغييرات وسياسة
+- **Sablate تطبيق ترجمات نصية مملوك لأجهزة Windows وMac يحوّل الكلام إلى نص ويترجمه ويعرض الترجمات على حاسوبك، بحسب مطوّره، دون رفع الفيديو.** ومع ذلك يستخدم الشبكة للتحديثات وفحص الترخيص وإحصاءات استخدام يصفها المطوّر بأنها مجهولة. تغطي الخطة المجانية مقاطع حتى 10 دقائق، وتكلّف Pro مبلغ $29 لمرة واحد
+- بحسب مطوّره نعم: يعمل التفريغ بنموذج Whisper (faster-whisper، وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon)، والترجمة دون اتصال بـ Argos، وعرض الترجمات بـ ffmpeg، كل ذلك على جهاز Windows أو Mac لديك، ولا يُرسَل الصوت ولا الفيديو إلى المطوّر. أما المحركات السحابية مثل OpenAI وElevenLabs وDeepL و
+- ضع ملف فيديو أو صوت، واحصل على نص مؤقّت التوقيت، وأضف طبقات ترجمة، وعدّل في خط زمني، ثم صدّر .srt أو .vtt أو .txt أو .ass أو صوتًا بصيغة .m4a أو ملف .mp4 مدمجة فيه الترجمات.
+- أربع فئات جودة لنموذج Whisper من Fast (78 MB) إلى Best (3.09 GB)؛ تُستخدم بطاقة NVIDIA أو معالج الرسوميات في جهاز Mac بمعالج Apple Silicon تلقائيًا، وإلا فالمعالج المركزي.
+- أُضيفت أدوات تحرير في الإصدارين 1.2 و1.3: تحذف Cuts فترات الصمت وكلمات الحشو، وتخفف Clean up voice ضوضاء المروحة والغرفة.
+- الترخيص والمطوّر: مملوك، ولم يُعثر على مستودع عام للشيفرة المصدرية؛ وتصنعه FuumiSoft بحسب صفحة «حول» في الموقع. لا تذكر الصفحات أي دولة؛ وبحسب المطوّر هي استوديو صغير في تركيا (لم نتحقق منه بشكل مستقل).
+- السعر: مجاني للمقاطع حتى 10 دقائق، وPro بسعر $29 لمرة واحدة أو $5.99 شهريًا، مع استرداد خلال 30 يومًا على الترخيص لمرة واحدة؛ روجع في 22 ديسمبر 2026، والأسعار بالدولار الأمريكي.
+- الصيانة: صدر الإصدار 1.4.3 في 7 ديسمبر 2026، وهو الحادي عشر منذ الإطلاق في 1 سبتمبر 2026؛ فالمشروع يُحدَّث بنشاط، لكنه ما زال حديثًا.
+- [التنزيل لـ Windows](https://sablate.com/download) — ملف .exe، Windows 10 بنظام 64 بت أو أحدث، نحو 235 MB ونحو 0.9 GB من القرص بحسب صفحة التنزيل؛ وتوجد أيضًا صفحة في Microsoft Store
+- لم يُعثر على مستودع عام للشيفرة المصدرية
+- 1.4.3، صدر في 7 ديسمبر 2026 (سجل التغييرات)
+- مملوك؛ لم يُعثر على مستودع عام للشيفرة المصدرية
+- على حاسوبك بـ faster-whisper (وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon) وArgos وffmpeg؛ إنترنت للتنزيلات والتحديثات وفحوص الترخيص والإحصاءات
+- نعم، لكن أبطأ دون بطاقة NVIDIA أو جهاز Mac بمعالج Apple Silicon
+- بحسب صفحة «حول» في الموقع، يُطوَّر Sablate لدى FuumiSoft، التي تقدّم أيضًا FileArbor وVidray وPurge Uninstaller؛ ولا تذكر الصفحات التي قرأتها PromptQuorum أي دولة. ويصف المطوّر Furkan Bağcı شركة FuumiSoft بأنها استوديو مستقل صغير في تركيا، ولم تتحقق PromptQuorum من ذلك بشكل مستقل. وبحسب الوثائق لا ي
+- **التفريغ المحلي.** Whisper في أربع فئات (faster-whisper، وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon بحسب صفحة الأسعار)، مع تسريع تلقائي ببطاقة NVIDIA على Windows وتسريع Metal على أجهزة Mac بمعالجات Apple Silicon وعودة إلى المعالج المركزي.
+- **Cuts (الإصدار 1.2).** يكتشف فترات الصمت والموسيقى وضوضاء الخلفية وكلمات الحشو مثل «um» و«uh»؛ وتحتفظ بكل جزء أو تستبعده، وتُقصّ الصورة والصوت والترجمات معًا.
+- **Clean up voice (الإصدار 1.3).** يخفف ضوضاء المروحة والمكيّف والمرور والغرفة على حاسوبك، مع معاينة قبل/بعد مدتها 10 ثوانٍ وتصدير صوت فقط بصيغة .m4a.
+- **لغات الواجهة.** الإنجليزية والتركية، والصينية المبسّطة منذ الإصدار 1.4.0 بحسب سجل التغييرات.
+- **يشغّل التطبيق Whisper عبر faster-whisper، في أربع فئات.** تذكر الوثائق Fast (tiny، 78 MB) وBalanced (small، 486 MB) وAccurate (large-v3-turbo، 1.62 GB) وBest (large-v3، 3.09 GB)؛ وتعطي صفحة التنزيل نطاقًا من 75 MB إلى 2.9 GB. وبحسب المطوّر، تصفان الملفات نفسها: فالوثائق تحسب بالوحدات العشرية وصفحة
+- تُستخدم بطاقة NVIDIA تلقائيًا على Windows وتُنزَّل بيئة CUDA الخاصة بها عند أول استخدام. وتذكر صفحة التنزيل تسريع Metal على أجهزة Mac بمعالجات Apple Silicon والمعالج المركزي على أجهزة Mac بمعالجات Intel؛ وبحسب سجل تغييرات الإصدار 1.1.0 صار التفريغ على أجهزة Mac بمعالجات Apple Silicon أسرع بمقدار 3 إ
+- **تقول سياسة الخصوصية إن تطبيق سطح المكتب يعالج وسائطك محليًا وإن ملفات الصوت والفيديو لا تُرسَل إلى المطوّر.** وتحمل السياسة تاريخ ديسمبر 2026. وإذا فعّلت مزوّدًا سحابيًا بمفتاحك الخاص، فإن الصوت أو النص ينتقل مباشرة من جهازك إلى ذلك المزوّد وفق شروطه، ويذكر التطبيق ذلك في اللحظة نفسها.
+- ويظل الاتصال بالشبكة مستخدمًا في جوانب أخرى. تذكر الوثائق خمسة أنواع من الاتصالات الصادرة: فحص تحديث كل بضع ساعات، وفحص ترخيص مرة يوميًا تقريبًا في Pro، واستعلامًا عن سعر Pro الحالي عند فتح شاشة الشراء، وإحصاءات استخدام مجهولة، ونموذجًا اختياريًا لاقتراح الميزات. وتُرسل الإحصاءات إلى PostHog في الات
+- هو منتج مجاني جزئيًا ومملوك. تغطي الخطة المجانية مقاطع حتى 10 دقائق و3 مهام شهريًا مع سطر شكر أو علامة في الزاوية على المخرجات؛ وبحسب الوثائق تُنفَّذ أول مهمة تتجاوز 10 دقائق مهما كان طولها. وتكلّف Pro مبلغ $29 لمرة واحدة أو $5.99 شهريًا وتعمل على جهاز واحد في كل مرة؛ وبحسب الموقع تحديثات Pro مجانية
+- ليس نصيحة: يلخّص هذا القسم ما تقوله صفحات المطوّر عن الخصوصية والترخيص والسعر (قُرئت في 22 ديسمبر 2026). وهو ليس نصيحة أمنية ولا قانونية ولا نصيحة في حماية البيانات أو الشراء، ولم تتحقق PromptQuorum من هذه الأقوال. راجع سياسة الخصوصية وشروط الاستخدام الحالية لدى المطوّر، واستشر مختصًا إذا انطبقت علي
+- قرأ Furkan Bağcı، مطوّر Sablate لدى FuumiSoft، هذه المراجعة وكتب أنه قارنها بصفحات Sablate ولم يجد فيها خطأً تقنيًا. وأضاف من يصنع التطبيق (وقد ورد أعلاه)، وأوضح أن أحجام النماذج في صفحة الوثائق وصفحة التنزيل تصف الملفات نفسها بوحدات عشرية وثنائية. والملاحظة التالية بكلمات المطوّر نفسه، وليست تقييمً
+- لم يُعثر على مستودع عام للشيفرة المصدرية، لذا لا يمكن التحقق من الادعاء؛ ويظل التحديث والترخيص والإحصاءات تستخدم الشبكة.
+- حزم لغة Argos لكل زوج ولم يُذكر عدد الأزواج؛ ولا تُنشر أرقام للدقة، وتصف الشروط النتائج الآلية بأنها غير كاملة بطبيعتها.
+- أحد عشر إصدارًا بين 1 سبتمبر و7 ديسمبر 2026.
+- منتج حديث ولم نجد اختبارات عملية مستقلة له؛ ويُظهر سجل التغييرات إصلاحات متكررة.
+- Whisper والترجمة والدمج المنسّق في تطبيق واحد؛ مملوك
+- $24 لمرة واحدة (سعر الولايات المتحدة، 22 ديسمبر 2026)، مملوك
+- **من يحتاجون إلى تمييز المتحدثين أو ترجمات مباشرة.** يدرج المطوّر تمييز المتحدثين على أنه غير مدعوم ويصف مسار عمل قائمًا على الملفات؛ ولا تذكر الصفحات التي قرأناها الترجمة المباشرة، وتصف الشروط النتائج الآلية بأنها غير كاملة بطبيعتها.
+- **من يحتاجون إلى برنامج قابل للتدقيق.** لم يُعثر على مستودع عام للشيفرة المصدرية، ولا يمكن فحص ادعاءات الخصوصية.
+- يقول المطوّر نعم، بعد تنزيل نموذج الكلام وأي حزم لغة من Argos. وتحتاج Pro إلى اتصال مرة واحدة فقط للتفعيل؛ وبعدها يفحص التطبيق الترخيص مرة يوميًا تقريبًا عند توفر الاتصال، ويواصل العمل دونه بحسب الوثائق. وتحتاج التحديثات وإحصاءات الاستخدام أيضًا إلى اتصال. ولم تختبره PromptQuorum دون اتصال.
+- تقول سياسة الخصوصية إن ملفات الصوت والفيديو لا تُرسَل إلى المطوّر، إلا عندما تفعّل محركًا سحابيًا بمفتاحك الخاص؛ وعندئذ ينتقل الصوت أو النص إلى ذلك المزوّد. لم يُعثر على مستودع عام للشيفرة المصدرية ولم تفحص PromptQuorum حركة الشبكة؛ وهذا تصريح المطوّر وليس نصيحة أمنية.
+- نعم: لا تحتاج الخطة المجانية إلى حساب ولا إلى بطاقة ائتمان، لكنها تحدّ طول الفيديو بـ 10 دقائق والمهام بـ 3 شهريًا؛ وبحسب الوثائق تُنفَّذ أول مهمة تتجاوز 10 دقائق مهما كان طولها. ولا تُذكر تجربة منفصلة.
+- بحسب صفحة «حول» في الموقع، يُطوَّر Sablate لدى FuumiSoft، التي تصنع أيضًا FileArbor وVidray وPurge Uninstaller. ولا تذكر الصفحات التي قرأتها PromptQuorum أي دولة؛ ويصف المطوّر Furkan Bağcı شركة FuumiSoft بأنها استوديو مستقل صغير في تركيا، ولم تتحقق PromptQuorum من ذلك بشكل مستقل.
+- هل الترجمات النصية دقيقة بما يكفي للنشر دون مراجعة؟
+- لا ينشر المطوّر أرقامًا للدقة، وتصف شروط استخدامه التفريغ الآلي والترجمة الآلية بأنهما غير كاملين بطبيعتهما: راجع النص والتوقيت قبل النشر. وتصف مقالات عن تطبيقات أخرى مبنية على Whisper قيودًا مشابهة: فقد أشارت مجلة ألمانية إلى جمل مكررة عند فترات التوقف وعدم فصل المتحدثين (Macwelt، 2023)، ولاحظت مجل
+- بماذا يختلف Sablate عن أدوات الترجمة النصية عبر الإنترنت؟
+- تستقبل أدوات المتصفح مثل [Kapwing](https://www.kapwing.com/ar/subtitles/add-subtitles) ملفًا يُرفع عبر الإنترنت، وتقيّد الاستخدام المجاني، وبحسب صفحتها تضع علامة مائية على المخرجات المجانية، لكنها تكتشف المتحدثين المتعددين تلقائيًا. أما Sablate فيُبقي العمل على حاسوبك بحسب مطوّره، ولا يميّز المتحدثي
+- يناسب Sablate من يريد تحويل فيديو على حاسوب Windows أو Mac إلى ترجمات مترجمة ومنسّقة ومدمجة يبقى العمل فيها، بحسب المطوّر، على حاسوبه، ويقبل برنامجًا مملوكًا. وله خطة مجانية صالحة للاستخدام وسعر Pro لمرة واحدة وإصدار حديث (الإصدار 1.4.3 في 7 ديسمبر 2026).
+- التحفظات تخص النطاق وإمكانية التحقق: لا نسخة لنظام Linux أو للجوال، ولا تمييز للمتحدثين، ولم يُعثر على مستودع عام للشيفرة المصدرية، ومطوّر (FuumiSoft) لا يذكر دولته إلا المطوّر نفسه، وادعاءات خصوصية لم تتمكن PromptQuorum من فحصها، ومنتج أُطلق في 1 سبتمبر 2026. جرّب الخطة المجانية على مقطع قصير قبل ا
+- [سجل التغييرات](https://sablate.com/changelog) — تاريخ الإصدارات؛ الإصدار 1.4.3 بتاريخ 7 ديسمبر 2026.
+- [سياسة الخصوصية](https://sablate.com/legal/privacy) — التعامل مع البيانات، بتاريخ ديسمبر 2026.
+- [صفحة حول](https://sablate.com/about) — اسم الجهة المطوّرة.
+- [صفحة الأسعار](https://sablate.com/pricing) — الخطط والأسعار، روجعت في 22 ديسمبر 2026.
+- [Kapwing: مولّد ترجمات تلقائي](https://www.kapwing.com/ar/subtitles/add-subtitles) — منافس يعمل في المتصفح، استُخدم للمقارنة مع الأدوات السحابية.
+- [Macwelt: من الصوت إلى نص بتطبيقات Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — دليل من مجلة ألمانية عام 2023 عن تطبيق Whisper آخر.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — اختبار من مجلة يابانية عام 2024 لتطبيق Whisper آخر.
+- Sablate는 Windows와 Mac용 부분 유료(프리미엄 모델) 독점 자막 앱입니다. 동영상을 넣으면 개발사에 따르면 OpenAI의 Whisper 모델로 사용자의 컴퓨터에서 음성을 받아쓰고, 번역 레이어를 추가하며, 타이밍을 편집할 수 있고, 스타일이 적용된 자막을 영상에 번인(burn-in)합니다. 이 리뷰는 개발사의 웹사이트, 변경 내역, 개인정보 처리방침이 밝히는 내용과 페이지들이 서로 어긋나는 부분, 그리고 디렉터리의 다른 자막·전사 도구와의 비교를 정리합니다.
+- **Sablate는 개발사에 따르면 받아쓰기, 번역, 자막 렌더링을 사용자의 컴퓨터에서 처리하며 영상을 업로드하지 않는 Windows·Mac용 독점 자막 앱입니다.** 다만 업데이트, 라이선스 확인, 개발사가 익명이라고 설명하는 사용 통계에는 네트워크를 사용합니다. 무료 플랜은 10분 이하 영상을 지원하고, Pro는 일회성 $29 또는 월 $5.99입니다. 이 리뷰는 개발사의 공개 웹사이트, 변경 내역, 문서, 개인정보 처리방침에 근거하며 직접 사용해 본 테스트는 아닙니다.
+- 개발사에 따르면 그렇습니다. 음성 인식은 Whisper(faster-whisper, Apple Silicon Mac에서는 whisper.cpp), 오프라인 번역은 Argos, 자막 렌더링은 ffmpeg로 모두 Windows PC 또는 Mac에서 실행되며, 오디오와 영상은 개발사로 전송되지 않습니다. OpenAI, ElevenLabs, DeepL, Claude 같은 클라우드 엔진은 선택 사항이며 Pro 전용이고 본인의 API 키가 필요합니다. 다만 앱은 업데이트 확인, 하루 한 번의 Pro 라이선스 확인, Pro 가격 조회, 개발사가
+- 동영상 또는 오디오 파일을 넣으면 시간 정보가 붙은 전사본이 만들어지고, 번역 레이어를 추가한 뒤 타임라인에서 편집하여 .srt, .vtt, .txt, .ass, 오디오 전용 .m4a 또는 번인된 .mp4로 내보낼 수 있습니다.
+- Whisper 품질 등급은 Fast(78 MB)부터 Best(3.09 GB)까지 4종이며, NVIDIA GPU 또는 Apple Silicon Mac의 GPU가 있으면 자동으로 사용하고 없으면 CPU를 사용합니다.
+- 버전 1.2와 1.3에서 편집 도구가 추가되었습니다. Cuts는 무음과 군말을 제거하고, Clean up voice는 팬과 실내 소음을 줄입니다.
+- 라이선스와 개발사: 독점 소프트웨어이며 공개 소스 저장소는 찾지 못했습니다. 웹사이트의 소개 페이지에 따르면 FuumiSoft가 만들었습니다. 페이지에는 국가가 나와 있지 않으며, 개발자에 따르면 튀르키예의 소규모 스튜디오입니다(독립적으로 확인하지 않았습니다).
+- 가격: 10분 이하 영상은 무료이고, Pro는 일회성 $29 또는 월 $5.99이며 일회성 라이선스에는 30일 환불이 있습니다. 2026년 12월 22일에 확인했으며 가격은 미국 달러로 표시됩니다.
+- 유지보수: 버전 1.4.3이 2026년 12월 7일에 출시되었으며, 2026년 9월 1일 공개 이후 11번째 버전입니다. 활발히 업데이트되고 있지만 아직 새로운 제품입니다.
+- [Windows용 다운로드](https://sablate.com/ko/download) — .exe, Windows 10 64비트 이상, 다운로드 페이지 기준 약 235 MB, 디스크 약 0.9 GB. Microsoft Store 페이지도 있습니다
+- [Mac용 다운로드](https://sablate.com/ko/download) — .dmg, macOS 12 이상, Apple Silicon용과 Intel용 빌드가 별도로 제공됨
+- [플랜 보기](https://sablate.com/ko/pricing) — 계정과 신용카드 불필요
+- [변경 내역](https://sablate.com/ko/changelog)
+- [sablate.com](https://sablate.com/ko)
+- [Sablate 개인정보 처리방침](https://sablate.com/ko/legal/privacy)
+- 1.4.3, 2026년 12월 7일 출시(변경 내역)
+- 컴퓨터에서 faster-whisper(Apple Silicon Mac에서는 whisper.cpp), Argos, ffmpeg로 실행, 다운로드, 업데이트, 라이선스 확인, 통계 전송에는 인터넷 사용
+- 예, NVIDIA GPU나 Apple Silicon Mac이 없으면 더 느림
+- 웹사이트의 소개 페이지에 따르면 Sablate는 FuumiSoft가 만들며, 이 회사는 FileArbor, Vidray, Purge Uninstaller도 만듭니다. PromptQuorum이 확인한 페이지에는 국가가 나와 있지 않습니다. 개발자 Furkan Bağcı는 FuumiSoft를 튀르키예의 소규모 독립 스튜디오라고 설명하며, PromptQuorum은 이를 독립적으로 확인하지 않았습니다. 문서에 따르면 YouTube 다운로드, 더빙, 음성 생성, 자동 클립 생성, 화자 구분은 하지 않습니다. 반면 Cuts 기능은 본인의 영상
+- [다운로드 페이지](https://sablate.com/ko/download)에서 Windows용 .exe 또는 Mac용 .dmg를 내려받습니다. 무료 플랜에는 계정이 필요하지 않습니다.
+- **로컬 받아쓰기.** Whisper를 4개 등급으로 제공하며(요금 페이지에 따르면 faster-whisper, Apple Silicon Mac에서는 whisper.cpp), Windows에서는 NVIDIA GPU 가속, Apple Silicon Mac에서는 Metal 가속을 자동으로 사용하고 없으면 CPU로 전환합니다.
+- **Cuts(버전 1.2).** 무음, 음악, 배경 소음, "um"·"uh" 같은 군말을 감지하며, 구간별로 남길지 뺄지 고를 수 있습니다. 영상, 소리, 자막이 함께 잘립니다.
+- **Clean up voice(버전 1.3).** 팬, 에어컨, 교통, 실내 소음을 컴퓨터에서 줄여 주며, 10초 전후 비교 미리듣기와 오디오 전용 .m4a 내보내기를 지원합니다.
+- **인터페이스 언어.** 영어와 튀르키예어에 더해, 변경 내역에 따르면 버전 1.4.0부터 중국어 간체를 지원합니다.
+- **앱은 faster-whisper를 통해 Whisper를 실행하며 등급은 4종입니다.** 문서에는 Fast(tiny, 78 MB), Balanced(small, 486 MB), Accurate(large-v3-turbo, 1.62 GB), Best(large-v3, 3.09 GB)가 나오며, 다운로드 페이지는 75 MB에서 2.9 GB까지의 범위로 안내합니다. 개발자에 따르면 둘 다 같은 파일을 가리키며, 문서는 10진 단위로, 다운로드 페이지는 2진 단위로 표기한 것입니다. 무료에는 Fast와 Balanced가 포함되고, Pro
+- NVIDIA GPU가 있으면 Windows에서 자동으로 사용하며 CUDA 런타임은 처음 사용할 때 내려받습니다. 다운로드 페이지는 Apple Silicon Mac에서는 Metal GPU 가속, Intel Mac에서는 CPU를 안내합니다. 버전 1.1.0 변경 내역에 따르면 Apple Silicon Mac의 받아쓰기는 개발사 자체의 M4 테스트에서 3배에서 4배 빨라졌습니다. 지원되는 GPU가 없으면 앱은 CPU에서 실행됩니다. 사이트에는 RAM이나 GPU 최소 사양이 나와 있지 않으며, 다운로드 페이지에 따르면 Windows 앱은 
+- **개인정보 처리방침에 따르면 데스크톱 애플리케이션은 미디어를 로컬에서 처리하며, 오디오와 영상 파일은 개발사로 전송되지 않습니다.** 방침의 날짜는 2026년 12월입니다. 본인의 키로 클라우드 제공업체를 켜면 오디오나 텍스트가 내 컴퓨터에서 그 제공업체로 직접 전송되어 해당 업체의 약관을 따르며, 앱은 그 시점에 이를 안내합니다.
+- 다른 부분에서는 여전히 네트워크가 사용됩니다. 문서에는 다섯 종류의 외부 통신이 나와 있습니다. 몇 시간마다 하는 업데이트 확인, Pro에서 하루 한 번 정도 하는 라이선스 확인, 구매 화면을 열 때 하는 Pro 현재 가격 조회, 익명 사용 통계, 선택형 기능 제안 양식입니다. 통계는 EU에 있는 PostHog로 전송되며, 방침에 따르면 기기에 저장된 무작위 식별자, 앱 버전, 시스템과 프로세서 종류, 설치 방식, 앱과 시스템 언어, 플랜, GPU 유무, 모델·음성 언어·오류 종류 같은 작업 이벤트를 포함합니다. 방침은 오디오, 영
+- 부분 유료(프리미엄 모델)의 독점 제품입니다. 무료 플랜은 10분 이하 영상과 월 3건의 작업까지이며 내보낸 결과물에 크레딧 문구나 모서리 표시가 들어갑니다. 문서에 따르면 10분을 넘는 첫 작업은 길이와 상관없이 실행됩니다. Pro는 일회성 $29 또는 월 $5.99이며 한 번에 한 기기에서만 활성화되고, 사이트에 따르면 Pro 업데이트는 무료입니다. 가격은 2026년 12월 22일에 확인했으며, 사이트의 모든 현지어 페이지에서 미국 달러로만 표시되고 원화 가격은 없습니다. VAT는 언급하지 않습니다. 일회성 라이선스에는 30일 
+- 조언이 아닙니다. 이 섹션은 개인정보, 라이선스, 가격에 대해 개발사 페이지가 밝히는 내용(2026년 12월 22일 확인)을 요약한 것입니다. 보안, 데이터 보호, 법률, 구매에 관한 조언이 아니며 PromptQuorum은 이 주장들을 검증하지 않았습니다. 개발사의 최신 개인정보 처리방침과 이용 약관을 확인하시고, 소속 조직이나 국가의 규정이 적용되면 전문가와 상담하십시오.
+- FuumiSoft에서 Sablate를 개발하는 Furkan Bağcı는 이 리뷰를 읽고 Sablate 페이지와 대조해 보았으며 기술적으로 틀린 점을 찾지 못했다고 썼습니다. 그는 앱을 만드는 곳(위에 반영됨)을 알려 주었고, 문서 페이지와 다운로드 페이지의 모델 크기는 같은 파일을 각각 10진 단위와 2진 단위로 표기한 것이라고 설명했습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다. PromptQuorum은 이 앱을 실행해 보지 않았습니다. 그가 읽은 것은 2026년 11월 6일에 게시된 
+- 공개 소스 저장소는 찾지 못해 이 주장은 검증할 수 없고, 업데이트, 라이선스, 통계 전송에는 여전히 네트워크가 사용됩니다.
+- Argos 언어 팩은 언어쌍마다 따로이고 언어쌍 수는 명시되지 않으며, 정확도 수치도 공개되어 있지 않습니다. 이용 약관은 자동 결과가 본질적으로 완벽하지 않다고 밝힙니다.
+- 2026년 9월 1일부터 12월 7일 사이에 11번 릴리스되었습니다.
+- 출시된 지 얼마 안 된 제품이며 독립적인 직접 사용 리뷰는 찾지 못했습니다. 변경 내역에는 잦은 수정이 나옵니다.
+- Whisper, 번역, 스타일 번인을 한 앱에서 처리, 독점
+- 일회성 ₩39,000(한국 App Store, 2026년 12월 22일 확인), 독점
+- **화자 구분이나 실시간 자막이 필요한 사람.** 개발사는 화자 구분을 미지원으로 표기하고 파일 기반 작업 흐름을 설명하며, 확인한 페이지에는 실시간 자막 언급이 없습니다. 이용 약관은 자동 결과가 본질적으로 완벽하지 않다고 밝힙니다.
+- **감사 가능한 소프트웨어가 필요한 사람.** 공개 소스 저장소를 찾지 못해 개인정보 보호 주장을 직접 확인할 수 없습니다.
+- 개발사는 음성 모델과 Argos 언어 팩을 내려받고 나면 그렇다고 밝힙니다. Pro 라이선스는 활성화할 때 한 번만 연결이 필요하며, 이후 온라인일 때 하루 한 번 정도 라이선스를 확인하고 문서에 따르면 연결이 없어도 앱은 계속 작동합니다. 업데이트와 사용 통계에도 연결이 필요합니다. PromptQuorum은 오프라인에서 테스트하지 않았습니다.
+- 개인정보 처리방침에 따르면 본인의 키로 클라우드 엔진을 켜는 경우를 제외하고 오디오와 영상 파일은 개발사로 전송되지 않으며, 켜면 오디오나 텍스트가 해당 제공업체로 전송됩니다. 공개 소스 저장소는 찾지 못했고 PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다. 이는 개발사의 설명이며 보안 조언이 아닙니다.
+- 네, 무료 플랜은 계정이나 신용카드가 필요 없지만 영상 길이는 10분, 작업은 월 3건으로 제한됩니다. 문서에 따르면 10분을 넘는 첫 작업은 길이와 상관없이 실행됩니다. 별도의 체험판은 언급되어 있지 않습니다.
+- 웹사이트의 소개 페이지에 따르면 Sablate는 FuumiSoft가 만들며, 이 회사는 FileArbor, Vidray, Purge Uninstaller도 만듭니다. PromptQuorum이 확인한 페이지에는 국가가 나와 있지 않으며, 개발자 Furkan Bağcı는 FuumiSoft를 튀르키예의 소규모 독립 스튜디오라고 설명합니다. PromptQuorum은 이를 독립적으로 확인하지 않았습니다.
+- 자막을 확인 없이 게시해도 될 만큼 정확한가요?
+- 개발사는 정확도 수치를 공개하지 않으며, 이용 약관도 자동 받아쓰기와 기계 번역이 본질적으로 완벽하지 않다고 밝히므로 게시 전에 텍스트와 타이밍을 확인하십시오. 한국어 자막은 길이도 확인해야 합니다. Whisper Notes의 일본어 가이드는 일본어·중국어·한국어 자막을 한 줄 약 21자 이내, 최대 2줄, 한 자막 최대 7초로 나누는 것을 일반적인 기준으로 제시합니다. Sablate 문서는 한 줄을 최대 42자로 나눌 수 있다고 하지만 한글을 어떻게 세는지는 밝히지 않으므로, 한국어에서는 줄 길이를 직접 확인해야 합니다. 또한 S
+- Sablate는 클라우드 자막 도구와 어떻게 다른가요?
+- [Kapwing](https://www.kapwing.com/ko/subtitles/add-subtitles)처럼 브라우저에서 쓰는 도구는 온라인으로 업로드한 파일을 받고, 무료 사용을 제한하며, 해당 페이지에 따르면 무료 내보내기에 워터마크가 붙지만 여러 화자를 자동으로 감지합니다. Sablate는 개발사에 따르면 작업을 사용자의 컴퓨터에 두며 화자 구분은 없습니다. 녹화물을 어디로 보내도 되는지, 화자 구분이 필요한지에 따라 고르십시오.
+- Windows PC나 Mac의 영상을 번역되고 스타일이 적용된 번인 자막으로 만들고 싶고, 개발사에 따르면 작업이 사용자의 컴퓨터 안에서 이루어지며, 독점 소프트웨어를 받아들일 수 있다면 Sablate가 잘 맞습니다. 쓸 만한 무료 플랜, 일회성 Pro 가격, 최근 릴리스(2026년 12월 7일의 버전 1.4.3)가 있습니다.
+- 주의할 점은 범위와 검증 가능성입니다. Linux나 모바일 버전이 없고, 화자 구분이 없으며, 공개 소스 저장소를 찾지 못했고, 개발사(FuumiSoft)의 국가는 개발자만 밝히고 있으며, PromptQuorum이 확인하지 못한 개인정보 보호 주장이 있고, 2026년 9월 1일에 출시된 제품입니다. 구매 전에 짧은 영상 하나로 무료 플랜을 써 보시고, 게시 전에 모든 자막을 확인하십시오.
+- [Sablate 공식 사이트](https://sablate.com/ko) — 기능과 가격.
+- [다운로드 페이지](https://sablate.com/ko/download) — 플랫폼과 시스템 요구 사항.
+- [문서](https://sablate.com/ko/docs) — 모델, 형식, 네트워크 호출, FAQ.
+- [변경 내역](https://sablate.com/ko/changelog) — 버전 기록, 버전 1.4.3의 날짜는 2026년 12월 7일.
+- [개인정보 처리방침](https://sablate.com/ko/legal/privacy) — 데이터 처리, 날짜는 2026년 12월.
+- [이용 약관](https://sablate.com/ko/legal/terms) — 라이선스, 환불, 기기 관련 약관.
+- [소개 페이지](https://sablate.com/about) — 개발사 이름.
+- [요금 페이지](https://sablate.com/pricing) — 플랜과 가격, 2026년 12월 22일 확인.
+- [Kapwing: 자동 자막 생성기](https://www.kapwing.com/ko/subtitles/add-subtitles) — 클라우드 비교에 사용한 브라우저 기반 경쟁 도구.
+- [Whisper Notes: 동영상에서 SRT로(오프라인)](https://whispernotes.app/ja/video-to-srt-offline) — 일본어·중국어·한국어 자막의 줄 길이 기준(일본어 페이지).
+- [Macwelt: Whisper 앱으로 오디오를 텍스트로](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023년 독일 잡지가 다른 Whisper 앱을 다룬 가이드.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024년 일본 잡지가 다른 Whisper 앱을 시험한 글.
+
+## 2026-12-22 (vs origin/main)
+- Sablate is a freemium, proprietary subtitle app for Windows and Mac: you drop in a video and, per its maker, it transcribes the speech with OpenAI's Whisper model on your own computer, adds translation layers, lets you edit the timing, and burns styled captions into the video. This review covers wha
+- **Sablate is a proprietary subtitle app for Windows and Mac that, per its maker, transcribes, translates and renders captions on your own computer without uploading your video.** It still uses the network for updates, license checks and usage statistics that the maker describes as anonymous. A free 
+- According to its maker, yes: transcription runs with Whisper (faster-whisper, and whisper.cpp on Apple Silicon Macs), offline translation with Argos and caption rendering with ffmpeg, all on your Windows PC or Mac, and audio and video are not uploaded to the maker. Cloud engines such as OpenAI, Elev
+- Drop in a video or audio file, get a timed transcript, add translation layers, edit in a timeline, then export .srt, .vtt, .txt, .ass, .m4a audio or a burned-in .mp4.
+- Four Whisper quality tiers from Fast (78 MB) to Best (3.09 GB); an NVIDIA GPU or an Apple Silicon Mac's graphics chip is used automatically, otherwise the CPU.
+- Editing tools added in versions 1.2 and 1.3: Cuts removes silences and filler sounds, and Clean up voice turns down fan and room noise.
+- License and maker: proprietary, with no public source repository found; made by FuumiSoft, per the website's About page. The pages name no country; per the developer it is a small studio in Turkey (not independently verified).
+- Price: free for videos up to 10 minutes, Pro for $29 once or $5.99 a month, with a 30-day refund on the one-time license; checked on 22 December 2026, listed in US dollars.
+- Maintenance: version 1.4.3 was released on 7 December 2026, the 11th release since the launch on 1 September 2026, so the project is actively updated but young.
+- [Download for Windows](https://sablate.com/download) — .exe, Windows 10 64-bit or newer, about 235 MB and about 0.9 GB of disk per the download page; a Microsoft Store listing is also offered
+- No public source repository found
+- 1.4.3, released 7 December 2026 (changelog)
+- Proprietary; no public source repository found
+- On your computer with faster-whisper (whisper.cpp on Apple Silicon Macs), Argos and ffmpeg; internet for downloads, updates, license checks and statistics
+- Yes, slower without an NVIDIA GPU or an Apple Silicon Mac
+- Per the website's About page, Sablate is made by FuumiSoft, which also lists FileArbor, Vidray and Purge Uninstaller; the pages PromptQuorum read name no country. The developer, Furkan Bağcı, describes FuumiSoft as a small independent software studio in Turkey, which PromptQuorum has not verified in
+- **Local transcription.** Whisper in four tiers (faster-whisper, plus whisper.cpp on Apple Silicon Macs per the pricing page), with automatic NVIDIA GPU acceleration on Windows, Metal acceleration on Apple Silicon Macs and a CPU fallback.
+- **Cuts (version 1.2).** Finds silences, music, background noise and filler sounds such as "um"; you keep or drop each part, and picture, sound and subtitles are cut together.
+- **Clean up voice (version 1.3).** Turns down fan, air-conditioning, traffic and room noise on your computer, with a 10-second before-and-after preview and audio-only .m4a export.
+- **Interface languages.** English and Turkish, plus Simplified Chinese since version 1.4.0, per the changelog.
+- **The app runs Whisper through faster-whisper, with four tiers.** The documentation names Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) and Best (large-v3, 3.09 GB); the download page gives a range of 75 MB to 2.9 GB. Per the developer, both describe the same files
+- An NVIDIA GPU is used automatically on Windows, and its CUDA runtime downloads on first use. The download page lists Metal GPU acceleration on Apple Silicon Macs and the CPU on Intel Macs, and the changelog for version 1.1.0 says transcription on Apple Silicon Macs became 3 to 4 times faster in the 
+- **The privacy policy says the desktop application processes your media locally and that your audio and video files are not uploaded to the maker.** The policy is dated December 2026. If you switch on a cloud provider with your own key, the audio or text goes straight from your machine to that provid
+- The network is still used elsewhere. The documentation lists five kinds of outbound call: an update check every few hours, a license check about once a day on Pro, a lookup of the current Pro price when the buying screen opens, anonymous usage statistics and an optional feature-suggestion form. The 
+- It is a freemium, proprietary product. Free covers videos up to 10 minutes and 3 jobs a month with a credit line or corner mark on exports; the documentation adds that the first job past the 10-minute limit runs at any length. Pro costs $29 once or $5.99 a month and is active on one device at a time
+- Not advice: this section summarizes what the maker's pages say about privacy, license and price, read on 22 December 2026. It is not security, privacy-compliance, legal or purchase advice, and PromptQuorum has not verified the claims. Check the maker's current privacy policy and terms, and ask a qua
+- Furkan Bağcı, the developer of Sablate at FuumiSoft, read this review and wrote that he checked it against the Sablate pages and found nothing technically wrong. He added who makes the app (now stated above) and explained that the model sizes on the documentation page and the download page describe 
+- No public source repository was found, so the claim cannot be checked; update, license and statistics calls still use the network.
+- Argos language packs are per pair and no pair count is stated; no accuracy figures are published, and the terms call automatic output inherently imperfect.
+- Eleven releases between 1 September and 7 December 2026.
+- A young product with no independent hands-on reviews found; the changelog shows frequent fixes.
+- Whisper, translation and styled burn-in in one app; proprietary
+- $24 once (US price, checked 22 December 2026), proprietary
+- **Anyone who needs speaker labels, live captions or human-checked transcripts.** The maker lists speaker labels as not supported and describes a file-based workflow; the pages PromptQuorum read do not mention live captioning, and the terms call automatic output inherently imperfect.
+- **Anyone who needs auditable software.** No public source repository was found, so the privacy claims cannot be inspected.
+- The maker says yes, once the speech model and any Argos language packs are downloaded. A Pro license needs one connection to activate; after that the app checks the license about once a day when online and, per the docs, keeps working when it cannot. Updates and usage statistics also need a connecti
+- The privacy policy says your audio and video are not uploaded to the maker, except when you enable a cloud engine with your own key, in which case audio or text goes to that provider. No public source repository was found and PromptQuorum did not inspect network traffic; this is the maker's statemen
+- Yes: the free plan has no account or credit card, but it limits video length to 10 minutes and jobs to 3 a month; per the documentation, the first job past the 10-minute limit runs at any length. No separate trial is mentioned.
+- The website's About page says Sablate is made by FuumiSoft, which also makes FileArbor, Vidray and Purge Uninstaller. The pages PromptQuorum read name no country; the developer, Furkan Bağcı, describes FuumiSoft as a small independent studio in Turkey, which PromptQuorum has not verified independent
+- Are the subtitles accurate enough to publish without checking?
+- The maker publishes no accuracy figures, and its terms call automatic transcription and machine translation inherently imperfect, so read the text and the timing before you publish. Reviews of other Whisper-based apps describe similar limits: a German magazine reported sentences repeated at pauses a
+- How does Sablate differ from cloud subtitle tools?
+- Browser-based tools such as [Kapwing](https://www.kapwing.com/subtitles/add-subtitles) take an uploaded file, limit free usage and, per their page, add a watermark to free exports, but they detect several speakers automatically. Sablate keeps the work on your computer, per its maker, and has no spea
+- Sablate is a good fit if you want to turn video on a Windows PC or Mac into translated, styled, burned-in captions where, per the maker, the work stays on your own computer, and you accept proprietary software. It has a usable free tier, a one-time Pro price and a recent release (version 1.4.3, 7 De
+- The caveats are scope and verifiability: no Linux or mobile version, no speaker labels, no public source repository, a maker (FuumiSoft) whose country only the developer names, privacy claims that PromptQuorum could not check and a product that launched on 1 September 2026. Try the free plan on a sh
+- [Changelog](https://sablate.com/changelog) — version history; version 1.4.3 dated 7 December 2026.
+- [Privacy policy](https://sablate.com/legal/privacy) — data handling, dated December 2026.
+- [About page](https://sablate.com/about) — maker name.
+- [Pricing page](https://sablate.com/pricing) — plans and prices, checked 22 December 2026.
+- [Kapwing: auto subtitle generator](https://www.kapwing.com/subtitles/add-subtitles) — a browser-based competitor, used for the cloud comparison.
+- [Macwelt: audio to text with Whisper apps](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023 German magazine guide to a different Whisper app.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024 Japanese magazine test of a different Whisper app.
+- Sablate ist eine proprietäre Freemium-App für Windows und Mac: Sie ziehen ein Video hinein, die App transkribiert laut Hersteller die Sprache mit OpenAIs Whisper-Modell auf Ihrem eigenen Computer, ergänzt Übersetzungsebenen, lässt Sie das Timing bearbeiten und brennt gestaltete Untertitel ins Video 
+- **Sablate ist eine proprietäre Untertitel-App für Windows und Mac, die laut Hersteller auf Ihrem eigenen Computer transkribiert, übersetzt und Untertitel rendert ohne Ihr Video hochzuladen.** Das Netzwerk nutzt es dennoch für Updates, Lizenzprüfungen und eine Nutzungsstatistik, die der Hersteller al
+- Laut Hersteller ja: Die Transkription läuft mit Whisper (faster-whisper, auf Macs mit Apple Silicon whisper.cpp), die Offline-Übersetzung mit Argos und das Rendern der Untertitel mit ffmpeg, alles auf Ihrem Windows-PC oder Mac, und Audio und Video werden nicht an den Hersteller hochgeladen. Cloud-Di
+- Video- oder Audiodatei hineinziehen, ein zeitgestempeltes Transkript erhalten, Übersetzungsebenen ergänzen, in einer Zeitleiste bearbeiten und dann .srt, .vtt, .txt, .ass, .m4a-Audio oder ein eingebranntes .mp4 exportieren.
+- Vier Whisper-Qualitätsstufen von Fast (78 MB) bis Best (3,09 GB); eine NVIDIA-GPU oder die Grafikeinheit eines Macs mit Apple Silicon wird automatisch genutzt, sonst die CPU.
+- Bearbeitungswerkzeuge der Versionen 1.2 und 1.3: Cuts entfernt Stille und Füllgeräusche, und Clean up voice dämpft Lüfter- und Raumgeräusche.
+- Lizenz und Hersteller: proprietär, ohne öffentliches Quellcode-Repository; laut About-Seite der Website von FuumiSoft. Die Seiten nennen kein Land; laut Entwickler ist es ein kleines Studio in der Türkei (nicht unabhängig geprüft).
+- Preis: kostenlos für Videos bis 10 Minuten, Pro für $29 einmalig oder $5.99 im Monat, mit 30 Tagen Erstattungsmöglichkeit auf die Einmal-Lizenz laut Hersteller; geprüft am 22. Dezember 2026, Preise in US-Dollar.
+- Pflege: Version 1.4.3 erschien am 7. Dezember 2026 und ist das 11. Release seit dem Start am 1. September 2026, das Projekt wird also aktiv aktualisiert, ist aber jung.
+- [Download für Windows](https://sablate.com/de/download) — .exe, Windows 10 64-Bit oder neuer, etwa 235 MB und etwa 0,9 GB Speicherplatz laut Download-Seite; zusätzlich gibt es einen Eintrag im Microsoft Store
+- [Download für Mac](https://sablate.com/de/download) — .dmg, macOS 12 oder neuer, getrennte Builds für Apple Silicon und Intel
+- [Tarife ansehen](https://sablate.com/de/pricing) — kein Konto und keine Kreditkarte
+- [Änderungsprotokoll](https://sablate.com/de/changelog)
+- [sablate.com](https://sablate.com/de)
+- [Datenschutzerklärung von Sablate](https://sablate.com/de/legal/privacy)
+- Kein öffentliches Quellcode-Repository gefunden
+- 1.4.3, veröffentlicht am 7. Dezember 2026 (Änderungsprotokoll)
+- Proprietär; kein öffentliches Quellcode-Repository gefunden
+- Auf Ihrem Computer mit faster-whisper (auf Macs mit Apple Silicon whisper.cpp), Argos und ffmpeg; Internet für Downloads, Updates, Lizenzprüfungen und Statistik
+- Ja, ohne NVIDIA-GPU oder Apple-Silicon-Mac langsamer
+- Laut der About-Seite der Website stammt Sablate von FuumiSoft, das auch FileArbor, Vidray und Purge Uninstaller anbietet; die von PromptQuorum gelesenen Seiten nennen kein Land. Der Entwickler Furkan Bağcı beschreibt FuumiSoft als kleines unabhängiges Softwarestudio in der Türkei, was PromptQuorum n
+- Laden Sie auf der [Download-Seite](https://sablate.com/de/download) die Windows-.exe oder die Mac-.dmg herunter; der kostenlose Tarif braucht kein Konto.
+- **Lokale Transkription.** Whisper in vier Stufen (faster-whisper, auf Macs mit Apple Silicon laut Preisseite zusätzlich whisper.cpp), unter Windows mit automatischer NVIDIA-GPU-Beschleunigung, auf Macs mit Apple Silicon mit Metal-Beschleunigung und CPU-Ausweichlösung.
+- **Cuts (Version 1.2).** Findet Stille, Musik, Hintergrundgeräusche und Füllgeräusche wie „um“ und „uh“; Sie behalten oder verwerfen jeden Abschnitt, und Bild, Ton und Untertitel werden gemeinsam geschnitten.
+- **Clean up voice (Version 1.3).** Dämpft Lüfter-, Klimaanlagen-, Verkehrs- und Raumgeräusche auf Ihrem Computer, mit einer 10-Sekunden-Vorschau vorher und nachher und einem Export nur des Tons als .m4a.
+- **Oberflächensprachen.** Englisch und Türkisch, seit Version 1.4.0 laut Änderungsprotokoll auch vereinfachtes Chinesisch.
+- **Die App führt Whisper über faster-whisper aus, mit vier Stufen.** Die Dokumentation nennt Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1,62 GB) und Best (large-v3, 3,09 GB); die Download-Seite nennt eine Spanne von 75 MB bis 2,9 GB. Laut Entwickler beschreiben beide dies
+- Eine NVIDIA-GPU wird unter Windows automatisch genutzt, und ihre CUDA-Laufzeit wird beim ersten Einsatz heruntergeladen. Die Download-Seite nennt Metal-GPU-Beschleunigung auf Macs mit Apple Silicon und die CPU auf Intel-Macs, und laut Änderungsprotokoll zu Version 1.1.0 wurde die Transkription auf A
+- **Die Datenschutzerklärung sagt, die Desktop-Anwendung verarbeite Ihre Medien lokal, und Ihre Audio- und Videodateien würden nicht an den Hersteller hochgeladen.** Die Erklärung ist auf Dezember 2026 datiert. Wenn Sie einen Cloud-Anbieter mit Ihrem eigenen Schlüssel aktivieren, gehen Audio oder Text
+- Das Netzwerk wird dennoch an anderer Stelle genutzt. Die Dokumentation nennt fünf Arten ausgehender Aufrufe: eine Update-Prüfung alle paar Stunden, eine Lizenzprüfung etwa einmal täglich in Pro, eine Abfrage des aktuellen Pro-Preises beim Öffnen des Kaufbildschirms, anonyme Nutzungsstatistik und ein
+- Es ist ein proprietäres Freemium-Produkt. Kostenlos deckt Videos bis 10 Minuten und 3 Aufträge im Monat ab, mit einem Credit-Hinweis oder einer Eckenmarkierung auf den Exporten; laut Dokumentation läuft der erste Auftrag über 10 Minuten hinaus in beliebiger Länge. Pro kostet $29 einmalig oder $5.99 
+- Kein Rat: Dieser Abschnitt fasst zusammen, was die Seiten des Herstellers zu Datenschutz, Lizenz und Preis sagen (gelesen am 22. Dezember 2026). Er ist keine Sicherheits-, Datenschutz-, Rechts- oder Kaufberatung, und PromptQuorum hat die Angaben nicht geprüft. Lesen Sie die aktuelle Datenschutzerklä
+- Furkan Bağcı, Entwickler von Sablate bei FuumiSoft, hat diese Rezension gelesen und geschrieben, er habe sie mit den Sablate-Seiten abgeglichen und nichts technisch Falsches gefunden. Er ergänzte, wer hinter der App steht (jetzt oben genannt), und erklärte, dass die Modellgrößen auf der Dokumentatio
+- Es wurde kein öffentliches Quellcode-Repository gefunden, die Aussage lässt sich also nicht prüfen; Update-, Lizenz- und Statistik-Aufrufe nutzen weiterhin das Netzwerk.
+- Argos-Sprachpakete gibt es pro Paar, und die Zahl der Paare wird nicht genannt; Genauigkeitswerte werden nicht veröffentlicht, und die Nutzungsbedingungen nennen automatische Ergebnisse grundsätzlich fehlerbehaftet.
+- Elf Releases zwischen dem 1. September und dem 7. Dezember 2026.
+- Ein junges Produkt, zu dem keine unabhängigen Praxisberichte gefunden wurden; das Änderungsprotokoll zeigt häufige Korrekturen.
+- Whisper, Übersetzung und gestaltetes Einbrennen in einer App; proprietär
+- 29 € einmalig (App Store DE, 22.12.2026), proprietär
+- **Alle, die Sprecherzuordnung, Live-Untertitel oder von Menschen geprüfte Transkripte brauchen.** Der Hersteller führt Sprecherzuordnung als nicht unterstützt auf und beschreibt einen dateibasierten Ablauf; Live-Untertitel werden auf den gelesenen Seiten nicht erwähnt, und die Nutzungsbedingungen ne
+- **Alle, die prüfbare Software brauchen.** Es wurde kein öffentliches Quellcode-Repository gefunden, daher lassen sich die Datenschutzaussagen nicht einsehen.
+- Der Hersteller sagt ja, sobald das Sprachmodell und alle Argos-Sprachpakete heruntergeladen sind. Eine Pro-Lizenz braucht einmal eine Verbindung zur Aktivierung; danach prüft die App die Lizenz etwa einmal täglich, wenn sie online ist, und arbeitet laut Dokumentation auch ohne Verbindung weiter. Upd
+- Laut Datenschutzerklärung werden Ihre Audio- und Videodateien nicht an den Hersteller hochgeladen, außer wenn Sie einen Cloud-Dienst mit Ihrem eigenen Schlüssel aktivieren; dann gehen Audio oder Text an diesen Anbieter. Ein öffentliches Quellcode-Repository wurde nicht gefunden, und PromptQuorum hat
+- Ja: Der kostenlose Tarif braucht kein Konto und keine Kreditkarte, begrenzt aber die Videolänge auf 10 Minuten und die Aufträge auf 3 im Monat; laut Dokumentation läuft der erste Auftrag über 10 Minuten hinaus in beliebiger Länge. Eine eigene Testphase wird nicht erwähnt.
+- Laut About-Seite der Website wird Sablate von FuumiSoft hergestellt, das auch FileArbor, Vidray und Purge Uninstaller entwickelt. Die von PromptQuorum gelesenen Seiten nennen kein Land; der Entwickler Furkan Bağcı beschreibt FuumiSoft als kleines unabhängiges Studio in der Türkei, was PromptQuorum n
+- Sind die Untertitel genau genug, um sie ungeprüft zu veröffentlichen?
+- Der Hersteller veröffentlicht keine Genauigkeitswerte, und seine Nutzungsbedingungen nennen automatische Transkription und maschinelle Übersetzung grundsätzlich fehlerbehaftet; prüfen Sie Text und Timing daher vor der Veröffentlichung. Berichte über andere Whisper-basierte Apps beschreiben ähnliche 
+- Wie unterscheidet sich Sablate von Cloud-Untertitel-Diensten?
+- Browserbasierte Dienste wie [Kapwing](https://www.kapwing.com/de/subtitles/add-subtitles) nehmen eine hochgeladene Datei entgegen, begrenzen die kostenlose Nutzung und setzen laut ihrer Seite ein Wasserzeichen auf kostenlose Exporte, erkennen aber mehrere Sprecher automatisch. Sablate hält die Arbei
+- Sablate passt, wenn Sie Videos auf einem Windows-PC oder Mac in übersetzte, gestaltete, eingebrannte Untertitel verwandeln möchten, wobei die Arbeit laut Hersteller auf Ihrem eigenen Computer bleibt, und wenn Sie proprietäre Software akzeptieren. Es gibt einen nutzbaren kostenlosen Tarif, einen einm
+- Die Einschränkungen betreffen Umfang und Überprüfbarkeit: keine Version für Linux oder Mobilgeräte, keine Sprecherzuordnung, kein öffentliches Quellcode-Repository, ein Hersteller (FuumiSoft), dessen Land nur der Entwickler nennt, Datenschutzaussagen, die PromptQuorum nicht prüfen konnte, und ein Pr
+- [Website von Sablate](https://sablate.com/de) — Funktionen und Preise.
+- [Download-Seite](https://sablate.com/de/download) — Plattformen und Systemanforderungen.
+- [Dokumentation](https://sablate.com/de/docs) — Modelle, Formate, Netzwerkaufrufe und FAQ.
+- [Änderungsprotokoll](https://sablate.com/de/changelog) — Versionsverlauf; Version 1.4.3 vom 7. Dezember 2026.
+- [Datenschutzerklärung](https://sablate.com/de/legal/privacy) — Umgang mit Daten, datiert auf Dezember 2026.
+- [Nutzungsbedingungen](https://sablate.com/de/legal/terms) — Lizenz, Rückgabe und Gerätebedingungen.
+- [Über-uns-Seite](https://sablate.com/about) — Herstellername.
+- [Preisseite](https://sablate.com/pricing) — Tarife und Preise, geprüft am 22. Dezember 2026.
+- [Kapwing: automatischer Untertitelgenerator](https://www.kapwing.com/de/subtitles/add-subtitles) — ein browserbasierter Wettbewerber, für den Cloud-Vergleich genutzt.
+- [Macwelt: Audio zu Text mit Whisper-Apps](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — deutscher Magazin-Ratgeber von 2023 zu einer anderen Whisper-App.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — japanischer Magazin-Test von 2024 zu einer anderen Whisper-App.
+- Selon son éditeur, oui : la transcription s'exécute avec Whisper (faster-whisper, et whisper.cpp sur les Mac Apple Silicon), la traduction hors ligne avec Argos et le rendu des sous-titres avec ffmpeg, le tout sur votre PC Windows ou votre Mac, et l'audio et la vidéo ne sont pas envoyés à l’éditeur.
+- Déposez un fichier vidéo ou audio, obtenez une transcription minutée, ajoutez des couches de traduction, modifiez-la sur une timeline, puis exportez en .srt, .vtt, .txt, .ass, en audio .m4a ou en .mp4 avec sous-titres incrustés.
+- Quatre niveaux de qualité Whisper, de Fast (78 Mo) à Best (3,09 Go) ; un GPU NVIDIA ou la puce graphique d'un Mac Apple Silicon est utilisé automatiquement, sinon le processeur.
+- Outils d'édition ajoutés dans les versions 1.2 et 1.3 : Cuts supprime les silences et les bruits de remplissage, et Clean up voice atténue le bruit de ventilateur et de pièce.
+- Licence et éditeur : propriétaire, sans dépôt de code source public trouvé ; édité par FuumiSoft, selon la page À propos du site. Les pages n'indiquent aucun pays ; selon le développeur, c'est un petit studio en Turquie (non vérifié de façon indépendante).
+- Prix : gratuit pour les vidéos jusqu'à 10 minutes, Pro à $29 une fois ou $5.99 par mois, avec un remboursement sous 30 jours sur la licence unique ; vérifié le 22 décembre 2026, prix en dollars américains.
+- Maintenance : la version 1.4.3 est sortie le 7 décembre 2026, la 11e depuis le lancement du 1er septembre 2026 ; le projet est donc mis à jour activement, mais il est jeune.
+- [Télécharger pour Windows](https://sablate.com/fr/download) — .exe, Windows 10 64 bits ou ultérieur, environ 235 Mo et environ 0,9 Go de disque selon la page de téléchargement ; une fiche Microsoft Store est aussi proposée
+- [Télécharger pour Mac](https://sablate.com/fr/download) — .dmg, macOS 12 ou ultérieur, versions distinctes pour Apple Silicon et Intel
+- [Voir les formules](https://sablate.com/fr/pricing) — sans compte et sans carte bancaire
+- [Journal des modifications](https://sablate.com/fr/changelog)
+- [sablate.com](https://sablate.com/fr)
+- [Politique de confidentialité de Sablate](https://sablate.com/fr/legal/privacy)
+- Aucun dépôt de code source public trouvé
+- 1.4.3, publiée le 7 décembre 2026 (journal des modifications)
+- Propriétaire ; aucun dépôt de code source public trouvé
+- Sur votre ordinateur avec faster-whisper (whisper.cpp sur les Mac Apple Silicon), Argos et ffmpeg ; Internet pour les téléchargements, les mises à jour, les vérifications de licence et les statistiques
+- Oui, plus lent sans GPU NVIDIA ni Mac Apple Silicon
+- Selon la page À propos du site, Sablate est édité par FuumiSoft, qui propose aussi FileArbor, Vidray et Purge Uninstaller ; les pages lues par PromptQuorum n'indiquent aucun pays. Le développeur, Furkan Bağcı, décrit FuumiSoft comme un petit studio de logiciels indépendant en Turquie, ce que PromptQ
+- Téléchargez le .exe pour Windows ou le .dmg pour Mac depuis la [page de téléchargement](https://sablate.com/fr/download) ; l'offre gratuite ne demande aucun compte.
+- **Transcription locale.** Whisper en quatre niveaux (faster-whisper, et whisper.cpp sur les Mac Apple Silicon selon la page des tarifs), avec accélération automatique par GPU NVIDIA sous Windows, accélération Metal sur les Mac Apple Silicon et repli sur le processeur.
+- **Cuts (version 1.2).** Repère les silences, la musique, les bruits de fond et les bruits de remplissage comme « um » et « uh » ; vous gardez ou écartez chaque partie, et l'image, le son et les sous-titres sont coupés ensemble.
+- **Clean up voice (version 1.3).** Atténue le bruit de ventilateur, de climatisation, de circulation et de pièce sur votre ordinateur, avec un aperçu avant/après de 10 secondes et un export audio seul en .m4a.
+- **Langues de l'interface.** Anglais et turc, plus le chinois simplifié depuis la version 1.4.0, selon le journal des modifications.
+- **L'application exécute Whisper via faster-whisper, avec quatre niveaux.** La documentation cite Fast (tiny, 78 Mo), Balanced (small, 486 Mo), Accurate (large-v3-turbo, 1,62 Go) et Best (large-v3, 3,09 Go) ; la page de téléchargement donne une plage de 75 Mo à 2,9 Go. Selon le développeur, les deux 
+- Un GPU NVIDIA est utilisé automatiquement sous Windows et son runtime CUDA se télécharge à la première utilisation. La page de téléchargement indique l'accélération GPU Metal sur les Mac Apple Silicon et le processeur sur les Mac Intel ; selon le journal des modifications de la version 1.1.0, la tra
+- **La politique de confidentialité indique que l'application de bureau traite vos médias localement et que vos fichiers audio et vidéo ne sont pas envoyés à l'éditeur.** La politique est datée de décembre 2026. Si vous activez un fournisseur cloud avec votre propre clé, l'audio ou le texte part direc
+- Le réseau reste pourtant utilisé ailleurs. La documentation mentionne cinq types d'appels sortants : une vérification de mise à jour toutes les quelques heures, une vérification de licence environ une fois par jour sur Pro, une consultation du prix actuel de Pro à l'ouverture de l'écran d'achat, des
+- C'est un produit freemium et propriétaire. L'offre gratuite couvre les vidéos jusqu'à 10 minutes et 3 tâches par mois, avec une mention de crédit ou une marque dans un coin des exports ; selon la documentation, la première tâche dépassant 10 minutes s'exécute quelle que soit sa durée. Pro coûte $29 
+- Pas un conseil : cette section résume ce que disent les pages de l'éditeur sur la confidentialité, la licence et le prix (lues le 22 décembre 2026). Elle ne constitue ni un conseil de sécurité, de conformité en matière de données, juridique ou d'achat, et PromptQuorum n'a pas vérifié ces affirmation
+- Furkan Bağcı, développeur de Sablate chez FuumiSoft, a lu ce test et écrit l'avoir comparé aux pages de Sablate sans y trouver d'erreur technique. Il a précisé qui édite l'application (désormais indiqué plus haut) et expliqué que les tailles de modèles de la page de documentation et de la page de té
+- Aucun dépôt de code source public n'a été trouvé, l'affirmation ne peut donc pas être vérifiée ; les appels de mise à jour, de licence et de statistiques utilisent tout de même le réseau.
+- Les packs de langue Argos sont par paire et aucun nombre de paires n'est indiqué ; aucun chiffre de précision n'est publié, et les conditions qualifient les résultats automatiques d'intrinsèquement imparfaits.
+- Onze versions entre le 1er septembre et le 7 décembre 2026.
+- Un produit jeune, sans test pratique indépendant trouvé ; le journal des modifications montre des correctifs fréquents.
+- Whisper, traduction et incrustation stylisée dans une seule application ; propriétaire
+- 29 € une fois (App Store FR, 22/12/2026), propriétaire
+- **Quiconque a besoin d'étiquettes de locuteurs, de sous-titres en direct ou de transcriptions vérifiées par un humain.** L’éditeur indique que les étiquettes de locuteurs ne sont pas prises en charge et décrit un flux de travail par fichiers ; les pages lues ne mentionnent pas le sous-titrage en dir
+- **Quiconque a besoin d'un logiciel auditable.** Aucun dépôt de code source public n'a été trouvé, les affirmations de confidentialité ne peuvent donc pas être inspectées.
+- L'éditeur dit que oui, une fois le modèle vocal et les éventuels packs de langue Argos téléchargés. Une licence Pro exige une connexion une seule fois pour l'activation ; ensuite l'application vérifie la licence environ une fois par jour lorsqu'elle est en ligne et, selon la documentation, continue 
+- La politique de confidentialité indique que vos fichiers audio et vidéo ne sont pas envoyés à l'éditeur, sauf si vous activez un moteur cloud avec votre propre clé ; l'audio ou le texte part alors vers ce fournisseur. Aucun dépôt de code source public n'a été trouvé et PromptQuorum n'a pas inspecté 
+- Oui : l'offre gratuite n'exige ni compte ni carte bancaire, mais elle limite la durée des vidéos à 10 minutes et les tâches à 3 par mois ; selon la documentation, la première tâche dépassant 10 minutes s'exécute quelle que soit sa durée. Aucun essai distinct n'est mentionné.
+- Selon la page À propos du site, Sablate est édité par FuumiSoft, qui produit aussi FileArbor, Vidray et Purge Uninstaller. Les pages lues par PromptQuorum n'indiquent aucun pays ; le développeur, Furkan Bağcı, décrit FuumiSoft comme un petit studio indépendant en Turquie, ce que PromptQuorum n'a pas
+- Les sous-titres sont-ils assez précis pour être publiés sans relecture ?
+- L'éditeur ne publie aucun chiffre de précision, et ses conditions d'utilisation qualifient la transcription automatique et la traduction automatique d'intrinsèquement imparfaites : relisez le texte et le minutage avant de publier. Des articles sur d'autres applications fondées sur Whisper décrivent 
+- En quoi Sablate diffère-t-il des outils de sous-titrage en ligne ?
+- Les outils dans le navigateur comme [Kapwing](https://www.kapwing.com/fr/subtitles/add-subtitles) reçoivent un fichier envoyé en ligne, limitent l'usage gratuit et, selon leur page, ajoutent un filigrane aux exports gratuits, mais détectent automatiquement plusieurs locuteurs. Sablate garde le trava
+- Sablate convient si vous voulez transformer une vidéo sur un PC Windows ou un Mac en sous-titres traduits, stylisés et incrustés où, selon l'éditeur, le travail reste sur votre propre ordinateur, et si vous acceptez un logiciel propriétaire. Il propose une offre gratuite utilisable, un prix Pro uniq
+- Les réserves tiennent à la portée et à la vérifiabilité : pas de version Linux ni mobile, pas d'étiquettes de locuteurs, aucun dépôt de code source public, un éditeur (FuumiSoft) dont seul le développeur nomme le pays, des affirmations de confidentialité que PromptQuorum n'a pas pu vérifier et un pr
+- [Site de Sablate](https://sablate.com/fr) — fonctions et tarifs.
+- [Page de téléchargement](https://sablate.com/fr/download) — plateformes et configuration requise.
+- [Documentation](https://sablate.com/fr/docs) — modèles, formats, appels réseau et FAQ.
+- [Journal des modifications](https://sablate.com/fr/changelog) — historique des versions ; version 1.4.3 datée du 7 décembre 2026.
+- [Politique de confidentialité](https://sablate.com/fr/legal/privacy) — traitement des données, datée de décembre 2026.
+- [Conditions d'utilisation](https://sablate.com/fr/legal/terms) — licence, remboursement et conditions relatives aux appareils.
+- [Page À propos](https://sablate.com/about) — nom de l'éditeur.
+- [Page des tarifs](https://sablate.com/pricing) — formules et prix, vérifiés le 22 décembre 2026.
+- [Kapwing : générateur de sous-titres automatique](https://www.kapwing.com/fr/subtitles/add-subtitles) — un concurrent dans le navigateur, utilisé pour la comparaison avec le cloud.
+- [Macwelt : audio vers texte avec des applications Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guide d'un magazine allemand de 2023 sur une autre application Whisper.
+- [PC Watch : Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — test d'un magazine japonais de 2024 sur une autre application Whisper.
+- Sablate es una app de subtítulos freemium y propietaria para Windows y Mac: arrastras un vídeo, transcribe, según su fabricante, el habla con el modelo Whisper de OpenAI en tu propio ordenador, añade capas de traducción, te deja editar los tiempos e incrusta en el vídeo subtítulos con estilo. Esta r
+- **Sablate es una app de subtítulos propietaria para Windows y Mac que, según su fabricante, transcribe, traduce y genera los subtítulos en tu propio ordenador sin subir tu vídeo.** Aun así usa la red para actualizaciones, comprobaciones de licencia y estadísticas de uso que el fabricante describe co
+- Según su fabricante, sí: la transcripción se ejecuta con Whisper (faster-whisper, y whisper.cpp en los Mac con Apple Silicon), la traducción sin conexión con Argos y la generación de subtítulos con ffmpeg, todo en tu PC con Windows o tu Mac, y el audio y el vídeo no se envían al fabricante. Los moto
+- Arrastra un archivo de vídeo o audio, obtén una transcripción con tiempos, añade capas de traducción, edítala en una línea de tiempo y exporta .srt, .vtt, .txt, .ass, audio .m4a o un .mp4 con los subtítulos incrustados.
+- Cuatro niveles de calidad de Whisper, de Fast (78 MB) a Best (3.09 GB); una GPU NVIDIA o el chip gráfico de un Mac con Apple Silicon se usa automáticamente, y si no, la CPU.
+- Herramientas de edición añadidas en las versiones 1.2 y 1.3: Cuts quita silencios y muletillas, y Clean up voice atenúa el ruido de ventilador y de sala.
+- Licencia y fabricante: propietaria, sin repositorio público de código fuente encontrado; la publica FuumiSoft, según la página Acerca de la web. Las páginas no indican ningún país; según el desarrollador, es un pequeño estudio en Turquía (no verificado de forma independiente).
+- Precio: gratis para vídeos de hasta 10 minutos, Pro por $29 una sola vez o $5.99 al mes, con devolución de 30 días en la licencia de pago único; comprobado el 22 de diciembre de 2026, precios en dólares estadounidenses.
+- Mantenimiento: la versión 1.4.3 salió el 7 de diciembre de 2026, la undécima desde el lanzamiento del 1 de septiembre de 2026; el proyecto se actualiza de forma activa, pero es joven.
+- [Descargar para Windows](https://sablate.com/es/download) — .exe, Windows 10 de 64 bits o posterior, unos 235 MB y unos 0.9 GB de disco según la página de descarga; también hay una ficha en Microsoft Store
+- [Descargar para Mac](https://sablate.com/es/download) — .dmg, macOS 12 o posterior, compilaciones separadas para Apple Silicon e Intel
+- [Ver los planes](https://sablate.com/es/pricing) — sin cuenta y sin tarjeta de crédito
+- [Registro de cambios](https://sablate.com/es/changelog)
+- [sablate.com](https://sablate.com/es)
+- [Política de privacidad de Sablate](https://sablate.com/es/legal/privacy)
+- No se encontró ningún repositorio público de código fuente
+- 1.4.3, publicada el 7 de diciembre de 2026 (registro de cambios)
+- Propietaria; no se encontró ningún repositorio público de código fuente
+- En tu ordenador con faster-whisper (whisper.cpp en Mac con Apple Silicon), Argos y ffmpeg; internet para descargas, actualizaciones, comprobaciones de licencia y estadísticas
+- Sí, más lento sin una GPU NVIDIA ni un Mac con Apple Silicon
+- Según la página Acerca de la web, Sablate lo publica FuumiSoft, que también ofrece FileArbor, Vidray y Purge Uninstaller; las páginas que leyó PromptQuorum no indican ningún país. El desarrollador, Furkan Bağcı, describe FuumiSoft como un pequeño estudio de software independiente en Turquía, algo qu
+- Descarga el .exe para Windows o el .dmg para Mac desde la [página de descarga](https://sablate.com/es/download); el plan gratuito no necesita cuenta.
+- **Transcripción local.** Whisper en cuatro niveles (faster-whisper, y whisper.cpp en los Mac con Apple Silicon según la página de precios), con aceleración automática por GPU NVIDIA en Windows, aceleración Metal en los Mac con Apple Silicon y uso de la CPU como alternativa.
+- **Cuts (versión 1.2).** Detecta silencios, música, ruido de fondo y muletillas como «um» y «uh»; tú conservas o descartas cada tramo, y la imagen, el sonido y los subtítulos se cortan juntos.
+- **Clean up voice (versión 1.3).** Atenúa el ruido de ventilador, aire acondicionado, tráfico y sala en tu ordenador, con una vista previa antes/después de 10 segundos y una exportación solo de audio en .m4a.
+- **Idiomas de la interfaz.** Inglés y turco, y chino simplificado desde la versión 1.4.0, según el registro de cambios.
+- **La app ejecuta Whisper mediante faster-whisper, con cuatro niveles.** La documentación cita Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) y Best (large-v3, 3.09 GB); la página de descarga da un intervalo de 75 MB a 2.9 GB. Según el desarrollador, ambas describen 
+- Una GPU NVIDIA se usa automáticamente en Windows y su entorno de ejecución CUDA se descarga la primera vez. La página de descarga indica aceleración por GPU con Metal en los Mac con Apple Silicon y CPU en los Mac con Intel; según el registro de cambios de la versión 1.1.0, la transcripción en Mac co
+- **La política de privacidad dice que la aplicación de escritorio procesa tus archivos multimedia en local y que los archivos de audio y vídeo no se envían al fabricante.** La política tiene fecha de diciembre de 2026. Si activas un proveedor en la nube con tu propia clave, el audio o el texto va dir
+- Internet se sigue usando en otros puntos. La documentación enumera cinco tipos de llamadas salientes: una comprobación de actualizaciones cada pocas horas, una comprobación de licencia aproximadamente una vez al día en Pro, una consulta del precio actual de Pro al abrir la pantalla de compra, estadí
+- Es un producto freemium y propietario. El plan gratuito cubre vídeos de hasta 10 minutos y 3 trabajos al mes, con una línea de créditos o una marca en la esquina de las exportaciones; según la documentación, el primer trabajo de más de 10 minutos se ejecuta sea cual sea su duración. Pro cuesta $29 u
+- No es un consejo: esta sección resume lo que dicen las páginas del fabricante sobre privacidad, licencia y precio (leídas el 22 de diciembre de 2026). No constituye asesoramiento de seguridad, de protección de datos, jurídico ni de compra, y PromptQuorum no ha verificado estas afirmaciones. Consulta
+- Furkan Bağcı, desarrollador de Sablate en FuumiSoft, leyó esta reseña y escribió que la contrastó con las páginas de Sablate y no encontró nada técnicamente incorrecto. Añadió quién crea la app (ahora indicado arriba) y explicó que los tamaños de modelo de la página de documentación y de la de desca
+- No se encontró ningún repositorio público de código fuente, así que la afirmación no se puede comprobar; las llamadas de actualización, licencia y estadísticas siguen usando la red.
+- Los paquetes de idioma de Argos son por par y no se indica cuántos pares hay; no se publican cifras de precisión, y las condiciones describen los resultados automáticos como inherentemente imperfectos.
+- Once versiones entre el 1 de septiembre y el 7 de diciembre de 2026.
+- Un producto joven, sin pruebas prácticas independientes encontradas; el registro de cambios muestra correcciones frecuentes.
+- Whisper, traducción e incrustación con estilo en una sola app; propietaria
+- €29 único (App Store ES, 22/12/2026), propietaria
+- **Quien necesite etiquetas de hablante o subtítulos en directo.** El fabricante indica que las etiquetas de hablante no son compatibles y describe un flujo basado en archivos; las páginas que leímos no mencionan los subtítulos en directo, y las condiciones describen los resultados automáticos como i
+- **Quien necesite software auditable.** No se encontró ningún repositorio público de código fuente, así que las afirmaciones de privacidad no se pueden inspeccionar.
+- El fabricante dice que sí, una vez descargados el modelo de voz y los paquetes de idioma de Argos que necesites. Una licencia Pro necesita conexión una sola vez para activarse; después la app comprueba la licencia aproximadamente una vez al día cuando hay conexión y, según la documentación, sigue fu
+- La política de privacidad dice que tus archivos de audio y vídeo no se envían al fabricante, salvo cuando activas un motor en la nube con tu propia clave; entonces el audio o el texto va a ese proveedor. No se encontró ningún repositorio público de código fuente y PromptQuorum no inspeccionó el tráf
+- Sí: el plan gratuito no requiere cuenta ni tarjeta de crédito, pero limita la duración del vídeo a 10 minutos y los trabajos a 3 al mes; según la documentación, el primer trabajo de más de 10 minutos se ejecuta sea cual sea su duración. No se menciona ninguna prueba aparte.
+- Según la página Acerca de la web, Sablate lo publica FuumiSoft, que también hace FileArbor, Vidray y Purge Uninstaller. Las páginas que leyó PromptQuorum no indican ningún país; el desarrollador, Furkan Bağcı, describe FuumiSoft como un pequeño estudio independiente en Turquía, algo que PromptQuorum
+- ¿Son los subtítulos lo bastante precisos para publicarlos sin revisar?
+- El fabricante no publica cifras de precisión, y sus condiciones de uso describen la transcripción automática y la traducción automática como inherentemente imperfectas: revisa el texto y los tiempos antes de publicar. Artículos sobre otras apps basadas en Whisper describen límites parecidos: una rev
+- ¿En qué se diferencia Sablate de las herramientas de subtítulos en línea?
+- Las herramientas en el navegador como [Kapwing](https://www.kapwing.com/es/subtitles/add-subtitles) reciben un archivo subido en línea, limitan el uso gratuito y, según su página, añaden marca de agua a las exportaciones gratuitas, pero detectan automáticamente a varios hablantes. Sablate mantiene e
+- Sablate encaja si quieres convertir vídeo en un PC con Windows o un Mac en subtítulos traducidos, con estilo e incrustados donde, según el fabricante, el trabajo se queda en tu propio ordenador, y aceptas software propietario. Tiene un plan gratuito utilizable, un precio Pro de pago único y una vers
+- Las advertencias son el alcance y la verificabilidad: sin versión para Linux ni móvil, sin etiquetas de hablante, ningún repositorio público de código fuente, un fabricante (FuumiSoft) cuyo país solo indica el desarrollador, afirmaciones de privacidad que PromptQuorum no pudo comprobar y un producto
+- [Web de Sablate](https://sablate.com/es) — funciones y precios.
+- [Página de descarga](https://sablate.com/es/download) — plataformas y requisitos del sistema.
+- [Documentación](https://sablate.com/es/docs) — modelos, formatos, llamadas de red y preguntas frecuentes.
+- [Registro de cambios](https://sablate.com/es/changelog) — historial de versiones; versión 1.4.3 con fecha del 7 de diciembre de 2026.
+- [Política de privacidad](https://sablate.com/es/legal/privacy) — tratamiento de datos, con fecha de diciembre de 2026.
+- [Condiciones de uso](https://sablate.com/es/legal/terms) — licencia, devolución y condiciones por dispositivo.
+- [Página Acerca de](https://sablate.com/about) — nombre del fabricante.
+- [Página de precios](https://sablate.com/pricing) — planes y precios, comprobados el 22 de diciembre de 2026.
+- [Kapwing: generador de subtítulos automático](https://www.kapwing.com/es/subtitles/add-subtitles) — un competidor en el navegador, usado para la comparación con la nube.
+- [Macwelt: de audio a texto con apps Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guía de una revista alemana de 2023 sobre otra app Whisper.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — prueba de una revista japonesa de 2024 sobre otra app Whisper.
+- Sablateは、Windows・Mac向けのフリーミアムのプロプライエタリ字幕アプリです。動画を取り込むと、開発元によれば、お使いのコンピューター上でOpenAIのWhisperモデルが音声を文字起こしし、翻訳レイヤーを追加し、タイミングを編集して、スタイル付きの字幕を動画に焼き込めます。このレビューでは、開発元の公式サイト、変更履歴、プライバシーポリシーが示している点、ページ同士で食い違っている点、ディレクトリ内の他の字幕・文字起こしツールとの比較をまとめます。
+- **Sablateは、Windows・Mac向けのプロプライエタリの字幕アプリで、開発元によると、文字起こし、翻訳、字幕のレンダリングをお使いのコンピューター上で行い、動画をアップロードしません。** ただし、アップデート、ライセンス確認、開発元が匿名と説明している利用統計にはネットワークを使います。 無料版は10分までの動画に対応し、Proは$29の買い切り、または月$5.99です。このレビューは、開発元の公開ウェブサイト、変更履歴、ドキュメント、プライバシーポリシーに基づいており、実機での検証は行っていません。
+- 開発元によると、はい。文字起こしはWhisper（faster-whisper、Apple SiliconのMacではwhisper.cpp）、オフライン翻訳はArgos、字幕のレンダリングはffmpegで、すべてWindows PCまたはMac上で実行され、音声と動画は開発元に送信されません。OpenAI、ElevenLabs、DeepL、Claudeなどのクラウドエンジンは任意で、Pro限定、ご自身のAPIキーが必要です。ただし、アプリはアップデート確認、1日1回のProライセンス確認、Pro価格の取得、開発元が匿名と説明している利用統計の送信を行います。公開されているソースコードのリポジ
+- 動画または音声ファイルを取り込むと、タイミング付きの文字起こしが得られます。翻訳レイヤーを追加し、タイムラインで編集して、.srt、.vtt、.txt、.ass、音声のみの.m4a、または字幕焼き込み済みの.mp4として書き出せます。
+- Whisperの品質ティアはFast（78MB）からBest（3.09GB）まで4段階で、NVIDIA GPUまたはApple SiliconのMacのGPUが自動的に使われ、なければCPUで動作します。
+- バージョン1.2と1.3で編集ツールが加わりました。Cutsは無音とフィラー（えー、あのー等）を除去し、Clean up voiceはファンや室内のノイズを抑えます。
+- ライセンスと開発元：プロプライエタリで、公開ソースリポジトリは見つかりませんでした。公式サイトのAboutページによると、開発はFuumiSoftです。ページには国の記載がなく、開発者によるとトルコの小規模なスタジオです（独自には確認していません）。
+- 価格：10分までの動画は無料、Proは$29の買い切りまたは月$5.99で、買い切りライセンスには30日間の返金対応があります。2026年12月22日に確認、価格は米ドル表示です。
+- メンテナンス：バージョン1.4.3が2026年12月7日にリリースされ、2026年9月1日の公開から数えて11回目です。継続的に更新されていますが、新しい製品です。
+- [Windows版をダウンロード](https://sablate.com/ja/download) — .exe、Windows 10 64ビット以降、ダウンロードページによると約235MB、ディスク使用量は約0.9GB。Microsoft Storeの掲載もあります
+- [Mac版をダウンロード](https://sablate.com/ja/download) — .dmg、macOS 12以降、Apple Silicon版とIntel版は別ビルド
+- [プランを見る](https://sablate.com/ja/pricing) — アカウントとクレジットカードは不要
+- [変更履歴](https://sablate.com/ja/changelog)
+- [sablate.com](https://sablate.com/ja)
+- [Sablateのプライバシーポリシー](https://sablate.com/ja/legal/privacy)
+- 1.4.3、2026年12月7日リリース（変更履歴）
+- プロプライエタリ。公開ソースリポジトリは見つかりませんでした
+- お使いのPC上でfaster-whisper（Apple SiliconのMacではwhisper.cpp）、Argos、ffmpeg。ダウンロード、アップデート、ライセンス確認、利用統計にはインターネット
+- はい。NVIDIA GPUやApple SiliconのMacがないと遅くなる
+- 公式サイトのAboutページによると、SablateはFuumiSoftが開発しており、同社はFileArbor、Vidray、Purge Uninstallerも手がけています。PromptQuorumが確認したページには国の記載がありません。開発者のFurkan Bağcı氏は、FuumiSoftをトルコの小規模な独立系スタジオと説明しており、PromptQuorumは独自には確認していません。ドキュメントによると、YouTubeからのダウンロード、吹き替え、音声生成、自動クリップ、話者ラベルには対応しません。一方、Cuts機能はご自身の動画から無音とフィラーを除去します。
+- [ダウンロードページ](https://sablate.com/ja/download)からWindows用の.exeまたはMac用の.dmgを入手します。無料プランにアカウントは不要です。
+- **ローカルでの文字起こし。** Whisperを4ティアで提供します（料金ページによると、faster-whisperに加え、Apple SiliconのMacではwhisper.cpp）。WindowsではNVIDIA GPU、Apple SiliconのMacではMetalのGPU加速を自動で利用し、CPUにもフォールバックします。
+- **Cuts（バージョン1.2）。** 無音、音楽、背景ノイズ、「um」「uh」のようなフィラーを検出し、パートごとに残すか外すかを選べます。映像、音声、字幕は一緒にカットされます。
+- **Clean up voice（バージョン1.3）。** ファン、エアコン、交通、室内のノイズをお使いのコンピューター上で抑え、10秒のビフォー・アフタープレビューと.m4aの音声のみの書き出しに対応します。
+- **インターフェース言語。** 英語とトルコ語に加え、変更履歴によるとバージョン1.4.0から簡体字中国語に対応しています。
+- **アプリはfaster-whisper経由でWhisperを実行し、ティアは4種類です。** ドキュメントには、Fast（tiny、78MB）、Balanced（small、486MB）、Accurate（large-v3-turbo、1.62GB）、Best（large-v3、3.09GB）が挙げられており、ダウンロードページでは75MBから2.9GBの範囲とされています。開発者によると、どちらも同じファイルを指しており、ドキュメントは10進単位、ダウンロードページは2進単位で表記しています。無料版にはFastとBalancedが含まれ、ProでAccurateとBestが加わります。ドキ
+- NVIDIA GPUはWindowsで自動的に使われ、CUDAランタイムは初回利用時にダウンロードされます。ダウンロードページには、Apple SiliconのMacではMetalのGPU加速、IntelのMacではCPUとあります。バージョン1.1.0の変更履歴によると、Apple SiliconのMacでの文字起こしは、開発元自身のM4での検証で3〜4倍高速になりました。対応GPUがない場合はCPUで動作します。サイトにRAMやGPUの最低要件の記載はなく、ダウンロードページによるとWindows版アプリのディスク使用量は約0.9GBで、音声認識モデルが75MB〜2.9GB加わります。サイ
+- **プライバシーポリシーには、デスクトップアプリケーションはメディアをローカルで処理し、音声と動画ファイルは開発元に送信されないと記載されています。** ポリシーの日付は2026年12月です。ご自身のキーでクラウドプロバイダーを有効にした場合、音声またはテキストはお使いのマシンからそのプロバイダーへ直接送られ、プロバイダーの規約が適用されます。アプリはその時点でその旨を表示します。
+- それ以外の場面でもネットワークは使われます。ドキュメントには、5種類の外部通信が挙げられています。数時間ごとのアップデート確認、Proでの約1日1回のライセンス確認、購入画面を開いたときのPro現行価格の取得、匿名の利用統計、任意の機能提案フォームです。統計はEUのPostHogに送られ、ポリシーによると、端末に保存されるランダムなID、アプリのバージョン、システムとプロセッサの種類、インストール方法、アプリとシステムの言語、プラン、GPUの有無、モデル・話し言葉・エラーの種類などのジョブイベントが含まれます。ポリシーでは、音声、動画、文字起こし結果、ファイル名、フォルダーのパス、用語集、キー
+- フリーミアムのプロプライエタリ製品です。無料版は10分までの動画、月3ジョブまでで、書き出しにはクレジット表記または角のマークが付きます。ドキュメントによると、10分を超える最初の1ジョブは長さに関係なく実行されます。Proは$29の買い切りまたは月$5.99で、同時に有効にできるのは1台です。サイトによると、Proのアップデートは無料です。価格は2026年12月22日に確認したもので、サイトの各言語ページでは米ドル表示のままで、円建ての価格はありません。VAT（付加価値税）には触れていません。買い切りライセンスには30日間の返金対応がありますが、月額の支払いは返金されません。利用規約は、自動
+- 助言ではありません：このセクションは、プライバシー、ライセンス、価格について開発元のページに書かれている内容（2026年12月22日に確認）をまとめたものです。セキュリティ、データ保護、法律、購入に関する助言ではなく、PromptQuorumはこれらの主張を検証していません。開発元の最新のプライバシーポリシーと利用規約をご確認ください。組織や国のルールが関わる場合は、専門家にご相談ください。
+- SablateをFuumiSoftで開発しているFurkan Bağcı氏は、このレビューを読み、Sablateのページと照らし合わせて技術的な誤りは見つからなかったと書いています。氏はアプリの開発元（上記に反映済み）を補足し、ドキュメントとダウンロードページのモデルサイズは同じファイルを10進単位と2進単位で表したものだと説明しました。以下のメモは開発者本人の言葉であり、PromptQuorumの独立した評価ではありません。PromptQuorumはこのアプリを実行していません。氏が確認したのは2026年11月6日公開の版で、2026年12月22日のこの更新は氏による確認を受けていません。
+- 公開されているソースコードのリポジトリは見つからず、主張は検証できません。アップデート、ライセンス、統計の通信にはネットワークが使われます。
+- Argosの言語パックはペアごとで、ペア数は記載がなく、精度の数値も公開されていません。利用規約は自動結果を本質的に不完全としています。
+- 2026年9月1日から12月7日までに11回のリリースがありました。
+- まだ新しい製品で、第三者による実機検証は見つかりませんでした。変更履歴には頻繁な修正が載っています。
+- Whisper、翻訳、スタイル付き焼き込みを1つのアプリで。プロプライエタリ
+- ¥4,000の買い切り（日本のApp Store、2026年12月22日確認）、プロプライエタリ
+- **話者ラベルやライブ字幕が必要な人。** 開発元は話者ラベルを非対応としており、ファイルベースの作業を前提としています。確認したページにライブ字幕の記載はなく、利用規約は自動結果を本質的に不完全としています。
+- **監査可能なソフトウェアが必要な人。** 公開されているソースコードのリポジトリは見つからず、プライバシーの主張は検証できません。
+- 開発元によると、音声認識モデルとArgosの言語パックをダウンロードしたあとは使えます。Proライセンスは有効化のときだけ1回接続が必要で、その後はオンラインのときに約1日1回ライセンスを確認し、ドキュメントによると、接続がなくてもアプリは動作し続けます。アップデートと利用統計にも接続が必要です。PromptQuorumはオフラインでの動作を検証していません。
+- プライバシーポリシーには、ご自身のキーでクラウドエンジンを有効にした場合を除き、音声と動画ファイルは開発元に送信されないと記載されています。その場合は音声またはテキストがそのプロバイダーに送られます。公開されているソースコードのリポジトリは見つからず、PromptQuorumはネットワーク通信を調べていません。これは開発元の説明であり、セキュリティ上の助言ではありません。
+- はい。無料プランはアカウントもクレジットカードも不要ですが、動画の長さは10分まで、ジョブは月3回までに制限されます。ドキュメントによると、10分を超える最初の1ジョブは長さに関係なく実行されます。別枠の体験版についての記載はありません。
+- 公式サイトのAboutページによると、SablateはFuumiSoftが開発しており、同社はFileArbor、Vidray、Purge Uninstallerも手がけています。PromptQuorumが確認したページには国の記載がなく、開発者のFurkan Bağcı氏はFuumiSoftをトルコの小規模な独立系スタジオと説明しています。PromptQuorumは独自には確認していません。
+- 開発元は精度の数値を公開しておらず、利用規約も自動文字起こしと機械翻訳には本質的に不完全な点があるとしているため、公開前に文字とタイミングを確認してください。日本語では、Whisper Notesのガイドが、1行は約21文字まで、最大2行、1つの字幕は最長7秒という目安を示しています。Sablateのドキュメントでは1行を最大42文字で分割できるとされていますが、サイトは全角文字の数え方を説明していないため、日本語の字幕では行の長さを確認してください。別のWhisperアプリを検証したPC Watch（2024年）は、小さなモデルでは「CO2」を「C4-2」と誤認識したが、Large(V3)で
+- Sablateはクラウド型の字幕ツールと何が違いますか？
+- [Kapwing](https://www.kapwing.com/ja/subtitles/add-subtitles)のようなブラウザー型のツールは、オンラインにアップロードしたファイルを受け取り、無料での利用に制限があり、同社のページによると無料の書き出しにはウォーターマークが付きますが、複数話者を自動で検出します。Sablateは、開発元によると作業をお使いのコンピューター上にとどめ、話者ラベルはありません。録画をどこに送ってよいか、話者ラベルが必要かどうかで選んでください。
+- WindowsまたはMacの動画を、開発元によると作業が自分のコンピューター上にとどまる形で、翻訳済みでスタイル付きの焼き込み字幕にしたく、プロプライエタリのソフトを受け入れられる方にSablateは向いています。使いやすい無料版、買い切りのPro価格、最近のリリース（2026年12月7日のバージョン1.4.3）があります。
+- 注意点は対応範囲と検証可能性です。Linux版とモバイル版がなく、話者ラベルがなく、公開されているソースコードのリポジトリは見つからず、開発元（FuumiSoft）の国を挙げているのは開発者だけで、プライバシーの主張はPromptQuorumでは確認できず、製品も2026年9月1日に公開されたばかりです。購入前に、短いクリップで無料プランをお試しいただき、公開前にすべての字幕を確認してください。
+- [Sablate公式サイト](https://sablate.com/ja) — 機能と価格。
+- [ダウンロードページ](https://sablate.com/ja/download) — 対応プラットフォームとシステム要件。
+- [ドキュメント](https://sablate.com/ja/docs) — モデル、形式、ネットワーク通信、FAQ。
+- [変更履歴](https://sablate.com/ja/changelog) — バージョン履歴。バージョン1.4.3は2026年12月7日付。
+- [プライバシーポリシー](https://sablate.com/ja/legal/privacy) — データの取り扱い。2026年12月付。
+- [利用規約](https://sablate.com/ja/legal/terms) — ライセンス、返金、デバイスに関する規約。
+- [Aboutページ](https://sablate.com/about) — 開発元の名称。
+- [料金ページ](https://sablate.com/pricing) — プランと価格。2026年12月22日に確認。
+- [Kapwing：自動字幕ジェネレーター](https://www.kapwing.com/ja/subtitles/add-subtitles) — クラウド比較に使ったブラウザー型の競合ツール。
+- [Whisper Notes：動画からSRTへ（オフライン）](https://whispernotes.app/ja/video-to-srt-offline) — 日本語字幕の行の長さの目安。
+- [PC Watch：Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024年の日本のメディアによる別のWhisperアプリの検証。
+- [Macwelt：WhisperアプリでAudioからテキストへ](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023年のドイツの雑誌による別のWhisperアプリのガイド。
+- Sablate是一款适用于Windows和Mac的免费增值的专有字幕应用：你拖入视频，据开发者称，它在你自己的电脑上用OpenAI的Whisper模型转写语音，叠加翻译层，让你编辑时间轴，并把带样式的字幕压制进视频。本评测梳理其官网、更新日志和隐私政策记载的内容、这些页面之间互相矛盾之处，以及它与目录中其他字幕和转录工具的对比。
+- **Sablate是一款适用于Windows和Mac的专有字幕应用，据其开发者称，转写、翻译和字幕渲染都在你自己的电脑上完成，不会上传你的视频。** 但更新、许可证检查和开发者称为匿名的使用统计仍会使用网络。 免费版支持最长10分钟的视频，Pro版一次性$29，或每月$5.99。本评测依据开发者公开的官网、更新日志、文档和隐私政策，并非实际上手测试。
+- 据其开发者称，是：转写用Whisper（faster-whisper，Apple芯片的Mac上用whisper.cpp），离线翻译用Argos，字幕渲染用ffmpeg，全部在你的Windows电脑或Mac上运行，音频和视频不会发送给开发者。OpenAI、ElevenLabs、DeepL和Claude等云端引擎是可选项，仅限Pro版，并且需要你自己的API密钥。应用仍会检查更新、每天进行一次Pro许可证检查、查询Pro价格，并发送开发者称为匿名的使用统计。我们没有找到公开的源代码仓库，PromptQuorum也没有检查网络流量，因此这一说法出自开发者自己。
+- 拖入视频或音频文件，得到带时间轴的转写文本，叠加翻译层，在时间轴上编辑，然后导出.srt、.vtt、.txt、.ass、纯音频.m4a或压制好字幕的.mp4。
+- 四档Whisper质量，从Fast（78 MB）到Best（3.09 GB）；有NVIDIA GPU或Apple芯片Mac的GPU时自动使用，否则使用CPU。
+- 1.2和1.3版新增编辑工具：Cuts去除静音和口头禅，Clean up voice降低风扇和房间噪声。
+- 许可与开发者：专有软件，没有找到公开的源代码仓库；据官网“关于”页面，由FuumiSoft开发。页面没有说明所在国家；据开发者称，这是土耳其的一家小型工作室（未经独立核实）。
+- 价格：最长10分钟的视频免费，Pro版一次性$29或每月$5.99，一次性许可证提供30天退款；2026年12月22日核对，价格以美元标示。
+- 维护状态：版本1.4.3于2026年12月7日发布，是自2026年9月1日上线以来的第11个版本；项目仍在积极更新，但还很年轻。
+- [下载Windows版](https://sablate.com/zh/download) — .exe，Windows 10 64位或更高版本，据下载页面约235 MB，磁盘占用约0.9 GB；另有Microsoft Store页面
+- [下载Mac版](https://sablate.com/zh/download) — .dmg，macOS 12或更高版本，Apple Silicon和Intel分别提供安装包
+- [查看方案](https://sablate.com/zh/pricing) — 无需账户，无需信用卡
+- [更新日志](https://sablate.com/zh/changelog)
+- [sablate.com](https://sablate.com/zh)
+- [Sablate隐私政策](https://sablate.com/zh/legal/privacy)
+- 在你的电脑上用faster-whisper（Apple芯片的Mac上用whisper.cpp）、Argos和ffmpeg运行；下载、更新、许可证检查和使用统计需要联网
+- 可以，没有NVIDIA GPU或Apple芯片Mac时较慢
+- 据官网“关于”页面，Sablate由FuumiSoft开发，该公司还开发FileArbor、Vidray和Purge Uninstaller；PromptQuorum阅读的页面没有说明所在国家。开发者Furkan Bağcı称FuumiSoft是土耳其的一家独立小型工作室，PromptQuorum未独立核实。据文档，Sablate不支持从YouTube下载、配音、生成语音、自动剪辑或标注说话人；其Cuts模式只是去除你自己视频里的静音和口头禅。
+- 从[下载页面](https://sablate.com/zh/download)下载Windows版的.exe或Mac版的.dmg；免费方案无需账户。
+- **本地转写。** Whisper分四档（据价格页面，使用faster-whisper，Apple芯片的Mac上使用whisper.cpp），在Windows上自动使用NVIDIA GPU加速，在Apple芯片的Mac上使用Metal加速，并可回退到CPU。
+- **Cuts（1.2版）。** 检测静音、音乐、背景噪声和“um”“uh”之类的口头禅；你可以逐段保留或剔除，画面、声音和字幕会一起剪切。
+- **Clean up voice（1.3版）。** 在你的电脑上降低风扇、空调、交通和房间噪声，提供10秒的前后对比预览，并可导出纯音频.m4a。
+- **界面语言。** 英语和土耳其语，据更新日志，自1.4.0版起新增简体中文。
+- **应用通过faster-whisper运行Whisper，分四档。** 文档列出Fast（tiny，78 MB）、Balanced（small，486 MB）、Accurate（large-v3-turbo，1.62 GB）和Best（large-v3，3.09 GB）；下载页面给出的范围是75 MB到2.9 GB。据开发者称，两者指的是同一批文件：文档按十进制单位计算，下载页面按二进制单位计算。免费版包含Fast和Balanced，Pro版增加Accurate和Best；据文档，大多数用户使用Accurate即可。
+- 有NVIDIA GPU时会在Windows上自动使用，其CUDA运行库在首次使用时下载。下载页面称Apple芯片的Mac使用Metal GPU加速，Intel的Mac使用CPU；据1.1.0版更新日志，在开发者自己用M4做的测试中，Apple芯片Mac上的转写快了3到4倍。没有受支持的GPU时应用在CPU上运行。官网没有给出内存或GPU的最低要求；据下载页面，Windows应用约占用0.9 GB磁盘空间，语音模型另占75 MB到2.9 GB。官网称受支持的GPU可使转写速度比CPU快约5到10倍；PromptQuorum没有测量速度或准确度。
+- **隐私政策称，桌面应用在本地处理你的媒体，音频和视频文件不会发送给开发者。** 该政策的日期为2026年12月。如果你使用自己的密钥启用云端服务商，音频或文字会按其条款直接从你的电脑发送到该服务商，应用会在那一刻予以提示。
+- 网络在其他方面仍会用到。文档列出五类对外请求：每隔几小时一次的更新检查、Pro版大约每天一次的许可证检查、打开购买界面时查询Pro当前价格、匿名使用统计，以及一个可选的功能建议表单。统计数据发送到欧盟的PostHog，据政策称包含保存在电脑上的随机标识符、应用版本、系统和处理器类型、安装方式、应用和系统语言、方案、是否有GPU，以及模型、口语语言和错误类型等任务事件；政策称不会发送音频、视频、转写文本、文件名、文件夹路径、词汇表、密钥和错误文本。政策还提到用于支付的Polar、可选登录的Google、事务邮件的Gmail SMTP和用于资讯邮件的法兰克福Amazon SES。我们阅读的页面没有
+- 这是免费增值的专有产品。免费版支持最长10分钟的视频，每月3个任务，导出内容带有署名行或角标；据文档，第一个超过10分钟的任务不论多长都会运行。Pro版一次性$29或每月$5.99，同一时间只能在一台设备上启用；据官网，Pro版更新免费。价格于2026年12月22日核对，官网各语言页面均以美元标价，没有人民币价格；没有提及增值税。一次性许可证提供30天退款；月付不予退款。使用条款称自动转写和机器翻译本质上并不完美，发布前请检查文字。
+- 非建议：本节概述开发者页面对隐私、许可和价格的说法（2026年12月22日阅读）。它不构成安全、数据保护、法律或购买建议，PromptQuorum也没有验证这些说法。请查阅开发者当前的隐私政策和使用条款；如果你所在的机构或国家有相关规定，请咨询专业人士。
+- FuumiSoft的Sablate开发者Furkan Bağcı阅读了这篇评测，并写道他对照Sablate的页面核对后，没有发现技术上的错误。他补充了应用的开发方（已在上文注明），并说明文档页和下载页上的模型大小指的是同一批文件，只是分别使用十进制和二进制单位。以下备注是开发者本人的话，并非PromptQuorum的独立评估；PromptQuorum没有运行过这款应用。他阅读的是2026年11月6日发布的版本；2026年12月22日的这次更新尚未经他审阅。
+- 没有找到公开的源代码仓库，因此该说法无法核实；更新、许可证和统计请求仍会使用网络。
+- Argos语言包按语言对提供，未说明语言对的数量；没有公布准确度数据，使用条款称自动结果本质上并不完美。
+- 2026年9月1日至12月7日之间发布了11个版本。
+- 产品还很年轻，没有找到独立的上手评测；更新日志显示修复频繁。
+- Whisper、翻译和带样式的压制集于一个应用；专有
+- 一次性$24（美国价格，2026年12月22日核对），专有
+- **需要说话人标注或实时字幕的人。** 开发者将说话人标注列为不支持，并描述的是基于文件的工作流程；我们阅读的页面没有提到实时字幕，使用条款称自动结果本质上并不完美。
+- **需要可审计软件的人。** 没有找到公开的源代码仓库，隐私说法无法检验。
+- 开发者称可以，前提是语音模型和所需的Argos语言包已下载。Pro许可证只需联网激活一次；之后联网时应用大约每天检查一次许可证，据文档，没有网络应用也能继续工作。更新和使用统计同样需要联网。PromptQuorum没有在离线状态下测试。
+- 隐私政策称，音频和视频文件不会发送给开发者，除非你使用自己的密钥启用云端引擎，那时音频或文字会发送到该服务商。我们没有找到公开的源代码仓库，PromptQuorum也没有检查网络流量；这是开发者的说法，不构成安全建议。
+- 可以：免费方案无需账户或信用卡，但视频长度限制为10分钟，每月最多3个任务；据文档，第一个超过10分钟的任务不论多长都会运行。没有提到单独的试用期。
+- 据官网“关于”页面，Sablate由FuumiSoft开发，该公司还开发FileArbor、Vidray和Purge Uninstaller。PromptQuorum阅读的页面没有说明所在国家；开发者Furkan Bağcı称FuumiSoft是土耳其的一家独立小型工作室，PromptQuorum未独立核实。
+- 开发者没有公布准确度数据，其使用条款称自动转写和机器翻译本质上并不完美：发布前请检查文字和时间轴。关于其他基于Whisper的应用的文章也描述了类似的局限：一家德国杂志指出停顿处会出现重复句子，也没有区分说话人（Macwelt，2023年）；一家日本杂志发现，小模型会误识别大模型能正确转写的词（PC Watch，2024年）。PromptQuorum没有测量过Sablate。
+- [Kapwing](https://www.kapwing.com/subtitles/add-subtitles)这类浏览器工具接收在线上传的文件，限制免费使用，并且据其页面，免费导出带有水印，但可以自动检测多个说话人。据开发者称，Sablate把工作留在你的电脑上，没有说话人标注。请根据你的录像可以发送到哪里、是否需要说话人标注来选择。
+- 如果你想把Windows电脑或Mac上的视频变成经过翻译、带样式的压制字幕，并且据开发者称整个过程都留在你自己的电脑上，同时你接受专有软件，Sablate是个合适的选择。它有可用的免费版、一次性Pro价格和较新的版本（2026年12月7日的1.4.3版）。
+- 需要注意的是适用范围和可验证性：没有Linux或移动版本、没有说话人标注、没有找到公开的源代码仓库、开发者（FuumiSoft）所在国家只有开发者本人提到、PromptQuorum无法核实隐私说法，而且产品于2026年9月1日才上线。购买前请先用免费方案处理一小段视频，并在发布前检查每一条字幕。
+- [Sablate官网](https://sablate.com/zh) — 功能和价格。
+- [下载页面](https://sablate.com/zh/download) — 平台和系统要求。
+- [文档](https://sablate.com/zh/docs) — 模型、格式、网络请求和常见问题。
+- [更新日志](https://sablate.com/zh/changelog) — 版本历史；版本1.4.3的日期为2026年12月7日。
+- [隐私政策](https://sablate.com/zh/legal/privacy) — 数据处理，日期为2026年12月。
+- [使用条款](https://sablate.com/zh/legal/terms) — 许可、退款和设备条款。
+- [关于页面](https://sablate.com/about) — 开发方名称。
+- [价格页面](https://sablate.com/pricing) — 方案和价格，2026年12月22日核对。
+- [Kapwing：自动字幕生成器](https://www.kapwing.com/subtitles/add-subtitles) — 浏览器端竞品，用于与云端工具的对比。
+- [Macwelt：用Whisper应用把音频转成文字](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023年德国杂志对另一款Whisper应用的指南。
+- [PC Watch：Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024年日本杂志对另一款Whisper应用的测试。
+- O Sablate é um app de legendas freemium e proprietário para Windows e Mac: você solta um vídeo, ele transcreve, segundo o fabricante, a fala com o modelo Whisper da OpenAI no seu próprio computador, adiciona camadas de tradução, permite editar a sincronia e grava legendas estilizadas no vídeo. Esta 
+- **O Sablate é um app de legendas proprietário para Windows e Mac que, segundo o fabricante, transcreve, traduz e renderiza legendas no seu próprio computador sem enviar o seu vídeo.** Ainda assim, usa a rede para atualizações, verificações de licença e estatísticas de uso que o fabricante descreve c
+- Segundo o fabricante, sim: a transcrição roda com o Whisper (faster-whisper, e whisper.cpp nos Macs com Apple Silicon), a tradução offline com o Argos e a renderização das legendas com o ffmpeg, tudo no seu PC com Windows ou Mac, e áudio e vídeo não são enviados ao fabricante. Mecanismos na nuvem co
+- Solte um arquivo de vídeo ou áudio, receba uma transcrição com marcação de tempo, adicione camadas de tradução, edite na linha do tempo e exporte .srt, .vtt, .txt, .ass, áudio .m4a ou um .mp4 com as legendas gravadas.
+- Quatro níveis de qualidade do Whisper, do Fast (78 MB) ao Best (3.09 GB); uma GPU NVIDIA ou a GPU de um Mac com Apple Silicon é usada automaticamente, senão a CPU.
+- Ferramentas de edição adicionadas nas versões 1.2 e 1.3: o Cuts remove silêncios e vícios de linguagem, e o Clean up voice reduz o ruído de ventilador e de ambiente.
+- Licença e fabricante: proprietário, sem repositório público de código-fonte encontrado; feito pela FuumiSoft, segundo a página Sobre do site. As páginas não indicam nenhum país; segundo o desenvolvedor, é um pequeno estúdio na Turquia (não verificado de forma independente).
+- Preço: grátis para vídeos de até 10 minutos, Pro por $29 únicos ou $5.99 por mês, com reembolso de 30 dias na licença única; conferido em 22 de dezembro de 2026, preços em dólares americanos.
+- Manutenção: a versão 1.4.3 saiu em 7 de dezembro de 2026, a 11ª desde o lançamento em 1º de setembro de 2026; o projeto recebe atualizações ativamente, mas é jovem.
+- [Baixar para Windows](https://sablate.com/pt/download) — .exe, Windows 10 de 64 bits ou mais recente, cerca de 235 MB e cerca de 0.9 GB de disco segundo a página de download; também há uma página na Microsoft Store
+- [Baixar para Mac](https://sablate.com/pt/download) — .dmg, macOS 12 ou mais recente, versões separadas para Apple Silicon e Intel
+- [Ver os planos](https://sablate.com/pt/pricing) — sem conta e sem cartão de crédito
+- [Changelog](https://sablate.com/pt/changelog)
+- [sablate.com](https://sablate.com/pt)
+- [Política de privacidade do Sablate](https://sablate.com/pt/legal/privacy)
+- Nenhum repositório público de código-fonte encontrado
+- 1.4.3, lançada em 7 de dezembro de 2026 (changelog)
+- Proprietária; nenhum repositório público de código-fonte encontrado
+- No seu computador com faster-whisper (whisper.cpp em Macs com Apple Silicon), Argos e ffmpeg; internet para downloads, atualizações, verificações de licença e estatísticas
+- Sim, mais lento sem uma GPU NVIDIA ou um Mac com Apple Silicon
+- Segundo a página Sobre do site, o Sablate é feito pela FuumiSoft, que também oferece FileArbor, Vidray e Purge Uninstaller; as páginas que o PromptQuorum leu não indicam nenhum país. O desenvolvedor, Furkan Bağcı, descreve a FuumiSoft como um pequeno estúdio independente na Turquia, o que o PromptQu
+- Baixe o .exe para Windows ou o .dmg para Mac na [página de download](https://sablate.com/pt/download); o plano grátis não exige conta.
+- **Transcrição local.** Whisper em quatro níveis (faster-whisper, e whisper.cpp nos Macs com Apple Silicon segundo a página de preços), com aceleração automática por GPU NVIDIA no Windows, aceleração Metal nos Macs com Apple Silicon e alternativa na CPU.
+- **Cuts (versão 1.2).** Detecta silêncios, música, ruído de fundo e vícios como “um” e “uh”; você mantém ou descarta cada trecho, e imagem, som e legendas são cortados juntos.
+- **Clean up voice (versão 1.3).** Reduz o ruído de ventilador, ar-condicionado, trânsito e ambiente no seu computador, com uma prévia antes/depois de 10 segundos e exportação só de áudio em .m4a.
+- **Idiomas da interface.** Inglês e turco, e chinês simplificado desde a versão 1.4.0, segundo o changelog.
+- **O app executa o Whisper pelo faster-whisper, com quatro níveis.** A documentação cita Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) e Best (large-v3, 3.09 GB); a página de download indica uma faixa de 75 MB a 2.9 GB. Segundo o desenvolvedor, ambas descrevem os me
+- Uma GPU NVIDIA é usada automaticamente no Windows e o runtime CUDA dela é baixado no primeiro uso. A página de download indica aceleração por GPU com Metal nos Macs com Apple Silicon e CPU nos Macs Intel; segundo o changelog da versão 1.1.0, a transcrição em Macs com Apple Silicon ficou de 3 a 4 vez
+- **A política de privacidade diz que o aplicativo de desktop processa a sua mídia localmente e que arquivos de áudio e vídeo não são enviados ao fabricante.** A política é datada de dezembro de 2026. Se você ativar um provedor na nuvem com a sua própria chave, o áudio ou o texto vai direto da sua máq
+- A rede ainda é usada em outros pontos. A documentação lista cinco tipos de chamadas de saída: uma verificação de atualização a cada poucas horas, uma verificação de licença cerca de uma vez por dia no Pro, uma consulta do preço atual do Pro ao abrir a tela de compra, estatísticas de uso anônimas e u
+- É um produto freemium e proprietário. O plano grátis cobre vídeos de até 10 minutos e 3 trabalhos por mês, com uma linha de crédito ou marca no canto das exportações; segundo a documentação, o primeiro trabalho com mais de 10 minutos roda independentemente da duração. O Pro custa $29 únicos ou $5.99
+- Não é aconselhamento: esta seção resume o que as páginas do fabricante dizem sobre privacidade, licença e preço (lidas em 22 de dezembro de 2026). Não constitui aconselhamento de segurança, de proteção de dados, jurídico ou de compra, e o PromptQuorum não verificou essas afirmações. Consulte a polít
+- Furkan Bağcı, desenvolvedor do Sablate na FuumiSoft, leu esta análise e escreveu que a comparou com as páginas do Sablate e não encontrou nada tecnicamente errado. Ele acrescentou quem faz o app (agora indicado acima) e explicou que os tamanhos de modelo na página de documentação e na de download de
+- Nenhum repositório público de código-fonte foi encontrado, então a afirmação não pode ser verificada; as chamadas de atualização, licença e estatísticas ainda usam a rede.
+- Os pacotes de idioma do Argos são por par e nenhum número de pares é informado; não há números de precisão publicados, e os termos descrevem os resultados automáticos como inerentemente imperfeitos.
+- Onze versões entre 1º de setembro e 7 de dezembro de 2026.
+- Um produto jovem, sem testes práticos independentes encontrados; o changelog mostra correções frequentes.
+- Whisper, tradução e gravação estilizada em um único app; proprietário
+- R$ 149,90 únicos (App Store BR, 22/12/2026), proprietário
+- **Quem precisa de identificação de falantes ou legendas ao vivo.** O fabricante lista a identificação de falantes como não suportada e descreve um fluxo baseado em arquivos; as páginas que lemos não mencionam legendas ao vivo, e os termos descrevem os resultados automáticos como inerentemente imperf
+- **Quem precisa de software auditável.** Nenhum repositório público de código-fonte foi encontrado, então as afirmações de privacidade não podem ser inspecionadas.
+- O fabricante diz que sim, depois que o modelo de fala e os pacotes de idioma do Argos forem baixados. Uma licença Pro precisa de conexão uma única vez para ativar; depois o app verifica a licença cerca de uma vez por dia quando está online e, segundo a documentação, continua funcionando sem conexão.
+- A política de privacidade diz que seus arquivos de áudio e vídeo não são enviados ao fabricante, exceto quando você ativa um mecanismo na nuvem com a sua própria chave; nesse caso o áudio ou o texto vai para esse provedor. Nenhum repositório público de código-fonte foi encontrado e o PromptQuorum nã
+- Sim: o plano grátis não exige conta nem cartão de crédito, mas limita o vídeo a 10 minutos e os trabalhos a 3 por mês; segundo a documentação, o primeiro trabalho com mais de 10 minutos roda independentemente da duração. Nenhum teste separado é mencionado.
+- Segundo a página Sobre do site, o Sablate é feito pela FuumiSoft, que também faz FileArbor, Vidray e Purge Uninstaller. As páginas que o PromptQuorum leu não indicam nenhum país; o desenvolvedor, Furkan Bağcı, descreve a FuumiSoft como um pequeno estúdio independente na Turquia, o que o PromptQuorum
+- As legendas são precisas o bastante para publicar sem revisar?
+- O fabricante não publica números de precisão, e seus termos de uso descrevem a transcrição automática e a tradução automática como inerentemente imperfeitas: revise o texto e a sincronia antes de publicar. Artigos sobre outros apps baseados em Whisper descrevem limites parecidos: uma revista alemã a
+- Em que o Sablate difere das ferramentas de legenda online?
+- Ferramentas no navegador como o [Kapwing](https://www.kapwing.com/pt/subtitles/add-subtitles) recebem um arquivo enviado online, limitam o uso gratuito e, segundo a página delas, colocam marca d'água nas exportações gratuitas, mas detectam vários falantes automaticamente. O Sablate mantém o trabalho
+- O Sablate serve bem se você quer transformar vídeos de um PC com Windows ou Mac em legendas traduzidas, estilizadas e gravadas no vídeo em que, segundo o fabricante, o trabalho fica no seu próprio computador, e aceita software proprietário. Ele tem um plano grátis utilizável, um preço Pro único e um
+- As ressalvas são o alcance e a verificabilidade: sem versão para Linux ou celular, sem identificação de falantes, nenhum repositório público de código-fonte, um fabricante (FuumiSoft) cujo país só o desenvolvedor cita, afirmações de privacidade que o PromptQuorum não pôde verificar e um produto lanç
+- [Site do Sablate](https://sablate.com/pt) — recursos e preços.
+- [Página de download](https://sablate.com/pt/download) — plataformas e requisitos do sistema.
+- [Documentação](https://sablate.com/pt/docs) — modelos, formatos, chamadas de rede e FAQ.
+- [Changelog](https://sablate.com/pt/changelog) — histórico de versões; versão 1.4.3 de 7 de dezembro de 2026.
+- [Política de privacidade](https://sablate.com/pt/legal/privacy) — tratamento de dados, datada de dezembro de 2026.
+- [Termos de uso](https://sablate.com/pt/legal/terms) — licença, reembolso e termos de dispositivos.
+- [Página Sobre](https://sablate.com/about) — nome do fabricante.
+- [Página de preços](https://sablate.com/pricing) — planos e preços, conferidos em 22 de dezembro de 2026.
+- [Kapwing: gerador automático de legendas](https://www.kapwing.com/pt/subtitles/add-subtitles) — um concorrente no navegador, usado na comparação com a nuvem.
+- [Macwelt: de áudio para texto com apps Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guia de uma revista alemã de 2023 sobre outro app Whisper.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — teste de uma revista japonesa de 2024 sobre outro app Whisper.
+- Sablate تطبيق ترجمات نصية مجاني جزئيًا ومملوك لأجهزة Windows وMac: تضع فيديو فيه، فيحوّل، بحسب مطوّره، الكلام إلى نص بنموذج Whisper من OpenAI على حاسوبك، ويضيف طبقات ترجمة، ويتيح لك تعديل التوقيت، ثم يدمج ترجمات منسّقة الشكل في الفيديو. تلخّص هذه المراجعة ما يوثّقه موقع المطوّر وسجل التغييرات وسياسة
+- **Sablate تطبيق ترجمات نصية مملوك لأجهزة Windows وMac يحوّل الكلام إلى نص ويترجمه ويعرض الترجمات على حاسوبك، بحسب مطوّره، دون رفع الفيديو.** ومع ذلك يستخدم الشبكة للتحديثات وفحص الترخيص وإحصاءات استخدام يصفها المطوّر بأنها مجهولة. تغطي الخطة المجانية مقاطع حتى 10 دقائق، وتكلّف Pro مبلغ $29 لمرة واحد
+- بحسب مطوّره نعم: يعمل التفريغ بنموذج Whisper (faster-whisper، وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon)، والترجمة دون اتصال بـ Argos، وعرض الترجمات بـ ffmpeg، كل ذلك على جهاز Windows أو Mac لديك، ولا يُرسَل الصوت ولا الفيديو إلى المطوّر. أما المحركات السحابية مثل OpenAI وElevenLabs وDeepL و
+- ضع ملف فيديو أو صوت، واحصل على نص مؤقّت التوقيت، وأضف طبقات ترجمة، وعدّل في خط زمني، ثم صدّر .srt أو .vtt أو .txt أو .ass أو صوتًا بصيغة .m4a أو ملف .mp4 مدمجة فيه الترجمات.
+- أربع فئات جودة لنموذج Whisper من Fast (78 MB) إلى Best (3.09 GB)؛ تُستخدم بطاقة NVIDIA أو معالج الرسوميات في جهاز Mac بمعالج Apple Silicon تلقائيًا، وإلا فالمعالج المركزي.
+- أُضيفت أدوات تحرير في الإصدارين 1.2 و1.3: تحذف Cuts فترات الصمت وكلمات الحشو، وتخفف Clean up voice ضوضاء المروحة والغرفة.
+- الترخيص والمطوّر: مملوك، ولم يُعثر على مستودع عام للشيفرة المصدرية؛ وتصنعه FuumiSoft بحسب صفحة «حول» في الموقع. لا تذكر الصفحات أي دولة؛ وبحسب المطوّر هي استوديو صغير في تركيا (لم نتحقق منه بشكل مستقل).
+- السعر: مجاني للمقاطع حتى 10 دقائق، وPro بسعر $29 لمرة واحدة أو $5.99 شهريًا، مع استرداد خلال 30 يومًا على الترخيص لمرة واحدة؛ روجع في 22 ديسمبر 2026، والأسعار بالدولار الأمريكي.
+- الصيانة: صدر الإصدار 1.4.3 في 7 ديسمبر 2026، وهو الحادي عشر منذ الإطلاق في 1 سبتمبر 2026؛ فالمشروع يُحدَّث بنشاط، لكنه ما زال حديثًا.
+- [التنزيل لـ Windows](https://sablate.com/download) — ملف .exe، Windows 10 بنظام 64 بت أو أحدث، نحو 235 MB ونحو 0.9 GB من القرص بحسب صفحة التنزيل؛ وتوجد أيضًا صفحة في Microsoft Store
+- لم يُعثر على مستودع عام للشيفرة المصدرية
+- 1.4.3، صدر في 7 ديسمبر 2026 (سجل التغييرات)
+- مملوك؛ لم يُعثر على مستودع عام للشيفرة المصدرية
+- على حاسوبك بـ faster-whisper (وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon) وArgos وffmpeg؛ إنترنت للتنزيلات والتحديثات وفحوص الترخيص والإحصاءات
+- نعم، لكن أبطأ دون بطاقة NVIDIA أو جهاز Mac بمعالج Apple Silicon
+- بحسب صفحة «حول» في الموقع، يُطوَّر Sablate لدى FuumiSoft، التي تقدّم أيضًا FileArbor وVidray وPurge Uninstaller؛ ولا تذكر الصفحات التي قرأتها PromptQuorum أي دولة. ويصف المطوّر Furkan Bağcı شركة FuumiSoft بأنها استوديو مستقل صغير في تركيا، ولم تتحقق PromptQuorum من ذلك بشكل مستقل. وبحسب الوثائق لا ي
+- **التفريغ المحلي.** Whisper في أربع فئات (faster-whisper، وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon بحسب صفحة الأسعار)، مع تسريع تلقائي ببطاقة NVIDIA على Windows وتسريع Metal على أجهزة Mac بمعالجات Apple Silicon وعودة إلى المعالج المركزي.
+- **Cuts (الإصدار 1.2).** يكتشف فترات الصمت والموسيقى وضوضاء الخلفية وكلمات الحشو مثل «um» و«uh»؛ وتحتفظ بكل جزء أو تستبعده، وتُقصّ الصورة والصوت والترجمات معًا.
+- **Clean up voice (الإصدار 1.3).** يخفف ضوضاء المروحة والمكيّف والمرور والغرفة على حاسوبك، مع معاينة قبل/بعد مدتها 10 ثوانٍ وتصدير صوت فقط بصيغة .m4a.
+- **لغات الواجهة.** الإنجليزية والتركية، والصينية المبسّطة منذ الإصدار 1.4.0 بحسب سجل التغييرات.
+- **يشغّل التطبيق Whisper عبر faster-whisper، في أربع فئات.** تذكر الوثائق Fast (tiny، 78 MB) وBalanced (small، 486 MB) وAccurate (large-v3-turbo، 1.62 GB) وBest (large-v3، 3.09 GB)؛ وتعطي صفحة التنزيل نطاقًا من 75 MB إلى 2.9 GB. وبحسب المطوّر، تصفان الملفات نفسها: فالوثائق تحسب بالوحدات العشرية وصفحة
+- تُستخدم بطاقة NVIDIA تلقائيًا على Windows وتُنزَّل بيئة CUDA الخاصة بها عند أول استخدام. وتذكر صفحة التنزيل تسريع Metal على أجهزة Mac بمعالجات Apple Silicon والمعالج المركزي على أجهزة Mac بمعالجات Intel؛ وبحسب سجل تغييرات الإصدار 1.1.0 صار التفريغ على أجهزة Mac بمعالجات Apple Silicon أسرع بمقدار 3 إ
+- **تقول سياسة الخصوصية إن تطبيق سطح المكتب يعالج وسائطك محليًا وإن ملفات الصوت والفيديو لا تُرسَل إلى المطوّر.** وتحمل السياسة تاريخ ديسمبر 2026. وإذا فعّلت مزوّدًا سحابيًا بمفتاحك الخاص، فإن الصوت أو النص ينتقل مباشرة من جهازك إلى ذلك المزوّد وفق شروطه، ويذكر التطبيق ذلك في اللحظة نفسها.
+- ويظل الاتصال بالشبكة مستخدمًا في جوانب أخرى. تذكر الوثائق خمسة أنواع من الاتصالات الصادرة: فحص تحديث كل بضع ساعات، وفحص ترخيص مرة يوميًا تقريبًا في Pro، واستعلامًا عن سعر Pro الحالي عند فتح شاشة الشراء، وإحصاءات استخدام مجهولة، ونموذجًا اختياريًا لاقتراح الميزات. وتُرسل الإحصاءات إلى PostHog في الات
+- هو منتج مجاني جزئيًا ومملوك. تغطي الخطة المجانية مقاطع حتى 10 دقائق و3 مهام شهريًا مع سطر شكر أو علامة في الزاوية على المخرجات؛ وبحسب الوثائق تُنفَّذ أول مهمة تتجاوز 10 دقائق مهما كان طولها. وتكلّف Pro مبلغ $29 لمرة واحدة أو $5.99 شهريًا وتعمل على جهاز واحد في كل مرة؛ وبحسب الموقع تحديثات Pro مجانية
+- ليس نصيحة: يلخّص هذا القسم ما تقوله صفحات المطوّر عن الخصوصية والترخيص والسعر (قُرئت في 22 ديسمبر 2026). وهو ليس نصيحة أمنية ولا قانونية ولا نصيحة في حماية البيانات أو الشراء، ولم تتحقق PromptQuorum من هذه الأقوال. راجع سياسة الخصوصية وشروط الاستخدام الحالية لدى المطوّر، واستشر مختصًا إذا انطبقت علي
+- قرأ Furkan Bağcı، مطوّر Sablate لدى FuumiSoft، هذه المراجعة وكتب أنه قارنها بصفحات Sablate ولم يجد فيها خطأً تقنيًا. وأضاف من يصنع التطبيق (وقد ورد أعلاه)، وأوضح أن أحجام النماذج في صفحة الوثائق وصفحة التنزيل تصف الملفات نفسها بوحدات عشرية وثنائية. والملاحظة التالية بكلمات المطوّر نفسه، وليست تقييمً
+- لم يُعثر على مستودع عام للشيفرة المصدرية، لذا لا يمكن التحقق من الادعاء؛ ويظل التحديث والترخيص والإحصاءات تستخدم الشبكة.
+- حزم لغة Argos لكل زوج ولم يُذكر عدد الأزواج؛ ولا تُنشر أرقام للدقة، وتصف الشروط النتائج الآلية بأنها غير كاملة بطبيعتها.
+- أحد عشر إصدارًا بين 1 سبتمبر و7 ديسمبر 2026.
+- منتج حديث ولم نجد اختبارات عملية مستقلة له؛ ويُظهر سجل التغييرات إصلاحات متكررة.
+- Whisper والترجمة والدمج المنسّق في تطبيق واحد؛ مملوك
+- $24 لمرة واحدة (سعر الولايات المتحدة، 22 ديسمبر 2026)، مملوك
+- **من يحتاجون إلى تمييز المتحدثين أو ترجمات مباشرة.** يدرج المطوّر تمييز المتحدثين على أنه غير مدعوم ويصف مسار عمل قائمًا على الملفات؛ ولا تذكر الصفحات التي قرأناها الترجمة المباشرة، وتصف الشروط النتائج الآلية بأنها غير كاملة بطبيعتها.
+- **من يحتاجون إلى برنامج قابل للتدقيق.** لم يُعثر على مستودع عام للشيفرة المصدرية، ولا يمكن فحص ادعاءات الخصوصية.
+- يقول المطوّر نعم، بعد تنزيل نموذج الكلام وأي حزم لغة من Argos. وتحتاج Pro إلى اتصال مرة واحدة فقط للتفعيل؛ وبعدها يفحص التطبيق الترخيص مرة يوميًا تقريبًا عند توفر الاتصال، ويواصل العمل دونه بحسب الوثائق. وتحتاج التحديثات وإحصاءات الاستخدام أيضًا إلى اتصال. ولم تختبره PromptQuorum دون اتصال.
+- تقول سياسة الخصوصية إن ملفات الصوت والفيديو لا تُرسَل إلى المطوّر، إلا عندما تفعّل محركًا سحابيًا بمفتاحك الخاص؛ وعندئذ ينتقل الصوت أو النص إلى ذلك المزوّد. لم يُعثر على مستودع عام للشيفرة المصدرية ولم تفحص PromptQuorum حركة الشبكة؛ وهذا تصريح المطوّر وليس نصيحة أمنية.
+- نعم: لا تحتاج الخطة المجانية إلى حساب ولا إلى بطاقة ائتمان، لكنها تحدّ طول الفيديو بـ 10 دقائق والمهام بـ 3 شهريًا؛ وبحسب الوثائق تُنفَّذ أول مهمة تتجاوز 10 دقائق مهما كان طولها. ولا تُذكر تجربة منفصلة.
+- بحسب صفحة «حول» في الموقع، يُطوَّر Sablate لدى FuumiSoft، التي تصنع أيضًا FileArbor وVidray وPurge Uninstaller. ولا تذكر الصفحات التي قرأتها PromptQuorum أي دولة؛ ويصف المطوّر Furkan Bağcı شركة FuumiSoft بأنها استوديو مستقل صغير في تركيا، ولم تتحقق PromptQuorum من ذلك بشكل مستقل.
+- هل الترجمات النصية دقيقة بما يكفي للنشر دون مراجعة؟
+- لا ينشر المطوّر أرقامًا للدقة، وتصف شروط استخدامه التفريغ الآلي والترجمة الآلية بأنهما غير كاملين بطبيعتهما: راجع النص والتوقيت قبل النشر. وتصف مقالات عن تطبيقات أخرى مبنية على Whisper قيودًا مشابهة: فقد أشارت مجلة ألمانية إلى جمل مكررة عند فترات التوقف وعدم فصل المتحدثين (Macwelt، 2023)، ولاحظت مجل
+- بماذا يختلف Sablate عن أدوات الترجمة النصية عبر الإنترنت؟
+- تستقبل أدوات المتصفح مثل [Kapwing](https://www.kapwing.com/ar/subtitles/add-subtitles) ملفًا يُرفع عبر الإنترنت، وتقيّد الاستخدام المجاني، وبحسب صفحتها تضع علامة مائية على المخرجات المجانية، لكنها تكتشف المتحدثين المتعددين تلقائيًا. أما Sablate فيُبقي العمل على حاسوبك بحسب مطوّره، ولا يميّز المتحدثي
+- يناسب Sablate من يريد تحويل فيديو على حاسوب Windows أو Mac إلى ترجمات مترجمة ومنسّقة ومدمجة يبقى العمل فيها، بحسب المطوّر، على حاسوبه، ويقبل برنامجًا مملوكًا. وله خطة مجانية صالحة للاستخدام وسعر Pro لمرة واحدة وإصدار حديث (الإصدار 1.4.3 في 7 ديسمبر 2026).
+- التحفظات تخص النطاق وإمكانية التحقق: لا نسخة لنظام Linux أو للجوال، ولا تمييز للمتحدثين، ولم يُعثر على مستودع عام للشيفرة المصدرية، ومطوّر (FuumiSoft) لا يذكر دولته إلا المطوّر نفسه، وادعاءات خصوصية لم تتمكن PromptQuorum من فحصها، ومنتج أُطلق في 1 سبتمبر 2026. جرّب الخطة المجانية على مقطع قصير قبل ا
+- [سجل التغييرات](https://sablate.com/changelog) — تاريخ الإصدارات؛ الإصدار 1.4.3 بتاريخ 7 ديسمبر 2026.
+- [سياسة الخصوصية](https://sablate.com/legal/privacy) — التعامل مع البيانات، بتاريخ ديسمبر 2026.
+- [صفحة حول](https://sablate.com/about) — اسم الجهة المطوّرة.
+- [صفحة الأسعار](https://sablate.com/pricing) — الخطط والأسعار، روجعت في 22 ديسمبر 2026.
+- [Kapwing: مولّد ترجمات تلقائي](https://www.kapwing.com/ar/subtitles/add-subtitles) — منافس يعمل في المتصفح، استُخدم للمقارنة مع الأدوات السحابية.
+- [Macwelt: من الصوت إلى نص بتطبيقات Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — دليل من مجلة ألمانية عام 2023 عن تطبيق Whisper آخر.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — اختبار من مجلة يابانية عام 2024 لتطبيق Whisper آخر.
+- Sablate는 Windows와 Mac용 부분 유료(프리미엄 모델) 독점 자막 앱입니다. 동영상을 넣으면 개발사에 따르면 OpenAI의 Whisper 모델로 사용자의 컴퓨터에서 음성을 받아쓰고, 번역 레이어를 추가하며, 타이밍을 편집할 수 있고, 스타일이 적용된 자막을 영상에 번인(burn-in)합니다. 이 리뷰는 개발사의 웹사이트, 변경 내역, 개인정보 처리방침이 밝히는 내용과 페이지들이 서로 어긋나는 부분, 그리고 디렉터리의 다른 자막·전사 도구와의 비교를 정리합니다.
+- **Sablate는 개발사에 따르면 받아쓰기, 번역, 자막 렌더링을 사용자의 컴퓨터에서 처리하며 영상을 업로드하지 않는 Windows·Mac용 독점 자막 앱입니다.** 다만 업데이트, 라이선스 확인, 개발사가 익명이라고 설명하는 사용 통계에는 네트워크를 사용합니다. 무료 플랜은 10분 이하 영상을 지원하고, Pro는 일회성 $29 또는 월 $5.99입니다. 이 리뷰는 개발사의 공개 웹사이트, 변경 내역, 문서, 개인정보 처리방침에 근거하며 직접 사용해 본 테스트는 아닙니다.
+- 개발사에 따르면 그렇습니다. 음성 인식은 Whisper(faster-whisper, Apple Silicon Mac에서는 whisper.cpp), 오프라인 번역은 Argos, 자막 렌더링은 ffmpeg로 모두 Windows PC 또는 Mac에서 실행되며, 오디오와 영상은 개발사로 전송되지 않습니다. OpenAI, ElevenLabs, DeepL, Claude 같은 클라우드 엔진은 선택 사항이며 Pro 전용이고 본인의 API 키가 필요합니다. 다만 앱은 업데이트 확인, 하루 한 번의 Pro 라이선스 확인, Pro 가격 조회, 개발사가
+- 동영상 또는 오디오 파일을 넣으면 시간 정보가 붙은 전사본이 만들어지고, 번역 레이어를 추가한 뒤 타임라인에서 편집하여 .srt, .vtt, .txt, .ass, 오디오 전용 .m4a 또는 번인된 .mp4로 내보낼 수 있습니다.
+- Whisper 품질 등급은 Fast(78 MB)부터 Best(3.09 GB)까지 4종이며, NVIDIA GPU 또는 Apple Silicon Mac의 GPU가 있으면 자동으로 사용하고 없으면 CPU를 사용합니다.
+- 버전 1.2와 1.3에서 편집 도구가 추가되었습니다. Cuts는 무음과 군말을 제거하고, Clean up voice는 팬과 실내 소음을 줄입니다.
+- 라이선스와 개발사: 독점 소프트웨어이며 공개 소스 저장소는 찾지 못했습니다. 웹사이트의 소개 페이지에 따르면 FuumiSoft가 만들었습니다. 페이지에는 국가가 나와 있지 않으며, 개발자에 따르면 튀르키예의 소규모 스튜디오입니다(독립적으로 확인하지 않았습니다).
+- 가격: 10분 이하 영상은 무료이고, Pro는 일회성 $29 또는 월 $5.99이며 일회성 라이선스에는 30일 환불이 있습니다. 2026년 12월 22일에 확인했으며 가격은 미국 달러로 표시됩니다.
+- 유지보수: 버전 1.4.3이 2026년 12월 7일에 출시되었으며, 2026년 9월 1일 공개 이후 11번째 버전입니다. 활발히 업데이트되고 있지만 아직 새로운 제품입니다.
+- [Windows용 다운로드](https://sablate.com/ko/download) — .exe, Windows 10 64비트 이상, 다운로드 페이지 기준 약 235 MB, 디스크 약 0.9 GB. Microsoft Store 페이지도 있습니다
+- [Mac용 다운로드](https://sablate.com/ko/download) — .dmg, macOS 12 이상, Apple Silicon용과 Intel용 빌드가 별도로 제공됨
+- [플랜 보기](https://sablate.com/ko/pricing) — 계정과 신용카드 불필요
+- [변경 내역](https://sablate.com/ko/changelog)
+- [sablate.com](https://sablate.com/ko)
+- [Sablate 개인정보 처리방침](https://sablate.com/ko/legal/privacy)
+- 1.4.3, 2026년 12월 7일 출시(변경 내역)
+- 컴퓨터에서 faster-whisper(Apple Silicon Mac에서는 whisper.cpp), Argos, ffmpeg로 실행, 다운로드, 업데이트, 라이선스 확인, 통계 전송에는 인터넷 사용
+- 예, NVIDIA GPU나 Apple Silicon Mac이 없으면 더 느림
+- 웹사이트의 소개 페이지에 따르면 Sablate는 FuumiSoft가 만들며, 이 회사는 FileArbor, Vidray, Purge Uninstaller도 만듭니다. PromptQuorum이 확인한 페이지에는 국가가 나와 있지 않습니다. 개발자 Furkan Bağcı는 FuumiSoft를 튀르키예의 소규모 독립 스튜디오라고 설명하며, PromptQuorum은 이를 독립적으로 확인하지 않았습니다. 문서에 따르면 YouTube 다운로드, 더빙, 음성 생성, 자동 클립 생성, 화자 구분은 하지 않습니다. 반면 Cuts 기능은 본인의 영상
+- [다운로드 페이지](https://sablate.com/ko/download)에서 Windows용 .exe 또는 Mac용 .dmg를 내려받습니다. 무료 플랜에는 계정이 필요하지 않습니다.
+- **로컬 받아쓰기.** Whisper를 4개 등급으로 제공하며(요금 페이지에 따르면 faster-whisper, Apple Silicon Mac에서는 whisper.cpp), Windows에서는 NVIDIA GPU 가속, Apple Silicon Mac에서는 Metal 가속을 자동으로 사용하고 없으면 CPU로 전환합니다.
+- **Cuts(버전 1.2).** 무음, 음악, 배경 소음, "um"·"uh" 같은 군말을 감지하며, 구간별로 남길지 뺄지 고를 수 있습니다. 영상, 소리, 자막이 함께 잘립니다.
+- **Clean up voice(버전 1.3).** 팬, 에어컨, 교통, 실내 소음을 컴퓨터에서 줄여 주며, 10초 전후 비교 미리듣기와 오디오 전용 .m4a 내보내기를 지원합니다.
+- **인터페이스 언어.** 영어와 튀르키예어에 더해, 변경 내역에 따르면 버전 1.4.0부터 중국어 간체를 지원합니다.
+- **앱은 faster-whisper를 통해 Whisper를 실행하며 등급은 4종입니다.** 문서에는 Fast(tiny, 78 MB), Balanced(small, 486 MB), Accurate(large-v3-turbo, 1.62 GB), Best(large-v3, 3.09 GB)가 나오며, 다운로드 페이지는 75 MB에서 2.9 GB까지의 범위로 안내합니다. 개발자에 따르면 둘 다 같은 파일을 가리키며, 문서는 10진 단위로, 다운로드 페이지는 2진 단위로 표기한 것입니다. 무료에는 Fast와 Balanced가 포함되고, Pro
+- NVIDIA GPU가 있으면 Windows에서 자동으로 사용하며 CUDA 런타임은 처음 사용할 때 내려받습니다. 다운로드 페이지는 Apple Silicon Mac에서는 Metal GPU 가속, Intel Mac에서는 CPU를 안내합니다. 버전 1.1.0 변경 내역에 따르면 Apple Silicon Mac의 받아쓰기는 개발사 자체의 M4 테스트에서 3배에서 4배 빨라졌습니다. 지원되는 GPU가 없으면 앱은 CPU에서 실행됩니다. 사이트에는 RAM이나 GPU 최소 사양이 나와 있지 않으며, 다운로드 페이지에 따르면 Windows 앱은 
+- **개인정보 처리방침에 따르면 데스크톱 애플리케이션은 미디어를 로컬에서 처리하며, 오디오와 영상 파일은 개발사로 전송되지 않습니다.** 방침의 날짜는 2026년 12월입니다. 본인의 키로 클라우드 제공업체를 켜면 오디오나 텍스트가 내 컴퓨터에서 그 제공업체로 직접 전송되어 해당 업체의 약관을 따르며, 앱은 그 시점에 이를 안내합니다.
+- 다른 부분에서는 여전히 네트워크가 사용됩니다. 문서에는 다섯 종류의 외부 통신이 나와 있습니다. 몇 시간마다 하는 업데이트 확인, Pro에서 하루 한 번 정도 하는 라이선스 확인, 구매 화면을 열 때 하는 Pro 현재 가격 조회, 익명 사용 통계, 선택형 기능 제안 양식입니다. 통계는 EU에 있는 PostHog로 전송되며, 방침에 따르면 기기에 저장된 무작위 식별자, 앱 버전, 시스템과 프로세서 종류, 설치 방식, 앱과 시스템 언어, 플랜, GPU 유무, 모델·음성 언어·오류 종류 같은 작업 이벤트를 포함합니다. 방침은 오디오, 영
+- 부분 유료(프리미엄 모델)의 독점 제품입니다. 무료 플랜은 10분 이하 영상과 월 3건의 작업까지이며 내보낸 결과물에 크레딧 문구나 모서리 표시가 들어갑니다. 문서에 따르면 10분을 넘는 첫 작업은 길이와 상관없이 실행됩니다. Pro는 일회성 $29 또는 월 $5.99이며 한 번에 한 기기에서만 활성화되고, 사이트에 따르면 Pro 업데이트는 무료입니다. 가격은 2026년 12월 22일에 확인했으며, 사이트의 모든 현지어 페이지에서 미국 달러로만 표시되고 원화 가격은 없습니다. VAT는 언급하지 않습니다. 일회성 라이선스에는 30일 
+- 조언이 아닙니다. 이 섹션은 개인정보, 라이선스, 가격에 대해 개발사 페이지가 밝히는 내용(2026년 12월 22일 확인)을 요약한 것입니다. 보안, 데이터 보호, 법률, 구매에 관한 조언이 아니며 PromptQuorum은 이 주장들을 검증하지 않았습니다. 개발사의 최신 개인정보 처리방침과 이용 약관을 확인하시고, 소속 조직이나 국가의 규정이 적용되면 전문가와 상담하십시오.
+- FuumiSoft에서 Sablate를 개발하는 Furkan Bağcı는 이 리뷰를 읽고 Sablate 페이지와 대조해 보았으며 기술적으로 틀린 점을 찾지 못했다고 썼습니다. 그는 앱을 만드는 곳(위에 반영됨)을 알려 주었고, 문서 페이지와 다운로드 페이지의 모델 크기는 같은 파일을 각각 10진 단위와 2진 단위로 표기한 것이라고 설명했습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다. PromptQuorum은 이 앱을 실행해 보지 않았습니다. 그가 읽은 것은 2026년 11월 6일에 게시된 
+- 공개 소스 저장소는 찾지 못해 이 주장은 검증할 수 없고, 업데이트, 라이선스, 통계 전송에는 여전히 네트워크가 사용됩니다.
+- Argos 언어 팩은 언어쌍마다 따로이고 언어쌍 수는 명시되지 않으며, 정확도 수치도 공개되어 있지 않습니다. 이용 약관은 자동 결과가 본질적으로 완벽하지 않다고 밝힙니다.
+- 2026년 9월 1일부터 12월 7일 사이에 11번 릴리스되었습니다.
+- 출시된 지 얼마 안 된 제품이며 독립적인 직접 사용 리뷰는 찾지 못했습니다. 변경 내역에는 잦은 수정이 나옵니다.
+- Whisper, 번역, 스타일 번인을 한 앱에서 처리, 독점
+- 일회성 ₩39,000(한국 App Store, 2026년 12월 22일 확인), 독점
+- **화자 구분이나 실시간 자막이 필요한 사람.** 개발사는 화자 구분을 미지원으로 표기하고 파일 기반 작업 흐름을 설명하며, 확인한 페이지에는 실시간 자막 언급이 없습니다. 이용 약관은 자동 결과가 본질적으로 완벽하지 않다고 밝힙니다.
+- **감사 가능한 소프트웨어가 필요한 사람.** 공개 소스 저장소를 찾지 못해 개인정보 보호 주장을 직접 확인할 수 없습니다.
+- 개발사는 음성 모델과 Argos 언어 팩을 내려받고 나면 그렇다고 밝힙니다. Pro 라이선스는 활성화할 때 한 번만 연결이 필요하며, 이후 온라인일 때 하루 한 번 정도 라이선스를 확인하고 문서에 따르면 연결이 없어도 앱은 계속 작동합니다. 업데이트와 사용 통계에도 연결이 필요합니다. PromptQuorum은 오프라인에서 테스트하지 않았습니다.
+- 개인정보 처리방침에 따르면 본인의 키로 클라우드 엔진을 켜는 경우를 제외하고 오디오와 영상 파일은 개발사로 전송되지 않으며, 켜면 오디오나 텍스트가 해당 제공업체로 전송됩니다. 공개 소스 저장소는 찾지 못했고 PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다. 이는 개발사의 설명이며 보안 조언이 아닙니다.
+- 네, 무료 플랜은 계정이나 신용카드가 필요 없지만 영상 길이는 10분, 작업은 월 3건으로 제한됩니다. 문서에 따르면 10분을 넘는 첫 작업은 길이와 상관없이 실행됩니다. 별도의 체험판은 언급되어 있지 않습니다.
+- 웹사이트의 소개 페이지에 따르면 Sablate는 FuumiSoft가 만들며, 이 회사는 FileArbor, Vidray, Purge Uninstaller도 만듭니다. PromptQuorum이 확인한 페이지에는 국가가 나와 있지 않으며, 개발자 Furkan Bağcı는 FuumiSoft를 튀르키예의 소규모 독립 스튜디오라고 설명합니다. PromptQuorum은 이를 독립적으로 확인하지 않았습니다.
+- 자막을 확인 없이 게시해도 될 만큼 정확한가요?
+- 개발사는 정확도 수치를 공개하지 않으며, 이용 약관도 자동 받아쓰기와 기계 번역이 본질적으로 완벽하지 않다고 밝히므로 게시 전에 텍스트와 타이밍을 확인하십시오. 한국어 자막은 길이도 확인해야 합니다. Whisper Notes의 일본어 가이드는 일본어·중국어·한국어 자막을 한 줄 약 21자 이내, 최대 2줄, 한 자막 최대 7초로 나누는 것을 일반적인 기준으로 제시합니다. Sablate 문서는 한 줄을 최대 42자로 나눌 수 있다고 하지만 한글을 어떻게 세는지는 밝히지 않으므로, 한국어에서는 줄 길이를 직접 확인해야 합니다. 또한 S
+- Sablate는 클라우드 자막 도구와 어떻게 다른가요?
+- [Kapwing](https://www.kapwing.com/ko/subtitles/add-subtitles)처럼 브라우저에서 쓰는 도구는 온라인으로 업로드한 파일을 받고, 무료 사용을 제한하며, 해당 페이지에 따르면 무료 내보내기에 워터마크가 붙지만 여러 화자를 자동으로 감지합니다. Sablate는 개발사에 따르면 작업을 사용자의 컴퓨터에 두며 화자 구분은 없습니다. 녹화물을 어디로 보내도 되는지, 화자 구분이 필요한지에 따라 고르십시오.
+- Windows PC나 Mac의 영상을 번역되고 스타일이 적용된 번인 자막으로 만들고 싶고, 개발사에 따르면 작업이 사용자의 컴퓨터 안에서 이루어지며, 독점 소프트웨어를 받아들일 수 있다면 Sablate가 잘 맞습니다. 쓸 만한 무료 플랜, 일회성 Pro 가격, 최근 릴리스(2026년 12월 7일의 버전 1.4.3)가 있습니다.
+- 주의할 점은 범위와 검증 가능성입니다. Linux나 모바일 버전이 없고, 화자 구분이 없으며, 공개 소스 저장소를 찾지 못했고, 개발사(FuumiSoft)의 국가는 개발자만 밝히고 있으며, PromptQuorum이 확인하지 못한 개인정보 보호 주장이 있고, 2026년 9월 1일에 출시된 제품입니다. 구매 전에 짧은 영상 하나로 무료 플랜을 써 보시고, 게시 전에 모든 자막을 확인하십시오.
+- [Sablate 공식 사이트](https://sablate.com/ko) — 기능과 가격.
+- [다운로드 페이지](https://sablate.com/ko/download) — 플랫폼과 시스템 요구 사항.
+- [문서](https://sablate.com/ko/docs) — 모델, 형식, 네트워크 호출, FAQ.
+- [변경 내역](https://sablate.com/ko/changelog) — 버전 기록, 버전 1.4.3의 날짜는 2026년 12월 7일.
+- [개인정보 처리방침](https://sablate.com/ko/legal/privacy) — 데이터 처리, 날짜는 2026년 12월.
+- [이용 약관](https://sablate.com/ko/legal/terms) — 라이선스, 환불, 기기 관련 약관.
+- [소개 페이지](https://sablate.com/about) — 개발사 이름.
+- [요금 페이지](https://sablate.com/pricing) — 플랜과 가격, 2026년 12월 22일 확인.
+- [Kapwing: 자동 자막 생성기](https://www.kapwing.com/ko/subtitles/add-subtitles) — 클라우드 비교에 사용한 브라우저 기반 경쟁 도구.
+- [Whisper Notes: 동영상에서 SRT로(오프라인)](https://whispernotes.app/ja/video-to-srt-offline) — 일본어·중국어·한국어 자막의 줄 길이 기준(일본어 페이지).
+- [Macwelt: Whisper 앱으로 오디오를 텍스트로](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023년 독일 잡지가 다른 Whisper 앱을 다룬 가이드.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024년 일본 잡지가 다른 Whisper 앱을 시험한 글.
+
+## 2026-12-22 (vs origin/main)
+- Sablate is a freemium, proprietary subtitle app for Windows and Mac: you drop in a video and, per its maker, it transcribes the speech with OpenAI's Whisper model on your own computer, adds translation layers, lets you edit the timing, and burns styled captions into the video. This review covers wha
+- **Sablate is a proprietary subtitle app for Windows and Mac that, per its maker, transcribes, translates and renders captions on your own computer without uploading your video.** It still uses the network for updates, license checks and usage statistics that the maker describes as anonymous. A free 
+- According to its maker, yes: transcription runs with Whisper (faster-whisper, and whisper.cpp on Apple Silicon Macs), offline translation with Argos and caption rendering with ffmpeg, all on your Windows PC or Mac, and audio and video are not uploaded to the maker. Cloud engines such as OpenAI, Elev
+- Drop in a video or audio file, get a timed transcript, add translation layers, edit in a timeline, then export .srt, .vtt, .txt, .ass, .m4a audio or a burned-in .mp4.
+- Four Whisper quality tiers from Fast (78 MB) to Best (3.09 GB); an NVIDIA GPU or an Apple Silicon Mac's graphics chip is used automatically, otherwise the CPU.
+- Editing tools added in versions 1.2 and 1.3: Cuts removes silences and filler sounds, and Clean up voice turns down fan and room noise.
+- License and maker: proprietary, with no public source repository found; made by FuumiSoft, per the website's About page. The pages name no country; per the developer it is a small studio in Turkey (not independently verified).
+- Price: free for videos up to 10 minutes, Pro for $29 once or $5.99 a month, with a 30-day refund on the one-time license; checked on 22 December 2026, listed in US dollars.
+- Maintenance: version 1.4.3 was released on 7 December 2026, the 11th release since the launch on 1 September 2026, so the project is actively updated but young.
+- [Download for Windows](https://sablate.com/download) — .exe, Windows 10 64-bit or newer, about 235 MB and about 0.9 GB of disk per the download page; a Microsoft Store listing is also offered
+- No public source repository found
+- 1.4.3, released 7 December 2026 (changelog)
+- Proprietary; no public source repository found
+- On your computer with faster-whisper (whisper.cpp on Apple Silicon Macs), Argos and ffmpeg; internet for downloads, updates, license checks and statistics
+- Yes, slower without an NVIDIA GPU or an Apple Silicon Mac
+- Per the website's About page, Sablate is made by FuumiSoft, which also lists FileArbor, Vidray and Purge Uninstaller; the pages PromptQuorum read name no country. The developer, Furkan Bağcı, describes FuumiSoft as a small independent software studio in Turkey, which PromptQuorum has not verified in
+- **Local transcription.** Whisper in four tiers (faster-whisper, plus whisper.cpp on Apple Silicon Macs per the pricing page), with automatic NVIDIA GPU acceleration on Windows, Metal acceleration on Apple Silicon Macs and a CPU fallback.
+- **Cuts (version 1.2).** Finds silences, music, background noise and filler sounds such as "um"; you keep or drop each part, and picture, sound and subtitles are cut together.
+- **Clean up voice (version 1.3).** Turns down fan, air-conditioning, traffic and room noise on your computer, with a 10-second before-and-after preview and audio-only .m4a export.
+- **Interface languages.** English and Turkish, plus Simplified Chinese since version 1.4.0, per the changelog.
+- **The app runs Whisper through faster-whisper, with four tiers.** The documentation names Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) and Best (large-v3, 3.09 GB); the download page gives a range of 75 MB to 2.9 GB. Per the developer, both describe the same files
+- An NVIDIA GPU is used automatically on Windows, and its CUDA runtime downloads on first use. The download page lists Metal GPU acceleration on Apple Silicon Macs and the CPU on Intel Macs, and the changelog for version 1.1.0 says transcription on Apple Silicon Macs became 3 to 4 times faster in the 
+- **The privacy policy says the desktop application processes your media locally and that your audio and video files are not uploaded to the maker.** The policy is dated December 2026. If you switch on a cloud provider with your own key, the audio or text goes straight from your machine to that provid
+- The network is still used elsewhere. The documentation lists five kinds of outbound call: an update check every few hours, a license check about once a day on Pro, a lookup of the current Pro price when the buying screen opens, anonymous usage statistics and an optional feature-suggestion form. The 
+- It is a freemium, proprietary product. Free covers videos up to 10 minutes and 3 jobs a month with a credit line or corner mark on exports; the documentation adds that the first job past the 10-minute limit runs at any length. Pro costs $29 once or $5.99 a month and is active on one device at a time
+- Not advice: this section summarizes what the maker's pages say about privacy, license and price, read on 22 December 2026. It is not security, privacy-compliance, legal or purchase advice, and PromptQuorum has not verified the claims. Check the maker's current privacy policy and terms, and ask a qua
+- Furkan Bağcı, the developer of Sablate at FuumiSoft, read this review and wrote that he checked it against the Sablate pages and found nothing technically wrong. He added who makes the app (now stated above) and explained that the model sizes on the documentation page and the download page describe 
+- No public source repository was found, so the claim cannot be checked; update, license and statistics calls still use the network.
+- Argos language packs are per pair and no pair count is stated; no accuracy figures are published, and the terms call automatic output inherently imperfect.
+- Eleven releases between 1 September and 7 December 2026.
+- A young product with no independent hands-on reviews found; the changelog shows frequent fixes.
+- Whisper, translation and styled burn-in in one app; proprietary
+- $24 once (US price, checked 22 December 2026), proprietary
+- **Anyone who needs speaker labels, live captions or human-checked transcripts.** The maker lists speaker labels as not supported and describes a file-based workflow; the pages PromptQuorum read do not mention live captioning, and the terms call automatic output inherently imperfect.
+- **Anyone who needs auditable software.** No public source repository was found, so the privacy claims cannot be inspected.
+- The maker says yes, once the speech model and any Argos language packs are downloaded. A Pro license needs a connection once, to activate; it is then re-checked roughly daily while you are online and, per the docs, the app keeps working when it cannot reach the server. Updates and usage statistics a
+- The privacy policy says your audio and video are not uploaded to the maker, except when you enable a cloud engine with your own key, in which case audio or text goes to that provider. No public source repository was found and PromptQuorum did not inspect network traffic; this is the maker's statemen
+- Yes: the free plan has no account or credit card, but it limits video length to 10 minutes and jobs to 3 a month; per the documentation, the first job past the 10-minute limit runs at any length. No separate trial is mentioned.
+- The website's About page says Sablate is made by FuumiSoft, which also makes FileArbor, Vidray and Purge Uninstaller. The pages PromptQuorum read name no country; the developer, Furkan Bağcı, describes FuumiSoft as a small independent studio in Turkey, which PromptQuorum has not verified independent
+- Are the subtitles accurate enough to publish without checking?
+- The maker publishes no accuracy figures, and its terms call automatic transcription and machine translation inherently imperfect, so read the text and the timing before you publish. Reviews of other Whisper-based apps describe similar limits: a German magazine reported sentences repeated at pauses a
+- How does Sablate differ from cloud subtitle tools?
+- Browser-based tools such as [Kapwing](https://www.kapwing.com/subtitles/add-subtitles) take an uploaded file, limit free usage and, per their page, add a watermark to free exports, but they detect several speakers automatically. Sablate keeps the work on your computer, per its maker, and has no spea
+- Sablate is a good fit if you want to turn video on a Windows PC or Mac into translated, styled, burned-in captions where, per the maker, the work stays on your own computer, and you accept proprietary software. It has a usable free tier, a one-time Pro price and a recent release (version 1.4.3, 7 De
+- The caveats are scope and verifiability: no Linux or mobile version, no speaker labels, no public source repository, a maker (FuumiSoft) whose country only the developer names, privacy claims that PromptQuorum could not check and a product that launched on 1 September 2026. Try the free plan on a sh
+- [Changelog](https://sablate.com/changelog) — version history; version 1.4.3 dated 7 December 2026.
+- [Privacy policy](https://sablate.com/legal/privacy) — data handling, dated December 2026.
+- [About page](https://sablate.com/about) — maker name.
+- [Pricing page](https://sablate.com/pricing) — plans and prices, checked 22 December 2026.
+- [Kapwing: auto subtitle generator](https://www.kapwing.com/subtitles/add-subtitles) — a browser-based competitor, used for the cloud comparison.
+- [Macwelt: audio to text with Whisper apps](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023 German magazine guide to a different Whisper app.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024 Japanese magazine test of a different Whisper app.
+- Sablate ist eine proprietäre Freemium-App für Windows und Mac: Sie ziehen ein Video hinein, die App transkribiert laut Hersteller die Sprache mit OpenAIs Whisper-Modell auf Ihrem eigenen Computer, ergänzt Übersetzungsebenen, lässt Sie das Timing bearbeiten und brennt gestaltete Untertitel ins Video 
+- **Sablate ist eine proprietäre Untertitel-App für Windows und Mac, die laut Hersteller auf Ihrem eigenen Computer transkribiert, übersetzt und Untertitel rendert ohne Ihr Video hochzuladen.** Das Netzwerk nutzt es dennoch für Updates, Lizenzprüfungen und eine Nutzungsstatistik, die der Hersteller al
+- Laut Hersteller ja: Die Transkription läuft mit Whisper (faster-whisper, auf Macs mit Apple Silicon whisper.cpp), die Offline-Übersetzung mit Argos und das Rendern der Untertitel mit ffmpeg, alles auf Ihrem Windows-PC oder Mac, und Audio und Video werden nicht an den Hersteller hochgeladen. Cloud-Di
+- Video- oder Audiodatei hineinziehen, ein zeitgestempeltes Transkript erhalten, Übersetzungsebenen ergänzen, in einer Zeitleiste bearbeiten und dann .srt, .vtt, .txt, .ass, .m4a-Audio oder ein eingebranntes .mp4 exportieren.
+- Vier Whisper-Qualitätsstufen von Fast (78 MB) bis Best (3,09 GB); eine NVIDIA-GPU oder die Grafikeinheit eines Macs mit Apple Silicon wird automatisch genutzt, sonst die CPU.
+- Bearbeitungswerkzeuge der Versionen 1.2 und 1.3: Cuts entfernt Stille und Füllgeräusche, und Clean up voice dämpft Lüfter- und Raumgeräusche.
+- Lizenz und Hersteller: proprietär, ohne öffentliches Quellcode-Repository; laut About-Seite der Website von FuumiSoft. Die Seiten nennen kein Land; laut Entwickler ist es ein kleines Studio in der Türkei (nicht unabhängig geprüft).
+- Preis: kostenlos für Videos bis 10 Minuten, Pro für $29 einmalig oder $5.99 im Monat, mit 30 Tagen Erstattungsmöglichkeit auf die Einmal-Lizenz laut Hersteller; geprüft am 22. Dezember 2026, Preise in US-Dollar.
+- Pflege: Version 1.4.3 erschien am 7. Dezember 2026 und ist das 11. Release seit dem Start am 1. September 2026, das Projekt wird also aktiv aktualisiert, ist aber jung.
+- [Download für Windows](https://sablate.com/de/download) — .exe, Windows 10 64-Bit oder neuer, etwa 235 MB und etwa 0,9 GB Speicherplatz laut Download-Seite; zusätzlich gibt es einen Eintrag im Microsoft Store
+- [Download für Mac](https://sablate.com/de/download) — .dmg, macOS 12 oder neuer, getrennte Builds für Apple Silicon und Intel
+- [Tarife ansehen](https://sablate.com/de/pricing) — kein Konto und keine Kreditkarte
+- [Änderungsprotokoll](https://sablate.com/de/changelog)
+- [sablate.com](https://sablate.com/de)
+- [Datenschutzerklärung von Sablate](https://sablate.com/de/legal/privacy)
+- Kein öffentliches Quellcode-Repository gefunden
+- 1.4.3, veröffentlicht am 7. Dezember 2026 (Änderungsprotokoll)
+- Proprietär; kein öffentliches Quellcode-Repository gefunden
+- Auf Ihrem Computer mit faster-whisper (auf Macs mit Apple Silicon whisper.cpp), Argos und ffmpeg; Internet für Downloads, Updates, Lizenzprüfungen und Statistik
+- Ja, ohne NVIDIA-GPU oder Apple-Silicon-Mac langsamer
+- Laut der About-Seite der Website stammt Sablate von FuumiSoft, das auch FileArbor, Vidray und Purge Uninstaller anbietet; die von PromptQuorum gelesenen Seiten nennen kein Land. Der Entwickler Furkan Bağcı beschreibt FuumiSoft als kleines unabhängiges Softwarestudio in der Türkei, was PromptQuorum n
+- Laden Sie auf der [Download-Seite](https://sablate.com/de/download) die Windows-.exe oder die Mac-.dmg herunter; der kostenlose Tarif braucht kein Konto.
+- **Lokale Transkription.** Whisper in vier Stufen (faster-whisper, auf Macs mit Apple Silicon laut Preisseite zusätzlich whisper.cpp), unter Windows mit automatischer NVIDIA-GPU-Beschleunigung, auf Macs mit Apple Silicon mit Metal-Beschleunigung und CPU-Ausweichlösung.
+- **Cuts (Version 1.2).** Findet Stille, Musik, Hintergrundgeräusche und Füllgeräusche wie „um“ und „uh“; Sie behalten oder verwerfen jeden Abschnitt, und Bild, Ton und Untertitel werden gemeinsam geschnitten.
+- **Clean up voice (Version 1.3).** Dämpft Lüfter-, Klimaanlagen-, Verkehrs- und Raumgeräusche auf Ihrem Computer, mit einer 10-Sekunden-Vorschau vorher und nachher und einem Export nur des Tons als .m4a.
+- **Oberflächensprachen.** Englisch und Türkisch, seit Version 1.4.0 laut Änderungsprotokoll auch vereinfachtes Chinesisch.
+- **Die App führt Whisper über faster-whisper aus, mit vier Stufen.** Die Dokumentation nennt Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1,62 GB) und Best (large-v3, 3,09 GB); die Download-Seite nennt eine Spanne von 75 MB bis 2,9 GB. Laut Entwickler beschreiben beide dies
+- Eine NVIDIA-GPU wird unter Windows automatisch genutzt, und ihre CUDA-Laufzeit wird beim ersten Einsatz heruntergeladen. Die Download-Seite nennt Metal-GPU-Beschleunigung auf Macs mit Apple Silicon und die CPU auf Intel-Macs, und laut Änderungsprotokoll zu Version 1.1.0 wurde die Transkription auf A
+- **Die Datenschutzerklärung sagt, die Desktop-Anwendung verarbeite Ihre Medien lokal, und Ihre Audio- und Videodateien würden nicht an den Hersteller hochgeladen.** Die Erklärung ist auf Dezember 2026 datiert. Wenn Sie einen Cloud-Anbieter mit Ihrem eigenen Schlüssel aktivieren, gehen Audio oder Text
+- Das Netzwerk wird dennoch an anderer Stelle genutzt. Die Dokumentation nennt fünf Arten ausgehender Aufrufe: eine Update-Prüfung alle paar Stunden, eine Lizenzprüfung etwa einmal täglich in Pro, eine Abfrage des aktuellen Pro-Preises beim Öffnen des Kaufbildschirms, anonyme Nutzungsstatistik und ein
+- Es ist ein proprietäres Freemium-Produkt. Kostenlos deckt Videos bis 10 Minuten und 3 Aufträge im Monat ab, mit einem Credit-Hinweis oder einer Eckenmarkierung auf den Exporten; laut Dokumentation läuft der erste Auftrag über 10 Minuten hinaus in beliebiger Länge. Pro kostet $29 einmalig oder $5.99 
+- Kein Rat: Dieser Abschnitt fasst zusammen, was die Seiten des Herstellers zu Datenschutz, Lizenz und Preis sagen (gelesen am 22. Dezember 2026). Er ist keine Sicherheits-, Datenschutz-, Rechts- oder Kaufberatung, und PromptQuorum hat die Angaben nicht geprüft. Lesen Sie die aktuelle Datenschutzerklä
+- Furkan Bağcı, Entwickler von Sablate bei FuumiSoft, hat diese Rezension gelesen und geschrieben, er habe sie mit den Sablate-Seiten abgeglichen und nichts technisch Falsches gefunden. Er ergänzte, wer hinter der App steht (jetzt oben genannt), und erklärte, dass die Modellgrößen auf der Dokumentatio
+- Es wurde kein öffentliches Quellcode-Repository gefunden, die Aussage lässt sich also nicht prüfen; Update-, Lizenz- und Statistik-Aufrufe nutzen weiterhin das Netzwerk.
+- Argos-Sprachpakete gibt es pro Paar, und die Zahl der Paare wird nicht genannt; Genauigkeitswerte werden nicht veröffentlicht, und die Nutzungsbedingungen nennen automatische Ergebnisse grundsätzlich fehlerbehaftet.
+- Elf Releases zwischen dem 1. September und dem 7. Dezember 2026.
+- Ein junges Produkt, zu dem keine unabhängigen Praxisberichte gefunden wurden; das Änderungsprotokoll zeigt häufige Korrekturen.
+- Whisper, Übersetzung und gestaltetes Einbrennen in einer App; proprietär
+- 29 € einmalig (App Store DE, 22.12.2026), proprietär
+- **Alle, die Sprecherzuordnung, Live-Untertitel oder von Menschen geprüfte Transkripte brauchen.** Der Hersteller führt Sprecherzuordnung als nicht unterstützt auf und beschreibt einen dateibasierten Ablauf; Live-Untertitel werden auf den gelesenen Seiten nicht erwähnt, und die Nutzungsbedingungen ne
+- **Alle, die prüfbare Software brauchen.** Es wurde kein öffentliches Quellcode-Repository gefunden, daher lassen sich die Datenschutzaussagen nicht einsehen.
+- Der Hersteller sagt ja, sobald das Sprachmodell und alle Argos-Sprachpakete heruntergeladen sind. Eine Pro-Lizenz braucht einmal eine Verbindung zur Aktivierung; danach prüft die App die Lizenz etwa einmal täglich, wenn sie online ist, und arbeitet laut Dokumentation auch ohne Verbindung weiter. Upd
+- Laut Datenschutzerklärung werden Ihre Audio- und Videodateien nicht an den Hersteller hochgeladen, außer wenn Sie einen Cloud-Dienst mit Ihrem eigenen Schlüssel aktivieren; dann gehen Audio oder Text an diesen Anbieter. Ein öffentliches Quellcode-Repository wurde nicht gefunden, und PromptQuorum hat
+- Ja: Der kostenlose Tarif braucht kein Konto und keine Kreditkarte, begrenzt aber die Videolänge auf 10 Minuten und die Aufträge auf 3 im Monat; laut Dokumentation läuft der erste Auftrag über 10 Minuten hinaus in beliebiger Länge. Eine eigene Testphase wird nicht erwähnt.
+- Laut About-Seite der Website wird Sablate von FuumiSoft hergestellt, das auch FileArbor, Vidray und Purge Uninstaller entwickelt. Die von PromptQuorum gelesenen Seiten nennen kein Land; der Entwickler Furkan Bağcı beschreibt FuumiSoft als kleines unabhängiges Studio in der Türkei, was PromptQuorum n
+- Sind die Untertitel genau genug, um sie ungeprüft zu veröffentlichen?
+- Der Hersteller veröffentlicht keine Genauigkeitswerte, und seine Nutzungsbedingungen nennen automatische Transkription und maschinelle Übersetzung grundsätzlich fehlerbehaftet; prüfen Sie Text und Timing daher vor der Veröffentlichung. Berichte über andere Whisper-basierte Apps beschreiben ähnliche 
+- Wie unterscheidet sich Sablate von Cloud-Untertitel-Diensten?
+- Browserbasierte Dienste wie [Kapwing](https://www.kapwing.com/de/subtitles/add-subtitles) nehmen eine hochgeladene Datei entgegen, begrenzen die kostenlose Nutzung und setzen laut ihrer Seite ein Wasserzeichen auf kostenlose Exporte, erkennen aber mehrere Sprecher automatisch. Sablate hält die Arbei
+- Sablate passt, wenn Sie Videos auf einem Windows-PC oder Mac in übersetzte, gestaltete, eingebrannte Untertitel verwandeln möchten, wobei die Arbeit laut Hersteller auf Ihrem eigenen Computer bleibt, und wenn Sie proprietäre Software akzeptieren. Es gibt einen nutzbaren kostenlosen Tarif, einen einm
+- Die Einschränkungen betreffen Umfang und Überprüfbarkeit: keine Version für Linux oder Mobilgeräte, keine Sprecherzuordnung, kein öffentliches Quellcode-Repository, ein Hersteller (FuumiSoft), dessen Land nur der Entwickler nennt, Datenschutzaussagen, die PromptQuorum nicht prüfen konnte, und ein Pr
+- [Website von Sablate](https://sablate.com/de) — Funktionen und Preise.
+- [Download-Seite](https://sablate.com/de/download) — Plattformen und Systemanforderungen.
+- [Dokumentation](https://sablate.com/de/docs) — Modelle, Formate, Netzwerkaufrufe und FAQ.
+- [Änderungsprotokoll](https://sablate.com/de/changelog) — Versionsverlauf; Version 1.4.3 vom 7. Dezember 2026.
+- [Datenschutzerklärung](https://sablate.com/de/legal/privacy) — Umgang mit Daten, datiert auf Dezember 2026.
+- [Nutzungsbedingungen](https://sablate.com/de/legal/terms) — Lizenz, Rückgabe und Gerätebedingungen.
+- [Über-uns-Seite](https://sablate.com/about) — Herstellername.
+- [Preisseite](https://sablate.com/pricing) — Tarife und Preise, geprüft am 22. Dezember 2026.
+- [Kapwing: automatischer Untertitelgenerator](https://www.kapwing.com/de/subtitles/add-subtitles) — ein browserbasierter Wettbewerber, für den Cloud-Vergleich genutzt.
+- [Macwelt: Audio zu Text mit Whisper-Apps](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — deutscher Magazin-Ratgeber von 2023 zu einer anderen Whisper-App.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — japanischer Magazin-Test von 2024 zu einer anderen Whisper-App.
+- Selon son éditeur, oui : la transcription s'exécute avec Whisper (faster-whisper, et whisper.cpp sur les Mac Apple Silicon), la traduction hors ligne avec Argos et le rendu des sous-titres avec ffmpeg, le tout sur votre PC Windows ou votre Mac, et l'audio et la vidéo ne sont pas envoyés à l’éditeur.
+- Déposez un fichier vidéo ou audio, obtenez une transcription minutée, ajoutez des couches de traduction, modifiez-la sur une timeline, puis exportez en .srt, .vtt, .txt, .ass, en audio .m4a ou en .mp4 avec sous-titres incrustés.
+- Quatre niveaux de qualité Whisper, de Fast (78 Mo) à Best (3,09 Go) ; un GPU NVIDIA ou la puce graphique d'un Mac Apple Silicon est utilisé automatiquement, sinon le processeur.
+- Outils d'édition ajoutés dans les versions 1.2 et 1.3 : Cuts supprime les silences et les bruits de remplissage, et Clean up voice atténue le bruit de ventilateur et de pièce.
+- Licence et éditeur : propriétaire, sans dépôt de code source public trouvé ; édité par FuumiSoft, selon la page À propos du site. Les pages n'indiquent aucun pays ; selon le développeur, c'est un petit studio en Turquie (non vérifié de façon indépendante).
+- Prix : gratuit pour les vidéos jusqu'à 10 minutes, Pro à $29 une fois ou $5.99 par mois, avec un remboursement sous 30 jours sur la licence unique ; vérifié le 22 décembre 2026, prix en dollars américains.
+- Maintenance : la version 1.4.3 est sortie le 7 décembre 2026, la 11e depuis le lancement du 1er septembre 2026 ; le projet est donc mis à jour activement, mais il est jeune.
+- [Télécharger pour Windows](https://sablate.com/fr/download) — .exe, Windows 10 64 bits ou ultérieur, environ 235 Mo et environ 0,9 Go de disque selon la page de téléchargement ; une fiche Microsoft Store est aussi proposée
+- [Télécharger pour Mac](https://sablate.com/fr/download) — .dmg, macOS 12 ou ultérieur, versions distinctes pour Apple Silicon et Intel
+- [Voir les formules](https://sablate.com/fr/pricing) — sans compte et sans carte bancaire
+- [Journal des modifications](https://sablate.com/fr/changelog)
+- [sablate.com](https://sablate.com/fr)
+- [Politique de confidentialité de Sablate](https://sablate.com/fr/legal/privacy)
+- Aucun dépôt de code source public trouvé
+- 1.4.3, publiée le 7 décembre 2026 (journal des modifications)
+- Propriétaire ; aucun dépôt de code source public trouvé
+- Sur votre ordinateur avec faster-whisper (whisper.cpp sur les Mac Apple Silicon), Argos et ffmpeg ; Internet pour les téléchargements, les mises à jour, les vérifications de licence et les statistiques
+- Oui, plus lent sans GPU NVIDIA ni Mac Apple Silicon
+- Selon la page À propos du site, Sablate est édité par FuumiSoft, qui propose aussi FileArbor, Vidray et Purge Uninstaller ; les pages lues par PromptQuorum n'indiquent aucun pays. Le développeur, Furkan Bağcı, décrit FuumiSoft comme un petit studio de logiciels indépendant en Turquie, ce que PromptQ
+- Téléchargez le .exe pour Windows ou le .dmg pour Mac depuis la [page de téléchargement](https://sablate.com/fr/download) ; l'offre gratuite ne demande aucun compte.
+- **Transcription locale.** Whisper en quatre niveaux (faster-whisper, et whisper.cpp sur les Mac Apple Silicon selon la page des tarifs), avec accélération automatique par GPU NVIDIA sous Windows, accélération Metal sur les Mac Apple Silicon et repli sur le processeur.
+- **Cuts (version 1.2).** Repère les silences, la musique, les bruits de fond et les bruits de remplissage comme « um » et « uh » ; vous gardez ou écartez chaque partie, et l'image, le son et les sous-titres sont coupés ensemble.
+- **Clean up voice (version 1.3).** Atténue le bruit de ventilateur, de climatisation, de circulation et de pièce sur votre ordinateur, avec un aperçu avant/après de 10 secondes et un export audio seul en .m4a.
+- **Langues de l'interface.** Anglais et turc, plus le chinois simplifié depuis la version 1.4.0, selon le journal des modifications.
+- **L'application exécute Whisper via faster-whisper, avec quatre niveaux.** La documentation cite Fast (tiny, 78 Mo), Balanced (small, 486 Mo), Accurate (large-v3-turbo, 1,62 Go) et Best (large-v3, 3,09 Go) ; la page de téléchargement donne une plage de 75 Mo à 2,9 Go. Selon le développeur, les deux 
+- Un GPU NVIDIA est utilisé automatiquement sous Windows et son runtime CUDA se télécharge à la première utilisation. La page de téléchargement indique l'accélération GPU Metal sur les Mac Apple Silicon et le processeur sur les Mac Intel ; selon le journal des modifications de la version 1.1.0, la tra
+- **La politique de confidentialité indique que l'application de bureau traite vos médias localement et que vos fichiers audio et vidéo ne sont pas envoyés à l'éditeur.** La politique est datée de décembre 2026. Si vous activez un fournisseur cloud avec votre propre clé, l'audio ou le texte part direc
+- Le réseau reste pourtant utilisé ailleurs. La documentation mentionne cinq types d'appels sortants : une vérification de mise à jour toutes les quelques heures, une vérification de licence environ une fois par jour sur Pro, une consultation du prix actuel de Pro à l'ouverture de l'écran d'achat, des
+- C'est un produit freemium et propriétaire. L'offre gratuite couvre les vidéos jusqu'à 10 minutes et 3 tâches par mois, avec une mention de crédit ou une marque dans un coin des exports ; selon la documentation, la première tâche dépassant 10 minutes s'exécute quelle que soit sa durée. Pro coûte $29 
+- Pas un conseil : cette section résume ce que disent les pages de l'éditeur sur la confidentialité, la licence et le prix (lues le 22 décembre 2026). Elle ne constitue ni un conseil de sécurité, de conformité en matière de données, juridique ou d'achat, et PromptQuorum n'a pas vérifié ces affirmation
+- Furkan Bağcı, développeur de Sablate chez FuumiSoft, a lu ce test et écrit l'avoir comparé aux pages de Sablate sans y trouver d'erreur technique. Il a précisé qui édite l'application (désormais indiqué plus haut) et expliqué que les tailles de modèles de la page de documentation et de la page de té
+- Aucun dépôt de code source public n'a été trouvé, l'affirmation ne peut donc pas être vérifiée ; les appels de mise à jour, de licence et de statistiques utilisent tout de même le réseau.
+- Les packs de langue Argos sont par paire et aucun nombre de paires n'est indiqué ; aucun chiffre de précision n'est publié, et les conditions qualifient les résultats automatiques d'intrinsèquement imparfaits.
+- Onze versions entre le 1er septembre et le 7 décembre 2026.
+- Un produit jeune, sans test pratique indépendant trouvé ; le journal des modifications montre des correctifs fréquents.
+- Whisper, traduction et incrustation stylisée dans une seule application ; propriétaire
+- 29 € une fois (App Store FR, 22/12/2026), propriétaire
+- **Quiconque a besoin d'étiquettes de locuteurs, de sous-titres en direct ou de transcriptions vérifiées par un humain.** L’éditeur indique que les étiquettes de locuteurs ne sont pas prises en charge et décrit un flux de travail par fichiers ; les pages lues ne mentionnent pas le sous-titrage en dir
+- **Quiconque a besoin d'un logiciel auditable.** Aucun dépôt de code source public n'a été trouvé, les affirmations de confidentialité ne peuvent donc pas être inspectées.
+- L'éditeur dit que oui, une fois le modèle vocal et les éventuels packs de langue Argos téléchargés. Une licence Pro exige une connexion une seule fois pour l'activation ; ensuite l'application vérifie la licence environ une fois par jour lorsqu'elle est en ligne et, selon la documentation, continue 
+- La politique de confidentialité indique que vos fichiers audio et vidéo ne sont pas envoyés à l'éditeur, sauf si vous activez un moteur cloud avec votre propre clé ; l'audio ou le texte part alors vers ce fournisseur. Aucun dépôt de code source public n'a été trouvé et PromptQuorum n'a pas inspecté 
+- Oui : l'offre gratuite n'exige ni compte ni carte bancaire, mais elle limite la durée des vidéos à 10 minutes et les tâches à 3 par mois ; selon la documentation, la première tâche dépassant 10 minutes s'exécute quelle que soit sa durée. Aucun essai distinct n'est mentionné.
+- Selon la page À propos du site, Sablate est édité par FuumiSoft, qui produit aussi FileArbor, Vidray et Purge Uninstaller. Les pages lues par PromptQuorum n'indiquent aucun pays ; le développeur, Furkan Bağcı, décrit FuumiSoft comme un petit studio indépendant en Turquie, ce que PromptQuorum n'a pas
+- Les sous-titres sont-ils assez précis pour être publiés sans relecture ?
+- L'éditeur ne publie aucun chiffre de précision, et ses conditions d'utilisation qualifient la transcription automatique et la traduction automatique d'intrinsèquement imparfaites : relisez le texte et le minutage avant de publier. Des articles sur d'autres applications fondées sur Whisper décrivent 
+- En quoi Sablate diffère-t-il des outils de sous-titrage en ligne ?
+- Les outils dans le navigateur comme [Kapwing](https://www.kapwing.com/fr/subtitles/add-subtitles) reçoivent un fichier envoyé en ligne, limitent l'usage gratuit et, selon leur page, ajoutent un filigrane aux exports gratuits, mais détectent automatiquement plusieurs locuteurs. Sablate garde le trava
+- Sablate convient si vous voulez transformer une vidéo sur un PC Windows ou un Mac en sous-titres traduits, stylisés et incrustés où, selon l'éditeur, le travail reste sur votre propre ordinateur, et si vous acceptez un logiciel propriétaire. Il propose une offre gratuite utilisable, un prix Pro uniq
+- Les réserves tiennent à la portée et à la vérifiabilité : pas de version Linux ni mobile, pas d'étiquettes de locuteurs, aucun dépôt de code source public, un éditeur (FuumiSoft) dont seul le développeur nomme le pays, des affirmations de confidentialité que PromptQuorum n'a pas pu vérifier et un pr
+- [Site de Sablate](https://sablate.com/fr) — fonctions et tarifs.
+- [Page de téléchargement](https://sablate.com/fr/download) — plateformes et configuration requise.
+- [Documentation](https://sablate.com/fr/docs) — modèles, formats, appels réseau et FAQ.
+- [Journal des modifications](https://sablate.com/fr/changelog) — historique des versions ; version 1.4.3 datée du 7 décembre 2026.
+- [Politique de confidentialité](https://sablate.com/fr/legal/privacy) — traitement des données, datée de décembre 2026.
+- [Conditions d'utilisation](https://sablate.com/fr/legal/terms) — licence, remboursement et conditions relatives aux appareils.
+- [Page À propos](https://sablate.com/about) — nom de l'éditeur.
+- [Page des tarifs](https://sablate.com/pricing) — formules et prix, vérifiés le 22 décembre 2026.
+- [Kapwing : générateur de sous-titres automatique](https://www.kapwing.com/fr/subtitles/add-subtitles) — un concurrent dans le navigateur, utilisé pour la comparaison avec le cloud.
+- [Macwelt : audio vers texte avec des applications Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guide d'un magazine allemand de 2023 sur une autre application Whisper.
+- [PC Watch : Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — test d'un magazine japonais de 2024 sur une autre application Whisper.
+- Sablate es una app de subtítulos freemium y propietaria para Windows y Mac: arrastras un vídeo, transcribe, según su fabricante, el habla con el modelo Whisper de OpenAI en tu propio ordenador, añade capas de traducción, te deja editar los tiempos e incrusta en el vídeo subtítulos con estilo. Esta r
+- **Sablate es una app de subtítulos propietaria para Windows y Mac que, según su fabricante, transcribe, traduce y genera los subtítulos en tu propio ordenador sin subir tu vídeo.** Aun así usa la red para actualizaciones, comprobaciones de licencia y estadísticas de uso que el fabricante describe co
+- Según su fabricante, sí: la transcripción se ejecuta con Whisper (faster-whisper, y whisper.cpp en los Mac con Apple Silicon), la traducción sin conexión con Argos y la generación de subtítulos con ffmpeg, todo en tu PC con Windows o tu Mac, y el audio y el vídeo no se envían al fabricante. Los moto
+- Arrastra un archivo de vídeo o audio, obtén una transcripción con tiempos, añade capas de traducción, edítala en una línea de tiempo y exporta .srt, .vtt, .txt, .ass, audio .m4a o un .mp4 con los subtítulos incrustados.
+- Cuatro niveles de calidad de Whisper, de Fast (78 MB) a Best (3.09 GB); una GPU NVIDIA o el chip gráfico de un Mac con Apple Silicon se usa automáticamente, y si no, la CPU.
+- Herramientas de edición añadidas en las versiones 1.2 y 1.3: Cuts quita silencios y muletillas, y Clean up voice atenúa el ruido de ventilador y de sala.
+- Licencia y fabricante: propietaria, sin repositorio público de código fuente encontrado; la publica FuumiSoft, según la página Acerca de la web. Las páginas no indican ningún país; según el desarrollador, es un pequeño estudio en Turquía (no verificado de forma independiente).
+- Precio: gratis para vídeos de hasta 10 minutos, Pro por $29 una sola vez o $5.99 al mes, con devolución de 30 días en la licencia de pago único; comprobado el 22 de diciembre de 2026, precios en dólares estadounidenses.
+- Mantenimiento: la versión 1.4.3 salió el 7 de diciembre de 2026, la undécima desde el lanzamiento del 1 de septiembre de 2026; el proyecto se actualiza de forma activa, pero es joven.
+- [Descargar para Windows](https://sablate.com/es/download) — .exe, Windows 10 de 64 bits o posterior, unos 235 MB y unos 0.9 GB de disco según la página de descarga; también hay una ficha en Microsoft Store
+- [Descargar para Mac](https://sablate.com/es/download) — .dmg, macOS 12 o posterior, compilaciones separadas para Apple Silicon e Intel
+- [Ver los planes](https://sablate.com/es/pricing) — sin cuenta y sin tarjeta de crédito
+- [Registro de cambios](https://sablate.com/es/changelog)
+- [sablate.com](https://sablate.com/es)
+- [Política de privacidad de Sablate](https://sablate.com/es/legal/privacy)
+- No se encontró ningún repositorio público de código fuente
+- 1.4.3, publicada el 7 de diciembre de 2026 (registro de cambios)
+- Propietaria; no se encontró ningún repositorio público de código fuente
+- En tu ordenador con faster-whisper (whisper.cpp en Mac con Apple Silicon), Argos y ffmpeg; internet para descargas, actualizaciones, comprobaciones de licencia y estadísticas
+- Sí, más lento sin una GPU NVIDIA ni un Mac con Apple Silicon
+- Según la página Acerca de la web, Sablate lo publica FuumiSoft, que también ofrece FileArbor, Vidray y Purge Uninstaller; las páginas que leyó PromptQuorum no indican ningún país. El desarrollador, Furkan Bağcı, describe FuumiSoft como un pequeño estudio de software independiente en Turquía, algo qu
+- Descarga el .exe para Windows o el .dmg para Mac desde la [página de descarga](https://sablate.com/es/download); el plan gratuito no necesita cuenta.
+- **Transcripción local.** Whisper en cuatro niveles (faster-whisper, y whisper.cpp en los Mac con Apple Silicon según la página de precios), con aceleración automática por GPU NVIDIA en Windows, aceleración Metal en los Mac con Apple Silicon y uso de la CPU como alternativa.
+- **Cuts (versión 1.2).** Detecta silencios, música, ruido de fondo y muletillas como «um» y «uh»; tú conservas o descartas cada tramo, y la imagen, el sonido y los subtítulos se cortan juntos.
+- **Clean up voice (versión 1.3).** Atenúa el ruido de ventilador, aire acondicionado, tráfico y sala en tu ordenador, con una vista previa antes/después de 10 segundos y una exportación solo de audio en .m4a.
+- **Idiomas de la interfaz.** Inglés y turco, y chino simplificado desde la versión 1.4.0, según el registro de cambios.
+- **La app ejecuta Whisper mediante faster-whisper, con cuatro niveles.** La documentación cita Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) y Best (large-v3, 3.09 GB); la página de descarga da un intervalo de 75 MB a 2.9 GB. Según el desarrollador, ambas describen 
+- Una GPU NVIDIA se usa automáticamente en Windows y su entorno de ejecución CUDA se descarga la primera vez. La página de descarga indica aceleración por GPU con Metal en los Mac con Apple Silicon y CPU en los Mac con Intel; según el registro de cambios de la versión 1.1.0, la transcripción en Mac co
+- **La política de privacidad dice que la aplicación de escritorio procesa tus archivos multimedia en local y que los archivos de audio y vídeo no se envían al fabricante.** La política tiene fecha de diciembre de 2026. Si activas un proveedor en la nube con tu propia clave, el audio o el texto va dir
+- Internet se sigue usando en otros puntos. La documentación enumera cinco tipos de llamadas salientes: una comprobación de actualizaciones cada pocas horas, una comprobación de licencia aproximadamente una vez al día en Pro, una consulta del precio actual de Pro al abrir la pantalla de compra, estadí
+- Es un producto freemium y propietario. El plan gratuito cubre vídeos de hasta 10 minutos y 3 trabajos al mes, con una línea de créditos o una marca en la esquina de las exportaciones; según la documentación, el primer trabajo de más de 10 minutos se ejecuta sea cual sea su duración. Pro cuesta $29 u
+- No es un consejo: esta sección resume lo que dicen las páginas del fabricante sobre privacidad, licencia y precio (leídas el 22 de diciembre de 2026). No constituye asesoramiento de seguridad, de protección de datos, jurídico ni de compra, y PromptQuorum no ha verificado estas afirmaciones. Consulta
+- Furkan Bağcı, desarrollador de Sablate en FuumiSoft, leyó esta reseña y escribió que la contrastó con las páginas de Sablate y no encontró nada técnicamente incorrecto. Añadió quién crea la app (ahora indicado arriba) y explicó que los tamaños de modelo de la página de documentación y de la de desca
+- No se encontró ningún repositorio público de código fuente, así que la afirmación no se puede comprobar; las llamadas de actualización, licencia y estadísticas siguen usando la red.
+- Los paquetes de idioma de Argos son por par y no se indica cuántos pares hay; no se publican cifras de precisión, y las condiciones describen los resultados automáticos como inherentemente imperfectos.
+- Once versiones entre el 1 de septiembre y el 7 de diciembre de 2026.
+- Un producto joven, sin pruebas prácticas independientes encontradas; el registro de cambios muestra correcciones frecuentes.
+- Whisper, traducción e incrustación con estilo en una sola app; propietaria
+- €29 único (App Store ES, 22/12/2026), propietaria
+- **Quien necesite etiquetas de hablante o subtítulos en directo.** El fabricante indica que las etiquetas de hablante no son compatibles y describe un flujo basado en archivos; las páginas que leímos no mencionan los subtítulos en directo, y las condiciones describen los resultados automáticos como i
+- **Quien necesite software auditable.** No se encontró ningún repositorio público de código fuente, así que las afirmaciones de privacidad no se pueden inspeccionar.
+- El fabricante dice que sí, una vez descargados el modelo de voz y los paquetes de idioma de Argos que necesites. Una licencia Pro necesita conexión una sola vez para activarse; después la app comprueba la licencia aproximadamente una vez al día cuando hay conexión y, según la documentación, sigue fu
+- La política de privacidad dice que tus archivos de audio y vídeo no se envían al fabricante, salvo cuando activas un motor en la nube con tu propia clave; entonces el audio o el texto va a ese proveedor. No se encontró ningún repositorio público de código fuente y PromptQuorum no inspeccionó el tráf
+- Sí: el plan gratuito no requiere cuenta ni tarjeta de crédito, pero limita la duración del vídeo a 10 minutos y los trabajos a 3 al mes; según la documentación, el primer trabajo de más de 10 minutos se ejecuta sea cual sea su duración. No se menciona ninguna prueba aparte.
+- Según la página Acerca de la web, Sablate lo publica FuumiSoft, que también hace FileArbor, Vidray y Purge Uninstaller. Las páginas que leyó PromptQuorum no indican ningún país; el desarrollador, Furkan Bağcı, describe FuumiSoft como un pequeño estudio independiente en Turquía, algo que PromptQuorum
+- ¿Son los subtítulos lo bastante precisos para publicarlos sin revisar?
+- El fabricante no publica cifras de precisión, y sus condiciones de uso describen la transcripción automática y la traducción automática como inherentemente imperfectas: revisa el texto y los tiempos antes de publicar. Artículos sobre otras apps basadas en Whisper describen límites parecidos: una rev
+- ¿En qué se diferencia Sablate de las herramientas de subtítulos en línea?
+- Las herramientas en el navegador como [Kapwing](https://www.kapwing.com/es/subtitles/add-subtitles) reciben un archivo subido en línea, limitan el uso gratuito y, según su página, añaden marca de agua a las exportaciones gratuitas, pero detectan automáticamente a varios hablantes. Sablate mantiene e
+- Sablate encaja si quieres convertir vídeo en un PC con Windows o un Mac en subtítulos traducidos, con estilo e incrustados donde, según el fabricante, el trabajo se queda en tu propio ordenador, y aceptas software propietario. Tiene un plan gratuito utilizable, un precio Pro de pago único y una vers
+- Las advertencias son el alcance y la verificabilidad: sin versión para Linux ni móvil, sin etiquetas de hablante, ningún repositorio público de código fuente, un fabricante (FuumiSoft) cuyo país solo indica el desarrollador, afirmaciones de privacidad que PromptQuorum no pudo comprobar y un producto
+- [Web de Sablate](https://sablate.com/es) — funciones y precios.
+- [Página de descarga](https://sablate.com/es/download) — plataformas y requisitos del sistema.
+- [Documentación](https://sablate.com/es/docs) — modelos, formatos, llamadas de red y preguntas frecuentes.
+- [Registro de cambios](https://sablate.com/es/changelog) — historial de versiones; versión 1.4.3 con fecha del 7 de diciembre de 2026.
+- [Política de privacidad](https://sablate.com/es/legal/privacy) — tratamiento de datos, con fecha de diciembre de 2026.
+- [Condiciones de uso](https://sablate.com/es/legal/terms) — licencia, devolución y condiciones por dispositivo.
+- [Página Acerca de](https://sablate.com/about) — nombre del fabricante.
+- [Página de precios](https://sablate.com/pricing) — planes y precios, comprobados el 22 de diciembre de 2026.
+- [Kapwing: generador de subtítulos automático](https://www.kapwing.com/es/subtitles/add-subtitles) — un competidor en el navegador, usado para la comparación con la nube.
+- [Macwelt: de audio a texto con apps Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guía de una revista alemana de 2023 sobre otra app Whisper.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — prueba de una revista japonesa de 2024 sobre otra app Whisper.
+- Sablateは、Windows・Mac向けのフリーミアムのプロプライエタリ字幕アプリです。動画を取り込むと、開発元によれば、お使いのコンピューター上でOpenAIのWhisperモデルが音声を文字起こしし、翻訳レイヤーを追加し、タイミングを編集して、スタイル付きの字幕を動画に焼き込めます。このレビューでは、開発元の公式サイト、変更履歴、プライバシーポリシーが示している点、ページ同士で食い違っている点、ディレクトリ内の他の字幕・文字起こしツールとの比較をまとめます。
+- **Sablateは、Windows・Mac向けのプロプライエタリの字幕アプリで、開発元によると、文字起こし、翻訳、字幕のレンダリングをお使いのコンピューター上で行い、動画をアップロードしません。** ただし、アップデート、ライセンス確認、開発元が匿名と説明している利用統計にはネットワークを使います。 無料版は10分までの動画に対応し、Proは$29の買い切り、または月$5.99です。このレビューは、開発元の公開ウェブサイト、変更履歴、ドキュメント、プライバシーポリシーに基づいており、実機での検証は行っていません。
+- 開発元によると、はい。文字起こしはWhisper（faster-whisper、Apple SiliconのMacではwhisper.cpp）、オフライン翻訳はArgos、字幕のレンダリングはffmpegで、すべてWindows PCまたはMac上で実行され、音声と動画は開発元に送信されません。OpenAI、ElevenLabs、DeepL、Claudeなどのクラウドエンジンは任意で、Pro限定、ご自身のAPIキーが必要です。ただし、アプリはアップデート確認、1日1回のProライセンス確認、Pro価格の取得、開発元が匿名と説明している利用統計の送信を行います。公開されているソースコードのリポジ
+- 動画または音声ファイルを取り込むと、タイミング付きの文字起こしが得られます。翻訳レイヤーを追加し、タイムラインで編集して、.srt、.vtt、.txt、.ass、音声のみの.m4a、または字幕焼き込み済みの.mp4として書き出せます。
+- Whisperの品質ティアはFast（78MB）からBest（3.09GB）まで4段階で、NVIDIA GPUまたはApple SiliconのMacのGPUが自動的に使われ、なければCPUで動作します。
+- バージョン1.2と1.3で編集ツールが加わりました。Cutsは無音とフィラー（えー、あのー等）を除去し、Clean up voiceはファンや室内のノイズを抑えます。
+- ライセンスと開発元：プロプライエタリで、公開ソースリポジトリは見つかりませんでした。公式サイトのAboutページによると、開発はFuumiSoftです。ページには国の記載がなく、開発者によるとトルコの小規模なスタジオです（独自には確認していません）。
+- 価格：10分までの動画は無料、Proは$29の買い切りまたは月$5.99で、買い切りライセンスには30日間の返金対応があります。2026年12月22日に確認、価格は米ドル表示です。
+- メンテナンス：バージョン1.4.3が2026年12月7日にリリースされ、2026年9月1日の公開から数えて11回目です。継続的に更新されていますが、新しい製品です。
+- [Windows版をダウンロード](https://sablate.com/ja/download) — .exe、Windows 10 64ビット以降、ダウンロードページによると約235MB、ディスク使用量は約0.9GB。Microsoft Storeの掲載もあります
+- [Mac版をダウンロード](https://sablate.com/ja/download) — .dmg、macOS 12以降、Apple Silicon版とIntel版は別ビルド
+- [プランを見る](https://sablate.com/ja/pricing) — アカウントとクレジットカードは不要
+- [変更履歴](https://sablate.com/ja/changelog)
+- [sablate.com](https://sablate.com/ja)
+- [Sablateのプライバシーポリシー](https://sablate.com/ja/legal/privacy)
+- 1.4.3、2026年12月7日リリース（変更履歴）
+- プロプライエタリ。公開ソースリポジトリは見つかりませんでした
+- お使いのPC上でfaster-whisper（Apple SiliconのMacではwhisper.cpp）、Argos、ffmpeg。ダウンロード、アップデート、ライセンス確認、利用統計にはインターネット
+- はい。NVIDIA GPUやApple SiliconのMacがないと遅くなる
+- 公式サイトのAboutページによると、SablateはFuumiSoftが開発しており、同社はFileArbor、Vidray、Purge Uninstallerも手がけています。PromptQuorumが確認したページには国の記載がありません。開発者のFurkan Bağcı氏は、FuumiSoftをトルコの小規模な独立系スタジオと説明しており、PromptQuorumは独自には確認していません。ドキュメントによると、YouTubeからのダウンロード、吹き替え、音声生成、自動クリップ、話者ラベルには対応しません。一方、Cuts機能はご自身の動画から無音とフィラーを除去します。
+- [ダウンロードページ](https://sablate.com/ja/download)からWindows用の.exeまたはMac用の.dmgを入手します。無料プランにアカウントは不要です。
+- **ローカルでの文字起こし。** Whisperを4ティアで提供します（料金ページによると、faster-whisperに加え、Apple SiliconのMacではwhisper.cpp）。WindowsではNVIDIA GPU、Apple SiliconのMacではMetalのGPU加速を自動で利用し、CPUにもフォールバックします。
+- **Cuts（バージョン1.2）。** 無音、音楽、背景ノイズ、「um」「uh」のようなフィラーを検出し、パートごとに残すか外すかを選べます。映像、音声、字幕は一緒にカットされます。
+- **Clean up voice（バージョン1.3）。** ファン、エアコン、交通、室内のノイズをお使いのコンピューター上で抑え、10秒のビフォー・アフタープレビューと.m4aの音声のみの書き出しに対応します。
+- **インターフェース言語。** 英語とトルコ語に加え、変更履歴によるとバージョン1.4.0から簡体字中国語に対応しています。
+- **アプリはfaster-whisper経由でWhisperを実行し、ティアは4種類です。** ドキュメントには、Fast（tiny、78MB）、Balanced（small、486MB）、Accurate（large-v3-turbo、1.62GB）、Best（large-v3、3.09GB）が挙げられており、ダウンロードページでは75MBから2.9GBの範囲とされています。開発者によると、どちらも同じファイルを指しており、ドキュメントは10進単位、ダウンロードページは2進単位で表記しています。無料版にはFastとBalancedが含まれ、ProでAccurateとBestが加わります。ドキ
+- NVIDIA GPUはWindowsで自動的に使われ、CUDAランタイムは初回利用時にダウンロードされます。ダウンロードページには、Apple SiliconのMacではMetalのGPU加速、IntelのMacではCPUとあります。バージョン1.1.0の変更履歴によると、Apple SiliconのMacでの文字起こしは、開発元自身のM4での検証で3〜4倍高速になりました。対応GPUがない場合はCPUで動作します。サイトにRAMやGPUの最低要件の記載はなく、ダウンロードページによるとWindows版アプリのディスク使用量は約0.9GBで、音声認識モデルが75MB〜2.9GB加わります。サイ
+- **プライバシーポリシーには、デスクトップアプリケーションはメディアをローカルで処理し、音声と動画ファイルは開発元に送信されないと記載されています。** ポリシーの日付は2026年12月です。ご自身のキーでクラウドプロバイダーを有効にした場合、音声またはテキストはお使いのマシンからそのプロバイダーへ直接送られ、プロバイダーの規約が適用されます。アプリはその時点でその旨を表示します。
+- それ以外の場面でもネットワークは使われます。ドキュメントには、5種類の外部通信が挙げられています。数時間ごとのアップデート確認、Proでの約1日1回のライセンス確認、購入画面を開いたときのPro現行価格の取得、匿名の利用統計、任意の機能提案フォームです。統計はEUのPostHogに送られ、ポリシーによると、端末に保存されるランダムなID、アプリのバージョン、システムとプロセッサの種類、インストール方法、アプリとシステムの言語、プラン、GPUの有無、モデル・話し言葉・エラーの種類などのジョブイベントが含まれます。ポリシーでは、音声、動画、文字起こし結果、ファイル名、フォルダーのパス、用語集、キー
+- フリーミアムのプロプライエタリ製品です。無料版は10分までの動画、月3ジョブまでで、書き出しにはクレジット表記または角のマークが付きます。ドキュメントによると、10分を超える最初の1ジョブは長さに関係なく実行されます。Proは$29の買い切りまたは月$5.99で、同時に有効にできるのは1台です。サイトによると、Proのアップデートは無料です。価格は2026年12月22日に確認したもので、サイトの各言語ページでは米ドル表示のままで、円建ての価格はありません。VAT（付加価値税）には触れていません。買い切りライセンスには30日間の返金対応がありますが、月額の支払いは返金されません。利用規約は、自動
+- 助言ではありません：このセクションは、プライバシー、ライセンス、価格について開発元のページに書かれている内容（2026年12月22日に確認）をまとめたものです。セキュリティ、データ保護、法律、購入に関する助言ではなく、PromptQuorumはこれらの主張を検証していません。開発元の最新のプライバシーポリシーと利用規約をご確認ください。組織や国のルールが関わる場合は、専門家にご相談ください。
+- SablateをFuumiSoftで開発しているFurkan Bağcı氏は、このレビューを読み、Sablateのページと照らし合わせて技術的な誤りは見つからなかったと書いています。氏はアプリの開発元（上記に反映済み）を補足し、ドキュメントとダウンロードページのモデルサイズは同じファイルを10進単位と2進単位で表したものだと説明しました。以下のメモは開発者本人の言葉であり、PromptQuorumの独立した評価ではありません。PromptQuorumはこのアプリを実行していません。氏が確認したのは2026年11月6日公開の版で、2026年12月22日のこの更新は氏による確認を受けていません。
+- 公開されているソースコードのリポジトリは見つからず、主張は検証できません。アップデート、ライセンス、統計の通信にはネットワークが使われます。
+- Argosの言語パックはペアごとで、ペア数は記載がなく、精度の数値も公開されていません。利用規約は自動結果を本質的に不完全としています。
+- 2026年9月1日から12月7日までに11回のリリースがありました。
+- まだ新しい製品で、第三者による実機検証は見つかりませんでした。変更履歴には頻繁な修正が載っています。
+- Whisper、翻訳、スタイル付き焼き込みを1つのアプリで。プロプライエタリ
+- ¥4,000の買い切り（日本のApp Store、2026年12月22日確認）、プロプライエタリ
+- **話者ラベルやライブ字幕が必要な人。** 開発元は話者ラベルを非対応としており、ファイルベースの作業を前提としています。確認したページにライブ字幕の記載はなく、利用規約は自動結果を本質的に不完全としています。
+- **監査可能なソフトウェアが必要な人。** 公開されているソースコードのリポジトリは見つからず、プライバシーの主張は検証できません。
+- 開発元によると、音声認識モデルとArgosの言語パックをダウンロードしたあとは使えます。Proライセンスは有効化のときだけ1回接続が必要で、その後はオンラインのときに約1日1回ライセンスを確認し、ドキュメントによると、接続がなくてもアプリは動作し続けます。アップデートと利用統計にも接続が必要です。PromptQuorumはオフラインでの動作を検証していません。
+- プライバシーポリシーには、ご自身のキーでクラウドエンジンを有効にした場合を除き、音声と動画ファイルは開発元に送信されないと記載されています。その場合は音声またはテキストがそのプロバイダーに送られます。公開されているソースコードのリポジトリは見つからず、PromptQuorumはネットワーク通信を調べていません。これは開発元の説明であり、セキュリティ上の助言ではありません。
+- はい。無料プランはアカウントもクレジットカードも不要ですが、動画の長さは10分まで、ジョブは月3回までに制限されます。ドキュメントによると、10分を超える最初の1ジョブは長さに関係なく実行されます。別枠の体験版についての記載はありません。
+- 公式サイトのAboutページによると、SablateはFuumiSoftが開発しており、同社はFileArbor、Vidray、Purge Uninstallerも手がけています。PromptQuorumが確認したページには国の記載がなく、開発者のFurkan Bağcı氏はFuumiSoftをトルコの小規模な独立系スタジオと説明しています。PromptQuorumは独自には確認していません。
+- 開発元は精度の数値を公開しておらず、利用規約も自動文字起こしと機械翻訳には本質的に不完全な点があるとしているため、公開前に文字とタイミングを確認してください。日本語では、Whisper Notesのガイドが、1行は約21文字まで、最大2行、1つの字幕は最長7秒という目安を示しています。Sablateのドキュメントでは1行を最大42文字で分割できるとされていますが、サイトは全角文字の数え方を説明していないため、日本語の字幕では行の長さを確認してください。別のWhisperアプリを検証したPC Watch（2024年）は、小さなモデルでは「CO2」を「C4-2」と誤認識したが、Large(V3)で
+- Sablateはクラウド型の字幕ツールと何が違いますか？
+- [Kapwing](https://www.kapwing.com/ja/subtitles/add-subtitles)のようなブラウザー型のツールは、オンラインにアップロードしたファイルを受け取り、無料での利用に制限があり、同社のページによると無料の書き出しにはウォーターマークが付きますが、複数話者を自動で検出します。Sablateは、開発元によると作業をお使いのコンピューター上にとどめ、話者ラベルはありません。録画をどこに送ってよいか、話者ラベルが必要かどうかで選んでください。
+- WindowsまたはMacの動画を、開発元によると作業が自分のコンピューター上にとどまる形で、翻訳済みでスタイル付きの焼き込み字幕にしたく、プロプライエタリのソフトを受け入れられる方にSablateは向いています。使いやすい無料版、買い切りのPro価格、最近のリリース（2026年12月7日のバージョン1.4.3）があります。
+- 注意点は対応範囲と検証可能性です。Linux版とモバイル版がなく、話者ラベルがなく、公開されているソースコードのリポジトリは見つからず、開発元（FuumiSoft）の国を挙げているのは開発者だけで、プライバシーの主張はPromptQuorumでは確認できず、製品も2026年9月1日に公開されたばかりです。購入前に、短いクリップで無料プランをお試しいただき、公開前にすべての字幕を確認してください。
+- [Sablate公式サイト](https://sablate.com/ja) — 機能と価格。
+- [ダウンロードページ](https://sablate.com/ja/download) — 対応プラットフォームとシステム要件。
+- [ドキュメント](https://sablate.com/ja/docs) — モデル、形式、ネットワーク通信、FAQ。
+- [変更履歴](https://sablate.com/ja/changelog) — バージョン履歴。バージョン1.4.3は2026年12月7日付。
+- [プライバシーポリシー](https://sablate.com/ja/legal/privacy) — データの取り扱い。2026年12月付。
+- [利用規約](https://sablate.com/ja/legal/terms) — ライセンス、返金、デバイスに関する規約。
+- [Aboutページ](https://sablate.com/about) — 開発元の名称。
+- [料金ページ](https://sablate.com/pricing) — プランと価格。2026年12月22日に確認。
+- [Kapwing：自動字幕ジェネレーター](https://www.kapwing.com/ja/subtitles/add-subtitles) — クラウド比較に使ったブラウザー型の競合ツール。
+- [Whisper Notes：動画からSRTへ（オフライン）](https://whispernotes.app/ja/video-to-srt-offline) — 日本語字幕の行の長さの目安。
+- [PC Watch：Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024年の日本のメディアによる別のWhisperアプリの検証。
+- [Macwelt：WhisperアプリでAudioからテキストへ](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023年のドイツの雑誌による別のWhisperアプリのガイド。
+- Sablate是一款适用于Windows和Mac的免费增值的专有字幕应用：你拖入视频，据开发者称，它在你自己的电脑上用OpenAI的Whisper模型转写语音，叠加翻译层，让你编辑时间轴，并把带样式的字幕压制进视频。本评测梳理其官网、更新日志和隐私政策记载的内容、这些页面之间互相矛盾之处，以及它与目录中其他字幕和转录工具的对比。
+- **Sablate是一款适用于Windows和Mac的专有字幕应用，据其开发者称，转写、翻译和字幕渲染都在你自己的电脑上完成，不会上传你的视频。** 但更新、许可证检查和开发者称为匿名的使用统计仍会使用网络。 免费版支持最长10分钟的视频，Pro版一次性$29，或每月$5.99。本评测依据开发者公开的官网、更新日志、文档和隐私政策，并非实际上手测试。
+- 据其开发者称，是：转写用Whisper（faster-whisper，Apple芯片的Mac上用whisper.cpp），离线翻译用Argos，字幕渲染用ffmpeg，全部在你的Windows电脑或Mac上运行，音频和视频不会发送给开发者。OpenAI、ElevenLabs、DeepL和Claude等云端引擎是可选项，仅限Pro版，并且需要你自己的API密钥。应用仍会检查更新、每天进行一次Pro许可证检查、查询Pro价格，并发送开发者称为匿名的使用统计。我们没有找到公开的源代码仓库，PromptQuorum也没有检查网络流量，因此这一说法出自开发者自己。
+- 拖入视频或音频文件，得到带时间轴的转写文本，叠加翻译层，在时间轴上编辑，然后导出.srt、.vtt、.txt、.ass、纯音频.m4a或压制好字幕的.mp4。
+- 四档Whisper质量，从Fast（78 MB）到Best（3.09 GB）；有NVIDIA GPU或Apple芯片Mac的GPU时自动使用，否则使用CPU。
+- 1.2和1.3版新增编辑工具：Cuts去除静音和口头禅，Clean up voice降低风扇和房间噪声。
+- 许可与开发者：专有软件，没有找到公开的源代码仓库；据官网“关于”页面，由FuumiSoft开发。页面没有说明所在国家；据开发者称，这是土耳其的一家小型工作室（未经独立核实）。
+- 价格：最长10分钟的视频免费，Pro版一次性$29或每月$5.99，一次性许可证提供30天退款；2026年12月22日核对，价格以美元标示。
+- 维护状态：版本1.4.3于2026年12月7日发布，是自2026年9月1日上线以来的第11个版本；项目仍在积极更新，但还很年轻。
+- [下载Windows版](https://sablate.com/zh/download) — .exe，Windows 10 64位或更高版本，据下载页面约235 MB，磁盘占用约0.9 GB；另有Microsoft Store页面
+- [下载Mac版](https://sablate.com/zh/download) — .dmg，macOS 12或更高版本，Apple Silicon和Intel分别提供安装包
+- [查看方案](https://sablate.com/zh/pricing) — 无需账户，无需信用卡
+- [更新日志](https://sablate.com/zh/changelog)
+- [sablate.com](https://sablate.com/zh)
+- [Sablate隐私政策](https://sablate.com/zh/legal/privacy)
+- 在你的电脑上用faster-whisper（Apple芯片的Mac上用whisper.cpp）、Argos和ffmpeg运行；下载、更新、许可证检查和使用统计需要联网
+- 可以，没有NVIDIA GPU或Apple芯片Mac时较慢
+- 据官网“关于”页面，Sablate由FuumiSoft开发，该公司还开发FileArbor、Vidray和Purge Uninstaller；PromptQuorum阅读的页面没有说明所在国家。开发者Furkan Bağcı称FuumiSoft是土耳其的一家独立小型工作室，PromptQuorum未独立核实。据文档，Sablate不支持从YouTube下载、配音、生成语音、自动剪辑或标注说话人；其Cuts模式只是去除你自己视频里的静音和口头禅。
+- 从[下载页面](https://sablate.com/zh/download)下载Windows版的.exe或Mac版的.dmg；免费方案无需账户。
+- **本地转写。** Whisper分四档（据价格页面，使用faster-whisper，Apple芯片的Mac上使用whisper.cpp），在Windows上自动使用NVIDIA GPU加速，在Apple芯片的Mac上使用Metal加速，并可回退到CPU。
+- **Cuts（1.2版）。** 检测静音、音乐、背景噪声和“um”“uh”之类的口头禅；你可以逐段保留或剔除，画面、声音和字幕会一起剪切。
+- **Clean up voice（1.3版）。** 在你的电脑上降低风扇、空调、交通和房间噪声，提供10秒的前后对比预览，并可导出纯音频.m4a。
+- **界面语言。** 英语和土耳其语，据更新日志，自1.4.0版起新增简体中文。
+- **应用通过faster-whisper运行Whisper，分四档。** 文档列出Fast（tiny，78 MB）、Balanced（small，486 MB）、Accurate（large-v3-turbo，1.62 GB）和Best（large-v3，3.09 GB）；下载页面给出的范围是75 MB到2.9 GB。据开发者称，两者指的是同一批文件：文档按十进制单位计算，下载页面按二进制单位计算。免费版包含Fast和Balanced，Pro版增加Accurate和Best；据文档，大多数用户使用Accurate即可。
+- 有NVIDIA GPU时会在Windows上自动使用，其CUDA运行库在首次使用时下载。下载页面称Apple芯片的Mac使用Metal GPU加速，Intel的Mac使用CPU；据1.1.0版更新日志，在开发者自己用M4做的测试中，Apple芯片Mac上的转写快了3到4倍。没有受支持的GPU时应用在CPU上运行。官网没有给出内存或GPU的最低要求；据下载页面，Windows应用约占用0.9 GB磁盘空间，语音模型另占75 MB到2.9 GB。官网称受支持的GPU可使转写速度比CPU快约5到10倍；PromptQuorum没有测量速度或准确度。
+- **隐私政策称，桌面应用在本地处理你的媒体，音频和视频文件不会发送给开发者。** 该政策的日期为2026年12月。如果你使用自己的密钥启用云端服务商，音频或文字会按其条款直接从你的电脑发送到该服务商，应用会在那一刻予以提示。
+- 网络在其他方面仍会用到。文档列出五类对外请求：每隔几小时一次的更新检查、Pro版大约每天一次的许可证检查、打开购买界面时查询Pro当前价格、匿名使用统计，以及一个可选的功能建议表单。统计数据发送到欧盟的PostHog，据政策称包含保存在电脑上的随机标识符、应用版本、系统和处理器类型、安装方式、应用和系统语言、方案、是否有GPU，以及模型、口语语言和错误类型等任务事件；政策称不会发送音频、视频、转写文本、文件名、文件夹路径、词汇表、密钥和错误文本。政策还提到用于支付的Polar、可选登录的Google、事务邮件的Gmail SMTP和用于资讯邮件的法兰克福Amazon SES。我们阅读的页面没有
+- 这是免费增值的专有产品。免费版支持最长10分钟的视频，每月3个任务，导出内容带有署名行或角标；据文档，第一个超过10分钟的任务不论多长都会运行。Pro版一次性$29或每月$5.99，同一时间只能在一台设备上启用；据官网，Pro版更新免费。价格于2026年12月22日核对，官网各语言页面均以美元标价，没有人民币价格；没有提及增值税。一次性许可证提供30天退款；月付不予退款。使用条款称自动转写和机器翻译本质上并不完美，发布前请检查文字。
+- 非建议：本节概述开发者页面对隐私、许可和价格的说法（2026年12月22日阅读）。它不构成安全、数据保护、法律或购买建议，PromptQuorum也没有验证这些说法。请查阅开发者当前的隐私政策和使用条款；如果你所在的机构或国家有相关规定，请咨询专业人士。
+- FuumiSoft的Sablate开发者Furkan Bağcı阅读了这篇评测，并写道他对照Sablate的页面核对后，没有发现技术上的错误。他补充了应用的开发方（已在上文注明），并说明文档页和下载页上的模型大小指的是同一批文件，只是分别使用十进制和二进制单位。以下备注是开发者本人的话，并非PromptQuorum的独立评估；PromptQuorum没有运行过这款应用。他阅读的是2026年11月6日发布的版本；2026年12月22日的这次更新尚未经他审阅。
+- 没有找到公开的源代码仓库，因此该说法无法核实；更新、许可证和统计请求仍会使用网络。
+- Argos语言包按语言对提供，未说明语言对的数量；没有公布准确度数据，使用条款称自动结果本质上并不完美。
+- 2026年9月1日至12月7日之间发布了11个版本。
+- 产品还很年轻，没有找到独立的上手评测；更新日志显示修复频繁。
+- Whisper、翻译和带样式的压制集于一个应用；专有
+- 一次性$24（美国价格，2026年12月22日核对），专有
+- **需要说话人标注或实时字幕的人。** 开发者将说话人标注列为不支持，并描述的是基于文件的工作流程；我们阅读的页面没有提到实时字幕，使用条款称自动结果本质上并不完美。
+- **需要可审计软件的人。** 没有找到公开的源代码仓库，隐私说法无法检验。
+- 开发者称可以，前提是语音模型和所需的Argos语言包已下载。Pro许可证只需联网激活一次；之后联网时应用大约每天检查一次许可证，据文档，没有网络应用也能继续工作。更新和使用统计同样需要联网。PromptQuorum没有在离线状态下测试。
+- 隐私政策称，音频和视频文件不会发送给开发者，除非你使用自己的密钥启用云端引擎，那时音频或文字会发送到该服务商。我们没有找到公开的源代码仓库，PromptQuorum也没有检查网络流量；这是开发者的说法，不构成安全建议。
+- 可以：免费方案无需账户或信用卡，但视频长度限制为10分钟，每月最多3个任务；据文档，第一个超过10分钟的任务不论多长都会运行。没有提到单独的试用期。
+- 据官网“关于”页面，Sablate由FuumiSoft开发，该公司还开发FileArbor、Vidray和Purge Uninstaller。PromptQuorum阅读的页面没有说明所在国家；开发者Furkan Bağcı称FuumiSoft是土耳其的一家独立小型工作室，PromptQuorum未独立核实。
+- 开发者没有公布准确度数据，其使用条款称自动转写和机器翻译本质上并不完美：发布前请检查文字和时间轴。关于其他基于Whisper的应用的文章也描述了类似的局限：一家德国杂志指出停顿处会出现重复句子，也没有区分说话人（Macwelt，2023年）；一家日本杂志发现，小模型会误识别大模型能正确转写的词（PC Watch，2024年）。PromptQuorum没有测量过Sablate。
+- [Kapwing](https://www.kapwing.com/subtitles/add-subtitles)这类浏览器工具接收在线上传的文件，限制免费使用，并且据其页面，免费导出带有水印，但可以自动检测多个说话人。据开发者称，Sablate把工作留在你的电脑上，没有说话人标注。请根据你的录像可以发送到哪里、是否需要说话人标注来选择。
+- 如果你想把Windows电脑或Mac上的视频变成经过翻译、带样式的压制字幕，并且据开发者称整个过程都留在你自己的电脑上，同时你接受专有软件，Sablate是个合适的选择。它有可用的免费版、一次性Pro价格和较新的版本（2026年12月7日的1.4.3版）。
+- 需要注意的是适用范围和可验证性：没有Linux或移动版本、没有说话人标注、没有找到公开的源代码仓库、开发者（FuumiSoft）所在国家只有开发者本人提到、PromptQuorum无法核实隐私说法，而且产品于2026年9月1日才上线。购买前请先用免费方案处理一小段视频，并在发布前检查每一条字幕。
+- [Sablate官网](https://sablate.com/zh) — 功能和价格。
+- [下载页面](https://sablate.com/zh/download) — 平台和系统要求。
+- [文档](https://sablate.com/zh/docs) — 模型、格式、网络请求和常见问题。
+- [更新日志](https://sablate.com/zh/changelog) — 版本历史；版本1.4.3的日期为2026年12月7日。
+- [隐私政策](https://sablate.com/zh/legal/privacy) — 数据处理，日期为2026年12月。
+- [使用条款](https://sablate.com/zh/legal/terms) — 许可、退款和设备条款。
+- [关于页面](https://sablate.com/about) — 开发方名称。
+- [价格页面](https://sablate.com/pricing) — 方案和价格，2026年12月22日核对。
+- [Kapwing：自动字幕生成器](https://www.kapwing.com/subtitles/add-subtitles) — 浏览器端竞品，用于与云端工具的对比。
+- [Macwelt：用Whisper应用把音频转成文字](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023年德国杂志对另一款Whisper应用的指南。
+- [PC Watch：Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024年日本杂志对另一款Whisper应用的测试。
+- O Sablate é um app de legendas freemium e proprietário para Windows e Mac: você solta um vídeo, ele transcreve, segundo o fabricante, a fala com o modelo Whisper da OpenAI no seu próprio computador, adiciona camadas de tradução, permite editar a sincronia e grava legendas estilizadas no vídeo. Esta 
+- **O Sablate é um app de legendas proprietário para Windows e Mac que, segundo o fabricante, transcreve, traduz e renderiza legendas no seu próprio computador sem enviar o seu vídeo.** Ainda assim, usa a rede para atualizações, verificações de licença e estatísticas de uso que o fabricante descreve c
+- Segundo o fabricante, sim: a transcrição roda com o Whisper (faster-whisper, e whisper.cpp nos Macs com Apple Silicon), a tradução offline com o Argos e a renderização das legendas com o ffmpeg, tudo no seu PC com Windows ou Mac, e áudio e vídeo não são enviados ao fabricante. Mecanismos na nuvem co
+- Solte um arquivo de vídeo ou áudio, receba uma transcrição com marcação de tempo, adicione camadas de tradução, edite na linha do tempo e exporte .srt, .vtt, .txt, .ass, áudio .m4a ou um .mp4 com as legendas gravadas.
+- Quatro níveis de qualidade do Whisper, do Fast (78 MB) ao Best (3.09 GB); uma GPU NVIDIA ou a GPU de um Mac com Apple Silicon é usada automaticamente, senão a CPU.
+- Ferramentas de edição adicionadas nas versões 1.2 e 1.3: o Cuts remove silêncios e vícios de linguagem, e o Clean up voice reduz o ruído de ventilador e de ambiente.
+- Licença e fabricante: proprietário, sem repositório público de código-fonte encontrado; feito pela FuumiSoft, segundo a página Sobre do site. As páginas não indicam nenhum país; segundo o desenvolvedor, é um pequeno estúdio na Turquia (não verificado de forma independente).
+- Preço: grátis para vídeos de até 10 minutos, Pro por $29 únicos ou $5.99 por mês, com reembolso de 30 dias na licença única; conferido em 22 de dezembro de 2026, preços em dólares americanos.
+- Manutenção: a versão 1.4.3 saiu em 7 de dezembro de 2026, a 11ª desde o lançamento em 1º de setembro de 2026; o projeto recebe atualizações ativamente, mas é jovem.
+- [Baixar para Windows](https://sablate.com/pt/download) — .exe, Windows 10 de 64 bits ou mais recente, cerca de 235 MB e cerca de 0.9 GB de disco segundo a página de download; também há uma página na Microsoft Store
+- [Baixar para Mac](https://sablate.com/pt/download) — .dmg, macOS 12 ou mais recente, versões separadas para Apple Silicon e Intel
+- [Ver os planos](https://sablate.com/pt/pricing) — sem conta e sem cartão de crédito
+- [Changelog](https://sablate.com/pt/changelog)
+- [sablate.com](https://sablate.com/pt)
+- [Política de privacidade do Sablate](https://sablate.com/pt/legal/privacy)
+- Nenhum repositório público de código-fonte encontrado
+- 1.4.3, lançada em 7 de dezembro de 2026 (changelog)
+- Proprietária; nenhum repositório público de código-fonte encontrado
+- No seu computador com faster-whisper (whisper.cpp em Macs com Apple Silicon), Argos e ffmpeg; internet para downloads, atualizações, verificações de licença e estatísticas
+- Sim, mais lento sem uma GPU NVIDIA ou um Mac com Apple Silicon
+- Segundo a página Sobre do site, o Sablate é feito pela FuumiSoft, que também oferece FileArbor, Vidray e Purge Uninstaller; as páginas que o PromptQuorum leu não indicam nenhum país. O desenvolvedor, Furkan Bağcı, descreve a FuumiSoft como um pequeno estúdio independente na Turquia, o que o PromptQu
+- Baixe o .exe para Windows ou o .dmg para Mac na [página de download](https://sablate.com/pt/download); o plano grátis não exige conta.
+- **Transcrição local.** Whisper em quatro níveis (faster-whisper, e whisper.cpp nos Macs com Apple Silicon segundo a página de preços), com aceleração automática por GPU NVIDIA no Windows, aceleração Metal nos Macs com Apple Silicon e alternativa na CPU.
+- **Cuts (versão 1.2).** Detecta silêncios, música, ruído de fundo e vícios como “um” e “uh”; você mantém ou descarta cada trecho, e imagem, som e legendas são cortados juntos.
+- **Clean up voice (versão 1.3).** Reduz o ruído de ventilador, ar-condicionado, trânsito e ambiente no seu computador, com uma prévia antes/depois de 10 segundos e exportação só de áudio em .m4a.
+- **Idiomas da interface.** Inglês e turco, e chinês simplificado desde a versão 1.4.0, segundo o changelog.
+- **O app executa o Whisper pelo faster-whisper, com quatro níveis.** A documentação cita Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) e Best (large-v3, 3.09 GB); a página de download indica uma faixa de 75 MB a 2.9 GB. Segundo o desenvolvedor, ambas descrevem os me
+- Uma GPU NVIDIA é usada automaticamente no Windows e o runtime CUDA dela é baixado no primeiro uso. A página de download indica aceleração por GPU com Metal nos Macs com Apple Silicon e CPU nos Macs Intel; segundo o changelog da versão 1.1.0, a transcrição em Macs com Apple Silicon ficou de 3 a 4 vez
+- **A política de privacidade diz que o aplicativo de desktop processa a sua mídia localmente e que arquivos de áudio e vídeo não são enviados ao fabricante.** A política é datada de dezembro de 2026. Se você ativar um provedor na nuvem com a sua própria chave, o áudio ou o texto vai direto da sua máq
+- A rede ainda é usada em outros pontos. A documentação lista cinco tipos de chamadas de saída: uma verificação de atualização a cada poucas horas, uma verificação de licença cerca de uma vez por dia no Pro, uma consulta do preço atual do Pro ao abrir a tela de compra, estatísticas de uso anônimas e u
+- É um produto freemium e proprietário. O plano grátis cobre vídeos de até 10 minutos e 3 trabalhos por mês, com uma linha de crédito ou marca no canto das exportações; segundo a documentação, o primeiro trabalho com mais de 10 minutos roda independentemente da duração. O Pro custa $29 únicos ou $5.99
+- Não é aconselhamento: esta seção resume o que as páginas do fabricante dizem sobre privacidade, licença e preço (lidas em 22 de dezembro de 2026). Não constitui aconselhamento de segurança, de proteção de dados, jurídico ou de compra, e o PromptQuorum não verificou essas afirmações. Consulte a polít
+- Furkan Bağcı, desenvolvedor do Sablate na FuumiSoft, leu esta análise e escreveu que a comparou com as páginas do Sablate e não encontrou nada tecnicamente errado. Ele acrescentou quem faz o app (agora indicado acima) e explicou que os tamanhos de modelo na página de documentação e na de download de
+- Nenhum repositório público de código-fonte foi encontrado, então a afirmação não pode ser verificada; as chamadas de atualização, licença e estatísticas ainda usam a rede.
+- Os pacotes de idioma do Argos são por par e nenhum número de pares é informado; não há números de precisão publicados, e os termos descrevem os resultados automáticos como inerentemente imperfeitos.
+- Onze versões entre 1º de setembro e 7 de dezembro de 2026.
+- Um produto jovem, sem testes práticos independentes encontrados; o changelog mostra correções frequentes.
+- Whisper, tradução e gravação estilizada em um único app; proprietário
+- R$ 149,90 únicos (App Store BR, 22/12/2026), proprietário
+- **Quem precisa de identificação de falantes ou legendas ao vivo.** O fabricante lista a identificação de falantes como não suportada e descreve um fluxo baseado em arquivos; as páginas que lemos não mencionam legendas ao vivo, e os termos descrevem os resultados automáticos como inerentemente imperf
+- **Quem precisa de software auditável.** Nenhum repositório público de código-fonte foi encontrado, então as afirmações de privacidade não podem ser inspecionadas.
+- O fabricante diz que sim, depois que o modelo de fala e os pacotes de idioma do Argos forem baixados. Uma licença Pro precisa de conexão uma única vez para ativar; depois o app verifica a licença cerca de uma vez por dia quando está online e, segundo a documentação, continua funcionando sem conexão.
+- A política de privacidade diz que seus arquivos de áudio e vídeo não são enviados ao fabricante, exceto quando você ativa um mecanismo na nuvem com a sua própria chave; nesse caso o áudio ou o texto vai para esse provedor. Nenhum repositório público de código-fonte foi encontrado e o PromptQuorum nã
+- Sim: o plano grátis não exige conta nem cartão de crédito, mas limita o vídeo a 10 minutos e os trabalhos a 3 por mês; segundo a documentação, o primeiro trabalho com mais de 10 minutos roda independentemente da duração. Nenhum teste separado é mencionado.
+- Segundo a página Sobre do site, o Sablate é feito pela FuumiSoft, que também faz FileArbor, Vidray e Purge Uninstaller. As páginas que o PromptQuorum leu não indicam nenhum país; o desenvolvedor, Furkan Bağcı, descreve a FuumiSoft como um pequeno estúdio independente na Turquia, o que o PromptQuorum
+- As legendas são precisas o bastante para publicar sem revisar?
+- O fabricante não publica números de precisão, e seus termos de uso descrevem a transcrição automática e a tradução automática como inerentemente imperfeitas: revise o texto e a sincronia antes de publicar. Artigos sobre outros apps baseados em Whisper descrevem limites parecidos: uma revista alemã a
+- Em que o Sablate difere das ferramentas de legenda online?
+- Ferramentas no navegador como o [Kapwing](https://www.kapwing.com/pt/subtitles/add-subtitles) recebem um arquivo enviado online, limitam o uso gratuito e, segundo a página delas, colocam marca d'água nas exportações gratuitas, mas detectam vários falantes automaticamente. O Sablate mantém o trabalho
+- O Sablate serve bem se você quer transformar vídeos de um PC com Windows ou Mac em legendas traduzidas, estilizadas e gravadas no vídeo em que, segundo o fabricante, o trabalho fica no seu próprio computador, e aceita software proprietário. Ele tem um plano grátis utilizável, um preço Pro único e um
+- As ressalvas são o alcance e a verificabilidade: sem versão para Linux ou celular, sem identificação de falantes, nenhum repositório público de código-fonte, um fabricante (FuumiSoft) cujo país só o desenvolvedor cita, afirmações de privacidade que o PromptQuorum não pôde verificar e um produto lanç
+- [Site do Sablate](https://sablate.com/pt) — recursos e preços.
+- [Página de download](https://sablate.com/pt/download) — plataformas e requisitos do sistema.
+- [Documentação](https://sablate.com/pt/docs) — modelos, formatos, chamadas de rede e FAQ.
+- [Changelog](https://sablate.com/pt/changelog) — histórico de versões; versão 1.4.3 de 7 de dezembro de 2026.
+- [Política de privacidade](https://sablate.com/pt/legal/privacy) — tratamento de dados, datada de dezembro de 2026.
+- [Termos de uso](https://sablate.com/pt/legal/terms) — licença, reembolso e termos de dispositivos.
+- [Página Sobre](https://sablate.com/about) — nome do fabricante.
+- [Página de preços](https://sablate.com/pricing) — planos e preços, conferidos em 22 de dezembro de 2026.
+- [Kapwing: gerador automático de legendas](https://www.kapwing.com/pt/subtitles/add-subtitles) — um concorrente no navegador, usado na comparação com a nuvem.
+- [Macwelt: de áudio para texto com apps Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guia de uma revista alemã de 2023 sobre outro app Whisper.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — teste de uma revista japonesa de 2024 sobre outro app Whisper.
+- Sablate تطبيق ترجمات نصية مجاني جزئيًا ومملوك لأجهزة Windows وMac: تضع فيديو فيه، فيحوّل، بحسب مطوّره، الكلام إلى نص بنموذج Whisper من OpenAI على حاسوبك، ويضيف طبقات ترجمة، ويتيح لك تعديل التوقيت، ثم يدمج ترجمات منسّقة الشكل في الفيديو. تلخّص هذه المراجعة ما يوثّقه موقع المطوّر وسجل التغييرات وسياسة
+- **Sablate تطبيق ترجمات نصية مملوك لأجهزة Windows وMac يحوّل الكلام إلى نص ويترجمه ويعرض الترجمات على حاسوبك، بحسب مطوّره، دون رفع الفيديو.** ومع ذلك يستخدم الشبكة للتحديثات وفحص الترخيص وإحصاءات استخدام يصفها المطوّر بأنها مجهولة. تغطي الخطة المجانية مقاطع حتى 10 دقائق، وتكلّف Pro مبلغ $29 لمرة واحد
+- بحسب مطوّره نعم: يعمل التفريغ بنموذج Whisper (faster-whisper، وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon)، والترجمة دون اتصال بـ Argos، وعرض الترجمات بـ ffmpeg، كل ذلك على جهاز Windows أو Mac لديك، ولا يُرسَل الصوت ولا الفيديو إلى المطوّر. أما المحركات السحابية مثل OpenAI وElevenLabs وDeepL و
+- ضع ملف فيديو أو صوت، واحصل على نص مؤقّت التوقيت، وأضف طبقات ترجمة، وعدّل في خط زمني، ثم صدّر .srt أو .vtt أو .txt أو .ass أو صوتًا بصيغة .m4a أو ملف .mp4 مدمجة فيه الترجمات.
+- أربع فئات جودة لنموذج Whisper من Fast (78 MB) إلى Best (3.09 GB)؛ تُستخدم بطاقة NVIDIA أو معالج الرسوميات في جهاز Mac بمعالج Apple Silicon تلقائيًا، وإلا فالمعالج المركزي.
+- أُضيفت أدوات تحرير في الإصدارين 1.2 و1.3: تحذف Cuts فترات الصمت وكلمات الحشو، وتخفف Clean up voice ضوضاء المروحة والغرفة.
+- الترخيص والمطوّر: مملوك، ولم يُعثر على مستودع عام للشيفرة المصدرية؛ وتصنعه FuumiSoft بحسب صفحة «حول» في الموقع. لا تذكر الصفحات أي دولة؛ وبحسب المطوّر هي استوديو صغير في تركيا (لم نتحقق منه بشكل مستقل).
+- السعر: مجاني للمقاطع حتى 10 دقائق، وPro بسعر $29 لمرة واحدة أو $5.99 شهريًا، مع استرداد خلال 30 يومًا على الترخيص لمرة واحدة؛ روجع في 22 ديسمبر 2026، والأسعار بالدولار الأمريكي.
+- الصيانة: صدر الإصدار 1.4.3 في 7 ديسمبر 2026، وهو الحادي عشر منذ الإطلاق في 1 سبتمبر 2026؛ فالمشروع يُحدَّث بنشاط، لكنه ما زال حديثًا.
+- [التنزيل لـ Windows](https://sablate.com/download) — ملف .exe، Windows 10 بنظام 64 بت أو أحدث، نحو 235 MB ونحو 0.9 GB من القرص بحسب صفحة التنزيل؛ وتوجد أيضًا صفحة في Microsoft Store
+- لم يُعثر على مستودع عام للشيفرة المصدرية
+- 1.4.3، صدر في 7 ديسمبر 2026 (سجل التغييرات)
+- مملوك؛ لم يُعثر على مستودع عام للشيفرة المصدرية
+- على حاسوبك بـ faster-whisper (وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon) وArgos وffmpeg؛ إنترنت للتنزيلات والتحديثات وفحوص الترخيص والإحصاءات
+- نعم، لكن أبطأ دون بطاقة NVIDIA أو جهاز Mac بمعالج Apple Silicon
+- بحسب صفحة «حول» في الموقع، يُطوَّر Sablate لدى FuumiSoft، التي تقدّم أيضًا FileArbor وVidray وPurge Uninstaller؛ ولا تذكر الصفحات التي قرأتها PromptQuorum أي دولة. ويصف المطوّر Furkan Bağcı شركة FuumiSoft بأنها استوديو مستقل صغير في تركيا، ولم تتحقق PromptQuorum من ذلك بشكل مستقل. وبحسب الوثائق لا ي
+- **التفريغ المحلي.** Whisper في أربع فئات (faster-whisper، وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon بحسب صفحة الأسعار)، مع تسريع تلقائي ببطاقة NVIDIA على Windows وتسريع Metal على أجهزة Mac بمعالجات Apple Silicon وعودة إلى المعالج المركزي.
+- **Cuts (الإصدار 1.2).** يكتشف فترات الصمت والموسيقى وضوضاء الخلفية وكلمات الحشو مثل «um» و«uh»؛ وتحتفظ بكل جزء أو تستبعده، وتُقصّ الصورة والصوت والترجمات معًا.
+- **Clean up voice (الإصدار 1.3).** يخفف ضوضاء المروحة والمكيّف والمرور والغرفة على حاسوبك، مع معاينة قبل/بعد مدتها 10 ثوانٍ وتصدير صوت فقط بصيغة .m4a.
+- **لغات الواجهة.** الإنجليزية والتركية، والصينية المبسّطة منذ الإصدار 1.4.0 بحسب سجل التغييرات.
+- **يشغّل التطبيق Whisper عبر faster-whisper، في أربع فئات.** تذكر الوثائق Fast (tiny، 78 MB) وBalanced (small، 486 MB) وAccurate (large-v3-turbo، 1.62 GB) وBest (large-v3، 3.09 GB)؛ وتعطي صفحة التنزيل نطاقًا من 75 MB إلى 2.9 GB. وبحسب المطوّر، تصفان الملفات نفسها: فالوثائق تحسب بالوحدات العشرية وصفحة
+- تُستخدم بطاقة NVIDIA تلقائيًا على Windows وتُنزَّل بيئة CUDA الخاصة بها عند أول استخدام. وتذكر صفحة التنزيل تسريع Metal على أجهزة Mac بمعالجات Apple Silicon والمعالج المركزي على أجهزة Mac بمعالجات Intel؛ وبحسب سجل تغييرات الإصدار 1.1.0 صار التفريغ على أجهزة Mac بمعالجات Apple Silicon أسرع بمقدار 3 إ
+- **تقول سياسة الخصوصية إن تطبيق سطح المكتب يعالج وسائطك محليًا وإن ملفات الصوت والفيديو لا تُرسَل إلى المطوّر.** وتحمل السياسة تاريخ ديسمبر 2026. وإذا فعّلت مزوّدًا سحابيًا بمفتاحك الخاص، فإن الصوت أو النص ينتقل مباشرة من جهازك إلى ذلك المزوّد وفق شروطه، ويذكر التطبيق ذلك في اللحظة نفسها.
+- ويظل الاتصال بالشبكة مستخدمًا في جوانب أخرى. تذكر الوثائق خمسة أنواع من الاتصالات الصادرة: فحص تحديث كل بضع ساعات، وفحص ترخيص مرة يوميًا تقريبًا في Pro، واستعلامًا عن سعر Pro الحالي عند فتح شاشة الشراء، وإحصاءات استخدام مجهولة، ونموذجًا اختياريًا لاقتراح الميزات. وتُرسل الإحصاءات إلى PostHog في الات
+- هو منتج مجاني جزئيًا ومملوك. تغطي الخطة المجانية مقاطع حتى 10 دقائق و3 مهام شهريًا مع سطر شكر أو علامة في الزاوية على المخرجات؛ وبحسب الوثائق تُنفَّذ أول مهمة تتجاوز 10 دقائق مهما كان طولها. وتكلّف Pro مبلغ $29 لمرة واحدة أو $5.99 شهريًا وتعمل على جهاز واحد في كل مرة؛ وبحسب الموقع تحديثات Pro مجانية
+- ليس نصيحة: يلخّص هذا القسم ما تقوله صفحات المطوّر عن الخصوصية والترخيص والسعر (قُرئت في 22 ديسمبر 2026). وهو ليس نصيحة أمنية ولا قانونية ولا نصيحة في حماية البيانات أو الشراء، ولم تتحقق PromptQuorum من هذه الأقوال. راجع سياسة الخصوصية وشروط الاستخدام الحالية لدى المطوّر، واستشر مختصًا إذا انطبقت علي
+- قرأ Furkan Bağcı، مطوّر Sablate لدى FuumiSoft، هذه المراجعة وكتب أنه قارنها بصفحات Sablate ولم يجد فيها خطأً تقنيًا. وأضاف من يصنع التطبيق (وقد ورد أعلاه)، وأوضح أن أحجام النماذج في صفحة الوثائق وصفحة التنزيل تصف الملفات نفسها بوحدات عشرية وثنائية. والملاحظة التالية بكلمات المطوّر نفسه، وليست تقييمً
+- لم يُعثر على مستودع عام للشيفرة المصدرية، لذا لا يمكن التحقق من الادعاء؛ ويظل التحديث والترخيص والإحصاءات تستخدم الشبكة.
+- حزم لغة Argos لكل زوج ولم يُذكر عدد الأزواج؛ ولا تُنشر أرقام للدقة، وتصف الشروط النتائج الآلية بأنها غير كاملة بطبيعتها.
+- أحد عشر إصدارًا بين 1 سبتمبر و7 ديسمبر 2026.
+- منتج حديث ولم نجد اختبارات عملية مستقلة له؛ ويُظهر سجل التغييرات إصلاحات متكررة.
+- Whisper والترجمة والدمج المنسّق في تطبيق واحد؛ مملوك
+- $24 لمرة واحدة (سعر الولايات المتحدة، 22 ديسمبر 2026)، مملوك
+- **من يحتاجون إلى تمييز المتحدثين أو ترجمات مباشرة.** يدرج المطوّر تمييز المتحدثين على أنه غير مدعوم ويصف مسار عمل قائمًا على الملفات؛ ولا تذكر الصفحات التي قرأناها الترجمة المباشرة، وتصف الشروط النتائج الآلية بأنها غير كاملة بطبيعتها.
+- **من يحتاجون إلى برنامج قابل للتدقيق.** لم يُعثر على مستودع عام للشيفرة المصدرية، ولا يمكن فحص ادعاءات الخصوصية.
+- يقول المطوّر نعم، بعد تنزيل نموذج الكلام وأي حزم لغة من Argos. وتحتاج Pro إلى اتصال مرة واحدة فقط للتفعيل؛ وبعدها يفحص التطبيق الترخيص مرة يوميًا تقريبًا عند توفر الاتصال، ويواصل العمل دونه بحسب الوثائق. وتحتاج التحديثات وإحصاءات الاستخدام أيضًا إلى اتصال. ولم تختبره PromptQuorum دون اتصال.
+- تقول سياسة الخصوصية إن ملفات الصوت والفيديو لا تُرسَل إلى المطوّر، إلا عندما تفعّل محركًا سحابيًا بمفتاحك الخاص؛ وعندئذ ينتقل الصوت أو النص إلى ذلك المزوّد. لم يُعثر على مستودع عام للشيفرة المصدرية ولم تفحص PromptQuorum حركة الشبكة؛ وهذا تصريح المطوّر وليس نصيحة أمنية.
+- نعم: لا تحتاج الخطة المجانية إلى حساب ولا إلى بطاقة ائتمان، لكنها تحدّ طول الفيديو بـ 10 دقائق والمهام بـ 3 شهريًا؛ وبحسب الوثائق تُنفَّذ أول مهمة تتجاوز 10 دقائق مهما كان طولها. ولا تُذكر تجربة منفصلة.
+- بحسب صفحة «حول» في الموقع، يُطوَّر Sablate لدى FuumiSoft، التي تصنع أيضًا FileArbor وVidray وPurge Uninstaller. ولا تذكر الصفحات التي قرأتها PromptQuorum أي دولة؛ ويصف المطوّر Furkan Bağcı شركة FuumiSoft بأنها استوديو مستقل صغير في تركيا، ولم تتحقق PromptQuorum من ذلك بشكل مستقل.
+- هل الترجمات النصية دقيقة بما يكفي للنشر دون مراجعة؟
+- لا ينشر المطوّر أرقامًا للدقة، وتصف شروط استخدامه التفريغ الآلي والترجمة الآلية بأنهما غير كاملين بطبيعتهما: راجع النص والتوقيت قبل النشر. وتصف مقالات عن تطبيقات أخرى مبنية على Whisper قيودًا مشابهة: فقد أشارت مجلة ألمانية إلى جمل مكررة عند فترات التوقف وعدم فصل المتحدثين (Macwelt، 2023)، ولاحظت مجل
+- بماذا يختلف Sablate عن أدوات الترجمة النصية عبر الإنترنت؟
+- تستقبل أدوات المتصفح مثل [Kapwing](https://www.kapwing.com/ar/subtitles/add-subtitles) ملفًا يُرفع عبر الإنترنت، وتقيّد الاستخدام المجاني، وبحسب صفحتها تضع علامة مائية على المخرجات المجانية، لكنها تكتشف المتحدثين المتعددين تلقائيًا. أما Sablate فيُبقي العمل على حاسوبك بحسب مطوّره، ولا يميّز المتحدثي
+- يناسب Sablate من يريد تحويل فيديو على حاسوب Windows أو Mac إلى ترجمات مترجمة ومنسّقة ومدمجة يبقى العمل فيها، بحسب المطوّر، على حاسوبه، ويقبل برنامجًا مملوكًا. وله خطة مجانية صالحة للاستخدام وسعر Pro لمرة واحدة وإصدار حديث (الإصدار 1.4.3 في 7 ديسمبر 2026).
+- التحفظات تخص النطاق وإمكانية التحقق: لا نسخة لنظام Linux أو للجوال، ولا تمييز للمتحدثين، ولم يُعثر على مستودع عام للشيفرة المصدرية، ومطوّر (FuumiSoft) لا يذكر دولته إلا المطوّر نفسه، وادعاءات خصوصية لم تتمكن PromptQuorum من فحصها، ومنتج أُطلق في 1 سبتمبر 2026. جرّب الخطة المجانية على مقطع قصير قبل ا
+- [سجل التغييرات](https://sablate.com/changelog) — تاريخ الإصدارات؛ الإصدار 1.4.3 بتاريخ 7 ديسمبر 2026.
+- [سياسة الخصوصية](https://sablate.com/legal/privacy) — التعامل مع البيانات، بتاريخ ديسمبر 2026.
+- [صفحة حول](https://sablate.com/about) — اسم الجهة المطوّرة.
+- [صفحة الأسعار](https://sablate.com/pricing) — الخطط والأسعار، روجعت في 22 ديسمبر 2026.
+- [Kapwing: مولّد ترجمات تلقائي](https://www.kapwing.com/ar/subtitles/add-subtitles) — منافس يعمل في المتصفح، استُخدم للمقارنة مع الأدوات السحابية.
+- [Macwelt: من الصوت إلى نص بتطبيقات Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — دليل من مجلة ألمانية عام 2023 عن تطبيق Whisper آخر.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — اختبار من مجلة يابانية عام 2024 لتطبيق Whisper آخر.
+- Sablate는 Windows와 Mac용 부분 유료(프리미엄 모델) 독점 자막 앱입니다. 동영상을 넣으면 개발사에 따르면 OpenAI의 Whisper 모델로 사용자의 컴퓨터에서 음성을 받아쓰고, 번역 레이어를 추가하며, 타이밍을 편집할 수 있고, 스타일이 적용된 자막을 영상에 번인(burn-in)합니다. 이 리뷰는 개발사의 웹사이트, 변경 내역, 개인정보 처리방침이 밝히는 내용과 페이지들이 서로 어긋나는 부분, 그리고 디렉터리의 다른 자막·전사 도구와의 비교를 정리합니다.
+- **Sablate는 개발사에 따르면 받아쓰기, 번역, 자막 렌더링을 사용자의 컴퓨터에서 처리하며 영상을 업로드하지 않는 Windows·Mac용 독점 자막 앱입니다.** 다만 업데이트, 라이선스 확인, 개발사가 익명이라고 설명하는 사용 통계에는 네트워크를 사용합니다. 무료 플랜은 10분 이하 영상을 지원하고, Pro는 일회성 $29 또는 월 $5.99입니다. 이 리뷰는 개발사의 공개 웹사이트, 변경 내역, 문서, 개인정보 처리방침에 근거하며 직접 사용해 본 테스트는 아닙니다.
+- 개발사에 따르면 그렇습니다. 음성 인식은 Whisper(faster-whisper, Apple Silicon Mac에서는 whisper.cpp), 오프라인 번역은 Argos, 자막 렌더링은 ffmpeg로 모두 Windows PC 또는 Mac에서 실행되며, 오디오와 영상은 개발사로 전송되지 않습니다. OpenAI, ElevenLabs, DeepL, Claude 같은 클라우드 엔진은 선택 사항이며 Pro 전용이고 본인의 API 키가 필요합니다. 다만 앱은 업데이트 확인, 하루 한 번의 Pro 라이선스 확인, Pro 가격 조회, 개발사가
+- 동영상 또는 오디오 파일을 넣으면 시간 정보가 붙은 전사본이 만들어지고, 번역 레이어를 추가한 뒤 타임라인에서 편집하여 .srt, .vtt, .txt, .ass, 오디오 전용 .m4a 또는 번인된 .mp4로 내보낼 수 있습니다.
+- Whisper 품질 등급은 Fast(78 MB)부터 Best(3.09 GB)까지 4종이며, NVIDIA GPU 또는 Apple Silicon Mac의 GPU가 있으면 자동으로 사용하고 없으면 CPU를 사용합니다.
+- 버전 1.2와 1.3에서 편집 도구가 추가되었습니다. Cuts는 무음과 군말을 제거하고, Clean up voice는 팬과 실내 소음을 줄입니다.
+- 라이선스와 개발사: 독점 소프트웨어이며 공개 소스 저장소는 찾지 못했습니다. 웹사이트의 소개 페이지에 따르면 FuumiSoft가 만들었습니다. 페이지에는 국가가 나와 있지 않으며, 개발자에 따르면 튀르키예의 소규모 스튜디오입니다(독립적으로 확인하지 않았습니다).
+- 가격: 10분 이하 영상은 무료이고, Pro는 일회성 $29 또는 월 $5.99이며 일회성 라이선스에는 30일 환불이 있습니다. 2026년 12월 22일에 확인했으며 가격은 미국 달러로 표시됩니다.
+- 유지보수: 버전 1.4.3이 2026년 12월 7일에 출시되었으며, 2026년 9월 1일 공개 이후 11번째 버전입니다. 활발히 업데이트되고 있지만 아직 새로운 제품입니다.
+- [Windows용 다운로드](https://sablate.com/ko/download) — .exe, Windows 10 64비트 이상, 다운로드 페이지 기준 약 235 MB, 디스크 약 0.9 GB. Microsoft Store 페이지도 있습니다
+- [Mac용 다운로드](https://sablate.com/ko/download) — .dmg, macOS 12 이상, Apple Silicon용과 Intel용 빌드가 별도로 제공됨
+- [플랜 보기](https://sablate.com/ko/pricing) — 계정과 신용카드 불필요
+- [변경 내역](https://sablate.com/ko/changelog)
+- [sablate.com](https://sablate.com/ko)
+- [Sablate 개인정보 처리방침](https://sablate.com/ko/legal/privacy)
+- 1.4.3, 2026년 12월 7일 출시(변경 내역)
+- 컴퓨터에서 faster-whisper(Apple Silicon Mac에서는 whisper.cpp), Argos, ffmpeg로 실행, 다운로드, 업데이트, 라이선스 확인, 통계 전송에는 인터넷 사용
+- 예, NVIDIA GPU나 Apple Silicon Mac이 없으면 더 느림
+- 웹사이트의 소개 페이지에 따르면 Sablate는 FuumiSoft가 만들며, 이 회사는 FileArbor, Vidray, Purge Uninstaller도 만듭니다. PromptQuorum이 확인한 페이지에는 국가가 나와 있지 않습니다. 개발자 Furkan Bağcı는 FuumiSoft를 튀르키예의 소규모 독립 스튜디오라고 설명하며, PromptQuorum은 이를 독립적으로 확인하지 않았습니다. 문서에 따르면 YouTube 다운로드, 더빙, 음성 생성, 자동 클립 생성, 화자 구분은 하지 않습니다. 반면 Cuts 기능은 본인의 영상
+- [다운로드 페이지](https://sablate.com/ko/download)에서 Windows용 .exe 또는 Mac용 .dmg를 내려받습니다. 무료 플랜에는 계정이 필요하지 않습니다.
+- **로컬 받아쓰기.** Whisper를 4개 등급으로 제공하며(요금 페이지에 따르면 faster-whisper, Apple Silicon Mac에서는 whisper.cpp), Windows에서는 NVIDIA GPU 가속, Apple Silicon Mac에서는 Metal 가속을 자동으로 사용하고 없으면 CPU로 전환합니다.
+- **Cuts(버전 1.2).** 무음, 음악, 배경 소음, "um"·"uh" 같은 군말을 감지하며, 구간별로 남길지 뺄지 고를 수 있습니다. 영상, 소리, 자막이 함께 잘립니다.
+- **Clean up voice(버전 1.3).** 팬, 에어컨, 교통, 실내 소음을 컴퓨터에서 줄여 주며, 10초 전후 비교 미리듣기와 오디오 전용 .m4a 내보내기를 지원합니다.
+- **인터페이스 언어.** 영어와 튀르키예어에 더해, 변경 내역에 따르면 버전 1.4.0부터 중국어 간체를 지원합니다.
+- **앱은 faster-whisper를 통해 Whisper를 실행하며 등급은 4종입니다.** 문서에는 Fast(tiny, 78 MB), Balanced(small, 486 MB), Accurate(large-v3-turbo, 1.62 GB), Best(large-v3, 3.09 GB)가 나오며, 다운로드 페이지는 75 MB에서 2.9 GB까지의 범위로 안내합니다. 개발자에 따르면 둘 다 같은 파일을 가리키며, 문서는 10진 단위로, 다운로드 페이지는 2진 단위로 표기한 것입니다. 무료에는 Fast와 Balanced가 포함되고, Pro
+- NVIDIA GPU가 있으면 Windows에서 자동으로 사용하며 CUDA 런타임은 처음 사용할 때 내려받습니다. 다운로드 페이지는 Apple Silicon Mac에서는 Metal GPU 가속, Intel Mac에서는 CPU를 안내합니다. 버전 1.1.0 변경 내역에 따르면 Apple Silicon Mac의 받아쓰기는 개발사 자체의 M4 테스트에서 3배에서 4배 빨라졌습니다. 지원되는 GPU가 없으면 앱은 CPU에서 실행됩니다. 사이트에는 RAM이나 GPU 최소 사양이 나와 있지 않으며, 다운로드 페이지에 따르면 Windows 앱은 
+- **개인정보 처리방침에 따르면 데스크톱 애플리케이션은 미디어를 로컬에서 처리하며, 오디오와 영상 파일은 개발사로 전송되지 않습니다.** 방침의 날짜는 2026년 12월입니다. 본인의 키로 클라우드 제공업체를 켜면 오디오나 텍스트가 내 컴퓨터에서 그 제공업체로 직접 전송되어 해당 업체의 약관을 따르며, 앱은 그 시점에 이를 안내합니다.
+- 다른 부분에서는 여전히 네트워크가 사용됩니다. 문서에는 다섯 종류의 외부 통신이 나와 있습니다. 몇 시간마다 하는 업데이트 확인, Pro에서 하루 한 번 정도 하는 라이선스 확인, 구매 화면을 열 때 하는 Pro 현재 가격 조회, 익명 사용 통계, 선택형 기능 제안 양식입니다. 통계는 EU에 있는 PostHog로 전송되며, 방침에 따르면 기기에 저장된 무작위 식별자, 앱 버전, 시스템과 프로세서 종류, 설치 방식, 앱과 시스템 언어, 플랜, GPU 유무, 모델·음성 언어·오류 종류 같은 작업 이벤트를 포함합니다. 방침은 오디오, 영
+- 부분 유료(프리미엄 모델)의 독점 제품입니다. 무료 플랜은 10분 이하 영상과 월 3건의 작업까지이며 내보낸 결과물에 크레딧 문구나 모서리 표시가 들어갑니다. 문서에 따르면 10분을 넘는 첫 작업은 길이와 상관없이 실행됩니다. Pro는 일회성 $29 또는 월 $5.99이며 한 번에 한 기기에서만 활성화되고, 사이트에 따르면 Pro 업데이트는 무료입니다. 가격은 2026년 12월 22일에 확인했으며, 사이트의 모든 현지어 페이지에서 미국 달러로만 표시되고 원화 가격은 없습니다. VAT는 언급하지 않습니다. 일회성 라이선스에는 30일 
+- 조언이 아닙니다. 이 섹션은 개인정보, 라이선스, 가격에 대해 개발사 페이지가 밝히는 내용(2026년 12월 22일 확인)을 요약한 것입니다. 보안, 데이터 보호, 법률, 구매에 관한 조언이 아니며 PromptQuorum은 이 주장들을 검증하지 않았습니다. 개발사의 최신 개인정보 처리방침과 이용 약관을 확인하시고, 소속 조직이나 국가의 규정이 적용되면 전문가와 상담하십시오.
+- FuumiSoft에서 Sablate를 개발하는 Furkan Bağcı는 이 리뷰를 읽고 Sablate 페이지와 대조해 보았으며 기술적으로 틀린 점을 찾지 못했다고 썼습니다. 그는 앱을 만드는 곳(위에 반영됨)을 알려 주었고, 문서 페이지와 다운로드 페이지의 모델 크기는 같은 파일을 각각 10진 단위와 2진 단위로 표기한 것이라고 설명했습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다. PromptQuorum은 이 앱을 실행해 보지 않았습니다. 그가 읽은 것은 2026년 11월 6일에 게시된 
+- 공개 소스 저장소는 찾지 못해 이 주장은 검증할 수 없고, 업데이트, 라이선스, 통계 전송에는 여전히 네트워크가 사용됩니다.
+- Argos 언어 팩은 언어쌍마다 따로이고 언어쌍 수는 명시되지 않으며, 정확도 수치도 공개되어 있지 않습니다. 이용 약관은 자동 결과가 본질적으로 완벽하지 않다고 밝힙니다.
+- 2026년 9월 1일부터 12월 7일 사이에 11번 릴리스되었습니다.
+- 출시된 지 얼마 안 된 제품이며 독립적인 직접 사용 리뷰는 찾지 못했습니다. 변경 내역에는 잦은 수정이 나옵니다.
+- Whisper, 번역, 스타일 번인을 한 앱에서 처리, 독점
+- 일회성 ₩39,000(한국 App Store, 2026년 12월 22일 확인), 독점
+- **화자 구분이나 실시간 자막이 필요한 사람.** 개발사는 화자 구분을 미지원으로 표기하고 파일 기반 작업 흐름을 설명하며, 확인한 페이지에는 실시간 자막 언급이 없습니다. 이용 약관은 자동 결과가 본질적으로 완벽하지 않다고 밝힙니다.
+- **감사 가능한 소프트웨어가 필요한 사람.** 공개 소스 저장소를 찾지 못해 개인정보 보호 주장을 직접 확인할 수 없습니다.
+- 개발사는 음성 모델과 Argos 언어 팩을 내려받고 나면 그렇다고 밝힙니다. Pro 라이선스는 활성화할 때 한 번만 연결이 필요하며, 이후 온라인일 때 하루 한 번 정도 라이선스를 확인하고 문서에 따르면 연결이 없어도 앱은 계속 작동합니다. 업데이트와 사용 통계에도 연결이 필요합니다. PromptQuorum은 오프라인에서 테스트하지 않았습니다.
+- 개인정보 처리방침에 따르면 본인의 키로 클라우드 엔진을 켜는 경우를 제외하고 오디오와 영상 파일은 개발사로 전송되지 않으며, 켜면 오디오나 텍스트가 해당 제공업체로 전송됩니다. 공개 소스 저장소는 찾지 못했고 PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다. 이는 개발사의 설명이며 보안 조언이 아닙니다.
+- 네, 무료 플랜은 계정이나 신용카드가 필요 없지만 영상 길이는 10분, 작업은 월 3건으로 제한됩니다. 문서에 따르면 10분을 넘는 첫 작업은 길이와 상관없이 실행됩니다. 별도의 체험판은 언급되어 있지 않습니다.
+- 웹사이트의 소개 페이지에 따르면 Sablate는 FuumiSoft가 만들며, 이 회사는 FileArbor, Vidray, Purge Uninstaller도 만듭니다. PromptQuorum이 확인한 페이지에는 국가가 나와 있지 않으며, 개발자 Furkan Bağcı는 FuumiSoft를 튀르키예의 소규모 독립 스튜디오라고 설명합니다. PromptQuorum은 이를 독립적으로 확인하지 않았습니다.
+- 자막을 확인 없이 게시해도 될 만큼 정확한가요?
+- 개발사는 정확도 수치를 공개하지 않으며, 이용 약관도 자동 받아쓰기와 기계 번역이 본질적으로 완벽하지 않다고 밝히므로 게시 전에 텍스트와 타이밍을 확인하십시오. 한국어 자막은 길이도 확인해야 합니다. Whisper Notes의 일본어 가이드는 일본어·중국어·한국어 자막을 한 줄 약 21자 이내, 최대 2줄, 한 자막 최대 7초로 나누는 것을 일반적인 기준으로 제시합니다. Sablate 문서는 한 줄을 최대 42자로 나눌 수 있다고 하지만 한글을 어떻게 세는지는 밝히지 않으므로, 한국어에서는 줄 길이를 직접 확인해야 합니다. 또한 S
+- Sablate는 클라우드 자막 도구와 어떻게 다른가요?
+- [Kapwing](https://www.kapwing.com/ko/subtitles/add-subtitles)처럼 브라우저에서 쓰는 도구는 온라인으로 업로드한 파일을 받고, 무료 사용을 제한하며, 해당 페이지에 따르면 무료 내보내기에 워터마크가 붙지만 여러 화자를 자동으로 감지합니다. Sablate는 개발사에 따르면 작업을 사용자의 컴퓨터에 두며 화자 구분은 없습니다. 녹화물을 어디로 보내도 되는지, 화자 구분이 필요한지에 따라 고르십시오.
+- Windows PC나 Mac의 영상을 번역되고 스타일이 적용된 번인 자막으로 만들고 싶고, 개발사에 따르면 작업이 사용자의 컴퓨터 안에서 이루어지며, 독점 소프트웨어를 받아들일 수 있다면 Sablate가 잘 맞습니다. 쓸 만한 무료 플랜, 일회성 Pro 가격, 최근 릴리스(2026년 12월 7일의 버전 1.4.3)가 있습니다.
+- 주의할 점은 범위와 검증 가능성입니다. Linux나 모바일 버전이 없고, 화자 구분이 없으며, 공개 소스 저장소를 찾지 못했고, 개발사(FuumiSoft)의 국가는 개발자만 밝히고 있으며, PromptQuorum이 확인하지 못한 개인정보 보호 주장이 있고, 2026년 9월 1일에 출시된 제품입니다. 구매 전에 짧은 영상 하나로 무료 플랜을 써 보시고, 게시 전에 모든 자막을 확인하십시오.
+- [Sablate 공식 사이트](https://sablate.com/ko) — 기능과 가격.
+- [다운로드 페이지](https://sablate.com/ko/download) — 플랫폼과 시스템 요구 사항.
+- [문서](https://sablate.com/ko/docs) — 모델, 형식, 네트워크 호출, FAQ.
+- [변경 내역](https://sablate.com/ko/changelog) — 버전 기록, 버전 1.4.3의 날짜는 2026년 12월 7일.
+- [개인정보 처리방침](https://sablate.com/ko/legal/privacy) — 데이터 처리, 날짜는 2026년 12월.
+- [이용 약관](https://sablate.com/ko/legal/terms) — 라이선스, 환불, 기기 관련 약관.
+- [소개 페이지](https://sablate.com/about) — 개발사 이름.
+- [요금 페이지](https://sablate.com/pricing) — 플랜과 가격, 2026년 12월 22일 확인.
+- [Kapwing: 자동 자막 생성기](https://www.kapwing.com/ko/subtitles/add-subtitles) — 클라우드 비교에 사용한 브라우저 기반 경쟁 도구.
+- [Whisper Notes: 동영상에서 SRT로(오프라인)](https://whispernotes.app/ja/video-to-srt-offline) — 일본어·중국어·한국어 자막의 줄 길이 기준(일본어 페이지).
+- [Macwelt: Whisper 앱으로 오디오를 텍스트로](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023년 독일 잡지가 다른 Whisper 앱을 다룬 가이드.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024년 일본 잡지가 다른 Whisper 앱을 시험한 글.
+
+## 2026-12-22 (vs origin/main)
+- Sablate is a freemium, proprietary subtitle app for Windows and Mac: you drop in a video and, per its maker, it transcribes the speech with OpenAI's Whisper model on your own computer, adds translation layers, lets you edit the timing, and burns styled captions into the video. This review covers wha
+- **Sablate is a proprietary subtitle app for Windows and Mac that, per its maker, transcribes, translates and burns in captions on your computer without uploading video.** It still uses the network for updates, licensing and statistics. Free covers 10-minute videos; Pro is $29 once. Not hands-on test
+- According to its maker, yes: transcription runs with Whisper (faster-whisper, and whisper.cpp on Apple Silicon Macs), offline translation with Argos and caption rendering with ffmpeg, all on your Windows PC or Mac, and audio and video are not uploaded to the maker. Cloud engines such as OpenAI, Elev
+- Drop in a video or audio file, get a timed transcript, add translation layers, edit in a timeline, then export .srt, .vtt, .txt, .ass, .m4a audio or a burned-in .mp4.
+- Four Whisper quality tiers from Fast (78 MB) to Best (3.09 GB); an NVIDIA GPU or an Apple Silicon Mac's graphics chip is used automatically, otherwise the CPU.
+- Editing tools added in versions 1.2 and 1.3: Cuts removes silences and filler sounds, and Clean up voice turns down fan and room noise.
+- License and maker: proprietary, with no public source repository found; made by FuumiSoft, per the website's About page. The pages name no country; per the developer it is a small studio in Turkey (not independently verified).
+- Price: free for videos up to 10 minutes, Pro for $29 once or $5.99 a month, with a 30-day refund on the one-time license; prices read on 22 December 2026, listed in US dollars.
+- Maintenance: version 1.4.3 was released on 7 December 2026, the 11th release since the launch on 1 September 2026, so the project is actively updated but young.
+- [Download for Windows](https://sablate.com/download) — .exe, Windows 10 64-bit or newer, about 235 MB and about 0.9 GB of disk per the download page; a Microsoft Store listing is also offered
+- No public source repository found
+- 1.4.3, released 7 December 2026 (changelog)
+- Proprietary; no public source repository found
+- On your computer with faster-whisper (whisper.cpp on Apple Silicon Macs), Argos and ffmpeg; internet for downloads, updates, license checks and statistics
+- Yes, slower without an NVIDIA GPU or an Apple Silicon Mac
+- Per the website's About page, Sablate is made by FuumiSoft, which also lists FileArbor, Vidray and Purge Uninstaller; the pages PromptQuorum read name no country. The developer, Furkan Bağcı, describes FuumiSoft as a small independent software studio in Turkey, which PromptQuorum has not verified in
+- **Local transcription.** Whisper in four tiers (faster-whisper, plus whisper.cpp on Apple Silicon Macs per the pricing page), with automatic NVIDIA GPU acceleration on Windows, Metal acceleration on Apple Silicon Macs and a CPU fallback.
+- **Cuts (version 1.2).** Finds silences, music, background noise and filler sounds such as "um"; you keep or drop each part, and picture, sound and subtitles are cut together.
+- **Clean up voice (version 1.3).** Turns down fan, air-conditioning, traffic and room noise on your computer, with a 10-second before-and-after preview and audio-only .m4a export.
+- **Interface languages.** English and Turkish, plus Simplified Chinese since version 1.4.0, per the changelog.
+- **The app runs Whisper through faster-whisper, with four tiers.** The documentation names Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) and Best (large-v3, 3.09 GB); the download page gives a range of 75 MB to 2.9 GB. Per the developer, both describe the same files
+- An NVIDIA GPU is used automatically on Windows, and its CUDA runtime downloads on first use. The download page lists Metal GPU acceleration on Apple Silicon Macs and the CPU on Intel Macs, and the changelog for version 1.1.0 says transcription on Apple Silicon Macs became 3 to 4 times faster in the 
+- **The privacy policy says the desktop application processes your media locally and that your audio and video files are not uploaded to the maker.** The policy is dated December 2026. If you switch on a cloud provider with your own key, the audio or text goes straight from your machine to that provid
+- The network is still used elsewhere. The documentation lists five kinds of outbound call: an update check every few hours, a license check about once a day on Pro, a lookup of the current Pro price when the buying screen opens, anonymous usage statistics and an optional feature-suggestion form. The 
+- It is a freemium, proprietary product. Free covers videos up to 10 minutes and 3 jobs a month with a credit line or corner mark on exports; the documentation adds that the first job past the 10-minute limit runs at any length. Pro costs $29 once or $5.99 a month and is active on one device at a time
+- Not advice: this section summarizes what the maker's pages say about privacy, license and price, read on 22 December 2026. It is not security, privacy-compliance, legal or purchase advice, and PromptQuorum has not verified the claims. Check the maker's current privacy policy and terms, and ask a qua
+- Furkan Bağcı, the developer of Sablate at FuumiSoft, read this review and wrote that he checked it against the Sablate pages and found nothing technically wrong. He added who makes the app (now stated above) and explained that the model sizes on the documentation page and the download page describe 
+- No public source repository was found, so the claim cannot be checked; update, license and statistics calls still use the network.
+- Argos language packs are per pair and no pair count is stated; no accuracy figures are published, and the terms call automatic output inherently imperfect.
+- Eleven releases between 1 September and 7 December 2026.
+- A young product with no independent hands-on reviews found; the changelog shows frequent fixes.
+- Whisper, translation and styled burn-in in one app; proprietary
+- $24 once (US price, read 22 December 2026), proprietary
+- **Anyone who needs speaker labels, live captions or human-checked transcripts.** The maker lists speaker labels as not supported and describes a file-based workflow; the pages PromptQuorum read do not mention live captioning, and the terms call automatic output inherently imperfect.
+- **Anyone who needs auditable software.** No public source repository was found, so the privacy claims cannot be inspected.
+- The maker says yes, once the speech model and any Argos language packs are downloaded. A Pro license needs a connection once, to activate; it is then re-checked roughly daily while you are online and, per the docs, the app keeps working when it cannot reach the server. Updates and usage statistics a
+- The privacy policy says your audio and video are not uploaded to the maker, except when you enable a cloud engine with your own key, in which case audio or text goes to that provider. No public source repository was found and PromptQuorum did not inspect network traffic; this is the maker's statemen
+- Yes: the free plan has no account or credit card, but it limits video length to 10 minutes and jobs to 3 a month; per the documentation, the first job past the 10-minute limit runs at any length. No separate trial is mentioned.
+- The website's About page says Sablate is made by FuumiSoft, which also makes FileArbor, Vidray and Purge Uninstaller. The pages PromptQuorum read name no country; the developer, Furkan Bağcı, describes FuumiSoft as a small independent studio in Turkey, which PromptQuorum has not verified independent
+- Are the subtitles accurate enough to publish without checking?
+- The maker publishes no accuracy figures, and its terms call automatic transcription and machine translation inherently imperfect, so read the text and the timing before you publish. Reviews of other Whisper-based apps describe similar limits: a German magazine reported sentences repeated at pauses a
+- How does Sablate differ from cloud subtitle tools?
+- Browser-based tools such as [Kapwing](https://www.kapwing.com/subtitles/add-subtitles) take an uploaded file, limit free usage and, per their page, add a watermark to free exports, but they detect several speakers automatically. Sablate keeps the work on your computer, per its maker, and has no spea
+- Sablate is a good fit if you want to turn video on a Windows PC or Mac into translated, styled, burned-in captions where, per the maker, the work stays on your own computer, and you accept proprietary software. It has a usable free tier, a one-time Pro price and a recent release (version 1.4.3, 7 De
+- The caveats are scope and verifiability: no Linux or mobile version, no speaker labels, no public source repository, a maker (FuumiSoft) whose country only the developer names, privacy claims that PromptQuorum could not check and a product that launched on 1 September 2026. Try the free plan on a sh
+- [Changelog](https://sablate.com/changelog) — version history; version 1.4.3 dated 7 December 2026.
+- [Privacy policy](https://sablate.com/legal/privacy) — data handling, dated December 2026.
+- [About page](https://sablate.com/about) — maker name.
+- [Pricing page](https://sablate.com/pricing) — plans and prices, read 22 December 2026.
+- [Kapwing: auto subtitle generator](https://www.kapwing.com/subtitles/add-subtitles) — a browser-based competitor, used for the cloud comparison.
+- [Macwelt: audio to text with Whisper apps](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023 German magazine guide to a different Whisper app.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024 Japanese magazine test of a different Whisper app.
+- Sablate ist eine proprietäre Freemium-App für Windows und Mac: Sie ziehen ein Video hinein, die App transkribiert laut Hersteller die Sprache mit OpenAIs Whisper-Modell auf Ihrem eigenen Computer, ergänzt Übersetzungsebenen, lässt Sie das Timing bearbeiten und brennt gestaltete Untertitel ins Video 
+- **Sablate ist eine proprietäre Untertitel-App für Windows und Mac, die laut Hersteller auf Ihrem eigenen Computer transkribiert, übersetzt und fertige Untertitel einbrennt, ohne Ihr Video hochzuladen.** Für Updates, Lizenzprüfungen und Statistiken nutzt sie dennoch das Netz. Gratis bis 10 Minuten; P
+- Laut Hersteller ja: Die Transkription läuft mit Whisper (faster-whisper, auf Macs mit Apple Silicon whisper.cpp), die Offline-Übersetzung mit Argos und das Rendern der Untertitel mit ffmpeg, alles auf Ihrem Windows-PC oder Mac, und Audio und Video werden nicht an den Hersteller hochgeladen. Cloud-Di
+- Video- oder Audiodatei hineinziehen, ein zeitgestempeltes Transkript erhalten, Übersetzungsebenen ergänzen, in einer Zeitleiste bearbeiten und dann .srt, .vtt, .txt, .ass, .m4a-Audio oder ein eingebranntes .mp4 exportieren.
+- Vier Whisper-Qualitätsstufen von Fast (78 MB) bis Best (3,09 GB); eine NVIDIA-GPU oder die Grafikeinheit eines Macs mit Apple Silicon wird automatisch genutzt, sonst die CPU.
+- Bearbeitungswerkzeuge der Versionen 1.2 und 1.3: Cuts entfernt Stille und Füllgeräusche, und Clean up voice dämpft Lüfter- und Raumgeräusche.
+- Lizenz und Hersteller: proprietär, ohne öffentliches Quellcode-Repository; laut About-Seite der Website von FuumiSoft. Die Seiten nennen kein Land; laut Entwickler ist es ein kleines Studio in der Türkei (nicht unabhängig geprüft).
+- Preis: kostenlos für Videos bis 10 Minuten, Pro für $29 einmalig oder $5.99 im Monat, mit 30 Tagen Erstattungsmöglichkeit auf die Einmal-Lizenz laut Hersteller; geprüft am 22. Dezember 2026, Preise in US-Dollar.
+- Pflege: Version 1.4.3 erschien am 7. Dezember 2026 und ist das 11. Release seit dem Start am 1. September 2026, das Projekt wird also aktiv aktualisiert, ist aber jung.
+- [Download für Windows](https://sablate.com/de/download) — .exe, Windows 10 64-Bit oder neuer, etwa 235 MB und etwa 0,9 GB Speicherplatz laut Download-Seite; zusätzlich gibt es einen Eintrag im Microsoft Store
+- [Download für Mac](https://sablate.com/de/download) — .dmg, macOS 12 oder neuer, getrennte Builds für Apple Silicon und Intel
+- [Tarife ansehen](https://sablate.com/de/pricing) — kein Konto und keine Kreditkarte
+- [Änderungsprotokoll](https://sablate.com/de/changelog)
+- [sablate.com](https://sablate.com/de)
+- [Datenschutzerklärung von Sablate](https://sablate.com/de/legal/privacy)
+- Kein öffentliches Quellcode-Repository gefunden
+- 1.4.3, veröffentlicht am 7. Dezember 2026 (Änderungsprotokoll)
+- Proprietär; kein öffentliches Quellcode-Repository gefunden
+- Auf Ihrem Computer mit faster-whisper (auf Macs mit Apple Silicon whisper.cpp), Argos und ffmpeg; Internet für Downloads, Updates, Lizenzprüfungen und Statistik
+- Ja, ohne NVIDIA-GPU oder Apple-Silicon-Mac langsamer
+- Laut der About-Seite der Website stammt Sablate von FuumiSoft, das auch FileArbor, Vidray und Purge Uninstaller anbietet; die von PromptQuorum gelesenen Seiten nennen kein Land. Der Entwickler Furkan Bağcı beschreibt FuumiSoft als kleines unabhängiges Softwarestudio in der Türkei, was PromptQuorum n
+- Laden Sie auf der [Download-Seite](https://sablate.com/de/download) die Windows-.exe oder die Mac-.dmg herunter; der kostenlose Tarif braucht kein Konto.
+- **Lokale Transkription.** Whisper in vier Stufen (faster-whisper, auf Macs mit Apple Silicon laut Preisseite zusätzlich whisper.cpp), unter Windows mit automatischer NVIDIA-GPU-Beschleunigung, auf Macs mit Apple Silicon mit Metal-Beschleunigung und CPU-Ausweichlösung.
+- **Cuts (Version 1.2).** Findet Stille, Musik, Hintergrundgeräusche und Füllgeräusche wie „um“ und „uh“; Sie behalten oder verwerfen jeden Abschnitt, und Bild, Ton und Untertitel werden gemeinsam geschnitten.
+- **Clean up voice (Version 1.3).** Dämpft Lüfter-, Klimaanlagen-, Verkehrs- und Raumgeräusche auf Ihrem Computer, mit einer 10-Sekunden-Vorschau vorher und nachher und einem Export nur des Tons als .m4a.
+- **Oberflächensprachen.** Englisch und Türkisch, seit Version 1.4.0 laut Änderungsprotokoll auch vereinfachtes Chinesisch.
+- **Die App führt Whisper über faster-whisper aus, mit vier Stufen.** Die Dokumentation nennt Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1,62 GB) und Best (large-v3, 3,09 GB); die Download-Seite nennt eine Spanne von 75 MB bis 2,9 GB. Laut Entwickler beschreiben beide dies
+- Eine NVIDIA-GPU wird unter Windows automatisch genutzt, und ihre CUDA-Laufzeit wird beim ersten Einsatz heruntergeladen. Die Download-Seite nennt Metal-GPU-Beschleunigung auf Macs mit Apple Silicon und die CPU auf Intel-Macs, und laut Änderungsprotokoll zu Version 1.1.0 wurde die Transkription auf A
+- **Die Datenschutzerklärung sagt, die Desktop-Anwendung verarbeite Ihre Medien lokal, und Ihre Audio- und Videodateien würden nicht an den Hersteller hochgeladen.** Die Erklärung ist auf Dezember 2026 datiert. Wenn Sie einen Cloud-Anbieter mit Ihrem eigenen Schlüssel aktivieren, gehen Audio oder Text
+- Das Netzwerk wird dennoch an anderer Stelle genutzt. Die Dokumentation nennt fünf Arten ausgehender Aufrufe: eine Update-Prüfung alle paar Stunden, eine Lizenzprüfung etwa einmal täglich in Pro, eine Abfrage des aktuellen Pro-Preises beim Öffnen des Kaufbildschirms, anonyme Nutzungsstatistik und ein
+- Es ist ein proprietäres Freemium-Produkt. Kostenlos deckt Videos bis 10 Minuten und 3 Aufträge im Monat ab, mit einem Credit-Hinweis oder einer Eckenmarkierung auf den Exporten; laut Dokumentation läuft der erste Auftrag über 10 Minuten hinaus in beliebiger Länge. Pro kostet $29 einmalig oder $5.99 
+- Kein Rat: Dieser Abschnitt fasst zusammen, was die Seiten des Herstellers zu Datenschutz, Lizenz und Preis sagen (gelesen am 22. Dezember 2026). Er ist keine Sicherheits-, Datenschutz-, Rechts- oder Kaufberatung, und PromptQuorum hat die Angaben nicht geprüft. Lesen Sie die aktuelle Datenschutzerklä
+- Furkan Bağcı, Entwickler von Sablate bei FuumiSoft, hat diese Rezension gelesen und geschrieben, er habe sie mit den Sablate-Seiten abgeglichen und nichts technisch Falsches gefunden. Er ergänzte, wer hinter der App steht (jetzt oben genannt), und erklärte, dass die Modellgrößen auf der Dokumentatio
+- Es wurde kein öffentliches Quellcode-Repository gefunden, die Aussage lässt sich also nicht prüfen; Update-, Lizenz- und Statistik-Aufrufe nutzen weiterhin das Netzwerk.
+- Argos-Sprachpakete gibt es pro Paar, und die Zahl der Paare wird nicht genannt; Genauigkeitswerte werden nicht veröffentlicht, und die Nutzungsbedingungen nennen automatische Ergebnisse grundsätzlich fehlerbehaftet.
+- Elf Releases zwischen dem 1. September und dem 7. Dezember 2026.
+- Ein junges Produkt, zu dem keine unabhängigen Praxisberichte gefunden wurden; das Änderungsprotokoll zeigt häufige Korrekturen.
+- Whisper, Übersetzung und gestaltetes Einbrennen in einer App; proprietär
+- 29 € einmalig (App Store DE, 22.12.2026), proprietär
+- **Alle, die Sprecherzuordnung, Live-Untertitel oder von Menschen geprüfte Transkripte brauchen.** Der Hersteller führt Sprecherzuordnung als nicht unterstützt auf und beschreibt einen dateibasierten Ablauf; Live-Untertitel werden auf den gelesenen Seiten nicht erwähnt, und die Nutzungsbedingungen ne
+- **Alle, die prüfbare Software brauchen.** Es wurde kein öffentliches Quellcode-Repository gefunden, daher lassen sich die Datenschutzaussagen nicht einsehen.
+- Der Hersteller sagt ja, sobald das Sprachmodell und alle Argos-Sprachpakete heruntergeladen sind. Eine Pro-Lizenz braucht einmal eine Verbindung zur Aktivierung; danach prüft die App die Lizenz etwa einmal täglich, wenn sie online ist, und arbeitet laut Dokumentation auch ohne Verbindung weiter. Upd
+- Laut Datenschutzerklärung werden Ihre Audio- und Videodateien nicht an den Hersteller hochgeladen, außer wenn Sie einen Cloud-Dienst mit Ihrem eigenen Schlüssel aktivieren; dann gehen Audio oder Text an diesen Anbieter. Ein öffentliches Quellcode-Repository wurde nicht gefunden, und PromptQuorum hat
+- Ja: Der kostenlose Tarif braucht kein Konto und keine Kreditkarte, begrenzt aber die Videolänge auf 10 Minuten und die Aufträge auf 3 im Monat; laut Dokumentation läuft der erste Auftrag über 10 Minuten hinaus in beliebiger Länge. Eine eigene Testphase wird nicht erwähnt.
+- Laut About-Seite der Website wird Sablate von FuumiSoft hergestellt, das auch FileArbor, Vidray und Purge Uninstaller entwickelt. Die von PromptQuorum gelesenen Seiten nennen kein Land; der Entwickler Furkan Bağcı beschreibt FuumiSoft als kleines unabhängiges Studio in der Türkei, was PromptQuorum n
+- Sind die Untertitel genau genug, um sie ungeprüft zu veröffentlichen?
+- Der Hersteller veröffentlicht keine Genauigkeitswerte, und seine Nutzungsbedingungen nennen automatische Transkription und maschinelle Übersetzung grundsätzlich fehlerbehaftet; prüfen Sie Text und Timing daher vor der Veröffentlichung. Berichte über andere Whisper-basierte Apps beschreiben ähnliche 
+- Wie unterscheidet sich Sablate von Cloud-Untertitel-Diensten?
+- Browserbasierte Dienste wie [Kapwing](https://www.kapwing.com/de/subtitles/add-subtitles) nehmen eine hochgeladene Datei entgegen, begrenzen die kostenlose Nutzung und setzen laut ihrer Seite ein Wasserzeichen auf kostenlose Exporte, erkennen aber mehrere Sprecher automatisch. Sablate hält die Arbei
+- Sablate passt, wenn Sie Videos auf einem Windows-PC oder Mac in übersetzte, gestaltete, eingebrannte Untertitel verwandeln möchten, wobei die Arbeit laut Hersteller auf Ihrem eigenen Computer bleibt, und wenn Sie proprietäre Software akzeptieren. Es gibt einen nutzbaren kostenlosen Tarif, einen einm
+- Die Einschränkungen betreffen Umfang und Überprüfbarkeit: keine Version für Linux oder Mobilgeräte, keine Sprecherzuordnung, kein öffentliches Quellcode-Repository, ein Hersteller (FuumiSoft), dessen Land nur der Entwickler nennt, Datenschutzaussagen, die PromptQuorum nicht prüfen konnte, und ein Pr
+- [Website von Sablate](https://sablate.com/de) — Funktionen und Preise.
+- [Download-Seite](https://sablate.com/de/download) — Plattformen und Systemanforderungen.
+- [Dokumentation](https://sablate.com/de/docs) — Modelle, Formate, Netzwerkaufrufe und FAQ.
+- [Änderungsprotokoll](https://sablate.com/de/changelog) — Versionsverlauf; Version 1.4.3 vom 7. Dezember 2026.
+- [Datenschutzerklärung](https://sablate.com/de/legal/privacy) — Umgang mit Daten, datiert auf Dezember 2026.
+- [Nutzungsbedingungen](https://sablate.com/de/legal/terms) — Lizenz, Rückgabe und Gerätebedingungen.
+- [Über-uns-Seite](https://sablate.com/about) — Herstellername.
+- [Preisseite](https://sablate.com/pricing) — Tarife und Preise, geprüft am 22. Dezember 2026.
+- [Kapwing: automatischer Untertitelgenerator](https://www.kapwing.com/de/subtitles/add-subtitles) — ein browserbasierter Wettbewerber, für den Cloud-Vergleich genutzt.
+- [Macwelt: Audio zu Text mit Whisper-Apps](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — deutscher Magazin-Ratgeber von 2023 zu einer anderen Whisper-App.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — japanischer Magazin-Test von 2024 zu einer anderen Whisper-App.
+- **Sablate est une application de sous-titrage propriétaire pour Windows et Mac qui, selon son éditeur, transcrit, traduit et incruste les sous-titres sur votre ordinateur sans envoyer votre vidéo.** Elle utilise tout de même le réseau (mises à jour, licence, statistiques). Gratuite jusqu'à 10 minute
+- Selon son éditeur, oui : la transcription s'exécute avec Whisper (faster-whisper, et whisper.cpp sur les Mac Apple Silicon), la traduction hors ligne avec Argos et le rendu des sous-titres avec ffmpeg, le tout sur votre PC Windows ou votre Mac, et l'audio et la vidéo ne sont pas envoyés à l’éditeur.
+- Déposez un fichier vidéo ou audio, obtenez une transcription minutée, ajoutez des couches de traduction, modifiez-la sur une timeline, puis exportez en .srt, .vtt, .txt, .ass, en audio .m4a ou en .mp4 avec sous-titres incrustés.
+- Quatre niveaux de qualité Whisper, de Fast (78 Mo) à Best (3,09 Go) ; un GPU NVIDIA ou la puce graphique d'un Mac Apple Silicon est utilisé automatiquement, sinon le processeur.
+- Outils d'édition ajoutés dans les versions 1.2 et 1.3 : Cuts supprime les silences et les bruits de remplissage, et Clean up voice atténue le bruit de ventilateur et de pièce.
+- Licence et éditeur : propriétaire, sans dépôt de code source public trouvé ; édité par FuumiSoft, selon la page À propos du site. Les pages n'indiquent aucun pays ; selon le développeur, c'est un petit studio en Turquie (non vérifié de façon indépendante).
+- Prix : gratuit pour les vidéos jusqu'à 10 minutes, Pro à $29 une fois ou $5.99 par mois, avec un remboursement sous 30 jours sur la licence unique ; vérifié le 22 décembre 2026, prix en dollars américains.
+- Maintenance : la version 1.4.3 est sortie le 7 décembre 2026, la 11e depuis le lancement du 1er septembre 2026 ; le projet est donc mis à jour activement, mais il est jeune.
+- [Télécharger pour Windows](https://sablate.com/fr/download) — .exe, Windows 10 64 bits ou ultérieur, environ 235 Mo et environ 0,9 Go de disque selon la page de téléchargement ; une fiche Microsoft Store est aussi proposée
+- [Télécharger pour Mac](https://sablate.com/fr/download) — .dmg, macOS 12 ou ultérieur, versions distinctes pour Apple Silicon et Intel
+- [Voir les formules](https://sablate.com/fr/pricing) — sans compte et sans carte bancaire
+- [Journal des modifications](https://sablate.com/fr/changelog)
+- [sablate.com](https://sablate.com/fr)
+- [Politique de confidentialité de Sablate](https://sablate.com/fr/legal/privacy)
+- Aucun dépôt de code source public trouvé
+- 1.4.3, publiée le 7 décembre 2026 (journal des modifications)
+- Propriétaire ; aucun dépôt de code source public trouvé
+- Sur votre ordinateur avec faster-whisper (whisper.cpp sur les Mac Apple Silicon), Argos et ffmpeg ; Internet pour les téléchargements, les mises à jour, les vérifications de licence et les statistiques
+- Oui, plus lent sans GPU NVIDIA ni Mac Apple Silicon
+- Selon la page À propos du site, Sablate est édité par FuumiSoft, qui propose aussi FileArbor, Vidray et Purge Uninstaller ; les pages lues par PromptQuorum n'indiquent aucun pays. Le développeur, Furkan Bağcı, décrit FuumiSoft comme un petit studio de logiciels indépendant en Turquie, ce que PromptQ
+- Téléchargez le .exe pour Windows ou le .dmg pour Mac depuis la [page de téléchargement](https://sablate.com/fr/download) ; l'offre gratuite ne demande aucun compte.
+- **Transcription locale.** Whisper en quatre niveaux (faster-whisper, et whisper.cpp sur les Mac Apple Silicon selon la page des tarifs), avec accélération automatique par GPU NVIDIA sous Windows, accélération Metal sur les Mac Apple Silicon et repli sur le processeur.
+- **Cuts (version 1.2).** Repère les silences, la musique, les bruits de fond et les bruits de remplissage comme « um » et « uh » ; vous gardez ou écartez chaque partie, et l'image, le son et les sous-titres sont coupés ensemble.
+- **Clean up voice (version 1.3).** Atténue le bruit de ventilateur, de climatisation, de circulation et de pièce sur votre ordinateur, avec un aperçu avant/après de 10 secondes et un export audio seul en .m4a.
+- **Langues de l'interface.** Anglais et turc, plus le chinois simplifié depuis la version 1.4.0, selon le journal des modifications.
+- **L'application exécute Whisper via faster-whisper, avec quatre niveaux.** La documentation cite Fast (tiny, 78 Mo), Balanced (small, 486 Mo), Accurate (large-v3-turbo, 1,62 Go) et Best (large-v3, 3,09 Go) ; la page de téléchargement donne une plage de 75 Mo à 2,9 Go. Selon le développeur, les deux 
+- Un GPU NVIDIA est utilisé automatiquement sous Windows et son runtime CUDA se télécharge à la première utilisation. La page de téléchargement indique l'accélération GPU Metal sur les Mac Apple Silicon et le processeur sur les Mac Intel ; selon le journal des modifications de la version 1.1.0, la tra
+- **La politique de confidentialité indique que l'application de bureau traite vos médias localement et que vos fichiers audio et vidéo ne sont pas envoyés à l'éditeur.** La politique est datée de décembre 2026. Si vous activez un fournisseur cloud avec votre propre clé, l'audio ou le texte part direc
+- Le réseau reste pourtant utilisé ailleurs. La documentation mentionne cinq types d'appels sortants : une vérification de mise à jour toutes les quelques heures, une vérification de licence environ une fois par jour sur Pro, une consultation du prix actuel de Pro à l'ouverture de l'écran d'achat, des
+- C'est un produit freemium et propriétaire. L'offre gratuite couvre les vidéos jusqu'à 10 minutes et 3 tâches par mois, avec une mention de crédit ou une marque dans un coin des exports ; selon la documentation, la première tâche dépassant 10 minutes s'exécute quelle que soit sa durée. Pro coûte $29 
+- Pas un conseil : cette section résume ce que disent les pages de l'éditeur sur la confidentialité, la licence et le prix (lues le 22 décembre 2026). Elle ne constitue ni un conseil de sécurité, de conformité en matière de données, juridique ou d'achat, et PromptQuorum n'a pas vérifié ces affirmation
+- Furkan Bağcı, développeur de Sablate chez FuumiSoft, a lu ce test et écrit l'avoir comparé aux pages de Sablate sans y trouver d'erreur technique. Il a précisé qui édite l'application (désormais indiqué plus haut) et expliqué que les tailles de modèles de la page de documentation et de la page de té
+- Aucun dépôt de code source public n'a été trouvé, l'affirmation ne peut donc pas être vérifiée ; les appels de mise à jour, de licence et de statistiques utilisent tout de même le réseau.
+- Les packs de langue Argos sont par paire et aucun nombre de paires n'est indiqué ; aucun chiffre de précision n'est publié, et les conditions qualifient les résultats automatiques d'intrinsèquement imparfaits.
+- Onze versions entre le 1er septembre et le 7 décembre 2026.
+- Un produit jeune, sans test pratique indépendant trouvé ; le journal des modifications montre des correctifs fréquents.
+- Whisper, traduction et incrustation stylisée dans une seule application ; propriétaire
+- 29 € une fois (App Store FR, 22/12/2026), propriétaire
+- **Quiconque a besoin d'étiquettes de locuteurs, de sous-titres en direct ou de transcriptions vérifiées par un humain.** L’éditeur indique que les étiquettes de locuteurs ne sont pas prises en charge et décrit un flux de travail par fichiers ; les pages lues ne mentionnent pas le sous-titrage en dir
+- **Quiconque a besoin d'un logiciel auditable.** Aucun dépôt de code source public n'a été trouvé, les affirmations de confidentialité ne peuvent donc pas être inspectées.
+- L'éditeur dit que oui, une fois le modèle vocal et les éventuels packs de langue Argos téléchargés. Une licence Pro exige une connexion une seule fois pour l'activation ; ensuite l'application vérifie la licence environ une fois par jour lorsqu'elle est en ligne et, selon la documentation, continue 
+- La politique de confidentialité indique que vos fichiers audio et vidéo ne sont pas envoyés à l'éditeur, sauf si vous activez un moteur cloud avec votre propre clé ; l'audio ou le texte part alors vers ce fournisseur. Aucun dépôt de code source public n'a été trouvé et PromptQuorum n'a pas inspecté 
+- Oui : l'offre gratuite n'exige ni compte ni carte bancaire, mais elle limite la durée des vidéos à 10 minutes et les tâches à 3 par mois ; selon la documentation, la première tâche dépassant 10 minutes s'exécute quelle que soit sa durée. Aucun essai distinct n'est mentionné.
+- Selon la page À propos du site, Sablate est édité par FuumiSoft, qui produit aussi FileArbor, Vidray et Purge Uninstaller. Les pages lues par PromptQuorum n'indiquent aucun pays ; le développeur, Furkan Bağcı, décrit FuumiSoft comme un petit studio indépendant en Turquie, ce que PromptQuorum n'a pas
+- Les sous-titres sont-ils assez précis pour être publiés sans relecture ?
+- L'éditeur ne publie aucun chiffre de précision, et ses conditions d'utilisation qualifient la transcription automatique et la traduction automatique d'intrinsèquement imparfaites : relisez le texte et le minutage avant de publier. Des articles sur d'autres applications fondées sur Whisper décrivent 
+- En quoi Sablate diffère-t-il des outils de sous-titrage en ligne ?
+- Les outils dans le navigateur comme [Kapwing](https://www.kapwing.com/fr/subtitles/add-subtitles) reçoivent un fichier envoyé en ligne, limitent l'usage gratuit et, selon leur page, ajoutent un filigrane aux exports gratuits, mais détectent automatiquement plusieurs locuteurs. Sablate garde le trava
+- Sablate convient si vous voulez transformer une vidéo sur un PC Windows ou un Mac en sous-titres traduits, stylisés et incrustés où, selon l'éditeur, le travail reste sur votre propre ordinateur, et si vous acceptez un logiciel propriétaire. Il propose une offre gratuite utilisable, un prix Pro uniq
+- Les réserves tiennent à la portée et à la vérifiabilité : pas de version Linux ni mobile, pas d'étiquettes de locuteurs, aucun dépôt de code source public, un éditeur (FuumiSoft) dont seul le développeur nomme le pays, des affirmations de confidentialité que PromptQuorum n'a pas pu vérifier et un pr
+- [Site de Sablate](https://sablate.com/fr) — fonctions et tarifs.
+- [Page de téléchargement](https://sablate.com/fr/download) — plateformes et configuration requise.
+- [Documentation](https://sablate.com/fr/docs) — modèles, formats, appels réseau et FAQ.
+- [Journal des modifications](https://sablate.com/fr/changelog) — historique des versions ; version 1.4.3 datée du 7 décembre 2026.
+- [Politique de confidentialité](https://sablate.com/fr/legal/privacy) — traitement des données, datée de décembre 2026.
+- [Conditions d'utilisation](https://sablate.com/fr/legal/terms) — licence, remboursement et conditions relatives aux appareils.
+- [Page À propos](https://sablate.com/about) — nom de l'éditeur.
+- [Page des tarifs](https://sablate.com/pricing) — formules et prix, vérifiés le 22 décembre 2026.
+- [Kapwing : générateur de sous-titres automatique](https://www.kapwing.com/fr/subtitles/add-subtitles) — un concurrent dans le navigateur, utilisé pour la comparaison avec le cloud.
+- [Macwelt : audio vers texte avec des applications Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guide d'un magazine allemand de 2023 sur une autre application Whisper.
+- [PC Watch : Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — test d'un magazine japonais de 2024 sur une autre application Whisper.
+- Sablate es una app de subtítulos freemium y propietaria para Windows y Mac: arrastras un vídeo, transcribe, según su fabricante, el habla con el modelo Whisper de OpenAI en tu propio ordenador, añade capas de traducción, te deja editar los tiempos e incrusta en el vídeo subtítulos con estilo. Esta r
+- **Sablate es una app de subtítulos propietaria para Windows y Mac que, según su fabricante, transcribe, traduce e incrusta subtítulos en tu ordenador sin subir tu vídeo.** Aun así usa la red para actualizaciones, licencias y estadísticas. Gratis hasta 10 minutos; Pro cuesta $29 una vez. No probada.
+- Según su fabricante, sí: la transcripción se ejecuta con Whisper (faster-whisper, y whisper.cpp en los Mac con Apple Silicon), la traducción sin conexión con Argos y la generación de subtítulos con ffmpeg, todo en tu PC con Windows o tu Mac, y el audio y el vídeo no se envían al fabricante. Los moto
+- Arrastra un archivo de vídeo o audio, obtén una transcripción con tiempos, añade capas de traducción, edítala en una línea de tiempo y exporta .srt, .vtt, .txt, .ass, audio .m4a o un .mp4 con los subtítulos incrustados.
+- Cuatro niveles de calidad de Whisper, de Fast (78 MB) a Best (3.09 GB); una GPU NVIDIA o el chip gráfico de un Mac con Apple Silicon se usa automáticamente, y si no, la CPU.
+- Herramientas de edición añadidas en las versiones 1.2 y 1.3: Cuts quita silencios y muletillas, y Clean up voice atenúa el ruido de ventilador y de sala.
+- Licencia y fabricante: propietaria, sin repositorio público de código fuente encontrado; la publica FuumiSoft, según la página Acerca de la web. Las páginas no indican ningún país; según el desarrollador, es un pequeño estudio en Turquía (no verificado de forma independiente).
+- Precio: gratis para vídeos de hasta 10 minutos, Pro por $29 una sola vez o $5.99 al mes, con devolución de 30 días en la licencia de pago único; comprobado el 22 de diciembre de 2026, precios en dólares estadounidenses.
+- Mantenimiento: la versión 1.4.3 salió el 7 de diciembre de 2026, la undécima desde el lanzamiento del 1 de septiembre de 2026; el proyecto se actualiza de forma activa, pero es joven.
+- [Descargar para Windows](https://sablate.com/es/download) — .exe, Windows 10 de 64 bits o posterior, unos 235 MB y unos 0.9 GB de disco según la página de descarga; también hay una ficha en Microsoft Store
+- [Descargar para Mac](https://sablate.com/es/download) — .dmg, macOS 12 o posterior, compilaciones separadas para Apple Silicon e Intel
+- [Ver los planes](https://sablate.com/es/pricing) — sin cuenta y sin tarjeta de crédito
+- [Registro de cambios](https://sablate.com/es/changelog)
+- [sablate.com](https://sablate.com/es)
+- [Política de privacidad de Sablate](https://sablate.com/es/legal/privacy)
+- No se encontró ningún repositorio público de código fuente
+- 1.4.3, publicada el 7 de diciembre de 2026 (registro de cambios)
+- Propietaria; no se encontró ningún repositorio público de código fuente
+- En tu ordenador con faster-whisper (whisper.cpp en Mac con Apple Silicon), Argos y ffmpeg; internet para descargas, actualizaciones, comprobaciones de licencia y estadísticas
+- Sí, más lento sin una GPU NVIDIA ni un Mac con Apple Silicon
+- Según la página Acerca de la web, Sablate lo publica FuumiSoft, que también ofrece FileArbor, Vidray y Purge Uninstaller; las páginas que leyó PromptQuorum no indican ningún país. El desarrollador, Furkan Bağcı, describe FuumiSoft como un pequeño estudio de software independiente en Turquía, algo qu
+- Descarga el .exe para Windows o el .dmg para Mac desde la [página de descarga](https://sablate.com/es/download); el plan gratuito no necesita cuenta.
+- **Transcripción local.** Whisper en cuatro niveles (faster-whisper, y whisper.cpp en los Mac con Apple Silicon según la página de precios), con aceleración automática por GPU NVIDIA en Windows, aceleración Metal en los Mac con Apple Silicon y uso de la CPU como alternativa.
+- **Cuts (versión 1.2).** Detecta silencios, música, ruido de fondo y muletillas como «um» y «uh»; tú conservas o descartas cada tramo, y la imagen, el sonido y los subtítulos se cortan juntos.
+- **Clean up voice (versión 1.3).** Atenúa el ruido de ventilador, aire acondicionado, tráfico y sala en tu ordenador, con una vista previa antes/después de 10 segundos y una exportación solo de audio en .m4a.
+- **Idiomas de la interfaz.** Inglés y turco, y chino simplificado desde la versión 1.4.0, según el registro de cambios.
+- **La app ejecuta Whisper mediante faster-whisper, con cuatro niveles.** La documentación cita Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) y Best (large-v3, 3.09 GB); la página de descarga da un intervalo de 75 MB a 2.9 GB. Según el desarrollador, ambas describen 
+- Una GPU NVIDIA se usa automáticamente en Windows y su entorno de ejecución CUDA se descarga la primera vez. La página de descarga indica aceleración por GPU con Metal en los Mac con Apple Silicon y CPU en los Mac con Intel; según el registro de cambios de la versión 1.1.0, la transcripción en Mac co
+- **La política de privacidad dice que la aplicación de escritorio procesa tus archivos multimedia en local y que los archivos de audio y vídeo no se envían al fabricante.** La política tiene fecha de diciembre de 2026. Si activas un proveedor en la nube con tu propia clave, el audio o el texto va dir
+- Internet se sigue usando en otros puntos. La documentación enumera cinco tipos de llamadas salientes: una comprobación de actualizaciones cada pocas horas, una comprobación de licencia aproximadamente una vez al día en Pro, una consulta del precio actual de Pro al abrir la pantalla de compra, estadí
+- Es un producto freemium y propietario. El plan gratuito cubre vídeos de hasta 10 minutos y 3 trabajos al mes, con una línea de créditos o una marca en la esquina de las exportaciones; según la documentación, el primer trabajo de más de 10 minutos se ejecuta sea cual sea su duración. Pro cuesta $29 u
+- No es un consejo: esta sección resume lo que dicen las páginas del fabricante sobre privacidad, licencia y precio (leídas el 22 de diciembre de 2026). No constituye asesoramiento de seguridad, de protección de datos, jurídico ni de compra, y PromptQuorum no ha verificado estas afirmaciones. Consulta
+- Furkan Bağcı, desarrollador de Sablate en FuumiSoft, leyó esta reseña y escribió que la contrastó con las páginas de Sablate y no encontró nada técnicamente incorrecto. Añadió quién crea la app (ahora indicado arriba) y explicó que los tamaños de modelo de la página de documentación y de la de desca
+- No se encontró ningún repositorio público de código fuente, así que la afirmación no se puede comprobar; las llamadas de actualización, licencia y estadísticas siguen usando la red.
+- Los paquetes de idioma de Argos son por par y no se indica cuántos pares hay; no se publican cifras de precisión, y las condiciones describen los resultados automáticos como inherentemente imperfectos.
+- Once versiones entre el 1 de septiembre y el 7 de diciembre de 2026.
+- Un producto joven, sin pruebas prácticas independientes encontradas; el registro de cambios muestra correcciones frecuentes.
+- Whisper, traducción e incrustación con estilo en una sola app; propietaria
+- €29 único (App Store ES, 22/12/2026), propietaria
+- **Quien necesite etiquetas de hablante o subtítulos en directo.** El fabricante indica que las etiquetas de hablante no son compatibles y describe un flujo basado en archivos; las páginas que leímos no mencionan los subtítulos en directo, y las condiciones describen los resultados automáticos como i
+- **Quien necesite software auditable.** No se encontró ningún repositorio público de código fuente, así que las afirmaciones de privacidad no se pueden inspeccionar.
+- El fabricante dice que sí, una vez descargados el modelo de voz y los paquetes de idioma de Argos que necesites. Una licencia Pro necesita conexión una sola vez para activarse; después la app comprueba la licencia aproximadamente una vez al día cuando hay conexión y, según la documentación, sigue fu
+- La política de privacidad dice que tus archivos de audio y vídeo no se envían al fabricante, salvo cuando activas un motor en la nube con tu propia clave; entonces el audio o el texto va a ese proveedor. No se encontró ningún repositorio público de código fuente y PromptQuorum no inspeccionó el tráf
+- Sí: el plan gratuito no requiere cuenta ni tarjeta de crédito, pero limita la duración del vídeo a 10 minutos y los trabajos a 3 al mes; según la documentación, el primer trabajo de más de 10 minutos se ejecuta sea cual sea su duración. No se menciona ninguna prueba aparte.
+- Según la página Acerca de la web, Sablate lo publica FuumiSoft, que también hace FileArbor, Vidray y Purge Uninstaller. Las páginas que leyó PromptQuorum no indican ningún país; el desarrollador, Furkan Bağcı, describe FuumiSoft como un pequeño estudio independiente en Turquía, algo que PromptQuorum
+- ¿Son los subtítulos lo bastante precisos para publicarlos sin revisar?
+- El fabricante no publica cifras de precisión, y sus condiciones de uso describen la transcripción automática y la traducción automática como inherentemente imperfectas: revisa el texto y los tiempos antes de publicar. Artículos sobre otras apps basadas en Whisper describen límites parecidos: una rev
+- ¿En qué se diferencia Sablate de las herramientas de subtítulos en línea?
+- Las herramientas en el navegador como [Kapwing](https://www.kapwing.com/es/subtitles/add-subtitles) reciben un archivo subido en línea, limitan el uso gratuito y, según su página, añaden marca de agua a las exportaciones gratuitas, pero detectan automáticamente a varios hablantes. Sablate mantiene e
+- Sablate encaja si quieres convertir vídeo en un PC con Windows o un Mac en subtítulos traducidos, con estilo e incrustados donde, según el fabricante, el trabajo se queda en tu propio ordenador, y aceptas software propietario. Tiene un plan gratuito utilizable, un precio Pro de pago único y una vers
+- Las advertencias son el alcance y la verificabilidad: sin versión para Linux ni móvil, sin etiquetas de hablante, ningún repositorio público de código fuente, un fabricante (FuumiSoft) cuyo país solo indica el desarrollador, afirmaciones de privacidad que PromptQuorum no pudo comprobar y un producto
+- [Web de Sablate](https://sablate.com/es) — funciones y precios.
+- [Página de descarga](https://sablate.com/es/download) — plataformas y requisitos del sistema.
+- [Documentación](https://sablate.com/es/docs) — modelos, formatos, llamadas de red y preguntas frecuentes.
+- [Registro de cambios](https://sablate.com/es/changelog) — historial de versiones; versión 1.4.3 con fecha del 7 de diciembre de 2026.
+- [Política de privacidad](https://sablate.com/es/legal/privacy) — tratamiento de datos, con fecha de diciembre de 2026.
+- [Condiciones de uso](https://sablate.com/es/legal/terms) — licencia, devolución y condiciones por dispositivo.
+- [Página Acerca de](https://sablate.com/about) — nombre del fabricante.
+- [Página de precios](https://sablate.com/pricing) — planes y precios, comprobados el 22 de diciembre de 2026.
+- [Kapwing: generador de subtítulos automático](https://www.kapwing.com/es/subtitles/add-subtitles) — un competidor en el navegador, usado para la comparación con la nube.
+- [Macwelt: de audio a texto con apps Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guía de una revista alemana de 2023 sobre otra app Whisper.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — prueba de una revista japonesa de 2024 sobre otra app Whisper.
+- Sablateは、Windows・Mac向けのフリーミアムのプロプライエタリ字幕アプリです。動画を取り込むと、開発元によれば、お使いのコンピューター上でOpenAIのWhisperモデルが音声を文字起こしし、翻訳レイヤーを追加し、タイミングを編集して、スタイル付きの字幕を動画に焼き込めます。このレビューでは、開発元の公式サイト、変更履歴、プライバシーポリシーが示している点、ページ同士で食い違っている点、ディレクトリ内の他の字幕・文字起こしツールとの比較をまとめます。
+- **Sablateは、Windows・Mac向けのプロプライエタリの字幕アプリで、開発元によると、文字起こし、翻訳、字幕のレンダリングをお使いのコンピューター上で行い、動画をアップロードしません。** ただし、アップデート、ライセンス確認、開発元が匿名と説明している利用統計にはネットワークを使います。 無料版は10分までの動画に対応し、Proは$29の買い切り、または月$5.99です。このレビューは、開発元の公開ウェブサイト、変更履歴、ドキュメント、プライバシーポリシーに基づいており、実機での検証は行っていません。
+- 開発元によると、はい。文字起こしはWhisper（faster-whisper、Apple SiliconのMacではwhisper.cpp）、オフライン翻訳はArgos、字幕のレンダリングはffmpegで、すべてWindows PCまたはMac上で実行され、音声と動画は開発元に送信されません。OpenAI、ElevenLabs、DeepL、Claudeなどのクラウドエンジンは任意で、Pro限定、ご自身のAPIキーが必要です。ただし、アプリはアップデート確認、1日1回のProライセンス確認、Pro価格の取得、開発元が匿名と説明している利用統計の送信を行います。公開されているソースコードのリポジ
+- 動画または音声ファイルを取り込むと、タイミング付きの文字起こしが得られます。翻訳レイヤーを追加し、タイムラインで編集して、.srt、.vtt、.txt、.ass、音声のみの.m4a、または字幕焼き込み済みの.mp4として書き出せます。
+- Whisperの品質ティアはFast（78MB）からBest（3.09GB）まで4段階で、NVIDIA GPUまたはApple SiliconのMacのGPUが自動的に使われ、なければCPUで動作します。
+- バージョン1.2と1.3で編集ツールが加わりました。Cutsは無音とフィラー（えー、あのー等）を除去し、Clean up voiceはファンや室内のノイズを抑えます。
+- ライセンスと開発元：プロプライエタリで、公開ソースリポジトリは見つかりませんでした。公式サイトのAboutページによると、開発はFuumiSoftです。ページには国の記載がなく、開発者によるとトルコの小規模なスタジオです（独自には確認していません）。
+- 価格：10分までの動画は無料、Proは$29の買い切りまたは月$5.99で、買い切りライセンスには30日間の返金対応があります。2026年12月22日に確認、価格は米ドル表示です。
+- メンテナンス：バージョン1.4.3が2026年12月7日にリリースされ、2026年9月1日の公開から数えて11回目です。継続的に更新されていますが、新しい製品です。
+- [Windows版をダウンロード](https://sablate.com/ja/download) — .exe、Windows 10 64ビット以降、ダウンロードページによると約235MB、ディスク使用量は約0.9GB。Microsoft Storeの掲載もあります
+- [Mac版をダウンロード](https://sablate.com/ja/download) — .dmg、macOS 12以降、Apple Silicon版とIntel版は別ビルド
+- [プランを見る](https://sablate.com/ja/pricing) — アカウントとクレジットカードは不要
+- [変更履歴](https://sablate.com/ja/changelog)
+- [sablate.com](https://sablate.com/ja)
+- [Sablateのプライバシーポリシー](https://sablate.com/ja/legal/privacy)
+- 1.4.3、2026年12月7日リリース（変更履歴）
+- プロプライエタリ。公開ソースリポジトリは見つかりませんでした
+- お使いのPC上でfaster-whisper（Apple SiliconのMacではwhisper.cpp）、Argos、ffmpeg。ダウンロード、アップデート、ライセンス確認、利用統計にはインターネット
+- はい。NVIDIA GPUやApple SiliconのMacがないと遅くなる
+- 公式サイトのAboutページによると、SablateはFuumiSoftが開発しており、同社はFileArbor、Vidray、Purge Uninstallerも手がけています。PromptQuorumが確認したページには国の記載がありません。開発者のFurkan Bağcı氏は、FuumiSoftをトルコの小規模な独立系スタジオと説明しており、PromptQuorumは独自には確認していません。ドキュメントによると、YouTubeからのダウンロード、吹き替え、音声生成、自動クリップ、話者ラベルには対応しません。一方、Cuts機能はご自身の動画から無音とフィラーを除去します。
+- [ダウンロードページ](https://sablate.com/ja/download)からWindows用の.exeまたはMac用の.dmgを入手します。無料プランにアカウントは不要です。
+- **ローカルでの文字起こし。** Whisperを4ティアで提供します（料金ページによると、faster-whisperに加え、Apple SiliconのMacではwhisper.cpp）。WindowsではNVIDIA GPU、Apple SiliconのMacではMetalのGPU加速を自動で利用し、CPUにもフォールバックします。
+- **Cuts（バージョン1.2）。** 無音、音楽、背景ノイズ、「um」「uh」のようなフィラーを検出し、パートごとに残すか外すかを選べます。映像、音声、字幕は一緒にカットされます。
+- **Clean up voice（バージョン1.3）。** ファン、エアコン、交通、室内のノイズをお使いのコンピューター上で抑え、10秒のビフォー・アフタープレビューと.m4aの音声のみの書き出しに対応します。
+- **インターフェース言語。** 英語とトルコ語に加え、変更履歴によるとバージョン1.4.0から簡体字中国語に対応しています。
+- **アプリはfaster-whisper経由でWhisperを実行し、ティアは4種類です。** ドキュメントには、Fast（tiny、78MB）、Balanced（small、486MB）、Accurate（large-v3-turbo、1.62GB）、Best（large-v3、3.09GB）が挙げられており、ダウンロードページでは75MBから2.9GBの範囲とされています。開発者によると、どちらも同じファイルを指しており、ドキュメントは10進単位、ダウンロードページは2進単位で表記しています。無料版にはFastとBalancedが含まれ、ProでAccurateとBestが加わります。ドキ
+- NVIDIA GPUはWindowsで自動的に使われ、CUDAランタイムは初回利用時にダウンロードされます。ダウンロードページには、Apple SiliconのMacではMetalのGPU加速、IntelのMacではCPUとあります。バージョン1.1.0の変更履歴によると、Apple SiliconのMacでの文字起こしは、開発元自身のM4での検証で3〜4倍高速になりました。対応GPUがない場合はCPUで動作します。サイトにRAMやGPUの最低要件の記載はなく、ダウンロードページによるとWindows版アプリのディスク使用量は約0.9GBで、音声認識モデルが75MB〜2.9GB加わります。サイ
+- **プライバシーポリシーには、デスクトップアプリケーションはメディアをローカルで処理し、音声と動画ファイルは開発元に送信されないと記載されています。** ポリシーの日付は2026年12月です。ご自身のキーでクラウドプロバイダーを有効にした場合、音声またはテキストはお使いのマシンからそのプロバイダーへ直接送られ、プロバイダーの規約が適用されます。アプリはその時点でその旨を表示します。
+- それ以外の場面でもネットワークは使われます。ドキュメントには、5種類の外部通信が挙げられています。数時間ごとのアップデート確認、Proでの約1日1回のライセンス確認、購入画面を開いたときのPro現行価格の取得、匿名の利用統計、任意の機能提案フォームです。統計はEUのPostHogに送られ、ポリシーによると、端末に保存されるランダムなID、アプリのバージョン、システムとプロセッサの種類、インストール方法、アプリとシステムの言語、プラン、GPUの有無、モデル・話し言葉・エラーの種類などのジョブイベントが含まれます。ポリシーでは、音声、動画、文字起こし結果、ファイル名、フォルダーのパス、用語集、キー
+- フリーミアムのプロプライエタリ製品です。無料版は10分までの動画、月3ジョブまでで、書き出しにはクレジット表記または角のマークが付きます。ドキュメントによると、10分を超える最初の1ジョブは長さに関係なく実行されます。Proは$29の買い切りまたは月$5.99で、同時に有効にできるのは1台です。サイトによると、Proのアップデートは無料です。価格は2026年12月22日に確認したもので、サイトの各言語ページでは米ドル表示のままで、円建ての価格はありません。VAT（付加価値税）には触れていません。買い切りライセンスには30日間の返金対応がありますが、月額の支払いは返金されません。利用規約は、自動
+- 助言ではありません：このセクションは、プライバシー、ライセンス、価格について開発元のページに書かれている内容（2026年12月22日に確認）をまとめたものです。セキュリティ、データ保護、法律、購入に関する助言ではなく、PromptQuorumはこれらの主張を検証していません。開発元の最新のプライバシーポリシーと利用規約をご確認ください。組織や国のルールが関わる場合は、専門家にご相談ください。
+- SablateをFuumiSoftで開発しているFurkan Bağcı氏は、このレビューを読み、Sablateのページと照らし合わせて技術的な誤りは見つからなかったと書いています。氏はアプリの開発元（上記に反映済み）を補足し、ドキュメントとダウンロードページのモデルサイズは同じファイルを10進単位と2進単位で表したものだと説明しました。以下のメモは開発者本人の言葉であり、PromptQuorumの独立した評価ではありません。PromptQuorumはこのアプリを実行していません。氏が確認したのは2026年11月6日公開の版で、2026年12月22日のこの更新は氏による確認を受けていません。
+- 公開されているソースコードのリポジトリは見つからず、主張は検証できません。アップデート、ライセンス、統計の通信にはネットワークが使われます。
+- Argosの言語パックはペアごとで、ペア数は記載がなく、精度の数値も公開されていません。利用規約は自動結果を本質的に不完全としています。
+- 2026年9月1日から12月7日までに11回のリリースがありました。
+- まだ新しい製品で、第三者による実機検証は見つかりませんでした。変更履歴には頻繁な修正が載っています。
+- Whisper、翻訳、スタイル付き焼き込みを1つのアプリで。プロプライエタリ
+- ¥4,000の買い切り（日本のApp Store、2026年12月22日確認）、プロプライエタリ
+- **話者ラベルやライブ字幕が必要な人。** 開発元は話者ラベルを非対応としており、ファイルベースの作業を前提としています。確認したページにライブ字幕の記載はなく、利用規約は自動結果を本質的に不完全としています。
+- **監査可能なソフトウェアが必要な人。** 公開されているソースコードのリポジトリは見つからず、プライバシーの主張は検証できません。
+- 開発元によると、音声認識モデルとArgosの言語パックをダウンロードしたあとは使えます。Proライセンスは有効化のときだけ1回接続が必要で、その後はオンラインのときに約1日1回ライセンスを確認し、ドキュメントによると、接続がなくてもアプリは動作し続けます。アップデートと利用統計にも接続が必要です。PromptQuorumはオフラインでの動作を検証していません。
+- プライバシーポリシーには、ご自身のキーでクラウドエンジンを有効にした場合を除き、音声と動画ファイルは開発元に送信されないと記載されています。その場合は音声またはテキストがそのプロバイダーに送られます。公開されているソースコードのリポジトリは見つからず、PromptQuorumはネットワーク通信を調べていません。これは開発元の説明であり、セキュリティ上の助言ではありません。
+- はい。無料プランはアカウントもクレジットカードも不要ですが、動画の長さは10分まで、ジョブは月3回までに制限されます。ドキュメントによると、10分を超える最初の1ジョブは長さに関係なく実行されます。別枠の体験版についての記載はありません。
+- 公式サイトのAboutページによると、SablateはFuumiSoftが開発しており、同社はFileArbor、Vidray、Purge Uninstallerも手がけています。PromptQuorumが確認したページには国の記載がなく、開発者のFurkan Bağcı氏はFuumiSoftをトルコの小規模な独立系スタジオと説明しています。PromptQuorumは独自には確認していません。
+- 開発元は精度の数値を公開しておらず、利用規約も自動文字起こしと機械翻訳には本質的に不完全な点があるとしているため、公開前に文字とタイミングを確認してください。日本語では、Whisper Notesのガイドが、1行は約21文字まで、最大2行、1つの字幕は最長7秒という目安を示しています。Sablateのドキュメントでは1行を最大42文字で分割できるとされていますが、サイトは全角文字の数え方を説明していないため、日本語の字幕では行の長さを確認してください。別のWhisperアプリを検証したPC Watch（2024年）は、小さなモデルでは「CO2」を「C4-2」と誤認識したが、Large(V3)で
+- Sablateはクラウド型の字幕ツールと何が違いますか？
+- [Kapwing](https://www.kapwing.com/ja/subtitles/add-subtitles)のようなブラウザー型のツールは、オンラインにアップロードしたファイルを受け取り、無料での利用に制限があり、同社のページによると無料の書き出しにはウォーターマークが付きますが、複数話者を自動で検出します。Sablateは、開発元によると作業をお使いのコンピューター上にとどめ、話者ラベルはありません。録画をどこに送ってよいか、話者ラベルが必要かどうかで選んでください。
+- WindowsまたはMacの動画を、開発元によると作業が自分のコンピューター上にとどまる形で、翻訳済みでスタイル付きの焼き込み字幕にしたく、プロプライエタリのソフトを受け入れられる方にSablateは向いています。使いやすい無料版、買い切りのPro価格、最近のリリース（2026年12月7日のバージョン1.4.3）があります。
+- 注意点は対応範囲と検証可能性です。Linux版とモバイル版がなく、話者ラベルがなく、公開されているソースコードのリポジトリは見つからず、開発元（FuumiSoft）の国を挙げているのは開発者だけで、プライバシーの主張はPromptQuorumでは確認できず、製品も2026年9月1日に公開されたばかりです。購入前に、短いクリップで無料プランをお試しいただき、公開前にすべての字幕を確認してください。
+- [Sablate公式サイト](https://sablate.com/ja) — 機能と価格。
+- [ダウンロードページ](https://sablate.com/ja/download) — 対応プラットフォームとシステム要件。
+- [ドキュメント](https://sablate.com/ja/docs) — モデル、形式、ネットワーク通信、FAQ。
+- [変更履歴](https://sablate.com/ja/changelog) — バージョン履歴。バージョン1.4.3は2026年12月7日付。
+- [プライバシーポリシー](https://sablate.com/ja/legal/privacy) — データの取り扱い。2026年12月付。
+- [利用規約](https://sablate.com/ja/legal/terms) — ライセンス、返金、デバイスに関する規約。
+- [Aboutページ](https://sablate.com/about) — 開発元の名称。
+- [料金ページ](https://sablate.com/pricing) — プランと価格。2026年12月22日に確認。
+- [Kapwing：自動字幕ジェネレーター](https://www.kapwing.com/ja/subtitles/add-subtitles) — クラウド比較に使ったブラウザー型の競合ツール。
+- [Whisper Notes：動画からSRTへ（オフライン）](https://whispernotes.app/ja/video-to-srt-offline) — 日本語字幕の行の長さの目安。
+- [PC Watch：Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024年の日本のメディアによる別のWhisperアプリの検証。
+- [Macwelt：WhisperアプリでAudioからテキストへ](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023年のドイツの雑誌による別のWhisperアプリのガイド。
+- Sablate是一款适用于Windows和Mac的免费增值的专有字幕应用：你拖入视频，据开发者称，它在你自己的电脑上用OpenAI的Whisper模型转写语音，叠加翻译层，让你编辑时间轴，并把带样式的字幕压制进视频。本评测梳理其官网、更新日志和隐私政策记载的内容、这些页面之间互相矛盾之处，以及它与目录中其他字幕和转录工具的对比。
+- **Sablate是一款适用于Windows和Mac的专有字幕应用，据其开发者称，转写、翻译和字幕渲染都在你自己的电脑上完成，不会上传你的视频。** 但更新、许可证检查和开发者称为匿名的使用统计仍会使用网络。 免费版支持最长10分钟的视频，Pro版一次性$29，或每月$5.99。本评测依据开发者公开的官网、更新日志、文档和隐私政策，并非实际上手测试。
+- 据其开发者称，是：转写用Whisper（faster-whisper，Apple芯片的Mac上用whisper.cpp），离线翻译用Argos，字幕渲染用ffmpeg，全部在你的Windows电脑或Mac上运行，音频和视频不会发送给开发者。OpenAI、ElevenLabs、DeepL和Claude等云端引擎是可选项，仅限Pro版，并且需要你自己的API密钥。应用仍会检查更新、每天进行一次Pro许可证检查、查询Pro价格，并发送开发者称为匿名的使用统计。我们没有找到公开的源代码仓库，PromptQuorum也没有检查网络流量，因此这一说法出自开发者自己。
+- 拖入视频或音频文件，得到带时间轴的转写文本，叠加翻译层，在时间轴上编辑，然后导出.srt、.vtt、.txt、.ass、纯音频.m4a或压制好字幕的.mp4。
+- 四档Whisper质量，从Fast（78 MB）到Best（3.09 GB）；有NVIDIA GPU或Apple芯片Mac的GPU时自动使用，否则使用CPU。
+- 1.2和1.3版新增编辑工具：Cuts去除静音和口头禅，Clean up voice降低风扇和房间噪声。
+- 许可与开发者：专有软件，没有找到公开的源代码仓库；据官网“关于”页面，由FuumiSoft开发。页面没有说明所在国家；据开发者称，这是土耳其的一家小型工作室（未经独立核实）。
+- 价格：最长10分钟的视频免费，Pro版一次性$29或每月$5.99，一次性许可证提供30天退款；2026年12月22日核对，价格以美元标示。
+- 维护状态：版本1.4.3于2026年12月7日发布，是自2026年9月1日上线以来的第11个版本；项目仍在积极更新，但还很年轻。
+- [下载Windows版](https://sablate.com/zh/download) — .exe，Windows 10 64位或更高版本，据下载页面约235 MB，磁盘占用约0.9 GB；另有Microsoft Store页面
+- [下载Mac版](https://sablate.com/zh/download) — .dmg，macOS 12或更高版本，Apple Silicon和Intel分别提供安装包
+- [查看方案](https://sablate.com/zh/pricing) — 无需账户，无需信用卡
+- [更新日志](https://sablate.com/zh/changelog)
+- [sablate.com](https://sablate.com/zh)
+- [Sablate隐私政策](https://sablate.com/zh/legal/privacy)
+- 在你的电脑上用faster-whisper（Apple芯片的Mac上用whisper.cpp）、Argos和ffmpeg运行；下载、更新、许可证检查和使用统计需要联网
+- 可以，没有NVIDIA GPU或Apple芯片Mac时较慢
+- 据官网“关于”页面，Sablate由FuumiSoft开发，该公司还开发FileArbor、Vidray和Purge Uninstaller；PromptQuorum阅读的页面没有说明所在国家。开发者Furkan Bağcı称FuumiSoft是土耳其的一家独立小型工作室，PromptQuorum未独立核实。据文档，Sablate不支持从YouTube下载、配音、生成语音、自动剪辑或标注说话人；其Cuts模式只是去除你自己视频里的静音和口头禅。
+- 从[下载页面](https://sablate.com/zh/download)下载Windows版的.exe或Mac版的.dmg；免费方案无需账户。
+- **本地转写。** Whisper分四档（据价格页面，使用faster-whisper，Apple芯片的Mac上使用whisper.cpp），在Windows上自动使用NVIDIA GPU加速，在Apple芯片的Mac上使用Metal加速，并可回退到CPU。
+- **Cuts（1.2版）。** 检测静音、音乐、背景噪声和“um”“uh”之类的口头禅；你可以逐段保留或剔除，画面、声音和字幕会一起剪切。
+- **Clean up voice（1.3版）。** 在你的电脑上降低风扇、空调、交通和房间噪声，提供10秒的前后对比预览，并可导出纯音频.m4a。
+- **界面语言。** 英语和土耳其语，据更新日志，自1.4.0版起新增简体中文。
+- **应用通过faster-whisper运行Whisper，分四档。** 文档列出Fast（tiny，78 MB）、Balanced（small，486 MB）、Accurate（large-v3-turbo，1.62 GB）和Best（large-v3，3.09 GB）；下载页面给出的范围是75 MB到2.9 GB。据开发者称，两者指的是同一批文件：文档按十进制单位计算，下载页面按二进制单位计算。免费版包含Fast和Balanced，Pro版增加Accurate和Best；据文档，大多数用户使用Accurate即可。
+- 有NVIDIA GPU时会在Windows上自动使用，其CUDA运行库在首次使用时下载。下载页面称Apple芯片的Mac使用Metal GPU加速，Intel的Mac使用CPU；据1.1.0版更新日志，在开发者自己用M4做的测试中，Apple芯片Mac上的转写快了3到4倍。没有受支持的GPU时应用在CPU上运行。官网没有给出内存或GPU的最低要求；据下载页面，Windows应用约占用0.9 GB磁盘空间，语音模型另占75 MB到2.9 GB。官网称受支持的GPU可使转写速度比CPU快约5到10倍；PromptQuorum没有测量速度或准确度。
+- **隐私政策称，桌面应用在本地处理你的媒体，音频和视频文件不会发送给开发者。** 该政策的日期为2026年12月。如果你使用自己的密钥启用云端服务商，音频或文字会按其条款直接从你的电脑发送到该服务商，应用会在那一刻予以提示。
+- 网络在其他方面仍会用到。文档列出五类对外请求：每隔几小时一次的更新检查、Pro版大约每天一次的许可证检查、打开购买界面时查询Pro当前价格、匿名使用统计，以及一个可选的功能建议表单。统计数据发送到欧盟的PostHog，据政策称包含保存在电脑上的随机标识符、应用版本、系统和处理器类型、安装方式、应用和系统语言、方案、是否有GPU，以及模型、口语语言和错误类型等任务事件；政策称不会发送音频、视频、转写文本、文件名、文件夹路径、词汇表、密钥和错误文本。政策还提到用于支付的Polar、可选登录的Google、事务邮件的Gmail SMTP和用于资讯邮件的法兰克福Amazon SES。我们阅读的页面没有
+- 这是免费增值的专有产品。免费版支持最长10分钟的视频，每月3个任务，导出内容带有署名行或角标；据文档，第一个超过10分钟的任务不论多长都会运行。Pro版一次性$29或每月$5.99，同一时间只能在一台设备上启用；据官网，Pro版更新免费。价格于2026年12月22日核对，官网各语言页面均以美元标价，没有人民币价格；没有提及增值税。一次性许可证提供30天退款；月付不予退款。使用条款称自动转写和机器翻译本质上并不完美，发布前请检查文字。
+- 非建议：本节概述开发者页面对隐私、许可和价格的说法（2026年12月22日阅读）。它不构成安全、数据保护、法律或购买建议，PromptQuorum也没有验证这些说法。请查阅开发者当前的隐私政策和使用条款；如果你所在的机构或国家有相关规定，请咨询专业人士。
+- FuumiSoft的Sablate开发者Furkan Bağcı阅读了这篇评测，并写道他对照Sablate的页面核对后，没有发现技术上的错误。他补充了应用的开发方（已在上文注明），并说明文档页和下载页上的模型大小指的是同一批文件，只是分别使用十进制和二进制单位。以下备注是开发者本人的话，并非PromptQuorum的独立评估；PromptQuorum没有运行过这款应用。他阅读的是2026年11月6日发布的版本；2026年12月22日的这次更新尚未经他审阅。
+- 没有找到公开的源代码仓库，因此该说法无法核实；更新、许可证和统计请求仍会使用网络。
+- Argos语言包按语言对提供，未说明语言对的数量；没有公布准确度数据，使用条款称自动结果本质上并不完美。
+- 2026年9月1日至12月7日之间发布了11个版本。
+- 产品还很年轻，没有找到独立的上手评测；更新日志显示修复频繁。
+- Whisper、翻译和带样式的压制集于一个应用；专有
+- 一次性$24（美国价格，2026年12月22日核对），专有
+- **需要说话人标注或实时字幕的人。** 开发者将说话人标注列为不支持，并描述的是基于文件的工作流程；我们阅读的页面没有提到实时字幕，使用条款称自动结果本质上并不完美。
+- **需要可审计软件的人。** 没有找到公开的源代码仓库，隐私说法无法检验。
+- 开发者称可以，前提是语音模型和所需的Argos语言包已下载。Pro许可证只需联网激活一次；之后联网时应用大约每天检查一次许可证，据文档，没有网络应用也能继续工作。更新和使用统计同样需要联网。PromptQuorum没有在离线状态下测试。
+- 隐私政策称，音频和视频文件不会发送给开发者，除非你使用自己的密钥启用云端引擎，那时音频或文字会发送到该服务商。我们没有找到公开的源代码仓库，PromptQuorum也没有检查网络流量；这是开发者的说法，不构成安全建议。
+- 可以：免费方案无需账户或信用卡，但视频长度限制为10分钟，每月最多3个任务；据文档，第一个超过10分钟的任务不论多长都会运行。没有提到单独的试用期。
+- 据官网“关于”页面，Sablate由FuumiSoft开发，该公司还开发FileArbor、Vidray和Purge Uninstaller。PromptQuorum阅读的页面没有说明所在国家；开发者Furkan Bağcı称FuumiSoft是土耳其的一家独立小型工作室，PromptQuorum未独立核实。
+- 开发者没有公布准确度数据，其使用条款称自动转写和机器翻译本质上并不完美：发布前请检查文字和时间轴。关于其他基于Whisper的应用的文章也描述了类似的局限：一家德国杂志指出停顿处会出现重复句子，也没有区分说话人（Macwelt，2023年）；一家日本杂志发现，小模型会误识别大模型能正确转写的词（PC Watch，2024年）。PromptQuorum没有测量过Sablate。
+- [Kapwing](https://www.kapwing.com/subtitles/add-subtitles)这类浏览器工具接收在线上传的文件，限制免费使用，并且据其页面，免费导出带有水印，但可以自动检测多个说话人。据开发者称，Sablate把工作留在你的电脑上，没有说话人标注。请根据你的录像可以发送到哪里、是否需要说话人标注来选择。
+- 如果你想把Windows电脑或Mac上的视频变成经过翻译、带样式的压制字幕，并且据开发者称整个过程都留在你自己的电脑上，同时你接受专有软件，Sablate是个合适的选择。它有可用的免费版、一次性Pro价格和较新的版本（2026年12月7日的1.4.3版）。
+- 需要注意的是适用范围和可验证性：没有Linux或移动版本、没有说话人标注、没有找到公开的源代码仓库、开发者（FuumiSoft）所在国家只有开发者本人提到、PromptQuorum无法核实隐私说法，而且产品于2026年9月1日才上线。购买前请先用免费方案处理一小段视频，并在发布前检查每一条字幕。
+- [Sablate官网](https://sablate.com/zh) — 功能和价格。
+- [下载页面](https://sablate.com/zh/download) — 平台和系统要求。
+- [文档](https://sablate.com/zh/docs) — 模型、格式、网络请求和常见问题。
+- [更新日志](https://sablate.com/zh/changelog) — 版本历史；版本1.4.3的日期为2026年12月7日。
+- [隐私政策](https://sablate.com/zh/legal/privacy) — 数据处理，日期为2026年12月。
+- [使用条款](https://sablate.com/zh/legal/terms) — 许可、退款和设备条款。
+- [关于页面](https://sablate.com/about) — 开发方名称。
+- [价格页面](https://sablate.com/pricing) — 方案和价格，2026年12月22日核对。
+- [Kapwing：自动字幕生成器](https://www.kapwing.com/subtitles/add-subtitles) — 浏览器端竞品，用于与云端工具的对比。
+- [Macwelt：用Whisper应用把音频转成文字](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023年德国杂志对另一款Whisper应用的指南。
+- [PC Watch：Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024年日本杂志对另一款Whisper应用的测试。
+- O Sablate é um app de legendas freemium e proprietário para Windows e Mac: você solta um vídeo, ele transcreve, segundo o fabricante, a fala com o modelo Whisper da OpenAI no seu próprio computador, adiciona camadas de tradução, permite editar a sincronia e grava legendas estilizadas no vídeo. Esta 
+- **O Sablate é um app de legendas proprietário para Windows e Mac que, segundo o fabricante, transcreve, traduz e grava legendas no seu computador sem enviar o vídeo.** Ainda assim, usa a rede para atualizações, licenças e estatísticas. Grátis até 10 minutos; Pro custa $29 únicos. Não testado.
+- Segundo o fabricante, sim: a transcrição roda com o Whisper (faster-whisper, e whisper.cpp nos Macs com Apple Silicon), a tradução offline com o Argos e a renderização das legendas com o ffmpeg, tudo no seu PC com Windows ou Mac, e áudio e vídeo não são enviados ao fabricante. Mecanismos na nuvem co
+- Solte um arquivo de vídeo ou áudio, receba uma transcrição com marcação de tempo, adicione camadas de tradução, edite na linha do tempo e exporte .srt, .vtt, .txt, .ass, áudio .m4a ou um .mp4 com as legendas gravadas.
+- Quatro níveis de qualidade do Whisper, do Fast (78 MB) ao Best (3.09 GB); uma GPU NVIDIA ou a GPU de um Mac com Apple Silicon é usada automaticamente, senão a CPU.
+- Ferramentas de edição adicionadas nas versões 1.2 e 1.3: o Cuts remove silêncios e vícios de linguagem, e o Clean up voice reduz o ruído de ventilador e de ambiente.
+- Licença e fabricante: proprietário, sem repositório público de código-fonte encontrado; feito pela FuumiSoft, segundo a página Sobre do site. As páginas não indicam nenhum país; segundo o desenvolvedor, é um pequeno estúdio na Turquia (não verificado de forma independente).
+- Preço: grátis para vídeos de até 10 minutos, Pro por $29 únicos ou $5.99 por mês, com reembolso de 30 dias na licença única; conferido em 22 de dezembro de 2026, preços em dólares americanos.
+- Manutenção: a versão 1.4.3 saiu em 7 de dezembro de 2026, a 11ª desde o lançamento em 1º de setembro de 2026; o projeto recebe atualizações ativamente, mas é jovem.
+- [Baixar para Windows](https://sablate.com/pt/download) — .exe, Windows 10 de 64 bits ou mais recente, cerca de 235 MB e cerca de 0.9 GB de disco segundo a página de download; também há uma página na Microsoft Store
+- [Baixar para Mac](https://sablate.com/pt/download) — .dmg, macOS 12 ou mais recente, versões separadas para Apple Silicon e Intel
+- [Ver os planos](https://sablate.com/pt/pricing) — sem conta e sem cartão de crédito
+- [Changelog](https://sablate.com/pt/changelog)
+- [sablate.com](https://sablate.com/pt)
+- [Política de privacidade do Sablate](https://sablate.com/pt/legal/privacy)
+- Nenhum repositório público de código-fonte encontrado
+- 1.4.3, lançada em 7 de dezembro de 2026 (changelog)
+- Proprietária; nenhum repositório público de código-fonte encontrado
+- No seu computador com faster-whisper (whisper.cpp em Macs com Apple Silicon), Argos e ffmpeg; internet para downloads, atualizações, verificações de licença e estatísticas
+- Sim, mais lento sem uma GPU NVIDIA ou um Mac com Apple Silicon
+- Segundo a página Sobre do site, o Sablate é feito pela FuumiSoft, que também oferece FileArbor, Vidray e Purge Uninstaller; as páginas que o PromptQuorum leu não indicam nenhum país. O desenvolvedor, Furkan Bağcı, descreve a FuumiSoft como um pequeno estúdio independente na Turquia, o que o PromptQu
+- Baixe o .exe para Windows ou o .dmg para Mac na [página de download](https://sablate.com/pt/download); o plano grátis não exige conta.
+- **Transcrição local.** Whisper em quatro níveis (faster-whisper, e whisper.cpp nos Macs com Apple Silicon segundo a página de preços), com aceleração automática por GPU NVIDIA no Windows, aceleração Metal nos Macs com Apple Silicon e alternativa na CPU.
+- **Cuts (versão 1.2).** Detecta silêncios, música, ruído de fundo e vícios como “um” e “uh”; você mantém ou descarta cada trecho, e imagem, som e legendas são cortados juntos.
+- **Clean up voice (versão 1.3).** Reduz o ruído de ventilador, ar-condicionado, trânsito e ambiente no seu computador, com uma prévia antes/depois de 10 segundos e exportação só de áudio em .m4a.
+- **Idiomas da interface.** Inglês e turco, e chinês simplificado desde a versão 1.4.0, segundo o changelog.
+- **O app executa o Whisper pelo faster-whisper, com quatro níveis.** A documentação cita Fast (tiny, 78 MB), Balanced (small, 486 MB), Accurate (large-v3-turbo, 1.62 GB) e Best (large-v3, 3.09 GB); a página de download indica uma faixa de 75 MB a 2.9 GB. Segundo o desenvolvedor, ambas descrevem os me
+- Uma GPU NVIDIA é usada automaticamente no Windows e o runtime CUDA dela é baixado no primeiro uso. A página de download indica aceleração por GPU com Metal nos Macs com Apple Silicon e CPU nos Macs Intel; segundo o changelog da versão 1.1.0, a transcrição em Macs com Apple Silicon ficou de 3 a 4 vez
+- **A política de privacidade diz que o aplicativo de desktop processa a sua mídia localmente e que arquivos de áudio e vídeo não são enviados ao fabricante.** A política é datada de dezembro de 2026. Se você ativar um provedor na nuvem com a sua própria chave, o áudio ou o texto vai direto da sua máq
+- A rede ainda é usada em outros pontos. A documentação lista cinco tipos de chamadas de saída: uma verificação de atualização a cada poucas horas, uma verificação de licença cerca de uma vez por dia no Pro, uma consulta do preço atual do Pro ao abrir a tela de compra, estatísticas de uso anônimas e u
+- É um produto freemium e proprietário. O plano grátis cobre vídeos de até 10 minutos e 3 trabalhos por mês, com uma linha de crédito ou marca no canto das exportações; segundo a documentação, o primeiro trabalho com mais de 10 minutos roda independentemente da duração. O Pro custa $29 únicos ou $5.99
+- Não é aconselhamento: esta seção resume o que as páginas do fabricante dizem sobre privacidade, licença e preço (lidas em 22 de dezembro de 2026). Não constitui aconselhamento de segurança, de proteção de dados, jurídico ou de compra, e o PromptQuorum não verificou essas afirmações. Consulte a polít
+- Furkan Bağcı, desenvolvedor do Sablate na FuumiSoft, leu esta análise e escreveu que a comparou com as páginas do Sablate e não encontrou nada tecnicamente errado. Ele acrescentou quem faz o app (agora indicado acima) e explicou que os tamanhos de modelo na página de documentação e na de download de
+- Nenhum repositório público de código-fonte foi encontrado, então a afirmação não pode ser verificada; as chamadas de atualização, licença e estatísticas ainda usam a rede.
+- Os pacotes de idioma do Argos são por par e nenhum número de pares é informado; não há números de precisão publicados, e os termos descrevem os resultados automáticos como inerentemente imperfeitos.
+- Onze versões entre 1º de setembro e 7 de dezembro de 2026.
+- Um produto jovem, sem testes práticos independentes encontrados; o changelog mostra correções frequentes.
+- Whisper, tradução e gravação estilizada em um único app; proprietário
+- R$ 149,90 únicos (App Store BR, 22/12/2026), proprietário
+- **Quem precisa de identificação de falantes ou legendas ao vivo.** O fabricante lista a identificação de falantes como não suportada e descreve um fluxo baseado em arquivos; as páginas que lemos não mencionam legendas ao vivo, e os termos descrevem os resultados automáticos como inerentemente imperf
+- **Quem precisa de software auditável.** Nenhum repositório público de código-fonte foi encontrado, então as afirmações de privacidade não podem ser inspecionadas.
+- O fabricante diz que sim, depois que o modelo de fala e os pacotes de idioma do Argos forem baixados. Uma licença Pro precisa de conexão uma única vez para ativar; depois o app verifica a licença cerca de uma vez por dia quando está online e, segundo a documentação, continua funcionando sem conexão.
+- A política de privacidade diz que seus arquivos de áudio e vídeo não são enviados ao fabricante, exceto quando você ativa um mecanismo na nuvem com a sua própria chave; nesse caso o áudio ou o texto vai para esse provedor. Nenhum repositório público de código-fonte foi encontrado e o PromptQuorum nã
+- Sim: o plano grátis não exige conta nem cartão de crédito, mas limita o vídeo a 10 minutos e os trabalhos a 3 por mês; segundo a documentação, o primeiro trabalho com mais de 10 minutos roda independentemente da duração. Nenhum teste separado é mencionado.
+- Segundo a página Sobre do site, o Sablate é feito pela FuumiSoft, que também faz FileArbor, Vidray e Purge Uninstaller. As páginas que o PromptQuorum leu não indicam nenhum país; o desenvolvedor, Furkan Bağcı, descreve a FuumiSoft como um pequeno estúdio independente na Turquia, o que o PromptQuorum
+- As legendas são precisas o bastante para publicar sem revisar?
+- O fabricante não publica números de precisão, e seus termos de uso descrevem a transcrição automática e a tradução automática como inerentemente imperfeitas: revise o texto e a sincronia antes de publicar. Artigos sobre outros apps baseados em Whisper descrevem limites parecidos: uma revista alemã a
+- Em que o Sablate difere das ferramentas de legenda online?
+- Ferramentas no navegador como o [Kapwing](https://www.kapwing.com/pt/subtitles/add-subtitles) recebem um arquivo enviado online, limitam o uso gratuito e, segundo a página delas, colocam marca d'água nas exportações gratuitas, mas detectam vários falantes automaticamente. O Sablate mantém o trabalho
+- O Sablate serve bem se você quer transformar vídeos de um PC com Windows ou Mac em legendas traduzidas, estilizadas e gravadas no vídeo em que, segundo o fabricante, o trabalho fica no seu próprio computador, e aceita software proprietário. Ele tem um plano grátis utilizável, um preço Pro único e um
+- As ressalvas são o alcance e a verificabilidade: sem versão para Linux ou celular, sem identificação de falantes, nenhum repositório público de código-fonte, um fabricante (FuumiSoft) cujo país só o desenvolvedor cita, afirmações de privacidade que o PromptQuorum não pôde verificar e um produto lanç
+- [Site do Sablate](https://sablate.com/pt) — recursos e preços.
+- [Página de download](https://sablate.com/pt/download) — plataformas e requisitos do sistema.
+- [Documentação](https://sablate.com/pt/docs) — modelos, formatos, chamadas de rede e FAQ.
+- [Changelog](https://sablate.com/pt/changelog) — histórico de versões; versão 1.4.3 de 7 de dezembro de 2026.
+- [Política de privacidade](https://sablate.com/pt/legal/privacy) — tratamento de dados, datada de dezembro de 2026.
+- [Termos de uso](https://sablate.com/pt/legal/terms) — licença, reembolso e termos de dispositivos.
+- [Página Sobre](https://sablate.com/about) — nome do fabricante.
+- [Página de preços](https://sablate.com/pricing) — planos e preços, conferidos em 22 de dezembro de 2026.
+- [Kapwing: gerador automático de legendas](https://www.kapwing.com/pt/subtitles/add-subtitles) — um concorrente no navegador, usado na comparação com a nuvem.
+- [Macwelt: de áudio para texto com apps Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — guia de uma revista alemã de 2023 sobre outro app Whisper.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — teste de uma revista japonesa de 2024 sobre outro app Whisper.
+- Sablate تطبيق ترجمات نصية مجاني جزئيًا ومملوك لأجهزة Windows وMac: تضع فيديو فيه، فيحوّل، بحسب مطوّره، الكلام إلى نص بنموذج Whisper من OpenAI على حاسوبك، ويضيف طبقات ترجمة، ويتيح لك تعديل التوقيت، ثم يدمج ترجمات منسّقة الشكل في الفيديو. تلخّص هذه المراجعة ما يوثّقه موقع المطوّر وسجل التغييرات وسياسة
+- **Sablate تطبيق ترجمات نصية مملوك لأجهزة Windows وMac يحوّل الكلام إلى نص ويترجمه ويعرض الترجمات على حاسوبك، بحسب مطوّره، دون رفع الفيديو.** ومع ذلك يستخدم الشبكة للتحديثات والترخيص والإحصاءات. مجاني حتى 10 دقائق؛ وPro بسعر $29 لمرة واحدة. ولم تُختبر عمليًا.
+- بحسب مطوّره نعم: يعمل التفريغ بنموذج Whisper (faster-whisper، وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon)، والترجمة دون اتصال بـ Argos، وعرض الترجمات بـ ffmpeg، كل ذلك على جهاز Windows أو Mac لديك، ولا يُرسَل الصوت ولا الفيديو إلى المطوّر. أما المحركات السحابية مثل OpenAI وElevenLabs وDeepL و
+- ضع ملف فيديو أو صوت، واحصل على نص مؤقّت التوقيت، وأضف طبقات ترجمة، وعدّل في خط زمني، ثم صدّر .srt أو .vtt أو .txt أو .ass أو صوتًا بصيغة .m4a أو ملف .mp4 مدمجة فيه الترجمات.
+- أربع فئات جودة لنموذج Whisper من Fast (78 MB) إلى Best (3.09 GB)؛ تُستخدم بطاقة NVIDIA أو معالج الرسوميات في جهاز Mac بمعالج Apple Silicon تلقائيًا، وإلا فالمعالج المركزي.
+- أُضيفت أدوات تحرير في الإصدارين 1.2 و1.3: تحذف Cuts فترات الصمت وكلمات الحشو، وتخفف Clean up voice ضوضاء المروحة والغرفة.
+- الترخيص والمطوّر: مملوك، ولم يُعثر على مستودع عام للشيفرة المصدرية؛ وتصنعه FuumiSoft بحسب صفحة «حول» في الموقع. لا تذكر الصفحات أي دولة؛ وبحسب المطوّر هي استوديو صغير في تركيا (لم نتحقق منه بشكل مستقل).
+- السعر: مجاني للمقاطع حتى 10 دقائق، وPro بسعر $29 لمرة واحدة أو $5.99 شهريًا، مع استرداد خلال 30 يومًا على الترخيص لمرة واحدة؛ روجع في 22 ديسمبر 2026، والأسعار بالدولار الأمريكي.
+- الصيانة: صدر الإصدار 1.4.3 في 7 ديسمبر 2026، وهو الحادي عشر منذ الإطلاق في 1 سبتمبر 2026؛ فالمشروع يُحدَّث بنشاط، لكنه ما زال حديثًا.
+- [التنزيل لـ Windows](https://sablate.com/download) — ملف .exe، Windows 10 بنظام 64 بت أو أحدث، نحو 235 MB ونحو 0.9 GB من القرص بحسب صفحة التنزيل؛ وتوجد أيضًا صفحة في Microsoft Store
+- لم يُعثر على مستودع عام للشيفرة المصدرية
+- 1.4.3، صدر في 7 ديسمبر 2026 (سجل التغييرات)
+- مملوك؛ لم يُعثر على مستودع عام للشيفرة المصدرية
+- على حاسوبك بـ faster-whisper (وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon) وArgos وffmpeg؛ إنترنت للتنزيلات والتحديثات وفحوص الترخيص والإحصاءات
+- نعم، لكن أبطأ دون بطاقة NVIDIA أو جهاز Mac بمعالج Apple Silicon
+- بحسب صفحة «حول» في الموقع، يُطوَّر Sablate لدى FuumiSoft، التي تقدّم أيضًا FileArbor وVidray وPurge Uninstaller؛ ولا تذكر الصفحات التي قرأتها PromptQuorum أي دولة. ويصف المطوّر Furkan Bağcı شركة FuumiSoft بأنها استوديو مستقل صغير في تركيا، ولم تتحقق PromptQuorum من ذلك بشكل مستقل. وبحسب الوثائق لا ي
+- **التفريغ المحلي.** Whisper في أربع فئات (faster-whisper، وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon بحسب صفحة الأسعار)، مع تسريع تلقائي ببطاقة NVIDIA على Windows وتسريع Metal على أجهزة Mac بمعالجات Apple Silicon وعودة إلى المعالج المركزي.
+- **Cuts (الإصدار 1.2).** يكتشف فترات الصمت والموسيقى وضوضاء الخلفية وكلمات الحشو مثل «um» و«uh»؛ وتحتفظ بكل جزء أو تستبعده، وتُقصّ الصورة والصوت والترجمات معًا.
+- **Clean up voice (الإصدار 1.3).** يخفف ضوضاء المروحة والمكيّف والمرور والغرفة على حاسوبك، مع معاينة قبل/بعد مدتها 10 ثوانٍ وتصدير صوت فقط بصيغة .m4a.
+- **لغات الواجهة.** الإنجليزية والتركية، والصينية المبسّطة منذ الإصدار 1.4.0 بحسب سجل التغييرات.
+- **يشغّل التطبيق Whisper عبر faster-whisper، في أربع فئات.** تذكر الوثائق Fast (tiny، 78 MB) وBalanced (small، 486 MB) وAccurate (large-v3-turbo، 1.62 GB) وBest (large-v3، 3.09 GB)؛ وتعطي صفحة التنزيل نطاقًا من 75 MB إلى 2.9 GB. وبحسب المطوّر، تصفان الملفات نفسها: فالوثائق تحسب بالوحدات العشرية وصفحة
+- تُستخدم بطاقة NVIDIA تلقائيًا على Windows وتُنزَّل بيئة CUDA الخاصة بها عند أول استخدام. وتذكر صفحة التنزيل تسريع Metal على أجهزة Mac بمعالجات Apple Silicon والمعالج المركزي على أجهزة Mac بمعالجات Intel؛ وبحسب سجل تغييرات الإصدار 1.1.0 صار التفريغ على أجهزة Mac بمعالجات Apple Silicon أسرع بمقدار 3 إ
+- **تقول سياسة الخصوصية إن تطبيق سطح المكتب يعالج وسائطك محليًا وإن ملفات الصوت والفيديو لا تُرسَل إلى المطوّر.** وتحمل السياسة تاريخ ديسمبر 2026. وإذا فعّلت مزوّدًا سحابيًا بمفتاحك الخاص، فإن الصوت أو النص ينتقل مباشرة من جهازك إلى ذلك المزوّد وفق شروطه، ويذكر التطبيق ذلك في اللحظة نفسها.
+- ويظل الاتصال بالشبكة مستخدمًا في جوانب أخرى. تذكر الوثائق خمسة أنواع من الاتصالات الصادرة: فحص تحديث كل بضع ساعات، وفحص ترخيص مرة يوميًا تقريبًا في Pro، واستعلامًا عن سعر Pro الحالي عند فتح شاشة الشراء، وإحصاءات استخدام مجهولة، ونموذجًا اختياريًا لاقتراح الميزات. وتُرسل الإحصاءات إلى PostHog في الات
+- هو منتج مجاني جزئيًا ومملوك. تغطي الخطة المجانية مقاطع حتى 10 دقائق و3 مهام شهريًا مع سطر شكر أو علامة في الزاوية على المخرجات؛ وبحسب الوثائق تُنفَّذ أول مهمة تتجاوز 10 دقائق مهما كان طولها. وتكلّف Pro مبلغ $29 لمرة واحدة أو $5.99 شهريًا وتعمل على جهاز واحد في كل مرة؛ وبحسب الموقع تحديثات Pro مجانية
+- ليس نصيحة: يلخّص هذا القسم ما تقوله صفحات المطوّر عن الخصوصية والترخيص والسعر (قُرئت في 22 ديسمبر 2026). وهو ليس نصيحة أمنية ولا قانونية ولا نصيحة في حماية البيانات أو الشراء، ولم تتحقق PromptQuorum من هذه الأقوال. راجع سياسة الخصوصية وشروط الاستخدام الحالية لدى المطوّر، واستشر مختصًا إذا انطبقت علي
+- قرأ Furkan Bağcı، مطوّر Sablate لدى FuumiSoft، هذه المراجعة وكتب أنه قارنها بصفحات Sablate ولم يجد فيها خطأً تقنيًا. وأضاف من يصنع التطبيق (وقد ورد أعلاه)، وأوضح أن أحجام النماذج في صفحة الوثائق وصفحة التنزيل تصف الملفات نفسها بوحدات عشرية وثنائية. والملاحظة التالية بكلمات المطوّر نفسه، وليست تقييمً
+- لم يُعثر على مستودع عام للشيفرة المصدرية، لذا لا يمكن التحقق من الادعاء؛ ويظل التحديث والترخيص والإحصاءات تستخدم الشبكة.
+- حزم لغة Argos لكل زوج ولم يُذكر عدد الأزواج؛ ولا تُنشر أرقام للدقة، وتصف الشروط النتائج الآلية بأنها غير كاملة بطبيعتها.
+- أحد عشر إصدارًا بين 1 سبتمبر و7 ديسمبر 2026.
+- منتج حديث ولم نجد اختبارات عملية مستقلة له؛ ويُظهر سجل التغييرات إصلاحات متكررة.
+- Whisper والترجمة والدمج المنسّق في تطبيق واحد؛ مملوك
+- $24 لمرة واحدة (سعر الولايات المتحدة، 22 ديسمبر 2026)، مملوك
+- **من يحتاجون إلى تمييز المتحدثين أو ترجمات مباشرة.** يدرج المطوّر تمييز المتحدثين على أنه غير مدعوم ويصف مسار عمل قائمًا على الملفات؛ ولا تذكر الصفحات التي قرأناها الترجمة المباشرة، وتصف الشروط النتائج الآلية بأنها غير كاملة بطبيعتها.
+- **من يحتاجون إلى برنامج قابل للتدقيق.** لم يُعثر على مستودع عام للشيفرة المصدرية، ولا يمكن فحص ادعاءات الخصوصية.
+- يقول المطوّر نعم، بعد تنزيل نموذج الكلام وأي حزم لغة من Argos. وتحتاج Pro إلى اتصال مرة واحدة فقط للتفعيل؛ وبعدها يفحص التطبيق الترخيص مرة يوميًا تقريبًا عند توفر الاتصال، ويواصل العمل دونه بحسب الوثائق. وتحتاج التحديثات وإحصاءات الاستخدام أيضًا إلى اتصال. ولم تختبره PromptQuorum دون اتصال.
+- تقول سياسة الخصوصية إن ملفات الصوت والفيديو لا تُرسَل إلى المطوّر، إلا عندما تفعّل محركًا سحابيًا بمفتاحك الخاص؛ وعندئذ ينتقل الصوت أو النص إلى ذلك المزوّد. لم يُعثر على مستودع عام للشيفرة المصدرية ولم تفحص PromptQuorum حركة الشبكة؛ وهذا تصريح المطوّر وليس نصيحة أمنية.
+- نعم: لا تحتاج الخطة المجانية إلى حساب ولا إلى بطاقة ائتمان، لكنها تحدّ طول الفيديو بـ 10 دقائق والمهام بـ 3 شهريًا؛ وبحسب الوثائق تُنفَّذ أول مهمة تتجاوز 10 دقائق مهما كان طولها. ولا تُذكر تجربة منفصلة.
+- بحسب صفحة «حول» في الموقع، يُطوَّر Sablate لدى FuumiSoft، التي تصنع أيضًا FileArbor وVidray وPurge Uninstaller. ولا تذكر الصفحات التي قرأتها PromptQuorum أي دولة؛ ويصف المطوّر Furkan Bağcı شركة FuumiSoft بأنها استوديو مستقل صغير في تركيا، ولم تتحقق PromptQuorum من ذلك بشكل مستقل.
+- هل الترجمات النصية دقيقة بما يكفي للنشر دون مراجعة؟
+- لا ينشر المطوّر أرقامًا للدقة، وتصف شروط استخدامه التفريغ الآلي والترجمة الآلية بأنهما غير كاملين بطبيعتهما: راجع النص والتوقيت قبل النشر. وتصف مقالات عن تطبيقات أخرى مبنية على Whisper قيودًا مشابهة: فقد أشارت مجلة ألمانية إلى جمل مكررة عند فترات التوقف وعدم فصل المتحدثين (Macwelt، 2023)، ولاحظت مجل
+- بماذا يختلف Sablate عن أدوات الترجمة النصية عبر الإنترنت؟
+- تستقبل أدوات المتصفح مثل [Kapwing](https://www.kapwing.com/ar/subtitles/add-subtitles) ملفًا يُرفع عبر الإنترنت، وتقيّد الاستخدام المجاني، وبحسب صفحتها تضع علامة مائية على المخرجات المجانية، لكنها تكتشف المتحدثين المتعددين تلقائيًا. أما Sablate فيُبقي العمل على حاسوبك بحسب مطوّره، ولا يميّز المتحدثي
+- يناسب Sablate من يريد تحويل فيديو على حاسوب Windows أو Mac إلى ترجمات مترجمة ومنسّقة ومدمجة يبقى العمل فيها، بحسب المطوّر، على حاسوبه، ويقبل برنامجًا مملوكًا. وله خطة مجانية صالحة للاستخدام وسعر Pro لمرة واحدة وإصدار حديث (الإصدار 1.4.3 في 7 ديسمبر 2026).
+- التحفظات تخص النطاق وإمكانية التحقق: لا نسخة لنظام Linux أو للجوال، ولا تمييز للمتحدثين، ولم يُعثر على مستودع عام للشيفرة المصدرية، ومطوّر (FuumiSoft) لا يذكر دولته إلا المطوّر نفسه، وادعاءات خصوصية لم تتمكن PromptQuorum من فحصها، ومنتج أُطلق في 1 سبتمبر 2026. جرّب الخطة المجانية على مقطع قصير قبل ا
+- [سجل التغييرات](https://sablate.com/changelog) — تاريخ الإصدارات؛ الإصدار 1.4.3 بتاريخ 7 ديسمبر 2026.
+- [سياسة الخصوصية](https://sablate.com/legal/privacy) — التعامل مع البيانات، بتاريخ ديسمبر 2026.
+- [صفحة حول](https://sablate.com/about) — اسم الجهة المطوّرة.
+- [صفحة الأسعار](https://sablate.com/pricing) — الخطط والأسعار، روجعت في 22 ديسمبر 2026.
+- [Kapwing: مولّد ترجمات تلقائي](https://www.kapwing.com/ar/subtitles/add-subtitles) — منافس يعمل في المتصفح، استُخدم للمقارنة مع الأدوات السحابية.
+- [Macwelt: من الصوت إلى نص بتطبيقات Whisper](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — دليل من مجلة ألمانية عام 2023 عن تطبيق Whisper آخر.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — اختبار من مجلة يابانية عام 2024 لتطبيق Whisper آخر.
+- Sablate는 Windows와 Mac용 부분 유료(프리미엄 모델) 독점 자막 앱입니다. 동영상을 넣으면 개발사에 따르면 OpenAI의 Whisper 모델로 사용자의 컴퓨터에서 음성을 받아쓰고, 번역 레이어를 추가하며, 타이밍을 편집할 수 있고, 스타일이 적용된 자막을 영상에 번인(burn-in)합니다. 이 리뷰는 개발사의 웹사이트, 변경 내역, 개인정보 처리방침이 밝히는 내용과 페이지들이 서로 어긋나는 부분, 그리고 디렉터리의 다른 자막·전사 도구와의 비교를 정리합니다.
+- **Sablate는 개발사에 따르면 받아쓰기, 번역, 자막 렌더링을 사용자의 컴퓨터에서 처리하며 영상을 업로드하지 않는 Windows·Mac용 독점 자막 앱입니다.** 다만 업데이트, 라이선스 확인, 개발사가 익명이라고 설명하는 사용 통계에는 네트워크를 사용합니다. 무료 플랜은 10분 이하 영상을 지원하고, Pro는 일회성 $29 또는 월 $5.99입니다. 이 리뷰는 개발사의 공개 웹사이트, 변경 내역, 문서, 개인정보 처리방침에 근거하며 직접 사용해 본 테스트는 아닙니다.
+- 개발사에 따르면 그렇습니다. 음성 인식은 Whisper(faster-whisper, Apple Silicon Mac에서는 whisper.cpp), 오프라인 번역은 Argos, 자막 렌더링은 ffmpeg로 모두 Windows PC 또는 Mac에서 실행되며, 오디오와 영상은 개발사로 전송되지 않습니다. OpenAI, ElevenLabs, DeepL, Claude 같은 클라우드 엔진은 선택 사항이며 Pro 전용이고 본인의 API 키가 필요합니다. 다만 앱은 업데이트 확인, 하루 한 번의 Pro 라이선스 확인, Pro 가격 조회, 개발사가
+- 동영상 또는 오디오 파일을 넣으면 시간 정보가 붙은 전사본이 만들어지고, 번역 레이어를 추가한 뒤 타임라인에서 편집하여 .srt, .vtt, .txt, .ass, 오디오 전용 .m4a 또는 번인된 .mp4로 내보낼 수 있습니다.
+- Whisper 품질 등급은 Fast(78 MB)부터 Best(3.09 GB)까지 4종이며, NVIDIA GPU 또는 Apple Silicon Mac의 GPU가 있으면 자동으로 사용하고 없으면 CPU를 사용합니다.
+- 버전 1.2와 1.3에서 편집 도구가 추가되었습니다. Cuts는 무음과 군말을 제거하고, Clean up voice는 팬과 실내 소음을 줄입니다.
+- 라이선스와 개발사: 독점 소프트웨어이며 공개 소스 저장소는 찾지 못했습니다. 웹사이트의 소개 페이지에 따르면 FuumiSoft가 만들었습니다. 페이지에는 국가가 나와 있지 않으며, 개발자에 따르면 튀르키예의 소규모 스튜디오입니다(독립적으로 확인하지 않았습니다).
+- 가격: 10분 이하 영상은 무료이고, Pro는 일회성 $29 또는 월 $5.99이며 일회성 라이선스에는 30일 환불이 있습니다. 2026년 12월 22일에 확인했으며 가격은 미국 달러로 표시됩니다.
+- 유지보수: 버전 1.4.3이 2026년 12월 7일에 출시되었으며, 2026년 9월 1일 공개 이후 11번째 버전입니다. 활발히 업데이트되고 있지만 아직 새로운 제품입니다.
+- [Windows용 다운로드](https://sablate.com/ko/download) — .exe, Windows 10 64비트 이상, 다운로드 페이지 기준 약 235 MB, 디스크 약 0.9 GB. Microsoft Store 페이지도 있습니다
+- [Mac용 다운로드](https://sablate.com/ko/download) — .dmg, macOS 12 이상, Apple Silicon용과 Intel용 빌드가 별도로 제공됨
+- [플랜 보기](https://sablate.com/ko/pricing) — 계정과 신용카드 불필요
+- [변경 내역](https://sablate.com/ko/changelog)
+- [sablate.com](https://sablate.com/ko)
+- [Sablate 개인정보 처리방침](https://sablate.com/ko/legal/privacy)
+- 1.4.3, 2026년 12월 7일 출시(변경 내역)
+- 컴퓨터에서 faster-whisper(Apple Silicon Mac에서는 whisper.cpp), Argos, ffmpeg로 실행, 다운로드, 업데이트, 라이선스 확인, 통계 전송에는 인터넷 사용
+- 예, NVIDIA GPU나 Apple Silicon Mac이 없으면 더 느림
+- 웹사이트의 소개 페이지에 따르면 Sablate는 FuumiSoft가 만들며, 이 회사는 FileArbor, Vidray, Purge Uninstaller도 만듭니다. PromptQuorum이 확인한 페이지에는 국가가 나와 있지 않습니다. 개발자 Furkan Bağcı는 FuumiSoft를 튀르키예의 소규모 독립 스튜디오라고 설명하며, PromptQuorum은 이를 독립적으로 확인하지 않았습니다. 문서에 따르면 YouTube 다운로드, 더빙, 음성 생성, 자동 클립 생성, 화자 구분은 하지 않습니다. 반면 Cuts 기능은 본인의 영상
+- [다운로드 페이지](https://sablate.com/ko/download)에서 Windows용 .exe 또는 Mac용 .dmg를 내려받습니다. 무료 플랜에는 계정이 필요하지 않습니다.
+- **로컬 받아쓰기.** Whisper를 4개 등급으로 제공하며(요금 페이지에 따르면 faster-whisper, Apple Silicon Mac에서는 whisper.cpp), Windows에서는 NVIDIA GPU 가속, Apple Silicon Mac에서는 Metal 가속을 자동으로 사용하고 없으면 CPU로 전환합니다.
+- **Cuts(버전 1.2).** 무음, 음악, 배경 소음, "um"·"uh" 같은 군말을 감지하며, 구간별로 남길지 뺄지 고를 수 있습니다. 영상, 소리, 자막이 함께 잘립니다.
+- **Clean up voice(버전 1.3).** 팬, 에어컨, 교통, 실내 소음을 컴퓨터에서 줄여 주며, 10초 전후 비교 미리듣기와 오디오 전용 .m4a 내보내기를 지원합니다.
+- **인터페이스 언어.** 영어와 튀르키예어에 더해, 변경 내역에 따르면 버전 1.4.0부터 중국어 간체를 지원합니다.
+- **앱은 faster-whisper를 통해 Whisper를 실행하며 등급은 4종입니다.** 문서에는 Fast(tiny, 78 MB), Balanced(small, 486 MB), Accurate(large-v3-turbo, 1.62 GB), Best(large-v3, 3.09 GB)가 나오며, 다운로드 페이지는 75 MB에서 2.9 GB까지의 범위로 안내합니다. 개발자에 따르면 둘 다 같은 파일을 가리키며, 문서는 10진 단위로, 다운로드 페이지는 2진 단위로 표기한 것입니다. 무료에는 Fast와 Balanced가 포함되고, Pro
+- NVIDIA GPU가 있으면 Windows에서 자동으로 사용하며 CUDA 런타임은 처음 사용할 때 내려받습니다. 다운로드 페이지는 Apple Silicon Mac에서는 Metal GPU 가속, Intel Mac에서는 CPU를 안내합니다. 버전 1.1.0 변경 내역에 따르면 Apple Silicon Mac의 받아쓰기는 개발사 자체의 M4 테스트에서 3배에서 4배 빨라졌습니다. 지원되는 GPU가 없으면 앱은 CPU에서 실행됩니다. 사이트에는 RAM이나 GPU 최소 사양이 나와 있지 않으며, 다운로드 페이지에 따르면 Windows 앱은 
+- **개인정보 처리방침에 따르면 데스크톱 애플리케이션은 미디어를 로컬에서 처리하며, 오디오와 영상 파일은 개발사로 전송되지 않습니다.** 방침의 날짜는 2026년 12월입니다. 본인의 키로 클라우드 제공업체를 켜면 오디오나 텍스트가 내 컴퓨터에서 그 제공업체로 직접 전송되어 해당 업체의 약관을 따르며, 앱은 그 시점에 이를 안내합니다.
+- 다른 부분에서는 여전히 네트워크가 사용됩니다. 문서에는 다섯 종류의 외부 통신이 나와 있습니다. 몇 시간마다 하는 업데이트 확인, Pro에서 하루 한 번 정도 하는 라이선스 확인, 구매 화면을 열 때 하는 Pro 현재 가격 조회, 익명 사용 통계, 선택형 기능 제안 양식입니다. 통계는 EU에 있는 PostHog로 전송되며, 방침에 따르면 기기에 저장된 무작위 식별자, 앱 버전, 시스템과 프로세서 종류, 설치 방식, 앱과 시스템 언어, 플랜, GPU 유무, 모델·음성 언어·오류 종류 같은 작업 이벤트를 포함합니다. 방침은 오디오, 영
+- 부분 유료(프리미엄 모델)의 독점 제품입니다. 무료 플랜은 10분 이하 영상과 월 3건의 작업까지이며 내보낸 결과물에 크레딧 문구나 모서리 표시가 들어갑니다. 문서에 따르면 10분을 넘는 첫 작업은 길이와 상관없이 실행됩니다. Pro는 일회성 $29 또는 월 $5.99이며 한 번에 한 기기에서만 활성화되고, 사이트에 따르면 Pro 업데이트는 무료입니다. 가격은 2026년 12월 22일에 확인했으며, 사이트의 모든 현지어 페이지에서 미국 달러로만 표시되고 원화 가격은 없습니다. VAT는 언급하지 않습니다. 일회성 라이선스에는 30일 
+- 조언이 아닙니다. 이 섹션은 개인정보, 라이선스, 가격에 대해 개발사 페이지가 밝히는 내용(2026년 12월 22일 확인)을 요약한 것입니다. 보안, 데이터 보호, 법률, 구매에 관한 조언이 아니며 PromptQuorum은 이 주장들을 검증하지 않았습니다. 개발사의 최신 개인정보 처리방침과 이용 약관을 확인하시고, 소속 조직이나 국가의 규정이 적용되면 전문가와 상담하십시오.
+- FuumiSoft에서 Sablate를 개발하는 Furkan Bağcı는 이 리뷰를 읽고 Sablate 페이지와 대조해 보았으며 기술적으로 틀린 점을 찾지 못했다고 썼습니다. 그는 앱을 만드는 곳(위에 반영됨)을 알려 주었고, 문서 페이지와 다운로드 페이지의 모델 크기는 같은 파일을 각각 10진 단위와 2진 단위로 표기한 것이라고 설명했습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다. PromptQuorum은 이 앱을 실행해 보지 않았습니다. 그가 읽은 것은 2026년 11월 6일에 게시된 
+- 공개 소스 저장소는 찾지 못해 이 주장은 검증할 수 없고, 업데이트, 라이선스, 통계 전송에는 여전히 네트워크가 사용됩니다.
+- Argos 언어 팩은 언어쌍마다 따로이고 언어쌍 수는 명시되지 않으며, 정확도 수치도 공개되어 있지 않습니다. 이용 약관은 자동 결과가 본질적으로 완벽하지 않다고 밝힙니다.
+- 2026년 9월 1일부터 12월 7일 사이에 11번 릴리스되었습니다.
+- 출시된 지 얼마 안 된 제품이며 독립적인 직접 사용 리뷰는 찾지 못했습니다. 변경 내역에는 잦은 수정이 나옵니다.
+- Whisper, 번역, 스타일 번인을 한 앱에서 처리, 독점
+- 일회성 ₩39,000(한국 App Store, 2026년 12월 22일 확인), 독점
+- **화자 구분이나 실시간 자막이 필요한 사람.** 개발사는 화자 구분을 미지원으로 표기하고 파일 기반 작업 흐름을 설명하며, 확인한 페이지에는 실시간 자막 언급이 없습니다. 이용 약관은 자동 결과가 본질적으로 완벽하지 않다고 밝힙니다.
+- **감사 가능한 소프트웨어가 필요한 사람.** 공개 소스 저장소를 찾지 못해 개인정보 보호 주장을 직접 확인할 수 없습니다.
+- 개발사는 음성 모델과 Argos 언어 팩을 내려받고 나면 그렇다고 밝힙니다. Pro 라이선스는 활성화할 때 한 번만 연결이 필요하며, 이후 온라인일 때 하루 한 번 정도 라이선스를 확인하고 문서에 따르면 연결이 없어도 앱은 계속 작동합니다. 업데이트와 사용 통계에도 연결이 필요합니다. PromptQuorum은 오프라인에서 테스트하지 않았습니다.
+- 개인정보 처리방침에 따르면 본인의 키로 클라우드 엔진을 켜는 경우를 제외하고 오디오와 영상 파일은 개발사로 전송되지 않으며, 켜면 오디오나 텍스트가 해당 제공업체로 전송됩니다. 공개 소스 저장소는 찾지 못했고 PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다. 이는 개발사의 설명이며 보안 조언이 아닙니다.
+- 네, 무료 플랜은 계정이나 신용카드가 필요 없지만 영상 길이는 10분, 작업은 월 3건으로 제한됩니다. 문서에 따르면 10분을 넘는 첫 작업은 길이와 상관없이 실행됩니다. 별도의 체험판은 언급되어 있지 않습니다.
+- 웹사이트의 소개 페이지에 따르면 Sablate는 FuumiSoft가 만들며, 이 회사는 FileArbor, Vidray, Purge Uninstaller도 만듭니다. PromptQuorum이 확인한 페이지에는 국가가 나와 있지 않으며, 개발자 Furkan Bağcı는 FuumiSoft를 튀르키예의 소규모 독립 스튜디오라고 설명합니다. PromptQuorum은 이를 독립적으로 확인하지 않았습니다.
+- 자막을 확인 없이 게시해도 될 만큼 정확한가요?
+- 개발사는 정확도 수치를 공개하지 않으며, 이용 약관도 자동 받아쓰기와 기계 번역이 본질적으로 완벽하지 않다고 밝히므로 게시 전에 텍스트와 타이밍을 확인하십시오. 한국어 자막은 길이도 확인해야 합니다. Whisper Notes의 일본어 가이드는 일본어·중국어·한국어 자막을 한 줄 약 21자 이내, 최대 2줄, 한 자막 최대 7초로 나누는 것을 일반적인 기준으로 제시합니다. Sablate 문서는 한 줄을 최대 42자로 나눌 수 있다고 하지만 한글을 어떻게 세는지는 밝히지 않으므로, 한국어에서는 줄 길이를 직접 확인해야 합니다. 또한 S
+- Sablate는 클라우드 자막 도구와 어떻게 다른가요?
+- [Kapwing](https://www.kapwing.com/ko/subtitles/add-subtitles)처럼 브라우저에서 쓰는 도구는 온라인으로 업로드한 파일을 받고, 무료 사용을 제한하며, 해당 페이지에 따르면 무료 내보내기에 워터마크가 붙지만 여러 화자를 자동으로 감지합니다. Sablate는 개발사에 따르면 작업을 사용자의 컴퓨터에 두며 화자 구분은 없습니다. 녹화물을 어디로 보내도 되는지, 화자 구분이 필요한지에 따라 고르십시오.
+- Windows PC나 Mac의 영상을 번역되고 스타일이 적용된 번인 자막으로 만들고 싶고, 개발사에 따르면 작업이 사용자의 컴퓨터 안에서 이루어지며, 독점 소프트웨어를 받아들일 수 있다면 Sablate가 잘 맞습니다. 쓸 만한 무료 플랜, 일회성 Pro 가격, 최근 릴리스(2026년 12월 7일의 버전 1.4.3)가 있습니다.
+- 주의할 점은 범위와 검증 가능성입니다. Linux나 모바일 버전이 없고, 화자 구분이 없으며, 공개 소스 저장소를 찾지 못했고, 개발사(FuumiSoft)의 국가는 개발자만 밝히고 있으며, PromptQuorum이 확인하지 못한 개인정보 보호 주장이 있고, 2026년 9월 1일에 출시된 제품입니다. 구매 전에 짧은 영상 하나로 무료 플랜을 써 보시고, 게시 전에 모든 자막을 확인하십시오.
+- [Sablate 공식 사이트](https://sablate.com/ko) — 기능과 가격.
+- [다운로드 페이지](https://sablate.com/ko/download) — 플랫폼과 시스템 요구 사항.
+- [문서](https://sablate.com/ko/docs) — 모델, 형식, 네트워크 호출, FAQ.
+- [변경 내역](https://sablate.com/ko/changelog) — 버전 기록, 버전 1.4.3의 날짜는 2026년 12월 7일.
+- [개인정보 처리방침](https://sablate.com/ko/legal/privacy) — 데이터 처리, 날짜는 2026년 12월.
+- [이용 약관](https://sablate.com/ko/legal/terms) — 라이선스, 환불, 기기 관련 약관.
+- [소개 페이지](https://sablate.com/about) — 개발사 이름.
+- [요금 페이지](https://sablate.com/pricing) — 플랜과 가격, 2026년 12월 22일 확인.
+- [Kapwing: 자동 자막 생성기](https://www.kapwing.com/ko/subtitles/add-subtitles) — 클라우드 비교에 사용한 브라우저 기반 경쟁 도구.
+- [Whisper Notes: 동영상에서 SRT로(오프라인)](https://whispernotes.app/ja/video-to-srt-offline) — 일본어·중국어·한국어 자막의 줄 길이 기준(일본어 페이지).
+- [Macwelt: Whisper 앱으로 오디오를 텍스트로](https://www.macwelt.de/article/1962908/audio-zu-text-videos-transkribieren.html) — 2023년 독일 잡지가 다른 Whisper 앱을 다룬 가이드.
+- [PC Watch: Whisper Transcription](https://pc.watch.impress.co.jp/docs/column/macinfo/1578904.html) — 2024년 일본 잡지가 다른 Whisper 앱을 시험한 글.

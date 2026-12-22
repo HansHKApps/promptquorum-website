@@ -125525,5 +125525,37 @@
       "period": "28d 2026-11-25 to 2026-12-22 (EN page)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "c16c12fa-fbd2-45f5-ae34-0ac985f6770c",
+    "slug": "/power-local-llm/sablate-review",
+    "date": "2026-12-22T09:39:48.210Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "5 FAQs",
+        "new": "7 FAQs"
+      },
+      {
+        "field": "leadAnswerBlock",
+        "old": "77-100 words (non-CJK)",
+        "new": "41-48 words"
+      }
+    ],
+    "reason": "Full refresh 2026-12-22: version 1.4.3 (11 releases), Apple Silicon/Metal, Cuts + Clean up voice, five outbound calls, About page maker, dated USD prices, 2 new FAQs, not-advice callout, lead answers cut to 41-48 words; title and meta unchanged",
+    "queries": [
+      "sablate",
+      "sable subtitle review",
+      "sous titrage video",
+      "字幕生成"
+    ],
+    "baseline": {
+      "position": 15.32,
+      "impressions": 326,
+      "clicks": 2,
+      "ctr": 0.006134969325153374,
+      "period": "90d 2026-09-24 to 2026-12-22 (EN page)"
+    },
+    "deployedAt": null
   }
 ]
