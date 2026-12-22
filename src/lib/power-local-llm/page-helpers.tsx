@@ -1338,6 +1338,7 @@ const HUB_THEMES: Array<{
       'smartsub-review',
       'note-companion-review',
       'appflowy-review',
+      'airunner-review',
       'orcah-studio-review',
       'affine-review',
       'grist-review',

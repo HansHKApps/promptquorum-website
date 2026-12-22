@@ -191,6 +191,7 @@ import { app as app_voicetypr } from './apps/voicetypr'
 import { app as app_smartsub } from './apps/smartsub'
 import { app as app_note_companion } from './apps/note-companion'
 import { app as app_appflowy } from './apps/appflowy'
+import { app as app_airunner } from './apps/airunner'
 import { app as app_orcah_studio } from './apps/orcah-studio'
 import { app as app_affine } from './apps/affine'
 import { app as app_grist } from './apps/grist'
@@ -923,6 +924,7 @@ export const localAiApps: ToolRecord[] = [
   app_smartsub,
   app_note_companion,
   app_appflowy,
+  app_airunner,
   app_orcah_studio,
   app_affine,
   app_grist,

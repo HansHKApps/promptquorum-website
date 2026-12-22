@@ -460,6 +460,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'smartsub-review': 'smartsub-review',
   'note-companion-review': 'note-companion-review',
   'appflowy-review': 'appflowy-review',
+  'airunner-review': 'airunner-review',
   'orcah-studio-review': 'orcah-studio-review',
   'affine-review': 'affine-review',
   'grist-review': 'grist-review',

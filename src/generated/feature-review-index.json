@@ -2114,6 +2114,11 @@
     "urlSlug": "appflowy-review",
     "url": "/power-local-llm/appflowy-review"
   },
+  "airunner": {
+    "cluster": "power-local-llm",
+    "urlSlug": "airunner-review",
+    "url": "/power-local-llm/airunner-review"
+  },
   "orcah-studio": {
     "cluster": "power-local-llm",
     "urlSlug": "orcah-studio-review",

@@ -244,6 +244,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'smartsub': 'smartsub',
   'note-companion': 'note-companion',
   'appflowy': 'appflowy',
+  'airunner': 'airunner',
   'orcah-studio': 'orcah-studio',
   'affine': 'affine',
   'grist': 'grist',
