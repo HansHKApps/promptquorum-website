@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 441,
+    "totalCount": 442,
     "capped": true
   },
   "llama.cpp": {
@@ -18025,6 +18025,20 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "Chat2DB": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "chat2db-review",
+        "title": "Chat2DB Review: AI Database Client and SQL Workspace",
+        "url": "/power-local-llm/chat2db-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Pinokio": {

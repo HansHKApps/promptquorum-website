@@ -2104,6 +2104,11 @@
     "urlSlug": "affine-review",
     "url": "/power-local-llm/affine-review"
   },
+  "chat2db": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chat2db-review",
+    "url": "/power-local-llm/chat2db-review"
+  },
   "pinokio": {
     "cluster": "power-local-llm",
     "urlSlug": "pinokio-review",
