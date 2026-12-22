@@ -5,7 +5,7 @@
 // ARCHITECTURE.md, releases, tags and commits via the GitHub API), tecadrise.ai/downloads/tecadrisebot/latest.json (0.1.16, releasedAt 2026-12-17T12:45:07Z, SHA-256
 // matched against a download of TecAdRiseBot-Setup-win64.exe, file deleted, never run), the product page tecadrise.ai/products/tecadrisebot and /vs/tecadrisebot-vs-grok-bot,
 // the repo tecadrise-ai/sandbox-mcp README, the SDK docs (cursor.com/docs/sdk/typescript redirects to docs.grok.com/build/agents-window/sdk/typescript, "Grok Build TypeScript SDK"),
-// and tecadrise.ai/terms (company terms and privacy, "Last Updated: January 2025", Chrome-extension section March 2026, no TecAdRiseBot section).
+// and tecadrise.ai/terms (company terms and privacy, heading dated January 2025, Chrome-extension section March 2026, no TecAdRiseBot section).
 // Last upstream update 2026-12-17 (v0.1.16: tag, installer metadata, last commit f1ff7dac) => no stale warning.
 // Product page lags the repo: it still says "no auth" on the control plane, Cursor-only, bundled Playwright/AgentMail; README/CHANGELOG (0.1.13 Bearer tokens, 0.1.7 BYOK) differ.
 // cursor.com/pricing redirects to grok.com/pricing (no Cursor plan prices), so no Cursor price is stated.
@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Is TecAdRiseBot?',
         content: [
           '**TecAdRiseBot is a desktop control room for AI agents: each agent is a named profile with its own model, a sticky instruction block called a Soul, MCP servers, a workspace folder and a schedule.** Per the README, agents can also run step workflows in which a Runner agent does each step, the app runs hard checks and an Owner agent reviews the result. The stack is Electron, React and TypeScript, with the Cursor TypeScript SDK or a bring-your-own-key route, and the repository describes it as a free open-source alternative to Grok Bot.',
-          'The maker is TecAdRise, whose product page gives a Polish business address and registration numbers; the repository lists "TecAdRise" as author and the LICENSE names "© 2026 TecAdRise". The site names no founder. The product page says the app is independent software and not an official Grok or xAI product.',
+          'The maker is TecAdRise, whose product page gives a Polish business address and registration numbers; the repository lists "TecAdRise" as author and the LICENSE names "© 2026 TecAdRise". The site names no founder. According to the product page, it is not an official Grok or xAI product and has no affiliation with them.',
         ],
       },
       getIt: {
@@ -211,7 +211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'What stays on the PC, per the README: the chat database, agent configuration, memory, workspaces and the token table. API keys, sandbox tokens and the control-plane token sit in an encrypted secrets.bin using Electron safeStorage, and the changelog for 0.1.8 says the file is not written in plaintext if OS encryption is unavailable. The README says the app contacts tecadrise.ai at startup to read latest.json and look for a newer installer.',
           'The control API listens on 127.0.0.1 port 8787. Since 0.1.13 (12 December 2026) every call except the health probe needs a role-scoped Bearer token and passes Host and Origin checks, per docs/control-plane.md in the repository; the product page, read on 22 December 2026, still says "no auth", which differs from the repository. The 0.1.16 changelog lists further security fixes for tokens, image handling and redirects.',
           'Agents can act on the PC. The README and docs describe local shell and file tools for agents with Sandbox off; ARCHITECTURE.md tells agents to write only in their workspace, which is an instruction to the agent, not a technical limit PromptQuorum could confirm. The optional sandbox runs commands in a microVM through sandbox-mcp (MIT, repository created 6 December 2026); its README lists Linux with KVM as a requirement and the app connects by server address, TLS fingerprint and admin key, so the microVM is not part of the Windows installer. PromptQuorum did not check whether sandbox-mcp can run on the same Windows PC.',
-          'The only policy the site links is a company-wide "Terms of Service & Privacy Policy" at tecadrise.ai/terms, headed "Last Updated: January 2025", with a separate section for a Chrome extension dated March 2026. PromptQuorum found no section on TecAdRiseBot there on 22 December 2026, so it does not describe the app\'s data flow. It names TecAdRise, Wysoka, Poland as service provider and data controller, states that the terms are governed by Polish law and refers complaints to the Polish data protection authority (UODO).',
+          'The only policy the site links is a company-wide "Terms of Service & Privacy Policy" at tecadrise.ai/terms, whose heading is dated "January 2025", with a separate section for a Chrome extension dated March 2026. PromptQuorum found no section on TecAdRiseBot there on 22 December 2026, so it does not describe the app\'s data flow. It names TecAdRise, Wysoka, Poland as service provider and data controller, states that the terms are governed by Polish law and refers complaints to the Polish data protection authority (UODO).',
         ],
         callouts: [
           {
@@ -319,7 +319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Installer metadata (latest.json)](https://tecadrise.ai/downloads/tecadrisebot/latest.json) — version 0.1.16, release time 17 December 2026 and SHA-256, read on 22 December 2026.',
           '[sandbox-mcp on GitHub](https://github.com/tecadrise-ai/sandbox-mcp) — the maker\'s separate sandbox server (MIT), read on 22 December 2026.',
           '[Grok Build TypeScript SDK documentation](https://docs.grok.com/build/agents-window/sdk/typescript) — inference, API keys and billing; the former Cursor address redirected here on 22 December 2026.',
-          '[TecAdRise terms and privacy page](https://tecadrise.ai/terms) — company-wide policy headed "Last Updated: January 2025", read on 22 December 2026.',
+          '[TecAdRise terms and privacy page](https://tecadrise.ai/terms) — company-wide policy whose heading is dated "January 2025", read on 22 December 2026.',
           'Statements and page review from the maker (Chris, TecAdRise) sent to PromptQuorum on 28 October 2026 — the "Why we built it" and "On local LLMs and Cursor" quotes, the product, GitHub and demo-video links, and the maker\'s approval of the 28 October 2026 version of this page; not independently verified.',
         ],
       },
@@ -555,7 +555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Laut README bleiben auf dem PC: die Chat-Datenbank, die Agentenkonfiguration, das Gedächtnis, die Arbeitsbereiche und die Token-Tabelle. API-Schlüssel, Sandbox-Token und das Token der Control Plane liegen in einer verschlüsselten secrets.bin mit Electron safeStorage; laut Changelog zu 0.1.8 wird die Datei nicht im Klartext geschrieben, wenn die Verschlüsselung des Betriebssystems fehlt. Laut README kontaktiert die App beim Start tecadrise.ai, um latest.json zu lesen und nach einem neueren Installer zu suchen.',
           'Die Steuer-API lauscht auf 127.0.0.1, Port 8787. Seit 0.1.13 (12. Dezember 2026) verlangt jeder Aufruf außer der Health-Abfrage ein rollenbezogenes Bearer-Token und durchläuft Host- und Origin-Prüfungen, so docs/control-plane.md im Repository; die Produktseite, gelesen am 22. Dezember 2026, sagt weiterhin „no auth“, was vom Repository abweicht. Der Changelog zu 0.1.16 nennt weitere Sicherheitskorrekturen bei Token, Bildverarbeitung und Weiterleitungen.',
           'Agenten können auf dem PC handeln. README und Doku beschreiben lokale Shell- und Dateiwerkzeuge für Agenten ohne Sandbox; ARCHITECTURE.md weist Agenten an, nur in ihrem Arbeitsbereich zu schreiben, was eine Anweisung an den Agenten ist, keine technische Grenze, die PromptQuorum bestätigen konnte. Die optionale Sandbox führt Befehle über sandbox-mcp (MIT, Repository am 6. Dezember 2026 angelegt) in einer MicroVM aus; dessen README nennt Linux mit KVM als Voraussetzung, und die App verbindet sich per Serveradresse, TLS-Fingerabdruck und Admin-Schlüssel, die MicroVM ist also nicht Teil des Windows-Installers. PromptQuorum hat nicht geprüft, ob sandbox-mcp auf demselben Windows-PC laufen kann.',
-          'Die einzige Richtlinie, die die Website verlinkt, sind die unternehmensweiten „Terms of Service & Privacy Policy“ unter tecadrise.ai/terms mit der Kopfzeile „Last Updated: January 2025“ und einem eigenen Abschnitt zu einer Chrome-Erweiterung vom März 2026. PromptQuorum fand dort am 22. Dezember 2026 keinen Abschnitt zu TecAdRiseBot; die Richtlinie beschreibt also den Datenfluss der App nicht. Sie nennt TecAdRise, Wysoka, Polen als Diensteanbieter und Verantwortlichen, bestimmt polnisches Recht für die Bedingungen und verweist Beschwerden an die polnische Datenschutzbehörde (UODO).',
+          'Die einzige Richtlinie, die die Website verlinkt, sind die unternehmensweiten „Terms of Service & Privacy Policy“ unter tecadrise.ai/terms mit der Datumsangabe „January 2025“ in der Kopfzeile und einem eigenen Abschnitt zu einer Chrome-Erweiterung vom März 2026. PromptQuorum fand dort am 22. Dezember 2026 keinen Abschnitt zu TecAdRiseBot; die Richtlinie beschreibt also den Datenfluss der App nicht. Sie nennt TecAdRise, Wysoka, Polen als Diensteanbieter und Verantwortlichen, bestimmt polnisches Recht für die Bedingungen und verweist Beschwerden an die polnische Datenschutzbehörde (UODO).',
         ],
         callouts: [
           {
@@ -663,7 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Installer-Metadaten (latest.json)](https://tecadrise.ai/downloads/tecadrisebot/latest.json) — Version 0.1.16, Veröffentlichungszeit 17. Dezember 2026 und SHA-256, gelesen am 22. Dezember 2026.',
           '[sandbox-mcp auf GitHub](https://github.com/tecadrise-ai/sandbox-mcp) — der separate Sandbox-Server des Herstellers (MIT), gelesen am 22. Dezember 2026.',
           '[Dokumentation des Grok Build TypeScript SDK](https://docs.grok.com/build/agents-window/sdk/typescript) — Inferenz, API-Schlüssel und Abrechnung; die frühere Cursor-Adresse leitete am 22. Dezember 2026 hierher weiter.',
-          '[Seite mit Bedingungen und Datenschutz von TecAdRise](https://tecadrise.ai/terms) — unternehmensweite Richtlinie mit der Kopfzeile „Last Updated: January 2025“, gelesen am 22. Dezember 2026.',
+          '[Seite mit Bedingungen und Datenschutz von TecAdRise](https://tecadrise.ai/terms) — unternehmensweite Richtlinie mit der Datumsangabe „January 2025“ in der Kopfzeile, gelesen am 22. Dezember 2026.',
           'Aussagen und Seitenprüfung des Herstellers (Chris, TecAdRise) an PromptQuorum vom 28. Oktober 2026 — die Zitate „Warum wir es gebaut haben“ und „Zu lokalen LLMs und Cursor“, die Links zu Produktseite, GitHub und Demo-Video sowie die Zustimmung des Herstellers zur Fassung dieser Seite vom 28. Oktober 2026; nicht unabhängig überprüft.',
         ],
       },
@@ -711,7 +711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows 10/11 PC'],
     leadAnswerBlock:
-      '**TecAdRiseBot es una app de escritorio gratuita para Windows, con licencia MIT, que ejecuta agentes de IA con nombre, memoria, herramientas MCP y programación; la versión 0.1.16 (17 de diciembre de 2026) tiene instalador, pero sus vías de modelo documentadas son servicios alojados: una clave de API de Cursor o una clave propia de un proveedor.**',
+      '**TecAdRiseBot es una app de escritorio gratuita con licencia MIT para Windows que ejecuta agentes de IA con nombre, memoria, MCP y programación; la versión 0.1.16 (17 de diciembre de 2026) trae instalador, pero según su README los modelos son servicios alojados: clave de Cursor o propia.**',
     quickAnswerTop: {
       es: {
         question: '¿Es TecAdRiseBot una app de LLM local?',
@@ -867,7 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Según el README, en el PC se quedan la base de datos del chat, la configuración de los agentes, la memoria, los espacios de trabajo y la tabla de tokens. Las claves de API, los tokens del sandbox y el token del control plane se guardan en un secrets.bin cifrado con Electron safeStorage, y el changelog de 0.1.8 dice que el archivo no se escribe en texto plano si no hay cifrado del sistema operativo. Según el README, la app contacta con tecadrise.ai al iniciarse para leer latest.json y buscar un instalador más reciente.',
           'La API de control escucha en 127.0.0.1, puerto 8787. Desde la 0.1.13 (12 de diciembre de 2026) toda llamada, salvo la comprobación de salud, necesita un token Bearer por rol y pasa comprobaciones de Host y Origin, según docs/control-plane.md del repositorio; la página del producto, leída el 22 de diciembre de 2026, sigue diciendo "no auth", lo que difiere del repositorio. El changelog de 0.1.16 lista más correcciones de seguridad sobre tokens, manejo de imágenes y redirecciones.',
           'Los agentes pueden actuar en el PC. El README y la documentación describen herramientas locales de shell y archivos para agentes sin Sandbox; ARCHITECTURE.md indica a los agentes que escriban solo en su espacio de trabajo, lo cual es una instrucción al agente, no un límite técnico que PromptQuorum pudiera confirmar. El sandbox opcional ejecuta comandos en una microVM mediante sandbox-mcp (MIT, repositorio creado el 6 de diciembre de 2026); su README indica Linux con KVM como requisito y la app se conecta por dirección del servidor, huella TLS y clave de administrador, así que la microVM no forma parte del instalador de Windows. PromptQuorum no comprobó si sandbox-mcp puede ejecutarse en el mismo PC con Windows.',
-          'La única política que enlaza el sitio son los "Terms of Service & Privacy Policy" de la empresa en tecadrise.ai/terms, con el encabezado "Last Updated: January 2025" y una sección aparte para una extensión de Chrome fechada en marzo de 2026. PromptQuorum no encontró allí ninguna sección sobre TecAdRiseBot el 22 de diciembre de 2026, así que no describe el flujo de datos de la app. Nombra a TecAdRise, Wysoka, Polonia, como proveedor del servicio y responsable del tratamiento, indica que las condiciones se rigen por la ley polaca y remite las reclamaciones a la autoridad polaca de protección de datos (UODO).',
+          'La única política que enlaza el sitio son los "Terms of Service & Privacy Policy" de la empresa en tecadrise.ai/terms, con la fecha "January 2025" en el encabezado y una sección aparte para una extensión de Chrome fechada en marzo de 2026. PromptQuorum no encontró allí ninguna sección sobre TecAdRiseBot el 22 de diciembre de 2026, así que no describe el flujo de datos de la app. Nombra a TecAdRise, Wysoka, Polonia, como proveedor del servicio y responsable del tratamiento, indica que las condiciones se rigen por la ley polaca y remite las reclamaciones a la autoridad polaca de protección de datos (UODO).',
         ],
         callouts: [
           {
@@ -975,7 +975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Metadatos del instalador (latest.json)](https://tecadrise.ai/downloads/tecadrisebot/latest.json) — versión 0.1.16, hora de publicación del 17 de diciembre de 2026 y SHA-256, leídos el 22 de diciembre de 2026.',
           '[sandbox-mcp en GitHub](https://github.com/tecadrise-ai/sandbox-mcp) — el servidor de sandbox aparte del fabricante (MIT), leído el 22 de diciembre de 2026.',
           '[Documentación del Grok Build TypeScript SDK](https://docs.grok.com/build/agents-window/sdk/typescript) — inferencia, claves de API y facturación; la antigua dirección de Cursor redirigía aquí el 22 de diciembre de 2026.',
-          '[Página de condiciones y privacidad de TecAdRise](https://tecadrise.ai/terms) — política de la empresa con el encabezado "Last Updated: January 2025", leída el 22 de diciembre de 2026.',
+          '[Página de condiciones y privacidad de TecAdRise](https://tecadrise.ai/terms) — política de la empresa con la fecha "January 2025" en el encabezado, leída el 22 de diciembre de 2026.',
           'Declaraciones y revisión de la página por parte del fabricante (Chris, TecAdRise) enviadas a PromptQuorum el 28 de octubre de 2026 — las citas "Por qué lo creamos" y "Sobre los LLM locales y Cursor", los enlaces del producto, de GitHub y del vídeo de demostración, y la aprobación del fabricante de la versión de esta página del 28 de octubre de 2026; no verificadas de forma independiente.',
         ],
       },
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows 10/11 PC'],
     leadAnswerBlock:
-      '**TecAdRiseBot est une application de bureau gratuite pour Windows, sous licence MIT, qui fait tourner des agents IA nommés avec mémoire, outils MCP et planification ; la version 0.1.16 (17 décembre 2026) a un installateur, mais ses voies de modèle documentées sont des services hébergés, une clé d\'API Cursor ou une clé personnelle chez un fournisseur.**',
+      '**TecAdRiseBot est une application de bureau gratuite sous licence MIT pour Windows qui exécute des agents IA nommés avec mémoire, MCP et planification ; la version 0.1.16 (17 décembre 2026) a un installateur, mais selon son README les modèles sont hébergés : clé Cursor ou personnelle.**',
     quickAnswerTop: {
       fr: {
         question: 'TecAdRiseBot est-elle une application de LLM local ?',
@@ -1179,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Selon le README, restent sur le PC : la base de données du chat, la configuration des agents, la mémoire, les espaces de travail et le tableau de tokens. Les clés d\'API, les jetons de sandbox et le jeton du control plane sont stockés dans un secrets.bin chiffré avec Electron safeStorage, et le changelog de la 0.1.8 indique que le fichier n\'est pas écrit en clair si le chiffrement du système est indisponible. Selon le README, l\'application contacte tecadrise.ai au démarrage pour lire latest.json et chercher un installateur plus récent.',
           'L\'API de contrôle écoute sur 127.0.0.1, port 8787. Depuis la 0.1.13 (12 décembre 2026), chaque appel, hors sonde de santé, exige un jeton Bearer par rôle et passe des contrôles Host et Origin, d\'après docs/control-plane.md du dépôt ; la page produit, lue le 22 décembre 2026, dit toujours « no auth », ce qui diffère du dépôt. Le changelog de la 0.1.16 liste d\'autres correctifs de sécurité sur les jetons, le traitement des images et les redirections.',
           'Les agents peuvent agir sur le PC. Le README et la documentation décrivent des outils locaux de shell et de fichiers pour les agents sans Sandbox ; ARCHITECTURE.md demande aux agents d\'écrire uniquement dans leur espace de travail, ce qui est une consigne donnée à l\'agent, pas une limite technique que PromptQuorum ait pu confirmer. Le sandbox optionnel exécute les commandes dans une microVM via sandbox-mcp (MIT, dépôt créé le 6 décembre 2026) ; son README indique Linux avec KVM comme prérequis et l\'application s\'y connecte par adresse de serveur, empreinte TLS et clé d\'administration, de sorte que la microVM ne fait pas partie de l\'installateur Windows. PromptQuorum n\'a pas vérifié si sandbox-mcp peut tourner sur le même PC Windows.',
-          'La seule politique que le site lie est les « Terms of Service & Privacy Policy » de la société sur tecadrise.ai/terms, titrés « Last Updated: January 2025 », avec une section distincte pour une extension Chrome datée de mars 2026. PromptQuorum n\'y a trouvé aucune section sur TecAdRiseBot le 22 décembre 2026 ; elle ne décrit donc pas le flux de données de l\'application. Elle nomme TecAdRise, Wysoka, Pologne, comme prestataire et responsable du traitement, soumet les conditions au droit polonais et renvoie les réclamations à l\'autorité polonaise de protection des données (UODO).',
+          'La seule politique que le site lie est les « Terms of Service & Privacy Policy » de la société sur tecadrise.ai/terms, dont l\'en-tête porte la date « January 2025 », avec une section distincte pour une extension Chrome datée de mars 2026. PromptQuorum n\'y a trouvé aucune section sur TecAdRiseBot le 22 décembre 2026 ; elle ne décrit donc pas le flux de données de l\'application. Elle nomme TecAdRise, Wysoka, Pologne, comme prestataire et responsable du traitement, soumet les conditions au droit polonais et renvoie les réclamations à l\'autorité polonaise de protection des données (UODO).',
         ],
         callouts: [
           {
@@ -1287,7 +1287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Métadonnées de l\'installateur (latest.json)](https://tecadrise.ai/downloads/tecadrisebot/latest.json) — version 0.1.16, heure de publication du 17 décembre 2026 et SHA-256, lus le 22 décembre 2026.',
           '[sandbox-mcp sur GitHub](https://github.com/tecadrise-ai/sandbox-mcp) — le serveur de sandbox distinct de l\'éditeur (MIT), lu le 22 décembre 2026.',
           '[Documentation du Grok Build TypeScript SDK](https://docs.grok.com/build/agents-window/sdk/typescript) — inférence, clés d\'API et facturation ; l\'ancienne adresse Cursor redirigeait ici le 22 décembre 2026.',
-          '[Page de conditions et de confidentialité de TecAdRise](https://tecadrise.ai/terms) — politique de la société titrée « Last Updated: January 2025 », lue le 22 décembre 2026.',
+          '[Page de conditions et de confidentialité de TecAdRise](https://tecadrise.ai/terms) — politique de la société dont l\'en-tête porte la date « January 2025 », lue le 22 décembre 2026.',
           'Déclarations et relecture de la page par l\'éditeur (Chris, TecAdRise) envoyées à PromptQuorum le 28 octobre 2026 — les citations « Pourquoi nous l\'avons créée » et « À propos des LLM locaux et de Cursor », les liens vers le produit, GitHub et la vidéo de démonstration, et l\'approbation par l\'éditeur de la version de cette page du 28 octobre 2026 ; non vérifiées de façon indépendante.',
         ],
       },
@@ -1491,7 +1491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'READMEによると、チャットデータベース、エージェント設定、メモリ、ワークスペース、トークン表はPC上に残ります。APIキー、サンドボックストークン、制御プレーンのトークンは、Electron safeStorageで暗号化されたsecrets.binに保存されます。バージョン0.1.8の変更履歴は、OSの暗号化が使えない場合にファイルを平文で書き込まないと述べています。READMEによると、アプリは起動時にtecadrise.aiへlatest.jsonを取りに行き、新しいインストーラーがないか確認します。',
           '制御APIは127.0.0.1のポート8787で待ち受けます。リポジトリのdocs/control-plane.mdによると、バージョン0.1.13（2026年12月12日）以降は、ヘルスプローブを除くすべての呼び出しにロール別のBearerトークンが必要で、HostとOriginのチェックも通ります。2026年12月22日に読み取った製品ページはいまも「no auth」と述べており、リポジトリとは食い違っています。0.1.16の変更履歴には、トークン、画像処理、リダイレクトに関するセキュリティ修正が追加で並んでいます。',
           'エージェントはPC上で操作を実行できます。READMEとドキュメントは、Sandboxを使わないエージェント向けにローカルのシェルとファイルのツールを説明しています。ARCHITECTURE.mdはエージェントに自分のワークスペースにだけ書き込むよう指示していますが、これはエージェントへの指示であり、PromptQuorumが確認できた技術的な制限ではありません。任意のサンドボックスは、sandbox-mcp（MIT、リポジトリは2026年12月6日に作成）を通じてmicroVM内でコマンドを実行します。そのREADMEは前提条件をKVM付きのLinuxとしており、アプリはサーバーアドレス、TLSフィンガープリント、管理キーで接続するため、microVMはWindowsインストーラーには含まれません。sandbox-mcpが同じWindows PCで動くかどうかは、PromptQuorumでは確認していません。',
-          'サイトがリンクする唯一のポリシーは、tecadrise.ai/termsにある会社の「Terms of Service & Privacy Policy」で、見出しは「Last Updated: January 2025」、2026年3月付のChrome拡張機能の節が別にあります。2026年12月22日の時点で、PromptQuorumはTecAdRiseBotの節を見つけられなかったため、このページはアプリのデータの流れを説明するものではありません。同ページはポーランドのWysokaにあるTecAdRiseを提供者・管理者とし、利用規約にポーランド法を適用し、苦情はポーランドのデータ保護当局（UODO）に申し立てるよう案内しています。',
+          'サイトがリンクする唯一のポリシーは、tecadrise.ai/termsにある会社の「Terms of Service & Privacy Policy」で、見出しの日付は「January 2025」で、2026年3月付のChrome拡張機能の節が別にあります。2026年12月22日の時点で、PromptQuorumはTecAdRiseBotの節を見つけられなかったため、このページはアプリのデータの流れを説明するものではありません。同ページはポーランドのWysokaにあるTecAdRiseを提供者・管理者とし、利用規約にポーランド法を適用し、苦情はポーランドのデータ保護当局（UODO）に申し立てるよう案内しています。',
         ],
         callouts: [
           {
@@ -1599,7 +1599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[インストーラーのメタデータ（latest.json）](https://tecadrise.ai/downloads/tecadrisebot/latest.json) — バージョン0.1.16、2026年12月17日の公開時刻、SHA-256。2026年12月22日に読み取り。',
           '[GitHub上のsandbox-mcp](https://github.com/tecadrise-ai/sandbox-mcp) — 開発元の別サンドボックスサーバー（MIT）。2026年12月22日に読み取り。',
           '[Grok Build TypeScript SDKドキュメント](https://docs.grok.com/build/agents-window/sdk/typescript) — 推論、APIキー、課金。2026年12月22日に旧Cursorのアドレスがここへリダイレクトされました。',
-          '[TecAdRiseの利用規約とプライバシーポリシー](https://tecadrise.ai/terms) — 「Last Updated: January 2025」の見出しが付いた会社のポリシー。2026年12月22日に読み取り。',
+          '[TecAdRiseの利用規約とプライバシーポリシー](https://tecadrise.ai/terms) — 見出しの日付が「January 2025」の会社のポリシー。2026年12月22日に読み取り。',
           '開発元（Chris、TecAdRise）が2026年10月28日にPromptQuorumへ送った説明とページ確認 — 「開発の経緯」と「ローカルLLMとCursorについて」の引用、製品・GitHub・デモ動画へのリンク、2026年10月28日版の本ページへの承認。独立した検証はしていません。',
         ],
       },
@@ -1647,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows 10/11 PC'],
     leadAnswerBlock:
-      '**O TecAdRiseBot é um aplicativo de desktop gratuito para Windows, com licença MIT, que executa agentes de IA nomeados com memória, ferramentas MCP e agendamento; a versão 0.1.16 (17 de dezembro de 2026) tem instalador, mas seus caminhos de modelo documentados são serviços hospedados, uma chave de API do Cursor ou uma chave própria de um provedor.**',
+      '**O TecAdRiseBot é um aplicativo de desktop gratuito com licença MIT para Windows que executa agentes de IA nomeados com memória, MCP e agendamento; a versão 0.1.16 (17 de dezembro de 2026) tem instalador, mas segundo seu README os modelos são hospedados: chave do Cursor ou própria.**',
     quickAnswerTop: {
       pt: {
         question: 'O TecAdRiseBot é um aplicativo de LLM local?',
@@ -1803,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Segundo o README, ficam no PC o banco de dados do chat, a configuração dos agentes, a memória, os espaços de trabalho e a tabela de tokens. As chaves de API, os tokens de sandbox e o token do control plane ficam em um secrets.bin criptografado com o Electron safeStorage, e o changelog da 0.1.8 afirma que o arquivo não é gravado em texto simples se a criptografia do sistema não estiver disponível. Segundo o README, o aplicativo consulta o tecadrise.ai ao iniciar para ler o latest.json e procurar um instalador mais novo.',
           'A API de controle escuta em 127.0.0.1, porta 8787. Desde a 0.1.13 (12 de dezembro de 2026), toda chamada, exceto a sonda de saúde, exige um token Bearer por papel e passa por verificações de Host e Origin, conforme o docs/control-plane.md do repositório; a página do produto, lida em 22 de dezembro de 2026, ainda diz "no auth", o que difere do repositório. O changelog da 0.1.16 lista outras correções de segurança em tokens, tratamento de imagens e redirecionamentos.',
           'Os agentes podem agir no PC. O README e a documentação descrevem ferramentas locais de shell e arquivos para agentes sem Sandbox; o ARCHITECTURE.md orienta os agentes a gravar apenas no próprio espaço de trabalho, o que é uma instrução ao agente, não um limite técnico que a PromptQuorum tenha conseguido confirmar. O sandbox opcional executa comandos em uma microVM por meio do sandbox-mcp (MIT, repositório criado em 6 de dezembro de 2026); o README dele indica Linux com KVM como pré-requisito e o aplicativo se conecta por endereço de servidor, impressão digital TLS e chave de administrador, de modo que a microVM não faz parte do instalador Windows. A PromptQuorum não verificou se o sandbox-mcp pode rodar no mesmo PC com Windows.',
-          'A única política que o site vincula são os "Terms of Service & Privacy Policy" da empresa em tecadrise.ai/terms, com o título "Last Updated: January 2025", com uma seção separada para uma extensão do Chrome datada de março de 2026. A PromptQuorum não encontrou ali nenhuma seção sobre o TecAdRiseBot em 22 de dezembro de 2026, portanto ela não descreve o fluxo de dados do aplicativo. Ela cita a TecAdRise, Wysoka, Polônia, como prestadora e controladora, submete os termos à lei polonesa e encaminha reclamações à autoridade polonesa de proteção de dados (UODO).',
+          'A única política que o site vincula são os "Terms of Service & Privacy Policy" da empresa em tecadrise.ai/terms, com a data "January 2025" no título, com uma seção separada para uma extensão do Chrome datada de março de 2026. A PromptQuorum não encontrou ali nenhuma seção sobre o TecAdRiseBot em 22 de dezembro de 2026, portanto ela não descreve o fluxo de dados do aplicativo. Ela cita a TecAdRise, Wysoka, Polônia, como prestadora e controladora, submete os termos à lei polonesa e encaminha reclamações à autoridade polonesa de proteção de dados (UODO).',
         ],
         callouts: [
           {
@@ -1911,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Metadados do instalador (latest.json)](https://tecadrise.ai/downloads/tecadrisebot/latest.json) — versão 0.1.16, horário de publicação de 17 de dezembro de 2026 e SHA-256, lidos em 22 de dezembro de 2026.',
           '[sandbox-mcp no GitHub](https://github.com/tecadrise-ai/sandbox-mcp) — o servidor de sandbox separado da desenvolvedora (MIT), lido em 22 de dezembro de 2026.',
           '[Documentação do Grok Build TypeScript SDK](https://docs.grok.com/build/agents-window/sdk/typescript) — inferência, chaves de API e cobrança; o endereço antigo do Cursor redirecionava para cá em 22 de dezembro de 2026.',
-          '[Termos e privacidade da TecAdRise](https://tecadrise.ai/terms) — política da empresa com o título "Last Updated: January 2025", lida em 22 de dezembro de 2026.',
+          '[Termos e privacidade da TecAdRise](https://tecadrise.ai/terms) — política da empresa com a data "January 2025" no título, lida em 22 de dezembro de 2026.',
           'Declarações e revisão da página pela desenvolvedora (Chris, TecAdRise) enviadas à PromptQuorum em 28 de outubro de 2026 — as citações "Por que o criamos" e "Sobre LLMs locais e o Cursor", os links para o produto, o GitHub e o vídeo de demonstração e a aprovação da versão desta página de 28 de outubro de 2026; não verificadas de forma independente.',
         ],
       },
@@ -2115,7 +2115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'بحسب README تبقى على الحاسوب قاعدة بيانات المحادثات وإعدادات الوكلاء والذاكرة ومساحات العمل وجدول الرموز. وتُخزَّن مفاتيح API ورموز العزل ورمز لوحة التحكم في ملف secrets.bin مشفّر بـ Electron safeStorage، ويذكر سجل التغييرات للإصدار 0.1.8 أن الملف لا يُكتب كنص صريح إذا تعذّر تشفير النظام. وبحسب README يتصل التطبيق عند التشغيل بـ tecadrise.ai لقراءة latest.json والبحث عن مثبّت أحدث.',
           'تستمع واجهة التحكم على 127.0.0.1 عند المنفذ 8787. ومنذ الإصدار 0.1.13 (12 ديسمبر 2026) يتطلب كل استدعاء، عدا فحص الصحة، رمز Bearer حسب الدور ويمر بفحوصات Host وOrigin، بحسب ملف docs/control-plane.md في المستودع؛ أما صفحة المنتج التي قُرئت في 22 ديسمبر 2026 فما زالت تقول «no auth»، وهذا يختلف عن المستودع. ويسرد سجل التغييرات للإصدار 0.1.16 إصلاحات أمنية إضافية في الرموز ومعالجة الصور وإعادة التوجيه.',
           'يمكن للوكلاء التصرف على الحاسوب. يصف README والوثائق أدوات صدفة وملفات محلية للوكلاء الذين لا يستخدمون Sandbox؛ ويوجّه ARCHITECTURE.md الوكلاء إلى الكتابة في مساحة عملهم فقط، وهذا تعليمات للوكيل لا حدًّا تقنيًا تمكنت PromptQuorum من تأكيده. وينفّذ العزل الاختياري الأوامر داخل آلة microVM عبر sandbox-mcp (MIT، أُنشئ مستودعه في 6 ديسمبر 2026)، ويذكر README الخاص به Linux مع KVM شرطًا مسبقًا، ويتصل التطبيق به بعنوان الخادم وبصمة TLS ومفتاح المسؤول، ولذلك لا تكون الآلة المعزولة جزءًا من مثبّت Windows. ولم تتحقق PromptQuorum من إمكانية تشغيل sandbox-mcp على حاسوب Windows نفسه.',
-          'السياسة الوحيدة التي يربطها الموقع هي «Terms of Service & Privacy Policy» الخاصة بالشركة على tecadrise.ai/terms بعنوان «Last Updated: January 2025»، وفيها قسم منفصل لإضافة Chrome مؤرخ في مارس 2026. ولم تعثر PromptQuorum فيها على أي قسم عن TecAdRiseBot في 22 ديسمبر 2026، فهي لا تصف تدفق بيانات التطبيق. وتسمّي TecAdRise في Wysoka ببولندا مزوّدًا ومتحكمًا، وتخضع الشروط للقانون البولندي، وتحيل الشكاوى إلى هيئة حماية البيانات البولندية (UODO).',
+          'السياسة الوحيدة التي يربطها الموقع هي «Terms of Service & Privacy Policy» الخاصة بالشركة على tecadrise.ai/terms وتاريخ عنوانها «January 2025»، وفيها قسم منفصل لإضافة Chrome مؤرخ في مارس 2026. ولم تعثر PromptQuorum فيها على أي قسم عن TecAdRiseBot في 22 ديسمبر 2026، فهي لا تصف تدفق بيانات التطبيق. وتسمّي TecAdRise في Wysoka ببولندا مزوّدًا ومتحكمًا، وتخضع الشروط للقانون البولندي، وتحيل الشكاوى إلى هيئة حماية البيانات البولندية (UODO).',
         ],
         callouts: [
           {
@@ -2223,7 +2223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[بيانات المثبّت (latest.json)](https://tecadrise.ai/downloads/tecadrisebot/latest.json) — الإصدار 0.1.16 ووقت النشر في 17 ديسمبر 2026 وقيمة SHA-256، قُرئت في 22 ديسمبر 2026.',
           '[sandbox-mcp على GitHub](https://github.com/tecadrise-ai/sandbox-mcp) — خادم العزل المنفصل لدى الجهة المطوّرة (MIT)، قُرئ في 22 ديسمبر 2026.',
           '[وثائق Grok Build TypeScript SDK](https://docs.grok.com/build/agents-window/sdk/typescript) — الاستدلال ومفاتيح API والفوترة؛ وكان عنوان Cursor القديم يحوّل إليها في 22 ديسمبر 2026.',
-          '[شروط TecAdRise وسياسة الخصوصية](https://tecadrise.ai/terms) — سياسة الشركة بعنوان «Last Updated: January 2025»، قُرئت في 22 ديسمبر 2026.',
+          '[شروط TecAdRise وسياسة الخصوصية](https://tecadrise.ai/terms) — سياسة الشركة وتاريخ عنوانها «January 2025»، قُرئت في 22 ديسمبر 2026.',
           'إفادات الجهة المطوّرة ومراجعتها للصفحة (Chris، TecAdRise) المرسلة إلى PromptQuorum في 28 أكتوبر 2026 — الاقتباسان «لماذا بنيناه» و«حول نماذج LLM المحلية وCursor» وروابط المنتج وGitHub والفيديو التوضيحي وموافقة المطوّر على نسخة هذه الصفحة المؤرخة في 28 أكتوبر 2026؛ دون تحقق مستقل.',
         ],
       },
@@ -2427,7 +2427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '据 README，聊天数据库、智能体配置、记忆、工作区和令牌表留在电脑上。API 密钥、沙箱令牌和控制平面令牌保存在由 Electron safeStorage 加密的 secrets.bin 中，0.1.8 版更新日志称，若系统加密不可用，该文件不会以明文写入。据 README，应用启动时会联系 tecadrise.ai 读取 latest.json，查找更新的安装程序。',
           '控制 API 监听 127.0.0.1 的 8787 端口。据仓库的 docs/control-plane.md，自 0.1.13 版（2026 年 12 月 12 日）起，除健康探测外的每次调用都需要按角色划分的 Bearer 令牌，并通过 Host 和 Origin 检查；2026 年 12 月 22 日读取的产品页面仍写着 "no auth"，与仓库不一致。0.1.16 版更新日志还列出了涉及令牌、图像处理和重定向的其他安全修复。',
           '智能体可以在电脑上执行操作。README 和文档描述了未启用 Sandbox 的智能体可使用本地 shell 和文件工具；ARCHITECTURE.md 要求智能体只写入自己的工作区，这是对智能体的指示，而不是 PromptQuorum 能够确认的技术限制。可选沙箱通过 sandbox-mcp（MIT，仓库创建于 2026 年 12 月 6 日）在 microVM 中执行命令；其 README 的前提条件是带 KVM 的 Linux，应用通过服务器地址、TLS 指纹和管理密钥连接，所以 microVM 不包含在 Windows 安装程序中。PromptQuorum 没有核实 sandbox-mcp 能否在同一台 Windows 电脑上运行。',
-          '网站链接的唯一政策是 tecadrise.ai/terms 上的公司 "Terms of Service & Privacy Policy"，标题为 "Last Updated: January 2025"，另有一节专门针对日期为 2026 年 3 月的 Chrome 扩展。2026 年 12 月 22 日，PromptQuorum 没有在其中找到关于 TecAdRiseBot 的章节，所以它并未描述该应用的数据流向。它把位于波兰 Wysoka 的 TecAdRise 列为服务提供方和数据控制方，条款适用波兰法律，并把投诉指向波兰数据保护机构（UODO）。',
+          '网站链接的唯一政策是 tecadrise.ai/terms 上的公司 "Terms of Service & Privacy Policy"，标题日期为 "January 2025"，另有一节专门针对日期为 2026 年 3 月的 Chrome 扩展。2026 年 12 月 22 日，PromptQuorum 没有在其中找到关于 TecAdRiseBot 的章节，所以它并未描述该应用的数据流向。它把位于波兰 Wysoka 的 TecAdRise 列为服务提供方和数据控制方，条款适用波兰法律，并把投诉指向波兰数据保护机构（UODO）。',
         ],
         callouts: [
           {
@@ -2535,7 +2535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[安装程序元数据（latest.json）](https://tecadrise.ai/downloads/tecadrisebot/latest.json) — 0.1.16 版、2026 年 12 月 17 日的发布时间和 SHA-256，于 2026 年 12 月 22 日读取。',
           '[GitHub 上的 sandbox-mcp](https://github.com/tecadrise-ai/sandbox-mcp) — 开发方独立的沙箱服务器（MIT），于 2026 年 12 月 22 日读取。',
           '[Grok Build TypeScript SDK 文档](https://docs.grok.com/build/agents-window/sdk/typescript) — 推理、API 密钥和计费；2026 年 12 月 22 日旧的 Cursor 地址会重定向到这里。',
-          '[TecAdRise 条款与隐私政策](https://tecadrise.ai/terms) — 标题为 "Last Updated: January 2025" 的公司政策，于 2026 年 12 月 22 日读取。',
+          '[TecAdRise 条款与隐私政策](https://tecadrise.ai/terms) — 标题日期为 "January 2025" 的公司政策，于 2026 年 12 月 22 日读取。',
           '开发方（Chris,TecAdRise）于 2026 年 10 月 28 日发给 PromptQuorum 的说明和对页面的审阅 — "我们为什么做它" 和 "关于本地大模型与 Cursor" 两段引文、产品、GitHub 和演示视频的链接，以及开发方对本页 2026 年 10 月 28 日版本的认可；未经独立核实。',
         ],
       },
@@ -2739,7 +2739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'README에 따르면 채팅 데이터베이스, 에이전트 설정, 메모리, 작업 공간, 토큰 표는 PC에 남습니다. API 키, 샌드박스 토큰, 제어 플레인 토큰은 Electron safeStorage로 암호화된 secrets.bin에 저장되며, 0.1.8 버전 변경 내역은 OS 암호화를 쓸 수 없을 때 파일을 평문으로 쓰지 않는다고 밝힙니다. README에 따르면 앱은 시작할 때 tecadrise.ai에 접속해 latest.json을 읽고 더 새로운 설치 프로그램이 있는지 확인합니다.',
           '제어 API는 127.0.0.1의 8787 포트에서 수신합니다. 저장소의 docs/control-plane.md에 따르면 0.1.13 버전(2026년 12월 12일)부터는 상태 확인을 제외한 모든 호출에 역할별 Bearer 토큰이 필요하고 Host와 Origin 검사를 거칩니다. 2026년 12월 22일에 읽은 제품 페이지는 여전히 "no auth"라고 적고 있어 저장소와 다릅니다. 0.1.16 버전 변경 내역에는 토큰, 이미지 처리, 리디렉션에 관한 보안 수정이 추가로 나열되어 있습니다.',
           '에이전트는 PC에서 동작을 수행할 수 있습니다. README와 문서는 Sandbox를 쓰지 않는 에이전트용 로컬 셸과 파일 도구를 설명합니다. ARCHITECTURE.md는 에이전트에게 자신의 작업 공간에만 쓰도록 지시하는데, 이것은 에이전트에 대한 지침일 뿐 PromptQuorum이 확인한 기술적 제한이 아닙니다. 선택형 샌드박스는 sandbox-mcp(MIT, 저장소는 2026년 12월 6일 생성)를 통해 microVM 안에서 명령을 실행합니다. 이 README는 사전 조건을 KVM이 있는 Linux로 적고 있고 앱은 서버 주소, TLS 지문, 관리자 키로 연결하므로, microVM은 Windows 설치 프로그램에 포함되지 않습니다. sandbox-mcp가 같은 Windows PC에서 실행될 수 있는지는 PromptQuorum이 확인하지 않았습니다.',
-          '사이트가 링크하는 유일한 정책은 tecadrise.ai/terms의 회사 "Terms of Service & Privacy Policy"이며, 제목은 "Last Updated: January 2025"이고 2026년 3월 날짜의 Chrome 확장 프로그램 섹션이 따로 있습니다. 2026년 12월 22일에 PromptQuorum은 여기서 TecAdRiseBot 관련 섹션을 찾지 못했으므로, 이 정책은 앱의 데이터 흐름을 설명하지 않습니다. 이 정책은 폴란드 Wysoka의 TecAdRise를 제공자이자 관리자로 명시하고, 약관에 폴란드 법을 적용하며, 불만은 폴란드 개인정보 보호 당국(UODO)에 제기하도록 안내합니다.',
+          '사이트가 링크하는 유일한 정책은 tecadrise.ai/terms의 회사 "Terms of Service & Privacy Policy"이며, 제목의 날짜는 "January 2025"이고 2026년 3월 날짜의 Chrome 확장 프로그램 섹션이 따로 있습니다. 2026년 12월 22일에 PromptQuorum은 여기서 TecAdRiseBot 관련 섹션을 찾지 못했으므로, 이 정책은 앱의 데이터 흐름을 설명하지 않습니다. 이 정책은 폴란드 Wysoka의 TecAdRise를 제공자이자 관리자로 명시하고, 약관에 폴란드 법을 적용하며, 불만은 폴란드 개인정보 보호 당국(UODO)에 제기하도록 안내합니다.',
         ],
         callouts: [
           {
@@ -2847,7 +2847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[설치 프로그램 메타데이터(latest.json)](https://tecadrise.ai/downloads/tecadrisebot/latest.json) — 0.1.16 버전, 2026년 12월 17일 공개 시각, SHA-256. 2026년 12월 22일 읽음.',
           '[GitHub의 sandbox-mcp](https://github.com/tecadrise-ai/sandbox-mcp) — 개발사의 별도 샌드박스 서버(MIT). 2026년 12월 22일 읽음.',
           '[Grok Build TypeScript SDK 문서](https://docs.grok.com/build/agents-window/sdk/typescript) — 추론, API 키, 청구. 2026년 12월 22일에 예전 Cursor 주소가 이곳으로 리디렉션되었습니다.',
-          '[TecAdRise 이용약관 및 개인정보 처리방침](https://tecadrise.ai/terms) — 제목이 "Last Updated: January 2025"인 회사 정책. 2026년 12월 22일 읽음.',
+          '[TecAdRise 이용약관 및 개인정보 처리방침](https://tecadrise.ai/terms) — 제목의 날짜가 "January 2025"인 회사 정책. 2026년 12월 22일 읽음.',
           '개발사(Chris, TecAdRise)가 2026년 10월 28일에 PromptQuorum에 보낸 설명과 페이지 검토 — "만든 이유"와 "로컬 LLM과 Cursor에 대하여" 인용, 제품·GitHub·데모 영상 링크, 이 페이지의 2026년 10월 28일 버전에 대한 개발사의 승인. 독립적으로 검증하지 않았습니다.',
         ],
       },

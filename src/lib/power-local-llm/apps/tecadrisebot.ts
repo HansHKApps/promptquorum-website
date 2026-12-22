@@ -8,7 +8,7 @@
 // Locality is `hybrid`, NOT `local`: the app, agent config, memory and workspaces live on the PC, but every documented model route (Cursor SDK key, or the README's
 // BYOK presets Hugging Face, OpenRouter, OpenAI, Claude, NVIDIA NIM and a custom preset) goes to a hosted service. The vendor's "runs locally" wording describes the app and its files.
 // Install: README lists the Windows 10/11 64-bit installer (latest.json) and, secondarily, git clone + npm install + npm run dev, so the tier is `installer`.
-// No founder is named on the site (the maker contact later signed as "Chris", no surname). The legal page (tecadrise.ai/terms, "Last Updated: January 2025") is the company's general
+// No founder is named on the site (the maker contact later signed as "Chris", no surname). The legal page (tecadrise.ai/terms, heading dated January 2025) is the company's general
 // website/services policy with no TecAdRiseBot section; it names TecAdRise, ul. Chabrowa 63/11, 52-200 Wysoka, Poland, Polish law and UODO, so hqCountry is PL.
 
 import type { ToolRecord } from './types'
