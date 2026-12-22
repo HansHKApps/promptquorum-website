@@ -2643,5 +2643,20 @@
     "cluster": "power-local-llm",
     "urlSlug": "bolt-diy-review",
     "url": "/power-local-llm/bolt-diy-review"
+  },
+  "weknora": {
+    "cluster": "power-local-llm",
+    "urlSlug": "weknora-review",
+    "url": "/power-local-llm/weknora-review"
+  },
+  "pandawiki": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pandawiki-review",
+    "url": "/power-local-llm/pandawiki-review"
+  },
+  "notediscovery": {
+    "cluster": "power-local-llm",
+    "urlSlug": "notediscovery-review",
+    "url": "/power-local-llm/notediscovery-review"
   }
 }
