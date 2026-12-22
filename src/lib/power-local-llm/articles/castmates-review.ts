@@ -1396,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Test de Private Mind](/fr/power-local-llm/private-mind-review) — une appli de chat hors ligne gratuite sous licence MIT pour iPhone et Android.',
           '[Test de PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — un client de chat open source et gratuit sur l\'appareil pour iOS et Android.',
           '[Test de MemoryAI](/fr/power-local-llm/memoryai-review) — une appli de chat hors ligne gratuite avec mémoire modifiable.',
-          '[Test de Pajdo](/fr/power-local-llm/pajdo-review) — un compagnon Apple Santé du même développeur, dont les questions sont traitées sur l\'iPhone.',
+          '[Avis sur Pajdo](/fr/power-local-llm/pajdo-review) — un compagnon Apple Santé du même développeur, dont les questions sont traitées sur l\'iPhone.',
           '[Test de Lyonesse](/fr/power-local-llm/lyonesse-review) — une appli de transcription et de chat de documents sur l\'appareil, du même développeur.',
           '[Les meilleures applis de LLM local pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama plus large pour iPhone.',
         ],
