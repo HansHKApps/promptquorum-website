@@ -1490,6 +1490,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/power-local-llm/perfect-memory-review,2299,3523,1431,207,62.2,9.0,0,81de98265,3cf8f8e85
 2026-12-22,batch3,/power-local-llm/pajdo-review,2576,3705,1362,233,52.9,9.0,0,7cd29941e,b39c90051
 2026-12-22,batch3,/prompt-engineering/prompt-engineering-for-developers-workflow,2286,2880,657,63,28.7,2.8,0,7cd29941e,9486f40e3
+2026-12-23,batch3,/power-local-llm/local-ai-agents-business-workflows-eu-compliance,5431,6679,5080,3832,93.5,70.6,0,fe04b9130,01a783ac8
 2026-12-22,batch3,/smart-home/home-as-energy-microgrid,2278,3420,2328,1186,102.2,52.1,0,10b24a3c5,a489ee776
 2026-12-22,batch3,/prompt-bites/local-ai-trend-local-agentic-ai,2225,2832,817,210,36.7,9.4,0,a144ec88d,1ff1c154e
 2026-12-22,batch3,/smart-home/sensor-fusion-smart-home,1866,3554,2071,383,111.0,20.5,0,a144ec88d,b31760a94
