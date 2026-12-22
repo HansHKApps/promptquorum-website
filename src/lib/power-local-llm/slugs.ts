@@ -274,6 +274,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'hanoki-review':                           'hanoki-review',
   // Voxa review — 2026-09-04
   'voxa-review':                             'voxa-review',
+  'voxtmini-review':                         'voxtmini-review',
   // Jarvis (Mac) review — 2026-09-04
   'jarvis-mac-review':                       'jarvis-mac-review',
   // Locally AI review — 2026-09-04
@@ -458,6 +459,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'notely-voice-review': 'notely-voice-review',
   'voiceink-review': 'voiceink-review',
   'macparakeet-review': 'macparakeet-review',
+  'dicta-actnow-review': 'dicta-actnow-review',
   'murmure-review': 'murmure-review',
   'voicetypr-review': 'voicetypr-review',
   'smart-second-brain-review': 'smart-second-brain-review',
@@ -513,6 +515,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'indie-ingenuity-compass-review': 'indie-ingenuity-compass-review',
   'onetrainer-review': 'onetrainer-review',
   'pr-agent-review': 'pr-agent-review',
+  'openqodex-review': 'openqodex-review',
   'fabric-review': 'fabric-review',
   'bolt-diy-review': 'bolt-diy-review',
   'librephotos-review': 'librephotos-review',
@@ -533,6 +536,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'weesper-neon-flow-review':               'weesper-neon-flow-review',
   'whispy-review':                          'whispy-review',
   'pixafind-review':                        'pixafind-review',
+  'refto-review': 'refto-review',
   'rin-chat-review':                        'rin-chat-review',
   'sablate-review':                         'sablate-review',
   'cocoindex-review':                       'cocoindex-review',
@@ -728,6 +732,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'openwork-review':                          'openwork-review',
   'airi-review':                              'airi-review',
   'inbox-zero-review':                        'inbox-zero-review',
+  'inboxly-review':                           'inboxly-review',
   'browser-use-review':                       'browser-use-review',
   'nanobrowser-review':                       'nanobrowser-review',
   'pagegrok-review': 'pagegrok-review',

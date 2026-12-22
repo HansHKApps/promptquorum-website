@@ -1,7 +1,7 @@
 // Zero1LLM Review: A Desktop Chat App for Open Models with Web Search and Browser Control
 // Slug: zero1llm-review
 // Companion to: jan-review, gpt4all-review, lm-studio-review, msty-review
-// Sources: zero1llm.ai (home, /download, /docs/install, /pricing, /refunds, /privacy, /terms, /about) and Google Play, read 2026-12-21 — no hands-on testing.
+// Sources: zero1llm.ai (home, /download, /docs/install, /pricing, /refunds, /privacy, /terms, /about, help pages on local API, command line, meetings and privacy), registry.npmjs.org/z1llm and Google Play, read 2026-12-22 — no hands-on testing.
 // Prices: the site lists USD, so non-EN blocks keep the USD figures — no conversion.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -12,14 +12,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-21',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/zero1llm-review-hero-en.webp',
     title: 'Zero1LLM Review: Local Chat App with Web Search and Browser Control',
     seoTitle: 'Zero1LLM Review: Local AI Chat App with Web Search',
-    intro: 'Zero1LLM is an app for Windows, Apple Silicon Macs, Linux and Android that, per its website, runs open models on your own device and adds web search with sources, file and chart work and a permissioned AI browser. This review reflects [zero1llm.ai](https://www.zero1llm.ai/) as checked on 21 December 2026, when the desktop download was version 0.3.0.',
-    metaDescription: 'Zero1LLM review: local AI chat for Windows, Mac, Linux and Android, with web search, file chat, browser control, prices and privacy checked.',
+    intro: 'Zero1LLM is an app for Windows, Apple Silicon Macs, Linux and Android that, per its website, runs open models on your own device and adds web search with sources, file and chart work and a permissioned AI browser. This review reflects [zero1llm.ai](https://www.zero1llm.ai/) as it stood on 22 December 2026, when the Windows and Linux downloads were version 0.4.0 and the Mac download was 0.3.0.',
+    metaDescription: 'Zero1LLM review: local AI chat for Windows, Mac, Linux and Android, with web search, file chat, browser control, prices and privacy per the maker.',
     twitterDescription: 'Zero1LLM review: open models on your own device, with web search and file reading. Platforms, installers, plans and privacy.',
     audience: 'People comparing local AI chat apps who want to know what Zero1LLM needs, what it costs, how it installs and what data leaves the device.',
     readTime: '8 min read',
@@ -39,7 +39,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA GPU',
       'AMD GPU',
     ],
-    leadAnswerBlock: '**Zero1LLM (desktop version 0.3.0) is a local AI app for Windows, Apple Silicon Macs, Linux and Android that, per its website, keeps your chats and local models on your device and can search the web or use a browser with your permission.** The Free plan has no time limit; PromptQuorum has not installed or tested the app, so every claim here comes from the maker and the store listing.',
+    leadAnswerBlock: '**Zero1LLM is a local AI app for desktop and Android that, per its website, keeps chats and local models on your device and can search the web or use a browser with your permission.** The Free plan has no time limit; PromptQuorum has not tested it.',
     quickAnswerTop: {
       en: {
         question: 'What do I need to run Zero1LLM?',
@@ -48,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Runs open models from Hugging Face on your own computer.',
           'Chats with your documents and analyses spreadsheets with charts.',
           'Browser control asks permission for each site (Windows and macOS).',
-          'Desktop installers are signed, according to the installation guide.',
+          'According to the installation guide, the Windows installer is code-signed and the Mac app is signed and notarised; it does not say whether the Linux packages are signed.',
         ],
         updatedDate: '2026-12',
       },
@@ -131,11 +131,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: the Android listing was updated on 16 December 2026 and the 0.3.0 desktop installers are dated 1 December 2026, so no stale-project warning applies.',
+          'Maintenance: the Windows and Linux 0.4.0 installers are dated 22 December 2026, the Mac installer 1 December 2026 and the Android listing 16 December 2026, so no stale-project warning applies.',
           'License: proprietary under the maker\'s terms, with open-source components under their own licences; no source repository is linked.',
           'Cost: Free tier with no time limit; Pro is $15 a month, with higher plans above it.',
           'Cloud use: hosted models and your own API keys need a paid plan.',
-          'Basis: the maker\'s website and the Google Play listing, read on 21 December 2026, with no hands-on testing.',
+          'Basis: the maker\'s website and the Google Play listing, read on 22 December 2026, with no hands-on testing.',
         ],
         callouts: [
           {
@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Is Zero1LLM?',
         content: [
           '**Zero1LLM is a local AI app that runs open models on your own computer or phone, with optional cloud models on paid plans.** The [website](https://www.zero1llm.ai/) names Zeronex Systems Private Limited of Bengaluru, India, as the company behind it.',
-          'Open models come from Hugging Face. The desktop app covers Windows, macOS and Linux, and the Android app can run a model on the phone or connect to your computer. A command line tool, z1llm, installs through npm and needs the desktop app open.',
+          'Open models come from Hugging Face. The desktop app covers Windows, macOS and Linux, and the Android app can run a model on the phone or connect to your computer. A command line tool, z1llm, installs through npm and uses the desktop app; on macOS and Linux it can also serve models without the app.',
         ],
       },
       getIt: {
@@ -165,7 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             System: 'Windows 10 or 11 (64-bit)',
-            Download: '[Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 MB)',
+            Download: '[Zero1LLM_0.4.0_x64-setup.exe](https://www.zero1llm.ai/download) (81 MB)',
           },
           {
             System: 'Mac with Apple Silicon (M1 or newer)',
@@ -173,11 +173,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             System: 'Linux (x64)',
-            Download: '[Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 MB); Fedora uses a one-line install',
+            Download: '[Zero1LLM_0.4.0_amd64.deb](https://www.zero1llm.ai/download) (99 MB)',
           },
           {
             System: 'Android',
-            Download: '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm); iPhone app announced as coming soon',
+            Download: '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)',
           },
           {
             System: 'Website',
@@ -188,7 +188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Download: '[zero1llm.ai/privacy](https://www.zero1llm.ai/privacy)',
           },
         ],
-        note: 'Desktop version reviewed: 0.3.0, with installer files dated 1 December 2026 on the download server. The Android listing shows an update on 16 December 2026, the latest upstream update found. The [installation guide](https://www.zero1llm.ai/docs/install) says the Windows installer is code-signed and the Mac app is signed and notarised by Apple; PromptQuorum has not checked this. Intel Macs are not supported. No public release notes were found.',
+        note: 'Desktop versions listed by the website: 0.4.0 for Windows and Linux, with installer files dated 22 December 2026 on the download server, and 0.3.0 for Mac, dated 1 December 2026; the download page labels the app 0.4.0 but still offers the 0.3.0 Mac file. The Android listing shows an update on 16 December 2026, so the latest upstream update found is 22 December 2026. The [installation guide](https://www.zero1llm.ai/docs/install) says the Windows installer is code-signed and the Mac app is signed and notarised by Apple; PromptQuorum has not checked this. The download page says Intel Macs are not supported yet, and the guide lists only Apple Silicon. On Fedora, the download page offers a one-line install; the website home page marks an App Store version as coming soon. No public release notes were found.',
       },
       requirements: {
         id: 'requirements',
@@ -198,23 +198,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           'Memory',
-          'Models the website suggests',
+          'Suggested models',
         ],
         rows: [
           {
             Memory: '8 GB',
-            'Models the website suggests': 'Small models, 1B to 4B parameters',
+            'Suggested models': 'Small models, 1B to 4B parameters',
           },
           {
             Memory: '16 GB',
-            'Models the website suggests': '7B to 12B parameters',
+            'Suggested models': '7B to 12B parameters',
           },
           {
             Memory: '32 GB or more',
-            'Models the website suggests': 'Larger and mixture-of-experts models, plus image reading',
+            'Suggested models': 'Larger and mixture-of-experts models, plus image reading',
           },
         ],
-        note: 'A graphics card is optional on Windows and Linux. A free account is required, and after one sign-in the app and local models work offline; web search, the browser and hosted models need a connection. The terms set a minimum age of 18.',
+        note: 'A graphics card is optional on Windows and Linux. A free account is required, and after one sign-in the app and local models work offline; web search, the browser and hosted models need a connection. The terms set a minimum age of 18. The installation guide asks for macOS 11 or newer on Apple Silicon and a few GB of disk space per model.',
       },
       pricing: {
         id: 'pricing',
@@ -231,12 +231,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Plan: 'Free',
             'Price (USD)': '$0',
-            'What the page lists': '1 device, local models, web search, browser beside chat, mobile app',
+            'What the page lists': '1 device, local models, web search, browser, mobile app',
           },
           {
             Plan: 'Pro',
             'Price (USD)': '$15 per month',
-            'What the page lists': '2 devices, hosted open-source models with usage limits, your own keys or cloud',
+            'What the page lists': '2 devices, hosted models with limits, own keys or cloud',
           },
           {
             Plan: 'Teams',
@@ -254,7 +254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'What the page lists': 'Custom device and usage limits, dedicated support',
           },
         ],
-        note: 'Read from [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) on 21 December 2026. According to the [refund policy](https://www.zero1llm.ai/refunds), each payment buys 30 days and nothing renews by itself. Models on your own computer have no usage limits. With your own key or cloud account, the provider bills you directly.',
+        note: 'Read from [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) on 22 December 2026; prices can change. According to the [refund policy](https://www.zero1llm.ai/refunds), each payment buys 30 days, nothing renews by itself, and a started plan is not refunded except for duplicate or wrongly charged amounts. Pro lists hosted open-source models including DeepSeek V4 Flash, GLM 5.3 and Kimi K3, and the list grows. Models on your own computer have no usage limits. With your own key or cloud account, the provider bills you directly.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -265,7 +265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Check your computer',
-            whyItMatters: 'Compare memory and system with the requirements above; Intel Macs are not supported.',
+            whyItMatters: 'Compare memory and system with the requirements above; the download page says Intel Macs are not supported yet.',
           },
           {
             title: 'Download and open the installer',
@@ -289,7 +289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Features Listed by the Website',
         content: [
-          '**Every item below comes from the website or its changelog.**',
+          '**Every item below comes from the website and its help pages.**',
         ],
         items: [
           '**Web search.** Answers come with sources, using DuckDuckGo, Brave, Bing or your own SearXNG server.',
@@ -299,6 +299,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Memory, projects and connectors.** You can view and edit saved memory, work in project folders with reviewed changes, and connect services such as GitHub through MCP.',
           '**Cloud models (paid plans).** Hosted open-source models, or OpenAI, Anthropic, Gemini, OpenRouter and other servers with your own key or cloud account.',
           '**Android app.** Runs models on the phone, connects to your Mac or PC, and syncs conversations, according to the Play listing.',
+          '**Local API and command line.** Programs on your computer can use your models through an OpenAI-style or Anthropic-style local address on port 47820; according to the setup steps, you start it in Settings, and every request needs a key. The z1llm tool needs Node.js 20 or later, and on macOS and Linux z1llm serve can run models without the app on a plan that includes the local API, per the [help pages](https://www.zero1llm.ai/docs/local-api); the page does not say which plan includes it.',
+          '**Meeting notes.** The app records a call on your computer with no bot joining, then writes a transcript, summary and tasks. The [meetings page](https://www.zero1llm.ai/docs/meetings) lists English, Spanish, French, German, Portuguese, Italian, Hindi, Chinese, Japanese, Korean and Arabic, with every language except English in beta.',
+          '**Knowledge base.** Datasets marked "Local models only" are never sent to cloud models, according to the [privacy and security help page](https://www.zero1llm.ai/docs/privacy); the page does not say what happens to datasets without that mark.',
         ],
       },
       privacy: {
@@ -306,7 +309,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy and Network Use',
         content: [
           '**The maker says local models, chats, memory and files stay on your device.** Web searches and allowed pages go from your computer to the search engine and the sites concerned, and API keys sit in the operating system\'s keychain.',
-          'According to the [privacy policy](https://www.zero1llm.ai/privacy) (dated 13 November 2026), messages to hosted models pass through the maker\'s servers to DeepInfra, Fireworks AI or OpenRouter in the United States, and their content is not stored. Messages between phone and computer are relayed through the maker\'s servers and deleted after delivery, after three hours at most. The policy states that it uses no third-party analytics or crash reporting.',
+          'According to the [privacy policy](https://www.zero1llm.ai/privacy) (in force from 13 November 2026, revised 21 December 2026), messages to hosted models pass through the maker\'s servers to DeepInfra, Fireworks AI or OpenRouter in the United States. The policy says the maker does not store or log the content of these messages and records only usage counts; what the three providers keep is not covered by that statement. Messages between phone and computer are relayed through the maker\'s servers and deleted 2 minutes after the reply ends, after 15 minutes if no computer picks them up, and after 3 hours at most. The policy states that it uses no advertising trackers, third-party analytics or crash reporting.',
+          'The policy names the company as controller under the GDPR and as Data Fiduciary under India\'s Digital Personal Data Protection Act, puts its main servers in India (Google Cloud, Mumbai region) with some providers processing data in the United States, and relies on the European Commission\'s Standard Contractual Clauses for transfers from the EEA. It lists account data such as name and email address, while the developer\'s Data safety declaration on Google Play says no data collected and no data shared with third parties; read both before deciding. For meetings, the help pages say recordings and notes stay on your computer unless you turn on cloud transcription or use a cloud notes model, and the [terms](https://www.zero1llm.ai/terms) leave telling participants and any legal consent to you.',
         ],
         callouts: [
           {
@@ -329,9 +333,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What We Could Not Verify',
         items: [
           '**Hands-on quality and speed.** PromptQuorum did not run Zero1LLM, so model performance and browser control are the maker\'s claims.',
-          '**Source code.** No repository is linked, so the privacy statements cannot be checked against the code.',
-          '**Track record.** The product is young: the maker\'s introduction post is dated 7 October 2026.',
-          '**Release notes.** No public changelog was found, so the changes up to 0.3.0 are not documented.',
+          '**Source code.** No repository for the desktop app is linked. The npm package of the z1llm command line tool states an MIT licence, but the repository it lists returned "not found" on 22 December 2026, so the privacy statements cannot be checked against code.',
+          '**Track record.** The product is young: the maker\'s introduction post is dated 7 October 2026, and the Google Play listing showed 10+ downloads on 22 December 2026.',
+          '**Release notes.** No public changelog was found, so the changes up to desktop 0.4.0 are not documented; only the npm registry dates the command line tool\'s releases (0.2.7 on 15 December 2026).',
         ],
       },
       vsAlternatives: {
@@ -349,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[LM Studio](/power-local-llm/lm-studio-review)',
             Platforms: 'Windows, macOS, Linux',
             'Price / license': 'Free / proprietary',
-            'Key difference': 'Mature model browser and local server; no built-in browser control',
+            'Key difference': 'Model browser and local server for downloaded models',
           },
           {
             App: '[Jan](/power-local-llm/jan-review)',
@@ -367,10 +371,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Msty](/power-local-llm/msty-review)',
             Platforms: 'Windows, macOS, Linux',
             'Price / license': 'Freemium / closed source',
-            'Key difference': 'Multi-provider chat client with a free tier and paid upgrades',
+            'Key difference': 'Multi-provider chat client, free tier plus paid plans',
           },
         ],
-        note: 'Competitor details change often; confirm each app\'s current price, license and platforms on its own listing.',
+        note: 'Competitor entries follow each app\'s listing in the PromptQuorum directory; the Jan licence is shown as a variant of Apache 2.0, and Msty is listed as closed source. Details change often; confirm each app\'s current price, license and platforms on its own listing.',
       },
       faq: {
         id: 'faq',
@@ -392,6 +396,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Can Windows still warn me when I install it?',
             a: 'The installation guide says SmartScreen can appear for a new release even though the installer is signed; check that the publisher is Zeronex.',
           },
+          {
+            q: 'Can Zero1LLM run without the desktop app, for example on a server?',
+            a: 'According to its help pages, z1llm serve runs models without the app on macOS and Linux, on a plan that includes the local API (the page does not say which); Windows is not supported yet. It needs Node.js 20 or later, and the page says this is new in version 0.2.0 of the command line tool and has been tried most on macOS.',
+          },
+          {
+            q: 'Can Zero1LLM record and summarise meetings?',
+            a: 'Yes, according to the help pages: it records on your computer without a bot, then writes a transcript, summary and tasks. Meeting languages are English, Spanish, French, German, Portuguese, Italian, Hindi, Chinese, Japanese, Korean and Arabic, with every language except English in beta. Telling participants and getting any legal consent is up to you under the terms.',
+          },
+          {
+            q: 'Where does Zero1LLM keep account data?',
+            a: 'The privacy policy says its main servers are in India (Google Cloud, Mumbai region), with some providers processing data in the United States, and that it relies on Standard Contractual Clauses for transfers from the EEA. Chats with local models stay on your device, according to the maker.',
+          },
         ],
       },
       verdict: {
@@ -403,11 +419,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Zero1LLM website](https://www.zero1llm.ai/) and [download page](https://www.zero1llm.ai/download): version, installers and requirements, checked 21 December 2026.',
+          '[Zero1LLM website](https://www.zero1llm.ai/) and [download page](https://www.zero1llm.ai/download): version, installers and requirements, read 22 December 2026.',
           '[Installation guide](https://www.zero1llm.ai/docs/install): systems, signing and updates.',
           '[Pricing](https://www.zero1llm.ai/pricing) and [refund policy](https://www.zero1llm.ai/refunds): plans and payment terms.',
           '[Privacy policy](https://www.zero1llm.ai/privacy) and [terms](https://www.zero1llm.ai/terms): data flows, licence and company details.',
           '[Google Play listing](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): Android features and update date.',
+          '[Local API](https://www.zero1llm.ai/docs/local-api), [command line](https://www.zero1llm.ai/docs/command-line), [without the app](https://www.zero1llm.ai/docs/without-the-app), [meetings](https://www.zero1llm.ai/docs/meetings), [meeting privacy](https://www.zero1llm.ai/docs/meeting-privacy) and [privacy and security](https://www.zero1llm.ai/docs/privacy) help pages: developer features, meetings and data flows, read 22 December 2026.',
+          '[z1llm on the npm registry](https://registry.npmjs.org/z1llm): command line tool version, licence and release dates.',
         ],
       },
       relatedReading: {
@@ -430,7 +448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://promptquorum.com/power-local-llm/zero1llm-review',
       inLanguage: 'en',
       datePublished: '2026-10-24',
-      dateModified: '2026-12-21',
+      dateModified: '2026-12-22',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -499,14 +517,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-21',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/zero1llm-review-hero-de.webp',
     title: 'Zero1LLM-Rezension: Lokale Chat-App mit Websuche und Browsersteuerung',
     seoTitle: 'Zero1LLM-Rezension: Lokale Chat-App mit Websuche',
-    intro: 'Zero1LLM ist eine App für Windows, Macs mit Apple Silicon, Linux und Android, die laut ihrer Website offene Modelle auf dem eigenen Gerät ausführt und Websuche mit Quellen, Arbeit mit Dateien und Diagrammen sowie einen KI-Browser mit Berechtigungen ergänzt. Diese Rezension gibt [zero1llm.ai](https://www.zero1llm.ai/) wieder, wie am 21. Dezember 2026 geprüft, als der Desktop-Download die Version 0.3.0 war.',
-    metaDescription: 'Zero1LLM-Rezension: lokale KI für Windows, Mac, Linux und Android mit Websuche, Datei-Chat und Browsersteuerung. Preise und Datenschutz geprüft.',
+    intro: 'Zero1LLM ist eine App für Windows, Macs mit Apple Silicon, Linux und Android, die laut ihrer Website offene Modelle auf dem eigenen Gerät ausführt und Websuche mit Quellen, Arbeit mit Dateien und Diagrammen sowie einen KI-Browser mit Berechtigungen ergänzt. Diese Rezension gibt [zero1llm.ai](https://www.zero1llm.ai/) wieder, wie am 22. Dezember 2026 gelesen, als die Downloads für Windows und Linux die Version 0.4.0 hatten und der Mac-Download die Version 0.3.0.',
+    metaDescription: 'Zero1LLM-Rezension: lokale KI für Windows, Mac, Linux und Android mit Websuche, Datei-Chat und Browsersteuerung. Preise und Datenschutz laut Anbieter.',
     twitterDescription: 'Zero1LLM-Rezension: offene Modelle auf dem eigenen Gerät, mit Websuche und Dateilesen. Plattformen, Installer, Tarife und Datenschutz.',
     audience: 'Nutzer, die lokale KI-Chat-Apps vergleichen und wissen möchten, was Zero1LLM benötigt, was es kostet, wie es sich installiert und welche Daten das Gerät verlassen.',
     readTime: '8 Min. Lesezeit',
@@ -526,7 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA GPU',
       'AMD GPU',
     ],
-    leadAnswerBlock: '**Zero1LLM (Desktop-Version 0.3.0) ist eine lokale KI-App für Windows, Macs mit Apple Silicon, Linux und Android, die laut ihrer Website Chats und lokale Modelle auf Ihrem Gerät behält und mit Ihrer Erlaubnis im Web suchen oder einen Browser bedienen kann.** Der Gratis-Tarif ist zeitlich unbegrenzt; PromptQuorum hat die App weder installiert noch getestet, alle Angaben stammen vom Anbieter und aus dem Store-Eintrag.',
+    leadAnswerBlock: '**Zero1LLM ist eine lokale KI-App für Desktop und Android, die laut Website Chats und lokale Modelle auf Ihrem Gerät behält und mit Ihrer Erlaubnis im Web suchen oder einen Browser bedienen kann.** Der Gratis-Tarif ist unbegrenzt; PromptQuorum hat die App nicht getestet.',
     quickAnswerTop: {
       de: {
         question: 'Was brauche ich, um Zero1LLM auszuführen?',
@@ -535,7 +553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Führt offene Modelle von Hugging Face auf dem eigenen Computer aus.',
           'Chattet mit Ihren Dokumenten und wertet Tabellen mit Diagrammen aus.',
           'Die Browsersteuerung fragt für jede Website nach Erlaubnis (Windows und macOS).',
-          'Die Desktop-Installer sind laut Installationsanleitung signiert.',
+          'Laut Installationsanleitung ist der Windows-Installer codesigniert und die Mac-App signiert und notarisiert; zu den Linux-Paketen macht sie keine Angabe.',
         ],
         updatedDate: '2026-12',
       },
@@ -618,11 +636,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Der Android-Eintrag wurde am 16. Dezember 2026 aktualisiert, die Desktop-Installer 0.3.0 sind vom 1. Dezember 2026; eine Warnung wegen Inaktivität entfällt.',
+          'Pflege: Die 0.4.0-Installer für Windows und Linux sind vom 22. Dezember 2026, der Mac-Installer vom 1. Dezember 2026 und der Android-Eintrag vom 16. Dezember 2026; eine Warnung wegen Inaktivität entfällt.',
           'Lizenz: proprietär nach den Bedingungen des Anbieters, Open-Source-Komponenten unter eigenen Lizenzen; ein Quellcode-Repository ist nicht verlinkt.',
           'Kosten: Gratis-Tarif ohne Zeitlimit; Pro kostet 15 $ im Monat, darüber liegen weitere Tarife.',
           'Cloud: Gehostete Modelle und eigene API-Schlüssel erfordern einen Bezahltarif.',
-          'Grundlage: Website des Anbieters und Google-Play-Eintrag, gelesen am 21. Dezember 2026, ohne eigenen Test.',
+          'Grundlage: Website des Anbieters und Google-Play-Eintrag, gelesen am 22. Dezember 2026, ohne eigenen Test.',
         ],
         callouts: [
           {
@@ -636,7 +654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was ist Zero1LLM?',
         content: [
           '**Zero1LLM ist eine lokale KI-App, die offene Modelle auf Ihrem Computer oder Smartphone ausführt; Cloud-Modelle gibt es optional in Bezahltarifen.** Die [Website](https://www.zero1llm.ai/) nennt Zeronex Systems Private Limited aus Bengaluru, Indien, als Unternehmen dahinter.',
-          'Die offenen Modelle stammen von Hugging Face. Die Desktop-App läuft unter Windows, macOS und Linux; die Android-App führt ein Modell auf dem Smartphone aus oder verbindet sich mit Ihrem Computer. Das Kommandozeilenwerkzeug z1llm wird über npm installiert und benötigt die geöffnete Desktop-App.',
+          'Die offenen Modelle stammen von Hugging Face. Die Desktop-App läuft unter Windows, macOS und Linux; die Android-App führt ein Modell auf dem Smartphone aus oder verbindet sich mit Ihrem Computer. Das Kommandozeilenwerkzeug z1llm wird über npm installiert und nutzt die Desktop-App; unter macOS und Linux kann es Modelle auch ohne die App bereitstellen.',
         ],
       },
       getIt: {
@@ -652,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             System: 'Windows 10 oder 11 (64 Bit)',
-            Download: '[Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 MB)',
+            Download: '[Zero1LLM_0.4.0_x64-setup.exe](https://www.zero1llm.ai/download) (81 MB)',
           },
           {
             System: 'Mac mit Apple Silicon (M1 oder neuer)',
@@ -660,11 +678,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             System: 'Linux (x64)',
-            Download: '[Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 MB); unter Fedora per Einzeiler',
+            Download: '[Zero1LLM_0.4.0_amd64.deb](https://www.zero1llm.ai/download) (99 MB)',
           },
           {
             System: 'Android',
-            Download: '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm); iPhone-App als „demnächst“ angekündigt',
+            Download: '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)',
           },
           {
             System: 'Website',
@@ -675,7 +693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Download: '[zero1llm.ai/privacy](https://www.zero1llm.ai/privacy)',
           },
         ],
-        note: 'Geprüfte Desktop-Version: 0.3.0, mit Installerdateien vom 1. Dezember 2026 auf dem Download-Server. Der Android-Eintrag zeigt eine Aktualisierung am 16. Dezember 2026, das jüngste gefundene Update. Laut [Installationsanleitung](https://www.zero1llm.ai/docs/install) ist der Windows-Installer codesigniert und die Mac-App von Apple signiert und notarisiert; PromptQuorum hat das nicht geprüft. Intel-Macs werden nicht unterstützt. Öffentliche Versionshinweise wurden nicht gefunden.',
+        note: 'Desktop-Versionen laut Website: 0.4.0 für Windows und Linux, mit Installerdateien vom 22. Dezember 2026 auf dem Download-Server, und 0.3.0 für den Mac, datiert auf den 1. Dezember 2026; die Download-Seite nennt die App 0.4.0, bietet aber weiterhin die Mac-Datei 0.3.0 an. Der Android-Eintrag zeigt eine Aktualisierung am 16. Dezember 2026; das jüngste gefundene Update des Anbieters ist damit der 22. Dezember 2026. Laut [Installationsanleitung](https://www.zero1llm.ai/docs/install) ist der Windows-Installer codesigniert und die Mac-App von Apple signiert und notarisiert; PromptQuorum hat das nicht geprüft. Laut Download-Seite werden Intel-Macs noch nicht unterstützt; die Anleitung nennt nur Apple Silicon. Unter Fedora bietet die Download-Seite eine Einzeiler-Installation; die Startseite der Website kündigt eine App-Store-Version als „bald verfügbar“ an. Öffentliche Versionshinweise wurden nicht gefunden.',
       },
       requirements: {
         id: 'requirements',
@@ -685,23 +703,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           'Arbeitsspeicher',
-          'Von der Website empfohlene Modelle',
+          'Empfohlene Modelle',
         ],
         rows: [
           {
             Arbeitsspeicher: '8 GB',
-            'Von der Website empfohlene Modelle': 'Kleine Modelle mit 1B bis 4B Parametern',
+            'Empfohlene Modelle': 'Kleine Modelle mit 1B bis 4B Parametern',
           },
           {
             Arbeitsspeicher: '16 GB',
-            'Von der Website empfohlene Modelle': '7B bis 12B Parameter',
+            'Empfohlene Modelle': '7B bis 12B Parameter',
           },
           {
             Arbeitsspeicher: '32 GB oder mehr',
-            'Von der Website empfohlene Modelle': 'Größere und Mixture-of-Experts-Modelle sowie das Lesen von Bildern',
+            'Empfohlene Modelle': 'Größere und Mixture-of-Experts-Modelle, Bildlesen',
           },
         ],
-        note: 'Unter Windows und Linux ist eine Grafikkarte optional. Ein kostenloses Konto ist erforderlich; nach einmaliger Anmeldung arbeiten App und lokale Modelle offline, Websuche, Browser und gehostete Modelle brauchen eine Verbindung. Die Bedingungen setzen ein Mindestalter von 18 Jahren.',
+        note: 'Unter Windows und Linux ist eine Grafikkarte optional. Ein kostenloses Konto ist erforderlich; nach einmaliger Anmeldung arbeiten App und lokale Modelle offline, Websuche, Browser und gehostete Modelle brauchen eine Verbindung. Die Bedingungen setzen ein Mindestalter von 18 Jahren. Laut Installationsanleitung braucht der Mac macOS 11 oder neuer auf Apple Silicon, und jedes Modell belegt einige GB Speicherplatz.',
       },
       pricing: {
         id: 'pricing',
@@ -718,12 +736,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Tarif: 'Free',
             'Preis (USD)': '0 $',
-            'Laut Seite enthalten': '1 Gerät, lokale Modelle, Websuche, Browser neben dem Chat, mobile App',
+            'Laut Seite enthalten': '1 Gerät, lokale Modelle, Websuche, Browser, mobile App',
           },
           {
             Tarif: 'Pro',
             'Preis (USD)': '15 $ pro Monat',
-            'Laut Seite enthalten': '2 Geräte, gehostete Open-Source-Modelle mit Nutzungslimits, eigene Schlüssel oder Cloud',
+            'Laut Seite enthalten': '2 Geräte, gehostete Modelle, eigene Schlüssel oder Cloud',
           },
           {
             Tarif: 'Teams',
@@ -741,7 +759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Laut Seite enthalten': 'Individuelle Geräte- und Nutzungslimits, eigener Support',
           },
         ],
-        note: 'Gelesen auf [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) am 21. Dezember 2026; Preise in US-Dollar. Laut [Erstattungsrichtlinie](https://www.zero1llm.ai/refunds) gilt jede Zahlung für 30 Tage, nichts verlängert sich automatisch. Modelle auf dem eigenen Computer haben keine Nutzungslimits. Mit eigenem Schlüssel oder Cloud-Konto rechnet der Anbieter des Modells direkt ab.',
+        note: 'Gelesen auf [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) am 22. Dezember 2026; Preise in US-Dollar, Änderungen sind möglich. Laut [Erstattungsrichtlinie](https://www.zero1llm.ai/refunds) gilt jede Zahlung für 30 Tage, nichts verlängert sich automatisch, und ein begonnener Tarif wird nicht erstattet, außer bei doppelt oder falsch berechneten Beträgen. Pro nennt gehostete Open-Source-Modelle wie Kimi K3, GLM 5.3 und DeepSeek V4 Flash; die Liste wächst. Modelle auf dem eigenen Computer haben keine Nutzungslimits. Mit eigenem Schlüssel oder Cloud-Konto rechnet der Anbieter des Modells direkt ab.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -752,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Den Computer prüfen',
-            whyItMatters: 'Vergleichen Sie Speicher und System mit den Anforderungen oben; Intel-Macs werden nicht unterstützt.',
+            whyItMatters: 'Vergleichen Sie Speicher und System mit den Anforderungen oben; laut Download-Seite werden Intel-Macs noch nicht unterstützt.',
           },
           {
             title: 'Den Installer herunterladen und öffnen',
@@ -776,7 +794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Von der Website genannte Funktionen',
         content: [
-          '**Jeder der folgenden Punkte stammt von der Website oder aus dem Änderungsprotokoll.**',
+          '**Jeder der folgenden Punkte stammt von der Website und ihren Hilfeseiten.**',
         ],
         items: [
           '**Websuche.** Antworten kommen mit Quellen, über DuckDuckGo, Brave, Bing oder den eigenen SearXNG-Server.',
@@ -786,6 +804,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Gedächtnis, Projekte und Konnektoren.** Gespeicherte Erinnerungen lassen sich ansehen und bearbeiten, Projektordner mit geprüften Änderungen nutzen und Dienste wie GitHub über MCP verbinden.',
           '**Cloud-Modelle (Bezahltarife).** Gehostete Open-Source-Modelle oder OpenAI, Anthropic, Gemini, OpenRouter und weitere Server mit eigenem Schlüssel oder Cloud-Konto.',
           '**Android-App.** Führt laut Play-Eintrag Modelle auf dem Smartphone aus, verbindet sich mit Mac oder PC und synchronisiert Unterhaltungen.',
+          '**Lokale API und Kommandozeile.** Programme auf Ihrem Computer können Ihre Modelle über eine lokale Adresse im OpenAI- oder Anthropic-Format auf Port 47820 nutzen; laut Einrichtungsschritten starten Sie sie in den Einstellungen, und jede Anfrage braucht einen Schlüssel. Das Werkzeug z1llm benötigt Node.js 20 oder neuer, und unter macOS und Linux kann z1llm serve Modelle ohne die App bereitstellen, in einem Tarif mit lokaler API, laut [Hilfeseiten](https://www.zero1llm.ai/docs/local-api); welcher Tarif sie enthält, nennt die Seite nicht.',
+          '**Besprechungsnotizen.** Die App nimmt einen Anruf auf Ihrem Computer auf, ohne dass ein Bot beitritt, und erstellt Transkript, Zusammenfassung und Aufgaben. Die [Besprechungsseite](https://www.zero1llm.ai/docs/meetings) nennt Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Italienisch, Hindi, Chinesisch, Japanisch, Koreanisch und Arabisch; jede Sprache außer Englisch ist in der Beta-Phase.',
+          '**Wissensdatenbank.** Datensätze mit der Markierung „Nur lokale Modelle“ werden laut [Hilfeseite zu Datenschutz und Sicherheit](https://www.zero1llm.ai/docs/privacy) nie an Cloud-Modelle gesendet; was mit Datensätzen ohne diese Markierung geschieht, sagt die Seite nicht.',
         ],
       },
       privacy: {
@@ -793,7 +814,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz und Netzwerknutzung',
         content: [
           '**Laut Anbieter bleiben lokale Modelle, Chats, Erinnerungen und Dateien auf Ihrem Gerät.** Websuchen und erlaubte Seiten gehen von Ihrem Computer direkt an Suchmaschine und Websites, API-Schlüssel liegen im Schlüsselbund des Betriebssystems.',
-          'Laut [Datenschutzerklärung](https://www.zero1llm.ai/privacy) (Stand 13. November 2026) laufen Nachrichten an gehostete Modelle über die Server des Anbieters zu DeepInfra, Fireworks AI oder OpenRouter in den USA; Inhalte werden demnach nicht gespeichert. Nachrichten zwischen Smartphone und Computer werden über die Server des Anbieters weitergeleitet und nach Zustellung, spätestens nach drei Stunden, gelöscht. Der Erklärung zufolge gibt es keine Drittanbieter-Analyse und kein Crash-Reporting.',
+          'Laut [Datenschutzerklärung](https://www.zero1llm.ai/privacy) (gültig ab 13. November 2026, zuletzt geändert am 21. Dezember 2026) laufen Nachrichten an gehostete Modelle über die Server des Anbieters zu DeepInfra, Fireworks AI oder OpenRouter in den USA. Laut Erklärung speichert und protokolliert der Anbieter den Inhalt dieser Nachrichten nicht und erfasst nur Nutzungszahlen; was die drei Dienstleister speichern, deckt diese Aussage nicht ab. Nachrichten zwischen Smartphone und Computer werden über die Server des Anbieters weitergeleitet und 2 Minuten nach Ende der Antwort gelöscht, nach 15 Minuten, wenn kein Computer sie abholt, und spätestens nach 3 Stunden. Der Erklärung zufolge gibt es keine Werbe-Tracker, keine Drittanbieter-Analyse und kein Crash-Reporting.',
+          'Die Erklärung nennt das Unternehmen als Verantwortlichen nach DSGVO und als Data Fiduciary nach Indiens Digital Personal Data Protection Act, verortet die Hauptserver in Indien (Google Cloud, Region Mumbai), wobei einige Dienstleister Daten in den USA verarbeiten, und stützt Übermittlungen aus dem EWR auf die Standardvertragsklauseln der Europäischen Kommission. Sie führt Kontodaten wie Name und E-Mail-Adresse auf, während die Angabe des Entwicklers zur Datensicherheit bei Google Play lautet: keine Daten erhoben, keine Daten an Dritte weitergegeben; lesen Sie beides, bevor Sie entscheiden. Für Besprechungen sagen die Hilfeseiten, Aufnahmen und Notizen blieben auf Ihrem Computer, sofern Sie keine Cloud-Transkription einschalten oder ein Cloud-Modell für Notizen nutzen; laut [Nutzungsbedingungen](https://www.zero1llm.ai/terms) liegt es bei Ihnen, Teilnehmende zu informieren und eine rechtlich nötige Einwilligung einzuholen.',
         ],
         callouts: [
           {
@@ -816,9 +838,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was wir nicht überprüfen konnten',
         items: [
           '**Qualität und Tempo in der Praxis.** PromptQuorum hat Zero1LLM nicht ausgeführt; Modellleistung und Browsersteuerung sind Angaben des Anbieters.',
-          '**Quellcode.** Ein Repository ist nicht verlinkt, die Datenschutzangaben lassen sich also nicht am Code prüfen.',
-          '**Erfahrungsgeschichte.** Das Produkt ist jung: Der Vorstellungsbeitrag des Anbieters ist auf den 7. Oktober 2026 datiert.',
-          '**Versionshinweise.** Ein öffentliches Changelog wurde nicht gefunden, die Änderungen bis 0.3.0 sind also nicht dokumentiert.',
+          '**Quellcode.** Für die Desktop-App ist kein Repository verlinkt. Das npm-Paket des Kommandozeilenwerkzeugs z1llm nennt eine MIT-Lizenz, doch das dort angegebene Repository meldete am 22. Dezember 2026 „nicht gefunden“; die Datenschutzangaben lassen sich also nicht am Code prüfen.',
+          '**Bisherige Entwicklung.** Das Produkt ist jung: Der Vorstellungsbeitrag des Anbieters ist auf den 7. Oktober 2026 datiert, und der Google-Play-Eintrag zeigte am 22. Dezember 2026 mehr als 10 Downloads.',
+          '**Versionshinweise.** Ein öffentliches Changelog wurde nicht gefunden, die Änderungen bis Desktop-Version 0.4.0 sind also nicht dokumentiert; nur die npm-Registry datiert die Veröffentlichungen des Kommandozeilenwerkzeugs (0.2.7 am 15. Dezember 2026).',
         ],
       },
       vsAlternatives: {
@@ -836,7 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[LM Studio](/de/power-local-llm/lm-studio-review)',
             Plattformen: 'Windows, macOS, Linux',
             'Preis / Lizenz': 'Kostenlos / proprietär',
-            Hauptunterschied: 'Ausgereifter Modellbrowser und lokaler Server; keine eingebaute Browsersteuerung',
+            Hauptunterschied: 'Modellbrowser und lokaler Server für geladene Modelle',
           },
           {
             App: '[Jan](/de/power-local-llm/jan-review)',
@@ -848,16 +870,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[GPT4All](/de/power-local-llm/gpt4all-review)',
             Plattformen: 'Windows, macOS, Linux',
             'Preis / Lizenz': 'Kostenlos / MIT',
-            Hauptunterschied: 'Einfacher quelloffener Desktop-Chat mit lokalem Dokumenten-Chat',
+            Hauptunterschied: 'Einfacher quelloffener Desktop-Chat mit Dokumenten-Chat',
           },
           {
             App: '[Msty](/de/power-local-llm/msty-review)',
             Plattformen: 'Windows, macOS, Linux',
             'Preis / Lizenz': 'Freemium / Closed Source',
-            Hauptunterschied: 'Chat-Client für mehrere Anbieter mit Gratis-Tarif und kostenpflichtigen Upgrades',
+            Hauptunterschied: 'Mehrfach-Anbieter-Chat, Gratis-Tarif und Bezahlstufen',
           },
         ],
-        note: 'Details der Wettbewerber ändern sich oft; prüfen Sie Preis, Lizenz und Plattformen im jeweiligen Eintrag der App.',
+        note: 'Die Einträge zu den Wettbewerbern folgen dem jeweiligen Eintrag im PromptQuorum-Verzeichnis; die Jan-Lizenz ist als Variante der Apache 2.0 angegeben, Msty als Closed Source geführt. Details ändern sich oft; prüfen Sie Preis, Lizenz und Plattformen im jeweiligen Eintrag der App.',
       },
       faq: {
         id: 'faq',
@@ -879,6 +901,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Kann Windows bei der Installation trotzdem warnen?',
             a: 'Laut Installationsanleitung kann SmartScreen bei einer neuen Version erscheinen, obwohl der Installer signiert ist; prüfen Sie, dass der Herausgeber Zeronex ist.',
           },
+          {
+            q: 'Läuft Zero1LLM ohne die Desktop-App, zum Beispiel auf einem Server?',
+            a: 'Laut Hilfeseiten stellt z1llm serve unter macOS und Linux Modelle ohne die App bereit, in einem Tarif mit lokaler API (welcher, steht dort nicht); Windows wird noch nicht unterstützt. Es braucht Node.js 20 oder neuer, und die Seite nennt die Funktion neu in Version 0.2.0 des Kommandozeilenwerkzeugs und am meisten unter macOS erprobt.',
+          },
+          {
+            q: 'Kann Zero1LLM Besprechungen aufnehmen und zusammenfassen?',
+            a: 'Ja, laut Hilfeseiten: Es nimmt auf Ihrem Computer ohne Bot auf und erstellt dann Transkript, Zusammenfassung und Aufgaben. Besprechungssprachen sind Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Italienisch, Hindi, Chinesisch, Japanisch, Koreanisch und Arabisch; jede Sprache außer Englisch ist in der Beta-Phase. Teilnehmende zu informieren und eine rechtlich nötige Einwilligung einzuholen liegt laut Nutzungsbedingungen bei Ihnen.',
+          },
+          {
+            q: 'Wo speichert Zero1LLM Kontodaten?',
+            a: 'Laut Datenschutzerklärung stehen die Hauptserver in Indien (Google Cloud, Region Mumbai), einige Dienstleister verarbeiten Daten in den USA, und für Übermittlungen aus dem EWR gelten Standardvertragsklauseln. Chats mit lokalen Modellen bleiben laut Anbieter auf Ihrem Gerät.',
+          },
         ],
       },
       verdict: {
@@ -890,11 +924,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Zero1LLM-Website](https://www.zero1llm.ai/) und [Download-Seite](https://www.zero1llm.ai/download): Version, Installer und Anforderungen, geprüft am 21. Dezember 2026.',
+          '[Zero1LLM-Website](https://www.zero1llm.ai/) und [Download-Seite](https://www.zero1llm.ai/download): Version, Installer und Anforderungen, gelesen am 22. Dezember 2026.',
           '[Installationsanleitung](https://www.zero1llm.ai/docs/install): Systeme, Signierung und Updates.',
           '[Preise](https://www.zero1llm.ai/pricing) und [Erstattungsrichtlinie](https://www.zero1llm.ai/refunds): Tarife und Zahlungsbedingungen.',
           '[Datenschutzerklärung](https://www.zero1llm.ai/privacy) und [Nutzungsbedingungen](https://www.zero1llm.ai/terms): Datenflüsse, Lizenz und Unternehmensangaben.',
           '[Google-Play-Eintrag](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): Android-Funktionen und Aktualisierungsdatum.',
+          'Hilfeseiten zu [lokaler API](https://www.zero1llm.ai/docs/local-api), [Kommandozeile](https://www.zero1llm.ai/docs/command-line), [Betrieb ohne App](https://www.zero1llm.ai/docs/without-the-app), [Besprechungen](https://www.zero1llm.ai/docs/meetings), [Datenschutz bei Besprechungen](https://www.zero1llm.ai/docs/meeting-privacy) und [Datenschutz und Sicherheit](https://www.zero1llm.ai/docs/privacy): Entwicklerfunktionen, Besprechungen und Datenflüsse, gelesen am 22. Dezember 2026.',
+          '[z1llm in der npm-Registry](https://registry.npmjs.org/z1llm): Version, Lizenz und Veröffentlichungsdaten des Kommandozeilenwerkzeugs.',
         ],
       },
       relatedReading: {
@@ -914,14 +950,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-21',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/zero1llm-review-hero-es.webp',
     title: 'Reseña de Zero1LLM: chat local con búsqueda web y control del navegador',
     seoTitle: 'Reseña de Zero1LLM: app de chat local con búsqueda web',
-    intro: 'Zero1LLM es una app para Windows, Mac con Apple Silicon, Linux y Android que, según su web, ejecuta modelos abiertos en tu dispositivo y añade búsqueda web con fuentes, trabajo con archivos y gráficos y un navegador de IA con permisos. Esta reseña refleja [zero1llm.ai](https://www.zero1llm.ai/) tal como se consultó el 21 de diciembre de 2026, cuando la descarga de escritorio era la versión 0.3.0.',
-    metaDescription: 'Reseña de Zero1LLM: IA local en Windows, Mac, Linux y Android con búsqueda web, chat con archivos y navegador. Precios y privacidad revisados.',
+    intro: 'Zero1LLM es una app para Windows, Mac con Apple Silicon, Linux y Android que, según su web, ejecuta modelos abiertos en tu dispositivo y añade búsqueda web con fuentes, trabajo con archivos y gráficos y un navegador de IA con permisos. Esta reseña refleja [zero1llm.ai](https://www.zero1llm.ai/) tal como se leyó el 22 de diciembre de 2026, cuando las descargas de Windows y Linux eran la versión 0.4.0 y la de Mac, la 0.3.0.',
+    metaDescription: 'Reseña de Zero1LLM: IA local en Windows, Mac, Linux y Android con búsqueda web, chat con archivos y navegador. Precios y privacidad según el fabricante.',
     twitterDescription: 'Reseña de Zero1LLM: modelos abiertos en tu dispositivo, con búsqueda web y lectura de archivos. Plataformas, instaladores, planes y privacidad.',
     audience: 'Quienes comparan apps de chat de IA local y quieren saber qué necesita Zero1LLM, cuánto cuesta, cómo se instala y qué datos salen del dispositivo.',
     readTime: '8 min de lectura',
@@ -941,7 +977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA GPU',
       'AMD GPU',
     ],
-    leadAnswerBlock: '**Zero1LLM (versión de escritorio 0.3.0) es una app de IA local para Windows, Mac con Apple Silicon, Linux y Android que, según su web, guarda tus chats y modelos locales en tu dispositivo y puede buscar en la web o usar un navegador con tu permiso.** El plan gratis no caduca; PromptQuorum no ha instalado ni probado la app, así que todo procede del fabricante y de la ficha de la tienda.',
+    leadAnswerBlock: '**Zero1LLM es una app de IA local para escritorio y Android que, según su web, guarda chats y modelos locales en tu dispositivo y puede buscar en la web o usar un navegador con tu permiso.** El plan gratis no caduca; PromptQuorum no la ha probado.',
     quickAnswerTop: {
       es: {
         question: '¿Qué necesito para ejecutar Zero1LLM?',
@@ -950,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ejecuta modelos abiertos de Hugging Face en tu ordenador.',
           'Conversa con tus documentos y analiza hojas de cálculo con gráficos.',
           'El control del navegador pide permiso para cada sitio (Windows y macOS).',
-          'Los instaladores de escritorio están firmados, según la guía de instalación.',
+          'Según la guía de instalación, el instalador de Windows lleva firma de código y la app de Mac está firmada y notarizada; no indica si los paquetes de Linux están firmados.',
         ],
         updatedDate: '2026-12',
       },
@@ -1033,11 +1069,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: la ficha de Android se actualizó el 16 de diciembre de 2026 y los instaladores 0.3.0 son del 1 de diciembre de 2026; no procede aviso de abandono.',
+          'Mantenimiento: los instaladores 0.4.0 de Windows y Linux son del 22 de diciembre de 2026, el de Mac del 1 de diciembre de 2026 y la ficha de Android del 16 de diciembre de 2026; no procede aviso de abandono.',
           'Licencia: propietaria según las condiciones del fabricante, con componentes de código abierto bajo sus licencias; no se enlaza repositorio.',
           'Coste: plan gratis sin límite de tiempo; Pro cuesta 15 $ al mes y hay planes superiores.',
           'Nube: los modelos alojados y tus propias claves de API exigen un plan de pago.',
-          'Base: web del fabricante y ficha de Google Play, leídas el 21 de diciembre de 2026, sin pruebas propias.',
+          'Base: web del fabricante y ficha de Google Play, leídas el 22 de diciembre de 2026, sin pruebas propias.',
         ],
         callouts: [
           {
@@ -1051,7 +1087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué es Zero1LLM?',
         content: [
           '**Zero1LLM es una app de IA local que ejecuta modelos abiertos en tu ordenador o teléfono, con modelos en la nube opcionales en los planes de pago.** La [web](https://www.zero1llm.ai/) nombra como empresa responsable a Zeronex Systems Private Limited, de Bengaluru (India).',
-          'Los modelos abiertos vienen de Hugging Face. La app de escritorio cubre Windows, macOS y Linux; la de Android ejecuta un modelo en el teléfono o se conecta a tu ordenador. La herramienta de terminal z1llm se instala con npm y requiere la app de escritorio abierta.',
+          'Los modelos abiertos vienen de Hugging Face. La app de escritorio cubre Windows, macOS y Linux; la de Android ejecuta un modelo en el teléfono o se conecta a tu ordenador. La herramienta de terminal z1llm se instala con npm y usa la app de escritorio; en macOS y Linux también puede servir modelos sin la app.',
         ],
       },
       getIt: {
@@ -1067,7 +1103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Sistema: 'Windows 10 u 11 (64 bits)',
-            Descarga: '[Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 MB)',
+            Descarga: '[Zero1LLM_0.4.0_x64-setup.exe](https://www.zero1llm.ai/download) (81 MB)',
           },
           {
             Sistema: 'Mac con Apple Silicon (M1 o posterior)',
@@ -1075,11 +1111,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Sistema: 'Linux (x64)',
-            Descarga: '[Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 MB); en Fedora, instalación en una línea',
+            Descarga: '[Zero1LLM_0.4.0_amd64.deb](https://www.zero1llm.ai/download) (99 MB)',
           },
           {
             Sistema: 'Android',
-            Descarga: '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm); app para iPhone anunciada como «próximamente»',
+            Descarga: '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)',
           },
           {
             Sistema: 'Sitio web',
@@ -1090,7 +1126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Descarga: '[zero1llm.ai/privacy](https://www.zero1llm.ai/privacy)',
           },
         ],
-        note: 'Versión de escritorio revisada: 0.3.0, con instaladores fechados el 1 de diciembre de 2026 en el servidor de descargas. La ficha de Android muestra una actualización el 16 de diciembre de 2026, la más reciente encontrada. Según la [guía de instalación](https://www.zero1llm.ai/docs/install), el instalador de Windows está firmado y la app de Mac está firmada y notarizada por Apple; PromptQuorum no lo ha comprobado. No se admiten Mac con Intel. No se hallaron notas de versión públicas.',
+        note: 'Versiones de escritorio según la web: 0.4.0 para Windows y Linux, con instaladores fechados el 22 de diciembre de 2026 en el servidor de descargas, y 0.3.0 para Mac, del 1 de diciembre de 2026; la página de descargas llama a la app 0.4.0, pero sigue ofreciendo el archivo 0.3.0 para Mac. La ficha de Android muestra una actualización el 16 de diciembre de 2026, así que la actualización más reciente encontrada es la del 22 de diciembre de 2026. Según la [guía de instalación](https://www.zero1llm.ai/docs/install), el instalador de Windows está firmado y la app de Mac está firmada y notarizada por Apple; PromptQuorum no lo ha comprobado. Según la página de descargas, los Mac con Intel aún no se admiten; la guía solo menciona Apple Silicon. En Fedora, la página de descargas ofrece instalación en una línea; la página de inicio de la web marca una versión para App Store como próxima. No se hallaron notas de versión públicas.',
       },
       requirements: {
         id: 'requirements',
@@ -1100,23 +1136,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           'Memoria',
-          'Modelos que sugiere el sitio web',
+          'Modelos sugeridos',
         ],
         rows: [
           {
             Memoria: '8 GB',
-            'Modelos que sugiere el sitio web': 'Modelos pequeños, de 1B a 4B parámetros',
+            'Modelos sugeridos': 'Modelos pequeños, de 1B a 4B parámetros',
           },
           {
             Memoria: '16 GB',
-            'Modelos que sugiere el sitio web': 'De 7B a 12B parámetros',
+            'Modelos sugeridos': 'De 7B a 12B parámetros',
           },
           {
             Memoria: '32 GB o más',
-            'Modelos que sugiere el sitio web': 'Modelos mayores y de mezcla de expertos, además de lectura de imágenes',
+            'Modelos sugeridos': 'Modelos mayores, de mezcla de expertos, imágenes',
           },
         ],
-        note: 'La tarjeta gráfica es opcional en Windows y Linux. Se necesita una cuenta gratuita; tras iniciar sesión una vez, la app y los modelos locales funcionan sin conexión, pero la búsqueda web, el navegador y los modelos alojados requieren internet. Las condiciones fijan una edad mínima de 18 años.',
+        note: 'La tarjeta gráfica es opcional en Windows y Linux. Se necesita una cuenta gratuita; tras iniciar sesión una vez, la app y los modelos locales funcionan sin conexión, pero la búsqueda web, el navegador y los modelos alojados requieren internet. Las condiciones fijan una edad mínima de 18 años. La guía de instalación pide macOS 11 o posterior en Apple Silicon y unos GB de disco por modelo.',
       },
       pricing: {
         id: 'pricing',
@@ -1133,12 +1169,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Plan: 'Free',
             'Precio (USD)': '0 $',
-            'Qué indica la página': '1 dispositivo, modelos locales, búsqueda web, navegador junto al chat, app móvil',
+            'Qué indica la página': '1 dispositivo, modelos locales, búsqueda web, navegador',
           },
           {
             Plan: 'Pro',
             'Precio (USD)': '15 $ al mes',
-            'Qué indica la página': '2 dispositivos, modelos abiertos alojados con límites de uso, tus claves o tu nube',
+            'Qué indica la página': '2 dispositivos, modelos alojados, tus claves o tu nube',
           },
           {
             Plan: 'Teams',
@@ -1156,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Qué indica la página': 'Límites de dispositivos y uso a medida, soporte dedicado',
           },
         ],
-        note: 'Leído en [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) el 21 de diciembre de 2026; precios en dólares estadounidenses. Según la [política de reembolsos](https://www.zero1llm.ai/refunds), cada pago cubre 30 días y nada se renueva solo. Los modelos en tu ordenador no tienen límites de uso. Con tu propia clave o cuenta de nube, el proveedor te factura directamente.',
+        note: 'Leído en [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) el 22 de diciembre de 2026; precios en dólares estadounidenses, que pueden cambiar. Según la [política de reembolsos](https://www.zero1llm.ai/refunds), cada pago cubre 30 días, nada se renueva solo y un plan ya iniciado no se reembolsa, salvo cobros duplicados o erróneos. Pro menciona modelos abiertos alojados como Kimi K3, GLM 5.3 y DeepSeek V4 Flash, y la lista crece. Los modelos en tu ordenador no tienen límites de uso. Con tu propia clave o cuenta de nube, el proveedor te factura directamente.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1167,7 +1203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Comprueba tu equipo',
-            whyItMatters: 'Compara memoria y sistema con los requisitos; no se admiten Mac con Intel.',
+            whyItMatters: 'Compara memoria y sistema con los requisitos; según la página de descargas, aún no se admiten Mac con Intel.',
           },
           {
             title: 'Descarga y abre el instalador',
@@ -1191,7 +1227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Funciones que indica el sitio web',
         content: [
-          '**Cada punto siguiente procede del sitio web o de su registro de cambios.**',
+          '**Cada punto siguiente procede del sitio web y de sus páginas de ayuda.**',
         ],
         items: [
           '**Búsqueda web.** Respuestas con fuentes, mediante DuckDuckGo, Brave, Bing o tu propio servidor SearXNG.',
@@ -1201,6 +1237,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Memoria, proyectos y conectores.** Puedes ver y editar la memoria guardada, trabajar en carpetas de proyecto con cambios revisados y conectar servicios como GitHub mediante MCP.',
           '**Modelos en la nube (planes de pago).** Modelos abiertos alojados, o OpenAI, Anthropic, Gemini, OpenRouter y otros servidores con tu clave o tu nube.',
           '**App de Android.** Según la ficha de Play, ejecuta modelos en el teléfono, se conecta a tu Mac o PC y sincroniza conversaciones.',
+          '**API local y línea de comandos.** Los programas de tu ordenador pueden usar tus modelos mediante una dirección local en formato OpenAI o Anthropic en el puerto 47820; según los pasos de configuración, la inicias en Ajustes y cada petición necesita una clave. La herramienta z1llm requiere Node.js 20 o posterior y, en macOS y Linux, z1llm serve puede ofrecer modelos sin la app con un plan que incluya la API local, según las [páginas de ayuda](https://www.zero1llm.ai/docs/local-api); la página no indica qué plan la incluye.',
+          '**Notas de reuniones.** La app graba una llamada en tu ordenador sin que se una ningún bot y genera transcripción, resumen y tareas. La [página de reuniones](https://www.zero1llm.ai/docs/meetings) enumera inglés, español, francés, alemán, portugués, italiano, hindi, chino, japonés, coreano y árabe; todos salvo el inglés están en beta.',
+          '**Base de conocimiento.** Según la [página de ayuda sobre privacidad y seguridad](https://www.zero1llm.ai/docs/privacy), los conjuntos de datos marcados como “Solo modelos locales” nunca se envían a modelos en la nube; la página no indica qué ocurre con los conjuntos de datos sin esa marca.',
         ],
       },
       privacy: {
@@ -1208,7 +1247,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad y uso de la red',
         content: [
           '**El fabricante afirma que los modelos locales, chats, memoria y archivos permanecen en tu dispositivo.** Las búsquedas y las páginas permitidas van desde tu ordenador al buscador y a los sitios, y las claves de API se guardan en el llavero del sistema.',
-          'Según la [política de privacidad](https://www.zero1llm.ai/privacy) (del 13 de noviembre de 2026), los mensajes a modelos alojados pasan por los servidores del fabricante hacia DeepInfra, Fireworks AI u OpenRouter en Estados Unidos, sin que se almacene su contenido. Los mensajes entre teléfono y ordenador se retransmiten por esos servidores y se borran tras la entrega, como máximo a las tres horas. La política declara que no usa analítica de terceros ni informes de fallos.',
+          'Según la [política de privacidad](https://www.zero1llm.ai/privacy) (en vigor desde el 13 de noviembre de 2026, actualizada por última vez el 21 de diciembre de 2026), los mensajes a modelos alojados pasan por los servidores del fabricante hacia DeepInfra, Fireworks AI u OpenRouter en Estados Unidos. La política dice que el fabricante no almacena ni registra el contenido de estos mensajes y solo anota recuentos de uso; lo que conservan los tres proveedores no lo cubre esa declaración. Los mensajes entre teléfono y ordenador se retransmiten por esos servidores y se borran 2 minutos después de terminar la respuesta, a los 15 minutos si ningún ordenador los recoge y, como máximo, a las 3 horas. La política declara que no usa rastreadores publicitarios, analítica de terceros ni informes de fallos.',
+          'La política nombra a la empresa como responsable del tratamiento según el RGPD y como Data Fiduciary según la ley india de protección de datos personales (DPDP), sitúa sus servidores principales en la India (Google Cloud, región de Bombay) con algunos proveedores que tratan datos en Estados Unidos, y se apoya en las cláusulas contractuales tipo de la Comisión Europea para las transferencias desde el EEE. Enumera datos de cuenta como nombre y correo electrónico, mientras que la declaración del desarrollador en la sección de seguridad de los datos de Google Play indica que no se recopilan datos ni se comparten con terceros; lee ambas antes de decidir. Para las reuniones, las páginas de ayuda dicen que grabaciones y notas se quedan en tu ordenador salvo que actives la transcripción en la nube o uses un modelo en la nube para las notas, y las [condiciones](https://www.zero1llm.ai/terms) dejan en tus manos informar a los participantes y obtener el consentimiento legal necesario.',
         ],
         callouts: [
           {
@@ -1231,9 +1271,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lo que no pudimos verificar',
         items: [
           '**Calidad y velocidad reales.** PromptQuorum no ejecutó Zero1LLM: el rendimiento y el control del navegador son afirmaciones del fabricante.',
-          '**Código fuente.** No se enlaza repositorio, por lo que las declaraciones de privacidad no pueden comprobarse en el código.',
-          '**Trayectoria.** El producto es joven: la entrada de presentación del fabricante es del 7 de octubre de 2026.',
-          '**Notas de versión.** No se encontró registro público de cambios, así que los cambios hasta la 0.3.0 no están documentados.',
+          '**Código fuente.** No se enlaza repositorio de la app de escritorio. El paquete npm de la herramienta de terminal z1llm indica licencia MIT, pero el repositorio que figura respondió “no encontrado” el 22 de diciembre de 2026, por lo que las declaraciones de privacidad no pueden comprobarse en el código.',
+          '**Trayectoria.** El producto es joven: la entrada de presentación del fabricante es del 7 de octubre de 2026 y la ficha de Google Play mostraba más de 10 descargas el 22 de diciembre de 2026.',
+          '**Notas de versión.** No se encontró registro público de cambios, así que los cambios hasta la 0.4.0 de escritorio no están documentados; solo el registro de npm fecha las versiones de la herramienta de terminal (0.2.7 el 15 de diciembre de 2026).',
         ],
       },
       vsAlternatives: {
@@ -1251,28 +1291,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[LM Studio](/es/power-local-llm/lm-studio-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Precio / licencia': 'Gratis / propietaria',
-            'Diferencia clave': 'Explorador de modelos maduro y servidor local; sin control del navegador integrado',
+            'Diferencia clave': 'Explorador de modelos y servidor local para descargas',
           },
           {
             App: '[Jan](/es/power-local-llm/jan-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Precio / licencia': 'Gratis / variante de Apache 2.0',
-            'Diferencia clave': 'Cliente de chat sin conexión y de código abierto, con repositorio público',
+            'Diferencia clave': 'Chat sin conexión de código abierto, repositorio público',
           },
           {
             App: '[GPT4All](/es/power-local-llm/gpt4all-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Precio / licencia': 'Gratis / MIT',
-            'Diferencia clave': 'Chat de escritorio sencillo y de código abierto, con chat con documentos locales',
+            'Diferencia clave': 'Chat sencillo de código abierto con documentos locales',
           },
           {
             App: '[Msty](/es/power-local-llm/msty-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Precio / licencia': 'Freemium / código cerrado',
-            'Diferencia clave': 'Cliente de chat multiproveedor con nivel gratuito y mejoras de pago',
+            'Diferencia clave': 'Chat multiproveedor con nivel gratuito y planes de pago',
           },
         ],
-        note: 'Los detalles de los competidores cambian con frecuencia; confirma el precio, la licencia y las plataformas actuales en la ficha de cada app.',
+        note: 'Las entradas de la competencia siguen la ficha de cada app en el directorio de PromptQuorum; la licencia de Jan figura como variante de Apache 2.0 y Msty como código cerrado. Los detalles cambian con frecuencia; confirma el precio, la licencia y las plataformas actuales en la ficha de cada app.',
       },
       faq: {
         id: 'faq',
@@ -1294,6 +1334,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Puede Windows avisarme al instalar?',
             a: 'La guía de instalación dice que SmartScreen puede aparecer con una versión nueva aunque el instalador esté firmado; comprueba que el editor sea Zeronex.',
           },
+          {
+            q: '¿Puede Zero1LLM funcionar sin la app de escritorio, por ejemplo en un servidor?',
+            a: 'Según sus páginas de ayuda, z1llm serve ejecuta modelos sin la app en macOS y Linux, con un plan que incluya la API local (no indica cuál); Windows aún no es compatible. Requiere Node.js 20 o posterior, y la página indica que es novedad de la versión 0.2.0 de la herramienta de terminal y que se ha probado sobre todo en macOS.',
+          },
+          {
+            q: '¿Puede Zero1LLM grabar y resumir reuniones?',
+            a: 'Sí, según las páginas de ayuda: graba en tu ordenador sin bot y luego genera transcripción, resumen y tareas. Los idiomas de reunión son inglés, español, francés, alemán, portugués, italiano, hindi, chino, japonés, coreano y árabe, y todos salvo el inglés están en beta. Informar a los participantes y obtener el consentimiento legal necesario corresponde a ti según las condiciones.',
+          },
+          {
+            q: '¿Dónde guarda Zero1LLM los datos de la cuenta?',
+            a: 'La política de privacidad dice que sus servidores principales están en la India (Google Cloud, región de Bombay), que algunos proveedores tratan datos en Estados Unidos y que usa cláusulas contractuales tipo para las transferencias desde el EEE. Los chats con modelos locales permanecen en tu dispositivo, según el fabricante.',
+          },
         ],
       },
       verdict: {
@@ -1305,11 +1357,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Web de Zero1LLM](https://www.zero1llm.ai/) y [página de descargas](https://www.zero1llm.ai/download): versión, instaladores y requisitos, consultados el 21 de diciembre de 2026.',
+          '[Web de Zero1LLM](https://www.zero1llm.ai/) y [página de descargas](https://www.zero1llm.ai/download): versión, instaladores y requisitos, leídos el 22 de diciembre de 2026.',
           '[Guía de instalación](https://www.zero1llm.ai/docs/install): sistemas, firma y actualizaciones.',
           '[Precios](https://www.zero1llm.ai/pricing) y [reembolsos](https://www.zero1llm.ai/refunds): planes y condiciones de pago.',
           '[Privacidad](https://www.zero1llm.ai/privacy) y [condiciones](https://www.zero1llm.ai/terms): flujos de datos, licencia y empresa.',
           '[Ficha de Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): funciones de Android y fecha de actualización.',
+          'Páginas de ayuda de [API local](https://www.zero1llm.ai/docs/local-api), [línea de comandos](https://www.zero1llm.ai/docs/command-line), [uso sin la app](https://www.zero1llm.ai/docs/without-the-app), [reuniones](https://www.zero1llm.ai/docs/meetings), [privacidad en reuniones](https://www.zero1llm.ai/docs/meeting-privacy) y [privacidad y seguridad](https://www.zero1llm.ai/docs/privacy): funciones para desarrolladores, reuniones y flujos de datos, leídas el 22 de diciembre de 2026.',
+          '[z1llm en el registro de npm](https://registry.npmjs.org/z1llm): versión, licencia y fechas de lanzamiento de la herramienta de terminal.',
         ],
       },
       relatedReading: {
@@ -1329,14 +1383,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-21',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/zero1llm-review-hero-fr.webp',
     title: 'Test de Zero1LLM : chat local avec recherche web et contrôle du navigateur',
     seoTitle: 'Test de Zero1LLM : chat local avec recherche web',
-    intro: 'Zero1LLM est une application pour Windows, Mac Apple Silicon, Linux et Android qui, selon son site, exécute des modèles ouverts sur votre appareil et ajoute la recherche web avec sources, le travail sur fichiers et graphiques et un navigateur IA soumis à autorisation. Ce test reflète [zero1llm.ai](https://www.zero1llm.ai/) tel que consulté le 21 décembre 2026, quand la version de bureau téléchargeable était la 0.3.0.',
-    metaDescription: 'Test de Zero1LLM : IA locale sur Windows, Mac, Linux et Android avec recherche web, chat sur fichiers et navigateur. Prix et confidentialité.',
+    intro: 'Zero1LLM est une application pour Windows, Mac Apple Silicon, Linux et Android qui, selon son site, exécute des modèles ouverts sur votre appareil et ajoute la recherche web avec sources, le travail sur fichiers et graphiques et un navigateur IA soumis à autorisation. Ce test reflète [zero1llm.ai](https://www.zero1llm.ai/) tel que lu le 22 décembre 2026, quand les téléchargements Windows et Linux étaient en version 0.4.0 et celui du Mac en version 0.3.0.',
+    metaDescription: 'Test de Zero1LLM : IA locale sur Windows, Mac, Linux et Android avec recherche web, chat sur fichiers, navigateur. Prix et confidentialité selon l’éditeur.',
     twitterDescription: 'Test de Zero1LLM : des modèles ouverts sur votre appareil, avec recherche web et lecture de fichiers. Plateformes, installation, offres et données.',
     audience: 'Les personnes qui comparent des applications de chat IA locales et veulent savoir ce que Zero1LLM exige, coûte, comment il s’installe et quelles données quittent l’appareil.',
     readTime: '8 min de lecture',
@@ -1356,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA GPU',
       'AMD GPU',
     ],
-    leadAnswerBlock: '**Zero1LLM (version de bureau 0.3.0) est une application d’IA locale pour Windows, Mac Apple Silicon, Linux et Android qui, selon son site, garde vos discussions et modèles locaux sur votre appareil et peut chercher sur le web ou utiliser un navigateur avec votre accord.** L’offre gratuite est sans limite de durée ; PromptQuorum n’a ni installé ni testé l’application, tout ce qui suit vient de l’éditeur et de la fiche de la boutique.',
+    leadAnswerBlock: '**Zero1LLM est une application d’IA locale pour ordinateur et Android qui, selon son site, garde discussions et modèles locaux sur votre appareil et peut chercher sur le web ou utiliser un navigateur avec votre accord.** L’offre gratuite est illimitée dans le temps ; PromptQuorum ne l’a pas testée.',
     quickAnswerTop: {
       fr: {
         question: 'De quoi ai-je besoin pour faire tourner Zero1LLM ?',
@@ -1365,7 +1419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Exécute des modèles ouverts de Hugging Face sur votre ordinateur.',
           'Dialogue avec vos documents et analyse des tableurs avec des graphiques.',
           'Le contrôle du navigateur demande l’autorisation site par site (Windows et macOS).',
-          'Les installateurs de bureau sont signés, selon le guide d’installation.',
+          'Selon le guide d’installation, l’installateur Windows est signé (code signing) et l’application Mac est signée et notariée ; il ne dit pas si les paquets Linux sont signés.',
         ],
         updatedDate: '2026-12',
       },
@@ -1448,11 +1502,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : la fiche Android a été mise à jour le 16 décembre 2026 et les installateurs 0.3.0 datent du 1er décembre 2026 ; aucun avertissement d’abandon.',
+          'Maintenance : les installateurs 0.4.0 pour Windows et Linux datent du 22 décembre 2026, celui du Mac du 1er décembre 2026 et la fiche Android du 16 décembre 2026 ; aucun avertissement d’abandon.',
           'Licence : propriétaire selon les conditions de l’éditeur, composants open source sous leurs propres licences ; aucun dépôt de code n’est lié.',
           'Coût : offre gratuite sans limite de durée ; Pro à 15 $ par mois, puis des offres supérieures.',
           'Cloud : les modèles hébergés et vos propres clés d’API exigent une offre payante.',
-          'Base : site de l’éditeur et fiche Google Play, consultés le 21 décembre 2026, sans essai pratique.',
+          'Base : site de l’éditeur et fiche Google Play, lus le 22 décembre 2026, sans essai pratique.',
         ],
         callouts: [
           {
@@ -1466,7 +1520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qu’est-ce que Zero1LLM ?',
         content: [
           '**Zero1LLM est une application d’IA locale qui exécute des modèles ouverts sur votre ordinateur ou votre téléphone, avec des modèles cloud en option dans les offres payantes.** Le [site](https://www.zero1llm.ai/) désigne Zeronex Systems Private Limited, à Bengaluru (Inde), comme société éditrice.',
-          'Les modèles ouverts viennent de Hugging Face. L’application de bureau couvre Windows, macOS et Linux ; l’application Android exécute un modèle sur le téléphone ou se connecte à votre ordinateur. L’outil en ligne de commande z1llm s’installe via npm et nécessite l’application de bureau ouverte.',
+          'Les modèles ouverts viennent de Hugging Face. L’application de bureau couvre Windows, macOS et Linux ; l’application Android exécute un modèle sur le téléphone ou se connecte à votre ordinateur. L’outil en ligne de commande z1llm s’installe via npm et s’appuie sur l’application de bureau ; sous macOS et Linux, il peut aussi servir des modèles sans l’application.',
         ],
       },
       getIt: {
@@ -1482,7 +1536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Système': 'Windows 10 ou 11 (64 bits)',
-            'Téléchargement': '[Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 Mo)',
+            'Téléchargement': '[Zero1LLM_0.4.0_x64-setup.exe](https://www.zero1llm.ai/download) (81 Mo)',
           },
           {
             'Système': 'Mac Apple Silicon (M1 ou plus récent)',
@@ -1490,11 +1544,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Système': 'Linux (x64)',
-            'Téléchargement': '[Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 Mo) ; sous Fedora, installation en une ligne',
+            'Téléchargement': '[Zero1LLM_0.4.0_amd64.deb](https://www.zero1llm.ai/download) (99 Mo)',
           },
           {
             'Système': 'Android',
-            'Téléchargement': '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm) ; application iPhone annoncée comme « bientôt disponible »',
+            'Téléchargement': '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)',
           },
           {
             'Système': 'Site web',
@@ -1505,7 +1559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Téléchargement': '[zero1llm.ai/privacy](https://www.zero1llm.ai/privacy)',
           },
         ],
-        note: 'Version de bureau examinée : 0.3.0, fichiers d’installation datés du 1er décembre 2026 sur le serveur de téléchargement. La fiche Android indique une mise à jour le 16 décembre 2026, la plus récente trouvée. Selon le [guide d’installation](https://www.zero1llm.ai/docs/install), l’installateur Windows est signé et l’application Mac est signée et notariée par Apple ; PromptQuorum ne l’a pas vérifié. Les Mac Intel ne sont pas pris en charge. Aucune note de version publique n’a été trouvée.',
+        note: 'Versions de bureau selon le site : 0.4.0 pour Windows et Linux, avec des fichiers d’installation datés du 22 décembre 2026 sur le serveur de téléchargement, et 0.3.0 pour Mac, daté du 1er décembre 2026 ; la page de téléchargement nomme l’application 0.4.0 mais propose encore le fichier Mac 0.3.0. La fiche Android indique une mise à jour le 16 décembre 2026, donc la mise à jour la plus récente trouvée est celle du 22 décembre 2026. Selon le [guide d’installation](https://www.zero1llm.ai/docs/install), l’installateur Windows est signé et l’application Mac est signée et notariée par Apple ; PromptQuorum ne l’a pas vérifié. Selon la page de téléchargement, les Mac Intel ne sont pas encore pris en charge ; le guide ne cite qu’Apple Silicon. Sous Fedora, la page de téléchargement propose une installation en une ligne ; la page d’accueil du site annonce une version App Store comme bientôt disponible. Aucune note de version publique n’a été trouvée.',
       },
       requirements: {
         id: 'requirements',
@@ -1515,23 +1569,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           'Mémoire',
-          'Modèles suggérés par le site',
+          'Modèles suggérés',
         ],
         rows: [
           {
             'Mémoire': '8 GB',
-            'Modèles suggérés par le site': 'Petits modèles, de 1B à 4B paramètres',
+            'Modèles suggérés': 'Petits modèles, de 1B à 4B paramètres',
           },
           {
             'Mémoire': '16 GB',
-            'Modèles suggérés par le site': 'De 7B à 12B paramètres',
+            'Modèles suggérés': 'De 7B à 12B paramètres',
           },
           {
             'Mémoire': '32 GB ou plus',
-            'Modèles suggérés par le site': 'Modèles plus grands et modèles à mélange d’experts, ainsi que la lecture d’images',
+            'Modèles suggérés': 'Modèles plus grands, mélange d’experts, images',
           },
         ],
-        note: 'La carte graphique est facultative sous Windows et Linux. Un compte gratuit est obligatoire ; après une première connexion, l’application et les modèles locaux fonctionnent hors ligne, mais la recherche web, le navigateur et les modèles hébergés demandent une connexion. Les conditions fixent l’âge minimal à 18 ans.',
+        note: 'La carte graphique est facultative sous Windows et Linux. Un compte gratuit est obligatoire ; après une première connexion, l’application et les modèles locaux fonctionnent hors ligne, mais la recherche web, le navigateur et les modèles hébergés demandent une connexion. Les conditions fixent l’âge minimal à 18 ans. Le guide d’installation demande macOS 11 ou plus récent sur Apple Silicon et quelques Go d’espace disque par modèle.',
       },
       pricing: {
         id: 'pricing',
@@ -1548,12 +1602,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Offre: 'Free',
             'Prix (USD)': '0 $',
-            'Ce que la page indique': '1 appareil, modèles locaux, recherche web, navigateur à côté du chat, application mobile',
+            'Ce que la page indique': '1 appareil, modèles locaux, recherche web, navigateur',
           },
           {
             Offre: 'Pro',
             'Prix (USD)': '15 $ par mois',
-            'Ce que la page indique': '2 appareils, modèles open source hébergés avec limites d’usage, vos clés ou votre cloud',
+            'Ce que la page indique': '2 appareils, modèles hébergés, vos clés ou votre cloud',
           },
           {
             Offre: 'Teams',
@@ -1571,7 +1625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Ce que la page indique': 'Limites d’appareils et d’usage sur mesure, assistance dédiée',
           },
         ],
-        note: 'Relevé sur [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) le 21 décembre 2026 ; prix en dollars US. Selon la [politique de remboursement](https://www.zero1llm.ai/refunds), chaque paiement couvre 30 jours et rien ne se renouvelle automatiquement. Les modèles sur votre ordinateur n’ont pas de limite d’usage. Avec votre propre clé ou compte cloud, le fournisseur vous facture directement.',
+        note: 'Relevé sur [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) le 22 décembre 2026 ; prix en dollars US, susceptibles de changer. Selon la [politique de remboursement](https://www.zero1llm.ai/refunds), chaque paiement couvre 30 jours, rien ne se renouvelle automatiquement et une offre entamée n’est pas remboursée, sauf paiement en double ou montant erroné. L’offre Pro cite des modèles open source hébergés tels que Kimi K3, GLM 5.3 et DeepSeek V4 Flash, et la liste s’allonge. Les modèles sur votre ordinateur n’ont pas de limite d’usage. Avec votre propre clé ou compte cloud, le fournisseur vous facture directement.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1582,7 +1636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Vérifier votre ordinateur',
-            whyItMatters: 'Comparez mémoire et système avec la configuration ci-dessus ; les Mac Intel ne sont pas pris en charge.',
+            whyItMatters: 'Comparez mémoire et système avec la configuration ci-dessus ; selon la page de téléchargement, les Mac Intel ne sont pas encore pris en charge.',
           },
           {
             title: 'Télécharger et ouvrir l’installeur',
@@ -1606,7 +1660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Fonctions listées par le site',
         content: [
-          '**Chaque élément ci-dessous provient du site ou de son journal des modifications.**',
+          '**Chaque élément ci-dessous provient du site et de ses pages d’aide.**',
         ],
         items: [
           '**Recherche web.** Réponses avec sources, via DuckDuckGo, Brave, Bing ou votre propre serveur SearXNG.',
@@ -1616,6 +1670,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mémoire, projets et connecteurs.** La mémoire enregistrée est consultable et modifiable, les dossiers de projet montrent les changements à valider et des services comme GitHub se connectent via MCP.',
           '**Modèles cloud (offres payantes).** Modèles open source hébergés, ou OpenAI, Anthropic, Gemini, OpenRouter et d’autres serveurs avec votre clé ou votre cloud.',
           '**Application Android.** Selon la fiche Play, elle exécute des modèles sur le téléphone, se connecte à votre Mac ou PC et synchronise les conversations.',
+          '**API locale et ligne de commande.** Les programmes de votre ordinateur peuvent utiliser vos modèles via une adresse locale au format OpenAI ou Anthropic sur le port 47820 ; selon les étapes de configuration, vous la démarrez dans les réglages, et chaque requête exige une clé. L’outil z1llm demande Node.js 20 ou plus récent, et sous macOS et Linux, z1llm serve peut servir des modèles sans l’application avec une offre incluant l’API locale, selon les [pages d’aide](https://www.zero1llm.ai/docs/local-api) ; la page n’indique pas quelle offre l’inclut.',
+          '**Notes de réunion.** L’application enregistre un appel sur votre ordinateur sans qu’aucun robot ne rejoigne, puis produit transcription, résumé et tâches. La [page sur les réunions](https://www.zero1llm.ai/docs/meetings) cite l’anglais, l’espagnol, le français, l’allemand, le portugais, l’italien, l’hindi, le chinois, le japonais, le coréen et l’arabe, toutes les langues sauf l’anglais étant en bêta.',
+          '**Base de connaissances.** Selon la [page d’aide sur la confidentialité et la sécurité](https://www.zero1llm.ai/docs/privacy), les jeux de données marqués « Modèles locaux uniquement » ne sont jamais envoyés à des modèles cloud ; la page n’indique pas ce qu’il en est des jeux de données sans ce marquage.',
         ],
       },
       privacy: {
@@ -1623,7 +1680,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité et usage du réseau',
         content: [
           '**L’éditeur indique que modèles locaux, discussions, mémoire et fichiers restent sur votre appareil.** Les recherches web et pages autorisées partent de votre ordinateur vers le moteur et les sites concernés, et les clés d’API sont dans le trousseau du système.',
-          'Selon la [politique de confidentialité](https://www.zero1llm.ai/privacy) (datée du 13 novembre 2026), les messages destinés aux modèles hébergés transitent par les serveurs de l’éditeur vers DeepInfra, Fireworks AI ou OpenRouter aux États-Unis, sans que leur contenu soit conservé. Les messages entre téléphone et ordinateur sont relayés par ces serveurs puis supprimés après remise, au plus tard après trois heures. La politique indique n’utiliser ni analyse tierce ni rapport de plantage.',
+          'Selon la [politique de confidentialité](https://www.zero1llm.ai/privacy) (en vigueur depuis le 13 novembre 2026, dernière mise à jour le 21 décembre 2026), les messages destinés aux modèles hébergés transitent par les serveurs de l’éditeur vers DeepInfra, Fireworks AI ou OpenRouter aux États-Unis. La politique indique que l’éditeur ne conserve ni n’enregistre le contenu de ces messages et ne relève que des compteurs d’usage ; ce que conservent les trois prestataires n’est pas couvert par cette déclaration. Les messages entre téléphone et ordinateur sont relayés par ces serveurs puis supprimés 2 minutes après la fin de la réponse, après 15 minutes si aucun ordinateur ne les récupère, et au plus tard après 3 heures. La politique indique n’utiliser ni traceurs publicitaires, ni analyse tierce, ni rapport de plantage.',
+          'La politique désigne la société comme responsable du traitement au sens du RGPD et comme Data Fiduciary au sens de la loi indienne DPDP, place ses principaux serveurs en Inde (Google Cloud, région de Mumbai) tandis que certains prestataires traitent des données aux États-Unis, et s’appuie sur les clauses contractuelles types de la Commission européenne pour les transferts depuis l’EEE. Elle énumère des données de compte comme le nom et l’adresse e-mail, alors que la déclaration du développeur dans la rubrique de sécurité des données de Google Play indique qu’aucune donnée n’est collectée ni partagée avec des tiers ; lisez les deux avant de décider. Pour les réunions, les pages d’aide disent que les enregistrements et notes restent sur votre ordinateur, sauf si vous activez la transcription cloud ou un modèle cloud pour les notes, et les [conditions](https://www.zero1llm.ai/terms) vous laissent le soin d’informer les participants et d’obtenir tout consentement légalement requis.',
         ],
         callouts: [
           {
@@ -1646,9 +1704,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Ce que nous n’avons pas pu vérifier',
         items: [
           '**Qualité et vitesse réelles.** PromptQuorum n’a pas exécuté Zero1LLM : performances et contrôle du navigateur sont les affirmations de l’éditeur.',
-          '**Code source.** Aucun dépôt n’est lié, les déclarations de confidentialité ne peuvent donc pas être vérifiées dans le code.',
-          '**Recul.** Le produit est jeune : le billet de présentation de l’éditeur date du 7 octobre 2026.',
-          '**Notes de version.** Aucun journal public n’a été trouvé ; les changements jusqu’à la 0.3.0 ne sont pas documentés.',
+          '**Code source.** Aucun dépôt n’est lié pour l’application de bureau. Le paquet npm de l’outil en ligne de commande z1llm indique une licence MIT, mais le dépôt qu’il mentionne a répondu « introuvable » le 22 décembre 2026 ; les déclarations de confidentialité ne peuvent donc pas être vérifiées dans le code.',
+          '**Recul.** Le produit est jeune : le billet de présentation de l’éditeur date du 7 octobre 2026, et la fiche Google Play affichait plus de 10 téléchargements le 22 décembre 2026.',
+          '**Notes de version.** Aucun journal public n’a été trouvé ; les changements jusqu’à la version de bureau 0.4.0 ne sont pas documentés, et seul le registre npm date les versions de l’outil en ligne de commande (0.2.7 le 15 décembre 2026).',
         ],
       },
       vsAlternatives: {
@@ -1666,7 +1724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Application: '[LM Studio](/fr/power-local-llm/lm-studio-review)',
             Plateformes: 'Windows, macOS, Linux',
             'Prix / licence': 'Gratuit / propriétaire',
-            'Différence clé': 'Navigateur de modèles abouti et serveur local ; pas de contrôle du navigateur intégré',
+            'Différence clé': 'Navigateur de modèles et serveur local pour modèles',
           },
           {
             Application: '[Jan](/fr/power-local-llm/jan-review)',
@@ -1678,16 +1736,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Application: '[GPT4All](/fr/power-local-llm/gpt4all-review)',
             Plateformes: 'Windows, macOS, Linux',
             'Prix / licence': 'Gratuit / MIT',
-            'Différence clé': 'Chat de bureau open source simple, avec discussion sur documents locaux',
+            'Différence clé': 'Chat de bureau open source simple, avec documents locaux',
           },
           {
             Application: '[Msty](/fr/power-local-llm/msty-review)',
             Plateformes: 'Windows, macOS, Linux',
             'Prix / licence': 'Freemium / code fermé',
-            'Différence clé': 'Client de chat multifournisseur avec offre gratuite et mises à niveau payantes',
+            'Différence clé': 'Chat multifournisseur, offre gratuite et offres payantes',
           },
         ],
-        note: 'Les détails des concurrents changent souvent ; vérifiez prix, licence et plateformes sur la fiche de chaque application.',
+        note: 'Les entrées des concurrents suivent la fiche de chaque application dans l’annuaire PromptQuorum ; la licence de Jan est indiquée comme variante d’Apache 2.0 et Msty comme code fermé. Les détails changent souvent ; vérifiez prix, licence et plateformes sur la fiche de chaque application.',
       },
       faq: {
         id: 'faq',
@@ -1709,6 +1767,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Windows peut-il quand même afficher un avertissement ?',
             a: 'Le guide d’installation précise que SmartScreen peut apparaître pour une version récente malgré la signature ; vérifiez que l’éditeur est Zeronex.',
           },
+          {
+            q: 'Zero1LLM fonctionne-t-il sans l’application de bureau, par exemple sur un serveur ?',
+            a: 'Selon ses pages d’aide, z1llm serve exécute des modèles sans l’application sous macOS et Linux, avec une offre incluant l’API locale (sans dire laquelle) ; Windows n’est pas encore pris en charge. Il faut Node.js 20 ou plus récent, et la page indique que c’est nouveau dans la version 0.2.0 de l’outil en ligne de commande, surtout testé sous macOS.',
+          },
+          {
+            q: 'Zero1LLM peut-il enregistrer et résumer des réunions ?',
+            a: 'Oui, selon les pages d’aide : il enregistre sur votre ordinateur sans robot, puis produit transcription, résumé et tâches. Les langues de réunion sont l’anglais, l’espagnol, le français, l’allemand, le portugais, l’italien, l’hindi, le chinois, le japonais, le coréen et l’arabe, toutes sauf l’anglais en bêta. Informer les participants et obtenir tout consentement légalement requis vous incombe selon les conditions.',
+          },
+          {
+            q: 'Où Zero1LLM conserve-t-il les données du compte ?',
+            a: 'La politique de confidentialité indique que les principaux serveurs sont en Inde (Google Cloud, région de Mumbai), que certains prestataires traitent des données aux États-Unis et que des clauses contractuelles types s’appliquent aux transferts depuis l’EEE. Les discussions avec des modèles locaux restent sur votre appareil, selon l’éditeur.',
+          },
         ],
       },
       verdict: {
@@ -1720,11 +1790,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Site de Zero1LLM](https://www.zero1llm.ai/) et [page de téléchargement](https://www.zero1llm.ai/download) : version, installateurs et configuration, consultés le 21 décembre 2026.',
+          '[Site de Zero1LLM](https://www.zero1llm.ai/) et [page de téléchargement](https://www.zero1llm.ai/download) : version, installateurs et configuration, lus le 22 décembre 2026.',
           '[Guide d’installation](https://www.zero1llm.ai/docs/install) : systèmes, signature et mises à jour.',
           '[Prix](https://www.zero1llm.ai/pricing) et [remboursements](https://www.zero1llm.ai/refunds) : offres et conditions de paiement.',
           '[Confidentialité](https://www.zero1llm.ai/privacy) et [conditions](https://www.zero1llm.ai/terms) : flux de données, licence et société.',
           '[Fiche Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm) : fonctions Android et date de mise à jour.',
+          'Pages d’aide sur l’[API locale](https://www.zero1llm.ai/docs/local-api), la [ligne de commande](https://www.zero1llm.ai/docs/command-line), l’[usage sans l’application](https://www.zero1llm.ai/docs/without-the-app), les [réunions](https://www.zero1llm.ai/docs/meetings), la [confidentialité des réunions](https://www.zero1llm.ai/docs/meeting-privacy) et la [confidentialité et sécurité](https://www.zero1llm.ai/docs/privacy) : fonctions pour développeurs, réunions et flux de données, lues le 22 décembre 2026.',
+          '[z1llm dans le registre npm](https://registry.npmjs.org/z1llm) : version, licence et dates de publication de l’outil en ligne de commande.',
         ],
       },
       relatedReading: {
@@ -1744,14 +1816,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-21',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/zero1llm-review-hero-ja.webp',
     title: 'Zero1LLMレビュー：Web検索とブラウザー操作を備えたローカルチャットアプリ',
     seoTitle: 'Zero1LLMレビュー：Web検索付きのローカルチャットアプリ',
-    intro: 'Zero1LLMは、Windows、Apple Silicon搭載Mac、Linux、Android向けのアプリです。公式サイトによると、オープンモデルを手元の端末で動かし、出典付きWeb検索、ファイルとグラフの処理、許可制のAIブラウザを加えます。本レビューは2026年12月21日に確認した[zero1llm.ai](https://www.zero1llm.ai/)の内容で、当時のデスクトップ版はバージョン0.3.0でした。',
-    metaDescription: 'Zero1LLMレビュー：Windows・Mac・Linux・Androidで使えるローカルAI。Web検索、ファイル対話、ブラウザ操作、料金とプライバシーを確認。',
+    intro: 'Zero1LLMは、Windows、Apple Silicon搭載Mac、Linux、Android向けのアプリです。公式サイトによると、オープンモデルを手元の端末で動かし、出典付きWeb検索、ファイルとグラフの処理、許可制のAIブラウザを加えます。本レビューは2026年12月22日に読み取った[zero1llm.ai](https://www.zero1llm.ai/)の内容で、当時のダウンロードはWindows版とLinux版が0.4.0、Mac版が0.3.0でした。',
+    metaDescription: 'Zero1LLMレビュー：Windows・Mac・Linux・Androidで使えるローカルAI。Web検索、ファイル対話、ブラウザ操作、料金とプライバシーは開発元の説明に基づく。',
     twitterDescription: 'Zero1LLMレビュー：手元の端末でオープンモデルを実行し、Web検索とファイル読み取りも。対応環境、インストーラー、料金、データの扱い。',
     audience: 'ローカルAIチャットアプリを比較し、Zero1LLMの必要環境、料金、導入方法、端末の外に出るデータを知りたい人。',
     readTime: '8分で読める',
@@ -1771,7 +1843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA GPU',
       'AMD GPU',
     ],
-    leadAnswerBlock: '**Zero1LLM（デスクトップ版0.3.0）は、Windows、Apple Silicon搭載Mac、Linux、Android向けのローカルAIアプリです。公式サイトによると、チャットとローカルモデルは端末内に保存され、許可すればWeb検索やブラウザ操作もできます。** 無料プランに期限はありません。PromptQuorumは本アプリをインストールも試用もしておらず、記載内容は開発元とストア掲載情報に基づきます。',
+    leadAnswerBlock: '**Zero1LLMは、Windows、Apple Silicon搭載Mac、Linux、Android向けのローカルAIアプリです。公式サイトによると、チャットとローカルモデルは端末内に保存され、許可すればWeb検索やブラウザ操作もできます。** 無料プランに期限はありません。PromptQuorumは本アプリを試用していません。',
     quickAnswerTop: {
       ja: {
         question: 'Zero1LLMを動かすには何が必要ですか？',
@@ -1780,7 +1852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Hugging Faceのオープンモデルを自分のPCで実行します。',
           '文書と対話し、表計算データをグラフ付きで分析します。',
           'ブラウザ操作はサイトごとに許可を求めます（WindowsとmacOS）。',
-          'インストールガイドによると、デスクトップ版のインストーラーは署名済みです。',
+          'インストールガイドによると、Windows版インストーラーはコード署名済み、Mac版アプリはAppleの署名と公証を受けています。Linuxパッケージの署名には触れていません。',
         ],
         updatedDate: '2026-12',
       },
@@ -1863,11 +1935,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '保守状況：Android版の掲載情報は2026年12月16日に更新され、0.3.0のインストーラーは2026年12月1日付のため、放置の警告は不要です。',
-          'ライセンス：開発元の利用規約に基づくプロプライエタリで、オープンソース部品は各ライセンスに従います。ソースのリポジトリは公開されていません。',
+          '保守状況：Windows版とLinux版の0.4.0インストーラーは2026年12月22日付、Mac版は2026年12月1日付、Android版の掲載情報は2026年12月16日の更新のため、放置の警告は不要です。',
+          'ライセンス：開発元の利用規約に基づくプロプライエタリで、オープンソース部品は各ライセンスに従います。ソースのリポジトリへのリンクは確認できません。',
           '料金：無料プランは無期限。Proは月15ドルで、上位プランもあります。',
           'クラウド：ホスト型モデルや自分のAPIキーの利用には有料プランが必要です。',
-          '根拠：開発元サイトとGoogle Playの掲載情報（2026年12月21日確認）。実機テストはしていません。',
+          '根拠：開発元サイトとGoogle Playの掲載情報（2026年12月22日に読み取り）。実機テストはしていません。',
         ],
         callouts: [
           {
@@ -1881,7 +1953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Zero1LLMとは',
         content: [
           '**Zero1LLMは、オープンモデルをPCやスマートフォンで実行するローカルAIアプリで、有料プランではクラウドモデルも選べます。** [公式サイト](https://www.zero1llm.ai/)は、運営会社をインド・ベンガルールのZeronex Systems Private Limitedと記載しています。',
-          'オープンモデルはHugging Faceから取得します。デスクトップ版はWindows、macOS、Linuxに対応し、Android版はスマートフォン上でモデルを動かすか、自分のPCに接続します。コマンドラインツールz1llmはnpmで導入し、デスクトップアプリの起動が必要です。',
+          'オープンモデルはHugging Faceから取得します。デスクトップ版はWindows、macOS、Linuxに対応し、Android版はスマートフォン上でモデルを動かすか、自分のPCに接続します。コマンドラインツールz1llmはnpmで導入し、デスクトップアプリを利用します。macOSとLinuxではアプリなしでモデルを提供することもできます。',
         ],
       },
       getIt: {
@@ -1897,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'システム': 'Windows 10／11（64ビット）',
-            'ダウンロード': '[Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download)（73MB）',
+            'ダウンロード': '[Zero1LLM_0.4.0_x64-setup.exe](https://www.zero1llm.ai/download)（81MB）',
           },
           {
             'システム': 'Apple Silicon搭載Mac（M1以降）',
@@ -1905,11 +1977,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'システム': 'Linux（x64）',
-            'ダウンロード': '[Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download)（81MB）。Fedoraは1行コマンドで導入',
+            'ダウンロード': '[Zero1LLM_0.4.0_amd64.deb](https://www.zero1llm.ai/download)（99MB）',
           },
           {
             'システム': 'Android',
-            'ダウンロード': '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)。iPhoneアプリは「近日公開」',
+            'ダウンロード': '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)',
           },
           {
             'システム': '公式サイト',
@@ -1920,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ダウンロード': '[zero1llm.ai/privacy](https://www.zero1llm.ai/privacy)',
           },
         ],
-        note: '確認したデスクトップ版は0.3.0で、ダウンロードサーバー上のインストーラーは2026年12月1日付です。Android版の掲載情報には2026年12月16日の更新があり、確認できた最新の更新です。[インストールガイド](https://www.zero1llm.ai/docs/install)によると、Windows版はコード署名済み、Mac版はAppleの署名と公証を受けています（PromptQuorumは未確認）。Intel Macは非対応です。公開されたリリースノートは見つかりませんでした。',
+        note: '公式サイトによるデスクトップ版は、WindowsとLinuxが0.4.0（ダウンロードサーバー上のインストーラーは2026年12月22日付）、Macが0.3.0（2026年12月1日付）です。ダウンロードページはアプリを0.4.0と表記していますが、Mac用ファイルは0.3.0のままです。Android版の掲載情報には2026年12月16日の更新があり、確認できた最新の更新は2026年12月22日です。[インストールガイド](https://www.zero1llm.ai/docs/install)によると、Windows版はコード署名済み、Mac版はAppleの署名と公証を受けています（PromptQuorumは未確認）。ダウンロードページはIntel Macを「未対応」と案内しており、ガイドが挙げるのはApple Siliconのみです。Fedoraでは、ダウンロードページが1行コマンドでの導入を案内しています。公式サイトのトップページはApp Store版を近日公開としています。公開されたリリースノートは見つかりませんでした。',
       },
       requirements: {
         id: 'requirements',
@@ -1946,7 +2018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '公式サイトが示すモデル': 'より大きなモデルとMixture-of-Expertsモデル、および画像の読み取り',
           },
         ],
-        note: 'WindowsとLinuxではグラフィックカードは任意です。無料アカウントが必要で、一度サインインすればアプリとローカルモデルはオフラインで動きます。Web検索、ブラウザ、ホスト型モデルには接続が必要です。利用規約の対象年齢は18歳以上です。',
+        note: 'WindowsとLinuxではグラフィックカードは任意です。無料アカウントが必要で、一度サインインすればアプリとローカルモデルはオフラインで動きます。Web検索、ブラウザ、ホスト型モデルには接続が必要です。利用規約の対象年齢は18歳以上です。インストールガイドでは、MacはApple SiliconでmacOS 11以降、モデルごとに数GBのディスク容量が必要とされています。',
       },
       pricing: {
         id: 'pricing',
@@ -1986,7 +2058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ページに記載の内容': '端末数と利用上限を個別設定、専任サポート',
           },
         ],
-        note: '2026年12月21日に[zero1llm.ai/pricing](https://www.zero1llm.ai/pricing)で確認。価格は米ドルです。[返金ポリシー](https://www.zero1llm.ai/refunds)によると、1回の支払いで30日間利用でき、自動更新はありません。自分のPC上のモデルに利用上限はありません。自分のキーやクラウドを使う場合は、提供元から直接請求されます。',
+        note: '2026年12月22日に[zero1llm.ai/pricing](https://www.zero1llm.ai/pricing)で読み取り。価格は米ドルで、変更される場合があります。[返金ポリシー](https://www.zero1llm.ai/refunds)によると、1回の支払いで30日間利用でき、自動更新はなく、開始したプランは二重請求や請求額の誤りを除いて返金されません。Proの欄にはKimi K3、GLM 5.3、DeepSeek V4 Flashなどのホスト型オープンモデルが挙げられ、一覧は増えていくとされています。自分のPC上のモデルに利用上限はありません。自分のキーやクラウドを使う場合は、提供元から直接請求されます。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1997,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'お使いのPCを確認する',
-            whyItMatters: '上記の要件とメモリやOSを照らし合わせます。Intel Macは非対応です。',
+            whyItMatters: '上記の要件とメモリやOSを照らし合わせます。ダウンロードページによると、Intel Macは未対応です。',
           },
           {
             title: 'インストーラーをダウンロードして開く',
@@ -2021,7 +2093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: '公式サイトに記載された機能',
         content: [
-          '**以下の項目はすべて、公式サイトまたはその変更履歴に基づきます。**',
+          '**以下の項目はすべて、公式サイトとそのヘルプページに基づきます。**',
         ],
         items: [
           '**Web検索。** DuckDuckGo、Brave、Bing、または自前のSearXNGサーバーを使い、出典付きで回答します。',
@@ -2031,6 +2103,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**メモリ・プロジェクト・コネクタ。** 保存された記憶は閲覧・編集でき、プロジェクトフォルダーでは変更を確認して作業し、GitHubなどとMCPで接続できます。',
           '**クラウドモデル（有料プラン）。** ホスト型オープンモデル、または自分のキーやクラウドでOpenAI、Anthropic、Gemini、OpenRouterなどを利用します。',
           '**Androidアプリ。** Playの掲載情報によると、スマートフォン上でモデルを実行し、MacやPCに接続して会話を同期します。',
+          '**ローカルAPIとコマンドライン。** 同じPC上のプログラムは、ポート47820のOpenAI形式またはAnthropic形式のローカルアドレスから、手元のモデルを利用できます。設定手順によると、設定画面から起動し、すべてのリクエストにキーが必要です。z1llmにはNode.js 20以降が必要で、[ヘルプページ](https://www.zero1llm.ai/docs/local-api)によると、macOSとLinuxではローカルAPIを含むプランでz1llm serveによりアプリなしでモデルを提供できます。どのプランがローカルAPIを含むかは、同ページに記載がありません。',
+          '**会議メモ。** 通話をPC上で録音し（ボットは参加しません）、文字起こし、要約、タスクを作成します。[会議ページ](https://www.zero1llm.ai/docs/meetings)が挙げる会議の言語は、英語、スペイン語、フランス語、ドイツ語、ポルトガル語、イタリア語、ヒンディー語、中国語、日本語、韓国語、アラビア語で、英語以外はすべてベータ版です。',
+          '**ナレッジベース。** [プライバシーとセキュリティのヘルプページ](https://www.zero1llm.ai/docs/privacy)によると、「ローカルモデルのみ」と設定したデータセットはクラウドモデルに送信されません。マークのないデータセットの扱いは同ページに記載がありません。',
         ],
       },
       privacy: {
@@ -2038,7 +2113,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシーとネットワーク利用',
         content: [
           '**開発元によると、ローカルモデル、チャット、記憶、ファイルは端末内に残ります。** Web検索と許可したページへの通信はPCから検索エンジンや各サイトへ直接送られ、APIキーはOSのキーチェーンに保存されます。',
-          '[プライバシーポリシー](https://www.zero1llm.ai/privacy)（2026年11月13日付）によると、ホスト型モデルへのメッセージは開発元のサーバーを経由して米国のDeepInfra、Fireworks AI、OpenRouterに送られ、内容は保存されません。スマートフォンとPC間のメッセージも同社サーバーで中継され、配信後（遅くとも3時間後）に削除されます。第三者の解析ツールやクラッシュレポートは使わないと記載されています。',
+          '[プライバシーポリシー](https://www.zero1llm.ai/privacy)（2026年11月13日施行、2026年12月21日最終更新）によると、ホスト型モデルへのメッセージは開発元のサーバーを経由して米国のDeepInfra、Fireworks AI、OpenRouterに送られます。同ポリシーは、開発元がこれらのメッセージの内容を保存も記録もせず利用回数だけを記録するとしており、3社が保持する内容はこの記述の対象外です。スマートフォンとPC間のメッセージも同社サーバーで中継され、返信の終了から2分後、PCが受け取らない場合は15分後、遅くとも3時間後に削除されます。広告トラッカー、第三者の解析ツール、クラッシュレポートは使わないと記載されています。',
+          '同ポリシーは、同社をGDPR上の管理者およびインドのデジタル個人データ保護法（DPDP）上のData Fiduciaryと位置づけ、主なサーバーはインド（Google Cloudのムンバイリージョン）にあり、一部の委託先は米国でデータを処理すると記載し、EEAからの移転には欧州委員会の標準契約条項を用いるとしています。氏名やメールアドレスなどのアカウント情報が挙げられている一方、Google Playのデータセーフティでは、開発元の申告として「データの収集なし、第三者とのデータ共有なし」と表示されています。判断前に両方をご確認ください。会議については、ヘルプページによると、クラウド文字起こしやクラウドのノート用モデルを有効にしない限り、録音とノートはPC内に残ります。参加者への告知と法的に必要な同意の取得は、[利用規約](https://www.zero1llm.ai/terms)上、利用者の責任です。',
         ],
         callouts: [
           {
@@ -2061,9 +2137,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '確認できなかった点',
         items: [
           '**実際の品質と速度。** PromptQuorumはZero1LLMを実行していないため、性能やブラウザ操作は開発元の説明です。',
-          '**ソースコード。** リポジトリが公開されていないため、プライバシーの説明をコードで確かめられません。',
-          '**実績。** 新しい製品で、開発元の紹介記事は2026年10月7日付です。',
-          '**リリースノート。** 公開の変更履歴が見つからず、0.3.0までの変更内容は分かりません。',
+          '**ソースコード。** デスクトップアプリのリポジトリへのリンクは確認できません。コマンドラインツールz1llmのnpmパッケージはMITライセンスと記していますが、記載のリポジトリは2026年12月22日時点で「見つかりません」と表示されたため、プライバシーの説明をコードで確かめられません。',
+          '**実績。** 新しい製品で、開発元の紹介記事は2026年10月7日付、Google Playの掲載情報のダウンロード数は2026年12月22日時点で10回以上でした。',
+          '**リリースノート。** 公開の変更履歴が見つからず、デスクトップ版0.4.0までの変更内容は分かりません。リリース日が分かるのはnpmレジストリ上のコマンドラインツールだけです（0.2.7は2026年12月15日）。',
         ],
       },
       vsAlternatives: {
@@ -2081,7 +2157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'アプリ': '[LM Studio](/ja/power-local-llm/lm-studio-review)',
             '対応プラットフォーム': 'Windows、macOS、Linux',
             '価格／ライセンス': '無料／プロプライエタリ',
-            '主な違い': '成熟したモデルブラウザーとローカルサーバーを備える。ブラウザー操作は内蔵していない',
+            '主な違い': 'モデルの検索と、ダウンロード済みモデル向けローカルサーバー',
           },
           {
             'アプリ': '[Jan](/ja/power-local-llm/jan-review)',
@@ -2102,7 +2178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': '無料枠と有料アップグレードのある、複数プロバイダー対応のチャットクライアント',
           },
         ],
-        note: '競合の情報は頻繁に変わります。価格、ライセンス、対応プラットフォームは各アプリの掲載ページでご確認ください。',
+        note: '競合の情報は、PromptQuorumのディレクトリにある各アプリの掲載内容に基づきます。JanのライセンスはApache 2.0の派生と表記し、Mstyはクローズドソースとして掲載しています。情報は頻繁に変わります。価格、ライセンス、対応プラットフォームは各アプリの掲載ページでご確認ください。',
       },
       faq: {
         id: 'faq',
@@ -2124,6 +2200,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'インストール時にWindowsが警告することはありますか？',
             a: 'インストールガイドによると、署名済みでも新しい版ではSmartScreenが表示される場合があります。発行元がZeronexか確認してください。',
           },
+          {
+            q: 'Zero1LLMはデスクトップアプリなし、たとえばサーバーで動かせますか。',
+            a: 'ヘルプページによると、macOSとLinuxではローカルAPIを含むプランでz1llm serveによりアプリなしでモデルを動かせます（どのプランかは記載なし）。Windowsは未対応です。Node.js 20以降が必要で、同ページはコマンドラインツールのバージョン0.2.0で追加された新機能で、macOSで最も多く試されていると説明しています。',
+          },
+          {
+            q: 'Zero1LLMは会議を録音して要約できますか。',
+            a: 'はい、ヘルプページによるとPC上でボットなしに録音し、文字起こし、要約、タスクを作成します。会議の言語は英語、スペイン語、フランス語、ドイツ語、ポルトガル語、イタリア語、ヒンディー語、中国語、日本語、韓国語、アラビア語で、英語以外はベータ版です。参加者への告知と法的に必要な同意の取得は、利用規約上、利用者の責任です。',
+          },
+          {
+            q: 'Zero1LLMはアカウント情報をどこに保管しますか。',
+            a: 'プライバシーポリシーによると、主なサーバーはインド（Google Cloudのムンバイリージョン）にあり、一部の委託先は米国でデータを処理し、EEAからの移転には標準契約条項を用います。ローカルモデルとのチャットは端末内に残ると開発元は説明しています。',
+          },
         ],
       },
       verdict: {
@@ -2135,11 +2223,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[Zero1LLM公式サイト](https://www.zero1llm.ai/)と[ダウンロードページ](https://www.zero1llm.ai/download)：バージョン、インストーラー、要件（2026年12月21日確認）。',
+          '[Zero1LLM公式サイト](https://www.zero1llm.ai/)と[ダウンロードページ](https://www.zero1llm.ai/download)：バージョン、インストーラー、要件（2026年12月22日に読み取り）。',
           '[インストールガイド](https://www.zero1llm.ai/docs/install)：対応OS、署名、更新。',
           '[料金](https://www.zero1llm.ai/pricing)と[返金ポリシー](https://www.zero1llm.ai/refunds)：プランと支払条件。',
           '[プライバシーポリシー](https://www.zero1llm.ai/privacy)と[利用規約](https://www.zero1llm.ai/terms)：データの流れ、ライセンス、会社情報。',
           '[Google Play掲載情報](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)：Android版の機能と更新日。',
+          'ヘルプページ：[ローカルAPI](https://www.zero1llm.ai/docs/local-api)、[コマンドライン](https://www.zero1llm.ai/docs/command-line)、[アプリなしでの利用](https://www.zero1llm.ai/docs/without-the-app)、[会議](https://www.zero1llm.ai/docs/meetings)、[会議のプライバシー](https://www.zero1llm.ai/docs/meeting-privacy)、[プライバシーとセキュリティ](https://www.zero1llm.ai/docs/privacy)：開発者向け機能、会議、データの流れ（2026年12月22日に読み取り）。',
+          '[npmレジストリのz1llm](https://registry.npmjs.org/z1llm)：コマンドラインツールのバージョン、ライセンス、リリース日。',
         ],
       },
       relatedReading: {
@@ -2159,14 +2249,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-21',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/zero1llm-review-hero-pt.webp',
     title: 'Análise do Zero1LLM: chat local com busca na web e controle do navegador',
     seoTitle: 'Análise do Zero1LLM: chat local com busca na web',
-    intro: 'O Zero1LLM é um app para Windows, Macs com Apple Silicon, Linux e Android que, segundo o site, executa modelos abertos no seu dispositivo e acrescenta busca na web com fontes, trabalho com arquivos e gráficos e um navegador de IA com permissões. Esta análise reflete o [zero1llm.ai](https://www.zero1llm.ai/) consultado em 21 de dezembro de 2026, quando o download para desktop era a versão 0.3.0.',
-    metaDescription: 'Análise do Zero1LLM: IA local no Windows, Mac, Linux e Android com busca na web, chat com arquivos e navegador. Preços e privacidade revisados.',
+    intro: 'O Zero1LLM é um app para Windows, Macs com Apple Silicon, Linux e Android que, segundo o site, executa modelos abertos no seu dispositivo e acrescenta busca na web com fontes, trabalho com arquivos e gráficos e um navegador de IA com permissões. Esta análise reflete o [zero1llm.ai](https://www.zero1llm.ai/) lido em 22 de dezembro de 2026, quando os downloads para Windows e Linux eram a versão 0.4.0 e o do Mac, a 0.3.0.',
+    metaDescription: 'Análise do Zero1LLM: IA local no Windows, Mac, Linux e Android com busca na web, chat com arquivos e navegador. Preços e privacidade segundo o fabricante.',
     twitterDescription: 'Análise do Zero1LLM: modelos abertos no seu dispositivo, com busca na web e leitura de arquivos. Plataformas, instaladores, planos e privacidade.',
     audience: 'Quem compara apps de chat de IA local e quer saber do que o Zero1LLM precisa, quanto custa, como se instala e que dados saem do dispositivo.',
     readTime: '8 min de leitura',
@@ -2186,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA GPU',
       'AMD GPU',
     ],
-    leadAnswerBlock: '**O Zero1LLM (versão de desktop 0.3.0) é um app de IA local para Windows, Macs com Apple Silicon, Linux e Android que, segundo o site, mantém seus chats e modelos locais no dispositivo e pode buscar na web ou usar um navegador com sua permissão.** O plano gratuito não expira; a PromptQuorum não instalou nem testou o app, portanto tudo vem do fabricante e da ficha da loja.',
+    leadAnswerBlock: '**O Zero1LLM é um app de IA local para desktop e Android que, segundo o site, mantém chats e modelos locais no dispositivo e pode buscar na web ou usar um navegador com sua permissão.** O plano gratuito não expira; a PromptQuorum não testou o app.',
     quickAnswerTop: {
       pt: {
         question: 'O que preciso para executar o Zero1LLM?',
@@ -2195,7 +2285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Executa modelos abertos do Hugging Face no seu computador.',
           'Conversa com seus documentos e analisa planilhas com gráficos.',
           'O controle do navegador pede permissão por site (Windows e macOS).',
-          'Os instaladores de desktop são assinados, segundo o guia de instalação.',
+          'Segundo o guia de instalação, o instalador do Windows é assinado e o app do Mac é assinado e notarizado pela Apple; o guia não diz se os pacotes Linux são assinados.',
         ],
         updatedDate: '2026-12',
       },
@@ -2278,11 +2368,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: a ficha do Android foi atualizada em 16 de dezembro de 2026 e os instaladores 0.3.0 são de 1º de dezembro de 2026; não há aviso de abandono.',
+          'Manutenção: os instaladores 0.4.0 de Windows e Linux são de 22 de dezembro de 2026, o do Mac de 1º de dezembro de 2026 e a ficha do Android de 16 de dezembro de 2026; não há aviso de abandono.',
           'Licença: proprietária conforme os termos do fabricante, com componentes de código aberto sob suas licenças; nenhum repositório é indicado.',
           'Custo: plano gratuito sem prazo; o Pro custa US$ 15 por mês e há planos acima.',
           'Nuvem: modelos hospedados e chaves de API próprias exigem plano pago.',
-          'Base: site do fabricante e ficha do Google Play, lidos em 21 de dezembro de 2026, sem testes próprios.',
+          'Base: site do fabricante e ficha do Google Play, lidos em 22 de dezembro de 2026, sem testes próprios.',
         ],
         callouts: [
           {
@@ -2296,7 +2386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o Zero1LLM?',
         content: [
           '**O Zero1LLM é um app de IA local que executa modelos abertos no computador ou celular, com modelos em nuvem opcionais nos planos pagos.** O [site](https://www.zero1llm.ai/) indica a Zeronex Systems Private Limited, de Bengaluru (Índia), como a empresa responsável.',
-          'Os modelos abertos vêm do Hugging Face. O app de desktop cobre Windows, macOS e Linux; o de Android executa um modelo no celular ou se conecta ao seu computador. A ferramenta de terminal z1llm é instalada via npm e precisa do app de desktop aberto.',
+          'Os modelos abertos vêm do Hugging Face. O app de desktop cobre Windows, macOS e Linux; o de Android executa um modelo no celular ou se conecta ao seu computador. A ferramenta de terminal z1llm é instalada via npm e usa o app de desktop; no macOS e no Linux, também pode servir modelos sem o app.',
         ],
       },
       getIt: {
@@ -2312,7 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Sistema: 'Windows 10 ou 11 (64 bits)',
-            Download: '[Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 MB)',
+            Download: '[Zero1LLM_0.4.0_x64-setup.exe](https://www.zero1llm.ai/download) (81 MB)',
           },
           {
             Sistema: 'Mac com Apple Silicon (M1 ou mais novo)',
@@ -2320,11 +2410,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Sistema: 'Linux (x64)',
-            Download: '[Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 MB); no Fedora, instalação em uma linha',
+            Download: '[Zero1LLM_0.4.0_amd64.deb](https://www.zero1llm.ai/download) (99 MB)',
           },
           {
             Sistema: 'Android',
-            Download: '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm); app para iPhone anunciado como “em breve”',
+            Download: '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)',
           },
           {
             Sistema: 'Site',
@@ -2335,7 +2425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Download: '[zero1llm.ai/privacy](https://www.zero1llm.ai/privacy)',
           },
         ],
-        note: 'Versão de desktop analisada: 0.3.0, com instaladores datados de 1º de dezembro de 2026 no servidor de download. A ficha do Android mostra atualização em 16 de dezembro de 2026, a mais recente encontrada. Segundo o [guia de instalação](https://www.zero1llm.ai/docs/install), o instalador do Windows é assinado e o app do Mac é assinado e autenticado pela Apple; a PromptQuorum não verificou isso. Macs Intel não são compatíveis. Não foram encontradas notas de versão públicas.',
+        note: 'Versões de desktop segundo o site: 0.4.0 para Windows e Linux, com instaladores datados de 22 de dezembro de 2026 no servidor de download, e 0.3.0 para Mac, de 1º de dezembro de 2026; a página de download chama o app de 0.4.0, mas ainda oferece o arquivo 0.3.0 para Mac. A ficha do Android mostra atualização em 16 de dezembro de 2026, portanto a atualização mais recente encontrada é a de 22 de dezembro de 2026. Segundo o [guia de instalação](https://www.zero1llm.ai/docs/install), o instalador do Windows é assinado e o app do Mac é assinado e notarizado pela Apple; a PromptQuorum não verificou isso. Segundo a página de download, Macs Intel ainda não são compatíveis; o guia cita apenas Apple Silicon. No Fedora, a página de download oferece instalação em uma linha; a página inicial do site marca uma versão para a App Store como em breve. Não foram encontradas notas de versão públicas.',
       },
       requirements: {
         id: 'requirements',
@@ -2345,23 +2435,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           'Memória',
-          'Modelos sugeridos pelo site',
+          'Modelos sugeridos',
         ],
         rows: [
           {
             'Memória': '8 GB',
-            'Modelos sugeridos pelo site': 'Modelos pequenos, de 1B a 4B de parâmetros',
+            'Modelos sugeridos': 'Modelos pequenos, de 1B a 4B de parâmetros',
           },
           {
             'Memória': '16 GB',
-            'Modelos sugeridos pelo site': 'De 7B a 12B de parâmetros',
+            'Modelos sugeridos': 'De 7B a 12B de parâmetros',
           },
           {
             'Memória': '32 GB ou mais',
-            'Modelos sugeridos pelo site': 'Modelos maiores e de mistura de especialistas, além de leitura de imagens',
+            'Modelos sugeridos': 'Modelos maiores, de mistura de especialistas, imagens',
           },
         ],
-        note: 'A placa de vídeo é opcional no Windows e no Linux. É necessária uma conta gratuita; após um login, o app e os modelos locais funcionam offline, mas busca na web, navegador e modelos hospedados exigem conexão. Os termos fixam idade mínima de 18 anos.',
+        note: 'A placa de vídeo é opcional no Windows e no Linux. É necessária uma conta gratuita; após um login, o app e os modelos locais funcionam offline, mas busca na web, navegador e modelos hospedados exigem conexão. Os termos fixam idade mínima de 18 anos. O guia de instalação pede macOS 11 ou mais novo em Apple Silicon e alguns GB de disco por modelo.',
       },
       pricing: {
         id: 'pricing',
@@ -2378,12 +2468,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Plano: 'Free',
             'Preço (USD)': 'US$ 0',
-            'O que a página lista': '1 dispositivo, modelos locais, busca na web, navegador ao lado do chat, app móvel',
+            'O que a página lista': '1 dispositivo, modelos locais, busca na web, navegador',
           },
           {
             Plano: 'Pro',
             'Preço (USD)': 'US$ 15 por mês',
-            'O que a página lista': '2 dispositivos, modelos abertos hospedados com limites de uso, suas chaves ou nuvem',
+            'O que a página lista': '2 dispositivos, modelos hospedados, suas chaves ou nuvem',
           },
           {
             Plano: 'Teams',
@@ -2401,7 +2491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'O que a página lista': 'Limites de dispositivos e uso sob medida, suporte dedicado',
           },
         ],
-        note: 'Lido em [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) em 21 de dezembro de 2026; preços em dólares americanos. Segundo a [política de reembolso](https://www.zero1llm.ai/refunds), cada pagamento vale 30 dias e nada se renova sozinho. Modelos no seu computador não têm limite de uso. Com chave ou conta de nuvem próprias, o provedor cobra você diretamente.',
+        note: 'Lido em [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) em 22 de dezembro de 2026; preços em dólares americanos, sujeitos a mudança. Segundo a [política de reembolso](https://www.zero1llm.ai/refunds), cada pagamento vale 30 dias, nada se renova sozinho e um plano já iniciado não é reembolsado, exceto cobranças duplicadas ou erradas. O Pro lista modelos abertos hospedados como Kimi K3, GLM 5.3 e DeepSeek V4 Flash, e a lista cresce. Modelos no seu computador não têm limite de uso. Com chave ou conta de nuvem próprias, o provedor cobra você diretamente.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2412,7 +2502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Confira o seu computador',
-            whyItMatters: 'Compare memória e sistema com os requisitos; Macs Intel não são compatíveis.',
+            whyItMatters: 'Compare memória e sistema com os requisitos; segundo a página de download, Macs Intel ainda não são compatíveis.',
           },
           {
             title: 'Baixe e abra o instalador',
@@ -2436,7 +2526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Recursos listados pelo site',
         content: [
-          '**Cada item abaixo vem do site ou do changelog dele.**',
+          '**Cada item abaixo vem do site e das páginas de ajuda dele.**',
         ],
         items: [
           '**Busca na web.** Respostas com fontes, via DuckDuckGo, Brave, Bing ou seu servidor SearXNG.',
@@ -2446,6 +2536,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Memória, projetos e conectores.** Dá para ver e editar a memória salva, trabalhar em pastas de projeto com alterações revisadas e conectar serviços como GitHub via MCP.',
           '**Modelos em nuvem (planos pagos).** Modelos abertos hospedados, ou OpenAI, Anthropic, Gemini, OpenRouter e outros servidores com sua chave ou nuvem.',
           '**App Android.** Segundo a ficha do Play, executa modelos no celular, conecta-se ao seu Mac ou PC e sincroniza conversas.',
+          '**API local e linha de comando.** Programas no seu computador podem usar seus modelos por um endereço local no formato OpenAI ou Anthropic, na porta 47820; segundo os passos de configuração, você o inicia nas configurações e cada requisição precisa de uma chave. A ferramenta z1llm exige Node.js 20 ou mais novo e, no macOS e no Linux, z1llm serve pode servir modelos sem o app em um plano que inclua a API local, segundo as [páginas de ajuda](https://www.zero1llm.ai/docs/local-api); a página não diz qual plano o inclui.',
+          '**Notas de reuniões.** O app grava uma chamada no seu computador sem que nenhum bot entre e gera transcrição, resumo e tarefas. A [página de reuniões](https://www.zero1llm.ai/docs/meetings) lista inglês, espanhol, francês, alemão, português, italiano, hindi, chinês, japonês, coreano e árabe; todos, exceto o inglês, estão em beta.',
+          '**Base de conhecimento.** Segundo a [página de ajuda sobre privacidade e segurança](https://www.zero1llm.ai/docs/privacy), conjuntos de dados marcados como “Somente modelos locais” nunca são enviados a modelos na nuvem; a página não diz o que acontece com conjuntos de dados sem essa marcação.',
         ],
       },
       privacy: {
@@ -2453,7 +2546,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade e uso da rede',
         content: [
           '**O fabricante afirma que modelos locais, chats, memória e arquivos ficam no seu dispositivo.** Buscas e páginas permitidas vão do seu computador ao buscador e aos sites, e as chaves de API ficam no chaveiro do sistema.',
-          'Segundo a [política de privacidade](https://www.zero1llm.ai/privacy) (de 13 de novembro de 2026), mensagens para modelos hospedados passam pelos servidores do fabricante até DeepInfra, Fireworks AI ou OpenRouter nos Estados Unidos, sem armazenamento do conteúdo. Mensagens entre celular e computador são retransmitidas por esses servidores e apagadas após a entrega, no máximo em três horas. A política declara não usar análise de terceiros nem relatórios de falhas.',
+          'Segundo a [política de privacidade](https://www.zero1llm.ai/privacy) (em vigor desde 13 de novembro de 2026, atualizada pela última vez em 21 de dezembro de 2026), mensagens para modelos hospedados passam pelos servidores do fabricante até DeepInfra, Fireworks AI ou OpenRouter nos Estados Unidos. A política diz que o fabricante não armazena nem registra o conteúdo dessas mensagens e anota apenas contagens de uso; o que os três provedores guardam não é coberto por essa declaração. Mensagens entre celular e computador são retransmitidas por esses servidores e apagadas 2 minutos depois de a resposta terminar, após 15 minutos se nenhum computador as buscar e, no máximo, em 3 horas. A política declara não usar rastreadores de publicidade, análise de terceiros nem relatórios de falhas.',
+          'A política indica a empresa como controladora segundo o GDPR e como Data Fiduciary segundo a lei indiana de proteção de dados pessoais (DPDP), coloca os servidores principais na Índia (Google Cloud, região de Mumbai), com alguns provedores processando dados nos Estados Unidos, e usa as cláusulas contratuais padrão da Comissão Europeia para transferências do EEE. Ela lista dados de conta como nome e e-mail, enquanto a declaração do desenvolvedor na seção de segurança dos dados do Google Play informa que nenhum dado é coletado nem compartilhado com terceiros; leia as duas antes de decidir. Para reuniões, as páginas de ajuda dizem que gravações e notas ficam no seu computador, a menos que você ative a transcrição na nuvem ou use um modelo em nuvem para as notas, e os [termos](https://www.zero1llm.ai/terms) deixam com você avisar os participantes e obter o consentimento legal necessário.',
         ],
         callouts: [
           {
@@ -2476,9 +2570,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que não conseguimos verificar',
         items: [
           '**Qualidade e velocidade reais.** A PromptQuorum não executou o Zero1LLM: desempenho e controle do navegador são afirmações do fabricante.',
-          '**Código-fonte.** Nenhum repositório é indicado, então as declarações de privacidade não podem ser conferidas no código.',
-          '**Histórico.** O produto é novo: a publicação de apresentação do fabricante é de 7 de outubro de 2026.',
-          '**Notas de versão.** Não há registro público de mudanças, então as alterações até a 0.3.0 não estão documentadas.',
+          '**Código-fonte.** Nenhum repositório do app de desktop é indicado. O pacote npm da ferramenta de terminal z1llm informa licença MIT, mas o repositório listado respondeu “não encontrado” em 22 de dezembro de 2026, então as declarações de privacidade não podem ser conferidas no código.',
+          '**Histórico.** O produto é novo: a publicação de apresentação do fabricante é de 7 de outubro de 2026 e a ficha do Google Play mostrava mais de 10 downloads em 22 de dezembro de 2026.',
+          '**Notas de versão.** Não há registro público de mudanças, então as alterações até a 0.4.0 de desktop não estão documentadas; só o registro do npm data os lançamentos da ferramenta de terminal (0.2.7 em 15 de dezembro de 2026).',
         ],
       },
       vsAlternatives: {
@@ -2496,28 +2590,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[LM Studio](/pt/power-local-llm/lm-studio-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Preço / licença': 'Grátis / proprietário',
-            'Diferença principal': 'Navegador de modelos maduro e servidor local; sem controle de navegador integrado',
+            'Diferença principal': 'Navegador de modelos e servidor local para downloads',
           },
           {
             App: '[Jan](/pt/power-local-llm/jan-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Preço / licença': 'Grátis / variante do Apache 2.0',
-            'Diferença principal': 'Cliente de chat offline de código aberto com repositório público',
+            'Diferença principal': 'Chat offline de código aberto com repositório público',
           },
           {
             App: '[GPT4All](/pt/power-local-llm/gpt4all-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Preço / licença': 'Grátis / MIT',
-            'Diferença principal': 'Chat de desktop simples e de código aberto, com chat com documentos locais',
+            'Diferença principal': 'Chat de desktop simples e aberto, com documentos locais',
           },
           {
             App: '[Msty](/pt/power-local-llm/msty-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Preço / licença': 'Freemium / código fechado',
-            'Diferença principal': 'Cliente de chat com vários provedores, com plano gratuito e upgrades pagos',
+            'Diferença principal': 'Chat com vários provedores, plano gratuito e planos pagos',
           },
         ],
-        note: 'Os detalhes dos concorrentes mudam com frequência; confirme preço, licença e plataformas atuais na página de cada app.',
+        note: 'As entradas dos concorrentes seguem a ficha de cada app no diretório da PromptQuorum; a licença do Jan aparece como variante da Apache 2.0 e o Msty como código fechado. Os detalhes mudam com frequência; confirme preço, licença e plataformas atuais na página de cada app.',
       },
       faq: {
         id: 'faq',
@@ -2539,6 +2633,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'O Windows pode avisar na instalação?',
             a: 'O guia de instalação diz que o SmartScreen pode aparecer em uma versão nova mesmo com o instalador assinado; confira se o editor é a Zeronex.',
           },
+          {
+            q: 'O Zero1LLM funciona sem o app de desktop, por exemplo em um servidor?',
+            a: 'Segundo as páginas de ajuda, z1llm serve executa modelos sem o app no macOS e no Linux, em um plano que inclua a API local (a página não diz qual); o Windows ainda não é compatível. Exige Node.js 20 ou mais novo, e a página diz que é novidade da versão 0.2.0 da ferramenta de terminal e foi mais testada no macOS.',
+          },
+          {
+            q: 'O Zero1LLM grava e resume reuniões?',
+            a: 'Sim, segundo as páginas de ajuda: ele grava no seu computador sem bot e depois gera transcrição, resumo e tarefas. Os idiomas de reunião são inglês, espanhol, francês, alemão, português, italiano, hindi, chinês, japonês, coreano e árabe, todos, exceto o inglês, em beta. Avisar os participantes e obter o consentimento legal necessário cabe a você, segundo os termos.',
+          },
+          {
+            q: 'Onde o Zero1LLM guarda os dados da conta?',
+            a: 'A política de privacidade diz que os servidores principais ficam na Índia (Google Cloud, região de Mumbai), que alguns provedores processam dados nos Estados Unidos e que cláusulas contratuais padrão se aplicam às transferências do EEE. Os chats com modelos locais ficam no seu dispositivo, segundo o fabricante.',
+          },
         ],
       },
       verdict: {
@@ -2550,11 +2656,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Site do Zero1LLM](https://www.zero1llm.ai/) e [página de download](https://www.zero1llm.ai/download): versão, instaladores e requisitos, consultados em 21 de dezembro de 2026.',
+          '[Site do Zero1LLM](https://www.zero1llm.ai/) e [página de download](https://www.zero1llm.ai/download): versão, instaladores e requisitos, lidos em 22 de dezembro de 2026.',
           '[Guia de instalação](https://www.zero1llm.ai/docs/install): sistemas, assinatura e atualizações.',
           '[Preços](https://www.zero1llm.ai/pricing) e [reembolsos](https://www.zero1llm.ai/refunds): planos e condições de pagamento.',
           '[Privacidade](https://www.zero1llm.ai/privacy) e [termos](https://www.zero1llm.ai/terms): fluxo de dados, licença e empresa.',
           '[Ficha do Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): recursos no Android e data de atualização.',
+          'Páginas de ajuda de [API local](https://www.zero1llm.ai/docs/local-api), [linha de comando](https://www.zero1llm.ai/docs/command-line), [uso sem o app](https://www.zero1llm.ai/docs/without-the-app), [reuniões](https://www.zero1llm.ai/docs/meetings), [privacidade em reuniões](https://www.zero1llm.ai/docs/meeting-privacy) e [privacidade e segurança](https://www.zero1llm.ai/docs/privacy): recursos para desenvolvedores, reuniões e fluxo de dados, lidas em 22 de dezembro de 2026.',
+          '[z1llm no registro do npm](https://registry.npmjs.org/z1llm): versão, licença e datas de lançamento da ferramenta de terminal.',
         ],
       },
       relatedReading: {
@@ -2574,14 +2682,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-21',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/zero1llm-review-hero-ar.webp',
     title: 'مراجعة Zero1LLM: تطبيق دردشة محلي مع بحث على الويب وتحكم بالمتصفح',
     seoTitle: 'مراجعة Zero1LLM: تطبيق دردشة محلي مع بحث على الويب',
-    intro: 'Zero1LLM تطبيق لأنظمة Windows وأجهزة Mac بمعالجات Apple Silicon وLinux وAndroid، يشغّل وفق موقعه النماذج المفتوحة على جهازك ويضيف البحث على الويب مع المصادر والعمل على الملفات والرسوم البيانية ومتصفح ذكاء اصطناعي بإذن منك. تعكس هذه المراجعة ما ورد في [zero1llm.ai](https://www.zero1llm.ai/) عند فحصه في 21 ديسمبر 2026، حين كان إصدار سطح المكتب المتاح للتنزيل 0.3.0.',
-    metaDescription: "مراجعة Zero1LLM: ذكاء اصطناعي محلي على Windows وMac وLinux وAndroid مع بحث الويب ومحادثة الملفات والتحكم بالمتصفح، مع مراجعة الأسعار والخصوصية.",
+    intro: 'Zero1LLM تطبيق لأنظمة Windows وأجهزة Mac بمعالجات Apple Silicon وLinux وAndroid، يشغّل وفق موقعه النماذج المفتوحة على جهازك ويضيف البحث على الويب مع المصادر والعمل على الملفات والرسوم البيانية ومتصفح ذكاء اصطناعي بإذن منك. تعكس هذه المراجعة ما ورد في [zero1llm.ai](https://www.zero1llm.ai/) كما قُرئ في 22 ديسمبر 2026، حين كان تنزيلا Windows وLinux بالإصدار 0.4.0 وتنزيل Mac بالإصدار 0.3.0.',
+    metaDescription: "مراجعة Zero1LLM: ذكاء اصطناعي محلي على Windows وMac وLinux وAndroid مع بحث الويب ومحادثة الملفات والتحكم بالمتصفح، مع الأسعار والخصوصية بحسب الشركة.",
     twitterDescription: 'مراجعة Zero1LLM: نماذج مفتوحة على جهازك مع بحث الويب وقراءة الملفات. المنصات وملفات التثبيت والخطط والخصوصية.',
     audience: 'من يقارنون تطبيقات الدردشة المحلية بالذكاء الاصطناعي ويريدون معرفة متطلبات Zero1LLM وتكلفته وطريقة تثبيته وما يغادر الجهاز من بيانات.',
     readTime: '8 دقائق للقراءة',
@@ -2601,7 +2709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA GPU',
       'AMD GPU',
     ],
-    leadAnswerBlock: '**Zero1LLM (إصدار سطح المكتب 0.3.0) تطبيق ذكاء اصطناعي محلي لأنظمة Windows وMac بمعالجات Apple Silicon وLinux وAndroid، ويُبقي وفق موقعه محادثاتك ونماذجك المحلية على جهازك، ويمكنه البحث على الويب أو استخدام المتصفح بإذنك.** الخطة المجانية بلا حد زمني؛ ولم تثبّت PromptQuorum التطبيق ولم تختبره، فكل ما هنا منقول عن الشركة المطوّرة وصفحة المتجر.',
+    leadAnswerBlock: '**Zero1LLM تطبيق ذكاء اصطناعي محلي لأنظمة Windows وMac بمعالجات Apple Silicon وLinux وAndroid، ويُبقي وفق موقعه محادثاتك ونماذجك المحلية على جهازك، ويمكنه البحث على الويب أو استخدام المتصفح بإذنك.** الخطة المجانية بلا حد زمني؛ ولم تختبر PromptQuorum التطبيق.',
     quickAnswerTop: {
       ar: {
         question: 'ماذا أحتاج لتشغيل Zero1LLM؟',
@@ -2610,7 +2718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يشغّل النماذج المفتوحة من Hugging Face على حاسوبك.',
           'يحادث مستنداتك ويحلل جداول البيانات برسوم بيانية.',
           'يطلب التحكم بالمتصفح الإذن لكل موقع (Windows وmacOS).',
-          'ملفات التثبيت لسطح المكتب موقّعة وفق دليل التثبيت.',
+          'بحسب دليل التثبيت، مثبّت Windows موقّع رقمياً وتطبيق Mac موقّع وموثّق من Apple؛ ولا يذكر الدليل هل حزم Linux موقّعة.',
         ],
         updatedDate: '2026-12',
       },
@@ -2693,11 +2801,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: حُدّثت صفحة Android في 16 ديسمبر 2026 وملفات الإصدار 0.3.0 مؤرخة في 1 ديسمبر 2026، فلا حاجة إلى تحذير التوقف.',
+          'الصيانة: ملفات التثبيت 0.4.0 لنظامي Windows وLinux مؤرخة في 22 ديسمبر 2026، وملف Mac في 1 ديسمبر 2026، وحُدّثت صفحة Android في 16 ديسمبر 2026، فلا حاجة إلى تحذير التوقف.',
           'الترخيص: ملكية خاصة وفق شروط الشركة، مع مكونات مفتوحة المصدر بتراخيصها؛ ولا يوجد رابط لمستودع الشيفرة.',
           'التكلفة: خطة مجانية بلا حد زمني؛ وخطة Pro بسعر 15 دولاراً شهرياً وفوقها خطط أعلى.',
           'السحابة: النماذج المستضافة ومفاتيح API الخاصة بك تتطلب خطة مدفوعة.',
-          'الأساس: موقع الشركة وصفحة Google Play، قُرئا في 21 ديسمبر 2026، دون اختبار عملي.',
+          'الأساس: موقع الشركة وصفحة Google Play، قُرئا في 22 ديسمبر 2026، دون اختبار عملي.',
         ],
         callouts: [
           {
@@ -2711,7 +2819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو Zero1LLM؟',
         content: [
           '**Zero1LLM تطبيق ذكاء اصطناعي محلي يشغّل النماذج المفتوحة على حاسوبك أو هاتفك، مع نماذج سحابية اختيارية في الخطط المدفوعة.** يذكر [الموقع](https://www.zero1llm.ai/) أن الشركة المطوّرة هي Zeronex Systems Private Limited في بنغالورو بالهند.',
-          'تأتي النماذج المفتوحة من Hugging Face. يغطي تطبيق سطح المكتب Windows وmacOS وLinux، ويشغّل تطبيق Android نموذجاً على الهاتف أو يتصل بحاسوبك. أداة سطر الأوامر z1llm تُثبَّت عبر npm وتحتاج إلى تشغيل تطبيق سطح المكتب.',
+          'تأتي النماذج المفتوحة من Hugging Face. يغطي تطبيق سطح المكتب Windows وmacOS وLinux، ويشغّل تطبيق Android نموذجاً على الهاتف أو يتصل بحاسوبك. أداة سطر الأوامر z1llm تُثبَّت عبر npm وتستخدم تطبيق سطح المكتب؛ وعلى macOS وLinux يمكنها أيضاً تقديم النماذج دون التطبيق.',
         ],
       },
       getIt: {
@@ -2727,7 +2835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'النظام': 'Windows 10 أو 11 (64 بت)',
-            'التنزيل': '[Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 MB)',
+            'التنزيل': '[Zero1LLM_0.4.0_x64-setup.exe](https://www.zero1llm.ai/download) (81 MB)',
           },
           {
             'النظام': 'Mac بمعالج Apple Silicon (M1 أو أحدث)',
@@ -2735,11 +2843,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'النظام': 'Linux (x64)',
-            'التنزيل': '[Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 MB)؛ وعلى Fedora تثبيت بسطر واحد',
+            'التنزيل': '[Zero1LLM_0.4.0_amd64.deb](https://www.zero1llm.ai/download) (99 MB)',
           },
           {
             'النظام': 'Android',
-            'التنزيل': '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)؛ وتطبيق iPhone معلَن أنه قادم قريباً',
+            'التنزيل': '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)',
           },
           {
             'النظام': 'الموقع الرسمي',
@@ -2750,7 +2858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'التنزيل': '[zero1llm.ai/privacy](https://www.zero1llm.ai/privacy)',
           },
         ],
-        note: 'إصدار سطح المكتب المُراجَع: 0.3.0، وملفات التثبيت مؤرخة في 1 ديسمبر 2026 على خادم التنزيل. وتُظهر صفحة Android تحديثاً في 16 ديسمبر 2026، وهو أحدث تحديث عُثر عليه. ويذكر [دليل التثبيت](https://www.zero1llm.ai/docs/install) أن مثبّت Windows موقّع رقمياً وأن تطبيق Mac موقّع وموثّق من Apple؛ ولم تتحقق PromptQuorum من ذلك. أجهزة Mac بمعالج Intel غير مدعومة. ولم يُعثر على ملاحظات إصدار منشورة.',
+        note: 'إصدارات سطح المكتب بحسب الموقع: 0.4.0 لنظامي Windows وLinux، وملفات التثبيت مؤرخة في 22 ديسمبر 2026 على خادم التنزيل، و0.3.0 لنظام Mac بتاريخ 1 ديسمبر 2026؛ وتسمّي صفحة التنزيل التطبيق 0.4.0 لكنها ما زالت تعرض ملف Mac بالإصدار 0.3.0. وتُظهر صفحة Android تحديثاً في 16 ديسمبر 2026، فأحدث تحديث عُثر عليه هو 22 ديسمبر 2026. ويذكر [دليل التثبيت](https://www.zero1llm.ai/docs/install) أن مثبّت Windows موقّع رقمياً وأن تطبيق Mac موقّع وموثّق من Apple؛ ولم تتحقق PromptQuorum من ذلك. تقول صفحة التنزيل إن أجهزة Mac بمعالج Intel غير مدعومة بعد، ولا يذكر الدليل سوى Apple Silicon. وعلى Fedora تعرض صفحة التنزيل تثبيتاً بسطر واحد، وتصنّف الصفحة الرئيسية للموقع نسخة App Store «قريباً». ولم يُعثر على ملاحظات إصدار منشورة.',
       },
       requirements: {
         id: 'requirements',
@@ -2760,23 +2868,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           'الذاكرة',
-          'النماذج التي يقترحها الموقع',
+          'النماذج المقترحة',
         ],
         rows: [
           {
             'الذاكرة': '8 GB',
-            'النماذج التي يقترحها الموقع': 'نماذج صغيرة، من 1B إلى 4B معامل',
+            'النماذج المقترحة': 'نماذج صغيرة، من 1B إلى 4B معامل',
           },
           {
             'الذاكرة': '16 GB',
-            'النماذج التي يقترحها الموقع': 'من 7B إلى 12B معامل',
+            'النماذج المقترحة': 'من 7B إلى 12B معامل',
           },
           {
             'الذاكرة': '32 GB أو أكثر',
-            'النماذج التي يقترحها الموقع': 'نماذج أكبر ونماذج خليط الخبراء، مع قراءة الصور',
+            'النماذج المقترحة': 'نماذج أكبر ونماذج خليط الخبراء، مع قراءة الصور',
           },
         ],
-        note: 'بطاقة الرسوميات اختيارية على Windows وLinux. يلزم حساب مجاني؛ وبعد تسجيل الدخول مرة واحدة يعمل التطبيق والنماذج المحلية دون اتصال، أما بحث الويب والمتصفح والنماذج المستضافة فتحتاج إلى الإنترنت. وتشترط الشروط سن 18 عاماً على الأقل.',
+        note: 'بطاقة الرسوميات اختيارية على Windows وLinux. يلزم حساب مجاني؛ وبعد تسجيل الدخول مرة واحدة يعمل التطبيق والنماذج المحلية دون اتصال، أما بحث الويب والمتصفح والنماذج المستضافة فتحتاج إلى الإنترنت. وتشترط الشروط سن 18 عاماً على الأقل. ويشترط دليل التثبيت macOS 11 أو أحدث على Apple Silicon ومساحة قرص بضعة GB لكل نموذج.',
       },
       pricing: {
         id: 'pricing',
@@ -2793,12 +2901,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الخطة': 'Free',
             'السعر (USD)': '0 دولار',
-            'ما تذكره الصفحة': 'جهاز واحد، نماذج محلية، بحث ويب، متصفح بجانب الدردشة، تطبيق الهاتف',
+            'ما تذكره الصفحة': 'جهاز واحد، نماذج محلية، بحث ويب، متصفح',
           },
           {
             'الخطة': 'Pro',
             'السعر (USD)': '15 دولاراً شهرياً',
-            'ما تذكره الصفحة': 'جهازان، نماذج مفتوحة مستضافة بحدود استخدام، مفاتيحك أو سحابتك',
+            'ما تذكره الصفحة': 'جهازان، نماذج مستضافة، مفاتيحك أو سحابتك',
           },
           {
             'الخطة': 'Teams',
@@ -2816,7 +2924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ما تذكره الصفحة': 'حدود أجهزة واستخدام مخصصة ودعم خاص',
           },
         ],
-        note: 'قُرئت من [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) في 21 ديسمبر 2026، والأسعار بالدولار الأمريكي. ووفق [سياسة الاسترداد](https://www.zero1llm.ai/refunds) تغطي كل دفعة 30 يوماً ولا يتجدد شيء تلقائياً. لا حدود استخدام للنماذج على حاسوبك. ومع مفتاحك أو حسابك السحابي يحاسبك المزوّد مباشرة.',
+        note: 'قُرئت من [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) في 22 ديسمبر 2026، والأسعار بالدولار الأمريكي وقد تتغير. ووفق [سياسة الاسترداد](https://www.zero1llm.ai/refunds) تغطي كل دفعة 30 يوماً ولا يتجدد شيء تلقائياً، ولا يُسترد المبلغ بعد بدء الخطة إلا في حالتي الدفع المكرر أو المبلغ الخاطئ. وتذكر خطة Pro نماذج مفتوحة مستضافة مثل Kimi K3 وGLM 5.3 وDeepSeek V4 Flash، وتتسع القائمة. لا حدود استخدام للنماذج على حاسوبك. ومع مفتاحك أو حسابك السحابي يحاسبك المزوّد مباشرة.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2827,7 +2935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'افحص حاسوبك',
-            whyItMatters: 'قارن الذاكرة والنظام بالمتطلبات أعلاه؛ أجهزة Mac بمعالج Intel غير مدعومة.',
+            whyItMatters: 'قارن الذاكرة والنظام بالمتطلبات أعلاه؛ وتقول صفحة التنزيل إن أجهزة Mac بمعالج Intel غير مدعومة بعد.',
           },
           {
             title: 'نزّل المثبّت وافتحه',
@@ -2851,7 +2959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'الميزات التي يذكرها الموقع',
         content: [
-          '**كل بند أدناه مصدره الموقع أو سجل التغييرات.**',
+          '**كل بند أدناه مصدره الموقع وصفحات المساعدة فيه.**',
         ],
         items: [
           '**بحث الويب.** إجابات مع المصادر عبر DuckDuckGo أو Brave أو Bing أو خادم SearXNG الخاص بك.',
@@ -2861,6 +2969,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الذاكرة والمشاريع والموصلات.** يمكنك عرض الذاكرة المحفوظة وتعديلها، والعمل في مجلدات مشاريع مع مراجعة التغييرات، وربط خدمات مثل GitHub عبر MCP.',
           '**النماذج السحابية (الخطط المدفوعة).** نماذج مفتوحة مستضافة، أو OpenAI وAnthropic وGemini وOpenRouter وخوادم أخرى بمفتاحك أو سحابتك.',
           '**تطبيق Android.** وفق صفحة Play يشغّل النماذج على الهاتف ويتصل بجهاز Mac أو PC ويزامن المحادثات.',
+          '**واجهة API محلية وسطر الأوامر.** يمكن للبرامج على حاسوبك استخدام نماذجك عبر عنوان محلي بصيغة OpenAI أو Anthropic على المنفذ 47820؛ وبحسب خطوات الإعداد تبدأ تشغيلها من الإعدادات، ويحتاج كل طلب إلى مفتاح. تحتاج أداة z1llm إلى Node.js 20 أو أحدث، وعلى macOS وLinux يمكن لأمر z1llm serve تشغيل النماذج دون التطبيق ضمن خطة تتضمن الواجهة المحلية، بحسب [صفحات المساعدة](https://www.zero1llm.ai/docs/local-api)؛ ولا تذكر الصفحة أي خطة تتضمنها.',
+          '**ملاحظات الاجتماعات.** يسجّل التطبيق المكالمة على حاسوبك دون انضمام أي روبوت، ثم يكتب نصاً مفرغاً وملخصاً ومهام. وتذكر [صفحة الاجتماعات](https://www.zero1llm.ai/docs/meetings) الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والإيطالية والهندية والصينية واليابانية والكورية والعربية، وجميعها عدا الإنجليزية في مرحلة تجريبية.',
+          '**قاعدة المعرفة.** بحسب [صفحة المساعدة عن الخصوصية والأمان](https://www.zero1llm.ai/docs/privacy)، لا تُرسل مجموعات البيانات الموسومة «النماذج المحلية فقط» إلى النماذج السحابية؛ ولا توضح الصفحة ما يحدث لمجموعات البيانات غير الموسومة.',
         ],
       },
       privacy: {
@@ -2868,7 +2979,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية واستخدام الشبكة',
         content: [
           '**تقول الشركة إن النماذج المحلية والمحادثات والذاكرة والملفات تبقى على جهازك.** تنتقل عمليات البحث والصفحات المسموح بها من حاسوبك إلى محرك البحث والمواقع المعنية، وتُحفظ مفاتيح API في سلسلة مفاتيح النظام.',
-          'وفق [سياسة الخصوصية](https://www.zero1llm.ai/privacy) (بتاريخ 13 نوفمبر 2026) تمر الرسائل الموجهة إلى النماذج المستضافة عبر خوادم الشركة إلى DeepInfra أو Fireworks AI أو OpenRouter في الولايات المتحدة دون تخزين محتواها. وتُنقل الرسائل بين الهاتف والحاسوب عبر خوادم الشركة وتُحذف بعد التسليم، وخلال ثلاث ساعات على الأكثر. وتنص السياسة على عدم استخدام تحليلات من أطراف ثالثة أو تقارير أعطال.',
+          'وفق [سياسة الخصوصية](https://www.zero1llm.ai/privacy) (سارية من 13 نوفمبر 2026 وآخر تحديث لها في 21 ديسمبر 2026) تمر الرسائل الموجهة إلى النماذج المستضافة عبر خوادم الشركة إلى DeepInfra أو Fireworks AI أو OpenRouter في الولايات المتحدة. وتقول السياسة إن الشركة لا تخزّن محتوى هذه الرسائل ولا تسجّله وتكتفي بتسجيل أعداد الاستخدام؛ أما ما يحتفظ به المزودون الثلاثة فلا يشمله هذا التصريح. وتُنقل الرسائل بين الهاتف والحاسوب عبر خوادم الشركة وتُحذف بعد دقيقتين من انتهاء الرد، أو بعد 15 دقيقة إن لم يستلمها حاسوب، وخلال 3 ساعات على الأكثر. وتنص السياسة على عدم استخدام متتبعات إعلانية أو تحليلات من أطراف ثالثة أو تقارير أعطال.',
+          'تسمّي السياسة الشركة جهة تحكم بموجب GDPR وData Fiduciary بموجب قانون حماية البيانات الشخصية الهندي (DPDP)، وتضع خوادمها الرئيسية في الهند (Google Cloud، منطقة مومباي) مع معالجة بعض المزودين للبيانات في الولايات المتحدة، وتعتمد على البنود التعاقدية النموذجية للمفوضية الأوروبية لعمليات النقل من المنطقة الاقتصادية الأوروبية. وهي تذكر بيانات الحساب مثل الاسم والبريد الإلكتروني، بينما يذكر إقرار المطوّر في قسم أمان البيانات في Google Play أنه لا تُجمع بيانات ولا تُشارك مع جهات خارجية؛ فاقرأ الاثنين قبل أن تقرر. وفي الاجتماعات تقول صفحات المساعدة إن التسجيلات والملاحظات تبقى على حاسوبك ما لم تفعّل النسخ السحابي أو تستخدم نموذجاً سحابياً للملاحظات، وتترك [الشروط](https://www.zero1llm.ai/terms) لك إبلاغ المشاركين والحصول على أي موافقة يقتضيها القانون.',
         ],
         callouts: [
           {
@@ -2891,9 +3003,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما لم نتمكن من التحقق منه',
         items: [
           '**الجودة والسرعة عملياً.** لم تشغّل PromptQuorum تطبيق Zero1LLM، فالأداء والتحكم بالمتصفح من ادعاءات الشركة.',
-          '**الشيفرة المصدرية.** لا رابط لمستودع، فلا يمكن التحقق من تصريحات الخصوصية عبر الشيفرة.',
-          '**سجل الاستخدام.** المنتج حديث: مقال التعريف من الشركة مؤرخ في 7 أكتوبر 2026.',
-          '**ملاحظات الإصدار.** لم يُعثر على سجل تغييرات منشور، فالتغييرات حتى 0.3.0 غير موثقة.',
+          '**الشيفرة المصدرية.** لا يوجد رابط لمستودع تطبيق سطح المكتب. تذكر حزمة npm لأداة سطر الأوامر z1llm رخصة MIT، لكن المستودع المدرج فيها أعاد «غير موجود» في 22 ديسمبر 2026، فلا يمكن التحقق من تصريحات الخصوصية عبر الشيفرة.',
+          '**سجل الاستخدام.** المنتج حديث: مقال التعريف من الشركة مؤرخ في 7 أكتوبر 2026، وأظهرت صفحة Google Play أكثر من 10 تنزيلات في 22 ديسمبر 2026.',
+          '**ملاحظات الإصدار.** لم يُعثر على سجل تغييرات منشور، فالتغييرات حتى إصدار سطح المكتب 0.4.0 غير موثقة؛ وحده سجل npm يؤرخ إصدارات أداة سطر الأوامر (0.2.7 في 15 ديسمبر 2026).',
         ],
       },
       vsAlternatives: {
@@ -2911,7 +3023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'التطبيق': '[LM Studio](/ar/power-local-llm/lm-studio-review)',
             'المنصات': 'Windows وmacOS وLinux',
             'السعر / الرخصة': 'مجاني / مملوك',
-            'الفرق الأبرز': 'متصفح نماذج ناضج وخادم محلي؛ دون تحكم مدمج بالمتصفح',
+            'الفرق الأبرز': 'متصفح نماذج وخادم محلي للنماذج المنزَّلة',
           },
           {
             'التطبيق': '[Jan](/ar/power-local-llm/jan-review)',
@@ -2923,7 +3035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'التطبيق': '[GPT4All](/ar/power-local-llm/gpt4all-review)',
             'المنصات': 'Windows وmacOS وLinux',
             'السعر / الرخصة': 'مجاني / MIT',
-            'الفرق الأبرز': 'دردشة مكتبية مفتوحة المصدر بسيطة مع دردشة على المستندات محليًا',
+            'الفرق الأبرز': 'دردشة مكتبية بسيطة مفتوحة المصدر مع مستندات محلية',
           },
           {
             'التطبيق': '[Msty](/ar/power-local-llm/msty-review)',
@@ -2932,7 +3044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الأبرز': 'عميل دردشة متعدد المزوّدين بطبقة مجانية وترقيات مدفوعة',
           },
         ],
-        note: 'تتغير تفاصيل المنافسين كثيرًا؛ تأكد من السعر والرخصة والمنصات الحالية في صفحة كل تطبيق.',
+        note: 'تتبع بيانات المنافسين صفحة كل تطبيق في دليل PromptQuorum؛ وتظهر رخصة Jan كصيغة معدّلة من Apache 2.0 ويُدرج Msty كتطبيق مغلق المصدر. تتغير التفاصيل كثيرًا؛ تأكد من السعر والرخصة والمنصات الحالية في صفحة كل تطبيق.',
       },
       faq: {
         id: 'faq',
@@ -2954,6 +3066,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل قد يحذرني Windows عند التثبيت؟',
             a: 'يذكر دليل التثبيت أن SmartScreen قد يظهر مع إصدار جديد رغم توقيع المثبّت؛ تأكد أن الناشر هو Zeronex.',
           },
+          {
+            q: 'هل يعمل Zero1LLM دون تطبيق سطح المكتب، مثلاً على خادم؟',
+            a: 'بحسب صفحات المساعدة، يشغّل الأمر z1llm serve النماذج دون التطبيق على macOS وLinux ضمن خطة تتضمن الواجهة المحلية (دون ذكر أيها)؛ أما Windows فغير مدعوم بعد. ويتطلب Node.js 20 أو أحدث، وتقول الصفحة إن الميزة جديدة في الإصدار 0.2.0 من أداة سطر الأوامر وإنها جُرّبت أكثر على macOS.',
+          },
+          {
+            q: 'هل يستطيع Zero1LLM تسجيل الاجتماعات وتلخيصها؟',
+            a: 'نعم، بحسب صفحات المساعدة: يسجّل على حاسوبك دون روبوت ثم يكتب نصاً مفرغاً وملخصاً ومهام. لغات الاجتماعات هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والإيطالية والهندية والصينية واليابانية والكورية والعربية، وجميعها عدا الإنجليزية تجريبية. وبحسب الشروط فإن إبلاغ المشاركين والحصول على أي موافقة قانونية مسؤوليتك.',
+          },
+          {
+            q: 'أين يحتفظ Zero1LLM ببيانات الحساب؟',
+            a: 'تقول سياسة الخصوصية إن الخوادم الرئيسية في الهند (Google Cloud، منطقة مومباي)، وإن بعض المزودين يعالجون البيانات في الولايات المتحدة، وإنها تعتمد على البنود التعاقدية النموذجية لعمليات النقل من المنطقة الاقتصادية الأوروبية. وتبقى المحادثات مع النماذج المحلية على جهازك بحسب الشركة.',
+          },
         ],
       },
       verdict: {
@@ -2965,11 +3089,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[موقع Zero1LLM](https://www.zero1llm.ai/) و[صفحة التنزيل](https://www.zero1llm.ai/download): الإصدار وملفات التثبيت والمتطلبات، في 21 ديسمبر 2026.',
+          '[موقع Zero1LLM](https://www.zero1llm.ai/) و[صفحة التنزيل](https://www.zero1llm.ai/download): الإصدار وملفات التثبيت والمتطلبات، قُرئت في 22 ديسمبر 2026.',
           '[دليل التثبيت](https://www.zero1llm.ai/docs/install): الأنظمة والتوقيع والتحديثات.',
           '[الأسعار](https://www.zero1llm.ai/pricing) و[سياسة الاسترداد](https://www.zero1llm.ai/refunds): الخطط وشروط الدفع.',
           '[سياسة الخصوصية](https://www.zero1llm.ai/privacy) و[الشروط](https://www.zero1llm.ai/terms): تدفق البيانات والترخيص وبيانات الشركة.',
           '[صفحة Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): مزايا Android وتاريخ التحديث.',
+          'صفحات المساعدة: [الواجهة المحلية](https://www.zero1llm.ai/docs/local-api) و[سطر الأوامر](https://www.zero1llm.ai/docs/command-line) و[التشغيل دون التطبيق](https://www.zero1llm.ai/docs/without-the-app) و[الاجتماعات](https://www.zero1llm.ai/docs/meetings) و[خصوصية الاجتماعات](https://www.zero1llm.ai/docs/meeting-privacy) و[الخصوصية والأمان](https://www.zero1llm.ai/docs/privacy): ميزات المطورين والاجتماعات وتدفق البيانات، قُرئت في 22 ديسمبر 2026.',
+          '[z1llm في سجل npm](https://registry.npmjs.org/z1llm): إصدار أداة سطر الأوامر وترخيصها وتواريخ إصداراتها.',
         ],
       },
       relatedReading: {
@@ -2989,14 +3115,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-21',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/zero1llm-review-hero-zh.webp',
     title: 'Zero1LLM 评测：支持联网搜索和浏览器控制的本地聊天应用',
     seoTitle: 'Zero1LLM 评测：带联网搜索和浏览器控制的聊天应用',
-    intro: 'Zero1LLM 是一款面向 Windows、Apple Silicon Mac、Linux 和 Android 的应用。据其官网介绍，它在您自己的设备上运行开源模型，并提供带来源的网页搜索、文件与图表处理以及需授权的 AI 浏览器。本评测依据 2026 年 12 月 21 日查阅的 [zero1llm.ai](https://www.zero1llm.ai/)，当时桌面版下载版本为 0.3.0。',
-    metaDescription: 'Zero1LLM 评测：支持 Windows、Mac、Linux 和 Android 的本地 AI，提供网页搜索、文件对话与浏览器控制，并核查价格和隐私政策。',
+    intro: 'Zero1LLM 是一款面向 Windows、Apple Silicon Mac、Linux 和 Android 的应用。据其官网介绍，它在您自己的设备上运行开源模型，并提供带来源的网页搜索、文件与图表处理以及需授权的 AI 浏览器。本评测依据 2026 年 12 月 22 日查阅的 [zero1llm.ai](https://www.zero1llm.ai/)，当时 Windows 和 Linux 版下载为 0.4.0，Mac 版下载为 0.3.0。',
+    metaDescription: 'Zero1LLM 评测：支持 Windows、Mac、Linux 和 Android 的本地 AI，提供网页搜索、文件对话与浏览器控制，价格和隐私以开发商说明为准。',
     twitterDescription: 'Zero1LLM 评测：在自己的设备上运行开源模型，支持网页搜索和文件读取。涵盖平台、安装包、套餐与数据处理。',
     audience: '正在比较本地 AI 聊天应用，想了解 Zero1LLM 的运行要求、价格、安装方式以及哪些数据会离开设备的读者。',
     readTime: '阅读约8分钟',
@@ -3016,7 +3142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA GPU',
       'AMD GPU',
     ],
-    leadAnswerBlock: '**Zero1LLM（桌面版 0.3.0）是一款支持 Windows、Apple Silicon Mac、Linux 和 Android 的本地 AI 应用。据官网称，聊天记录和本地模型保存在您的设备上，经您许可后还可搜索网页或操作浏览器。** 免费套餐不限时长；PromptQuorum 未安装或测试该应用，以下内容均来自开发商和应用商店页面。',
+    leadAnswerBlock: '**Zero1LLM 是一款支持 Windows、Apple Silicon Mac、Linux 和 Android 的本地 AI 应用。据官网称，聊天记录和本地模型保存在您的设备上，经您许可后还可搜索网页或操作浏览器。** 免费套餐不限时长；PromptQuorum 未测试该应用。',
     quickAnswerTop: {
       zh: {
         question: '运行 Zero1LLM 需要什么？',
@@ -3025,7 +3151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '在自己的电脑上运行 Hugging Face 的开源模型。',
           '可与文档对话，并用图表分析电子表格。',
           '浏览器控制按网站逐一请求授权（Windows 和 macOS）。',
-          '安装指南称桌面版安装包已签名。',
+          '据安装指南，Windows 安装程序带代码签名，Mac 应用已由 Apple 签名并公证；未说明 Linux 软件包是否签名。',
         ],
         updatedDate: '2026-12',
       },
@@ -3108,11 +3234,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护情况：Android 页面于 2026 年 12 月 16 日更新，0.3.0 桌面安装包日期为 2026 年 12 月 1 日，无需标注停更警告。',
+          '维护情况：Windows 和 Linux 的 0.4.0 安装包日期为 2026 年 12 月 22 日，Mac 安装包为 2026 年 12 月 1 日，Android 页面于 2026 年 12 月 16 日更新，无需标注停更警告。',
           '许可：依开发商条款为专有软件，开源组件沿用各自许可；未提供源代码仓库链接。',
           '费用：免费套餐不限时长；Pro 每月 15 美元，另有更高档套餐。',
           '云端：托管模型和自备 API 密钥需付费套餐。',
-          '依据：2026 年 12 月 21 日查阅的开发商网站和 Google Play 页面，未做实测。',
+          '依据：2026 年 12 月 22 日查阅的开发商网站和 Google Play 页面，未做实测。',
         ],
         callouts: [
           {
@@ -3126,7 +3252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Zero1LLM 是什么？',
         content: [
           '**Zero1LLM 是一款在电脑或手机上运行开源模型的本地 AI 应用，付费套餐可选用云端模型。** [官网](https://www.zero1llm.ai/)写明背后公司为位于印度班加罗尔的 Zeronex Systems Private Limited。',
-          '开源模型来自 Hugging Face。桌面版支持 Windows、macOS 和 Linux；Android 版可在手机上运行模型，或连接到您的电脑。命令行工具 z1llm 通过 npm 安装，需要桌面应用处于打开状态。',
+          '开源模型来自 Hugging Face。桌面版支持 Windows、macOS 和 Linux；Android 版可在手机上运行模型，或连接到您的电脑。命令行工具 z1llm 通过 npm 安装，使用桌面应用；在 macOS 和 Linux 上也可不借助应用直接提供模型服务。',
         ],
       },
       getIt: {
@@ -3142,7 +3268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '系统': 'Windows 10 或 11（64 位）',
-            '下载': '[Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download)（73 MB）',
+            '下载': '[Zero1LLM_0.4.0_x64-setup.exe](https://www.zero1llm.ai/download)（81 MB）',
           },
           {
             '系统': 'Apple Silicon Mac（M1 或更新）',
@@ -3150,11 +3276,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '系统': 'Linux（x64）',
-            '下载': '[Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download)（81 MB）；Fedora 用一行命令安装',
+            '下载': '[Zero1LLM_0.4.0_amd64.deb](https://www.zero1llm.ai/download)（99 MB）',
           },
           {
             '系统': 'Android',
-            '下载': '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)；iPhone 版标注为即将推出',
+            '下载': '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)',
           },
           {
             '系统': '官方网站',
@@ -3165,7 +3291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '下载': '[zero1llm.ai/privacy](https://www.zero1llm.ai/privacy)',
           },
         ],
-        note: '评测的桌面版本为 0.3.0，下载服务器上的安装包日期为 2026 年 12 月 1 日。Android 页面显示 2026 年 12 月 16 日更新，是目前查到的最新更新。[安装指南](https://www.zero1llm.ai/docs/install)称 Windows 安装程序带代码签名，Mac 应用已由 Apple 签名并公证；PromptQuorum 未核实。不支持 Intel Mac。未找到公开的版本说明。',
+        note: '官网列出的桌面版本：Windows 和 Linux 为 0.4.0，下载服务器上的安装包日期为 2026 年 12 月 22 日；Mac 为 0.3.0，日期为 2026 年 12 月 1 日。下载页将应用标为 0.4.0，但 Mac 文件仍是 0.3.0。Android 页面显示 2026 年 12 月 16 日更新，因此目前查到的最新更新为 2026 年 12 月 22 日。[安装指南](https://www.zero1llm.ai/docs/install)称 Windows 安装程序带代码签名，Mac 应用已由 Apple 签名并公证；PromptQuorum 未核实。下载页称暂不支持 Intel Mac，安装指南只列出 Apple Silicon。Fedora 可用下载页提供的一行命令安装；官网首页将 App Store 版标为即将推出。未找到公开的版本说明。',
       },
       requirements: {
         id: 'requirements',
@@ -3191,7 +3317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '官网建议的模型': '更大的模型和混合专家模型，以及图片读取',
           },
         ],
-        note: 'Windows 和 Linux 上显卡为可选项。需要免费账户；登录一次后，应用和本地模型可离线使用，网页搜索、浏览器和托管模型需要联网。服务条款规定用户须年满 18 岁。',
+        note: 'Windows 和 Linux 上显卡为可选项。需要免费账户；登录一次后，应用和本地模型可离线使用，网页搜索、浏览器和托管模型需要联网。服务条款规定用户须年满 18 岁。安装指南要求 Apple Silicon Mac 运行 macOS 11 或更新版本，每个模型需要数 GB 磁盘空间。',
       },
       pricing: {
         id: 'pricing',
@@ -3231,7 +3357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '页面列出的内容': '定制设备与用量上限、专属支持',
           },
         ],
-        note: '2026 年 12 月 21 日读取自 [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing)，价格以美元计。[退款政策](https://www.zero1llm.ai/refunds)称每次付款购买 30 天，不会自动续费。本机模型没有用量限制。使用自备密钥或云账户时，由相应提供商直接向您收费。',
+        note: '2026 年 12 月 22 日读取自 [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing)，价格以美元计，可能变动。[退款政策](https://www.zero1llm.ai/refunds)称每次付款购买 30 天，不会自动续费；套餐一经开始即不退款，重复扣款或金额有误的情况除外。Pro 列出 Kimi K3、GLM 5.3、DeepSeek V4 Flash 等托管开源模型，且名单会增加。本机模型没有用量限制。使用自备密钥或云账户时，由相应提供商直接向您收费。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -3242,7 +3368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '检查你的电脑',
-            whyItMatters: '对照上述要求检查内存和系统；不支持 Intel Mac。',
+            whyItMatters: '对照上述要求检查内存和系统；下载页称暂不支持 Intel Mac。',
           },
           {
             title: '下载并打开安装程序',
@@ -3266,7 +3392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: '官网列出的功能',
         content: [
-          '**以下每一项都来自官网或其更新日志。**',
+          '**以下每一项都来自官网及其帮助页面。**',
         ],
         items: [
           '**网页搜索。** 通过 DuckDuckGo、Brave、Bing 或自建 SearXNG 服务器，回答附带来源。',
@@ -3276,6 +3402,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**记忆、项目与连接器。** 可查看和编辑已保存的记忆，在项目文件夹中审阅改动，并通过 MCP 连接 GitHub 等服务。',
           '**云端模型（付费套餐）。** 托管开源模型，或用自备密钥、云账户调用 OpenAI、Anthropic、Gemini、OpenRouter 及其他服务器。',
           '**Android 应用。** 据 Play 页面介绍，可在手机上运行模型、连接 Mac 或 PC 并同步对话。',
+          '**本地 API 与命令行。** 您电脑上的程序可通过 47820 端口的 OpenAI 或 Anthropic 格式本地地址使用您的模型；据设置步骤，需在设置中启动，每次请求都需要密钥。z1llm 需要 Node.js 20 或更高版本，据[帮助页面](https://www.zero1llm.ai/docs/local-api)，在 macOS 和 Linux 上，包含本地 API 的套餐可用 z1llm serve 在没有应用的情况下提供模型；页面未说明哪个套餐包含它。',
+          '**会议纪要。** 应用在您的电脑上录制通话，没有机器人加入，然后生成转写、摘要和待办事项。[会议页面](https://www.zero1llm.ai/docs/meetings)列出英语、西班牙语、法语、德语、葡萄牙语、意大利语、印地语、中文、日语、韩语和阿拉伯语，除英语外均为测试版。',
+          '**知识库。** 据[隐私与安全帮助页面](https://www.zero1llm.ai/docs/privacy)，标记为“仅限本地模型”的数据集不会发送给云端模型；页面未说明未标记数据集的处理方式。',
         ],
       },
       privacy: {
@@ -3283,7 +3412,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私与网络使用',
         content: [
           '**开发商称本地模型、聊天记录、记忆和文件都保留在您的设备上。** 网页搜索和获准访问的页面由电脑直接发往搜索引擎和相应网站，API 密钥存放在系统钥匙串中。',
-          '据[隐私政策](https://www.zero1llm.ai/privacy)（2026 年 11 月 13 日版），发给托管模型的消息经开发商服务器转给位于美国的 DeepInfra、Fireworks AI 或 OpenRouter，内容不予存储。手机与电脑之间的消息也经其服务器中转，送达后删除，最迟三小时。政策声明不使用第三方分析或崩溃上报。',
+          '据[隐私政策](https://www.zero1llm.ai/privacy)（2026 年 11 月 13 日生效，2026 年 12 月 21 日最后更新），发给托管模型的消息经开发商服务器转给位于美国的 DeepInfra、Fireworks AI 或 OpenRouter。政策称开发商不存储也不记录这些消息的内容，仅记录用量计数；三家服务商保留什么，不在该说明范围内。手机与电脑之间的消息也经其服务器中转，回复结束后 2 分钟删除；若无电脑领取，则 15 分钟后删除，最迟 3 小时。政策声明不使用广告跟踪器、第三方分析或崩溃上报。',
+          '政策将该公司列为 GDPR 下的控制者和印度《数字个人数据保护法》（DPDP）下的 Data Fiduciary，主服务器位于印度（Google Cloud 孟买区域），部分服务商在美国处理数据，从欧洲经济区传输数据时依据欧盟委员会的标准合同条款。政策列出姓名、电子邮件等账户数据，而开发者在 Google Play 数据安全栏中声明未收集数据、未与第三方共享数据；决定前请两者都看。至于会议，帮助页面称，除非您开启云端转写或使用云端模型写笔记，录音和笔记都保存在您的电脑上；根据[服务条款](https://www.zero1llm.ai/terms)，告知参与者并取得法律要求的同意由您负责。',
         ],
         callouts: [
           {
@@ -3306,9 +3436,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '我们未能核实的内容',
         items: [
           '**实际质量与速度。** PromptQuorum 未运行 Zero1LLM，模型性能和浏览器控制均为开发商说法。',
-          '**源代码。** 未提供仓库链接，隐私声明无法对照代码核实。',
-          '**使用积累。** 产品较新：开发商的发布介绍文章日期为 2026 年 10 月 7 日。',
-          '**版本说明。** 未找到公开更新日志，截至 0.3.0 的改动没有记录。',
+          '**源代码。** 桌面应用未提供仓库链接。命令行工具 z1llm 的 npm 包注明 MIT 许可证，但其列出的仓库在 2026 年 12 月 22 日显示“未找到”，因此隐私声明无法对照代码核实。',
+          '**使用积累。** 产品较新：开发商的发布介绍文章日期为 2026 年 10 月 7 日，Google Play 页面在 2026 年 12 月 22 日显示下载量 10 次以上。',
+          '**版本说明。** 未找到公开更新日志，截至桌面版 0.4.0 的改动没有记录；只有 npm 注册表给出了命令行工具的发布日期（0.2.7 为 2026 年 12 月 15 日）。',
         ],
       },
       vsAlternatives: {
@@ -3326,7 +3456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '应用': '[LM Studio](/zh/power-local-llm/lm-studio-review)',
             '平台': 'Windows、macOS、Linux',
             '价格 / 许可证': '免费 / 专有',
-            '主要区别': '成熟的模型浏览器和本地服务器；没有内置浏览器控制',
+            '主要区别': '模型浏览器和面向已下载模型的本地服务器',
           },
           {
             '应用': '[Jan](/zh/power-local-llm/jan-review)',
@@ -3347,7 +3477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主要区别': '多提供商聊天客户端，有免费版和付费升级',
           },
         ],
-        note: '竞品信息变化较快；请在各应用自己的页面上确认当前价格、许可证和平台。',
+        note: '竞品条目依据 PromptQuorum 目录中各应用的页面；Jan 的许可证标为 Apache 2.0 的变体，Msty 列为闭源。信息变化较快；请在各应用自己的页面上确认当前价格、许可证和平台。',
       },
       faq: {
         id: 'faq',
@@ -3369,6 +3499,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '安装时 Windows 还会弹出警告吗？',
             a: '安装指南称，即使安装程序已签名，新版本仍可能触发 SmartScreen；请确认发布者为 Zeronex。',
           },
+          {
+            q: 'Zero1LLM 能否不借助桌面应用运行，例如在服务器上？',
+            a: '据帮助页面，在 macOS 和 Linux 上，包含本地 API 的套餐可用 z1llm serve 在没有应用的情况下运行模型（未说明是哪个套餐）；暂不支持 Windows。需要 Node.js 20 或更高版本，页面称这是命令行工具 0.2.0 版新增的功能，在 macOS 上试用最多。',
+          },
+          {
+            q: 'Zero1LLM 能录制并总结会议吗？',
+            a: '可以，据帮助页面：它在您的电脑上录音，没有机器人加入，随后生成转写、摘要和待办事项。会议语言包括英语、西班牙语、法语、德语、葡萄牙语、意大利语、印地语、中文、日语、韩语和阿拉伯语，除英语外均为测试版。根据服务条款，告知参与者并取得法律要求的同意由您负责。',
+          },
+          {
+            q: 'Zero1LLM 把账户数据存放在哪里？',
+            a: '隐私政策称主服务器位于印度（Google Cloud 孟买区域），部分服务商在美国处理数据，从欧洲经济区传输数据时采用标准合同条款。据开发商称，与本地模型的聊天保留在您的设备上。',
+          },
         ],
       },
       verdict: {
@@ -3380,11 +3522,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[Zero1LLM 官网](https://www.zero1llm.ai/)和[下载页](https://www.zero1llm.ai/download)：版本、安装包和要求，2026 年 12 月 21 日查阅。',
+          '[Zero1LLM 官网](https://www.zero1llm.ai/)和[下载页](https://www.zero1llm.ai/download)：版本、安装包和要求，2026 年 12 月 22 日查阅。',
           '[安装指南](https://www.zero1llm.ai/docs/install)：支持系统、签名和更新。',
           '[价格](https://www.zero1llm.ai/pricing)与[退款政策](https://www.zero1llm.ai/refunds)：套餐和付款条款。',
           '[隐私政策](https://www.zero1llm.ai/privacy)与[服务条款](https://www.zero1llm.ai/terms)：数据流向、许可和公司信息。',
           '[Google Play 页面](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)：Android 功能和更新日期。',
+          '帮助页面：[本地 API](https://www.zero1llm.ai/docs/local-api)、[命令行](https://www.zero1llm.ai/docs/command-line)、[无需应用运行](https://www.zero1llm.ai/docs/without-the-app)、[会议](https://www.zero1llm.ai/docs/meetings)、[会议隐私](https://www.zero1llm.ai/docs/meeting-privacy)和[隐私与安全](https://www.zero1llm.ai/docs/privacy)：开发者功能、会议和数据流向，2026 年 12 月 22 日查阅。',
+          '[npm 注册表中的 z1llm](https://registry.npmjs.org/z1llm)：命令行工具的版本、许可证和发布日期。',
         ],
       },
       relatedReading: {
@@ -3404,14 +3548,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-21',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/zero1llm-review-hero-ko.webp',
     title: 'Zero1LLM 리뷰: 웹 검색과 브라우저 제어를 갖춘 로컬 채팅 앱',
     seoTitle: 'Zero1LLM 리뷰: 웹 검색 지원 로컬 채팅 앱',
-    intro: 'Zero1LLM은 Windows, Apple Silicon Mac, Linux, Android용 앱입니다. 웹사이트에 따르면 오픈 모델을 사용자의 기기에서 실행하고, 출처가 표시되는 웹 검색, 파일·차트 작업, 권한 기반 AI 브라우저를 더합니다. 이 리뷰는 2026년 12월 21일에 확인한 [zero1llm.ai](https://www.zero1llm.ai/) 내용을 반영하며, 당시 데스크톱 다운로드는 0.3.0 버전이었습니다.',
-    metaDescription: 'Zero1LLM 리뷰: Windows, Mac, Linux, Android용 로컬 AI. 웹 검색, 파일 대화, 브라우저 제어, 요금과 개인정보 확인.',
+    intro: 'Zero1LLM은 Windows, Apple Silicon Mac, Linux, Android용 앱입니다. 웹사이트에 따르면 오픈 모델을 사용자의 기기에서 실행하고, 출처가 표시되는 웹 검색, 파일·차트 작업, 권한 기반 AI 브라우저를 더합니다. 이 리뷰는 2026년 12월 22일에 읽은 [zero1llm.ai](https://www.zero1llm.ai/) 내용을 반영하며, 당시 다운로드는 Windows·Linux가 0.4.0, Mac이 0.3.0 버전이었습니다.',
+    metaDescription: 'Zero1LLM 리뷰: Windows, Mac, Linux, Android용 로컬 AI. 웹 검색, 파일 대화, 브라우저 제어, 제작사 설명 기준 요금과 개인정보.',
     twitterDescription: 'Zero1LLM 리뷰: 내 기기에서 오픈 모델을 실행하고 웹 검색과 파일 읽기까지. 플랫폼, 설치 파일, 요금제, 데이터 처리.',
     audience: '로컬 AI 채팅 앱을 비교하며 Zero1LLM의 필요 사양, 비용, 설치 방법, 기기 밖으로 나가는 데이터를 알고 싶은 사람.',
     readTime: '8분 읽기',
@@ -3431,7 +3575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA GPU',
       'AMD GPU',
     ],
-    leadAnswerBlock: '**Zero1LLM(데스크톱 0.3.0)은 Windows, Apple Silicon Mac, Linux, Android용 로컬 AI 앱입니다. 웹사이트에 따르면 채팅과 로컬 모델은 기기에 보관되며, 허용하면 웹 검색이나 브라우저 조작도 할 수 있습니다.** 무료 플랜은 기간 제한이 없습니다. PromptQuorum은 앱을 설치하거나 시험하지 않았으므로 모든 내용은 제작사와 스토어 정보에 근거합니다.',
+    leadAnswerBlock: '**Zero1LLM은 Windows, Apple Silicon Mac, Linux, Android용 로컬 AI 앱입니다. 웹사이트에 따르면 채팅과 로컬 모델은 기기에 보관되며, 허용하면 웹 검색이나 브라우저 조작도 할 수 있습니다.** 무료 플랜은 기간 제한이 없습니다. PromptQuorum은 앱을 시험하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Zero1LLM을 실행하려면 무엇이 필요한가요?',
@@ -3440,7 +3584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Hugging Face의 오픈 모델을 내 컴퓨터에서 실행합니다.',
           '문서와 대화하고 스프레드시트를 차트로 분석합니다.',
           '브라우저 제어는 사이트마다 권한을 요청합니다(Windows와 macOS).',
-          '설치 안내에 따르면 데스크톱 설치 파일은 서명되어 있습니다.',
+          '설치 안내에 따르면 Windows 설치 파일은 코드 서명되었고 Mac 앱은 서명과 공증을 받았습니다. Linux 패키지의 서명 여부는 언급되지 않습니다.',
         ],
         updatedDate: '2026-12',
       },
@@ -3523,11 +3667,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지 관리: Android 등록 정보는 2026년 12월 16일에 업데이트되었고 0.3.0 설치 파일 날짜는 2026년 12월 1일이어서 방치 경고 대상이 아닙니다.',
+          '유지 관리: Windows·Linux 0.4.0 설치 파일은 2026년 12월 22일, Mac 설치 파일은 2026년 12월 1일 날짜이고 Android 등록 정보는 2026년 12월 16일에 업데이트되어 방치 경고 대상이 아닙니다.',
           '라이선스: 제작사 약관에 따른 독점 소프트웨어이며 오픈 소스 구성 요소는 각 라이선스를 따릅니다. 소스 저장소 링크는 없습니다.',
           '비용: 무료 플랜은 기간 제한이 없고, Pro는 월 15달러이며 상위 플랜도 있습니다.',
           '클라우드: 호스팅 모델과 개인 API 키는 유료 플랜이 필요합니다.',
-          '근거: 2026년 12월 21일에 확인한 제작사 웹사이트와 Google Play 등록 정보. 직접 시험하지 않았습니다.',
+          '근거: 2026년 12월 22일에 읽은 제작사 웹사이트와 Google Play 등록 정보. 직접 시험하지 않았습니다.',
         ],
         callouts: [
           {
@@ -3541,7 +3685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Zero1LLM이란?',
         content: [
           '**Zero1LLM은 컴퓨터나 휴대폰에서 오픈 모델을 실행하는 로컬 AI 앱이며, 유료 플랜에서는 클라우드 모델을 선택할 수 있습니다.** [웹사이트](https://www.zero1llm.ai/)는 인도 벵갈루루의 Zeronex Systems Private Limited를 운영 회사로 밝힙니다.',
-          '오픈 모델은 Hugging Face에서 받습니다. 데스크톱 앱은 Windows, macOS, Linux를 지원하고, Android 앱은 휴대폰에서 모델을 실행하거나 내 컴퓨터에 연결합니다. 명령줄 도구 z1llm은 npm으로 설치하며 데스크톱 앱이 열려 있어야 합니다.',
+          '오픈 모델은 Hugging Face에서 받습니다. 데스크톱 앱은 Windows, macOS, Linux를 지원하고, Android 앱은 휴대폰에서 모델을 실행하거나 내 컴퓨터에 연결합니다. 명령줄 도구 z1llm은 npm으로 설치하며 데스크톱 앱을 이용하고, macOS와 Linux에서는 앱 없이 모델을 제공할 수도 있습니다.',
         ],
       },
       getIt: {
@@ -3557,7 +3701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '시스템': 'Windows 10 또는 11(64비트)',
-            '다운로드': '[Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73MB)',
+            '다운로드': '[Zero1LLM_0.4.0_x64-setup.exe](https://www.zero1llm.ai/download) (81MB)',
           },
           {
             '시스템': 'Apple Silicon Mac(M1 이상)',
@@ -3565,11 +3709,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '시스템': 'Linux(x64)',
-            '다운로드': '[Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81MB). Fedora는 한 줄 명령으로 설치',
+            '다운로드': '[Zero1LLM_0.4.0_amd64.deb](https://www.zero1llm.ai/download) (99MB)',
           },
           {
             '시스템': 'Android',
-            '다운로드': '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm). iPhone 앱은 출시 예정으로 표기',
+            '다운로드': '[Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)',
           },
           {
             '시스템': '웹사이트',
@@ -3580,7 +3724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '다운로드': '[zero1llm.ai/privacy](https://www.zero1llm.ai/privacy)',
           },
         ],
-        note: '확인한 데스크톱 버전은 0.3.0이며 다운로드 서버의 설치 파일 날짜는 2026년 12월 1일입니다. Android 등록 정보에는 2026년 12월 16일 업데이트가 표시되며, 확인된 가장 최근 업데이트입니다. [설치 안내](https://www.zero1llm.ai/docs/install)에 따르면 Windows 설치 파일은 코드 서명되었고 Mac 앱은 Apple의 서명과 공증을 받았습니다. PromptQuorum은 이를 확인하지 않았습니다. Intel Mac은 지원하지 않습니다. 공개된 릴리스 노트는 찾지 못했습니다.',
+        note: '웹사이트가 밝힌 데스크톱 버전은 Windows·Linux가 0.4.0(다운로드 서버의 설치 파일 날짜 2026년 12월 22일), Mac이 0.3.0(2026년 12월 1일)입니다. 다운로드 페이지는 앱을 0.4.0으로 표기하지만 Mac 파일은 아직 0.3.0입니다. Android 등록 정보에는 2026년 12월 16일 업데이트가 표시되며, 확인된 가장 최근 업데이트는 2026년 12월 22일입니다. [설치 안내](https://www.zero1llm.ai/docs/install)에 따르면 Windows 설치 파일은 코드 서명되었고 Mac 앱은 Apple의 서명과 공증을 받았습니다. PromptQuorum은 이를 확인하지 않았습니다. 다운로드 페이지는 Intel Mac을 아직 지원하지 않는다고 밝히며, 설치 안내는 Apple Silicon만 나열합니다. Fedora는 다운로드 페이지의 한 줄 명령으로 설치할 수 있으며, 웹사이트 홈페이지는 App Store 버전을 출시 예정으로 표시합니다. 공개된 릴리스 노트는 찾지 못했습니다.',
       },
       requirements: {
         id: 'requirements',
@@ -3606,7 +3750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '웹사이트가 제안하는 모델': '더 큰 모델과 mixture-of-experts 모델, 이미지 읽기',
           },
         ],
-        note: 'Windows와 Linux에서 그래픽 카드는 선택 사항입니다. 무료 계정이 필요하며, 한 번 로그인하면 앱과 로컬 모델은 오프라인에서 작동합니다. 웹 검색, 브라우저, 호스팅 모델은 연결이 필요합니다. 약관상 최소 연령은 18세입니다.',
+        note: 'Windows와 Linux에서 그래픽 카드는 선택 사항입니다. 무료 계정이 필요하며, 한 번 로그인하면 앱과 로컬 모델은 오프라인에서 작동합니다. 웹 검색, 브라우저, 호스팅 모델은 연결이 필요합니다. 약관상 최소 연령은 18세입니다. 설치 안내는 Apple Silicon에서 macOS 11 이상과 모델당 수 GB의 디스크 공간을 요구합니다.',
       },
       pricing: {
         id: 'pricing',
@@ -3646,7 +3790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '페이지에 표시된 내용': '맞춤 기기·사용 한도, 전담 지원',
           },
         ],
-        note: '2026년 12월 21일에 [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing)에서 확인했으며 가격은 미국 달러입니다. [환불 정책](https://www.zero1llm.ai/refunds)에 따르면 결제 한 번으로 30일을 이용하며 자동 갱신은 없습니다. 내 컴퓨터의 모델은 사용 한도가 없습니다. 개인 키나 클라우드 계정을 쓰면 해당 제공업체가 직접 청구합니다.',
+        note: '2026년 12월 22일에 [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing)에서 읽었으며 가격은 미국 달러이고 바뀔 수 있습니다. [환불 정책](https://www.zero1llm.ai/refunds)에 따르면 결제 한 번으로 30일을 이용하며 자동 갱신은 없고, 시작된 플랜은 이중 결제나 금액 오류를 제외하면 환불되지 않습니다. Pro에는 Kimi K3, GLM 5.3, DeepSeek V4 Flash 같은 호스팅 오픈 모델이 나열되어 있으며 목록은 늘어난다고 합니다. 내 컴퓨터의 모델은 사용 한도가 없습니다. 개인 키나 클라우드 계정을 쓰면 해당 제공업체가 직접 청구합니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -3657,7 +3801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '내 컴퓨터 확인',
-            whyItMatters: '위 요구 사항과 메모리·운영체제를 비교하세요. Intel Mac은 지원하지 않습니다.',
+            whyItMatters: '위 요구 사항과 메모리·운영체제를 비교하세요. 다운로드 페이지는 Intel Mac을 아직 지원하지 않는다고 밝힙니다.',
           },
           {
             title: '설치 파일을 내려받아 열기',
@@ -3681,7 +3825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: '웹사이트에 표시된 기능',
         content: [
-          '**아래 항목은 모두 웹사이트나 변경 이력에서 확인한 내용입니다.**',
+          '**아래 항목은 모두 웹사이트와 도움말 페이지에서 확인한 내용입니다.**',
         ],
         items: [
           '**웹 검색.** DuckDuckGo, Brave, Bing 또는 자체 SearXNG 서버로 출처와 함께 답합니다.',
@@ -3691,6 +3835,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**메모리·프로젝트·커넥터.** 저장된 기억을 보고 편집하며, 프로젝트 폴더에서 변경 사항을 검토하고, MCP로 GitHub 같은 서비스를 연결합니다.',
           '**클라우드 모델(유료 플랜).** 호스팅 오픈 모델 또는 개인 키·클라우드를 통한 OpenAI, Anthropic, Gemini, OpenRouter 등.',
           '**Android 앱.** Play 등록 정보에 따르면 휴대폰에서 모델을 실행하고 Mac이나 PC에 연결하며 대화를 동기화합니다.',
+          '**로컬 API와 명령줄.** 내 컴퓨터의 프로그램이 47820번 포트의 OpenAI 또는 Anthropic 형식 로컬 주소로 내 모델을 사용할 수 있습니다. 설정 절차에 따르면 설정에서 직접 시작하며 모든 요청에 키가 필요합니다. z1llm에는 Node.js 20 이상이 필요하며, [도움말 페이지](https://www.zero1llm.ai/docs/local-api)에 따르면 macOS와 Linux에서는 로컬 API가 포함된 플랜에서 z1llm serve로 앱 없이 모델을 제공할 수 있습니다. 어느 플랜에 포함되는지는 해당 페이지에 나와 있지 않습니다.',
+          '**회의 노트.** 앱이 내 컴퓨터에서 통화를 녹음하며(봇이 참여하지 않음) 전사본, 요약, 할 일을 만듭니다. [회의 페이지](https://www.zero1llm.ai/docs/meetings)에는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 이탈리아어, 힌디어, 중국어, 일본어, 한국어, 아랍어가 나열되며 영어 외에는 모두 베타입니다.',
+          '**지식 베이스.** [개인정보 및 보안 도움말 페이지](https://www.zero1llm.ai/docs/privacy)에 따르면 "로컬 모델 전용"으로 표시한 데이터셋은 클라우드 모델로 전송되지 않습니다. 표시가 없는 데이터셋이 어떻게 처리되는지는 해당 페이지에 나와 있지 않습니다.',
         ],
       },
       privacy: {
@@ -3698,7 +3845,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보 보호와 네트워크 사용',
         content: [
           '**제작사는 로컬 모델, 채팅, 기억, 파일이 기기에 남는다고 밝힙니다.** 웹 검색과 허용한 페이지는 컴퓨터에서 검색 엔진과 해당 사이트로 직접 전송되며 API 키는 운영체제 키체인에 저장됩니다.',
-          '[개인정보 처리방침](https://www.zero1llm.ai/privacy)(2026년 11월 13일자)에 따르면 호스팅 모델에 보내는 메시지는 제작사 서버를 거쳐 미국의 DeepInfra, Fireworks AI, OpenRouter로 전달되며 내용은 저장되지 않습니다. 휴대폰과 컴퓨터 간 메시지도 제작사 서버가 중계하며 전달 후, 늦어도 3시간 안에 삭제됩니다. 제3자 분석 도구나 충돌 보고는 사용하지 않는다고 명시합니다.',
+          '[개인정보 처리방침](https://www.zero1llm.ai/privacy)(2026년 11월 13일 시행, 2026년 12월 21일 최종 수정)에 따르면 호스팅 모델에 보내는 메시지는 제작사 서버를 거쳐 미국의 DeepInfra, Fireworks AI, OpenRouter로 전달됩니다. 방침은 제작사가 이 메시지의 내용을 저장하거나 기록하지 않고 사용 횟수만 기록한다고 밝히며, 세 제공업체가 보관하는 내용은 이 설명에 포함되지 않습니다. 휴대폰과 컴퓨터 간 메시지도 제작사 서버가 중계하며 응답이 끝난 뒤 2분, 컴퓨터가 가져가지 않으면 15분 뒤, 늦어도 3시간 안에 삭제됩니다. 광고 추적기, 제3자 분석 도구, 충돌 보고는 사용하지 않는다고 명시합니다.',
+          '방침은 회사를 GDPR상의 관리자이자 인도 디지털 개인정보 보호법(DPDP)상의 Data Fiduciary로 규정하고, 주요 서버는 인도(Google Cloud 뭄바이 리전)에 두며 일부 제공업체는 미국에서 데이터를 처리한다고 밝힙니다. EEA에서의 이전에는 유럽연합 집행위원회의 표준계약조항을 적용합니다. 이름과 이메일 주소 같은 계정 정보를 나열하는 반면 Google Play의 데이터 보안 항목에는 개발자 신고로 수집되는 데이터도 제3자와 공유되는 데이터도 없다고 표시되어 있으니 결정하기 전에 둘 다 확인하십시오. 회의의 경우 도움말 페이지에 따르면 클라우드 전사나 클라우드 노트 모델을 켜지 않는 한 녹음과 노트는 내 컴퓨터에 남으며, 참가자에게 알리고 법적으로 필요한 동의를 받는 일은 [약관](https://www.zero1llm.ai/terms)상 사용자의 몫입니다.',
         ],
         callouts: [
           {
@@ -3721,9 +3869,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '확인하지 못한 사항',
         items: [
           '**실제 품질과 속도.** PromptQuorum은 Zero1LLM을 실행하지 않았으므로 성능과 브라우저 제어는 제작사의 설명입니다.',
-          '**소스 코드.** 저장소 링크가 없어 개인정보 관련 설명을 코드로 확인할 수 없습니다.',
-          '**운영 이력.** 새 제품입니다. 제작사의 소개 글 날짜는 2026년 10월 7일입니다.',
-          '**릴리스 노트.** 공개된 변경 기록을 찾지 못해 0.3.0까지의 변경 내용은 문서화되어 있지 않습니다.',
+          '**소스 코드.** 데스크톱 앱의 저장소 링크가 없습니다. 명령줄 도구 z1llm의 npm 패키지는 MIT 라이선스를 표기하지만, 거기에 적힌 저장소는 2026년 12월 22일에 "찾을 수 없음"으로 응답해 개인정보 관련 설명을 코드로 확인할 수 없습니다.',
+          '**운영 이력.** 새 제품입니다. 제작사의 소개 글 날짜는 2026년 10월 7일이며, Google Play 등록 정보에는 2026년 12월 22일에 다운로드 10회 이상으로 표시되었습니다.',
+          '**릴리스 노트.** 공개된 변경 기록을 찾지 못해 데스크톱 0.4.0까지의 변경 내용은 문서화되어 있지 않습니다. 날짜를 확인할 수 있는 것은 npm 레지스트리의 명령줄 도구 릴리스뿐입니다(0.2.7은 2026년 12월 15일).',
         ],
       },
       vsAlternatives: {
@@ -3741,7 +3889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '앱': '[LM Studio](/ko/power-local-llm/lm-studio-review)',
             '플랫폼': 'Windows, macOS, Linux',
             '가격 / 라이선스': '무료 / 독점',
-            '핵심 차이': '성숙한 모델 브라우저와 로컬 서버, 내장 브라우저 제어는 없음',
+            '핵심 차이': '모델 탐색기와 내려받은 모델용 로컬 서버',
           },
           {
             '앱': '[Jan](/ko/power-local-llm/jan-review)',
@@ -3762,7 +3910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이': '무료 티어와 유료 업그레이드가 있는 다중 제공업체 채팅 클라이언트',
           },
         ],
-        note: '경쟁 제품의 세부 정보는 자주 바뀝니다. 현재 가격, 라이선스, 플랫폼은 각 앱의 공식 페이지에서 확인하십시오.',
+        note: '경쟁 제품 항목은 PromptQuorum 디렉터리의 각 앱 등록 정보를 따르며, Jan의 라이선스는 Apache 2.0 변형으로, Msty는 비공개 소스로 표기합니다. 자세한 정보는 자주 바뀝니다. 현재 가격, 라이선스, 플랫폼은 각 앱의 공식 페이지에서 확인하십시오.',
       },
       faq: {
         id: 'faq',
@@ -3784,6 +3932,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '설치할 때 Windows 경고가 뜰 수 있나요?',
             a: '설치 안내에 따르면 서명된 설치 파일이라도 새 버전에서는 SmartScreen이 나타날 수 있습니다. 게시자가 Zeronex인지 확인하세요.',
           },
+          {
+            q: 'Zero1LLM을 데스크톱 앱 없이, 예를 들어 서버에서 실행할 수 있습니까?',
+            a: '도움말 페이지에 따르면 macOS와 Linux에서는 로컬 API가 포함된 플랜(어느 플랜인지는 명시되어 있지 않음)에서 z1llm serve로 앱 없이 모델을 실행할 수 있으며 Windows는 아직 지원하지 않습니다. Node.js 20 이상이 필요하고, 해당 페이지는 명령줄 도구 0.2.0에서 추가된 기능이며 macOS에서 가장 많이 시험되었다고 설명합니다.',
+          },
+          {
+            q: 'Zero1LLM으로 회의를 녹음하고 요약할 수 있습니까?',
+            a: '도움말 페이지에 따르면 가능합니다. 내 컴퓨터에서 봇 없이 녹음한 뒤 전사본, 요약, 할 일을 만듭니다. 회의 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 이탈리아어, 힌디어, 중국어, 일본어, 한국어, 아랍어이며 영어 외에는 모두 베타입니다. 참가자에게 알리고 법적으로 필요한 동의를 받는 일은 약관상 사용자의 몫입니다.',
+          },
+          {
+            q: 'Zero1LLM은 계정 데이터를 어디에 보관합니까?',
+            a: '개인정보 처리방침에 따르면 주요 서버는 인도(Google Cloud 뭄바이 리전)에 있고 일부 제공업체는 미국에서 데이터를 처리하며, EEA에서의 이전에는 표준계약조항을 적용합니다. 로컬 모델과의 채팅은 기기에 남는다고 제작사는 밝힙니다.',
+          },
         ],
       },
       verdict: {
@@ -3795,11 +3955,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Zero1LLM 웹사이트](https://www.zero1llm.ai/)와 [다운로드 페이지](https://www.zero1llm.ai/download): 버전, 설치 파일, 요구 사항(2026년 12월 21일 확인).',
+          '[Zero1LLM 웹사이트](https://www.zero1llm.ai/)와 [다운로드 페이지](https://www.zero1llm.ai/download): 버전, 설치 파일, 요구 사항(2026년 12월 22일에 읽음).',
           '[설치 안내](https://www.zero1llm.ai/docs/install): 지원 시스템, 서명, 업데이트.',
           '[요금](https://www.zero1llm.ai/pricing)과 [환불 정책](https://www.zero1llm.ai/refunds): 플랜과 결제 조건.',
           '[개인정보 처리방침](https://www.zero1llm.ai/privacy)과 [약관](https://www.zero1llm.ai/terms): 데이터 흐름, 라이선스, 회사 정보.',
           '[Google Play 등록 정보](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): Android 기능과 업데이트 날짜.',
+          '도움말 페이지 [로컬 API](https://www.zero1llm.ai/docs/local-api), [명령줄](https://www.zero1llm.ai/docs/command-line), [앱 없이 사용](https://www.zero1llm.ai/docs/without-the-app), [회의](https://www.zero1llm.ai/docs/meetings), [회의 개인정보](https://www.zero1llm.ai/docs/meeting-privacy), [개인정보 및 보안](https://www.zero1llm.ai/docs/privacy): 개발자 기능, 회의, 데이터 흐름(2026년 12월 22일에 읽음).',
+          '[npm 레지스트리의 z1llm](https://registry.npmjs.org/z1llm): 명령줄 도구의 버전, 라이선스, 릴리스 날짜.',
         ],
       },
       relatedReading: {

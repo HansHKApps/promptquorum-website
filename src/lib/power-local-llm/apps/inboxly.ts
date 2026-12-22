@@ -1,0 +1,66 @@
+// Local AI App Directory — Inboxly by ActNow: Mac mail client (beta) that sorts, searches, summarises, translates and drafts with AI models that run on the Mac by default (layer: desktop mail client with on-device AI)
+// Added 2026-12-22 from the owner's list (not hands-on tested). Review: inboxly-review. No maker outreach; no founder-review badge.
+// Sources read 2026-12-22 (actnow.dev, fetched directly): /inboxly (home, "0.1.0-beta.15", Dec 20, 2026), /inboxly/changelog (0.1.0-beta.1 Oct 23, 2026 to beta.15 Dec 20, 2026), /pricing, /download/inboxly,
+//   /docs/inboxly + /accounts-and-mail + /local-ai-and-search + /shortcuts-and-faq, /docs/installation, /docs/privacy-and-models, /help/activation, /legal/privacy ("Last updated: December 18, 2026"),
+//   /legal/terms ("Last updated: November 17, 2026"), /legal/refunds.
+// Notes:
+// - Locality 'hybrid' (local by default): the home page, docs and privacy policy say sorting, search by meaning, summaries, translation and drafts run on models on the Mac (Apple Intelligence, Apple's translation, or the shared ActNow models Qwen3 4B /
+//   Qwen3.5 2B and EmbeddingGemma 2) and that Inboxly never uploads mail. BUT the changelog for 0.1.0-beta.14 (Dec 20, 2026) says Settings > Intelligence "can use a remote model such as DeepSeek instead of on-device AI", only with explicit
+//   consent, API keys only in the macOS Keychain, sign-in codes and links not sent, "switch back to local at any time". The home page, docs and privacy policy do not mention this remote option, so the pages disagree by omission. Documented local mode = the default.
+//   Developer mode (off by default): an AI agent the user connects reads mail over MCP and its content goes to that agent's provider (home FAQ, changelog 0.1.0-beta.5).
+// - Mail access: app password or authorization code per provider over IMAP/SMTP, direct from the Mac to the mail servers; no OAuth, Outlook/Exchange "not supported yet". Docs: "Inboxly never routes your mail through ActNow servers."
+//   Where the app passwords are stored is not stated on the pages read (the docs list Keychain items "under the app's name, plus ActNow for shared credentials"). Network traffic was not inspected by PromptQuorum.
+// - Network besides mail servers (privacy policy + home): model downloads (Hugging Face / hf-mirror.com), daily update check, trial and licence checks with actnow.dev (code, app version, Mac name, model identifier, macOS version, one-way hashed hardware ID, about weekly);
+//   sender logos from the sender's own site for authenticated mail (can be switched off). The policy says no usage data, crash reports or identifiers; diagnostics only when sent by the user, with addresses masked.
+// - Distribution: signed and Apple-notarized DMG per docs/installation ("No account is required"), while /download/inboxly says "Downloads need a free ActNow account" (pages disagree). 0.1.0-beta.15, macOS 15 or later, Apple silicon only. English and Simplified Chinese interface.
+// - Price: 15-day free trial per Mac (nothing to enter), then one-time licence, updates included, no subscription: $5.99 (2 Macs, struck-through $8.99) or $7.99 (3 Macs); early-bird "through Dec 31, 2027"; 14-day refund. USD as printed
+//   ("in US dollars", terms). Seller named in terms/refunds: "ActionNow, LLC". Licence: proprietary ("licensed, not sold"); no public source repository (the open-source ActNow apps are AudioSmith and VoxtMini).
+// - HQ: UNSET. Terms and refund policy name ActionNow, LLC but no country, address or governing law; privacy policy names no controller address; footer says only "© 2026 ActNow". Ask Hans.
+// - Compare: privateDocs (searches the user's own mail), citations (Ask your mailbox cites the messages it read; Today's brief links each line to its mail). Other segment attributes not stated = left out.
+// Last upstream update: 2026-12-20 (0.1.0-beta.15, changelog) -> 2 days before today, NOT stale.
+
+import type { ToolRecord } from './types'
+
+export const app: ToolRecord = {
+  slug: 'inboxly',
+  name: 'Inboxly',
+  categories: ['writing-email', 'local-search', 'translation'],
+  interfaces: ['desktop'],
+  locality: 'hybrid', // local by default per the maker (models on the Mac, no upload of mail); the 0.1.0-beta.14 changelog adds an optional remote model such as DeepSeek with explicit consent
+  platforms: ['mac'], // macOS 15 or later, Apple silicon only
+  worksWith: ['Apple Intelligence', 'Qwen3', 'EmbeddingGemma', 'Gmail', 'iCloud', 'IMAP', 'MCP'], // home/docs: Apple Intelligence or shared ActNow models (Qwen3, EmbeddingGemma 2); Gmail, iCloud, QQ Mail, 163 and any IMAP account; Developer mode lets agents use mail over MCP (changelog 0.1.0-beta.5)
+  engine: 'builtin', // ships/downloads its own on-device models (shared ActNow model library) and can use Apple Intelligence; optional remote model per the changelog
+  license: 'Proprietary (closed source)', // terms: "These apps are licensed, not sold"; no public repository
+  price: 'paid', // 15-day free trial, then one-time purchase ($5.99 for 2 Macs, $7.99 for 3 Macs), updates included
+  hardware: { ramGb: 8, vramGb: null, cpuOnly: null }, // docs: Apple silicon, macOS 15+; 16 GB recommended for the writing model, "8 GB works with the lighter one"; about 1.3 GB for search by meaning plus 2.3 GB for the writing model
+  stars: null, // no public source repository
+  addedDate: '2026-12-22',
+  status: 'listed',
+  uses: ['chat', 'docs'],
+  url: 'actnow.dev/inboxly',
+  storeLinks: {
+    web: 'https://actnow.dev/inboxly',
+  },
+  installEffort: 'installer',
+  installEvidence: 'actnow.dev/docs/installation (read 2026-12-22): "Open the downloaded .dmg and drag the app into Applications"; "All official ActNow builds are signed with our Apple Developer ID and notarized by Apple"; macOS 15 or later on Apple silicon (M1 or later); version 0.1.0-beta.15 on actnow.dev/inboxly. The docs say no account is required for the download, the download page asks for a free ActNow account.',
+  lastUpstreamUpdate: '2026-12-20',
+  lastUpstreamUpdateSource: 'https://actnow.dev/inboxly/changelog',
+  pqReview: { date: '2026-12-22', version: '0.1.0-beta.15', versionSourceUrl: 'https://actnow.dev/inboxly/changelog' },
+  tagline: {
+    en: 'Mac mail app (beta) that puts every account in one inbox and sorts, searches, summarises and drafts with AI models that, according to the maker, run on the Mac; an optional remote model is documented in the changelog',
+    de: 'Mac-Mail-App (Beta), die alle Konten in einem Posteingang bündelt und mit KI-Modellen sortiert, durchsucht, zusammenfasst und Antworten entwirft; laut Hersteller laufen die Modelle auf dem Mac, ein optionales Remote-Modell steht im Änderungsprotokoll',
+    fr: 'Appli de messagerie Mac (bêta) qui réunit tous les comptes dans une boîte et trie, recherche, résume et rédige avec des modèles d\u2019IA qui, selon l\u2019éditeur, s\u2019exécutent sur le Mac ; un modèle distant facultatif figure dans le journal des modifications',
+    ja: 'すべてのアカウントを1つの受信箱にまとめ、仕分け・検索・要約・返信下書きをAIモデルで行うMacメールアプリ（ベータ）。メーカーによるとモデルはMac上で動作し、任意のリモートモデルが変更履歴に記載されています',
+    zh: '把所有账户集中到一个收件箱、用 AI 模型分类、搜索、总结并起草回复的 Mac 邮件应用（测试版）；据开发方介绍，模型在 Mac 上运行，更新日志中另有可选的远程模型',
+    es: 'App de correo para Mac (beta) que reúne todas las cuentas en una bandeja y ordena, busca, resume y redacta con modelos de IA que, según el desarrollador, se ejecutan en el Mac; el registro de cambios documenta un modelo remoto opcional',
+    pt: 'App de e-mail para Mac (beta) que reúne todas as contas em uma caixa de entrada e organiza, busca, resume e redige com modelos de IA que, segundo o desenvolvedor, rodam no Mac; um modelo remoto opcional consta no registro de mudanças',
+    ar: 'تطبيق بريد لـ Mac (نسخة تجريبية) يجمع كل الحسابات في صندوق واحد ويرتّب ويبحث ويلخّص ويصيغ الردود بنماذج ذكاء اصطناعي تعمل على الـ Mac بحسب المطوّر؛ ويذكر سجل التغييرات نموذجًا بعيدًا اختياريًا',
+    ko: '모든 계정을 하나의 받은편지함에 모아 AI 모델로 분류·검색·요약·답장 초안을 작성하는 Mac 메일 앱(베타)으로, 개발사에 따르면 모델은 Mac에서 실행되며 선택형 원격 모델은 변경 내역에 기재되어 있습니다',
+  },
+  // Comparison attributes from the maker's pages on 2026-12-22: searches the user's own mail (privateDocs), cites the messages it read (citations); other segment attributes not stated = left out, never false.
+  compare: { privateDocs: true, citations: true },
+  mcpSupport: true, // changelog 0.1.0-beta.5: Developer mode lets agents such as Codex or Claude work with your mail over MCP (off by default); not tested
+  verdict: 'Best for Apple-silicon Mac users on macOS 15 or later who juggle several mail accounts (Gmail, iCloud, QQ Mail, 163 or any IMAP server) and want sorting, search by meaning, summaries and drafts from models that, per the maker, run on the Mac; limited by beta status, closed source, a one-time paid licence after a 15-day trial, app-password sign-in with no Outlook or Exchange yet, an initial model download of about 1.3 GB (2.3 GB more for the writing model), an optional remote model that only the changelog mentions, and no hands-on testing by PromptQuorum.',
+  reviewSlug: 'inboxly-review',
+  lastVerifiedDate: '2026-12-22',
+}

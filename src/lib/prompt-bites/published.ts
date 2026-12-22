@@ -151,7 +151,7 @@ export const PROMPT_BITES_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   // Local AI Trends 2027 — 10-part series (all 9 languages)
   'local-ai-trend-cloud-subsidy-collapse',
   'local-ai-trend-2027-ai-pc-npu-normalization',
-  'local-ai-trend-2027-small-language-models',
+  'local-ai-trend-small-language-models',
   'local-ai-trend-2027-private-rag',
   'local-ai-trend-2027-frontier-desktop-ai',
   'local-ai-trend-2027-hybrid-local-cloud-routing',
