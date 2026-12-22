@@ -2099,6 +2099,11 @@
     "urlSlug": "affine-review",
     "url": "/power-local-llm/affine-review"
   },
+  "chat2db": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chat2db-review",
+    "url": "/power-local-llm/chat2db-review"
+  },
   "deepchat": {
     "cluster": "power-local-llm",
     "urlSlug": "deepchat-review",

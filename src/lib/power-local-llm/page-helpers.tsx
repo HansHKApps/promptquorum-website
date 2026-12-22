@@ -1335,6 +1335,7 @@ const HUB_THEMES: Array<{
       'macparakeet-review',
       'murmure-review',
       'affine-review',
+      'chat2db-review',
       'scrypted-review',
       'openvoiceos-review',
       'best-local-tts-mac',
