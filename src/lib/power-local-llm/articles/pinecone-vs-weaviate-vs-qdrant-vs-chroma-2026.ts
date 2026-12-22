@@ -106,7 +106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'You are prototyping, learning, or running a small-to-medium dataset — Chroma (embedded, free) or self-hosted Qdrant costs nothing beyond a small VM and gives you full data control',
             'You already run other infrastructure (Kubernetes, Docker Compose) and can absorb 2–4 ops hours a month for patching, monitoring, and backups',
-            'Data residency or an air-gapped deployment is a hard requirement — a managed vendor cannot satisfy that outside a custom BYOC contract',
+            'Data residency or an air-gapped deployment is a hard requirement — per the vendors\' pricing pages, a standard managed tier may not satisfy that; BYOC (contact sales) is the nearest option',
             'Your vector count is comfortably under a few million, the range where a single well-resourced node (32GB+ RAM) still holds the index fully in memory',
           ],
           cloudIf: [
@@ -180,7 +180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**[Weaviate](https://weaviate.io/pricing) is open-source (BSD-3-Clause core, plus a separate Weaviate License for a few key-gated features) and free to self-host, and Weaviate Cloud also offers an always-free tier (no credit card required) before the paid Flex plan; pricing page read on 22 December 2026.**',
           'Weaviate Cloud Free: $0, 1 collection, up to 3 tenants, 100,000 objects, 1GB memory, 10GB disk, best-effort availability, no backups. Flex: from $45/month, pay-as-you-go, shared infrastructure, 99.5% SLA, 7-day backup retention. Premium: sold via sales ("Contact sales") on a prepaid contract, 99.9% SLA (shared) or up to 99.95% (dedicated), HIPAA on Dedicated Cloud (AWS) only. Self-hosted Weaviate has no cost beyond your own infrastructure. Per the [LICENSE file on GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE), most code is BSD-3-Clause, but features in the repository\'s wl/ directory (the directory holds folders such as selfrecovery and backupdedupe) run only with a Weaviate License key.',
-          `Weaviate's GitHub repository shows ${S.en('weaviate')} stars (public GitHub API, read on 22 December 2026), the smallest of the three open-source options here, though still an actively maintained project with regular releases.`,
+          `Weaviate's GitHub repository shows ${S.en('weaviate')} stars (public GitHub API, read on 22 December 2026), the smallest of the three open-source options here.`,
           'Weaviate\'s [partner page](https://weaviate.io/partners) lists Platform Partners (including AWS, Google Cloud and Azure), Technology Partners and System Integrators, plus a "Register a Deal" option; PromptQuorum found no affiliate or per-referral commission program on that page on 22 December 2026.',
         ],
         items: [
@@ -195,13 +195,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qdrant',
         title: 'Qdrant: Rust-Based Self-Hosting, Free Cloud Tier',
         content: [
-          '**[Qdrant](https://qdrant.tech/pricing/) is open-source (Apache 2.0), written in Rust, and has a free Qdrant Cloud tier (0.5 vCPU / 1GB RAM / 4GB disk; pricing page read on 22 December 2026) with no fixed time limit, but per Qdrant\'s documentation a credit card is required to create it; inactive free clusters are suspended and later deleted (see below).** Self-hosting is free at any scale — you pay only for your own infrastructure.',
+          '**[Qdrant](https://qdrant.tech/pricing/) is open-source (Apache 2.0), written in Rust, and has a free Qdrant Cloud tier (0.5 vCPU / 1GB RAM / 4GB disk; pricing page read on 22 December 2026) with no fixed time limit, but per Qdrant\'s documentation a credit card is required to create it; inactive free clusters are suspended and later deleted (see below).** Self-hosting carries no licence fee (Apache 2.0) and no usage limit from Qdrant — you still pay for your own infrastructure.',
           'Free tier: 0.5 vCPU, 1GB RAM, 4GB disk, single-node cluster, free cloud inference with selected Qdrant-hosted models; Qdrant\'s documentation describes it as holding about 1M vectors of 768 dimensions. Standard: usage-based pricing beyond the free tier, dedicated resources, flexible scaling, 99.5% uptime SLA — Qdrant does not publish a flat monthly minimum for Standard, unlike Pinecone or Weaviate. Premium: minimum spend required (amount not published), SSO, private VPC links, 99.9% (single AZ) or 99.95% (multi-AZ) uptime SLA, 24/7 support with a 1-hour response SLA. Hybrid Cloud and Private Cloud: custom pricing for data-residency and regulatory needs.',
           `Qdrant's GitHub repository shows ${S.en('qdrant')} stars (PromptQuorum directory data, refreshed from GitHub's public API on 22 December 2026), the highest star count of the three open-source options. Qdrant announced a $50M Series B on 2026-03-12 ([Qdrant announcement](https://qdrant.tech/blog/series-b-announcement/)).`,
           'Qdrant\'s [partner page](https://qdrant.tech/partners/) lists AWS, Google Cloud and Microsoft Azure marketplace listings and a link to a Startup Program; PromptQuorum found no affiliate program on that page on 22 December 2026.',
         ],
         items: [
-          'Self-hosted: free, Apache 2.0, unlimited',
+          'Self-hosted: no licence fee, Apache 2.0, no usage limit from Qdrant',
           'Cloud free tier: 0.5 vCPU / 1GB RAM / 4GB disk, credit card required (not charged)',
           'Standard: usage-based, no published flat monthly minimum, dedicated resources, 99.5% SLA',
           'Premium: minimum spend (unpublished amount), SSO, private VPC links, 99.9% SLA (single AZ) or 99.95% (multi-AZ)',
@@ -378,7 +378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which vector database has the most GitHub stars?',
-            a: `Read from GitHub's public API on 22 December 2026: Qdrant has ${S.en('qdrant')} stars, Chroma has ${S.en('chroma')} stars, and Weaviate has ${S.en('weaviate')} stars. Pinecone\'s managed service is closed-source and has no public repository to compare; Pinecone\'s pricing page also lists pg_pinecone, an Apache 2.0 Postgres extension (read on 22 December 2026), which is not part of this comparison. Star count reflects developer mindshare, not necessarily production suitability for any specific workload.`,
+            a: `Read from GitHub's public API on 22 December 2026: Qdrant has ${S.en('qdrant')} stars, Chroma has ${S.en('chroma')} stars, and Weaviate has ${S.en('weaviate')} stars. PromptQuorum found no public repository for Pinecone\'s managed service to compare; Pinecone\'s pricing page also lists pg_pinecone, an Apache 2.0 Postgres extension (read on 22 December 2026), which is not part of this comparison. Star count reflects developer mindshare, not necessarily production suitability for any specific workload.`,
           },
           {
             q: 'Do I need a vector database if I only have a few thousand documents?',
@@ -579,7 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'Sie prototypisieren, lernen oder betreiben einen kleinen bis mittleren Datensatz — Chroma (eingebettet, kostenlos) oder self-hostedes Qdrant kostet nichts außer einer kleinen VM und gibt Ihnen volle Datenkontrolle',
             'Sie betreiben bereits andere Infrastruktur (Kubernetes, Docker Compose) und können 2–4 Betriebsstunden im Monat für Patching, Überwachung und Backups auffangen',
-            'Datenresidenz oder eine abgeschottete Bereitstellung sind eine harte Anforderung — ein Managed-Anbieter kann das außerhalb eines individuellen BYOC-Vertrags nicht erfüllen',
+            'Datenresidenz oder eine abgeschottete Bereitstellung sind eine harte Anforderung — laut den Preisseiten der Anbieter erfüllt eine Standard-Managed-Stufe das möglicherweise nicht; BYOC (Vertrieb kontaktieren) kommt dem am nächsten',
             'Ihre Vektorzahl liegt bequem unter dem einstelligen Millionenbereich, in dem ein einzelner gut ausgestatteter Knoten (32 GB+ RAM) den Index noch im Arbeitsspeicher hält',
           ],
           cloudIf: [
@@ -653,7 +653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**[Weaviate](https://weaviate.io/pricing) ist Open Source (BSD-3-Clause-Kern plus eine separate Weaviate License für einzelne lizenzschlüsselpflichtige Funktionen) und kostenlos selbst hostbar; Weaviate Cloud bietet vor dem kostenpflichtigen Flex-Tarif außerdem eine dauerhaft kostenlose Stufe (ohne Kreditkarte); Preisseite gelesen am 22.12.2026.**',
           'Weaviate Cloud Free: 0 $, 1 Collection, bis zu 3 Tenants, 100.000 Objekte, 1GB Arbeitsspeicher, 10GB Disk, Verfügbarkeit nach bestem Bemühen, keine Backups. Flex: ab 45 $/Monat, nutzungsbasiert, geteilte Infrastruktur, 99,5% SLA, 7 Tage Backup-Aufbewahrung. Premium: über den Vertrieb („Contact sales“) mit Vorauszahlungsvertrag, 99,9% SLA (geteilt) bzw. bis zu 99,95% (dediziert), HIPAA nur bei Dedicated Cloud (AWS). Self-Hosted Weaviate kostet nichts außer eigener Infrastruktur. Laut [LICENSE-Datei auf GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE) steht der Großteil des Codes unter BSD-3-Clause, doch Funktionen im Verzeichnis wl/ des Repositorys (es enthält u. a. die Ordner selfrecovery und backupdedupe) laufen nur mit einem Weaviate-License-Schlüssel.',
-          `Weaviates GitHub-Repository zeigt ${S.de('weaviate')} Sterne (öffentliche GitHub-API, gelesen am 22.12.2026) — die wenigsten der drei Open-Source-Optionen hier, aber dennoch ein aktiv gepflegtes Projekt mit regelmäßigen Releases.`,
+          `Weaviates GitHub-Repository zeigt ${S.de('weaviate')} Sterne (öffentliche GitHub-API, gelesen am 22.12.2026) — die wenigsten der drei Open-Source-Optionen hier.`,
           'Weaviates [Partnerseite](https://weaviate.io/partners) listet Platform Partners (darunter AWS, Google Cloud und Azure), Technology Partners und Systemintegratoren sowie eine Option „Register a Deal“; PromptQuorum fand auf dieser Seite am 22.12.2026 kein Affiliate- oder Provisionsprogramm pro Empfehlung.',
         ],
         items: [
@@ -668,13 +668,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qdrant',
         title: 'Qdrant: Rust-basiertes Self-Hosting, kostenlose Cloud-Stufe',
         content: [
-          '**[Qdrant](https://qdrant.tech/pricing/) ist Open Source (Apache 2.0), in Rust geschrieben und bietet eine kostenlose Qdrant-Cloud-Stufe (0,5 vCPU / 1GB RAM / 4GB Disk; Preisseite gelesen am 22.12.2026) ohne festes Zeitlimit, für die laut Qdrant-Dokumentation aber eine Kreditkarte nötig ist; inaktive kostenlose Cluster werden pausiert und später gelöscht (siehe unten).** Self-Hosting ist in jeder Größenordnung kostenlos — Sie zahlen nur Ihre eigene Infrastruktur.',
+          '**[Qdrant](https://qdrant.tech/pricing/) ist Open Source (Apache 2.0), in Rust geschrieben und bietet eine kostenlose Qdrant-Cloud-Stufe (0,5 vCPU / 1GB RAM / 4GB Disk; Preisseite gelesen am 22.12.2026) ohne festes Zeitlimit, für die laut Qdrant-Dokumentation aber eine Kreditkarte nötig ist; inaktive kostenlose Cluster werden pausiert und später gelöscht (siehe unten).** Self-Hosting hat keine Lizenzgebühr (Apache 2.0) und keine Nutzungsgrenze von Qdrant — die eigene Infrastruktur zahlen Sie weiterhin selbst.',
           'Kostenlose Stufe: 0,5 vCPU, 1GB RAM, 4GB Disk, Single-Node-Cluster, kostenlose Cloud-Inferenz mit ausgewählten von Qdrant gehosteten Modellen; die Qdrant-Dokumentation beschreibt sie als geeignet für etwa 1 Mio. Vektoren mit 768 Dimensionen. Standard: nutzungsbasierte Preise über die kostenlose Stufe hinaus, dedizierte Ressourcen, flexible Skalierung, 99,5% Uptime-SLA — Qdrant veröffentlicht anders als Pinecone oder Weaviate kein flaches Monatsminimum für Standard. Premium: Mindestausgabe erforderlich (Betrag nicht veröffentlicht), SSO, private VPC-Links, 99,9% (Single-AZ) bzw. 99,95% (Multi-AZ) Uptime-SLA, 24/7-Support mit 1-Stunden-Reaktionszeit. Hybrid Cloud und Private Cloud: individuelle Preise für Datenresidenz- und Regulierungsanforderungen.',
           `Qdrants GitHub-Repository zeigt ${S.de('qdrant')} Sterne (Daten aus dem PromptQuorum-Verzeichnis, am 22.12.2026 über die öffentliche GitHub-API aktualisiert) — die höchste Sternezahl der drei Open-Source-Optionen. Qdrant hat am 12.03.2026 eine Series-B-Finanzierung über 50 Mio. $ angekündigt ([Qdrant-Ankündigung](https://qdrant.tech/blog/series-b-announcement/)).`,
           'Qdrants [Partnerseite](https://qdrant.tech/partners/) listet Marketplace-Einträge bei AWS, Google Cloud und Microsoft Azure sowie einen Link zu einem Startup-Programm; PromptQuorum fand auf dieser Seite am 22.12.2026 kein Affiliate-Programm.',
         ],
         items: [
-          'Self-Hosted: kostenlos, Apache 2.0, unbegrenzt',
+          'Self-Hosted: keine Lizenzgebühr, Apache 2.0, keine Nutzungsgrenze von Qdrant',
           'Kostenlose Cloud-Stufe: 0,5 vCPU / 1GB RAM / 4GB Disk, Kreditkarte nötig (wird nicht belastet)',
           'Standard: nutzungsbasiert, kein veröffentlichtes flaches Monatsminimum, dedizierte Ressourcen, 99,5% SLA',
           'Premium: Mindestausgabe (Betrag nicht veröffentlicht), SSO, private VPC-Links, 99,9% SLA (Single-AZ) bzw. 99,95% (Multi-AZ)',
@@ -801,7 +801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Was ist der reale Unterschied zwischen Self-Hosted- und Serverless-/Managed-Preisen?', a: 'Self-Hosted-Preise sind Infrastrukturkosten (eine VM oder ein Server) plus eigene Ops-Zeit für Patching, Monitoring und Backups — keine Gebühren pro Abfrage. Managed-/Serverless-Preise (Pinecone, Weaviate Cloud, Qdrant Cloud) berechnen eine monatliche Gebühr plus nutzungsbasierte Raten für Storage, Reads und Writes, wobei der Anbieter den gesamten Betrieb übernimmt. Self-Hosting gewinnt bei reinen Dollarkosten meist erst, wenn das Volumen groß genug ist, dass Ops-Arbeit nur einen kleinen Bruchteil der Rechnung ausmacht, oder wenn ein bestehendes Ops-Team den Server bereits mit nahezu null Grenzkosten betreibt.' },
           {
             q: 'Welche Vektordatenbank hat die meisten GitHub-Sterne?',
-            a: `Am 22.12.2026 über GitHubs öffentliche API gelesen: Qdrant hat ${S.de('qdrant')} Sterne, Chroma ${S.de('chroma')} Sterne und Weaviate ${S.de('weaviate')} Sterne. Pinecones Dienst ist Closed Source und hat kein öffentliches Repository zum Vergleich; die Preisseite nennt zusätzlich die Postgres-Erweiterung pg_pinecone (Apache 2.0, gelesen am 22.12.2026), die hier nicht verglichen wird. Die Sternezahl spiegelt die Verbreitung unter Entwicklern wider, nicht zwingend die Produktionstauglichkeit für einen bestimmten Workload.`,
+            a: `Am 22.12.2026 über GitHubs öffentliche API gelesen: Qdrant hat ${S.de('qdrant')} Sterne, Chroma ${S.de('chroma')} Sterne und Weaviate ${S.de('weaviate')} Sterne. PromptQuorum fand kein öffentliches Repository für Pinecones Managed-Dienst zum Vergleich; die Preisseite nennt zusätzlich die Postgres-Erweiterung pg_pinecone (Apache 2.0, gelesen am 22.12.2026), die hier nicht verglichen wird. Die Sternezahl spiegelt die Verbreitung unter Entwicklern wider, nicht zwingend die Produktionstauglichkeit für einen bestimmten Workload.`,
           },
           { q: 'Brauche ich eine Vektordatenbank, wenn ich nur ein paar Tausend Dokumente habe?', a: 'Wahrscheinlich nicht. Unter etwa 10.000 Vektoren bewältigt die pgvector-Erweiterung für PostgreSQL Ähnlichkeitssuche gut, wenn Sie bereits Postgres betreiben, ohne einen neuen Dienst zu Ihrem Stack hinzuzufügen. Dedizierte Vektordatenbanken wie Pinecone, Weaviate, Qdrant und Chroma rechtfertigen ihren Betriebsaufwand erst, wenn Vektoranzahl, Abfragevolumen oder Filterkomplexität übersteigen, was pgvectors Indexierung effizient bewältigen kann.' },
           {
@@ -816,7 +816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wie wechsle ich von Weaviate zu Chroma?',
             a: 'Lesen Sie alle Objekte samt Vektoren aus Weaviate aus (die Dokumentation zeigt collection.iterator(include_vector=True); Multi-Tenant-Collections brauchen with_tenant() pro Tenant) und schreiben Sie sie dann mit collection.add() in eine Chroma-Collection, wobei Sie Embeddings, Metadaten und Dokumente übergeben. Laut Chroma-Dokumentation sind als Metadatenwerte str, int, float, bool oder homogene Arrays davon erlaubt; verschachtelte Weaviate-Properties und Referenzen müssen daher zuvor abgeflacht werden. Behalten Sie Embedding-Modell und Distanzmetrik bei und vergleichen Sie danach einige bekannte Abfragen. Da Chroma Cloud abgewickelt wird, ist selbst gehostetes oder eingebettetes Chroma das Ziel, mit dem Sie planen sollten.',
           },
-          { q: 'Muss ich bei der Verwendung dieser Vektordatenbanken die DSGVO beachten?', a: 'Das hängt von Ihrem Einzelfall ab und ist keine Rechtsberatung. Ob und welche DSGVO-Pflichten gelten (etwa ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, Rechtsgrundlage, technische und organisatorische Maßnahmen, ggf. eine Datenschutz-Folgenabschätzung), hängt davon ab, welche personenbezogenen Daten Sie speichern und wer sie in Ihrem Auftrag verarbeitet; klären Sie das mit Ihrer Datenschutzbeauftragten oder rechtlich. Bei selbst betriebenem Qdrant oder Weaviate, bei gemieteter Infrastruktur (z. B. einer Cloud-VM) und bei Managed-Cloud-Optionen (Pinecone, Weaviate Cloud, Qdrant Cloud) sind Serverstandort und Vertragskonditionen des jeweiligen Anbieters in dessen Unterlagen zu prüfen.' },
+          { q: 'Muss ich bei der Verwendung dieser Vektordatenbanken die DSGVO beachten?', a: 'Das hängt von Ihrem Einzelfall ab und ist keine Rechtsberatung. Ob und welche DSGVO-Pflichten gelten (etwa ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, Rechtsgrundlage, technische und organisatorische Maßnahmen, ggf. eine Datenschutz-Folgenabschätzung), hängt davon ab, welche personenbezogenen Daten Sie speichern und wer sie in Ihrem Auftrag verarbeitet; klären Sie das mit Ihrem Datenschutzbeauftragten (bzw. Ihrer Datenschutzbeauftragten) oder mit rechtlicher Beratung. Bei selbst betriebenem Qdrant oder Weaviate, bei gemieteter Infrastruktur (z. B. einer Cloud-VM) und bei Managed-Cloud-Optionen (Pinecone, Weaviate Cloud, Qdrant Cloud) sind Serverstandort und Vertragskonditionen des jeweiligen Anbieters in dessen Unterlagen zu prüfen.' },
           { q: 'Ist eine dieser Vektordatenbanken für den deutschen Mittelstand geeignet?', a: 'Nach Einschätzung von PromptQuorum kann Self-Hosted Qdrant für den deutschen Mittelstand eine naheliegende Option sein: kostenlos, Apache 2.0, läuft auf bereits vorhandener On-Premise-Infrastruktur und gibt volle Kontrolle über Datenresidenz — relevant für Mittelständler mit BSI-Grundschutz-Anforderungen oder Kunden, die deutsche Datenhaltung verlangen. Managed-Cloud-Optionen wie Weaviate Cloud Flex (ab 45 $/Monat) sind eine Alternative für Mittelständler ohne eigene DevOps-Kapazität, sollten aber vorab auf Serverstandort und AVV-Konditionen geprüft werden. Das ist keine Rechtsberatung.' },
         ],
       },
@@ -994,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'Vous prototypez, apprenez ou exploitez un jeu de données petit à moyen — Chroma (intégré, gratuit) ou Qdrant auto-hébergé ne coûte rien de plus qu\'une petite VM et vous donne un contrôle total des données',
             'Vous exploitez déjà d\'autres infrastructures (Kubernetes, Docker Compose) et pouvez absorber 2 à 4 heures d\'exploitation par mois pour les correctifs, la surveillance et les sauvegardes',
-            'La résidence des données ou un déploiement cloisonné est une exigence stricte — un fournisseur managé ne peut pas la satisfaire en dehors d\'un contrat BYOC sur mesure',
+            'La résidence des données ou un déploiement cloisonné est une exigence stricte — d\'après les pages de tarification des éditeurs, un palier managé standard peut ne pas la satisfaire ; BYOC (contacter les ventes) est l\'option la plus proche',
             'Votre nombre de vecteurs reste confortablement sous quelques millions, seuil où un seul nœud bien dimensionné (32 Go de RAM ou plus) garde encore l\'index en mémoire',
           ],
           cloudIf: [
@@ -1059,7 +1059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**[Weaviate](https://weaviate.io/pricing) est open source (noyau BSD-3-Clause, plus une Weaviate License distincte pour quelques fonctions à clé) et gratuit en auto-hébergement ; Weaviate Cloud propose aussi un palier toujours gratuit (sans carte bancaire) avant l\'offre Flex payante ; page de tarification lue le 22/12/2026.**',
           'Weaviate Cloud Free : 0 $, 1 collection, jusqu\'à 3 tenants, 100 000 objets, 1 Go de mémoire, 10 Go de disque, disponibilité au mieux, pas de sauvegardes. Flex : à partir de 45 $/mois, paiement à l\'usage, infrastructure partagée, SLA 99,5 %, 7 jours de conservation des sauvegardes. Premium : via l\'équipe commerciale (« Contact sales »), contrat prépayé, SLA 99,9 % (partagé) ou jusqu\'à 99,95 % (dédié), HIPAA uniquement sur Dedicated Cloud (AWS). Weaviate auto-hébergé ne coûte rien au-delà de votre propre infrastructure. Selon le [fichier LICENSE sur GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE), l\'essentiel du code est sous BSD-3-Clause, mais les fonctions du répertoire wl/ du dépôt (il contient notamment les dossiers selfrecovery et backupdedupe) ne fonctionnent qu\'avec une clé Weaviate License.',
-          `Le dépôt GitHub de Weaviate affiche ${S.fr('weaviate')} étoiles (API publique de GitHub, lue le 22/12/2026), la plus petite valeur des trois options open source ici, tout en restant un projet activement maintenu avec des versions régulières.`,
+          `Le dépôt GitHub de Weaviate affiche ${S.fr('weaviate')} étoiles (API publique de GitHub, lue le 22/12/2026), la plus petite valeur des trois options open source ici.`,
           'La [page partenaires](https://weaviate.io/partners) de Weaviate liste des Platform Partners (dont AWS, Google Cloud et Azure), des Technology Partners et des intégrateurs, ainsi qu\'une option « Register a Deal » ; PromptQuorum n\'a trouvé aucun programme d\'affiliation ni de commission par recommandation sur cette page le 22/12/2026.',
         ],
         items: [
@@ -1074,13 +1074,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qdrant',
         title: 'Qdrant : auto-hébergement basé sur Rust, palier cloud gratuit',
         content: [
-          '**[Qdrant](https://qdrant.tech/pricing/) est open source (Apache 2.0), écrit en Rust, et propose un palier Qdrant Cloud gratuit (0,5 vCPU / 1 Go RAM / 4 Go disque ; page de tarification lue le 22/12/2026) sans limite de temps fixe, mais selon la documentation de Qdrant une carte bancaire est requise pour le créer ; les clusters gratuits inactifs sont suspendus puis supprimés (voir ci-dessous).** L\'auto-hébergement est gratuit à toute échelle — vous ne payez que votre propre infrastructure.',
+          '**[Qdrant](https://qdrant.tech/pricing/) est open source (Apache 2.0), écrit en Rust, et propose un palier Qdrant Cloud gratuit (0,5 vCPU / 1 Go RAM / 4 Go disque ; page de tarification lue le 22/12/2026) sans limite de temps fixe, mais selon la documentation de Qdrant une carte bancaire est requise pour le créer ; les clusters gratuits inactifs sont suspendus puis supprimés (voir ci-dessous).** L\'auto-hébergement n\'entraîne aucun frais de licence (Apache 2.0) ni limite d\'usage imposée par Qdrant — vous payez toujours votre propre infrastructure.',
           'Palier gratuit : 0,5 vCPU, 1 Go RAM, 4 Go disque, cluster à nœud unique, inférence cloud gratuite avec certains modèles hébergés par Qdrant ; la documentation de Qdrant le décrit comme pouvant contenir environ 1M de vecteurs de 768 dimensions. Standard : tarification à l\'usage au-delà du palier gratuit, ressources dédiées, mise à l\'échelle flexible, SLA de disponibilité 99,5 % — contrairement à Pinecone ou Weaviate, Qdrant ne publie pas de minimum mensuel forfaitaire pour Standard. Premium : dépense minimale requise (montant non publié), SSO, liens VPC privés, SLA de disponibilité 99,9 % (une seule AZ) ou 99,95 % (multi-AZ), support 24h/24 et 7j/7 avec temps de réponse d\'1 heure. Hybrid Cloud et Private Cloud : tarifs sur mesure pour les besoins de résidence des données et de réglementation.',
           `Le dépôt GitHub de Qdrant affiche ${S.fr('qdrant')} étoiles (données du répertoire PromptQuorum, actualisées via l'API publique de GitHub le 22/12/2026), le nombre le plus élevé des trois options open source. Qdrant a annoncé le 12/03/2026 une série B de 50 M$ ([annonce de Qdrant](https://qdrant.tech/blog/series-b-announcement/)).`,
           'La [page partenaires](https://qdrant.tech/partners/) de Qdrant liste des présences sur les marketplaces AWS, Google Cloud et Microsoft Azure et un lien vers un Startup Program ; PromptQuorum n\'a trouvé aucun programme d\'affiliation sur cette page le 22/12/2026.',
         ],
         items: [
-          'Auto-hébergé : gratuit, Apache 2.0, illimité',
+          'Auto-hébergé : sans frais de licence, Apache 2.0, sans limite d\'usage imposée par Qdrant',
           'Palier cloud gratuit : 0,5 vCPU / 1 Go RAM / 4 Go disque, carte bancaire requise (non débitée)',
           'Standard : à l\'usage, aucun minimum mensuel forfaitaire publié, ressources dédiées, SLA 99,5 %',
           'Premium : dépense minimale (montant non publié), SSO, liens VPC privés, SLA 99,9 % (une seule AZ) ou 99,95 % (multi-AZ)',
@@ -1192,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quelle est la vraie différence entre tarification auto-hébergée et serverless/managée ?', a: 'La tarification auto-hébergée correspond au coût d\'infrastructure (une VM ou un serveur) plus votre propre temps d\'exploitation pour les correctifs, la surveillance et les sauvegardes — aucun frais par requête. La tarification managée/serverless (Pinecone, Weaviate Cloud, Qdrant Cloud) facture un abonnement mensuel plus des tarifs à l\'usage pour le stockage, les lectures et les écritures, l\'éditeur gérant toute l\'exploitation. L\'auto-hébergement l\'emporte généralement en coût brut seulement quand le volume est assez important pour que la main-d\'œuvre d\'exploitation ne représente qu\'une petite fraction de la facture, ou quand une équipe ops existante exploite déjà le serveur à coût marginal quasi nul.' },
           {
             q: 'Quelle base de données vectorielle a le plus d\'étoiles GitHub ?',
-            a: `Lu le 22/12/2026 via l'API publique de GitHub : Qdrant compte ${S.fr('qdrant')} étoiles, Chroma ${S.fr('chroma')} étoiles et Weaviate ${S.fr('weaviate')} étoiles. Le service de Pinecone est propriétaire et n'a pas de dépôt public à comparer ; la page de tarification cite aussi pg_pinecone, une extension Postgres Apache 2.0 (lue le 22/12/2026), non comparée ici. Le nombre d'étoiles reflète l'adoption chez les développeurs, pas nécessairement l'adéquation à la production pour une charge donnée.`,
+            a: `Lu le 22/12/2026 via l'API publique de GitHub : Qdrant compte ${S.fr('qdrant')} étoiles, Chroma ${S.fr('chroma')} étoiles et Weaviate ${S.fr('weaviate')} étoiles. PromptQuorum n'a trouvé aucun dépôt public pour le service managé de Pinecone à comparer ; la page de tarification cite aussi pg_pinecone, une extension Postgres Apache 2.0 (lue le 22/12/2026), non comparée ici. Le nombre d'étoiles reflète l'adoption chez les développeurs, pas nécessairement l'adéquation à la production pour une charge donnée.`,
           },
           { q: 'Ai-je besoin d\'une base de données vectorielle si je n\'ai que quelques milliers de documents ?', a: 'Probablement pas. Sous environ 10 000 vecteurs, l\'extension pgvector pour PostgreSQL gère bien la recherche par similarité si vous utilisez déjà Postgres, sans ajouter de nouveau service à votre stack. Les bases de données vectorielles dédiées comme Pinecone, Weaviate, Qdrant et Chroma justifient leur charge opérationnelle une fois que le nombre de vecteurs, le volume de requêtes ou la complexité de filtrage dépassent ce que l\'indexation de pgvector peut gérer efficacement.' },
           {
@@ -1383,7 +1383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'Estás prototipando, aprendiendo o manejando un dataset pequeño o mediano — Chroma (embebido, gratis) o Qdrant self-hosted no cuesta nada más allá de una VM pequeña y te da control total de los datos',
             'Ya operas otra infraestructura (Kubernetes, Docker Compose) y puedes absorber 2-4 horas de operaciones al mes para parches, monitoreo y respaldos',
-            'La residencia de datos o un despliegue air-gapped es un requisito estricto — un proveedor gestionado no puede satisfacer eso fuera de un contrato BYOC personalizado',
+            'La residencia de datos o un despliegue air-gapped es un requisito estricto — según las páginas de precios de los proveedores, un nivel gestionado estándar puede no cumplirlo; BYOC (contactar con ventas) es la opción más cercana',
             'Tu volumen de vectores está cómodamente por debajo de unos pocos millones, donde un solo nodo bien dotado (32GB+ RAM) todavía mantiene el índice en memoria',
           ],
           cloudIf: [
@@ -1448,7 +1448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**[Weaviate](https://weaviate.io/pricing) es open source (núcleo BSD-3-Clause, más una Weaviate License aparte para algunas funciones con clave) y gratis para self-hosting, y Weaviate Cloud también ofrece un nivel siempre gratuito (sin tarjeta de crédito) antes del plan Flex de pago; página de precios leída el 22/12/2026.**',
           'Weaviate Cloud Free: US$0, 1 colección, hasta 3 tenants, 100.000 objetos, 1GB de memoria, 10GB de disco, disponibilidad de mejor esfuerzo, sin copias de seguridad. Flex: desde US$45/mes, pago por uso, infraestructura compartida, SLA de 99,5%, 7 días de retención de copias de seguridad. Premium: vía ventas («Contact sales») con contrato de prepago, SLA de 99,9% (compartido) o hasta 99,95% (dedicado), HIPAA solo en Dedicated Cloud (AWS). Weaviate self-hosted no cuesta nada más allá de tu propia infraestructura. Según el [archivo LICENSE en GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE), la mayor parte del código es BSD-3-Clause, pero las funciones del directorio wl/ del repositorio (el directorio contiene, entre otras, las carpetas selfrecovery y backupdedupe) solo funcionan con una clave de Weaviate License.',
-          `El repositorio de GitHub de Weaviate muestra ${S.es('weaviate')} estrellas (API pública de GitHub, leída el 22/12/2026), el recuento más bajo de las tres opciones open source aquí, aunque sigue siendo un proyecto mantenido activamente con lanzamientos regulares.`,
+          `El repositorio de GitHub de Weaviate muestra ${S.es('weaviate')} estrellas (API pública de GitHub, leída el 22/12/2026), el recuento más bajo de las tres opciones open source aquí.`,
           'La [página de socios](https://weaviate.io/partners) de Weaviate lista Platform Partners (incluidos AWS, Google Cloud y Azure), Technology Partners e integradores de sistemas, además de una opción "Register a Deal"; PromptQuorum no encontró ningún programa de afiliados ni de comisión por recomendación en esa página el 22/12/2026.',
         ],
         items: [
@@ -1463,13 +1463,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qdrant',
         title: 'Qdrant: self-hosting basado en Rust, nivel cloud gratis',
         content: [
-          '**[Qdrant](https://qdrant.tech/pricing/) es open source (Apache 2.0), está escrito en Rust y tiene un nivel gratuito de Qdrant Cloud (0,5 vCPU / 1GB RAM / 4GB disco; página de precios leída el 22/12/2026) sin límite de tiempo fijo, pero según la documentación de Qdrant exige una tarjeta de crédito para crearlo; los clústeres gratuitos inactivos se suspenden y luego se eliminan (ver abajo).** El self-hosting es gratis a cualquier escala — solo pagas tu propia infraestructura.',
+          '**[Qdrant](https://qdrant.tech/pricing/) es open source (Apache 2.0), está escrito en Rust y tiene un nivel gratuito de Qdrant Cloud (0,5 vCPU / 1GB RAM / 4GB disco; página de precios leída el 22/12/2026) sin límite de tiempo fijo, pero según la documentación de Qdrant exige una tarjeta de crédito para crearlo; los clústeres gratuitos inactivos se suspenden y luego se eliminan (ver abajo).** El self-hosting no tiene coste de licencia (Apache 2.0) ni límite de uso impuesto por Qdrant — sigues pagando tu propia infraestructura.',
           'Nivel gratuito: 0,5 vCPU, 1GB RAM, 4GB disco, clúster de un solo nodo, inferencia en la nube gratuita con modelos seleccionados alojados por Qdrant; la documentación de Qdrant lo describe como capaz de contener alrededor de 1M de vectores de 768 dimensiones. Standard: precios por uso más allá del nivel gratuito, recursos dedicados, escalado flexible, SLA de disponibilidad de 99,5% — a diferencia de Pinecone o Weaviate, Qdrant no publica un mínimo mensual fijo para Standard. Premium: gasto mínimo requerido (importe no publicado), SSO, enlaces VPC privados, SLA de disponibilidad de 99,9% (una AZ) o 99,95% (multi-AZ), soporte 24/7 con tiempo de respuesta de 1 hora. Hybrid Cloud y Private Cloud: precios personalizados para necesidades de residencia de datos y regulatorias.',
           `El repositorio de GitHub de Qdrant muestra ${S.es('qdrant')} estrellas (datos del directorio de PromptQuorum, actualizados mediante la API pública de GitHub el 22/12/2026), el recuento más alto de las tres opciones open source. Qdrant anunció el 12/03/2026 una ronda Serie B de US$50M ([anuncio de Qdrant](https://qdrant.tech/blog/series-b-announcement/)).`,
           'La [página de socios](https://qdrant.tech/partners/) de Qdrant lista presencias en los marketplaces de AWS, Google Cloud y Microsoft Azure y un enlace a un Startup Program; PromptQuorum no encontró ningún programa de afiliados en esa página el 22/12/2026.',
         ],
         items: [
-          'Self-hosted: gratis, Apache 2.0, ilimitado',
+          'Self-hosted: sin coste de licencia, Apache 2.0, sin límite de uso de Qdrant',
           'Nivel cloud gratuito: 0,5 vCPU / 1GB RAM / 4GB disco, exige tarjeta de crédito (no se cobra)',
           'Standard: por uso, sin mínimo mensual fijo publicado, recursos dedicados, SLA 99,5%',
           'Premium: gasto mínimo (importe no publicado), SSO, enlaces VPC privados, SLA de 99,9% (una AZ) o 99,95% (multi-AZ)',
@@ -1581,7 +1581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Cuál es la diferencia real entre precios self-hosted y serverless/gestionado?', a: 'El precio self-hosted es costo de infraestructura (una VM o servidor) más tu propio tiempo de ops para parches, monitoreo y respaldos — sin tarifas por consulta. El precio gestionado/serverless (Pinecone, Weaviate Cloud, Qdrant Cloud) cobra una tarifa mensual más tarifas por uso de almacenamiento, lecturas y escrituras, con el proveedor manejando toda la operación. El self-hosting tiende a ganar en costo bruto en dólares solo cuando el volumen es lo bastante grande como para que la mano de obra de ops sea una fracción pequeña de la factura, o cuando un equipo de ops existente ya opera el servidor a costo marginal casi nulo.' },
           {
             q: '¿Qué base de datos vectorial tiene más estrellas en GitHub?',
-            a: `Leído el 22/12/2026 mediante la API pública de GitHub: Qdrant tiene ${S.es('qdrant')} estrellas, Chroma ${S.es('chroma')} estrellas y Weaviate ${S.es('weaviate')} estrellas. El servicio de Pinecone es de código cerrado y no tiene un repositorio público con el que comparar; la página de precios cita además pg_pinecone, una extensión de Postgres con Apache 2.0 (leída el 22/12/2026), que no se compara aquí. El número de estrellas refleja la adopción entre desarrolladores, no necesariamente la idoneidad para producción en una carga concreta.`,
+            a: `Leído el 22/12/2026 mediante la API pública de GitHub: Qdrant tiene ${S.es('qdrant')} estrellas, Chroma ${S.es('chroma')} estrellas y Weaviate ${S.es('weaviate')} estrellas. PromptQuorum no encontró ningún repositorio público del servicio gestionado de Pinecone con el que comparar; la página de precios cita además pg_pinecone, una extensión de Postgres con Apache 2.0 (leída el 22/12/2026), que no se compara aquí. El número de estrellas refleja la adopción entre desarrolladores, no necesariamente la idoneidad para producción en una carga concreta.`,
           },
           { q: '¿Necesito una base de datos vectorial si solo tengo unos miles de documentos?', a: 'Probablemente no. Bajo aproximadamente 10.000 vectores, la extensión pgvector para PostgreSQL maneja bien la búsqueda por similitud si ya usas Postgres, sin añadir un nuevo servicio a tu stack. Las bases de datos vectoriales dedicadas como Pinecone, Weaviate, Qdrant y Chroma se ganan su costo operativo una vez que el número de vectores, el volumen de consultas o la complejidad de filtrado superan lo que la indexación de pgvector puede manejar eficientemente.' },
           {
@@ -1772,7 +1772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             '試作・学習中、または小〜中規模のデータセットを運用している——Chroma（組み込み・無料）や自己ホストのQdrantなら小さなVM以上の費用はかからず、データを完全に管理下に置ける',
             'すでに他のインフラ（Kubernetes、Docker Compose）を運用しており、パッチ適用・監視・バックアップに月2〜4時間の運用工数を吸収できる',
-            'データレジデンシーや隔離されたデプロイが厳格な要件である——BYOCの個別契約なしにマネージド事業者ではこれを満たせない',
+            'データレジデンシーや隔離されたデプロイが厳格な要件である——各社の料金ページによると、標準のマネージド層では満たせない可能性があり、BYOC（営業に問い合わせ）が最も近い選択肢',
             'ベクトル数が数百万件を十分下回っている——適切にサイズ設定された単一ノード（RAM 32GB以上）ならまだインデックスをメモリ上に保てる水準',
           ],
           cloudIf: [
@@ -1837,7 +1837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**[Weaviate](https://weaviate.io/pricing)はオープンソース（BSD-3-Clauseのコア。一部のライセンスキー必須機能には別のWeaviate License）でセルフホストは無料です。Weaviate Cloudにも、有料のFlexプランの前に常時無料層（クレジットカード不要）があります。2026年12月22日に読み取った料金ページに基づきます。**',
           'Weaviate Cloud Free：0ドル、1コレクション、最大3テナント、100,000オブジェクト、メモリ1GB、ディスク10GB、ベストエフォートの可用性、バックアップなし。Flex：月45ドルから、従量課金、共有インフラ、SLA 99.5%、バックアップ保持7日。Premium：営業経由（「Contact sales」）の前払い契約、SLA 99.9%（共有）または最大99.95%（専用）、HIPAAはDedicated Cloud（AWS）のみ。セルフホスト版Weaviateは自社インフラ以外の費用がかかりません。[GitHubのLICENSEファイル](https://github.com/weaviate/weaviate/blob/main/LICENSE)によれば、コードの大半はBSD-3-Clauseですが、リポジトリのwl/ディレクトリにある機能（このディレクトリにはselfrecoveryやbackupdedupeなどのフォルダがあります）はWeaviate Licenseキーがある場合にのみ動作します。',
-          `WeaviateのGitHubリポジトリは${S.ja('weaviate')}スターで（公開GitHub API、2026年12月22日に読み取り）、ここで取り上げるオープンソース3製品の中では最少ですが、定期的にリリースされる活発にメンテナンスされたプロジェクトです。`,
+          `WeaviateのGitHubリポジトリは${S.ja('weaviate')}スターで（公開GitHub API、2026年12月22日に読み取り）、ここで取り上げるオープンソース3製品の中では最少です。`,
           'Weaviateの[パートナーページ](https://weaviate.io/partners)には、Platform Partners（AWS、Google Cloud、Azureを含む）、Technology Partners、System Integratorsが記載され、「Register a Deal」の選択肢もあります。PromptQuorumは、2026年12月22日にこのページを読み取った時点で、アフィリエイトや紹介ごとの報酬プログラムを確認できませんでした。',
         ],
         items: [
@@ -1852,13 +1852,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qdrant',
         title: 'Qdrant：Rustベースのセルフホスト、無料クラウド層',
         content: [
-          '**[Qdrant](https://qdrant.tech/pricing/)はオープンソース（Apache 2.0）でRust製、無料のQdrant Cloud層（0.5 vCPU / 1GB RAM / 4GBディスク、2026年12月22日に読み取った料金ページ）があり、期間の固定制限はありませんが、Qdrantのドキュメントによれば作成にはクレジットカードが必要です。非アクティブな無料クラスターは停止され、のちに削除されます（下記参照）。** セルフホストは規模を問わず無料で、自社インフラの費用だけがかかります。',
+          '**[Qdrant](https://qdrant.tech/pricing/)はオープンソース（Apache 2.0）でRust製、無料のQdrant Cloud層（0.5 vCPU / 1GB RAM / 4GBディスク、2026年12月22日に読み取った料金ページ）があり、期間の固定制限はありませんが、Qdrantのドキュメントによれば作成にはクレジットカードが必要です。非アクティブな無料クラスターは停止され、のちに削除されます（下記参照）。** セルフホストにライセンス料はかからず（Apache 2.0）、Qdrant側の利用上限もありませんが、自社インフラの費用は引き続きかかります。',
           '無料層：0.5 vCPU、1GB RAM、4GBディスク、シングルノードクラスター、Qdrantがホストする一部モデルの無料クラウド推論。Qdrantのドキュメントは、768次元のベクトルで約100万件を収容できるとしています。Standard：無料層を超える従量課金、専用リソース、柔軟なスケーリング、アップタイムSLA 99.5%——PineconeやWeaviateと違い、Qdrantは月額固定の最低料金を公表していません。Premium：最低支出額が必要（金額は非公開）、SSO、プライベートVPCリンク、アップタイムSLA 99.9%（シングルAZ）または99.95%（マルチAZ）、1時間の応答SLA付き24時間365日サポート。Hybrid CloudとPrivate Cloud：データレジデンシーや規制要件向けの個別価格。',
           `QdrantのGitHubリポジトリは${S.ja('qdrant')}スターで（PromptQuorumディレクトリのデータ、2026年12月22日に公開GitHub APIで更新）、オープンソース3製品の中で最多です。Qdrantは2026年3月12日に5,000万ドルのシリーズB調達を発表しました（[Qdrantの発表](https://qdrant.tech/blog/series-b-announcement/)）。`,
           'Qdrantの[パートナーページ](https://qdrant.tech/partners/)には、AWS、Google Cloud、Microsoft Azureのマーケットプレイス掲載と、Startup Programへのリンクが記載されています。PromptQuorumは、2026年12月22日にこのページを読み取った時点で、アフィリエイトプログラムを確認できませんでした。',
         ],
         items: [
-          'セルフホスト：無料、Apache 2.0、無制限',
+          'セルフホスト：ライセンス料なし、Apache 2.0、Qdrant側の利用上限なし',
           'クラウド無料層：0.5 vCPU / 1GB RAM / 4GBディスク、クレジットカード登録が必要（課金されない）',
           'Standard：従量課金、公開された月額最低料金なし、専用リソース、SLA 99.5%',
           'Premium：最低支出額（金額は非公開）、SSO、プライベートVPCリンク、SLA 99.9%（シングルAZ）または99.95%（マルチAZ）',
@@ -1970,7 +1970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'セルフホストとサーバーレス/マネージド料金の実際の違いは何ですか？', a: 'セルフホスト料金は、パッチ適用・監視・バックアップのための自身の運用時間に加えたインフラコスト（VMやサーバー）であり、クエリごとの料金はありません。マネージド/サーバーレス料金（Pinecone、Weaviate Cloud、Qdrant Cloud）は月額料金に加え、ストレージ・読み取り・書き込みの従量課金レートを請求し、ベンダーがすべての運用を担当します。セルフホストが純粋なドルコストで勝るのは、通常、規模が大きく運用の人件費が請求のごく一部にすぎない場合、または既存の運用チームが限界費用ほぼゼロでサーバーを既に運用している場合に限られます。' },
           {
             q: 'どのベクトルデータベースが最もGitHubスターが多いですか？',
-            a: `2026年12月22日にGitHub公開APIから読み取った値：Qdrantは${S.ja('qdrant')}スター、Chromaは${S.ja('chroma')}スター、Weaviateは${S.ja('weaviate')}スターです。Pineconeのマネージドサービスはクローズドソースで、比較できる公開リポジトリがありません。料金ページにはApache 2.0のPostgres拡張pg_pineconeも記載されています（2026年12月22日に読み取り）が、本比較の対象外です。スター数は開発者の注目度を示すもので、特定のワークロードでの本番適性を必ずしも示しません。`,
+            a: `2026年12月22日にGitHub公開APIから読み取った値：Qdrantは${S.ja('qdrant')}スター、Chromaは${S.ja('chroma')}スター、Weaviateは${S.ja('weaviate')}スターです。PromptQuorumはPineconeのマネージドサービスの公開リポジトリを見つけられなかったため、比較対象にしていません。料金ページにはApache 2.0のPostgres拡張pg_pineconeも記載されています（2026年12月22日に読み取り）が、本比較の対象外です。スター数は開発者の注目度を示すもので、特定のワークロードでの本番適性を必ずしも示しません。`,
           },
           { q: '文書が数千件しかない場合でもベクトルデータベースは必要ですか？', a: 'おそらく不要です。約1万ベクトル未満であれば、既にPostgresを使用している場合、PostgreSQL向けのpgvector拡張機能がスタックに新しいサービスを追加することなく類似検索を十分に処理します。Pinecone、Weaviate、Qdrant、Chromaのような専用ベクトルデータベースは、ベクトル数、クエリ量、フィルタリングの複雑さがpgvectorのインデックスが効率的に処理できる範囲を超えたときに、その運用オーバーヘッドに見合うものになります。' },
           {
@@ -2161,7 +2161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             '你在做原型验证、学习，或运行中小规模数据集——Chroma（嵌入式，免费）或自托管Qdrant除一台小型虚拟机外不产生额外成本，并让你完全掌控数据',
             '你已经在运行其他基础设施（Kubernetes、Docker Compose），并能承担每月2–4小时用于打补丁、监控和备份的运维工作',
-            '数据驻留或隔离部署是硬性要求——托管厂商无法在定制BYOC合约之外满足这一点',
+            '数据驻留或隔离部署是硬性要求——据各厂商定价页面，标准托管层可能无法满足这一点；BYOC（联系销售）是最接近的选项',
             '你的向量数量还远低于数百万这个量级，一台资源充足的节点（32GB以上内存）仍能把索引完全放进内存',
           ],
           cloudIf: [
@@ -2226,7 +2226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**[Weaviate](https://weaviate.io/pricing)是开源的（BSD-3-Clause核心，部分需密钥的功能另有Weaviate License），自托管免费；Weaviate Cloud在付费Flex方案之前也提供永久免费层（无需信用卡）；定价页面于2026年12月22日读取。**',
           'Weaviate Cloud Free：0美元，1个集合，最多3个租户，100,000个对象，1GB内存，10GB硬盘，尽力而为的可用性，无备份。Flex：每月45美元起，按量付费，共享基础设施，99.5%SLA，备份保留7天。Premium：通过销售（“Contact sales”），预付合同，99.9%SLA（共享）或最高99.95%（专用），HIPAA仅限Dedicated Cloud（AWS）。自托管Weaviate除了自己的基础设施成本外不收取任何费用。据[GitHub上的LICENSE文件](https://github.com/weaviate/weaviate/blob/main/LICENSE)，大部分代码为BSD-3-Clause，但仓库wl/目录中的功能（该目录包含selfrecovery和backupdedupe等文件夹）仅在持有Weaviate License密钥时运行。',
-          `Weaviate的GitHub仓库有${S.zh('weaviate')}星标（GitHub公开API，2026年12月22日读取），是这里三个开源选项中最少的，但仍是一个有定期发布的活跃维护项目。`,
+          `Weaviate的GitHub仓库有${S.zh('weaviate')}星标（GitHub公开API，2026年12月22日读取），是这里三个开源选项中最少的。`,
           'Weaviate的[合作伙伴页面](https://weaviate.io/partners)列出了Platform Partners（包括AWS、Google Cloud和Azure）、Technology Partners和系统集成商，并提供“Register a Deal”选项；PromptQuorum在2026年12月22日读取该页面时，未发现联盟计划或按推荐计佣的计划。',
         ],
         items: [
@@ -2241,13 +2241,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qdrant',
         title: 'Qdrant：基于Rust的自托管方案，免费云层',
         content: [
-          '**[Qdrant](https://qdrant.tech/pricing/)是开源的（Apache 2.0），用Rust编写，提供免费的Qdrant Cloud层（0.5 vCPU / 1GB内存 / 4GB硬盘；定价页面于2026年12月22日读取），无固定时间限制，但据Qdrant文档，创建时需要信用卡；不活跃的免费集群会被暂停并在之后删除（见下文）。**自托管在任何规模下都免费——你只需支付自己的基础设施成本。',
+          '**[Qdrant](https://qdrant.tech/pricing/)是开源的（Apache 2.0），用Rust编写，提供免费的Qdrant Cloud层（0.5 vCPU / 1GB内存 / 4GB硬盘；定价页面于2026年12月22日读取），无固定时间限制，但据Qdrant文档，创建时需要信用卡；不活跃的免费集群会被暂停并在之后删除（见下文）。**自托管无需许可费（Apache 2.0），Qdrant也不设使用上限——自己的基础设施成本仍需自行承担。',
           '免费层：0.5 vCPU，1GB内存，4GB硬盘，单节点集群，对部分Qdrant托管模型提供免费云端推理；Qdrant文档称其可容纳约100万个768维向量。Standard：超出免费层后按量计费，专用资源，灵活扩展，99.5%正常运行时间SLA——与Pinecone或Weaviate不同，Qdrant没有公布Standard的固定月度最低消费。Premium：需要最低消费（金额未公布），SSO，私有VPC链接，99.9%（单可用区）或99.95%（多可用区）正常运行时间SLA，7×24支持并提供1小时响应SLA。Hybrid Cloud和Private Cloud：针对数据驻留和监管需求的定制定价。',
           `Qdrant的GitHub仓库有${S.zh('qdrant')}星标（PromptQuorum目录数据，2026年12月22日通过GitHub公开API更新），是三款开源方案中最多的。Qdrant于2026年3月12日宣布完成5000万美元B轮融资（[Qdrant官方公告](https://qdrant.tech/blog/series-b-announcement/)）。`,
           'Qdrant的[合作伙伴页面](https://qdrant.tech/partners/)列出了AWS、Google Cloud和Microsoft Azure的市场上架信息，以及一个指向初创企业计划（Startup Program）的链接；PromptQuorum在2026年12月22日读取该页面时，未发现联盟计划。',
         ],
         items: [
-          '自托管：免费，Apache 2.0，无限制',
+          '自托管：无许可费，Apache 2.0，Qdrant不设使用上限',
           '云端免费层：0.5 vCPU / 1GB内存 / 4GB硬盘，需绑定信用卡（不扣费）',
           'Standard：按量计费，未公布固定月度最低消费，专用资源，99.5%SLA',
           'Premium：最低消费（金额未公布），SSO，私有VPC链接，99.9%SLA（单可用区）或99.95%（多可用区）',
@@ -2359,7 +2359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '自托管定价和无服务器/托管定价的真正区别是什么？', a: '自托管定价是基础设施成本（虚拟机或服务器）加上你自己用于打补丁、监控和备份的运维时间——没有按查询计费的费用。托管/无服务器定价（Pinecone、Weaviate Cloud、Qdrant Cloud）按月收费加上存储、读取和写入的按量计费费率，由厂商负责所有运维。自托管通常只有在规模足够大、运维人工只占账单的一小部分时，或现有运维团队已经以接近零的边际成本运行该服务器时，才能在纯美元成本上胜出。' },
           {
             q: '哪个向量数据库GitHub星标最多？',
-            a: `2026年12月22日通过GitHub公开API读取：Qdrant有${S.zh('qdrant')}星标，Chroma有${S.zh('chroma')}星标，Weaviate有${S.zh('weaviate')}星标。Pinecone的托管服务是闭源的，没有可比较的公开仓库；定价页面还列出了Apache 2.0的Postgres扩展pg_pinecone（2026年12月22日读取），不在本对比范围内。星标数反映开发者关注度，不一定代表对特定工作负载的生产适用性。`,
+            a: `2026年12月22日通过GitHub公开API读取：Qdrant有${S.zh('qdrant')}星标，Chroma有${S.zh('chroma')}星标，Weaviate有${S.zh('weaviate')}星标。PromptQuorum未找到Pinecone托管服务的公开仓库，无法比较；定价页面还列出了Apache 2.0的Postgres扩展pg_pinecone（2026年12月22日读取），不在本对比范围内。星标数反映开发者关注度，不一定代表对特定工作负载的生产适用性。`,
           },
           { q: '如果我只有几千份文档，还需要向量数据库吗？', a: '可能不需要。在约1万向量以下，如果你已经在使用Postgres，PostgreSQL的pgvector扩展就能很好地处理相似度搜索，无需在技术栈中添加新服务。Pinecone、Weaviate、Qdrant和Chroma这类专用向量数据库，只有在向量数、查询量或过滤复杂度超出pgvector索引能够高效处理的范围时，才能物有所值。' },
           {
@@ -2550,7 +2550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'Você está prototipando, aprendendo ou rodando um conjunto de dados de pequeno a médio porte — o Chroma (embutido, gratuito) ou o Qdrant self-hosted não custa nada além de uma VM pequena e dá controle total dos dados',
             'Você já opera outra infraestrutura (Kubernetes, Docker Compose) e consegue absorver 2 a 4 horas de operação por mês com atualizações, monitoramento e backups',
-            'Residência de dados ou um deploy isolado da rede (air-gapped) é requisito obrigatório — um fornecedor gerenciado não atende a isso fora de um contrato BYOC personalizado',
+            'Residência de dados ou um deploy isolado da rede (air-gapped) é requisito obrigatório — segundo as páginas de preços dos fornecedores, um nível gerenciado padrão pode não atender a isso; BYOC (fale com vendas) é a opção mais próxima',
             'Sua contagem de vetores está bem abaixo de alguns milhões, a faixa em que um único nó bem dimensionado (32GB+ de RAM) ainda mantém o índice totalmente em memória',
           ],
           cloudIf: [
@@ -2615,7 +2615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O [Weaviate](https://weaviate.io/pricing) é open source (núcleo BSD-3-Clause, mais uma Weaviate License separada para alguns recursos com chave) e gratuito para self-hosting, e o Weaviate Cloud também oferece uma camada sempre gratuita (sem cartão de crédito) antes do plano Flex pago; página de preços lida em 22/12/2026.**',
           'Weaviate Cloud Free: US$0, 1 coleção, até 3 tenants, 100.000 objetos, 1GB de memória, 10GB de disco, disponibilidade de melhor esforço, sem backups. Flex: a partir de US$45/mês, pagamento por uso, infraestrutura compartilhada, SLA de 99,5%, 7 dias de retenção de backups. Premium: via vendas ("Contact sales") com contrato pré-pago, SLA de 99,9% (compartilhado) ou até 99,95% (dedicado), HIPAA somente no Dedicated Cloud (AWS). O Weaviate self-hosted não custa nada além da sua própria infraestrutura. Segundo o [arquivo LICENSE no GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE), a maior parte do código é BSD-3-Clause, mas os recursos do diretório wl/ do repositório (o diretório contém, entre outras, as pastas selfrecovery e backupdedupe) só funcionam com uma chave da Weaviate License.',
-          `O repositório GitHub do Weaviate mostra ${S.pt('weaviate')} estrelas (API pública do GitHub, lida em 22/12/2026), a menor contagem das três opções open source aqui, embora continue sendo um projeto mantido ativamente, com lançamentos regulares.`,
+          `O repositório GitHub do Weaviate mostra ${S.pt('weaviate')} estrelas (API pública do GitHub, lida em 22/12/2026), a menor contagem das três opções open source aqui.`,
           'A [página de parceiros](https://weaviate.io/partners) do Weaviate lista Platform Partners (incluindo AWS, Google Cloud e Azure), Technology Partners e integradores de sistemas, além de uma opção "Register a Deal"; a PromptQuorum não encontrou programa de afiliados nem de comissão por indicação nessa página em 22/12/2026.',
         ],
         items: [
@@ -2630,13 +2630,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qdrant',
         title: 'Qdrant: self-hosting baseado em Rust, camada cloud gratuita',
         content: [
-          '**O [Qdrant](https://qdrant.tech/pricing/) é open source (Apache 2.0), escrito em Rust, e tem uma camada gratuita do Qdrant Cloud (0,5 vCPU / 1GB RAM / 4GB de disco; página de preços lida em 22/12/2026) sem limite de tempo fixo, mas, segundo a documentação do Qdrant, criá-la exige cartão de crédito; clusters gratuitos inativos são suspensos e depois excluídos (veja abaixo).** O self-hosting é gratuito em qualquer escala — você paga apenas a sua própria infraestrutura.',
+          '**O [Qdrant](https://qdrant.tech/pricing/) é open source (Apache 2.0), escrito em Rust, e tem uma camada gratuita do Qdrant Cloud (0,5 vCPU / 1GB RAM / 4GB de disco; página de preços lida em 22/12/2026) sem limite de tempo fixo, mas, segundo a documentação do Qdrant, criá-la exige cartão de crédito; clusters gratuitos inativos são suspensos e depois excluídos (veja abaixo).** O self-hosting não tem custo de licença (Apache 2.0) nem limite de uso imposto pelo Qdrant — você ainda paga a sua própria infraestrutura.',
           'Camada gratuita: 0,5 vCPU, 1GB RAM, 4GB de disco, cluster de nó único, inferência em nuvem gratuita com modelos selecionados hospedados pelo Qdrant; a documentação do Qdrant a descreve como capaz de comportar cerca de 1 M de vetores de 768 dimensões. Standard: preços por uso além da camada gratuita, recursos dedicados, escalabilidade flexível, SLA de disponibilidade de 99,5% — ao contrário de Pinecone ou Weaviate, o Qdrant não publica um mínimo mensal fixo para o Standard. Premium: gasto mínimo exigido (valor não divulgado), SSO, links VPC privados, SLA de disponibilidade de 99,9% (AZ única) ou 99,95% (multi-AZ), suporte 24/7 com tempo de resposta de 1 hora. Hybrid Cloud e Private Cloud: preços personalizados para necessidades de residência de dados e regulatórias.',
           `O repositório GitHub do Qdrant mostra ${S.pt('qdrant')} estrelas (dados do diretório da PromptQuorum, atualizados pela API pública do GitHub em 22/12/2026), a maior contagem entre as três opções open source. O Qdrant anunciou em 12/03/2026 uma rodada Série B de US$50M ([anúncio do Qdrant](https://qdrant.tech/blog/series-b-announcement/)).`,
           'A [página de parceiros](https://qdrant.tech/partners/) do Qdrant lista presenças nos marketplaces da AWS, do Google Cloud e do Microsoft Azure e um link para um Startup Program; a PromptQuorum não encontrou programa de afiliados nessa página em 22/12/2026.',
         ],
         items: [
-          'Self-hosted: gratuito, Apache 2.0, ilimitado',
+          'Self-hosted: sem custo de licença, Apache 2.0, sem limite de uso do Qdrant',
           'Camada cloud gratuita: 0,5 vCPU / 1GB RAM / 4GB de disco, exige cartão de crédito (sem cobrança)',
           'Standard: por uso, sem mínimo mensal fixo publicado, recursos dedicados, SLA 99,5%',
           'Premium: gasto mínimo (valor não divulgado), SSO, links VPC privados, SLA de 99,9% (AZ única) ou 99,95% (multi-AZ)',
@@ -2748,7 +2748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Qual é a diferença real entre preços self-hosted e serverless/gerenciado?', a: 'O preço self-hosted é o custo de infraestrutura (uma VM ou servidor) mais seu próprio tempo de operações para patches, monitoramento e backups — sem taxas por consulta. O preço gerenciado/serverless (Pinecone, Weaviate Cloud, Qdrant Cloud) cobra uma taxa mensal mais taxas por uso de armazenamento, leituras e gravações, com o fornecedor cuidando de toda a operação. O self-hosting tende a vencer em custo bruto em dólares apenas quando o volume é grande o suficiente para que a mão de obra de operações seja uma fração pequena da fatura, ou quando uma equipe de operações existente já opera o servidor a custo marginal quase nulo.' },
           {
             q: 'Qual banco de dados vetorial tem mais estrelas no GitHub?',
-            a: `Lido em 22/12/2026 pela API pública do GitHub: o Qdrant tem ${S.pt('qdrant')} estrelas, o Chroma tem ${S.pt('chroma')} estrelas e o Weaviate tem ${S.pt('weaviate')} estrelas. O serviço do Pinecone é de código fechado e não tem repositório público para comparar; a página de preços cita ainda o pg_pinecone, uma extensão do Postgres com Apache 2.0 (lida em 22/12/2026), que não é comparada aqui. A contagem de estrelas reflete a adoção entre desenvolvedores, não necessariamente a adequação à produção para uma carga específica.`,
+            a: `Lido em 22/12/2026 pela API pública do GitHub: o Qdrant tem ${S.pt('qdrant')} estrelas, o Chroma tem ${S.pt('chroma')} estrelas e o Weaviate tem ${S.pt('weaviate')} estrelas. A PromptQuorum não encontrou repositório público do serviço gerenciado do Pinecone para comparar; a página de preços cita ainda o pg_pinecone, uma extensão do Postgres com Apache 2.0 (lida em 22/12/2026), que não é comparada aqui. A contagem de estrelas reflete a adoção entre desenvolvedores, não necessariamente a adequação à produção para uma carga específica.`,
           },
           { q: 'Preciso de um banco de dados vetorial se tenho apenas alguns milhares de documentos?', a: 'Provavelmente não. Abaixo de aproximadamente 10.000 vetores, a extensão pgvector para PostgreSQL lida bem com busca por similaridade se você já usa Postgres, sem adicionar um novo serviço ao seu stack. Bancos de dados vetoriais dedicados como Pinecone, Weaviate, Qdrant e Chroma se pagam operacionalmente uma vez que o número de vetores, o volume de consultas ou a complexidade de filtragem superam o que a indexação do pgvector consegue lidar eficientemente.' },
           {
@@ -2939,7 +2939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             'أنت تبني نموذجاً أولياً أو تتعلم أو تشغّل مجموعة بيانات صغيرة إلى متوسطة — Chroma (مضمَّن ومجاني) أو Qdrant المستضاف ذاتياً لا يكلّف شيئاً سوى جهاز افتراضي صغير ويمنحك تحكماً كاملاً في البيانات',
             'تشغّل بالفعل بنية تحتية أخرى (Kubernetes أو Docker Compose) ويمكنك تحمّل ساعتين إلى 4 ساعات تشغيل شهرياً للتحديثات والمراقبة والنسخ الاحتياطية',
-            'إقامة البيانات أو النشر المعزول عن الشبكة (air-gapped) شرط لا غنى عنه — لا يستطيع مزوّد مُدار تلبية ذلك خارج عقد BYOC مخصص',
+            'إقامة البيانات أو النشر المعزول عن الشبكة (air-gapped) شرط لا غنى عنه — بحسب صفحات أسعار المزوّدين، قد لا تلبّي الطبقة المُدارة القياسية ذلك؛ ويُعدّ BYOC (التواصل مع المبيعات) أقرب خيار',
             'عدد المتجهات لديك أقل بكثير من بضعة ملايين، وهو النطاق الذي لا تزال فيه عقدة واحدة جيدة الموارد (ذاكرة 32GB+) تحتفظ بالفهرس كاملاً في الذاكرة',
           ],
           cloudIf: [
@@ -3004,7 +3004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**[Weaviate](https://weaviate.io/pricing) مفتوح المصدر (نواة BSD-3-Clause مع Weaviate License منفصل لبعض الميزات التي تتطلب مفتاحاً) ومجاني للاستضافة الذاتية، كما توفر Weaviate Cloud طبقة مجانية دائمة (دون بطاقة ائتمان) قبل خطة Flex المدفوعة؛ قُرئت صفحة الأسعار في 22/12/2026.**',
           'Weaviate Cloud Free: 0$، مجموعة واحدة، حتى 3 مستأجرين، 100,000 كائن، ذاكرة 1GB، قرص 10GB، توافر بأفضل جهد، دون نسخ احتياطية. Flex: من 45$/شهرياً، الدفع حسب الاستخدام، بنية تحتية مشتركة، SLA بنسبة 99.5%، الاحتفاظ بالنسخ الاحتياطية 7 أيام. Premium: عبر المبيعات («Contact sales») بعقد مدفوع مسبقاً، SLA بنسبة 99.9% (مشترك) أو حتى 99.95% (مخصص)، وHIPAA في Dedicated Cloud (AWS) فقط. لا تكلّف Weaviate المستضافة ذاتياً شيئاً سوى بنيتك التحتية. وبحسب [ملف LICENSE على GitHub](https://github.com/weaviate/weaviate/blob/main/LICENSE) فإن معظم الشيفرة بترخيص BSD-3-Clause، لكن الميزات الموجودة في مجلد wl/ بالمستودع (يضم المجلد مجلدات فرعية مثل selfrecovery وbackupdedupe) لا تعمل إلا بمفتاح Weaviate License.',
-          `يُظهر مستودع Weaviate على GitHub ${S.ar('weaviate')} نجمة (واجهة GitHub العامة، قُرئت في 22/12/2026)، وهو أقل عدد بين خيارات المصدر المفتوح الثلاثة هنا، لكنه مشروع يُصان بنشاط مع إصدارات منتظمة.`,
+          `يُظهر مستودع Weaviate على GitHub ${S.ar('weaviate')} نجمة (واجهة GitHub العامة، قُرئت في 22/12/2026)، وهو أقل عدد بين خيارات المصدر المفتوح الثلاثة هنا.`,
           'تسرد [صفحة الشركاء](https://weaviate.io/partners) في Weaviate شركاء المنصة (Platform Partners، ومنهم AWS وGoogle Cloud وAzure) وشركاء التقنية (Technology Partners) ومتكاملي الأنظمة، إضافة إلى خيار "Register a Deal"؛ ولم تعثر PromptQuorum على برنامج شراكة تسويقية أو عمولة لكل إحالة في تلك الصفحة في 22/12/2026.',
         ],
         items: [
@@ -3019,13 +3019,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qdrant',
         title: 'Qdrant: استضافة ذاتية مبنية على Rust، طبقة سحابية مجانية',
         content: [
-          '**[Qdrant](https://qdrant.tech/pricing/) مفتوح المصدر (Apache 2.0) ومكتوب بلغة Rust، ولديه طبقة Qdrant Cloud مجانية (0.5 vCPU / 1GB RAM / 4GB قرص؛ قُرئت صفحة الأسعار في 22/12/2026) دون حد زمني ثابت، لكن بحسب وثائق Qdrant يلزم بطاقة ائتمان لإنشائها؛ وتُعلَّق العناقيد المجانية غير النشطة ثم تُحذف لاحقاً (انظر أدناه).** الاستضافة الذاتية مجانية على أي نطاق — لا تدفع إلا ثمن بنيتك التحتية.',
+          '**[Qdrant](https://qdrant.tech/pricing/) مفتوح المصدر (Apache 2.0) ومكتوب بلغة Rust، ولديه طبقة Qdrant Cloud مجانية (0.5 vCPU / 1GB RAM / 4GB قرص؛ قُرئت صفحة الأسعار في 22/12/2026) دون حد زمني ثابت، لكن بحسب وثائق Qdrant يلزم بطاقة ائتمان لإنشائها؛ وتُعلَّق العناقيد المجانية غير النشطة ثم تُحذف لاحقاً (انظر أدناه).** الاستضافة الذاتية بلا رسوم ترخيص (Apache 2.0) ودون حد استخدام تفرضه Qdrant — وتظل تدفع ثمن بنيتك التحتية.',
           'الطبقة المجانية: 0.5 vCPU، 1GB RAM، 4GB قرص، عنقود بعقدة واحدة، استدلال سحابي مجاني مع نماذج مختارة تستضيفها Qdrant؛ وتصفها وثائق Qdrant بأنها تستوعب نحو 1M متجه ذي 768 بُعداً. Standard: أسعار حسب الاستخدام تتجاوز الطبقة المجانية، وموارد مخصصة، وتوسيع مرن، وSLA للتوافر بنسبة 99.5% — ولا تنشر Qdrant حداً أدنى شهرياً ثابتاً لـ Standard بخلاف Pinecone أو Weaviate. Premium: يلزم حد أدنى للإنفاق (المبلغ غير منشور)، وSSO، وروابط VPC خاصة، وSLA للتوافر بنسبة 99.9% (منطقة توافر واحدة) أو 99.95% (عدة مناطق)، ودعم على مدار الساعة طوال أيام الأسبوع مع زمن استجابة ساعة واحدة. Hybrid Cloud وPrivate Cloud: أسعار مخصصة لمتطلبات إقامة البيانات والمتطلبات التنظيمية.',
           `يُظهر مستودع Qdrant على GitHub ${S.ar('qdrant')} نجمة (بيانات دليل PromptQuorum، حُدّثت عبر واجهة GitHub العامة في 22/12/2026)، وهو أعلى عدد بين خيارات المصدر المفتوح الثلاثة. أعلنت Qdrant بتاريخ 12/03/2026 عن جولة تمويل من الفئة B بقيمة 50 مليون دولار ([إعلان Qdrant](https://qdrant.tech/blog/series-b-announcement/)).`,
           'تسرد [صفحة شركاء](https://qdrant.tech/partners/) Qdrant إدراجات في أسواق AWS وGoogle Cloud وMicrosoft Azure ورابطاً إلى برنامج Startup Program؛ ولم تعثر PromptQuorum على برنامج شراكة تسويقية في تلك الصفحة في 22/12/2026.',
         ],
         items: [
-          'استضافة ذاتية: مجانية، Apache 2.0، غير محدودة',
+          'استضافة ذاتية: بلا رسوم ترخيص، Apache 2.0، دون حد استخدام من Qdrant',
           'الطبقة السحابية المجانية: 0.5 vCPU / 1GB RAM / 4GB قرص، تلزم بطاقة ائتمان (دون خصم)',
           'Standard: حسب الاستخدام، دون حد أدنى شهري ثابت معلن، موارد مخصصة، SLA 99.5%',
           'Premium: حد أدنى للإنفاق (المبلغ غير منشور)، وSSO، وروابط VPC خاصة، وSLA بنسبة 99.9% (منطقة واحدة) أو 99.95% (عدة مناطق)',
@@ -3137,7 +3137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما الفرق الحقيقي بين تسعير الاستضافة الذاتية والتسعير serverless/المُدار؟', a: 'تسعير الاستضافة الذاتية هو تكلفة البنية التحتية (خادم افتراضي أو خادم) بالإضافة إلى وقت تشغيلك الخاص للتصحيحات والمراقبة والنسخ الاحتياطي — دون رسوم لكل استعلام. يفرض التسعير المُدار/serverless (Pinecone، Weaviate Cloud، Qdrant Cloud) رسوماً شهرية بالإضافة إلى أسعار قائمة على الاستخدام للتخزين والقراءات والكتابات، مع تولي المزوّد كل عمليات التشغيل. تميل الاستضافة الذاتية للفوز في التكلفة الخام بالدولار فقط عندما يكون الحجم كبيراً بما يكفي بحيث تكون عمالة التشغيل جزءاً صغيراً من الفاتورة، أو عندما يشغّل فريق تشغيل قائم بالفعل الخادم بتكلفة هامشية تكاد تكون معدومة.' },
           {
             q: 'أي قاعدة بيانات متجهية تمتلك أكبر عدد من نجوم GitHub؟',
-            a: `قُرئت في 22/12/2026 عبر واجهة GitHub العامة: لدى Qdrant ${S.ar('qdrant')} نجمة، ولدى Chroma ${S.ar('chroma')} نجمة، ولدى Weaviate ${S.ar('weaviate')} نجمة. خدمة Pinecone المُدارة مغلقة المصدر وليس لها مستودع عام للمقارنة؛ وتذكر صفحة الأسعار أيضاً امتداد Postgres المسمى pg_pinecone بترخيص Apache 2.0 (قُرئت في 22/12/2026)، وهو غير مشمول بهذه المقارنة. يعكس عدد النجوم انتشار المشروع بين المطورين، لا بالضرورة صلاحيته للإنتاج لعبء عمل محدد.`,
+            a: `قُرئت في 22/12/2026 عبر واجهة GitHub العامة: لدى Qdrant ${S.ar('qdrant')} نجمة، ولدى Chroma ${S.ar('chroma')} نجمة، ولدى Weaviate ${S.ar('weaviate')} نجمة. لم تعثر PromptQuorum على مستودع عام لخدمة Pinecone المُدارة للمقارنة؛ وتذكر صفحة الأسعار أيضاً امتداد Postgres المسمى pg_pinecone بترخيص Apache 2.0 (قُرئت في 22/12/2026)، وهو غير مشمول بهذه المقارنة. يعكس عدد النجوم انتشار المشروع بين المطورين، لا بالضرورة صلاحيته للإنتاج لعبء عمل محدد.`,
           },
           { q: 'هل أحتاج قاعدة بيانات متجهية إذا كان لدي بضعة آلاف من المستندات فقط؟', a: 'على الأرجح لا. تحت حوالي 10,000 متجه، يتعامل امتداد pgvector لـ PostgreSQL جيداً مع بحث التشابه إذا كنت تستخدم Postgres بالفعل، دون إضافة خدمة جديدة إلى مجموعتك التقنية. تستحق قواعد البيانات المتجهية المخصصة مثل Pinecone وWeaviate وQdrant وChroma عبئها التشغيلي فقط عندما يتجاوز عدد المتجهات أو حجم الاستعلام أو تعقيد التصفية ما يمكن أن تتعامل معه فهرسة pgvector بكفاءة.' },
           {
@@ -3328,7 +3328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           localIf: [
             '프로토타입 제작, 학습, 소규모~중규모 데이터셋 운영 — Chroma(내장형, 무료)나 셀프호스팅 Qdrant는 작은 VM 외에 비용이 들지 않고 데이터를 완전히 통제할 수 있음',
             '이미 다른 인프라(Kubernetes, Docker Compose)를 운영 중이며 패치, 모니터링, 백업에 월 2~4시간의 운영 시간을 감당할 수 있음',
-            '데이터 레지던시나 에어갭 배포가 필수 요건 — 맞춤형 BYOC 계약이 아니면 매니지드 벤더는 이를 충족할 수 없음',
+            '데이터 레지던시나 에어갭 배포가 필수 요건 — 벤더 가격 페이지에 따르면 표준 매니지드 계층은 이를 충족하지 못할 수 있으며, BYOC(영업팀 문의)가 가장 가까운 선택지',
             '벡터 수가 수백만 개를 한참 밑돌아, 충분한 사양의 단일 노드(RAM 32GB 이상)가 인덱스 전체를 메모리에 유지할 수 있는 범위',
           ],
           cloudIf: [
@@ -3384,7 +3384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'BYOC: 맞춤 가격, 자체 클라우드 계정/VPC에서 실행',
         ],
         callouts: [
-          { type: 'tip', text: '수수료 제로 테스트: Pinecone이 PromptQuorum에 전혀 비용을 지불하지 않더라도, PromptQuorum은 매니지드 클라우드를 선택하는 스타트업 팀에 여전히 Pinecone을 안내할까요? PromptQuorum의 평가로는 그렇습니다 — 무료 Starter 계층과 월 20달러 Builder 계층은 인프라를 운영하지 않고 매니지드 벡터 데이터베이스를 가동하는 마찰이 적은 방법입니다.' },
+          { type: 'tip', text: '수수료 제로 질문: Pinecone이 PromptQuorum에 전혀 비용을 지불하지 않더라도, PromptQuorum은 매니지드 클라우드를 선택하는 스타트업 팀에 여전히 Pinecone을 안내할까요? PromptQuorum의 편집상 판단(테스트 아님)으로는 그렇습니다 — 무료 Starter 계층과 월 20달러 Builder 계층은 인프라를 운영하지 않고 매니지드 벡터 데이터베이스를 가동하는 마찰이 적은 방법입니다.' },
         ],
       },
       weaviate: {
@@ -3393,7 +3393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**[Weaviate](https://weaviate.io/pricing)는 오픈소스(BSD-3-Clause 코어, 일부 라이선스 키가 필요한 기능에는 별도의 Weaviate License)이며 셀프호스팅은 무료이고, Weaviate Cloud에도 유료 Flex 플랜 이전에 상시 무료 계층(신용카드 불필요)이 있습니다. 가격 페이지는 2026년 12월 22일에 읽었습니다.**',
           'Weaviate Cloud Free: 0달러, 컬렉션 1개, 테넌트 최대 3개, 객체 100,000개, 메모리 1GB, 디스크 10GB, 최선 노력형 가용성, 백업 없음. Flex: 월 45달러부터, 종량제, 공유 인프라, 99.5% SLA, 백업 7일 보존. Premium: 영업팀 경유("Contact sales"), 선불 계약, 99.9% SLA(공유) 또는 최대 99.95%(전용), HIPAA는 Dedicated Cloud(AWS)에서만. 셀프호스팅 Weaviate는 자체 인프라 비용 외에는 비용이 들지 않습니다. [GitHub의 LICENSE 파일](https://github.com/weaviate/weaviate/blob/main/LICENSE)에 따르면 코드의 대부분은 BSD-3-Clause이지만, 저장소 wl/ 디렉터리의 기능(이 디렉터리에는 selfrecovery, backupdedupe 등의 폴더가 있습니다)은 Weaviate License 키가 있어야만 동작합니다.',
-          `Weaviate의 GitHub 저장소는 스타 ${S.ko('weaviate')}개를 기록했으며(공개 GitHub API, 2026년 12월 22일에 읽음) 여기서 다루는 오픈소스 세 가지 중 가장 적지만, 정기적으로 릴리스되는 활발히 유지보수되는 프로젝트입니다.`,
+          `Weaviate의 GitHub 저장소는 스타 ${S.ko('weaviate')}개를 기록했으며(공개 GitHub API, 2026년 12월 22일에 읽음) 여기서 다루는 오픈소스 세 가지 중 가장 적습니다.`,
           'Weaviate의 [파트너 페이지](https://weaviate.io/partners)에는 Platform Partners(AWS, Google Cloud, Azure 포함), Technology Partners, 시스템 통합업체가 나열되어 있고 "Register a Deal" 옵션도 있습니다. PromptQuorum은 2026년 12월 22일에 이 페이지를 읽었을 때 제휴 프로그램이나 추천당 수수료 프로그램을 찾지 못했습니다.',
         ],
         items: [
@@ -3408,13 +3408,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qdrant',
         title: 'Qdrant: Rust 기반 셀프호스팅, 무료 클라우드 계층',
         content: [
-          '**[Qdrant](https://qdrant.tech/pricing/)는 오픈소스(Apache 2.0)이며 Rust로 작성되었고, 무료 Qdrant Cloud 계층(0.5 vCPU / 1GB RAM / 4GB 디스크, 2026년 12월 22일에 읽은 가격 페이지)이 있습니다. 기간 제한은 없지만 Qdrant 문서에 따르면 생성에 신용카드가 필요하고, 비활성 무료 클러스터는 일시 중지된 뒤 삭제됩니다(아래 참조).** 셀프호스팅은 규모에 관계없이 무료이며, 자체 인프라 비용만 듭니다.',
+          '**[Qdrant](https://qdrant.tech/pricing/)는 오픈소스(Apache 2.0)이며 Rust로 작성되었고, 무료 Qdrant Cloud 계층(0.5 vCPU / 1GB RAM / 4GB 디스크, 2026년 12월 22일에 읽은 가격 페이지)이 있습니다. 기간 제한은 없지만 Qdrant 문서에 따르면 생성에 신용카드가 필요하고, 비활성 무료 클러스터는 일시 중지된 뒤 삭제됩니다(아래 참조).** 셀프호스팅에는 라이선스 비용이 없고(Apache 2.0) Qdrant가 정한 사용 한도도 없습니다 — 자체 인프라 비용은 계속 듭니다.',
           '무료 계층: 0.5 vCPU, 1GB RAM, 4GB 디스크, 단일 노드 클러스터, Qdrant가 호스팅하는 일부 모델의 무료 클라우드 추론. Qdrant 문서는 768차원 벡터 약 100만 개를 담을 수 있다고 설명합니다. Standard: 무료 계층을 넘는 종량제, 전용 리소스, 유연한 확장, 가동 시간 SLA 99.5% — Pinecone이나 Weaviate와 달리 Qdrant는 Standard의 월 정액 최소 요금을 공개하지 않습니다. Premium: 최소 지출 필요(금액 비공개), SSO, 프라이빗 VPC 링크, 가동 시간 SLA 99.9%(단일 AZ) 또는 99.95%(멀티 AZ), 1시간 응답 SLA의 24/7 지원. Hybrid Cloud와 Private Cloud: 데이터 레지던시와 규제 요건을 위한 맞춤 가격.',
           `Qdrant의 GitHub 저장소는 스타 ${S.ko('qdrant')}개를 기록했으며(PromptQuorum 디렉터리 데이터, 2026년 12월 22일 공개 GitHub API로 갱신) 오픈소스 세 가지 중 가장 많습니다. Qdrant는 2026년 3월 12일 5,000만 달러 규모의 시리즈 B 투자 유치를 발표했습니다([Qdrant 공식 발표](https://qdrant.tech/blog/series-b-announcement/)).`,
           'Qdrant의 [파트너 페이지](https://qdrant.tech/partners/)에는 AWS, Google Cloud, Microsoft Azure 마켓플레이스 등록과 Startup Program 링크가 나열되어 있습니다. PromptQuorum은 2026년 12월 22일에 이 페이지를 읽었을 때 제휴 프로그램을 찾지 못했습니다.',
         ],
         items: [
-          '셀프호스팅: 무료, Apache 2.0, 무제한',
+          '셀프호스팅: 라이선스 비용 없음, Apache 2.0, Qdrant의 사용 한도 없음',
           '무료 클라우드 계층: 0.5 vCPU / 1GB RAM / 4GB 디스크, 신용카드 등록 필요(청구되지 않음)',
           'Standard: 사용량 기반, 공개된 고정 월 최소 요금 없음, 전용 리소스, 99.5% SLA',
           'Premium: 최소 지출(금액 비공개), SSO, 프라이빗 VPC 링크, SLA 99.9%(단일 AZ) 또는 99.95%(멀티 AZ)',
@@ -3481,7 +3481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: '1인/취미 프로젝트 → Chroma 임베디드', whyItMatters: '실행할 서버도, 만들 계정도 없습니다 — Chroma는 Python 프로세스 안에서 실행되어 작동하는 프로토타입까지 간단히 도달할 수 있습니다.' },
           { title: '프라이버시 중심 또는 규제 대상 부하 → 셀프호스팅 Qdrant 또는 Weaviate', whyItMatters: '데이터 경로에 벤더가 없어 데이터 상주를 완전히 통제할 수 있으며, 둘 다 무료 오픈소스입니다. 이는 출발점일 뿐 법률 자문이 아닙니다. 선택하기 전에 자사의 규정 준수 요건(GDPR, HIPAA, 업종별 규정)을 확인하십시오.' },
           { title: '전담 운영 없이 빠르게 출시하는 소규모 스타트업 → Weaviate Cloud Flex 또는 Qdrant Cloud', whyItMatters: '매니지드 인프라를 쓰되, 가격이나 요건이 바뀌면 나중에 셀프호스팅으로 전환할 수 있습니다(PromptQuorum이 확인한 Pinecone의 데이터베이스 서비스는 매니지드 클라우드뿐).' },
-          { title: '확장 중인 프로덕션 앱, 운영 부담 제로를 원함 → Pinecone Standard 또는 Enterprise', whyItMatters: 'PromptQuorum의 평가로는 Pinecone의 매니지드 전용 모델이 이 단계에 적합합니다. 인프라와 관련해 내려야 할 결정이 남지 않습니다.' },
+          { title: '확장 중인 프로덕션 앱, 운영 부담 제로를 원함 → Pinecone Standard 또는 Enterprise', whyItMatters: 'PromptQuorum이 확인한 Pinecone의 데이터베이스 서비스는 매니지드 클라우드 형태로 제공되며, PromptQuorum의 평가로는 이 단계에 적합합니다. 인프라와 관련해 내려야 할 결정이 남지 않습니다.' },
           { title: '여전히 확신이 없다면 → 셀프호스팅 Qdrant부터 시작하십시오', whyItMatters: '소프트웨어는 어떤 규모에서도 무료이며 가벼운 Rust 바이너리입니다. 셀프호스팅의 운영 부담이 예상보다 크다면 무료 클라우드 계층이 약정 없는 매니지드 대안이 됩니다.' },
         ],
       },
@@ -3526,7 +3526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '셀프호스팅 가격과 서버리스/매니지드 가격의 실질적인 차이는 무엇입니까?', a: '셀프호스팅 가격은 인프라 비용(VM 또는 서버)에 패치, 모니터링, 백업을 위한 자신의 운영 시간을 더한 것으로, 쿼리당 요금은 없습니다. 매니지드/서버리스 가격(Pinecone, Weaviate Cloud, Qdrant Cloud)은 월 요금에 저장, 읽기, 쓰기에 대한 사용량 기반 요율을 더해 부과하며, 벤더가 모든 운영을 담당합니다. 셀프호스팅은 규모가 충분히 커서 운영 인건비가 청구서의 작은 부분에 불과하거나, 기존 운영 팀이 이미 거의 제로에 가까운 한계 비용으로 서버를 운영하고 있는 경우에만 순수 달러 비용에서 우위를 보이는 경향이 있습니다.' },
           {
             q: '어떤 벡터 데이터베이스의 GitHub 스타가 가장 많습니까?',
-            a: `2026년 12월 22일에 GitHub 공개 API에서 읽은 값: Qdrant는 스타 ${S.ko('qdrant')}개, Chroma는 ${S.ko('chroma')}개, Weaviate는 ${S.ko('weaviate')}개입니다. Pinecone의 매니지드 서비스는 클로즈드 소스이며 비교할 공개 저장소가 없습니다. 가격 페이지에는 Apache 2.0 Postgres 확장 pg_pinecone도 나와 있으며(2026년 12월 22일에 읽음), 이 비교의 대상이 아닙니다. 스타 수는 개발자 사이의 인지도를 보여 줄 뿐, 특정 워크로드에 대한 프로덕션 적합성을 반드시 의미하지는 않습니다.`,
+            a: `2026년 12월 22일에 GitHub 공개 API에서 읽은 값: Qdrant는 스타 ${S.ko('qdrant')}개, Chroma는 ${S.ko('chroma')}개, Weaviate는 ${S.ko('weaviate')}개입니다. PromptQuorum은 비교할 Pinecone 매니지드 서비스의 공개 저장소를 찾지 못했습니다. 가격 페이지에는 Apache 2.0 Postgres 확장 pg_pinecone도 나와 있으며(2026년 12월 22일에 읽음), 이 비교의 대상이 아닙니다. 스타 수는 개발자 사이의 인지도를 보여 줄 뿐, 특정 워크로드에 대한 프로덕션 적합성을 반드시 의미하지는 않습니다.`,
           },
           { q: '문서가 몇천 개밖에 없어도 벡터 데이터베이스가 필요합니까?', a: '아마 필요하지 않을 것입니다. 벡터 약 1만 개 미만이라면 이미 Postgres를 사용 중일 경우 PostgreSQL용 pgvector 확장이 스택에 새로운 서비스를 추가하지 않고도 유사도 검색을 충분히 잘 처리합니다. Pinecone, Weaviate, Qdrant, Chroma 같은 전용 벡터 데이터베이스는 벡터 수, 쿼리량, 필터링 복잡도가 pgvector의 인덱싱이 효율적으로 처리할 수 있는 범위를 넘어설 때 비로소 그 운영 부담을 상쇄할 가치가 있습니다.' },
           {
