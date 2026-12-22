@@ -1,0 +1,317 @@
+
+## 2026-12-22 (vs origin/main)
+- **Since October 17, 2024, German tenants can claim landlord consent for plug-in solar under § 554 BGB, condominium owners under § 20 (2) no. 5 WEG. In a cooperative case on November 25, 2026, the Federal Court of Justice held that a changed appearance alone does not justify removal.**
+- The Federal Court of Justice (VIII ZR 248/25, November 25, 2026) held in a housing-cooperative case that a changed appearance alone does not justify removal; the court decides case by case (BGH press release no. 226/2026)
+- On November 25, 2026 the Federal Court of Justice (VIII ZR 248/25) held in a housing-cooperative case that a tenant with a claim under § 554 BGB could not be made to remove a plug-in system only because it looked different from what the cooperative had allowed; the court decides case by case. Prompt
+- The EU building directive does not require landlords to install plug-in solar, and PromptQuorum found no primary source for reports of landlord programs with 50,000+ units.
+- **Since October 17, 2024, German law lists plug-in solar devices among the measures tenants and condominium owners can demand.** § 554 (1) BGB lets a tenant ask the landlord to allow structural changes that serve electricity generation by plug-in solar devices ("Steckersolargeräte"), alongside acces
+- **§ 20 (2) no. 5 WEG gives each condominium owner the same kind of claim.** The owner community decides on the implementation within proper administration. Haufe notes that consent can no longer be refused without good reason, that owners and landlords keep a say in how a device is mounted, and that
+- PromptQuorum found no primary source for reports that Vonovia and LEG Immobilien run programs with combined targets above 50,000 plug-in units, or for "emerging" institutional programs in the Netherlands, Austria and France. Treat such figures as unconfirmed.
+- **On September 17, 2026 the DUH announced that it had filed an injunction suit against Vonovia\'s standard permission agreement ("Gestattungsvereinbarung") at the Oberlandesgericht Hamm; no ruling had been reported at that date.** According to the DUH, tenants with an outdoor socket must sign the ag
+- **On November 25, 2026 the Federal Court of Justice (BGH, VIII ZR 248/25) held that a housing cooperative could not make a tenant remove a plug-in system only because it looked different from what the cooperative had allowed.** According to BGH press release no. 226/2026, the cooperative had consent
+- **What an application should contain, and how the Federal Network Agency counts output.** The Immowelt guide (updated August 27, 2026) lists a data sheet, a mounting sketch and proof of insurance as typical application documents and advises installing only after permission; according to Cleanthinkin
+- **In principle, housing companies are a different sales channel for manufacturers and installers than consumer retail:** framework agreements and bulk orders could mean larger and longer-term orders. In the sources PromptQuorum read, however, the main route in Germany is still tenant-initiated reque
+- https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026226.html
+- Bundesgerichtshof — press release no. 226/2026 (November 25, 2026)
+- Judgment VIII ZR 248/25: housing cooperative, tenant claim under § 554 BGB, appearance of a plug-in system
+- https://recht.bund.de/bgbl/1/2024/306/VO.html
+- Bundesgesetzblatt 2024 I no. 306
+- Promulgation of the Act of October 10, 2024 (published October 16, 2024)
+- https://www.gesetze-im-internet.de/woeigg/__44.html
+- § 44 WEG — Gesetze im Internet
+- Statute text: a court may adopt a necessary resolution that was not passed (para. 1 sentence 2)
+- https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html
+- Bundesnetzagentur — FAQ on balcony solar (version of February 21, 2025)
+- Marktstammdatenregister registration, no grid-operator notification, highest selectable inverter output
+- https://www.immowelt.de/ratgeber/news/balkonkraftwerk-2026-was-bei-vermieter-schuko-stecker-und-800-watt-gilt
+- Immowelt — guide to balcony solar and landlords (updated August 27, 2026)
+- Typical application documents and how to approach the landlord
+- https://www.pv-magazine.de/2026/12/10/bundestag-stimmt-eeg-novelle-und-netzanschlusspaket-zu/
+- pv magazine — Bundestag adopts EEG amendment (December 10, 2026)
+- Report on the vote on the EEG amendment and the grid-connection package
+- § 20 (2) no. 5 WEG gives each owner a claim to appropriate structural changes for plug-in solar devices, and the community decides on the implementation within proper administration. Haufe and Cleanthinking report that the Federal Court of Justice (V ZR 29/24, July 18, 2025) let a community demand r
+- PromptQuorum found no primary source for reports that Vonovia and LEG Immobilien run programs with combined targets above 50,000 plug-in units. Treat such figures as unconfirmed. What is documented is that Vonovia agreed to an Aachen tenant\'s installation without reservation in January 2026 after a
+- Yes, mostly at local-court level, and the picture is mixed. The Amtsgericht Hamburg-Wandsbek sided with a tenant against vague liability concerns, while the Amtsgericht Köln (December 13, 2024, Az. 208 C 460/23) and the Amtsgericht Dresden (May 18, 2026, Az. 143 C 1125/25) sided with landlords where
+- Can a housing cooperative refuse a balcony system because of how it looks?
+- Not on appearance alone, according to the Federal Court of Justice. In its judgment of November 25, 2026 (VIII ZR 248/25), as described in press release no. 226/2026, a changed appearance alone did not justify removal under § 554 BGB, which is judged case by case; a cooperative resolution against ex
+- What can condominium owners do if the owners\' community refuses?
+- According to the statute text (read on December 22, 2026), § 44 (1) sentence 2 WEG allows a court to adopt a resolution that was necessary but not passed. Whether that route fits an individual case is a legal question; Haufe and Cleanthinking also report the BGH judgment V ZR 29/24 on installations 
+- **منذ 17 أكتوبر 2024 يمكن للمستأجرين في ألمانيا طلب موافقة المؤجّر على جهاز شمسي قابل للتوصيل بالمقبس بموجب § 554 BGB، ولمالكي الوحدات بموجب § 20 (2) رقم 5 WEG. وفي قضية تعاونية إسكان قضت المحكمة الاتحادية العدلية في 25 نوفمبر 2026 بأن تغيّر المظهر وحده لا يبرر الإزالة.**
+- قضت المحكمة الاتحادية العدلية (VIII ZR 248/25، 25 نوفمبر 2026) في قضية تعاونية إسكان بأن تغيّر المظهر وحده لا يبرر الإزالة؛ ويُقدَّر ذلك في كل حالة على حدة (البيان الصحفي لـ BGH رقم 226/2026)
+- في 25 نوفمبر 2026 قضت المحكمة الاتحادية العدلية (VIII ZR 248/25) في قضية تعاونية إسكان بأنه لا يجوز إلزام مستأجر له حق بموجب § 554 BGB بإزالة منظومة قابلة للتوصيل بالمقبس لمجرد أن مظهرها يختلف عمّا سمحت به التعاونية؛ ويُقدَّر ذلك في كل حالة على حدة. قرأت PromptQuorum البيان الصحفي ولم تقرأ الحكم كام
+- لا تُلزم توجيهات الاتحاد الأوروبي للمباني المؤجّرين بتركيب أجهزة شمسية قابلة للتوصيل بالمقبس، ولم تجد PromptQuorum مصدرًا أوليًا لتقارير عن برامج مؤجّرين تتجاوز 50,000 وحدة.
+- **منذ 17 أكتوبر 2024 يدرج القانون الألماني الأجهزة الشمسية القابلة للتوصيل بالمقبس ضمن الإجراءات التي يحق للمستأجرين وملّاك الوحدات المطالبة بها.** يتيح § 554 (1) BGB للمستأجر أن يطلب من المؤجّر الإذن بتغييرات إنشائية تخدم توليد الكهرباء بأجهزة شمسية قابلة للتوصيل بالمقبس («Steckersolargeräte»)، إلى
+- **يمنح § 20 (2) رقم 5 WEG كل مالك وحدة حقًا من النوع نفسه.** وتقرر الجماعة تنفيذه ضمن الإدارة الرشيدة. وتشير Haufe إلى أنه لم يعد يجوز رفض الموافقة دون سبب وجيه، وأن الملّاك والمؤجّرين يحتفظون بحق إبداء الرأي في طريقة التركيب، وأن الاشتراطات يجب ألا تكون مفرطة. ولا ينص نص القانون على ما إذا كان القر
+- لم تعثر PromptQuorum على مصدر أولي للتقارير التي تفيد بأن Vonovia وLEG Immobilien تنفذان برامج بأهداف مجمّعة تتجاوز 50,000 جهاز قابل للتوصيل بالمقبس، ولا للبرامج المؤسسية «الناشئة» في هولندا والنمسا وفرنسا. تعامل مع هذه الأرقام على أنها غير مؤكدة.
+- **في 17 سبتمبر 2026 أعلنت DUH أنها رفعت دعوى لوقف الممارسة ضد اتفاقية الإذن القياسية لدى Vonovia («Gestattungsvereinbarung») أمام Oberlandesgericht Hamm؛ ولم يُبلَّغ عن أي حكم حتى ذلك التاريخ.** وبحسب DUH، يجب على المستأجرين الذين لديهم مقبس خارجي توقيع الاتفاقية وقبول فحص ميداني وتحمّل تكاليف العيو
+- **في 25 نوفمبر 2026 قضت المحكمة الاتحادية العدلية (BGH، VIII ZR 248/25) بأنه لا يجوز لتعاونية إسكان إلزام مستأجر بإزالة منظومة قابلة للتوصيل بالمقبس لمجرد أن مظهرها يختلف عمّا سمحت به التعاونية.** ووفق البيان الصحفي لـ BGH رقم 226/2026، كانت التعاونية قد وافقت على التركيب أسفل الدرابزين دون إخلال با
+- **ما ينبغي أن يتضمنه الطلب وكيف تحتسب الوكالة الاتحادية للشبكات القدرة.** يذكر دليل Immowelt (حُدّث في 27 أغسطس 2026) ورقة البيانات ورسمًا تخطيطيًا للتثبيت وإثبات التأمين كمستندات معتادة للطلب، وينصح بالتركيب بعد الحصول على الإذن فقط؛ وبحسب Cleanthinking يضع ملّاك الوحدات الطلب على جدول أعمال اجتماع
+- **من حيث المبدأ، تمثل شركات الإسكان لدى المصنّعين والمركّبين قناة بيع مختلفة عن بيع التجزئة للمستهلكين:** فقد تعني الاتفاقات الإطارية والطلبيات بالجملة طلبيات أكبر وأطول أمدًا. غير أن المسار الرئيسي في ألمانيا، في المصادر التي قرأتها PromptQuorum، لا يزال طلبات المستأجرين استنادًا إلى § 554 BGB، ولم
+- https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026226.html
+- المحكمة الاتحادية العدلية — البيان الصحفي رقم 226/2026 (25 نوفمبر 2026)
+- الحكم VIII ZR 248/25: تعاونية إسكان، حق المستأجر بموجب § 554 BGB، مظهر منظومة قابلة للتوصيل بالمقبس
+- https://recht.bund.de/bgbl/1/2024/306/VO.html
+- Bundesgesetzblatt 2024 I رقم 306
+- نشر قانون 10 أكتوبر 2024 (نُشر في 16 أكتوبر 2024)
+- https://www.gesetze-im-internet.de/woeigg/__44.html
+- § 44 WEG — Gesetze im Internet
+- نص القانون: للمحكمة أن تتخذ قرارًا لازمًا لم يُتخذ (الفقرة 1، الجملة 2)
+- https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html
+- Bundesnetzagentur — الأسئلة الشائعة عن طاقة الشرفة الشمسية (إصدار 21 فبراير 2025)
+- التسجيل في Marktstammdatenregister، دون إخطار مشغّل الشبكة، أعلى قدرة قابلة للضبط للعاكس
+- https://www.immowelt.de/ratgeber/news/balkonkraftwerk-2026-was-bei-vermieter-schuko-stecker-und-800-watt-gilt
+- Immowelt — دليل طاقة الشرفة الشمسية والمؤجّر (حُدّث في 27 أغسطس 2026)
+- مستندات الطلب المعتادة وطريقة مخاطبة المؤجّر
+- https://www.pv-magazine.de/2026/12/10/bundestag-stimmt-eeg-novelle-und-netzanschlusspaket-zu/
+- pv magazine — البوندستاغ يقر تعديل EEG (10 ديسمبر 2026)
+- تقرير عن التصويت على تعديل EEG وحزمة الربط بالشبكة
+- يمنح § 20 (2) رقم 5 WEG كل مالك حقًا في إجراء تعديلات إنشائية مناسبة للأجهزة الشمسية القابلة للتوصيل بالمقبس، وتقرر الجماعة تنفيذها ضمن الإدارة الرشيدة. وتفيد Haufe وCleanthinking بأن المحكمة الاتحادية العدلية (V ZR 29/24، 18 يوليو 2025) سمحت لجماعة ملّاك بطلب إزالة منظومة ظاهرة بوضوح رُكّبت دون قرا
+- لم تعثر PromptQuorum على مصدر أولي للتقارير التي تفيد بأن Vonovia وLEG Immobilien تنفذان برامج بأهداف مجمّعة تتجاوز 50,000 جهاز قابل للتوصيل بالمقبس. تعامل مع هذه الأرقام على أنها غير مؤكدة. الموثَّق هو أن Vonovia وافقت دون تحفظ على تركيب مستأجر في آخن في يناير 2026 بعد دعوى دعمتها Deutsche Umwelthi
+- نعم، في معظمها على مستوى المحاكم المحلية، والصورة متباينة. فقد انحازت Amtsgericht Hamburg-Wandsbek إلى مستأجر في مواجهة مخاوف مسؤولية غامضة، بينما انحازت Amtsgericht Köln (13 ديسمبر 2024، Az. 208 C 460/23) وAmtsgericht Dresden (18 مايو 2026، Az. 143 C 1125/25) إلى المؤجّرين حين كان التركيب يشكل خطرً
+- هل يمكن لتعاونية إسكان رفض منظومة الشرفة بسبب مظهرها؟
+- ليس بسبب المظهر وحده، بحسب المحكمة الاتحادية العدلية. ففي حكم 25 نوفمبر 2026 (VIII ZR 248/25)، كما يصفه البيان الصحفي رقم 226/2026، لم يبرر تغيّر المظهر وحده الإزالة بموجب § 554 BGB؛ ويُقدَّر ذلك في كل حالة على حدة، ولم يُبطل قرار التعاونية ضد التركيبات الخارجية الحق في تلك القضية. قرأت PromptQuorum
+- ماذا يمكن لملّاك الوحدات فعله إذا رفضت الجماعة؟
+- بحسب نص القانون (قُرئ في 22 ديسمبر 2026)، يتيح § 44 (1) الجملة 2 WEG للمحكمة أن تتخذ قرارًا لازمًا لم تتخذه الجماعة. وهل يناسب هذا المسار حالة بعينها مسألة قانونية؛ كما تفيد Haufe وCleanthinking بحكم BGH رقم V ZR 29/24 بشأن التركيب دون قرار، لذا اسأل مدير العقار أولًا. هذه معلومات عامة وليست استشارة
+- **Seit dem 17. Oktober 2024 können Mieter in Deutschland nach § 554 BGB die Zustimmung des Vermieters zu einem Steckersolargerät verlangen, Wohnungseigentümer nach § 20 Abs. 2 Nr. 5 WEG. In einem Genossenschaftsfall entschied der Bundesgerichtshof am 25. November 2026, dass eine veränderte Optik all
+- Der Bundesgerichtshof (VIII ZR 248/25, 25. November 2026) entschied in einem Genossenschaftsfall, dass eine veränderte Optik allein keinen Rückbau rechtfertigt; maßgeblich ist der Einzelfall (BGH-Pressemitteilung Nr. 226/2026)
+- Am 25. November 2026 entschied der Bundesgerichtshof (VIII ZR 248/25) in einem Genossenschaftsfall, dass ein Mieter mit Anspruch aus § 554 BGB nicht allein deshalb zum Rückbau einer Steckersolaranlage gezwungen werden kann, weil sie anders aussieht als von der Genossenschaft erlaubt; maßgeblich ist 
+- Die EU-Gebäuderichtlinie verpflichtet Vermieter nicht zu Steckersolar, und für Berichte über Vermieterprogramme mit mehr als 50.000 Einheiten hat PromptQuorum keine Primärquelle gefunden.
+- **Seit dem 17. Oktober 2024 zählt das deutsche Recht Steckersolargeräte zu den Maßnahmen, die Mieter und Wohnungseigentümer verlangen können.** § 554 Abs. 1 BGB erlaubt es Mietern, vom Vermieter die Gestattung baulicher Veränderungen zu verlangen, die der Stromerzeugung durch Steckersolargeräte dien
+- **§ 20 Abs. 2 Nr. 5 WEG gibt jedem Wohnungseigentümer einen Anspruch gleicher Art.** Über die Durchführung entscheidet die Gemeinschaft im Rahmen ordnungsmäßiger Verwaltung. Haufe weist darauf hin, dass die Zustimmung nicht mehr ohne triftigen Grund verweigert werden kann, dass Eigentümer und Vermie
+- Für Berichte, Vonovia und LEG Immobilien betrieben Programme mit gemeinsamen Zielen von über 50.000 Steckersolargeräten, oder für „entstehende“ institutionelle Programme in den Niederlanden, Österreich und Frankreich hat PromptQuorum keine Primärquelle gefunden. Behandeln Sie solche Zahlen als unbes
+- **Am 17. September 2026 gab die DUH bekannt, beim Oberlandesgericht Hamm eine Unterlassungsklage gegen die Gestattungsvereinbarung von Vonovia erhoben zu haben; zu diesem Zeitpunkt war kein Urteil berichtet.** Laut DUH müssen Mieter mit Außensteckdose die Vereinbarung unterschreiben und eine Vor-Ort
+- **Am 25. November 2026 entschied der Bundesgerichtshof (BGH, VIII ZR 248/25), dass eine Wohnungsgenossenschaft einen Mieter nicht allein deshalb zum Rückbau einer Steckersolaranlage zwingen kann, weil sie anders aussieht als von der Genossenschaft erlaubt.** Laut BGH-Pressemitteilung Nr. 226/2026 ha
+- **Was ein Antrag enthalten sollte und wie die Bundesnetzagentur die Leistung zählt.** Der Ratgeber von Immowelt (aktualisiert am 27. August 2026) nennt Datenblatt, Montageskizze und Versicherungsnachweis als typische Antragsunterlagen und rät, erst nach der Erlaubnis zu installieren; Wohnungseigentü
+- **Grundsätzlich sind Wohnungsgesellschaften für Hersteller und Installateure ein anderer Vertriebskanal als der Endkundenhandel:** Rahmenverträge und Großbestellungen könnten größere und längerfristige Aufträge bedeuten. In den von PromptQuorum gelesenen Quellen ist der Hauptweg in Deutschland jedoc
+- https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026226.html
+- Bundesgerichtshof — Pressemitteilung Nr. 226/2026 (25. November 2026)
+- Urteil VIII ZR 248/25: Wohnungsgenossenschaft, Mieteranspruch nach § 554 BGB, Optik einer Steckersolaranlage
+- https://recht.bund.de/bgbl/1/2024/306/VO.html
+- Bundesgesetzblatt 2024 I Nr. 306
+- Verkündung des Gesetzes vom 10. Oktober 2024 (veröffentlicht am 16. Oktober 2024)
+- https://www.gesetze-im-internet.de/woeigg/__44.html
+- § 44 WEG — Gesetze im Internet
+- Gesetzestext: Gericht kann einen erforderlichen, nicht gefassten Beschluss fassen (Abs. 1 Satz 2)
+- https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html
+- Bundesnetzagentur — FAQ zu Balkonkraftwerken (Stand 21. Februar 2025)
+- Marktstammdatenregister-Registrierung, keine Meldung beim Netzbetreiber, höchste einstellbare Wechselrichterleistung
+- https://www.immowelt.de/ratgeber/news/balkonkraftwerk-2026-was-bei-vermieter-schuko-stecker-und-800-watt-gilt
+- Immowelt — Ratgeber zu Balkonkraftwerk und Vermieter (aktualisiert am 27. August 2026)
+- Typische Antragsunterlagen und Vorgehen gegenüber dem Vermieter
+- https://www.pv-magazine.de/2026/12/10/bundestag-stimmt-eeg-novelle-und-netzanschlusspaket-zu/
+- pv magazine — Bundestag stimmt EEG-Novelle zu (10. Dezember 2026)
+- Bericht über die Abstimmung zur EEG-Novelle und zum Netzanschlusspaket
+- § 20 Abs. 2 Nr. 5 WEG gibt jedem Eigentümer einen Anspruch auf angemessene bauliche Veränderungen für Steckersolargeräte, und die Gemeinschaft entscheidet über die Durchführung im Rahmen ordnungsmäßiger Verwaltung. Haufe und Cleanthinking berichten, dass der Bundesgerichtshof (V ZR 29/24, 18. Juli 2
+- Für Berichte, Vonovia und LEG Immobilien betrieben Programme mit gemeinsamen Zielen von über 50.000 Steckersolargeräten, hat PromptQuorum keine Primärquelle gefunden. Behandeln Sie solche Zahlen als unbestätigt. Belegt ist, dass Vonovia im Januar 2026 nach einer von der Deutschen Umwelthilfe unterst
+- Ja, überwiegend auf Ebene der Amtsgerichte, und das Bild ist gemischt. Das Amtsgericht Hamburg-Wandsbek gab einem Mieter gegen vage Haftungsbedenken recht, während das Amtsgericht Köln (13. Dezember 2024, Az. 208 C 460/23) und das Amtsgericht Dresden (18. Mai 2026, Az. 143 C 1125/25) den Vermietern 
+- Darf eine Wohnungsgenossenschaft ein Balkonkraftwerk wegen der Optik verbieten?
+- Nicht allein wegen der Optik, so der Bundesgerichtshof. Im Urteil vom 25. November 2026 (VIII ZR 248/25), wie in der Pressemitteilung Nr. 226/2026 beschrieben, rechtfertigte eine veränderte Optik allein keinen Rückbau nach § 554 BGB; das wird im Einzelfall beurteilt, und ein Genossenschaftsbeschluss
+- Was können Wohnungseigentümer tun, wenn die Eigentümergemeinschaft ablehnt?
+- Laut Gesetzestext (am 22. Dezember 2026 gelesen) erlaubt § 44 Abs. 1 Satz 2 WEG einem Gericht, einen erforderlichen, aber nicht gefassten Beschluss selbst zu fassen. Ob dieser Weg im Einzelfall passt, ist eine Rechtsfrage; Haufe und Cleanthinking berichten außerdem über das BGH-Urteil V ZR 29/24 zu 
+- **Desde octubre de 2024, inquilinos (§ 554 BGB) y copropietarios (§ 20 WEG) en Alemania pueden exigir permiso para instalar energía solar enchufable. En un caso de cooperativa, el Tribunal Supremo Federal sostuvo el 25 de noviembre de 2026 que el aspecto por sí solo no justifica retirarla.**
+- El Tribunal Supremo Federal (VIII ZR 248/25, 25 de noviembre de 2026) sostuvo, en un caso de cooperativa de vivienda, que un aspecto modificado no justifica por sí solo la retirada; se valora caso por caso (nota de prensa del BGH n.º 226/2026)
+- El 25 de noviembre de 2026, el Tribunal Supremo Federal (VIII ZR 248/25) sostuvo, en un caso de cooperativa de vivienda, que un inquilino con derecho según el § 554 BGB no puede ser obligado a retirar una instalación enchufable solo porque se vea distinta de lo que la cooperativa había permitido; se
+- La directiva europea de edificios no obliga a los arrendadores a instalar energía solar enchufable, y PromptQuorum no encontró ninguna fuente primaria sobre los informes de programas de arrendadores con más de 50.000 unidades.
+- **Desde el 17 de octubre de 2024, la ley alemana incluye los dispositivos solares plug-in entre las medidas que inquilinos y copropietarios pueden exigir.** El § 554 apdo. 1 BGB permite al inquilino pedir al arrendador que autorice modificaciones estructurales destinadas a generar electricidad con d
+- **§ 20 (2) n.º 5 WEG da a cada copropietario el mismo tipo de derecho.** La comunidad decide sobre la ejecución dentro de una administración adecuada. Haufe señala que el consentimiento ya no puede denegarse sin un motivo fundado, que propietarios y arrendadores conservan voz en cómo se monta el equ
+- PromptQuorum no encontró ninguna fuente primaria sobre los informes de que Vonovia y LEG Immobilien llevan programas con objetivos conjuntos de más de 50.000 dispositivos plug-in, ni sobre programas institucionales «emergentes» en los Países Bajos, Austria y Francia. Trata estas cifras como no confi
+- **El 17 de septiembre de 2026 la DUH anunció que había presentado ante el Oberlandesgericht Hamm una demanda de cesación contra el acuerdo de autorización estándar de Vonovia («Gestattungsvereinbarung»); en esa fecha no se había informado de ninguna sentencia.** Según la DUH, los inquilinos con toma
+- **El 25 de noviembre de 2026, el Tribunal Supremo Federal (BGH, VIII ZR 248/25) sostuvo que una cooperativa de vivienda no puede obligar a un inquilino a retirar una instalación enchufable solo porque se vea distinta de lo que la cooperativa había permitido.** Según la nota de prensa del BGH n.º 226
+- **Qué debe incluir una solicitud y cómo cuenta la potencia la Agencia Federal de Redes.** La guía de Immowelt (actualizada el 27 de agosto de 2026) menciona una ficha técnica, un croquis de montaje y un justificante de seguro como documentos habituales de una solicitud y aconseja instalar solo tras 
+- **En principio, las empresas de vivienda son para fabricantes e instaladores un canal de venta distinto del comercio minorista para consumidores:** los acuerdos marco y los pedidos al por mayor podrían suponer pedidos mayores y más duraderos. En las fuentes que PromptQuorum leyó, sin embargo, la vía
+- https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026226.html
+- Bundesgerichtshof — nota de prensa n.º 226/2026 (25 de noviembre de 2026)
+- Sentencia VIII ZR 248/25: cooperativa de vivienda, derecho del inquilino según el § 554 BGB, aspecto de una instalación enchufable
+- https://recht.bund.de/bgbl/1/2024/306/VO.html
+- Bundesgesetzblatt 2024 I n.º 306
+- Promulgación de la ley del 10 de octubre de 2024 (publicada el 16 de octubre de 2024)
+- https://www.gesetze-im-internet.de/woeigg/__44.html
+- § 44 WEG — Gesetze im Internet
+- Texto de la ley: el tribunal puede adoptar un acuerdo necesario que no se aprobó (apdo. 1, frase 2)
+- https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html
+- Bundesnetzagentur — preguntas frecuentes sobre energía solar de balcón (versión del 21 de febrero de 2025)
+- Registro en el Marktstammdatenregister, sin aviso al operador de red, potencia máxima ajustable del inversor
+- https://www.immowelt.de/ratgeber/news/balkonkraftwerk-2026-was-bei-vermieter-schuko-stecker-und-800-watt-gilt
+- Immowelt — guía sobre energía solar de balcón y arrendador (actualizada el 27 de agosto de 2026)
+- Documentos habituales de una solicitud y cómo dirigirse al arrendador
+- https://www.pv-magazine.de/2026/12/10/bundestag-stimmt-eeg-novelle-und-netzanschlusspaket-zu/
+- pv magazine — el Bundestag aprueba la reforma de la EEG (10 de diciembre de 2026)
+- Artículo sobre la votación de la reforma de la EEG y del paquete de conexión a la red
+- § 20 (2) n.º 5 WEG da a cada propietario derecho a reformas estructurales adecuadas para equipos solares enchufables, y la comunidad decide sobre la ejecución dentro de una administración adecuada. Haufe y Cleanthinking informan de que el Tribunal Supremo Federal (V ZR 29/24, 18 de julio de 2025) pe
+- PromptQuorum no encontró ninguna fuente primaria sobre los informes de que Vonovia y LEG Immobilien llevan programas con objetivos conjuntos de más de 50.000 dispositivos plug-in. Trata estas cifras como no confirmadas. Lo documentado es que Vonovia aceptó sin reservas la instalación de un inquilino
+- Sí, sobre todo en juzgados locales, y el panorama es mixto. El Amtsgericht Hamburg-Wandsbek dio la razón a un inquilino frente a objeciones vagas de responsabilidad, mientras que el Amtsgericht Köln (13 de diciembre de 2024, Az. 208 C 460/23) y el Amtsgericht Dresden (18 de mayo de 2026, Az. 143 C 1
+- ¿Puede una cooperativa de vivienda rechazar una instalación de balcón por su aspecto?
+- No solo por el aspecto, según el Tribunal Supremo Federal. En la sentencia del 25 de noviembre de 2026 (VIII ZR 248/25), tal como describe la nota de prensa n.º 226/2026, un aspecto modificado no justificó por sí solo la retirada conforme al § 554 BGB; se valora caso por caso, y un acuerdo de la coo
+- ¿Qué pueden hacer los copropietarios si la comunidad se niega?
+- Según el texto de la ley (leído el 22 de diciembre de 2026), el § 44 (1) frase 2 WEG permite a un tribunal adoptar un acuerdo necesario que no se aprobó. Si esa vía encaja en un caso concreto es una cuestión jurídica; Haufe y Cleanthinking informan además de la sentencia del BGH V ZR 29/24 sobre ins
+- **Depuis octobre 2024, les locataires (§ 554 BGB) et les copropriétaires (§ 20 WEG) en Allemagne peuvent exiger l\'autorisation d\'installer du solaire enfichable. Dans une affaire de coopérative, la Cour fédérale de justice a jugé le 25 novembre 2026 qu\'un aspect modifié ne justifie pas seul la dé
+- La Cour fédérale de justice (VIII ZR 248/25, 25 novembre 2026) a jugé, dans une affaire de coopérative d\'habitation, qu\'un aspect modifié ne justifie pas à lui seul la dépose ; l\'appréciation se fait au cas par cas (communiqué BGH n° 226/2026)
+- Le 25 novembre 2026, la Cour fédérale de justice (VIII ZR 248/25) a jugé, dans une affaire de coopérative d\'habitation, qu\'un locataire disposant d\'un droit au titre du § 554 BGB ne peut pas être contraint de déposer une installation enfichable au seul motif qu\'elle a un autre aspect que celui a
+- La directive européenne sur les bâtiments n\'oblige pas les bailleurs à installer du solaire plug-in, et PromptQuorum n\'a trouvé aucune source primaire pour les annonces de programmes de bailleurs de plus de 50 000 unités.
+- **Depuis le 17 octobre 2024, le droit allemand range les appareils solaires plug-in parmi les mesures que locataires et copropriétaires peuvent exiger.** Le § 554 al. 1 BGB permet au locataire de demander au bailleur d\'autoriser des modifications structurelles servant à la production d\'électricité
+- **Le § 20 (2) n° 5 WEG donne à chaque copropriétaire un droit de même nature.** La copropriété décide de la mise en œuvre dans le cadre d\'une gestion régulière. Haufe indique que le consentement ne peut plus être refusé sans motif sérieux, que propriétaires et bailleurs gardent leur mot à dire sur 
+- PromptQuorum n\'a trouvé aucune source primaire pour les informations selon lesquelles Vonovia et LEG Immobilien mèneraient des programmes avec des objectifs cumulés de plus de 50 000 appareils plug-in, ni pour des programmes institutionnels « émergents » aux Pays-Bas, en Autriche et en France. Cons
+- **Le 17 septembre 2026, la DUH a annoncé avoir engagé devant l\'Oberlandesgericht Hamm une action en cessation contre l\'accord d\'autorisation type de Vonovia (« Gestattungsvereinbarung ») ; aucune décision n\'avait été rapportée à cette date.** Selon la DUH, les locataires disposant d\'une prise e
+- **Le 25 novembre 2026, la Cour fédérale de justice (BGH, VIII ZR 248/25) a jugé qu\'une coopérative d\'habitation ne peut pas contraindre un locataire à déposer une installation enfichable au seul motif qu\'elle a un autre aspect que celui autorisé par la coopérative.** Selon le communiqué de presse
+- **Contenu d\'une demande et comptage de la puissance par l\'Agence fédérale des réseaux.** Le guide d\'Immowelt (mis à jour le 27 août 2026) cite une fiche technique, un croquis de fixation et une preuve d\'assurance comme pièces usuelles d\'une demande et conseille de n\'installer qu\'après autoris
+- **En principe, les organismes de logement constituent pour les fabricants et les installateurs un canal de vente différent de la vente au détail aux particuliers :** des accords-cadres et des commandes groupées pourraient signifier des commandes plus importantes et plus durables. Dans les sources lu
+- https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026226.html
+- Bundesgerichtshof — communiqué n° 226/2026 (25 novembre 2026)
+- Arrêt VIII ZR 248/25 : coopérative d\'habitation, droit du locataire au titre du § 554 BGB, aspect d\'une installation enfichable
+- https://recht.bund.de/bgbl/1/2024/306/VO.html
+- Bundesgesetzblatt 2024 I n° 306
+- Promulgation de la loi du 10 octobre 2024 (publiée le 16 octobre 2024)
+- https://www.gesetze-im-internet.de/woeigg/__44.html
+- § 44 WEG — Gesetze im Internet
+- Texte de loi : le tribunal peut adopter une décision nécessaire non prise (al. 1, phrase 2)
+- https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html
+- Bundesnetzagentur — FAQ sur le solaire de balcon (version du 21 février 2025)
+- Enregistrement au Marktstammdatenregister, pas de déclaration au gestionnaire de réseau, puissance maximale réglable de l\'onduleur
+- https://www.immowelt.de/ratgeber/news/balkonkraftwerk-2026-was-bei-vermieter-schuko-stecker-und-800-watt-gilt
+- Immowelt — guide sur le solaire de balcon et le bailleur (mis à jour le 27 août 2026)
+- Pièces usuelles d\'une demande et démarche auprès du bailleur
+- https://www.pv-magazine.de/2026/12/10/bundestag-stimmt-eeg-novelle-und-netzanschlusspaket-zu/
+- pv magazine — le Bundestag adopte la réforme de l\'EEG (10 décembre 2026)
+- Article sur le vote de la réforme de l\'EEG et du paquet de raccordement au réseau
+- Le § 20 (2) n° 5 WEG donne à chaque copropriétaire droit à des modifications structurelles adaptées pour des appareils solaires enfichables, et la copropriété décide de la mise en œuvre dans le cadre d\'une gestion régulière. Haufe et Cleanthinking rapportent que la Cour fédérale de justice (V ZR 29
+- PromptQuorum n\'a trouvé aucune source primaire pour les informations selon lesquelles Vonovia et LEG Immobilien mèneraient des programmes avec des objectifs cumulés de plus de 50 000 appareils plug-in. Considérez ces chiffres comme non confirmés. Ce qui est documenté, c\'est que Vonovia a accepté s
+- Oui, surtout au niveau des tribunaux locaux, et le tableau est mitigé. L\'Amtsgericht Hamburg-Wandsbek a donné raison à un locataire face à des craintes vagues de responsabilité, tandis que l\'Amtsgericht Köln (13 décembre 2024, Az. 208 C 460/23) et l\'Amtsgericht Dresden (18 mai 2026, Az. 143 C 112
+- Une coopérative d\'habitation peut-elle refuser une installation de balcon à cause de son aspect ?
+- Pas pour le seul aspect, selon la Cour fédérale de justice. Dans l\'arrêt du 25 novembre 2026 (VIII ZR 248/25), tel que décrit dans le communiqué n° 226/2026, un aspect modifié ne justifiait pas à lui seul la dépose au titre du § 554 BGB ; l\'appréciation se fait au cas par cas, et une décision de l
+- Que peuvent faire les copropriétaires si la copropriété refuse ?
+- Selon le texte de loi (lu le 22 décembre 2026), le § 44 (1) phrase 2 WEG permet à un tribunal d\'adopter une décision nécessaire mais non prise. Savoir si cette voie convient à un cas particulier est une question juridique ; Haufe et Cleanthinking rapportent aussi l\'arrêt du BGH V ZR 29/24 sur les 
+- **2024年10月17日以降、ドイツの借主はプラグイン式ソーラー機器について貸主の同意を§ 554 BGBに基づき、区分所有者は§ 20 Abs. 2 Nr. 5 WEGに基づき求めることができます。2026年11月25日、連邦通常裁判所は住宅協同組合の事案で、外観の変化だけでは撤去を正当化しないと判断しました。**
+- 連邦通常裁判所（VIII ZR 248/25、2026年11月25日）は住宅協同組合の事案で、外観の変化だけでは撤去を正当化しないと判断しました。判断は個別事案ごとに行われます（BGHプレスリリースNr. 226/2026）
+- 2026年11月25日、連邦通常裁判所（VIII ZR 248/25）は住宅協同組合の事案で、§ 554 BGBに基づく請求権を持つ借主に対し、協同組合が許可した形と見た目が違うというだけでプラグイン式設備の撤去を強制することはできないと判断しました。判断は個別事案ごとに行われます。PromptQuorumは判決全文ではなくプレスリリースを読み取りました。
+- EUの建築物指令は貸主にプラグイン式ソーラーの設置を義務づけておらず、5万台超の貸主プログラムとする報道について、PromptQuorumは一次情報を見つけられませんでした。
+- **2024年10月17日以降、ドイツの法律はプラグイン式ソーラー機器を、借主と区分所有者が求めることのできる措置に加えています。** BGB第554条第1項は、バリアフリー、電気自動車の充電、侵入防止と並んで、プラグイン式ソーラー機器（「Steckersolargeräte」）による発電に資する構造上の変更を貸主に許可するよう求める権利を借主に認めています。借主の利益を考慮しても貸主にとって受け入れがたい変更であれば、この権利は認められません。同条第2項により、借主に不利でこれと異なる合意は無効です。借主は特別な担保の提供に同意でき、その場合はBGB第551条第3項が準用されます。この法律は
+- **§ 20 (2) Nr. 5 WEGは、各区分所有者に同種の請求権を与えています。** 実施方法は、適切な管理の範囲内で管理組合が決定します。Haufeは、正当な理由なく同意を拒否することはできなくなったこと、所有者と貸主は取り付け方法について発言権を持つこと、要求は過度であってはならないことを指摘しています。条文は決議が形式上なお必要かどうかを定めていません。HaufeとCleanthinkingは、連邦通常裁判所（BGH、2025年7月18日、V ZR 29/24）が、決議なしに設置された外から明らかに見えるプラグイン式の設備について、管理組合が撤去を求めることを認めたと報じています。
+- VonoviaとLEG Immobilienが合計5万台超のプラグイン式機器を目標とするプログラムを進めているという報道や、オランダ、オーストリア、フランスの「台頭する」機関プログラムについて、PromptQuorumは一次情報を見つけられませんでした。これらの数字は裏づけのないものとして扱ってください。
+- **2026年11月25日、連邦通常裁判所（BGH、VIII ZR 248/25）は、住宅協同組合は、協同組合が許可した形と見た目が違うというだけで、借主にプラグイン式設備の撤去を強制することはできないと判断しました。** BGHプレスリリースNr. 226/2026によると、協同組合は手すりの下に見た目を損なわない形で取り付けることに同意していましたが、借主は設備を外側に取り付けました。Amtsgericht Riesa（2024年9月27日、Az. 6 C 227/24）は協同組合の主張を認め、Landgericht Dresden（2025年8月5日、Az. 4 S 301/24）はこれ
+- **申請に含めるべき内容と、連邦ネットワーク庁の出力の数え方。** Immowelt（2026年8月27日更新）のガイドは、データシート、取り付け図、保険の証明を一般的な申請書類として挙げ、許可を得てから設置するよう勧めています。Cleanthinkingによると、区分所有者は申請を所有者集会の議題に載せます。連邦ネットワーク庁（Bundesnetzagentur）のFAQ（2025年2月21日版、2026年12月22日に読み取り）は、800 VAの上限にはインバーターに設定できる最大出力が適用され、Marktstammdatenregisterへの登録は引き続き必要だとしています。pv ma
+- **原則として、住宅会社はメーカーや施工業者にとって、一般消費者向けの小売とは別の販売チャネルです。** 基本契約や大量発注により、より大きく長期の受注になる可能性があります。ただし、PromptQuorumが読んだ情報源では、ドイツでの主な経路は依然としてBGB第554条に基づく借主からの申し出であり、貸主が設置するプログラムや台数は見つかりませんでした。住宅協同組合も一つの経路で、2026年11月25日のBGHプレスリリース（VIII ZR 248/25）によると、協同組合の借主も原則として§ 554 BGBを援用できます。日本については、[ギズモード・ジャパン](https://www.
+- https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026226.html
+- 連邦通常裁判所 — プレスリリースNr. 226/2026（2026年11月25日）
+- 判決VIII ZR 248/25：住宅協同組合、§ 554 BGBに基づく借主の請求権、プラグイン式設備の外観
+- https://recht.bund.de/bgbl/1/2024/306/VO.html
+- Bundesgesetzblatt 2024 I Nr. 306
+- 2024年10月10日の法律の公布（2024年10月16日公表）
+- https://www.gesetze-im-internet.de/woeigg/__44.html
+- § 44 WEG — Gesetze im Internet
+- 条文：裁判所は、必要だが行われなかった決議を行うことができる（第1項第2文）
+- https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html
+- Bundesnetzagentur — バルコニーソーラーFAQ（2025年2月21日版）
+- Marktstammdatenregisterへの登録、系統事業者への届出不要、インバーターの設定可能な最大出力
+- https://www.immowelt.de/ratgeber/news/balkonkraftwerk-2026-was-bei-vermieter-schuko-stecker-und-800-watt-gilt
+- Immowelt — バルコニーソーラーと貸主のガイド（2026年8月27日更新）
+- https://www.pv-magazine.de/2026/12/10/bundestag-stimmt-eeg-novelle-und-netzanschlusspaket-zu/
+- pv magazine — 連邦議会がEEG改正を可決（2026年12月10日）
+- § 20 (2) Nr. 5 WEGは、各所有者にプラグイン式ソーラー機器のための適切な構造変更を求める権利を与えており、実施方法は適切な管理の範囲内で管理組合が決定します。HaufeとCleanthinkingは、連邦通常裁判所（V ZR 29/24、2025年7月18日）が、決議なしに設置された外から明らかに見える設備について、管理組合が撤去を求めることを認めたと報じています。PromptQuorumは判決全文を読んでいませんので、管理者に確認し、設置前に決議を求めてください。
+- VonoviaとLEG Immobilienが合計5万台超のプラグイン式機器を目標とするプログラムを進めているという報道について、PromptQuorumは一次情報を見つけられませんでした。これらの数字は裏づけのないものとして扱ってください。記録されているのは、Vonoviaが2026年1月、Deutsche Umwelthilfeが支援した訴訟を受けて、アーヘンの借主の設置に留保なく同意したことです。
+- はい。主に区裁判所の段階で、結果はまちまちです。Amtsgericht Hamburg-Wandsbekは漠然とした責任上の懸念に対して借主を支持した一方、Amtsgericht Köln（2024年12月13日、Az. 208 C 460/23）とAmtsgericht Dresden（2026年5月18日、Az. 143 C 1125/25）は、設置が安全上のリスクだった事案で貸主を支持しました。DUHによるVonoviaの承諾契約への差止訴訟は、Oberlandesgericht Hammに係属中です。いずれかに依拠する前に判決全文をご確認ください。2026年11月25日には、連邦通常裁
+- 住宅協同組合は、見た目を理由にベランダ用ソーラーを拒否できますか？
+- 連邦通常裁判所によると、見た目だけを理由にはできません。2026年11月25日の判決（VIII ZR 248/25）では、プレスリリースNr. 226/2026の説明のとおり、外観の変化だけでは§ 554 BGBに基づく撤去を正当化できず、判断は個別事案ごとに行われ、外部設置に反対する協同組合の決議もその事案では請求権を妨げませんでした。PromptQuorumは判決全文ではなくプレスリリースを読み取りました。これは一般的な情報であり、法的助言ではありません。
+- 管理組合が拒否した場合、区分所有者には何ができますか？
+- 条文（2026年12月22日に読み取り）によると、§ 44 Abs. 1 Satz 2 WEGは、必要な決議が行われなかった場合に裁判所が決議を行うことを認めています。この方法が個別の事案に合うかどうかは法律上の問題です。HaufeとCleanthinkingは、決議なしの設置に関するBGH判決V ZR 29/24も報じているため、まず管理者に確認してください。これは一般的な情報であり、法的助言ではありません。
+- **2024년 10월 17일부터 독일 세입자는 § 554 BGB에 따라, 구분소유자는 § 20 Abs. 2 Nr. 5 WEG에 따라 플러그인 태양광 장치에 대한 임대인의 동의를 요구할 수 있습니다. 2026년 11월 25일 연방대법원은 주택협동조합 사건에서 외관 변화만으로는 철거를 정당화할 수 없다고 판단했습니다.**
+- 연방대법원(VIII ZR 248/25, 2026년 11월 25일)은 주택협동조합 사건에서 외관 변화만으로는 철거를 정당화할 수 없다고 판단했으며, 판단은 개별 사안별로 이루어집니다(BGH 보도자료 Nr. 226/2026)
+- 2026년 11월 25일 연방대법원(VIII ZR 248/25)은 주택협동조합 사건에서, § 554 BGB에 따른 청구권이 있는 세입자에게 협동조합이 허용한 모습과 다르다는 이유만으로 플러그인 설비의 철거를 강제할 수 없다고 판단했으며, 판단은 개별 사안별로 이루어집니다. PromptQuorum은 판결 전문이 아니라 보도자료를 읽었습니다.
+- EU 건축물 지침은 임대인에게 플러그인 태양광 설치를 의무화하지 않으며, 임대인 프로그램이 5만 대를 넘는다는 보도에 대해 PromptQuorum은 1차 출처를 찾지 못했습니다.
+- **2024년 10월 17일부터 독일 법은 플러그인 태양광 장치를 세입자와 구분소유자가 요구할 수 있는 조치에 포함합니다.** BGB 제554조 제1항은 장애인 접근성, 전기차 충전, 침입 방지와 함께, 플러그인 태양광 장치("Steckersolargeräte")를 이용한 발전에 도움이 되는 구조 변경을 허용해 달라고 세입자가 임대인에게 요구할 수 있게 합니다. 세입자의 이익을 고려하더라도 그 변경이 임대인에게 기대하기 어려우면 청구권은 성립하지 않습니다. 같은 조 제2항에 따라 세입자에게 불리하게 이와 달리 정한 합의는 무효입니다
+- **§ 20 (2) Nr. 5 WEG는 각 구분소유자에게 같은 종류의 청구권을 부여합니다.** 실행 방법은 적정한 관리의 범위 안에서 공동체가 결정합니다. Haufe는 정당한 이유 없이 동의를 거부할 수 없게 되었고, 소유자와 임대인이 설치 방식에 대해 발언권을 가지며, 요구가 과도해서는 안 된다고 지적합니다. 법 조문은 결의가 형식상 여전히 필요한지 밝히고 있지 않습니다. Haufe와 Cleanthinking은 연방대법원(BGH, 2025년 7월 18일, V ZR 29/24)이 결의 없이 설치된, 외부에서 뚜렷하게 보이는 플러그인
+- Vonovia와 LEG Immobilien이 합계 5만 대가 넘는 플러그인 장치를 목표로 한 프로그램을 운영한다는 보도나, 네덜란드·오스트리아·프랑스의 "부상하는" 기관 프로그램에 대해서는 PromptQuorum이 1차 출처를 찾지 못했습니다. 이런 수치는 근거가 없는 것으로 취급하십시오.
+- **2026년 11월 25일 연방대법원(BGH, VIII ZR 248/25)은 주택협동조합이 협동조합이 허용한 모습과 다르다는 이유만으로 세입자에게 플러그인 설비의 철거를 강제할 수 없다고 판단했습니다.** BGH 보도자료 Nr. 226/2026에 따르면 협동조합은 난간 아래에 시각적 방해 없이 설치하는 데 동의했으나 세입자는 설비를 바깥쪽에 설치했습니다. Amtsgericht Riesa(2024년 9월 27일, Az. 6 C 227/24)는 협동조합의 손을 들어주었고, Landgericht Dresden(2025년 8월 5일, A
+- **신청서에 담을 내용과 연방네트워크청이 출력을 세는 방식.** Immowelt 가이드(2026년 8월 27일 갱신)는 데이터시트, 설치 도면, 보험 증빙을 일반적인 신청 서류로 들고 허가를 받은 뒤에 설치하라고 권합니다. Cleanthinking에 따르면 구분소유자는 신청을 소유자 집회 안건에 올립니다. 연방네트워크청(Bundesnetzagentur) FAQ(2025년 2월 21일 기준, 2026년 12월 22일에 읽음)는 800 VA 한도에 인버터에 설정할 수 있는 최대 출력이 적용되며 Marktstammdatenregister
+- **원칙적으로 주택협회는 제조사와 설치업체에 일반 소비자 소매와는 다른 판매 채널입니다.** 기본 계약과 대량 주문은 더 크고 장기적인 주문을 뜻할 수 있습니다. 다만 PromptQuorum이 읽은 출처에서 독일의 주된 경로는 여전히 BGB 제554조에 따른 세입자의 요청이며, 임대인이 설치하는 프로그램이나 대수는 찾지 못했습니다. 주택협동조합도 또 하나의 경로로, 2026년 11월 25일 BGH 보도자료(VIII ZR 248/25)에 따르면 협동조합 세입자도 원칙적으로 § 554 BGB를 원용할 수 있습니다. 한국에 대해서는 [E
+- https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026226.html
+- 연방대법원 — 보도자료 Nr. 226/2026(2026년 11월 25일)
+- 판결 VIII ZR 248/25: 주택협동조합, § 554 BGB에 따른 세입자의 청구권, 플러그인 설비의 외관
+- https://recht.bund.de/bgbl/1/2024/306/VO.html
+- Bundesgesetzblatt 2024 I Nr. 306
+- 2024년 10월 10일 법률의 공포(2024년 10월 16일 공표)
+- https://www.gesetze-im-internet.de/woeigg/__44.html
+- § 44 WEG — Gesetze im Internet
+- 법 조문: 법원은 필요하지만 이루어지지 않은 결의를 대신할 수 있음(제1항 제2문)
+- https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html
+- Bundesnetzagentur — 발코니 태양광 FAQ(2025년 2월 21일 기준)
+- Marktstammdatenregister 등록, 계통 운영자 신고 불필요, 인버터의 설정 가능한 최대 출력
+- https://www.immowelt.de/ratgeber/news/balkonkraftwerk-2026-was-bei-vermieter-schuko-stecker-und-800-watt-gilt
+- Immowelt — 발코니 태양광과 임대인 가이드(2026년 8월 27일 갱신)
+- 일반적인 신청 서류와 임대인에게 접근하는 방법
+- https://www.pv-magazine.de/2026/12/10/bundestag-stimmt-eeg-novelle-und-netzanschlusspaket-zu/
+- pv magazine — 연방의회, EEG 개정안 가결(2026년 12월 10일)
+- EEG 개정안과 계통 연결 패키지 표결에 관한 기사
+- Vonovia와 LEG Immobilien이 합계 5만 대가 넘는 플러그인 장치를 목표로 한 프로그램을 운영한다는 보도에 대해서는 PromptQuorum이 1차 출처를 찾지 못했습니다. 이런 수치는 근거가 없는 것으로 취급하십시오. 기록으로 남아 있는 것은 Vonovia가 2026년 1월 독일환경지원이 지원한 소송 이후 아헨 세입자의 설치에 유보 없이 동의했다는 점입니다.
+- 네, 주로 지방법원 수준이며 결과는 엇갈립니다. Amtsgericht Hamburg-Wandsbek은 막연한 책임 우려에 맞서 세입자의 손을 들어 주었고, Amtsgericht Köln(2024년 12월 13일, Az. 208 C 460/23)과 Amtsgericht Dresden(2026년 5월 18일, Az. 143 C 1125/25)은 설치가 안전상 위험이었던 사건에서 임대인의 손을 들어 주었습니다. DUH가 Vonovia의 허가 계약에 대해 제기한 금지 소송은 Oberlandesgericht Hamm에 계류 중입니다. 어느 
+- 주택협동조합은 외관을 이유로 발코니 태양광을 거부할 수 있나요?
+- 연방대법원에 따르면 외관만을 이유로는 안 됩니다. 2026년 11월 25일 판결(VIII ZR 248/25)에서, 보도자료 Nr. 226/2026이 설명하는 바로는 외관 변화만으로는 § 554 BGB에 따른 철거를 정당화할 수 없었고, 이는 개별 사안별로 판단하며, 외부 설치에 반대하는 협동조합 결의도 그 사건에서는 청구권을 막지 못했습니다. PromptQuorum은 판결 전문이 아니라 보도자료를 읽었습니다. 이는 일반 정보이며 법률 자문이 아닙니다.
+- 공동체가 거부하면 구분소유자는 무엇을 할 수 있나요?
+- 법 조문(2026년 12월 22일에 읽음)에 따르면 § 44 Abs. 1 Satz 2 WEG는 필요한 결의가 이루어지지 않은 경우 법원이 결의를 대신하도록 허용합니다. 이 경로가 개별 사안에 맞는지는 법적 판단의 문제이며, Haufe와 Cleanthinking은 결의 없는 설치에 관한 BGH 판결 V ZR 29/24도 보도하므로 먼저 관리자에게 문의하시기 바랍니다. 이는 일반 정보이며 법률 자문이 아닙니다.
+- **Desde outubro de 2024, inquilinos (§ 554 BGB) e condôminos (§ 20 WEG) na Alemanha podem exigir autorização para instalar energia solar plug-in. Em um caso de cooperativa, o Tribunal Federal de Justiça decidiu em 25 de novembro de 2026 que a aparência, sozinha, não justifica a remoção.**
+- O Tribunal Federal de Justiça (VIII ZR 248/25, 25 de novembro de 2026) decidiu, em um caso de cooperativa habitacional, que uma aparência alterada não justifica sozinha a remoção; a análise é feita caso a caso (comunicado de imprensa do BGH n.º 226/2026)
+- Em 25 de novembro de 2026, o Tribunal Federal de Justiça (VIII ZR 248/25) decidiu, em um caso de cooperativa habitacional, que um inquilino com direito conforme o § 554 BGB não pode ser obrigado a remover um sistema plug-in apenas porque ele parece diferente do que a cooperativa havia permitido; a a
+- A diretiva europeia de edifícios não obriga os locadores a instalar energia solar plug-in, e a PromptQuorum não encontrou fonte primária para relatos de programas de locadores com mais de 50.000 unidades.
+- **Desde 17 de outubro de 2024, a lei alemã inclui dispositivos solares plug-in entre as medidas que inquilinos e condôminos podem exigir.** O § 554 (1) BGB permite ao inquilino pedir ao locador que autorize alterações estruturais destinadas à geração de eletricidade por dispositivos solares plug-in 
+- **O § 20 (2) n.º 5 WEG dá a cada condômino o mesmo tipo de direito.** O condomínio decide sobre a execução dentro de uma administração regular. A Haufe observa que o consentimento não pode mais ser recusado sem motivo justo, que proprietários e locadores mantêm voz sobre a forma de fixação e que as 
+- A PromptQuorum não encontrou fonte primária para relatos de que a Vonovia e a LEG Immobilien executam programas com metas somadas acima de 50.000 dispositivos plug-in, nem para programas institucionais «emergentes» nos Países Baixos, na Áustria e na França. Trate esses números como não confirmados.
+- **Em 17 de setembro de 2026, a DUH anunciou ter ajuizado no Oberlandesgericht Hamm uma ação inibitória contra o acordo de autorização padrão da Vonovia («Gestattungsvereinbarung»); nenhuma decisão havia sido relatada nessa data.** Segundo a DUH, inquilinos com tomada externa precisam assinar o acord
+- **Em 25 de novembro de 2026, o Tribunal Federal de Justiça (BGH, VIII ZR 248/25) decidiu que uma cooperativa habitacional não pode obrigar um inquilino a remover um sistema plug-in apenas porque ele parece diferente do que a cooperativa havia permitido.** Segundo o comunicado de imprensa do BGH n.º 
+- **O que um pedido deve conter e como a Agência Federal de Redes conta a potência.** O guia da Immowelt (atualizado em 27 de agosto de 2026) cita ficha técnica, croqui de fixação e comprovante de seguro como documentos habituais de um pedido e aconselha instalar só após a autorização; segundo a Clean
+- **Em princípio, as empresas de habitação são para fabricantes e instaladores um canal de venda diferente do varejo ao consumidor:** acordos-quadro e pedidos em grande volume poderiam significar pedidos maiores e mais duradouros. Nas fontes que a PromptQuorum leu, porém, o caminho principal na Aleman
+- https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026226.html
+- Bundesgerichtshof — comunicado de imprensa n.º 226/2026 (25 de novembro de 2026)
+- Decisão VIII ZR 248/25: cooperativa habitacional, direito do inquilino conforme o § 554 BGB, aparência de um sistema plug-in
+- https://recht.bund.de/bgbl/1/2024/306/VO.html
+- Bundesgesetzblatt 2024 I n.º 306
+- Promulgação da lei de 10 de outubro de 2024 (publicada em 16 de outubro de 2024)
+- https://www.gesetze-im-internet.de/woeigg/__44.html
+- § 44 WEG — Gesetze im Internet
+- Texto da lei: o tribunal pode adotar uma deliberação necessária não aprovada (par. 1, frase 2)
+- https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html
+- Bundesnetzagentur — perguntas frequentes sobre energia solar de varanda (versão de 21 de fevereiro de 2025)
+- Registro no Marktstammdatenregister, sem aviso à operadora de rede, maior potência ajustável do inversor
+- https://www.immowelt.de/ratgeber/news/balkonkraftwerk-2026-was-bei-vermieter-schuko-stecker-und-800-watt-gilt
+- Immowelt — guia sobre energia solar de varanda e locador (atualizado em 27 de agosto de 2026)
+- Documentos habituais de um pedido e como abordar o locador
+- https://www.pv-magazine.de/2026/12/10/bundestag-stimmt-eeg-novelle-und-netzanschlusspaket-zu/
+- pv magazine — Bundestag aprova a reforma da EEG (10 de dezembro de 2026)
+- Matéria sobre a votação da reforma da EEG e do pacote de conexão à rede
+- O § 20 (2) n.º 5 WEG dá a cada proprietário direito a alterações estruturais adequadas para equipamentos solares plug-in, e o condomínio decide sobre a execução dentro de uma administração regular. Haufe e Cleanthinking relatam que o Tribunal Federal de Justiça (V ZR 29/24, 18 de julho de 2025) perm
+- A PromptQuorum não encontrou fonte primária para relatos de que a Vonovia e a LEG Immobilien executam programas com metas somadas acima de 50.000 dispositivos plug-in. Trate esses números como não confirmados. O que está documentado é que a Vonovia concordou sem reservas com a instalação de um inqui
+- Sim, sobretudo em tribunais locais, e o quadro é misto. O Amtsgericht Hamburg-Wandsbek deu razão a um inquilino contra preocupações vagas de responsabilidade, enquanto o Amtsgericht Köln (13 de dezembro de 2024, Az. 208 C 460/23) e o Amtsgericht Dresden (18 de maio de 2026, Az. 143 C 1125/25) deram 
+- Uma cooperativa habitacional pode recusar um sistema de varanda por causa da aparência?
+- Não apenas pela aparência, segundo o Tribunal Federal de Justiça. Na decisão de 25 de novembro de 2026 (VIII ZR 248/25), como descrita no comunicado de imprensa n.º 226/2026, uma aparência alterada não justificou sozinha a remoção conforme o § 554 BGB; a análise é feita caso a caso, e uma deliberaçã
+- O que os condôminos podem fazer se o condomínio recusar?
+- Segundo o texto da lei (lido em 22 de dezembro de 2026), o § 44 (1) frase 2 WEG permite que um tribunal adote uma deliberação necessária que não foi aprovada. Se esse caminho serve a um caso concreto é uma questão jurídica; Haufe e Cleanthinking relatam ainda a decisão do BGH V ZR 29/24 sobre instal
+- **自2024年10月17日起，德国租户可依据BGB第554条要求房东同意安装插拔式光伏设备，业主依据WEG第20条第2款第5项享有类似权利。2026年11月25日，联邦最高法院在一宗住房合作社案件中认定，外观变化本身不足以证明拆除有理。**
+- 联邦最高法院（VIII ZR 248/25，2026年11月25日）在一宗住房合作社案件中认定，外观变化本身不足以证明拆除有理；由法院逐案判断（BGH新闻稿Nr. 226/2026）
+- 2026年11月25日，联邦最高法院（VIII ZR 248/25）在一宗住房合作社案件中认定，对享有BGB第554条请求权的租户，不能仅因插拔式设备的外观与合作社许可的不同就强制其拆除；由法院逐案判断。PromptQuorum阅读了新闻稿，而非判决全文。
+- 欧盟建筑指令并不要求房东安装插拔式光伏，关于房东计划达到5万套以上的报道，PromptQuorum没有找到一手来源。
+- **自2024年10月17日起，德国法律将插拔式光伏设备列入租户和业主可以要求的措施。** BGB第554条第1款允许租户要求房东同意有助于通过插拔式光伏设备（“Steckersolargeräte”）发电的建筑改动，与无障碍改造、电动汽车充电和防盗措施并列。如果在权衡租户利益后该改动对房东仍不可合理期待，则请求权不成立。BGB第554条第2款规定，对租户不利且与该规定不一致的约定无效。租户可以同意提供特别担保，此时准用BGB第551条第3款。该法于2024年10月16日刊载于Bundesgesetzblatt 2024 I Nr. 306，据Haufe、Cleanthinking和Recor
+- **§ 20 (2) Nr. 5 WEG赋予每位业主同类的请求权。** 如何实施由业主团体在正当管理范围内决定。Haufe指出，同意不能再无正当理由被拒绝，业主和房东对设备的安装方式仍有发言权，且要求不得过分。法条本身并未说明是否仍须形式上的决议；Haufe和Cleanthinking报道称，联邦最高法院（BGH，2025年7月18日，V ZR 29/24）允许业主团体要求拆除一套未经决议安装、从外部明显可见的插拔式设备。PromptQuorum未阅读判决全文，也没有关于适用哪一版本法律的一手来源，因此请先询问物业管理人，并在安装前申请决议。根据WEG第44条第1款第2句，对于必要但未作出的决
+- 对于“Vonovia和LEG Immobilien开展了合计目标超过5万套插拔式设备的计划”，以及荷兰、奥地利和法国“正在兴起”的机构计划等报道，PromptQuorum没有找到一手来源。请将这些数字视为未经证实。
+- **2026年9月17日，DUH宣布已就Vonovia的标准许可协议（“Gestattungsvereinbarung”）向Oberlandesgericht Hamm提起禁令之诉；截至当日尚无判决的报道。** 据DUH称，有室外插座的租户必须签署该协议并接受现场检查，承担发现缺陷的费用，并免除Vonovia的责任；对于没有室外插座的租户，原则上不允许在室内钻孔或布线。以上是DUH对Vonovia条件的描述；PromptQuorum未找到Vonovia就该诉讼发表的声明。
+- **2026年11月25日，联邦最高法院（BGH，VIII ZR 248/25）认定，住房合作社不能仅因租户安装的插拔式设备外观与合作社许可的不同，就强制其拆除。** 据BGH新闻稿Nr. 226/2026，合作社曾同意将设备装在栏杆下方且不影响外观，租户却将设备装在外侧；Amtsgericht Riesa（2024年9月27日，Az. 6 C 227/24）支持合作社，Landgericht Dresden（2025年8月5日，Az. 4 S 301/24）撤销了该判决，BGH驳回了合作社的上告。据新闻稿，由于租户享有BGB第554条第1款第1句的请求权，拆除要求受BGB第242条阻却；外观
+- **申请应包含的内容，以及联邦网络局如何计算功率。** Immowelt的指南（2026年8月27日更新）将数据表、安装草图和保险证明列为常见的申请材料，并建议获得许可后再安装；据Cleanthinking，业主将申请列入业主大会议程。联邦网络局（Bundesnetzagentur）的常见问题解答（2025年2月21日版本，2026年12月22日阅读）指出，800 VA上限按逆变器可设定的最高功率计算，仍须在Marktstammdatenregister登记。据pv magazine（2026年12月10日），联邦议院通过了EEG修正案（报道未提及插拔式光伏），因此请在依赖EEG第8条第5a款
+- **原则上，住房协会对制造商和安装商来说是不同于消费者零售的销售渠道：** 框架协议和批量订单可能意味着更大、更长期的订单。但在PromptQuorum阅读的来源中，德国的主要途径仍是租户依据BGB第554条提出的申请，PromptQuorum没有找到由房东安装的计划或具体数量。住房合作社是另一条途径：据BGH于2026年11月25日发布的新闻稿（VIII ZR 248/25），合作社租户原则上同样可以援引BGB第554条。
+- https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026226.html
+- 联邦最高法院 — 新闻稿Nr. 226/2026（2026年11月25日）
+- 判决VIII ZR 248/25：住房合作社、租户依据BGB第554条的请求权、插拔式设备的外观
+- https://recht.bund.de/bgbl/1/2024/306/VO.html
+- Bundesgesetzblatt 2024 I Nr. 306
+- 2024年10月10日法律的公布（2024年10月16日发布）
+- https://www.gesetze-im-internet.de/woeigg/__44.html
+- WEG第44条 — Gesetze im Internet
+- 法条文本：法院可以作出必要但未作出的决议（第1款第2句）
+- https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html
+- Bundesnetzagentur — 阳台光伏常见问题（2025年2月21日版本）
+- Marktstammdatenregister登记、无需通知电网运营商、逆变器可设定的最高功率
+- https://www.immowelt.de/ratgeber/news/balkonkraftwerk-2026-was-bei-vermieter-schuko-stecker-und-800-watt-gilt
+- Immowelt — 阳台光伏与房东指南（2026年8月27日更新）
+- https://www.pv-magazine.de/2026/12/10/bundestag-stimmt-eeg-novelle-und-netzanschlusspaket-zu/
+- pv magazine — 联邦议院通过EEG修正案（2026年12月10日）
+- § 20 (2) Nr. 5 WEG赋予每位业主就插拔式光伏设备要求适当结构改动的请求权，如何实施由业主团体在正当管理范围内决定。Haufe和Cleanthinking报道称，联邦最高法院（V ZR 29/24，2025年7月18日）允许业主团体要求拆除一套未经决议安装、从外部明显可见的设备。PromptQuorum未阅读判决全文，因此请先询问物业管理人，并在安装前申请决议。
+- 对于“Vonovia和LEG Immobilien开展了合计目标超过5万套插拔式设备的计划”的报道，PromptQuorum没有找到一手来源。请将这些数字视为未经证实。有记录的是：2026年1月，在德国环境援助组织支持的诉讼之后，Vonovia无保留同意了亚琛一名租户的安装。
+- 审理过，主要在地方法院，结果不一。Amtsgericht Hamburg-Wandsbek在面对含糊的责任顾虑时支持了租户，而Amtsgericht Köln（2024年12月13日，Az. 208 C 460/23）和Amtsgericht Dresden（2026年5月18日，Az. 143 C 1125/25）在安装构成安全风险时支持了房东。DUH针对Vonovia许可协议的禁令之诉正在Oberlandesgericht Hamm审理。依赖任何一项前请核对判决全文。2026年11月25日，联邦最高法院（VIII ZR 248/25）在一宗住房合作社案件中认定，外观变化本身不足以证明拆除有
+- 据联邦最高法院，不能仅因外观拒绝。在2026年11月25日的判决（VIII ZR 248/25）中，据新闻稿Nr. 226/2026的描述，外观变化本身不足以根据BGB第554条证明拆除有理，须逐案判断；合作社反对外部安装的决议在该案中也未使请求权落空。PromptQuorum阅读了新闻稿，而非判决全文。以上是一般性信息，不构成法律意见。
+- 据法条文本（2026年12月22日阅读），WEG第44条第1款第2句允许法院自行作出必要但未作出的决议。这一途径是否适合具体个案属于法律问题；Haufe和Cleanthinking还报道了BGH关于未经决议安装的判决V ZR 29/24，因此请先询问物业管理人。以上是一般性信息，不构成法律意见。
