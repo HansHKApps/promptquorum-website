@@ -1490,3 +1490,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/power-local-llm/pajdo-review,2576,3705,1362,233,52.9,9.0,0,7cd29941e,b39c90051
 2026-12-22,batch3,/prompt-engineering/prompt-engineering-for-developers-workflow,2286,2880,657,63,28.7,2.8,0,7cd29941e,9486f40e3
 2026-12-22,batch3,/prompt-bites/local-ai-trend-frontier-desktop-ai,2739,3654,1228,313,44.8,11.4,1,a144ec88d,0eaba707c
+2026-12-22,batch3,/prompt-bites/local-ai-trend-hybrid-local-cloud-routing,1621,2535,1238,324,76.4,20.0,1,a144ec88d,f7f95b5c5

@@ -136,7 +136,7 @@ import { article as localAiTrend2027AiPcNpuNormalization } from './articles/loca
 import { article as localAiTrend2027SmallLanguageModels } from './articles/local-ai-trend-small-language-models'
 import { article as localAiTrend2027PrivateRag } from './articles/local-ai-trend-2027-private-rag'
 import { article as localAiTrend2027FrontierDesktopAi } from './articles/local-ai-trend-frontier-desktop-ai'
-import { article as localAiTrend2027HybridLocalCloudRouting } from './articles/local-ai-trend-2027-hybrid-local-cloud-routing'
+import { article as localAiTrend2027HybridLocalCloudRouting } from './articles/local-ai-trend-hybrid-local-cloud-routing'
 import { article as localAiTrend2027AiNasHomeServer } from './articles/local-ai-trend-2027-ai-nas-home-server'
 import { article as localAiTrend2027LocalAgenticAi } from './articles/local-ai-trend-2027-local-agentic-ai'
 import { article as localAiTrend2027DataSovereigntyCompliance } from './articles/local-ai-trend-2027-data-sovereignty-compliance'
