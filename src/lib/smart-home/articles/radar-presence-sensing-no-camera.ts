@@ -178,7 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Sensor Fusion in the Smart Home](/smart-home/sensor-fusion-smart-home-2027) — combining radar with other sensor types',
+          '[Sensor Fusion in the Smart Home](/smart-home/sensor-fusion-smart-home) — combining radar with other sensor types',
           '[Local AI Security Cameras with Frigate](/smart-home/local-ai-security-camera) — the identification alternative to presence-only radar',
           '[Smart Home Privacy Risks](/smart-home/smart-home-privacy-risks) — the broader privacy context radar sensing addresses',
         ],
@@ -391,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Sensor-Fusion im Smart Home](/de/smart-home/sensor-fusion-smart-home-2027) — Radar mit anderen Sensortypen kombinieren',
+          '[Sensor-Fusion im Smart Home](/de/smart-home/sensor-fusion-smart-home) — Radar mit anderen Sensortypen kombinieren',
           '[Lokale KI-Sicherheitskameras mit Frigate](/de/smart-home/local-ai-security-camera) — die Identifikationsalternative zu reiner Präsenzerkennung per Radar',
           '[Datenschutzrisiken im Smart Home](/de/smart-home/smart-home-privacy-risks) — der breitere Datenschutzkontext, den Radarsensorik adressiert',
         ],
@@ -605,7 +605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures connexes',
         items: [
-          "[Fusion de capteurs dans la maison connectée](/fr/smart-home/sensor-fusion-smart-home-2027) — combiner le radar avec d'autres types de capteurs",
+          "[Fusion de capteurs dans la maison connectée](/fr/smart-home/sensor-fusion-smart-home) — combiner le radar avec d'autres types de capteurs",
           '[Caméras de sécurité IA locales avec Frigate](/fr/smart-home/local-ai-security-camera) — l\'alternative d\'identification au radar de présence seule',
           '[Risques pour la vie privée dans la maison connectée](/fr/smart-home/smart-home-privacy-risks) — le contexte de confidentialité plus large que la détection radar aborde',
         ],
@@ -820,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[スマートホームにおけるセンサーフュージョン](/ja/smart-home/sensor-fusion-smart-home-2027) — レーダーと他のセンサータイプの組み合わせ',
+          '[スマートホームにおけるセンサーフュージョン](/ja/smart-home/sensor-fusion-smart-home) — レーダーと他のセンサータイプの組み合わせ',
           '[Frigateを使ったローカルAIセキュリティカメラ](/ja/smart-home/local-ai-security-camera) — 在室のみのレーダーに対する識別の代替手段',
           '[スマートホームのプライバシーリスク](/ja/smart-home/smart-home-privacy-risks) — レーダー式人感検知が対応するより広いプライバシー上の文脈',
         ],
@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[智能家居中的传感器融合](/zh/smart-home/sensor-fusion-smart-home-2027) — 将雷达与其他类型的传感器结合',
+          '[智能家居中的传感器融合](/zh/smart-home/sensor-fusion-smart-home) — 将雷达与其他类型的传感器结合',
           '[使用Frigate的本地AI安防摄像头](/zh/smart-home/local-ai-security-camera) — 纯存在检测雷达的识别替代方案',
           '[智能家居隐私风险](/zh/smart-home/smart-home-privacy-risks) — 雷达存在感应所应对的更广泛隐私背景',
         ],
@@ -1247,7 +1247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Fusión de sensores en la casa inteligente](/es/smart-home/sensor-fusion-smart-home-2027) — combinar el radar con otros tipos de sensores',
+          '[Fusión de sensores en la casa inteligente](/es/smart-home/sensor-fusion-smart-home) — combinar el radar con otros tipos de sensores',
           '[Cámaras de seguridad con IA local con Frigate](/es/smart-home/local-ai-security-camera) — la alternativa de identificación al radar de solo presencia',
           '[Riesgos de privacidad en la casa inteligente](/es/smart-home/smart-home-privacy-risks) — el contexto de privacidad más amplio que aborda la detección por radar',
         ],
@@ -1459,7 +1459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Fusão de sensores na casa inteligente](/pt/smart-home/sensor-fusion-smart-home-2027) — combinando radar com outros tipos de sensores',
+          '[Fusão de sensores na casa inteligente](/pt/smart-home/sensor-fusion-smart-home) — combinando radar com outros tipos de sensores',
           '[Câmeras de segurança com IA local com Frigate](/pt/smart-home/local-ai-security-camera) — a alternativa de identificação ao radar somente de presença',
           '[Riscos de privacidade na casa inteligente](/pt/smart-home/smart-home-privacy-risks) — o contexto de privacidade mais amplo que a detecção por radar aborda',
         ],
@@ -1671,7 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[دمج المستشعرات في المنزل الذكي](/ar/smart-home/sensor-fusion-smart-home-2027) — الجمع بين الرادار وأنواع مستشعرات أخرى',
+          '[دمج المستشعرات في المنزل الذكي](/ar/smart-home/sensor-fusion-smart-home) — الجمع بين الرادار وأنواع مستشعرات أخرى',
           '[كاميرات الأمان بالذكاء الاصطناعي المحلي باستخدام Frigate](/ar/smart-home/local-ai-security-camera) — بديل التحديد لرادار الحضور فقط',
           '[مخاطر الخصوصية في المنزل الذكي](/ar/smart-home/smart-home-privacy-risks) — السياق الأوسع للخصوصية الذي يعالجه استشعار الرادار',
         ],
@@ -1885,7 +1885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 자료',
         items: [
-          '[스마트홈에서의 센서 퓨전](/ko/smart-home/sensor-fusion-smart-home-2027) — 레이더와 다른 센서 유형 결합하기',
+          '[스마트홈에서의 센서 퓨전](/ko/smart-home/sensor-fusion-smart-home) — 레이더와 다른 센서 유형 결합하기',
           '[Frigate를 활용한 로컬 AI 보안 카메라](/ko/smart-home/local-ai-security-camera) — 존재 감지만 하는 레이더의 식별 대안',
           '[스마트홈 프라이버시 위험](/ko/smart-home/smart-home-privacy-risks) — 레이더 존재 감지가 다루는 더 넓은 프라이버시 맥락',
         ],

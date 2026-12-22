@@ -159,7 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Sensor Fusion in the Smart Home](/smart-home/sensor-fusion-smart-home-2027) — the derived-signal layer this builds on',
+          '[Sensor Fusion in the Smart Home](/smart-home/sensor-fusion-smart-home) — the derived-signal layer this builds on',
           '[Run Your Smart Home on a Local LLM](/smart-home/local-llm-smart-home-complete-guide) — the reasoning layer over combined state',
           '[Connect Ollama to Home Assistant: Local AI Assistant](/smart-home/home-assistant-ollama-integration) — the entity-access integration',
           '[Small Language Models for Smart Home Control](/smart-home/local-small-language-models-smart-home) — model-size trade-offs for this kind of reasoning',
@@ -353,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Sensorfusion im Smart Home](/de/smart-home/sensor-fusion-smart-home-2027) — die Schicht abgeleiteter Signale, auf der das hier aufbaut',
+          '[Sensorfusion im Smart Home](/de/smart-home/sensor-fusion-smart-home) — die Schicht abgeleiteter Signale, auf der das hier aufbaut',
           '[Betreibe dein Smart Home mit einem lokalen LLM](/de/smart-home/local-llm-smart-home-complete-guide) — die Reasoning-Schicht über kombiniertem Zustand',
           '[Ollama mit Home Assistant verbinden: Lokaler KI-Assistent](/de/smart-home/home-assistant-ollama-integration) — die Integration für den Entitätszugriff',
           '[Small Language Models für die Smart-Home-Steuerung](/de/smart-home/local-small-language-models-smart-home) — Modellgrößen-Kompromisse für diese Art von Reasoning',
@@ -547,7 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures connexes',
         items: [
-          "[La fusion de capteurs dans la maison connectée](/fr/smart-home/sensor-fusion-smart-home-2027) — la couche de signal dérivé sur laquelle cela s'appuie",
+          "[La fusion de capteurs dans la maison connectée](/fr/smart-home/sensor-fusion-smart-home) — la couche de signal dérivé sur laquelle cela s'appuie",
           "[Faites fonctionner votre maison connectée avec un LLM local](/fr/smart-home/local-llm-smart-home-complete-guide) — la couche de raisonnement sur l'état combiné",
           '[Connecter Ollama à Home Assistant : assistant IA local](/fr/smart-home/home-assistant-ollama-integration) — l\'intégration pour l\'accès aux entités',
           '[Petits modèles de langage pour le contrôle de la maison connectée](/fr/smart-home/local-small-language-models-smart-home) — les compromis de taille de modèle pour ce type de raisonnement',
@@ -741,7 +741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[スマートホームにおけるセンサーフュージョン](/ja/smart-home/sensor-fusion-smart-home-2027) — これが基盤とする派生信号層',
+          '[スマートホームにおけるセンサーフュージョン](/ja/smart-home/sensor-fusion-smart-home) — これが基盤とする派生信号層',
           '[スマートホームをローカルLLMで動かす](/ja/smart-home/local-llm-smart-home-complete-guide) — 組み合わせた状態の上での推論層',
           '[OllamaとHome Assistantを接続：ローカルAIアシスタント](/ja/smart-home/home-assistant-ollama-integration) — エンティティアクセスの統合',
           '[スマートホーム制御のための小規模言語モデル](/ja/smart-home/local-small-language-models-smart-home) — この種の推論におけるモデルサイズのトレードオフ',
@@ -935,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[智能家居中的传感器融合](/zh/smart-home/sensor-fusion-smart-home-2027) — 本文所依赖的衍生信号层',
+          '[智能家居中的传感器融合](/zh/smart-home/sensor-fusion-smart-home) — 本文所依赖的衍生信号层',
           '[用本地LLM运行你的智能家居](/zh/smart-home/local-llm-smart-home-complete-guide) — 组合状态之上的推理层',
           '[将Ollama连接到Home Assistant：本地AI助手](/zh/smart-home/home-assistant-ollama-integration) — 实体访问集成',
           '[用于智能家居控制的小型语言模型](/zh/smart-home/local-small-language-models-smart-home) — 这类推理的模型规模权衡',
@@ -1128,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Fusión de sensores en el hogar inteligente](/es/smart-home/sensor-fusion-smart-home-2027) — la capa de señal derivada sobre la que se construye esto',
+          '[Fusión de sensores en el hogar inteligente](/es/smart-home/sensor-fusion-smart-home) — la capa de señal derivada sobre la que se construye esto',
           '[Ejecuta tu hogar inteligente con un LLM local](/es/smart-home/local-llm-smart-home-complete-guide) — la capa de razonamiento sobre el estado combinado',
           '[Conecta Ollama a Home Assistant: asistente de IA local](/es/smart-home/home-assistant-ollama-integration) — la integración de acceso a entidades',
           '[Modelos de lenguaje pequeños para el control del hogar inteligente](/es/smart-home/local-small-language-models-smart-home) — compensaciones de tamaño de modelo para este tipo de razonamiento',
@@ -1321,7 +1321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Fusão de sensores na casa inteligente](/pt/smart-home/sensor-fusion-smart-home-2027) — a camada de sinal derivado sobre a qual isso se constrói',
+          '[Fusão de sensores na casa inteligente](/pt/smart-home/sensor-fusion-smart-home) — a camada de sinal derivado sobre a qual isso se constrói',
           '[Rode sua casa inteligente com um LLM local](/pt/smart-home/local-llm-smart-home-complete-guide) — a camada de raciocínio sobre o estado combinado',
           '[Conecte o Ollama ao Home Assistant: assistente de IA local](/pt/smart-home/home-assistant-ollama-integration) — a integração de acesso a entidades',
           '[Modelos de linguagem pequenos para controle de casa inteligente](/pt/smart-home/local-small-language-models-smart-home) — trocas de tamanho de modelo para esse tipo de raciocínio',
@@ -1514,7 +1514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[دمج الحساسات في المنزل الذكي](/ar/smart-home/sensor-fusion-smart-home-2027) — طبقة الإشارة المشتقة التي يبني هذا عليها',
+          '[دمج الحساسات في المنزل الذكي](/ar/smart-home/sensor-fusion-smart-home) — طبقة الإشارة المشتقة التي يبني هذا عليها',
           '[شغّل منزلك الذكي بنموذج لغوي محلي كبير](/ar/smart-home/local-llm-smart-home-complete-guide) — طبقة التفكير فوق الحالة المجمّعة',
           '[ربط Ollama بـ Home Assistant: مساعد ذكاء اصطناعي محلي](/ar/smart-home/home-assistant-ollama-integration) — تكامل الوصول إلى الكيانات',
           '[النماذج اللغوية الصغيرة للتحكم في المنزل الذكي](/ar/smart-home/local-small-language-models-smart-home) — مفاضلات حجم النموذج لهذا النوع من التفكير',
@@ -1709,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 자료',
         items: [
-          '[스마트홈에서의 센서 퓨전](/ko/smart-home/sensor-fusion-smart-home-2027) — 이것이 기반으로 삼는 파생 신호 계층',
+          '[스마트홈에서의 센서 퓨전](/ko/smart-home/sensor-fusion-smart-home) — 이것이 기반으로 삼는 파생 신호 계층',
           '[로컬 LLM으로 스마트홈 운영하기](/ko/smart-home/local-llm-smart-home-complete-guide) — 결합된 상태 위의 추론 계층',
           '[Ollama를 Home Assistant에 연결하기: 로컬 AI 어시스턴트](/ko/smart-home/home-assistant-ollama-integration) — 엔티티 접근 통합',
           '[스마트홈 제어를 위한 소형 언어 모델](/ko/smart-home/local-small-language-models-smart-home) — 이런 종류의 추론을 위한 모델 크기 트레이드오프',
