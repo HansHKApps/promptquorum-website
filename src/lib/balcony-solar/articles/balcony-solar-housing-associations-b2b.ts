@@ -1,4 +1,4 @@
-// Slug: balcony-solar-housing-associations-b2b-2027
+// Slug: balcony-solar-housing-associations-b2b
 // BSOL-28 — Tier 5 (2027 Trends), long-tail (new B2B/landlord angle — no prior
 // coverage in the cluster), semi_annual.
 import type { Language } from "@/lib/blog/blogContent";

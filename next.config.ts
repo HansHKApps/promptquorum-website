@@ -113,6 +113,17 @@ const nextConfig: NextConfig = {
         destination: '/:lang/balcony-solar/balcony-solar-payback-worth-it',
         permanent: true,
       },
+      // Year dropped from the slug (2026-12-22): balcony-solar-housing-associations-b2b-2027 -> balcony-solar-housing-associations-b2b (all 9 locales).
+      {
+        source: '/balcony-solar/balcony-solar-housing-associations-b2b-2027',
+        destination: '/balcony-solar/balcony-solar-housing-associations-b2b',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/balcony-solar/balcony-solar-housing-associations-b2b-2027',
+        destination: '/:lang/balcony-solar/balcony-solar-housing-associations-b2b',
+        permanent: true,
+      },
       // App renamed PocketLLM Lite -> Blorple (2026-12-02): review slug pocketllm-lite-review -> blorple-review (all 9 locales).
       {
         source: '/power-local-llm/pocketllm-lite-review',
