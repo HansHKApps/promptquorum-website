@@ -459,6 +459,11 @@
     "urlSlug": "faster-whisper-review",
     "url": "/power-local-llm/faster-whisper-review"
   },
+  "voz": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voz-review",
+    "url": "/power-local-llm/voz-review"
+  },
   "piper-tts": {
     "cluster": "power-local-llm",
     "urlSlug": "piper-tts-review",
@@ -1999,6 +2004,11 @@
     "urlSlug": "wafflenote-review",
     "url": "/power-local-llm/wafflenote-review"
   },
+  "thunai-edge": {
+    "cluster": "power-local-llm",
+    "urlSlug": "thunai-edge-review",
+    "url": "/power-local-llm/thunai-edge-review"
+  },
   "vostlinx": {
     "cluster": "power-local-llm",
     "urlSlug": "vostlinx-review",
@@ -2194,6 +2204,11 @@
     "urlSlug": "docmost-review",
     "url": "/power-local-llm/docmost-review"
   },
+  "localsr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "localsr-review",
+    "url": "/power-local-llm/localsr-review"
+  },
   "mercury-cli": {
     "cluster": "power-local-llm",
     "urlSlug": "mercury-cli-review",
@@ -2218,6 +2233,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "dux-review",
     "url": "/power-local-llm/dux-review"
+  },
+  "arden": {
+    "cluster": "power-local-llm",
+    "urlSlug": "arden-review",
+    "url": "/power-local-llm/arden-review"
   },
   "openflowkit": {
     "cluster": "power-local-llm",

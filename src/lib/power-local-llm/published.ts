@@ -336,6 +336,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'voicebox-review',
   'krita-ai-diffusion-review',
   'faster-whisper-review',
+  'voz-review',
   'dograh-review',
   // exo review — 2026-09-12
   'exo-review',
@@ -871,6 +872,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'atomic-review',
   // Wafflenote review (Voice, Speech & Multimodal, bot-free meeting notes, local by default) — 2026-12-04
   'wafflenote-review',
+  'thunai-edge-review',
   'vostlinx-review',
   'outlier-review',
   // Pocketbot review (Mobile & Edge LLMs, private AI chat for iPhone and iPad) — 2026-12-05
@@ -913,10 +915,12 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'local-by-base-compute-review',
   'apfel-review',
   'docmost-review',
+  'localsr-review',
   'mercury-cli-review',
   'localbrief-review',
   'vegaflow-review',
   'localdive-review',
+  'arden-review',
   'dux-review',
   'openflowkit-review',
   'kiln-review',
