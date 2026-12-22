@@ -1410,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: '入手方法',
         content: [
-          '**TecAdRiseBotは、開発元のサイトで配布される64ビットのWindowsインストーラーと、GitHub上のソースコードで入手できます。ソースからのビルドにはターミナルとNode.jsが必要です。** GitHub Releasesにリリースとして載っているのはタグのうちv0.1.14とv0.1.15の2つだけで、インストーラー自体はtecadrise.aiで配布されています。',
+          '**TecAdRiseBotは、開発元のサイトで配布される64ビットのWindowsインストーラーと、GitHub上のソースコードで入手できます。ソースからのビルドにはターミナルとNode.jsが必要です。** GitHub Releasesにリリースとして載っているのはタグのうちv0.1.14とv0.1.15の2つだけで、インストーラー自体は[tecadrise.ai](https://tecadrise.ai)で配布されています。',
         ],
         columns: ['項目', '入手先'],
         rows: [
@@ -1435,7 +1435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': '自分のキーの実行', '費用': '利用プロバイダーが課金' },
           { '項目': 'アプリの使用量表', '費用': 'ローカルのトークン記録（請求書ではない）' },
         ],
-        note: 'PromptQuorumはCursorの現在のプラン料金を読み取れませんでした。2026年12月22日の時点で、[cursor.com/pricing](https://cursor.com/pricing)はgrok.com/pricingへリダイレクトされ、そのページにCursorの記載はありませんでした。スケジュール実行のルーティンは放置したまま多数のリクエストを送ることがあるため、開始前にご自身の使用量ダッシュボードを確認してください。grok.comは2026年11月30日に、CursorがGrok Buildになったと発表しました（[発表](https://grok.com/news/cursor-is-now-grok-build)）。TecAdRiseBotのREADMEと変更履歴は引き続きCursorの名称を使っています。',
+        note: 'PromptQuorumはCursorの現在のプラン料金を読み取れませんでした。2026年12月22日の時点で、[cursor.com/pricing](https://cursor.com/pricing)は[grok.com/pricing](https://grok.com/pricing)へリダイレクトされ、そのページにCursorの記載はありませんでした。スケジュール実行のルーティンは放置したまま多数のリクエストを送ることがあるため、開始前にご自身の使用量ダッシュボードを確認してください。grok.comは2026年11月30日に、CursorがGrok Buildになったと発表しました（[発表](https://grok.com/news/cursor-is-now-grok-build)）。TecAdRiseBotのREADMEと変更履歴は引き続きCursorの名称を使っています。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'インストーラーをダウンロードする',
-            whyItMatters: 'READMEの導入経路は、製品ページにあるWindows 10/11向け64ビットのインストーラーです。起動時に、アプリはtecadrise.aiで新しいインストーラーがないか確認します。',
+            whyItMatters: 'READMEの導入経路は、製品ページにあるWindows 10/11向け64ビットのインストーラーです。起動時に、アプリは[tecadrise.ai](https://tecadrise.ai)で新しいインストーラーがないか確認します。',
           },
           {
             title: 'キーを追加する',
@@ -1487,8 +1487,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'ローカルで動くものとホスト型へ送られるもの',
         content: [
-          '**SDKドキュメントによると、推論はローカルモードでもクラウドモードでもホスト型モデルを通ります。TecAdRiseBotサイトの「runs locally」は、モデルではなくアプリとそのファイルを指しています。** このページは現在docs.grok.comにあり、タイトルは「Grok Build TypeScript SDK」です（2026年12月22日にcursor.com/docs/sdk/typescriptがここへリダイレクトされました）。「All inference goes through Grok Build\'s hosted models in both modes」と書かれ、パッケージ名や環境変数はCURSOR_API_KEYのようにCursorの名前のままです。自分のキーを使うエージェントでは、キーを登録したプロバイダーへプロンプトが送られます。READMEはHugging Face、OpenRouter、OpenAI、Claude、NVIDIA NIMのプリセットを挙げ、変更履歴はバージョン0.1.7（2026年12月3日）でカスタムプロバイダーのプリセットを追加したと記しています。READMEにローカルモデルサーバーの記載はなく、カスタムプリセットでそれを指せるかどうかはPromptQuorumでは試していません。',
-          'READMEによると、チャットデータベース、エージェント設定、メモリ、ワークスペース、トークン表はPC上に残ります。APIキー、サンドボックストークン、制御プレーンのトークンは、Electron safeStorageで暗号化されたsecrets.binに保存されます。バージョン0.1.8の変更履歴は、OSの暗号化が使えない場合にファイルを平文で書き込まないと述べています。READMEによると、アプリは起動時にtecadrise.aiへlatest.jsonを取りに行き、新しいインストーラーがないか確認します。',
+          '**SDKドキュメントによると、推論はローカルモードでもクラウドモードでもホスト型モデルを通ります。TecAdRiseBotサイトの「runs locally」は、モデルではなくアプリとそのファイルを指しています。** このページは現在[docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript)にあり、タイトルは「Grok Build TypeScript SDK」です（2026年12月22日に[cursor.com/docs/sdk/typescript](https://cursor.com/docs/sdk/typescript)がここへリダイレクトされました）。「All inference goes through Grok Build\'s hosted models in both modes」と書かれ、パッケージ名や環境変数はCURSOR_API_KEYのようにCursorの名前のままです。自分のキーを使うエージェントでは、キーを登録したプロバイダーへプロンプトが送られます。READMEはHugging Face、OpenRouter、OpenAI、Claude、NVIDIA NIMのプリセットを挙げ、変更履歴はバージョン0.1.7（2026年12月3日）でカスタムプロバイダーのプリセットを追加したと記しています。READMEにローカルモデルサーバーの記載はなく、カスタムプリセットでそれを指せるかどうかはPromptQuorumでは試していません。',
+          'READMEによると、チャットデータベース、エージェント設定、メモリ、ワークスペース、トークン表はPC上に残ります。APIキー、サンドボックストークン、制御プレーンのトークンは、Electron safeStorageで暗号化されたsecrets.binに保存されます。バージョン0.1.8の変更履歴は、OSの暗号化が使えない場合にファイルを平文で書き込まないと述べています。READMEによると、アプリは起動時に[tecadrise.ai](https://tecadrise.ai)へlatest.jsonを取りに行き、新しいインストーラーがないか確認します。',
           '制御APIは127.0.0.1のポート8787で待ち受けます。リポジトリのdocs/control-plane.mdによると、バージョン0.1.13（2026年12月12日）以降は、ヘルスプローブを除くすべての呼び出しにロール別のBearerトークンが必要で、HostとOriginのチェックも通ります。2026年12月22日に読み取った製品ページはいまも「no auth」と述べており、リポジトリとは食い違っています。0.1.16の変更履歴には、トークン、画像処理、リダイレクトに関するセキュリティ修正が追加で並んでいます。',
           'エージェントはPC上で操作を実行できます。READMEとドキュメントは、Sandboxを使わないエージェント向けにローカルのシェルとファイルのツールを説明しています。ARCHITECTURE.mdはエージェントに自分のワークスペースにだけ書き込むよう指示していますが、これはエージェントへの指示であり、PromptQuorumが確認できた技術的な制限ではありません。任意のサンドボックスは、sandbox-mcp（MIT、リポジトリは2026年12月6日に作成）を通じてmicroVM内でコマンドを実行します。そのREADMEは前提条件をKVM付きのLinuxとしており、アプリはサーバーアドレス、TLSフィンガープリント、管理キーで接続するため、microVMはWindowsインストーラーには含まれません。sandbox-mcpが同じWindows PCで動くかどうかは、PromptQuorumでは確認していません。',
           'サイトがリンクする唯一のポリシーは、[tecadrise.ai/terms](https://tecadrise.ai/terms)にある会社の「Terms of Service & Privacy Policy」で、見出しの日付は「January 2025」で、2026年3月付のChrome拡張機能の節が別にあります。2026年12月22日の時点で、PromptQuorumはTecAdRiseBotの節を見つけられなかったため、このページはアプリのデータの流れを説明するものではありません。同ページはポーランドのWysokaにあるTecAdRiseを提供者・管理者とし、利用規約にポーランド法を適用し、苦情はポーランドのデータ保護当局（UODO）に申し立てるよう案内しています。',
@@ -1575,7 +1575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'CursorやxAIと関係がありますか?',
-            a: '製品ページは、Grok、xAI、Cursorの公式製品ではない独立したソフトウェアだと説明しています。ただしCursorの公開SDK（ドキュメントは現在docs.grok.comにあります）と、ホスト型モデルサービスのキーに依存します。',
+            a: '製品ページは、Grok、xAI、Cursorの公式製品ではない独立したソフトウェアだと説明しています。ただしCursorの公開SDK（ドキュメントは現在[docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript)にあります）と、ホスト型モデルサービスのキーに依存します。',
           },
           {
             q: 'MacやLinux版は出ますか?',

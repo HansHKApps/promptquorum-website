@@ -1475,4 +1475,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/prompt-bites/is-balcony-solar-legal-virginia,842,2539,2223,526,264.0,62.5,0,8394a2e2c,2b9aaa756
 2026-12-22,batch3,/prompt-bites/is-balcony-solar-legal-vermont,735,2332,2063,466,280.7,63.4,0,17f12a761,685c87e0c
 2026-12-22,batch3,/power-local-llm/idefics-review,3221,3477,1739,1483,54.0,46.0,0,0a829bd56,daad7cf24
-2026-12-22,batch3,/power-local-llm/tecadrisebot-review,2911,4030,2087,968,71.7,33.3,0,81de98265,c16354c5e
+2026-12-22,batch3,/power-local-llm/tecadrisebot-review,2911,4030,2087,968,71.7,33.3,0,81de98265,1bac785fb
