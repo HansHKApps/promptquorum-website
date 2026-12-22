@@ -1336,6 +1336,7 @@ const HUB_THEMES: Array<{
       'murmure-review',
       'voicetypr-review',
       'affine-review',
+      'pinokio-review',
       'scrypted-review',
       'openvoiceos-review',
       'best-local-tts-mac',
