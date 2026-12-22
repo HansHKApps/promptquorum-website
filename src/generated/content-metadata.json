@@ -5114,7 +5114,7 @@
       "images": []
     },
     "pe-for-developers-workflow": {
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-05-02",
       "hasSections": true,
@@ -5303,7 +5303,7 @@
       ]
     },
     "babyagi-review-autonomous-agent": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 529 listed projects."
+          "title": "The 14 categories of the directory, covering 538 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -9676,7 +9676,7 @@
       "images": []
     },
     "idefics-review": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-09-07",
       "hasSections": true,
@@ -12520,7 +12520,7 @@
       "images": []
     },
     "univocal-review": {
-      "dateModified": "2026-11-16",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -12916,7 +12916,7 @@
       "images": []
     },
     "perfect-memory-review": {
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-30",
       "hasSections": true,
@@ -12934,7 +12934,7 @@
       "images": []
     },
     "meetini-review": {
-      "dateModified": "2026-11-07",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-11-07",
       "hasSections": true,
@@ -13006,7 +13006,7 @@
       "images": []
     },
     "pajdo-review": {
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-26",
       "hasSections": true,
@@ -13024,7 +13024,7 @@
       "images": []
     },
     "tecadrisebot-review": {
-      "dateModified": "2026-10-28",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-28",
       "hasSections": true,
@@ -13348,7 +13348,7 @@
       "images": []
     },
     "kruvo-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -14644,7 +14644,7 @@
       "images": []
     },
     "nekoni-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -14662,7 +14662,7 @@
       "images": []
     },
     "iimagine-desktop-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -14824,7 +14824,7 @@
       "images": []
     },
     "lm-mini-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -17306,6 +17306,168 @@
         "ko"
       ],
       "images": []
+    },
+    "snapotter-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "photonix-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "lingarr-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "weknora-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "pandawiki-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "notediscovery-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "brave-leo-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "qwenpaw-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "lobsterai-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
     }
   },
   "prompt-bites": {
@@ -19309,7 +19471,7 @@
       "images": []
     },
     "isBalconySolarLegalVirginia": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19327,7 +19489,7 @@
       "images": []
     },
     "isBalconySolarLegalMaryland": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19345,7 +19507,7 @@
       "images": []
     },
     "isBalconySolarLegalColorado": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19363,7 +19525,7 @@
       "images": []
     },
     "isBalconySolarLegalNewHampshire": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19381,7 +19543,7 @@
       "images": []
     },
     "isBalconySolarLegalVermont": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19435,7 +19597,7 @@
       "images": []
     },
     "isBalconySolarLegalCalifornia": {
-      "dateModified": "2026-10-16",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -19543,7 +19705,7 @@
       "images": []
     },
     "localAiTrend2027FrontierDesktopAi": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19561,7 +19723,7 @@
       "images": []
     },
     "localAiTrend2027HybridLocalCloudRouting": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19597,7 +19759,7 @@
       "images": []
     },
     "localAiTrend2027LocalAgenticAi": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19802,7 +19964,7 @@
       "images": []
     },
     "smart-home-privacy-risks": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -20404,8 +20566,8 @@
         }
       ]
     },
-    "local-smart-home-energy-management-2027": {
-      "dateModified": "2026-10-18",
+    "local-smart-home-energy-management": {
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -20602,8 +20764,8 @@
       ],
       "images": []
     },
-    "sensor-fusion-smart-home-2027": {
-      "dateModified": "2026-10-18",
+    "sensor-fusion-smart-home": {
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -21270,8 +21432,8 @@
       ],
       "images": []
     },
-    "balcony-solar-housing-associations-b2b-2027": {
-      "dateModified": "2026-12-18",
+    "balcony-solar-housing-associations-b2b": {
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-18",
       "hasSections": true,

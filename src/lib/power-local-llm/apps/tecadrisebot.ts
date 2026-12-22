@@ -1,14 +1,15 @@
-// Local AI App Directory — TecAdRiseBot (layer: agent, Windows desktop multi-agent chat on the Cursor SDK)
+// Local AI App Directory — TecAdRiseBot (layer: agent, Windows desktop multi-agent app on the Cursor SDK or bring-your-own-key providers)
 // Added 2026-10-28 on Hans's request from the product page https://tecadrise.ai/products/tecadrisebot (maker statements arrived the same day, see `founder` below).
-// Verified 2026-10-28 against: the product page and its bundled FAQ/comparison pages (tecadrise.ai/products/tecadrisebot,
-// /vs/tecadrisebot-vs-grok-bot), the GitHub repo tecadrise-ai/TecAdRiseBot (README, package.json "version": "0.1.0", MIT LICENSE,
-// created 2026-09-19, last push 2026-10-23, 0 stars, Releases = one "demo-video" tag with tecadrisebot-demo.mp4 and no installer) and the Cursor
-// TypeScript SDK docs (cursor.com/docs/sdk/typescript: "All inference goes through Cursor's hosted models in both modes").
-// Locality is `hybrid`, NOT `local`: the app, agent config, memory and workspaces live on the PC, but every model call goes to Cursor's hosted
-// models through a Cursor API key, which Cursor bills separately. The vendor's "runs locally" / "local-first" wording describes the app and its files.
-// Install: the README's only path is `git clone` + `npm install` + `npm run dev` (Node 22.13+), so the tier is `terminal-setup`.
-// No founder is named on the site (the maker contact later signed as "Chris", no surname); the legal page (tecadrise.ai/terms) is the company's general website/services policy (updated "January 2025")
-// and does not mention the app.
+// Re-read 2026-12-22 against: the GitHub repo tecadrise-ai/TecAdRiseBot (README, CHANGELOG, package.json "version": "0.1.16", MIT LICENSE, created 2026-09-19,
+// last push and last commit 2026-12-17, tags v0.1.3 to v0.1.16, GitHub Releases list only v0.1.14 and v0.1.15), the installer metadata
+// https://tecadrise.ai/downloads/tecadrisebot/latest.json (version 0.1.16, releasedAt 2026-12-17T12:45:07Z, sha256; the downloaded TecAdRiseBot-Setup-win64.exe matched, not run),
+// the product page and /vs/tecadrisebot-vs-grok-bot (both lag the repo: product page still says "no auth", Cursor-only, bundled Playwright/AgentMail; Mac "later"),
+// sandbox-mcp (tecadrise-ai/sandbox-mcp, MIT, Linux + KVM) and the SDK docs, which moved to docs.grok.com ("All inference goes through Grok Build's hosted models in both modes").
+// Locality is `hybrid`, NOT `local`: the app, agent config, memory and workspaces live on the PC, but every documented model route (Cursor SDK key, or the README's
+// BYOK presets Hugging Face, OpenRouter, OpenAI, Claude, NVIDIA NIM and a custom preset) goes to a hosted service. The vendor's "runs locally" wording describes the app and its files.
+// Install: README lists the Windows 10/11 64-bit installer (latest.json) and, secondarily, git clone + npm install + npm run dev, so the tier is `installer`.
+// No founder is named on the site (the maker contact later signed as "Chris", no surname). The legal page (tecadrise.ai/terms, heading dated January 2025) is the company's general
+// website/services policy with no TecAdRiseBot section; it names TecAdRise, ul. Chabrowa 63/11, 52-200 Wysoka, Poland, Polish law and UODO, so hqCountry is PL.
 
 import type { ToolRecord } from './types'
 
@@ -17,47 +18,52 @@ export const app: ToolRecord = {
   name: 'TecAdRiseBot',
   categories: ['autonomous-agents'],
   interfaces: ['desktop'],
-  locality: 'hybrid', // app, memory and workspaces on the PC; all inference through Cursor's hosted models (Cursor SDK docs, 2026-10-28)
-  platforms: ['win'], // Windows 10/11 only; the site says "Mac support may come later"
-  worksWith: ['Cursor API', 'MCP', 'Playwright MCP', 'AgentMail'],
-  engine: 'external', // no model is bundled; the Cursor SDK calls Cursor's hosted catalog
+  locality: 'hybrid', // app, memory and workspaces on the PC; every documented model route is hosted (SDK docs and README, read 2026-12-22)
+  platforms: ['win'], // Windows 10/11 64-bit only; the comparison page lists Mac as "later" (read 2026-12-22)
+  worksWith: ['Cursor API', 'Hugging Face', 'OpenRouter', 'OpenAI API', 'Claude API', 'NVIDIA NIM', 'MCP', 'Playwright MCP', 'AgentMail', 'GitHub'],
+  engine: 'external', // no model is bundled; the Cursor SDK or a BYOK provider supplies a hosted model
   license: 'MIT',
-  price: 'free', // the app is free; Cursor bills the pasted API key separately (site, 2026-10-28)
-  hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // no RAM/GPU figures stated; needs Node.js 22.13+ and npm 10+ (README, 2026-10-28)
-  stars: 0, // GitHub API, 2026-10-28 (repo created 2026-09-19)
+  price: 'free', // the app is free; the key's provider bills usage separately (SDK docs and README, read 2026-12-22)
+  hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // no RAM/GPU figures stated; building from source needs Node.js 22.13+ and npm 10+ (README, 2026-12-22)
+  stars: 1, // GitHub API, 2026-12-22 (repo created 2026-09-19)
   addedDate: '2026-10-28',
   status: 'listed',
   uses: ['agent', 'chat'],
-  mcpSupport: true, // global and per-agent MCP JSON; Playwright and AgentMail MCP servers bundled on first launch (README)
+  mcpSupport: true, // global and per-agent MCP JSON plus a Bearer-token Control Plane MCP endpoint (README, 0.1.16); the repo's defaults/mcp-servers.json is empty, the product page still says Playwright/AgentMail are bundled
   reviewSlug: 'tecadrisebot-review',
   url: 'tecadrise.ai/products/tecadrisebot',
   storeLinks: {
     github: 'https://github.com/tecadrise-ai/TecAdRiseBot',
     web: 'https://tecadrise.ai/products/tecadrisebot',
   },
-  installEffort: 'terminal-setup',
-  installEvidence: 'README quick start is git clone, npm install, npm run dev (Node 22.13+, npm 10+); GitHub Releases holds only a "demo-video" tag with tecadrisebot-demo.mp4 and no installer; read 2026-10-28',
+  installEffort: 'installer',
+  installOn: ['win'],
+  installEvidence: 'README lists a Windows 10/11 64-bit installer; latest.json (read 2026-12-22) gives version 0.1.16, released 2026-12-17, with sha256; building from source (git clone, npm install, npm run dev, Node 22.13+) is the alternative',
   pqReview: {
-    date: '2026-10-28',
-    version: '0.1.0',
+    date: '2026-12-22',
+    version: '0.1.16',
     versionSourceUrl: 'https://raw.githubusercontent.com/tecadrise-ai/TecAdRiseBot/master/package.json',
   },
   tagline: {
-    en: 'Free Windows desktop for named AI agents with memory, MCP, skills and schedules, built on the Cursor SDK',
-    de: 'Kostenloser Windows-Desktop für benannte KI-Agenten mit Gedächtnis, MCP, Skills und Zeitplänen, auf Basis des Cursor SDK',
-    fr: 'Bureau Windows gratuit pour agents IA nommés avec mémoire, MCP, skills et planification, basé sur le SDK Cursor',
-    ja: 'Cursor SDKベースの無料Windowsデスクトップ。メモリ、MCP、スキル、スケジュールを備えた名前付きAIエージェントを管理',
-    zh: '基于 Cursor SDK 的免费 Windows 桌面应用，管理具备记忆、MCP、技能和定时任务的命名 AI 智能体',
-    es: 'Escritorio gratuito para Windows con agentes de IA con nombre, memoria, MCP, skills y programación, basado en el SDK de Cursor',
-    pt: 'Desktop gratuito para Windows com agentes de IA nomeados, memória, MCP, skills e agendamento, baseado no SDK do Cursor',
-    ar: 'تطبيق سطح مكتب مجاني لنظام Windows لوكلاء ذكاء اصطناعي مسمّين بذاكرة وMCP ومهارات وجداول زمنية، مبني على Cursor SDK',
-    ko: 'Cursor SDK 기반의 무료 Windows 데스크톱 앱. 메모리, MCP, 스킬, 일정을 갖춘 이름 있는 AI 에이전트를 관리합니다',
+    en: 'Free Windows desktop for named AI agents with memory, MCP, skills and schedules, using the Cursor SDK or your own provider key',
+    de: 'Kostenloser Windows-Desktop für benannte KI-Agenten mit Gedächtnis, MCP, Skills und Zeitplänen, mit Cursor SDK oder eigenem Anbieter-Schlüssel',
+    fr: 'Bureau Windows gratuit pour agents IA nommés avec mémoire, MCP, skills et planification, avec le SDK Cursor ou votre propre clé de fournisseur',
+    ja: 'Cursor SDKか自分のプロバイダーキーで使う無料Windowsデスクトップ。メモリ、MCP、スキル、スケジュールを備えた名前付きAIエージェントを管理',
+    zh: '免费 Windows 桌面应用，使用 Cursor SDK 或自带的服务商密钥，管理具备记忆、MCP、技能和定时任务的命名 AI 智能体',
+    es: 'Escritorio gratuito para Windows con agentes de IA con nombre, memoria, MCP, skills y programación, con el SDK de Cursor o tu propia clave de proveedor',
+    pt: 'Desktop gratuito para Windows com agentes de IA nomeados, memória, MCP, skills e agendamento, com o SDK do Cursor ou sua própria chave de provedor',
+    ar: 'تطبيق سطح مكتب مجاني لنظام Windows لوكلاء ذكاء اصطناعي مسمّين بذاكرة وMCP ومهارات وجداول زمنية، مع Cursor SDK أو مفتاح المزوّد الخاص بك',
+    ko: 'Cursor SDK 또는 자체 공급자 키로 쓰는 무료 Windows 데스크톱 앱. 메모리, MCP, 스킬, 일정을 갖춘 이름 있는 AI 에이전트를 관리합니다',
   },
-  // Comparison attributes: each value verified 2026-10-28 against the project's README/site and the Cursor SDK docs; a missing key = not stated there.
-  compare: { localLlm: false, memory: true, webBrowsing: true },
-  lastVerifiedDate: '2026-10-28', // the maker (Chris, TecAdRise) reviewed the published review the same day and approved it by email
-  lastUpstreamUpdate: '2026-10-23', // GitHub API pushed_at, read 2026-10-28 (latest commit "Add per-agent workspace memory.md next to shared host Memory")
+
+  // Comparison attributes read 2026-12-22 from the README, the sandbox-mcp README and the SDK docs; a missing key = not stated there.
+  // localLlm false: the README names only hosted routes (Cursor SDK, BYOK presets); ollama left unset: no local endpoint documented.
+  compare: { localLlm: false, memory: true, webBrowsing: true, codeExecution: true, sandbox: true },
+  lastVerifiedDate: '2026-12-22', // PromptQuorum re-read the repo, installer metadata and docs; the maker (Chris, TecAdRise) approved the 2026-10-28 text only, not the 2026-12-22 rewrite
+  lastUpstreamUpdate: '2026-12-17', // GitHub API pushed_at 2026-12-17T12:43:58Z and latest.json releasedAt 2026-12-17T12:45:07Z (version 0.1.16), read 2026-12-22
   lastUpstreamUpdateSource: 'https://github.com/tecadrise-ai/TecAdRiseBot',
+  hqCountry: 'PL', // tecadrise.ai/terms names TecAdRise, ul. Chabrowa 63/11, 52-200 Wysoka, Poland; Polish governing law; UODO (read 2026-12-22)
+  hqCountrySource: 'https://tecadrise.ai/terms',
   // 2026-10-28: TecAdRise sent a "why we built it" note, an "on local LLMs and Cursor" statement and links. Later the same day the contact, who signs
   // as "Chris" (no surname or role), reviewed the published review and wrote that it "looks accurate and fair on the product framing" and that the
   // page can stay live as-is, so founderReviewedDate is set (explicit approval of the finished article, owner rule 2026-10-20). Drives the
