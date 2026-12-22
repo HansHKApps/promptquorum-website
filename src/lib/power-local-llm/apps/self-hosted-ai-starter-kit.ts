@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
-  stars: 15323, // github.com/n8n-io/self-hosted-ai-starter-kit, verified 2026-11-02
+  stars: 15451, // github.com/n8n-io/self-hosted-ai-starter-kit, verified 2026-12-22
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['build', 'agent'],
@@ -39,11 +39,11 @@ export const app: ToolRecord = {
   // multiVector false — the kit bundles Qdrant as its one fixed vector store; no alternative is documented as swappable within the template itself.
   // apiServer confirmed via n8n's own REST API, exposed on every self-hosted n8n instance the kit bundles: https://docs.n8n.io/connect/n8n-api/
   compare: { visualBuilder: true, localLlm: true, agents: true, multiVector: false, dockerDeploy: true, apiServer: true, ollama: true },
-  lastVerifiedDate: '2026-11-02',
-  // 2026-07-23 = latest commit on the default branch (README link fix only; the compose file last changed 2026-01-06). Read 2026-11-02 via the GitHub API.
-  // The earlier value 2026-10-12 was the repo-level push date of an unmerged side branch (mlupton/add-updated-starter-kit), not an update to the kit on main. No releases or tags exist.
+  lastVerifiedDate: '2026-12-22',
+  // 2026-07-23 = latest commit on the default branch (README link fix only; the compose file last changed 2026-01-06). Re-read 2026-12-22 via the GitHub API: main is unchanged since then.
+  // Not counted on purpose: the 2026-10-12 push to the unmerged side branch mlupton/add-updated-starter-kit, and the v2 rewrite on the unmerged branch self-hosted-ai-starter-kit-next (32 commits ahead of main, first 2026-11-12, last 2026-12-05, checked 2026-12-22). Neither is what `git clone` checks out; both are described on the review page. If n8n merges v2 into main, set this to the merge date and clear the stale warning. No releases or tags exist (re-checked 2026-12-22).
   lastUpstreamUpdate: '2026-07-23',
   lastUpstreamUpdateSource: 'https://github.com/n8n-io/self-hosted-ai-starter-kit/commits/main',
   installEffort: 'terminal-setup',
-  installEvidence: 'github.com/n8n-io/self-hosted-ai-starter-kit checked 2026-11-02: no GitHub Releases or tags and no binary installer; the README install is git clone, cp .env.example .env, then docker compose --profile cpu|gpu-nvidia|gpu-amd up (Docker and Docker Compose required); n8n docs label the kit for testing only',
+  installEvidence: 'github.com/n8n-io/self-hosted-ai-starter-kit (main branch) checked 2026-12-22: no GitHub Releases or tags and no binary installer; the README install is git clone, cp .env.example .env, then docker compose --profile cpu|gpu-nvidia|gpu-amd up (Docker and Docker Compose required); n8n docs (docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit) label the kit for testing only',
 }

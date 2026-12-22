@@ -188,6 +188,7 @@ import { app as app_voiceink } from './apps/voiceink'
 import { app as app_macparakeet } from './apps/macparakeet'
 import { app as app_murmure } from './apps/murmure'
 import { app as app_voicetypr } from './apps/voicetypr'
+import { app as app_miosub } from './apps/miosub'
 import { app as app_smartsub } from './apps/smartsub'
 import { app as app_note_companion } from './apps/note-companion'
 import { app as app_appflowy } from './apps/appflowy'
@@ -196,6 +197,7 @@ import { app as app_airunner } from './apps/airunner'
 import { app as app_orcah_studio } from './apps/orcah-studio'
 import { app as app_affine } from './apps/affine'
 import { app as app_grist } from './apps/grist'
+import { app as app_codepilot } from './apps/codepilot'
 import { app as app_row_bot } from './apps/row-bot'
 import { app as app_chat2db } from './apps/chat2db'
 import { app as app_pinokio } from './apps/pinokio'
@@ -922,6 +924,7 @@ export const localAiApps: ToolRecord[] = [
   app_macparakeet,
   app_murmure,
   app_voicetypr,
+  app_miosub,
   app_smartsub,
   app_note_companion,
   app_appflowy,
@@ -930,6 +933,7 @@ export const localAiApps: ToolRecord[] = [
   app_orcah_studio,
   app_affine,
   app_grist,
+  app_codepilot,
   app_row_bot,
   app_chat2db,
   app_pinokio,

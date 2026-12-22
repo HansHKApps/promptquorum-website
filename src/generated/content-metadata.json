@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 488 listed projects."
+          "title": "The 14 categories of the directory, covering 490 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -10630,7 +10630,7 @@
       "images": []
     },
     "snug-protocol-review": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-17",
       "hasSections": true,
@@ -11241,6 +11241,24 @@
       ],
       "images": []
     },
+    "miosub-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "smartsub-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
@@ -11368,6 +11386,24 @@
       "images": []
     },
     "grist-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "codepilot-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
@@ -15220,7 +15256,7 @@
       "images": []
     },
     "self-hosted-ai-starter-kit-review": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
