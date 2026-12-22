@@ -102,6 +102,7 @@ import { app as app_hermes_agent } from './apps/hermes-agent'
 import { app as app_msty_go } from './apps/msty-go'
 import { app as app_whisper_cpp } from './apps/whisper-cpp'
 import { app as app_faster_whisper } from './apps/faster-whisper'
+import { app as app_voz } from './apps/voz'
 import { app as app_piper_tts } from './apps/piper-tts'
 import { app as app_parrot } from './apps/parrot'
 import { app as app_coqui_tts } from './apps/coqui-tts'
@@ -621,6 +622,7 @@ export const localAiApps: ToolRecord[] = [
   app_msty_go,
   app_whisper_cpp,
   app_faster_whisper,
+  app_voz,
   app_piper_tts,
   app_parrot,
   app_coqui_tts,

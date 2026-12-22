@@ -98,6 +98,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'msty-go':                                 'msty-go',
   'whisper-cpp':                             'whisper-cpp',
   'faster-whisper':                          'faster-whisper',
+  'voz':                                     'voz',
   'piper-tts':                               'piper-tts',
   'parrot':                                  'parrot',
   'coqui-tts':                               'coqui-tts',

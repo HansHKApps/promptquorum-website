@@ -5575,6 +5575,92 @@
     "totalCount": 21,
     "capped": true
   },
+  "Voz": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "voz-review",
+        "title": "Voz Review: On-Device Speech Recognition SDK for 25 European Languages",
+        "url": "/power-local-llm/voz-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "airunner-review",
+        "title": "AI Runner Review: Headless Local AI Engine for Language, Speech and Image Generation",
+        "url": "/power-local-llm/airunner-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "applio-review",
+        "title": "Applio Review: Free Open-Source Voice Conversion Suite for Your Own Machine",
+        "url": "/power-local-llm/applio-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
+        "url": "/power-local-llm/best-local-llm-apps-android-2026",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kelivo-review",
+        "title": "Kelivo Review: Open-Source LLM Chat Client for iPhone, Android and Desktop",
+        "url": "/power-local-llm/kelivo-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "lekh-ai-review",
+        "title": "Lekh AI Review: On-Device AI Chat, Image Tools and a Local API Server for iPhone and iPad",
+        "url": "/power-local-llm/lekh-ai-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "localbrief-review",
+        "title": "LocalBrief Review: Offline AI Meeting Recorder for iPhone and Mac with On-Device Transcription and Briefs",
+        "url": "/power-local-llm/localbrief-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "localdive-review",
+        "title": "localdive Review: Open-Source Voice Computer-Use Agent with Local Models for Mac, Windows and Linux",
+        "url": "/power-local-llm/localdive-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 252,
+    "capped": true
+  },
   "Piper TTS": {
     "articles": [
       {
