@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 490 listed projects."
+          "title": "The 14 categories of the directory, covering 491 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -10630,7 +10630,7 @@
       "images": []
     },
     "snug-protocol-review": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-17",
       "hasSections": true,
@@ -11241,7 +11241,7 @@
       ],
       "images": []
     },
-    "smart-second-brain-review": {
+    "openchatcut-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
@@ -11314,6 +11314,24 @@
       "images": []
     },
     "appflowy-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "notegen-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",

@@ -2099,10 +2099,10 @@
     "urlSlug": "voicetypr-review",
     "url": "/power-local-llm/voicetypr-review"
   },
-  "smart-second-brain": {
+  "openchatcut": {
     "cluster": "power-local-llm",
-    "urlSlug": "smart-second-brain-review",
-    "url": "/power-local-llm/smart-second-brain-review"
+    "urlSlug": "openchatcut-review",
+    "url": "/power-local-llm/openchatcut-review"
   },
   "miosub": {
     "cluster": "power-local-llm",
@@ -2123,6 +2123,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "appflowy-review",
     "url": "/power-local-llm/appflowy-review"
+  },
+  "notegen": {
+    "cluster": "power-local-llm",
+    "urlSlug": "notegen-review",
+    "url": "/power-local-llm/notegen-review"
   },
   "airunner": {
     "cluster": "power-local-llm",

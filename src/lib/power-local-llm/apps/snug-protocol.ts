@@ -5,6 +5,7 @@
 // 2026-09-05). Maker says the current specification is 1.3 (12 Oct 2026; the public docs pages read on 2026-10-18 still showed 1.0) and the implementation is pre-1.0; the desktop app is macOS-only.
 // Deliberately NOT claimed: independent adoption, third-party hosts, independent security audit, "industry standard".
 // Hardware floor, pricing of the desktop app and installer type were not found in a primary source, so those stay unset.
+// 2026-12-22 refresh: maker reported Mac app 0.1.4 (GitHub release v0.1.4, 2026-10-25, verified on the releases API); latest repository push 2026-12-22, no later release; spec repo (snugprotocol/spec) at 1.3; threat model v3.15 (2026-12-21). PromptQuorum has not run the app.
 // 2026-10-18: the maker reviewed the feature post and supplied a technical correction (spec 1.3, 15 frame types, seven parts) and the founder comment below.
 
 import type { ToolRecord } from './types'
@@ -40,8 +41,8 @@ export const app: ToolRecord = {
     ar: 'بروتوكول مفتوح في مرحلة مبكرة لتطبيقات شخصية يبنيها الذكاء الاصطناعي، تُحفظ في ملف .snug محمول يملكه المستخدم وتعمل على أي مضيف متوافق',
     ko: 'AI가 만든 개인용 앱을 사용자가 소유한 이동 가능한 .snug 파일에 담아 호환 호스트에서 실행하는 초기 단계의 오픈 프로토콜',
   },
-  lastVerifiedDate: '2026-10-18',
-  lastUpstreamUpdate: '2026-10-15', // newer of latest GitHub release (2026-09-05) and last push (2026-10-15)
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-22', // newer of latest GitHub release (v0.1.4, 2026-10-25) and last push (2026-12-22)
   lastUpstreamUpdateSource: 'https://github.com/snugprotocol/snug',
   founderReviewedDate: '2026-10-18', // Jeetu Maker supplied a technical review (spec 1.3, runtime-contract import paths) and a comment 2026-10-18; drives the amber Founder-reviewed banner + star
   founder: {
@@ -165,12 +166,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'snug-protocol-review',
   pqReview: {
-    date: '2026-10-18',
-    version: '0.1.3',
-    versionSourceUrl: 'https://github.com/snugprotocol/snug/releases/tag/v0.1.3',
+    date: '2026-12-22',
+    version: '0.1.4',
+    versionSourceUrl: 'https://github.com/snugprotocol/snug/releases/tag/v0.1.4',
   },
   installEffort: 'installer',
   installOn: ['mac'],
-  installEvidence: 'snugprotocol.org/download/ offers "Download for macOS" (Snug.dmg, universal binary); GitHub release v0.1.3 (2026-09-05) ships Snug.dmg and Snug.app.tar.gz; checked 2026-10-17. Signing/notarization not stated.',
+  installEvidence: 'snugprotocol.org/download/ offers "Download for macOS" (Snug.dmg, universal binary); GitHub release v0.1.4 (2026-10-25) is the latest app release; checked 2026-12-22. Signing/notarization not stated (the download page says update files are signed).',
   verdict: 'An idea worth watching rather than a proven standard: the specification, reference implementation, Playground and macOS app are published, but independent hosts, third-party adoption and an independent security review are not established, and the implementation is pre-1.0.',
 }
