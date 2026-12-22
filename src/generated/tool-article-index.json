@@ -18429,6 +18429,20 @@
     "totalCount": 2,
     "capped": false
   },
+  "dux": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dux-review",
+        "title": "dux Review: DuckDB Desktop App with a Local AI Model for Asking Questions About Your Data",
+        "url": "/power-local-llm/dux-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "OpenFlowKit": {
     "articles": [
       {
