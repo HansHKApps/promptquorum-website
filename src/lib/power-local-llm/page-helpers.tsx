@@ -1254,6 +1254,7 @@ const HUB_THEMES: Array<{
       'oriveo-review',
       'ollitert-review',
       'lekh-ai-review',
+      'colloqio-review',
       'swiftlm-review',
     ],
   },

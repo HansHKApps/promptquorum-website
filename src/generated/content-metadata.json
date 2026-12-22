@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 520 listed projects."
+          "title": "The 14 categories of the directory, covering 521 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11565,6 +11565,24 @@
       ],
       "images": []
     },
+    "colloqio-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "local-by-base-compute-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
@@ -13366,7 +13384,7 @@
       "images": []
     },
     "libredb-studio-review": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-23",
       "hasSections": true,
@@ -17243,7 +17261,7 @@
       "images": []
     },
     "howMuchRamFor7bModel": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
