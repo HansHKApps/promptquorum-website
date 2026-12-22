@@ -32,7 +32,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Home-Gallery review: free MIT-licensed self-hosted photo and video gallery with tagging and AI search. Binary or Docker setup, what the AI sends out.',
     twitterDescription:
-      "Home-Gallery review: a self-hosted photo and video web gallery. Binary or Docker setup, AI features that call a public API by default, how to self-host that API and what we could not verify.",
+      "Home-Gallery review: a self-hosted photo and video web gallery. Binary or Docker setup, AI features that call a public API by default, how to self-host that API and what PromptQuorum could not verify.",
     audience:
       'Self-hosters with a large local photo and video archive who want to know the setup effort, which AI step leaves the machine by default, how to keep it local and what the sources do not confirm.',
     readTime: '7 min read',
@@ -73,7 +73,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Key Features', anchor: 'key-features' },
       { label: 'Data Flow and Privacy', anchor: 'privacy' },
       { label: 'Who Should Use It', anchor: 'who-should-use' },
-      { label: 'What We Could Not Verify', anchor: 'who-should-not-use' },
+      { label: 'What PromptQuorum Could Not Verify', anchor: 'who-should-not-use' },
       { label: 'Competitors and Alternatives', anchor: 'vs-alternatives' },
       { label: 'Frequently Asked Questions', anchor: 'faq' },
       { label: 'Verdict', anchor: 'verdict' },
@@ -142,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'Docker',
-            'How to get it': '[xemle/home-gallery on Docker Hub](https://hub.docker.com/r/xemle/home-gallery); [install guide](https://home-gallery.org/docs/install/index.html) covers compose',
+            'How to get it': '[xemle/home-gallery on Docker Hub](https://hub.docker.com/r/xemle/home-gallery)',
           },
           {
             Option: 'Documentation',
@@ -158,11 +158,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'All builds',
-            'How to get it': '[dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) lists every version and unstable builds',
+            'How to get it': '[dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) (all versions)',
           },
         ],
         note:
-          'Version reviewed: v1.22.0, dated 7 November 2026 in the download index, the changelog and the git tag; the repository has no GitHub Releases. The binaries are x64 builds, and the Docker image supports amd64 and arm64. Installation needs a terminal. Per the binary install guide, the first start is slow, and security software on macOS or Windows may block the app until you allow it. A third-party guide to running it on a Synology NAS with Docker exists (written for v1.19.0, per its page); PromptQuorum did not test it. No separate privacy-policy page was found on the project site or in the documentation read; privacy-related statements are in the README, the FAQ and the API-server pages.',
+          'Version reviewed: v1.22.0, dated 7 November 2026 in the download index, the changelog and the git tag; the repository has no GitHub Releases. The binaries are x64 builds, and the Docker image supports amd64 and arm64. Installation needs a terminal. Per the binary install guide, the first start is slow, and security software on macOS or Windows may block the app until you allow it. A third-party guide to running it on a Synology NAS with Docker exists (written for v1.19.0, per its page); PromptQuorum did not test it. No separate privacy-policy page was found on the project site or in the documentation read; privacy-related statements are in the README, the FAQ and the API-server pages. The [install guide](https://home-gallery.org/docs/install/index.html) covers Docker Compose, and the download index also lists unstable builds.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -218,7 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'note',
             text:
-              'These are the project\'s statements and PromptQuorum\'s reading of its documentation. Network traffic was not inspected and the source code was not audited.',
+              'These are the project\'s statements and PromptQuorum\'s reading of its documentation. Network traffic was not inspected and the source code was not audited. Photos of identifiable people can be personal data under privacy law; this page is not legal advice.',
           },
         ],
       },
@@ -233,7 +233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'What We Could Not Verify',
+        title: 'What PromptQuorum Could Not Verify',
         items: [
           '**AI quality and speed.** The API-server README names the models (MobileNet v1, Coco SSD and face-api.js), but search relevance, face-recognition accuracy and speed were not tested.',
           '**Hardware needs.** The docs give no minimum RAM or CPU for the gallery. They do give a database memory setting (default 2048 MB), and the API-server README says its fastest backend, node, needs a CPU with AVX instructions, with wasm (the default) and cpu as the other backends. Whether a given device is fast enough was not tested.',
@@ -250,7 +250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Competitors and Alternatives',
         content: [
-          'The directory has three other reviewed photo library tools in the same segment.',
+          'The directory has four other reviewed photo library tools in the same segment.',
           'NAS makers ship their own photo apps. Synology\'s Synology Photos page, read on 22 December 2026, says the app runs on a Synology NAS, has no premium tier, builds automatic albums from face and object recognition, geolocation and tags, and supports RAW: [Synology Photos](https://www.synology.com/en-global/dsm/feature/photos).',
         ],
         columns: ['App', 'Platforms', 'Price / license', 'Key difference'],
@@ -327,13 +327,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Home-Gallery is a free, MIT-licensed way to serve a large photo and video archive from your own server, with tagging and AI discovery. On the other side, setup needs a terminal, the AI features send preview images to the project\'s public API unless you host the API server, the gallery has no login by default, and nothing about AI quality could be verified here. Releases are infrequent but current: the newest tag, v1.22.0, is dated 7 November 2026. It suits self-hosters comfortable with Docker or a command line; anyone who wants a double-click app, phone backup or fully local AI from the start should look at other tools.',
+          'Home-Gallery is a free, MIT-licensed way to serve a large photo and video archive from your own server, with tagging and AI discovery. On the other side, setup needs a terminal, the AI features send preview images to the project\'s public API unless you host the API server, the gallery has no login by default (per the FAQ), and nothing about AI quality could be verified here. Releases are infrequent but current: the newest tag, v1.22.0, is dated 7 November 2026. It suits self-hosters comfortable with Docker or a command line; anyone who wants a double-click app, phone backup or fully local AI from the start should look at other tools.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
           '[Home-Gallery website](https://home-gallery.org/) — overview, platforms and documentation links, read on 22 December 2026.',
+          '[Home-Gallery documentation](https://home-gallery.org/docs/index.html) — documentation index, read on 22 December 2026; it states that Linux/Debian is the most tested platform and that Mac and Windows are barely tested.',
           '[Home-Gallery README](https://github.com/xemle/home-gallery/blob/master/README.md) — motivation, quick start, limits, and the external services and privacy sections, read on 22 December 2026.',
           '[Home-Gallery FAQ](https://home-gallery.org/docs/faq/index.html) — authentication, backups, public API, storage and disabling the AI features, read on 22 December 2026.',
           '[API server documentation](https://home-gallery.org/docs/api-server/index.html) — the public API and the local Docker setup, read on 22 December 2026.',
@@ -423,7 +424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Home-Gallery-Rezension: kostenlose, MIT-lizenzierte Foto- und Videogalerie zum Selbsthosten mit Tags und KI-Suche. Einrichtung per Binärdatei oder Docker.',
     twitterDescription:
-      'Home-Gallery-Rezension: eine selbst gehostete Web-Galerie für Fotos und Videos. Einrichtung per Binärdatei oder Docker, KI-Funktionen, die standardmäßig eine öffentliche API aufrufen, eigener API-Server und was wir nicht überprüfen konnten.',
+      'Home-Gallery-Rezension: eine selbst gehostete Web-Galerie für Fotos und Videos. Einrichtung per Binärdatei oder Docker, KI-Funktionen, die standardmäßig eine öffentliche API aufrufen, eigener API-Server und was PromptQuorum nicht überprüfen konnte.',
     audience:
       'Selbsthoster mit einem großen lokalen Foto- und Videoarchiv, die wissen möchten, wie aufwendig die Einrichtung ist, welcher KI-Schritt standardmäßig den Rechner verlässt, wie sich alles lokal halten lässt und was die Quellen nicht bestätigen.',
     readTime: '7 Min. Lesezeit',
@@ -464,7 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Wichtige Funktionen', anchor: 'key-features' },
       { label: 'Datenfluss und Datenschutz', anchor: 'privacy' },
       { label: 'Für wen sich die Software eignet', anchor: 'who-should-use' },
-      { label: 'Was wir nicht überprüfen konnten', anchor: 'who-should-not-use' },
+      { label: 'Was PromptQuorum nicht überprüfen konnte', anchor: 'who-should-not-use' },
       { label: 'Wettbewerber und Alternativen', anchor: 'vs-alternatives' },
       { label: 'Häufig gestellte Fragen', anchor: 'faq' },
       { label: 'Fazit', anchor: 'verdict' },
@@ -533,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'Docker',
-            Bezug: '[xemle/home-gallery auf Docker Hub](https://hub.docker.com/r/xemle/home-gallery); die [Installationsanleitung](https://home-gallery.org/docs/install/index.html) behandelt Compose',
+            Bezug: '[xemle/home-gallery auf Docker Hub](https://hub.docker.com/r/xemle/home-gallery)',
           },
           {
             Option: 'Dokumentation',
@@ -549,11 +550,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'Alle Builds',
-            Bezug: '[dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) listet jede Version und instabile Builds',
+            Bezug: '[dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) (alle Versionen)',
           },
         ],
         note:
-          'Betrachtete Version: v1.22.0, im Download-Index, im Changelog und im Git-Tag auf den 7. November 2026 datiert; das Repository hat keine GitHub Releases. Die Binärdateien sind x64-Builds, das Docker-Image unterstützt amd64 und arm64. Die Installation erfordert ein Terminal. Laut Binär-Installationsanleitung startet die App beim ersten Mal langsam, und Sicherheitssoftware unter macOS oder Windows kann sie blockieren, bis Sie sie freigeben. Eine Drittanbieter-Anleitung für den Betrieb auf einem Synology-NAS mit Docker existiert (laut ihrer Seite für v1.19.0 geschrieben); PromptQuorum hat sie nicht getestet. Auf der Projektseite und in der gelesenen Dokumentation wurde keine eigene Datenschutzerklärung gefunden; Aussagen zum Datenschutz stehen im README, in der FAQ und auf den Seiten zum API-Server.',
+          'Betrachtete Version: v1.22.0, im Download-Index, im Changelog und im Git-Tag auf den 7. November 2026 datiert; das Repository hat keine GitHub Releases. Die Binärdateien sind x64-Builds, das Docker-Image unterstützt amd64 und arm64. Die Installation erfordert ein Terminal. Laut Binär-Installationsanleitung startet die App beim ersten Mal langsam, und Sicherheitssoftware unter macOS oder Windows kann sie blockieren, bis Sie sie freigeben. Eine Drittanbieter-Anleitung für den Betrieb auf einem Synology-NAS mit Docker existiert (laut ihrer Seite für v1.19.0 geschrieben); PromptQuorum hat sie nicht getestet. Auf der Projektseite und in der gelesenen Dokumentation wurde keine eigene Datenschutzerklärung gefunden; Aussagen zum Datenschutz stehen im README, in der FAQ und auf den Seiten zum API-Server. Die [Installationsanleitung](https://home-gallery.org/docs/install/index.html) behandelt Compose, und der Download-Index listet auch instabile Builds.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -609,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'note',
             text:
-              'Das sind Aussagen des Projekts und PromptQuorums Lesart seiner Dokumentation. Der Netzwerkverkehr wurde nicht untersucht und der Quellcode nicht geprüft.',
+              'Das sind Aussagen des Projekts und PromptQuorums Lesart seiner Dokumentation. Der Netzwerkverkehr wurde nicht untersucht und der Quellcode nicht geprüft. Fotos erkennbarer Personen können nach dem Datenschutzrecht personenbezogene Daten sein; diese Seite ist keine Rechtsberatung.',
           },
         ],
       },
@@ -624,7 +625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'Was wir nicht überprüfen konnten',
+        title: 'Was PromptQuorum nicht überprüfen konnte',
         items: [
           '**KI-Qualität und Geschwindigkeit.** Das README des API-Servers nennt die Modelle (MobileNet v1, Coco SSD und face-api.js), doch Suchrelevanz, Genauigkeit der Gesichtserkennung und Geschwindigkeit wurden nicht getestet.',
           '**Hardware-Anforderungen.** Die Dokumentation nennt keinen Mindest-RAM und keine Mindest-CPU für die Galerie. Sie nennt eine Einstellung für den Datenbankspeicher (Standard 2048 MB), und laut README des API-Servers braucht dessen schnellstes Backend, node, eine CPU mit AVX-Befehlen; wasm (Standard) und cpu sind die anderen Backends. Ob ein bestimmtes Gerät schnell genug ist, wurde nicht getestet.',
@@ -641,7 +642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Wettbewerber und Alternativen',
         content: [
-          'Im Verzeichnis gibt es drei weitere rezensierte Foto-Bibliotheken im selben Segment.',
+          'Im Verzeichnis gibt es vier weitere rezensierte Foto-Bibliotheken im selben Segment.',
           'NAS-Hersteller liefern eigene Foto-Apps. Auf der Seite zu Synology Photos, gelesen am 22. Dezember 2026, steht, dass die App auf einem Synology-NAS läuft, keine Premium-Stufe hat, automatische Alben aus Gesichts- und Objekterkennung, Geodaten und Tags erstellt und RAW unterstützt: [Synology Photos](https://www.synology.com/de-de/dsm/feature/photos).',
         ],
         columns: ['App', 'Plattformen', 'Preis / Lizenz', 'Wichtigster Unterschied'],
@@ -718,13 +719,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Home-Gallery ist ein kostenloser, MIT-lizenzierter Weg, ein großes Foto- und Videoarchiv vom eigenen Server auszuliefern, mit Tags und KI-gestützter Suche. Dagegen erfordert die Einrichtung ein Terminal, die KI-Funktionen senden Vorschaubilder an die öffentliche API des Projekts, sofern Sie den API-Server nicht selbst hosten, die Galerie hat standardmäßig keinen Login, und zur KI-Qualität ließ sich hier nichts überprüfen. Neue Versionen erscheinen selten, aber aktuell: Der neueste Tag, v1.22.0, ist auf den 7. November 2026 datiert. Es passt zu Selbsthostern, die mit Docker oder der Kommandozeile zurechtkommen; wer eine App zum Doppelklicken, ein Handy-Backup oder von Anfang an rein lokale KI will, sollte andere Werkzeuge ansehen.',
+          'Home-Gallery ist ein kostenloser, MIT-lizenzierter Weg, ein großes Foto- und Videoarchiv vom eigenen Server auszuliefern, mit Tags und KI-gestützter Suche. Dagegen erfordert die Einrichtung ein Terminal, die KI-Funktionen senden Vorschaubilder an die öffentliche API des Projekts, sofern Sie den API-Server nicht selbst hosten, die Galerie hat standardmäßig keinen Login (laut FAQ), und zur KI-Qualität ließ sich hier nichts überprüfen. Neue Versionen erscheinen selten, aber aktuell: Der neueste Tag, v1.22.0, ist auf den 7. November 2026 datiert. Es passt zu Selbsthostern, die mit Docker oder der Kommandozeile zurechtkommen; wer eine App zum Doppelklicken, ein Handy-Backup oder von Anfang an rein lokale KI will, sollte andere Werkzeuge ansehen.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
           '[Home-Gallery-Website](https://home-gallery.org/) — Überblick, Plattformen und Links zur Dokumentation, gelesen am 22. Dezember 2026.',
+          '[Home-Gallery-Dokumentation](https://home-gallery.org/docs/index.html) — Dokumentationsübersicht, gelesen am 22. Dezember 2026; sie nennt Linux/Debian als am besten getestete Plattform und Mac und Windows als kaum getestet.',
           '[Home-Gallery-README](https://github.com/xemle/home-gallery/blob/master/README.md) — Motivation, Schnellstart, Grenzen sowie die Abschnitte zu externen Diensten und Datenschutz, gelesen am 22. Dezember 2026.',
           '[Home-Gallery-FAQ](https://home-gallery.org/docs/faq/index.html) — Authentifizierung, Backups, öffentliche API, Speicher und Abschalten der KI-Funktionen, gelesen am 22. Dezember 2026.',
           '[Dokumentation des API-Servers](https://home-gallery.org/docs/api-server/index.html) — öffentliche API und lokale Docker-Einrichtung, gelesen am 22. Dezember 2026.',
@@ -768,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Análisis de Home-Gallery: galería autoalojada de fotos y vídeos, gratis y MIT, con etiquetas y búsqueda por IA. Instalación con binario o Docker.',
     twitterDescription:
-      'Análisis de Home-Gallery: una galería web autoalojada de fotos y vídeos. Instalación con binario o Docker, funciones de IA que llaman por defecto a una API pública, cómo alojar esa API y lo que no pudimos verificar.',
+      'Análisis de Home-Gallery: una galería web autoalojada de fotos y vídeos. Instalación con binario o Docker, funciones de IA que llaman por defecto a una API pública, cómo alojar esa API y lo que PromptQuorum no pudo verificar.',
     audience:
       'Personas que se autoalojan y tienen un gran archivo local de fotos y vídeos y quieren saber cuánto cuesta la instalación, qué paso de IA sale del equipo por defecto, cómo mantenerlo local y qué no confirman las fuentes.',
     readTime: '7 min de lectura',
@@ -809,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Funciones principales', anchor: 'key-features' },
       { label: 'Flujo de datos y privacidad', anchor: 'privacy' },
       { label: 'Para quién es', anchor: 'who-should-use' },
-      { label: 'Lo que no pudimos verificar', anchor: 'who-should-not-use' },
+      { label: 'Lo que PromptQuorum no pudo verificar', anchor: 'who-should-not-use' },
       { label: 'Competidores y alternativas', anchor: 'vs-alternatives' },
       { label: 'Preguntas frecuentes', anchor: 'faq' },
       { label: 'Veredicto', anchor: 'verdict' },
@@ -866,7 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Opción: 'Binario para Linux',
-            'Cómo conseguirlo': '[home-gallery-latest-linux-x64](https://dl.home-gallery.org/dist/latest/home-gallery-latest-linux-x64), y después darle permiso de ejecución',
+            'Cómo conseguirlo': '[home-gallery-latest-linux-x64](https://dl.home-gallery.org/dist/latest/home-gallery-latest-linux-x64), luego permiso de ejecución',
           },
           {
             Opción: 'Binario para macOS',
@@ -878,7 +880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Opción: 'Docker',
-            'Cómo conseguirlo': '[xemle/home-gallery en Docker Hub](https://hub.docker.com/r/xemle/home-gallery); la [guía de instalación](https://home-gallery.org/docs/install/index.html) cubre Compose',
+            'Cómo conseguirlo': '[xemle/home-gallery en Docker Hub](https://hub.docker.com/r/xemle/home-gallery)',
           },
           {
             Opción: 'Documentación',
@@ -886,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Opción: 'Sitio web',
-            'Cómo conseguirlo': '[home-gallery.org](https://home-gallery.org/) (allí se enlaza una galería de demostración)',
+            'Cómo conseguirlo': '[home-gallery.org](https://home-gallery.org/) (con galería de demostración)',
           },
           {
             Opción: 'Código fuente',
@@ -894,11 +896,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Opción: 'Todas las compilaciones',
-            'Cómo conseguirlo': '[dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) lista todas las versiones y las compilaciones inestables',
+            'Cómo conseguirlo': '[dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) (todas las versiones)',
           },
         ],
         note:
-          'Versión analizada: v1.22.0, fechada el 7 de noviembre de 2026 en el índice de descargas, en el registro de cambios y en la etiqueta de git; el repositorio no tiene GitHub Releases. Los binarios son compilaciones x64 y la imagen de Docker admite amd64 y arm64. La instalación requiere una terminal. Según la guía de instalación del binario, el primer arranque es lento y el software de seguridad de macOS o Windows puede bloquear la app hasta que se permita. Existe una guía de terceros para ejecutarlo en un NAS Synology con Docker (escrita para v1.19.0, según su página); PromptQuorum no la ha probado. No se encontró una página de política de privacidad propia en el sitio del proyecto ni en la documentación leída; las declaraciones sobre privacidad están en el README, en las preguntas frecuentes y en las páginas del servidor de API.',
+          'Versión analizada: v1.22.0, fechada el 7 de noviembre de 2026 en el índice de descargas, en el registro de cambios y en la etiqueta de git; el repositorio no tiene GitHub Releases. Los binarios son compilaciones x64 y la imagen de Docker admite amd64 y arm64. La instalación requiere una terminal. Según la guía de instalación del binario, el primer arranque es lento y el software de seguridad de macOS o Windows puede bloquear la app hasta que se permita. Existe una guía de terceros para ejecutarlo en un NAS Synology con Docker (escrita para v1.19.0, según su página); PromptQuorum no la ha probado. No se encontró una página de política de privacidad propia en el sitio del proyecto ni en la documentación leída; las declaraciones sobre privacidad están en el README, en las preguntas frecuentes y en las páginas del servidor de API. La [guía de instalación](https://home-gallery.org/docs/install/index.html) cubre Compose, y el índice de descargas también lista compilaciones inestables.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -954,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'note',
             text:
-              'Son declaraciones del proyecto y la lectura que PromptQuorum hace de su documentación. No se inspeccionó el tráfico de red ni se auditó el código fuente.',
+              'Son declaraciones del proyecto y la lectura que PromptQuorum hace de su documentación. No se inspeccionó el tráfico de red ni se auditó el código fuente. Las fotos de personas identificables pueden ser datos personales según la normativa de protección de datos; esta página no es asesoramiento jurídico.',
           },
         ],
       },
@@ -969,7 +971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'Lo que no pudimos verificar',
+        title: 'Lo que PromptQuorum no pudo verificar',
         items: [
           '**Calidad de la IA y velocidad.** El README del servidor de API nombra los modelos (MobileNet v1, Coco SSD y face-api.js), pero no se probaron la relevancia de la búsqueda, la precisión del reconocimiento facial ni la velocidad.',
           '**Requisitos de hardware.** La documentación no indica una RAM ni una CPU mínimas para la galería. Sí da un ajuste de memoria de la base de datos (2048 MB por defecto), y según el README del servidor de API su backend más rápido, node, necesita una CPU con instrucciones AVX; wasm (por defecto) y cpu son los otros backends. No se probó si un dispositivo concreto es lo bastante rápido.',
@@ -986,7 +988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Competidores y alternativas',
         content: [
-          'El directorio incluye otras tres herramientas de bibliotecas de fotos analizadas en el mismo segmento.',
+          'El directorio incluye otras cuatro herramientas de bibliotecas de fotos analizadas en el mismo segmento.',
           'Los fabricantes de NAS incluyen sus propias apps de fotos. La página de Synology Photos, leída el 22 de diciembre de 2026, dice que la app funciona en un NAS Synology, no tiene nivel premium, crea álbumes automáticos a partir del reconocimiento de rostros y objetos, la geolocalización y las etiquetas, y admite RAW: [Synology Photos](https://www.synology.com/es-es/dsm/feature/photos).',
         ],
         columns: ['App', 'Plataformas', 'Precio / licencia', 'Diferencia clave'],
@@ -1063,13 +1065,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Home-Gallery es una forma gratuita y con licencia MIT de servir un gran archivo de fotos y vídeos desde tu propio servidor, con etiquetas y descubrimiento con IA. En contra, la instalación requiere una terminal, las funciones de IA envían imágenes de vista previa a la API pública del proyecto salvo que alojes el servidor de API, la galería no tiene inicio de sesión por defecto y aquí no se pudo verificar nada sobre la calidad de la IA. Las versiones son poco frecuentes pero recientes: la última etiqueta, v1.22.0, está fechada el 7 de noviembre de 2026. Encaja con quienes alojan sus propios servicios y se manejan con Docker o la línea de comandos; quien quiera una app de doble clic, copia de seguridad del móvil o IA totalmente local desde el principio debería mirar otras herramientas.',
+          'Home-Gallery es una forma gratuita y con licencia MIT de servir un gran archivo de fotos y vídeos desde tu propio servidor, con etiquetas y descubrimiento con IA. En contra, la instalación requiere una terminal, las funciones de IA envían imágenes de vista previa a la API pública del proyecto salvo que alojes el servidor de API, la galería no tiene inicio de sesión por defecto (según las preguntas frecuentes) y aquí no se pudo verificar nada sobre la calidad de la IA. Las versiones son poco frecuentes pero recientes: la última etiqueta, v1.22.0, está fechada el 7 de noviembre de 2026. Encaja con quienes alojan sus propios servicios y se manejan con Docker o la línea de comandos; quien quiera una app de doble clic, copia de seguridad del móvil o IA totalmente local desde el principio debería mirar otras herramientas.',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
           '[Sitio web de Home-Gallery](https://home-gallery.org/) — resumen, plataformas y enlaces a la documentación, leído el 22 de diciembre de 2026.',
+          '[Documentación de Home-Gallery](https://home-gallery.org/docs/index.html) — índice de la documentación, leído el 22 de diciembre de 2026; indica que Linux/Debian es la plataforma más probada y que Mac y Windows apenas se han probado.',
           '[README de Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — motivación, inicio rápido, límites y las secciones de servicios externos y privacidad, leído el 22 de diciembre de 2026.',
           '[Preguntas frecuentes de Home-Gallery](https://home-gallery.org/docs/faq/index.html) — autenticación, copias de seguridad, API pública, almacenamiento y desactivación de la IA, leído el 22 de diciembre de 2026.',
           '[Documentación del servidor de API](https://home-gallery.org/docs/api-server/index.html) — la API pública y la configuración local con Docker, leído el 22 de diciembre de 2026.',
@@ -1106,22 +1109,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Image & Video Generation',
     heroImage: '/images/home-gallery-review-hero-fr.webp',
-    title: 'Test de Home-Gallery : galerie photo auto-hébergée avec recherche par IA',
+    title: 'Avis sur Home-Gallery : galerie photo auto-hébergée avec recherche par IA',
     seoTitle: 'Home-Gallery : galerie photo auto-hébergée et recherche IA',
     intro:
-      'Home-Gallery est une galerie web gratuite sous licence MIT que vous hébergez vous-même pour parcourir, étiqueter et rechercher de grandes collections de photos et de vidéos. Ses fonctions d’IA (recherche d’images similaires, détection d’objets et reconnaissance faciale) sont assurées par un serveur d’API, et d’après le README, c’est par défaut l’API publique du projet. Ce test s’appuie sur le site web, le README, la documentation, la FAQ, le journal des modifications et les tags du projet, lus le 22 décembre 2026.',
+      'Home-Gallery est une galerie web gratuite sous licence MIT que vous hébergez vous-même pour parcourir, étiqueter et rechercher de grandes collections de photos et de vidéos. Ses fonctions d’IA (recherche d’images similaires, détection d’objets et reconnaissance faciale) sont assurées par un serveur d’API, et d’après le README, c’est par défaut l’API publique du projet. Cet avis s’appuie sur le site web, le README, la documentation, la FAQ, le journal des modifications et les tags du projet, lus le 22 décembre 2026.',
     metaDescription:
-      'Test de Home-Gallery : galerie photo et vidéo auto-hébergée, gratuite et MIT, avec étiquettes et recherche par IA. Installation par binaire ou Docker.',
+      'Avis sur Home-Gallery : galerie photo et vidéo auto-hébergée, gratuite et MIT, avec étiquettes et recherche par IA. Installation par binaire ou Docker.',
     twitterDescription:
-      'Test de Home-Gallery : une galerie web auto-hébergée de photos et de vidéos. Installation par binaire ou Docker, fonctions d’IA qui appellent par défaut une API publique, comment héberger cette API et ce que nous n’avons pas pu vérifier.',
+      'Avis sur Home-Gallery : une galerie web auto-hébergée de photos et de vidéos. Installation par binaire ou Docker, fonctions d’IA qui appellent par défaut une API publique, comment héberger cette API et ce que PromptQuorum n’a pas pu vérifier.',
     audience:
       'Auto-hébergeurs disposant d’une grande archive locale de photos et de vidéos, qui veulent savoir quel effort l’installation demande, quelle étape d’IA quitte la machine par défaut, comment tout garder en local et ce que les sources ne confirment pas.',
     readTime: '7 min de lecture',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
-    primaryTerm: 'Test de Home-Gallery',
+    primaryTerm: 'Avis sur Home-Gallery',
     targetKeywords: [
-      'test home-gallery',
+      'avis home-gallery',
       'galerie photo auto-hébergée',
       'galerie photo auto-hébergée reconnaissance faciale',
       'home gallery xemle github',
@@ -1154,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Fonctions principales', anchor: 'key-features' },
       { label: 'Flux de données et confidentialité', anchor: 'privacy' },
       { label: 'À qui il s’adresse', anchor: 'who-should-use' },
-      { label: 'Ce que nous n’avons pas pu vérifier', anchor: 'who-should-not-use' },
+      { label: 'Ce que PromptQuorum n’a pas pu vérifier', anchor: 'who-should-not-use' },
       { label: 'Concurrents et alternatives', anchor: 'vs-alternatives' },
       { label: 'Questions fréquentes', anchor: 'faq' },
       { label: 'Verdict', anchor: 'verdict' },
@@ -1189,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'note',
             text:
-              'Ce test s’appuie sur le site web, le README, la documentation, la FAQ, le journal des modifications, le README du serveur d’API et les tags du projet, lus le 22 décembre 2026. PromptQuorum n’a pas installé Home-Gallery : la vitesse, la qualité de la recherche et la précision de la reconnaissance faciale ne sont donc pas évaluées.',
+              'Cet avis s’appuie sur le site web, le README, la documentation, la FAQ, le journal des modifications, le README du serveur d’API et les tags du projet, lus le 22 décembre 2026. PromptQuorum n’a pas installé Home-Gallery : la vitesse, la qualité de la recherche et la précision de la reconnaissance faciale ne sont donc pas évaluées.',
           },
         ],
       },
@@ -1223,7 +1226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'Docker',
-            'Comment l’obtenir': '[xemle/home-gallery sur Docker Hub](https://hub.docker.com/r/xemle/home-gallery) ; le [guide d’installation](https://home-gallery.org/docs/install/index.html) couvre Compose',
+            'Comment l’obtenir': '[xemle/home-gallery sur Docker Hub](https://hub.docker.com/r/xemle/home-gallery)',
           },
           {
             Option: 'Documentation',
@@ -1239,11 +1242,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'Toutes les versions',
-            'Comment l’obtenir': '[dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) liste chaque version et les builds instables',
+            'Comment l’obtenir': '[dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) (toutes les versions)',
           },
         ],
         note:
-          'Version examinée : v1.22.0, datée du 7 novembre 2026 dans l’index de téléchargement, le journal des modifications et le tag git ; le dépôt n’a pas de GitHub Releases. Les binaires sont des builds x64, et l’image Docker prend en charge amd64 et arm64. L’installation nécessite un terminal. D’après le guide d’installation du binaire, le premier démarrage est lent, et un logiciel de sécurité sous macOS ou Windows peut bloquer l’application jusqu’à ce que vous l’autorisiez. Un guide tiers explique comment l’exécuter sur un NAS Synology avec Docker (écrit pour la v1.19.0, d’après sa page) ; PromptQuorum ne l’a pas testé. Aucune page de politique de confidentialité distincte n’a été trouvée sur le site du projet ni dans la documentation lue ; les déclarations relatives à la confidentialité figurent dans le README, la FAQ et les pages du serveur d’API.',
+          'Version examinée : v1.22.0, datée du 7 novembre 2026 dans l’index de téléchargement, le journal des modifications et le tag git ; le dépôt n’a pas de GitHub Releases. Les binaires sont des builds x64, et l’image Docker prend en charge amd64 et arm64. L’installation nécessite un terminal. D’après le guide d’installation du binaire, le premier démarrage est lent, et un logiciel de sécurité sous macOS ou Windows peut bloquer l’application jusqu’à ce que vous l’autorisiez. Un guide tiers explique comment l’exécuter sur un NAS Synology avec Docker (écrit pour la v1.19.0, d’après sa page) ; PromptQuorum ne l’a pas testé. Aucune page de politique de confidentialité distincte n’a été trouvée sur le site du projet ni dans la documentation lue ; les déclarations relatives à la confidentialité figurent dans le README, la FAQ et les pages du serveur d’API. Le [guide d’installation](https://home-gallery.org/docs/install/index.html) couvre Compose, et l’index de téléchargement liste aussi les builds instables.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1299,7 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'note',
             text:
-              'Ce sont des déclarations du projet et la lecture que PromptQuorum fait de sa documentation. Le trafic réseau n’a pas été inspecté et le code source n’a pas été audité.',
+              'Ce sont des déclarations du projet et la lecture que PromptQuorum fait de sa documentation. Le trafic réseau n’a pas été inspecté et le code source n’a pas été audité. Les photos de personnes identifiables peuvent constituer des données personnelles au regard du droit de la protection des données ; cette page ne constitue pas un conseil juridique.',
           },
         ],
       },
@@ -1314,7 +1317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'Ce que nous n’avons pas pu vérifier',
+        title: 'Ce que PromptQuorum n’a pas pu vérifier',
         items: [
           '**Qualité de l’IA et vitesse.** Le README du serveur d’API nomme les modèles (MobileNet v1, Coco SSD et face-api.js), mais la pertinence de la recherche, la précision de la reconnaissance faciale et la vitesse n’ont pas été testées.',
           '**Besoins matériels.** La documentation n’indique ni RAM ni CPU minimum pour la galerie. Elle donne un réglage de mémoire pour la base de données (2048 Mo par défaut), et d’après le README du serveur d’API, son backend le plus rapide, node, exige un CPU avec instructions AVX ; wasm (par défaut) et cpu sont les autres backends. Savoir si un appareil donné est assez rapide n’a pas été testé.',
@@ -1331,7 +1334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Concurrents et alternatives',
         content: [
-          'L’annuaire compte trois autres outils de photothèque testés dans le même segment.',
+          'L’annuaire compte quatre autres outils de photothèque passés en revue dans le même segment.',
           'Les fabricants de NAS proposent leurs propres applications photo. La page de Synology Photos, lue le 22 décembre 2026, indique que l’application fonctionne sur un NAS Synology, n’a pas d’offre premium, crée des albums automatiques à partir de la reconnaissance des visages et des objets, de la géolocalisation et des étiquettes, et prend en charge le RAW : [Synology Photos](https://www.synology.com/fr-fr/dsm/feature/photos).',
         ],
         columns: ['Application', 'Plateformes', 'Prix / licence', 'Différence clé'],
@@ -1346,7 +1349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Application: '[PhotoPrism](/fr/power-local-llm/photoprism-review)',
             Plateformes: 'Serveur (Docker), navigateur',
             'Prix / licence': 'Community gratuite / AGPL-3.0',
-            'Différence clé': 'L’IA intégrée pour les étiquettes et les visages tourne sur votre serveur selon son test, alors que Home-Gallery confie cette étape à un serveur d’API',
+            'Différence clé': 'L’IA intégrée pour les étiquettes et les visages tourne sur votre serveur selon son analyse, alors que Home-Gallery confie cette étape à un serveur d’API',
           },
           {
             Application: '[Facet](/fr/power-local-llm/facet-review)',
@@ -1358,7 +1361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Application: '[Photoview](/fr/power-local-llm/photoview-review)',
             Plateformes: 'Serveur (Docker), navigateur',
             'Prix / licence': 'Gratuit / AGPL-3.0',
-            'Différence clé': 'Galerie basée sur des dossiers ; d’après son test, la reconnaissance faciale s’exécute dans le processus du serveur, alors que Home-Gallery confie cette étape à un serveur d’API',
+            'Différence clé': 'Galerie basée sur des dossiers ; d’après son analyse, la reconnaissance faciale s’exécute dans le processus du serveur, alors que Home-Gallery confie cette étape à un serveur d’API',
           },
         ],
         note: 'Vérifiez le prix, la licence et les plateformes actuels de chaque application sur sa propre page.',
@@ -1408,13 +1411,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Home-Gallery est un moyen gratuit, sous licence MIT, de servir une grande archive de photos et de vidéos depuis votre propre serveur, avec étiquettes et découverte par IA. En revanche, l’installation demande un terminal, les fonctions d’IA envoient des aperçus à l’API publique du projet sauf si vous hébergez le serveur d’API, la galerie n’a pas de connexion par défaut, et rien n’a pu être vérifié ici sur la qualité de l’IA. Les versions sont peu fréquentes mais récentes : le dernier tag, v1.22.0, est daté du 7 novembre 2026. Elle convient aux auto-hébergeurs à l’aise avec Docker ou la ligne de commande ; qui veut une application à double-cliquer, une sauvegarde du téléphone ou une IA entièrement locale dès le départ devrait regarder d’autres outils.',
+          'Home-Gallery est un moyen gratuit, sous licence MIT, de servir une grande archive de photos et de vidéos depuis votre propre serveur, avec étiquettes et découverte par IA. En revanche, l’installation demande un terminal, les fonctions d’IA envoient des aperçus à l’API publique du projet sauf si vous hébergez le serveur d’API, la galerie n’a pas de connexion par défaut (d’après la FAQ), et rien n’a pu être vérifié ici sur la qualité de l’IA. Les versions sont peu fréquentes mais récentes : le dernier tag, v1.22.0, est daté du 7 novembre 2026. Elle convient aux auto-hébergeurs à l’aise avec Docker ou la ligne de commande ; qui veut une application à double-cliquer, une sauvegarde du téléphone ou une IA entièrement locale dès le départ devrait regarder d’autres outils.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
           '[Site web de Home-Gallery](https://home-gallery.org/) — aperçu, plateformes et liens vers la documentation, lu le 22 décembre 2026.',
+          '[Documentation de Home-Gallery](https://home-gallery.org/docs/index.html) — index de la documentation, lu le 22 décembre 2026 ; il indique que Linux/Debian est la plateforme la plus testée et que Mac et Windows sont à peine testés.',
           '[README de Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — motivation, démarrage rapide, limites, et sections sur les services externes et la confidentialité, lu le 22 décembre 2026.',
           '[FAQ de Home-Gallery](https://home-gallery.org/docs/faq/index.html) — authentification, sauvegardes, API publique, stockage et désactivation de l’IA, lu le 22 décembre 2026.',
           '[Documentation du serveur d’API](https://home-gallery.org/docs/api-server/index.html) — l’API publique et la mise en place locale avec Docker, lu le 22 décembre 2026.',
@@ -1568,7 +1572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '項目': 'Docker',
-            '入手方法': '[Docker HubのDockerイメージ xemle/home-gallery](https://hub.docker.com/r/xemle/home-gallery)。[インストールガイド](https://home-gallery.org/docs/install/index.html)にComposeの手順があります',
+            '入手方法': '[Docker HubのDockerイメージ xemle/home-gallery](https://hub.docker.com/r/xemle/home-gallery)',
           },
           {
             '項目': 'ドキュメント',
@@ -1588,7 +1592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         note:
-          '対象バージョン：v1.22.0。ダウンロード索引、変更履歴、gitタグのいずれでも2026年11月7日の日付です。リポジトリにGitHub Releasesはありません。バイナリはx64ビルドで、Dockerイメージはamd64とarm64に対応します。インストールにはターミナルが必要です。バイナリのインストールガイドによると、初回起動は遅く、macOSやWindowsのセキュリティソフトがアプリをブロックし、許可が必要になることがあります。SynologyのNASでDockerを使って動かす第三者のガイドがあります（そのページによるとv1.19.0向けに書かれたもの）。PromptQuorumは試していません。プロジェクトのサイトと読み取ったドキュメントには独立したプライバシーポリシーのページが見つからず、プライバシーに関する記述はREADME、FAQ、APIサーバーのページにあります。',
+          '対象バージョン：v1.22.0。ダウンロード索引、変更履歴、gitタグのいずれでも2026年11月7日の日付です。リポジトリにGitHub Releasesはありません。バイナリはx64ビルドで、Dockerイメージはamd64とarm64に対応します。インストールにはターミナルが必要です。バイナリのインストールガイドによると、初回起動は遅く、macOSやWindowsのセキュリティソフトがアプリをブロックし、許可が必要になることがあります。SynologyのNASでDockerを使って動かす第三者のガイドがあります（そのページによるとv1.19.0向けに書かれたもの）。PromptQuorumは試していません。プロジェクトのサイトと読み取ったドキュメントには独立したプライバシーポリシーのページが見つからず、プライバシーに関する記述はREADME、FAQ、APIサーバーのページにあります。[インストールガイド](https://home-gallery.org/docs/install/index.html)にComposeの手順があり、ダウンロード索引には不安定版のビルドも載っています。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1636,15 +1640,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'データの流れとプライバシー',
         content: [
-          '**既定では、類似画像検索、物体検出、顔認識はプロジェクトの公開API（api.home-gallery.org）を使い、READMEによるとすべてのプレビュー画像がそこに送られます。** READMEは画像や個人データは保持されないと付け加えていますが、これはプロジェクト自身の主張で、PromptQuorumでは確認できていません。また、この公開APIはRaspberry Piのような低性能の端末に対応するとREADMEは述べています。',
-          'APIサーバーはDockerイメージxemle/home-gallery-api-serverとしてローカルで動かすこともでき、ギャラリーの設定でそのサーバーを指定したり、各AI機能をオフにしたりできます。そのためHome-Galleryは初期状態ではハイブリッドで、APIサーバーを自分でホストして初めてローカルになります。APIサーバーのREADMEによると、モデルは類似度にMobileNet v1、物体検出にCoco SSD、顔検出にface-api.jsで、いずれもTensorFlow.js上で動きます。顔検出の出力例には、顔の枠と、年齢・性別・表情のスコアが含まれています。Home-Galleryがその出力から何を保存するかは確認していません。逆ジオコーディングでは、ギャラリーがOpenStreetMapのNominatimサービスに問い合わせ、READMEによると送るのは地理座標のみです。 FAQは、同じ送信を低解像度のプレビュー画像すべてと表現しています。',
+          '**既定では、類似画像検索、物体検出、顔認識はプロジェクトの公開API（api.home-gallery.org）を使い、READMEによるとすべてのプレビュー画像がそこに送られます。** READMEは画像や個人データは保持されないと付け加えていますが、これはプロジェクト自身の記載で、PromptQuorumでは確認できていません。また、この公開APIはRaspberry Piのような低性能の端末に対応するとREADMEは述べています。',
+          'APIサーバーはDockerイメージxemle/home-gallery-api-serverとしてローカルで動かすこともでき、ギャラリーの設定でそのサーバーを指定したり、各AI機能をオフにしたりできます。そのためHome-Galleryは初期状態ではハイブリッドで、APIサーバーを自分でホストして初めてローカルになります。APIサーバーのREADMEによると、モデルは類似度にMobileNet v1、物体検出にCoco SSD、顔検出にface-api.jsで、いずれもTensorFlow.js上で動きます。顔検出の出力例には、顔の枠と、年齢・性別・表情のスコアが含まれています。Home-Galleryがその出力から何を保存するかは確認していません。逆ジオコーディングでは、ギャラリーがOpenStreetMapのNominatimサービスに問い合わせ、READMEによると送るのは地理座標のみです。FAQは、同じ送信を低解像度のプレビュー画像すべてと表現しています。',
           'アクセス：FAQによると、ギャラリーはデフォルトではユーザー認証なしで画像を配信し、組み込みの認証はHTTP Basic認証のみで、FAQはHTTPSなしでは安全でないとしています。設定ページには、既定のリッスンアドレスが0.0.0.0、ポートが3000と記載されているため、ユーザーやリバースプロキシを設定しない限り、そのポートに到達できるものはギャラリーを開けます（ドキュメントに対するPromptQuorumの解釈）。1.22.0の変更履歴にはプロキシへの信頼が既定でオフのserver.trustProxyオプションの追加が、1.21.0の変更履歴にはsource APIによる任意ファイルアクセスの修正が記載されています。PromptQuorumはどちらも評価していません。',
         ],
         callouts: [
           {
             type: 'note',
             text:
-              'これらはプロジェクトの記載と、そのドキュメントに対するPromptQuorumの解釈です。ネットワーク通信は調べておらず、ソースコードも監査していません。',
+              'これらはプロジェクトの記載と、そのドキュメントに対するPromptQuorumの解釈です。ネットワーク通信は調べておらず、ソースコードも監査していません。個人を識別できる人物の写真は、プライバシー関連の法令で個人情報に当たる場合があります。このページは法的助言ではありません。',
           },
         ],
       },
@@ -1676,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '競合と代替ツール',
         content: [
-          'ディレクトリには、同じ分野でレビュー済みの写真ライブラリツールがほかに3つあります。',
+          'ディレクトリには、同じ分野でレビュー済みの写真ライブラリツールがほかに4つあります。',
           'NASメーカーは独自の写真アプリを提供しています。2026年12月22日に読み取ったSynology Photosのページによると、このアプリはSynology NASで動作し、プレミアム版はなく、顔・物体認識、位置情報、タグから自動でアルバムを作り、RAWに対応しています：[Synology Photos](https://www.synology.com/ja-jp/dsm/feature/photos)。',
         ],
         columns: ['アプリ', '対応プラットフォーム', '価格／ライセンス', '主な違い'],
@@ -1753,13 +1757,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'Home-Galleryは、大きな写真・動画アーカイブを自分のサーバーから、タグ付けとAI探索つきで配信できる、無料のMITライセンスの方法です。一方で、セットアップにはターミナルが必要で、APIサーバーを自分でホストしない限りAI機能はプレビュー画像をプロジェクトの公開APIに送り、ギャラリーにはデフォルトでログインがなく、AIの品質についてはここでは何も確認できませんでした。リリースは頻繁ではありませんが最近のもので、最新タグv1.22.0は2026年11月7日の日付です。Dockerやコマンドラインになじみのあるセルフホスターに向いています。ダブルクリックで使えるアプリ、スマートフォンのバックアップ、最初から完全にローカルなAIを求める方は、他のツールを検討してください。',
+          'Home-Galleryは、大きな写真・動画アーカイブを自分のサーバーから、タグ付けとAI探索つきで配信できる、無料のMITライセンスの方法です。一方で、セットアップにはターミナルが必要で、APIサーバーを自分でホストしない限りAI機能はプレビュー画像をプロジェクトの公開APIに送り、ギャラリーにはデフォルトでログインがなく（FAQによる）、AIの品質についてはここでは何も確認できませんでした。リリースは頻繁ではありませんが最近のもので、最新タグv1.22.0は2026年11月7日の日付です。Dockerやコマンドラインになじみのあるセルフホスターに向いています。ダブルクリックで使えるアプリ、スマートフォンのバックアップ、最初から完全にローカルなAIを求める方は、他のツールを検討してください。',
       },
       sources: {
         id: 'sources',
         title: '情報源',
         items: [
           '[Home-GalleryのWebサイト](https://home-gallery.org/) — 概要、対応プラットフォーム、ドキュメントへのリンク。2026年12月22日に読み取った。',
+          '[Home-Galleryのドキュメント](https://home-gallery.org/docs/index.html) — ドキュメントの索引。2026年12月22日に読み取った。最もテストされているのはLinux/Debianで、MacとWindowsはほとんどテストされていないと記載。',
           '[Home-GalleryのREADME](https://github.com/xemle/home-gallery/blob/master/README.md) — 動機、クイックスタート、制限、外部サービスとプライバシーの節。2026年12月22日に読み取った。',
           '[Home-GalleryのFAQ](https://home-gallery.org/docs/faq/index.html) — 認証、バックアップ、公開API、ストレージ、AI機能の無効化。2026年12月22日に読み取った。',
           '[APIサーバーのドキュメント](https://home-gallery.org/docs/api-server/index.html) — 公開APIとローカルのDocker構成。2026年12月22日に読み取った。',
@@ -1803,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Análise do Home-Gallery: galeria de fotos e vídeos auto-hospedada, grátis e MIT, com etiquetas e busca por IA. Instalação por binário ou Docker.',
     twitterDescription:
-      'Análise do Home-Gallery: uma galeria web auto-hospedada de fotos e vídeos. Instalação por binário ou Docker, recursos de IA que chamam por padrão uma API pública, como hospedar essa API e o que não conseguimos verificar.',
+      'Análise do Home-Gallery: uma galeria web auto-hospedada de fotos e vídeos. Instalação por binário ou Docker, recursos de IA que chamam por padrão uma API pública, como hospedar essa API e o que a PromptQuorum não conseguiu verificar.',
     audience:
       'Quem se auto-hospeda e tem um grande acervo local de fotos e vídeos e quer saber o esforço de instalação, qual etapa de IA sai do computador por padrão, como manter tudo local e o que as fontes não confirmam.',
     readTime: '7 min de leitura',
@@ -1844,7 +1849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Principais recursos', anchor: 'key-features' },
       { label: 'Fluxo de dados e privacidade', anchor: 'privacy' },
       { label: 'Para quem serve', anchor: 'who-should-use' },
-      { label: 'O que não conseguimos verificar', anchor: 'who-should-not-use' },
+      { label: 'O que a PromptQuorum não conseguiu verificar', anchor: 'who-should-not-use' },
       { label: 'Concorrentes e alternativas', anchor: 'vs-alternatives' },
       { label: 'Perguntas frequentes', anchor: 'faq' },
       { label: 'Veredicto', anchor: 'verdict' },
@@ -1913,7 +1918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Opção': 'Docker',
-            'Onde obter': '[xemle/home-gallery no Docker Hub](https://hub.docker.com/r/xemle/home-gallery); o [guia de instalação](https://home-gallery.org/docs/install/index.html) cobre o Compose',
+            'Onde obter': '[xemle/home-gallery no Docker Hub](https://hub.docker.com/r/xemle/home-gallery)',
           },
           {
             'Opção': 'Documentação',
@@ -1929,11 +1934,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Opção': 'Todos os builds',
-            'Onde obter': '[dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) lista todas as versões e os builds instáveis',
+            'Onde obter': '[dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) (todas as versões)',
           },
         ],
         note:
-          'Versão analisada: v1.22.0, datada de 7 de novembro de 2026 no índice de downloads, no histórico de alterações e na tag do git; o repositório não tem GitHub Releases. Os binários são builds x64 e a imagem Docker oferece suporte a amd64 e arm64. A instalação exige um terminal. Segundo o guia de instalação do binário, a primeira inicialização é lenta, e o software de segurança do macOS ou do Windows pode bloquear o app até você liberá-lo. Existe um guia de terceiros para rodá-lo em um NAS Synology com Docker (escrito para a v1.19.0, segundo a página dele); a PromptQuorum não o testou. Não foi encontrada uma página de política de privacidade própria no site do projeto nem na documentação lida; as declarações sobre privacidade estão no README, no FAQ e nas páginas do servidor de API.',
+          'Versão analisada: v1.22.0, datada de 7 de novembro de 2026 no índice de downloads, no histórico de alterações e na tag do git; o repositório não tem GitHub Releases. Os binários são builds x64 e a imagem Docker oferece suporte a amd64 e arm64. A instalação exige um terminal. Segundo o guia de instalação do binário, a primeira inicialização é lenta, e o software de segurança do macOS ou do Windows pode bloquear o app até você liberá-lo. Existe um guia de terceiros para rodá-lo em um NAS Synology com Docker (escrito para a v1.19.0, segundo a página dele); a PromptQuorum não o testou. Não foi encontrada uma página de política de privacidade própria no site do projeto nem na documentação lida; as declarações sobre privacidade estão no README, no FAQ e nas páginas do servidor de API. O [guia de instalação](https://home-gallery.org/docs/install/index.html) cobre o Compose, e o índice de downloads também lista builds instáveis.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1989,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'note',
             text:
-              'Estas são declarações do projeto e a leitura que a PromptQuorum faz da documentação dele. O tráfego de rede não foi inspecionado e o código-fonte não foi auditado.',
+              'Estas são declarações do projeto e a leitura que a PromptQuorum faz da documentação dele. O tráfego de rede não foi inspecionado e o código-fonte não foi auditado. Fotos de pessoas identificáveis podem ser dados pessoais segundo a lei de proteção de dados; esta página não é aconselhamento jurídico.',
           },
         ],
       },
@@ -2004,7 +2009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'O que não conseguimos verificar',
+        title: 'O que a PromptQuorum não conseguiu verificar',
         items: [
           '**Qualidade da IA e velocidade.** O README do servidor de API cita os modelos (MobileNet v1, Coco SSD e face-api.js), mas relevância da busca, precisão do reconhecimento facial e velocidade não foram testadas.',
           '**Requisitos de hardware.** A documentação não dá RAM nem CPU mínimas para a galeria. Ela dá uma configuração de memória do banco de dados (padrão 2048 MB) e, segundo o README do servidor de API, o backend mais rápido, node, exige uma CPU com instruções AVX; wasm (padrão) e cpu são os outros backends. Se um dispositivo específico é rápido o bastante não foi testado.',
@@ -2021,7 +2026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Concorrentes e alternativas',
         content: [
-          'O diretório tem outras três ferramentas de biblioteca de fotos analisadas no mesmo segmento.',
+          'O diretório tem outras quatro ferramentas de biblioteca de fotos analisadas no mesmo segmento.',
           'Fabricantes de NAS oferecem seus próprios apps de fotos. A página do Synology Photos, lida em 22 de dezembro de 2026, diz que o app roda em um NAS Synology, não tem nível premium, cria álbuns automáticos a partir do reconhecimento de rostos e objetos, da geolocalização e das etiquetas, e oferece suporte a RAW: [Synology Photos](https://www.synology.com/en-global/dsm/feature/photos).',
         ],
         columns: ['App', 'Plataformas', 'Preço / licença', 'Diferença principal'],
@@ -2098,13 +2103,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'O Home-Gallery é uma forma gratuita, com licença MIT, de servir um grande acervo de fotos e vídeos a partir do seu próprio servidor, com etiquetas e descoberta por IA. Em contrapartida, a configuração exige um terminal, os recursos de IA enviam imagens de prévia à API pública do projeto, a menos que você hospede o servidor de API, a galeria não tem login por padrão, e nada sobre a qualidade da IA pôde ser verificado aqui. As versões são pouco frequentes, mas recentes: a tag mais recente, v1.22.0, é datada de 7 de novembro de 2026. Serve para quem hospeda por conta própria e se sente à vontade com Docker ou a linha de comando; quem quer um app de clique duplo, backup do celular ou IA totalmente local desde o início deve olhar outras ferramentas.',
+          'O Home-Gallery é uma forma gratuita, com licença MIT, de servir um grande acervo de fotos e vídeos a partir do seu próprio servidor, com etiquetas e descoberta por IA. Em contrapartida, a configuração exige um terminal, os recursos de IA enviam imagens de prévia à API pública do projeto, a menos que você hospede o servidor de API, a galeria não tem login por padrão (segundo o FAQ), e nada sobre a qualidade da IA pôde ser verificado aqui. As versões são pouco frequentes, mas recentes: a tag mais recente, v1.22.0, é datada de 7 de novembro de 2026. Serve para quem hospeda por conta própria e se sente à vontade com Docker ou a linha de comando; quem quer um app de clique duplo, backup do celular ou IA totalmente local desde o início deve olhar outras ferramentas.',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
           '[Site do Home-Gallery](https://home-gallery.org/) — visão geral, plataformas e links da documentação, lido em 22 de dezembro de 2026.',
+          '[Documentação do Home-Gallery](https://home-gallery.org/docs/index.html) — índice da documentação, lido em 22 de dezembro de 2026; indica que Linux/Debian é a plataforma mais testada e que Mac e Windows quase não foram testados.',
           '[README do Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — motivação, início rápido, limites e as seções sobre serviços externos e privacidade, lido em 22 de dezembro de 2026.',
           '[FAQ do Home-Gallery](https://home-gallery.org/docs/faq/index.html) — autenticação, backups, API pública, armazenamento e desativação dos recursos de IA, lido em 22 de dezembro de 2026.',
           '[Documentação do servidor de API](https://home-gallery.org/docs/api-server/index.html) — a API pública e a configuração local com Docker, lida em 22 de dezembro de 2026.',
@@ -2148,7 +2154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'مراجعة Home-Gallery: معرض صور وفيديو مجاني بترخيص MIT مستضاف ذاتيًا مع وسوم وبحث بالذكاء الاصطناعي. التثبيت بملف تنفيذي أو Docker وما تُرسله ميزاته.',
     twitterDescription:
-      'مراجعة Home-Gallery: معرض ويب مستضاف ذاتيًا للصور والفيديو. التثبيت بملف تنفيذي أو Docker، وميزات ذكاء اصطناعي تستدعي افتراضيًا واجهة عامة، وكيفية استضافة تلك الواجهة، وما لم نتمكن من التحقق منه.',
+      'مراجعة Home-Gallery: معرض ويب مستضاف ذاتيًا للصور والفيديو. التثبيت بملف تنفيذي أو Docker، وميزات ذكاء اصطناعي تستدعي افتراضيًا واجهة عامة، وكيفية استضافة تلك الواجهة، وما لم تتمكن PromptQuorum من التحقق منه.',
     audience:
       'من يستضيفون خدماتهم بأنفسهم ولديهم أرشيف محلي كبير من الصور والفيديو، ويريدون معرفة جهد التثبيت، وأي خطوة ذكاء اصطناعي تغادر الجهاز افتراضيًا، وكيف يبقى كل شيء محليًا، وما لا تؤكده المصادر.',
     readTime: '7 دقائق للقراءة',
@@ -2189,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'الميزات الرئيسية', anchor: 'key-features' },
       { label: 'تدفق البيانات والخصوصية', anchor: 'privacy' },
       { label: 'لمن يناسب', anchor: 'who-should-use' },
-      { label: 'ما لم نتمكن من التحقق منه', anchor: 'who-should-not-use' },
+      { label: 'ما لم تتمكن PromptQuorum من التحقق منه', anchor: 'who-should-not-use' },
       { label: 'المنافسون والبدائل', anchor: 'vs-alternatives' },
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
       { label: 'الخلاصة', anchor: 'verdict' },
@@ -2258,7 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الخيار': 'Docker',
-            'مصدر الحصول عليه': '[xemle/home-gallery على Docker Hub](https://hub.docker.com/r/xemle/home-gallery)؛ ويغطي [دليل التثبيت](https://home-gallery.org/docs/install/index.html) إعداد Compose',
+            'مصدر الحصول عليه': '[xemle/home-gallery على Docker Hub](https://hub.docker.com/r/xemle/home-gallery)',
           },
           {
             'الخيار': 'التوثيق',
@@ -2274,11 +2280,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الخيار': 'جميع الإصدارات',
-            'مصدر الحصول عليه': 'تسرد [dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) كل الإصدارات والإصدارات غير المستقرة',
+            'مصدر الحصول عليه': '[dl.home-gallery.org/dist](https://dl.home-gallery.org/dist) (كل الإصدارات)',
           },
         ],
         note:
-          'النسخة المعتمدة في المراجعة: v1.22.0، وتاريخها 7 نوفمبر 2026 في فهرس التنزيل وسجل التغييرات ووسم git؛ ولا يحتوي المستودع على GitHub Releases. الملفات التنفيذية بنيات x64، وصورة Docker تدعم amd64 وarm64. يتطلب التثبيت طرفية. بحسب دليل تثبيت الملف التنفيذي فإن التشغيل الأول بطيء، وقد يحجب برنامج الأمان في macOS أو Windows التطبيق حتى تسمح به. يوجد دليل من جهة خارجية لتشغيله على Synology NAS عبر Docker (كُتب للإصدار v1.19.0 بحسب صفحته)؛ ولم تختبره PromptQuorum. لم يُعثر على صفحة مستقلة لسياسة الخصوصية في موقع المشروع ولا في الوثائق المقروءة؛ وتوجد البيانات المتعلقة بالخصوصية في README والأسئلة الشائعة وصفحات خادم API.',
+          'النسخة المعتمدة في المراجعة: v1.22.0، وتاريخها 7 نوفمبر 2026 في فهرس التنزيل وسجل التغييرات ووسم git؛ ولا يحتوي المستودع على GitHub Releases. الملفات التنفيذية بنيات x64، وصورة Docker تدعم amd64 وarm64. يتطلب التثبيت طرفية. بحسب دليل تثبيت الملف التنفيذي فإن التشغيل الأول بطيء، وقد يحجب برنامج الأمان في macOS أو Windows التطبيق حتى تسمح به. يوجد دليل من جهة خارجية لتشغيله على Synology NAS عبر Docker (كُتب للإصدار v1.19.0 بحسب صفحته)؛ ولم تختبره PromptQuorum. لم يُعثر على صفحة مستقلة لسياسة الخصوصية في موقع المشروع ولا في الوثائق المقروءة؛ وتوجد البيانات المتعلقة بالخصوصية في README والأسئلة الشائعة وصفحات خادم API. ويغطي [دليل التثبيت](https://home-gallery.org/docs/install/index.html) إعداد Compose، ويسرد فهرس التنزيل أيضًا البنيات غير المستقرة.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2334,7 +2340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'note',
             text:
-              'هذه تصريحات المشروع وقراءة PromptQuorum لتوثيقه. لم تُفحص حركة الشبكة ولم تُراجَع الشيفرة المصدرية.',
+              'هذه تصريحات المشروع وقراءة PromptQuorum لتوثيقه. لم تُفحص حركة الشبكة ولم تُراجَع الشيفرة المصدرية. قد تُعد صور الأشخاص الذين يمكن التعرّف عليهم بيانات شخصية بموجب قوانين الخصوصية؛ وهذه الصفحة ليست استشارة قانونية.',
           },
         ],
       },
@@ -2349,7 +2355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'ما لم نتمكن من التحقق منه',
+        title: 'ما لم تتمكن PromptQuorum من التحقق منه',
         items: [
           '**جودة الذكاء الاصطناعي والسرعة.** يذكر README الخاص بخادم API النماذج (MobileNet v1 وCoco SSD وface-api.js)، لكن لم تُختبر صلة نتائج البحث ولا دقة التعرّف على الوجوه ولا السرعة.',
           '**متطلبات العتاد.** لا تذكر الوثائق حدًّا أدنى لذاكرة RAM أو المعالج للمعرض. وهي تذكر إعدادًا لذاكرة قاعدة البيانات (الافتراضي 2048 MB)، وبحسب README الخاص بخادم API فإن أسرع واجهة خلفية، node، تحتاج إلى معالج يدعم تعليمات AVX، بينما wasm (الافتراضية) وcpu هما الواجهتان الأخريان. ولم يُختبر ما إذا كان جهاز معيّن سريعًا بما يكفي.',
@@ -2366,7 +2372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'المنافسون والبدائل',
         content: [
-          'يضم الدليل ثلاث أدوات أخرى لمكتبات الصور جرت مراجعتها في الفئة نفسها.',
+          'يضم الدليل أربع أدوات أخرى لمكتبات الصور جرت مراجعتها في الفئة نفسها.',
           'تقدّم الشركات المصنّعة لأجهزة NAS تطبيقات صور خاصة بها. تقول صفحة Synology Photos، التي قُرئت في 22 ديسمبر 2026، إن التطبيق يعمل على Synology NAS وليس له مستوى مميز، وينشئ ألبومات تلقائية من التعرّف على الوجوه والكائنات والموقع الجغرافي والوسوم، ويدعم RAW: [Synology Photos](https://www.synology.com/en-global/dsm/feature/photos).',
         ],
         columns: ['التطبيق', 'المنصات', 'السعر / الرخصة', 'الفرق الأبرز'],
@@ -2375,7 +2381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'التطبيق': '[Immich](/ar/power-local-llm/immich-review)',
             'المنصات': 'خادم (Docker)، iOS، Android، متصفح',
             'السعر / الرخصة': 'مجاني / AGPL-3.0',
-            'الفرق الأبرز': 'تطبيقات للهاتف مع نسخ احتياطي وبحث ذكي على الخادم؛ ولم نجد تطبيقًا أصليًا لـ Home-Gallery بل تطبيق ويب فقط',
+            'الفرق الأبرز': 'تطبيقات للهاتف مع نسخ احتياطي وبحث ذكي على الخادم؛ ولم تجد PromptQuorum تطبيقًا أصليًا لـ Home-Gallery بل تطبيق ويب فقط',
           },
           {
             'التطبيق': '[PhotoPrism](/ar/power-local-llm/photoprism-review)',
@@ -2410,7 +2416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'هل يمكنني استخدام Home-Gallery من هاتفي؟',
             a:
-              'يذكر README عرض وسائطك من الهاتف هدفًا، ويدرج الموقع تطبيق PWA. ولم نجد تطبيقًا أصليًا للهاتف.',
+              'يذكر README عرض وسائطك من الهاتف هدفًا، ويدرج الموقع تطبيق PWA. ولم تجد PromptQuorum تطبيقًا أصليًا للهاتف.',
           },
           {
             q: 'هل يدعم عدة مستخدمين؟',
@@ -2443,13 +2449,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'Home-Gallery طريقة مجانية وبترخيص MIT لتقديم أرشيف كبير من الصور والفيديوهات من خادمك الخاص، مع الوسوم والاكتشاف بالذكاء الاصطناعي. في المقابل يتطلب الإعداد طرفية، وترسل ميزات الذكاء الاصطناعي صور المعاينة إلى واجهة API العامة للمشروع ما لم تستضف خادم API بنفسك، ولا يوجد تسجيل دخول افتراضي في المعرض، ولم يمكن التحقق هنا من أي شيء عن جودة الذكاء الاصطناعي. الإصدارات غير متكررة لكنها حديثة: أحدث وسم، v1.22.0، مؤرّخ في 7 نوفمبر 2026. وهو مناسب لمن يستضيف خدماته بنفسه ويرتاح لاستخدام Docker أو سطر الأوامر؛ أما من يريد تطبيقًا بنقرتين أو نسخًا احتياطيًا من الهاتف أو ذكاءً اصطناعيًا محليًا بالكامل من البداية فعليه النظر في أدوات أخرى.',
+          'Home-Gallery طريقة مجانية وبترخيص MIT لتقديم أرشيف كبير من الصور والفيديوهات من خادمك الخاص، مع الوسوم والاكتشاف بالذكاء الاصطناعي. في المقابل يتطلب الإعداد طرفية، وترسل ميزات الذكاء الاصطناعي صور المعاينة إلى واجهة API العامة للمشروع ما لم تستضف خادم API بنفسك، ولا يوجد تسجيل دخول افتراضي في المعرض (بحسب الأسئلة الشائعة)، ولم يمكن التحقق هنا من أي شيء عن جودة الذكاء الاصطناعي. الإصدارات غير متكررة لكنها حديثة: أحدث وسم، v1.22.0، مؤرّخ في 7 نوفمبر 2026. وهو مناسب لمن يستضيف خدماته بنفسه ويرتاح لاستخدام Docker أو سطر الأوامر؛ أما من يريد تطبيقًا بنقرتين أو نسخًا احتياطيًا من الهاتف أو ذكاءً اصطناعيًا محليًا بالكامل من البداية فعليه النظر في أدوات أخرى.',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
           '[موقع Home-Gallery](https://home-gallery.org/) — نظرة عامة والمنصات وروابط الوثائق، قُرئ في 22 ديسمبر 2026.',
+          '[وثائق Home-Gallery](https://home-gallery.org/docs/index.html) — فهرس الوثائق، قُرئ في 22 ديسمبر 2026؛ وفيه أن المنصة الأكثر اختبارًا هي Linux/Debian وأن Mac وWindows بالكاد اختُبرتا.',
           '[README الخاص بـ Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — الدافع والبدء السريع والحدود وقسما الخدمات الخارجية والخصوصية، قُرئ في 22 ديسمبر 2026.',
           '[الأسئلة الشائعة لـ Home-Gallery](https://home-gallery.org/docs/faq/index.html) — المصادقة والنسخ الاحتياطي وواجهة API العامة والتخزين وإيقاف ميزات الذكاء الاصطناعي، قُرئ في 22 ديسمبر 2026.',
           '[وثائق خادم API](https://home-gallery.org/docs/api-server/index.html) — واجهة API العامة وإعداد Docker المحلي، قُرئ في 22 ديسمبر 2026.',
@@ -2493,7 +2500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Home-Gallery 评测：免费、MIT 许可证的自托管照片与视频图库，支持标签和 AI 搜索。可用二进制文件或 Docker 部署，并说明 AI 功能会发送哪些数据。',
     twitterDescription:
-      'Home-Gallery 评测：自托管的照片与视频网页图库。二进制文件或 Docker 部署、默认调用公共 API 的 AI 功能、如何自建该 API，以及我们未能核实的内容。',
+      'Home-Gallery 评测：自托管的照片与视频网页图库。二进制文件或 Docker 部署、默认调用公共 API 的 AI 功能、如何自建该 API，以及 PromptQuorum 未能核实的内容。',
     audience:
       '拥有大量本地照片和视频、自行托管服务的用户，想了解部署成本、默认有哪一步 AI 处理会离开本机、如何保持本地运行，以及哪些内容来源并未确认。',
     readTime: '阅读约7分钟',
@@ -2534,7 +2541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '主要功能', anchor: 'key-features' },
       { label: '数据流向与隐私', anchor: 'privacy' },
       { label: '适合哪些人', anchor: 'who-should-use' },
-      { label: '我们未能核实的内容', anchor: 'who-should-not-use' },
+      { label: 'PromptQuorum 未能核实的内容', anchor: 'who-should-not-use' },
       { label: '竞品与替代方案', anchor: 'vs-alternatives' },
       { label: '常见问题', anchor: 'faq' },
       { label: '结论', anchor: 'verdict' },
@@ -2672,14 +2679,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '数据流向与隐私',
         content: [
           '**默认情况下，相似图片搜索、物体检测和人脸识别使用项目位于 api.home-gallery.org 的公共 API，按 README 所述，所有预览图都会发送到那里。** README 补充说不会保留图片或隐私数据；这是项目自己的说法，PromptQuorum 无法核实。README 还提到，这个公共 API 支持树莓派（Raspberry Pi）等低性能设备。',
-          'API 服务器也可以作为 Docker 镜像 xemle/home-gallery-api-server 在本地运行，图库配置可以指向它，或关闭每一项 AI 功能。因此 Home-Gallery 开箱即为混合模式，自行托管 API 服务器后才是本地模式。按 API 服务器 README 所述，所用模型为：相似度用 MobileNet v1，物体检测用 Coco SSD，人脸检测用 face-api.js，均基于 TensorFlow.js；其人脸检测输出示例包含人脸框以及年龄、性别和表情的分值。Home-Gallery 会从这些输出中保存什么，未作检查。反向地理编码时，图库会向 OpenStreetMap 的 Nominatim 服务查询，按 README 只传输地理坐标。 常见问题把同一传输表述为所有低分辨率预览图。',
+          'API 服务器也可以作为 Docker 镜像 xemle/home-gallery-api-server 在本地运行，图库配置可以指向它，或关闭每一项 AI 功能。因此 Home-Gallery 开箱即为混合模式，自行托管 API 服务器后才是本地模式。按 API 服务器 README 所述，所用模型为：相似度用 MobileNet v1，物体检测用 Coco SSD，人脸检测用 face-api.js，均基于 TensorFlow.js；其人脸检测输出示例包含人脸框以及年龄、性别和表情的分值。Home-Gallery 会从这些输出中保存什么，未作检查。反向地理编码时，图库会向 OpenStreetMap 的 Nominatim 服务查询，按 README 只传输地理坐标。常见问题把同一传输表述为所有低分辨率预览图。',
           '访问方面：按常见问题所述，图库默认不经任何用户认证就提供图片，内置的认证只有 HTTP Basic 认证，常见问题称其在没有 HTTPS 时不安全。配置页面记载的默认监听地址是 0.0.0.0、端口 3000，因此除非你配置用户或反向代理，能连到该端口的任何设备都能打开图库（这是 PromptQuorum 对文档的理解）。1.22.0 的更新日志新增了 server.trustProxy 选项，默认不信任代理；1.21.0 的更新日志列出了对通过 source API 任意访问文件问题的修复；PromptQuorum 没有评估这两项。',
         ],
         callouts: [
           {
             type: 'note',
             text:
-              '以上是项目的说法，以及 PromptQuorum 对其文档的理解。未检查网络流量，也未审计源代码。',
+              '以上是项目的说法，以及 PromptQuorum 对其文档的理解。未检查网络流量，也未审计源代码。可识别个人的照片在隐私法律下可能属于个人数据；本页面不构成法律意见。',
           },
         ],
       },
@@ -2694,7 +2701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: '我们未能核实的内容',
+        title: 'PromptQuorum 未能核实的内容',
         items: [
           '**AI 质量与速度。** API 服务器 README 列出了模型（MobileNet v1、Coco SSD 和 face-api.js），但搜索相关性、人脸识别准确度和速度均未测试。',
           '**硬件需求。** 文档没有给出图库本身的最低内存或 CPU 要求，只给出数据库内存设置（默认 2048 MB）；按 API 服务器 README 所述，其最快的后端 node 需要支持 AVX 指令的 CPU，wasm（默认）和 cpu 是另外两个后端。具体设备是否足够快，未测试。',
@@ -2711,7 +2718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '竞品与替代方案',
         content: [
-          '目录中同一细分领域还有三款已评测的照片库工具。',
+          '目录中同一细分领域还有四款已评测的照片库工具。',
           'NAS 厂商自带照片应用。2026 年 12 月 22 日读取的 Synology Photos 页面称，该应用运行在 Synology NAS 上，没有高级版，会根据人脸和物体识别、地理位置和标签自动生成相册，并支持 RAW：[Synology Photos](https://www.synology.com/en-global/dsm/feature/photos)。',
         ],
         columns: ['应用', '平台', '价格 / 许可证', '主要区别'],
@@ -2788,13 +2795,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'Home-Gallery 是一种免费、采用 MIT 许可证的方式，可以从你自己的服务器提供大型照片和视频档案，并带有标签和 AI 发现功能。另一方面，部署需要终端，除非你自己托管 API 服务器，否则 AI 功能会把预览图发送到项目的公共 API，图库默认没有登录，而且关于 AI 质量的说法这里都无法核实。版本发布不频繁，但并不过时：最新标签 v1.22.0 的日期是 2026 年 11 月 7 日。它适合习惯使用 Docker 或命令行的自托管用户；想要双击即用的应用、手机备份或开箱即完全本地的 AI 的用户，应该另选其他工具。',
+          'Home-Gallery 是一种免费、采用 MIT 许可证的方式，可以从你自己的服务器提供大型照片和视频档案，并带有标签和 AI 发现功能。另一方面，部署需要终端，除非你自己托管 API 服务器，否则 AI 功能会把预览图发送到项目的公共 API，图库默认没有登录（按常见问题所述），而且关于 AI 质量的说法这里都无法核实。版本发布不频繁，但并不过时：最新标签 v1.22.0 的日期是 2026 年 11 月 7 日。它适合习惯使用 Docker 或命令行的自托管用户；想要双击即用的应用、手机备份或开箱即完全本地的 AI 的用户，应该另选其他工具。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
           '[Home-Gallery 官网](https://home-gallery.org/) — 概览、平台和文档链接，2026 年 12 月 22 日读取。',
+          '[Home-Gallery 文档](https://home-gallery.org/docs/index.html) — 文档索引，2026 年 12 月 22 日读取；其中称测试最充分的平台是 Linux/Debian，Mac 和 Windows 几乎没有测试。',
           '[Home-Gallery README](https://github.com/xemle/home-gallery/blob/master/README.md) — 动机、快速开始、限制，以及外部服务与隐私章节，2026 年 12 月 22 日读取。',
           '[Home-Gallery 常见问题](https://home-gallery.org/docs/faq/index.html) — 认证、备份、公共 API、存储以及关闭 AI 功能，2026 年 12 月 22 日读取。',
           '[API 服务器文档](https://home-gallery.org/docs/api-server/index.html) — 公共 API 与本地 Docker 部署，2026 年 12 月 22 日读取。',
@@ -3016,7 +3024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '데이터 흐름과 개인정보',
         content: [
-          '**기본적으로 유사 이미지 검색, 객체 감지, 얼굴 인식은 api.home-gallery.org의 프로젝트 공개 API를 사용하며, README에 따르면 모든 미리보기 이미지가 그곳으로 전송됩니다.** README는 이미지나 개인 데이터를 보관하지 않는다고 덧붙이지만, 이는 프로젝트의 주장이며 PromptQuorum은 확인하지 못했습니다. README는 또한 이 공개 API가 Raspberry Pi 같은 저사양 기기를 지원한다고 말합니다.',
+          '**기본적으로 유사 이미지 검색, 객체 감지, 얼굴 인식은 api.home-gallery.org의 프로젝트 공개 API를 사용하며, README에 따르면 모든 미리보기 이미지가 그곳으로 전송됩니다.** README는 이미지나 개인 데이터를 보관하지 않는다고 덧붙이지만, 이는 프로젝트의 설명이며 PromptQuorum은 확인하지 못했습니다. README는 또한 이 공개 API가 Raspberry Pi 같은 저사양 기기를 지원한다고 말합니다.',
           'API 서버는 대신 Docker 이미지 xemle/home-gallery-api-server로 로컬에서 실행할 수 있고, 갤러리 설정에서 그 서버를 지정하거나 각 AI 기능을 끌 수 있습니다. 따라서 Home-Gallery는 기본 상태에서는 하이브리드이고, API 서버를 직접 운영하면 로컬이 됩니다. API 서버 README에 따르면 모델은 유사도에 MobileNet v1, 객체 감지에 Coco SSD, 얼굴 감지에 face-api.js이며, 모두 TensorFlow.js 기반입니다. 얼굴 감지 출력 예시에는 얼굴 상자와 나이, 성별, 표정 점수가 들어 있습니다. Home-Gallery가 그 출력에서 무엇을 저장하는지는 확인하지 않았습니다. 역지오코딩에서는 갤러리가 OpenStreetMap의 Nominatim 서비스에 조회하며, README에 따르면 지리 좌표만 전송합니다. FAQ는 같은 전송을 모든 저해상도 미리보기 이미지라고 표현합니다.',
           '접근: FAQ에 따르면 갤러리는 기본적으로 사용자 인증 없이 이미지를 제공하고, 내장 인증은 HTTP Basic 인증뿐이며 FAQ는 HTTPS 없이는 안전하지 않다고 말합니다. 설정 페이지에는 기본 수신 주소가 0.0.0.0, 포트가 3000으로 문서화되어 있으므로, 사용자나 리버스 프록시를 설정하지 않으면 그 포트에 닿는 모든 것이 갤러리를 열 수 있습니다(문서에 대한 PromptQuorum의 해석). 1.22.0 변경 이력에는 프록시 신뢰가 기본적으로 꺼진 server.trustProxy 옵션의 추가가, 1.21.0 변경 이력에는 source API를 통한 임의 파일 접근의 수정이 기재되어 있습니다. PromptQuorum은 둘 다 평가하지 않았습니다.',
         ],
@@ -3024,7 +3032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'note',
             text:
-              '이는 프로젝트의 주장과 문서에 대한 PromptQuorum의 해석입니다. 네트워크 트래픽은 점검하지 않았고 소스 코드도 감사하지 않았습니다.',
+              '이는 프로젝트의 설명과 문서에 대한 PromptQuorum의 해석입니다. 네트워크 트래픽은 점검하지 않았고 소스 코드도 감사하지 않았습니다. 신원을 식별할 수 있는 사람의 사진은 개인정보 보호법상 개인정보에 해당할 수 있으며, 이 페이지는 법률 자문이 아닙니다.',
           },
         ],
       },
@@ -3056,7 +3064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '경쟁 제품과 대안',
         content: [
-          '디렉터리에는 같은 분야에서 리뷰한 사진 라이브러리 도구가 세 가지 더 있습니다.',
+          '디렉터리에는 같은 분야에서 리뷰한 사진 라이브러리 도구가 네 가지 더 있습니다.',
           'NAS 제조사는 자체 사진 앱을 제공합니다. 2026년 12월 22일에 읽은 Synology Photos 페이지에 따르면 이 앱은 Synology NAS에서 실행되고, 프리미엄 요금제가 없으며, 얼굴·객체 인식, 위치 정보, 태그로 자동 앨범을 만들고, RAW를 지원합니다: [Synology Photos](https://www.synology.com/ko-kr/dsm/feature/photos).',
         ],
         columns: ['앱', '플랫폼', '가격 / 라이선스', '핵심 차이점'],
@@ -3133,13 +3141,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'Home-Gallery는 큰 사진·동영상 보관함을 내 서버에서 태그와 AI 탐색 기능과 함께 제공하는 무료 MIT 라이선스 방법입니다. 반면 설치에는 터미널이 필요하고, API 서버를 직접 운영하지 않으면 AI 기능이 미리보기 이미지를 프로젝트의 공개 API로 보내며, 갤러리에는 기본 로그인이 없고, AI 품질에 관한 주장은 여기서 확인할 수 없었습니다. 릴리스는 드물지만 최근의 것으로, 최신 태그 v1.22.0은 2026년 11월 7일자입니다. Docker나 명령줄에 익숙한 셀프 호스팅 사용자에게 적합하며, 더블클릭으로 쓰는 앱, 휴대폰 백업, 처음부터 완전히 로컬인 AI를 원한다면 다른 도구를 찾는 편이 좋습니다.',
+          'Home-Gallery는 큰 사진·동영상 보관함을 내 서버에서 태그와 AI 탐색 기능과 함께 제공하는 무료 MIT 라이선스 방법입니다. 반면 설치에는 터미널이 필요하고, API 서버를 직접 운영하지 않으면 AI 기능이 미리보기 이미지를 프로젝트의 공개 API로 보내며, 갤러리에는 (FAQ에 따르면) 기본 로그인이 없고, AI 품질에 관한 주장은 여기서 확인할 수 없었습니다. 릴리스는 드물지만 최근의 것으로, 최신 태그 v1.22.0은 2026년 11월 7일자입니다. Docker나 명령줄에 익숙한 셀프 호스팅 사용자에게 적합하며, 더블클릭으로 쓰는 앱, 휴대폰 백업, 처음부터 완전히 로컬인 AI를 원한다면 다른 도구를 찾는 편이 좋습니다.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
           '[Home-Gallery 웹사이트](https://home-gallery.org/) — 개요, 플랫폼, 문서 링크. 2026년 12월 22일에 읽음.',
+          '[Home-Gallery 문서](https://home-gallery.org/docs/index.html) — 문서 색인. 2026년 12월 22일에 읽음. 가장 많이 테스트된 플랫폼은 Linux/Debian이며 Mac과 Windows는 거의 테스트되지 않았다고 적혀 있음.',
           '[Home-Gallery README](https://github.com/xemle/home-gallery/blob/master/README.md) — 동기, 빠른 시작, 한계, 외부 서비스와 개인정보 항목. 2026년 12월 22일에 읽음.',
           '[Home-Gallery FAQ](https://home-gallery.org/docs/faq/index.html) — 인증, 백업, 공개 API, 저장 공간, AI 기능 끄기. 2026년 12월 22일에 읽음.',
           '[API 서버 문서](https://home-gallery.org/docs/api-server/index.html) — 공개 API와 로컬 Docker 구성. 2026년 12월 22일에 읽음.',

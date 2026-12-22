@@ -54,7 +54,7 @@ export const app: ToolRecord = {
     version: 'v1.22.0',
     versionSourceUrl: 'https://github.com/xemle/home-gallery/tags',
   },
-  verdict: 'Best for self-hosters comfortable with a terminal who want a free, MIT-licensed web gallery for a large photo and video folder with tagging, similar-image search and face detection; limited by the fact that, by the project\'s own README, preview images go to its public api.home-gallery.org by default unless you run the API server yourself, a terminal-run binary instead of an installer, no login by default, and no hands-on testing by PromptQuorum.',
+  verdict: 'Best for self-hosters comfortable with a terminal who want a free, MIT-licensed web gallery for a large photo and video folder with tagging, similar-image search and face detection; limited by the fact that, by the project\'s own README, preview images go to its public api.home-gallery.org by default unless you run the API server yourself, a terminal-run binary instead of an installer, no login by default per the FAQ, and no hands-on testing by PromptQuorum.',
   lastVerifiedDate: '2026-12-22',
   lastUpstreamUpdate: '2026-11-07', // GitHub API pushed_at 2026-11-07T10:51Z; newest tag v1.22.0 and its build are dated 2026-11-07
   lastUpstreamUpdateSource: 'https://github.com/xemle/home-gallery',
