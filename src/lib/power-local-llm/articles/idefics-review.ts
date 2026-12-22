@@ -18,13 +18,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Idefics Review: HuggingFace\'s Open Vision-Language Models, Compared from the Model Cards',
     seoTitle: 'Idefics Review: Idefics vs Idefics2 vs Idefics3 Compared',
     intro:
-      'Idefics is a family of open vision-language models built by the HuggingFace M4 team, explicitly designed as an open reproduction of DeepMind\'s Flamingo. The family has three generations — the original Idefics, Idefics2, and Idefics3 — and they are not interchangeable: they use different base language models, different licenses in practice, and very different hardware requirements. This review covers the real history, which version to actually use today, honest VRAM numbers, and where Idefics is not a good fit, especially for resource-constrained local setups. For a comparable open vision-language model with broader tooling support, see PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review); for running vision models specifically through Ollama (PromptQuorum found no Idefics page in Ollama\'s library on 22 December 2026), see the [Ollama vision models guide](/power-local-llm/ollama-vision-models-review).',
+      'Idefics is a family of open vision-language models built by the HuggingFace M4 team, explicitly designed as an open reproduction of DeepMind\'s Flamingo. The family has three generations — the original Idefics, Idefics2, and Idefics3 — and they are not interchangeable: they use different base language models, different licenses in practice, and very different hardware requirements. This review covers the real history, which version to actually use today, the VRAM figures from the model cards, and where Idefics is not a good fit, especially for resource-constrained local setups. For a comparable open vision-language model with broader tooling support, see PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review); for running vision models specifically through Ollama (PromptQuorum found no Idefics page in Ollama\'s library on 22 December 2026), see the [Ollama vision models guide](/power-local-llm/ollama-vision-models-review).',
     metaDescription:
       'Idefics review: Idefics, Idefics2 and Idefics3 compared on license terms, model-card VRAM figures and benchmarks, and SmolVLM as the later model.',
     twitterDescription:
       'Idefics, Idefics2 and Idefics3 compared: license terms per generation, VRAM figures from the Idefics2 model card, developer-reported benchmarks and where SmolVLM fits.',
     audience:
-      'Developers and researchers evaluating open vision-language models who want an honest comparison of Idefics\' three generations, including license and hardware trade-offs, rather than marketing claims.',
+      'Developers and researchers evaluating open vision-language models who want a comparison of Idefics\' three generations based on the model cards, including license and hardware trade-offs, rather than marketing claims.',
     readTime: '11 min read',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -415,13 +415,13 @@ print(generated_text[0])`,
     title: 'Idefics-Rezension: HuggingFaces offene Vision-Language-Modelle, verglichen anhand der Modellkarten',
     seoTitle: 'Idefics-Rezension: Idefics vs Idefics2 vs Idefics3',
     intro:
-      'Idefics ist eine Familie offener Vision-Language-Modelle des HuggingFace-M4-Teams, die ausdrücklich als offene Nachbildung von DeepMinds Flamingo konzipiert wurde. Die Familie umfasst drei Generationen — das ursprüngliche Idefics, Idefics2 und Idefics3 — und diese sind nicht austauschbar: Sie nutzen unterschiedliche Basis-Sprachmodelle, in der Praxis unterschiedliche Lizenzen und sehr unterschiedliche Hardwareanforderungen. Diese Rezension behandelt die tatsächliche Geschichte, welche Version heute wirklich zu verwenden ist, ehrliche VRAM-Zahlen und wo Idefics nicht passt, insbesondere für ressourcenbeschränkte lokale Setups. Für ein vergleichbares offenes Vision-Language-Modell mit breiterer Tool-Unterstützung siehe PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review); für das Ausführen von Vision-Modellen speziell über Ollama (PromptQuorum fand am 22. Dezember 2026 keine Idefics-Seite in der Ollama-Bibliothek) siehe den [Ollama-Vision-Modelle-Leitfaden](/de/power-local-llm/ollama-vision-models-review).',
+      'Idefics ist eine Familie offener Vision-Language-Modelle des HuggingFace-M4-Teams, die ausdrücklich als offene Nachbildung von DeepMinds Flamingo konzipiert wurde. Die Familie umfasst drei Generationen — das ursprüngliche Idefics, Idefics2 und Idefics3 — und diese sind nicht austauschbar: Sie nutzen unterschiedliche Basis-Sprachmodelle, in der Praxis unterschiedliche Lizenzen und sehr unterschiedliche Hardwareanforderungen. Diese Rezension behandelt die tatsächliche Geschichte, welche Version heute wirklich zu verwenden ist, die VRAM-Angaben der Modellkarten und wo Idefics nicht passt, insbesondere für ressourcenbeschränkte lokale Setups. Für ein vergleichbares offenes Vision-Language-Modell mit breiterer Tool-Unterstützung siehe PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review); für das Ausführen von Vision-Modellen speziell über Ollama (PromptQuorum fand am 22. Dezember 2026 keine Idefics-Seite in der Ollama-Bibliothek) siehe den [Ollama-Vision-Modelle-Leitfaden](/de/power-local-llm/ollama-vision-models-review).',
     metaDescription:
       'Idefics-Rezension: Idefics, Idefics2 und Idefics3 im Vergleich: Lizenzbedingungen, VRAM-Angaben der Modellkarten, Benchmarks und das spätere SmolVLM.',
     twitterDescription:
       'Idefics, Idefics2 und Idefics3 im Vergleich: Lizenzbedingungen je Generation, VRAM-Angaben der Idefics2-Modellkarte, von den Entwicklern berichtete Benchmarks und der Platz von SmolVLM.',
     audience:
-      'Entwickler und Forscher, die offene Vision-Language-Modelle bewerten und einen ehrlichen Vergleich der drei Idefics-Generationen suchen, einschließlich Lizenz- und Hardware-Kompromissen, statt Marketingaussagen.',
+      'Entwickler und Forscher, die offene Vision-Language-Modelle bewerten und einen Vergleich der drei Idefics-Generationen auf Basis der Modellkarten suchen, einschließlich Lizenz- und Hardware-Kompromissen, statt Marketingaussagen.',
     readTime: '11 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -812,13 +812,13 @@ print(generated_text[0])`,
     title: 'Avis sur Idefics : les modèles vision-langage ouverts de HuggingFace, comparés d\'après leurs fiches',
     seoTitle: 'Avis sur Idefics : Idefics vs Idefics2 vs Idefics3',
     intro:
-      'Idefics est une famille de modèles vision-langage ouverts créée par l\'équipe M4 de HuggingFace, explicitement conçue comme une reproduction ouverte de Flamingo de DeepMind. La famille compte trois générations — l\'Idefics original, Idefics2 et Idefics3 — et elles ne sont pas interchangeables : elles utilisent des modèles de langage de base différents, des licences différentes en pratique, et des exigences matérielles très différentes. Cet avis couvre l\'histoire réelle, la version à utiliser réellement aujourd\'hui, des chiffres de VRAM honnêtes, et les cas où Idefics ne convient pas, notamment pour les configurations locales à ressources limitées. Pour un modèle vision-langage ouvert comparable avec une prise en charge d\'outils plus large, voir l\'[avis LLaVA](/fr/power-local-llm/llava-review) de PromptQuorum ; pour exécuter des modèles de vision spécifiquement via Ollama (PromptQuorum n\'a trouvé aucune page Idefics dans la bibliothèque d\'Ollama le 22 décembre 2026), voir le [guide des modèles de vision Ollama](/fr/power-local-llm/ollama-vision-models-review).',
+      'Idefics est une famille de modèles vision-langage ouverts créée par l\'équipe M4 de HuggingFace, explicitement conçue comme une reproduction ouverte de Flamingo de DeepMind. La famille compte trois générations — l\'Idefics original, Idefics2 et Idefics3 — et elles ne sont pas interchangeables : elles utilisent des modèles de langage de base différents, des licences différentes en pratique, et des exigences matérielles très différentes. Cet avis couvre l\'histoire réelle, la version à utiliser réellement aujourd\'hui, les chiffres de VRAM des fiches de modèle, et les cas où Idefics ne convient pas, notamment pour les configurations locales à ressources limitées. Pour un modèle vision-langage ouvert comparable avec une prise en charge d\'outils plus large, voir l\'[avis LLaVA](/fr/power-local-llm/llava-review) de PromptQuorum ; pour exécuter des modèles de vision spécifiquement via Ollama (PromptQuorum n\'a trouvé aucune page Idefics dans la bibliothèque d\'Ollama le 22 décembre 2026), voir le [guide des modèles de vision Ollama](/fr/power-local-llm/ollama-vision-models-review).',
     metaDescription:
       'Avis Idefics : Idefics, Idefics2 et Idefics3 comparés sur les licences, la VRAM des fiches de modèle, les benchmarks et le modèle plus récent SmolVLM.',
     twitterDescription:
       'Idefics, Idefics2 et Idefics3 comparés : licence de chaque génération, VRAM de la fiche d\'Idefics2, benchmarks publiés par les développeurs et place de SmolVLM.',
     audience:
-      'Développeurs et chercheurs évaluant des modèles vision-langage ouverts qui souhaitent une comparaison honnête des trois générations d\'Idefics, y compris les compromis de licence et de matériel, plutôt que des affirmations marketing.',
+      'Développeurs et chercheurs évaluant des modèles vision-langage ouverts qui souhaitent une comparaison des trois générations d\'Idefics fondée sur les fiches de modèle, y compris les compromis de licence et de matériel, plutôt que des affirmations marketing.',
     readTime: '11 min de lecture',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -1209,13 +1209,13 @@ print(generated_text[0])`,
     title: 'Análisis de Idefics: los modelos de visión-lenguaje abiertos de HuggingFace, comparados a partir de sus fichas',
     seoTitle: 'Análisis de Idefics: Idefics vs Idefics2 vs Idefics3',
     intro:
-      'Idefics es una familia de modelos de visión-lenguaje abiertos creada por el equipo M4 de HuggingFace, diseñada explícitamente como una reproducción abierta de Flamingo de DeepMind. La familia tiene tres generaciones — el Idefics original, Idefics2 e Idefics3 — y no son intercambiables: usan modelos de lenguaje base distintos, licencias distintas en la práctica y requisitos de hardware muy diferentes. Este análisis cubre la historia real, qué versión usar realmente hoy, cifras honestas de VRAM y dónde Idefics no encaja bien, especialmente en configuraciones locales con recursos limitados. Para un modelo de visión-lenguaje abierto comparable con un soporte de herramientas más amplio, consulta el [análisis de LLaVA](/es/power-local-llm/llava-review) de PromptQuorum; para ejecutar modelos de visión específicamente mediante Ollama (PromptQuorum no encontró ninguna página de Idefics en la biblioteca de Ollama el 22 de diciembre de 2026), consulta la [guía de modelos de visión de Ollama](/es/power-local-llm/ollama-vision-models-review).',
+      'Idefics es una familia de modelos de visión-lenguaje abiertos creada por el equipo M4 de HuggingFace, diseñada explícitamente como una reproducción abierta de Flamingo de DeepMind. La familia tiene tres generaciones — el Idefics original, Idefics2 e Idefics3 — y no son intercambiables: usan modelos de lenguaje base distintos, licencias distintas en la práctica y requisitos de hardware muy diferentes. Este análisis cubre la historia real, qué versión usar realmente hoy, las cifras de VRAM de las fichas de modelo y dónde Idefics no encaja bien, especialmente en configuraciones locales con recursos limitados. Para un modelo de visión-lenguaje abierto comparable con un soporte de herramientas más amplio, consulta el [análisis de LLaVA](/es/power-local-llm/llava-review) de PromptQuorum; para ejecutar modelos de visión específicamente mediante Ollama (PromptQuorum no encontró ninguna página de Idefics en la biblioteca de Ollama el 22 de diciembre de 2026), consulta la [guía de modelos de visión de Ollama](/es/power-local-llm/ollama-vision-models-review).',
     metaDescription:
       'Análisis de Idefics: Idefics, Idefics2 e Idefics3 comparados en licencias, VRAM de las fichas de modelo, benchmarks y SmolVLM, un modelo posterior.',
     twitterDescription:
       'Idefics, Idefics2 e Idefics3 comparados: licencia de cada generación, VRAM de la ficha de Idefics2, benchmarks publicados por los desarrolladores y el lugar de SmolVLM.',
     audience:
-      'Desarrolladores e investigadores que evalúan modelos de visión-lenguaje abiertos y buscan una comparación honesta de las tres generaciones de Idefics, incluidos los compromisos de licencia y hardware, en lugar de afirmaciones de marketing.',
+      'Desarrolladores e investigadores que evalúan modelos de visión-lenguaje abiertos y buscan una comparación de las tres generaciones de Idefics basada en las fichas de modelo, incluidos los compromisos de licencia y hardware, en lugar de afirmaciones de marketing.',
     readTime: '11 min de lectura',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -2003,13 +2003,13 @@ print(generated_text[0])`,
     title: 'Análise do Idefics: os modelos de visão-linguagem abertos da HuggingFace, comparados a partir das fichas dos modelos',
     seoTitle: 'Análise do Idefics: Idefics vs Idefics2 vs Idefics3',
     intro:
-      'O Idefics é uma família de modelos de visão-linguagem abertos criada pela equipe M4 da HuggingFace, projetada explicitamente como uma reprodução aberta do Flamingo, da DeepMind. A família tem três gerações — o Idefics original, o Idefics2 e o Idefics3 — e elas não são intercambiáveis: usam modelos de linguagem base diferentes, licenças diferentes na prática e requisitos de hardware muito diferentes. Esta análise cobre a história real, qual versão realmente usar hoje, números honestos de VRAM e onde o Idefics não é uma boa opção, especialmente para configurações locais com recursos limitados. Para um modelo de visão-linguagem aberto comparável com suporte de ferramentas mais amplo, veja a [análise do LLaVA](/pt/power-local-llm/llava-review) do PromptQuorum; para rodar modelos de visão especificamente pelo Ollama (O PromptQuorum não encontrou nenhuma página do Idefics na biblioteca do Ollama em 22 de dezembro de 2026), veja o [guia de modelos de visão do Ollama](/pt/power-local-llm/ollama-vision-models-review).',
+      'O Idefics é uma família de modelos de visão-linguagem abertos criada pela equipe M4 da HuggingFace, projetada explicitamente como uma reprodução aberta do Flamingo, da DeepMind. A família tem três gerações — o Idefics original, o Idefics2 e o Idefics3 — e elas não são intercambiáveis: usam modelos de linguagem base diferentes, licenças diferentes na prática e requisitos de hardware muito diferentes. Esta análise cobre a história real, qual versão realmente usar hoje, os números de VRAM das fichas do modelo e onde o Idefics não é uma boa opção, especialmente para configurações locais com recursos limitados. Para um modelo de visão-linguagem aberto comparável com suporte de ferramentas mais amplo, veja a [análise do LLaVA](/pt/power-local-llm/llava-review) do PromptQuorum; para rodar modelos de visão especificamente pelo Ollama (O PromptQuorum não encontrou nenhuma página do Idefics na biblioteca do Ollama em 22 de dezembro de 2026), veja o [guia de modelos de visão do Ollama](/pt/power-local-llm/ollama-vision-models-review).',
     metaDescription:
       'Análise do Idefics: Idefics, Idefics2 e Idefics3 comparados em licenças, VRAM das fichas do modelo, benchmarks e SmolVLM, um modelo posterior.',
     twitterDescription:
       'Idefics, Idefics2 e Idefics3 comparados: licença de cada geração, VRAM da ficha do Idefics2, benchmarks publicados pelos desenvolvedores e o lugar do SmolVLM.',
     audience:
-      'Desenvolvedores e pesquisadores avaliando modelos de visão-linguagem abertos que querem uma comparação honesta das três gerações do Idefics, incluindo trade-offs de licença e hardware, em vez de alegações de marketing.',
+      'Desenvolvedores e pesquisadores avaliando modelos de visão-linguagem abertos que querem uma comparação das três gerações do Idefics com base nas fichas do modelo, incluindo trade-offs de licença e hardware, em vez de alegações de marketing.',
     readTime: '11 min de leitura',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -2400,13 +2400,13 @@ print(generated_text[0])`,
     title: 'مراجعة Idefics: نماذج الرؤية-اللغة المفتوحة من HuggingFace، مقارنة من بطاقات النماذج',
     seoTitle: 'مراجعة Idefics: Idefics مقابل Idefics2 مقابل Idefics3',
     intro:
-      'Idefics هي عائلة من نماذج الرؤية-اللغة المفتوحة طورها فريق M4 التابع لـ HuggingFace، وصُممت صراحة بوصفها نسخة مفتوحة من Flamingo الخاص بـ DeepMind. تضم العائلة ثلاثة أجيال — Idefics الأصلي، وIdefics2، وIdefics3 — وهي غير قابلة للتبديل: تستخدم نماذج لغوية أساسية مختلفة، ورخصًا مختلفة من الناحية العملية، ومتطلبات عتاد مختلفة جدًا. تتناول هذه المراجعة التاريخ الفعلي، والإصدار الذي يجب استخدامه فعليًا اليوم، وأرقام VRAM الصادقة، والحالات التي لا يناسبها Idefics، خصوصًا في الإعدادات المحلية محدودة الموارد. للاطلاع على نموذج رؤية-لغة مفتوح مماثل بدعم أدوات أوسع، راجع [مراجعة LLaVA](/ar/power-local-llm/llava-review) من PromptQuorum؛ ولتشغيل نماذج الرؤية تحديدًا عبر Ollama (لم يجد PromptQuorum صفحة لـ Idefics في مكتبة Ollama في 22 ديسمبر 2026)، راجع [دليل نماذج رؤية Ollama](/ar/power-local-llm/ollama-vision-models-review).',
+      'Idefics هي عائلة من نماذج الرؤية-اللغة المفتوحة طورها فريق M4 التابع لـ HuggingFace، وصُممت صراحة بوصفها نسخة مفتوحة من Flamingo الخاص بـ DeepMind. تضم العائلة ثلاثة أجيال — Idefics الأصلي، وIdefics2، وIdefics3 — وهي غير قابلة للتبديل: تستخدم نماذج لغوية أساسية مختلفة، ورخصًا مختلفة من الناحية العملية، ومتطلبات عتاد مختلفة جدًا. تتناول هذه المراجعة التاريخ الفعلي، والإصدار الذي يجب استخدامه فعليًا اليوم، وأرقام VRAM الواردة في بطاقات النماذج، والحالات التي لا يناسبها Idefics، خصوصًا في الإعدادات المحلية محدودة الموارد. للاطلاع على نموذج رؤية-لغة مفتوح مماثل بدعم أدوات أوسع، راجع [مراجعة LLaVA](/ar/power-local-llm/llava-review) من PromptQuorum؛ ولتشغيل نماذج الرؤية تحديدًا عبر Ollama (لم يجد PromptQuorum صفحة لـ Idefics في مكتبة Ollama في 22 ديسمبر 2026)، راجع [دليل نماذج رؤية Ollama](/ar/power-local-llm/ollama-vision-models-review).',
     metaDescription:
       'مراجعة Idefics: مقارنة Idefics وIdefics2 وIdefics3 من حيث التراخيص وVRAM الوارد في بطاقات النماذج ونتائج الاختبارات، مع SmolVLM بوصفه نموذجًا لاحقًا.',
     twitterDescription:
       'مقارنة Idefics وIdefics2 وIdefics3: ترخيص كل جيل، وVRAM الوارد في بطاقة Idefics2، ونتائج الاختبارات التي نشرها المطورون، وموقع SmolVLM.',
     audience:
-      'المطورون والباحثون الذين يقيّمون نماذج الرؤية-اللغة المفتوحة ويريدون مقارنة صريحة بين أجيال Idefics الثلاثة، بما في ذلك مقايضات الترخيص والعتاد، بدلًا من ادعاءات تسويقية.',
+      'المطورون والباحثون الذين يقيّمون نماذج الرؤية-اللغة المفتوحة ويريدون مقارنة بين أجيال Idefics الثلاثة مبنية على بطاقات النماذج، بما في ذلك مقايضات الترخيص والعتاد، بدلًا من ادعاءات تسويقية.',
     readTime: '11 دقيقة قراءة',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
@@ -2797,13 +2797,13 @@ print(generated_text[0])`,
     title: 'Idefics评测:HuggingFace开源视觉语言模型,基于模型卡片的对比',
     seoTitle: 'Idefics评测:Idefics2与Idefics3对比',
     intro:
-      'Idefics是HuggingFace M4团队打造的一系列开源视觉语言模型,明确定位为对DeepMind Flamingo的开放复现。该系列包含三代——原始Idefics、Idefics2和Idefics3——它们并不能互相替代:使用不同的基座语言模型,实际许可证也不同,硬件需求差异也很大。本评测涵盖真实历史、今天究竟该用哪个版本、诚实的VRAM数据,以及Idefics不适合的场景,尤其是资源有限的本地环境。若想深入了解一个工具支持更广的类似开源视觉语言模型,请参阅PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review);若想专门通过Ollama运行视觉模型(PromptQuorum于2026年12月22日在Ollama库中未找到Idefics页面),请参阅[Ollama视觉模型指南](/zh/power-local-llm/ollama-vision-models-review)。',
+      'Idefics是HuggingFace M4团队打造的一系列开源视觉语言模型,明确定位为对DeepMind Flamingo的开放复现。该系列包含三代——原始Idefics、Idefics2和Idefics3——它们并不能互相替代:使用不同的基座语言模型,实际许可证也不同,硬件需求差异也很大。本评测涵盖真实历史、今天究竟该用哪个版本、模型卡片中的VRAM数据,以及Idefics不适合的场景,尤其是资源有限的本地环境。若想深入了解一个工具支持更广的类似开源视觉语言模型,请参阅PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review);若想专门通过Ollama运行视觉模型(PromptQuorum于2026年12月22日在Ollama库中未找到Idefics页面),请参阅[Ollama视觉模型指南](/zh/power-local-llm/ollama-vision-models-review)。',
     metaDescription:
       'Idefics、Idefics2与Idefics3逐代对比:许可证、模型卡片中的显存数据、开发者公布的基准测试,并说明后来的模型SmolVLM的位置。',
     twitterDescription:
       'Idefics、Idefics2与Idefics3对比:各代许可证、Idefics2模型卡片中的显存数据、开发者公布的基准成绩,以及SmolVLM的位置。',
     audience:
-      '正在评估开源视觉语言模型的开发者和研究人员,希望获得对Idefics三代模型的诚实比较,包括许可证与硬件方面的权衡,而非营销说辞。',
+      '正在评估开源视觉语言模型的开发者和研究人员,希望获得基于模型卡片对Idefics三代模型的比较,包括许可证与硬件方面的权衡,而非营销说辞。',
     readTime: '11分钟阅读',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Idefics',
