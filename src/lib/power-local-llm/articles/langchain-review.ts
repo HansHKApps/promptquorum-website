@@ -80,7 +80,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'LangSmith, the paid observability layer, starts free (Developer tier) and scales to $39/seat/month (Plus) or custom Enterprise pricing',
           "LangGraph is the dedicated library for stateful, graph-based agent orchestration — not a separate company or a separate product line",
           'Local AI: the langchain-ollama package connects chains and agents to models that Ollama serves on your own machine',
-          'Latest GitHub releases: langchain 1.7.1 and langchain-core 1.9.6 (both 2026-12-21) and langgraph 1.3.5 (2026-12-18); the langchain repository was last pushed to on 2026-12-21; langchain 1.x requires Python 3.11 or newer',
+          'Latest GitHub releases: langchain 1.7.1 and langchain-core 1.9.6 (both 2026-12-21) and langgraph 1.3.5 (2026-12-18); the langchain repository was last pushed to on 2026-12-21; langchain 1.5 and later require Python 3.11 or newer',
         ],
         callouts: [
           { type: 'note', text: 'LangChain is a framework you write code against, not a downloadable app — there is no GUI to install. This review covers the Python/JavaScript library, the LangSmith observability platform, and LangGraph agent orchestration together, since LangChain Inc. builds and sells all three as one connected stack.' },
@@ -91,7 +91,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Who Built LangChain, and How Is It Funded?',
         content: [
           '**Harrison Chase built LangChain, and LangChain Inc. is now a venture-backed company whose Series C raised $300 million at a $3 billion valuation.** The first version of the LangChain Python package was released on 24 October 2022 — one month before ChatGPT launched and pulled a wave of new developers toward LLM application tooling.',
-          'Benchmark led a $10 million seed round announced on 4 April 2023. On 15 February 2024, LangChain announced the general availability of LangSmith together with a $25 million Series A led by Sequoia Capital. On 20 October 2025, it announced a $125 million Series B led by IVP, alongside existing investors Sequoia, Benchmark and Amplify and new investors CapitalG and Sapphire Ventures, at a $1.25 billion valuation. On 13 November 2026, it announced a $300 million Series C led by CapitalG, with new investors GIC and DFJ Growth and existing investors IVP and Sapphire Ventures, at a $3 billion valuation. Those four announced rounds add up to $460 million.',
+          'Benchmark led a $10 million seed round announced on 4 April 2023. On 15 February 2024, LangChain announced the general availability of LangSmith together with a $25 million Series A led by Sequoia Capital. On 20 October 2025, it announced a $125 million Series B led by IVP, alongside existing investors including Sequoia, Benchmark and Amplify and new investors including CapitalG and Sapphire Ventures, at a $1.25 billion valuation. On 13 November 2026, it announced a $300 million Series C led by CapitalG, with new investors including GIC and DFJ Growth and existing investors including IVP and Sapphire Ventures, among others, at a $3 billion valuation. Those four announced rounds add up to $460 million.',
         ],
         itemHeadings: true,
         rows: [
@@ -106,7 +106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Milestone', 'Date', 'What it means'],
         callouts: [
-          { type: 'note', text: "The MIT license on the open-source framework does not change regardless of how much LangChain Inc. raises — venture funding pays for the development of LangSmith, including LangSmith Deployment (formerly LangGraph Platform), not a paywall on the core library." },
+          { type: 'note', text: "The MIT license on the released versions of the open-source framework is not affected by LangChain Inc.'s funding rounds; the Series C announcement does not say which products the money pays for." },
         ],
       },
       overview: {
@@ -134,14 +134,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'langchain-pricing',
         title: 'How Much Does LangChain Cost?',
-        content: "**The LangChain framework itself is completely free — LangSmith, which includes LangSmith Deployment (formerly LangGraph Platform), is the paid add-on.** LangChain Inc. does not charge for the open-source library; its revenue comes from optional hosted tools built around it.",
+        content: "**The LangChain framework itself is completely free — LangSmith, which includes LangSmith Agent Server (formerly LangSmith Deployment, earlier LangGraph Platform), is the paid add-on.** LangChain Inc. does not charge for the open-source library; its revenue comes from optional hosted tools built around it.",
         items: [
-          'LangChain (the framework): free forever under the MIT license, whether self-hosted, used commercially, or modified',
+          'LangChain (the framework): free under the MIT license for the released versions, whether self-hosted, used commercially, or modified',
           'LangSmith Developer tier: $0 per seat per month, one seat, up to 5,000 base traces per month, then pay-as-you-go',
           'LangSmith Plus tier: $39 per seat per month, unlimited seats, up to 10,000 base traces per month included',
           'LangSmith Enterprise: custom pricing, adds self-hosted and hybrid deployment options',
           'Pay-as-you-go usage beyond the included allowance is billed in LSUs (LangChain Standard Units) at $1.00 per LSU, per the pricing page',
-          'LangSmith Deployment (hosted agent deployment): the Plus plan includes one free small serverless deployment, and Enterprise pricing is custom — [contact LangChain\'s sales team](https://www.langchain.com/contact-sales) for a quote',
+          'LangSmith Agent Server (hosted agent deployment): the Plus plan includes one free small serverless deployment, and Enterprise pricing is custom — [contact LangChain\'s sales team](https://www.langchain.com/contact-sales) for a quote',
           'A startup program offers up to $10,000 in LangSmith credits for VC-backed companies',
           'LangSmith keeps base traces for 14 days and extended traces for 180 days; moving traces to extended retention costs extra',
           'LangSmith cloud regions: US (GCP, AWS, Azure), EU (GCP) and APAC (GCP); LangChain\'s regions FAQ states that prices are the same in every region and that moving a workspace between regions is not supported',
@@ -149,11 +149,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Tier', 'Price', 'Best For'],
         rows: [
-          { 'Tier': 'LangChain framework', 'Price': 'Free (MIT license)', 'Best For': 'Everyone — no cost, ever' },
+          { 'Tier': 'LangChain framework', 'Price': 'Free (MIT license)', 'Best For': 'Everyone — the framework itself costs nothing' },
           { 'Tier': 'LangSmith Developer', 'Price': '$0/seat/mo, 5K traces', 'Best For': 'Solo devs, prototyping' },
           { 'Tier': 'LangSmith Plus', 'Price': '$39/seat/mo, 10K traces', 'Best For': 'Small teams, more usage' },
-          { 'Tier': 'LangSmith Enterprise', 'Price': 'Custom pricing', 'Best For': 'Self-hosted/hybrid, compliance' },
-          { 'Tier': 'LangSmith Deployment', 'Price': 'Plus: 1 free small deployment', 'Best For': 'Production agent hosting' },
+          { 'Tier': 'LangSmith Enterprise', 'Price': 'Custom pricing', 'Best For': 'Self-hosted/hybrid, data-control needs' },
+          { 'Tier': 'LangSmith Agent Server', 'Price': 'Plus: 1 free small deployment', 'Best For': 'Production agent hosting' },
         ],
         note: 'Prices verified against [LangChain\'s official pricing page](https://www.langchain.com/pricing) on 2026-12-22 and billed in USD worldwide — check the live page before budgeting, since SaaS tiers change without much notice.',
       },
@@ -162,7 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'How Do You Install and Get Started With LangChain?',
         content: "**Installing LangChain takes one pip or npm command — no account, license key, or server required for the open-source framework.** LangSmith tracing is opt-in and only activates if you set its API key.",
         numberedItems: [
-          'Check that Python 3.11 or newer is installed; langchain 1.x requires it.',
+          'Check that Python 3.11 or newer is installed; langchain 1.5 and later require it.',
           'Install the core package and a model provider integration: `pip install langchain langchain-openai` (Python) or `npm install langchain @langchain/openai` (JavaScript/TypeScript).',
           "Set your model provider's API key as an environment variable (for example `OPENAI_API_KEY`) — LangChain does not provide or proxy model access itself.",
           'Build a chain with LCEL: combine a prompt template, a chat model, and an output parser with the pipe operator (`prompt | model | parser`), then call `.invoke()` on the result.',
@@ -172,7 +172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'Do I need an OpenAI or Anthropic account to use LangChain?', a: "You need an account and API key with whichever model provider you choose to call — LangChain itself does not host or resell model access. It supports OpenAI, Anthropic, Google, and dozens of other providers, plus fully local models through integrations like Ollama." },
-          { q: 'Does installing LangChain require LangSmith?', a: 'No. LangSmith tracing is entirely optional and only activates when you set the LANGSMITH_TRACING environment variable and an API key. You can build and run LangChain applications indefinitely without ever creating a LangSmith account.' },
+          { q: 'Does installing LangChain require LangSmith?', a: 'No. LangSmith tracing is entirely optional and only activates when you set the LANGSMITH_TRACING environment variable and an API key. You can build and run LangChain applications without creating a LangSmith account.' },
         ],
       },
       localModels: {
@@ -180,7 +180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'How Do You Run LangChain With Local AI?',
         content: '**LangChain runs with local AI through the langchain-ollama package: install it, pull a model with Ollama, and point ChatOllama at it, with no cloud model API key.** The same chains, retrievers and agents work with a local model because LangChain treats it as another chat model.',
         items: [
-          'Install the integration with `pip install -U langchain-ollama`; langchain 1.x requires Python 3.11 or newer.',
+          'Install the integration with `pip install -U langchain-ollama`; langchain 1.5 and later require Python 3.11 or newer.',
           'Install [Ollama](https://ollama.com) and pull a model with tool-calling support, for example `ollama pull gpt-oss:20b`, the model used in the official integration docs.',
           'Create the model with `ChatOllama(model="gpt-oss:20b", temperature=0)` and pass it to a chain or to `create_agent` like any other chat model.',
           'Agents need tool calling: use `bind_tools()` with a tool-capable model, because a model without tool support cannot drive an agent loop.',
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Mistake 1: Assuming LangChain and LangSmith are the same product',
-            content: 'LangChain is the free, open-source framework; LangSmith is a separate, optional paid observability product built by the same company, LangChain Inc. You can build and ship LangChain applications without ever touching LangSmith or paying anything.',
+            content: 'LangChain is the free, open-source framework; LangSmith is a separate, optional paid observability product built by the same company, LangChain Inc. You can build and ship LangChain applications without using LangSmith; the framework itself costs nothing, but model-provider and hosting costs, if any, are separate.',
           },
           {
             title: "Mistake 2: Judging current LangChain by its pre-1.0 reputation for breaking changes",
@@ -276,10 +276,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'How many GitHub stars does LangChain have?', a: `The core langchain-ai/langchain repository has passed ${ST.en('langchain', 'bare')} GitHub stars, making it one of the most-starred AI application frameworks on GitHub.` },
           { q: 'Can I run LangChain with local, self-hosted models instead of a cloud API?', a: 'Yes. LangChain integrates with local model runners like Ollama and llama.cpp through dedicated partner packages, so chains and agents can call locally hosted models instead of, or alongside, cloud providers.' },
           { q: 'Is LangChain better than LlamaIndex?', a: 'Neither is strictly better — they serve overlapping but distinct purposes. LangChain is a general-purpose framework for chains and agents across many use cases; [LlamaIndex](/power-local-llm/llamaindex-rag-framework-review) is more specialized around retrieval and data indexing for RAG. Many production systems use both together.' },
-          { q: 'What is the latest LangChain version?', a: 'GitHub lists langchain 1.7.1 and langchain-core 1.9.6 (both 2026-12-21) as the latest release tags in the langchain-ai/langchain repository and 1.3.5 (2026-12-18) for langgraph. The 1.x line carries the commitment to no breaking changes until 2.0 that was announced with the 1.0 releases, and langchain 1.x requires Python 3.11 or newer.' },
+          { q: 'What is the latest LangChain version?', a: 'GitHub lists langchain 1.7.1 and langchain-core 1.9.6 (both 2026-12-21) as the latest release tags in the langchain-ai/langchain repository and 1.3.5 (2026-12-18) for langgraph. The 1.x line carries the commitment to no breaking changes until 2.0 that was announced with the 1.0 releases, and langchain 1.5 and later require Python 3.11 or newer.' },
           { q: 'Is LangChain open source?', a: 'Yes. The langchain-ai/langchain repository on GitHub is MIT-licensed, and LangGraph is open source as well. LangSmith, the hosted observability and deployment platform from LangChain Inc., is a separate commercial service.' },
           { q: 'Is LangChain free for commercial use?', a: 'Yes. The MIT license allows commercial use, modification and redistribution of the framework without fees, provided the copyright and license notice stay with the code. Your costs come from the model APIs you call, your own infrastructure and optional LangSmith plans.' },
-          { q: 'Where does LangSmith store data, and is there an EU region?', a: 'LangChain\'s regions FAQ lists LangSmith cloud hosts in the US (GCP, AWS and Azure), the EU (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) and APAC (GCP). It says data can be hosted in a supported region regardless of where the customer is located, that prices and terms are the same in each region, and that migrating between regions is not supported. If your account is in the EU region, LangChain\'s tracing docs say to set `LANGSMITH_ENDPOINT` to `https://eu.api.smith.langchain.com`; without it the API key is not recognised and requests fail to authenticate. Review LangChain\'s data-processing terms yourself before sending personal data.' },
+          { q: 'Where does LangSmith store data, and is there an EU region?', a: 'LangChain\'s regions FAQ lists LangSmith cloud hosts in the US (GCP, AWS and Azure), the EU (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) and APAC (GCP). It says data can be hosted in a supported region regardless of where the customer is located, that prices and terms are the same in each region, and that migrating between regions is not supported. If your account is in the EU region, LangChain\'s tracing docs say to set `LANGSMITH_ENDPOINT` to `https://eu.api.smith.langchain.com`; without it the API key is not recognised and requests fail to authenticate. Review LangChain\'s data-processing terms yourself before sending personal data. An EU hosting region is a data-location option, not a compliance guarantee; this is not legal advice.' },
           { q: 'When was LangChain released?', a: 'The first version of the LangChain Python package was released on 24 October 2022 by Harrison Chase. LangChain 0.1.0 followed in January 2024, and LangChain 1.0 and LangGraph 1.0 reached general availability in October 2025.' },
         ],
       },
@@ -298,7 +298,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.langchain.com/blog/series-c', title: 'LangChain Series C announcement', description: 'LangChain Inc.\'s Series C announcement (13 November 2026).' },
           { url: 'https://docs.langchain.com/langsmith/regions-faq', title: 'LangSmith regions FAQ', description: 'LangChain\'s list of LangSmith cloud regions, hosts and data-residency statements.' },
           { url: 'https://docs.langchain.com/oss/python/integrations/chat/ollama', title: 'ChatOllama integration', description: 'Official LangChain page for running chat models served by Ollama.' },
-          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'LangChain Python changelog', description: 'Release notes for langchain and langchain-core, including the Python 3.11 requirement.' },
+          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'LangChain Python changelog', description: 'Release notes for langchain and langchain-core, including the end of Python 3.10 support in langchain 1.5 and langchain-core 1.8.' },
+          { url: 'https://www.langchain.com/blog/langgraph-platform-ga', title: 'LangGraph Platform is now Generally Available', description: "LangChain Inc.'s May 2025 launch post; a note at the top says LangGraph Platform was renamed LangSmith Deployment in October 2025." },
+          { url: 'https://www.langchain.com/langsmith/deployment', title: 'LangSmith Agent Server', description: "LangChain Inc.'s product page; its FAQ says LangSmith Deployment was renamed LangSmith Agent Server in November 2026." },
           { url: 'https://www.langchain.com/resources/langchain-vs-llamaindex', title: 'LangChain vs LlamaIndex', description: 'LangChain Inc.\'s comparison, including the frameworks LangSmith supports.' },
         ],
       },
@@ -390,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'LangSmith, die kostenpflichtige Observability-Schicht, startet kostenlos (Developer-Stufe) und skaliert bis 39 $/Sitzplatz/Monat (Plus) oder individuelle Enterprise-Preise',
           'LangGraph ist die eigenständige Bibliothek für zustandsbehaftete, graphbasierte Agenten-Orchestrierung — kein separates Unternehmen und keine separate Produktlinie',
           'Lokale KI: Das Paket langchain-ollama verbindet Chains und Agenten mit Modellen, die Ollama auf Ihrem eigenen Rechner bereitstellt',
-          'Neueste GitHub-Releases: langchain 1.7.1 und langchain-core 1.9.6 (beide 2026-12-21) sowie langgraph 1.3.5 (2026-12-18); das Repository langchain erhielt zuletzt am 2026-12-21 einen Push; langchain 1.x setzt Python 3.11 oder neuer voraus',
+          'Neueste GitHub-Releases: langchain 1.7.1 und langchain-core 1.9.6 (beide 2026-12-21) sowie langgraph 1.3.5 (2026-12-18); das Repository langchain erhielt zuletzt am 2026-12-21 einen Push; langchain ab Version 1.5 setzt Python 3.11 oder neuer voraus',
         ],
         callouts: [
           { type: 'note', text: 'LangChain ist ein Framework, gegen das man Code schreibt, keine herunterladbare App — es gibt keine GUI zum Installieren. Diese Bewertung behandelt die Python-/JavaScript-Bibliothek, die LangSmith-Observability-Plattform und die LangGraph-Agenten-Orchestrierung zusammen, da LangChain Inc. alle drei als einen verbundenen Stack baut und verkauft.' },
@@ -401,7 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wer hat LangChain entwickelt, und wie wird es finanziert?',
         content: [
           '**Harrison Chase hat LangChain gebaut, und LangChain Inc. ist heute ein wagniskapitalfinanziertes Unternehmen, dessen Series C 300 Millionen $ bei einer Bewertung von 3 Milliarden $ einbrachte.** Die erste Version des LangChain-Python-Pakets erschien am 24. Oktober 2022 — einen Monat vor dem Start von ChatGPT, das eine Welle neuer Entwickler zu Werkzeugen für LLM-Anwendungen brachte.',
-          'Benchmark führte eine Seed-Runde über 10 Millionen $, angekündigt am 4. April 2023. Am 15. Februar 2024 verkündete LangChain die allgemeine Verfügbarkeit von LangSmith zusammen mit einer von Sequoia Capital geführten Series A über 25 Millionen $. Am 20. Oktober 2025 folgte eine von IVP geführte Series B über 125 Millionen $, gemeinsam mit den bestehenden Investoren Sequoia, Benchmark und Amplify sowie den neuen Investoren CapitalG und Sapphire Ventures, bei einer Bewertung von 1,25 Milliarden $. Am 13. November 2026 folgte eine von CapitalG geführte Series C über 300 Millionen $ bei einer Bewertung von 3 Milliarden $, mit den neuen Investoren GIC und DFJ Growth sowie den bestehenden Investoren IVP und Sapphire Ventures. Diese vier angekündigten Runden summieren sich auf 460 Millionen $.',
+          'Benchmark führte eine Seed-Runde über 10 Millionen $, angekündigt am 4. April 2023. Am 15. Februar 2024 verkündete LangChain die allgemeine Verfügbarkeit von LangSmith zusammen mit einer von Sequoia Capital geführten Series A über 25 Millionen $. Am 20. Oktober 2025 folgte eine von IVP geführte Series B über 125 Millionen $, gemeinsam mit bestehenden Investoren, darunter Sequoia, Benchmark und Amplify, sowie neuen Investoren, darunter CapitalG und Sapphire Ventures, bei einer Bewertung von 1,25 Milliarden $. Am 13. November 2026 folgte eine von CapitalG geführte Series C über 300 Millionen $ bei einer Bewertung von 3 Milliarden $, mit neuen Investoren, darunter GIC und DFJ Growth, sowie bestehenden Investoren, darunter IVP und Sapphire Ventures. Diese vier angekündigten Runden summieren sich auf 460 Millionen $.',
         ],
         itemHeadings: true,
         rows: [
@@ -416,7 +418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Meilenstein', 'Datum', 'Bedeutung'],
         callouts: [
-          { type: 'note', text: 'Die MIT-Lizenz des Open-Source-Frameworks ändert sich nicht, unabhängig davon, wie viel Kapital LangChain Inc. einsammelt — Venture-Kapital finanziert die Entwicklung von LangSmith, einschließlich LangSmith Deployment (früher LangGraph Platform), nicht eine Bezahlschranke für die Kernbibliothek.' },
+          { type: 'note', text: 'Die MIT-Lizenz der veröffentlichten Versionen des Open-Source-Frameworks bleibt von den Finanzierungsrunden von LangChain Inc. unberührt; die Ankündigung der Series C nennt nicht, welche Produkte mit dem Geld finanziert werden.' },
         ],
       },
       overview: {
@@ -444,14 +446,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'langchain-pricing',
         title: 'Wie viel kostet LangChain?',
-        content: '**Das LangChain-Framework selbst ist vollständig kostenlos — LangSmith, einschließlich LangSmith Deployment (früher LangGraph Platform), ist das kostenpflichtige Zusatzprodukt.** LangChain Inc. berechnet nichts für die Open-Source-Bibliothek; die Einnahmen stammen aus optionalen gehosteten Tools drumherum.',
+        content: '**Das LangChain-Framework selbst ist vollständig kostenlos — LangSmith, einschließlich LangSmith Agent Server (früher LangSmith Deployment, davor LangGraph Platform), ist das kostenpflichtige Zusatzprodukt.** LangChain Inc. berechnet nichts für die Open-Source-Bibliothek; die Einnahmen stammen aus optionalen gehosteten Tools drumherum.',
         items: [
-          'LangChain (das Framework): für immer kostenlos unter der MIT-Lizenz, ob self-hosted, kommerziell genutzt oder verändert',
+          'LangChain (das Framework): kostenlos unter der MIT-Lizenz nutzbar (veröffentlichte Versionen), ob self-hosted, kommerziell genutzt oder verändert',
           'LangSmith Developer-Stufe: 0 $ pro Sitzplatz und Monat, ein Sitzplatz, bis zu 5.000 Basis-Traces pro Monat, danach Pay-as-you-go',
           'LangSmith Plus-Stufe: 39 $ pro Sitzplatz und Monat, unbegrenzte Sitzplätze, bis zu 10.000 Basis-Traces pro Monat inklusive',
           'LangSmith Enterprise: individuelle Preise, zusätzlich Self-Hosted- und Hybrid-Bereitstellungsoptionen',
           'Nutzung über das enthaltene Kontingent hinaus wird laut Preisseite nach Verbrauch in LSUs (LangChain Standard Units) zu 1,00 $ pro LSU abgerechnet',
-          'LangSmith Deployment (gehostetes Agenten-Deployment): Der Plus-Tarif enthält ein kostenloses kleines Serverless-Deployment, der Enterprise-Preis ist individuell — [kontaktieren Sie das Vertriebsteam von LangChain](https://www.langchain.com/contact-sales) für ein Angebot',
+          'LangSmith Agent Server (gehostetes Agenten-Deployment): Der Plus-Tarif enthält ein kostenloses kleines Serverless-Deployment, der Enterprise-Preis ist individuell — [kontaktieren Sie das Vertriebsteam von LangChain](https://www.langchain.com/contact-sales) für ein Angebot',
           'Ein Startup-Programm bietet VC-finanzierten Unternehmen bis zu 10.000 $ LangSmith-Guthaben',
           'LangSmith speichert Basis-Traces 14 Tage und erweiterte Traces 180 Tage; die Umstellung auf erweiterte Aufbewahrung kostet extra',
           'LangSmith-Cloud-Regionen: USA (GCP, AWS, Azure), EU (GCP) und APAC (GCP); laut LangChains Regions-FAQ gelten in allen Regionen dieselben Preise, ein Wechsel eines Workspace zwischen Regionen wird nicht unterstützt',
@@ -459,11 +461,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Stufe', 'Preis', 'Am besten für'],
         rows: [
-          { 'Stufe': 'LangChain-Framework', 'Preis': 'Kostenlos (MIT-Lizenz)', 'Am besten für': 'Alle — nie Kosten' },
+          { 'Stufe': 'LangChain-Framework', 'Preis': 'Kostenlos (MIT-Lizenz)', 'Am besten für': 'Alle — das Framework selbst kostet nichts' },
           { 'Stufe': 'LangSmith Developer', 'Preis': '0 $/Sitzplatz/Mo., 5K Traces', 'Am besten für': 'Solo-Entwickler, Prototyping' },
           { 'Stufe': 'LangSmith Plus', 'Preis': '39 $/Sitzplatz/Mo., 10K Traces', 'Am besten für': 'Kleine Teams, mehr Nutzung' },
-          { 'Stufe': 'LangSmith Enterprise', 'Preis': 'Individuelle Preise', 'Am besten für': 'Self-Hosted/Hybrid, Compliance' },
-          { 'Stufe': 'LangSmith Deployment', 'Preis': 'Plus: 1 kleines Deployment gratis', 'Am besten für': 'Agenten-Hosting in Produktion' },
+          { 'Stufe': 'LangSmith Enterprise', 'Preis': 'Individuelle Preise', 'Am besten für': 'Self-Hosted/Hybrid, Datenkontrolle' },
+          { 'Stufe': 'LangSmith Agent Server', 'Preis': 'Plus: 1 kleines Deployment gratis', 'Am besten für': 'Agenten-Hosting in Produktion' },
         ],
         note: 'Preise am 2026-12-22 anhand der [offiziellen LangChain-Preisseite](https://www.langchain.com/pricing) geprüft und weltweit in USD abgerechnet — prüfen Sie vor der Budgetplanung die aktuelle Seite, da SaaS-Tarife sich ohne große Vorwarnung ändern.',
       },
@@ -472,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wie installiert und startet man LangChain?',
         content: '**Die Installation von LangChain erfordert einen pip- oder npm-Befehl — kein Konto, kein Lizenzschlüssel und kein Server für das Open-Source-Framework nötig.** LangSmith-Tracing ist opt-in und aktiviert sich nur, wenn Sie dessen API-Schlüssel setzen.',
         numberedItems: [
-          'Prüfen Sie, dass Python 3.11 oder neuer installiert ist; langchain 1.x setzt diese Version voraus.',
+          'Prüfen Sie, dass Python 3.11 oder neuer installiert ist; langchain ab Version 1.5 setzt sie voraus.',
           'Das Kernpaket und eine Modellanbieter-Integration installieren: `pip install langchain langchain-openai` (Python) oder `npm install langchain @langchain/openai` (JavaScript/TypeScript).',
           'Den API-Schlüssel des Modellanbieters als Umgebungsvariable setzen (z. B. `OPENAI_API_KEY`) — LangChain stellt selbst keinen Modellzugriff bereit oder proxyt ihn.',
           'Eine Chain mit LCEL bauen: eine Prompt-Vorlage, ein Chat-Modell und einen Output-Parser mit dem Pipe-Operator kombinieren (`prompt | model | parser`), dann `.invoke()` auf dem Ergebnis aufrufen.',
@@ -482,7 +484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'Brauche ich ein OpenAI- oder Anthropic-Konto, um LangChain zu nutzen?', a: 'Sie benötigen ein Konto und einen API-Schlüssel bei dem Modellanbieter, den Sie aufrufen möchten — LangChain selbst hostet oder verkauft keinen Modellzugriff. Es unterstützt OpenAI, Anthropic, Google und Dutzende weitere Anbieter sowie vollständig lokale Modelle über Integrationen wie Ollama.' },
-          { q: 'Erfordert die Installation von LangChain LangSmith?', a: 'Nein. LangSmith-Tracing ist vollständig optional und wird nur aktiv, wenn Sie die Umgebungsvariable LANGSMITH_TRACING und einen API-Schlüssel setzen. Sie können LangChain-Anwendungen beliebig lange bauen und betreiben, ohne je ein LangSmith-Konto anzulegen.' },
+          { q: 'Erfordert die Installation von LangChain LangSmith?', a: 'Nein. LangSmith-Tracing ist vollständig optional und wird nur aktiv, wenn Sie die Umgebungsvariable LANGSMITH_TRACING und einen API-Schlüssel setzen. Sie können LangChain-Anwendungen ohne LangSmith-Konto bauen und betreiben.' },
         ],
       },
       localModels: {
@@ -490,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wie betreibt man LangChain mit lokaler KI?',
         content: '**LangChain läuft mit lokaler KI über das Paket langchain-ollama: installieren, ein Modell mit Ollama laden und ChatOllama darauf verweisen, ohne API-Schlüssel eines Cloud-Modellanbieters.** Dieselben Chains, Retriever und Agenten funktionieren mit einem lokalen Modell, weil LangChain es wie jedes andere Chat-Modell behandelt.',
         items: [
-          'Installieren Sie die Integration mit `pip install -U langchain-ollama`; langchain 1.x setzt Python 3.11 oder neuer voraus.',
+          'Installieren Sie die Integration mit `pip install -U langchain-ollama`; langchain ab Version 1.5 setzt Python 3.11 oder neuer voraus.',
           'Installieren Sie [Ollama](https://ollama.com) und laden Sie ein Modell mit Tool-Calling-Unterstützung, zum Beispiel `ollama pull gpt-oss:20b`, das Modell aus der offiziellen Integrationsdokumentation.',
           'Erstellen Sie das Modell mit `ChatOllama(model="gpt-oss:20b", temperature=0)` und übergeben Sie es wie jedes andere Chat-Modell an eine Chain oder an `create_agent`.',
           'Agenten brauchen Tool Calling: Nutzen Sie `bind_tools()` mit einem toolfähigen Modell, denn ein Modell ohne Tool-Unterstützung kann keine Agenten-Schleife steuern.',
@@ -559,7 +561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Fehler 1: Annehmen, LangChain und LangSmith seien dasselbe Produkt',
-            content: 'LangChain ist das kostenlose, quelloffene Framework; LangSmith ist ein separates, optionales, kostenpflichtiges Observability-Produkt desselben Unternehmens, LangChain Inc. Sie können LangChain-Anwendungen bauen und ausliefern, ohne je LangSmith zu nutzen oder etwas zu bezahlen.',
+            content: 'LangChain ist das kostenlose, quelloffene Framework; LangSmith ist ein separates, optionales, kostenpflichtiges Observability-Produkt desselben Unternehmens, LangChain Inc. Sie können LangChain-Anwendungen bauen und ausliefern, ohne LangSmith zu nutzen; das Framework selbst kostet nichts, Kosten für Modellanbieter und Hosting fallen gegebenenfalls separat an.',
           },
           {
             title: 'Fehler 2: Das aktuelle LangChain nach seinem Vor-1.0-Ruf für Breaking Changes beurteilen',
@@ -587,10 +589,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Kann ich LangChain mit lokalen, selbst gehosteten Modellen statt einer Cloud-API betreiben?', a: 'Ja. LangChain integriert über dedizierte Partnerpakete lokale Modell-Runner wie Ollama und llama.cpp, sodass Chains und Agenten lokal gehostete Modelle statt oder zusätzlich zu Cloud-Anbietern aufrufen können.' },
           { q: 'Ist LangChain besser als LlamaIndex?', a: 'Keines von beiden ist strikt besser — sie erfüllen überlappende, aber unterschiedliche Zwecke. LangChain ist ein Allzweck-Framework für Chains und Agenten über viele Anwendungsfälle hinweg; [LlamaIndex](/de/power-local-llm/llamaindex-rag-framework-review) ist stärker auf Retrieval und Daten-Indexierung für RAG spezialisiert. Viele Produktionssysteme nutzen beide zusammen.' },
           { q: 'Muss ich bei Self-Hosting von LangChain die DSGVO beachten?', a: 'Bei Self-Hosting auf eigener Infrastruktur in der EU/DACH-Region verarbeiten Sie die Daten selbst, was Artikel 28 DSGVO (Auftragsverarbeitung) grundsätzlich vereinfacht, solange keine externen LLM-APIs oder verwalteten Dienste außerhalb der EU eingebunden werden. Nutzen Sie LangSmith als gehosteten Dienst von LangChain Inc. (USA), prüfen Sie den Serverstandort und den Auftragsverarbeitungsvertrag gesondert. Dies ist keine Rechtsberatung; lassen Sie die konkrete datenschutzrechtliche Einordnung für Ihren Anwendungsfall von einem Datenschutzbeauftragten oder einer Kanzlei prüfen.' },
-          { q: 'Was ist die aktuelle LangChain-Version?', a: 'GitHub listet langchain 1.7.1 und langchain-core 1.9.6 (beide 2026-12-21) als neueste Release-Tags im Repository langchain-ai/langchain sowie 1.3.5 (2026-12-18) für langgraph. Die 1.x-Linie trägt die mit den 1.0-Releases angekündigte Zusage, bis 2.0 keine Breaking Changes einzuführen; langchain 1.x setzt Python 3.11 oder neuer voraus.' },
+          { q: 'Was ist die aktuelle LangChain-Version?', a: 'GitHub listet langchain 1.7.1 und langchain-core 1.9.6 (beide 2026-12-21) als neueste Release-Tags im Repository langchain-ai/langchain sowie 1.3.5 (2026-12-18) für langgraph. Die 1.x-Linie trägt die mit den 1.0-Releases angekündigte Zusage, bis 2.0 keine Breaking Changes einzuführen; langchain ab Version 1.5 setzt Python 3.11 oder neuer voraus.' },
           { q: 'Ist LangChain Open Source?', a: 'Ja. Das Repository langchain-ai/langchain auf GitHub steht unter der MIT-Lizenz, und auch LangGraph ist Open Source. LangSmith, die gehostete Observability- und Deployment-Plattform von LangChain Inc., ist ein separater kommerzieller Dienst.' },
           { q: 'Ist LangChain für die kommerzielle Nutzung kostenlos?', a: 'Ja. Die MIT-Lizenz erlaubt die kommerzielle Nutzung, Änderung und Weitergabe des Frameworks ohne Gebühren, solange der Copyright- und Lizenzhinweis beim Code bleibt. Kosten entstehen durch die genutzten Modell-APIs, Ihre eigene Infrastruktur und optionale LangSmith-Tarife.' },
-          { q: 'Wo speichert LangSmith Daten, und gibt es eine EU-Region?', a: 'In LangChains Regions-FAQ sind LangSmith-Cloud-Hosts in den USA (GCP, AWS und Azure), in der EU (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) und in APAC (GCP) aufgeführt. Laut FAQ können Daten unabhängig vom Standort des Kunden in einer unterstützten Region gehostet werden, Preise und Bedingungen sind in jeder Region gleich, und eine Migration zwischen Regionen wird nicht unterstützt. Liegt Ihr Konto in der EU-Region, setzen Sie laut LangChains Tracing-Dokumentation zusätzlich `LANGSMITH_ENDPOINT` auf `https://eu.api.smith.langchain.com`. Andernfalls erkennt der Dienst den API-Schlüssel nicht, und die Anfragen scheitern bei der Authentifizierung. Prüfen Sie die Auftragsverarbeitungsbedingungen von LangChain selbst, bevor Sie personenbezogene Daten senden.' },
+          { q: 'Wo speichert LangSmith Daten, und gibt es eine EU-Region?', a: 'In LangChains Regions-FAQ sind LangSmith-Cloud-Hosts in den USA (GCP, AWS und Azure), in der EU (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) und in APAC (GCP) aufgeführt. Laut FAQ können Daten unabhängig vom Standort des Kunden in einer unterstützten Region gehostet werden, Preise und Bedingungen sind in jeder Region gleich, und eine Migration zwischen Regionen wird nicht unterstützt. Liegt Ihr Konto in der EU-Region, setzen Sie laut LangChains Tracing-Dokumentation zusätzlich `LANGSMITH_ENDPOINT` auf `https://eu.api.smith.langchain.com`. Andernfalls erkennt der Dienst den API-Schlüssel nicht, und die Anfragen scheitern bei der Authentifizierung. Prüfen Sie die Auftragsverarbeitungsbedingungen von LangChain selbst, bevor Sie personenbezogene Daten senden. Eine EU-Region ist eine Wahl des Datenstandorts, keine Garantie für Rechtskonformität; dies ist keine Rechtsberatung.' },
           { q: 'Wann wurde LangChain veröffentlicht?', a: 'Die erste Version des LangChain-Python-Pakets erschien am 24. Oktober 2022 durch Harrison Chase. LangChain 0.1.0 folgte im Januar 2024, und LangChain 1.0 sowie LangGraph 1.0 erreichten im Oktober 2025 die allgemeine Verfügbarkeit.' },
         ],
       },
@@ -609,7 +611,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.langchain.com/blog/series-c', title: 'LangChain Series-C-Ankündigung', description: 'Ankündigung der Series C von LangChain Inc. (13. November 2026).' },
           { url: 'https://docs.langchain.com/langsmith/regions-faq', title: 'LangSmith-Regionen-FAQ', description: 'LangChains Liste der LangSmith-Cloud-Regionen, Hosts und Aussagen zum Datenstandort.' },
           { url: 'https://docs.langchain.com/oss/python/integrations/chat/ollama', title: 'ChatOllama-Integration', description: 'Offizielle LangChain-Seite zum Betrieb von Chat-Modellen, die Ollama bereitstellt.' },
-          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'LangChain-Python-Changelog', description: 'Release Notes zu langchain und langchain-core, einschließlich der Python-3.11-Anforderung.' },
+          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'LangChain-Python-Changelog', description: 'Release Notes zu langchain und langchain-core, einschließlich des Endes der Python-3.10-Unterstützung in langchain 1.5 und langchain-core 1.8.' },
+          { url: 'https://www.langchain.com/blog/langgraph-platform-ga', title: 'LangGraph Platform ist jetzt allgemein verfügbar', description: 'Startbeitrag von LangChain Inc. vom Mai 2025; ein Hinweis am Anfang nennt die Umbenennung von LangGraph Platform in LangSmith Deployment ab Oktober 2025.' },
+          { url: 'https://www.langchain.com/langsmith/deployment', title: 'LangSmith Agent Server', description: 'Produktseite von LangChain Inc.; laut FAQ wurde LangSmith Deployment ab November 2026 in LangSmith Agent Server umbenannt.' },
           { url: 'https://www.langchain.com/resources/langchain-vs-llamaindex', title: 'LangChain vs. LlamaIndex', description: 'Vergleich von LangChain Inc., einschließlich der von LangSmith unterstützten Frameworks.' },
         ],
       },
@@ -701,7 +705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LangSmith, la couche d'observabilité payante, démarre gratuitement (palier Developer) et monte jusqu'à 39 $/siège/mois (Plus) ou un tarif Enterprise sur mesure",
           "LangGraph est la bibliothèque dédiée à l'orchestration d'agents à état, basée sur des graphes — pas une société ni une gamme de produits séparée",
           'IA locale : le paquet langchain-ollama relie chaînes et agents à des modèles servis par Ollama sur votre propre machine',
-          'Dernières releases GitHub : langchain 1.7.1 et langchain-core 1.9.6 (toutes deux le 2026-12-21) et langgraph 1.3.5 (2026-12-18) ; le dépôt langchain a reçu son dernier push le 2026-12-21 ; langchain 1.x exige Python 3.11 ou plus récent',
+          'Dernières releases GitHub : langchain 1.7.1 et langchain-core 1.9.6 (toutes deux le 2026-12-21) et langgraph 1.3.5 (2026-12-18) ; le dépôt langchain a reçu son dernier push le 2026-12-21 ; langchain 1.5 et versions ultérieures exigent Python 3.11 ou plus récent',
         ],
         callouts: [
           { type: 'note', text: "LangChain est un framework contre lequel on écrit du code, pas une application à télécharger — il n'y a pas d'interface graphique à installer. Cet avis couvre ensemble la bibliothèque Python/JavaScript, la plateforme d'observabilité LangSmith et l'orchestration d'agents LangGraph, puisque LangChain Inc. développe et vend les trois comme une pile connectée." },
@@ -712,7 +716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qui a créé LangChain, et comment est-il financé ?',
         content: [
           '**Harrison Chase a créé LangChain, et LangChain Inc. est aujourd\'hui une entreprise financée par du capital-risque dont la série C a levé 300 millions de dollars pour une valorisation de 3 milliards.** La première version du paquet Python LangChain est sortie le 24 octobre 2022, un mois avant le lancement de ChatGPT, qui a attiré une vague de nouveaux développeurs vers les outils pour applications LLM.',
-          'Benchmark a mené un tour de seed de 10 millions de dollars annoncé le 4 avril 2023. Le 15 février 2024, LangChain a annoncé la disponibilité générale de LangSmith ainsi qu\'une série A de 25 millions de dollars menée par Sequoia Capital. Le 20 octobre 2025, elle a annoncé une série B de 125 millions de dollars menée par IVP, avec les investisseurs existants Sequoia, Benchmark et Amplify et les nouveaux investisseurs CapitalG et Sapphire Ventures, pour une valorisation de 1,25 milliard de dollars. Le 13 novembre 2026, elle a annoncé une série C de 300 millions de dollars menée par CapitalG, avec les nouveaux investisseurs GIC et DFJ Growth et les investisseurs existants IVP et Sapphire Ventures, pour une valorisation de 3 milliards de dollars. Ces quatre tours annoncés totalisent 460 millions de dollars.',
+          'Benchmark a mené un tour de seed de 10 millions de dollars annoncé le 4 avril 2023. Le 15 février 2024, LangChain a annoncé la disponibilité générale de LangSmith ainsi qu\'une série A de 25 millions de dollars menée par Sequoia Capital. Le 20 octobre 2025, elle a annoncé une série B de 125 millions de dollars menée par IVP, avec des investisseurs existants, dont Sequoia, Benchmark et Amplify, et de nouveaux investisseurs, dont CapitalG et Sapphire Ventures, pour une valorisation de 1,25 milliard de dollars. Le 13 novembre 2026, elle a annoncé une série C de 300 millions de dollars menée par CapitalG, avec de nouveaux investisseurs, dont GIC et DFJ Growth, et des investisseurs existants, dont IVP et Sapphire Ventures, pour une valorisation de 3 milliards de dollars. Ces quatre tours annoncés totalisent 460 millions de dollars.',
         ],
         itemHeadings: true,
         rows: [
@@ -727,7 +731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Étape', 'Date', 'Signification'],
         callouts: [
-          { type: 'note', text: "La licence MIT du framework open source ne change pas, quel que soit le montant levé par LangChain Inc. — le capital-risque finance le développement de LangSmith, y compris LangSmith Deployment (anciennement LangGraph Platform), pas une barrière payante sur la bibliothèque principale." },
+          { type: 'note', text: "La licence MIT des versions publiées du framework open source n'est pas affectée par les levées de fonds de LangChain Inc. ; l'annonce de la série C ne précise pas quels produits cet argent finance." },
         ],
       },
       overview: {
@@ -755,14 +759,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'langchain-pricing',
         title: 'Combien coûte LangChain ?',
-        content: "**Le framework LangChain lui-même est entièrement gratuit — LangSmith, y compris LangSmith Deployment (anciennement LangGraph Platform), est le produit payant en option.** LangChain Inc. ne facture rien pour la bibliothèque open source ; ses revenus proviennent d'outils hébergés optionnels construits autour.",
+        content: "**Le framework LangChain lui-même est entièrement gratuit — LangSmith, y compris LangSmith Agent Server (anciennement LangSmith Deployment, auparavant LangGraph Platform), est le produit payant en option.** LangChain Inc. ne facture rien pour la bibliothèque open source ; ses revenus proviennent d'outils hébergés optionnels construits autour.",
         items: [
-          'LangChain (le framework) : gratuit pour toujours sous licence MIT, que ce soit auto-hébergé, utilisé commercialement ou modifié',
+          'LangChain (le framework) : gratuit sous licence MIT pour les versions publiées, que ce soit auto-hébergé, utilisé commercialement ou modifié',
           'Palier LangSmith Developer : 0 $ par siège et par mois, un siège, jusqu\'à 5 000 traces de base par mois, puis facturation à l\'usage',
           'Palier LangSmith Plus : 39 $ par siège et par mois, sièges illimités, jusqu\'à 10 000 traces de base incluses par mois',
           'LangSmith Enterprise : tarif sur mesure, avec des options de déploiement auto-hébergé et hybride en plus',
           'L\'usage au-delà du quota inclus est facturé à la consommation en LSU (LangChain Standard Units) à 1,00 $ par LSU, selon la page des tarifs',
-          'LangSmith Deployment (déploiement d\'agents hébergé) : l\'offre Plus inclut un petit déploiement serverless gratuit, et le tarif Enterprise est sur mesure — [contactez l\'équipe commerciale de LangChain](https://www.langchain.com/contact-sales) pour un devis',
+          'LangSmith Agent Server (déploiement d\'agents hébergé) : l\'offre Plus inclut un petit déploiement serverless gratuit, et le tarif Enterprise est sur mesure — [contactez l\'équipe commerciale de LangChain](https://www.langchain.com/contact-sales) pour un devis',
           "Un programme startup offre jusqu'à 10 000 $ de crédits LangSmith aux entreprises financées par du capital-risque",
           'LangSmith conserve les traces de base 14 jours et les traces étendues 180 jours ; passer à la rétention étendue est payant',
           'Régions cloud de LangSmith : États-Unis (GCP, AWS, Azure), UE (GCP) et APAC (GCP) ; la FAQ des régions de LangChain indique que les prix sont identiques partout et qu\'un workspace ne peut pas être migré d\'une région à l\'autre',
@@ -770,11 +774,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Palier', 'Prix', 'Idéal pour'],
         rows: [
-          { 'Palier': 'Framework LangChain', 'Prix': 'Gratuit (licence MIT)', 'Idéal pour': 'Tout le monde — jamais payant' },
+          { 'Palier': 'Framework LangChain', 'Prix': 'Gratuit (licence MIT)', 'Idéal pour': 'Tout le monde — le framework lui-même ne coûte rien' },
           { 'Palier': 'LangSmith Developer', 'Prix': '0 $/siège/mois, 5K traces', 'Idéal pour': 'Développeurs solo, prototypage' },
           { 'Palier': 'LangSmith Plus', 'Prix': '39 $/siège/mois, 10K traces', 'Idéal pour': 'Petites équipes, usage accru' },
-          { 'Palier': 'LangSmith Enterprise', 'Prix': 'Tarif sur mesure', 'Idéal pour': 'Auto-hébergé/hybride, conformité' },
-          { 'Palier': 'LangSmith Deployment', 'Prix': 'Plus : 1 petit déploiement gratuit', 'Idéal pour': 'Hébergement d\'agents en production' },
+          { 'Palier': 'LangSmith Enterprise', 'Prix': 'Tarif sur mesure', 'Idéal pour': 'Auto-hébergé/hybride, maîtrise des données' },
+          { 'Palier': 'LangSmith Agent Server', 'Prix': 'Plus : 1 petit déploiement gratuit', 'Idéal pour': 'Hébergement d\'agents en production' },
         ],
         note: 'Tarifs vérifiés le 2026-12-22 sur la [page officielle des tarifs de LangChain](https://www.langchain.com/pricing) et facturés en USD dans le monde entier — consultez la page en ligne avant de budgétiser, car les offres SaaS changent sans grand préavis.',
       },
@@ -783,7 +787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comment installer LangChain et démarrer ?',
         content: "**Installer LangChain ne prend qu'une commande pip ou npm — aucun compte, clé de licence ou serveur requis pour le framework open source.** Le traçage LangSmith est optionnel et ne s'active que si vous définissez sa clé API.",
         numberedItems: [
-          'Vérifiez que Python 3.11 ou plus récent est installé ; langchain 1.x l\'exige.',
+          'Vérifiez que Python 3.11 ou plus récent est installé ; langchain 1.5 et versions ultérieures l\'exigent.',
           'Installer le paquet principal et une intégration de fournisseur de modèle : `pip install langchain langchain-openai` (Python) ou `npm install langchain @langchain/openai` (JavaScript/TypeScript).',
           "Définir la clé API de votre fournisseur de modèle comme variable d'environnement (par exemple `OPENAI_API_KEY`) — LangChain ne fournit ni ne relaie lui-même l'accès aux modèles.",
           "Construire une chaîne avec LCEL : combiner un modèle de prompt, un modèle de chat et un analyseur de sortie avec l'opérateur pipe (`prompt | model | parser`), puis appeler `.invoke()` sur le résultat.",
@@ -793,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'Ai-je besoin d\'un compte OpenAI ou Anthropic pour utiliser LangChain ?', a: "Vous avez besoin d'un compte et d'une clé API chez le fournisseur de modèle que vous choisissez d'appeler — LangChain lui-même n'héberge ni ne revend l'accès aux modèles. Il prend en charge OpenAI, Anthropic, Google et des dizaines d'autres fournisseurs, ainsi que des modèles entièrement locaux via des intégrations comme Ollama." },
-          { q: "L'installation de LangChain nécessite-t-elle LangSmith ?", a: 'Non. Le suivi LangSmith est entièrement optionnel et ne s\'active que si vous définissez la variable d\'environnement LANGSMITH_TRACING et une clé d\'API. Vous pouvez construire et exécuter des applications LangChain indéfiniment sans jamais créer de compte LangSmith.' },
+          { q: "L'installation de LangChain nécessite-t-elle LangSmith ?", a: 'Non. Le suivi LangSmith est entièrement optionnel et ne s\'active que si vous définissez la variable d\'environnement LANGSMITH_TRACING et une clé d\'API. Vous pouvez construire et exécuter des applications LangChain sans créer de compte LangSmith.' },
         ],
       },
       localModels: {
@@ -801,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comment utiliser LangChain avec une IA locale ?',
         content: '**LangChain fonctionne avec une IA locale grâce au paquet langchain-ollama : installez-le, téléchargez un modèle avec Ollama et pointez ChatOllama dessus, sans clé d\'API d\'un fournisseur de modèles cloud.** Les mêmes chaînes, retrievers et agents marchent avec un modèle local, car LangChain le traite comme n\'importe quel autre modèle de chat.',
         items: [
-          'Installez l\'intégration avec `pip install -U langchain-ollama` ; langchain 1.x exige Python 3.11 ou plus récent.',
+          'Installez l\'intégration avec `pip install -U langchain-ollama` ; langchain 1.5 et versions ultérieures exigent Python 3.11 ou plus récent.',
           'Installez [Ollama](https://ollama.com) et téléchargez un modèle compatible avec l\'appel d\'outils, par exemple `ollama pull gpt-oss:20b`, le modèle utilisé dans la documentation officielle de l\'intégration.',
           'Créez le modèle avec `ChatOllama(model="gpt-oss:20b", temperature=0)` et passez-le à une chaîne ou à `create_agent` comme n\'importe quel autre modèle de chat.',
           'Les agents ont besoin de l\'appel d\'outils : utilisez `bind_tools()` avec un modèle compatible, car un modèle sans prise en charge des outils ne peut pas piloter une boucle d\'agent.',
@@ -870,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Erreur 1 : croire que LangChain et LangSmith sont le même produit',
-            content: "LangChain est le framework gratuit et open source ; LangSmith est un produit d'observabilité distinct, payant en option, développé par la même société, LangChain Inc. Vous pouvez construire et déployer des applications LangChain sans jamais toucher à LangSmith ni payer quoi que ce soit.",
+            content: "LangChain est le framework gratuit et open source ; LangSmith est un produit d'observabilité distinct, payant en option, développé par la même société, LangChain Inc. Vous pouvez construire et déployer des applications LangChain sans utiliser LangSmith ; le framework lui-même ne coûte rien, mais les coûts éventuels du fournisseur de modèles et de l'hébergement sont à part.",
           },
           {
             title: 'Erreur 2 : juger le LangChain actuel sur sa réputation pré-1.0 de changements incompatibles',
@@ -897,10 +901,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Combien LangChain a-t-il d\'étoiles sur GitHub ?', a: `Le dépôt principal langchain-ai/langchain a dépassé ${ST.fr('langchain', 'bare')} étoiles GitHub, ce qui en fait l'un des frameworks d'applications d'IA les plus étoilés sur GitHub.` },
           { q: 'Puis-je utiliser LangChain avec des modèles locaux auto-hébergés plutôt qu\'une API cloud ?', a: "Oui. LangChain s'intègre avec des exécuteurs de modèles locaux comme Ollama et llama.cpp via des paquets partenaires dédiés, permettant aux chaînes et agents d'appeler des modèles hébergés localement à la place ou en complément des fournisseurs cloud." },
           { q: 'LangChain est-il meilleur que LlamaIndex ?', a: "Aucun des deux n'est strictement meilleur — ils répondent à des besoins qui se recoupent mais restent distincts. LangChain est un framework généraliste pour les chaînes et les agents sur de nombreux cas d'usage ; [LlamaIndex](/fr/power-local-llm/llamaindex-rag-framework-review) est plus spécialisé sur la récupération et l'indexation de données pour le RAG. De nombreux systèmes en production utilisent les deux ensemble." },
-          { q: 'Quelle est la dernière version de LangChain ?', a: 'GitHub liste langchain 1.7.1 et langchain-core 1.9.6 (toutes deux le 2026-12-21) comme derniers tags de release du dépôt langchain-ai/langchain, et 1.3.5 (2026-12-18) pour langgraph. La ligne 1.x porte l\'engagement de ne pas introduire de changements cassants avant la 2.0, annoncé avec les releases 1.0 ; langchain 1.x exige Python 3.11 ou plus récent.' },
+          { q: 'Quelle est la dernière version de LangChain ?', a: 'GitHub liste langchain 1.7.1 et langchain-core 1.9.6 (toutes deux le 2026-12-21) comme derniers tags de release du dépôt langchain-ai/langchain, et 1.3.5 (2026-12-18) pour langgraph. La ligne 1.x porte l\'engagement de ne pas introduire de changements cassants avant la 2.0, annoncé avec les releases 1.0 ; langchain 1.5 et versions ultérieures exigent Python 3.11 ou plus récent.' },
           { q: 'LangChain est-il open source ?', a: 'Oui. Le dépôt langchain-ai/langchain sur GitHub est sous licence MIT, et LangGraph est lui aussi open source. LangSmith, la plateforme hébergée d\'observabilité et de déploiement de LangChain Inc., est un service commercial distinct.' },
           { q: 'LangChain est-il gratuit pour un usage commercial ?', a: 'Oui. La licence MIT autorise l\'usage commercial, la modification et la redistribution du framework sans frais, à condition de conserver la mention de copyright et de licence avec le code. Vos coûts viennent des API de modèles appelées, de votre infrastructure et des offres LangSmith optionnelles.' },
-          { q: 'Où LangSmith stocke-t-il les données, et existe-t-il une région UE ?', a: 'La FAQ des régions de LangChain liste des hôtes cloud LangSmith aux États-Unis (GCP, AWS et Azure), dans l\'UE (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) et en APAC (GCP). Elle indique que les données peuvent être hébergées dans une région prise en charge quel que soit le lieu du client, que les prix et conditions sont identiques dans chaque région et que la migration entre régions n\'est pas prise en charge. Si votre compte se trouve dans la région UE, la documentation de traçage de LangChain indique de définir `LANGSMITH_ENDPOINT` sur `https://eu.api.smith.langchain.com` ; sans cela, la clé d\'API n\'est pas reconnue et les requêtes échouent à l\'authentification. Vérifiez vous-même les conditions de traitement des données de LangChain avant d\'envoyer des données personnelles.' },
+          { q: 'Où LangSmith stocke-t-il les données, et existe-t-il une région UE ?', a: 'La FAQ des régions de LangChain liste des hôtes cloud LangSmith aux États-Unis (GCP, AWS et Azure), dans l\'UE (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) et en APAC (GCP). Elle indique que les données peuvent être hébergées dans une région prise en charge quel que soit le lieu du client, que les prix et conditions sont identiques dans chaque région et que la migration entre régions n\'est pas prise en charge. Si votre compte se trouve dans la région UE, la documentation de traçage de LangChain indique de définir `LANGSMITH_ENDPOINT` sur `https://eu.api.smith.langchain.com` ; sans cela, la clé d\'API n\'est pas reconnue et les requêtes échouent à l\'authentification. Vérifiez vous-même les conditions de traitement des données de LangChain avant d\'envoyer des données personnelles. Une région d\'hébergement UE est un choix de localisation des données, pas une garantie de conformité ; ceci n\'est pas un conseil juridique.' },
           { q: 'Quand LangChain a-t-il été publié ?', a: 'La première version du paquet Python LangChain a été publiée le 24 octobre 2022 par Harrison Chase. LangChain 0.1.0 a suivi en janvier 2024, et LangChain 1.0 ainsi que LangGraph 1.0 ont atteint la disponibilité générale en octobre 2025.' },
         ],
       },
@@ -919,7 +923,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.langchain.com/blog/series-c', title: 'Annonce de la série C de LangChain', description: 'Annonce de la série C par LangChain Inc. (13 novembre 2026).' },
           { url: 'https://docs.langchain.com/langsmith/regions-faq', title: 'FAQ des régions LangSmith', description: 'Liste de LangChain des régions cloud, hôtes et déclarations de résidence des données de LangSmith.' },
           { url: 'https://docs.langchain.com/oss/python/integrations/chat/ollama', title: 'Intégration ChatOllama', description: 'Page officielle de LangChain pour les modèles de chat servis par Ollama.' },
-          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'Changelog Python de LangChain', description: 'Notes de version de langchain et langchain-core, dont l\'exigence de Python 3.11.' },
+          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'Changelog Python de LangChain', description: 'Notes de version de langchain et langchain-core, dont la fin du support de Python 3.10 dans langchain 1.5 et langchain-core 1.8.' },
+          { url: 'https://www.langchain.com/blog/langgraph-platform-ga', title: 'LangGraph Platform est désormais en disponibilité générale', description: "Article de lancement de LangChain Inc. (mai 2025) ; une note en tête indique que LangGraph Platform a été renommé LangSmith Deployment en octobre 2025." },
+          { url: 'https://www.langchain.com/langsmith/deployment', title: 'LangSmith Agent Server', description: "Page produit de LangChain Inc. ; sa FAQ indique que LangSmith Deployment a été renommé LangSmith Agent Server en novembre 2026." },
           { url: 'https://www.langchain.com/resources/langchain-vs-llamaindex', title: 'LangChain vs LlamaIndex', description: 'Comparaison de LangChain Inc., avec les frameworks pris en charge par LangSmith.' },
         ],
       },
@@ -1011,7 +1017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '有料の可観測性レイヤーLangSmithは無料（Developerプラン）から始まり、39ドル/席/月（Plus）または個別見積のEnterpriseまで拡張可能',
           'LangGraphはステートフルかつグラフベースのエージェント・オーケストレーション専用ライブラリであり、別会社や別製品ラインではない',
           'ローカルAI:langchain-ollamaパッケージにより、チェーンやエージェントを、Ollamaが自分のマシンで提供するモデルに接続できます',
-          '最新のGitHubリリース:langchain 1.7.1とlangchain-core 1.9.6(いずれも2026-12-21)、langgraph 1.3.5(2026-12-18)。langchainリポジトリへの最終プッシュは2026-12-21です。langchain 1.xにはPython 3.11以降が必要です',
+          '最新のGitHubリリース:langchain 1.7.1とlangchain-core 1.9.6(いずれも2026-12-21)、langgraph 1.3.5(2026-12-18)。langchainリポジトリへの最終プッシュは2026-12-21です。langchain 1.5以降にはPython 3.11以降が必要です',
         ],
         callouts: [
           { type: 'note', text: 'LangChainはコードを書いて利用するフレームワークであり、ダウンロードして使うアプリではありません——インストールするGUIはありません。本レビューでは、Python/JavaScriptライブラリ、可観測性プラットフォームLangSmith、LangGraphによるエージェント・オーケストレーションを合わせて扱います。LangChain Inc.がこの3つを一体のスタックとして開発・販売しているためです。' },
@@ -1022,7 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LangChainの開発者は誰で、どのように資金調達していますか？',
         content: [
           '**Harrison ChaseがLangChainを作り、LangChain Inc.は現在ベンチャー支援企業で、シリーズCで3億ドルを評価額30億ドルで調達しました。** LangChainのPythonパッケージの最初のバージョンは2022年10月24日に公開されました。ChatGPTの公開の1か月前で、その後LLMアプリ向けツールに多くの新しい開発者が流れ込みました。',
-          'Benchmarkが主導した1,000万ドルのシードラウンドは2023年4月4日に発表されました。2024年2月15日には、LangSmithの一般提供開始と、Sequoia Capitalが主導する2,500万ドルのシリーズAが発表されました。2025年10月20日には、IVPが主導する1億2,500万ドルのシリーズBが発表され、既存投資家のSequoia、Benchmark、Amplifyと新規投資家のCapitalG、Sapphire Venturesが参加し、評価額は12.5億ドルでした。2026年11月13日には、CapitalGが主導する3億ドルのシリーズCが発表され、新規投資家のGICとDFJ Growth、既存投資家のIVPとSapphire Venturesが参加し、評価額は30億ドルでした。発表されたこの4ラウンドの合計は4億6,000万ドルです。',
+          'Benchmarkが主導した1,000万ドルのシードラウンドは2023年4月4日に発表されました。2024年2月15日には、LangSmithの一般提供開始と、Sequoia Capitalが主導する2,500万ドルのシリーズAが発表されました。2025年10月20日には、IVPが主導する1億2,500万ドルのシリーズBが発表され、Sequoia、Benchmark、Amplifyなどの既存投資家と、CapitalG、Sapphire Venturesなどの新規投資家が参加し、評価額は12.5億ドルでした。2026年11月13日には、CapitalGが主導する3億ドルのシリーズCが発表され、GICやDFJ Growthなどの新規投資家と、IVPやSapphire Venturesなどの既存投資家が参加し、評価額は30億ドルでした。発表されたこの4ラウンドの合計は4億6,000万ドルです。',
         ],
         itemHeadings: true,
         rows: [
@@ -1037,7 +1043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['マイルストーン', '日付', '意味'],
         callouts: [
-          { type: 'note', text: 'オープンソースフレームワークのMITライセンスは、LangChain Inc.の調達額に関わらず変わりません——ベンチャー資金はLangSmith(LangSmith Deployment、旧LangGraph Platformを含む)の開発費に充てられており、コアライブラリの有料化には使われていません。' },
+          { type: 'note', text: 'オープンソースフレームワークの公開済みバージョンに適用されるMITライセンスは、LangChain Inc.の資金調達ラウンドの影響を受けません。シリーズCの発表では、その資金がどの製品に充てられるかは示されていません。' },
         ],
       },
       overview: {
@@ -1065,14 +1071,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'langchain-pricing',
         title: 'LangChainの料金はいくらですか？',
-        content: '**LangChainフレームワーク自体は完全に無料です——有料オプションはLangSmith(LangSmith Deployment、旧LangGraph Platformを含む)です。** LangChain Inc.はオープンソースライブラリに課金しておらず、収益はその周辺にあるオプションのホスティング型ツールから得ています。',
+        content: '**LangChainフレームワーク自体は完全に無料です——有料オプションはLangSmith(LangSmith Agent Server〔旧LangSmith Deployment、その前はLangGraph Platform〕を含む)です。** LangChain Inc.はオープンソースライブラリに課金しておらず、収益はその周辺にあるオプションのホスティング型ツールから得ています。',
         items: [
-          'LangChain（フレームワーク）：MITライセンスのもと、セルフホスト・商用利用・改変を問わず永久に無料',
+          'LangChain（フレームワーク）：公開済みバージョンはMITライセンスのもと、セルフホスト・商用利用・改変を問わず無料',
           'LangSmith Developerプラン：0ドル/席/月、1席、月間5,000ベーストレースまで、以降は従量課金',
           'LangSmith Plusプラン：39ドル/席/月、席数無制限、月間10,000ベーストレース込み',
           'LangSmith Enterprise：個別見積もり、セルフホストおよびハイブリッドのデプロイオプションを追加',
           '含まれる枠を超えた従量課金は、料金ページによれば、LSU(LangChain Standard Units)で1 LSUあたり1.00ドルで請求されます',
-          'LangSmith Deployment(ホスト型エージェントデプロイ):Plusプランには小規模なサーバーレスデプロイが1つ無料で含まれ、Enterpriseは個別見積もりです——見積もりは[LangChainの営業チームに問い合わせ](https://www.langchain.com/contact-sales)てください',
+          'LangSmith Agent Server(ホスト型エージェントデプロイ):Plusプランには小規模なサーバーレスデプロイが1つ無料で含まれ、Enterpriseは個別見積もりです——見積もりは[LangChainの営業チームに問い合わせ](https://www.langchain.com/contact-sales)てください',
           'スタートアップ向けプログラムでは、VC出資企業に最大10,000ドルのLangSmithクレジットを提供',
           'LangSmithはベーストレースを14日間、拡張トレースを180日間保持します。拡張保持への切り替えは追加料金です',
           'LangSmithのクラウドリージョン:米国(GCP、AWS、Azure)、EU(GCP)、APAC(GCP)。LangChainのリージョンFAQによると、料金はどのリージョンでも同じで、ワークスペースのリージョン間移行はサポートされていません',
@@ -1080,11 +1086,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['プラン', '価格', '最適な用途'],
         rows: [
-          { 'プラン': 'LangChainフレームワーク', '価格': '無料（MITライセンス）', '最適な用途': '全員——費用は一切かからない' },
+          { 'プラン': 'LangChainフレームワーク', '価格': '無料（MITライセンス）', '最適な用途': '全員——フレームワーク自体は無料' },
           { 'プラン': 'LangSmith Developer', '価格': '0ドル/席/月、5Kトレース', '最適な用途': '個人開発者、プロトタイピング' },
           { 'プラン': 'LangSmith Plus', '価格': '39ドル/席/月、10Kトレース', '最適な用途': '小規模チーム、利用量増加' },
-          { 'プラン': 'LangSmith Enterprise', '価格': '個別見積もり', '最適な用途': 'セルフホスト/ハイブリッド、コンプライアンス' },
-          { 'プラン': 'LangSmith Deployment', '価格': 'Plus:小規模デプロイ1つ無料', '最適な用途': '本番のエージェントホスティング' },
+          { 'プラン': 'LangSmith Enterprise', '価格': '個別見積もり', '最適な用途': 'セルフホスト/ハイブリッド、データ管理要件' },
+          { 'プラン': 'LangSmith Agent Server', '価格': 'Plus:小規模デプロイ1つ無料', '最適な用途': '本番のエージェントホスティング' },
         ],
         note: '料金は2026-12-22に[LangChain公式の料金ページ](https://www.langchain.com/pricing)で確認したもので、世界中でUSD建てです。SaaSのプランは予告なく変わることがあるため、予算を組む前に最新のページを確認してください。',
       },
@@ -1093,7 +1099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LangChainのインストールと始め方は？',
         content: '**LangChainのインストールにはpipまたはnpmコマンド1つで済みます——オープンソースフレームワークにアカウント、ライセンスキー、サーバーは不要です。** LangSmithのトレーシングはオプトインで、APIキーを設定した場合にのみ有効になります。',
         numberedItems: [
-          'Python 3.11以降がインストールされていることを確認します。langchain 1.xにはこのバージョンが必要です。',
+          'Python 3.11以降がインストールされていることを確認します。langchain 1.5以降にはこのバージョンが必要です。',
           'コアパッケージとモデルプロバイダー統合をインストールします：`pip install langchain langchain-openai`（Python）または `npm install langchain @langchain/openai`（JavaScript/TypeScript）。',
           'モデルプロバイダーのAPIキーを環境変数として設定します（例：`OPENAI_API_KEY`）——LangChain自体はモデルアクセスを提供・仲介しません。',
           'LCELでチェーンを構築します：プロンプトテンプレート、チャットモデル、出力パーサーをパイプ演算子（`prompt | model | parser`）で組み合わせ、結果に対して`.invoke()`を呼び出します。',
@@ -1103,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'LangChainを使うにはOpenAIやAnthropicのアカウントが必要ですか？', a: '呼び出すモデルプロバイダー側のアカウントとAPIキーが必要です——LangChain自体がモデルアクセスをホストしたり再販したりすることはありません。OpenAI、Anthropic、Google、その他数十のプロバイダーに対応しており、Ollamaのような統合を通じて完全にローカルなモデルも利用できます。' },
-          { q: 'LangChainのインストールにLangSmithは必要ですか？', a: 'いいえ。LangSmithのトレーシングは完全に任意で、環境変数LANGSMITH_TRACINGとAPIキーを設定したときだけ有効になります。LangSmithのアカウントを作らなくても、LangChainアプリケーションを構築・運用し続けられます。' },
+          { q: 'LangChainのインストールにLangSmithは必要ですか？', a: 'いいえ。LangSmithのトレーシングは完全に任意で、環境変数LANGSMITH_TRACINGとAPIキーを設定したときだけ有効になります。LangSmithのアカウントを作らなくても、LangChainアプリケーションを構築・運用できます。' },
         ],
       },
       localModels: {
@@ -1111,7 +1117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LangChainをローカルAIで動かすには?',
         content: '**LangChainはlangchain-ollamaパッケージでローカルAIと連携します。インストールし、Ollamaでモデルを取得し、ChatOllamaをそれに向けるだけで、クラウドのモデルAPIキーは不要です。** LangChainはローカルモデルを他のチャットモデルと同じように扱うため、同じチェーン、リトリーバー、エージェントがそのまま使えます。',
         items: [
-          '`pip install -U langchain-ollama`で統合パッケージをインストールします。langchain 1.xにはPython 3.11以降が必要です。',
+          '`pip install -U langchain-ollama`で統合パッケージをインストールします。langchain 1.5以降にはPython 3.11以降が必要です。',
           '[Ollama](https://ollama.com)をインストールし、ツール呼び出しに対応したモデルを取得します。例:`ollama pull gpt-oss:20b`(公式の統合ドキュメントで使われているモデル)。',
           '`ChatOllama(model="gpt-oss:20b", temperature=0)`でモデルを作成し、他のチャットモデルと同様にチェーンや`create_agent`へ渡します。',
           'エージェントにはツール呼び出しが必要です。ツール対応モデルで`bind_tools()`を使ってください。ツール非対応のモデルではエージェントのループを動かせません。',
@@ -1180,7 +1186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '誤解1：LangChainとLangSmithを同じ製品だと思い込む',
-            content: 'LangChainは無料のオープンソースフレームワークであり、LangSmithは同じ会社LangChain Inc.が開発する、別個の任意有料の可観測性製品です。LangSmithに一切触れず、費用も一切かけずにLangChainアプリケーションを構築・出荷できます。',
+            content: 'LangChainは無料のオープンソースフレームワークであり、LangSmithは同じ会社LangChain Inc.が開発する、別個の任意有料の可観測性製品です。LangSmithを使わずにLangChainアプリケーションを構築・出荷できます。フレームワーク自体は無料ですが、モデル提供元やホスティングの費用が別途かかる場合があります。',
           },
           {
             title: '誤解2：現在のLangChainを1.0以前の破壊的変更の評判だけで判断する',
@@ -1207,10 +1213,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'LangChainのGitHubスターはいくつですか？', a: `コアのlangchain-ai/langchainリポジトリはGitHubスターが${ST.ja('langchain', 'bare')}を超え、GitHubで最もスターを集めたAIアプリケーションフレームワークの一つです。` },
           { q: 'クラウドAPIの代わりにローカルのセルフホストモデルでLangChainを動かせますか？', a: 'はい。LangChainは専用のパートナーパッケージを通じて、Ollamaやllama.cppといったローカルモデルランナーと統合されており、チェーンやエージェントはクラウドプロバイダーの代わりに、あるいは並行して、ローカルでホストされたモデルを呼び出せます。' },
           { q: 'LangChainはLlamaIndexより優れていますか？', a: 'どちらか一方が絶対的に優れているわけではなく、重なりつつも異なる目的に応えます。LangChainは多様なユースケース向けのチェーン・エージェントを扱う汎用フレームワークであり、[LlamaIndex](/ja/power-local-llm/llamaindex-rag-framework-review)はRAG向けの検索とデータインデックス化により特化しています。多くの本番システムでは両方を併用しています。' },
-          { q: 'LangChainの最新バージョンは何ですか?', a: 'GitHubでは、langchain-ai/langchainリポジトリの最新リリースタグとしてlangchain 1.7.1とlangchain-core 1.9.6(いずれも2026-12-21)、langgraphは1.3.5(2026-12-18)が表示されています。1.xラインには、1.0リリースと同時に発表された「2.0まで破壊的変更を行わない」という約束があり、langchain 1.xにはPython 3.11以降が必要です。' },
+          { q: 'LangChainの最新バージョンは何ですか?', a: 'GitHubでは、langchain-ai/langchainリポジトリの最新リリースタグとしてlangchain 1.7.1とlangchain-core 1.9.6(いずれも2026-12-21)、langgraphは1.3.5(2026-12-18)が表示されています。1.xラインには、1.0リリースと同時に発表された「2.0まで破壊的変更を行わない」という約束があり、langchain 1.5以降にはPython 3.11以降が必要です。' },
           { q: 'LangChainはオープンソースですか?', a: 'はい。GitHubのlangchain-ai/langchainリポジトリはMITライセンスで、LangGraphもオープンソースです。LangChain Inc.のホスト型オブザーバビリティ/デプロイ基盤であるLangSmithは、別の商用サービスです。' },
           { q: 'LangChainは商用利用も無料ですか?', a: 'はい。MITライセンスにより、著作権表示とライセンス表示をコードに残せば、フレームワークの商用利用、改変、再配布が無償で認められます。費用は、呼び出すモデルAPI、自前のインフラ、任意のLangSmithプランから発生します。' },
-          { q: 'LangSmithのデータはどこに保存されますか?EUリージョンはありますか?', a: 'LangChainのリージョンFAQには、LangSmithのクラウドホストとして米国(GCP、AWS、Azure)、EU(GCP、[eu.smith.langchain.com](https://eu.smith.langchain.com))、APAC(GCP)が記載されています。顧客の所在地に関係なく、対応リージョンにデータをホストでき、料金と規約はどのリージョンでも同じで、リージョン間の移行はサポートされないと説明されています。アカウントがEUリージョンにある場合、LangChainのトレース用ドキュメントでは`LANGSMITH_ENDPOINT`を`https://eu.api.smith.langchain.com`に設定するよう案内されており、設定しないとAPIキーが認識されず、リクエストの認証に失敗します。個人データを送る前に、LangChainのデータ処理条件をご自身で確認してください。' },
+          { q: 'LangSmithのデータはどこに保存されますか?EUリージョンはありますか?', a: 'LangChainのリージョンFAQには、LangSmithのクラウドホストとして米国(GCP、AWS、Azure)、EU(GCP、[eu.smith.langchain.com](https://eu.smith.langchain.com))、APAC(GCP)が記載されています。顧客の所在地に関係なく、対応リージョンにデータをホストでき、料金と規約はどのリージョンでも同じで、リージョン間の移行はサポートされないと説明されています。アカウントがEUリージョンにある場合、LangChainのトレース用ドキュメントでは`LANGSMITH_ENDPOINT`を`https://eu.api.smith.langchain.com`に設定するよう案内されており、設定しないとAPIキーが認識されず、リクエストの認証に失敗します。個人データを送る前に、LangChainのデータ処理条件をご自身で確認してください。EUリージョンはデータの保管場所を選ぶ選択肢であり、法令遵守を保証するものではありません。これは法的助言ではありません。' },
           { q: 'LangChainはいつリリースされましたか?', a: 'LangChainのPythonパッケージの最初のバージョンは、2022年10月24日にHarrison Chaseによって公開されました。2024年1月にLangChain 0.1.0が続き、2025年10月にLangChain 1.0とLangGraph 1.0が一般提供(GA)に到達しました。' },
         ],
       },
@@ -1229,7 +1235,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.langchain.com/blog/series-c', title: 'LangChainのシリーズC発表', description: 'LangChain Inc.によるシリーズCの発表(2026年11月13日)。' },
           { url: 'https://docs.langchain.com/langsmith/regions-faq', title: 'LangSmithリージョンFAQ', description: 'LangChainによるLangSmithクラウドのリージョン、ホスト、データ所在地に関する説明の一覧。' },
           { url: 'https://docs.langchain.com/oss/python/integrations/chat/ollama', title: 'ChatOllama統合', description: 'Ollamaが提供するチャットモデルをLangChainで使うための公式ページ。' },
-          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'LangChain Pythonの変更履歴', description: 'langchainとlangchain-coreのリリースノート。Python 3.11の要件を含みます。' },
+          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'LangChain Pythonの変更履歴', description: 'langchainとlangchain-coreのリリースノート。langchain 1.5とlangchain-core 1.8でPython 3.10のサポートが終了した記載を含みます。' },
+          { url: 'https://www.langchain.com/blog/langgraph-platform-ga', title: 'LangGraph Platformが一般提供開始', description: 'LangChain Inc.の2025年5月の発表記事。冒頭の注記に、2025年10月以降LangGraph PlatformがLangSmith Deploymentに改称されたとあります。' },
+          { url: 'https://www.langchain.com/langsmith/deployment', title: 'LangSmith Agent Server', description: 'LangChain Inc.の製品ページ。FAQに、LangSmith Deploymentが2026年11月にLangSmith Agent Serverへ改称されたとあります。' },
           { url: 'https://www.langchain.com/resources/langchain-vs-llamaindex', title: 'LangChainとLlamaIndexの比較', description: 'LangChain Inc.による比較。LangSmithが対応するフレームワークを含みます。' },
         ],
       },
@@ -1321,7 +1329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '付费可观测层 LangSmith 从免费（Developer 档）起步，可升级至 39 美元/席位/月（Plus）或定制的 Enterprise 定价',
           'LangGraph 是专门用于有状态、基于图的智能体编排的独立库——不是另一家公司，也不是独立的产品线',
           '本地 AI：langchain-ollama 包可让链和智能体连接到 Ollama 在你自己机器上提供的模型',
-          '最新的 GitHub release：langchain 1.7.1 和 langchain-core 1.9.6（均为 2026-12-21）以及 langgraph 1.3.5（2026-12-18）；langchain 仓库最后一次推送是 2026-12-21；langchain 1.x 需要 Python 3.11 或更高版本',
+          '最新的 GitHub release：langchain 1.7.1 和 langchain-core 1.9.6（均为 2026-12-21）以及 langgraph 1.3.5（2026-12-18）；langchain 仓库最后一次推送是 2026-12-21；langchain 1.5 及更高版本需要 Python 3.11 或更高版本',
         ],
         callouts: [
           { type: 'note', text: 'LangChain 是一个需要编写代码来使用的框架，而不是一个可下载的应用程序——没有需要安装的图形界面。本文将 Python/JavaScript 库、可观测性平台 LangSmith 与 LangGraph 智能体编排放在一起评测，因为 LangChain Inc. 将这三者作为一整套互联的技术栈来构建和销售。' },
@@ -1332,7 +1340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '谁开发了 LangChain？资金如何而来？',
         content: [
           '**Harrison Chase 创建了 LangChain，LangChain Inc. 如今是一家有风险投资支持的公司，其 C 轮以 30 亿美元估值融资 3 亿美元。** LangChain Python 包的第一个版本发布于 2022 年 10 月 24 日，比 ChatGPT 上线早一个月，之后一大批新开发者涌向 LLM 应用工具。',
-          'Benchmark 领投的 1000 万美元种子轮于 2023 年 4 月 4 日公布。2024 年 2 月 15 日，LangChain 宣布 LangSmith 正式发布（GA），同时宣布由 Sequoia Capital 领投的 2500 万美元 A 轮。2025 年 10 月 20 日，它宣布由 IVP 领投的 1.25 亿美元 B 轮，现有投资者 Sequoia、Benchmark 和 Amplify 以及新投资者 CapitalG 和 Sapphire Ventures 参与，估值为 12.5 亿美元。2026 年 11 月 13 日，它宣布由 CapitalG 领投的 3 亿美元 C 轮，新投资者 GIC 和 DFJ Growth 以及现有投资者 IVP 和 Sapphire Ventures 参与，估值为 30 亿美元。这四轮已公布的融资合计 4.6 亿美元。',
+          'Benchmark 领投的 1000 万美元种子轮于 2023 年 4 月 4 日公布。2024 年 2 月 15 日，LangChain 宣布 LangSmith 正式发布（GA），同时宣布由 Sequoia Capital 领投的 2500 万美元 A 轮。2025 年 10 月 20 日，它宣布由 IVP 领投的 1.25 亿美元 B 轮，现有投资者（包括 Sequoia、Benchmark 和 Amplify）以及新投资者（包括 CapitalG 和 Sapphire Ventures）等参与，估值为 12.5 亿美元。2026 年 11 月 13 日，它宣布由 CapitalG 领投的 3 亿美元 C 轮，新投资者（包括 GIC 和 DFJ Growth）以及现有投资者（包括 IVP 和 Sapphire Ventures）等参与，估值为 30 亿美元。这四轮已公布的融资合计 4.6 亿美元。',
         ],
         itemHeadings: true,
         rows: [
@@ -1347,7 +1355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['里程碑', '日期', '含义'],
         callouts: [
-          { type: 'note', text: '无论 LangChain Inc. 融资多少，开源框架的 MIT 许可证都不会改变——风险投资资金用于 LangSmith（包括 LangSmith Deployment，即原 LangGraph Platform）的开发，而不是给核心库设置付费门槛。' },
+          { type: 'note', text: '开源框架已发布版本的 MIT 许可证不受 LangChain Inc. 融资轮次的影响；C 轮公告没有说明这笔资金用于哪些产品。' },
         ],
       },
       overview: {
@@ -1375,14 +1383,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'langchain-pricing',
         title: 'LangChain 需要多少费用？',
-        content: '**LangChain 框架本身完全免费——LangSmith（包括 LangSmith Deployment，即原 LangGraph Platform）才是付费的附加产品。** LangChain Inc. 不对开源库收费，其收入来自围绕框架构建的可选托管工具。',
+        content: '**LangChain 框架本身完全免费——LangSmith（包括 LangSmith Agent Server，原名 LangSmith Deployment，更早称 LangGraph Platform）才是付费的附加产品。** LangChain Inc. 不对开源库收费，其收入来自围绕框架构建的可选托管工具。',
         items: [
-          'LangChain（框架）：在 MIT 许可证下永久免费，无论是自行部署、商用还是修改代码',
+          'LangChain（框架）：已发布版本在 MIT 许可证下免费，无论是自行部署、商用还是修改代码',
           'LangSmith Developer 档：0 美元/席位/月，1 个席位，每月最多 5000 条基础追踪记录，超出后按量计费',
           'LangSmith Plus 档：39 美元/席位/月，席位数量不限，每月包含最多 10000 条基础追踪记录',
           'LangSmith Enterprise：定制定价，另外提供自托管与混合部署选项',
           '超出套餐包含额度的用量，按定价页面的说明以 LSU（LangChain Standard Units）计费，每 LSU 1.00 美元',
-          'LangSmith Deployment（托管式智能体部署）：Plus 套餐包含一个免费的小型无服务器部署，Enterprise 价格为定制——请[联系 LangChain 销售团队](https://www.langchain.com/contact-sales)获取报价',
+          'LangSmith Agent Server（托管式智能体部署）：Plus 套餐包含一个免费的小型无服务器部署，Enterprise 价格为定制——请[联系 LangChain 销售团队](https://www.langchain.com/contact-sales)获取报价',
           '面向获得风险投资的公司，官方提供最高 10000 美元的 LangSmith 使用额度',
           'LangSmith 的基础 trace 保留 14 天，扩展 trace 保留 180 天；改用扩展保留需要额外付费',
           'LangSmith 云区域：美国（GCP、AWS、Azure）、欧盟（GCP）和亚太（GCP）；LangChain 的区域 FAQ 称各区域价格相同，且不支持在区域之间迁移工作区',
@@ -1390,11 +1398,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['档位', '价格', '最适合'],
         rows: [
-          { '档位': 'LangChain 框架', '价格': '免费（MIT 许可证）', '最适合': '所有人——永远免费' },
+          { '档位': 'LangChain 框架', '价格': '免费（MIT 许可证）', '最适合': '所有人——框架本身不收费' },
           { '档位': 'LangSmith Developer', '价格': '$0/席位/月，5K 条追踪', '最适合': '个人开发者、原型开发' },
           { '档位': 'LangSmith Plus', '价格': '$39/席位/月，10K 条追踪', '最适合': '小团队，用量更高' },
-          { '档位': 'LangSmith Enterprise', '价格': '定制定价', '最适合': '自托管/混合部署，合规需求' },
-          { '档位': 'LangSmith Deployment', '价格': 'Plus：含 1 个免费小型部署', '最适合': '生产环境智能体托管' },
+          { '档位': 'LangSmith Enterprise', '价格': '定制定价', '最适合': '自托管/混合部署，数据管控需求' },
+          { '档位': 'LangSmith Agent Server', '价格': 'Plus：含 1 个免费小型部署', '最适合': '生产环境智能体托管' },
         ],
         note: '价格已于 2026-12-22 对照 [LangChain 官方定价页面](https://www.langchain.com/pricing)核实，全球均以美元计费——SaaS 套餐可能不经预告调整，做预算前请查看实时页面。',
       },
@@ -1403,7 +1411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '如何安装并开始使用 LangChain？',
         content: '**安装 LangChain 只需一条 pip 或 npm 命令——开源框架无需账号、许可证密钥或服务器。** LangSmith 的追踪功能是可选启用的，只有在设置其 API 密钥后才会生效。',
         numberedItems: [
-          '请确认已安装 Python 3.11 或更高版本；langchain 1.x 需要它。',
+          '请确认已安装 Python 3.11 或更高版本；langchain 1.5 及更高版本需要它。',
           '安装核心包和某个模型提供商的集成包：`pip install langchain langchain-openai`（Python）或 `npm install langchain @langchain/openai`（JavaScript/TypeScript）。',
           '将所选模型提供商的 API 密钥设置为环境变量（例如 `OPENAI_API_KEY`）——LangChain 本身不提供也不代理模型访问。',
           '使用 LCEL 构建链：用管道运算符（`prompt | model | parser`）将提示词模板、聊天模型和输出解析器组合起来，然后对结果调用 `.invoke()`。',
@@ -1413,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: '使用 LangChain 需要 OpenAI 或 Anthropic 账号吗？', a: '你需要在所选调用的模型提供商处拥有账号和 API 密钥——LangChain 本身不托管也不转售模型访问权限。它支持 OpenAI、Anthropic、Google 及数十家其他提供商，也可通过 Ollama 等集成使用完全本地化的模型。' },
-          { q: '安装 LangChain 是否需要 LangSmith？', a: '不需要。LangSmith 追踪完全是可选的，只有在你设置了环境变量 LANGSMITH_TRACING 和 API 密钥时才会启用。你可以一直构建和运行 LangChain 应用，而不必创建 LangSmith 账号。' },
+          { q: '安装 LangChain 是否需要 LangSmith？', a: '不需要。LangSmith 追踪完全是可选的，只有在你设置了环境变量 LANGSMITH_TRACING 和 API 密钥时才会启用。你可以在不创建 LangSmith 账号的情况下构建和运行 LangChain 应用。' },
         ],
       },
       localModels: {
@@ -1421,7 +1429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '如何用本地 AI 运行 LangChain？',
         content: '**LangChain 通过 langchain-ollama 包使用本地 AI：安装该包，用 Ollama 拉取模型，再让 ChatOllama 指向它，无需云端模型 API 密钥。** LangChain 把本地模型当作普通聊天模型，因此同样的链、检索器和智能体都能直接使用。',
         items: [
-          '用 `pip install -U langchain-ollama` 安装集成包；langchain 1.x 需要 Python 3.11 或更高版本。',
+          '用 `pip install -U langchain-ollama` 安装集成包；langchain 1.5 及更高版本需要 Python 3.11 或更高版本。',
           '安装 [Ollama](https://ollama.com)，并拉取支持工具调用的模型，例如 `ollama pull gpt-oss:20b`，这是官方集成文档所用的模型。',
           '用 `ChatOllama(model="gpt-oss:20b", temperature=0)` 创建模型，并像其他聊天模型一样传给链或 `create_agent`。',
           '智能体需要工具调用：请对支持工具的模型使用 `bind_tools()`，因为不支持工具的模型无法驱动智能体循环。',
@@ -1490,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '误区一：以为 LangChain 和 LangSmith 是同一个产品',
-            content: 'LangChain 是免费的开源框架；LangSmith 是同一家公司 LangChain Inc. 打造的独立、可选的付费可观测性产品。你完全可以在不接触 LangSmith、不产生任何费用的情况下构建并发布 LangChain 应用。',
+            content: 'LangChain 是免费的开源框架；LangSmith 是同一家公司 LangChain Inc. 打造的独立、可选的付费可观测性产品。你可以在不使用 LangSmith 的情况下构建并发布 LangChain 应用；框架本身不收费，但模型提供方和托管方面的费用（如有）另计。',
           },
           {
             title: '误区二：用 1.0 之前的破坏性变更印象来评判当前的 LangChain',
@@ -1517,10 +1525,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'LangChain 的 GitHub star 数是多少？', a: `核心仓库 langchain-ai/langchain 的 GitHub star 已超过 ${ST.zh('langchain', 'bare')}，是 GitHub 上获得 star 最多的 AI 应用框架之一。` },
           { q: '我可以用本地自托管模型而不是云端 API 来运行 LangChain 吗？', a: '可以。LangChain 通过专用的合作伙伴软件包与 Ollama、llama.cpp 等本地模型运行器集成，因此链和智能体可以调用本地托管的模型，替代或搭配云端提供商使用。' },
           { q: 'LangChain 比 LlamaIndex 更好吗？', a: '两者并非绝对的孰优孰劣——它们服务于有所重叠但不同的目的。LangChain 是面向众多用例的通用链与智能体框架；[LlamaIndex](/zh/power-local-llm/llamaindex-rag-framework-review) 则更专注于面向 RAG 的检索和数据索引。许多生产系统会同时使用两者。' },
-          { q: 'LangChain 的最新版本是什么？', a: 'GitHub 将 langchain 1.7.1 和 langchain-core 1.9.6（均为 2026-12-21）列为 langchain-ai/langchain 仓库的最新 release 标签，langgraph 为 1.3.5（2026-12-18）。1.x 系列延续了随 1.0 发布时宣布的承诺：在 2.0 之前不引入破坏性变更；langchain 1.x 需要 Python 3.11 或更高版本。' },
+          { q: 'LangChain 的最新版本是什么？', a: 'GitHub 将 langchain 1.7.1 和 langchain-core 1.9.6（均为 2026-12-21）列为 langchain-ai/langchain 仓库的最新 release 标签，langgraph 为 1.3.5（2026-12-18）。1.x 系列延续了随 1.0 发布时宣布的承诺：在 2.0 之前不引入破坏性变更；langchain 1.5 及更高版本需要 Python 3.11 或更高版本。' },
           { q: 'LangChain 是开源的吗？', a: '是。GitHub 上的 langchain-ai/langchain 仓库采用 MIT 许可证，LangGraph 同样是开源的。LangChain Inc. 的托管可观测性与部署平台 LangSmith 是一项独立的商业服务。' },
           { q: 'LangChain 可以免费商用吗？', a: '可以。MIT 许可证允许免费商用、修改和再分发该框架，前提是代码中保留版权和许可声明。费用来自你调用的模型 API、自己的基础设施以及可选的 LangSmith 套餐。' },
-          { q: 'LangSmith 的数据存储在哪里，有欧盟区域吗？', a: 'LangChain 的区域 FAQ 列出了 LangSmith 云主机：美国（GCP、AWS 和 Azure）、欧盟（GCP，[eu.smith.langchain.com](https://eu.smith.langchain.com)）和亚太（GCP）。它说明无论客户位于何处，都可以把数据托管在受支持的区域，各区域价格和条款相同，且不支持区域之间的迁移。如果你的账户位于欧盟区域，LangChain 的追踪文档要求把 `LANGSMITH_ENDPOINT` 设为 `https://eu.api.smith.langchain.com`；否则 API 密钥不会被识别，请求会认证失败。发送个人数据之前，请自行查阅 LangChain 的数据处理条款。' },
+          { q: 'LangSmith 的数据存储在哪里，有欧盟区域吗？', a: 'LangChain 的区域 FAQ 列出了 LangSmith 云主机：美国（GCP、AWS 和 Azure）、欧盟（GCP，[eu.smith.langchain.com](https://eu.smith.langchain.com)）和亚太（GCP）。它说明无论客户位于何处，都可以把数据托管在受支持的区域，各区域价格和条款相同，且不支持区域之间的迁移。如果你的账户位于欧盟区域，LangChain 的追踪文档要求把 `LANGSMITH_ENDPOINT` 设为 `https://eu.api.smith.langchain.com`；否则 API 密钥不会被识别，请求会认证失败。发送个人数据之前，请自行查阅 LangChain 的数据处理条款。欧盟区域只是数据存放位置的选项，并不保证合规；本文不构成法律建议。' },
           { q: 'LangChain 是什么时候发布的？', a: 'LangChain Python 包的第一个版本由 Harrison Chase 于 2022 年 10 月 24 日发布。LangChain 0.1.0 于 2024 年 1 月发布，LangChain 1.0 和 LangGraph 1.0 于 2025 年 10 月达到正式发布（GA）。' },
         ],
       },
@@ -1539,7 +1547,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.langchain.com/blog/series-c', title: 'LangChain C 轮融资公告', description: 'LangChain Inc. 发布的 C 轮融资公告（2026 年 11 月 13 日）。' },
           { url: 'https://docs.langchain.com/langsmith/regions-faq', title: 'LangSmith 区域 FAQ', description: 'LangChain 列出的 LangSmith 云区域、主机和数据驻留说明。' },
           { url: 'https://docs.langchain.com/oss/python/integrations/chat/ollama', title: 'ChatOllama 集成', description: 'LangChain 官方页面：运行由 Ollama 提供的聊天模型。' },
-          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'LangChain Python 更新日志', description: 'langchain 和 langchain-core 的发布说明，包括 Python 3.11 要求。' },
+          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'LangChain Python 更新日志', description: 'langchain 和 langchain-core 的发布说明，包括 langchain 1.5 和 langchain-core 1.8 停止支持 Python 3.10。' },
+          { url: 'https://www.langchain.com/blog/langgraph-platform-ga', title: 'LangGraph Platform 正式全面可用', description: 'LangChain Inc. 2025 年 5 月的发布文章；文首注释说明自 2025 年 10 月起 LangGraph Platform 更名为 LangSmith Deployment。' },
+          { url: 'https://www.langchain.com/langsmith/deployment', title: 'LangSmith Agent Server', description: 'LangChain Inc. 的产品页面；其 FAQ 说明 LangSmith Deployment 自 2026 年 11 月起更名为 LangSmith Agent Server。' },
           { url: 'https://www.langchain.com/resources/langchain-vs-llamaindex', title: 'LangChain 与 LlamaIndex 对比', description: 'LangChain Inc. 的对比，包括 LangSmith 支持的框架。' },
         ],
       },
@@ -1631,7 +1641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'LangSmith, la capa de observabilidad de pago, empieza gratis (plan Developer) y escala hasta 39 $/puesto/mes (Plus) o precios Enterprise a medida',
           'LangGraph es la biblioteca dedicada a la orquestación de agentes con estado basada en grafos — no una empresa ni una línea de producto separada',
           'IA local: el paquete langchain-ollama conecta cadenas y agentes con modelos que Ollama sirve en tu propio equipo',
-          'Últimas releases de GitHub: langchain 1.7.1 y langchain-core 1.9.6 (ambas del 2026-12-21) y langgraph 1.3.5 (2026-12-18); el repositorio langchain recibió su último push el 2026-12-21; langchain 1.x requiere Python 3.11 o superior',
+          'Últimas releases de GitHub: langchain 1.7.1 y langchain-core 1.9.6 (ambas del 2026-12-21) y langgraph 1.3.5 (2026-12-18); el repositorio langchain recibió su último push el 2026-12-21; langchain 1.5 y posteriores requieren Python 3.11 o superior',
         ],
         callouts: [
           { type: 'note', text: 'LangChain es un framework contra el que se escribe código, no una app para descargar — no hay interfaz gráfica que instalar. Esta reseña cubre juntos la biblioteca Python/JavaScript, la plataforma de observabilidad LangSmith y la orquestación de agentes LangGraph, ya que LangChain Inc. construye y vende los tres como una sola pila conectada.' },
@@ -1642,7 +1652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Quién creó LangChain, y cómo se financia?',
         content: [
           '**Harrison Chase creó LangChain, y LangChain Inc. es hoy una empresa respaldada por capital de riesgo cuya serie C recaudó 300 millones de dólares con una valoración de 3.000 millones.** La primera versión del paquete de Python de LangChain se publicó el 24 de octubre de 2022, un mes antes del lanzamiento de ChatGPT, que atrajo a una oleada de nuevos desarrolladores hacia las herramientas para aplicaciones LLM.',
-          'Benchmark lideró una ronda seed de 10 millones de dólares anunciada el 4 de abril de 2023. El 15 de febrero de 2024, LangChain anunció la disponibilidad general de LangSmith junto con una serie A de 25 millones de dólares liderada por Sequoia Capital. El 20 de octubre de 2025 anunció una serie B de 125 millones de dólares liderada por IVP, con los inversores actuales Sequoia, Benchmark y Amplify y los nuevos CapitalG y Sapphire Ventures, con una valoración de 1.250 millones de dólares. El 13 de noviembre de 2026 anunció una serie C de 300 millones de dólares liderada por CapitalG, con los nuevos inversores GIC y DFJ Growth y los existentes IVP y Sapphire Ventures, con una valoración de 3.000 millones de dólares. Esas cuatro rondas anunciadas suman 460 millones de dólares.',
+          'Benchmark lideró una ronda seed de 10 millones de dólares anunciada el 4 de abril de 2023. El 15 de febrero de 2024, LangChain anunció la disponibilidad general de LangSmith junto con una serie A de 25 millones de dólares liderada por Sequoia Capital. El 20 de octubre de 2025 anunció una serie B de 125 millones de dólares liderada por IVP, con inversores actuales, entre ellos Sequoia, Benchmark y Amplify, e inversores nuevos, entre ellos CapitalG y Sapphire Ventures, con una valoración de 1.250 millones de dólares. El 13 de noviembre de 2026 anunció una serie C de 300 millones de dólares liderada por CapitalG, con nuevos inversores, entre ellos GIC y DFJ Growth, e inversores existentes, entre ellos IVP y Sapphire Ventures, con una valoración de 3.000 millones de dólares. Esas cuatro rondas anunciadas suman 460 millones de dólares.',
         ],
         itemHeadings: true,
         rows: [
@@ -1657,7 +1667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Hito', 'Fecha', 'Qué significa'],
         callouts: [
-          { type: 'note', text: 'La licencia MIT del framework de código abierto no cambia sin importar cuánto capital recaude LangChain Inc. — el capital de riesgo financia el desarrollo de LangSmith, incluido LangSmith Deployment (antes LangGraph Platform), no una barrera de pago sobre la biblioteca principal.' },
+          { type: 'note', text: 'La licencia MIT de las versiones publicadas del framework de código abierto no se ve afectada por las rondas de financiación de LangChain Inc.; el anuncio de la serie C no indica qué productos financia ese dinero.' },
         ],
       },
       overview: {
@@ -1685,14 +1695,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'langchain-pricing',
         title: '¿Cuánto cuesta LangChain?',
-        content: '**El framework LangChain en sí es totalmente gratuito — LangSmith, incluido LangSmith Deployment (antes LangGraph Platform), es el producto de pago opcional.** LangChain Inc. no cobra por la biblioteca de código abierto; sus ingresos provienen de herramientas alojadas opcionales construidas alrededor de ella.',
+        content: '**El framework LangChain en sí es totalmente gratuito — LangSmith, incluido LangSmith Agent Server (antes LangSmith Deployment y, antes aún, LangGraph Platform), es el producto de pago opcional.** LangChain Inc. no cobra por la biblioteca de código abierto; sus ingresos provienen de herramientas alojadas opcionales construidas alrededor de ella.',
         items: [
-          'LangChain (el framework): gratis para siempre bajo licencia MIT, ya sea autoalojado, usado comercialmente o modificado',
+          'LangChain (el framework): gratis bajo licencia MIT en las versiones publicadas, ya sea autoalojado, usado comercialmente o modificado',
           'Plan LangSmith Developer: 0 $ por puesto al mes, un puesto, hasta 5.000 trazas base al mes, después pago por uso',
           'Plan LangSmith Plus: 39 $ por puesto al mes, puestos ilimitados, hasta 10.000 trazas base incluidas al mes',
           'LangSmith Enterprise: precio a medida, añade opciones de despliegue autoalojado e híbrido',
           'El uso que supere la asignación incluida se factura por consumo en LSU (LangChain Standard Units) a 1,00 $ por LSU, según la página de precios',
-          'LangSmith Deployment (despliegue de agentes alojado): el plan Plus incluye un pequeño despliegue serverless gratuito y el precio Enterprise es personalizado — [contacta con el equipo de ventas de LangChain](https://www.langchain.com/contact-sales) para un presupuesto',
+          'LangSmith Agent Server (despliegue de agentes alojado): el plan Plus incluye un pequeño despliegue serverless gratuito y el precio Enterprise es personalizado — [contacta con el equipo de ventas de LangChain](https://www.langchain.com/contact-sales) para un presupuesto',
           'Un programa para startups ofrece hasta 10.000 $ en créditos de LangSmith para empresas respaldadas por capital de riesgo',
           'LangSmith conserva las trazas base 14 días y las trazas extendidas 180 días; pasar a retención extendida cuesta extra',
           'Regiones cloud de LangSmith: EE. UU. (GCP, AWS, Azure), UE (GCP) y APAC (GCP); la FAQ de regiones de LangChain indica que los precios son iguales en todas y que no se admite migrar un workspace entre regiones',
@@ -1700,11 +1710,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plan', 'Precio', 'Ideal para'],
         rows: [
-          { 'Plan': 'Framework LangChain', 'Precio': 'Gratis (licencia MIT)', 'Ideal para': 'Todos — nunca hay costo' },
+          { 'Plan': 'Framework LangChain', 'Precio': 'Gratis (licencia MIT)', 'Ideal para': 'Todos — el framework en sí no cuesta nada' },
           { 'Plan': 'LangSmith Developer', 'Precio': '$0/puesto/mes, 5K trazas', 'Ideal para': 'Devs individuales, prototipos' },
           { 'Plan': 'LangSmith Plus', 'Precio': '$39/puesto/mes, 10K trazas', 'Ideal para': 'Equipos pequeños, más uso' },
-          { 'Plan': 'LangSmith Enterprise', 'Precio': 'Precio a medida', 'Ideal para': 'Autoalojado/híbrido, cumplimiento' },
-          { 'Plan': 'LangSmith Deployment', 'Precio': 'Plus: 1 despliegue pequeño gratis', 'Ideal para': 'Alojamiento de agentes en producción' },
+          { 'Plan': 'LangSmith Enterprise', 'Precio': 'Precio a medida', 'Ideal para': 'Autoalojado/híbrido, control de datos' },
+          { 'Plan': 'LangSmith Agent Server', 'Precio': 'Plus: 1 despliegue pequeño gratis', 'Ideal para': 'Alojamiento de agentes en producción' },
         ],
         note: 'Precios verificados el 2026-12-22 en la [página oficial de precios de LangChain](https://www.langchain.com/pricing) y facturados en USD en todo el mundo — consulta la página en vivo antes de presupuestar, ya que los planes SaaS cambian sin mucho aviso.',
       },
@@ -1713,7 +1723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Cómo se instala y se empieza a usar LangChain?',
         content: '**Instalar LangChain solo requiere un comando pip o npm — sin cuenta, clave de licencia ni servidor para el framework de código abierto.** El trazado de LangSmith es opcional y solo se activa si configuras su clave API.',
         numberedItems: [
-          'Comprueba que tienes instalado Python 3.11 o superior; langchain 1.x lo requiere.',
+          'Comprueba que tienes instalado Python 3.11 o superior; langchain 1.5 y posteriores lo requieren.',
           'Instala el paquete principal y una integración de proveedor de modelo: `pip install langchain langchain-openai` (Python) o `npm install langchain @langchain/openai` (JavaScript/TypeScript).',
           'Define la clave API de tu proveedor de modelo como variable de entorno (por ejemplo, `OPENAI_API_KEY`) — LangChain no proporciona ni actúa como proxy del acceso al modelo.',
           'Construye una cadena con LCEL: combina una plantilla de prompt, un modelo de chat y un parser de salida con el operador pipe (`prompt | model | parser`), luego llama a `.invoke()` sobre el resultado.',
@@ -1723,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: '¿Necesito una cuenta de OpenAI o Anthropic para usar LangChain?', a: 'Necesitas una cuenta y una clave API con el proveedor de modelo que elijas llamar — LangChain en sí no aloja ni revende acceso a modelos. Es compatible con OpenAI, Anthropic, Google y docenas de otros proveedores, además de modelos totalmente locales mediante integraciones como Ollama.' },
-          { q: '¿Instalar LangChain requiere LangSmith?', a: 'No. El trazado de LangSmith es totalmente opcional y solo se activa cuando defines la variable de entorno LANGSMITH_TRACING y una clave de API. Puedes construir y ejecutar aplicaciones de LangChain indefinidamente sin crear nunca una cuenta de LangSmith.' },
+          { q: '¿Instalar LangChain requiere LangSmith?', a: 'No. El trazado de LangSmith es totalmente opcional y solo se activa cuando defines la variable de entorno LANGSMITH_TRACING y una clave de API. Puedes construir y ejecutar aplicaciones de LangChain sin crear una cuenta de LangSmith.' },
         ],
       },
       localModels: {
@@ -1731,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Cómo usar LangChain con IA local?',
         content: '**LangChain funciona con IA local mediante el paquete langchain-ollama: instálalo, descarga un modelo con Ollama y apunta ChatOllama hacia él, sin clave de API de un proveedor de modelos en la nube.** Las mismas cadenas, retrievers y agentes funcionan con un modelo local porque LangChain lo trata como cualquier otro modelo de chat.',
         items: [
-          'Instala la integración con `pip install -U langchain-ollama`; langchain 1.x requiere Python 3.11 o superior.',
+          'Instala la integración con `pip install -U langchain-ollama`; langchain 1.5 y posteriores requieren Python 3.11 o superior.',
           'Instala [Ollama](https://ollama.com) y descarga un modelo con soporte de llamadas a herramientas, por ejemplo `ollama pull gpt-oss:20b`, el modelo que usa la documentación oficial de la integración.',
           'Crea el modelo con `ChatOllama(model="gpt-oss:20b", temperature=0)` y pásalo a una cadena o a `create_agent` como cualquier otro modelo de chat.',
           'Los agentes necesitan llamadas a herramientas: usa `bind_tools()` con un modelo compatible, porque un modelo sin soporte de herramientas no puede dirigir un bucle de agente.',
@@ -1800,7 +1810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Error 1: pensar que LangChain y LangSmith son el mismo producto',
-            content: 'LangChain es el framework gratuito y de código abierto; LangSmith es un producto de observabilidad separado y opcionalmente de pago, construido por la misma empresa, LangChain Inc. Puedes construir y publicar aplicaciones LangChain sin tocar nunca LangSmith ni pagar nada.',
+            content: 'LangChain es el framework gratuito y de código abierto; LangSmith es un producto de observabilidad separado y opcionalmente de pago, construido por la misma empresa, LangChain Inc. Puedes construir y publicar aplicaciones LangChain sin usar LangSmith; el framework en sí no cuesta nada, pero los costes del proveedor del modelo y del alojamiento, si los hay, van aparte.',
           },
           {
             title: 'Error 2: juzgar el LangChain actual por su reputación pre-1.0 de cambios que rompían compatibilidad',
@@ -1827,10 +1837,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Cuántas estrellas en GitHub tiene LangChain?', a: `El repositorio principal langchain-ai/langchain ha superado ${ST.es('langchain', 'bare')} estrellas en GitHub, lo que lo convierte en uno de los frameworks de aplicaciones de IA con más estrellas de GitHub.` },
           { q: '¿Puedo ejecutar LangChain con modelos locales autoalojados en vez de una API en la nube?', a: 'Sí. LangChain se integra con ejecutores de modelos locales como Ollama y llama.cpp mediante paquetes de socios dedicados, de modo que las cadenas y agentes pueden llamar a modelos alojados localmente en vez de, o junto con, proveedores en la nube.' },
           { q: '¿LangChain es mejor que LlamaIndex?', a: 'Ninguno es estrictamente mejor — cumplen propósitos que se solapan pero son distintos. LangChain es un framework de propósito general para cadenas y agentes en muchos casos de uso; [LlamaIndex](/es/power-local-llm/llamaindex-rag-framework-review) está más especializado en recuperación e indexación de datos para RAG. Muchos sistemas en producción usan ambos juntos.' },
-          { q: '¿Cuál es la última versión de LangChain?', a: 'GitHub lista langchain 1.7.1 y langchain-core 1.9.6 (ambas del 2026-12-21) como las últimas etiquetas de release del repositorio langchain-ai/langchain, y 1.3.5 (2026-12-18) para langgraph. La línea 1.x mantiene el compromiso de no introducir cambios incompatibles hasta la 2.0 anunciado con las releases 1.0; langchain 1.x requiere Python 3.11 o superior.' },
+          { q: '¿Cuál es la última versión de LangChain?', a: 'GitHub lista langchain 1.7.1 y langchain-core 1.9.6 (ambas del 2026-12-21) como las últimas etiquetas de release del repositorio langchain-ai/langchain, y 1.3.5 (2026-12-18) para langgraph. La línea 1.x mantiene el compromiso de no introducir cambios incompatibles hasta la 2.0 anunciado con las releases 1.0; langchain 1.5 y posteriores requieren Python 3.11 o superior.' },
           { q: '¿LangChain es de código abierto?', a: 'Sí. El repositorio langchain-ai/langchain en GitHub tiene licencia MIT, y LangGraph también es de código abierto. LangSmith, la plataforma alojada de observabilidad y despliegue de LangChain Inc., es un servicio comercial aparte.' },
           { q: '¿LangChain es gratis para uso comercial?', a: 'Sí. La licencia MIT permite el uso comercial, la modificación y la redistribución del framework sin coste, siempre que el aviso de copyright y licencia acompañe al código. Los costes vienen de las API de modelos que llames, tu propia infraestructura y los planes opcionales de LangSmith.' },
-          { q: '¿Dónde almacena LangSmith los datos y hay una región de la UE?', a: 'La FAQ de regiones de LangChain lista hosts cloud de LangSmith en EE. UU. (GCP, AWS y Azure), la UE (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) y APAC (GCP). Indica que los datos pueden alojarse en una región compatible con independencia de dónde esté el cliente, que precios y condiciones son iguales en cada región y que no se admite migrar entre regiones. Si tu cuenta está en la región de la UE, la documentación de trazado de LangChain indica definir `LANGSMITH_ENDPOINT` como `https://eu.api.smith.langchain.com`; sin ello la clave de API no se reconoce y las solicitudes fallan al autenticarse. Revisa tú mismo las condiciones de tratamiento de datos de LangChain antes de enviar datos personales.' },
+          { q: '¿Dónde almacena LangSmith los datos y hay una región de la UE?', a: 'La FAQ de regiones de LangChain lista hosts cloud de LangSmith en EE. UU. (GCP, AWS y Azure), la UE (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) y APAC (GCP). Indica que los datos pueden alojarse en una región compatible con independencia de dónde esté el cliente, que precios y condiciones son iguales en cada región y que no se admite migrar entre regiones. Si tu cuenta está en la región de la UE, la documentación de trazado de LangChain indica definir `LANGSMITH_ENDPOINT` como `https://eu.api.smith.langchain.com`; sin ello la clave de API no se reconoce y las solicitudes fallan al autenticarse. Revisa tú mismo las condiciones de tratamiento de datos de LangChain antes de enviar datos personales. Una región de alojamiento en la UE es una opción de ubicación de los datos, no una garantía de cumplimiento normativo; esto no es asesoramiento jurídico.' },
           { q: '¿Cuándo se lanzó LangChain?', a: 'La primera versión del paquete de Python de LangChain fue publicada el 24 de octubre de 2022 por Harrison Chase. LangChain 0.1.0 llegó en enero de 2024, y LangChain 1.0 y LangGraph 1.0 alcanzaron la disponibilidad general en octubre de 2025.' },
         ],
       },
@@ -1849,7 +1859,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.langchain.com/blog/series-c', title: 'Anuncio de la serie C de LangChain', description: 'Anuncio de la serie C de LangChain Inc. (13 de noviembre de 2026).' },
           { url: 'https://docs.langchain.com/langsmith/regions-faq', title: 'FAQ de regiones de LangSmith', description: 'Lista de LangChain de regiones cloud, hosts y declaraciones de residencia de datos de LangSmith.' },
           { url: 'https://docs.langchain.com/oss/python/integrations/chat/ollama', title: 'Integración ChatOllama', description: 'Página oficial de LangChain para modelos de chat servidos por Ollama.' },
-          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'Changelog de Python de LangChain', description: 'Notas de versión de langchain y langchain-core, incluido el requisito de Python 3.11.' },
+          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'Changelog de Python de LangChain', description: 'Notas de versión de langchain y langchain-core, incluido el fin del soporte de Python 3.10 en langchain 1.5 y langchain-core 1.8.' },
+          { url: 'https://www.langchain.com/blog/langgraph-platform-ga', title: 'LangGraph Platform ya está disponible de forma general', description: 'Artículo de lanzamiento de LangChain Inc. (mayo de 2025); una nota al inicio indica que LangGraph Platform pasó a llamarse LangSmith Deployment en octubre de 2025.' },
+          { url: 'https://www.langchain.com/langsmith/deployment', title: 'LangSmith Agent Server', description: 'Página de producto de LangChain Inc.; su FAQ indica que LangSmith Deployment pasó a llamarse LangSmith Agent Server en noviembre de 2026.' },
           { url: 'https://www.langchain.com/resources/langchain-vs-llamaindex', title: 'LangChain frente a LlamaIndex', description: 'Comparación de LangChain Inc., con los frameworks que admite LangSmith.' },
         ],
       },
@@ -1941,7 +1953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O LangSmith, camada paga de observabilidade, começa gratuito (plano Developer) e escala até US$ 39/assento/mês (Plus) ou preços Enterprise personalizados',
           'O LangGraph é a biblioteca dedicada à orquestração de agentes com estado baseada em grafos — não é uma empresa nem uma linha de produtos separada',
           'IA local: o pacote langchain-ollama conecta chains e agentes a modelos que o Ollama serve na sua própria máquina',
-          'Últimas releases do GitHub: langchain 1.7.1 e langchain-core 1.9.6 (ambas de 2026-12-21) e langgraph 1.3.5 (2026-12-18); o repositório langchain recebeu o último push em 2026-12-21; o langchain 1.x exige Python 3.11 ou mais recente',
+          'Últimas releases do GitHub: langchain 1.7.1 e langchain-core 1.9.6 (ambas de 2026-12-21) e langgraph 1.3.5 (2026-12-18); o repositório langchain recebeu o último push em 2026-12-21; o langchain 1.5 e posteriores exigem Python 3.11 ou mais recente',
         ],
         callouts: [
           { type: 'note', text: 'O LangChain é um framework contra o qual você escreve código, não um aplicativo para baixar — não há interface gráfica para instalar. Esta análise cobre juntos a biblioteca Python/JavaScript, a plataforma de observabilidade LangSmith e a orquestração de agentes LangGraph, já que a LangChain Inc. constrói e vende os três como uma pilha conectada.' },
@@ -1952,7 +1964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quem criou o LangChain, e como ele é financiado?',
         content: [
           '**Harrison Chase criou o LangChain, e a LangChain Inc. é hoje uma empresa apoiada por capital de risco cuja série C captou US$ 300 milhões com avaliação de US$ 3 bilhões.** A primeira versão do pacote Python do LangChain foi lançada em 24 de outubro de 2022, um mês antes do lançamento do ChatGPT, que atraiu uma onda de novos desenvolvedores para ferramentas de aplicações LLM.',
-          'A Benchmark liderou uma rodada seed de US$ 10 milhões anunciada em 4 de abril de 2023. Em 15 de fevereiro de 2024, a LangChain anunciou a disponibilidade geral do LangSmith junto com uma série A de US$ 25 milhões liderada pela Sequoia Capital. Em 20 de outubro de 2025, anunciou uma série B de US$ 125 milhões liderada pela IVP, com os investidores existentes Sequoia, Benchmark e Amplify e os novos CapitalG e Sapphire Ventures, com avaliação de US$ 1,25 bilhão. Em 13 de novembro de 2026, anunciou uma série C de US$ 300 milhões liderada pela CapitalG, com os novos investidores GIC e DFJ Growth e os existentes IVP e Sapphire Ventures, com avaliação de US$ 3 bilhões. Essas quatro rodadas anunciadas somam US$ 460 milhões.',
+          'A Benchmark liderou uma rodada seed de US$ 10 milhões anunciada em 4 de abril de 2023. Em 15 de fevereiro de 2024, a LangChain anunciou a disponibilidade geral do LangSmith junto com uma série A de US$ 25 milhões liderada pela Sequoia Capital. Em 20 de outubro de 2025, anunciou uma série B de US$ 125 milhões liderada pela IVP, com investidores existentes, entre eles Sequoia, Benchmark e Amplify, e novos investidores, entre eles CapitalG e Sapphire Ventures, com avaliação de US$ 1,25 bilhão. Em 13 de novembro de 2026, anunciou uma série C de US$ 300 milhões liderada pela CapitalG, com novos investidores, entre eles GIC e DFJ Growth, e investidores existentes, entre eles IVP e Sapphire Ventures, com avaliação de US$ 3 bilhões. Essas quatro rodadas anunciadas somam US$ 460 milhões.',
         ],
         itemHeadings: true,
         rows: [
@@ -1967,7 +1979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Marco', 'Data', 'O que significa'],
         callouts: [
-          { type: 'note', text: 'A licença MIT do framework de código aberto não muda independentemente de quanto capital a LangChain Inc. capte — o capital de risco financia o desenvolvimento do LangSmith, incluindo o LangSmith Deployment (antes LangGraph Platform), não uma barreira de pagamento sobre a biblioteca principal.' },
+          { type: 'note', text: 'A licença MIT das versões publicadas do framework de código aberto não é afetada pelas rodadas de financiamento da LangChain Inc.; o anúncio da série C não informa quais produtos o dinheiro financia.' },
         ],
       },
       overview: {
@@ -1995,14 +2007,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'langchain-pricing',
         title: 'Quanto custa o LangChain?',
-        content: '**O framework LangChain em si é totalmente gratuito — LangSmith, incluindo o LangSmith Deployment (antes LangGraph Platform), é o produto pago opcional.** A LangChain Inc. não cobra pela biblioteca de código aberto; sua receita vem de ferramentas hospedadas opcionais construídas ao redor dela.',
+        content: '**O framework LangChain em si é totalmente gratuito — LangSmith, incluindo o LangSmith Agent Server (antes LangSmith Deployment e, antes disso, LangGraph Platform), é o produto pago opcional.** A LangChain Inc. não cobra pela biblioteca de código aberto; sua receita vem de ferramentas hospedadas opcionais construídas ao redor dela.',
         items: [
-          'LangChain (o framework): gratuito para sempre sob licença MIT, seja auto-hospedado, usado comercialmente ou modificado',
+          'LangChain (o framework): gratuito sob licença MIT nas versões publicadas, seja auto-hospedado, usado comercialmente ou modificado',
           'Plano LangSmith Developer: US$ 0 por assento por mês, um assento, até 5.000 traces básicos por mês, depois pagamento por uso',
           'Plano LangSmith Plus: US$ 39 por assento por mês, assentos ilimitados, até 10.000 traces básicos incluídos por mês',
           'LangSmith Enterprise: preço personalizado, com opções adicionais de implantação auto-hospedada e híbrida',
           'O uso além da franquia incluída é cobrado por consumo em LSUs (LangChain Standard Units) a US$ 1,00 por LSU, conforme a página de preços',
-          'LangSmith Deployment (implantação de agentes hospedada): o plano Plus inclui uma pequena implantação serverless gratuita, e o preço Enterprise é personalizado — [fale com a equipe de vendas da LangChain](https://www.langchain.com/contact-sales) para um orçamento',
+          'LangSmith Agent Server (implantação de agentes hospedada): o plano Plus inclui uma pequena implantação serverless gratuita, e o preço Enterprise é personalizado — [fale com a equipe de vendas da LangChain](https://www.langchain.com/contact-sales) para um orçamento',
           'Um programa para startups oferece até US$ 10.000 em créditos LangSmith para empresas financiadas por capital de risco',
           'O LangSmith mantém traces básicos por 14 dias e traces estendidos por 180 dias; passar para a retenção estendida custa extra',
           'Regiões de nuvem do LangSmith: EUA (GCP, AWS, Azure), UE (GCP) e APAC (GCP); o FAQ de regiões da LangChain diz que os preços são iguais em todas e que não há suporte para migrar um workspace entre regiões',
@@ -2010,11 +2022,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plano', 'Preço', 'Ideal para'],
         rows: [
-          { 'Plano': 'Framework LangChain', 'Preço': 'Gratuito (licença MIT)', 'Ideal para': 'Todos — nunca há custo' },
+          { 'Plano': 'Framework LangChain', 'Preço': 'Gratuito (licença MIT)', 'Ideal para': 'Todos — o framework em si não custa nada' },
           { 'Plano': 'LangSmith Developer', 'Preço': 'US$0/assento/mês, 5K traces', 'Ideal para': 'Devs solo, prototipagem' },
           { 'Plano': 'LangSmith Plus', 'Preço': 'US$39/assento/mês, 10K traces', 'Ideal para': 'Equipes pequenas, mais uso' },
-          { 'Plano': 'LangSmith Enterprise', 'Preço': 'Preço personalizado', 'Ideal para': 'Auto-hospedado/híbrido, conformidade' },
-          { 'Plano': 'LangSmith Deployment', 'Preço': 'Plus: 1 implantação pequena grátis', 'Ideal para': 'Hospedagem de agentes em produção' },
+          { 'Plano': 'LangSmith Enterprise', 'Preço': 'Preço personalizado', 'Ideal para': 'Auto-hospedado/híbrido, controle de dados' },
+          { 'Plano': 'LangSmith Agent Server', 'Preço': 'Plus: 1 implantação pequena grátis', 'Ideal para': 'Hospedagem de agentes em produção' },
         ],
         note: 'Preços verificados em 2026-12-22 na [página oficial de preços da LangChain](https://www.langchain.com/pricing) e cobrados em USD no mundo todo — consulte a página atual antes de orçar, pois os planos SaaS mudam sem muito aviso.',
       },
@@ -2023,7 +2035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Como instalar e começar a usar o LangChain?',
         content: '**Instalar o LangChain exige apenas um comando pip ou npm — sem conta, chave de licença ou servidor necessários para o framework de código aberto.** O rastreamento do LangSmith é opcional e só é ativado se você configurar sua chave de API.',
         numberedItems: [
-          'Confirme que o Python 3.11 ou mais recente está instalado; o langchain 1.x exige essa versão.',
+          'Confirme que o Python 3.11 ou mais recente está instalado; o langchain 1.5 e posteriores exigem essa versão.',
           'Instale o pacote principal e uma integração de provedor de modelo: `pip install langchain langchain-openai` (Python) ou `npm install langchain @langchain/openai` (JavaScript/TypeScript).',
           'Defina a chave de API do seu provedor de modelo como variável de ambiente (por exemplo, `OPENAI_API_KEY`) — o LangChain em si não fornece nem faz proxy do acesso ao modelo.',
           'Construa uma chain com LCEL: combine um template de prompt, um modelo de chat e um parser de saída com o operador pipe (`prompt | model | parser`), depois chame `.invoke()` sobre o resultado.',
@@ -2033,7 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'Preciso de uma conta na OpenAI ou na Anthropic para usar o LangChain?', a: 'Você precisa de uma conta e uma chave de API com o provedor de modelo que escolher chamar — o próprio LangChain não hospeda nem revende acesso a modelos. Ele oferece suporte a OpenAI, Anthropic, Google e dezenas de outros provedores, além de modelos totalmente locais por meio de integrações como o Ollama.' },
-          { q: 'Instalar o LangChain exige o LangSmith?', a: 'Não. O rastreamento do LangSmith é totalmente opcional e só é ativado quando você define a variável de ambiente LANGSMITH_TRACING e uma chave de API. Você pode construir e executar aplicações LangChain indefinidamente sem nunca criar uma conta no LangSmith.' },
+          { q: 'Instalar o LangChain exige o LangSmith?', a: 'Não. O rastreamento do LangSmith é totalmente opcional e só é ativado quando você define a variável de ambiente LANGSMITH_TRACING e uma chave de API. Você pode construir e executar aplicações LangChain sem criar uma conta no LangSmith.' },
         ],
       },
       localModels: {
@@ -2041,7 +2053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Como usar o LangChain com IA local?',
         content: '**O LangChain funciona com IA local pelo pacote langchain-ollama: instale-o, baixe um modelo com o Ollama e aponte o ChatOllama para ele, sem chave de API de um provedor de modelos na nuvem.** As mesmas chains, retrievers e agentes funcionam com um modelo local, porque o LangChain o trata como qualquer outro modelo de chat.',
         items: [
-          'Instale a integração com `pip install -U langchain-ollama`; o langchain 1.x exige Python 3.11 ou mais recente.',
+          'Instale a integração com `pip install -U langchain-ollama`; o langchain 1.5 e posteriores exigem Python 3.11 ou mais recente.',
           'Instale o [Ollama](https://ollama.com) e baixe um modelo com suporte a chamada de ferramentas, por exemplo `ollama pull gpt-oss:20b`, o modelo usado na documentação oficial da integração.',
           'Crie o modelo com `ChatOllama(model="gpt-oss:20b", temperature=0)` e passe-o a uma chain ou a `create_agent` como qualquer outro modelo de chat.',
           'Agentes precisam de chamada de ferramentas: use `bind_tools()` com um modelo compatível, pois um modelo sem suporte a ferramentas não consegue conduzir o loop de um agente.',
@@ -2110,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Erro 1: presumir que LangChain e LangSmith são o mesmo produto',
-            content: 'O LangChain é o framework gratuito e de código aberto; o LangSmith é um produto de observabilidade separado, opcionalmente pago, construído pela mesma empresa, a LangChain Inc. Você pode construir e lançar aplicações LangChain sem nunca usar o LangSmith ou pagar nada.',
+            content: 'O LangChain é o framework gratuito e de código aberto; o LangSmith é um produto de observabilidade separado, opcionalmente pago, construído pela mesma empresa, a LangChain Inc. Você pode construir e lançar aplicações LangChain sem usar o LangSmith; o framework em si não custa nada, mas os custos do provedor do modelo e da hospedagem, se houver, são separados.',
           },
           {
             title: 'Erro 2: julgar o LangChain atual pela sua reputação pré-1.0 de mudanças que quebravam compatibilidade',
@@ -2137,10 +2149,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quantas estrelas no GitHub o LangChain tem?', a: `O repositório principal langchain-ai/langchain passou de ${ST.pt('langchain', 'bare')} estrelas no GitHub, sendo um dos frameworks de aplicações de IA com mais estrelas no GitHub.` },
           { q: 'Posso rodar o LangChain com modelos locais auto-hospedados em vez de uma API na nuvem?', a: 'Sim. O LangChain se integra a executores de modelos locais como Ollama e llama.cpp por meio de pacotes de parceiros dedicados, permitindo que chains e agentes chamem modelos hospedados localmente em vez de, ou junto com, provedores na nuvem.' },
           { q: 'O LangChain é melhor que o LlamaIndex?', a: 'Nenhum dos dois é estritamente melhor — eles atendem propósitos que se sobrepõem, mas são distintos. O LangChain é um framework de propósito geral para chains e agentes em muitos casos de uso; o [LlamaIndex](/pt/power-local-llm/llamaindex-rag-framework-review) é mais especializado em recuperação e indexação de dados para RAG. Muitos sistemas em produção usam os dois juntos.' },
-          { q: 'Qual é a versão mais recente do LangChain?', a: 'O GitHub lista langchain 1.7.1 e langchain-core 1.9.6 (ambas de 2026-12-21) como as últimas tags de release do repositório langchain-ai/langchain, e 1.3.5 (2026-12-18) para o langgraph. A linha 1.x traz o compromisso de não introduzir mudanças incompatíveis até a 2.0, anunciado com as releases 1.0; o langchain 1.x exige Python 3.11 ou mais recente.' },
+          { q: 'Qual é a versão mais recente do LangChain?', a: 'O GitHub lista langchain 1.7.1 e langchain-core 1.9.6 (ambas de 2026-12-21) como as últimas tags de release do repositório langchain-ai/langchain, e 1.3.5 (2026-12-18) para o langgraph. A linha 1.x traz o compromisso de não introduzir mudanças incompatíveis até a 2.0, anunciado com as releases 1.0; o langchain 1.5 e posteriores exigem Python 3.11 ou mais recente.' },
           { q: 'O LangChain é de código aberto?', a: 'Sim. O repositório langchain-ai/langchain no GitHub tem licença MIT, e o LangGraph também é de código aberto. O LangSmith, plataforma hospedada de observabilidade e implantação da LangChain Inc., é um serviço comercial separado.' },
           { q: 'O LangChain é gratuito para uso comercial?', a: 'Sim. A licença MIT permite uso comercial, modificação e redistribuição do framework sem custo, desde que o aviso de copyright e de licença acompanhe o código. Os custos vêm das APIs de modelos que você chama, da sua infraestrutura e dos planos opcionais do LangSmith.' },
-          { q: 'Onde o LangSmith armazena os dados e existe uma região da UE?', a: 'O FAQ de regiões da LangChain lista hosts de nuvem do LangSmith nos EUA (GCP, AWS e Azure), na UE (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) e na APAC (GCP). Ele diz que os dados podem ser hospedados em uma região compatível independentemente de onde o cliente esteja, que preços e termos são iguais em cada região e que não há suporte para migrar entre regiões. Se sua conta estiver na região da UE, a documentação de rastreamento da LangChain orienta definir `LANGSMITH_ENDPOINT` como `https://eu.api.smith.langchain.com`; sem isso a chave de API não é reconhecida e as requisições falham na autenticação. Revise você mesmo os termos de tratamento de dados da LangChain antes de enviar dados pessoais.' },
+          { q: 'Onde o LangSmith armazena os dados e existe uma região da UE?', a: 'O FAQ de regiões da LangChain lista hosts de nuvem do LangSmith nos EUA (GCP, AWS e Azure), na UE (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) e na APAC (GCP). Ele diz que os dados podem ser hospedados em uma região compatível independentemente de onde o cliente esteja, que preços e termos são iguais em cada região e que não há suporte para migrar entre regiões. Se sua conta estiver na região da UE, a documentação de rastreamento da LangChain orienta definir `LANGSMITH_ENDPOINT` como `https://eu.api.smith.langchain.com`; sem isso a chave de API não é reconhecida e as requisições falham na autenticação. Revise você mesmo os termos de tratamento de dados da LangChain antes de enviar dados pessoais. Uma região de hospedagem na UE é uma opção de localização dos dados, não uma garantia de conformidade; isto não é aconselhamento jurídico.' },
           { q: 'Quando o LangChain foi lançado?', a: 'A primeira versão do pacote Python do LangChain foi publicada em 24 de outubro de 2022 por Harrison Chase. O LangChain 0.1.0 veio em janeiro de 2024, e o LangChain 1.0 e o LangGraph 1.0 atingiram a disponibilidade geral em outubro de 2025.' },
         ],
       },
@@ -2159,7 +2171,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.langchain.com/blog/series-c', title: 'Anúncio da série C da LangChain', description: 'Anúncio da série C pela LangChain Inc. (13 de novembro de 2026).' },
           { url: 'https://docs.langchain.com/langsmith/regions-faq', title: 'FAQ de regiões do LangSmith', description: 'Lista da LangChain de regiões de nuvem, hosts e declarações de residência de dados do LangSmith.' },
           { url: 'https://docs.langchain.com/oss/python/integrations/chat/ollama', title: 'Integração ChatOllama', description: 'Página oficial da LangChain para modelos de chat servidos pelo Ollama.' },
-          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'Changelog Python do LangChain', description: 'Notas de versão de langchain e langchain-core, incluindo o requisito do Python 3.11.' },
+          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'Changelog Python do LangChain', description: 'Notas de versão de langchain e langchain-core, incluindo o fim do suporte ao Python 3.10 no langchain 1.5 e no langchain-core 1.8.' },
+          { url: 'https://www.langchain.com/blog/langgraph-platform-ga', title: 'LangGraph Platform agora está em disponibilidade geral', description: 'Post de lançamento da LangChain Inc. (maio de 2025); uma nota no topo informa que o LangGraph Platform foi renomeado para LangSmith Deployment em outubro de 2025.' },
+          { url: 'https://www.langchain.com/langsmith/deployment', title: 'LangSmith Agent Server', description: 'Página de produto da LangChain Inc.; o FAQ informa que o LangSmith Deployment foi renomeado para LangSmith Agent Server em novembro de 2026.' },
           { url: 'https://www.langchain.com/resources/langchain-vs-llamaindex', title: 'LangChain vs LlamaIndex', description: 'Comparação da LangChain Inc., com os frameworks aceitos pelo LangSmith.' },
         ],
       },
@@ -2251,7 +2265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يبدأ LangSmith، طبقة المراقبة المدفوعة، مجانيًا (خطة Developer) ويتوسّع حتى 39 دولارًا/مقعد/شهر (Plus) أو أسعار Enterprise مخصصة',
           'LangGraph هو المكتبة المخصصة لتنسيق الوكلاء ذوي الحالة والقائمة على الرسوم البيانية — وليس شركة أو خط منتجات منفصلًا',
           'الذكاء الاصطناعي المحلي: تربط حزمة langchain-ollama السلاسل والوكلاء بنماذج تقدّمها Ollama على جهازك الخاص',
-          'أحدث إصدارات GitHub: langchain 1.7.1 وlangchain-core 1.9.6 (كلاهما في 2026-12-21) وlanggraph 1.3.5 (2026-12-18)؛ وآخر دفعة إلى مستودع langchain كانت في 2026-12-21؛ ويتطلب langchain 1.x إصدار Python 3.11 أو أحدث',
+          'أحدث إصدارات GitHub: langchain 1.7.1 وlangchain-core 1.9.6 (كلاهما في 2026-12-21) وlanggraph 1.3.5 (2026-12-18)؛ وآخر دفعة إلى مستودع langchain كانت في 2026-12-21؛ ويتطلب langchain 1.5 وما بعده إصدار Python 3.11 أو أحدث',
         ],
         callouts: [
           { type: 'note', text: 'LangChain إطار تكتب مقابله الكود، وليس تطبيقًا يُنزَّل — لا توجد واجهة رسومية للتثبيت. تغطي هذه المراجعة معًا مكتبة Python/JavaScript ومنصة المراقبة LangSmith وتنسيق الوكلاء عبر LangGraph، لأن LangChain Inc. تبني وتبيع الثلاثة كمجموعة تقنية واحدة مترابطة.' },
@@ -2262,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'من طوّر LangChain، وكيف يُموَّل؟',
         content: [
           '**بنى Harrison Chase إطار LangChain، وأصبحت LangChain Inc. اليوم شركة مدعومة برأس مال استثماري جمعت في سلسلتها C مبلغ 300 مليون دولار بتقييم 3 مليارات دولار.** صدرت النسخة الأولى من حزمة LangChain لبايثون في 24 أكتوبر 2022، قبل إطلاق ChatGPT بشهر، الذي دفع موجة من المطورين الجدد نحو أدوات تطبيقات النماذج اللغوية.',
-          'قادت Benchmark جولة أولية بقيمة 10 ملايين دولار أُعلن عنها في 4 أبريل 2023. وفي 15 فبراير 2024 أعلنت LangChain التوفر العام لـ LangSmith مع سلسلة A بقيمة 25 مليون دولار بقيادة Sequoia Capital. وفي 20 أكتوبر 2025 أعلنت سلسلة B بقيمة 125 مليون دولار بقيادة IVP، بمشاركة المستثمرين الحاليين Sequoia وBenchmark وAmplify والمستثمرين الجدد CapitalG وSapphire Ventures، بتقييم 1.25 مليار دولار. وفي 13 نوفمبر 2026 أعلنت سلسلة C بقيمة 300 مليون دولار بقيادة CapitalG، بمشاركة المستثمرَين الجديدين GIC وDFJ Growth والمستثمرَين الحاليَّين IVP وSapphire Ventures، بتقييم 3 مليارات دولار. ويبلغ مجموع هذه الجولات الأربع المعلنة 460 مليون دولار.',
+          'قادت Benchmark جولة أولية بقيمة 10 ملايين دولار أُعلن عنها في 4 أبريل 2023. وفي 15 فبراير 2024 أعلنت LangChain التوفر العام لـ LangSmith مع سلسلة A بقيمة 25 مليون دولار بقيادة Sequoia Capital. وفي 20 أكتوبر 2025 أعلنت سلسلة B بقيمة 125 مليون دولار بقيادة IVP، بمشاركة مستثمرين حاليين من بينهم Sequoia وBenchmark وAmplify ومستثمرين جدد من بينهم CapitalG وSapphire Ventures، بتقييم 1.25 مليار دولار. وفي 13 نوفمبر 2026 أعلنت سلسلة C بقيمة 300 مليون دولار بقيادة CapitalG، بمشاركة مستثمرين جدد من بينهم GIC وDFJ Growth ومستثمرين حاليين من بينهم IVP وSapphire Ventures، بتقييم 3 مليارات دولار. ويبلغ مجموع هذه الجولات الأربع المعلنة 460 مليون دولار.',
         ],
         itemHeadings: true,
         rows: [
@@ -2277,7 +2291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['المرحلة', 'التاريخ', 'المعنى'],
         callouts: [
-          { type: 'note', text: 'لا تتغير رخصة MIT للإطار مفتوح المصدر بغض النظر عن حجم التمويل الذي تجمعه LangChain Inc. — يموّل رأس المال الاستثماري تطوير LangSmith، بما في ذلك LangSmith Deployment (المعروف سابقًا باسم LangGraph Platform)، وليس حاجزًا مدفوعًا على المكتبة الأساسية.' },
+          { type: 'note', text: 'رخصة MIT للإصدارات المنشورة من الإطار مفتوح المصدر لا تتأثر بجولات التمويل التي أعلنتها LangChain Inc.؛ ولا يوضّح إعلان سلسلة C المنتجات التي سيموّلها هذا المبلغ.' },
         ],
       },
       overview: {
@@ -2305,14 +2319,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'langchain-pricing',
         title: 'كم تكلفة LangChain؟',
-        content: '**إطار LangChain نفسه مجاني بالكامل — LangSmith، بما في ذلك LangSmith Deployment (المعروف سابقًا باسم LangGraph Platform)، هو المنتج الاختياري المدفوع.** لا تفرض LangChain Inc. أي رسوم على المكتبة مفتوحة المصدر؛ تأتي إيراداتها من أدوات استضافة اختيارية مبنية حولها.',
+        content: '**إطار LangChain نفسه مجاني بالكامل — LangSmith، بما في ذلك LangSmith Agent Server (المعروف سابقًا باسم LangSmith Deployment وقبله LangGraph Platform)، هو المنتج الاختياري المدفوع.** لا تفرض LangChain Inc. أي رسوم على المكتبة مفتوحة المصدر؛ تأتي إيراداتها من أدوات استضافة اختيارية مبنية حولها.',
         items: [
-          'LangChain (الإطار): مجاني إلى الأبد بموجب رخصة MIT، سواء تمت استضافته ذاتيًا أو استُخدم تجاريًا أو عُدّل',
+          'LangChain (الإطار): مجاني بموجب رخصة MIT للإصدارات المنشورة، سواء تمت استضافته ذاتيًا أو استُخدم تجاريًا أو عُدّل',
           'خطة LangSmith Developer: 0 دولار لكل مقعد شهريًا، مقعد واحد، حتى 5,000 تتبّع أساسي شهريًا، ثم الدفع حسب الاستخدام',
           'خطة LangSmith Plus: 39 دولارًا لكل مقعد شهريًا، مقاعد غير محدودة، حتى 10,000 تتبّع أساسي مشمول شهريًا',
           'LangSmith Enterprise: سعر مخصص، مع خيارات إضافية للنشر الذاتي والهجين',
           'يُحتسب الاستخدام الزائد عن الحصة المضمّنة بحسب الاستهلاك بوحدات LSU (LangChain Standard Units) بسعر 1.00 دولار لكل وحدة، بحسب صفحة الأسعار',
-          'LangSmith Deployment (نشر الوكلاء المستضاف): تتضمن خطة Plus نشرًا صغيرًا مجانيًا بلا خوادم، وسعر Enterprise مخصص — [تواصل مع فريق مبيعات LangChain](https://www.langchain.com/contact-sales) للحصول على عرض سعر',
+          'LangSmith Agent Server (نشر الوكلاء المستضاف): تتضمن خطة Plus نشرًا صغيرًا مجانيًا بلا خوادم، وسعر Enterprise مخصص — [تواصل مع فريق مبيعات LangChain](https://www.langchain.com/contact-sales) للحصول على عرض سعر',
           'يوفّر برنامج للشركات الناشئة حتى 10,000 دولار من رصيد LangSmith للشركات المدعومة برأس مال استثماري',
           'يحتفظ LangSmith بالآثار الأساسية (traces) 14 يومًا وبالآثار الممتدة 180 يومًا؛ والانتقال إلى الاحتفاظ الممتد برسوم إضافية',
           'مناطق LangSmith السحابية: الولايات المتحدة (GCP وAWS وAzure) والاتحاد الأوروبي (GCP) وآسيا والمحيط الهادئ (GCP)؛ وتذكر الأسئلة الشائعة عن المناطق لدى LangChain أن الأسعار متطابقة في كل منطقة وأن نقل مساحة العمل بين المناطق غير مدعوم',
@@ -2320,11 +2334,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['الخطة', 'السعر', 'الأنسب لـ'],
         rows: [
-          { 'الخطة': 'إطار LangChain', 'السعر': 'مجاني (رخصة MIT)', 'الأنسب لـ': 'الجميع — بلا تكلفة أبدًا' },
+          { 'الخطة': 'إطار LangChain', 'السعر': 'مجاني (رخصة MIT)', 'الأنسب لـ': 'الجميع — الإطار نفسه بلا تكلفة' },
           { 'الخطة': 'LangSmith Developer', 'السعر': '$0/مقعد/شهر، 5K تتبّع', 'الأنسب لـ': 'المطورون الأفراد، النماذج الأولية' },
           { 'الخطة': 'LangSmith Plus', 'السعر': '$39/مقعد/شهر، 10K تتبّع', 'الأنسب لـ': 'الفرق الصغيرة، استخدام أكبر' },
-          { 'الخطة': 'LangSmith Enterprise', 'السعر': 'سعر مخصص', 'الأنسب لـ': 'استضافة ذاتية/هجينة، امتثال' },
-          { 'الخطة': 'LangSmith Deployment', 'السعر': 'Plus: نشر صغير مجاني واحد', 'الأنسب لـ': 'استضافة الوكلاء في الإنتاج' },
+          { 'الخطة': 'LangSmith Enterprise', 'السعر': 'سعر مخصص', 'الأنسب لـ': 'استضافة ذاتية/هجينة، التحكم في البيانات' },
+          { 'الخطة': 'LangSmith Agent Server', 'السعر': 'Plus: نشر صغير مجاني واحد', 'الأنسب لـ': 'استضافة الوكلاء في الإنتاج' },
         ],
         note: 'تم التحقق من الأسعار في 2026-12-22 مقابل [صفحة أسعار LangChain الرسمية](https://www.langchain.com/pricing) وتُحتسب بالدولار الأمريكي عالميًا — راجع الصفحة المباشرة قبل وضع الميزانية، فباقات SaaS تتغيّر دون إنذار كبير.',
       },
@@ -2333,7 +2347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كيف تثبّت LangChain وتبدأ باستخدامه؟',
         content: '**يتطلب تثبيت LangChain أمر pip أو npm واحدًا فقط — دون حساب أو مفتاح ترخيص أو خادم للإطار مفتوح المصدر.** تتبّع LangSmith اختياري ولا يُفعَّل إلا عند ضبط مفتاح API الخاص به.',
         numberedItems: [
-          'تأكد من تثبيت Python 3.11 أو أحدث؛ فإطار langchain 1.x يتطلبه.',
+          'تأكد من تثبيت Python 3.11 أو أحدث؛ فإطار langchain 1.5 وما بعده يتطلبه.',
           'ثبّت الحزمة الأساسية وتكامل مزوّد نموذج: `pip install langchain langchain-openai` (Python) أو `npm install langchain @langchain/openai` (JavaScript/TypeScript).',
           'اضبط مفتاح API الخاص بمزوّد النموذج كمتغير بيئة (مثل `OPENAI_API_KEY`) — لا يوفّر LangChain نفسه الوصول إلى النموذج ولا يعمل كوسيط له.',
           'ابنِ سلسلة (chain) باستخدام LCEL: اجمع قالب prompt ونموذج محادثة ومحلل مخرجات باستخدام عامل الأنبوب (`prompt | model | parser`)، ثم استدعِ `.invoke()` على النتيجة.',
@@ -2343,7 +2357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'هل أحتاج إلى حساب OpenAI أو Anthropic لاستخدام LangChain؟', a: 'تحتاج إلى حساب ومفتاح API لدى مزوّد النموذج الذي تختار استدعاءه — لا يستضيف LangChain نفسه الوصول إلى النماذج ولا يعيد بيعه. يدعم OpenAI وAnthropic وGoogle وعشرات المزوّدين الآخرين، بالإضافة إلى نماذج محلية بالكامل عبر تكاملات مثل Ollama.' },
-          { q: 'هل يتطلب تثبيت LangChain استخدام LangSmith؟', a: 'لا. تتبع LangSmith اختياري تمامًا ولا يُفعَّل إلا عند ضبط متغير البيئة LANGSMITH_TRACING ومفتاح API. يمكنك بناء تطبيقات LangChain وتشغيلها إلى أجل غير مسمى دون إنشاء حساب في LangSmith.' },
+          { q: 'هل يتطلب تثبيت LangChain استخدام LangSmith؟', a: 'لا. تتبع LangSmith اختياري تمامًا ولا يُفعَّل إلا عند ضبط متغير البيئة LANGSMITH_TRACING ومفتاح API. يمكنك بناء تطبيقات LangChain وتشغيلها دون إنشاء حساب في LangSmith.' },
         ],
       },
       localModels: {
@@ -2351,7 +2365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كيف تشغّل LangChain بالذكاء الاصطناعي المحلي؟',
         content: '**يعمل LangChain مع الذكاء الاصطناعي المحلي عبر حزمة langchain-ollama: ثبّتها، وحمّل نموذجًا بواسطة Ollama، ووجّه ChatOllama إليه دون مفتاح API لمزوّد نماذج سحابي.** تعمل السلاسل والمسترجِعات والوكلاء نفسها مع نموذج محلي لأن LangChain يعامله كأي نموذج محادثة آخر.',
         items: [
-          'ثبّت التكامل بالأمر `pip install -U langchain-ollama`؛ ويتطلب langchain 1.x إصدار Python 3.11 أو أحدث.',
+          'ثبّت التكامل بالأمر `pip install -U langchain-ollama`؛ ويتطلب langchain 1.5 وما بعده إصدار Python 3.11 أو أحدث.',
           'ثبّت [Ollama](https://ollama.com) وحمّل نموذجًا يدعم استدعاء الأدوات، مثل `ollama pull gpt-oss:20b`، وهو النموذج المستخدم في وثائق التكامل الرسمية.',
           'أنشئ النموذج بالأمر `ChatOllama(model="gpt-oss:20b", temperature=0)` ومرّره إلى سلسلة أو إلى `create_agent` كأي نموذج محادثة آخر.',
           'يحتاج الوكلاء إلى استدعاء الأدوات: استخدم `bind_tools()` مع نموذج يدعم الأدوات، لأن النموذج الذي لا يدعمها لا يستطيع تشغيل حلقة الوكيل.',
@@ -2420,7 +2434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'الخطأ 1: افتراض أن LangChain وLangSmith منتج واحد',
-            content: 'LangChain هو الإطار المجاني مفتوح المصدر؛ أما LangSmith فهو منتج مراقبة منفصل واختياري ومدفوع، طوّرته الشركة نفسها LangChain Inc. يمكنك بناء تطبيقات LangChain وإطلاقها دون لمس LangSmith أو دفع أي شيء على الإطلاق.',
+            content: 'LangChain هو الإطار المجاني مفتوح المصدر؛ أما LangSmith فهو منتج مراقبة منفصل واختياري ومدفوع، طوّرته الشركة نفسها LangChain Inc. يمكنك بناء تطبيقات LangChain وإطلاقها دون استخدام LangSmith؛ فالإطار نفسه بلا تكلفة، أما تكاليف مزوّد النموذج والاستضافة، إن وُجدت، فتُحتسب بشكل منفصل.',
           },
           {
             title: 'الخطأ 2: الحكم على LangChain الحالي بناءً على سمعته قبل 1.0 في التغييرات الكاسرة',
@@ -2447,10 +2461,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'كم عدد نجوم GitHub التي يملكها LangChain؟', a: `تجاوز مستودع langchain-ai/langchain الأساسي ${ST.ar('langchain', 'bare')} نجمة على GitHub، فهو من أكثر أطر تطبيقات الذكاء الاصطناعي حصولًا على النجوم على GitHub.` },
           { q: 'هل يمكنني تشغيل LangChain مع نماذج محلية مستضافة ذاتيًا بدلًا من واجهة سحابية؟', a: 'نعم. يتكامل LangChain مع مشغّلات النماذج المحلية مثل Ollama وllama.cpp عبر حزم شراكة مخصصة، ما يتيح للسلاسل والوكلاء استدعاء نماذج مستضافة محليًا بدلًا من مزوّدي السحابة أو إلى جانبهم.' },
           { q: 'هل LangChain أفضل من LlamaIndex؟', a: 'لا يتفوق أحدهما على الآخر بشكل مطلق — فكلاهما يخدم أغراضًا متداخلة لكنها مختلفة. LangChain إطار عام الغرض للسلاسل والوكلاء عبر حالات استخدام كثيرة؛ بينما [LlamaIndex](/ar/power-local-llm/llamaindex-rag-framework-review) أكثر تخصصًا في الاسترجاع وفهرسة البيانات لأغراض RAG. تستخدم أنظمة إنتاج كثيرة كليهما معًا.' },
-          { q: 'ما أحدث إصدار من LangChain؟', a: 'يعرض GitHub الإصدارين langchain 1.7.1 وlangchain-core 1.9.6 (كلاهما في 2026-12-21) كأحدث وسمي إصدار في مستودع langchain-ai/langchain، والإصدار 1.3.5 (2026-12-18) لـ langgraph. ويحمل خط 1.x التعهّد بعدم إدخال تغييرات كاسرة حتى 2.0 الذي أُعلن مع إصدارات 1.0؛ ويتطلب langchain 1.x إصدار Python 3.11 أو أحدث.' },
+          { q: 'ما أحدث إصدار من LangChain؟', a: 'يعرض GitHub الإصدارين langchain 1.7.1 وlangchain-core 1.9.6 (كلاهما في 2026-12-21) كأحدث وسمي إصدار في مستودع langchain-ai/langchain، والإصدار 1.3.5 (2026-12-18) لـ langgraph. ويحمل خط 1.x التعهّد بعدم إدخال تغييرات كاسرة حتى 2.0 الذي أُعلن مع إصدارات 1.0؛ ويتطلب langchain 1.5 وما بعده إصدار Python 3.11 أو أحدث.' },
           { q: 'هل LangChain مفتوح المصدر؟', a: 'نعم. مستودع langchain-ai/langchain على GitHub مرخّص بترخيص MIT، وLangGraph مفتوح المصدر أيضًا. أما LangSmith، منصة المراقبة والنشر المستضافة من LangChain Inc.، فهي خدمة تجارية منفصلة.' },
           { q: 'هل LangChain مجاني للاستخدام التجاري؟', a: 'نعم. يسمح ترخيص MIT بالاستخدام التجاري للإطار وتعديله وإعادة توزيعه دون رسوم، بشرط إبقاء إشعار حقوق النشر والترخيص مع الشيفرة. تأتي التكاليف من واجهات النماذج التي تستدعيها وبنيتك التحتية وخطط LangSmith الاختيارية.' },
-          { q: 'أين يخزّن LangSmith البيانات، وهل توجد منطقة أوروبية؟', a: 'تسرد الأسئلة الشائعة عن المناطق لدى LangChain مضيفات LangSmith السحابية في الولايات المتحدة (GCP وAWS وAzure) والاتحاد الأوروبي (GCP، [eu.smith.langchain.com](https://eu.smith.langchain.com)) وآسيا والمحيط الهادئ (GCP). وتذكر أنه يمكن استضافة البيانات في منطقة مدعومة بصرف النظر عن موقع العميل، وأن الأسعار والشروط متطابقة في كل منطقة، وأن الانتقال بين المناطق غير مدعوم. إذا كان حسابك في المنطقة الأوروبية، فتوجّه وثائق التتبع لدى LangChain إلى ضبط `LANGSMITH_ENDPOINT` على `https://eu.api.smith.langchain.com`؛ وبدون ذلك لا يُتعرَّف على مفتاح API وتفشل الطلبات في المصادقة. راجع شروط معالجة البيانات لدى LangChain بنفسك قبل إرسال بيانات شخصية.' },
+          { q: 'أين يخزّن LangSmith البيانات، وهل توجد منطقة أوروبية؟', a: 'تسرد الأسئلة الشائعة عن المناطق لدى LangChain مضيفات LangSmith السحابية في الولايات المتحدة (GCP وAWS وAzure) والاتحاد الأوروبي (GCP، [eu.smith.langchain.com](https://eu.smith.langchain.com)) وآسيا والمحيط الهادئ (GCP). وتذكر أنه يمكن استضافة البيانات في منطقة مدعومة بصرف النظر عن موقع العميل، وأن الأسعار والشروط متطابقة في كل منطقة، وأن الانتقال بين المناطق غير مدعوم. إذا كان حسابك في المنطقة الأوروبية، فتوجّه وثائق التتبع لدى LangChain إلى ضبط `LANGSMITH_ENDPOINT` على `https://eu.api.smith.langchain.com`؛ وبدون ذلك لا يُتعرَّف على مفتاح API وتفشل الطلبات في المصادقة. راجع شروط معالجة البيانات لدى LangChain بنفسك قبل إرسال بيانات شخصية. منطقة الاستضافة الأوروبية خيار لموقع البيانات وليست ضمانًا للامتثال القانوني؛ وهذا ليس استشارة قانونية.' },
           { q: 'متى صدر LangChain؟', a: 'صدرت النسخة الأولى من حزمة LangChain لبايثون في 24 أكتوبر 2022 على يد Harrison Chase. تلاها LangChain 0.1.0 في يناير 2024، ووصل LangChain 1.0 وLangGraph 1.0 إلى الإتاحة العامة في أكتوبر 2025.' },
         ],
       },
@@ -2469,7 +2483,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.langchain.com/blog/series-c', title: 'إعلان LangChain عن السلسلة C', description: 'إعلان LangChain Inc. عن السلسلة C (13 نوفمبر 2026).' },
           { url: 'https://docs.langchain.com/langsmith/regions-faq', title: 'الأسئلة الشائعة عن مناطق LangSmith', description: 'قائمة LangChain بمناطق LangSmith السحابية والمضيفات وبيانات إقامة البيانات.' },
           { url: 'https://docs.langchain.com/oss/python/integrations/chat/ollama', title: 'تكامل ChatOllama', description: 'صفحة LangChain الرسمية لتشغيل نماذج المحادثة التي تقدّمها Ollama.' },
-          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'سجل تغييرات LangChain لبايثون', description: 'ملاحظات إصدار langchain وlangchain-core، بما في ذلك متطلب Python 3.11.' },
+          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'سجل تغييرات LangChain لبايثون', description: 'ملاحظات إصدار langchain وlangchain-core، بما في ذلك إنهاء دعم Python 3.10 في langchain 1.5 وlangchain-core 1.8.' },
+          { url: 'https://www.langchain.com/blog/langgraph-platform-ga', title: 'LangGraph Platform متاح الآن للجميع', description: 'منشور الإطلاق من LangChain Inc. (مايو 2025)؛ وتذكر ملاحظة في أعلاه أن LangGraph Platform أُعيدت تسميته إلى LangSmith Deployment في أكتوبر 2025.' },
+          { url: 'https://www.langchain.com/langsmith/deployment', title: 'LangSmith Agent Server', description: 'صفحة المنتج لدى LangChain Inc.؛ وتذكر الأسئلة الشائعة فيها أن LangSmith Deployment أُعيدت تسميته إلى LangSmith Agent Server في نوفمبر 2026.' },
           { url: 'https://www.langchain.com/resources/langchain-vs-llamaindex', title: 'LangChain مقابل LlamaIndex', description: 'مقارنة من LangChain Inc. تشمل الأطر التي يدعمها LangSmith.' },
         ],
       },
@@ -2502,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'LangChain',
     title: 'LangChain 리뷰: 기능, 가격, MIT 라이선스',
     seoTitle: 'LangChain 리뷰: 기능, 가격, 대안, 오픈소스 라이선스',
-    intro: 'LangChain은 대규모 언어 모델 위에 애플리케이션을 구축하기 위해 가장 널리 채택된 오픈소스 프레임워크 중 하나입니다. 체인(chain), 검색 증강 생성(RAG), 그리고 자매 프로젝트인 LangGraph를 통한 상태 유지형(stateful) AI 에이전트를 다룹니다. Harrison Chase가 2022년 10월 개인 프로젝트로 공개한 이후, 벤처 투자를 받는 기업 LangChain Inc.로 성장했으며 지금까지 네 차례의 투자 유치를 발표했으며 가장 최근은 2026년 11월 시리즈 C 3억 달러입니다. 핵심 라이브러리 자체는 여전히 MIT 라이선스 아래 무료로 제공됩니다.',
+    intro: 'LangChain은 대규모 언어 모델 위에 애플리케이션을 구축하기 위해 가장 널리 채택된 오픈소스 프레임워크 중 하나입니다. 체인(chain), 검색 증강 생성(RAG), 그리고 자매 프로젝트인 LangGraph를 통한 상태 유지형(stateful) AI 에이전트를 다룹니다. Harrison Chase가 2022년 10월 개인 프로젝트로 공개한 이후, 벤처 투자를 받는 기업 LangChain Inc.로 성장했고, 지금까지 네 차례의 투자 유치를 발표했습니다. 가장 최근은 2026년 11월 시리즈 C 3억 달러입니다. 핵심 라이브러리 자체는 여전히 MIT 라이선스 아래 무료로 제공됩니다.',
     metaDescription: 'LangChain은 LLM 앱, RAG, 에이전트를 위한 무료 MIT 라이선스 프레임워크입니다. LangChain Inc.의 확인된 LangSmith 가격, 코드 예시, 투자 라운드를 정리했습니다.',
     readTime: '13분 읽기',
     targetKeywords: [
@@ -2561,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '유료 관측성(observability) 계층인 LangSmith는 무료(Developer 등급)로 시작해 39달러/좌석/월(Plus) 또는 맞춤형 Enterprise 가격까지 확장',
           'LangGraph는 상태 유지형이며 그래프 기반의 에이전트 오케스트레이션 전용 라이브러리로, 별도 회사나 별도 제품 라인이 아님',
           '로컬 AI: langchain-ollama 패키지로 체인과 에이전트를 Ollama가 내 컴퓨터에서 제공하는 모델에 연결할 수 있습니다',
-          '최신 GitHub 릴리스: langchain 1.7.1과 langchain-core 1.9.6(모두 2026-12-21), langgraph 1.3.5(2026-12-18); langchain 저장소의 마지막 푸시는 2026-12-21입니다; langchain 1.x는 Python 3.11 이상이 필요합니다',
+          '최신 GitHub 릴리스: langchain 1.7.1과 langchain-core 1.9.6(모두 2026-12-21), langgraph 1.3.5(2026-12-18); langchain 저장소의 마지막 푸시는 2026-12-21입니다; langchain 1.5 이상 버전은 Python 3.11 이상이 필요합니다',
         ],
         callouts: [
           { type: 'note', text: 'LangChain은 코드를 작성해 사용하는 프레임워크이며, 다운로드해 쓰는 앱이 아닙니다——설치할 GUI가 없습니다. 이 리뷰는 Python/JavaScript 라이브러리, 관측성 플랫폼 LangSmith, LangGraph 에이전트 오케스트레이션을 함께 다룹니다. LangChain Inc.가 이 세 가지를 하나로 연결된 스택으로 개발하고 판매하기 때문입니다.' },
@@ -2572,7 +2588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LangChain을 누가 만들었고, 자금은 어떻게 조달합니까?',
         content: [
           '**Harrison Chase가 LangChain을 만들었고, LangChain Inc.는 현재 벤처 투자를 받은 회사로 시리즈 C에서 기업가치 30억 달러에 3억 달러를 조달했습니다.** LangChain 파이썬 패키지의 첫 버전은 2022년 10월 24일에 공개되었으며, ChatGPT 출시 한 달 전으로 이후 많은 신규 개발자가 LLM 애플리케이션 도구로 몰려들었습니다.',
-          'Benchmark가 이끈 1,000만 달러 시드 라운드는 2023년 4월 4일에 발표되었습니다. 2024년 2월 15일에는 LangSmith의 정식 출시(GA)와 함께 Sequoia Capital이 이끈 2,500만 달러 시리즈 A를 발표했습니다. 2025년 10월 20일에는 IVP가 이끄는 1억 2,500만 달러 시리즈 B를 발표했으며, 기존 투자자 Sequoia, Benchmark, Amplify와 신규 투자자 CapitalG, Sapphire Ventures가 참여했고 기업가치는 12억 5천만 달러였습니다. 2026년 11월 13일에는 CapitalG가 이끈 3억 달러 규모의 시리즈 C를 발표했으며, 신규 투자자 GIC와 DFJ Growth, 기존 투자자 IVP와 Sapphire Ventures가 참여했고 기업가치는 30억 달러였습니다. 발표된 이 네 라운드를 합치면 4억 6,000만 달러입니다.',
+          'Benchmark가 이끈 1,000만 달러 시드 라운드는 2023년 4월 4일에 발표되었습니다. 2024년 2월 15일에는 LangSmith의 정식 출시(GA)와 함께 Sequoia Capital이 이끈 2,500만 달러 시리즈 A를 발표했습니다. 2025년 10월 20일에는 IVP가 이끄는 1억 2,500만 달러 시리즈 B를 발표했으며, Sequoia, Benchmark, Amplify 등 기존 투자자와 CapitalG, Sapphire Ventures 등 신규 투자자가 참여했고 기업가치는 12억 5천만 달러였습니다. 2026년 11월 13일에는 CapitalG가 이끈 3억 달러 규모의 시리즈 C를 발표했으며, GIC, DFJ Growth 등 신규 투자자와 IVP, Sapphire Ventures 등 기존 투자자가 참여했고 기업가치는 30억 달러였습니다. 발표된 이 네 라운드를 합치면 4억 6,000만 달러입니다.',
         ],
         itemHeadings: true,
         rows: [
@@ -2587,7 +2603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['이정표', '날짜', '의미'],
         callouts: [
-          { type: 'note', text: 'LangChain Inc.가 얼마를 유치하든 오픈소스 프레임워크의 MIT 라이선스는 변하지 않습니다——벤처 자금은 LangSmith(LangSmith Deployment, 이전 LangGraph Platform 포함) 개발에 쓰이는 것이지, 핵심 라이브러리에 유료 장벽을 세우는 데 쓰이지 않습니다.' },
+          { type: 'note', text: '오픈소스 프레임워크의 공개된 버전에 적용되는 MIT 라이선스는 LangChain Inc.의 투자 유치 라운드의 영향을 받지 않으며, 시리즈 C 발표는 이 자금이 어떤 제품에 쓰이는지 밝히지 않았습니다.' },
         ],
       },
       overview: {
@@ -2615,14 +2631,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'langchain-pricing',
         title: 'LangChain 비용은 얼마입니까?',
-        content: '**LangChain 프레임워크 자체는 완전히 무료입니다——LangSmith(LangSmith Deployment, 이전 LangGraph Platform 포함)가 유료 선택 상품입니다.** LangChain Inc.는 오픈소스 라이브러리에 대해 과금하지 않으며, 수익은 그 주변에 구축된 선택적 호스팅 도구에서 발생합니다.',
+        content: '**LangChain 프레임워크 자체는 완전히 무료입니다——LangSmith(LangSmith Agent Server(이전 LangSmith Deployment, 그 이전 LangGraph Platform) 포함)가 유료 선택 상품입니다.** LangChain Inc.는 오픈소스 라이브러리에 대해 과금하지 않으며, 수익은 그 주변에 구축된 선택적 호스팅 도구에서 발생합니다.',
         items: [
-          'LangChain(프레임워크): MIT 라이선스 아래 자체 호스팅, 상업적 사용, 수정 여부와 관계없이 영구 무료',
+          'LangChain(프레임워크): 공개된 버전은 MIT 라이선스 아래 자체 호스팅, 상업적 사용, 수정 여부와 관계없이 무료',
           'LangSmith Developer 등급: 좌석당 월 0달러, 1좌석, 월 최대 5,000건의 기본 트레이스, 이후 종량 과금',
           'LangSmith Plus 등급: 좌석당 월 39달러, 좌석 수 무제한, 월 최대 10,000건의 기본 트레이스 포함',
           'LangSmith Enterprise: 맞춤형 가격, 자체 호스팅 및 하이브리드 배포 옵션 추가',
           '포함된 사용량을 넘는 종량제 사용분은 요금 페이지에 따라 LSU(LangChain Standard Units) 단위로 LSU당 1.00달러가 청구됩니다',
-          'LangSmith Deployment(호스팅형 에이전트 배포): Plus 요금제에는 소형 서버리스 배포 1개가 무료로 포함되며, Enterprise 가격은 맞춤형입니다 — 견적은 [LangChain 영업팀에 문의](https://www.langchain.com/contact-sales)하십시오',
+          'LangSmith Agent Server(호스팅형 에이전트 배포): Plus 요금제에는 소형 서버리스 배포 1개가 무료로 포함되며, Enterprise 가격은 맞춤형입니다 — 견적은 [LangChain 영업팀에 문의](https://www.langchain.com/contact-sales)하십시오',
           '스타트업 프로그램은 벤처 투자를 받는 기업에 최대 10,000달러의 LangSmith 크레딧을 제공',
           'LangSmith는 기본 트레이스를 14일, 확장 트레이스를 180일 보관하며, 확장 보관으로 전환하면 추가 요금이 듭니다',
           'LangSmith 클라우드 리전: 미국(GCP, AWS, Azure), EU(GCP), APAC(GCP). LangChain의 리전 FAQ에 따르면 가격은 모든 리전에서 같고 워크스페이스를 리전 간에 옮기는 것은 지원되지 않습니다',
@@ -2630,11 +2646,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['등급', '가격', '적합 대상'],
         rows: [
-          { '등급': 'LangChain 프레임워크', '가격': '무료(MIT 라이선스)', '적합 대상': '모두——비용 전혀 없음' },
+          { '등급': 'LangChain 프레임워크', '가격': '무료(MIT 라이선스)', '적합 대상': '모두——프레임워크 자체는 비용이 없음' },
           { '등급': 'LangSmith Developer', '가격': '$0/좌석/월, 5K 트레이스', '적합 대상': '개인 개발자, 프로토타이핑' },
           { '등급': 'LangSmith Plus', '가격': '$39/좌석/월, 10K 트레이스', '적합 대상': '소규모 팀, 더 많은 사용량' },
-          { '등급': 'LangSmith Enterprise', '가격': '맞춤형 가격', '적합 대상': '자체 호스팅/하이브리드, 컴플라이언스' },
-          { '등급': 'LangSmith Deployment', '가격': 'Plus: 소형 배포 1개 무료', '적합 대상': '운영 에이전트 호스팅' },
+          { '등급': 'LangSmith Enterprise', '가격': '맞춤형 가격', '적합 대상': '자체 호스팅/하이브리드, 데이터 통제 요건' },
+          { '등급': 'LangSmith Agent Server', '가격': 'Plus: 소형 배포 1개 무료', '적합 대상': '운영 에이전트 호스팅' },
         ],
         note: '가격은 2026-12-22에 [LangChain 공식 요금 페이지](https://www.langchain.com/pricing)에서 확인한 것이며 전 세계 USD로 청구됩니다. SaaS 요금제는 예고 없이 바뀔 수 있으므로 예산을 잡기 전에 실시간 페이지를 확인하시기 바랍니다.',
       },
@@ -2643,7 +2659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LangChain을 설치하고 시작하는 방법은?',
         content: '**LangChain 설치는 pip 또는 npm 명령 하나면 충분합니다——오픈소스 프레임워크에는 계정, 라이선스 키, 서버가 필요하지 않습니다.** LangSmith 트레이싱은 선택 사항이며 API 키를 설정한 경우에만 활성화됩니다.',
         numberedItems: [
-          'Python 3.11 이상이 설치되어 있는지 확인합니다. langchain 1.x에 필요합니다.',
+          'Python 3.11 이상이 설치되어 있는지 확인합니다. langchain 1.5 이상 버전에 필요합니다.',
           '핵심 패키지와 모델 제공업체 통합 패키지를 설치합니다: `pip install langchain langchain-openai`(Python) 또는 `npm install langchain @langchain/openai`(JavaScript/TypeScript).',
           '모델 제공업체의 API 키를 환경 변수로 설정합니다(예: `OPENAI_API_KEY`)——LangChain 자체는 모델 접근을 제공하거나 중계하지 않습니다.',
           'LCEL로 체인을 구성합니다: 프롬프트 템플릿, 채팅 모델, 출력 파서를 파이프 연산자(`prompt | model | parser`)로 결합한 뒤 결과에 `.invoke()`를 호출합니다.',
@@ -2653,7 +2669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'LangChain을 사용하려면 OpenAI나 Anthropic 계정이 필요합니까?', a: '호출하려는 모델 제공업체 쪽 계정과 API 키가 필요합니다——LangChain 자체는 모델 접근을 호스팅하거나 재판매하지 않습니다. OpenAI, Anthropic, Google을 비롯한 수십 개 제공업체를 지원하며, Ollama 같은 통합을 통해 완전히 로컬에서 실행되는 모델도 사용할 수 있습니다.' },
-          { q: 'LangChain을 설치하려면 LangSmith가 필요합니까?', a: '아니요. LangSmith 트레이싱은 전적으로 선택 사항이며, 환경 변수 LANGSMITH_TRACING과 API 키를 설정할 때만 활성화됩니다. LangSmith 계정을 만들지 않아도 LangChain 애플리케이션을 계속 만들고 실행할 수 있습니다.' },
+          { q: 'LangChain을 설치하려면 LangSmith가 필요합니까?', a: '아니요. LangSmith 트레이싱은 전적으로 선택 사항이며, 환경 변수 LANGSMITH_TRACING과 API 키를 설정할 때만 활성화됩니다. LangSmith 계정을 만들지 않아도 LangChain 애플리케이션을 만들고 실행할 수 있습니다.' },
         ],
       },
       localModels: {
@@ -2661,7 +2677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LangChain을 로컬 AI로 실행하려면 어떻게 하나요?',
         content: '**LangChain은 langchain-ollama 패키지로 로컬 AI와 연동됩니다. 패키지를 설치하고, Ollama로 모델을 받은 뒤, ChatOllama가 그 모델을 가리키게 하면 클라우드 모델 API 키가 필요 없습니다.** LangChain은 로컬 모델을 다른 채팅 모델과 똑같이 다루므로 같은 체인, 리트리버, 에이전트를 그대로 쓸 수 있습니다.',
         items: [
-          '`pip install -U langchain-ollama`로 통합 패키지를 설치합니다. langchain 1.x는 Python 3.11 이상이 필요합니다.',
+          '`pip install -U langchain-ollama`로 통합 패키지를 설치합니다. langchain 1.5 이상 버전은 Python 3.11 이상이 필요합니다.',
           '[Ollama](https://ollama.com)를 설치하고 도구 호출을 지원하는 모델을 받습니다. 예: `ollama pull gpt-oss:20b`(공식 통합 문서에서 사용하는 모델).',
           '`ChatOllama(model="gpt-oss:20b", temperature=0)`로 모델을 만들고 다른 채팅 모델처럼 체인이나 `create_agent`에 전달합니다.',
           '에이전트에는 도구 호출이 필요합니다. 도구를 지원하는 모델에 `bind_tools()`를 사용하세요. 도구를 지원하지 않는 모델은 에이전트 루프를 구동할 수 없습니다.',
@@ -2730,7 +2746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '오해 1: LangChain과 LangSmith를 같은 제품으로 착각',
-            content: 'LangChain은 무료 오픈소스 프레임워크이며, LangSmith는 같은 회사 LangChain Inc.가 만든 별도의 선택적 유료 관측성 제품입니다. LangSmith를 전혀 사용하지 않고 비용을 전혀 지불하지 않고도 LangChain 애플리케이션을 구축하고 배포할 수 있습니다.',
+            content: 'LangChain은 무료 오픈소스 프레임워크이며, LangSmith는 같은 회사 LangChain Inc.가 만든 별도의 선택적 유료 관측성 제품입니다. LangSmith를 사용하지 않고도 LangChain 애플리케이션을 구축하고 배포할 수 있습니다. 프레임워크 자체는 비용이 들지 않지만, 모델 제공업체와 호스팅 비용은 별도로 발생할 수 있습니다.',
           },
           {
             title: '오해 2: 현재의 LangChain을 1.0 이전의 호환성 파괴 변경 평판만으로 판단',
@@ -2757,10 +2773,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'LangChain의 GitHub 스타는 몇 개입니까?', a: `핵심 저장소 langchain-ai/langchain의 GitHub 스타는 ${ST.ko('langchain', 'bare')}개를 넘어, GitHub에서 가장 많은 스타를 받은 AI 애플리케이션 프레임워크 중 하나입니다.` },
           { q: '클라우드 API 대신 로컬 자체 호스팅 모델로 LangChain을 실행할 수 있습니까?', a: '예. LangChain은 전용 파트너 패키지를 통해 Ollama, llama.cpp 같은 로컬 모델 실행기와 통합되므로, 체인과 에이전트가 클라우드 제공업체 대신 또는 함께 로컬에서 호스팅되는 모델을 호출할 수 있습니다.' },
           { q: 'LangChain이 LlamaIndex보다 낫습니까?', a: '어느 쪽도 절대적으로 더 낫지는 않습니다——둘은 겹치지만 서로 다른 목적을 수행합니다. LangChain은 다양한 사용 사례에 걸쳐 체인과 에이전트를 다루는 범용 프레임워크이며, [LlamaIndex](/ko/power-local-llm/llamaindex-rag-framework-review)는 RAG를 위한 검색과 데이터 인덱싱에 더 특화되어 있습니다. 많은 프로덕션 시스템이 둘을 함께 사용합니다.' },
-          { q: 'LangChain의 최신 버전은 무엇인가요?', a: 'GitHub는 langchain-ai/langchain 저장소의 최신 릴리스 태그로 langchain 1.7.1과 langchain-core 1.9.6(모두 2026-12-21), langgraph는 1.3.5(2026-12-18)를 표시합니다. 1.x 라인에는 1.0 릴리스와 함께 발표된 "2.0 이전까지 호환성을 깨는 변경 없음" 약속이 적용되며, langchain 1.x는 Python 3.11 이상이 필요합니다.' },
+          { q: 'LangChain의 최신 버전은 무엇인가요?', a: 'GitHub는 langchain-ai/langchain 저장소의 최신 릴리스 태그로 langchain 1.7.1과 langchain-core 1.9.6(모두 2026-12-21), langgraph는 1.3.5(2026-12-18)를 표시합니다. 1.x 라인에는 1.0 릴리스와 함께 발표된 "2.0 이전까지 호환성을 깨는 변경 없음" 약속이 적용되며, langchain 1.5 이상 버전은 Python 3.11 이상이 필요합니다.' },
           { q: 'LangChain은 오픈소스인가요?', a: '네. GitHub의 langchain-ai/langchain 저장소는 MIT 라이선스이며 LangGraph도 오픈소스입니다. LangChain Inc.의 호스팅형 관측성·배포 플랫폼인 LangSmith는 별도의 상용 서비스입니다.' },
           { q: 'LangChain은 상업적으로 써도 무료인가요?', a: '네. MIT 라이선스는 저작권 및 라이선스 고지를 코드와 함께 유지하는 조건으로 프레임워크의 상업적 사용, 수정, 재배포를 무료로 허용합니다. 비용은 호출하는 모델 API, 직접 운영하는 인프라, 선택형 LangSmith 요금제에서 발생합니다.' },
-          { q: 'LangSmith는 데이터를 어디에 저장하나요? EU 리전이 있나요?', a: 'LangChain의 리전 FAQ에는 LangSmith 클라우드 호스트로 미국(GCP, AWS, Azure), EU(GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)), APAC(GCP)가 나와 있습니다. 고객의 위치와 관계없이 지원되는 리전에 데이터를 호스팅할 수 있고, 가격과 약관은 모든 리전에서 같으며, 리전 간 이전은 지원되지 않는다고 설명합니다. 계정이 EU 리전에 있다면 LangChain 트레이싱 문서는 `LANGSMITH_ENDPOINT`를 `https://eu.api.smith.langchain.com`으로 설정하라고 안내하며, 설정하지 않으면 API 키가 인식되지 않아 요청 인증이 실패합니다. 개인정보를 보내기 전에 LangChain의 데이터 처리 약관을 직접 검토하세요.' },
+          { q: 'LangSmith는 데이터를 어디에 저장하나요? EU 리전이 있나요?', a: 'LangChain의 리전 FAQ에는 LangSmith 클라우드 호스트로 미국(GCP, AWS, Azure), EU(GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)), APAC(GCP)가 나와 있습니다. 고객의 위치와 관계없이 지원되는 리전에 데이터를 호스팅할 수 있고, 가격과 약관은 모든 리전에서 같으며, 리전 간 이전은 지원되지 않는다고 설명합니다. 계정이 EU 리전에 있다면 LangChain 트레이싱 문서는 `LANGSMITH_ENDPOINT`를 `https://eu.api.smith.langchain.com`으로 설정하라고 안내하며, 설정하지 않으면 API 키가 인식되지 않아 요청 인증이 실패합니다. 개인정보를 보내기 전에 LangChain의 데이터 처리 약관을 직접 검토하세요. EU 리전은 데이터 위치를 선택하는 옵션일 뿐 법규 준수를 보장하는 것이 아니며, 이는 법률 자문이 아닙니다.' },
           { q: 'LangChain은 언제 출시되었나요?', a: 'LangChain 파이썬 패키지의 첫 버전은 2022년 10월 24일 Harrison Chase가 공개했습니다. 2024년 1월에 LangChain 0.1.0이 나왔고, 2025년 10월에 LangChain 1.0과 LangGraph 1.0이 정식 출시(GA)에 도달했습니다.' },
         ],
       },
@@ -2779,7 +2795,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.langchain.com/blog/series-c', title: 'LangChain 시리즈 C 발표', description: 'LangChain Inc.의 시리즈 C 발표(2026년 11월 13일).' },
           { url: 'https://docs.langchain.com/langsmith/regions-faq', title: 'LangSmith 리전 FAQ', description: 'LangChain이 정리한 LangSmith 클라우드 리전, 호스트, 데이터 상주 관련 설명.' },
           { url: 'https://docs.langchain.com/oss/python/integrations/chat/ollama', title: 'ChatOllama 통합', description: 'Ollama가 제공하는 채팅 모델을 LangChain에서 쓰기 위한 공식 페이지.' },
-          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'LangChain Python 변경 이력', description: 'langchain과 langchain-core 릴리스 노트(Python 3.11 요구 사항 포함).' },
+          { url: 'https://docs.langchain.com/oss/python/releases/changelog', title: 'LangChain Python 변경 이력', description: 'langchain과 langchain-core 릴리스 노트(langchain 1.5와 langchain-core 1.8의 Python 3.10 지원 종료 포함).' },
+          { url: 'https://www.langchain.com/blog/langgraph-platform-ga', title: 'LangGraph Platform 정식 출시', description: 'LangChain Inc.의 2025년 5월 출시 글로, 상단 안내에 2025년 10월부터 LangGraph Platform이 LangSmith Deployment로 이름이 바뀌었다고 적혀 있습니다.' },
+          { url: 'https://www.langchain.com/langsmith/deployment', title: 'LangSmith Agent Server', description: 'LangChain Inc.의 제품 페이지로, FAQ에 LangSmith Deployment가 2026년 11월에 LangSmith Agent Server로 이름이 바뀌었다고 안내합니다.' },
           { url: 'https://www.langchain.com/resources/langchain-vs-llamaindex', title: 'LangChain과 LlamaIndex 비교', description: 'LangChain Inc.의 비교 글로, LangSmith가 지원하는 프레임워크를 포함합니다.' },
         ],
       },
