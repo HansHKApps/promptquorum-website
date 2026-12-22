@@ -1,5 +1,6 @@
 
 ## 2026-12-22 (vs origin/main)
+- LangChain is one of the most widely used open-source frameworks for building applications on top of large language models — chains, retrieval-augmented generation, and, through its sibling project LangGraph, stateful AI agents. Since Harrison Chase released it as a side project in October 2022, it h
 - Is LangChain free? Yes, the MIT framework is. Verified LangSmith pricing, funding, install steps and how to run it with local AI via Ollama.
 - Funding: $10M seed (2023), $25M Series A (2024), $125M Series B (2025) and $300M Series C (2026) at a $3 billion valuation
 - Latest releases (GitHub, 2026-12-21): langchain 1.7.1 and langchain-core 1.9.6
@@ -11,6 +12,8 @@
 - **Harrison Chase built LangChain, and LangChain Inc. is now a venture-backed company whose Series C raised $300 million at a $3 billion valuation.** The first version of the LangChain Python package was released on 24 October 2022 — one month before ChatGPT launched and pulled a wave of new develope
 - Benchmark led a $10 million seed round announced on 4 April 2023. On 15 February 2024, LangChain announced the general availability of LangSmith together with a $25 million Series A led by Sequoia Capital. On 20 October 2025, it announced a $125 million Series B led by IVP, alongside existing invest
 - $300M led by CapitalG at a $3B valuation
+- The MIT license on the open-source framework does not change regardless of how much LangChain Inc. raises — venture funding pays for the development of LangSmith, including LangSmith Deployment (formerly LangGraph Platform), not a paywall on the core library.
+- **The LangChain framework itself is completely free — LangSmith, which includes LangSmith Deployment (formerly LangGraph Platform), is the paid add-on.** LangChain Inc. does not charge for the open-source library; its revenue comes from optional hosted tools built around it.
 - LangSmith keeps base traces for 14 days and extended traces for 180 days; moving traces to extended retention costs extra
 - LangSmith cloud regions: US (GCP, AWS, Azure), EU (GCP) and APAC (GCP); LangChain\'s regions FAQ states that prices are the same in every region and that moving a workspace between regions is not supported
 - LangSmith is not limited to LangChain code: LangChain Inc. says it also traces LlamaIndex, the OpenAI SDK, the Anthropic SDK and the Vercel AI SDK, plus custom code
@@ -26,405 +29,8 @@
 - Model requests then go to the Ollama server on your own machine instead of a cloud model provider; LangSmith tracing sends data to LangSmith only if you turn it on with `LANGSMITH_TRACING`, and a hosted vector store or embedding API is a separate cloud dependency.
 - from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
 - Code adapted from [the official ChatOllama integration page](https://docs.langchain.com/oss/python/integrations/chat/ollama); check it for the current model tags and options.
-- LangChain Inc. has announced four funding rounds: a $10 million seed round led by Benchmark (April 2023), a $25 million Series A led by Sequoia Capital (February 2024), a $125 million Series B led by IVP (October 2025) at a $1.25 billion valuation and a $300 million Series C led by CapitalG (Novembe
-- GitHub lists langchain 1.7.1 and langchain-core 1.9.6 (both 2026-12-21) as the latest release tags in the langchain-ai/langchain repository and 1.3.5 (2026-12-18) for langgraph. The 1.x line carries the commitment to no breaking changes until 2.0 that was announced with the 1.0 releases, and langcha
-- Is LangChain open source?
-- Yes. The langchain-ai/langchain repository on GitHub is MIT-licensed, and LangGraph is open source as well. LangSmith, the hosted observability and deployment platform from LangChain Inc., is a separate commercial service.
-- Is LangChain free for commercial use?
-- Yes. The MIT license allows commercial use, modification and redistribution of the framework without fees, provided the copyright and license notice stay with the code. Your costs come from the model APIs you call, your own infrastructure and optional LangSmith plans.
-- Where does LangSmith store data, and is there an EU region?
-- LangChain\'s regions FAQ lists LangSmith cloud hosts in the US (GCP, AWS and Azure), the EU (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) and APAC (GCP). It says data can be hosted in a supported region regardless of where the customer is located, that prices and terms are the same
-- https://www.langchain.com/blog/series-c
-- LangChain Series C announcement
-- LangChain Inc.\'s Series C announcement (13 November 2026).
-- https://docs.langchain.com/langsmith/regions-faq
-- LangChain\'s list of LangSmith cloud regions, hosts and data-residency statements.
-- https://docs.langchain.com/oss/python/integrations/chat/ollama
-- Official LangChain page for running chat models served by Ollama.
-- https://docs.langchain.com/oss/python/releases/changelog
-- LangChain Python changelog
-- Release notes for langchain and langchain-core, including the Python 3.11 requirement.
-- https://www.langchain.com/resources/langchain-vs-llamaindex
-- LangChain Inc.\'s comparison, including the frameworks LangSmith supports.
-- Finanzierung: 10 Mio. $ Seed (2023), 25 Mio. $ Series A (2024), 125 Mio. $ Series B (2025) und 300 Mio. $ Series C (2026) bei einer Bewertung von 3 Mrd. $
-- Neueste Releases (GitHub, 2026-12-21): langchain 1.7.1 und langchain-core 1.9.6
-- LangChain mit lokaler KI betreiben
-- run-langchain-with-local-ai
-- LangChain Inc. hat vier Finanzierungsrunden angekündigt: 10 Mio. $ Seed (2023), 25 Mio. $ Series A (2024), 125 Mio. $ Series B (2025) und 300 Mio. $ Series C (2026) bei einer Bewertung von 3 Mrd. $
-- Lokale KI: Das Paket langchain-ollama verbindet Chains und Agenten mit Modellen, die Ollama auf Ihrem eigenen Rechner bereitstellt
-- Neueste GitHub-Releases: langchain 1.7.1 und langchain-core 1.9.6 (beide 2026-12-21) sowie langgraph 1.3.5 (2026-12-18); das Repository langchain erhielt zuletzt am 2026-12-21 einen Push; langchain 1.x setzt Python 3.11 oder neuer voraus
-- **Harrison Chase hat LangChain gebaut, und LangChain Inc. ist heute ein wagniskapitalfinanziertes Unternehmen, dessen Series C 300 Millionen $ bei einer Bewertung von 3 Milliarden $ einbrachte.** Die erste Version des LangChain-Python-Pakets erschien am 24. Oktober 2022 — einen Monat vor dem Start v
-- Benchmark führte eine Seed-Runde über 10 Millionen $, angekündigt am 4. April 2023. Am 15. Februar 2024 verkündete LangChain die allgemeine Verfügbarkeit von LangSmith zusammen mit einer von Sequoia Capital geführten Series A über 25 Millionen $. Am 20. Oktober 2025 folgte eine von IVP geführte Seri
-- 300 Mio. $ unter Führung von CapitalG bei 3 Mrd. $ Bewertung
-- LangSmith speichert Basis-Traces 14 Tage und erweiterte Traces 180 Tage; die Umstellung auf erweiterte Aufbewahrung kostet extra
-- LangSmith-Cloud-Regionen: USA (GCP, AWS, Azure), EU (GCP) und APAC (GCP); laut LangChains Regions-FAQ gelten in allen Regionen dieselben Preise, ein Wechsel eines Workspace zwischen Regionen wird nicht unterstützt
-- LangSmith ist nicht auf LangChain-Code beschränkt: Laut LangChain Inc. erfasst es auch LlamaIndex, das OpenAI SDK, das Anthropic SDK und das Vercel AI SDK sowie eigenen Code
-- Preise am 2026-12-22 anhand der [offiziellen LangChain-Preisseite](https://www.langchain.com/pricing) geprüft und weltweit in USD abgerechnet — prüfen Sie vor der Budgetplanung die aktuelle Seite, da SaaS-Tarife sich ohne große Vorwarnung ändern.
-- Prüfen Sie, dass Python 3.11 oder neuer installiert ist; langchain 1.x setzt diese Version voraus.
-- run-langchain-with-local-ai
-- Wie betreibt man LangChain mit lokaler KI?
-- **LangChain läuft mit lokaler KI über das Paket langchain-ollama: installieren, ein Modell mit Ollama laden und ChatOllama darauf verweisen, ohne API-Schlüssel eines Cloud-Modellanbieters.** Dieselben Chains, Retriever und Agenten funktionieren mit einem lokalen Modell, weil LangChain es wie jedes a
-- Installieren Sie die Integration mit `pip install -U langchain-ollama`; langchain 1.x setzt Python 3.11 oder neuer voraus.
-- Installieren Sie [Ollama](https://ollama.com) und laden Sie ein Modell mit Tool-Calling-Unterstützung, zum Beispiel `ollama pull gpt-oss:20b`, das Modell aus der offiziellen Integrationsdokumentation.
-- Erstellen Sie das Modell mit `ChatOllama(model="gpt-oss:20b", temperature=0)` und übergeben Sie es wie jedes andere Chat-Modell an eine Chain oder an `create_agent`.
-- Agenten brauchen Tool Calling: Nutzen Sie `bind_tools()` mit einem toolfähigen Modell, denn ein Modell ohne Tool-Unterstützung kann keine Agenten-Schleife steuern.
-- Modellanfragen gehen dann an den Ollama-Server auf Ihrem eigenen Rechner statt an einen Cloud-Modellanbieter; LangSmith-Tracing sendet nur Daten an LangSmith, wenn Sie es mit `LANGSMITH_TRACING` einschalten, und ein gehosteter Vektorspeicher oder eine Embedding-API ist eine eigene Cloud-Abhängigkeit
-- from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
-- Code angepasst von [der offiziellen ChatOllama-Integrationsseite](https://docs.langchain.com/oss/python/integrations/chat/ollama); aktuelle Modell-Tags und Optionen stehen dort.
-- LangChain Inc. hat vier Finanzierungsrunden angekündigt: eine Seed-Runde über 10 Millionen $ unter Führung von Benchmark (April 2023), eine Series A über 25 Millionen $ unter Führung von Sequoia Capital (Februar 2024), eine Series B über 125 Millionen $ unter Führung von IVP (Oktober 2025) bei einer
-- GitHub listet langchain 1.7.1 und langchain-core 1.9.6 (beide 2026-12-21) als neueste Release-Tags im Repository langchain-ai/langchain sowie 1.3.5 (2026-12-18) für langgraph. Die 1.x-Linie trägt die mit den 1.0-Releases angekündigte Zusage, bis 2.0 keine Breaking Changes einzuführen; langchain 1.x 
-- Ist LangChain Open Source?
-- Ja. Das Repository langchain-ai/langchain auf GitHub steht unter der MIT-Lizenz, und auch LangGraph ist Open Source. LangSmith, die gehostete Observability- und Deployment-Plattform von LangChain Inc., ist ein separater kommerzieller Dienst.
-- Ist LangChain für die kommerzielle Nutzung kostenlos?
-- Ja. Die MIT-Lizenz erlaubt die kommerzielle Nutzung, Änderung und Weitergabe des Frameworks ohne Gebühren, solange der Copyright- und Lizenzhinweis beim Code bleibt. Kosten entstehen durch die genutzten Modell-APIs, Ihre eigene Infrastruktur und optionale LangSmith-Tarife.
-- Wo speichert LangSmith Daten, und gibt es eine EU-Region?
-- In LangChains Regions-FAQ sind LangSmith-Cloud-Hosts in den USA (GCP, AWS und Azure), in der EU (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) und in APAC (GCP) aufgeführt. Laut FAQ können Daten unabhängig vom Standort des Kunden in einer unterstützten Region gehostet werden, Preise
-- https://www.langchain.com/blog/series-c
-- LangChain Series-C-Ankündigung
-- Ankündigung der Series C von LangChain Inc. (13. November 2026).
-- https://docs.langchain.com/langsmith/regions-faq
-- LangChains Liste der LangSmith-Cloud-Regionen, Hosts und Aussagen zum Datenstandort.
-- https://docs.langchain.com/oss/python/integrations/chat/ollama
-- Offizielle LangChain-Seite zum Betrieb von Chat-Modellen, die Ollama bereitstellt.
-- https://docs.langchain.com/oss/python/releases/changelog
-- LangChain-Python-Changelog
-- Release Notes zu langchain und langchain-core, einschließlich der Python-3.11-Anforderung.
-- https://www.langchain.com/resources/langchain-vs-llamaindex
-- Vergleich von LangChain Inc., einschließlich der von LangSmith unterstützten Frameworks.
-- Financement : seed de 10 M$ (2023), série A de 25 M$ (2024), série B de 125 M$ (2025) et série C de 300 M$ (2026) pour une valorisation de 3 Md$
-- Dernières releases (GitHub, 2026-12-21) : langchain 1.7.1 et langchain-core 1.9.6
-- Utiliser LangChain avec une IA locale
-- run-langchain-with-local-ai
-- LangChain Inc. a annoncé quatre levées de fonds : 10 M$ de seed (2023), 25 M$ de série A (2024), 125 M$ de série B (2025) et 300 M$ de série C (2026) pour une valorisation de 3 Md$
-- IA locale : le paquet langchain-ollama relie chaînes et agents à des modèles servis par Ollama sur votre propre machine
-- Dernières releases GitHub : langchain 1.7.1 et langchain-core 1.9.6 (toutes deux le 2026-12-21) et langgraph 1.3.5 (2026-12-18) ; le dépôt langchain a reçu son dernier push le 2026-12-21 ; langchain 1.x exige Python 3.11 ou plus récent
-- **Harrison Chase a créé LangChain, et LangChain Inc. est aujourd\'hui une entreprise financée par du capital-risque dont la série C a levé 300 millions de dollars pour une valorisation de 3 milliards.** La première version du paquet Python LangChain est sortie le 24 octobre 2022, un mois avant le la
-- Benchmark a mené un tour de seed de 10 millions de dollars annoncé le 4 avril 2023. Le 15 février 2024, LangChain a annoncé la disponibilité générale de LangSmith ainsi qu\'une série A de 25 millions de dollars menée par Sequoia Capital. Le 20 octobre 2025, elle a annoncé une série B de 125 millions
-- 300 M$ menés par CapitalG, valorisation de 3 Md$
-- LangSmith conserve les traces de base 14 jours et les traces étendues 180 jours ; passer à la rétention étendue est payant
-- Régions cloud de LangSmith : États-Unis (GCP, AWS, Azure), UE (GCP) et APAC (GCP) ; la FAQ des régions de LangChain indique que les prix sont identiques partout et qu\'un workspace ne peut pas être migré d\'une région à l\'autre
-- LangSmith ne se limite pas au code LangChain : selon LangChain Inc., il trace aussi LlamaIndex, le SDK OpenAI, le SDK Anthropic et le SDK Vercel AI, ainsi que du code maison
-- Tarifs vérifiés le 2026-12-22 sur la [page officielle des tarifs de LangChain](https://www.langchain.com/pricing) et facturés en USD dans le monde entier — consultez la page en ligne avant de budgétiser, car les offres SaaS changent sans grand préavis.
-- Vérifiez que Python 3.11 ou plus récent est installé ; langchain 1.x l\'exige.
-- run-langchain-with-local-ai
-- Comment utiliser LangChain avec une IA locale ?
-- **LangChain fonctionne avec une IA locale grâce au paquet langchain-ollama : installez-le, téléchargez un modèle avec Ollama et pointez ChatOllama dessus, sans clé d\'API d\'un fournisseur de modèles cloud.** Les mêmes chaînes, retrievers et agents marchent avec un modèle local, car LangChain le tra
-- Installez l\'intégration avec `pip install -U langchain-ollama` ; langchain 1.x exige Python 3.11 ou plus récent.
-- Installez [Ollama](https://ollama.com) et téléchargez un modèle compatible avec l\'appel d\'outils, par exemple `ollama pull gpt-oss:20b`, le modèle utilisé dans la documentation officielle de l\'intégration.
-- Créez le modèle avec `ChatOllama(model="gpt-oss:20b", temperature=0)` et passez-le à une chaîne ou à `create_agent` comme n\'importe quel autre modèle de chat.
-- Les agents ont besoin de l\'appel d\'outils : utilisez `bind_tools()` avec un modèle compatible, car un modèle sans prise en charge des outils ne peut pas piloter une boucle d\'agent.
-- Les requêtes au modèle vont alors au serveur Ollama de votre propre machine plutôt qu\'à un fournisseur cloud ; le traçage LangSmith n\'envoie des données à LangSmith que si vous l\'activez avec `LANGSMITH_TRACING`, et un magasin vectoriel ou une API d\'embeddings hébergés restent une dépendance clo
-- from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
-- Code adapté de [la page officielle d\'intégration ChatOllama](https://docs.langchain.com/oss/python/integrations/chat/ollama) ; consultez-la pour les tags de modèles et options à jour.
-- LangChain Inc. a annoncé quatre levées de fonds : un seed de 10 millions de dollars mené par Benchmark (avril 2023), une série A de 25 millions de dollars menée par Sequoia Capital (février 2024), une série B de 125 millions de dollars menée par IVP (octobre 2025) pour une valorisation de 1,25 milli
-- GitHub liste langchain 1.7.1 et langchain-core 1.9.6 (toutes deux le 2026-12-21) comme derniers tags de release du dépôt langchain-ai/langchain, et 1.3.5 (2026-12-18) pour langgraph. La ligne 1.x porte l\'engagement de ne pas introduire de changements cassants avant la 2.0, annoncé avec les releases
-- LangChain est-il open source ?
-- Oui. Le dépôt langchain-ai/langchain sur GitHub est sous licence MIT, et LangGraph est lui aussi open source. LangSmith, la plateforme hébergée d\'observabilité et de déploiement de LangChain Inc., est un service commercial distinct.
-- LangChain est-il gratuit pour un usage commercial ?
-- Oui. La licence MIT autorise l\'usage commercial, la modification et la redistribution du framework sans frais, à condition de conserver la mention de copyright et de licence avec le code. Vos coûts viennent des API de modèles appelées, de votre infrastructure et des offres LangSmith optionnelles.
-- Où LangSmith stocke-t-il les données, et existe-t-il une région UE ?
-- La FAQ des régions de LangChain liste des hôtes cloud LangSmith aux États-Unis (GCP, AWS et Azure), dans l\'UE (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) et en APAC (GCP). Elle indique que les données peuvent être hébergées dans une région prise en charge quel que soit le lieu d
-- https://www.langchain.com/blog/series-c
-- Annonce de la série C de LangChain
-- Annonce de la série C par LangChain Inc. (13 novembre 2026).
-- https://docs.langchain.com/langsmith/regions-faq
-- FAQ des régions LangSmith
-- Liste de LangChain des régions cloud, hôtes et déclarations de résidence des données de LangSmith.
-- https://docs.langchain.com/oss/python/integrations/chat/ollama
-- Page officielle de LangChain pour les modèles de chat servis par Ollama.
-- https://docs.langchain.com/oss/python/releases/changelog
-- Changelog Python de LangChain
-- Notes de version de langchain et langchain-core, dont l\'exigence de Python 3.11.
-- https://www.langchain.com/resources/langchain-vs-llamaindex
-- Comparaison de LangChain Inc., avec les frameworks pris en charge par LangSmith.
-- LangChainとは?MITライセンスの無料フレームワークです。LangSmithの料金、資金調達、インストール手順、Ollamaでローカルに動かす方法を確認済みの情報で解説します。
-- 資金調達:シード1,000万ドル(2023年)、シリーズA 2,500万ドル(2024年)、シリーズB 1億2,500万ドル(2025年)、シリーズC 3億ドル(2026年、評価額30億ドル)
-- 最新リリース(GitHub、2026-12-21):langchain 1.7.1、langchain-core 1.9.6
-- run-langchain-with-local-ai
-- LangChain Inc.は4回の資金調達を発表しています。シード1,000万ドル(2023年)、シリーズA 2,500万ドル(2024年)、シリーズB 1億2,500万ドル(2025年)、シリーズC 3億ドル(2026年、評価額30億ドル)です
-- ローカルAI:langchain-ollamaパッケージにより、チェーンやエージェントを、Ollamaが自分のマシンで提供するモデルに接続できます
-- 最新のGitHubリリース:langchain 1.7.1とlangchain-core 1.9.6(いずれも2026-12-21)、langgraph 1.3.5(2026-12-18)。langchainリポジトリへの最終プッシュは2026-12-21です。langchain 1.xにはPython 3.11以降が必要です
-- **Harrison ChaseがLangChainを作り、LangChain Inc.は現在ベンチャー支援企業で、シリーズCで3億ドルを評価額30億ドルで調達しました。** LangChainのPythonパッケージの最初のバージョンは2022年10月24日に公開されました。ChatGPTの公開の1か月前で、その後LLMアプリ向けツールに多くの新しい開発者が流れ込みました。
-- Benchmarkが主導した1,000万ドルのシードラウンドは2023年4月4日に発表されました。2024年2月15日には、LangSmithの一般提供開始と、Sequoia Capitalが主導する2,500万ドルのシリーズAが発表されました。2025年10月20日には、IVPが主導する1億2,500万ドルのシリーズBが発表され、既存投資家のSequoia、Benchmark、Amplifyと新規投資家のCapitalG、Sapphire Venturesが参加し、評価額は12.5億ドルでした。2026年11月13日には、CapitalGが主導する3億ドルのシリーズCが発表され、新規投資家の
-- LangSmithはベーストレースを14日間、拡張トレースを180日間保持します。拡張保持への切り替えは追加料金です
-- LangSmithのクラウドリージョン:米国(GCP、AWS、Azure)、EU(GCP)、APAC(GCP)。LangChainのリージョンFAQによると、料金はどのリージョンでも同じで、ワークスペースのリージョン間移行はサポートされていません
-- LangSmithはLangChainのコードに限定されません。LangChain Inc.によると、LlamaIndex、OpenAI SDK、Anthropic SDK、Vercel AI SDK、独自コードもトレースできます
-- 料金は2026-12-22に[LangChain公式の料金ページ](https://www.langchain.com/pricing)で確認したもので、世界中でUSD建てです。SaaSのプランは予告なく変わることがあるため、予算を組む前に最新のページを確認してください。
-- Python 3.11以降がインストールされていることを確認します。langchain 1.xにはこのバージョンが必要です。
-- run-langchain-with-local-ai
-- **LangChainはlangchain-ollamaパッケージでローカルAIと連携します。インストールし、Ollamaでモデルを取得し、ChatOllamaをそれに向けるだけで、クラウドのモデルAPIキーは不要です。** LangChainはローカルモデルを他のチャットモデルと同じように扱うため、同じチェーン、リトリーバー、エージェントがそのまま使えます。
-- `pip install -U langchain-ollama`で統合パッケージをインストールします。langchain 1.xにはPython 3.11以降が必要です。
-- [Ollama](https://ollama.com)をインストールし、ツール呼び出しに対応したモデルを取得します。例:`ollama pull gpt-oss:20b`(公式の統合ドキュメントで使われているモデル)。
-- `ChatOllama(model="gpt-oss:20b", temperature=0)`でモデルを作成し、他のチャットモデルと同様にチェーンや`create_agent`へ渡します。
-- エージェントにはツール呼び出しが必要です。ツール対応モデルで`bind_tools()`を使ってください。ツール非対応のモデルではエージェントのループを動かせません。
-- モデルへのリクエストは、クラウドのモデルプロバイダーではなく、自分のマシン上のOllamaサーバーに送られます。LangSmithのトレースは`LANGSMITH_TRACING`を有効にした場合のみLangSmithにデータを送り、ホスト型のベクトルストアや埋め込みAPIは別のクラウド依存になります。
-- from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
-- コードは[公式のChatOllama統合ページ](https://docs.langchain.com/oss/python/integrations/chat/ollama)を基に調整しています。最新のモデルタグとオプションは同ページを確認してください。
-- LangChain Inc.は4回の資金調達を発表しています。Benchmark主導の1,000万ドルのシードラウンド(2023年4月)、Sequoia Capital主導の2,500万ドルのシリーズA(2024年2月)、IVP主導の1億2,500万ドルのシリーズB(2025年10月、評価額12.5億ドル)、CapitalG主導の3億ドルのシリーズC(2026年11月、評価額30億ドル)です。
-- GitHubでは、langchain-ai/langchainリポジトリの最新リリースタグとしてlangchain 1.7.1とlangchain-core 1.9.6(いずれも2026-12-21)、langgraphは1.3.5(2026-12-18)が表示されています。1.xラインには、1.0リリースと同時に発表された「2.0まで破壊的変更を行わない」という約束があり、langchain 1.xにはPython 3.11以降が必要です。
-- はい。GitHubのlangchain-ai/langchainリポジトリはMITライセンスで、LangGraphもオープンソースです。LangChain Inc.のホスト型オブザーバビリティ/デプロイ基盤であるLangSmithは、別の商用サービスです。
-- はい。MITライセンスにより、著作権表示とライセンス表示をコードに残せば、フレームワークの商用利用、改変、再配布が無償で認められます。費用は、呼び出すモデルAPI、自前のインフラ、任意のLangSmithプランから発生します。
-- LangSmithのデータはどこに保存されますか?EUリージョンはありますか?
-- LangChainのリージョンFAQには、LangSmithのクラウドホストとして米国(GCP、AWS、Azure)、EU(GCP、[eu.smith.langchain.com](https://eu.smith.langchain.com))、APAC(GCP)が記載されています。顧客の所在地に関係なく、対応リージョンにデータをホストでき、料金と規約はどのリージョンでも同じで、リージョン間の移行はサポートされないと説明されています。個人データを送る前に、LangChainのデータ処理条件をご自身で確認してください。
-- https://www.langchain.com/blog/series-c
-- LangChain Inc.によるシリーズCの発表(2026年11月13日)。
-- https://docs.langchain.com/langsmith/regions-faq
-- LangChainによるLangSmithクラウドのリージョン、ホスト、データ所在地に関する説明の一覧。
-- https://docs.langchain.com/oss/python/integrations/chat/ollama
-- Ollamaが提供するチャットモデルをLangChainで使うための公式ページ。
-- https://docs.langchain.com/oss/python/releases/changelog
-- langchainとlangchain-coreのリリースノート。Python 3.11の要件を含みます。
-- https://www.langchain.com/resources/langchain-vs-llamaindex
-- LangChain Inc.による比較。LangSmithが対応するフレームワークを含みます。
-- 融资：1000 万美元种子轮（2023）、2500 万美元 A 轮（2024）、1.25 亿美元 B 轮（2025）和 3 亿美元 C 轮（2026，估值 30 亿美元）
-- 最新发布（GitHub，2026-12-21）：langchain 1.7.1 和 langchain-core 1.9.6
-- run-langchain-with-local-ai
-- LangChain Inc. 已宣布四轮融资：1000 万美元种子轮（2023）、2500 万美元 A 轮（2024）、1.25 亿美元 B 轮（2025）和 3 亿美元 C 轮（2026，估值 30 亿美元）
-- 本地 AI：langchain-ollama 包可让链和智能体连接到 Ollama 在你自己机器上提供的模型
-- 最新的 GitHub release：langchain 1.7.1 和 langchain-core 1.9.6（均为 2026-12-21）以及 langgraph 1.3.5（2026-12-18）；langchain 仓库最后一次推送是 2026-12-21；langchain 1.x 需要 Python 3.11 或更高版本
-- **Harrison Chase 创建了 LangChain，LangChain Inc. 如今是一家有风险投资支持的公司，其 C 轮以 30 亿美元估值融资 3 亿美元。** LangChain Python 包的第一个版本发布于 2022 年 10 月 24 日，比 ChatGPT 上线早一个月，之后一大批新开发者涌向 LLM 应用工具。
-- Benchmark 领投的 1000 万美元种子轮于 2023 年 4 月 4 日公布。2024 年 2 月 15 日，LangChain 宣布 LangSmith 正式发布（GA），同时宣布由 Sequoia Capital 领投的 2500 万美元 A 轮。2025 年 10 月 20 日，它宣布由 IVP 领投的 1.25 亿美元 B 轮，现有投资者 Sequoia、Benchmark 和 Amplify 以及新投资者 CapitalG 和 Sapphire Ventures 参与，估值为 12.5 亿美元。2026 年 11 月 13 日，它宣布由 CapitalG 领投的 3 亿美元
-- CapitalG 领投 3 亿美元，估值 30 亿美元
-- LangSmith 的基础 trace 保留 14 天，扩展 trace 保留 180 天；改用扩展保留需要额外付费
-- LangSmith 云区域：美国（GCP、AWS、Azure）、欧盟（GCP）和亚太（GCP）；LangChain 的区域 FAQ 称各区域价格相同，且不支持在区域之间迁移工作区
-- LangSmith 不限于 LangChain 代码：LangChain Inc. 表示它也可追踪 LlamaIndex、OpenAI SDK、Anthropic SDK 和 Vercel AI SDK 以及自定义代码
-- 价格已于 2026-12-22 对照 [LangChain 官方定价页面](https://www.langchain.com/pricing)核实，全球均以美元计费——SaaS 套餐可能不经预告调整，做预算前请查看实时页面。
-- 请确认已安装 Python 3.11 或更高版本；langchain 1.x 需要它。
-- run-langchain-with-local-ai
-- **LangChain 通过 langchain-ollama 包使用本地 AI：安装该包，用 Ollama 拉取模型，再让 ChatOllama 指向它，无需云端模型 API 密钥。** LangChain 把本地模型当作普通聊天模型，因此同样的链、检索器和智能体都能直接使用。
-- 用 `pip install -U langchain-ollama` 安装集成包；langchain 1.x 需要 Python 3.11 或更高版本。
-- 安装 [Ollama](https://ollama.com)，并拉取支持工具调用的模型，例如 `ollama pull gpt-oss:20b`，这是官方集成文档所用的模型。
-- 用 `ChatOllama(model="gpt-oss:20b", temperature=0)` 创建模型，并像其他聊天模型一样传给链或 `create_agent`。
-- 智能体需要工具调用：请对支持工具的模型使用 `bind_tools()`，因为不支持工具的模型无法驱动智能体循环。
-- 模型请求会发往你自己机器上的 Ollama 服务器，而不是云端模型提供商；只有用 `LANGSMITH_TRACING` 开启后，LangSmith 追踪才会向 LangSmith 发送数据，托管的向量库或嵌入 API 则是另一项云端依赖。
-- from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
-- 代码改编自[官方 ChatOllama 集成页面](https://docs.langchain.com/oss/python/integrations/chat/ollama)；最新的模型标签和选项请以该页面为准。
-- LangChain Inc. 已宣布四轮融资：Benchmark 领投的 1000 万美元种子轮（2023 年 4 月）、Sequoia Capital 领投的 2500 万美元 A 轮（2024 年 2 月）、IVP 领投的 1.25 亿美元 B 轮（2025 年 10 月，估值 12.5 亿美元），以及 CapitalG 领投的 3 亿美元 C 轮（2026 年 11 月，估值 30 亿美元）。
-- GitHub 将 langchain 1.7.1 和 langchain-core 1.9.6（均为 2026-12-21）列为 langchain-ai/langchain 仓库的最新 release 标签，langgraph 为 1.3.5（2026-12-18）。1.x 系列延续了随 1.0 发布时宣布的承诺：在 2.0 之前不引入破坏性变更；langchain 1.x 需要 Python 3.11 或更高版本。
-- 是。GitHub 上的 langchain-ai/langchain 仓库采用 MIT 许可证，LangGraph 同样是开源的。LangChain Inc. 的托管可观测性与部署平台 LangSmith 是一项独立的商业服务。
-- 可以。MIT 许可证允许免费商用、修改和再分发该框架，前提是代码中保留版权和许可声明。费用来自你调用的模型 API、自己的基础设施以及可选的 LangSmith 套餐。
-- LangSmith 的数据存储在哪里，有欧盟区域吗？
-- LangChain 的区域 FAQ 列出了 LangSmith 云主机：美国（GCP、AWS 和 Azure）、欧盟（GCP，[eu.smith.langchain.com](https://eu.smith.langchain.com)）和亚太（GCP）。它说明无论客户位于何处，都可以把数据托管在受支持的区域，各区域价格和条款相同，且不支持区域之间的迁移。发送个人数据之前，请自行查阅 LangChain 的数据处理条款。
-- https://www.langchain.com/blog/series-c
-- LangChain Inc. 发布的 C 轮融资公告（2026 年 11 月 13 日）。
-- https://docs.langchain.com/langsmith/regions-faq
-- LangChain 列出的 LangSmith 云区域、主机和数据驻留说明。
-- https://docs.langchain.com/oss/python/integrations/chat/ollama
-- LangChain 官方页面：运行由 Ollama 提供的聊天模型。
-- https://docs.langchain.com/oss/python/releases/changelog
-- langchain 和 langchain-core 的发布说明，包括 Python 3.11 要求。
-- https://www.langchain.com/resources/langchain-vs-llamaindex
-- LangChain 与 LlamaIndex 对比
-- LangChain Inc. 的对比，包括 LangSmith 支持的框架。
-- Financiación: 10 M$ de seed (2023), 25 M$ de serie A (2024), 125 M$ de serie B (2025) y 300 M$ de serie C (2026) con una valoración de 3.000 M$
-- Últimas releases (GitHub, 2026-12-21): langchain 1.7.1 y langchain-core 1.9.6
-- Usar LangChain con IA local
-- run-langchain-with-local-ai
-- LangChain Inc. ha anunciado cuatro rondas de financiación: 10 M$ de seed (2023), 25 M$ de serie A (2024), 125 M$ de serie B (2025) y 300 M$ de serie C (2026) con una valoración de 3.000 M$
-- IA local: el paquete langchain-ollama conecta cadenas y agentes con modelos que Ollama sirve en tu propio equipo
-- Últimas releases de GitHub: langchain 1.7.1 y langchain-core 1.9.6 (ambas del 2026-12-21) y langgraph 1.3.5 (2026-12-18); el repositorio langchain recibió su último push el 2026-12-21; langchain 1.x requiere Python 3.11 o superior
-- **Harrison Chase creó LangChain, y LangChain Inc. es hoy una empresa respaldada por capital riesgo cuya serie C recaudó 300 millones de dólares con una valoración de 3.000 millones.** La primera versión del paquete de Python de LangChain se publicó el 24 de octubre de 2022, un mes antes del lanzamie
-- Benchmark lideró una ronda seed de 10 millones de dólares anunciada el 4 de abril de 2023. El 15 de febrero de 2024, LangChain anunció la disponibilidad general de LangSmith junto con una serie A de 25 millones de dólares liderada por Sequoia Capital. El 20 de octubre de 2025 anunció una serie B de 
-- 300M$ liderados por CapitalG con valoración de 3.000M$
-- LangSmith conserva las trazas base 14 días y las trazas extendidas 180 días; pasar a retención extendida cuesta extra
-- Regiones cloud de LangSmith: EE. UU. (GCP, AWS, Azure), UE (GCP) y APAC (GCP); la FAQ de regiones de LangChain indica que los precios son iguales en todas y que no se admite migrar un workspace entre regiones
-- LangSmith no se limita al código de LangChain: según LangChain Inc., también traza LlamaIndex, el SDK de OpenAI, el SDK de Anthropic y el SDK de Vercel AI, además de código propio
-- Precios verificados el 2026-12-22 en la [página oficial de precios de LangChain](https://www.langchain.com/pricing) y facturados en USD en todo el mundo — consulta la página en vivo antes de presupuestar, ya que los planes SaaS cambian sin mucho aviso.
-- Comprueba que tienes instalado Python 3.11 o superior; langchain 1.x lo requiere.
-- run-langchain-with-local-ai
-- ¿Cómo usar LangChain con IA local?
-- **LangChain funciona con IA local mediante el paquete langchain-ollama: instálalo, descarga un modelo con Ollama y apunta ChatOllama hacia él, sin clave de API de un proveedor de modelos en la nube.** Las mismas cadenas, retrievers y agentes funcionan con un modelo local porque LangChain lo trata co
-- Instala la integración con `pip install -U langchain-ollama`; langchain 1.x requiere Python 3.11 o superior.
-- Instala [Ollama](https://ollama.com) y descarga un modelo con soporte de llamadas a herramientas, por ejemplo `ollama pull gpt-oss:20b`, el modelo que usa la documentación oficial de la integración.
-- Crea el modelo con `ChatOllama(model="gpt-oss:20b", temperature=0)` y pásalo a una cadena o a `create_agent` como cualquier otro modelo de chat.
-- Los agentes necesitan llamadas a herramientas: usa `bind_tools()` con un modelo compatible, porque un modelo sin soporte de herramientas no puede dirigir un bucle de agente.
-- Las solicitudes al modelo van entonces al servidor de Ollama de tu propio equipo en lugar de a un proveedor en la nube; el rastreo de LangSmith solo envía datos a LangSmith si lo activas con `LANGSMITH_TRACING`, y un almacén vectorial o una API de embeddings alojados son una dependencia de nube apar
-- from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
-- Código adaptado de [la página oficial de la integración ChatOllama](https://docs.langchain.com/oss/python/integrations/chat/ollama); consúltala para ver las etiquetas de modelo y opciones actuales.
-- LangChain Inc. ha anunciado cuatro rondas de financiación: una ronda seed de 10 millones de dólares liderada por Benchmark (abril de 2023), una serie A de 25 millones liderada por Sequoia Capital (febrero de 2024), una serie B de 125 millones liderada por IVP (octubre de 2025) con una valoración de 
-- GitHub lista langchain 1.7.1 y langchain-core 1.9.6 (ambas del 2026-12-21) como las últimas etiquetas de release del repositorio langchain-ai/langchain, y 1.3.5 (2026-12-18) para langgraph. La línea 1.x mantiene el compromiso de no introducir cambios incompatibles hasta la 2.0 anunciado con las rele
-- ¿LangChain es de código abierto?
-- Sí. El repositorio langchain-ai/langchain en GitHub tiene licencia MIT, y LangGraph también es de código abierto. LangSmith, la plataforma alojada de observabilidad y despliegue de LangChain Inc., es un servicio comercial aparte.
-- ¿LangChain es gratis para uso comercial?
-- Sí. La licencia MIT permite el uso comercial, la modificación y la redistribución del framework sin coste, siempre que el aviso de copyright y licencia acompañe al código. Los costes vienen de las API de modelos que llames, tu propia infraestructura y los planes opcionales de LangSmith.
-- ¿Dónde almacena LangSmith los datos y hay una región de la UE?
-- La FAQ de regiones de LangChain lista hosts cloud de LangSmith en EE. UU. (GCP, AWS y Azure), la UE (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) y APAC (GCP). Indica que los datos pueden alojarse en una región compatible con independencia de dónde esté el cliente, que precios y co
-- https://www.langchain.com/blog/series-c
-- Anuncio de la serie C de LangChain
-- Anuncio de la serie C de LangChain Inc. (13 de noviembre de 2026).
-- https://docs.langchain.com/langsmith/regions-faq
-- FAQ de regiones de LangSmith
-- Lista de LangChain de regiones cloud, hosts y declaraciones de residencia de datos de LangSmith.
-- https://docs.langchain.com/oss/python/integrations/chat/ollama
-- Página oficial de LangChain para modelos de chat servidos por Ollama.
-- https://docs.langchain.com/oss/python/releases/changelog
-- Changelog de Python de LangChain
-- Notas de versión de langchain y langchain-core, incluido el requisito de Python 3.11.
-- https://www.langchain.com/resources/langchain-vs-llamaindex
-- LangChain frente a LlamaIndex
-- Comparación de LangChain Inc., con los frameworks que admite LangSmith.
-- Financiamento: US$ 10 milhões de seed (2023), US$ 25 milhões de série A (2024), US$ 125 milhões de série B (2025) e US$ 300 milhões de série C (2026) com avaliação de US$ 3 bilhões
-- Últimas releases (GitHub, 2026-12-21): langchain 1.7.1 e langchain-core 1.9.6
-- Usar o LangChain com IA local
-- run-langchain-with-local-ai
-- A LangChain Inc. anunciou quatro rodadas de financiamento: US$ 10 milhões de seed (2023), US$ 25 milhões de série A (2024), US$ 125 milhões de série B (2025) e US$ 300 milhões de série C (2026) com avaliação de US$ 3 bilhões
-- IA local: o pacote langchain-ollama conecta chains e agentes a modelos que o Ollama serve na sua própria máquina
-- Últimas releases do GitHub: langchain 1.7.1 e langchain-core 1.9.6 (ambas de 2026-12-21) e langgraph 1.3.5 (2026-12-18); o repositório langchain recebeu o último push em 2026-12-21; o langchain 1.x exige Python 3.11 ou mais recente
-- **Harrison Chase criou o LangChain, e a LangChain Inc. é hoje uma empresa apoiada por capital de risco cuja série C captou US$ 300 milhões com avaliação de US$ 3 bilhões.** A primeira versão do pacote Python do LangChain foi lançada em 24 de outubro de 2022, um mês antes do lançamento do ChatGPT, qu
-- A Benchmark liderou uma rodada seed de US$ 10 milhões anunciada em 4 de abril de 2023. Em 15 de fevereiro de 2024, a LangChain anunciou a disponibilidade geral do LangSmith junto com uma série A de US$ 25 milhões liderada pela Sequoia Capital. Em 20 de outubro de 2025, anunciou uma série B de US$ 12
-- US$ 300M liderados pela CapitalG, avaliação de US$ 3 bi
-- O LangSmith mantém traces básicos por 14 dias e traces estendidos por 180 dias; passar para a retenção estendida custa extra
-- Regiões de nuvem do LangSmith: EUA (GCP, AWS, Azure), UE (GCP) e APAC (GCP); o FAQ de regiões da LangChain diz que os preços são iguais em todas e que não há suporte para migrar um workspace entre regiões
-- O LangSmith não se limita ao código LangChain: segundo a LangChain Inc., ele também rastreia LlamaIndex, o SDK da OpenAI, o SDK da Anthropic e o SDK da Vercel AI, além de código próprio
-- Preços verificados em 2026-12-22 na [página oficial de preços da LangChain](https://www.langchain.com/pricing) e cobrados em USD no mundo todo — consulte a página atual antes de orçar, pois os planos SaaS mudam sem muito aviso.
-- Confirme que o Python 3.11 ou mais recente está instalado; o langchain 1.x exige essa versão.
-- run-langchain-with-local-ai
-- Como usar o LangChain com IA local?
-- **O LangChain funciona com IA local pelo pacote langchain-ollama: instale-o, baixe um modelo com o Ollama e aponte o ChatOllama para ele, sem chave de API de um provedor de modelos na nuvem.** As mesmas chains, retrievers e agentes funcionam com um modelo local, porque o LangChain o trata como qualq
-- Instale a integração com `pip install -U langchain-ollama`; o langchain 1.x exige Python 3.11 ou mais recente.
-- Instale o [Ollama](https://ollama.com) e baixe um modelo com suporte a chamada de ferramentas, por exemplo `ollama pull gpt-oss:20b`, o modelo usado na documentação oficial da integração.
-- Crie o modelo com `ChatOllama(model="gpt-oss:20b", temperature=0)` e passe-o a uma chain ou a `create_agent` como qualquer outro modelo de chat.
-- Agentes precisam de chamada de ferramentas: use `bind_tools()` com um modelo compatível, pois um modelo sem suporte a ferramentas não consegue conduzir o loop de um agente.
-- As requisições ao modelo vão então para o servidor Ollama na sua própria máquina, e não para um provedor na nuvem; o rastreamento do LangSmith só envia dados ao LangSmith se você o ativar com `LANGSMITH_TRACING`, e um armazenamento vetorial ou uma API de embeddings hospedados são uma dependência de 
-- from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
-- Código adaptado da [página oficial da integração ChatOllama](https://docs.langchain.com/oss/python/integrations/chat/ollama); consulte-a para ver as tags de modelo e opções atuais.
-- A LangChain Inc. anunciou quatro rodadas de financiamento: uma rodada seed de US$ 10 milhões liderada pela Benchmark (abril de 2023), uma série A de US$ 25 milhões liderada pela Sequoia Capital (fevereiro de 2024), uma série B de US$ 125 milhões liderada pela IVP (outubro de 2025) com avaliação de U
-- O GitHub lista langchain 1.7.1 e langchain-core 1.9.6 (ambas de 2026-12-21) como as últimas tags de release do repositório langchain-ai/langchain, e 1.3.5 (2026-12-18) para o langgraph. A linha 1.x traz o compromisso de não introduzir mudanças incompatíveis até a 2.0, anunciado com as releases 1.0; 
-- O LangChain é de código aberto?
-- Sim. O repositório langchain-ai/langchain no GitHub tem licença MIT, e o LangGraph também é de código aberto. O LangSmith, plataforma hospedada de observabilidade e implantação da LangChain Inc., é um serviço comercial separado.
-- O LangChain é gratuito para uso comercial?
-- Sim. A licença MIT permite uso comercial, modificação e redistribuição do framework sem custo, desde que o aviso de copyright e de licença acompanhe o código. Os custos vêm das APIs de modelos que você chama, da sua infraestrutura e dos planos opcionais do LangSmith.
-- Onde o LangSmith armazena os dados e existe uma região da UE?
-- O FAQ de regiões da LangChain lista hosts de nuvem do LangSmith nos EUA (GCP, AWS e Azure), na UE (GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)) e na APAC (GCP). Ele diz que os dados podem ser hospedados em uma região compatível independentemente de onde o cliente esteja, que preços
-- https://www.langchain.com/blog/series-c
-- Anúncio da série C da LangChain
-- Anúncio da série C pela LangChain Inc. (13 de novembro de 2026).
-- https://docs.langchain.com/langsmith/regions-faq
-- FAQ de regiões do LangSmith
-- Lista da LangChain de regiões de nuvem, hosts e declarações de residência de dados do LangSmith.
-- https://docs.langchain.com/oss/python/integrations/chat/ollama
-- Página oficial da LangChain para modelos de chat servidos pelo Ollama.
-- https://docs.langchain.com/oss/python/releases/changelog
-- Changelog Python do LangChain
-- Notas de versão de langchain e langchain-core, incluindo o requisito do Python 3.11.
-- https://www.langchain.com/resources/langchain-vs-llamaindex
-- Comparação da LangChain Inc., com os frameworks aceitos pelo LangSmith.
-- التمويل: 10 ملايين دولار جولة أولية (2023)، و25 مليون دولار من السلسلة A (2024)، و125 مليون دولار من السلسلة B (2025)، و300 مليون دولار من السلسلة C (2026) بتقييم 3 مليارات دولار
-- أحدث الإصدارات (GitHub، 2026-12-21): langchain 1.7.1 وlangchain-core 1.9.6
-- تشغيل LangChain بالذكاء الاصطناعي المحلي
-- run-langchain-with-local-ai
-- أعلنت LangChain Inc. عن أربع جولات تمويل: 10 ملايين دولار جولة أولية (2023)، و25 مليون دولار من السلسلة A (2024)، و125 مليون دولار من السلسلة B (2025)، و300 مليون دولار من السلسلة C (2026) بتقييم 3 مليارات دولار
-- الذكاء الاصطناعي المحلي: تربط حزمة langchain-ollama السلاسل والوكلاء بنماذج تقدّمها Ollama على جهازك الخاص
-- أحدث إصدارات GitHub: langchain 1.7.1 وlangchain-core 1.9.6 (كلاهما في 2026-12-21) وlanggraph 1.3.5 (2026-12-18)؛ وآخر دفعة إلى مستودع langchain كانت في 2026-12-21؛ ويتطلب langchain 1.x إصدار Python 3.11 أو أحدث
-- **بنى Harrison Chase إطار LangChain، وأصبحت LangChain Inc. اليوم شركة مدعومة برأس مال مخاطر جمعت في سلسلتها C مبلغ 300 مليون دولار بتقييم 3 مليارات دولار.** صدرت النسخة الأولى من حزمة LangChain لبايثون في 24 أكتوبر 2022، قبل إطلاق ChatGPT بشهر، الذي دفع موجة من المطورين الجدد نحو أدوات تطبيقات النما
-- قادت Benchmark جولة أولية بقيمة 10 ملايين دولار أُعلن عنها في 4 أبريل 2023. وفي 15 فبراير 2024 أعلنت LangChain التوفر العام لـ LangSmith مع سلسلة A بقيمة 25 مليون دولار بقيادة Sequoia Capital. وفي 20 أكتوبر 2025 أعلنت سلسلة B بقيمة 125 مليون دولار بقيادة IVP، بمشاركة المستثمرين الحاليين Sequoia وBen
-- 300 مليون دولار بقيادة CapitalG بتقييم 3 مليارات دولار
-- يحتفظ LangSmith بالآثار الأساسية (traces) 14 يومًا وبالآثار الممتدة 180 يومًا؛ والانتقال إلى الاحتفاظ الممتد برسوم إضافية
-- مناطق LangSmith السحابية: الولايات المتحدة (GCP وAWS وAzure) والاتحاد الأوروبي (GCP) وآسيا والمحيط الهادئ (GCP)؛ وتذكر الأسئلة الشائعة عن المناطق لدى LangChain أن الأسعار متطابقة في كل منطقة وأن نقل مساحة العمل بين المناطق غير مدعوم
-- لا يقتصر LangSmith على شيفرة LangChain: تقول LangChain Inc. إنه يتتبّع أيضًا LlamaIndex وOpenAI SDK وAnthropic SDK وVercel AI SDK إضافةً إلى الشيفرة المخصصة
-- تم التحقق من الأسعار في 2026-12-22 مقابل [صفحة أسعار LangChain الرسمية](https://www.langchain.com/pricing) وتُحتسب بالدولار الأمريكي عالميًا — راجع الصفحة المباشرة قبل وضع الميزانية، فباقات SaaS تتغيّر دون إنذار كبير.
-- تأكد من تثبيت Python 3.11 أو أحدث؛ فإطار langchain 1.x يتطلبه.
-- run-langchain-with-local-ai
-- كيف تشغّل LangChain بالذكاء الاصطناعي المحلي؟
-- **يعمل LangChain مع الذكاء الاصطناعي المحلي عبر حزمة langchain-ollama: ثبّتها، وحمّل نموذجًا بواسطة Ollama، ووجّه ChatOllama إليه دون مفتاح API لمزوّد نماذج سحابي.** تعمل السلاسل والمسترجِعات والوكلاء نفسها مع نموذج محلي لأن LangChain يعامله كأي نموذج محادثة آخر.
-- ثبّت التكامل بالأمر `pip install -U langchain-ollama`؛ ويتطلب langchain 1.x إصدار Python 3.11 أو أحدث.
-- ثبّت [Ollama](https://ollama.com) وحمّل نموذجًا يدعم استدعاء الأدوات، مثل `ollama pull gpt-oss:20b`، وهو النموذج المستخدم في وثائق التكامل الرسمية.
-- أنشئ النموذج بالأمر `ChatOllama(model="gpt-oss:20b", temperature=0)` ومرّره إلى سلسلة أو إلى `create_agent` كأي نموذج محادثة آخر.
-- يحتاج الوكلاء إلى استدعاء الأدوات: استخدم `bind_tools()` مع نموذج يدعم الأدوات، لأن النموذج الذي لا يدعمها لا يستطيع تشغيل حلقة الوكيل.
-- تذهب طلبات النموذج حينئذٍ إلى خادم Ollama على جهازك بدل مزوّد سحابي؛ ولا يرسل تتبّع LangSmith بيانات إلى LangSmith إلا إذا فعّلته عبر `LANGSMITH_TRACING`، ويُعدّ مخزن المتجهات أو واجهة التضمين المستضافة اعتمادًا سحابيًا منفصلًا.
-- from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
-- الشيفرة معدّلة عن [صفحة تكامل ChatOllama الرسمية](https://docs.langchain.com/oss/python/integrations/chat/ollama)؛ راجعها لمعرفة وسوم النماذج والخيارات الحالية.
-- أعلنت LangChain Inc. عن أربع جولات تمويل: جولة أولية بقيمة 10 ملايين دولار بقيادة Benchmark (أبريل 2023)، وسلسلة A بقيمة 25 مليون دولار بقيادة Sequoia Capital (فبراير 2024)، وسلسلة B بقيمة 125 مليون دولار بقيادة IVP (أكتوبر 2025) بتقييم 1.25 مليار دولار، وسلسلة C بقيمة 300 مليون دولار بقيادة Capital
-- يعرض GitHub الإصدارين langchain 1.7.1 وlangchain-core 1.9.6 (كلاهما في 2026-12-21) كأحدث وسمي إصدار في مستودع langchain-ai/langchain، والإصدار 1.3.5 (2026-12-18) لـ langgraph. ويحمل خط 1.x التعهّد بعدم إدخال تغييرات كاسرة حتى 2.0 الذي أُعلن مع إصدارات 1.0؛ ويتطلب langchain 1.x إصدار Python 3.11 أو أ
-- هل LangChain مفتوح المصدر؟
-- نعم. مستودع langchain-ai/langchain على GitHub مرخّص بترخيص MIT، وLangGraph مفتوح المصدر أيضًا. أما LangSmith، منصة المراقبة والنشر المستضافة من LangChain Inc.، فهي خدمة تجارية منفصلة.
-- هل LangChain مجاني للاستخدام التجاري؟
-- نعم. يسمح ترخيص MIT بالاستخدام التجاري للإطار وتعديله وإعادة توزيعه دون رسوم، بشرط إبقاء إشعار حقوق النشر والترخيص مع الشيفرة. تأتي التكاليف من واجهات النماذج التي تستدعيها وبنيتك التحتية وخطط LangSmith الاختيارية.
-- أين يخزّن LangSmith البيانات، وهل توجد منطقة أوروبية؟
-- تسرد الأسئلة الشائعة عن المناطق لدى LangChain مضيفات LangSmith السحابية في الولايات المتحدة (GCP وAWS وAzure) والاتحاد الأوروبي (GCP، [eu.smith.langchain.com](https://eu.smith.langchain.com)) وآسيا والمحيط الهادئ (GCP). وتذكر أنه يمكن استضافة البيانات في منطقة مدعومة بصرف النظر عن موقع العميل، وأن ا
-- https://www.langchain.com/blog/series-c
-- إعلان LangChain عن السلسلة C
-- إعلان LangChain Inc. عن السلسلة C (13 نوفمبر 2026).
-- https://docs.langchain.com/langsmith/regions-faq
-- الأسئلة الشائعة عن مناطق LangSmith
-- قائمة LangChain بمناطق LangSmith السحابية والمضيفات وبيانات إقامة البيانات.
-- https://docs.langchain.com/oss/python/integrations/chat/ollama
-- صفحة LangChain الرسمية لتشغيل نماذج المحادثة التي تقدّمها Ollama.
-- https://docs.langchain.com/oss/python/releases/changelog
-- سجل تغييرات LangChain لبايثون
-- ملاحظات إصدار langchain وlangchain-core، بما في ذلك متطلب Python 3.11.
-- https://www.langchain.com/resources/langchain-vs-llamaindex
-- LangChain مقابل LlamaIndex
-- مقارنة من LangChain Inc. تشمل الأطر التي يدعمها LangSmith.
-- 투자: 시드 1,000만 달러(2023), 시리즈 A 2,500만 달러(2024), 시리즈 B 1억 2,500만 달러(2025), 시리즈 C 3억 달러(2026, 기업가치 30억 달러)
-- 최신 릴리스(GitHub, 2026-12-21): langchain 1.7.1, langchain-core 1.9.6
-- run-langchain-with-local-ai
-- LangChain Inc.는 네 차례의 투자 유치를 발표했습니다. 시드 1,000만 달러(2023), 시리즈 A 2,500만 달러(2024), 시리즈 B 1억 2,500만 달러(2025), 시리즈 C 3억 달러(2026, 기업가치 30억 달러)입니다
-- 로컬 AI: langchain-ollama 패키지로 체인과 에이전트를 Ollama가 내 컴퓨터에서 제공하는 모델에 연결할 수 있습니다
-- 최신 GitHub 릴리스: langchain 1.7.1과 langchain-core 1.9.6(모두 2026-12-21), langgraph 1.3.5(2026-12-18); langchain 저장소의 마지막 푸시는 2026-12-21입니다; langchain 1.x는 Python 3.11 이상이 필요합니다
-- **Harrison Chase가 LangChain을 만들었고, LangChain Inc.는 현재 벤처 투자를 받은 회사로 시리즈 C에서 기업가치 30억 달러에 3억 달러를 조달했습니다.** LangChain 파이썬 패키지의 첫 버전은 2022년 10월 24일에 공개되었으며, ChatGPT 출시 한 달 전으로 이후 많은 신규 개발자가 LLM 애플리케이션 도구로 몰려들었습니다.
-- Benchmark가 이끈 1,000만 달러 시드 라운드는 2023년 4월 4일에 발표되었습니다. 2024년 2월 15일에는 LangSmith의 정식 출시(GA)와 함께 Sequoia Capital이 이끈 2,500만 달러 시리즈 A를 발표했습니다. 2025년 10월 20일에는 IVP가 이끄는 1억 2,500만 달러 시리즈 B를 발표했으며, 기존 투자자 Sequoia, Benchmark, Amplify와 신규 투자자 CapitalG, Sapphire Ventures가 참여했고 기업가치는 12억 5천만 달러였습니다. 2026년 11월 
-- CapitalG 주도 3억 달러, 기업가치 30억 달러
-- LangSmith는 기본 트레이스를 14일, 확장 트레이스를 180일 보관하며, 확장 보관으로 전환하면 추가 요금이 듭니다
-- LangSmith 클라우드 리전: 미국(GCP, AWS, Azure), EU(GCP), APAC(GCP). LangChain의 리전 FAQ에 따르면 가격은 모든 리전에서 같고 워크스페이스를 리전 간에 옮기는 것은 지원되지 않습니다
-- LangSmith는 LangChain 코드에만 한정되지 않습니다. LangChain Inc.는 LlamaIndex, OpenAI SDK, Anthropic SDK, Vercel AI SDK와 자체 코드도 추적할 수 있다고 밝힙니다
-- 가격은 2026-12-22에 [LangChain 공식 요금 페이지](https://www.langchain.com/pricing)에서 확인한 것이며 전 세계 USD로 청구됩니다. SaaS 요금제는 예고 없이 바뀔 수 있으므로 예산을 잡기 전에 실시간 페이지를 확인하시기 바랍니다.
-- Python 3.11 이상이 설치되어 있는지 확인합니다. langchain 1.x에 필요합니다.
-- run-langchain-with-local-ai
-- LangChain을 로컬 AI로 실행하려면 어떻게 하나요?
-- **LangChain은 langchain-ollama 패키지로 로컬 AI와 연동됩니다. 패키지를 설치하고, Ollama로 모델을 받은 뒤, ChatOllama가 그 모델을 가리키게 하면 클라우드 모델 API 키가 필요 없습니다.** LangChain은 로컬 모델을 다른 채팅 모델과 똑같이 다루므로 같은 체인, 리트리버, 에이전트를 그대로 쓸 수 있습니다.
-- `pip install -U langchain-ollama`로 통합 패키지를 설치합니다. langchain 1.x는 Python 3.11 이상이 필요합니다.
-- [Ollama](https://ollama.com)를 설치하고 도구 호출을 지원하는 모델을 받습니다. 예: `ollama pull gpt-oss:20b`(공식 통합 문서에서 사용하는 모델).
-- `ChatOllama(model="gpt-oss:20b", temperature=0)`로 모델을 만들고 다른 채팅 모델처럼 체인이나 `create_agent`에 전달합니다.
-- 에이전트에는 도구 호출이 필요합니다. 도구를 지원하는 모델에 `bind_tools()`를 사용하세요. 도구를 지원하지 않는 모델은 에이전트 루프를 구동할 수 없습니다.
-- 모델 요청은 클라우드 모델 제공업체가 아니라 내 컴퓨터의 Ollama 서버로 갑니다. LangSmith 트레이싱은 `LANGSMITH_TRACING`을 켠 경우에만 LangSmith로 데이터를 보내며, 호스팅형 벡터 저장소나 임베딩 API는 별도의 클라우드 의존성입니다.
-- from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
-- 코드는 [공식 ChatOllama 통합 페이지](https://docs.langchain.com/oss/python/integrations/chat/ollama)를 바탕으로 조정했습니다. 최신 모델 태그와 옵션은 해당 페이지를 확인하세요.
-- LangChain Inc.는 네 차례의 투자 유치를 발표했습니다. Benchmark가 이끈 1,000만 달러 시드 라운드(2023년 4월), Sequoia Capital이 이끈 2,500만 달러 시리즈 A(2024년 2월), IVP가 이끈 1억 2,500만 달러 시리즈 B(2025년 10월, 기업가치 12억 5천만 달러), CapitalG가 이끈 3억 달러 시리즈 C(2026년 11월, 기업가치 30억 달러)입니다.
-- GitHub는 langchain-ai/langchain 저장소의 최신 릴리스 태그로 langchain 1.7.1과 langchain-core 1.9.6(모두 2026-12-21), langgraph는 1.3.5(2026-12-18)를 표시합니다. 1.x 라인에는 1.0 릴리스와 함께 발표된 "2.0 이전까지 호환성을 깨는 변경 없음" 약속이 적용되며, langchain 1.x는 Python 3.11 이상이 필요합니다.
-- 네. GitHub의 langchain-ai/langchain 저장소는 MIT 라이선스이며 LangGraph도 오픈소스입니다. LangChain Inc.의 호스팅형 관측성·배포 플랫폼인 LangSmith는 별도의 상용 서비스입니다.
-- LangChain은 상업적으로 써도 무료인가요?
-- 네. MIT 라이선스는 저작권 및 라이선스 고지를 코드와 함께 유지하는 조건으로 프레임워크의 상업적 사용, 수정, 재배포를 무료로 허용합니다. 비용은 호출하는 모델 API, 직접 운영하는 인프라, 선택형 LangSmith 요금제에서 발생합니다.
-- LangSmith는 데이터를 어디에 저장하나요? EU 리전이 있나요?
-- LangChain의 리전 FAQ에는 LangSmith 클라우드 호스트로 미국(GCP, AWS, Azure), EU(GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)), APAC(GCP)가 나와 있습니다. 고객의 위치와 관계없이 지원되는 리전에 데이터를 호스팅할 수 있고, 가격과 약관은 모든 리전에서 같으며, 리전 간 이전은 지원되지 않는다고 설명합니다. 개인정보를 보내기 전에 LangChain의 데이터 처리 약관을 직접 검토하세요.
-- https://www.langchain.com/blog/series-c
-- LangChain Inc.의 시리즈 C 발표(2026년 11월 13일).
-- https://docs.langchain.com/langsmith/regions-faq
-- LangChain이 정리한 LangSmith 클라우드 리전, 호스트, 데이터 상주 관련 설명.
-- https://docs.langchain.com/oss/python/integrations/chat/ollama
-- Ollama가 제공하는 채팅 모델을 LangChain에서 쓰기 위한 공식 페이지.
-- https://docs.langchain.com/oss/python/releases/changelog
-- langchain과 langchain-core 릴리스 노트(Python 3.11 요구 사항 포함).
-- https://www.langchain.com/resources/langchain-vs-llamaindex
-- LangChain Inc.의 비교 글로, LangSmith가 지원하는 프레임워크를 포함합니다.
-
-## 2026-12-22 (vs origin/main)
-- Is LangChain free? Yes, the MIT framework is. Verified LangSmith pricing, funding, install steps and how to run it with local AI via Ollama.
-- Funding: $10M seed (2023), $25M Series A (2024), $125M Series B (2025) and $300M Series C (2026) at a $3 billion valuation
-- Latest releases (GitHub, 2026-12-21): langchain 1.7.1 and langchain-core 1.9.6
-- Run LangChain With Local AI
-- run-langchain-with-local-ai
-- LangChain Inc. has announced four funding rounds: a $10M seed (2023), a $25M Series A (2024), a $125M Series B (2025) and a $300M Series C (2026) at a $3 billion valuation
-- Local AI: the langchain-ollama package connects chains and agents to models that Ollama serves on your own machine
-- Latest GitHub releases: langchain 1.7.1 and langchain-core 1.9.6 (both 2026-12-21) and langgraph 1.3.5 (2026-12-18); the langchain repository was last pushed to on 2026-12-21; langchain 1.x requires Python 3.11 or newer
-- **Harrison Chase built LangChain, and LangChain Inc. is now a venture-backed company whose Series C raised $300 million at a $3 billion valuation.** The first version of the LangChain Python package was released on 24 October 2022 — one month before ChatGPT launched and pulled a wave of new develope
-- Benchmark led a $10 million seed round announced on 4 April 2023. On 15 February 2024, LangChain announced the general availability of LangSmith together with a $25 million Series A led by Sequoia Capital. On 20 October 2025, it announced a $125 million Series B led by IVP, alongside existing invest
-- $300M led by CapitalG at a $3B valuation
-- LangSmith keeps base traces for 14 days and extended traces for 180 days; moving traces to extended retention costs extra
-- LangSmith cloud regions: US (GCP, AWS, Azure), EU (GCP) and APAC (GCP); LangChain\'s regions FAQ states that prices are the same in every region and that moving a workspace between regions is not supported
-- LangSmith is not limited to LangChain code: LangChain Inc. says it also traces LlamaIndex, the OpenAI SDK, the Anthropic SDK and the Vercel AI SDK, plus custom code
-- Prices verified against [LangChain\'s official pricing page](https://www.langchain.com/pricing) on 2026-12-22 and billed in USD worldwide — check the live page before budgeting, since SaaS tiers change without much notice.
-- Check that Python 3.11 or newer is installed; langchain 1.x requires it.
-- run-langchain-with-local-ai
-- How Do You Run LangChain With Local AI?
-- **LangChain runs with local AI through the langchain-ollama package: install it, pull a model with Ollama, and point ChatOllama at it, with no cloud model API key.** The same chains, retrievers and agents work with a local model because LangChain treats it as another chat model.
-- Install the integration with `pip install -U langchain-ollama`; langchain 1.x requires Python 3.11 or newer.
-- Install [Ollama](https://ollama.com) and pull a model with tool-calling support, for example `ollama pull gpt-oss:20b`, the model used in the official integration docs.
-- Create the model with `ChatOllama(model="gpt-oss:20b", temperature=0)` and pass it to a chain or to `create_agent` like any other chat model.
-- Agents need tool calling: use `bind_tools()` with a tool-capable model, because a model without tool support cannot drive an agent loop.
-- Model requests then go to the Ollama server on your own machine instead of a cloud model provider; LangSmith tracing sends data to LangSmith only if you turn it on with `LANGSMITH_TRACING`, and a hosted vector store or embedding API is a separate cloud dependency.
-- from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
-- Code adapted from [the official ChatOllama integration page](https://docs.langchain.com/oss/python/integrations/chat/ollama); check it for the current model tags and options.
+- What is LangChain in plain terms?
+- LangChain is an open-source (MIT) framework for building applications on top of language models, with Python and JavaScript/TypeScript versions. A model on its own only answers from its training data; LangChain gives you standard building blocks to connect it to your own documents, tools and APIs: m
 - LangChain Inc. has announced four funding rounds: a $10 million seed round led by Benchmark (April 2023), a $25 million Series A led by Sequoia Capital (February 2024), a $125 million Series B led by IVP (October 2025) at a $1.25 billion valuation and a $300 million Series C led by CapitalG (Novembe
 - GitHub lists langchain 1.7.1 and langchain-core 1.9.6 (both 2026-12-21) as the latest release tags in the langchain-ai/langchain repository and 1.3.5 (2026-12-18) for langgraph. The 1.x line carries the commitment to no breaking changes until 2.0 that was announced with the 1.0 releases, and langcha
 - Is LangChain open source?
@@ -447,6 +53,8 @@
 - Release notes for langchain and langchain-core, including the Python 3.11 requirement.
 - https://www.langchain.com/resources/langchain-vs-llamaindex
 - LangChain Inc.\'s comparison, including the frameworks LangSmith supports.
+- [Letta Review: Memory, ADE, Pricing, Alternatives](/power-local-llm/letta-review) — a framework specialized around long-term agent memory, for teams whose main need is a single agent that remembers users across sessions rather than chaining or orchestrating steps.
+- LangChain ist eines der am weitesten verbreiteten Open-Source-Frameworks für Anwendungen auf Basis großer Sprachmodelle — Chains, Retrieval-Augmented Generation und, über das Schwesterprojekt LangGraph, zustandsbehaftete KI-Agenten. Seit Harrison Chase es im Oktober 2022 als Nebenprojekt veröffentli
 - Finanzierung: 10 Mio. $ Seed (2023), 25 Mio. $ Series A (2024), 125 Mio. $ Series B (2025) und 300 Mio. $ Series C (2026) bei einer Bewertung von 3 Mrd. $
 - Neueste Releases (GitHub, 2026-12-21): langchain 1.7.1 und langchain-core 1.9.6
 - LangChain mit lokaler KI betreiben
@@ -457,6 +65,8 @@
 - **Harrison Chase hat LangChain gebaut, und LangChain Inc. ist heute ein wagniskapitalfinanziertes Unternehmen, dessen Series C 300 Millionen $ bei einer Bewertung von 3 Milliarden $ einbrachte.** Die erste Version des LangChain-Python-Pakets erschien am 24. Oktober 2022 — einen Monat vor dem Start v
 - Benchmark führte eine Seed-Runde über 10 Millionen $, angekündigt am 4. April 2023. Am 15. Februar 2024 verkündete LangChain die allgemeine Verfügbarkeit von LangSmith zusammen mit einer von Sequoia Capital geführten Series A über 25 Millionen $. Am 20. Oktober 2025 folgte eine von IVP geführte Seri
 - 300 Mio. $ unter Führung von CapitalG bei 3 Mrd. $ Bewertung
+- Die MIT-Lizenz des Open-Source-Frameworks ändert sich nicht, unabhängig davon, wie viel Kapital LangChain Inc. einsammelt — Venture-Kapital finanziert die Entwicklung von LangSmith, einschließlich LangSmith Deployment (früher LangGraph Platform), nicht eine Bezahlschranke für die Kernbibliothek.
+- **Das LangChain-Framework selbst ist vollständig kostenlos — LangSmith, einschließlich LangSmith Deployment (früher LangGraph Platform), ist das kostenpflichtige Zusatzprodukt.** LangChain Inc. berechnet nichts für die Open-Source-Bibliothek; die Einnahmen stammen aus optionalen gehosteten Tools dru
 - LangSmith speichert Basis-Traces 14 Tage und erweiterte Traces 180 Tage; die Umstellung auf erweiterte Aufbewahrung kostet extra
 - LangSmith-Cloud-Regionen: USA (GCP, AWS, Azure), EU (GCP) und APAC (GCP); laut LangChains Regions-FAQ gelten in allen Regionen dieselben Preise, ein Wechsel eines Workspace zwischen Regionen wird nicht unterstützt
 - LangSmith ist nicht auf LangChain-Code beschränkt: Laut LangChain Inc. erfasst es auch LlamaIndex, das OpenAI SDK, das Anthropic SDK und das Vercel AI SDK sowie eigenen Code
@@ -472,6 +82,8 @@
 - Modellanfragen gehen dann an den Ollama-Server auf Ihrem eigenen Rechner statt an einen Cloud-Modellanbieter; LangSmith-Tracing sendet nur Daten an LangSmith, wenn Sie es mit `LANGSMITH_TRACING` einschalten, und ein gehosteter Vektorspeicher oder eine Embedding-API ist eine eigene Cloud-Abhängigkeit
 - from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
 - Code angepasst von [der offiziellen ChatOllama-Integrationsseite](https://docs.langchain.com/oss/python/integrations/chat/ollama); aktuelle Modell-Tags und Optionen stehen dort.
+- Was ist LangChain in einfachen Worten?
+- LangChain ist ein quelloffenes Framework (MIT-Lizenz) zum Bauen von Anwendungen auf Basis von Sprachmodellen, mit Versionen für Python und JavaScript/TypeScript. Ein Modell allein antwortet nur aus seinen Trainingsdaten; LangChain liefert Standardbausteine, um es mit eigenen Dokumenten, Tools und AP
 - LangChain Inc. hat vier Finanzierungsrunden angekündigt: eine Seed-Runde über 10 Millionen $ unter Führung von Benchmark (April 2023), eine Series A über 25 Millionen $ unter Führung von Sequoia Capital (Februar 2024), eine Series B über 125 Millionen $ unter Führung von IVP (Oktober 2025) bei einer
 - GitHub listet langchain 1.7.1 und langchain-core 1.9.6 (beide 2026-12-21) als neueste Release-Tags im Repository langchain-ai/langchain sowie 1.3.5 (2026-12-18) für langgraph. Die 1.x-Linie trägt die mit den 1.0-Releases angekündigte Zusage, bis 2.0 keine Breaking Changes einzuführen; langchain 1.x 
 - Ist LangChain Open Source?
@@ -494,6 +106,9 @@
 - Release Notes zu langchain und langchain-core, einschließlich der Python-3.11-Anforderung.
 - https://www.langchain.com/resources/langchain-vs-llamaindex
 - Vergleich von LangChain Inc., einschließlich der von LangSmith unterstützten Frameworks.
+- [Letta-Rezension: Gedächtnis, ADE, Preise, Alternativen](/de/power-local-llm/letta-review) — ein auf langfristiges Agenten-Gedächtnis spezialisiertes Framework, für Teams, deren Hauptbedarf ein einzelner Agent ist, der sich über Sitzungen hinweg an Nutzer erinnert, statt Schritte zu verketten oder z
+- [SuperAGI-Rezension: Funktionen, Preise, Wartungsstatus](/de/power-local-llm/superagi-review) — ein GUI-basiertes autonomes Agenten-Framework aus derselben Welle von 2023, für Teams, die eine codebasierte, aktiv gepflegte Alternative dagegen abwägen.
+- LangChain est l'un des frameworks open source les plus utilisés pour construire des applications au-dessus de grands modèles de langage — chaînes, génération augmentée par récupération (RAG) et, via son projet frère LangGraph, agents IA à état persistant. Depuis que Harrison Chase l'a publié comme p
 - Financement : seed de 10 M$ (2023), série A de 25 M$ (2024), série B de 125 M$ (2025) et série C de 300 M$ (2026) pour une valorisation de 3 Md$
 - Dernières releases (GitHub, 2026-12-21) : langchain 1.7.1 et langchain-core 1.9.6
 - Utiliser LangChain avec une IA locale
@@ -504,6 +119,9 @@
 - **Harrison Chase a créé LangChain, et LangChain Inc. est aujourd\'hui une entreprise financée par du capital-risque dont la série C a levé 300 millions de dollars pour une valorisation de 3 milliards.** La première version du paquet Python LangChain est sortie le 24 octobre 2022, un mois avant le la
 - Benchmark a mené un tour de seed de 10 millions de dollars annoncé le 4 avril 2023. Le 15 février 2024, LangChain a annoncé la disponibilité générale de LangSmith ainsi qu\'une série A de 25 millions de dollars menée par Sequoia Capital. Le 20 octobre 2025, elle a annoncé une série B de 125 millions
 - 300 M$ menés par CapitalG, valorisation de 3 Md$
+- La licence MIT du framework open source ne change pas, quel que soit le montant levé par LangChain Inc. — le capital-risque finance le développement de LangSmith, y compris LangSmith Deployment (anciennement LangGraph Platform), pas une barrière payante sur la bibliothèque principale.
+- LangGraph : un framework de plus bas niveau, basé sur des graphes, pour les agents qui ont besoin d'un état explicite, de cycles ou de points de contrôle homme-dans-la-boucle — tous les agents n'en ont pas besoin, mais les agents en production avec des tentatives ou des étapes d'approbation en ont g
+- **Le framework LangChain lui-même est entièrement gratuit — LangSmith, y compris LangSmith Deployment (anciennement LangGraph Platform), est le produit payant en option.** LangChain Inc. ne facture rien pour la bibliothèque open source ; ses revenus proviennent d'outils hébergés optionnels construit
 - LangSmith conserve les traces de base 14 jours et les traces étendues 180 jours ; passer à la rétention étendue est payant
 - Régions cloud de LangSmith : États-Unis (GCP, AWS, Azure), UE (GCP) et APAC (GCP) ; la FAQ des régions de LangChain indique que les prix sont identiques partout et qu\'un workspace ne peut pas être migré d\'une région à l\'autre
 - LangSmith ne se limite pas au code LangChain : selon LangChain Inc., il trace aussi LlamaIndex, le SDK OpenAI, le SDK Anthropic et le SDK Vercel AI, ainsi que du code maison
@@ -519,6 +137,8 @@
 - Les requêtes au modèle vont alors au serveur Ollama de votre propre machine plutôt qu\'à un fournisseur cloud ; le traçage LangSmith n\'envoie des données à LangSmith que si vous l\'activez avec `LANGSMITH_TRACING`, et un magasin vectoriel ou une API d\'embeddings hébergés restent une dépendance clo
 - from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
 - Code adapté de [la page officielle d\'intégration ChatOllama](https://docs.langchain.com/oss/python/integrations/chat/ollama) ; consultez-la pour les tags de modèles et options à jour.
+- Qu\'est-ce que LangChain, en termes simples ?
+- LangChain est un framework open source (licence MIT) pour construire des applications fondées sur des modèles de langage, avec des versions Python et JavaScript/TypeScript. Un modèle seul ne répond qu\'à partir de ses données d\'entraînement ; LangChain fournit des briques standard pour le relier à 
 - LangChain Inc. a annoncé quatre levées de fonds : un seed de 10 millions de dollars mené par Benchmark (avril 2023), une série A de 25 millions de dollars menée par Sequoia Capital (février 2024), une série B de 125 millions de dollars menée par IVP (octobre 2025) pour une valorisation de 1,25 milli
 - GitHub liste langchain 1.7.1 et langchain-core 1.9.6 (toutes deux le 2026-12-21) comme derniers tags de release du dépôt langchain-ai/langchain, et 1.3.5 (2026-12-18) pour langgraph. La ligne 1.x porte l\'engagement de ne pas introduire de changements cassants avant la 2.0, annoncé avec les releases
 - LangChain est-il open source ?
@@ -542,6 +162,9 @@
 - Notes de version de langchain et langchain-core, dont l\'exigence de Python 3.11.
 - https://www.langchain.com/resources/langchain-vs-llamaindex
 - Comparaison de LangChain Inc., avec les frameworks pris en charge par LangSmith.
+- [Letta : mémoire, ADE, tarifs, alternatives](/fr/power-local-llm/letta-review) — un framework spécialisé dans la mémoire à long terme des agents, pour les équipes dont le besoin principal est un agent unique qui se souvient des utilisateurs d\'une session à l\'autre plutôt que d\'enchaîner ou d\'orc
+- [SuperAGI : fonctionnalités, prix, statut de maintenance](/fr/power-local-llm/superagi-review) — un framework d\'agents autonomes à interface graphique issu de la même vague de 2023, pour les équipes qui comparent une alternative orientée code et activement maintenue.
+- LangChainは、大規模言語モデル上でアプリケーションを構築するための、最も広く採用されているオープンソースフレームワークの1つです。チェーン、検索拡張生成（RAG）、そして姉妹プロジェクトLangGraphによるステートフルなAIエージェントをカバーします。Harrison Chase氏が2022年10月に個人プロジェクトとして公開して以来、ベンチャー出資を受けるLangChain Inc.へと成長し、これまでに4回の資金調達を発表しており、直近は2026年11月のシリーズCで3億ドルです。コアライブラリ自体はMITライセンスのもと無料のままです。
 - LangChainとは?MITライセンスの無料フレームワークです。LangSmithの料金、資金調達、インストール手順、Ollamaでローカルに動かす方法を確認済みの情報で解説します。
 - 資金調達:シード1,000万ドル(2023年)、シリーズA 2,500万ドル(2024年)、シリーズB 1億2,500万ドル(2025年)、シリーズC 3億ドル(2026年、評価額30億ドル)
 - 最新リリース(GitHub、2026-12-21):langchain 1.7.1、langchain-core 1.9.6
@@ -551,6 +174,8 @@
 - 最新のGitHubリリース:langchain 1.7.1とlangchain-core 1.9.6(いずれも2026-12-21)、langgraph 1.3.5(2026-12-18)。langchainリポジトリへの最終プッシュは2026-12-21です。langchain 1.xにはPython 3.11以降が必要です
 - **Harrison ChaseがLangChainを作り、LangChain Inc.は現在ベンチャー支援企業で、シリーズCで3億ドルを評価額30億ドルで調達しました。** LangChainのPythonパッケージの最初のバージョンは2022年10月24日に公開されました。ChatGPTの公開の1か月前で、その後LLMアプリ向けツールに多くの新しい開発者が流れ込みました。
 - Benchmarkが主導した1,000万ドルのシードラウンドは2023年4月4日に発表されました。2024年2月15日には、LangSmithの一般提供開始と、Sequoia Capitalが主導する2,500万ドルのシリーズAが発表されました。2025年10月20日には、IVPが主導する1億2,500万ドルのシリーズBが発表され、既存投資家のSequoia、Benchmark、Amplifyと新規投資家のCapitalG、Sapphire Venturesが参加し、評価額は12.5億ドルでした。2026年11月13日には、CapitalGが主導する3億ドルのシリーズCが発表され、新規投資家の
+- オープンソースフレームワークのMITライセンスは、LangChain Inc.の調達額に関わらず変わりません——ベンチャー資金はLangSmith(LangSmith Deployment、旧LangGraph Platformを含む)の開発費に充てられており、コアライブラリの有料化には使われていません。
+- **LangChainフレームワーク自体は完全に無料です——有料オプションはLangSmith(LangSmith Deployment、旧LangGraph Platformを含む)です。** LangChain Inc.はオープンソースライブラリに課金しておらず、収益はその周辺にあるオプションのホスティング型ツールから得ています。
 - LangSmithはベーストレースを14日間、拡張トレースを180日間保持します。拡張保持への切り替えは追加料金です
 - LangSmithのクラウドリージョン:米国(GCP、AWS、Azure)、EU(GCP)、APAC(GCP)。LangChainのリージョンFAQによると、料金はどのリージョンでも同じで、ワークスペースのリージョン間移行はサポートされていません
 - LangSmithはLangChainのコードに限定されません。LangChain Inc.によると、LlamaIndex、OpenAI SDK、Anthropic SDK、Vercel AI SDK、独自コードもトレースできます
@@ -565,12 +190,14 @@
 - モデルへのリクエストは、クラウドのモデルプロバイダーではなく、自分のマシン上のOllamaサーバーに送られます。LangSmithのトレースは`LANGSMITH_TRACING`を有効にした場合のみLangSmithにデータを送り、ホスト型のベクトルストアや埋め込みAPIは別のクラウド依存になります。
 - from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
 - コードは[公式のChatOllama統合ページ](https://docs.langchain.com/oss/python/integrations/chat/ollama)を基に調整しています。最新のモデルタグとオプションは同ページを確認してください。
+- LangChainは、言語モデルを使ったアプリケーションを作るためのオープンソース(MITライセンス)のフレームワークで、PythonとJavaScript/TypeScript向けがあります。モデル単体では学習データの範囲でしか答えられませんが、LangChainはモデル接続、プロンプトテンプレート、出力パーサー、検索(リトリーバル)、エージェントといった標準部品を提供し、自分のドキュメントやツール、APIにモデルをつなげられます。`create_agent`関数はLangGraphランタイム上で動き、LangSmithはトレースと評価のための別の商用アドオンです。
 - LangChain Inc.は4回の資金調達を発表しています。Benchmark主導の1,000万ドルのシードラウンド(2023年4月)、Sequoia Capital主導の2,500万ドルのシリーズA(2024年2月)、IVP主導の1億2,500万ドルのシリーズB(2025年10月、評価額12.5億ドル)、CapitalG主導の3億ドルのシリーズC(2026年11月、評価額30億ドル)です。
+- はい。LangChainは専用のパートナーパッケージを通じて、Ollamaやllama.cppといったローカルモデルランナーと統合されており、チェーンやエージェントはクラウドプロバイダーの代わりに、あるいは並行して、ローカルでホストされたモデルを呼び出せます。
 - GitHubでは、langchain-ai/langchainリポジトリの最新リリースタグとしてlangchain 1.7.1とlangchain-core 1.9.6(いずれも2026-12-21)、langgraphは1.3.5(2026-12-18)が表示されています。1.xラインには、1.0リリースと同時に発表された「2.0まで破壊的変更を行わない」という約束があり、langchain 1.xにはPython 3.11以降が必要です。
 - はい。GitHubのlangchain-ai/langchainリポジトリはMITライセンスで、LangGraphもオープンソースです。LangChain Inc.のホスト型オブザーバビリティ/デプロイ基盤であるLangSmithは、別の商用サービスです。
 - はい。MITライセンスにより、著作権表示とライセンス表示をコードに残せば、フレームワークの商用利用、改変、再配布が無償で認められます。費用は、呼び出すモデルAPI、自前のインフラ、任意のLangSmithプランから発生します。
 - LangSmithのデータはどこに保存されますか?EUリージョンはありますか?
-- LangChainのリージョンFAQには、LangSmithのクラウドホストとして米国(GCP、AWS、Azure)、EU(GCP、[eu.smith.langchain.com](https://eu.smith.langchain.com))、APAC(GCP)が記載されています。顧客の所在地に関係なく、対応リージョンにデータをホストでき、料金と規約はどのリージョンでも同じで、リージョン間の移行はサポートされないと説明されています。個人データを送る前に、LangChainのデータ処理条件をご自身で確認してください。
+- LangChainのリージョンFAQには、LangSmithのクラウドホストとして米国(GCP、AWS、Azure)、EU(GCP、[eu.smith.langchain.com](https://eu.smith.langchain.com))、APAC(GCP)が記載されています。顧客の所在地に関係なく、対応リージョンにデータをホストでき、料金と規約はどのリージョンでも同じで、リージョン間の移行はサポートされないと説明されています。アカウントがEUリージョンにある場合、LangChainのトレース用ドキュメントでは`LANGSMITH_ENDPOINT`を`https://eu.api.s
 - LangChainのPythonパッケージの最初のバージョンは、2022年10月24日にHarrison Chaseによって公開されました。2024年1月にLangChain 0.1.0が続き、2025年10月にLangChain 1.0とLangGraph 1.0が一般提供(GA)に到達しました。
 - https://www.langchain.com/blog/series-c
 - LangChain Inc.によるシリーズCの発表(2026年11月13日)。
@@ -582,6 +209,9 @@
 - langchainとlangchain-coreのリリースノート。Python 3.11の要件を含みます。
 - https://www.langchain.com/resources/langchain-vs-llamaindex
 - LangChain Inc.による比較。LangSmithが対応するフレームワークを含みます。
+- [Letta徹底レビュー: 記憶・ADE・料金・代替ツール](/ja/power-local-llm/letta-review) — エージェントの長期記憶に特化したフレームワーク。ステップの連鎖やオーケストレーションよりも、セッションをまたいでユーザーを覚える単一のエージェントが主な目的のチーム向けです。
+- [SuperAGIレビュー：機能、料金、メンテナンス状況](/ja/power-local-llm/superagi-review) — 2023年の同じ波に登場したGUIベースの自律エージェントフレームワーク。コードファーストで活発にメンテナンスされている代替と比べたいチーム向けです。
+- LangChain 是构建基于大语言模型的应用程序中采用最广泛的开源框架之一——涵盖链式调用、检索增强生成（RAG），以及通过姊妹项目 LangGraph 实现的有状态 AI 智能体。自 Harrison Chase 于 2022 年 10 月以个人项目形式发布以来，它已发展为一家获得风险投资的公司 LangChain Inc.，并已宣布四轮融资，最近一轮是 2026 年 11 月的 3 亿美元 C 轮，而核心代码库本身仍在 MIT 许可证下免费提供。
 - 融资：1000 万美元种子轮（2023）、2500 万美元 A 轮（2024）、1.25 亿美元 B 轮（2025）和 3 亿美元 C 轮（2026，估值 30 亿美元）
 - 最新发布（GitHub，2026-12-21）：langchain 1.7.1 和 langchain-core 1.9.6
 - run-langchain-with-local-ai
@@ -591,6 +221,8 @@
 - **Harrison Chase 创建了 LangChain，LangChain Inc. 如今是一家有风险投资支持的公司，其 C 轮以 30 亿美元估值融资 3 亿美元。** LangChain Python 包的第一个版本发布于 2022 年 10 月 24 日，比 ChatGPT 上线早一个月，之后一大批新开发者涌向 LLM 应用工具。
 - Benchmark 领投的 1000 万美元种子轮于 2023 年 4 月 4 日公布。2024 年 2 月 15 日，LangChain 宣布 LangSmith 正式发布（GA），同时宣布由 Sequoia Capital 领投的 2500 万美元 A 轮。2025 年 10 月 20 日，它宣布由 IVP 领投的 1.25 亿美元 B 轮，现有投资者 Sequoia、Benchmark 和 Amplify 以及新投资者 CapitalG 和 Sapphire Ventures 参与，估值为 12.5 亿美元。2026 年 11 月 13 日，它宣布由 CapitalG 领投的 3 亿美元
 - CapitalG 领投 3 亿美元，估值 30 亿美元
+- 无论 LangChain Inc. 融资多少，开源框架的 MIT 许可证都不会改变——风险投资资金用于 LangSmith（包括 LangSmith Deployment，即原 LangGraph Platform）的开发，而不是给核心库设置付费门槛。
+- **LangChain 框架本身完全免费——LangSmith（包括 LangSmith Deployment，即原 LangGraph Platform）才是付费的附加产品。** LangChain Inc. 不对开源库收费，其收入来自围绕框架构建的可选托管工具。
 - LangSmith 的基础 trace 保留 14 天，扩展 trace 保留 180 天；改用扩展保留需要额外付费
 - LangSmith 云区域：美国（GCP、AWS、Azure）、欧盟（GCP）和亚太（GCP）；LangChain 的区域 FAQ 称各区域价格相同，且不支持在区域之间迁移工作区
 - LangSmith 不限于 LangChain 代码：LangChain Inc. 表示它也可追踪 LlamaIndex、OpenAI SDK、Anthropic SDK 和 Vercel AI SDK 以及自定义代码
@@ -605,12 +237,13 @@
 - 模型请求会发往你自己机器上的 Ollama 服务器，而不是云端模型提供商；只有用 `LANGSMITH_TRACING` 开启后，LangSmith 追踪才会向 LangSmith 发送数据，托管的向量库或嵌入 API 则是另一项云端依赖。
 - from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
 - 代码改编自[官方 ChatOllama 集成页面](https://docs.langchain.com/oss/python/integrations/chat/ollama)；最新的模型标签和选项请以该页面为准。
+- LangChain 是用于构建基于语言模型的应用的开源框架（MIT 许可证），提供 Python 和 JavaScript/TypeScript 版本。模型本身只能根据训练数据作答；LangChain 提供标准构件，把模型连接到你自己的文档、工具和 API：模型连接、提示词模板、输出解析器、检索和智能体。其 `create_agent` 函数运行在 LangGraph 运行时之上，LangSmith 则是用于追踪和评估的独立商业附加服务。
 - LangChain Inc. 已宣布四轮融资：Benchmark 领投的 1000 万美元种子轮（2023 年 4 月）、Sequoia Capital 领投的 2500 万美元 A 轮（2024 年 2 月）、IVP 领投的 1.25 亿美元 B 轮（2025 年 10 月，估值 12.5 亿美元），以及 CapitalG 领投的 3 亿美元 C 轮（2026 年 11 月，估值 30 亿美元）。
 - GitHub 将 langchain 1.7.1 和 langchain-core 1.9.6（均为 2026-12-21）列为 langchain-ai/langchain 仓库的最新 release 标签，langgraph 为 1.3.5（2026-12-18）。1.x 系列延续了随 1.0 发布时宣布的承诺：在 2.0 之前不引入破坏性变更；langchain 1.x 需要 Python 3.11 或更高版本。
 - 是。GitHub 上的 langchain-ai/langchain 仓库采用 MIT 许可证，LangGraph 同样是开源的。LangChain Inc. 的托管可观测性与部署平台 LangSmith 是一项独立的商业服务。
 - 可以。MIT 许可证允许免费商用、修改和再分发该框架，前提是代码中保留版权和许可声明。费用来自你调用的模型 API、自己的基础设施以及可选的 LangSmith 套餐。
 - LangSmith 的数据存储在哪里，有欧盟区域吗？
-- LangChain 的区域 FAQ 列出了 LangSmith 云主机：美国（GCP、AWS 和 Azure）、欧盟（GCP，[eu.smith.langchain.com](https://eu.smith.langchain.com)）和亚太（GCP）。它说明无论客户位于何处，都可以把数据托管在受支持的区域，各区域价格和条款相同，且不支持区域之间的迁移。发送个人数据之前，请自行查阅 LangChain 的数据处理条款。
+- LangChain 的区域 FAQ 列出了 LangSmith 云主机：美国（GCP、AWS 和 Azure）、欧盟（GCP，[eu.smith.langchain.com](https://eu.smith.langchain.com)）和亚太（GCP）。它说明无论客户位于何处，都可以把数据托管在受支持的区域，各区域价格和条款相同，且不支持区域之间的迁移。如果你的账户位于欧盟区域，LangChain 的追踪文档要求把 `LANGSMITH_ENDPOINT` 设为 `https://eu.api.smith.langchain.com`；否则 API 密钥不会被识别，请求会认证失败。发送个人
 - LangChain Python 包的第一个版本由 Harrison Chase 于 2022 年 10 月 24 日发布。LangChain 0.1.0 于 2024 年 1 月发布，LangChain 1.0 和 LangGraph 1.0 于 2025 年 10 月达到正式发布（GA）。
 - https://www.langchain.com/blog/series-c
 - LangChain Inc. 发布的 C 轮融资公告（2026 年 11 月 13 日）。
@@ -623,6 +256,9 @@
 - https://www.langchain.com/resources/langchain-vs-llamaindex
 - LangChain 与 LlamaIndex 对比
 - LangChain Inc. 的对比，包括 LangSmith 支持的框架。
+- [Letta评测：记忆、ADE、定价与替代方案](/zh/power-local-llm/letta-review) — 专注于智能体长期记忆的框架，适合主要需求是让单个智能体跨会话记住用户、而非串联或编排步骤的团队。
+- [SuperAGI 评测：功能、价格、维护现状](/zh/power-local-llm/superagi-review) — 同样出自 2023 年那一波的基于图形界面的自主智能体框架，适合正在把代码优先、持续维护的替代方案与之比较的团队。
+- LangChain es uno de los frameworks de código abierto más adoptados para construir aplicaciones sobre grandes modelos de lenguaje — cadenas, generación aumentada por recuperación (RAG) y, a través de su proyecto hermano LangGraph, agentes de IA con estado. Desde que Harrison Chase lo publicó como pro
 - Financiación: 10 M$ de seed (2023), 25 M$ de serie A (2024), 125 M$ de serie B (2025) y 300 M$ de serie C (2026) con una valoración de 3.000 M$
 - Últimas releases (GitHub, 2026-12-21): langchain 1.7.1 y langchain-core 1.9.6
 - Usar LangChain con IA local
@@ -630,9 +266,11 @@
 - LangChain Inc. ha anunciado cuatro rondas de financiación: 10 M$ de seed (2023), 25 M$ de serie A (2024), 125 M$ de serie B (2025) y 300 M$ de serie C (2026) con una valoración de 3.000 M$
 - IA local: el paquete langchain-ollama conecta cadenas y agentes con modelos que Ollama sirve en tu propio equipo
 - Últimas releases de GitHub: langchain 1.7.1 y langchain-core 1.9.6 (ambas del 2026-12-21) y langgraph 1.3.5 (2026-12-18); el repositorio langchain recibió su último push el 2026-12-21; langchain 1.x requiere Python 3.11 o superior
-- **Harrison Chase creó LangChain, y LangChain Inc. es hoy una empresa respaldada por capital riesgo cuya serie C recaudó 300 millones de dólares con una valoración de 3.000 millones.** La primera versión del paquete de Python de LangChain se publicó el 24 de octubre de 2022, un mes antes del lanzamie
+- **Harrison Chase creó LangChain, y LangChain Inc. es hoy una empresa respaldada por capital de riesgo cuya serie C recaudó 300 millones de dólares con una valoración de 3.000 millones.** La primera versión del paquete de Python de LangChain se publicó el 24 de octubre de 2022, un mes antes del lanza
 - Benchmark lideró una ronda seed de 10 millones de dólares anunciada el 4 de abril de 2023. El 15 de febrero de 2024, LangChain anunció la disponibilidad general de LangSmith junto con una serie A de 25 millones de dólares liderada por Sequoia Capital. El 20 de octubre de 2025 anunció una serie B de 
 - 300M$ liderados por CapitalG con valoración de 3.000M$
+- La licencia MIT del framework de código abierto no cambia sin importar cuánto capital recaude LangChain Inc. — el capital de riesgo financia el desarrollo de LangSmith, incluido LangSmith Deployment (antes LangGraph Platform), no una barrera de pago sobre la biblioteca principal.
+- **El framework LangChain en sí es totalmente gratuito — LangSmith, incluido LangSmith Deployment (antes LangGraph Platform), es el producto de pago opcional.** LangChain Inc. no cobra por la biblioteca de código abierto; sus ingresos provienen de herramientas alojadas opcionales construidas alrededo
 - LangSmith conserva las trazas base 14 días y las trazas extendidas 180 días; pasar a retención extendida cuesta extra
 - Regiones cloud de LangSmith: EE. UU. (GCP, AWS, Azure), UE (GCP) y APAC (GCP); la FAQ de regiones de LangChain indica que los precios son iguales en todas y que no se admite migrar un workspace entre regiones
 - LangSmith no se limita al código de LangChain: según LangChain Inc., también traza LlamaIndex, el SDK de OpenAI, el SDK de Anthropic y el SDK de Vercel AI, además de código propio
@@ -648,6 +286,8 @@
 - Las solicitudes al modelo van entonces al servidor de Ollama de tu propio equipo en lugar de a un proveedor en la nube; el rastreo de LangSmith solo envía datos a LangSmith si lo activas con `LANGSMITH_TRACING`, y un almacén vectorial o una API de embeddings alojados son una dependencia de nube apar
 - from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
 - Código adaptado de [la página oficial de la integración ChatOllama](https://docs.langchain.com/oss/python/integrations/chat/ollama); consúltala para ver las etiquetas de modelo y opciones actuales.
+- ¿Qué es LangChain, en palabras sencillas?
+- LangChain es un framework de código abierto (licencia MIT) para crear aplicaciones basadas en modelos de lenguaje, con versiones para Python y JavaScript/TypeScript. Un modelo por sí solo únicamente responde con sus datos de entrenamiento; LangChain ofrece bloques estándar para conectarlo con tus pr
 - LangChain Inc. ha anunciado cuatro rondas de financiación: una ronda seed de 10 millones de dólares liderada por Benchmark (abril de 2023), una serie A de 25 millones liderada por Sequoia Capital (febrero de 2024), una serie B de 125 millones liderada por IVP (octubre de 2025) con una valoración de 
 - GitHub lista langchain 1.7.1 y langchain-core 1.9.6 (ambas del 2026-12-21) como las últimas etiquetas de release del repositorio langchain-ai/langchain, y 1.3.5 (2026-12-18) para langgraph. La línea 1.x mantiene el compromiso de no introducir cambios incompatibles hasta la 2.0 anunciado con las rele
 - ¿LangChain es de código abierto?
@@ -672,21 +312,32 @@
 - https://www.langchain.com/resources/langchain-vs-llamaindex
 - LangChain frente a LlamaIndex
 - Comparación de LangChain Inc., con los frameworks que admite LangSmith.
+- [Letta: memoria, ADE, precios y alternativas](/es/power-local-llm/letta-review) — un framework especializado en la memoria a largo plazo de los agentes, para equipos cuya necesidad principal es un único agente que recuerde a los usuarios entre sesiones en lugar de encadenar u orquestar pasos.
+- [SuperAGI: Funciones, Precios, ¿Sigue Mantenido?](/es/power-local-llm/superagi-review) — un framework de agentes autónomos con interfaz gráfica de la misma ola de 2023, para equipos que sopesan una alternativa orientada al código y mantenida activamente.
+- LangChain é um dos frameworks de código aberto mais adotados para construir aplicações sobre grandes modelos de linguagem — chains, geração aumentada por recuperação (RAG) e, por meio do projeto irmão LangGraph, agentes de IA com estado. Desde que Harrison Chase o publicou como projeto pessoal em ou
 - Financiamento: US$ 10 milhões de seed (2023), US$ 25 milhões de série A (2024), US$ 125 milhões de série B (2025) e US$ 300 milhões de série C (2026) com avaliação de US$ 3 bilhões
+- Licença: MIT — gratuita, permissiva, pode ser auto-hospedada
 - Últimas releases (GitHub, 2026-12-21): langchain 1.7.1 e langchain-core 1.9.6
 - Usar o LangChain com IA local
 - run-langchain-with-local-ai
+- Licença MIT — totalmente gratuita para usar, modificar e auto-hospedar, sem limites de uso no framework em si
 - A LangChain Inc. anunciou quatro rodadas de financiamento: US$ 10 milhões de seed (2023), US$ 25 milhões de série A (2024), US$ 125 milhões de série B (2025) e US$ 300 milhões de série C (2026) com avaliação de US$ 3 bilhões
 - IA local: o pacote langchain-ollama conecta chains e agentes a modelos que o Ollama serve na sua própria máquina
 - Últimas releases do GitHub: langchain 1.7.1 e langchain-core 1.9.6 (ambas de 2026-12-21) e langgraph 1.3.5 (2026-12-18); o repositório langchain recebeu o último push em 2026-12-21; o langchain 1.x exige Python 3.11 ou mais recente
 - **Harrison Chase criou o LangChain, e a LangChain Inc. é hoje uma empresa apoiada por capital de risco cuja série C captou US$ 300 milhões com avaliação de US$ 3 bilhões.** A primeira versão do pacote Python do LangChain foi lançada em 24 de outubro de 2022, um mês antes do lançamento do ChatGPT, qu
 - A Benchmark liderou uma rodada seed de US$ 10 milhões anunciada em 4 de abril de 2023. Em 15 de fevereiro de 2024, a LangChain anunciou a disponibilidade geral do LangSmith junto com uma série A de US$ 25 milhões liderada pela Sequoia Capital. Em 20 de outubro de 2025, anunciou uma série B de US$ 12
 - US$ 300M liderados pela CapitalG, avaliação de US$ 3 bi
+- A licença MIT do framework de código aberto não muda independentemente de quanto capital a LangChain Inc. capte — o capital de risco financia o desenvolvimento do LangSmith, incluindo o LangSmith Deployment (antes LangGraph Platform), não uma barreira de pagamento sobre a biblioteca principal.
+- **O framework LangChain em si é totalmente gratuito — LangSmith, incluindo o LangSmith Deployment (antes LangGraph Platform), é o produto pago opcional.** A LangChain Inc. não cobra pela biblioteca de código aberto; sua receita vem de ferramentas hospedadas opcionais construídas ao redor dela.
+- LangChain (o framework): gratuito para sempre sob licença MIT, seja auto-hospedado, usado comercialmente ou modificado
+- LangSmith Enterprise: preço personalizado, com opções adicionais de implantação auto-hospedada e híbrida
 - O LangSmith mantém traces básicos por 14 dias e traces estendidos por 180 dias; passar para a retenção estendida custa extra
 - Regiões de nuvem do LangSmith: EUA (GCP, AWS, Azure), UE (GCP) e APAC (GCP); o FAQ de regiões da LangChain diz que os preços são iguais em todas e que não há suporte para migrar um workspace entre regiões
 - O LangSmith não se limita ao código LangChain: segundo a LangChain Inc., ele também rastreia LlamaIndex, o SDK da OpenAI, o SDK da Anthropic e o SDK da Vercel AI, além de código próprio
+- Auto-hospedado/híbrido, conformidade
 - Preços verificados em 2026-12-22 na [página oficial de preços da LangChain](https://www.langchain.com/pricing) e cobrados em USD no mundo todo — consulte a página atual antes de orçar, pois os planos SaaS mudam sem muito aviso.
 - Confirme que o Python 3.11 ou mais recente está instalado; o langchain 1.x exige essa versão.
+- Opcionalmente, cadastre-se no [LangSmith](https://smith.langchain.com) e defina `LANGSMITH_TRACING=true` junto com uma `LANGSMITH_API_KEY` para ver os traces de cada execução de chain ou agente sem alterar o código da aplicação.
 - run-langchain-with-local-ai
 - Como usar o LangChain com IA local?
 - **O LangChain funciona com IA local pelo pacote langchain-ollama: instale-o, baixe um modelo com o Ollama e aponte o ChatOllama para ele, sem chave de API de um provedor de modelos na nuvem.** As mesmas chains, retrievers e agentes funcionam com um modelo local, porque o LangChain o trata como qualq
@@ -697,7 +348,11 @@
 - As requisições ao modelo vão então para o servidor Ollama na sua própria máquina, e não para um provedor na nuvem; o rastreamento do LangSmith só envia dados ao LangSmith se você o ativar com `LANGSMITH_TRACING`, e um armazenamento vetorial ou uma API de embeddings hospedados são uma dependência de 
 - from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
 - Código adaptado da [página oficial da integração ChatOllama](https://docs.langchain.com/oss/python/integrations/chat/ollama); consulte-a para ver as tags de modelo e opções atuais.
+- O que é o LangChain, em palavras simples?
+- O LangChain é um framework de código aberto (licença MIT) para criar aplicações baseadas em modelos de linguagem, com versões para Python e JavaScript/TypeScript. Um modelo sozinho só responde com base nos dados de treinamento; o LangChain oferece blocos padrão para conectá-lo aos seus próprios docu
 - A LangChain Inc. anunciou quatro rodadas de financiamento: uma rodada seed de US$ 10 milhões liderada pela Benchmark (abril de 2023), uma série A de US$ 25 milhões liderada pela Sequoia Capital (fevereiro de 2024), uma série B de US$ 125 milhões liderada pela IVP (outubro de 2025) com avaliação de U
+- O plano Developer é gratuito para um assento, com até 5.000 traces básicos por mês. O plano Plus custa US$ 39 por assento por mês, com até 10.000 traces básicos incluídos. O preço Enterprise é personalizado e adiciona implantação auto-hospedada/híbrida.
+- Posso rodar o LangChain com modelos locais auto-hospedados em vez de uma API na nuvem?
 - O GitHub lista langchain 1.7.1 e langchain-core 1.9.6 (ambas de 2026-12-21) como as últimas tags de release do repositório langchain-ai/langchain, e 1.3.5 (2026-12-18) para o langgraph. A linha 1.x traz o compromisso de não introduzir mudanças incompatíveis até a 2.0, anunciado com as releases 1.0; 
 - O LangChain é de código aberto?
 - Sim. O repositório langchain-ai/langchain no GitHub tem licença MIT, e o LangGraph também é de código aberto. O LangSmith, plataforma hospedada de observabilidade e implantação da LangChain Inc., é um serviço comercial separado.
@@ -720,6 +375,9 @@
 - Notas de versão de langchain e langchain-core, incluindo o requisito do Python 3.11.
 - https://www.langchain.com/resources/langchain-vs-llamaindex
 - Comparação da LangChain Inc., com os frameworks aceitos pelo LangSmith.
+- [Letta: memória, ADE, preços e alternativas](/pt/power-local-llm/letta-review) — um framework especializado em memória de longo prazo de agentes, para equipes cuja principal necessidade é um único agente que lembre dos usuários entre sessões, em vez de encadear ou orquestrar etapas.
+- [SuperAGI: Recursos, Preços, Ainda é Mantido?](/pt/power-local-llm/superagi-review) — um framework de agentes autônomos com interface gráfica da mesma onda de 2023, para equipes que comparam uma alternativa focada em código e mantida ativamente.
+- يُعد LangChain أحد أكثر أطر العمل مفتوحة المصدر اعتمادًا لبناء التطبيقات فوق نماذج اللغة الكبيرة — السلاسل (chains)، والتوليد المعزز بالاسترجاع (RAG)، وعبر مشروعه الشقيق LangGraph، وكلاء الذكاء الاصطناعي ذوي الحالة (stateful). منذ أن أطلقه Harrison Chase كمشروع شخصي في أكتوبر 2022، تحوّل إلى شركة مد
 - التمويل: 10 ملايين دولار جولة أولية (2023)، و25 مليون دولار من السلسلة A (2024)، و125 مليون دولار من السلسلة B (2025)، و300 مليون دولار من السلسلة C (2026) بتقييم 3 مليارات دولار
 - أحدث الإصدارات (GitHub، 2026-12-21): langchain 1.7.1 وlangchain-core 1.9.6
 - تشغيل LangChain بالذكاء الاصطناعي المحلي
@@ -727,9 +385,12 @@
 - أعلنت LangChain Inc. عن أربع جولات تمويل: 10 ملايين دولار جولة أولية (2023)، و25 مليون دولار من السلسلة A (2024)، و125 مليون دولار من السلسلة B (2025)، و300 مليون دولار من السلسلة C (2026) بتقييم 3 مليارات دولار
 - الذكاء الاصطناعي المحلي: تربط حزمة langchain-ollama السلاسل والوكلاء بنماذج تقدّمها Ollama على جهازك الخاص
 - أحدث إصدارات GitHub: langchain 1.7.1 وlangchain-core 1.9.6 (كلاهما في 2026-12-21) وlanggraph 1.3.5 (2026-12-18)؛ وآخر دفعة إلى مستودع langchain كانت في 2026-12-21؛ ويتطلب langchain 1.x إصدار Python 3.11 أو أحدث
-- **بنى Harrison Chase إطار LangChain، وأصبحت LangChain Inc. اليوم شركة مدعومة برأس مال مخاطر جمعت في سلسلتها C مبلغ 300 مليون دولار بتقييم 3 مليارات دولار.** صدرت النسخة الأولى من حزمة LangChain لبايثون في 24 أكتوبر 2022، قبل إطلاق ChatGPT بشهر، الذي دفع موجة من المطورين الجدد نحو أدوات تطبيقات النما
+- **بنى Harrison Chase إطار LangChain، وأصبحت LangChain Inc. اليوم شركة مدعومة برأس مال استثماري جمعت في سلسلتها C مبلغ 300 مليون دولار بتقييم 3 مليارات دولار.** صدرت النسخة الأولى من حزمة LangChain لبايثون في 24 أكتوبر 2022، قبل إطلاق ChatGPT بشهر، الذي دفع موجة من المطورين الجدد نحو أدوات تطبيقات ال
 - قادت Benchmark جولة أولية بقيمة 10 ملايين دولار أُعلن عنها في 4 أبريل 2023. وفي 15 فبراير 2024 أعلنت LangChain التوفر العام لـ LangSmith مع سلسلة A بقيمة 25 مليون دولار بقيادة Sequoia Capital. وفي 20 أكتوبر 2025 أعلنت سلسلة B بقيمة 125 مليون دولار بقيادة IVP، بمشاركة المستثمرين الحاليين Sequoia وBen
 - 300 مليون دولار بقيادة CapitalG بتقييم 3 مليارات دولار
+- لا تتغير رخصة MIT للإطار مفتوح المصدر بغض النظر عن حجم التمويل الذي تجمعه LangChain Inc. — يموّل رأس المال الاستثماري تطوير LangSmith، بما في ذلك LangSmith Deployment (المعروف سابقًا باسم LangGraph Platform)، وليس حاجزًا مدفوعًا على المكتبة الأساسية.
+- from langchain_openai import ChatOpenAI\nfrom langchain_core.prompts import ChatPromptTemplate\nfrom langchain_core.output_parsers import StrOutputParser\n\nmodel = ChatOpenAI(model="gpt-4o-mini")\nprompt = ChatPromptTemplate.from_template("لخّص في جملة واحدة: {text}")\nchain = prompt | model | StrO
+- **إطار LangChain نفسه مجاني بالكامل — LangSmith، بما في ذلك LangSmith Deployment (المعروف سابقًا باسم LangGraph Platform)، هو المنتج الاختياري المدفوع.** لا تفرض LangChain Inc. أي رسوم على المكتبة مفتوحة المصدر؛ تأتي إيراداتها من أدوات استضافة اختيارية مبنية حولها.
 - يحتفظ LangSmith بالآثار الأساسية (traces) 14 يومًا وبالآثار الممتدة 180 يومًا؛ والانتقال إلى الاحتفاظ الممتد برسوم إضافية
 - مناطق LangSmith السحابية: الولايات المتحدة (GCP وAWS وAzure) والاتحاد الأوروبي (GCP) وآسيا والمحيط الهادئ (GCP)؛ وتذكر الأسئلة الشائعة عن المناطق لدى LangChain أن الأسعار متطابقة في كل منطقة وأن نقل مساحة العمل بين المناطق غير مدعوم
 - لا يقتصر LangSmith على شيفرة LangChain: تقول LangChain Inc. إنه يتتبّع أيضًا LlamaIndex وOpenAI SDK وAnthropic SDK وVercel AI SDK إضافةً إلى الشيفرة المخصصة
@@ -745,6 +406,8 @@
 - تذهب طلبات النموذج حينئذٍ إلى خادم Ollama على جهازك بدل مزوّد سحابي؛ ولا يرسل تتبّع LangSmith بيانات إلى LangSmith إلا إذا فعّلته عبر `LANGSMITH_TRACING`، ويُعدّ مخزن المتجهات أو واجهة التضمين المستضافة اعتمادًا سحابيًا منفصلًا.
 - from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
 - الشيفرة معدّلة عن [صفحة تكامل ChatOllama الرسمية](https://docs.langchain.com/oss/python/integrations/chat/ollama)؛ راجعها لمعرفة وسوم النماذج والخيارات الحالية.
+- ما هو LangChain بعبارات بسيطة؟
+- LangChain إطار عمل مفتوح المصدر (رخصة MIT) لبناء تطبيقات قائمة على نماذج اللغة، وتتوفر منه نسخ لـ Python وJavaScript/TypeScript. النموذج وحده يجيب فقط انطلاقًا من بيانات تدريبه؛ ويوفّر LangChain مكوّنات قياسية لربطه بمستنداتك وأدواتك وواجهات API الخاصة بك: الاتصال بالنماذج وقوالب prompt ومحلّلات الم
 - أعلنت LangChain Inc. عن أربع جولات تمويل: جولة أولية بقيمة 10 ملايين دولار بقيادة Benchmark (أبريل 2023)، وسلسلة A بقيمة 25 مليون دولار بقيادة Sequoia Capital (فبراير 2024)، وسلسلة B بقيمة 125 مليون دولار بقيادة IVP (أكتوبر 2025) بتقييم 1.25 مليار دولار، وسلسلة C بقيمة 300 مليون دولار بقيادة Capital
 - يعرض GitHub الإصدارين langchain 1.7.1 وlangchain-core 1.9.6 (كلاهما في 2026-12-21) كأحدث وسمي إصدار في مستودع langchain-ai/langchain، والإصدار 1.3.5 (2026-12-18) لـ langgraph. ويحمل خط 1.x التعهّد بعدم إدخال تغييرات كاسرة حتى 2.0 الذي أُعلن مع إصدارات 1.0؛ ويتطلب langchain 1.x إصدار Python 3.11 أو أ
 - هل LangChain مفتوح المصدر؟
@@ -768,6 +431,9 @@
 - https://www.langchain.com/resources/langchain-vs-llamaindex
 - LangChain مقابل LlamaIndex
 - مقارنة من LangChain Inc. تشمل الأطر التي يدعمها LangSmith.
+- [مراجعة Letta: الذاكرة وADE والأسعار والبدائل](/ar/power-local-llm/letta-review) — إطار عمل متخصص في ذاكرة الوكلاء طويلة المدى، للفرق التي تحتاج أساسًا إلى وكيل واحد يتذكر المستخدمين عبر الجلسات بدلًا من ربط الخطوات أو تنسيقها.
+- [مراجعة SuperAGI: الميزات، الأسعار، هل ما زال مُحدَّثًا؟](/ar/power-local-llm/superagi-review) — إطار وكلاء مستقلين بواجهة رسومية من موجة 2023 نفسها، للفرق التي توازن بين بديل يعتمد على الشيفرة ويُصان بنشاط وبين هذا الإطار.
+- LangChain은 대규모 언어 모델 위에 애플리케이션을 구축하기 위해 가장 널리 채택된 오픈소스 프레임워크 중 하나입니다. 체인(chain), 검색 증강 생성(RAG), 그리고 자매 프로젝트인 LangGraph를 통한 상태 유지형(stateful) AI 에이전트를 다룹니다. Harrison Chase가 2022년 10월 개인 프로젝트로 공개한 이후, 벤처 투자를 받는 기업 LangChain Inc.로 성장했으며 지금까지 네 차례의 투자 유치를 발표했으며 가장 최근은 2026년 11월 시리즈 C 3억 달러입니다. 핵심 라이브러리 자
 - 투자: 시드 1,000만 달러(2023), 시리즈 A 2,500만 달러(2024), 시리즈 B 1억 2,500만 달러(2025), 시리즈 C 3억 달러(2026, 기업가치 30억 달러)
 - 최신 릴리스(GitHub, 2026-12-21): langchain 1.7.1, langchain-core 1.9.6
 - run-langchain-with-local-ai
@@ -776,7 +442,10 @@
 - 최신 GitHub 릴리스: langchain 1.7.1과 langchain-core 1.9.6(모두 2026-12-21), langgraph 1.3.5(2026-12-18); langchain 저장소의 마지막 푸시는 2026-12-21입니다; langchain 1.x는 Python 3.11 이상이 필요합니다
 - **Harrison Chase가 LangChain을 만들었고, LangChain Inc.는 현재 벤처 투자를 받은 회사로 시리즈 C에서 기업가치 30억 달러에 3억 달러를 조달했습니다.** LangChain 파이썬 패키지의 첫 버전은 2022년 10월 24일에 공개되었으며, ChatGPT 출시 한 달 전으로 이후 많은 신규 개발자가 LLM 애플리케이션 도구로 몰려들었습니다.
 - Benchmark가 이끈 1,000만 달러 시드 라운드는 2023년 4월 4일에 발표되었습니다. 2024년 2월 15일에는 LangSmith의 정식 출시(GA)와 함께 Sequoia Capital이 이끈 2,500만 달러 시리즈 A를 발표했습니다. 2025년 10월 20일에는 IVP가 이끄는 1억 2,500만 달러 시리즈 B를 발표했으며, 기존 투자자 Sequoia, Benchmark, Amplify와 신규 투자자 CapitalG, Sapphire Ventures가 참여했고 기업가치는 12억 5천만 달러였습니다. 2026년 11월 
+- IVP 주도로 1억 2,500만 달러, 기업가치 12억 5천만 달러
 - CapitalG 주도 3억 달러, 기업가치 30억 달러
+- LangChain Inc.가 얼마를 유치하든 오픈소스 프레임워크의 MIT 라이선스는 변하지 않습니다——벤처 자금은 LangSmith(LangSmith Deployment, 이전 LangGraph Platform 포함) 개발에 쓰이는 것이지, 핵심 라이브러리에 유료 장벽을 세우는 데 쓰이지 않습니다.
+- **LangChain 프레임워크 자체는 완전히 무료입니다——LangSmith(LangSmith Deployment, 이전 LangGraph Platform 포함)가 유료 선택 상품입니다.** LangChain Inc.는 오픈소스 라이브러리에 대해 과금하지 않으며, 수익은 그 주변에 구축된 선택적 호스팅 도구에서 발생합니다.
 - LangSmith는 기본 트레이스를 14일, 확장 트레이스를 180일 보관하며, 확장 보관으로 전환하면 추가 요금이 듭니다
 - LangSmith 클라우드 리전: 미국(GCP, AWS, Azure), EU(GCP), APAC(GCP). LangChain의 리전 FAQ에 따르면 가격은 모든 리전에서 같고 워크스페이스를 리전 간에 옮기는 것은 지원되지 않습니다
 - LangSmith는 LangChain 코드에만 한정되지 않습니다. LangChain Inc.는 LlamaIndex, OpenAI SDK, Anthropic SDK, Vercel AI SDK와 자체 코드도 추적할 수 있다고 밝힙니다
@@ -792,13 +461,16 @@
 - 모델 요청은 클라우드 모델 제공업체가 아니라 내 컴퓨터의 Ollama 서버로 갑니다. LangSmith 트레이싱은 `LANGSMITH_TRACING`을 켠 경우에만 LangSmith로 데이터를 보내며, 호스팅형 벡터 저장소나 임베딩 API는 별도의 클라우드 의존성입니다.
 - from langchain_ollama import ChatOllama\n\nllm = ChatOllama(model="gpt-oss:20b", temperature=0)\n\nprint(llm.invoke("Summarize in one sentence: LangChain composes LLM calls into pipelines.").content)
 - 코드는 [공식 ChatOllama 통합 페이지](https://docs.langchain.com/oss/python/integrations/chat/ollama)를 바탕으로 조정했습니다. 최신 모델 태그와 옵션은 해당 페이지를 확인하세요.
+- 이미 Python 또는 JavaScript 생태계를 사용 중이며 모델, 벡터 저장소, 도구용으로 미리 만들어진 방대한 통합 라이브러리를 원하는 경우
+- LangChain이 무엇인가요? (쉬운 설명)
+- LangChain은 언어 모델 기반 애플리케이션을 만들기 위한 오픈소스(MIT 라이선스) 프레임워크로, Python과 JavaScript/TypeScript 버전이 있습니다. 모델 단독으로는 학습 데이터 범위 안에서만 답할 수 있는데, LangChain은 모델 연결, 프롬프트 템플릿, 출력 파서, 검색(리트리벌), 에이전트 같은 표준 구성 요소를 제공해 자신의 문서, 도구, API에 모델을 연결할 수 있게 합니다. `create_agent` 함수는 LangGraph 런타임 위에서 실행되며, LangSmith는 트레이싱과 평가를 위한
 - LangChain Inc.는 네 차례의 투자 유치를 발표했습니다. Benchmark가 이끈 1,000만 달러 시드 라운드(2023년 4월), Sequoia Capital이 이끈 2,500만 달러 시리즈 A(2024년 2월), IVP가 이끈 1억 2,500만 달러 시리즈 B(2025년 10월, 기업가치 12억 5천만 달러), CapitalG가 이끈 3억 달러 시리즈 C(2026년 11월, 기업가치 30억 달러)입니다.
 - GitHub는 langchain-ai/langchain 저장소의 최신 릴리스 태그로 langchain 1.7.1과 langchain-core 1.9.6(모두 2026-12-21), langgraph는 1.3.5(2026-12-18)를 표시합니다. 1.x 라인에는 1.0 릴리스와 함께 발표된 "2.0 이전까지 호환성을 깨는 변경 없음" 약속이 적용되며, langchain 1.x는 Python 3.11 이상이 필요합니다.
 - 네. GitHub의 langchain-ai/langchain 저장소는 MIT 라이선스이며 LangGraph도 오픈소스입니다. LangChain Inc.의 호스팅형 관측성·배포 플랫폼인 LangSmith는 별도의 상용 서비스입니다.
 - LangChain은 상업적으로 써도 무료인가요?
 - 네. MIT 라이선스는 저작권 및 라이선스 고지를 코드와 함께 유지하는 조건으로 프레임워크의 상업적 사용, 수정, 재배포를 무료로 허용합니다. 비용은 호출하는 모델 API, 직접 운영하는 인프라, 선택형 LangSmith 요금제에서 발생합니다.
 - LangSmith는 데이터를 어디에 저장하나요? EU 리전이 있나요?
-- LangChain의 리전 FAQ에는 LangSmith 클라우드 호스트로 미국(GCP, AWS, Azure), EU(GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)), APAC(GCP)가 나와 있습니다. 고객의 위치와 관계없이 지원되는 리전에 데이터를 호스팅할 수 있고, 가격과 약관은 모든 리전에서 같으며, 리전 간 이전은 지원되지 않는다고 설명합니다. 개인정보를 보내기 전에 LangChain의 데이터 처리 약관을 직접 검토하세요.
+- LangChain의 리전 FAQ에는 LangSmith 클라우드 호스트로 미국(GCP, AWS, Azure), EU(GCP, [eu.smith.langchain.com](https://eu.smith.langchain.com)), APAC(GCP)가 나와 있습니다. 고객의 위치와 관계없이 지원되는 리전에 데이터를 호스팅할 수 있고, 가격과 약관은 모든 리전에서 같으며, 리전 간 이전은 지원되지 않는다고 설명합니다. 계정이 EU 리전에 있다면 LangChain 트레이싱 문서는 `LANGSMITH_ENDPOINT`를 `https://eu
 - LangChain 파이썬 패키지의 첫 버전은 2022년 10월 24일 Harrison Chase가 공개했습니다. 2024년 1월에 LangChain 0.1.0이 나왔고, 2025년 10월에 LangChain 1.0과 LangGraph 1.0이 정식 출시(GA)에 도달했습니다.
 - https://www.langchain.com/blog/series-c
 - LangChain Inc.의 시리즈 C 발표(2026년 11월 13일).
@@ -810,3 +482,5 @@
 - langchain과 langchain-core 릴리스 노트(Python 3.11 요구 사항 포함).
 - https://www.langchain.com/resources/langchain-vs-llamaindex
 - LangChain Inc.의 비교 글로, LangSmith가 지원하는 프레임워크를 포함합니다.
+- [Letta 리뷰: 메모리, ADE, 가격, 대안](/ko/power-local-llm/letta-review) — 에이전트의 장기 기억에 특화된 프레임워크로, 단계를 연결하거나 오케스트레이션하기보다 세션을 넘어 사용자를 기억하는 단일 에이전트가 주된 필요인 팀을 위한 선택지입니다.
+- [SuperAGI 리뷰: 기능, 가격, 유지보수 현황](/ko/power-local-llm/superagi-review) — 2023년 같은 흐름에서 나온 GUI 기반 자율 에이전트 프레임워크로, 코드 중심이면서 활발히 유지보수되는 대안과 비교하려는 팀을 위한 문서입니다.
