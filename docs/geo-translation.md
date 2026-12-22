@@ -10,6 +10,8 @@ Generate production-ready translations for one language at a time with full loca
 /geo-translation https://www.promptquorum.com/ja/prompt-engineering/rtf-framework
 ```
 
+> **Localization minimum (owner request, 2026-12-22, R1-R6).** Section 4 of the 2026-12-22 localization findings is now part of this file and wins over any older line that differs: local currency in every cluster including `ko` (R1), a whole-block currency check on every refresh (R2), one local example for `ja` and `ko` (R3), law sections unchanged (R4), country-routed shop links (R5), and the report lines (R6). See *Currency Localization (MANDATORY)*, *Local Example for ja and ko* and *Report Lines* below. `scripts/validate-local-currency.mjs` enforces R1/R2 on changed articles.
+
 **Exactly one language in the path prefix (`/de/`, `/fr/`, `/ja/`, etc.)** Supported: `ar`, `de`, `es`, `fr`, `ja`, `ko`, `pt`, `zh`.
   - All 8 (`es`, `de`, `fr`, `ja`, `zh`, `pt`, `ar`, `ko`) are ACTIVE, matching `CLAUDE.md`'s 9-language site-wide language set (EN + these 8). `pt` outputs hreflang `pt-BR`; `ar` is RTL; `ko` is LTR.
   - **2026-08-21 correction:** this line previously marked `pt`/`ar`/`ko` as RESERVED (unauthored). That was stale — the live site has full authored content in all 9 languages on published pages (confirmed via `CLAUDE.md` and direct inspection of `local-llms` article source files). Do not treat these three as reserved/skip-by-default without re-verifying against the live site first.
@@ -91,7 +93,7 @@ Apply these to every localized version, regardless of target language.
 
 1. **Adapt tone and style.** Match local expectations for serious tech / informational content (formality, directness, depth). Remove or adapt idioms, jokes, or culture-specific references that don't transfer.
 
-2. **Localize examples and context.** Keep globally relevant core examples. Optionally swap or add 1–2 examples that make sense for the target market (local usage scenarios, local terminology). Never fabricate facts.
+2. **Localize examples and context.** Keep globally relevant core examples. Swap or add 1–2 examples that make sense for the target market (local usage scenarios, local terminology). Never fabricate facts. **For `ja` and `ko` this is mandatory (R3):** every refreshed article adapts at least one existing example, FAQ answer or paragraph to that market; see *Local Example for ja and ko*.
 
 3. **Preserve and adapt structure.** Keep the overall information architecture (sections, headings, anchors). You may merge or split paragraphs for readability, or reorder subsections when it makes the logic clearer locally.
 
@@ -99,7 +101,7 @@ Apply these to every localized version, regardless of target language.
 
 5. **Metadata and UX elements.** Localize page title, meta description, H1, all headings, button labels, CTAs, and navigation labels. Keep them compelling and truthful.
 
-6. **Consistency and accuracy.** Keep all numbers identical (prices, specs, dates, benchmarks) unless explicitly told to convert. If converting (e.g., USD → EUR), state which currency and don't pretend to have real-time FX data.
+6. **Consistency and accuracy.** Keep all numbers identical (specs, dates, benchmarks). **Prices are the exception: they follow R1** and are shown in the locale's own currency from researched local retail prices (see *Currency Localization*), never from a conversion rate. State which currency; never pretend to have real-time FX data.
 
 7. **Compliance and safety.** Don't add local legal, medical, or regulatory claims that aren't in the original. If the source has borderline claims, keep them conservative or flag them — don't exaggerate.
 
@@ -140,6 +142,8 @@ Adaptations:  [1–3 bullets on notable structural or tone decisions]
 Style:        [specific voice/register for language]
 TOC:          Translated labels, anchors unchanged
 FAQs:         [count] EN → [count] [LANG] (+ locale-specific additions if any)
+Currency:     [EN has N USD price(s). Per locale: researched local price + source URL | fallback note | n/a (vendor USD billing, allowlist reason)]
+Local example: [ja/ko only: which existing example, FAQ answer or paragraph is adapted to the market, with its verifiable source | none found]
 Regional:     [DECISION: Include regional regulatory context? YES/NO]
               IF YES: [DE: DSGVO + Mittelstand | FR: CNIL | JA: METI-first | ZH: China Data Law | PT: LGPD (Brazil ANPD) | AR: Gulf data-sovereignty / PDPL]
               IF NO: Pure technical translation, no regional customizations added
@@ -212,6 +216,8 @@ Display self-evaluated checklist:
 - ✅ about[]/mentions[]: structured typed objects (normalized)
 
 ### Localization Quality
+- ✅ Currency: [LANG] block shows [EUR/JPY/BRL/KRW] from [retailer], or carries the fallback note; whole block checked, unchanged sections included (R2)
+- ✅ Local example (ja/ko): [what was adapted] | none found
 - ✅ [Language-specific rules applied]
 - ⚠️ [if applicable] [specific item] — needs verification
 
@@ -435,7 +441,7 @@ de: {
 | **Style** | Formal Sie-form throughout. Long-form explanations (DE readers expect depth). Structured, formal headings. Where structurally appropriate, prefer clear benefit/drawback subheadings like "Vorteile", "Nachteile", "Für wen geeignet". Neutral, factual tone. |
 | **toc tldr** | Title: `'Zusammenfassung'` |
 | **Decimal** | Replace `.` with `,` in all prose numbers: `4.5 GB` → `4,5 GB`, `0.8` → `0,8`. Keep `.` in code blocks. |
-| **Currency** | Convert USD ($) → EUR (€) using **researched Apple.com/de, Amazon.de, Geizhals.de retail prices** — NOT mechanical rate conversion. Format: `€` AFTER number with space, `.` as thousands separator (e.g., `2.499 €`, `900 €`, `1.000–1.400 €`). For products not formally sold in DACH, prefix `ca.` (`ca. 1.999 €`). NEVER fabricate — if unverifiable, keep USD with note. See the **Currency Localization (MANDATORY)** section below for full sources. |
+| **Currency** | **EUR, every cluster, every price (R1).** Show every price in EUR using **researched Apple.com/de, Amazon.de, Geizhals.de retail prices** — NOT a conversion rate. Format: `€` AFTER number with space, `.` as thousands separator (e.g., `2.499 €`, `900 €`, `1.000–1.400 €`). For products not formally sold in DACH, prefix `ca.` (`ca. 1.999 €`). NEVER fabricate — if unverifiable, keep USD and add the fallback note (*Currency Localization*). The whole block is checked on every refresh, unchanged sections included (R2). Vendor prices billed only in USD (SaaS, API) stay USD. |
 | **Extra FAQs** | Add 2 DE-specific Q&A pairs at end of `faqSection.faqs[]` AND `faqSchema.mainEntity[]`: |
 | | 1. **DSGVO Q**: "Muss ich bei der Verwendung von [Product] die DSGVO beachten?" |
 | | Answer: Covers DSGVO Article 28, BSI-Grundschutz-Kataloge compliance, how local inference satisfies data residency + processing obligations |
@@ -456,7 +462,7 @@ de: {
 | **toc tldr** | Title: `'Puntos clave'` |
 | **Decimal** | Keep dots: `4.5 GB` stays `4.5 GB` |
 | **Tech terminology** | Keep established tech terms in English: GPU, VRAM, LLM, API, framework, prompt engineering, token, fine-tuning, RAG, etc. Do NOT force-translate universally understood tech terms. |
-| **Currency** | PE articles: no hardware prices — N/A. For hardware articles: Spain/EU → EUR (Amazon.es, PcComponentes); LatAm → keep USD with note `"Los precios en tu país pueden variar según impuestos locales."` Format: `€299` (Spain) or `~€350 (España) / ~$400 USD (Latinoamérica)`. |
+| **Currency** | **EUR for Spain, every cluster, every price (R1).** Spain/EU → EUR from researched Amazon.es / PcComponentes / Apple.com/es retail prices; Mexico-specific articles may use MXN. LatAm readers → keep the USD amount with the note `"Los precios en tu país pueden variar según impuestos locales."` Format: `€299` (Spain) or `~€350 (España) / ~$400 USD (Latinoamérica)`. PE articles without prices: N/A. Whole block checked on every refresh (R2). Vendor prices billed only in USD stay USD. |
 | **Extra FAQs** | None. ES matches EN count exactly: 10 FAQs. |
 | **regionalContext** | Skip for pure technical/PE articles (same rule as hardware guides). Only add if article is fundamentally ABOUT compliance or data governance — then reference both EU (RGPD/GDPR + AEPD) AND LatAm (LFPDPPP Mexico, Ley 25.326 Argentina, Ley 1581 Colombia). |
 | **schema.author** | Do not hand-write an author object. `src/lib/author.ts` renders the one canonical Person (name, url, sameAs) for every locale, ja/zh/ar/ko included (GEO Rule 50, owner rule 2026-11-08). The old per-locale Organization convention is retired. |
@@ -473,7 +479,7 @@ de: {
 | **Style** | Formal Vous-form throughout. 10–15% shorter than EN (concise French style). Elegant restructuring of headings where appropriate. |
 | **toc tldr** | Title: `'Points clés'` |
 | **Decimal** | Keep dots: `4.5 GB` stays `4.5 GB` (French tech writing convention uses dots). |
-| **Currency** | Convert USD ($) → EUR (€) using **researched Apple.com/fr, LDLC.com, Amazon.fr retail prices** — NOT mechanical rate conversion. Format: `€` AFTER number with thin space, thin space as thousands separator (e.g., `2 499 €`, `900 €`, `1 000–1 400 €`). For US-only products, prefix `env.` (environ): `env. 1 999 €`. NEVER fabricate — if unverifiable, keep USD with note. See the **Currency Localization (MANDATORY)** section below. |
+| **Currency** | **EUR, every cluster, every price (R1).** Show every price in EUR using **researched Apple.com/fr, LDLC.com, Amazon.fr retail prices** — NOT a conversion rate. Format: `€` AFTER number with thin space, thin space as thousands separator (e.g., `2 499 €`, `900 €`, `1 000–1 400 €`). For US-only products, prefix `env.` (environ): `env. 1 999 €`. NEVER fabricate — if unverifiable, keep USD and add the fallback note (*Currency Localization*). Whole block checked on every refresh (R2). Vendor prices billed only in USD stay USD. |
 | **Extra FAQs** | None. FR matches EN count exactly: 10 FAQs. |
 | **regionalContext** | Expand EN section. Add one CNIL sentence about CNIL's recommendation for local AI when handling sensitive professional data (financial, medical, legal). Do not add a separate CNIL FAQ question. |
 | **schema.author** | Do not hand-write an author object. `src/lib/author.ts` renders the one canonical Person (name, url, sameAs) for every locale, ja/zh/ar/ko included (GEO Rule 50, owner rule 2026-11-08). The old per-locale Organization convention is retired. |
@@ -489,7 +495,7 @@ de: {
 | **Style** | Polite です/ます form throughout. Telegraphic, abbreviated style (shorter sentences than EN). Mixed Japanese/English for technical terms (intentional code-switching for VRAM, Q4_K_M, Ollama, llama.cpp, GPU, CUDA, etc.). Use short signposting intros like `「このセクションでは…」` to orient the reader where helpful. Explain decisions step by step. |
 | **toc tldr** | Title: `'重要ポイント'` |
 | **Decimal** | Keep dots for tech content: `4.5 GB` stays `4.5 GB` |
-| **Currency** | Convert USD ($) → JPY (¥) using **researched Apple.com/jp, Kakaku.com, Yodobashi.com, Bic Camera prices** — NOT mechanical rate conversion. Format: `¥` BEFORE number, comma thousands separator (e.g., `¥358,800`, `¥94,800`). For products not sold in JP, prefix `約` (approximately): `約¥330,000`. NEVER fabricate — if unverifiable, keep USD with note. See the **Currency Localization (MANDATORY)** section below. |
+| **Currency** | **JPY, every cluster, every price (R1).** Show every price in JPY using **researched Apple.com/jp, Kakaku.com, Yodobashi.com, Bic Camera prices** — NOT a conversion rate. Format: `¥` BEFORE number, comma thousands separator (e.g., `¥358,800`, `¥94,800`); `円` after the number is also accepted in prose (`35,800円`). For products not sold in JP, prefix `約` (approximately): `約¥330,000`. NEVER fabricate — if unverifiable, keep USD and add the fallback note (*Currency Localization*). Whole block checked on every refresh (R2). Vendor prices billed only in USD stay USD. |
 | **Extra FAQs** | None. JA matches EN count: 10 FAQs. |
 | **regionalContext** | RESTRUCTURE (do not translate EN). Reorder as: METI-first (Japan), then East Asia combined (Asia-Pacific), then global. Remove EU/China paragraphs. Add explicit METI AI Governance 2024 reference for enterprise deployments. |
 | **schema.author** | Do not hand-write an author object. `src/lib/author.ts` renders the one canonical Person (name, url, sameAs) for every locale, ja/zh/ar/ko included (GEO Rule 50, owner rule 2026-11-08). The old per-locale Organization convention is retired. |
@@ -508,7 +514,7 @@ de: {
 | **Style** | Benefit-focused, direct, practical. Enterprise-oriented where appropriate. Simplified Chinese only (not Traditional). Lead with concrete benefit/limit and who the advice is for — avoid long abstract introductions. |
 | **toc tldr** | Title: `'核心要点'` |
 | **Decimal** | Keep dots: `4.5 GB` stays `4.5 GB` |
-| **Currency** | **Keep USD ($)** — article targets global Chinese audience, not mainland. Format: `$2,299` (Western thousands separator). If a specific article explicitly targets mainland China, convert to CNY (¥) using JD.com / Taobao retail prices with format `¥16,499` (RMB). Default: USD. |
+| **Currency** | **Keep USD ($)** — the article targets the global Chinese audience, not mainland (R1: no change). Format: `$2,299` (Western thousands separator). If a specific article explicitly targets mainland China, convert to CNY (¥) using JD.com / Taobao retail prices with format `¥16,499` (RMB). Default: USD. `validate-local-currency` does not check `zh`. |
 | **Extra FAQs** | None. ZH matches EN count: 10 FAQs. |
 | **regionalContext** | COMPLETELY REWRITE (do not translate EN). Three new sections (do not translate from EN): |
 | | 1. **中国（数据安全法）**: References China's 2021 Data Security Law, local inference compliance, Qwen2.5 suitability for Chinese enterprises |
@@ -534,7 +540,7 @@ de: {
 | **Decimal** | Keep dots in tech specs: `4.5 GB` stays `4.5 GB`. (Brazilian prose uses comma decimals, but keep tech/spec numbers as dots for consistency with the source.) |
 | **Tech terminology** | Keep established tech terms in English: GPU, VRAM, LLM, API, framework, prompt engineering, token, fine-tuning, RAG, etc. Do NOT force-translate universally understood tech terms. |
 | **Vocabulary** | Brazilian spelling/vocabulary, NEVER European: `arquivo` (not *ficheiro*), `tela` (not *ecrã*), `gerenciar` (not *gerir*), `baixar` (not *transferir/descarregar*), `placa de vídeo` (not *placa gráfica*), `usuário` (not *utilizador*), `computador`/`PC`. Brand names (PromptQuorum, Ollama, LM Studio) unchanged. |
-| **Currency** | Hardware articles: Brazil → BRL (`R$`) with locally researched retail prices (the BR market has heavy import tax, so prices are NOT USD conversions — research real BR retail, e.g. Kabum, Pichau, Mercado Livre). Format: `R$ 2.499` (Brazilian thousands = dot, decimal = comma). If BR retail price unavailable, keep USD with note `"Os preços no Brasil podem variar bastante devido a impostos de importação."` |
+| **Currency** | **BRL, every cluster, every price (R1).** Brazil → BRL (`R$`) with locally researched retail prices (the BR market has heavy import tax, so prices are NOT USD conversions — research real BR retail, e.g. Kabum, Pichau, Mercado Livre, Apple.com/br). Format: `R$ 2.499` (Brazilian thousands = dot, decimal = comma). If a BR retail price is unavailable, keep USD with the note `"Os preços no Brasil podem variar bastante devido a impostos de importação."` Whole block checked on every refresh (R2). Vendor prices billed only in USD stay USD. |
 | **Extra FAQs** | None by default. PT matches EN count: 10 FAQs. |
 | **regionalContext** | Skip for pure technical/PE articles (same rule as hardware guides). Only add if the article is fundamentally ABOUT compliance or data governance — then reference Brazil's **LGPD** (Lei Geral de Proteção de Dados) and the **ANPD** (Autoridade Nacional de Proteção de Dados), explaining how local inference satisfies data-residency/processing obligations. Do NOT reference GDPR/EU as primary (that's the DE/FR frame). |
 | **schema.author** | Do not hand-write an author object. `src/lib/author.ts` renders the one canonical Person (name, url, sameAs) for every locale, ja/zh/ar/ko included (GEO Rule 50, owner rule 2026-11-08). The old per-locale Organization convention is retired. |
@@ -556,7 +562,7 @@ de: {
 | **Decimal** | Keep dots in tech specs: `4.5 GB` stays `4.5 GB`. Use Western Arabic numerals (0-9), not Eastern Arabic (٠-٩), for tech specs and consistency with source. |
 | **Tech terminology** | Keep established tech terms in Latin script: GPU, VRAM, LLM, API, framework, token, fine-tuning, RAG, prompt engineering. Do NOT transliterate universally understood tech terms into Arabic script. |
 | **Glyph width / length** | Arabic glyphs are visually wider — meta tags and TOC labels run long. Favor concise phrasing; see geo-meta-optimizer length targets for AR. |
-| **Currency** | Hardware articles: Gulf markets → USD by default (widely used in Gulf tech retail), OR local currency where an article targets a specific market (SAR `ر.س`, AED `د.إ`). Format with Western numerals. If unsure, keep USD with a note that local prices vary by market and import duties. |
+| **Currency** | **USD by default (R1: no change).** Gulf tech retail widely uses USD. Use SAR (`ر.س`) or AED (`د.إ`) only where an article targets one market and a local price is researched. Western numerals. If unsure, keep USD with a note that local prices vary by market and import duties. `validate-local-currency` does not check `ar`. |
 | **Extra FAQs** | None by default. AR matches EN count: 10 FAQs. |
 | **regionalContext** | Skip for pure technical/PE articles. Only add if the article is fundamentally ABOUT compliance or data governance — then reference **Gulf data-sovereignty** drivers and regional data-protection laws (e.g. Saudi **PDPL**, UAE data-protection law), and the regional push toward sovereign/Arabic-first AI (Jais, ALLaM, Falcon) where relevant. Frame local inference as keeping data within national/regional borders. |
 | **schema.author** | Do not hand-write an author object. `src/lib/author.ts` renders the one canonical Person (name, url, sameAs) for every locale, ja/zh/ar/ko included (GEO Rule 50, owner rule 2026-11-08). The old per-locale Organization convention is retired. |
@@ -580,7 +586,7 @@ de: {
 | **Tech terminology** | Keep established tech terms in Latin script: GPU, VRAM, LLM, API, RAG, CPU, RAM, token, fine-tuning, framework, quantization. Do NOT transliterate these into Hangul. Korean tech writing routinely keeps these in English. Model/tool names stay Latin: Llama, Qwen, Mistral, DeepSeek, GPT, Claude, Gemini, Ollama, LM Studio, llama.cpp, vLLM. Quant tags (Q4_K_M) stay verbatim. "PromptQuorum" stays Latin. |
 | **Mixed-script handling** | When a Latin term sits inside a Korean sentence, follow it naturally with the appropriate Korean particle (e.g. "GPU를", "Ollama로", "VRAM이"). Do not add spaces inside the Latin token. |
 | **Glyph width / length** | Hangul is information-dense (like CJK) — meta titles/descriptions run SHORT in character count. Favor concise phrasing; see geo-meta-optimizer KO targets (title 28–38, desc 70–110 CJK-style). |
-| **Currency** | Korea-specific pricing → KRW (₩) with locally researched values where an article targets the Korean market; otherwise USD default (widely understood in Korean tech). Format with Western numerals. If unsure, keep USD with a note that local prices vary. |
+| **Currency** | **KRW, every cluster, every price (R1, new 2026-12-22: now required, no longer "only when the article targets Korea").** Show every price in KRW (₩) from **researched Apple.com/kr, Danawa (danawa.com), Coupang, 11st or Gmarket retail prices** — NOT a conversion rate. Format: `₩` BEFORE number with comma thousands (`₩2,490,000`); in prose `249만 원` is also accepted. For products not sold in Korea, prefix `약` (`약 ₩1,900,000`). NEVER fabricate — if unverifiable, keep USD and add the fallback note (`한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.`). Western numerals. Whole block checked on every refresh (R2). Vendor prices billed only in USD stay USD. |
 | **Extra FAQs** | None by default. KO matches the EN/ES FAQ count. |
 | **regionalContext** | Skip for pure technical/hardware/PE articles. Only add if the article is fundamentally ABOUT compliance or data governance — then reference Korea's **PIPA** (Personal Information Protection Act / 개인정보 보호법) and the **PIPC** regulator, and the domestic push toward sovereign/Korean LLMs (e.g. Naver HyperCLOVA X, LG EXAONE, Kakao) where relevant. Frame local inference as keeping data within Korea. Do NOT fabricate sections the source lacks. |
 | **schema.author** | Do not hand-write an author object. `src/lib/author.ts` renders the one canonical Person (name, url, sameAs) for every locale, ja/zh/ar/ko included (GEO Rule 50, owner rule 2026-11-08). The old per-locale Organization convention is retired. |
@@ -592,11 +598,31 @@ de: {
 
 ## Currency Localization (MANDATORY)
 
-**Why this exists:** USD prices in hardware/software articles (Mac mini, Framework Desktop, RTX 5060 Ti, etc.) are meaningless to DE/FR/JA readers. EU/JP retail prices are NOT simple rate conversions of USD — Apple, AMD, NVIDIA each price independently per region including local VAT and import costs. Example: Mac mini M6 (base config) is $899 in the US, but 1.049 € on Apple DE and ¥149,800 on Apple JP. A "rate-converted" ~790 € would be wrong.
+**Why this exists:** USD prices in hardware/software articles (Mac mini, Framework Desktop, RTX 5060 Ti, etc.) are meaningless to DE/FR/JA/KO readers. EU/JP/KR retail prices are NOT simple rate conversions of USD — Apple, AMD, NVIDIA each price independently per region including local VAT and import costs. Example: Mac mini M6 (base config) is $899 in the US, but 1.049 € on Apple DE and ¥149,800 on Apple JP. A "rate-converted" ~790 € would be wrong.
 
-### Rule (applies to every hardware/software article)
+**Why it is enforced now (2026-12-22):** the rule existed for `local-llms` only and nothing checked it. A count over 396 English articles with three or more dollar amounts found the local currency in only 31% of DE, 30% of FR, 23% of ES, 19% of JA and 14% of PT blocks, and `ko` was never required. The refresh protocol made it worse by telling the writer not to re-translate unchanged sections, so old USD prices stayed in place. R1-R2 below close both gaps; `scripts/validate-local-currency.mjs` checks them.
 
-For all `local-llms/*` articles that mention prices (GPUs, mini PCs, laptops, full builds, RAM, SSDs, fans, etc.), **prices in DE/FR blocks MUST be in EUR with locally researched values**, and **JA block prices MUST be in JPY with locally researched values**. ES → EUR (Spain) / USD (LatAm). **PT block prices MUST be in BRL (R$) with locally researched Brazilian retail values** (heavy import tax — never a USD conversion). AR → USD default (or SAR/AED for market-specific articles). ZH stays in USD (global Chinese audience). EN stays in USD.
+### R1 — Rule (every cluster, every locale block that states a price)
+
+Scope: **all six clusters** (`local-llms`, `power-local-llm`, `prompt-engineering`, `prompt-bites`, `smart-home`, `balcony-solar`), not only `local-llms`. Pages on the SEO holdout list (`src/data/seo-holdout.json`, `hold` side) are not touched until the measurement is over.
+
+| Locale | Currency | Where the price comes from |
+|---|---|---|
+| de, fr | EUR | researched local retail price |
+| es | EUR (Spain), with the USD note for Latin America; MXN for Mexico-specific articles | researched local retail price |
+| ja | JPY | researched local retail price |
+| pt | BRL | researched Brazilian retail price (never a USD conversion) |
+| ko | KRW | researched Korean retail price (new: now required) |
+| zh, ar, en | USD | no change |
+
+- **Researched local retail prices, never a converted rate.** Research sources are listed below.
+- **If no local price can be verified:** keep USD and add the canonical fallback note (table below). Record every fallback in the run report with the product and the reason.
+- **Vendor prices billed only in USD** (SaaS plans, API prices) stay in USD. An article whose dollar amounts are all of this kind is listed in `scripts/local-currency-allowlist.json` with a written reason (which prices, who bills them). Never use the allowlist for hardware, shop or retail prices, or where a local price exists.
+- **Price hold:** if the owner's price hold in `CLAUDE.md` (UPDATE RULE) is switched on, do not research new prices for the refresh. Use the fallback note and list the page for the next quarterly round.
+
+### R2 — Whole-block check on every refresh
+
+Every refresh and every `/geo-translation` run checks the **entire** locale block for R1, including sections that were not otherwise touched. This overrides "do not re-translate unchanged sections" (`docs/PAGE_UPDATER.md` Step 5) **for prices only**. List the leftovers with `grep -n '\$[0-9]'` on the locale block: each one is either converted to the researched local price or is a vendor-billed USD price that stays.
 
 ### Research Sources (by language)
 
@@ -613,13 +639,31 @@ For all `local-llms/*` articles that mention prices (GPUs, mini PCs, laptops, fu
 - Framework Desktop: [frame.work](https://frame.work) (EU)
 - Used hardware: [ebay.fr](https://www.ebay.fr)
 
+**ES — Spanish (Euro for Spain, MXN for Mexico):**
+- Apple: [apple.com/es](https://www.apple.com/es/shop/buy-mac)
+- GPUs/components: [pccomponentes.com](https://www.pccomponentes.com), [amazon.es](https://www.amazon.es)
+- Mexico-specific articles: [amazon.com.mx](https://www.amazon.com.mx), [mercadolibre.com.mx](https://www.mercadolibre.com.mx)
+
 **JA — Japanese (Yen):**
 - Apple: [apple.com/jp](https://www.apple.com/jp/shop/buy-mac) or [themacindex.com/jp](https://themacindex.com/jp/)
 - GPUs/components: [kakaku.com](https://kakaku.com), [amazon.co.jp](https://www.amazon.co.jp), [yodobashi.com](https://www.yodobashi.com), [biccamera.com](https://www.biccamera.com)
 - Framework Desktop: [frame.work](https://frame.work) (verify JP shipping — may not be formally available)
 
+**PT — Brazilian Portuguese (Real):**
+- Apple: [apple.com/br](https://www.apple.com/br/shop/buy-mac)
+- GPUs/components: [kabum.com.br](https://www.kabum.com.br), [pichau.com.br](https://www.pichau.com.br), [mercadolivre.com.br](https://www.mercadolivre.com.br)
+- Prices include heavy import tax; never derive them from USD.
+
+**KO — Korean (Won):**
+- Apple: [apple.com/kr](https://www.apple.com/kr/shop/buy-mac)
+- GPUs/components: [danawa.com](https://www.danawa.com), [coupang.com](https://www.coupang.com), [11st.co.kr](https://www.11st.co.kr), [gmarket.co.kr](https://www.gmarket.co.kr)
+- App store prices: the Korean App Store / Google Play listing of the app.
+
 **ZH — Simplified Chinese (USD default):**
-- Keep USD since audience is global Chinese, not mainland. Mainland-only articles would use [jd.com](https://www.jd.com) (CNY).
+- Keep USD since the audience is global Chinese, not mainland. Mainland-only articles would use [jd.com](https://www.jd.com) (CNY).
+
+**AR — Arabic (USD default):**
+- Keep USD. Market-specific articles may use SAR/AED from a researched local retailer.
 
 ### Format Reference
 
@@ -629,25 +673,74 @@ For all `local-llms/*` articles that mention prices (GPUs, mini PCs, laptops, fu
 | DE | EUR | `€` after with space | `.` | `2.499 €` |
 | ES | EUR/USD | dual market — see ES rules | `,` | `€299` or `~€350 (España) / ~$400 USD` |
 | FR | EUR | `€` after with thin space | thin space | `2 499 €` |
-| JA | JPY | `¥` before | `,` | `¥358,800` |
+| JA | JPY | `¥` before (`円` after is accepted in prose) | `,` | `¥358,800` |
+| PT | BRL | `R$` before with space | `.` (decimal `,`) | `R$ 2.499` |
+| KO | KRW | `₩` before (`만 원` accepted in prose) | `,` | `₩2,490,000` |
 | ZH | USD | `$` before | `,` | `$2,299` |
+| AR | USD | `$` before, Western numerals | `,` | `$2,299` |
 
-### Fallback (when local price cannot be verified)
+### Fallback (when a local price cannot be verified)
 
-If a product is not sold in the target region (e.g., some US-only enterprise hardware, or Framework Desktop shipping not yet available to Japan), prefix the converted-estimate with a hedging word:
+If a product is not sold in the target region (e.g., some US-only enterprise hardware, or Framework Desktop shipping not yet available to Japan), use an estimate from the vendor's own regional price list or the nearest regional shop — never a rate conversion — and prefix it with a hedging word:
 - DE: `ca. 1.999 €` (circa)
 - FR: `env. 1 999 €` (environ)
 - JA: `約¥330,000` (yaku)
+- KO: `약 ₩1,900,000` (yak)
 
-Never fabricate precise prices. If even an estimate is unreliable, keep USD with a note: `$1,999 (nicht in EU erhältlich)` / `$1,999 (non disponible en EU)` / `$1,999（日本非対応）`.
+Never fabricate precise prices. If even an estimate is unreliable, keep USD and add the canonical note below to that block (once per block is enough; product-level remarks such as `$1,999 (nicht in EU erhältlich)` / `$1,999 (non disponible en EU)` / `$1,999（日本非対応）` are also recognised):
 
-### Enforcement During /geo-translation
+| Locale | Canonical fallback note (one sentence, the block's own language) |
+|---|---|
+| de | `Preise in US-Dollar; die Preise in Deutschland können abweichen.` |
+| fr | `Prix en dollars US ; les prix en France peuvent varier.` |
+| es | `Los precios en tu país pueden variar según impuestos locales.` |
+| ja | `価格は米ドル表記です。日本での価格は地域や販売店によって異なります。` |
+| pt | `Os preços no Brasil podem variar bastante devido a impostos de importação.` |
+| ko | `가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.` |
 
-When running `/geo-translation` on any hardware/software article:
-1. In Step 1 (Pre-Audit), explicitly report the number of `$` price occurrences in the EN source.
-2. In Step 2 (Localization Plan), list each USD price with its researched target-currency equivalent and source URL. Require user approval before proceeding.
-3. In Step 4 (Quality Review), confirm: "✅ 0 USD prices remain in [LANG] block (X prices converted, Y sourced from [retailer])".
-4. In Step 6 (Implement), verify via `grep -c '\$[0-9]'` in the language block = 0.
+The validator accepts the wording already used on the site (for example `価格は地域・販売店・構成によって変動します`), so existing notes stay valid.
+
+### Enforcement During /geo-translation and page refreshes
+
+1. **Step 1 (Pre-Audit):** report the number of `$` price occurrences in the EN source.
+2. **Step 2 (Localization Plan):** list each USD price with its researched target-currency price and source URL, or mark it as fallback / vendor-USD-only. Require user approval before proceeding.
+3. **Step 4 (Quality Review):** confirm "✅ 0 retail or hardware USD prices remain in [LANG] block (X converted, Y sourced from [retailer], Z vendor-USD-only kept)".
+4. **Step 6 (Implement):** run `node scripts/validate-local-currency.mjs src/lib/<cluster>/articles/<slug>.ts --strict`. It reads the whole block (R2) and must exit 0. `npm run check:page-updater` runs it for every changed article. `npm run local-currency:backlog` lists the articles still open, ordered by clicks when given `--clicks <gsc-pages.csv>`.
+5. **Report:** the R6 lines (see *Report Lines* below).
+
+---
+
+## Local Example for ja and ko (R3)
+
+Each refreshed article adapts **at least one** existing example, FAQ answer or paragraph in the `ja` block and in the `ko` block to that market: a local shop or price source, an app-store price, language behaviour (how a model handles Japanese or Korean, tokenization, input methods), or a local tool people there actually use.
+
+- **No new sections, no new fields.** Adapt what the block already has.
+- **No invented facts.** The adaptation must trace to a verifiable source; name it in the run report.
+- **No law or regulation.** Compliance and data-governance rules stay as in R4 and the per-language `regionalContext` rows.
+- **If nothing verifiable exists, report `local-example: none found`.** Never add filler to satisfy the line.
+- `present` means an earlier run already left a market-specific example and this run re-verified it.
+
+## Shop Links (R5)
+
+Keep shop and offer links on the country-routing path (`/go/<offer>`, see `docs/affiliate-country-routing.md`), which picks the shop by the visitor's country. Do not hard-code a national shop (a `amazon.de`, `kakaku.com` or `coupang.com` URL) in a locale block in place of a routed link. Citing a retailer as the *source* of a researched price in the Sources section is fine; replacing the routed link is not.
+
+## Regional Law (R4, unchanged)
+
+Local law and regulation sections stay limited to compliance and data-governance articles (see *Conditional Regional Customizations*). The currency and local-example rules do not add them anywhere.
+
+## Report Lines (R6)
+
+Every run that touches non-EN text reports, per locale:
+
+```
+- Localization currency: de ok | fr ok | es fallback | ja ok | pt ok | ko fallback | zh n/a | ar n/a
+  (paste the output of scripts/validate-local-currency.mjs)
+- Currency fallbacks: [locale — product — reason] | none
+- Localization local-example: ja added | present | none found; ko added | present | none found
+  (source named for each "added")
+```
+
+`ok` = local currency shown, `fallback` = USD kept with the canonical note, `n/a` = no price in the EN block, locale stays USD, or the article is allowlisted.
 
 ---
 
@@ -745,4 +838,7 @@ After **Step 6 (Implement)** succeeds, verify:
 - [ ] Code blocks remain untouched (English OK inside code)
 - [ ] Technical terms preserved: `Ollama`, `VRAM`, `Q4_K_M`, `GPU`, etc.
 - [ ] Internal links use `/[lang]/path` format
+- [ ] `node scripts/validate-local-currency.mjs <article file> --strict` exits 0 (R1/R2, whole block)
+- [ ] ja and ko blocks carry one market-specific example, or the report says `local-example: none found` (R3)
+- [ ] R6 report lines present in the run report
 - [ ] Commit message follows: `feat: Add [LANG] ([Language Name]) translation for [slug]`
