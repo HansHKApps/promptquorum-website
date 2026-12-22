@@ -2194,6 +2194,11 @@
     "urlSlug": "docmost-review",
     "url": "/power-local-llm/docmost-review"
   },
+  "vegaflow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vegaflow-review",
+    "url": "/power-local-llm/vegaflow-review"
+  },
   "localdive": {
     "cluster": "power-local-llm",
     "urlSlug": "localdive-review",
