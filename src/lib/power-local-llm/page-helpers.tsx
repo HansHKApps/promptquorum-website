@@ -1332,6 +1332,7 @@ const HUB_THEMES: Array<{
       'docsgpt-review',
       'notely-voice-review',
       'voiceink-review',
+      'macparakeet-review',
       'affine-review',
       'scrypted-review',
       'openvoiceos-review',

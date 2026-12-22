@@ -2084,6 +2084,11 @@
     "urlSlug": "voiceink-review",
     "url": "/power-local-llm/voiceink-review"
   },
+  "macparakeet": {
+    "cluster": "power-local-llm",
+    "urlSlug": "macparakeet-review",
+    "url": "/power-local-llm/macparakeet-review"
+  },
   "affine": {
     "cluster": "power-local-llm",
     "urlSlug": "affine-review",
