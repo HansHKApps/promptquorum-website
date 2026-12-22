@@ -1462,7 +1462,7 @@
     "title": "AI Code Review 2026: Best Tools Ranked (CodeRabbit, Greptile, Snyk) + Prompt Framework",
     "excerpt": "CodeRabbit vs Greptile vs Snyk vs Qodo compared: pricing, free tiers, self-hosting, Bitbucket support and vendor-reported bug catch rates of 44–82%.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1471,7 +1471,7 @@
     "title": "KI-Code-Review 2026: Die besten Tools im Ranking (CodeRabbit, Greptile, Snyk) + Prompt-Framework",
     "excerpt": "CodeRabbit vs Greptile vs Snyk vs Qodo im Vergleich: Preise, Gratis-Tarife, Self-Hosting, Bitbucket-Support und Erkennungsraten von 44–82% (Hersteller).",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/de/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1480,7 +1480,7 @@
     "title": "Révision de code par IA en 2026 : classement des outils (CodeRabbit, Greptile, Snyk) + framework de prompts",
     "excerpt": "CodeRabbit vs Greptile vs Snyk vs Qodo : tarifs, offres gratuites, auto-hébergement, Bitbucket et taux de détection de 44–82% annoncés par les éditeurs.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/fr/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1489,7 +1489,7 @@
     "title": "AI コードレビュー2026：おすすめツール比較（CodeRabbit、Greptile、Snyk）とプロンプトフレームワーク",
     "excerpt": "CodeRabbit、Greptile、Snyk、Qodoを比較。料金、無料枠、セルフホスト、Bitbucket対応、ベンダー報告のバグ検出率44～82%を解説します。",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/ja/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1498,7 +1498,7 @@
     "title": "AI 代码审查 2026：工具排名（CodeRabbit、Greptile、Snyk）与提示框架",
     "excerpt": "CodeRabbit、Greptile、Snyk、Qodo对比：价格、免费版、自托管、Bitbucket支持，以及厂商自测的44–82%缺陷检出率。",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/zh/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1507,7 +1507,7 @@
     "title": "Revisión de Código con IA 2026: Ranking de Herramientas (CodeRabbit, Greptile, Snyk) + Framework de Prompts",
     "excerpt": "CodeRabbit vs Greptile vs Snyk vs Qodo: precios, planes gratuitos, autohospedaje, Bitbucket y detección de bugs del 44–82 % según los proveedores.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/es/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1516,7 +1516,7 @@
     "title": "Revisão de Código com IA 2026: Melhores Ferramentas (CodeRabbit, Greptile, Snyk) + Framework de Prompts",
     "excerpt": "CodeRabbit vs Greptile vs Snyk vs Qodo: preços, planos gratuitos, auto-hospedagem, Bitbucket e taxas de detecção de 44–82% (dados dos fornecedores).",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/pt/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1525,7 +1525,7 @@
     "title": "مراجعة الكود بالذكاء الاصطناعي ⁨2026⁩: أفضل الأدوات مرتبة (⁨CodeRabbit⁩، ⁨Greptile⁩، ⁨Snyk⁩) + إطار التعليمات",
     "excerpt": "مقارنة ⁨CodeRabbit⁩ و⁨Greptile⁩ و⁨Snyk⁩ و⁨Qodo⁩: الأسعار والخطط المجانية والاستضافة الذاتية ومعدلات اكتشاف ⁨44–82%⁩ من المزوِّد.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/ar/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -1534,7 +1534,7 @@
     "title": "AI 코드 리뷰 2026: 최고 도구 순위 (CodeRabbit, Greptile, Snyk) + 프롬프트 프레임워크",
     "excerpt": "CodeRabbit, Greptile, Snyk, Qodo 비교: 가격, 무료 플랜, 자체 호스팅, Bitbucket 지원, 벤더 보고 버그 탐지율 44–82%.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-22",
     "url": "/ko/prompt-engineering/ai-code-review",
     "cluster": "prompt-engineering"
   },
@@ -22924,8 +22924,8 @@
   },
   {
     "lang": "en",
-    "title": "Local LLM Apps & Software Directory: 527 Tools for Running AI Locally",
-    "excerpt": "Compare 527 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
+    "title": "Local LLM Apps & Software Directory: 528 Tools for Running AI Locally",
+    "excerpt": "Compare 528 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/directory",
@@ -22933,8 +22933,8 @@
   },
   {
     "lang": "de",
-    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 527 Apps zum lokalen Ausführen",
-    "excerpt": "Lokale KI Software im Vergleich: 527 LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
+    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 528 Apps zum lokalen Ausführen",
+    "excerpt": "Lokale KI Software im Vergleich: 528 LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/de/directory",
@@ -22942,8 +22942,8 @@
   },
   {
     "lang": "fr",
-    "title": "Répertoire des logiciels et outils LLM locaux : 527 apps pour exécuter l'IA en local",
-    "excerpt": "Comparez 527 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
+    "title": "Répertoire des logiciels et outils LLM locaux : 528 apps pour exécuter l'IA en local",
+    "excerpt": "Comparez 528 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/fr/directory",
@@ -22951,8 +22951,8 @@
   },
   {
     "lang": "ja",
-    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす527のアプリ＆ツール",
-    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを527件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
+    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす528のアプリ＆ツール",
+    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを528件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/ja/directory",
@@ -22960,8 +22960,8 @@
   },
   {
     "lang": "zh",
-    "title": "本地AI工具与LLM应用目录：527款软件，在本地运行AI",
-    "excerpt": "想知道本地AI有哪些工具？对比527款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。",
+    "title": "本地AI工具与LLM应用目录：528款软件，在本地运行AI",
+    "excerpt": "想知道本地AI有哪些工具？对比528款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/zh/directory",
@@ -22969,8 +22969,8 @@
   },
   {
     "lang": "es",
-    "title": "Directorio de herramientas y software de LLM local: 527 apps para ejecutar IA en local",
-    "excerpt": "Compara 527 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
+    "title": "Directorio de herramientas y software de LLM local: 528 apps para ejecutar IA en local",
+    "excerpt": "Compara 528 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/es/directory",
@@ -22978,8 +22978,8 @@
   },
   {
     "lang": "pt",
-    "title": "O diretório completo de software de IA e LLM local: 527 apps e ferramentas para executar IA localmente",
-    "excerpt": "Explore 527 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
+    "title": "O diretório completo de software de IA e LLM local: 528 apps e ferramentas para executar IA localmente",
+    "excerpt": "Explore 528 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/pt/directory",
@@ -22987,8 +22987,8 @@
   },
   {
     "lang": "ar",
-    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 527 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً",
-    "excerpt": "تصفّح 527 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
+    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 528 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً",
+    "excerpt": "تصفّح 528 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/ar/directory",
@@ -22996,8 +22996,8 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 527개 앱과 도구",
-    "excerpt": "로컬 LLM 프로그램과 로컬 AI 앱 527개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.",
+    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 528개 앱과 도구",
+    "excerpt": "로컬 LLM 프로그램과 로컬 AI 앱 528개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-22",
     "url": "/ko/directory",
@@ -48840,6 +48840,87 @@
     "publishDate": "2026-12-21",
     "dateModified": "2026-12-21",
     "url": "/ko/power-local-llm/pr-agent-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "OpenQodex Review: Open-Source AI Code Review Before You Push",
+    "excerpt": "OpenQodex runs scanners and a separate Claude Code or Codex reviewer before you push. Apache 2.0, setup, data flow, limits and the Qodo difference.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "OpenQodex Test: Quelloffenes KI-Code-Review vor dem Push",
+    "excerpt": "OpenQodex startet vor dem Push Scanner und einen separaten Claude-Code- oder Codex-Reviewer. Apache 2.0, Einrichtung, Datenfluss, Grenzen, Qodo-Abgrenzung.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/de/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test d'OpenQodex : revue de code IA libre avant le push",
+    "excerpt": "OpenQodex lance des scanners et un relecteur Claude Code ou Codex distinct avant le push. Apache 2.0, installation, données, limites, différence avec Qodo.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/fr/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "OpenQodexレビュー：プッシュ前のオープンソースAIコードレビュー",
+    "excerpt": "OpenQodexはプッシュ前にスキャナーと別のClaude Code／Codexレビュアーを実行します。Apache 2.0、導入、データの流れ、制限、Qodoとの違いを整理しました。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ja/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "OpenQodex 评测：推送前的开源 AI 代码评审",
+    "excerpt": "OpenQodex 在推送前运行扫描器和独立的 Claude Code 或 Codex 评审者。Apache 2.0，安装、数据流向、限制及与 Qodo 的区别。",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/zh/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de OpenQodex: revisión de código con IA antes del push",
+    "excerpt": "OpenQodex ejecuta escáneres y un revisor aparte de Claude Code o Codex antes del push. Apache 2.0, instalación, datos, límites y diferencia con Qodo.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/es/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do OpenQodex: revisão de código com IA antes do push",
+    "excerpt": "O OpenQodex roda scanners e um revisor separado do Claude Code ou do Codex antes do push. Apache 2.0, instalação, dados, limites e diferença da Qodo.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/pt/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة OpenQodex: مراجعة كود مفتوحة المصدر بالذكاء الاصطناعي قبل الدفع",
+    "excerpt": "يشغّل OpenQodex ماسحات ومراجعًا منفصلًا من Claude Code أو Codex قبل الدفع. ترخيص Apache 2.0 والتثبيت وتدفق البيانات والقيود والفرق عن Qodo.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ar/power-local-llm/openqodex-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "OpenQodex 리뷰: 푸시 전 오픈소스 AI 코드 리뷰",
+    "excerpt": "OpenQodex는 푸시 전에 스캐너와 별도의 Claude Code 또는 Codex 리뷰어를 실행합니다. Apache 2.0, 설치, 데이터 흐름, 한계, Qodo와의 차이.",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "url": "/ko/power-local-llm/openqodex-review",
     "cluster": "power-local-llm"
   },
   {
@@ -75008,81 +75089,81 @@
   {
     "lang": "en",
     "title": "Best Quantization for 6 GB VRAM: Which Level Fits?",
-    "excerpt": "Pick Q4_K_M for 8B models on 6 GB VRAM: a 4.6–5.0 GB file plus a 4k-token KV cache still fits. Q5_K_M is tight; Q6_K and Q8_0 do not fit. Sizes sourced.",
+    "excerpt": "Q4_K_M should fit 8B LLMs on 6 GB VRAM by calculation: a 4.9–5.0 GB file plus 4k KV cache. Q5_K_M is tight; Q6_K and Q8_0 do not fit. Quality cost shown.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "de",
     "title": "Beste Quantisierung für 6 GB VRAM: Welche Stufe passt?",
-    "excerpt": "Q4_K_M für 8B-Modelle bei 6 GB VRAM: 4,6–5,0 GB Datei plus 4k-Token-KV-Cache passen noch. Q5_K_M ist knapp, Q6_K und Q8_0 passen nicht. Mit Quellen.",
+    "excerpt": "Q4_K_M sollte rechnerisch für 8B-LLMs auf 6 GB VRAM passen: 4,9–5,0 GB Datei plus 4k-KV-Cache. Q5_K_M ist knapp, Q6_K und Q8_0 nicht. Mit Qualitätskosten.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/de/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "fr",
     "title": "Meilleure quantisation pour 6 Go de VRAM : quel niveau choisir ?",
-    "excerpt": "Q4_K_M pour les modèles 8B avec 6 Go de VRAM : un fichier de 4.6–5.0 Go plus un cache KV de 4k tokens tient encore. Q5_K_M est juste ; Q6_K et Q8_0 non.",
+    "excerpt": "Q4_K_M devrait tenir, par le calcul, pour les LLM 8B avec 6 Go de VRAM : fichier de 4,9–5,0 Go plus cache KV de 4k. Q5_K_M est juste ; Q6_K et Q8_0 non.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/fr/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ja",
     "title": "6 GB VRAM に最適な量子化レベルは？",
-    "excerpt": "6 GB VRAMの8BモデルはQ4_K_Mが適合：4.6〜5.0 GBのファイルに4kトークンのKVキャッシュを足しても収まります。Q5_K_Mは余裕なし、Q6_K以上は不可。",
+    "excerpt": "6 GB VRAMの8B LLMはQ4_K_Mが計算上収まる見込み：4.9〜5.0 GBのファイルと4kのKVキャッシュ。Q5_K_Mは余裕なし、Q6_K以上は不可。品質コスト付き。",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/ja/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "zh",
     "title": "6 GB 显存最佳量化等级是哪个？",
-    "excerpt": "6 GB 显存跑 8B 模型选 Q4_K_M：4.6–5.0 GB 的文件加上 4k tokens 的 KV 缓存仍可容纳。Q5_K_M 余量很小，Q6_K 及以上放不下。",
+    "excerpt": "6 GB 显存跑 8B LLM，Q4_K_M 按计算应可容纳：4.9–5.0 GB 的文件加 4k KV 缓存。Q5_K_M 余量很小，Q6_K 及以上放不下。含各等级质量代价。",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/zh/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "es",
-    "title": "¿Mejor cuantización para 6 GB de VRAM: qué nivel cabe?",
-    "excerpt": "Q4_K_M para modelos 8B con 6 GB de VRAM: un archivo de 4.6–5.0 GB más una caché KV de 4k tokens aún cabe. Q5_K_M queda justo; Q6_K y Q8_0 no caben.",
+    "title": "Mejor cuantización para 6 GB de VRAM: ¿qué nivel cabe?",
+    "excerpt": "Q4_K_M debería caber, según el cálculo, en LLM de 8B con 6 GB de VRAM: archivo de 4,9–5,0 GB más caché KV de 4k. Q5_K_M queda justo; Q6_K y Q8_0 no caben.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/es/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "pt",
     "title": "Melhor quantização para 6 GB de VRAM: qual nível cabe?",
-    "excerpt": "Q4_K_M para modelos 8B com 6 GB de VRAM: um arquivo de 4.6–5.0 GB mais cache KV de 4k tokens ainda cabe. Q5_K_M fica apertado; Q6_K e Q8_0 não cabem.",
+    "excerpt": "Q4_K_M deve caber, pelo cálculo, em LLMs 8B com 6 GB de VRAM: arquivo de 4,9–5,0 GB mais cache KV de 4k. Q5_K_M fica apertado; Q6_K e Q8_0 não cabem.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/pt/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ar",
     "title": "أفضل تكميم لـ⁨6 GB VRAM⁩: أي مستوى يتسع؟",
-    "excerpt": "اختر Q4_K_M لنماذج 8B مع 6 GB VRAM: ملف بحجم 4.6–5.0 GB مع ذاكرة KV لسياق 4k رمز يتسع. Q5_K_M ضيق، و Q6_K و Q8_0 لا يتسعان.",
+    "excerpt": "من المتوقع حسابياً أن يتسع Q4_K_M لنماذج LLM بحجم 8B على 6 GB VRAM: ملف 4.9–5.0 GB مع KV بسياق 4k. Q5_K_M ضيق، و Q6_K و Q8_0 لا يتسعان.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/ar/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ko",
     "title": "6GB VRAM에 최적화된 양자화: 어떤 레벨이 적합한가?",
-    "excerpt": "6GB VRAM의 8B 모델에는 Q4_K_M이 적합합니다. 4.6~5.0GB 파일과 4k 토큰 KV 캐시가 들어갑니다. Q5_K_M은 여유가 없고 Q6_K 이상은 불가합니다.",
+    "excerpt": "6GB VRAM의 8B LLM에는 Q4_K_M이 계산상 들어갈 것으로 보입니다. 4.9~5.0GB 파일과 4k KV 캐시. Q5_K_M은 여유가 없고 Q6_K 이상은 불가합니다.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-22",
     "url": "/ko/prompt-bites/best-quantization-6gb-vram",
     "cluster": "prompt-bites"
   },

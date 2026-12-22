@@ -3991,7 +3991,7 @@
       "images": []
     },
     "ai-code-review": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 527 listed projects."
+          "title": "The 14 categories of the directory, covering 528 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -12285,6 +12285,24 @@
       ],
       "images": []
     },
+    "openqodex-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "fabric-review": {
       "dateModified": "2026-12-21",
       "lastFactChecked": null,
@@ -18157,7 +18175,7 @@
       "images": []
     },
     "bestQuantization6gbVram": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-05-23",
       "hasSections": true,
