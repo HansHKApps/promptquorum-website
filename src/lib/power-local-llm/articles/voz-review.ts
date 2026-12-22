@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Voz is an on-device speech recognition SDK with word-level timestamps from Desert Ant Labs, for Apple devices, Android, Windows, Linux and the browser. It is a tool for app developers, with a command-line route through the separate Desert Ant CLI. This review covers languages, requirements, licence, privacy and limits, based on the project’s own documentation; PromptQuorum has not tested it hands-on.",
     "metaDescription": "Voz is an on-device speech recognition SDK by Desert Ant Labs: 25 languages, word timestamps, source-available licence. Requirements and limits checked.",
     "twitterDescription": "Voz review: on-device speech recognition SDK in 25 European languages with word timestamps. Source-available, free tier. Docs checked, not hands-on tested.",
-    "audience": "Developers who want speech-to-text inside an iOS, Android, desktop or web app without sending audio to a cloud service, and readers who want the languages, licence and limits first.",
+    "audience": "Developers who want speech-to-text inside an iOS, Android, desktop or web app where, according to the project, audio is not sent to a cloud service, and readers who want the languages, licence and limits first.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -337,7 +337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "Voz suits developers who need speech-to-text inside their own app on Apple devices, Android, Windows, Linux or the web, in one of 25 European languages, with word timestamps and without sending audio to a cloud service.",
+          "Voz suits developers who need speech-to-text inside their own app on Apple devices, Android, Windows, Linux or the web, in one of 25 European languages, with word timestamps and, according to the project, without sending audio to a cloud service.",
           "The reservations: it is an SDK, not an app; the licence is source-available, with a free tier of 100,000 monthly licences and an API key for production; there is no Japanese, Chinese, Korean or Arabic and no language detection; the speed and accuracy figures are the project’s own; and PromptQuorum did not test any feature."
         ]
       },
@@ -378,7 +378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Voz ist ein SDK von Desert Ant Labs für Spracherkennung auf dem Gerät mit Zeitstempeln pro Wort, für Apple-Geräte, Android, Windows, Linux und den Browser. Es richtet sich an App-Entwickler; über die separate Desert Ant CLI gibt es einen Weg per Kommandozeile. Der Test behandelt Sprachen, Voraussetzungen, Lizenz, Datenschutz und Grenzen auf Basis der Projektdokumentation; PromptQuorum hat Voz nicht praktisch getestet.",
     "metaDescription": "Voz ist ein SDK von Desert Ant Labs für Spracherkennung auf dem Gerät: 25 Sprachen, Wortzeitstempel, Source-Available-Lizenz. Voraussetzungen und Grenzen geprüft.",
     "twitterDescription": "Voz im Test: SDK für Spracherkennung auf dem Gerät in 25 europäischen Sprachen mit Wortzeitstempeln. Source-available, Gratisstufe. Doku geprüft, nicht praktisch getestet.",
-    "audience": "Entwickler, die Sprache-zu-Text in einer iOS-, Android-, Desktop- oder Web-App nutzen wollen, ohne Audio an einen Cloud-Dienst zu senden, und Leser, die zuerst Sprachen, Lizenz und Grenzen kennen möchten.",
+    "audience": "Entwickler, die Sprache-zu-Text in einer iOS-, Android-, Desktop- oder Web-App nutzen wollen, wobei laut Projekt kein Audio an einen Cloud-Dienst gesendet wird, und Leser, die zuerst Sprachen, Lizenz und Grenzen kennen möchten.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -694,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Fazit",
         "content": [
-          "Voz eignet sich für Entwickler, die Sprache-zu-Text in der eigenen App auf Apple-Geräten, Android, Windows, Linux oder im Web brauchen, in einer von 25 europäischen Sprachen, mit Wortzeitstempeln und ohne Audio an einen Cloud-Dienst zu senden.",
+          "Voz eignet sich für Entwickler, die Sprache-zu-Text in der eigenen App auf Apple-Geräten, Android, Windows, Linux oder im Web brauchen, in einer von 25 europäischen Sprachen, mit Wortzeitstempeln und laut Projekt ohne Audio an einen Cloud-Dienst zu senden.",
           "Die Vorbehalte: Es ist ein SDK, keine App; die Lizenz ist source-available, mit einer Gratisstufe von 100.000 Lizenzen pro Monat und einem API-Schlüssel für den Produktivbetrieb; es gibt kein Japanisch, Chinesisch, Koreanisch oder Arabisch und keine automatische Sprachidentifikation; Tempo- und Genauigkeitsangaben stammen vom Projekt selbst, und PromptQuorum hat keine Funktion getestet."
         ]
       },
@@ -735,7 +735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Voz es un SDK de reconocimiento de voz en el dispositivo, con marcas de tiempo por palabra, de Desert Ant Labs, para dispositivos Apple, Android, Windows, Linux y el navegador. Está pensado para desarrolladores de apps, con una vía por línea de comandos mediante la Desert Ant CLI, que es un proyecto aparte. La reseña cubre idiomas, requisitos, licencia, privacidad y límites según la documentación del propio proyecto; PromptQuorum no lo ha probado en la práctica.",
     "metaDescription": "Voz es un SDK de reconocimiento de voz en el dispositivo de Desert Ant Labs: 25 idiomas, marcas de tiempo por palabra, licencia de código disponible. Requisitos y límites revisados.",
     "twitterDescription": "Reseña de Voz: SDK de reconocimiento de voz en el dispositivo en 25 idiomas europeos con marcas de tiempo por palabra. Nivel gratuito. Documentación revisada, sin pruebas prácticas.",
-    "audience": "Desarrolladores que quieren voz a texto dentro de una app para iOS, Android, escritorio o web sin enviar audio a un servicio en la nube, y lectores que quieren conocer primero los idiomas, la licencia y los límites.",
+    "audience": "Desarrolladores que quieren voz a texto dentro de una app para iOS, Android, escritorio o web donde, según el proyecto, el audio no se envía a un servicio en la nube, y lectores que quieren conocer primero los idiomas, la licencia y los límites.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1051,7 +1051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredicto",
         "content": [
-          "Voz encaja con desarrolladores que necesitan voz a texto dentro de su propia app en dispositivos Apple, Android, Windows, Linux o la web, en uno de 25 idiomas europeos, con marcas de tiempo por palabra y sin enviar audio a un servicio en la nube.",
+          "Voz encaja con desarrolladores que necesitan voz a texto dentro de su propia app en dispositivos Apple, Android, Windows, Linux o la web, en uno de 25 idiomas europeos, con marcas de tiempo por palabra y, según el proyecto, sin enviar audio a un servicio en la nube.",
           "Las reservas: es un SDK, no una app; la licencia es de código disponible, con un nivel gratuito de 100.000 licencias mensuales y una clave de API para producción; no hay japonés, chino, coreano ni árabe ni detección de idioma; las cifras de velocidad y precisión son del propio proyecto, y PromptQuorum no probó ninguna función."
         ]
       },
@@ -1092,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Voz est un SDK de reconnaissance vocale sur l’appareil, avec horodatage de chaque mot, développé par Desert Ant Labs pour les appareils Apple, Android, Windows, Linux et le navigateur. Il s’adresse aux développeurs d’applications, avec une voie en ligne de commande via la Desert Ant CLI, un projet distinct. Le test couvre langues, prérequis, licence, confidentialité et limites d’après la documentation du projet ; PromptQuorum ne l’a pas essayé en pratique.",
     "metaDescription": "Voz est un SDK de reconnaissance vocale sur l’appareil de Desert Ant Labs : 25 langues, horodatage des mots, licence à code source disponible. Prérequis et limites vérifiés.",
     "twitterDescription": "Test de Voz : SDK de reconnaissance vocale sur l’appareil en 25 langues européennes, avec horodatage des mots. Niveau gratuit. Documentation vérifiée, non testé en pratique.",
-    "audience": "Développeurs qui veulent la transcription vocale dans une application iOS, Android, de bureau ou web sans envoyer l’audio à un service cloud, et lecteurs qui veulent connaître d’abord les langues, la licence et les limites.",
+    "audience": "Développeurs qui veulent la transcription vocale dans une application iOS, Android, de bureau ou web où, selon le projet, l’audio n’est pas envoyé à un service cloud, et lecteurs qui veulent connaître d’abord les langues, la licence et les limites.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1408,7 +1408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "Voz convient aux développeurs qui ont besoin de la transcription vocale dans leur propre application sur appareils Apple, Android, Windows, Linux ou le web, dans l’une des 25 langues européennes, avec horodatage des mots et sans envoyer l’audio à un service cloud.",
+          "Voz convient aux développeurs qui ont besoin de la transcription vocale dans leur propre application sur appareils Apple, Android, Windows, Linux ou le web, dans l’une des 25 langues européennes, avec horodatage des mots et, selon le projet, sans envoyer l’audio à un service cloud.",
           "Les réserves : c’est un SDK, pas une application ; la licence est à code source disponible, avec un niveau gratuit de 100 000 licences par mois et une clé d’API pour la production ; il n’y a ni japonais, ni chinois, ni coréen, ni arabe, ni détection de la langue ; les chiffres de vitesse et de précision viennent du projet, et PromptQuorum n’a testé aucune fonction."
         ]
       },
@@ -1449,7 +1449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Vozは、Desert Ant Labsが提供する、単語ごとのタイムスタンプを返すオンデバイス音声認識SDKです。Apple製品、Android、Windows、Linux、ブラウザで使えます。アプリ開発者向けで、別プロジェクトのDesert Ant CLIを使えばコマンドラインでも試せます。本レビューでは、対応言語、動作要件、ライセンス、プライバシー、制約をプロジェクトの文書に基づいて扱います。PromptQuorumは実際には試していません。",
     "metaDescription": "VozはDesert Ant Labsのオンデバイス音声認識SDKです。25言語、単語タイムスタンプ、ソース公開型ライセンス。動作要件と制約を確認しました。",
     "twitterDescription": "Vozレビュー：ヨーロッパ系25言語に対応し、単語タイムスタンプを返すオンデバイス音声認識SDK。ソース公開型で無料枠あり。文書は確認済みですが、実機テストはしていません。",
-    "audience": "iOS、Android、デスクトップ、Webのアプリに、クラウドへ音声を送らずに音声文字起こしを組み込みたい開発者と、対応言語、ライセンス、制約を先に知りたい方。",
+    "audience": "iOS、Android、デスクトップ、Webのアプリに、プロジェクトによるとクラウドへ音声を送らずに音声文字起こしを組み込みたい開発者と、対応言語、ライセンス、制約を先に知りたい方。",
     "readTime": "読了6分",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1765,7 +1765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "結論",
         "content": [
-          "Vozは、Apple製品、Android、Windows、Linux、Webのいずれかで、自社アプリにヨーロッパ系25言語のいずれかの音声文字起こしを、単語タイムスタンプ付きで、クラウドへ音声を送らずに組み込みたい開発者に向いています。",
+          "Vozは、Apple製品、Android、Windows、Linux、Webのいずれかで、自社アプリにヨーロッパ系25言語のいずれかの音声文字起こしを、単語タイムスタンプ付きで、プロジェクトによるとクラウドへ音声を送らずに組み込みたい開発者に向いています。",
           "留意点：アプリではなくSDKであること。ライセンスはソース公開型で、無料枠は月10万ライセンス、本番利用にはAPIキーが必要なこと。日本語、中国語、韓国語、アラビア語に対応せず、言語の自動判定もないこと。速度と精度の数値はプロジェクト自身のものであること。PromptQuorumはどの機能も試していません。"
         ]
       },
@@ -1806,7 +1806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Voz 是 Desert Ant Labs 推出的设备端语音识别 SDK，可输出词级时间戳，适用于 Apple 设备、Android、Windows、Linux 和浏览器。它面向应用开发者，另有独立项目 Desert Ant CLI 可通过命令行使用。本评测依据项目自身文档，介绍支持语言、运行要求、许可、隐私和限制；PromptQuorum 未实际测试。",
     "metaDescription": "Voz 是 Desert Ant Labs 的设备端语音识别 SDK：支持 25 种语言，提供词级时间戳，采用源码可用许可。已核查运行要求与限制。",
     "twitterDescription": "Voz 评测：支持 25 种欧洲语言、提供词级时间戳的设备端语音识别 SDK。源码可用，有免费额度。已核查文档，未实际测试。",
-    "audience": "希望在 iOS、Android、桌面或网页应用中加入语音转文字、又不想把音频发送到云服务的开发者，以及想先了解支持语言、许可和限制的读者。",
+    "audience": "希望在 iOS、Android、桌面或网页应用中加入语音转文字、且据项目介绍无需把音频发送到云服务的开发者，以及想先了解支持语言、许可和限制的读者。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2122,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "结论",
         "content": [
-          "Voz 适合需要在自己的应用中加入语音转文字的开发者：覆盖 Apple 设备、Android、Windows、Linux 或网页，使用 25 种欧洲语言之一，需要词级时间戳，并且不想把音频发送到云服务。",
+          "Voz 适合需要在自己的应用中加入语音转文字的开发者：覆盖 Apple 设备、Android、Windows、Linux 或网页，使用 25 种欧洲语言之一，需要词级时间戳，并且据项目介绍无需把音频发送到云服务。",
           "需要注意：它是 SDK 而不是应用；许可为源码可用，免费额度为每月 10 万个许可，正式上线需要 API 密钥；不支持日语、中文、韩语和阿拉伯语，也不自动检测语言；速度和精度数据来自项目自身；PromptQuorum 未测试任何功能。"
         ]
       },
@@ -2163,7 +2163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "O Voz é um SDK de reconhecimento de voz no dispositivo, com marcas de tempo por palavra, da Desert Ant Labs, para dispositivos Apple, Android, Windows, Linux e navegador. É voltado a desenvolvedores de apps, com um caminho por linha de comando pela Desert Ant CLI, um projeto separado. A análise cobre idiomas, requisitos, licença, privacidade e limites segundo a documentação do próprio projeto; a PromptQuorum não o testou na prática.",
     "metaDescription": "O Voz é um SDK de reconhecimento de voz no dispositivo da Desert Ant Labs: 25 idiomas, marcas de tempo por palavra, licença de código disponível. Requisitos e limites verificados.",
     "twitterDescription": "Análise do Voz: SDK de reconhecimento de voz no dispositivo em 25 idiomas europeus, com marcas de tempo por palavra. Nível gratuito. Documentação verificada, sem teste prático.",
-    "audience": "Desenvolvedores que querem voz para texto dentro de um app para iOS, Android, desktop ou web sem enviar áudio a um serviço na nuvem, e leitores que querem conhecer primeiro os idiomas, a licença e os limites.",
+    "audience": "Desenvolvedores que querem voz para texto dentro de um app para iOS, Android, desktop ou web em que, segundo o projeto, o áudio não é enviado a um serviço na nuvem, e leitores que querem conhecer primeiro os idiomas, a licença e os limites.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2479,7 +2479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredito",
         "content": [
-          "O Voz serve a desenvolvedores que precisam de voz para texto dentro do próprio app em dispositivos Apple, Android, Windows, Linux ou na web, em um dos 25 idiomas europeus, com marcas de tempo por palavra e sem enviar áudio a um serviço na nuvem.",
+          "O Voz serve a desenvolvedores que precisam de voz para texto dentro do próprio app em dispositivos Apple, Android, Windows, Linux ou na web, em um dos 25 idiomas europeus, com marcas de tempo por palavra e, segundo o projeto, sem enviar áudio a um serviço na nuvem.",
           "As ressalvas: é um SDK, não um app; a licença é de código disponível, com nível gratuito de 100.000 licenças por mês e chave de API para produção; não há japonês, chinês, coreano nem árabe, nem detecção de idioma; os números de velocidade e precisão são do próprio projeto, e a PromptQuorum não testou nenhum recurso."
         ]
       },
@@ -2520,7 +2520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Voz حزمة SDK من Desert Ant Labs للتعرّف على الكلام على الجهاز مع طوابع زمنية لكل كلمة، تعمل على أجهزة Apple وAndroid وWindows وLinux والمتصفح. وهي موجّهة لمطوّري التطبيقات، وتتوفر طريقة سطر أوامر عبر Desert Ant CLI، وهو مشروع منفصل. تتناول المراجعة اللغات والمتطلبات والترخيص والخصوصية والحدود استناداً إلى وثائق المشروع نفسه؛ ولم تجرّبها PromptQuorum عملياً.",
     "metaDescription": "Voz حزمة SDK من Desert Ant Labs للتعرّف على الكلام على الجهاز: 25 لغة، وطوابع زمنية للكلمات، وترخيص متاح المصدر. تم التحقق من المتطلبات والحدود.",
     "twitterDescription": "مراجعة Voz: حزمة SDK للتعرّف على الكلام على الجهاز بـ 25 لغة أوروبية مع طوابع زمنية للكلمات. ترخيص متاح المصدر ومستوى مجاني. تم التحقق من الوثائق دون تجربة عملية.",
-    "audience": "المطوّرون الذين يريدون تحويل الكلام إلى نص داخل تطبيق iOS أو Android أو سطح المكتب أو الويب دون إرسال الصوت إلى خدمة سحابية، والقرّاء الذين يريدون معرفة اللغات والترخيص والحدود أولاً.",
+    "audience": "المطوّرون الذين يريدون تحويل الكلام إلى نص داخل تطبيق iOS أو Android أو سطح المكتب أو الويب حيث لا يُرسل الصوت، وفق المشروع، إلى خدمة سحابية، والقرّاء الذين يريدون معرفة اللغات والترخيص والحدود أولاً.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2836,7 +2836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "الخلاصة",
         "content": [
-          "يناسب Voz المطوّرين الذين يحتاجون إلى تحويل الكلام إلى نص داخل تطبيقهم على أجهزة Apple أو Android أو Windows أو Linux أو الويب، بإحدى 25 لغة أوروبية، مع طوابع زمنية للكلمات ودون إرسال الصوت إلى خدمة سحابية.",
+          "يناسب Voz المطوّرين الذين يحتاجون إلى تحويل الكلام إلى نص داخل تطبيقهم على أجهزة Apple أو Android أو Windows أو Linux أو الويب، بإحدى 25 لغة أوروبية، مع طوابع زمنية للكلمات ووفق المشروع دون إرسال الصوت إلى خدمة سحابية.",
           "التحفظات: هو حزمة SDK وليس تطبيقاً؛ والترخيص متاح المصدر مع مستوى مجاني يبلغ 100,000 ترخيص شهرياً ومفتاح API للإنتاج؛ ولا يدعم اليابانية ولا الصينية ولا الكورية ولا العربية، ولا يكتشف اللغة؛ وأرقام السرعة والدقة من المشروع نفسه؛ ولم تختبر PromptQuorum أي ميزة."
         ]
       },
@@ -2877,7 +2877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Voz는 Desert Ant Labs가 만든, 단어별 타임스탬프를 제공하는 온디바이스 음성 인식 SDK입니다. Apple 기기, Android, Windows, Linux, 브라우저에서 쓸 수 있습니다. 앱 개발자를 위한 도구이며, 별도 프로젝트인 Desert Ant CLI로 명령줄에서도 사용할 수 있습니다. 이 리뷰는 프로젝트 자체 문서를 바탕으로 지원 언어, 요구 사항, 라이선스, 개인정보, 한계를 다룹니다. PromptQuorum은 직접 테스트하지 않았습니다.",
     "metaDescription": "Voz는 Desert Ant Labs의 온디바이스 음성 인식 SDK입니다. 25개 언어, 단어 타임스탬프, 소스 공개형 라이선스. 요구 사항과 한계를 확인했습니다.",
     "twitterDescription": "Voz 리뷰: 유럽 25개 언어와 단어 타임스탬프를 지원하는 온디바이스 음성 인식 SDK. 소스 공개형, 무료 구간 있음. 문서를 확인했으며 직접 테스트하지는 않았습니다.",
-    "audience": "iOS, Android, 데스크톱, 웹 앱에 음성을 클라우드로 보내지 않고 음성-텍스트 변환을 넣으려는 개발자와, 지원 언어와 라이선스, 한계를 먼저 알고 싶은 독자.",
+    "audience": "iOS, Android, 데스크톱, 웹 앱에 프로젝트에 따르면 음성을 클라우드로 보내지 않고 음성-텍스트 변환을 넣으려는 개발자와, 지원 언어와 라이선스, 한계를 먼저 알고 싶은 독자.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -3193,7 +3193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "결론",
         "content": [
-          "Voz는 Apple 기기, Android, Windows, Linux, 웹 중 어느 곳에서든 자기 앱에 유럽 25개 언어 중 하나의 음성-텍스트 변환을 단어 타임스탬프와 함께, 오디오를 클라우드로 보내지 않고 넣으려는 개발자에게 맞습니다.",
+          "Voz는 Apple 기기, Android, Windows, Linux, 웹 중 어느 곳에서든 자기 앱에 유럽 25개 언어 중 하나의 음성-텍스트 변환을 단어 타임스탬프와 함께, 프로젝트에 따르면 오디오를 클라우드로 보내지 않고 넣으려는 개발자에게 맞습니다.",
           "유의할 점: 앱이 아니라 SDK라는 것, 라이선스가 소스 공개형이며 무료 구간은 월 100,000 라이선스이고 실서비스에는 API 키가 필요하다는 것, 일본어, 중국어, 한국어, 아랍어를 지원하지 않고 언어 감지도 없다는 것, 속도와 정확도 수치는 프로젝트가 직접 밝힌 것이라는 것, PromptQuorum이 어떤 기능도 테스트하지 않았다는 것입니다."
         ]
       },
