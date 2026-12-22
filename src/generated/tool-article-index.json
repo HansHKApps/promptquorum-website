@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 461,
+    "totalCount": 462,
     "capped": true
   },
   "llama.cpp": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 223,
+    "totalCount": 224,
     "capped": true
   },
   "Atomic Chat": {
