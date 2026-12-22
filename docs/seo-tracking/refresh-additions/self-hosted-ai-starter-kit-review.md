@@ -1,0 +1,562 @@
+
+## 2026-12-22 (vs origin/main)
+- What the n8n AI starter kit bundles (n8n, Ollama, Qdrant, PostgreSQL), how to install it, its testing-only status and the unmerged v2 branch.
+- The default branch (`main`) has had no update since 
+- ; n8n is building a v2 rewrite on a separate branch that is not merged (last commit 
+-  A separate v2 rewrite branch (`self-hosted-ai-starter-kit-next`, last commit 
+- ) is not merged either, so a fresh clone still gets the v1 template.
+- This page is general information, not security, legal or compliance advice. A workflow keeps its prompts on your own machine only while every AI node uses a local model, and running the kit locally does not by itself make a workflow comply with data-protection law such as the GDPR: that depends on t
+-  (the figure is from the README; n8n\'s homepage lists 500+ native integrations, read 
+-  those `latest` tags resolved to n8n 3.6.8, Ollama 0.40.25 and Qdrant 1.21.0 (the newest releases on GitHub that day), while the demo workflow was last changed on 
+- . PromptQuorum has not re-run the demo against these versions, so test it after pulling.
+-  — Latest commit on the unmerged v2 branch
+- A branch named `self-hosted-ai-starter-kit-next` is 32 commits ahead of `main` and none behind (GitHub compare view, read 
+- ). Its first commit, dated 
+- , is titled "self-hosted-ai-starter-kit v2 initial migration". It is not merged into `main`; the next section summarizes its README.
+-  A newer v2 rewrite branch is described in the next section.
+- The Unmerged v2 Rewrite on a Separate Branch
+- **n8n is building a v2 of the kit on the branch `self-hosted-ai-starter-kit-next`, and none of it is in `main` yet.** The branch README (last commit 
+- ) describes a different tool from the compose template reviewed above, so every detail below can change before a merge, or never reach `main`.
+- Format: the README calls v2 an "open-source Docker Compose service catalogue" run by Tilt, instead of one `docker-compose.yml` started with a profile
+- Tooling: an `n8n-starter` command-line tool, run through pnpm, handles setup, configuration, model choice and secrets; the README lists Docker Engine 25+, Docker Compose 2.24+, Tilt 0.37.7+, Node.js 24+ and pnpm 10 as prerequisites
+- n8n variants: four, from a single container on SQLite to queue mode with workers and an enterprise-license option
+- Models: Ollama or vLLM serve a shared model catalogue (Qwen3.5 in 0.8B, 2B and 4B when read), with an optional LiteLLM gateway; the hardware is set as `cpu-arm64`, `cpu-x86-64`, `gpu-nvidia` or `gpu-amd`
+- Network and versions: Traefik is the only service that publishes a port, on `127.0.0.1`, and routes the others at addresses such as `n8n.localhost`; image versions are pinned in per-service `.env` files instead of `latest`
+- Migration: the v1 guide moves to a legacy file, and a "Coming from v1" table maps the old Compose profiles to the new `AI_RUNTIME` setting
+- PromptQuorum has not run the v2 branch: this section restates its README and commit dates. Qdrant becomes an optional service that starts on demand there, and the optional n8n Assistant uses a privileged Docker-in-Docker sandbox that n8n documents as for development and testing only. For the stable 
+-  The README, n8n\'s documentation and n8n.io have no localized versions (checked 
+- ), so the setup instructions exist in English only.
+- You need team features such as single sign-on, shared workflows or Git-based version control: n8n\'s [Compare editions](https://docs.n8n.io/deploy/host-n8n/community-edition-features) page lists them as missing from the free Community edition, which is what n8n runs without a license key
+-  The same file uses the placeholders `N8N_ENCRYPTION_KEY=super-secret-key` and `N8N_USER_MANAGEMENT_JWT_SECRET=even-more-secret`, so replace both before the first start. The ports are published without a host address, and Docker [documents](https://docs.docker.com/engine/network/port-publishing/) th
+- Mistake 6: Pointing n8n at localhost for Ollama or Qdrant
+- Inside the Compose network n8n reaches the other services by name: the compose file defaults `OLLAMA_HOST` to `ollama:11434`, so a new credential should use `http://ollama:11434` for Ollama and `http://qdrant:6333` for Qdrant. n8n\'s [documentation](https://docs.n8n.io/integrations/builtin/cluster-n
+-  A separate v2 rewrite branch has newer commits (last on 
+- ) but is not merged; see the v2 section above.
+- How do I update the Self-hosted AI Starter Kit and back up my data?
+- The README updates the kit by pulling the images and recreating the containers: `docker compose --profile cpu pull`, then `docker compose create && docker compose --profile cpu up` (use your own profile). The images are not pinned, so an update can also move n8n, Ollama and Qdrant to newer versions.
+- Is there a v2 of the Self-hosted AI Starter Kit?
+- Not in `main`. n8n is developing a v2 on the branch `self-hosted-ai-starter-kit-next`, 32 commits ahead of `main` with its last commit on 
+- ). Its README describes a Tilt-managed service catalogue with an `n8n-starter` command-line tool instead of one compose file. It is not merged and PromptQuorum has not run it; the v2 section above summarizes the README.
+- Where is the Self-hosted AI Starter Kit on GitHub?
+- The repository is [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit), published by n8n under the Apache-2.0 license, with 
+-  stars. Clone `main` for the compose template. The repository has no releases or tags, and the unmerged v2 work sits on the branch `self-hosted-ai-starter-kit-next`.
+- https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit
+- https://docs.n8n.io/deploy/host-n8n
+- https://github.com/n8n-io/self-hosted-ai-starter-kit/tree/self-hosted-ai-starter-kit-next
+- Self-hosted AI Starter Kit v2 branch
+- The unmerged v2 branch and its README, read for the v2 section.
+- https://docs.n8n.io/deploy/host-n8n/community-edition-features
+- n8n documentation: Compare editions
+- What the free Community edition includes and leaves out.
+- https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment
+- n8n documentation: deployment environment variables
+- The N8N_ENCRYPTION_KEY entry.
+- https://docs.docker.com/engine/network/port-publishing/
+- Docker documentation: Port publishing
+- Why published ports are reachable from outside by default.
+- https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues
+- n8n documentation: Ollama Chat Model common issues
+- Why localhost fails between Docker containers.
+- https://github.com/n8n-io/n8n/releases
+- The newest n8n release when the image versions were checked.
+- https://github.com/ollama/ollama/releases
+- Ollama releases on GitHub
+- The newest Ollama release when the image versions were checked.
+- https://github.com/qdrant/qdrant/releases
+- Qdrant releases on GitHub
+- The newest Qdrant release when the image versions were checked.
+- Lädt einen Demo-Workflow (Chat Trigger, Basic LLM Chain, lokales Ollama-Modell); Qdrant ist enthalten und seine Zugangsdaten sind vorangelegt, werden von der Demo aber nicht genutzt
+- Der Standard-Branch (`main`) wurde seit dem 
+-  nicht aktualisiert; n8n baut in einem separaten, nicht gemergten Branch eine v2-Neufassung (letzter Commit am 
+- Die nicht gemergte v2-Neufassung
+- Lädt einen Demo-Workflow (Chat Trigger, Basic LLM Chain, Ollama `llama3.2`) und legt Ollama- und Qdrant-Zugangsdaten in n8n an; die Demo nutzt Qdrant nicht, eine RAG-Pipeline müssen Sie selbst bauen
+-  Ein separater Branch mit einer v2-Neufassung (`self-hosted-ai-starter-kit-next`, letzter Commit am 
+- ) ist ebenfalls nicht gemergt; ein frischer Clone liefert also weiterhin die v1-Vorlage.
+- Diese Seite bietet allgemeine Informationen und keine Sicherheits-, Rechts- oder Compliance-Beratung. Ein Workflow hält seine Prompts nur dann auf Ihrem eigenen Rechner, solange jeder KI-Knoten ein lokales Modell nutzt, und der lokale Betrieb des Kits macht einen Workflow nicht von selbst DSGVO-konf
+-  (die Zahl stammt aus dem README; auf der n8n-Startseite stehen über 500 native Integrationen, abgerufen am 
+-  lösten sich diese `latest`-Tags zu n8n 3.6.8, Ollama 0.40.25 und Qdrant 1.21.0 auf (den neuesten Releases auf GitHub an diesem Tag), während der Demo-Workflow zuletzt am 
+-  geändert wurde. PromptQuorum hat die Demo nicht mit diesen Versionen erneut ausgeführt; testen Sie sie daher nach dem Pull.
+-  — Letzter Commit im nicht gemergten v2-Branch
+- Ein Branch namens `self-hosted-ai-starter-kit-next` liegt 32 Commits vor `main` und keinen dahinter (GitHub-Vergleichsansicht, abgerufen am 
+- ). Sein erster Commit vom 
+-  trägt den Titel „self-hosted-ai-starter-kit v2 initial migration“. Er ist nicht in `main` gemergt; der nächste Abschnitt fasst seine README zusammen.
+-  Ein neuerer Branch mit einer v2-Neufassung wird im nächsten Abschnitt beschrieben.
+- Die nicht gemergte v2-Neufassung in einem separaten Branch
+- **n8n baut im Branch `self-hosted-ai-starter-kit-next` eine v2 des Kits, und nichts davon ist bisher in `main`.** Das README des Branches (letzter Commit am 
+- ) beschreibt ein anderes Werkzeug als die oben besprochene Compose-Vorlage; jedes Detail unten kann sich vor einem Merge ändern oder `main` nie erreichen.
+- Format: Die README nennt v2 einen „Open-Source-Docker-Compose-Dienstkatalog“, der von Tilt betrieben wird, statt einer einzelnen `docker-compose.yml`, die man mit einem Profil startet
+- Werkzeuge: Ein Kommandozeilenwerkzeug `n8n-starter`, aufgerufen über pnpm, übernimmt Einrichtung, Konfiguration, Modellauswahl und Secrets; als Voraussetzungen nennt das README Docker Engine 25+, Docker Compose 2.24+, Tilt 0.37.7+, Node.js 24+ und pnpm 10
+- n8n-Varianten: vier, von einem einzelnen Container mit SQLite bis zum Queue-Modus mit Workern und einer Enterprise-Lizenz-Option
+- Modelle: Ollama oder vLLM stellen einen gemeinsamen Modellkatalog bereit (zum Zeitpunkt der Prüfung Qwen3.5 in 0,8B, 2B und 4B), optional mit einem LiteLLM-Gateway; die Hardware wird als `cpu-arm64`, `cpu-x86-64`, `gpu-nvidia` oder `gpu-amd` festgelegt
+- Netzwerk und Versionen: Traefik ist der einzige Dienst, der einen Port veröffentlicht (auf `127.0.0.1`), und leitet die übrigen Dienste unter Adressen wie `n8n.localhost` weiter; Image-Versionen sind in den `.env`-Dateien der einzelnen Dienste festgelegt statt auf `latest`
+- Umstieg: Die v1-Anleitung wandert in eine Legacy-Datei, und eine Tabelle „Coming from v1“ ordnet die alten Compose-Profile der neuen Einstellung `AI_RUNTIME` zu
+- PromptQuorum hat den v2-Branch nicht ausgeführt: Dieser Abschnitt gibt nur sein README und die Commit-Daten wieder. Qdrant wird dort zu einem optionalen Dienst, der bei Bedarf startet, und die optionale Funktion n8n Assistant nutzt eine privilegierte Docker-in-Docker-Sandbox, die n8n nur für Entwick
+-  Weder das README noch die Dokumentation von n8n noch n8n.io gibt es in lokalisierten Fassungen (geprüft am 
+- ); die Einrichtungsanleitungen sind also nur auf Englisch verfügbar.
+- Sustainable Use License (Source-available, nicht OSI-anerkannt) für Self-Hosting; Details in der [n8n-Rezension](/power-local-llm/n8n-review)
+- Nur n8n — eigene Installationsschritte in der [n8n-Rezension](/power-local-llm/n8n-review)
+- Sie ein dediziertes RAG-Framework mit tieferen Dokumentenverarbeitungsfunktionen brauchen, als ein Workflow-Automatisierungstool bietet — siehe die [RAGFlow-Rezension](/power-local-llm/ragflow-document-understanding-rag-review) oder die [Haystack-Rezension](/power-local-llm/haystack-deepset-rag-fram
+- Sie benötigen Team-Funktionen wie Single Sign-on, geteilte Workflows oder Git-basierte Versionskontrolle: Die Seite [Compare editions](https://docs.n8n.io/deploy/host-n8n/community-edition-features) in n8ns Dokumentation führt sie als nicht enthalten in der kostenlosen Community Edition auf, die n8n
+- **[n8n](https://n8n.io)** — die Workflow-Automatisierungsplattform, auf der dieses Kit aufbaut; siehe den dedizierten Vergleichsabschnitt oben sowie die vollständige [n8n-Rezension](/power-local-llm/n8n-review) für eigene Installations- und Lizenzdetails.
+- **[LangChain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat)** — eine Self-Hosted RAG- und Wissensdatenbank-Anwendung mit eigener integrierter Oberfläche statt einer universellen Workflow-Automatisierungs-Canvas; siehe die [LangChain-Chatchat-Rezension](/power-local-llm/langchain-cha
+- **[RAGFlow](https://github.com/infiniflow/ragflow)** — eine RAG-Engine für tiefes Dokumentenverständnis, fokussiert auf das gründlichere Parsen komplexer Dokumente (Tabellen, Layouts) als ein allgemeines Workflow-Tool; siehe die [RAGFlow-Rezension](/power-local-llm/ragflow-document-understanding-rag
+- **[Haystack](https://haystack.deepset.ai)** — ein Python-first-RAG-Framework für Entwickler, die Pipeline-Code direkt schreiben möchten, statt einen visuellen Workflow-Builder zu nutzen; siehe die [Haystack-Rezension](/power-local-llm/haystack-deepset-rag-framework-review).
+- Das Starter Kit ist kein eigenes Produkt — es ist eine Docker-Compose-Vorlage, die n8n zusammen mit Ollama, Qdrant und PostgreSQL installiert und vernetzt. Jede Bewertung von n8n selbst (Funktionen, Lizenzierung, Release-Rhythmus) gilt für die innerhalb dieses Kits laufende n8n-Instanz; Details dazu
+-  Dieselbe Datei enthält die Platzhalter `N8N_ENCRYPTION_KEY=super-secret-key` und `N8N_USER_MANAGEMENT_JWT_SECRET=even-more-secret`; ersetzen Sie beide vor dem ersten Start. Die Ports werden ohne Host-Adresse veröffentlicht, und Docker [dokumentiert](https://docs.docker.com/engine/network/port-publi
+- Fehler 6: n8n für Ollama oder Qdrant auf localhost zeigen lassen
+- Innerhalb des Compose-Netzwerks erreicht n8n die anderen Dienste über ihren Namen: Die Compose-Datei setzt `OLLAMA_HOST` standardmäßig auf `ollama:11434`, daher sollten neue Zugangsdaten `http://ollama:11434` für Ollama und `http://qdrant:6333` für Qdrant verwenden. n8ns [Dokumentation](https://docs
+- n8n ist unter seiner eigenen Sustainable Use License source-available, die nicht OSI-anerkannt ist, für Self-Hosting-Nutzung — unabhängig von der Apache-2.0-Lizenz, unter der diese Starter-Kit-Vorlage selbst steht. Details in der [n8n-Rezension](/power-local-llm/n8n-review).
+-  Ein separater Branch mit einer v2-Neufassung hat neuere Commits (zuletzt vom 
+- ), ist aber nicht gemergt; siehe den v2-Abschnitt oben.
+- Wie aktualisiere ich das Self-hosted AI Starter Kit und sichere meine Daten?
+- Das README aktualisiert das Kit, indem sie die Images zieht und die Container neu anlegt: `docker compose --profile cpu pull`, dann `docker compose create && docker compose --profile cpu up` (mit Ihrem eigenen Profil). Die Images sind nicht festgelegt, daher kann ein Update auch n8n, Ollama und Qdra
+- Gibt es eine v2 des Self-hosted AI Starter Kit?
+- Nicht in `main`. n8n entwickelt eine v2 im Branch `self-hosted-ai-starter-kit-next`, der 32 Commits vor `main` liegt; sein letzter Commit stammt vom 
+- ). Sein README beschreibt einen von Tilt verwalteten Dienstkatalog mit einem Kommandozeilenwerkzeug `n8n-starter` statt einer einzelnen Compose-Datei. Er ist nicht gemergt, und PromptQuorum hat ihn nicht ausgeführt; der v2-Abschnitt oben fasst die README zusammen.
+- Wo finde ich das Self-hosted AI Starter Kit auf GitHub?
+- Das Repository ist [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit), von n8n unter der Apache-2.0-Lizenz veröffentlicht und mit 
+-  Stars. Klonen Sie `main` für die Compose-Vorlage. Das Repository hat weder Releases noch Tags, und die nicht gemergte v2-Arbeit liegt im Branch `self-hosted-ai-starter-kit-next`.
+- https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit
+- https://docs.n8n.io/deploy/host-n8n
+- https://github.com/n8n-io/self-hosted-ai-starter-kit/tree/self-hosted-ai-starter-kit-next
+- Self-hosted AI Starter Kit: v2-Branch
+- Der nicht gemergte v2-Branch und sein README, ausgewertet für den v2-Abschnitt.
+- https://docs.n8n.io/deploy/host-n8n/community-edition-features
+- n8n-Dokumentation: Compare editions
+- Was die kostenlose Community Edition enthält und was nicht.
+- https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment
+- n8n-Dokumentation: Umgebungsvariablen für das Deployment
+- Der Eintrag zu N8N_ENCRYPTION_KEY.
+- https://docs.docker.com/engine/network/port-publishing/
+- Docker-Dokumentation: Port Publishing
+- Warum veröffentlichte Ports standardmäßig von außen erreichbar sind.
+- https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues
+- n8n-Dokumentation: Häufige Probleme beim Ollama Chat Model
+- Warum localhost zwischen Docker-Containern nicht funktioniert.
+- https://github.com/n8n-io/n8n/releases
+- Das neueste n8n-Release zum Zeitpunkt der Prüfung der Image-Versionen.
+- https://github.com/ollama/ollama/releases
+- Ollama-Releases auf GitHub
+- Das neueste Ollama-Release zum Zeitpunkt der Prüfung der Image-Versionen.
+- https://github.com/qdrant/qdrant/releases
+- Qdrant-Releases auf GitHub
+- Das neueste Qdrant-Release zum Zeitpunkt der Prüfung der Image-Versionen.
+- La branche par défaut (`main`) n\'a reçu aucune mise à jour depuis le 
+-  ; n8n développe une réécriture v2 sur une branche distincte non fusionnée (dernier commit le 
+- La réécriture v2 non fusionnée
+-  Une branche distincte contenant une réécriture v2 (`self-hosted-ai-starter-kit-next`, dernier commit le 
+- ) n\'est pas non plus fusionnée : un clone récent fournit donc toujours le modèle v1.
+- Cette page fournit des informations générales et ne constitue pas un conseil en matière de sécurité, de droit ou de conformité. Un workflow ne garde ses invites sur votre propre machine que tant que chaque nœud IA utilise un modèle local, et exécuter le kit en local ne rend pas à lui seul un workflo
+-  (ce chiffre vient du README ; la page d\'accueil de n8n annonce plus de 500 intégrations natives, consultée le 
+- , ces tags `latest` correspondaient à n8n 3.6.8, Ollama 0.40.25 et Qdrant 1.21.0 (les dernières versions publiées sur GitHub ce jour-là), tandis que le workflow de démo a été modifié pour la dernière fois le 
+- . PromptQuorum n\'a pas relancé la démo avec ces versions : testez-la après le pull.
+-  — Dernier commit de la branche v2 non fusionnée
+- Une branche nommée `self-hosted-ai-starter-kit-next` a 32 commits d\'avance sur `main` et aucun de retard (vue de comparaison GitHub, consultée le 
+- ). Son premier commit, daté du 
+- , s\'intitule « self-hosted-ai-starter-kit v2 initial migration ». Elle n\'est pas fusionnée dans `main` ; la section suivante résume son README.
+-  Une branche plus récente contenant une réécriture v2 est décrite dans la section suivante.
+- La réécriture v2 non fusionnée sur une branche distincte
+- **n8n développe une v2 du kit sur la branche `self-hosted-ai-starter-kit-next`, et rien n\'en figure encore dans `main`.** Le README de la branche (dernier commit le 
+- ) décrit un outil différent du modèle compose examiné plus haut ; chaque détail ci-dessous peut changer avant une fusion, ou ne jamais arriver dans `main`.
+- Format : le README présente la v2 comme un « catalogue de services Docker Compose open source » piloté par Tilt, au lieu d\'un seul `docker-compose.yml` lancé avec un profil
+- Outils : un outil en ligne de commande `n8n-starter`, exécuté via pnpm, gère l\'installation, la configuration, le choix des modèles et les secrets ; le README liste Docker Engine 25+, Docker Compose 2.24+, Tilt 0.37.7+, Node.js 24+ et pnpm 10 comme prérequis
+- Variantes de n8n : quatre, d\'un seul conteneur sur SQLite jusqu\'au mode file d\'attente avec workers et une option de licence entreprise
+- Modèles : Ollama ou vLLM servent un catalogue de modèles partagé (Qwen3.5 en 0.8B, 2B et 4B à la consultation), avec une passerelle LiteLLM facultative ; le matériel se règle avec `cpu-arm64`, `cpu-x86-64`, `gpu-nvidia` ou `gpu-amd`
+- Réseau et versions : Traefik est le seul service qui publie un port, sur `127.0.0.1`, et il route les autres à des adresses comme `n8n.localhost` ; les versions d\'images sont figées dans les fichiers `.env` de chaque service au lieu de `latest`
+- Migration : le guide v1 passe dans un fichier historique, et un tableau « Coming from v1 » associe les anciens profils Compose au nouveau réglage `AI_RUNTIME`
+- PromptQuorum n\'a pas exécuté la branche v2 : cette section reprend son README et les dates de ses commits. Qdrant y devient un service facultatif qui démarre à la demande, et l\'option n8n Assistant utilise un bac à sable Docker-in-Docker privilégié que n8n réserve au développement et aux tests. Po
+-  Le README, la documentation de n8n et n8n.io n\'existent pas en version localisée (vérifié le 
+- ) : les instructions d\'installation ne sont disponibles qu\'en anglais.
+- Faire tourner l\'ensemble de la stack ne coûte rien en licences logicielles — seule l\'infrastructure propre (calcul, stockage et éventuellement un GPU) représente un coût réel. En cas d\'extension du workflow n8n préchargé pour appeler une API LLM cloud payante ou une intégration tierce payante, la
+- Vous disposez d\'un GPU (Nvidia ou AMD sous Linux) et souhaitez un profil Compose préconfiguré qui l\'utilise pour l\'inférence locale
+- Vous avez besoin de fonctions d\'équipe comme l\'authentification unique, le partage de workflows ou le contrôle de version Git : la page [Compare editions](https://docs.n8n.io/deploy/host-n8n/community-edition-features) de la documentation n8n les indique comme absentes de l\'édition Community grat
+-  Le même fichier utilise les valeurs d\'exemple `N8N_ENCRYPTION_KEY=super-secret-key` et `N8N_USER_MANAGEMENT_JWT_SECRET=even-more-secret` : remplacez-les avant le premier démarrage. Les ports sont publiés sans adresse d\'hôte, et Docker [indique](https://docs.docker.com/engine/network/port-publishi
+- Erreur 6 : faire pointer n8n vers localhost pour Ollama ou Qdrant
+- Dans le réseau Compose, n8n joint les autres services par leur nom : le fichier compose définit `OLLAMA_HOST` par défaut sur `ollama:11434`, donc un nouvel identifiant doit utiliser `http://ollama:11434` pour Ollama et `http://qdrant:6333` pour Qdrant. La [documentation](https://docs.n8n.io/integrat
+-  Une branche distincte contenant une réécriture v2 compte des commits plus récents (le dernier datant du 
+- ) mais n\'est pas fusionnée ; voir la section v2 ci-dessus.
+- Comment mettre à jour le Self-hosted AI Starter Kit et sauvegarder mes données ?
+- Le README met le kit à jour en tirant les images puis en recréant les conteneurs : `docker compose --profile cpu pull`, puis `docker compose create && docker compose --profile cpu up` (avec votre propre profil). Les images ne sont pas figées : une mise à jour peut donc aussi faire passer n8n, Ollama
+- Existe-t-il une v2 du Self-hosted AI Starter Kit ?
+- Pas dans `main`. n8n développe une v2 sur la branche `self-hosted-ai-starter-kit-next`, qui a 32 commits d\'avance sur `main`, le dernier datant du 
+- ). Son README décrit un catalogue de services piloté par Tilt, avec un outil en ligne de commande `n8n-starter` à la place d\'un fichier compose unique. Elle n\'est pas fusionnée et PromptQuorum ne l\'a pas exécutée ; la section v2 ci-dessus résume le README.
+- Où trouver le Self-hosted AI Starter Kit sur GitHub ?
+- Le dépôt est [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit), publié par n8n sous licence Apache-2.0, avec 
+-  étoiles. Clonez `main` pour obtenir le modèle compose. Le dépôt n\'a ni versions publiées ni tags, et le travail v2 non fusionné se trouve sur la branche `self-hosted-ai-starter-kit-next`.
+- https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit
+- https://docs.n8n.io/deploy/host-n8n
+- https://github.com/n8n-io/self-hosted-ai-starter-kit/tree/self-hosted-ai-starter-kit-next
+- Self-hosted AI Starter Kit : branche v2
+- La branche v2 non fusionnée et son README, consultés pour la section v2.
+- https://docs.n8n.io/deploy/host-n8n/community-edition-features
+- Documentation n8n : Compare editions
+- Ce que l\'édition Community gratuite inclut et ce qu\'elle n\'inclut pas.
+- https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment
+- Documentation n8n : variables d\'environnement de déploiement
+- L\'entrée consacrée à N8N_ENCRYPTION_KEY.
+- https://docs.docker.com/engine/network/port-publishing/
+- Documentation Docker : publication des ports
+- Pourquoi les ports publiés sont accessibles de l\'extérieur par défaut.
+- https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues
+- Documentation n8n : problèmes courants du nœud Ollama Chat Model
+- Pourquoi localhost échoue entre conteneurs Docker.
+- https://github.com/n8n-io/n8n/releases
+- Versions de n8n sur GitHub
+- La dernière version de n8n au moment de la vérification des versions d\'images.
+- https://github.com/ollama/ollama/releases
+- Versions de Ollama sur GitHub
+- La dernière version de Ollama au moment de la vérification des versions d\'images.
+- https://github.com/qdrant/qdrant/releases
+- Versions de Qdrant sur GitHub
+- La dernière version de Qdrant au moment de la vérification des versions d\'images.
+- La rama principal (`main`) no se actualiza desde el 
+- ; n8n está desarrollando una reescritura v2 en una rama aparte que no está fusionada (último commit el 
+- La reescritura v2 sin fusionar
+-  Una rama aparte con una reescritura v2 (`self-hosted-ai-starter-kit-next`, último commit el 
+- ) tampoco está fusionada, así que un clon nuevo sigue trayendo la plantilla v1.
+- Esta página ofrece información general y no constituye asesoramiento de seguridad, jurídico ni de cumplimiento normativo. Un workflow solo mantiene sus prompts en tu propio equipo mientras todos los nodos de IA usen un modelo local, y ejecutar el kit en local no hace por sí solo que un workflow cump
+-  (la cifra procede del README; la página de inicio de n8n indica más de 500 integraciones nativas, consultada el 
+- , esas etiquetas `latest` apuntaban a n8n 3.6.8, Ollama 0.40.25 y Qdrant 1.21.0 (las últimas versiones publicadas en GitHub ese día), mientras que el workflow de demostración se modificó por última vez el 
+- . PromptQuorum no ha vuelto a ejecutar la demo con estas versiones, así que pruébala tras descargar las imágenes.
+-  — Último commit de la rama v2 sin fusionar
+- Una rama llamada `self-hosted-ai-starter-kit-next` va 32 commits por delante de `main` y ninguno por detrás (vista de comparación de GitHub, consultada el 
+- ). Su primer commit, del 
+- , se titula «self-hosted-ai-starter-kit v2 initial migration». No está fusionada en `main`; la sección siguiente resume su README.
+-  En la sección siguiente se describe una rama más reciente con una reescritura v2.
+- La reescritura v2 sin fusionar en una rama aparte
+- **n8n está desarrollando una v2 del kit en la rama `self-hosted-ai-starter-kit-next`, y nada de eso está todavía en `main`.** El README de la rama (último commit el 
+- ) describe una herramienta distinta de la plantilla compose analizada arriba; cualquier detalle de abajo puede cambiar antes de una fusión, o no llegar nunca a `main`.
+- Formato: el README presenta la v2 como un «catálogo de servicios de Docker Compose de código abierto» gestionado con Tilt, en lugar de un único `docker-compose.yml` que se arranca con un perfil
+- Herramientas: una herramienta de línea de comandos `n8n-starter`, ejecutada con pnpm, se encarga de la instalación, la configuración, la elección de modelos y los secretos; el README indica como requisitos Docker Engine 25+, Docker Compose 2.24+, Tilt 0.37.7+, Node.js 24+ y pnpm 10
+- Variantes de n8n: cuatro, desde un solo contenedor con SQLite hasta el modo de cola con workers y una opción de licencia enterprise
+- Modelos: Ollama o vLLM sirven un catálogo de modelos compartido (Qwen3.5 en 0.8B, 2B y 4B en el momento de la consulta), con una pasarela LiteLLM opcional; el hardware se define como `cpu-arm64`, `cpu-x86-64`, `gpu-nvidia` o `gpu-amd`
+- Red y versiones: Traefik es el único servicio que publica un puerto, en `127.0.0.1`, y enruta los demás en direcciones como `n8n.localhost`; las versiones de las imágenes están fijadas en los archivos `.env` de cada servicio en lugar de `latest`
+- Migración: la guía de la v1 pasa a un archivo heredado, y una tabla «Coming from v1» asigna los antiguos perfiles de Compose al nuevo ajuste `AI_RUNTIME`
+- PromptQuorum no ha ejecutado la rama v2: esta sección solo recoge su README y las fechas de sus commits. Qdrant pasa a ser allí un servicio opcional que arranca bajo demanda, y la opción n8n Assistant usa un sandbox privilegiado de Docker-in-Docker que n8n documenta solo para desarrollo y pruebas. P
+-  El README, la documentación de n8n y n8n.io no tienen versiones localizadas (comprobado el 
+- ), así que las instrucciones de instalación solo existen en inglés.
+- Necesitas funciones de equipo como el inicio de sesión único, compartir workflows o el control de versiones con Git: la página [Compare editions](https://docs.n8n.io/deploy/host-n8n/community-edition-features) de la documentación de n8n las indica como no incluidas en la edición Community gratuita, 
+-  El mismo archivo usa los valores de ejemplo `N8N_ENCRYPTION_KEY=super-secret-key` y `N8N_USER_MANAGEMENT_JWT_SECRET=even-more-secret`, así que cámbialos antes del primer arranque. Los puertos se publican sin dirección de host, y Docker [documenta](https://docs.docker.com/engine/network/port-publish
+- Error 6: apuntar n8n a localhost para Ollama o Qdrant
+- Dentro de la red de Compose, n8n llega a los demás servicios por su nombre: el archivo compose establece `OLLAMA_HOST` por defecto en `ollama:11434`, así que una credencial nueva debe usar `http://ollama:11434` para Ollama y `http://qdrant:6333` para Qdrant. La [documentación](https://docs.n8n.io/in
+-  Una rama aparte con una reescritura v2 tiene commits más recientes (el último del 
+- ), pero no está fusionada; consulta la sección sobre la v2 más arriba.
+- ¿Cómo actualizo el Self-hosted AI Starter Kit y hago copia de seguridad de mis datos?
+- El README actualiza el kit descargando las imágenes y recreando los contenedores: `docker compose --profile cpu pull` y después `docker compose create && docker compose --profile cpu up` (con tu propio perfil). Las imágenes no están fijadas, así que una actualización también puede llevar n8n, Ollama
+- ¿Existe una v2 del Self-hosted AI Starter Kit?
+- No en `main`. n8n está desarrollando una v2 en la rama `self-hosted-ai-starter-kit-next`, que va 32 commits por delante de `main` y cuyo último commit es del 
+- ). Su README describe un catálogo de servicios gestionado con Tilt y una herramienta de línea de comandos `n8n-starter` en lugar de un único archivo compose. No está fusionada y PromptQuorum no la ha ejecutado; la sección sobre la v2 de arriba resume el README.
+- ¿Dónde está el Self-hosted AI Starter Kit en GitHub?
+- El repositorio es [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit), publicado por n8n con licencia Apache-2.0 y con 
+-  estrellas. Clona `main` para obtener la plantilla compose. El repositorio no tiene versiones publicadas ni etiquetas, y el trabajo de la v2, sin fusionar, está en la rama `self-hosted-ai-starter-kit-next`.
+- https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit
+- https://docs.n8n.io/deploy/host-n8n
+- https://github.com/n8n-io/self-hosted-ai-starter-kit/tree/self-hosted-ai-starter-kit-next
+- Self-hosted AI Starter Kit: rama v2
+- La rama v2 sin fusionar y su README, consultados para la sección sobre la v2.
+- https://docs.n8n.io/deploy/host-n8n/community-edition-features
+- Documentación de n8n: Compare editions
+- Qué incluye y qué no incluye la edición Community gratuita.
+- https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment
+- Documentación de n8n: variables de entorno de despliegue
+- La entrada de N8N_ENCRYPTION_KEY.
+- https://docs.docker.com/engine/network/port-publishing/
+- Documentación de Docker: publicación de puertos
+- Por qué los puertos publicados son accesibles desde fuera por defecto.
+- https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues
+- Documentación de n8n: problemas comunes del nodo Ollama Chat Model
+- Por qué localhost falla entre contenedores de Docker.
+- https://github.com/n8n-io/n8n/releases
+- Versiones de n8n en GitHub
+- La versión más reciente de n8n cuando se comprobaron las versiones de las imágenes.
+- https://github.com/ollama/ollama/releases
+- Versiones de Ollama en GitHub
+- La versión más reciente de Ollama cuando se comprobaron las versiones de las imágenes.
+- https://github.com/qdrant/qdrant/releases
+- Versiones de Qdrant en GitHub
+- La versión más reciente de Qdrant cuando se comprobaron las versiones de las imágenes.
+- A branch padrão (`main`) não é atualizada desde 
+- ; a n8n está desenvolvendo uma reescrita v2 em uma branch separada que não foi mesclada (último commit em 
+- A reescrita v2 não mesclada
+-  Uma branch separada com uma reescrita v2 (`self-hosted-ai-starter-kit-next`, último commit em 
+- ) também não foi mesclada, então um clone novo continua trazendo o modelo v1.
+- Esta página traz informações gerais e não é aconselhamento de segurança, jurídico ou de conformidade. Um workflow só mantém seus prompts na sua própria máquina enquanto todos os nós de IA usarem um modelo local, e executar o kit localmente não torna, por si só, um workflow compatível com a lei de pr
+-  (o número vem do README; a página inicial do n8n indica mais de 500 integrações nativas, consultada em 
+- , essas tags `latest` correspondiam ao n8n 3.6.8, ao Ollama 0.40.25 e ao Qdrant 1.21.0 (as versões mais recentes no GitHub naquele dia), enquanto o workflow de demonstração foi alterado pela última vez em 
+- . A PromptQuorum não executou a demo novamente com essas versões, então teste-a depois de baixar as imagens.
+-  — Último commit da branch v2 não mesclada
+- Uma branch chamada `self-hosted-ai-starter-kit-next` está 32 commits à frente da `main` e nenhum atrás (visão de comparação do GitHub, consultada em 
+- ). O primeiro commit, de 
+- , se chama «self-hosted-ai-starter-kit v2 initial migration». Ela não foi mesclada na `main`; a próxima seção resume o README dela.
+-  Uma branch mais recente, com uma reescrita v2, é descrita na próxima seção.
+- A reescrita v2 ainda não mesclada em uma branch separada
+- **A n8n está desenvolvendo uma v2 do kit na branch `self-hosted-ai-starter-kit-next`, e nada disso está ainda na `main`.** O README da branch (último commit em 
+- ) descreve uma ferramenta diferente do modelo compose analisado acima; qualquer detalhe abaixo pode mudar antes de um merge, ou nunca chegar à `main`.
+- Formato: o README apresenta a v2 como um «catálogo de serviços Docker Compose de código aberto» executado pelo Tilt, em vez de um único `docker-compose.yml` iniciado com um perfil
+- Ferramentas: uma ferramenta de linha de comando `n8n-starter`, executada via pnpm, cuida da instalação, da configuração, da escolha de modelos e dos segredos; o README lista Docker Engine 25+, Docker Compose 2.24+, Tilt 0.37.7+, Node.js 24+ e pnpm 10 como pré-requisitos
+- Variantes do n8n: quatro, de um único container com SQLite até o modo de fila com workers e uma opção de licença enterprise
+- Modelos: Ollama ou vLLM servem um catálogo de modelos compartilhado (Qwen3.5 em 0.8B, 2B e 4B na consulta), com um gateway LiteLLM opcional; o hardware é definido como `cpu-arm64`, `cpu-x86-64`, `gpu-nvidia` ou `gpu-amd`
+- Rede e versões: o Traefik é o único serviço que publica uma porta, em `127.0.0.1`, e roteia os demais em endereços como `n8n.localhost`; as versões das imagens ficam fixadas nos arquivos `.env` de cada serviço, em vez de `latest`
+- Migração: o guia da v1 vai para um arquivo legado, e uma tabela «Coming from v1» associa os antigos perfis do Compose à nova configuração `AI_RUNTIME`
+- A PromptQuorum não executou a branch v2: esta seção apenas reproduz o README e as datas dos commits. O Qdrant passa a ser um serviço opcional que inicia sob demanda, e a opção n8n Assistant usa um sandbox privilegiado de Docker-in-Docker que a n8n documenta apenas para desenvolvimento e testes. Para
+-  O README, a documentação do n8n e o n8n.io não têm versões localizadas (verificado em 
+- ), então as instruções de instalação existem apenas em inglês.
+- Você precisa de recursos de equipe, como login único, compartilhamento de workflows ou controle de versão com Git: a página [Compare editions](https://docs.n8n.io/deploy/host-n8n/community-edition-features) da documentação do n8n os lista como ausentes da edição Community gratuita, que é a que o n8n
+-  O mesmo arquivo usa os valores de exemplo `N8N_ENCRYPTION_KEY=super-secret-key` e `N8N_USER_MANAGEMENT_JWT_SECRET=even-more-secret`, então troque os dois antes da primeira inicialização. As portas são publicadas sem endereço de host, e o Docker [documenta](https://docs.docker.com/engine/network/por
+- Erro 6: apontar o n8n para localhost no Ollama ou no Qdrant
+- Dentro da rede do Compose, o n8n alcança os outros serviços pelo nome: o arquivo compose define `OLLAMA_HOST` como `ollama:11434` por padrão, então uma credencial nova deve usar `http://ollama:11434` para o Ollama e `http://qdrant:6333` para o Qdrant. A [documentação](https://docs.n8n.io/integration
+-  Uma branch separada com uma reescrita v2 tem commits mais recentes (o último em 
+- ), mas não foi mesclada; veja a seção sobre a v2 acima.
+- Como atualizo o Self-hosted AI Starter Kit e faço backup dos meus dados?
+- O README atualiza o kit baixando as imagens e recriando os containers: `docker compose --profile cpu pull` e depois `docker compose create && docker compose --profile cpu up` (use o seu perfil). As imagens não são fixadas, então uma atualização também pode levar o n8n, o Ollama e o Qdrant a versões 
+- Existe uma v2 do Self-hosted AI Starter Kit?
+- Não na `main`. O n8n desenvolve uma v2 na branch `self-hosted-ai-starter-kit-next`, que está 32 commits à frente da `main`, com o último commit em 
+- ). O README dela descreve um catálogo de serviços gerenciado pelo Tilt, com uma ferramenta de linha de comando `n8n-starter` no lugar de um único arquivo compose. Ela não foi mesclada e a PromptQuorum não a executou; a seção sobre a v2 acima resume o README.
+- Onde fica o Self-hosted AI Starter Kit no GitHub?
+- O repositório é [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit), publicado pela n8n sob a licença Apache-2.0 e com 
+-  estrelas. Clone a `main` para obter o modelo compose. O repositório não tem releases nem tags, e o trabalho da v2, ainda não mesclado, está na branch `self-hosted-ai-starter-kit-next`.
+- https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit
+- https://docs.n8n.io/deploy/host-n8n
+- https://github.com/n8n-io/self-hosted-ai-starter-kit/tree/self-hosted-ai-starter-kit-next
+- Self-hosted AI Starter Kit: branch v2
+- A branch v2 não mesclada e o README dela, consultados para a seção sobre a v2.
+- https://docs.n8n.io/deploy/host-n8n/community-edition-features
+- Documentação do n8n: Compare editions
+- O que a edição Community gratuita inclui e o que ela não inclui.
+- https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment
+- Documentação do n8n: variáveis de ambiente de implantação
+- A entrada do N8N_ENCRYPTION_KEY.
+- https://docs.docker.com/engine/network/port-publishing/
+- Documentação do Docker: publicação de portas
+- Por que as portas publicadas ficam acessíveis de fora por padrão.
+- https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues
+- Documentação do n8n: problemas comuns do nó Ollama Chat Model
+- Por que o localhost falha entre containers Docker.
+- https://github.com/n8n-io/n8n/releases
+- Releases do n8n no GitHub
+- A versão mais recente do n8n quando as versões das imagens foram verificadas.
+- https://github.com/ollama/ollama/releases
+- Releases do Ollama no GitHub
+- A versão mais recente do Ollama quando as versões das imagens foram verificadas.
+- https://github.com/qdrant/qdrant/releases
+- Releases do Qdrant no GitHub
+- A versão mais recente do Qdrant quando as versões das imagens foram verificadas.
+- 以降更新されていません。n8nは別のブランチでv2の作り直しを進めていますが、マージされていません（最終コミットは
+- v2の書き直しを含む別ブランチ（`self-hosted-ai-starter-kit-next`、最終コミットは
+- ）も未マージのため、今クローンして得られるのは引き続きv1のテンプレートです。
+- このページは一般的な情報であり、セキュリティ、法務、コンプライアンスに関する助言ではありません。ワークフローがプロンプトを自分のマシン内にとどめられるのは、すべてのAIノードがローカルモデルを使う場合に限られます。また、キットをローカルで動かすだけでは、GDPRなどのデータ保護法に準拠したことにはなりません。準拠できるかどうかは、処理するデータ、接続するサービス、ホストの保護方法によって決まります。個人情報や機密データに使う前に、ご自身の要件を確認するか、資格のある専門家に相談してください。
+- （この数値はREADMEによるものです。n8nのトップページには500以上のネイティブ連携が掲載されています。
+- 時点で、これらの`latest`タグはn8n 3.6.8、Ollama 0.40.25、Qdrant 1.21.0に解決されました（その日のGitHub上の最新リリース）。一方、デモワークフローの最終変更は
+- です。PromptQuorumはこれらのバージョンでデモを再実行していないため、イメージを取得したあとで動作を確認してください。
+- `self-hosted-ai-starter-kit-next`という名前のブランチは、`main`より32コミット先行しており、遅れているコミットはありません（GitHubの比較ビュー、
+- 付けで、タイトルは「self-hosted-ai-starter-kit v2 initial migration」です。`main`にはマージされていません。次のセクションでそのREADMEを要約します。
+- より新しいv2書き直しのブランチについては、次のセクションで説明します。
+- **n8nはブランチ`self-hosted-ai-starter-kit-next`でキットのv2を開発しており、その内容はまだ`main`にありません。** ブランチのREADME（最終コミットは
+- に確認）は、上で見たcomposeテンプレートとは別のツールを説明しています。以下の内容はマージ前に変わる可能性があり、`main`に入らないこともあります。
+- 形式：READMEはv2を、プロファイルを指定して起動する単一の`docker-compose.yml`ではなく、Tiltで動かす「オープンソースのDocker Composeサービスカタログ」と説明しています
+- ツール：pnpm経由で使うコマンドラインツール`n8n-starter`が、セットアップ、設定、モデル選択、シークレットを扱います。READMEは前提条件としてDocker Engine 25以上、Docker Compose 2.24以上、Tilt 0.37.7以上、Node.js 24以上、pnpm 10を挙げています
+- n8nのバリアント：SQLiteを使う単一コンテナから、ワーカー付きのキューモード、エンタープライズライセンスのオプションまで4種類あります
+- モデル：OllamaまたはvLLMが共通のモデルカタログ（確認時点ではQwen3.5の0.8B、2B、4B）を提供し、LiteLLMゲートウェイも任意で使えます。ハードウェアは`cpu-arm64`、`cpu-x86-64`、`gpu-nvidia`、`gpu-amd`で指定します
+- ネットワークとバージョン：ポートを公開するのはTraefikだけで、`127.0.0.1`上で受け付け、他のサービスを`n8n.localhost`のようなアドレスに振り分けます。イメージのバージョンは`latest`ではなく、サービスごとの`.env`ファイルで固定されています
+- 移行：v1のガイドはレガシー用ファイルに移され、「Coming from v1」の表が旧Composeプロファイルを新しい`AI_RUNTIME`設定に対応づけています
+- PromptQuorumはv2ブランチを実行していません。このセクションはREADMEとコミット日を要約したものです。v2ではQdrantが必要に応じて起動する任意のサービスになり、任意のn8n Assistantは、n8nが開発・テスト専用としている特権Docker-in-Dockerのサンドボックスを使います。安定したテンプレートが必要なら`main`を使い、ここに書かれた内容に頼る前にブランチを自分で確認してください。
+- READMEとn8nのドキュメント、n8n.ioにはローカライズ版がありません（
+- に確認）。セットアップの手順は英語でのみ提供されています。
+- GPU（Nvidia、またはLinux上のAMD）を持っており、ローカル推論に使うあらかじめ設定済みのComposeプロファイルが欲しい
+- シングルサインオン、ワークフローの共有、Gitによるバージョン管理といったチーム向け機能が必要な場合 — n8nドキュメントの[Compare editions](https://docs.n8n.io/deploy/host-n8n/community-edition-features)のページは、これらをライセンスキーなしで動く無料のCommunity editionには含まれないものとして挙げています
+- 同じファイルには、`N8N_ENCRYPTION_KEY=super-secret-key`と`N8N_USER_MANAGEMENT_JWT_SECRET=even-more-secret`というサンプル値も入っているため、初回起動の前に両方を置き換えてください。ポートはホストのアドレスを指定せずに公開されており、Dockerの[ドキュメント](https://docs.docker.com/engine/network/port-publishing/)によると、これはホストのすべてのアドレスで開くことを意味し、外部から到達できる可能性があります。`main`のcomposeファイルには、
+- 誤解6: OllamaやQdrantの接続先にlocalhostを指定する
+- Composeネットワーク内では、n8nは他のサービスを名前で呼び出します。composeファイルは`OLLAMA_HOST`の既定値を`ollama:11434`にしているため、新しい認証情報ではOllamaに`http://ollama:11434`、Qdrantに`http://qdrant:6333`を指定します。n8nの[ドキュメント](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues)によると、Dockerでは
+- v2書き直しを含む別ブランチにはより新しいコミットがあります（最終は
+- ）が、マージされていません。上のv2のセクションを参照してください。
+- Self-hosted AI Starter Kitを更新するには？データのバックアップはどうしますか？
+- READMEでは、イメージを取得してからコンテナを作り直す手順で更新します。`docker compose --profile cpu pull`を実行し、続けて`docker compose create && docker compose --profile cpu up`を実行します（プロファイルはご自身のものを指定）。イメージのバージョンは固定されていないため、更新でn8n、Ollama、Qdrantがより新しいバージョンに上がることもあります。データは名前付きボリューム`postgres_storage`、`n8n_storage`、`qdrant_storage`、`ollama_
+- Self-hosted AI Starter Kitにv2はありますか？
+- `main`にはありません。n8nはブランチ`self-hosted-ai-starter-kit-next`でv2を開発しており、`main`より32コミット先行、最終コミットは
+- に確認）。そのREADMEは、単一のcomposeファイルの代わりに、Tiltで管理するサービスカタログと`n8n-starter`コマンドラインツールを説明しています。マージされておらず、PromptQuorumも実行していません。上のv2のセクションがREADMEを要約しています。
+- Self-hosted AI Starter KitはGitHubのどこにありますか？
+- リポジトリは[n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit)で、n8nがApache-2.0ライセンスで公開しており、スター数は
+- です。composeテンプレートは`main`をクローンして入手します。リポジトリにはリリースもタグもなく、未マージのv2の作業はブランチ`self-hosted-ai-starter-kit-next`にあります。
+- https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit
+- https://docs.n8n.io/deploy/host-n8n
+- https://github.com/n8n-io/self-hosted-ai-starter-kit/tree/self-hosted-ai-starter-kit-next
+- Self-hosted AI Starter Kit：v2ブランチ
+- 未マージのv2ブランチとそのREADME。v2のセクションの確認に使用。
+- https://docs.n8n.io/deploy/host-n8n/community-edition-features
+- n8nドキュメント：Compare editions
+- 無料のCommunity editionに含まれる機能と含まれない機能。
+- https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment
+- https://docs.docker.com/engine/network/port-publishing/
+- https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues
+- n8nドキュメント：Ollama Chat Modelのよくある問題
+- Dockerコンテナ間でlocalhostが使えない理由。
+- https://github.com/n8n-io/n8n/releases
+- イメージのバージョンを確認した時点のn8nの最新リリース。
+- https://github.com/ollama/ollama/releases
+- イメージのバージョンを確認した時点のOllamaの最新リリース。
+- https://github.com/qdrant/qdrant/releases
+- イメージのバージョンを確認した時点のQdrantの最新リリース。
+- 以来没有更新；n8n正在另一个分支上开发v2重写版，但尚未合并（最后一次提交是在
+- 另有一个包含v2重写的分支（`self-hosted-ai-starter-kit-next`，最后一次提交是在
+- 本页面仅提供一般性信息，不构成安全、法律或合规建议。只有当所有AI节点都使用本地模型时，工作流才会把提示词留在你自己的机器上；而在本地运行该套件本身，并不能让工作流自动符合GDPR等数据保护法规，是否合规取决于你处理的数据、连接的服务以及主机的安全防护。在将其用于个人数据或机密数据之前，请先核对自己的要求，或咨询合格的专业人士。
+- （该数字来自README；n8n官网首页列出500多个原生集成，查看于
+- ，这些`latest`标签对应的是n8n 3.6.8、Ollama 0.40.25和Qdrant 1.21.0（当天GitHub上的最新发布版本），而演示工作流最后一次修改是在
+- 。PromptQuorum没有用这些版本重新运行该演示，因此拉取镜像后请自行测试。
+- 名为`self-hosted-ai-starter-kit-next`的分支比`main`领先32个提交，没有落后（GitHub比较视图，查看于
+- ，标题是“self-hosted-ai-starter-kit v2 initial migration”。该分支尚未合并到`main`；下一节会概述它的README。
+- **n8n正在分支`self-hosted-ai-starter-kit-next`上开发该套件的v2，目前其中没有任何内容进入`main`。** 该分支的README（最后一次提交是在
+- ）描述的是一个与上文所述compose模板不同的工具；下面的每个细节都可能在合并前发生变化，也可能永远不会进入`main`。
+- 形式：README把v2描述为由Tilt运行的“开源Docker Compose服务目录”，而不是用某个profile启动的单个`docker-compose.yml`
+- 工具：通过pnpm运行的命令行工具`n8n-starter`负责安装、配置、模型选择和密钥；README列出的前置条件是Docker Engine 25+、Docker Compose 2.24+、Tilt 0.37.7+、Node.js 24+和pnpm 10
+- n8n变体：共四种，从使用SQLite的单个容器，到带worker的队列模式，再到企业版许可选项
+- 模型：Ollama或vLLM提供共用的模型目录（查看时为0.8B、2B和4B的Qwen3.5），可选LiteLLM网关；硬件通过`cpu-arm64`、`cpu-x86-64`、`gpu-nvidia`或`gpu-amd`来设定
+- 网络与版本：只有Traefik会发布端口（在`127.0.0.1`上），并把其他服务路由到`n8n.localhost`这类地址；镜像版本在各服务自己的`.env`文件中固定，而不是用`latest`
+- 迁移：v1的指南移到了旧版文件中，并用一张“Coming from v1”表格把旧的Compose profile对应到新的`AI_RUNTIME`设置
+- PromptQuorum没有运行过v2分支：本节只是转述它的README和提交日期。在v2中，Qdrant成为按需启动的可选服务；可选的n8n Assistant使用一个特权Docker-in-Docker沙箱，n8n仅将其用于开发和测试。需要稳定的模板请使用`main`，并在依赖这里的任何细节之前自己检查该分支。
+- README、n8n文档和n8n.io都没有本地化版本（查看于
+- 你需要单点登录、工作流共享或基于Git的版本控制等团队功能——n8n文档的[Compare editions](https://docs.n8n.io/deploy/host-n8n/community-edition-features)页面把它们列为免许可证密钥运行的免费Community版所不包含的功能
+- 同一个文件还使用示例值`N8N_ENCRYPTION_KEY=super-secret-key`和`N8N_USER_MANAGEMENT_JWT_SECRET=even-more-secret`，请在首次启动前把两者都换掉。这些端口是在没有指定主机地址的情况下发布的，Docker的[文档](https://docs.docker.com/engine/network/port-publishing/)说明，这样会在主机的所有地址上开放，可能暴露给外部网络。此外，`main`中的compose文件没有加入HTTPS代理、队列模式的worker或Redis。
+- 误区6：让n8n用localhost去连接Ollama或Qdrant
+- 在Compose网络内部，n8n通过服务名访问其他服务：compose文件把`OLLAMA_HOST`默认设为`ollama:11434`，所以新建凭据时，Ollama应填`http://ollama:11434`，Qdrant应填`http://qdrant:6333`。n8n的[文档](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues)说明，在Docker中每个容器都有自己的`localhost`，因此指向`local
+- 另有一个包含v2重写的分支有更新的提交（最近一次在
+- 如何更新Self-hosted AI Starter Kit并备份我的数据？
+- README的更新方法是先拉取镜像，再重新创建容器：执行`docker compose --profile cpu pull`，然后执行`docker compose create && docker compose --profile cpu up`（请换成你自己的profile）。镜像没有固定版本，所以更新也可能把n8n、Ollama和Qdrant升级到更新的版本。数据保存在具名卷`postgres_storage`、`n8n_storage`、`qdrant_storage`和`ollama_storage`中，更新前请先备份。也请保留一份`.env`文件：n8n的[文档](https:
+- Self-hosted AI Starter Kit有v2吗？
+- `main`中没有。n8n正在分支`self-hosted-ai-starter-kit-next`上开发v2，该分支比`main`领先32个提交，最后一次提交是在
+- ）。它的README描述的是一个由Tilt管理的服务目录，配有`n8n-starter`命令行工具，而不是单个compose文件。它尚未合并，PromptQuorum也没有运行过；上文的v2一节概述了该README。
+- Self-hosted AI Starter Kit在GitHub上的哪里？
+- 仓库地址是[n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit)，由n8n以Apache-2.0许可证发布，有
+- 个星标。获取compose模板请克隆`main`。该仓库没有发布release或tag，尚未合并的v2工作位于分支`self-hosted-ai-starter-kit-next`上。
+- https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit
+- https://docs.n8n.io/deploy/host-n8n
+- https://github.com/n8n-io/self-hosted-ai-starter-kit/tree/self-hosted-ai-starter-kit-next
+- Self-hosted AI Starter Kit：v2分支
+- 尚未合并的v2分支及其README，用于撰写v2一节。
+- https://docs.n8n.io/deploy/host-n8n/community-edition-features
+- https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment
+- https://docs.docker.com/engine/network/port-publishing/
+- https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues
+- n8n文档：Ollama Chat Model常见问题
+- 为什么localhost在Docker容器之间不可用。
+- https://github.com/n8n-io/n8n/releases
+- https://github.com/ollama/ollama/releases
+- https://github.com/qdrant/qdrant/releases
+- لم يُحدَّث الفرع الافتراضي (`main`) منذ 
+- ؛ وتعمل n8n على إعادة كتابة v2 في فرع منفصل غير مدمج (آخر إيداع في 
+- إعادة كتابة v2 غير المدمجة
+-  كما أن فرعًا منفصلًا يضم إعادة كتابة v2 (`self-hosted-ai-starter-kit-next`، وآخر إيداع فيه في 
+- ) غير مدمج أيضًا، فيظل الاستنساخ الجديد يمنحك قالب v1.
+- هذه الصفحة معلومات عامة وليست نصيحة أمنية أو قانونية أو متعلقة بالامتثال. لا يُبقي سير العمل مطالباته على جهازك إلا ما دامت جميع عُقد الذكاء الاصطناعي تستخدم نموذجًا محليًا، كما أن تشغيل الحزمة محليًا لا يجعل سير العمل ممتثلًا من تلقاء نفسه لقوانين حماية البيانات مثل اللائحة العامة لحماية البيانات (
+-  (الرقم من README؛ وتذكر الصفحة الرئيسية لـ n8n أكثر من 500 تكامل أصلي، اطُّلع عليها في 
+-  كانت وسوم `latest` هذه تشير إلى n8n 3.6.8 وOllama 0.40.25 وQdrant 1.21.0 (أحدث الإصدارات على GitHub في ذلك اليوم)، بينما كان آخر تعديل على سير العمل التجريبي في 
+- . لم تعد PromptQuorum تشغيل العرض التجريبي بهذه الإصدارات، فاختبره بعد سحب الصور.
+-  — آخر إيداع في فرع v2 غير المدمج
+- يتقدم فرع باسم `self-hosted-ai-starter-kit-next` على `main` بـ32 إيداعًا ولا يتأخر عنه بأي إيداع (عرض المقارنة في GitHub، اطُّلع عليه في 
+- ). وعنوان أول إيداع فيه، بتاريخ 
+- ، هو «self-hosted-ai-starter-kit v2 initial migration». وهو غير مدمج في `main`؛ ويلخّص القسم التالي ملف README الخاص به.
+-  ويُوصَف في القسم التالي فرع أحدث يضم إعادة كتابة v2.
+- إعادة كتابة v2 غير المدمجة في فرع منفصل
+- **تعمل n8n على إصدار v2 من الحزمة في الفرع `self-hosted-ai-starter-kit-next`، ولا شيء منه في `main` حتى الآن.** ويصف ملف README في هذا الفرع (آخر إيداع في 
+- ) أداة تختلف عن قالب compose الذي استعرضناه أعلاه؛ وقد يتغير أي تفصيل أدناه قبل الدمج، أو لا يصل إلى `main` إطلاقًا.
+- الشكل: يصف README الإصدار v2 بأنه «كتالوج خدمات Docker Compose مفتوح المصدر» يديره Tilt، بدلًا من ملف `docker-compose.yml` واحد يُشغَّل بملف تعريف
+- الأدوات: تتولى أداة سطر أوامر باسم `n8n-starter`، تُشغَّل عبر pnpm، الإعداد والتهيئة واختيار النماذج والأسرار؛ ويذكر README المتطلبات التالية: Docker Engine 25+ وDocker Compose 2.24+ وTilt 0.37.7+ وNode.js 24+ وpnpm 10
+- أنواع n8n: أربعة، من حاوية واحدة تعتمد SQLite إلى وضع الطابور مع عمال (workers) وخيار الترخيص المؤسسي
+- النماذج: يقدّم Ollama أو vLLM كتالوج نماذج مشتركًا (Qwen3.5 بأحجام 0.8B و2B و4B وقت الاطلاع)، مع بوابة LiteLLM اختيارية؛ ويُحدَّد العتاد بالقيم `cpu-arm64` أو `cpu-x86-64` أو `gpu-nvidia` أو `gpu-amd`
+- الشبكة والإصدارات: Traefik هو الخدمة الوحيدة التي تنشر منفذًا، على `127.0.0.1`، ويوجّه الخدمات الأخرى إلى عناوين مثل `n8n.localhost`؛ وتُثبَّت إصدارات الصور في ملفات `.env` الخاصة بكل خدمة بدلًا من `latest`
+- الترحيل: ينتقل دليل v1 إلى ملف قديم، ويربط جدول «Coming from v1» ملفات Compose التعريفية القديمة بإعداد `AI_RUNTIME` الجديد
+- لم تشغّل PromptQuorum فرع v2: يكتفي هذا القسم بعرض ملف README وتواريخ الإيداعات. وفيه يصبح Qdrant خدمة اختيارية تبدأ عند الطلب، ويستخدم خيار n8n Assistant بيئة معزولة (sandbox) ذات امتيازات من نوع Docker-in-Docker توثّقها n8n للتطوير والاختبار فقط. وللحصول على القالب المستقر استخدم `main`، وافحص الف
+-  لا تتوفر نسخ مترجمة لملف README ووثائق n8n وموقع n8n.io (جرى التحقق في 
+- )، ولذلك تتوفر تعليمات الإعداد بالإنجليزية فقط.
+- تحتاج إلى ميزات الفرق مثل تسجيل الدخول الموحّد ومشاركة سير العمل والتحكم في الإصدارات عبر Git — تُدرجها صفحة [Compare editions](https://docs.n8n.io/deploy/host-n8n/community-edition-features) في وثائق n8n ضمن ما لا تشمله النسخة المجتمعية (Community) المجانية، وهي النسخة التي تشغّلها n8n دون مفتاح تر
+-  ويستخدم الملف نفسه القيمتين التجريبيتين `N8N_ENCRYPTION_KEY=super-secret-key` و`N8N_USER_MANAGEMENT_JWT_SECRET=even-more-secret`، فاستبدلهما معًا قبل أول تشغيل. تُنشر المنافذ دون عنوان مضيف، وتوضّح [وثائق Docker](https://docs.docker.com/engine/network/port-publishing/) أن هذا يفتحها على جميع عناوين
+- الخطأ 6: توجيه n8n إلى localhost للوصول إلى Ollama أو Qdrant
+- داخل شبكة Compose تصل n8n إلى الخدمات الأخرى بأسمائها: يضبط ملف compose قيمة `OLLAMA_HOST` افتراضيًا على `ollama:11434`، لذا ينبغي أن تستخدم بيانات الاعتماد الجديدة `http://ollama:11434` لـ Ollama و`http://qdrant:6333` لـ Qdrant. وتوضّح [وثائق](https://docs.n8n.io/integrations/builtin/cluster-nodes/
+- من يتولى صيانة Self-hosted AI Starter Kit؟
+-  ولفرع منفصل يضم إعادة كتابة v2 إيداعات أحدث (آخرها في 
+- ) لكنه غير مدمج؛ راجع قسم v2 أعلاه.
+- كيف أحدّث Self-hosted AI Starter Kit وأنسخ بياناتي احتياطيًا؟
+- يحدّث README الحزمة بسحب الصور ثم إعادة إنشاء الحاويات: `docker compose --profile cpu pull` ثم `docker compose create && docker compose --profile cpu up` (باستخدام ملف التعريف الخاص بك). الصور غير مثبَّتة على إصدار محدد، لذا قد ينقل التحديث n8n وOllama وQdrant إلى إصدارات أحدث أيضًا. تقع البيانات في
+- هل توجد v2 من Self-hosted AI Starter Kit؟
+- ليس في `main`. تعمل n8n على v2 في الفرع `self-hosted-ai-starter-kit-next`، وهو يتقدم على `main` بـ32 إيداعًا، وآخر إيداع فيه في 
+- ). ويصف README الخاص به كتالوج خدمات يديره Tilt مع أداة سطر أوامر `n8n-starter` بدلًا من ملف compose واحد. وهو غير مدمج ولم تشغّله PromptQuorum؛ ويلخّص قسم v2 أعلاه ملف README.
+- أين يوجد Self-hosted AI Starter Kit على GitHub؟
+- المستودع هو [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit)، تنشره n8n بموجب رخصة Apache-2.0، وله 
+-  نجمة. استنسخ الفرع `main` للحصول على قالب compose. لا يضم المستودع إصدارات (releases) ولا وسومًا، ويقع عمل v2 غير المدمج في الفرع `self-hosted-ai-starter-kit-next`.
+- https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit
+- https://docs.n8n.io/deploy/host-n8n
+- https://github.com/n8n-io/self-hosted-ai-starter-kit/tree/self-hosted-ai-starter-kit-next
+- Self-hosted AI Starter Kit: فرع v2
+- فرع v2 غير المدمج وملف README الخاص به، اعتُمد عليهما في قسم v2.
+- https://docs.n8n.io/deploy/host-n8n/community-edition-features
+- وثائق n8n: Compare editions
+- ما تتضمنه النسخة المجتمعية المجانية (Community) وما لا تتضمنه.
+- https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment
+- وثائق n8n: متغيرات البيئة الخاصة بالنشر
+- https://docs.docker.com/engine/network/port-publishing/
+- وثائق Docker: نشر المنافذ
+- سبب إمكانية الوصول إلى المنافذ المنشورة من الخارج افتراضيًا.
+- https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues
+- وثائق n8n: مشكلات شائعة في Ollama Chat Model
+- سبب فشل localhost بين حاويات Docker.
+- https://github.com/n8n-io/n8n/releases
+- أحدث إصدار من n8n وقت التحقق من إصدارات الصور.
+- https://github.com/ollama/ollama/releases
+- إصدارات Ollama على GitHub
+- أحدث إصدار من Ollama وقت التحقق من إصدارات الصور.
+- https://github.com/qdrant/qdrant/releases
+- إصدارات Qdrant على GitHub
+- أحدث إصدار من Qdrant وقت التحقق من إصدارات الصور.
+-  이후 업데이트가 없으며, n8n은 병합되지 않은 별도 브랜치에서 v2 재작성을 진행 중입니다(마지막 커밋 
+-  v2 재작성이 담긴 별도 브랜치(`self-hosted-ai-starter-kit-next`, 마지막 커밋 
+- )도 병합되지 않았으므로, 지금 클론하면 여전히 v1 템플릿을 받습니다.
+- 이 페이지는 일반적인 정보이며 보안, 법률 또는 규정 준수에 대한 조언이 아닙니다. 워크플로가 프롬프트를 사용자의 기기 안에만 두는 것은 모든 AI 노드가 로컬 모델을 사용할 때뿐이며, 키트를 로컬에서 실행한다고 해서 워크플로가 GDPR 같은 개인정보 보호 법규를 자동으로 준수하는 것은 아닙니다. 준수 여부는 처리하는 데이터, 연결하는 서비스, 호스트를 보호하는 방식에 따라 달라집니다. 개인정보나 기밀 데이터에 사용하기 전에 자체 요건을 확인하거나 자격을 갖춘 전문가에게 문의하세요.
+-  (이 수치는 README에 따른 것이며, n8n 홈페이지에는 500개 이상의 네이티브 통합이 표시되어 있습니다. 
+- 에 이 `latest` 태그들은 n8n 3.6.8, Ollama 0.40.25, Qdrant 1.21.0을 가리켰으며(그날 GitHub의 최신 릴리스), 데모 워크플로의 마지막 변경은 
+- 입니다. PromptQuorum은 이 버전들로 데모를 다시 실행해 보지 않았으므로, 이미지를 받은 뒤 직접 테스트하세요.
+- `self-hosted-ai-starter-kit-next`라는 브랜치는 `main`보다 32개 커밋 앞서 있고 뒤처진 커밋은 없습니다(GitHub 비교 보기, 
+- 자이며 제목은 \'self-hosted-ai-starter-kit v2 initial migration\'입니다. `main`에는 병합되지 않았으며, 다음 섹션에서 이 브랜치의 README를 요약합니다.
+-  더 새로운 v2 재작성 브랜치는 다음 섹션에서 설명합니다.
+- 별도 브랜치에 있는 병합되지 않은 v2 재작성
+- **n8n은 `self-hosted-ai-starter-kit-next` 브랜치에서 키트의 v2를 개발하고 있으며, 그 내용은 아직 `main`에 없습니다.** 이 브랜치의 README(마지막 커밋 
+-  확인)는 위에서 다룬 compose 템플릿과는 다른 도구를 설명합니다. 아래의 모든 내용은 병합 전에 바뀔 수 있고, 끝내 `main`에 들어오지 않을 수도 있습니다.
+- 형식: README는 v2를 프로필로 시작하는 단일 `docker-compose.yml`이 아니라 Tilt로 실행하는 \'오픈소스 Docker Compose 서비스 카탈로그\'로 설명합니다
+- 도구: pnpm으로 실행하는 명령줄 도구 `n8n-starter`가 설정, 구성, 모델 선택, 시크릿을 처리합니다. README는 사전 요구 사항으로 Docker Engine 25+, Docker Compose 2.24+, Tilt 0.37.7+, Node.js 24+, pnpm 10을 제시합니다
+- n8n 변형: SQLite를 쓰는 단일 컨테이너부터 워커가 있는 큐 모드, 엔터프라이즈 라이선스 옵션까지 네 가지입니다
+- 모델: Ollama 또는 vLLM이 공용 모델 카탈로그(확인 시점에는 Qwen3.5 0.8B, 2B, 4B)를 제공하며 LiteLLM 게이트웨이는 선택 사항입니다. 하드웨어는 `cpu-arm64`, `cpu-x86-64`, `gpu-nvidia`, `gpu-amd` 중에서 지정합니다
+- 네트워크와 버전: 포트를 게시하는 서비스는 Traefik뿐이며 `127.0.0.1`에서 수신하고, 나머지 서비스를 `n8n.localhost` 같은 주소로 연결합니다. 이미지 버전은 `latest`가 아니라 서비스별 `.env` 파일에 고정되어 있습니다
+- 마이그레이션: v1 가이드는 레거시 파일로 옮겨졌고, \'Coming from v1\' 표가 기존 Compose 프로필을 새 `AI_RUNTIME` 설정에 대응시킵니다
+- PromptQuorum은 v2 브랜치를 실행해 보지 않았습니다. 이 섹션은 README와 커밋 날짜를 요약한 것입니다. v2에서 Qdrant는 필요할 때 시작하는 선택 서비스가 되며, 선택 기능인 n8n Assistant는 n8n이 개발·테스트 전용으로 문서화한 권한 있는(privileged) Docker-in-Docker 샌드박스를 사용합니다. 안정적인 템플릿이 필요하면 `main`을 사용하고, 여기 적힌 내용에 의존하기 전에 브랜치를 직접 확인하세요.
+-  README, n8n 문서, n8n.io에는 현지화된 버전이 없으므로(
+- 싱글 사인온, 워크플로 공유, Git 기반 버전 관리 같은 팀 기능이 필요한 경우 — n8n 문서의 [Compare editions](https://docs.n8n.io/deploy/host-n8n/community-edition-features) 페이지는 이 기능들을 라이선스 키 없이 실행되는 무료 Community 에디션에 포함되지 않는 것으로 나열합니다
+-  같은 파일은 `N8N_ENCRYPTION_KEY=super-secret-key`와 `N8N_USER_MANAGEMENT_JWT_SECRET=even-more-secret`을 예시 값으로 사용하므로 첫 실행 전에 두 값을 모두 바꾸세요. 포트는 호스트 주소 없이 게시되며, Docker [문서](https://docs.docker.com/engine/network/port-publishing/)에 따르면 이 경우 호스트의 모든 주소에서 열려 외부에서 접근될 수도 있습니다. 또한 `main`의 compose 파일에는 HTTPS 프록시,
+- 실수 6: Ollama나 Qdrant 주소로 localhost를 지정하기
+- Compose 네트워크 안에서 n8n은 다른 서비스를 이름으로 찾습니다. compose 파일은 `OLLAMA_HOST` 기본값을 `ollama:11434`로 두므로, 새 자격 증명에는 Ollama에 `http://ollama:11434`, Qdrant에 `http://qdrant:6333`을 사용해야 합니다. n8n [문서](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues)에 따르면
+-  v2 재작성이 담긴 별도 브랜치에는 더 새로운 커밋이 있지만(마지막은 
+- ) 병합되지 않았습니다. 위의 v2 섹션을 참고하세요.
+- Self-hosted AI Starter Kit를 어떻게 업데이트하고 데이터를 백업합니까?
+- README는 이미지를 받아 컨테이너를 다시 만드는 방식으로 업데이트합니다. `docker compose --profile cpu pull`을 실행한 뒤 `docker compose create && docker compose --profile cpu up`을 실행합니다(본인의 프로필로 바꾸세요). 이미지 버전이 고정되어 있지 않으므로 업데이트하면 n8n, Ollama, Qdrant도 더 새로운 버전으로 올라갈 수 있습니다. 데이터는 이름 있는 볼륨 `postgres_storage`, `n8n_storage`, `qdrant_sto
+- Self-hosted AI Starter Kit에 v2가 있습니까?
+- `main`에는 없습니다. n8n은 `self-hosted-ai-starter-kit-next` 브랜치에서 v2를 개발하고 있으며, 이 브랜치는 `main`보다 32개 커밋 앞서 있고 마지막 커밋은 
+-  확인). 이 브랜치의 README는 단일 compose 파일 대신 Tilt가 관리하는 서비스 카탈로그와 `n8n-starter` 명령줄 도구를 설명합니다. 아직 병합되지 않았고 PromptQuorum도 실행해 보지 않았습니다. 위의 v2 섹션이 README를 요약합니다.
+- Self-hosted AI Starter Kit는 GitHub 어디에 있습니까?
+- 저장소는 [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit)이며, n8n이 Apache-2.0 라이선스로 공개했고 스타는 
+- 입니다. compose 템플릿은 `main`을 클론해서 받습니다. 저장소에는 릴리스나 태그가 없고, 병합되지 않은 v2 작업은 `self-hosted-ai-starter-kit-next` 브랜치에 있습니다.
+- https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit
+- https://docs.n8n.io/deploy/host-n8n
+- https://github.com/n8n-io/self-hosted-ai-starter-kit/tree/self-hosted-ai-starter-kit-next
+- Self-hosted AI Starter Kit: v2 브랜치
+- 병합되지 않은 v2 브랜치와 그 README로, v2 섹션 작성에 사용했습니다.
+- https://docs.n8n.io/deploy/host-n8n/community-edition-features
+- 무료 Community 에디션에 포함된 기능과 포함되지 않은 기능.
+- https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment
+- https://docs.docker.com/engine/network/port-publishing/
+- 게시된 포트가 기본적으로 외부에서 접근 가능한 이유.
+- https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues
+- n8n 문서: Ollama Chat Model 자주 겪는 문제
+- Docker 컨테이너 사이에서 localhost가 동작하지 않는 이유.
+- https://github.com/n8n-io/n8n/releases
+- 이미지 버전을 확인한 시점의 n8n 최신 릴리스.
+- https://github.com/ollama/ollama/releases
+- 이미지 버전을 확인한 시점의 Ollama 최신 릴리스.
+- https://github.com/qdrant/qdrant/releases
+- 이미지 버전을 확인한 시점의 Qdrant 최신 릴리스.

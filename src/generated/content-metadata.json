@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 482 listed projects."
+          "title": "The 14 categories of the directory, covering 489 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -10900,7 +10900,7 @@
       "images": []
     },
     "outlier-review": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-10",
       "hasSections": true,
@@ -11241,7 +11241,97 @@
       ],
       "images": []
     },
+    "miosub-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "smartsub-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "note-companion-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "appflowy-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "airunner-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "orcah-studio-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
@@ -11278,6 +11368,42 @@
       "images": []
     },
     "grist-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "codepilot-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "row-bot-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
@@ -11458,7 +11584,7 @@
       "images": []
     },
     "vow-ask-your-files-review": {
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-21",
       "hasSections": true,
@@ -15112,7 +15238,7 @@
       "images": []
     },
     "self-hosted-ai-starter-kit-review": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
