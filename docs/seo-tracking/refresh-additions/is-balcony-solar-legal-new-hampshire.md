@@ -10,14 +10,14 @@
 - The Statute Does Not Mention Landlords or HOAs
 - The Law Names No Standard; UL 3700 Claims Come From Makers
 - New Hampshire\'s Residential Rate Is the Third Highest of the States Covered Here
-- Signed, but mostly not yet in effect. Governor Kelly Ayotte approved SB 540 (Chapter 262) on July 2, 2026. The chaptered text starts most provisions on January 1, 2027, and ties the building-code section to a Department of Energy certification, for which PromptQuorum read no notice on 22 December 20
+- Signed, but mostly not yet in effect. Governor Kelly Ayotte approved SB 540 (Chapter 262) on July 2, 2026. The chaptered text starts most provisions on January 1, 2027, and ties the building-code section to a Department of Energy certification, and PromptQuorum found no notice of that certification.
 - Status: approved July 2, 2026; most provisions start January 1, 2027, and the building-code section starts only after a state certification
 - Device: movable photovoltaic system plugged into a receptacle, certified by a nationally recognized testing laboratory, up to 1,200 W AC, one per metered customer
-- Utilities: no approval, interconnection review or agreement, fee or extra equipment may be required; the text is silent on net metering, landlords and HOAs
+- Utilities: no approval, interconnection review or agreement, fee or extra equipment may be required; the text is silent on credits for exported power, landlords and HOAs
 - New Hampshire\'s SB 540 (Chapter 262) is signed but mostly not yet in effect: Governor Kelly Ayotte approved it on July 2, 2026, and the chaptered text starts most provisions on January 1, 2027.
 - The building-code section starts only when the state Department of Energy certifies that a nationally recognized standard exists for connecting plug-in solar safely; the City of Dover\'s notice, citing the Department, says use is not legal until then.
 - The text allows one plug-in system per metered customer, up to 1,200 W AC, certified by a nationally recognized testing laboratory, and bars utility approval, interconnection review or agreement, fees and extra equipment; it does not name UL 3700.
-- The statute does not mention landlords, HOAs or net metering, so check your lease or HOA documents and ask your utility about exports. This page is not legal or electrical advice.
+- The statute does not mention landlords, HOAs or credits for exported power, so check your lease or HOA documents and ask your utility about exports. This page is not legal or electrical advice.
 - New Hampshire\'s SB 540, approved on July 2, 2026, allows one plug-in solar system of up to 1,200 W AC per metered customer, with most provisions starting on January 1, 2027.
 - In plain terms: the law is signed, most of it starts on January 1, 2027, a building-code step still has to follow a state certification, and your lease or HOA is a separate question the statute does not answer.
 - SB 540 Sets a 1,200 W Cap and a Certification Duty
@@ -43,7 +43,7 @@
 - Utilities Cannot Require Approval, Fees or an Interconnection Agreement
 - <strong>Under RSA 362-A:10 as amended, an electric distribution utility shall not require approval, an interconnection review or agreement, a fee, or additional utility-specified controls or equipment for a certified plug-in system.</strong> The fee bar has one exception in the text, for charges tha
 - A utility may set up a way for customers to tell it a system\'s wattage "for notification purposes only." Kyana Burgess of Clean Energy NH wrote in the Concord Monitor that "you\'ll need to notify your utility"; the statute text PromptQuorum read makes the method optional for the utility, so ask you
-- On exports the statute is silent: the text PromptQuorum read does not mention net metering or credits for power sent to the grid. NH Business Review reported that the law exempts the devices from net metering provisions, wording that is not in the chaptered text. Burgess wrote that Eversource custom
+- On exports the operative text is silent: it sets no credit and no charge for power sent to the grid, and the words "net energy metering" appear only in the heading of section 262:5, which amends the interconnection-standards rule. NH Business Review reported that the law exempts the devices from net
 - RSA 374:1-b, as added, says a utility is not liable for damage or injury from a plug-in system, while claims against the manufacturer, installer or owner are preserved. PromptQuorum found no plug-in solar page from Eversource, Unitil, Liberty Utilities or New Hampshire Electric Cooperative on 22 Dec
 - The Statute Does Not Mention Landlords or HOAs
 - <strong>The chaptered text of SB 540 that PromptQuorum read does not mention landlords, leases, homeowners\' associations or building permits.</strong> What is said about them comes from people, not from the statute.
@@ -61,7 +61,7 @@
 - <strong>The U.S. Energy Information Administration lists New Hampshire\'s average residential electricity price at 29.24 cents per kWh for October 2026 (preliminary data, Electric Power Monthly Table 5.6.A, released December 22, 2026), against 12.78 for Utah and 18.64 for the U.S. average.</strong> 
 - Savings depend on sunlight and use, and none of the figures below is a PromptQuorum measurement. NH Business Review reported that a 1,200 W system produces about 3.6 to 4.8 kWh per day in optimal sunlight. At 29.24 cents that is about $1.05 to $1.40 a day (3.6 × 0.2924 and 4.8 × 0.2924), or roughly 
 - NH Business Review said plug-in panels on Amazon start around $100 and run to "several hundred dollars," and the EcoFlow page lists $1,499. Burgess advised sizing a system below a home\'s baseline electricity use, because exported power may earn no credit.
-- SB 540 is signed, and the chaptered text starts most provisions on January 1, 2027. The City of Dover\'s notice, citing the Department of Energy, says use is not legal until the Department certifies a nationally recognized standard; PromptQuorum read no notice of that certification on 22 December 20
+- SB 540 is signed, and the chaptered text starts most provisions on January 1, 2027. The City of Dover\'s notice, citing the Department of Energy, says use is not legal until the Department certifies a nationally recognized standard; PromptQuorum found no notice of that certification. This is not leg
 - Did Governor Ayotte sign the plug-in solar bill?
 - Yes. The chaptered text is marked approved on July 2, 2026 as Chapter 262, and NHPR reported the signing on July 8, 2026.
 - What does SB 540 require of a plug-in solar system?
@@ -83,7 +83,7 @@
 - [Is Balcony Solar Legal in Vermont?](/prompt-bites/is-balcony-solar-legal-vermont) -- another New England law
 - [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks
 - [EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- ecosystem comparison
-- [New Hampshire Liberty Alliance: SB 540 chaptered text](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — third-party copy of Chapter 262, read 22 December 2026; the General Court\'s own site did not respond
+- [New Hampshire Liberty Alliance: SB 540 chaptered text](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — third-party copy of Chapter 262, read 22 December 2026; the General Court\'s own site returned an empty reply
 - [New Hampshire Liberty Alliance: SB 540 docket](https://bills.nhliberty.org/bills/2026/SB540) — signing and committee history, read 22 December 2026
 - [NHPR: New Hampshire joins other states with plug-in solar laws](https://www.nhpr.org/nh-news/2026-07-08/new-hampshire-states-laws-plug-in-solar) — signing and utility rules, read 22 December 2026
 - [NHPR: plug-in solar hearing](https://www.nhpr.org/nh-news/2026-04-08/solar-homes-plug-in-balcony-energy-electricity-newhampshire-nh) — utility remarks, exports and landlords, read 22 December 2026
@@ -113,7 +113,7 @@
 - New Hampshires SB 540 (Chapter 262) ist unterzeichnet, aber großteils noch nicht in Kraft: Gouverneurin Kelly Ayotte hat ihn am 2. Juli 2026 genehmigt, und der Gesetzestext lässt die meisten Bestimmungen am 1. Januar 2027 beginnen.
 - Der Bauvorschriften-Abschnitt beginnt erst, wenn das Department of Energy des Bundesstaates bestätigt, dass eine national anerkannte Norm für den sicheren Anschluss von Plug-in-Solar besteht; die Mitteilung der Stadt Dover nennt unter Berufung auf das Department, die Nutzung sei bis dahin nicht lega
 - Der Text erlaubt ein Plug-in-System je angeschlossenem Kunden mit bis zu 1.200 W AC, zertifiziert von einem national anerkannten Prüflabor, und untersagt Genehmigung, Netzanschlussprüfung oder -vereinbarung, Gebühren und Zusatzausrüstung durch den Netzbetreiber; UL 3700 nennt er nicht.
-- Das Gesetz erwähnt weder Vermieter noch Eigentümergemeinschaften noch Net Metering; prüfen Sie daher Mietvertrag oder Unterlagen der Gemeinschaft und fragen Sie Ihren Netzbetreiber nach der Einspeisung. Diese Seite ist weder Rechts- noch Elektroberatung.
+- Das Gesetz erwähnt weder Vermieter noch Eigentümergemeinschaften noch Vergütungen für eingespeisten Strom; prüfen Sie daher Mietvertrag oder Unterlagen der Gemeinschaft und fragen Sie Ihren Netzbetreiber nach der Einspeisung. Diese Seite ist weder Rechts- noch Elektroberatung.
 - New Hampshires SB 540, am 2. Juli 2026 genehmigt, erlaubt ein Plug-in-Solarsystem mit bis zu 1.200 W AC je angeschlossenem Kunden, wobei die meisten Bestimmungen am 1. Januar 2027 beginnen.
 - Einfach gesagt: Das Gesetz ist unterzeichnet, das meiste gilt ab 1. Januar 2027, ein Schritt bei den Bauvorschriften muss noch auf eine staatliche Bestätigung folgen, und Mietvertrag oder Eigentümergemeinschaft sind eine eigene Frage, die das Gesetz nicht beantwortet.
 - SB 540 setzt 1.200 W als Grenze und eine Zertifizierungspflicht
@@ -139,7 +139,7 @@
 - Netzbetreiber dürfen keine Genehmigung, Gebühr oder Netzanschlussvereinbarung verlangen
 - <strong>Nach RSA 362-A:10 in der geänderten Fassung darf ein Stromverteilnetzbetreiber für ein zertifiziertes Plug-in-System weder Genehmigung noch Netzanschlussprüfung oder -vereinbarung, noch eine Gebühr, noch zusätzliche vom Netzbetreiber festgelegte Steuerung oder Ausrüstung verlangen.</strong> 
 - Ein Netzbetreiber „kann ein Verfahren entwickeln“, mit dem Kunden ihm die Leistung des Systems „nur zur Kenntnisnahme“ mitteilen. Kyana Burgess von Clean Energy NH schrieb im Concord Monitor, man müsse „den Netzbetreiber benachrichtigen“; der von PromptQuorum gelesene Gesetzestext stellt das Verfahr
-- Zur Einspeisung schweigt das Gesetz: Der von PromptQuorum gelesene Text erwähnt weder Net Metering noch Gutschriften für ins Netz gespeisten Strom. NH Business Review berichtete, das Gesetz nehme die Geräte von den Net-Metering-Bestimmungen aus; diese Formulierung steht nicht im Gesetzestext. Burges
+- Zur Einspeisung schweigt der Gesetzestext: Er sieht weder eine Vergütung noch eine Gebühr für ins Netz gespeisten Strom vor; die Worte „Net Energy Metering“ stehen nur in der Überschrift von Abschnitt 262:5, der die Regel zu Netzanschlussanforderungen ändert. NH Business Review berichtete, das Geset
 - RSA 374:1-b besagt in der neuen Fassung, dass ein Netzbetreiber nicht für Schäden oder Verletzungen durch ein Plug-in-System haftet, während Ansprüche gegen Hersteller, Installateur oder Eigentümer erhalten bleiben. PromptQuorum fand am 22. Dezember 2026 keine Plug-in-Solar-Seite von Eversource, Uni
 - Das Gesetz erwähnt weder Vermieter noch Eigentümergemeinschaften
 - <strong>Der von PromptQuorum gelesene Gesetzestext von SB 540 erwähnt weder Vermieter noch Mietverträge noch Eigentümergemeinschaften (HOAs) noch Baugenehmigungen.</strong> Was dazu gesagt wird, stammt von Personen, nicht aus dem Gesetz.
@@ -180,7 +180,7 @@
 - [Ist Balkonsolar in Vermont legal?](/de/prompt-bites/is-balcony-solar-legal-vermont) -- ein weiteres Gesetz in Neuengland
 - [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026) -- Heimbatterie-Empfehlungen
 - [EcoFlow, Anker und Zendure im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- Ökosystem-Vergleich
-- [New Hampshire Liberty Alliance: SB 540, Gesetzestext](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — Fremdkopie von Chapter 262, gelesen am 22. Dezember 2026; die Website des General Court antwortete nicht
+- [New Hampshire Liberty Alliance: SB 540, Gesetzestext](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — Fremdkopie von Chapter 262, gelesen am 22. Dezember 2026; die Website des General Court lieferte eine leere Antwort
 - [New Hampshire Liberty Alliance: SB 540, Verlauf](https://bills.nhliberty.org/bills/2026/SB540) — Unterzeichnung und Ausschussverlauf, gelesen am 22. Dezember 2026
 - [NHPR: New Hampshire joins other states with plug-in solar laws](https://www.nhpr.org/nh-news/2026-07-08/new-hampshire-states-laws-plug-in-solar) — Unterzeichnung und Netzbetreiberregeln, gelesen am 22. Dezember 2026
 - [NHPR: plug-in solar hearing](https://www.nhpr.org/nh-news/2026-04-08/solar-homes-plug-in-balcony-energy-electricity-newhampshire-nh) — Aussagen der Netzbetreiber, Einspeisung und Vermieter, gelesen am 22. Dezember 2026
@@ -195,21 +195,21 @@
 - [EcoFlow US: STREAM Ultra](https://us.ecoflow.com/products/stream-ultra) — Preis und Verfügbarkeit, gelesen am 22. Dezember 2026
 - [heise online: Balkonkraftwerk als Exportschlager](https://www.heise.de/news/Balkonkraftwerk-als-Exportschlager-Die-Welt-uebernimmt-deutsche-Regeln-11508094.html) — deutsche Regeln zum Vergleich, gelesen am 22. Dezember 2026
 - Le SB 540 du New Hampshire (Chapter 262), signé le 2/7/2026 : solaire enfichable jusqu’à 1 200 W CA, un par compteur ; début surtout le 1/1/2027. Sources.
-- <strong>Le SB 540 du New Hampshire (Chapter 262) est signé mais surtout pas encore en vigueur : la gouverneure Kelly Ayotte l’a approuvé le 2 juillet 2026, l’essentiel débute le 1er janvier 2027 et la section sur le code du bâtiment attend une certification de l’État.</strong>
+- <strong>Le SB 540 du New Hampshire (Chapter 262) est signé, mais pas encore en vigueur pour l’essentiel : la gouverneure Kelly Ayotte l’a approuvé le 2 juillet 2026, l’essentiel débute le 1er janvier 2027 et la section sur le code du bâtiment attend une certification de l’État.</strong>
 - Le SB 540 fixe un plafond de 1 200 W et une obligation de certification
 - L’essentiel du SB 540 débute le 1er janvier 2027, mais une section attend
 - Les distributeurs ne peuvent exiger ni approbation, ni frais, ni convention d’interconnexion
 - Le texte de loi ne mentionne ni bailleurs ni copropriétés
 - La loi ne nomme aucune norme ; les annonces UL 3700 viennent des fabricants
 - Le tarif résidentiel du New Hampshire est le troisième plus élevé des États traités ici
-- Signé, mais surtout pas encore en vigueur. La gouverneure Kelly Ayotte a approuvé le SB 540 (Chapter 262) le 2 juillet 2026. Le texte fait débuter la plupart des dispositions le 1er janvier 2027 et lie la section sur le code du bâtiment à une certification du Department of Energy ; PromptQuorum n’a 
+- Signé, mais pour l’essentiel pas encore en vigueur. La gouverneure Kelly Ayotte a approuvé le SB 540 (Chapter 262) le 2 juillet 2026. Le texte fait débuter la plupart des dispositions le 1er janvier 2027 et lie la section sur le code du bâtiment à une certification du Department of Energy ; PromptQu
 - Statut : approuvé le 2 juillet 2026 ; la plupart des dispositions débutent le 1er janvier 2027, la section sur le code du bâtiment seulement après une certification de l’État
 - Appareil : système photovoltaïque mobile branché sur une prise, certifié par un laboratoire d’essai reconnu au niveau national, jusqu’à 1 200 W CA, un par client mesuré
-- Distributeurs : ni approbation, ni examen ou convention d’interconnexion, ni frais, ni équipement supplémentaire ne peuvent être exigés ; le texte ne dit rien du net metering, des bailleurs ni des copropriétés
-- Le SB 540 du New Hampshire (Chapter 262) est signé mais surtout pas encore en vigueur : la gouverneure Kelly Ayotte l’a approuvé le 2 juillet 2026, et le texte fait débuter la plupart des dispositions le 1er janvier 2027.
+- Distributeurs : ni approbation, ni examen ou convention d’interconnexion, ni frais, ni équipement supplémentaire ne peuvent être exigés ; le texte ne dit rien des crédits pour l’électricité injectée, des bailleurs ni des copropriétés
+- Le SB 540 du New Hampshire (Chapter 262) est signé mais, pour l’essentiel, pas encore en vigueur : la gouverneure Kelly Ayotte l’a approuvé le 2 juillet 2026, et le texte fait débuter la plupart des dispositions le 1er janvier 2027.
 - La section sur le code du bâtiment ne débute que lorsque le Department of Energy de l’État certifie qu’une norme reconnue au niveau national existe pour raccorder le solaire enfichable en sécurité ; l’avis de la ville de Dover, citant le Department, indique que l’usage n’est pas légal d’ici là.
 - Le texte autorise un système enfichable par client mesuré, jusqu’à 1 200 W CA, certifié par un laboratoire d’essai reconnu au niveau national, et interdit au distributeur d’exiger approbation, examen ou convention d’interconnexion, frais et équipement supplémentaire ; il ne nomme pas UL 3700.
-- La loi ne mentionne ni bailleurs, ni copropriétés, ni net metering : vérifiez donc votre bail ou les documents de la copropriété et interrogez votre distributeur sur l’injection. Cette page n’est ni un conseil juridique ni un conseil électrique.
+- La loi ne mentionne ni bailleurs, ni copropriétés, ni crédits pour l’électricité injectée : vérifiez donc votre bail ou les documents de la copropriété et interrogez votre distributeur sur l’injection. Cette page n’est ni un conseil juridique ni un conseil électrique.
 - Le SB 540 du New Hampshire, approuvé le 2 juillet 2026, autorise un système de solaire enfichable jusqu’à 1 200 W CA par client mesuré, la plupart des dispositions débutant le 1er janvier 2027.
 - En termes simples : la loi est signée, l’essentiel débute le 1er janvier 2027, une étape sur le code du bâtiment doit encore suivre une certification de l’État, et votre bail ou votre copropriété relèvent d’une autre question à laquelle la loi ne répond pas.
 - Le SB 540 fixe un plafond de 1 200 W et une obligation de certification
@@ -235,7 +235,7 @@
 - Les distributeurs ne peuvent exiger ni approbation, ni frais, ni convention d’interconnexion
 - <strong>Selon la RSA 362-A:10 modifiée, un distributeur d’électricité ne peut exiger pour un système enfichable certifié ni approbation, ni examen ou convention d’interconnexion, ni frais, ni commandes ou équipements supplémentaires qu’il aurait définis.</strong> L’interdiction des frais comporte un
 - Un distributeur « peut élaborer une méthode » permettant au client de lui indiquer la puissance du système « à titre d’information uniquement ». Kyana Burgess, de Clean Energy NH, a écrit dans le Concord Monitor qu’il faudra « informer votre distributeur » ; le texte lu par PromptQuorum rend cette m
-- Sur l’injection, la loi est muette : le texte lu par PromptQuorum ne mentionne ni net metering ni crédit pour l’électricité envoyée au réseau. NH Business Review a rapporté que la loi exempte les appareils des dispositions sur le net metering, formulation absente du texte. Burgess a écrit que les cl
+- Sur l’injection, le texte opérationnel est muet : il ne prévoit ni crédit ni frais pour l’électricité envoyée au réseau, et les mots « net energy metering » n’apparaissent que dans le titre de la section 262:5, qui modifie la règle sur les exigences d’interconnexion. NH Business Review a rapporté qu
 - La RSA 374:1-b, telle qu’ajoutée, dit qu’un distributeur n’est pas responsable des dommages ou blessures causés par un système enfichable, tandis que les recours contre le fabricant, l’installateur ou le propriétaire sont maintenus. Le 22 décembre 2026, PromptQuorum n’a trouvé aucune page sur le sol
 - Le texte de loi ne mentionne ni bailleurs ni copropriétés
 - <strong>Le texte du SB 540 lu par PromptQuorum ne mentionne ni bailleurs, ni baux, ni associations de propriétaires (HOA), ni permis de construire.</strong> Ce qui en est dit vient de personnes, pas de la loi.
@@ -253,7 +253,7 @@
 - <strong>L’Energy Information Administration américaine donne pour le New Hampshire un prix résidentiel moyen de 29,24 cents par kWh en octobre 2026 (données préliminaires, Electric Power Monthly, Table 5.6.A, publiée le 22 décembre 2026), contre 12,78 dans l’Utah et 18,64 pour la moyenne américaine.
 - Les économies dépendent de l’ensoleillement et de l’usage, et aucun chiffre ci-dessous ne provient d’une mesure de PromptQuorum. NH Business Review a rapporté qu’un système de 1 200 W produit environ 3,6 à 4,8 kWh par jour sous un ensoleillement optimal. À 29,24 cents, cela fait environ 1,05 à 1,40 
 - NH Business Review a indiqué que les panneaux enfichables sur Amazon coûtent « dès 100 dollars et jusqu’à plusieurs centaines de dollars », et la page d’EcoFlow affiche 1 499 dollars US. Burgess a conseillé de dimensionner un système en dessous de la consommation de base du logement, car l’électrici
-- Le SB 540 est signé, et le texte fait débuter la plupart des dispositions le 1er janvier 2027. L’avis de la ville de Dover, citant le Department of Energy, indique que l’usage n’est pas légal tant que le Department n’a pas certifié une norme reconnue au niveau national ; PromptQuorum n’a lu aucun av
+- Le SB 540 est signé, et le texte fait débuter la plupart des dispositions le 1er janvier 2027. L’avis de la ville de Dover, citant le Department of Energy, indique que l’usage n’est pas légal tant que le Department n’a pas certifié une norme reconnue au niveau national ; PromptQuorum n’a trouvé aucu
 - La gouverneure Ayotte a-t-elle signé la loi sur le solaire enfichable ?
 - Oui. Le texte est marqué comme approuvé le 2 juillet 2026 (Chapter 262), et NHPR a rapporté la signature le 8 juillet 2026.
 - Qu’exige le SB 540 d’un système solaire enfichable ?
@@ -275,7 +275,7 @@
 - [Le solaire de balcon est-il légal au Vermont ?](/fr/prompt-bites/is-balcony-solar-legal-vermont) -- une autre loi de Nouvelle-Angleterre
 - [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026) -- sélection de batteries
 - [EcoFlow, Anker et Zendure comparés](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparaison d’écosystèmes
-- [New Hampshire Liberty Alliance : SB 540, texte](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — copie tierce du Chapter 262, lue le 22 décembre 2026 ; le site du General Court n’a pas répondu
+- [New Hampshire Liberty Alliance : SB 540, texte](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — copie tierce du Chapter 262, lue le 22 décembre 2026 ; le site du General Court a renvoyé une réponse vide
 - [New Hampshire Liberty Alliance : SB 540, historique](https://bills.nhliberty.org/bills/2026/SB540) — signature et parcours en commission, lus le 22 décembre 2026
 - [NHPR : New Hampshire joins other states with plug-in solar laws](https://www.nhpr.org/nh-news/2026-07-08/new-hampshire-states-laws-plug-in-solar) — signature et règles pour les distributeurs, lu le 22 décembre 2026
 - [NHPR : plug-in solar hearing](https://www.nhpr.org/nh-news/2026-04-08/solar-homes-plug-in-balcony-energy-electricity-newhampshire-nh) — propos des distributeurs, injection et bailleurs, lu le 22 décembre 2026
@@ -297,18 +297,18 @@
 - 電力会社は承認・手数料・系統連系契約を求められない
 - 法律は規格を名指ししておらず、UL 3700の話はメーカーの主張である
 - ニューハンプシャー州の家庭用電気料金は本ページで扱う州で3番目に高い
-- 署名済みですが、大半はまだ施行されていません。Kelly Ayotte知事は2026年7月2日にSB 540（第262章）を承認しました。成立した条文は多くの規定を2027年1月1日に始め、建築基準の条項をエネルギー省（Department of Energy）の証明に結び付けていますが、PromptQuorumは2026年12月22日にその証明の通知を読み取っていません。計量される需要家1件につきプラグイン式1台、交流1,200Wまでが認められ、家主や管理組合には触れていません。これは法的助言ではありません。
+- 署名済みですが、大半はまだ施行されていません。Kelly Ayotte知事は2026年7月2日にSB 540（第262章）を承認しました。成立した条文は多くの規定を2027年1月1日に始め、建築基準の条項をエネルギー省（Department of Energy）の証明に結び付けていますが、PromptQuorumはその証明の通知を見つけられていません。計量される需要家1件につきプラグイン式1台、交流1,200Wまでが認められ、家主や管理組合には触れていません。これは法的助言ではありません。
 - 状況：2026年7月2日に承認。多くの規定は2027年1月1日に始まり、建築基準の条項は州の証明の後に始まる
 - 機器：コンセントにつなぐ可搬式の太陽光発電システムで、全米で認められた試験機関の認証を受け、交流1,200Wまで、計量される需要家1件につき1台
-- 電力会社：承認、系統連系の審査や契約、手数料、追加機器は求められない。ネットメータリング、家主、管理組合については条文に記載がない
+- 電力会社：承認、系統連系の審査や契約、手数料、追加機器は求められない。逆潮流のクレジット、家主、管理組合については条文に記載がない
 - ニューハンプシャー州のSB 540（第262章）は署名済みですが、大半はまだ施行されていません。Kelly Ayotte知事は2026年7月2日に承認し、成立した条文は多くの規定を2027年1月1日に始めます。
 - 建築基準の条項は、州のエネルギー省が、プラグイン式太陽光を安全に接続できる全米で認められた規格があると証明した時点で始まります。ドーバー市の通知は同省を引いて、それまで使用は合法ではないとしています。
 - 条文は、計量される需要家1件につきプラグイン式1台、交流1,200Wまでを認め、全米で認められた試験機関の認証を求める一方、電力会社による承認、系統連系の審査や契約、手数料、追加機器の要求を禁じています。UL 3700は名指ししていません。
-- 法律は家主、管理組合、ネットメータリングに触れていないため、賃貸契約や管理組合の書類を確認し、逆潮流については電力会社に尋ねてください。このページは法的助言でも電気工事の助言でもありません。
+- 法律は家主、管理組合、逆潮流のクレジットに触れていないため、賃貸契約や管理組合の書類を確認し、逆潮流については電力会社に尋ねてください。このページは法的助言でも電気工事の助言でもありません。
 - 2026年7月2日に承認されたニューハンプシャー州のSB 540は、計量される需要家1件につき交流1,200Wまでのプラグイン式太陽光1台を認め、多くの規定は2027年1月1日に始まります。
 - かみ砕くと、法律は署名済みで、大半は2027年1月1日に始まり、建築基準の手続きは州の証明の後になり、賃貸契約や管理組合は法律が答えていない別の問題です。
 - SB 540は1,200Wの上限と認証の義務を定めている
-- <strong>SB 540-FN（第262章）の題名は「relative to plug-in solar generation systems」で、2026年7月2日にAyotte知事が承認しました。</strong>PromptQuorumは、州議会（General Court）のサイトが自動アクセスに応答しなかったため、成立した最終条文と議案の経過を、New Hampshire Liberty Allianceによる写しで2026年12月22日に読み取りました。このページの引用は英語の原文からの翻訳です。
+- <strong>SB 540-FN（第262章）の題名は「relative to plug-in solar generation systems」で、2026年7月2日にAyotte知事が承認しました。</strong>PromptQuorumは、州議会（General Court）のサイトが自動アクセスに空の応答を返したため、成立した最終条文と議案の経過を、New Hampshire Liberty Allianceによる写しで2026年12月22日に読み取りました。このページの引用は英語の原文からの翻訳です。
 - 法律は、プラグイン式太陽光発電システムを、需要家の現地での電力消費の一部だけを相殺するための「可搬式の太陽光発電システム」で、「コンセントまたはその他の恒久的でない配線接続」でつなぐものと定義しています。計量される需要家1件につき1台で、インバーターの最大出力は交流1,200ワットです。全米で認められた試験機関（NRTL）が、分散型エネルギー資源およびプラグイン式太陽光発電システムに適用される全米で認められた安全規格に適合していると認証する必要があります。
 - <strong>法的助言でも電気工事の助言でもありません。</strong>このページは2026年12月22日に読み取った公開文書をまとめたものです。依拠する前に、最新の条文を確認し、電力会社、電気工事士、弁護士に相談してください。
 - SB 540の大半は2027年1月1日に始まるが、1条項は待つ
@@ -319,7 +319,7 @@
 - 電力会社は承認・手数料・系統連系契約を求められない
 - <strong>改正後のRSA 362-A:10では、配電事業者は、認証を受けたプラグイン式システムについて、承認、系統連系の審査や契約、手数料、電力会社が指定する追加の制御装置や機器を求めてはなりません。</strong>手数料の禁止には条文上1つの例外があり、「システムがその使用によって負担する料金」です。
 - 電力会社は、需要家がシステムの出力を「通知のみを目的として」知らせる方法を「定めることができる」とされています。Clean Energy NHのKyana BurgessはConcord Monitorに「電力会社に通知する必要があります」と書きましたが、PromptQuorumが読み取った条文ではこの方法は電力会社にとって任意なので、何を求めるかは電力会社に尋ねてください。2026年4月の公聴会で、EversourceとUnitilの担当者は、何台使われているかを把握したいと述べ、NHPRによると、David Watters上院議員は任意の登録制度で対応できると述べました。
-- 逆潮流について条文は沈黙しています。PromptQuorumが読み取った条文には、ネットメータリングも、系統に送った電力のクレジットも記載がありません。NH Business Reviewは、法律が機器をネットメータリングの規定から除外すると伝えましたが、この表現は成立した条文にはありません。Burgessは、Eversourceの顧客は送電した電力について「現在はクレジットされず（請求されることさえあります）」と書き、NHPRによると、Wattersは公聴会で、メーターによっては逆潮流に課金される可能性があると述べました。
+- 逆潮流について、条文の本体は沈黙しています。系統に送った電力についてクレジットも課金も定めておらず、「net energy metering」という語は、系統連系の要件に関する規則を改める第262:5条の見出しにだけ出てきます。NH Business Reviewは、法律が機器をネットメータリングの規定から除外すると伝えましたが、この表現は成立した条文にはありません。Burgessは、Eversourceの顧客は送電した電力について「現在はクレジットされず（請求されることさえあります）」と書いています。NHPRによると、Wattersは公聴会で、系統に送電する顧客は電力会社から課金される可能性
 - RSA 374:1-bは、新設された条項として、電力会社はプラグイン式システムによる損害や傷害に責任を負わず、メーカー、設置者、所有者への請求は残るとしています。PromptQuorumは2026年12月22日、Eversource、Unitil、Liberty Utilities、New Hampshire Electric Cooperativeのいずれにもプラグイン式太陽光のページを見つけられず、屋根置き太陽光の系統連系のページだけで、Public Utilities Commissionの規則も見つかりませんでした。
 - <strong>PromptQuorumが読み取ったSB 540の成立した条文は、家主、賃貸契約、住宅所有者組合（HOA）、建築許可のいずれにも触れていません。</strong>これらについて語られていることは、法律ではなく人の発言によるものです。
 - Canary Mediaは、法案提出前に筆頭提案者のDavid Watters上院議員が、提案は「住宅所有者組合や家主が独自の規則を課すことを止めるものではない」と述べ、「その権限は奪われない」と付け加えたと伝えました。2026年4月8日の公聴会では、NHPRによると、JD Bernardy下院議員が、家主のような所有者はそうしたシステムを排除できるべきだと述べ、Wattersも同意しました。Burgessは「SB 540には、所有者がこれらのシステムを制限することを止める規定はありません」と書き、借り手はまず家主に相談するよう勧めています。プラグイン式キットを販売し法律を支持する企業のBri
@@ -339,7 +339,7 @@
 - 日本の状況は異なります。ISEP（環境エネルギー政策研究所）の2026年4月14日のレポートは、日本では市民によるプラグイン式の太陽光発電が5層の規制で事実上禁止されていると述べています。日経COMEMOの記事（2025年8月30日）は、日本では有資格の電気工事士による配線工事と一般送配電事業者への接続申請が必要で、「コンセントに差し込むだけ」の利用は想定されていないと伝えています。PromptQuorumは日本の現行の規則そのものは読んでいません。詳しくは<a href="/ja/balcony-solar/balcony-solar-japan-status-2027" class="te
 - ニューハンプシャー州のベランダソーラーに関するクイックアンサー
 - ニューハンプシャー州で今、ベランダソーラーは合法ですか？
-- SB 540は署名済みで、成立した条文は多くの規定を2027年1月1日に始めます。ドーバー市の通知は、エネルギー省を引いて、同省が全米で認められた規格を証明するまで使用は合法ではないとしています。PromptQuorumは2026年12月22日にその証明の通知を読み取っていません。これは法的助言ではありません。
+- SB 540は署名済みで、成立した条文は多くの規定を2027年1月1日に始めます。ドーバー市の通知は、エネルギー省を引いて、同省が全米で認められた規格を証明するまで使用は合法ではないとしています。PromptQuorumはその証明の通知を見つけられていません。これは法的助言ではありません。
 - Ayotte知事はプラグイン式太陽光の法案に署名しましたか？
 - はい。成立した条文は2026年7月2日に承認（第262章）と記され、NHPRは2026年7月8日に署名を伝えました。
 - SB 540はプラグイン式太陽光システムに何を求めていますか？
@@ -360,7 +360,7 @@
 - [日本のバルコニーソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status-2027) -- 日本の状況
 - [米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家庭用蓄電池の選択肢
 - [EcoFlow、Anker、Zendureの比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- エコシステム比較
-- [New Hampshire Liberty Alliance：SB 540 成立した条文](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — 第262章の第三者による写し、2026年12月22日に読み取り。州議会のサイトは応答しなかった
+- [New Hampshire Liberty Alliance：SB 540 成立した条文](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — 第262章の第三者による写し、2026年12月22日に読み取り。州議会のサイトは空の応答を返した
 - [New Hampshire Liberty Alliance：SB 540 議案の経過](https://bills.nhliberty.org/bills/2026/SB540) — 署名と委員会の経過、2026年12月22日に読み取り
 - [NHPR：New Hampshire joins other states with plug-in solar laws](https://www.nhpr.org/nh-news/2026-07-08/new-hampshire-states-laws-plug-in-solar) — 署名と電力会社の規則、2026年12月22日に読み取り
 - [NHPR：plug-in solar hearing](https://www.nhpr.org/nh-news/2026-04-08/solar-homes-plug-in-balcony-energy-electricity-newhampshire-nh) — 電力会社の発言、逆潮流、家主、2026年12月22日に読み取り
@@ -380,17 +380,17 @@
 - 新罕布什尔州SB 540（第262章）已于2026年7月2日签署：交流输出不超过1,200瓦的即插即用太阳能，每表一套，大部分自2027年1月1日起生效。附来源。
 - <strong>新罕布什尔州SB 540（第262章）已签署，但大部分尚未生效：州长Kelly Ayotte于2026年7月2日批准，多数条款自2027年1月1日起生效，建筑规范条款则要等待州政府的认证。</strong>
 - SB 540大部分自2027年1月1日起生效，但有一条款要等待
-- 已签署，但大部分尚未生效。州长Kelly Ayotte于2026年7月2日批准了SB 540（第262章）。通过的文本让多数条款自2027年1月1日起生效，并把建筑规范条款与能源部（Department of Energy）的认证挂钩，PromptQuorum于2026年12月22日没有读到该认证的通知。它允许每个计量客户安装一套即插即用系统，交流输出不超过1,200瓦，并未提及房东或业主协会。这不是法律意见。
+- 已签署，但大部分尚未生效。州长Kelly Ayotte于2026年7月2日批准了SB 540（第262章）。通过的文本让多数条款自2027年1月1日起生效，并把建筑规范条款与能源部（Department of Energy）的认证挂钩，PromptQuorum没有找到该认证的通知。它允许每个计量客户安装一套即插即用系统，交流输出不超过1,200瓦，并未提及房东或业主协会。这不是法律意见。
 - 状态：2026年7月2日获批准；多数条款自2027年1月1日起生效，建筑规范条款要在州政府认证之后才生效
 - 设备：插入插座的可移动光伏系统，经全国认可的检测实验室认证，交流输出不超过1,200瓦，每个计量客户一套
-- 电力公司：不得要求批准、并网审查或协议、费用或额外设备；文本未提及净计量、房东和业主协会
+- 电力公司：不得要求批准、并网审查或协议、费用或额外设备；文本未提及回馈电量的抵扣、房东和业主协会
 - 新罕布什尔州SB 540（第262章）已签署，但大部分尚未生效：州长Kelly Ayotte于2026年7月2日批准，通过的文本让多数条款自2027年1月1日起生效。
 - 建筑规范条款要等到州能源部认证存在可安全连接即插即用太阳能的全国认可标准后才生效；多佛市的通知引用该部门称，在此之前使用并不合法。
 - 文本允许每个计量客户一套即插即用系统，交流输出不超过1,200瓦，并须经全国认可的检测实验室认证，同时禁止电力公司要求批准、并网审查或协议、费用和额外设备；文本未指明UL 3700。
-- 法规未提及房东、业主协会或净计量，因此请查看租约或业主协会文件，并就回馈电网的电量询问电力公司。本页不是法律或电气方面的建议。
+- 法规未提及房东、业主协会或回馈电量的抵扣，因此请查看租约或业主协会文件，并就回馈电网的电量询问电力公司。本页不是法律或电气方面的建议。
 - 新罕布什尔州SB 540于2026年7月2日获批准，允许每个计量客户安装一套交流输出不超过1,200瓦的即插即用太阳能系统，多数条款自2027年1月1日起生效。
 - 简单说：法规已签署，大部分自2027年1月1日起生效，建筑规范方面的一步仍要等待州政府认证，而租约或业主协会是法规没有回答的另一个问题。
-- <strong>SB 540-FN（第262章）的标题为“relative to plug-in solar generation systems”，于2026年7月2日获州长Ayotte批准。</strong>由于州议会（General Court）网站未响应自动访问，PromptQuorum于2026年12月22日在New Hampshire Liberty Alliance提供的副本中阅读了通过的最终文本和议案进程。本页引文译自英文原文。
+- <strong>SB 540-FN（第262章）的标题为“relative to plug-in solar generation systems”，于2026年7月2日获州长Ayotte批准。</strong>由于州议会（General Court）网站对自动访问返回空响应，PromptQuorum于2026年12月22日在New Hampshire Liberty Alliance提供的副本中阅读了通过的最终文本和议案进程。本页引文译自英文原文。
 - 法规把即插即用太阳能发电系统定义为“可移动的光伏发电系统”，仅用于抵消客户现场用电的一部分，并通过“插座或其他非永久性接线”连接。每个计量客户可安装一套，逆变器最大输出为1,200瓦交流。全国认可的检测实验室（NRTL）必须认证其符合适用于分布式能源和即插即用太阳能发电系统的全国认可安全标准。
 - <strong>不是法律或电气方面的建议。</strong>本页汇总了于2026年12月22日阅读的公开文件。依赖其内容之前，请核对现行法规文本，并咨询电力公司、持证电工或律师。
 - SB 540大部分自2027年1月1日起生效，但有一条款要等待
@@ -400,7 +400,7 @@
 - 于2026年12月22日阅读的范围内未能确认的有：能源部关于认证的通知、建筑规范审查委员会（Building Code Review Board）的任何行动，以及法规所述的能源部网页。
 - <strong>根据修订后的RSA 362-A:10，配电公司不得对经认证的即插即用系统要求批准、并网审查或协议、费用，或由电力公司指定的额外控制装置或设备。</strong>费用禁令在文本中有一项例外：“系统因使用而产生的任何费用”。
 - 电力公司“可以制定一种方法”，让客户“仅作通知之用”告知系统的功率。Clean Energy NH的Kyana Burgess在Concord Monitor中写道“你需要通知你的电力公司”；PromptQuorum阅读的法规文本把这种方法设为电力公司可选，因此请询问电力公司有何要求。在2026年4月的听证会上，Eversource和Unitil的代表表示想了解有多少设备在使用，据NHPR报道，参议员David Watters说自愿登记可以做到这一点。
-- 关于向电网回馈电量，法规没有规定：PromptQuorum阅读的文本未提及净计量，也未提及对送入电网电量的抵扣。NH Business Review报道称法规把这类设备排除在净计量条款之外，这一表述不在通过的文本中。Burgess写道，Eversource的客户对回馈的电量“目前不会获得抵扣（甚至可能被收费）”，据NHPR报道，Watters在听证会上说，视电表而定，回馈电量可能被收费。
+- 关于回馈电网的电量，法规正文没有规定：既没有规定抵扣也没有规定收费，“net energy metering”这几个词只出现在第262:5条的标题中，该条修改的是并网要求规则。NH Business Review报道称法规把这类设备排除在净计量条款之外，这一表述不在通过的文本中。Burgess写道，Eversource的客户对回馈的电量“目前不会获得抵扣（甚至可能被收费）”。据NHPR报道，Watters在听证会上说，向电网送电的客户可能被电力公司收费，电力公司代表则说这取决于电表类型。
 - RSA 374:1-b作为新增条款称，电力公司不对即插即用系统造成的损害或伤害负责，对制造商、安装者或所有者的索赔予以保留。2026年12月22日，PromptQuorum没有在Eversource、Unitil、Liberty Utilities或New Hampshire Electric Cooperative找到即插即用太阳能页面，只有屋顶光伏并网页面，也没有找到公用事业委员会（Public Utilities Commission）的规则。
 - <strong>PromptQuorum阅读的SB 540通过的文本没有提及房东、租约、业主协会（HOA）或建筑许可。</strong>关于这些的说法来自个人，而非法规。
 - Canary Media引述主要提案人、参议员David Watters在法案提出前的话，他说他的提案“不会阻止业主协会或房东制定自己的规则”，并补充道：“他们的权力没有被剥夺。”据NHPR报道，在2026年4月8日的听证会上，众议员JD Bernardy说，房东等所有者应当可以排除此类系统，Watters表示同意。Burgess写道“SB 540中没有任何内容阻止所有者限制这些系统”，并建议租户先问房东。销售即插即用套装并支持这些法规的公司Bright Saver在其新罕布什尔州页面上写道，SB 540并不要求“房东的许可”。这些说法从不同方向描述了同一种沉默，且都不是法律裁定。
@@ -415,7 +415,7 @@
 - <strong>美国能源信息署（EIA）列出新罕布什尔州2026年10月的居民平均电价为每千瓦时29.24美分（初步数据，《电力月报》表5.6.A，2026年12月22日发布），犹他州为12.78美分，美国平均为18.64美分。</strong>约为犹他州的2.3倍（29.24÷12.78＝2.29），约为美国平均的1.6倍（29.24÷18.64＝1.57）。2025年10月的最终数据为27.22美分，因此电价上涨了2.02美分，即7.4%。在PromptQuorum各州系列的11个州中，只有加利福尼亚州（32.78）和缅因州（30.44）更高。
 - 节省金额取决于日照和用电方式，以下数字均非PromptQuorum的测量。NH Business Review报道称，1,200瓦系统在最佳日照下每天约发电3.6至4.8千瓦时。按29.24美分计算，约合每天1.05至1.40美元（3.6×0.2924和4.8×0.2924），365天约384至512美元，这是一个上限，假设每天都是最佳日照，且每一千瓦时都替代了向电力公司购买的一千瓦时。Bright Saver的新罕布什尔州页面按EIA 2026年平均28.1美分估算，180瓦套装每年约270千瓦时、76美元，360瓦套装为152美元。
 - NH Business Review称，亚马逊上的即插即用面板“低至100美元，高至数百美元”，EcoFlow页面列出的价格为1,499美元。Burgess建议把系统规模定在家庭基础用电量以下，因为回馈电网的电量可能得不到抵扣。
-- SB 540已签署，通过的文本让多数条款自2027年1月1日起生效。多佛市的通知引用能源部称，在该部门证明存在全国认可的标准之前，使用并不合法；PromptQuorum于2026年12月22日没有读到该认证的通知。这不是法律意见。
+- SB 540已签署，通过的文本让多数条款自2027年1月1日起生效。多佛市的通知引用能源部称，在该部门证明存在全国认可的标准之前，使用并不合法；PromptQuorum没有找到该认证的通知。这不是法律意见。
 - 是的。通过的文本标明于2026年7月2日获批准（第262章），NHPR于2026年7月8日报道了签署。
 - 通过的文本把它定义为通过插座或其他非永久性接线连接的可移动光伏系统，限定每个计量客户一套，逆变器最大输出为1,200瓦交流，并要求经全国认可的检测实验室认证。安装必须符合州建筑规范和厂商说明。
 - 法规允许电力公司制定一种方法，让客户“仅作通知之用”申报功率，同时禁止批准、并网审查或协议、费用和额外设备。Clean Energy NH的Burgess写道需要通知电力公司。PromptQuorum于2026年12月22日没有找到电力公司的表格，因此请询问你的电力公司。
@@ -429,7 +429,7 @@
 - [佛蒙特州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-vermont) -- 新英格兰的另一项法规
 - [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家用电池推荐
 - [EcoFlow、Anker与Zendure对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 生态系统对比
-- [New Hampshire Liberty Alliance：SB 540通过的文本](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — 第262章的第三方副本，于2026年12月22日阅读；州议会网站未响应
+- [New Hampshire Liberty Alliance：SB 540通过的文本](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — 第262章的第三方副本，于2026年12月22日阅读；州议会网站返回空响应
 - [New Hampshire Liberty Alliance：SB 540议案进程](https://bills.nhliberty.org/bills/2026/SB540) — 签署和委员会进程，于2026年12月22日阅读
 - [NHPR：New Hampshire joins other states with plug-in solar laws](https://www.nhpr.org/nh-news/2026-07-08/new-hampshire-states-laws-plug-in-solar) — 签署和电力公司规则，于2026年12月22日阅读
 - [NHPR：plug-in solar hearing](https://www.nhpr.org/nh-news/2026-04-08/solar-homes-plug-in-balcony-energy-electricity-newhampshire-nh) — 电力公司发言、回馈电量和房东，于2026年12月22日阅读
@@ -455,11 +455,11 @@
 - Firmado, pero en su mayor parte aún no en vigor. La gobernadora Kelly Ayotte aprobó el SB 540 (Chapter 262) el 2 de julio de 2026. El texto promulgado hace que casi todas las disposiciones empiecen el 1 de enero de 2027 y vincula la sección del código de edificación a una certificación del Departmen
 - Estado: aprobado el 2 de julio de 2026; casi todas las disposiciones empiezan el 1 de enero de 2027 y la sección del código de edificación solo después de una certificación estatal
 - Dispositivo: sistema fotovoltaico móvil conectado a un enchufe, certificado por un laboratorio de ensayo reconocido a nivel nacional, hasta 1.200 W CA, uno por cliente con contador
-- Eléctricas: no pueden exigir aprobación, revisión o acuerdo de interconexión, tarifa ni equipo adicional; el texto no dice nada sobre balance neto, arrendadores ni comunidades de propietarios
+- Eléctricas: no pueden exigir aprobación, revisión o acuerdo de interconexión, tarifa ni equipo adicional; el texto no dice nada sobre créditos por la energía vertida, arrendadores ni comunidades de propietarios
 - El SB 540 de New Hampshire (Chapter 262) está firmado, pero en su mayor parte aún no en vigor: la gobernadora Kelly Ayotte lo aprobó el 2 de julio de 2026 y el texto promulgado hace que casi todas las disposiciones empiecen el 1 de enero de 2027.
 - La sección del código de edificación solo empieza cuando el Department of Energy del estado certifique que existe una norma reconocida a nivel nacional para conectar con seguridad la solar enchufable; el aviso de la ciudad de Dover, citando al Department, dice que el uso no es legal hasta entonces.
 - El texto permite un sistema enchufable por cliente con contador, de hasta 1.200 W CA, certificado por un laboratorio de ensayo reconocido a nivel nacional, y prohíbe a la eléctrica exigir aprobación, revisión o acuerdo de interconexión, tarifas y equipo adicional; no nombra UL 3700.
-- La ley no menciona a arrendadores, comunidades de propietarios ni balance neto, así que revisa tu contrato o los documentos de la comunidad y pregunta a tu eléctrica por la energía vertida a la red. Esta página no es asesoramiento jurídico ni eléctrico.
+- La ley no menciona a arrendadores, comunidades de propietarios ni créditos por la energía vertida, así que revisa tu contrato o los documentos de la comunidad y pregunta a tu eléctrica por la energía vertida a la red. Esta página no es asesoramiento jurídico ni eléctrico.
 - El SB 540 de New Hampshire, aprobado el 2 de julio de 2026, permite un sistema de solar enchufable de hasta 1.200 W CA por cliente con contador, y casi todas las disposiciones empiezan el 1 de enero de 2027.
 - En palabras sencillas: la ley está firmada, casi todo empieza el 1 de enero de 2027, un paso del código de edificación aún debe seguir a una certificación estatal, y tu contrato de alquiler o tu comunidad son otra cuestión que la ley no responde.
 - El SB 540 fija un límite de 1.200 W y una obligación de certificación
@@ -485,7 +485,7 @@
 - Las eléctricas no pueden exigir aprobación, tarifas ni un acuerdo de interconexión
 - <strong>Según la RSA 362-A:10 modificada, una distribuidora eléctrica no puede exigir para un sistema enchufable certificado aprobación, revisión o acuerdo de interconexión, tarifa alguna, ni controles o equipos adicionales especificados por la eléctrica.</strong> La prohibición de tarifas tiene una
 - Una eléctrica «puede desarrollar un método» para que el cliente le comunique la potencia del sistema «solo a efectos de notificación». Kyana Burgess, de Clean Energy NH, escribió en el Concord Monitor que «tendrás que notificar a tu eléctrica»; el texto que leyó PromptQuorum hace opcional ese método
-- Sobre la energía vertida a la red, la ley guarda silencio: el texto que leyó PromptQuorum no menciona balance neto ni créditos por la electricidad enviada a la red. NH Business Review informó de que la ley exime a los dispositivos de las disposiciones de balance neto, una redacción que no figura en 
+- Sobre la energía vertida a la red, el texto operativo guarda silencio: no prevé ni crédito ni cargo por la electricidad enviada a la red, y las palabras «net energy metering» solo aparecen en el título de la sección 262:5, que modifica la norma sobre requisitos de interconexión. NH Business Review i
 - La RSA 374:1-b, tal como se añade, dice que una eléctrica no es responsable de daños o lesiones causados por un sistema enchufable, mientras se conservan las reclamaciones contra el fabricante, el instalador o el propietario. El 22 de diciembre de 2026 PromptQuorum no encontró ninguna página sobre s
 - La ley no menciona a propietarios arrendadores ni a comunidades de propietarios
 - <strong>El texto promulgado del SB 540 que leyó PromptQuorum no menciona arrendadores, contratos de alquiler, asociaciones de propietarios (HOA) ni permisos de obra.</strong> Lo que se dice sobre ellos viene de personas, no de la ley.
@@ -504,7 +504,7 @@
 - El ahorro depende de la luz solar y del uso, y ninguna de las cifras siguientes procede de una medición de PromptQuorum. NH Business Review informó de que un sistema de 1.200 W genera aproximadamente de 3,6 a 4,8 kWh al día con luz solar óptima. A 29,24 centavos son unos 1,05 a 1,40 dólares estadoun
 - NH Business Review dijo que los paneles enchufables en Amazon cuestan «desde 100 dólares hasta varios cientos de dólares», y la página de EcoFlow indica 1.499 dólares estadounidenses. Burgess aconsejó dimensionar un sistema por debajo del consumo base del hogar, porque la energía exportada puede no 
 - Respuestas rápidas sobre la energía solar de balcón en New Hampshire
-- El SB 540 está firmado y el texto promulgado hace que casi todas las disposiciones empiecen el 1 de enero de 2027. El aviso de la ciudad de Dover, citando al Department of Energy, dice que el uso no es legal hasta que el Department certifique una norma reconocida a nivel nacional; PromptQuorum no le
+- El SB 540 está firmado y el texto promulgado hace que casi todas las disposiciones empiecen el 1 de enero de 2027. El aviso de la ciudad de Dover, citando al Department of Energy, dice que el uso no es legal hasta que el Department certifique una norma reconocida a nivel nacional; PromptQuorum no en
 - ¿Firmó la gobernadora Ayotte la ley de solar enchufable?
 - Sí. El texto promulgado figura como aprobado el 2 de julio de 2026 (Chapter 262), y NHPR informó de la firma el 8 de julio de 2026.
 - ¿Qué exige el SB 540 a un sistema solar enchufable?
@@ -526,7 +526,7 @@
 - [¿Es legal la energía solar de balcón en Vermont?](/es/prompt-bites/is-balcony-solar-legal-vermont) -- otra ley de Nueva Inglaterra
 - [Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026) -- selección de baterías
 - [EcoFlow, Anker y Zendure comparados](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparación de ecosistemas
-- [New Hampshire Liberty Alliance: SB 540, texto promulgado](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — copia de terceros del Chapter 262, leído el 22 de diciembre de 2026; el sitio del General Court no respondió
+- [New Hampshire Liberty Alliance: SB 540, texto promulgado](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — copia de terceros del Chapter 262, leído el 22 de diciembre de 2026; el sitio del General Court devolvió una respuesta vacía
 - [New Hampshire Liberty Alliance: SB 540, historial](https://bills.nhliberty.org/bills/2026/SB540) — firma y trámite en comisión, leído el 22 de diciembre de 2026
 - [NHPR: New Hampshire joins other states with plug-in solar laws](https://www.nhpr.org/nh-news/2026-07-08/new-hampshire-states-laws-plug-in-solar) — firma y reglas para las eléctricas, leído el 22 de diciembre de 2026
 - [NHPR: plug-in solar hearing](https://www.nhpr.org/nh-news/2026-04-08/solar-homes-plug-in-balcony-energy-electricity-newhampshire-nh) — declaraciones de las eléctricas, exportación y arrendadores, leído el 22 de diciembre de 2026
@@ -552,11 +552,11 @@
 - Sancionado, mas na maior parte ainda não em vigor. A governadora Kelly Ayotte aprovou o SB 540 (Chapter 262) em 2 de julho de 2026. O texto promulgado faz quase todas as disposições começarem em 1º de janeiro de 2027 e liga a seção do código de obras a uma certificação do Department of Energy, da qu
 - Situação: aprovado em 2 de julho de 2026; quase todas as disposições começam em 1º de janeiro de 2027 e a seção do código de obras só depois de uma certificação estadual
 - Dispositivo: sistema fotovoltaico móvel ligado a uma tomada, certificado por um laboratório de ensaio reconhecido nacionalmente, até 1.200 W CA, um por cliente medido
-- Distribuidoras: não podem exigir aprovação, análise ou acordo de interconexão, taxa nem equipamento extra; o texto não diz nada sobre compensação de energia, locadores e condomínios
+- Distribuidoras: não podem exigir aprovação, análise ou acordo de interconexão, taxa nem equipamento extra; o texto não diz nada sobre créditos pela energia injetada, locadores e condomínios
 - O SB 540 de New Hampshire (Chapter 262) foi sancionado, mas na maior parte ainda não vigora: a governadora Kelly Ayotte o aprovou em 2 de julho de 2026 e o texto promulgado faz quase todas as disposições começarem em 1º de janeiro de 2027.
 - A seção do código de obras só começa quando o Department of Energy do estado certificar que existe uma norma reconhecida nacionalmente para ligar o solar plug-in com segurança; o aviso da cidade de Dover, citando o Department, diz que o uso não é legal até lá.
 - O texto permite um sistema plug-in por cliente medido, de até 1.200 W CA, certificado por um laboratório de ensaio reconhecido nacionalmente, e proíbe a distribuidora de exigir aprovação, análise ou acordo de interconexão, taxas e equipamento extra; não nomeia a UL 3700.
-- A lei não menciona locadores, condomínios nem compensação de energia; por isso, confira seu contrato ou os documentos do condomínio e pergunte à sua distribuidora sobre a energia injetada na rede. Esta página não é aconselhamento jurídico nem elétrico.
+- A lei não menciona locadores, condomínios nem créditos pela energia injetada; por isso, confira seu contrato ou os documentos do condomínio e pergunte à sua distribuidora sobre a energia injetada na rede. Esta página não é aconselhamento jurídico nem elétrico.
 - O SB 540 de New Hampshire, aprovado em 2 de julho de 2026, permite um sistema de solar plug-in de até 1.200 W CA por cliente medido, e quase todas as disposições começam em 1º de janeiro de 2027.
 - Em termos simples: a lei está sancionada, quase tudo começa em 1º de janeiro de 2027, uma etapa do código de obras ainda deve seguir uma certificação estadual, e seu contrato de aluguel ou seu condomínio são outra questão que a lei não responde.
 - O SB 540 define um limite de 1.200 W e uma obrigação de certificação
@@ -582,7 +582,7 @@
 - As distribuidoras não podem exigir aprovação, taxas nem acordo de interconexão
 - <strong>Pela RSA 362-A:10 alterada, uma distribuidora de energia elétrica não pode exigir, para um sistema plug-in certificado, aprovação, análise ou acordo de interconexão, taxa, nem controles ou equipamentos adicionais especificados por ela.</strong> A proibição de taxas tem uma exceção no texto: 
 - Uma distribuidora «pode desenvolver um método» para o cliente informar a potência do sistema «apenas para fins de notificação». Kyana Burgess, da Clean Energy NH, escreveu no Concord Monitor que «você precisará notificar sua distribuidora»; o texto lido pela PromptQuorum torna esse método opcional p
-- Sobre a energia injetada na rede, a lei é silenciosa: o texto lido pela PromptQuorum não menciona compensação de energia nem créditos pela eletricidade enviada à rede. A NH Business Review noticiou que a lei isenta os dispositivos das disposições de compensação de energia, redação que não consta do 
+- Sobre a energia injetada na rede, o texto operativo é silencioso: não prevê crédito nem cobrança pela eletricidade enviada à rede, e as palavras «net energy metering» aparecem apenas no título da seção 262:5, que altera a regra sobre requisitos de interconexão. A NH Business Review noticiou que a le
 - A RSA 374:1-b, como acrescentada, diz que a distribuidora não responde por danos ou lesões causados por um sistema plug-in, enquanto as ações contra o fabricante, o instalador ou o proprietário ficam preservadas. Em 22 de dezembro de 2026, a PromptQuorum não encontrou nenhuma página sobre solar plug
 - A lei não menciona locadores nem condomínios
 - <strong>O texto promulgado do SB 540 lido pela PromptQuorum não menciona locadores, contratos de aluguel, associações de proprietários (HOA) nem alvarás de obra.</strong> O que se diz sobre eles vem de pessoas, não da lei.
@@ -600,7 +600,7 @@
 - <strong>A Administração de Informação de Energia dos EUA (EIA) indica para New Hampshire um preço residencial médio de 29,24 centavos por kWh em outubro de 2026 (dados preliminares, Electric Power Monthly, Tabela 5.6.A, divulgada em 22 de dezembro de 2026), contra 12,78 em Utah e 18,64 da média naci
 - A economia depende da luz solar e do uso, e nenhum dos números a seguir vem de uma medição da PromptQuorum. A NH Business Review noticiou que um sistema de 1.200 W gera cerca de 3,6 a 4,8 kWh por dia com luz solar ideal. A 29,24 centavos, isso dá cerca de 1,05 a 1,40 dólar americano por dia (3,6 × 0
 - A NH Business Review disse que painéis plug-in na Amazon custam «de 100 dólares até várias centenas de dólares», e a página da EcoFlow indica 1.499 dólares americanos. Burgess aconselhou dimensionar o sistema abaixo do consumo básico da casa, porque a energia exportada pode não render crédito.
-- O SB 540 está sancionado e o texto promulgado faz quase todas as disposições começarem em 1º de janeiro de 2027. O aviso da cidade de Dover, citando o Department of Energy, diz que o uso não é legal até que o Department certifique uma norma reconhecida nacionalmente; a PromptQuorum não leu nenhum av
+- O SB 540 está sancionado e o texto promulgado faz quase todas as disposições começarem em 1º de janeiro de 2027. O aviso da cidade de Dover, citando o Department of Energy, diz que o uso não é legal até que o Department certifique uma norma reconhecida nacionalmente; a PromptQuorum não encontrou nen
 - A governadora Ayotte sancionou a lei do solar plug-in?
 - Sim. O texto promulgado consta como aprovado em 2 de julho de 2026 (Chapter 262), e a NHPR noticiou a sanção em 8 de julho de 2026.
 - O que o SB 540 exige de um sistema solar plug-in?
@@ -622,7 +622,7 @@
 - [A energia solar de varanda é legal em Vermont?](/pt/prompt-bites/is-balcony-solar-legal-vermont) -- outra lei da Nova Inglaterra
 - [Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026) -- seleção de baterias
 - [EcoFlow, Anker e Zendure comparados](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparação de ecossistemas
-- [New Hampshire Liberty Alliance: SB 540, texto promulgado](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — cópia de terceiros do Chapter 262, lida em 22 de dezembro de 2026; o site do General Court não respondeu
+- [New Hampshire Liberty Alliance: SB 540, texto promulgado](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — cópia de terceiros do Chapter 262, lida em 22 de dezembro de 2026; o site do General Court devolveu uma resposta vazia
 - [New Hampshire Liberty Alliance: SB 540, histórico](https://bills.nhliberty.org/bills/2026/SB540) — sanção e tramitação em comissão, lidos em 22 de dezembro de 2026
 - [NHPR: New Hampshire joins other states with plug-in solar laws](https://www.nhpr.org/nh-news/2026-07-08/new-hampshire-states-laws-plug-in-solar) — sanção e regras para as distribuidoras, lido em 22 de dezembro de 2026
 - [NHPR: plug-in solar hearing](https://www.nhpr.org/nh-news/2026-04-08/solar-homes-plug-in-balcony-energy-electricity-newhampshire-nh) — falas das distribuidoras, exportação e locadores, lido em 22 de dezembro de 2026
@@ -645,18 +645,18 @@
 - القانون لا يذكر الملّاك المؤجرين ولا جمعيات الملّاك
 - القانون لا يسمّي معيارًا؛ وادعاءات UL 3700 تأتي من الشركات المصنّعة
 - سعر الكهرباء السكني في نيو هامبشاير هو ثالث أعلى سعر بين الولايات المشمولة هنا
-- موقَّع لكن معظمه لم يدخل حيز التنفيذ بعد. اعتمدت الحاكمة Kelly Ayotte قانون SB 540 (الفصل 262) في 2 يوليو 2026. ويبدأ النص الصادر معظم الأحكام في 1 يناير 2027 ويربط قسم قانون البناء بشهادة من Department of Energy، ولم تقرأ PromptQuorum أي إشعار بها في 22 ديسمبر 2026. ويسمح بنظام واحد بالقابس لكل عمي
+- موقَّع لكن معظمه لم يدخل حيز التنفيذ بعد. اعتمدت الحاكمة Kelly Ayotte قانون SB 540 (الفصل 262) في 2 يوليو 2026. ويبدأ النص الصادر معظم الأحكام في 1 يناير 2027 ويربط قسم قانون البناء بشهادة من Department of Energy، ولم تجد PromptQuorum أي إشعار بها. ويسمح بنظام واحد بالقابس لكل عميل لديه عداد، بقدرة 
 - الوضع: اعتُمد في 2 يوليو 2026؛ تبدأ معظم الأحكام في 1 يناير 2027، ولا يبدأ قسم قانون البناء إلا بعد شهادة من الولاية
 - الجهاز: نظام كهروضوئي متنقل يُوصَل بمقبس، ومعتمد من مختبر اختبار معترف به وطنيًا، حتى 1,200 واط AC، نظام واحد لكل عميل لديه عداد
-- شركات الكهرباء: لا يجوز اشتراط موافقة أو مراجعة ربط أو اتفاقية أو رسوم أو معدات إضافية؛ والنص صامت عن القياس الصافي والملّاك المؤجرين وجمعيات الملّاك
+- شركات الكهرباء: لا يجوز اشتراط موافقة أو مراجعة ربط أو اتفاقية أو رسوم أو معدات إضافية؛ والنص صامت عن أرصدة الطاقة المصدَّرة والملّاك المؤجرين وجمعيات الملّاك
 - قانون SB 540 في نيو هامبشاير (الفصل 262) موقَّع لكن معظمه لم يدخل حيز التنفيذ بعد: اعتمدته الحاكمة Kelly Ayotte في 2 يوليو 2026، ويبدأ النص الصادر معظم الأحكام في 1 يناير 2027.
 - لا يبدأ قسم قانون البناء إلا عندما تشهد Department of Energy في الولاية بوجود معيار معترف به وطنيًا لتوصيل الطاقة الشمسية بالقابس بأمان؛ وتقول إفادة مدينة Dover، نقلًا عن الإدارة، إن الاستخدام غير قانوني حتى ذلك الحين.
 - يسمح النص بنظام واحد بالقابس لكل عميل لديه عداد، بقدرة تصل إلى 1,200 واط AC، ومعتمد من مختبر اختبار معترف به وطنيًا، ويمنع شركة الكهرباء من اشتراط موافقة أو مراجعة ربط أو اتفاقية أو رسوم أو معدات إضافية؛ ولا يسمّي UL 3700.
-- القانون لا يذكر الملّاك المؤجرين ولا جمعيات الملّاك ولا القياس الصافي، فراجع عقد الإيجار أو وثائق الجمعية واسأل شركة الكهرباء عن الطاقة المصدَّرة. هذه الصفحة ليست استشارة قانونية أو كهربائية.
+- القانون لا يذكر الملّاك المؤجرين ولا جمعيات الملّاك ولا أرصدة الطاقة المصدَّرة، فراجع عقد الإيجار أو وثائق الجمعية واسأل شركة الكهرباء عن الطاقة المصدَّرة. هذه الصفحة ليست استشارة قانونية أو كهربائية.
 - يسمح قانون SB 540 في نيو هامبشاير، الذي اعتُمد في 2 يوليو 2026، بنظام طاقة شمسية بالقابس بقدرة تصل إلى 1,200 واط AC لكل عميل لديه عداد، وتبدأ معظم أحكامه في 1 يناير 2027.
 - ببساطة: القانون موقَّع، ومعظمه يبدأ في 1 يناير 2027، وخطوة في قانون البناء لا تزال تنتظر شهادة من الولاية، وعقد الإيجار أو جمعية الملّاك مسألة منفصلة لا يجيب عنها القانون.
 - يحدد SB 540 سقفًا قدره 1,200 واط والتزامًا بالاعتماد
-- <strong>عنوان SB 540-FN (الفصل 262) هو «relative to plug-in solar generation systems»، وقد اعتمدته الحاكمة Ayotte في 2 يوليو 2026.</strong> قرأت PromptQuorum النص النهائي الصادر وسجل مراحل المشروع في 22 ديسمبر 2026 في نسخة New Hampshire Liberty Alliance، لأن موقع General Court لم يستجب للطلبات الآلي
+- <strong>عنوان SB 540-FN (الفصل 262) هو «relative to plug-in solar generation systems»، وقد اعتمدته الحاكمة Ayotte في 2 يوليو 2026.</strong> قرأت PromptQuorum النص النهائي الصادر وسجل مراحل المشروع في 22 ديسمبر 2026 في نسخة New Hampshire Liberty Alliance، لأن موقع General Court أعاد ردًا فارغًا على ا
 - يعرّف القانون نظام الطاقة الشمسية بالقابس بأنه «نظام توليد كهروضوئي متنقل» مخصص لتعويض جزء فقط من استهلاك العميل الكهربائي في موقعه، ويتصل عبر «مقبس أو وصلة كهربائية أخرى غير دائمة». يجوز لكل عميل لديه عداد نظام واحد بحد أقصى لخرج العاكس 1,200 واط AC. ويجب أن يشهد مختبر اختبار معترف به وطنيًا (NRTL)
 - اعتمدته الحاكمة في 2 يوليو 2026
 - 1 يناير 2027؛ قسم البناء ينتظر الشهادة
@@ -677,7 +677,7 @@
 - لا يجوز لشركات الكهرباء اشتراط موافقة أو رسوم أو اتفاقية ربط
 - <strong>بموجب RSA 362-A:10 بصيغته المعدّلة، لا يجوز لشركة توزيع الكهرباء أن تشترط لنظام بالقابس معتمد موافقة أو مراجعة ربط أو اتفاقية ربط أو رسومًا أو ضوابط أو معدات إضافية تحددها الشركة.</strong> ولحظر الرسوم استثناء واحد في النص: «أي رسوم يتحملها النظام من خلال استخدامه».
 - يجوز لشركة الكهرباء أن «تضع طريقة» ليبلغها العميل بقدرة النظام «لأغراض الإخطار فقط». كتبت Kyana Burgess من Clean Energy NH في Concord Monitor أنه «ستحتاج إلى إبلاغ شركة الكهرباء»؛ لكن النص الذي قرأته PromptQuorum يجعل هذه الطريقة اختيارية للشركة، فاسألها عما تتوقعه. وفي جلسة الاستماع في أبريل 2026، 
-- بشأن الطاقة المصدَّرة يصمت القانون: النص الذي قرأته PromptQuorum لا يذكر القياس الصافي ولا أرصدة للكهرباء المرسلة إلى الشبكة. ونقلت NH Business Review أن القانون يعفي الأجهزة من أحكام القياس الصافي، وهي صياغة لا ترد في النص الصادر. وكتبت Burgess أن عملاء Eversource «لا يحصلون حاليًا على رصيد (وقد يُ
+- بشأن الطاقة المصدَّرة يصمت النص التنفيذي: فهو لا يحدد رصيدًا ولا رسمًا عن الكهرباء المرسلة إلى الشبكة، ولا ترد عبارة «net energy metering» إلا في عنوان القسم 262:5 الذي يعدّل قاعدة متطلبات الربط. ونقلت NH Business Review أن القانون يعفي الأجهزة من أحكام القياس الصافي، وهي صياغة لا ترد في النص الصادر
 - تنص RSA 374:1-b، كما أُضيفت، على أن شركة الكهرباء غير مسؤولة عن الضرر أو الإصابة الناجمة عن نظام بالقابس، مع بقاء الدعاوى ضد المصنّع أو المركّب أو المالك. ولم تجد PromptQuorum في 22 ديسمبر 2026 أي صفحة للطاقة الشمسية بالقابس لدى Eversource أو Unitil أو Liberty Utilities أو New Hampshire Electric Coo
 - القانون لا يذكر الملّاك المؤجرين ولا جمعيات الملّاك
 - <strong>النص الصادر لقانون SB 540 الذي قرأته PromptQuorum لا يذكر الملّاك المؤجرين ولا عقود الإيجار ولا جمعيات الملّاك (HOA) ولا تراخيص البناء.</strong> وما يُقال عنها يأتي من أشخاص لا من القانون.
@@ -696,7 +696,7 @@
 - يعتمد التوفير على أشعة الشمس والاستخدام، ولا يأتي أي من الأرقام التالية من قياس أجرته PromptQuorum. نقلت NH Business Review أن نظامًا بقدرة 1,200 واط يولد نحو 3.6 إلى 4.8 كيلوواط ساعة يوميًا في ظروف أشعة شمس مثالية. وبسعر 29.24 سنتًا يعادل ذلك نحو 1.05 إلى 1.40 دولار أمريكي يوميًا (3.6 × 0.2924 و4.8
 - قالت NH Business Review إن ألواح الطاقة الشمسية بالقابس على أمازون تبدأ «من 100 دولار إلى عدة مئات من الدولارات»، وتورد صفحة EcoFlow سعر 1,499 دولارًا أمريكيًا. ونصحت Burgess بجعل حجم النظام أقل من الاستهلاك الأساسي للمنزل، لأن الطاقة المصدَّرة قد لا تحصل على رصيد.
 - إجابات سريعة عن الطاقة الشمسية للشرفات في نيو هامبشاير
-- قانون SB 540 موقَّع، ويبدأ النص الصادر معظم الأحكام في 1 يناير 2027. وتقول إفادة مدينة Dover، نقلًا عن Department of Energy، إن الاستخدام غير قانوني إلى أن تشهد الإدارة بوجود معيار معترف به وطنيًا؛ ولم تقرأ PromptQuorum أي إشعار بتلك الشهادة في 22 ديسمبر 2026. هذا ليس استشارة قانونية.
+- قانون SB 540 موقَّع، ويبدأ النص الصادر معظم الأحكام في 1 يناير 2027. وتقول إفادة مدينة Dover، نقلًا عن Department of Energy، إن الاستخدام غير قانوني إلى أن تشهد الإدارة بوجود معيار معترف به وطنيًا؛ ولم تجد PromptQuorum أي إشعار بتلك الشهادة. هذا ليس استشارة قانونية.
 - هل وقّعت الحاكمة Ayotte مشروع قانون الطاقة الشمسية بالقابس؟
 - نعم. النص الصادر مدوّن على أنه معتمد في 2 يوليو 2026 (الفصل 262)، ونقلت NHPR خبر التوقيع في 8 يوليو 2026.
 - ماذا يشترط SB 540 في نظام الطاقة الشمسية بالقابس؟
@@ -718,7 +718,7 @@
 - [هل الطاقة الشمسية للشرفات قانونية في فيرمونت؟](/ar/prompt-bites/is-balcony-solar-legal-vermont) -- قانون آخر في نيو إنجلاند
 - [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026) -- اختيارات البطاريات
 - [مقارنة EcoFlow وAnker وZendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- مقارنة المنظومات
-- [New Hampshire Liberty Alliance: SB 540، النص الصادر](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — نسخة من جهة خارجية للفصل 262، قُرئت في 22 ديسمبر 2026؛ لم يستجب موقع General Court
+- [New Hampshire Liberty Alliance: SB 540، النص الصادر](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — نسخة من جهة خارجية للفصل 262، قُرئت في 22 ديسمبر 2026؛ أعاد موقع General Court ردًا فارغًا
 - [New Hampshire Liberty Alliance: SB 540، سجل المراحل](https://bills.nhliberty.org/bills/2026/SB540) — التوقيع ومراحل اللجان، قُرئ في 22 ديسمبر 2026
 - [NHPR: New Hampshire joins other states with plug-in solar laws](https://www.nhpr.org/nh-news/2026-07-08/new-hampshire-states-laws-plug-in-solar) — التوقيع وقواعد شركات الكهرباء، قُرئ في 22 ديسمبر 2026
 - [NHPR: plug-in solar hearing](https://www.nhpr.org/nh-news/2026-04-08/solar-homes-plug-in-balcony-energy-electricity-newhampshire-nh) — أقوال شركات الكهرباء والتصدير والمؤجرين، قُرئ في 22 ديسمبر 2026
@@ -741,18 +741,18 @@
 - 법률은 임대인이나 입주자 조합을 언급하지 않는다
 - 법률은 규격을 지정하지 않으며 UL 3700 주장은 제조사에서 나온다
 - 뉴햄프셔주의 주택용 전기요금은 이 시리즈에서 다루는 주 가운데 세 번째로 높다
-- 서명되었지만 대부분 아직 시행되지 않았습니다. Kelly Ayotte 주지사는 2026년 7월 2일 SB 540(제262장)을 승인했습니다. 확정된 조문은 대부분의 조항을 2027년 1월 1일에 시작하게 하고 건축 기준 조항을 에너지부(Department of Energy)의 인증에 연결하는데, PromptQuorum은 2026년 12월 22일에 그 인증 공지를 읽지 못했습니다. 계량되는 고객 1명당 플러그인 시스템 1대, 교류 1,200W 이하를 허용하며 임대인이나 입주자 조합은 언급하지 않습니다. 이 내용은 법률 자문이 아닙니다
+- 서명되었지만 대부분 아직 시행되지 않았습니다. Kelly Ayotte 주지사는 2026년 7월 2일 SB 540(제262장)을 승인했습니다. 확정된 조문은 대부분의 조항을 2027년 1월 1일에 시작하게 하고 건축 기준 조항을 에너지부(Department of Energy)의 인증에 연결하는데, PromptQuorum은 그 인증 공지를 찾지 못했습니다. 계량되는 고객 1명당 플러그인 시스템 1대, 교류 1,200W 이하를 허용하며 임대인이나 입주자 조합은 언급하지 않습니다. 이 내용은 법률 자문이 아닙니다.
 - 상태: 2026년 7월 2일 승인. 대부분의 조항은 2027년 1월 1일에 시작하고, 건축 기준 조항은 주 정부 인증 뒤에 시작합니다
 - 기기: 콘센트에 연결하는 이동식 태양광 발전 시스템으로, 전국적으로 인정되는 시험기관의 인증을 받아야 하며 교류 1,200W 이하, 계량되는 고객 1명당 1대
-- 전력회사: 승인, 계통 연계 심사나 계약, 수수료, 추가 장비를 요구할 수 없습니다. 순계량제, 임대인, 입주자 조합에 관해서는 조문에 언급이 없습니다
+- 전력회사: 승인, 계통 연계 심사나 계약, 수수료, 추가 장비를 요구할 수 없습니다. 역송 전력 크레딧, 임대인, 입주자 조합에 관해서는 조문에 언급이 없습니다
 - 뉴햄프셔주의 SB 540(제262장)은 서명되었지만 대부분 아직 시행되지 않았습니다. Kelly Ayotte 주지사가 2026년 7월 2일 승인했고, 확정된 조문은 대부분의 조항을 2027년 1월 1일에 시작하게 합니다.
 - 건축 기준 조항은 주 에너지부가 플러그인 태양광을 안전하게 연결할 수 있는 전국적으로 인정되는 규격이 있다고 인증할 때 시작합니다. 도버시의 공지는 이 부서를 인용해 그때까지 사용이 합법이 아니라고 합니다.
 - 조문은 계량되는 고객 1명당 교류 1,200W 이하 플러그인 시스템 1대를 허용하고 전국적으로 인정되는 시험기관의 인증을 요구하며, 전력회사가 승인, 계통 연계 심사나 계약, 수수료, 추가 장비를 요구하는 것을 금지합니다. UL 3700은 지정하지 않습니다.
-- 법률은 임대인, 입주자 조합, 순계량제를 언급하지 않으므로 임대차 계약이나 조합 문서를 확인하고 역송 전력은 전력회사에 문의하십시오. 이 페이지는 법률 자문이나 전기 공사 자문이 아닙니다.
+- 법률은 임대인, 입주자 조합, 역송 전력 크레딧을 언급하지 않으므로 임대차 계약이나 조합 문서를 확인하고 역송 전력은 전력회사에 문의하십시오. 이 페이지는 법률 자문이나 전기 공사 자문이 아닙니다.
 - 2026년 7월 2일 승인된 뉴햄프셔주 SB 540은 계량되는 고객 1명당 교류 1,200W 이하 플러그인 태양광 시스템 1대를 허용하며, 대부분의 조항은 2027년 1월 1일에 시작합니다.
 - 쉽게 말해, 법은 서명되었고 대부분 2027년 1월 1일에 시작하며, 건축 기준 단계는 주 정부 인증 뒤에 이어져야 하고, 임대차 계약이나 입주자 조합은 법이 답하지 않는 별개의 문제입니다.
 - SB 540은 1,200W 상한과 인증 의무를 정한다
-- <strong>SB 540-FN(제262장)의 제목은 "relative to plug-in solar generation systems"이며 2026년 7월 2일 Ayotte 주지사가 승인했습니다.</strong> PromptQuorum은 주 의회(General Court) 사이트가 자동 요청에 응답하지 않았기 때문에, 확정된 최종 조문과 법안 진행 경과를 New Hampshire Liberty Alliance의 사본에서 2026년 12월 22일에 읽었습니다. 이 페이지의 인용문은 영어 원문을 번역한 것입니다.
+- <strong>SB 540-FN(제262장)의 제목은 "relative to plug-in solar generation systems"이며 2026년 7월 2일 Ayotte 주지사가 승인했습니다.</strong> PromptQuorum은 주 의회(General Court) 사이트가 자동 요청에 빈 응답을 돌려주었기 때문에, 확정된 최종 조문과 법안 진행 경과를 New Hampshire Liberty Alliance의 사본에서 2026년 12월 22일에 읽었습니다. 이 페이지의 인용문은 영어 원문을 번역한 것입니다.
 - 법률은 플러그인 태양광 발전 시스템을 고객의 현장 전력 소비 일부만 상쇄하려는 "이동식 태양광 발전 시스템"으로서 "콘센트 또는 그 밖의 영구적이지 않은 배선 연결"로 연결되는 것으로 정의합니다. 계량되는 고객 1명당 1대이며 인버터 최대 출력은 교류 1,200와트입니다. 전국적으로 인정되는 시험기관(NRTL)이 분산 에너지 자원과 플러그인 태양광 발전 시스템에 적용되는 전국적으로 인정되는 안전 규격에 적합하다고 인증해야 합니다.
 - 2027년 1월 1일. 기준 조항은 인증 대기
 - <strong>법률 자문이나 전기 공사 자문이 아닙니다.</strong> 이 페이지는 2026년 12월 22일에 읽은 공개 문서를 요약한 것입니다. 의존하기 전에 현행 조문을 확인하고 전력회사, 자격 있는 전기 기사, 변호사에게 문의하십시오.
@@ -764,7 +764,7 @@
 - 전력회사는 승인, 수수료, 계통 연계 계약을 요구할 수 없다
 - <strong>개정된 RSA 362-A:10에 따르면 배전 전력회사는 인증을 받은 플러그인 시스템에 대해 승인, 계통 연계 심사나 계약, 수수료, 전력회사가 지정하는 추가 제어 장치나 장비를 요구해서는 안 됩니다.</strong> 수수료 금지에는 조문상 예외가 하나 있으며, "시스템이 사용으로 인해 부담하는 요금"입니다.
 - 전력회사는 고객이 시스템 출력을 "통지 목적으로만" 알리는 방법을 "마련할 수 있습니다". Clean Energy NH의 Kyana Burgess는 Concord Monitor에 "전력회사에 알려야 합니다"라고 썼지만, PromptQuorum이 읽은 조문에서는 이 방법이 전력회사에 선택 사항이므로 무엇을 기대하는지 전력회사에 문의하십시오. 2026년 4월 청문회에서 Eversource와 Unitil 대표는 몇 대가 사용 중인지 알고 싶다고 말했고, NHPR에 따르면 David Watters 상원의원은 자발적 등록제로 파악할 수 있다
-- 역송 전력에 대해 법은 침묵합니다. PromptQuorum이 읽은 조문에는 순계량제도, 계통으로 보낸 전력에 대한 크레딧도 언급이 없습니다. NH Business Review는 법이 기기를 순계량제 규정에서 제외한다고 보도했지만, 이 표현은 확정된 조문에 없습니다. Burgess는 Eversource 고객이 내보낸 전력에 대해 "현재 크레딧을 받지 못하며(요금이 청구될 수도 있습니다)"라고 썼고, NHPR에 따르면 Watters는 청문회에서 계량기에 따라 역송에 요금이 부과될 수 있다고 말했습니다.
+- 역송 전력에 대해 조문 본문은 침묵합니다. 계통으로 보낸 전력에 대한 크레딧도 요금도 정하지 않으며, "net energy metering"이라는 말은 계통 연계 요건 규칙을 고치는 제262:5조의 제목에만 나옵니다. NH Business Review는 법이 기기를 순계량제 규정에서 제외한다고 보도했지만, 이 표현은 확정된 조문에 없습니다. Burgess는 Eversource 고객이 내보낸 전력에 대해 "현재 크레딧을 받지 못하며(요금이 청구될 수도 있습니다)"라고 썼습니다. NHPR에 따르면 Watters는 청문회에서 계통으로 전
 - RSA 374:1-b는 신설 조항으로서 전력회사가 플러그인 시스템으로 인한 손해나 상해에 책임지지 않으며 제조사, 설치자, 소유자에 대한 청구는 유지된다고 정합니다. PromptQuorum은 2026년 12월 22일 Eversource, Unitil, Liberty Utilities, New Hampshire Electric Cooperative 어디에서도 플러그인 태양광 페이지를 찾지 못했고 지붕형 태양광 계통 연계 페이지만 있었으며, Public Utilities Commission의 규칙도 찾지 못했습니다.
 - 법률은 임대인이나 입주자 조합을 언급하지 않는다
 - <strong>PromptQuorum이 읽은 SB 540의 확정된 조문은 임대인, 임대차 계약, 주택 소유자 조합(HOA), 건축 허가를 언급하지 않습니다.</strong> 이들에 관한 말은 법이 아니라 사람들의 발언에서 나온 것입니다.
@@ -776,14 +776,15 @@
 - Burgess는 온라인에서 판매되는 키트가 "Temu 같은 마켓플레이스에서 파는 것을 포함해" "앞으로 나올 UL 3700 규격의 인증을 아직 받지 않았다"고 쓰고 구매를 미루라고 권했습니다. 도버시 공지는 안전 규격이 정해질 때까지 주의를 당부합니다. 뉴햄프셔주의 설치 업체 ReVision Energy는 NH Business Review가 인용한 블로그 글에서 플러그인 태양광이 "해법의 전체 범위를 제공하지는 않는다"고 말했습니다.
 - pv magazine USA는 2026년 12월 17일, Hoymiles가 플러그인 키트로는 처음으로 시스템 수준의 UL 3700 인증을 CSA Group으로부터 받았다고 말한다고 보도했습니다. 대상은 HiFlow Pro 마이크로인버터(교류 360~500W), 200W 모듈, Kedu 인라인 누전 차단기, 전용 분기 회로가 없을 때의 Eastron BCOC 기기입니다. 같은 보도는 APsystems와 Mango Power가 마이크로인버터 수준의 인증을 갖고 있고 Bright Saver가 판매 전에 이 키트를 검토할 계획이며 인도는 
 - NH Business Review는 오래된 주택이 과부하 위험에 놓인다고 보도하고 "브레이커 마스킹"을 설명했습니다. 플러그인 기기가 공용 회로로 전력을 보내 차단기가 작동하지 않을 수 있다는 것이며, 전기 기사가 설치한 전용 분기 회로, 전력 제어 시스템, 굵은 전선으로 막을 수 있다고 합니다. 조문의 보험 안내는 인증되지 않은 시스템을 연결하거나 주 건축 기준 또는 제조사 지침을 따르지 않고 연결하면 "고객의 주택 보험 또는 임차인 보험의 보장에 영향을 줄 수 있다"고 합니다.
-- 예시 제품으로 연결한 EcoFlow STREAM Ultra는 2026년 12월 22일 EcoFlow 미국 페이지에서 할인가 1,499 USD(정가 1,599 USD)로 표시되었고 품절 및 예약 주문으로 표시되었습니다. 이 페이지는 설치가 현재 허용되는 주로 유타, 메릴랜드, 코네티컷, 콜로라도를 들고 다른 곳에서는 제품이 "유타에서만 판매 및 플러그 앤 플레이 설치가 가능하다"고 합니다. 뉴햄프셔주에 관한 표시는 없으며, 이 목록은 제품이 뉴햄프셔주에서 인증되었거나 허용된다는 주장이 아닙니다. 한국에서의 가격은 다를 수 있습니다.
+- 예시 제품으로 연결한 EcoFlow STREAM Ultra는 2026년 12월 22일 EcoFlow 미국 페이지에서 할인가 1,499 USD(정가 1,599 USD)로 표시되었고 품절 및 예약 주문으로 표시되었습니다. 이 페이지는 설치가 현재 허용되는 주로 유타, 메릴랜드, 코네티컷, 콜로라도를 들고 다른 곳에서는 제품이 "유타에서만 판매 및 플러그 앤 플레이 설치가 가능하다"고 합니다. 뉴햄프셔주에 관한 표시는 없으며, 이 목록은 제품이 뉴햄프셔주에서 인증되었거나 허용된다는 주장이 아닙니다. 가격은 미국 달러 기준이며, 한국에서의
 - 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 비교</a>를 참고하십시오. 단순한 제
 - 뉴햄프셔주의 주택용 전기요금은 이 시리즈에서 다루는 주 가운데 세 번째로 높다
 - <strong>미국 에너지정보청(EIA)은 뉴햄프셔주의 2026년 10월 주택용 전기요금 평균을 kWh당 29.24센트로 집계했으며(잠정 자료, Electric Power Monthly 표 5.6.A, 2026년 12월 22일 공개), 유타주의 12.78센트와 미국 평균 18.64센트보다 높습니다.</strong> 유타주의 약 2.3배(29.24÷12.78=2.29), 미국 평균의 약 1.6배(29.24÷18.64=1.57)입니다. 2025년 10월 확정치는 27.22였으므로 2.02센트, 7.4% 올랐습니다. PromptQuoru
 - 절감액은 일조량과 사용 방식에 달려 있으며, 아래 수치 가운데 PromptQuorum이 직접 측정한 것은 없습니다. NH Business Review는 1,200W 시스템이 최적의 일조 조건에서 하루 약 3.6~4.8kWh를 발전한다고 보도했습니다. 29.24센트로 계산하면 하루 약 1.05~1.40 USD(3.6×0.2924, 4.8×0.2924), 365일 기준 약 384~512 USD이며, 이는 매일 최적의 일조를 가정하고 발전한 1kWh가 모두 전력회사에서 사는 1kWh를 대체한다고 가정한 상한입니다. Bright Saver
 - NH Business Review는 Amazon의 플러그인 패널이 "100 USD부터 수백 USD까지"라고 했고, EcoFlow 페이지에는 1,499 USD가 표시되어 있습니다. Burgess는 내보낸 전력에 크레딧이 없을 수 있으므로 시스템을 가정의 기본 전력 사용량보다 작게 잡으라고 권했습니다.
+- 한국의 상황은 다릅니다. 이 사이트의 한국 현황 글에 따르면 정부는 베란다 태양광을 규제하기보다 확대하고 있고, 아파트에서 난간이나 외벽에 돌출물을 설치하려면 관리주체의 동의가 필요하며, 2026년 국비 지원은 가구당 500 W까지 W당 정액으로 서울은 최대 30만 원, 그 외 지역은 최대 40만 원입니다. PromptQuorum은 한국의 현행 규정 자체는 읽지 않았습니다. 자세한 내용은 <a href="/ko/balcony-solar/balcony-solar-south-korea" class="text-primary hover:u
 - 뉴햄프셔주에서 지금 발코니 태양광은 합법입니까?
-- SB 540은 서명되었고 확정된 조문은 대부분의 조항을 2027년 1월 1일에 시작하게 합니다. 도버시의 공지는 에너지부를 인용해 에너지부가 전국적으로 인정되는 규격을 인증하기 전까지는 사용이 합법이 아니라고 합니다. PromptQuorum은 2026년 12월 22일에 그 인증 공지를 읽지 못했습니다. 이 내용은 법률 자문이 아닙니다.
+- SB 540은 서명되었고 확정된 조문은 대부분의 조항을 2027년 1월 1일에 시작하게 합니다. 도버시의 공지는 에너지부를 인용해 에너지부가 전국적으로 인정되는 규격을 인증하기 전까지는 사용이 합법이 아니라고 합니다. PromptQuorum은 그 인증 공지를 찾지 못했습니다. 이 내용은 법률 자문이 아닙니다.
 - Ayotte 주지사가 플러그인 태양광 법안에 서명했습니까?
 - 예. 확정된 조문에는 2026년 7월 2일 승인(제262장)으로 표시되어 있으며, NHPR은 2026년 7월 8일에 서명을 보도했습니다.
 - SB 540은 플러그인 태양광 시스템에 무엇을 요구합니까?
@@ -803,7 +804,7 @@
 - [한국의 발코니 태양광 현황](/ko/balcony-solar/balcony-solar-south-korea) -- 한국의 상황
 - [미국 발코니 태양광용 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 가정용 배터리 선택지
 - [EcoFlow, Anker, Zendure 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 생태계 비교
-- [New Hampshire Liberty Alliance: SB 540 확정 조문](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — 제262장의 제3자 사본, 2026년 12월 22일에 읽음. 주 의회 사이트는 응답하지 않음
+- [New Hampshire Liberty Alliance: SB 540 확정 조문](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — 제262장의 제3자 사본, 2026년 12월 22일에 읽음. 주 의회 사이트는 빈 응답을 돌려줌
 - [New Hampshire Liberty Alliance: SB 540 진행 경과](https://bills.nhliberty.org/bills/2026/SB540) — 서명과 위원회 경과, 2026년 12월 22일에 읽음
 - [NHPR: New Hampshire joins other states with plug-in solar laws](https://www.nhpr.org/nh-news/2026-07-08/new-hampshire-states-laws-plug-in-solar) — 서명과 전력회사 규칙, 2026년 12월 22일에 읽음
 - [NHPR: plug-in solar hearing](https://www.nhpr.org/nh-news/2026-04-08/solar-homes-plug-in-balcony-energy-electricity-newhampshire-nh) — 전력회사 발언, 역송, 임대인, 2026년 12월 22일에 읽음
