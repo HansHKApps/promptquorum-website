@@ -3030,7 +3030,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 52,
+    "totalCount": 53,
     "capped": true
   },
   "Atlarix": {
@@ -4178,7 +4178,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "Haystack": {
@@ -4212,6 +4212,14 @@
         "slug": "langchain-review",
         "title": "LangChain Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/langchain-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "opendataloader-pdf-review",
+        "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
+        "url": "/power-local-llm/opendataloader-pdf-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
@@ -4254,17 +4262,9 @@
         "url": "/local-llms/best-local-rag-tools",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "crewai-review",
-        "title": "CrewAI Review: Features, Pricing, Alternatives",
-        "url": "/power-local-llm/crewai-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "RAGFlow": {
@@ -5641,6 +5641,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -5678,17 +5686,9 @@
         "url": "/power-local-llm/lekh-ai-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-operator-review",
-        "title": "Local Operator Review: Free Desktop AI Agent for Your Computer",
-        "url": "/power-local-llm/local-operator-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 259,
+    "totalCount": 260,
     "capped": true
   },
   "Piper TTS": {
@@ -8764,7 +8764,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "Zed": {
@@ -10340,7 +10340,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 27,
     "capped": true
   },
   "multica": {
@@ -10597,18 +10597,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "docling-review",
-        "title": "Docling Review: Open-Source PDF and Document Parser for RAG",
-        "url": "/power-local-llm/docling-review",
-        "dateModified": "2026-12-18",
+        "slug": "opendataloader-pdf-review",
+        "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
+        "url": "/power-local-llm/opendataloader-pdf-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "opendataloader-pdf-review",
-        "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
-        "url": "/power-local-llm/opendataloader-pdf-review",
-        "dateModified": "2026-11-17",
+        "slug": "docling-review",
+        "title": "Docling Review: Open-Source PDF and Document Parser for RAG",
+        "url": "/power-local-llm/docling-review",
+        "dateModified": "2026-12-18",
         "tier": "mentioned"
       }
     ],
@@ -10984,7 +10984,7 @@
         "slug": "zero1llm-review",
         "title": "Zero1LLM Review: Local Chat App with Web Search and Browser Control",
         "url": "/power-local-llm/zero1llm-review",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -11035,6 +11035,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "vllm-mlx-review",
         "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
         "url": "/power-local-llm/vllm-mlx-review",
@@ -11050,7 +11058,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "SpeechBrain": {
@@ -11135,6 +11143,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "home-gallery-review",
+        "title": "Home-Gallery Review: Self-Hosted Photo Gallery With AI Search",
+        "url": "/power-local-llm/home-gallery-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kelivo-review",
         "title": "Kelivo Review: Open-Source LLM Chat Client for iPhone, Android and Desktop",
         "url": "/power-local-llm/kelivo-review",
@@ -11148,17 +11164,9 @@
         "url": "/power-local-llm/lekh-ai-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-operator-review",
-        "title": "Local Operator Review: Free Desktop AI Agent for Your Computer",
-        "url": "/power-local-llm/local-operator-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 46,
+    "totalCount": 47,
     "capped": true
   },
   "FluidVoice": {
@@ -11225,6 +11233,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "univocal-review",
         "title": "Univocal Review: Read-Aloud and Dictation on Your Mac",
         "url": "/power-local-llm/univocal-review",
@@ -11232,7 +11248,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Krita AI Diffusion": {
@@ -11971,6 +11987,28 @@
     "totalCount": 2,
     "capped": false
   },
+  "Inboxly": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "inboxly-review",
+        "title": "Inboxly Review: Mac Mail App With Local AI Sorting, Search and Drafts",
+        "url": "/power-local-llm/inboxly-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Browser Use": {
     "articles": [
       {
@@ -12292,9 +12330,17 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Open Science Desktop": {
@@ -12660,7 +12706,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 118,
+    "totalCount": 119,
     "capped": true
   },
   "Sokuji": {
@@ -13042,7 +13088,7 @@
         "slug": "zero1llm-review",
         "title": "Zero1LLM Review: Local Chat App with Web Search and Browser Control",
         "url": "/power-local-llm/zero1llm-review",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
@@ -14227,6 +14273,28 @@
     "totalCount": 2,
     "capped": false
   },
+  "AudioSmith": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Atomic": {
     "articles": [
       {
@@ -15357,6 +15425,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "home-gallery-review",
+        "title": "Home-Gallery Review: Self-Hosted Photo Gallery With AI Search",
+        "url": "/power-local-llm/home-gallery-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "langchain-review",
         "title": "LangChain Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/langchain-review",
@@ -15368,14 +15444,6 @@
         "slug": "libredb-studio-review",
         "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
         "url": "/power-local-llm/libredb-studio-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "linkwarden-review",
-        "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
-        "url": "/power-local-llm/linkwarden-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
@@ -17000,7 +17068,7 @@
         "slug": "home-gallery-review",
         "title": "Home-Gallery Review: Self-Hosted Photo Gallery With AI Search",
         "url": "/power-local-llm/home-gallery-review",
-        "dateModified": "2026-10-30",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -19844,7 +19912,7 @@
         "slug": "opendataloader-pdf-review",
         "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
         "url": "/power-local-llm/opendataloader-pdf-review",
-        "dateModified": "2026-11-17",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -19895,6 +19963,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "opendataloader-pdf-review",
+        "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
+        "url": "/power-local-llm/opendataloader-pdf-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
@@ -19924,14 +20000,6 @@
         "url": "/power-local-llm/mineru-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "opendataloader-pdf-review",
-        "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
-        "url": "/power-local-llm/opendataloader-pdf-review",
-        "dateModified": "2026-11-17",
-        "tier": "mentioned"
       }
     ],
     "totalCount": 6,
@@ -19952,6 +20020,14 @@
         "slug": "nutrient-review",
         "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
         "url": "/power-local-llm/nutrient-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "opendataloader-pdf-review",
+        "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
+        "url": "/power-local-llm/opendataloader-pdf-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       },
@@ -20009,14 +20085,6 @@
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "xberg-review",
-        "title": "Xberg Review: Open-Source Document Intelligence for LLM and RAG Pipelines",
-        "url": "/power-local-llm/xberg-review",
-        "dateModified": "2026-11-18",
         "tier": "mentioned"
       }
     ],
@@ -20768,9 +20836,31 @@
         "url": "/local-llms/local-ai-code-review-vs-coderabbit",
         "dateModified": "2026-12-13",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "openqodex-review",
+        "title": "OpenQodex Review: Open-Source AI Code Review Before You Push",
+        "url": "/power-local-llm/openqodex-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
+    "capped": false
+  },
+  "OpenQodex": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openqodex-review",
+        "title": "OpenQodex Review: Open-Source AI Code Review Before You Push",
+        "url": "/power-local-llm/openqodex-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Fabric": {

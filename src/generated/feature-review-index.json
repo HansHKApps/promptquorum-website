@@ -1174,6 +1174,11 @@
     "urlSlug": "inbox-zero-review",
     "url": "/power-local-llm/inbox-zero-review"
   },
+  "inboxly": {
+    "cluster": "power-local-llm",
+    "urlSlug": "inboxly-review",
+    "url": "/power-local-llm/inboxly-review"
+  },
   "browser-use": {
     "cluster": "power-local-llm",
     "urlSlug": "browser-use-review",
@@ -1513,6 +1518,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "nativemind-review",
     "url": "/power-local-llm/nativemind-review"
+  },
+  "audiosmith": {
+    "cluster": "power-local-llm",
+    "urlSlug": "audiosmith-review",
+    "url": "/power-local-llm/audiosmith-review"
   },
   "atomic": {
     "cluster": "power-local-llm",
@@ -2603,6 +2613,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "pr-agent-review",
     "url": "/power-local-llm/pr-agent-review"
+  },
+  "openqodex": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openqodex-review",
+    "url": "/power-local-llm/openqodex-review"
   },
   "fabric": {
     "cluster": "power-local-llm",
