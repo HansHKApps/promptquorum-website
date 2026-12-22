@@ -632,6 +632,7 @@ import { article as a_orca_review } from './articles/orca-review'
 import { article as a_valo_review } from './articles/valo-review'
 import { article as a_webbrain_review } from './articles/webbrain-review'
 import { article as a_nativemind_review } from './articles/nativemind-review'
+import { article as a_audiosmith_review } from './articles/audiosmith-review'
 import { article as a_atomic_review } from './articles/atomic-review'
 import { article as a_reactive_resume_review } from './articles/reactive-resume-review'
 import { article as a_t3_code_review } from './articles/t3-code-review'
@@ -1314,6 +1315,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'valo-review':                                         a_valo_review,
   'webbrain-review':                                     a_webbrain_review,
   'nativemind-review':                                   a_nativemind_review,
+  'audiosmith-review':                                   a_audiosmith_review,
   'atomic-review':                                       a_atomic_review,
   'reactive-resume-review':                              a_reactive_resume_review,
   't3-code-review':                                      a_t3_code_review,
