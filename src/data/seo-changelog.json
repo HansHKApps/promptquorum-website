@@ -126758,5 +126758,58 @@
       "t14": "2027-01-05",
       "t28": "2027-01-19"
     }
+  },
+  {
+    "id": "a9f097b6-b200-4df1-89b5-7d636ec103e1",
+    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-12-22T23:54:19.755Z",
+    "fields": [
+      {
+        "field": "leadAnswerBlock",
+        "old": "Five local models tool-call reliably in 2026: Gemma 4 27B ... (128-word lead)",
+        "new": "Five local models tool-call reliably in PromptQuorum's MCP tests ... (44 words)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: lead shortened to 44 words, runtime-layer and other-tests sections, 3 FAQs (runtime setup, sub-7B, newer models), DE meta within budget, DE legal wording hedged",
+    "queries": [
+      "best local model for tool calling",
+      "best small model for tool calling",
+      "best local llm for tool calling",
+      "best tool calling platform",
+      "best tool calling local llm"
+    ],
+    "baseline": {
+      "position": 7.74,
+      "impressions": 8741,
+      "clicks": 56,
+      "ctr": 0.006406589635053197,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "68b22879-b4af-4119-9f45-e26be76f4479",
+    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-12-22T23:54:19.883Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "13 FAQs (EN)",
+        "new": "16 FAQs (EN)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new FAQ on best platform and how to enable tool calling in Ollama, LM Studio, llama.cpp, vLLM; 2 more FAQs",
+    "queries": [
+      "best tool calling platform",
+      "best tool calling tools"
+    ],
+    "baseline": {
+      "position": 17.12,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
