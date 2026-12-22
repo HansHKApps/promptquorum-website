@@ -206,6 +206,7 @@ import { app as app_silverbullet } from './apps/silverbullet'
 import { app as app_netron } from './apps/netron'
 import { app as app_turnstone } from './apps/turnstone'
 import { app as app_lekh_ai } from './apps/lekh-ai'
+import { app as app_colloqio } from './apps/colloqio'
 import { app as app_local_by_base_compute } from './apps/local-by-base-compute'
 import { app as app_apfel } from './apps/apfel'
 import { app as app_docmost } from './apps/docmost'
@@ -464,6 +465,7 @@ import { app as app_llmfit } from './apps/llmfit'
 import { app as app_orca } from './apps/orca'
 import { app as app_valo } from './apps/valo'
 import { app as app_webbrain } from './apps/webbrain'
+import { app as app_nativemind } from './apps/nativemind'
 import { app as app_atomic } from './apps/atomic'
 import { app as app_reactive_resume } from './apps/reactive-resume'
 import { app as app_t3_code } from './apps/t3-code'
@@ -835,6 +837,7 @@ export const localAiApps: ToolRecord[] = [
   app_orca,
   app_valo,
   app_webbrain,
+  app_nativemind,
   app_atomic,
   app_reactive_resume,
   app_t3_code,
@@ -972,6 +975,7 @@ export const localAiApps: ToolRecord[] = [
   app_netron,
   app_turnstone,
   app_lekh_ai,
+  app_colloqio,
   app_local_by_base_compute,
   app_apfel,
   app_docmost,
