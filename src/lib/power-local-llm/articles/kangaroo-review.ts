@@ -1,0 +1,2971 @@
+// Kangaroo Review: AI-assisted desktop SQL client (closed source, paid licence)
+// Slug: kangaroo-review
+// Facts read 2026-12-22 from datatable.online (home, download, buy, release notes, feature list, privacy policy, end user licence agreement) and the dbkangaroo/kangaroo GitHub repository (README, LICENSE, releases, GitHub API). Not hands-on tested, no network capture.
+// Stale-project warning is OFF (release v9.9.1.1008 and last commit on 2026-10-06, 77 days before this review; crosses the 90-day line on 2027-01-04).
+
+import type { Language } from '@/lib/blog/blogContent'
+import type { LLMArticle } from '@/lib/local-llms/types'
+
+export const article: Partial<Record<Language, LLMArticle>> = {
+  en: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/kangaroo-review-hero-en.webp",
+    "title": "Kangaroo Review: AI-Assisted SQL Client for Eight Databases",
+    "seoTitle": "Kangaroo Review: AI SQL Client for Eight Databases",
+    "intro": "Kangaroo is a paid, closed-source desktop SQL client for MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite and SQL Server, with an AI assistant that works through the model providers you configure. This review covers downloads, price, AI providers and privacy.",
+    "metaDescription": "Kangaroo is a paid desktop SQL client for eight databases with an AI assistant, for Windows, macOS and Linux. Price, AI providers and privacy checked.",
+    "twitterDescription": "Kangaroo review: closed-source desktop SQL client for eight databases with text-to-SQL and AI chat through your own providers; paid licence. Sources checked, not hands-on tested.",
+    "audience": "Developers and database administrators who want one desktop client for several database engines plus an AI assistant, and who accept a paid, closed-source licence.",
+    "readTime": "5 min read",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "kangaroo review",
+    "targetKeywords": [
+      "kangaroo sql client review",
+      "kangaroo database tool",
+      "kangaroo ai sql client",
+      "kangaroo datatable.online",
+      "desktop sql client text to sql"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Kangaroo is a paid desktop SQL client and admin tool whose AI assistant calls the model providers you set up.** According to the project, it supports MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite and SQL Server on Windows, macOS and Linux. It is closed source: the GitHub repository only hosts releases, translations and feedback. This review is based on the website, release notes and policies, not on hands-on testing.",
+    "quickAnswerTop": {
+      "en": {
+        "question": "Does Kangaroo run its AI locally?",
+        "answer": "The documents do not say so. The release notes name DeepSeek, Google Gemini and Anthropic Claude API support, plus MCP and Agent Client Protocol agents. No local model engine is named in anything PromptQuorum read.",
+        "bullets": [
+          "According to the README, Kangaroo is not open source and its GitHub repository is only for translations and user feedback.",
+          "According to the buy page, non-commercial subscriptions start at $19 a year for a single-database edition.",
+          "The privacy policy says anonymous usage data is sent only if you enable that option in the preferences."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "Quick Answer",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Get Kangaroo",
+        "anchor": "get-it"
+      },
+      {
+        "label": "At a Glance",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "What It Does",
+        "anchor": "what-is-kangaroo"
+      },
+      {
+        "label": "AI and Providers",
+        "anchor": "ai-and-providers"
+      },
+      {
+        "label": "Price, Licence and Privacy",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Alternatives",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "faq"
+      },
+      {
+        "label": "Verdict",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Sources",
+        "anchor": "sources"
+      },
+      {
+        "label": "Related Reading",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "TL;DR",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Kangaroo is a native desktop SQL client for eight database engines with an AI assistant that talks to model providers you configure."
+          },
+          {
+            "type": "plain-terms",
+            "text": "You connect your databases, write or generate SQL, design tables and data models, and ask the AI assistant for help; the AI part needs a provider."
+          }
+        ],
+        "items": [
+          "According to the project, it supports MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite and SQL Server, plus ADBC with Flight SQL since version 9.9.1.",
+          "The feature list names text to SQL, SQL formatting, schema and file translation, analysis and diagnosis, and an AI chat.",
+          "The release notes name DeepSeek, Google Gemini and Anthropic Claude API support, MCP tools and Agent Client Protocol agents.",
+          "It is paid software with one licence per device; the end user licence agreement mentions a trial version and a 14-day evaluation before a commercial licence is needed.",
+          "It is closed source: the GitHub repository is for translations and feedback only."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Get Kangaroo",
+        "content": [
+          "**Download the installer for Windows, macOS or Linux from the project website; the files are hosted on GitHub Releases.** A licence is bought separately on the buy page."
+        ],
+        "columns": [
+          "Item",
+          "Link"
+        ],
+        "rows": [
+          {
+            "Item": "Website",
+            "Link": "[datatable.online](https://www.datatable.online/en/)"
+          },
+          {
+            "Item": "Desktop download",
+            "Link": "[Download page](https://www.datatable.online/en/download/)"
+          },
+          {
+            "Item": "Price and licences",
+            "Link": "[Buy page](https://www.datatable.online/en/buy.html)"
+          },
+          {
+            "Item": "Release notes",
+            "Link": "[Release notes](https://www.datatable.online/en/document/changelog.html)"
+          },
+          {
+            "Item": "GitHub repository",
+            "Link": "[Kangaroo on GitHub](https://github.com/dbkangaroo/kangaroo)"
+          },
+          {
+            "Item": "Licence terms",
+            "Link": "[End user licence agreement](https://www.datatable.online/en/license/service-agreement.html)"
+          },
+          {
+            "Item": "Privacy policy",
+            "Link": "[Privacy policy](https://www.datatable.online/en/license/privacy-policy.html)"
+          }
+        ],
+        "note": "Windows x64 installers (winget is also offered), macOS x86-64 .dmg, Linux x86-64 .deb, .rpm and Arch packages. The macOS install guide describes the app as unsigned; the 9.7.1 release notes add digital signatures for Windows."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "At a Glance",
+        "columns": [
+          "Attribute",
+          "Kangaroo"
+        ],
+        "rows": [
+          {
+            "Attribute": "Version",
+            "Kangaroo": "9.9.1 (build 9.9.1.1008, released 6 October 2026)"
+          },
+          {
+            "Attribute": "Last updated",
+            "Kangaroo": "6 October 2026"
+          },
+          {
+            "Attribute": "Licence",
+            "Kangaroo": "Proprietary (custom end user licence agreement)"
+          },
+          {
+            "Attribute": "Platform",
+            "Kangaroo": "Windows, macOS, Linux"
+          },
+          {
+            "Attribute": "AI",
+            "Kangaroo": "Provider-based AI assistant (DeepSeek, Gemini and Claude APIs named), MCP and ACP; no local engine named"
+          },
+          {
+            "Attribute": "Price",
+            "Kangaroo": "Paid: from $19 a year (one database, non-commercial) or $99 a year (commercial); buy page, 22 December 2026"
+          },
+          {
+            "Attribute": "Maker",
+            "Kangaroo": "Taozuhong (datatable.online)"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-kangaroo",
+        "title": "What Kangaroo Does",
+        "content": [
+          "**Kangaroo is a native desktop SQL client and database admin tool written in Vala with GTK and libadwaita.** The website says it focuses on performance and a simple interface.",
+          "The feature list names grid, form, text and map views for data, a SQL editor with completion, a visual SQL builder, designers for tables, views and routines, logical and physical data models with forward engineering, import and export (CSV, JSON, XML, Markdown, HTML) and structure and data sync between connections.",
+          "It also lists SSH tunnels, SSL/TLS and HTTP(S) or WebSocket tunnels, grouped connections, ODBC drivers and, since 9.9.1, ADBC with Flight SQL.",
+          "According to the README, versions and packages are updated monthly. The latest release listed is version 9.9.1 from October 2026."
+        ]
+      },
+      "details": {
+        "id": "ai-and-providers",
+        "title": "AI and Providers: Cloud APIs Named, Local Models Not Documented",
+        "content": [
+          "**Kangaroo has no model of its own; the AI assistant uses the provider you configure in the preferences.** The feature list names text to SQL, formatting and minifying SQL, schema and file translation, analysis and diagnosis, and an AI chat.",
+          "The release notes name DeepSeek, Google Gemini and Anthropic Claude API support, model pulling through API compatibility, MCP tools and an MCP and ACP registry. PromptQuorum found no statement that a local engine such as Ollama works and did not test one."
+        ],
+        "columns": [
+          "Setting",
+          "What the documents say"
+        ],
+        "rows": [
+          {
+            "Setting": "AI assistant",
+            "What the documents say": "Text to SQL, SQL formatting, schema and file translation, analysis and diagnosis, chat"
+          },
+          {
+            "Setting": "Providers named in release notes",
+            "What the documents say": "DeepSeek, Google Gemini API, Anthropic Claude Messages API"
+          },
+          {
+            "Setting": "Agents and tools",
+            "What the documents say": "Agent Client Protocol (ACP) agents and registry; MCP registry and tools (version 9.9.1)"
+          },
+          {
+            "Setting": "Local models",
+            "What the documents say": "Not named in the documents PromptQuorum read"
+          },
+          {
+            "Setting": "Where AI requests go",
+            "What the documents say": "Not described: the privacy policy does not mention the AI feature"
+          }
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "Price, Licence and Privacy",
+        "content": [
+          "**Kangaroo is paid, closed-source software.** The repository README says the GitHub project is only for localisation and user feedback, and the LICENSE file points to the end user licence agreement."
+        ],
+        "items": [
+          "According to the buy page, non-commercial subscriptions start at $19 a year for a single-database edition and $49 a year for the Multiple edition; commercial subscriptions start at $99 and $249. Prices are in USD without VAT and cover one device.",
+          "The buy page lists quarterly, yearly, one-time and perpetual options. It says a one-time licence includes one year of upgrades and that virtual goods are non-refundable.",
+          "The end user licence agreement forbids reverse engineering and says a commercial licence is needed after a 14-day evaluation.",
+          "The privacy policy says anonymous usage data is sent only if you enable \"Send Anonymous Usage Info\" in the preferences. It then covers version, operating system, screen resolution, locale, country from the IP address, operation names, usage time and error stack traces.",
+          "The policy says backups stay on your computer and that it does not share data with third-party companies. It was last updated in 2023 and does not mention the AI feature.",
+          "The policy and the agreement name no company address or governing law, so no headquarters country is shown."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Kangaroo vs. Alternatives",
+        "content": [
+          "These data tools are also in the directory."
+        ],
+        "columns": [
+          "Tool",
+          "Pick it when",
+          "Price"
+        ],
+        "rows": [
+          {
+            "Tool": "Kangaroo",
+            "Pick it when": "You want one native desktop client for eight database engines with an AI assistant",
+            "Price": "Paid licence"
+          },
+          {
+            "Tool": "[Chat2DB](/power-local-llm/chat2db-review)",
+            "Pick it when": "You want a free community edition and your own AI model",
+            "Price": "Freemium"
+          },
+          {
+            "Tool": "[Grist](/power-local-llm/grist-review)",
+            "Pick it when": "You want a relational spreadsheet you can host yourself rather than a database client",
+            "Price": "Freemium"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Frequently Asked Questions",
+        "faqs": [
+          {
+            "q": "Is Kangaroo open source?",
+            "a": "No. The GitHub README says Kangaroo is a non-open-source project and that the repository is only for localisation and user feedback."
+          },
+          {
+            "q": "Can Kangaroo use local AI models?",
+            "a": "The documents PromptQuorum read name DeepSeek, Google Gemini and Anthropic Claude APIs, not a local engine. PromptQuorum did not test local models."
+          },
+          {
+            "q": "Which databases does Kangaroo support?",
+            "a": "According to the project: MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite and SQL Server, plus ADBC with Flight SQL from version 9.9.1."
+          },
+          {
+            "q": "Is there a free version?",
+            "a": "The buy page lists only paid plans. The end user licence agreement describes a trial version and a 14-day evaluation before a commercial licence is needed. PromptQuorum did not install it."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Verdict",
+        "content": [
+          "Kangaroo suits database developers who want one native client for several engines and an optional AI assistant, and who accept a paid, closed-source licence.",
+          "The reservations: local models are not documented, the privacy policy does not mention the AI feature, no company address or country is given and PromptQuorum did not test it."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[datatable.online](https://www.datatable.online/en/) — product site, features and downloads.",
+          "[Buy page](https://www.datatable.online/en/buy.html) — plans and prices.",
+          "[Release notes](https://www.datatable.online/en/document/changelog.html) — version 9.9.1 and AI features.",
+          "[GitHub](https://github.com/dbkangaroo/kangaroo) — README and releases.",
+          "[Privacy policy](https://www.datatable.online/en/license/privacy-policy.html) and [licence agreement](https://www.datatable.online/en/license/service-agreement.html) — data and licence terms."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Related Reading",
+        "items": [
+          "[Chat2DB Review](/power-local-llm/chat2db-review) — an AI database client.",
+          "[Local AI App Directory](/directory) — more local AI tools."
+        ]
+      }
+    }
+  },
+  de: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/kangaroo-review-hero-de.webp",
+    "title": "Kangaroo im Test: SQL-Client mit KI-Assistent für acht Datenbanken",
+    "seoTitle": "Kangaroo im Test: SQL-Client mit KI für acht Datenbanken",
+    "intro": "Kangaroo ist ein kostenpflichtiger, nicht quelloffener Desktop-SQL-Client für MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite und SQL Server, mit einem KI-Assistenten, der über die von Ihnen eingerichteten Modellanbieter arbeitet. Der Test behandelt Downloads, Preis, KI-Anbieter und Datenschutz.",
+    "metaDescription": "Kangaroo: kostenpflichtiger Desktop-SQL-Client für acht Datenbanken mit KI-Assistent für Windows, macOS und Linux. Preis, KI und Datenschutz geprüft.",
+    "twitterDescription": "Kangaroo im Test: nicht quelloffener Desktop-SQL-Client für acht Datenbanken mit Text-to-SQL und KI-Chat über eigene Anbieter; kostenpflichtige Lizenz. Quellen geprüft, nicht praktisch getestet.",
+    "audience": "Entwickler und Datenbankadministratoren, die einen Desktop-Client für mehrere Datenbanksysteme samt KI-Assistent möchten und eine kostenpflichtige, nicht quelloffene Lizenz akzeptieren.",
+    "readTime": "5 Min. Lesezeit",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "kangaroo review",
+    "targetKeywords": [
+      "kangaroo sql client test",
+      "kangaroo datenbank tool",
+      "kangaroo ki sql client",
+      "kangaroo datatable.online",
+      "desktop sql client text to sql"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Kangaroo ist ein kostenpflichtiger Desktop-SQL-Client und Datenbank-Admin-Tool, dessen KI-Assistent die von Ihnen eingerichteten Modellanbieter aufruft.** Laut Projekt unterstützt es MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite und SQL Server unter Windows, macOS und Linux. Es ist nicht quelloffen: Das GitHub-Repository enthält nur Releases, Übersetzungen und Feedback. Der Test beruht auf Website, Release Notes und Richtlinien, nicht auf einem praktischen Test.",
+    "quickAnswerTop": {
+      "de": {
+        "question": "Führt Kangaroo seine KI lokal aus?",
+        "answer": "Die Dokumente sagen das nicht. Die Release Notes nennen Unterstützung für die APIs von DeepSeek, Google Gemini und Anthropic Claude sowie für MCP und Agent-Client-Protocol-Agenten. Eine lokale Modell-Engine wird in nichts genannt, was PromptQuorum gelesen hat.",
+        "bullets": [
+          "Laut README ist Kangaroo nicht quelloffen, und das GitHub-Repository dient nur Übersetzungen und Nutzerfeedback.",
+          "Laut Kaufseite beginnen nicht kommerzielle Abonnements bei 19 $ pro Jahr für eine Edition mit einer Datenbank.",
+          "Laut Datenschutzerklärung werden anonyme Nutzungsdaten nur gesendet, wenn Sie diese Option in den Einstellungen aktivieren."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "Kurzantwort",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Kangaroo holen",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Auf einen Blick",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "Funktionen",
+        "anchor": "what-is-kangaroo"
+      },
+      {
+        "label": "KI und Anbieter",
+        "anchor": "ai-and-providers"
+      },
+      {
+        "label": "Preis, Lizenz und Datenschutz",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Alternativen",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "faq"
+      },
+      {
+        "label": "Fazit",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Quellen",
+        "anchor": "sources"
+      },
+      {
+        "label": "Weiterlesen",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Zusammenfassung",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Kangaroo ist ein nativer Desktop-SQL-Client für acht Datenbanksysteme mit einem KI-Assistenten, der mit den von Ihnen eingerichteten Modellanbietern spricht."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Sie verbinden Ihre Datenbanken, schreiben oder erzeugen SQL, entwerfen Tabellen und Datenmodelle und fragen den KI-Assistenten um Hilfe; der KI-Teil braucht einen Anbieter."
+          }
+        ],
+        "items": [
+          "Laut Projekt werden MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite und SQL Server unterstützt, seit Version 9.9.1 zusätzlich ADBC mit Flight SQL.",
+          "Die Funktionsliste nennt Text-to-SQL, SQL-Formatierung, Übersetzung von Schemas und Dateien, Analyse und Diagnose sowie einen KI-Chat.",
+          "Die Release Notes nennen Unterstützung für die APIs von DeepSeek, Google Gemini und Anthropic Claude, MCP-Werkzeuge und Agent-Client-Protocol-Agenten.",
+          "Es ist kostenpflichtige Software mit einer Lizenz pro Gerät; die Endbenutzer-Lizenzvereinbarung erwähnt eine Testversion und eine 14-tägige Evaluierung, bevor für die kommerzielle Nutzung eine Lizenz nötig ist.",
+          "Es ist nicht quelloffen: Das GitHub-Repository dient nur Übersetzungen und Feedback."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Kangaroo herunterladen",
+        "content": [
+          "**Laden Sie den Installer für Windows, macOS oder Linux von der Projektwebsite herunter; die Dateien liegen auf GitHub Releases.** Eine Lizenz kaufen Sie separat auf der Kaufseite."
+        ],
+        "columns": [
+          "Angebot",
+          "Link"
+        ],
+        "rows": [
+          {
+            "Angebot": "Website",
+            "Link": "[datatable.online](https://www.datatable.online/en/)"
+          },
+          {
+            "Angebot": "Desktop-Download",
+            "Link": "[Download-Seite](https://www.datatable.online/en/download/)"
+          },
+          {
+            "Angebot": "Preis und Lizenzen",
+            "Link": "[Kaufseite](https://www.datatable.online/en/buy.html)"
+          },
+          {
+            "Angebot": "Release Notes",
+            "Link": "[Release Notes](https://www.datatable.online/en/document/changelog.html)"
+          },
+          {
+            "Angebot": "GitHub-Repository",
+            "Link": "[Kangaroo auf GitHub](https://github.com/dbkangaroo/kangaroo)"
+          },
+          {
+            "Angebot": "Lizenzbedingungen",
+            "Link": "[Endbenutzer-Lizenzvereinbarung](https://www.datatable.online/en/license/service-agreement.html)"
+          },
+          {
+            "Angebot": "Datenschutzerklärung",
+            "Link": "[Datenschutzerklärung](https://www.datatable.online/en/license/privacy-policy.html)"
+          }
+        ],
+        "note": "Windows-x64-Installer (auch per winget), macOS-x86-64-.dmg, Linux-x86-64-.deb, -.rpm und Arch-Pakete. Die macOS-Installationsanleitung beschreibt die App als nicht signiert; die Release Notes zu 9.7.1 fügen digitale Signaturen für Windows hinzu."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "Auf einen Blick",
+        "columns": [
+          "Merkmal",
+          "Kangaroo"
+        ],
+        "rows": [
+          {
+            "Merkmal": "Version",
+            "Kangaroo": "9.9.1 (Build 9.9.1.1008, veröffentlicht am 6. Oktober 2026)"
+          },
+          {
+            "Merkmal": "Zuletzt aktualisiert",
+            "Kangaroo": "6. Oktober 2026"
+          },
+          {
+            "Merkmal": "Lizenz",
+            "Kangaroo": "Proprietär (eigene Endbenutzer-Lizenzvereinbarung)"
+          },
+          {
+            "Merkmal": "Plattform",
+            "Kangaroo": "Windows, macOS, Linux"
+          },
+          {
+            "Merkmal": "KI",
+            "Kangaroo": "KI-Assistent über Anbieter (APIs von DeepSeek, Gemini und Claude genannt), MCP und ACP; keine lokale Engine genannt"
+          },
+          {
+            "Merkmal": "Preis",
+            "Kangaroo": "Kostenpflichtig: ab 19 $ pro Jahr (eine Datenbank, nicht kommerziell) oder 99 $ pro Jahr (kommerziell); Kaufseite, 22. Dezember 2026"
+          },
+          {
+            "Merkmal": "Entwickler",
+            "Kangaroo": "Taozuhong (datatable.online)"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-kangaroo",
+        "title": "Was Kangaroo leistet",
+        "content": [
+          "**Kangaroo ist ein nativer Desktop-SQL-Client und Datenbank-Admin-Tool, geschrieben in Vala mit GTK und libadwaita.** Laut Website liegt der Schwerpunkt auf Leistung und einer einfachen Oberfläche.",
+          "Die Funktionsliste nennt Raster-, Formular-, Text- und Kartenansichten für Daten, einen SQL-Editor mit Vervollständigung, einen visuellen SQL-Builder, Designer für Tabellen, Views und Routinen, logische und physische Datenmodelle mit Forward Engineering, Import und Export (CSV, JSON, XML, Markdown, HTML) sowie Struktur- und Datenabgleich zwischen Verbindungen.",
+          "Außerdem genannt werden SSH-Tunnel, SSL/TLS und HTTP(S)- oder WebSocket-Tunnel, gruppierte Verbindungen, ODBC-Treiber und seit 9.9.1 ADBC mit Flight SQL.",
+          "Laut README werden Versionen und Pakete monatlich aktualisiert. Das neueste aufgeführte Release ist Version 9.9.1 vom Oktober 2026."
+        ]
+      },
+      "details": {
+        "id": "ai-and-providers",
+        "title": "KI und Anbieter: Cloud-APIs genannt, lokale Modelle nicht dokumentiert",
+        "content": [
+          "**Kangaroo hat kein eigenes Modell; der KI-Assistent nutzt den Anbieter, den Sie in den Einstellungen einrichten.** Die Funktionsliste nennt Text-to-SQL, Formatieren und Minimieren von SQL, Übersetzung von Schemas und Dateien, Analyse und Diagnose sowie einen KI-Chat.",
+          "Die Release Notes nennen Unterstützung für die APIs von DeepSeek, Google Gemini und Anthropic Claude, das Laden von Modellen über API-Kompatibilität, MCP-Werkzeuge und eine MCP- und ACP-Registry. PromptQuorum fand keine Aussage, dass eine lokale Engine wie Ollama funktioniert, und hat keine getestet."
+        ],
+        "columns": [
+          "Einstellung",
+          "Was die Dokumente sagen"
+        ],
+        "rows": [
+          {
+            "Einstellung": "KI-Assistent",
+            "Was die Dokumente sagen": "Text-to-SQL, SQL-Formatierung, Übersetzung von Schemas und Dateien, Analyse und Diagnose, Chat"
+          },
+          {
+            "Einstellung": "In den Release Notes genannte Anbieter",
+            "Was die Dokumente sagen": "DeepSeek, Google-Gemini-API, Anthropic-Claude-Messages-API"
+          },
+          {
+            "Einstellung": "Agenten und Werkzeuge",
+            "Was die Dokumente sagen": "Agent-Client-Protocol-Agenten (ACP) und Registry; MCP-Registry und -Werkzeuge (Version 9.9.1)"
+          },
+          {
+            "Einstellung": "Lokale Modelle",
+            "Was die Dokumente sagen": "In den von PromptQuorum gelesenen Dokumenten nicht genannt"
+          },
+          {
+            "Einstellung": "Wohin KI-Anfragen gehen",
+            "Was die Dokumente sagen": "Nicht beschrieben: Die Datenschutzerklärung erwähnt die KI-Funktion nicht"
+          }
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "Preis, Lizenz und Datenschutz",
+        "content": [
+          "**Kangaroo ist kostenpflichtige, nicht quelloffene Software.** Das Repository-README sagt, das GitHub-Projekt diene nur der Lokalisierung und dem Nutzerfeedback, und die LICENSE-Datei verweist auf die Endbenutzer-Lizenzvereinbarung."
+        ],
+        "items": [
+          "Laut Kaufseite beginnen nicht kommerzielle Abonnements bei 19 $ pro Jahr für eine Edition mit einer Datenbank und bei 49 $ pro Jahr für die Edition Multiple; kommerzielle Abonnements beginnen bei 99 $ und 249 $. Die Preise gelten in USD ohne MwSt. für ein Gerät. Preise in Deutschland können abweichen.",
+          "Die Kaufseite nennt vierteljährliche, jährliche, einmalige und unbefristete Optionen. Sie sagt, eine einmalige Lizenz umfasse ein Jahr Upgrades und digitale Waren seien nicht erstattungsfähig.",
+          "Die Endbenutzer-Lizenzvereinbarung verbietet Reverse Engineering und sagt, nach einer 14-tägigen Evaluierung sei für die kommerzielle Nutzung eine Lizenz nötig.",
+          "Laut Datenschutzerklärung werden anonyme Nutzungsdaten nur gesendet, wenn Sie „Send Anonymous Usage Info“ in den Einstellungen aktivieren. Erfasst werden dann Version, Betriebssystem, Bildschirmauflösung, Gebietsschema, Land anhand der IP-Adresse, Namen von Aktionen, Nutzungsdauer und Fehler-Stacktraces.",
+          "Laut Erklärung bleiben Backups auf Ihrem Computer, und es werden keine Daten an Drittunternehmen weitergegeben. Sie wurde zuletzt im Jahr 2023 aktualisiert und erwähnt die KI-Funktion nicht.",
+          "Erklärung und Vereinbarung nennen weder eine Firmenadresse noch ein anwendbares Recht, daher wird kein Sitzland angezeigt."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Kangaroo im Vergleich",
+        "content": [
+          "Diese Datenwerkzeuge stehen ebenfalls im Verzeichnis."
+        ],
+        "columns": [
+          "Tool",
+          "Geeignet, wenn",
+          "Preis"
+        ],
+        "rows": [
+          {
+            "Tool": "Kangaroo",
+            "Geeignet, wenn": "Sie einen nativen Desktop-Client für acht Datenbanksysteme mit KI-Assistent wollen",
+            "Preis": "Kostenpflichtige Lizenz"
+          },
+          {
+            "Tool": "[Chat2DB](/de/power-local-llm/chat2db-review)",
+            "Geeignet, wenn": "Sie eine kostenlose Community-Edition und ein eigenes KI-Modell wollen",
+            "Preis": "Freemium"
+          },
+          {
+            "Tool": "[Grist](/de/power-local-llm/grist-review)",
+            "Geeignet, wenn": "Sie eine selbst hostbare relationale Tabellenkalkulation statt eines Datenbank-Clients wollen",
+            "Preis": "Freemium"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Häufige Fragen",
+        "faqs": [
+          {
+            "q": "Ist Kangaroo Open Source?",
+            "a": "Nein. Das GitHub-README sagt, Kangaroo sei ein nicht quelloffenes Projekt und das Repository diene nur der Lokalisierung und dem Nutzerfeedback."
+          },
+          {
+            "q": "Kann Kangaroo lokale KI-Modelle nutzen?",
+            "a": "Die von PromptQuorum gelesenen Dokumente nennen die APIs von DeepSeek, Google Gemini und Anthropic Claude, keine lokale Engine. PromptQuorum hat lokale Modelle nicht getestet."
+          },
+          {
+            "q": "Welche Datenbanken unterstützt Kangaroo?",
+            "a": "Laut Projekt: MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite und SQL Server, ab Version 9.9.1 zusätzlich ADBC mit Flight SQL."
+          },
+          {
+            "q": "Gibt es eine kostenlose Version?",
+            "a": "Die Kaufseite nennt nur kostenpflichtige Tarife. Die Endbenutzer-Lizenzvereinbarung beschreibt eine Testversion und eine 14-tägige Evaluierung, bevor für die kommerzielle Nutzung eine Lizenz nötig ist. PromptQuorum hat es nicht installiert."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Fazit",
+        "content": [
+          "Kangaroo eignet sich für Datenbankentwickler, die einen nativen Client für mehrere Systeme und einen optionalen KI-Assistenten möchten und eine kostenpflichtige, nicht quelloffene Lizenz akzeptieren.",
+          "Die Vorbehalte: Lokale Modelle sind nicht dokumentiert, die Datenschutzerklärung erwähnt die KI-Funktion nicht, es wird weder eine Firmenadresse noch ein Land genannt, und PromptQuorum hat es nicht getestet."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Quellen",
+        "items": [
+          "[datatable.online](https://www.datatable.online/en/) — Produktwebsite, Funktionen und Downloads.",
+          "[Kaufseite](https://www.datatable.online/en/buy.html) — Tarife und Preise.",
+          "[Release Notes](https://www.datatable.online/en/document/changelog.html) — Version 9.9.1 und KI-Funktionen.",
+          "[GitHub](https://github.com/dbkangaroo/kangaroo) — README und Releases.",
+          "[Datenschutzerklärung](https://www.datatable.online/en/license/privacy-policy.html) und [Lizenzvereinbarung](https://www.datatable.online/en/license/service-agreement.html) — Daten- und Lizenzbedingungen."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Weiterlesen",
+        "items": [
+          "[Chat2DB im Test](/de/power-local-llm/chat2db-review) — ein KI-Datenbank-Client.",
+          "[Verzeichnis lokaler KI-Apps](/de/directory) — mehr lokale KI-Tools."
+        ]
+      }
+    }
+  },
+  es: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/kangaroo-review-hero-es.webp",
+    "title": "Reseña de Kangaroo: cliente SQL con asistente de IA para ocho bases de datos",
+    "seoTitle": "Kangaroo: cliente SQL con IA para ocho bases de datos",
+    "intro": "Kangaroo es un cliente SQL de escritorio de pago y de código cerrado para MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite y SQL Server, con un asistente de IA que funciona a través de los proveedores de modelos que configures. Esta reseña cubre descargas, precio, proveedores de IA y privacidad.",
+    "metaDescription": "Kangaroo es un cliente SQL de escritorio de pago para ocho bases de datos con asistente de IA, en Windows, macOS y Linux. Precio, IA y privacidad.",
+    "twitterDescription": "Reseña de Kangaroo: cliente SQL de escritorio de código cerrado para ocho bases de datos, con text-to-SQL y chat de IA con tus propios proveedores; licencia de pago. Fuentes revisadas, sin pruebas prácticas.",
+    "audience": "Desarrolladores y administradores de bases de datos que quieren un cliente de escritorio para varios motores de bases de datos y un asistente de IA, y que aceptan una licencia de pago y de código cerrado.",
+    "readTime": "5 min de lectura",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "kangaroo review",
+    "targetKeywords": [
+      "reseña kangaroo cliente sql",
+      "kangaroo herramienta de bases de datos",
+      "kangaroo cliente sql con ia",
+      "kangaroo datatable.online",
+      "cliente sql de escritorio text to sql"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Kangaroo es un cliente SQL de escritorio y herramienta de administración de pago cuyo asistente de IA llama a los proveedores de modelos que configures.** Según el proyecto, admite MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite y SQL Server en Windows, macOS y Linux. Es de código cerrado: el repositorio de GitHub solo aloja versiones, traducciones y comentarios. Esta reseña se basa en el sitio web, las notas de versión y las políticas, no en pruebas prácticas.",
+    "quickAnswerTop": {
+      "es": {
+        "question": "¿Kangaroo ejecuta su IA en local?",
+        "answer": "Los documentos no lo dicen. Las notas de versión citan compatibilidad con las API de DeepSeek, Google Gemini y Anthropic Claude, además de MCP y agentes del Agent Client Protocol. Ningún motor de modelos locales aparece en nada de lo que PromptQuorum leyó.",
+        "bullets": [
+          "Según el README, Kangaroo no es de código abierto y su repositorio de GitHub solo sirve para traducciones y comentarios de usuarios.",
+          "Según la página de compra, las suscripciones no comerciales empiezan en 19 USD al año para una edición de una sola base de datos.",
+          "La política de privacidad dice que los datos de uso anónimos solo se envían si activas esa opción en las preferencias."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "Respuesta rápida",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Obtener Kangaroo",
+        "anchor": "get-it"
+      },
+      {
+        "label": "De un vistazo",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "Qué hace",
+        "anchor": "what-is-kangaroo"
+      },
+      {
+        "label": "IA y proveedores",
+        "anchor": "ai-and-providers"
+      },
+      {
+        "label": "Precio, licencia y privacidad",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Alternativas",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "faq"
+      },
+      {
+        "label": "Veredicto",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Fuentes",
+        "anchor": "sources"
+      },
+      {
+        "label": "Lecturas relacionadas",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Puntos clave",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Kangaroo es un cliente SQL de escritorio nativo para ocho motores de bases de datos, con un asistente de IA que habla con los proveedores de modelos que configures."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Conectas tus bases de datos, escribes o generas SQL, diseñas tablas y modelos de datos y pides ayuda al asistente de IA; la parte de IA necesita un proveedor."
+          }
+        ],
+        "items": [
+          "Según el proyecto, admite MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite y SQL Server, y desde la versión 9.9.1 también ADBC con Flight SQL.",
+          "La lista de funciones cita text-to-SQL, formato de SQL, traducción de esquemas y archivos, análisis y diagnóstico, y un chat de IA.",
+          "Las notas de versión citan compatibilidad con las API de DeepSeek, Google Gemini y Anthropic Claude, herramientas MCP y agentes del Agent Client Protocol.",
+          "Es software de pago con una licencia por dispositivo; el contrato de licencia de usuario final menciona una versión de prueba y una evaluación de 14 días antes de que haga falta una licencia comercial.",
+          "Es de código cerrado: el repositorio de GitHub es solo para traducciones y comentarios."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Cómo obtener Kangaroo",
+        "content": [
+          "**Descarga el instalador para Windows, macOS o Linux desde el sitio del proyecto; los archivos están en GitHub Releases.** La licencia se compra aparte en la página de compra."
+        ],
+        "columns": [
+          "Elemento",
+          "Enlace"
+        ],
+        "rows": [
+          {
+            "Elemento": "Sitio web",
+            "Enlace": "[datatable.online](https://www.datatable.online/en/)"
+          },
+          {
+            "Elemento": "Descarga de escritorio",
+            "Enlace": "[Página de descarga](https://www.datatable.online/en/download/)"
+          },
+          {
+            "Elemento": "Precio y licencias",
+            "Enlace": "[Página de compra](https://www.datatable.online/en/buy.html)"
+          },
+          {
+            "Elemento": "Notas de versión",
+            "Enlace": "[Notas de versión](https://www.datatable.online/en/document/changelog.html)"
+          },
+          {
+            "Elemento": "Repositorio de GitHub",
+            "Enlace": "[Kangaroo en GitHub](https://github.com/dbkangaroo/kangaroo)"
+          },
+          {
+            "Elemento": "Condiciones de licencia",
+            "Enlace": "[Contrato de licencia de usuario final](https://www.datatable.online/en/license/service-agreement.html)"
+          },
+          {
+            "Elemento": "Política de privacidad",
+            "Enlace": "[Política de privacidad](https://www.datatable.online/en/license/privacy-policy.html)"
+          }
+        ],
+        "note": "Instaladores para Windows x64 (también con winget), .dmg para macOS x86-64, .deb y .rpm para Linux x86-64 y paquetes de Arch. La guía de instalación de macOS describe la app como no firmada; las notas de la 9.7.1 añaden firmas digitales para Windows."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "De un vistazo",
+        "columns": [
+          "Atributo",
+          "Kangaroo"
+        ],
+        "rows": [
+          {
+            "Atributo": "Versión",
+            "Kangaroo": "9.9.1 (compilación 9.9.1.1008, publicada el 6 de octubre de 2026)"
+          },
+          {
+            "Atributo": "Última actualización",
+            "Kangaroo": "6 de octubre de 2026"
+          },
+          {
+            "Atributo": "Licencia",
+            "Kangaroo": "Propietaria (contrato de licencia de usuario final propio)"
+          },
+          {
+            "Atributo": "Plataforma",
+            "Kangaroo": "Windows, macOS, Linux"
+          },
+          {
+            "Atributo": "IA",
+            "Kangaroo": "Asistente de IA mediante proveedores (se citan las API de DeepSeek, Gemini y Claude), MCP y ACP; no se cita ningún motor local"
+          },
+          {
+            "Atributo": "Precio",
+            "Kangaroo": "De pago: desde 19 USD al año (una base de datos, uso no comercial) o 99 USD al año (comercial); página de compra, 22 de diciembre de 2026"
+          },
+          {
+            "Atributo": "Autor",
+            "Kangaroo": "Taozuhong (datatable.online)"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-kangaroo",
+        "title": "Qué hace Kangaroo",
+        "content": [
+          "**Kangaroo es un cliente SQL de escritorio nativo y herramienta de administración de bases de datos escrita en Vala con GTK y libadwaita.** El sitio web dice que se centra en el rendimiento y en una interfaz sencilla.",
+          "La lista de funciones cita vistas de cuadrícula, formulario, texto y mapa para los datos, un editor SQL con autocompletado, un constructor visual de SQL, diseñadores de tablas, vistas y rutinas, modelos de datos lógicos y físicos con ingeniería directa, importación y exportación (CSV, JSON, XML, Markdown, HTML) y sincronización de estructura y datos entre conexiones.",
+          "También cita túneles SSH, SSL/TLS y túneles HTTP(S) o WebSocket, conexiones agrupadas, controladores ODBC y, desde la 9.9.1, ADBC con Flight SQL.",
+          "Según el README, las versiones y los paquetes se actualizan cada mes. La última versión listada es la 9.9.1, de octubre de 2026."
+        ]
+      },
+      "details": {
+        "id": "ai-and-providers",
+        "title": "IA y proveedores: API en la nube citadas, modelos locales sin documentar",
+        "content": [
+          "**Kangaroo no tiene un modelo propio; el asistente de IA usa el proveedor que configures en las preferencias.** La lista de funciones cita text-to-SQL, formato y minimización de SQL, traducción de esquemas y archivos, análisis y diagnóstico, y un chat de IA.",
+          "Las notas de versión citan compatibilidad con las API de DeepSeek, Google Gemini y Anthropic Claude, descarga de modelos mediante compatibilidad de API, herramientas MCP y un registro MCP y ACP. PromptQuorum no encontró ninguna afirmación de que funcione un motor local como Ollama y no probó ninguno."
+        ],
+        "columns": [
+          "Ajuste",
+          "Qué dicen los documentos"
+        ],
+        "rows": [
+          {
+            "Ajuste": "Asistente de IA",
+            "Qué dicen los documentos": "Text-to-SQL, formato de SQL, traducción de esquemas y archivos, análisis y diagnóstico, chat"
+          },
+          {
+            "Ajuste": "Proveedores citados en las notas de versión",
+            "Qué dicen los documentos": "DeepSeek, API de Google Gemini, API Messages de Anthropic Claude"
+          },
+          {
+            "Ajuste": "Agentes y herramientas",
+            "Qué dicen los documentos": "Agentes y registro del Agent Client Protocol (ACP); registro y herramientas MCP (versión 9.9.1)"
+          },
+          {
+            "Ajuste": "Modelos locales",
+            "Qué dicen los documentos": "No citados en los documentos que PromptQuorum leyó"
+          },
+          {
+            "Ajuste": "Adónde van las peticiones de IA",
+            "Qué dicen los documentos": "No se describe: la política de privacidad no menciona la función de IA"
+          }
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "Precio, licencia y privacidad",
+        "content": [
+          "**Kangaroo es software de pago y de código cerrado.** El README del repositorio dice que el proyecto de GitHub solo sirve para la localización y los comentarios de usuarios, y el archivo LICENSE remite al contrato de licencia de usuario final."
+        ],
+        "items": [
+          "Según la página de compra, las suscripciones no comerciales empiezan en 19 USD al año para una edición de una sola base de datos y en 49 USD al año para la edición Multiple; las comerciales empiezan en 99 y 249 USD. Los precios están en USD sin IVA y cubren un dispositivo. Los precios en tu país pueden variar.",
+          "La página de compra lista opciones trimestrales, anuales, de pago único y perpetuas. Dice que una licencia de pago único incluye un año de actualizaciones y que los bienes virtuales no son reembolsables.",
+          "El contrato de licencia de usuario final prohíbe la ingeniería inversa y dice que tras una evaluación de 14 días hace falta una licencia comercial.",
+          "La política de privacidad dice que los datos de uso anónimos solo se envían si activas «Send Anonymous Usage Info» en las preferencias. Entonces incluyen versión, sistema operativo, resolución de pantalla, configuración regional, país según la dirección IP, nombres de operaciones, tiempo de uso y trazas de errores.",
+          "La política dice que las copias de seguridad se quedan en tu equipo y que no comparte datos con terceros. Se actualizó por última vez en 2023 y no menciona la función de IA.",
+          "La política y el contrato no indican dirección de empresa ni ley aplicable, así que no se muestra país de sede."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Kangaroo frente a alternativas",
+        "content": [
+          "Estas herramientas de datos también están en el directorio."
+        ],
+        "columns": [
+          "Herramienta",
+          "Elígela si",
+          "Precio"
+        ],
+        "rows": [
+          {
+            "Herramienta": "Kangaroo",
+            "Elígela si": "Quieres un cliente de escritorio nativo para ocho motores de bases de datos con asistente de IA",
+            "Precio": "Licencia de pago"
+          },
+          {
+            "Herramienta": "[Chat2DB](/es/power-local-llm/chat2db-review)",
+            "Elígela si": "Quieres una edición comunitaria gratuita y tu propio modelo de IA",
+            "Precio": "Freemium"
+          },
+          {
+            "Herramienta": "[Grist](/es/power-local-llm/grist-review)",
+            "Elígela si": "Quieres una hoja de cálculo relacional que puedas alojar tú mismo en vez de un cliente de bases de datos",
+            "Precio": "Freemium"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Preguntas frecuentes",
+        "faqs": [
+          {
+            "q": "¿Kangaroo es de código abierto?",
+            "a": "No. El README de GitHub dice que Kangaroo es un proyecto de código no abierto y que el repositorio solo sirve para la localización y los comentarios de usuarios."
+          },
+          {
+            "q": "¿Puede Kangaroo usar modelos de IA locales?",
+            "a": "Los documentos que PromptQuorum leyó citan las API de DeepSeek, Google Gemini y Anthropic Claude, no un motor local. PromptQuorum no probó modelos locales."
+          },
+          {
+            "q": "¿Qué bases de datos admite Kangaroo?",
+            "a": "Según el proyecto: MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite y SQL Server, y desde la versión 9.9.1 también ADBC con Flight SQL."
+          },
+          {
+            "q": "¿Hay una versión gratuita?",
+            "a": "La página de compra solo lista planes de pago. El contrato de licencia de usuario final describe una versión de prueba y una evaluación de 14 días antes de que haga falta una licencia comercial. PromptQuorum no la instaló."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Veredicto",
+        "content": [
+          "Kangaroo encaja con desarrolladores de bases de datos que quieren un cliente nativo para varios motores y un asistente de IA opcional, y que aceptan una licencia de pago y de código cerrado.",
+          "Las reservas: los modelos locales no están documentados, la política de privacidad no menciona la función de IA, no se indica dirección de empresa ni país y PromptQuorum no lo probó."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fuentes",
+        "items": [
+          "[datatable.online](https://www.datatable.online/en/) — sitio del producto, funciones y descargas.",
+          "[Página de compra](https://www.datatable.online/en/buy.html) — planes y precios.",
+          "[Notas de versión](https://www.datatable.online/en/document/changelog.html) — versión 9.9.1 y funciones de IA.",
+          "[GitHub](https://github.com/dbkangaroo/kangaroo) — README y versiones.",
+          "[Política de privacidad](https://www.datatable.online/en/license/privacy-policy.html) y [contrato de licencia](https://www.datatable.online/en/license/service-agreement.html) — condiciones de datos y licencia."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lecturas relacionadas",
+        "items": [
+          "[Reseña de Chat2DB](/es/power-local-llm/chat2db-review) — un cliente de bases de datos con IA.",
+          "[Directorio de apps de IA local](/es/directory) — más herramientas de IA local."
+        ]
+      }
+    }
+  },
+  fr: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/kangaroo-review-hero-fr.webp",
+    "title": "Test de Kangaroo : client SQL avec assistant IA pour huit bases de données",
+    "seoTitle": "Kangaroo : client SQL avec IA pour huit bases de données",
+    "intro": "Kangaroo est un client SQL de bureau payant et à code fermé pour MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite et SQL Server, avec un assistant IA qui passe par les fournisseurs de modèles que vous configurez. Ce test couvre les téléchargements, le prix, les fournisseurs d’IA et la confidentialité.",
+    "metaDescription": "Kangaroo est un client SQL de bureau payant pour huit bases de données avec assistant IA, sous Windows, macOS et Linux. Prix, IA et vie privée.",
+    "twitterDescription": "Test de Kangaroo : client SQL de bureau à code fermé pour huit bases de données, avec text-to-SQL et chat IA via vos propres fournisseurs ; licence payante. Sources vérifiées, pas de test pratique.",
+    "audience": "Développeurs et administrateurs de bases de données qui veulent un client de bureau pour plusieurs moteurs de bases de données et un assistant IA, et qui acceptent une licence payante à code fermé.",
+    "readTime": "5 min de lecture",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "kangaroo review",
+    "targetKeywords": [
+      "test kangaroo client sql",
+      "kangaroo outil base de données",
+      "kangaroo client sql ia",
+      "kangaroo datatable.online",
+      "client sql de bureau text to sql"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Kangaroo est un client SQL de bureau et un outil d’administration payants dont l’assistant IA appelle les fournisseurs de modèles que vous configurez.** Selon le projet, il prend en charge MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite et SQL Server sous Windows, macOS et Linux. Son code est fermé : le dépôt GitHub n’héberge que les versions, les traductions et les retours. Ce test s’appuie sur le site web, les notes de version et les politiques, pas sur un test pratique.",
+    "quickAnswerTop": {
+      "fr": {
+        "question": "Kangaroo exécute-t-il son IA en local ?",
+        "answer": "Les documents ne le disent pas. Les notes de version citent la prise en charge des API de DeepSeek, Google Gemini et Anthropic Claude, ainsi que de MCP et des agents Agent Client Protocol. Aucun moteur de modèles locaux n’est nommé dans ce que PromptQuorum a lu.",
+        "bullets": [
+          "Selon le README, Kangaroo n’est pas open source et son dépôt GitHub ne sert qu’aux traductions et aux retours des utilisateurs.",
+          "Selon la page d’achat, les abonnements non commerciaux commencent à 19 $ par an pour une édition à une seule base de données.",
+          "La politique de confidentialité indique que les données d’usage anonymes ne sont envoyées que si vous activez cette option dans les préférences."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "Réponse rapide",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Obtenir Kangaroo",
+        "anchor": "get-it"
+      },
+      {
+        "label": "En bref",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "Fonctionnalités",
+        "anchor": "what-is-kangaroo"
+      },
+      {
+        "label": "IA et fournisseurs",
+        "anchor": "ai-and-providers"
+      },
+      {
+        "label": "Prix, licence et confidentialité",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Alternatives",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "faq"
+      },
+      {
+        "label": "Verdict",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Sources",
+        "anchor": "sources"
+      },
+      {
+        "label": "Lectures associées",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Points clés",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Kangaroo est un client SQL de bureau natif pour huit moteurs de bases de données, avec un assistant IA qui dialogue avec les fournisseurs de modèles que vous configurez."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Vous connectez vos bases de données, écrivez ou générez du SQL, concevez des tables et des modèles de données et demandez de l’aide à l’assistant IA ; la partie IA nécessite un fournisseur."
+          }
+        ],
+        "items": [
+          "Selon le projet, il prend en charge MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite et SQL Server, ainsi qu’ADBC avec Flight SQL depuis la version 9.9.1.",
+          "La liste des fonctionnalités cite le text-to-SQL, le formatage SQL, la traduction de schémas et de fichiers, l’analyse et le diagnostic, et un chat IA.",
+          "Les notes de version citent la prise en charge des API de DeepSeek, Google Gemini et Anthropic Claude, des outils MCP et des agents Agent Client Protocol.",
+          "C’est un logiciel payant, avec une licence par appareil ; le contrat de licence utilisateur final mentionne une version d’essai et une évaluation de 14 jours avant qu’une licence commerciale soit nécessaire.",
+          "Son code est fermé : le dépôt GitHub ne sert qu’aux traductions et aux retours."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Obtenir Kangaroo",
+        "content": [
+          "**Téléchargez l’installateur pour Windows, macOS ou Linux sur le site du projet ; les fichiers sont hébergés sur GitHub Releases.** La licence s’achète séparément sur la page d’achat."
+        ],
+        "columns": [
+          "Élément",
+          "Lien"
+        ],
+        "rows": [
+          {
+            "Élément": "Site web",
+            "Lien": "[datatable.online](https://www.datatable.online/en/)"
+          },
+          {
+            "Élément": "Téléchargement de bureau",
+            "Lien": "[Page de téléchargement](https://www.datatable.online/en/download/)"
+          },
+          {
+            "Élément": "Prix et licences",
+            "Lien": "[Page d’achat](https://www.datatable.online/en/buy.html)"
+          },
+          {
+            "Élément": "Notes de version",
+            "Lien": "[Notes de version](https://www.datatable.online/en/document/changelog.html)"
+          },
+          {
+            "Élément": "Dépôt GitHub",
+            "Lien": "[Kangaroo sur GitHub](https://github.com/dbkangaroo/kangaroo)"
+          },
+          {
+            "Élément": "Conditions de licence",
+            "Lien": "[Contrat de licence utilisateur final](https://www.datatable.online/en/license/service-agreement.html)"
+          },
+          {
+            "Élément": "Politique de confidentialité",
+            "Lien": "[Politique de confidentialité](https://www.datatable.online/en/license/privacy-policy.html)"
+          }
+        ],
+        "note": "Installateurs Windows x64 (aussi via winget), .dmg macOS x86-64, .deb et .rpm Linux x86-64 et paquets Arch. Le guide d’installation macOS décrit l’application comme non signée ; les notes de la 9.7.1 ajoutent des signatures numériques pour Windows."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "En bref",
+        "columns": [
+          "Critère",
+          "Kangaroo"
+        ],
+        "rows": [
+          {
+            "Critère": "Version",
+            "Kangaroo": "9.9.1 (build 9.9.1.1008, publiée le 6 octobre 2026)"
+          },
+          {
+            "Critère": "Dernière mise à jour",
+            "Kangaroo": "6 octobre 2026"
+          },
+          {
+            "Critère": "Licence",
+            "Kangaroo": "Propriétaire (contrat de licence utilisateur final spécifique)"
+          },
+          {
+            "Critère": "Plateforme",
+            "Kangaroo": "Windows, macOS, Linux"
+          },
+          {
+            "Critère": "IA",
+            "Kangaroo": "Assistant IA via des fournisseurs (API DeepSeek, Gemini et Claude citées), MCP et ACP ; aucun moteur local cité"
+          },
+          {
+            "Critère": "Prix",
+            "Kangaroo": "Payant : à partir de 19 $ par an (une base de données, non commercial) ou 99 $ par an (commercial) ; page d’achat, 22 décembre 2026"
+          },
+          {
+            "Critère": "Auteur",
+            "Kangaroo": "Taozuhong (datatable.online)"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-kangaroo",
+        "title": "Ce que fait Kangaroo",
+        "content": [
+          "**Kangaroo est un client SQL de bureau natif et un outil d’administration de bases de données écrit en Vala avec GTK et libadwaita.** Le site web dit qu’il vise la performance et une interface simple.",
+          "La liste des fonctionnalités cite des vues grille, formulaire, texte et carte pour les données, un éditeur SQL avec complétion, un constructeur SQL visuel, des concepteurs de tables, de vues et de routines, des modèles de données logiques et physiques avec génération directe, l’import et l’export (CSV, JSON, XML, Markdown, HTML) et la synchronisation de la structure et des données entre connexions.",
+          "Elle cite aussi des tunnels SSH, SSL/TLS et HTTP(S) ou WebSocket, des connexions groupées, des pilotes ODBC et, depuis la 9.9.1, ADBC avec Flight SQL.",
+          "Selon le README, les versions et les paquets sont mis à jour chaque mois. La dernière version listée est la 9.9.1 d’octobre 2026."
+        ]
+      },
+      "details": {
+        "id": "ai-and-providers",
+        "title": "IA et fournisseurs : API cloud citées, modèles locaux non documentés",
+        "content": [
+          "**Kangaroo n’a pas de modèle propre ; l’assistant IA utilise le fournisseur que vous configurez dans les préférences.** La liste des fonctionnalités cite le text-to-SQL, le formatage et la minification du SQL, la traduction de schémas et de fichiers, l’analyse et le diagnostic, et un chat IA.",
+          "Les notes de version citent la prise en charge des API de DeepSeek, Google Gemini et Anthropic Claude, le téléchargement de modèles via la compatibilité d’API, des outils MCP et un registre MCP et ACP. PromptQuorum n’a trouvé aucune affirmation qu’un moteur local comme Ollama fonctionne et n’en a testé aucun."
+        ],
+        "columns": [
+          "Réglage",
+          "Ce que disent les documents"
+        ],
+        "rows": [
+          {
+            "Réglage": "Assistant IA",
+            "Ce que disent les documents": "Text-to-SQL, formatage SQL, traduction de schémas et de fichiers, analyse et diagnostic, chat"
+          },
+          {
+            "Réglage": "Fournisseurs cités dans les notes de version",
+            "Ce que disent les documents": "DeepSeek, API Google Gemini, API Messages d’Anthropic Claude"
+          },
+          {
+            "Réglage": "Agents et outils",
+            "Ce que disent les documents": "Agents et registre Agent Client Protocol (ACP) ; registre et outils MCP (version 9.9.1)"
+          },
+          {
+            "Réglage": "Modèles locaux",
+            "Ce que disent les documents": "Non cités dans les documents lus par PromptQuorum"
+          },
+          {
+            "Réglage": "Où vont les requêtes IA",
+            "Ce que disent les documents": "Non décrit : la politique de confidentialité ne mentionne pas la fonction IA"
+          }
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "Prix, licence et confidentialité",
+        "content": [
+          "**Kangaroo est un logiciel payant à code fermé.** Le README du dépôt dit que le projet GitHub ne sert qu’à la localisation et aux retours des utilisateurs, et le fichier LICENSE renvoie au contrat de licence utilisateur final."
+        ],
+        "items": [
+          "Selon la page d’achat, les abonnements non commerciaux commencent à 19 $ par an pour une édition à une seule base de données et à 49 $ par an pour l’édition Multiple ; les abonnements commerciaux commencent à 99 $ et 249 $. Les prix sont en USD hors TVA et valent pour un appareil. Les prix en France peuvent varier.",
+          "La page d’achat liste des options trimestrielles, annuelles, à paiement unique et perpétuelles. Elle dit qu’une licence à paiement unique inclut un an de mises à niveau et que les biens virtuels ne sont pas remboursables.",
+          "Le contrat de licence utilisateur final interdit la rétro-ingénierie et dit qu’une licence commerciale est nécessaire après une évaluation de 14 jours.",
+          "La politique de confidentialité indique que les données d’usage anonymes ne sont envoyées que si vous activez « Send Anonymous Usage Info » dans les préférences. Elles portent alors sur la version, le système d’exploitation, la résolution d’écran, les paramètres régionaux, le pays d’après l’adresse IP, les noms d’opérations, la durée d’utilisation et les traces d’erreur.",
+          "La politique dit que les sauvegardes restent sur votre ordinateur et qu’elle ne partage pas de données avec des sociétés tierces. Elle a été mise à jour pour la dernière fois en 2023 et ne mentionne pas la fonction IA.",
+          "La politique et le contrat ne donnent ni adresse d’entreprise ni droit applicable ; aucun pays de siège n’est donc affiché."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Kangaroo face aux alternatives",
+        "content": [
+          "Ces outils de données figurent aussi dans l’annuaire."
+        ],
+        "columns": [
+          "Outil",
+          "À choisir si",
+          "Prix"
+        ],
+        "rows": [
+          {
+            "Outil": "Kangaroo",
+            "À choisir si": "Vous voulez un client de bureau natif pour huit moteurs de bases de données avec assistant IA",
+            "Prix": "Licence payante"
+          },
+          {
+            "Outil": "[Chat2DB](/fr/power-local-llm/chat2db-review)",
+            "À choisir si": "Vous voulez une édition communautaire gratuite et votre propre modèle d’IA",
+            "Prix": "Freemium"
+          },
+          {
+            "Outil": "[Grist](/fr/power-local-llm/grist-review)",
+            "À choisir si": "Vous voulez un tableur relationnel que vous pouvez héberger vous-même plutôt qu’un client de bases de données",
+            "Prix": "Freemium"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Questions fréquentes",
+        "faqs": [
+          {
+            "q": "Kangaroo est-il open source ?",
+            "a": "Non. Le README GitHub dit que Kangaroo est un projet non open source et que le dépôt ne sert qu’à la localisation et aux retours des utilisateurs."
+          },
+          {
+            "q": "Kangaroo peut-il utiliser des modèles d’IA locaux ?",
+            "a": "Les documents lus par PromptQuorum citent les API de DeepSeek, Google Gemini et Anthropic Claude, pas un moteur local. PromptQuorum n’a pas testé de modèles locaux."
+          },
+          {
+            "q": "Quelles bases de données Kangaroo prend-il en charge ?",
+            "a": "Selon le projet : MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite et SQL Server, ainsi qu’ADBC avec Flight SQL depuis la version 9.9.1."
+          },
+          {
+            "q": "Existe-t-il une version gratuite ?",
+            "a": "La page d’achat ne liste que des formules payantes. Le contrat de licence utilisateur final décrit une version d’essai et une évaluation de 14 jours avant qu’une licence commerciale soit nécessaire. PromptQuorum ne l’a pas installé."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Verdict",
+        "content": [
+          "Kangaroo convient aux développeurs de bases de données qui veulent un client natif pour plusieurs moteurs et un assistant IA facultatif, et qui acceptent une licence payante à code fermé.",
+          "Les réserves : les modèles locaux ne sont pas documentés, la politique de confidentialité ne mentionne pas la fonction IA, aucune adresse d’entreprise ni aucun pays n’est indiqué et PromptQuorum ne l’a pas testé."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[datatable.online](https://www.datatable.online/en/) — site du produit, fonctionnalités et téléchargements.",
+          "[Page d’achat](https://www.datatable.online/en/buy.html) — formules et prix.",
+          "[Notes de version](https://www.datatable.online/en/document/changelog.html) — version 9.9.1 et fonctions d’IA.",
+          "[GitHub](https://github.com/dbkangaroo/kangaroo) — README et versions.",
+          "[Politique de confidentialité](https://www.datatable.online/en/license/privacy-policy.html) et [contrat de licence](https://www.datatable.online/en/license/service-agreement.html) — conditions relatives aux données et à la licence."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lectures associées",
+        "items": [
+          "[Test de Chat2DB](/fr/power-local-llm/chat2db-review) — un client de bases de données avec IA.",
+          "[Annuaire des applications d’IA locale](/fr/directory) — plus d’outils d’IA locale."
+        ]
+      }
+    }
+  },
+  ja: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/kangaroo-review-hero-ja.webp",
+    "title": "Kangarooレビュー：8種類のデータベースに対応するAI搭載SQLクライアント",
+    "seoTitle": "Kangarooレビュー：8種のDBに対応するAI搭載SQLクライアント",
+    "intro": "Kangarooは、MariaDB、MongoDB、MySQL、Oracle、PostgreSQL、Redis、SQLite、SQL Serverに対応する有料のクローズドソースのデスクトップSQLクライアントで、設定したモデルプロバイダー経由で動くAIアシスタントを備えています。このレビューではダウンロード、価格、AIプロバイダー、プライバシーを扱います。",
+    "metaDescription": "Kangarooは8種類のデータベースに対応するAIアシスタント付きの有料デスクトップSQLクライアント。Windows・macOS・Linux対応。価格、AI、プライバシーを確認。",
+    "twitterDescription": "Kangarooレビュー：8種類のデータベースに対応するクローズドソースのデスクトップSQLクライアント。text-to-SQLと独自プロバイダー経由のAIチャット、有料ライセンス。情報源を確認、実機テストなし。",
+    "audience": "複数のデータベースエンジンを1つのデスクトップクライアントで扱い、AIアシスタントも使いたく、有料でクローズドソースのライセンスを受け入れられる開発者やデータベース管理者。",
+    "readTime": "読了5分",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "kangaroo review",
+    "targetKeywords": [
+      "kangaroo sql クライアント レビュー",
+      "kangaroo データベースツール",
+      "kangaroo ai sql クライアント",
+      "kangaroo datatable.online",
+      "デスクトップ sql クライアント text to sql"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Kangarooは、設定したモデルプロバイダーをAIアシスタントが呼び出す、有料のデスクトップSQLクライアント兼管理ツールです。** プロジェクトによると、Windows、macOS、LinuxでMariaDB、MongoDB、MySQL、Oracle、PostgreSQL、Redis、SQLite、SQL Serverに対応します。クローズドソースで、GitHubリポジトリにはリリース、翻訳、フィードバックしかありません。このレビューはウェブサイト、リリースノート、ポリシーに基づいており、実機テストは行っていません。",
+    "quickAnswerTop": {
+      "ja": {
+        "question": "KangarooはAIをローカルで実行しますか？",
+        "answer": "ドキュメントには記載がありません。リリースノートにはDeepSeek、Google Gemini、Anthropic ClaudeのAPI対応と、MCPおよびAgent Client Protocolのエージェントが挙げられています。PromptQuorumが読んだ範囲に、ローカルのモデルエンジンの記載はありません。",
+        "bullets": [
+          "READMEによると、Kangarooはオープンソースではなく、GitHubリポジトリは翻訳とユーザーからのフィードバック専用です。",
+          "購入ページによると、非商用のサブスクリプションは単一データベース版で年額19ドルからです。",
+          "プライバシーポリシーによると、匿名の利用データは設定でそのオプションを有効にした場合にのみ送信されます。"
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "すぐ分かる答え",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Kangarooの入手",
+        "anchor": "get-it"
+      },
+      {
+        "label": "概要表",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "主な機能",
+        "anchor": "what-is-kangaroo"
+      },
+      {
+        "label": "AIとプロバイダー",
+        "anchor": "ai-and-providers"
+      },
+      {
+        "label": "価格、ライセンス、プライバシー",
+        "anchor": "privacy"
+      },
+      {
+        "label": "代替候補",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "よくある質問",
+        "anchor": "faq"
+      },
+      {
+        "label": "結論",
+        "anchor": "verdict"
+      },
+      {
+        "label": "出典",
+        "anchor": "sources"
+      },
+      {
+        "label": "関連記事",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "重要ポイント",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Kangarooは、設定したモデルプロバイダーと連携するAIアシスタントを備えた、8種類のデータベースエンジン向けのネイティブなデスクトップSQLクライアントです。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "データベースに接続し、SQLを書くか生成し、テーブルやデータモデルを設計し、AIアシスタントに質問できます。AI部分にはプロバイダーが必要です。"
+          }
+        ],
+        "items": [
+          "プロジェクトによると、MariaDB、MongoDB、MySQL、Oracle、PostgreSQL、Redis、SQLite、SQL Serverに対応し、バージョン9.9.1からはADBC（Flight SQL）にも対応します。",
+          "機能一覧には、text-to-SQL、SQLの整形、スキーマとファイルの翻訳、分析と診断、AIチャットが挙げられています。",
+          "リリースノートにはDeepSeek、Google Gemini、Anthropic ClaudeのAPI対応、MCPツール、Agent Client Protocolのエージェントが挙げられています。",
+          "1デバイスにつき1ライセンスの有料ソフトで、エンドユーザーライセンス契約には試用版と、商用ライセンスが必要になるまでの14日間の評価期間が記載されています。",
+          "クローズドソースで、GitHubリポジトリは翻訳とフィードバック専用です。"
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Kangarooを入手する",
+        "content": [
+          "**プロジェクトのウェブサイトからWindows、macOS、Linux向けのインストーラーをダウンロードします。ファイルはGitHub Releasesにあります。** ライセンスは購入ページで別途購入します。"
+        ],
+        "columns": [
+          "項目",
+          "リンク"
+        ],
+        "rows": [
+          {
+            "項目": "公式サイト",
+            "リンク": "[datatable.online](https://www.datatable.online/en/)"
+          },
+          {
+            "項目": "デスクトップ版",
+            "リンク": "[ダウンロードページ](https://www.datatable.online/en/download/)"
+          },
+          {
+            "項目": "価格とライセンス",
+            "リンク": "[購入ページ](https://www.datatable.online/en/buy.html)"
+          },
+          {
+            "項目": "リリースノート",
+            "リンク": "[リリースノート](https://www.datatable.online/en/document/changelog.html)"
+          },
+          {
+            "項目": "GitHubリポジトリ",
+            "リンク": "[GitHubのKangaroo](https://github.com/dbkangaroo/kangaroo)"
+          },
+          {
+            "項目": "ライセンス条件",
+            "リンク": "[エンドユーザーライセンス契約](https://www.datatable.online/en/license/service-agreement.html)"
+          },
+          {
+            "項目": "プライバシーポリシー",
+            "リンク": "[プライバシーポリシー](https://www.datatable.online/en/license/privacy-policy.html)"
+          }
+        ],
+        "note": "Windows x64のインストーラー（wingetも利用可）、macOS x86-64の.dmg、Linux x86-64の.debと.rpm、Archパッケージ。macOSのインストールガイドはアプリを未署名と説明しています。9.7.1のリリースノートでWindows向けのデジタル署名が追加されました。"
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "概要表",
+        "columns": [
+          "項目",
+          "Kangaroo"
+        ],
+        "rows": [
+          {
+            "項目": "バージョン",
+            "Kangaroo": "9.9.1（ビルド9.9.1.1008、2026年10月6日公開）"
+          },
+          {
+            "項目": "最終更新",
+            "Kangaroo": "2026年10月6日"
+          },
+          {
+            "項目": "ライセンス",
+            "Kangaroo": "プロプライエタリ（独自のエンドユーザーライセンス契約）"
+          },
+          {
+            "項目": "プラットフォーム",
+            "Kangaroo": "Windows、macOS、Linux"
+          },
+          {
+            "項目": "AI",
+            "Kangaroo": "プロバイダー経由のAIアシスタント（DeepSeek、Gemini、ClaudeのAPIを記載）、MCP、ACP。ローカルエンジンの記載なし"
+          },
+          {
+            "項目": "価格",
+            "Kangaroo": "有料：年額19ドルから（単一データベース、非商用）、商用は年額99ドルから。購入ページ、2026年12月22日"
+          },
+          {
+            "項目": "作者",
+            "Kangaroo": "Taozuhong（datatable.online）"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-kangaroo",
+        "title": "Kangarooの主な機能",
+        "content": [
+          "**Kangarooは、GTKとlibadwaitaを使ってValaで書かれた、ネイティブのデスクトップSQLクライアント兼データベース管理ツールです。** ウェブサイトによると、性能とシンプルな画面に重点を置いています。",
+          "機能一覧には、データのグリッド、フォーム、テキスト、マップ表示、補完付きSQLエディター、ビジュアルSQLビルダー、テーブル・ビュー・ルーチンのデザイナー、フォワードエンジニアリング付きの論理・物理データモデル、インポートとエクスポート（CSV、JSON、XML、Markdown、HTML）、接続間の構造とデータの同期が挙げられています。",
+          "SSHトンネル、SSL/TLS、HTTP(S)またはWebSocketトンネル、接続のグループ化、ODBCドライバー、9.9.1以降のADBC（Flight SQL）も挙げられています。",
+          "READMEによると、バージョンとパッケージは毎月更新されます。掲載されている最新リリースは2026年10月のバージョン9.9.1です。"
+        ]
+      },
+      "details": {
+        "id": "ai-and-providers",
+        "title": "AIとプロバイダー：クラウドAPIの記載あり、ローカルモデルは記載なし",
+        "content": [
+          "**Kangaroo自体にモデルはなく、AIアシスタントは設定でお客様が指定したプロバイダーを使います。** 機能一覧には、text-to-SQL、SQLの整形と圧縮、スキーマとファイルの翻訳、分析と診断、AIチャットが挙げられています。",
+          "リリースノートにはDeepSeek、Google Gemini、Anthropic ClaudeのAPI対応、API互換によるモデルの取得、MCPツール、MCPとACPのレジストリが挙げられています。Ollamaのようなローカルエンジンが動作するという記載はPromptQuorumには見つからず、試してもいません。"
+        ],
+        "columns": [
+          "設定",
+          "ドキュメントの記載"
+        ],
+        "rows": [
+          {
+            "設定": "AIアシスタント",
+            "ドキュメントの記載": "text-to-SQL、SQLの整形、スキーマとファイルの翻訳、分析と診断、チャット"
+          },
+          {
+            "設定": "リリースノートに記載のプロバイダー",
+            "ドキュメントの記載": "DeepSeek、Google Gemini API、Anthropic Claude Messages API"
+          },
+          {
+            "設定": "エージェントとツール",
+            "ドキュメントの記載": "Agent Client Protocol（ACP）のエージェントとレジストリ、MCPのレジストリとツール（バージョン9.9.1）"
+          },
+          {
+            "設定": "ローカルモデル",
+            "ドキュメントの記載": "PromptQuorumが読んだドキュメントに記載なし"
+          },
+          {
+            "設定": "AIリクエストの送信先",
+            "ドキュメントの記載": "記載なし：プライバシーポリシーはAI機能に触れていません"
+          }
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "価格、ライセンス、プライバシー",
+        "content": [
+          "**Kangarooは有料のクローズドソースソフトウェアです。** リポジトリのREADMEによると、GitHubプロジェクトはローカライズとユーザーからのフィードバック専用で、LICENSEファイルはエンドユーザーライセンス契約を指しています。"
+        ],
+        "items": [
+          "購入ページによると、非商用のサブスクリプションは単一データベース版で年額19ドルから、Multiple版で年額49ドルからです。商用は99ドルと249ドルからです。価格は税抜きのUSDで、1デバイス分です。価格は地域により異なります。",
+          "購入ページには四半期、年額、買い切り、永久ライセンスの選択肢があります。買い切りライセンスには1年分のアップグレードが含まれ、デジタル商品は返金不可と記載されています。",
+          "エンドユーザーライセンス契約はリバースエンジニアリングを禁じ、14日間の評価の後は商用ライセンスが必要としています。",
+          "プライバシーポリシーによると、匿名の利用データは設定で「Send Anonymous Usage Info」を有効にした場合にのみ送信されます。その場合、バージョン、OS、画面解像度、ロケール、IPアドレスに基づく国、操作名、利用時間、エラーのスタックトレースが対象です。",
+          "ポリシーによると、バックアップはお使いのコンピューターに保存され、第三者の企業とはデータを共有しません。最終更新は2023年で、AI機能には触れていません。",
+          "ポリシーと契約には会社の住所も準拠法も記載がないため、本社所在国は表示していません。"
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Kangarooと代替ツールの比較",
+        "content": [
+          "これらのデータツールもディレクトリに掲載されています。"
+        ],
+        "columns": [
+          "ツール",
+          "選ぶ場面",
+          "価格"
+        ],
+        "rows": [
+          {
+            "ツール": "Kangaroo",
+            "選ぶ場面": "AIアシスタント付きで8種類のデータベースエンジンに対応するネイティブなデスクトップクライアントがほしいとき",
+            "価格": "有料ライセンス"
+          },
+          {
+            "ツール": "[Chat2DB](/ja/power-local-llm/chat2db-review)",
+            "選ぶ場面": "無料のコミュニティ版と自分のAIモデルを使いたいとき",
+            "価格": "フリーミアム"
+          },
+          {
+            "ツール": "[Grist](/ja/power-local-llm/grist-review)",
+            "選ぶ場面": "データベースクライアントではなく、自分でホストできるリレーショナル表計算がほしいとき",
+            "価格": "フリーミアム"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "よくある質問",
+        "faqs": [
+          {
+            "q": "Kangarooはオープンソースですか？",
+            "a": "いいえ。GitHubのREADMEは、Kangarooはオープンソースではないプロジェクトで、リポジトリはローカライズとユーザーからのフィードバック専用だとしています。"
+          },
+          {
+            "q": "KangarooでローカルのAIモデルを使えますか？",
+            "a": "PromptQuorumが読んだドキュメントにはDeepSeek、Google Gemini、Anthropic ClaudeのAPIが挙げられていますが、ローカルエンジンは記載がありません。ローカルモデルは試していません。"
+          },
+          {
+            "q": "Kangarooはどのデータベースに対応していますか？",
+            "a": "プロジェクトによると、MariaDB、MongoDB、MySQL、Oracle、PostgreSQL、Redis、SQLite、SQL Serverに対応し、バージョン9.9.1からはADBC（Flight SQL）にも対応します。"
+          },
+          {
+            "q": "無料版はありますか？",
+            "a": "購入ページには有料プランしか載っていません。エンドユーザーライセンス契約には試用版と、商用ライセンスが必要になるまでの14日間の評価期間が記載されています。PromptQuorumはインストールしていません。"
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "結論",
+        "content": [
+          "Kangarooは、複数のエンジンに対応するネイティブクライアントと任意のAIアシスタントを求め、有料でクローズドソースのライセンスを受け入れられるデータベース開発者に向いています。",
+          "留意点は、ローカルモデルの記載がないこと、プライバシーポリシーがAI機能に触れていないこと、会社の住所も国も示されていないこと、そしてPromptQuorumが実機テストをしていないことです。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "出典",
+        "items": [
+          "[datatable.online](https://www.datatable.online/en/) — 製品サイト、機能、ダウンロード。",
+          "[購入ページ](https://www.datatable.online/en/buy.html) — プランと価格。",
+          "[リリースノート](https://www.datatable.online/en/document/changelog.html) — バージョン9.9.1とAI機能。",
+          "[GitHub](https://github.com/dbkangaroo/kangaroo) — READMEとリリース。",
+          "[プライバシーポリシー](https://www.datatable.online/en/license/privacy-policy.html)と[ライセンス契約](https://www.datatable.online/en/license/service-agreement.html) — データとライセンスの条件。"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "関連記事",
+        "items": [
+          "[Chat2DBレビュー](/ja/power-local-llm/chat2db-review) — AI対応のデータベースクライアント。",
+          "[ローカルAIアプリディレクトリ](/ja/directory) — そのほかのローカルAIツール。"
+        ]
+      }
+    }
+  },
+  zh: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/kangaroo-review-hero-zh.webp",
+    "title": "Kangaroo 评测：支持八种数据库的 AI SQL 客户端",
+    "seoTitle": "Kangaroo 评测：支持八种数据库的 AI SQL 客户端",
+    "intro": "Kangaroo 是一款付费、闭源的桌面 SQL 客户端，支持 MariaDB、MongoDB、MySQL、Oracle、PostgreSQL、Redis、SQLite 和 SQL Server，其 AI 助手通过你配置的模型服务商工作。本评测涵盖下载、价格、AI 服务商和隐私。",
+    "metaDescription": "Kangaroo 是支持八种数据库、带 AI 助手的付费桌面 SQL 客户端，适用于 Windows、macOS 和 Linux。已核对价格、AI 服务商和隐私。",
+    "twitterDescription": "Kangaroo 评测：支持八种数据库的闭源桌面 SQL 客户端，提供 text-to-SQL，并通过你自己的服务商使用 AI 对话；付费许可证。已核对资料，未实际测试。",
+    "audience": "希望用一个桌面客户端管理多种数据库引擎并使用 AI 助手，且能接受付费闭源许可证的开发者和数据库管理员。",
+    "readTime": "阅读约5分钟",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "kangaroo review",
+    "targetKeywords": [
+      "kangaroo sql 客户端 评测",
+      "kangaroo 数据库工具",
+      "kangaroo ai sql 客户端",
+      "kangaroo datatable.online",
+      "桌面 sql 客户端 text to sql"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Kangaroo 是一款付费的桌面 SQL 客户端兼管理工具，其 AI 助手会调用你设置的模型服务商。** 据项目介绍，它在 Windows、macOS 和 Linux 上支持 MariaDB、MongoDB、MySQL、Oracle、PostgreSQL、Redis、SQLite 和 SQL Server。它是闭源软件：GitHub 仓库只提供发行版、翻译和反馈渠道。本评测依据官网、发布说明和政策文件，未做实际测试。",
+    "quickAnswerTop": {
+      "zh": {
+        "question": "Kangaroo 会在本地运行 AI 吗？",
+        "answer": "文档没有这样说明。发布说明提到支持 DeepSeek、Google Gemini 和 Anthropic Claude 的 API，以及 MCP 和 Agent Client Protocol 智能体。PromptQuorum 读到的资料中没有提到任何本地模型引擎。",
+        "bullets": [
+          "据 README，Kangaroo 不是开源软件，其 GitHub 仓库只用于翻译和用户反馈。",
+          "据购买页面，非商业订阅从单一数据库版每年 19 美元起。",
+          "隐私政策称，只有在偏好设置中启用该选项后，才会发送匿名使用数据。"
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "快速回答",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "获取 Kangaroo",
+        "anchor": "get-it"
+      },
+      {
+        "label": "概览",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "主要功能",
+        "anchor": "what-is-kangaroo"
+      },
+      {
+        "label": "AI 与服务商",
+        "anchor": "ai-and-providers"
+      },
+      {
+        "label": "价格、许可证与隐私",
+        "anchor": "privacy"
+      },
+      {
+        "label": "同类工具",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "常见问题",
+        "anchor": "faq"
+      },
+      {
+        "label": "结论",
+        "anchor": "verdict"
+      },
+      {
+        "label": "来源",
+        "anchor": "sources"
+      },
+      {
+        "label": "相关阅读",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "核心要点",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Kangaroo 是支持八种数据库引擎的原生桌面 SQL 客户端，其 AI 助手与你配置的模型服务商对话。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "你可以连接数据库、编写或生成 SQL、设计表和数据模型，并向 AI 助手求助；AI 部分需要服务商。"
+          }
+        ],
+        "items": [
+          "据项目介绍，它支持 MariaDB、MongoDB、MySQL、Oracle、PostgreSQL、Redis、SQLite 和 SQL Server，自 9.9.1 版起还支持 ADBC 与 Flight SQL。",
+          "功能列表提到 text-to-SQL、SQL 格式化、架构与文件翻译、分析与诊断，以及 AI 对话。",
+          "发布说明提到支持 DeepSeek、Google Gemini 和 Anthropic Claude 的 API、MCP 工具和 Agent Client Protocol 智能体。",
+          "这是按设备授权的付费软件；最终用户许可协议提到试用版，以及需要商业许可证之前的 14 天评估期。",
+          "它是闭源软件：GitHub 仓库只用于翻译和反馈。"
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "获取 Kangaroo",
+        "content": [
+          "**从项目官网下载适用于 Windows、macOS 或 Linux 的安装包，文件托管在 GitHub Releases。** 许可证需另在购买页面购买。"
+        ],
+        "columns": [
+          "项目",
+          "链接"
+        ],
+        "rows": [
+          {
+            "项目": "官网",
+            "链接": "[datatable.online](https://www.datatable.online/en/)"
+          },
+          {
+            "项目": "桌面版下载",
+            "链接": "[下载页面](https://www.datatable.online/en/download/)"
+          },
+          {
+            "项目": "价格与许可证",
+            "链接": "[购买页面](https://www.datatable.online/en/buy.html)"
+          },
+          {
+            "项目": "发布说明",
+            "链接": "[发布说明](https://www.datatable.online/en/document/changelog.html)"
+          },
+          {
+            "项目": "GitHub 仓库",
+            "链接": "[GitHub 上的 Kangaroo](https://github.com/dbkangaroo/kangaroo)"
+          },
+          {
+            "项目": "许可条款",
+            "链接": "[最终用户许可协议](https://www.datatable.online/en/license/service-agreement.html)"
+          },
+          {
+            "项目": "隐私政策",
+            "链接": "[隐私政策](https://www.datatable.online/en/license/privacy-policy.html)"
+          }
+        ],
+        "note": "Windows x64 安装包（也提供 winget）、macOS x86-64 的 .dmg、Linux x86-64 的 .deb 和 .rpm 以及 Arch 软件包。macOS 安装指南称该应用未签名；9.7.1 的发布说明新增了 Windows 数字签名。"
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "概览",
+        "columns": [
+          "项目",
+          "Kangaroo"
+        ],
+        "rows": [
+          {
+            "项目": "版本",
+            "Kangaroo": "9.9.1（构建 9.9.1.1008，2026年10月6日发布）"
+          },
+          {
+            "项目": "最近更新",
+            "Kangaroo": "2026年10月6日"
+          },
+          {
+            "项目": "许可证",
+            "Kangaroo": "专有（自有的最终用户许可协议）"
+          },
+          {
+            "项目": "平台",
+            "Kangaroo": "Windows、macOS、Linux"
+          },
+          {
+            "项目": "AI",
+            "Kangaroo": "通过服务商使用的 AI 助手（提到 DeepSeek、Gemini 和 Claude 的 API）、MCP 和 ACP；未提到本地引擎"
+          },
+          {
+            "项目": "价格",
+            "Kangaroo": "付费：非商业（单一数据库）每年 19 美元起，商业每年 99 美元起；购买页面，2026年12月22日"
+          },
+          {
+            "项目": "作者",
+            "Kangaroo": "Taozuhong（datatable.online）"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-kangaroo",
+        "title": "Kangaroo 的功能",
+        "content": [
+          "**Kangaroo 是用 Vala 配合 GTK 和 libadwaita 编写的原生桌面 SQL 客户端兼数据库管理工具。** 官网称其注重性能和简洁的界面。",
+          "功能列表提到数据的网格、表单、文本和地图视图，带补全的 SQL 编辑器，可视化 SQL 构建器，表、视图和例程的设计器，带正向工程的逻辑与物理数据模型，导入导出（CSV、JSON、XML、Markdown、HTML），以及连接之间的结构与数据同步。",
+          "它还提到 SSH 隧道、SSL/TLS 和 HTTP(S) 或 WebSocket 隧道、连接分组、ODBC 驱动，以及自 9.9.1 起的 ADBC 与 Flight SQL。",
+          "据 README，版本和安装包每月更新。列出的最新版本是 2026 年 10 月的 9.9.1。"
+        ]
+      },
+      "details": {
+        "id": "ai-and-providers",
+        "title": "AI 与服务商：提到云端 API，本地模型无文档说明",
+        "content": [
+          "**Kangaroo 自身没有模型；AI 助手使用你在偏好设置中配置的服务商。** 功能列表提到 text-to-SQL、SQL 格式化与压缩、架构与文件翻译、分析与诊断，以及 AI 对话。",
+          "发布说明提到支持 DeepSeek、Google Gemini 和 Anthropic Claude 的 API、通过 API 兼容拉取模型、MCP 工具，以及 MCP 与 ACP 注册表。PromptQuorum 没有找到 Ollama 等本地引擎可用的说明，也没有测试过。"
+        ],
+        "columns": [
+          "设置",
+          "文档说明"
+        ],
+        "rows": [
+          {
+            "设置": "AI 助手",
+            "文档说明": "text-to-SQL、SQL 格式化、架构与文件翻译、分析与诊断、对话"
+          },
+          {
+            "设置": "发布说明中提到的服务商",
+            "文档说明": "DeepSeek、Google Gemini API、Anthropic Claude Messages API"
+          },
+          {
+            "设置": "智能体与工具",
+            "文档说明": "Agent Client Protocol（ACP）智能体与注册表；MCP 注册表与工具（9.9.1 版）"
+          },
+          {
+            "设置": "本地模型",
+            "文档说明": "PromptQuorum 读到的文档中未提及"
+          },
+          {
+            "设置": "AI 请求发往何处",
+            "文档说明": "未说明：隐私政策没有提到 AI 功能"
+          }
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "价格、许可证与隐私",
+        "content": [
+          "**Kangaroo 是付费的闭源软件。** 仓库 README 称 GitHub 项目只用于本地化和用户反馈，LICENSE 文件指向最终用户许可协议。"
+        ],
+        "items": [
+          "据购买页面，非商业订阅从单一数据库版每年 19 美元、Multiple 版每年 49 美元起；商业订阅从 99 美元和 249 美元起。价格以美元计、不含增值税，适用于一台设备。",
+          "购买页面列出按季度、按年、一次性和永久授权的选项。页面称一次性许可证包含一年升级，虚拟商品不可退款。",
+          "最终用户许可协议禁止逆向工程，并称 14 天评估期后需要商业许可证。",
+          "隐私政策称，只有在偏好设置中启用“Send Anonymous Usage Info”后才会发送匿名使用数据。启用后涵盖版本、操作系统、屏幕分辨率、区域设置、根据 IP 地址判断的国家、操作名称、使用时长和错误堆栈跟踪。",
+          "政策称备份保存在你的电脑上，也不会与第三方公司共享数据。它最后更新于 2023 年，没有提到 AI 功能。",
+          "政策和协议都没有给出公司地址或适用法律，因此不显示总部所在国家。"
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Kangaroo 与替代方案",
+        "content": [
+          "这些数据工具也收录在目录中。"
+        ],
+        "columns": [
+          "工具",
+          "适合场景",
+          "价格"
+        ],
+        "rows": [
+          {
+            "工具": "Kangaroo",
+            "适合场景": "想要带 AI 助手、支持八种数据库引擎的原生桌面客户端",
+            "价格": "付费许可证"
+          },
+          {
+            "工具": "[Chat2DB](/zh/power-local-llm/chat2db-review)",
+            "适合场景": "想要免费社区版和自己的 AI 模型",
+            "价格": "免费增值"
+          },
+          {
+            "工具": "[Grist](/zh/power-local-llm/grist-review)",
+            "适合场景": "想要可自行托管的关系型电子表格，而不是数据库客户端",
+            "价格": "免费增值"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "常见问题",
+        "faqs": [
+          {
+            "q": "Kangaroo 是开源软件吗？",
+            "a": "不是。GitHub 的 README 称 Kangaroo 是非开源项目，仓库只用于本地化和用户反馈。"
+          },
+          {
+            "q": "Kangaroo 能使用本地 AI 模型吗？",
+            "a": "PromptQuorum 读到的文档提到 DeepSeek、Google Gemini 和 Anthropic Claude 的 API，没有提到本地引擎。PromptQuorum 没有测试本地模型。"
+          },
+          {
+            "q": "Kangaroo 支持哪些数据库？",
+            "a": "据项目介绍：MariaDB、MongoDB、MySQL、Oracle、PostgreSQL、Redis、SQLite 和 SQL Server，自 9.9.1 版起还支持 ADBC 与 Flight SQL。"
+          },
+          {
+            "q": "有免费版吗？",
+            "a": "购买页面只列出付费方案。最终用户许可协议提到试用版，以及需要商业许可证之前的 14 天评估期。PromptQuorum 没有安装过它。"
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "结论",
+        "content": [
+          "Kangaroo 适合希望用一个原生客户端管理多种引擎、并可选用 AI 助手，且能接受付费闭源许可证的数据库开发者。",
+          "需要保留的地方：本地模型没有文档说明，隐私政策没有提到 AI 功能，没有给出公司地址或国家，PromptQuorum 也没有实际测试过。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "来源",
+        "items": [
+          "[datatable.online](https://www.datatable.online/en/) — 产品官网、功能与下载。",
+          "[购买页面](https://www.datatable.online/en/buy.html) — 方案与价格。",
+          "[发布说明](https://www.datatable.online/en/document/changelog.html) — 9.9.1 版与 AI 功能。",
+          "[GitHub](https://github.com/dbkangaroo/kangaroo) — README 与发行版。",
+          "[隐私政策](https://www.datatable.online/en/license/privacy-policy.html)和[许可协议](https://www.datatable.online/en/license/service-agreement.html) — 数据与许可条款。"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "相关阅读",
+        "items": [
+          "[Chat2DB 评测](/zh/power-local-llm/chat2db-review) — 一款 AI 数据库客户端。",
+          "[本地 AI 应用目录](/zh/directory) — 更多本地 AI 工具。"
+        ]
+      }
+    }
+  },
+  pt: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/kangaroo-review-hero-pt.webp",
+    "title": "Análise do Kangaroo: cliente SQL com assistente de IA para oito bancos de dados",
+    "seoTitle": "Kangaroo: cliente SQL com IA para oito bancos de dados",
+    "intro": "O Kangaroo é um cliente SQL de desktop pago e de código fechado para MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite e SQL Server, com um assistente de IA que funciona por meio dos provedores de modelos que você configurar. Esta análise cobre downloads, preço, provedores de IA e privacidade.",
+    "metaDescription": "O Kangaroo é um cliente SQL de desktop pago para oito bancos de dados com assistente de IA, no Windows, macOS e Linux. Preço, IA e privacidade.",
+    "twitterDescription": "Análise do Kangaroo: cliente SQL de desktop de código fechado para oito bancos de dados, com text-to-SQL e chat de IA por meio dos seus próprios provedores; licença paga. Fontes verificadas, sem teste prático.",
+    "audience": "Desenvolvedores e administradores de bancos de dados que querem um cliente de desktop para vários mecanismos de banco de dados e um assistente de IA, e que aceitam uma licença paga e de código fechado.",
+    "readTime": "5 min de leitura",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "kangaroo review",
+    "targetKeywords": [
+      "análise kangaroo cliente sql",
+      "kangaroo ferramenta de banco de dados",
+      "kangaroo cliente sql com ia",
+      "kangaroo datatable.online",
+      "cliente sql desktop text to sql"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**O Kangaroo é um cliente SQL de desktop e ferramenta de administração pagos cujo assistente de IA chama os provedores de modelos que você configurar.** Segundo o projeto, ele oferece suporte a MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite e SQL Server no Windows, macOS e Linux. O código é fechado: o repositório do GitHub só hospeda versões, traduções e feedback. Esta análise se baseia no site, nas notas de versão e nas políticas, não em testes práticos.",
+    "quickAnswerTop": {
+      "pt": {
+        "question": "O Kangaroo executa a IA localmente?",
+        "answer": "Os documentos não dizem isso. As notas de versão citam suporte às APIs da DeepSeek, do Google Gemini e da Anthropic Claude, além de MCP e de agentes do Agent Client Protocol. Nenhum mecanismo de modelos locais é citado em nada do que o PromptQuorum leu.",
+        "bullets": [
+          "Segundo o README, o Kangaroo não é de código aberto e seu repositório no GitHub serve apenas para traduções e feedback dos usuários.",
+          "Segundo a página de compra, as assinaturas não comerciais começam em US$ 19 por ano para uma edição de um único banco de dados.",
+          "A política de privacidade diz que os dados de uso anônimos só são enviados se você ativar essa opção nas preferências."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "Resposta rápida",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Obter o Kangaroo",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Visão geral",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "O que faz",
+        "anchor": "what-is-kangaroo"
+      },
+      {
+        "label": "IA e provedores",
+        "anchor": "ai-and-providers"
+      },
+      {
+        "label": "Preço, licença e privacidade",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Alternativas",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "faq"
+      },
+      {
+        "label": "Veredito",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Fontes",
+        "anchor": "sources"
+      },
+      {
+        "label": "Leituras relacionadas",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Pontos principais",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "O Kangaroo é um cliente SQL de desktop nativo para oito mecanismos de banco de dados, com um assistente de IA que conversa com os provedores de modelos que você configurar."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Você conecta seus bancos de dados, escreve ou gera SQL, projeta tabelas e modelos de dados e pede ajuda ao assistente de IA; a parte de IA precisa de um provedor."
+          }
+        ],
+        "items": [
+          "Segundo o projeto, ele oferece suporte a MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite e SQL Server, além de ADBC com Flight SQL desde a versão 9.9.1.",
+          "A lista de recursos cita text-to-SQL, formatação de SQL, tradução de esquemas e arquivos, análise e diagnóstico e um chat de IA.",
+          "As notas de versão citam suporte às APIs da DeepSeek, do Google Gemini e da Anthropic Claude, ferramentas MCP e agentes do Agent Client Protocol.",
+          "É software pago, com uma licença por dispositivo; o contrato de licença do usuário final menciona uma versão de teste e uma avaliação de 14 dias antes de ser necessária uma licença comercial.",
+          "O código é fechado: o repositório do GitHub serve apenas para traduções e feedback."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Como obter o Kangaroo",
+        "content": [
+          "**Baixe o instalador para Windows, macOS ou Linux no site do projeto; os arquivos ficam no GitHub Releases.** A licença é comprada separadamente na página de compra."
+        ],
+        "columns": [
+          "Item",
+          "Link"
+        ],
+        "rows": [
+          {
+            "Item": "Site",
+            "Link": "[datatable.online](https://www.datatable.online/en/)"
+          },
+          {
+            "Item": "Download para desktop",
+            "Link": "[Página de download](https://www.datatable.online/en/download/)"
+          },
+          {
+            "Item": "Preço e licenças",
+            "Link": "[Página de compra](https://www.datatable.online/en/buy.html)"
+          },
+          {
+            "Item": "Notas de versão",
+            "Link": "[Notas de versão](https://www.datatable.online/en/document/changelog.html)"
+          },
+          {
+            "Item": "Repositório do GitHub",
+            "Link": "[Kangaroo no GitHub](https://github.com/dbkangaroo/kangaroo)"
+          },
+          {
+            "Item": "Termos da licença",
+            "Link": "[Contrato de licença do usuário final](https://www.datatable.online/en/license/service-agreement.html)"
+          },
+          {
+            "Item": "Política de privacidade",
+            "Link": "[Política de privacidade](https://www.datatable.online/en/license/privacy-policy.html)"
+          }
+        ],
+        "note": "Instaladores para Windows x64 (também via winget), .dmg para macOS x86-64, .deb e .rpm para Linux x86-64 e pacotes Arch. O guia de instalação do macOS descreve o app como não assinado; as notas da 9.7.1 acrescentam assinaturas digitais para Windows."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "Visão geral",
+        "columns": [
+          "Atributo",
+          "Kangaroo"
+        ],
+        "rows": [
+          {
+            "Atributo": "Versão",
+            "Kangaroo": "9.9.1 (build 9.9.1.1008, lançada em 6 de outubro de 2026)"
+          },
+          {
+            "Atributo": "Última atualização",
+            "Kangaroo": "6 de outubro de 2026"
+          },
+          {
+            "Atributo": "Licença",
+            "Kangaroo": "Proprietária (contrato de licença do usuário final próprio)"
+          },
+          {
+            "Atributo": "Plataforma",
+            "Kangaroo": "Windows, macOS, Linux"
+          },
+          {
+            "Atributo": "IA",
+            "Kangaroo": "Assistente de IA por provedores (APIs da DeepSeek, Gemini e Claude citadas), MCP e ACP; nenhum mecanismo local citado"
+          },
+          {
+            "Atributo": "Preço",
+            "Kangaroo": "Pago: a partir de US$ 19 por ano (um banco de dados, uso não comercial) ou US$ 99 por ano (comercial); página de compra, 22 de dezembro de 2026"
+          },
+          {
+            "Atributo": "Autor",
+            "Kangaroo": "Taozuhong (datatable.online)"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-kangaroo",
+        "title": "O que o Kangaroo faz",
+        "content": [
+          "**O Kangaroo é um cliente SQL de desktop nativo e ferramenta de administração de bancos de dados escrita em Vala com GTK e libadwaita.** O site diz que o foco é desempenho e uma interface simples.",
+          "A lista de recursos cita visualizações em grade, formulário, texto e mapa para os dados, um editor SQL com autocompletar, um construtor visual de SQL, designers de tabelas, views e rotinas, modelos de dados lógicos e físicos com engenharia direta, importação e exportação (CSV, JSON, XML, Markdown, HTML) e sincronização de estrutura e dados entre conexões.",
+          "Cita também túneis SSH, SSL/TLS e HTTP(S) ou WebSocket, conexões agrupadas, drivers ODBC e, desde a 9.9.1, ADBC com Flight SQL.",
+          "Segundo o README, versões e pacotes são atualizados todo mês. A última versão listada é a 9.9.1, de outubro de 2026."
+        ]
+      },
+      "details": {
+        "id": "ai-and-providers",
+        "title": "IA e provedores: APIs na nuvem citadas, modelos locais sem documentação",
+        "content": [
+          "**O Kangaroo não tem modelo próprio; o assistente de IA usa o provedor que você configurar nas preferências.** A lista de recursos cita text-to-SQL, formatação e minificação de SQL, tradução de esquemas e arquivos, análise e diagnóstico e um chat de IA.",
+          "As notas de versão citam suporte às APIs da DeepSeek, do Google Gemini e da Anthropic Claude, download de modelos por compatibilidade de API, ferramentas MCP e um registro MCP e ACP. O PromptQuorum não encontrou nenhuma afirmação de que um mecanismo local como o Ollama funcione e não testou nenhum."
+        ],
+        "columns": [
+          "Configuração",
+          "O que dizem os documentos"
+        ],
+        "rows": [
+          {
+            "Configuração": "Assistente de IA",
+            "O que dizem os documentos": "Text-to-SQL, formatação de SQL, tradução de esquemas e arquivos, análise e diagnóstico, chat"
+          },
+          {
+            "Configuração": "Provedores citados nas notas de versão",
+            "O que dizem os documentos": "DeepSeek, API do Google Gemini, API Messages da Anthropic Claude"
+          },
+          {
+            "Configuração": "Agentes e ferramentas",
+            "O que dizem os documentos": "Agentes e registro do Agent Client Protocol (ACP); registro e ferramentas MCP (versão 9.9.1)"
+          },
+          {
+            "Configuração": "Modelos locais",
+            "O que dizem os documentos": "Não citados nos documentos que o PromptQuorum leu"
+          },
+          {
+            "Configuração": "Para onde vão as solicitações de IA",
+            "O que dizem os documentos": "Não descrito: a política de privacidade não menciona o recurso de IA"
+          }
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "Preço, licença e privacidade",
+        "content": [
+          "**O Kangaroo é software pago e de código fechado.** O README do repositório diz que o projeto no GitHub serve apenas para localização e feedback dos usuários, e o arquivo LICENSE remete ao contrato de licença do usuário final."
+        ],
+        "items": [
+          "Segundo a página de compra, as assinaturas não comerciais começam em US$ 19 por ano para uma edição de um único banco de dados e em US$ 49 por ano para a edição Multiple; as comerciais começam em US$ 99 e US$ 249. Os preços estão em USD sem impostos e valem para um dispositivo. Os preços no Brasil podem variar.",
+          "A página de compra lista opções trimestrais, anuais, de pagamento único e perpétuas. Ela diz que uma licença de pagamento único inclui um ano de atualizações e que bens virtuais não são reembolsáveis.",
+          "O contrato de licença do usuário final proíbe engenharia reversa e diz que uma licença comercial é necessária após uma avaliação de 14 dias.",
+          "A política de privacidade diz que os dados de uso anônimos só são enviados se você ativar “Send Anonymous Usage Info” nas preferências. Nesse caso, abrangem versão, sistema operacional, resolução de tela, localidade, país pelo endereço IP, nomes de operações, tempo de uso e rastreamentos de erro.",
+          "A política diz que os backups ficam no seu computador e que ela não compartilha dados com empresas terceiras. Foi atualizada pela última vez em 2023 e não menciona o recurso de IA.",
+          "A política e o contrato não informam endereço de empresa nem lei aplicável, então nenhum país de sede é exibido."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Kangaroo e alternativas",
+        "content": [
+          "Estas ferramentas de dados também estão no diretório."
+        ],
+        "columns": [
+          "Ferramenta",
+          "Escolha se",
+          "Preço"
+        ],
+        "rows": [
+          {
+            "Ferramenta": "Kangaroo",
+            "Escolha se": "Você quer um cliente de desktop nativo para oito mecanismos de banco de dados com assistente de IA",
+            "Preço": "Licença paga"
+          },
+          {
+            "Ferramenta": "[Chat2DB](/pt/power-local-llm/chat2db-review)",
+            "Escolha se": "Você quer uma edição comunitária gratuita e seu próprio modelo de IA",
+            "Preço": "Freemium"
+          },
+          {
+            "Ferramenta": "[Grist](/pt/power-local-llm/grist-review)",
+            "Escolha se": "Você quer uma planilha relacional que possa hospedar por conta própria, em vez de um cliente de banco de dados",
+            "Preço": "Freemium"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Perguntas frequentes",
+        "faqs": [
+          {
+            "q": "O Kangaroo é de código aberto?",
+            "a": "Não. O README do GitHub diz que o Kangaroo é um projeto de código não aberto e que o repositório serve apenas para localização e feedback dos usuários."
+          },
+          {
+            "q": "O Kangaroo pode usar modelos de IA locais?",
+            "a": "Os documentos que o PromptQuorum leu citam as APIs da DeepSeek, do Google Gemini e da Anthropic Claude, não um mecanismo local. O PromptQuorum não testou modelos locais."
+          },
+          {
+            "q": "Quais bancos de dados o Kangaroo suporta?",
+            "a": "Segundo o projeto: MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite e SQL Server, além de ADBC com Flight SQL a partir da versão 9.9.1."
+          },
+          {
+            "q": "Existe uma versão gratuita?",
+            "a": "A página de compra lista apenas planos pagos. O contrato de licença do usuário final descreve uma versão de teste e uma avaliação de 14 dias antes de ser necessária uma licença comercial. O PromptQuorum não a instalou."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Veredito",
+        "content": [
+          "O Kangaroo serve para desenvolvedores de bancos de dados que querem um cliente nativo para vários mecanismos e um assistente de IA opcional, e que aceitam uma licença paga e de código fechado.",
+          "As ressalvas: os modelos locais não estão documentados, a política de privacidade não menciona o recurso de IA, não há endereço de empresa nem país informado e o PromptQuorum não o testou."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fontes",
+        "items": [
+          "[datatable.online](https://www.datatable.online/en/) — site do produto, recursos e downloads.",
+          "[Página de compra](https://www.datatable.online/en/buy.html) — planos e preços.",
+          "[Notas de versão](https://www.datatable.online/en/document/changelog.html) — versão 9.9.1 e recursos de IA.",
+          "[GitHub](https://github.com/dbkangaroo/kangaroo) — README e versões.",
+          "[Política de privacidade](https://www.datatable.online/en/license/privacy-policy.html) e [contrato de licença](https://www.datatable.online/en/license/service-agreement.html) — condições de dados e licença."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Leituras relacionadas",
+        "items": [
+          "[Análise do Chat2DB](/pt/power-local-llm/chat2db-review) — um cliente de bancos de dados com IA.",
+          "[Diretório de apps de IA local](/pt/directory) — mais ferramentas de IA local."
+        ]
+      }
+    }
+  },
+  ar: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/kangaroo-review-hero-ar.webp",
+    "title": "مراجعة Kangaroo: عميل SQL بمساعد ذكاء اصطناعي لثماني قواعد بيانات",
+    "seoTitle": "مراجعة Kangaroo: عميل SQL بالذكاء الاصطناعي لثماني قواعد",
+    "intro": "Kangaroo عميل SQL مكتبي مدفوع ومغلق المصدر يدعم MariaDB وMongoDB وMySQL وOracle وPostgreSQL وRedis وSQLite وSQL Server، ومعه مساعد ذكاء اصطناعي يعمل عبر مزوّدي النماذج الذين تضبطهم. تغطي هذه المراجعة التنزيلات والسعر ومزوّدي الذكاء الاصطناعي والخصوصية.",
+    "metaDescription": "Kangaroo عميل SQL مكتبي مدفوع لثماني قواعد بيانات مع مساعد ذكاء اصطناعي، لأنظمة Windows وmacOS وLinux. راجعنا السعر والذكاء الاصطناعي والخصوصية.",
+    "twitterDescription": "مراجعة Kangaroo: عميل SQL مكتبي مغلق المصدر لثماني قواعد بيانات مع text-to-SQL ودردشة ذكاء اصطناعي عبر مزوّديك الخاصين؛ ترخيص مدفوع. راجعنا المصادر ولم نجرّبه عمليًا.",
+    "audience": "المطوّرون ومديرو قواعد البيانات الذين يريدون عميلًا مكتبيًا واحدًا لعدة محركات قواعد بيانات مع مساعد ذكاء اصطناعي، ويقبلون ترخيصًا مدفوعًا ومغلق المصدر.",
+    "readTime": "قراءة 5 دقائق",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "kangaroo review",
+    "targetKeywords": [
+      "مراجعة kangaroo عميل sql",
+      "kangaroo أداة قواعد بيانات",
+      "kangaroo عميل sql ذكاء اصطناعي",
+      "kangaroo datatable.online",
+      "عميل sql مكتبي text to sql"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Kangaroo عميل SQL مكتبي وأداة إدارة مدفوعان، يستدعي مساعد الذكاء الاصطناعي فيهما مزوّدي النماذج الذين تضبطهم.** بحسب المشروع، يدعم MariaDB وMongoDB وMySQL وOracle وPostgreSQL وRedis وSQLite وSQL Server على Windows وmacOS وLinux. وهو مغلق المصدر: مستودع GitHub يضم الإصدارات والترجمات والملاحظات فقط. تستند هذه المراجعة إلى الموقع وملاحظات الإصدار والسياسات، لا إلى تجربة عملية.",
+    "quickAnswerTop": {
+      "ar": {
+        "question": "هل يشغّل Kangaroo الذكاء الاصطناعي محليًا؟",
+        "answer": "لا تذكر الوثائق ذلك. تذكر ملاحظات الإصدار دعم واجهات DeepSeek وGoogle Gemini وAnthropic Claude، إضافة إلى MCP ووكلاء Agent Client Protocol. ولا يُذكر أي محرك نماذج محلي فيما قرأه PromptQuorum.",
+        "bullets": [
+          "بحسب ملف README، Kangaroo ليس مفتوح المصدر، ومستودعه على GitHub مخصص للترجمات وملاحظات المستخدمين فقط.",
+          "بحسب صفحة الشراء، تبدأ الاشتراكات غير التجارية من 19 دولارًا في السنة لإصدار بقاعدة بيانات واحدة.",
+          "تقول سياسة الخصوصية إن بيانات الاستخدام المجهولة لا تُرسل إلا إذا فعّلت هذا الخيار في التفضيلات."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "إجابة سريعة",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "الحصول على Kangaroo",
+        "anchor": "get-it"
+      },
+      {
+        "label": "نظرة سريعة",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "ماذا يفعل",
+        "anchor": "what-is-kangaroo"
+      },
+      {
+        "label": "الذكاء الاصطناعي والمزوّدون",
+        "anchor": "ai-and-providers"
+      },
+      {
+        "label": "السعر والترخيص والخصوصية",
+        "anchor": "privacy"
+      },
+      {
+        "label": "البدائل",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "الأسئلة الشائعة",
+        "anchor": "faq"
+      },
+      {
+        "label": "الخلاصة",
+        "anchor": "verdict"
+      },
+      {
+        "label": "المصادر",
+        "anchor": "sources"
+      },
+      {
+        "label": "قراءات ذات صلة",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "النقاط الرئيسية",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Kangaroo عميل SQL مكتبي أصلي لثمانية محركات قواعد بيانات، ومعه مساعد ذكاء اصطناعي يتحدث مع مزوّدي النماذج الذين تضبطهم."
+          },
+          {
+            "type": "plain-terms",
+            "text": "تربط قواعد بياناتك، وتكتب SQL أو تولّده، وتصمّم الجداول ونماذج البيانات، وتطلب المساعدة من مساعد الذكاء الاصطناعي؛ وجزء الذكاء الاصطناعي يحتاج إلى مزوّد."
+          }
+        ],
+        "items": [
+          "بحسب المشروع، يدعم MariaDB وMongoDB وMySQL وOracle وPostgreSQL وRedis وSQLite وSQL Server، إضافة إلى ADBC مع Flight SQL منذ الإصدار 9.9.1.",
+          "تذكر قائمة الميزات text-to-SQL وتنسيق SQL وترجمة المخططات والملفات والتحليل والتشخيص ودردشة الذكاء الاصطناعي.",
+          "تذكر ملاحظات الإصدار دعم واجهات DeepSeek وGoogle Gemini وAnthropic Claude وأدوات MCP ووكلاء Agent Client Protocol.",
+          "هو برنامج مدفوع بترخيص لكل جهاز؛ وتذكر اتفاقية ترخيص المستخدم النهائي نسخة تجريبية وفترة تقييم مدتها 14 يومًا قبل الحاجة إلى ترخيص تجاري.",
+          "هو مغلق المصدر: مستودع GitHub مخصص للترجمات والملاحظات فقط."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "الحصول على Kangaroo",
+        "content": [
+          "**نزّل مثبّت Windows أو macOS أو Linux من موقع المشروع؛ والملفات مستضافة على GitHub Releases.** يُشترى الترخيص بشكل منفصل من صفحة الشراء."
+        ],
+        "columns": [
+          "البند",
+          "الرابط"
+        ],
+        "rows": [
+          {
+            "البند": "الموقع",
+            "الرابط": "[datatable.online](https://www.datatable.online/en/)"
+          },
+          {
+            "البند": "تنزيل سطح المكتب",
+            "الرابط": "[صفحة التنزيل](https://www.datatable.online/en/download/)"
+          },
+          {
+            "البند": "السعر والتراخيص",
+            "الرابط": "[صفحة الشراء](https://www.datatable.online/en/buy.html)"
+          },
+          {
+            "البند": "ملاحظات الإصدار",
+            "الرابط": "[ملاحظات الإصدار](https://www.datatable.online/en/document/changelog.html)"
+          },
+          {
+            "البند": "مستودع GitHub",
+            "الرابط": "[Kangaroo على GitHub](https://github.com/dbkangaroo/kangaroo)"
+          },
+          {
+            "البند": "شروط الترخيص",
+            "الرابط": "[اتفاقية ترخيص المستخدم النهائي](https://www.datatable.online/en/license/service-agreement.html)"
+          },
+          {
+            "البند": "سياسة الخصوصية",
+            "الرابط": "[سياسة الخصوصية](https://www.datatable.online/en/license/privacy-policy.html)"
+          }
+        ],
+        "note": "مثبّتات Windows x64 (وتتوفر عبر winget أيضًا)، وملف .dmg لنظام macOS x86-64، وملفات .deb و.rpm لنظام Linux x86-64، وحزم Arch. يصف دليل تثبيت macOS التطبيق بأنه غير موقّع؛ وأضافت ملاحظات الإصدار 9.7.1 توقيعات رقمية لنظام Windows."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "نظرة سريعة",
+        "columns": [
+          "البند",
+          "Kangaroo"
+        ],
+        "rows": [
+          {
+            "البند": "الإصدار",
+            "Kangaroo": "9.9.1 (بناء 9.9.1.1008، صدر في 6 أكتوبر 2026)"
+          },
+          {
+            "البند": "آخر تحديث",
+            "Kangaroo": "6 أكتوبر 2026"
+          },
+          {
+            "البند": "الترخيص",
+            "Kangaroo": "مملوك (اتفاقية ترخيص مستخدم نهائي خاصة)"
+          },
+          {
+            "البند": "المنصة",
+            "Kangaroo": "Windows وmacOS وLinux"
+          },
+          {
+            "البند": "الذكاء الاصطناعي",
+            "Kangaroo": "مساعد ذكاء اصطناعي عبر المزوّدين (تُذكر واجهات DeepSeek وGemini وClaude) وMCP وACP؛ لا يُذكر محرك محلي"
+          },
+          {
+            "البند": "السعر",
+            "Kangaroo": "مدفوع: من 19 دولارًا في السنة (قاعدة بيانات واحدة، غير تجاري) أو 99 دولارًا في السنة (تجاري)؛ صفحة الشراء، 22 ديسمبر 2026"
+          },
+          {
+            "البند": "المطوّر",
+            "Kangaroo": "Taozuhong (datatable.online)"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-kangaroo",
+        "title": "ماذا يفعل Kangaroo",
+        "content": [
+          "**Kangaroo عميل SQL مكتبي أصلي وأداة لإدارة قواعد البيانات، مكتوب بلغة Vala مع GTK وlibadwaita.** يقول الموقع إنه يركّز على الأداء وواجهة بسيطة.",
+          "تذكر قائمة الميزات عروضًا شبكية ونموذجية ونصية وخرائطية للبيانات، ومحرر SQL مع الإكمال التلقائي، ومنشئ SQL مرئيًا، ومصمّمات للجداول والعروض والإجراءات، ونماذج بيانات منطقية وفيزيائية مع الهندسة الأمامية، والاستيراد والتصدير (CSV وJSON وXML وMarkdown وHTML)، ومزامنة البنية والبيانات بين الاتصالات.",
+          "وتذكر أيضًا أنفاق SSH وSSL/TLS وأنفاق HTTP(S) أو WebSocket، وتجميع الاتصالات، ومشغّلات ODBC، وADBC مع Flight SQL منذ 9.9.1.",
+          "بحسب README، تُحدَّث الإصدارات والحزم شهريًا. وآخر إصدار مدرج هو 9.9.1 من أكتوبر 2026."
+        ]
+      },
+      "details": {
+        "id": "ai-and-providers",
+        "title": "الذكاء الاصطناعي والمزوّدون: واجهات سحابية مذكورة ونماذج محلية غير موثقة",
+        "content": [
+          "**ليس لدى Kangaroo نموذج خاص به؛ يستخدم مساعد الذكاء الاصطناعي المزوّد الذي تضبطه في التفضيلات.** تذكر قائمة الميزات text-to-SQL وتنسيق SQL وتصغيره وترجمة المخططات والملفات والتحليل والتشخيص ودردشة الذكاء الاصطناعي.",
+          "تذكر ملاحظات الإصدار دعم واجهات DeepSeek وGoogle Gemini وAnthropic Claude وسحب النماذج عبر توافق الواجهات وأدوات MCP وسجلّ MCP وACP. لم يجد PromptQuorum أي عبارة تفيد بأن محركًا محليًا مثل Ollama يعمل، ولم يجرّب أيًّا منها."
+        ],
+        "columns": [
+          "الإعداد",
+          "ما تقوله الوثائق"
+        ],
+        "rows": [
+          {
+            "الإعداد": "مساعد الذكاء الاصطناعي",
+            "ما تقوله الوثائق": "text-to-SQL وتنسيق SQL وترجمة المخططات والملفات والتحليل والتشخيص والدردشة"
+          },
+          {
+            "الإعداد": "المزوّدون المذكورون في ملاحظات الإصدار",
+            "ما تقوله الوثائق": "DeepSeek وواجهة Google Gemini وواجهة Anthropic Claude Messages"
+          },
+          {
+            "الإعداد": "الوكلاء والأدوات",
+            "ما تقوله الوثائق": "وكلاء وسجلّ Agent Client Protocol (ACP)؛ سجلّ وأدوات MCP (الإصدار 9.9.1)"
+          },
+          {
+            "الإعداد": "النماذج المحلية",
+            "ما تقوله الوثائق": "غير مذكورة في الوثائق التي قرأها PromptQuorum"
+          },
+          {
+            "الإعداد": "وجهة طلبات الذكاء الاصطناعي",
+            "ما تقوله الوثائق": "غير موصوفة: لا تذكر سياسة الخصوصية ميزة الذكاء الاصطناعي"
+          }
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "السعر والترخيص والخصوصية",
+        "content": [
+          "**Kangaroo برنامج مدفوع ومغلق المصدر.** يقول README في المستودع إن مشروع GitHub مخصص للتعريب وملاحظات المستخدمين فقط، ويحيل ملف LICENSE إلى اتفاقية ترخيص المستخدم النهائي."
+        ],
+        "items": [
+          "بحسب صفحة الشراء، تبدأ الاشتراكات غير التجارية من 19 دولارًا في السنة لإصدار بقاعدة بيانات واحدة ومن 49 دولارًا في السنة لإصدار Multiple؛ وتبدأ الاشتراكات التجارية من 99 و249 دولارًا. الأسعار بالدولار الأمريكي دون ضريبة القيمة المضافة وتشمل جهازًا واحدًا.",
+          "تعرض صفحة الشراء خيارات ربع سنوية وسنوية ودفعة واحدة ودائمة. وتقول إن ترخيص الدفعة الواحدة يشمل سنة من الترقيات وإن السلع الافتراضية غير قابلة للاسترداد.",
+          "تمنع اتفاقية ترخيص المستخدم النهائي الهندسة العكسية، وتقول إن الترخيص التجاري مطلوب بعد تقييم مدته 14 يومًا.",
+          "تقول سياسة الخصوصية إن بيانات الاستخدام المجهولة لا تُرسل إلا إذا فعّلت «Send Anonymous Usage Info» في التفضيلات. وعندئذ تشمل الإصدار ونظام التشغيل ودقة الشاشة واللغة الإقليمية والبلد بحسب عنوان IP وأسماء العمليات ومدة الاستخدام وتتبّع الأخطاء.",
+          "تقول السياسة إن النسخ الاحتياطية تبقى على حاسوبك وإنها لا تشارك البيانات مع شركات أخرى. وآخر تحديث لها في 2023، ولا تذكر ميزة الذكاء الاصطناعي.",
+          "لا تذكر السياسة ولا الاتفاقية عنوان شركة أو قانونًا واجب التطبيق، لذلك لا يُعرض بلد المقر."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Kangaroo مقابل البدائل",
+        "content": [
+          "هذه الأدوات الخاصة بالبيانات موجودة أيضًا في الدليل."
+        ],
+        "columns": [
+          "الأداة",
+          "اختره عندما",
+          "السعر"
+        ],
+        "rows": [
+          {
+            "الأداة": "Kangaroo",
+            "اختره عندما": "تريد عميلًا مكتبيًا أصليًا لثمانية محركات قواعد بيانات مع مساعد ذكاء اصطناعي",
+            "السعر": "ترخيص مدفوع"
+          },
+          {
+            "الأداة": "[Chat2DB](/ar/power-local-llm/chat2db-review)",
+            "اختره عندما": "تريد إصدار مجتمع مجانيًا ونموذج ذكاء اصطناعي من اختيارك",
+            "السعر": "مجاني جزئيًا"
+          },
+          {
+            "الأداة": "[Grist](/ar/power-local-llm/grist-review)",
+            "اختره عندما": "تريد جدول بيانات علائقيًا يمكنك استضافته بنفسك بدل عميل قواعد بيانات",
+            "السعر": "مجاني جزئيًا"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "الأسئلة الشائعة",
+        "faqs": [
+          {
+            "q": "هل Kangaroo مفتوح المصدر؟",
+            "a": "لا. يقول README على GitHub إن Kangaroo مشروع غير مفتوح المصدر وإن المستودع مخصص للتعريب وملاحظات المستخدمين فقط."
+          },
+          {
+            "q": "هل يستطيع Kangaroo استخدام نماذج ذكاء اصطناعي محلية؟",
+            "a": "تذكر الوثائق التي قرأها PromptQuorum واجهات DeepSeek وGoogle Gemini وAnthropic Claude، لا محركًا محليًا. ولم يجرّب PromptQuorum نماذج محلية."
+          },
+          {
+            "q": "ما قواعد البيانات التي يدعمها Kangaroo؟",
+            "a": "بحسب المشروع: MariaDB وMongoDB وMySQL وOracle وPostgreSQL وRedis وSQLite وSQL Server، إضافة إلى ADBC مع Flight SQL منذ الإصدار 9.9.1."
+          },
+          {
+            "q": "هل توجد نسخة مجانية؟",
+            "a": "لا تعرض صفحة الشراء سوى خطط مدفوعة. وتصف اتفاقية ترخيص المستخدم النهائي نسخة تجريبية وفترة تقييم مدتها 14 يومًا قبل الحاجة إلى ترخيص تجاري. ولم يثبّته PromptQuorum."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "الخلاصة",
+        "content": [
+          "يناسب Kangaroo مطوّري قواعد البيانات الذين يريدون عميلًا أصليًا لعدة محركات ومساعد ذكاء اصطناعي اختياريًا، ويقبلون ترخيصًا مدفوعًا ومغلق المصدر.",
+          "التحفظات: النماذج المحلية غير موثقة، وسياسة الخصوصية لا تذكر ميزة الذكاء الاصطناعي، ولا يُذكر عنوان شركة ولا بلد، ولم يجرّبه PromptQuorum عمليًا."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "المصادر",
+        "items": [
+          "[datatable.online](https://www.datatable.online/en/) — موقع المنتج والميزات والتنزيلات.",
+          "[صفحة الشراء](https://www.datatable.online/en/buy.html) — الخطط والأسعار.",
+          "[ملاحظات الإصدار](https://www.datatable.online/en/document/changelog.html) — الإصدار 9.9.1 وميزات الذكاء الاصطناعي.",
+          "[GitHub](https://github.com/dbkangaroo/kangaroo) — README والإصدارات.",
+          "[سياسة الخصوصية](https://www.datatable.online/en/license/privacy-policy.html) و[اتفاقية الترخيص](https://www.datatable.online/en/license/service-agreement.html) — شروط البيانات والترخيص."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "قراءات ذات صلة",
+        "items": [
+          "[مراجعة Chat2DB](/ar/power-local-llm/chat2db-review) — عميل قواعد بيانات بالذكاء الاصطناعي.",
+          "[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory) — مزيد من أدوات الذكاء الاصطناعي المحلي."
+        ]
+      }
+    }
+  },
+  ko: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/kangaroo-review-hero-ko.webp",
+    "title": "Kangaroo 리뷰: 데이터베이스 8종을 지원하는 AI SQL 클라이언트",
+    "seoTitle": "Kangaroo 리뷰: DB 8종 지원 AI SQL 클라이언트",
+    "intro": "Kangaroo는 MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite, SQL Server를 지원하는 유료 비공개 소스 데스크톱 SQL 클라이언트이며, 설정한 모델 제공업체를 통해 동작하는 AI 어시스턴트를 갖추었습니다. 이 리뷰는 다운로드, 가격, AI 제공업체, 개인정보 보호를 다룹니다.",
+    "metaDescription": "Kangaroo는 데이터베이스 8종을 지원하고 AI 어시스턴트를 갖춘 유료 데스크톱 SQL 클라이언트로 Windows, macOS, Linux 지원. 가격, AI, 개인정보를 확인했습니다.",
+    "twitterDescription": "Kangaroo 리뷰: 데이터베이스 8종을 지원하는 비공개 소스 데스크톱 SQL 클라이언트. text-to-SQL과 직접 설정한 제공업체의 AI 채팅, 유료 라이선스. 자료 확인, 직접 테스트 안 함.",
+    "audience": "여러 데이터베이스 엔진을 하나의 데스크톱 클라이언트로 다루고 AI 어시스턴트도 쓰고 싶으며, 유료 비공개 소스 라이선스를 받아들일 수 있는 개발자와 데이터베이스 관리자.",
+    "readTime": "5분 읽기",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "kangaroo review",
+    "targetKeywords": [
+      "kangaroo sql 클라이언트 리뷰",
+      "kangaroo 데이터베이스 도구",
+      "kangaroo ai sql 클라이언트",
+      "kangaroo datatable.online",
+      "데스크톱 sql 클라이언트 text to sql"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Kangaroo는 설정한 모델 제공업체를 AI 어시스턴트가 호출하는 유료 데스크톱 SQL 클라이언트이자 관리 도구입니다.** 프로젝트에 따르면 Windows, macOS, Linux에서 MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite, SQL Server를 지원합니다. 비공개 소스이며, GitHub 저장소에는 릴리스, 번역, 피드백만 있습니다. 이 리뷰는 웹사이트, 릴리스 노트, 정책 문서를 바탕으로 하며 직접 테스트하지 않았습니다.",
+    "quickAnswerTop": {
+      "ko": {
+        "question": "Kangaroo는 AI를 로컬에서 실행합니까?",
+        "answer": "문서에는 그런 설명이 없습니다. 릴리스 노트에는 DeepSeek, Google Gemini, Anthropic Claude API 지원과 MCP 및 Agent Client Protocol 에이전트가 나옵니다. PromptQuorum이 읽은 자료에는 로컬 모델 엔진이 언급되어 있지 않습니다.",
+        "bullets": [
+          "README에 따르면 Kangaroo는 오픈소스가 아니며 GitHub 저장소는 번역과 사용자 피드백 전용입니다.",
+          "구매 페이지에 따르면 비상업용 구독은 단일 데이터베이스 에디션 기준 연 19달러부터입니다.",
+          "개인정보 처리방침에 따르면 익명 사용 데이터는 환경설정에서 해당 옵션을 켠 경우에만 전송됩니다."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "빠른 답",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Kangaroo 받기",
+        "anchor": "get-it"
+      },
+      {
+        "label": "한눈에 보기",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "주요 기능",
+        "anchor": "what-is-kangaroo"
+      },
+      {
+        "label": "AI와 제공업체",
+        "anchor": "ai-and-providers"
+      },
+      {
+        "label": "가격, 라이선스, 개인정보",
+        "anchor": "privacy"
+      },
+      {
+        "label": "대안",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "자주 묻는 질문",
+        "anchor": "faq"
+      },
+      {
+        "label": "결론",
+        "anchor": "verdict"
+      },
+      {
+        "label": "출처",
+        "anchor": "sources"
+      },
+      {
+        "label": "관련 글",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "핵심 내용",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Kangaroo는 설정한 모델 제공업체와 대화하는 AI 어시스턴트를 갖춘, 데이터베이스 엔진 8종용 네이티브 데스크톱 SQL 클라이언트입니다."
+          },
+          {
+            "type": "plain-terms",
+            "text": "데이터베이스를 연결하고, SQL을 작성하거나 생성하고, 테이블과 데이터 모델을 설계하며, AI 어시스턴트에게 도움을 요청할 수 있습니다. AI 부분에는 제공업체가 필요합니다."
+          }
+        ],
+        "items": [
+          "프로젝트에 따르면 MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite, SQL Server를 지원하며, 버전 9.9.1부터 ADBC와 Flight SQL도 지원합니다.",
+          "기능 목록에는 text-to-SQL, SQL 서식 정리, 스키마와 파일 번역, 분석과 진단, AI 채팅이 나옵니다.",
+          "릴리스 노트에는 DeepSeek, Google Gemini, Anthropic Claude API 지원, MCP 도구, Agent Client Protocol 에이전트가 나옵니다.",
+          "기기당 라이선스 하나가 필요한 유료 소프트웨어이며, 최종 사용자 라이선스 계약에는 체험판과 상업용 라이선스가 필요해지기 전의 14일 평가 기간이 언급되어 있습니다.",
+          "비공개 소스이며 GitHub 저장소는 번역과 피드백 전용입니다."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Kangaroo 받기",
+        "content": [
+          "**프로젝트 웹사이트에서 Windows, macOS, Linux용 설치 파일을 내려받습니다. 파일은 GitHub Releases에 있습니다.** 라이선스는 구매 페이지에서 따로 구입합니다."
+        ],
+        "columns": [
+          "항목",
+          "링크"
+        ],
+        "rows": [
+          {
+            "항목": "웹사이트",
+            "링크": "[datatable.online](https://www.datatable.online/en/)"
+          },
+          {
+            "항목": "데스크톱 다운로드",
+            "링크": "[다운로드 페이지](https://www.datatable.online/en/download/)"
+          },
+          {
+            "항목": "가격과 라이선스",
+            "링크": "[구매 페이지](https://www.datatable.online/en/buy.html)"
+          },
+          {
+            "항목": "릴리스 노트",
+            "링크": "[릴리스 노트](https://www.datatable.online/en/document/changelog.html)"
+          },
+          {
+            "항목": "GitHub 저장소",
+            "링크": "[GitHub의 Kangaroo](https://github.com/dbkangaroo/kangaroo)"
+          },
+          {
+            "항목": "라이선스 조건",
+            "링크": "[최종 사용자 라이선스 계약](https://www.datatable.online/en/license/service-agreement.html)"
+          },
+          {
+            "항목": "개인정보 처리방침",
+            "링크": "[개인정보 처리방침](https://www.datatable.online/en/license/privacy-policy.html)"
+          }
+        ],
+        "note": "Windows x64 설치 파일(winget도 제공), macOS x86-64 .dmg, Linux x86-64 .deb와 .rpm, Arch 패키지. macOS 설치 가이드는 앱이 서명되지 않았다고 설명하며, 9.7.1 릴리스 노트에서 Windows용 디지털 서명이 추가되었습니다."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "한눈에 보기",
+        "columns": [
+          "항목",
+          "Kangaroo"
+        ],
+        "rows": [
+          {
+            "항목": "버전",
+            "Kangaroo": "9.9.1(빌드 9.9.1.1008, 2026년 10월 6일 출시)"
+          },
+          {
+            "항목": "최근 업데이트",
+            "Kangaroo": "2026년 10월 6일"
+          },
+          {
+            "항목": "라이선스",
+            "Kangaroo": "독점(자체 최종 사용자 라이선스 계약)"
+          },
+          {
+            "항목": "플랫폼",
+            "Kangaroo": "Windows, macOS, Linux"
+          },
+          {
+            "항목": "AI",
+            "Kangaroo": "제공업체를 통한 AI 어시스턴트(DeepSeek, Gemini, Claude API 언급), MCP, ACP. 로컬 엔진 언급 없음"
+          },
+          {
+            "항목": "가격",
+            "Kangaroo": "유료: 연 19달러부터(단일 데이터베이스, 비상업용), 상업용은 연 99달러부터. 구매 페이지, 2026년 12월 22일"
+          },
+          {
+            "항목": "개발자",
+            "Kangaroo": "Taozuhong(datatable.online)"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-kangaroo",
+        "title": "Kangaroo가 하는 일",
+        "content": [
+          "**Kangaroo는 GTK와 libadwaita를 사용해 Vala로 작성된 네이티브 데스크톱 SQL 클라이언트이자 데이터베이스 관리 도구입니다.** 웹사이트는 성능과 단순한 화면에 중점을 둔다고 설명합니다.",
+          "기능 목록에는 데이터의 그리드, 폼, 텍스트, 지도 보기, 자동 완성이 있는 SQL 편집기, 비주얼 SQL 빌더, 테이블·뷰·루틴 디자이너, 정방향 엔지니어링이 있는 논리·물리 데이터 모델, 가져오기와 내보내기(CSV, JSON, XML, Markdown, HTML), 연결 간 구조와 데이터 동기화가 나옵니다.",
+          "SSH 터널, SSL/TLS, HTTP(S) 또는 WebSocket 터널, 연결 그룹화, ODBC 드라이버, 9.9.1부터의 ADBC와 Flight SQL도 나옵니다.",
+          "README에 따르면 버전과 패키지는 매월 업데이트됩니다. 목록에 있는 최신 릴리스는 2026년 10월의 버전 9.9.1입니다."
+        ]
+      },
+      "details": {
+        "id": "ai-and-providers",
+        "title": "AI와 제공업체: 클라우드 API는 언급, 로컬 모델은 문서 없음",
+        "content": [
+          "**Kangaroo에는 자체 모델이 없으며, AI 어시스턴트는 환경설정에서 지정한 제공업체를 사용합니다.** 기능 목록에는 text-to-SQL, SQL 서식 정리와 압축, 스키마와 파일 번역, 분석과 진단, AI 채팅이 나옵니다.",
+          "릴리스 노트에는 DeepSeek, Google Gemini, Anthropic Claude API 지원, API 호환을 통한 모델 가져오기, MCP 도구, MCP 및 ACP 레지스트리가 나옵니다. PromptQuorum은 Ollama 같은 로컬 엔진이 동작한다는 설명을 찾지 못했고 직접 시험하지도 않았습니다."
+        ],
+        "columns": [
+          "설정",
+          "문서의 설명"
+        ],
+        "rows": [
+          {
+            "설정": "AI 어시스턴트",
+            "문서의 설명": "text-to-SQL, SQL 서식 정리, 스키마와 파일 번역, 분석과 진단, 채팅"
+          },
+          {
+            "설정": "릴리스 노트에 언급된 제공업체",
+            "문서의 설명": "DeepSeek, Google Gemini API, Anthropic Claude Messages API"
+          },
+          {
+            "설정": "에이전트와 도구",
+            "문서의 설명": "Agent Client Protocol(ACP) 에이전트와 레지스트리, MCP 레지스트리와 도구(버전 9.9.1)"
+          },
+          {
+            "설정": "로컬 모델",
+            "문서의 설명": "PromptQuorum이 읽은 문서에 언급 없음"
+          },
+          {
+            "설정": "AI 요청이 가는 곳",
+            "문서의 설명": "설명 없음: 개인정보 처리방침은 AI 기능을 언급하지 않습니다"
+          }
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "가격, 라이선스, 개인정보",
+        "content": [
+          "**Kangaroo는 유료 비공개 소스 소프트웨어입니다.** 저장소 README는 GitHub 프로젝트가 현지화와 사용자 피드백 전용이라고 밝히며, LICENSE 파일은 최종 사용자 라이선스 계약을 가리킵니다."
+        ],
+        "items": [
+          "구매 페이지에 따르면 비상업용 구독은 단일 데이터베이스 에디션이 연 19달러부터, Multiple 에디션이 연 49달러부터이고, 상업용은 99달러와 249달러부터입니다. 가격은 부가세 별도의 USD이며 기기 1대 기준입니다. 한국에서의 가격은 다를 수 있습니다.",
+          "구매 페이지에는 분기, 연간, 일회성, 영구 옵션이 있습니다. 일회성 라이선스에는 1년간의 업그레이드가 포함되며 가상 상품은 환불되지 않는다고 나와 있습니다.",
+          "최종 사용자 라이선스 계약은 리버스 엔지니어링을 금지하며, 14일 평가 후에는 상업용 라이선스가 필요하다고 밝힙니다.",
+          "개인정보 처리방침에 따르면 익명 사용 데이터는 환경설정에서 “Send Anonymous Usage Info”를 켠 경우에만 전송됩니다. 이 경우 버전, 운영체제, 화면 해상도, 로캘, IP 주소 기반 국가, 작업 이름, 사용 시간, 오류 스택 트레이스가 포함됩니다.",
+          "방침에 따르면 백업은 사용자의 컴퓨터에 남고 제3자 기업과 데이터를 공유하지 않습니다. 마지막 업데이트는 2023년이며 AI 기능은 언급하지 않습니다.",
+          "방침과 계약 모두 회사 주소나 준거법을 밝히지 않으므로 본사 소재국은 표시하지 않습니다."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Kangaroo와 대안",
+        "content": [
+          "이 데이터 도구들도 디렉터리에 있습니다."
+        ],
+        "columns": [
+          "도구",
+          "이럴 때 선택",
+          "가격"
+        ],
+        "rows": [
+          {
+            "도구": "Kangaroo",
+            "이럴 때 선택": "AI 어시스턴트가 있고 데이터베이스 엔진 8종을 지원하는 네이티브 데스크톱 클라이언트를 원할 때",
+            "가격": "유료 라이선스"
+          },
+          {
+            "도구": "[Chat2DB](/ko/power-local-llm/chat2db-review)",
+            "이럴 때 선택": "무료 커뮤니티 에디션과 직접 고른 AI 모델을 원할 때",
+            "가격": "프리미엄"
+          },
+          {
+            "도구": "[Grist](/ko/power-local-llm/grist-review)",
+            "이럴 때 선택": "데이터베이스 클라이언트 대신 직접 호스팅할 수 있는 관계형 스프레드시트를 원할 때",
+            "가격": "프리미엄"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "자주 묻는 질문",
+        "faqs": [
+          {
+            "q": "Kangaroo는 오픈소스입니까?",
+            "a": "아니요. GitHub README는 Kangaroo가 오픈소스가 아닌 프로젝트이며 저장소는 현지화와 사용자 피드백 전용이라고 밝힙니다."
+          },
+          {
+            "q": "Kangaroo에서 로컬 AI 모델을 쓸 수 있습니까?",
+            "a": "PromptQuorum이 읽은 문서에는 DeepSeek, Google Gemini, Anthropic Claude API가 나오며 로컬 엔진은 나오지 않습니다. PromptQuorum은 로컬 모델을 시험하지 않았습니다."
+          },
+          {
+            "q": "Kangaroo는 어떤 데이터베이스를 지원합니까?",
+            "a": "프로젝트에 따르면 MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite, SQL Server이며, 버전 9.9.1부터 ADBC와 Flight SQL도 지원합니다."
+          },
+          {
+            "q": "무료 버전이 있습니까?",
+            "a": "구매 페이지에는 유료 요금제만 나옵니다. 최종 사용자 라이선스 계약에는 체험판과 상업용 라이선스가 필요해지기 전의 14일 평가 기간이 언급되어 있습니다. PromptQuorum은 설치하지 않았습니다."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "결론",
+        "content": [
+          "Kangaroo는 여러 엔진을 지원하는 네이티브 클라이언트와 선택형 AI 어시스턴트를 원하고, 유료 비공개 소스 라이선스를 받아들일 수 있는 데이터베이스 개발자에게 맞습니다.",
+          "유의할 점은 로컬 모델 문서가 없고, 개인정보 처리방침이 AI 기능을 언급하지 않으며, 회사 주소와 국가가 나오지 않고, PromptQuorum이 직접 테스트하지 않았다는 것입니다."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "출처",
+        "items": [
+          "[datatable.online](https://www.datatable.online/en/) — 제품 사이트, 기능, 다운로드.",
+          "[구매 페이지](https://www.datatable.online/en/buy.html) — 요금제와 가격.",
+          "[릴리스 노트](https://www.datatable.online/en/document/changelog.html) — 버전 9.9.1과 AI 기능.",
+          "[GitHub](https://github.com/dbkangaroo/kangaroo) — README와 릴리스.",
+          "[개인정보 처리방침](https://www.datatable.online/en/license/privacy-policy.html)과 [라이선스 계약](https://www.datatable.online/en/license/service-agreement.html) — 데이터와 라이선스 조건."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "관련 글",
+        "items": [
+          "[Chat2DB 리뷰](/ko/power-local-llm/chat2db-review) — AI 데이터베이스 클라이언트.",
+          "[로컬 AI 앱 디렉터리](/ko/directory) — 더 많은 로컬 AI 도구."
+        ]
+      }
+    }
+  },
+}

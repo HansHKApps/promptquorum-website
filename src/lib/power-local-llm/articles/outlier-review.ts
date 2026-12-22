@@ -2,7 +2,8 @@
 // Slug: outlier-review
 // Facts verified 2026-12-10 against outlier.host (home, /privacy.html, /terms.html, /about/, /help/, /developers/) and github.com/Outlier-host/outlier-app-releases/releases.
 // Version 1.11.1020 (Mac, 2026-11-22); Windows 1.11.1022 (2026-12-14). Stale-project warning OFF. Not hands-on tested. HQ US (privacy page).
-// 2026-12-18: maker (Matthew Kerr) confirmed the review is accurate; Windows release, Pro sale price ($19.50 through 2026-12-31) and maker comment added.
+// 2026-12-18: maker (Matthew Kerr) confirmed the review is accurate; Windows release, Pro sale price and maker comment added.
+// 2026-12-22: maker correction by email: Pro $19.50 (50% off) ends 2026-12-24 (US Eastern); 2026-12-25 to 2027-01-31 it is 33% off with code NEWYEAR, $26.13; regular price $39 once. Homepage still showed $19.50 on 2026-12-22.
 // Windows facts: outlier.host homepage + /download/ + GitHub release v1.11.1022 (2026-12-14). Homepage and maker: only Nano and Lite on Windows, even with Pro.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -13,7 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-en.webp",
@@ -48,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Check your memory size before choosing a larger model.",
           "Leave web search and cloud models off for sensitive material."
         ],
-        "updatedDate": "2026-12-18"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -117,7 +118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Price: a free version with two small models, and a Pro licence paid once ($39; $19.50 through 31 December 2026).",
+          "Price: a free version with two small models, and a Pro licence paid once ($39; $19.50 through 24 December 2026, then $26.13 with code NEWYEAR through 31 January 2027).",
           "Platform: Macs with an M1 chip or newer and macOS 15 or later; Intel Macs are not supported. On Windows 10 22H2 or 11 (64-bit, AVX2) only the free Nano and Lite models run for now.",
           "Engine: models run on the device through MLX, Apple’s machine-learning framework.",
           "Maker: Kerr & Company LLC in Grand Rapids, Michigan, a one-person project.",
@@ -204,7 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Models and Price",
         "content": [
-          "**The free version needs no account; Pro costs $39 once, with no subscription, and can be active on up to three Macs. Through 31 December 2026 the maker offers it at 50% off, for $19.50.** The terms offer a 30-day refund. Free chats are limited to an 8K context, Pro on Mac to 128K. On Windows, only Nano and Lite are available for now, even with Pro."
+          "**The free version needs no account; Pro costs $39 once, with no subscription, and can be active on up to three Macs. Through 24 December 2026 (US Eastern time) the maker offers it at 50% off, for $19.50; from 25 December 2026 through 31 January 2027 it is 33% off with code NEWYEAR, for $26.13.** The terms offer a 30-day refund. Free chats are limited to an 8K context, Pro on Mac to 128K. On Windows, only Nano and Lite are available for now, even with Pro."
         ],
         "columns": [
           "Tier",
@@ -330,7 +331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "How much does Outlier Pro cost?",
-            "a": "$39 once, with no subscription. Through 31 December 2026 the maker offers it at 50% off, for $19.50."
+            "a": "$39 once, with no subscription. Through 24 December 2026 (US Eastern time) the maker offers it at 50% off, for $19.50; from 25 December 2026 through 31 January 2027 it is 33% off with code NEWYEAR, for $26.13."
           },
           {
             "q": "Can I use my own OpenAI or Anthropic key?",
@@ -384,7 +385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-de.webp",
@@ -419,7 +420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Prüfen Sie Ihren Arbeitsspeicher, bevor Sie ein größeres Modell wählen.",
           "Lassen Sie Websuche und Cloud-Modelle bei sensiblen Inhalten ausgeschaltet."
         ],
-        "updatedDate": "2026-12-18"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -488,7 +489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Preis: eine Gratisversion mit zwei kleinen Modellen und eine Pro-Lizenz als Einmalzahlung (39 US-Dollar; bis 31. Dezember 2026 für 19,50 US-Dollar).",
+          "Preis: eine Gratisversion mit zwei kleinen Modellen und eine Pro-Lizenz als Einmalzahlung (39 US-Dollar; bis 24. Dezember 2026 für 19,50 US-Dollar, danach bis 31. Januar 2027 für 26,13 US-Dollar mit dem Code NEWYEAR).",
           "Plattform: Macs ab M1-Chip mit macOS 15 oder neuer; Intel-Macs werden nicht unterstützt. Unter Windows 10 22H2 oder 11 (64 Bit, AVX2) laufen vorerst nur die Gratis-Modelle Nano und Lite.",
           "Engine: Die Modelle laufen über MLX, Apples Framework für maschinelles Lernen, auf dem Gerät.",
           "Anbieter: Kerr & Company LLC in Grand Rapids, Michigan, ein Ein-Personen-Projekt.",
@@ -575,7 +576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modelle und Preis",
         "content": [
-          "**Die Gratisversion braucht kein Konto; Pro kostet einmalig 39 US-Dollar ohne Abo und lässt sich auf bis zu drei Macs aktivieren. Bis zum 31. Dezember 2026 bietet der Anbieter Pro mit 50 % Rabatt für 19,50 US-Dollar an.** Die Nutzungsbedingungen sehen eine Rückerstattung innerhalb von 30 Tagen vor. Gratis-Chats sind auf 8K Kontext begrenzt, Pro am Mac auf 128K. Unter Windows sind vorerst nur Nano und Lite verfügbar, auch mit Pro."
+          "**Die Gratisversion braucht kein Konto; Pro kostet einmalig 39 US-Dollar ohne Abo und lässt sich auf bis zu drei Macs aktivieren. Bis zum 24. Dezember 2026 (US-Ostküstenzeit) bietet der Anbieter Pro mit 50 % Rabatt für 19,50 US-Dollar an; vom 25. Dezember 2026 bis zum 31. Januar 2027 gibt es mit dem Code NEWYEAR 33 % Rabatt, also 26,13 US-Dollar.** Die Nutzungsbedingungen sehen eine Rückerstattung innerhalb von 30 Tagen vor. Gratis-Chats sind auf 8K Kontext begrenzt, Pro am Mac auf 128K. Unter Windows sind vorerst nur Nano und Lite verfügbar, auch mit Pro."
         ],
         "columns": [
           "Stufe",
@@ -701,7 +702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Was kostet Outlier Pro?",
-            "a": "Einmalig 39 US-Dollar, ohne Abo. Bis zum 31. Dezember 2026 bietet der Anbieter Pro mit 50 % Rabatt für 19,50 US-Dollar an."
+            "a": "Einmalig 39 US-Dollar, ohne Abo. Bis zum 24. Dezember 2026 (US-Ostküstenzeit) bietet der Anbieter Pro mit 50 % Rabatt für 19,50 US-Dollar an; vom 25. Dezember 2026 bis zum 31. Januar 2027 gibt es mit dem Code NEWYEAR 33 % Rabatt, also 26,13 US-Dollar."
           },
           {
             "q": "Kann ich meinen eigenen OpenAI- oder Anthropic-Schlüssel nutzen?",
@@ -755,7 +756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-es.webp",
@@ -790,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Revisa cuánta memoria tienes antes de elegir un modelo mayor.",
           "Deja desactivadas la búsqueda web y la nube con material sensible."
         ],
-        "updatedDate": "2026-12-18"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -859,7 +860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Precio: versión gratis con dos modelos pequeños y licencia Pro de pago único (39 dólares; 19,50 dólares hasta el 31 de diciembre de 2026).",
+          "Precio: versión gratis con dos modelos pequeños y licencia Pro de pago único (39 dólares; 19,50 dólares hasta el 24 de diciembre de 2026 y 26,13 dólares con el código NEWYEAR hasta el 31 de enero de 2027).",
           "Plataforma: Mac con chip M1 o posterior y macOS 15 o superior; los Mac con Intel no son compatibles. En Windows 10 22H2 u 11 (64 bits, AVX2) por ahora solo se ejecutan los modelos gratuitos Nano y Lite.",
           "Motor: los modelos se ejecutan en el equipo con MLX, el framework de aprendizaje automático de Apple.",
           "Desarrollador: Kerr & Company LLC, en Grand Rapids (Michigan), un proyecto de una sola persona.",
@@ -946,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modelos y precio",
         "content": [
-          "**La versión gratis no requiere cuenta; Pro cuesta 39 dólares una sola vez, sin suscripción, y puede estar activa en hasta tres Mac. Hasta el 31 de diciembre de 2026 el desarrollador lo ofrece con un 50 % de descuento, por 19,50 dólares.** Las condiciones prevén reembolso en 30 días. Los chats gratis tienen un contexto de 8K y los de Pro en Mac, de 128K. En Windows, por ahora solo están disponibles Nano y Lite, incluso con Pro."
+          "**La versión gratis no requiere cuenta; Pro cuesta 39 dólares una sola vez, sin suscripción, y puede estar activa en hasta tres Mac. Hasta el 24 de diciembre de 2026 (hora del este de EE. UU.) el desarrollador lo ofrece con un 50 % de descuento, por 19,50 dólares; del 25 de diciembre de 2026 al 31 de enero de 2027, con el código NEWYEAR, tiene un 33 % de descuento, por 26,13 dólares.** Las condiciones prevén reembolso en 30 días. Los chats gratis tienen un contexto de 8K y los de Pro en Mac, de 128K. En Windows, por ahora solo están disponibles Nano y Lite, incluso con Pro."
         ],
         "columns": [
           "Nivel",
@@ -1072,7 +1073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Cuánto cuesta Outlier Pro?",
-            "a": "39 dólares una sola vez, sin suscripción. Hasta el 31 de diciembre de 2026 el desarrollador lo ofrece con un 50 % de descuento, por 19,50 dólares."
+            "a": "39 dólares una sola vez, sin suscripción. Hasta el 24 de diciembre de 2026 (hora del este de EE. UU.) el desarrollador lo ofrece con un 50 % de descuento, por 19,50 dólares; del 25 de diciembre de 2026 al 31 de enero de 2027, con el código NEWYEAR, tiene un 33 % de descuento, por 26,13 dólares."
           },
           {
             "q": "¿Puedo usar mi propia clave de OpenAI o Anthropic?",
@@ -1126,7 +1127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-fr.webp",
@@ -1161,7 +1162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Vérifiez votre mémoire avant de choisir un modèle plus grand.",
           "Laissez la recherche web et le cloud désactivés pour les contenus sensibles."
         ],
-        "updatedDate": "2026-12-18"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -1230,7 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Prix : une version gratuite avec deux petits modèles, et une licence Pro payée une seule fois (39 dollars ; 19,50 dollars jusqu’au 31 décembre 2026).",
+          "Prix : une version gratuite avec deux petits modèles, et une licence Pro payée une seule fois (39 dollars ; 19,50 dollars jusqu’au 24 décembre 2026, puis 26,13 dollars avec le code NEWYEAR jusqu’au 31 janvier 2027).",
           "Plateforme : Mac avec puce M1 ou plus récente sous macOS 15 ou ultérieur ; les Mac Intel ne sont pas pris en charge. Sous Windows 10 22H2 ou 11 (64 bits, AVX2), seuls les modèles gratuits Nano et Lite tournent pour l’instant.",
           "Moteur : les modèles tournent sur l’appareil avec MLX, le framework d’apprentissage automatique d’Apple.",
           "Éditeur : Kerr & Company LLC à Grand Rapids (Michigan), projet d’une seule personne.",
@@ -1317,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modèles et prix",
         "content": [
-          "**La version gratuite ne demande pas de compte ; Pro coûte 39 dollars une seule fois, sans abonnement, et peut être activé sur trois Mac au maximum. Jusqu’au 31 décembre 2026, l’éditeur le propose à moitié prix, soit 19,50 dollars.** Les conditions prévoient un remboursement sous 30 jours. Le contexte est limité à 8K en gratuit et 128K en Pro sur Mac. Sous Windows, seuls Nano et Lite sont disponibles pour l’instant, même avec Pro."
+          "**La version gratuite ne demande pas de compte ; Pro coûte 39 dollars une seule fois, sans abonnement, et peut être activé sur trois Mac au maximum. Jusqu’au 24 décembre 2026 (heure de la côte Est des États-Unis), l’éditeur le propose à moitié prix, soit 19,50 dollars ; du 25 décembre 2026 au 31 janvier 2027, il propose 33 % de réduction avec le code NEWYEAR, soit 26,13 dollars.** Les conditions prévoient un remboursement sous 30 jours. Le contexte est limité à 8K en gratuit et 128K en Pro sur Mac. Sous Windows, seuls Nano et Lite sont disponibles pour l’instant, même avec Pro."
         ],
         "columns": [
           "Niveau",
@@ -1443,7 +1444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Combien coûte Outlier Pro ?",
-            "a": "39 dollars une seule fois, sans abonnement. Jusqu’au 31 décembre 2026, l’éditeur le propose à moitié prix, soit 19,50 dollars."
+            "a": "39 dollars une seule fois, sans abonnement. Jusqu’au 24 décembre 2026 (heure de la côte Est des États-Unis), l’éditeur le propose à moitié prix, soit 19,50 dollars ; du 25 décembre 2026 au 31 janvier 2027, il propose 33 % de réduction avec le code NEWYEAR, soit 26,13 dollars."
           },
           {
             "q": "Puis-je utiliser ma clé OpenAI ou Anthropic ?",
@@ -1497,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-ja.webp",
@@ -1532,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "大きなモデルを選ぶ前にメモリ容量を確認してください。",
           "機密情報を扱うときはウェブ検索とクラウドモデルをオフにしてください。"
         ],
-        "updatedDate": "2026-12-18"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -1601,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "価格：小型モデル2種が使える無料版と、買い切りのProライセンスがあります（39ドル。2026年12月31日までは19.50ドル）。",
+          "価格：小型モデル2種が使える無料版と、買い切りのProライセンスがあります（39ドル。2026年12月24日までは19.50ドル、その後2027年1月31日まではコードNEWYEARで26.13ドル）。",
           "対応環境：M1以降のチップとmacOS 15以降。Intel Macは非対応です。Windows 10 22H2または11（64ビット、AVX2対応）では、当面は無料のNanoとLiteのみ動作します。",
           "エンジン：Appleの機械学習フレームワークMLXで、モデルは端末内で動きます。",
           "開発元：米ミシガン州グランドラピッズのKerr & Company LLC。個人開発のプロジェクトです。",
@@ -1688,7 +1689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "モデルと価格",
         "content": [
-          "**無料版はアカウント不要です。Proは39ドルの買い切りでサブスクリプションはなく、最大3台のMacで有効化できます。開発元は2026年12月31日まで50％オフの19.50ドルで提供しています。** 利用規約には30日間の返金が定められています。コンテキストは無料版が8K、MacのProが128Kです。Windowsでは当面、Proでも利用できるのはNanoとLiteのみです。"
+          "**無料版はアカウント不要です。Proは39ドルの買い切りでサブスクリプションはなく、最大3台のMacで有効化できます。開発元は2026年12月24日（米国東部時間）まで50％オフの19.50ドルで、2026年12月25日から2027年1月31日まではコードNEWYEARで33％オフの26.13ドルで提供しています。** 利用規約には30日間の返金が定められています。コンテキストは無料版が8K、MacのProが128Kです。Windowsでは当面、Proでも利用できるのはNanoとLiteのみです。"
         ],
         "columns": [
           "区分",
@@ -1814,7 +1815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Outlier Proはいくらですか？",
-            "a": "39ドルの買い切りで、サブスクリプションはありません。開発元は2026年12月31日まで50％オフの19.50ドルで提供しています。"
+            "a": "39ドルの買い切りで、サブスクリプションはありません。開発元は2026年12月24日（米国東部時間）まで50％オフの19.50ドルで、2026年12月25日から2027年1月31日まではコードNEWYEARで33％オフの26.13ドルで提供しています。"
           },
           {
             "q": "自分のOpenAIやAnthropicのキーは使えますか？",
@@ -1868,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-pt.webp",
@@ -1903,7 +1904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Confira a memória do seu Mac antes de escolher um modelo maior.",
           "Deixe a busca na web e a nuvem desligadas para material sensível."
         ],
-        "updatedDate": "2026-12-18"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -1972,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Preço: versão grátis com dois modelos pequenos e licença Pro com pagamento único (US$ 39; US$ 19,50 até 31 de dezembro de 2026).",
+          "Preço: versão grátis com dois modelos pequenos e licença Pro com pagamento único (US$ 39; US$ 19,50 até 24 de dezembro de 2026 e US$ 26,13 com o código NEWYEAR até 31 de janeiro de 2027).",
           "Plataforma: Macs com chip M1 ou mais novo e macOS 15 ou superior; Macs com Intel não são compatíveis. No Windows 10 22H2 ou 11 (64 bits, AVX2), por enquanto só rodam os modelos grátis Nano e Lite.",
           "Motor: os modelos rodam no dispositivo com MLX, o framework de aprendizado de máquina da Apple.",
           "Desenvolvedor: Kerr & Company LLC, em Grand Rapids (Michigan), projeto de uma só pessoa.",
@@ -2059,7 +2060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modelos e preço",
         "content": [
-          "**A versão grátis não exige conta; o Pro custa US$ 39 uma única vez, sem assinatura, e pode ficar ativo em até três Macs. Até 31 de dezembro de 2026, o desenvolvedor o oferece com 50% de desconto, por US$ 19,50.** Os termos preveem reembolso em 30 dias. O contexto é limitado a 8K na versão grátis e 128K no Pro para Mac. No Windows, por enquanto só Nano e Lite estão disponíveis, mesmo com o Pro."
+          "**A versão grátis não exige conta; o Pro custa US$ 39 uma única vez, sem assinatura, e pode ficar ativo em até três Macs. Até 24 de dezembro de 2026 (horário do leste dos EUA), o desenvolvedor o oferece com 50% de desconto, por US$ 19,50; de 25 de dezembro de 2026 a 31 de janeiro de 2027, com o código NEWYEAR, o desconto é de 33%, por US$ 26,13.** Os termos preveem reembolso em 30 dias. O contexto é limitado a 8K na versão grátis e 128K no Pro para Mac. No Windows, por enquanto só Nano e Lite estão disponíveis, mesmo com o Pro."
         ],
         "columns": [
           "Nível",
@@ -2185,7 +2186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quanto custa o Outlier Pro?",
-            "a": "US$ 39 uma única vez, sem assinatura. Até 31 de dezembro de 2026, o desenvolvedor o oferece com 50% de desconto, por US$ 19,50."
+            "a": "US$ 39 uma única vez, sem assinatura. Até 24 de dezembro de 2026 (horário do leste dos EUA), o desenvolvedor o oferece com 50% de desconto, por US$ 19,50; de 25 de dezembro de 2026 a 31 de janeiro de 2027, com o código NEWYEAR, o desconto é de 33%, por US$ 26,13."
           },
           {
             "q": "Posso usar minha própria chave da OpenAI ou da Anthropic?",
@@ -2239,7 +2240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-ar.webp",
@@ -2274,7 +2275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تحقق من حجم الذاكرة قبل اختيار نموذج أكبر.",
           "أبقِ البحث على الويب والنماذج السحابية متوقفة مع المحتوى الحساس."
         ],
-        "updatedDate": "2026-12-18"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -2343,7 +2344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "السعر: نسخة مجانية بنموذجين صغيرين، ورخصة Pro تُدفع مرة واحدة (39 دولارًا، و19.50 دولارًا حتى 31 ديسمبر 2026).",
+          "السعر: نسخة مجانية بنموذجين صغيرين، ورخصة Pro تُدفع مرة واحدة (39 دولارًا، و19.50 دولارًا حتى 24 ديسمبر 2026، ثم 26.13 دولارًا بالرمز NEWYEAR حتى 31 يناير 2027).",
           "المنصة: أجهزة Mac بشريحة M1 أو أحدث ونظام macOS 15 أو أحدث، ولا تُدعم أجهزة Intel. وعلى Windows 10 22H2 أو 11 (64 بت مع AVX2) يعمل حاليًا النموذجان المجانيان Nano وLite فقط.",
           "المحرك: تعمل النماذج على الجهاز عبر MLX، إطار تعلّم الآلة من Apple.",
           "المطوّر: شركة Kerr & Company LLC في غراند رابيدز بولاية ميشيغان، وهو مشروع شخص واحد.",
@@ -2430,7 +2431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "النماذج والسعر",
         "content": [
-          "**النسخة المجانية لا تتطلب حسابًا، ونسخة Pro بسعر 39 دولارًا تُدفع مرة واحدة دون اشتراك، ويمكن تفعيلها على ثلاثة أجهزة Mac. وحتى 31 ديسمبر 2026 يعرضها المطوّر بخصم 50% مقابل 19.50 دولارًا.** تنص الشروط على استرداد خلال 30 يومًا. السياق محدود بـ 8K في المجانية و128K في Pro على Mac. وعلى Windows يتوفر حاليًا Nano وLite فقط، حتى مع Pro."
+          "**النسخة المجانية لا تتطلب حسابًا، ونسخة Pro بسعر 39 دولارًا تُدفع مرة واحدة دون اشتراك، ويمكن تفعيلها على ثلاثة أجهزة Mac. وحتى 24 ديسمبر 2026 (بتوقيت شرق الولايات المتحدة) يعرضها المطوّر بخصم 50% مقابل 19.50 دولارًا، ومن 25 ديسمبر 2026 حتى 31 يناير 2027 بخصم 33% مقابل 26.13 دولارًا باستخدام الرمز NEWYEAR.** تنص الشروط على استرداد خلال 30 يومًا. السياق محدود بـ 8K في المجانية و128K في Pro على Mac. وعلى Windows يتوفر حاليًا Nano وLite فقط، حتى مع Pro."
         ],
         "columns": [
           "الفئة",
@@ -2556,7 +2557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "كم تكلفة Outlier Pro؟",
-            "a": "39 دولارًا تُدفع مرة واحدة دون اشتراك. وحتى 31 ديسمبر 2026 يعرضها المطوّر بخصم 50% مقابل 19.50 دولارًا."
+            "a": "39 دولارًا تُدفع مرة واحدة دون اشتراك. وحتى 24 ديسمبر 2026 (بتوقيت شرق الولايات المتحدة) يعرضها المطوّر بخصم 50% مقابل 19.50 دولارًا، ومن 25 ديسمبر 2026 حتى 31 يناير 2027 بخصم 33% مقابل 26.13 دولارًا باستخدام الرمز NEWYEAR."
           },
           {
             "q": "هل يمكنني استخدام مفتاح OpenAI أو Anthropic الخاص بي؟",
@@ -2610,7 +2611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-zh.webp",
@@ -2645,7 +2646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "选择更大的模型前先确认内存容量。",
           "处理敏感内容时关闭网页搜索和云端模型。"
         ],
-        "updatedDate": "2026-12-18"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -2714,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "价格：免费版包含两个小模型，Pro 许可证一次性付费（39 美元；2026 年 12 月 31 日前为 19.50 美元）。",
+          "价格：免费版包含两个小模型，Pro 许可证一次性付费（39 美元；2026 年 12 月 24 日前为 19.50 美元，之后至 2027 年 1 月 31 日使用代码 NEWYEAR 为 26.13 美元）。",
           "平台：M1 或更新芯片、macOS 15 或更高版本；不支持 Intel Mac。在 Windows 10 22H2 或 11（64 位，支持 AVX2）上，目前只能运行免费的 Nano 和 Lite。",
           "引擎：模型通过苹果的机器学习框架 MLX 在设备上运行。",
           "开发者：位于美国密歇根州大急流城的 Kerr & Company LLC，为单人项目。",
@@ -2801,7 +2802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "模型与价格",
         "content": [
-          "**免费版无需账户；Pro 版一次性支付 39 美元，无订阅，最多可在三台 Mac 上激活。开发者在 2026 年 12 月 31 日前提供五折优惠，价格为 19.50 美元。** 条款规定 30 天内可退款。免费版上下文上限为 8K，Mac 上的 Pro 版为 128K。在 Windows 上目前只有 Nano 和 Lite 可用，即使购买 Pro 也一样。"
+          "**免费版无需账户；Pro 版一次性支付 39 美元，无订阅，最多可在三台 Mac 上激活。开发者在 2026 年 12 月 24 日（美国东部时间）前提供五折优惠，价格为 19.50 美元；2026 年 12 月 25 日至 2027 年 1 月 31 日使用代码 NEWYEAR 可享 33% 折扣，价格为 26.13 美元。** 条款规定 30 天内可退款。免费版上下文上限为 8K，Mac 上的 Pro 版为 128K。在 Windows 上目前只有 Nano 和 Lite 可用，即使购买 Pro 也一样。"
         ],
         "columns": [
           "档位",
@@ -2927,7 +2928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Outlier Pro 多少钱？",
-            "a": "一次性 39 美元，无订阅。开发者在 2026 年 12 月 31 日前提供五折优惠，价格为 19.50 美元。"
+            "a": "一次性 39 美元，无订阅。开发者在 2026 年 12 月 24 日（美国东部时间）前提供五折优惠，价格为 19.50 美元；2026 年 12 月 25 日至 2027 年 1 月 31 日使用代码 NEWYEAR 可享 33% 折扣，价格为 26.13 美元。"
           },
           {
             "q": "可以使用自己的 OpenAI 或 Anthropic 密钥吗？",
@@ -2981,7 +2982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-ko.webp",
@@ -3016,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "더 큰 모델을 고르기 전에 메모리 용량을 확인하십시오.",
           "민감한 자료를 다룰 때는 웹 검색과 클라우드 모델을 꺼 두십시오."
         ],
-        "updatedDate": "2026-12-18"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -3085,7 +3086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "가격: 작은 모델 두 개를 쓰는 무료 버전과 1회 결제 Pro 라이선스가 있습니다(39달러, 2026년 12월 31일까지 19.50달러).",
+          "가격: 작은 모델 두 개를 쓰는 무료 버전과 1회 결제 Pro 라이선스가 있습니다(39달러, 2026년 12월 24일까지 19.50달러, 이후 2027년 1월 31일까지 NEWYEAR 코드로 26.13달러).",
           "플랫폼: M1 이상 칩과 macOS 15 이상이 필요하며 Intel Mac은 지원하지 않습니다. Windows 10 22H2 또는 11(64비트, AVX2)에서는 당분간 무료 모델인 Nano와 Lite만 실행됩니다.",
           "엔진: 모델은 Apple의 머신러닝 프레임워크 MLX로 기기에서 실행됩니다.",
           "개발사: 미국 미시간주 그랜드래피즈의 Kerr & Company LLC이며 1인 프로젝트입니다.",
@@ -3172,7 +3173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "모델과 가격",
         "content": [
-          "**무료 버전은 계정이 필요 없습니다. Pro는 39달러를 한 번 결제하며 구독이 없고 Mac 세 대까지 활성화할 수 있습니다. 개발사는 2026년 12월 31일까지 50% 할인된 19.50달러에 제공합니다.** 약관에는 30일 환불이 명시되어 있습니다. 컨텍스트는 무료 8K, Mac의 Pro 128K입니다. Windows에서는 당분간 Pro를 써도 Nano와 Lite만 사용할 수 있습니다."
+          "**무료 버전은 계정이 필요 없습니다. Pro는 39달러를 한 번 결제하며 구독이 없고 Mac 세 대까지 활성화할 수 있습니다. 개발사는 2026년 12월 24일(미국 동부 시간)까지 50% 할인된 19.50달러에, 2026년 12월 25일부터 2027년 1월 31일까지는 NEWYEAR 코드로 33% 할인된 26.13달러에 제공합니다.** 약관에는 30일 환불이 명시되어 있습니다. 컨텍스트는 무료 8K, Mac의 Pro 128K입니다. Windows에서는 당분간 Pro를 써도 Nano와 Lite만 사용할 수 있습니다."
         ],
         "columns": [
           "등급",
@@ -3298,7 +3299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Outlier Pro는 얼마입니까?",
-            "a": "39달러를 한 번 결제하며 구독이 없습니다. 개발사는 2026년 12월 31일까지 50% 할인된 19.50달러에 제공합니다."
+            "a": "39달러를 한 번 결제하며 구독이 없습니다. 개발사는 2026년 12월 24일(미국 동부 시간)까지 50% 할인된 19.50달러에, 2026년 12월 25일부터 2027년 1월 31일까지는 NEWYEAR 코드로 33% 할인된 26.13달러에 제공합니다."
           },
           {
             "q": "내 OpenAI나 Anthropic 키를 사용할 수 있습니까?",

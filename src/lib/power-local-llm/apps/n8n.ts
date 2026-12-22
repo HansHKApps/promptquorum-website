@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   engine: 'external',
   license: 'Sustainable Use License (fair-code)',
   price: 'freemium',
-  hardware: null, // left null — not documented against a primary source: n8n's own hosting docs pages (docs.n8n.io/hosting/...) returned 404s during this research (site restructured); numerous third-party hosting guides consistently cite "2 CPU cores, 2GB RAM" as n8n's documented minimum, but this could not be verified directly against n8n's own docs or GitHub repo, checked 2026-09-13
+  hardware: null, // left null — n8n's own docs state no general self-hosting minimum: the old docs.n8n.io hosting paths now redirect to docs.n8n.io/deploy/host-n8n/..., and the only sizing table there (memory 320 MB - 2 GB, "illustrative only") sits on the OEM-integration prerequisites page, not a self-hosting guide; third-party hosting guides cite "2 CPU cores, 2GB RAM" but that is not n8n's own statement, re-checked 2026-12-22
   stars: 214008, // github.com/n8n-io/n8n, verified via GitHub API 2026-12-13
   addedDate: '2026-09-05',
   status: 'listed',
