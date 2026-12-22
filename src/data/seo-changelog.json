@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -125445,6 +125445,85 @@
     ],
     "reason": "Year removed from H1 and FAQ heading; static list of all tools",
     "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "ea9bffb2-b2b6-4389-89bc-ffd8fdaea85d",
+    "slug": "power-local-llm/on-device-llm-review",
+    "date": "2026-12-22T06:35:26.701Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "On Device LLM review: free, closed-source Android chat app that says it runs open-weight models offline, with GGUF import and an optional local API.",
+        "new": "On Device LLM review: free Android app (com.ondevicellm), no public source code found, says it runs models offline. Licences, languages, how to check it."
+      }
+    ],
+    "queries": [
+      "on device llm android",
+      "ondevicellm",
+      "on-device llm",
+      "private llm android",
+      "on device llm apk"
+    ],
+    "baseline": {
+      "position": 16.39,
+      "impressions": 125,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-25..2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6552f680-b4f9-4a06-8c65-ae0f6e06f79c",
+    "slug": "balcony-solar/balcony-solar-payback-worth-it",
+    "date": "2026-12-22T06:23:35.984Z",
+    "fields": [
+      {
+        "field": "seoTitle+metaDescription+leadAnswerBlock+priceTrend (9 locales)",
+        "old": "meta 140-215 chars, lead 113 words, OPIS 0.108 Sept 22",
+        "new": "meta in budget, lead 42-52 words, OPIS 0.109 Dec 15"
+      }
+    ],
+    "queries": [
+      "balkonkraftwerk preisanstieg 2026",
+      "balkonkraftwerk 2026"
+    ],
+    "baseline": {
+      "position": 41,
+      "impressions": 21,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-25..2026-12-22 (EN page, 28d; DE queries 90d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "135ff063-7ef1-4156-97d1-f538c699b08f",
+    "slug": "/power-local-llm/linkwarden-review",
+    "date": "2026-12-22T06:14:02.768Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "5 FAQs",
+        "new": "9 FAQs"
+      }
+    ],
+    "reason": "Full refresh 2026-12-22: 4 new FAQs (MCP, login pages, SSO, memory), Linkding row, release 2.17.0 facts; title and meta unchanged",
+    "queries": [
+      "linkwarden",
+      "linkwarden ai",
+      "linkwarden mcp",
+      "what is linkwarden",
+      "linkwarden github"
+    ],
+    "baseline": {
+      "position": 19.45,
+      "impressions": 573,
+      "clicks": 1,
+      "ctr": 0.0017452006980802793,
+      "period": "28d 2026-11-25 to 2026-12-22 (EN page)"
+    },
     "deployedAt": null
   }
 ]

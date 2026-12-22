@@ -81,7 +81,13 @@ import { article as a_llm_radar_review } from './articles/llm-radar-review'
 import { article as a_docsgpt_review } from './articles/docsgpt-review'
 import { article as a_notely_voice_review } from './articles/notely-voice-review'
 import { article as a_voiceink_review } from './articles/voiceink-review'
+import { article as a_macparakeet_review } from './articles/macparakeet-review'
+import { article as a_murmure_review } from './articles/murmure-review'
+import { article as a_voicetypr_review } from './articles/voicetypr-review'
 import { article as a_affine_review } from './articles/affine-review'
+import { article as a_grist_review } from './articles/grist-review'
+import { article as a_chat2db_review } from './articles/chat2db-review'
+import { article as a_pinokio_review } from './articles/pinokio-review'
 import { article as a_deepchat_review } from './articles/deepchat-review'
 import { article as a_open_notebook_review } from './articles/open-notebook-review'
 import { article as a_kotaemon_review } from './articles/kotaemon-review'
@@ -929,7 +935,13 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'docsgpt-review': a_docsgpt_review,
   'notely-voice-review': a_notely_voice_review,
   'voiceink-review': a_voiceink_review,
+  'macparakeet-review': a_macparakeet_review,
+  'murmure-review': a_murmure_review,
+  'voicetypr-review': a_voicetypr_review,
   'affine-review': a_affine_review,
+  'grist-review': a_grist_review,
+  'chat2db-review': a_chat2db_review,
+  'pinokio-review': a_pinokio_review,
   'deepchat-review': a_deepchat_review,
   'open-notebook-review': a_open_notebook_review,
   'kotaemon-review': a_kotaemon_review,

@@ -185,7 +185,13 @@ import { app as app_llm_radar } from './apps/llm-radar'
 import { app as app_docsgpt } from './apps/docsgpt'
 import { app as app_notely_voice } from './apps/notely-voice'
 import { app as app_voiceink } from './apps/voiceink'
+import { app as app_macparakeet } from './apps/macparakeet'
+import { app as app_murmure } from './apps/murmure'
+import { app as app_voicetypr } from './apps/voicetypr'
 import { app as app_affine } from './apps/affine'
+import { app as app_grist } from './apps/grist'
+import { app as app_chat2db } from './apps/chat2db'
+import { app as app_pinokio } from './apps/pinokio'
 import { app as app_deepchat } from './apps/deepchat'
 import { app as app_open_notebook } from './apps/open-notebook'
 import { app as app_kotaemon } from './apps/kotaemon'
@@ -906,7 +912,13 @@ export const localAiApps: ToolRecord[] = [
   app_docsgpt,
   app_notely_voice,
   app_voiceink,
+  app_macparakeet,
+  app_murmure,
+  app_voicetypr,
   app_affine,
+  app_grist,
+  app_chat2db,
+  app_pinokio,
   app_deepchat,
   app_open_notebook,
   app_kotaemon,

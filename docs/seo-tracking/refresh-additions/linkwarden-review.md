@@ -1,0 +1,287 @@
+
+## 2026-12-22 (vs origin/main)
+- Linkwarden is an open-source (AGPL-3.0) bookmark manager from [Linkwarden Inc.](https://linkwarden.app) that saves a copy of every page you bookmark and can tag links automatically with an AI model you configure, either a local Ollama model or a cloud provider. You can host it yourself with Docker o
+- **Linkwarden (version 2.17.0, released on 10 November 2026) is an AGPL-3.0 bookmark manager that archives a copy of each page you save and can tag links with an AI model you configure.** You can self-host it for free or use the paid Cloud edition.
+- Maintenance: the latest release, 2.17.0, is from 10 November 2026 and the repository received commits on 22 December 2026, so no stale-project warning applies.
+- This review is based on the maker\'s website and documentation, the GitHub repository and the app store listings, checked on 22 December 2026. PromptQuorum has not installed Linkwarden, run its AI tagging or measured its resource use.
+- Version 2.17.0 (10 November 2026) adds a custom link order inside collections, faster rendering of very long lists, a 6-digit email code instead of a sign-in link for verification and a mobile sheet for setting name, collection, tags and description before saving. Per the release notes it also signs
+- Beyond archiving, the README lists RSS feed subscriptions, browser bookmark sync through Floccus, API keys and SSO for Enterprise and self-hosted users. The browser extension can upload an image captured in your own tab, which its guide says helps with pages that require a sign-in.
+- Per the pricing page, the trial needs a credit card, and a refund can be requested within 3 days of the first payment
+- Version reviewed: 2.17.0 (GitHub release of 10 November 2026). The iOS app is at 1.4.8 and was updated on 19 December 2026 per the App Store. The App Store price was free in the US, German and Japanese storefronts; the Cloud price is shown in US dollars only, and no euro or yen price was found. Ther
+- `NEXTAUTH_URL` must be set as well (the default is `http://localhost:3000/api/v1/auth`); the first account created on a new instance becomes its administrator
+- Open port 3000 or your own hostname and register: the first account becomes the administrator. Create it before the instance is reachable from the internet.
+- **Three modes.** Linkwarden can generate tags automatically when a link is added, assign tags from a predefined list you provide, or pick from your 50 most-used existing tags; they are chosen under Settings, Preferences. The usage page still describes only two modes, so the setup page is treated as 
+- **Custom prompts.** Since 2.17, a self-hosted instance can replace the built-in prompt of each mode with `AI_GENERATE_TAGS_PROMPT`, `AI_PREDEFINED_TAGS_PROMPT` or `AI_EXISTING_TAGS_PROMPT`; the prompt must ask for a JSON array of tag names, and replies that cannot be parsed leave the link untagged.
+- **Cloud AI provider.** The Cloud edition lists optional AI tagging without naming a provider, so it is unclear which AI service receives page content there. Per the pricing page, Cloud data is stored on servers in Virginia, USA.
+- [Linkding](https://github.com/sissbruecker/linkding)
+- Minimal, fast self-hosted bookmark manager written in Python; archives pages as local HTML files or on the Internet Archive, but its README lists no AI tagging
+- Does Linkwarden have an MCP server?
+- The sources do not show an official one: neither the README nor the environment-variable reference mentions MCP. Community projects exist, for example [linkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server), which connects with your Linkwarden address and an API token and has 
+- Can it save pages that need a login?
+- The extension guide describes an option to upload an image captured in your own browser tab, which helps with pages that require you to sign in, and the lighter-setup guide says pages can be uploaded from your own browser with the extension or SingleFile instead of being loaded by the server. Prompt
+- Does Linkwarden support single sign-on?
+- The README lists SSO integration for Enterprise and self-hosted users only, and the environment-variable reference points to a separate SSO and OAuth page for the provider settings.
+- How can I lower memory use further?
+- The lighter-setup guide lists turning off unused archive formats under Settings, Preferences, Archive Settings, setting `ARCHIVE_TAKE_COUNT=1`, moving the browser to another machine with `PLAYWRIGHT_WS_URL` and removing Meilisearch, which loses advanced search operators and full-text search of prese
+- [Linkwarden website](https://linkwarden.app) — features, pricing and app links, checked 22 December 2026.
+- [Self-hosting setup](https://docs.linkwarden.app/self-hosting/setup) and [AI tagging](https://docs.linkwarden.app/self-hosting/ai-worker) — requirements, Docker steps and provider variables, checked 22 December 2026.
+- [Environment variables](https://docs.linkwarden.app/self-hosting/environment-variables) — AI provider order and defaults, checked 22 December 2026.
+- [Linkwarden on GitHub](https://github.com/linkwarden/linkwarden) — README, license and release v2.17.0, checked 22 December 2026.
+- [Linkwarden 2.17.0 release notes](https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0) — new features, security fixes and custom AI prompts, checked 22 December 2026.
+- [Pricing page](https://linkwarden.app/pricing) — trial, refund and data-location statements, checked 22 December 2026.
+- [Browser extension guide](https://docs.linkwarden.app/getting-started/browser-extension) and [lighter setup](https://docs.linkwarden.app/self-hosting/lighter-setup) — extension upload option and memory settings, checked 22 December 2026.
+- [linkding on GitHub](https://github.com/sissbruecker/linkding) — README feature list for the comparison row, checked 22 December 2026.
+- [linkwarden-mcp-server on GitHub](https://github.com/irfansofyana/linkwarden-mcp-server) — community MCP server README, checked 22 December 2026.
+- Linkwarden ist ein Open-Source-Lesezeichenmanager (AGPL-3.0) von [Linkwarden Inc.](https://linkwarden.app), der von jeder gespeicherten Seite eine Kopie sichert und Links automatisch mit einem von Ihnen konfigurierten KI-Modell verschlagworten kann, entweder mit einem lokalen Ollama-Modell oder mit 
+- **Linkwarden (Version 2.17.0, veröffentlicht am 10. November 2026) ist ein Lesezeichenmanager unter AGPL-3.0, der von jeder gespeicherten Seite eine Kopie archiviert und Links mit einem von Ihnen konfigurierten KI-Modell verschlagworten kann.** Sie können ihn kostenlos selbst hosten oder die kostenp
+- Pflege: Die neueste Version 2.17.0 stammt vom 10. November 2026, und das Repository erhielt am 22. Dezember 2026 Commits; ein Warnhinweis für veraltete Projekte entfällt daher.
+- Diese Rezension stützt sich auf Website und Dokumentation des Herstellers, das GitHub-Repository und die Store-Einträge, geprüft am 22. Dezember 2026. PromptQuorum hat Linkwarden weder installiert noch die KI-Verschlagwortung ausgeführt oder den Ressourcenbedarf gemessen.
+- Version 2.17.0 (10. November 2026) bringt eine frei wählbare Linkreihenfolge in Sammlungen, schnelleres Rendern sehr langer Listen, einen sechsstelligen E-Mail-Code statt eines Anmeldelinks zur Bestätigung und ein mobiles Formular, mit dem Sie Name, Sammlung, Tags und Beschreibung vor dem Speichern 
+- Über die Archivierung hinaus nennt die README RSS-Feed-Abonnements, Browser-Lesezeichen-Synchronisierung über Floccus, API-Schlüssel und SSO für Enterprise- und selbst gehostete Nutzer. Die Browser-Erweiterung kann ein im eigenen Tab aufgenommenes Bild hochladen, was laut ihrer Anleitung bei Seiten 
+- Laut Preisseite ist für die Testphase eine Kreditkarte nötig; eine Erstattung lässt sich innerhalb von 3 Tagen nach der ersten Zahlung beantragen
+- Geprüfte Version: 2.17.0 (GitHub-Release vom 10. November 2026). Die iOS-App steht laut App Store bei 1.4.8 und wurde am 19. Dezember 2026 aktualisiert. Im App Store war die App in den Stores für die USA, Deutschland und Japan kostenlos; der Cloud-Preis wird nur in US-Dollar angezeigt, ein Euro- ode
+- Auch `NEXTAUTH_URL` muss gesetzt sein (Standard: `http://localhost:3000/api/v1/auth`); das erste auf einer neuen Instanz angelegte Konto wird Administrator
+- Öffnen Sie Port 3000 oder Ihren eigenen Hostnamen und registrieren Sie sich: Das erste Konto wird Administrator. Legen Sie es an, bevor die Instanz aus dem Internet erreichbar ist.
+- **Drei Modi.** Linkwarden kann Tags beim Hinzufügen eines Links automatisch erzeugen, Tags aus einer von Ihnen vorgegebenen Liste zuweisen oder aus Ihren 50 am häufigsten genutzten vorhandenen Tags wählen; die Auswahl treffen Sie unter Einstellungen, Präferenzen. Die Nutzungsseite beschreibt noch nu
+- **Eigene Prompts.** Seit 2.17 kann eine selbst gehostete Instanz den eingebauten Prompt jedes Modus über `AI_GENERATE_TAGS_PROMPT`, `AI_PREDEFINED_TAGS_PROMPT` oder `AI_EXISTING_TAGS_PROMPT` ersetzen; der Prompt muss ein JSON-Array mit Tag-Namen verlangen, und nicht lesbare Antworten lassen den Link
+- **Cloud-KI-Anbieter.** Die Cloud-Variante nennt optionale KI-Verschlagwortung ohne Anbieter, daher bleibt offen, welcher KI-Dienst dort Seiteninhalte erhält. Laut Preisseite liegen die Cloud-Daten auf Servern in Virginia, USA.
+- [Linkding](https://github.com/sissbruecker/linkding)
+- Web (selbst gehostet), PWA
+- Minimaler, schneller selbst gehosteter Lesezeichenmanager in Python; archiviert Seiten als lokale HTML-Dateien oder im Internet Archive, doch seine README nennt keine KI-Verschlagwortung
+- Gibt es einen MCP-Server für Linkwarden?
+- Die Quellen zeigen keinen offiziellen: Weder die README noch die Referenz der Umgebungsvariablen erwähnt MCP. Es gibt Community-Projekte, zum Beispiel [linkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server), das sich mit Ihrer Linkwarden-Adresse und einem API-Token verbindet u
+- Kann es Seiten speichern, die eine Anmeldung erfordern?
+- Die Anleitung zur Erweiterung beschreibt eine Option, ein im eigenen Browser-Tab aufgenommenes Bild hochzuladen, was bei Seiten mit Anmeldepflicht hilft; laut Leitfaden für schlanke Setups lassen sich Seiten außerdem mit der Erweiterung oder SingleFile aus dem eigenen Browser hochladen, statt vom Se
+- Unterstützt Linkwarden Single Sign-on?
+- Die README nennt SSO-Integration nur für Enterprise- und selbst gehostete Nutzer, und die Referenz der Umgebungsvariablen verweist für die Anbietereinstellungen auf eine eigene SSO-/OAuth-Seite.
+- Wie senke ich den Speicherbedarf weiter?
+- Der Leitfaden für schlanke Setups nennt: ungenutzte Archivformate unter Einstellungen, Präferenzen, Archiv-Einstellungen abschalten, `ARCHIVE_TAKE_COUNT=1` setzen, den Browser mit `PLAYWRIGHT_WS_URL` auf eine andere Maschine auslagern und Meilisearch entfernen, wodurch erweiterte Suchoperatoren und 
+- [Linkwarden-Website](https://linkwarden.app) — Funktionen, Preise und App-Links, geprüft am 22. Dezember 2026.
+- [Einrichtung zum Selbsthosting](https://docs.linkwarden.app/self-hosting/setup) und [KI-Verschlagwortung](https://docs.linkwarden.app/self-hosting/ai-worker) — Anforderungen, Docker-Schritte und Anbietervariablen, geprüft am 22. Dezember 2026.
+- [Umgebungsvariablen](https://docs.linkwarden.app/self-hosting/environment-variables) — Reihenfolge der KI-Anbieter und Standardwerte, geprüft am 22. Dezember 2026.
+- [Linkwarden auf GitHub](https://github.com/linkwarden/linkwarden) — README, Lizenz und Release v2.17.0, geprüft am 22. Dezember 2026.
+- [Release-Notes zu Linkwarden 2.17.0](https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0) — neue Funktionen, Sicherheitskorrekturen und eigene KI-Prompts, geprüft am 22. Dezember 2026.
+- [Preisseite](https://linkwarden.app/pricing) — Angaben zu Testphase, Erstattung und Datenstandort, geprüft am 22. Dezember 2026.
+- [Anleitung zur Browser-Erweiterung](https://docs.linkwarden.app/getting-started/browser-extension) und [schlankes Setup](https://docs.linkwarden.app/self-hosting/lighter-setup) — Upload-Option der Erweiterung und Speichereinstellungen, geprüft am 22. Dezember 2026.
+- [linkding auf GitHub](https://github.com/sissbruecker/linkding) — Funktionsliste der README für die Vergleichszeile, geprüft am 22. Dezember 2026.
+- [linkwarden-mcp-server auf GitHub](https://github.com/irfansofyana/linkwarden-mcp-server) — README des MCP-Servers aus der Community, geprüft am 22. Dezember 2026.
+- Linkwarden es un gestor de marcadores de código abierto (AGPL-3.0) de [Linkwarden Inc.](https://linkwarden.app) que guarda una copia de cada página que marcas y puede etiquetar los enlaces automáticamente con un modelo de IA que tú configuras, ya sea un modelo local de Ollama o un proveedor en la nu
+- **Linkwarden (versión 2.17.0, publicada el 10 de noviembre de 2026) es un gestor de marcadores con licencia AGPL-3.0 que archiva una copia de cada página que guardas y puede etiquetar enlaces con un modelo de IA que tú configuras.** Puedes alojarlo gratis tú mismo o usar la edición Cloud de pago.
+- Mantenimiento: la última versión, 2.17.0, es del 10 de noviembre de 2026 y el repositorio recibió commits el 22 de diciembre de 2026, por lo que no se aplica ninguna advertencia de proyecto abandonado.
+- Esta reseña se basa en el sitio web y la documentación del fabricante, el repositorio de GitHub y las fichas de las tiendas, consultados el 22 de diciembre de 2026. PromptQuorum no ha instalado Linkwarden, ni ha ejecutado su etiquetado con IA, ni ha medido su consumo de recursos.
+- La versión 2.17.0 (10 de noviembre de 2026) añade un orden personalizado de enlaces dentro de las colecciones, una representación más rápida de listas muy largas, un código de 6 dígitos por correo en lugar de un enlace de inicio de sesión para verificar y una hoja móvil para fijar nombre, colección,
+- Además del archivado, el README menciona suscripciones a feeds RSS, sincronización de marcadores del navegador mediante Floccus, claves de API y SSO para usuarios Enterprise y autoalojados. La extensión del navegador puede subir una imagen capturada en tu propia pestaña, lo que según su guía ayuda c
+- Según la página de precios, la prueba exige una tarjeta de crédito y se puede pedir un reembolso en los 3 días siguientes al primer pago
+- Versión revisada: 2.17.0 (release de GitHub del 10 de noviembre de 2026). La app de iOS está en la 1.4.8 y se actualizó el 19 de diciembre de 2026 según la App Store. En la App Store la app era gratuita en las tiendas de EE. UU., Alemania y Japón; el precio de Cloud solo aparece en dólares estadouni
+- También hay que definir `NEXTAUTH_URL` (por defecto `http://localhost:3000/api/v1/auth`); la primera cuenta creada en una instancia nueva pasa a ser la administradora
+- Abre el puerto 3000 o tu propio nombre de host y regístrate: la primera cuenta pasa a ser la administradora. Créala antes de que la instancia sea accesible desde internet.
+- **Tres modos.** Linkwarden puede generar etiquetas automáticamente al añadir un enlace, asignarlas a partir de una lista predefinida que tú das o elegir entre tus 50 etiquetas existentes más usadas; se eligen en Ajustes, Preferencias. La página de uso solo describe dos modos, así que se toma la pági
+- **Prompts personalizados.** Desde la 2.17, una instancia autoalojada puede sustituir el prompt integrado de cada modo con `AI_GENERATE_TAGS_PROMPT`, `AI_PREDEFINED_TAGS_PROMPT` o `AI_EXISTING_TAGS_PROMPT`; el prompt debe pedir una matriz JSON de nombres de etiquetas, y las respuestas que no se puede
+- **Proveedor de IA de Cloud.** La edición Cloud presenta el etiquetado con IA como opcional sin nombrar proveedor, así que no está claro qué servicio de IA recibe allí el contenido de las páginas. Según la página de precios, los datos de Cloud se almacenan en servidores de Virginia, EE. UU.
+- [Linkding](https://github.com/sissbruecker/linkding)
+- Gestor de marcadores autoalojado, mínimo y rápido, escrito en Python; archiva páginas como archivos HTML locales o en Internet Archive, pero su README no menciona etiquetado con IA
+- ¿Tiene Linkwarden un servidor MCP?
+- Las fuentes no muestran uno oficial: ni el README ni la referencia de variables de entorno mencionan MCP. Existen proyectos de la comunidad, por ejemplo [linkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server), que se conecta con la dirección de tu Linkwarden y un token de API 
+- ¿Puede guardar páginas que exigen iniciar sesión?
+- La guía de la extensión describe una opción para subir una imagen capturada en tu propia pestaña del navegador, lo que ayuda con páginas que exigen iniciar sesión, y la guía de configuración ligera dice que las páginas se pueden subir desde tu propio navegador con la extensión o SingleFile en lugar 
+- ¿Admite Linkwarden el inicio de sesión único (SSO)?
+- El README menciona la integración SSO solo para usuarios Enterprise y autoalojados, y la referencia de variables de entorno remite a una página aparte de SSO y OAuth para los ajustes del proveedor.
+- ¿Cómo reduzco aún más el uso de memoria?
+- La guía de configuración ligera enumera: desactivar los formatos de archivo que no uses en Ajustes, Preferencias, Ajustes de archivo, definir `ARCHIVE_TAKE_COUNT=1`, mover el navegador a otra máquina con `PLAYWRIGHT_WS_URL` y quitar Meilisearch, lo que hace perder los operadores de búsqueda avanzada
+- [Sitio web de Linkwarden](https://linkwarden.app) — funciones, precios y enlaces de las apps, consultado el 22 de diciembre de 2026.
+- [Guía de autoalojamiento](https://docs.linkwarden.app/self-hosting/setup) y [etiquetado con IA](https://docs.linkwarden.app/self-hosting/ai-worker) — requisitos, pasos de Docker y variables de proveedores, consultado el 22 de diciembre de 2026.
+- [Variables de entorno](https://docs.linkwarden.app/self-hosting/environment-variables) — orden de los proveedores de IA y valores por defecto, consultado el 22 de diciembre de 2026.
+- [Linkwarden en GitHub](https://github.com/linkwarden/linkwarden) — README, licencia y release v2.17.0, consultado el 22 de diciembre de 2026.
+- [Notas de la versión 2.17.0 de Linkwarden](https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0) — novedades, correcciones de seguridad y prompts de IA personalizados, consultado el 22 de diciembre de 2026.
+- [Página de precios](https://linkwarden.app/pricing) — datos sobre prueba, reembolso y ubicación de los datos, consultado el 22 de diciembre de 2026.
+- [Guía de la extensión del navegador](https://docs.linkwarden.app/getting-started/browser-extension) y [configuración ligera](https://docs.linkwarden.app/self-hosting/lighter-setup) — opción de subida de la extensión y ajustes de memoria, consultado el 22 de diciembre de 2026.
+- [linkding en GitHub](https://github.com/sissbruecker/linkding) — lista de funciones del README para la fila de comparación, consultado el 22 de diciembre de 2026.
+- [linkwarden-mcp-server en GitHub](https://github.com/irfansofyana/linkwarden-mcp-server) — README del servidor MCP de la comunidad, consultado el 22 de diciembre de 2026.
+- Linkwarden est un gestionnaire de signets open source (AGPL-3.0) de [Linkwarden Inc.](https://linkwarden.app) qui conserve une copie de chaque page enregistrée et peut étiqueter les liens automatiquement avec un modèle d’IA que vous configurez, soit un modèle Ollama local, soit un fournisseur cloud.
+- **Linkwarden (version 2.17.0, publiée le 10 novembre 2026) est un gestionnaire de signets sous licence AGPL-3.0 qui archive une copie de chaque page enregistrée et peut étiqueter les liens avec un modèle d’IA que vous configurez.** Vous pouvez l’auto-héberger gratuitement ou utiliser l’édition Cloud
+- Maintenance : la dernière version, 2.17.0, date du 10 novembre 2026 et le dépôt a reçu des commits le 22 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique.
+- Ce test s’appuie sur le site et la documentation de l’éditeur, le dépôt GitHub et les fiches des boutiques, consultés le 22 décembre 2026. PromptQuorum n’a pas installé Linkwarden, n’a pas exécuté son étiquetage IA et n’a pas mesuré sa consommation de ressources.
+- La version 2.17.0 (10 novembre 2026) ajoute un ordre personnalisé des liens dans les collections, un affichage plus rapide des très longues listes, un code à 6 chiffres envoyé par e-mail au lieu d’un lien de connexion pour la vérification, et une feuille mobile pour définir nom, collection, tags et 
+- Au-delà de l’archivage, le README mentionne les abonnements aux flux RSS, la synchronisation des signets du navigateur via Floccus, les clés d’API et le SSO pour les utilisateurs Enterprise et auto-hébergés. L’extension de navigateur peut téléverser une image capturée dans votre propre onglet, ce qu
+- Selon la page des tarifs, l’essai exige une carte bancaire et un remboursement peut être demandé dans les 3 jours suivant le premier paiement
+- Version testée : 2.17.0 (release GitHub du 10 novembre 2026). L’application iOS en est à la 1.4.8 et a été mise à jour le 19 décembre 2026 selon l’App Store. Sur l’App Store, l’application était gratuite dans les boutiques des États-Unis, d’Allemagne et du Japon ; le prix de Cloud n’apparaît qu’en d
+- Ce que disent les sources
+- `NEXTAUTH_URL` doit aussi être défini (par défaut `http://localhost:3000/api/v1/auth`) ; le premier compte créé sur une nouvelle instance devient administrateur
+- Ouvrez le port 3000 ou votre propre nom d’hôte et inscrivez-vous : le premier compte devient administrateur. Créez-le avant que l’instance soit joignable depuis internet.
+- **Trois modes.** Linkwarden peut générer des tags automatiquement à l’ajout d’un lien, attribuer des tags à partir d’une liste prédéfinie que vous fournissez, ou choisir parmi vos 50 tags existants les plus utilisés ; le choix se fait dans Paramètres, Préférences. La page d’utilisation ne décrit enc
+- **Prompts personnalisés.** Depuis la 2.17, une instance auto-hébergée peut remplacer le prompt intégré de chaque mode avec `AI_GENERATE_TAGS_PROMPT`, `AI_PREDEFINED_TAGS_PROMPT` ou `AI_EXISTING_TAGS_PROMPT` ; le prompt doit demander un tableau JSON de noms de tags, et les réponses impossibles à lire
+- **Fournisseur d’IA de Cloud.** L’édition Cloud annonce un étiquetage IA facultatif sans nommer de fournisseur, on ignore donc quel service d’IA y reçoit le contenu des pages. Selon la page des tarifs, les données de Cloud sont stockées sur des serveurs en Virginie, aux États-Unis.
+- [Linkding](https://github.com/sissbruecker/linkding)
+- Gestionnaire de signets auto-hébergé, minimal et rapide, écrit en Python ; archive les pages en fichiers HTML locaux ou sur l’Internet Archive, mais son README ne mentionne aucun étiquetage IA
+- Linkwarden a-t-il un serveur MCP ?
+- Les sources n’en montrent pas d’officiel : ni le README ni la référence des variables d’environnement ne mentionnent MCP. Des projets communautaires existent, par exemple [linkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server), qui se connecte avec l’adresse de votre Linkwarde
+- Peut-il enregistrer des pages qui exigent une connexion ?
+- Le guide de l’extension décrit une option pour téléverser une image capturée dans votre propre onglet, ce qui aide pour les pages qui exigent une connexion, et le guide d’installation allégée indique que des pages peuvent être téléversées depuis votre navigateur avec l’extension ou SingleFile au lie
+- Linkwarden prend-il en charge l’authentification unique (SSO) ?
+- Le README mentionne l’intégration SSO uniquement pour les utilisateurs Enterprise et auto-hébergés, et la référence des variables d’environnement renvoie à une page SSO et OAuth distincte pour les réglages du fournisseur.
+- Comment réduire encore la mémoire utilisée ?
+- Le guide d’installation allégée cite : désactiver les formats d’archive inutiles dans Paramètres, Préférences, Paramètres d’archivage, définir `ARCHIVE_TAKE_COUNT=1`, déplacer le navigateur sur une autre machine avec `PLAYWRIGHT_WS_URL` et retirer Meilisearch, ce qui fait perdre les opérateurs de re
+- [Site de Linkwarden](https://linkwarden.app) — fonctions, tarifs et liens des applications, consultés le 22 décembre 2026.
+- [Installation en auto-hébergement](https://docs.linkwarden.app/self-hosting/setup) et [étiquetage IA](https://docs.linkwarden.app/self-hosting/ai-worker) — prérequis, étapes Docker et variables des fournisseurs, consultés le 22 décembre 2026.
+- [Variables d’environnement](https://docs.linkwarden.app/self-hosting/environment-variables) — ordre des fournisseurs d’IA et valeurs par défaut, consultés le 22 décembre 2026.
+- [Linkwarden sur GitHub](https://github.com/linkwarden/linkwarden) — README, licence et release v2.17.0, consultés le 22 décembre 2026.
+- [Notes de version de Linkwarden 2.17.0](https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0) — nouveautés, correctifs de sécurité et prompts IA personnalisés, consultées le 22 décembre 2026.
+- [Page des tarifs](https://linkwarden.app/pricing) — informations sur l’essai, le remboursement et l’emplacement des données, consultées le 22 décembre 2026.
+- [Guide de l’extension de navigateur](https://docs.linkwarden.app/getting-started/browser-extension) et [installation allégée](https://docs.linkwarden.app/self-hosting/lighter-setup) — option de téléversement de l’extension et réglages de mémoire, consultés le 22 décembre 2026.
+- [linkding sur GitHub](https://github.com/sissbruecker/linkding) — liste des fonctions du README pour la ligne de comparaison, consultée le 22 décembre 2026.
+- [linkwarden-mcp-server sur GitHub](https://github.com/irfansofyana/linkwarden-mcp-server) — README du serveur MCP communautaire, consulté le 22 décembre 2026.
+- Linkwardenは、[Linkwarden Inc.](https://linkwarden.app)が公開するオープンソース（AGPL-3.0）のブックマーク管理ツールです。保存したページのコピーを残し、ユーザーが設定したAIモデル（ローカルのOllamaモデルまたはクラウドプロバイダー）でリンクに自動でタグを付けられます。Dockerで自分でホストすることも、開発元の有料Cloud版を使うこともできます。このレビューは、開発元のサイトとドキュメント、GitHubリポジトリ、App StoreとGoogle Playの掲載情報（2026年12月22日確認）に基づいており、PromptQu
+- **Linkwarden（バージョン2.17.0、2026年11月10日公開）は、保存したページのコピーをアーカイブし、ユーザーが設定したAIモデルでリンクにタグを付けられる、AGPL-3.0のブックマーク管理ツールです。**セルフホストなら無料で、有料のCloud版も選べます。
+- メンテナンス：最新リリース2.17.0は2026年11月10日で、リポジトリには2026年12月22日にもコミットがあるため、更新停止の警告は該当しません。
+- このレビューは、開発元のサイトとドキュメント、GitHubリポジトリ、ストアの掲載情報（2026年12月22日確認）に基づいています。PromptQuorumはLinkwardenのインストール、AIタグ付けの実行、リソース使用量の計測を行っていません。
+- バージョン2.17.0（2026年11月10日）では、コレクション内でのリンクの並び順を自由に変えられるようになり、非常に長い一覧の表示が速くなり、メール確認がログインリンクではなく6桁のコードになり、モバイルでは保存前に名前・コレクション・タグ・説明を設定できます。リリースノートによれば、パスワード変更後に他の端末をログアウトさせ、誤ったパスワードの連続入力を遅くし、中程度の深刻度のセキュリティ問題も修正しており、更新を推奨しています。
+- アーカイブ以外にも、READMEにはRSSフィードの購読、Floccusによるブラウザブックマーク同期、APIキー、Enterpriseおよびセルフホスト向けのSSOが挙げられています。ブラウザ拡張機能は自分のタブで取得した画像をアップロードでき、ガイドによればログインが必要なページで役立ちます。
+- 料金ページによれば、試用にはクレジットカードが必要で、返金は最初の支払いから3日以内に申請できます
+- レビュー対象のバージョン：2.17.0（2026年11月10日のGitHubリリース）。iOSアプリはApp Storeによれば1.4.8で2026年12月19日に更新されました。App Storeでは米国・ドイツ・日本のストアで無料でした。Cloudの料金は米ドルのみの表示で、円やユーロの価格は見つかりませんでした。サーバー用のインストーラーはなく、DockerまたはNodeとPostgreSQLによる手動インストールが必要です。
+- `NEXTAUTH_URL` も設定が必要です（既定値は `http://localhost:3000/api/v1/auth`）。新しいインスタンスで最初に作成したアカウントが管理者になります
+- ポート3000または自分のホスト名を開いて登録します。最初のアカウントが管理者になるため、インスタンスをインターネットから到達できるようにする前に作成してください。
+- **3つのモード。**リンク追加時にタグを自動生成する、ユーザーが用意した既定のタグ一覧から割り当てる、よく使う既存タグ上位50件から選ぶ、の3通りで、設定の環境設定で選びます。使い方ページは今も2つのモードしか説明していないため、セットアップページをより新しい情報源として扱います。
+- **カスタムプロンプト。**2.17以降、セルフホスト環境では各モードの組み込みプロンプトを `AI_GENERATE_TAGS_PROMPT`、`AI_PREDEFINED_TAGS_PROMPT`、`AI_EXISTING_TAGS_PROMPT` で置き換えられます。プロンプトはタグ名のJSON配列を求める必要があり、解析できない応答ではリンクにタグが付きません。
+- **CloudのAIプロバイダー。**Cloud版は任意のAIタグ付けを挙げていますがプロバイダー名はなく、そこでどのAIサービスがページ内容を受け取るかは不明です。料金ページによれば、Cloudのデータは米国バージニア州のサーバーに保存されます。
+- [Linkding](https://github.com/sissbruecker/linkding)
+- Pythonで書かれた、最小限で高速なセルフホスト型ブックマーク管理。ページをローカルHTMLまたはInternet Archiveにアーカイブできるが、READMEにAIタグ付けの記載はない
+- LinkwardenにMCPサーバーはありますか？
+- 情報源に公式のものは見当たりません。READMEにも環境変数リファレンスにもMCPの記載はありません。コミュニティ製のプロジェクトはあり、たとえば [linkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server) は、LinkwardenのアドレスとAPIトークンで接続し、読み取り専用モードがあります。READMEにLinkwardenとの提携は記載されておらず、PromptQuorumは動作を試していません。トークンを渡す前に、そのサーバーの書き込み系ツールを確認してください。
+- 拡張機能のガイドには、自分のブラウザタブで取得した画像をアップロードするオプションがあり、ログインが必要なページに役立つと説明されています。軽量セットアップのガイドでは、サーバーが読み込む代わりに、拡張機能またはSingleFileで自分のブラウザからページをアップロードできるとされています。PromptQuorumはどちらも試していません。
+- Linkwardenはシングルサインオン（SSO）に対応していますか？
+- READMEはSSO連携をEnterpriseおよびセルフホストのユーザー向けとしており、環境変数リファレンスはプロバイダー設定について別のSSO・OAuthページを案内しています。
+- 軽量セットアップのガイドは、設定の環境設定のアーカイブ設定で使わない保存形式をオフにする、`ARCHIVE_TAKE_COUNT=1` にする、`PLAYWRIGHT_WS_URL` でブラウザを別のマシンへ移す、Meilisearchを外す、を挙げています。Meilisearchを外すと、高度な検索演算子と保存済みコンテンツの全文検索が使えなくなります。
+- [Linkwardenの公式サイト](https://linkwarden.app) — 機能、料金、アプリへのリンク（2026年12月22日確認）。
+- [セルフホストのセットアップ](https://docs.linkwarden.app/self-hosting/setup)と[AIタグ付け](https://docs.linkwarden.app/self-hosting/ai-worker) — 要件、Dockerの手順、プロバイダーの変数（2026年12月22日確認）。
+- [環境変数](https://docs.linkwarden.app/self-hosting/environment-variables) — AIプロバイダーの優先順位と既定値（2026年12月22日確認）。
+- [GitHubのLinkwarden](https://github.com/linkwarden/linkwarden) — README、ライセンス、リリースv2.17.0（2026年12月22日確認）。
+- [Linkwarden 2.17.0のリリースノート](https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0) — 新機能、セキュリティ修正、カスタムAIプロンプト（2026年12月22日確認）。
+- [料金ページ](https://linkwarden.app/pricing) — 試用、返金、データの保存場所に関する記載（2026年12月22日確認）。
+- [ブラウザ拡張機能のガイド](https://docs.linkwarden.app/getting-started/browser-extension)と[軽量セットアップ](https://docs.linkwarden.app/self-hosting/lighter-setup) — 拡張機能のアップロードオプションとメモリ設定（2026年12月22日確認）。
+- [GitHubのlinkding](https://github.com/sissbruecker/linkding) — 比較行に使ったREADMEの機能一覧（2026年12月22日確認）。
+- [GitHubのlinkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server) — コミュニティ製MCPサーバーのREADME（2026年12月22日確認）。
+- O Linkwarden é um gerenciador de favoritos de código aberto (AGPL-3.0) da [Linkwarden Inc.](https://linkwarden.app) que guarda uma cópia de cada página que você salva e pode marcar os links automaticamente com um modelo de IA que você configura, seja um modelo local do Ollama, seja um provedor na nu
+- **O Linkwarden (versão 2.17.0, lançada em 10 de novembro de 2026) é um gerenciador de favoritos com licença AGPL-3.0 que arquiva uma cópia de cada página salva e pode marcar links com um modelo de IA que você configura.** Você pode auto-hospedá-lo de graça ou usar a edição Cloud paga.
+- Manutenção: a versão mais recente, 2.17.0, é de 10 de novembro de 2026 e o repositório recebeu commits em 22 de dezembro de 2026; por isso não se aplica aviso de projeto abandonado.
+- Esta análise se baseia no site e na documentação do fabricante, no repositório do GitHub e nas páginas das lojas, consultados em 22 de dezembro de 2026. A PromptQuorum não instalou o Linkwarden, não executou a marcação por IA e não mediu o uso de recursos.
+- A versão 2.17.0 (10 de novembro de 2026) traz uma ordem personalizada de links dentro das coleções, renderização mais rápida de listas muito longas, um código de 6 dígitos por e-mail em vez de um link de login para verificação e uma tela móvel para definir nome, coleção, tags e descrição antes de sa
+- Além do arquivamento, o README cita assinaturas de feeds RSS, sincronização de favoritos do navegador via Floccus, chaves de API e SSO para usuários Enterprise e auto-hospedados. A extensão do navegador pode enviar uma imagem capturada na sua própria aba, o que, segundo o guia dela, ajuda com página
+- Segundo a página de preços, o teste exige cartão de crédito e é possível pedir reembolso em até 3 dias após o primeiro pagamento
+- Versão analisada: 2.17.0 (release do GitHub de 10 de novembro de 2026). O app de iOS está na 1.4.8 e foi atualizado em 19 de dezembro de 2026 segundo a App Store. Na App Store o app era gratuito nas lojas dos EUA, da Alemanha e do Japão; o preço do Cloud aparece apenas em dólares americanos e não fo
+- `NEXTAUTH_URL` também precisa ser definido (padrão `http://localhost:3000/api/v1/auth`); a primeira conta criada em uma instância nova vira a administradora
+- Abra a porta 3000 ou o seu próprio nome de host e cadastre-se: a primeira conta vira a administradora. Crie-a antes de a instância ficar acessível pela internet.
+- **Três modos.** O Linkwarden pode gerar tags automaticamente ao adicionar um link, atribuir tags de uma lista predefinida que você fornece ou escolher entre as suas 50 tags existentes mais usadas; a escolha é feita em Configurações, Preferências. A página de uso ainda descreve apenas dois modos, ent
+- **Prompts personalizados.** Desde a 2.17, uma instância auto-hospedada pode substituir o prompt embutido de cada modo com `AI_GENERATE_TAGS_PROMPT`, `AI_PREDEFINED_TAGS_PROMPT` ou `AI_EXISTING_TAGS_PROMPT`; o prompt precisa pedir uma matriz JSON de nomes de tags, e respostas que não podem ser lidas 
+- **Provedor de IA do Cloud.** A edição Cloud lista a marcação por IA como opcional sem nomear provedor, então não está claro qual serviço de IA recebe ali o conteúdo das páginas. Segundo a página de preços, os dados do Cloud ficam em servidores na Virgínia, nos EUA.
+- [Linkding](https://github.com/sissbruecker/linkding)
+- Web (auto-hospedado), PWA
+- Gerenciador de favoritos auto-hospedado, mínimo e rápido, escrito em Python; arquiva páginas como arquivos HTML locais ou no Internet Archive, mas o README dele não cita marcação por IA
+- O Linkwarden tem um servidor MCP?
+- As fontes não mostram um oficial: nem o README nem a referência de variáveis de ambiente mencionam MCP. Existem projetos da comunidade, por exemplo o [linkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server), que se conecta com o endereço do seu Linkwarden e um token de API e te
+- Ele consegue salvar páginas que exigem login?
+- O guia da extensão descreve uma opção para enviar uma imagem capturada na sua própria aba do navegador, o que ajuda com páginas que exigem login, e o guia de configuração leve diz que páginas podem ser enviadas do seu navegador com a extensão ou o SingleFile em vez de serem carregadas pelo servidor.
+- O Linkwarden oferece login único (SSO)?
+- O README cita a integração SSO apenas para usuários Enterprise e auto-hospedados, e a referência de variáveis de ambiente aponta para uma página separada de SSO e OAuth com as configurações do provedor.
+- Como reduzir ainda mais o uso de memória?
+- O guia de configuração leve lista: desativar os formatos de arquivo que você não usa em Configurações, Preferências, Configurações de arquivamento, definir `ARCHIVE_TAKE_COUNT=1`, mover o navegador para outra máquina com `PLAYWRIGHT_WS_URL` e remover o Meilisearch, o que faz perder os operadores de 
+- [Site do Linkwarden](https://linkwarden.app) — recursos, preços e links dos apps, consultado em 22 de dezembro de 2026.
+- [Guia de auto-hospedagem](https://docs.linkwarden.app/self-hosting/setup) e [marcação por IA](https://docs.linkwarden.app/self-hosting/ai-worker) — requisitos, passos do Docker e variáveis dos provedores, consultados em 22 de dezembro de 2026.
+- [Variáveis de ambiente](https://docs.linkwarden.app/self-hosting/environment-variables) — ordem dos provedores de IA e valores padrão, consultado em 22 de dezembro de 2026.
+- [Linkwarden no GitHub](https://github.com/linkwarden/linkwarden) — README, licença e release v2.17.0, consultados em 22 de dezembro de 2026.
+- [Notas da versão 2.17.0 do Linkwarden](https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0) — novidades, correções de segurança e prompts de IA personalizados, consultadas em 22 de dezembro de 2026.
+- [Página de preços](https://linkwarden.app/pricing) — informações sobre teste, reembolso e local dos dados, consultada em 22 de dezembro de 2026.
+- [Guia da extensão do navegador](https://docs.linkwarden.app/getting-started/browser-extension) e [configuração leve](https://docs.linkwarden.app/self-hosting/lighter-setup) — opção de envio da extensão e ajustes de memória, consultados em 22 de dezembro de 2026.
+- [linkding no GitHub](https://github.com/sissbruecker/linkding) — lista de recursos do README para a linha de comparação, consultada em 22 de dezembro de 2026.
+- [linkwarden-mcp-server no GitHub](https://github.com/irfansofyana/linkwarden-mcp-server) — README do servidor MCP da comunidade, consultado em 22 de dezembro de 2026.
+- Linkwarden مدير إشارات مرجعية مفتوح المصدر (AGPL-3.0) من [Linkwarden Inc.](https://linkwarden.app)، يحفظ نسخة من كل صفحة تضيفها ويمكنه وسم الروابط تلقائيًا بنموذج ذكاء اصطناعي تضبطه أنت، سواء كان نموذج Ollama محليًا أو مزوّدًا سحابيًا. يمكنك استضافته بنفسك عبر Docker أو دفع اشتراك نسخة Cloud التي تق
+- **Linkwarden (الإصدار 2.17.0 الصادر في 10 نوفمبر 2026) مدير إشارات مرجعية برخصة AGPL-3.0 يؤرشف نسخة من كل صفحة تحفظها ويمكنه وسم الروابط بنموذج ذكاء اصطناعي تضبطه أنت.** يمكنك استضافته ذاتيًا مجانًا أو استخدام نسخة Cloud المدفوعة.
+- الصيانة: أحدث إصدار 2.17.0 صدر في 10 نوفمبر 2026، وتلقى المستودع إيداعات في 22 ديسمبر 2026، لذلك لا ينطبق تحذير المشروع المتوقف.
+- تستند هذه المراجعة إلى موقع الشركة ووثائقها ومستودع GitHub وصفحات المتاجر، وقد رُوجعت في 22 ديسمبر 2026. لم تثبّت PromptQuorum تطبيق Linkwarden ولم تشغّل الوسم بالذكاء الاصطناعي ولم تقِس استهلاك الموارد.
+- يضيف الإصدار 2.17.0 (10 نوفمبر 2026) ترتيبًا مخصصًا للروابط داخل المجموعات، وعرضًا أسرع للقوائم الطويلة جدًا، ورمزًا من 6 أرقام عبر البريد الإلكتروني بدل رابط تسجيل الدخول للتحقق، وشاشة في تطبيق الجوال لتحديد الاسم والمجموعة والوسوم والوصف قبل الحفظ. وبحسب ملاحظات الإصدار فإنه يُخرج الأجهزة الأخرى ب
+- إلى جانب الأرشفة يذكر ملف README الاشتراك في خلاصات RSS، ومزامنة إشارات المتصفح عبر Floccus، ومفاتيح API، وSSO لمستخدمي Enterprise والنسخ المستضافة ذاتيًا. ويمكن لإضافة المتصفح رفع صورة التُقطت في علامة التبويب الخاصة بك، وهو ما يقول دليلها إنه يفيد في الصفحات التي تتطلب تسجيل الدخول.
+- بحسب صفحة الأسعار تتطلب الفترة التجريبية بطاقة ائتمان، ويمكن طلب استرداد المبلغ خلال 3 أيام من أول دفعة
+- الإصدار الذي رُوجع: 2.17.0 (إصدار GitHub بتاريخ 10 نوفمبر 2026). تطبيق iOS بإصدار 1.4.8 وقد حُدّث في 19 ديسمبر 2026 وفق App Store. كان التطبيق مجانيًا في متاجر الولايات المتحدة وألمانيا واليابان على App Store؛ ويظهر سعر Cloud بالدولار الأمريكي فقط ولم يُعثر على سعر باليورو أو الين. لا يوجد مثبّت للخ
+- يجب ضبط `NEXTAUTH_URL` أيضًا (القيمة الافتراضية `http://localhost:3000/api/v1/auth`)؛ ويصبح أول حساب يُنشأ على نسخة جديدة هو المسؤول
+- افتح المنفذ 3000 أو اسم المضيف الخاص بك وسجّل: يصبح أول حساب هو المسؤول. أنشئه قبل أن تصبح النسخة متاحة من الإنترنت.
+- **ثلاثة أوضاع.** يستطيع Linkwarden توليد الوسوم تلقائيًا عند إضافة رابط، أو تعيين وسوم من قائمة محددة مسبقًا تقدمها أنت، أو الاختيار من أكثر 50 وسمًا موجودًا استخدامًا لديك؛ ويُختار الوضع من الإعدادات ثم التفضيلات. ما زالت صفحة الاستخدام تصف وضعين فقط، لذلك تُعامَل صفحة الإعداد بوصفها المصدر الأحدث.
+- **موجّهات مخصصة.** منذ الإصدار 2.17 يمكن للنسخة المستضافة ذاتيًا استبدال الموجّه المضمَّن لكل وضع عبر `AI_GENERATE_TAGS_PROMPT` أو `AI_PREDEFINED_TAGS_PROMPT` أو `AI_EXISTING_TAGS_PROMPT`؛ ويجب أن يطلب الموجّه مصفوفة JSON بأسماء الوسوم، وتترك الردود التي يتعذر تحليلها الرابط دون وسوم.
+- **مزوّد الذكاء الاصطناعي في Cloud.** تذكر نسخة Cloud وسمًا اختياريًا بالذكاء الاصطناعي دون تسمية المزوّد، فلا يتضح أي خدمة ذكاء اصطناعي تتلقى محتوى الصفحات هناك. وبحسب صفحة الأسعار تُخزَّن بيانات Cloud على خوادم في فرجينيا بالولايات المتحدة.
+- [Linkding](https://github.com/sissbruecker/linkding)
+- ويب (ذاتي الاستضافة)، PWA
+- مدير إشارات مرجعية ذاتي الاستضافة بسيط وسريع مكتوب بلغة Python؛ يؤرشف الصفحات كملفات HTML محلية أو في Internet Archive، لكن ملف README الخاص به لا يذكر وسمًا بالذكاء الاصطناعي
+- هل لدى Linkwarden خادم MCP؟
+- لا تُظهر المصادر خادمًا رسميًا: فلا يذكر MCP لا ملف README ولا مرجع متغيرات البيئة. توجد مشاريع مجتمعية، مثل [linkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server)، الذي يتصل بعنوان Linkwarden لديك ورمز API ويوفر وضع قراءة فقط. لا يذكر ملف README الخاص به أي ارتباط بـ Linkwar
+- هل يستطيع حفظ صفحات تتطلب تسجيل الدخول؟
+- يصف دليل الإضافة خيارًا لرفع صورة التُقطت في علامة تبويب المتصفح الخاصة بك، وهو يفيد في الصفحات التي تتطلب تسجيل الدخول، ويقول دليل الإعداد الخفيف إنه يمكن رفع الصفحات من متصفحك عبر الإضافة أو SingleFile بدل أن يحمّلها الخادم. لم تختبر PromptQuorum أيًّا منهما.
+- هل يدعم Linkwarden تسجيل الدخول الموحّد (SSO)؟
+- يذكر ملف README تكامل SSO لمستخدمي Enterprise والنسخ المستضافة ذاتيًا فقط، ويشير مرجع متغيرات البيئة إلى صفحة مستقلة عن SSO وOAuth لإعدادات المزوّد.
+- كيف أخفّض استهلاك الذاكرة أكثر؟
+- يذكر دليل الإعداد الخفيف: تعطيل صيغ الأرشفة غير المستخدمة من الإعدادات ثم التفضيلات ثم إعدادات الأرشفة، وضبط `ARCHIVE_TAKE_COUNT=1`، ونقل المتصفح إلى جهاز آخر عبر `PLAYWRIGHT_WS_URL`، وإزالة Meilisearch، وهو ما يفقدك عوامل البحث المتقدم والبحث النصي الكامل في المحتوى المحفوظ.
+- [موقع Linkwarden](https://linkwarden.app) — الميزات والأسعار وروابط التطبيقات، روجع في 22 ديسمبر 2026.
+- [إعداد الاستضافة الذاتية](https://docs.linkwarden.app/self-hosting/setup) و[الوسم بالذكاء الاصطناعي](https://docs.linkwarden.app/self-hosting/ai-worker) — المتطلبات وخطوات Docker ومتغيرات المزوّدين، روجعت في 22 ديسمبر 2026.
+- [متغيرات البيئة](https://docs.linkwarden.app/self-hosting/environment-variables) — ترتيب مزوّدي الذكاء الاصطناعي والقيم الافتراضية، روجعت في 22 ديسمبر 2026.
+- [Linkwarden على GitHub](https://github.com/linkwarden/linkwarden) — README والرخصة والإصدار v2.17.0، روجعت في 22 ديسمبر 2026.
+- [ملاحظات إصدار Linkwarden 2.17.0](https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0) — الميزات الجديدة والإصلاحات الأمنية وموجّهات الذكاء الاصطناعي المخصصة، روجعت في 22 ديسمبر 2026.
+- [صفحة الأسعار](https://linkwarden.app/pricing) — معلومات الفترة التجريبية والاسترداد ومكان البيانات، روجعت في 22 ديسمبر 2026.
+- [دليل إضافة المتصفح](https://docs.linkwarden.app/getting-started/browser-extension) و[الإعداد الخفيف](https://docs.linkwarden.app/self-hosting/lighter-setup) — خيار الرفع في الإضافة وإعدادات الذاكرة، روجعا في 22 ديسمبر 2026.
+- [linkding على GitHub](https://github.com/sissbruecker/linkding) — قائمة ميزات README لصف المقارنة، روجعت في 22 ديسمبر 2026.
+- [linkwarden-mcp-server على GitHub](https://github.com/irfansofyana/linkwarden-mcp-server) — README لخادم MCP المجتمعي، روجع في 22 ديسمبر 2026.
+- Linkwarden 是 [Linkwarden Inc.](https://linkwarden.app) 推出的开源（AGPL-3.0）书签管理器，会为每个收藏的网页保存一份副本，并可用你配置的 AI 模型（本地 Ollama 模型或云端服务商）为链接自动打标签。你可以用 Docker 自行托管，也可以付费使用厂商的 Cloud 版。本评测基于厂商官网与文档、GitHub 仓库以及 App Store 和 Google Play 页面（2026年12月22日查阅），PromptQuorum 未实际测试该应用。
+- **Linkwarden（版本 2.17.0，2026年11月10日发布）是采用 AGPL-3.0 许可证的书签管理器，会归档每个收藏网页的副本，并可用你配置的 AI 模型为链接打标签。**你可以免费自托管，也可以使用付费的 Cloud 版。
+- 维护情况：最新版本 2.17.0 发布于2026年11月10日，仓库在2026年12月22日仍有提交，因此不适用“项目停更”警告。
+- 本评测基于厂商官网与文档、GitHub 仓库及应用商店页面（2026年12月22日查阅）。PromptQuorum 没有安装 Linkwarden，也没有运行其 AI 打标签功能或测量资源占用。
+- 版本 2.17.0（2026年11月10日）新增了收藏集内链接的自定义排序、超长列表的更快渲染、用 6 位邮件验证码代替登录链接进行验证，以及移动端在保存前设置名称、收藏集、标签和描述的面板。据发布说明，它还会在修改密码后让其他设备退出登录、减缓连续输错密码的尝试、修复中等严重程度的安全问题，并建议更新。
+- 除归档外，README 还列出 RSS 订阅、通过 Floccus 同步浏览器书签、API 密钥，以及面向 Enterprise 和自托管用户的 SSO。浏览器扩展可以上传在你自己标签页中截取的图片，其指南称这对需要登录的页面有帮助。
+- 据价格页，试用需要信用卡，首次付款后 3 天内可申请退款
+- 本次评测版本：2.17.0（GitHub 于2026年11月10日发布）。据 App Store，iOS 应用版本为 1.4.8，更新于2026年12月19日。在美国、德国和日本的 App Store 中该应用均为免费；Cloud 价格仅以美元显示，未找到欧元或日元价格。服务器端没有安装程序，需要使用 Docker，或用 Node 和 PostgreSQL 手动安装。
+- 还必须设置 `NEXTAUTH_URL`（默认值为 `http://localhost:3000/api/v1/auth`）；新实例上创建的第一个账号会成为管理员
+- 打开 3000 端口或你自己的主机名并注册：第一个账号会成为管理员。请在实例可从互联网访问之前创建它。
+- **三种模式。**Linkwarden 可在添加链接时自动生成标签，可从你提供的预设标签列表中分配标签，也可从你最常用的 50 个现有标签中选择；在设置、偏好设置中选择。使用说明页仍只介绍两种模式，因此以安装设置页作为更新的来源。
+- **自定义提示词。**自 2.17 起，自托管实例可用 `AI_GENERATE_TAGS_PROMPT`、`AI_PREDEFINED_TAGS_PROMPT` 或 `AI_EXISTING_TAGS_PROMPT` 替换每种模式的内置提示词；提示词必须要求返回标签名称的 JSON 数组，无法解析的回复会使链接不带标签。
+- **Cloud 版的 AI 服务商。**Cloud 版称 AI 打标签为可选功能但未写明服务商，因此不清楚哪项 AI 服务会收到页面内容。据价格页，Cloud 数据存放在美国弗吉尼亚州的服务器上。
+- [Linkding](https://github.com/sissbruecker/linkding)
+- 用 Python 编写的极简、快速的自托管书签管理器；可把网页归档为本地 HTML 文件或存到 Internet Archive，但其 README 未列出 AI 打标签
+- 来源中没有官方的：README 和环境变量参考都没有提到 MCP。社区有相关项目，例如 [linkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server)，它用你的 Linkwarden 地址和 API 令牌连接，并提供只读模式。其 README 没有说明与 Linkwarden 有任何关联，PromptQuorum 也没有测试过，因此在给某个服务器令牌之前，请先检查它的写入类工具。
+- 扩展指南描述了一个选项，可以上传在你自己浏览器标签页中截取的图片，这对需要登录的页面有帮助；轻量安装指南还称，可以用扩展或 SingleFile 从你自己的浏览器上传页面，而不是由服务器加载。PromptQuorum 两者都没有测试。
+- README 称 SSO 集成仅面向 Enterprise 和自托管用户，环境变量参考则把服务商设置指向单独的 SSO 和 OAuth 页面。
+- 轻量安装指南列出：在设置、偏好设置、归档设置中关闭用不到的归档格式，设置 `ARCHIVE_TAKE_COUNT=1`，用 `PLAYWRIGHT_WS_URL` 把浏览器移到另一台机器，以及移除 Meilisearch；移除后会失去高级搜索运算符和对已保存内容的全文搜索。
+- [Linkwarden 官网](https://linkwarden.app) — 功能、价格和应用链接（2026年12月22日查阅）。
+- [自托管安装](https://docs.linkwarden.app/self-hosting/setup)和 [AI 打标签](https://docs.linkwarden.app/self-hosting/ai-worker) — 运行要求、Docker 步骤和服务商变量（2026年12月22日查阅）。
+- [环境变量](https://docs.linkwarden.app/self-hosting/environment-variables) — AI 服务商顺序和默认值（2026年12月22日查阅）。
+- [GitHub 上的 Linkwarden](https://github.com/linkwarden/linkwarden) — README、许可证和 v2.17.0 发布（2026年12月22日查阅）。
+- [Linkwarden 2.17.0 发布说明](https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0) — 新功能、安全修复和自定义 AI 提示词（2026年12月22日查阅）。
+- [价格页](https://linkwarden.app/pricing) — 试用、退款和数据存放位置的说明（2026年12月22日查阅）。
+- [浏览器扩展指南](https://docs.linkwarden.app/getting-started/browser-extension)和[轻量安装](https://docs.linkwarden.app/self-hosting/lighter-setup) — 扩展的上传选项和内存设置（2026年12月22日查阅）。
+- [GitHub 上的 linkding](https://github.com/sissbruecker/linkding) — 用于对比行的 README 功能列表（2026年12月22日查阅）。
+- [GitHub 上的 linkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server) — 社区 MCP 服务器的 README（2026年12月22日查阅）。
+- Linkwarden은 [Linkwarden Inc.](https://linkwarden.app)가 내놓은 오픈소스(AGPL-3.0) 북마크 관리자로, 저장한 모든 페이지의 사본을 보관하고 사용자가 설정한 AI 모델(로컬 Ollama 모델 또는 클라우드 제공업체)로 링크에 자동으로 태그를 붙일 수 있습니다. Docker로 직접 호스팅하거나 제작사의 유료 Cloud 버전을 쓸 수 있습니다. 이 리뷰는 제작사의 웹사이트와 문서, GitHub 저장소, App Store와 Google Play 페이지(2026년 12월 22일 확인)를 바탕으
+- **Linkwarden(버전 2.17.0, 2026년 11월 10일 출시)은 저장한 각 페이지의 사본을 보관하고 사용자가 설정한 AI 모델로 링크에 태그를 붙일 수 있는 AGPL-3.0 북마크 관리자입니다.** 셀프호스팅은 무료이며, 유료 Cloud 버전도 선택할 수 있습니다.
+- 유지보수: 최신 릴리스 2.17.0은 2026년 11월 10일 것이고 저장소에는 2026년 12월 22일에도 커밋이 있어, 방치된 프로젝트 경고는 해당하지 않습니다.
+- 이 리뷰는 제작사의 웹사이트와 문서, GitHub 저장소, 스토어 페이지(2026년 12월 22일 확인)를 바탕으로 합니다. PromptQuorum은 Linkwarden을 설치하지 않았고, AI 태그 기능을 실행하거나 리소스 사용량을 측정하지도 않았습니다.
+- 버전 2.17.0(2026년 11월 10일)은 컬렉션 안에서 링크 순서를 직접 정하는 기능, 아주 긴 목록의 더 빠른 렌더링, 로그인 링크 대신 6자리 이메일 코드로 하는 인증, 저장 전에 이름·컬렉션·태그·설명을 정하는 모바일 시트를 추가합니다. 릴리스 노트에 따르면 비밀번호를 바꾸면 다른 기기에서 로그아웃시키고, 잘못된 비밀번호의 반복 입력을 늦추며, 중간 심각도의 보안 문제를 수정하고, 업데이트를 권장합니다.
+- 보관 기능 외에도 README는 RSS 피드 구독, Floccus를 통한 브라우저 북마크 동기화, API 키, Enterprise 및 셀프호스팅 사용자용 SSO를 나열합니다. 브라우저 확장 프로그램은 자신의 탭에서 캡처한 이미지를 업로드할 수 있으며, 가이드에 따르면 로그인이 필요한 페이지에 도움이 됩니다.
+- 요금 페이지에 따르면 체험에는 신용카드가 필요하며, 환불은 첫 결제 후 3일 이내에 요청할 수 있습니다
+- 리뷰 대상 버전: 2.17.0(2026년 11월 10일 GitHub 릴리스). iOS 앱은 App Store 기준 1.4.8이며 2026년 12월 19일에 업데이트되었습니다. App Store에서는 미국, 독일, 일본 스토어에서 무료였습니다. Cloud 요금은 미국 달러로만 표시되며 원화나 유로 가격은 찾지 못했습니다. 서버용 설치 프로그램은 없고, Docker 또는 Node와 PostgreSQL을 이용한 수동 설치가 필요합니다.
+- `NEXTAUTH_URL`도 설정해야 합니다(기본값은 `http://localhost:3000/api/v1/auth`). 새 인스턴스에서 처음 만든 계정이 관리자가 됩니다
+- 포트 3000 또는 직접 정한 호스트 이름을 열고 가입합니다. 첫 번째 계정이 관리자가 되므로, 인스턴스를 인터넷에서 접근할 수 있게 하기 전에 만드십시오.
+- **세 가지 모드.** 링크를 추가할 때 태그를 자동 생성하거나, 사용자가 지정한 미리 정의된 목록에서 태그를 할당하거나, 가장 많이 쓴 기존 태그 50개 중에서 고를 수 있으며, 설정, 환경설정에서 선택합니다. 사용법 페이지는 아직 두 가지 모드만 설명하므로 설치 설정 페이지를 더 최신 출처로 취급합니다.
+- **사용자 지정 프롬프트.** 2.17부터 셀프호스팅 인스턴스는 `AI_GENERATE_TAGS_PROMPT`, `AI_PREDEFINED_TAGS_PROMPT`, `AI_EXISTING_TAGS_PROMPT`로 각 모드의 기본 프롬프트를 바꿀 수 있습니다. 프롬프트는 태그 이름의 JSON 배열을 요구해야 하며, 해석할 수 없는 응답이면 링크에 태그가 붙지 않습니다.
+- **Cloud의 AI 제공업체.** Cloud 버전은 선택적 AI 태그를 나열하지만 제공업체는 밝히지 않으므로, 그곳에서 어떤 AI 서비스가 페이지 내용을 받는지는 알 수 없습니다. 요금 페이지에 따르면 Cloud 데이터는 미국 버지니아의 서버에 저장됩니다.
+- [Linkding](https://github.com/sissbruecker/linkding)
+- Python으로 작성된 최소한의 빠른 셀프호스팅 북마크 관리자로, 페이지를 로컬 HTML 파일이나 Internet Archive에 보관하지만 README에는 AI 태그가 나와 있지 않습니다
+- Linkwarden에 MCP 서버가 있습니까?
+- 출처에서 공식 서버는 확인되지 않습니다. README와 환경 변수 참조 모두 MCP를 언급하지 않습니다. 커뮤니티 프로젝트는 있으며, 예를 들어 [linkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server)는 Linkwarden 주소와 API 토큰으로 연결하고 읽기 전용 모드를 제공합니다. 이 README에는 Linkwarden과의 제휴 관계가 적혀 있지 않으며 PromptQuorum도 테스트하지 않았으므로, 서버에 토큰을 주기 전에 쓰기 도구를 확인하십
+- 로그인이 필요한 페이지도 저장할 수 있습니까?
+- 확장 프로그램 가이드에는 자신의 브라우저 탭에서 캡처한 이미지를 업로드하는 옵션이 있으며, 로그인이 필요한 페이지에 도움이 된다고 설명합니다. 경량 설치 가이드는 서버가 불러오는 대신 확장 프로그램이나 SingleFile로 자신의 브라우저에서 페이지를 업로드할 수 있다고 안내합니다. PromptQuorum은 둘 다 테스트하지 않았습니다.
+- Linkwarden은 싱글 사인온(SSO)을 지원합니까?
+- README는 SSO 연동을 Enterprise 및 셀프호스팅 사용자용으로만 나열하며, 환경 변수 참조는 제공업체 설정을 별도의 SSO 및 OAuth 페이지로 안내합니다.
+- 경량 설치 가이드는 설정, 환경설정, 보관 설정에서 쓰지 않는 보관 형식 끄기, `ARCHIVE_TAKE_COUNT=1` 설정, `PLAYWRIGHT_WS_URL`로 브라우저를 다른 기기로 옮기기, Meilisearch 제거를 나열합니다. Meilisearch를 제거하면 고급 검색 연산자와 보존된 콘텐츠의 전체 텍스트 검색을 쓸 수 없습니다.
+- [Linkwarden 웹사이트](https://linkwarden.app) — 기능, 요금, 앱 링크(2026년 12월 22일 확인).
+- [셀프호스팅 설치](https://docs.linkwarden.app/self-hosting/setup)와 [AI 태그](https://docs.linkwarden.app/self-hosting/ai-worker) — 요구 사항, Docker 단계, 제공업체 변수(2026년 12월 22일 확인).
+- [환경 변수](https://docs.linkwarden.app/self-hosting/environment-variables) — AI 제공업체 순서와 기본값(2026년 12월 22일 확인).
+- [GitHub의 Linkwarden](https://github.com/linkwarden/linkwarden) — README, 라이선스, 릴리스 v2.17.0(2026년 12월 22일 확인).
+- [Linkwarden 2.17.0 릴리스 노트](https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0) — 새 기능, 보안 수정, 사용자 지정 AI 프롬프트(2026년 12월 22일 확인).
+- [요금 페이지](https://linkwarden.app/pricing) — 체험, 환불, 데이터 저장 위치 관련 설명(2026년 12월 22일 확인).
+- [브라우저 확장 프로그램 가이드](https://docs.linkwarden.app/getting-started/browser-extension)와 [경량 설치](https://docs.linkwarden.app/self-hosting/lighter-setup) — 확장 프로그램의 업로드 옵션과 메모리 설정(2026년 12월 22일 확인).
+- [GitHub의 linkding](https://github.com/sissbruecker/linkding) — 비교 행에 쓴 README 기능 목록(2026년 12월 22일 확인).
+- [GitHub의 linkwarden-mcp-server](https://github.com/irfansofyana/linkwarden-mcp-server) — 커뮤니티 MCP 서버의 README(2026년 12월 22일 확인).

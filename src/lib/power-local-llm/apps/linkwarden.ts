@@ -1,5 +1,6 @@
 // Local AI App Directory — Linkwarden (layer: self-hosted bookmark manager, Notes & knowledge)
-// Added 2026-10-24. Facts verified 2026-10-24 against linkwarden.app (home, pricing), docs.linkwarden.app (setup, AI tagging,
+// Added 2026-10-24; refreshed 2026-12-22: GitHub release v2.17.0 (2026-11-10), dev-branch commit 2026-12-22 (GitHub API), App Store lookup 1.4.8 (2026-12-19, free in US/DE/JP/KR), pricing page (Cloud data stored in Virginia, USA; trial needs a credit card).
+// Original verification: Facts verified 2026-10-24 against linkwarden.app (home, pricing), docs.linkwarden.app (setup, AI tagging,
 // environment variables, lighter setup, preservation), the GitHub repo linkwarden/linkwarden (README, docker-compose.yml, releases API),
 // the App Store lookup API (id6752550960: v1.4.4, currentVersionReleaseDate 2026-10-12, free, iOS 15.1+, seller Linkwarden Inc.)
 // and the Google Play listing (app.linkwarden: updated 2026-10-12, 10K+ downloads, in-app purchases).
@@ -25,7 +26,7 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0',
   price: 'freemium', // self-hosting is free; Linkwarden Cloud is a paid subscription (yearly $3 per user per month on linkwarden.app/pricing, 14-day trial)
   hardware: { ramGb: 4, vramGb: null, cpuOnly: true }, // docs: 4 GB memory "comfortable starting point", any 2-core CPU; no GPU needed unless you run Ollama yourself
-  stars: 20199, // github.com/linkwarden/linkwarden, GitHub API 2026-10-24
+  stars: 20736, // github.com/linkwarden/linkwarden, GitHub API 2026-12-22
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['docs'],
@@ -51,12 +52,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'linkwarden-review',
   pqReview: {
-    date: '2026-10-24',
-    version: '2.16.3',
-    versionSourceUrl: 'https://github.com/linkwarden/linkwarden/releases/tag/v2.16.3',
+    date: '2026-12-22',
+    version: '2.17.0',
+    versionSourceUrl: 'https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0',
   },
   verdict: 'Best for self-hosters who want a bookmark manager that archives pages and can tag them with a local Ollama model; limited by a three-container Docker setup, tagging quality PromptQuorum did not test, a cloud-first AI wording on the maker site, and a paid Cloud edition for anyone who does not want to host it.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-24', // GitHub API: latest commit on the dev branch 2026-10-24T02:59:53Z; latest release v2.16.3 on 2026-09-09; iOS app 1.4.4 on 2026-10-12
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-22', // GitHub API: latest commit on the dev branch 2026-12-22T01:13:44Z; latest release v2.17.0 on 2026-11-10; iOS app 1.4.8 on 2026-12-19
   lastUpstreamUpdateSource: 'https://github.com/linkwarden/linkwarden',
 }
