@@ -79,7 +79,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'tldr',
         title: 'TL;DR',
         isTldr: true,
-        content: 'The developer prompt engineering workflow has 5 stages: write in Grok Build (formerly Cursor) or VS Code, run a local test loop with Promptfoo in under 30 seconds, version prompts as .txt or .ts files in /prompts, gate changes in CI/CD with a GitHub Actions workflow that blocks on < 85% pass rate, and monitor quality in production with alerts on 10% drops. Use PromptQuorum to test across multiple models.',
+        content: 'The developer prompt engineering workflow has 5 stages: write in Grok Build (formerly Cursor) or VS Code, run a local test loop with Promptfoo (target: under 30 seconds, an estimate), version prompts as .txt or .ts files in /prompts, gate changes in CI/CD with a GitHub Actions workflow that blocks on < 85% pass rate, and monitor quality in production with alerts on 10% drops. Use PromptQuorum to test across multiple models.',
         items: [
           'Use Grok Build for cloud-API work next to your application code. Use VS Code + Cline for local models or open-source requirements.',
           'The local test loop has 4 steps: write, test on 3 representative inputs, compare against baseline, commit if passing. Target under 30 seconds with Promptfoo.',
@@ -94,12 +94,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'IDE Setup for Prompt Engineering',
         snippets: [
           { type: 'in-one-sentence', text: 'Grok Build (formerly Cursor) and VS Code with the Cline extension are the two setups that cover most developer prompt engineering needs, with Grok Build for cloud API workflows and Cline for open-source and local model requirements.' },
-          { type: 'in-plain-terms', text: 'Pick the editor where you already spend most of your time. If you call cloud APIs (OpenAI, Anthropic, Google), Grok Build adds the least friction. If you need to run models locally or have open-source requirements, VS Code with Cline is the right fit.' },
+          { type: 'in-plain-terms', text: 'Pick the editor where you already spend most of your time. If you call cloud APIs (OpenAI, Anthropic, Google), Grok Build tends to add little friction. If you need to run models locally or have open-source requirements, VS Code with Cline is the right fit.' },
         ],
         content: [
           '**Two setups cover most developer prompt engineering needs: Grok Build (an AI code editor that edits prompt files next to your application code) and VS Code with Cline (open-source extension, local model support).** The choice depends on your model access requirements and team policy.',
-          'Grok Build is an AI code editor whose documentation lists models from several providers, and its agent can read and edit prompt files in the same project as your application code. Use Grok Build if you want the lowest-friction prompt editing next to your code and your team uses cloud APIs.',
-          'VS Code with [Cline](/power-local-llm/cline-review) is open source (Apache-2.0 license), connects to local models through Ollama or LM Studio, and works with any language ecosystem. Cline reads and edits files in your project, so it can revise prompt files in place. Use VS Code with Cline if you have open-source requirements, need to run models locally for privacy or cost reasons, or have restrictions on cloud API usage.',
+          'Grok Build is an AI code editor whose documentation lists models from several providers, and its agent can read and edit prompt files in the same project as your application code. Use Grok Build if you want low-friction prompt editing next to your code and your team uses cloud APIs.',
+          'VS Code with [Cline](/power-local-llm/cline-review) is open source (Apache-2.0 license), connects to local models through Ollama or LM Studio, and works with any language ecosystem. Cline reads and edits files in your project, so it can revise prompt files in place. Use VS Code with Cline if you have open-source requirements, need to run models locally for privacy or cost reasons, or have restrictions on cloud API usage. On 16 December 2026 Cline announced that it is joining Replit: new account sign-ups are closed, and the source code stays on GitHub under Apache 2.0 ([Cline announcement](https://cline.bot/announcement)).',
           'Continue.dev is no longer actively maintained according to the notice in its own repository (see the [Continue.dev review](/power-local-llm/continue-dev-review)), so this guide does not recommend it for new setups.',
         ],
         callouts: [
@@ -110,7 +110,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-test-loop',
         title: 'The Local Prompt Testing Loop',
         content: [
-          '**The local prompt testing loop has 4 steps: write the prompt, test it on 3 representative inputs, compare against baseline, and commit if passing.** This loop should take under 30 seconds with Promptfoo configured locally.',
+          '**The local prompt testing loop has 4 steps: write the prompt, test it on 3 representative inputs, compare against baseline, and commit if passing.** This loop is meant to take under 30 seconds with Promptfoo configured locally (a target, not measured).',
           'Step 1: Write or edit the prompt in your IDE. Step 2: Run the prompt against 3 representative inputs — one typical input, one edge case, and one that previously caused a failure. Step 3: Compare output against baseline (the last committed version). Step 4: If quality holds or improves, commit with a conventional message.',
           'To set up Promptfoo for the local loop: install with `npm install -g promptfoo`, create a `promptfooconfig.yaml` in your project root with 3 test cases and an LLM-as-judge evaluator. Run `promptfoo eval` to execute the test suite. Promptfoo needs an up-to-date Node.js LTS release (see its install page for the minimum); allow roughly 15 minutes for an existing prompt, which is an estimate rather than a measured figure. OpenAI announced on 9 March 2026 that it would acquire Promptfoo and said it would continue building the open-source project; the announcement noted that closing was subject to customary conditions.',
           'The baseline comparison is the key step. Without it, you are testing absolute quality but not relative quality — the prompt might pass all tests and still be worse than the previous version on subtle dimensions.',
@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'CI/CD Gates for Prompts',
         content: [
           '**Add a GitHub Actions workflow that runs Promptfoo or Braintrust on every pull request and fails the build if the pass rate drops below a threshold.** Start the threshold at 85% and raise it to 95% after 3 months of stable tests.',
-          'GitHub Actions workflow structure: create `.github/workflows/prompt-test.yml` with a job that triggers on `pull_request`, installs Promptfoo, runs `npx promptfoo eval --config promptfooconfig.yaml` with the environment variable `PROMPTFOO_PASS_RATE_THRESHOLD` set to your threshold as a percentage (for example `85`), and fails when the exit code is non-zero. Per the Promptfoo documentation, `eval` exits with code 100 when at least one test fails or the pass rate is below that threshold; without the variable the threshold defaults to 100%.',
+          'GitHub Actions workflow structure: create `.github/workflows/prompt-test.yml` with a job that triggers on `pull_request`, installs Promptfoo, runs `npx promptfoo eval --config promptfooconfig.yaml` with the environment variable `PROMPTFOO_PASS_RATE_THRESHOLD` set to your threshold as a percentage (for example `85`), and fails when the exit code is non-zero. Per the Promptfoo documentation, `eval` exits with code 100 when the pass rate is below that threshold; without the variable the threshold defaults to 100%, so any failed test fails the run.',
           'Threshold strategy: start at 85% to allow some variance while still catching major regressions. After 3 months of stable tests with no false failures, raise to 95%. If you have critical prompts (customer-facing, financial, medical), start at 90%.',
           'Add the prompt-test job as a required status check in your repository branch protection settings. This prevents merging any PR where a prompt change causes a test failure, without blocking PRs that do not touch prompts. As an alternative to a hand-written job, the `promptfoo/promptfoo-action@v1` GitHub Action runs a before-and-after evaluation on pull requests that change prompt files and posts the results as a PR comment; Braintrust offers a comparable GitHub Action.',
           'Put cheap deterministic checks before model-graded ones. According to the Promptfoo documentation, assertion types such as `contains`, `is-json`, `regex`, `cost` and `latency` run without a judge model, while `llm-rubric` and `factuality` use a model as grader, and every type can be negated with a `not-` prefix. Add at least one edge case that tries to override the prompt\'s instructions (a prompt-injection input) and assert that the output does not contain the forbidden content.',
@@ -197,7 +197,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'Cursor is now Grok Build (grok.com announcement, 30 November 2026; read on 22 December 2026)', url: 'https://grok.com/news/cursor-is-now-grok-build' },
           { title: 'Grok Build documentation (read on 22 December 2026)', url: 'https://docs.grok.com/build' },
+          { title: 'Grok Build: models and pricing (read on 22 December 2026)', url: 'https://docs.grok.com/build/agents-window/models-and-pricing' },
           { title: 'Cline (GitHub; read on 22 December 2026)', url: 'https://github.com/cline/cline' },
+          { title: 'Cline: announcement (read on 22 December 2026)', url: 'https://cline.bot/announcement' },
           { title: 'Continue (GitHub): repository notice (read on 22 December 2026)', url: 'https://github.com/continuedev/continue' },
           { title: 'Promptfoo: command line and environment variables (read on 22 December 2026)', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
           { title: 'Promptfoo: GitHub Action (read on 22 December 2026)', url: 'https://www.promptfoo.dev/docs/integrations/github-action/' },
@@ -278,7 +280,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'tldr',
         title: 'Kurzfassung',
         isTldr: true,
-        content: 'Der Entwickler-Prompt-Engineering-Workflow hat 5 Phasen: In Grok Build (früher Cursor) oder VS Code schreiben, lokale Testschleife mit Promptfoo in unter 30 Sekunden, Prompts als .txt- oder .ts-Dateien in /prompts versionieren, Änderungen in CI/CD mit einem GitHub Actions Workflow absichern, der bei < 85% Bestehensquote blockiert, und Qualität in der Produktion mit Alerts bei 10% Abfall monitoren.',
+        content: 'Der Entwickler-Prompt-Engineering-Workflow hat 5 Phasen: In Grok Build (früher Cursor) oder VS Code schreiben, lokale Testschleife mit Promptfoo (Zielwert unter 30 Sekunden, eine Schätzung), Prompts als .txt- oder .ts-Dateien in /prompts versionieren, Änderungen in CI/CD mit einem GitHub Actions Workflow absichern, der bei < 85% Bestehensquote blockiert, und Qualität in der Produktion mit Alerts bei 10% Abfall monitoren.',
         items: [
           'Grok Build für Cloud-API-Arbeit neben dem Anwendungscode verwenden. VS Code + Cline für lokale Modelle oder Open-Source-Anforderungen.',
           'Die lokale Testschleife hat 4 Schritte: schreiben, auf 3 repräsentativen Eingaben testen, mit der Baseline vergleichen, committen. Ziel: unter 30 Sekunden mit Promptfoo.',
@@ -293,12 +295,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'IDE-Setup für Prompt Engineering',
         snippets: [
           { type: 'in-one-sentence', text: 'Grok Build (früher Cursor) und VS Code mit der Erweiterung Cline sind die zwei Setups, die die meisten Entwickler-Prompt-Engineering-Anforderungen abdecken — Grok Build für Cloud-API-Workflows, Cline für Open-Source- und lokale Modellanforderungen.' },
-          { type: 'in-plain-terms', text: 'Wählen Sie den Editor, in dem Sie bereits die meiste Zeit verbringen. Wenn Sie Cloud-APIs aufrufen (OpenAI, Anthropic, Google), bietet Grok Build die geringste Reibung. Wenn Sie Modelle lokal ausführen müssen oder Open-Source-Anforderungen haben, ist VS Code mit Cline die richtige Wahl.' },
+          { type: 'in-plain-terms', text: 'Wählen Sie den Editor, in dem Sie bereits die meiste Zeit verbringen. Wenn Sie Cloud-APIs aufrufen (OpenAI, Anthropic, Google), bietet Grok Build in der Regel wenig Reibung. Wenn Sie Modelle lokal ausführen müssen oder Open-Source-Anforderungen haben, ist VS Code mit Cline die richtige Wahl.' },
         ],
         content: [
           '**Zwei Setups decken die meisten Entwickler-Prompt-Engineering-Anforderungen ab: Grok Build (ein KI-Code-Editor, der Prompt-Dateien neben Ihrem Anwendungscode bearbeitet) und VS Code mit Cline (Open-Source-Erweiterung, lokale Modellunterstützung).** Die Wahl hängt von Ihren Anforderungen an den Modellzugriff und von der Teamrichtlinie ab.',
-          'Grok Build ist ein KI-Code-Editor, dessen Dokumentation Modelle mehrerer Anbieter auflistet; sein Agent kann Prompt-Dateien im selben Projekt wie Ihr Anwendungscode lesen und bearbeiten. Verwenden Sie Grok Build, wenn Sie Prompts mit möglichst geringer Reibung neben dem Code bearbeiten möchten und Ihr Team Cloud-APIs nutzt.',
-          'VS Code mit [Cline](/de/power-local-llm/cline-review) ist Open Source (Apache-2.0-Lizenz), verbindet sich über Ollama oder LM Studio mit lokalen Modellen und funktioniert mit jedem Sprachökosystem. Cline liest und bearbeitet Dateien in Ihrem Projekt und kann Prompt-Dateien daher direkt überarbeiten. Verwenden Sie VS Code mit Cline bei Open-Source-Anforderungen, wenn Sie Modelle aus Datenschutz- oder Kostengründen lokal ausführen müssen oder die Cloud-API-Nutzung eingeschränkt ist.',
+          'Grok Build ist ein KI-Code-Editor, dessen Dokumentation Modelle mehrerer Anbieter auflistet; sein Agent kann Prompt-Dateien im selben Projekt wie Ihr Anwendungscode lesen und bearbeiten. Verwenden Sie Grok Build, wenn Sie Prompts mit geringer Reibung neben dem Code bearbeiten möchten und Ihr Team Cloud-APIs nutzt.',
+          'VS Code mit [Cline](/de/power-local-llm/cline-review) ist Open Source (Apache-2.0-Lizenz), verbindet sich über Ollama oder LM Studio mit lokalen Modellen und funktioniert mit jedem Sprachökosystem. Cline liest und bearbeitet Dateien in Ihrem Projekt und kann Prompt-Dateien daher direkt überarbeiten. Verwenden Sie VS Code mit Cline bei Open-Source-Anforderungen, wenn Sie Modelle aus Datenschutz- oder Kostengründen lokal ausführen müssen oder die Cloud-API-Nutzung eingeschränkt ist. Am 16. Dezember 2026 hat Cline angekündigt, sich Replit anzuschließen: Neue Kontoanmeldungen sind geschlossen, der Quellcode bleibt unter Apache 2.0 auf GitHub ([Cline-Ankündigung](https://cline.bot/announcement)).',
           'Continue.dev wird laut dem Hinweis im eigenen Repository nicht mehr aktiv gepflegt (siehe [Continue.dev-Rezension](/de/power-local-llm/continue-dev-review)); dieser Leitfaden empfiehlt es deshalb nicht für neue Setups.',
         ],
         callouts: [
@@ -309,7 +311,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-test-loop',
         title: 'Die lokale Prompt-Testschleife',
         content: [
-          '**Die lokale Prompt-Testschleife hat 4 Schritte: Prompt schreiben, auf 3 repräsentativen Eingaben testen, mit der Baseline vergleichen und committen, wenn erfolgreich.** Diese Schleife sollte mit lokal konfiguriertem Promptfoo unter 30 Sekunden dauern.',
+          '**Die lokale Prompt-Testschleife hat 4 Schritte: Prompt schreiben, auf 3 repräsentativen Eingaben testen, mit der Baseline vergleichen und committen, wenn erfolgreich.** Diese Schleife soll mit lokal konfiguriertem Promptfoo unter 30 Sekunden dauern (ein Zielwert, nicht gemessen).',
           'Schritt 1: Prompt im IDE schreiben oder bearbeiten. Schritt 2: Prompt gegen 3 repräsentative Eingaben ausführen — eine typische Eingabe, einen Edge Case und eine, die zuvor einen Fehler verursacht hat. Schritt 3: Ausgabe mit der Baseline vergleichen (letzte committete Version). Schritt 4: Bei gleichbleibender oder verbesserter Qualität mit einer Conventional-Commit-Message committen.',
           'Promptfoo für die lokale Schleife einrichten: mit `npm install -g promptfoo` installieren, eine `promptfooconfig.yaml` im Projektstamm mit 3 Testfällen und einem LLM-as-Judge-Evaluator erstellen. `promptfoo eval` ausführen. Promptfoo benötigt ein aktuelles Node.js-LTS-Release (das Minimum steht auf der Installationsseite); für einen bestehenden Prompt sind etwa 15 Minuten einzuplanen, eine Schätzung und kein gemessener Wert. OpenAI hat am 9. März 2026 angekündigt, Promptfoo zu übernehmen, und erklärt, das Open-Source-Projekt weiterzuentwickeln; laut Ankündigung stand der Abschluss unter den üblichen Vollzugsbedingungen.',
           'Der Baseline-Vergleich ist der entscheidende Schritt. Ohne ihn testen Sie nur die absolute, nicht die relative Qualität – der Prompt kann alle Tests bestehen und dennoch in feinen Dimensionen schlechter sein als die Vorversion.',
@@ -338,7 +340,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'CI/CD-Gates für Prompts',
         content: [
           '**Einen GitHub Actions Workflow hinzufügen, der Promptfoo oder Braintrust bei jedem Pull Request ausführt und den Build scheitern lässt, wenn die Bestehensquote unter einen Schwellenwert fällt.** Den Schwellenwert bei 85% beginnen und nach 3 Monaten stabiler Tests auf 95% erhöhen.',
-          'Struktur des GitHub Actions Workflows: `.github/workflows/prompt-test.yml` mit einem Job erstellen, der bei `pull_request` ausgelöst wird, Promptfoo installiert, `npx promptfoo eval --config promptfooconfig.yaml` ausführt — mit der Umgebungsvariable `PROMPTFOO_PASS_RATE_THRESHOLD`, die Ihren Schwellenwert als Prozentzahl enthält (zum Beispiel `85`) — und bei einem Exit-Code ungleich null fehlschlägt. Laut Promptfoo-Dokumentation beendet sich `eval` mit Code 100, wenn mindestens ein Test fehlschlägt oder die Bestehensquote unter diesem Schwellenwert liegt; ohne die Variable gilt standardmäßig 100%.',
+          'Struktur des GitHub Actions Workflows: `.github/workflows/prompt-test.yml` mit einem Job erstellen, der bei `pull_request` ausgelöst wird, Promptfoo installiert, `npx promptfoo eval --config promptfooconfig.yaml` ausführt — mit der Umgebungsvariable `PROMPTFOO_PASS_RATE_THRESHOLD`, die Ihren Schwellenwert als Prozentzahl enthält (zum Beispiel `85`) — und bei einem Exit-Code ungleich null fehlschlägt. Laut Promptfoo-Dokumentation beendet sich `eval` mit Code 100, wenn die Bestehensquote unter diesem Schwellenwert liegt; ohne die Variable gilt standardmäßig 100%, sodass jeder fehlgeschlagene Test den Lauf scheitern lässt.',
           'Schwellenwert-Strategie: Mit 85% beginnen, um etwas Varianz zu erlauben, während größere Regressionen dennoch abgefangen werden. Nach 3 Monaten stabiler Tests ohne Fehlalarme auf 95% erhöhen. Bei kritischen Prompts (kundennah, Finanzen, Medizin) mit 90% beginnen.',
           'Den prompt-test-Job als erforderliche Statusprüfung in den Branch-Protection-Einstellungen des Repositorys hinzufügen. So wird jeder PR blockiert, bei dem eine Prompt-Änderung einen Testfehler verursacht, ohne PRs aufzuhalten, die keine Prompts berühren. Als Alternative zu einem selbst geschriebenen Job führt die GitHub Action `promptfoo/promptfoo-action@v1` bei Pull Requests, die Prompt-Dateien ändern, einen Vorher-Nachher-Vergleich aus und postet die Ergebnisse als PR-Kommentar; Braintrust bietet eine vergleichbare GitHub Action.',
           'Setzen Sie günstige deterministische Prüfungen vor modellbewertete. Laut der Promptfoo-Dokumentation laufen Assertion-Typen wie `contains`, `is-json`, `regex`, `cost` und `latency` ohne Bewertungsmodell, während `llm-rubric` und `factuality` ein Modell als Bewerter nutzen; jeder Typ lässt sich mit dem Präfix `not-` negieren. Nehmen Sie mindestens einen Randfall auf, der versucht, die Anweisungen des Prompts zu überschreiben (eine Prompt-Injection-Eingabe), und prüfen Sie, dass die Ausgabe den unzulässigen Inhalt nicht enthält.',
@@ -396,7 +398,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'Cursor heißt jetzt Grok Build (Ankündigung auf grok.com, 30. November 2026; gelesen am 22. Dezember 2026)', url: 'https://grok.com/news/cursor-is-now-grok-build' },
           { title: 'Grok-Build-Dokumentation (gelesen am 22. Dezember 2026)', url: 'https://docs.grok.com/build' },
+          { title: 'Grok Build: Modelle und Preise (gelesen am 22. Dezember 2026)', url: 'https://docs.grok.com/build/agents-window/models-and-pricing' },
           { title: 'Cline (GitHub; gelesen am 22. Dezember 2026)', url: 'https://github.com/cline/cline' },
+          { title: 'Cline: Ankündigung (gelesen am 22. Dezember 2026)', url: 'https://cline.bot/announcement' },
           { title: 'Continue (GitHub): Hinweis im Repository (gelesen am 22. Dezember 2026)', url: 'https://github.com/continuedev/continue' },
           { title: 'Promptfoo: Kommandozeile und Umgebungsvariablen (gelesen am 22. Dezember 2026)', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
           { title: 'Promptfoo: GitHub Action (gelesen am 22. Dezember 2026)', url: 'https://www.promptfoo.dev/docs/integrations/github-action/' },
@@ -477,7 +481,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'tldr',
         title: 'TL;DR',
         isTldr: true,
-        content: 'El flujo de trabajo de prompt engineering para desarrolladores tiene 5 etapas: escribir en Grok Build (antes Cursor) o VS Code, ejecutar un bucle de prueba local con Promptfoo en menos de 30 segundos, versionar los prompts como archivos .txt o .ts en /prompts, controlar los cambios en CI/CD con un flujo de GitHub Actions que bloquea si la tasa de aprobación cae por debajo del 85%, y monitorear la calidad en producción con alertas ante caídas del 10%. Usa PromptQuorum para probar en múltiples modelos.',
+        content: 'El flujo de trabajo de prompt engineering para desarrolladores tiene 5 etapas: escribir en Grok Build (antes Cursor) o VS Code, ejecutar un bucle de prueba local con Promptfoo (objetivo: menos de 30 segundos, una estimación), versionar los prompts como archivos .txt o .ts en /prompts, controlar los cambios en CI/CD con un flujo de GitHub Actions que bloquea si la tasa de aprobación cae por debajo del 85%, y monitorear la calidad en producción con alertas ante caídas del 10%. Usa PromptQuorum para probar en múltiples modelos.',
         items: [
           'Usa Grok Build para trabajar con APIs en la nube junto al código de tu aplicación. Usa VS Code + Cline para modelos locales o requisitos de código abierto.',
           'El ciclo de pruebas local tiene 4 pasos: escribir, probar con 3 entradas representativas, comparar con la línea base y confirmar el commit si pasa. Objetivo: menos de 30 segundos con Promptfoo.',
@@ -492,12 +496,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Configuración de IDE para prompt engineering',
         snippets: [
           { type: 'in-one-sentence', text: 'Grok Build (antes Cursor) y VS Code con la extensión Cline son las dos configuraciones que cubren la mayoría de las necesidades de prompt engineering para desarrolladores: Grok Build para flujos con APIs en la nube y Cline para requisitos de código abierto y modelos locales.' },
-          { type: 'in-plain-terms', text: 'Elige el editor en el que ya pasas la mayor parte del tiempo. Si llamas a APIs en la nube (OpenAI, Anthropic, Google), Grok Build añade la menor fricción. Si necesitas ejecutar modelos en local o tienes requisitos de código abierto, VS Code con Cline es la opción adecuada.' },
+          { type: 'in-plain-terms', text: 'Elige el editor en el que ya pasas la mayor parte del tiempo. Si llamas a APIs en la nube (OpenAI, Anthropic, Google), Grok Build suele añadir poca fricción. Si necesitas ejecutar modelos en local o tienes requisitos de código abierto, VS Code con Cline es la opción adecuada.' },
         ],
         content: [
           '**Dos configuraciones cubren la mayoría de las necesidades de prompt engineering para desarrolladores: Grok Build (un editor de código con IA que edita archivos de prompts junto al código de tu aplicación) y VS Code con Cline (extensión de código abierto con soporte de modelos locales).** La elección depende de cómo accedes a los modelos y de la política de tu equipo.',
-          'Grok Build es un editor de código con IA cuya documentación enumera modelos de varios proveedores, y su agente puede leer y editar archivos de prompts en el mismo proyecto que el código de tu aplicación. Usa Grok Build si quieres editar prompts con la mínima fricción junto a tu código y tu equipo usa APIs en la nube.',
-          'VS Code con [Cline](/es/power-local-llm/cline-review) es de código abierto (licencia Apache-2.0), se conecta a modelos locales mediante Ollama o LM Studio y funciona con cualquier ecosistema de lenguajes. Cline lee y edita archivos de tu proyecto, así que puede revisar los archivos de prompts directamente. Usa VS Code con Cline si tienes requisitos de código abierto, necesitas ejecutar modelos en local por privacidad o coste, o tienes restricciones para usar APIs en la nube.',
+          'Grok Build es un editor de código con IA cuya documentación enumera modelos de varios proveedores, y su agente puede leer y editar archivos de prompts en el mismo proyecto que el código de tu aplicación. Usa Grok Build si quieres editar prompts con poca fricción junto a tu código y tu equipo usa APIs en la nube.',
+          'VS Code con [Cline](/es/power-local-llm/cline-review) es de código abierto (licencia Apache-2.0), se conecta a modelos locales mediante Ollama o LM Studio y funciona con cualquier ecosistema de lenguajes. Cline lee y edita archivos de tu proyecto, así que puede revisar los archivos de prompts directamente. Usa VS Code con Cline si tienes requisitos de código abierto, necesitas ejecutar modelos en local por privacidad o coste, o tienes restricciones para usar APIs en la nube. El 16 de diciembre de 2026 Cline anunció que se une a Replit: los nuevos registros de cuenta están cerrados y el código fuente sigue en GitHub con licencia Apache 2.0 ([anuncio de Cline](https://cline.bot/announcement)).',
           'Según el aviso de su propio repositorio, Continue.dev ya no se mantiene activamente (consulta [reseña de Continue.dev](/es/power-local-llm/continue-dev-review)), por lo que esta guía no lo recomienda para configuraciones nuevas.',
         ],
         callouts: [
@@ -508,7 +512,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-test-loop',
         title: 'El bucle de prueba local',
         content: [
-          '**El bucle de prueba local tiene 4 pasos: escribir el prompt, probarlo en 3 entradas representativas, comparar con la línea base y confirmar si pasa.** Este bucle debería tomar menos de 30 segundos con Promptfoo configurado localmente.',
+          '**El bucle de prueba local tiene 4 pasos: escribir el prompt, probarlo en 3 entradas representativas, comparar con la línea base y confirmar si pasa.** Este bucle debería tomar menos de 30 segundos con Promptfoo configurado localmente (un objetivo, no una medición).',
           'Paso 1: Escribir o editar el prompt en tu IDE. Paso 2: Ejecutar el prompt en 3 entradas representativas — una entrada típica, un caso límite y una que causó un fallo anteriormente. Paso 3: Comparar la salida con la línea base (la última versión confirmada). Paso 4: Si la calidad se mantiene o mejora, confirmar con un mensaje convencional.',
           'Para configurar Promptfoo para el bucle local: instalar con `npm install -g promptfoo`, crear un `promptfooconfig.yaml` en la raíz del proyecto con 3 casos de prueba y un evaluador LLM-as-judge. Ejecutar `promptfoo eval`. Promptfoo necesita una versión LTS de Node.js al día (el mínimo figura en su página de instalación); calcula unos 15 minutos para un prompt existente, una estimación y no una cifra medida. OpenAI anunció el 9 de marzo de 2026 que adquiriría Promptfoo y dijo que seguiría desarrollando el proyecto de código abierto; el anuncio señalaba que el cierre estaba sujeto a las condiciones habituales.',
           'La comparación con la línea base es el paso clave. Sin ella, pruebas la calidad absoluta pero no la relativa: el prompt puede pasar todas las pruebas y aun así ser peor que la versión anterior en dimensiones sutiles.',
@@ -537,7 +541,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Gates CI/CD para prompts',
         content: [
           '**Añade un flujo de GitHub Actions que ejecute Promptfoo o Braintrust en cada pull request y falle el build si la tasa de aprobación cae por debajo de un umbral.** Empieza con un umbral del 85% y súbelo al 95% tras 3 meses de pruebas estables.',
-          'Estructura del flujo de GitHub Actions: crea `.github/workflows/prompt-test.yml` con un job que se active en `pull_request`, instale Promptfoo, ejecute `npx promptfoo eval --config promptfooconfig.yaml` con la variable de entorno `PROMPTFOO_PASS_RATE_THRESHOLD` fijada a tu umbral como porcentaje (por ejemplo `85`) y falle si el código de salida es distinto de cero. Según la documentación de Promptfoo, `eval` termina con el código 100 cuando al menos una prueba falla o la tasa de aprobación queda por debajo de ese umbral; sin la variable, el umbral por defecto es 100%.',
+          'Estructura del flujo de GitHub Actions: crea `.github/workflows/prompt-test.yml` con un job que se active en `pull_request`, instale Promptfoo, ejecute `npx promptfoo eval --config promptfooconfig.yaml` con la variable de entorno `PROMPTFOO_PASS_RATE_THRESHOLD` fijada a tu umbral como porcentaje (por ejemplo `85`) y falle si el código de salida es distinto de cero. Según la documentación de Promptfoo, `eval` termina con el código 100 cuando la tasa de aprobación queda por debajo de ese umbral; sin la variable, el umbral por defecto es 100%, de modo que cualquier prueba fallida hace fallar la ejecución.',
           'Estrategia de umbral: empieza en 85% para permitir cierta varianza sin dejar de detectar regresiones importantes. Tras 3 meses de pruebas estables sin falsos fallos, sube al 95%. Si tienes prompts críticos (de cara al cliente, financieros, médicos), empieza en 90%.',
           'Añade el job prompt-test como verificación de estado obligatoria en la protección de ramas del repositorio. Así se impide fusionar cualquier PR en el que un cambio de prompt provoque un fallo de pruebas, sin bloquear los PR que no tocan prompts. Como alternativa a un job escrito a mano, la GitHub Action `promptfoo/promptfoo-action@v1` ejecuta una evaluación antes-y-después en los pull requests que cambian archivos de prompts y publica los resultados como comentario en el PR; Braintrust ofrece una GitHub Action comparable.',
           'Pon las comprobaciones deterministas baratas antes de las evaluadas por un modelo. Según la documentación de Promptfoo, tipos de aserción como `contains`, `is-json`, `regex`, `cost` y `latency` se ejecutan sin modelo evaluador, mientras que `llm-rubric` y `factuality` usan un modelo como evaluador; cualquier tipo se puede negar con el prefijo `not-`. Añade al menos un caso límite que intente anular las instrucciones del prompt (una entrada de inyección de prompt) y comprueba que la salida no contiene el contenido prohibido.',
@@ -595,7 +599,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'Cursor ahora es Grok Build (anuncio en grok.com, 30 de noviembre de 2026; leído el 22 de diciembre de 2026)', url: 'https://grok.com/news/cursor-is-now-grok-build' },
           { title: 'Documentación de Grok Build (leído el 22 de diciembre de 2026)', url: 'https://docs.grok.com/build' },
+          { title: 'Grok Build: modelos y precios (leído el 22 de diciembre de 2026)', url: 'https://docs.grok.com/build/agents-window/models-and-pricing' },
           { title: 'Cline (GitHub; leído el 22 de diciembre de 2026)', url: 'https://github.com/cline/cline' },
+          { title: 'Cline: anuncio (leído el 22 de diciembre de 2026)', url: 'https://cline.bot/announcement' },
           { title: 'Continue (GitHub): aviso del repositorio (leído el 22 de diciembre de 2026)', url: 'https://github.com/continuedev/continue' },
           { title: 'Promptfoo: línea de comandos y variables de entorno (leído el 22 de diciembre de 2026)', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
           { title: 'Promptfoo: GitHub Action (leído el 22 de diciembre de 2026)', url: 'https://www.promptfoo.dev/docs/integrations/github-action/' },
@@ -676,7 +682,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'tldr',
         title: 'TL;DR',
         isTldr: true,
-        content: 'O fluxo de trabalho de prompt engineering para desenvolvedores tem 5 etapas: escrever no Grok Build (antes Cursor) ou VS Code, executar um loop de teste local com Promptfoo em menos de 30 segundos, versionar os prompts como arquivos .txt ou .ts em /prompts, controlar as mudanças em CI/CD com um fluxo do GitHub Actions que bloqueia se a taxa de aprovação cair abaixo de 85%, e monitorar a qualidade em produção com alertas para quedas de 10%. Use o PromptQuorum para testar em vários modelos.',
+        content: 'O fluxo de trabalho de prompt engineering para desenvolvedores tem 5 etapas: escrever no Grok Build (antes Cursor) ou VS Code, executar um loop de teste local com Promptfoo (meta: menos de 30 segundos, uma estimativa), versionar os prompts como arquivos .txt ou .ts em /prompts, controlar as mudanças em CI/CD com um fluxo do GitHub Actions que bloqueia se a taxa de aprovação cair abaixo de 85%, e monitorar a qualidade em produção com alertas para quedas de 10%. Use o PromptQuorum para testar em vários modelos.',
         items: [
           'Use o Grok Build para trabalhar com APIs na nuvem junto ao código da sua aplicação. Use o VS Code + Cline para modelos locais ou requisitos de código aberto.',
           'O ciclo de testes local tem 4 etapas: escrever, testar com 3 entradas representativas, comparar com a linha de base e fazer o commit se passar. Meta: menos de 30 segundos com o Promptfoo.',
@@ -691,12 +697,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Configuração de IDE para prompt engineering',
         snippets: [
           { type: 'in-one-sentence', text: 'O Grok Build (antes Cursor) e o VS Code com a extensão Cline são as duas configurações que cobrem a maioria das necessidades de prompt engineering para desenvolvedores: o Grok Build para fluxos com APIs na nuvem e o Cline para requisitos de código aberto e modelos locais.' },
-          { type: 'in-plain-terms', text: 'Escolha o editor em que você já passa a maior parte do tempo. Se você chama APIs na nuvem (OpenAI, Anthropic, Google), o Grok Build traz o menor atrito. Se você precisa executar modelos localmente ou tem requisitos de código aberto, o VS Code com Cline é a escolha certa.' },
+          { type: 'in-plain-terms', text: 'Escolha o editor em que você já passa a maior parte do tempo. Se você chama APIs na nuvem (OpenAI, Anthropic, Google), o Grok Build costuma trazer pouco atrito. Se você precisa executar modelos localmente ou tem requisitos de código aberto, o VS Code com Cline é a escolha certa.' },
         ],
         content: [
           '**Duas configurações cobrem a maioria das necessidades de prompt engineering para desenvolvedores: o Grok Build (um editor de código com IA que edita arquivos de prompts junto ao código da sua aplicação) e o VS Code com Cline (extensão de código aberto, com suporte a modelos locais).** A escolha depende do seu acesso aos modelos e da política da sua equipe.',
-          'O Grok Build é um editor de código com IA cuja documentação lista modelos de vários provedores, e seu agente pode ler e editar arquivos de prompts no mesmo projeto do código da sua aplicação. Use o Grok Build se você quer editar prompts com o mínimo de atrito ao lado do código e sua equipe usa APIs na nuvem.',
-          'O VS Code com o [Cline](/pt/power-local-llm/cline-review) é de código aberto (licença Apache-2.0), conecta-se a modelos locais por meio do Ollama ou do LM Studio e funciona com qualquer ecossistema de linguagens. O Cline lê e edita arquivos do seu projeto, então pode revisar os arquivos de prompts diretamente. Use o VS Code com Cline se você tem requisitos de código aberto, precisa executar modelos localmente por privacidade ou custo, ou tem restrições ao uso de APIs na nuvem.',
+          'O Grok Build é um editor de código com IA cuja documentação lista modelos de vários provedores, e seu agente pode ler e editar arquivos de prompts no mesmo projeto do código da sua aplicação. Use o Grok Build se você quer editar prompts com pouco atrito ao lado do código e sua equipe usa APIs na nuvem.',
+          'O VS Code com o [Cline](/pt/power-local-llm/cline-review) é de código aberto (licença Apache-2.0), conecta-se a modelos locais por meio do Ollama ou do LM Studio e funciona com qualquer ecossistema de linguagens. O Cline lê e edita arquivos do seu projeto, então pode revisar os arquivos de prompts diretamente. Use o VS Code com Cline se você tem requisitos de código aberto, precisa executar modelos localmente por privacidade ou custo, ou tem restrições ao uso de APIs na nuvem. Em 16 de dezembro de 2026, a Cline anunciou que está se juntando à Replit: novos cadastros de conta estão fechados e o código-fonte continua no GitHub sob Apache 2.0 ([anúncio da Cline](https://cline.bot/announcement)).',
           'Segundo o aviso no próprio repositório, o Continue.dev não é mais mantido ativamente (veja [análise do Continue.dev](/pt/power-local-llm/continue-dev-review)); por isso este guia não o recomenda para novas configurações.',
         ],
         callouts: [
@@ -707,7 +713,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-test-loop',
         title: 'O loop de teste local',
         content: [
-          '**O loop de teste local tem 4 passos: escrever o prompt, testá-lo em 3 entradas representativas, comparar com a linha de base e confirmar se passa.** Este loop deve levar menos de 30 segundos com o Promptfoo configurado localmente.',
+          '**O loop de teste local tem 4 passos: escrever o prompt, testá-lo em 3 entradas representativas, comparar com a linha de base e confirmar se passa.** Este loop deve levar menos de 30 segundos com o Promptfoo configurado localmente (uma meta, não uma medição).',
           'Passo 1: Escrever ou editar o prompt no seu IDE. Passo 2: Executar o prompt em 3 entradas representativas — uma entrada típica, um caso limite e uma que causou uma falha anteriormente. Passo 3: Comparar a saída com a linha de base (a última versão confirmada). Passo 4: Se a qualidade se mantiver ou melhorar, confirmar com uma mensagem convencional.',
           'Para configurar o Promptfoo para o loop local: instalar com `npm install -g promptfoo`, criar um `promptfooconfig.yaml` na raiz do projeto com 3 casos de teste e um avaliador LLM-as-judge. Executar `promptfoo eval`. O Promptfoo exige uma versão LTS do Node.js atualizada (o mínimo está na página de instalação); reserve cerca de 15 minutos para um prompt existente, uma estimativa e não um valor medido. A OpenAI anunciou em 9 de março de 2026 que adquiriria o Promptfoo e disse que continuaria desenvolvendo o projeto de código aberto; o anúncio informava que a conclusão dependia das condições habituais.',
           'A comparação com a linha de base é a etapa-chave. Sem ela, você testa a qualidade absoluta, mas não a relativa: o prompt pode passar em todos os testes e ainda assim ser pior que a versão anterior em dimensões sutis.',
@@ -736,7 +742,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Gates CI/CD para prompts',
         content: [
           '**Adicione um fluxo do GitHub Actions que execute o Promptfoo ou o Braintrust em cada pull request e falhe o build se a taxa de aprovação cair abaixo de um limite.** Comece com um limite de 85% e aumente para 95% após 3 meses de testes estáveis.',
-          'Estrutura do fluxo do GitHub Actions: crie `.github/workflows/prompt-test.yml` com um job que seja disparado em `pull_request`, instale o Promptfoo, execute `npx promptfoo eval --config promptfooconfig.yaml` com a variável de ambiente `PROMPTFOO_PASS_RATE_THRESHOLD` definida com o seu limite em porcentagem (por exemplo `85`) e falhe se o código de saída for diferente de zero. Segundo a documentação do Promptfoo, o `eval` termina com o código 100 quando pelo menos um teste falha ou a taxa de aprovação fica abaixo desse limite; sem a variável, o limite padrão é 100%.',
+          'Estrutura do fluxo do GitHub Actions: crie `.github/workflows/prompt-test.yml` com um job que seja disparado em `pull_request`, instale o Promptfoo, execute `npx promptfoo eval --config promptfooconfig.yaml` com a variável de ambiente `PROMPTFOO_PASS_RATE_THRESHOLD` definida com o seu limite em porcentagem (por exemplo `85`) e falhe se o código de saída for diferente de zero. Segundo a documentação do Promptfoo, o `eval` termina com o código 100 quando a taxa de aprovação fica abaixo desse limite; sem a variável, o limite padrão é 100%, de modo que qualquer teste com falha faz a execução falhar.',
           'Estratégia de limite: comece em 85% para permitir alguma variação sem deixar de detectar regressões importantes. Após 3 meses de testes estáveis sem falsos fracassos, suba para 95%. Se você tem prompts críticos (voltados ao cliente, financeiros, médicos), comece em 90%.',
           'Adicione o job prompt-test como verificação de status obrigatória na proteção de branches do repositório. Isso impede o merge de qualquer PR em que uma mudança de prompt cause falha nos testes, sem bloquear os PRs que não tocam em prompts. Como alternativa a um job escrito à mão, a GitHub Action `promptfoo/promptfoo-action@v1` executa uma avaliação antes-e-depois nos pull requests que alteram arquivos de prompts e publica os resultados como comentário no PR; o Braintrust oferece uma GitHub Action comparável.',
           'Coloque as verificações determinísticas baratas antes das avaliadas por modelo. Segundo a documentação do Promptfoo, tipos de asserção como `contains`, `is-json`, `regex`, `cost` e `latency` rodam sem modelo avaliador, enquanto `llm-rubric` e `factuality` usam um modelo como avaliador; qualquer tipo pode ser negado com o prefixo `not-`. Inclua pelo menos um caso extremo que tente sobrescrever as instruções do prompt (uma entrada de injeção de prompt) e verifique que a saída não contém o conteúdo proibido.',
@@ -794,7 +800,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'Cursor agora é Grok Build (anúncio no grok.com, 30 de novembro de 2026; lido em 22 de dezembro de 2026)', url: 'https://grok.com/news/cursor-is-now-grok-build' },
           { title: 'Documentação do Grok Build (lido em 22 de dezembro de 2026)', url: 'https://docs.grok.com/build' },
+          { title: 'Grok Build: modelos e preços (lido em 22 de dezembro de 2026)', url: 'https://docs.grok.com/build/agents-window/models-and-pricing' },
           { title: 'Cline (GitHub; lido em 22 de dezembro de 2026)', url: 'https://github.com/cline/cline' },
+          { title: 'Cline: anúncio (lido em 22 de dezembro de 2026)', url: 'https://cline.bot/announcement' },
           { title: 'Continue (GitHub): aviso do repositório (lido em 22 de dezembro de 2026)', url: 'https://github.com/continuedev/continue' },
           { title: 'Promptfoo: linha de comando e variáveis de ambiente (lido em 22 de dezembro de 2026)', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
           { title: 'Promptfoo: GitHub Action (lido em 22 de dezembro de 2026)', url: 'https://www.promptfoo.dev/docs/integrations/github-action/' },
@@ -875,7 +883,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'tldr',
         title: 'En résumé',
         isTldr: true,
-        content: 'Le workflow de prompt engineering pour développeurs comporte 5 étapes : écrire dans Grok Build (ex-Cursor) ou VS Code, exécuter une boucle de test locale avec Promptfoo en moins de 30 secondes, versionner les prompts comme fichiers .txt ou .ts dans /prompts, bloquer les changements en CI/CD avec un workflow GitHub Actions qui bloque à < 85% de taux de réussite, et monitorer la qualité en production avec des alertes sur les chutes de 10%.',
+        content: 'Le workflow de prompt engineering pour développeurs comporte 5 étapes : écrire dans Grok Build (ex-Cursor) ou VS Code, exécuter une boucle de test locale avec Promptfoo (objectif : moins de 30 secondes, une estimation), versionner les prompts comme fichiers .txt ou .ts dans /prompts, bloquer les changements en CI/CD avec un workflow GitHub Actions qui bloque à < 85% de taux de réussite, et monitorer la qualité en production avec des alertes sur les chutes de 10%.',
         items: [
           'Utiliser Grok Build pour le travail avec des API cloud à côté du code de l\'application. Utiliser VS Code + Cline pour les modèles locaux ou les exigences open source.',
           'La boucle de test locale compte 4 étapes : écrire, tester sur 3 entrées représentatives, comparer à la référence, valider le commit si les tests passent. Objectif : moins de 30 secondes avec Promptfoo.',
@@ -890,12 +898,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Configuration IDE pour le prompt engineering',
         snippets: [
           { type: 'in-one-sentence', text: 'Grok Build (ex-Cursor) et VS Code avec l\'extension Cline sont les deux configurations qui couvrent la plupart des besoins de prompt engineering des développeurs : Grok Build pour les workflows avec API cloud, Cline pour les exigences open source et de modèles locaux.' },
-          { type: 'in-plain-terms', text: 'Choisissez l\'éditeur dans lequel vous passez déjà le plus de temps. Si vous appelez des API cloud (OpenAI, Anthropic, Google), Grok Build ajoute le moins de friction. Si vous devez exécuter des modèles en local ou avez des exigences open source, VS Code avec Cline est le bon choix.' },
+          { type: 'in-plain-terms', text: 'Choisissez l\'éditeur dans lequel vous passez déjà le plus de temps. Si vous appelez des API cloud (OpenAI, Anthropic, Google), Grok Build ajoute en général peu de friction. Si vous devez exécuter des modèles en local ou avez des exigences open source, VS Code avec Cline est le bon choix.' },
         ],
         content: [
           '**Deux configurations couvrent la plupart des besoins de prompt engineering des développeurs : Grok Build (un éditeur de code à IA qui modifie les fichiers de prompts à côté du code de votre application) et VS Code avec Cline (extension open source, prise en charge des modèles locaux).** Le choix dépend de votre accès aux modèles et de la politique de votre équipe.',
-          'Grok Build est un éditeur de code à IA dont la documentation liste des modèles de plusieurs fournisseurs, et son agent peut lire et modifier des fichiers de prompts dans le même projet que le code de votre application. Utilisez Grok Build si vous voulez modifier vos prompts avec un minimum de friction à côté du code et que votre équipe utilise des API cloud.',
-          'VS Code avec [Cline](/fr/power-local-llm/cline-review) est open source (licence Apache-2.0), se connecte à des modèles locaux via Ollama ou LM Studio et fonctionne avec n\'importe quel écosystème de langages. Cline lit et modifie les fichiers de votre projet, il peut donc réviser directement les fichiers de prompts. Utilisez VS Code avec Cline si vous avez des exigences open source, devez exécuter des modèles en local pour des raisons de confidentialité ou de coût, ou êtes soumis à des restrictions sur l\'usage des API cloud.',
+          'Grok Build est un éditeur de code à IA dont la documentation liste des modèles de plusieurs fournisseurs, et son agent peut lire et modifier des fichiers de prompts dans le même projet que le code de votre application. Utilisez Grok Build si vous voulez modifier vos prompts avec peu de friction à côté du code et que votre équipe utilise des API cloud.',
+          'VS Code avec [Cline](/fr/power-local-llm/cline-review) est open source (licence Apache-2.0), se connecte à des modèles locaux via Ollama ou LM Studio et fonctionne avec n\'importe quel écosystème de langages. Cline lit et modifie les fichiers de votre projet, il peut donc réviser directement les fichiers de prompts. Utilisez VS Code avec Cline si vous avez des exigences open source, devez exécuter des modèles en local pour des raisons de confidentialité ou de coût, ou êtes soumis à des restrictions sur l\'usage des API cloud. Le 16 décembre 2026, Cline a annoncé rejoindre Replit : les nouvelles inscriptions de comptes sont fermées et le code source reste sur GitHub sous licence Apache 2.0 ([annonce de Cline](https://cline.bot/announcement)).',
           'Selon l\'avis figurant dans son propre dépôt, Continue.dev n\'est plus activement maintenu (voir [avis sur Continue.dev](/fr/power-local-llm/continue-dev-review)) ; ce guide ne le recommande donc pas pour de nouvelles configurations.',
         ],
         callouts: [
@@ -906,7 +914,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-test-loop',
         title: 'La boucle de test locale',
         content: [
-          '**La boucle de test de prompt locale comporte 4 étapes : écrire le prompt, le tester sur 3 entrées représentatives, comparer avec la baseline et committer si ça passe.** Cette boucle devrait prendre moins de 30 secondes avec Promptfoo configuré localement.',
+          '**La boucle de test de prompt locale comporte 4 étapes : écrire le prompt, le tester sur 3 entrées représentatives, comparer avec la baseline et committer si ça passe.** Cette boucle devrait prendre moins de 30 secondes avec Promptfoo configuré localement (un objectif, pas une mesure).',
           'Étape 1 : Écrire ou modifier le prompt dans votre IDE. Étape 2 : Exécuter le prompt sur 3 entrées représentatives — une entrée typique, un cas limite et une qui a précédemment causé une défaillance. Étape 3 : Comparer la sortie avec la baseline. Étape 4 : Si la qualité se maintient ou s\'améliore, committer avec un message conventionnel.',
           'Pour configurer Promptfoo pour la boucle locale : installer avec `npm install -g promptfoo`, créer un `promptfooconfig.yaml` dans la racine du projet avec 3 cas de test et un évaluateur LLM-as-judge. Exécuter `promptfoo eval`. Promptfoo nécessite une version LTS de Node.js à jour (le minimum figure sur sa page d\'installation) ; prévoir environ 15 minutes pour un prompt existant, une estimation et non une mesure. OpenAI a annoncé le 9 mars 2026 qu\'elle rachèterait Promptfoo et a indiqué poursuivre le développement du projet open source ; l\'annonce précisait que la finalisation restait soumise aux conditions habituelles.',
           'La comparaison à la référence est l\'étape clé. Sans elle, vous testez la qualité absolue mais pas la qualité relative : le prompt peut réussir tous les tests et rester moins bon que la version précédente sur des points subtils.',
@@ -935,7 +943,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Gates CI/CD pour les prompts',
         content: [
           '**Ajouter un workflow GitHub Actions qui exécute Promptfoo ou Braintrust à chaque pull request et fait échouer le build si le taux de réussite descend en dessous d\'un seuil.** Commencer le seuil à 85% et le relever à 95% après 3 mois de tests stables.',
-          'Structure du workflow GitHub Actions : créer `.github/workflows/prompt-test.yml` avec un job qui se déclenche sur `pull_request`, installe Promptfoo, exécute `npx promptfoo eval --config promptfooconfig.yaml` avec la variable d\'environnement `PROMPTFOO_PASS_RATE_THRESHOLD` réglée sur votre seuil en pourcentage (par exemple `85`) et échoue si le code de sortie est non nul. Selon la documentation de Promptfoo, `eval` se termine avec le code 100 lorsqu\'au moins un test échoue ou que le taux de réussite est inférieur à ce seuil ; sans la variable, le seuil par défaut est de 100%.',
+          'Structure du workflow GitHub Actions : créer `.github/workflows/prompt-test.yml` avec un job qui se déclenche sur `pull_request`, installe Promptfoo, exécute `npx promptfoo eval --config promptfooconfig.yaml` avec la variable d\'environnement `PROMPTFOO_PASS_RATE_THRESHOLD` réglée sur votre seuil en pourcentage (par exemple `85`) et échoue si le code de sortie est non nul. Selon la documentation de Promptfoo, `eval` se termine avec le code 100 lorsque le taux de réussite est inférieur à ce seuil ; sans la variable, le seuil par défaut est de 100%, de sorte que tout test en échec fait échouer l\'exécution.',
           'Stratégie de seuil : commencer à 85% pour tolérer une certaine variance tout en détectant les régressions majeures. Après 3 mois de tests stables sans faux échecs, passer à 95%. Pour les prompts critiques (face aux clients, finance, santé), commencer à 90%.',
           'Ajouter le job prompt-test comme vérification de statut obligatoire dans les paramètres de protection de branche du dépôt. Cela empêche de fusionner toute PR dont une modification de prompt provoque un échec de test, sans bloquer les PR qui ne touchent pas aux prompts. Comme alternative à un job écrit à la main, la GitHub Action `promptfoo/promptfoo-action@v1` exécute une évaluation avant/après sur les pull requests qui modifient des fichiers de prompts et publie les résultats en commentaire de PR ; Braintrust propose une GitHub Action comparable.',
           'Placez les vérifications déterministes peu coûteuses avant celles notées par un modèle. D\'après la documentation de Promptfoo, des types d\'assertion comme `contains`, `is-json`, `regex`, `cost` et `latency` s\'exécutent sans modèle évaluateur, alors que `llm-rubric` et `factuality` utilisent un modèle comme évaluateur ; chaque type peut être inversé avec le préfixe `not-`. Ajoutez au moins un cas limite qui tente de contourner les instructions du prompt (une entrée d\'injection de prompt) et vérifiez que la sortie ne contient pas le contenu interdit.',
@@ -991,9 +999,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          { title: 'Cursor devient Grok Build (annonce sur grok.com, 30 novembre 2026; lu le 22 décembre 2026)', url: 'https://grok.com/news/cursor-is-now-grok-build' },
+          { title: 'Cursor devient Grok Build (annonce sur grok.com, 30 novembre 2026 ; lu le 22 décembre 2026)', url: 'https://grok.com/news/cursor-is-now-grok-build' },
           { title: 'Documentation de Grok Build (lu le 22 décembre 2026)', url: 'https://docs.grok.com/build' },
+          { title: 'Grok Build : modèles et tarifs (lu le 22 décembre 2026)', url: 'https://docs.grok.com/build/agents-window/models-and-pricing' },
           { title: 'Cline (GitHub; lu le 22 décembre 2026)', url: 'https://github.com/cline/cline' },
+          { title: 'Cline : annonce (lu le 22 décembre 2026)', url: 'https://cline.bot/announcement' },
           { title: 'Continue (GitHub) : avis du dépôt (lu le 22 décembre 2026)', url: 'https://github.com/continuedev/continue' },
           { title: 'Promptfoo : ligne de commande et variables d\'environnement (lu le 22 décembre 2026)', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
           { title: 'Promptfoo : GitHub Action (lu le 22 décembre 2026)', url: 'https://www.promptfoo.dev/docs/integrations/github-action/' },
@@ -1074,7 +1084,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'tldr',
         title: '要約',
         isTldr: true,
-        content: '開発者プロンプトエンジニアリングワークフローは5つのステージで構成されます：Grok Build（旧Cursor）またはVS Codeで記述し、Promptfooで30秒未満のローカルテストループを実行し、/promptsに.txtまたは.tsファイルとしてバージョン管理し、85%未満の合格率でブロックするGitHub ActionsワークフローでCI/CDゲートし、10%の低下でアラートを発する本番環境で品質を監視します。',
+        content: '開発者プロンプトエンジニアリングワークフローは5つのステージで構成されます：Grok Build（旧Cursor）またはVS Codeで記述し、Promptfooでローカルテストループ（目標は30秒未満、目安）を実行し、/promptsに.txtまたは.tsファイルとしてバージョン管理し、85%未満の合格率でブロックするGitHub ActionsワークフローでCI/CDゲートし、10%の低下でアラートを発する本番環境で品質を監視します。',
         items: [
           'アプリケーションコードの隣でクラウドAPIを扱うならGrok Build、ローカルモデルやオープンソースの要件にはVS Code + Clineを使います。',
           'ローカルのテストループは4ステップです。書く、代表的な3つの入力でテストする、ベースラインと比較する、通ればコミットする。Promptfooで30秒未満が目標です。',
@@ -1089,12 +1099,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'プロンプトエンジニアリングのIDEセットアップ',
         snippets: [
           { type: 'in-one-sentence', text: 'Grok Build（旧Cursor）とCline拡張を入れたVS Codeは、開発者のプロンプトエンジニアリングのニーズの大半をカバーする2つの構成です。クラウドAPIのワークフローにはGrok Build、オープンソースやローカルモデルの要件にはClineが向いています。' },
-          { type: 'in-plain-terms', text: '普段いちばん長く使っているエディタを選びます。クラウドAPI（OpenAI、Anthropic、Google）を呼び出すなら、Grok Buildがもっとも手間が少なくなります。モデルをローカルで動かす必要がある場合やオープンソースの要件がある場合は、ClineつきのVS Codeが適しています。' },
+          { type: 'in-plain-terms', text: '普段いちばん長く使っているエディタを選びます。クラウドAPI（OpenAI、Anthropic、Google）を呼び出すなら、Grok Buildは手間が少なくて済むことが多いです。モデルをローカルで動かす必要がある場合やオープンソースの要件がある場合は、ClineつきのVS Codeが適しています。' },
         ],
         content: [
           '**開発者のプロンプトエンジニアリングのニーズの大半は、2つの構成でカバーできます。Grok Build（アプリケーションコードの隣でプロンプトファイルを編集できるAIコードエディタ）と、Clineを入れたVS Code（オープンソース拡張、ローカルモデル対応）です。** どちらを選ぶかは、モデルへのアクセス要件とチームの方針で決まります。',
-          'Grok Buildは、ドキュメントに複数のプロバイダーのモデルが掲載されているAIコードエディタで、エージェントがアプリケーションコードと同じプロジェクト内のプロンプトファイルを読み書きできます。コードの隣で最小限の手間でプロンプトを編集したく、チームがクラウドAPIを使うなら、Grok Buildを選びます。',
-          '[Cline](/ja/power-local-llm/cline-review)を入れたVS Codeはオープンソース（Apache-2.0ライセンス）で、OllamaやLM Studioを通じてローカルモデルに接続でき、どの言語環境でも使えます。Clineはプロジェクト内のファイルを読み書きするので、プロンプトファイルをその場で修正できます。オープンソースの要件がある場合、プライバシーやコストの理由でモデルをローカルで動かす必要がある場合、クラウドAPIの利用に制限がある場合は、ClineつきのVS Codeを選びます。',
+          'Grok Buildは、ドキュメントに複数のプロバイダーのモデルが掲載されているAIコードエディタで、エージェントがアプリケーションコードと同じプロジェクト内のプロンプトファイルを読み書きできます。コードの隣で手間の少ない形でプロンプトを編集したく、チームがクラウドAPIを使うなら、Grok Buildを選びます。',
+          '[Cline](/ja/power-local-llm/cline-review)を入れたVS Codeはオープンソース（Apache-2.0ライセンス）で、OllamaやLM Studioを通じてローカルモデルに接続でき、どの言語環境でも使えます。Clineはプロジェクト内のファイルを読み書きするので、プロンプトファイルをその場で修正できます。オープンソースの要件がある場合、プライバシーやコストの理由でモデルをローカルで動かす必要がある場合、クラウドAPIの利用に制限がある場合は、ClineつきのVS Codeを選びます。2026年12月16日、ClineはReplitに参画すると発表しました。新規アカウント登録は停止されていますが、ソースコードはApache 2.0でGitHubに残ります（[Clineの発表](https://cline.bot/announcement)）。',
           'Continue.devは、リポジトリ自身の告知によると積極的には保守されていません（[Continue.devのレビュー](/ja/power-local-llm/continue-dev-review)参照）。そのため、本ガイドは新規の構成には推奨しません。',
         ],
         callouts: [
@@ -1105,7 +1115,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-test-loop',
         title: 'ローカルプロンプトテストループ',
         content: [
-          '**ローカルプロンプトテストループには4つのステップがあります：プロンプトを書く、3つの代表的な入力でテストする、ベースラインと比較する、合格したらコミットする。** このループは、Promptfooをローカルで設定した場合、30秒未満で完了するはずです。',
+          '**ローカルプロンプトテストループには4つのステップがあります：プロンプトを書く、3つの代表的な入力でテストする、ベースラインと比較する、合格したらコミットする。** このループは、Promptfooをローカルで設定した場合、30秒未満で完了することを目標にしています（目標値であり、実測ではありません）。',
           'ステップ1：IDEでプロンプトを書くか編集します。ステップ2：3つの代表的な入力に対してプロンプトを実行します — 典型的な入力、エッジケース、以前に障害を引き起こしたもの。ステップ3：最後にコミットされたバージョンとベースラインを比較します。ステップ4：品質が維持または改善された場合、conventional messageでコミットします。',
           'Promptfooのローカルループ設定：`npm install -g promptfoo`でインストール、3つのテストケースとLLM-as-judge評価器を含む`promptfooconfig.yaml`をプロジェクトルートに作成、`promptfoo eval`を実行。PromptfooにはNode.jsの最新のLTSリリースが必要です（最低バージョンはインストールページを参照）。既存のプロンプトなら15分ほどが目安ですが、実測値ではなく見積もりです。OpenAIは2026年3月9日にPromptfooの買収を発表し、オープンソースプロジェクトの開発を続けるとしています。発表では、クロージングは通常の条件に従うとされています。',
           '基準との比較が最も重要なステップです。これを省くと、絶対的な品質しか測れず、相対的な品質は測れません。プロンプトがすべてのテストに合格しても、細かな点で以前のバージョンより悪化していることがあります。',
@@ -1134,7 +1144,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'プロンプトのCI/CDゲート',
         content: [
           '**すべてのプルリクエストでPromptfooまたはBraintrustを実行し、合格率がしきい値を下回った場合にビルドを失敗させるGitHub Actionsワークフローを追加します。** しきい値は85%から始め、3か月安定してテストが通ったら95%に引き上げます。',
-          'GitHub Actionsワークフローの構成：`.github/workflows/prompt-test.yml`を作成し、`pull_request`で起動してPromptfooをインストールし、環境変数`PROMPTFOO_PASS_RATE_THRESHOLD`にしきい値をパーセントで設定（例：`85`）して`npx promptfoo eval --config promptfooconfig.yaml`を実行し、終了コードが0以外なら失敗させるジョブを含めます。Promptfooのドキュメントによると、`eval`は1件以上のテストが失敗した場合、または合格率がそのしきい値を下回った場合に終了コード100で終了します。変数を設定しない場合、しきい値は既定で100%です。',
+          'GitHub Actionsワークフローの構成：`.github/workflows/prompt-test.yml`を作成し、`pull_request`で起動してPromptfooをインストールし、環境変数`PROMPTFOO_PASS_RATE_THRESHOLD`にしきい値をパーセントで設定（例：`85`）して`npx promptfoo eval --config promptfooconfig.yaml`を実行し、終了コードが0以外なら失敗させるジョブを含めます。Promptfooのドキュメントによると、`eval`は合格率がそのしきい値を下回った場合に終了コード100で終了します。変数を設定しない場合、しきい値は既定で100%なので、1件でもテストが失敗すると実行は失敗します。',
           'しきい値の戦略：大きなリグレッションを捕捉しつつ多少のばらつきを許容するため、85%から始めます。誤検知の失敗なしに3か月安定したら、95%に引き上げます。顧客向け、金融、医療などの重要なプロンプトは90%から始めます。',
           'リポジトリのブランチ保護設定で、prompt-testジョブを必須のステータスチェックに追加します。これにより、プロンプトの変更でテストが失敗するPRのマージを防げます。プロンプトに触れないPRはブロックされません。手書きのジョブの代わりに、GitHub Action`promptfoo/promptfoo-action@v1`を使うこともできます。プロンプトファイルを変更するプルリクエストで変更前後の評価を実行し、結果をPRコメントとして投稿します。Braintrustにも同様のGitHub Actionがあります。',
           'モデルによる採点より先に、低コストの決定的なチェックを置きます。Promptfooのドキュメントによると、`contains`、`is-json`、`regex`、`cost`、`latency`などのアサーションは判定用モデルなしで実行され、`llm-rubric`や`factuality`はモデルを採点者として使います。どの種類も接頭辞`not-`で否定できます。プロンプトの指示を上書きしようとするエッジケース（プロンプトインジェクション入力）を少なくとも1つ加え、出力に禁止された内容が含まれないことを検証してください。',
@@ -1192,7 +1202,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'CursorがGrok Buildに（grok.comの発表、2026年11月30日；2026年12月22日に読み取った）', url: 'https://grok.com/news/cursor-is-now-grok-build' },
           { title: 'Grok Buildのドキュメント（2026年12月22日に読み取った）', url: 'https://docs.grok.com/build' },
+          { title: 'Grok Build：モデルと料金（2026年12月22日に読み取った）', url: 'https://docs.grok.com/build/agents-window/models-and-pricing' },
           { title: 'Cline (GitHub; 2026年12月22日に読み取った)', url: 'https://github.com/cline/cline' },
+          { title: 'Cline：発表（2026年12月22日に読み取った）', url: 'https://cline.bot/announcement' },
           { title: 'Continue (GitHub)：リポジトリの告知（2026年12月22日に読み取った）', url: 'https://github.com/continuedev/continue' },
           { title: 'Promptfoo：コマンドラインと環境変数（2026年12月22日に読み取った）', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
           { title: 'Promptfoo：GitHub Action（2026年12月22日に読み取った）', url: 'https://www.promptfoo.dev/docs/integrations/github-action/' },
@@ -1273,7 +1285,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'tldr',
         title: '摘要',
         isTldr: true,
-        content: '开发者提示词工程工作流有5个阶段：在Grok Build（原Cursor）或VS Code中编写，使用Promptfoo在30秒内运行本地测试循环，将提示词作为.txt或.ts文件版本控制在/prompts中，使用当通过率低于85%时阻止的GitHub Actions工作流在CI/CD中门控更改，以及在生产环境中通过10%下降警报监控质量。使用PromptQuorum跨多个模型进行测试。',
+        content: '开发者提示词工程工作流有5个阶段：在Grok Build（原Cursor）或VS Code中编写，使用Promptfoo运行本地测试循环（目标30秒内，为估计值），将提示词作为.txt或.ts文件版本控制在/prompts中，使用当通过率低于85%时阻止的GitHub Actions工作流在CI/CD中门控更改，以及在生产环境中通过10%下降警报监控质量。使用PromptQuorum跨多个模型进行测试。',
         items: [
           '在应用代码旁使用云端API时用Grok Build。需要本地模型或有开源要求时，用VS Code + Cline。',
           '本地测试循环有4步：编写、用3个有代表性的输入测试、与基线对比、通过则提交。目标是用Promptfoo在30秒内完成。',
@@ -1288,12 +1300,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '提示词工程的IDE配置',
         snippets: [
           { type: 'in-one-sentence', text: 'Grok Build（原Cursor）与安装了Cline扩展的VS Code，是覆盖大多数开发者提示词工程需求的两种配置：Grok Build适合云端API工作流，Cline适合开源和本地模型需求。' },
-          { type: 'in-plain-terms', text: '选择你本来就用得最多的编辑器。如果你调用云端API（OpenAI、Anthropic、Google），Grok Build的摩擦最小。如果你需要在本地运行模型或有开源要求，带Cline的VS Code更合适。' },
+          { type: 'in-plain-terms', text: '选择你本来就用得最多的编辑器。如果你调用云端API（OpenAI、Anthropic、Google），Grok Build通常摩擦较小。如果你需要在本地运行模型或有开源要求，带Cline的VS Code更合适。' },
         ],
         content: [
           '**两种配置覆盖了大多数开发者的提示词工程需求：Grok Build（可在应用代码旁编辑提示词文件的AI代码编辑器）和带Cline的VS Code（开源扩展，支持本地模型）。** 选择取决于你的模型访问需求和团队政策。',
-          'Grok Build是一款AI代码编辑器，其文档列出了多家提供商的模型，它的智能体可以读取并编辑与应用代码位于同一项目中的提示词文件。如果你希望在代码旁以最小摩擦编辑提示词，并且团队使用云端API，请选择Grok Build。',
-          '带[Cline](/zh/power-local-llm/cline-review)的VS Code是开源的（Apache-2.0许可证），可通过Ollama或LM Studio连接本地模型，适用于任何语言生态。Cline会读取并编辑项目中的文件，因此可以就地修改提示词文件。如果你有开源要求、出于隐私或成本原因需要在本地运行模型，或者对云端API的使用有限制，请选择带Cline的VS Code。',
+          'Grok Build是一款AI代码编辑器，其文档列出了多家提供商的模型，它的智能体可以读取并编辑与应用代码位于同一项目中的提示词文件。如果你希望在代码旁以较小摩擦编辑提示词，并且团队使用云端API，请选择Grok Build。',
+          '带[Cline](/zh/power-local-llm/cline-review)的VS Code是开源的（Apache-2.0许可证），可通过Ollama或LM Studio连接本地模型，适用于任何语言生态。Cline会读取并编辑项目中的文件，因此可以就地修改提示词文件。如果你有开源要求、出于隐私或成本原因需要在本地运行模型，或者对云端API的使用有限制，请选择带Cline的VS Code。2026年12月16日，Cline 宣布加入 Replit：新账户注册已关闭，源代码仍以 Apache 2.0 许可证保留在 GitHub 上（[Cline 公告](https://cline.bot/announcement)）。',
           'Continue.dev 根据其自身仓库中的公告已不再积极维护（参见[Continue.dev评测](/zh/power-local-llm/continue-dev-review)），因此本指南不建议在新的配置中使用。',
         ],
         callouts: [
@@ -1304,7 +1316,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-test-loop',
         title: '本地提示词测试循环',
         content: [
-          '**本地提示词测试循环有4个步骤：编写提示词、在3个代表性输入上测试、与基线比较、通过则提交。** 使用本地配置的Promptfoo，这个循环应该在30秒内完成。',
+          '**本地提示词测试循环有4个步骤：编写提示词、在3个代表性输入上测试、与基线比较、通过则提交。** 使用本地配置的Promptfoo，这个循环的目标是在30秒内完成（目标值，并非实测）。',
           '步骤1：在IDE中编写或编辑提示词。步骤2：针对3个代表性输入运行提示词 — 一个典型输入、一个边界情况和一个之前导致失败的输入。步骤3：将输出与基线（最后提交的版本）进行比较。步骤4：如果质量保持或改善，使用conventional消息提交。',
           '为本地循环配置Promptfoo：使用`npm install -g promptfoo`安装，在项目根目录创建包含3个测试用例和LLM-as-judge评估器的`promptfooconfig.yaml`，运行`promptfoo eval`。Promptfoo需要较新的Node.js LTS版本（最低版本见其安装页面）；对已有提示词，预留约15分钟，这是估算值而非实测数据。OpenAI 于 2026 年 3 月 9 日宣布将收购 Promptfoo，并表示会继续开发该开源项目；公告指出交易完成须满足惯常的交割条件。',
           '基线比较是关键步骤。没有它，你只测试了绝对质量而不是相对质量——提示词可能通过所有测试，但在细微方面仍比上一版本更差。',
@@ -1333,7 +1345,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '提示词的CI/CD门控',
         content: [
           '**添加一个GitHub Actions工作流，在每个拉取请求上运行Promptfoo或Braintrust，如果通过率低于阈值就让构建失败。** 阈值从85%开始，在稳定测试3个月后提高到95%。',
-          'GitHub Actions工作流结构：创建`.github/workflows/prompt-test.yml`，其中的作业在`pull_request`时触发，安装Promptfoo，在把环境变量`PROMPTFOO_PASS_RATE_THRESHOLD`设置为你的阈值百分比（例如`85`）的情况下运行`npx promptfoo eval --config promptfooconfig.yaml`，并在退出代码非零时失败。根据Promptfoo文档，当至少有一个测试失败或通过率低于该阈值时，`eval`会以退出代码100结束；未设置该变量时，阈值默认为100%。',
+          'GitHub Actions工作流结构：创建`.github/workflows/prompt-test.yml`，其中的作业在`pull_request`时触发，安装Promptfoo，在把环境变量`PROMPTFOO_PASS_RATE_THRESHOLD`设置为你的阈值百分比（例如`85`）的情况下运行`npx promptfoo eval --config promptfooconfig.yaml`，并在退出代码非零时失败。根据Promptfoo文档，当通过率低于该阈值时，`eval`会以退出代码100结束；未设置该变量时，阈值默认为100%，因此任何一个测试失败都会使运行失败。',
           '阈值策略：从85%开始，在允许一定波动的同时仍能发现重大回归。稳定测试3个月且没有误报后，提高到95%。对面向客户、金融、医疗等关键提示词，从90%开始。',
           '在仓库的分支保护设置中，把prompt-test作业添加为必需的状态检查。这样，凡是提示词改动导致测试失败的PR都无法合并，而不涉及提示词的PR不受影响。除了手写作业，也可以使用GitHub Action `promptfoo/promptfoo-action@v1`：它会对修改了提示词文件的拉取请求运行改动前后的对比评估，并把结果作为PR评论发布；Braintrust也提供类似的GitHub Action。',
           '先放低成本的确定性检查，再放由模型评分的检查。根据 Promptfoo 文档，`contains`、`is-json`、`regex`、`cost`、`latency` 等断言类型无需评判模型即可运行，而 `llm-rubric` 和 `factuality` 使用模型作为评分者；每种类型都可以加前缀 `not-` 取反。至少加入一个试图覆盖提示词指令的边缘用例（提示词注入输入），并断言输出不包含被禁止的内容。',
@@ -1391,7 +1403,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'Cursor 更名为 Grok Build（grok.com 公告，2026年11月30日；阅读于2026年12月22日）', url: 'https://grok.com/news/cursor-is-now-grok-build' },
           { title: 'Grok Build 文档（阅读于2026年12月22日）', url: 'https://docs.grok.com/build' },
+          { title: 'Grok Build：模型与定价（阅读于2026年12月22日）', url: 'https://docs.grok.com/build/agents-window/models-and-pricing' },
           { title: 'Cline (GitHub; 阅读于2026年12月22日)', url: 'https://github.com/cline/cline' },
+          { title: 'Cline：公告（阅读于2026年12月22日）', url: 'https://cline.bot/announcement' },
           { title: 'Continue (GitHub)：仓库公告（阅读于2026年12月22日）', url: 'https://github.com/continuedev/continue' },
           { title: 'Promptfoo：命令行与环境变量（阅读于2026年12月22日）', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
           { title: 'Promptfoo：GitHub Action（阅读于2026年12月22日）', url: 'https://www.promptfoo.dev/docs/integrations/github-action/' },
@@ -1450,7 +1464,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       url: 'https://www.promptquorum.com/ar/prompt-engineering/prompt-engineering-for-developers-workflow',
       datePublished: '2026-05-02',
       dateModified: '2026-12-22',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'ar'),
       inLanguage: 'ar',
@@ -1472,7 +1486,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'tldr',
         title: 'ملخص',
         isTldr: true,
-        content: 'يتضمّن سير عمل هندسة البرومبت للمطوّرين 5 مراحل: الكتابة في Grok Build (‏Cursor سابقاً) أو VS Code، تشغيل حلقة اختبار محلي مع Promptfoo في أقل من 30 ثانية، إصدار البرومبتات كملفات .txt أو .ts في /prompts، التحكم في التغييرات عبر CI/CD بسير عمل GitHub Actions يُوقف البناء إذا انخفضت نسبة النجاح دون 85%، ومراقبة الجودة في الإنتاج مع تنبيهات عند انخفاضات بنسبة 10%. استخدم PromptQuorum للاختبار عبر نماذج متعددة.',
+        content: 'يتضمّن سير عمل هندسة البرومبت للمطوّرين 5 مراحل: الكتابة في Grok Build (‏Cursor سابقاً) أو VS Code، تشغيل حلقة اختبار محلي مع Promptfoo (الهدف أقل من 30 ثانية، وهو تقدير)، إصدار البرومبتات كملفات .txt أو .ts في /prompts، التحكم في التغييرات عبر CI/CD بسير عمل GitHub Actions يُوقف البناء إذا انخفضت نسبة النجاح دون 85%، ومراقبة الجودة في الإنتاج مع تنبيهات عند انخفاضات بنسبة 10%. استخدم PromptQuorum للاختبار عبر نماذج متعددة.',
         items: [
           'استخدم Grok Build للعمل مع واجهات API السحابية بجوار كود تطبيقك. واستخدم VS Code + Cline للنماذج المحلية أو متطلبات المصدر المفتوح.',
           'حلقة الاختبار المحلية من 4 خطوات: اكتب، واختبر على 3 مدخلات تمثيلية، وقارن بخط الأساس، وأجرِ الالتزام إذا نجح الاختبار. الهدف أقل من 30 ثانية مع Promptfoo.',
@@ -1487,12 +1501,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'إعداد بيئة التطوير لهندسة البرومبت',
         snippets: [
           { type: 'in-one-sentence', text: 'Grok Build (‏Cursor سابقاً) وVS Code مع إضافة Cline هما الإعدادان اللذان يغطيان معظم احتياجات هندسة البرومبت لدى المطوّرين: Grok Build لسير العمل مع واجهات API السحابية، وCline لمتطلبات المصدر المفتوح والنماذج المحلية.' },
-          { type: 'in-plain-terms', text: 'اختر المحرر الذي تقضي فيه معظم وقتك أصلاً. إذا كنت تستدعي واجهات API السحابية (OpenAI وAnthropic وGoogle) فإن Grok Build يضيف أقل قدر من الاحتكاك. وإذا كنت بحاجة إلى تشغيل النماذج محلياً أو لديك متطلبات مصدر مفتوح فإن VS Code مع Cline هو الخيار المناسب.' },
+          { type: 'in-plain-terms', text: 'اختر المحرر الذي تقضي فيه معظم وقتك أصلاً. إذا كنت تستدعي واجهات API السحابية (OpenAI وAnthropic وGoogle) فإن Grok Build يضيف عادةً قدراً قليلاً من الاحتكاك. وإذا كنت بحاجة إلى تشغيل النماذج محلياً أو لديك متطلبات مصدر مفتوح فإن VS Code مع Cline هو الخيار المناسب.' },
         ],
         content: [
           '**يغطي إعدادان معظم احتياجات هندسة البرومبت لدى المطوّرين: Grok Build (محرر كود بالذكاء الاصطناعي يحرّر ملفات البرومبت بجوار كود تطبيقك) وVS Code مع Cline (إضافة مفتوحة المصدر تدعم النماذج المحلية).** ويعتمد الاختيار على متطلبات وصولك إلى النماذج وسياسة فريقك.',
-          'Grok Build محرر كود بالذكاء الاصطناعي تُدرج وثائقه نماذج من عدة مزوّدين، ويستطيع وكيله قراءة ملفات البرومبت وتحريرها داخل المشروع نفسه الذي يضم كود تطبيقك. استخدم Grok Build إذا أردت تحرير البرومبت بأقل احتكاك بجوار الكود وكان فريقك يستخدم واجهات API السحابية.',
-          'VS Code مع [Cline](/ar/power-local-llm/cline-review) مفتوح المصدر (رخصة Apache-2.0)، ويتصل بالنماذج المحلية عبر Ollama أو LM Studio، ويعمل مع أي منظومة لغات. يقرأ Cline الملفات في مشروعك ويحرّرها، لذا يمكنه تعديل ملفات البرومبت في مكانها. استخدم VS Code مع Cline إذا كانت لديك متطلبات مصدر مفتوح، أو احتجت إلى تشغيل النماذج محلياً لأسباب تتعلق بالخصوصية أو التكلفة، أو كانت هناك قيود على استخدام واجهات API السحابية.',
+          'Grok Build محرر كود بالذكاء الاصطناعي تُدرج وثائقه نماذج من عدة مزوّدين، ويستطيع وكيله قراءة ملفات البرومبت وتحريرها داخل المشروع نفسه الذي يضم كود تطبيقك. استخدم Grok Build إذا أردت تحرير البرومبت باحتكاك قليل بجوار الكود وكان فريقك يستخدم واجهات API السحابية.',
+          'VS Code مع [Cline](/ar/power-local-llm/cline-review) مفتوح المصدر (رخصة Apache-2.0)، ويتصل بالنماذج المحلية عبر Ollama أو LM Studio، ويعمل مع أي منظومة لغات. يقرأ Cline الملفات في مشروعك ويحرّرها، لذا يمكنه تعديل ملفات البرومبت في مكانها. استخدم VS Code مع Cline إذا كانت لديك متطلبات مصدر مفتوح، أو احتجت إلى تشغيل النماذج محلياً لأسباب تتعلق بالخصوصية أو التكلفة، أو كانت هناك قيود على استخدام واجهات API السحابية. أعلنت Cline في 16 ديسمبر 2026 أنها تنضم إلى Replit: أُغلق التسجيل للحسابات الجديدة، ويبقى الكود المصدري على GitHub برخصة Apache-2.0 ([إعلان Cline](https://cline.bot/announcement)).',
           'لم يعد Continue.dev يُصان بنشاط وفق الإشعار في مستودعه الخاص (راجع [مراجعة Continue.dev](/ar/power-local-llm/continue-dev-review))، ولذلك لا يوصي به هذا الدليل للإعدادات الجديدة.',
         ],
         callouts: [
@@ -1503,7 +1517,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-test-loop',
         title: 'حلقة الاختبار المحلي',
         content: [
-          '**حلقة الاختبار المحلي مكوّنة من 4 خطوات: كتابة البرومبت، اختباره على 3 مدخلات تمثيلية، المقارنة بالخط الأساسي، والتأكيد إذا نجح.** ينبغي أن تستغرق هذه الحلقة أقل من 30 ثانية مع تهيئة Promptfoo محلياً.',
+          '**حلقة الاختبار المحلي مكوّنة من 4 خطوات: كتابة البرومبت، اختباره على 3 مدخلات تمثيلية، المقارنة بالخط الأساسي، والتأكيد إذا نجح.** هدف هذه الحلقة أن تستغرق أقل من 30 ثانية مع تهيئة Promptfoo محلياً (هدف وليس قياساً).',
           'الخطوة 1: كتابة البرومبت أو تحريره في بيئة التطوير. الخطوة 2: تشغيله على 3 مدخلات تمثيلية — مدخل نموذجي وحالة حافّة وحالة تسبّبت في فشل سابق. الخطوة 3: مقارنة المخرجات بالخط الأساسي (آخر إصدار مؤكَّد). الخطوة 4: إذا حافظت الجودة على مستواها أو تحسّنت، أكّد بتعليق تقليدي.',
           'لتهيئة Promptfoo للحلقة المحلية: ثبّته بـ`npm install -g promptfoo`، أنشئ `promptfooconfig.yaml` في جذر المشروع مع 3 حالات اختبار ومقيّم LLM-as-judge. شغّل `promptfoo eval`. يحتاج Promptfoo إلى إصدار LTS حديث من Node.js (الحد الأدنى في صفحة التثبيت الخاصة به)؛ خصّص نحو 15 دقيقة لبرومبت قائم، وهذا تقدير وليس رقماً مقيساً. أعلنت OpenAI في 9 مارس 2026 أنها ستستحوذ على Promptfoo، وقالت إنها ستواصل تطوير المشروع مفتوح المصدر؛ وذكر الإعلان أن إتمام الصفقة يخضع لشروط الإتمام المعتادة.',
           'المقارنة بالخط الأساسي هي الخطوة الأساسية. فدونها تختبر الجودة المطلقة دون النسبية — فقد يجتاز البرومبت كل الاختبارات ومع ذلك يكون أسوأ من الإصدار السابق في جوانب دقيقة.',
@@ -1532,7 +1546,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'بوابات CI/CD للبرومبتات',
         content: [
           '**أضف سير عمل GitHub Actions يُشغّل Promptfoo أو Braintrust في كل طلب دمج ويُفشل البناء إذا انخفضت نسبة النجاح دون العتبة.** ابدأ العتبة بـ85% وارفعها إلى 95% بعد 3 أشهر من الاختبارات المستقرة.',
-          'هيكل سير عمل GitHub Actions: أنشئ `.github/workflows/prompt-test.yml` بوظيفة تُفعَّل عند `pull_request` وتُثبّت Promptfoo وتُشغّل `npx promptfoo eval --config promptfooconfig.yaml` مع ضبط متغير البيئة `PROMPTFOO_PASS_RATE_THRESHOLD` على عتبتك كنسبة مئوية (مثلاً `85`)، وتفشل عندما يكون رمز الخروج غير صفري. وفق وثائق Promptfoo، ينتهي `eval` برمز الخروج 100 عندما يفشل اختبار واحد على الأقل أو تقل نسبة النجاح عن تلك العتبة؛ وبدون المتغير تكون العتبة الافتراضية 100%.',
+          'هيكل سير عمل GitHub Actions: أنشئ `.github/workflows/prompt-test.yml` بوظيفة تُفعَّل عند `pull_request` وتُثبّت Promptfoo وتُشغّل `npx promptfoo eval --config promptfooconfig.yaml` مع ضبط متغير البيئة `PROMPTFOO_PASS_RATE_THRESHOLD` على عتبتك كنسبة مئوية (مثلاً `85`)، وتفشل عندما يكون رمز الخروج غير صفري. وفق وثائق Promptfoo، ينتهي `eval` برمز الخروج 100 عندما تقل نسبة النجاح عن تلك العتبة؛ وبدون المتغير تكون العتبة الافتراضية 100%، فيُفشل أي اختبار فاشل التشغيل.',
           'استراتيجية العتبة: ابدأ بـ85% للسماح ببعض التباين مع اكتشاف الانحدارات الكبيرة. بعد 3 أشهر من الاختبارات المستقرة دون إخفاقات خاطئة، ارفعها إلى 95%. وإذا كانت لديك برومبتات حرجة (موجّهة للعملاء أو مالية أو طبية) فابدأ بـ90%.',
           'أضف وظيفة prompt-test كفحص حالة مطلوب في إعدادات حماية الفروع بالمستودع. يمنع ذلك دمج أي طلب دمج يسبّب فيه تغيير في برومبت فشل الاختبار، دون حجب الطلبات التي لا تمسّ البرومبتات. وبديلاً عن وظيفة مكتوبة يدوياً، يُشغّل GitHub Action المسمّى `promptfoo/promptfoo-action@v1` تقييماً قبل التغيير وبعده على طلبات الدمج التي تعدّل ملفات البرومبت وينشر النتائج تعليقاً على الطلب؛ ويوفّر Braintrust أيضاً GitHub Action مماثلاً.',
           'ضع الفحوصات الحتمية منخفضة الكلفة قبل الفحوصات التي يقيّمها نموذج. وفق وثائق Promptfoo، تعمل أنواع التأكيدات مثل `contains` و`is-json` و`regex` و`cost` و`latency` دون نموذج حَكَم، بينما يستخدم `llm-rubric` و`factuality` نموذجاً مقيِّماً، ويمكن نفي أي نوع بالبادئة `not-`. أضف حالة حافّة واحدة على الأقل تحاول تجاوز تعليمات البرومبت (مدخل حقن برومبت) وتحقق من أن المخرجات لا تحتوي المحتوى الممنوع.',
@@ -1590,7 +1604,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'Cursor أصبح Grok Build (إعلان على grok.com، 30 نوفمبر 2026؛ قُرئ في 22 ديسمبر 2026)', url: 'https://grok.com/news/cursor-is-now-grok-build' },
           { title: 'وثائق Grok Build (قُرئ في 22 ديسمبر 2026)', url: 'https://docs.grok.com/build' },
+          { title: 'Grok Build: النماذج والأسعار (قُرئ في 22 ديسمبر 2026)', url: 'https://docs.grok.com/build/agents-window/models-and-pricing' },
           { title: 'Cline (GitHub؛ قُرئ في 22 ديسمبر 2026)', url: 'https://github.com/cline/cline' },
+          { title: 'Cline: إعلان (قُرئ في 22 ديسمبر 2026)', url: 'https://cline.bot/announcement' },
           { title: 'Continue (GitHub): إشعار المستودع (قُرئ في 22 ديسمبر 2026)', url: 'https://github.com/continuedev/continue' },
           { title: 'Promptfoo: سطر الأوامر ومتغيرات البيئة (قُرئ في 22 ديسمبر 2026)', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
           { title: 'Promptfoo: GitHub Action (قُرئ في 22 ديسمبر 2026)', url: 'https://www.promptfoo.dev/docs/integrations/github-action/' },
@@ -1677,7 +1693,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'tldr',
         title: 'TL;DR',
         isTldr: true,
-        content: '개발자 프롬프트 엔지니어링 워크플로우는 5단계로 구성됩니다: Grok Build(구 Cursor) 또는 VS Code에서 작성, 30초 미만으로 Promptfoo 로컬 테스트 루프 실행, /prompts에 .txt 또는 .ts 파일로 프롬프트 버전 관리, 85% 미만 통과율을 차단하는 GitHub Actions 워크플로우로 CI/CD에서 변경사항 게이팅, 그리고 10% 하락 시 알림을 통한 프로덕션 품질 모니터링. 여러 모델 간 테스트에는 PromptQuorum을 활용하십시오.',
+        content: '개발자 프롬프트 엔지니어링 워크플로우는 5단계로 구성됩니다: Grok Build(구 Cursor) 또는 VS Code에서 작성, Promptfoo 로컬 테스트 루프 실행(목표 30초 미만, 추정치), /prompts에 .txt 또는 .ts 파일로 프롬프트 버전 관리, 85% 미만 통과율을 차단하는 GitHub Actions 워크플로우로 CI/CD에서 변경사항 게이팅, 그리고 10% 하락 시 알림을 통한 프로덕션 품질 모니터링. 여러 모델 간 테스트에는 PromptQuorum을 활용하십시오.',
         items: [
           '애플리케이션 코드 옆에서 클라우드 API를 다룰 때는 Grok Build를 사용하십시오. 로컬 모델이나 오픈소스 요건에는 VS Code + Cline을 사용하십시오.',
           '로컬 테스트 루프는 4단계입니다. 작성, 대표 입력 3개로 테스트, 베이스라인과 비교, 통과하면 커밋. Promptfoo로 30초 이내를 목표로 하십시오.',
@@ -1692,12 +1708,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '프롬프트 엔지니어링을 위한 IDE 설정',
         snippets: [
           { type: 'in-one-sentence', text: 'Grok Build(구 Cursor)와 Cline 확장을 설치한 VS Code는 개발자 프롬프트 엔지니어링 요구의 대부분을 충족하는 두 가지 구성입니다. 클라우드 API 워크플로우에는 Grok Build, 오픈소스와 로컬 모델 요건에는 Cline이 적합합니다.' },
-          { type: 'in-plain-terms', text: '이미 가장 많은 시간을 보내는 에디터를 고르십시오. 클라우드 API(OpenAI, Anthropic, Google)를 호출한다면 Grok Build가 마찰이 가장 적습니다. 모델을 로컬에서 실행해야 하거나 오픈소스 요건이 있다면 Cline이 있는 VS Code가 알맞습니다.' },
+          { type: 'in-plain-terms', text: '이미 가장 많은 시간을 보내는 에디터를 고르십시오. 클라우드 API(OpenAI, Anthropic, Google)를 호출한다면 Grok Build가 마찰이 적은 편입니다. 모델을 로컬에서 실행해야 하거나 오픈소스 요건이 있다면 Cline이 있는 VS Code가 알맞습니다.' },
         ],
         content: [
           '**두 가지 구성이 개발자 프롬프트 엔지니어링 요구의 대부분을 충족합니다. Grok Build(애플리케이션 코드 옆에서 프롬프트 파일을 편집하는 AI 코드 에디터)와 Cline이 있는 VS Code(오픈소스 확장, 로컬 모델 지원)입니다.** 선택은 모델 접근 요건과 팀 정책에 따라 달라집니다.',
-          'Grok Build는 문서에 여러 공급업체의 모델이 나열된 AI 코드 에디터로, 에이전트가 애플리케이션 코드와 같은 프로젝트의 프롬프트 파일을 읽고 편집할 수 있습니다. 코드 옆에서 최소한의 마찰로 프롬프트를 편집하고 싶고 팀이 클라우드 API를 사용한다면 Grok Build를 선택하십시오.',
-          '[Cline](/ko/power-local-llm/cline-review)이 있는 VS Code는 오픈소스(Apache-2.0 라이선스)이며, Ollama나 LM Studio를 통해 로컬 모델에 연결되고, 어떤 언어 생태계에서도 작동합니다. Cline은 프로젝트의 파일을 읽고 편집하므로 프롬프트 파일을 그 자리에서 수정할 수 있습니다. 오픈소스 요건이 있거나, 개인정보 보호나 비용 때문에 모델을 로컬에서 실행해야 하거나, 클라우드 API 사용에 제한이 있다면 Cline이 있는 VS Code를 선택하십시오.',
+          'Grok Build는 문서에 여러 공급업체의 모델이 나열된 AI 코드 에디터로, 에이전트가 애플리케이션 코드와 같은 프로젝트의 프롬프트 파일을 읽고 편집할 수 있습니다. 코드 옆에서 마찰이 적게 프롬프트를 편집하고 싶고 팀이 클라우드 API를 사용한다면 Grok Build를 선택하십시오.',
+          '[Cline](/ko/power-local-llm/cline-review)이 있는 VS Code는 오픈소스(Apache-2.0 라이선스)이며, Ollama나 LM Studio를 통해 로컬 모델에 연결되고, 어떤 언어 생태계에서도 작동합니다. Cline은 프로젝트의 파일을 읽고 편집하므로 프롬프트 파일을 그 자리에서 수정할 수 있습니다. 오픈소스 요건이 있거나, 개인정보 보호나 비용 때문에 모델을 로컬에서 실행해야 하거나, 클라우드 API 사용에 제한이 있다면 Cline이 있는 VS Code를 선택하십시오. Cline은 2026년 12월 16일 Replit에 합류한다고 발표했습니다. 신규 계정 가입은 중단되었고, 소스 코드는 Apache 2.0 라이선스로 GitHub에 남습니다([Cline 발표](https://cline.bot/announcement)).',
           'Continue.dev는 자체 저장소의 공지에 따르면 더 이상 적극적으로 유지보수되지 않으므로([Continue.dev 리뷰](/ko/power-local-llm/continue-dev-review) 참조) 이 가이드는 새로운 구성에는 권장하지 않습니다.',
         ],
         callouts: [
@@ -1708,7 +1724,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-test-loop',
         title: '로컬 프롬프트 테스트 루프',
         content: [
-          '**로컬 프롬프트 테스트 루프는 4단계로 구성됩니다: 프롬프트 작성, 3개의 대표 입력으로 테스트, 기준선과 비교, 통과 시 커밋.** Promptfoo를 로컬에 구성하면 이 루프가 30초 미만으로 완료되어야 합니다.',
+          '**로컬 프롬프트 테스트 루프는 4단계로 구성됩니다: 프롬프트 작성, 3개의 대표 입력으로 테스트, 기준선과 비교, 통과 시 커밋.** Promptfoo를 로컬에 구성하면 이 루프는 30초 미만으로 완료하는 것을 목표로 합니다(측정값이 아닌 목표).',
           '1단계: IDE에서 프롬프트를 작성하거나 편집합니다. 2단계: 3개의 대표 입력(일반적인 입력 1개, 엣지 케이스 1개, 이전에 실패를 유발한 입력 1개)에 대해 프롬프트를 실행합니다. 3단계: 기준선(마지막으로 커밋된 버전)과 출력을 비교합니다. 4단계: 품질이 유지되거나 개선된다면 컨벤셔널 메시지와 함께 커밋합니다.',
           '로컬 루프를 위한 Promptfoo 설정: `npm install -g promptfoo`로 설치하고, 3개의 테스트 케이스와 LLM-as-judge 평가자가 포함된 `promptfooconfig.yaml`을 프로젝트 루트에 생성합니다. `promptfoo eval`을 실행하여 테스트 스위트를 실행합니다. Promptfoo에는 최신 Node.js LTS 릴리스가 필요합니다(최소 버전은 설치 페이지 참조). 기존 프롬프트라면 약 15분을 예상하십시오. 실측값이 아니라 추정치입니다. OpenAI는 2026년 3월 9일 Promptfoo 인수를 발표하면서 오픈소스 프로젝트를 계속 개발하겠다고 밝혔고, 발표문은 인수 완료가 통상적인 종결 조건에 따른다고 적었습니다.',
           '기준선 비교가 핵심 단계입니다. 이 단계 없이는 절대적 품질만 테스트하고 상대적 품질은 테스트하지 못합니다 — 프롬프트가 모든 테스트를 통과하더라도 미묘한 차원에서 이전 버전보다 더 나쁠 수 있습니다.',
@@ -1737,7 +1753,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '프롬프트용 CI/CD 게이트',
         content: [
           '**모든 풀 리퀘스트에서 Promptfoo 또는 Braintrust를 실행하고 통과율이 임계값 아래로 떨어지면 빌드를 실패시키는 GitHub Actions 워크플로우를 추가하십시오.** 임계값은 85%로 시작하고 3개월간 안정적인 테스트 후 95%로 올리십시오.',
-          'GitHub Actions 워크플로우 구조: `.github/workflows/prompt-test.yml`을 만들고, `pull_request`에서 실행되어 Promptfoo를 설치한 뒤 환경 변수 `PROMPTFOO_PASS_RATE_THRESHOLD`를 임계값(퍼센트, 예: `85`)으로 설정하여 `npx promptfoo eval --config promptfooconfig.yaml`을 실행하고, 종료 코드가 0이 아니면 실패하는 작업을 넣으십시오. Promptfoo 문서에 따르면 `eval`은 테스트가 하나 이상 실패하거나 통과율이 그 임계값 아래일 때 종료 코드 100으로 끝납니다. 변수를 설정하지 않으면 임계값은 기본적으로 100%입니다.',
+          'GitHub Actions 워크플로우 구조: `.github/workflows/prompt-test.yml`을 만들고, `pull_request`에서 실행되어 Promptfoo를 설치한 뒤 환경 변수 `PROMPTFOO_PASS_RATE_THRESHOLD`를 임계값(퍼센트, 예: `85`)으로 설정하여 `npx promptfoo eval --config promptfooconfig.yaml`을 실행하고, 종료 코드가 0이 아니면 실패하는 작업을 넣으십시오. Promptfoo 문서에 따르면 `eval`은 통과율이 그 임계값 아래일 때 종료 코드 100으로 끝납니다. 변수를 설정하지 않으면 임계값은 기본적으로 100%이므로 테스트가 하나만 실패해도 실행이 실패합니다.',
           '임계값 전략: 큰 회귀는 잡으면서 어느 정도의 편차는 허용하도록 85%로 시작하십시오. 거짓 실패 없이 3개월간 안정적인 테스트 후 95%로 올리십시오. 고객 대면, 금융, 의료처럼 중요한 프롬프트는 90%로 시작하십시오.',
           '저장소의 브랜치 보호 설정에서 prompt-test 작업을 필수 상태 검사로 추가하십시오. 이렇게 하면 프롬프트 변경으로 테스트가 실패하는 PR의 병합을 막으면서도, 프롬프트를 건드리지 않는 PR은 차단하지 않습니다. 직접 작성한 작업 대신 GitHub Action `promptfoo/promptfoo-action@v1`을 사용할 수도 있습니다. 프롬프트 파일을 변경하는 풀 리퀘스트에서 변경 전후 평가를 실행하고 결과를 PR 댓글로 게시합니다. Braintrust도 비슷한 GitHub Action을 제공합니다.',
           '모델이 채점하는 검사보다 비용이 적은 결정적 검사를 먼저 두십시오. Promptfoo 문서에 따르면 `contains`, `is-json`, `regex`, `cost`, `latency` 같은 어서션 유형은 판정용 모델 없이 실행되고, `llm-rubric`과 `factuality`는 모델을 채점자로 사용합니다. 모든 유형은 접두사 `not-`으로 부정할 수 있습니다. 프롬프트의 지시를 덮어쓰려는 엣지 케이스(프롬프트 인젝션 입력)를 하나 이상 추가하고, 출력에 금지된 내용이 없는지 검증하십시오.',
@@ -1795,7 +1811,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'Cursor가 Grok Build로 바뀜(grok.com 발표, 2026년 11월 30일; 읽은 날짜: 2026년 12월 22일)', url: 'https://grok.com/news/cursor-is-now-grok-build' },
           { title: 'Grok Build 문서 (읽은 날짜: 2026년 12월 22일)', url: 'https://docs.grok.com/build' },
+          { title: 'Grok Build: 모델과 가격 (읽은 날짜: 2026년 12월 22일)', url: 'https://docs.grok.com/build/agents-window/models-and-pricing' },
           { title: 'Cline (GitHub; 읽은 날짜: 2026년 12월 22일)', url: 'https://github.com/cline/cline' },
+          { title: 'Cline: 발표 (읽은 날짜: 2026년 12월 22일)', url: 'https://cline.bot/announcement' },
           { title: 'Continue (GitHub): 저장소 공지 (읽은 날짜: 2026년 12월 22일)', url: 'https://github.com/continuedev/continue' },
           { title: 'Promptfoo: 명령줄과 환경 변수 (읽은 날짜: 2026년 12월 22일)', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
           { title: 'Promptfoo: GitHub Action (읽은 날짜: 2026년 12월 22일)', url: 'https://www.promptfoo.dev/docs/integrations/github-action/' },
