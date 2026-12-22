@@ -1,0 +1,834 @@
+
+## 2026-12-22 (vs origin/main)
+- On Device LLM is a free Android chat app that, according to its Google Play listing and privacy policy, runs open-weight language models on the phone without an account. Google Play titles it "Local LLM"; it is a different app from the iPhone and Mac apps On Device AI and AI on Device. This review r
+- On Device LLM review: free, closed-source Android app (com.ondevicellm) that says it runs open-weight models offline. Licences, languages, offline check.
+- **Warning: On Device LLM has had no update since 11 September 2026 (version 1.0), so it may be unmaintained — check that it works on your device before relying on it.** **On Device LLM is a free, closed-source Android app that says it runs open-weight models such as Llama 3.2 on the phone with no ac
+- No update since 11 September 2026, so a stale warning applies.
+- Built-in Models: Licences and Languages
+- How to Check the Offline Claim
+- Age and reach: the first release is version 1.0, last updated on 11 September 2026, and Google Play now shows 1K+ downloads, so there is little track record yet.
+- Maintenance: the last update is 102 days old as of 22 December 2026, past the 3-month mark, so a stale warning applies.
+- This review is based on the Google Play listing and the developer\'s website and privacy policy, checked on 22 December 2026. No hands-on use, benchmarking or network inspection was done.
+- Version reviewed: 1.0, shown on Google Play as last updated on 11 September 2026 (no newer update was listed on 22 December 2026); the release notes call it the first release. The listing names no source repository.
+- **Offline claim.** The description says the app still works with the phone in airplane mode; the smallest model, SmolLM2 360M, is a 369 MB download.
+- Built-in Models: Licences and Languages
+- **Of the seven built-in models, only Qwen2.5 lists Chinese, Japanese and Korean as supported languages; Llama 3.2 lists German, French, Spanish and Portuguese but not Japanese or Korean.** The table combines the licence names from the developer\'s terms of service with the language statements on eac
+- 29+, incl. Chinese, Japanese, Korean, German
+- English (model card language tag)
+- Llama 3.2 Community License
+- English, German, French, Spanish and 4 more
+- Llama 3.2 officially supports English, German, French, Italian, Portuguese, Hindi, Spanish and Thai. A model can still reply in other languages, but the publisher does not list them. The listing does not say which build or quantisation of each model the app ships; how they behave in this app and in 
+- The [terms of service](https://on-device-llm-ff80d.web.app/terms.html), last updated on 24 August 2026, add that the app is provided as is and may change or be discontinued at any time, and that each downloaded model carries its publisher\'s own licence. They say the developer cannot monitor or filt
+- How to Check the Offline Claim on Your Own Phone
+- **The offline claim can be tried on your own phone in a few minutes, without extra tools.** These steps are a suggestion based on the listing and the policy, not a test PromptQuorum ran.
+- **Download one model on Wi-Fi.** SmolLM2 360M is the smallest, at 369 MB.
+- **Switch on airplane mode.** Open a new chat and send a prompt; a reply with no connection shows that this model runs without the network, as the listing says.
+- **Check data use.** Chat for a while, then open the per-app data usage screen in your phone\'s Settings (it differs by Android version). It shows how much data the app moved, not what was in it.
+- **Leave the local API off unless you need it.** It has no authentication, so enable it only on a network you trust; the app shows a notification while it runs.
+- **Clear your data after testing.** The policy says uninstalling the app or clearing its storage deletes chats, models and settings.
+- **The developer contact.** The privacy policy and the terms of service both show a placeholder contact address (SUPPORT@EXAMPLE.COM); the support email is on the Google Play listing.
+- [Off Grid AI](/power-local-llm/off-grid-ai-review)
+- Open-source chat plus vision, image and speech models
+- Is there an On Device LLM APK, and should I sideload it?
+- The developer\'s website has no download link, and Google Play is the only official source this review found, so install from Google Play. An APK from a third-party mirror cannot be tied to the developer, and nothing in this review covers it.
+- What does ondevicellm mean?
+- ondevicellm is the end of the Android package name com.ondevicellm, which identifies the app on Google Play. The store lists the app under the title "Local LLM".
+- How does On Device LLM differ from PocketPal AI?
+- Both run GGUF models on the phone. On Device LLM is closed source, Android-only and lists an optional OpenAI-compatible local API; [PocketPal AI](/power-local-llm/pocketpal-ai-review) is MIT-licensed and available for iOS and Android.
+- Does On Device LLM answer in German, Japanese or Korean?
+- It depends on the model. Qwen2.5 lists German, Japanese and Korean among its supported languages; Llama 3.2 lists German but not Japanese or Korean; SmolLM2, TinyLlama and Gemma 2 are listed as English-language models. Answer quality in each language was not tested here.
+- How much free RAM does On Device LLM need?
+- The listing says roughly 1 to 3 GB of free RAM depending on the model, on a 64-bit device with Android 7.0 or later, and notes that larger models are noticeably slower on older phones. The 369 MB SmolLM2 is the smallest of the seven.
+- Is On Device LLM still being updated?
+- Google Play lists the last update as 11 September 2026 (version 1.0). That is 102 days before 22 December 2026, so this page carries a stale warning until a newer update is verified.
+- On Device LLM is a free Android chat app with a clear offline pitch, a GGUF link import and a local API, but it has had no update since 11 September 2026, is closed source and shows 1K+ downloads, and its offline and privacy claims are untested. It suits readers who want to try a small, account-less
+- [On Device LLM on Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — description, release notes, update date, download count and Data safety section, checked 22 December 2026.
+- [On Device LLM website](https://on-device-llm-ff80d.web.app/) — the developer\'s site, checked 22 December 2026.
+- [On Device LLM terms of service](https://on-device-llm-ff80d.web.app/terms.html) — licence, third-party model licences, local API, governing law; last updated 24 August 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [Local AI on Android in 2026](/power-local-llm/local-ai-on-android-guide) — what is possible on a phone and the apps we cover.
+- On Device LLM ist eine kostenlose Android-Chat-App, die laut Google-Play-Eintrag und Datenschutzerklärung Open-Weight-Sprachmodelle ohne Konto auf dem Telefon ausführt. Bei Google Play heißt sie „Local LLM“; sie ist eine andere App als die iPhone- und Mac-Apps On Device AI und AI on Device. Diese Re
+- **Warnung: On Device LLM wurde seit dem 11. September 2026 (Version 1.0) nicht aktualisiert und wird möglicherweise nicht mehr gepflegt — prüfen Sie vor dem Einsatz, ob die App auf Ihrem Gerät funktioniert.** **On Device LLM ist eine kostenlose, nicht quelloffene Android-App, die Open-Weight-Modelle
+- Seit dem 11. September 2026 kein Update, daher gilt eine Warnung wegen fehlender Pflege.
+- Eingebaute Modelle: Lizenzen und Sprachen
+- Offline-Angabe selbst prüfen
+- Alter und Reichweite: Die erste Veröffentlichung ist Version 1.0, zuletzt aktualisiert am 11. September 2026, und Google Play zeigt inzwischen 1K+ Downloads; es gibt also noch kaum eine Erfolgsbilanz.
+- Pflege: Das letzte Update liegt zum 22. Dezember 2026 102 Tage zurück und damit über der Grenze von drei Monaten, daher gilt eine Warnung wegen fehlender Pflege.
+- Diese Rezension stützt sich auf den Google-Play-Eintrag sowie die Website und die Datenschutzerklärung des Entwicklers, geprüft am 22. Dezember 2026. Es wurde weder die App praktisch genutzt noch ein Benchmark oder eine Netzwerkanalyse durchgeführt.
+- Geprüfte Version: 1.0, bei Google Play zuletzt aktualisiert am 11. September 2026 (am 22. Dezember 2026 war kein neueres Update aufgeführt); die Versionshinweise nennen sie die erste Veröffentlichung. Der Eintrag nennt kein Quellcode-Repository.
+- **Offline-Angabe.** Laut Beschreibung funktioniert die App auch im Flugmodus; das kleinste Modell, SmolLM2 360M, umfasst 369 MB.
+- Eingebaute Modelle: Lizenzen und Sprachen
+- **Von den sieben eingebauten Modellen führt nur Qwen2.5 Chinesisch, Japanisch und Koreanisch als unterstützte Sprachen auf; Llama 3.2 nennt Deutsch, Französisch, Spanisch und Portugiesisch, aber nicht Japanisch oder Koreanisch.** Die Tabelle verbindet die Lizenznamen aus den Nutzungsbedingungen des 
+- Lizenz (Nutzungsbedingungen)
+- Lizenz (Nutzungsbedingungen)
+- Lizenz (Nutzungsbedingungen)
+- 29+, u. a. Chinesisch, Japanisch, Koreanisch, Deutsch
+- Lizenz (Nutzungsbedingungen)
+- Englisch (Sprach-Tag der Modellkarte)
+- Lizenz (Nutzungsbedingungen)
+- Llama 3.2 Community License
+- Englisch, Deutsch, Französisch, Spanisch + 4 weitere
+- Lizenz (Nutzungsbedingungen)
+- Llama 3.2 unterstützt offiziell Englisch, Deutsch, Französisch, Italienisch, Portugiesisch, Hindi, Spanisch und Thai. Ein Modell kann auch in anderen Sprachen antworten, der Herausgeber führt sie aber nicht auf. Der Eintrag sagt nicht, welche Variante oder Quantisierung der Modelle die App enthält; 
+- Die [Nutzungsbedingungen](https://on-device-llm-ff80d.web.app/terms.html), zuletzt aktualisiert am 24. August 2026, ergänzen, dass die App „wie besehen“ bereitgestellt wird und jederzeit geändert oder eingestellt werden kann und dass jedes heruntergeladene Modell der Lizenz seines Herausgebers unter
+- Offline-Angabe auf dem eigenen Telefon prüfen
+- **Die Offline-Angabe lässt sich in wenigen Minuten und ohne Zusatzwerkzeuge auf dem eigenen Telefon ausprobieren.** Die Schritte sind ein Vorschlag auf Grundlage von Eintrag und Datenschutzerklärung, kein Test, den PromptQuorum durchgeführt hat.
+- **Ein Modell per WLAN laden.** SmolLM2 360M ist mit 369 MB das kleinste.
+- **Flugmodus einschalten.** Öffnen Sie einen neuen Chat und senden Sie einen Prompt; eine Antwort ohne Verbindung zeigt, dass dieses Modell ohne Netzwerk läuft, wie es der Eintrag sagt.
+- **Datenverbrauch ansehen.** Chatten Sie eine Weile und öffnen Sie dann in den Einstellungen Ihres Telefons die Ansicht zum Datenverbrauch pro App (sie unterscheidet sich je nach Android-Version). Sie zeigt, wie viele Daten die App bewegt hat, nicht deren Inhalt.
+- **Die lokale API ausgeschaltet lassen, wenn Sie sie nicht brauchen.** Sie hat keine Authentifizierung; aktivieren Sie sie nur in einem vertrauenswürdigen Netzwerk. Die App zeigt während des Betriebs eine Benachrichtigung.
+- **Nach dem Test Daten löschen.** Laut Datenschutzerklärung löschen das Deinstallieren der App oder das Leeren ihres Speichers Chats, Modelle und Einstellungen.
+- **Der Entwicklerkontakt.** Die Datenschutzerklärung und die Nutzungsbedingungen zeigen beide eine Platzhalter-Kontaktadresse (SUPPORT@EXAMPLE.COM); die Support-E-Mail-Adresse steht im Google-Play-Eintrag.
+- [Off Grid AI](/de/power-local-llm/off-grid-ai-review)
+- Quelloffener Chat plus Bild-, Sprach- und Visionsmodelle
+- Gibt es eine APK von On Device LLM, und sollte ich sie manuell installieren?
+- Die Website des Entwicklers enthält keinen Download-Link, und Google Play ist die einzige offizielle Quelle, die diese Rezension gefunden hat; installieren Sie die App daher über Google Play. Eine APK von einem Drittanbieter-Spiegel lässt sich nicht dem Entwickler zuordnen, und diese Rezension deckt
+- Was bedeutet „ondevicellm“?
+- „ondevicellm“ ist der Schluss des Android-Paketnamens com.ondevicellm, der die App bei Google Play kennzeichnet. Der Store führt die App unter dem Titel „Local LLM“.
+- Worin unterscheidet sich On Device LLM von PocketPal AI?
+- Beide führen GGUF-Modelle auf dem Telefon aus. On Device LLM ist nicht quelloffen, nur für Android verfügbar und nennt eine optionale OpenAI-kompatible lokale API; [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) steht unter der MIT-Lizenz und läuft auf iOS und Android.
+- Antwortet On Device LLM auf Deutsch, Japanisch oder Koreanisch?
+- Das hängt vom Modell ab. Qwen2.5 nennt Deutsch, Japanisch und Koreanisch unter seinen unterstützten Sprachen; Llama 3.2 nennt Deutsch, aber nicht Japanisch oder Koreanisch; SmolLM2, TinyLlama und Gemma 2 sind als englischsprachige Modelle aufgeführt. Die Antwortqualität in den einzelnen Sprachen wur
+- Wie viel freien Arbeitsspeicher braucht On Device LLM?
+- Laut Eintrag je nach Modell etwa 1 bis 3 GB freien Arbeitsspeicher auf einem 64-Bit-Gerät mit Android 7.0 oder neuer; größere Modelle seien auf älteren Telefonen spürbar langsamer. SmolLM2 mit 369 MB ist das kleinste der sieben Modelle.
+- Wird On Device LLM noch aktualisiert?
+- Google Play nennt als letztes Update den 11. September 2026 (Version 1.0). Das liegt 102 Tage vor dem 22. Dezember 2026, daher trägt diese Seite eine Warnung wegen fehlender Pflege, bis ein neueres Update bestätigt ist.
+- On Device LLM ist eine kostenlose Android-Chat-App mit klarem Offline-Versprechen, GGUF-Link-Import und lokaler API, aber sie wurde seit dem 11. September 2026 nicht aktualisiert, ist nicht quelloffen und zeigt 1K+ Downloads, und ihre Angaben zu Offline-Betrieb und Datenschutz sind ungetestet. Sie e
+- [On Device LLM bei Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — Beschreibung, Versionshinweise, Aktualisierungsdatum, Download-Anzahl und Abschnitt „Datensicherheit“, geprüft am 22. Dezember 2026.
+- [On-Device-LLM-Website](https://on-device-llm-ff80d.web.app/) — die Seite des Entwicklers, geprüft am 22. Dezember 2026.
+- [On-Device-LLM-Nutzungsbedingungen](https://on-device-llm-ff80d.web.app/terms.html) — Lizenz, Lizenzen der Drittmodelle, lokale API, anwendbares Recht; zuletzt aktualisiert am 24. August 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [Lokale KI auf Android 2026](/de/power-local-llm/local-ai-on-android-guide) — was auf dem Telefon möglich ist und welche Apps wir behandeln.
+- On Device LLM es una app de chat gratuita para Android que, según su ficha de Google Play y su política de privacidad, ejecuta modelos de lenguaje de pesos abiertos en el teléfono sin necesidad de cuenta. Google Play la titula «Local LLM»; es una app distinta de las apps para iPhone y Mac On Device 
+- **Advertencia: On Device LLM no recibe actualizaciones desde el 11 de septiembre de 2026 (versión 1.0), por lo que podría estar sin mantenimiento; comprueba que funciona en tu dispositivo antes de depender de ella.** **On Device LLM es una app gratuita y de código cerrado para Android que dice ejecu
+- Sin actualizaciones desde el 11 de septiembre de 2026, por lo que se aplica una advertencia de falta de mantenimiento.
+- Modelos integrados: licencias e idiomas
+- Cómo comprobar el modo sin conexión
+- Antigüedad y alcance: la primera versión es la 1.0, actualizada por última vez el 11 de septiembre de 2026, y Google Play muestra ahora más de 1000 descargas, así que todavía hay poco historial.
+- Mantenimiento: la última actualización tiene 102 días a 22 de diciembre de 2026, más allá del umbral de tres meses, por lo que se aplica una advertencia de falta de mantenimiento.
+- Este análisis se basa en la ficha de Google Play y en el sitio web y la política de privacidad del desarrollador, consultados el 22 de diciembre de 2026. No se hizo ningún uso práctico, prueba comparativa ni inspección de la red.
+- Versión revisada: 1.0, que Google Play muestra con última actualización el 11 de septiembre de 2026 (el 22 de diciembre de 2026 no figuraba ninguna más reciente); las notas de la versión la llaman la primera versión. La ficha no nombra ningún repositorio de código fuente.
+- **Funcionamiento sin conexión.** La descripción dice que la app sigue funcionando con el teléfono en modo avión; el modelo más pequeño, SmolLM2 360M, es una descarga de 369 MB.
+- Modelos integrados: licencias e idiomas
+- **De los siete modelos integrados, solo Qwen2.5 incluye chino, japonés y coreano entre sus idiomas compatibles; Llama 3.2 incluye alemán, francés, español y portugués, pero no japonés ni coreano.** La tabla combina los nombres de licencia de los términos del servicio del desarrollador con las mencio
+- Idiomas (ficha del modelo)
+- Idiomas (ficha del modelo)
+- Idiomas (ficha del modelo)
+- 29+, incl. chino, japonés, coreano, alemán
+- Idiomas (ficha del modelo)
+- Inglés (etiqueta de idioma de la ficha)
+- Llama 3.2 Community License
+- Idiomas (ficha del modelo)
+- Inglés, alemán, francés, español + 4 más
+- Idiomas (ficha del modelo)
+- Llama 3.2 admite oficialmente inglés, alemán, francés, italiano, portugués, hindi, español y tailandés. Un modelo puede responder en otros idiomas, pero el editor no los lista. La ficha no dice qué versión o cuantización de cada modelo incluye la app; cómo se comportan en esta app y en tu idioma no 
+- Los [términos del servicio](https://on-device-llm-ff80d.web.app/terms.html), actualizados por última vez el 24 de agosto de 2026, añaden que la app se ofrece «tal cual» y puede cambiar o dejar de ofrecerse en cualquier momento, y que cada modelo descargado lleva la licencia de su editor. Dicen que e
+- Cómo comprobar el modo sin conexión en tu teléfono
+- **El funcionamiento sin conexión se puede probar en tu propio teléfono en pocos minutos, sin herramientas adicionales.** Estos pasos son una sugerencia basada en la ficha y la política, no una prueba realizada por PromptQuorum.
+- **Descarga un modelo con Wi-Fi.** SmolLM2 360M es el más pequeño, con 369 MB.
+- **Activa el modo avión.** Abre un chat nuevo y envía un mensaje; una respuesta sin conexión demuestra que este modelo funciona sin red, como dice la ficha.
+- **Revisa el uso de datos.** Conversa un rato y abre después la pantalla de uso de datos por app en los Ajustes del teléfono (varía según la versión de Android). Muestra cuántos datos movió la app, no su contenido.
+- **Deja la API local desactivada si no la necesitas.** No tiene autenticación, así que actívala solo en una red de confianza; la app muestra una notificación mientras funciona.
+- **Borra tus datos tras la prueba.** Según la política, desinstalar la app o borrar su almacenamiento elimina los chats, los modelos y los ajustes.
+- **El contacto del desarrollador.** La política de privacidad y los términos del servicio muestran una dirección de contacto de relleno (SUPPORT@EXAMPLE.COM); el correo de soporte está en la ficha de Google Play.
+- [Off Grid AI](/es/power-local-llm/off-grid-ai-review)
+- Chat de código abierto con modelos de visión, imagen y voz
+- ¿Existe un APK de On Device LLM y conviene instalarlo manualmente?
+- El sitio web del desarrollador no tiene enlace de descarga y Google Play es la única fuente oficial que encontró este análisis, así que instala la app desde Google Play. Un APK de un espejo de terceros no se puede vincular con el desarrollador y nada de este análisis lo cubre.
+- ¿Qué significa «ondevicellm»?
+- «ondevicellm» es el final del nombre de paquete de Android com.ondevicellm, que identifica la app en Google Play. La tienda la muestra con el título «Local LLM».
+- ¿En qué se diferencia On Device LLM de PocketPal AI?
+- Ambas ejecutan modelos GGUF en el teléfono. On Device LLM es de código cerrado, solo para Android, y anuncia una API local compatible con OpenAI opcional; [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) tiene licencia MIT y está disponible para iOS y Android.
+- ¿On Device LLM responde en alemán, japonés o coreano?
+- Depende del modelo. Qwen2.5 incluye alemán, japonés y coreano entre sus idiomas compatibles; Llama 3.2 incluye alemán pero no japonés ni coreano; SmolLM2, TinyLlama y Gemma 2 figuran como modelos en inglés. La calidad de las respuestas en cada idioma no se probó aquí.
+- ¿Cuánta RAM libre necesita On Device LLM?
+- La ficha indica aproximadamente de 1 a 3 GB de RAM libre según el modelo, en un dispositivo de 64 bits con Android 7.0 o posterior, y señala que los modelos grandes son notablemente más lentos en teléfonos antiguos. SmolLM2, de 369 MB, es el más pequeño de los siete.
+- ¿Se sigue actualizando On Device LLM?
+- Google Play indica como última actualización el 11 de septiembre de 2026 (versión 1.0), 102 días antes del 22 de diciembre de 2026; por eso esta página lleva una advertencia de falta de mantenimiento hasta que se verifique una actualización más reciente.
+- On Device LLM es una app de chat gratuita para Android con un planteamiento claro sin conexión, importación de enlaces GGUF y una API local, pero no recibe actualizaciones desde el 11 de septiembre de 2026, es de código cerrado y muestra más de 1000 descargas, y sus afirmaciones sobre el funcionamie
+- [On Device LLM en Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — descripción, notas de la versión, fecha de actualización, número de descargas y sección Seguridad de los datos, consultado el 22 de diciembre de 2026.
+- [Sitio web de On Device LLM](https://on-device-llm-ff80d.web.app/) — el sitio del desarrollador, consultado el 22 de diciembre de 2026.
+- [Términos del servicio de On Device LLM](https://on-device-llm-ff80d.web.app/terms.html) — licencia, licencias de los modelos de terceros, API local, ley aplicable; actualizados por última vez el 24 de agosto de 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [IA local en Android en 2026](/es/power-local-llm/local-ai-on-android-guide) — qué es posible en un teléfono y las apps que cubrimos.
+- On Device LLM est une application de chat gratuite pour Android qui, selon sa fiche Google Play et sa politique de confidentialité, exécute des modèles de langage à poids ouverts sur le téléphone, sans compte. Google Play l\'intitule « Local LLM » ; c\'est une autre application que les applications 
+- **Avertissement : On Device LLM n\'a reçu aucune mise à jour depuis le 11 septembre 2026 (version 1.0) et n\'est peut-être plus maintenue — vérifiez qu\'elle fonctionne sur votre appareil avant de vous y fier.** **On Device LLM est une application Android gratuite, à code source fermé, qui affirme e
+- Aucune mise à jour depuis le 11 septembre 2026 : un avertissement de non-maintenance s\'applique.
+- Modèles intégrés : licences et langues
+- Vérifier soi-même le mode hors ligne
+- Ancienneté et audience : la première version est la 1.0, mise à jour pour la dernière fois le 11 septembre 2026, et Google Play affiche désormais plus de 1 000 téléchargements ; l\'historique reste donc très mince.
+- Maintenance : la dernière mise à jour date de 102 jours au 22 décembre 2026, au-delà du seuil de trois mois ; un avertissement de non-maintenance s\'applique donc.
+- Cet avis se fonde sur la fiche Google Play ainsi que sur le site web et la politique de confidentialité du développeur, consultés le 22 décembre 2026. Aucune utilisation pratique, aucun benchmark ni aucune inspection du réseau n\'ont été réalisés.
+- Version examinée : 1.0, affichée sur Google Play avec une dernière mise à jour le 11 septembre 2026 (aucune mise à jour plus récente n\'était listée le 22 décembre 2026) ; les notes de version parlent d\'une première version. La fiche ne cite aucun dépôt de code source.
+- **Fonctionnement hors ligne.** La description indique que l\'appli continue de fonctionner en mode avion ; le plus petit modèle, SmolLM2 360M, représente un téléchargement de 369 Mo.
+- Modèles intégrés : licences et langues
+- **Sur les sept modèles intégrés, seul Qwen2.5 cite le chinois, le japonais et le coréen parmi ses langues prises en charge ; Llama 3.2 cite l\'allemand, le français, l\'espagnol et le portugais, mais ni le japonais ni le coréen.** Le tableau associe les noms de licence des conditions d\'utilisation 
+- Langues (fiche de modèle)
+- Langues (fiche de modèle)
+- Langues (fiche de modèle)
+- 29+, dont chinois, japonais, coréen, allemand
+- Langues (fiche de modèle)
+- Anglais (étiquette de langue de la fiche)
+- Llama 3.2 Community License
+- Langues (fiche de modèle)
+- Anglais, allemand, français, espagnol + 4 autres
+- Langues (fiche de modèle)
+- Llama 3.2 prend officiellement en charge l\'anglais, l\'allemand, le français, l\'italien, le portugais, l\'hindi, l\'espagnol et le thaï. Un modèle peut répondre dans d\'autres langues, mais l\'éditeur ne les liste pas. La fiche ne précise pas quelle version ou quantification de chaque modèle l\'ap
+- Les [conditions d\'utilisation](https://on-device-llm-ff80d.web.app/terms.html), mises à jour pour la dernière fois le 24 août 2026, ajoutent que l\'appli est fournie « en l\'état » et peut être modifiée ou arrêtée à tout moment, et que chaque modèle téléchargé relève de la licence de son éditeur. L
+- Comment vérifier le mode hors ligne sur votre téléphone
+- **Le fonctionnement hors ligne peut s\'essayer sur votre propre téléphone en quelques minutes, sans outil supplémentaire.** Ces étapes sont une suggestion fondée sur la fiche et la politique de confidentialité, pas un test réalisé par PromptQuorum.
+- **Téléchargez un modèle en Wi-Fi.** SmolLM2 360M est le plus petit, avec 369 Mo.
+- **Activez le mode avion.** Ouvrez une nouvelle conversation et envoyez une requête ; une réponse sans connexion montre que ce modèle fonctionne sans réseau, comme l\'indique la fiche.
+- **Contrôlez la consommation de données.** Discutez un moment, puis ouvrez l\'écran de consommation de données par appli dans les réglages de votre téléphone (il varie selon la version d\'Android). Il montre le volume de données échangé par l\'appli, pas leur contenu.
+- **Laissez l\'API locale désactivée si vous n\'en avez pas besoin.** Elle n\'a pas d\'authentification ; n\'activez-la que sur un réseau de confiance. L\'appli affiche une notification pendant son fonctionnement.
+- **Effacez vos données après le test.** Selon la politique de confidentialité, désinstaller l\'appli ou vider son stockage supprime les conversations, les modèles et les réglages.
+- **Le contact du développeur.** La politique de confidentialité et les conditions d\'utilisation affichent toutes deux une adresse de contact fictive (SUPPORT@EXAMPLE.COM) ; l\'e-mail d\'assistance figure sur la fiche Google Play.
+- [Off Grid AI](/fr/power-local-llm/off-grid-ai-review)
+- Chat open source avec modèles de vision, d\'image et de voix
+- Existe-t-il un APK d\'On Device LLM, et faut-il l\'installer manuellement ?
+- Le site du développeur ne propose aucun lien de téléchargement, et Google Play est la seule source officielle trouvée par ce test ; installez donc l\'appli depuis Google Play. Un APK issu d\'un miroir tiers ne peut pas être rattaché au développeur, et rien dans cet article ne le couvre.
+- Que signifie « ondevicellm » ?
+- « ondevicellm » est la fin du nom de paquet Android com.ondevicellm, qui identifie l\'appli sur Google Play. La boutique la présente sous le titre « Local LLM ».
+- En quoi On Device LLM diffère-t-elle de PocketPal AI ?
+- Les deux exécutent des modèles GGUF sur le téléphone. On Device LLM est à code fermé, réservée à Android, et annonce une API locale compatible OpenAI en option ; [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est sous licence MIT et disponible sur iOS et Android.
+- On Device LLM répond-elle en allemand, en japonais ou en coréen ?
+- Cela dépend du modèle. Qwen2.5 cite l\'allemand, le japonais et le coréen parmi ses langues prises en charge ; Llama 3.2 cite l\'allemand mais ni le japonais ni le coréen ; SmolLM2, TinyLlama et Gemma 2 sont présentés comme des modèles anglophones. La qualité des réponses dans chaque langue n\'a pas
+- De combien de mémoire vive libre On Device LLM a-t-elle besoin ?
+- La fiche indique environ 1 à 3 Go de RAM libre selon le modèle, sur un appareil 64 bits sous Android 7.0 ou plus récent, et précise que les modèles plus grands sont nettement plus lents sur les téléphones anciens. SmolLM2 (369 Mo) est le plus petit des sept.
+- On Device LLM est-elle encore mise à jour ?
+- Google Play indique la dernière mise à jour au 11 septembre 2026 (version 1.0), soit 102 jours avant le 22 décembre 2026 ; cette page porte donc un avertissement de non-maintenance jusqu\'à la vérification d\'une mise à jour plus récente.
+- On Device LLM est une appli de chat gratuite pour Android avec un argument hors ligne clair, l\'import de liens GGUF et une API locale, mais elle n\'a reçu aucune mise à jour depuis le 11 septembre 2026, son code est fermé, elle affiche plus de 1 000 téléchargements et ses affirmations sur le foncti
+- [On Device LLM sur Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — description, notes de version, date de mise à jour, nombre de téléchargements et section Sécurité des données, consultés le 22 décembre 2026.
+- [Site web d\'On Device LLM](https://on-device-llm-ff80d.web.app/) — le site du développeur, consulté le 22 décembre 2026.
+- [Conditions d\'utilisation d\'On Device LLM](https://on-device-llm-ff80d.web.app/terms.html) — licence, licences des modèles tiers, API locale, droit applicable ; mises à jour pour la dernière fois le 24 août 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [L\'IA locale sur Android en 2026](/fr/power-local-llm/local-ai-on-android-guide) — ce qui est possible sur un téléphone et les applis que nous couvrons.
+- On Device LLMは、Google Playの掲載情報とプライバシーポリシーによれば、アカウントなしでオープンウェイトの言語モデルを端末上で動かす、Android向けの無料チャットアプリです。Google Playでの掲載タイトルは「Local LLM」で、iPhone・Mac向けのアプリOn Device AIやAI on Deviceとは別のアプリです。本レビューは、2026年12月22日に確認したストアの掲載情報と、開発者のウェブサイトおよびプライバシーポリシーに基づいています。
+- **警告：On Device LLMは2026年9月11日(バージョン1.0)以降更新されておらず、メンテナンスが終了している可能性があります。利用前にお使いの端末で動作するか確認してください。** **On Device LLMは、Llama 3.2などのオープンウェイトモデルをアカウントなしで端末上で動かすとされる、無料でソース非公開のAndroidアプリです。** プロジェクトはまだ新しく、リリースは1回のみです。主張は掲載情報とポリシーに基づくもので、第三者による検証は行われていません。
+- 2026年9月11日以降更新がないため、更新停止の警告が該当します。
+- 公開時期と利用実績:最初のリリースであるバージョン1.0の最終更新は2026年9月11日で、Google Playのダウンロード数は現在1K+のため、実績はまだ乏しい。
+- メンテナンス:最終更新は2026年12月22日時点で102日前で、3か月の目安を超えているため、更新停止の警告が該当する。
+- 本レビューは、2026年12月22日に確認したGoogle Playの掲載情報と、開発者のウェブサイトおよびプライバシーポリシーに基づいています。実機での使用、ベンチマーク、ネットワーク通信の調査は行っていません。
+- 確認したバージョン:1.0。Google Playでは最終更新日が2026年9月11日と表示されており(2026年12月22日時点でそれより新しい更新は掲載されていません)、リリースノートでは最初のリリースとされています。掲載情報にはソースリポジトリの記載がありません。
+- **オフライン動作。** 説明文には、機内モードでもアプリが動作すると書かれています。最小のモデルであるSmolLM2 360Mのダウンロードサイズは369 MBです。
+- **内蔵の7モデルのうち、中国語・日本語・韓国語を対応言語に挙げているのはQwen2.5だけです。Llama 3.2はドイツ語・フランス語・スペイン語・ポルトガル語を挙げていますが、日本語と韓国語は挙げていません。** 表は、開発者の利用規約に記載されたライセンス名と、各提供元のモデルカードにある言語の記述を組み合わせたもので、2026年12月22日に確認しました。
+- 29言語以上(中国語、日本語、韓国語、ドイツ語など)
+- Llama 3.2 Community License
+- Llama 3.2が公式に対応するのは、英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語です。モデルがそれ以外の言語で返答することもありますが、提供元は対応言語として挙げていません。アプリが各モデルのどのビルドや量子化を搭載しているかは掲載情報に書かれておらず、このアプリや日本語での挙動は検証していません。
+- [利用規約](https://on-device-llm-ff80d.web.app/terms.html)(最終更新は2026年8月24日)には、アプリが現状有姿で提供され、いつでも変更または終了される可能性があること、ダウンロードした各モデルには提供元のライセンスが適用されることが加えて記されています。開発者は端末上で生成された出力を監視もフィルタリングもできないとされ、信頼できないネットワークにローカルAPIを公開しないよう求められています。準拠法はインドの法律です。
+- オフライン動作を自分のスマートフォンで確かめる方法
+- **オフライン動作は、特別なツールなしで、自分のスマートフォンで数分あれば試せます。** 以下の手順は掲載情報とポリシーに基づく提案であり、PromptQuorumが実施した検証ではありません。
+- **Wi-Fiでモデルを1つダウンロードします。** 最小のSmolLM2 360Mは369 MBです。
+- **機内モードをオンにします。** 新しいチャットを開いてプロンプトを送り、通信なしで返信が来れば、掲載情報のとおりこのモデルがネットワークなしで動くことを確認できます。
+- **データ使用量を確認します。** しばらくチャットしてから、端末の設定にあるアプリ別のデータ使用量の画面を開きます(Androidのバージョンにより異なります)。アプリがやり取りしたデータ量はわかりますが、中身はわかりません。
+- **ローカルAPIは必要なとき以外オフのままにします。** 認証がないため、信頼できるネットワークでのみ有効にしてください。動作中はアプリが通知を表示します。
+- **検証後はデータを消去します。** ポリシーによれば、アプリのアンインストールまたはストレージの消去で、チャット、モデル、設定が削除されます。
+- **開発者への連絡先。** プライバシーポリシーと利用規約のどちらにも仮の連絡先(SUPPORT@EXAMPLE.COM)が表示されており、サポート用のメールアドレスはGoogle Playの掲載情報にあります。
+- [Off Grid AI](/ja/power-local-llm/off-grid-ai-review)
+- ビジョン・画像・音声モデルも扱うオープンソースのチャット
+- On Device LLMのAPKはありますか。手動でインストールしてよいですか?
+- 開発者のウェブサイトにはダウンロードリンクがなく、本レビューで見つかった公式の入手先はGoogle Playだけです。Google Playからインストールしてください。第三者のミラーサイトのAPKは開発者との関係を確認できず、本レビューの対象外です。
+- 「ondevicellm」は、Google Play上でアプリを識別するAndroidのパッケージ名com.ondevicellmの末尾部分です。ストアでの掲載タイトルは「Local LLM」です。
+- On Device LLMとPocketPal AIの違いは何ですか?
+- どちらもGGUFモデルを端末上で動かします。On Device LLMはソース非公開でAndroid専用、オプションのOpenAI互換ローカルAPIを備えるとされています。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)はMITライセンスで、iOSとAndroidに対応しています。
+- On Device LLMは日本語やドイツ語、韓国語で答えられますか?
+- モデルしだいです。Qwen2.5は日本語、ドイツ語、韓国語を対応言語に挙げています。Llama 3.2はドイツ語を挙げていますが、日本語と韓国語は挙げていません。SmolLM2、TinyLlama、Gemma 2は英語のモデルとされています。各言語での回答の質は、ここでは検証していません。
+- On Device LLMにはどれくらいの空きRAMが必要ですか?
+- 掲載情報によれば、モデルに応じておよそ1〜3 GBの空きRAMが必要で、64ビット端末のAndroid 7.0以降が対象です。古い端末では大きなモデルほど動作がかなり遅くなるとも記載されています。369 MBのSmolLM2が7モデルのうち最小です。
+- On Device LLMは今も更新されていますか?
+- Google Playでの最終更新は2026年9月11日(バージョン1.0)で、2026年12月22日の102日前です。そのため、より新しい更新が確認されるまで、このページには更新停止の警告を表示します。
+- On Device LLMは、オフラインを明確に打ち出し、GGUFのリンク読み込みとローカルAPIを備えた、無料のAndroid向けチャットアプリです。ただし、2026年9月11日以降更新されておらず、ソースは非公開で、ダウンロード数は1K+にとどまり、オフラインとプライバシーに関する主張は未検証です。アカウント不要の小さなアシスタントを試してみたく、これらのリスクを受け入れられる方に向いています。オープンソースで継続的にメンテナンスされているクライアントを求める方は、[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)や[Privat
+- [Google PlayのOn Device LLM](https://play.google.com/store/apps/details?id=com.ondevicellm) — 説明文、リリースノート、更新日、ダウンロード数、Data safetyセクション。2026年12月22日に確認。
+- [On Device LLMのウェブサイト](https://on-device-llm-ff80d.web.app/) — 開発者のサイト。2026年12月22日に確認。
+- [On Device LLMの利用規約](https://on-device-llm-ff80d.web.app/terms.html) — ライセンス、第三者モデルのライセンス、ローカルAPI、準拠法。最終更新は2026年8月24日。
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [2026年のAndroidでのローカルAI](/ja/power-local-llm/local-ai-on-android-guide) — スマートフォンで何ができるかと、取り上げているアプリ。
+- O On Device LLM é um app de chat gratuito para Android que, segundo a ficha dele no Google Play e a política de privacidade, roda modelos de linguagem de pesos abertos no celular, sem conta. O Google Play o intitula “Local LLM”; ele é um app diferente dos apps para iPhone e Mac On Device AI e AI on 
+- **Aviso: o On Device LLM não recebe atualização desde 11 de setembro de 2026 (versão 1.0) e pode estar sem manutenção — confirme se funciona no seu dispositivo antes de depender dele.** **O On Device LLM é um app Android gratuito e de código fechado que diz rodar modelos de pesos abertos, como o Lla
+- Sem atualização desde 11 de setembro de 2026, por isso vale um aviso de falta de manutenção.
+- Modelos integrados: licenças e idiomas
+- Como verificar o modo offline
+- Idade e alcance: a primeira versão é a 1.0, atualizada pela última vez em 11 de setembro de 2026, e o Google Play agora mostra mais de 1.000 downloads, então ainda há pouco histórico.
+- Manutenção: a última atualização tem 102 dias em 22 de dezembro de 2026, acima do limite de três meses, por isso vale um aviso de falta de manutenção.
+- Esta análise se baseia na ficha do Google Play, no site do desenvolvedor e na política de privacidade, consultados em 22 de dezembro de 2026. Não foram feitos uso prático, benchmarks nem inspeção de rede.
+- Versão analisada: 1.0, exibida no Google Play com última atualização em 11 de setembro de 2026 (nenhuma mais recente constava em 22 de dezembro de 2026); as notas de versão a chamam de primeira versão. A página não cita nenhum repositório de código-fonte.
+- **Funcionamento offline.** A descrição diz que o app continua funcionando com o celular em modo avião; o menor modelo, o SmolLM2 360M, é um download de 369 MB.
+- Modelos integrados: licenças e idiomas
+- **Dos sete modelos integrados, só o Qwen2.5 inclui chinês, japonês e coreano entre os idiomas compatíveis; o Llama 3.2 inclui alemão, francês, espanhol e português, mas não japonês nem coreano.** A tabela combina os nomes de licença dos termos de serviço do desenvolvedor com as menções de idiomas na
+- Idiomas (ficha do modelo)
+- Idiomas (ficha do modelo)
+- Idiomas (ficha do modelo)
+- 29+, incl. chinês, japonês, coreano, alemão
+- Idiomas (ficha do modelo)
+- Inglês (etiqueta de idioma da ficha)
+- Llama 3.2 Community License
+- Idiomas (ficha do modelo)
+- Inglês, alemão, francês, espanhol + 4 outros
+- Idiomas (ficha do modelo)
+- O Llama 3.2 oferece suporte oficial a inglês, alemão, francês, italiano, português, hindi, espanhol e tailandês. Um modelo pode responder em outros idiomas, mas o editor não os lista. A página não diz qual versão ou quantização de cada modelo o app inclui; como eles se comportam neste app e no seu i
+- Os [termos de serviço](https://on-device-llm-ff80d.web.app/terms.html), atualizados pela última vez em 24 de agosto de 2026, acrescentam que o app é fornecido «no estado em que se encontra» e pode mudar ou ser descontinuado a qualquer momento, e que cada modelo baixado tem a licença do seu editor. E
+- Como verificar o modo offline no seu celular
+- **O funcionamento offline pode ser experimentado no seu próprio celular em poucos minutos, sem ferramentas extras.** Estes passos são uma sugestão baseada na página da loja e na política, não um teste feito pelo PromptQuorum.
+- **Baixe um modelo no Wi-Fi.** O SmolLM2 360M é o menor, com 369 MB.
+- **Ative o modo avião.** Abra um chat novo e envie uma mensagem; uma resposta sem conexão mostra que este modelo roda sem rede, como diz a página da loja.
+- **Confira o uso de dados.** Converse por um tempo e abra a tela de uso de dados por app nas Configurações do celular (varia conforme a versão do Android). Ela mostra quantos dados o app movimentou, não o conteúdo.
+- **Deixe a API local desativada se não precisar dela.** Ela não tem autenticação, então ative-a só em uma rede de confiança; o app exibe uma notificação enquanto ela roda.
+- **Apague seus dados depois do teste.** Segundo a política, desinstalar o app ou limpar seu armazenamento apaga chats, modelos e configurações.
+- **O contato do desenvolvedor.** A política de privacidade e os termos de serviço mostram um endereço de contato de exemplo (SUPPORT@EXAMPLE.COM); o e-mail de suporte está na página do Google Play.
+- [Off Grid AI](/pt/power-local-llm/off-grid-ai-review)
+- Chat de código aberto com modelos de visão, imagem e voz
+- Existe um APK do On Device LLM, e devo instalá-lo manualmente?
+- O site do desenvolvedor não tem link de download e o Google Play é a única fonte oficial que esta análise encontrou; por isso, instale o app pelo Google Play. Um APK de um espelho de terceiros não pode ser ligado ao desenvolvedor, e nada nesta análise o cobre.
+- O que significa «ondevicellm»?
+- «ondevicellm» é o final do nome de pacote Android com.ondevicellm, que identifica o app no Google Play. A loja o mostra com o título «Local LLM».
+- Em que o On Device LLM difere do PocketPal AI?
+- Os dois executam modelos GGUF no celular. O On Device LLM é de código fechado, só para Android e anuncia uma API local compatível com OpenAI opcional; o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) tem licença MIT e está disponível para iOS e Android.
+- O On Device LLM responde em alemão, japonês ou coreano?
+- Depende do modelo. O Qwen2.5 inclui alemão, japonês e coreano entre os idiomas compatíveis; o Llama 3.2 inclui alemão, mas não japonês nem coreano; SmolLM2, TinyLlama e Gemma 2 constam como modelos em inglês. A qualidade das respostas em cada idioma não foi testada aqui.
+- De quanta RAM livre o On Device LLM precisa?
+- A página indica de 1 a 3 GB de RAM livre, conforme o modelo, em um dispositivo de 64 bits com Android 7.0 ou superior, e avisa que modelos maiores ficam bem mais lentos em celulares antigos. O SmolLM2, de 369 MB, é o menor dos sete.
+- O On Device LLM ainda é atualizado?
+- O Google Play informa a última atualização em 11 de setembro de 2026 (versão 1.0), 102 dias antes de 22 de dezembro de 2026; por isso esta página traz um aviso de falta de manutenção até que uma atualização mais recente seja confirmada.
+- O On Device LLM é um app de chat gratuito para Android com uma proposta offline clara, importação de links GGUF e uma API local, mas não recebe atualização desde 11 de setembro de 2026, é de código fechado e mostra mais de 1.000 downloads, e suas afirmações sobre funcionamento offline e privacidade 
+- [On Device LLM no Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — descrição, notas da versão, data de atualização, número de downloads e seção Segurança dos dados, consultados em 22 de dezembro de 2026.
+- [Site do On Device LLM](https://on-device-llm-ff80d.web.app/) — o site do desenvolvedor, consultado em 22 de dezembro de 2026.
+- [Termos de serviço do On Device LLM](https://on-device-llm-ff80d.web.app/terms.html) — licença, licenças dos modelos de terceiros, API local, lei aplicável; atualizados pela última vez em 24 de agosto de 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [IA local no Android em 2026](/pt/power-local-llm/local-ai-on-android-guide) — o que é possível em um celular e os apps que cobrimos.
+- On Device LLM تطبيق دردشة مجاني لنظام Android يشغّل، بحسب صفحته على Google Play وسياسة الخصوصية، نماذج لغوية مفتوحة الأوزان على الهاتف دون حساب. تعنونه Google Play بـ «Local LLM»، وهو تطبيق مختلف عن تطبيقَي iPhone وMac المسميين On Device AI وAI on Device. تعكس هذه المراجعة صفحة المتجر وموقع المطوّر 
+- **تحذير: لم يتلقَّ On Device LLM أي تحديث منذ 11 سبتمبر 2026 (الإصدار 1.0)، وقد يكون غير مدعوم — تأكد من عمله على جهازك قبل الاعتماد عليه.** **On Device LLM تطبيق مجاني مغلق المصدر لنظام Android يقول إنه يشغّل نماذج مفتوحة الأوزان مثل Llama 3.2 على الهاتف دون حساب.** المشروع حديث ولم يصدر منه سوى إص
+- لا تحديث منذ 11 سبتمبر 2026، لذلك ينطبق تحذير انقطاع الصيانة.
+- النماذج المدمجة: التراخيص واللغات
+- كيف تتحقق من العمل دون اتصال
+- العمر والانتشار: الإصدار الأول هو 1.0 وآخر تحديث له في 11 سبتمبر 2026، ويعرض Google Play الآن أكثر من 1000 عملية تنزيل، لذا لا يزال سجله قصيراً.
+- الصيانة: مضى على آخر تحديث 102 يوماً حتى 22 ديسمبر 2026، أي أكثر من حد الأشهر الثلاثة، لذلك ينطبق تحذير انقطاع الصيانة.
+- تستند هذه المراجعة إلى صفحة Google Play وموقع المطوّر وسياسة الخصوصية، وقد جرى التحقق منها في 22 ديسمبر 2026. لم يُجرَ أي استخدام فعلي أو اختبار أداء أو فحص لحركة الشبكة.
+- الإصدار الذي جرت مراجعته: 1.0، ويعرضه Google Play بتاريخ آخر تحديث 11 سبتمبر 2026 (ولم يكن هناك تحديث أحدث مدرجاً في 22 ديسمبر 2026)؛ وتصفه ملاحظات الإصدار بأنه الإصدار الأول. ولا تذكر الصفحة أي مستودع للشيفرة المصدرية.
+- **العمل دون اتصال.** يذكر الوصف أن التطبيق يواصل العمل والهاتف في وضع الطيران؛ وأصغر نموذج، SmolLM2 360M، حجم تنزيله 369 MB.
+- النماذج المدمجة: التراخيص واللغات
+- **من بين النماذج المدمجة السبعة، يذكر Qwen2.5 وحده الصينية واليابانية والكورية ضمن اللغات المدعومة؛ أما Llama 3.2 فيذكر الألمانية والفرنسية والإسبانية والبرتغالية دون اليابانية أو الكورية.** يجمع الجدول أسماء التراخيص من شروط خدمة المطوّر مع بيانات اللغات في بطاقة النموذج لدى كل ناشر، وقد قُرئت في 2
+- 29+ منها الصينية واليابانية والكورية والألمانية
+- الإنجليزية (وسم اللغة في البطاقة)
+- Llama 3.2 Community License
+- الإنجليزية والألمانية والفرنسية والإسبانية + 4
+- يدعم Llama 3.2 رسمياً الإنجليزية والألمانية والفرنسية والإيطالية والبرتغالية والهندية والإسبانية والتايلاندية. وقد يرد النموذج بلغات أخرى لكن الناشر لا يدرجها. ولا تذكر الصفحة أي إصدار أو تكميم لكل نموذج يضمّه التطبيق؛ ولم يُختبر سلوكها في هذا التطبيق ولا بلغتك.
+- تضيف [شروط الخدمة](https://on-device-llm-ff80d.web.app/terms.html)، التي جرى تحديثها آخر مرة في 24 أغسطس 2026، أن التطبيق يُقدَّم «كما هو» وقد يتغير أو يتوقف في أي وقت، وأن لكل نموذج يُنزَّل ترخيص ناشره الخاص. وتذكر أن المطوّر لا يستطيع مراقبة ما يُولَّد على جهازك ولا ترشيحه، وتطلب ألا تعرّض الواجهة
+- كيف تتحقق من العمل دون اتصال على هاتفك
+- **يمكن تجربة العمل دون اتصال على هاتفك في دقائق قليلة ودون أدوات إضافية.** هذه الخطوات اقتراح مبني على صفحة المتجر والسياسة، وليست اختباراً أجرته PromptQuorum.
+- **نزّل نموذجاً واحداً عبر Wi-Fi.** أصغر نموذج هو SmolLM2 360M بحجم 369 MB.
+- **فعّل وضع الطيران.** افتح محادثة جديدة وأرسل رسالة؛ ورد النموذج دون اتصال يبيّن أنه يعمل دون شبكة، كما تذكر الصفحة.
+- **راجع استخدام البيانات.** دردش قليلاً ثم افتح شاشة استخدام البيانات لكل تطبيق في إعدادات هاتفك (تختلف بحسب إصدار Android). تُظهر حجم البيانات التي نقلها التطبيق وليس محتواها.
+- **أبقِ واجهة API المحلية معطّلة ما لم تحتجها.** فهي بلا مصادقة، لذا فعّلها فقط على شبكة تثق بها؛ ويعرض التطبيق إشعاراً أثناء عملها.
+- **امسح بياناتك بعد الاختبار.** تقول السياسة إن إلغاء تثبيت التطبيق أو مسح مساحة تخزينه يحذف المحادثات والنماذج والإعدادات.
+- **جهة اتصال المطوّر.** تعرض سياسة الخصوصية وشروط الخدمة عنوان اتصال نموذجياً (SUPPORT@EXAMPLE.COM)؛ أما بريد الدعم فموجود في صفحة Google Play.
+- [Off Grid AI](/ar/power-local-llm/off-grid-ai-review)
+- مجاني جزئياً / MIT (الجوال)
+- دردشة مفتوحة المصدر مع نماذج الرؤية والصور والصوت
+- هل يوجد ملف APK لتطبيق On Device LLM، وهل أثبّته يدوياً؟
+- لا يحتوي موقع المطوّر على رابط تنزيل، وGoogle Play هو المصدر الرسمي الوحيد الذي وجدته هذه المراجعة، لذا ثبّت التطبيق من Google Play. لا يمكن ربط ملف APK من موقع طرف ثالث بالمطوّر، ولا تغطيه هذه المراجعة.
+- ondevicellm هو الجزء الأخير من اسم حزمة Android وهو com.ondevicellm، الذي يحدّد التطبيق في Google Play. ويعرض المتجر التطبيق بعنوان «Local LLM».
+- بماذا يختلف On Device LLM عن PocketPal AI؟
+- كلاهما يشغّل نماذج GGUF على الهاتف. أما On Device LLM فمغلق المصدر ولنظام Android فقط ويذكر واجهة API محلية اختيارية متوافقة مع OpenAI؛ بينما [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) بترخيص MIT ومتاح لنظامي iOS وAndroid.
+- هل يجيب On Device LLM بالألمانية أو اليابانية أو الكورية؟
+- يتوقف ذلك على النموذج. يذكر Qwen2.5 الألمانية واليابانية والكورية ضمن لغاته المدعومة؛ ويذكر Llama 3.2 الألمانية دون اليابانية أو الكورية؛ ويُدرج SmolLM2 وTinyLlama وGemma 2 كنماذج إنجليزية. ولم تُختبر جودة الإجابات بكل لغة هنا.
+- كم من الذاكرة (RAM) الحرة يحتاج On Device LLM؟
+- تذكر الصفحة نحو 1 إلى 3 GB من الذاكرة الحرة بحسب النموذج، على جهاز 64 بت بنظام Android 7.0 أو أحدث، وتشير إلى أن النماذج الأكبر أبطأ بوضوح على الهواتف الأقدم. وSmolLM2 بحجم 369 MB هو الأصغر بين النماذج السبعة.
+- هل ما زال On Device LLM يتلقى تحديثات؟
+- يذكر Google Play أن آخر تحديث كان في 11 سبتمبر 2026 (الإصدار 1.0)، أي قبل 102 يوماً من 22 ديسمبر 2026؛ لذا تحمل هذه الصفحة تحذير انقطاع الصيانة إلى أن يُتحقق من تحديث أحدث.
+- On Device LLM تطبيق دردشة مجاني لنظام Android بطرح واضح للعمل دون اتصال واستيراد روابط GGUF وواجهة API محلية، لكنه لم يتلقَّ أي تحديث منذ 11 سبتمبر 2026، وهو مغلق المصدر ويعرض أكثر من 1000 عملية تنزيل، ولم تُختبر ادعاءاته بشأن العمل دون اتصال والخصوصية. يناسب من يريد تجربة مساعد صغير بلا حساب ويقبل 
+- [On Device LLM على Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — الوصف وملاحظات الإصدار وتاريخ التحديث وعدد التنزيلات وقسم Data safety، جرى التحقق منها في 22 ديسمبر 2026.
+- [موقع On Device LLM](https://on-device-llm-ff80d.web.app/) — موقع المطوّر، جرى التحقق منه في 22 ديسمبر 2026.
+- [شروط خدمة On Device LLM](https://on-device-llm-ff80d.web.app/terms.html) — الترخيص، وتراخيص نماذج الأطراف الثالثة، وواجهة API المحلية، والقانون الواجب التطبيق؛ آخر تحديث في 24 أغسطس 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [الذكاء الاصطناعي المحلي على Android في 2026](/ar/power-local-llm/local-ai-on-android-guide) — ما الممكن على الهاتف والتطبيقات التي نغطيها.
+- On Device LLM 是一款适用于 Android 的免费聊天应用。根据其 Google Play 页面和隐私政策，它在手机上运行开放权重语言模型，无需账号。Google Play 上的标题是“Local LLM”；它与 iPhone 和 Mac 应用 On Device AI 及 AI on Device 是不同的应用。本评测反映其应用商店页面以及开发者网站和隐私政策在 2026 年 12 月 22 日的情况。
+- **警告：On Device LLM 自 2026 年 9 月 11 日（版本 1.0）以来未再更新，可能已无人维护——使用前请先确认它能在你的设备上正常运行。** **On Device LLM 是一款免费、闭源的 Android 应用，称其在手机上运行 Llama 3.2 等开放权重模型，无需账号。** 该项目还很年轻，只发布过一个版本，因此其说法依据的是一份页面描述和一份政策，尚无人独立测试过。
+- 自 2026 年 9 月 11 日以来未更新，因此适用停止维护警告。
+- 发布时间与覆盖面：首个版本为 1.0，最后更新于 2026 年 9 月 11 日，Google Play 目前显示下载量 1K+，因此尚无足够的使用记录可供参考。
+- 维护情况：截至 2026 年 12 月 22 日，最后一次更新已过去 102 天，超过 3 个月的界限，因此适用停止维护警告。
+- 本评测基于 Google Play 页面以及开发者网站和隐私政策，核实日期为 2026 年 12 月 22 日。未进行实际使用、基准测试或网络流量检查。
+- 所审版本：1.0，Google Play 显示最后更新于 2026 年 9 月 11 日（截至 2026 年 12 月 22 日未列出更新的版本）；发布说明称其为首个版本。该页面未列出任何源代码仓库。
+- **离线说明。** 商店描述称，手机开启飞行模式后应用仍可使用；最小的模型 SmolLM2 360M 下载大小为 369 MB。
+- **在七个内置模型中，只有 Qwen2.5 把中文、日语和韩语列为支持语言；Llama 3.2 列出了德语、法语、西班牙语和葡萄牙语，但没有日语和韩语。** 下表把开发者服务条款中的许可证名称与各发布者模型卡上的语言说明放在一起，读取于 2026 年 12 月 22 日。
+- Llama 3.2 Community License
+- Llama 3.2 官方支持英语、德语、法语、意大利语、葡萄牙语、印地语、西班牙语和泰语。模型也可能用其他语言回答，但发布者并未列出。商店页面没有说明应用搭载的是每个模型的哪个版本或量化方式；它们在本应用中以及用你的语言表现如何，未经测试。
+- [服务条款](https://on-device-llm-ff80d.web.app/terms.html)（最后更新于 2026 年 8 月 24 日）补充说明：应用按“现状”提供，可能随时变更或停止提供，每个下载的模型适用其发布者自己的许可证。条款称开发者无法监控或过滤在你的设备上生成的内容，并要求你不要把本地 API 暴露在不信任的网络上。条款适用印度法律。
+- **离线说法可以在自己的手机上用几分钟验证，无需额外工具。** 以下步骤是基于商店页面和政策给出的建议，并非 PromptQuorum 做过的测试。
+- **用 Wi-Fi 下载一个模型。** 最小的是 SmolLM2 360M，大小为 369 MB。
+- **开启飞行模式。** 新建一个对话并发送提示词；在没有网络的情况下收到回复，就说明这个模型确实可以不联网运行，与商店页面所述一致。
+- **查看流量使用。** 聊一会儿后，在手机“设置”里打开按应用统计的流量页面（不同 Android 版本略有差异）。它能显示应用传输了多少数据，但看不到数据内容。
+- **不需要时让本地 API 保持关闭。** 它没有身份验证，只应在你信任的网络上开启；运行期间应用会显示通知。
+- **测试后清除数据。** 按政策所述，卸载应用或清除其存储，会删除聊天记录、模型和设置。
+- **开发者联系方式。** 隐私政策和服务条款都显示了占位的联系地址（SUPPORT@EXAMPLE.COM）；支持邮箱位于 Google Play 页面上。
+- [Off Grid AI](/zh/power-local-llm/off-grid-ai-review)
+- On Device LLM 有 APK 吗？应该手动安装吗？
+- 开发者网站没有下载链接，本评测找到的唯一官方来源是 Google Play，所以请通过 Google Play 安装。第三方镜像站的 APK 无法确认出自开发者，本评测也不涵盖这类文件。
+- “ondevicellm”是 Android 包名 com.ondevicellm 的后半部分，用于在 Google Play 上标识这款应用。商店中该应用的标题是“Local LLM”。
+- On Device LLM 与 PocketPal AI 有何不同？
+- 两者都在手机上运行 GGUF 模型。On Device LLM 闭源、仅支持 Android，并提供可选的兼容 OpenAI 的本地 API；[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 采用 MIT 许可证，支持 iOS 和 Android。
+- On Device LLM 能用中文、德语、日语或韩语回答吗？
+- 取决于所选模型。Qwen2.5 把中文、德语、日语和韩语列为支持语言；Llama 3.2 列出德语，但没有中文、日语和韩语；SmolLM2、TinyLlama 和 Gemma 2 被列为英语模型。各语言的回答质量在此未经测试。
+- 商店页面称，按模型不同大约需要 1 到 3 GB 空闲内存，设备需为 64 位、Android 7.0 或更高版本，并提到较大的模型在旧手机上明显更慢。369 MB 的 SmolLM2 是七个模型中最小的。
+- Google Play 显示最后一次更新是 2026 年 9 月 11 日（版本 1.0），比 2026 年 12 月 22 日早 102 天；因此在核实到更新的版本之前，本页保留停止维护警告。
+- On Device LLM 是一款免费的 Android 聊天应用，主打离线，支持导入 GGUF 链接并提供本地 API，但自 2026 年 9 月 11 日以来未再更新，闭源，下载量显示为 1K+，其离线和隐私说法均未经测试。它适合想试用无需账号的小型助手并接受这些风险的读者；想要开源且持续维护的客户端，可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。
+- [Google Play 上的 On Device LLM](https://play.google.com/store/apps/details?id=com.ondevicellm) — 描述、更新说明、更新日期、下载量和数据安全部分，核实于 2026 年 12 月 22 日。
+- [On Device LLM 网站](https://on-device-llm-ff80d.web.app/) — 开发者网站，核实于 2026 年 12 月 22 日。
+- [On Device LLM 服务条款](https://on-device-llm-ff80d.web.app/terms.html) — 许可、第三方模型许可证、本地 API、适用法律；最后更新于 2026 年 8 月 24 日。
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [2026 年 Android 上的本地 AI](/zh/power-local-llm/local-ai-on-android-guide) — 手机上能做什么，以及我们介绍的应用。
+- On Device LLM은 Google Play 게재 정보와 개인정보 처리방침에 따르면 계정 없이 오픈 웨이트 언어 모델을 휴대폰에서 실행하는 Android용 무료 채팅 앱입니다. Google Play에서는 "Local LLM"이라는 제목으로 등록되어 있으며, iPhone·Mac 앱인 On Device AI, AI on Device와는 다른 앱입니다. 이 리뷰는 2026년 12월 22일에 확인한 스토어 게재 정보와 개발자 웹사이트 및 개인정보 처리방침을 반영합니다.
+- **경고: On Device LLM은 2026년 9월 11일(버전 1.0) 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 사용 전에 기기에서 정상 작동하는지 확인하십시오.** **On Device LLM은 Llama 3.2 같은 오픈 웨이트 모델을 계정 없이 휴대폰에서 실행한다고 밝히는 무료 비공개 소스 Android 앱입니다.** 프로젝트가 아직 어리고 릴리스가 한 번뿐이라, 주장은 아무도 독립적으로 테스트하지 않은 게재 정보와 처리방침에 근거합니다.
+- 2026년 9월 11일 이후 업데이트가 없어 유지보수 중단 경고가 적용됩니다.
+- 연식과 도달 범위: 첫 릴리스는 버전 1.0이며 2026년 9월 11일에 마지막으로 업데이트되었고, Google Play에는 이제 다운로드 1K+가 표시되어 있으나 아직 검증된 이력이 부족합니다.
+- 유지보수: 마지막 업데이트는 2026년 12월 22일 기준 102일 전으로 3개월 기준을 넘었으므로 유지보수 중단 경고가 적용됩니다.
+- 이 리뷰는 Google Play 게재 정보와 개발자의 웹사이트 및 개인정보 처리방침을 2026년 12월 22일에 확인한 내용을 근거로 합니다. 직접 사용, 벤치마크, 네트워크 점검은 하지 않았습니다.
+- 확인한 버전은 1.0이며 Google Play에는 마지막 업데이트가 2026년 9월 11일로 표시되어 있고(2026년 12월 22일 기준으로 더 최신 업데이트는 없었습니다), 릴리스 노트는 이를 첫 릴리스라고 부릅니다. 게재 정보에는 소스 저장소가 나와 있지 않습니다.
+- **오프라인 작동.** 설명에는 휴대폰을 비행기 모드로 두어도 앱이 작동한다고 되어 있으며, 가장 작은 모델인 SmolLM2 360M의 다운로드 크기는 369 MB입니다.
+- **기본 제공 모델 7개 중 중국어, 일본어, 한국어를 지원 언어로 명시한 모델은 Qwen2.5뿐입니다. Llama 3.2는 독일어, 프랑스어, 스페인어, 포르투갈어를 명시하지만 일본어와 한국어는 명시하지 않습니다.** 이 표는 개발자 이용약관에 적힌 라이선스 이름과 각 게시자의 모델 카드에 있는 언어 설명을 함께 정리한 것이며, 2026년 12월 22일에 확인했습니다.
+- 29개 이상(중국어, 일본어, 한국어, 독일어 등)
+- Llama 3.2 Community License
+- Llama 3.2가 공식 지원하는 언어는 영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어입니다. 모델이 다른 언어로 답할 수도 있지만 게시자는 이를 지원 언어로 올리지 않았습니다. 게재 정보에는 앱이 각 모델의 어떤 빌드나 양자화 버전을 탑재하는지 나와 있지 않으며, 이 앱과 한국어에서의 동작은 테스트하지 않았습니다.
+- [이용약관](https://on-device-llm-ff80d.web.app/terms.html)(2026년 8월 24일 마지막 업데이트)은 앱이 "있는 그대로" 제공되며 언제든 변경되거나 중단될 수 있고, 내려받은 각 모델에는 게시자의 라이선스가 적용된다고 덧붙입니다. 개발자는 기기에서 생성된 출력을 모니터링하거나 필터링할 수 없다고 하며, 신뢰할 수 없는 네트워크에는 로컬 API를 노출하지 말 것을 요청합니다. 준거법은 인도 법입니다.
+- **오프라인 작동은 별도의 도구 없이 내 휴대폰에서 몇 분이면 시험해 볼 수 있습니다.** 아래 단계는 게재 정보와 처리방침에 근거한 제안이며, PromptQuorum이 수행한 테스트가 아닙니다.
+- **Wi-Fi로 모델 하나를 내려받습니다.** 가장 작은 모델은 SmolLM2 360M으로 369 MB입니다.
+- **비행기 모드를 켭니다.** 새 채팅을 열어 프롬프트를 보내고, 연결 없이 답변이 오면 게재 정보에 적힌 대로 이 모델이 네트워크 없이 실행됨을 확인할 수 있습니다.
+- **데이터 사용량을 확인합니다.** 잠시 채팅한 뒤 휴대폰 설정에서 앱별 데이터 사용량 화면을 엽니다(Android 버전에 따라 다릅니다). 앱이 주고받은 데이터의 양은 알 수 있지만 내용은 알 수 없습니다.
+- **로컬 API는 필요하지 않으면 꺼 둡니다.** 인증이 없으므로 신뢰할 수 있는 네트워크에서만 켜십시오. 실행되는 동안 앱이 알림을 표시합니다.
+- **테스트 후에는 데이터를 지웁니다.** 처리방침에 따르면 앱을 삭제하거나 저장 공간을 비우면 채팅, 모델, 설정이 삭제됩니다.
+- **개발자 연락처.** 개인정보 처리방침과 이용약관 모두 자리 표시자 연락 주소(SUPPORT@EXAMPLE.COM)를 보여 주며, 지원 이메일은 Google Play 게재 정보에 있습니다.
+- [Off Grid AI](/ko/power-local-llm/off-grid-ai-review)
+- 비전·이미지·음성 모델까지 다루는 오픈 소스 채팅
+- On Device LLM의 APK가 있나요? 직접 설치해도 되나요?
+- 개발자 웹사이트에는 다운로드 링크가 없으며, 이 리뷰에서 찾은 공식 배포처는 Google Play뿐이므로 Google Play에서 설치하십시오. 제3자 미러의 APK는 개발자와 연결할 수 없으며 이 리뷰의 범위에 포함되지 않습니다.
+- "ondevicellm"은 Google Play에서 앱을 식별하는 Android 패키지 이름 com.ondevicellm의 뒷부분입니다. 스토어에는 "Local LLM"이라는 제목으로 등록되어 있습니다.
+- On Device LLM과 PocketPal AI는 무엇이 다른가요?
+- 둘 다 휴대폰에서 GGUF 모델을 실행합니다. On Device LLM은 비공개 소스에 Android 전용이며 선택형 OpenAI 호환 로컬 API를 제공한다고 되어 있고, [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 MIT 라이선스이며 iOS와 Android를 지원합니다.
+- On Device LLM은 한국어, 일본어, 독일어로 답하나요?
+- 모델에 따라 다릅니다. Qwen2.5는 한국어, 일본어, 독일어를 지원 언어로 명시합니다. Llama 3.2는 독일어는 명시하지만 한국어와 일본어는 명시하지 않습니다. SmolLM2, TinyLlama, Gemma 2는 영어 모델로 분류되어 있습니다. 언어별 답변 품질은 여기서 테스트하지 않았습니다.
+- On Device LLM에는 여유 RAM이 얼마나 필요한가요?
+- 게재 정보에는 모델에 따라 대략 1~3 GB의 여유 RAM이 필요하다고 되어 있으며, 64비트 기기의 Android 7.0 이상이 대상이고 큰 모델은 오래된 휴대폰에서 눈에 띄게 느리다고 적혀 있습니다. 369 MB의 SmolLM2가 7개 중 가장 작습니다.
+- On Device LLM은 지금도 업데이트되나요?
+- Google Play에 표시된 마지막 업데이트는 2026년 9월 11일(버전 1.0)로, 2026년 12월 22일보다 102일 전입니다. 따라서 더 최신 업데이트가 확인될 때까지 이 페이지에는 유지보수 중단 경고가 표시됩니다.
+- On Device LLM은 오프라인이라는 분명한 장점, GGUF 링크 가져오기, 로컬 API를 갖춘 무료 Android 채팅 앱이지만, 2026년 9월 11일 이후 업데이트가 없고 소스 코드가 공개되어 있지 않으며 다운로드는 1K+에 그치고, 오프라인 및 개인정보 주장은 테스트되지 않았습니다. 계정 없는 작은 어시스턴트를 써 보고 이런 위험을 감수할 수 있는 분께 맞으며, 오픈 소스이면서 활발히 유지보수되는 클라이언트를 원하는 분은 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)나
+- [Google Play의 On Device LLM](https://play.google.com/store/apps/details?id=com.ondevicellm) — 설명, 릴리스 노트, 업데이트 날짜, 다운로드 수, 데이터 보안 항목. 2026년 12월 22일 확인.
+- [On Device LLM 웹사이트](https://on-device-llm-ff80d.web.app/) — 개발자 사이트. 2026년 12월 22일 확인.
+- [On Device LLM 이용약관](https://on-device-llm-ff80d.web.app/terms.html) — 라이선스, 제3자 모델 라이선스, 로컬 API, 준거법. 2026년 8월 24일 마지막 업데이트.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [2026년 Android의 로컬 AI](/ko/power-local-llm/local-ai-on-android-guide) — 휴대폰에서 가능한 일과 이 사이트가 다루는 앱.
+
+## 2026-12-22 (vs origin/main)
+- On Device LLM is a free Android chat app that, according to its Google Play listing and privacy policy, runs open-weight language models on the phone without an account. Google Play titles it "Local LLM"; it is a different app from the iPhone and Mac apps On Device AI and AI on Device. This review r
+- On Device LLM review: free, closed-source Android app (com.ondevicellm) that says it runs open-weight models offline. Licences, languages, offline check.
+- **Warning: On Device LLM has had no update since 11 September 2026 (version 1.0), so it may be unmaintained — check that it works on your device before relying on it.** **On Device LLM is a free, closed-source Android app that says it runs open-weight models such as Llama 3.2 on the phone with no ac
+- No update since 11 September 2026, so a stale warning applies.
+- Built-in Models: Licences and Languages
+- How to Check the Offline Claim
+- Age and reach: the first release is version 1.0, last updated on 11 September 2026, and Google Play now shows 1K+ downloads, so there is little track record yet.
+- Maintenance: the last update is 102 days old as of 22 December 2026, past the 3-month mark, so a stale warning applies.
+- This review is based on the Google Play listing and the developer\'s website and privacy policy, checked on 22 December 2026. No hands-on use, benchmarking or network inspection was done.
+- Version reviewed: 1.0, shown on Google Play as last updated on 11 September 2026 (no newer update was listed on 22 December 2026); the release notes call it the first release. The listing names no source repository.
+- **Offline claim.** The description says the app still works with the phone in airplane mode; the smallest model, SmolLM2 360M, is a 369 MB download.
+- Built-in Models: Licences and Languages
+- **Of the seven built-in models, only Qwen2.5 lists Chinese, Japanese and Korean as supported languages; Llama 3.2 lists German, French, Spanish and Portuguese but not Japanese or Korean.** The table combines the licence names from the developer\'s terms of service with the language statements on eac
+- 29+, incl. Chinese, Japanese, Korean, German
+- English (model card language tag)
+- Llama 3.2 Community License
+- English, German, French, Spanish and 4 more
+- Llama 3.2 officially supports English, German, French, Italian, Portuguese, Hindi, Spanish and Thai. A model can still reply in other languages, but the publisher does not list them. The listing does not say which build or quantisation of each model the app ships; how they behave in this app and in 
+- The [terms of service](https://on-device-llm-ff80d.web.app/terms.html), last updated on 24 August 2026, add that the app is provided as is and may change or be discontinued at any time, and that each downloaded model carries its publisher\'s own licence. They say the developer cannot monitor or filt
+- How to Check the Offline Claim on Your Own Phone
+- **The offline claim can be tried on your own phone in a few minutes, without extra tools.** These steps are a suggestion based on the listing and the policy, not a test PromptQuorum ran.
+- **Download one model on Wi-Fi.** SmolLM2 360M is the smallest, at 369 MB.
+- **Switch on airplane mode.** Open a new chat and send a prompt; a reply with no connection shows that this model runs without the network, as the listing says.
+- **Check data use.** Chat for a while, then open the per-app data usage screen in your phone\'s Settings (it differs by Android version). It shows how much data the app moved, not what was in it.
+- **Leave the local API off unless you need it.** It has no authentication, so enable it only on a network you trust; the app shows a notification while it runs.
+- **Clear your data after testing.** The policy says uninstalling the app or clearing its storage deletes chats, models and settings.
+- **The developer contact.** The privacy policy and the terms of service both show a placeholder contact address (SUPPORT@EXAMPLE.COM); the support email is on the Google Play listing.
+- [Off Grid AI](/power-local-llm/off-grid-ai-review)
+- Open-source chat plus vision, image and speech models
+- Is there an On Device LLM APK, and should I sideload it?
+- The developer\'s website has no download link, and Google Play is the only official source this review found, so install from Google Play. An APK from a third-party mirror cannot be tied to the developer, and nothing in this review covers it.
+- What does ondevicellm mean?
+- ondevicellm is the end of the Android package name com.ondevicellm, which identifies the app on Google Play. The store lists the app under the title "Local LLM".
+- How does On Device LLM differ from PocketPal AI?
+- Both run GGUF models on the phone. On Device LLM is closed source, Android-only and lists an optional OpenAI-compatible local API; [PocketPal AI](/power-local-llm/pocketpal-ai-review) is MIT-licensed and available for iOS and Android.
+- Does On Device LLM answer in German, Japanese or Korean?
+- It depends on the model. Qwen2.5 lists German, Japanese and Korean among its supported languages; Llama 3.2 lists German but not Japanese or Korean; SmolLM2, TinyLlama and Gemma 2 are listed as English-language models. Answer quality in each language was not tested here.
+- How much free RAM does On Device LLM need?
+- The listing says roughly 1 to 3 GB of free RAM depending on the model, on a 64-bit device with Android 7.0 or later, and notes that larger models are noticeably slower on older phones. The 369 MB SmolLM2 is the smallest of the seven.
+- Is On Device LLM still being updated?
+- Google Play lists the last update as 11 September 2026 (version 1.0). That is 102 days before 22 December 2026, so this page carries a stale warning until a newer update is verified.
+- On Device LLM is a free Android chat app with a clear offline pitch, a GGUF link import and a local API, but it has had no update since 11 September 2026, is closed source and shows 1K+ downloads, and its offline and privacy claims are untested. It suits readers who want to try a small, account-less
+- [On Device LLM on Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — description, release notes, update date, download count and Data safety section, checked 22 December 2026.
+- [On Device LLM website](https://on-device-llm-ff80d.web.app/) — the developer\'s site, checked 22 December 2026.
+- [On Device LLM terms of service](https://on-device-llm-ff80d.web.app/terms.html) — licence, third-party model licences, local API, governing law; last updated 24 August 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [Local AI on Android in 2026](/power-local-llm/local-ai-on-android-guide) — what is possible on a phone and the apps we cover.
+- On Device LLM ist eine kostenlose Android-Chat-App, die laut Google-Play-Eintrag und Datenschutzerklärung Open-Weight-Sprachmodelle ohne Konto auf dem Telefon ausführt. Bei Google Play heißt sie „Local LLM“; sie ist eine andere App als die iPhone- und Mac-Apps On Device AI und AI on Device. Diese Re
+- **Warnung: On Device LLM wurde seit dem 11. September 2026 (Version 1.0) nicht aktualisiert und wird möglicherweise nicht mehr gepflegt — prüfen Sie vor dem Einsatz, ob die App auf Ihrem Gerät funktioniert.** **On Device LLM ist eine kostenlose, nicht quelloffene Android-App, die Open-Weight-Modelle
+- Seit dem 11. September 2026 kein Update, daher gilt eine Warnung wegen fehlender Pflege.
+- Eingebaute Modelle: Lizenzen und Sprachen
+- Offline-Angabe selbst prüfen
+- Alter und Reichweite: Die erste Veröffentlichung ist Version 1.0, zuletzt aktualisiert am 11. September 2026, und Google Play zeigt inzwischen 1K+ Downloads; es gibt also noch kaum eine Erfolgsbilanz.
+- Pflege: Das letzte Update liegt zum 22. Dezember 2026 102 Tage zurück und damit über der Grenze von drei Monaten, daher gilt eine Warnung wegen fehlender Pflege.
+- Diese Rezension stützt sich auf den Google-Play-Eintrag sowie die Website und die Datenschutzerklärung des Entwicklers, geprüft am 22. Dezember 2026. Es wurde weder die App praktisch genutzt noch ein Benchmark oder eine Netzwerkanalyse durchgeführt.
+- Geprüfte Version: 1.0, bei Google Play zuletzt aktualisiert am 11. September 2026 (am 22. Dezember 2026 war kein neueres Update aufgeführt); die Versionshinweise nennen sie die erste Veröffentlichung. Der Eintrag nennt kein Quellcode-Repository.
+- **Offline-Angabe.** Laut Beschreibung funktioniert die App auch im Flugmodus; das kleinste Modell, SmolLM2 360M, umfasst 369 MB.
+- Eingebaute Modelle: Lizenzen und Sprachen
+- **Von den sieben eingebauten Modellen führt nur Qwen2.5 Chinesisch, Japanisch und Koreanisch als unterstützte Sprachen auf; Llama 3.2 nennt Deutsch, Französisch, Spanisch und Portugiesisch, aber nicht Japanisch oder Koreanisch.** Die Tabelle verbindet die Lizenznamen aus den Nutzungsbedingungen des 
+- Lizenz (Nutzungsbedingungen)
+- Lizenz (Nutzungsbedingungen)
+- Lizenz (Nutzungsbedingungen)
+- 29+, u. a. Chinesisch, Japanisch, Koreanisch, Deutsch
+- Lizenz (Nutzungsbedingungen)
+- Englisch (Sprach-Tag der Modellkarte)
+- Lizenz (Nutzungsbedingungen)
+- Llama 3.2 Community License
+- Englisch, Deutsch, Französisch, Spanisch + 4 weitere
+- Lizenz (Nutzungsbedingungen)
+- Llama 3.2 unterstützt offiziell Englisch, Deutsch, Französisch, Italienisch, Portugiesisch, Hindi, Spanisch und Thai. Ein Modell kann auch in anderen Sprachen antworten, der Herausgeber führt sie aber nicht auf. Der Eintrag sagt nicht, welche Variante oder Quantisierung der Modelle die App enthält; 
+- Die [Nutzungsbedingungen](https://on-device-llm-ff80d.web.app/terms.html), zuletzt aktualisiert am 24. August 2026, ergänzen, dass die App „wie besehen“ bereitgestellt wird und jederzeit geändert oder eingestellt werden kann und dass jedes heruntergeladene Modell der Lizenz seines Herausgebers unter
+- Offline-Angabe auf dem eigenen Telefon prüfen
+- **Die Offline-Angabe lässt sich in wenigen Minuten und ohne Zusatzwerkzeuge auf dem eigenen Telefon ausprobieren.** Die Schritte sind ein Vorschlag auf Grundlage von Eintrag und Datenschutzerklärung, kein Test, den PromptQuorum durchgeführt hat.
+- **Ein Modell per WLAN laden.** SmolLM2 360M ist mit 369 MB das kleinste.
+- **Flugmodus einschalten.** Öffnen Sie einen neuen Chat und senden Sie einen Prompt; eine Antwort ohne Verbindung zeigt, dass dieses Modell ohne Netzwerk läuft, wie es der Eintrag sagt.
+- **Datenverbrauch ansehen.** Chatten Sie eine Weile und öffnen Sie dann in den Einstellungen Ihres Telefons die Ansicht zum Datenverbrauch pro App (sie unterscheidet sich je nach Android-Version). Sie zeigt, wie viele Daten die App bewegt hat, nicht deren Inhalt.
+- **Die lokale API ausgeschaltet lassen, wenn Sie sie nicht brauchen.** Sie hat keine Authentifizierung; aktivieren Sie sie nur in einem vertrauenswürdigen Netzwerk. Die App zeigt während des Betriebs eine Benachrichtigung.
+- **Nach dem Test Daten löschen.** Laut Datenschutzerklärung löschen das Deinstallieren der App oder das Leeren ihres Speichers Chats, Modelle und Einstellungen.
+- **Der Entwicklerkontakt.** Die Datenschutzerklärung und die Nutzungsbedingungen zeigen beide eine Platzhalter-Kontaktadresse (SUPPORT@EXAMPLE.COM); die Support-E-Mail-Adresse steht im Google-Play-Eintrag.
+- [Off Grid AI](/de/power-local-llm/off-grid-ai-review)
+- Quelloffener Chat plus Bild-, Sprach- und Visionsmodelle
+- Gibt es eine APK von On Device LLM, und sollte ich sie manuell installieren?
+- Die Website des Entwicklers enthält keinen Download-Link, und Google Play ist die einzige offizielle Quelle, die diese Rezension gefunden hat; installieren Sie die App daher über Google Play. Eine APK von einem Drittanbieter-Spiegel lässt sich nicht dem Entwickler zuordnen, und diese Rezension deckt
+- Was bedeutet „ondevicellm“?
+- „ondevicellm“ ist der Schluss des Android-Paketnamens com.ondevicellm, der die App bei Google Play kennzeichnet. Der Store führt die App unter dem Titel „Local LLM“.
+- Worin unterscheidet sich On Device LLM von PocketPal AI?
+- Beide führen GGUF-Modelle auf dem Telefon aus. On Device LLM ist nicht quelloffen, nur für Android verfügbar und nennt eine optionale OpenAI-kompatible lokale API; [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) steht unter der MIT-Lizenz und läuft auf iOS und Android.
+- Antwortet On Device LLM auf Deutsch, Japanisch oder Koreanisch?
+- Das hängt vom Modell ab. Qwen2.5 nennt Deutsch, Japanisch und Koreanisch unter seinen unterstützten Sprachen; Llama 3.2 nennt Deutsch, aber nicht Japanisch oder Koreanisch; SmolLM2, TinyLlama und Gemma 2 sind als englischsprachige Modelle aufgeführt. Die Antwortqualität in den einzelnen Sprachen wur
+- Wie viel freien Arbeitsspeicher braucht On Device LLM?
+- Laut Eintrag je nach Modell etwa 1 bis 3 GB freien Arbeitsspeicher auf einem 64-Bit-Gerät mit Android 7.0 oder neuer; größere Modelle seien auf älteren Telefonen spürbar langsamer. SmolLM2 mit 369 MB ist das kleinste der sieben Modelle.
+- Wird On Device LLM noch aktualisiert?
+- Google Play nennt als letztes Update den 11. September 2026 (Version 1.0). Das liegt 102 Tage vor dem 22. Dezember 2026, daher trägt diese Seite eine Warnung wegen fehlender Pflege, bis ein neueres Update bestätigt ist.
+- On Device LLM ist eine kostenlose Android-Chat-App mit klarem Offline-Versprechen, GGUF-Link-Import und lokaler API, aber sie wurde seit dem 11. September 2026 nicht aktualisiert, ist nicht quelloffen und zeigt 1K+ Downloads, und ihre Angaben zu Offline-Betrieb und Datenschutz sind ungetestet. Sie e
+- [On Device LLM bei Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — Beschreibung, Versionshinweise, Aktualisierungsdatum, Download-Anzahl und Abschnitt „Datensicherheit“, geprüft am 22. Dezember 2026.
+- [On-Device-LLM-Website](https://on-device-llm-ff80d.web.app/) — die Seite des Entwicklers, geprüft am 22. Dezember 2026.
+- [On-Device-LLM-Nutzungsbedingungen](https://on-device-llm-ff80d.web.app/terms.html) — Lizenz, Lizenzen der Drittmodelle, lokale API, anwendbares Recht; zuletzt aktualisiert am 24. August 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [Lokale KI auf Android 2026](/de/power-local-llm/local-ai-on-android-guide) — was auf dem Telefon möglich ist und welche Apps wir behandeln.
+- On Device LLM es una app de chat gratuita para Android que, según su ficha de Google Play y su política de privacidad, ejecuta modelos de lenguaje de pesos abiertos en el teléfono sin necesidad de cuenta. Google Play la titula «Local LLM»; es una app distinta de las apps para iPhone y Mac On Device 
+- **Advertencia: On Device LLM no recibe actualizaciones desde el 11 de septiembre de 2026 (versión 1.0), por lo que podría estar sin mantenimiento; comprueba que funciona en tu dispositivo antes de depender de ella.** **On Device LLM es una app gratuita y de código cerrado para Android que dice ejecu
+- Sin actualizaciones desde el 11 de septiembre de 2026, por lo que se aplica una advertencia de falta de mantenimiento.
+- Modelos integrados: licencias e idiomas
+- Cómo comprobar el modo sin conexión
+- Antigüedad y alcance: la primera versión es la 1.0, actualizada por última vez el 11 de septiembre de 2026, y Google Play muestra ahora más de 1000 descargas, así que todavía hay poco historial.
+- Mantenimiento: la última actualización tiene 102 días a 22 de diciembre de 2026, más allá del umbral de tres meses, por lo que se aplica una advertencia de falta de mantenimiento.
+- Este análisis se basa en la ficha de Google Play y en el sitio web y la política de privacidad del desarrollador, consultados el 22 de diciembre de 2026. No se hizo ningún uso práctico, prueba comparativa ni inspección de la red.
+- Versión revisada: 1.0, que Google Play muestra con última actualización el 11 de septiembre de 2026 (el 22 de diciembre de 2026 no figuraba ninguna más reciente); las notas de la versión la llaman la primera versión. La ficha no nombra ningún repositorio de código fuente.
+- **Funcionamiento sin conexión.** La descripción dice que la app sigue funcionando con el teléfono en modo avión; el modelo más pequeño, SmolLM2 360M, es una descarga de 369 MB.
+- Modelos integrados: licencias e idiomas
+- **De los siete modelos integrados, solo Qwen2.5 incluye chino, japonés y coreano entre sus idiomas compatibles; Llama 3.2 incluye alemán, francés, español y portugués, pero no japonés ni coreano.** La tabla combina los nombres de licencia de los términos del servicio del desarrollador con las mencio
+- Idiomas (ficha del modelo)
+- Idiomas (ficha del modelo)
+- Idiomas (ficha del modelo)
+- 29+, incl. chino, japonés, coreano, alemán
+- Idiomas (ficha del modelo)
+- Inglés (etiqueta de idioma de la ficha)
+- Llama 3.2 Community License
+- Idiomas (ficha del modelo)
+- Inglés, alemán, francés, español + 4 más
+- Idiomas (ficha del modelo)
+- Llama 3.2 admite oficialmente inglés, alemán, francés, italiano, portugués, hindi, español y tailandés. Un modelo puede responder en otros idiomas, pero el editor no los lista. La ficha no dice qué versión o cuantización de cada modelo incluye la app; cómo se comportan en esta app y en tu idioma no 
+- Los [términos del servicio](https://on-device-llm-ff80d.web.app/terms.html), actualizados por última vez el 24 de agosto de 2026, añaden que la app se ofrece «tal cual» y puede cambiar o dejar de ofrecerse en cualquier momento, y que cada modelo descargado lleva la licencia de su editor. Dicen que e
+- Cómo comprobar el modo sin conexión en tu teléfono
+- **El funcionamiento sin conexión se puede probar en tu propio teléfono en pocos minutos, sin herramientas adicionales.** Estos pasos son una sugerencia basada en la ficha y la política, no una prueba realizada por PromptQuorum.
+- **Descarga un modelo con Wi-Fi.** SmolLM2 360M es el más pequeño, con 369 MB.
+- **Activa el modo avión.** Abre un chat nuevo y envía un mensaje; una respuesta sin conexión demuestra que este modelo funciona sin red, como dice la ficha.
+- **Revisa el uso de datos.** Conversa un rato y abre después la pantalla de uso de datos por app en los Ajustes del teléfono (varía según la versión de Android). Muestra cuántos datos movió la app, no su contenido.
+- **Deja la API local desactivada si no la necesitas.** No tiene autenticación, así que actívala solo en una red de confianza; la app muestra una notificación mientras funciona.
+- **Borra tus datos tras la prueba.** Según la política, desinstalar la app o borrar su almacenamiento elimina los chats, los modelos y los ajustes.
+- **El contacto del desarrollador.** La política de privacidad y los términos del servicio muestran una dirección de contacto de relleno (SUPPORT@EXAMPLE.COM); el correo de soporte está en la ficha de Google Play.
+- [Off Grid AI](/es/power-local-llm/off-grid-ai-review)
+- Chat de código abierto con modelos de visión, imagen y voz
+- ¿Existe un APK de On Device LLM y conviene instalarlo manualmente?
+- El sitio web del desarrollador no tiene enlace de descarga y Google Play es la única fuente oficial que encontró este análisis, así que instala la app desde Google Play. Un APK de un espejo de terceros no se puede vincular con el desarrollador y nada de este análisis lo cubre.
+- ¿Qué significa «ondevicellm»?
+- «ondevicellm» es el final del nombre de paquete de Android com.ondevicellm, que identifica la app en Google Play. La tienda la muestra con el título «Local LLM».
+- ¿En qué se diferencia On Device LLM de PocketPal AI?
+- Ambas ejecutan modelos GGUF en el teléfono. On Device LLM es de código cerrado, solo para Android, y anuncia una API local compatible con OpenAI opcional; [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) tiene licencia MIT y está disponible para iOS y Android.
+- ¿On Device LLM responde en alemán, japonés o coreano?
+- Depende del modelo. Qwen2.5 incluye alemán, japonés y coreano entre sus idiomas compatibles; Llama 3.2 incluye alemán pero no japonés ni coreano; SmolLM2, TinyLlama y Gemma 2 figuran como modelos en inglés. La calidad de las respuestas en cada idioma no se probó aquí.
+- ¿Cuánta RAM libre necesita On Device LLM?
+- La ficha indica aproximadamente de 1 a 3 GB de RAM libre según el modelo, en un dispositivo de 64 bits con Android 7.0 o posterior, y señala que los modelos grandes son notablemente más lentos en teléfonos antiguos. SmolLM2, de 369 MB, es el más pequeño de los siete.
+- ¿Se sigue actualizando On Device LLM?
+- Google Play indica como última actualización el 11 de septiembre de 2026 (versión 1.0), 102 días antes del 22 de diciembre de 2026; por eso esta página lleva una advertencia de falta de mantenimiento hasta que se verifique una actualización más reciente.
+- On Device LLM es una app de chat gratuita para Android con un planteamiento claro sin conexión, importación de enlaces GGUF y una API local, pero no recibe actualizaciones desde el 11 de septiembre de 2026, es de código cerrado y muestra más de 1000 descargas, y sus afirmaciones sobre el funcionamie
+- [On Device LLM en Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — descripción, notas de la versión, fecha de actualización, número de descargas y sección Seguridad de los datos, consultado el 22 de diciembre de 2026.
+- [Sitio web de On Device LLM](https://on-device-llm-ff80d.web.app/) — el sitio del desarrollador, consultado el 22 de diciembre de 2026.
+- [Términos del servicio de On Device LLM](https://on-device-llm-ff80d.web.app/terms.html) — licencia, licencias de los modelos de terceros, API local, ley aplicable; actualizados por última vez el 24 de agosto de 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [IA local en Android en 2026](/es/power-local-llm/local-ai-on-android-guide) — qué es posible en un teléfono y las apps que cubrimos.
+- On Device LLM est une application de chat gratuite pour Android qui, selon sa fiche Google Play et sa politique de confidentialité, exécute des modèles de langage à poids ouverts sur le téléphone, sans compte. Google Play l\'intitule « Local LLM » ; c\'est une autre application que les applications 
+- **Avertissement : On Device LLM n\'a reçu aucune mise à jour depuis le 11 septembre 2026 (version 1.0) et n\'est peut-être plus maintenue — vérifiez qu\'elle fonctionne sur votre appareil avant de vous y fier.** **On Device LLM est une application Android gratuite, à code source fermé, qui affirme e
+- Aucune mise à jour depuis le 11 septembre 2026 : un avertissement de non-maintenance s\'applique.
+- Modèles intégrés : licences et langues
+- Vérifier soi-même le mode hors ligne
+- Ancienneté et audience : la première version est la 1.0, mise à jour pour la dernière fois le 11 septembre 2026, et Google Play affiche désormais plus de 1 000 téléchargements ; l\'historique reste donc très mince.
+- Maintenance : la dernière mise à jour date de 102 jours au 22 décembre 2026, au-delà du seuil de trois mois ; un avertissement de non-maintenance s\'applique donc.
+- Cet avis se fonde sur la fiche Google Play ainsi que sur le site web et la politique de confidentialité du développeur, consultés le 22 décembre 2026. Aucune utilisation pratique, aucun benchmark ni aucune inspection du réseau n\'ont été réalisés.
+- Version examinée : 1.0, affichée sur Google Play avec une dernière mise à jour le 11 septembre 2026 (aucune mise à jour plus récente n\'était listée le 22 décembre 2026) ; les notes de version parlent d\'une première version. La fiche ne cite aucun dépôt de code source.
+- **Fonctionnement hors ligne.** La description indique que l\'appli continue de fonctionner en mode avion ; le plus petit modèle, SmolLM2 360M, représente un téléchargement de 369 Mo.
+- Modèles intégrés : licences et langues
+- **Sur les sept modèles intégrés, seul Qwen2.5 cite le chinois, le japonais et le coréen parmi ses langues prises en charge ; Llama 3.2 cite l\'allemand, le français, l\'espagnol et le portugais, mais ni le japonais ni le coréen.** Le tableau associe les noms de licence des conditions d\'utilisation 
+- Langues (fiche de modèle)
+- Langues (fiche de modèle)
+- Langues (fiche de modèle)
+- 29+, dont chinois, japonais, coréen, allemand
+- Langues (fiche de modèle)
+- Anglais (étiquette de langue de la fiche)
+- Llama 3.2 Community License
+- Langues (fiche de modèle)
+- Anglais, allemand, français, espagnol + 4 autres
+- Langues (fiche de modèle)
+- Llama 3.2 prend officiellement en charge l\'anglais, l\'allemand, le français, l\'italien, le portugais, l\'hindi, l\'espagnol et le thaï. Un modèle peut répondre dans d\'autres langues, mais l\'éditeur ne les liste pas. La fiche ne précise pas quelle version ou quantification de chaque modèle l\'ap
+- Les [conditions d\'utilisation](https://on-device-llm-ff80d.web.app/terms.html), mises à jour pour la dernière fois le 24 août 2026, ajoutent que l\'appli est fournie « en l\'état » et peut être modifiée ou arrêtée à tout moment, et que chaque modèle téléchargé relève de la licence de son éditeur. L
+- Comment vérifier le mode hors ligne sur votre téléphone
+- **Le fonctionnement hors ligne peut s\'essayer sur votre propre téléphone en quelques minutes, sans outil supplémentaire.** Ces étapes sont une suggestion fondée sur la fiche et la politique de confidentialité, pas un test réalisé par PromptQuorum.
+- **Téléchargez un modèle en Wi-Fi.** SmolLM2 360M est le plus petit, avec 369 Mo.
+- **Activez le mode avion.** Ouvrez une nouvelle conversation et envoyez une requête ; une réponse sans connexion montre que ce modèle fonctionne sans réseau, comme l\'indique la fiche.
+- **Contrôlez la consommation de données.** Discutez un moment, puis ouvrez l\'écran de consommation de données par appli dans les réglages de votre téléphone (il varie selon la version d\'Android). Il montre le volume de données échangé par l\'appli, pas leur contenu.
+- **Laissez l\'API locale désactivée si vous n\'en avez pas besoin.** Elle n\'a pas d\'authentification ; n\'activez-la que sur un réseau de confiance. L\'appli affiche une notification pendant son fonctionnement.
+- **Effacez vos données après le test.** Selon la politique de confidentialité, désinstaller l\'appli ou vider son stockage supprime les conversations, les modèles et les réglages.
+- **Le contact du développeur.** La politique de confidentialité et les conditions d\'utilisation affichent toutes deux une adresse de contact fictive (SUPPORT@EXAMPLE.COM) ; l\'e-mail d\'assistance figure sur la fiche Google Play.
+- [Off Grid AI](/fr/power-local-llm/off-grid-ai-review)
+- Chat open source avec modèles de vision, d\'image et de voix
+- Existe-t-il un APK d\'On Device LLM, et faut-il l\'installer manuellement ?
+- Le site du développeur ne propose aucun lien de téléchargement, et Google Play est la seule source officielle trouvée par ce test ; installez donc l\'appli depuis Google Play. Un APK issu d\'un miroir tiers ne peut pas être rattaché au développeur, et rien dans cet article ne le couvre.
+- Que signifie « ondevicellm » ?
+- « ondevicellm » est la fin du nom de paquet Android com.ondevicellm, qui identifie l\'appli sur Google Play. La boutique la présente sous le titre « Local LLM ».
+- En quoi On Device LLM diffère-t-elle de PocketPal AI ?
+- Les deux exécutent des modèles GGUF sur le téléphone. On Device LLM est à code fermé, réservée à Android, et annonce une API locale compatible OpenAI en option ; [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est sous licence MIT et disponible sur iOS et Android.
+- On Device LLM répond-elle en allemand, en japonais ou en coréen ?
+- Cela dépend du modèle. Qwen2.5 cite l\'allemand, le japonais et le coréen parmi ses langues prises en charge ; Llama 3.2 cite l\'allemand mais ni le japonais ni le coréen ; SmolLM2, TinyLlama et Gemma 2 sont présentés comme des modèles anglophones. La qualité des réponses dans chaque langue n\'a pas
+- De combien de mémoire vive libre On Device LLM a-t-elle besoin ?
+- La fiche indique environ 1 à 3 Go de RAM libre selon le modèle, sur un appareil 64 bits sous Android 7.0 ou plus récent, et précise que les modèles plus grands sont nettement plus lents sur les téléphones anciens. SmolLM2 (369 Mo) est le plus petit des sept.
+- On Device LLM est-elle encore mise à jour ?
+- Google Play indique la dernière mise à jour au 11 septembre 2026 (version 1.0), soit 102 jours avant le 22 décembre 2026 ; cette page porte donc un avertissement de non-maintenance jusqu\'à la vérification d\'une mise à jour plus récente.
+- On Device LLM est une appli de chat gratuite pour Android avec un argument hors ligne clair, l\'import de liens GGUF et une API locale, mais elle n\'a reçu aucune mise à jour depuis le 11 septembre 2026, son code est fermé, elle affiche plus de 1 000 téléchargements et ses affirmations sur le foncti
+- [On Device LLM sur Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — description, notes de version, date de mise à jour, nombre de téléchargements et section Sécurité des données, consultés le 22 décembre 2026.
+- [Site web d\'On Device LLM](https://on-device-llm-ff80d.web.app/) — le site du développeur, consulté le 22 décembre 2026.
+- [Conditions d\'utilisation d\'On Device LLM](https://on-device-llm-ff80d.web.app/terms.html) — licence, licences des modèles tiers, API locale, droit applicable ; mises à jour pour la dernière fois le 24 août 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [L\'IA locale sur Android en 2026](/fr/power-local-llm/local-ai-on-android-guide) — ce qui est possible sur un téléphone et les applis que nous couvrons.
+- On Device LLMは、Google Playの掲載情報とプライバシーポリシーによれば、アカウントなしでオープンウェイトの言語モデルを端末上で動かす、Android向けの無料チャットアプリです。Google Playでの掲載タイトルは「Local LLM」で、iPhone・Mac向けのアプリOn Device AIやAI on Deviceとは別のアプリです。本レビューは、2026年12月22日に確認したストアの掲載情報と、開発者のウェブサイトおよびプライバシーポリシーに基づいています。
+- **警告：On Device LLMは2026年9月11日(バージョン1.0)以降更新されておらず、メンテナンスが終了している可能性があります。利用前にお使いの端末で動作するか確認してください。** **On Device LLMは、Llama 3.2などのオープンウェイトモデルをアカウントなしで端末上で動かすとされる、無料でソース非公開のAndroidアプリです。** プロジェクトはまだ新しく、リリースは1回のみです。主張は掲載情報とポリシーに基づくもので、第三者による検証は行われていません。
+- 2026年9月11日以降更新がないため、更新停止の警告が該当します。
+- 公開時期と利用実績:最初のリリースであるバージョン1.0の最終更新は2026年9月11日で、Google Playのダウンロード数は現在1K+のため、実績はまだ乏しい。
+- メンテナンス:最終更新は2026年12月22日時点で102日前で、3か月の目安を超えているため、更新停止の警告が該当する。
+- 本レビューは、2026年12月22日に確認したGoogle Playの掲載情報と、開発者のウェブサイトおよびプライバシーポリシーに基づいています。実機での使用、ベンチマーク、ネットワーク通信の調査は行っていません。
+- 確認したバージョン:1.0。Google Playでは最終更新日が2026年9月11日と表示されており(2026年12月22日時点でそれより新しい更新は掲載されていません)、リリースノートでは最初のリリースとされています。掲載情報にはソースリポジトリの記載がありません。
+- **オフライン動作。** 説明文には、機内モードでもアプリが動作すると書かれています。最小のモデルであるSmolLM2 360Mのダウンロードサイズは369 MBです。
+- **内蔵の7モデルのうち、中国語・日本語・韓国語を対応言語に挙げているのはQwen2.5だけです。Llama 3.2はドイツ語・フランス語・スペイン語・ポルトガル語を挙げていますが、日本語と韓国語は挙げていません。** 表は、開発者の利用規約に記載されたライセンス名と、各提供元のモデルカードにある言語の記述を組み合わせたもので、2026年12月22日に確認しました。
+- 29言語以上(中国語、日本語、韓国語、ドイツ語など)
+- Llama 3.2 Community License
+- Llama 3.2が公式に対応するのは、英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語です。モデルがそれ以外の言語で返答することもありますが、提供元は対応言語として挙げていません。アプリが各モデルのどのビルドや量子化を搭載しているかは掲載情報に書かれておらず、このアプリや日本語での挙動は検証していません。
+- [利用規約](https://on-device-llm-ff80d.web.app/terms.html)(最終更新は2026年8月24日)には、アプリが現状有姿で提供され、いつでも変更または終了される可能性があること、ダウンロードした各モデルには提供元のライセンスが適用されることが加えて記されています。開発者は端末上で生成された出力を監視もフィルタリングもできないとされ、信頼できないネットワークにローカルAPIを公開しないよう求められています。準拠法はインドの法律です。
+- オフライン動作を自分のスマートフォンで確かめる方法
+- **オフライン動作は、特別なツールなしで、自分のスマートフォンで数分あれば試せます。** 以下の手順は掲載情報とポリシーに基づく提案であり、PromptQuorumが実施した検証ではありません。
+- **Wi-Fiでモデルを1つダウンロードします。** 最小のSmolLM2 360Mは369 MBです。
+- **機内モードをオンにします。** 新しいチャットを開いてプロンプトを送り、通信なしで返信が来れば、掲載情報のとおりこのモデルがネットワークなしで動くことを確認できます。
+- **データ使用量を確認します。** しばらくチャットしてから、端末の設定にあるアプリ別のデータ使用量の画面を開きます(Androidのバージョンにより異なります)。アプリがやり取りしたデータ量はわかりますが、中身はわかりません。
+- **ローカルAPIは必要なとき以外オフのままにします。** 認証がないため、信頼できるネットワークでのみ有効にしてください。動作中はアプリが通知を表示します。
+- **検証後はデータを消去します。** ポリシーによれば、アプリのアンインストールまたはストレージの消去で、チャット、モデル、設定が削除されます。
+- **開発者への連絡先。** プライバシーポリシーと利用規約のどちらにも仮の連絡先(SUPPORT@EXAMPLE.COM)が表示されており、サポート用のメールアドレスはGoogle Playの掲載情報にあります。
+- [Off Grid AI](/ja/power-local-llm/off-grid-ai-review)
+- ビジョン・画像・音声モデルも扱うオープンソースのチャット
+- On Device LLMのAPKはありますか。手動でインストールしてよいですか?
+- 開発者のウェブサイトにはダウンロードリンクがなく、本レビューで見つかった公式の入手先はGoogle Playだけです。Google Playからインストールしてください。第三者のミラーサイトのAPKは開発者との関係を確認できず、本レビューの対象外です。
+- 「ondevicellm」は、Google Play上でアプリを識別するAndroidのパッケージ名com.ondevicellmの末尾部分です。ストアでの掲載タイトルは「Local LLM」です。
+- On Device LLMとPocketPal AIの違いは何ですか?
+- どちらもGGUFモデルを端末上で動かします。On Device LLMはソース非公開でAndroid専用、オプションのOpenAI互換ローカルAPIを備えるとされています。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)はMITライセンスで、iOSとAndroidに対応しています。
+- On Device LLMは日本語やドイツ語、韓国語で答えられますか?
+- モデルしだいです。Qwen2.5は日本語、ドイツ語、韓国語を対応言語に挙げています。Llama 3.2はドイツ語を挙げていますが、日本語と韓国語は挙げていません。SmolLM2、TinyLlama、Gemma 2は英語のモデルとされています。各言語での回答の質は、ここでは検証していません。
+- On Device LLMにはどれくらいの空きRAMが必要ですか?
+- 掲載情報によれば、モデルに応じておよそ1〜3 GBの空きRAMが必要で、64ビット端末のAndroid 7.0以降が対象です。古い端末では大きなモデルほど動作がかなり遅くなるとも記載されています。369 MBのSmolLM2が7モデルのうち最小です。
+- On Device LLMは今も更新されていますか?
+- Google Playでの最終更新は2026年9月11日(バージョン1.0)で、2026年12月22日の102日前です。そのため、より新しい更新が確認されるまで、このページには更新停止の警告を表示します。
+- On Device LLMは、オフラインを明確に打ち出し、GGUFのリンク読み込みとローカルAPIを備えた、無料のAndroid向けチャットアプリです。ただし、2026年9月11日以降更新されておらず、ソースは非公開で、ダウンロード数は1K+にとどまり、オフラインとプライバシーに関する主張は未検証です。アカウント不要の小さなアシスタントを試してみたく、これらのリスクを受け入れられる方に向いています。オープンソースで継続的にメンテナンスされているクライアントを求める方は、[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)や[Privat
+- [Google PlayのOn Device LLM](https://play.google.com/store/apps/details?id=com.ondevicellm) — 説明文、リリースノート、更新日、ダウンロード数、Data safetyセクション。2026年12月22日に確認。
+- [On Device LLMのウェブサイト](https://on-device-llm-ff80d.web.app/) — 開発者のサイト。2026年12月22日に確認。
+- [On Device LLMの利用規約](https://on-device-llm-ff80d.web.app/terms.html) — ライセンス、第三者モデルのライセンス、ローカルAPI、準拠法。最終更新は2026年8月24日。
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [2026年のAndroidでのローカルAI](/ja/power-local-llm/local-ai-on-android-guide) — スマートフォンで何ができるかと、取り上げているアプリ。
+- O On Device LLM é um app de chat gratuito para Android que, segundo a ficha dele no Google Play e a política de privacidade, roda modelos de linguagem de pesos abertos no celular, sem conta. O Google Play o intitula “Local LLM”; ele é um app diferente dos apps para iPhone e Mac On Device AI e AI on 
+- **Aviso: o On Device LLM não recebe atualização desde 11 de setembro de 2026 (versão 1.0) e pode estar sem manutenção — confirme se funciona no seu dispositivo antes de depender dele.** **O On Device LLM é um app Android gratuito e de código fechado que diz rodar modelos de pesos abertos, como o Lla
+- Sem atualização desde 11 de setembro de 2026, por isso vale um aviso de falta de manutenção.
+- Modelos integrados: licenças e idiomas
+- Como verificar o modo offline
+- Idade e alcance: a primeira versão é a 1.0, atualizada pela última vez em 11 de setembro de 2026, e o Google Play agora mostra mais de 1.000 downloads, então ainda há pouco histórico.
+- Manutenção: a última atualização tem 102 dias em 22 de dezembro de 2026, acima do limite de três meses, por isso vale um aviso de falta de manutenção.
+- Esta análise se baseia na ficha do Google Play, no site do desenvolvedor e na política de privacidade, consultados em 22 de dezembro de 2026. Não foram feitos uso prático, benchmarks nem inspeção de rede.
+- Versão analisada: 1.0, exibida no Google Play com última atualização em 11 de setembro de 2026 (nenhuma mais recente constava em 22 de dezembro de 2026); as notas de versão a chamam de primeira versão. A página não cita nenhum repositório de código-fonte.
+- **Funcionamento offline.** A descrição diz que o app continua funcionando com o celular em modo avião; o menor modelo, o SmolLM2 360M, é um download de 369 MB.
+- Modelos integrados: licenças e idiomas
+- **Dos sete modelos integrados, só o Qwen2.5 inclui chinês, japonês e coreano entre os idiomas compatíveis; o Llama 3.2 inclui alemão, francês, espanhol e português, mas não japonês nem coreano.** A tabela combina os nomes de licença dos termos de serviço do desenvolvedor com as menções de idiomas na
+- Idiomas (ficha do modelo)
+- Idiomas (ficha do modelo)
+- Idiomas (ficha do modelo)
+- 29+, incl. chinês, japonês, coreano, alemão
+- Idiomas (ficha do modelo)
+- Inglês (etiqueta de idioma da ficha)
+- Llama 3.2 Community License
+- Idiomas (ficha do modelo)
+- Inglês, alemão, francês, espanhol + 4 outros
+- Idiomas (ficha do modelo)
+- O Llama 3.2 oferece suporte oficial a inglês, alemão, francês, italiano, português, hindi, espanhol e tailandês. Um modelo pode responder em outros idiomas, mas o editor não os lista. A página não diz qual versão ou quantização de cada modelo o app inclui; como eles se comportam neste app e no seu i
+- Os [termos de serviço](https://on-device-llm-ff80d.web.app/terms.html), atualizados pela última vez em 24 de agosto de 2026, acrescentam que o app é fornecido «no estado em que se encontra» e pode mudar ou ser descontinuado a qualquer momento, e que cada modelo baixado tem a licença do seu editor. E
+- Como verificar o modo offline no seu celular
+- **O funcionamento offline pode ser experimentado no seu próprio celular em poucos minutos, sem ferramentas extras.** Estes passos são uma sugestão baseada na página da loja e na política, não um teste feito pelo PromptQuorum.
+- **Baixe um modelo no Wi-Fi.** O SmolLM2 360M é o menor, com 369 MB.
+- **Ative o modo avião.** Abra um chat novo e envie uma mensagem; uma resposta sem conexão mostra que este modelo roda sem rede, como diz a página da loja.
+- **Confira o uso de dados.** Converse por um tempo e abra a tela de uso de dados por app nas Configurações do celular (varia conforme a versão do Android). Ela mostra quantos dados o app movimentou, não o conteúdo.
+- **Deixe a API local desativada se não precisar dela.** Ela não tem autenticação, então ative-a só em uma rede de confiança; o app exibe uma notificação enquanto ela roda.
+- **Apague seus dados depois do teste.** Segundo a política, desinstalar o app ou limpar seu armazenamento apaga chats, modelos e configurações.
+- **O contato do desenvolvedor.** A política de privacidade e os termos de serviço mostram um endereço de contato de exemplo (SUPPORT@EXAMPLE.COM); o e-mail de suporte está na página do Google Play.
+- [Off Grid AI](/pt/power-local-llm/off-grid-ai-review)
+- Chat de código aberto com modelos de visão, imagem e voz
+- Existe um APK do On Device LLM, e devo instalá-lo manualmente?
+- O site do desenvolvedor não tem link de download e o Google Play é a única fonte oficial que esta análise encontrou; por isso, instale o app pelo Google Play. Um APK de um espelho de terceiros não pode ser ligado ao desenvolvedor, e nada nesta análise o cobre.
+- O que significa «ondevicellm»?
+- «ondevicellm» é o final do nome de pacote Android com.ondevicellm, que identifica o app no Google Play. A loja o mostra com o título «Local LLM».
+- Em que o On Device LLM difere do PocketPal AI?
+- Os dois executam modelos GGUF no celular. O On Device LLM é de código fechado, só para Android e anuncia uma API local compatível com OpenAI opcional; o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) tem licença MIT e está disponível para iOS e Android.
+- O On Device LLM responde em alemão, japonês ou coreano?
+- Depende do modelo. O Qwen2.5 inclui alemão, japonês e coreano entre os idiomas compatíveis; o Llama 3.2 inclui alemão, mas não japonês nem coreano; SmolLM2, TinyLlama e Gemma 2 constam como modelos em inglês. A qualidade das respostas em cada idioma não foi testada aqui.
+- De quanta RAM livre o On Device LLM precisa?
+- A página indica de 1 a 3 GB de RAM livre, conforme o modelo, em um dispositivo de 64 bits com Android 7.0 ou superior, e avisa que modelos maiores ficam bem mais lentos em celulares antigos. O SmolLM2, de 369 MB, é o menor dos sete.
+- O On Device LLM ainda é atualizado?
+- O Google Play informa a última atualização em 11 de setembro de 2026 (versão 1.0), 102 dias antes de 22 de dezembro de 2026; por isso esta página traz um aviso de falta de manutenção até que uma atualização mais recente seja confirmada.
+- O On Device LLM é um app de chat gratuito para Android com uma proposta offline clara, importação de links GGUF e uma API local, mas não recebe atualização desde 11 de setembro de 2026, é de código fechado e mostra mais de 1.000 downloads, e suas afirmações sobre funcionamento offline e privacidade 
+- [On Device LLM no Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — descrição, notas da versão, data de atualização, número de downloads e seção Segurança dos dados, consultados em 22 de dezembro de 2026.
+- [Site do On Device LLM](https://on-device-llm-ff80d.web.app/) — o site do desenvolvedor, consultado em 22 de dezembro de 2026.
+- [Termos de serviço do On Device LLM](https://on-device-llm-ff80d.web.app/terms.html) — licença, licenças dos modelos de terceiros, API local, lei aplicável; atualizados pela última vez em 24 de agosto de 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [IA local no Android em 2026](/pt/power-local-llm/local-ai-on-android-guide) — o que é possível em um celular e os apps que cobrimos.
+- On Device LLM تطبيق دردشة مجاني لنظام Android يشغّل، بحسب صفحته على Google Play وسياسة الخصوصية، نماذج لغوية مفتوحة الأوزان على الهاتف دون حساب. تعنونه Google Play بـ «Local LLM»، وهو تطبيق مختلف عن تطبيقَي iPhone وMac المسميين On Device AI وAI on Device. تعكس هذه المراجعة صفحة المتجر وموقع المطوّر 
+- **تحذير: لم يتلقَّ On Device LLM أي تحديث منذ 11 سبتمبر 2026 (الإصدار 1.0)، وقد يكون غير مدعوم — تأكد من عمله على جهازك قبل الاعتماد عليه.** **On Device LLM تطبيق مجاني مغلق المصدر لنظام Android يقول إنه يشغّل نماذج مفتوحة الأوزان مثل Llama 3.2 على الهاتف دون حساب.** المشروع حديث ولم يصدر منه سوى إص
+- لا تحديث منذ 11 سبتمبر 2026، لذلك ينطبق تحذير انقطاع الصيانة.
+- النماذج المدمجة: التراخيص واللغات
+- كيف تتحقق من العمل دون اتصال
+- العمر والانتشار: الإصدار الأول هو 1.0 وآخر تحديث له في 11 سبتمبر 2026، ويعرض Google Play الآن أكثر من 1000 عملية تنزيل، لذا لا يزال سجله قصيراً.
+- الصيانة: مضى على آخر تحديث 102 يوماً حتى 22 ديسمبر 2026، أي أكثر من حد الأشهر الثلاثة، لذلك ينطبق تحذير انقطاع الصيانة.
+- تستند هذه المراجعة إلى صفحة Google Play وموقع المطوّر وسياسة الخصوصية، وقد جرى التحقق منها في 22 ديسمبر 2026. لم يُجرَ أي استخدام فعلي أو اختبار أداء أو فحص لحركة الشبكة.
+- الإصدار الذي جرت مراجعته: 1.0، ويعرضه Google Play بتاريخ آخر تحديث 11 سبتمبر 2026 (ولم يكن هناك تحديث أحدث مدرجاً في 22 ديسمبر 2026)؛ وتصفه ملاحظات الإصدار بأنه الإصدار الأول. ولا تذكر الصفحة أي مستودع للشيفرة المصدرية.
+- **العمل دون اتصال.** يذكر الوصف أن التطبيق يواصل العمل والهاتف في وضع الطيران؛ وأصغر نموذج، SmolLM2 360M، حجم تنزيله 369 MB.
+- النماذج المدمجة: التراخيص واللغات
+- **من بين النماذج المدمجة السبعة، يذكر Qwen2.5 وحده الصينية واليابانية والكورية ضمن اللغات المدعومة؛ أما Llama 3.2 فيذكر الألمانية والفرنسية والإسبانية والبرتغالية دون اليابانية أو الكورية.** يجمع الجدول أسماء التراخيص من شروط خدمة المطوّر مع بيانات اللغات في بطاقة النموذج لدى كل ناشر، وقد قُرئت في 2
+- 29+ منها الصينية واليابانية والكورية والألمانية
+- الإنجليزية (وسم اللغة في البطاقة)
+- Llama 3.2 Community License
+- الإنجليزية والألمانية والفرنسية والإسبانية + 4
+- يدعم Llama 3.2 رسمياً الإنجليزية والألمانية والفرنسية والإيطالية والبرتغالية والهندية والإسبانية والتايلاندية. وقد يرد النموذج بلغات أخرى لكن الناشر لا يدرجها. ولا تذكر الصفحة أي إصدار أو تكميم لكل نموذج يضمّه التطبيق؛ ولم يُختبر سلوكها في هذا التطبيق ولا بلغتك.
+- تضيف [شروط الخدمة](https://on-device-llm-ff80d.web.app/terms.html)، التي جرى تحديثها آخر مرة في 24 أغسطس 2026، أن التطبيق يُقدَّم «كما هو» وقد يتغير أو يتوقف في أي وقت، وأن لكل نموذج يُنزَّل ترخيص ناشره الخاص. وتذكر أن المطوّر لا يستطيع مراقبة ما يُولَّد على جهازك ولا ترشيحه، وتطلب ألا تعرّض الواجهة
+- كيف تتحقق من العمل دون اتصال على هاتفك
+- **يمكن تجربة العمل دون اتصال على هاتفك في دقائق قليلة ودون أدوات إضافية.** هذه الخطوات اقتراح مبني على صفحة المتجر والسياسة، وليست اختباراً أجرته PromptQuorum.
+- **نزّل نموذجاً واحداً عبر Wi-Fi.** أصغر نموذج هو SmolLM2 360M بحجم 369 MB.
+- **فعّل وضع الطيران.** افتح محادثة جديدة وأرسل رسالة؛ ورد النموذج دون اتصال يبيّن أنه يعمل دون شبكة، كما تذكر الصفحة.
+- **راجع استخدام البيانات.** دردش قليلاً ثم افتح شاشة استخدام البيانات لكل تطبيق في إعدادات هاتفك (تختلف بحسب إصدار Android). تُظهر حجم البيانات التي نقلها التطبيق وليس محتواها.
+- **أبقِ واجهة API المحلية معطّلة ما لم تحتجها.** فهي بلا مصادقة، لذا فعّلها فقط على شبكة تثق بها؛ ويعرض التطبيق إشعاراً أثناء عملها.
+- **امسح بياناتك بعد الاختبار.** تقول السياسة إن إلغاء تثبيت التطبيق أو مسح مساحة تخزينه يحذف المحادثات والنماذج والإعدادات.
+- **جهة اتصال المطوّر.** تعرض سياسة الخصوصية وشروط الخدمة عنوان اتصال نموذجياً (SUPPORT@EXAMPLE.COM)؛ أما بريد الدعم فموجود في صفحة Google Play.
+- [Off Grid AI](/ar/power-local-llm/off-grid-ai-review)
+- مجاني جزئياً / MIT (الجوال)
+- دردشة مفتوحة المصدر مع نماذج الرؤية والصور والصوت
+- هل يوجد ملف APK لتطبيق On Device LLM، وهل أثبّته يدوياً؟
+- لا يحتوي موقع المطوّر على رابط تنزيل، وGoogle Play هو المصدر الرسمي الوحيد الذي وجدته هذه المراجعة، لذا ثبّت التطبيق من Google Play. لا يمكن ربط ملف APK من موقع طرف ثالث بالمطوّر، ولا تغطيه هذه المراجعة.
+- ondevicellm هو الجزء الأخير من اسم حزمة Android وهو com.ondevicellm، الذي يحدّد التطبيق في Google Play. ويعرض المتجر التطبيق بعنوان «Local LLM».
+- بماذا يختلف On Device LLM عن PocketPal AI؟
+- كلاهما يشغّل نماذج GGUF على الهاتف. أما On Device LLM فمغلق المصدر ولنظام Android فقط ويذكر واجهة API محلية اختيارية متوافقة مع OpenAI؛ بينما [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) بترخيص MIT ومتاح لنظامي iOS وAndroid.
+- هل يجيب On Device LLM بالألمانية أو اليابانية أو الكورية؟
+- يتوقف ذلك على النموذج. يذكر Qwen2.5 الألمانية واليابانية والكورية ضمن لغاته المدعومة؛ ويذكر Llama 3.2 الألمانية دون اليابانية أو الكورية؛ ويُدرج SmolLM2 وTinyLlama وGemma 2 كنماذج إنجليزية. ولم تُختبر جودة الإجابات بكل لغة هنا.
+- كم من الذاكرة (RAM) الحرة يحتاج On Device LLM؟
+- تذكر الصفحة نحو 1 إلى 3 GB من الذاكرة الحرة بحسب النموذج، على جهاز 64 بت بنظام Android 7.0 أو أحدث، وتشير إلى أن النماذج الأكبر أبطأ بوضوح على الهواتف الأقدم. وSmolLM2 بحجم 369 MB هو الأصغر بين النماذج السبعة.
+- هل ما زال On Device LLM يتلقى تحديثات؟
+- يذكر Google Play أن آخر تحديث كان في 11 سبتمبر 2026 (الإصدار 1.0)، أي قبل 102 يوماً من 22 ديسمبر 2026؛ لذا تحمل هذه الصفحة تحذير انقطاع الصيانة إلى أن يُتحقق من تحديث أحدث.
+- On Device LLM تطبيق دردشة مجاني لنظام Android بطرح واضح للعمل دون اتصال واستيراد روابط GGUF وواجهة API محلية، لكنه لم يتلقَّ أي تحديث منذ 11 سبتمبر 2026، وهو مغلق المصدر ويعرض أكثر من 1000 عملية تنزيل، ولم تُختبر ادعاءاته بشأن العمل دون اتصال والخصوصية. يناسب من يريد تجربة مساعد صغير بلا حساب ويقبل 
+- [On Device LLM على Google Play](https://play.google.com/store/apps/details?id=com.ondevicellm) — الوصف وملاحظات الإصدار وتاريخ التحديث وعدد التنزيلات وقسم Data safety، جرى التحقق منها في 22 ديسمبر 2026.
+- [موقع On Device LLM](https://on-device-llm-ff80d.web.app/) — موقع المطوّر، جرى التحقق منه في 22 ديسمبر 2026.
+- [شروط خدمة On Device LLM](https://on-device-llm-ff80d.web.app/terms.html) — الترخيص، وتراخيص نماذج الأطراف الثالثة، وواجهة API المحلية، والقانون الواجب التطبيق؛ آخر تحديث في 24 أغسطس 2026.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [الذكاء الاصطناعي المحلي على Android في 2026](/ar/power-local-llm/local-ai-on-android-guide) — ما الممكن على الهاتف والتطبيقات التي نغطيها.
+- On Device LLM 是一款适用于 Android 的免费聊天应用。根据其 Google Play 页面和隐私政策，它在手机上运行开放权重语言模型，无需账号。Google Play 上的标题是“Local LLM”；它与 iPhone 和 Mac 应用 On Device AI 及 AI on Device 是不同的应用。本评测反映其应用商店页面以及开发者网站和隐私政策在 2026 年 12 月 22 日的情况。
+- **警告：On Device LLM 自 2026 年 9 月 11 日（版本 1.0）以来未再更新，可能已无人维护——使用前请先确认它能在你的设备上正常运行。** **On Device LLM 是一款免费、闭源的 Android 应用，称其在手机上运行 Llama 3.2 等开放权重模型，无需账号。** 该项目还很年轻，只发布过一个版本，因此其说法依据的是一份页面描述和一份政策，尚无人独立测试过。
+- 自 2026 年 9 月 11 日以来未更新，因此适用停止维护警告。
+- 发布时间与覆盖面：首个版本为 1.0，最后更新于 2026 年 9 月 11 日，Google Play 目前显示下载量 1K+，因此尚无足够的使用记录可供参考。
+- 维护情况：截至 2026 年 12 月 22 日，最后一次更新已过去 102 天，超过 3 个月的界限，因此适用停止维护警告。
+- 本评测基于 Google Play 页面以及开发者网站和隐私政策，核实日期为 2026 年 12 月 22 日。未进行实际使用、基准测试或网络流量检查。
+- 所审版本：1.0，Google Play 显示最后更新于 2026 年 9 月 11 日（截至 2026 年 12 月 22 日未列出更新的版本）；发布说明称其为首个版本。该页面未列出任何源代码仓库。
+- **离线说明。** 商店描述称，手机开启飞行模式后应用仍可使用；最小的模型 SmolLM2 360M 下载大小为 369 MB。
+- **在七个内置模型中，只有 Qwen2.5 把中文、日语和韩语列为支持语言；Llama 3.2 列出了德语、法语、西班牙语和葡萄牙语，但没有日语和韩语。** 下表把开发者服务条款中的许可证名称与各发布者模型卡上的语言说明放在一起，读取于 2026 年 12 月 22 日。
+- Llama 3.2 Community License
+- Llama 3.2 官方支持英语、德语、法语、意大利语、葡萄牙语、印地语、西班牙语和泰语。模型也可能用其他语言回答，但发布者并未列出。商店页面没有说明应用搭载的是每个模型的哪个版本或量化方式；它们在本应用中以及用你的语言表现如何，未经测试。
+- [服务条款](https://on-device-llm-ff80d.web.app/terms.html)（最后更新于 2026 年 8 月 24 日）补充说明：应用按“现状”提供，可能随时变更或停止提供，每个下载的模型适用其发布者自己的许可证。条款称开发者无法监控或过滤在你的设备上生成的内容，并要求你不要把本地 API 暴露在不信任的网络上。条款适用印度法律。
+- **离线说法可以在自己的手机上用几分钟验证，无需额外工具。** 以下步骤是基于商店页面和政策给出的建议，并非 PromptQuorum 做过的测试。
+- **用 Wi-Fi 下载一个模型。** 最小的是 SmolLM2 360M，大小为 369 MB。
+- **开启飞行模式。** 新建一个对话并发送提示词；在没有网络的情况下收到回复，就说明这个模型确实可以不联网运行，与商店页面所述一致。
+- **查看流量使用。** 聊一会儿后，在手机“设置”里打开按应用统计的流量页面（不同 Android 版本略有差异）。它能显示应用传输了多少数据，但看不到数据内容。
+- **不需要时让本地 API 保持关闭。** 它没有身份验证，只应在你信任的网络上开启；运行期间应用会显示通知。
+- **测试后清除数据。** 按政策所述，卸载应用或清除其存储，会删除聊天记录、模型和设置。
+- **开发者联系方式。** 隐私政策和服务条款都显示了占位的联系地址（SUPPORT@EXAMPLE.COM）；支持邮箱位于 Google Play 页面上。
+- [Off Grid AI](/zh/power-local-llm/off-grid-ai-review)
+- On Device LLM 有 APK 吗？应该手动安装吗？
+- 开发者网站没有下载链接，本评测找到的唯一官方来源是 Google Play，所以请通过 Google Play 安装。第三方镜像站的 APK 无法确认出自开发者，本评测也不涵盖这类文件。
+- “ondevicellm”是 Android 包名 com.ondevicellm 的后半部分，用于在 Google Play 上标识这款应用。商店中该应用的标题是“Local LLM”。
+- On Device LLM 与 PocketPal AI 有何不同？
+- 两者都在手机上运行 GGUF 模型。On Device LLM 闭源、仅支持 Android，并提供可选的兼容 OpenAI 的本地 API；[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 采用 MIT 许可证，支持 iOS 和 Android。
+- On Device LLM 能用中文、德语、日语或韩语回答吗？
+- 取决于所选模型。Qwen2.5 把中文、德语、日语和韩语列为支持语言；Llama 3.2 列出德语，但没有中文、日语和韩语；SmolLM2、TinyLlama 和 Gemma 2 被列为英语模型。各语言的回答质量在此未经测试。
+- 商店页面称，按模型不同大约需要 1 到 3 GB 空闲内存，设备需为 64 位、Android 7.0 或更高版本，并提到较大的模型在旧手机上明显更慢。369 MB 的 SmolLM2 是七个模型中最小的。
+- Google Play 显示最后一次更新是 2026 年 9 月 11 日（版本 1.0），比 2026 年 12 月 22 日早 102 天；因此在核实到更新的版本之前，本页保留停止维护警告。
+- On Device LLM 是一款免费的 Android 聊天应用，主打离线，支持导入 GGUF 链接并提供本地 API，但自 2026 年 9 月 11 日以来未再更新，闭源，下载量显示为 1K+，其离线和隐私说法均未经测试。它适合想试用无需账号的小型助手并接受这些风险的读者；想要开源且持续维护的客户端，可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。
+- [Google Play 上的 On Device LLM](https://play.google.com/store/apps/details?id=com.ondevicellm) — 描述、更新说明、更新日期、下载量和数据安全部分，核实于 2026 年 12 月 22 日。
+- [On Device LLM 网站](https://on-device-llm-ff80d.web.app/) — 开发者网站，核实于 2026 年 12 月 22 日。
+- [On Device LLM 服务条款](https://on-device-llm-ff80d.web.app/terms.html) — 许可、第三方模型许可证、本地 API、适用法律；最后更新于 2026 年 8 月 24 日。
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [2026 年 Android 上的本地 AI](/zh/power-local-llm/local-ai-on-android-guide) — 手机上能做什么，以及我们介绍的应用。
+- On Device LLM은 Google Play 게재 정보와 개인정보 처리방침에 따르면 계정 없이 오픈 웨이트 언어 모델을 휴대폰에서 실행하는 Android용 무료 채팅 앱입니다. Google Play에서는 "Local LLM"이라는 제목으로 등록되어 있으며, iPhone·Mac 앱인 On Device AI, AI on Device와는 다른 앱입니다. 이 리뷰는 2026년 12월 22일에 확인한 스토어 게재 정보와 개발자 웹사이트 및 개인정보 처리방침을 반영합니다.
+- **경고: On Device LLM은 2026년 9월 11일(버전 1.0) 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 사용 전에 기기에서 정상 작동하는지 확인하십시오.** **On Device LLM은 Llama 3.2 같은 오픈 웨이트 모델을 계정 없이 휴대폰에서 실행한다고 밝히는 무료 비공개 소스 Android 앱입니다.** 프로젝트가 아직 어리고 릴리스가 한 번뿐이라, 주장은 아무도 독립적으로 테스트하지 않은 게재 정보와 처리방침에 근거합니다.
+- 2026년 9월 11일 이후 업데이트가 없어 유지보수 중단 경고가 적용됩니다.
+- 연식과 도달 범위: 첫 릴리스는 버전 1.0이며 2026년 9월 11일에 마지막으로 업데이트되었고, Google Play에는 이제 다운로드 1K+가 표시되어 있으나 아직 검증된 이력이 부족합니다.
+- 유지보수: 마지막 업데이트는 2026년 12월 22일 기준 102일 전으로 3개월 기준을 넘었으므로 유지보수 중단 경고가 적용됩니다.
+- 이 리뷰는 Google Play 게재 정보와 개발자의 웹사이트 및 개인정보 처리방침을 2026년 12월 22일에 확인한 내용을 근거로 합니다. 직접 사용, 벤치마크, 네트워크 점검은 하지 않았습니다.
+- 확인한 버전은 1.0이며 Google Play에는 마지막 업데이트가 2026년 9월 11일로 표시되어 있고(2026년 12월 22일 기준으로 더 최신 업데이트는 없었습니다), 릴리스 노트는 이를 첫 릴리스라고 부릅니다. 게재 정보에는 소스 저장소가 나와 있지 않습니다.
+- **오프라인 작동.** 설명에는 휴대폰을 비행기 모드로 두어도 앱이 작동한다고 되어 있으며, 가장 작은 모델인 SmolLM2 360M의 다운로드 크기는 369 MB입니다.
+- **기본 제공 모델 7개 중 중국어, 일본어, 한국어를 지원 언어로 명시한 모델은 Qwen2.5뿐입니다. Llama 3.2는 독일어, 프랑스어, 스페인어, 포르투갈어를 명시하지만 일본어와 한국어는 명시하지 않습니다.** 이 표는 개발자 이용약관에 적힌 라이선스 이름과 각 게시자의 모델 카드에 있는 언어 설명을 함께 정리한 것이며, 2026년 12월 22일에 확인했습니다.
+- 29개 이상(중국어, 일본어, 한국어, 독일어 등)
+- Llama 3.2 Community License
+- Llama 3.2가 공식 지원하는 언어는 영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어입니다. 모델이 다른 언어로 답할 수도 있지만 게시자는 이를 지원 언어로 올리지 않았습니다. 게재 정보에는 앱이 각 모델의 어떤 빌드나 양자화 버전을 탑재하는지 나와 있지 않으며, 이 앱과 한국어에서의 동작은 테스트하지 않았습니다.
+- [이용약관](https://on-device-llm-ff80d.web.app/terms.html)(2026년 8월 24일 마지막 업데이트)은 앱이 "있는 그대로" 제공되며 언제든 변경되거나 중단될 수 있고, 내려받은 각 모델에는 게시자의 라이선스가 적용된다고 덧붙입니다. 개발자는 기기에서 생성된 출력을 모니터링하거나 필터링할 수 없다고 하며, 신뢰할 수 없는 네트워크에는 로컬 API를 노출하지 말 것을 요청합니다. 준거법은 인도 법입니다.
+- **오프라인 작동은 별도의 도구 없이 내 휴대폰에서 몇 분이면 시험해 볼 수 있습니다.** 아래 단계는 게재 정보와 처리방침에 근거한 제안이며, PromptQuorum이 수행한 테스트가 아닙니다.
+- **Wi-Fi로 모델 하나를 내려받습니다.** 가장 작은 모델은 SmolLM2 360M으로 369 MB입니다.
+- **비행기 모드를 켭니다.** 새 채팅을 열어 프롬프트를 보내고, 연결 없이 답변이 오면 게재 정보에 적힌 대로 이 모델이 네트워크 없이 실행됨을 확인할 수 있습니다.
+- **데이터 사용량을 확인합니다.** 잠시 채팅한 뒤 휴대폰 설정에서 앱별 데이터 사용량 화면을 엽니다(Android 버전에 따라 다릅니다). 앱이 주고받은 데이터의 양은 알 수 있지만 내용은 알 수 없습니다.
+- **로컬 API는 필요하지 않으면 꺼 둡니다.** 인증이 없으므로 신뢰할 수 있는 네트워크에서만 켜십시오. 실행되는 동안 앱이 알림을 표시합니다.
+- **테스트 후에는 데이터를 지웁니다.** 처리방침에 따르면 앱을 삭제하거나 저장 공간을 비우면 채팅, 모델, 설정이 삭제됩니다.
+- **개발자 연락처.** 개인정보 처리방침과 이용약관 모두 자리 표시자 연락 주소(SUPPORT@EXAMPLE.COM)를 보여 주며, 지원 이메일은 Google Play 게재 정보에 있습니다.
+- [Off Grid AI](/ko/power-local-llm/off-grid-ai-review)
+- 비전·이미지·음성 모델까지 다루는 오픈 소스 채팅
+- On Device LLM의 APK가 있나요? 직접 설치해도 되나요?
+- 개발자 웹사이트에는 다운로드 링크가 없으며, 이 리뷰에서 찾은 공식 배포처는 Google Play뿐이므로 Google Play에서 설치하십시오. 제3자 미러의 APK는 개발자와 연결할 수 없으며 이 리뷰의 범위에 포함되지 않습니다.
+- "ondevicellm"은 Google Play에서 앱을 식별하는 Android 패키지 이름 com.ondevicellm의 뒷부분입니다. 스토어에는 "Local LLM"이라는 제목으로 등록되어 있습니다.
+- On Device LLM과 PocketPal AI는 무엇이 다른가요?
+- 둘 다 휴대폰에서 GGUF 모델을 실행합니다. On Device LLM은 비공개 소스에 Android 전용이며 선택형 OpenAI 호환 로컬 API를 제공한다고 되어 있고, [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 MIT 라이선스이며 iOS와 Android를 지원합니다.
+- On Device LLM은 한국어, 일본어, 독일어로 답하나요?
+- 모델에 따라 다릅니다. Qwen2.5는 한국어, 일본어, 독일어를 지원 언어로 명시합니다. Llama 3.2는 독일어는 명시하지만 한국어와 일본어는 명시하지 않습니다. SmolLM2, TinyLlama, Gemma 2는 영어 모델로 분류되어 있습니다. 언어별 답변 품질은 여기서 테스트하지 않았습니다.
+- On Device LLM에는 여유 RAM이 얼마나 필요한가요?
+- 게재 정보에는 모델에 따라 대략 1~3 GB의 여유 RAM이 필요하다고 되어 있으며, 64비트 기기의 Android 7.0 이상이 대상이고 큰 모델은 오래된 휴대폰에서 눈에 띄게 느리다고 적혀 있습니다. 369 MB의 SmolLM2가 7개 중 가장 작습니다.
+- On Device LLM은 지금도 업데이트되나요?
+- Google Play에 표시된 마지막 업데이트는 2026년 9월 11일(버전 1.0)로, 2026년 12월 22일보다 102일 전입니다. 따라서 더 최신 업데이트가 확인될 때까지 이 페이지에는 유지보수 중단 경고가 표시됩니다.
+- On Device LLM은 오프라인이라는 분명한 장점, GGUF 링크 가져오기, 로컬 API를 갖춘 무료 Android 채팅 앱이지만, 2026년 9월 11일 이후 업데이트가 없고 소스 코드가 공개되어 있지 않으며 다운로드는 1K+에 그치고, 오프라인 및 개인정보 주장은 테스트되지 않았습니다. 계정 없는 작은 어시스턴트를 써 보고 이런 위험을 감수할 수 있는 분께 맞으며, 오픈 소스이면서 활발히 유지보수되는 클라이언트를 원하는 분은 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)나
+- [Google Play의 On Device LLM](https://play.google.com/store/apps/details?id=com.ondevicellm) — 설명, 릴리스 노트, 업데이트 날짜, 다운로드 수, 데이터 보안 항목. 2026년 12월 22일 확인.
+- [On Device LLM 웹사이트](https://on-device-llm-ff80d.web.app/) — 개발자 사이트. 2026년 12월 22일 확인.
+- [On Device LLM 이용약관](https://on-device-llm-ff80d.web.app/terms.html) — 라이선스, 제3자 모델 라이선스, 로컬 API, 준거법. 2026년 8월 24일 마지막 업데이트.
+- [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), [SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct), [Gemma 2](https://huggingface.co/google/gemma-2-2b-it), [TinyLlama](https://huggingface.co/TinyLl
+- [2026년 Android의 로컬 AI](/ko/power-local-llm/local-ai-on-android-guide) — 휴대폰에서 가능한 일과 이 사이트가 다루는 앱.

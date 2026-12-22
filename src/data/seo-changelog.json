@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -125445,6 +125445,33 @@
     ],
     "reason": "Year removed from H1 and FAQ heading; static list of all tools",
     "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "ea9bffb2-b2b6-4389-89bc-ffd8fdaea85d",
+    "slug": "power-local-llm/on-device-llm-review",
+    "date": "2026-12-22T06:35:26.701Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "previous EN meta",
+        "new": "On Device LLM review: free, closed-source Android app (com.ondevicellm) ... Licences, languages, offline check."
+      }
+    ],
+    "queries": [
+      "on device llm android",
+      "ondevicellm",
+      "on-device llm",
+      "private llm android",
+      "on device llm apk"
+    ],
+    "baseline": {
+      "position": 16.39,
+      "impressions": 125,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-25..2026-12-22"
+    },
     "deployedAt": null
   }
 ]

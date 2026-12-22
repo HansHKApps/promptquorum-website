@@ -9,7 +9,8 @@
 // GGUF files per the listing), so `engine` is `builtin` and no runtime name is claimed. The privacy policy states Firebase
 // Analytics (anonymous usage events) while the Play Data safety card says "No data collected" — flagged in the review.
 // The policy's contact address is the placeholder SUPPORT@EXAMPLE.COM; the Play listing shows a real support email.
-// Last upstream update 2026-09-11 is 45 days before 2026-10-26, so no stale warning.
+// Re-verified 2026-12-22 (Google Play page: still "Updated on Sep 11, 2026", now 1K+ downloads; terms page on-device-llm-ff80d.web.app/terms.html
+// last updated 2026-08-24). Last upstream update 2026-09-11 is 102 days before 2026-12-22, so the stale warning is on (>90 days).
 
 import type { ToolRecord } from './types'
 
@@ -35,7 +36,7 @@ export const app: ToolRecord = {
     web: 'https://on-device-llm-ff80d.web.app',
   },
   installEffort: 'installer',
-  installEvidence: 'Google Play listing com.ondevicellm (free install, Android 7.0+ 64-bit, 100+ downloads, v1.0 updated 2026-09-11; first model download of 369 MB or more), read 2026-10-26',
+  installEvidence: 'Google Play listing com.ondevicellm (free install, Android 7.0+ 64-bit, 1K+ downloads, v1.0 updated 2026-09-11; first model download of 369 MB or more), read 2026-12-22',
   tagline: {
     en: 'New free Android chat app that runs open-weight models offline, with GGUF import and an optional local OpenAI-compatible API',
     de: 'Neue kostenlose Android-Chat-App, die Open-Weight-Modelle offline ausführt, mit GGUF-Import und optionaler lokaler OpenAI-kompatibler API',
@@ -53,12 +54,12 @@ export const app: ToolRecord = {
   compare: { offline: true, modelDownloads: true, importModels: true },
   reviewSlug: 'on-device-llm-review',
   pqReview: {
-    date: '2026-10-26',
+    date: '2026-12-22',
     version: '1.0',
     versionSourceUrl: 'https://play.google.com/store/apps/details?id=com.ondevicellm',
   },
-  verdict: 'Worth a look for Android users who want a free, account-less offline chat app with a GGUF import and a local API, as long as they accept a recently released, closed-source, 100+-install project from a single developer.',
-  lastVerifiedDate: '2026-10-26',
+  verdict: 'Worth a look for Android users who want a free, account-less offline chat app with a GGUF import and a local API, as long as they accept a closed-source, 1K+-install project from a single developer that has had no update since 2026-09-11.',
+  lastVerifiedDate: '2026-12-22',
   lastUpstreamUpdate: '2026-09-11', // Google Play "Updated on Sep 11, 2026" (version 1.0)
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.ondevicellm',
 }
