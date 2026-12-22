@@ -942,7 +942,7 @@
       "images": []
     },
     "lobechat-bigagi-nextchat-pageassist-chatbox-compared": {
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 494 listed projects."
+          "title": "The 14 categories of the directory, covering 495 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11457,6 +11457,24 @@
       ],
       "images": []
     },
+    "short-video-factory-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "kangaroo-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
@@ -13114,7 +13132,7 @@
       "images": []
     },
     "ramen-review": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-11-06",
       "hasSections": true,
