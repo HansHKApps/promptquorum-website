@@ -2179,6 +2179,11 @@
     "urlSlug": "docmost-review",
     "url": "/power-local-llm/docmost-review"
   },
+  "localdive": {
+    "cluster": "power-local-llm",
+    "urlSlug": "localdive-review",
+    "url": "/power-local-llm/localdive-review"
+  },
   "dux": {
     "cluster": "power-local-llm",
     "urlSlug": "dux-review",
