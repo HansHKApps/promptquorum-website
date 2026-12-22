@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 442,
+    "totalCount": 443,
     "capped": true
   },
   "llama.cpp": {
@@ -7037,18 +7037,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-11-20",
+        "slug": "on-device-llm-review",
+        "title": "On Device LLM Review: Free Offline Android Chat App",
+        "url": "/power-local-llm/on-device-llm-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "on-device-llm-review",
-        "title": "On Device LLM Review: Free Offline Android Chat App",
-        "url": "/power-local-llm/on-device-llm-review",
-        "dateModified": "2026-10-26",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -9635,18 +9635,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-20",
+        "slug": "on-device-llm-review",
+        "title": "On Device LLM Review: Free Offline Android Chat App",
+        "url": "/power-local-llm/on-device-llm-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "on-device-llm-review",
-        "title": "On Device LLM Review: Free Offline Android Chat App",
-        "url": "/power-local-llm/on-device-llm-review",
-        "dateModified": "2026-10-26",
+        "slug": "local-ai-on-iphone-guide",
+        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
+        "url": "/power-local-llm/local-ai-on-iphone-guide",
+        "dateModified": "2026-12-20",
         "tier": "mentioned"
       }
     ],
@@ -12520,7 +12520,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 114,
+    "totalCount": 115,
     "capped": true
   },
   "Sokuji": {
@@ -15995,6 +15995,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "on-device-llm-review",
+        "title": "On Device LLM Review: Free Offline Android Chat App",
+        "url": "/power-local-llm/on-device-llm-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "memoryai-review",
         "title": "MemoryAI Review: Free Offline AI Chat for iPhone and Android",
         "url": "/power-local-llm/memoryai-review",
@@ -16023,14 +16031,6 @@
         "title": "Local AI: Offline Chat & Image Review: Free Android App with Stable Diffusion and Prompt Toolkits",
         "url": "/power-local-llm/local-ai-geetmark-review",
         "dateModified": "2026-12-15",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "anyllm-review",
-        "title": "AnyLLM Review: BYOK AI Chat Client for Android",
-        "url": "/power-local-llm/anyllm-review",
-        "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
@@ -18025,6 +18025,20 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "Grist": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "grist-review",
+        "title": "Grist Review: Open-Source Relational Spreadsheet",
+        "url": "/power-local-llm/grist-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Chat2DB": {

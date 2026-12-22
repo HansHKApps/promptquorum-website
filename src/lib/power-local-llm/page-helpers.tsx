@@ -1336,6 +1336,7 @@ const HUB_THEMES: Array<{
       'murmure-review',
       'voicetypr-review',
       'affine-review',
+      'grist-review',
       'chat2db-review',
       'pinokio-review',
       'scrypted-review',
