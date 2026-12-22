@@ -125691,6 +125691,32 @@
     "deployedAt": null
   },
   {
+    "id": "f8cf822e-0f7d-42d7-9c8f-b8924b91b88d",
+    "slug": "/prompt-bites/ollama-vs-vllm-vs-tgi",
+    "date": "2026-12-22T10:26:51.744Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Ollama vs vLLM vs TGI for Local Serving 2026",
+        "new": "Ollama vs vLLM vs TGI: Local Serving Compared 2026"
+      }
+    ],
+    "reason": "Batch 3 full refresh: TGI archived (Mar 21, 2026) warning, release snapshot, platforms table, setup commands, 3 new FAQs, lead trimmed to 25-50 words, meta budgets fixed (seoTitle en/es/ja/zh, zh meta)",
+    "queries": [
+      "vllm vs tgi",
+      "vllm vs ollama vs tgi",
+      "vllm vs ollama"
+    ],
+    "baseline": {
+      "position": 10.11,
+      "impressions": 102,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-25..2026-12-22 (EN)"
+    },
+    "deployedAt": null
+  },
+  {
     "id": "d581260c-ed0d-4079-bd58-86d3b41d1d9c",
     "slug": "/prompt-bites/is-deepseek-gdpr-safe",
     "date": "2026-12-22T09:35:47.692Z",
