@@ -147,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on [getramenai.com](https://getramenai.com) (home, how-it-works, changelog, privacy policy, license agreement, refund policy), the install scripts and the GitHub release data, checked on 22 December 2026. PromptQuorum has not installed, run or benchmarked RAMen, so speed, stability and answer quality are not assessed."
+            "text": "This review is based on [getramenai.com](https://getramenai.com) (home, how-it-works, changelog, privacy policy, license agreement, refund policy), the install scripts and the GitHub release data, checked on 22 December 2026. PromptQuorum has not installed, run or benchmarked RAMen, so speed, stability and answer quality are not assessed. The founder reviewed this entry as of 6 November 2026 (version 1.0.0). Plans, prices and terms were updated afterwards and were not reviewed again by the founder."
           }
         ]
       },
@@ -434,7 +434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does RAMen work offline?",
-            "a": "Once a model is on disk, RAMen Desktop runs it on your computer. Per the privacy policy (effective 17 November 2026) it sends data for the license check at start-up with a key and for model downloads from Hugging Face, plus optional links: RAMen Online, a cloud model with your own key, or an app such as Claude Desktop that reads answers through `ramen mcp`. The policy says nothing else is sent; PromptQuorum did not test that. It does not say how long Desktop runs without a successful license check, so test your offline use before relying on it."
+            "a": "Once a model is on disk, RAMen Desktop runs it on your computer. Per the privacy policy (effective 17 November 2026) it sends data for the license check at start-up with a key and for model downloads from Hugging Face, plus optional links: RAMen Online, a cloud model with your own key, or an app such as Claude Desktop that reads answers through `ramen mcp`. The policy says nothing else is sent (it also states that Desktop has no analytics, crash reporting or tracking); PromptQuorum did not test that. It does not say how long Desktop runs without a successful license check, so test your offline use before relying on it."
           },
           {
             "q": "How much disk space do saved chats need?",
@@ -699,7 +699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Dieser Test stützt sich auf [getramenai.com](https://getramenai.com) (Startseite, How-it-works, Änderungsprotokoll, Datenschutzerklärung, Lizenzvereinbarung, Erstattungsrichtlinie), die Installationsskripte und die GitHub-Release-Daten, geprüft am 22. Dezember 2026. PromptQuorum hat RAMen weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Stabilität und Antwortqualität werden daher nicht bewertet."
+            "text": "Dieser Test stützt sich auf [getramenai.com](https://getramenai.com) (Startseite, How-it-works, Änderungsprotokoll, Datenschutzerklärung, Lizenzvereinbarung, Erstattungsrichtlinie), die Installationsskripte und die GitHub-Release-Daten, geprüft am 22. Dezember 2026. PromptQuorum hat RAMen weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Stabilität und Antwortqualität werden daher nicht bewertet. Der Gründer hat diesen Eintrag zum Stand 6. November 2026 (Version 1.0.0) geprüft. Tarife, Preise und Bedingungen wurden danach aktualisiert und nicht erneut vom Gründer geprüft."
           }
         ]
       },
@@ -986,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Funktioniert RAMen offline?",
-            "a": "Sobald ein Modell auf der Festplatte liegt, führt RAMen Desktop es auf Ihrem Rechner aus. Laut Datenschutzerklärung (gültig seit dem 17. November 2026) sendet es Daten für die Lizenzprüfung beim Start mit Schlüssel und für Modell-Downloads von Hugging Face sowie für optionale Verknüpfungen: RAMen Online, ein Cloud-Modell mit eigenem Schlüssel oder eine App wie Claude Desktop, die Gedächtnis-Antworten über `ramen mcp` abruft. Laut Erklärung wird sonst nichts gesendet; PromptQuorum hat das nicht geprüft. Sie sagt nicht, wie lange Desktop ohne erfolgreiche Lizenzprüfung läuft; testen Sie Ihre Offline-Nutzung daher, bevor Sie sich darauf verlassen."
+            "a": "Sobald ein Modell auf der Festplatte liegt, führt RAMen Desktop es auf Ihrem Rechner aus. Laut Datenschutzerklärung (gültig seit dem 17. November 2026) sendet es Daten für die Lizenzprüfung beim Start mit Schlüssel und für Modell-Downloads von Hugging Face sowie für optionale Verknüpfungen: RAMen Online, ein Cloud-Modell mit eigenem Schlüssel oder eine App wie Claude Desktop, die Gedächtnis-Antworten über `ramen mcp` abruft. Laut Erklärung wird sonst nichts gesendet (und sie gibt an, dass Desktop weder Analyse noch Absturzberichte noch Tracking nutzt); PromptQuorum hat das nicht geprüft. Sie sagt nicht, wie lange Desktop ohne erfolgreiche Lizenzprüfung läuft; testen Sie Ihre Offline-Nutzung daher, bevor Sie sich darauf verlassen."
           },
           {
             "q": "Wie viel Speicherplatz brauchen gespeicherte Chats?",
@@ -1179,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta reseña se basa en [getramenai.com](https://getramenai.com) (inicio, how-it-works, registro de cambios, política de privacidad, acuerdo de licencia, política de reembolso), los scripts de instalación y los datos de versiones de GitHub, comprobados el 22 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido RAMen, por lo que no se evalúan la velocidad, la estabilidad ni la calidad de las respuestas."
+            "text": "Esta reseña se basa en [getramenai.com](https://getramenai.com) (inicio, how-it-works, registro de cambios, política de privacidad, acuerdo de licencia, política de reembolso), los scripts de instalación y los datos de versiones de GitHub, comprobados el 22 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido RAMen, por lo que no se evalúan la velocidad, la estabilidad ni la calidad de las respuestas. El fundador revisó esta ficha con fecha del 6 de noviembre de 2026 (versión 1.0.0). Los planes, los precios y las condiciones se actualizaron después y el fundador no los ha vuelto a revisar."
           }
         ]
       },
@@ -1466,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Funciona RAMen sin conexión?",
-            "a": "Una vez que un modelo está en disco, RAMen Desktop lo ejecuta en tu ordenador. Según la política de privacidad (vigente desde el 17 de noviembre de 2026), envía datos para la comprobación de licencia al iniciar con una clave y para las descargas de modelos desde Hugging Face, además de vínculos opcionales: RAMen Online, un modelo en la nube con tu propia clave o una app como Claude Desktop que lee respuestas mediante `ramen mcp`. La política dice que no se envía nada más; PromptQuorum no lo ha comprobado. No dice cuánto tiempo funciona Desktop sin una comprobación de licencia correcta, así que prueba tu uso sin conexión antes de depender de él."
+            "a": "Una vez que un modelo está en disco, RAMen Desktop lo ejecuta en tu ordenador. Según la política de privacidad (vigente desde el 17 de noviembre de 2026), envía datos para la comprobación de licencia al iniciar con una clave y para las descargas de modelos desde Hugging Face, además de vínculos opcionales: RAMen Online, un modelo en la nube con tu propia clave o una app como Claude Desktop que lee respuestas mediante `ramen mcp`. La política dice que no se envía nada más (y afirma que Desktop no tiene analítica, informes de fallos ni seguimiento); PromptQuorum no lo ha comprobado. No dice cuánto tiempo funciona Desktop sin una comprobación de licencia correcta, así que prueba tu uso sin conexión antes de depender de él."
           },
           {
             "q": "¿Cuánto espacio en disco necesitan los chats guardados?",
@@ -1659,7 +1659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce test s’appuie sur [getramenai.com](https://getramenai.com) (accueil, how-it-works, journal des modifications, politique de confidentialité, contrat de licence, politique de remboursement), les scripts d’installation et les données de versions GitHub, vérifiés le 22 décembre 2026. PromptQuorum n’a pas installé, exécuté ni mesuré RAMen ; la vitesse, la stabilité et la qualité des réponses ne sont donc pas évaluées."
+            "text": "Ce test s’appuie sur [getramenai.com](https://getramenai.com) (accueil, how-it-works, journal des modifications, politique de confidentialité, contrat de licence, politique de remboursement), les scripts d’installation et les données de versions GitHub, vérifiés le 22 décembre 2026. PromptQuorum n’a pas installé, exécuté ni mesuré RAMen ; la vitesse, la stabilité et la qualité des réponses ne sont donc pas évaluées. Le fondateur a relu cette fiche à la date du 6 novembre 2026 (version 1.0.0). Les formules, les prix et les conditions ont été mis à jour ensuite et n’ont pas été relus par le fondateur."
           }
         ]
       },
@@ -1946,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "RAMen fonctionne-t-il hors ligne ?",
-            "a": "Une fois un modèle sur le disque, RAMen Desktop l’exécute sur votre ordinateur. Selon la politique de confidentialité (en vigueur depuis le 17 novembre 2026), il envoie des données pour la vérification de licence au démarrage avec une clé et pour les téléchargements de modèles depuis Hugging Face, ainsi que pour des liaisons facultatives : RAMen Online, un modèle cloud avec votre propre clé ou une appli comme Claude Desktop qui lit des réponses via `ramen mcp`. La politique indique que rien d’autre n’est envoyé ; PromptQuorum ne l’a pas vérifié. Elle n’indique pas combien de temps Desktop tourne sans vérification de licence réussie ; testez donc votre usage hors ligne avant de vous y fier."
+            "a": "Une fois un modèle sur le disque, RAMen Desktop l’exécute sur votre ordinateur. Selon la politique de confidentialité (en vigueur depuis le 17 novembre 2026), il envoie des données pour la vérification de licence au démarrage avec une clé et pour les téléchargements de modèles depuis Hugging Face, ainsi que pour des liaisons facultatives : RAMen Online, un modèle cloud avec votre propre clé ou une appli comme Claude Desktop qui lit des réponses via `ramen mcp`. La politique indique que rien d’autre n’est envoyé (et affirme que Desktop n’a ni analyse d’usage, ni rapports de plantage, ni suivi) ; PromptQuorum ne l’a pas vérifié. Elle n’indique pas combien de temps Desktop tourne sans vérification de licence réussie ; testez donc votre usage hors ligne avant de vous y fier."
           },
           {
             "q": "Quel espace disque les chats enregistrés demandent-ils ?",
@@ -2139,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "このレビューは、[getramenai.com](https://getramenai.com)（ホーム、how-it-works、変更履歴、プライバシーポリシー、ライセンス契約、返金ポリシー）、インストールスクリプト、GitHubのリリースデータに基づき、2026年12月22日に確認しました。PromptQuorumはRAMenをインストール、実行、ベンチマークしていないため、速度、安定性、回答品質は評価していません。"
+            "text": "このレビューは、[getramenai.com](https://getramenai.com)（ホーム、how-it-works、変更履歴、プライバシーポリシー、ライセンス契約、返金ポリシー）、インストールスクリプト、GitHubのリリースデータに基づき、2026年12月22日に確認しました。PromptQuorumはRAMenをインストール、実行、ベンチマークしていないため、速度、安定性、回答品質は評価していません。創業者は2026年11月6日時点（バージョン1.0.0）でこの項目を確認しました。プラン、価格、条件はその後更新されており、創業者による再確認は行われていません。"
           }
         ]
       },
@@ -2426,7 +2426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "RAMenはオフラインで使えますか？",
-            "a": "モデルがディスクにあれば、RAMen Desktopはお使いのパソコン上でそれを実行します。プライバシーポリシー（2026年11月17日施行）によると、データを送るのは、キー使用時の起動時のライセンス確認、Hugging Faceからのモデルのダウンロード、そして任意の連携（RAMen Online、ご自身のキーを使うクラウドモデル、`ramen mcp`経由で回答を読み取るClaude Desktopなどのアプリ）の場合です。ポリシーはこれ以外は送らないとしていますが、PromptQuorumは確認していません。ライセンス確認に成功しないままDesktopがどれだけ動作するかはポリシーに書かれていないため、頼る前にオフラインでの使い方を試してください。"
+            "a": "モデルがディスクにあれば、RAMen Desktopはお使いのパソコン上でそれを実行します。プライバシーポリシー（2026年11月17日施行）によると、データを送るのは、キー使用時の起動時のライセンス確認、Hugging Faceからのモデルのダウンロード、そして任意の連携（RAMen Online、ご自身のキーを使うクラウドモデル、`ramen mcp`経由で回答を読み取るClaude Desktopなどのアプリ）の場合です。ポリシーはこれ以外は送らないとしており（Desktopにはアナリティクス、クラッシュレポート、トラッキングがないとも記載）、PromptQuorumは確認していません。ライセンス確認に成功しないままDesktopがどれだけ動作するかはポリシーに書かれていないため、頼る前にオフラインでの使い方を試してください。"
           },
           {
             "q": "保存したチャットにはどれくらいのディスク容量が必要ですか？",
@@ -2619,7 +2619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia em [getramenai.com](https://getramenai.com) (página inicial, how-it-works, registro de alterações, política de privacidade, contrato de licença, política de reembolso), nos scripts de instalação e nos dados de releases do GitHub, verificados em 22 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o RAMen, portanto velocidade, estabilidade e qualidade das respostas não são avaliadas."
+            "text": "Esta análise se baseia em [getramenai.com](https://getramenai.com) (página inicial, how-it-works, registro de alterações, política de privacidade, contrato de licença, política de reembolso), nos scripts de instalação e nos dados de releases do GitHub, verificados em 22 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o RAMen, portanto velocidade, estabilidade e qualidade das respostas não são avaliadas. O fundador revisou esta entrada em 6 de novembro de 2026 (versão 1.0.0). Planos, preços e termos foram atualizados depois e não foram revisados novamente pelo fundador."
           }
         ]
       },
@@ -2906,7 +2906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O RAMen funciona offline?",
-            "a": "Com um modelo no disco, o RAMen Desktop o executa no seu computador. Segundo a política de privacidade (em vigor desde 17 de novembro de 2026), ele envia dados para a verificação de licença na inicialização com uma chave e para downloads de modelos do Hugging Face, além de vínculos opcionais: RAMen Online, um modelo na nuvem com sua própria chave ou um app como o Claude Desktop que lê respostas por meio do `ramen mcp`. A política diz que nada mais é enviado; a PromptQuorum não testou isso. Ela não diz por quanto tempo o Desktop roda sem uma verificação de licença bem-sucedida; por isso, teste seu uso offline antes de depender dele."
+            "a": "Com um modelo no disco, o RAMen Desktop o executa no seu computador. Segundo a política de privacidade (em vigor desde 17 de novembro de 2026), ele envia dados para a verificação de licença na inicialização com uma chave e para downloads de modelos do Hugging Face, além de vínculos opcionais: RAMen Online, um modelo na nuvem com sua própria chave ou um app como o Claude Desktop que lê respostas por meio do `ramen mcp`. A política diz que nada mais é enviado (e afirma que o Desktop não tem análises, relatórios de falhas nem rastreamento); a PromptQuorum não testou isso. Ela não diz por quanto tempo o Desktop roda sem uma verificação de licença bem-sucedida; por isso, teste seu uso offline antes de depender dele."
           },
           {
             "q": "Quanto espaço em disco os chats salvos ocupam?",
@@ -3099,7 +3099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "تستند هذه المراجعة إلى موقع [getramenai.com](https://getramenai.com) (الصفحة الرئيسية وhow-it-works وسجل التغييرات وسياسة الخصوصية واتفاقية الترخيص وسياسة الاسترداد) ونصوص التثبيت وبيانات إصدارات GitHub، وقد جرى التحقق منها في 22 ديسمبر 2026. لم تثبّت PromptQuorum برنامج RAMen ولم تشغّله ولم تقِس أداءه، لذا لا تُقيَّم السرعة ولا الاستقرار ولا جودة الإجابات."
+            "text": "تستند هذه المراجعة إلى موقع [getramenai.com](https://getramenai.com) (الصفحة الرئيسية وhow-it-works وسجل التغييرات وسياسة الخصوصية واتفاقية الترخيص وسياسة الاسترداد) ونصوص التثبيت وبيانات إصدارات GitHub، وقد جرى التحقق منها في 22 ديسمبر 2026. لم تثبّت PromptQuorum برنامج RAMen ولم تشغّله ولم تقِس أداءه، لذا لا تُقيَّم السرعة ولا الاستقرار ولا جودة الإجابات. راجع المؤسس هذا الإدخال بحسب الوضع في 6 نوفمبر 2026 (الإصدار 1.0.0). حُدّثت الخطط والأسعار والشروط بعد ذلك ولم يراجعها المؤسس مرة أخرى."
           }
         ]
       },
@@ -3386,7 +3386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يعمل RAMen دون اتصال بالإنترنت؟",
-            "a": "بمجرد وجود نموذج على القرص، يشغّله RAMen Desktop على حاسوبك. وبحسب سياسة الخصوصية (سارية منذ 17 نوفمبر 2026)، يرسل بيانات لفحص الترخيص عند بدء التشغيل بمفتاح ولتنزيلات النماذج من Hugging Face، إضافةً إلى عمليات الربط الاختيارية: RAMen Online أو نموذج سحابي بمفتاحك الخاص أو تطبيق مثل Claude Desktop يقرأ الإجابات عبر `ramen mcp`. وتقول السياسة إنه لا يُرسل شيء آخر، ولم تختبر PromptQuorum ذلك. ولا تذكر السياسة المدة التي يعمل فيها Desktop دون نجاح فحص الترخيص، لذا اختبر استخدامك دون اتصال قبل الاعتماد عليه."
+            "a": "بمجرد وجود نموذج على القرص، يشغّله RAMen Desktop على حاسوبك. وبحسب سياسة الخصوصية (سارية منذ 17 نوفمبر 2026)، يرسل بيانات لفحص الترخيص عند بدء التشغيل بمفتاح ولتنزيلات النماذج من Hugging Face، إضافةً إلى عمليات الربط الاختيارية: RAMen Online أو نموذج سحابي بمفتاحك الخاص أو تطبيق مثل Claude Desktop يقرأ الإجابات عبر `ramen mcp`. وتقول السياسة إنه لا يُرسل شيء آخر (وتذكر أن Desktop بلا تحليلات ولا تقارير أعطال ولا تتبّع)، ولم تختبر PromptQuorum ذلك. ولا تذكر السياسة المدة التي يعمل فيها Desktop دون نجاح فحص الترخيص، لذا اختبر استخدامك دون اتصال قبل الاعتماد عليه."
           },
           {
             "q": "كم مساحة قرص تحتاجها المحادثات المحفوظة؟",
@@ -3579,7 +3579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "本评测基于 [getramenai.com](https://getramenai.com)（首页、how-it-works、更新日志、隐私政策、许可协议、退款政策）、安装脚本和 GitHub 发布数据，核查于 2026 年 12 月 22 日。PromptQuorum 没有安装、运行或测试 RAMen，因此不评估速度、稳定性和回答质量。"
+            "text": "本评测基于 [getramenai.com](https://getramenai.com)（首页、how-it-works、更新日志、隐私政策、许可协议、退款政策）、安装脚本和 GitHub 发布数据，核查于 2026 年 12 月 22 日。PromptQuorum 没有安装、运行或测试 RAMen，因此不评估速度、稳定性和回答质量。创始人于 2026 年 11 月 6 日（版本 1.0.0）审核了本条目。方案、价格和条款此后有更新，创始人未再次审核。"
           }
         ]
       },
@@ -3866,7 +3866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "RAMen 可以离线使用吗？",
-            "a": "模型一旦在磁盘上，RAMen Desktop 就在你的电脑上运行它。据隐私政策（2026 年 11 月 17 日生效），它会为使用密钥时启动时的许可证检查和从 Hugging Face 下载模型发送数据，另外还有可选的关联：RAMen Online、使用你自己密钥的云模型，或像 Claude Desktop 这样通过 `ramen mcp` 读取答案的应用。政策称不会发送其他内容，PromptQuorum 未对此做过测试。政策没有说明 Desktop 在许可证检查未成功时能运行多久，因此在依赖离线使用之前请先自己测试。"
+            "a": "模型一旦在磁盘上，RAMen Desktop 就在你的电脑上运行它。据隐私政策（2026 年 11 月 17 日生效），它会为使用密钥时启动时的许可证检查和从 Hugging Face 下载模型发送数据，另外还有可选的关联：RAMen Online、使用你自己密钥的云模型，或像 Claude Desktop 这样通过 `ramen mcp` 读取答案的应用。政策称不会发送其他内容（并称 Desktop 没有分析、崩溃报告或跟踪），PromptQuorum 未对此做过测试。政策没有说明 Desktop 在许可证检查未成功时能运行多久，因此在依赖离线使用之前请先自己测试。"
           },
           {
             "q": "保存的聊天需要多少磁盘空间？",
@@ -4059,7 +4059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 [getramenai.com](https://getramenai.com)(홈, how-it-works, 변경 기록, 개인정보 처리방침, 라이선스 계약, 환불 정책), 설치 스크립트, GitHub 릴리스 데이터를 바탕으로 하며 2026년 12월 22일에 확인했습니다. PromptQuorum은 RAMen을 설치, 실행, 벤치마크하지 않았으므로 속도, 안정성, 답변 품질은 평가하지 않습니다."
+            "text": "이 리뷰는 [getramenai.com](https://getramenai.com)(홈, how-it-works, 변경 기록, 개인정보 처리방침, 라이선스 계약, 환불 정책), 설치 스크립트, GitHub 릴리스 데이터를 바탕으로 하며 2026년 12월 22일에 확인했습니다. PromptQuorum은 RAMen을 설치, 실행, 벤치마크하지 않았으므로 속도, 안정성, 답변 품질은 평가하지 않습니다. 창립자는 2026년 11월 6일 기준(버전 1.0.0)으로 이 항목을 검토했습니다. 플랜, 가격, 약관은 그 이후 갱신되었으며 창립자가 다시 검토하지는 않았습니다."
           }
         ]
       },
@@ -4346,7 +4346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "RAMen은 오프라인에서 동작하나요?",
-            "a": "모델이 디스크에 있으면 RAMen Desktop은 내 컴퓨터에서 그것을 실행합니다. 개인정보 처리방침(2026년 11월 17일 시행)에 따르면 키를 쓸 때 시작 시 라이선스 확인과 Hugging Face에서 모델 다운로드를 위해 데이터를 보내며, 선택적 연결로는 RAMen Online, 내 키를 쓰는 클라우드 모델, `ramen mcp`로 답변을 읽는 Claude Desktop 같은 앱이 있습니다. 처리방침은 그 밖에는 보내지 않는다고 밝히지만 PromptQuorum은 이를 시험하지 않았습니다. 라이선스 확인에 성공하지 못한 채 Desktop이 얼마나 오래 동작하는지는 처리방침에 나와 있지 않으므로, 의존하기 전에 오프라인 사용을 직접 시험해 보세요."
+            "a": "모델이 디스크에 있으면 RAMen Desktop은 내 컴퓨터에서 그것을 실행합니다. 개인정보 처리방침(2026년 11월 17일 시행)에 따르면 키를 쓸 때 시작 시 라이선스 확인과 Hugging Face에서 모델 다운로드를 위해 데이터를 보내며, 선택적 연결로는 RAMen Online, 내 키를 쓰는 클라우드 모델, `ramen mcp`로 답변을 읽는 Claude Desktop 같은 앱이 있습니다. 처리방침은 그 밖에는 보내지 않으며 Desktop에 분석, 충돌 보고, 추적도 없다고 밝히지만, PromptQuorum은 이를 시험하지 않았습니다. 라이선스 확인에 성공하지 못한 채 Desktop이 얼마나 오래 동작하는지는 처리방침에 나와 있지 않으므로, 의존하기 전에 오프라인 사용을 직접 시험해 보세요."
           },
           {
             "q": "저장된 채팅에는 디스크 공간이 얼마나 필요한가요?",

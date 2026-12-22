@@ -453,7 +453,7 @@
 - 費用：無料プラン（$0）はオンラインのメモリサービスのみが対象です。RAMen DesktopはPro（月$1.99または年$19、カード登録が必要な14日間のトライアル付き）とLifetime（$79、最初の500人は$49）に含まれます。
 - インストール：どのシステムでもターミナルの1行コマンドで行います。ダブルクリックのインストーラーも、アプリストアへの掲載もありません。
 - データ：メーカーのプライバシーポリシーによると、RAMen Onlineや自分のキーを使ったクラウドモデルに連携しない限り、Desktopはチャットをパソコン内に保持します。起動時には決済事業者のPolarへライセンス確認が送られます。
-- このレビューは、[getramenai.com](https://getramenai.com)（ホーム、how-it-works、変更履歴、プライバシーポリシー、ライセンス契約、返金ポリシー）、インストールスクリプト、GitHubのリリースデータに基づき、2026年12月22日に確認しました。PromptQuorumはRAMenをインストール、実行、ベンチマークしていないため、速度、安定性、回答品質は評価していません。
+- このレビューは、[getramenai.com](https://getramenai.com)（ホーム、how-it-works、変更履歴、プライバシーポリシー、ライセンス契約、返金ポリシー）、インストールスクリプト、GitHubのリリースデータに基づき、2026年12月22日に確認しました。PromptQuorumはRAMenをインストール、実行、ベンチマークしていないため、速度、安定性、回答品質は評価していません。創業者は2026年11月6日時点（バージョン1.0.0）でこの項目を確認しました。プラン、価格、条件はその後更新されており、創業者による再確認は行われていません。
 - **RAMenはNEOTECH Inc.のメモリスイートで、2つの側面があります。ClaudeやChatGPTなどのAIアプリ向けのオンラインメモリサービスと、ローカルモデル系ツールの多くが基盤とするオープンソースのエンジンllama.cppでモデルを動かすローカルアプリ、RAMen Desktopです。** 本レビューでは、ローカルAI側のDesktopを扱います。メーカーのページによると、独自のllama.cppビルド（MITライセンス）を同梱し、2つの機能を加えています。会話ごとにモデルの作業メモリ（KVキャッシュ）をディスクへ保存して会話の再開時に復元すること、そして新しい単語ごとに長
 - メーカーのhow-it-worksページには、llama.cppはすでにチャットを手作業で保存でき、RAMenはそれをすべてのチャットに対して行う、と記されています。Desktopはライセンス契約に基づくプロプライエタリなソフトウェアで、公開ソースリポジトリは見つかりませんでした。[ramen-releases](https://github.com/MatthewLeibel/ramen-releases)リポジトリが置いているのは、ダウンロードパッケージとリリースノートだけです。RAMenのコネクターとClaude Codeプラグインは別のリポジトリにあり、記載されているライセンスはMIT
 - 似た名前の製品は他にもあります。たとえばAIbaseは、コンテンツ分類向けの別の[Ramen AI](https://www.aibase.com/tool/27294)ツールキットを掲載しています。このページが扱うのは、NEOTECH Inc.のRAMenです。
@@ -516,7 +516,7 @@
 - RAMenはオープンソースですか？GitHubにありますか？
 - RAMen Desktopの公開ソースリポジトリは見つかりませんでした。GitHubの[ramen-releases](https://github.com/MatthewLeibel/ramen-releases)リポジトリが置いているのは、ダウンロードパッケージとリリースノートだけです。RAMenのコネクター[ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp)とClaude Codeプラグイン[ramen-plugins](https://github.com/MatthewLeibel/ramen-plugins)は別のリポジトリ
 - メーカーは、1つのモデルでの詳細検索テストで64Kトークンまで完全なアテンションと同じ回答だったと報告し、長い推論はまだ測定していないとしています。また、グラフィックスカードでは復元したチャットの次の単語が新規に読み込んだ場合とわずかに異なることがあるとも述べています。これらはメーカーのテストであり、独立した検証は行われていません。
-- モデルがディスクにあれば、RAMen Desktopはお使いのパソコン上でそれを実行します。プライバシーポリシー（2026年11月17日施行）によると、データを送るのは、キー使用時の起動時のライセンス確認、Hugging Faceからのモデルのダウンロード、そして任意の連携（RAMen Online、ご自身のキーを使うクラウドモデル、`ramen mcp`経由で回答を読み取るClaude Desktopなどのアプリ）の場合です。ポリシーはこれ以外は送らないとしていますが、PromptQuorumは確認していません。ライセンス確認に成功しないままDesktopがどれだけ動作するかはポリシーに書か
+- モデルがディスクにあれば、RAMen Desktopはお使いのパソコン上でそれを実行します。プライバシーポリシー（2026年11月17日施行）によると、データを送るのは、キー使用時の起動時のライセンス確認、Hugging Faceからのモデルのダウンロード、そして任意の連携（RAMen Online、ご自身のキーを使うクラウドモデル、`ramen mcp`経由で回答を読み取るClaude Desktopなどのアプリ）の場合です。ポリシーはこれ以外は送らないとしており（Desktopにはアナリティクス、クラッシュレポート、トラッキングがないとも記載）、PromptQuorumは確認していません。
 - 保存したチャットにはどれくらいのディスク容量が必要ですか？
 - メーカーは数値を公表していません。保存したチャットにはモデルの作業メモリ（KVキャッシュ）が含まれ、チャットの長さとモデルのサイズに応じて増えます。目安としてのみ、オープンソースのツールstillwarmのREADMEは、8Bモデルで32Kトークンのセッションにつき約4.3 GBと見積もっています。RAMen自身のファイルは異なる可能性があります。保存したチャットは`~/.context-engine`にあります。
 - はい、手作業で可能です。llama.cppのllama-serverは、`--slot-save-path`とスロットAPIでスロットのKVキャッシュを保存・復元でき、[コミュニティのチュートリアル](https://github.com/ggml-org/llama.cpp/discussions/13606)がその方法を示しています。stillwarmはこれをllama-server専用に自動化しており、READMEによればOllamaとLM Studioにはスロットのエンドポイントがありません。RAMenの売りは、これをすべてのチャットで自動的に行うことです。
@@ -780,7 +780,7 @@
 - 费用：免费方案（$0）只覆盖在线记忆服务；RAMen Desktop 包含在 Pro（每月 $1.99 或每年 $19，附需要绑卡的 14 天试用）和 Lifetime（$79，前 500 位买家 $49）中。
 - 安装：所有系统都通过终端一行命令安装；没有双击安装包，也没有应用商店页面。
 - 数据：据厂商的隐私政策，除非你把 Desktop 关联到 RAMen Online 或使用自己密钥的云模型，否则它会把聊天保留在你的电脑上；启动时会向支付服务商 Polar 发送一次许可证检查。
-- 本评测基于 [getramenai.com](https://getramenai.com)（首页、how-it-works、更新日志、隐私政策、许可协议、退款政策）、安装脚本和 GitHub 发布数据，核查于 2026 年 12 月 22 日。PromptQuorum 没有安装、运行或测试 RAMen，因此不评估速度、稳定性和回答质量。
+- 本评测基于 [getramenai.com](https://getramenai.com)（首页、how-it-works、更新日志、隐私政策、许可协议、退款政策）、安装脚本和 GitHub 发布数据，核查于 2026 年 12 月 22 日。PromptQuorum 没有安装、运行或测试 RAMen，因此不评估速度、稳定性和回答质量。创始人于 2026 年 11 月 6 日（版本 1.0.0）审核了本条目。方案、价格和条款此后有更新，创始人未再次审核。
 - **RAMen 是 NEOTECH Inc. 的记忆套件，分为两部分：面向 Claude、ChatGPT 等 AI 应用的在线记忆服务，以及 RAMen Desktop——一个通过 llama.cpp 运行模型的本地应用，llama.cpp 是大多数本地模型工具所基于的开源引擎。** 本评测讨论 Desktop，即本地 AI 部分。据厂商页面，它自带一个 llama.cpp 构建（MIT 许可），并增加两项功能：把每次对话的模型工作记忆（KV cache）保存到磁盘，并在对话继续时恢复；以及为每个新词只读取长对话中重要的部分。
 - 厂商的 how-it-works 页面指出，llama.cpp 本来就可以手动保存聊天，而 RAMen 对每次聊天都这样做。Desktop 是受许可协议约束的专有软件，未找到其公开源代码仓库：[ramen-releases](https://github.com/MatthewLeibel/ramen-releases) 仓库只托管下载包和发布说明。RAMen 连接器和 Claude Code 插件位于单独的仓库，所列许可证为 MIT。
 - 其他产品使用相近的名字；例如，AIbase 列出了另一个用于内容分类的 [Ramen AI](https://www.aibase.com/tool/27294) 工具包。本页讨论的是 NEOTECH Inc. 的 RAMen。
@@ -841,7 +841,7 @@
 - 有，是本地 API。RAMen Desktop 在你的电脑上提供 OpenAI、Anthropic Messages 和 Ollama 风格的 API，默认地址为 `http://127.0.0.1:8090/v1`，`ramen connect` 会配置 Cline、Continue、Aider、OpenCode 和 Open WebUI。1.4.1 说明补充了每人一个密钥的团队服务器模式，厂商称它随 RAMen 商业许可提供。
 - 没有找到 RAMen Desktop 的公开源代码仓库。GitHub 上的 [ramen-releases](https://github.com/MatthewLeibel/ramen-releases) 仓库只托管下载包和发布说明。RAMen 连接器 [ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp) 和 Claude Code 插件 [ramen-plugins](https://github.com/MatthewLeibel/ramen-plugins) 是单独的仓库，所列许可证为 MIT；Desktop 基于 llama.
 - 厂商称，在其一个模型的细节查找测试中，直到 64K token 的回答都与完整注意力相同，并称长推理尚未测量。它还指出，在显卡上，恢复后聊天的后续词可能与重新读取略有不同。这些是厂商的测试，未经独立核实。
-- 模型一旦在磁盘上，RAMen Desktop 就在你的电脑上运行它。据隐私政策（2026 年 11 月 17 日生效），它会为使用密钥时启动时的许可证检查和从 Hugging Face 下载模型发送数据，另外还有可选的关联：RAMen Online、使用你自己密钥的云模型，或像 Claude Desktop 这样通过 `ramen mcp` 读取答案的应用。政策称不会发送其他内容，PromptQuorum 未对此做过测试。政策没有说明 Desktop 在许可证检查未成功时能运行多久，因此在依赖离线使用之前请先自己测试。
+- 模型一旦在磁盘上，RAMen Desktop 就在你的电脑上运行它。据隐私政策（2026 年 11 月 17 日生效），它会为使用密钥时启动时的许可证检查和从 Hugging Face 下载模型发送数据，另外还有可选的关联：RAMen Online、使用你自己密钥的云模型，或像 Claude Desktop 这样通过 `ramen mcp` 读取答案的应用。政策称不会发送其他内容（并称 Desktop 没有分析、崩溃报告或跟踪），PromptQuorum 未对此做过测试。政策没有说明 Desktop 在许可证检查未成功时能运行多久，因此在依赖离线使用之前请先自己测试。
 - 厂商没有公布任何数字。保存的聊天包含模型的工作记忆（KV cache），它随聊天长度和模型大小增长。仅作量级参考，开源工具 stillwarm 的 README 估计，8B 模型处理一次 32K token 的会话约需 4.3 GB；RAMen 自己的文件可能不同。保存的聊天位于 `~/.context-engine`。
 - 可以，手动完成。llama.cpp 的 llama-server 可以用 `--slot-save-path` 和它的 slots API 保存并恢复某个槽位的 KV cache，正如一篇[社区教程](https://github.com/ggml-org/llama.cpp/discussions/13606)所示；stillwarm 仅为 llama-server 自动化了这一过程，其 README 称 Ollama 和 LM Studio 没有槽位端点。RAMen 的卖点是对每次聊天自动完成这件事。
 - RAMen 和 Ramen AI 是同一个东西吗？
@@ -878,7 +878,7 @@
 - 비용: 무료 플랜($0)은 온라인 메모리 서비스만 해당합니다. RAMen Desktop은 Pro(월 $1.99 또는 연 $19, 카드가 필요한 14일 체험 포함)와 Lifetime($79, 처음 500명은 $49)에 포함됩니다.
 - 설치: 모든 시스템에서 터미널 한 줄 명령어를 사용합니다. 더블클릭 설치 프로그램도, 앱 스토어 등록도 없습니다.
 - 데이터: 개발사의 개인정보 처리방침에 따르면 RAMen Online이나 자신의 키를 쓰는 클라우드 모델에 연결하지 않는 한 Desktop은 채팅을 내 컴퓨터에 보관합니다. 시작할 때 결제 업체 Polar로 라이선스 확인이 전송됩니다.
-- 이 리뷰는 [getramenai.com](https://getramenai.com)(홈, how-it-works, 변경 기록, 개인정보 처리방침, 라이선스 계약, 환불 정책), 설치 스크립트, GitHub 릴리스 데이터를 바탕으로 하며 2026년 12월 22일에 확인했습니다. PromptQuorum은 RAMen을 설치, 실행, 벤치마크하지 않았으므로 속도, 안정성, 답변 품질은 평가하지 않습니다.
+- 이 리뷰는 [getramenai.com](https://getramenai.com)(홈, how-it-works, 변경 기록, 개인정보 처리방침, 라이선스 계약, 환불 정책), 설치 스크립트, GitHub 릴리스 데이터를 바탕으로 하며 2026년 12월 22일에 확인했습니다. PromptQuorum은 RAMen을 설치, 실행, 벤치마크하지 않았으므로 속도, 안정성, 답변 품질은 평가하지 않습니다. 창립자는 2026년 11월 6일 기준(버전 1.0.0)으로 이 항목을 검토했습니다. 플랜, 가격, 약관은 그 이후 갱신되었으며 창립자가 
 - **RAMen은 NEOTECH Inc.의 메모리 제품군으로 두 가지 면이 있습니다. Claude, ChatGPT 등 AI 앱을 위한 온라인 메모리 서비스, 그리고 대부분의 로컬 모델 도구가 기반으로 삼는 오픈소스 엔진 llama.cpp로 모델을 실행하는 로컬 앱 RAMen Desktop입니다.** 이 리뷰는 로컬 AI 쪽인 Desktop을 다룹니다. 개발사 페이지에 따르면 자체 llama.cpp 빌드(MIT 라이선스)를 제공하며 두 가지를 더합니다. 대화마다 모델의 작업 메모리(KV 캐시)를 디스크에 저장해 대화가 이어질 때 복원하
 - 개발사의 how-it-works 페이지는 llama.cpp가 이미 채팅을 수동으로 저장할 수 있고 RAMen은 모든 채팅에 대해 그 일을 한다고 설명합니다. Desktop은 라이선스 계약에 따른 독점 소프트웨어이며 공개 소스 저장소는 찾지 못했습니다. [ramen-releases](https://github.com/MatthewLeibel/ramen-releases) 저장소에는 다운로드 패키지와 릴리스 노트만 있습니다. RAMen 커넥터와 Claude Code 플러그인은 별도 저장소에 있으며 표시된 라이선스는 MIT입니다.
 - 비슷한 이름의 제품도 있습니다. 예를 들어 AIbase는 콘텐츠 분류용의 다른 [Ramen AI](https://www.aibase.com/tool/27294) 툴킷을 소개합니다. 이 페이지는 NEOTECH Inc.의 RAMen을 다룹니다.
@@ -943,7 +943,7 @@
 - RAMen은 오픈소스인가요? GitHub에 있나요?
 - RAMen Desktop의 공개 소스 저장소는 찾지 못했습니다. GitHub의 [ramen-releases](https://github.com/MatthewLeibel/ramen-releases) 저장소에는 다운로드 패키지와 릴리스 노트만 있습니다. RAMen 커넥터 [ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp)와 Claude Code 플러그인 [ramen-plugins](https://github.com/MatthewLeibel/ramen-plugins)는 별도 저장소이며 표시
 - 개발사는 한 모델로 한 세부 정보 찾기 테스트에서 64K 토큰까지 완전한 어텐션과 같은 답변이 나왔다고 보고하며, 긴 추론은 아직 측정하지 않았다고 말합니다. 또한 그래픽 카드에서는 복원한 채팅의 다음 단어가 새로 읽을 때와 약간 다를 수 있다고 밝힙니다. 이는 개발사의 테스트이며 독립적으로 확인되지 않았습니다.
-- 모델이 디스크에 있으면 RAMen Desktop은 내 컴퓨터에서 그것을 실행합니다. 개인정보 처리방침(2026년 11월 17일 시행)에 따르면 키를 쓸 때 시작 시 라이선스 확인과 Hugging Face에서 모델 다운로드를 위해 데이터를 보내며, 선택적 연결로는 RAMen Online, 내 키를 쓰는 클라우드 모델, `ramen mcp`로 답변을 읽는 Claude Desktop 같은 앱이 있습니다. 처리방침은 그 밖에는 보내지 않는다고 밝히지만 PromptQuorum은 이를 시험하지 않았습니다. 라이선스 확인에 성공하지 못한 채 D
+- 모델이 디스크에 있으면 RAMen Desktop은 내 컴퓨터에서 그것을 실행합니다. 개인정보 처리방침(2026년 11월 17일 시행)에 따르면 키를 쓸 때 시작 시 라이선스 확인과 Hugging Face에서 모델 다운로드를 위해 데이터를 보내며, 선택적 연결로는 RAMen Online, 내 키를 쓰는 클라우드 모델, `ramen mcp`로 답변을 읽는 Claude Desktop 같은 앱이 있습니다. 처리방침은 그 밖에는 보내지 않으며 Desktop에 분석, 충돌 보고, 추적도 없다고 밝히지만, PromptQuorum은 이를 시험하지
 - 저장된 채팅에는 디스크 공간이 얼마나 필요한가요?
 - 개발사는 수치를 공개하지 않습니다. 저장된 채팅에는 채팅 길이와 모델 크기에 따라 커지는 모델의 작업 메모리(KV 캐시)가 들어 있습니다. 규모를 가늠하는 용도로만, 오픈소스 도구 stillwarm의 README는 8B 모델로 32K 토큰 세션에 약 4.3 GB를 예상합니다. RAMen 자체 파일은 다를 수 있습니다. 저장된 채팅은 `~/.context-engine`에 있습니다.
 - RAMen 없이 채팅을 저장하고 복원할 수 있나요?
