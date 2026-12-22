@@ -1,13 +1,16 @@
 // Local AI App Directory — IIMAGINE Desktop (layer: desktop chat app with bundled engine)
 // Added 2026-10-24 at the operator's request. No maker outreach — independent PromptQuorum entry.
-// Facts verified 2026-10-24 against: iimagine.ai/open-source, iimagine.ai/downloads (v0.1.2; macOS Apple Silicon .dmg, Windows 64-bit
+// Facts read 2026-10-24 from: iimagine.ai/open-source, iimagine.ai/downloads (v0.1.2; macOS Apple Silicon .dmg, Windows 64-bit
 // .exe, Linux .AppImage), iimagine.ai/features/local-ai, iimagine.ai/privacy (last updated August 2026), github.com/iimagine-ai/desktop
 // (README, package.json 0.1.2, MIT licence, repo created 2026-07-11, 0 stars) and the GitHub Releases API (v0.1.2 published 2026-08-31,
 // v0.1.1 2026-07-24).
+// Re-read 2026-12-22: GitHub README, Releases API, repo metadata and source files (no newer release or commit; 0 stars, 0 forks, 0 open issues).
+// iimagine.ai returned HTTP 403 to automated requests on 2026-12-22, so the site pages were not re-read; the 2026-10-24 reading stands as recorded.
+// HQ country: not stated in the readable sources (LICENSE says only "IIMAGINE AI"; privacy policy and terms not readable on 2026-12-22), so hqCountry stays unset.
 // Hybrid, stated honestly: the default is the bundled llama.cpp-based engine on the machine; the app can also call OpenAI, Anthropic,
 // Google or OpenRouter with the user's own API keys, cloud TTS and opt-in web search exist, and premium plugins are a separate paid
 // marketplace on app.iimagine.ai. The company's separate cloud platform (iimagine.ai accounts, credit plans) is NOT what is classified here.
-// Last upstream update: 2026-08-31 (GitHub release v0.1.2) -> 54 days, NOT stale (3-month rule).
+// Last upstream update: 2026-08-31 (GitHub release v0.1.2; last commit the same day) -> 113 days on 2026-12-22, stale warning ON (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -23,7 +26,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free', // desktop app free, no account; separate paid premium plugins (subscription) and a separate paid cloud platform exist
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // README: Model Advisor recommends models by RAM (4 / 8 / 16 / 32+ GB); no minimum for the app itself stated
-  stars: 0, // GitHub API 2026-10-24
+  stars: 0, // GitHub API, read 2026-12-22
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['chat', 'docs', 'audio', 'serve'],
@@ -33,7 +36,7 @@ export const app: ToolRecord = {
     web: 'https://www.iimagine.ai/downloads',
   },
   installEffort: 'installer',
-  installEvidence: 'Verified 2026-10-24: iimagine.ai/downloads and GitHub release v0.1.2 ship IIMAGINE.Desktop-0.1.2-arm64.dmg (132 MB), IIMAGINE.Desktop.Setup.0.1.2.exe (266 MB) and IIMAGINE.Desktop-0.1.2.AppImage (139 MB); macOS build signed and notarized per the site, Windows build not code-signed (SmartScreen prompt)',
+  installEvidence: 'Read 2026-10-24 (iimagine.ai/downloads) and 2026-12-22 (GitHub release v0.1.2): the release files are IIMAGINE.Desktop-0.1.2-arm64.dmg (132 MB), IIMAGINE.Desktop.Setup.0.1.2.exe (266 MB) and IIMAGINE.Desktop-0.1.2.AppImage (139 MB); macOS build signed and notarized per the site (read 2026-10-24), Windows build not code-signed (SmartScreen prompt)',
   tagline: {
     en: 'Open-source desktop chat app with a bundled local engine, document chat, voice, MCP, plugins and an OpenAI-compatible localhost API; cloud is optional',
     de: 'Quelloffene Desktop-Chat-App mit mitgelieferter lokaler Engine, Dokumenten-Chat, Sprache, MCP, Plugins und OpenAI-kompatibler localhost-API; Cloud ist optional',
@@ -47,15 +50,15 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'iimagine-desktop-review',
   pqReview: {
-    date: '2026-10-24',
+    date: '2026-12-22',
     version: '0.1.2',
     versionSourceUrl: 'https://github.com/iimagine-ai/desktop/releases/tag/v0.1.2',
   },
-  // Comparison attributes from the project's README and iimagine.ai pages on 2026-10-24; a missing key = not stated there, never false.
+  // Comparison attributes from the project's README (read 2026-12-22) and iimagine.ai pages (read 2026-10-24); a missing key = not stated there, never false.
   // ollama and customEndpoint are not stated (the app calls named cloud providers and serves its own API, but connecting to Ollama or arbitrary endpoints is not documented), so they stay unset.
   compare: { builtInEngine: true, mcp: true, fileChat: true, voice: true }, // voice = local Kokoro text-to-speech plus voice input and voice chat mode
-  verdict: 'Best for desktop users who want an MIT-licensed chat app that downloads and runs local models without a terminal, with document chat and a localhost API; limited by a very young 0.x release line, an Apple-Silicon-only Mac build, an unsigned Windows installer, optional cloud paths that leave the device and privacy claims PromptQuorum has not tested.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-08-31', // GitHub Releases API: v0.1.2 published 2026-08-31 (repo pushed_at the same day), read 2026-10-24
+  verdict: 'Best for desktop users who want an MIT-licensed chat app that downloads and runs local models without a terminal, with document chat and a localhost API; limited by an early 0.x release line with no update since 31 August 2026 (it may be unmaintained), an Apple-Silicon-only Mac build, an unsigned Windows installer, optional cloud paths that leave the device, and privacy and encryption claims PromptQuorum has not tested or could not confirm in the source files.',
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-08-31', // GitHub Releases API: v0.1.2 published 2026-08-31 (repo pushed_at the same day; GitHub API read again 2026-12-22, nothing newer)
   lastUpstreamUpdateSource: 'https://github.com/iimagine-ai/desktop/releases/tag/v0.1.2',
 }
