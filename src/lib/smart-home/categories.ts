@@ -83,7 +83,7 @@ export const SMART_HOME_CATEGORIES: SmartHomeCategory[] = [
     titleEn: 'Energy & Solar Integration',
     descriptionEn: 'Connecting solar, batteries, and heat pumps into a local-first smart home: Matter device integration, Home Assistant energy dashboards, and microgrid setups.',
     articleSlugs: [
-      'local-smart-home-energy-management-2027',
+      'local-smart-home-energy-management',
       'matter-solar-inverter-heat-pump-integration',
       'home-assistant-energy-dashboard-guide',
       'home-as-energy-microgrid-2027',

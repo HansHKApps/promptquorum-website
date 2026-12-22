@@ -124,6 +124,17 @@ const nextConfig: NextConfig = {
         destination: '/:lang/balcony-solar/balcony-solar-housing-associations-b2b',
         permanent: true,
       },
+      // Year dropped from the slug (2026-12-22): local-smart-home-energy-management-2027 -> local-smart-home-energy-management (all 9 locales).
+      {
+        source: '/smart-home/local-smart-home-energy-management-2027',
+        destination: '/smart-home/local-smart-home-energy-management',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/smart-home/local-smart-home-energy-management-2027',
+        destination: '/:lang/smart-home/local-smart-home-energy-management',
+        permanent: true,
+      },
       // App renamed PocketLLM Lite -> Blorple (2026-12-02): review slug pocketllm-lite-review -> blorple-review (all 9 locales).
       {
         source: '/power-local-llm/pocketllm-lite-review',
