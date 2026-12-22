@@ -1,0 +1,1342 @@
+
+## 2026-12-22 (vs origin/main)
+- Pajdo is an iPhone, iPad and Apple Watch app that reads Apple Health data and, per its maker, answers questions about it with Apple Intelligence on the device. The App Store lists it under the seller name Josip Markovic, the same developer as [Castmates](/power-local-llm/castmates-review) and [Lyone
+- Pajdo review: free iPhone and Apple Watch app that turns Apple Health data into moods and, per its maker, answers on the device. Updates, pricing, privacy.
+- Pajdo review: a free, closed-source Apple Health companion for iPhone and Apple Watch, latest version released on 6 December 2026. Pricing, privacy, alternatives and what the sources do not confirm.
+- **Pajdo is a free iPhone and Apple Watch app that shows Apple Health data as one of eight moods and, per its maker, answers questions on the device.** It is closed source, needs iOS 26 and had its latest release on 6 December 2026 (App Store).
+- Per its website and privacy policy, yes: health data, the calculations and the question answering stay on the device, with no account. Optional usage statistics, purchase status and, if you turn on the calendar sync, calendar entries can leave it. Nobody outside the developer can verify this in code
+- Free on the [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) for iPhone, iPad and Apple Watch; the listing requires iOS, iPadOS and watchOS 26.0 or later.
+- Latest release: version 1.7 on 6 December 2026, per the App Store version history read on 22 December 2026.
+- Other Apple Watch Health Apps
+- What PromptQuorum Could Not Verify
+- Pajdo is a closed-source Apple Health companion for iPhone and Apple Watch that, per its maker, answers questions on the device through Apple Intelligence, with no account and a free tier.
+- Developer: Markovic Software, a sole-proprietor business in Croatia per its press page, which also makes Castmates and Lyonesse; no public source code.
+- Maintenance: first release on 13 October 2026 and version 1.7 on 6 December 2026, per the App Store version history read on 22 December 2026, so no stale-project warning applies.
+- Track record: the US, German, Japanese and Korean App Store pages showed no ratings on 22 December 2026, and PromptQuorum found no independent review.
+- Requirements: iOS, iPadOS and watchOS 26.0 or later; an Apple Watch is optional but adds sleep and heart data.
+- Maker review: Josip Markovic, the developer, reviewed the first version of this page on 26 October 2026 and supplied a note (see From the Maker).
+- This review is based on the App Store listing, the developer\'s website, press page and privacy policy, read on 22 December 2026. PromptQuorum has not installed, tested or benchmarked the app. Pajdo is a wellness app and this review is not medical advice.
+- The developer behind Pajdo is Josip Markovic, who told PromptQuorum on 26 October 2026 that he also makes [Castmates](/power-local-llm/castmates-review), an offline roleplay app, and [Lyonesse](/power-local-llm/lyonesse-review), an on-device transcription app. The App Store shows the same seller nam
+- [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) (iOS, iPadOS, watchOS 26.0 or later, 109.7 MB)
+- [get-pajdo.app/privacy](https://get-pajdo.app/privacy/) (dated 29 October 2026)
+- Version read: 1.7, released on 6 December 2026 per the App Store listing read on 22 December 2026; the first release was on 13 October 2026. The listing also names Mac with Apple silicon and Apple Vision Pro as compatible. The AI answers need a device that supports Apple Intelligence; on other devic
+- **Pajdo is free to download, and Pajdo Pro is sold as a monthly or yearly subscription or as a one-time lifetime purchase.** The listing says there is no free trial because the free version has no time limit. The prices below are from the US App Store, read on 22 December 2026, and differ by storefr
+- The German, Spanish and French stores show €8,99, €44,99 and €79,99; the Japanese store ¥1,300, ¥6,000 and ¥11,000; the Brazilian store R$ 49,90, R$ 249,90 and R$ 499,90; the Korean store ₩12,000, ₩66,000 and ₩110,000. The prices were the same as on 26 October 2026. Subscriptions renew until you can
+- The free plan allows 5 questions a week about your sleep, heart or workouts; Pro removes the limit. Per the 1.3.7 and 1.5.2 release notes, questions you answer with a tap do not use up the free ones.
+- Pick a 30-day fresh start
+- Optional, from version 1.7: choose a goal such as moving more or sleeping better. Per the release notes, days tick off from Apple Health, one rest pass a week is allowed and trophies come at 7, 14, 21 and 30 days.
+- **Every item below comes from the App Store listing and release notes, the website or the privacy policy, read on 22 December 2026.**
+- **Small talk and memory.** Per the 1.5.2 release notes (19 November 2026), with Apple Intelligence Pajdo remembers the day\'s conversation and shows a "What I know about you" view.
+- **Coaching plans.** Per the release notes: Walk to run (free, 9 weeks), Get into riding (free, 8 weeks of 3 rides), a 30-day fresh start (free, since 1.7), race plans built from a running-coach interview and, for Pro, event rides of 50, 100 or 160 km.
+- **Pro tools.** Workout plans that adapt to sleep and HRV and can be sent to the Apple Watch, race plans from 5K to marathon, two-week tests such as a caffeine curfew, correlations, training load, a self-tagging journal and a PDF report for doctor visits with trends, symptoms, medications and lab res
+- **The App Store version history lists 18 releases between 15 October and 6 December 2026, and version 1.7 is the latest.** The table summarizes the release notes read on 22 December 2026; the developer writes them, and PromptQuorum has not tested what changed.
+- Free 30-day fresh start, weekly rest pass, trophies
+- Small talk; daily memory; "What I know about you"
+- US App Store name changed to Fitness & Habit Tracker
+- Running-coach interview for race plans, weekly check-in
+- Cycling: rides, records, 8-week and event plans
+- Pajdo\'s lab: Pro two-week tests, e.g. caffeine curfew
+- Walk to run (free, 9 weeks), follow-up questions
+- Breathing breaks, easier race plan, sleep-rating prompt
+- Both the 1.5.2 and 1.7 notes end with "As always, it all stays on your device." That is the developer\'s statement; see Privacy and Network Use for what the policy says leaves the phone.
+- Other Apple Watch Health Apps
+- **Pajdo is one of several apps that read the same Apple Health data, so the difference is the presentation and where the questions are answered.** The Pajdo website says the same of Athlytic and Bevel: "They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, opens th
+- The developer also publishes a [comparison of seven apps](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) and writes "We make Pajdo, so we\'re not neutral." PromptQuorum found no independent review or hands-on comparison of Pajdo in English, Korean, Japanese or German searches on 22 Decem
+- Free; Pro subscription or lifetime
+- Moods and questions answered on the iPhone, per maker
+- [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755)
+- Free download; Pro subscription
+- Recovery and exertion scores; Apple Intelligence Q&A
+- [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249)
+- Free download; Pro subscription
+- Scores for recovery, sleep, strain, stress, nutrition
+- [Apple Health app](https://www.apple.com/health/)
+- Readiness and sleep scores, per Apple\'s Health page
+- **The privacy policy, dated 29 October 2026, says health data never leaves the phone and that none of your data goes "to us, to analytics, to iCloud or to an AI service in the cloud".** It adds that "the AI that answers your questions runs on your device too", that health data and what Pajdo learns 
+- What does leave the phone is limited. Usage analytics go to Mixpanel, stored in the EU, only if you consent, under a random ID and without health values or journal text, and are deleted after two years. RevenueCat receives purchase status and an anonymous ID, Apple handles payments, and Vercel hosts
+- The policy lists some reads and exceptions: cycling power and FTP, period days for cycle awareness, an optional import of an Apple Health export, and an optional "Runs in my calendar" feature, where iCloud or Google calendar sync takes entries off the phone. The App Store privacy label says "Data No
+- The policy points to Croatia\'s data protection authority AZOP as a possible regulator and has a consumer health data section that cites Washington state.
+- Josip Markovic, the developer of Pajdo, reviewed the draft of this review on 26 October 2026 and sent the note below. It is presented as the developer\'s own words, not as PromptQuorum\'s independent editorial assessment. The version, alternatives and source sections added on 22 December 2026 were n
+- **Runners and new riders who want recovery-based plans.** The race plans and workout suggestions are Pro features; the walk-to-run and riding starter plans are free per the release notes.
+- What PromptQuorum Could Not Verify
+- **Track record.** The app was first released in October 2026, the US, German, Japanese and Korean App Store pages showed no ratings on 22 December 2026, and no support commitment is given.
+- The website and listing name 17 languages, including English, German, French, Spanish, Portuguese, Japanese, Korean and Chinese; the app follows the language set on the iPhone. Arabic is not among them. The developer\'s website also exists in German, Spanish, French, Japanese, Korean, Portuguese and
+- Is Pajdo still being updated?
+- Per the App Store version history read on 22 December 2026, yes: version 1.7 was released on 6 December 2026, after releases roughly every few days since 15 October 2026. PromptQuorum shows a stale warning for apps with no update for more than three months; none applies here.
+- How does Pajdo differ from Athlytic or Bevel?
+- Per the Pajdo website, all three read the same Apple Health data; Pajdo shows a mood instead of a score and lets you ask about your numbers on the iPhone. Per their App Store listings, Athlytic and Bevel centre on recovery scores and are free downloads with a Pro subscription. PromptQuorum has not c
+- Why is it called "Fitness & Habit Tracker: Pajdo" on the App Store?
+- The 1.5.1 release notes (14 November 2026) say Pajdo has a new name on the App Store so that people looking for a health and sleep tracker can find it, and that everything works as before. The title differs by storefront, for example "Gewohnheiten & Fitness: Pajdo" on the German store.
+- Pajdo is a free Apple Health companion that, per its maker, answers questions on the iPhone through Apple Intelligence, with eight moods, charts behind every finding, free coaching plans and Pro tools for workout planning. Its latest release came out on 6 December 2026 and new versions keep arriving
+- [Pajdo on the App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) — price, version history, release notes, requirements, age rating, privacy label and in-app purchases, read on 22 December 2026.
+- [Pajdo website](https://get-pajdo.app/) — features, plans, AI and privacy claims and languages, read on 22 December 2026.
+- [Pajdo privacy policy](https://get-pajdo.app/privacy/) — operator, data handling, analytics and retention, dated 29 October 2026, read on 22 December 2026.
+- [Pajdo press page](https://get-pajdo.app/press/) — developer location and press kit, read on 22 December 2026.
+- [Pajdo comparison page](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — the developer\'s own comparison of seven apps, read on 22 December 2026.
+- [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755) and [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) on the App Store — price model and features, read on 22 December 2026.
+- [Apple Health](https://www.apple.com/health/) — Apple\'s description of the Health app, read on 22 December 2026.
+- [Local AI on iPhone Guide](/power-local-llm/local-ai-on-iphone-guide) — what local AI can and cannot do on an iPhone.
+- Pajdo review: a free, closed-source iPhone and Apple Watch app that explains Apple Health data and, per its maker, answers questions with Apple Intelligence on the device. Updates, pricing, alternatives, privacy and what the sources do not confirm.
+- Pajdo ist eine App für iPhone, iPad und Apple Watch, die Apple-Health-Daten liest und Fragen dazu laut Entwickler mit Apple Intelligence auf dem Gerät beantwortet. Der App Store führt sie unter dem Verkäufernamen Josip Markovic, demselben Entwickler wie [Castmates](/de/power-local-llm/castmates-revi
+- Pajdo-Rezension: kostenlose iPhone- und Apple-Watch-App, die Apple-Health-Daten erklärt und laut Entwickler auf dem Gerät antwortet. Updates, Preise.
+- Pajdo-Rezension: ein kostenloser, nicht quelloffener Apple-Health-Begleiter für iPhone und Apple Watch, zuletzt aktualisiert am 6. Dezember 2026. Preise, Datenschutz, Alternativen und was die Quellen nicht bestätigen.
+- **Pajdo ist eine kostenlose App für iPhone und Apple Watch, die Apple-Health-Daten als eine von acht Stimmungen zeigt und laut Entwickler Fragen auf dem Gerät beantwortet.** Sie ist nicht quelloffen, erfordert iOS 26 und wurde laut App Store zuletzt am 6. Dezember 2026 aktualisiert.
+- Laut Website und Datenschutzerklärung ja: Gesundheitsdaten, Berechnungen und die Beantwortung von Fragen bleiben auf dem Gerät, ohne Konto. Optionale Nutzungsstatistiken, der Kaufstatus und bei aktivierter Kalender-Synchronisierung Kalendereinträge können es verlassen. Außerhalb des Entwicklers kann
+- Kostenlos im [App Store](https://apps.apple.com/de/app/gewohnheiten-fitness-pajdo/id6811650058) für iPhone, iPad und Apple Watch; laut Eintrag ab iOS, iPadOS und watchOS 26.0.
+- Zuletzt aktualisiert am 6. Dezember 2026 (Version 1.7), laut Versionsverlauf im App Store, gelesen am 22. Dezember 2026.
+- Weitere Apple-Watch-Gesundheits-Apps
+- Was PromptQuorum nicht überprüfen konnte
+- Entwickler: Markovic Software, laut Presseseite ein Einzelunternehmen in Kroatien, das auch Castmates und Lyonesse herstellt; kein öffentlicher Quellcode.
+- Pflege: Die erste Veröffentlichung erfolgte am 13. Oktober 2026, Version 1.7 am 6. Dezember 2026, laut Versionsverlauf im App Store, gelesen am 22. Dezember 2026; daher gilt keine Warnung vor einem veralteten Projekt.
+- Erfahrungswerte: Die App-Store-Seiten für die USA, Deutschland, Japan und Korea zeigten am 22. Dezember 2026 keine Bewertungen, und PromptQuorum fand keine unabhängige Rezension.
+- Anforderungen: iOS, iPadOS bzw. watchOS 26.0 oder neuer; eine Apple Watch ist optional, liefert aber Schlaf- und Herzdaten.
+- Sprachen: Die App folgt der iPhone-Sprache und nennt 17, darunter Deutsch und acht der neun Sprachen dieser Website (ohne Arabisch).
+- Prüfung durch den Hersteller: Josip Markovic, der Entwickler, hat die erste Fassung dieser Seite am 26. Oktober 2026 durchgesehen und eine Anmerkung geliefert (siehe Vom Entwickler).
+- Diese Rezension stützt sich auf den App-Store-Eintrag sowie Website, Presseseite und Datenschutzerklärung des Entwicklers, gelesen am 22. Dezember 2026. PromptQuorum hat die App weder installiert noch getestet oder gemessen. Pajdo ist eine Wellness-App, und diese Rezension ist keine medizinische Ber
+- [App Store](https://apps.apple.com/de/app/gewohnheiten-fitness-pajdo/id6811650058) (ab iOS, iPadOS, watchOS 26.0, 109,7 MB)
+- [get-pajdo.app](https://get-pajdo.app/de/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/de/privacy/) (Datum: 29. Oktober 2026)
+- [get-pajdo.app/privacy](https://get-pajdo.app/de/privacy/#consumer-health-data) (Abschnitt)
+- [get-pajdo.app/press](https://get-pajdo.app/de/press/)
+- Gelesene Version: 1.7, laut App-Store-Eintrag (gelesen am 22. Dezember 2026) am 6. Dezember 2026 veröffentlicht; die erste Veröffentlichung war am 13. Oktober 2026. Der Eintrag nennt zusätzlich Macs mit Apple Silicon und Apple Vision Pro als kompatibel. Die KI-Antworten erfordern ein Gerät, das Appl
+- **Pajdo ist kostenlos ladbar, und Pajdo Pro wird als Monats- oder Jahresabo oder als einmaliger Lifetime-Kauf verkauft.** Laut Eintrag gibt es keine kostenlose Testphase, weil die kostenlose Version zeitlich nicht begrenzt ist. Die Preise stammen aus dem deutschen App Store, gelesen am 22. Dezember 
+- Der US-Store zeigt 7,99 $, 39,99 $ und 69,99 $; der japanische Store 1.300 ¥, 6.000 ¥ und 11.000 ¥; der brasilianische Store R$ 49,90, R$ 249,90 und R$ 499,90; der koreanische Store 12.000 ₩, 66.000 ₩ und 110.000 ₩. Die Preise waren am 26. Oktober 2026 dieselben. Abos verlängern sich, bis Sie in Ihr
+- Die kostenlose Stufe erlaubt 5 Fragen pro Woche zu Schlaf, Herz oder Workouts; Pro hebt das Limit auf. Laut den Release Notes zu 1.3.7 und 1.5.2 zählen per Tipp beantwortete Fragen nicht zu den kostenlosen.
+- Einen 30-Tage-Neustart wählen
+- Optional, ab Version 1.7: Wählen Sie ein Ziel, etwa mehr Bewegung oder besseren Schlaf. Laut Release Notes werden Tage aus Apple Health abgehakt, pro Woche ist ein Ruhetag-Pass erlaubt, und Pokale gibt es nach 7, 14, 21 und 30 Tagen.
+- **Jeder der folgenden Punkte stammt aus dem App-Store-Eintrag samt Release Notes, der Website oder der Datenschutzerklärung, gelesen am 22. Dezember 2026.**
+- **Smalltalk und Gedächtnis.** Laut Release Notes zu 1.5.2 (19. November 2026) merkt sich Pajdo mit Apple Intelligence das Gespräch des Tages und zeigt eine Ansicht „What I know about you“.
+- **Coaching-Pläne.** Laut Release Notes: Walk to run (kostenlos, 9 Wochen), Get into riding (kostenlos, 8 Wochen mit je 3 Fahrten), ein 30-Tage-Neustart (kostenlos, seit 1.7), Wettkampfpläne aus einem Lauftrainer-Interview und für Pro Eventfahrten über 50, 100 oder 160 km.
+- **Pro-Werkzeuge.** Trainingspläne, die sich an Schlaf und HRV anpassen und an die Apple Watch gesendet werden können, Wettkampfpläne von 5 km bis Marathon, Zwei-Wochen-Tests wie eine Koffein-Sperrzeit, Korrelationen, Trainingsbelastung, ein sich selbst verschlagwortendes Tagebuch und ein PDF-Bericht
+- **Der Versionsverlauf im App Store nennt 18 Veröffentlichungen zwischen dem 15. Oktober und dem 6. Dezember 2026; Version 1.7 ist die neueste.** Die Tabelle fasst die am 22. Dezember 2026 gelesenen Release Notes zusammen; der Entwickler schreibt sie, und PromptQuorum hat die Änderungen nicht geteste
+- Kostenloser 30-Tage-Neustart, Ruhetag-Pass, Pokale
+- Smalltalk; Tagesgedächtnis; „What I know about you“
+- US-Store-Name geändert in Fitness & Habit Tracker
+- Lauftrainer-Interview für Wettkampfpläne, Wochen-Check-in
+- Radfahren: Fahrten, Rekorde, 8-Wochen- und Eventpläne
+- Pajdo\'s lab: Pro-Zwei-Wochen-Tests, z. B. Koffein-Sperrzeit
+- Walk to run (kostenlos, 9 Wochen), Rückfragen
+- Atempausen, leichterer Wettkampfplan, Schlafbewertung
+- Die Release Notes zu 1.5.2 und 1.7 enden mit „As always, it all stays on your device.“ Das ist die Aussage des Entwicklers; was laut Erklärung das Telefon verlässt, steht im Abschnitt Datenschutz und Netzwerknutzung.
+- Weitere Apple-Watch-Gesundheits-Apps
+- **Pajdo ist eine von mehreren Apps, die dieselben Apple-Health-Daten lesen; der Unterschied liegt in der Darstellung und darin, wo Fragen beantwortet werden.** Die Pajdo-Website sagt das auch über Athlytic und Bevel: „They all read the same Apple Health data. Pajdo turns it into a mood instead of a 
+- Der Entwickler veröffentlicht außerdem einen [Vergleich von sieben Apps](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) und schreibt: „We make Pajdo, so we\'re not neutral.“ PromptQuorum fand bei Suchen auf Englisch, Koreanisch, Japanisch und Deutsch am 22. Dezember 2026 keine unabhängig
+- Kostenlos; Pro-Abo oder Lifetime
+- Stimmungen, Fragen laut Entwickler auf dem iPhone
+- [Athlytic](https://apps.apple.com/de/app/athlytic-fitness-erholung/id1543571755)
+- Erholungs-/Belastungswerte; Fragen per Apple Intelligence
+- [Bevel](https://apps.apple.com/de/app/bevel-ki-gesundheitscoach/id6456176249)
+- Werte für Erholung, Schlaf, Belastung, Stress, Ernährung
+- [Apple Health App](https://www.apple.com/de/health/)
+- Auf dem iPhone vorinstalliert
+- Tagesform- und Schlafwerte laut Apples Health-Seite
+- **Die Datenschutzerklärung mit Datum vom 29. Oktober 2026 sagt, Gesundheitsdaten verließen das Telefon nie und keine Ihrer Daten gingen „an uns, an Analysedienste, an iCloud oder an einen KI-Dienst in der Cloud“.** Sie ergänzt, die KI, die Ihre Fragen beantwortet, laufe ebenfalls auf Ihrem Gerät, Ge
+- Was das Telefon verlässt, ist begrenzt. Nutzungsanalysen gehen nur mit Ihrer Einwilligung an Mixpanel, gespeichert in der EU, unter einer zufälligen ID und ohne Gesundheitswerte oder Tagebuchtext, und werden nach zwei Jahren gelöscht. RevenueCat erhält den Kaufstatus und eine anonyme ID, Apple wicke
+- Die Erklärung nennt einige Lesezugriffe und Ausnahmen: Radleistung und FTP, Periodentage für die Zyklus-Wahrnehmung, einen optionalen Import eines Apple-Health-Exports und die optionale Funktion „Runs in my calendar“, bei der die Synchronisierung mit iCloud- oder Google-Kalender Einträge vom Telefon
+- Die Erklärung verweist auf die kroatische Datenschutzbehörde AZOP als mögliche Aufsichtsbehörde und enthält einen Abschnitt zu Verbrauchergesundheitsdaten, der den US-Bundesstaat Washington nennt.
+- Josip Markovic, der Entwickler von Pajdo, hat den Entwurf dieser Rezension am 26. Oktober 2026 durchgesehen und die folgende Anmerkung geschickt. Sie wird als Aussage des Entwicklers wiedergegeben, nicht als unabhängige redaktionelle Bewertung von PromptQuorum. Die am 22. Dezember 2026 ergänzten Abs
+- **Läufer und Radeinsteiger, die erholungsbasierte Pläne wünschen.** Die Wettkampfpläne und Trainingsvorschläge sind Pro-Funktionen; die Einsteigerpläne für Walk to run und Radfahren sind laut Release Notes kostenlos.
+- Was PromptQuorum nicht überprüfen konnte
+- **Erfahrungswerte.** Die App erschien erstmals im Oktober 2026, die App-Store-Seiten für die USA, Deutschland, Japan und Korea zeigten am 22. Dezember 2026 keine Bewertungen, und eine Support-Zusage gibt es nicht.
+- Gibt es Pajdo auf Deutsch, und welche Sprachen werden unterstützt?
+- Ja. Website und Eintrag nennen 17 Sprachen, darunter Deutsch, Englisch, Französisch, Spanisch, Portugiesisch, Japanisch, Koreanisch und Chinesisch; die App folgt der auf dem iPhone eingestellten Sprache. Der deutsche App-Store-Eintrag heißt „Gewohnheiten & Fitness: Pajdo“ (Preise 8,99 €, 44,99 € und
+- Wird Pajdo noch aktualisiert?
+- Laut Versionsverlauf im App Store, gelesen am 22. Dezember 2026, ja: Version 1.7 erschien am 6. Dezember 2026, nach Veröffentlichungen im Abstand weniger Tage seit dem 15. Oktober 2026. PromptQuorum zeigt eine Warnung für Apps ohne Update seit mehr als drei Monaten; sie trifft hier nicht zu.
+- Wie unterscheidet sich Pajdo von Athlytic oder Bevel?
+- Laut Pajdo-Website lesen alle drei dieselben Apple-Health-Daten; Pajdo zeigt eine Stimmung statt eines Werts und lässt Sie auf dem iPhone Fragen zu Ihren Zahlen stellen. Laut ihren App-Store-Einträgen stehen bei Athlytic und Bevel Erholungswerte im Mittelpunkt, beide sind kostenlos ladbar mit Pro-Ab
+- Warum heißt die App im App Store „Gewohnheiten & Fitness: Pajdo“?
+- Laut den Release Notes zu 1.5.1 (14. November 2026) hat Pajdo im App Store einen neuen Namen, damit Menschen, die einen Gesundheits- und Schlaf-Tracker suchen, die App finden; alles funktioniere wie zuvor. Der Titel unterscheidet sich je nach Storefront, im US-Store lautet er „Fitness & Habit Tracke
+- Pajdo ist ein kostenloser Apple-Health-Begleiter, der laut Entwickler Fragen über Apple Intelligence auf dem iPhone beantwortet, mit acht Stimmungen, Diagrammen hinter jeder Aussage, kostenlosen Coaching-Plänen und Pro-Werkzeugen für die Trainingsplanung. Die App wurde am 6. Dezember 2026 zuletzt ak
+- [Pajdo im App Store](https://apps.apple.com/de/app/gewohnheiten-fitness-pajdo/id6811650058) — Preis, Versionsverlauf, Release Notes, Anforderungen, Altersfreigabe, Datenschutzlabel und In-App-Käufe, gelesen am 22. Dezember 2026.
+- [Pajdo-Website](https://get-pajdo.app/de/) — Funktionen, Tarife, Angaben zu KI und Datenschutz sowie Sprachen, gelesen am 22. Dezember 2026.
+- [Pajdo-Datenschutzerklärung](https://get-pajdo.app/de/privacy/) — Betreiber, Datenverarbeitung, Analysen und Aufbewahrung, Datum 29. Oktober 2026, gelesen am 22. Dezember 2026.
+- [Pajdo-Presseseite](https://get-pajdo.app/de/press/) — Standort des Entwicklers und Pressekit, gelesen am 22. Dezember 2026.
+- [Pajdo-Vergleichsseite](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — der eigene Vergleich von sieben Apps durch den Entwickler (auf Englisch), gelesen am 22. Dezember 2026.
+- [Athlytic](https://apps.apple.com/de/app/athlytic-fitness-erholung/id1543571755) und [Bevel](https://apps.apple.com/de/app/bevel-ki-gesundheitscoach/id6456176249) im App Store — Preismodell und Funktionen, gelesen am 22. Dezember 2026.
+- [Apple Health](https://www.apple.com/de/health/) — Apples Beschreibung der Health-App, gelesen am 22. Dezember 2026.
+- [Lokale KI auf dem iPhone: Leitfaden](/de/power-local-llm/local-ai-on-iphone-guide) — was lokale KI auf dem iPhone kann und was nicht.
+- Pajdo es una app para iPhone, iPad y Apple Watch que lee los datos de Apple Health y, según su desarrollador, responde preguntas sobre ellos con Apple Intelligence en el dispositivo. Figura con el nombre de vendedor Josip Markovic, el mismo desarrollador de [Castmates](/es/power-local-llm/castmates-
+- Reseña de Pajdo: app gratis para iPhone y Apple Watch que explica datos de Apple Health y, según su desarrollador, responde en el dispositivo. Precios.
+- Reseña de Pajdo: un compañero de Apple Health gratuito y de código cerrado para iPhone y Apple Watch, actualizado por última vez el 6 de diciembre de 2026. Precios, privacidad, alternativas y lo que las fuentes no confirman.
+- **Pajdo es una app gratuita para iPhone y Apple Watch que muestra datos de Apple Health como uno de ocho estados de ánimo y, según su desarrollador, responde en el dispositivo.** Es de código cerrado, requiere iOS 26 y se actualizó el 6 de diciembre de 2026.
+- Según su sitio web y su política de privacidad, sí: los datos de salud, los cálculos y las respuestas a las preguntas se quedan en el dispositivo, sin cuenta. Las estadísticas de uso opcionales, el estado de la compra y, si activas la sincronización del calendario, las entradas del calendario pueden
+- Gratis en el [App Store](https://apps.apple.com/es/app/h%C3%A1bitos-y-fitness-pajdo/id6811650058) para iPhone, iPad y Apple Watch; según la ficha, requiere iOS, iPadOS y watchOS 26.0 o posterior.
+- Última actualización el 6 de diciembre de 2026 (versión 1.7), según el historial de versiones del App Store, leído el 22 de diciembre de 2026.
+- Actualizaciones recientes
+- Otras apps de salud para Apple Watch
+- Lo que PromptQuorum no pudo verificar
+- Pajdo es un compañero de Apple Health de código cerrado para iPhone y Apple Watch que, según su desarrollador, ejecuta las respuestas a tus preguntas en el dispositivo mediante Apple Intelligence, sin cuenta y con un nivel gratuito.
+- Desarrollador: Markovic Software, un negocio de autónomo en Croacia según su página de prensa, que también hace Castmates y Lyonesse; sin código fuente público.
+- Mantenimiento: primer lanzamiento el 13 de octubre de 2026 y versión 1.7 el 6 de diciembre de 2026, según el historial de versiones del App Store leído el 22 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.
+- Historial: las fichas del App Store de EE. UU., Alemania, Japón y Corea no mostraban valoraciones el 22 de diciembre de 2026, y PromptQuorum no encontró ninguna reseña independiente.
+- Requisitos: iOS, iPadOS y watchOS 26.0 o posterior; un Apple Watch es opcional, pero aporta datos de sueño y de corazón.
+- Revisión del creador: Josip Markovic, el desarrollador, revisó la primera versión de esta página el 26 de octubre de 2026 y aportó una nota (véase «La palabra del desarrollador»).
+- Esta reseña se basa en la ficha del App Store, el sitio web, la página de prensa y la política de privacidad del desarrollador, leídos el 22 de diciembre de 2026. PromptQuorum no ha instalado, probado ni medido la app. Pajdo es una app de bienestar y esta reseña no es asesoramiento médico.
+- [App Store](https://apps.apple.com/es/app/h%C3%A1bitos-y-fitness-pajdo/id6811650058) (iOS, iPadOS, watchOS 26.0 o posterior, 109,7 MB)
+- [get-pajdo.app](https://get-pajdo.app/es/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/es/privacy/) (fecha: 29 de octubre de 2026)
+- [get-pajdo.app/privacy](https://get-pajdo.app/es/privacy/#consumer-health-data) (sección)
+- [get-pajdo.app/press](https://get-pajdo.app/es/press/)
+- Versión leída: 1.7, publicada el 6 de diciembre de 2026 según la ficha del App Store leída el 22 de diciembre de 2026; el primer lanzamiento fue el 13 de octubre de 2026. La ficha indica además compatibilidad con Mac con chip Apple y con Apple Vision Pro. Las respuestas de IA requieren un dispositiv
+- **Pajdo se descarga gratis, y Pajdo Pro se vende como suscripción mensual o anual o como compra única de por vida.** La ficha dice que no hay prueba gratuita porque la versión gratuita no tiene límite de tiempo. Los precios de abajo son del App Store de España, leídos el 22 de diciembre de 2026, y v
+- Preguntas ilimitadas, historial, planes de entrenamiento
+- La tienda de EE. UU. muestra 7,99 $, 39,99 $ y 69,99 $; las de Alemania y Francia, los mismos importes en euros que la de España; la de Japón, 1.300 ¥, 6.000 ¥ y 11.000 ¥; la de Brasil, R$ 49,90, R$ 249,90 y R$ 499,90; la de Corea, 12.000 ₩, 66.000 ₩ y 110.000 ₩. Los precios eran los mismos el 26 de
+- El plan gratuito permite 5 preguntas por semana sobre tu sueño, tu corazón o tus entrenamientos; Pro elimina el límite. Según las notas de las versiones 1.3.7 y 1.5.2, las preguntas que respondes con un toque no gastan las gratuitas.
+- Elige un nuevo comienzo de 30 días
+- Opcional, desde la versión 1.7: elige un objetivo, como moverte más o dormir mejor. Según las notas de la versión, los días se marcan desde Apple Health, se permite un pase de descanso por semana y hay trofeos a los 7, 14, 21 y 30 días.
+- **Cada punto de abajo procede de la ficha del App Store y sus notas de versión, del sitio web o de la política de privacidad, leídos el 22 de diciembre de 2026.**
+- **Charla y memoria.** Según las notas de la versión 1.5.2 (19 de noviembre de 2026), con Apple Intelligence Pajdo recuerda la conversación del día y muestra una vista «What I know about you».
+- **Planes de entrenamiento guiado.** Según las notas de la versión: Walk to run (gratis, 9 semanas), Get into riding (gratis, 8 semanas de 3 salidas), un nuevo comienzo de 30 días (gratis, desde la 1.7), planes de carrera a partir de una entrevista con un entrenador de running y, en Pro, salidas en b
+- **Herramientas Pro.** Planes de entrenamiento que se adaptan al sueño y a la HRV y se pueden enviar al Apple Watch, planes de carrera de 5K a maratón, pruebas de dos semanas como un toque de queda de cafeína, correlaciones, carga de entrenamiento, un diario que se etiqueta solo y un informe en PDF p
+- Actualizaciones recientes
+- **El historial de versiones del App Store enumera 18 lanzamientos entre el 15 de octubre y el 6 de diciembre de 2026, y la versión 1.7 es la más reciente.** La tabla resume las notas de versión leídas el 22 de diciembre de 2026; las escribe el desarrollador, y PromptQuorum no ha probado los cambios.
+- Nuevo comienzo gratis de 30 días, pase de descanso, trofeos
+- Charla; memoria diaria; «What I know about you»
+- Nombre en la tienda de EE. UU.: Fitness & Habit Tracker
+- Entrevista de running para planes, balance semanal
+- Ciclismo: salidas, récords, planes de 8 semanas y de evento
+- Pajdo\'s lab: pruebas Pro de dos semanas, p. ej. cafeína
+- Walk to run (gratis, 9 semanas), preguntas de seguimiento
+- Pausas de respiración, plan más suave, valorar el sueño
+- Las notas de las versiones 1.5.2 y 1.7 terminan con «As always, it all stays on your device.» Es una afirmación del desarrollador; lo que según la política sale del teléfono está en Privacidad y uso de red.
+- Otras apps de salud para Apple Watch
+- **Pajdo es una de varias apps que leen los mismos datos de Apple Health, así que la diferencia está en la presentación y en dónde se responden las preguntas.** El sitio web de Pajdo dice lo mismo de Athlytic y Bevel: «They all read the same Apple Health data. Pajdo turns it into a mood instead of a 
+- El desarrollador también publica una [comparación de siete apps](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) y escribe «We make Pajdo, so we\'re not neutral.» PromptQuorum no encontró ninguna reseña independiente ni comparación práctica de Pajdo en búsquedas en inglés, coreano, japoné
+- Gratis; Pro por suscripción o de por vida
+- Estados; respuestas en el iPhone, según el desarrollador
+- [Athlytic](https://apps.apple.com/es/app/athlytic-forma-y-recuperaci%C3%B3n/id1543571755)
+- Descarga gratis; suscripción Pro
+- Recuperación y esfuerzo; preguntas con Apple Intelligence
+- [Bevel](https://apps.apple.com/es/app/bevel-coach-de-salud-ia/id6456176249)
+- Descarga gratis; suscripción Pro
+- Recuperación, sueño, esfuerzo, estrés, nutrición
+- [App Salud de Apple](https://www.apple.com/es/health/)
+- Preinstalada en el iPhone
+- Preparación y sueño, según la página de Apple
+- **La política de privacidad, con fecha del 29 de octubre de 2026, dice que los datos de salud nunca salen del teléfono y que ninguno de tus datos va «a nosotros, a analítica, a iCloud ni a un servicio de IA en la nube».** Añade que la IA que responde a tus preguntas también se ejecuta en tu disposit
+- Lo que sí sale del teléfono es limitado. La analítica de uso va a Mixpanel, almacenada en la UE, solo si das tu consentimiento, con un ID aleatorio y sin valores de salud ni texto del diario, y se borra a los dos años. RevenueCat recibe el estado de la compra y un ID anónimo, Apple gestiona los pago
+- La política enumera algunas lecturas y excepciones: potencia y FTP de ciclismo, días de regla para la conciencia del ciclo, una importación opcional de una exportación de Apple Health y una función opcional «Runs in my calendar», en la que la sincronización con el calendario de iCloud o Google saca 
+- La política señala a la autoridad croata de protección de datos AZOP como posible regulador y tiene una sección de datos de salud del consumidor que cita el estado de Washington.
+- Josip Markovic, el desarrollador de Pajdo, revisó el borrador de esta reseña el 26 de octubre de 2026 y envió la nota siguiente. Se presenta como palabras del propio desarrollador, no como valoración editorial independiente de PromptQuorum. Las secciones de versiones, alternativas y fuentes añadidas
+- **Corredores y ciclistas principiantes que quieren planes basados en la recuperación.** Los planes de carrera y las sugerencias de entrenamiento son funciones Pro; los planes de iniciación para caminar a correr y para montar en bici son gratuitos según las notas de la versión.
+- Lo que PromptQuorum no pudo verificar
+- **Historial.** La app se lanzó en octubre de 2026, las fichas del App Store de EE. UU., Alemania, Japón y Corea no mostraban valoraciones el 22 de diciembre de 2026 y no se da ningún compromiso de soporte.
+- ¿Qué idiomas admite y hay versión en español?
+- El sitio web y la ficha nombran 17 idiomas, entre ellos español, inglés, alemán, francés, portugués, japonés, coreano y chino; la app sigue el idioma configurado en el iPhone. La ficha española se llama «App Hábitos y fitness: Pajdo» (8,99 €, 44,99 € y 79,99 €) y el sitio web existe en español en [g
+- ¿Pajdo se sigue actualizando?
+- Según el historial de versiones del App Store, leído el 22 de diciembre de 2026, sí: la versión 1.7 salió el 6 de diciembre de 2026, tras lanzamientos cada pocos días desde el 15 de octubre de 2026. PromptQuorum muestra una advertencia para las apps sin actualizar en más de tres meses; aquí no se ap
+- ¿En qué se diferencia Pajdo de Athlytic o Bevel?
+- Según el sitio web de Pajdo, las tres leen los mismos datos de Apple Health; Pajdo muestra un estado de ánimo en lugar de una puntuación y te deja preguntar por tus cifras en el iPhone. Según sus fichas del App Store, Athlytic y Bevel se centran en puntuaciones de recuperación y son de descarga grat
+- ¿Por qué se llama «App Hábitos y fitness: Pajdo» en el App Store?
+- Según las notas de la versión 1.5.1 (14 de noviembre de 2026), Pajdo tiene un nombre nuevo en el App Store para que quienes buscan un rastreador de salud y sueño lo encuentren, y todo funciona como antes. El título cambia según la tienda; en la de EE. UU. es «Fitness & Habit Tracker: Pajdo».
+- Pajdo es un compañero de Apple Health gratuito que, según su desarrollador, responde a tus preguntas en el iPhone mediante Apple Intelligence, con ocho estados de ánimo, gráficos detrás de cada hallazgo, planes guiados gratuitos y herramientas Pro para planificar entrenamientos. Se actualizó por últ
+- [Pajdo en el App Store](https://apps.apple.com/es/app/h%C3%A1bitos-y-fitness-pajdo/id6811650058) — precio, historial de versiones, notas de versión, requisitos, clasificación por edad, etiqueta de privacidad y compras dentro de la app, leídos el 22 de diciembre de 2026.
+- [Sitio web de Pajdo](https://get-pajdo.app/es/) — funciones, planes, afirmaciones sobre IA y privacidad e idiomas, leídos el 22 de diciembre de 2026.
+- [Política de privacidad de Pajdo](https://get-pajdo.app/es/privacy/) — operador, tratamiento de datos, analítica y conservación, con fecha del 29 de octubre de 2026, leída el 22 de diciembre de 2026.
+- [Página de prensa de Pajdo](https://get-pajdo.app/es/press/) — ubicación del desarrollador y kit de prensa, leídos el 22 de diciembre de 2026.
+- [Página de comparación de Pajdo](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — la comparación de siete apps del propio desarrollador (en inglés), leída el 22 de diciembre de 2026.
+- [Athlytic](https://apps.apple.com/es/app/athlytic-forma-y-recuperaci%C3%B3n/id1543571755) y [Bevel](https://apps.apple.com/es/app/bevel-coach-de-salud-ia/id6456176249) en el App Store — modelo de precio y funciones, leídos el 22 de diciembre de 2026.
+- [Apple Salud](https://www.apple.com/es/health/) — la descripción de Apple de la app Salud, leída el 22 de diciembre de 2026.
+- [IA local en el iPhone: guía](/es/power-local-llm/local-ai-on-iphone-guide) — qué puede y qué no puede hacer la IA local en un iPhone.
+- Avis sur Pajdo : compagnon Apple Health qui répond sur l\'iPhone
+- Avis sur Pajdo : compagnon Apple Health sur l\'iPhone
+- Pajdo est une application pour iPhone, iPad et Apple Watch qui lit les données d\'Apple Health et, selon son développeur, répond aux questions à leur sujet avec Apple Intelligence, sur l\'appareil. Elle est publiée sous le nom de vendeur Josip Markovic, le même développeur que [Castmates](/fr/power-
+- Avis sur Pajdo : appli gratuite iPhone et Apple Watch qui explique les données Apple Health et, selon son développeur, répond sur l\'appareil. Prix.
+- Avis sur Pajdo : un compagnon Apple Health gratuit et propriétaire pour iPhone et Apple Watch, mis à jour pour la dernière fois le 6 décembre 2026. Prix, vie privée, alternatives et points que les sources ne confirment pas.
+- **Pajdo est une appli gratuite pour iPhone et Apple Watch qui affiche les données Apple Health sous forme d\'une de huit humeurs et, selon son développeur, répond sur l\'appareil.** Elle est propriétaire, exige iOS 26 et a reçu sa dernière version le 6 décembre 2026 (App Store).
+- D\'après son site et sa politique de confidentialité, oui : les données de santé, les calculs et les réponses aux questions restent sur l\'appareil, sans compte. Des statistiques d\'usage facultatives, l\'état des achats et, si vous activez la synchronisation du calendrier, des entrées de calendrier
+- Gratuite sur l\'[App Store](https://apps.apple.com/fr/app/habitudes-sport-pajdo/id6811650058) pour iPhone, iPad et Apple Watch ; selon la fiche, iOS, iPadOS et watchOS 26.0 ou plus récent.
+- Dernière mise à jour le 6 décembre 2026 (version 1.7), d\'après l\'historique des versions de l\'App Store, lu le 22 décembre 2026.
+- Autres applis santé pour Apple Watch
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Pajdo est un compagnon Apple Health propriétaire pour iPhone et Apple Watch qui, selon son développeur, répond aux questions sur l\'appareil grâce à Apple Intelligence, sans compte et avec un niveau gratuit.
+- Développeur : Markovic Software, une entreprise individuelle en Croatie selon sa page presse, qui réalise aussi Castmates et Lyonesse ; pas de code source public.
+- Maintenance : première version le 13 octobre 2026 et version 1.7 le 6 décembre 2026, d\'après l\'historique des versions de l\'App Store lu le 22 décembre 2026, donc aucun avertissement de projet abandonné ne s\'applique.
+- Retours : les pages App Store des États-Unis, d\'Allemagne, du Japon et de Corée n\'affichaient aucune note le 22 décembre 2026, et PromptQuorum n\'a trouvé aucun avis indépendant.
+- Prérequis : iOS, iPadOS et watchOS 26.0 ou plus récent ; une Apple Watch est facultative mais ajoute les données de sommeil et de cœur.
+- Relecture du développeur : Josip Markovic, le développeur, a relu la première version de cette page le 26 octobre 2026 et a fourni une note (voir Le mot du développeur).
+- Cet avis s\'appuie sur la fiche App Store, le site du développeur, sa page presse et sa politique de confidentialité, lus le 22 décembre 2026. PromptQuorum n\'a ni installé, ni testé, ni mesuré l\'appli. Pajdo est une appli de bien-être et cet avis ne constitue pas un conseil médical.
+- [App Store](https://apps.apple.com/fr/app/habitudes-sport-pajdo/id6811650058) (iOS, iPadOS, watchOS 26.0 ou plus, 109,7 Mo)
+- [get-pajdo.app](https://get-pajdo.app/fr/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/fr/privacy/) (date : 29 octobre 2026)
+- [get-pajdo.app/privacy](https://get-pajdo.app/fr/privacy/#consumer-health-data) (section)
+- [get-pajdo.app/press](https://get-pajdo.app/fr/press/)
+- Version lue : 1.7, publiée le 6 décembre 2026 d\'après la fiche App Store lue le 22 décembre 2026 ; la première version date du 13 octobre 2026. La fiche indique aussi la compatibilité avec les Mac à puce Apple et l\'Apple Vision Pro. Les réponses IA exigent un appareil compatible avec Apple Intelli
+- **Pajdo se télécharge gratuitement, et Pajdo Pro se vend en abonnement mensuel ou annuel, ou en achat unique à vie.** La fiche indique qu\'il n\'y a pas d\'essai gratuit, car la version gratuite n\'a pas de limite de durée. Les prix ci-dessous viennent de l\'App Store français, lu le 22 décembre 202
+- Les 8 humeurs, 30 jours de tendances, 5 questions/semaine
+- Questions illimitées, historique, plans d\'entraînement
+- La boutique américaine affiche 7,99 $, 39,99 $ et 69,99 $ ; la boutique japonaise 1 300 ¥, 6 000 ¥ et 11 000 ¥ ; la boutique brésilienne R$ 49,90, R$ 249,90 et R$ 499,90 ; la boutique coréenne 12 000 ₩, 66 000 ₩ et 110 000 ₩. Les prix étaient les mêmes le 26 octobre 2026. Les abonnements se renouvel
+- L\'offre gratuite autorise 5 questions par semaine sur votre sommeil, votre cœur ou vos entraînements ; Pro supprime la limite. D\'après les notes des versions 1.3.7 et 1.5.2, les questions auxquelles vous répondez d\'un geste ne comptent pas parmi les gratuites.
+- Choisir un nouveau départ de 30 jours
+- Facultatif, depuis la version 1.7 : choisissez un objectif, comme bouger davantage ou mieux dormir. D\'après les notes de version, les jours se cochent depuis Apple Health, un jour de repos par semaine est permis et des trophées arrivent à 7, 14, 21 et 30 jours.
+- **Chaque point ci-dessous vient de la fiche App Store et de ses notes de version, du site ou de la politique de confidentialité, lus le 22 décembre 2026.**
+- **Conversation et mémoire.** D\'après les notes de la version 1.5.2 (19 novembre 2026), avec Apple Intelligence Pajdo se souvient de la conversation du jour et propose une vue « What I know about you ».
+- **Plans d\'accompagnement.** D\'après les notes de version : Walk to run (gratuit, 9 semaines), Get into riding (gratuit, 8 semaines de 3 sorties), un nouveau départ de 30 jours (gratuit, depuis la 1.7), des plans de course issus d\'un entretien avec un coach de course et, en Pro, des sorties vélo d
+- **Outils Pro.** Des plans d\'entraînement qui s\'adaptent au sommeil et à la HRV et peuvent être envoyés à l\'Apple Watch, des plans de course du 5 km au marathon, des tests de deux semaines comme un couvre-feu de la caféine, des corrélations, la charge d\'entraînement, un journal qui s\'étiquette s
+- **L\'historique des versions de l\'App Store compte 18 publications entre le 15 octobre et le 6 décembre 2026, et la version 1.7 est la plus récente.** Le tableau résume les notes de version lues le 22 décembre 2026 ; c\'est le développeur qui les rédige, et PromptQuorum n\'a pas testé les changemen
+- Nouveau départ gratuit de 30 jours, jour de repos, trophées
+- Conversation ; mémoire du jour ; « What I know about you »
+- Nom sur l\'App Store américain : Fitness & Habit Tracker
+- Entretien de coach pour plans de course, bilan hebdomadaire
+- Vélo : sorties, records, plans de 8 semaines et d\'événement
+- Pajdo\'s lab : tests Pro de deux semaines, ex. caféine
+- Walk to run (gratuit, 9 semaines), questions de suivi
+- Pauses respiration, plan de course allégé, note de sommeil
+- Les notes des versions 1.5.2 et 1.7 se terminent par « As always, it all stays on your device. » C\'est une déclaration du développeur ; ce qui, selon la politique, quitte le téléphone figure dans Vie privée et usage du réseau.
+- Autres applis santé pour Apple Watch
+- **Pajdo est l\'une des nombreuses applis qui lisent les mêmes données Apple Health ; la différence tient à la présentation et à l\'endroit où l\'on répond aux questions.** Le site de Pajdo dit la même chose d\'Athlytic et de Bevel : « They all read the same Apple Health data. Pajdo turns it into a m
+- Le développeur publie aussi une [comparaison de sept applis](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) et écrit « We make Pajdo, so we\'re not neutral. » PromptQuorum n\'a trouvé aucun avis indépendant ni comparaison en conditions réelles de Pajdo lors de recherches en anglais, coré
+- Gratuite ; Pro par abonnement ou à vie
+- Humeurs ; réponses sur l\'iPhone, selon le développeur
+- [Athlytic](https://apps.apple.com/fr/app/athlytic-forme-r%C3%A9cup%C3%A9ration/id1543571755)
+- Téléchargement gratuit ; abonnement Pro
+- Récupération et effort ; questions via Apple Intelligence
+- [Bevel](https://apps.apple.com/fr/app/bevel-coach-sant%C3%A9-ia/id6456176249)
+- Téléchargement gratuit ; abonnement Pro
+- Scores récupération, sommeil, effort, stress, nutrition
+- [Appli Santé d\'Apple](https://www.apple.com/fr/health/)
+- Préinstallée sur l\'iPhone
+- Scores de forme et de sommeil, selon la page Santé d\'Apple
+- **La politique de confidentialité, datée du 29 octobre 2026, dit que les données de santé ne quittent jamais le téléphone et qu\'aucune de vos données ne va « chez nous, chez un service d\'analyse, dans iCloud ni vers un service d\'IA dans le cloud ».** Elle ajoute que l\'IA qui répond à vos questio
+- Ce qui quitte le téléphone est limité. Les analyses d\'usage vont à Mixpanel, stockées dans l\'UE, uniquement avec votre consentement, sous un identifiant aléatoire et sans valeurs de santé ni texte du journal, et sont supprimées après deux ans. RevenueCat reçoit l\'état des achats et un identifiant
+- La politique énumère quelques lectures et exceptions : puissance et FTP en vélo, jours de règles pour la prise en compte du cycle, une importation facultative d\'un export Apple Health et une fonction facultative « Runs in my calendar », où la synchronisation avec le calendrier iCloud ou Google fait
+- La politique renvoie à l\'autorité croate de protection des données AZOP comme régulateur possible et comporte une section sur les données de santé grand public qui cite l\'État de Washington.
+- Josip Markovic, le développeur de Pajdo, a relu le projet de cet avis le 26 octobre 2026 et envoyé la note ci-dessous. Elle est présentée comme les propres mots du développeur, et non comme l’évaluation éditoriale indépendante de PromptQuorum. Les sections sur les versions, les alternatives et les s
+- **Les coureurs et les cyclistes débutants qui veulent des plans fondés sur la récupération.** Les plans de course et les suggestions d\'entraînement sont des fonctions Pro ; les plans de départ pour passer de la marche à la course et pour se mettre au vélo sont gratuits d\'après les notes de version
+- Ce que PromptQuorum n\'a pas pu vérifier
+- **Antécédents.** L\'appli est sortie en octobre 2026, les pages App Store des États-Unis, d\'Allemagne, du Japon et de Corée n\'affichaient aucune note le 22 décembre 2026 et aucun engagement de support n\'est donné.
+- Quelles langues sont prises en charge, et Pajdo existe-t-elle en français ?
+- Le site et la fiche citent 17 langues, dont le français, l\'anglais, l\'allemand, l\'espagnol, le portugais, le japonais, le coréen et le chinois ; l\'appli suit la langue réglée sur l\'iPhone. La fiche française s\'appelle « App Habitudes & sport : Pajdo » (8,99 €, 44,99 € et 79,99 €) et le site ex
+- Pajdo est-elle encore mise à jour ?
+- D\'après l\'historique des versions de l\'App Store lu le 22 décembre 2026, oui : la version 1.7 est sortie le 6 décembre 2026, après des publications tous les quelques jours depuis le 15 octobre 2026. PromptQuorum affiche un avertissement pour les applis sans mise à jour depuis plus de trois mois ;
+- En quoi Pajdo diffère-t-elle d\'Athlytic ou de Bevel ?
+- Selon le site de Pajdo, les trois lisent les mêmes données Apple Health ; Pajdo affiche une humeur plutôt qu\'un score et vous laisse poser des questions sur vos chiffres sur l\'iPhone. Selon leurs fiches App Store, Athlytic et Bevel misent sur des scores de récupération et se téléchargent gratuitem
+- Pourquoi s\'appelle-t-elle « App Habitudes & sport : Pajdo » sur l\'App Store ?
+- D\'après les notes de la version 1.5.1 (14 novembre 2026), Pajdo a un nouveau nom sur l\'App Store pour que ceux qui cherchent un suivi de santé et de sommeil la trouvent, et tout fonctionne comme avant. Le titre varie selon la boutique ; sur la boutique américaine, c\'est « Fitness & Habit Tracker:
+- Pajdo est un compagnon Apple Health gratuit qui, selon son développeur, répond aux questions sur l\'iPhone grâce à Apple Intelligence, avec huit humeurs, des graphiques derrière chaque conclusion, des plans d\'accompagnement gratuits et des outils Pro pour planifier ses entraînements. Elle a été mis
+- [Pajdo sur l\'App Store](https://apps.apple.com/fr/app/habitudes-sport-pajdo/id6811650058) — prix, historique des versions, notes de version, prérequis, classification d\'âge, étiquette de confidentialité et achats intégrés, lus le 22 décembre 2026.
+- [Site web de Pajdo](https://get-pajdo.app/fr/) — fonctions, offres, affirmations sur l\'IA et la vie privée, et langues, lus le 22 décembre 2026.
+- [Politique de confidentialité de Pajdo](https://get-pajdo.app/fr/privacy/) — exploitant, traitement des données, analyses et conservation, datée du 29 octobre 2026, lue le 22 décembre 2026.
+- [Page presse de Pajdo](https://get-pajdo.app/fr/press/) — localisation du développeur et kit presse, lus le 22 décembre 2026.
+- [Page de comparaison de Pajdo](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — la comparaison de sept applis par le développeur lui-même (en anglais), lue le 22 décembre 2026.
+- [Athlytic](https://apps.apple.com/fr/app/athlytic-forme-r%C3%A9cup%C3%A9ration/id1543571755) et [Bevel](https://apps.apple.com/fr/app/bevel-coach-sant%C3%A9-ia/id6456176249) sur l\'App Store — modèle de prix et fonctions, lus le 22 décembre 2026.
+- [Apple Santé](https://www.apple.com/fr/health/) — la description de l\'appli Santé par Apple, lue le 22 décembre 2026.
+- [IA locale sur iPhone : le guide](/fr/power-local-llm/local-ai-on-iphone-guide) — ce que l\'IA locale peut et ne peut pas faire sur un iPhone.
+- Pajdoは、Apple Healthのデータを読み取り、開発者によれば端末上のApple Intelligenceでそのデータに関する質問に答える、iPhone・iPad・Apple Watch向けのアプリです。App Storeでは販売元名Josip Markovicで掲載されており、[Castmates](/ja/power-local-llm/castmates-review)や[Lyonesse](/ja/power-local-llm/lyonesse-review)と同じ開発者です。日本のApp Storeでの名称は「習慣トラッカー・フィットネス: Pajdo」です。初回リリース
+- Pajdoレビュー：Apple Healthのデータを解説し、開発者によれば端末上で質問に答える無料のiPhone・Apple Watchアプリ。更新履歴、料金、プライバシーを整理します。
+- Pajdoレビュー：無料でクローズドソースのApple Healthコンパニオン（iPhone・Apple Watch向け）、最終更新は2026年12月6日。料金、プライバシー、類似アプリ、情報源が確認していない点。
+- **Pajdoは、Apple Healthのデータを8つのムードの1つとして表示し、開発者によれば端末上で質問に答える、無料のiPhone・Apple Watch向けアプリです。** クローズドソースでiOS 26が必要で、App Storeによると最終更新は2026年12月6日です。
+- 公式サイトとプライバシーポリシーによれば、そのとおりです。健康データ、計算、質問への回答は端末上にとどまり、アカウントは不要です。端末の外に出うるのは、任意の利用統計、購入状況、そしてカレンダー同期をオンにした場合のカレンダーの項目です。アプリはクローズドソースのため、開発者以外にはコードでこれを確認できません。
+- [App Store](https://apps.apple.com/jp/app/%E7%BF%92%E6%85%A3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC-%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9-pajdo/id6811650058)でiPhone・iPad・Apple Watch向けに無料。掲載情報ではiOS／iPadOS／watchOS 26.0以降が必要です。
+- 最終更新は2026年12月6日（バージョン1.7）。2026年12月22日に読み取ったApp Storeのバージョン履歴によります。
+- Pajdoは、iPhoneとApple Watch向けのクローズドソースのApple Healthコンパニオンで、開発者によれば質問への回答はApple Intelligenceによって端末上で動作し、アカウント不要で無料枠があります。
+- 開発者：プレスページによればクロアチアの個人事業者Markovic Softwareで、CastmatesとLyonesseも手がけています。ソースコードは公開されていません。
+- 保守状況：初回リリースは2026年10月13日で、2026年12月22日に読み取ったApp Storeのバージョン履歴ではバージョン1.7が2026年12月6日に出ているため、放置プロジェクトの警告は該当しません。
+- 利用実績：2026年12月22日時点で、米国・ドイツ・日本・韓国のApp Storeページには評価がなく、PromptQuorumは独立したレビューも見つけられませんでした。
+- 要件：iOS／iPadOS／watchOS 26.0以降。Apple Watchは必須ではありませんが、睡眠と心拍のデータが加わります。
+- 言語：アプリはiPhoneの言語に従い、日本語を含む17言語に対応します。当サイトの9言語のうち8言語が含まれます（アラビア語は含まれません）。
+- 開発者によるレビュー：開発者のJosip Markovic氏が2026年10月26日にこのページの初版を確認し、一言コメントを寄せました（「開発者より」を参照）。
+- 本レビューは、2026年12月22日に読み取ったApp Storeの掲載情報、開発者の公式サイト、プレスページ、プライバシーポリシーに基づいています。PromptQuorumはアプリをインストールしておらず、テストも計測もしていません。Pajdoは健康を気づかうためのアプリであり、本レビューは医療上の助言ではありません。
+- [App Store](https://apps.apple.com/jp/app/%E7%BF%92%E6%85%A3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC-%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9-pajdo/id6811650058)（iOS／iPadOS／watchOS 26.0以降、109.7 MB）
+- [get-pajdo.app](https://get-pajdo.app/ja/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/ja/privacy/)（記載日：2026年10月29日）
+- [get-pajdo.app/privacy](https://get-pajdo.app/ja/privacy/#consumer-health-data)（該当の節）
+- [get-pajdo.app/press](https://get-pajdo.app/ja/press/)
+- 読み取ったバージョン：1.7。2026年12月22日に読み取ったApp Storeの掲載情報では2026年12月6日にリリースされており、初回リリースは2026年10月13日です。掲載情報はAppleシリコン搭載のMacとApple Vision Proにも対応としています。AIによる回答にはApple Intelligenceに対応した端末が必要で、それ以外の端末では、公式サイトによればPajdoはあらかじめ用意された返答を使います。
+- **Pajdoは無料でダウンロードでき、Pajdo Proは月額・年額のサブスクリプションか、買い切りの永久版として販売されています。** 掲載情報によれば、無料版に期限がないため無料トライアルはありません。以下の価格は2026年12月22日に読み取った日本のApp Storeのもので、ストアによって異なります。
+- 米国ストアでは$7.99、$39.99、$69.99です。ドイツ、スペイン、フランスのストアでは€8,99、€44,99、€79,99、ブラジルのストアではR$ 49,90、R$ 249,90、R$ 499,90、韓国のストアでは₩12,000、₩66,000、₩110,000です。価格は2026年10月26日と同じでした。サブスクリプションは、Appleアカウントで解約するまで更新されます。
+- 無料プランでは、睡眠、心拍、ワークアウトについて週5回まで質問できます。Proでは上限がなくなります。バージョン1.3.7と1.5.2のリリースノートによれば、タップで答える質問は無料の回数に数えられません。
+- 任意で、バージョン1.7から利用できます。もっと体を動かす、よく眠るなど目標を選びます。リリースノートによれば、日数はApple Healthから自動でチェックされ、週に1回の休みパスが使え、7日・14日・21日・30日でトロフィーが贈られます。
+- **以下の項目はすべて、App Storeの掲載情報とリリースノート、公式サイト、またはプライバシーポリシーに基づいています。2026年12月22日に読み取った内容です。**
+- **雑談と記憶。** バージョン1.5.2（2026年11月19日）のリリースノートによれば、Apple Intelligenceを使うとPajdoはその日の会話を覚え、「What I know about you」の画面を表示します。
+- **コーチングプラン。** リリースノートによれば、Walk to run（無料、9週間）、Get into riding（無料、週3回のライドを8週間）、30日間のフレッシュスタート（無料、1.7から）、ランニングコーチの質問から作るレース計画、Proでは50km・100km・160kmのイベントライドがあります。
+- **Proの機能。** 睡眠とHRVに合わせて調整され、Apple Watchに送れるワークアウト計画、5Kからマラソンまでのレース計画、カフェイン制限のような2週間のテスト、相関、トレーニング負荷、自動でタグ付けされるジャーナル、トレンド・症状・服薬・検査結果を含む診察用のPDFレポートがあります。
+- **App Storeのバージョン履歴には2026年10月15日から12月6日までに18回のリリースがあり、バージョン1.7が最新です。** 表は2026年12月22日に読み取ったリリースノートの要約です。リリースノートは開発者が書いたもので、PromptQuorumは変更点を試していません。
+- 無料の30日間フレッシュスタート、休みパス、トロフィー
+- 雑談、その日の記憶、「What I know about you」
+- 米国App Storeの名称をFitness & Habit Trackerに変更
+- Pajdo\'s lab：Proの2週間テスト（例：カフェイン）
+- Walk to run（無料、9週間）、追加の質問
+- バージョン1.5.2と1.7のリリースノートは「As always, it all stays on your device.」で終わっています。これは開発者の説明です。ポリシーによれば何が端末の外に出るかは、「プライバシーとネットワーク利用」を参照してください。
+- **Pajdoは同じApple Healthのデータを読む複数のアプリの1つで、違いは見せ方と質問に答える場所にあります。** Pajdoの公式サイトはAthlyticとBevelについて同じことを述べています。「They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, opens the chart behind every reason and lets you ask about your numbers on your iPhone.」
+- 開発者は[7つのアプリの比較](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/)も公開しており、「We make Pajdo, so we\'re not neutral.」と書いています。PromptQuorumは2026年12月22日に英語・韓国語・日本語・ドイツ語で検索しましたが、Pajdoの独立したレビューや実機での比較は見つかりませんでした。そのため、下の表はその日に読み取った掲載情報だけに基づいています。
+- [Athlytic](https://apps.apple.com/jp/app/athlytic-fitness-recovery/id1543571755)
+- 回復・負荷スコア、Apple Intelligenceで質問
+- [Bevel](https://apps.apple.com/jp/app/bevel-ai%E3%83%98%E3%83%AB%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%81/id6456176249)
+- [Appleのヘルスケアアプリ](https://www.apple.com/jp/health/)
+- コンディションと睡眠のスコア（Appleのページより）
+- **2026年10月29日付のプライバシーポリシーは、健康データが端末の外に出ることはなく、あなたのデータは「当社にも、分析にも、iCloudにも、クラウド上のAIサービスにも」送られないと述べています。** さらに、質問に答えるAIも端末上で動くこと、健康データとPajdoが学習した内容はiCloudやデバイスのバックアップに含まれず、新しいiPhoneでは最初からやり直しになること、iPhoneとApple Watchは暗号化された形でデータをやり取りすることも記されています。
+- 端末の外に出るものは限られています。利用分析は、同意した場合にのみ、ランダムなIDで、健康の数値やジャーナルの文章を含まない形でMixpanel（EUで保管）に送られ、2年後に削除されます。RevenueCatは購入状況と匿名のIDを受け取り、決済はApple、公式サイトのホスティングはVercelが担います。利用統計を共有してフィードバックを送る場合は、メールアドレス、電話番号、その他の数字が事前に除かれるとポリシーは述べています。設定の「Delete all data」で端末上のデータが削除されます。
+- ポリシーには、読み取りや例外もいくつか挙げられています。サイクリングのパワーとFTP、周期の把握のための生理日、Apple Healthのエクスポートの任意の取り込み、そして任意の「Runs in my calendar」機能です。この機能では、iCloudまたはGoogleのカレンダー同期により項目が端末の外に出ます。App Storeのプライバシーラベルは「ユーザに関連付けられないデータ」で、分析のためのデバイスIDと製品の操作データが挙げられていますが、このラベルは開発者の自己申告です。
+- ポリシーは、クロアチアのデータ保護当局AZOPを規制当局の可能性として挙げ、ワシントン州を引用した消費者健康データの節を設けています。
+- Pajdoの開発者であるJosip Markovic氏が、2026年10月26日にこのレビューの草稿を確認し、以下の一言コメントを寄せました。これは開発者自身の言葉として掲載するもので、PromptQuorumの独立した編集上の評価ではありません。2026年12月22日に追加したバージョン、類似アプリ、情報源の節は、この確認の対象ではありません。開発者はさらに、健康データは開発者にも、iCloudにも、クラウド上のAIサービスにも送られず、iPhoneの外に出ることはないと述べています。アプリはクローズドソースのため、PromptQuorumはコードでこれを確認できませんでした。
+- **回復状況に基づく計画がほしいランナーや、これから自転車を始める人。** レース計画とワークアウトの提案はProの機能で、ウォーキングからランニングへ、自転車の入門プランはリリースノートによれば無料です。
+- **実績。** アプリの初回リリースは2026年10月で、2026年12月22日に読み取った米国・ドイツ・日本・韓国のApp Storeページには評価がなく、サポートの約束もありません。
+- はい。公式サイトと掲載情報には日本語を含む17言語が挙げられ、英語、ドイツ語、フランス語、スペイン語、ポルトガル語、韓国語、中国語も含まれます。アプリはiPhoneに設定した言語に従います。日本のApp Storeでの名称は「習慣トラッカー・フィットネス: Pajdo」で、価格は月額¥1,300、年額¥6,000、買い切り¥11,000です。公式サイトは[get-pajdo.app/ja](https://get-pajdo.app/ja/)で日本語でも読めます。アラビア語は含まれていません。
+- 2026年12月22日に読み取ったApp Storeのバージョン履歴によれば、はい。バージョン1.7が2026年12月6日にリリースされ、2026年10月15日以降は数日おきにリリースが続いています。PromptQuorumは3か月以上更新のないアプリに警告を表示しますが、ここには該当しません。
+- PajdoはAthlyticやBevelとどう違いますか？
+- Pajdoの公式サイトによれば、3つとも同じApple Healthのデータを読みます。Pajdoはスコアではなくムードで表示し、数値についてiPhone上で質問できます。App Storeの掲載情報によれば、AthlyticとBevelは回復スコアが中心で、無料でダウンロードでき、Pro購読があります。PromptQuorumは実機で比較していません。
+- なぜApp Storeで「習慣トラッカー・フィットネス: Pajdo」という名前なのですか？
+- バージョン1.5.1（2026年11月14日）のリリースノートによれば、ヘルスと睡眠のトラッカーを探す人が見つけやすいよう、PajdoのApp Storeでの名前が変わりました。使い方は以前と同じとのことです。名称はストアごとに異なり、米国ストアでは「Fitness & Habit Tracker: Pajdo」です。
+- Pajdoは、開発者によれば質問への回答がApple IntelligenceによってiPhone上で動く無料のApple Healthコンパニオンで、8つのムード、すべての結果の裏にあるグラフ、無料のコーチングプラン、ワークアウト計画のためのPro機能を備えています。最終更新は2026年12月6日で、リリースが続いているため、放置プロジェクトの警告は該当しません。一方で、クローズドソースで新しく、2026年12月22日に読み取ったApp Storeページでは評価がなく、iOS 26が必要で、端末上で動作するという主張は確認できません。自分の数値を説明してほしく、新しくてクローズドなアプリを受
+- [App StoreのPajdo](https://apps.apple.com/jp/app/%E7%BF%92%E6%85%A3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC-%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9-pajdo/id6811650058) — 価格、バージョン履歴、リリースノート、要件、年齢区分、プライバシーラベル、アプリ内課金。2026年12月22日に読み取った。
+- [Pajdo公式サイト](https://get-pajdo.app/ja/) — 機能、プラン、AIとプライバシーに関する主張、対応言語。2026年12月22日に読み取った。
+- [Pajdoプライバシーポリシー](https://get-pajdo.app/ja/privacy/) — 運営者、データの扱い、分析、保持期間。記載日は2026年10月29日、2026年12月22日に読み取った。
+- [Pajdoプレスページ](https://get-pajdo.app/ja/press/) — 開発者の所在地とプレスキット。2026年12月22日に読み取った。
+- [Pajdo比較ページ](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — 開発者自身による7つのアプリの比較（英語）。2026年12月22日に読み取った。
+- App Storeの[Athlytic](https://apps.apple.com/jp/app/athlytic-fitness-recovery/id1543571755)と[Bevel](https://apps.apple.com/jp/app/bevel-ai%E3%83%98%E3%83%AB%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%81/id6456176249) — 料金モデルと機能。2026年12月22日に読み取った。
+- [Appleのヘルスケア](https://www.apple.com/jp/health/) — Appleによるヘルスケアアプリの説明。2026年12月22日に読み取った。
+- [iPhoneで使うローカルAIガイド](/ja/power-local-llm/local-ai-on-iphone-guide) — iPhoneのローカルAIにできることとできないこと。
+- O Pajdo é um app para iPhone, iPad e Apple Watch que lê os dados do Apple Health e, segundo o desenvolvedor, responde a perguntas sobre eles com a Apple Intelligence no aparelho. Está listado com o nome de vendedor Josip Markovic, o mesmo desenvolvedor do [Castmates](/pt/power-local-llm/castmates-re
+- Análise do Pajdo: app grátis para iPhone e Apple Watch que explica dados do Apple Health e, segundo o desenvolvedor, responde no aparelho. Preços.
+- Análise do Pajdo: um companheiro do Apple Health gratuito e de código fechado para iPhone e Apple Watch, atualizado pela última vez em 6 de dezembro de 2026. Preços, privacidade, alternativas e o que as fontes não confirmam.
+- **O Pajdo é um app gratuito para iPhone e Apple Watch que mostra dados do Apple Health como um de oito humores e, segundo o desenvolvedor, responde no aparelho.** É de código fechado, exige iOS 26 e foi atualizado em 6 de dezembro de 2026 (App Store).
+- Segundo o site e a política de privacidade, sim: os dados de saúde, os cálculos e as respostas às perguntas ficam no aparelho, sem conta. Estatísticas de uso opcionais, o status da compra e, se você ativar a sincronização do calendário, entradas do calendário podem sair. Ninguém fora do desenvolvedo
+- Gratuito na [App Store](https://apps.apple.com/br/app/h%C3%A1bitos-e-fitness-pajdo/id6811650058) para iPhone, iPad e Apple Watch; segundo a página, exige iOS, iPadOS e watchOS 26.0 ou posterior.
+- Última atualização em 6 de dezembro de 2026 (versão 1.7), segundo o histórico de versões da App Store lido em 22 de dezembro de 2026.
+- Outros apps de saúde para Apple Watch
+- O que a PromptQuorum não conseguiu verificar
+- O Pajdo é um companheiro do Apple Health de código fechado para iPhone e Apple Watch que, segundo o desenvolvedor, executa as respostas às suas perguntas no aparelho por meio da Apple Intelligence, sem conta e com um nível gratuito.
+- Desenvolvedor: a Markovic Software, um negócio de profissional autônomo na Croácia, segundo a página de imprensa, que também faz o Castmates e o Lyonesse; sem código-fonte público.
+- Manutenção: primeiro lançamento em 13 de outubro de 2026 e versão 1.7 em 6 de dezembro de 2026, segundo o histórico de versões da App Store lido em 22 de dezembro de 2026, então nenhum aviso de projeto abandonado se aplica.
+- Histórico: as páginas da App Store dos EUA, da Alemanha, do Japão e da Coreia não mostravam avaliações em 22 de dezembro de 2026, e a PromptQuorum não encontrou nenhuma análise independente.
+- Requisitos: iOS, iPadOS e watchOS 26.0 ou posterior; um Apple Watch é opcional, mas acrescenta dados de sono e de coração.
+- Revisão do desenvolvedor: Josip Markovic, o desenvolvedor, revisou a primeira versão desta página em 26 de outubro de 2026 e enviou uma nota (veja A palavra do desenvolvedor).
+- Esta análise se baseia na página da App Store, no site, na página de imprensa e na política de privacidade do desenvolvedor, lidos em 22 de dezembro de 2026. A PromptQuorum não instalou, testou nem mediu o app. O Pajdo é um app de bem-estar e esta análise não é aconselhamento médico.
+- [App Store](https://apps.apple.com/br/app/h%C3%A1bitos-e-fitness-pajdo/id6811650058) (iOS, iPadOS, watchOS 26.0 ou posterior, 109,7 MB)
+- [get-pajdo.app](https://get-pajdo.app/pt/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/pt/privacy/) (data: 29 de outubro de 2026)
+- [get-pajdo.app/privacy](https://get-pajdo.app/pt/privacy/#consumer-health-data) (seção)
+- [get-pajdo.app/press](https://get-pajdo.app/pt/press/)
+- Versão lida: 1.7, lançada em 6 de dezembro de 2026 segundo a página da App Store lida em 22 de dezembro de 2026; o primeiro lançamento foi em 13 de outubro de 2026. A página também indica compatibilidade com Macs com chip Apple e com o Apple Vision Pro. As respostas de IA exigem um aparelho compatív
+- **O Pajdo é gratuito para baixar, e o Pajdo Pro é vendido como assinatura mensal ou anual ou como compra única vitalícia.** A página diz que não há teste gratuito porque a versão gratuita não tem limite de tempo. Os preços abaixo são da App Store do Brasil, lida em 22 de dezembro de 2026, e variam c
+- A loja dos EUA mostra US$ 7,99, US$ 39,99 e US$ 69,99; as da Alemanha, da Espanha e da França, € 8,99, € 44,99 e € 79,99; a do Japão, ¥ 1.300, ¥ 6.000 e ¥ 11.000; a da Coreia, ₩ 12.000, ₩ 66.000 e ₩ 110.000. Os preços eram os mesmos em 26 de outubro de 2026. As assinaturas renovam até você cancelar 
+- O plano gratuito permite 5 perguntas por semana sobre seu sono, seu coração ou seus treinos; o Pro remove o limite. Segundo as notas das versões 1.3.7 e 1.5.2, as perguntas que você responde com um toque não gastam as gratuitas.
+- Escolha um recomeço de 30 dias
+- Opcional, a partir da versão 1.7: escolha uma meta, como se mexer mais ou dormir melhor. Segundo as notas da versão, os dias são marcados a partir do Apple Health, há um passe de descanso por semana e troféus aos 7, 14, 21 e 30 dias.
+- **Cada item abaixo vem da página da App Store e de suas notas de versão, do site ou da política de privacidade, lidos em 22 de dezembro de 2026.**
+- **Conversa e memória.** Segundo as notas da versão 1.5.2 (19 de novembro de 2026), com a Apple Intelligence o Pajdo lembra a conversa do dia e mostra uma tela "What I know about you".
+- **Planos de treino guiado.** Segundo as notas da versão: Walk to run (grátis, 9 semanas), Get into riding (grátis, 8 semanas de 3 pedaladas), um recomeço de 30 dias (grátis, desde a 1.7), planos de corrida a partir de uma entrevista com um treinador e, no Pro, pedaladas de evento de 50, 100 ou 160 k
+- **Ferramentas Pro.** Planos de treino que se adaptam ao sono e à HRV e podem ser enviados ao Apple Watch, planos de corrida de 5K a maratona, testes de duas semanas como um toque de recolher da cafeína, correlações, carga de treino, um diário que se etiqueta sozinho e um relatório em PDF para consul
+- **O histórico de versões da App Store lista 18 lançamentos entre 15 de outubro e 6 de dezembro de 2026, e a versão 1.7 é a mais recente.** A tabela resume as notas de versão lidas em 22 de dezembro de 2026; quem as escreve é o desenvolvedor, e a PromptQuorum não testou as mudanças.
+- Recomeço grátis de 30 dias, passe de descanso, troféus
+- Conversa; memória do dia; "What I know about you"
+- Nome na loja dos EUA: Fitness & Habit Tracker
+- Entrevista de corrida para planos, check-in semanal
+- Ciclismo: pedaladas, recordes, planos de 8 semanas
+- Pajdo\'s lab: testes Pro de duas semanas, ex. cafeína
+- Walk to run (grátis, 9 semanas), perguntas de acompanhamento
+- Pausas de respiração, plano de corrida leve, avaliar o sono
+- As notas das versões 1.5.2 e 1.7 terminam com "As always, it all stays on your device." Essa é uma afirmação do desenvolvedor; o que, segundo a política, sai do celular está em Privacidade e uso de rede.
+- Outros apps de saúde para Apple Watch
+- **O Pajdo é um dos vários apps que leem os mesmos dados do Apple Health, então a diferença está na apresentação e em onde as perguntas são respondidas.** O site do Pajdo diz o mesmo sobre o Athlytic e o Bevel: "They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, 
+- O desenvolvedor também publica uma [comparação de sete apps](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) e escreve "We make Pajdo, so we\'re not neutral." A PromptQuorum não encontrou nenhuma análise independente nem comparação prática do Pajdo em buscas em inglês, coreano, japonês e 
+- Grátis; Pro por assinatura ou vitalício
+- Humores; respostas no iPhone, segundo o desenvolvedor
+- [Athlytic](https://apps.apple.com/br/app/athlytic-fitness-recovery/id1543571755)
+- Download grátis; assinatura Pro
+- Recuperação e esforço; perguntas com Apple Intelligence
+- [Bevel](https://apps.apple.com/br/app/bevel-coach-de-sa%C3%BAde-ia/id6456176249)
+- Download grátis; assinatura Pro
+- Notas de recuperação, sono, esforço, estresse, nutrição
+- [App Saúde da Apple](https://www.apple.com/br/health/)
+- Notas de prontidão e sono, segundo a página da Apple
+- **A política de privacidade, com data de 29 de outubro de 2026, diz que os dados de saúde nunca saem do celular e que nenhum dos seus dados vai "para nós, para análises, para o iCloud ou para um serviço de IA na nuvem".** Acrescenta que a IA que responde às suas perguntas também roda no seu aparelho
+- O que sai do celular é limitado. A análise de uso vai para o Mixpanel, armazenada na UE, apenas se você consentir, com um ID aleatório e sem valores de saúde nem texto do diário, e é apagada após dois anos. A RevenueCat recebe o status da compra e um ID anônimo, a Apple processa os pagamentos e a Ve
+- A política lista algumas leituras e exceções: potência e FTP no ciclismo, dias de menstruação para a percepção do ciclo, uma importação opcional de uma exportação do Apple Health e um recurso opcional "Runs in my calendar", em que a sincronização com o calendário do iCloud ou do Google tira entradas
+- A política aponta a autoridade croata de proteção de dados AZOP como possível reguladora e tem uma seção sobre dados de saúde do consumidor que cita o estado de Washington.
+- Josip Markovic, o desenvolvedor do Pajdo, revisou o rascunho desta análise em 26 de outubro de 2026 e enviou a nota abaixo. Ela é apresentada como palavras do próprio desenvolvedor, não como avaliação editorial independente da PromptQuorum. As seções de versões, alternativas e fontes acrescentadas e
+- **Corredores e ciclistas iniciantes que querem planos baseados na recuperação.** Os planos de corrida e as sugestões de treino são recursos Pro; os planos de iniciação para caminhar e correr e para pedalar são gratuitos, segundo as notas da versão.
+- O que a PromptQuorum não conseguiu verificar
+- **Histórico.** O app foi lançado em outubro de 2026, as páginas da App Store dos EUA, da Alemanha, do Japão e da Coreia não mostravam avaliações em 22 de dezembro de 2026 e não há nenhum compromisso de suporte.
+- Quais idiomas ele suporta e existe em português?
+- O site e a página nomeiam 17 idiomas, entre eles português, inglês, alemão, francês, espanhol, japonês, coreano e chinês; o app segue o idioma definido no iPhone. A página brasileira chama-se "App Hábitos e fitness: Pajdo" (R$ 49,90, R$ 249,90 e R$ 499,90) e o site existe em português em [get-pajdo.
+- O Pajdo ainda recebe atualizações?
+- Segundo o histórico de versões da App Store, lido em 22 de dezembro de 2026, sim: a versão 1.7 saiu em 6 de dezembro de 2026, depois de lançamentos a cada poucos dias desde 15 de outubro de 2026. A PromptQuorum mostra um aviso para apps sem atualização há mais de três meses; aqui ele não se aplica.
+- Como o Pajdo se diferencia do Athlytic ou do Bevel?
+- Segundo o site do Pajdo, os três leem os mesmos dados do Apple Health; o Pajdo mostra um humor em vez de uma nota e deixa você perguntar sobre seus números no iPhone. Segundo as páginas da App Store, o Athlytic e o Bevel giram em torno de notas de recuperação e são de download gratuito com assinatur
+- Por que se chama "App Hábitos e fitness: Pajdo" na App Store?
+- Segundo as notas da versão 1.5.1 (14 de novembro de 2026), o Pajdo ganhou um novo nome na App Store para que quem procura um monitor de saúde e sono o encontre, e tudo funciona como antes. O título varia conforme a loja; na dos EUA é "Fitness & Habit Tracker: Pajdo".
+- O Pajdo é um companheiro do Apple Health gratuito que, segundo o desenvolvedor, responde às suas perguntas no iPhone por meio da Apple Intelligence, com oito humores, gráficos por trás de cada conclusão, planos guiados gratuitos e ferramentas Pro para planejar treinos. Foi atualizado pela última vez
+- [Pajdo na App Store](https://apps.apple.com/br/app/h%C3%A1bitos-e-fitness-pajdo/id6811650058) — preço, histórico de versões, notas de versão, requisitos, classificação etária, rótulo de privacidade e compras no app, lidos em 22 de dezembro de 2026.
+- [Site do Pajdo](https://get-pajdo.app/pt/) — recursos, planos, afirmações sobre IA e privacidade e idiomas, lidos em 22 de dezembro de 2026.
+- [Política de privacidade do Pajdo](https://get-pajdo.app/pt/privacy/) — operador, tratamento de dados, análises e retenção, com data de 29 de outubro de 2026, lida em 22 de dezembro de 2026.
+- [Página de imprensa do Pajdo](https://get-pajdo.app/pt/press/) — localização do desenvolvedor e kit de imprensa, lidos em 22 de dezembro de 2026.
+- [Página de comparação do Pajdo](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — a comparação de sete apps feita pelo próprio desenvolvedor (em inglês), lida em 22 de dezembro de 2026.
+- [Athlytic](https://apps.apple.com/br/app/athlytic-fitness-recovery/id1543571755) e [Bevel](https://apps.apple.com/br/app/bevel-coach-de-sa%C3%BAde-ia/id6456176249) na App Store — modelo de preço e recursos, lidos em 22 de dezembro de 2026.
+- [Apple Saúde](https://www.apple.com/br/health/) — a descrição da Apple do app Saúde, lida em 22 de dezembro de 2026.
+- [IA local no iPhone: guia](/pt/power-local-llm/local-ai-on-iphone-guide) — o que a IA local pode e não pode fazer em um iPhone.
+- Pajdo تطبيق لأجهزة iPhone وiPad وApple Watch يقرأ بيانات Apple Health ويجيب، وفق مطوّره، عن الأسئلة المتعلقة بها باستخدام Apple Intelligence على الجهاز. وهو مدرج في App Store باسم البائع Josip Markovic، أي المطوّر نفسه الذي يقف وراء [Castmates](/ar/power-local-llm/castmates-review) و[Lyonesse](/ar/p
+- مراجعة Pajdo: تطبيق مجاني لأجهزة iPhone وApple Watch يشرح بيانات Apple Health ويجيب عن الأسئلة، وفق مطوّره، على الجهاز. التحديثات والأسعار والخصوصية.
+- مراجعة Pajdo: رفيق مجاني ومغلق المصدر لبيانات Apple Health على iPhone وApple Watch، آخر تحديث له في 6 ديسمبر 2026. الأسعار والخصوصية والبدائل وما لا تؤكده المصادر.
+- pajdo مقابل athlytic وbevel
+- **Pajdo تطبيق مجاني لأجهزة iPhone وApple Watch يعرض بيانات Apple Health على هيئة واحدة من ثماني حالات مزاجية، ويجيب عن الأسئلة، وفق مطوّره، على الجهاز.** وهو مغلق المصدر ويتطلب iOS 26، وكان آخر تحديث له في 6 ديسمبر 2026 (App Store).
+- وفق موقعه وسياسة الخصوصية، نعم: تبقى البيانات الصحية والحسابات والإجابة عن الأسئلة على الجهاز، دون حساب. وقد يغادره إحصاءات الاستخدام الاختيارية وحالة الشراء، وكذلك عناصر التقويم إذا فعّلت مزامنته. ولا يستطيع أحد خارج المطوّر التحقق من ذلك في الشفرة، لأن التطبيق مغلق المصدر.
+- مجاني على [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) لأجهزة iPhone وiPad وApple Watch؛ وتشترط الصفحة iOS وiPadOS وwatchOS 26.0 أو أحدث.
+- آخر تحديث في 6 ديسمبر 2026 (الإصدار 1.7)، وفق سجل الإصدارات في App Store كما قُرئ في 22 ديسمبر 2026.
+- تطبيقات صحية أخرى لـ Apple Watch
+- ما لم تتمكن PromptQuorum من التحقق منه
+- المطوّر: Markovic Software، منشأة فردية في كرواتيا وفق صفحة الصحافة، وهي نفسها التي تصنع Castmates وLyonesse؛ ولا توجد شفرة مصدرية عامة.
+- الصيانة: صدر أول إصدار في 13 أكتوبر 2026 وصدر الإصدار 1.7 في 6 ديسمبر 2026، وفق سجل الإصدارات في App Store كما قُرئ في 22 ديسمبر 2026، فلا ينطبق تحذير المشروع المهجور.
+- السجل: لم تعرض صفحات App Store في الولايات المتحدة وألمانيا واليابان وكوريا أي تقييمات في 22 ديسمبر 2026، ولم تجد PromptQuorum أي مراجعة مستقلة.
+- المتطلبات: iOS وiPadOS وwatchOS 26.0 أو أحدث؛ وساعة Apple Watch اختيارية لكنها تضيف بيانات النوم والقلب.
+- مراجعة المطوّر: راجع Josip Markovic، مطوّر التطبيق، النسخة الأولى من هذه الصفحة في 26 أكتوبر 2026 وقدّم ملاحظة (انظر «من مطوّر التطبيق»).
+- تستند هذه المراجعة إلى صفحة App Store وموقع المطوّر وصفحة الصحافة وسياسة الخصوصية، كما قُرئت في 22 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره ولم تقِس أداءه. Pajdo تطبيق للعافية وهذه المراجعة ليست نصيحة طبية.
+- [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) (iOS وiPadOS وwatchOS 26.0 أو أحدث، 109.7 MB)
+- [get-pajdo.app/privacy](https://get-pajdo.app/privacy/) (بتاريخ 29 أكتوبر 2026)
+- الإصدار المقروء: 1.7، صدر في 6 ديسمبر 2026 وفق صفحة App Store كما قُرئت في 22 ديسمبر 2026؛ وكان أول إصدار في 13 أكتوبر 2026. وتذكر الصفحة أيضًا التوافق مع أجهزة Mac بمعالج Apple وApple Vision Pro. تحتاج إجابات الذكاء الاصطناعي إلى جهاز يدعم Apple Intelligence؛ وعلى الأجهزة الأخرى يقول الموقع إن Pajd
+- **تنزيل Pajdo مجاني، وتُباع Pajdo Pro باشتراك شهري أو سنوي أو بشراء لمرة واحدة مدى الحياة.** تقول الصفحة إنه لا توجد فترة تجريبية مجانية لأن النسخة المجانية بلا حد زمني. الأسعار أدناه من App Store الأمريكي كما قُرئت في 22 ديسمبر 2026 وتختلف بحسب المتجر.
+- تعرض متاجر ألمانيا وإسبانيا وفرنسا €8,99 و€44,99 و€79,99، والمتجر الياباني ¥1,300 و¥6,000 و¥11,000، والمتجر البرازيلي R$ 49,90 وR$ 249,90 وR$ 499,90، والمتجر الكوري ₩12,000 و₩66,000 و₩110,000. وكانت الأسعار نفسها في 26 أكتوبر 2026. تتجدد الاشتراكات حتى تلغيها في حسابك على Apple.
+- تتيح الخطة المجانية 5 أسئلة أسبوعيًا عن نومك أو قلبك أو تمارينك؛ وتزيل Pro هذا الحد. وبحسب ملاحظات الإصدارين 1.3.7 و1.5.2، لا تُحتسب الأسئلة التي تجيب عنها بضغطة من الأسئلة المجانية.
+- اختر بداية جديدة لمدة 30 يومًا
+- اختياري، بدءًا من الإصدار 1.7: اختر هدفًا مثل التحرك أكثر أو النوم بشكل أفضل. وبحسب ملاحظات الإصدار، تُشطب الأيام من Apple Health، ويُسمح بتمرير راحة واحد أسبوعيًا، وتُمنح كؤوس عند 7 و14 و21 و30 يومًا.
+- **كل بند أدناه مأخوذ من صفحة App Store وملاحظات إصداراتها أو الموقع أو سياسة الخصوصية، كما قُرئت في 22 ديسمبر 2026.**
+- **الدردشة والذاكرة.** وبحسب ملاحظات الإصدار 1.5.2 (19 نوفمبر 2026)، يتذكر Pajdo مع Apple Intelligence محادثة اليوم ويعرض شاشة "What I know about you".
+- **خطط التدريب الموجَّه.** بحسب ملاحظات الإصدار: Walk to run (مجانية، 9 أسابيع)، وGet into riding (مجانية، 8 أسابيع بثلاث جولات)، وبداية جديدة لمدة 30 يومًا (مجانية، منذ 1.7)، وخطط سباقات تُبنى من مقابلة مع مدرب جري، وفي Pro جولات دراجات لمناسبات بطول 50 و100 و160 كم.
+- **أدوات Pro.** خطط تمارين تتكيف مع النوم وتقلب معدل ضربات القلب (HRV) ويمكن إرسالها إلى Apple Watch، وخطط سباقات من 5K إلى الماراثون، واختبارات مدتها أسبوعان مثل حظر الكافيين المسائي، وارتباطات، وحمل التدريب، ودفتر يوميات يضع وسومه بنفسه، وتقرير PDF لزيارات الطبيب يتضمن الاتجاهات والأعراض والأدوية و
+- **يسرد سجل الإصدارات في App Store 18 إصدارًا بين 15 أكتوبر و6 ديسمبر 2026، والإصدار 1.7 هو الأحدث.** يلخّص الجدول ملاحظات الإصدار كما قُرئت في 22 ديسمبر 2026؛ يكتبها المطوّر، ولم تختبر PromptQuorum التغييرات.
+- بداية جديدة مجانية لمدة 30 يومًا، تمرير راحة، كؤوس
+- دردشة؛ ذاكرة يومية؛ "What I know about you"
+- تغيير اسم المتجر الأمريكي إلى Fitness & Habit Tracker
+- مقابلة مدرب جري لخطط السباقات، ومراجعة أسبوعية
+- ركوب الدراجات: جولات وأرقام قياسية وخطط 8 أسابيع
+- Pajdo\'s lab: اختبارات Pro لأسبوعين، مثل الكافيين
+- Walk to run (مجانية، 9 أسابيع)، وأسئلة متابعة
+- استراحات تنفس، وخطة سباق أخف، وتقييم النوم
+- تنتهي ملاحظات الإصدارين 1.5.2 و1.7 بعبارة "As always, it all stays on your device." وهذا ما يقوله المطوّر؛ أما ما يغادر الهاتف بحسب السياسة فمذكور في قسم الخصوصية واستخدام الشبكة.
+- تطبيقات صحية أخرى لـ Apple Watch
+- **Pajdo واحد من عدة تطبيقات تقرأ بيانات Apple Health نفسها، فالفرق في طريقة العرض وفي مكان الإجابة عن الأسئلة.** ويقول موقع Pajdo الأمر نفسه عن Athlytic وBevel: "They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, opens the chart behind every reason and lets you 
+- وينشر المطوّر أيضًا [مقارنة بين سبعة تطبيقات](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) ويكتب "We make Pajdo, so we\'re not neutral." ولم تجد PromptQuorum أي مراجعة مستقلة أو مقارنة عملية لـ Pajdo في عمليات بحث بالإنجليزية والكورية واليابانية والألمانية في 22 ديسمبر 2026، لذا يعتمد 
+- مجاني؛ Pro باشتراك أو مدى الحياة
+- حالات مزاجية؛ إجابات على iPhone وفق المطوّر
+- [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755)
+- درجات التعافي والجهد؛ أسئلة عبر Apple Intelligence
+- [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249)
+- درجات التعافي والنوم والجهد والتوتر والتغذية
+- [تطبيق Health من Apple](https://www.apple.com/ae-ar/health/)
+- درجات الجاهزية والنوم وفق صفحة Apple
+- **تقول سياسة الخصوصية، بتاريخ 29 أكتوبر 2026، إن البيانات الصحية لا تغادر الهاتف أبدًا وإن أيًّا من بياناتك لا يذهب "إلى الشركة ولا إلى التحليلات ولا إلى iCloud ولا إلى خدمة ذكاء اصطناعي سحابية".** وتضيف أن الذكاء الاصطناعي الذي يجيب عن أسئلتك يعمل هو أيضًا على جهازك، وأن البيانات الصحية وما يتعلمه 
+- وما يغادر الهاتف محدود. تذهب تحليلات الاستخدام إلى Mixpanel، وتُخزَّن في الاتحاد الأوروبي، ولا يحدث ذلك إلا بموافقتك، بمعرّف عشوائي ودون قيم صحية أو نص دفتر اليوميات، وتُحذف بعد سنتين. ويتلقى RevenueCat حالة الشراء ومعرّفًا مجهولًا، وتتولى Apple الدفع، وتستضيف Vercel الموقع. وإذا شاركت إحصاءات الاست
+- وتذكر السياسة بعض عمليات القراءة والاستثناءات: قدرة الدراجة (power) وFTP، وأيام الدورة الشهرية لميزة الوعي بالدورة، واستيراد اختياري لملف تصدير من Apple Health، وميزة اختيارية باسم "Runs in my calendar" تُخرج فيها مزامنة تقويم iCloud أو Google عناصر من الهاتف. وتقول بطاقة الخصوصية في App Store "Data
+- تشير السياسة إلى هيئة حماية البيانات الكرواتية AZOP بوصفها جهة تنظيمية محتملة، وفيها قسم عن بيانات الصحة الاستهلاكية يستشهد بولاية واشنطن.
+- راجع Josip Markovic، مطوّر Pajdo، مسودة هذه المراجعة في 26 أكتوبر 2026 وأرسل الملاحظة أدناه. وهي معروضة بوصفها كلام المطوّر نفسه، لا بوصفها تقييمًا تحريريًا مستقلًا من PromptQuorum. أما أقسام الإصدارات والبدائل والمصادر التي أضيفت في 22 ديسمبر 2026 فلم تكن جزءًا من تلك المراجعة. ويضيف أن البيانات ال
+- **العدّاؤون ومبتدئو ركوب الدراجات الذين يريدون خططًا قائمة على التعافي.** خطط السباقات واقتراحات التمارين من ميزات Pro؛ أما خطتا البداية للمشي إلى الجري ولركوب الدراجات فمجانيتان بحسب ملاحظات الإصدار.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- **السجل.** صدر التطبيق لأول مرة في أكتوبر 2026، ولم تعرض صفحات App Store في الولايات المتحدة وألمانيا واليابان وكوريا أي تقييمات في 22 ديسمبر 2026، ولا يقدّم أي التزام بالدعم.
+- يذكر الموقع والصفحة 17 لغة، منها الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية واليابانية والكورية والصينية؛ ويتبع التطبيق اللغة المضبوطة على iPhone. والعربية ليست من بينها، ولم يُعثر على نسخة عربية من موقع المطوّر.
+- هل ما زال Pajdo يتلقى تحديثات؟
+- بحسب سجل الإصدارات في App Store كما قُرئ في 22 ديسمبر 2026، نعم: صدر الإصدار 1.7 في 6 ديسمبر 2026، بعد إصدارات متتالية كل بضعة أيام منذ 15 أكتوبر 2026. وتعرض PromptQuorum تحذيرًا للتطبيقات التي لم تُحدَّث منذ أكثر من ثلاثة أشهر؛ ولا ينطبق ذلك هنا.
+- بماذا يختلف Pajdo عن Athlytic أو Bevel؟
+- بحسب موقع Pajdo، تقرأ التطبيقات الثلاثة بيانات Apple Health نفسها؛ ويعرض Pajdo حالة مزاجية بدل درجة، ويتيح لك السؤال عن أرقامك على iPhone. وبحسب صفحاتهما في App Store، يركّز Athlytic وBevel على درجات التعافي، ويمكن تنزيلهما مجانًا مع اشتراك Pro. ولم تقارن PromptQuorum بينها عمليًا.
+- لماذا يسمى "Fitness & Habit Tracker: Pajdo" في App Store؟
+- بحسب ملاحظات الإصدار 1.5.1 (14 نوفمبر 2026)، حصل Pajdo على اسم جديد في App Store ليجده من يبحثون عن متتبّع للصحة والنوم، وكل شيء يعمل كما كان. ويختلف العنوان بحسب المتجر؛ فهو في المتجر الأمريكي "Fitness & Habit Tracker: Pajdo" وفي المتجر الألماني "Gewohnheiten & Fitness: Pajdo".
+- Pajdo رفيق مجاني لبيانات Apple Health يقول مطوّره إن الإجابة عن الأسئلة فيه تعمل على iPhone عبر Apple Intelligence، مع ثماني حالات مزاجية ورسوم بيانية خلف كل نتيجة وخطط تدريب مجانية وأدوات Pro لتخطيط التمارين. وكان آخر تحديث له في 6 ديسمبر 2026 وتصدر إصداراته باستمرار، فلا ينطبق تحذير المشروع المهجو
+- [Pajdo على App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) — السعر وسجل الإصدارات وملاحظات الإصدار والمتطلبات والتصنيف العمري وبطاقة الخصوصية وعمليات الشراء داخل التطبيق، قُرئت في 22 ديسمبر 2026.
+- [موقع Pajdo](https://get-pajdo.app/) — الميزات والخطط وادعاءات الذكاء الاصطناعي والخصوصية واللغات، قُرئ في 22 ديسمبر 2026.
+- [سياسة خصوصية Pajdo](https://get-pajdo.app/privacy/) — الجهة المشغّلة ومعالجة البيانات والتحليلات والاحتفاظ بالبيانات، بتاريخ 29 أكتوبر 2026، قُرئت في 22 ديسمبر 2026.
+- [صفحة الصحافة في Pajdo](https://get-pajdo.app/press/) — موقع المطوّر وحزمة الصحافة، قُرئت في 22 ديسمبر 2026.
+- [صفحة مقارنة Pajdo](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — مقارنة المطوّر نفسه بين سبعة تطبيقات (بالإنجليزية)، قُرئت في 22 ديسمبر 2026.
+- [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755) و[Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) على App Store — نموذج التسعير والميزات، قُرئا في 22 ديسمبر 2026.
+- [Apple Health](https://www.apple.com/ae-ar/health/) — وصف Apple لتطبيق Health، قُرئ في 22 ديسمبر 2026.
+- [دليل الذكاء الاصطناعي المحلي على iPhone](/ar/power-local-llm/local-ai-on-iphone-guide) — ما يستطيع الذكاء الاصطناعي المحلي فعله على iPhone وما لا يستطيعه.
+- Pajdo 是一款适用于 iPhone、iPad 和 Apple Watch 的应用，它读取 Apple Health 数据，并据开发者称用设备上的 Apple Intelligence 回答与这些数据有关的问题。它在 App Store 中以卖家名称 Josip Markovic 上架，与 [Castmates](/zh/power-local-llm/castmates-review) 和 [Lyonesse](/zh/power-local-llm/lyonesse-review) 出自同一位开发者；自 1.5.1 版起，它在美国商店的标题为“Fitness & Habit Tracke
+- Pajdo 评测：免费的 iPhone 和 Apple Watch 应用，解读 Apple Health 数据，据开发者称在设备上回答问题。更新记录、价格与隐私。
+- Pajdo 评测：一款免费、闭源的 iPhone 和 Apple Watch 版 Apple Health 助手，最近更新于 2026 年 12 月 6 日。价格、隐私、同类应用以及来源未能证实的内容。
+- **Pajdo 是一款免费的 iPhone 和 Apple Watch 应用，把 Apple Health 数据显示为八种心情之一，并且据开发者称，在设备上回答问题。** 它闭源，需要 iOS 26，最近一次更新是 2026 年 12 月 6 日（App Store）。
+- 据官网和隐私政策，是的：健康数据、计算和问题回答都留在设备上，无需账号。可选的使用统计、购买状态，以及开启日历同步后的日历条目，则可能离开设备。由于该应用闭源，开发者之外的人无法在代码中验证这一点。
+- 在 [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) 免费提供，支持 iPhone、iPad 和 Apple Watch；商店页面要求 iOS、iPadOS 和 watchOS 26.0 或更高版本。
+- 最近一次更新是 2026 年 12 月 6 日（1.7 版），依据是 2026 年 12 月 22 日阅读的 App Store 版本历史。
+- Pajdo 是一款面向 iPhone 和 Apple Watch 的闭源 Apple Health 助手，据开发者称其问题回答通过 Apple Intelligence 在设备上运行，无需账号，并提供免费版。
+- 开发者：据新闻页面，是位于克罗地亚的个体经营者 Markovic Software，同时也是 Castmates 和 Lyonesse 的开发者；没有公开源代码。
+- 维护情况：首个版本发布于 2026 年 10 月 13 日，1.7 版发布于 2026 年 12 月 6 日（依据 2026 年 12 月 22 日阅读的 App Store 版本历史），因此不适用“项目停更”警告。
+- 使用记录：2026 年 12 月 22 日，美国、德国、日本和韩国的 App Store 页面均没有评分，PromptQuorum 也没有找到独立评测。
+- 要求：iOS、iPadOS 和 watchOS 26.0 及以上；Apple Watch 为可选，但会增加睡眠和心脏数据。
+- 开发者审阅：开发者 Josip Markovic 于 2026 年 10 月 26 日审阅了本页的初版，并提供了一段说明（见“来自开发者”）。
+- 本评测基于 2026 年 12 月 22 日阅读的 App Store 页面、开发者官网、新闻页面和隐私政策。PromptQuorum 没有安装、测试或评测该应用。Pajdo 是健康陪伴类应用，本评测不构成医疗建议。
+- [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058)（iOS、iPadOS、watchOS 26.0 及以上，109.7 MB）
+- [get-pajdo.app](https://get-pajdo.app/zh-hans/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/zh-hans/privacy/)（政策注明日期：2026 年 10 月 29 日）
+- [get-pajdo.app/privacy](https://get-pajdo.app/zh-hans/privacy/#consumer-health-data)（相关章节）
+- [get-pajdo.app/press](https://get-pajdo.app/zh-hans/press/)
+- 阅读的版本：1.7，据 2026 年 12 月 22 日阅读的 App Store 页面，发布于 2026 年 12 月 6 日；首个版本发布于 2026 年 10 月 13 日。商店页面还列出搭载 Apple 芯片的 Mac 和 Apple Vision Pro 为兼容设备。AI 回答需要支持 Apple Intelligence 的设备；在其他设备上，官网称 Pajdo 会使用预先写好的回复。
+- **Pajdo 可免费下载，Pajdo Pro 以月度或年度订阅，或一次性买断的方式销售。** 商店页面称不提供免费试用，因为免费版没有时间限制。以下为 2026 年 12 月 22 日阅读的美国 App Store 价格，各地区商店价格不同。
+- 德国、西班牙和法国的商店显示 €8,99、€44,99 和 €79,99，日本商店显示 ¥1,300、¥6,000 和 ¥11,000，巴西商店显示 R$ 49,90、R$ 249,90 和 R$ 499,90，韩国商店显示 ₩12,000、₩66,000 和 ₩110,000。这些价格与 2026 年 10 月 26 日相同。订阅会持续续费，直到你在 Apple 账户中取消。
+- 每种心情都会打开背后的数据，你可以自己查看结论的依据。
+- 免费方案每周允许就睡眠、心脏或锻炼提问 5 次；Pro 取消该限制。据 1.3.7 和 1.5.2 版的更新说明，点按作答的问题不占用免费提问次数。
+- 可选，1.7 版起提供：选择一个目标，例如多运动或睡得更好。据更新说明，天数会根据 Apple Health 自动打勾，每周可用一次休息券，并在第 7、14、21 和 30 天获得奖杯。
+- **以下每一项都来自 App Store 页面及其更新说明、官网或隐私政策，均为 2026 年 12 月 22 日阅读的内容。**
+- **闲聊与记忆。** 据 1.5.2 版（2026 年 11 月 19 日）的更新说明，借助 Apple Intelligence，Pajdo 会记住当天的对话，并提供“What I know about you”页面。
+- **指导计划。** 据更新说明：Walk to run（免费，9 周）、Get into riding（免费，8 周，每周 3 次骑行）、30 天重新开始计划（免费，1.7 版起）、根据跑步教练式问答生成的比赛计划，以及 Pro 中 50、100 或 160 公里的赛事骑行计划。
+- **Pro 工具。** 根据睡眠和 HRV 调整、可发送到 Apple Watch 的运动计划，从 5K 到马拉松的比赛计划，例如咖啡因禁令这样的两周测试，相关性分析，训练负荷，自动打标签的日志，以及用于就诊的 PDF 报告（含趋势、症状、用药和化验结果）。
+- **App Store 版本历史列出了 2026 年 10 月 15 日至 12 月 6 日之间的 18 次发布，1.7 版是最新版本。** 下表概括了 2026 年 12 月 22 日阅读的更新说明；说明由开发者撰写，PromptQuorum 没有测试这些变化。
+- 闲聊；当日记忆；“What I know about you”
+- 美国商店名称改为 Fitness & Habit Tracker
+- Pajdo\'s lab：Pro 两周测试，如咖啡因
+- 1.5.2 和 1.7 版的更新说明都以“As always, it all stays on your device.”结尾。这是开发者的说法；政策称哪些数据会离开手机，见“隐私与网络使用”。
+- **Pajdo 是读取同一份 Apple Health 数据的几款应用之一，区别在于呈现方式，以及问题在哪里回答。** Pajdo 官网对 Athlytic 和 Bevel 也是这样说的：“They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, opens the chart behind every reason and lets you ask about your numbers on your iPhone.”
+- 开发者还发布了[七款应用的对比页](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/)，并写道“We make Pajdo, so we\'re not neutral.”PromptQuorum 在 2026 年 12 月 22 日用英语、韩语、日语和德语搜索，没有找到关于 Pajdo 的独立评测或实测对比，因此下表只依据当天阅读的商店页面。
+- [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755)
+- 恢复与消耗评分；用 Apple Intelligence 提问
+- [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249)
+- [Apple 健康应用](https://www.apple.com.cn/health/)
+- **注明日期为 2026 年 10 月 29 日的隐私政策称，健康数据从不离开手机，你的任何数据都不会发送“给我们、给分析服务、给 iCloud，或给云端的 AI 服务”。** 政策还称，回答你问题的 AI 同样在你的设备上运行，健康数据和 Pajdo 学到的内容不会进入 iCloud 和设备备份，因此换新手机后会从头开始，iPhone 与 Apple Watch 之间以加密形式交换数据。
+- 离开手机的内容有限。使用分析仅在你同意后发送到 Mixpanel（存储在欧盟），使用随机 ID，不含健康数值或日志文字，两年后删除。RevenueCat 接收购买状态和一个匿名 ID，Apple 处理付款，Vercel 托管官网。如果你分享使用统计并发送反馈，政策称邮箱、电话和其他数字会先被去除。设置中的“Delete all data”会删除设备上的数据。
+- 政策还列出了一些读取项和例外：骑行功率和 FTP，用于周期感知的经期日期，可选的 Apple Health 导出文件导入，以及可选的“Runs in my calendar”功能，其中 iCloud 或 Google 日历同步会把条目带出手机。App Store 的隐私标签为“Data Not Linked to You”，列出用于分析的设备 ID 和产品交互数据；该标签由开发者自行申报。
+- 政策提到克罗地亚数据保护机构 AZOP 可能是监管机构，并设有一个引用华盛顿州的消费者健康数据章节。
+- 该应用闭源，因此这些说法无法在代码中验证，PromptQuorum 也没有审计网络流量。处理敏感健康数据的用户应在自己的设备上验证其行为。
+- Pajdo 的开发者 Josip Markovic 于 2026 年 10 月 26 日审阅了本评测的草稿，并发来了下面的说明。以下内容作为开发者自己的话呈现，并非 PromptQuorum 的独立编辑评价。2026 年 12 月 22 日新增的版本、同类应用和来源部分不在那次审阅范围内。他补充说，健康数据从不离开手机，不会发给他，不会进入 iCloud，也不会发给云端的 AI 服务；由于该应用闭源，PromptQuorum 无法在代码中验证这一点：
+- **想要基于恢复情况制定计划的跑者，以及刚开始骑行的人。** 比赛计划和运动建议属于 Pro 功能；据更新说明，从步行到跑步和骑行入门计划是免费的。
+- **设备端 AI 的说法。** 官网点名了 Apple Intelligence，政策只说 AI 在设备上运行，也没有给出模型细节；这些都无法在代码中验证。
+- **流量。** PromptQuorum 没有审计网络流量，因此政策中所述的分析未经独立验证。
+- **使用记录。** 该应用于 2026 年 10 月首次发布，2026 年 12 月 22 日阅读的美国、德国、日本和韩国 App Store 页面均没有评分，也没有任何支持承诺。
+- 官网和商店页面列出 17 种语言，包括英语、德语、法语、西班牙语、葡萄牙语、日语、韩语以及简体和繁体中文；应用跟随 iPhone 上设置的语言。其中不包括阿拉伯语。开发者官网也提供简体中文版，见 [get-pajdo.app/zh-hans](https://get-pajdo.app/zh-hans/)。
+- 据 2026 年 12 月 22 日阅读的 App Store 版本历史，是的：1.7 版于 2026 年 12 月 6 日发布，此前自 2026 年 10 月 15 日起每隔几天就有新版本。PromptQuorum 会对超过三个月没有更新的应用显示警告；此处不适用。
+- Pajdo 与 Athlytic 或 Bevel 有什么不同？
+- 据 Pajdo 官网，三者读取的是同一份 Apple Health 数据；Pajdo 显示心情而不是评分，并让你在 iPhone 上就自己的数字提问。据 App Store 页面，Athlytic 和 Bevel 以恢复评分为主，可免费下载，并提供 Pro 订阅。PromptQuorum 没有对它们做实测对比。
+- 为什么它在 App Store 上叫“Fitness & Habit Tracker: Pajdo”？
+- 据 1.5.1 版（2026 年 11 月 14 日）的更新说明，Pajdo 在 App Store 上改了名字，方便想找健康和睡眠追踪应用的人搜到它，其余功能与之前一样。标题因商店而异，例如德国商店为“Gewohnheiten & Fitness: Pajdo”。
+- Pajdo 是一款免费的 Apple Health 助手，据开发者称其问题回答通过 Apple Intelligence 在 iPhone 上运行，有八种心情、每项结论背后的图表、免费的指导计划，以及用于运动计划的 Pro 工具。它最近一次更新是 2026 年 12 月 6 日，版本发布持续不断，因此不适用“项目停更”警告。但另一方面，它闭源、较新、2026 年 12 月 22 日阅读的 App Store 页面上没有评分、需要 iOS 26，且设备端运行的说法无法验证。它适合想让别人解读自己数据、并能接受一款较新且封闭应用的 Apple Watch 用户；想了解同一位开发者其他作品的读者可以
+- [App Store 上的 Pajdo](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) — 价格、版本历史、更新说明、系统要求、年龄分级、隐私标签和应用内购买，2026 年 12 月 22 日阅读。
+- [Pajdo 官网](https://get-pajdo.app/zh-hans/) — 功能、方案、AI 与隐私说法以及语言，2026 年 12 月 22 日阅读。
+- [Pajdo 隐私政策](https://get-pajdo.app/zh-hans/privacy/) — 运营方、数据处理、分析和保留期限，注明日期 2026 年 10 月 29 日，2026 年 12 月 22 日阅读。
+- [Pajdo 新闻页面](https://get-pajdo.app/zh-hans/press/) — 开发者所在地和新闻素材包，2026 年 12 月 22 日阅读。
+- [Pajdo 对比页](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — 开发者自己对七款应用的对比（英文），2026 年 12 月 22 日阅读。
+- App Store 上的 [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755) 和 [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) — 收费模式和功能，2026 年 12 月 22 日阅读。
+- [Apple 健康](https://www.apple.com.cn/health/) — Apple 对健康应用的介绍，2026 年 12 月 22 日阅读。
+- [iPhone 本地 AI 指南](/zh/power-local-llm/local-ai-on-iphone-guide) — 本地 AI 在 iPhone 上能做什么、不能做什么。
+- Pajdo는 Apple Health 데이터를 읽고, 개발자에 따르면 기기 내 Apple Intelligence로 질문에 답하는 iPhone, iPad, Apple Watch용 앱입니다. App Store에는 판매자명 Josip Markovic으로 등록되어 있으며, [Castmates](/ko/power-local-llm/castmates-review)와 [Lyonesse](/ko/power-local-llm/lyonesse-review)를 만든 개발자와 같습니다. 한국 App Store에서는 "습관 트래커·피트니스: Pajdo"라는
+- Pajdo 리뷰: Apple Health 데이터를 설명하고 개발자에 따르면 기기에서 질문에 답하는 무료 iPhone·Apple Watch 앱. 업데이트, 가격, 개인정보.
+- Pajdo 리뷰: 무료 비공개 소스 Apple Health 도우미(iPhone, Apple Watch), 마지막 업데이트는 2026년 12월 6일. 가격, 개인정보, 대안 앱, 출처가 확인하지 못한 내용.
+- **Pajdo는 Apple Health 데이터를 여덟 가지 기분 중 하나로 보여 주고, 개발자에 따르면 기기에서 질문에 답하는 무료 iPhone·Apple Watch 앱입니다.** 비공개 소스이며 iOS 26이 필요하고, App Store에 따르면 2026년 12월 6일에 마지막으로 업데이트되었습니다.
+- 웹사이트와 개인정보 처리방침에 따르면 그렇습니다. 건강 데이터, 계산, 질문 응답이 계정 없이 기기에 머뭅니다. 선택적 사용 통계, 구매 상태, 그리고 캘린더 동기화를 켠 경우의 캘린더 항목은 기기 밖으로 나갈 수 있습니다. 앱이 비공개 소스이므로 개발자 외에는 코드로 이를 검증할 수 없습니다.
+- [App Store](https://apps.apple.com/kr/app/%EC%8A%B5%EA%B4%80-%ED%8A%B8%EB%9E%98%EC%BB%A4-%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-pajdo/id6811650058)에서 iPhone, iPad, Apple Watch용으로 무료 제공되며, 페이지에는 iOS, iPadOS, watchOS 26.0 이상이 필요하다고 나와 있습니다.
+- 마지막 업데이트는 2026년 12월 6일(버전 1.7)이며, 2026년 12월 22일에 읽은 App Store 버전 기록에 따릅니다.
+- 개발자: 보도 자료 페이지에 따르면 크로아티아의 개인사업자 Markovic Software로, Castmates와 Lyonesse도 만들었으며 공개 소스 코드는 없습니다.
+- 유지 관리: 첫 릴리스는 2026년 10월 13일이었고, 2026년 12월 22일에 읽은 App Store 버전 기록에 따르면 버전 1.7이 2026년 12월 6일에 나왔으므로 방치된 프로젝트 경고는 해당되지 않습니다.
+- 이용 실적: 2026년 12월 22일 기준 미국, 독일, 일본, 한국 App Store 페이지에 평점이 없었고, PromptQuorum은 독립적인 리뷰도 찾지 못했습니다.
+- 요구 사항: iOS, iPadOS, watchOS 26.0 이상이며, Apple Watch는 선택 사항이지만 수면과 심장 데이터를 더해 줍니다.
+- 언어: 앱은 iPhone 언어를 따르며 한국어를 포함해 17개 언어를 제공하는데, 이 사이트의 9개 언어 중 8개가 포함됩니다(아랍어는 제외).
+- 개발자 검토: 개발자 Josip Markovic이 2026년 10월 26일에 이 페이지의 초판을 검토하고 메모를 보내 왔습니다(개발자의 말 참조).
+- 이 리뷰는 2026년 12월 22일에 읽은 App Store 페이지, 개발자 웹사이트, 보도 자료 페이지, 개인정보 처리방침에 근거합니다. PromptQuorum은 앱을 설치하거나 테스트하거나 벤치마크하지 않았습니다. Pajdo는 웰니스 앱이며 이 리뷰는 의학적 조언이 아닙니다.
+- [App Store](https://apps.apple.com/kr/app/%EC%8A%B5%EA%B4%80-%ED%8A%B8%EB%9E%98%EC%BB%A4-%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-pajdo/id6811650058) (iOS, iPadOS, watchOS 26.0 이상, 109.7 MB)
+- [get-pajdo.app](https://get-pajdo.app/ko/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/ko/privacy/) (표기 날짜: 2026년 10월 29일)
+- [get-pajdo.app/privacy](https://get-pajdo.app/ko/privacy/#consumer-health-data) (섹션)
+- [get-pajdo.app/press](https://get-pajdo.app/ko/press/)
+- 읽은 버전: 1.7로, 2026년 12월 22일에 읽은 App Store 페이지에 따르면 2026년 12월 6일에 출시되었으며 첫 릴리스는 2026년 10월 13일이었습니다. 페이지에는 Apple 실리콘 Mac과 Apple Vision Pro도 호환 기기로 나와 있습니다. AI 답변에는 Apple Intelligence를 지원하는 기기가 필요하며, 그렇지 않은 기기에서는 웹사이트에 따르면 Pajdo가 미리 작성된 답변을 사용합니다.
+- **Pajdo는 무료로 내려받을 수 있으며 Pajdo Pro는 월간·연간 구독 또는 한 번 결제하는 평생 구매로 판매됩니다.** 페이지에는 무료 버전에 기간 제한이 없으므로 무료 체험은 없다고 나와 있습니다. 아래 가격은 2026년 12월 22일에 읽은 한국 App Store 기준이며 스토어마다 다릅니다. 구독은 Apple 계정에서 해지할 때까지 갱신됩니다.
+- 미국 스토어는 $7.99, $39.99, $69.99를, 독일, 스페인, 프랑스 스토어는 €8,99, €44,99, €79,99를, 일본 스토어는 ¥1,300, ¥6,000, ¥11,000을, 브라질 스토어는 R$ 49,90, R$ 249,90, R$ 499,90을 표시합니다. 가격은 2026년 10월 26일과 같았습니다.
+- 무료 플랜에서는 수면, 심장, 운동에 관해 주 5회 질문할 수 있으며, Pro는 한도를 없앱니다. 버전 1.3.7과 1.5.2의 릴리스 노트에 따르면 탭으로 답하는 질문은 무료 횟수에 포함되지 않습니다.
+- 선택 사항이며 버전 1.7부터 제공됩니다. 더 움직이기나 잠 잘 자기 같은 목표를 고릅니다. 릴리스 노트에 따르면 날짜는 Apple Health에서 자동으로 체크되고, 주 1회 휴식권을 쓸 수 있으며, 7일, 14일, 21일, 30일에 트로피가 주어집니다.
+- **아래 항목은 모두 App Store 페이지와 릴리스 노트, 웹사이트 또는 개인정보 처리방침에서 나온 것으로, 2026년 12월 22일에 읽은 내용입니다.**
+- **잡담과 기억.** 버전 1.5.2(2026년 11월 19일) 릴리스 노트에 따르면 Apple Intelligence를 쓸 때 Pajdo가 그날의 대화를 기억하고 "What I know about you" 화면을 보여 줍니다.
+- **코칭 계획.** 릴리스 노트에 따르면 Walk to run(무료, 9주), Get into riding(무료, 주 3회 라이딩 8주), 30일 새 출발(무료, 1.7부터), 러닝 코치식 질문으로 만드는 레이스 계획, Pro의 50km, 100km, 160km 이벤트 라이딩이 있습니다.
+- **Pro 도구.** 수면과 HRV에 맞춰 조정되어 Apple Watch로 보낼 수 있는 운동 계획, 5K부터 마라톤까지의 레이스 계획, 카페인 제한 같은 2주 테스트, 상관관계, 훈련 부하, 스스로 태그를 붙이는 일지, 추세·증상·복용 약·검사 결과가 담긴 진료용 PDF 리포트를 제공합니다.
+- **App Store 버전 기록에는 2026년 10월 15일부터 12월 6일까지 18번의 릴리스가 있으며, 버전 1.7이 가장 최신입니다.** 표는 2026년 12월 22일에 읽은 릴리스 노트를 요약한 것입니다. 노트는 개발자가 쓴 것이며 PromptQuorum은 변경 사항을 테스트하지 않았습니다.
+- 잡담, 그날의 기억, "What I know about you"
+- 미국 스토어 이름을 Fitness & Habit Tracker로 변경
+- Pajdo\'s lab: Pro 2주 테스트(예: 카페인)
+- Walk to run(무료, 9주), 후속 질문
+- 호흡 휴식, 완화된 레이스 계획, 수면 평가 안내
+- 버전 1.5.2와 1.7의 릴리스 노트는 "As always, it all stays on your device."로 끝납니다. 이는 개발자의 설명이며, 방침에 따라 무엇이 기기 밖으로 나가는지는 개인정보와 네트워크 사용 섹션을 참고하십시오.
+- **Pajdo는 같은 Apple Health 데이터를 읽는 여러 앱 중 하나이며, 차이는 보여 주는 방식과 질문에 답하는 위치에 있습니다.** Pajdo 웹사이트는 Athlytic과 Bevel에 대해서도 같은 말을 합니다. "They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, opens the chart behind every reason and lets you ask about your numbers on your iPhon
+- 개발자는 [앱 일곱 개의 비교 페이지](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/)도 공개하며 "We make Pajdo, so we\'re not neutral."이라고 씁니다. PromptQuorum은 2026년 12월 22일에 영어, 한국어, 일본어, 독일어로 검색했지만 Pajdo에 대한 독립적인 리뷰나 실사용 비교를 찾지 못했습니다. 따라서 아래 표는 그날 읽은 스토어 페이지에만 근거합니다.
+- 기분 표시, 답변은 iPhone에서(개발자 설명)
+- [Athlytic](https://apps.apple.com/kr/app/athlytic-fitness-recovery/id1543571755)
+- 회복·노력 점수, Apple Intelligence 질문
+- [Bevel](https://apps.apple.com/kr/app/bevel-ai-health-coach/id6456176249)
+- [Apple 건강 앱](https://www.apple.com/kr/health/)
+- **2026년 10월 29일 날짜의 개인정보 처리방침은 건강 데이터가 휴대폰을 떠나지 않으며, 어떤 데이터도 "당사, 분석 서비스, iCloud, 클라우드 AI 서비스로" 전송되지 않는다고 밝힙니다.** 또한 질문에 답하는 AI도 기기에서 실행되며, 건강 데이터와 Pajdo가 학습한 내용은 iCloud와 기기 백업에서 제외되므로 새 휴대폰에서는 처음부터 시작하고, iPhone과 Apple Watch는 암호화된 형태로 데이터를 주고받는다고 덧붙입니다.
+- 기기 밖으로 나가는 것은 제한적입니다. 사용 분석은 동의한 경우에만 무작위 ID로 EU에 저장되는 Mixpanel로 전송되며 건강 수치나 일지 텍스트는 포함되지 않고, 2년 뒤 삭제됩니다. RevenueCat은 구매 상태와 익명 ID를 받고, 결제는 Apple이 처리하며, 웹사이트는 Vercel이 호스팅합니다. 사용 통계를 공유하고 피드백을 보내면 이메일, 전화번호, 그 밖의 숫자가 먼저 제거된다고 방침은 밝힙니다. 설정의 "Delete all data"는 기기에 있는 데이터를 삭제합니다.
+- 방침에는 읽기 항목과 예외도 나와 있습니다. 사이클링 파워와 FTP, 주기 인식을 위한 생리일, 선택적인 Apple Health 내보내기 파일 가져오기, 선택 기능인 "Runs in my calendar"가 그것이며, 마지막 기능에서는 iCloud 또는 Google 캘린더 동기화가 항목을 휴대폰 밖으로 내보냅니다. App Store 개인정보 라벨은 "연결되지 않은 데이터"이며 분석용 기기 ID와 제품 상호작용 데이터를 나열하는데, 이 라벨은 개발자가 직접 신고한 것입니다.
+- 방침은 크로아티아 개인정보 보호 당국 AZOP를 잠재적 규제 기관으로 언급하며, 워싱턴주를 인용하는 소비자 건강 데이터 섹션이 있습니다.
+- Pajdo의 개발자 Josip Markovic이 2026년 10월 26일에 이 리뷰의 초안을 검토하고 아래 메모를 보내 왔습니다. 이는 개발자 본인의 말로 제시되며 PromptQuorum의 독립적인 편집 평가가 아닙니다. 2026년 12월 22일에 추가한 버전, 대안 앱, 출처 섹션은 그 검토에 포함되지 않았습니다. 개발자는 건강 데이터가 휴대폰을 떠나지 않으며 자신에게도, iCloud에도, 클라우드 AI 서비스에도 전송되지 않는다고 덧붙입니다. 앱이 비공개 소스이므로 PromptQuorum은 이를 코드로 확인할 수 없었습니다.
+- **회복 기반 계획을 원하는 러너와 이제 막 자전거를 시작하는 사람.** 레이스 계획과 운동 제안은 Pro 기능이며, 걷기에서 달리기로, 자전거 입문 계획은 릴리스 노트에 따르면 무료입니다.
+- **이용 실적.** 앱은 2026년 10월에 처음 출시되었고, 2026년 12월 22일에 읽은 미국, 독일, 일본, 한국 App Store 페이지에 평점이 없었으며, 지원에 대한 약속도 제시하지 않습니다.
+- 한국어를 지원합니까? 어떤 언어를 지원합니까?
+- 네. 웹사이트와 페이지에는 한국어를 포함해 영어, 독일어, 프랑스어, 스페인어, 포르투갈어, 일본어, 중국어 등 17개 언어가 나와 있으며, 앱은 iPhone에 설정된 언어를 따릅니다. 한국 App Store에서는 "습관 트래커·피트니스: Pajdo"라는 이름이고 가격은 월 ₩12,000, 연 ₩66,000, 평생 ₩110,000입니다. 개발자 웹사이트도 [get-pajdo.app/ko](https://get-pajdo.app/ko/)에서 한국어로 볼 수 있습니다. 아랍어는 포함되어 있지 않습니다.
+- 2026년 12월 22일에 읽은 App Store 버전 기록에 따르면 그렇습니다. 버전 1.7이 2026년 12월 6일에 나왔고, 2026년 10월 15일 이후 며칠 간격으로 릴리스가 이어졌습니다. PromptQuorum은 3개월 넘게 업데이트가 없는 앱에 경고를 표시하는데, 여기에는 해당되지 않습니다.
+- Pajdo는 Athlytic이나 Bevel과 어떻게 다릅니까?
+- Pajdo 웹사이트에 따르면 셋 모두 같은 Apple Health 데이터를 읽으며, Pajdo는 점수 대신 기분을 보여 주고 iPhone에서 수치에 관해 질문할 수 있게 합니다. App Store 페이지에 따르면 Athlytic과 Bevel은 회복 점수 중심이며 무료로 내려받고 Pro 구독이 있습니다. PromptQuorum은 이들을 실사용으로 비교하지 않았습니다.
+- App Store에서 왜 "습관 트래커·피트니스: Pajdo"라는 이름입니까?
+- 버전 1.5.1(2026년 11월 14일) 릴리스 노트에 따르면 건강·수면 트래커를 찾는 사람이 앱을 찾을 수 있도록 Pajdo의 App Store 이름이 바뀌었고, 앱은 이전과 똑같이 동작합니다. 이름은 스토어마다 다르며 미국 스토어에서는 "Fitness & Habit Tracker: Pajdo"입니다.
+- Pajdo는 개발자에 따르면 질문 응답이 Apple Intelligence를 통해 iPhone에서 실행되는 무료 Apple Health 도우미로, 기분 8종, 모든 결과 뒤의 차트, 무료 코칭 계획, 운동 계획용 Pro 도구를 제공합니다. 마지막 업데이트는 2026년 12월 6일이고 릴리스가 이어지고 있어 방치된 프로젝트 경고는 해당되지 않습니다. 반면 비공개 소스이고, 비교적 새롭고, 2026년 12월 22일에 읽은 App Store 페이지에 평점이 없으며, iOS 26이 필요하고, 기기 내 실행 주장은 확인할 수 없습니다. 수치
+- [App Store의 Pajdo](https://apps.apple.com/kr/app/%EC%8A%B5%EA%B4%80-%ED%8A%B8%EB%9E%98%EC%BB%A4-%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-pajdo/id6811650058) — 가격, 버전 기록, 릴리스 노트, 요구 사항, 연령 등급, 개인정보 라벨, 앱 내 구입. 2026년 12월 22일에 읽은 내용.
+- [Pajdo 웹사이트](https://get-pajdo.app/ko/) — 기능, 플랜, AI 및 개인정보 주장, 언어. 2026년 12월 22일에 읽은 내용.
+- [Pajdo 개인정보 처리방침](https://get-pajdo.app/ko/privacy/) — 운영 주체, 데이터 처리, 분석, 보관 기간. 표기 날짜 2026년 10월 29일, 2026년 12월 22일에 읽은 내용.
+- [Pajdo 보도 자료 페이지](https://get-pajdo.app/ko/press/) — 개발자 소재지와 보도 자료 키트. 2026년 12월 22일에 읽은 내용.
+- [Pajdo 비교 페이지](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — 개발자가 직접 만든 앱 일곱 개 비교(영어). 2026년 12월 22일에 읽은 내용.
+- App Store의 [Athlytic](https://apps.apple.com/kr/app/athlytic-fitness-recovery/id1543571755)과 [Bevel](https://apps.apple.com/kr/app/bevel-ai-health-coach/id6456176249) — 요금 구조와 기능. 2026년 12월 22일에 읽은 내용.
+- [Apple 건강](https://www.apple.com/kr/health/) — Apple의 건강 앱 소개. 2026년 12월 22일에 읽은 내용.
+- [iPhone 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-iphone-guide) — iPhone에서 로컬 AI가 할 수 있는 일과 할 수 없는 일.
+
+## 2026-12-22 (vs origin/main)
+- Pajdo is an iPhone, iPad and Apple Watch app that reads Apple Health data and, per its maker, answers questions about it with Apple Intelligence on the device. The App Store lists it under the seller name Josip Markovic, the same developer as [Castmates](/power-local-llm/castmates-review) and [Lyone
+- Pajdo review: free iPhone and Apple Watch app that turns Apple Health data into moods and, per its maker, answers on the device. Updates, pricing, privacy.
+- Pajdo review: a free, closed-source Apple Health companion for iPhone and Apple Watch, latest version released on 6 December 2026. Pricing, privacy, alternatives and what the sources do not confirm.
+- **Pajdo is a free iPhone and Apple Watch app that shows Apple Health data as one of eight moods and, per its maker, answers questions on the device.** It is closed source, needs iOS 26 and had its latest release on 6 December 2026 (App Store).
+- Per its website and privacy policy, yes: health data, the calculations and the question answering stay on the device, with no account. Optional usage statistics, purchase status and, if you turn on the calendar sync, calendar entries can leave it. Nobody outside the developer can verify this in code
+- Free on the [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) for iPhone, iPad and Apple Watch; the listing requires iOS, iPadOS and watchOS 26.0 or later.
+- Latest release: version 1.7 on 6 December 2026, per the App Store version history read on 22 December 2026.
+- Other Apple Watch Health Apps
+- What PromptQuorum Could Not Verify
+- Pajdo is a closed-source Apple Health companion for iPhone and Apple Watch that, per its maker, answers questions on the device through Apple Intelligence, with no account and a free tier.
+- Developer: Markovic Software, a sole-proprietor business in Croatia per its press page, which also makes Castmates and Lyonesse; no public source code.
+- Maintenance: first release on 13 October 2026 and version 1.7 on 6 December 2026, per the App Store version history read on 22 December 2026, so no stale-project warning applies.
+- Track record: the US, German, Japanese and Korean App Store pages showed no ratings on 22 December 2026, and PromptQuorum found no independent review.
+- Requirements: iOS, iPadOS and watchOS 26.0 or later; an Apple Watch is optional but adds sleep and heart data.
+- Maker review: Josip Markovic, the developer, reviewed the first version of this page on 26 October 2026 and supplied a note (see From the Maker).
+- This review is based on the App Store listing, the developer\'s website, press page and privacy policy, read on 22 December 2026. PromptQuorum has not installed, tested or benchmarked the app. Pajdo is a wellness app and this review is not medical advice.
+- The developer behind Pajdo is Josip Markovic, who told PromptQuorum on 26 October 2026 that he also makes [Castmates](/power-local-llm/castmates-review), an offline roleplay app, and [Lyonesse](/power-local-llm/lyonesse-review), an on-device transcription app. The App Store shows the same seller nam
+- [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) (iOS, iPadOS, watchOS 26.0 or later, 109.7 MB)
+- [get-pajdo.app/privacy](https://get-pajdo.app/privacy/) (dated 29 October 2026)
+- Version read: 1.7, released on 6 December 2026 per the App Store listing read on 22 December 2026; the first release was on 13 October 2026. The listing also names Mac with Apple silicon and Apple Vision Pro as compatible. The AI answers need a device that supports Apple Intelligence; on other devic
+- **Pajdo is free to download, and Pajdo Pro is sold as a monthly or yearly subscription or as a one-time lifetime purchase.** The listing says there is no free trial because the free version has no time limit. The prices below are from the US App Store, read on 22 December 2026, and differ by storefr
+- The German, Spanish and French stores show €8,99, €44,99 and €79,99; the Japanese store ¥1,300, ¥6,000 and ¥11,000; the Brazilian store R$ 49,90, R$ 249,90 and R$ 499,90; the Korean store ₩12,000, ₩66,000 and ₩110,000. The prices were the same as on 26 October 2026. Subscriptions renew until you can
+- The free plan allows 5 questions a week about your sleep, heart or workouts; Pro removes the limit. Per the 1.3.7 and 1.5.2 release notes, questions you answer with a tap do not use up the free ones.
+- Pick a 30-day fresh start
+- Optional, from version 1.7: choose a goal such as moving more or sleeping better. Per the release notes, days tick off from Apple Health, one rest pass a week is allowed and trophies come at 7, 14, 21 and 30 days.
+- **Every item below comes from the App Store listing and release notes, the website or the privacy policy, read on 22 December 2026.**
+- **Small talk and memory.** Per the 1.5.2 release notes (19 November 2026), with Apple Intelligence Pajdo remembers the day\'s conversation and shows a "What I know about you" view.
+- **Coaching plans.** Per the release notes: Walk to run (free, 9 weeks), Get into riding (free, 8 weeks of 3 rides), a 30-day fresh start (free, since 1.7), race plans built from a running-coach interview and, for Pro, event rides of 50, 100 or 160 km.
+- **Pro tools.** Workout plans that adapt to sleep and HRV and can be sent to the Apple Watch, race plans from 5K to marathon, two-week tests such as a caffeine curfew, correlations, training load, a self-tagging journal and a PDF report for doctor visits with trends, symptoms, medications and lab res
+- **The App Store version history lists 18 releases between 15 October and 6 December 2026, and version 1.7 is the latest.** The table summarizes the release notes read on 22 December 2026; the developer writes them, and PromptQuorum has not tested what changed.
+- Free 30-day fresh start, weekly rest pass, trophies
+- Small talk; daily memory; "What I know about you"
+- US App Store name changed to Fitness & Habit Tracker
+- Running-coach interview for race plans, weekly check-in
+- Cycling: rides, records, 8-week and event plans
+- Pajdo\'s lab: Pro two-week tests, e.g. caffeine curfew
+- Walk to run (free, 9 weeks), follow-up questions
+- Breathing breaks, easier race plan, sleep-rating prompt
+- Both the 1.5.2 and 1.7 notes end with "As always, it all stays on your device." That is the developer\'s statement; see Privacy and Network Use for what the policy says leaves the phone.
+- Other Apple Watch Health Apps
+- **Pajdo is one of several apps that read the same Apple Health data, so the difference is the presentation and where the questions are answered.** The Pajdo website says the same of Athlytic and Bevel: "They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, opens th
+- The developer also publishes a [comparison of seven apps](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) and writes "We make Pajdo, so we\'re not neutral." PromptQuorum found no independent review or hands-on comparison of Pajdo in English, Korean, Japanese or German searches on 22 Decem
+- Free; Pro subscription or lifetime
+- Moods and questions answered on the iPhone, per maker
+- [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755)
+- Free download; Pro subscription
+- Recovery and exertion scores; Apple Intelligence Q&A
+- [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249)
+- Free download; Pro subscription
+- Scores for recovery, sleep, strain, stress, nutrition
+- [Apple Health app](https://www.apple.com/health/)
+- Readiness and sleep scores, per Apple\'s Health page
+- **The privacy policy, dated 29 October 2026, says health data never leaves the phone and that none of your data goes "to us, to analytics, to iCloud or to an AI service in the cloud".** It adds that "the AI that answers your questions runs on your device too", that health data and what Pajdo learns 
+- What does leave the phone is limited. Usage analytics go to Mixpanel, stored in the EU, only if you consent, under a random ID and without health values or journal text, and are deleted after two years. RevenueCat receives purchase status and an anonymous ID, Apple handles payments, and Vercel hosts
+- The policy lists some reads and exceptions: cycling power and FTP, period days for cycle awareness, an optional import of an Apple Health export, and an optional "Runs in my calendar" feature, where iCloud or Google calendar sync takes entries off the phone. The App Store privacy label says "Data No
+- The policy points to Croatia\'s data protection authority AZOP as a possible regulator and has a consumer health data section that cites Washington state.
+- Josip Markovic, the developer of Pajdo, reviewed the draft of this review on 26 October 2026 and sent the note below. It is presented as the developer\'s own words, not as PromptQuorum\'s independent editorial assessment. The version, alternatives and source sections added on 22 December 2026 were n
+- **Runners and new riders who want recovery-based plans.** The race plans and workout suggestions are Pro features; the walk-to-run and riding starter plans are free per the release notes.
+- What PromptQuorum Could Not Verify
+- **Track record.** The app was first released in October 2026, the US, German, Japanese and Korean App Store pages showed no ratings on 22 December 2026, and no support commitment is given.
+- The website and listing name 17 languages, including English, German, French, Spanish, Portuguese, Japanese, Korean and Chinese; the app follows the language set on the iPhone. Arabic is not among them. The developer\'s website also exists in German, Spanish, French, Japanese, Korean, Portuguese and
+- Is Pajdo still being updated?
+- Per the App Store version history read on 22 December 2026, yes: version 1.7 was released on 6 December 2026, after releases roughly every few days since 15 October 2026. PromptQuorum shows a stale warning for apps with no update for more than three months; none applies here.
+- How does Pajdo differ from Athlytic or Bevel?
+- Per the Pajdo website, all three read the same Apple Health data; Pajdo shows a mood instead of a score and lets you ask about your numbers on the iPhone. Per their App Store listings, Athlytic and Bevel centre on recovery scores and are free downloads with a Pro subscription. PromptQuorum has not c
+- Why is it called "Fitness & Habit Tracker: Pajdo" on the App Store?
+- The 1.5.1 release notes (14 November 2026) say Pajdo has a new name on the App Store so that people looking for a health and sleep tracker can find it, and that everything works as before. The title differs by storefront, for example "Gewohnheiten & Fitness: Pajdo" on the German store.
+- Pajdo is a free Apple Health companion that, per its maker, answers questions on the iPhone through Apple Intelligence, with eight moods, charts behind every finding, free coaching plans and Pro tools for workout planning. Its latest release came out on 6 December 2026 and new versions keep arriving
+- [Pajdo on the App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) — price, version history, release notes, requirements, age rating, privacy label and in-app purchases, read on 22 December 2026.
+- [Pajdo website](https://get-pajdo.app/) — features, plans, AI and privacy claims and languages, read on 22 December 2026.
+- [Pajdo privacy policy](https://get-pajdo.app/privacy/) — operator, data handling, analytics and retention, dated 29 October 2026, read on 22 December 2026.
+- [Pajdo press page](https://get-pajdo.app/press/) — developer location and press kit, read on 22 December 2026.
+- [Pajdo comparison page](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — the developer\'s own comparison of seven apps, read on 22 December 2026.
+- [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755) and [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) on the App Store — price model and features, read on 22 December 2026.
+- [Apple Health](https://www.apple.com/health/) — Apple\'s description of the Health app, read on 22 December 2026.
+- [Local AI on iPhone Guide](/power-local-llm/local-ai-on-iphone-guide) — what local AI can and cannot do on an iPhone.
+- Pajdo review: a free, closed-source iPhone and Apple Watch app that explains Apple Health data and, per its maker, answers questions with Apple Intelligence on the device. Updates, pricing, alternatives, privacy and what the sources do not confirm.
+- Pajdo ist eine App für iPhone, iPad und Apple Watch, die Apple-Health-Daten liest und Fragen dazu laut Entwickler mit Apple Intelligence auf dem Gerät beantwortet. Der App Store führt sie unter dem Verkäufernamen Josip Markovic, demselben Entwickler wie [Castmates](/de/power-local-llm/castmates-revi
+- Pajdo-Rezension: kostenlose iPhone- und Apple-Watch-App, die Apple-Health-Daten erklärt und laut Entwickler auf dem Gerät antwortet. Updates, Preise.
+- Pajdo-Rezension: ein kostenloser, nicht quelloffener Apple-Health-Begleiter für iPhone und Apple Watch, zuletzt aktualisiert am 6. Dezember 2026. Preise, Datenschutz, Alternativen und was die Quellen nicht bestätigen.
+- **Pajdo ist eine kostenlose App für iPhone und Apple Watch, die Apple-Health-Daten als eine von acht Stimmungen zeigt und laut Entwickler Fragen auf dem Gerät beantwortet.** Sie ist nicht quelloffen, erfordert iOS 26 und wurde laut App Store zuletzt am 6. Dezember 2026 aktualisiert.
+- Laut Website und Datenschutzerklärung ja: Gesundheitsdaten, Berechnungen und die Beantwortung von Fragen bleiben auf dem Gerät, ohne Konto. Optionale Nutzungsstatistiken, der Kaufstatus und bei aktivierter Kalender-Synchronisierung Kalendereinträge können es verlassen. Außerhalb des Entwicklers kann
+- Kostenlos im [App Store](https://apps.apple.com/de/app/gewohnheiten-fitness-pajdo/id6811650058) für iPhone, iPad und Apple Watch; laut Eintrag ab iOS, iPadOS und watchOS 26.0.
+- Zuletzt aktualisiert am 6. Dezember 2026 (Version 1.7), laut Versionsverlauf im App Store, gelesen am 22. Dezember 2026.
+- Weitere Apple-Watch-Gesundheits-Apps
+- Was PromptQuorum nicht überprüfen konnte
+- Entwickler: Markovic Software, laut Presseseite ein Einzelunternehmen in Kroatien, das auch Castmates und Lyonesse herstellt; kein öffentlicher Quellcode.
+- Pflege: Die erste Veröffentlichung erfolgte am 13. Oktober 2026, Version 1.7 am 6. Dezember 2026, laut Versionsverlauf im App Store, gelesen am 22. Dezember 2026; daher gilt keine Warnung vor einem veralteten Projekt.
+- Erfahrungswerte: Die App-Store-Seiten für die USA, Deutschland, Japan und Korea zeigten am 22. Dezember 2026 keine Bewertungen, und PromptQuorum fand keine unabhängige Rezension.
+- Anforderungen: iOS, iPadOS bzw. watchOS 26.0 oder neuer; eine Apple Watch ist optional, liefert aber Schlaf- und Herzdaten.
+- Sprachen: Die App folgt der iPhone-Sprache und nennt 17, darunter Deutsch und acht der neun Sprachen dieser Website (ohne Arabisch).
+- Prüfung durch den Hersteller: Josip Markovic, der Entwickler, hat die erste Fassung dieser Seite am 26. Oktober 2026 durchgesehen und eine Anmerkung geliefert (siehe Vom Entwickler).
+- Diese Rezension stützt sich auf den App-Store-Eintrag sowie Website, Presseseite und Datenschutzerklärung des Entwicklers, gelesen am 22. Dezember 2026. PromptQuorum hat die App weder installiert noch getestet oder gemessen. Pajdo ist eine Wellness-App, und diese Rezension ist keine medizinische Ber
+- [App Store](https://apps.apple.com/de/app/gewohnheiten-fitness-pajdo/id6811650058) (ab iOS, iPadOS, watchOS 26.0, 109,7 MB)
+- [get-pajdo.app](https://get-pajdo.app/de/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/de/privacy/) (Datum: 29. Oktober 2026)
+- [get-pajdo.app/privacy](https://get-pajdo.app/de/privacy/#consumer-health-data) (Abschnitt)
+- [get-pajdo.app/press](https://get-pajdo.app/de/press/)
+- Gelesene Version: 1.7, laut App-Store-Eintrag (gelesen am 22. Dezember 2026) am 6. Dezember 2026 veröffentlicht; die erste Veröffentlichung war am 13. Oktober 2026. Der Eintrag nennt zusätzlich Macs mit Apple Silicon und Apple Vision Pro als kompatibel. Die KI-Antworten erfordern ein Gerät, das Appl
+- **Pajdo ist kostenlos ladbar, und Pajdo Pro wird als Monats- oder Jahresabo oder als einmaliger Lifetime-Kauf verkauft.** Laut Eintrag gibt es keine kostenlose Testphase, weil die kostenlose Version zeitlich nicht begrenzt ist. Die Preise stammen aus dem deutschen App Store, gelesen am 22. Dezember 
+- Der US-Store zeigt 7,99 $, 39,99 $ und 69,99 $; der japanische Store 1.300 ¥, 6.000 ¥ und 11.000 ¥; der brasilianische Store R$ 49,90, R$ 249,90 und R$ 499,90; der koreanische Store 12.000 ₩, 66.000 ₩ und 110.000 ₩. Die Preise waren am 26. Oktober 2026 dieselben. Abos verlängern sich, bis Sie in Ihr
+- Die kostenlose Stufe erlaubt 5 Fragen pro Woche zu Schlaf, Herz oder Workouts; Pro hebt das Limit auf. Laut den Release Notes zu 1.3.7 und 1.5.2 zählen per Tipp beantwortete Fragen nicht zu den kostenlosen.
+- Einen 30-Tage-Neustart wählen
+- Optional, ab Version 1.7: Wählen Sie ein Ziel, etwa mehr Bewegung oder besseren Schlaf. Laut Release Notes werden Tage aus Apple Health abgehakt, pro Woche ist ein Ruhetag-Pass erlaubt, und Pokale gibt es nach 7, 14, 21 und 30 Tagen.
+- **Jeder der folgenden Punkte stammt aus dem App-Store-Eintrag samt Release Notes, der Website oder der Datenschutzerklärung, gelesen am 22. Dezember 2026.**
+- **Smalltalk und Gedächtnis.** Laut Release Notes zu 1.5.2 (19. November 2026) merkt sich Pajdo mit Apple Intelligence das Gespräch des Tages und zeigt eine Ansicht „What I know about you“.
+- **Coaching-Pläne.** Laut Release Notes: Walk to run (kostenlos, 9 Wochen), Get into riding (kostenlos, 8 Wochen mit je 3 Fahrten), ein 30-Tage-Neustart (kostenlos, seit 1.7), Wettkampfpläne aus einem Lauftrainer-Interview und für Pro Eventfahrten über 50, 100 oder 160 km.
+- **Pro-Werkzeuge.** Trainingspläne, die sich an Schlaf und HRV anpassen und an die Apple Watch gesendet werden können, Wettkampfpläne von 5 km bis Marathon, Zwei-Wochen-Tests wie eine Koffein-Sperrzeit, Korrelationen, Trainingsbelastung, ein sich selbst verschlagwortendes Tagebuch und ein PDF-Bericht
+- **Der Versionsverlauf im App Store nennt 18 Veröffentlichungen zwischen dem 15. Oktober und dem 6. Dezember 2026; Version 1.7 ist die neueste.** Die Tabelle fasst die am 22. Dezember 2026 gelesenen Release Notes zusammen; der Entwickler schreibt sie, und PromptQuorum hat die Änderungen nicht geteste
+- Kostenloser 30-Tage-Neustart, Ruhetag-Pass, Pokale
+- Smalltalk; Tagesgedächtnis; „What I know about you“
+- US-Store-Name geändert in Fitness & Habit Tracker
+- Lauftrainer-Interview für Wettkampfpläne, Wochen-Check-in
+- Radfahren: Fahrten, Rekorde, 8-Wochen- und Eventpläne
+- Pajdo\'s lab: Pro-Zwei-Wochen-Tests, z. B. Koffein-Sperrzeit
+- Walk to run (kostenlos, 9 Wochen), Rückfragen
+- Atempausen, leichterer Wettkampfplan, Schlafbewertung
+- Die Release Notes zu 1.5.2 und 1.7 enden mit „As always, it all stays on your device.“ Das ist die Aussage des Entwicklers; was laut Erklärung das Telefon verlässt, steht im Abschnitt Datenschutz und Netzwerknutzung.
+- Weitere Apple-Watch-Gesundheits-Apps
+- **Pajdo ist eine von mehreren Apps, die dieselben Apple-Health-Daten lesen; der Unterschied liegt in der Darstellung und darin, wo Fragen beantwortet werden.** Die Pajdo-Website sagt das auch über Athlytic und Bevel: „They all read the same Apple Health data. Pajdo turns it into a mood instead of a 
+- Der Entwickler veröffentlicht außerdem einen [Vergleich von sieben Apps](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) und schreibt: „We make Pajdo, so we\'re not neutral.“ PromptQuorum fand bei Suchen auf Englisch, Koreanisch, Japanisch und Deutsch am 22. Dezember 2026 keine unabhängig
+- Kostenlos; Pro-Abo oder Lifetime
+- Stimmungen, Fragen laut Entwickler auf dem iPhone
+- [Athlytic](https://apps.apple.com/de/app/athlytic-fitness-erholung/id1543571755)
+- Erholungs-/Belastungswerte; Fragen per Apple Intelligence
+- [Bevel](https://apps.apple.com/de/app/bevel-ki-gesundheitscoach/id6456176249)
+- Werte für Erholung, Schlaf, Belastung, Stress, Ernährung
+- [Apple Health App](https://www.apple.com/de/health/)
+- Auf dem iPhone vorinstalliert
+- Tagesform- und Schlafwerte laut Apples Health-Seite
+- **Die Datenschutzerklärung mit Datum vom 29. Oktober 2026 sagt, Gesundheitsdaten verließen das Telefon nie und keine Ihrer Daten gingen „an uns, an Analysedienste, an iCloud oder an einen KI-Dienst in der Cloud“.** Sie ergänzt, die KI, die Ihre Fragen beantwortet, laufe ebenfalls auf Ihrem Gerät, Ge
+- Was das Telefon verlässt, ist begrenzt. Nutzungsanalysen gehen nur mit Ihrer Einwilligung an Mixpanel, gespeichert in der EU, unter einer zufälligen ID und ohne Gesundheitswerte oder Tagebuchtext, und werden nach zwei Jahren gelöscht. RevenueCat erhält den Kaufstatus und eine anonyme ID, Apple wicke
+- Die Erklärung nennt einige Lesezugriffe und Ausnahmen: Radleistung und FTP, Periodentage für die Zyklus-Wahrnehmung, einen optionalen Import eines Apple-Health-Exports und die optionale Funktion „Runs in my calendar“, bei der die Synchronisierung mit iCloud- oder Google-Kalender Einträge vom Telefon
+- Die Erklärung verweist auf die kroatische Datenschutzbehörde AZOP als mögliche Aufsichtsbehörde und enthält einen Abschnitt zu Verbrauchergesundheitsdaten, der den US-Bundesstaat Washington nennt.
+- Josip Markovic, der Entwickler von Pajdo, hat den Entwurf dieser Rezension am 26. Oktober 2026 durchgesehen und die folgende Anmerkung geschickt. Sie wird als Aussage des Entwicklers wiedergegeben, nicht als unabhängige redaktionelle Bewertung von PromptQuorum. Die am 22. Dezember 2026 ergänzten Abs
+- **Läufer und Radeinsteiger, die erholungsbasierte Pläne wünschen.** Die Wettkampfpläne und Trainingsvorschläge sind Pro-Funktionen; die Einsteigerpläne für Walk to run und Radfahren sind laut Release Notes kostenlos.
+- Was PromptQuorum nicht überprüfen konnte
+- **Erfahrungswerte.** Die App erschien erstmals im Oktober 2026, die App-Store-Seiten für die USA, Deutschland, Japan und Korea zeigten am 22. Dezember 2026 keine Bewertungen, und eine Support-Zusage gibt es nicht.
+- Gibt es Pajdo auf Deutsch, und welche Sprachen werden unterstützt?
+- Ja. Website und Eintrag nennen 17 Sprachen, darunter Deutsch, Englisch, Französisch, Spanisch, Portugiesisch, Japanisch, Koreanisch und Chinesisch; die App folgt der auf dem iPhone eingestellten Sprache. Der deutsche App-Store-Eintrag heißt „Gewohnheiten & Fitness: Pajdo“ (Preise 8,99 €, 44,99 € und
+- Wird Pajdo noch aktualisiert?
+- Laut Versionsverlauf im App Store, gelesen am 22. Dezember 2026, ja: Version 1.7 erschien am 6. Dezember 2026, nach Veröffentlichungen im Abstand weniger Tage seit dem 15. Oktober 2026. PromptQuorum zeigt eine Warnung für Apps ohne Update seit mehr als drei Monaten; sie trifft hier nicht zu.
+- Wie unterscheidet sich Pajdo von Athlytic oder Bevel?
+- Laut Pajdo-Website lesen alle drei dieselben Apple-Health-Daten; Pajdo zeigt eine Stimmung statt eines Werts und lässt Sie auf dem iPhone Fragen zu Ihren Zahlen stellen. Laut ihren App-Store-Einträgen stehen bei Athlytic und Bevel Erholungswerte im Mittelpunkt, beide sind kostenlos ladbar mit Pro-Ab
+- Warum heißt die App im App Store „Gewohnheiten & Fitness: Pajdo“?
+- Laut den Release Notes zu 1.5.1 (14. November 2026) hat Pajdo im App Store einen neuen Namen, damit Menschen, die einen Gesundheits- und Schlaf-Tracker suchen, die App finden; alles funktioniere wie zuvor. Der Titel unterscheidet sich je nach Storefront, im US-Store lautet er „Fitness & Habit Tracke
+- Pajdo ist ein kostenloser Apple-Health-Begleiter, der laut Entwickler Fragen über Apple Intelligence auf dem iPhone beantwortet, mit acht Stimmungen, Diagrammen hinter jeder Aussage, kostenlosen Coaching-Plänen und Pro-Werkzeugen für die Trainingsplanung. Die App wurde am 6. Dezember 2026 zuletzt ak
+- [Pajdo im App Store](https://apps.apple.com/de/app/gewohnheiten-fitness-pajdo/id6811650058) — Preis, Versionsverlauf, Release Notes, Anforderungen, Altersfreigabe, Datenschutzlabel und In-App-Käufe, gelesen am 22. Dezember 2026.
+- [Pajdo-Website](https://get-pajdo.app/de/) — Funktionen, Tarife, Angaben zu KI und Datenschutz sowie Sprachen, gelesen am 22. Dezember 2026.
+- [Pajdo-Datenschutzerklärung](https://get-pajdo.app/de/privacy/) — Betreiber, Datenverarbeitung, Analysen und Aufbewahrung, Datum 29. Oktober 2026, gelesen am 22. Dezember 2026.
+- [Pajdo-Presseseite](https://get-pajdo.app/de/press/) — Standort des Entwicklers und Pressekit, gelesen am 22. Dezember 2026.
+- [Pajdo-Vergleichsseite](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — der eigene Vergleich von sieben Apps durch den Entwickler (auf Englisch), gelesen am 22. Dezember 2026.
+- [Athlytic](https://apps.apple.com/de/app/athlytic-fitness-erholung/id1543571755) und [Bevel](https://apps.apple.com/de/app/bevel-ki-gesundheitscoach/id6456176249) im App Store — Preismodell und Funktionen, gelesen am 22. Dezember 2026.
+- [Apple Health](https://www.apple.com/de/health/) — Apples Beschreibung der Health-App, gelesen am 22. Dezember 2026.
+- [Lokale KI auf dem iPhone: Leitfaden](/de/power-local-llm/local-ai-on-iphone-guide) — was lokale KI auf dem iPhone kann und was nicht.
+- Pajdo es una app para iPhone, iPad y Apple Watch que lee los datos de Apple Health y, según su desarrollador, responde preguntas sobre ellos con Apple Intelligence en el dispositivo. Figura con el nombre de vendedor Josip Markovic, el mismo desarrollador de [Castmates](/es/power-local-llm/castmates-
+- Reseña de Pajdo: app gratis para iPhone y Apple Watch que explica datos de Apple Health y, según su desarrollador, responde en el dispositivo. Precios.
+- Reseña de Pajdo: un compañero de Apple Health gratuito y de código cerrado para iPhone y Apple Watch, actualizado por última vez el 6 de diciembre de 2026. Precios, privacidad, alternativas y lo que las fuentes no confirman.
+- **Pajdo es una app gratuita para iPhone y Apple Watch que muestra datos de Apple Health como uno de ocho estados de ánimo y, según su desarrollador, responde en el dispositivo.** Es de código cerrado, requiere iOS 26 y se actualizó el 6 de diciembre de 2026.
+- Según su sitio web y su política de privacidad, sí: los datos de salud, los cálculos y las respuestas a las preguntas se quedan en el dispositivo, sin cuenta. Las estadísticas de uso opcionales, el estado de la compra y, si activas la sincronización del calendario, las entradas del calendario pueden
+- Gratis en el [App Store](https://apps.apple.com/es/app/h%C3%A1bitos-y-fitness-pajdo/id6811650058) para iPhone, iPad y Apple Watch; según la ficha, requiere iOS, iPadOS y watchOS 26.0 o posterior.
+- Última actualización el 6 de diciembre de 2026 (versión 1.7), según el historial de versiones del App Store, leído el 22 de diciembre de 2026.
+- Actualizaciones recientes
+- Otras apps de salud para Apple Watch
+- Lo que PromptQuorum no pudo verificar
+- Pajdo es un compañero de Apple Health de código cerrado para iPhone y Apple Watch que, según su desarrollador, ejecuta las respuestas a tus preguntas en el dispositivo mediante Apple Intelligence, sin cuenta y con un nivel gratuito.
+- Desarrollador: Markovic Software, un negocio de autónomo en Croacia según su página de prensa, que también hace Castmates y Lyonesse; sin código fuente público.
+- Mantenimiento: primer lanzamiento el 13 de octubre de 2026 y versión 1.7 el 6 de diciembre de 2026, según el historial de versiones del App Store leído el 22 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.
+- Historial: las fichas del App Store de EE. UU., Alemania, Japón y Corea no mostraban valoraciones el 22 de diciembre de 2026, y PromptQuorum no encontró ninguna reseña independiente.
+- Requisitos: iOS, iPadOS y watchOS 26.0 o posterior; un Apple Watch es opcional, pero aporta datos de sueño y de corazón.
+- Revisión del creador: Josip Markovic, el desarrollador, revisó la primera versión de esta página el 26 de octubre de 2026 y aportó una nota (véase «La palabra del desarrollador»).
+- Esta reseña se basa en la ficha del App Store, el sitio web, la página de prensa y la política de privacidad del desarrollador, leídos el 22 de diciembre de 2026. PromptQuorum no ha instalado, probado ni medido la app. Pajdo es una app de bienestar y esta reseña no es asesoramiento médico.
+- [App Store](https://apps.apple.com/es/app/h%C3%A1bitos-y-fitness-pajdo/id6811650058) (iOS, iPadOS, watchOS 26.0 o posterior, 109,7 MB)
+- [get-pajdo.app](https://get-pajdo.app/es/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/es/privacy/) (fecha: 29 de octubre de 2026)
+- [get-pajdo.app/privacy](https://get-pajdo.app/es/privacy/#consumer-health-data) (sección)
+- [get-pajdo.app/press](https://get-pajdo.app/es/press/)
+- Versión leída: 1.7, publicada el 6 de diciembre de 2026 según la ficha del App Store leída el 22 de diciembre de 2026; el primer lanzamiento fue el 13 de octubre de 2026. La ficha indica además compatibilidad con Mac con chip Apple y con Apple Vision Pro. Las respuestas de IA requieren un dispositiv
+- **Pajdo se descarga gratis, y Pajdo Pro se vende como suscripción mensual o anual o como compra única de por vida.** La ficha dice que no hay prueba gratuita porque la versión gratuita no tiene límite de tiempo. Los precios de abajo son del App Store de España, leídos el 22 de diciembre de 2026, y v
+- Preguntas ilimitadas, historial, planes de entrenamiento
+- La tienda de EE. UU. muestra 7,99 $, 39,99 $ y 69,99 $; las de Alemania y Francia, los mismos importes en euros que la de España; la de Japón, 1.300 ¥, 6.000 ¥ y 11.000 ¥; la de Brasil, R$ 49,90, R$ 249,90 y R$ 499,90; la de Corea, 12.000 ₩, 66.000 ₩ y 110.000 ₩. Los precios eran los mismos el 26 de
+- El plan gratuito permite 5 preguntas por semana sobre tu sueño, tu corazón o tus entrenamientos; Pro elimina el límite. Según las notas de las versiones 1.3.7 y 1.5.2, las preguntas que respondes con un toque no gastan las gratuitas.
+- Elige un nuevo comienzo de 30 días
+- Opcional, desde la versión 1.7: elige un objetivo, como moverte más o dormir mejor. Según las notas de la versión, los días se marcan desde Apple Health, se permite un pase de descanso por semana y hay trofeos a los 7, 14, 21 y 30 días.
+- **Cada punto de abajo procede de la ficha del App Store y sus notas de versión, del sitio web o de la política de privacidad, leídos el 22 de diciembre de 2026.**
+- **Charla y memoria.** Según las notas de la versión 1.5.2 (19 de noviembre de 2026), con Apple Intelligence Pajdo recuerda la conversación del día y muestra una vista «What I know about you».
+- **Planes de entrenamiento guiado.** Según las notas de la versión: Walk to run (gratis, 9 semanas), Get into riding (gratis, 8 semanas de 3 salidas), un nuevo comienzo de 30 días (gratis, desde la 1.7), planes de carrera a partir de una entrevista con un entrenador de running y, en Pro, salidas en b
+- **Herramientas Pro.** Planes de entrenamiento que se adaptan al sueño y a la HRV y se pueden enviar al Apple Watch, planes de carrera de 5K a maratón, pruebas de dos semanas como un toque de queda de cafeína, correlaciones, carga de entrenamiento, un diario que se etiqueta solo y un informe en PDF p
+- Actualizaciones recientes
+- **El historial de versiones del App Store enumera 18 lanzamientos entre el 15 de octubre y el 6 de diciembre de 2026, y la versión 1.7 es la más reciente.** La tabla resume las notas de versión leídas el 22 de diciembre de 2026; las escribe el desarrollador, y PromptQuorum no ha probado los cambios.
+- Nuevo comienzo gratis de 30 días, pase de descanso, trofeos
+- Charla; memoria diaria; «What I know about you»
+- Nombre en la tienda de EE. UU.: Fitness & Habit Tracker
+- Entrevista de running para planes, balance semanal
+- Ciclismo: salidas, récords, planes de 8 semanas y de evento
+- Pajdo\'s lab: pruebas Pro de dos semanas, p. ej. cafeína
+- Walk to run (gratis, 9 semanas), preguntas de seguimiento
+- Pausas de respiración, plan más suave, valorar el sueño
+- Las notas de las versiones 1.5.2 y 1.7 terminan con «As always, it all stays on your device.» Es una afirmación del desarrollador; lo que según la política sale del teléfono está en Privacidad y uso de red.
+- Otras apps de salud para Apple Watch
+- **Pajdo es una de varias apps que leen los mismos datos de Apple Health, así que la diferencia está en la presentación y en dónde se responden las preguntas.** El sitio web de Pajdo dice lo mismo de Athlytic y Bevel: «They all read the same Apple Health data. Pajdo turns it into a mood instead of a 
+- El desarrollador también publica una [comparación de siete apps](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) y escribe «We make Pajdo, so we\'re not neutral.» PromptQuorum no encontró ninguna reseña independiente ni comparación práctica de Pajdo en búsquedas en inglés, coreano, japoné
+- Gratis; Pro por suscripción o de por vida
+- Estados; respuestas en el iPhone, según el desarrollador
+- [Athlytic](https://apps.apple.com/es/app/athlytic-forma-y-recuperaci%C3%B3n/id1543571755)
+- Descarga gratis; suscripción Pro
+- Recuperación y esfuerzo; preguntas con Apple Intelligence
+- [Bevel](https://apps.apple.com/es/app/bevel-coach-de-salud-ia/id6456176249)
+- Descarga gratis; suscripción Pro
+- Recuperación, sueño, esfuerzo, estrés, nutrición
+- [App Salud de Apple](https://www.apple.com/es/health/)
+- Preinstalada en el iPhone
+- Preparación y sueño, según la página de Apple
+- **La política de privacidad, con fecha del 29 de octubre de 2026, dice que los datos de salud nunca salen del teléfono y que ninguno de tus datos va «a nosotros, a analítica, a iCloud ni a un servicio de IA en la nube».** Añade que la IA que responde a tus preguntas también se ejecuta en tu disposit
+- Lo que sí sale del teléfono es limitado. La analítica de uso va a Mixpanel, almacenada en la UE, solo si das tu consentimiento, con un ID aleatorio y sin valores de salud ni texto del diario, y se borra a los dos años. RevenueCat recibe el estado de la compra y un ID anónimo, Apple gestiona los pago
+- La política enumera algunas lecturas y excepciones: potencia y FTP de ciclismo, días de regla para la conciencia del ciclo, una importación opcional de una exportación de Apple Health y una función opcional «Runs in my calendar», en la que la sincronización con el calendario de iCloud o Google saca 
+- La política señala a la autoridad croata de protección de datos AZOP como posible regulador y tiene una sección de datos de salud del consumidor que cita el estado de Washington.
+- Josip Markovic, el desarrollador de Pajdo, revisó el borrador de esta reseña el 26 de octubre de 2026 y envió la nota siguiente. Se presenta como palabras del propio desarrollador, no como valoración editorial independiente de PromptQuorum. Las secciones de versiones, alternativas y fuentes añadidas
+- **Corredores y ciclistas principiantes que quieren planes basados en la recuperación.** Los planes de carrera y las sugerencias de entrenamiento son funciones Pro; los planes de iniciación para caminar a correr y para montar en bici son gratuitos según las notas de la versión.
+- Lo que PromptQuorum no pudo verificar
+- **Historial.** La app se lanzó en octubre de 2026, las fichas del App Store de EE. UU., Alemania, Japón y Corea no mostraban valoraciones el 22 de diciembre de 2026 y no se da ningún compromiso de soporte.
+- ¿Qué idiomas admite y hay versión en español?
+- El sitio web y la ficha nombran 17 idiomas, entre ellos español, inglés, alemán, francés, portugués, japonés, coreano y chino; la app sigue el idioma configurado en el iPhone. La ficha española se llama «App Hábitos y fitness: Pajdo» (8,99 €, 44,99 € y 79,99 €) y el sitio web existe en español en [g
+- ¿Pajdo se sigue actualizando?
+- Según el historial de versiones del App Store, leído el 22 de diciembre de 2026, sí: la versión 1.7 salió el 6 de diciembre de 2026, tras lanzamientos cada pocos días desde el 15 de octubre de 2026. PromptQuorum muestra una advertencia para las apps sin actualizar en más de tres meses; aquí no se ap
+- ¿En qué se diferencia Pajdo de Athlytic o Bevel?
+- Según el sitio web de Pajdo, las tres leen los mismos datos de Apple Health; Pajdo muestra un estado de ánimo en lugar de una puntuación y te deja preguntar por tus cifras en el iPhone. Según sus fichas del App Store, Athlytic y Bevel se centran en puntuaciones de recuperación y son de descarga grat
+- ¿Por qué se llama «App Hábitos y fitness: Pajdo» en el App Store?
+- Según las notas de la versión 1.5.1 (14 de noviembre de 2026), Pajdo tiene un nombre nuevo en el App Store para que quienes buscan un rastreador de salud y sueño lo encuentren, y todo funciona como antes. El título cambia según la tienda; en la de EE. UU. es «Fitness & Habit Tracker: Pajdo».
+- Pajdo es un compañero de Apple Health gratuito que, según su desarrollador, responde a tus preguntas en el iPhone mediante Apple Intelligence, con ocho estados de ánimo, gráficos detrás de cada hallazgo, planes guiados gratuitos y herramientas Pro para planificar entrenamientos. Se actualizó por últ
+- [Pajdo en el App Store](https://apps.apple.com/es/app/h%C3%A1bitos-y-fitness-pajdo/id6811650058) — precio, historial de versiones, notas de versión, requisitos, clasificación por edad, etiqueta de privacidad y compras dentro de la app, leídos el 22 de diciembre de 2026.
+- [Sitio web de Pajdo](https://get-pajdo.app/es/) — funciones, planes, afirmaciones sobre IA y privacidad e idiomas, leídos el 22 de diciembre de 2026.
+- [Política de privacidad de Pajdo](https://get-pajdo.app/es/privacy/) — operador, tratamiento de datos, analítica y conservación, con fecha del 29 de octubre de 2026, leída el 22 de diciembre de 2026.
+- [Página de prensa de Pajdo](https://get-pajdo.app/es/press/) — ubicación del desarrollador y kit de prensa, leídos el 22 de diciembre de 2026.
+- [Página de comparación de Pajdo](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — la comparación de siete apps del propio desarrollador (en inglés), leída el 22 de diciembre de 2026.
+- [Athlytic](https://apps.apple.com/es/app/athlytic-forma-y-recuperaci%C3%B3n/id1543571755) y [Bevel](https://apps.apple.com/es/app/bevel-coach-de-salud-ia/id6456176249) en el App Store — modelo de precio y funciones, leídos el 22 de diciembre de 2026.
+- [Apple Salud](https://www.apple.com/es/health/) — la descripción de Apple de la app Salud, leída el 22 de diciembre de 2026.
+- [IA local en el iPhone: guía](/es/power-local-llm/local-ai-on-iphone-guide) — qué puede y qué no puede hacer la IA local en un iPhone.
+- Avis sur Pajdo : compagnon Apple Health qui répond sur l\'iPhone
+- Avis sur Pajdo : compagnon Apple Health sur l\'iPhone
+- Pajdo est une application pour iPhone, iPad et Apple Watch qui lit les données d\'Apple Health et, selon son développeur, répond aux questions à leur sujet avec Apple Intelligence, sur l\'appareil. Elle est publiée sous le nom de vendeur Josip Markovic, le même développeur que [Castmates](/fr/power-
+- Avis sur Pajdo : appli gratuite iPhone et Apple Watch qui explique les données Apple Health et, selon son développeur, répond sur l\'appareil. Prix.
+- Avis sur Pajdo : un compagnon Apple Health gratuit et propriétaire pour iPhone et Apple Watch, mis à jour pour la dernière fois le 6 décembre 2026. Prix, vie privée, alternatives et points que les sources ne confirment pas.
+- **Pajdo est une appli gratuite pour iPhone et Apple Watch qui affiche les données Apple Health sous forme d\'une de huit humeurs et, selon son développeur, répond sur l\'appareil.** Elle est propriétaire, exige iOS 26 et a reçu sa dernière version le 6 décembre 2026 (App Store).
+- D\'après son site et sa politique de confidentialité, oui : les données de santé, les calculs et les réponses aux questions restent sur l\'appareil, sans compte. Des statistiques d\'usage facultatives, l\'état des achats et, si vous activez la synchronisation du calendrier, des entrées de calendrier
+- Gratuite sur l\'[App Store](https://apps.apple.com/fr/app/habitudes-sport-pajdo/id6811650058) pour iPhone, iPad et Apple Watch ; selon la fiche, iOS, iPadOS et watchOS 26.0 ou plus récent.
+- Dernière mise à jour le 6 décembre 2026 (version 1.7), d\'après l\'historique des versions de l\'App Store, lu le 22 décembre 2026.
+- Autres applis santé pour Apple Watch
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Pajdo est un compagnon Apple Health propriétaire pour iPhone et Apple Watch qui, selon son développeur, répond aux questions sur l\'appareil grâce à Apple Intelligence, sans compte et avec un niveau gratuit.
+- Développeur : Markovic Software, une entreprise individuelle en Croatie selon sa page presse, qui réalise aussi Castmates et Lyonesse ; pas de code source public.
+- Maintenance : première version le 13 octobre 2026 et version 1.7 le 6 décembre 2026, d\'après l\'historique des versions de l\'App Store lu le 22 décembre 2026, donc aucun avertissement de projet abandonné ne s\'applique.
+- Retours : les pages App Store des États-Unis, d\'Allemagne, du Japon et de Corée n\'affichaient aucune note le 22 décembre 2026, et PromptQuorum n\'a trouvé aucun avis indépendant.
+- Prérequis : iOS, iPadOS et watchOS 26.0 ou plus récent ; une Apple Watch est facultative mais ajoute les données de sommeil et de cœur.
+- Relecture du développeur : Josip Markovic, le développeur, a relu la première version de cette page le 26 octobre 2026 et a fourni une note (voir Le mot du développeur).
+- Cet avis s\'appuie sur la fiche App Store, le site du développeur, sa page presse et sa politique de confidentialité, lus le 22 décembre 2026. PromptQuorum n\'a ni installé, ni testé, ni mesuré l\'appli. Pajdo est une appli de bien-être et cet avis ne constitue pas un conseil médical.
+- [App Store](https://apps.apple.com/fr/app/habitudes-sport-pajdo/id6811650058) (iOS, iPadOS, watchOS 26.0 ou plus, 109,7 Mo)
+- [get-pajdo.app](https://get-pajdo.app/fr/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/fr/privacy/) (date : 29 octobre 2026)
+- [get-pajdo.app/privacy](https://get-pajdo.app/fr/privacy/#consumer-health-data) (section)
+- [get-pajdo.app/press](https://get-pajdo.app/fr/press/)
+- Version lue : 1.7, publiée le 6 décembre 2026 d\'après la fiche App Store lue le 22 décembre 2026 ; la première version date du 13 octobre 2026. La fiche indique aussi la compatibilité avec les Mac à puce Apple et l\'Apple Vision Pro. Les réponses IA exigent un appareil compatible avec Apple Intelli
+- **Pajdo se télécharge gratuitement, et Pajdo Pro se vend en abonnement mensuel ou annuel, ou en achat unique à vie.** La fiche indique qu\'il n\'y a pas d\'essai gratuit, car la version gratuite n\'a pas de limite de durée. Les prix ci-dessous viennent de l\'App Store français, lu le 22 décembre 202
+- Les 8 humeurs, 30 jours de tendances, 5 questions/semaine
+- Questions illimitées, historique, plans d\'entraînement
+- La boutique américaine affiche 7,99 $, 39,99 $ et 69,99 $ ; la boutique japonaise 1 300 ¥, 6 000 ¥ et 11 000 ¥ ; la boutique brésilienne R$ 49,90, R$ 249,90 et R$ 499,90 ; la boutique coréenne 12 000 ₩, 66 000 ₩ et 110 000 ₩. Les prix étaient les mêmes le 26 octobre 2026. Les abonnements se renouvel
+- L\'offre gratuite autorise 5 questions par semaine sur votre sommeil, votre cœur ou vos entraînements ; Pro supprime la limite. D\'après les notes des versions 1.3.7 et 1.5.2, les questions auxquelles vous répondez d\'un geste ne comptent pas parmi les gratuites.
+- Choisir un nouveau départ de 30 jours
+- Facultatif, depuis la version 1.7 : choisissez un objectif, comme bouger davantage ou mieux dormir. D\'après les notes de version, les jours se cochent depuis Apple Health, un jour de repos par semaine est permis et des trophées arrivent à 7, 14, 21 et 30 jours.
+- **Chaque point ci-dessous vient de la fiche App Store et de ses notes de version, du site ou de la politique de confidentialité, lus le 22 décembre 2026.**
+- **Conversation et mémoire.** D\'après les notes de la version 1.5.2 (19 novembre 2026), avec Apple Intelligence Pajdo se souvient de la conversation du jour et propose une vue « What I know about you ».
+- **Plans d\'accompagnement.** D\'après les notes de version : Walk to run (gratuit, 9 semaines), Get into riding (gratuit, 8 semaines de 3 sorties), un nouveau départ de 30 jours (gratuit, depuis la 1.7), des plans de course issus d\'un entretien avec un coach de course et, en Pro, des sorties vélo d
+- **Outils Pro.** Des plans d\'entraînement qui s\'adaptent au sommeil et à la HRV et peuvent être envoyés à l\'Apple Watch, des plans de course du 5 km au marathon, des tests de deux semaines comme un couvre-feu de la caféine, des corrélations, la charge d\'entraînement, un journal qui s\'étiquette s
+- **L\'historique des versions de l\'App Store compte 18 publications entre le 15 octobre et le 6 décembre 2026, et la version 1.7 est la plus récente.** Le tableau résume les notes de version lues le 22 décembre 2026 ; c\'est le développeur qui les rédige, et PromptQuorum n\'a pas testé les changemen
+- Nouveau départ gratuit de 30 jours, jour de repos, trophées
+- Conversation ; mémoire du jour ; « What I know about you »
+- Nom sur l\'App Store américain : Fitness & Habit Tracker
+- Entretien de coach pour plans de course, bilan hebdomadaire
+- Vélo : sorties, records, plans de 8 semaines et d\'événement
+- Pajdo\'s lab : tests Pro de deux semaines, ex. caféine
+- Walk to run (gratuit, 9 semaines), questions de suivi
+- Pauses respiration, plan de course allégé, note de sommeil
+- Les notes des versions 1.5.2 et 1.7 se terminent par « As always, it all stays on your device. » C\'est une déclaration du développeur ; ce qui, selon la politique, quitte le téléphone figure dans Vie privée et usage du réseau.
+- Autres applis santé pour Apple Watch
+- **Pajdo est l\'une des nombreuses applis qui lisent les mêmes données Apple Health ; la différence tient à la présentation et à l\'endroit où l\'on répond aux questions.** Le site de Pajdo dit la même chose d\'Athlytic et de Bevel : « They all read the same Apple Health data. Pajdo turns it into a m
+- Le développeur publie aussi une [comparaison de sept applis](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) et écrit « We make Pajdo, so we\'re not neutral. » PromptQuorum n\'a trouvé aucun avis indépendant ni comparaison en conditions réelles de Pajdo lors de recherches en anglais, coré
+- Gratuite ; Pro par abonnement ou à vie
+- Humeurs ; réponses sur l\'iPhone, selon le développeur
+- [Athlytic](https://apps.apple.com/fr/app/athlytic-forme-r%C3%A9cup%C3%A9ration/id1543571755)
+- Téléchargement gratuit ; abonnement Pro
+- Récupération et effort ; questions via Apple Intelligence
+- [Bevel](https://apps.apple.com/fr/app/bevel-coach-sant%C3%A9-ia/id6456176249)
+- Téléchargement gratuit ; abonnement Pro
+- Scores récupération, sommeil, effort, stress, nutrition
+- [Appli Santé d\'Apple](https://www.apple.com/fr/health/)
+- Préinstallée sur l\'iPhone
+- Scores de forme et de sommeil, selon la page Santé d\'Apple
+- **La politique de confidentialité, datée du 29 octobre 2026, dit que les données de santé ne quittent jamais le téléphone et qu\'aucune de vos données ne va « chez nous, chez un service d\'analyse, dans iCloud ni vers un service d\'IA dans le cloud ».** Elle ajoute que l\'IA qui répond à vos questio
+- Ce qui quitte le téléphone est limité. Les analyses d\'usage vont à Mixpanel, stockées dans l\'UE, uniquement avec votre consentement, sous un identifiant aléatoire et sans valeurs de santé ni texte du journal, et sont supprimées après deux ans. RevenueCat reçoit l\'état des achats et un identifiant
+- La politique énumère quelques lectures et exceptions : puissance et FTP en vélo, jours de règles pour la prise en compte du cycle, une importation facultative d\'un export Apple Health et une fonction facultative « Runs in my calendar », où la synchronisation avec le calendrier iCloud ou Google fait
+- La politique renvoie à l\'autorité croate de protection des données AZOP comme régulateur possible et comporte une section sur les données de santé grand public qui cite l\'État de Washington.
+- Josip Markovic, le développeur de Pajdo, a relu le projet de cet avis le 26 octobre 2026 et envoyé la note ci-dessous. Elle est présentée comme les propres mots du développeur, et non comme l’évaluation éditoriale indépendante de PromptQuorum. Les sections sur les versions, les alternatives et les s
+- **Les coureurs et les cyclistes débutants qui veulent des plans fondés sur la récupération.** Les plans de course et les suggestions d\'entraînement sont des fonctions Pro ; les plans de départ pour passer de la marche à la course et pour se mettre au vélo sont gratuits d\'après les notes de version
+- Ce que PromptQuorum n\'a pas pu vérifier
+- **Antécédents.** L\'appli est sortie en octobre 2026, les pages App Store des États-Unis, d\'Allemagne, du Japon et de Corée n\'affichaient aucune note le 22 décembre 2026 et aucun engagement de support n\'est donné.
+- Quelles langues sont prises en charge, et Pajdo existe-t-elle en français ?
+- Le site et la fiche citent 17 langues, dont le français, l\'anglais, l\'allemand, l\'espagnol, le portugais, le japonais, le coréen et le chinois ; l\'appli suit la langue réglée sur l\'iPhone. La fiche française s\'appelle « App Habitudes & sport : Pajdo » (8,99 €, 44,99 € et 79,99 €) et le site ex
+- Pajdo est-elle encore mise à jour ?
+- D\'après l\'historique des versions de l\'App Store lu le 22 décembre 2026, oui : la version 1.7 est sortie le 6 décembre 2026, après des publications tous les quelques jours depuis le 15 octobre 2026. PromptQuorum affiche un avertissement pour les applis sans mise à jour depuis plus de trois mois ;
+- En quoi Pajdo diffère-t-elle d\'Athlytic ou de Bevel ?
+- Selon le site de Pajdo, les trois lisent les mêmes données Apple Health ; Pajdo affiche une humeur plutôt qu\'un score et vous laisse poser des questions sur vos chiffres sur l\'iPhone. Selon leurs fiches App Store, Athlytic et Bevel misent sur des scores de récupération et se téléchargent gratuitem
+- Pourquoi s\'appelle-t-elle « App Habitudes & sport : Pajdo » sur l\'App Store ?
+- D\'après les notes de la version 1.5.1 (14 novembre 2026), Pajdo a un nouveau nom sur l\'App Store pour que ceux qui cherchent un suivi de santé et de sommeil la trouvent, et tout fonctionne comme avant. Le titre varie selon la boutique ; sur la boutique américaine, c\'est « Fitness & Habit Tracker:
+- Pajdo est un compagnon Apple Health gratuit qui, selon son développeur, répond aux questions sur l\'iPhone grâce à Apple Intelligence, avec huit humeurs, des graphiques derrière chaque conclusion, des plans d\'accompagnement gratuits et des outils Pro pour planifier ses entraînements. Elle a été mis
+- [Pajdo sur l\'App Store](https://apps.apple.com/fr/app/habitudes-sport-pajdo/id6811650058) — prix, historique des versions, notes de version, prérequis, classification d\'âge, étiquette de confidentialité et achats intégrés, lus le 22 décembre 2026.
+- [Site web de Pajdo](https://get-pajdo.app/fr/) — fonctions, offres, affirmations sur l\'IA et la vie privée, et langues, lus le 22 décembre 2026.
+- [Politique de confidentialité de Pajdo](https://get-pajdo.app/fr/privacy/) — exploitant, traitement des données, analyses et conservation, datée du 29 octobre 2026, lue le 22 décembre 2026.
+- [Page presse de Pajdo](https://get-pajdo.app/fr/press/) — localisation du développeur et kit presse, lus le 22 décembre 2026.
+- [Page de comparaison de Pajdo](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — la comparaison de sept applis par le développeur lui-même (en anglais), lue le 22 décembre 2026.
+- [Athlytic](https://apps.apple.com/fr/app/athlytic-forme-r%C3%A9cup%C3%A9ration/id1543571755) et [Bevel](https://apps.apple.com/fr/app/bevel-coach-sant%C3%A9-ia/id6456176249) sur l\'App Store — modèle de prix et fonctions, lus le 22 décembre 2026.
+- [Apple Santé](https://www.apple.com/fr/health/) — la description de l\'appli Santé par Apple, lue le 22 décembre 2026.
+- [IA locale sur iPhone : le guide](/fr/power-local-llm/local-ai-on-iphone-guide) — ce que l\'IA locale peut et ne peut pas faire sur un iPhone.
+- Pajdoは、Apple Healthのデータを読み取り、開発者によれば端末上のApple Intelligenceでそのデータに関する質問に答える、iPhone・iPad・Apple Watch向けのアプリです。App Storeでは販売元名Josip Markovicで掲載されており、[Castmates](/ja/power-local-llm/castmates-review)や[Lyonesse](/ja/power-local-llm/lyonesse-review)と同じ開発者です。日本のApp Storeでの名称は「習慣トラッカー・フィットネス: Pajdo」です。初回リリース
+- Pajdoレビュー：Apple Healthのデータを解説し、開発者によれば端末上で質問に答える無料のiPhone・Apple Watchアプリ。更新履歴、料金、プライバシーを整理します。
+- Pajdoレビュー：無料でクローズドソースのApple Healthコンパニオン（iPhone・Apple Watch向け）、最終更新は2026年12月6日。料金、プライバシー、類似アプリ、情報源が確認していない点。
+- **Pajdoは、Apple Healthのデータを8つのムードの1つとして表示し、開発者によれば端末上で質問に答える、無料のiPhone・Apple Watch向けアプリです。** クローズドソースでiOS 26が必要で、App Storeによると最終更新は2026年12月6日です。
+- 公式サイトとプライバシーポリシーによれば、そのとおりです。健康データ、計算、質問への回答は端末上にとどまり、アカウントは不要です。端末の外に出うるのは、任意の利用統計、購入状況、そしてカレンダー同期をオンにした場合のカレンダーの項目です。アプリはクローズドソースのため、開発者以外にはコードでこれを確認できません。
+- [App Store](https://apps.apple.com/jp/app/%E7%BF%92%E6%85%A3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC-%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9-pajdo/id6811650058)でiPhone・iPad・Apple Watch向けに無料。掲載情報ではiOS／iPadOS／watchOS 26.0以降が必要です。
+- 最終更新は2026年12月6日（バージョン1.7）。2026年12月22日に読み取ったApp Storeのバージョン履歴によります。
+- Pajdoは、iPhoneとApple Watch向けのクローズドソースのApple Healthコンパニオンで、開発者によれば質問への回答はApple Intelligenceによって端末上で動作し、アカウント不要で無料枠があります。
+- 開発者：プレスページによればクロアチアの個人事業者Markovic Softwareで、CastmatesとLyonesseも手がけています。ソースコードは公開されていません。
+- 保守状況：初回リリースは2026年10月13日で、2026年12月22日に読み取ったApp Storeのバージョン履歴ではバージョン1.7が2026年12月6日に出ているため、放置プロジェクトの警告は該当しません。
+- 利用実績：2026年12月22日時点で、米国・ドイツ・日本・韓国のApp Storeページには評価がなく、PromptQuorumは独立したレビューも見つけられませんでした。
+- 要件：iOS／iPadOS／watchOS 26.0以降。Apple Watchは必須ではありませんが、睡眠と心拍のデータが加わります。
+- 言語：アプリはiPhoneの言語に従い、日本語を含む17言語に対応します。当サイトの9言語のうち8言語が含まれます（アラビア語は含まれません）。
+- 開発者によるレビュー：開発者のJosip Markovic氏が2026年10月26日にこのページの初版を確認し、一言コメントを寄せました（「開発者より」を参照）。
+- 本レビューは、2026年12月22日に読み取ったApp Storeの掲載情報、開発者の公式サイト、プレスページ、プライバシーポリシーに基づいています。PromptQuorumはアプリをインストールしておらず、テストも計測もしていません。Pajdoは健康を気づかうためのアプリであり、本レビューは医療上の助言ではありません。
+- [App Store](https://apps.apple.com/jp/app/%E7%BF%92%E6%85%A3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC-%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9-pajdo/id6811650058)（iOS／iPadOS／watchOS 26.0以降、109.7 MB）
+- [get-pajdo.app](https://get-pajdo.app/ja/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/ja/privacy/)（記載日：2026年10月29日）
+- [get-pajdo.app/privacy](https://get-pajdo.app/ja/privacy/#consumer-health-data)（該当の節）
+- [get-pajdo.app/press](https://get-pajdo.app/ja/press/)
+- 読み取ったバージョン：1.7。2026年12月22日に読み取ったApp Storeの掲載情報では2026年12月6日にリリースされており、初回リリースは2026年10月13日です。掲載情報はAppleシリコン搭載のMacとApple Vision Proにも対応としています。AIによる回答にはApple Intelligenceに対応した端末が必要で、それ以外の端末では、公式サイトによればPajdoはあらかじめ用意された返答を使います。
+- **Pajdoは無料でダウンロードでき、Pajdo Proは月額・年額のサブスクリプションか、買い切りの永久版として販売されています。** 掲載情報によれば、無料版に期限がないため無料トライアルはありません。以下の価格は2026年12月22日に読み取った日本のApp Storeのもので、ストアによって異なります。
+- 米国ストアでは$7.99、$39.99、$69.99です。ドイツ、スペイン、フランスのストアでは€8,99、€44,99、€79,99、ブラジルのストアではR$ 49,90、R$ 249,90、R$ 499,90、韓国のストアでは₩12,000、₩66,000、₩110,000です。価格は2026年10月26日と同じでした。サブスクリプションは、Appleアカウントで解約するまで更新されます。
+- 無料プランでは、睡眠、心拍、ワークアウトについて週5回まで質問できます。Proでは上限がなくなります。バージョン1.3.7と1.5.2のリリースノートによれば、タップで答える質問は無料の回数に数えられません。
+- 任意で、バージョン1.7から利用できます。もっと体を動かす、よく眠るなど目標を選びます。リリースノートによれば、日数はApple Healthから自動でチェックされ、週に1回の休みパスが使え、7日・14日・21日・30日でトロフィーが贈られます。
+- **以下の項目はすべて、App Storeの掲載情報とリリースノート、公式サイト、またはプライバシーポリシーに基づいています。2026年12月22日に読み取った内容です。**
+- **雑談と記憶。** バージョン1.5.2（2026年11月19日）のリリースノートによれば、Apple Intelligenceを使うとPajdoはその日の会話を覚え、「What I know about you」の画面を表示します。
+- **コーチングプラン。** リリースノートによれば、Walk to run（無料、9週間）、Get into riding（無料、週3回のライドを8週間）、30日間のフレッシュスタート（無料、1.7から）、ランニングコーチの質問から作るレース計画、Proでは50km・100km・160kmのイベントライドがあります。
+- **Proの機能。** 睡眠とHRVに合わせて調整され、Apple Watchに送れるワークアウト計画、5Kからマラソンまでのレース計画、カフェイン制限のような2週間のテスト、相関、トレーニング負荷、自動でタグ付けされるジャーナル、トレンド・症状・服薬・検査結果を含む診察用のPDFレポートがあります。
+- **App Storeのバージョン履歴には2026年10月15日から12月6日までに18回のリリースがあり、バージョン1.7が最新です。** 表は2026年12月22日に読み取ったリリースノートの要約です。リリースノートは開発者が書いたもので、PromptQuorumは変更点を試していません。
+- 無料の30日間フレッシュスタート、休みパス、トロフィー
+- 雑談、その日の記憶、「What I know about you」
+- 米国App Storeの名称をFitness & Habit Trackerに変更
+- Pajdo\'s lab：Proの2週間テスト（例：カフェイン）
+- Walk to run（無料、9週間）、追加の質問
+- バージョン1.5.2と1.7のリリースノートは「As always, it all stays on your device.」で終わっています。これは開発者の説明です。ポリシーによれば何が端末の外に出るかは、「プライバシーとネットワーク利用」を参照してください。
+- **Pajdoは同じApple Healthのデータを読む複数のアプリの1つで、違いは見せ方と質問に答える場所にあります。** Pajdoの公式サイトはAthlyticとBevelについて同じことを述べています。「They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, opens the chart behind every reason and lets you ask about your numbers on your iPhone.」
+- 開発者は[7つのアプリの比較](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/)も公開しており、「We make Pajdo, so we\'re not neutral.」と書いています。PromptQuorumは2026年12月22日に英語・韓国語・日本語・ドイツ語で検索しましたが、Pajdoの独立したレビューや実機での比較は見つかりませんでした。そのため、下の表はその日に読み取った掲載情報だけに基づいています。
+- [Athlytic](https://apps.apple.com/jp/app/athlytic-fitness-recovery/id1543571755)
+- 回復・負荷スコア、Apple Intelligenceで質問
+- [Bevel](https://apps.apple.com/jp/app/bevel-ai%E3%83%98%E3%83%AB%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%81/id6456176249)
+- [Appleのヘルスケアアプリ](https://www.apple.com/jp/health/)
+- コンディションと睡眠のスコア（Appleのページより）
+- **2026年10月29日付のプライバシーポリシーは、健康データが端末の外に出ることはなく、あなたのデータは「当社にも、分析にも、iCloudにも、クラウド上のAIサービスにも」送られないと述べています。** さらに、質問に答えるAIも端末上で動くこと、健康データとPajdoが学習した内容はiCloudやデバイスのバックアップに含まれず、新しいiPhoneでは最初からやり直しになること、iPhoneとApple Watchは暗号化された形でデータをやり取りすることも記されています。
+- 端末の外に出るものは限られています。利用分析は、同意した場合にのみ、ランダムなIDで、健康の数値やジャーナルの文章を含まない形でMixpanel（EUで保管）に送られ、2年後に削除されます。RevenueCatは購入状況と匿名のIDを受け取り、決済はApple、公式サイトのホスティングはVercelが担います。利用統計を共有してフィードバックを送る場合は、メールアドレス、電話番号、その他の数字が事前に除かれるとポリシーは述べています。設定の「Delete all data」で端末上のデータが削除されます。
+- ポリシーには、読み取りや例外もいくつか挙げられています。サイクリングのパワーとFTP、周期の把握のための生理日、Apple Healthのエクスポートの任意の取り込み、そして任意の「Runs in my calendar」機能です。この機能では、iCloudまたはGoogleのカレンダー同期により項目が端末の外に出ます。App Storeのプライバシーラベルは「ユーザに関連付けられないデータ」で、分析のためのデバイスIDと製品の操作データが挙げられていますが、このラベルは開発者の自己申告です。
+- ポリシーは、クロアチアのデータ保護当局AZOPを規制当局の可能性として挙げ、ワシントン州を引用した消費者健康データの節を設けています。
+- Pajdoの開発者であるJosip Markovic氏が、2026年10月26日にこのレビューの草稿を確認し、以下の一言コメントを寄せました。これは開発者自身の言葉として掲載するもので、PromptQuorumの独立した編集上の評価ではありません。2026年12月22日に追加したバージョン、類似アプリ、情報源の節は、この確認の対象ではありません。開発者はさらに、健康データは開発者にも、iCloudにも、クラウド上のAIサービスにも送られず、iPhoneの外に出ることはないと述べています。アプリはクローズドソースのため、PromptQuorumはコードでこれを確認できませんでした。
+- **回復状況に基づく計画がほしいランナーや、これから自転車を始める人。** レース計画とワークアウトの提案はProの機能で、ウォーキングからランニングへ、自転車の入門プランはリリースノートによれば無料です。
+- **実績。** アプリの初回リリースは2026年10月で、2026年12月22日に読み取った米国・ドイツ・日本・韓国のApp Storeページには評価がなく、サポートの約束もありません。
+- はい。公式サイトと掲載情報には日本語を含む17言語が挙げられ、英語、ドイツ語、フランス語、スペイン語、ポルトガル語、韓国語、中国語も含まれます。アプリはiPhoneに設定した言語に従います。日本のApp Storeでの名称は「習慣トラッカー・フィットネス: Pajdo」で、価格は月額¥1,300、年額¥6,000、買い切り¥11,000です。公式サイトは[get-pajdo.app/ja](https://get-pajdo.app/ja/)で日本語でも読めます。アラビア語は含まれていません。
+- 2026年12月22日に読み取ったApp Storeのバージョン履歴によれば、はい。バージョン1.7が2026年12月6日にリリースされ、2026年10月15日以降は数日おきにリリースが続いています。PromptQuorumは3か月以上更新のないアプリに警告を表示しますが、ここには該当しません。
+- PajdoはAthlyticやBevelとどう違いますか？
+- Pajdoの公式サイトによれば、3つとも同じApple Healthのデータを読みます。Pajdoはスコアではなくムードで表示し、数値についてiPhone上で質問できます。App Storeの掲載情報によれば、AthlyticとBevelは回復スコアが中心で、無料でダウンロードでき、Pro購読があります。PromptQuorumは実機で比較していません。
+- なぜApp Storeで「習慣トラッカー・フィットネス: Pajdo」という名前なのですか？
+- バージョン1.5.1（2026年11月14日）のリリースノートによれば、ヘルスと睡眠のトラッカーを探す人が見つけやすいよう、PajdoのApp Storeでの名前が変わりました。使い方は以前と同じとのことです。名称はストアごとに異なり、米国ストアでは「Fitness & Habit Tracker: Pajdo」です。
+- Pajdoは、開発者によれば質問への回答がApple IntelligenceによってiPhone上で動く無料のApple Healthコンパニオンで、8つのムード、すべての結果の裏にあるグラフ、無料のコーチングプラン、ワークアウト計画のためのPro機能を備えています。最終更新は2026年12月6日で、リリースが続いているため、放置プロジェクトの警告は該当しません。一方で、クローズドソースで新しく、2026年12月22日に読み取ったApp Storeページでは評価がなく、iOS 26が必要で、端末上で動作するという主張は確認できません。自分の数値を説明してほしく、新しくてクローズドなアプリを受
+- [App StoreのPajdo](https://apps.apple.com/jp/app/%E7%BF%92%E6%85%A3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC-%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9-pajdo/id6811650058) — 価格、バージョン履歴、リリースノート、要件、年齢区分、プライバシーラベル、アプリ内課金。2026年12月22日に読み取った。
+- [Pajdo公式サイト](https://get-pajdo.app/ja/) — 機能、プラン、AIとプライバシーに関する主張、対応言語。2026年12月22日に読み取った。
+- [Pajdoプライバシーポリシー](https://get-pajdo.app/ja/privacy/) — 運営者、データの扱い、分析、保持期間。記載日は2026年10月29日、2026年12月22日に読み取った。
+- [Pajdoプレスページ](https://get-pajdo.app/ja/press/) — 開発者の所在地とプレスキット。2026年12月22日に読み取った。
+- [Pajdo比較ページ](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — 開発者自身による7つのアプリの比較（英語）。2026年12月22日に読み取った。
+- App Storeの[Athlytic](https://apps.apple.com/jp/app/athlytic-fitness-recovery/id1543571755)と[Bevel](https://apps.apple.com/jp/app/bevel-ai%E3%83%98%E3%83%AB%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%81/id6456176249) — 料金モデルと機能。2026年12月22日に読み取った。
+- [Appleのヘルスケア](https://www.apple.com/jp/health/) — Appleによるヘルスケアアプリの説明。2026年12月22日に読み取った。
+- [iPhoneで使うローカルAIガイド](/ja/power-local-llm/local-ai-on-iphone-guide) — iPhoneのローカルAIにできることとできないこと。
+- O Pajdo é um app para iPhone, iPad e Apple Watch que lê os dados do Apple Health e, segundo o desenvolvedor, responde a perguntas sobre eles com a Apple Intelligence no aparelho. Está listado com o nome de vendedor Josip Markovic, o mesmo desenvolvedor do [Castmates](/pt/power-local-llm/castmates-re
+- Análise do Pajdo: app grátis para iPhone e Apple Watch que explica dados do Apple Health e, segundo o desenvolvedor, responde no aparelho. Preços.
+- Análise do Pajdo: um companheiro do Apple Health gratuito e de código fechado para iPhone e Apple Watch, atualizado pela última vez em 6 de dezembro de 2026. Preços, privacidade, alternativas e o que as fontes não confirmam.
+- **O Pajdo é um app gratuito para iPhone e Apple Watch que mostra dados do Apple Health como um de oito humores e, segundo o desenvolvedor, responde no aparelho.** É de código fechado, exige iOS 26 e foi atualizado em 6 de dezembro de 2026 (App Store).
+- Segundo o site e a política de privacidade, sim: os dados de saúde, os cálculos e as respostas às perguntas ficam no aparelho, sem conta. Estatísticas de uso opcionais, o status da compra e, se você ativar a sincronização do calendário, entradas do calendário podem sair. Ninguém fora do desenvolvedo
+- Gratuito na [App Store](https://apps.apple.com/br/app/h%C3%A1bitos-e-fitness-pajdo/id6811650058) para iPhone, iPad e Apple Watch; segundo a página, exige iOS, iPadOS e watchOS 26.0 ou posterior.
+- Última atualização em 6 de dezembro de 2026 (versão 1.7), segundo o histórico de versões da App Store lido em 22 de dezembro de 2026.
+- Outros apps de saúde para Apple Watch
+- O que a PromptQuorum não conseguiu verificar
+- O Pajdo é um companheiro do Apple Health de código fechado para iPhone e Apple Watch que, segundo o desenvolvedor, executa as respostas às suas perguntas no aparelho por meio da Apple Intelligence, sem conta e com um nível gratuito.
+- Desenvolvedor: a Markovic Software, um negócio de profissional autônomo na Croácia, segundo a página de imprensa, que também faz o Castmates e o Lyonesse; sem código-fonte público.
+- Manutenção: primeiro lançamento em 13 de outubro de 2026 e versão 1.7 em 6 de dezembro de 2026, segundo o histórico de versões da App Store lido em 22 de dezembro de 2026, então nenhum aviso de projeto abandonado se aplica.
+- Histórico: as páginas da App Store dos EUA, da Alemanha, do Japão e da Coreia não mostravam avaliações em 22 de dezembro de 2026, e a PromptQuorum não encontrou nenhuma análise independente.
+- Requisitos: iOS, iPadOS e watchOS 26.0 ou posterior; um Apple Watch é opcional, mas acrescenta dados de sono e de coração.
+- Revisão do desenvolvedor: Josip Markovic, o desenvolvedor, revisou a primeira versão desta página em 26 de outubro de 2026 e enviou uma nota (veja A palavra do desenvolvedor).
+- Esta análise se baseia na página da App Store, no site, na página de imprensa e na política de privacidade do desenvolvedor, lidos em 22 de dezembro de 2026. A PromptQuorum não instalou, testou nem mediu o app. O Pajdo é um app de bem-estar e esta análise não é aconselhamento médico.
+- [App Store](https://apps.apple.com/br/app/h%C3%A1bitos-e-fitness-pajdo/id6811650058) (iOS, iPadOS, watchOS 26.0 ou posterior, 109,7 MB)
+- [get-pajdo.app](https://get-pajdo.app/pt/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/pt/privacy/) (data: 29 de outubro de 2026)
+- [get-pajdo.app/privacy](https://get-pajdo.app/pt/privacy/#consumer-health-data) (seção)
+- [get-pajdo.app/press](https://get-pajdo.app/pt/press/)
+- Versão lida: 1.7, lançada em 6 de dezembro de 2026 segundo a página da App Store lida em 22 de dezembro de 2026; o primeiro lançamento foi em 13 de outubro de 2026. A página também indica compatibilidade com Macs com chip Apple e com o Apple Vision Pro. As respostas de IA exigem um aparelho compatív
+- **O Pajdo é gratuito para baixar, e o Pajdo Pro é vendido como assinatura mensal ou anual ou como compra única vitalícia.** A página diz que não há teste gratuito porque a versão gratuita não tem limite de tempo. Os preços abaixo são da App Store do Brasil, lida em 22 de dezembro de 2026, e variam c
+- A loja dos EUA mostra US$ 7,99, US$ 39,99 e US$ 69,99; as da Alemanha, da Espanha e da França, € 8,99, € 44,99 e € 79,99; a do Japão, ¥ 1.300, ¥ 6.000 e ¥ 11.000; a da Coreia, ₩ 12.000, ₩ 66.000 e ₩ 110.000. Os preços eram os mesmos em 26 de outubro de 2026. As assinaturas renovam até você cancelar 
+- O plano gratuito permite 5 perguntas por semana sobre seu sono, seu coração ou seus treinos; o Pro remove o limite. Segundo as notas das versões 1.3.7 e 1.5.2, as perguntas que você responde com um toque não gastam as gratuitas.
+- Escolha um recomeço de 30 dias
+- Opcional, a partir da versão 1.7: escolha uma meta, como se mexer mais ou dormir melhor. Segundo as notas da versão, os dias são marcados a partir do Apple Health, há um passe de descanso por semana e troféus aos 7, 14, 21 e 30 dias.
+- **Cada item abaixo vem da página da App Store e de suas notas de versão, do site ou da política de privacidade, lidos em 22 de dezembro de 2026.**
+- **Conversa e memória.** Segundo as notas da versão 1.5.2 (19 de novembro de 2026), com a Apple Intelligence o Pajdo lembra a conversa do dia e mostra uma tela "What I know about you".
+- **Planos de treino guiado.** Segundo as notas da versão: Walk to run (grátis, 9 semanas), Get into riding (grátis, 8 semanas de 3 pedaladas), um recomeço de 30 dias (grátis, desde a 1.7), planos de corrida a partir de uma entrevista com um treinador e, no Pro, pedaladas de evento de 50, 100 ou 160 k
+- **Ferramentas Pro.** Planos de treino que se adaptam ao sono e à HRV e podem ser enviados ao Apple Watch, planos de corrida de 5K a maratona, testes de duas semanas como um toque de recolher da cafeína, correlações, carga de treino, um diário que se etiqueta sozinho e um relatório em PDF para consul
+- **O histórico de versões da App Store lista 18 lançamentos entre 15 de outubro e 6 de dezembro de 2026, e a versão 1.7 é a mais recente.** A tabela resume as notas de versão lidas em 22 de dezembro de 2026; quem as escreve é o desenvolvedor, e a PromptQuorum não testou as mudanças.
+- Recomeço grátis de 30 dias, passe de descanso, troféus
+- Conversa; memória do dia; "What I know about you"
+- Nome na loja dos EUA: Fitness & Habit Tracker
+- Entrevista de corrida para planos, check-in semanal
+- Ciclismo: pedaladas, recordes, planos de 8 semanas
+- Pajdo\'s lab: testes Pro de duas semanas, ex. cafeína
+- Walk to run (grátis, 9 semanas), perguntas de acompanhamento
+- Pausas de respiração, plano de corrida leve, avaliar o sono
+- As notas das versões 1.5.2 e 1.7 terminam com "As always, it all stays on your device." Essa é uma afirmação do desenvolvedor; o que, segundo a política, sai do celular está em Privacidade e uso de rede.
+- Outros apps de saúde para Apple Watch
+- **O Pajdo é um dos vários apps que leem os mesmos dados do Apple Health, então a diferença está na apresentação e em onde as perguntas são respondidas.** O site do Pajdo diz o mesmo sobre o Athlytic e o Bevel: "They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, 
+- O desenvolvedor também publica uma [comparação de sete apps](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) e escreve "We make Pajdo, so we\'re not neutral." A PromptQuorum não encontrou nenhuma análise independente nem comparação prática do Pajdo em buscas em inglês, coreano, japonês e 
+- Grátis; Pro por assinatura ou vitalício
+- Humores; respostas no iPhone, segundo o desenvolvedor
+- [Athlytic](https://apps.apple.com/br/app/athlytic-fitness-recovery/id1543571755)
+- Download grátis; assinatura Pro
+- Recuperação e esforço; perguntas com Apple Intelligence
+- [Bevel](https://apps.apple.com/br/app/bevel-coach-de-sa%C3%BAde-ia/id6456176249)
+- Download grátis; assinatura Pro
+- Notas de recuperação, sono, esforço, estresse, nutrição
+- [App Saúde da Apple](https://www.apple.com/br/health/)
+- Notas de prontidão e sono, segundo a página da Apple
+- **A política de privacidade, com data de 29 de outubro de 2026, diz que os dados de saúde nunca saem do celular e que nenhum dos seus dados vai "para nós, para análises, para o iCloud ou para um serviço de IA na nuvem".** Acrescenta que a IA que responde às suas perguntas também roda no seu aparelho
+- O que sai do celular é limitado. A análise de uso vai para o Mixpanel, armazenada na UE, apenas se você consentir, com um ID aleatório e sem valores de saúde nem texto do diário, e é apagada após dois anos. A RevenueCat recebe o status da compra e um ID anônimo, a Apple processa os pagamentos e a Ve
+- A política lista algumas leituras e exceções: potência e FTP no ciclismo, dias de menstruação para a percepção do ciclo, uma importação opcional de uma exportação do Apple Health e um recurso opcional "Runs in my calendar", em que a sincronização com o calendário do iCloud ou do Google tira entradas
+- A política aponta a autoridade croata de proteção de dados AZOP como possível reguladora e tem uma seção sobre dados de saúde do consumidor que cita o estado de Washington.
+- Josip Markovic, o desenvolvedor do Pajdo, revisou o rascunho desta análise em 26 de outubro de 2026 e enviou a nota abaixo. Ela é apresentada como palavras do próprio desenvolvedor, não como avaliação editorial independente da PromptQuorum. As seções de versões, alternativas e fontes acrescentadas e
+- **Corredores e ciclistas iniciantes que querem planos baseados na recuperação.** Os planos de corrida e as sugestões de treino são recursos Pro; os planos de iniciação para caminhar e correr e para pedalar são gratuitos, segundo as notas da versão.
+- O que a PromptQuorum não conseguiu verificar
+- **Histórico.** O app foi lançado em outubro de 2026, as páginas da App Store dos EUA, da Alemanha, do Japão e da Coreia não mostravam avaliações em 22 de dezembro de 2026 e não há nenhum compromisso de suporte.
+- Quais idiomas ele suporta e existe em português?
+- O site e a página nomeiam 17 idiomas, entre eles português, inglês, alemão, francês, espanhol, japonês, coreano e chinês; o app segue o idioma definido no iPhone. A página brasileira chama-se "App Hábitos e fitness: Pajdo" (R$ 49,90, R$ 249,90 e R$ 499,90) e o site existe em português em [get-pajdo.
+- O Pajdo ainda recebe atualizações?
+- Segundo o histórico de versões da App Store, lido em 22 de dezembro de 2026, sim: a versão 1.7 saiu em 6 de dezembro de 2026, depois de lançamentos a cada poucos dias desde 15 de outubro de 2026. A PromptQuorum mostra um aviso para apps sem atualização há mais de três meses; aqui ele não se aplica.
+- Como o Pajdo se diferencia do Athlytic ou do Bevel?
+- Segundo o site do Pajdo, os três leem os mesmos dados do Apple Health; o Pajdo mostra um humor em vez de uma nota e deixa você perguntar sobre seus números no iPhone. Segundo as páginas da App Store, o Athlytic e o Bevel giram em torno de notas de recuperação e são de download gratuito com assinatur
+- Por que se chama "App Hábitos e fitness: Pajdo" na App Store?
+- Segundo as notas da versão 1.5.1 (14 de novembro de 2026), o Pajdo ganhou um novo nome na App Store para que quem procura um monitor de saúde e sono o encontre, e tudo funciona como antes. O título varia conforme a loja; na dos EUA é "Fitness & Habit Tracker: Pajdo".
+- O Pajdo é um companheiro do Apple Health gratuito que, segundo o desenvolvedor, responde às suas perguntas no iPhone por meio da Apple Intelligence, com oito humores, gráficos por trás de cada conclusão, planos guiados gratuitos e ferramentas Pro para planejar treinos. Foi atualizado pela última vez
+- [Pajdo na App Store](https://apps.apple.com/br/app/h%C3%A1bitos-e-fitness-pajdo/id6811650058) — preço, histórico de versões, notas de versão, requisitos, classificação etária, rótulo de privacidade e compras no app, lidos em 22 de dezembro de 2026.
+- [Site do Pajdo](https://get-pajdo.app/pt/) — recursos, planos, afirmações sobre IA e privacidade e idiomas, lidos em 22 de dezembro de 2026.
+- [Política de privacidade do Pajdo](https://get-pajdo.app/pt/privacy/) — operador, tratamento de dados, análises e retenção, com data de 29 de outubro de 2026, lida em 22 de dezembro de 2026.
+- [Página de imprensa do Pajdo](https://get-pajdo.app/pt/press/) — localização do desenvolvedor e kit de imprensa, lidos em 22 de dezembro de 2026.
+- [Página de comparação do Pajdo](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — a comparação de sete apps feita pelo próprio desenvolvedor (em inglês), lida em 22 de dezembro de 2026.
+- [Athlytic](https://apps.apple.com/br/app/athlytic-fitness-recovery/id1543571755) e [Bevel](https://apps.apple.com/br/app/bevel-coach-de-sa%C3%BAde-ia/id6456176249) na App Store — modelo de preço e recursos, lidos em 22 de dezembro de 2026.
+- [Apple Saúde](https://www.apple.com/br/health/) — a descrição da Apple do app Saúde, lida em 22 de dezembro de 2026.
+- [IA local no iPhone: guia](/pt/power-local-llm/local-ai-on-iphone-guide) — o que a IA local pode e não pode fazer em um iPhone.
+- Pajdo تطبيق لأجهزة iPhone وiPad وApple Watch يقرأ بيانات Apple Health ويجيب، وفق مطوّره، عن الأسئلة المتعلقة بها باستخدام Apple Intelligence على الجهاز. وهو مدرج في App Store باسم البائع Josip Markovic، أي المطوّر نفسه الذي يقف وراء [Castmates](/ar/power-local-llm/castmates-review) و[Lyonesse](/ar/p
+- مراجعة Pajdo: تطبيق مجاني لأجهزة iPhone وApple Watch يشرح بيانات Apple Health ويجيب عن الأسئلة، وفق مطوّره، على الجهاز. التحديثات والأسعار والخصوصية.
+- مراجعة Pajdo: رفيق مجاني ومغلق المصدر لبيانات Apple Health على iPhone وApple Watch، آخر تحديث له في 6 ديسمبر 2026. الأسعار والخصوصية والبدائل وما لا تؤكده المصادر.
+- pajdo مقابل athlytic وbevel
+- **Pajdo تطبيق مجاني لأجهزة iPhone وApple Watch يعرض بيانات Apple Health على هيئة واحدة من ثماني حالات مزاجية، ويجيب عن الأسئلة، وفق مطوّره، على الجهاز.** وهو مغلق المصدر ويتطلب iOS 26، وكان آخر تحديث له في 6 ديسمبر 2026 (App Store).
+- وفق موقعه وسياسة الخصوصية، نعم: تبقى البيانات الصحية والحسابات والإجابة عن الأسئلة على الجهاز، دون حساب. وقد يغادره إحصاءات الاستخدام الاختيارية وحالة الشراء، وكذلك عناصر التقويم إذا فعّلت مزامنته. ولا يستطيع أحد خارج المطوّر التحقق من ذلك في الشفرة، لأن التطبيق مغلق المصدر.
+- مجاني على [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) لأجهزة iPhone وiPad وApple Watch؛ وتشترط الصفحة iOS وiPadOS وwatchOS 26.0 أو أحدث.
+- آخر تحديث في 6 ديسمبر 2026 (الإصدار 1.7)، وفق سجل الإصدارات في App Store كما قُرئ في 22 ديسمبر 2026.
+- تطبيقات صحية أخرى لـ Apple Watch
+- ما لم تتمكن PromptQuorum من التحقق منه
+- المطوّر: Markovic Software، منشأة فردية في كرواتيا وفق صفحة الصحافة، وهي نفسها التي تصنع Castmates وLyonesse؛ ولا توجد شفرة مصدرية عامة.
+- الصيانة: صدر أول إصدار في 13 أكتوبر 2026 وصدر الإصدار 1.7 في 6 ديسمبر 2026، وفق سجل الإصدارات في App Store كما قُرئ في 22 ديسمبر 2026، فلا ينطبق تحذير المشروع المهجور.
+- السجل: لم تعرض صفحات App Store في الولايات المتحدة وألمانيا واليابان وكوريا أي تقييمات في 22 ديسمبر 2026، ولم تجد PromptQuorum أي مراجعة مستقلة.
+- المتطلبات: iOS وiPadOS وwatchOS 26.0 أو أحدث؛ وساعة Apple Watch اختيارية لكنها تضيف بيانات النوم والقلب.
+- مراجعة المطوّر: راجع Josip Markovic، مطوّر التطبيق، النسخة الأولى من هذه الصفحة في 26 أكتوبر 2026 وقدّم ملاحظة (انظر «من مطوّر التطبيق»).
+- تستند هذه المراجعة إلى صفحة App Store وموقع المطوّر وصفحة الصحافة وسياسة الخصوصية، كما قُرئت في 22 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره ولم تقِس أداءه. Pajdo تطبيق للعافية وهذه المراجعة ليست نصيحة طبية.
+- [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) (iOS وiPadOS وwatchOS 26.0 أو أحدث، 109.7 MB)
+- [get-pajdo.app/privacy](https://get-pajdo.app/privacy/) (بتاريخ 29 أكتوبر 2026)
+- الإصدار المقروء: 1.7، صدر في 6 ديسمبر 2026 وفق صفحة App Store كما قُرئت في 22 ديسمبر 2026؛ وكان أول إصدار في 13 أكتوبر 2026. وتذكر الصفحة أيضًا التوافق مع أجهزة Mac بمعالج Apple وApple Vision Pro. تحتاج إجابات الذكاء الاصطناعي إلى جهاز يدعم Apple Intelligence؛ وعلى الأجهزة الأخرى يقول الموقع إن Pajd
+- **تنزيل Pajdo مجاني، وتُباع Pajdo Pro باشتراك شهري أو سنوي أو بشراء لمرة واحدة مدى الحياة.** تقول الصفحة إنه لا توجد فترة تجريبية مجانية لأن النسخة المجانية بلا حد زمني. الأسعار أدناه من App Store الأمريكي كما قُرئت في 22 ديسمبر 2026 وتختلف بحسب المتجر.
+- تعرض متاجر ألمانيا وإسبانيا وفرنسا €8,99 و€44,99 و€79,99، والمتجر الياباني ¥1,300 و¥6,000 و¥11,000، والمتجر البرازيلي R$ 49,90 وR$ 249,90 وR$ 499,90، والمتجر الكوري ₩12,000 و₩66,000 و₩110,000. وكانت الأسعار نفسها في 26 أكتوبر 2026. تتجدد الاشتراكات حتى تلغيها في حسابك على Apple.
+- تتيح الخطة المجانية 5 أسئلة أسبوعيًا عن نومك أو قلبك أو تمارينك؛ وتزيل Pro هذا الحد. وبحسب ملاحظات الإصدارين 1.3.7 و1.5.2، لا تُحتسب الأسئلة التي تجيب عنها بضغطة من الأسئلة المجانية.
+- اختر بداية جديدة لمدة 30 يومًا
+- اختياري، بدءًا من الإصدار 1.7: اختر هدفًا مثل التحرك أكثر أو النوم بشكل أفضل. وبحسب ملاحظات الإصدار، تُشطب الأيام من Apple Health، ويُسمح بتمرير راحة واحد أسبوعيًا، وتُمنح كؤوس عند 7 و14 و21 و30 يومًا.
+- **كل بند أدناه مأخوذ من صفحة App Store وملاحظات إصداراتها أو الموقع أو سياسة الخصوصية، كما قُرئت في 22 ديسمبر 2026.**
+- **الدردشة والذاكرة.** وبحسب ملاحظات الإصدار 1.5.2 (19 نوفمبر 2026)، يتذكر Pajdo مع Apple Intelligence محادثة اليوم ويعرض شاشة "What I know about you".
+- **خطط التدريب الموجَّه.** بحسب ملاحظات الإصدار: Walk to run (مجانية، 9 أسابيع)، وGet into riding (مجانية، 8 أسابيع بثلاث جولات)، وبداية جديدة لمدة 30 يومًا (مجانية، منذ 1.7)، وخطط سباقات تُبنى من مقابلة مع مدرب جري، وفي Pro جولات دراجات لمناسبات بطول 50 و100 و160 كم.
+- **أدوات Pro.** خطط تمارين تتكيف مع النوم وتقلب معدل ضربات القلب (HRV) ويمكن إرسالها إلى Apple Watch، وخطط سباقات من 5K إلى الماراثون، واختبارات مدتها أسبوعان مثل حظر الكافيين المسائي، وارتباطات، وحمل التدريب، ودفتر يوميات يضع وسومه بنفسه، وتقرير PDF لزيارات الطبيب يتضمن الاتجاهات والأعراض والأدوية و
+- **يسرد سجل الإصدارات في App Store 18 إصدارًا بين 15 أكتوبر و6 ديسمبر 2026، والإصدار 1.7 هو الأحدث.** يلخّص الجدول ملاحظات الإصدار كما قُرئت في 22 ديسمبر 2026؛ يكتبها المطوّر، ولم تختبر PromptQuorum التغييرات.
+- بداية جديدة مجانية لمدة 30 يومًا، تمرير راحة، كؤوس
+- دردشة؛ ذاكرة يومية؛ "What I know about you"
+- تغيير اسم المتجر الأمريكي إلى Fitness & Habit Tracker
+- مقابلة مدرب جري لخطط السباقات، ومراجعة أسبوعية
+- ركوب الدراجات: جولات وأرقام قياسية وخطط 8 أسابيع
+- Pajdo\'s lab: اختبارات Pro لأسبوعين، مثل الكافيين
+- Walk to run (مجانية، 9 أسابيع)، وأسئلة متابعة
+- استراحات تنفس، وخطة سباق أخف، وتقييم النوم
+- تنتهي ملاحظات الإصدارين 1.5.2 و1.7 بعبارة "As always, it all stays on your device." وهذا ما يقوله المطوّر؛ أما ما يغادر الهاتف بحسب السياسة فمذكور في قسم الخصوصية واستخدام الشبكة.
+- تطبيقات صحية أخرى لـ Apple Watch
+- **Pajdo واحد من عدة تطبيقات تقرأ بيانات Apple Health نفسها، فالفرق في طريقة العرض وفي مكان الإجابة عن الأسئلة.** ويقول موقع Pajdo الأمر نفسه عن Athlytic وBevel: "They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, opens the chart behind every reason and lets you 
+- وينشر المطوّر أيضًا [مقارنة بين سبعة تطبيقات](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) ويكتب "We make Pajdo, so we\'re not neutral." ولم تجد PromptQuorum أي مراجعة مستقلة أو مقارنة عملية لـ Pajdo في عمليات بحث بالإنجليزية والكورية واليابانية والألمانية في 22 ديسمبر 2026، لذا يعتمد 
+- مجاني؛ Pro باشتراك أو مدى الحياة
+- حالات مزاجية؛ إجابات على iPhone وفق المطوّر
+- [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755)
+- درجات التعافي والجهد؛ أسئلة عبر Apple Intelligence
+- [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249)
+- درجات التعافي والنوم والجهد والتوتر والتغذية
+- [تطبيق Health من Apple](https://www.apple.com/ae-ar/health/)
+- درجات الجاهزية والنوم وفق صفحة Apple
+- **تقول سياسة الخصوصية، بتاريخ 29 أكتوبر 2026، إن البيانات الصحية لا تغادر الهاتف أبدًا وإن أيًّا من بياناتك لا يذهب "إلى الشركة ولا إلى التحليلات ولا إلى iCloud ولا إلى خدمة ذكاء اصطناعي سحابية".** وتضيف أن الذكاء الاصطناعي الذي يجيب عن أسئلتك يعمل هو أيضًا على جهازك، وأن البيانات الصحية وما يتعلمه 
+- وما يغادر الهاتف محدود. تذهب تحليلات الاستخدام إلى Mixpanel، وتُخزَّن في الاتحاد الأوروبي، ولا يحدث ذلك إلا بموافقتك، بمعرّف عشوائي ودون قيم صحية أو نص دفتر اليوميات، وتُحذف بعد سنتين. ويتلقى RevenueCat حالة الشراء ومعرّفًا مجهولًا، وتتولى Apple الدفع، وتستضيف Vercel الموقع. وإذا شاركت إحصاءات الاست
+- وتذكر السياسة بعض عمليات القراءة والاستثناءات: قدرة الدراجة (power) وFTP، وأيام الدورة الشهرية لميزة الوعي بالدورة، واستيراد اختياري لملف تصدير من Apple Health، وميزة اختيارية باسم "Runs in my calendar" تُخرج فيها مزامنة تقويم iCloud أو Google عناصر من الهاتف. وتقول بطاقة الخصوصية في App Store "Data
+- تشير السياسة إلى هيئة حماية البيانات الكرواتية AZOP بوصفها جهة تنظيمية محتملة، وفيها قسم عن بيانات الصحة الاستهلاكية يستشهد بولاية واشنطن.
+- راجع Josip Markovic، مطوّر Pajdo، مسودة هذه المراجعة في 26 أكتوبر 2026 وأرسل الملاحظة أدناه. وهي معروضة بوصفها كلام المطوّر نفسه، لا بوصفها تقييمًا تحريريًا مستقلًا من PromptQuorum. أما أقسام الإصدارات والبدائل والمصادر التي أضيفت في 22 ديسمبر 2026 فلم تكن جزءًا من تلك المراجعة. ويضيف أن البيانات ال
+- **العدّاؤون ومبتدئو ركوب الدراجات الذين يريدون خططًا قائمة على التعافي.** خطط السباقات واقتراحات التمارين من ميزات Pro؛ أما خطتا البداية للمشي إلى الجري ولركوب الدراجات فمجانيتان بحسب ملاحظات الإصدار.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- **السجل.** صدر التطبيق لأول مرة في أكتوبر 2026، ولم تعرض صفحات App Store في الولايات المتحدة وألمانيا واليابان وكوريا أي تقييمات في 22 ديسمبر 2026، ولا يقدّم أي التزام بالدعم.
+- يذكر الموقع والصفحة 17 لغة، منها الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية واليابانية والكورية والصينية؛ ويتبع التطبيق اللغة المضبوطة على iPhone. والعربية ليست من بينها، ولم يُعثر على نسخة عربية من موقع المطوّر.
+- هل ما زال Pajdo يتلقى تحديثات؟
+- بحسب سجل الإصدارات في App Store كما قُرئ في 22 ديسمبر 2026، نعم: صدر الإصدار 1.7 في 6 ديسمبر 2026، بعد إصدارات متتالية كل بضعة أيام منذ 15 أكتوبر 2026. وتعرض PromptQuorum تحذيرًا للتطبيقات التي لم تُحدَّث منذ أكثر من ثلاثة أشهر؛ ولا ينطبق ذلك هنا.
+- بماذا يختلف Pajdo عن Athlytic أو Bevel؟
+- بحسب موقع Pajdo، تقرأ التطبيقات الثلاثة بيانات Apple Health نفسها؛ ويعرض Pajdo حالة مزاجية بدل درجة، ويتيح لك السؤال عن أرقامك على iPhone. وبحسب صفحاتهما في App Store، يركّز Athlytic وBevel على درجات التعافي، ويمكن تنزيلهما مجانًا مع اشتراك Pro. ولم تقارن PromptQuorum بينها عمليًا.
+- لماذا يسمى "Fitness & Habit Tracker: Pajdo" في App Store؟
+- بحسب ملاحظات الإصدار 1.5.1 (14 نوفمبر 2026)، حصل Pajdo على اسم جديد في App Store ليجده من يبحثون عن متتبّع للصحة والنوم، وكل شيء يعمل كما كان. ويختلف العنوان بحسب المتجر؛ فهو في المتجر الأمريكي "Fitness & Habit Tracker: Pajdo" وفي المتجر الألماني "Gewohnheiten & Fitness: Pajdo".
+- Pajdo رفيق مجاني لبيانات Apple Health يقول مطوّره إن الإجابة عن الأسئلة فيه تعمل على iPhone عبر Apple Intelligence، مع ثماني حالات مزاجية ورسوم بيانية خلف كل نتيجة وخطط تدريب مجانية وأدوات Pro لتخطيط التمارين. وكان آخر تحديث له في 6 ديسمبر 2026 وتصدر إصداراته باستمرار، فلا ينطبق تحذير المشروع المهجو
+- [Pajdo على App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) — السعر وسجل الإصدارات وملاحظات الإصدار والمتطلبات والتصنيف العمري وبطاقة الخصوصية وعمليات الشراء داخل التطبيق، قُرئت في 22 ديسمبر 2026.
+- [موقع Pajdo](https://get-pajdo.app/) — الميزات والخطط وادعاءات الذكاء الاصطناعي والخصوصية واللغات، قُرئ في 22 ديسمبر 2026.
+- [سياسة خصوصية Pajdo](https://get-pajdo.app/privacy/) — الجهة المشغّلة ومعالجة البيانات والتحليلات والاحتفاظ بالبيانات، بتاريخ 29 أكتوبر 2026، قُرئت في 22 ديسمبر 2026.
+- [صفحة الصحافة في Pajdo](https://get-pajdo.app/press/) — موقع المطوّر وحزمة الصحافة، قُرئت في 22 ديسمبر 2026.
+- [صفحة مقارنة Pajdo](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — مقارنة المطوّر نفسه بين سبعة تطبيقات (بالإنجليزية)، قُرئت في 22 ديسمبر 2026.
+- [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755) و[Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) على App Store — نموذج التسعير والميزات، قُرئا في 22 ديسمبر 2026.
+- [Apple Health](https://www.apple.com/ae-ar/health/) — وصف Apple لتطبيق Health، قُرئ في 22 ديسمبر 2026.
+- [دليل الذكاء الاصطناعي المحلي على iPhone](/ar/power-local-llm/local-ai-on-iphone-guide) — ما يستطيع الذكاء الاصطناعي المحلي فعله على iPhone وما لا يستطيعه.
+- Pajdo 是一款适用于 iPhone、iPad 和 Apple Watch 的应用，它读取 Apple Health 数据，并据开发者称用设备上的 Apple Intelligence 回答与这些数据有关的问题。它在 App Store 中以卖家名称 Josip Markovic 上架，与 [Castmates](/zh/power-local-llm/castmates-review) 和 [Lyonesse](/zh/power-local-llm/lyonesse-review) 出自同一位开发者；自 1.5.1 版起，它在美国商店的标题为“Fitness & Habit Tracke
+- Pajdo 评测：免费的 iPhone 和 Apple Watch 应用，解读 Apple Health 数据，据开发者称在设备上回答问题。更新记录、价格与隐私。
+- Pajdo 评测：一款免费、闭源的 iPhone 和 Apple Watch 版 Apple Health 助手，最近更新于 2026 年 12 月 6 日。价格、隐私、同类应用以及来源未能证实的内容。
+- **Pajdo 是一款免费的 iPhone 和 Apple Watch 应用，把 Apple Health 数据显示为八种心情之一，并且据开发者称，在设备上回答问题。** 它闭源，需要 iOS 26，最近一次更新是 2026 年 12 月 6 日（App Store）。
+- 据官网和隐私政策，是的：健康数据、计算和问题回答都留在设备上，无需账号。可选的使用统计、购买状态，以及开启日历同步后的日历条目，则可能离开设备。由于该应用闭源，开发者之外的人无法在代码中验证这一点。
+- 在 [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) 免费提供，支持 iPhone、iPad 和 Apple Watch；商店页面要求 iOS、iPadOS 和 watchOS 26.0 或更高版本。
+- 最近一次更新是 2026 年 12 月 6 日（1.7 版），依据是 2026 年 12 月 22 日阅读的 App Store 版本历史。
+- Pajdo 是一款面向 iPhone 和 Apple Watch 的闭源 Apple Health 助手，据开发者称其问题回答通过 Apple Intelligence 在设备上运行，无需账号，并提供免费版。
+- 开发者：据新闻页面，是位于克罗地亚的个体经营者 Markovic Software，同时也是 Castmates 和 Lyonesse 的开发者；没有公开源代码。
+- 维护情况：首个版本发布于 2026 年 10 月 13 日，1.7 版发布于 2026 年 12 月 6 日（依据 2026 年 12 月 22 日阅读的 App Store 版本历史），因此不适用“项目停更”警告。
+- 使用记录：2026 年 12 月 22 日，美国、德国、日本和韩国的 App Store 页面均没有评分，PromptQuorum 也没有找到独立评测。
+- 要求：iOS、iPadOS 和 watchOS 26.0 及以上；Apple Watch 为可选，但会增加睡眠和心脏数据。
+- 开发者审阅：开发者 Josip Markovic 于 2026 年 10 月 26 日审阅了本页的初版，并提供了一段说明（见“来自开发者”）。
+- 本评测基于 2026 年 12 月 22 日阅读的 App Store 页面、开发者官网、新闻页面和隐私政策。PromptQuorum 没有安装、测试或评测该应用。Pajdo 是健康陪伴类应用，本评测不构成医疗建议。
+- [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058)（iOS、iPadOS、watchOS 26.0 及以上，109.7 MB）
+- [get-pajdo.app](https://get-pajdo.app/zh-hans/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/zh-hans/privacy/)（政策注明日期：2026 年 10 月 29 日）
+- [get-pajdo.app/privacy](https://get-pajdo.app/zh-hans/privacy/#consumer-health-data)（相关章节）
+- [get-pajdo.app/press](https://get-pajdo.app/zh-hans/press/)
+- 阅读的版本：1.7，据 2026 年 12 月 22 日阅读的 App Store 页面，发布于 2026 年 12 月 6 日；首个版本发布于 2026 年 10 月 13 日。商店页面还列出搭载 Apple 芯片的 Mac 和 Apple Vision Pro 为兼容设备。AI 回答需要支持 Apple Intelligence 的设备；在其他设备上，官网称 Pajdo 会使用预先写好的回复。
+- **Pajdo 可免费下载，Pajdo Pro 以月度或年度订阅，或一次性买断的方式销售。** 商店页面称不提供免费试用，因为免费版没有时间限制。以下为 2026 年 12 月 22 日阅读的美国 App Store 价格，各地区商店价格不同。
+- 德国、西班牙和法国的商店显示 €8,99、€44,99 和 €79,99，日本商店显示 ¥1,300、¥6,000 和 ¥11,000，巴西商店显示 R$ 49,90、R$ 249,90 和 R$ 499,90，韩国商店显示 ₩12,000、₩66,000 和 ₩110,000。这些价格与 2026 年 10 月 26 日相同。订阅会持续续费，直到你在 Apple 账户中取消。
+- 每种心情都会打开背后的数据，你可以自己查看结论的依据。
+- 免费方案每周允许就睡眠、心脏或锻炼提问 5 次；Pro 取消该限制。据 1.3.7 和 1.5.2 版的更新说明，点按作答的问题不占用免费提问次数。
+- 可选，1.7 版起提供：选择一个目标，例如多运动或睡得更好。据更新说明，天数会根据 Apple Health 自动打勾，每周可用一次休息券，并在第 7、14、21 和 30 天获得奖杯。
+- **以下每一项都来自 App Store 页面及其更新说明、官网或隐私政策，均为 2026 年 12 月 22 日阅读的内容。**
+- **闲聊与记忆。** 据 1.5.2 版（2026 年 11 月 19 日）的更新说明，借助 Apple Intelligence，Pajdo 会记住当天的对话，并提供“What I know about you”页面。
+- **指导计划。** 据更新说明：Walk to run（免费，9 周）、Get into riding（免费，8 周，每周 3 次骑行）、30 天重新开始计划（免费，1.7 版起）、根据跑步教练式问答生成的比赛计划，以及 Pro 中 50、100 或 160 公里的赛事骑行计划。
+- **Pro 工具。** 根据睡眠和 HRV 调整、可发送到 Apple Watch 的运动计划，从 5K 到马拉松的比赛计划，例如咖啡因禁令这样的两周测试，相关性分析，训练负荷，自动打标签的日志，以及用于就诊的 PDF 报告（含趋势、症状、用药和化验结果）。
+- **App Store 版本历史列出了 2026 年 10 月 15 日至 12 月 6 日之间的 18 次发布，1.7 版是最新版本。** 下表概括了 2026 年 12 月 22 日阅读的更新说明；说明由开发者撰写，PromptQuorum 没有测试这些变化。
+- 闲聊；当日记忆；“What I know about you”
+- 美国商店名称改为 Fitness & Habit Tracker
+- Pajdo\'s lab：Pro 两周测试，如咖啡因
+- 1.5.2 和 1.7 版的更新说明都以“As always, it all stays on your device.”结尾。这是开发者的说法；政策称哪些数据会离开手机，见“隐私与网络使用”。
+- **Pajdo 是读取同一份 Apple Health 数据的几款应用之一，区别在于呈现方式，以及问题在哪里回答。** Pajdo 官网对 Athlytic 和 Bevel 也是这样说的：“They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, opens the chart behind every reason and lets you ask about your numbers on your iPhone.”
+- 开发者还发布了[七款应用的对比页](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/)，并写道“We make Pajdo, so we\'re not neutral.”PromptQuorum 在 2026 年 12 月 22 日用英语、韩语、日语和德语搜索，没有找到关于 Pajdo 的独立评测或实测对比，因此下表只依据当天阅读的商店页面。
+- [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755)
+- 恢复与消耗评分；用 Apple Intelligence 提问
+- [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249)
+- [Apple 健康应用](https://www.apple.com.cn/health/)
+- **注明日期为 2026 年 10 月 29 日的隐私政策称，健康数据从不离开手机，你的任何数据都不会发送“给我们、给分析服务、给 iCloud，或给云端的 AI 服务”。** 政策还称，回答你问题的 AI 同样在你的设备上运行，健康数据和 Pajdo 学到的内容不会进入 iCloud 和设备备份，因此换新手机后会从头开始，iPhone 与 Apple Watch 之间以加密形式交换数据。
+- 离开手机的内容有限。使用分析仅在你同意后发送到 Mixpanel（存储在欧盟），使用随机 ID，不含健康数值或日志文字，两年后删除。RevenueCat 接收购买状态和一个匿名 ID，Apple 处理付款，Vercel 托管官网。如果你分享使用统计并发送反馈，政策称邮箱、电话和其他数字会先被去除。设置中的“Delete all data”会删除设备上的数据。
+- 政策还列出了一些读取项和例外：骑行功率和 FTP，用于周期感知的经期日期，可选的 Apple Health 导出文件导入，以及可选的“Runs in my calendar”功能，其中 iCloud 或 Google 日历同步会把条目带出手机。App Store 的隐私标签为“Data Not Linked to You”，列出用于分析的设备 ID 和产品交互数据；该标签由开发者自行申报。
+- 政策提到克罗地亚数据保护机构 AZOP 可能是监管机构，并设有一个引用华盛顿州的消费者健康数据章节。
+- 该应用闭源，因此这些说法无法在代码中验证，PromptQuorum 也没有审计网络流量。处理敏感健康数据的用户应在自己的设备上验证其行为。
+- Pajdo 的开发者 Josip Markovic 于 2026 年 10 月 26 日审阅了本评测的草稿，并发来了下面的说明。以下内容作为开发者自己的话呈现，并非 PromptQuorum 的独立编辑评价。2026 年 12 月 22 日新增的版本、同类应用和来源部分不在那次审阅范围内。他补充说，健康数据从不离开手机，不会发给他，不会进入 iCloud，也不会发给云端的 AI 服务；由于该应用闭源，PromptQuorum 无法在代码中验证这一点：
+- **想要基于恢复情况制定计划的跑者，以及刚开始骑行的人。** 比赛计划和运动建议属于 Pro 功能；据更新说明，从步行到跑步和骑行入门计划是免费的。
+- **设备端 AI 的说法。** 官网点名了 Apple Intelligence，政策只说 AI 在设备上运行，也没有给出模型细节；这些都无法在代码中验证。
+- **流量。** PromptQuorum 没有审计网络流量，因此政策中所述的分析未经独立验证。
+- **使用记录。** 该应用于 2026 年 10 月首次发布，2026 年 12 月 22 日阅读的美国、德国、日本和韩国 App Store 页面均没有评分，也没有任何支持承诺。
+- 官网和商店页面列出 17 种语言，包括英语、德语、法语、西班牙语、葡萄牙语、日语、韩语以及简体和繁体中文；应用跟随 iPhone 上设置的语言。其中不包括阿拉伯语。开发者官网也提供简体中文版，见 [get-pajdo.app/zh-hans](https://get-pajdo.app/zh-hans/)。
+- 据 2026 年 12 月 22 日阅读的 App Store 版本历史，是的：1.7 版于 2026 年 12 月 6 日发布，此前自 2026 年 10 月 15 日起每隔几天就有新版本。PromptQuorum 会对超过三个月没有更新的应用显示警告；此处不适用。
+- Pajdo 与 Athlytic 或 Bevel 有什么不同？
+- 据 Pajdo 官网，三者读取的是同一份 Apple Health 数据；Pajdo 显示心情而不是评分，并让你在 iPhone 上就自己的数字提问。据 App Store 页面，Athlytic 和 Bevel 以恢复评分为主，可免费下载，并提供 Pro 订阅。PromptQuorum 没有对它们做实测对比。
+- 为什么它在 App Store 上叫“Fitness & Habit Tracker: Pajdo”？
+- 据 1.5.1 版（2026 年 11 月 14 日）的更新说明，Pajdo 在 App Store 上改了名字，方便想找健康和睡眠追踪应用的人搜到它，其余功能与之前一样。标题因商店而异，例如德国商店为“Gewohnheiten & Fitness: Pajdo”。
+- Pajdo 是一款免费的 Apple Health 助手，据开发者称其问题回答通过 Apple Intelligence 在 iPhone 上运行，有八种心情、每项结论背后的图表、免费的指导计划，以及用于运动计划的 Pro 工具。它最近一次更新是 2026 年 12 月 6 日，版本发布持续不断，因此不适用“项目停更”警告。但另一方面，它闭源、较新、2026 年 12 月 22 日阅读的 App Store 页面上没有评分、需要 iOS 26，且设备端运行的说法无法验证。它适合想让别人解读自己数据、并能接受一款较新且封闭应用的 Apple Watch 用户；想了解同一位开发者其他作品的读者可以
+- [App Store 上的 Pajdo](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) — 价格、版本历史、更新说明、系统要求、年龄分级、隐私标签和应用内购买，2026 年 12 月 22 日阅读。
+- [Pajdo 官网](https://get-pajdo.app/zh-hans/) — 功能、方案、AI 与隐私说法以及语言，2026 年 12 月 22 日阅读。
+- [Pajdo 隐私政策](https://get-pajdo.app/zh-hans/privacy/) — 运营方、数据处理、分析和保留期限，注明日期 2026 年 10 月 29 日，2026 年 12 月 22 日阅读。
+- [Pajdo 新闻页面](https://get-pajdo.app/zh-hans/press/) — 开发者所在地和新闻素材包，2026 年 12 月 22 日阅读。
+- [Pajdo 对比页](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — 开发者自己对七款应用的对比（英文），2026 年 12 月 22 日阅读。
+- App Store 上的 [Athlytic](https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755) 和 [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) — 收费模式和功能，2026 年 12 月 22 日阅读。
+- [Apple 健康](https://www.apple.com.cn/health/) — Apple 对健康应用的介绍，2026 年 12 月 22 日阅读。
+- [iPhone 本地 AI 指南](/zh/power-local-llm/local-ai-on-iphone-guide) — 本地 AI 在 iPhone 上能做什么、不能做什么。
+- Pajdo는 Apple Health 데이터를 읽고, 개발자에 따르면 기기 내 Apple Intelligence로 질문에 답하는 iPhone, iPad, Apple Watch용 앱입니다. App Store에는 판매자명 Josip Markovic으로 등록되어 있으며, [Castmates](/ko/power-local-llm/castmates-review)와 [Lyonesse](/ko/power-local-llm/lyonesse-review)를 만든 개발자와 같습니다. 한국 App Store에서는 "습관 트래커·피트니스: Pajdo"라는
+- Pajdo 리뷰: Apple Health 데이터를 설명하고 개발자에 따르면 기기에서 질문에 답하는 무료 iPhone·Apple Watch 앱. 업데이트, 가격, 개인정보.
+- Pajdo 리뷰: 무료 비공개 소스 Apple Health 도우미(iPhone, Apple Watch), 마지막 업데이트는 2026년 12월 6일. 가격, 개인정보, 대안 앱, 출처가 확인하지 못한 내용.
+- **Pajdo는 Apple Health 데이터를 여덟 가지 기분 중 하나로 보여 주고, 개발자에 따르면 기기에서 질문에 답하는 무료 iPhone·Apple Watch 앱입니다.** 비공개 소스이며 iOS 26이 필요하고, App Store에 따르면 2026년 12월 6일에 마지막으로 업데이트되었습니다.
+- 웹사이트와 개인정보 처리방침에 따르면 그렇습니다. 건강 데이터, 계산, 질문 응답이 계정 없이 기기에 머뭅니다. 선택적 사용 통계, 구매 상태, 그리고 캘린더 동기화를 켠 경우의 캘린더 항목은 기기 밖으로 나갈 수 있습니다. 앱이 비공개 소스이므로 개발자 외에는 코드로 이를 검증할 수 없습니다.
+- [App Store](https://apps.apple.com/kr/app/%EC%8A%B5%EA%B4%80-%ED%8A%B8%EB%9E%98%EC%BB%A4-%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-pajdo/id6811650058)에서 iPhone, iPad, Apple Watch용으로 무료 제공되며, 페이지에는 iOS, iPadOS, watchOS 26.0 이상이 필요하다고 나와 있습니다.
+- 마지막 업데이트는 2026년 12월 6일(버전 1.7)이며, 2026년 12월 22일에 읽은 App Store 버전 기록에 따릅니다.
+- 개발자: 보도 자료 페이지에 따르면 크로아티아의 개인사업자 Markovic Software로, Castmates와 Lyonesse도 만들었으며 공개 소스 코드는 없습니다.
+- 유지 관리: 첫 릴리스는 2026년 10월 13일이었고, 2026년 12월 22일에 읽은 App Store 버전 기록에 따르면 버전 1.7이 2026년 12월 6일에 나왔으므로 방치된 프로젝트 경고는 해당되지 않습니다.
+- 이용 실적: 2026년 12월 22일 기준 미국, 독일, 일본, 한국 App Store 페이지에 평점이 없었고, PromptQuorum은 독립적인 리뷰도 찾지 못했습니다.
+- 요구 사항: iOS, iPadOS, watchOS 26.0 이상이며, Apple Watch는 선택 사항이지만 수면과 심장 데이터를 더해 줍니다.
+- 언어: 앱은 iPhone 언어를 따르며 한국어를 포함해 17개 언어를 제공하는데, 이 사이트의 9개 언어 중 8개가 포함됩니다(아랍어는 제외).
+- 개발자 검토: 개발자 Josip Markovic이 2026년 10월 26일에 이 페이지의 초판을 검토하고 메모를 보내 왔습니다(개발자의 말 참조).
+- 이 리뷰는 2026년 12월 22일에 읽은 App Store 페이지, 개발자 웹사이트, 보도 자료 페이지, 개인정보 처리방침에 근거합니다. PromptQuorum은 앱을 설치하거나 테스트하거나 벤치마크하지 않았습니다. Pajdo는 웰니스 앱이며 이 리뷰는 의학적 조언이 아닙니다.
+- [App Store](https://apps.apple.com/kr/app/%EC%8A%B5%EA%B4%80-%ED%8A%B8%EB%9E%98%EC%BB%A4-%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-pajdo/id6811650058) (iOS, iPadOS, watchOS 26.0 이상, 109.7 MB)
+- [get-pajdo.app](https://get-pajdo.app/ko/)
+- [get-pajdo.app/privacy](https://get-pajdo.app/ko/privacy/) (표기 날짜: 2026년 10월 29일)
+- [get-pajdo.app/privacy](https://get-pajdo.app/ko/privacy/#consumer-health-data) (섹션)
+- [get-pajdo.app/press](https://get-pajdo.app/ko/press/)
+- 읽은 버전: 1.7로, 2026년 12월 22일에 읽은 App Store 페이지에 따르면 2026년 12월 6일에 출시되었으며 첫 릴리스는 2026년 10월 13일이었습니다. 페이지에는 Apple 실리콘 Mac과 Apple Vision Pro도 호환 기기로 나와 있습니다. AI 답변에는 Apple Intelligence를 지원하는 기기가 필요하며, 그렇지 않은 기기에서는 웹사이트에 따르면 Pajdo가 미리 작성된 답변을 사용합니다.
+- **Pajdo는 무료로 내려받을 수 있으며 Pajdo Pro는 월간·연간 구독 또는 한 번 결제하는 평생 구매로 판매됩니다.** 페이지에는 무료 버전에 기간 제한이 없으므로 무료 체험은 없다고 나와 있습니다. 아래 가격은 2026년 12월 22일에 읽은 한국 App Store 기준이며 스토어마다 다릅니다. 구독은 Apple 계정에서 해지할 때까지 갱신됩니다.
+- 미국 스토어는 $7.99, $39.99, $69.99를, 독일, 스페인, 프랑스 스토어는 €8,99, €44,99, €79,99를, 일본 스토어는 ¥1,300, ¥6,000, ¥11,000을, 브라질 스토어는 R$ 49,90, R$ 249,90, R$ 499,90을 표시합니다. 가격은 2026년 10월 26일과 같았습니다.
+- 무료 플랜에서는 수면, 심장, 운동에 관해 주 5회 질문할 수 있으며, Pro는 한도를 없앱니다. 버전 1.3.7과 1.5.2의 릴리스 노트에 따르면 탭으로 답하는 질문은 무료 횟수에 포함되지 않습니다.
+- 선택 사항이며 버전 1.7부터 제공됩니다. 더 움직이기나 잠 잘 자기 같은 목표를 고릅니다. 릴리스 노트에 따르면 날짜는 Apple Health에서 자동으로 체크되고, 주 1회 휴식권을 쓸 수 있으며, 7일, 14일, 21일, 30일에 트로피가 주어집니다.
+- **아래 항목은 모두 App Store 페이지와 릴리스 노트, 웹사이트 또는 개인정보 처리방침에서 나온 것으로, 2026년 12월 22일에 읽은 내용입니다.**
+- **잡담과 기억.** 버전 1.5.2(2026년 11월 19일) 릴리스 노트에 따르면 Apple Intelligence를 쓸 때 Pajdo가 그날의 대화를 기억하고 "What I know about you" 화면을 보여 줍니다.
+- **코칭 계획.** 릴리스 노트에 따르면 Walk to run(무료, 9주), Get into riding(무료, 주 3회 라이딩 8주), 30일 새 출발(무료, 1.7부터), 러닝 코치식 질문으로 만드는 레이스 계획, Pro의 50km, 100km, 160km 이벤트 라이딩이 있습니다.
+- **Pro 도구.** 수면과 HRV에 맞춰 조정되어 Apple Watch로 보낼 수 있는 운동 계획, 5K부터 마라톤까지의 레이스 계획, 카페인 제한 같은 2주 테스트, 상관관계, 훈련 부하, 스스로 태그를 붙이는 일지, 추세·증상·복용 약·검사 결과가 담긴 진료용 PDF 리포트를 제공합니다.
+- **App Store 버전 기록에는 2026년 10월 15일부터 12월 6일까지 18번의 릴리스가 있으며, 버전 1.7이 가장 최신입니다.** 표는 2026년 12월 22일에 읽은 릴리스 노트를 요약한 것입니다. 노트는 개발자가 쓴 것이며 PromptQuorum은 변경 사항을 테스트하지 않았습니다.
+- 잡담, 그날의 기억, "What I know about you"
+- 미국 스토어 이름을 Fitness & Habit Tracker로 변경
+- Pajdo\'s lab: Pro 2주 테스트(예: 카페인)
+- Walk to run(무료, 9주), 후속 질문
+- 호흡 휴식, 완화된 레이스 계획, 수면 평가 안내
+- 버전 1.5.2와 1.7의 릴리스 노트는 "As always, it all stays on your device."로 끝납니다. 이는 개발자의 설명이며, 방침에 따라 무엇이 기기 밖으로 나가는지는 개인정보와 네트워크 사용 섹션을 참고하십시오.
+- **Pajdo는 같은 Apple Health 데이터를 읽는 여러 앱 중 하나이며, 차이는 보여 주는 방식과 질문에 답하는 위치에 있습니다.** Pajdo 웹사이트는 Athlytic과 Bevel에 대해서도 같은 말을 합니다. "They all read the same Apple Health data. Pajdo turns it into a mood instead of a score, opens the chart behind every reason and lets you ask about your numbers on your iPhon
+- 개발자는 [앱 일곱 개의 비교 페이지](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/)도 공개하며 "We make Pajdo, so we\'re not neutral."이라고 씁니다. PromptQuorum은 2026년 12월 22일에 영어, 한국어, 일본어, 독일어로 검색했지만 Pajdo에 대한 독립적인 리뷰나 실사용 비교를 찾지 못했습니다. 따라서 아래 표는 그날 읽은 스토어 페이지에만 근거합니다.
+- 기분 표시, 답변은 iPhone에서(개발자 설명)
+- [Athlytic](https://apps.apple.com/kr/app/athlytic-fitness-recovery/id1543571755)
+- 회복·노력 점수, Apple Intelligence 질문
+- [Bevel](https://apps.apple.com/kr/app/bevel-ai-health-coach/id6456176249)
+- [Apple 건강 앱](https://www.apple.com/kr/health/)
+- **2026년 10월 29일 날짜의 개인정보 처리방침은 건강 데이터가 휴대폰을 떠나지 않으며, 어떤 데이터도 "당사, 분석 서비스, iCloud, 클라우드 AI 서비스로" 전송되지 않는다고 밝힙니다.** 또한 질문에 답하는 AI도 기기에서 실행되며, 건강 데이터와 Pajdo가 학습한 내용은 iCloud와 기기 백업에서 제외되므로 새 휴대폰에서는 처음부터 시작하고, iPhone과 Apple Watch는 암호화된 형태로 데이터를 주고받는다고 덧붙입니다.
+- 기기 밖으로 나가는 것은 제한적입니다. 사용 분석은 동의한 경우에만 무작위 ID로 EU에 저장되는 Mixpanel로 전송되며 건강 수치나 일지 텍스트는 포함되지 않고, 2년 뒤 삭제됩니다. RevenueCat은 구매 상태와 익명 ID를 받고, 결제는 Apple이 처리하며, 웹사이트는 Vercel이 호스팅합니다. 사용 통계를 공유하고 피드백을 보내면 이메일, 전화번호, 그 밖의 숫자가 먼저 제거된다고 방침은 밝힙니다. 설정의 "Delete all data"는 기기에 있는 데이터를 삭제합니다.
+- 방침에는 읽기 항목과 예외도 나와 있습니다. 사이클링 파워와 FTP, 주기 인식을 위한 생리일, 선택적인 Apple Health 내보내기 파일 가져오기, 선택 기능인 "Runs in my calendar"가 그것이며, 마지막 기능에서는 iCloud 또는 Google 캘린더 동기화가 항목을 휴대폰 밖으로 내보냅니다. App Store 개인정보 라벨은 "연결되지 않은 데이터"이며 분석용 기기 ID와 제품 상호작용 데이터를 나열하는데, 이 라벨은 개발자가 직접 신고한 것입니다.
+- 방침은 크로아티아 개인정보 보호 당국 AZOP를 잠재적 규제 기관으로 언급하며, 워싱턴주를 인용하는 소비자 건강 데이터 섹션이 있습니다.
+- Pajdo의 개발자 Josip Markovic이 2026년 10월 26일에 이 리뷰의 초안을 검토하고 아래 메모를 보내 왔습니다. 이는 개발자 본인의 말로 제시되며 PromptQuorum의 독립적인 편집 평가가 아닙니다. 2026년 12월 22일에 추가한 버전, 대안 앱, 출처 섹션은 그 검토에 포함되지 않았습니다. 개발자는 건강 데이터가 휴대폰을 떠나지 않으며 자신에게도, iCloud에도, 클라우드 AI 서비스에도 전송되지 않는다고 덧붙입니다. 앱이 비공개 소스이므로 PromptQuorum은 이를 코드로 확인할 수 없었습니다.
+- **회복 기반 계획을 원하는 러너와 이제 막 자전거를 시작하는 사람.** 레이스 계획과 운동 제안은 Pro 기능이며, 걷기에서 달리기로, 자전거 입문 계획은 릴리스 노트에 따르면 무료입니다.
+- **이용 실적.** 앱은 2026년 10월에 처음 출시되었고, 2026년 12월 22일에 읽은 미국, 독일, 일본, 한국 App Store 페이지에 평점이 없었으며, 지원에 대한 약속도 제시하지 않습니다.
+- 한국어를 지원합니까? 어떤 언어를 지원합니까?
+- 네. 웹사이트와 페이지에는 한국어를 포함해 영어, 독일어, 프랑스어, 스페인어, 포르투갈어, 일본어, 중국어 등 17개 언어가 나와 있으며, 앱은 iPhone에 설정된 언어를 따릅니다. 한국 App Store에서는 "습관 트래커·피트니스: Pajdo"라는 이름이고 가격은 월 ₩12,000, 연 ₩66,000, 평생 ₩110,000입니다. 개발자 웹사이트도 [get-pajdo.app/ko](https://get-pajdo.app/ko/)에서 한국어로 볼 수 있습니다. 아랍어는 포함되어 있지 않습니다.
+- 2026년 12월 22일에 읽은 App Store 버전 기록에 따르면 그렇습니다. 버전 1.7이 2026년 12월 6일에 나왔고, 2026년 10월 15일 이후 며칠 간격으로 릴리스가 이어졌습니다. PromptQuorum은 3개월 넘게 업데이트가 없는 앱에 경고를 표시하는데, 여기에는 해당되지 않습니다.
+- Pajdo는 Athlytic이나 Bevel과 어떻게 다릅니까?
+- Pajdo 웹사이트에 따르면 셋 모두 같은 Apple Health 데이터를 읽으며, Pajdo는 점수 대신 기분을 보여 주고 iPhone에서 수치에 관해 질문할 수 있게 합니다. App Store 페이지에 따르면 Athlytic과 Bevel은 회복 점수 중심이며 무료로 내려받고 Pro 구독이 있습니다. PromptQuorum은 이들을 실사용으로 비교하지 않았습니다.
+- App Store에서 왜 "습관 트래커·피트니스: Pajdo"라는 이름입니까?
+- 버전 1.5.1(2026년 11월 14일) 릴리스 노트에 따르면 건강·수면 트래커를 찾는 사람이 앱을 찾을 수 있도록 Pajdo의 App Store 이름이 바뀌었고, 앱은 이전과 똑같이 동작합니다. 이름은 스토어마다 다르며 미국 스토어에서는 "Fitness & Habit Tracker: Pajdo"입니다.
+- Pajdo는 개발자에 따르면 질문 응답이 Apple Intelligence를 통해 iPhone에서 실행되는 무료 Apple Health 도우미로, 기분 8종, 모든 결과 뒤의 차트, 무료 코칭 계획, 운동 계획용 Pro 도구를 제공합니다. 마지막 업데이트는 2026년 12월 6일이고 릴리스가 이어지고 있어 방치된 프로젝트 경고는 해당되지 않습니다. 반면 비공개 소스이고, 비교적 새롭고, 2026년 12월 22일에 읽은 App Store 페이지에 평점이 없으며, iOS 26이 필요하고, 기기 내 실행 주장은 확인할 수 없습니다. 수치
+- [App Store의 Pajdo](https://apps.apple.com/kr/app/%EC%8A%B5%EA%B4%80-%ED%8A%B8%EB%9E%98%EC%BB%A4-%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-pajdo/id6811650058) — 가격, 버전 기록, 릴리스 노트, 요구 사항, 연령 등급, 개인정보 라벨, 앱 내 구입. 2026년 12월 22일에 읽은 내용.
+- [Pajdo 웹사이트](https://get-pajdo.app/ko/) — 기능, 플랜, AI 및 개인정보 주장, 언어. 2026년 12월 22일에 읽은 내용.
+- [Pajdo 개인정보 처리방침](https://get-pajdo.app/ko/privacy/) — 운영 주체, 데이터 처리, 분석, 보관 기간. 표기 날짜 2026년 10월 29일, 2026년 12월 22일에 읽은 내용.
+- [Pajdo 보도 자료 페이지](https://get-pajdo.app/ko/press/) — 개발자 소재지와 보도 자료 키트. 2026년 12월 22일에 읽은 내용.
+- [Pajdo 비교 페이지](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — 개발자가 직접 만든 앱 일곱 개 비교(영어). 2026년 12월 22일에 읽은 내용.
+- App Store의 [Athlytic](https://apps.apple.com/kr/app/athlytic-fitness-recovery/id1543571755)과 [Bevel](https://apps.apple.com/kr/app/bevel-ai-health-coach/id6456176249) — 요금 구조와 기능. 2026년 12월 22일에 읽은 내용.
+- [Apple 건강](https://www.apple.com/kr/health/) — Apple의 건강 앱 소개. 2026년 12월 22일에 읽은 내용.
+- [iPhone 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-iphone-guide) — iPhone에서 로컬 AI가 할 수 있는 일과 할 수 없는 일.
