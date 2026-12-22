@@ -31,10 +31,10 @@ export const app: ToolRecord = {
   status: 'listed',
   uses: ['audio', 'build'],
   url: 'desertant.com',
-  storeLinks: [
-    { kind: 'web', url: 'https://desertant.com' },
-    { kind: 'github', url: 'https://github.com/Desert-Ant-Labs/desert-ant-core' },
-  ],
+  storeLinks: {
+    web: 'https://desertant.com',
+    github: 'https://github.com/Desert-Ant-Labs/desert-ant-core',
+  },
   installEffort: 'terminal-setup', // SDK: Swift Package / Gradle / npm dependency; CLI: `brew install desert-ant-labs/tap/desertant` then `da voz`; no installer app for Voz alone — READMEs read 2026-12-22
   installOn: ['mac', 'linux', 'win'],
   installEvidence: 'Model card and docs/models/voz.md: Swift package, Gradle dependency ai.desertant:voz, npm i @desert-ant-labs/voz; Desert Ant CLI README: brew install desert-ant-labs/tap/desertant or curl/PowerShell install script, then `da voz talk.mp4 -t`. No consumer installer for Voz. Read 2026-12-22.',
