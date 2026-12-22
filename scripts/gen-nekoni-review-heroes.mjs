@@ -26,7 +26,7 @@ const L = {
   ja: { hl: ['自宅で動く自分のAIエージェント', 'iPhoneやブラウザでチャット', '無料・MIT・コマンド1つ'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'MIT', plat: '対応プラットフォーム', platV: 'Mac、Linux、iPhone', footer: 'PromptQuorumガイド' },
   zh: { hl: ['家里运行你自己的 AI 智能体', '用 iPhone 或浏览器对话', '免费、MIT、一条命令'], price: '价格', priceV: '免费', lic: '许可证', licV: 'MIT', plat: '支持平台', platV: 'Mac、Linux、iPhone', footer: 'PromptQuorum 指南' },
   pt: { hl: ['Seu próprio agente de IA em casa', 'Chat pelo iPhone ou navegador', 'Grátis, MIT, um só comando'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'MIT', plat: 'Plataformas', platV: 'Mac, Linux, iPhone', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['وكيل ذكاء اصطناعي خاص في منزلك', 'تحدّث من iPhone أو المتصفح', 'مجاني، MIT، أمر واحد'], price: 'السعر', priceV: 'مجاني', lic: 'الرخصة', licV: 'MIT', plat: 'المنصات', platV: 'Mac وLinux وiPhone', footer: 'دليل PromptQuorum' },
+  ar: { hl: ['وكيل ذكاء اصطناعي خاص في منزلك', 'تحدّث من الهاتف أو المتصفح', 'مجاني وتثبيت بأمر واحد'], price: 'السعر', priceV: 'مجاني', lic: 'الرخصة', licV: 'MIT', plat: 'المنصات', platV: 'Mac وLinux وiPhone', footer: 'دليل PromptQuorum' },
   ko: { hl: ['집에서 돌리는 나만의 AI 에이전트', 'iPhone·브라우저로 대화', '무료, MIT, 명령 한 줄'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'MIT', plat: '플랫폼', platV: 'Mac, Linux, iPhone', footer: 'PromptQuorum 가이드' },
 }
 

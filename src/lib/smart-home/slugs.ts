@@ -50,7 +50,7 @@ export const SMART_HOME_SLUG_TO_KEY: Record<string, string> = {
   'minisforum-um890-pro-local-ai-review':          'minisforum-um890-pro-local-ai-review',
 
   // Category 5 — Energy & Solar Integration (SH-26–29) — SPEC LOCKED, not yet authored
-  'local-smart-home-energy-management-2027':       'local-smart-home-energy-management-2027',
+  'local-smart-home-energy-management':            'local-smart-home-energy-management',
   'matter-solar-inverter-heat-pump-integration':   'matter-solar-inverter-heat-pump-integration',
   'home-assistant-energy-dashboard-guide':         'home-assistant-energy-dashboard-guide',
   'home-as-energy-microgrid-2027':                 'home-as-energy-microgrid-2027',

@@ -1,0 +1,3964 @@
+
+## 2026-12-22 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- What Is BabyAGI? Review, License and Local LLM Use
+- BabyAGI is the project that made "autonomous AI agent" a mainstream phrase in 2023 — a small Python script that created its own to-do list, worked through it, and generated new tasks from the results. The project you can install today is not that script. Creator Yohei Nakajima rebuilt it around a di
+- What is BabyAGI? PromptQuorum read its GitHub repositories: last code change 11 Oct 2024, MIT per README (no LICENSE file), llama.cpp only in the archive.
+- BabyAGI is Yohei Nakajima\'s open-source autonomous-agent project from 2023. PromptQuorum read its GitHub repository on 22 December 2026: the last code change dates from 11 October 2024, the README says MIT, and the 2023 task-loop script sits in a separate archive.
+- PromptQuorum read the main BabyAGI repository ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) on 22 December 2026. It is a 2024 rebuild around a function-management framework called functionz, maintained by one person, Yohei Nakajima. Its last code change is dated 11 O
+- Current main repo: ${st.en('babyagi')} GitHub stars; the README says MIT, but PromptQuorum found no LICENSE file in the repository on 22 December 2026 and GitHub shows no licence; rebuilt in 2024 around the functionz framework
+- Original viral script: frozen since September 2024 in the babyagi_archive repository, which has an MIT LICENSE file and no further development
+- Local models: the archived script\'s README documents llama.cpp (Llama, Alpaca, Vicuna, GPT4All); the rebuilt repository\'s README documents only an OpenAI API key
+- PromptQuorum found no paid product or affiliate program on the project pages it read
+- Releases: PyPI lists 0.1.4 (uploaded 11 October 2024); the repository has no GitHub release and one tag, v0.1.0, dated 23 April 2023
+- Security: the source calls exec() on stored function code, PromptQuorum found no login code for the dashboard, and the repository\'s own readiness analysis rates security 2/10
+- BabyAGI is an open-source autonomous-agent project created by Yohei Nakajima in 2023; its README says MIT, the original viral task-loop script is frozen in an archive repository, and the main repository is a 2024 rebuild around a different framework called functionz.
+- The BabyAGI everyone remembers — a script that made its own to-do list and worked through it — still exists in an archive, but it is not what you install today. The current repository is a smaller, solo-maintained framework for functions an AI can register and call; its README documents an OpenAI AP
+- MIT according to the README of the main repository, which has no LICENSE file; the archive, BabyAGI 2o and BabyAGI 3 show an MIT licence on GitHub (read on 22 December 2026)
+- Local models: only the archived script\'s README documents a route (llama.cpp); the main repository documents only an OpenAI API key
+- PromptQuorum found no commercial product, paid tier or affiliate program on the project pages it read
+- Security: the framework runs stored function code with exec(), and PromptQuorum found no login in the dashboard code
+- No update since 31 January 2026 — 325 days before PromptQuorum read the repository on 22 December 2026 — and that update added only a documentation file; the last code change is dated 11 October 2024. The project may be unmaintained, has no published GitHub release, and its README calls it experimen
+- That original script is no longer the active codebase. Its own README states plainly: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." The repository at [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) now contains a differ
+- Commit "upgraded default model to 4o-mini"; PyPI lists 0.1.4 from the same day
+- Adds [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), documentation only; it rates the code "NOT PRODUCTION READY"
+- PromptQuorum read the GitHub repositories, the PyPI page and the project files on 22 December 2026. PromptQuorum did not install or run BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) is an open-source, Python-based framework for building autonomous AI agents. Its README says it is released under the MIT License, but PromptQuorum found no LICENSE file in the repository on 22 December 2026. Its 
+- Installable via `pip install babyagi` (PyPI lists 0.1.4, uploaded 11 October 2024; its metadata says Python 3.6 or newer, while pyproject.toml says 3.10 or newer, below 3.12)
+- Dependencies listed in requirements.txt: Flask, SQLAlchemy (below 2.0), cryptography, scikit-learn, litellm and openai
+- A single-objective loop: one LLM call generated a list of tasks toward a goal, another call reordered that list by priority, a third executed the top task using the OpenAI API, and the result was stored in a vector database so future task generation could reference past results. It ran as a standalo
+- Instead of a fixed task loop, the current babyagi package lets you register arbitrary Python functions, track their dependencies, and run them from a dashboard or programmatically. It ships "self-build" draft features that use an LLM to write new functions for a described task, but the README marks 
+- How Does the Original BabyAGI Script Work, and How Do You Run It?
+- **The original script runs one endless loop: take the first task from a list, execute it with an LLM, store the result, create new tasks from it and reorder the list.** PromptQuorum read the README of the [babyagi_archive repository](https://github.com/yoheinakajima/babyagi_archive), a September 202
+- Loop: pull the first task, send it to an execution agent (OpenAI API by default), enrich and store the result in a vector database, then create new tasks and reprioritize the list
+- Models: the README says it works with "all OpenAI models, as well as Llama and its variations through Llama.cpp"; the default model is gpt-3.5-turbo
+- Run it: clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (the clone command in its README points to the rebuilt babyagi repository, which holds different code), install requirements.txt, copy .env.example to .env, set OPENAI_API_KEY, OPENAI_API_MODEL and TABLE_NAME, then sta
+- Cost: the README warns that running the script continuously can result in high API usage
+- PromptQuorum read these steps in the README and did not run the script.
+- **Only the archived 2023 script documents a route to local models; the rebuilt BabyAGI repository documents only an OpenAI API key.** PromptQuorum read both READMEs on 22 December 2026 and did not run either version.
+- The archived script\'s README says it works with Llama and its variations through llama.cpp; its setup needs the llama-cpp package, your own model weights, `LLAMA_MODEL_PATH` and `LLM_MODEL=llama` (or the `-l` flag) in the settings file
+- The rebuilt functionz repository stores credentials through `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; its README does not mention Ollama, LM Studio or another local server, and the shipped function packs pass fixed model names (gpt-4o, gpt-4o-mini, gpt-3.5-turbo) to the litellm library
+- [LiteLLM\'s documentation](https://docs.litellm.ai/docs/projects/babyagi) describes BabyAGI as depending on litellm to run agent loops across LLM providers; PromptQuorum found no documented BabyAGI setting for pointing the packs at a local server
+- BabyAGI 2o, a separate repository, lists a `LITELLM_MODEL` setting and "any other models supported by litellm that support tool calling" in its README; its last push was on 19 October 2024
+- This is a gap for readers of this site: unlike tool-calling harnesses such as [Cline or Continue.dev evaluated for local agent use](/power-local-llm/autonomous-local-agents-actually-work), only the archived BabyAGI script documents a path to a self-hosted model, and PromptQuorum did not test it
+- If running an autonomous-agent loop entirely on local hardware is the goal, the archived script is the only BabyAGI version whose README documents a local route (llama.cpp), and it is a 2023 snapshot; treat BabyAGI mainly as a historical reference and a small function framework.
+- Install the package: `pip install babyagi`. PyPI lists version 0.1.4, uploaded on 11 October 2024.
+- Create a minimal script that starts the dashboard: `import babyagi` then `app = babyagi.create_app(\'/dashboard\')` and `app.run(host=\'0.0.0.0\', port=8080)`. Binding to 0.0.0.0 makes the dashboard reachable from other devices on the network; 127.0.0.1 keeps it on your own machine.
+- The README documents an OpenAI API key (`add_key_wrapper(\'openai_api_key\', ...)`), and the function packs PromptQuorum read pass fixed OpenAI model names to litellm (gpt-4o, gpt-4o-mini; one plugin uses gpt-3.5-turbo). PromptQuorum did not run BabyAGI, so it did not test other providers.
+- The project\'s pyproject.toml specifies Python 3.10 or newer, below 3.12, along with Flask and a small set of supporting packages; the PyPI metadata of 0.1.4 lists Python 3.6 or newer, so the two disagree (read on 22 December 2026).
+- Is BabyAGI Safe to Run? What the Source Code Shows
+- **BabyAGI executes stored function code and PromptQuorum found no login in its dashboard code, so run it only on a machine or container you can discard.** PromptQuorum read the source of the repository and its own CODE_READINESS_ANALYSIS.md on 22 December 2026; it did not run or attack the software.
+- Code execution: `functionz/core/execution.py` calls Python `exec()` on the stored code of each function and runs `pip install` for declared dependencies through a subprocess
+- Secrets: the same file injects every stored secret key into each function\'s scope, and `db/models.py` writes the encryption key to a plain `encryption_key.json` file
+- Access: a search of the dashboard and API modules for auth, login, token and password returned no match, and the README example binds the server to 0.0.0.0
+- The repository\'s own [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), added on 31 January 2026, concludes "NOT PRODUCTION READY" and scores security 2/10, testing 0/10 and overall 3/10
+- BabyAGI 2o\'s README says it installs dependencies and executes code from LLM output, and tells readers to run it in a safe environment
+- These are observations from reading source code, not a security audit.
+- You need an Ollama or LM Studio path — neither README mentions one, and only the archived script documents llama.cpp
+- BabyAGI shares its 2023 "viral autonomous agent" origin with AutoGPT, and its function-and-graph approach invites comparison with newer orchestration frameworks. Maintenance activity is the sharpest differentiator. Maintenance cells show the latest release or code change PromptQuorum read on GitHub 
+- MIT (README; no LICENSE file)
+- Last code change 11 Oct 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archived; last push 29 Apr 2025
+- The rebuilt codebase documents only an OpenAI API key, and its function packs pass fixed OpenAI model names to litellm. Only the archived 2023 script documents a local route, through llama.cpp, and PromptQuorum did not test it.
+- Mistake 4: Cloning the wrong repository for the original script
+- The README of babyagi_archive tells readers to clone [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), which now holds the functionz rebuild. Clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) to get the 2023 loop.
+- BabyAGI is an open-source autonomous-agent project created by Yohei Nakajima. The 2023 version was a Python script that created tasks, prioritized them and executed them with an LLM in a loop; the repository on GitHub today is a 2024 rebuild called functionz. PromptQuorum read both repositories on 2
+- What is BabyAGI used for?
+- The README describes the current repository as an experimental framework for a self-building autonomous agent. [IBM\'s explainer](https://www.ibm.com/think/topics/babyagi) describes BabyAGI as "more of an educational sandbox" than a production-grade application.
+- Is BabyAGI artificial general intelligence?
+- No. [IBM\'s explainer](https://www.ibm.com/think/topics/babyagi) states that BabyAGI "is not an example of AGI"; it is a task-management loop built on LLM calls.
+- How do I run the original BabyAGI script?
+- Clone the babyagi_archive repository, install requirements.txt, copy .env.example to .env, set OPENAI_API_KEY, OPENAI_API_MODEL and TABLE_NAME, then run `python babyagi.py`, as described in its README. PromptQuorum read these steps on 22 December 2026 and did not run the script.
+- PromptQuorum\'s reading of the source on 22 December 2026 found that stored function code is run with exec() and that the dashboard code contains no login; the repository\'s own readiness analysis scores security 2/10. Run it only in a disposable environment. This is not a security audit.
+- Yohei Nakajima created BabyAGI and first published it in 2023; the README describes him as working on it alone, on nights and weekends.
+- The main repository (functionz-based) has had no code change since 11 October 2024; its last commit, on 31 January 2026, added a documentation file, so by PromptQuorum\'s reading on 22 December 2026 it may be unmaintained. The original 2023 task-loop script is frozen and has received no updates sinc
+- The main repository\'s README says MIT, and its setup.py and PyPI metadata list an MIT classifier, but PromptQuorum found no LICENSE file in it on 22 December 2026 and GitHub shows no licence for it. The archive, BabyAGI 2o and BabyAGI 3 show an MIT licence on GitHub.
+- Only the archived 2023 script documents a local route: its README says it works with Llama and its variations through llama.cpp. The rebuilt repository\'s README documents only an OpenAI API key and does not mention Ollama. PromptQuorum read both READMEs on 22 December 2026 and did not run either ve
+- Later, separate experiments by Yohei Nakajima. BabyAGI 2o explores a minimal self-building agent that writes and registers its own tools (last push 19 October 2024); BabyAGI 3 (repository created 28 January 2026, last push 7 March 2026) is described as a minimal autonomous assistant with scheduling,
+- The software can be downloaded free of charge under the licence terms described above, and PromptQuorum found no paid tier, hosted product or affiliate program on the project pages it read. Running it with an OpenAI API key incurs OpenAI usage costs, and the archive README warns of high API usage.
+- PromptQuorum read ${st.en('babyagi')} GitHub stars on the main repository on 22 December 2026, reflecting its influence as one of the earliest viral autonomous-agent projects. Check the repository directly for the current count, since star totals change continuously.
+- The project\'s own README says it is maintained by one person "on nights and weekends" and is "not meant for production use"; the repository\'s own CODE_READINESS_ANALYSIS.md concludes "NOT PRODUCTION READY".
+- Both emerged in 2023 as early viral autonomous-agent projects. PromptQuorum read AutoGPT\'s latest GitHub release as dated 21 December 2026; BabyAGI\'s original design was frozen in 2024 and its active repository pivoted to a smaller, solo-maintained function framework whose last code change is date
+- The current, functionz-based repository, its README and CODE_READINESS_ANALYSIS.md, read on 22 December 2026.
+- The frozen September 2024 snapshot of the original task-loop script, with its MIT LICENSE file; read on 22 December 2026.
+- The BabyAGI 3 side-project repository (created 28 January 2026); read on 22 December 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o on GitHub
+- The BabyAGI 2o side-project repository; read on 22 December 2026.
+- https://pypi.org/project/babyagi/
+- Release history and package metadata (0.1.4, uploaded 11 October 2024); read on 22 December 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explainer on the task loop, Pinecone and the "BabyAGI 2" rebuild; read on 22 December 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- LiteLLM documentation page on BabyAGI; read on 22 December 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT on GitHub
+- Licence files and latest release (21 December 2026); read on 22 December 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI on GitHub
+- MIT licence and latest release (19 December 2026); read on 22 December 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph on GitHub
+- MIT licence and latest release (22 December 2026); read on 22 December 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow on GitHub
+- MIT licence and latest release (15 December 2026); read on 22 December 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT on GitHub
+- Archived repository, GPL-3.0, last push 29 April 2025; read on 22 December 2026.
+- [Hermes Agent Review: Self-Hosted AI Agent](/power-local-llm/hermes-agent-review) — PromptQuorum\'s review of a self-hosted autonomous agent with persistent memory and a skill loop, for readers who want an alternative to BabyAGI\'s historical architecture.
+- [Langflow Review: The IBM-Owned Alternative to Flowise](/power-local-llm/langflow-visual-ai-orchestration-review) — a visual agent/RAG builder for comparison.
+- Was ist BabyAGI? Rezension, Lizenz und lokale LLMs
+- BabyAGI machte den Begriff "autonomer KI-Agent" 2023 populär — ein kleines Python-Skript, das seine eigene To-do-Liste erstellte, abarbeitete und aus den Ergebnissen neue Aufgaben ableitete. Das Projekt, das sich heute installieren lässt, ist nicht mehr dieses Skript. Entwickler Yohei Nakajima hat e
+- Was ist BabyAGI? PromptQuorum las das GitHub: letzte Code-Änderung 11. Okt. 2024, MIT laut README (keine LICENSE-Datei), llama.cpp nur im Archiv.
+- BabyAGI ist das quelloffene Projekt für autonome Agenten von Yohei Nakajima aus dem Jahr 2023. PromptQuorum las sein GitHub-Repository am 22. Dezember 2026: Die letzte Code-Änderung stammt vom 11. Oktober 2024, die README nennt MIT, und das Aufgaben-Loop-Skript von 2023 liegt in einem separaten Arch
+- PromptQuorum las das Haupt-Repository von BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) am 22. Dezember 2026. Es ist ein Umbau von 2024 rund um ein Framework zur Funktionsverwaltung namens functionz und wird von einer Person gepflegt, Yohei Nakajima. Die letz
+- Aktuelles Haupt-Repository: ${st.de('babyagi')} GitHub-Sterne; die README nennt MIT, doch PromptQuorum fand am 22. Dezember 2026 keine LICENSE-Datei im Repository, und GitHub zeigt keine Lizenz an; 2024 rund um das functionz-Framework neu gebaut
+- Ursprüngliches virales Skript: seit September 2024 im babyagi_archive-Repository eingefroren, das eine MIT-LICENSE-Datei hat; keine Weiterentwicklung
+- Lokale Modelle: Die README des archivierten Skripts dokumentiert llama.cpp (Llama, Alpaca, Vicuna, GPT4All); die README des umgebauten Repositories dokumentiert nur einen OpenAI-API-Key
+- PromptQuorum fand auf den gelesenen Projektseiten kein kostenpflichtiges Produkt und kein Affiliate-Programm
+- Releases: PyPI listet 0.1.4 (hochgeladen am 11. Oktober 2024); das Repository hat keinen GitHub-Release und ein Tag, v0.1.0, vom 23. April 2023
+- Sicherheit: Der Quellcode ruft exec() auf gespeicherten Funktionscode auf, PromptQuorum fand keinen Login-Code für das Dashboard, und die Bereitschaftsanalyse des Repositories bewertet die Sicherheit mit 2/10
+- BabyAGI ist ein quelloffenes Projekt für autonome Agenten, das Yohei Nakajima 2023 entwickelte; laut README steht es unter MIT, das ursprüngliche virale Aufgaben-Loop-Skript ist in einem Archiv-Repository eingefroren, und das Haupt-Repository ist ein Umbau von 2024 rund um ein anderes Framework name
+- Das BabyAGI, an das sich alle erinnern — ein Skript, das seine eigene To-do-Liste erstellte und abarbeitete —, existiert noch in einem Archiv, ist aber nicht das, was man heute installiert. Das aktuelle Repository ist ein kleineres, allein gepflegtes Framework für Funktionen, die eine KI registriere
+- MIT laut README des Haupt-Repositories, das keine LICENSE-Datei hat; das Archiv, BabyAGI 2o und BabyAGI 3 zeigen auf GitHub eine MIT-Lizenz (gelesen am 22. Dezember 2026)
+- Lokale Modelle: Nur die README des archivierten Skripts dokumentiert einen Weg (llama.cpp); das Haupt-Repository dokumentiert nur einen OpenAI-API-Key
+- PromptQuorum fand auf den gelesenen Projektseiten kein kommerzielles Produkt, keine kostenpflichtige Stufe und kein Affiliate-Programm
+- Sicherheit: Das Framework führt gespeicherten Funktionscode mit exec() aus, und PromptQuorum fand im Dashboard-Code keinen Login
+- Kein Update seit dem 31. Januar 2026 – 325 Tage, bevor PromptQuorum das Repository am 22. Dezember 2026 las – und dieses Update fügte nur eine Dokumentationsdatei hinzu; die letzte Code-Änderung stammt vom 11. Oktober 2024. Das Projekt könnte nicht mehr gepflegt werden, hat keinen veröffentlichten G
+- Dieses ursprüngliche Skript ist nicht mehr die aktive Codebasis. Das eigene README stellt klar: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." Das Repository unter [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) enthält 
+- Commit "upgraded default model to 4o-mini"; PyPI listet 0.1.4 vom selben Tag
+- Fügt [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) hinzu, nur Dokumentation; sie bewertet den Code mit "NOT PRODUCTION READY"
+- PromptQuorum las die GitHub-Repositories, die PyPI-Seite und die Projektdateien am 22. Dezember 2026. PromptQuorum hat BabyAGI weder installiert noch ausgeführt.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) ist ein quelloffenes, Python-basiertes Framework zum Bau autonomer KI-Agenten. Laut README steht es unter der MIT-Lizenz, PromptQuorum fand am 22. Dezember 2026 jedoch keine LICENSE-Datei im Repository. Seine heut
+- Installierbar über `pip install babyagi` (PyPI listet 0.1.4, hochgeladen am 11. Oktober 2024; die Metadaten nennen Python 3.6 oder neuer, die pyproject.toml dagegen 3.10 oder neuer, unter 3.12)
+- Abhängigkeiten laut requirements.txt: Flask, SQLAlchemy (unter 2.0), cryptography, scikit-learn, litellm und openai
+- Ein Loop mit einem einzigen Ziel: Ein LLM-Aufruf erzeugte eine Aufgabenliste zu einem Ziel, ein weiterer ordnete sie nach Priorität neu, ein dritter führte die oberste Aufgabe über die OpenAI-API aus, und das Ergebnis wurde in einer Vektordatenbank gespeichert, damit spätere Aufgaben auf frühere Erg
+- Statt eines festen Aufgaben-Loops lässt das aktuelle babyagi-Paket beliebige Python-Funktionen registrieren, deren Abhängigkeiten verfolgen und sie über ein Dashboard oder programmatisch ausführen. Es liefert "Self-Build"-Entwurfsfunktionen, die ein LLM nutzen, um neue Funktionen für eine beschriebe
+- Wie funktioniert das ursprüngliche BabyAGI-Skript, und wie führt man es aus?
+- **Das ursprüngliche Skript läuft in einer endlosen Schleife: erste Aufgabe aus einer Liste nehmen, mit einem LLM ausführen, das Ergebnis speichern, daraus neue Aufgaben erzeugen und die Liste neu ordnen.** PromptQuorum las die README des [Repositories babyagi_archive](https://github.com/yoheinakajim
+- Loop: erste Aufgabe holen, an einen Ausführungs-Agenten senden (standardmäßig OpenAI-API), das Ergebnis anreichern und in einer Vektordatenbank speichern, dann neue Aufgaben erzeugen und die Liste neu priorisieren
+- Modelle: Laut README funktioniert es mit "all OpenAI models, as well as Llama and its variations through Llama.cpp" (allen OpenAI-Modellen sowie Llama und seinen Varianten über llama.cpp); Standardmodell ist gpt-3.5-turbo
+- Ausführen: [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) klonen (der Klon-Befehl in der README zeigt auf das umgebaute babyagi-Repository, das anderen Code enthält), requirements.txt installieren, .env.example nach .env kopieren, OPENAI_API_KEY, OPENAI_API_MODEL und TABLE_NAME 
+- Kosten: Die README warnt, dass dauerhaftes Ausführen des Skripts zu hoher API-Nutzung führen kann
+- PromptQuorum las diese Schritte in der README und führte das Skript nicht aus.
+- **Nur das archivierte Skript von 2023 dokumentiert einen Weg zu lokalen Modellen; das umgebaute BabyAGI-Repository dokumentiert nur einen OpenAI-API-Key.** PromptQuorum las beide READMEs am 22. Dezember 2026 und führte keine der beiden Versionen aus.
+- Die README des archivierten Skripts sagt, es funktioniere mit Llama und seinen Varianten über llama.cpp; die Einrichtung braucht das Paket llama-cpp, eigene Modellgewichte sowie `LLAMA_MODEL_PATH` und `LLM_MODEL=llama` (oder den Schalter `-l`) in der Einstellungsdatei
+- Das umgebaute functionz-Repository speichert Zugangsdaten über `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; seine README erwähnt weder Ollama noch LM Studio noch einen anderen lokalen Server, und die mitgelieferten Function-Packs übergeben feste Modellnamen (gpt-4o, gpt-4o-mini, gpt-3.5-turbo
+- [Die Dokumentation von LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) beschreibt BabyAGI als abhängig von litellm, um Agenten-Loops über verschiedene LLM-Anbieter auszuführen; PromptQuorum fand keine dokumentierte BabyAGI-Einstellung, mit der sich die Packs auf einen lokalen Server richten 
+- BabyAGI 2o, ein separates Repository, nennt in seiner README eine Einstellung `LITELLM_MODEL` und "any other models supported by litellm that support tool calling" (weitere von litellm unterstützte Modelle mit Tool-Calling); der letzte Push stammt vom 19. Oktober 2024
+- Das ist eine Lücke für Leser dieser Seite: Anders als tool-aufrufende Harnesses wie [Cline oder Continue.dev, die für lokalen Agenteneinsatz evaluiert wurden](/de/power-local-llm/autonomous-local-agents-actually-work), dokumentiert nur das archivierte BabyAGI-Skript einen Weg zu einem selbst gehoste
+- Wenn das Ziel ein vollständig auf lokaler Hardware laufender Agenten-Loop ist, ist das archivierte Skript die einzige BabyAGI-Version, deren README einen lokalen Weg dokumentiert (llama.cpp), und es ist ein Snapshot von 2023; betrachten Sie BabyAGI vor allem als historische Referenz und kleines Func
+- Paket installieren: `pip install babyagi`. PyPI listet Version 0.1.4, hochgeladen am 11. Oktober 2024.
+- Ein minimales Skript erstellen, das das Dashboard startet: `import babyagi`, dann `app = babyagi.create_app(\'/dashboard\')` und `app.run(host=\'0.0.0.0\', port=8080)`. Die Bindung an 0.0.0.0 macht das Dashboard für andere Geräte im Netzwerk erreichbar; 127.0.0.1 hält es auf dem eigenen Rechner.
+- Die README dokumentiert einen OpenAI-API-Key (`add_key_wrapper(\'openai_api_key\', ...)`), und die von PromptQuorum gelesenen Function-Packs übergeben feste OpenAI-Modellnamen an litellm (gpt-4o, gpt-4o-mini; ein Plugin nutzt gpt-3.5-turbo). PromptQuorum hat BabyAGI nicht ausgeführt und andere Anbie
+- Die pyproject.toml des Projekts verlangt Python 3.10 oder neuer, unter 3.12, dazu Flask und einige weitere Pakete; die PyPI-Metadaten von 0.1.4 nennen Python 3.6 oder neuer, beide Angaben widersprechen sich also (gelesen am 22. Dezember 2026).
+- Ist BabyAGI sicher ausführbar? Was der Quellcode zeigt
+- **BabyAGI führt gespeicherten Funktionscode aus, und PromptQuorum fand in seinem Dashboard-Code keinen Login; führen Sie es daher nur auf einem Rechner oder in einem Container aus, den Sie verwerfen können.** PromptQuorum las den Quellcode des Repositories und dessen eigene CODE_READINESS_ANALYSIS.m
+- Code-Ausführung: `functionz/core/execution.py` ruft Pythons `exec()` auf dem gespeicherten Code jeder Funktion auf und startet `pip install` für deklarierte Abhängigkeiten über einen Subprozess
+- Geheimnisse: Dieselbe Datei legt jeden gespeicherten geheimen Schlüssel in den Geltungsbereich jeder Funktion, und `db/models.py` schreibt den Verschlüsselungsschlüssel in eine unverschlüsselte Datei `encryption_key.json`
+- Zugriff: Eine Suche in den Dashboard- und API-Modulen nach auth, login, token und password ergab keinen Treffer, und das README-Beispiel bindet den Server an 0.0.0.0
+- Die eigene [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) des Repositories, am 31. Januar 2026 hinzugefügt, kommt zu "NOT PRODUCTION READY" und bewertet Sicherheit mit 2/10, Tests mit 0/10 und insgesamt mit 3/10
+- Die README von BabyAGI 2o sagt, es installiere Abhängigkeiten und führe Code aus LLM-Ausgaben aus, und rät, es in einer sicheren Umgebung zu betreiben
+- Das sind Beobachtungen aus dem Lesen von Quellcode, kein Sicherheitsaudit.
+- Sie ein produktionsreifes oder aktiv unterstütztes Agenten-Framework brauchen — das README rät ausdrücklich vom Produktionseinsatz ab
+- Sie einen Weg über Ollama oder LM Studio brauchen — keine der READMEs erwähnt einen, und nur das archivierte Skript dokumentiert llama.cpp
+- BabyAGI teilt mit AutoGPT den viralen Ursprung von 2023, und sein Function-und-Graph-Ansatz lädt zum Vergleich mit neueren Orchestrierungs-Frameworks ein. Die Pflegeaktivität ist der schärfste Unterschied. Die Zellen der Spalte Pflegestatus zeigen den neuesten Release oder die letzte Code-Änderung, 
+- MIT (README; keine LICENSE-Datei)
+- Letzte Code-Änderung 11. Okt. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archiviert; letzter Push 29. Apr. 2025
+- Die umgebaute Codebasis dokumentiert nur einen OpenAI-API-Key, und ihre Function-Packs übergeben feste OpenAI-Modellnamen an litellm. Nur das archivierte Skript von 2023 dokumentiert einen lokalen Weg über llama.cpp, und PromptQuorum hat ihn nicht ausprobiert.
+- Fehler 4: Das falsche Repository für das Originalskript klonen
+- Die README von babyagi_archive weist an, [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) zu klonen — dort liegt inzwischen der functionz-Umbau. Klonen Sie [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), um den Loop von 2023 zu erhalten.
+- BabyAGI ist ein quelloffenes Projekt für autonome Agenten von Yohei Nakajima. Die Version von 2023 war ein Python-Skript, das Aufgaben erzeugte, priorisierte und mit einem LLM in einer Schleife ausführte; das Repository auf GitHub ist heute ein Umbau von 2024 namens functionz. PromptQuorum las beide
+- Wofür wird BabyAGI genutzt?
+- Die README beschreibt das aktuelle Repository als experimentelles Framework für einen sich selbst aufbauenden autonomen Agenten. [Die Erklärung von IBM](https://www.ibm.com/think/topics/babyagi) nennt BabyAGI "educational sandbox" (eher eine Lern-Sandbox als eine produktionsreife Anwendung).
+- Ist BabyAGI eine allgemeine künstliche Intelligenz?
+- Nein. [Die Erklärung von IBM](https://www.ibm.com/think/topics/babyagi) hält fest, BabyAGI "is not an example of AGI"; es ist eine Aufgabenverwaltungs-Schleife auf Basis von LLM-Aufrufen.
+- Wie führe ich das ursprüngliche BabyAGI-Skript aus?
+- Das Repository babyagi_archive klonen, requirements.txt installieren, .env.example nach .env kopieren, OPENAI_API_KEY, OPENAI_API_MODEL und TABLE_NAME setzen und dann `python babyagi.py` starten, wie es die README beschreibt. PromptQuorum las diese Schritte am 22. Dezember 2026 und führte das Skript
+- Ist BabyAGI sicher ausführbar?
+- PromptQuorum fand beim Lesen des Quellcodes am 22. Dezember 2026, dass gespeicherter Funktionscode mit exec() ausgeführt wird und der Dashboard-Code keinen Login enthält; die Bereitschaftsanalyse des Repositories bewertet die Sicherheit mit 2/10. Führen Sie es nur in einer Wegwerf-Umgebung aus. Das 
+- Yohei Nakajima hat BabyAGI entwickelt und 2023 erstmals veröffentlicht; die README beschreibt ihn als jemanden, der allein abends und am Wochenende daran arbeitet.
+- Das Haupt-Repository (functionz-basiert) hat seit dem 11. Oktober 2024 keine Code-Änderung erhalten; sein letzter Commit am 31. Januar 2026 fügte eine Dokumentationsdatei hinzu, nach PromptQuorums Lesung vom 22. Dezember 2026 könnte es also nicht mehr gepflegt werden. Das ursprüngliche Aufgaben-Loop
+- Die README des Haupt-Repositories nennt MIT, und setup.py und PyPI-Metadaten führen einen MIT-Classifier, doch PromptQuorum fand am 22. Dezember 2026 keine LICENSE-Datei darin, und GitHub zeigt dafür keine Lizenz an. Das Archiv, BabyAGI 2o und BabyAGI 3 zeigen auf GitHub eine MIT-Lizenz.
+- Nur das archivierte Skript von 2023 dokumentiert einen lokalen Weg: Seine README sagt, es funktioniere mit Llama und seinen Varianten über llama.cpp. Die README des umgebauten Repositories dokumentiert nur einen OpenAI-API-Key und erwähnt Ollama nicht. PromptQuorum las beide READMEs am 22. Dezember 
+- Spätere, separate Experimente von Yohei Nakajima. BabyAGI 2o erkundet einen minimalen sich selbst erweiternden Agenten, der eigene Tools schreibt und registriert (letzter Push 19. Oktober 2024); BabyAGI 3 (Repository am 28. Januar 2026 angelegt, letzter Push 7. März 2026) wird als minimaler autonome
+- Die Software lässt sich unter den oben beschriebenen Lizenzbedingungen kostenlos herunterladen, und PromptQuorum fand auf den gelesenen Projektseiten keine kostenpflichtige Stufe, kein gehostetes Produkt und kein Affiliate-Programm. Der Betrieb mit einem OpenAI-API-Key verursacht OpenAI-Nutzungskost
+- PromptQuorum las am 22. Dezember 2026 ${st.de('babyagi')} GitHub-Sterne am Haupt-Repository, was seinen Einfluss als eines der frühesten viralen Projekte für autonome Agenten widerspiegelt. Prüfen Sie das Repository direkt für die aktuelle Zahl, da sich Sternezahlen laufend ändern.
+- Die README des Projekts sagt, es werde von einer Person "abends und am Wochenende" gepflegt und sei "nicht für den Produktionseinsatz gedacht"; die eigene CODE_READINESS_ANALYSIS.md des Repositories kommt zu "NOT PRODUCTION READY".
+- Beide entstanden 2023 als frühe virale Projekte für autonome Agenten. PromptQuorum las den neuesten GitHub-Release von AutoGPT mit Datum 21. Dezember 2026; BabyAGIs ursprüngliches Design wurde 2024 eingefroren, und sein aktives Repository wechselte zu einem kleineren, allein gepflegten Function-Fram
+- Das aktuelle, functionz-basierte Repository mit README und CODE_READINESS_ANALYSIS.md, gelesen am 22. Dezember 2026.
+- Der eingefrorene Snapshot des ursprünglichen Aufgaben-Loop-Skripts von September 2024 mit MIT-LICENSE-Datei; gelesen am 22. Dezember 2026.
+- Das Nebenprojekt-Repository BabyAGI 3 (angelegt am 28. Januar 2026); gelesen am 22. Dezember 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o auf GitHub
+- Das Nebenprojekt-Repository BabyAGI 2o; gelesen am 22. Dezember 2026.
+- https://pypi.org/project/babyagi/
+- Versionsverlauf und Paket-Metadaten (0.1.4, hochgeladen am 11. Oktober 2024); gelesen am 22. Dezember 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Erklärung zu Aufgaben-Loop, Pinecone und dem Umbau "BabyAGI 2" (englischsprachig); gelesen am 22. Dezember 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Dokumentationsseite von LiteLLM zu BabyAGI; gelesen am 22. Dezember 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT auf GitHub
+- Lizenzdateien und neuester Release (21. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI auf GitHub
+- MIT-Lizenz und neuester Release (19. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph auf GitHub
+- MIT-Lizenz und neuester Release (22. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow auf GitHub
+- MIT-Lizenz und neuester Release (15. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT auf GitHub
+- Archiviertes Repository, GPL-3.0, letzter Push 29. April 2025; gelesen am 22. Dezember 2026.
+- [Hermes Agent Review: Selbst gehosteter KI-Agent](/de/power-local-llm/hermes-agent-review) — PromptQuorums Rezension eines selbst gehosteten autonomen Agenten mit persistentem Gedächtnis und Skill-Loop, für Leser, die eine Alternative zu BabyAGIs historischer Architektur suchen.
+- [Langflow: Visueller LangChain-Builder unter IBM, MIT-Lizenz](/de/power-local-llm/langflow-visual-ai-orchestration-review) — ein visueller Agenten-/RAG-Builder zum Vergleich.
+- Qu\'est-ce que BabyAGI ? Avis, licence et LLM locaux
+- BabyAGI a rendu l\'expression « agent IA autonome » populaire en 2023 — un petit script Python qui créait sa propre liste de tâches, la traitait, puis générait de nouvelles tâches à partir des résultats. Le projet que vous installez aujourd\'hui n\'est plus ce script. Son créateur, Yohei Nakajima, l
+- Qu\'est-ce que BabyAGI ? PromptQuorum a lu son GitHub : dernier code le 11 oct. 2024, MIT selon le README (sans LICENSE), llama.cpp seul dans l\'archive.
+- BabyAGI est le projet open source d\'agent autonome de Yohei Nakajima (2023). PromptQuorum a lu son dépôt GitHub le 22 décembre 2026 : dernière modification du code le 11 octobre 2024, README indiquant MIT, script de boucle de tâches de 2023 dans une archive séparée.
+- PromptQuorum a lu le dépôt principal de BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) le 22 décembre 2026. C\'est une reconstruction de 2024 autour d\'un framework de gestion de fonctions nommé functionz, maintenue par une seule personne, Yohei Nakajima. Sa d
+- Dépôt principal actuel : ${st.fr('babyagi')} étoiles GitHub ; le README indique MIT, mais PromptQuorum n'a trouvé aucun fichier LICENSE dans le dépôt le 22 décembre 2026 et GitHub n'affiche aucune licence ; reconstruit en 2024 autour du framework functionz
+- Script viral original : figé depuis septembre 2024 dans le dépôt babyagi_archive, qui contient un fichier LICENSE MIT ; aucun développement ultérieur
+- Modèles locaux : le README du script archivé documente llama.cpp (Llama, Alpaca, Vicuna, GPT4All) ; celui du dépôt reconstruit ne documente qu\'une clé API OpenAI
+- PromptQuorum n\'a trouvé ni produit payant ni programme d\'affiliation sur les pages du projet qu\'elle a lues
+- Versions : PyPI liste 0.1.4 (mise en ligne le 11 octobre 2024) ; le dépôt n\'a aucune release GitHub et un seul tag, v0.1.0, daté du 23 avril 2023
+- Sécurité : le code source appelle exec() sur le code de fonction stocké, PromptQuorum n\'a trouvé aucun code de connexion pour le tableau de bord, et l\'analyse de maturité du dépôt note la sécurité 2/10
+- BabyAGI est un projet open source d\'agent autonome créé par Yohei Nakajima en 2023 ; son README indique la licence MIT, le script viral original de boucle de tâches est figé dans un dépôt d\'archive, et le dépôt principal est une reconstruction de 2024 autour d\'un autre framework nommé functionz.
+- Le BabyAGI dont tout le monde se souvient — un script qui créait sa propre liste de tâches et la traitait — existe toujours dans une archive, mais ce n\'est pas ce que vous installez aujourd\'hui. Le dépôt actuel est un framework plus petit, maintenu par une seule personne, pour des fonctions qu\'un
+- MIT selon le README du dépôt principal, qui n\'a pas de fichier LICENSE ; l\'archive, BabyAGI 2o et BabyAGI 3 affichent une licence MIT sur GitHub (lu le 22 décembre 2026)
+- Modèles locaux : seul le README du script archivé documente une voie (llama.cpp) ; le dépôt principal ne documente qu\'une clé API OpenAI
+- PromptQuorum n\'a trouvé ni produit commercial, ni offre payante, ni programme d\'affiliation sur les pages du projet qu\'elle a lues
+- Sécurité : le framework exécute le code de fonction stocké avec exec(), et PromptQuorum n\'a trouvé aucune connexion dans le code du tableau de bord
+- Aucune mise à jour depuis le 31 janvier 2026 — 325 jours avant la lecture du dépôt par PromptQuorum le 22 décembre 2026 — et cette mise à jour n\'a ajouté qu\'un fichier de documentation ; la dernière modification de code date du 11 octobre 2024. Le projet peut ne plus être maintenu, n\'a aucune rel
+- Ce script original n\'est plus la base de code active. Son propre README l\'indique clairement : « This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot). » Le dépôt [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contient aujourd\
+- Dernière modification du code
+- Commit « upgraded default model to 4o-mini » ; PyPI liste 0.1.4 le même jour
+- Ajoute [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), documentation seule ; elle juge le code « NOT PRODUCTION READY »
+- PromptQuorum a lu les dépôts GitHub, la page PyPI et les fichiers du projet le 22 décembre 2026. PromptQuorum n\'a ni installé ni exécuté BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) est un framework open source en Python pour construire des agents IA autonomes. Son README indique la licence MIT, mais PromptQuorum n\'a trouvé aucun fichier LICENSE dans le dépôt le 22 décembre 2026. Sa forme ac
+- Installable via `pip install babyagi` (PyPI liste 0.1.4, mise en ligne le 11 octobre 2024 ; ses métadonnées indiquent Python 3.6 ou plus récent, alors que pyproject.toml indique 3.10 ou plus récent, en dessous de 3.12)
+- Dépendances listées dans requirements.txt : Flask, SQLAlchemy (en dessous de 2.0), cryptography, scikit-learn, litellm et openai
+- Une boucle à objectif unique : un appel LLM générait une liste de tâches vers un but, un autre les réordonnait par priorité, un troisième exécutait la tâche prioritaire via l\'API OpenAI, et le résultat était stocké dans une base vectorielle pour que la génération de tâches suivante puisse s\'y réfé
+- Au lieu d\'une boucle de tâches fixe, le package babyagi actuel permet d\'enregistrer des fonctions Python arbitraires, de suivre leurs dépendances et de les exécuter depuis un tableau de bord ou par programmation. Il fournit des fonctions expérimentales « self-build » qui utilisent un LLM pour écri
+- Comment fonctionne le script BabyAGI original, et comment l\'exécuter ?
+- **Le script original tourne en une boucle sans fin : prendre la première tâche d\'une liste, l\'exécuter avec un LLM, stocker le résultat, en tirer de nouvelles tâches et réordonner la liste.** PromptQuorum a lu le README du [dépôt babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), 
+- Boucle : prendre la première tâche, l\'envoyer à un agent d\'exécution (API OpenAI par défaut), enrichir et stocker le résultat dans une base vectorielle, puis créer de nouvelles tâches et réordonner la liste
+- Modèles : le README indique qu\'il fonctionne avec « all OpenAI models, as well as Llama and its variations through Llama.cpp » (tous les modèles OpenAI, ainsi que Llama et ses variantes via llama.cpp) ; le modèle par défaut est gpt-3.5-turbo
+- Exécution : cloner [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (la commande de clonage de son README pointe vers le dépôt babyagi reconstruit, qui contient un autre code), installer requirements.txt, copier .env.example vers .env, définir OPENAI_API_KEY, OPENAI_API_MODEL et T
+- Coût : le README avertit qu\'une exécution continue du script peut entraîner une forte consommation d\'API
+- PromptQuorum a lu ces étapes dans le README et n\'a pas exécuté le script.
+- **Seul le script archivé de 2023 documente une voie vers les modèles locaux ; le dépôt BabyAGI reconstruit ne documente qu\'une clé API OpenAI.** PromptQuorum a lu les deux README le 22 décembre 2026 et n\'a exécuté aucune des deux versions.
+- Le README du script archivé indique qu\'il fonctionne avec Llama et ses variantes via llama.cpp ; sa mise en place demande le package llama-cpp, vos propres poids de modèle, `LLAMA_MODEL_PATH` et `LLM_MODEL=llama` (ou l\'option `-l`) dans le fichier de paramètres
+- Le dépôt reconstruit basé sur functionz stocke les identifiants via `babyagi.add_key_wrapper(\'openai_api_key\', ...)` ; son README ne mentionne ni Ollama, ni LM Studio, ni un autre serveur local, et les packs de fonctions livrés transmettent des noms de modèle fixes (gpt-4o, gpt-4o-mini, gpt-3.5-tu
+- [La documentation de LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) décrit BabyAGI comme dépendant de litellm pour exécuter des boucles d\'agent sur différents fournisseurs de LLM ; PromptQuorum n\'a trouvé aucun réglage BabyAGI documenté pour orienter les packs vers un serveur local
+- BabyAGI 2o, un dépôt séparé, indique dans son README un paramètre `LITELLM_MODEL` et « any other models supported by litellm that support tool calling » (d\'autres modèles pris en charge par litellm avec appel d\'outils) ; son dernier push date du 19 octobre 2024
+- C\'est une lacune pour les lecteurs de ce site : contrairement aux harnais d\'appel d\'outils comme [Cline ou Continue.dev évalués pour un usage d\'agent local](/fr/power-local-llm/autonomous-local-agents-actually-work), seul le script BabyAGI archivé documente une voie vers un modèle auto-hébergé, 
+- Si l\'objectif est de faire tourner une boucle d\'agent autonome entièrement sur du matériel local, le script archivé est la seule version de BabyAGI dont le README documente une voie locale (llama.cpp), et c\'est un instantané de 2023 ; considérez BabyAGI surtout comme une référence historique et u
+- Installer le package : `pip install babyagi`. PyPI liste la version 0.1.4, mise en ligne le 11 octobre 2024.
+- Créer un script minimal qui lance le tableau de bord : `import babyagi`, puis `app = babyagi.create_app(\'/dashboard\')` et `app.run(host=\'0.0.0.0\', port=8080)`. Lier le serveur à 0.0.0.0 rend le tableau de bord accessible depuis d\'autres appareils du réseau ; 127.0.0.1 le garde sur votre propre 
+- Le README documente une clé API OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), et les packs de fonctions lus par PromptQuorum transmettent des noms de modèle OpenAI fixes à litellm (gpt-4o, gpt-4o-mini ; un plugin utilise gpt-3.5-turbo). PromptQuorum n\'a pas exécuté BabyAGI et n\'a donc pas e
+- Le pyproject.toml du projet indique Python 3.10 ou plus récent, en dessous de 3.12, avec Flask et quelques packages de support ; les métadonnées PyPI de la 0.1.4 indiquent Python 3.6 ou plus récent, les deux indications divergent donc (lu le 22 décembre 2026).
+- BabyAGI est-il sûr à exécuter ? Ce que montre le code source
+- **BabyAGI exécute du code de fonction stocké et PromptQuorum n\'a trouvé aucune connexion dans le code de son tableau de bord ; ne l\'exécutez donc que sur une machine ou dans un conteneur que vous pouvez jeter.** PromptQuorum a lu le code source du dépôt et son propre CODE_READINESS_ANALYSIS.md le 
+- Exécution de code : `functionz/core/execution.py` appelle `exec()` de Python sur le code stocké de chaque fonction et lance `pip install` pour les dépendances déclarées via un sous-processus
+- Secrets : le même fichier injecte chaque clé secrète stockée dans la portée de chaque fonction, et `db/models.py` écrit la clé de chiffrement dans un fichier `encryption_key.json` en clair
+- Accès : une recherche de auth, login, token et password dans les modules du tableau de bord et de l\'API n\'a donné aucun résultat, et l\'exemple du README lie le serveur à 0.0.0.0
+- Le [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) du dépôt, ajouté le 31 janvier 2026, conclut « NOT PRODUCTION READY » et note la sécurité 2/10, les tests 0/10 et l\'ensemble 3/10
+- Le README de BabyAGI 2o indique qu\'il installe des dépendances et exécute du code issu de la sortie du LLM, et recommande de l\'exécuter dans un environnement sûr
+- Ce sont des observations issues de la lecture du code source, pas un audit de sécurité.
+- Vous avez besoin d\'une voie vers Ollama ou LM Studio — aucun des README n\'en mentionne, et seul le script archivé documente llama.cpp
+- BabyAGI partage avec AutoGPT son origine virale de 2023, et son approche fonction-et-graphe invite à la comparaison avec des frameworks d\'orchestration plus récents. L\'activité de maintenance est la différence la plus nette. Les cellules de la colonne Maintenance indiquent la dernière release ou l
+- MIT (README ; pas de fichier LICENSE)
+- Dernier code : 11 oct. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archivé ; dernier push 29 avr. 2025
+- La base de code reconstruite ne documente qu\'une clé API OpenAI, et ses packs de fonctions transmettent des noms de modèle OpenAI fixes à litellm. Seul le script archivé de 2023 documente une voie locale, via llama.cpp, et PromptQuorum ne l\'a pas essayée.
+- Erreur 4 : cloner le mauvais dépôt pour le script original
+- Le README de babyagi_archive indique de cloner [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), qui contient désormais la reconstruction functionz. Clonez [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) pour obtenir la boucle de 2023.
+- BabyAGI est un projet open source d\'agent autonome créé par Yohei Nakajima. La version de 2023 était un script Python qui créait des tâches, les priorisait et les exécutait avec un LLM en boucle ; le dépôt GitHub actuel est une reconstruction de 2024 nommée functionz. PromptQuorum a lu les deux dép
+- Le README décrit le dépôt actuel comme un framework expérimental pour un agent autonome qui se construit lui-même. [L\'explication d\'IBM](https://www.ibm.com/think/topics/babyagi) qualifie BabyAGI de « educational sandbox » (plutôt un bac à sable pédagogique qu\'une application de production).
+- BabyAGI est-il une intelligence artificielle générale ?
+- Non. [L\'explication d\'IBM](https://www.ibm.com/think/topics/babyagi) indique que BabyAGI « is not an example of AGI » ; c\'est une boucle de gestion de tâches fondée sur des appels à un LLM.
+- Comment exécuter le script BabyAGI original ?
+- Cloner le dépôt babyagi_archive, installer requirements.txt, copier .env.example vers .env, définir OPENAI_API_KEY, OPENAI_API_MODEL et TABLE_NAME, puis lancer `python babyagi.py`, comme le décrit son README. PromptQuorum a lu ces étapes le 22 décembre 2026 et n\'a pas exécuté le script.
+- BabyAGI est-il sûr à exécuter ?
+- En lisant le code source le 22 décembre 2026, PromptQuorum a constaté que le code de fonction stocké est exécuté avec exec() et que le code du tableau de bord ne contient aucune connexion ; l\'analyse de maturité du dépôt note la sécurité 2/10. Ne l\'exécutez que dans un environnement jetable. Ce n\
+- Yohei Nakajima a créé BabyAGI et l\'a publié pour la première fois en 2023 ; le README le décrit comme travaillant seul, le soir et le week-end.
+- Le dépôt principal (basé sur functionz) n\'a reçu aucune modification de code depuis le 11 octobre 2024 ; son dernier commit, du 31 janvier 2026, a ajouté un fichier de documentation, il peut donc ne plus être maintenu d\'après la lecture de PromptQuorum du 22 décembre 2026. Le script original de bo
+- Le README du dépôt principal indique MIT, et son setup.py et ses métadonnées PyPI listent un classifieur MIT, mais PromptQuorum n\'y a trouvé aucun fichier LICENSE le 22 décembre 2026 et GitHub n\'affiche aucune licence pour lui. L\'archive, BabyAGI 2o et BabyAGI 3 affichent une licence MIT sur GitH
+- Seul le script archivé de 2023 documente une voie locale : son README indique qu\'il fonctionne avec Llama et ses variantes via llama.cpp. Le README du dépôt reconstruit ne documente qu\'une clé API OpenAI et ne mentionne pas Ollama. PromptQuorum a lu les deux README le 22 décembre 2026 et n\'a exéc
+- Des expériences ultérieures et distinctes de Yohei Nakajima. BabyAGI 2o explore un agent auto-constructeur minimal qui écrit et enregistre ses propres outils (dernier push le 19 octobre 2024) ; BabyAGI 3 (dépôt créé le 28 janvier 2026, dernier push le 7 mars 2026) est décrit comme un assistant auton
+- Le logiciel peut être téléchargé gratuitement selon les conditions de licence décrites ci-dessus, et PromptQuorum n\'a trouvé ni offre payante, ni produit hébergé, ni programme d\'affiliation sur les pages du projet qu\'elle a lues. L\'exécuter avec une clé API OpenAI entraîne des frais d\'utilisati
+- PromptQuorum a lu ${st.fr('babyagi')} étoiles GitHub sur le dépôt principal le 22 décembre 2026, ce qui reflète son influence en tant que l'un des tout premiers projets viraux d'agent autonome. Consultez directement le dépôt pour le nombre actuel, car le total d'étoiles évolue en continu.
+- Le README du projet indique qu\'il est maintenu par une seule personne « le soir et le week-end » et qu\'il n\'est « pas destiné à un usage en production » ; le CODE_READINESS_ANALYSIS.md du dépôt conclut « NOT PRODUCTION READY ».
+- Les deux sont apparus en 2023 comme de premiers projets viraux d\'agent autonome. PromptQuorum a lu la dernière release GitHub d\'AutoGPT datée du 21 décembre 2026 ; la conception originale de BabyAGI a été figée en 2024 et son dépôt actif s\'est tourné vers un framework de fonctions plus petit, mai
+- Le dépôt actuel basé sur functionz, son README et CODE_READINESS_ANALYSIS.md, lus le 22 décembre 2026.
+- L\'instantané figé de septembre 2024 du script original de boucle de tâches, avec son fichier LICENSE MIT ; lu le 22 décembre 2026.
+- Le dépôt du projet annexe BabyAGI 3 (créé le 28 janvier 2026) ; lu le 22 décembre 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o sur GitHub
+- Le dépôt du projet annexe BabyAGI 2o ; lu le 22 décembre 2026.
+- https://pypi.org/project/babyagi/
+- Historique des versions et métadonnées du package (0.1.4, mise en ligne le 11 octobre 2024) ; lu le 22 décembre 2026.
+- https://www.ibm.com/think/topics/babyagi
+- IBM : qu\'est-ce que BabyAGI ?
+- Explication sur la boucle de tâches, Pinecone et la reconstruction « BabyAGI 2 » (en anglais) ; lu le 22 décembre 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Page de documentation de LiteLLM sur BabyAGI ; lue le 22 décembre 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT sur GitHub
+- Fichiers de licence et dernière release (21 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI sur GitHub
+- Licence MIT et dernière release (19 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph sur GitHub
+- Licence MIT et dernière release (22 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow sur GitHub
+- Licence MIT et dernière release (15 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT sur GitHub
+- Dépôt archivé, GPL-3.0, dernier push le 29 avril 2025 ; lu le 22 décembre 2026.
+- [Hermes Agent : agent IA auto-hébergé](/fr/power-local-llm/hermes-agent-review) — l\'avis de PromptQuorum sur un agent autonome auto-hébergé avec mémoire persistante et boucle de compétences, pour les lecteurs qui cherchent une alternative à l\'architecture historique de BabyAGI.
+- [Langflow : guide du constructeur visuel LangChain racheté par IBM](/fr/power-local-llm/langflow-visual-ai-orchestration-review) — un constructeur visuel d\'agents/RAG pour comparaison.
+- BabyAGIとは？概要・ライセンス・ローカルLLM
+- BabyAGIは2023年に「自律型AIエージェント」という言葉を広めたプロジェクトだ——自分でタスクリストを作り、それをこなし、結果から新しいタスクを生成する小さなPythonスクリプトだった。今日インストールできるプロジェクトは、もうそのスクリプトではない。開発者のYohei Nakajima氏は異なるアーキテクチャに作り替え、元のコードは別のアーカイブリポジトリに凍結保存されている。PromptQuorumは2026年12月22日にGitHubリポジトリ、PyPIのページ、プロジェクトのファイルを読み取ったが、BabyAGIは実行していない。
+- BabyAGIとは？PromptQuorumがGitHubリポジトリを読み取り：最終コード変更は2024年10月11日、READMEはMIT表記でLICENSEファイルなし、llama.cppはアーカイブのみ。
+- BabyAGIはYohei Nakajima氏による2023年の自律エージェントのオープンソースプロジェクトだ。PromptQuorumが2026年12月22日にGitHubリポジトリを読み取ったところ、最後のコード変更は2024年10月11日、READMEはMITと記載し、2023年のタスクループスクリプトは別のアーカイブにある。
+- PromptQuorumは2026年12月22日にBabyAGIのメインリポジトリ（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）を読み取った。functionzという関数管理フレームワークを中心とした2024年の作り替え版で、Yohei Nakajima氏が単独でメンテナンスしている。最後のコード変更は2024年10月11日で、2026年1月31日の最新プッシュはドキュメントファイルの追加のみのため、メンテナンスが止まっている可能性がある。BabyAGIを有名にした2023年のタスクル
+- 現在のメインリポジトリ：GitHubスター${st.ja('babyagi')}。READMEはMITと記載するが、PromptQuorumは2026年12月22日にリポジトリ内でLICENSEファイルを見つけられず、GitHubもライセンスを表示していない。2024年にfunctionzフレームワークへ作り替え
+- 元のバイラルスクリプト：2024年9月以降babyagi_archiveリポジトリで凍結。MITのLICENSEファイルあり、以後の開発なし
+- ローカルモデル：アーカイブされたスクリプトのREADMEにはllama.cpp（Llama、Alpaca、Vicuna、GPT4All）の記載があり、作り替え後のリポジトリのREADMEにあるのはOpenAI APIキーのみ
+- PromptQuorumが読み取ったプロジェクトのページには、有料製品もアフィリエイトプログラムも見当たらなかった
+- リリース：PyPIは0.1.4（2024年10月11日アップロード）を掲載。リポジトリにGitHubリリースはなく、タグはv0.1.0（2023年4月23日付）のみ
+- セキュリティ：ソースコードは保存された関数コードにexec()を使い、PromptQuorumはダッシュボードのログインコードを見つけられず、リポジトリ自身の準備状況分析はセキュリティを2/10と評価している
+- BabyAGIはYohei Nakajima氏が2023年に開発したオープンソースの自律エージェントプロジェクトで、READMEはMITライセンスと記載している。バイラルとなった元のタスクループスクリプトはアーカイブリポジトリに凍結され、メインリポジトリはfunctionzという別のフレームワークを中心とした2024年の作り替え版だ。
+- 誰もが覚えているBabyAGI——自分でToDoリストを作ってこなすスクリプト——はアーカイブに残っているが、今日インストールするものではない。現在のリポジトリは、AIが登録して呼び出せる関数のための、より小さく単独でメンテナンスされるフレームワークで、READMEに記載があるのはOpenAI APIキーのみ。一方、アーカイブされたスクリプトにはローカルモデル向けのllama.cppの手順がある。
+- メインリポジトリのREADMEはMITと記載しているが、LICENSEファイルはない。アーカイブ、BabyAGI 2o、BabyAGI 3はGitHub上でMITライセンスと表示される（2026年12月22日に読み取り）
+- ローカルモデル：アーカイブされたスクリプトのREADMEだけがllama.cppという手順を記載している。メインリポジトリに記載があるのはOpenAI APIキーのみ
+- PromptQuorumが読み取ったプロジェクトのページには、商用製品も有料プランもアフィリエイトプログラムも見当たらなかった
+- セキュリティ：フレームワークは保存された関数コードをexec()で実行し、PromptQuorumはダッシュボードのコードにログインを見つけられなかった
+- 2026年1月31日以降更新なし——PromptQuorumが2026年12月22日にリポジトリを読み取った時点で325日前——で、その更新もドキュメントファイルの追加だけだった。最後のコード変更は2024年10月11日。メンテナンスが止まっている可能性があり、公開されたGitHubリリースはなく、READMEも実験的と述べている。頼る前にリポジトリを確認してほしい。
+- コミット「upgraded default model to 4o-mini」。同日にPyPIが0.1.4を掲載
+- [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)を追加（ドキュメントのみ）。コードを「NOT PRODUCTION READY」と評価
+- PromptQuorumは2026年12月22日にGitHubリポジトリ、PyPIのページ、プロジェクトのファイルを読み取った。PromptQuorumはBabyAGIをインストールも実行もしていない。
+- BabyAGI（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）は、自律型AIエージェントを構築するためのオープンソースのPythonベースのフレームワークだ。READMEはMITライセンスで公開されていると記載しているが、PromptQuorumは2026年12月22日にリポジトリ内でLICENSEファイルを見つけられなかった。現在の形はfunctionzを中心としている——メタデータ（依存関係、必要なAPIキー、説明）付きでPython関数を登録し、実行し、結果をローカルのWebダッシ
+- `pip install babyagi`でインストール可能（PyPIは0.1.4を掲載、アップロードは2024年10月11日。メタデータはPython 3.6以上、pyproject.tomlは3.10以上3.12未満と記載）
+- requirements.txtに記載の依存パッケージ：Flask、SQLAlchemy（2.0未満）、cryptography、scikit-learn、litellm、openai
+- 単一目的のループ：1回目のLLM呼び出しが目標に向けたタスクリストを生成し、2回目が優先度で並べ替え、3回目がOpenAI APIで先頭のタスクを実行し、結果はベクトルデータベースに保存されて以降のタスク生成から参照できた。パッケージではなく単体のスクリプトとして動いた。アーカイブのREADMEはデフォルトモデルをgpt-3.5-turbo、デフォルトのベクトルデータベースをローカルのChromaとし、WeaviateとPineconeは任意とする。[IBMの解説](https://www.ibm.com/think/topics/babyagi)は2023年3月版についてPineconeを挙
+- 固定されたタスクループの代わりに、現在のbabyagiパッケージでは任意のPython関数を登録し、依存関係を追跡し、ダッシュボードまたはプログラム経由で実行できる。記述されたタスクに応じてLLMで新しい関数を書く「self-build」下書き機能を備えるが、READMEはこれらを実験的とし、生成されたコードは「改善が必要な場合がある」と警告している。IBMの解説はこの作り替えを「BabyAGI 2」と呼んでいる。
+- 元のBabyAGIスクリプトはどう動き、どう実行するのか？
+- **元のスクリプトは1つの終わりのないループを回す：リストの先頭のタスクを取り、LLMで実行し、結果を保存し、そこから新しいタスクを作ってリストを並べ替える。** PromptQuorumは2026年12月22日に、2024年9月のスナップショットである[babyagi_archiveリポジトリ](https://github.com/yoheinakajima/babyagi_archive)のREADMEを読み取った。以下はそれに沿っている。
+- ループ：先頭のタスクを取り出し、実行エージェント（デフォルトはOpenAI API）に渡し、結果を補強してベクトルデータベースに保存し、新しいタスクを作ってリストの優先順位を付け直す
+- モデル：READMEによれば「all OpenAI models, as well as Llama and its variations through Llama.cpp」（すべてのOpenAIモデルと、llama.cpp経由のLlamaおよびその派生）で動く。デフォルトモデルはgpt-3.5-turbo
+- 実行：[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)をクローンする（そのREADMEのクローンコマンドは、別のコードを持つ作り替え後のbabyagiリポジトリを指している）。requirements.txtをインストールし、.env.exampleを.envにコピーし、OPENAI_API_KEY、OPENAI_API_MODEL、TABLE_NAMEを設定して、`python babyagi.py`または`docker-compose up`で起動する
+- コスト：READMEは、スクリプトを継続的に実行するとAPI使用量が高くなる可能性があると警告している
+- PromptQuorumはこれらの手順をREADMEで読み取っただけで、スクリプトは実行していない。
+- **ローカルモデルへの手順を記載しているのはアーカイブされた2023年のスクリプトだけで、作り替え後のBabyAGIリポジトリに記載があるのはOpenAI APIキーのみだ。** PromptQuorumは2026年12月22日に両方のREADMEを読み取り、どちらのバージョンも実行していない。
+- アーカイブされたスクリプトのREADMEは、llama.cpp経由でLlamaとその派生で動くと述べている。セットアップにはllama-cppパッケージ、自分のモデルの重み、設定ファイルの`LLAMA_MODEL_PATH`と`LLM_MODEL=llama`（または`-l`オプション）が必要
+- 作り替え後のfunctionzリポジトリは`babyagi.add_key_wrapper(\'openai_api_key\', ...)`で認証情報を保存する。READMEにはOllama、LM Studio、その他のローカルサーバーへの言及がなく、同梱の関数パックは固定のモデル名（gpt-4o、gpt-4o-mini、gpt-3.5-turbo）をlitellmライブラリに渡している
+- [LiteLLMのドキュメント](https://docs.litellm.ai/docs/projects/babyagi)は、BabyAGIが複数のLLMプロバイダーにまたがってエージェントループを実行するためにlitellmに依存していると説明している。PromptQuorumは、パックをローカルサーバーに向けるBabyAGIの設定の記載を見つけられなかった
+- 別リポジトリのBabyAGI 2oは、READMEに`LITELLM_MODEL`設定と「any other models supported by litellm that support tool calling」（ツール呼び出しに対応するlitellm対応の他のモデル）を記載している。最後のプッシュは2024年10月19日
+- これは本サイトの読者にとっての空白だ：[ローカルエージェント用に評価したClineやContinue.dev](/ja/power-local-llm/autonomous-local-agents-actually-work)のようなツール呼び出しハーネスと違い、セルフホストモデルへの手順を記載しているのはアーカイブされたBabyAGIスクリプトだけで、PromptQuorumはそれを試していない
+- ローカルハードウェア上で自律エージェントループを完結させたいなら、READMEがローカルの手順（llama.cpp）を記載しているBabyAGIはアーカイブされたスクリプトだけで、それも2023年のスナップショットだ。BabyAGIは主に歴史的な参考資料と小さな関数フレームワークとして扱ってほしい。
+- パッケージをインストールする：`pip install babyagi`。PyPIはバージョン0.1.4（2024年10月11日アップロード）を掲載している。
+- ダッシュボードを起動する最小限のスクリプトを作成する：`import babyagi`のあと、`app = babyagi.create_app(\'/dashboard\')`と`app.run(host=\'0.0.0.0\', port=8080)`。0.0.0.0にバインドするとダッシュボードはネットワーク上の他の端末から到達できる。自分のマシンだけにとどめるなら127.0.0.1を使う。
+- BabyAGIを使うにはOpenAI APIキーが必要か？
+- READMEはOpenAI APIキー（`add_key_wrapper(\'openai_api_key\', ...)`）を記載しており、PromptQuorumが読み取った関数パックは固定のOpenAIモデル名（gpt-4o、gpt-4o-mini。1つのプラグインはgpt-3.5-turbo）をlitellmに渡している。PromptQuorumはBabyAGIを実行していないため、他のプロバイダーは試していない。
+- BabyAGIに必要なPythonのバージョンは？
+- プロジェクトのpyproject.tomlはPython 3.10以上3.12未満を指定し、Flaskといくつかの補助パッケージを挙げている。0.1.4のPyPIメタデータはPython 3.6以上と記載しており、両者は食い違っている（2026年12月22日に読み取り）。
+- BabyAGIは安全に実行できるか？ソースコードから分かること
+- **BabyAGIは保存された関数コードを実行し、PromptQuorumはそのダッシュボードのコードにログインを見つけられなかったため、使い捨てにできるマシンかコンテナでのみ実行したい。** PromptQuorumは2026年12月22日にリポジトリのソースコードとその自身のCODE_READINESS_ANALYSIS.mdを読み取った。ソフトウェアの実行や攻撃は行っていない。
+- コード実行：`functionz/core/execution.py`は各関数の保存コードにPythonの`exec()`を使い、宣言された依存関係のために子プロセスで`pip install`を実行する
+- シークレット：同じファイルが保存されたすべてのシークレットキーを各関数のスコープに注入し、`db/models.py`は暗号化キーを平文の`encryption_key.json`に書き込む
+- アクセス：ダッシュボードとAPIのモジュールでauth、login、token、passwordを検索したが一致はなく、READMEの例はサーバーを0.0.0.0にバインドしている
+- リポジトリ自身の[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)（2026年1月31日追加）は「NOT PRODUCTION READY」と結論づけ、セキュリティ2/10、テスト0/10、総合3/10と評価している
+- BabyAGI 2oのREADMEは、依存関係をインストールしLLMの出力に含まれるコードを実行すると述べ、安全な環境での実行を勧めている
+- これはソースコードを読んだうえでの所見であり、セキュリティ監査ではない。
+- OllamaやLM Studio経由の手順が必要な場合——どちらのREADMEにも記載がなく、llama.cppを記載しているのはアーカイブされたスクリプトだけ
+- BabyAGIはAutoGPTと2023年のバイラルな出自を共有しており、その関数とグラフのアプローチはより新しいオーケストレーションフレームワークとの比較を招く。メンテナンス活動が最も明確な違いだ。メンテナンス列の各セルは、PromptQuorumが2026年12月22日にGitHubで読み取った最新リリースまたは最後のコード変更を示す。
+- MIT（README記載、LICENSEファイルなし）
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- アーカイブ済み、最終プッシュ 2025年4月29日
+- BabyAGIを有名にしたタスク作成・優先順位付け・実行ループは、babyagi_archiveリポジトリに凍結されたスナップショットとしてのみ保存されている。アクティブなbabyagiリポジトリは、2024年以降、関数登録に基づく別のプロジェクトになっている。PromptQuorumが2026年12月22日に読み取った日本語の解説（[WEEL](https://weel.co.jp/media/tech/babyagi-autogpt-comparison/)や[Kanaries](https://docs.kanaries.net/ja/articles/babyagi-chatgpt)な
+- 作り替え後のコードベースが記載しているのはOpenAI APIキーのみで、その関数パックは固定のOpenAIモデル名をlitellmに渡している。ローカルの手順をllama.cpp経由で記載しているのはアーカイブされた2023年のスクリプトだけで、PromptQuorumはそれを試していない。
+- 間違い4：元のスクリプトのために誤ったリポジトリをクローンする
+- babyagi_archiveのREADMEは[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)をクローンするよう案内しているが、そこには今はfunctionzの作り替え版がある。2023年のループが欲しい場合は[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)をクローンする。
+- BabyAGIはYohei Nakajima氏による自律エージェントのオープンソースプロジェクトだ。2023年版はタスクを作成し、優先順位を付け、LLMで実行するループを回すPythonスクリプトだった。現在GitHubにあるリポジトリはfunctionzという2024年の作り替え版だ。PromptQuorumは2026年12月22日に両方のリポジトリを読み取った。
+- READMEは現在のリポジトリを、自己構築型の自律エージェントのための実験的フレームワークと説明している。[IBMの解説](https://www.ibm.com/think/topics/babyagi)はBabyAGIを「educational sandbox」（本番向けアプリケーションというより学習用のサンドボックス）と呼んでいる。
+- いいえ。[IBMの解説](https://www.ibm.com/think/topics/babyagi)は、BabyAGIは「is not an example of AGI」と述べている。LLM呼び出しに基づくタスク管理のループだ。
+- babyagi_archiveリポジトリをクローンし、requirements.txtをインストールし、.env.exampleを.envにコピーし、OPENAI_API_KEY、OPENAI_API_MODEL、TABLE_NAMEを設定して、READMEのとおり`python babyagi.py`を実行する。PromptQuorumは2026年12月22日にこれらの手順を読み取っただけで、スクリプトは実行していない。
+- PromptQuorumが2026年12月22日にソースコードを読み取ったところ、保存された関数コードはexec()で実行され、ダッシュボードのコードにログインは見当たらなかった。リポジトリ自身の準備状況分析はセキュリティを2/10と評価している。使い捨ての環境でのみ実行してほしい。これはセキュリティ監査ではない。
+- Yohei Nakajima氏がBabyAGIを作り、2023年に初めて公開した。READMEは、同氏が夜間と週末に単独で取り組んでいると述べている。
+- メインリポジトリ（functionzベース）は2024年10月11日以降コードの変更がなく、2026年1月31日の最新コミットはドキュメントファイルの追加だった。PromptQuorumが2026年12月22日に読み取った限り、メンテナンスが止まっている可能性がある。2023年の元のタスクループスクリプトは凍結されており、2024年9月にbabyagi_archiveリポジトリへ移されて以降更新されていない。
+- メインリポジトリのREADMEはMITと記載し、setup.pyとPyPIのメタデータもMITのclassifierを挙げているが、PromptQuorumは2026年12月22日にLICENSEファイルを見つけられず、GitHubもライセンスを表示していない。アーカイブ、BabyAGI 2o、BabyAGI 3はGitHub上でMITライセンスと表示される。
+- ローカルの手順を記載しているのはアーカイブされた2023年のスクリプトだけで、そのREADMEはllama.cpp経由でLlamaとその派生で動くと述べている。作り替え後のリポジトリのREADMEに記載があるのはOpenAI APIキーのみで、Ollamaには触れていない。PromptQuorumは2026年12月22日に両方のREADMEを読み取り、どちらも実行していない。
+- Yohei Nakajima氏による後続の別個の実験。BabyAGI 2oは自分のツールを書いて登録する最小限の自己構築エージェントを探る（最後のプッシュは2024年10月19日）。BabyAGI 3（リポジトリ作成2026年1月28日、最後のプッシュ2026年3月7日）は、スケジューリング、シークレット管理、グラフベースのメモリを備えた最小限の自律アシスタントとされる。どちらもメインのbabyagiプロジェクトとは別のリポジトリだ。
+- 上記のライセンス条件の下で無料でダウンロードでき、PromptQuorumが読み取ったプロジェクトのページには有料プラン、ホスト型製品、アフィリエイトプログラムは見当たらなかった。OpenAI APIキーで動かせばOpenAIの利用料金が発生し、アーカイブのREADMEもAPI使用量が高くなる可能性を警告している。
+- PromptQuorumは2026年12月22日にメインリポジトリのGitHubスター${st.ja('babyagi')}を読み取った。これは最初期のバイラルな自律エージェントプロジェクトの一つとしての影響力を反映している。スター数は常に変動するため、最新の数はリポジトリで直接確認してほしい。
+- プロジェクト自身のREADMEは、1人が「夜間と週末に」メンテナンスしており「not meant for production use」（本番利用を想定していない）と述べている。リポジトリ自身のCODE_READINESS_ANALYSIS.mdも「NOT PRODUCTION READY」と結論づけている。
+- どちらも2023年に初期のバイラルな自律エージェントプロジェクトとして登場した。PromptQuorumはAutoGPTの最新のGitHubリリースが2026年12月21日付であることを読み取った。BabyAGIの元の設計は2024年に凍結され、現行リポジトリはより小さく単独でメンテナンスされる関数フレームワークに移り、最後のコード変更は2024年10月11日だ。
+- GitHubのyoheinakajima/babyagi
+- 現在のfunctionzベースのリポジトリ、そのREADMEとCODE_READINESS_ANALYSIS.md。2026年12月22日に読み取り。
+- GitHubのyoheinakajima/babyagi_archive
+- 2024年9月時点の元のタスクループスクリプトの凍結スナップショット。MITのLICENSEファイルあり。2026年12月22日に読み取り。
+- GitHubのyoheinakajima/babyagi3
+- 副プロジェクトBabyAGI 3のリポジトリ（2026年1月28日作成）。2026年12月22日に読み取り。
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHubのyoheinakajima/babyagi-2o
+- 副プロジェクトBabyAGI 2oのリポジトリ。2026年12月22日に読み取り。
+- https://pypi.org/project/babyagi/
+- リリース履歴とパッケージのメタデータ（0.1.4、2024年10月11日アップロード）。2026年12月22日に読み取り。
+- https://www.ibm.com/think/topics/babyagi
+- タスクループ、Pinecone、「BabyAGI 2」への作り替えの解説（英語）。2026年12月22日に読み取り。
+- https://docs.litellm.ai/docs/projects/babyagi
+- BabyAGIに関するLiteLLMのドキュメントページ。2026年12月22日に読み取り。
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHubのSignificant-Gravitas/AutoGPT
+- ライセンスファイルと最新リリース（2026年12月21日）。2026年12月22日に読み取り。
+- https://github.com/crewAIInc/crewAI
+- MITライセンスと最新リリース（2026年12月19日）。2026年12月22日に読み取り。
+- https://github.com/langchain-ai/langgraph
+- GitHubのlangchain-ai/langgraph
+- MITライセンスと最新リリース（2026年12月22日）。2026年12月22日に読み取り。
+- https://github.com/langflow-ai/langflow
+- GitHubのlangflow-ai/langflow
+- MITライセンスと最新リリース（2026年12月15日）。2026年12月22日に読み取り。
+- https://github.com/reworkd/AgentGPT
+- アーカイブ済みリポジトリ、GPL-3.0、最終プッシュ2025年4月29日。2026年12月22日に読み取り。
+- [Hermes Agentレビュー：セルフホスト型AIエージェント](/ja/power-local-llm/hermes-agent-review) — 永続メモリとスキルループを備えたセルフホスト型の自律エージェントについてのPromptQuorumのレビュー。BabyAGIの歴史的なアーキテクチャに代わるものを探す読者向け。
+- [Langflow：LangChain可視化ビルダー（MITライセンス・IBM傘下）](/ja/power-local-llm/langflow-visual-ai-orchestration-review) — 比較対象となるビジュアルエージェント/RAGビルダー。
+- BabyAGI是什么？评测、许可证与本地模型支持情况
+- BabyAGI在2023年让"自主AI智能体"成为主流词汇——一个能自己创建待办列表、逐项完成、并根据结果生成新任务的小型Python脚本。今天你能安装的项目已经不是当年那个脚本了。开发者Yohei Nakajima将其重构为完全不同的架构，原始代码则被冻结在一个独立的存档仓库中。PromptQuorum于2026年12月22日读取了GitHub仓库、PyPI页面和项目文件，并未运行BabyAGI。
+- BabyAGI是什么？PromptQuorum读取了其GitHub仓库：最后一次代码变更为2024年10月11日，README称MIT但无LICENSE文件，仅归档版提及llama.cpp。
+- BabyAGI是Yohei Nakajima于2023年发起的开源自主智能体项目。PromptQuorum于2026年12月22日读取了其GitHub仓库：最后一次代码变更在2024年10月11日，README称采用MIT，2023年的任务循环脚本位于独立的存档仓库中。
+- PromptQuorum于2026年12月22日读取了BabyAGI的主仓库（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）。它是2024年围绕名为functionz的函数管理框架重建的版本，由Yohei Nakajima一人维护。最后一次代码变更在2024年10月11日；2026年1月31日的最近一次推送只新增了一份文档文件，因此项目可能已无人维护。2023年的原始任务循环脚本冻结在独立的babyagi_archive仓库中。存档版的README记载了通过llama.cpp使用本地模型
+- 当前主仓库：GitHub星标${st.zh('babyagi')}；README称采用MIT，但PromptQuorum于2026年12月22日在仓库中未找到LICENSE文件，GitHub也未显示许可证；2024年围绕functionz框架重建
+- 原始爆红脚本：自2024年9月起冻结在babyagi_archive仓库中，该仓库带有MIT的LICENSE文件，不再开发
+- 本地模型：存档脚本的README记载了llama.cpp（Llama、Alpaca、Vicuna、GPT4All）；重建后仓库的README只记载OpenAI API密钥
+- PromptQuorum在读取的项目页面上未找到付费产品或联盟营销计划
+- 版本：PyPI列出0.1.4（2024年10月11日上传）；仓库没有GitHub正式版本，只有一个标签v0.1.0，日期为2023年4月23日
+- 安全：源代码对存储的函数代码调用exec()，PromptQuorum未找到仪表盘的登录代码，仓库自带的就绪度分析将安全性评为2/10
+- BabyAGI是Yohei Nakajima于2023年创建的开源自主智能体项目，其README称采用MIT许可证；爆红的原始任务循环脚本冻结在存档仓库中，主仓库是2024年围绕另一个名为functionz的框架重建的版本。
+- 大家记得的那个BabyAGI——自己列待办清单并逐项完成的脚本——仍保存在存档中，但并不是今天要安装的东西。当前仓库是一个规模更小、由个人维护的框架，用于AI可注册并调用的函数；其README只记载OpenAI API密钥，而存档脚本记载了通过llama.cpp使用本地模型的方法。
+- 主仓库的README称采用MIT，但仓库没有LICENSE文件；存档、BabyAGI 2o和BabyAGI 3在GitHub上显示MIT许可证（2026年12月22日读取）
+- 本地模型：只有存档脚本的README记载了一条路径（llama.cpp）；主仓库只记载OpenAI API密钥
+- PromptQuorum在读取的项目页面上未找到商业产品、付费套餐或联盟营销计划
+- 安全：框架用exec()执行存储的函数代码，PromptQuorum在仪表盘代码中未找到登录功能
+- 自2026年1月31日以来没有更新——即PromptQuorum于2026年12月22日读取仓库的325天前——而且那次更新只新增了一份文档文件；最后一次代码变更在2024年10月11日。项目可能已无人维护，没有发布GitHub正式版本，README也称其为实验性项目。依赖前请先查看该仓库。
+- 提交“upgraded default model to 4o-mini”；PyPI同日列出0.1.4
+- 新增[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)，仅为文档；其将代码评为“NOT PRODUCTION READY”
+- PromptQuorum于2026年12月22日读取了GitHub仓库、PyPI页面和项目文件。PromptQuorum没有安装或运行BabyAGI。
+- BabyAGI（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）是一个用于构建自主AI智能体的开源Python框架。其README称以MIT许可证发布，但PromptQuorum于2026年12月22日在仓库中未找到LICENSE文件。其当前形态围绕functionz展开——一个用于注册带元数据（依赖关系、所需API密钥、描述）的Python函数、执行它们并通过本地Web仪表盘记录结果的系统。
+- 可通过`pip install babyagi`安装（PyPI列出0.1.4，2024年10月11日上传；其元数据写Python 3.6或更高，而pyproject.toml写3.10或更高、低于3.12）
+- requirements.txt列出的依赖：Flask、SQLAlchemy（低于2.0）、cryptography、scikit-learn、litellm和openai
+- 一个单一目标的循环：一次LLM调用围绕某个目标生成任务列表，另一次调用按优先级重新排序，第三次通过OpenAI API执行最优先任务，结果被存入向量数据库，以便未来生成任务时可以参考过往结果。它以独立脚本而非软件包的形式运行。存档版README将gpt-3.5-turbo列为默认模型，将本地Chroma存储列为默认向量数据库，Weaviate和Pinecone为可选；[IBM的解读](https://www.ibm.com/think/topics/babyagi)提到2023年3月版本使用Pinecone。
+- 当前的babyagi软件包不再是固定的任务循环，而是允许注册任意Python函数、跟踪其依赖关系，并通过仪表盘或编程方式运行它们。它附带利用LLM为描述的任务编写新函数的"自构建"草案功能，但README将其标注为实验性，并警告生成的代码"可能需要改进"。IBM的解读将这次重建称为“BabyAGI 2”。
+- **原始脚本运行一个无限循环：从列表中取出第一个任务，用LLM执行，保存结果，据此创建新任务并重新排序列表。** PromptQuorum于2026年12月22日读取了[babyagi_archive仓库](https://github.com/yoheinakajima/babyagi_archive)（2024年9月的快照）的README；以下内容依据该README。
+- 循环：取出第一个任务，交给执行智能体（默认使用OpenAI API），丰富结果并存入向量数据库，然后创建新任务并重新排定优先级
+- 模型：README称它可用于“all OpenAI models, as well as Llama and its variations through Llama.cpp”（所有OpenAI模型，以及通过llama.cpp使用的Llama及其变体）；默认模型为gpt-3.5-turbo
+- 运行：克隆[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)（其README中的克隆命令指向代码不同的重建版babyagi仓库），安装requirements.txt，将.env.example复制为.env，设置OPENAI_API_KEY、OPENAI_API_MODEL和TABLE_NAME，然后运行`python babyagi.py`或`docker-compose up`
+- 成本：README警告，持续运行该脚本可能导致较高的API用量
+- PromptQuorum只是在README中读取了这些步骤，并未运行该脚本。
+- **只有已存档的2023年脚本记载了通往本地模型的路径；重建后的BabyAGI仓库只记载了OpenAI API密钥。** PromptQuorum于2026年12月22日读取了两份README，并未运行任一版本。
+- 存档脚本的README称它可通过llama.cpp配合Llama及其变体使用；设置需要llama-cpp软件包、你自己的模型权重，以及设置文件中的`LLAMA_MODEL_PATH`和`LLM_MODEL=llama`（或`-l`参数）
+- 重建后的functionz仓库通过`babyagi.add_key_wrapper(\'openai_api_key\', ...)`存储凭据；其README没有提到Ollama、LM Studio或其他本地服务器，随附的函数包把固定的模型名称（gpt-4o、gpt-4o-mini、gpt-3.5-turbo）传给litellm库
+- [LiteLLM的文档](https://docs.litellm.ai/docs/projects/babyagi)称BabyAGI依赖litellm在多个LLM提供商之间运行智能体循环；PromptQuorum未找到可将这些函数包指向本地服务器的BabyAGI设置说明
+- 独立仓库BabyAGI 2o的README列出了`LITELLM_MODEL`设置和“any other models supported by litellm that support tool calling”（litellm支持的其他支持工具调用的模型）；其最后一次推送在2024年10月19日
+- 对本站读者而言，这是一个空白：与[评测过用于本地智能体的Cline或Continue.dev](/zh/power-local-llm/autonomous-local-agents-actually-work)等工具调用框架不同，只有已存档的BabyAGI脚本记载了通往自托管模型的路径，而PromptQuorum没有试过它
+- 如果目标是让自主智能体循环完全运行在本地硬件上，已存档的脚本是README中唯一记载了本地路径（llama.cpp）的BabyAGI版本，而且它只是2023年的快照；应主要把BabyAGI当作历史参考和一个小型函数框架。
+- 安装软件包：`pip install babyagi`。PyPI列出的版本为0.1.4，2024年10月11日上传。
+- 编写一个启动仪表盘的最小脚本：先`import babyagi`，再`app = babyagi.create_app(\'/dashboard\')`，最后`app.run(host=\'0.0.0.0\', port=8080)`。绑定到0.0.0.0会让网络中的其他设备也能访问仪表盘；使用127.0.0.1则只在你自己的机器上可访问。
+- README记载了OpenAI API密钥（`add_key_wrapper(\'openai_api_key\', ...)`），PromptQuorum读取的函数包把固定的OpenAI模型名称传给litellm（gpt-4o、gpt-4o-mini；一个插件用gpt-3.5-turbo）。PromptQuorum没有运行BabyAGI，因此没有试过其他提供商。
+- 项目的pyproject.toml指定Python 3.10或更高版本、低于3.12，并配合Flask和一小组支持性软件包；0.1.4的PyPI元数据写的是Python 3.6或更高，二者并不一致（2026年12月22日读取）。
+- **BabyAGI会执行存储的函数代码，PromptQuorum在其仪表盘代码中未找到登录功能，因此只应在可随时丢弃的机器或容器中运行。** PromptQuorum于2026年12月22日读取了仓库的源代码及其自带的CODE_READINESS_ANALYSIS.md；没有运行或攻击该软件。
+- 代码执行：`functionz/core/execution.py`对每个函数存储的代码调用Python的`exec()`，并通过子进程为声明的依赖运行`pip install`
+- 密钥：同一文件把所有存储的密钥注入每个函数的作用域，`db/models.py`把加密密钥以明文写入`encryption_key.json`
+- 访问：在仪表盘和API模块中搜索auth、login、token和password没有任何匹配，README示例把服务器绑定到0.0.0.0
+- 仓库自带的[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)（2026年1月31日新增）结论为“NOT PRODUCTION READY”，并将安全性评为2/10、测试0/10、总体3/10
+- BabyAGI 2o的README称它会安装依赖并执行LLM输出的代码，并建议在安全环境中运行
+- 你需要通往Ollama或LM Studio的路径——两份README都没有提及，只有已存档的脚本记载了llama.cpp
+- BabyAGI与AutoGPT共享2023年爆红的起源，其函数与图谱的思路也促使人们将它与更新的编排框架进行比较。维护活跃度是最鲜明的区别。维护状态列显示PromptQuorum于2026年12月22日在GitHub上读取到的最新版本发布或最后一次代码变更。
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- 重建后的代码库只记载了OpenAI API密钥，其函数包把固定的OpenAI模型名称传给litellm。只有已存档的2023年脚本通过llama.cpp记载了本地路径，而PromptQuorum没有试过它。
+- babyagi_archive的README让读者克隆[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)，但那里现在是functionz重建版。要获得2023年的循环，请克隆[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)。
+- BabyAGI是Yohei Nakajima创建的开源自主智能体项目。2023年版是一个Python脚本，用LLM循环地创建任务、排序并执行；如今GitHub上的仓库是2024年重建的functionz版本。PromptQuorum于2026年12月22日读取了这两个仓库。
+- README把当前仓库描述为用于自构建自主智能体的实验性框架。[IBM的解读](https://www.ibm.com/think/topics/babyagi)称BabyAGI“educational sandbox”（更像是教学沙盒，而非生产级应用）。
+- 不是。[IBM的解读](https://www.ibm.com/think/topics/babyagi)指出BabyAGI“is not an example of AGI”；它是建立在LLM调用之上的任务管理循环。
+- 克隆babyagi_archive仓库，安装requirements.txt，把.env.example复制为.env，设置OPENAI_API_KEY、OPENAI_API_MODEL和TABLE_NAME，然后按README所述运行`python babyagi.py`。PromptQuorum于2026年12月22日读取了这些步骤，并未运行该脚本。
+- PromptQuorum于2026年12月22日读取源代码后发现，存储的函数代码用exec()执行，仪表盘代码中没有登录功能；仓库自带的就绪度分析将安全性评为2/10。请只在可丢弃的环境中运行。这不是安全审计。
+- Yohei Nakajima创建了BabyAGI，并于2023年首次发布；README称他是在夜间和周末独自推进该项目。
+- 主仓库（基于functionz）自2024年10月11日起没有代码变更；其最近一次提交在2026年1月31日，只新增了一份文档文件，因此按PromptQuorum于2026年12月22日的读取，它可能已无人维护。2023年的原始任务循环脚本已冻结，自2024年9月移至babyagi_archive仓库后未再更新。
+- 主仓库的README称采用MIT，setup.py和PyPI元数据也列出MIT分类，但PromptQuorum于2026年12月22日在其中未找到LICENSE文件，GitHub也未显示其许可证。存档、BabyAGI 2o和BabyAGI 3在GitHub上显示MIT许可证。
+- 只有已存档的2023年脚本记载了本地路径：其README称它可通过llama.cpp配合Llama及其变体使用。重建后仓库的README只记载OpenAI API密钥，没有提到Ollama。PromptQuorum于2026年12月22日读取了两份README，并未运行任一版本。
+- Yohei Nakajima后续的独立实验。BabyAGI 2o探索一个会编写并注册自己工具的最小化自构建智能体（最后一次推送在2024年10月19日）；BabyAGI 3（仓库创建于2026年1月28日，最后一次推送在2026年3月7日）被描述为带有调度、密钥管理和图式记忆的最小化自主助手。二者都是独立于babyagi主项目的仓库。
+- 软件可按上述许可条款免费下载，PromptQuorum在读取的项目页面上未找到付费套餐、托管产品或联盟营销计划。使用OpenAI API密钥运行会产生OpenAI的使用费用，存档版README也警告API用量可能较高。
+- PromptQuorum于2026年12月22日读取到主仓库有${st.zh('babyagi')}个GitHub星标，这反映了它作为最早爆红的自主智能体项目之一的影响力。星标数持续变化，请直接查看仓库获取当前数字。
+- 项目自己的README称它由一个人“在夜间和周末”维护，“并非用于生产环境”；仓库自带的CODE_READINESS_ANALYSIS.md得出的结论是“NOT PRODUCTION READY”。
+- 两者都在2023年作为早期爆红的自主智能体项目出现。PromptQuorum读取到AutoGPT最新的GitHub版本发布日期为2026年12月21日；BabyAGI的原始设计在2024年被冻结，其活跃仓库转向规模更小、由个人维护的函数框架，最后一次代码变更在2024年10月11日。
+- GitHub上的yoheinakajima/babyagi
+- 当前基于functionz的仓库、其README和CODE_READINESS_ANALYSIS.md，2026年12月22日读取。
+- GitHub上的yoheinakajima/babyagi_archive
+- 原始任务循环脚本2024年9月的冻结快照，带MIT的LICENSE文件；2026年12月22日读取。
+- GitHub上的yoheinakajima/babyagi3
+- 子项目BabyAGI 3的仓库（创建于2026年1月28日）；2026年12月22日读取。
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHub上的yoheinakajima/babyagi-2o
+- 子项目BabyAGI 2o的仓库；2026年12月22日读取。
+- https://pypi.org/project/babyagi/
+- 版本历史和软件包元数据（0.1.4，2024年10月11日上传）；2026年12月22日读取。
+- https://www.ibm.com/think/topics/babyagi
+- 关于任务循环、Pinecone和“BabyAGI 2”重建的解读（英文）；2026年12月22日读取。
+- https://docs.litellm.ai/docs/projects/babyagi
+- LiteLLM关于BabyAGI的文档页面；2026年12月22日读取。
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHub上的Significant-Gravitas/AutoGPT
+- 许可证文件和最新版本发布（2026年12月21日）；2026年12月22日读取。
+- https://github.com/crewAIInc/crewAI
+- MIT许可证和最新版本发布（2026年12月19日）；2026年12月22日读取。
+- https://github.com/langchain-ai/langgraph
+- GitHub上的langchain-ai/langgraph
+- MIT许可证和最新版本发布（2026年12月22日）；2026年12月22日读取。
+- https://github.com/langflow-ai/langflow
+- GitHub上的langflow-ai/langflow
+- MIT许可证和最新版本发布（2026年12月15日）；2026年12月22日读取。
+- https://github.com/reworkd/AgentGPT
+- 已存档的仓库，GPL-3.0，最后一次推送在2025年4月29日；2026年12月22日读取。
+- [Hermes Agent评测：自托管AI代理](/zh/power-local-llm/hermes-agent-review) — PromptQuorum对一个带持久记忆和技能循环的自托管自主智能体的评测，适合想要替代BabyAGI历史架构的读者。
+- [Langflow：MIT许可开源可视化LangChain/RAG构建工具（IBM旗下）](/zh/power-local-llm/langflow-visual-ai-orchestration-review) — 供对比参考的可视化智能体/RAG构建工具。
+- ¿Qué es BabyAGI? Reseña, licencia y uso con LLM locales
+- BabyAGI popularizó la expresión "agente de IA autónomo" en 2023 — un pequeño script en Python que creaba su propia lista de tareas, la ejecutaba y generaba nuevas tareas a partir de los resultados. El proyecto que se instala hoy ya no es ese script. Su creador, Yohei Nakajima, lo reconstruyó con una
+- ¿Qué es BabyAGI? PromptQuorum leyó su GitHub: último código el 11 oct. 2024, MIT según el README (sin archivo LICENSE), llama.cpp solo en el archivo.
+- BabyAGI es el proyecto de agente autónomo de código abierto de Yohei Nakajima (2023). PromptQuorum leyó su GitHub el 22 de diciembre de 2026: último cambio de código el 11 de octubre de 2024, README con MIT y el script de 2023 en un archivo aparte.
+- PromptQuorum leyó el repositorio principal de BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) el 22 de diciembre de 2026. Es una reconstrucción de 2024 en torno a un framework de gestión de funciones llamado functionz, mantenida por una sola persona, Yohei Naka
+- Repositorio principal actual: ${st.es('babyagi')} estrellas en GitHub; el README indica MIT, pero PromptQuorum no encontró ningún archivo LICENSE en el repositorio el 22 de diciembre de 2026 y GitHub no muestra licencia; reconstruido en 2024 en torno al framework functionz
+- Script viral original: congelado desde septiembre de 2024 en el repositorio babyagi_archive, que tiene un archivo LICENSE MIT; sin más desarrollo
+- Modelos locales: el README del script archivado documenta llama.cpp (Llama, Alpaca, Vicuna, GPT4All); el del repositorio reconstruido solo documenta una clave de API de OpenAI
+- PromptQuorum no encontró ningún producto de pago ni programa de afiliados en las páginas del proyecto que leyó
+- Versiones: PyPI lista 0.1.4 (subida el 11 de octubre de 2024); el repositorio no tiene releases en GitHub y solo una etiqueta, v0.1.0, del 23 de abril de 2023
+- Seguridad: el código fuente llama a exec() sobre el código de función almacenado, PromptQuorum no encontró código de inicio de sesión para el panel, y el análisis de madurez del propio repositorio puntúa la seguridad con 2/10
+- BabyAGI es un proyecto de agente autónomo de código abierto creado por Yohei Nakajima en 2023; su README indica la licencia MIT, el script viral original de bucle de tareas está congelado en un repositorio de archivo y el repositorio principal es una reconstrucción de 2024 en torno a otro framework 
+- El BabyAGI que todos recuerdan — un script que hacía su propia lista de tareas y la completaba — sigue existiendo en un archivo, pero no es lo que se instala hoy. El repositorio actual es un framework más pequeño, mantenido por una sola persona, para funciones que una IA puede registrar y llamar; su
+- MIT según el README del repositorio principal, que no tiene archivo LICENSE; el archivo, BabyAGI 2o y BabyAGI 3 muestran licencia MIT en GitHub (leído el 22 de diciembre de 2026)
+- Modelos locales: solo el README del script archivado documenta una ruta (llama.cpp); el repositorio principal solo documenta una clave de API de OpenAI
+- PromptQuorum no encontró ningún producto comercial, plan de pago ni programa de afiliados en las páginas del proyecto que leyó
+- Seguridad: el framework ejecuta el código de función almacenado con exec(), y PromptQuorum no encontró ningún inicio de sesión en el código del panel
+- Sin actualizaciones desde el 31 de enero de 2026 — 325 días antes de que PromptQuorum leyera el repositorio el 22 de diciembre de 2026 — y esa actualización solo añadió un archivo de documentación; el último cambio de código es del 11 de octubre de 2024. El proyecto podría estar sin mantenimiento, n
+- Ese script original ya no es la base de código activa. Su propio README lo indica sin rodeos: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." El repositorio en [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contiene hoy 
+- Commit "upgraded default model to 4o-mini"; PyPI lista 0.1.4 el mismo día
+- Añade [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), solo documentación; califica el código como "NOT PRODUCTION READY"
+- PromptQuorum leyó los repositorios de GitHub, la página de PyPI y los archivos del proyecto el 22 de diciembre de 2026. PromptQuorum no instaló ni ejecutó BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) es un framework de código abierto en Python para construir agentes de IA autónomos. Su README indica que se publica bajo la licencia MIT, pero PromptQuorum no encontró ningún archivo LICENSE en el repositorio el 2
+- Instalable mediante `pip install babyagi` (PyPI lista 0.1.4, subida el 11 de octubre de 2024; sus metadatos indican Python 3.6 o superior, mientras que pyproject.toml indica 3.10 o superior, por debajo de 3.12)
+- Dependencias listadas en requirements.txt: Flask, SQLAlchemy (por debajo de 2.0), cryptography, scikit-learn, litellm y openai
+- Un bucle de un solo objetivo: una llamada al LLM generaba una lista de tareas hacia una meta, otra las reordenaba por prioridad, una tercera ejecutaba la tarea principal mediante la API de OpenAI, y el resultado se guardaba en una base de datos vectorial para que la generación de tareas posterior pu
+- En lugar de un bucle de tareas fijo, el paquete babyagi actual permite registrar funciones de Python arbitrarias, rastrear sus dependencias y ejecutarlas desde un panel o de forma programática. Incluye funciones en borrador "self-build" que usan un LLM para escribir nuevas funciones para una tarea d
+- ¿Cómo funciona el script original de BabyAGI y cómo se ejecuta?
+- **El script original ejecuta un bucle sin fin: toma la primera tarea de una lista, la ejecuta con un LLM, guarda el resultado, crea tareas nuevas a partir de él y reordena la lista.** PromptQuorum leyó el README del [repositorio babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), una
+- Bucle: tomar la primera tarea, enviarla a un agente de ejecución (API de OpenAI por defecto), enriquecer y guardar el resultado en una base de datos vectorial, y luego crear tareas nuevas y repriorizar la lista
+- Modelos: el README indica que funciona con "all OpenAI models, as well as Llama and its variations through Llama.cpp" (todos los modelos de OpenAI, además de Llama y sus variantes mediante llama.cpp); el modelo predeterminado es gpt-3.5-turbo
+- Ejecución: clonar [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (el comando de clonación de su README apunta al repositorio babyagi reconstruido, que contiene otro código), instalar requirements.txt, copiar .env.example a .env, definir OPENAI_API_KEY, OPENAI_API_MODEL y TABLE_N
+- Coste: el README advierte de que ejecutar el script de forma continua puede generar un uso elevado de la API
+- PromptQuorum leyó estos pasos en el README y no ejecutó el script.
+- **Solo el script archivado de 2023 documenta una ruta hacia modelos locales; el repositorio reconstruido de BabyAGI solo documenta una clave de API de OpenAI.** PromptQuorum leyó ambos README el 22 de diciembre de 2026 y no ejecutó ninguna de las dos versiones.
+- El README del script archivado indica que funciona con Llama y sus variantes mediante llama.cpp; su configuración requiere el paquete llama-cpp, sus propios pesos de modelo, `LLAMA_MODEL_PATH` y `LLM_MODEL=llama` (o la opción `-l`) en el archivo de ajustes
+- El repositorio reconstruido basado en functionz almacena credenciales mediante `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; su README no menciona Ollama, LM Studio ni otro servidor local, y los paquetes de funciones incluidos pasan nombres de modelo fijos (gpt-4o, gpt-4o-mini, gpt-3.5-turbo) 
+- [La documentación de LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) describe BabyAGI como dependiente de litellm para ejecutar bucles de agente con distintos proveedores de LLM; PromptQuorum no encontró ningún ajuste documentado de BabyAGI para apuntar los paquetes a un servidor local
+- BabyAGI 2o, un repositorio aparte, indica en su README un ajuste `LITELLM_MODEL` y "any other models supported by litellm that support tool calling" (otros modelos compatibles con litellm que admitan llamada a herramientas); su último push fue el 19 de octubre de 2024
+- Esto es una carencia para los lectores de este sitio: a diferencia de los harnesses de llamada a herramientas como [Cline o Continue.dev evaluados para uso de agentes locales](/es/power-local-llm/autonomous-local-agents-actually-work), solo el script archivado de BabyAGI documenta una ruta hacia un 
+- Si el objetivo es ejecutar un bucle de agente autónomo enteramente en hardware local, el script archivado es la única versión de BabyAGI cuyo README documenta una ruta local (llama.cpp), y es una instantánea de 2023; trate BabyAGI sobre todo como una referencia histórica y un pequeño framework de fu
+- Instale el paquete: `pip install babyagi`. PyPI lista la versión 0.1.4, subida el 11 de octubre de 2024.
+- Cree un script mínimo que inicie el panel: `import babyagi`, luego `app = babyagi.create_app(\'/dashboard\')` y `app.run(host=\'0.0.0.0\', port=8080)`. Enlazar a 0.0.0.0 hace que el panel sea accesible desde otros dispositivos de la red; 127.0.0.1 lo mantiene en su propio equipo.
+- El README documenta una clave de API de OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), y los paquetes de funciones que PromptQuorum leyó pasan nombres de modelo de OpenAI fijos a litellm (gpt-4o, gpt-4o-mini; un plugin usa gpt-3.5-turbo). PromptQuorum no ejecutó BabyAGI, por lo que no probó ot
+- El pyproject.toml del proyecto especifica Python 3.10 o superior, por debajo de 3.12, junto con Flask y un pequeño conjunto de paquetes de soporte; los metadatos de PyPI de la 0.1.4 indican Python 3.6 o superior, por lo que ambas indicaciones no coinciden (leído el 22 de diciembre de 2026).
+- ¿Es seguro ejecutar BabyAGI? Qué muestra el código fuente
+- **BabyAGI ejecuta código de función almacenado y PromptQuorum no encontró ningún inicio de sesión en el código de su panel, así que ejecútelo solo en un equipo o contenedor que pueda descartar.** PromptQuorum leyó el código fuente del repositorio y su propio CODE_READINESS_ANALYSIS.md el 22 de dicie
+- Ejecución de código: `functionz/core/execution.py` llama a `exec()` de Python sobre el código almacenado de cada función y ejecuta `pip install` para las dependencias declaradas mediante un subproceso
+- Secretos: el mismo archivo inyecta todas las claves secretas almacenadas en el ámbito de cada función, y `db/models.py` escribe la clave de cifrado en un archivo `encryption_key.json` en texto plano
+- Acceso: una búsqueda de auth, login, token y password en los módulos del panel y de la API no dio ninguna coincidencia, y el ejemplo del README enlaza el servidor a 0.0.0.0
+- El propio [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) del repositorio, añadido el 31 de enero de 2026, concluye "NOT PRODUCTION READY" y puntúa la seguridad con 2/10, las pruebas con 0/10 y el conjunto con 3/10
+- El README de BabyAGI 2o indica que instala dependencias y ejecuta código procedente de la salida del LLM, y recomienda ejecutarlo en un entorno seguro
+- Son observaciones tras leer el código fuente, no una auditoría de seguridad.
+- Necesita una ruta con Ollama o LM Studio — ningún README menciona una, y solo el script archivado documenta llama.cpp
+- BabyAGI comparte con AutoGPT su origen viral de 2023, y su enfoque de funciones y grafo invita a compararlo con frameworks de orquestación más recientes. La actividad de mantenimiento es la diferencia más marcada. Las celdas de la columna Mantenimiento muestran la última release o el último cambio d
+- MIT (README; sin archivo LICENSE)
+- Último código: 11 oct. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archivado; último push 29 abr. 2025
+- La base de código reconstruida solo documenta una clave de API de OpenAI, y sus paquetes de funciones pasan nombres de modelo de OpenAI fijos a litellm. Solo el script archivado de 2023 documenta una ruta local, mediante llama.cpp, y PromptQuorum no la probó.
+- Error 4: clonar el repositorio equivocado para el script original
+- El README de babyagi_archive indica clonar [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), que ahora contiene la reconstrucción functionz. Clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) para obtener el bucle de 2023.
+- BabyAGI es un proyecto de agente autónomo de código abierto creado por Yohei Nakajima. La versión de 2023 era un script de Python que creaba tareas, las priorizaba y las ejecutaba con un LLM en un bucle; el repositorio de GitHub actual es una reconstrucción de 2024 llamada functionz. PromptQuorum le
+- ¿Para qué se usa BabyAGI?
+- El README describe el repositorio actual como un framework experimental para un agente autónomo que se construye a sí mismo. [La explicación de IBM](https://www.ibm.com/think/topics/babyagi) llama a BabyAGI "educational sandbox" (más un entorno educativo que una aplicación de producción).
+- ¿Es BabyAGI una inteligencia artificial general?
+- No. [La explicación de IBM](https://www.ibm.com/think/topics/babyagi) afirma que BabyAGI "is not an example of AGI"; es un bucle de gestión de tareas basado en llamadas a un LLM.
+- ¿Cómo se ejecuta el script original de BabyAGI?
+- Clonar el repositorio babyagi_archive, instalar requirements.txt, copiar .env.example a .env, definir OPENAI_API_KEY, OPENAI_API_MODEL y TABLE_NAME, y luego ejecutar `python babyagi.py`, como describe su README. PromptQuorum leyó estos pasos el 22 de diciembre de 2026 y no ejecutó el script.
+- ¿Es seguro ejecutar BabyAGI?
+- Al leer el código fuente el 22 de diciembre de 2026, PromptQuorum vio que el código de función almacenado se ejecuta con exec() y que el código del panel no contiene inicio de sesión; el análisis de madurez del propio repositorio puntúa la seguridad con 2/10. Ejecútelo solo en un entorno desechable.
+- Yohei Nakajima creó BabyAGI y lo publicó por primera vez en 2023; el README lo describe trabajando solo, por las noches y los fines de semana.
+- El repositorio principal (basado en functionz) no ha tenido cambios de código desde el 11 de octubre de 2024; su último commit, del 31 de enero de 2026, añadió un archivo de documentación, así que según la lectura de PromptQuorum del 22 de diciembre de 2026 podría estar sin mantenimiento. El script 
+- El README del repositorio principal indica MIT, y su setup.py y los metadatos de PyPI listan un clasificador MIT, pero PromptQuorum no encontró ningún archivo LICENSE en él el 22 de diciembre de 2026 y GitHub no muestra licencia para él. El archivo, BabyAGI 2o y BabyAGI 3 muestran licencia MIT en Gi
+- Solo el script archivado de 2023 documenta una ruta local: su README indica que funciona con Llama y sus variantes mediante llama.cpp. El README del repositorio reconstruido solo documenta una clave de API de OpenAI y no menciona Ollama. PromptQuorum leyó ambos README el 22 de diciembre de 2026 y no
+- Experimentos posteriores y separados de Yohei Nakajima. BabyAGI 2o explora un agente autoconstructor mínimo que escribe y registra sus propias herramientas (último push el 19 de octubre de 2024); BabyAGI 3 (repositorio creado el 28 de enero de 2026, último push el 7 de marzo de 2026) se describe com
+- El software puede descargarse gratis según los términos de licencia descritos arriba, y PromptQuorum no encontró ningún plan de pago, producto alojado ni programa de afiliados en las páginas del proyecto que leyó. Ejecutarlo con una clave de API de OpenAI genera costes de uso de OpenAI, y el README 
+- PromptQuorum leyó ${st.es('babyagi')} estrellas en GitHub en el repositorio principal el 22 de diciembre de 2026, lo que refleja su influencia como uno de los primeros proyectos virales de agentes autónomos. Consulte el repositorio directamente para ver la cifra actual, ya que el total de estrellas 
+- El README del proyecto indica que lo mantiene una sola persona "por las noches y los fines de semana" y que "no está pensado para uso en producción"; el propio CODE_READINESS_ANALYSIS.md del repositorio concluye "NOT PRODUCTION READY".
+- Ambos surgieron en 2023 como proyectos virales tempranos de agentes autónomos. PromptQuorum leyó que la última release de AutoGPT en GitHub tiene fecha del 21 de diciembre de 2026; el diseño original de BabyAGI se congeló en 2024 y su repositorio activo pasó a un framework de funciones más pequeño, 
+- El repositorio actual basado en functionz, su README y CODE_READINESS_ANALYSIS.md, leídos el 22 de diciembre de 2026.
+- La instantánea congelada de septiembre de 2024 del script original de bucle de tareas, con su archivo LICENSE MIT; leído el 22 de diciembre de 2026.
+- El repositorio del proyecto paralelo BabyAGI 3 (creado el 28 de enero de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o en GitHub
+- El repositorio del proyecto paralelo BabyAGI 2o; leído el 22 de diciembre de 2026.
+- https://pypi.org/project/babyagi/
+- Historial de versiones y metadatos del paquete (0.1.4, subida el 11 de octubre de 2024); leído el 22 de diciembre de 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explicación del bucle de tareas, Pinecone y la reconstrucción "BabyAGI 2" (en inglés); leída el 22 de diciembre de 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Página de documentación de LiteLLM sobre BabyAGI; leída el 22 de diciembre de 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT en GitHub
+- Archivos de licencia y última release (21 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI en GitHub
+- Licencia MIT y última release (19 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph en GitHub
+- Licencia MIT y última release (22 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow en GitHub
+- Licencia MIT y última release (15 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT en GitHub
+- Repositorio archivado, GPL-3.0, último push el 29 de abril de 2025; leído el 22 de diciembre de 2026.
+- [Hermes Agent: agente de IA autoalojado](/es/power-local-llm/hermes-agent-review) — la reseña de PromptQuorum de un agente autónomo autoalojado con memoria persistente y bucle de habilidades, para lectores que buscan una alternativa a la arquitectura histórica de BabyAGI.
+- [Langflow: constructor visual de LangChain con licencia MIT (ahora de IBM)](/es/power-local-llm/langflow-visual-ai-orchestration-review) — un constructor visual de agentes/RAG para comparar.
+- O que é o BabyAGI? Análise, licença e LLMs locais
+- O BabyAGI popularizou a expressão "agente de IA autônomo" em 2023 — um pequeno script em Python que criava sua própria lista de tarefas, a executava e gerava novas tarefas a partir dos resultados. O projeto que você instala hoje não é mais esse script. Seu criador, Yohei Nakajima, o reconstruiu com 
+- O que é o BabyAGI? PromptQuorum leu o GitHub: último código em 11 out. 2024, MIT segundo o README (sem arquivo LICENSE), llama.cpp só no arquivo.
+- O BabyAGI é o projeto de agente autônomo de código aberto de Yohei Nakajima (2023). A PromptQuorum leu seu GitHub em 22 de dezembro de 2026: última alteração de código em 11 de outubro de 2024, README com MIT e o script de 2023 em um arquivo separado.
+- A PromptQuorum leu o repositório principal do BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) em 22 de dezembro de 2026. É uma reconstrução de 2024 em torno de um framework de gestão de funções chamado functionz, mantida por uma única pessoa, Yohei Nakajima. Su
+- Repositório principal atual: ${st.pt('babyagi')} estrelas no GitHub; o README indica MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE no repositório em 22 de dezembro de 2026 e o GitHub não mostra licença; reconstruído em 2024 em torno do framework functionz
+- Script viral original: congelado desde setembro de 2024 no repositório babyagi_archive, que tem um arquivo LICENSE MIT; sem desenvolvimento adicional
+- Modelos locais: o README do script arquivado documenta o llama.cpp (Llama, Alpaca, Vicuna, GPT4All); o do repositório reconstruído só documenta uma chave de API da OpenAI
+- A PromptQuorum não encontrou produto pago nem programa de afiliados nas páginas do projeto que leu
+- Versões: o PyPI lista a 0.1.4 (enviada em 11 de outubro de 2024); o repositório não tem releases no GitHub e só uma tag, v0.1.0, de 23 de abril de 2023
+- Segurança: o código-fonte chama exec() sobre o código de função armazenado, a PromptQuorum não encontrou código de login para o painel, e a análise de maturidade do próprio repositório dá nota 2/10 à segurança
+- O BabyAGI é um projeto de agente autônomo de código aberto criado por Yohei Nakajima em 2023; seu README indica a licença MIT, o script viral original de loop de tarefas está congelado em um repositório de arquivo e o repositório principal é uma reconstrução de 2024 em torno de outro framework chama
+- O BabyAGI de que todos se lembram — um script que fazia sua própria lista de tarefas e a cumpria — ainda existe em um arquivo, mas não é o que se instala hoje. O repositório atual é um framework menor, mantido por uma única pessoa, para funções que uma IA pode registrar e chamar; seu README document
+- MIT segundo o README do repositório principal, que não tem arquivo LICENSE; o arquivo, o BabyAGI 2o e o BabyAGI 3 mostram licença MIT no GitHub (lido em 22 de dezembro de 2026)
+- Modelos locais: só o README do script arquivado documenta um caminho (llama.cpp); o repositório principal só documenta uma chave de API da OpenAI
+- A PromptQuorum não encontrou produto comercial, plano pago nem programa de afiliados nas páginas do projeto que leu
+- Segurança: o framework executa o código de função armazenado com exec(), e a PromptQuorum não encontrou login no código do painel
+- Sem atualização desde 31 de janeiro de 2026 — 325 dias antes de a PromptQuorum ler o repositório em 22 de dezembro de 2026 — e essa atualização só adicionou um arquivo de documentação; a última alteração de código é de 11 de outubro de 2024. O projeto pode estar sem manutenção, não tem releases publ
+- Esse script original não é mais a base de código ativa. O próprio README afirma claramente: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." O repositório em [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contém hoje um p
+- Última alteração de código
+- Commit "upgraded default model to 4o-mini"; o PyPI lista a 0.1.4 no mesmo dia
+- Adiciona o [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), só documentação; avalia o código como "NOT PRODUCTION READY"
+- A PromptQuorum leu os repositórios do GitHub, a página do PyPI e os arquivos do projeto em 22 de dezembro de 2026. A PromptQuorum não instalou nem executou o BabyAGI.
+- O BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) é um framework de código aberto em Python para construir agentes de IA autônomos. Seu README indica que ele é publicado sob a licença MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE no repositório e
+- Instalável via `pip install babyagi` (o PyPI lista a 0.1.4, enviada em 11 de outubro de 2024; seus metadados indicam Python 3.6 ou superior, enquanto o pyproject.toml indica 3.10 ou superior, abaixo de 3.12)
+- Dependências listadas no requirements.txt: Flask, SQLAlchemy (abaixo de 2.0), cryptography, scikit-learn, litellm e openai
+- Um loop de objetivo único: uma chamada ao LLM gerava uma lista de tarefas rumo a uma meta, outra as reordenava por prioridade, uma terceira executava a tarefa principal via API da OpenAI, e o resultado era armazenado em um banco de dados vetorial para que a geração de tarefas seguinte pudesse consul
+- Em vez de um loop de tarefas fixo, o pacote babyagi atual permite registrar funções Python arbitrárias, rastrear suas dependências e executá-las a partir de um painel ou por programação. Ele traz funções em rascunho "self-build" que usam um LLM para escrever novas funções para uma tarefa descrita, m
+- Como funciona o script original do BabyAGI e como executá-lo?
+- **O script original executa um loop sem fim: pega a primeira tarefa de uma lista, executa com um LLM, guarda o resultado, cria tarefas novas a partir dele e reordena a lista.** A PromptQuorum leu o README do [repositório babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), um snapshot
+- Loop: pegar a primeira tarefa, enviá-la a um agente de execução (API da OpenAI por padrão), enriquecer e guardar o resultado em um banco de dados vetorial, depois criar tarefas novas e repriorizar a lista
+- Modelos: o README diz que funciona com "all OpenAI models, as well as Llama and its variations through Llama.cpp" (todos os modelos da OpenAI, além do Llama e suas variantes via llama.cpp); o modelo padrão é o gpt-3.5-turbo
+- Execução: clonar o [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (o comando de clonagem do seu README aponta para o repositório babyagi reconstruído, que contém outro código), instalar o requirements.txt, copiar .env.example para .env, definir OPENAI_API_KEY, OPENAI_API_MODEL e
+- Custo: o README alerta que executar o script continuamente pode gerar uso elevado da API
+- A PromptQuorum leu estes passos no README e não executou o script.
+- **Só o script arquivado de 2023 documenta um caminho para modelos locais; o repositório reconstruído do BabyAGI só documenta uma chave de API da OpenAI.** A PromptQuorum leu os dois README em 22 de dezembro de 2026 e não executou nenhuma das versões.
+- O README do script arquivado diz que ele funciona com o Llama e suas variantes via llama.cpp; a configuração exige o pacote llama-cpp, seus próprios pesos de modelo, `LLAMA_MODEL_PATH` e `LLM_MODEL=llama` (ou a opção `-l`) no arquivo de configurações
+- O repositório reconstruído baseado em functionz armazena credenciais via `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; seu README não menciona Ollama, LM Studio nem outro servidor local, e os pacotes de funções incluídos passam nomes de modelo fixos (gpt-4o, gpt-4o-mini, gpt-3.5-turbo) para a 
+- [A documentação do LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) descreve o BabyAGI como dependente do litellm para executar loops de agente com diferentes provedores de LLM; a PromptQuorum não encontrou nenhuma configuração documentada do BabyAGI para apontar os pacotes a um servidor loca
+- O BabyAGI 2o, um repositório separado, indica em seu README uma configuração `LITELLM_MODEL` e "any other models supported by litellm that support tool calling" (outros modelos compatíveis com o litellm que suportem chamada de ferramentas); seu último push foi em 19 de outubro de 2024
+- Isso é uma lacuna para os leitores deste site: diferente de harnesses de chamada de ferramentas como [Cline ou Continue.dev avaliados para uso de agentes locais](/pt/power-local-llm/autonomous-local-agents-actually-work), só o script arquivado do BabyAGI documenta um caminho para um modelo auto-hosp
+- Se o objetivo é rodar um loop de agente autônomo inteiramente em hardware local, o script arquivado é a única versão do BabyAGI cujo README documenta um caminho local (llama.cpp), e é um snapshot de 2023; trate o BabyAGI principalmente como referência histórica e um pequeno framework de funções.
+- Instale o pacote: `pip install babyagi`. O PyPI lista a versão 0.1.4, enviada em 11 de outubro de 2024.
+- Crie um script mínimo que inicie o painel: `import babyagi`, depois `app = babyagi.create_app(\'/dashboard\')` e `app.run(host=\'0.0.0.0\', port=8080)`. Vincular a 0.0.0.0 torna o painel acessível a outros dispositivos da rede; 127.0.0.1 o mantém no seu próprio computador.
+- O README documenta uma chave de API da OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), e os pacotes de funções que a PromptQuorum leu passam nomes de modelo da OpenAI fixos ao litellm (gpt-4o, gpt-4o-mini; um plugin usa o gpt-3.5-turbo). A PromptQuorum não executou o BabyAGI e, por isso, não ex
+- O pyproject.toml do projeto especifica Python 3.10 ou superior, abaixo de 3.12, junto com Flask e um pequeno conjunto de pacotes de suporte; os metadados do PyPI da 0.1.4 indicam Python 3.6 ou superior, então as duas indicações divergem (lido em 22 de dezembro de 2026).
+- É seguro executar o BabyAGI? O que o código-fonte mostra
+- **O BabyAGI executa código de função armazenado e a PromptQuorum não encontrou login no código do seu painel; execute-o apenas em uma máquina ou contêiner que você possa descartar.** A PromptQuorum leu o código-fonte do repositório e o próprio CODE_READINESS_ANALYSIS.md dele em 22 de dezembro de 202
+- Execução de código: `functionz/core/execution.py` chama o `exec()` do Python sobre o código armazenado de cada função e executa `pip install` para as dependências declaradas por meio de um subprocesso
+- Segredos: o mesmo arquivo injeta todas as chaves secretas armazenadas no escopo de cada função, e `db/models.py` grava a chave de criptografia em um arquivo `encryption_key.json` em texto simples
+- Acesso: uma busca por auth, login, token e password nos módulos do painel e da API não retornou nenhuma correspondência, e o exemplo do README vincula o servidor a 0.0.0.0
+- O próprio [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) do repositório, adicionado em 31 de janeiro de 2026, conclui "NOT PRODUCTION READY" e dá nota 2/10 à segurança, 0/10 aos testes e 3/10 ao conjunto
+- O README do BabyAGI 2o diz que ele instala dependências e executa código vindo da saída do LLM, e recomenda executá-lo em um ambiente seguro
+- São observações da leitura do código-fonte, não uma auditoria de segurança.
+- Você precisa de um caminho com Ollama ou LM Studio — nenhum README menciona um, e só o script arquivado documenta o llama.cpp
+- O BabyAGI compartilha com o AutoGPT a origem viral de 2023, e sua abordagem de funções e grafo convida à comparação com frameworks de orquestração mais recentes. A atividade de manutenção é a diferença mais nítida. As células da coluna Manutenção mostram a última release ou a última alteração de cód
+- MIT (README; sem arquivo LICENSE)
+- Último código: 11 out. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Arquivado; último push 29 abr. 2025
+- A base de código reconstruída só documenta uma chave de API da OpenAI, e seus pacotes de funções passam nomes de modelo da OpenAI fixos ao litellm. Só o script arquivado de 2023 documenta um caminho local, via llama.cpp, e a PromptQuorum não o experimentou.
+- Erro 4: clonar o repositório errado para o script original
+- O README do babyagi_archive manda clonar [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), que agora contém a reconstrução functionz. Clone o [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) para obter o loop de 2023.
+- O BabyAGI é um projeto de agente autônomo de código aberto criado por Yohei Nakajima. A versão de 2023 era um script Python que criava tarefas, as priorizava e as executava com um LLM em loop; o repositório atual no GitHub é uma reconstrução de 2024 chamada functionz. A PromptQuorum leu os dois repo
+- Para que o BabyAGI é usado?
+- O README descreve o repositório atual como um framework experimental para um agente autônomo que se constrói sozinho. [A explicação da IBM](https://www.ibm.com/think/topics/babyagi) chama o BabyAGI de "educational sandbox" (mais um ambiente educacional do que uma aplicação de produção).
+- O BabyAGI é uma inteligência artificial geral?
+- Não. [A explicação da IBM](https://www.ibm.com/think/topics/babyagi) afirma que o BabyAGI "is not an example of AGI"; é um loop de gestão de tarefas baseado em chamadas a um LLM.
+- Como executo o script original do BabyAGI?
+- Clonar o repositório babyagi_archive, instalar o requirements.txt, copiar .env.example para .env, definir OPENAI_API_KEY, OPENAI_API_MODEL e TABLE_NAME e então executar `python babyagi.py`, como o README descreve. A PromptQuorum leu esses passos em 22 de dezembro de 2026 e não executou o script.
+- É seguro executar o BabyAGI?
+- Ao ler o código-fonte em 22 de dezembro de 2026, a PromptQuorum viu que o código de função armazenado é executado com exec() e que o código do painel não contém login; a análise de maturidade do próprio repositório dá nota 2/10 à segurança. Execute-o apenas em um ambiente descartável. Não é uma audi
+- Yohei Nakajima criou o BabyAGI e o publicou pela primeira vez em 2023; o README o descreve trabalhando sozinho, à noite e nos fins de semana.
+- O repositório principal (baseado em functionz) não teve alterações de código desde 11 de outubro de 2024; seu último commit, de 31 de janeiro de 2026, adicionou um arquivo de documentação, então, pela leitura da PromptQuorum de 22 de dezembro de 2026, ele pode estar sem manutenção. O script original
+- O README do repositório principal indica MIT, e seu setup.py e os metadados do PyPI listam um classificador MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE nele em 22 de dezembro de 2026 e o GitHub não mostra licença para ele. O arquivo, o BabyAGI 2o e o BabyAGI 3 mostram licença MIT no
+- Só o script arquivado de 2023 documenta um caminho local: seu README diz que funciona com o Llama e suas variantes via llama.cpp. O README do repositório reconstruído só documenta uma chave de API da OpenAI e não menciona o Ollama. A PromptQuorum leu os dois README em 22 de dezembro de 2026 e não ex
+- Experimentos posteriores e separados de Yohei Nakajima. O BabyAGI 2o explora um agente autoconstrutor mínimo que escreve e registra suas próprias ferramentas (último push em 19 de outubro de 2024); o BabyAGI 3 (repositório criado em 28 de janeiro de 2026, último push em 7 de março de 2026) é descrit
+- O software pode ser baixado gratuitamente nos termos de licença descritos acima, e a PromptQuorum não encontrou plano pago, produto hospedado nem programa de afiliados nas páginas do projeto que leu. Executá-lo com uma chave de API da OpenAI gera custos de uso da OpenAI, e o README do arquivo alerta
+- A PromptQuorum leu ${st.pt('babyagi')} estrelas no GitHub no repositório principal em 22 de dezembro de 2026, o que reflete sua influência como um dos primeiros projetos virais de agentes autônomos. Consulte o repositório diretamente para o número atual, pois o total de estrelas muda continuamente.
+- O README do projeto diz que ele é mantido por uma única pessoa "à noite e nos fins de semana" e que "não é destinado a uso em produção"; o próprio CODE_READINESS_ANALYSIS.md do repositório conclui "NOT PRODUCTION READY".
+- Ambos surgiram em 2023 como projetos virais iniciais de agentes autônomos. A PromptQuorum leu que a última release do AutoGPT no GitHub tem data de 21 de dezembro de 2026; o design original do BabyAGI foi congelado em 2024 e seu repositório ativo passou a um framework de funções menor, mantido por u
+- O repositório atual baseado em functionz, seu README e o CODE_READINESS_ANALYSIS.md, lidos em 22 de dezembro de 2026.
+- O snapshot congelado de setembro de 2024 do script original de loop de tarefas, com seu arquivo LICENSE MIT; lido em 22 de dezembro de 2026.
+- O repositório do projeto paralelo BabyAGI 3 (criado em 28 de janeiro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o no GitHub
+- O repositório do projeto paralelo BabyAGI 2o; lido em 22 de dezembro de 2026.
+- https://pypi.org/project/babyagi/
+- Histórico de versões e metadados do pacote (0.1.4, enviada em 11 de outubro de 2024); lido em 22 de dezembro de 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explicação sobre o loop de tarefas, o Pinecone e a reconstrução "BabyAGI 2" (em inglês); lida em 22 de dezembro de 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Página de documentação do LiteLLM sobre o BabyAGI; lida em 22 de dezembro de 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT no GitHub
+- Arquivos de licença e última release (21 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI no GitHub
+- Licença MIT e última release (19 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph no GitHub
+- Licença MIT e última release (22 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow no GitHub
+- Licença MIT e última release (15 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT no GitHub
+- Repositório arquivado, GPL-3.0, último push em 29 de abril de 2025; lido em 22 de dezembro de 2026.
+- [Hermes Agent: agente de IA auto-hospedado](/pt/power-local-llm/hermes-agent-review) — a análise da PromptQuorum de um agente autônomo auto-hospedado com memória persistente e loop de habilidades, para leitores que buscam uma alternativa à arquitetura histórica do BabyAGI.
+- [Langflow: construtor visual de agentes de IA agora da IBM](/pt/power-local-llm/langflow-visual-ai-orchestration-review) — um construtor visual de agentes/RAG para comparação.
+- المطورون الذين يقيّمون BabyAGI كإطار عمل لوكيل مستقل، والقراء الذين يبحثون عن تاريخه قبل الاختيار بينه وبين AutoGPT وCrewAI وLangGraph وLangflow
+- ما هو BabyAGI؟ مراجعة والترخيص والنماذج المحلية
+- جعل BabyAGI عبارة "وكيل ذكاء اصطناعي مستقل" شائعة في 2023 — نص برمجي صغير بلغة Python كان ينشئ قائمة مهامه الخاصة، ينفذها، ثم يولّد مهامًا جديدة من النتائج. المشروع الذي يمكن تثبيته اليوم لم يعد ذلك النص. أعاد منشئه Yohei Nakajima بناءه بمعمارية مختلفة تمامًا، بينما بقي الكود الأصلي مجمّدًا في مستود
+- ما هو BabyAGI؟ قرأت PromptQuorum مستودعاته على GitHub: آخر تعديل للشيفرة في 11 أكتوبر 2024، وREADME يذكر MIT دون LICENSE، وllama.cpp في الأرشيف فقط.
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل من إنشاء Yohei Nakajima عام 2023. قرأت PromptQuorum مستودعه على GitHub في 22 ديسمبر 2026: آخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024، وREADME يذكر ترخيص MIT، ونص حلقة المهام من 2023 موجود في أرشيف منفصل.
+- قرأت PromptQuorum المستودع الرئيسي لـ BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) في 22 ديسمبر 2026. هو إعادة بناء من عام 2024 حول إطار عمل لإدارة الوظائف يُدعى functionz، يصونه شخص واحد هو Yohei Nakajima. آخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024؛ وآخر دفع ف
+- المستودع الرئيسي الحالي: ${st.ar('babyagi')} نجمة على GitHub؛ يذكر README ترخيص MIT، لكن PromptQuorum لم تجد ملف LICENSE في المستودع في 22 ديسمبر 2026 ولا يعرض GitHub ترخيصًا؛ أُعيد بناؤه عام 2024 حول إطار functionz
+- النص البرمجي المنتشر الأصلي: مجمّد منذ سبتمبر 2024 في مستودع babyagi_archive الذي يحتوي ملف LICENSE بترخيص MIT، ولا تطوير إضافي
+- النماذج المحلية: يوثّق README النص المؤرشف llama.cpp (Llama وAlpaca وVicuna وGPT4All)؛ أما README المستودع المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI
+- لم تجد PromptQuorum منتجًا مدفوعًا ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها
+- الإصدارات: يعرض PyPI الإصدار 0.1.4 (رُفع في 11 أكتوبر 2024)؛ ولا يحتوي المستودع على إصدار منشور في GitHub، وفيه وسم واحد هو v0.1.0 بتاريخ 23 أبريل 2023
+- الأمان: تستدعي الشيفرة المصدرية exec() على شيفرة الوظائف المخزّنة، ولم تجد PromptQuorum شيفرة تسجيل دخول للوحة التحكم، ويقيّم تحليل الجاهزية في المستودع نفسه الأمان بـ 2/10
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل أنشأه Yohei Nakajima عام 2023؛ يذكر README ترخيص MIT، ونص حلقة المهام الأصلي المنتشر مجمّد في مستودع أرشيف، والمستودع الرئيسي إعادة بناء من 2024 حول إطار عمل مختلف باسم functionz.
+- BabyAGI الذي يتذكره الجميع — نص برمجي ينشئ قائمة مهامه ويعمل عليها — ما زال موجودًا في أرشيف، لكنه ليس ما تثبّته اليوم. المستودع الحالي إطار عمل أصغر يصونه شخص واحد لوظائف يمكن للذكاء الاصطناعي تسجيلها واستدعاؤها؛ يوثّق README الخاص به مفتاح واجهة برمجة OpenAI، بينما يوثّق النص المؤرشف مسار llama.cp
+- MIT بحسب README المستودع الرئيسي الذي لا يحتوي ملف LICENSE؛ أما الأرشيف وBabyAGI 2o وBabyAGI 3 فيعرض GitHub لها ترخيص MIT (قُرئ في 22 ديسمبر 2026)
+- أنشأه Yohei Nakajima؛ نُشر لأول مرة في 2023، أحد أوائل النصوص البرمجية للوكلاء المستقلين التي انتشرت بسرعة
+- النماذج المحلية: يوثّق README النص المؤرشف وحده مسارًا (llama.cpp)؛ ولا يوثّق المستودع الرئيسي سوى مفتاح واجهة برمجة OpenAI
+- لم تجد PromptQuorum منتجًا تجاريًا ولا خطة مدفوعة ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها
+- الأمان: ينفّذ الإطار شيفرة الوظائف المخزّنة بـ exec()، ولم تجد PromptQuorum تسجيل دخول في شيفرة لوحة التحكم
+- لا تحديث منذ 31 يناير 2026 — أي قبل 325 يومًا من قراءة PromptQuorum للمستودع في 22 ديسمبر 2026 — وذلك التحديث أضاف ملف توثيق فقط؛ وآخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024. قد يكون المشروع غير مُصان، ولا يوجد إصدار منشور على GitHub، ويصفه README بأنه تجريبي. تحقق من المستودع قبل الاعتماد عليه.
+- إذا كنت تبحث عن الوكيل الكلاسيكي "قائمة المهام المستقلة"، فهذا الكود موجود في مستودع babyagi_archive، وليس في مستودع babyagi الحالي — فهما قاعدتا كود مختلفتان تحت نفس الاسم.
+- **أنشأ Yohei Nakajima مشروع BabyAGI ويصونه بمفرده؛ وكان آخر تغيير في الشيفرة في 11 أكتوبر 2024.** نشر المشروع لأول مرة في 2023 كنص برمجي صغير بلغة Python يوضّح حلقة مهام مستقلة: استدعاء لنموذج لغوي كبير ينشئ مهامًا جديدة، واستدعاء آخر يرتبها حسب الأولوية، وثالث ينفّذ المهمة الأعلى أولوية، ويُخزَّن ا
+- لم يعد ذلك النص البرمجي الأصلي هو قاعدة الكود النشطة. يوضح ملف README الخاص به بصراحة: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." يحتوي المستودع على [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) اليوم على مشروع مخت
+- مشاريع جانبية منفصلة من نفس المؤلف تستكشف وكلاء ذاتيي البناء ومساعدًا مستقلًا بسيطًا — [babyagi-2o](https://github.com/yoheinakajima/babyagi-2o) و[babyagi3](https://github.com/yoheinakajima/babyagi3)
+- التزام "upgraded default model to 4o-mini"؛ ويعرض PyPI الإصدار 0.1.4 في اليوم نفسه
+- يضيف [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)، توثيق فقط؛ ويقيّم الشيفرة بـ "NOT PRODUCTION READY"
+- قرأت PromptQuorum مستودعات GitHub وصفحة PyPI وملفات المشروع في 22 ديسمبر 2026. لم تثبّت PromptQuorum BabyAGI ولم تشغّله.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) إطار عمل مفتوح المصدر مبني بلغة Python لبناء وكلاء ذكاء اصطناعي مستقلين. يذكر README أنه يُنشر بترخيص MIT، لكن PromptQuorum لم تجد ملف LICENSE في المستودع في 22 ديسمبر 2026. شكله الحالي يتمحور حول functionz — نظام
+- قابل للتثبيت عبر `pip install babyagi` (يعرض PyPI الإصدار 0.1.4 المرفوع في 11 أكتوبر 2024؛ وتذكر بياناته الوصفية Python 3.6 أو أحدث، بينما يذكر pyproject.toml الإصدار 3.10 أو أحدث وأقل من 3.12)
+- التبعيات المدرجة في requirements.txt: ‏Flask وSQLAlchemy (أقل من 2.0) وcryptography وscikit-learn وlitellm وopenai
+- حلقة بهدف واحد: استدعاء لنموذج لغوي كبير يولّد قائمة مهام نحو هدف، واستدعاء آخر يعيد ترتيبها حسب الأولوية، وثالث ينفّذ المهمة الأعلى أولوية عبر واجهة برمجة OpenAI، ويُخزَّن الناتج في قاعدة بيانات متجهية بحيث يمكن لتوليد المهام اللاحقة الرجوع إلى النتائج السابقة. كانت تعمل كنص برمجي مستقل لا كحزمة. ي
+- بدلًا من حلقة مهام ثابتة، تتيح حزمة babyagi الحالية تسجيل وظائف Python عشوائية، وتتبّع تبعياتها، وتشغيلها من لوحة تحكم أو برمجيًا. يقدم وظائف تجريبية "self-build" تستخدم نموذجًا لغويًا كبيرًا لكتابة وظائف جديدة لمهمة موصوفة، لكن README يصنّفها كتجريبية ويحذّر من أن الكود المولَّد "قد يحتاج إلى تحسين
+- كيف يعمل نص BabyAGI الأصلي وكيف يُشغَّل؟
+- **يشغّل النص الأصلي حلقة لا تنتهي: يأخذ أول مهمة من قائمة، وينفّذها بنموذج لغوي، ويحفظ النتيجة، وينشئ منها مهام جديدة، ويعيد ترتيب القائمة.** قرأت PromptQuorum ملف README في [مستودع babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)، وهو لقطة من سبتمبر 2024، في 22 ديسمبر 2026؛ والنقا
+- الحلقة: أخذ أول مهمة وإرسالها إلى وكيل التنفيذ (واجهة برمجة OpenAI افتراضيًا)، ثم إثراء النتيجة وحفظها في قاعدة بيانات متجهية، ثم إنشاء مهام جديدة وإعادة ترتيب أولويات القائمة
+- النماذج: يذكر README أنه يعمل مع "all OpenAI models, as well as Llama and its variations through Llama.cpp" (جميع نماذج OpenAI، وكذلك Llama ومتغيراته عبر llama.cpp)؛ والنموذج الافتراضي gpt-3.5-turbo
+- التشغيل: استنسخ [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (أمر الاستنساخ في README الخاص به يشير إلى مستودع babyagi المُعاد بناؤه الذي يحتوي شيفرة مختلفة)، ثم ثبّت requirements.txt، وانسخ .env.example إلى .env، واضبط OPENAI_API_KEY وOPENAI_API_MODEL وTABLE_NAME، ثم شغّل `py
+- التكلفة: يحذّر README من أن تشغيل النص باستمرار قد يؤدي إلى استخدام مرتفع لواجهة البرمجة
+- قرأت PromptQuorum هذه الخطوات في README ولم تشغّل النص البرمجي.
+- **النص المؤرشف من 2023 وحده يوثّق مسارًا إلى النماذج المحلية؛ أما مستودع BabyAGI المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI.** قرأت PromptQuorum ملفَّي README في 22 ديسمبر 2026 ولم تشغّل أيًّا من النسختين.
+- يذكر README النص المؤرشف أنه يعمل مع Llama ومتغيراته عبر llama.cpp؛ ويتطلب إعداده حزمة llama-cpp وأوزان نموذجك الخاصة، مع `LLAMA_MODEL_PATH` و`LLM_MODEL=llama` (أو الخيار `-l`) في ملف الإعدادات
+- يخزّن المستودع المُعاد بناؤه المبني على functionz بيانات الاعتماد عبر `babyagi.add_key_wrapper(\'openai_api_key\', ...)`؛ ولا يذكر README الخاص به Ollama ولا LM Studio ولا أي خادم محلي آخر، وتمرّر حزم الوظائف المرفقة أسماء نماذج ثابتة (gpt-4o وgpt-4o-mini وgpt-3.5-turbo) إلى مكتبة litellm
+- [توثيق LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) يصف BabyAGI بأنه يعتمد على litellm لتشغيل حلقات الوكيل عبر مزوّدي نماذج لغوية مختلفين؛ ولم تجد PromptQuorum إعدادًا موثّقًا في BabyAGI لتوجيه الحزم إلى خادم محلي
+- يذكر README مشروع BabyAGI 2o، وهو مستودع منفصل، إعداد `LITELLM_MODEL` وعبارة "any other models supported by litellm that support tool calling" (أي نماذج أخرى يدعمها litellm وتدعم استدعاء الأدوات)؛ وآخر دفع فيه بتاريخ 19 أكتوبر 2024
+- هذه فجوة لقراء هذا الموقع: على عكس أدوات استدعاء الأدوات مثل [Cline أو Continue.dev التي جرى تقييمها لاستخدام الوكلاء المحليين](/ar/power-local-llm/autonomous-local-agents-actually-work)، لا يوثّق مسارًا إلى نموذج مستضاف ذاتيًا سوى نص BabyAGI المؤرشف، ولم تجرّبه PromptQuorum
+- إذا كان الهدف تشغيل حلقة وكيل مستقل بالكامل على عتاد محلي، فالنص المؤرشف هو النسخة الوحيدة من BabyAGI التي يوثّق README الخاص بها مسارًا محليًا (llama.cpp)، وهو لقطة من 2023؛ تعامل مع BabyAGI أساسًا كمرجع تاريخي وإطار وظائف صغير.
+- ثبّت الحزمة: `pip install babyagi`. يعرض PyPI الإصدار 0.1.4، المرفوع في 11 أكتوبر 2024.
+- أنشئ نصًا برمجيًا بسيطًا يشغّل لوحة التحكم: `import babyagi`، ثم `app = babyagi.create_app(\'/dashboard\')` و`app.run(host=\'0.0.0.0\', port=8080)`. ربط الخادم بالعنوان 0.0.0.0 يجعل لوحة التحكم متاحة لأجهزة أخرى على الشبكة؛ أما 127.0.0.1 فيبقيها على جهازك وحده.
+- يوثّق README مفتاح واجهة برمجة OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`)، وتمرّر حزم الوظائف التي قرأتها PromptQuorum أسماء نماذج OpenAI ثابتة إلى litellm (gpt-4o وgpt-4o-mini؛ وإضافة واحدة تستخدم gpt-3.5-turbo). لم تشغّل PromptQuorum BabyAGI، ولذلك لم تجرّب مزوّدين آخرين.
+- يحدد ملف pyproject.toml الخاص بالمشروع إصدار Python 3.10 أو أحدث وأقل من 3.12، إلى جانب Flask ومجموعة صغيرة من الحزم الداعمة؛ وتذكر البيانات الوصفية لـ PyPI للإصدار 0.1.4 الإصدار Python 3.6 أو أحدث، فالمصدران لا يتفقان (قُرئ في 22 ديسمبر 2026).
+- هل تشغيل BabyAGI آمن؟ ماذا تُظهر الشيفرة المصدرية
+- **ينفّذ BabyAGI شيفرة وظائف مخزّنة ولم تجد PromptQuorum تسجيل دخول في شيفرة لوحة التحكم الخاصة به، لذا شغّله فقط على جهاز أو حاوية يمكنك التخلص منها.** قرأت PromptQuorum الشيفرة المصدرية للمستودع وملف CODE_READINESS_ANALYSIS.md الخاص به في 22 ديسمبر 2026؛ ولم تشغّل البرنامج ولم تهاجمه.
+- تنفيذ الشيفرة: يستدعي `functionz/core/execution.py` الدالة `exec()` في Python على الشيفرة المخزّنة لكل وظيفة، ويشغّل `pip install` للتبعيات المعلنة عبر عملية فرعية
+- الأسرار: يحقن الملف نفسه كل مفتاح سري مخزّن في نطاق كل وظيفة، ويكتب `db/models.py` مفتاح التشفير في ملف `encryption_key.json` بنص صريح
+- الوصول: لم يعثر بحث عن auth وlogin وtoken وpassword في وحدتي لوحة التحكم وواجهة البرمجة على أي تطابق، ومثال README يربط الخادم بالعنوان 0.0.0.0
+- يخلص ملف [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) في المستودع نفسه، المضاف في 31 يناير 2026، إلى "NOT PRODUCTION READY" ويقيّم الأمان بـ 2/10 والاختبارات بـ 0/10 والإجمالي بـ 3/10
+- يذكر README مشروع BabyAGI 2o أنه يثبّت تبعيات وينفّذ شيفرة صادرة عن النموذج اللغوي، وينصح بتشغيله في بيئة آمنة
+- هذه ملاحظات من قراءة الشيفرة المصدرية، وليست تدقيقًا أمنيًا.
+- **يناسب BabyAGI المطورين الفضوليين حول نموذج تسجيل الوظائف أو الذين يدرسون تاريخ تصميم الوكلاء المستقلين — وهو خيار ضعيف لمن يحتاج اليوم وكيلًا جاهزًا للإنتاج أو داعمًا للنماذج المحلية.** هذا ما يقوله README الخاص بالمشروع نفسه.
+- أردت دراسة أحد تصاميم الوكلاء المستقلين الأصلية، بما في ذلك حلقة المهام المجمّدة من 2023 في babyagi_archive
+- احتجت إطار عمل وكلاء جاهزًا للإنتاج أو مدعومًا بنشاط — ينصح README صراحةً بعدم استخدامه في الإنتاج
+- احتجت مسارًا عبر Ollama أو LM Studio — لا يذكر أيٌّ من ملفَّي README مسارًا كهذا، ولا يوثّق llama.cpp سوى النص المؤرشف
+- يشترك BabyAGI مع AutoGPT في أصل الانتشار الفيروسي لعام 2023، ونهجه القائم على الوظائف والرسم البياني يدعو للمقارنة مع أطر تنسيق أحدث. نشاط الصيانة هو الفارق الأوضح. تعرض خلايا عمود الصيانة أحدث إصدار أو آخر تعديل للشيفرة قرأته PromptQuorum على GitHub في 22 ديسمبر 2026.
+- MIT (README؛ بلا ملف LICENSE)
+- آخر شيفرة: 11 أكتوبر 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- مؤرشف؛ آخر دفع 29 أبريل 2025
+- لتحليل كامل لملكية Langflow ومسار استضافته الذاتية، راجع [مراجعة Langflow](/ar/power-local-llm/langflow-visual-ai-orchestration-review). ولمعرفة مدى أداء حزم الوكلاء المحليين فعليًا في المهام الحقيقية، راجع [وكلاء الذكاء الاصطناعي المحليون في 2026: ما الذي يعمل فعليًا](/ar/power-local-llm/autonomous
+- لا توثّق قاعدة الكود المُعاد بناؤها سوى مفتاح واجهة برمجة OpenAI، وتمرّر حزم وظائفها أسماء نماذج OpenAI ثابتة إلى litellm. النص المؤرشف من 2023 وحده يوثّق مسارًا محليًا عبر llama.cpp، ولم تجرّبه PromptQuorum.
+- الخطأ 4: استنساخ المستودع الخطأ للنص البرمجي الأصلي
+- يطلب README مستودع babyagi_archive استنساخ [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)، وهو يحتوي الآن على إعادة بناء functionz. استنسخ [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) للحصول على حلقة 2023.
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل أنشأه Yohei Nakajima. كانت نسخة 2023 نصًا برمجيًا بلغة Python ينشئ المهام ويرتّبها وينفّذها بنموذج لغوي في حلقة متكررة؛ والمستودع الحالي على GitHub إعادة بناء من 2024 باسم functionz. قرأت PromptQuorum المستودعين في 22 ديسمبر 2026.
+- يصف README المستودع الحالي بأنه إطار عمل تجريبي لوكيل مستقل ذاتي البناء. ويصف [شرح IBM](https://www.ibm.com/think/topics/babyagi) BabyAGI بأنه "educational sandbox" (أقرب إلى بيئة تعليمية منه إلى تطبيق بمستوى الإنتاج).
+- هل BabyAGI ذكاء اصطناعي عام؟
+- لا. يذكر [شرح IBM](https://www.ibm.com/think/topics/babyagi) أن BabyAGI "is not an example of AGI"؛ فهو حلقة لإدارة المهام مبنية على استدعاءات نموذج لغوي.
+- كيف أشغّل نص BabyAGI الأصلي؟
+- استنسخ مستودع babyagi_archive، وثبّت requirements.txt، وانسخ .env.example إلى .env، واضبط OPENAI_API_KEY وOPENAI_API_MODEL وTABLE_NAME، ثم شغّل `python babyagi.py` كما يصف README. قرأت PromptQuorum هذه الخطوات في 22 ديسمبر 2026 ولم تشغّل النص.
+- وجدت PromptQuorum عند قراءة الشيفرة المصدرية في 22 ديسمبر 2026 أن شيفرة الوظائف المخزّنة تُنفَّذ بـ exec() وأن شيفرة لوحة التحكم لا تحتوي تسجيل دخول؛ ويقيّم تحليل الجاهزية في المستودع نفسه الأمان بـ 2/10. شغّله فقط في بيئة يمكن التخلص منها. هذا ليس تدقيقًا أمنيًا.
+- أنشأ Yohei Nakajima مشروع BabyAGI ونشره أول مرة عام 2023؛ ويصفه README بأنه يعمل عليه وحده في المساء وعطلات نهاية الأسبوع.
+- لم تُجرَ على المستودع الرئيسي (المبني على functionz) أي تعديلات على الشيفرة منذ 11 أكتوبر 2024؛ وآخر التزام فيه، في 31 يناير 2026، أضاف ملف توثيق، فبحسب قراءة PromptQuorum في 22 ديسمبر 2026 قد يكون غير مُصان. نص حلقة المهام الأصلي من 2023 مجمّد ولم يتلقَّ أي تحديث منذ نقله إلى مستودع babyagi_archive
+- يذكر README المستودع الرئيسي ترخيص MIT، ويدرج setup.py والبيانات الوصفية في PyPI تصنيف MIT، لكن PromptQuorum لم تجد فيه ملف LICENSE في 22 ديسمبر 2026 ولا يعرض GitHub له ترخيصًا. أما الأرشيف وBabyAGI 2o وBabyAGI 3 فيعرض GitHub لها ترخيص MIT.
+- النص المؤرشف من 2023 وحده يوثّق مسارًا محليًا: يذكر README الخاص به أنه يعمل مع Llama ومتغيراته عبر llama.cpp. أما README المستودع المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI ولا يذكر Ollama. قرأت PromptQuorum ملفَّي README في 22 ديسمبر 2026 ولم تشغّل أيًّا من النسختين.
+- تجربتان لاحقتان ومنفصلتان من Yohei Nakajima. يستكشف BabyAGI 2o وكيلًا ذاتي البناء بسيطًا يكتب أدواته ويسجّلها (آخر دفع في 19 أكتوبر 2024)؛ ويوصف BabyAGI 3 (أُنشئ مستودعه في 28 يناير 2026 وآخر دفع فيه في 7 مارس 2026) بأنه مساعد مستقل بسيط مع جدولة وإدارة أسرار وذاكرة قائمة على الرسوم البيانية. كلاهما
+- يمكن تنزيل البرنامج مجانًا وفق شروط الترخيص الموضحة أعلاه، ولم تجد PromptQuorum خطة مدفوعة ولا منتجًا مستضافًا ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها. تشغيله بمفتاح واجهة برمجة OpenAI يترتب عليه رسوم استخدام OpenAI، كما يحذّر README الأرشيف من استخدام مرتفع لواجهة البرمجة.
+- قرأت PromptQuorum في 22 ديسمبر 2026 أن المستودع الرئيسي يحمل ${st.ar('babyagi')} نجمة على GitHub، وهو ما يعكس تأثيره بوصفه من أوائل مشاريع الوكلاء المستقلين انتشارًا. راجع المستودع مباشرة للاطلاع على الرقم الحالي لأن عدد النجوم يتغير باستمرار.
+- يذكر README المشروع أن شخصًا واحدًا يصونه "في المساء وعطلات نهاية الأسبوع" وأنه "غير مخصص للاستخدام في الإنتاج"؛ ويخلص ملف CODE_READINESS_ANALYSIS.md في المستودع نفسه إلى "NOT PRODUCTION READY".
+- ظهر كلاهما عام 2023 كمشروعين مبكرين منتشرين للوكلاء المستقلين. قرأت PromptQuorum أن أحدث إصدار لـ AutoGPT على GitHub مؤرخ في 21 ديسمبر 2026؛ أما التصميم الأصلي لـ BabyAGI فجُمّد عام 2024 وتحوّل مستودعه النشط إلى إطار وظائف أصغر يصونه شخص واحد، وآخر تعديل على شيفرته في 11 أكتوبر 2024.
+- المستودع الحالي المبني على functionz وREADME وCODE_READINESS_ANALYSIS.md، قُرئت في 22 ديسمبر 2026.
+- اللقطة المجمّدة من سبتمبر 2024 لنص حلقة المهام الأصلي مع ملف LICENSE بترخيص MIT؛ قُرئت في 22 ديسمبر 2026.
+- مستودع المشروع الجانبي BabyAGI 3 (أُنشئ في 28 يناير 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o على GitHub
+- مستودع المشروع الجانبي BabyAGI 2o؛ قُرئ في 22 ديسمبر 2026.
+- https://pypi.org/project/babyagi/
+- سجل الإصدارات والبيانات الوصفية للحزمة (0.1.4، رُفعت في 11 أكتوبر 2024)؛ قُرئ في 22 ديسمبر 2026.
+- https://www.ibm.com/think/topics/babyagi
+- شرح لحلقة المهام وPinecone وإعادة البناء "BabyAGI 2" (بالإنجليزية)؛ قُرئ في 22 ديسمبر 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- صفحة توثيق LiteLLM الخاصة بـ BabyAGI؛ قُرئت في 22 ديسمبر 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT على GitHub
+- ملفات الترخيص وأحدث إصدار (21 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI على GitHub
+- ترخيص MIT وأحدث إصدار (19 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph على GitHub
+- ترخيص MIT وأحدث إصدار (22 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow على GitHub
+- ترخيص MIT وأحدث إصدار (15 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT على GitHub
+- مستودع مؤرشف، ترخيص GPL-3.0، آخر دفع في 29 أبريل 2025؛ قُرئ في 22 ديسمبر 2026.
+- [مراجعة Hermes Agent: وكيل ذكاء اصطناعي ذاتي الاستضافة](/ar/power-local-llm/hermes-agent-review) — مراجعة PromptQuorum لوكيل مستقل ذاتي الاستضافة بذاكرة دائمة وحلقة مهارات، للقراء الذين يبحثون عن بديل لمعمارية BabyAGI التاريخية.
+- [وكلاء الذكاء الاصطناعي المحليون في 2026: ما يعمل فعلاً (وما يستمر في الفشل)](/ar/power-local-llm/autonomous-local-agents-actually-work) — مقارنة مُختبرة لحزم الوكلاء المحليين، للقراء الذين يحتاجون إعدادًا محليًا فعّالًا بدلًا من مرجع تاريخي مثل BabyAGI.
+- [Langflow: أداة بصرية مفتوحة المصدر أصبحت ملكًا لـ IBM](/ar/power-local-llm/langflow-visual-ai-orchestration-review) — أداة بناء مرئية للوكلاء/RAG للمقارنة.
+- BabyAGI란? 개요·라이선스·로컬 LLM 지원 리뷰
+- BabyAGI는 2023년 "자율 AI 에이전트"라는 표현을 대중화한 프로젝트다——스스로 할 일 목록을 만들고, 이를 처리하고, 결과로부터 새로운 작업을 생성하는 작은 Python 스크립트였다. 오늘날 설치할 수 있는 프로젝트는 더 이상 그 스크립트가 아니다. 개발자 Yohei Nakajima는 이를 전혀 다른 아키텍처로 재구축했고, 원본 코드는 별도의 아카이브 저장소에 동결된 채로 남아 있다. PromptQuorum은 2026년 12월 22일에 GitHub 저장소, PyPI 페이지, 프로젝트 파일을 읽었으며 BabyAGI를 실행하
+- BabyAGI란? PromptQuorum이 GitHub를 읽었다: 마지막 코드 변경 2024년 10월 11일, README는 MIT, LICENSE 파일 없음, llama.cpp는 아카이브에만.
+- BabyAGI는 Yohei Nakajima가 2023년에 만든 오픈소스 자율 에이전트 프로젝트다. PromptQuorum이 2026년 12월 22일에 GitHub 저장소를 읽은 결과, 마지막 코드 변경은 2024년 10월 11일이고 README는 MIT라고 밝히며, 2023년의 작업 루프 스크립트는 별도의 아카이브에 있다.
+- PromptQuorum은 2026년 12월 22일에 BabyAGI의 메인 저장소([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi))를 읽었다. functionz라는 함수 관리 프레임워크를 중심으로 2024년에 재구축된 버전이며, Yohei Nakajima 한 사람이 관리한다. 마지막 코드 변경은 2024년 10월 11일이고, 2026년 1월 31일의 마지막 푸시는 문서 파일만 추가했으므로 유지보수가 중단되었을 수 있다. BabyAGI를 유명하게 
+- 현재 메인 저장소: GitHub 스타 ${st.ko('babyagi')}개; README는 MIT라고 밝히지만 PromptQuorum은 2026년 12월 22일에 저장소에서 LICENSE 파일을 찾지 못했고 GitHub도 라이선스를 표시하지 않음; 2024년 functionz 프레임워크로 재구축
+- 원본 바이럴 스크립트: 2024년 9월부터 babyagi_archive 저장소에 동결되어 있으며 MIT LICENSE 파일이 있고 이후 개발 없음
+- 로컬 모델: 아카이브된 스크립트의 README에는 llama.cpp(Llama, Alpaca, Vicuna, GPT4All)가 문서화되어 있고, 재구축된 저장소의 README에는 OpenAI API 키만 문서화되어 있음
+- PromptQuorum이 읽은 프로젝트 페이지에서는 유료 제품이나 제휴 프로그램을 찾지 못했음
+- 릴리스: PyPI에는 0.1.4(2024년 10월 11일 업로드)가 올라 있고, 저장소에는 GitHub 릴리스가 없으며 태그는 2023년 4월 23일자 v0.1.0 하나뿐임
+- 보안: 소스 코드는 저장된 함수 코드에 exec()를 호출하고, PromptQuorum은 대시보드의 로그인 코드를 찾지 못했으며, 저장소 자체의 준비 상태 분석은 보안을 2/10으로 평가함
+- BabyAGI는 Yohei Nakajima가 2023년에 만든 오픈소스 자율 에이전트 프로젝트로 README는 MIT 라이선스라고 밝힌다. 바이럴이 된 원본 작업 루프 스크립트는 아카이브 저장소에 동결되어 있고, 메인 저장소는 functionz라는 다른 프레임워크를 중심으로 2024년에 재구축된 버전이다.
+- 모두가 기억하는 BabyAGI——스스로 할 일 목록을 만들고 처리하던 스크립트——는 아카이브에 남아 있지만 오늘 설치하는 것은 아니다. 현재 저장소는 AI가 등록하고 호출할 수 있는 함수를 위한, 더 작고 1인이 관리하는 프레임워크이며 README에는 OpenAI API 키만 문서화되어 있다. 반면 아카이브된 스크립트에는 로컬 모델용 llama.cpp 경로가 문서화되어 있다.
+- 메인 저장소의 README는 MIT라고 밝히지만 LICENSE 파일은 없다. 아카이브, BabyAGI 2o, BabyAGI 3는 GitHub에서 MIT 라이선스로 표시된다(2026년 12월 22일에 읽음)
+- 로컬 모델: 아카이브된 스크립트의 README만 경로(llama.cpp)를 문서화하며, 메인 저장소는 OpenAI API 키만 문서화한다
+- PromptQuorum이 읽은 프로젝트 페이지에서는 상용 제품, 유료 요금제, 제휴 프로그램을 찾지 못했음
+- 보안: 프레임워크는 저장된 함수 코드를 exec()로 실행하며, PromptQuorum은 대시보드 코드에서 로그인을 찾지 못했음
+- 2026년 1월 31일 이후 업데이트가 없습니다. PromptQuorum이 2026년 12월 22일에 저장소를 읽기 325일 전이며, 그 업데이트도 문서 파일 추가뿐이었습니다. 마지막 코드 변경은 2024년 10월 11일입니다. 유지보수가 중단되었을 수 있고, GitHub 공개 릴리스가 없으며, README도 실험적이라고 밝힙니다. 의존하기 전에 저장소를 확인하세요.
+- 그 원본 스크립트는 더 이상 활성 코드베이스가 아니다. 자체 README는 분명히 밝힌다: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." 오늘날 [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) 저장소에는 다른 프로젝트가 있다——README는 이를 "self-building autonomous agent를 위한 실험적 
+- 커밋 "upgraded default model to 4o-mini"; 같은 날 PyPI에 0.1.4가 올라옴
+- [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) 추가(문서만); 코드를 "NOT PRODUCTION READY"로 평가
+- PromptQuorum은 2026년 12월 22일에 GitHub 저장소, PyPI 페이지, 프로젝트 파일을 읽었다. PromptQuorum은 BabyAGI를 설치하거나 실행하지 않았다.
+- BabyAGI([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi))는 자율 AI 에이전트를 구축하기 위한 오픈소스 Python 프레임워크다. README는 MIT 라이선스로 공개되었다고 밝히지만, PromptQuorum은 2026년 12월 22일에 저장소에서 LICENSE 파일을 찾지 못했다. 현재 형태는 functionz를 중심으로 한다——메타데이터(의존성, 필요한 API 키, 설명)를 포함해 Python 함수를 등록하고, 실행하고, 로컬 웹 대
+- `pip install babyagi`로 설치 가능 (PyPI에는 2024년 10월 11일에 업로드된 0.1.4가 올라 있으며, 메타데이터는 Python 3.6 이상, pyproject.toml은 3.10 이상 3.12 미만으로 적혀 있다)
+- requirements.txt에 적힌 의존성: Flask, SQLAlchemy(2.0 미만), cryptography, scikit-learn, litellm, openai
+- 단일 목표 루프였다: 한 LLM 호출이 목표를 향한 작업 목록을 생성하고, 다른 호출이 우선순위에 따라 재정렬하고, 세 번째가 OpenAI API를 통해 최상위 작업을 실행하며, 결과는 벡터 데이터베이스에 저장되어 향후 작업 생성이 과거 결과를 참조할 수 있었다. 패키지가 아닌 독립 스크립트로 실행되었다. 아카이브의 README는 기본 모델을 gpt-3.5-turbo, 기본 벡터 데이터베이스를 로컬 Chroma로 적고 Weaviate와 Pinecone은 선택 사항으로 둔다. [IBM의 해설](https://www.ibm.com/th
+- 고정된 작업 루프 대신, 현재의 babyagi 패키지는 임의의 Python 함수를 등록하고, 그 의존성을 추적하며, 대시보드나 프로그래밍 방식으로 실행할 수 있게 한다. 설명된 작업에 맞춰 LLM으로 새 함수를 작성하는 "self-build" 초안 기능을 제공하지만, README는 이를 실험적이라고 표시하며 생성된 코드가 "개선이 필요할 수 있다"고 경고한다. IBM의 해설은 이 재구축을 "BabyAGI 2"라고 부른다.
+- 원본 BabyAGI 스크립트는 어떻게 작동하고, 어떻게 실행하는가?
+- **원본 스크립트는 끝없는 루프 하나를 돌린다: 목록의 첫 작업을 가져와 LLM으로 실행하고, 결과를 저장하고, 거기서 새 작업을 만들고, 목록을 재정렬한다.** PromptQuorum은 2026년 12월 22일에 2024년 9월 스냅샷인 [babyagi_archive 저장소](https://github.com/yoheinakajima/babyagi_archive)의 README를 읽었으며, 아래 내용은 그 README를 따른다.
+- 루프: 첫 작업을 꺼내 실행 에이전트(기본값은 OpenAI API)에 보내고, 결과를 보강해 벡터 데이터베이스에 저장한 뒤, 새 작업을 만들고 목록의 우선순위를 다시 정한다
+- 모델: README에 따르면 "all OpenAI models, as well as Llama and its variations through Llama.cpp"(모든 OpenAI 모델과 llama.cpp를 통한 Llama 및 그 변형)와 함께 작동하며 기본 모델은 gpt-3.5-turbo다
+- 실행: [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)를 클론하고(README의 클론 명령은 다른 코드를 담은 재구축된 babyagi 저장소를 가리킨다), requirements.txt를 설치하고, .env.example을 .env로 복사하고, OPENAI_API_KEY, OPENAI_API_MODEL, TABLE_NAME을 설정한 뒤 `python babyagi.py` 또는 `docker-compose up`으로 시작한다
+- 비용: README는 스크립트를 계속 실행하면 API 사용량이 많아질 수 있다고 경고한다
+- PromptQuorum은 README에서 이 단계들을 읽었을 뿐 스크립트를 실행하지는 않았다.
+- **로컬 모델로 가는 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며, 재구축된 BabyAGI 저장소에는 OpenAI API 키만 문서화되어 있다.** PromptQuorum은 2026년 12월 22일에 두 README를 읽었고 어느 버전도 실행하지 않았다.
+- 아카이브된 스크립트의 README는 llama.cpp를 통해 Llama와 그 변형으로 작동한다고 밝힌다. 설정에는 llama-cpp 패키지, 직접 준비한 모델 가중치, 설정 파일의 `LLAMA_MODEL_PATH`와 `LLM_MODEL=llama`(또는 `-l` 옵션)가 필요하다
+- 재구축된 functionz 저장소는 `babyagi.add_key_wrapper(\'openai_api_key\', ...)`로 자격 증명을 저장한다. README에는 Ollama, LM Studio 등 다른 로컬 서버에 대한 언급이 없고, 함께 제공되는 함수 팩은 고정된 모델 이름(gpt-4o, gpt-4o-mini, gpt-3.5-turbo)을 litellm 라이브러리에 넘긴다
+- [LiteLLM 문서](https://docs.litellm.ai/docs/projects/babyagi)는 BabyAGI가 여러 LLM 제공업체에 걸쳐 에이전트 루프를 실행하기 위해 litellm에 의존한다고 설명한다. PromptQuorum은 함수 팩을 로컬 서버로 향하게 하는 BabyAGI 설정이 문서화된 것을 찾지 못했다
+- 별도 저장소인 BabyAGI 2o는 README에 `LITELLM_MODEL` 설정과 "any other models supported by litellm that support tool calling"(도구 호출을 지원하는 litellm 지원 모델)을 적어 두었다. 마지막 푸시는 2024년 10월 19일이다
+- 이는 이 사이트 독자에게 공백이다: [로컬 에이전트 용도로 평가된 Cline이나 Continue.dev](/ko/power-local-llm/autonomous-local-agents-actually-work)와 같은 도구 호출 하네스와 달리, 자체 호스팅 모델로 가는 경로를 문서화한 것은 아카이브된 BabyAGI 스크립트뿐이며 PromptQuorum은 그 경로를 시도해 보지 않았다
+- 목표가 자율 에이전트 루프를 완전히 로컬 하드웨어에서 실행하는 것이라면, README가 로컬 경로(llama.cpp)를 문서화한 BabyAGI 버전은 아카이브된 스크립트뿐이며 그것도 2023년의 스냅샷이다. BabyAGI는 주로 역사적 참고자료이자 작은 함수 프레임워크로 취급하라.
+- 패키지를 설치한다: `pip install babyagi`. PyPI에는 2024년 10월 11일에 업로드된 0.1.4 버전이 올라 있다.
+- 대시보드를 시작하는 최소 스크립트를 작성한다: `import babyagi` 다음 `app = babyagi.create_app(\'/dashboard\')`와 `app.run(host=\'0.0.0.0\', port=8080)`. 0.0.0.0에 바인딩하면 네트워크의 다른 기기에서도 대시보드에 접속할 수 있으며, 127.0.0.1에 바인딩하면 내 컴퓨터에서만 접속된다.
+- README에는 OpenAI API 키(`add_key_wrapper(\'openai_api_key\', ...)`)가 문서화되어 있고, PromptQuorum이 읽은 함수 팩은 고정된 OpenAI 모델 이름(gpt-4o, gpt-4o-mini, 플러그인 하나는 gpt-3.5-turbo)을 litellm에 넘긴다. PromptQuorum은 BabyAGI를 실행하지 않았으므로 다른 제공업체는 시도하지 않았다.
+- 프로젝트의 pyproject.toml은 Python 3.10 이상 3.12 미만을 지정하며 Flask와 소수의 지원 패키지도 함께 필요하다. 0.1.4의 PyPI 메타데이터는 Python 3.6 이상이라고 적어 두 기재가 서로 어긋난다(2026년 12월 22일에 읽음).
+- BabyAGI를 안전하게 실행할 수 있나? 소스 코드가 보여 주는 것
+- **BabyAGI는 저장된 함수 코드를 실행하며 PromptQuorum은 대시보드 코드에서 로그인을 찾지 못했으므로, 버릴 수 있는 컴퓨터나 컨테이너에서만 실행하라.** PromptQuorum은 2026년 12월 22일에 저장소의 소스 코드와 저장소 자체의 CODE_READINESS_ANALYSIS.md를 읽었으며, 소프트웨어를 실행하거나 공격하지는 않았다.
+- 코드 실행: `functionz/core/execution.py`는 각 함수의 저장된 코드에 Python의 `exec()`를 호출하고, 선언된 의존성을 위해 하위 프로세스로 `pip install`을 실행한다
+- 비밀 값: 같은 파일이 저장된 모든 비밀 키를 각 함수의 스코프에 주입하며, `db/models.py`는 암호화 키를 평문 `encryption_key.json` 파일에 기록한다
+- 접근: 대시보드와 API 모듈에서 auth, login, token, password를 검색했으나 일치하는 항목이 없었고, README 예제는 서버를 0.0.0.0에 바인딩한다
+- 저장소 자체의 [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)(2026년 1월 31일 추가)는 "NOT PRODUCTION READY"로 결론짓고 보안 2/10, 테스트 0/10, 종합 3/10으로 평가한다
+- BabyAGI 2o의 README는 의존성을 설치하고 LLM 출력에서 나온 코드를 실행한다고 밝히며 안전한 환경에서 실행하라고 안내한다
+- 소스 코드를 읽고 얻은 관찰이며 보안 감사가 아니다.
+- Ollama나 LM Studio로 가는 경로가 필요한 경우——어느 README에도 언급이 없고 llama.cpp를 문서화한 것은 아카이브된 스크립트뿐임
+- BabyAGI는 AutoGPT와 2023년의 바이럴한 출발점을 공유하며, 그 함수-그래프 접근 방식은 더 최신 오케스트레이션 프레임워크와의 비교를 유도한다. 유지보수 활동이 가장 뚜렷한 차이점이다. 유지보수 열의 각 칸은 PromptQuorum이 2026년 12월 22일에 GitHub에서 읽은 최신 릴리스 또는 마지막 코드 변경을 보여 준다.
+- MIT (README 기재, LICENSE 파일 없음)
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- 아카이브됨, 마지막 푸시 2025년 4월 29일
+- BabyAGI를 유명하게 만든 작업 생성-우선순위 지정-실행 루프는 babyagi_archive 저장소에 동결된 스냅샷으로만 보존되어 있다. 활성 상태인 babyagi 저장소는 2024년부터 함수 등록에 기반한 다른 프로젝트다. PromptQuorum이 2026년 12월 22일에 읽은 한국어 해설(Kanaries 한국어 가이드, [velog 글](https://velog.io/@yeongsang2/babyagi-Agent-ai) 등)은 GPT-4와 Pinecone 또는 Chroma를 쓰는 2023년 스크립트를 설명하며, 2024년에
+- 재구축된 코드베이스에는 OpenAI API 키만 문서화되어 있고, 그 함수 팩은 고정된 OpenAI 모델 이름을 litellm에 넘긴다. llama.cpp를 통한 로컬 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며 PromptQuorum은 그 경로를 시도해 보지 않았다.
+- 실수 4: 원본 스크립트를 얻으려고 잘못된 저장소를 클론함
+- babyagi_archive의 README는 [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)를 클론하라고 안내하지만, 그곳에는 지금 functionz 재구축 버전이 있다. 2023년 루프를 얻으려면 [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)를 클론하라.
+- BabyAGI는 Yohei Nakajima가 만든 오픈소스 자율 에이전트 프로젝트다. 2023년 버전은 작업을 만들고 우선순위를 정해 LLM으로 반복 실행하는 Python 스크립트였고, 지금 GitHub의 저장소는 functionz라는 2024년 재구축 버전이다. PromptQuorum은 2026년 12월 22일에 두 저장소를 모두 읽었다.
+- README는 현재 저장소를 스스로 구축하는 자율 에이전트를 위한 실험적 프레임워크로 설명한다. [IBM의 해설](https://www.ibm.com/think/topics/babyagi)은 BabyAGI를 "educational sandbox"(프로덕션급 애플리케이션이라기보다 교육용 샌드박스에 가깝다)이라고 부른다.
+- 아니다. [IBM의 해설](https://www.ibm.com/think/topics/babyagi)은 BabyAGI가 "is not an example of AGI"라고 밝힌다. LLM 호출에 기반한 작업 관리 루프다.
+- 원본 BabyAGI 스크립트는 어떻게 실행하는가?
+- babyagi_archive 저장소를 클론하고, requirements.txt를 설치하고, .env.example을 .env로 복사하고, OPENAI_API_KEY, OPENAI_API_MODEL, TABLE_NAME을 설정한 뒤 README의 설명대로 `python babyagi.py`를 실행한다. PromptQuorum은 2026년 12월 22일에 이 단계들을 읽었을 뿐 스크립트를 실행하지는 않았다.
+- PromptQuorum이 2026년 12월 22일에 소스 코드를 읽은 결과, 저장된 함수 코드는 exec()로 실행되고 대시보드 코드에는 로그인이 없었다. 저장소 자체의 준비 상태 분석은 보안을 2/10으로 평가한다. 버릴 수 있는 환경에서만 실행하라. 이는 보안 감사가 아니다.
+- Yohei Nakajima가 BabyAGI를 만들어 2023년에 처음 공개했다. README는 그가 저녁과 주말에 혼자 작업한다고 밝힌다.
+- 메인 저장소(functionz 기반)는 2024년 10월 11일 이후 코드 변경이 없고, 2026년 1월 31일의 마지막 커밋은 문서 파일 추가였으므로 PromptQuorum이 2026년 12월 22일에 읽은 바로는 유지보수가 중단되었을 수 있다. 2023년의 원본 작업 루프 스크립트는 동결되어 있으며 2024년 9월 babyagi_archive 저장소로 옮겨진 뒤 업데이트가 없다.
+- 메인 저장소의 README는 MIT라고 밝히고 setup.py와 PyPI 메타데이터도 MIT 분류자를 적고 있지만, PromptQuorum은 2026년 12월 22일에 그 안에서 LICENSE 파일을 찾지 못했고 GitHub도 라이선스를 표시하지 않는다. 아카이브, BabyAGI 2o, BabyAGI 3는 GitHub에서 MIT 라이선스로 표시된다.
+- 로컬 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며, 그 README는 llama.cpp를 통해 Llama와 그 변형으로 작동한다고 밝힌다. 재구축된 저장소의 README에는 OpenAI API 키만 문서화되어 있고 Ollama는 언급되지 않는다. PromptQuorum은 2026년 12월 22일에 두 README를 읽었고 어느 버전도 실행하지 않았다.
+- Yohei Nakajima의 이후 별도 실험이다. BabyAGI 2o는 자기 도구를 직접 작성하고 등록하는 최소한의 자기 구축 에이전트를 탐구한다(마지막 푸시 2024년 10월 19일). BabyAGI 3(저장소 생성 2026년 1월 28일, 마지막 푸시 2026년 3월 7일)는 일정 관리, 비밀 값 관리, 그래프 기반 메모리를 갖춘 최소한의 자율 어시스턴트로 소개된다. 둘 다 메인 babyagi 프로젝트와는 별개의 저장소다.
+- 위에서 설명한 라이선스 조건에 따라 무료로 내려받을 수 있으며, PromptQuorum이 읽은 프로젝트 페이지에서는 유료 요금제, 호스팅 제품, 제휴 프로그램을 찾지 못했다. OpenAI API 키로 실행하면 OpenAI 사용 요금이 발생하고, 아카이브의 README도 API 사용량이 많아질 수 있다고 경고한다.
+- PromptQuorum은 2026년 12월 22일에 메인 저장소의 GitHub 스타 ${st.ko('babyagi')}개를 읽었으며, 이는 초기 바이럴 자율 에이전트 프로젝트 중 하나로서의 영향력을 보여 준다. 스타 수는 계속 변하므로 현재 숫자는 저장소에서 직접 확인하라.
+- 프로젝트 자체 README는 1인이 "저녁과 주말에" 유지보수하며 "본 프로덕션 사용을 의도하지 않았다"고 밝히고, 저장소 자체의 CODE_READINESS_ANALYSIS.md도 "NOT PRODUCTION READY"로 결론짓는다.
+- 둘 다 2023년에 초기 바이럴 자율 에이전트 프로젝트로 등장했다. PromptQuorum은 AutoGPT의 최신 GitHub 릴리스가 2026년 12월 21일자인 것을 읽었다. BabyAGI의 원래 설계는 2024년에 동결되었고 활성 저장소는 더 작고 1인이 관리하는 함수 프레임워크로 바뀌었으며 마지막 코드 변경은 2024년 10월 11일이다.
+- GitHub의 yoheinakajima/babyagi
+- 현재 functionz 기반 저장소, README, CODE_READINESS_ANALYSIS.md. 2026년 12월 22일에 읽음.
+- GitHub의 yoheinakajima/babyagi_archive
+- 원본 작업 루프 스크립트의 2024년 9월 동결 스냅샷으로 MIT LICENSE 파일이 있음. 2026년 12월 22일에 읽음.
+- GitHub의 yoheinakajima/babyagi3
+- 사이드 프로젝트 BabyAGI 3 저장소(2026년 1월 28일 생성). 2026년 12월 22일에 읽음.
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHub의 yoheinakajima/babyagi-2o
+- 사이드 프로젝트 BabyAGI 2o 저장소. 2026년 12월 22일에 읽음.
+- https://pypi.org/project/babyagi/
+- 릴리스 이력과 패키지 메타데이터(0.1.4, 2024년 10월 11일 업로드). 2026년 12월 22일에 읽음.
+- https://www.ibm.com/think/topics/babyagi
+- 작업 루프, Pinecone, "BabyAGI 2" 재구축에 대한 해설(영어). 2026년 12월 22일에 읽음.
+- https://docs.litellm.ai/docs/projects/babyagi
+- BabyAGI에 대한 LiteLLM 문서 페이지. 2026년 12월 22일에 읽음.
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHub의 Significant-Gravitas/AutoGPT
+- 라이선스 파일과 최신 릴리스(2026년 12월 21일). 2026년 12월 22일에 읽음.
+- https://github.com/crewAIInc/crewAI
+- MIT 라이선스와 최신 릴리스(2026년 12월 19일). 2026년 12월 22일에 읽음.
+- https://github.com/langchain-ai/langgraph
+- GitHub의 langchain-ai/langgraph
+- MIT 라이선스와 최신 릴리스(2026년 12월 22일). 2026년 12월 22일에 읽음.
+- https://github.com/langflow-ai/langflow
+- GitHub의 langflow-ai/langflow
+- MIT 라이선스와 최신 릴리스(2026년 12월 15일). 2026년 12월 22일에 읽음.
+- https://github.com/reworkd/AgentGPT
+- 아카이브된 저장소, GPL-3.0, 마지막 푸시 2025년 4월 29일. 2026년 12월 22일에 읽음.
+- [Hermes Agent 리뷰: 셀프 호스팅 AI 에이전트](/ko/power-local-llm/hermes-agent-review) — 지속적 메모리와 스킬 루프를 갖춘 셀프 호스팅 자율 에이전트에 대한 PromptQuorum의 리뷰로, BabyAGI의 역사적 아키텍처를 대체할 것을 찾는 독자를 위한 글.
+- [Langflow 리뷰: MIT 라이선스 오픈소스, 이제는 IBM 소유](/ko/power-local-llm/langflow-visual-ai-orchestration-review) — 비교를 위한 비주얼 에이전트/RAG 빌더.
+
+## 2026-12-22 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- What Is BabyAGI? Review, License and Local LLM Use
+- BabyAGI is the project that made "autonomous AI agent" a mainstream phrase in 2023 — a small Python script that created its own to-do list, worked through it, and generated new tasks from the results. The project you can install today is not that script. Creator Yohei Nakajima rebuilt it around a di
+- What is BabyAGI? PromptQuorum read its GitHub repositories: last code change 11 Oct 2024, MIT per README (no LICENSE file), llama.cpp only in the archive.
+- BabyAGI is Yohei Nakajima\'s open-source autonomous-agent project from 2023. PromptQuorum read its GitHub repository on 22 December 2026: the last code change dates from 11 October 2024, the README says MIT, and the 2023 task-loop script sits in a separate archive.
+- PromptQuorum read the main BabyAGI repository ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) on 22 December 2026. It is a 2024 rebuild around a function-management framework called functionz, maintained by one person, Yohei Nakajima. Its last code change is dated 11 O
+- Current main repo: ${st.en('babyagi')} GitHub stars; the README says MIT, but PromptQuorum found no LICENSE file in the repository on 22 December 2026 and GitHub shows no licence; rebuilt in 2024 around the functionz framework
+- Original viral script: frozen since September 2024 in the babyagi_archive repository, which has an MIT LICENSE file and no further development
+- Local models: the archived script\'s README documents llama.cpp (Llama, Alpaca, Vicuna, GPT4All); the rebuilt repository\'s README documents only an OpenAI API key
+- PromptQuorum found no paid product or affiliate program on the project pages it read
+- Releases: PyPI lists 0.1.4 (uploaded 11 October 2024); the repository has no GitHub release and one tag, v0.1.0, dated 23 April 2023
+- Security: the source calls exec() on stored function code, PromptQuorum found no login code for the dashboard, and the repository\'s own readiness analysis rates security 2/10
+- BabyAGI is an open-source autonomous-agent project created by Yohei Nakajima in 2023; its README says MIT, the original viral task-loop script is frozen in an archive repository, and the main repository is a 2024 rebuild around a different framework called functionz.
+- The BabyAGI everyone remembers — a script that made its own to-do list and worked through it — still exists in an archive, but it is not what you install today. The current repository is a smaller, solo-maintained framework for functions an AI can register and call; its README documents an OpenAI AP
+- MIT according to the README of the main repository, which has no LICENSE file; the archive, BabyAGI 2o and BabyAGI 3 show an MIT licence on GitHub (read on 22 December 2026)
+- Local models: only the archived script\'s README documents a route (llama.cpp); the main repository documents only an OpenAI API key
+- PromptQuorum found no commercial product, paid tier or affiliate program on the project pages it read
+- Security: the framework runs stored function code with exec(), and PromptQuorum found no login in the dashboard code
+- No update since 31 January 2026 — 325 days before PromptQuorum read the repository on 22 December 2026 — and that update added only a documentation file; the last code change is dated 11 October 2024. The project may be unmaintained, has no published GitHub release, and its README calls it experimen
+- That original script is no longer the active codebase. Its own README states plainly: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." The repository at [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) now contains a differ
+- Commit "upgraded default model to 4o-mini"; PyPI lists 0.1.4 from the same day
+- Adds [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), documentation only; it rates the code "NOT PRODUCTION READY"
+- PromptQuorum read the GitHub repositories, the PyPI page and the project files on 22 December 2026. PromptQuorum did not install or run BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) is an open-source, Python-based framework for building autonomous AI agents. Its README says it is released under the MIT License, but PromptQuorum found no LICENSE file in the repository on 22 December 2026. Its 
+- Installable via `pip install babyagi` (PyPI lists 0.1.4, uploaded 11 October 2024; its metadata says Python 3.6 or newer, while pyproject.toml says 3.10 or newer, below 3.12)
+- Dependencies listed in requirements.txt: Flask, SQLAlchemy (below 2.0), cryptography, scikit-learn, litellm and openai
+- A single-objective loop: one LLM call generated a list of tasks toward a goal, another call reordered that list by priority, a third executed the top task using the OpenAI API, and the result was stored in a vector database so future task generation could reference past results. It ran as a standalo
+- Instead of a fixed task loop, the current babyagi package lets you register arbitrary Python functions, track their dependencies, and run them from a dashboard or programmatically. It ships "self-build" draft features that use an LLM to write new functions for a described task, but the README marks 
+- How Does the Original BabyAGI Script Work, and How Do You Run It?
+- **The original script runs one endless loop: take the first task from a list, execute it with an LLM, store the result, create new tasks from it and reorder the list.** PromptQuorum read the README of the [babyagi_archive repository](https://github.com/yoheinakajima/babyagi_archive), a September 202
+- Loop: pull the first task, send it to an execution agent (OpenAI API by default), enrich and store the result in a vector database, then create new tasks and reprioritize the list
+- Models: the README says it works with "all OpenAI models, as well as Llama and its variations through Llama.cpp"; the default model is gpt-3.5-turbo
+- Run it: clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (the clone command in its README points to the rebuilt babyagi repository, which holds different code), install requirements.txt, copy .env.example to .env, set OPENAI_API_KEY, OPENAI_API_MODEL and TABLE_NAME, then sta
+- Cost: the README warns that running the script continuously can result in high API usage
+- PromptQuorum read these steps in the README and did not run the script.
+- **Only the archived 2023 script documents a route to local models; the rebuilt BabyAGI repository documents only an OpenAI API key.** PromptQuorum read both READMEs on 22 December 2026 and did not run either version.
+- The archived script\'s README says it works with Llama and its variations through llama.cpp; its setup needs the llama-cpp package, your own model weights, `LLAMA_MODEL_PATH` and `LLM_MODEL=llama` (or the `-l` flag) in the settings file
+- The rebuilt functionz repository stores credentials through `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; its README does not mention Ollama, LM Studio or another local server, and the shipped function packs pass fixed model names (gpt-4o, gpt-4o-mini, gpt-3.5-turbo) to the litellm library
+- [LiteLLM\'s documentation](https://docs.litellm.ai/docs/projects/babyagi) describes BabyAGI as depending on litellm to run agent loops across LLM providers; PromptQuorum found no documented BabyAGI setting for pointing the packs at a local server
+- BabyAGI 2o, a separate repository, lists a `LITELLM_MODEL` setting and "any other models supported by litellm that support tool calling" in its README; its last push was on 19 October 2024
+- This is a gap for readers of this site: unlike tool-calling harnesses such as [Cline or Continue.dev evaluated for local agent use](/power-local-llm/autonomous-local-agents-actually-work), only the archived BabyAGI script documents a path to a self-hosted model, and PromptQuorum did not test it
+- If running an autonomous-agent loop entirely on local hardware is the goal, the archived script is the only BabyAGI version whose README documents a local route (llama.cpp), and it is a 2023 snapshot; treat BabyAGI mainly as a historical reference and a small function framework.
+- Install the package: `pip install babyagi`. PyPI lists version 0.1.4, uploaded on 11 October 2024.
+- Create a minimal script that starts the dashboard: `import babyagi` then `app = babyagi.create_app(\'/dashboard\')` and `app.run(host=\'0.0.0.0\', port=8080)`. Binding to 0.0.0.0 makes the dashboard reachable from other devices on the network; 127.0.0.1 keeps it on your own machine.
+- The README documents an OpenAI API key (`add_key_wrapper(\'openai_api_key\', ...)`), and the function packs PromptQuorum read pass fixed OpenAI model names to litellm (gpt-4o, gpt-4o-mini; one plugin uses gpt-3.5-turbo). PromptQuorum did not run BabyAGI, so it did not test other providers.
+- The project\'s pyproject.toml specifies Python 3.10 or newer, below 3.12, along with Flask and a small set of supporting packages; the PyPI metadata of 0.1.4 lists Python 3.6 or newer, so the two disagree (read on 22 December 2026).
+- Is BabyAGI Safe to Run? What the Source Code Shows
+- **BabyAGI executes stored function code and PromptQuorum found no login in its dashboard code, so run it only on a machine or container you can discard.** PromptQuorum read the source of the repository and its own CODE_READINESS_ANALYSIS.md on 22 December 2026; it did not run or attack the software.
+- Code execution: `functionz/core/execution.py` calls Python `exec()` on the stored code of each function and runs `pip install` for declared dependencies through a subprocess
+- Secrets: the same file injects every stored secret key into each function\'s scope, and `db/models.py` writes the encryption key to a plain `encryption_key.json` file
+- Access: a search of the dashboard and API modules for auth, login, token and password returned no match, and the README example binds the server to 0.0.0.0
+- The repository\'s own [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), added on 31 January 2026, concludes "NOT PRODUCTION READY" and scores security 2/10, testing 0/10 and overall 3/10
+- BabyAGI 2o\'s README says it installs dependencies and executes code from LLM output, and tells readers to run it in a safe environment
+- These are observations from reading source code, not a security audit.
+- You need an Ollama or LM Studio path — neither README mentions one, and only the archived script documents llama.cpp
+- BabyAGI shares its 2023 "viral autonomous agent" origin with AutoGPT, and its function-and-graph approach invites comparison with newer orchestration frameworks. Maintenance activity is the sharpest differentiator. Maintenance cells show the latest release or code change PromptQuorum read on GitHub 
+- MIT (README; no LICENSE file)
+- Last code change 11 Oct 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archived; last push 29 Apr 2025
+- The rebuilt codebase documents only an OpenAI API key, and its function packs pass fixed OpenAI model names to litellm. Only the archived 2023 script documents a local route, through llama.cpp, and PromptQuorum did not test it.
+- Mistake 4: Cloning the wrong repository for the original script
+- The README of babyagi_archive tells readers to clone [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), which now holds the functionz rebuild. Clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) to get the 2023 loop.
+- BabyAGI is an open-source autonomous-agent project created by Yohei Nakajima. The 2023 version was a Python script that created tasks, prioritized them and executed them with an LLM in a loop; the repository on GitHub today is a 2024 rebuild called functionz. PromptQuorum read both repositories on 2
+- Is "Baby AGI" the same as BabyAGI?
+- Yes. "Baby AGI" is a common way to spell BabyAGI, the open-source autonomous-agent project created by Yohei Nakajima in 2023. The name plays on AGI (artificial general intelligence), but [IBM\'s explainer](https://www.ibm.com/think/topics/babyagi) states that BabyAGI "is not an example of AGI".
+- What is BabyAGI used for, and what are its applications?
+- The README describes the current repository as an experimental framework for a self-building autonomous agent. [IBM\'s explainer](https://www.ibm.com/think/topics/babyagi) describes BabyAGI as "more of an educational sandbox" than a production-grade application.
+- Is BabyAGI artificial general intelligence?
+- No. [IBM\'s explainer](https://www.ibm.com/think/topics/babyagi) states that BabyAGI "is not an example of AGI"; it is a task-management loop built on LLM calls.
+- How do I run the original BabyAGI script?
+- Clone the babyagi_archive repository, install requirements.txt, copy .env.example to .env, set OPENAI_API_KEY, OPENAI_API_MODEL and TABLE_NAME, then run `python babyagi.py`, as described in its README. PromptQuorum read these steps on 22 December 2026 and did not run the script.
+- PromptQuorum\'s reading of the source on 22 December 2026 found that stored function code is run with exec() and that the dashboard code contains no login; the repository\'s own readiness analysis scores security 2/10. Run it only in a disposable environment. This is not a security audit.
+- Yohei Nakajima created BabyAGI and first published it in 2023; the README describes him as working on it alone, on nights and weekends.
+- The main repository (functionz-based) has had no code change since 11 October 2024; its last commit, on 31 January 2026, added a documentation file, so by PromptQuorum\'s reading on 22 December 2026 it may be unmaintained. The original 2023 task-loop script is frozen and has received no updates sinc
+- The main repository\'s README says MIT, and its setup.py and PyPI metadata list an MIT classifier, but PromptQuorum found no LICENSE file in it on 22 December 2026 and GitHub shows no licence for it. The archive, BabyAGI 2o and BabyAGI 3 show an MIT licence on GitHub.
+- Only the archived 2023 script documents a local route: its README says it works with Llama and its variations through llama.cpp. The rebuilt repository\'s README documents only an OpenAI API key and does not mention Ollama. PromptQuorum read both READMEs on 22 December 2026 and did not run either ve
+- Later, separate experiments by Yohei Nakajima. BabyAGI 2o explores a minimal self-building agent that writes and registers its own tools (last push 19 October 2024); BabyAGI 3 (repository created 28 January 2026, last push 7 March 2026) is described as a minimal autonomous assistant with scheduling,
+- The software can be downloaded free of charge under the licence terms described above, and PromptQuorum found no paid tier, hosted product or affiliate program on the project pages it read. Running it with an OpenAI API key incurs OpenAI usage costs, and the archive README warns of high API usage.
+- PromptQuorum read ${st.en('babyagi')} GitHub stars on the main repository on 22 December 2026, reflecting its influence as one of the earliest viral autonomous-agent projects. Check the repository directly for the current count, since star totals change continuously.
+- The project\'s own README says it is maintained by one person "on nights and weekends" and is "not meant for production use"; the repository\'s own CODE_READINESS_ANALYSIS.md concludes "NOT PRODUCTION READY".
+- Both emerged in 2023 as early viral autonomous-agent projects. PromptQuorum read AutoGPT\'s latest GitHub release as dated 21 December 2026; BabyAGI\'s original design was frozen in 2024 and its active repository pivoted to a smaller, solo-maintained function framework whose last code change is date
+- The current, functionz-based repository, its README and CODE_READINESS_ANALYSIS.md, read on 22 December 2026.
+- The frozen September 2024 snapshot of the original task-loop script, with its MIT LICENSE file; read on 22 December 2026.
+- The BabyAGI 3 side-project repository (created 28 January 2026); read on 22 December 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o on GitHub
+- The BabyAGI 2o side-project repository; read on 22 December 2026.
+- https://pypi.org/project/babyagi/
+- Release history and package metadata (0.1.4, uploaded 11 October 2024); read on 22 December 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explainer on the task loop, Pinecone and the "BabyAGI 2" rebuild; read on 22 December 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- LiteLLM documentation page on BabyAGI; read on 22 December 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT on GitHub
+- Licence files and latest release (21 December 2026); read on 22 December 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI on GitHub
+- MIT licence and latest release (19 December 2026); read on 22 December 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph on GitHub
+- MIT licence and latest release (22 December 2026); read on 22 December 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow on GitHub
+- MIT licence and latest release (15 December 2026); read on 22 December 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT on GitHub
+- Archived repository, GPL-3.0, last push 29 April 2025; read on 22 December 2026.
+- [Hermes Agent Review: Self-Hosted AI Agent](/power-local-llm/hermes-agent-review) — PromptQuorum\'s review of a self-hosted autonomous agent with persistent memory and a skill loop, for readers who want an alternative to BabyAGI\'s historical architecture.
+- [Langflow Review: The IBM-Owned Alternative to Flowise](/power-local-llm/langflow-visual-ai-orchestration-review) — a visual agent/RAG builder for comparison.
+- Was ist BabyAGI? Rezension, Lizenz und lokale LLMs
+- BabyAGI machte den Begriff "autonomer KI-Agent" 2023 populär — ein kleines Python-Skript, das seine eigene To-do-Liste erstellte, abarbeitete und aus den Ergebnissen neue Aufgaben ableitete. Das Projekt, das sich heute installieren lässt, ist nicht mehr dieses Skript. Entwickler Yohei Nakajima hat e
+- Was ist BabyAGI? PromptQuorum las das GitHub: letzte Code-Änderung 11. Okt. 2024, MIT laut README (keine LICENSE-Datei), llama.cpp nur im Archiv.
+- BabyAGI ist das quelloffene Projekt für autonome Agenten von Yohei Nakajima aus dem Jahr 2023. PromptQuorum las sein GitHub-Repository am 22. Dezember 2026: Die letzte Code-Änderung stammt vom 11. Oktober 2024, die README nennt MIT, und das Aufgaben-Loop-Skript von 2023 liegt in einem separaten Arch
+- PromptQuorum las das Haupt-Repository von BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) am 22. Dezember 2026. Es ist ein Umbau von 2024 rund um ein Framework zur Funktionsverwaltung namens functionz und wird von einer Person gepflegt, Yohei Nakajima. Die letz
+- Aktuelles Haupt-Repository: ${st.de('babyagi')} GitHub-Sterne; die README nennt MIT, doch PromptQuorum fand am 22. Dezember 2026 keine LICENSE-Datei im Repository, und GitHub zeigt keine Lizenz an; 2024 rund um das functionz-Framework neu gebaut
+- Ursprüngliches virales Skript: seit September 2024 im babyagi_archive-Repository eingefroren, das eine MIT-LICENSE-Datei hat; keine Weiterentwicklung
+- Lokale Modelle: Die README des archivierten Skripts dokumentiert llama.cpp (Llama, Alpaca, Vicuna, GPT4All); die README des umgebauten Repositories dokumentiert nur einen OpenAI-API-Key
+- PromptQuorum fand auf den gelesenen Projektseiten kein kostenpflichtiges Produkt und kein Affiliate-Programm
+- Releases: PyPI listet 0.1.4 (hochgeladen am 11. Oktober 2024); das Repository hat keinen GitHub-Release und ein Tag, v0.1.0, vom 23. April 2023
+- Sicherheit: Der Quellcode ruft exec() auf gespeicherten Funktionscode auf, PromptQuorum fand keinen Login-Code für das Dashboard, und die Bereitschaftsanalyse des Repositories bewertet die Sicherheit mit 2/10
+- BabyAGI ist ein quelloffenes Projekt für autonome Agenten, das Yohei Nakajima 2023 entwickelte; laut README steht es unter MIT, das ursprüngliche virale Aufgaben-Loop-Skript ist in einem Archiv-Repository eingefroren, und das Haupt-Repository ist ein Umbau von 2024 rund um ein anderes Framework name
+- Das BabyAGI, an das sich alle erinnern — ein Skript, das seine eigene To-do-Liste erstellte und abarbeitete —, existiert noch in einem Archiv, ist aber nicht das, was man heute installiert. Das aktuelle Repository ist ein kleineres, allein gepflegtes Framework für Funktionen, die eine KI registriere
+- MIT laut README des Haupt-Repositories, das keine LICENSE-Datei hat; das Archiv, BabyAGI 2o und BabyAGI 3 zeigen auf GitHub eine MIT-Lizenz (gelesen am 22. Dezember 2026)
+- Lokale Modelle: Nur die README des archivierten Skripts dokumentiert einen Weg (llama.cpp); das Haupt-Repository dokumentiert nur einen OpenAI-API-Key
+- PromptQuorum fand auf den gelesenen Projektseiten kein kommerzielles Produkt, keine kostenpflichtige Stufe und kein Affiliate-Programm
+- Sicherheit: Das Framework führt gespeicherten Funktionscode mit exec() aus, und PromptQuorum fand im Dashboard-Code keinen Login
+- Kein Update seit dem 31. Januar 2026 – 325 Tage, bevor PromptQuorum das Repository am 22. Dezember 2026 las – und dieses Update fügte nur eine Dokumentationsdatei hinzu; die letzte Code-Änderung stammt vom 11. Oktober 2024. Das Projekt könnte nicht mehr gepflegt werden, hat keinen veröffentlichten G
+- Dieses ursprüngliche Skript ist nicht mehr die aktive Codebasis. Das eigene README stellt klar: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." Das Repository unter [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) enthält 
+- Commit "upgraded default model to 4o-mini"; PyPI listet 0.1.4 vom selben Tag
+- Fügt [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) hinzu, nur Dokumentation; sie bewertet den Code mit "NOT PRODUCTION READY"
+- PromptQuorum las die GitHub-Repositories, die PyPI-Seite und die Projektdateien am 22. Dezember 2026. PromptQuorum hat BabyAGI weder installiert noch ausgeführt.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) ist ein quelloffenes, Python-basiertes Framework zum Bau autonomer KI-Agenten. Laut README steht es unter der MIT-Lizenz, PromptQuorum fand am 22. Dezember 2026 jedoch keine LICENSE-Datei im Repository. Seine heut
+- Installierbar über `pip install babyagi` (PyPI listet 0.1.4, hochgeladen am 11. Oktober 2024; die Metadaten nennen Python 3.6 oder neuer, die pyproject.toml dagegen 3.10 oder neuer, unter 3.12)
+- Abhängigkeiten laut requirements.txt: Flask, SQLAlchemy (unter 2.0), cryptography, scikit-learn, litellm und openai
+- Ein Loop mit einem einzigen Ziel: Ein LLM-Aufruf erzeugte eine Aufgabenliste zu einem Ziel, ein weiterer ordnete sie nach Priorität neu, ein dritter führte die oberste Aufgabe über die OpenAI-API aus, und das Ergebnis wurde in einer Vektordatenbank gespeichert, damit spätere Aufgaben auf frühere Erg
+- Statt eines festen Aufgaben-Loops lässt das aktuelle babyagi-Paket beliebige Python-Funktionen registrieren, deren Abhängigkeiten verfolgen und sie über ein Dashboard oder programmatisch ausführen. Es liefert "Self-Build"-Entwurfsfunktionen, die ein LLM nutzen, um neue Funktionen für eine beschriebe
+- Wie funktioniert das ursprüngliche BabyAGI-Skript, und wie führt man es aus?
+- **Das ursprüngliche Skript läuft in einer endlosen Schleife: erste Aufgabe aus einer Liste nehmen, mit einem LLM ausführen, das Ergebnis speichern, daraus neue Aufgaben erzeugen und die Liste neu ordnen.** PromptQuorum las die README des [Repositories babyagi_archive](https://github.com/yoheinakajim
+- Loop: erste Aufgabe holen, an einen Ausführungs-Agenten senden (standardmäßig OpenAI-API), das Ergebnis anreichern und in einer Vektordatenbank speichern, dann neue Aufgaben erzeugen und die Liste neu priorisieren
+- Modelle: Laut README funktioniert es mit "all OpenAI models, as well as Llama and its variations through Llama.cpp" (allen OpenAI-Modellen sowie Llama und seinen Varianten über llama.cpp); Standardmodell ist gpt-3.5-turbo
+- Ausführen: [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) klonen (der Klon-Befehl in der README zeigt auf das umgebaute babyagi-Repository, das anderen Code enthält), requirements.txt installieren, .env.example nach .env kopieren, OPENAI_API_KEY, OPENAI_API_MODEL und TABLE_NAME 
+- Kosten: Die README warnt, dass dauerhaftes Ausführen des Skripts zu hoher API-Nutzung führen kann
+- PromptQuorum las diese Schritte in der README und führte das Skript nicht aus.
+- **Nur das archivierte Skript von 2023 dokumentiert einen Weg zu lokalen Modellen; das umgebaute BabyAGI-Repository dokumentiert nur einen OpenAI-API-Key.** PromptQuorum las beide READMEs am 22. Dezember 2026 und führte keine der beiden Versionen aus.
+- Die README des archivierten Skripts sagt, es funktioniere mit Llama und seinen Varianten über llama.cpp; die Einrichtung braucht das Paket llama-cpp, eigene Modellgewichte sowie `LLAMA_MODEL_PATH` und `LLM_MODEL=llama` (oder den Schalter `-l`) in der Einstellungsdatei
+- Das umgebaute functionz-Repository speichert Zugangsdaten über `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; seine README erwähnt weder Ollama noch LM Studio noch einen anderen lokalen Server, und die mitgelieferten Function-Packs übergeben feste Modellnamen (gpt-4o, gpt-4o-mini, gpt-3.5-turbo
+- [Die Dokumentation von LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) beschreibt BabyAGI als abhängig von litellm, um Agenten-Loops über verschiedene LLM-Anbieter auszuführen; PromptQuorum fand keine dokumentierte BabyAGI-Einstellung, mit der sich die Packs auf einen lokalen Server richten 
+- BabyAGI 2o, ein separates Repository, nennt in seiner README eine Einstellung `LITELLM_MODEL` und "any other models supported by litellm that support tool calling" (weitere von litellm unterstützte Modelle mit Tool-Calling); der letzte Push stammt vom 19. Oktober 2024
+- Das ist eine Lücke für Leser dieser Seite: Anders als tool-aufrufende Harnesses wie [Cline oder Continue.dev, die für lokalen Agenteneinsatz evaluiert wurden](/de/power-local-llm/autonomous-local-agents-actually-work), dokumentiert nur das archivierte BabyAGI-Skript einen Weg zu einem selbst gehoste
+- Wenn das Ziel ein vollständig auf lokaler Hardware laufender Agenten-Loop ist, ist das archivierte Skript die einzige BabyAGI-Version, deren README einen lokalen Weg dokumentiert (llama.cpp), und es ist ein Snapshot von 2023; betrachten Sie BabyAGI vor allem als historische Referenz und kleines Func
+- Paket installieren: `pip install babyagi`. PyPI listet Version 0.1.4, hochgeladen am 11. Oktober 2024.
+- Ein minimales Skript erstellen, das das Dashboard startet: `import babyagi`, dann `app = babyagi.create_app(\'/dashboard\')` und `app.run(host=\'0.0.0.0\', port=8080)`. Die Bindung an 0.0.0.0 macht das Dashboard für andere Geräte im Netzwerk erreichbar; 127.0.0.1 hält es auf dem eigenen Rechner.
+- Die README dokumentiert einen OpenAI-API-Key (`add_key_wrapper(\'openai_api_key\', ...)`), und die von PromptQuorum gelesenen Function-Packs übergeben feste OpenAI-Modellnamen an litellm (gpt-4o, gpt-4o-mini; ein Plugin nutzt gpt-3.5-turbo). PromptQuorum hat BabyAGI nicht ausgeführt und andere Anbie
+- Die pyproject.toml des Projekts verlangt Python 3.10 oder neuer, unter 3.12, dazu Flask und einige weitere Pakete; die PyPI-Metadaten von 0.1.4 nennen Python 3.6 oder neuer, beide Angaben widersprechen sich also (gelesen am 22. Dezember 2026).
+- Ist BabyAGI sicher ausführbar? Was der Quellcode zeigt
+- **BabyAGI führt gespeicherten Funktionscode aus, und PromptQuorum fand in seinem Dashboard-Code keinen Login; führen Sie es daher nur auf einem Rechner oder in einem Container aus, den Sie verwerfen können.** PromptQuorum las den Quellcode des Repositories und dessen eigene CODE_READINESS_ANALYSIS.m
+- Code-Ausführung: `functionz/core/execution.py` ruft Pythons `exec()` auf dem gespeicherten Code jeder Funktion auf und startet `pip install` für deklarierte Abhängigkeiten über einen Subprozess
+- Geheimnisse: Dieselbe Datei legt jeden gespeicherten geheimen Schlüssel in den Geltungsbereich jeder Funktion, und `db/models.py` schreibt den Verschlüsselungsschlüssel in eine unverschlüsselte Datei `encryption_key.json`
+- Zugriff: Eine Suche in den Dashboard- und API-Modulen nach auth, login, token und password ergab keinen Treffer, und das README-Beispiel bindet den Server an 0.0.0.0
+- Die eigene [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) des Repositories, am 31. Januar 2026 hinzugefügt, kommt zu "NOT PRODUCTION READY" und bewertet Sicherheit mit 2/10, Tests mit 0/10 und insgesamt mit 3/10
+- Die README von BabyAGI 2o sagt, es installiere Abhängigkeiten und führe Code aus LLM-Ausgaben aus, und rät, es in einer sicheren Umgebung zu betreiben
+- Das sind Beobachtungen aus dem Lesen von Quellcode, kein Sicherheitsaudit.
+- Sie ein produktionsreifes oder aktiv unterstütztes Agenten-Framework brauchen — das README rät ausdrücklich vom Produktionseinsatz ab
+- Sie einen Weg über Ollama oder LM Studio brauchen — keine der READMEs erwähnt einen, und nur das archivierte Skript dokumentiert llama.cpp
+- BabyAGI teilt mit AutoGPT den viralen Ursprung von 2023, und sein Function-und-Graph-Ansatz lädt zum Vergleich mit neueren Orchestrierungs-Frameworks ein. Die Pflegeaktivität ist der schärfste Unterschied. Die Zellen der Spalte Pflegestatus zeigen den neuesten Release oder die letzte Code-Änderung, 
+- MIT (README; keine LICENSE-Datei)
+- Letzte Code-Änderung 11. Okt. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archiviert; letzter Push 29. Apr. 2025
+- Die umgebaute Codebasis dokumentiert nur einen OpenAI-API-Key, und ihre Function-Packs übergeben feste OpenAI-Modellnamen an litellm. Nur das archivierte Skript von 2023 dokumentiert einen lokalen Weg über llama.cpp, und PromptQuorum hat ihn nicht ausprobiert.
+- Fehler 4: Das falsche Repository für das Originalskript klonen
+- Die README von babyagi_archive weist an, [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) zu klonen — dort liegt inzwischen der functionz-Umbau. Klonen Sie [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), um den Loop von 2023 zu erhalten.
+- BabyAGI ist ein quelloffenes Projekt für autonome Agenten von Yohei Nakajima. Die Version von 2023 war ein Python-Skript, das Aufgaben erzeugte, priorisierte und mit einem LLM in einer Schleife ausführte; das Repository auf GitHub ist heute ein Umbau von 2024 namens functionz. PromptQuorum las beide
+- Ist „Baby AGI“ dasselbe wie BabyAGI?
+- Ja. „Baby AGI“ ist eine gängige Schreibweise für BabyAGI, das 2023 von Yohei Nakajima veröffentlichte Open-Source-Projekt für autonome Agenten. Der Name spielt auf AGI (allgemeine künstliche Intelligenz) an, doch [die Erklärung von IBM](https://www.ibm.com/think/topics/babyagi) hält fest, BabyAGI "i
+- Wofür wird BabyAGI genutzt?
+- Die README beschreibt das aktuelle Repository als experimentelles Framework für einen sich selbst aufbauenden autonomen Agenten. [Die Erklärung von IBM](https://www.ibm.com/think/topics/babyagi) nennt BabyAGI "educational sandbox" (eher eine Lern-Sandbox als eine produktionsreife Anwendung).
+- Ist BabyAGI eine allgemeine künstliche Intelligenz?
+- Nein. [Die Erklärung von IBM](https://www.ibm.com/think/topics/babyagi) hält fest, BabyAGI "is not an example of AGI"; es ist eine Aufgabenverwaltungs-Schleife auf Basis von LLM-Aufrufen.
+- Wie führe ich das ursprüngliche BabyAGI-Skript aus?
+- Das Repository babyagi_archive klonen, requirements.txt installieren, .env.example nach .env kopieren, OPENAI_API_KEY, OPENAI_API_MODEL und TABLE_NAME setzen und dann `python babyagi.py` starten, wie es die README beschreibt. PromptQuorum las diese Schritte am 22. Dezember 2026 und führte das Skript
+- Ist BabyAGI sicher ausführbar?
+- PromptQuorum fand beim Lesen des Quellcodes am 22. Dezember 2026, dass gespeicherter Funktionscode mit exec() ausgeführt wird und der Dashboard-Code keinen Login enthält; die Bereitschaftsanalyse des Repositories bewertet die Sicherheit mit 2/10. Führen Sie es nur in einer Wegwerf-Umgebung aus. Das 
+- Yohei Nakajima hat BabyAGI entwickelt und 2023 erstmals veröffentlicht; die README beschreibt ihn als jemanden, der allein abends und am Wochenende daran arbeitet.
+- Das Haupt-Repository (functionz-basiert) hat seit dem 11. Oktober 2024 keine Code-Änderung erhalten; sein letzter Commit am 31. Januar 2026 fügte eine Dokumentationsdatei hinzu, nach PromptQuorums Lesung vom 22. Dezember 2026 könnte es also nicht mehr gepflegt werden. Das ursprüngliche Aufgaben-Loop
+- Die README des Haupt-Repositories nennt MIT, und setup.py und PyPI-Metadaten führen einen MIT-Classifier, doch PromptQuorum fand am 22. Dezember 2026 keine LICENSE-Datei darin, und GitHub zeigt dafür keine Lizenz an. Das Archiv, BabyAGI 2o und BabyAGI 3 zeigen auf GitHub eine MIT-Lizenz.
+- Nur das archivierte Skript von 2023 dokumentiert einen lokalen Weg: Seine README sagt, es funktioniere mit Llama und seinen Varianten über llama.cpp. Die README des umgebauten Repositories dokumentiert nur einen OpenAI-API-Key und erwähnt Ollama nicht. PromptQuorum las beide READMEs am 22. Dezember 
+- Spätere, separate Experimente von Yohei Nakajima. BabyAGI 2o erkundet einen minimalen sich selbst erweiternden Agenten, der eigene Tools schreibt und registriert (letzter Push 19. Oktober 2024); BabyAGI 3 (Repository am 28. Januar 2026 angelegt, letzter Push 7. März 2026) wird als minimaler autonome
+- Die Software lässt sich unter den oben beschriebenen Lizenzbedingungen kostenlos herunterladen, und PromptQuorum fand auf den gelesenen Projektseiten keine kostenpflichtige Stufe, kein gehostetes Produkt und kein Affiliate-Programm. Der Betrieb mit einem OpenAI-API-Key verursacht OpenAI-Nutzungskost
+- PromptQuorum las am 22. Dezember 2026 ${st.de('babyagi')} GitHub-Sterne am Haupt-Repository, was seinen Einfluss als eines der frühesten viralen Projekte für autonome Agenten widerspiegelt. Prüfen Sie das Repository direkt für die aktuelle Zahl, da sich Sternezahlen laufend ändern.
+- Die README des Projekts sagt, es werde von einer Person "abends und am Wochenende" gepflegt und sei "nicht für den Produktionseinsatz gedacht"; die eigene CODE_READINESS_ANALYSIS.md des Repositories kommt zu "NOT PRODUCTION READY".
+- Beide entstanden 2023 als frühe virale Projekte für autonome Agenten. PromptQuorum las den neuesten GitHub-Release von AutoGPT mit Datum 21. Dezember 2026; BabyAGIs ursprüngliches Design wurde 2024 eingefroren, und sein aktives Repository wechselte zu einem kleineren, allein gepflegten Function-Fram
+- Das aktuelle, functionz-basierte Repository mit README und CODE_READINESS_ANALYSIS.md, gelesen am 22. Dezember 2026.
+- Der eingefrorene Snapshot des ursprünglichen Aufgaben-Loop-Skripts von September 2024 mit MIT-LICENSE-Datei; gelesen am 22. Dezember 2026.
+- Das Nebenprojekt-Repository BabyAGI 3 (angelegt am 28. Januar 2026); gelesen am 22. Dezember 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o auf GitHub
+- Das Nebenprojekt-Repository BabyAGI 2o; gelesen am 22. Dezember 2026.
+- https://pypi.org/project/babyagi/
+- Versionsverlauf und Paket-Metadaten (0.1.4, hochgeladen am 11. Oktober 2024); gelesen am 22. Dezember 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Erklärung zu Aufgaben-Loop, Pinecone und dem Umbau "BabyAGI 2" (englischsprachig); gelesen am 22. Dezember 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Dokumentationsseite von LiteLLM zu BabyAGI; gelesen am 22. Dezember 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT auf GitHub
+- Lizenzdateien und neuester Release (21. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI auf GitHub
+- MIT-Lizenz und neuester Release (19. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph auf GitHub
+- MIT-Lizenz und neuester Release (22. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow auf GitHub
+- MIT-Lizenz und neuester Release (15. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT auf GitHub
+- Archiviertes Repository, GPL-3.0, letzter Push 29. April 2025; gelesen am 22. Dezember 2026.
+- [Hermes Agent Review: Selbst gehosteter KI-Agent](/de/power-local-llm/hermes-agent-review) — PromptQuorums Rezension eines selbst gehosteten autonomen Agenten mit persistentem Gedächtnis und Skill-Loop, für Leser, die eine Alternative zu BabyAGIs historischer Architektur suchen.
+- [Langflow: Visueller LangChain-Builder unter IBM, MIT-Lizenz](/de/power-local-llm/langflow-visual-ai-orchestration-review) — ein visueller Agenten-/RAG-Builder zum Vergleich.
+- Qu\'est-ce que BabyAGI ? Avis, licence et LLM locaux
+- BabyAGI a rendu l\'expression « agent IA autonome » populaire en 2023 — un petit script Python qui créait sa propre liste de tâches, la traitait, puis générait de nouvelles tâches à partir des résultats. Le projet que vous installez aujourd\'hui n\'est plus ce script. Son créateur, Yohei Nakajima, l
+- Qu\'est-ce que BabyAGI ? PromptQuorum a lu son GitHub : dernier code le 11 oct. 2024, MIT selon le README (sans LICENSE), llama.cpp seul dans l\'archive.
+- BabyAGI est le projet open source d\'agent autonome de Yohei Nakajima (2023). PromptQuorum a lu son dépôt GitHub le 22 décembre 2026 : dernière modification du code le 11 octobre 2024, README indiquant MIT, script de boucle de tâches de 2023 dans une archive séparée.
+- PromptQuorum a lu le dépôt principal de BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) le 22 décembre 2026. C\'est une reconstruction de 2024 autour d\'un framework de gestion de fonctions nommé functionz, maintenue par une seule personne, Yohei Nakajima. Sa d
+- Dépôt principal actuel : ${st.fr('babyagi')} étoiles GitHub ; le README indique MIT, mais PromptQuorum n'a trouvé aucun fichier LICENSE dans le dépôt le 22 décembre 2026 et GitHub n'affiche aucune licence ; reconstruit en 2024 autour du framework functionz
+- Script viral original : figé depuis septembre 2024 dans le dépôt babyagi_archive, qui contient un fichier LICENSE MIT ; aucun développement ultérieur
+- Modèles locaux : le README du script archivé documente llama.cpp (Llama, Alpaca, Vicuna, GPT4All) ; celui du dépôt reconstruit ne documente qu\'une clé API OpenAI
+- PromptQuorum n\'a trouvé ni produit payant ni programme d\'affiliation sur les pages du projet qu\'elle a lues
+- Versions : PyPI liste 0.1.4 (mise en ligne le 11 octobre 2024) ; le dépôt n\'a aucune release GitHub et un seul tag, v0.1.0, daté du 23 avril 2023
+- Sécurité : le code source appelle exec() sur le code de fonction stocké, PromptQuorum n\'a trouvé aucun code de connexion pour le tableau de bord, et l\'analyse de maturité du dépôt note la sécurité 2/10
+- BabyAGI est un projet open source d\'agent autonome créé par Yohei Nakajima en 2023 ; son README indique la licence MIT, le script viral original de boucle de tâches est figé dans un dépôt d\'archive, et le dépôt principal est une reconstruction de 2024 autour d\'un autre framework nommé functionz.
+- Le BabyAGI dont tout le monde se souvient — un script qui créait sa propre liste de tâches et la traitait — existe toujours dans une archive, mais ce n\'est pas ce que vous installez aujourd\'hui. Le dépôt actuel est un framework plus petit, maintenu par une seule personne, pour des fonctions qu\'un
+- MIT selon le README du dépôt principal, qui n\'a pas de fichier LICENSE ; l\'archive, BabyAGI 2o et BabyAGI 3 affichent une licence MIT sur GitHub (lu le 22 décembre 2026)
+- Modèles locaux : seul le README du script archivé documente une voie (llama.cpp) ; le dépôt principal ne documente qu\'une clé API OpenAI
+- PromptQuorum n\'a trouvé ni produit commercial, ni offre payante, ni programme d\'affiliation sur les pages du projet qu\'elle a lues
+- Sécurité : le framework exécute le code de fonction stocké avec exec(), et PromptQuorum n\'a trouvé aucune connexion dans le code du tableau de bord
+- Aucune mise à jour depuis le 31 janvier 2026 — 325 jours avant la lecture du dépôt par PromptQuorum le 22 décembre 2026 — et cette mise à jour n\'a ajouté qu\'un fichier de documentation ; la dernière modification de code date du 11 octobre 2024. Le projet peut ne plus être maintenu, n\'a aucune rel
+- Ce script original n\'est plus la base de code active. Son propre README l\'indique clairement : « This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot). » Le dépôt [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contient aujourd\
+- Dernière modification du code
+- Commit « upgraded default model to 4o-mini » ; PyPI liste 0.1.4 le même jour
+- Ajoute [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), documentation seule ; elle juge le code « NOT PRODUCTION READY »
+- PromptQuorum a lu les dépôts GitHub, la page PyPI et les fichiers du projet le 22 décembre 2026. PromptQuorum n\'a ni installé ni exécuté BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) est un framework open source en Python pour construire des agents IA autonomes. Son README indique la licence MIT, mais PromptQuorum n\'a trouvé aucun fichier LICENSE dans le dépôt le 22 décembre 2026. Sa forme ac
+- Installable via `pip install babyagi` (PyPI liste 0.1.4, mise en ligne le 11 octobre 2024 ; ses métadonnées indiquent Python 3.6 ou plus récent, alors que pyproject.toml indique 3.10 ou plus récent, en dessous de 3.12)
+- Dépendances listées dans requirements.txt : Flask, SQLAlchemy (en dessous de 2.0), cryptography, scikit-learn, litellm et openai
+- Une boucle à objectif unique : un appel LLM générait une liste de tâches vers un but, un autre les réordonnait par priorité, un troisième exécutait la tâche prioritaire via l\'API OpenAI, et le résultat était stocké dans une base vectorielle pour que la génération de tâches suivante puisse s\'y réfé
+- Au lieu d\'une boucle de tâches fixe, le package babyagi actuel permet d\'enregistrer des fonctions Python arbitraires, de suivre leurs dépendances et de les exécuter depuis un tableau de bord ou par programmation. Il fournit des fonctions expérimentales « self-build » qui utilisent un LLM pour écri
+- Comment fonctionne le script BabyAGI original, et comment l\'exécuter ?
+- **Le script original tourne en une boucle sans fin : prendre la première tâche d\'une liste, l\'exécuter avec un LLM, stocker le résultat, en tirer de nouvelles tâches et réordonner la liste.** PromptQuorum a lu le README du [dépôt babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), 
+- Boucle : prendre la première tâche, l\'envoyer à un agent d\'exécution (API OpenAI par défaut), enrichir et stocker le résultat dans une base vectorielle, puis créer de nouvelles tâches et réordonner la liste
+- Modèles : le README indique qu\'il fonctionne avec « all OpenAI models, as well as Llama and its variations through Llama.cpp » (tous les modèles OpenAI, ainsi que Llama et ses variantes via llama.cpp) ; le modèle par défaut est gpt-3.5-turbo
+- Exécution : cloner [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (la commande de clonage de son README pointe vers le dépôt babyagi reconstruit, qui contient un autre code), installer requirements.txt, copier .env.example vers .env, définir OPENAI_API_KEY, OPENAI_API_MODEL et T
+- Coût : le README avertit qu\'une exécution continue du script peut entraîner une forte consommation d\'API
+- PromptQuorum a lu ces étapes dans le README et n\'a pas exécuté le script.
+- **Seul le script archivé de 2023 documente une voie vers les modèles locaux ; le dépôt BabyAGI reconstruit ne documente qu\'une clé API OpenAI.** PromptQuorum a lu les deux README le 22 décembre 2026 et n\'a exécuté aucune des deux versions.
+- Le README du script archivé indique qu\'il fonctionne avec Llama et ses variantes via llama.cpp ; sa mise en place demande le package llama-cpp, vos propres poids de modèle, `LLAMA_MODEL_PATH` et `LLM_MODEL=llama` (ou l\'option `-l`) dans le fichier de paramètres
+- Le dépôt reconstruit basé sur functionz stocke les identifiants via `babyagi.add_key_wrapper(\'openai_api_key\', ...)` ; son README ne mentionne ni Ollama, ni LM Studio, ni un autre serveur local, et les packs de fonctions livrés transmettent des noms de modèle fixes (gpt-4o, gpt-4o-mini, gpt-3.5-tu
+- [La documentation de LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) décrit BabyAGI comme dépendant de litellm pour exécuter des boucles d\'agent sur différents fournisseurs de LLM ; PromptQuorum n\'a trouvé aucun réglage BabyAGI documenté pour orienter les packs vers un serveur local
+- BabyAGI 2o, un dépôt séparé, indique dans son README un paramètre `LITELLM_MODEL` et « any other models supported by litellm that support tool calling » (d\'autres modèles pris en charge par litellm avec appel d\'outils) ; son dernier push date du 19 octobre 2024
+- C\'est une lacune pour les lecteurs de ce site : contrairement aux harnais d\'appel d\'outils comme [Cline ou Continue.dev évalués pour un usage d\'agent local](/fr/power-local-llm/autonomous-local-agents-actually-work), seul le script BabyAGI archivé documente une voie vers un modèle auto-hébergé, 
+- Si l\'objectif est de faire tourner une boucle d\'agent autonome entièrement sur du matériel local, le script archivé est la seule version de BabyAGI dont le README documente une voie locale (llama.cpp), et c\'est un instantané de 2023 ; considérez BabyAGI surtout comme une référence historique et u
+- Installer le package : `pip install babyagi`. PyPI liste la version 0.1.4, mise en ligne le 11 octobre 2024.
+- Créer un script minimal qui lance le tableau de bord : `import babyagi`, puis `app = babyagi.create_app(\'/dashboard\')` et `app.run(host=\'0.0.0.0\', port=8080)`. Lier le serveur à 0.0.0.0 rend le tableau de bord accessible depuis d\'autres appareils du réseau ; 127.0.0.1 le garde sur votre propre 
+- Le README documente une clé API OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), et les packs de fonctions lus par PromptQuorum transmettent des noms de modèle OpenAI fixes à litellm (gpt-4o, gpt-4o-mini ; un plugin utilise gpt-3.5-turbo). PromptQuorum n\'a pas exécuté BabyAGI et n\'a donc pas e
+- Le pyproject.toml du projet indique Python 3.10 ou plus récent, en dessous de 3.12, avec Flask et quelques packages de support ; les métadonnées PyPI de la 0.1.4 indiquent Python 3.6 ou plus récent, les deux indications divergent donc (lu le 22 décembre 2026).
+- BabyAGI est-il sûr à exécuter ? Ce que montre le code source
+- **BabyAGI exécute du code de fonction stocké et PromptQuorum n\'a trouvé aucune connexion dans le code de son tableau de bord ; ne l\'exécutez donc que sur une machine ou dans un conteneur que vous pouvez jeter.** PromptQuorum a lu le code source du dépôt et son propre CODE_READINESS_ANALYSIS.md le 
+- Exécution de code : `functionz/core/execution.py` appelle `exec()` de Python sur le code stocké de chaque fonction et lance `pip install` pour les dépendances déclarées via un sous-processus
+- Secrets : le même fichier injecte chaque clé secrète stockée dans la portée de chaque fonction, et `db/models.py` écrit la clé de chiffrement dans un fichier `encryption_key.json` en clair
+- Accès : une recherche de auth, login, token et password dans les modules du tableau de bord et de l\'API n\'a donné aucun résultat, et l\'exemple du README lie le serveur à 0.0.0.0
+- Le [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) du dépôt, ajouté le 31 janvier 2026, conclut « NOT PRODUCTION READY » et note la sécurité 2/10, les tests 0/10 et l\'ensemble 3/10
+- Le README de BabyAGI 2o indique qu\'il installe des dépendances et exécute du code issu de la sortie du LLM, et recommande de l\'exécuter dans un environnement sûr
+- Ce sont des observations issues de la lecture du code source, pas un audit de sécurité.
+- Vous avez besoin d\'une voie vers Ollama ou LM Studio — aucun des README n\'en mentionne, et seul le script archivé documente llama.cpp
+- BabyAGI partage avec AutoGPT son origine virale de 2023, et son approche fonction-et-graphe invite à la comparaison avec des frameworks d\'orchestration plus récents. L\'activité de maintenance est la différence la plus nette. Les cellules de la colonne Maintenance indiquent la dernière release ou l
+- MIT (README ; pas de fichier LICENSE)
+- Dernier code : 11 oct. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archivé ; dernier push 29 avr. 2025
+- La base de code reconstruite ne documente qu\'une clé API OpenAI, et ses packs de fonctions transmettent des noms de modèle OpenAI fixes à litellm. Seul le script archivé de 2023 documente une voie locale, via llama.cpp, et PromptQuorum ne l\'a pas essayée.
+- Erreur 4 : cloner le mauvais dépôt pour le script original
+- Le README de babyagi_archive indique de cloner [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), qui contient désormais la reconstruction functionz. Clonez [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) pour obtenir la boucle de 2023.
+- BabyAGI est un projet open source d\'agent autonome créé par Yohei Nakajima. La version de 2023 était un script Python qui créait des tâches, les priorisait et les exécutait avec un LLM en boucle ; le dépôt GitHub actuel est une reconstruction de 2024 nommée functionz. PromptQuorum a lu les deux dép
+- « Baby AGI » est-il la même chose que BabyAGI ?
+- Oui. « Baby AGI » est une graphie courante de BabyAGI, le projet open source d\'agent autonome publié par Yohei Nakajima en 2023. Le nom évoque l\'AGI (intelligence artificielle générale), mais [l\'explication d\'IBM](https://www.ibm.com/think/topics/babyagi) indique que BabyAGI « is not an example 
+- Le README décrit le dépôt actuel comme un framework expérimental pour un agent autonome qui se construit lui-même. [L\'explication d\'IBM](https://www.ibm.com/think/topics/babyagi) qualifie BabyAGI de « educational sandbox » (plutôt un bac à sable pédagogique qu\'une application de production).
+- BabyAGI est-il une intelligence artificielle générale ?
+- Non. [L\'explication d\'IBM](https://www.ibm.com/think/topics/babyagi) indique que BabyAGI « is not an example of AGI » ; c\'est une boucle de gestion de tâches fondée sur des appels à un LLM.
+- Comment exécuter le script BabyAGI original ?
+- Cloner le dépôt babyagi_archive, installer requirements.txt, copier .env.example vers .env, définir OPENAI_API_KEY, OPENAI_API_MODEL et TABLE_NAME, puis lancer `python babyagi.py`, comme le décrit son README. PromptQuorum a lu ces étapes le 22 décembre 2026 et n\'a pas exécuté le script.
+- BabyAGI est-il sûr à exécuter ?
+- En lisant le code source le 22 décembre 2026, PromptQuorum a constaté que le code de fonction stocké est exécuté avec exec() et que le code du tableau de bord ne contient aucune connexion ; l\'analyse de maturité du dépôt note la sécurité 2/10. Ne l\'exécutez que dans un environnement jetable. Ce n\
+- Yohei Nakajima a créé BabyAGI et l\'a publié pour la première fois en 2023 ; le README le décrit comme travaillant seul, le soir et le week-end.
+- Le dépôt principal (basé sur functionz) n\'a reçu aucune modification de code depuis le 11 octobre 2024 ; son dernier commit, du 31 janvier 2026, a ajouté un fichier de documentation, il peut donc ne plus être maintenu d\'après la lecture de PromptQuorum du 22 décembre 2026. Le script original de bo
+- Le README du dépôt principal indique MIT, et son setup.py et ses métadonnées PyPI listent un classifieur MIT, mais PromptQuorum n\'y a trouvé aucun fichier LICENSE le 22 décembre 2026 et GitHub n\'affiche aucune licence pour lui. L\'archive, BabyAGI 2o et BabyAGI 3 affichent une licence MIT sur GitH
+- Seul le script archivé de 2023 documente une voie locale : son README indique qu\'il fonctionne avec Llama et ses variantes via llama.cpp. Le README du dépôt reconstruit ne documente qu\'une clé API OpenAI et ne mentionne pas Ollama. PromptQuorum a lu les deux README le 22 décembre 2026 et n\'a exéc
+- Des expériences ultérieures et distinctes de Yohei Nakajima. BabyAGI 2o explore un agent auto-constructeur minimal qui écrit et enregistre ses propres outils (dernier push le 19 octobre 2024) ; BabyAGI 3 (dépôt créé le 28 janvier 2026, dernier push le 7 mars 2026) est décrit comme un assistant auton
+- Le logiciel peut être téléchargé gratuitement selon les conditions de licence décrites ci-dessus, et PromptQuorum n\'a trouvé ni offre payante, ni produit hébergé, ni programme d\'affiliation sur les pages du projet qu\'elle a lues. L\'exécuter avec une clé API OpenAI entraîne des frais d\'utilisati
+- PromptQuorum a lu ${st.fr('babyagi')} étoiles GitHub sur le dépôt principal le 22 décembre 2026, ce qui reflète son influence en tant que l'un des tout premiers projets viraux d'agent autonome. Consultez directement le dépôt pour le nombre actuel, car le total d'étoiles évolue en continu.
+- Le README du projet indique qu\'il est maintenu par une seule personne « le soir et le week-end » et qu\'il n\'est « pas destiné à un usage en production » ; le CODE_READINESS_ANALYSIS.md du dépôt conclut « NOT PRODUCTION READY ».
+- Les deux sont apparus en 2023 comme de premiers projets viraux d\'agent autonome. PromptQuorum a lu la dernière release GitHub d\'AutoGPT datée du 21 décembre 2026 ; la conception originale de BabyAGI a été figée en 2024 et son dépôt actif s\'est tourné vers un framework de fonctions plus petit, mai
+- Le dépôt actuel basé sur functionz, son README et CODE_READINESS_ANALYSIS.md, lus le 22 décembre 2026.
+- L\'instantané figé de septembre 2024 du script original de boucle de tâches, avec son fichier LICENSE MIT ; lu le 22 décembre 2026.
+- Le dépôt du projet annexe BabyAGI 3 (créé le 28 janvier 2026) ; lu le 22 décembre 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o sur GitHub
+- Le dépôt du projet annexe BabyAGI 2o ; lu le 22 décembre 2026.
+- https://pypi.org/project/babyagi/
+- Historique des versions et métadonnées du package (0.1.4, mise en ligne le 11 octobre 2024) ; lu le 22 décembre 2026.
+- https://www.ibm.com/think/topics/babyagi
+- IBM : qu\'est-ce que BabyAGI ?
+- Explication sur la boucle de tâches, Pinecone et la reconstruction « BabyAGI 2 » (en anglais) ; lu le 22 décembre 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Page de documentation de LiteLLM sur BabyAGI ; lue le 22 décembre 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT sur GitHub
+- Fichiers de licence et dernière release (21 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI sur GitHub
+- Licence MIT et dernière release (19 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph sur GitHub
+- Licence MIT et dernière release (22 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow sur GitHub
+- Licence MIT et dernière release (15 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT sur GitHub
+- Dépôt archivé, GPL-3.0, dernier push le 29 avril 2025 ; lu le 22 décembre 2026.
+- [Hermes Agent : agent IA auto-hébergé](/fr/power-local-llm/hermes-agent-review) — l\'avis de PromptQuorum sur un agent autonome auto-hébergé avec mémoire persistante et boucle de compétences, pour les lecteurs qui cherchent une alternative à l\'architecture historique de BabyAGI.
+- [Langflow : guide du constructeur visuel LangChain racheté par IBM](/fr/power-local-llm/langflow-visual-ai-orchestration-review) — un constructeur visuel d\'agents/RAG pour comparaison.
+- BabyAGIとは？概要・ライセンス・ローカルLLM
+- BabyAGIは2023年に「自律型AIエージェント」という言葉を広めたプロジェクトだ——自分でタスクリストを作り、それをこなし、結果から新しいタスクを生成する小さなPythonスクリプトだった。今日インストールできるプロジェクトは、もうそのスクリプトではない。開発者のYohei Nakajima氏は異なるアーキテクチャに作り替え、元のコードは別のアーカイブリポジトリに凍結保存されている。PromptQuorumは2026年12月22日にGitHubリポジトリ、PyPIのページ、プロジェクトのファイルを読み取ったが、BabyAGIは実行していない。
+- BabyAGIとは？PromptQuorumがGitHubリポジトリを読み取り：最終コード変更は2024年10月11日、READMEはMIT表記でLICENSEファイルなし、llama.cppはアーカイブのみ。
+- BabyAGIはYohei Nakajima氏による2023年の自律エージェントのオープンソースプロジェクトだ。PromptQuorumが2026年12月22日にGitHubリポジトリを読み取ったところ、最後のコード変更は2024年10月11日、READMEはMITと記載し、2023年のタスクループスクリプトは別のアーカイブにある。
+- PromptQuorumは2026年12月22日にBabyAGIのメインリポジトリ（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）を読み取った。functionzという関数管理フレームワークを中心とした2024年の作り替え版で、Yohei Nakajima氏が単独でメンテナンスしている。最後のコード変更は2024年10月11日で、2026年1月31日の最新プッシュはドキュメントファイルの追加のみのため、メンテナンスが止まっている可能性がある。BabyAGIを有名にした2023年のタスクル
+- 現在のメインリポジトリ：GitHubスター${st.ja('babyagi')}。READMEはMITと記載するが、PromptQuorumは2026年12月22日にリポジトリ内でLICENSEファイルを見つけられず、GitHubもライセンスを表示していない。2024年にfunctionzフレームワークへ作り替え
+- 元のバイラルスクリプト：2024年9月以降babyagi_archiveリポジトリで凍結。MITのLICENSEファイルあり、以後の開発なし
+- ローカルモデル：アーカイブされたスクリプトのREADMEにはllama.cpp（Llama、Alpaca、Vicuna、GPT4All）の記載があり、作り替え後のリポジトリのREADMEにあるのはOpenAI APIキーのみ
+- PromptQuorumが読み取ったプロジェクトのページには、有料製品もアフィリエイトプログラムも見当たらなかった
+- リリース：PyPIは0.1.4（2024年10月11日アップロード）を掲載。リポジトリにGitHubリリースはなく、タグはv0.1.0（2023年4月23日付）のみ
+- セキュリティ：ソースコードは保存された関数コードにexec()を使い、PromptQuorumはダッシュボードのログインコードを見つけられず、リポジトリ自身の準備状況分析はセキュリティを2/10と評価している
+- BabyAGIはYohei Nakajima氏が2023年に開発したオープンソースの自律エージェントプロジェクトで、READMEはMITライセンスと記載している。バイラルとなった元のタスクループスクリプトはアーカイブリポジトリに凍結され、メインリポジトリはfunctionzという別のフレームワークを中心とした2024年の作り替え版だ。
+- 誰もが覚えているBabyAGI——自分でToDoリストを作ってこなすスクリプト——はアーカイブに残っているが、今日インストールするものではない。現在のリポジトリは、AIが登録して呼び出せる関数のための、より小さく単独でメンテナンスされるフレームワークで、READMEに記載があるのはOpenAI APIキーのみ。一方、アーカイブされたスクリプトにはローカルモデル向けのllama.cppの手順がある。
+- メインリポジトリのREADMEはMITと記載しているが、LICENSEファイルはない。アーカイブ、BabyAGI 2o、BabyAGI 3はGitHub上でMITライセンスと表示される（2026年12月22日に読み取り）
+- ローカルモデル：アーカイブされたスクリプトのREADMEだけがllama.cppという手順を記載している。メインリポジトリに記載があるのはOpenAI APIキーのみ
+- PromptQuorumが読み取ったプロジェクトのページには、商用製品も有料プランもアフィリエイトプログラムも見当たらなかった
+- セキュリティ：フレームワークは保存された関数コードをexec()で実行し、PromptQuorumはダッシュボードのコードにログインを見つけられなかった
+- 2026年1月31日以降更新なし——PromptQuorumが2026年12月22日にリポジトリを読み取った時点で325日前——で、その更新もドキュメントファイルの追加だけだった。最後のコード変更は2024年10月11日。メンテナンスが止まっている可能性があり、公開されたGitHubリリースはなく、READMEも実験的と述べている。頼る前にリポジトリを確認してほしい。
+- コミット「upgraded default model to 4o-mini」。同日にPyPIが0.1.4を掲載
+- [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)を追加（ドキュメントのみ）。コードを「NOT PRODUCTION READY」と評価
+- PromptQuorumは2026年12月22日にGitHubリポジトリ、PyPIのページ、プロジェクトのファイルを読み取った。PromptQuorumはBabyAGIをインストールも実行もしていない。
+- BabyAGI（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）は、自律型AIエージェントを構築するためのオープンソースのPythonベースのフレームワークだ。READMEはMITライセンスで公開されていると記載しているが、PromptQuorumは2026年12月22日にリポジトリ内でLICENSEファイルを見つけられなかった。現在の形はfunctionzを中心としている——メタデータ（依存関係、必要なAPIキー、説明）付きでPython関数を登録し、実行し、結果をローカルのWebダッシ
+- `pip install babyagi`でインストール可能（PyPIは0.1.4を掲載、アップロードは2024年10月11日。メタデータはPython 3.6以上、pyproject.tomlは3.10以上3.12未満と記載）
+- requirements.txtに記載の依存パッケージ：Flask、SQLAlchemy（2.0未満）、cryptography、scikit-learn、litellm、openai
+- 単一目的のループ：1回目のLLM呼び出しが目標に向けたタスクリストを生成し、2回目が優先度で並べ替え、3回目がOpenAI APIで先頭のタスクを実行し、結果はベクトルデータベースに保存されて以降のタスク生成から参照できた。パッケージではなく単体のスクリプトとして動いた。アーカイブのREADMEはデフォルトモデルをgpt-3.5-turbo、デフォルトのベクトルデータベースをローカルのChromaとし、WeaviateとPineconeは任意とする。[IBMの解説](https://www.ibm.com/think/topics/babyagi)は2023年3月版についてPineconeを挙
+- 固定されたタスクループの代わりに、現在のbabyagiパッケージでは任意のPython関数を登録し、依存関係を追跡し、ダッシュボードまたはプログラム経由で実行できる。記述されたタスクに応じてLLMで新しい関数を書く「self-build」下書き機能を備えるが、READMEはこれらを実験的とし、生成されたコードは「改善が必要な場合がある」と警告している。IBMの解説はこの作り替えを「BabyAGI 2」と呼んでいる。
+- 元のBabyAGIスクリプトはどう動き、どう実行するのか？
+- **元のスクリプトは1つの終わりのないループを回す：リストの先頭のタスクを取り、LLMで実行し、結果を保存し、そこから新しいタスクを作ってリストを並べ替える。** PromptQuorumは2026年12月22日に、2024年9月のスナップショットである[babyagi_archiveリポジトリ](https://github.com/yoheinakajima/babyagi_archive)のREADMEを読み取った。以下はそれに沿っている。
+- ループ：先頭のタスクを取り出し、実行エージェント（デフォルトはOpenAI API）に渡し、結果を補強してベクトルデータベースに保存し、新しいタスクを作ってリストの優先順位を付け直す
+- モデル：READMEによれば「all OpenAI models, as well as Llama and its variations through Llama.cpp」（すべてのOpenAIモデルと、llama.cpp経由のLlamaおよびその派生）で動く。デフォルトモデルはgpt-3.5-turbo
+- 実行：[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)をクローンする（そのREADMEのクローンコマンドは、別のコードを持つ作り替え後のbabyagiリポジトリを指している）。requirements.txtをインストールし、.env.exampleを.envにコピーし、OPENAI_API_KEY、OPENAI_API_MODEL、TABLE_NAMEを設定して、`python babyagi.py`または`docker-compose up`で起動する
+- コスト：READMEは、スクリプトを継続的に実行するとAPI使用量が高くなる可能性があると警告している
+- PromptQuorumはこれらの手順をREADMEで読み取っただけで、スクリプトは実行していない。
+- **ローカルモデルへの手順を記載しているのはアーカイブされた2023年のスクリプトだけで、作り替え後のBabyAGIリポジトリに記載があるのはOpenAI APIキーのみだ。** PromptQuorumは2026年12月22日に両方のREADMEを読み取り、どちらのバージョンも実行していない。
+- アーカイブされたスクリプトのREADMEは、llama.cpp経由でLlamaとその派生で動くと述べている。セットアップにはllama-cppパッケージ、自分のモデルの重み、設定ファイルの`LLAMA_MODEL_PATH`と`LLM_MODEL=llama`（または`-l`オプション）が必要
+- 作り替え後のfunctionzリポジトリは`babyagi.add_key_wrapper(\'openai_api_key\', ...)`で認証情報を保存する。READMEにはOllama、LM Studio、その他のローカルサーバーへの言及がなく、同梱の関数パックは固定のモデル名（gpt-4o、gpt-4o-mini、gpt-3.5-turbo）をlitellmライブラリに渡している
+- [LiteLLMのドキュメント](https://docs.litellm.ai/docs/projects/babyagi)は、BabyAGIが複数のLLMプロバイダーにまたがってエージェントループを実行するためにlitellmに依存していると説明している。PromptQuorumは、パックをローカルサーバーに向けるBabyAGIの設定の記載を見つけられなかった
+- 別リポジトリのBabyAGI 2oは、READMEに`LITELLM_MODEL`設定と「any other models supported by litellm that support tool calling」（ツール呼び出しに対応するlitellm対応の他のモデル）を記載している。最後のプッシュは2024年10月19日
+- これは本サイトの読者にとっての空白だ：[ローカルエージェント用に評価したClineやContinue.dev](/ja/power-local-llm/autonomous-local-agents-actually-work)のようなツール呼び出しハーネスと違い、セルフホストモデルへの手順を記載しているのはアーカイブされたBabyAGIスクリプトだけで、PromptQuorumはそれを試していない
+- ローカルハードウェア上で自律エージェントループを完結させたいなら、READMEがローカルの手順（llama.cpp）を記載しているBabyAGIはアーカイブされたスクリプトだけで、それも2023年のスナップショットだ。BabyAGIは主に歴史的な参考資料と小さな関数フレームワークとして扱ってほしい。
+- パッケージをインストールする：`pip install babyagi`。PyPIはバージョン0.1.4（2024年10月11日アップロード）を掲載している。
+- ダッシュボードを起動する最小限のスクリプトを作成する：`import babyagi`のあと、`app = babyagi.create_app(\'/dashboard\')`と`app.run(host=\'0.0.0.0\', port=8080)`。0.0.0.0にバインドするとダッシュボードはネットワーク上の他の端末から到達できる。自分のマシンだけにとどめるなら127.0.0.1を使う。
+- BabyAGIを使うにはOpenAI APIキーが必要か？
+- READMEはOpenAI APIキー（`add_key_wrapper(\'openai_api_key\', ...)`）を記載しており、PromptQuorumが読み取った関数パックは固定のOpenAIモデル名（gpt-4o、gpt-4o-mini。1つのプラグインはgpt-3.5-turbo）をlitellmに渡している。PromptQuorumはBabyAGIを実行していないため、他のプロバイダーは試していない。
+- BabyAGIに必要なPythonのバージョンは？
+- プロジェクトのpyproject.tomlはPython 3.10以上3.12未満を指定し、Flaskといくつかの補助パッケージを挙げている。0.1.4のPyPIメタデータはPython 3.6以上と記載しており、両者は食い違っている（2026年12月22日に読み取り）。
+- BabyAGIは安全に実行できるか？ソースコードから分かること
+- **BabyAGIは保存された関数コードを実行し、PromptQuorumはそのダッシュボードのコードにログインを見つけられなかったため、使い捨てにできるマシンかコンテナでのみ実行したい。** PromptQuorumは2026年12月22日にリポジトリのソースコードとその自身のCODE_READINESS_ANALYSIS.mdを読み取った。ソフトウェアの実行や攻撃は行っていない。
+- コード実行：`functionz/core/execution.py`は各関数の保存コードにPythonの`exec()`を使い、宣言された依存関係のために子プロセスで`pip install`を実行する
+- シークレット：同じファイルが保存されたすべてのシークレットキーを各関数のスコープに注入し、`db/models.py`は暗号化キーを平文の`encryption_key.json`に書き込む
+- アクセス：ダッシュボードとAPIのモジュールでauth、login、token、passwordを検索したが一致はなく、READMEの例はサーバーを0.0.0.0にバインドしている
+- リポジトリ自身の[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)（2026年1月31日追加）は「NOT PRODUCTION READY」と結論づけ、セキュリティ2/10、テスト0/10、総合3/10と評価している
+- BabyAGI 2oのREADMEは、依存関係をインストールしLLMの出力に含まれるコードを実行すると述べ、安全な環境での実行を勧めている
+- これはソースコードを読んだうえでの所見であり、セキュリティ監査ではない。
+- OllamaやLM Studio経由の手順が必要な場合——どちらのREADMEにも記載がなく、llama.cppを記載しているのはアーカイブされたスクリプトだけ
+- BabyAGIはAutoGPTと2023年のバイラルな出自を共有しており、その関数とグラフのアプローチはより新しいオーケストレーションフレームワークとの比較を招く。メンテナンス活動が最も明確な違いだ。メンテナンス列の各セルは、PromptQuorumが2026年12月22日にGitHubで読み取った最新リリースまたは最後のコード変更を示す。
+- MIT（README記載、LICENSEファイルなし）
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- アーカイブ済み、最終プッシュ 2025年4月29日
+- BabyAGIを有名にしたタスク作成・優先順位付け・実行ループは、babyagi_archiveリポジトリに凍結されたスナップショットとしてのみ保存されている。アクティブなbabyagiリポジトリは、2024年以降、関数登録に基づく別のプロジェクトになっている。PromptQuorumが2026年12月22日に読み取った日本語の解説（[WEEL](https://weel.co.jp/media/tech/babyagi-autogpt-comparison/)や[Kanaries](https://docs.kanaries.net/ja/articles/babyagi-chatgpt)な
+- 作り替え後のコードベースが記載しているのはOpenAI APIキーのみで、その関数パックは固定のOpenAIモデル名をlitellmに渡している。ローカルの手順をllama.cpp経由で記載しているのはアーカイブされた2023年のスクリプトだけで、PromptQuorumはそれを試していない。
+- 間違い4：元のスクリプトのために誤ったリポジトリをクローンする
+- babyagi_archiveのREADMEは[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)をクローンするよう案内しているが、そこには今はfunctionzの作り替え版がある。2023年のループが欲しい場合は[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)をクローンする。
+- BabyAGIはYohei Nakajima氏による自律エージェントのオープンソースプロジェクトだ。2023年版はタスクを作成し、優先順位を付け、LLMで実行するループを回すPythonスクリプトだった。現在GitHubにあるリポジトリはfunctionzという2024年の作り替え版だ。PromptQuorumは2026年12月22日に両方のリポジトリを読み取った。
+- はい。「Baby AGI」はBabyAGIの一般的な表記で、Yohei Nakajima氏が2023年に公開したオープンソースの自律エージェントプロジェクトを指す。名前はAGI（汎用人工知能）にちなむが、[IBMの解説](https://www.ibm.com/think/topics/babyagi)は、BabyAGIは「is not an example of AGI」と述べている。
+- READMEは現在のリポジトリを、自己構築型の自律エージェントのための実験的フレームワークと説明している。[IBMの解説](https://www.ibm.com/think/topics/babyagi)はBabyAGIを「educational sandbox」（本番向けアプリケーションというより学習用のサンドボックス）と呼んでいる。
+- いいえ。[IBMの解説](https://www.ibm.com/think/topics/babyagi)は、BabyAGIは「is not an example of AGI」と述べている。LLM呼び出しに基づくタスク管理のループだ。
+- babyagi_archiveリポジトリをクローンし、requirements.txtをインストールし、.env.exampleを.envにコピーし、OPENAI_API_KEY、OPENAI_API_MODEL、TABLE_NAMEを設定して、READMEのとおり`python babyagi.py`を実行する。PromptQuorumは2026年12月22日にこれらの手順を読み取っただけで、スクリプトは実行していない。
+- PromptQuorumが2026年12月22日にソースコードを読み取ったところ、保存された関数コードはexec()で実行され、ダッシュボードのコードにログインは見当たらなかった。リポジトリ自身の準備状況分析はセキュリティを2/10と評価している。使い捨ての環境でのみ実行してほしい。これはセキュリティ監査ではない。
+- Yohei Nakajima氏がBabyAGIを作り、2023年に初めて公開した。READMEは、同氏が夜間と週末に単独で取り組んでいると述べている。
+- メインリポジトリ（functionzベース）は2024年10月11日以降コードの変更がなく、2026年1月31日の最新コミットはドキュメントファイルの追加だった。PromptQuorumが2026年12月22日に読み取った限り、メンテナンスが止まっている可能性がある。2023年の元のタスクループスクリプトは凍結されており、2024年9月にbabyagi_archiveリポジトリへ移されて以降更新されていない。
+- メインリポジトリのREADMEはMITと記載し、setup.pyとPyPIのメタデータもMITのclassifierを挙げているが、PromptQuorumは2026年12月22日にLICENSEファイルを見つけられず、GitHubもライセンスを表示していない。アーカイブ、BabyAGI 2o、BabyAGI 3はGitHub上でMITライセンスと表示される。
+- ローカルの手順を記載しているのはアーカイブされた2023年のスクリプトだけで、そのREADMEはllama.cpp経由でLlamaとその派生で動くと述べている。作り替え後のリポジトリのREADMEに記載があるのはOpenAI APIキーのみで、Ollamaには触れていない。PromptQuorumは2026年12月22日に両方のREADMEを読み取り、どちらも実行していない。
+- Yohei Nakajima氏による後続の別個の実験。BabyAGI 2oは自分のツールを書いて登録する最小限の自己構築エージェントを探る（最後のプッシュは2024年10月19日）。BabyAGI 3（リポジトリ作成2026年1月28日、最後のプッシュ2026年3月7日）は、スケジューリング、シークレット管理、グラフベースのメモリを備えた最小限の自律アシスタントとされる。どちらもメインのbabyagiプロジェクトとは別のリポジトリだ。
+- 上記のライセンス条件の下で無料でダウンロードでき、PromptQuorumが読み取ったプロジェクトのページには有料プラン、ホスト型製品、アフィリエイトプログラムは見当たらなかった。OpenAI APIキーで動かせばOpenAIの利用料金が発生し、アーカイブのREADMEもAPI使用量が高くなる可能性を警告している。
+- PromptQuorumは2026年12月22日にメインリポジトリのGitHubスター${st.ja('babyagi')}を読み取った。これは最初期のバイラルな自律エージェントプロジェクトの一つとしての影響力を反映している。スター数は常に変動するため、最新の数はリポジトリで直接確認してほしい。
+- プロジェクト自身のREADMEは、1人が「夜間と週末に」メンテナンスしており「not meant for production use」（本番利用を想定していない）と述べている。リポジトリ自身のCODE_READINESS_ANALYSIS.mdも「NOT PRODUCTION READY」と結論づけている。
+- どちらも2023年に初期のバイラルな自律エージェントプロジェクトとして登場した。PromptQuorumはAutoGPTの最新のGitHubリリースが2026年12月21日付であることを読み取った。BabyAGIの元の設計は2024年に凍結され、現行リポジトリはより小さく単独でメンテナンスされる関数フレームワークに移り、最後のコード変更は2024年10月11日だ。
+- GitHubのyoheinakajima/babyagi
+- 現在のfunctionzベースのリポジトリ、そのREADMEとCODE_READINESS_ANALYSIS.md。2026年12月22日に読み取り。
+- GitHubのyoheinakajima/babyagi_archive
+- 2024年9月時点の元のタスクループスクリプトの凍結スナップショット。MITのLICENSEファイルあり。2026年12月22日に読み取り。
+- GitHubのyoheinakajima/babyagi3
+- 副プロジェクトBabyAGI 3のリポジトリ（2026年1月28日作成）。2026年12月22日に読み取り。
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHubのyoheinakajima/babyagi-2o
+- 副プロジェクトBabyAGI 2oのリポジトリ。2026年12月22日に読み取り。
+- https://pypi.org/project/babyagi/
+- リリース履歴とパッケージのメタデータ（0.1.4、2024年10月11日アップロード）。2026年12月22日に読み取り。
+- https://www.ibm.com/think/topics/babyagi
+- タスクループ、Pinecone、「BabyAGI 2」への作り替えの解説（英語）。2026年12月22日に読み取り。
+- https://docs.litellm.ai/docs/projects/babyagi
+- BabyAGIに関するLiteLLMのドキュメントページ。2026年12月22日に読み取り。
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHubのSignificant-Gravitas/AutoGPT
+- ライセンスファイルと最新リリース（2026年12月21日）。2026年12月22日に読み取り。
+- https://github.com/crewAIInc/crewAI
+- MITライセンスと最新リリース（2026年12月19日）。2026年12月22日に読み取り。
+- https://github.com/langchain-ai/langgraph
+- GitHubのlangchain-ai/langgraph
+- MITライセンスと最新リリース（2026年12月22日）。2026年12月22日に読み取り。
+- https://github.com/langflow-ai/langflow
+- GitHubのlangflow-ai/langflow
+- MITライセンスと最新リリース（2026年12月15日）。2026年12月22日に読み取り。
+- https://github.com/reworkd/AgentGPT
+- アーカイブ済みリポジトリ、GPL-3.0、最終プッシュ2025年4月29日。2026年12月22日に読み取り。
+- [Hermes Agentレビュー：セルフホスト型AIエージェント](/ja/power-local-llm/hermes-agent-review) — 永続メモリとスキルループを備えたセルフホスト型の自律エージェントについてのPromptQuorumのレビュー。BabyAGIの歴史的なアーキテクチャに代わるものを探す読者向け。
+- [Langflow：LangChain可視化ビルダー（MITライセンス・IBM傘下）](/ja/power-local-llm/langflow-visual-ai-orchestration-review) — 比較対象となるビジュアルエージェント/RAGビルダー。
+- BabyAGI是什么？评测、许可证与本地模型支持情况
+- BabyAGI在2023年让"自主AI智能体"成为主流词汇——一个能自己创建待办列表、逐项完成、并根据结果生成新任务的小型Python脚本。今天你能安装的项目已经不是当年那个脚本了。开发者Yohei Nakajima将其重构为完全不同的架构，原始代码则被冻结在一个独立的存档仓库中。PromptQuorum于2026年12月22日读取了GitHub仓库、PyPI页面和项目文件，并未运行BabyAGI。
+- BabyAGI是什么？PromptQuorum读取了其GitHub仓库：最后一次代码变更为2024年10月11日，README称MIT但无LICENSE文件，仅归档版提及llama.cpp。
+- BabyAGI是Yohei Nakajima于2023年发起的开源自主智能体项目。PromptQuorum于2026年12月22日读取了其GitHub仓库：最后一次代码变更在2024年10月11日，README称采用MIT，2023年的任务循环脚本位于独立的存档仓库中。
+- PromptQuorum于2026年12月22日读取了BabyAGI的主仓库（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）。它是2024年围绕名为functionz的函数管理框架重建的版本，由Yohei Nakajima一人维护。最后一次代码变更在2024年10月11日；2026年1月31日的最近一次推送只新增了一份文档文件，因此项目可能已无人维护。2023年的原始任务循环脚本冻结在独立的babyagi_archive仓库中。存档版的README记载了通过llama.cpp使用本地模型
+- 当前主仓库：GitHub星标${st.zh('babyagi')}；README称采用MIT，但PromptQuorum于2026年12月22日在仓库中未找到LICENSE文件，GitHub也未显示许可证；2024年围绕functionz框架重建
+- 原始爆红脚本：自2024年9月起冻结在babyagi_archive仓库中，该仓库带有MIT的LICENSE文件，不再开发
+- 本地模型：存档脚本的README记载了llama.cpp（Llama、Alpaca、Vicuna、GPT4All）；重建后仓库的README只记载OpenAI API密钥
+- PromptQuorum在读取的项目页面上未找到付费产品或联盟营销计划
+- 版本：PyPI列出0.1.4（2024年10月11日上传）；仓库没有GitHub正式版本，只有一个标签v0.1.0，日期为2023年4月23日
+- 安全：源代码对存储的函数代码调用exec()，PromptQuorum未找到仪表盘的登录代码，仓库自带的就绪度分析将安全性评为2/10
+- BabyAGI是Yohei Nakajima于2023年创建的开源自主智能体项目，其README称采用MIT许可证；爆红的原始任务循环脚本冻结在存档仓库中，主仓库是2024年围绕另一个名为functionz的框架重建的版本。
+- 大家记得的那个BabyAGI——自己列待办清单并逐项完成的脚本——仍保存在存档中，但并不是今天要安装的东西。当前仓库是一个规模更小、由个人维护的框架，用于AI可注册并调用的函数；其README只记载OpenAI API密钥，而存档脚本记载了通过llama.cpp使用本地模型的方法。
+- 主仓库的README称采用MIT，但仓库没有LICENSE文件；存档、BabyAGI 2o和BabyAGI 3在GitHub上显示MIT许可证（2026年12月22日读取）
+- 本地模型：只有存档脚本的README记载了一条路径（llama.cpp）；主仓库只记载OpenAI API密钥
+- PromptQuorum在读取的项目页面上未找到商业产品、付费套餐或联盟营销计划
+- 安全：框架用exec()执行存储的函数代码，PromptQuorum在仪表盘代码中未找到登录功能
+- 自2026年1月31日以来没有更新——即PromptQuorum于2026年12月22日读取仓库的325天前——而且那次更新只新增了一份文档文件；最后一次代码变更在2024年10月11日。项目可能已无人维护，没有发布GitHub正式版本，README也称其为实验性项目。依赖前请先查看该仓库。
+- 提交“upgraded default model to 4o-mini”；PyPI同日列出0.1.4
+- 新增[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)，仅为文档；其将代码评为“NOT PRODUCTION READY”
+- PromptQuorum于2026年12月22日读取了GitHub仓库、PyPI页面和项目文件。PromptQuorum没有安装或运行BabyAGI。
+- BabyAGI（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）是一个用于构建自主AI智能体的开源Python框架。其README称以MIT许可证发布，但PromptQuorum于2026年12月22日在仓库中未找到LICENSE文件。其当前形态围绕functionz展开——一个用于注册带元数据（依赖关系、所需API密钥、描述）的Python函数、执行它们并通过本地Web仪表盘记录结果的系统。
+- 可通过`pip install babyagi`安装（PyPI列出0.1.4，2024年10月11日上传；其元数据写Python 3.6或更高，而pyproject.toml写3.10或更高、低于3.12）
+- requirements.txt列出的依赖：Flask、SQLAlchemy（低于2.0）、cryptography、scikit-learn、litellm和openai
+- 一个单一目标的循环：一次LLM调用围绕某个目标生成任务列表，另一次调用按优先级重新排序，第三次通过OpenAI API执行最优先任务，结果被存入向量数据库，以便未来生成任务时可以参考过往结果。它以独立脚本而非软件包的形式运行。存档版README将gpt-3.5-turbo列为默认模型，将本地Chroma存储列为默认向量数据库，Weaviate和Pinecone为可选；[IBM的解读](https://www.ibm.com/think/topics/babyagi)提到2023年3月版本使用Pinecone。
+- 当前的babyagi软件包不再是固定的任务循环，而是允许注册任意Python函数、跟踪其依赖关系，并通过仪表盘或编程方式运行它们。它附带利用LLM为描述的任务编写新函数的"自构建"草案功能，但README将其标注为实验性，并警告生成的代码"可能需要改进"。IBM的解读将这次重建称为“BabyAGI 2”。
+- **原始脚本运行一个无限循环：从列表中取出第一个任务，用LLM执行，保存结果，据此创建新任务并重新排序列表。** PromptQuorum于2026年12月22日读取了[babyagi_archive仓库](https://github.com/yoheinakajima/babyagi_archive)（2024年9月的快照）的README；以下内容依据该README。
+- 循环：取出第一个任务，交给执行智能体（默认使用OpenAI API），丰富结果并存入向量数据库，然后创建新任务并重新排定优先级
+- 模型：README称它可用于“all OpenAI models, as well as Llama and its variations through Llama.cpp”（所有OpenAI模型，以及通过llama.cpp使用的Llama及其变体）；默认模型为gpt-3.5-turbo
+- 运行：克隆[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)（其README中的克隆命令指向代码不同的重建版babyagi仓库），安装requirements.txt，将.env.example复制为.env，设置OPENAI_API_KEY、OPENAI_API_MODEL和TABLE_NAME，然后运行`python babyagi.py`或`docker-compose up`
+- 成本：README警告，持续运行该脚本可能导致较高的API用量
+- PromptQuorum只是在README中读取了这些步骤，并未运行该脚本。
+- **只有已存档的2023年脚本记载了通往本地模型的路径；重建后的BabyAGI仓库只记载了OpenAI API密钥。** PromptQuorum于2026年12月22日读取了两份README，并未运行任一版本。
+- 存档脚本的README称它可通过llama.cpp配合Llama及其变体使用；设置需要llama-cpp软件包、你自己的模型权重，以及设置文件中的`LLAMA_MODEL_PATH`和`LLM_MODEL=llama`（或`-l`参数）
+- 重建后的functionz仓库通过`babyagi.add_key_wrapper(\'openai_api_key\', ...)`存储凭据；其README没有提到Ollama、LM Studio或其他本地服务器，随附的函数包把固定的模型名称（gpt-4o、gpt-4o-mini、gpt-3.5-turbo）传给litellm库
+- [LiteLLM的文档](https://docs.litellm.ai/docs/projects/babyagi)称BabyAGI依赖litellm在多个LLM提供商之间运行智能体循环；PromptQuorum未找到可将这些函数包指向本地服务器的BabyAGI设置说明
+- 独立仓库BabyAGI 2o的README列出了`LITELLM_MODEL`设置和“any other models supported by litellm that support tool calling”（litellm支持的其他支持工具调用的模型）；其最后一次推送在2024年10月19日
+- 对本站读者而言，这是一个空白：与[评测过用于本地智能体的Cline或Continue.dev](/zh/power-local-llm/autonomous-local-agents-actually-work)等工具调用框架不同，只有已存档的BabyAGI脚本记载了通往自托管模型的路径，而PromptQuorum没有试过它
+- 如果目标是让自主智能体循环完全运行在本地硬件上，已存档的脚本是README中唯一记载了本地路径（llama.cpp）的BabyAGI版本，而且它只是2023年的快照；应主要把BabyAGI当作历史参考和一个小型函数框架。
+- 安装软件包：`pip install babyagi`。PyPI列出的版本为0.1.4，2024年10月11日上传。
+- 编写一个启动仪表盘的最小脚本：先`import babyagi`，再`app = babyagi.create_app(\'/dashboard\')`，最后`app.run(host=\'0.0.0.0\', port=8080)`。绑定到0.0.0.0会让网络中的其他设备也能访问仪表盘；使用127.0.0.1则只在你自己的机器上可访问。
+- README记载了OpenAI API密钥（`add_key_wrapper(\'openai_api_key\', ...)`），PromptQuorum读取的函数包把固定的OpenAI模型名称传给litellm（gpt-4o、gpt-4o-mini；一个插件用gpt-3.5-turbo）。PromptQuorum没有运行BabyAGI，因此没有试过其他提供商。
+- 项目的pyproject.toml指定Python 3.10或更高版本、低于3.12，并配合Flask和一小组支持性软件包；0.1.4的PyPI元数据写的是Python 3.6或更高，二者并不一致（2026年12月22日读取）。
+- **BabyAGI会执行存储的函数代码，PromptQuorum在其仪表盘代码中未找到登录功能，因此只应在可随时丢弃的机器或容器中运行。** PromptQuorum于2026年12月22日读取了仓库的源代码及其自带的CODE_READINESS_ANALYSIS.md；没有运行或攻击该软件。
+- 代码执行：`functionz/core/execution.py`对每个函数存储的代码调用Python的`exec()`，并通过子进程为声明的依赖运行`pip install`
+- 密钥：同一文件把所有存储的密钥注入每个函数的作用域，`db/models.py`把加密密钥以明文写入`encryption_key.json`
+- 访问：在仪表盘和API模块中搜索auth、login、token和password没有任何匹配，README示例把服务器绑定到0.0.0.0
+- 仓库自带的[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)（2026年1月31日新增）结论为“NOT PRODUCTION READY”，并将安全性评为2/10、测试0/10、总体3/10
+- BabyAGI 2o的README称它会安装依赖并执行LLM输出的代码，并建议在安全环境中运行
+- 你需要通往Ollama或LM Studio的路径——两份README都没有提及，只有已存档的脚本记载了llama.cpp
+- BabyAGI与AutoGPT共享2023年爆红的起源，其函数与图谱的思路也促使人们将它与更新的编排框架进行比较。维护活跃度是最鲜明的区别。维护状态列显示PromptQuorum于2026年12月22日在GitHub上读取到的最新版本发布或最后一次代码变更。
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- 重建后的代码库只记载了OpenAI API密钥，其函数包把固定的OpenAI模型名称传给litellm。只有已存档的2023年脚本通过llama.cpp记载了本地路径，而PromptQuorum没有试过它。
+- babyagi_archive的README让读者克隆[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)，但那里现在是functionz重建版。要获得2023年的循环，请克隆[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)。
+- BabyAGI是Yohei Nakajima创建的开源自主智能体项目。2023年版是一个Python脚本，用LLM循环地创建任务、排序并执行；如今GitHub上的仓库是2024年重建的functionz版本。PromptQuorum于2026年12月22日读取了这两个仓库。
+- 是的。“Baby AGI”是BabyAGI的常见写法，指Yohei Nakajima于2023年发布的开源自主智能体项目。名称借用了AGI（通用人工智能）一词，但[IBM的解读](https://www.ibm.com/think/topics/babyagi)指出BabyAGI“is not an example of AGI”。
+- README把当前仓库描述为用于自构建自主智能体的实验性框架。[IBM的解读](https://www.ibm.com/think/topics/babyagi)称BabyAGI“educational sandbox”（更像是教学沙盒，而非生产级应用）。
+- 不是。[IBM的解读](https://www.ibm.com/think/topics/babyagi)指出BabyAGI“is not an example of AGI”；它是建立在LLM调用之上的任务管理循环。
+- 克隆babyagi_archive仓库，安装requirements.txt，把.env.example复制为.env，设置OPENAI_API_KEY、OPENAI_API_MODEL和TABLE_NAME，然后按README所述运行`python babyagi.py`。PromptQuorum于2026年12月22日读取了这些步骤，并未运行该脚本。
+- PromptQuorum于2026年12月22日读取源代码后发现，存储的函数代码用exec()执行，仪表盘代码中没有登录功能；仓库自带的就绪度分析将安全性评为2/10。请只在可丢弃的环境中运行。这不是安全审计。
+- Yohei Nakajima创建了BabyAGI，并于2023年首次发布；README称他是在夜间和周末独自推进该项目。
+- 主仓库（基于functionz）自2024年10月11日起没有代码变更；其最近一次提交在2026年1月31日，只新增了一份文档文件，因此按PromptQuorum于2026年12月22日的读取，它可能已无人维护。2023年的原始任务循环脚本已冻结，自2024年9月移至babyagi_archive仓库后未再更新。
+- 主仓库的README称采用MIT，setup.py和PyPI元数据也列出MIT分类，但PromptQuorum于2026年12月22日在其中未找到LICENSE文件，GitHub也未显示其许可证。存档、BabyAGI 2o和BabyAGI 3在GitHub上显示MIT许可证。
+- 只有已存档的2023年脚本记载了本地路径：其README称它可通过llama.cpp配合Llama及其变体使用。重建后仓库的README只记载OpenAI API密钥，没有提到Ollama。PromptQuorum于2026年12月22日读取了两份README，并未运行任一版本。
+- Yohei Nakajima后续的独立实验。BabyAGI 2o探索一个会编写并注册自己工具的最小化自构建智能体（最后一次推送在2024年10月19日）；BabyAGI 3（仓库创建于2026年1月28日，最后一次推送在2026年3月7日）被描述为带有调度、密钥管理和图式记忆的最小化自主助手。二者都是独立于babyagi主项目的仓库。
+- 软件可按上述许可条款免费下载，PromptQuorum在读取的项目页面上未找到付费套餐、托管产品或联盟营销计划。使用OpenAI API密钥运行会产生OpenAI的使用费用，存档版README也警告API用量可能较高。
+- PromptQuorum于2026年12月22日读取到主仓库有${st.zh('babyagi')}个GitHub星标，这反映了它作为最早爆红的自主智能体项目之一的影响力。星标数持续变化，请直接查看仓库获取当前数字。
+- 项目自己的README称它由一个人“在夜间和周末”维护，“并非用于生产环境”；仓库自带的CODE_READINESS_ANALYSIS.md得出的结论是“NOT PRODUCTION READY”。
+- 两者都在2023年作为早期爆红的自主智能体项目出现。PromptQuorum读取到AutoGPT最新的GitHub版本发布日期为2026年12月21日；BabyAGI的原始设计在2024年被冻结，其活跃仓库转向规模更小、由个人维护的函数框架，最后一次代码变更在2024年10月11日。
+- GitHub上的yoheinakajima/babyagi
+- 当前基于functionz的仓库、其README和CODE_READINESS_ANALYSIS.md，2026年12月22日读取。
+- GitHub上的yoheinakajima/babyagi_archive
+- 原始任务循环脚本2024年9月的冻结快照，带MIT的LICENSE文件；2026年12月22日读取。
+- GitHub上的yoheinakajima/babyagi3
+- 子项目BabyAGI 3的仓库（创建于2026年1月28日）；2026年12月22日读取。
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHub上的yoheinakajima/babyagi-2o
+- 子项目BabyAGI 2o的仓库；2026年12月22日读取。
+- https://pypi.org/project/babyagi/
+- 版本历史和软件包元数据（0.1.4，2024年10月11日上传）；2026年12月22日读取。
+- https://www.ibm.com/think/topics/babyagi
+- 关于任务循环、Pinecone和“BabyAGI 2”重建的解读（英文）；2026年12月22日读取。
+- https://docs.litellm.ai/docs/projects/babyagi
+- LiteLLM关于BabyAGI的文档页面；2026年12月22日读取。
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHub上的Significant-Gravitas/AutoGPT
+- 许可证文件和最新版本发布（2026年12月21日）；2026年12月22日读取。
+- https://github.com/crewAIInc/crewAI
+- MIT许可证和最新版本发布（2026年12月19日）；2026年12月22日读取。
+- https://github.com/langchain-ai/langgraph
+- GitHub上的langchain-ai/langgraph
+- MIT许可证和最新版本发布（2026年12月22日）；2026年12月22日读取。
+- https://github.com/langflow-ai/langflow
+- GitHub上的langflow-ai/langflow
+- MIT许可证和最新版本发布（2026年12月15日）；2026年12月22日读取。
+- https://github.com/reworkd/AgentGPT
+- 已存档的仓库，GPL-3.0，最后一次推送在2025年4月29日；2026年12月22日读取。
+- [Hermes Agent评测：自托管AI代理](/zh/power-local-llm/hermes-agent-review) — PromptQuorum对一个带持久记忆和技能循环的自托管自主智能体的评测，适合想要替代BabyAGI历史架构的读者。
+- [Langflow：MIT许可开源可视化LangChain/RAG构建工具（IBM旗下）](/zh/power-local-llm/langflow-visual-ai-orchestration-review) — 供对比参考的可视化智能体/RAG构建工具。
+- ¿Qué es BabyAGI? Reseña, licencia y uso con LLM locales
+- BabyAGI popularizó la expresión "agente de IA autónomo" en 2023 — un pequeño script en Python que creaba su propia lista de tareas, la ejecutaba y generaba nuevas tareas a partir de los resultados. El proyecto que se instala hoy ya no es ese script. Su creador, Yohei Nakajima, lo reconstruyó con una
+- ¿Qué es BabyAGI? PromptQuorum leyó su GitHub: último código el 11 oct. 2024, MIT según el README (sin archivo LICENSE), llama.cpp solo en el archivo.
+- BabyAGI es el proyecto de agente autónomo de código abierto de Yohei Nakajima (2023). PromptQuorum leyó su GitHub el 22 de diciembre de 2026: último cambio de código el 11 de octubre de 2024, README con MIT y el script de 2023 en un archivo aparte.
+- PromptQuorum leyó el repositorio principal de BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) el 22 de diciembre de 2026. Es una reconstrucción de 2024 en torno a un framework de gestión de funciones llamado functionz, mantenida por una sola persona, Yohei Naka
+- Repositorio principal actual: ${st.es('babyagi')} estrellas en GitHub; el README indica MIT, pero PromptQuorum no encontró ningún archivo LICENSE en el repositorio el 22 de diciembre de 2026 y GitHub no muestra licencia; reconstruido en 2024 en torno al framework functionz
+- Script viral original: congelado desde septiembre de 2024 en el repositorio babyagi_archive, que tiene un archivo LICENSE MIT; sin más desarrollo
+- Modelos locales: el README del script archivado documenta llama.cpp (Llama, Alpaca, Vicuna, GPT4All); el del repositorio reconstruido solo documenta una clave de API de OpenAI
+- PromptQuorum no encontró ningún producto de pago ni programa de afiliados en las páginas del proyecto que leyó
+- Versiones: PyPI lista 0.1.4 (subida el 11 de octubre de 2024); el repositorio no tiene releases en GitHub y solo una etiqueta, v0.1.0, del 23 de abril de 2023
+- Seguridad: el código fuente llama a exec() sobre el código de función almacenado, PromptQuorum no encontró código de inicio de sesión para el panel, y el análisis de madurez del propio repositorio puntúa la seguridad con 2/10
+- BabyAGI es un proyecto de agente autónomo de código abierto creado por Yohei Nakajima en 2023; su README indica la licencia MIT, el script viral original de bucle de tareas está congelado en un repositorio de archivo y el repositorio principal es una reconstrucción de 2024 en torno a otro framework 
+- El BabyAGI que todos recuerdan — un script que hacía su propia lista de tareas y la completaba — sigue existiendo en un archivo, pero no es lo que se instala hoy. El repositorio actual es un framework más pequeño, mantenido por una sola persona, para funciones que una IA puede registrar y llamar; su
+- MIT según el README del repositorio principal, que no tiene archivo LICENSE; el archivo, BabyAGI 2o y BabyAGI 3 muestran licencia MIT en GitHub (leído el 22 de diciembre de 2026)
+- Modelos locales: solo el README del script archivado documenta una ruta (llama.cpp); el repositorio principal solo documenta una clave de API de OpenAI
+- PromptQuorum no encontró ningún producto comercial, plan de pago ni programa de afiliados en las páginas del proyecto que leyó
+- Seguridad: el framework ejecuta el código de función almacenado con exec(), y PromptQuorum no encontró ningún inicio de sesión en el código del panel
+- Sin actualizaciones desde el 31 de enero de 2026 — 325 días antes de que PromptQuorum leyera el repositorio el 22 de diciembre de 2026 — y esa actualización solo añadió un archivo de documentación; el último cambio de código es del 11 de octubre de 2024. El proyecto podría estar sin mantenimiento, n
+- Ese script original ya no es la base de código activa. Su propio README lo indica sin rodeos: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." El repositorio en [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contiene hoy 
+- Commit "upgraded default model to 4o-mini"; PyPI lista 0.1.4 el mismo día
+- Añade [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), solo documentación; califica el código como "NOT PRODUCTION READY"
+- PromptQuorum leyó los repositorios de GitHub, la página de PyPI y los archivos del proyecto el 22 de diciembre de 2026. PromptQuorum no instaló ni ejecutó BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) es un framework de código abierto en Python para construir agentes de IA autónomos. Su README indica que se publica bajo la licencia MIT, pero PromptQuorum no encontró ningún archivo LICENSE en el repositorio el 2
+- Instalable mediante `pip install babyagi` (PyPI lista 0.1.4, subida el 11 de octubre de 2024; sus metadatos indican Python 3.6 o superior, mientras que pyproject.toml indica 3.10 o superior, por debajo de 3.12)
+- Dependencias listadas en requirements.txt: Flask, SQLAlchemy (por debajo de 2.0), cryptography, scikit-learn, litellm y openai
+- Un bucle de un solo objetivo: una llamada al LLM generaba una lista de tareas hacia una meta, otra las reordenaba por prioridad, una tercera ejecutaba la tarea principal mediante la API de OpenAI, y el resultado se guardaba en una base de datos vectorial para que la generación de tareas posterior pu
+- En lugar de un bucle de tareas fijo, el paquete babyagi actual permite registrar funciones de Python arbitrarias, rastrear sus dependencias y ejecutarlas desde un panel o de forma programática. Incluye funciones en borrador "self-build" que usan un LLM para escribir nuevas funciones para una tarea d
+- ¿Cómo funciona el script original de BabyAGI y cómo se ejecuta?
+- **El script original ejecuta un bucle sin fin: toma la primera tarea de una lista, la ejecuta con un LLM, guarda el resultado, crea tareas nuevas a partir de él y reordena la lista.** PromptQuorum leyó el README del [repositorio babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), una
+- Bucle: tomar la primera tarea, enviarla a un agente de ejecución (API de OpenAI por defecto), enriquecer y guardar el resultado en una base de datos vectorial, y luego crear tareas nuevas y repriorizar la lista
+- Modelos: el README indica que funciona con "all OpenAI models, as well as Llama and its variations through Llama.cpp" (todos los modelos de OpenAI, además de Llama y sus variantes mediante llama.cpp); el modelo predeterminado es gpt-3.5-turbo
+- Ejecución: clonar [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (el comando de clonación de su README apunta al repositorio babyagi reconstruido, que contiene otro código), instalar requirements.txt, copiar .env.example a .env, definir OPENAI_API_KEY, OPENAI_API_MODEL y TABLE_N
+- Coste: el README advierte de que ejecutar el script de forma continua puede generar un uso elevado de la API
+- PromptQuorum leyó estos pasos en el README y no ejecutó el script.
+- **Solo el script archivado de 2023 documenta una ruta hacia modelos locales; el repositorio reconstruido de BabyAGI solo documenta una clave de API de OpenAI.** PromptQuorum leyó ambos README el 22 de diciembre de 2026 y no ejecutó ninguna de las dos versiones.
+- El README del script archivado indica que funciona con Llama y sus variantes mediante llama.cpp; su configuración requiere el paquete llama-cpp, sus propios pesos de modelo, `LLAMA_MODEL_PATH` y `LLM_MODEL=llama` (o la opción `-l`) en el archivo de ajustes
+- El repositorio reconstruido basado en functionz almacena credenciales mediante `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; su README no menciona Ollama, LM Studio ni otro servidor local, y los paquetes de funciones incluidos pasan nombres de modelo fijos (gpt-4o, gpt-4o-mini, gpt-3.5-turbo) 
+- [La documentación de LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) describe BabyAGI como dependiente de litellm para ejecutar bucles de agente con distintos proveedores de LLM; PromptQuorum no encontró ningún ajuste documentado de BabyAGI para apuntar los paquetes a un servidor local
+- BabyAGI 2o, un repositorio aparte, indica en su README un ajuste `LITELLM_MODEL` y "any other models supported by litellm that support tool calling" (otros modelos compatibles con litellm que admitan llamada a herramientas); su último push fue el 19 de octubre de 2024
+- Esto es una carencia para los lectores de este sitio: a diferencia de los harnesses de llamada a herramientas como [Cline o Continue.dev evaluados para uso de agentes locales](/es/power-local-llm/autonomous-local-agents-actually-work), solo el script archivado de BabyAGI documenta una ruta hacia un 
+- Si el objetivo es ejecutar un bucle de agente autónomo enteramente en hardware local, el script archivado es la única versión de BabyAGI cuyo README documenta una ruta local (llama.cpp), y es una instantánea de 2023; trate BabyAGI sobre todo como una referencia histórica y un pequeño framework de fu
+- Instale el paquete: `pip install babyagi`. PyPI lista la versión 0.1.4, subida el 11 de octubre de 2024.
+- Cree un script mínimo que inicie el panel: `import babyagi`, luego `app = babyagi.create_app(\'/dashboard\')` y `app.run(host=\'0.0.0.0\', port=8080)`. Enlazar a 0.0.0.0 hace que el panel sea accesible desde otros dispositivos de la red; 127.0.0.1 lo mantiene en su propio equipo.
+- El README documenta una clave de API de OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), y los paquetes de funciones que PromptQuorum leyó pasan nombres de modelo de OpenAI fijos a litellm (gpt-4o, gpt-4o-mini; un plugin usa gpt-3.5-turbo). PromptQuorum no ejecutó BabyAGI, por lo que no probó ot
+- El pyproject.toml del proyecto especifica Python 3.10 o superior, por debajo de 3.12, junto con Flask y un pequeño conjunto de paquetes de soporte; los metadatos de PyPI de la 0.1.4 indican Python 3.6 o superior, por lo que ambas indicaciones no coinciden (leído el 22 de diciembre de 2026).
+- ¿Es seguro ejecutar BabyAGI? Qué muestra el código fuente
+- **BabyAGI ejecuta código de función almacenado y PromptQuorum no encontró ningún inicio de sesión en el código de su panel, así que ejecútelo solo en un equipo o contenedor que pueda descartar.** PromptQuorum leyó el código fuente del repositorio y su propio CODE_READINESS_ANALYSIS.md el 22 de dicie
+- Ejecución de código: `functionz/core/execution.py` llama a `exec()` de Python sobre el código almacenado de cada función y ejecuta `pip install` para las dependencias declaradas mediante un subproceso
+- Secretos: el mismo archivo inyecta todas las claves secretas almacenadas en el ámbito de cada función, y `db/models.py` escribe la clave de cifrado en un archivo `encryption_key.json` en texto plano
+- Acceso: una búsqueda de auth, login, token y password en los módulos del panel y de la API no dio ninguna coincidencia, y el ejemplo del README enlaza el servidor a 0.0.0.0
+- El propio [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) del repositorio, añadido el 31 de enero de 2026, concluye "NOT PRODUCTION READY" y puntúa la seguridad con 2/10, las pruebas con 0/10 y el conjunto con 3/10
+- El README de BabyAGI 2o indica que instala dependencias y ejecuta código procedente de la salida del LLM, y recomienda ejecutarlo en un entorno seguro
+- Son observaciones tras leer el código fuente, no una auditoría de seguridad.
+- Necesita una ruta con Ollama o LM Studio — ningún README menciona una, y solo el script archivado documenta llama.cpp
+- BabyAGI comparte con AutoGPT su origen viral de 2023, y su enfoque de funciones y grafo invita a compararlo con frameworks de orquestación más recientes. La actividad de mantenimiento es la diferencia más marcada. Las celdas de la columna Mantenimiento muestran la última release o el último cambio d
+- MIT (README; sin archivo LICENSE)
+- Último código: 11 oct. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archivado; último push 29 abr. 2025
+- La base de código reconstruida solo documenta una clave de API de OpenAI, y sus paquetes de funciones pasan nombres de modelo de OpenAI fijos a litellm. Solo el script archivado de 2023 documenta una ruta local, mediante llama.cpp, y PromptQuorum no la probó.
+- Error 4: clonar el repositorio equivocado para el script original
+- El README de babyagi_archive indica clonar [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), que ahora contiene la reconstrucción functionz. Clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) para obtener el bucle de 2023.
+- BabyAGI es un proyecto de agente autónomo de código abierto creado por Yohei Nakajima. La versión de 2023 era un script de Python que creaba tareas, las priorizaba y las ejecutaba con un LLM en un bucle; el repositorio de GitHub actual es una reconstrucción de 2024 llamada functionz. PromptQuorum le
+- ¿«Baby AGI» es lo mismo que BabyAGI?
+- Sí. "Baby AGI" es una grafía habitual de BabyAGI, el proyecto de agente autónomo de código abierto publicado por Yohei Nakajima en 2023. El nombre alude a la AGI (inteligencia artificial general), pero [la explicación de IBM](https://www.ibm.com/think/topics/babyagi) afirma que BabyAGI "is not an ex
+- ¿Para qué se usa BabyAGI?
+- El README describe el repositorio actual como un framework experimental para un agente autónomo que se construye a sí mismo. [La explicación de IBM](https://www.ibm.com/think/topics/babyagi) llama a BabyAGI "educational sandbox" (más un entorno educativo que una aplicación de producción).
+- ¿Es BabyAGI una inteligencia artificial general?
+- No. [La explicación de IBM](https://www.ibm.com/think/topics/babyagi) afirma que BabyAGI "is not an example of AGI"; es un bucle de gestión de tareas basado en llamadas a un LLM.
+- ¿Cómo se ejecuta el script original de BabyAGI?
+- Clonar el repositorio babyagi_archive, instalar requirements.txt, copiar .env.example a .env, definir OPENAI_API_KEY, OPENAI_API_MODEL y TABLE_NAME, y luego ejecutar `python babyagi.py`, como describe su README. PromptQuorum leyó estos pasos el 22 de diciembre de 2026 y no ejecutó el script.
+- ¿Es seguro ejecutar BabyAGI?
+- Al leer el código fuente el 22 de diciembre de 2026, PromptQuorum vio que el código de función almacenado se ejecuta con exec() y que el código del panel no contiene inicio de sesión; el análisis de madurez del propio repositorio puntúa la seguridad con 2/10. Ejecútelo solo en un entorno desechable.
+- Yohei Nakajima creó BabyAGI y lo publicó por primera vez en 2023; el README lo describe trabajando solo, por las noches y los fines de semana.
+- El repositorio principal (basado en functionz) no ha tenido cambios de código desde el 11 de octubre de 2024; su último commit, del 31 de enero de 2026, añadió un archivo de documentación, así que según la lectura de PromptQuorum del 22 de diciembre de 2026 podría estar sin mantenimiento. El script 
+- El README del repositorio principal indica MIT, y su setup.py y los metadatos de PyPI listan un clasificador MIT, pero PromptQuorum no encontró ningún archivo LICENSE en él el 22 de diciembre de 2026 y GitHub no muestra licencia para él. El archivo, BabyAGI 2o y BabyAGI 3 muestran licencia MIT en Gi
+- Solo el script archivado de 2023 documenta una ruta local: su README indica que funciona con Llama y sus variantes mediante llama.cpp. El README del repositorio reconstruido solo documenta una clave de API de OpenAI y no menciona Ollama. PromptQuorum leyó ambos README el 22 de diciembre de 2026 y no
+- Experimentos posteriores y separados de Yohei Nakajima. BabyAGI 2o explora un agente autoconstructor mínimo que escribe y registra sus propias herramientas (último push el 19 de octubre de 2024); BabyAGI 3 (repositorio creado el 28 de enero de 2026, último push el 7 de marzo de 2026) se describe com
+- El software puede descargarse gratis según los términos de licencia descritos arriba, y PromptQuorum no encontró ningún plan de pago, producto alojado ni programa de afiliados en las páginas del proyecto que leyó. Ejecutarlo con una clave de API de OpenAI genera costes de uso de OpenAI, y el README 
+- PromptQuorum leyó ${st.es('babyagi')} estrellas en GitHub en el repositorio principal el 22 de diciembre de 2026, lo que refleja su influencia como uno de los primeros proyectos virales de agentes autónomos. Consulte el repositorio directamente para ver la cifra actual, ya que el total de estrellas 
+- El README del proyecto indica que lo mantiene una sola persona "por las noches y los fines de semana" y que "no está pensado para uso en producción"; el propio CODE_READINESS_ANALYSIS.md del repositorio concluye "NOT PRODUCTION READY".
+- Ambos surgieron en 2023 como proyectos virales tempranos de agentes autónomos. PromptQuorum leyó que la última release de AutoGPT en GitHub tiene fecha del 21 de diciembre de 2026; el diseño original de BabyAGI se congeló en 2024 y su repositorio activo pasó a un framework de funciones más pequeño, 
+- El repositorio actual basado en functionz, su README y CODE_READINESS_ANALYSIS.md, leídos el 22 de diciembre de 2026.
+- La instantánea congelada de septiembre de 2024 del script original de bucle de tareas, con su archivo LICENSE MIT; leído el 22 de diciembre de 2026.
+- El repositorio del proyecto paralelo BabyAGI 3 (creado el 28 de enero de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o en GitHub
+- El repositorio del proyecto paralelo BabyAGI 2o; leído el 22 de diciembre de 2026.
+- https://pypi.org/project/babyagi/
+- Historial de versiones y metadatos del paquete (0.1.4, subida el 11 de octubre de 2024); leído el 22 de diciembre de 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explicación del bucle de tareas, Pinecone y la reconstrucción "BabyAGI 2" (en inglés); leída el 22 de diciembre de 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Página de documentación de LiteLLM sobre BabyAGI; leída el 22 de diciembre de 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT en GitHub
+- Archivos de licencia y última release (21 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI en GitHub
+- Licencia MIT y última release (19 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph en GitHub
+- Licencia MIT y última release (22 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow en GitHub
+- Licencia MIT y última release (15 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT en GitHub
+- Repositorio archivado, GPL-3.0, último push el 29 de abril de 2025; leído el 22 de diciembre de 2026.
+- [Hermes Agent: agente de IA autoalojado](/es/power-local-llm/hermes-agent-review) — la reseña de PromptQuorum de un agente autónomo autoalojado con memoria persistente y bucle de habilidades, para lectores que buscan una alternativa a la arquitectura histórica de BabyAGI.
+- [Langflow: constructor visual de LangChain con licencia MIT (ahora de IBM)](/es/power-local-llm/langflow-visual-ai-orchestration-review) — un constructor visual de agentes/RAG para comparar.
+- O que é o BabyAGI? Análise, licença e LLMs locais
+- O BabyAGI popularizou a expressão "agente de IA autônomo" em 2023 — um pequeno script em Python que criava sua própria lista de tarefas, a executava e gerava novas tarefas a partir dos resultados. O projeto que você instala hoje não é mais esse script. Seu criador, Yohei Nakajima, o reconstruiu com 
+- O que é o BabyAGI? PromptQuorum leu o GitHub: último código em 11 out. 2024, MIT segundo o README (sem arquivo LICENSE), llama.cpp só no arquivo.
+- O BabyAGI é o projeto de agente autônomo de código aberto de Yohei Nakajima (2023). A PromptQuorum leu seu GitHub em 22 de dezembro de 2026: última alteração de código em 11 de outubro de 2024, README com MIT e o script de 2023 em um arquivo separado.
+- A PromptQuorum leu o repositório principal do BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) em 22 de dezembro de 2026. É uma reconstrução de 2024 em torno de um framework de gestão de funções chamado functionz, mantida por uma única pessoa, Yohei Nakajima. Su
+- Repositório principal atual: ${st.pt('babyagi')} estrelas no GitHub; o README indica MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE no repositório em 22 de dezembro de 2026 e o GitHub não mostra licença; reconstruído em 2024 em torno do framework functionz
+- Script viral original: congelado desde setembro de 2024 no repositório babyagi_archive, que tem um arquivo LICENSE MIT; sem desenvolvimento adicional
+- Modelos locais: o README do script arquivado documenta o llama.cpp (Llama, Alpaca, Vicuna, GPT4All); o do repositório reconstruído só documenta uma chave de API da OpenAI
+- A PromptQuorum não encontrou produto pago nem programa de afiliados nas páginas do projeto que leu
+- Versões: o PyPI lista a 0.1.4 (enviada em 11 de outubro de 2024); o repositório não tem releases no GitHub e só uma tag, v0.1.0, de 23 de abril de 2023
+- Segurança: o código-fonte chama exec() sobre o código de função armazenado, a PromptQuorum não encontrou código de login para o painel, e a análise de maturidade do próprio repositório dá nota 2/10 à segurança
+- O BabyAGI é um projeto de agente autônomo de código aberto criado por Yohei Nakajima em 2023; seu README indica a licença MIT, o script viral original de loop de tarefas está congelado em um repositório de arquivo e o repositório principal é uma reconstrução de 2024 em torno de outro framework chama
+- O BabyAGI de que todos se lembram — um script que fazia sua própria lista de tarefas e a cumpria — ainda existe em um arquivo, mas não é o que se instala hoje. O repositório atual é um framework menor, mantido por uma única pessoa, para funções que uma IA pode registrar e chamar; seu README document
+- MIT segundo o README do repositório principal, que não tem arquivo LICENSE; o arquivo, o BabyAGI 2o e o BabyAGI 3 mostram licença MIT no GitHub (lido em 22 de dezembro de 2026)
+- Modelos locais: só o README do script arquivado documenta um caminho (llama.cpp); o repositório principal só documenta uma chave de API da OpenAI
+- A PromptQuorum não encontrou produto comercial, plano pago nem programa de afiliados nas páginas do projeto que leu
+- Segurança: o framework executa o código de função armazenado com exec(), e a PromptQuorum não encontrou login no código do painel
+- Sem atualização desde 31 de janeiro de 2026 — 325 dias antes de a PromptQuorum ler o repositório em 22 de dezembro de 2026 — e essa atualização só adicionou um arquivo de documentação; a última alteração de código é de 11 de outubro de 2024. O projeto pode estar sem manutenção, não tem releases publ
+- Esse script original não é mais a base de código ativa. O próprio README afirma claramente: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." O repositório em [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contém hoje um p
+- Última alteração de código
+- Commit "upgraded default model to 4o-mini"; o PyPI lista a 0.1.4 no mesmo dia
+- Adiciona o [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), só documentação; avalia o código como "NOT PRODUCTION READY"
+- A PromptQuorum leu os repositórios do GitHub, a página do PyPI e os arquivos do projeto em 22 de dezembro de 2026. A PromptQuorum não instalou nem executou o BabyAGI.
+- O BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) é um framework de código aberto em Python para construir agentes de IA autônomos. Seu README indica que ele é publicado sob a licença MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE no repositório e
+- Instalável via `pip install babyagi` (o PyPI lista a 0.1.4, enviada em 11 de outubro de 2024; seus metadados indicam Python 3.6 ou superior, enquanto o pyproject.toml indica 3.10 ou superior, abaixo de 3.12)
+- Dependências listadas no requirements.txt: Flask, SQLAlchemy (abaixo de 2.0), cryptography, scikit-learn, litellm e openai
+- Um loop de objetivo único: uma chamada ao LLM gerava uma lista de tarefas rumo a uma meta, outra as reordenava por prioridade, uma terceira executava a tarefa principal via API da OpenAI, e o resultado era armazenado em um banco de dados vetorial para que a geração de tarefas seguinte pudesse consul
+- Em vez de um loop de tarefas fixo, o pacote babyagi atual permite registrar funções Python arbitrárias, rastrear suas dependências e executá-las a partir de um painel ou por programação. Ele traz funções em rascunho "self-build" que usam um LLM para escrever novas funções para uma tarefa descrita, m
+- Como funciona o script original do BabyAGI e como executá-lo?
+- **O script original executa um loop sem fim: pega a primeira tarefa de uma lista, executa com um LLM, guarda o resultado, cria tarefas novas a partir dele e reordena a lista.** A PromptQuorum leu o README do [repositório babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), um snapshot
+- Loop: pegar a primeira tarefa, enviá-la a um agente de execução (API da OpenAI por padrão), enriquecer e guardar o resultado em um banco de dados vetorial, depois criar tarefas novas e repriorizar a lista
+- Modelos: o README diz que funciona com "all OpenAI models, as well as Llama and its variations through Llama.cpp" (todos os modelos da OpenAI, além do Llama e suas variantes via llama.cpp); o modelo padrão é o gpt-3.5-turbo
+- Execução: clonar o [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (o comando de clonagem do seu README aponta para o repositório babyagi reconstruído, que contém outro código), instalar o requirements.txt, copiar .env.example para .env, definir OPENAI_API_KEY, OPENAI_API_MODEL e
+- Custo: o README alerta que executar o script continuamente pode gerar uso elevado da API
+- A PromptQuorum leu estes passos no README e não executou o script.
+- **Só o script arquivado de 2023 documenta um caminho para modelos locais; o repositório reconstruído do BabyAGI só documenta uma chave de API da OpenAI.** A PromptQuorum leu os dois README em 22 de dezembro de 2026 e não executou nenhuma das versões.
+- O README do script arquivado diz que ele funciona com o Llama e suas variantes via llama.cpp; a configuração exige o pacote llama-cpp, seus próprios pesos de modelo, `LLAMA_MODEL_PATH` e `LLM_MODEL=llama` (ou a opção `-l`) no arquivo de configurações
+- O repositório reconstruído baseado em functionz armazena credenciais via `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; seu README não menciona Ollama, LM Studio nem outro servidor local, e os pacotes de funções incluídos passam nomes de modelo fixos (gpt-4o, gpt-4o-mini, gpt-3.5-turbo) para a 
+- [A documentação do LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) descreve o BabyAGI como dependente do litellm para executar loops de agente com diferentes provedores de LLM; a PromptQuorum não encontrou nenhuma configuração documentada do BabyAGI para apontar os pacotes a um servidor loca
+- O BabyAGI 2o, um repositório separado, indica em seu README uma configuração `LITELLM_MODEL` e "any other models supported by litellm that support tool calling" (outros modelos compatíveis com o litellm que suportem chamada de ferramentas); seu último push foi em 19 de outubro de 2024
+- Isso é uma lacuna para os leitores deste site: diferente de harnesses de chamada de ferramentas como [Cline ou Continue.dev avaliados para uso de agentes locais](/pt/power-local-llm/autonomous-local-agents-actually-work), só o script arquivado do BabyAGI documenta um caminho para um modelo auto-hosp
+- Se o objetivo é rodar um loop de agente autônomo inteiramente em hardware local, o script arquivado é a única versão do BabyAGI cujo README documenta um caminho local (llama.cpp), e é um snapshot de 2023; trate o BabyAGI principalmente como referência histórica e um pequeno framework de funções.
+- Instale o pacote: `pip install babyagi`. O PyPI lista a versão 0.1.4, enviada em 11 de outubro de 2024.
+- Crie um script mínimo que inicie o painel: `import babyagi`, depois `app = babyagi.create_app(\'/dashboard\')` e `app.run(host=\'0.0.0.0\', port=8080)`. Vincular a 0.0.0.0 torna o painel acessível a outros dispositivos da rede; 127.0.0.1 o mantém no seu próprio computador.
+- O README documenta uma chave de API da OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), e os pacotes de funções que a PromptQuorum leu passam nomes de modelo da OpenAI fixos ao litellm (gpt-4o, gpt-4o-mini; um plugin usa o gpt-3.5-turbo). A PromptQuorum não executou o BabyAGI e, por isso, não ex
+- O pyproject.toml do projeto especifica Python 3.10 ou superior, abaixo de 3.12, junto com Flask e um pequeno conjunto de pacotes de suporte; os metadados do PyPI da 0.1.4 indicam Python 3.6 ou superior, então as duas indicações divergem (lido em 22 de dezembro de 2026).
+- É seguro executar o BabyAGI? O que o código-fonte mostra
+- **O BabyAGI executa código de função armazenado e a PromptQuorum não encontrou login no código do seu painel; execute-o apenas em uma máquina ou contêiner que você possa descartar.** A PromptQuorum leu o código-fonte do repositório e o próprio CODE_READINESS_ANALYSIS.md dele em 22 de dezembro de 202
+- Execução de código: `functionz/core/execution.py` chama o `exec()` do Python sobre o código armazenado de cada função e executa `pip install` para as dependências declaradas por meio de um subprocesso
+- Segredos: o mesmo arquivo injeta todas as chaves secretas armazenadas no escopo de cada função, e `db/models.py` grava a chave de criptografia em um arquivo `encryption_key.json` em texto simples
+- Acesso: uma busca por auth, login, token e password nos módulos do painel e da API não retornou nenhuma correspondência, e o exemplo do README vincula o servidor a 0.0.0.0
+- O próprio [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) do repositório, adicionado em 31 de janeiro de 2026, conclui "NOT PRODUCTION READY" e dá nota 2/10 à segurança, 0/10 aos testes e 3/10 ao conjunto
+- O README do BabyAGI 2o diz que ele instala dependências e executa código vindo da saída do LLM, e recomenda executá-lo em um ambiente seguro
+- São observações da leitura do código-fonte, não uma auditoria de segurança.
+- Você precisa de um caminho com Ollama ou LM Studio — nenhum README menciona um, e só o script arquivado documenta o llama.cpp
+- O BabyAGI compartilha com o AutoGPT a origem viral de 2023, e sua abordagem de funções e grafo convida à comparação com frameworks de orquestração mais recentes. A atividade de manutenção é a diferença mais nítida. As células da coluna Manutenção mostram a última release ou a última alteração de cód
+- MIT (README; sem arquivo LICENSE)
+- Último código: 11 out. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Arquivado; último push 29 abr. 2025
+- A base de código reconstruída só documenta uma chave de API da OpenAI, e seus pacotes de funções passam nomes de modelo da OpenAI fixos ao litellm. Só o script arquivado de 2023 documenta um caminho local, via llama.cpp, e a PromptQuorum não o experimentou.
+- Erro 4: clonar o repositório errado para o script original
+- O README do babyagi_archive manda clonar [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), que agora contém a reconstrução functionz. Clone o [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) para obter o loop de 2023.
+- O BabyAGI é um projeto de agente autônomo de código aberto criado por Yohei Nakajima. A versão de 2023 era um script Python que criava tarefas, as priorizava e as executava com um LLM em loop; o repositório atual no GitHub é uma reconstrução de 2024 chamada functionz. A PromptQuorum leu os dois repo
+- Baby AGI é o mesmo que BabyAGI?
+- Sim. "Baby AGI" é uma grafia comum de BabyAGI, o projeto de agente autônomo de código aberto publicado por Yohei Nakajima em 2023. O nome faz alusão à AGI (inteligência artificial geral), mas [a explicação da IBM](https://www.ibm.com/think/topics/babyagi) afirma que o BabyAGI "is not an example of A
+- Para que o BabyAGI é usado?
+- O README descreve o repositório atual como um framework experimental para um agente autônomo que se constrói sozinho. [A explicação da IBM](https://www.ibm.com/think/topics/babyagi) chama o BabyAGI de "educational sandbox" (mais um ambiente educacional do que uma aplicação de produção).
+- O BabyAGI é uma inteligência artificial geral?
+- Não. [A explicação da IBM](https://www.ibm.com/think/topics/babyagi) afirma que o BabyAGI "is not an example of AGI"; é um loop de gestão de tarefas baseado em chamadas a um LLM.
+- Como executo o script original do BabyAGI?
+- Clonar o repositório babyagi_archive, instalar o requirements.txt, copiar .env.example para .env, definir OPENAI_API_KEY, OPENAI_API_MODEL e TABLE_NAME e então executar `python babyagi.py`, como o README descreve. A PromptQuorum leu esses passos em 22 de dezembro de 2026 e não executou o script.
+- É seguro executar o BabyAGI?
+- Ao ler o código-fonte em 22 de dezembro de 2026, a PromptQuorum viu que o código de função armazenado é executado com exec() e que o código do painel não contém login; a análise de maturidade do próprio repositório dá nota 2/10 à segurança. Execute-o apenas em um ambiente descartável. Não é uma audi
+- Yohei Nakajima criou o BabyAGI e o publicou pela primeira vez em 2023; o README o descreve trabalhando sozinho, à noite e nos fins de semana.
+- O repositório principal (baseado em functionz) não teve alterações de código desde 11 de outubro de 2024; seu último commit, de 31 de janeiro de 2026, adicionou um arquivo de documentação, então, pela leitura da PromptQuorum de 22 de dezembro de 2026, ele pode estar sem manutenção. O script original
+- O README do repositório principal indica MIT, e seu setup.py e os metadados do PyPI listam um classificador MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE nele em 22 de dezembro de 2026 e o GitHub não mostra licença para ele. O arquivo, o BabyAGI 2o e o BabyAGI 3 mostram licença MIT no
+- Só o script arquivado de 2023 documenta um caminho local: seu README diz que funciona com o Llama e suas variantes via llama.cpp. O README do repositório reconstruído só documenta uma chave de API da OpenAI e não menciona o Ollama. A PromptQuorum leu os dois README em 22 de dezembro de 2026 e não ex
+- Experimentos posteriores e separados de Yohei Nakajima. O BabyAGI 2o explora um agente autoconstrutor mínimo que escreve e registra suas próprias ferramentas (último push em 19 de outubro de 2024); o BabyAGI 3 (repositório criado em 28 de janeiro de 2026, último push em 7 de março de 2026) é descrit
+- O software pode ser baixado gratuitamente nos termos de licença descritos acima, e a PromptQuorum não encontrou plano pago, produto hospedado nem programa de afiliados nas páginas do projeto que leu. Executá-lo com uma chave de API da OpenAI gera custos de uso da OpenAI, e o README do arquivo alerta
+- A PromptQuorum leu ${st.pt('babyagi')} estrelas no GitHub no repositório principal em 22 de dezembro de 2026, o que reflete sua influência como um dos primeiros projetos virais de agentes autônomos. Consulte o repositório diretamente para o número atual, pois o total de estrelas muda continuamente.
+- O README do projeto diz que ele é mantido por uma única pessoa "à noite e nos fins de semana" e que "não é destinado a uso em produção"; o próprio CODE_READINESS_ANALYSIS.md do repositório conclui "NOT PRODUCTION READY".
+- Ambos surgiram em 2023 como projetos virais iniciais de agentes autônomos. A PromptQuorum leu que a última release do AutoGPT no GitHub tem data de 21 de dezembro de 2026; o design original do BabyAGI foi congelado em 2024 e seu repositório ativo passou a um framework de funções menor, mantido por u
+- O repositório atual baseado em functionz, seu README e o CODE_READINESS_ANALYSIS.md, lidos em 22 de dezembro de 2026.
+- O snapshot congelado de setembro de 2024 do script original de loop de tarefas, com seu arquivo LICENSE MIT; lido em 22 de dezembro de 2026.
+- O repositório do projeto paralelo BabyAGI 3 (criado em 28 de janeiro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o no GitHub
+- O repositório do projeto paralelo BabyAGI 2o; lido em 22 de dezembro de 2026.
+- https://pypi.org/project/babyagi/
+- Histórico de versões e metadados do pacote (0.1.4, enviada em 11 de outubro de 2024); lido em 22 de dezembro de 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explicação sobre o loop de tarefas, o Pinecone e a reconstrução "BabyAGI 2" (em inglês); lida em 22 de dezembro de 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Página de documentação do LiteLLM sobre o BabyAGI; lida em 22 de dezembro de 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT no GitHub
+- Arquivos de licença e última release (21 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI no GitHub
+- Licença MIT e última release (19 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph no GitHub
+- Licença MIT e última release (22 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow no GitHub
+- Licença MIT e última release (15 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT no GitHub
+- Repositório arquivado, GPL-3.0, último push em 29 de abril de 2025; lido em 22 de dezembro de 2026.
+- [Hermes Agent: agente de IA auto-hospedado](/pt/power-local-llm/hermes-agent-review) — a análise da PromptQuorum de um agente autônomo auto-hospedado com memória persistente e loop de habilidades, para leitores que buscam uma alternativa à arquitetura histórica do BabyAGI.
+- [Langflow: construtor visual de agentes de IA agora da IBM](/pt/power-local-llm/langflow-visual-ai-orchestration-review) — um construtor visual de agentes/RAG para comparação.
+- المطورون الذين يقيّمون BabyAGI كإطار عمل لوكيل مستقل، والقراء الذين يبحثون عن تاريخه قبل الاختيار بينه وبين AutoGPT وCrewAI وLangGraph وLangflow
+- ما هو BabyAGI؟ مراجعة والترخيص والنماذج المحلية
+- جعل BabyAGI عبارة "وكيل ذكاء اصطناعي مستقل" شائعة في 2023 — نص برمجي صغير بلغة Python كان ينشئ قائمة مهامه الخاصة، ينفذها، ثم يولّد مهامًا جديدة من النتائج. المشروع الذي يمكن تثبيته اليوم لم يعد ذلك النص. أعاد منشئه Yohei Nakajima بناءه بمعمارية مختلفة تمامًا، بينما بقي الكود الأصلي مجمّدًا في مستود
+- ما هو BabyAGI؟ قرأت PromptQuorum مستودعاته على GitHub: آخر تعديل للشيفرة في 11 أكتوبر 2024، وREADME يذكر MIT دون LICENSE، وllama.cpp في الأرشيف فقط.
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل من إنشاء Yohei Nakajima عام 2023. قرأت PromptQuorum مستودعه على GitHub في 22 ديسمبر 2026: آخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024، وREADME يذكر ترخيص MIT، ونص حلقة المهام من 2023 موجود في أرشيف منفصل.
+- قرأت PromptQuorum المستودع الرئيسي لـ BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) في 22 ديسمبر 2026. هو إعادة بناء من عام 2024 حول إطار عمل لإدارة الوظائف يُدعى functionz، يصونه شخص واحد هو Yohei Nakajima. آخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024؛ وآخر دفع ف
+- المستودع الرئيسي الحالي: ${st.ar('babyagi')} نجمة على GitHub؛ يذكر README ترخيص MIT، لكن PromptQuorum لم تجد ملف LICENSE في المستودع في 22 ديسمبر 2026 ولا يعرض GitHub ترخيصًا؛ أُعيد بناؤه عام 2024 حول إطار functionz
+- النص البرمجي المنتشر الأصلي: مجمّد منذ سبتمبر 2024 في مستودع babyagi_archive الذي يحتوي ملف LICENSE بترخيص MIT، ولا تطوير إضافي
+- النماذج المحلية: يوثّق README النص المؤرشف llama.cpp (Llama وAlpaca وVicuna وGPT4All)؛ أما README المستودع المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI
+- لم تجد PromptQuorum منتجًا مدفوعًا ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها
+- الإصدارات: يعرض PyPI الإصدار 0.1.4 (رُفع في 11 أكتوبر 2024)؛ ولا يحتوي المستودع على إصدار منشور في GitHub، وفيه وسم واحد هو v0.1.0 بتاريخ 23 أبريل 2023
+- الأمان: تستدعي الشيفرة المصدرية exec() على شيفرة الوظائف المخزّنة، ولم تجد PromptQuorum شيفرة تسجيل دخول للوحة التحكم، ويقيّم تحليل الجاهزية في المستودع نفسه الأمان بـ 2/10
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل أنشأه Yohei Nakajima عام 2023؛ يذكر README ترخيص MIT، ونص حلقة المهام الأصلي المنتشر مجمّد في مستودع أرشيف، والمستودع الرئيسي إعادة بناء من 2024 حول إطار عمل مختلف باسم functionz.
+- BabyAGI الذي يتذكره الجميع — نص برمجي ينشئ قائمة مهامه ويعمل عليها — ما زال موجودًا في أرشيف، لكنه ليس ما تثبّته اليوم. المستودع الحالي إطار عمل أصغر يصونه شخص واحد لوظائف يمكن للذكاء الاصطناعي تسجيلها واستدعاؤها؛ يوثّق README الخاص به مفتاح واجهة برمجة OpenAI، بينما يوثّق النص المؤرشف مسار llama.cp
+- MIT بحسب README المستودع الرئيسي الذي لا يحتوي ملف LICENSE؛ أما الأرشيف وBabyAGI 2o وBabyAGI 3 فيعرض GitHub لها ترخيص MIT (قُرئ في 22 ديسمبر 2026)
+- أنشأه Yohei Nakajima؛ نُشر لأول مرة في 2023، أحد أوائل النصوص البرمجية للوكلاء المستقلين التي انتشرت بسرعة
+- النماذج المحلية: يوثّق README النص المؤرشف وحده مسارًا (llama.cpp)؛ ولا يوثّق المستودع الرئيسي سوى مفتاح واجهة برمجة OpenAI
+- لم تجد PromptQuorum منتجًا تجاريًا ولا خطة مدفوعة ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها
+- الأمان: ينفّذ الإطار شيفرة الوظائف المخزّنة بـ exec()، ولم تجد PromptQuorum تسجيل دخول في شيفرة لوحة التحكم
+- لا تحديث منذ 31 يناير 2026 — أي قبل 325 يومًا من قراءة PromptQuorum للمستودع في 22 ديسمبر 2026 — وذلك التحديث أضاف ملف توثيق فقط؛ وآخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024. قد يكون المشروع غير مُصان، ولا يوجد إصدار منشور على GitHub، ويصفه README بأنه تجريبي. تحقق من المستودع قبل الاعتماد عليه.
+- إذا كنت تبحث عن الوكيل الكلاسيكي "قائمة المهام المستقلة"، فهذا الكود موجود في مستودع babyagi_archive، وليس في مستودع babyagi الحالي — فهما قاعدتا كود مختلفتان تحت نفس الاسم.
+- **أنشأ Yohei Nakajima مشروع BabyAGI ويصونه بمفرده؛ وكان آخر تغيير في الشيفرة في 11 أكتوبر 2024.** نشر المشروع لأول مرة في 2023 كنص برمجي صغير بلغة Python يوضّح حلقة مهام مستقلة: استدعاء لنموذج لغوي كبير ينشئ مهامًا جديدة، واستدعاء آخر يرتبها حسب الأولوية، وثالث ينفّذ المهمة الأعلى أولوية، ويُخزَّن ا
+- لم يعد ذلك النص البرمجي الأصلي هو قاعدة الكود النشطة. يوضح ملف README الخاص به بصراحة: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." يحتوي المستودع على [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) اليوم على مشروع مخت
+- مشاريع جانبية منفصلة من نفس المؤلف تستكشف وكلاء ذاتيي البناء ومساعدًا مستقلًا بسيطًا — [babyagi-2o](https://github.com/yoheinakajima/babyagi-2o) و[babyagi3](https://github.com/yoheinakajima/babyagi3)
+- التزام "upgraded default model to 4o-mini"؛ ويعرض PyPI الإصدار 0.1.4 في اليوم نفسه
+- يضيف [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)، توثيق فقط؛ ويقيّم الشيفرة بـ "NOT PRODUCTION READY"
+- قرأت PromptQuorum مستودعات GitHub وصفحة PyPI وملفات المشروع في 22 ديسمبر 2026. لم تثبّت PromptQuorum BabyAGI ولم تشغّله.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) إطار عمل مفتوح المصدر مبني بلغة Python لبناء وكلاء ذكاء اصطناعي مستقلين. يذكر README أنه يُنشر بترخيص MIT، لكن PromptQuorum لم تجد ملف LICENSE في المستودع في 22 ديسمبر 2026. شكله الحالي يتمحور حول functionz — نظام
+- قابل للتثبيت عبر `pip install babyagi` (يعرض PyPI الإصدار 0.1.4 المرفوع في 11 أكتوبر 2024؛ وتذكر بياناته الوصفية Python 3.6 أو أحدث، بينما يذكر pyproject.toml الإصدار 3.10 أو أحدث وأقل من 3.12)
+- التبعيات المدرجة في requirements.txt: ‏Flask وSQLAlchemy (أقل من 2.0) وcryptography وscikit-learn وlitellm وopenai
+- حلقة بهدف واحد: استدعاء لنموذج لغوي كبير يولّد قائمة مهام نحو هدف، واستدعاء آخر يعيد ترتيبها حسب الأولوية، وثالث ينفّذ المهمة الأعلى أولوية عبر واجهة برمجة OpenAI، ويُخزَّن الناتج في قاعدة بيانات متجهية بحيث يمكن لتوليد المهام اللاحقة الرجوع إلى النتائج السابقة. كانت تعمل كنص برمجي مستقل لا كحزمة. ي
+- بدلًا من حلقة مهام ثابتة، تتيح حزمة babyagi الحالية تسجيل وظائف Python عشوائية، وتتبّع تبعياتها، وتشغيلها من لوحة تحكم أو برمجيًا. يقدم وظائف تجريبية "self-build" تستخدم نموذجًا لغويًا كبيرًا لكتابة وظائف جديدة لمهمة موصوفة، لكن README يصنّفها كتجريبية ويحذّر من أن الكود المولَّد "قد يحتاج إلى تحسين
+- كيف يعمل نص BabyAGI الأصلي وكيف يُشغَّل؟
+- **يشغّل النص الأصلي حلقة لا تنتهي: يأخذ أول مهمة من قائمة، وينفّذها بنموذج لغوي، ويحفظ النتيجة، وينشئ منها مهام جديدة، ويعيد ترتيب القائمة.** قرأت PromptQuorum ملف README في [مستودع babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)، وهو لقطة من سبتمبر 2024، في 22 ديسمبر 2026؛ والنقا
+- الحلقة: أخذ أول مهمة وإرسالها إلى وكيل التنفيذ (واجهة برمجة OpenAI افتراضيًا)، ثم إثراء النتيجة وحفظها في قاعدة بيانات متجهية، ثم إنشاء مهام جديدة وإعادة ترتيب أولويات القائمة
+- النماذج: يذكر README أنه يعمل مع "all OpenAI models, as well as Llama and its variations through Llama.cpp" (جميع نماذج OpenAI، وكذلك Llama ومتغيراته عبر llama.cpp)؛ والنموذج الافتراضي gpt-3.5-turbo
+- التشغيل: استنسخ [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (أمر الاستنساخ في README الخاص به يشير إلى مستودع babyagi المُعاد بناؤه الذي يحتوي شيفرة مختلفة)، ثم ثبّت requirements.txt، وانسخ .env.example إلى .env، واضبط OPENAI_API_KEY وOPENAI_API_MODEL وTABLE_NAME، ثم شغّل `py
+- التكلفة: يحذّر README من أن تشغيل النص باستمرار قد يؤدي إلى استخدام مرتفع لواجهة البرمجة
+- قرأت PromptQuorum هذه الخطوات في README ولم تشغّل النص البرمجي.
+- **النص المؤرشف من 2023 وحده يوثّق مسارًا إلى النماذج المحلية؛ أما مستودع BabyAGI المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI.** قرأت PromptQuorum ملفَّي README في 22 ديسمبر 2026 ولم تشغّل أيًّا من النسختين.
+- يذكر README النص المؤرشف أنه يعمل مع Llama ومتغيراته عبر llama.cpp؛ ويتطلب إعداده حزمة llama-cpp وأوزان نموذجك الخاصة، مع `LLAMA_MODEL_PATH` و`LLM_MODEL=llama` (أو الخيار `-l`) في ملف الإعدادات
+- يخزّن المستودع المُعاد بناؤه المبني على functionz بيانات الاعتماد عبر `babyagi.add_key_wrapper(\'openai_api_key\', ...)`؛ ولا يذكر README الخاص به Ollama ولا LM Studio ولا أي خادم محلي آخر، وتمرّر حزم الوظائف المرفقة أسماء نماذج ثابتة (gpt-4o وgpt-4o-mini وgpt-3.5-turbo) إلى مكتبة litellm
+- [توثيق LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) يصف BabyAGI بأنه يعتمد على litellm لتشغيل حلقات الوكيل عبر مزوّدي نماذج لغوية مختلفين؛ ولم تجد PromptQuorum إعدادًا موثّقًا في BabyAGI لتوجيه الحزم إلى خادم محلي
+- يذكر README مشروع BabyAGI 2o، وهو مستودع منفصل، إعداد `LITELLM_MODEL` وعبارة "any other models supported by litellm that support tool calling" (أي نماذج أخرى يدعمها litellm وتدعم استدعاء الأدوات)؛ وآخر دفع فيه بتاريخ 19 أكتوبر 2024
+- هذه فجوة لقراء هذا الموقع: على عكس أدوات استدعاء الأدوات مثل [Cline أو Continue.dev التي جرى تقييمها لاستخدام الوكلاء المحليين](/ar/power-local-llm/autonomous-local-agents-actually-work)، لا يوثّق مسارًا إلى نموذج مستضاف ذاتيًا سوى نص BabyAGI المؤرشف، ولم تجرّبه PromptQuorum
+- إذا كان الهدف تشغيل حلقة وكيل مستقل بالكامل على عتاد محلي، فالنص المؤرشف هو النسخة الوحيدة من BabyAGI التي يوثّق README الخاص بها مسارًا محليًا (llama.cpp)، وهو لقطة من 2023؛ تعامل مع BabyAGI أساسًا كمرجع تاريخي وإطار وظائف صغير.
+- ثبّت الحزمة: `pip install babyagi`. يعرض PyPI الإصدار 0.1.4، المرفوع في 11 أكتوبر 2024.
+- أنشئ نصًا برمجيًا بسيطًا يشغّل لوحة التحكم: `import babyagi`، ثم `app = babyagi.create_app(\'/dashboard\')` و`app.run(host=\'0.0.0.0\', port=8080)`. ربط الخادم بالعنوان 0.0.0.0 يجعل لوحة التحكم متاحة لأجهزة أخرى على الشبكة؛ أما 127.0.0.1 فيبقيها على جهازك وحده.
+- يوثّق README مفتاح واجهة برمجة OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`)، وتمرّر حزم الوظائف التي قرأتها PromptQuorum أسماء نماذج OpenAI ثابتة إلى litellm (gpt-4o وgpt-4o-mini؛ وإضافة واحدة تستخدم gpt-3.5-turbo). لم تشغّل PromptQuorum BabyAGI، ولذلك لم تجرّب مزوّدين آخرين.
+- يحدد ملف pyproject.toml الخاص بالمشروع إصدار Python 3.10 أو أحدث وأقل من 3.12، إلى جانب Flask ومجموعة صغيرة من الحزم الداعمة؛ وتذكر البيانات الوصفية لـ PyPI للإصدار 0.1.4 الإصدار Python 3.6 أو أحدث، فالمصدران لا يتفقان (قُرئ في 22 ديسمبر 2026).
+- هل تشغيل BabyAGI آمن؟ ماذا تُظهر الشيفرة المصدرية
+- **ينفّذ BabyAGI شيفرة وظائف مخزّنة ولم تجد PromptQuorum تسجيل دخول في شيفرة لوحة التحكم الخاصة به، لذا شغّله فقط على جهاز أو حاوية يمكنك التخلص منها.** قرأت PromptQuorum الشيفرة المصدرية للمستودع وملف CODE_READINESS_ANALYSIS.md الخاص به في 22 ديسمبر 2026؛ ولم تشغّل البرنامج ولم تهاجمه.
+- تنفيذ الشيفرة: يستدعي `functionz/core/execution.py` الدالة `exec()` في Python على الشيفرة المخزّنة لكل وظيفة، ويشغّل `pip install` للتبعيات المعلنة عبر عملية فرعية
+- الأسرار: يحقن الملف نفسه كل مفتاح سري مخزّن في نطاق كل وظيفة، ويكتب `db/models.py` مفتاح التشفير في ملف `encryption_key.json` بنص صريح
+- الوصول: لم يعثر بحث عن auth وlogin وtoken وpassword في وحدتي لوحة التحكم وواجهة البرمجة على أي تطابق، ومثال README يربط الخادم بالعنوان 0.0.0.0
+- يخلص ملف [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) في المستودع نفسه، المضاف في 31 يناير 2026، إلى "NOT PRODUCTION READY" ويقيّم الأمان بـ 2/10 والاختبارات بـ 0/10 والإجمالي بـ 3/10
+- يذكر README مشروع BabyAGI 2o أنه يثبّت تبعيات وينفّذ شيفرة صادرة عن النموذج اللغوي، وينصح بتشغيله في بيئة آمنة
+- هذه ملاحظات من قراءة الشيفرة المصدرية، وليست تدقيقًا أمنيًا.
+- **يناسب BabyAGI المطورين الفضوليين حول نموذج تسجيل الوظائف أو الذين يدرسون تاريخ تصميم الوكلاء المستقلين — وهو خيار ضعيف لمن يحتاج اليوم وكيلًا جاهزًا للإنتاج أو داعمًا للنماذج المحلية.** هذا ما يقوله README الخاص بالمشروع نفسه.
+- أردت دراسة أحد تصاميم الوكلاء المستقلين الأصلية، بما في ذلك حلقة المهام المجمّدة من 2023 في babyagi_archive
+- احتجت إطار عمل وكلاء جاهزًا للإنتاج أو مدعومًا بنشاط — ينصح README صراحةً بعدم استخدامه في الإنتاج
+- احتجت مسارًا عبر Ollama أو LM Studio — لا يذكر أيٌّ من ملفَّي README مسارًا كهذا، ولا يوثّق llama.cpp سوى النص المؤرشف
+- يشترك BabyAGI مع AutoGPT في أصل الانتشار الفيروسي لعام 2023، ونهجه القائم على الوظائف والرسم البياني يدعو للمقارنة مع أطر تنسيق أحدث. نشاط الصيانة هو الفارق الأوضح. تعرض خلايا عمود الصيانة أحدث إصدار أو آخر تعديل للشيفرة قرأته PromptQuorum على GitHub في 22 ديسمبر 2026.
+- MIT (README؛ بلا ملف LICENSE)
+- آخر شيفرة: 11 أكتوبر 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- مؤرشف؛ آخر دفع 29 أبريل 2025
+- لتحليل كامل لملكية Langflow ومسار استضافته الذاتية، راجع [مراجعة Langflow](/ar/power-local-llm/langflow-visual-ai-orchestration-review). ولمعرفة مدى أداء حزم الوكلاء المحليين فعليًا في المهام الحقيقية، راجع [وكلاء الذكاء الاصطناعي المحليون في 2026: ما الذي يعمل فعليًا](/ar/power-local-llm/autonomous
+- لا توثّق قاعدة الكود المُعاد بناؤها سوى مفتاح واجهة برمجة OpenAI، وتمرّر حزم وظائفها أسماء نماذج OpenAI ثابتة إلى litellm. النص المؤرشف من 2023 وحده يوثّق مسارًا محليًا عبر llama.cpp، ولم تجرّبه PromptQuorum.
+- الخطأ 4: استنساخ المستودع الخطأ للنص البرمجي الأصلي
+- يطلب README مستودع babyagi_archive استنساخ [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)، وهو يحتوي الآن على إعادة بناء functionz. استنسخ [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) للحصول على حلقة 2023.
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل أنشأه Yohei Nakajima. كانت نسخة 2023 نصًا برمجيًا بلغة Python ينشئ المهام ويرتّبها وينفّذها بنموذج لغوي في حلقة متكررة؛ والمستودع الحالي على GitHub إعادة بناء من 2024 باسم functionz. قرأت PromptQuorum المستودعين في 22 ديسمبر 2026.
+- هل «Baby AGI» هو نفسه BabyAGI؟
+- نعم. «Baby AGI» كتابة شائعة لاسم BabyAGI، مشروع الوكيل المستقل مفتوح المصدر الذي نشره Yohei Nakajima عام 2023. يشير الاسم إلى AGI (الذكاء الاصطناعي العام)، لكن [شرح IBM](https://www.ibm.com/think/topics/babyagi) يذكر أن BabyAGI "is not an example of AGI".
+- يصف README المستودع الحالي بأنه إطار عمل تجريبي لوكيل مستقل ذاتي البناء. ويصف [شرح IBM](https://www.ibm.com/think/topics/babyagi) BabyAGI بأنه "educational sandbox" (أقرب إلى بيئة تعليمية منه إلى تطبيق بمستوى الإنتاج).
+- هل BabyAGI ذكاء اصطناعي عام؟
+- لا. يذكر [شرح IBM](https://www.ibm.com/think/topics/babyagi) أن BabyAGI "is not an example of AGI"؛ فهو حلقة لإدارة المهام مبنية على استدعاءات نموذج لغوي.
+- كيف أشغّل نص BabyAGI الأصلي؟
+- استنسخ مستودع babyagi_archive، وثبّت requirements.txt، وانسخ .env.example إلى .env، واضبط OPENAI_API_KEY وOPENAI_API_MODEL وTABLE_NAME، ثم شغّل `python babyagi.py` كما يصف README. قرأت PromptQuorum هذه الخطوات في 22 ديسمبر 2026 ولم تشغّل النص.
+- وجدت PromptQuorum عند قراءة الشيفرة المصدرية في 22 ديسمبر 2026 أن شيفرة الوظائف المخزّنة تُنفَّذ بـ exec() وأن شيفرة لوحة التحكم لا تحتوي تسجيل دخول؛ ويقيّم تحليل الجاهزية في المستودع نفسه الأمان بـ 2/10. شغّله فقط في بيئة يمكن التخلص منها. هذا ليس تدقيقًا أمنيًا.
+- أنشأ Yohei Nakajima مشروع BabyAGI ونشره أول مرة عام 2023؛ ويصفه README بأنه يعمل عليه وحده في المساء وعطلات نهاية الأسبوع.
+- لم تُجرَ على المستودع الرئيسي (المبني على functionz) أي تعديلات على الشيفرة منذ 11 أكتوبر 2024؛ وآخر التزام فيه، في 31 يناير 2026، أضاف ملف توثيق، فبحسب قراءة PromptQuorum في 22 ديسمبر 2026 قد يكون غير مُصان. نص حلقة المهام الأصلي من 2023 مجمّد ولم يتلقَّ أي تحديث منذ نقله إلى مستودع babyagi_archive
+- يذكر README المستودع الرئيسي ترخيص MIT، ويدرج setup.py والبيانات الوصفية في PyPI تصنيف MIT، لكن PromptQuorum لم تجد فيه ملف LICENSE في 22 ديسمبر 2026 ولا يعرض GitHub له ترخيصًا. أما الأرشيف وBabyAGI 2o وBabyAGI 3 فيعرض GitHub لها ترخيص MIT.
+- النص المؤرشف من 2023 وحده يوثّق مسارًا محليًا: يذكر README الخاص به أنه يعمل مع Llama ومتغيراته عبر llama.cpp. أما README المستودع المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI ولا يذكر Ollama. قرأت PromptQuorum ملفَّي README في 22 ديسمبر 2026 ولم تشغّل أيًّا من النسختين.
+- تجربتان لاحقتان ومنفصلتان من Yohei Nakajima. يستكشف BabyAGI 2o وكيلًا ذاتي البناء بسيطًا يكتب أدواته ويسجّلها (آخر دفع في 19 أكتوبر 2024)؛ ويوصف BabyAGI 3 (أُنشئ مستودعه في 28 يناير 2026 وآخر دفع فيه في 7 مارس 2026) بأنه مساعد مستقل بسيط مع جدولة وإدارة أسرار وذاكرة قائمة على الرسوم البيانية. كلاهما
+- يمكن تنزيل البرنامج مجانًا وفق شروط الترخيص الموضحة أعلاه، ولم تجد PromptQuorum خطة مدفوعة ولا منتجًا مستضافًا ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها. تشغيله بمفتاح واجهة برمجة OpenAI يترتب عليه رسوم استخدام OpenAI، كما يحذّر README الأرشيف من استخدام مرتفع لواجهة البرمجة.
+- قرأت PromptQuorum في 22 ديسمبر 2026 أن المستودع الرئيسي يحمل ${st.ar('babyagi')} نجمة على GitHub، وهو ما يعكس تأثيره بوصفه من أوائل مشاريع الوكلاء المستقلين انتشارًا. راجع المستودع مباشرة للاطلاع على الرقم الحالي لأن عدد النجوم يتغير باستمرار.
+- يذكر README المشروع أن شخصًا واحدًا يصونه "في المساء وعطلات نهاية الأسبوع" وأنه "غير مخصص للاستخدام في الإنتاج"؛ ويخلص ملف CODE_READINESS_ANALYSIS.md في المستودع نفسه إلى "NOT PRODUCTION READY".
+- ظهر كلاهما عام 2023 كمشروعين مبكرين منتشرين للوكلاء المستقلين. قرأت PromptQuorum أن أحدث إصدار لـ AutoGPT على GitHub مؤرخ في 21 ديسمبر 2026؛ أما التصميم الأصلي لـ BabyAGI فجُمّد عام 2024 وتحوّل مستودعه النشط إلى إطار وظائف أصغر يصونه شخص واحد، وآخر تعديل على شيفرته في 11 أكتوبر 2024.
+- المستودع الحالي المبني على functionz وREADME وCODE_READINESS_ANALYSIS.md، قُرئت في 22 ديسمبر 2026.
+- اللقطة المجمّدة من سبتمبر 2024 لنص حلقة المهام الأصلي مع ملف LICENSE بترخيص MIT؛ قُرئت في 22 ديسمبر 2026.
+- مستودع المشروع الجانبي BabyAGI 3 (أُنشئ في 28 يناير 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o على GitHub
+- مستودع المشروع الجانبي BabyAGI 2o؛ قُرئ في 22 ديسمبر 2026.
+- https://pypi.org/project/babyagi/
+- سجل الإصدارات والبيانات الوصفية للحزمة (0.1.4، رُفعت في 11 أكتوبر 2024)؛ قُرئ في 22 ديسمبر 2026.
+- https://www.ibm.com/think/topics/babyagi
+- شرح لحلقة المهام وPinecone وإعادة البناء "BabyAGI 2" (بالإنجليزية)؛ قُرئ في 22 ديسمبر 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- صفحة توثيق LiteLLM الخاصة بـ BabyAGI؛ قُرئت في 22 ديسمبر 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT على GitHub
+- ملفات الترخيص وأحدث إصدار (21 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI على GitHub
+- ترخيص MIT وأحدث إصدار (19 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph على GitHub
+- ترخيص MIT وأحدث إصدار (22 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow على GitHub
+- ترخيص MIT وأحدث إصدار (15 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT على GitHub
+- مستودع مؤرشف، ترخيص GPL-3.0، آخر دفع في 29 أبريل 2025؛ قُرئ في 22 ديسمبر 2026.
+- [مراجعة Hermes Agent: وكيل ذكاء اصطناعي ذاتي الاستضافة](/ar/power-local-llm/hermes-agent-review) — مراجعة PromptQuorum لوكيل مستقل ذاتي الاستضافة بذاكرة دائمة وحلقة مهارات، للقراء الذين يبحثون عن بديل لمعمارية BabyAGI التاريخية.
+- [وكلاء الذكاء الاصطناعي المحليون في 2026: ما يعمل فعلاً (وما يستمر في الفشل)](/ar/power-local-llm/autonomous-local-agents-actually-work) — مقارنة مُختبرة لحزم الوكلاء المحليين، للقراء الذين يحتاجون إعدادًا محليًا فعّالًا بدلًا من مرجع تاريخي مثل BabyAGI.
+- [Langflow: أداة بصرية مفتوحة المصدر أصبحت ملكًا لـ IBM](/ar/power-local-llm/langflow-visual-ai-orchestration-review) — أداة بناء مرئية للوكلاء/RAG للمقارنة.
+- BabyAGI란? 개요·라이선스·로컬 LLM 지원 리뷰
+- BabyAGI는 2023년 "자율 AI 에이전트"라는 표현을 대중화한 프로젝트다——스스로 할 일 목록을 만들고, 이를 처리하고, 결과로부터 새로운 작업을 생성하는 작은 Python 스크립트였다. 오늘날 설치할 수 있는 프로젝트는 더 이상 그 스크립트가 아니다. 개발자 Yohei Nakajima는 이를 전혀 다른 아키텍처로 재구축했고, 원본 코드는 별도의 아카이브 저장소에 동결된 채로 남아 있다. PromptQuorum은 2026년 12월 22일에 GitHub 저장소, PyPI 페이지, 프로젝트 파일을 읽었으며 BabyAGI를 실행하
+- BabyAGI란? PromptQuorum이 GitHub를 읽었다: 마지막 코드 변경 2024년 10월 11일, README는 MIT, LICENSE 파일 없음, llama.cpp는 아카이브에만.
+- BabyAGI는 Yohei Nakajima가 2023년에 만든 오픈소스 자율 에이전트 프로젝트다. PromptQuorum이 2026년 12월 22일에 GitHub 저장소를 읽은 결과, 마지막 코드 변경은 2024년 10월 11일이고 README는 MIT라고 밝히며, 2023년의 작업 루프 스크립트는 별도의 아카이브에 있다.
+- PromptQuorum은 2026년 12월 22일에 BabyAGI의 메인 저장소([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi))를 읽었다. functionz라는 함수 관리 프레임워크를 중심으로 2024년에 재구축된 버전이며, Yohei Nakajima 한 사람이 관리한다. 마지막 코드 변경은 2024년 10월 11일이고, 2026년 1월 31일의 마지막 푸시는 문서 파일만 추가했으므로 유지보수가 중단되었을 수 있다. BabyAGI를 유명하게 
+- 현재 메인 저장소: GitHub 스타 ${st.ko('babyagi')}개; README는 MIT라고 밝히지만 PromptQuorum은 2026년 12월 22일에 저장소에서 LICENSE 파일을 찾지 못했고 GitHub도 라이선스를 표시하지 않음; 2024년 functionz 프레임워크로 재구축
+- 원본 바이럴 스크립트: 2024년 9월부터 babyagi_archive 저장소에 동결되어 있으며 MIT LICENSE 파일이 있고 이후 개발 없음
+- 로컬 모델: 아카이브된 스크립트의 README에는 llama.cpp(Llama, Alpaca, Vicuna, GPT4All)가 문서화되어 있고, 재구축된 저장소의 README에는 OpenAI API 키만 문서화되어 있음
+- PromptQuorum이 읽은 프로젝트 페이지에서는 유료 제품이나 제휴 프로그램을 찾지 못했음
+- 릴리스: PyPI에는 0.1.4(2024년 10월 11일 업로드)가 올라 있고, 저장소에는 GitHub 릴리스가 없으며 태그는 2023년 4월 23일자 v0.1.0 하나뿐임
+- 보안: 소스 코드는 저장된 함수 코드에 exec()를 호출하고, PromptQuorum은 대시보드의 로그인 코드를 찾지 못했으며, 저장소 자체의 준비 상태 분석은 보안을 2/10으로 평가함
+- BabyAGI는 Yohei Nakajima가 2023년에 만든 오픈소스 자율 에이전트 프로젝트로 README는 MIT 라이선스라고 밝힌다. 바이럴이 된 원본 작업 루프 스크립트는 아카이브 저장소에 동결되어 있고, 메인 저장소는 functionz라는 다른 프레임워크를 중심으로 2024년에 재구축된 버전이다.
+- 모두가 기억하는 BabyAGI——스스로 할 일 목록을 만들고 처리하던 스크립트——는 아카이브에 남아 있지만 오늘 설치하는 것은 아니다. 현재 저장소는 AI가 등록하고 호출할 수 있는 함수를 위한, 더 작고 1인이 관리하는 프레임워크이며 README에는 OpenAI API 키만 문서화되어 있다. 반면 아카이브된 스크립트에는 로컬 모델용 llama.cpp 경로가 문서화되어 있다.
+- 메인 저장소의 README는 MIT라고 밝히지만 LICENSE 파일은 없다. 아카이브, BabyAGI 2o, BabyAGI 3는 GitHub에서 MIT 라이선스로 표시된다(2026년 12월 22일에 읽음)
+- 로컬 모델: 아카이브된 스크립트의 README만 경로(llama.cpp)를 문서화하며, 메인 저장소는 OpenAI API 키만 문서화한다
+- PromptQuorum이 읽은 프로젝트 페이지에서는 상용 제품, 유료 요금제, 제휴 프로그램을 찾지 못했음
+- 보안: 프레임워크는 저장된 함수 코드를 exec()로 실행하며, PromptQuorum은 대시보드 코드에서 로그인을 찾지 못했음
+- 2026년 1월 31일 이후 업데이트가 없습니다. PromptQuorum이 2026년 12월 22일에 저장소를 읽기 325일 전이며, 그 업데이트도 문서 파일 추가뿐이었습니다. 마지막 코드 변경은 2024년 10월 11일입니다. 유지보수가 중단되었을 수 있고, GitHub 공개 릴리스가 없으며, README도 실험적이라고 밝힙니다. 의존하기 전에 저장소를 확인하세요.
+- 그 원본 스크립트는 더 이상 활성 코드베이스가 아니다. 자체 README는 분명히 밝힌다: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." 오늘날 [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) 저장소에는 다른 프로젝트가 있다——README는 이를 "self-building autonomous agent를 위한 실험적 
+- 커밋 "upgraded default model to 4o-mini"; 같은 날 PyPI에 0.1.4가 올라옴
+- [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) 추가(문서만); 코드를 "NOT PRODUCTION READY"로 평가
+- PromptQuorum은 2026년 12월 22일에 GitHub 저장소, PyPI 페이지, 프로젝트 파일을 읽었다. PromptQuorum은 BabyAGI를 설치하거나 실행하지 않았다.
+- BabyAGI([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi))는 자율 AI 에이전트를 구축하기 위한 오픈소스 Python 프레임워크다. README는 MIT 라이선스로 공개되었다고 밝히지만, PromptQuorum은 2026년 12월 22일에 저장소에서 LICENSE 파일을 찾지 못했다. 현재 형태는 functionz를 중심으로 한다——메타데이터(의존성, 필요한 API 키, 설명)를 포함해 Python 함수를 등록하고, 실행하고, 로컬 웹 대
+- `pip install babyagi`로 설치 가능 (PyPI에는 2024년 10월 11일에 업로드된 0.1.4가 올라 있으며, 메타데이터는 Python 3.6 이상, pyproject.toml은 3.10 이상 3.12 미만으로 적혀 있다)
+- requirements.txt에 적힌 의존성: Flask, SQLAlchemy(2.0 미만), cryptography, scikit-learn, litellm, openai
+- 단일 목표 루프였다: 한 LLM 호출이 목표를 향한 작업 목록을 생성하고, 다른 호출이 우선순위에 따라 재정렬하고, 세 번째가 OpenAI API를 통해 최상위 작업을 실행하며, 결과는 벡터 데이터베이스에 저장되어 향후 작업 생성이 과거 결과를 참조할 수 있었다. 패키지가 아닌 독립 스크립트로 실행되었다. 아카이브의 README는 기본 모델을 gpt-3.5-turbo, 기본 벡터 데이터베이스를 로컬 Chroma로 적고 Weaviate와 Pinecone은 선택 사항으로 둔다. [IBM의 해설](https://www.ibm.com/th
+- 고정된 작업 루프 대신, 현재의 babyagi 패키지는 임의의 Python 함수를 등록하고, 그 의존성을 추적하며, 대시보드나 프로그래밍 방식으로 실행할 수 있게 한다. 설명된 작업에 맞춰 LLM으로 새 함수를 작성하는 "self-build" 초안 기능을 제공하지만, README는 이를 실험적이라고 표시하며 생성된 코드가 "개선이 필요할 수 있다"고 경고한다. IBM의 해설은 이 재구축을 "BabyAGI 2"라고 부른다.
+- 원본 BabyAGI 스크립트는 어떻게 작동하고, 어떻게 실행하는가?
+- **원본 스크립트는 끝없는 루프 하나를 돌린다: 목록의 첫 작업을 가져와 LLM으로 실행하고, 결과를 저장하고, 거기서 새 작업을 만들고, 목록을 재정렬한다.** PromptQuorum은 2026년 12월 22일에 2024년 9월 스냅샷인 [babyagi_archive 저장소](https://github.com/yoheinakajima/babyagi_archive)의 README를 읽었으며, 아래 내용은 그 README를 따른다.
+- 루프: 첫 작업을 꺼내 실행 에이전트(기본값은 OpenAI API)에 보내고, 결과를 보강해 벡터 데이터베이스에 저장한 뒤, 새 작업을 만들고 목록의 우선순위를 다시 정한다
+- 모델: README에 따르면 "all OpenAI models, as well as Llama and its variations through Llama.cpp"(모든 OpenAI 모델과 llama.cpp를 통한 Llama 및 그 변형)와 함께 작동하며 기본 모델은 gpt-3.5-turbo다
+- 실행: [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)를 클론하고(README의 클론 명령은 다른 코드를 담은 재구축된 babyagi 저장소를 가리킨다), requirements.txt를 설치하고, .env.example을 .env로 복사하고, OPENAI_API_KEY, OPENAI_API_MODEL, TABLE_NAME을 설정한 뒤 `python babyagi.py` 또는 `docker-compose up`으로 시작한다
+- 비용: README는 스크립트를 계속 실행하면 API 사용량이 많아질 수 있다고 경고한다
+- PromptQuorum은 README에서 이 단계들을 읽었을 뿐 스크립트를 실행하지는 않았다.
+- **로컬 모델로 가는 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며, 재구축된 BabyAGI 저장소에는 OpenAI API 키만 문서화되어 있다.** PromptQuorum은 2026년 12월 22일에 두 README를 읽었고 어느 버전도 실행하지 않았다.
+- 아카이브된 스크립트의 README는 llama.cpp를 통해 Llama와 그 변형으로 작동한다고 밝힌다. 설정에는 llama-cpp 패키지, 직접 준비한 모델 가중치, 설정 파일의 `LLAMA_MODEL_PATH`와 `LLM_MODEL=llama`(또는 `-l` 옵션)가 필요하다
+- 재구축된 functionz 저장소는 `babyagi.add_key_wrapper(\'openai_api_key\', ...)`로 자격 증명을 저장한다. README에는 Ollama, LM Studio 등 다른 로컬 서버에 대한 언급이 없고, 함께 제공되는 함수 팩은 고정된 모델 이름(gpt-4o, gpt-4o-mini, gpt-3.5-turbo)을 litellm 라이브러리에 넘긴다
+- [LiteLLM 문서](https://docs.litellm.ai/docs/projects/babyagi)는 BabyAGI가 여러 LLM 제공업체에 걸쳐 에이전트 루프를 실행하기 위해 litellm에 의존한다고 설명한다. PromptQuorum은 함수 팩을 로컬 서버로 향하게 하는 BabyAGI 설정이 문서화된 것을 찾지 못했다
+- 별도 저장소인 BabyAGI 2o는 README에 `LITELLM_MODEL` 설정과 "any other models supported by litellm that support tool calling"(도구 호출을 지원하는 litellm 지원 모델)을 적어 두었다. 마지막 푸시는 2024년 10월 19일이다
+- 이는 이 사이트 독자에게 공백이다: [로컬 에이전트 용도로 평가된 Cline이나 Continue.dev](/ko/power-local-llm/autonomous-local-agents-actually-work)와 같은 도구 호출 하네스와 달리, 자체 호스팅 모델로 가는 경로를 문서화한 것은 아카이브된 BabyAGI 스크립트뿐이며 PromptQuorum은 그 경로를 시도해 보지 않았다
+- 목표가 자율 에이전트 루프를 완전히 로컬 하드웨어에서 실행하는 것이라면, README가 로컬 경로(llama.cpp)를 문서화한 BabyAGI 버전은 아카이브된 스크립트뿐이며 그것도 2023년의 스냅샷이다. BabyAGI는 주로 역사적 참고자료이자 작은 함수 프레임워크로 취급하라.
+- 패키지를 설치한다: `pip install babyagi`. PyPI에는 2024년 10월 11일에 업로드된 0.1.4 버전이 올라 있다.
+- 대시보드를 시작하는 최소 스크립트를 작성한다: `import babyagi` 다음 `app = babyagi.create_app(\'/dashboard\')`와 `app.run(host=\'0.0.0.0\', port=8080)`. 0.0.0.0에 바인딩하면 네트워크의 다른 기기에서도 대시보드에 접속할 수 있으며, 127.0.0.1에 바인딩하면 내 컴퓨터에서만 접속된다.
+- README에는 OpenAI API 키(`add_key_wrapper(\'openai_api_key\', ...)`)가 문서화되어 있고, PromptQuorum이 읽은 함수 팩은 고정된 OpenAI 모델 이름(gpt-4o, gpt-4o-mini, 플러그인 하나는 gpt-3.5-turbo)을 litellm에 넘긴다. PromptQuorum은 BabyAGI를 실행하지 않았으므로 다른 제공업체는 시도하지 않았다.
+- 프로젝트의 pyproject.toml은 Python 3.10 이상 3.12 미만을 지정하며 Flask와 소수의 지원 패키지도 함께 필요하다. 0.1.4의 PyPI 메타데이터는 Python 3.6 이상이라고 적어 두 기재가 서로 어긋난다(2026년 12월 22일에 읽음).
+- BabyAGI를 안전하게 실행할 수 있나? 소스 코드가 보여 주는 것
+- **BabyAGI는 저장된 함수 코드를 실행하며 PromptQuorum은 대시보드 코드에서 로그인을 찾지 못했으므로, 버릴 수 있는 컴퓨터나 컨테이너에서만 실행하라.** PromptQuorum은 2026년 12월 22일에 저장소의 소스 코드와 저장소 자체의 CODE_READINESS_ANALYSIS.md를 읽었으며, 소프트웨어를 실행하거나 공격하지는 않았다.
+- 코드 실행: `functionz/core/execution.py`는 각 함수의 저장된 코드에 Python의 `exec()`를 호출하고, 선언된 의존성을 위해 하위 프로세스로 `pip install`을 실행한다
+- 비밀 값: 같은 파일이 저장된 모든 비밀 키를 각 함수의 스코프에 주입하며, `db/models.py`는 암호화 키를 평문 `encryption_key.json` 파일에 기록한다
+- 접근: 대시보드와 API 모듈에서 auth, login, token, password를 검색했으나 일치하는 항목이 없었고, README 예제는 서버를 0.0.0.0에 바인딩한다
+- 저장소 자체의 [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)(2026년 1월 31일 추가)는 "NOT PRODUCTION READY"로 결론짓고 보안 2/10, 테스트 0/10, 종합 3/10으로 평가한다
+- BabyAGI 2o의 README는 의존성을 설치하고 LLM 출력에서 나온 코드를 실행한다고 밝히며 안전한 환경에서 실행하라고 안내한다
+- 소스 코드를 읽고 얻은 관찰이며 보안 감사가 아니다.
+- Ollama나 LM Studio로 가는 경로가 필요한 경우——어느 README에도 언급이 없고 llama.cpp를 문서화한 것은 아카이브된 스크립트뿐임
+- BabyAGI는 AutoGPT와 2023년의 바이럴한 출발점을 공유하며, 그 함수-그래프 접근 방식은 더 최신 오케스트레이션 프레임워크와의 비교를 유도한다. 유지보수 활동이 가장 뚜렷한 차이점이다. 유지보수 열의 각 칸은 PromptQuorum이 2026년 12월 22일에 GitHub에서 읽은 최신 릴리스 또는 마지막 코드 변경을 보여 준다.
+- MIT (README 기재, LICENSE 파일 없음)
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- 아카이브됨, 마지막 푸시 2025년 4월 29일
+- BabyAGI를 유명하게 만든 작업 생성-우선순위 지정-실행 루프는 babyagi_archive 저장소에 동결된 스냅샷으로만 보존되어 있다. 활성 상태인 babyagi 저장소는 2024년부터 함수 등록에 기반한 다른 프로젝트다. PromptQuorum이 2026년 12월 22일에 읽은 한국어 해설(Kanaries 한국어 가이드, [velog 글](https://velog.io/@yeongsang2/babyagi-Agent-ai) 등)은 GPT-4와 Pinecone 또는 Chroma를 쓰는 2023년 스크립트를 설명하며, 2024년에
+- 재구축된 코드베이스에는 OpenAI API 키만 문서화되어 있고, 그 함수 팩은 고정된 OpenAI 모델 이름을 litellm에 넘긴다. llama.cpp를 통한 로컬 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며 PromptQuorum은 그 경로를 시도해 보지 않았다.
+- 실수 4: 원본 스크립트를 얻으려고 잘못된 저장소를 클론함
+- babyagi_archive의 README는 [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)를 클론하라고 안내하지만, 그곳에는 지금 functionz 재구축 버전이 있다. 2023년 루프를 얻으려면 [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)를 클론하라.
+- BabyAGI는 Yohei Nakajima가 만든 오픈소스 자율 에이전트 프로젝트다. 2023년 버전은 작업을 만들고 우선순위를 정해 LLM으로 반복 실행하는 Python 스크립트였고, 지금 GitHub의 저장소는 functionz라는 2024년 재구축 버전이다. PromptQuorum은 2026년 12월 22일에 두 저장소를 모두 읽었다.
+- Baby AGI는 BabyAGI와 같은 것인가?
+- 그렇다. "Baby AGI"는 BabyAGI의 흔한 표기로, Yohei Nakajima가 2023년에 공개한 오픈소스 자율 에이전트 프로젝트를 가리킨다. 이름은 AGI(범용 인공지능)를 연상시키지만, [IBM의 해설](https://www.ibm.com/think/topics/babyagi)은 BabyAGI가 "is not an example of AGI"라고 밝힌다.
+- README는 현재 저장소를 스스로 구축하는 자율 에이전트를 위한 실험적 프레임워크로 설명한다. [IBM의 해설](https://www.ibm.com/think/topics/babyagi)은 BabyAGI를 "educational sandbox"(프로덕션급 애플리케이션이라기보다 교육용 샌드박스에 가깝다)이라고 부른다.
+- 아니다. [IBM의 해설](https://www.ibm.com/think/topics/babyagi)은 BabyAGI가 "is not an example of AGI"라고 밝힌다. LLM 호출에 기반한 작업 관리 루프다.
+- 원본 BabyAGI 스크립트는 어떻게 실행하는가?
+- babyagi_archive 저장소를 클론하고, requirements.txt를 설치하고, .env.example을 .env로 복사하고, OPENAI_API_KEY, OPENAI_API_MODEL, TABLE_NAME을 설정한 뒤 README의 설명대로 `python babyagi.py`를 실행한다. PromptQuorum은 2026년 12월 22일에 이 단계들을 읽었을 뿐 스크립트를 실행하지는 않았다.
+- PromptQuorum이 2026년 12월 22일에 소스 코드를 읽은 결과, 저장된 함수 코드는 exec()로 실행되고 대시보드 코드에는 로그인이 없었다. 저장소 자체의 준비 상태 분석은 보안을 2/10으로 평가한다. 버릴 수 있는 환경에서만 실행하라. 이는 보안 감사가 아니다.
+- Yohei Nakajima가 BabyAGI를 만들어 2023년에 처음 공개했다. README는 그가 저녁과 주말에 혼자 작업한다고 밝힌다.
+- 메인 저장소(functionz 기반)는 2024년 10월 11일 이후 코드 변경이 없고, 2026년 1월 31일의 마지막 커밋은 문서 파일 추가였으므로 PromptQuorum이 2026년 12월 22일에 읽은 바로는 유지보수가 중단되었을 수 있다. 2023년의 원본 작업 루프 스크립트는 동결되어 있으며 2024년 9월 babyagi_archive 저장소로 옮겨진 뒤 업데이트가 없다.
+- 메인 저장소의 README는 MIT라고 밝히고 setup.py와 PyPI 메타데이터도 MIT 분류자를 적고 있지만, PromptQuorum은 2026년 12월 22일에 그 안에서 LICENSE 파일을 찾지 못했고 GitHub도 라이선스를 표시하지 않는다. 아카이브, BabyAGI 2o, BabyAGI 3는 GitHub에서 MIT 라이선스로 표시된다.
+- 로컬 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며, 그 README는 llama.cpp를 통해 Llama와 그 변형으로 작동한다고 밝힌다. 재구축된 저장소의 README에는 OpenAI API 키만 문서화되어 있고 Ollama는 언급되지 않는다. PromptQuorum은 2026년 12월 22일에 두 README를 읽었고 어느 버전도 실행하지 않았다.
+- Yohei Nakajima의 이후 별도 실험이다. BabyAGI 2o는 자기 도구를 직접 작성하고 등록하는 최소한의 자기 구축 에이전트를 탐구한다(마지막 푸시 2024년 10월 19일). BabyAGI 3(저장소 생성 2026년 1월 28일, 마지막 푸시 2026년 3월 7일)는 일정 관리, 비밀 값 관리, 그래프 기반 메모리를 갖춘 최소한의 자율 어시스턴트로 소개된다. 둘 다 메인 babyagi 프로젝트와는 별개의 저장소다.
+- 위에서 설명한 라이선스 조건에 따라 무료로 내려받을 수 있으며, PromptQuorum이 읽은 프로젝트 페이지에서는 유료 요금제, 호스팅 제품, 제휴 프로그램을 찾지 못했다. OpenAI API 키로 실행하면 OpenAI 사용 요금이 발생하고, 아카이브의 README도 API 사용량이 많아질 수 있다고 경고한다.
+- PromptQuorum은 2026년 12월 22일에 메인 저장소의 GitHub 스타 ${st.ko('babyagi')}개를 읽었으며, 이는 초기 바이럴 자율 에이전트 프로젝트 중 하나로서의 영향력을 보여 준다. 스타 수는 계속 변하므로 현재 숫자는 저장소에서 직접 확인하라.
+- 프로젝트 자체 README는 1인이 "저녁과 주말에" 유지보수하며 "본 프로덕션 사용을 의도하지 않았다"고 밝히고, 저장소 자체의 CODE_READINESS_ANALYSIS.md도 "NOT PRODUCTION READY"로 결론짓는다.
+- 둘 다 2023년에 초기 바이럴 자율 에이전트 프로젝트로 등장했다. PromptQuorum은 AutoGPT의 최신 GitHub 릴리스가 2026년 12월 21일자인 것을 읽었다. BabyAGI의 원래 설계는 2024년에 동결되었고 활성 저장소는 더 작고 1인이 관리하는 함수 프레임워크로 바뀌었으며 마지막 코드 변경은 2024년 10월 11일이다.
+- GitHub의 yoheinakajima/babyagi
+- 현재 functionz 기반 저장소, README, CODE_READINESS_ANALYSIS.md. 2026년 12월 22일에 읽음.
+- GitHub의 yoheinakajima/babyagi_archive
+- 원본 작업 루프 스크립트의 2024년 9월 동결 스냅샷으로 MIT LICENSE 파일이 있음. 2026년 12월 22일에 읽음.
+- GitHub의 yoheinakajima/babyagi3
+- 사이드 프로젝트 BabyAGI 3 저장소(2026년 1월 28일 생성). 2026년 12월 22일에 읽음.
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHub의 yoheinakajima/babyagi-2o
+- 사이드 프로젝트 BabyAGI 2o 저장소. 2026년 12월 22일에 읽음.
+- https://pypi.org/project/babyagi/
+- 릴리스 이력과 패키지 메타데이터(0.1.4, 2024년 10월 11일 업로드). 2026년 12월 22일에 읽음.
+- https://www.ibm.com/think/topics/babyagi
+- 작업 루프, Pinecone, "BabyAGI 2" 재구축에 대한 해설(영어). 2026년 12월 22일에 읽음.
+- https://docs.litellm.ai/docs/projects/babyagi
+- BabyAGI에 대한 LiteLLM 문서 페이지. 2026년 12월 22일에 읽음.
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHub의 Significant-Gravitas/AutoGPT
+- 라이선스 파일과 최신 릴리스(2026년 12월 21일). 2026년 12월 22일에 읽음.
+- https://github.com/crewAIInc/crewAI
+- MIT 라이선스와 최신 릴리스(2026년 12월 19일). 2026년 12월 22일에 읽음.
+- https://github.com/langchain-ai/langgraph
+- GitHub의 langchain-ai/langgraph
+- MIT 라이선스와 최신 릴리스(2026년 12월 22일). 2026년 12월 22일에 읽음.
+- https://github.com/langflow-ai/langflow
+- GitHub의 langflow-ai/langflow
+- MIT 라이선스와 최신 릴리스(2026년 12월 15일). 2026년 12월 22일에 읽음.
+- https://github.com/reworkd/AgentGPT
+- 아카이브된 저장소, GPL-3.0, 마지막 푸시 2025년 4월 29일. 2026년 12월 22일에 읽음.
+- [Hermes Agent 리뷰: 셀프 호스팅 AI 에이전트](/ko/power-local-llm/hermes-agent-review) — 지속적 메모리와 스킬 루프를 갖춘 셀프 호스팅 자율 에이전트에 대한 PromptQuorum의 리뷰로, BabyAGI의 역사적 아키텍처를 대체할 것을 찾는 독자를 위한 글.
+- [Langflow 리뷰: MIT 라이선스 오픈소스, 이제는 IBM 소유](/ko/power-local-llm/langflow-visual-ai-orchestration-review) — 비교를 위한 비주얼 에이전트/RAG 빌더.
+
+## 2026-12-22 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- What Is BabyAGI? Review, License and Local LLM Use
+- BabyAGI is the project that made "autonomous AI agent" a mainstream phrase in 2023 — a small Python script that created its own to-do list, worked through it, and generated new tasks from the results. The project you can install today is not that script. Creator Yohei Nakajima rebuilt it around a di
+- What is BabyAGI? PromptQuorum read its GitHub repositories: last code change 11 Oct 2024, MIT per README (no LICENSE file), llama.cpp only in the archive.
+- BabyAGI is Yohei Nakajima\'s open-source autonomous-agent project from 2023. PromptQuorum read its GitHub repository on 22 December 2026: the last code change dates from 11 October 2024, the README says MIT, and the 2023 task-loop script sits in a separate archive.
+- PromptQuorum read the main BabyAGI repository ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) on 22 December 2026. It is a 2024 rebuild around a function-management framework called functionz, maintained by one person, Yohei Nakajima. Its last code change is dated 11 O
+- Current main repo: ${st.en('babyagi')} GitHub stars; the README says MIT, but PromptQuorum found no LICENSE file in the repository on 22 December 2026 and GitHub shows no licence; rebuilt in 2024 around the functionz framework
+- Original viral script: frozen since September 2024 in the babyagi_archive repository, which has an MIT LICENSE file and no further development
+- Local models: the archived script\'s README documents llama.cpp (Llama, Alpaca, Vicuna, GPT4All); the rebuilt repository\'s README documents only an OpenAI API key
+- PromptQuorum found no paid product or affiliate program on the project pages it read
+- Releases: PyPI lists 0.1.4 (uploaded 11 October 2024); the repository has no GitHub release and one tag, v0.1.0, dated 23 April 2023
+- Security: the source calls exec() on stored function code, PromptQuorum found no login code for the dashboard, and the repository\'s own readiness analysis rates security 2/10
+- BabyAGI is an open-source autonomous-agent project created by Yohei Nakajima in 2023; its README says MIT, the original viral task-loop script is frozen in an archive repository, and the main repository is a 2024 rebuild around a different framework called functionz.
+- The BabyAGI everyone remembers — a script that made its own to-do list and worked through it — still exists in an archive, but it is not what you install today. The current repository is a smaller, solo-maintained framework for functions an AI can register and call; its README documents an OpenAI AP
+- MIT according to the README of the main repository, which has no LICENSE file; the archive, BabyAGI 2o and BabyAGI 3 show an MIT licence on GitHub (read on 22 December 2026)
+- Local models: only the archived script\'s README documents a route (llama.cpp); the main repository documents only an OpenAI API key
+- PromptQuorum found no commercial product, paid tier or affiliate program on the project pages it read
+- Security: the framework runs stored function code with exec(), and PromptQuorum found no login in the dashboard code
+- No update since 31 January 2026 — 325 days before PromptQuorum read the repository on 22 December 2026 — and that update added only a documentation file; the last code change is dated 11 October 2024. The project may be unmaintained, has no published GitHub release, and its README calls it experimen
+- That original script is no longer the active codebase. Its own README states plainly: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." The repository at [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) now contains a differ
+- Commit "upgraded default model to 4o-mini"; PyPI lists 0.1.4 from the same day
+- Adds [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), documentation only; it rates the code "NOT PRODUCTION READY"
+- PromptQuorum read the GitHub repositories, the PyPI page and the project files on 22 December 2026. PromptQuorum did not install or run BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) is an open-source, Python-based framework for building autonomous AI agents. Its README says it is released under the MIT License, but PromptQuorum found no LICENSE file in the repository on 22 December 2026. Its 
+- Installable via `pip install babyagi` (PyPI lists 0.1.4, uploaded 11 October 2024; its metadata says Python 3.6 or newer, while pyproject.toml says 3.10 or newer, below 3.12)
+- Dependencies listed in requirements.txt: Flask, SQLAlchemy (below 2.0), cryptography, scikit-learn, litellm and openai
+- A single-objective loop: one LLM call generated a list of tasks toward a goal, another call reordered that list by priority, a third executed the top task using the OpenAI API, and the result was stored in a vector database so future task generation could reference past results. It ran as a standalo
+- Instead of a fixed task loop, the current babyagi package lets you register arbitrary Python functions, track their dependencies, and run them from a dashboard or programmatically. It ships "self-build" draft features that use an LLM to write new functions for a described task, but the README marks 
+- How Does the Original BabyAGI Script Work, and How Do You Run It?
+- **The original script runs one endless loop: take the first task from a list, execute it with an LLM, store the result, create new tasks from it and reorder the list.** PromptQuorum read the README of the [babyagi_archive repository](https://github.com/yoheinakajima/babyagi_archive), a September 202
+- Loop: pull the first task, send it to an execution agent (OpenAI API by default), enrich and store the result in a vector database, then create new tasks and reprioritize the list
+- Models: the README says it works with "all OpenAI models, as well as Llama and its variations through Llama.cpp"; the default model is gpt-3.5-turbo
+- Run it: clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (the clone command in its README points to the rebuilt babyagi repository, which holds different code), install requirements.txt, copy .env.example to .env, set OPENAI_API_KEY, OPENAI_API_MODEL and TABLE_NAME, then sta
+- Cost: the README warns that running the script continuously can result in high API usage
+- PromptQuorum read these steps in the README and did not run the script.
+- **Only the archived 2023 script documents a route to local models; the rebuilt BabyAGI repository documents only an OpenAI API key.** PromptQuorum read both READMEs on 22 December 2026 and did not run either version.
+- The archived script\'s README says it works with Llama and its variations through llama.cpp; its setup needs the llama-cpp package, your own model weights, `LLAMA_MODEL_PATH` and `LLM_MODEL=llama` (or the `-l` flag) in the settings file
+- The rebuilt functionz repository stores credentials through `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; its README does not mention Ollama, LM Studio or another local server, and the shipped function packs pass fixed model names (gpt-4o, gpt-4o-mini, gpt-3.5-turbo) to the litellm library
+- [LiteLLM\'s documentation](https://docs.litellm.ai/docs/projects/babyagi) describes BabyAGI as depending on litellm to run agent loops across LLM providers; PromptQuorum found no documented BabyAGI setting for pointing the packs at a local server
+- BabyAGI 2o, a separate repository, lists a `LITELLM_MODEL` setting and "any other models supported by litellm that support tool calling" in its README; its last push was on 19 October 2024
+- This is a gap for readers of this site: unlike tool-calling harnesses such as [Cline or Continue.dev evaluated for local agent use](/power-local-llm/autonomous-local-agents-actually-work), only the archived BabyAGI script documents a path to a self-hosted model, and PromptQuorum did not test it
+- If running an autonomous-agent loop entirely on local hardware is the goal, the archived script is the only BabyAGI version whose README documents a local route (llama.cpp), and it is a 2023 snapshot; treat BabyAGI mainly as a historical reference and a small function framework.
+- Install the package: `pip install babyagi`. PyPI lists version 0.1.4, uploaded on 11 October 2024.
+- Create a minimal script that starts the dashboard: `import babyagi` then `app = babyagi.create_app(\'/dashboard\')` and `app.run(host=\'0.0.0.0\', port=8080)`. Binding to 0.0.0.0 makes the dashboard reachable from other devices on the network; 127.0.0.1 keeps it on your own machine.
+- The README documents an OpenAI API key (`add_key_wrapper(\'openai_api_key\', ...)`), and the function packs PromptQuorum read pass fixed OpenAI model names to litellm (gpt-4o, gpt-4o-mini; one plugin uses gpt-3.5-turbo). PromptQuorum did not run BabyAGI, so it did not test other providers.
+- The project\'s pyproject.toml specifies Python 3.10 or newer, below 3.12, along with Flask and a small set of supporting packages; the PyPI metadata of 0.1.4 lists Python 3.6 or newer, so the two disagree (read on 22 December 2026).
+- Is BabyAGI Safe to Run? What the Source Code Shows
+- **BabyAGI executes stored function code and PromptQuorum found no login in its dashboard code, so run it only on a machine or container you can discard.** PromptQuorum read the source of the repository and its own CODE_READINESS_ANALYSIS.md on 22 December 2026; it did not run or attack the software.
+- Code execution: `functionz/core/execution.py` calls Python `exec()` on the stored code of each function and runs `pip install` for declared dependencies through a subprocess
+- Secrets: the same file injects every stored secret key into each function\'s scope, and `db/models.py` writes the encryption key to a plain `encryption_key.json` file
+- Access: a search of the dashboard and API modules for auth, login, token and password returned no match, and the README example binds the server to 0.0.0.0
+- The repository\'s own [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), added on 31 January 2026, concludes "NOT PRODUCTION READY" and scores security 2/10, testing 0/10 and overall 3/10
+- BabyAGI 2o\'s README says it installs dependencies and executes code from LLM output, and tells readers to run it in a safe environment
+- These are observations from reading source code, not a security audit.
+- You need an Ollama or LM Studio path — neither README mentions one, and only the archived script documents llama.cpp
+- BabyAGI shares its 2023 "viral autonomous agent" origin with AutoGPT, and its function-and-graph approach invites comparison with newer orchestration frameworks. Maintenance activity is the sharpest differentiator. Maintenance cells show the latest release or code change PromptQuorum read on GitHub 
+- MIT (README; no LICENSE file)
+- Last code change 11 Oct 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archived; last push 29 Apr 2025
+- The rebuilt codebase documents only an OpenAI API key, and its function packs pass fixed OpenAI model names to litellm. Only the archived 2023 script documents a local route, through llama.cpp, and PromptQuorum did not test it.
+- Mistake 4: Cloning the wrong repository for the original script
+- The README of babyagi_archive tells readers to clone [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), which now holds the functionz rebuild. Clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) to get the 2023 loop.
+- BabyAGI is an open-source autonomous-agent project created by Yohei Nakajima. The 2023 version was a Python script that created tasks, prioritized them and executed them with an LLM in a loop; the repository on GitHub today is a 2024 rebuild called functionz. PromptQuorum read both repositories on 2
+- Is "Baby AGI" the same as BabyAGI?
+- Yes. "Baby AGI" is a common way to spell BabyAGI, the open-source autonomous-agent project created by Yohei Nakajima in 2023. The name plays on AGI (artificial general intelligence), but [IBM\'s explainer](https://www.ibm.com/think/topics/babyagi) states that BabyAGI "is not an example of AGI".
+- What is BabyAGI used for, and what are its applications?
+- The README describes the current repository as an experimental framework for a self-building autonomous agent. [IBM\'s explainer](https://www.ibm.com/think/topics/babyagi) describes BabyAGI as "more of an educational sandbox" than a production-grade application.
+- Is BabyAGI artificial general intelligence?
+- No. [IBM\'s explainer](https://www.ibm.com/think/topics/babyagi) states that BabyAGI "is not an example of AGI"; it is a task-management loop built on LLM calls.
+- How do I run the original BabyAGI script?
+- Clone the babyagi_archive repository, install requirements.txt, copy .env.example to .env, set OPENAI_API_KEY, OPENAI_API_MODEL and TABLE_NAME, then run `python babyagi.py`, as described in its README. PromptQuorum read these steps on 22 December 2026 and did not run the script.
+- PromptQuorum\'s reading of the source on 22 December 2026 found that stored function code is run with exec() and that the dashboard code contains no login; the repository\'s own readiness analysis scores security 2/10. Run it only in a disposable environment. This is not a security audit.
+- Yohei Nakajima created BabyAGI and first published it in 2023; the README describes him as working on it alone, on nights and weekends.
+- The main repository (functionz-based) has had no code change since 11 October 2024; its last commit, on 31 January 2026, added a documentation file, so by PromptQuorum\'s reading on 22 December 2026 it may be unmaintained. The original 2023 task-loop script is frozen and has received no updates sinc
+- The main repository\'s README says MIT, and its setup.py and PyPI metadata list an MIT classifier, but PromptQuorum found no LICENSE file in it on 22 December 2026 and GitHub shows no licence for it. The archive, BabyAGI 2o and BabyAGI 3 show an MIT licence on GitHub.
+- Only the archived 2023 script documents a local route: its README says it works with Llama and its variations through llama.cpp. The rebuilt repository\'s README documents only an OpenAI API key and does not mention Ollama. PromptQuorum read both READMEs on 22 December 2026 and did not run either ve
+- Later, separate experiments by Yohei Nakajima. BabyAGI 2o explores a minimal self-building agent that writes and registers its own tools (last push 19 October 2024); BabyAGI 3 (repository created 28 January 2026, last push 7 March 2026) is described as a minimal autonomous assistant with scheduling,
+- The software can be downloaded free of charge under the licence terms described above, and PromptQuorum found no paid tier, hosted product or affiliate program on the project pages it read. Running it with an OpenAI API key incurs OpenAI usage costs, and the archive README warns of high API usage.
+- PromptQuorum read ${st.en('babyagi')} GitHub stars on the main repository on 22 December 2026, reflecting its influence as one of the earliest viral autonomous-agent projects. Check the repository directly for the current count, since star totals change continuously.
+- The project\'s own README says it is maintained by one person "on nights and weekends" and is "not meant for production use"; the repository\'s own CODE_READINESS_ANALYSIS.md concludes "NOT PRODUCTION READY".
+- Both emerged in 2023 as early viral autonomous-agent projects. PromptQuorum read AutoGPT\'s latest GitHub release as dated 21 December 2026; BabyAGI\'s original design was frozen in 2024 and its active repository pivoted to a smaller, solo-maintained function framework whose last code change is date
+- The current, functionz-based repository, its README and CODE_READINESS_ANALYSIS.md, read on 22 December 2026.
+- The frozen September 2024 snapshot of the original task-loop script, with its MIT LICENSE file; read on 22 December 2026.
+- The BabyAGI 3 side-project repository (created 28 January 2026); read on 22 December 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o on GitHub
+- The BabyAGI 2o side-project repository; read on 22 December 2026.
+- https://pypi.org/project/babyagi/
+- Release history and package metadata (0.1.4, uploaded 11 October 2024); read on 22 December 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explainer on the task loop, Pinecone and the "BabyAGI 2" rebuild; read on 22 December 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- LiteLLM documentation page on BabyAGI; read on 22 December 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT on GitHub
+- Licence files and latest release (21 December 2026); read on 22 December 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI on GitHub
+- MIT licence and latest release (19 December 2026); read on 22 December 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph on GitHub
+- MIT licence and latest release (22 December 2026); read on 22 December 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow on GitHub
+- MIT licence and latest release (15 December 2026); read on 22 December 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT on GitHub
+- Archived repository, GPL-3.0, last push 29 April 2025; read on 22 December 2026.
+- [Hermes Agent Review: Self-Hosted AI Agent](/power-local-llm/hermes-agent-review) — PromptQuorum\'s review of a self-hosted autonomous agent with persistent memory and a skill loop, for readers who want an alternative to BabyAGI\'s historical architecture.
+- [Langflow Review: The IBM-Owned Alternative to Flowise](/power-local-llm/langflow-visual-ai-orchestration-review) — a visual agent/RAG builder for comparison.
+- Was ist BabyAGI? Rezension, Lizenz und lokale LLMs
+- BabyAGI machte den Begriff "autonomer KI-Agent" 2023 populär — ein kleines Python-Skript, das seine eigene To-do-Liste erstellte, abarbeitete und aus den Ergebnissen neue Aufgaben ableitete. Das Projekt, das sich heute installieren lässt, ist nicht mehr dieses Skript. Entwickler Yohei Nakajima hat e
+- Was ist BabyAGI? PromptQuorum las das GitHub: letzte Code-Änderung 11. Okt. 2024, MIT laut README (keine LICENSE-Datei), llama.cpp nur im Archiv.
+- BabyAGI ist das quelloffene Projekt für autonome Agenten von Yohei Nakajima aus dem Jahr 2023. PromptQuorum las sein GitHub-Repository am 22. Dezember 2026: Die letzte Code-Änderung stammt vom 11. Oktober 2024, die README nennt MIT, und das Aufgaben-Loop-Skript von 2023 liegt in einem separaten Arch
+- PromptQuorum las das Haupt-Repository von BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) am 22. Dezember 2026. Es ist ein Umbau von 2024 rund um ein Framework zur Funktionsverwaltung namens functionz und wird von einer Person gepflegt, Yohei Nakajima. Die letz
+- Aktuelles Haupt-Repository: ${st.de('babyagi')} GitHub-Sterne; die README nennt MIT, doch PromptQuorum fand am 22. Dezember 2026 keine LICENSE-Datei im Repository, und GitHub zeigt keine Lizenz an; 2024 rund um das functionz-Framework neu gebaut
+- Ursprüngliches virales Skript: seit September 2024 im babyagi_archive-Repository eingefroren, das eine MIT-LICENSE-Datei hat; keine Weiterentwicklung
+- Lokale Modelle: Die README des archivierten Skripts dokumentiert llama.cpp (Llama, Alpaca, Vicuna, GPT4All); die README des umgebauten Repositories dokumentiert nur einen OpenAI-API-Key
+- PromptQuorum fand auf den gelesenen Projektseiten kein kostenpflichtiges Produkt und kein Affiliate-Programm
+- Releases: PyPI listet 0.1.4 (hochgeladen am 11. Oktober 2024); das Repository hat keinen GitHub-Release und ein Tag, v0.1.0, vom 23. April 2023
+- Sicherheit: Der Quellcode ruft exec() auf gespeicherten Funktionscode auf, PromptQuorum fand keinen Login-Code für das Dashboard, und die Bereitschaftsanalyse des Repositories bewertet die Sicherheit mit 2/10
+- BabyAGI ist ein quelloffenes Projekt für autonome Agenten, das Yohei Nakajima 2023 entwickelte; laut README steht es unter MIT, das ursprüngliche virale Aufgaben-Loop-Skript ist in einem Archiv-Repository eingefroren, und das Haupt-Repository ist ein Umbau von 2024 rund um ein anderes Framework name
+- Das BabyAGI, an das sich alle erinnern — ein Skript, das seine eigene To-do-Liste erstellte und abarbeitete —, existiert noch in einem Archiv, ist aber nicht das, was man heute installiert. Das aktuelle Repository ist ein kleineres, allein gepflegtes Framework für Funktionen, die eine KI registriere
+- MIT laut README des Haupt-Repositories, das keine LICENSE-Datei hat; das Archiv, BabyAGI 2o und BabyAGI 3 zeigen auf GitHub eine MIT-Lizenz (gelesen am 22. Dezember 2026)
+- Lokale Modelle: Nur die README des archivierten Skripts dokumentiert einen Weg (llama.cpp); das Haupt-Repository dokumentiert nur einen OpenAI-API-Key
+- PromptQuorum fand auf den gelesenen Projektseiten kein kommerzielles Produkt, keine kostenpflichtige Stufe und kein Affiliate-Programm
+- Sicherheit: Das Framework führt gespeicherten Funktionscode mit exec() aus, und PromptQuorum fand im Dashboard-Code keinen Login
+- Kein Update seit dem 31. Januar 2026 – 325 Tage, bevor PromptQuorum das Repository am 22. Dezember 2026 las – und dieses Update fügte nur eine Dokumentationsdatei hinzu; die letzte Code-Änderung stammt vom 11. Oktober 2024. Das Projekt könnte nicht mehr gepflegt werden, hat keinen veröffentlichten G
+- Dieses ursprüngliche Skript ist nicht mehr die aktive Codebasis. Das eigene README stellt klar: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." Das Repository unter [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) enthält 
+- Commit "upgraded default model to 4o-mini"; PyPI listet 0.1.4 vom selben Tag
+- Fügt [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) hinzu, nur Dokumentation; sie bewertet den Code mit "NOT PRODUCTION READY"
+- PromptQuorum las die GitHub-Repositories, die PyPI-Seite und die Projektdateien am 22. Dezember 2026. PromptQuorum hat BabyAGI weder installiert noch ausgeführt.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) ist ein quelloffenes, Python-basiertes Framework zum Bau autonomer KI-Agenten. Laut README steht es unter der MIT-Lizenz, PromptQuorum fand am 22. Dezember 2026 jedoch keine LICENSE-Datei im Repository. Seine heut
+- Installierbar über `pip install babyagi` (PyPI listet 0.1.4, hochgeladen am 11. Oktober 2024; die Metadaten nennen Python 3.6 oder neuer, die pyproject.toml dagegen 3.10 oder neuer, unter 3.12)
+- Abhängigkeiten laut requirements.txt: Flask, SQLAlchemy (unter 2.0), cryptography, scikit-learn, litellm und openai
+- Ein Loop mit einem einzigen Ziel: Ein LLM-Aufruf erzeugte eine Aufgabenliste zu einem Ziel, ein weiterer ordnete sie nach Priorität neu, ein dritter führte die oberste Aufgabe über die OpenAI-API aus, und das Ergebnis wurde in einer Vektordatenbank gespeichert, damit spätere Aufgaben auf frühere Erg
+- Statt eines festen Aufgaben-Loops lässt das aktuelle babyagi-Paket beliebige Python-Funktionen registrieren, deren Abhängigkeiten verfolgen und sie über ein Dashboard oder programmatisch ausführen. Es liefert "Self-Build"-Entwurfsfunktionen, die ein LLM nutzen, um neue Funktionen für eine beschriebe
+- Wie funktioniert das ursprüngliche BabyAGI-Skript, und wie führt man es aus?
+- **Das ursprüngliche Skript läuft in einer endlosen Schleife: erste Aufgabe aus einer Liste nehmen, mit einem LLM ausführen, das Ergebnis speichern, daraus neue Aufgaben erzeugen und die Liste neu ordnen.** PromptQuorum las die README des [Repositories babyagi_archive](https://github.com/yoheinakajim
+- Loop: erste Aufgabe holen, an einen Ausführungs-Agenten senden (standardmäßig OpenAI-API), das Ergebnis anreichern und in einer Vektordatenbank speichern, dann neue Aufgaben erzeugen und die Liste neu priorisieren
+- Modelle: Laut README funktioniert es mit "all OpenAI models, as well as Llama and its variations through Llama.cpp" (allen OpenAI-Modellen sowie Llama und seinen Varianten über llama.cpp); Standardmodell ist gpt-3.5-turbo
+- Ausführen: [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) klonen (der Klon-Befehl in der README zeigt auf das umgebaute babyagi-Repository, das anderen Code enthält), requirements.txt installieren, .env.example nach .env kopieren, OPENAI_API_KEY, OPENAI_API_MODEL und TABLE_NAME 
+- Kosten: Die README warnt, dass dauerhaftes Ausführen des Skripts zu hoher API-Nutzung führen kann
+- PromptQuorum las diese Schritte in der README und führte das Skript nicht aus.
+- **Nur das archivierte Skript von 2023 dokumentiert einen Weg zu lokalen Modellen; das umgebaute BabyAGI-Repository dokumentiert nur einen OpenAI-API-Key.** PromptQuorum las beide READMEs am 22. Dezember 2026 und führte keine der beiden Versionen aus.
+- Die README des archivierten Skripts sagt, es funktioniere mit Llama und seinen Varianten über llama.cpp; die Einrichtung braucht das Paket llama-cpp, eigene Modellgewichte sowie `LLAMA_MODEL_PATH` und `LLM_MODEL=llama` (oder den Schalter `-l`) in der Einstellungsdatei
+- Das umgebaute functionz-Repository speichert Zugangsdaten über `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; seine README erwähnt weder Ollama noch LM Studio noch einen anderen lokalen Server, und die mitgelieferten Function-Packs übergeben feste Modellnamen (gpt-4o, gpt-4o-mini, gpt-3.5-turbo
+- [Die Dokumentation von LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) beschreibt BabyAGI als abhängig von litellm, um Agenten-Loops über verschiedene LLM-Anbieter auszuführen; PromptQuorum fand keine dokumentierte BabyAGI-Einstellung, mit der sich die Packs auf einen lokalen Server richten 
+- BabyAGI 2o, ein separates Repository, nennt in seiner README eine Einstellung `LITELLM_MODEL` und "any other models supported by litellm that support tool calling" (weitere von litellm unterstützte Modelle mit Tool-Calling); der letzte Push stammt vom 19. Oktober 2024
+- Das ist eine Lücke für Leser dieser Seite: Anders als tool-aufrufende Harnesses wie [Cline oder Continue.dev, die für lokalen Agenteneinsatz evaluiert wurden](/de/power-local-llm/autonomous-local-agents-actually-work), dokumentiert nur das archivierte BabyAGI-Skript einen Weg zu einem selbst gehoste
+- Wenn das Ziel ein vollständig auf lokaler Hardware laufender Agenten-Loop ist, ist das archivierte Skript die einzige BabyAGI-Version, deren README einen lokalen Weg dokumentiert (llama.cpp), und es ist ein Snapshot von 2023; betrachten Sie BabyAGI vor allem als historische Referenz und kleines Func
+- Paket installieren: `pip install babyagi`. PyPI listet Version 0.1.4, hochgeladen am 11. Oktober 2024.
+- Ein minimales Skript erstellen, das das Dashboard startet: `import babyagi`, dann `app = babyagi.create_app(\'/dashboard\')` und `app.run(host=\'0.0.0.0\', port=8080)`. Die Bindung an 0.0.0.0 macht das Dashboard für andere Geräte im Netzwerk erreichbar; 127.0.0.1 hält es auf dem eigenen Rechner.
+- Die README dokumentiert einen OpenAI-API-Key (`add_key_wrapper(\'openai_api_key\', ...)`), und die von PromptQuorum gelesenen Function-Packs übergeben feste OpenAI-Modellnamen an litellm (gpt-4o, gpt-4o-mini; ein Plugin nutzt gpt-3.5-turbo). PromptQuorum hat BabyAGI nicht ausgeführt und andere Anbie
+- Die pyproject.toml des Projekts verlangt Python 3.10 oder neuer, unter 3.12, dazu Flask und einige weitere Pakete; die PyPI-Metadaten von 0.1.4 nennen Python 3.6 oder neuer, beide Angaben widersprechen sich also (gelesen am 22. Dezember 2026).
+- Ist BabyAGI sicher ausführbar? Was der Quellcode zeigt
+- **BabyAGI führt gespeicherten Funktionscode aus, und PromptQuorum fand in seinem Dashboard-Code keinen Login; führen Sie es daher nur auf einem Rechner oder in einem Container aus, den Sie verwerfen können.** PromptQuorum las den Quellcode des Repositories und dessen eigene CODE_READINESS_ANALYSIS.m
+- Code-Ausführung: `functionz/core/execution.py` ruft Pythons `exec()` auf dem gespeicherten Code jeder Funktion auf und startet `pip install` für deklarierte Abhängigkeiten über einen Subprozess
+- Geheimnisse: Dieselbe Datei legt jeden gespeicherten geheimen Schlüssel in den Geltungsbereich jeder Funktion, und `db/models.py` schreibt den Verschlüsselungsschlüssel in eine unverschlüsselte Datei `encryption_key.json`
+- Zugriff: Eine Suche in den Dashboard- und API-Modulen nach auth, login, token und password ergab keinen Treffer, und das README-Beispiel bindet den Server an 0.0.0.0
+- Die eigene [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) des Repositories, am 31. Januar 2026 hinzugefügt, kommt zu "NOT PRODUCTION READY" und bewertet Sicherheit mit 2/10, Tests mit 0/10 und insgesamt mit 3/10
+- Die README von BabyAGI 2o sagt, es installiere Abhängigkeiten und führe Code aus LLM-Ausgaben aus, und rät, es in einer sicheren Umgebung zu betreiben
+- Das sind Beobachtungen aus dem Lesen von Quellcode, kein Sicherheitsaudit.
+- Sie ein produktionsreifes oder aktiv unterstütztes Agenten-Framework brauchen — das README rät ausdrücklich vom Produktionseinsatz ab
+- Sie einen Weg über Ollama oder LM Studio brauchen — keine der READMEs erwähnt einen, und nur das archivierte Skript dokumentiert llama.cpp
+- BabyAGI teilt mit AutoGPT den viralen Ursprung von 2023, und sein Function-und-Graph-Ansatz lädt zum Vergleich mit neueren Orchestrierungs-Frameworks ein. Die Pflegeaktivität ist der schärfste Unterschied. Die Zellen der Spalte Pflegestatus zeigen den neuesten Release oder die letzte Code-Änderung, 
+- MIT (README; keine LICENSE-Datei)
+- Letzte Code-Änderung 11. Okt. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archiviert; letzter Push 29. Apr. 2025
+- Die umgebaute Codebasis dokumentiert nur einen OpenAI-API-Key, und ihre Function-Packs übergeben feste OpenAI-Modellnamen an litellm. Nur das archivierte Skript von 2023 dokumentiert einen lokalen Weg über llama.cpp, und PromptQuorum hat ihn nicht ausprobiert.
+- Fehler 4: Das falsche Repository für das Originalskript klonen
+- Die README von babyagi_archive weist an, [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) zu klonen — dort liegt inzwischen der functionz-Umbau. Klonen Sie [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), um den Loop von 2023 zu erhalten.
+- BabyAGI ist ein quelloffenes Projekt für autonome Agenten von Yohei Nakajima. Die Version von 2023 war ein Python-Skript, das Aufgaben erzeugte, priorisierte und mit einem LLM in einer Schleife ausführte; das Repository auf GitHub ist heute ein Umbau von 2024 namens functionz. PromptQuorum las beide
+- Ist „Baby AGI“ dasselbe wie BabyAGI?
+- Ja. „Baby AGI“ ist eine gängige Schreibweise für BabyAGI, das 2023 von Yohei Nakajima veröffentlichte Open-Source-Projekt für autonome Agenten. Der Name spielt auf AGI (allgemeine künstliche Intelligenz) an, doch [die Erklärung von IBM](https://www.ibm.com/think/topics/babyagi) hält fest, BabyAGI "i
+- Wofür wird BabyAGI genutzt?
+- Die README beschreibt das aktuelle Repository als experimentelles Framework für einen sich selbst aufbauenden autonomen Agenten. [Die Erklärung von IBM](https://www.ibm.com/think/topics/babyagi) nennt BabyAGI "educational sandbox" (eher eine Lern-Sandbox als eine produktionsreife Anwendung).
+- Ist BabyAGI eine allgemeine künstliche Intelligenz?
+- Nein. [Die Erklärung von IBM](https://www.ibm.com/think/topics/babyagi) hält fest, BabyAGI "is not an example of AGI"; es ist eine Aufgabenverwaltungs-Schleife auf Basis von LLM-Aufrufen.
+- Wie führe ich das ursprüngliche BabyAGI-Skript aus?
+- Das Repository babyagi_archive klonen, requirements.txt installieren, .env.example nach .env kopieren, OPENAI_API_KEY, OPENAI_API_MODEL und TABLE_NAME setzen und dann `python babyagi.py` starten, wie es die README beschreibt. PromptQuorum las diese Schritte am 22. Dezember 2026 und führte das Skript
+- Ist BabyAGI sicher ausführbar?
+- PromptQuorum fand beim Lesen des Quellcodes am 22. Dezember 2026, dass gespeicherter Funktionscode mit exec() ausgeführt wird und der Dashboard-Code keinen Login enthält; die Bereitschaftsanalyse des Repositories bewertet die Sicherheit mit 2/10. Führen Sie es nur in einer Wegwerf-Umgebung aus. Das 
+- Yohei Nakajima hat BabyAGI entwickelt und 2023 erstmals veröffentlicht; die README beschreibt ihn als jemanden, der allein abends und am Wochenende daran arbeitet.
+- Das Haupt-Repository (functionz-basiert) hat seit dem 11. Oktober 2024 keine Code-Änderung erhalten; sein letzter Commit am 31. Januar 2026 fügte eine Dokumentationsdatei hinzu, nach PromptQuorums Lesung vom 22. Dezember 2026 könnte es also nicht mehr gepflegt werden. Das ursprüngliche Aufgaben-Loop
+- Die README des Haupt-Repositories nennt MIT, und setup.py und PyPI-Metadaten führen einen MIT-Classifier, doch PromptQuorum fand am 22. Dezember 2026 keine LICENSE-Datei darin, und GitHub zeigt dafür keine Lizenz an. Das Archiv, BabyAGI 2o und BabyAGI 3 zeigen auf GitHub eine MIT-Lizenz.
+- Nur das archivierte Skript von 2023 dokumentiert einen lokalen Weg: Seine README sagt, es funktioniere mit Llama und seinen Varianten über llama.cpp. Die README des umgebauten Repositories dokumentiert nur einen OpenAI-API-Key und erwähnt Ollama nicht. PromptQuorum las beide READMEs am 22. Dezember 
+- Spätere, separate Experimente von Yohei Nakajima. BabyAGI 2o erkundet einen minimalen sich selbst erweiternden Agenten, der eigene Tools schreibt und registriert (letzter Push 19. Oktober 2024); BabyAGI 3 (Repository am 28. Januar 2026 angelegt, letzter Push 7. März 2026) wird als minimaler autonome
+- Die Software lässt sich unter den oben beschriebenen Lizenzbedingungen kostenlos herunterladen, und PromptQuorum fand auf den gelesenen Projektseiten keine kostenpflichtige Stufe, kein gehostetes Produkt und kein Affiliate-Programm. Der Betrieb mit einem OpenAI-API-Key verursacht OpenAI-Nutzungskost
+- PromptQuorum las am 22. Dezember 2026 ${st.de('babyagi')} GitHub-Sterne am Haupt-Repository, was seinen Einfluss als eines der frühesten viralen Projekte für autonome Agenten widerspiegelt. Prüfen Sie das Repository direkt für die aktuelle Zahl, da sich Sternezahlen laufend ändern.
+- Die README des Projekts sagt, es werde von einer Person "abends und am Wochenende" gepflegt und sei "nicht für den Produktionseinsatz gedacht"; die eigene CODE_READINESS_ANALYSIS.md des Repositories kommt zu "NOT PRODUCTION READY".
+- Beide entstanden 2023 als frühe virale Projekte für autonome Agenten. PromptQuorum las den neuesten GitHub-Release von AutoGPT mit Datum 21. Dezember 2026; BabyAGIs ursprüngliches Design wurde 2024 eingefroren, und sein aktives Repository wechselte zu einem kleineren, allein gepflegten Function-Fram
+- Das aktuelle, functionz-basierte Repository mit README und CODE_READINESS_ANALYSIS.md, gelesen am 22. Dezember 2026.
+- Der eingefrorene Snapshot des ursprünglichen Aufgaben-Loop-Skripts von September 2024 mit MIT-LICENSE-Datei; gelesen am 22. Dezember 2026.
+- Das Nebenprojekt-Repository BabyAGI 3 (angelegt am 28. Januar 2026); gelesen am 22. Dezember 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o auf GitHub
+- Das Nebenprojekt-Repository BabyAGI 2o; gelesen am 22. Dezember 2026.
+- https://pypi.org/project/babyagi/
+- Versionsverlauf und Paket-Metadaten (0.1.4, hochgeladen am 11. Oktober 2024); gelesen am 22. Dezember 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Erklärung zu Aufgaben-Loop, Pinecone und dem Umbau "BabyAGI 2" (englischsprachig); gelesen am 22. Dezember 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Dokumentationsseite von LiteLLM zu BabyAGI; gelesen am 22. Dezember 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT auf GitHub
+- Lizenzdateien und neuester Release (21. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI auf GitHub
+- MIT-Lizenz und neuester Release (19. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph auf GitHub
+- MIT-Lizenz und neuester Release (22. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow auf GitHub
+- MIT-Lizenz und neuester Release (15. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT auf GitHub
+- Archiviertes Repository, GPL-3.0, letzter Push 29. April 2025; gelesen am 22. Dezember 2026.
+- [Hermes Agent Review: Selbst gehosteter KI-Agent](/de/power-local-llm/hermes-agent-review) — PromptQuorums Rezension eines selbst gehosteten autonomen Agenten mit persistentem Gedächtnis und Skill-Loop, für Leser, die eine Alternative zu BabyAGIs historischer Architektur suchen.
+- [Langflow: Visueller LangChain-Builder unter IBM, MIT-Lizenz](/de/power-local-llm/langflow-visual-ai-orchestration-review) — ein visueller Agenten-/RAG-Builder zum Vergleich.
+- Qu\'est-ce que BabyAGI ? Avis, licence et LLM locaux
+- BabyAGI a rendu l\'expression « agent IA autonome » populaire en 2023 — un petit script Python qui créait sa propre liste de tâches, la traitait, puis générait de nouvelles tâches à partir des résultats. Le projet que vous installez aujourd\'hui n\'est plus ce script. Son créateur, Yohei Nakajima, l
+- Qu\'est-ce que BabyAGI ? PromptQuorum a lu son GitHub : dernier code le 11 oct. 2024, MIT selon le README (sans LICENSE), llama.cpp seul dans l\'archive.
+- BabyAGI est le projet open source d\'agent autonome de Yohei Nakajima (2023). PromptQuorum a lu son dépôt GitHub le 22 décembre 2026 : dernière modification du code le 11 octobre 2024, README indiquant MIT, script de boucle de tâches de 2023 dans une archive séparée.
+- PromptQuorum a lu le dépôt principal de BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) le 22 décembre 2026. C\'est une reconstruction de 2024 autour d\'un framework de gestion de fonctions nommé functionz, maintenue par une seule personne, Yohei Nakajima. Sa d
+- Dépôt principal actuel : ${st.fr('babyagi')} étoiles GitHub ; le README indique MIT, mais PromptQuorum n'a trouvé aucun fichier LICENSE dans le dépôt le 22 décembre 2026 et GitHub n'affiche aucune licence ; reconstruit en 2024 autour du framework functionz
+- Script viral original : figé depuis septembre 2024 dans le dépôt babyagi_archive, qui contient un fichier LICENSE MIT ; aucun développement ultérieur
+- Modèles locaux : le README du script archivé documente llama.cpp (Llama, Alpaca, Vicuna, GPT4All) ; celui du dépôt reconstruit ne documente qu\'une clé API OpenAI
+- PromptQuorum n\'a trouvé ni produit payant ni programme d\'affiliation sur les pages du projet qu\'elle a lues
+- Versions : PyPI liste 0.1.4 (mise en ligne le 11 octobre 2024) ; le dépôt n\'a aucune release GitHub et un seul tag, v0.1.0, daté du 23 avril 2023
+- Sécurité : le code source appelle exec() sur le code de fonction stocké, PromptQuorum n\'a trouvé aucun code de connexion pour le tableau de bord, et l\'analyse de maturité du dépôt note la sécurité 2/10
+- BabyAGI est un projet open source d\'agent autonome créé par Yohei Nakajima en 2023 ; son README indique la licence MIT, le script viral original de boucle de tâches est figé dans un dépôt d\'archive, et le dépôt principal est une reconstruction de 2024 autour d\'un autre framework nommé functionz.
+- Le BabyAGI dont tout le monde se souvient — un script qui créait sa propre liste de tâches et la traitait — existe toujours dans une archive, mais ce n\'est pas ce que vous installez aujourd\'hui. Le dépôt actuel est un framework plus petit, maintenu par une seule personne, pour des fonctions qu\'un
+- MIT selon le README du dépôt principal, qui n\'a pas de fichier LICENSE ; l\'archive, BabyAGI 2o et BabyAGI 3 affichent une licence MIT sur GitHub (lu le 22 décembre 2026)
+- Modèles locaux : seul le README du script archivé documente une voie (llama.cpp) ; le dépôt principal ne documente qu\'une clé API OpenAI
+- PromptQuorum n\'a trouvé ni produit commercial, ni offre payante, ni programme d\'affiliation sur les pages du projet qu\'elle a lues
+- Sécurité : le framework exécute le code de fonction stocké avec exec(), et PromptQuorum n\'a trouvé aucune connexion dans le code du tableau de bord
+- Aucune mise à jour depuis le 31 janvier 2026 — 325 jours avant la lecture du dépôt par PromptQuorum le 22 décembre 2026 — et cette mise à jour n\'a ajouté qu\'un fichier de documentation ; la dernière modification de code date du 11 octobre 2024. Le projet peut ne plus être maintenu, n\'a aucune rel
+- Ce script original n\'est plus la base de code active. Son propre README l\'indique clairement : « This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot). » Le dépôt [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contient aujourd\
+- Dernière modification du code
+- Commit « upgraded default model to 4o-mini » ; PyPI liste 0.1.4 le même jour
+- Ajoute [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), documentation seule ; elle juge le code « NOT PRODUCTION READY »
+- PromptQuorum a lu les dépôts GitHub, la page PyPI et les fichiers du projet le 22 décembre 2026. PromptQuorum n\'a ni installé ni exécuté BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) est un framework open source en Python pour construire des agents IA autonomes. Son README indique la licence MIT, mais PromptQuorum n\'a trouvé aucun fichier LICENSE dans le dépôt le 22 décembre 2026. Sa forme ac
+- Installable via `pip install babyagi` (PyPI liste 0.1.4, mise en ligne le 11 octobre 2024 ; ses métadonnées indiquent Python 3.6 ou plus récent, alors que pyproject.toml indique 3.10 ou plus récent, en dessous de 3.12)
+- Dépendances listées dans requirements.txt : Flask, SQLAlchemy (en dessous de 2.0), cryptography, scikit-learn, litellm et openai
+- Une boucle à objectif unique : un appel LLM générait une liste de tâches vers un but, un autre les réordonnait par priorité, un troisième exécutait la tâche prioritaire via l\'API OpenAI, et le résultat était stocké dans une base vectorielle pour que la génération de tâches suivante puisse s\'y réfé
+- Au lieu d\'une boucle de tâches fixe, le package babyagi actuel permet d\'enregistrer des fonctions Python arbitraires, de suivre leurs dépendances et de les exécuter depuis un tableau de bord ou par programmation. Il fournit des fonctions expérimentales « self-build » qui utilisent un LLM pour écri
+- Comment fonctionne le script BabyAGI original, et comment l\'exécuter ?
+- **Le script original tourne en une boucle sans fin : prendre la première tâche d\'une liste, l\'exécuter avec un LLM, stocker le résultat, en tirer de nouvelles tâches et réordonner la liste.** PromptQuorum a lu le README du [dépôt babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), 
+- Boucle : prendre la première tâche, l\'envoyer à un agent d\'exécution (API OpenAI par défaut), enrichir et stocker le résultat dans une base vectorielle, puis créer de nouvelles tâches et réordonner la liste
+- Modèles : le README indique qu\'il fonctionne avec « all OpenAI models, as well as Llama and its variations through Llama.cpp » (tous les modèles OpenAI, ainsi que Llama et ses variantes via llama.cpp) ; le modèle par défaut est gpt-3.5-turbo
+- Exécution : cloner [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (la commande de clonage de son README pointe vers le dépôt babyagi reconstruit, qui contient un autre code), installer requirements.txt, copier .env.example vers .env, définir OPENAI_API_KEY, OPENAI_API_MODEL et T
+- Coût : le README avertit qu\'une exécution continue du script peut entraîner une forte consommation d\'API
+- PromptQuorum a lu ces étapes dans le README et n\'a pas exécuté le script.
+- **Seul le script archivé de 2023 documente une voie vers les modèles locaux ; le dépôt BabyAGI reconstruit ne documente qu\'une clé API OpenAI.** PromptQuorum a lu les deux README le 22 décembre 2026 et n\'a exécuté aucune des deux versions.
+- Le README du script archivé indique qu\'il fonctionne avec Llama et ses variantes via llama.cpp ; sa mise en place demande le package llama-cpp, vos propres poids de modèle, `LLAMA_MODEL_PATH` et `LLM_MODEL=llama` (ou l\'option `-l`) dans le fichier de paramètres
+- Le dépôt reconstruit basé sur functionz stocke les identifiants via `babyagi.add_key_wrapper(\'openai_api_key\', ...)` ; son README ne mentionne ni Ollama, ni LM Studio, ni un autre serveur local, et les packs de fonctions livrés transmettent des noms de modèle fixes (gpt-4o, gpt-4o-mini, gpt-3.5-tu
+- [La documentation de LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) décrit BabyAGI comme dépendant de litellm pour exécuter des boucles d\'agent sur différents fournisseurs de LLM ; PromptQuorum n\'a trouvé aucun réglage BabyAGI documenté pour orienter les packs vers un serveur local
+- BabyAGI 2o, un dépôt séparé, indique dans son README un paramètre `LITELLM_MODEL` et « any other models supported by litellm that support tool calling » (d\'autres modèles pris en charge par litellm avec appel d\'outils) ; son dernier push date du 19 octobre 2024
+- C\'est une lacune pour les lecteurs de ce site : contrairement aux harnais d\'appel d\'outils comme [Cline ou Continue.dev évalués pour un usage d\'agent local](/fr/power-local-llm/autonomous-local-agents-actually-work), seul le script BabyAGI archivé documente une voie vers un modèle auto-hébergé, 
+- Si l\'objectif est de faire tourner une boucle d\'agent autonome entièrement sur du matériel local, le script archivé est la seule version de BabyAGI dont le README documente une voie locale (llama.cpp), et c\'est un instantané de 2023 ; considérez BabyAGI surtout comme une référence historique et u
+- Installer le package : `pip install babyagi`. PyPI liste la version 0.1.4, mise en ligne le 11 octobre 2024.
+- Créer un script minimal qui lance le tableau de bord : `import babyagi`, puis `app = babyagi.create_app(\'/dashboard\')` et `app.run(host=\'0.0.0.0\', port=8080)`. Lier le serveur à 0.0.0.0 rend le tableau de bord accessible depuis d\'autres appareils du réseau ; 127.0.0.1 le garde sur votre propre 
+- Le README documente une clé API OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), et les packs de fonctions lus par PromptQuorum transmettent des noms de modèle OpenAI fixes à litellm (gpt-4o, gpt-4o-mini ; un plugin utilise gpt-3.5-turbo). PromptQuorum n\'a pas exécuté BabyAGI et n\'a donc pas e
+- Le pyproject.toml du projet indique Python 3.10 ou plus récent, en dessous de 3.12, avec Flask et quelques packages de support ; les métadonnées PyPI de la 0.1.4 indiquent Python 3.6 ou plus récent, les deux indications divergent donc (lu le 22 décembre 2026).
+- BabyAGI est-il sûr à exécuter ? Ce que montre le code source
+- **BabyAGI exécute du code de fonction stocké et PromptQuorum n\'a trouvé aucune connexion dans le code de son tableau de bord ; ne l\'exécutez donc que sur une machine ou dans un conteneur que vous pouvez jeter.** PromptQuorum a lu le code source du dépôt et son propre CODE_READINESS_ANALYSIS.md le 
+- Exécution de code : `functionz/core/execution.py` appelle `exec()` de Python sur le code stocké de chaque fonction et lance `pip install` pour les dépendances déclarées via un sous-processus
+- Secrets : le même fichier injecte chaque clé secrète stockée dans la portée de chaque fonction, et `db/models.py` écrit la clé de chiffrement dans un fichier `encryption_key.json` en clair
+- Accès : une recherche de auth, login, token et password dans les modules du tableau de bord et de l\'API n\'a donné aucun résultat, et l\'exemple du README lie le serveur à 0.0.0.0
+- Le [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) du dépôt, ajouté le 31 janvier 2026, conclut « NOT PRODUCTION READY » et note la sécurité 2/10, les tests 0/10 et l\'ensemble 3/10
+- Le README de BabyAGI 2o indique qu\'il installe des dépendances et exécute du code issu de la sortie du LLM, et recommande de l\'exécuter dans un environnement sûr
+- Ce sont des observations issues de la lecture du code source, pas un audit de sécurité.
+- Vous avez besoin d\'une voie vers Ollama ou LM Studio — aucun des README n\'en mentionne, et seul le script archivé documente llama.cpp
+- BabyAGI partage avec AutoGPT son origine virale de 2023, et son approche fonction-et-graphe invite à la comparaison avec des frameworks d\'orchestration plus récents. L\'activité de maintenance est la différence la plus nette. Les cellules de la colonne Maintenance indiquent la dernière release ou l
+- MIT (README ; pas de fichier LICENSE)
+- Dernier code : 11 oct. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archivé ; dernier push 29 avr. 2025
+- La base de code reconstruite ne documente qu\'une clé API OpenAI, et ses packs de fonctions transmettent des noms de modèle OpenAI fixes à litellm. Seul le script archivé de 2023 documente une voie locale, via llama.cpp, et PromptQuorum ne l\'a pas essayée.
+- Erreur 4 : cloner le mauvais dépôt pour le script original
+- Le README de babyagi_archive indique de cloner [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), qui contient désormais la reconstruction functionz. Clonez [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) pour obtenir la boucle de 2023.
+- BabyAGI est un projet open source d\'agent autonome créé par Yohei Nakajima. La version de 2023 était un script Python qui créait des tâches, les priorisait et les exécutait avec un LLM en boucle ; le dépôt GitHub actuel est une reconstruction de 2024 nommée functionz. PromptQuorum a lu les deux dép
+- « Baby AGI » est-il la même chose que BabyAGI ?
+- Oui. « Baby AGI » est une graphie courante de BabyAGI, le projet open source d\'agent autonome publié par Yohei Nakajima en 2023. Le nom évoque l\'AGI (intelligence artificielle générale), mais [l\'explication d\'IBM](https://www.ibm.com/think/topics/babyagi) indique que BabyAGI « is not an example 
+- Le README décrit le dépôt actuel comme un framework expérimental pour un agent autonome qui se construit lui-même. [L\'explication d\'IBM](https://www.ibm.com/think/topics/babyagi) qualifie BabyAGI de « educational sandbox » (plutôt un bac à sable pédagogique qu\'une application de production).
+- BabyAGI est-il une intelligence artificielle générale ?
+- Non. [L\'explication d\'IBM](https://www.ibm.com/think/topics/babyagi) indique que BabyAGI « is not an example of AGI » ; c\'est une boucle de gestion de tâches fondée sur des appels à un LLM.
+- Comment exécuter le script BabyAGI original ?
+- Cloner le dépôt babyagi_archive, installer requirements.txt, copier .env.example vers .env, définir OPENAI_API_KEY, OPENAI_API_MODEL et TABLE_NAME, puis lancer `python babyagi.py`, comme le décrit son README. PromptQuorum a lu ces étapes le 22 décembre 2026 et n\'a pas exécuté le script.
+- BabyAGI est-il sûr à exécuter ?
+- En lisant le code source le 22 décembre 2026, PromptQuorum a constaté que le code de fonction stocké est exécuté avec exec() et que le code du tableau de bord ne contient aucune connexion ; l\'analyse de maturité du dépôt note la sécurité 2/10. Ne l\'exécutez que dans un environnement jetable. Ce n\
+- Yohei Nakajima a créé BabyAGI et l\'a publié pour la première fois en 2023 ; le README le décrit comme travaillant seul, le soir et le week-end.
+- Le dépôt principal (basé sur functionz) n\'a reçu aucune modification de code depuis le 11 octobre 2024 ; son dernier commit, du 31 janvier 2026, a ajouté un fichier de documentation, il peut donc ne plus être maintenu d\'après la lecture de PromptQuorum du 22 décembre 2026. Le script original de bo
+- Le README du dépôt principal indique MIT, et son setup.py et ses métadonnées PyPI listent un classifieur MIT, mais PromptQuorum n\'y a trouvé aucun fichier LICENSE le 22 décembre 2026 et GitHub n\'affiche aucune licence pour lui. L\'archive, BabyAGI 2o et BabyAGI 3 affichent une licence MIT sur GitH
+- Seul le script archivé de 2023 documente une voie locale : son README indique qu\'il fonctionne avec Llama et ses variantes via llama.cpp. Le README du dépôt reconstruit ne documente qu\'une clé API OpenAI et ne mentionne pas Ollama. PromptQuorum a lu les deux README le 22 décembre 2026 et n\'a exéc
+- Des expériences ultérieures et distinctes de Yohei Nakajima. BabyAGI 2o explore un agent auto-constructeur minimal qui écrit et enregistre ses propres outils (dernier push le 19 octobre 2024) ; BabyAGI 3 (dépôt créé le 28 janvier 2026, dernier push le 7 mars 2026) est décrit comme un assistant auton
+- Le logiciel peut être téléchargé gratuitement selon les conditions de licence décrites ci-dessus, et PromptQuorum n\'a trouvé ni offre payante, ni produit hébergé, ni programme d\'affiliation sur les pages du projet qu\'elle a lues. L\'exécuter avec une clé API OpenAI entraîne des frais d\'utilisati
+- PromptQuorum a lu ${st.fr('babyagi')} étoiles GitHub sur le dépôt principal le 22 décembre 2026, ce qui reflète son influence en tant que l'un des tout premiers projets viraux d'agent autonome. Consultez directement le dépôt pour le nombre actuel, car le total d'étoiles évolue en continu.
+- Le README du projet indique qu\'il est maintenu par une seule personne « le soir et le week-end » et qu\'il n\'est « pas destiné à un usage en production » ; le CODE_READINESS_ANALYSIS.md du dépôt conclut « NOT PRODUCTION READY ».
+- Les deux sont apparus en 2023 comme de premiers projets viraux d\'agent autonome. PromptQuorum a lu la dernière release GitHub d\'AutoGPT datée du 21 décembre 2026 ; la conception originale de BabyAGI a été figée en 2024 et son dépôt actif s\'est tourné vers un framework de fonctions plus petit, mai
+- Le dépôt actuel basé sur functionz, son README et CODE_READINESS_ANALYSIS.md, lus le 22 décembre 2026.
+- L\'instantané figé de septembre 2024 du script original de boucle de tâches, avec son fichier LICENSE MIT ; lu le 22 décembre 2026.
+- Le dépôt du projet annexe BabyAGI 3 (créé le 28 janvier 2026) ; lu le 22 décembre 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o sur GitHub
+- Le dépôt du projet annexe BabyAGI 2o ; lu le 22 décembre 2026.
+- https://pypi.org/project/babyagi/
+- Historique des versions et métadonnées du package (0.1.4, mise en ligne le 11 octobre 2024) ; lu le 22 décembre 2026.
+- https://www.ibm.com/think/topics/babyagi
+- IBM : qu\'est-ce que BabyAGI ?
+- Explication sur la boucle de tâches, Pinecone et la reconstruction « BabyAGI 2 » (en anglais) ; lu le 22 décembre 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Page de documentation de LiteLLM sur BabyAGI ; lue le 22 décembre 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT sur GitHub
+- Fichiers de licence et dernière release (21 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI sur GitHub
+- Licence MIT et dernière release (19 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph sur GitHub
+- Licence MIT et dernière release (22 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow sur GitHub
+- Licence MIT et dernière release (15 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT sur GitHub
+- Dépôt archivé, GPL-3.0, dernier push le 29 avril 2025 ; lu le 22 décembre 2026.
+- [Hermes Agent : agent IA auto-hébergé](/fr/power-local-llm/hermes-agent-review) — l\'avis de PromptQuorum sur un agent autonome auto-hébergé avec mémoire persistante et boucle de compétences, pour les lecteurs qui cherchent une alternative à l\'architecture historique de BabyAGI.
+- [Langflow : guide du constructeur visuel LangChain racheté par IBM](/fr/power-local-llm/langflow-visual-ai-orchestration-review) — un constructeur visuel d\'agents/RAG pour comparaison.
+- BabyAGIとは？概要・ライセンス・ローカルLLM
+- BabyAGIは2023年に「自律型AIエージェント」という言葉を広めたプロジェクトだ——自分でタスクリストを作り、それをこなし、結果から新しいタスクを生成する小さなPythonスクリプトだった。今日インストールできるプロジェクトは、もうそのスクリプトではない。開発者のYohei Nakajima氏は異なるアーキテクチャに作り替え、元のコードは別のアーカイブリポジトリに凍結保存されている。PromptQuorumは2026年12月22日にGitHubリポジトリ、PyPIのページ、プロジェクトのファイルを読み取ったが、BabyAGIは実行していない。
+- BabyAGIとは？PromptQuorumがGitHubリポジトリを読み取り：最終コード変更は2024年10月11日、READMEはMIT表記でLICENSEファイルなし、llama.cppはアーカイブのみ。
+- BabyAGIはYohei Nakajima氏による2023年の自律エージェントのオープンソースプロジェクトだ。PromptQuorumが2026年12月22日にGitHubリポジトリを読み取ったところ、最後のコード変更は2024年10月11日、READMEはMITと記載し、2023年のタスクループスクリプトは別のアーカイブにある。
+- PromptQuorumは2026年12月22日にBabyAGIのメインリポジトリ（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）を読み取った。functionzという関数管理フレームワークを中心とした2024年の作り替え版で、Yohei Nakajima氏が単独でメンテナンスしている。最後のコード変更は2024年10月11日で、2026年1月31日の最新プッシュはドキュメントファイルの追加のみのため、メンテナンスが止まっている可能性がある。BabyAGIを有名にした2023年のタスクル
+- 現在のメインリポジトリ：GitHubスター${st.ja('babyagi')}。READMEはMITと記載するが、PromptQuorumは2026年12月22日にリポジトリ内でLICENSEファイルを見つけられず、GitHubもライセンスを表示していない。2024年にfunctionzフレームワークへ作り替え
+- 元のバイラルスクリプト：2024年9月以降babyagi_archiveリポジトリで凍結。MITのLICENSEファイルあり、以後の開発なし
+- ローカルモデル：アーカイブされたスクリプトのREADMEにはllama.cpp（Llama、Alpaca、Vicuna、GPT4All）の記載があり、作り替え後のリポジトリのREADMEにあるのはOpenAI APIキーのみ
+- PromptQuorumが読み取ったプロジェクトのページには、有料製品もアフィリエイトプログラムも見当たらなかった
+- リリース：PyPIは0.1.4（2024年10月11日アップロード）を掲載。リポジトリにGitHubリリースはなく、タグはv0.1.0（2023年4月23日付）のみ
+- セキュリティ：ソースコードは保存された関数コードにexec()を使い、PromptQuorumはダッシュボードのログインコードを見つけられず、リポジトリ自身の準備状況分析はセキュリティを2/10と評価している
+- BabyAGIはYohei Nakajima氏が2023年に開発したオープンソースの自律エージェントプロジェクトで、READMEはMITライセンスと記載している。バイラルとなった元のタスクループスクリプトはアーカイブリポジトリに凍結され、メインリポジトリはfunctionzという別のフレームワークを中心とした2024年の作り替え版だ。
+- 誰もが覚えているBabyAGI——自分でToDoリストを作ってこなすスクリプト——はアーカイブに残っているが、今日インストールするものではない。現在のリポジトリは、AIが登録して呼び出せる関数のための、より小さく単独でメンテナンスされるフレームワークで、READMEに記載があるのはOpenAI APIキーのみ。一方、アーカイブされたスクリプトにはローカルモデル向けのllama.cppの手順がある。
+- メインリポジトリのREADMEはMITと記載しているが、LICENSEファイルはない。アーカイブ、BabyAGI 2o、BabyAGI 3はGitHub上でMITライセンスと表示される（2026年12月22日に読み取り）
+- ローカルモデル：アーカイブされたスクリプトのREADMEだけがllama.cppという手順を記載している。メインリポジトリに記載があるのはOpenAI APIキーのみ
+- PromptQuorumが読み取ったプロジェクトのページには、商用製品も有料プランもアフィリエイトプログラムも見当たらなかった
+- セキュリティ：フレームワークは保存された関数コードをexec()で実行し、PromptQuorumはダッシュボードのコードにログインを見つけられなかった
+- 2026年1月31日以降更新なし——PromptQuorumが2026年12月22日にリポジトリを読み取った時点で325日前——で、その更新もドキュメントファイルの追加だけだった。最後のコード変更は2024年10月11日。メンテナンスが止まっている可能性があり、公開されたGitHubリリースはなく、READMEも実験的と述べている。頼る前にリポジトリを確認してほしい。
+- コミット「upgraded default model to 4o-mini」。同日にPyPIが0.1.4を掲載
+- [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)を追加（ドキュメントのみ）。コードを「NOT PRODUCTION READY」と評価
+- PromptQuorumは2026年12月22日にGitHubリポジトリ、PyPIのページ、プロジェクトのファイルを読み取った。PromptQuorumはBabyAGIをインストールも実行もしていない。
+- BabyAGI（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）は、自律型AIエージェントを構築するためのオープンソースのPythonベースのフレームワークだ。READMEはMITライセンスで公開されていると記載しているが、PromptQuorumは2026年12月22日にリポジトリ内でLICENSEファイルを見つけられなかった。現在の形はfunctionzを中心としている——メタデータ（依存関係、必要なAPIキー、説明）付きでPython関数を登録し、実行し、結果をローカルのWebダッシ
+- `pip install babyagi`でインストール可能（PyPIは0.1.4を掲載、アップロードは2024年10月11日。メタデータはPython 3.6以上、pyproject.tomlは3.10以上3.12未満と記載）
+- requirements.txtに記載の依存パッケージ：Flask、SQLAlchemy（2.0未満）、cryptography、scikit-learn、litellm、openai
+- 単一目的のループ：1回目のLLM呼び出しが目標に向けたタスクリストを生成し、2回目が優先度で並べ替え、3回目がOpenAI APIで先頭のタスクを実行し、結果はベクトルデータベースに保存されて以降のタスク生成から参照できた。パッケージではなく単体のスクリプトとして動いた。アーカイブのREADMEはデフォルトモデルをgpt-3.5-turbo、デフォルトのベクトルデータベースをローカルのChromaとし、WeaviateとPineconeは任意とする。[IBMの解説](https://www.ibm.com/think/topics/babyagi)は2023年3月版についてPineconeを挙
+- 固定されたタスクループの代わりに、現在のbabyagiパッケージでは任意のPython関数を登録し、依存関係を追跡し、ダッシュボードまたはプログラム経由で実行できる。記述されたタスクに応じてLLMで新しい関数を書く「self-build」下書き機能を備えるが、READMEはこれらを実験的とし、生成されたコードは「改善が必要な場合がある」と警告している。IBMの解説はこの作り替えを「BabyAGI 2」と呼んでいる。
+- 元のBabyAGIスクリプトはどう動き、どう実行するのか？
+- **元のスクリプトは1つの終わりのないループを回す：リストの先頭のタスクを取り、LLMで実行し、結果を保存し、そこから新しいタスクを作ってリストを並べ替える。** PromptQuorumは2026年12月22日に、2024年9月のスナップショットである[babyagi_archiveリポジトリ](https://github.com/yoheinakajima/babyagi_archive)のREADMEを読み取った。以下はそれに沿っている。
+- ループ：先頭のタスクを取り出し、実行エージェント（デフォルトはOpenAI API）に渡し、結果を補強してベクトルデータベースに保存し、新しいタスクを作ってリストの優先順位を付け直す
+- モデル：READMEによれば「all OpenAI models, as well as Llama and its variations through Llama.cpp」（すべてのOpenAIモデルと、llama.cpp経由のLlamaおよびその派生）で動く。デフォルトモデルはgpt-3.5-turbo
+- 実行：[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)をクローンする（そのREADMEのクローンコマンドは、別のコードを持つ作り替え後のbabyagiリポジトリを指している）。requirements.txtをインストールし、.env.exampleを.envにコピーし、OPENAI_API_KEY、OPENAI_API_MODEL、TABLE_NAMEを設定して、`python babyagi.py`または`docker-compose up`で起動する
+- コスト：READMEは、スクリプトを継続的に実行するとAPI使用量が高くなる可能性があると警告している
+- PromptQuorumはこれらの手順をREADMEで読み取っただけで、スクリプトは実行していない。
+- **ローカルモデルへの手順を記載しているのはアーカイブされた2023年のスクリプトだけで、作り替え後のBabyAGIリポジトリに記載があるのはOpenAI APIキーのみだ。** PromptQuorumは2026年12月22日に両方のREADMEを読み取り、どちらのバージョンも実行していない。
+- アーカイブされたスクリプトのREADMEは、llama.cpp経由でLlamaとその派生で動くと述べている。セットアップにはllama-cppパッケージ、自分のモデルの重み、設定ファイルの`LLAMA_MODEL_PATH`と`LLM_MODEL=llama`（または`-l`オプション）が必要
+- 作り替え後のfunctionzリポジトリは`babyagi.add_key_wrapper(\'openai_api_key\', ...)`で認証情報を保存する。READMEにはOllama、LM Studio、その他のローカルサーバーへの言及がなく、同梱の関数パックは固定のモデル名（gpt-4o、gpt-4o-mini、gpt-3.5-turbo）をlitellmライブラリに渡している
+- [LiteLLMのドキュメント](https://docs.litellm.ai/docs/projects/babyagi)は、BabyAGIが複数のLLMプロバイダーにまたがってエージェントループを実行するためにlitellmに依存していると説明している。PromptQuorumは、パックをローカルサーバーに向けるBabyAGIの設定の記載を見つけられなかった
+- 別リポジトリのBabyAGI 2oは、READMEに`LITELLM_MODEL`設定と「any other models supported by litellm that support tool calling」（ツール呼び出しに対応するlitellm対応の他のモデル）を記載している。最後のプッシュは2024年10月19日
+- これは本サイトの読者にとっての空白だ：[ローカルエージェント用に評価したClineやContinue.dev](/ja/power-local-llm/autonomous-local-agents-actually-work)のようなツール呼び出しハーネスと違い、セルフホストモデルへの手順を記載しているのはアーカイブされたBabyAGIスクリプトだけで、PromptQuorumはそれを試していない
+- ローカルハードウェア上で自律エージェントループを完結させたいなら、READMEがローカルの手順（llama.cpp）を記載しているBabyAGIはアーカイブされたスクリプトだけで、それも2023年のスナップショットだ。BabyAGIは主に歴史的な参考資料と小さな関数フレームワークとして扱ってほしい。
+- パッケージをインストールする：`pip install babyagi`。PyPIはバージョン0.1.4（2024年10月11日アップロード）を掲載している。
+- ダッシュボードを起動する最小限のスクリプトを作成する：`import babyagi`のあと、`app = babyagi.create_app(\'/dashboard\')`と`app.run(host=\'0.0.0.0\', port=8080)`。0.0.0.0にバインドするとダッシュボードはネットワーク上の他の端末から到達できる。自分のマシンだけにとどめるなら127.0.0.1を使う。
+- BabyAGIを使うにはOpenAI APIキーが必要か？
+- READMEはOpenAI APIキー（`add_key_wrapper(\'openai_api_key\', ...)`）を記載しており、PromptQuorumが読み取った関数パックは固定のOpenAIモデル名（gpt-4o、gpt-4o-mini。1つのプラグインはgpt-3.5-turbo）をlitellmに渡している。PromptQuorumはBabyAGIを実行していないため、他のプロバイダーは試していない。
+- BabyAGIに必要なPythonのバージョンは？
+- プロジェクトのpyproject.tomlはPython 3.10以上3.12未満を指定し、Flaskといくつかの補助パッケージを挙げている。0.1.4のPyPIメタデータはPython 3.6以上と記載しており、両者は食い違っている（2026年12月22日に読み取り）。
+- BabyAGIは安全に実行できるか？ソースコードから分かること
+- **BabyAGIは保存された関数コードを実行し、PromptQuorumはそのダッシュボードのコードにログインを見つけられなかったため、使い捨てにできるマシンかコンテナでのみ実行したい。** PromptQuorumは2026年12月22日にリポジトリのソースコードとその自身のCODE_READINESS_ANALYSIS.mdを読み取った。ソフトウェアの実行や攻撃は行っていない。
+- コード実行：`functionz/core/execution.py`は各関数の保存コードにPythonの`exec()`を使い、宣言された依存関係のために子プロセスで`pip install`を実行する
+- シークレット：同じファイルが保存されたすべてのシークレットキーを各関数のスコープに注入し、`db/models.py`は暗号化キーを平文の`encryption_key.json`に書き込む
+- アクセス：ダッシュボードとAPIのモジュールでauth、login、token、passwordを検索したが一致はなく、READMEの例はサーバーを0.0.0.0にバインドしている
+- リポジトリ自身の[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)（2026年1月31日追加）は「NOT PRODUCTION READY」と結論づけ、セキュリティ2/10、テスト0/10、総合3/10と評価している
+- BabyAGI 2oのREADMEは、依存関係をインストールしLLMの出力に含まれるコードを実行すると述べ、安全な環境での実行を勧めている
+- これはソースコードを読んだうえでの所見であり、セキュリティ監査ではない。
+- OllamaやLM Studio経由の手順が必要な場合——どちらのREADMEにも記載がなく、llama.cppを記載しているのはアーカイブされたスクリプトだけ
+- BabyAGIはAutoGPTと2023年のバイラルな出自を共有しており、その関数とグラフのアプローチはより新しいオーケストレーションフレームワークとの比較を招く。メンテナンス活動が最も明確な違いだ。メンテナンス列の各セルは、PromptQuorumが2026年12月22日にGitHubで読み取った最新リリースまたは最後のコード変更を示す。
+- MIT（README記載、LICENSEファイルなし）
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- アーカイブ済み、最終プッシュ 2025年4月29日
+- BabyAGIを有名にしたタスク作成・優先順位付け・実行ループは、babyagi_archiveリポジトリに凍結されたスナップショットとしてのみ保存されている。アクティブなbabyagiリポジトリは、2024年以降、関数登録に基づく別のプロジェクトになっている。PromptQuorumが2026年12月22日に読み取った日本語の解説（[WEEL](https://weel.co.jp/media/tech/babyagi-autogpt-comparison/)や[Kanaries](https://docs.kanaries.net/ja/articles/babyagi-chatgpt)な
+- 作り替え後のコードベースが記載しているのはOpenAI APIキーのみで、その関数パックは固定のOpenAIモデル名をlitellmに渡している。ローカルの手順をllama.cpp経由で記載しているのはアーカイブされた2023年のスクリプトだけで、PromptQuorumはそれを試していない。
+- 間違い4：元のスクリプトのために誤ったリポジトリをクローンする
+- babyagi_archiveのREADMEは[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)をクローンするよう案内しているが、そこには今はfunctionzの作り替え版がある。2023年のループが欲しい場合は[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)をクローンする。
+- BabyAGIはYohei Nakajima氏による自律エージェントのオープンソースプロジェクトだ。2023年版はタスクを作成し、優先順位を付け、LLMで実行するループを回すPythonスクリプトだった。現在GitHubにあるリポジトリはfunctionzという2024年の作り替え版だ。PromptQuorumは2026年12月22日に両方のリポジトリを読み取った。
+- はい。「Baby AGI」はBabyAGIの一般的な表記で、Yohei Nakajima氏が2023年に公開したオープンソースの自律エージェントプロジェクトを指す。名前はAGI（汎用人工知能）にちなむが、[IBMの解説](https://www.ibm.com/think/topics/babyagi)は、BabyAGIは「is not an example of AGI」と述べている。
+- READMEは現在のリポジトリを、自己構築型の自律エージェントのための実験的フレームワークと説明している。[IBMの解説](https://www.ibm.com/think/topics/babyagi)はBabyAGIを「educational sandbox」（本番向けアプリケーションというより学習用のサンドボックス）と呼んでいる。
+- いいえ。[IBMの解説](https://www.ibm.com/think/topics/babyagi)は、BabyAGIは「is not an example of AGI」と述べている。LLM呼び出しに基づくタスク管理のループだ。
+- babyagi_archiveリポジトリをクローンし、requirements.txtをインストールし、.env.exampleを.envにコピーし、OPENAI_API_KEY、OPENAI_API_MODEL、TABLE_NAMEを設定して、READMEのとおり`python babyagi.py`を実行する。PromptQuorumは2026年12月22日にこれらの手順を読み取っただけで、スクリプトは実行していない。
+- PromptQuorumが2026年12月22日にソースコードを読み取ったところ、保存された関数コードはexec()で実行され、ダッシュボードのコードにログインは見当たらなかった。リポジトリ自身の準備状況分析はセキュリティを2/10と評価している。使い捨ての環境でのみ実行してほしい。これはセキュリティ監査ではない。
+- Yohei Nakajima氏がBabyAGIを作り、2023年に初めて公開した。READMEは、同氏が夜間と週末に単独で取り組んでいると述べている。
+- メインリポジトリ（functionzベース）は2024年10月11日以降コードの変更がなく、2026年1月31日の最新コミットはドキュメントファイルの追加だった。PromptQuorumが2026年12月22日に読み取った限り、メンテナンスが止まっている可能性がある。2023年の元のタスクループスクリプトは凍結されており、2024年9月にbabyagi_archiveリポジトリへ移されて以降更新されていない。
+- メインリポジトリのREADMEはMITと記載し、setup.pyとPyPIのメタデータもMITのclassifierを挙げているが、PromptQuorumは2026年12月22日にLICENSEファイルを見つけられず、GitHubもライセンスを表示していない。アーカイブ、BabyAGI 2o、BabyAGI 3はGitHub上でMITライセンスと表示される。
+- ローカルの手順を記載しているのはアーカイブされた2023年のスクリプトだけで、そのREADMEはllama.cpp経由でLlamaとその派生で動くと述べている。作り替え後のリポジトリのREADMEに記載があるのはOpenAI APIキーのみで、Ollamaには触れていない。PromptQuorumは2026年12月22日に両方のREADMEを読み取り、どちらも実行していない。
+- Yohei Nakajima氏による後続の別個の実験。BabyAGI 2oは自分のツールを書いて登録する最小限の自己構築エージェントを探る（最後のプッシュは2024年10月19日）。BabyAGI 3（リポジトリ作成2026年1月28日、最後のプッシュ2026年3月7日）は、スケジューリング、シークレット管理、グラフベースのメモリを備えた最小限の自律アシスタントとされる。どちらもメインのbabyagiプロジェクトとは別のリポジトリだ。
+- 上記のライセンス条件の下で無料でダウンロードでき、PromptQuorumが読み取ったプロジェクトのページには有料プラン、ホスト型製品、アフィリエイトプログラムは見当たらなかった。OpenAI APIキーで動かせばOpenAIの利用料金が発生し、アーカイブのREADMEもAPI使用量が高くなる可能性を警告している。
+- PromptQuorumは2026年12月22日にメインリポジトリのGitHubスター${st.ja('babyagi')}を読み取った。これは最初期のバイラルな自律エージェントプロジェクトの一つとしての影響力を反映している。スター数は常に変動するため、最新の数はリポジトリで直接確認してほしい。
+- プロジェクト自身のREADMEは、1人が「夜間と週末に」メンテナンスしており「not meant for production use」（本番利用を想定していない）と述べている。リポジトリ自身のCODE_READINESS_ANALYSIS.mdも「NOT PRODUCTION READY」と結論づけている。
+- どちらも2023年に初期のバイラルな自律エージェントプロジェクトとして登場した。PromptQuorumはAutoGPTの最新のGitHubリリースが2026年12月21日付であることを読み取った。BabyAGIの元の設計は2024年に凍結され、現行リポジトリはより小さく単独でメンテナンスされる関数フレームワークに移り、最後のコード変更は2024年10月11日だ。
+- GitHubのyoheinakajima/babyagi
+- 現在のfunctionzベースのリポジトリ、そのREADMEとCODE_READINESS_ANALYSIS.md。2026年12月22日に読み取り。
+- GitHubのyoheinakajima/babyagi_archive
+- 2024年9月時点の元のタスクループスクリプトの凍結スナップショット。MITのLICENSEファイルあり。2026年12月22日に読み取り。
+- GitHubのyoheinakajima/babyagi3
+- 副プロジェクトBabyAGI 3のリポジトリ（2026年1月28日作成）。2026年12月22日に読み取り。
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHubのyoheinakajima/babyagi-2o
+- 副プロジェクトBabyAGI 2oのリポジトリ。2026年12月22日に読み取り。
+- https://pypi.org/project/babyagi/
+- リリース履歴とパッケージのメタデータ（0.1.4、2024年10月11日アップロード）。2026年12月22日に読み取り。
+- https://www.ibm.com/think/topics/babyagi
+- タスクループ、Pinecone、「BabyAGI 2」への作り替えの解説（英語）。2026年12月22日に読み取り。
+- https://docs.litellm.ai/docs/projects/babyagi
+- BabyAGIに関するLiteLLMのドキュメントページ。2026年12月22日に読み取り。
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHubのSignificant-Gravitas/AutoGPT
+- ライセンスファイルと最新リリース（2026年12月21日）。2026年12月22日に読み取り。
+- https://github.com/crewAIInc/crewAI
+- MITライセンスと最新リリース（2026年12月19日）。2026年12月22日に読み取り。
+- https://github.com/langchain-ai/langgraph
+- GitHubのlangchain-ai/langgraph
+- MITライセンスと最新リリース（2026年12月22日）。2026年12月22日に読み取り。
+- https://github.com/langflow-ai/langflow
+- GitHubのlangflow-ai/langflow
+- MITライセンスと最新リリース（2026年12月15日）。2026年12月22日に読み取り。
+- https://github.com/reworkd/AgentGPT
+- アーカイブ済みリポジトリ、GPL-3.0、最終プッシュ2025年4月29日。2026年12月22日に読み取り。
+- [Hermes Agentレビュー：セルフホスト型AIエージェント](/ja/power-local-llm/hermes-agent-review) — 永続メモリとスキルループを備えたセルフホスト型の自律エージェントについてのPromptQuorumのレビュー。BabyAGIの歴史的なアーキテクチャに代わるものを探す読者向け。
+- [Langflow：LangChain可視化ビルダー（MITライセンス・IBM傘下）](/ja/power-local-llm/langflow-visual-ai-orchestration-review) — 比較対象となるビジュアルエージェント/RAGビルダー。
+- BabyAGI是什么？评测、许可证与本地模型支持情况
+- BabyAGI在2023年让"自主AI智能体"成为主流词汇——一个能自己创建待办列表、逐项完成、并根据结果生成新任务的小型Python脚本。今天你能安装的项目已经不是当年那个脚本了。开发者Yohei Nakajima将其重构为完全不同的架构，原始代码则被冻结在一个独立的存档仓库中。PromptQuorum于2026年12月22日读取了GitHub仓库、PyPI页面和项目文件，并未运行BabyAGI。
+- BabyAGI是什么？PromptQuorum读取了其GitHub仓库：最后一次代码变更为2024年10月11日，README称MIT但无LICENSE文件，仅归档版提及llama.cpp。
+- BabyAGI是Yohei Nakajima于2023年发起的开源自主智能体项目。PromptQuorum于2026年12月22日读取了其GitHub仓库：最后一次代码变更在2024年10月11日，README称采用MIT，2023年的任务循环脚本位于独立的存档仓库中。
+- PromptQuorum于2026年12月22日读取了BabyAGI的主仓库（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）。它是2024年围绕名为functionz的函数管理框架重建的版本，由Yohei Nakajima一人维护。最后一次代码变更在2024年10月11日；2026年1月31日的最近一次推送只新增了一份文档文件，因此项目可能已无人维护。2023年的原始任务循环脚本冻结在独立的babyagi_archive仓库中。存档版的README记载了通过llama.cpp使用本地模型
+- 当前主仓库：GitHub星标${st.zh('babyagi')}；README称采用MIT，但PromptQuorum于2026年12月22日在仓库中未找到LICENSE文件，GitHub也未显示许可证；2024年围绕functionz框架重建
+- 原始爆红脚本：自2024年9月起冻结在babyagi_archive仓库中，该仓库带有MIT的LICENSE文件，不再开发
+- 本地模型：存档脚本的README记载了llama.cpp（Llama、Alpaca、Vicuna、GPT4All）；重建后仓库的README只记载OpenAI API密钥
+- PromptQuorum在读取的项目页面上未找到付费产品或联盟营销计划
+- 版本：PyPI列出0.1.4（2024年10月11日上传）；仓库没有GitHub正式版本，只有一个标签v0.1.0，日期为2023年4月23日
+- 安全：源代码对存储的函数代码调用exec()，PromptQuorum未找到仪表盘的登录代码，仓库自带的就绪度分析将安全性评为2/10
+- BabyAGI是Yohei Nakajima于2023年创建的开源自主智能体项目，其README称采用MIT许可证；爆红的原始任务循环脚本冻结在存档仓库中，主仓库是2024年围绕另一个名为functionz的框架重建的版本。
+- 大家记得的那个BabyAGI——自己列待办清单并逐项完成的脚本——仍保存在存档中，但并不是今天要安装的东西。当前仓库是一个规模更小、由个人维护的框架，用于AI可注册并调用的函数；其README只记载OpenAI API密钥，而存档脚本记载了通过llama.cpp使用本地模型的方法。
+- 主仓库的README称采用MIT，但仓库没有LICENSE文件；存档、BabyAGI 2o和BabyAGI 3在GitHub上显示MIT许可证（2026年12月22日读取）
+- 本地模型：只有存档脚本的README记载了一条路径（llama.cpp）；主仓库只记载OpenAI API密钥
+- PromptQuorum在读取的项目页面上未找到商业产品、付费套餐或联盟营销计划
+- 安全：框架用exec()执行存储的函数代码，PromptQuorum在仪表盘代码中未找到登录功能
+- 自2026年1月31日以来没有更新——即PromptQuorum于2026年12月22日读取仓库的325天前——而且那次更新只新增了一份文档文件；最后一次代码变更在2024年10月11日。项目可能已无人维护，没有发布GitHub正式版本，README也称其为实验性项目。依赖前请先查看该仓库。
+- 提交“upgraded default model to 4o-mini”；PyPI同日列出0.1.4
+- 新增[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)，仅为文档；其将代码评为“NOT PRODUCTION READY”
+- PromptQuorum于2026年12月22日读取了GitHub仓库、PyPI页面和项目文件。PromptQuorum没有安装或运行BabyAGI。
+- BabyAGI（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）是一个用于构建自主AI智能体的开源Python框架。其README称以MIT许可证发布，但PromptQuorum于2026年12月22日在仓库中未找到LICENSE文件。其当前形态围绕functionz展开——一个用于注册带元数据（依赖关系、所需API密钥、描述）的Python函数、执行它们并通过本地Web仪表盘记录结果的系统。
+- 可通过`pip install babyagi`安装（PyPI列出0.1.4，2024年10月11日上传；其元数据写Python 3.6或更高，而pyproject.toml写3.10或更高、低于3.12）
+- requirements.txt列出的依赖：Flask、SQLAlchemy（低于2.0）、cryptography、scikit-learn、litellm和openai
+- 一个单一目标的循环：一次LLM调用围绕某个目标生成任务列表，另一次调用按优先级重新排序，第三次通过OpenAI API执行最优先任务，结果被存入向量数据库，以便未来生成任务时可以参考过往结果。它以独立脚本而非软件包的形式运行。存档版README将gpt-3.5-turbo列为默认模型，将本地Chroma存储列为默认向量数据库，Weaviate和Pinecone为可选；[IBM的解读](https://www.ibm.com/think/topics/babyagi)提到2023年3月版本使用Pinecone。
+- 当前的babyagi软件包不再是固定的任务循环，而是允许注册任意Python函数、跟踪其依赖关系，并通过仪表盘或编程方式运行它们。它附带利用LLM为描述的任务编写新函数的"自构建"草案功能，但README将其标注为实验性，并警告生成的代码"可能需要改进"。IBM的解读将这次重建称为“BabyAGI 2”。
+- **原始脚本运行一个无限循环：从列表中取出第一个任务，用LLM执行，保存结果，据此创建新任务并重新排序列表。** PromptQuorum于2026年12月22日读取了[babyagi_archive仓库](https://github.com/yoheinakajima/babyagi_archive)（2024年9月的快照）的README；以下内容依据该README。
+- 循环：取出第一个任务，交给执行智能体（默认使用OpenAI API），丰富结果并存入向量数据库，然后创建新任务并重新排定优先级
+- 模型：README称它可用于“all OpenAI models, as well as Llama and its variations through Llama.cpp”（所有OpenAI模型，以及通过llama.cpp使用的Llama及其变体）；默认模型为gpt-3.5-turbo
+- 运行：克隆[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)（其README中的克隆命令指向代码不同的重建版babyagi仓库），安装requirements.txt，将.env.example复制为.env，设置OPENAI_API_KEY、OPENAI_API_MODEL和TABLE_NAME，然后运行`python babyagi.py`或`docker-compose up`
+- 成本：README警告，持续运行该脚本可能导致较高的API用量
+- PromptQuorum只是在README中读取了这些步骤，并未运行该脚本。
+- **只有已存档的2023年脚本记载了通往本地模型的路径；重建后的BabyAGI仓库只记载了OpenAI API密钥。** PromptQuorum于2026年12月22日读取了两份README，并未运行任一版本。
+- 存档脚本的README称它可通过llama.cpp配合Llama及其变体使用；设置需要llama-cpp软件包、你自己的模型权重，以及设置文件中的`LLAMA_MODEL_PATH`和`LLM_MODEL=llama`（或`-l`参数）
+- 重建后的functionz仓库通过`babyagi.add_key_wrapper(\'openai_api_key\', ...)`存储凭据；其README没有提到Ollama、LM Studio或其他本地服务器，随附的函数包把固定的模型名称（gpt-4o、gpt-4o-mini、gpt-3.5-turbo）传给litellm库
+- [LiteLLM的文档](https://docs.litellm.ai/docs/projects/babyagi)称BabyAGI依赖litellm在多个LLM提供商之间运行智能体循环；PromptQuorum未找到可将这些函数包指向本地服务器的BabyAGI设置说明
+- 独立仓库BabyAGI 2o的README列出了`LITELLM_MODEL`设置和“any other models supported by litellm that support tool calling”（litellm支持的其他支持工具调用的模型）；其最后一次推送在2024年10月19日
+- 对本站读者而言，这是一个空白：与[评测过用于本地智能体的Cline或Continue.dev](/zh/power-local-llm/autonomous-local-agents-actually-work)等工具调用框架不同，只有已存档的BabyAGI脚本记载了通往自托管模型的路径，而PromptQuorum没有试过它
+- 如果目标是让自主智能体循环完全运行在本地硬件上，已存档的脚本是README中唯一记载了本地路径（llama.cpp）的BabyAGI版本，而且它只是2023年的快照；应主要把BabyAGI当作历史参考和一个小型函数框架。
+- 安装软件包：`pip install babyagi`。PyPI列出的版本为0.1.4，2024年10月11日上传。
+- 编写一个启动仪表盘的最小脚本：先`import babyagi`，再`app = babyagi.create_app(\'/dashboard\')`，最后`app.run(host=\'0.0.0.0\', port=8080)`。绑定到0.0.0.0会让网络中的其他设备也能访问仪表盘；使用127.0.0.1则只在你自己的机器上可访问。
+- README记载了OpenAI API密钥（`add_key_wrapper(\'openai_api_key\', ...)`），PromptQuorum读取的函数包把固定的OpenAI模型名称传给litellm（gpt-4o、gpt-4o-mini；一个插件用gpt-3.5-turbo）。PromptQuorum没有运行BabyAGI，因此没有试过其他提供商。
+- 项目的pyproject.toml指定Python 3.10或更高版本、低于3.12，并配合Flask和一小组支持性软件包；0.1.4的PyPI元数据写的是Python 3.6或更高，二者并不一致（2026年12月22日读取）。
+- **BabyAGI会执行存储的函数代码，PromptQuorum在其仪表盘代码中未找到登录功能，因此只应在可随时丢弃的机器或容器中运行。** PromptQuorum于2026年12月22日读取了仓库的源代码及其自带的CODE_READINESS_ANALYSIS.md；没有运行或攻击该软件。
+- 代码执行：`functionz/core/execution.py`对每个函数存储的代码调用Python的`exec()`，并通过子进程为声明的依赖运行`pip install`
+- 密钥：同一文件把所有存储的密钥注入每个函数的作用域，`db/models.py`把加密密钥以明文写入`encryption_key.json`
+- 访问：在仪表盘和API模块中搜索auth、login、token和password没有任何匹配，README示例把服务器绑定到0.0.0.0
+- 仓库自带的[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)（2026年1月31日新增）结论为“NOT PRODUCTION READY”，并将安全性评为2/10、测试0/10、总体3/10
+- BabyAGI 2o的README称它会安装依赖并执行LLM输出的代码，并建议在安全环境中运行
+- 你需要通往Ollama或LM Studio的路径——两份README都没有提及，只有已存档的脚本记载了llama.cpp
+- BabyAGI与AutoGPT共享2023年爆红的起源，其函数与图谱的思路也促使人们将它与更新的编排框架进行比较。维护活跃度是最鲜明的区别。维护状态列显示PromptQuorum于2026年12月22日在GitHub上读取到的最新版本发布或最后一次代码变更。
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- 重建后的代码库只记载了OpenAI API密钥，其函数包把固定的OpenAI模型名称传给litellm。只有已存档的2023年脚本通过llama.cpp记载了本地路径，而PromptQuorum没有试过它。
+- babyagi_archive的README让读者克隆[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)，但那里现在是functionz重建版。要获得2023年的循环，请克隆[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)。
+- BabyAGI是Yohei Nakajima创建的开源自主智能体项目。2023年版是一个Python脚本，用LLM循环地创建任务、排序并执行；如今GitHub上的仓库是2024年重建的functionz版本。PromptQuorum于2026年12月22日读取了这两个仓库。
+- 是的。“Baby AGI”是BabyAGI的常见写法，指Yohei Nakajima于2023年发布的开源自主智能体项目。名称借用了AGI（通用人工智能）一词，但[IBM的解读](https://www.ibm.com/think/topics/babyagi)指出BabyAGI“is not an example of AGI”。
+- README把当前仓库描述为用于自构建自主智能体的实验性框架。[IBM的解读](https://www.ibm.com/think/topics/babyagi)称BabyAGI“educational sandbox”（更像是教学沙盒，而非生产级应用）。
+- 不是。[IBM的解读](https://www.ibm.com/think/topics/babyagi)指出BabyAGI“is not an example of AGI”；它是建立在LLM调用之上的任务管理循环。
+- 克隆babyagi_archive仓库，安装requirements.txt，把.env.example复制为.env，设置OPENAI_API_KEY、OPENAI_API_MODEL和TABLE_NAME，然后按README所述运行`python babyagi.py`。PromptQuorum于2026年12月22日读取了这些步骤，并未运行该脚本。
+- PromptQuorum于2026年12月22日读取源代码后发现，存储的函数代码用exec()执行，仪表盘代码中没有登录功能；仓库自带的就绪度分析将安全性评为2/10。请只在可丢弃的环境中运行。这不是安全审计。
+- Yohei Nakajima创建了BabyAGI，并于2023年首次发布；README称他是在夜间和周末独自推进该项目。
+- 主仓库（基于functionz）自2024年10月11日起没有代码变更；其最近一次提交在2026年1月31日，只新增了一份文档文件，因此按PromptQuorum于2026年12月22日的读取，它可能已无人维护。2023年的原始任务循环脚本已冻结，自2024年9月移至babyagi_archive仓库后未再更新。
+- 主仓库的README称采用MIT，setup.py和PyPI元数据也列出MIT分类，但PromptQuorum于2026年12月22日在其中未找到LICENSE文件，GitHub也未显示其许可证。存档、BabyAGI 2o和BabyAGI 3在GitHub上显示MIT许可证。
+- 只有已存档的2023年脚本记载了本地路径：其README称它可通过llama.cpp配合Llama及其变体使用。重建后仓库的README只记载OpenAI API密钥，没有提到Ollama。PromptQuorum于2026年12月22日读取了两份README，并未运行任一版本。
+- Yohei Nakajima后续的独立实验。BabyAGI 2o探索一个会编写并注册自己工具的最小化自构建智能体（最后一次推送在2024年10月19日）；BabyAGI 3（仓库创建于2026年1月28日，最后一次推送在2026年3月7日）被描述为带有调度、密钥管理和图式记忆的最小化自主助手。二者都是独立于babyagi主项目的仓库。
+- 软件可按上述许可条款免费下载，PromptQuorum在读取的项目页面上未找到付费套餐、托管产品或联盟营销计划。使用OpenAI API密钥运行会产生OpenAI的使用费用，存档版README也警告API用量可能较高。
+- PromptQuorum于2026年12月22日读取到主仓库有${st.zh('babyagi')}个GitHub星标，这反映了它作为最早爆红的自主智能体项目之一的影响力。星标数持续变化，请直接查看仓库获取当前数字。
+- 项目自己的README称它由一个人“在夜间和周末”维护，“并非用于生产环境”；仓库自带的CODE_READINESS_ANALYSIS.md得出的结论是“NOT PRODUCTION READY”。
+- 两者都在2023年作为早期爆红的自主智能体项目出现。PromptQuorum读取到AutoGPT最新的GitHub版本发布日期为2026年12月21日；BabyAGI的原始设计在2024年被冻结，其活跃仓库转向规模更小、由个人维护的函数框架，最后一次代码变更在2024年10月11日。
+- GitHub上的yoheinakajima/babyagi
+- 当前基于functionz的仓库、其README和CODE_READINESS_ANALYSIS.md，2026年12月22日读取。
+- GitHub上的yoheinakajima/babyagi_archive
+- 原始任务循环脚本2024年9月的冻结快照，带MIT的LICENSE文件；2026年12月22日读取。
+- GitHub上的yoheinakajima/babyagi3
+- 子项目BabyAGI 3的仓库（创建于2026年1月28日）；2026年12月22日读取。
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHub上的yoheinakajima/babyagi-2o
+- 子项目BabyAGI 2o的仓库；2026年12月22日读取。
+- https://pypi.org/project/babyagi/
+- 版本历史和软件包元数据（0.1.4，2024年10月11日上传）；2026年12月22日读取。
+- https://www.ibm.com/think/topics/babyagi
+- 关于任务循环、Pinecone和“BabyAGI 2”重建的解读（英文）；2026年12月22日读取。
+- https://docs.litellm.ai/docs/projects/babyagi
+- LiteLLM关于BabyAGI的文档页面；2026年12月22日读取。
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHub上的Significant-Gravitas/AutoGPT
+- 许可证文件和最新版本发布（2026年12月21日）；2026年12月22日读取。
+- https://github.com/crewAIInc/crewAI
+- MIT许可证和最新版本发布（2026年12月19日）；2026年12月22日读取。
+- https://github.com/langchain-ai/langgraph
+- GitHub上的langchain-ai/langgraph
+- MIT许可证和最新版本发布（2026年12月22日）；2026年12月22日读取。
+- https://github.com/langflow-ai/langflow
+- GitHub上的langflow-ai/langflow
+- MIT许可证和最新版本发布（2026年12月15日）；2026年12月22日读取。
+- https://github.com/reworkd/AgentGPT
+- 已存档的仓库，GPL-3.0，最后一次推送在2025年4月29日；2026年12月22日读取。
+- [Hermes Agent评测：自托管AI代理](/zh/power-local-llm/hermes-agent-review) — PromptQuorum对一个带持久记忆和技能循环的自托管自主智能体的评测，适合想要替代BabyAGI历史架构的读者。
+- [Langflow：MIT许可开源可视化LangChain/RAG构建工具（IBM旗下）](/zh/power-local-llm/langflow-visual-ai-orchestration-review) — 供对比参考的可视化智能体/RAG构建工具。
+- ¿Qué es BabyAGI? Reseña, licencia y uso con LLM locales
+- BabyAGI popularizó la expresión "agente de IA autónomo" en 2023 — un pequeño script en Python que creaba su propia lista de tareas, la ejecutaba y generaba nuevas tareas a partir de los resultados. El proyecto que se instala hoy ya no es ese script. Su creador, Yohei Nakajima, lo reconstruyó con una
+- ¿Qué es BabyAGI? PromptQuorum leyó su GitHub: último código el 11 oct. 2024, MIT según el README (sin archivo LICENSE), llama.cpp solo en el archivo.
+- BabyAGI es el proyecto de agente autónomo de código abierto de Yohei Nakajima (2023). PromptQuorum leyó su GitHub el 22 de diciembre de 2026: último cambio de código el 11 de octubre de 2024, README con MIT y el script de 2023 en un archivo aparte.
+- PromptQuorum leyó el repositorio principal de BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) el 22 de diciembre de 2026. Es una reconstrucción de 2024 en torno a un framework de gestión de funciones llamado functionz, mantenida por una sola persona, Yohei Naka
+- Repositorio principal actual: ${st.es('babyagi')} estrellas en GitHub; el README indica MIT, pero PromptQuorum no encontró ningún archivo LICENSE en el repositorio el 22 de diciembre de 2026 y GitHub no muestra licencia; reconstruido en 2024 en torno al framework functionz
+- Script viral original: congelado desde septiembre de 2024 en el repositorio babyagi_archive, que tiene un archivo LICENSE MIT; sin más desarrollo
+- Modelos locales: el README del script archivado documenta llama.cpp (Llama, Alpaca, Vicuna, GPT4All); el del repositorio reconstruido solo documenta una clave de API de OpenAI
+- PromptQuorum no encontró ningún producto de pago ni programa de afiliados en las páginas del proyecto que leyó
+- Versiones: PyPI lista 0.1.4 (subida el 11 de octubre de 2024); el repositorio no tiene releases en GitHub y solo una etiqueta, v0.1.0, del 23 de abril de 2023
+- Seguridad: el código fuente llama a exec() sobre el código de función almacenado, PromptQuorum no encontró código de inicio de sesión para el panel, y el análisis de madurez del propio repositorio puntúa la seguridad con 2/10
+- BabyAGI es un proyecto de agente autónomo de código abierto creado por Yohei Nakajima en 2023; su README indica la licencia MIT, el script viral original de bucle de tareas está congelado en un repositorio de archivo y el repositorio principal es una reconstrucción de 2024 en torno a otro framework 
+- El BabyAGI que todos recuerdan — un script que hacía su propia lista de tareas y la completaba — sigue existiendo en un archivo, pero no es lo que se instala hoy. El repositorio actual es un framework más pequeño, mantenido por una sola persona, para funciones que una IA puede registrar y llamar; su
+- MIT según el README del repositorio principal, que no tiene archivo LICENSE; el archivo, BabyAGI 2o y BabyAGI 3 muestran licencia MIT en GitHub (leído el 22 de diciembre de 2026)
+- Modelos locales: solo el README del script archivado documenta una ruta (llama.cpp); el repositorio principal solo documenta una clave de API de OpenAI
+- PromptQuorum no encontró ningún producto comercial, plan de pago ni programa de afiliados en las páginas del proyecto que leyó
+- Seguridad: el framework ejecuta el código de función almacenado con exec(), y PromptQuorum no encontró ningún inicio de sesión en el código del panel
+- Sin actualizaciones desde el 31 de enero de 2026 — 325 días antes de que PromptQuorum leyera el repositorio el 22 de diciembre de 2026 — y esa actualización solo añadió un archivo de documentación; el último cambio de código es del 11 de octubre de 2024. El proyecto podría estar sin mantenimiento, n
+- Ese script original ya no es la base de código activa. Su propio README lo indica sin rodeos: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." El repositorio en [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contiene hoy 
+- Commit "upgraded default model to 4o-mini"; PyPI lista 0.1.4 el mismo día
+- Añade [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), solo documentación; califica el código como "NOT PRODUCTION READY"
+- PromptQuorum leyó los repositorios de GitHub, la página de PyPI y los archivos del proyecto el 22 de diciembre de 2026. PromptQuorum no instaló ni ejecutó BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) es un framework de código abierto en Python para construir agentes de IA autónomos. Su README indica que se publica bajo la licencia MIT, pero PromptQuorum no encontró ningún archivo LICENSE en el repositorio el 2
+- Instalable mediante `pip install babyagi` (PyPI lista 0.1.4, subida el 11 de octubre de 2024; sus metadatos indican Python 3.6 o superior, mientras que pyproject.toml indica 3.10 o superior, por debajo de 3.12)
+- Dependencias listadas en requirements.txt: Flask, SQLAlchemy (por debajo de 2.0), cryptography, scikit-learn, litellm y openai
+- Un bucle de un solo objetivo: una llamada al LLM generaba una lista de tareas hacia una meta, otra las reordenaba por prioridad, una tercera ejecutaba la tarea principal mediante la API de OpenAI, y el resultado se guardaba en una base de datos vectorial para que la generación de tareas posterior pu
+- En lugar de un bucle de tareas fijo, el paquete babyagi actual permite registrar funciones de Python arbitrarias, rastrear sus dependencias y ejecutarlas desde un panel o de forma programática. Incluye funciones en borrador "self-build" que usan un LLM para escribir nuevas funciones para una tarea d
+- ¿Cómo funciona el script original de BabyAGI y cómo se ejecuta?
+- **El script original ejecuta un bucle sin fin: toma la primera tarea de una lista, la ejecuta con un LLM, guarda el resultado, crea tareas nuevas a partir de él y reordena la lista.** PromptQuorum leyó el README del [repositorio babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), una
+- Bucle: tomar la primera tarea, enviarla a un agente de ejecución (API de OpenAI por defecto), enriquecer y guardar el resultado en una base de datos vectorial, y luego crear tareas nuevas y repriorizar la lista
+- Modelos: el README indica que funciona con "all OpenAI models, as well as Llama and its variations through Llama.cpp" (todos los modelos de OpenAI, además de Llama y sus variantes mediante llama.cpp); el modelo predeterminado es gpt-3.5-turbo
+- Ejecución: clonar [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (el comando de clonación de su README apunta al repositorio babyagi reconstruido, que contiene otro código), instalar requirements.txt, copiar .env.example a .env, definir OPENAI_API_KEY, OPENAI_API_MODEL y TABLE_N
+- Coste: el README advierte de que ejecutar el script de forma continua puede generar un uso elevado de la API
+- PromptQuorum leyó estos pasos en el README y no ejecutó el script.
+- **Solo el script archivado de 2023 documenta una ruta hacia modelos locales; el repositorio reconstruido de BabyAGI solo documenta una clave de API de OpenAI.** PromptQuorum leyó ambos README el 22 de diciembre de 2026 y no ejecutó ninguna de las dos versiones.
+- El README del script archivado indica que funciona con Llama y sus variantes mediante llama.cpp; su configuración requiere el paquete llama-cpp, sus propios pesos de modelo, `LLAMA_MODEL_PATH` y `LLM_MODEL=llama` (o la opción `-l`) en el archivo de ajustes
+- El repositorio reconstruido basado en functionz almacena credenciales mediante `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; su README no menciona Ollama, LM Studio ni otro servidor local, y los paquetes de funciones incluidos pasan nombres de modelo fijos (gpt-4o, gpt-4o-mini, gpt-3.5-turbo) 
+- [La documentación de LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) describe BabyAGI como dependiente de litellm para ejecutar bucles de agente con distintos proveedores de LLM; PromptQuorum no encontró ningún ajuste documentado de BabyAGI para apuntar los paquetes a un servidor local
+- BabyAGI 2o, un repositorio aparte, indica en su README un ajuste `LITELLM_MODEL` y "any other models supported by litellm that support tool calling" (otros modelos compatibles con litellm que admitan llamada a herramientas); su último push fue el 19 de octubre de 2024
+- Esto es una carencia para los lectores de este sitio: a diferencia de los harnesses de llamada a herramientas como [Cline o Continue.dev evaluados para uso de agentes locales](/es/power-local-llm/autonomous-local-agents-actually-work), solo el script archivado de BabyAGI documenta una ruta hacia un 
+- Si el objetivo es ejecutar un bucle de agente autónomo enteramente en hardware local, el script archivado es la única versión de BabyAGI cuyo README documenta una ruta local (llama.cpp), y es una instantánea de 2023; trate BabyAGI sobre todo como una referencia histórica y un pequeño framework de fu
+- Instale el paquete: `pip install babyagi`. PyPI lista la versión 0.1.4, subida el 11 de octubre de 2024.
+- Cree un script mínimo que inicie el panel: `import babyagi`, luego `app = babyagi.create_app(\'/dashboard\')` y `app.run(host=\'0.0.0.0\', port=8080)`. Enlazar a 0.0.0.0 hace que el panel sea accesible desde otros dispositivos de la red; 127.0.0.1 lo mantiene en su propio equipo.
+- El README documenta una clave de API de OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), y los paquetes de funciones que PromptQuorum leyó pasan nombres de modelo de OpenAI fijos a litellm (gpt-4o, gpt-4o-mini; un plugin usa gpt-3.5-turbo). PromptQuorum no ejecutó BabyAGI, por lo que no probó ot
+- El pyproject.toml del proyecto especifica Python 3.10 o superior, por debajo de 3.12, junto con Flask y un pequeño conjunto de paquetes de soporte; los metadatos de PyPI de la 0.1.4 indican Python 3.6 o superior, por lo que ambas indicaciones no coinciden (leído el 22 de diciembre de 2026).
+- ¿Es seguro ejecutar BabyAGI? Qué muestra el código fuente
+- **BabyAGI ejecuta código de función almacenado y PromptQuorum no encontró ningún inicio de sesión en el código de su panel, así que ejecútelo solo en un equipo o contenedor que pueda descartar.** PromptQuorum leyó el código fuente del repositorio y su propio CODE_READINESS_ANALYSIS.md el 22 de dicie
+- Ejecución de código: `functionz/core/execution.py` llama a `exec()` de Python sobre el código almacenado de cada función y ejecuta `pip install` para las dependencias declaradas mediante un subproceso
+- Secretos: el mismo archivo inyecta todas las claves secretas almacenadas en el ámbito de cada función, y `db/models.py` escribe la clave de cifrado en un archivo `encryption_key.json` en texto plano
+- Acceso: una búsqueda de auth, login, token y password en los módulos del panel y de la API no dio ninguna coincidencia, y el ejemplo del README enlaza el servidor a 0.0.0.0
+- El propio [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) del repositorio, añadido el 31 de enero de 2026, concluye "NOT PRODUCTION READY" y puntúa la seguridad con 2/10, las pruebas con 0/10 y el conjunto con 3/10
+- El README de BabyAGI 2o indica que instala dependencias y ejecuta código procedente de la salida del LLM, y recomienda ejecutarlo en un entorno seguro
+- Son observaciones tras leer el código fuente, no una auditoría de seguridad.
+- Necesita una ruta con Ollama o LM Studio — ningún README menciona una, y solo el script archivado documenta llama.cpp
+- BabyAGI comparte con AutoGPT su origen viral de 2023, y su enfoque de funciones y grafo invita a compararlo con frameworks de orquestación más recientes. La actividad de mantenimiento es la diferencia más marcada. Las celdas de la columna Mantenimiento muestran la última release o el último cambio d
+- MIT (README; sin archivo LICENSE)
+- Último código: 11 oct. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archivado; último push 29 abr. 2025
+- La base de código reconstruida solo documenta una clave de API de OpenAI, y sus paquetes de funciones pasan nombres de modelo de OpenAI fijos a litellm. Solo el script archivado de 2023 documenta una ruta local, mediante llama.cpp, y PromptQuorum no la probó.
+- Error 4: clonar el repositorio equivocado para el script original
+- El README de babyagi_archive indica clonar [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), que ahora contiene la reconstrucción functionz. Clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) para obtener el bucle de 2023.
+- BabyAGI es un proyecto de agente autónomo de código abierto creado por Yohei Nakajima. La versión de 2023 era un script de Python que creaba tareas, las priorizaba y las ejecutaba con un LLM en un bucle; el repositorio de GitHub actual es una reconstrucción de 2024 llamada functionz. PromptQuorum le
+- ¿«Baby AGI» es lo mismo que BabyAGI?
+- Sí. "Baby AGI" es una grafía habitual de BabyAGI, el proyecto de agente autónomo de código abierto publicado por Yohei Nakajima en 2023. El nombre alude a la AGI (inteligencia artificial general), pero [la explicación de IBM](https://www.ibm.com/think/topics/babyagi) afirma que BabyAGI "is not an ex
+- ¿Para qué se usa BabyAGI?
+- El README describe el repositorio actual como un framework experimental para un agente autónomo que se construye a sí mismo. [La explicación de IBM](https://www.ibm.com/think/topics/babyagi) llama a BabyAGI "educational sandbox" (más un entorno educativo que una aplicación de producción).
+- ¿Es BabyAGI una inteligencia artificial general?
+- No. [La explicación de IBM](https://www.ibm.com/think/topics/babyagi) afirma que BabyAGI "is not an example of AGI"; es un bucle de gestión de tareas basado en llamadas a un LLM.
+- ¿Cómo se ejecuta el script original de BabyAGI?
+- Clonar el repositorio babyagi_archive, instalar requirements.txt, copiar .env.example a .env, definir OPENAI_API_KEY, OPENAI_API_MODEL y TABLE_NAME, y luego ejecutar `python babyagi.py`, como describe su README. PromptQuorum leyó estos pasos el 22 de diciembre de 2026 y no ejecutó el script.
+- ¿Es seguro ejecutar BabyAGI?
+- Al leer el código fuente el 22 de diciembre de 2026, PromptQuorum vio que el código de función almacenado se ejecuta con exec() y que el código del panel no contiene inicio de sesión; el análisis de madurez del propio repositorio puntúa la seguridad con 2/10. Ejecútelo solo en un entorno desechable.
+- Yohei Nakajima creó BabyAGI y lo publicó por primera vez en 2023; el README lo describe trabajando solo, por las noches y los fines de semana.
+- El repositorio principal (basado en functionz) no ha tenido cambios de código desde el 11 de octubre de 2024; su último commit, del 31 de enero de 2026, añadió un archivo de documentación, así que según la lectura de PromptQuorum del 22 de diciembre de 2026 podría estar sin mantenimiento. El script 
+- El README del repositorio principal indica MIT, y su setup.py y los metadatos de PyPI listan un clasificador MIT, pero PromptQuorum no encontró ningún archivo LICENSE en él el 22 de diciembre de 2026 y GitHub no muestra licencia para él. El archivo, BabyAGI 2o y BabyAGI 3 muestran licencia MIT en Gi
+- Solo el script archivado de 2023 documenta una ruta local: su README indica que funciona con Llama y sus variantes mediante llama.cpp. El README del repositorio reconstruido solo documenta una clave de API de OpenAI y no menciona Ollama. PromptQuorum leyó ambos README el 22 de diciembre de 2026 y no
+- Experimentos posteriores y separados de Yohei Nakajima. BabyAGI 2o explora un agente autoconstructor mínimo que escribe y registra sus propias herramientas (último push el 19 de octubre de 2024); BabyAGI 3 (repositorio creado el 28 de enero de 2026, último push el 7 de marzo de 2026) se describe com
+- El software puede descargarse gratis según los términos de licencia descritos arriba, y PromptQuorum no encontró ningún plan de pago, producto alojado ni programa de afiliados en las páginas del proyecto que leyó. Ejecutarlo con una clave de API de OpenAI genera costes de uso de OpenAI, y el README 
+- PromptQuorum leyó ${st.es('babyagi')} estrellas en GitHub en el repositorio principal el 22 de diciembre de 2026, lo que refleja su influencia como uno de los primeros proyectos virales de agentes autónomos. Consulte el repositorio directamente para ver la cifra actual, ya que el total de estrellas 
+- El README del proyecto indica que lo mantiene una sola persona "por las noches y los fines de semana" y que "no está pensado para uso en producción"; el propio CODE_READINESS_ANALYSIS.md del repositorio concluye "NOT PRODUCTION READY".
+- Ambos surgieron en 2023 como proyectos virales tempranos de agentes autónomos. PromptQuorum leyó que la última release de AutoGPT en GitHub tiene fecha del 21 de diciembre de 2026; el diseño original de BabyAGI se congeló en 2024 y su repositorio activo pasó a un framework de funciones más pequeño, 
+- El repositorio actual basado en functionz, su README y CODE_READINESS_ANALYSIS.md, leídos el 22 de diciembre de 2026.
+- La instantánea congelada de septiembre de 2024 del script original de bucle de tareas, con su archivo LICENSE MIT; leído el 22 de diciembre de 2026.
+- El repositorio del proyecto paralelo BabyAGI 3 (creado el 28 de enero de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o en GitHub
+- El repositorio del proyecto paralelo BabyAGI 2o; leído el 22 de diciembre de 2026.
+- https://pypi.org/project/babyagi/
+- Historial de versiones y metadatos del paquete (0.1.4, subida el 11 de octubre de 2024); leído el 22 de diciembre de 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explicación del bucle de tareas, Pinecone y la reconstrucción "BabyAGI 2" (en inglés); leída el 22 de diciembre de 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Página de documentación de LiteLLM sobre BabyAGI; leída el 22 de diciembre de 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT en GitHub
+- Archivos de licencia y última release (21 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI en GitHub
+- Licencia MIT y última release (19 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph en GitHub
+- Licencia MIT y última release (22 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow en GitHub
+- Licencia MIT y última release (15 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT en GitHub
+- Repositorio archivado, GPL-3.0, último push el 29 de abril de 2025; leído el 22 de diciembre de 2026.
+- [Hermes Agent: agente de IA autoalojado](/es/power-local-llm/hermes-agent-review) — la reseña de PromptQuorum de un agente autónomo autoalojado con memoria persistente y bucle de habilidades, para lectores que buscan una alternativa a la arquitectura histórica de BabyAGI.
+- [Langflow: constructor visual de LangChain con licencia MIT (ahora de IBM)](/es/power-local-llm/langflow-visual-ai-orchestration-review) — un constructor visual de agentes/RAG para comparar.
+- O que é o BabyAGI? Análise, licença e LLMs locais
+- O BabyAGI popularizou a expressão "agente de IA autônomo" em 2023 — um pequeno script em Python que criava sua própria lista de tarefas, a executava e gerava novas tarefas a partir dos resultados. O projeto que você instala hoje não é mais esse script. Seu criador, Yohei Nakajima, o reconstruiu com 
+- O que é o BabyAGI? PromptQuorum leu o GitHub: último código em 11 out. 2024, MIT segundo o README (sem arquivo LICENSE), llama.cpp só no arquivo.
+- O BabyAGI é o projeto de agente autônomo de código aberto de Yohei Nakajima (2023). A PromptQuorum leu seu GitHub em 22 de dezembro de 2026: última alteração de código em 11 de outubro de 2024, README com MIT e o script de 2023 em um arquivo separado.
+- A PromptQuorum leu o repositório principal do BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) em 22 de dezembro de 2026. É uma reconstrução de 2024 em torno de um framework de gestão de funções chamado functionz, mantida por uma única pessoa, Yohei Nakajima. Su
+- Repositório principal atual: ${st.pt('babyagi')} estrelas no GitHub; o README indica MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE no repositório em 22 de dezembro de 2026 e o GitHub não mostra licença; reconstruído em 2024 em torno do framework functionz
+- Script viral original: congelado desde setembro de 2024 no repositório babyagi_archive, que tem um arquivo LICENSE MIT; sem desenvolvimento adicional
+- Modelos locais: o README do script arquivado documenta o llama.cpp (Llama, Alpaca, Vicuna, GPT4All); o do repositório reconstruído só documenta uma chave de API da OpenAI
+- A PromptQuorum não encontrou produto pago nem programa de afiliados nas páginas do projeto que leu
+- Versões: o PyPI lista a 0.1.4 (enviada em 11 de outubro de 2024); o repositório não tem releases no GitHub e só uma tag, v0.1.0, de 23 de abril de 2023
+- Segurança: o código-fonte chama exec() sobre o código de função armazenado, a PromptQuorum não encontrou código de login para o painel, e a análise de maturidade do próprio repositório dá nota 2/10 à segurança
+- O BabyAGI é um projeto de agente autônomo de código aberto criado por Yohei Nakajima em 2023; seu README indica a licença MIT, o script viral original de loop de tarefas está congelado em um repositório de arquivo e o repositório principal é uma reconstrução de 2024 em torno de outro framework chama
+- O BabyAGI de que todos se lembram — um script que fazia sua própria lista de tarefas e a cumpria — ainda existe em um arquivo, mas não é o que se instala hoje. O repositório atual é um framework menor, mantido por uma única pessoa, para funções que uma IA pode registrar e chamar; seu README document
+- MIT segundo o README do repositório principal, que não tem arquivo LICENSE; o arquivo, o BabyAGI 2o e o BabyAGI 3 mostram licença MIT no GitHub (lido em 22 de dezembro de 2026)
+- Modelos locais: só o README do script arquivado documenta um caminho (llama.cpp); o repositório principal só documenta uma chave de API da OpenAI
+- A PromptQuorum não encontrou produto comercial, plano pago nem programa de afiliados nas páginas do projeto que leu
+- Segurança: o framework executa o código de função armazenado com exec(), e a PromptQuorum não encontrou login no código do painel
+- Sem atualização desde 31 de janeiro de 2026 — 325 dias antes de a PromptQuorum ler o repositório em 22 de dezembro de 2026 — e essa atualização só adicionou um arquivo de documentação; a última alteração de código é de 11 de outubro de 2024. O projeto pode estar sem manutenção, não tem releases publ
+- Esse script original não é mais a base de código ativa. O próprio README afirma claramente: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." O repositório em [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contém hoje um p
+- Última alteração de código
+- Commit "upgraded default model to 4o-mini"; o PyPI lista a 0.1.4 no mesmo dia
+- Adiciona o [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), só documentação; avalia o código como "NOT PRODUCTION READY"
+- A PromptQuorum leu os repositórios do GitHub, a página do PyPI e os arquivos do projeto em 22 de dezembro de 2026. A PromptQuorum não instalou nem executou o BabyAGI.
+- O BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) é um framework de código aberto em Python para construir agentes de IA autônomos. Seu README indica que ele é publicado sob a licença MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE no repositório e
+- Instalável via `pip install babyagi` (o PyPI lista a 0.1.4, enviada em 11 de outubro de 2024; seus metadados indicam Python 3.6 ou superior, enquanto o pyproject.toml indica 3.10 ou superior, abaixo de 3.12)
+- Dependências listadas no requirements.txt: Flask, SQLAlchemy (abaixo de 2.0), cryptography, scikit-learn, litellm e openai
+- Um loop de objetivo único: uma chamada ao LLM gerava uma lista de tarefas rumo a uma meta, outra as reordenava por prioridade, uma terceira executava a tarefa principal via API da OpenAI, e o resultado era armazenado em um banco de dados vetorial para que a geração de tarefas seguinte pudesse consul
+- Em vez de um loop de tarefas fixo, o pacote babyagi atual permite registrar funções Python arbitrárias, rastrear suas dependências e executá-las a partir de um painel ou por programação. Ele traz funções em rascunho "self-build" que usam um LLM para escrever novas funções para uma tarefa descrita, m
+- Como funciona o script original do BabyAGI e como executá-lo?
+- **O script original executa um loop sem fim: pega a primeira tarefa de uma lista, executa com um LLM, guarda o resultado, cria tarefas novas a partir dele e reordena a lista.** A PromptQuorum leu o README do [repositório babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), um snapshot
+- Loop: pegar a primeira tarefa, enviá-la a um agente de execução (API da OpenAI por padrão), enriquecer e guardar o resultado em um banco de dados vetorial, depois criar tarefas novas e repriorizar a lista
+- Modelos: o README diz que funciona com "all OpenAI models, as well as Llama and its variations through Llama.cpp" (todos os modelos da OpenAI, além do Llama e suas variantes via llama.cpp); o modelo padrão é o gpt-3.5-turbo
+- Execução: clonar o [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (o comando de clonagem do seu README aponta para o repositório babyagi reconstruído, que contém outro código), instalar o requirements.txt, copiar .env.example para .env, definir OPENAI_API_KEY, OPENAI_API_MODEL e
+- Custo: o README alerta que executar o script continuamente pode gerar uso elevado da API
+- A PromptQuorum leu estes passos no README e não executou o script.
+- **Só o script arquivado de 2023 documenta um caminho para modelos locais; o repositório reconstruído do BabyAGI só documenta uma chave de API da OpenAI.** A PromptQuorum leu os dois README em 22 de dezembro de 2026 e não executou nenhuma das versões.
+- O README do script arquivado diz que ele funciona com o Llama e suas variantes via llama.cpp; a configuração exige o pacote llama-cpp, seus próprios pesos de modelo, `LLAMA_MODEL_PATH` e `LLM_MODEL=llama` (ou a opção `-l`) no arquivo de configurações
+- O repositório reconstruído baseado em functionz armazena credenciais via `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; seu README não menciona Ollama, LM Studio nem outro servidor local, e os pacotes de funções incluídos passam nomes de modelo fixos (gpt-4o, gpt-4o-mini, gpt-3.5-turbo) para a 
+- [A documentação do LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) descreve o BabyAGI como dependente do litellm para executar loops de agente com diferentes provedores de LLM; a PromptQuorum não encontrou nenhuma configuração documentada do BabyAGI para apontar os pacotes a um servidor loca
+- O BabyAGI 2o, um repositório separado, indica em seu README uma configuração `LITELLM_MODEL` e "any other models supported by litellm that support tool calling" (outros modelos compatíveis com o litellm que suportem chamada de ferramentas); seu último push foi em 19 de outubro de 2024
+- Isso é uma lacuna para os leitores deste site: diferente de harnesses de chamada de ferramentas como [Cline ou Continue.dev avaliados para uso de agentes locais](/pt/power-local-llm/autonomous-local-agents-actually-work), só o script arquivado do BabyAGI documenta um caminho para um modelo auto-hosp
+- Se o objetivo é rodar um loop de agente autônomo inteiramente em hardware local, o script arquivado é a única versão do BabyAGI cujo README documenta um caminho local (llama.cpp), e é um snapshot de 2023; trate o BabyAGI principalmente como referência histórica e um pequeno framework de funções.
+- Instale o pacote: `pip install babyagi`. O PyPI lista a versão 0.1.4, enviada em 11 de outubro de 2024.
+- Crie um script mínimo que inicie o painel: `import babyagi`, depois `app = babyagi.create_app(\'/dashboard\')` e `app.run(host=\'0.0.0.0\', port=8080)`. Vincular a 0.0.0.0 torna o painel acessível a outros dispositivos da rede; 127.0.0.1 o mantém no seu próprio computador.
+- O README documenta uma chave de API da OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), e os pacotes de funções que a PromptQuorum leu passam nomes de modelo da OpenAI fixos ao litellm (gpt-4o, gpt-4o-mini; um plugin usa o gpt-3.5-turbo). A PromptQuorum não executou o BabyAGI e, por isso, não ex
+- O pyproject.toml do projeto especifica Python 3.10 ou superior, abaixo de 3.12, junto com Flask e um pequeno conjunto de pacotes de suporte; os metadados do PyPI da 0.1.4 indicam Python 3.6 ou superior, então as duas indicações divergem (lido em 22 de dezembro de 2026).
+- É seguro executar o BabyAGI? O que o código-fonte mostra
+- **O BabyAGI executa código de função armazenado e a PromptQuorum não encontrou login no código do seu painel; execute-o apenas em uma máquina ou contêiner que você possa descartar.** A PromptQuorum leu o código-fonte do repositório e o próprio CODE_READINESS_ANALYSIS.md dele em 22 de dezembro de 202
+- Execução de código: `functionz/core/execution.py` chama o `exec()` do Python sobre o código armazenado de cada função e executa `pip install` para as dependências declaradas por meio de um subprocesso
+- Segredos: o mesmo arquivo injeta todas as chaves secretas armazenadas no escopo de cada função, e `db/models.py` grava a chave de criptografia em um arquivo `encryption_key.json` em texto simples
+- Acesso: uma busca por auth, login, token e password nos módulos do painel e da API não retornou nenhuma correspondência, e o exemplo do README vincula o servidor a 0.0.0.0
+- O próprio [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) do repositório, adicionado em 31 de janeiro de 2026, conclui "NOT PRODUCTION READY" e dá nota 2/10 à segurança, 0/10 aos testes e 3/10 ao conjunto
+- O README do BabyAGI 2o diz que ele instala dependências e executa código vindo da saída do LLM, e recomenda executá-lo em um ambiente seguro
+- São observações da leitura do código-fonte, não uma auditoria de segurança.
+- Você precisa de um caminho com Ollama ou LM Studio — nenhum README menciona um, e só o script arquivado documenta o llama.cpp
+- O BabyAGI compartilha com o AutoGPT a origem viral de 2023, e sua abordagem de funções e grafo convida à comparação com frameworks de orquestração mais recentes. A atividade de manutenção é a diferença mais nítida. As células da coluna Manutenção mostram a última release ou a última alteração de cód
+- MIT (README; sem arquivo LICENSE)
+- Último código: 11 out. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Arquivado; último push 29 abr. 2025
+- A base de código reconstruída só documenta uma chave de API da OpenAI, e seus pacotes de funções passam nomes de modelo da OpenAI fixos ao litellm. Só o script arquivado de 2023 documenta um caminho local, via llama.cpp, e a PromptQuorum não o experimentou.
+- Erro 4: clonar o repositório errado para o script original
+- O README do babyagi_archive manda clonar [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), que agora contém a reconstrução functionz. Clone o [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) para obter o loop de 2023.
+- O BabyAGI é um projeto de agente autônomo de código aberto criado por Yohei Nakajima. A versão de 2023 era um script Python que criava tarefas, as priorizava e as executava com um LLM em loop; o repositório atual no GitHub é uma reconstrução de 2024 chamada functionz. A PromptQuorum leu os dois repo
+- Baby AGI é o mesmo que BabyAGI?
+- Sim. "Baby AGI" é uma grafia comum de BabyAGI, o projeto de agente autônomo de código aberto publicado por Yohei Nakajima em 2023. O nome faz alusão à AGI (inteligência artificial geral), mas [a explicação da IBM](https://www.ibm.com/think/topics/babyagi) afirma que o BabyAGI "is not an example of A
+- Para que o BabyAGI é usado?
+- O README descreve o repositório atual como um framework experimental para um agente autônomo que se constrói sozinho. [A explicação da IBM](https://www.ibm.com/think/topics/babyagi) chama o BabyAGI de "educational sandbox" (mais um ambiente educacional do que uma aplicação de produção).
+- O BabyAGI é uma inteligência artificial geral?
+- Não. [A explicação da IBM](https://www.ibm.com/think/topics/babyagi) afirma que o BabyAGI "is not an example of AGI"; é um loop de gestão de tarefas baseado em chamadas a um LLM.
+- Como executo o script original do BabyAGI?
+- Clonar o repositório babyagi_archive, instalar o requirements.txt, copiar .env.example para .env, definir OPENAI_API_KEY, OPENAI_API_MODEL e TABLE_NAME e então executar `python babyagi.py`, como o README descreve. A PromptQuorum leu esses passos em 22 de dezembro de 2026 e não executou o script.
+- É seguro executar o BabyAGI?
+- Ao ler o código-fonte em 22 de dezembro de 2026, a PromptQuorum viu que o código de função armazenado é executado com exec() e que o código do painel não contém login; a análise de maturidade do próprio repositório dá nota 2/10 à segurança. Execute-o apenas em um ambiente descartável. Não é uma audi
+- Yohei Nakajima criou o BabyAGI e o publicou pela primeira vez em 2023; o README o descreve trabalhando sozinho, à noite e nos fins de semana.
+- O repositório principal (baseado em functionz) não teve alterações de código desde 11 de outubro de 2024; seu último commit, de 31 de janeiro de 2026, adicionou um arquivo de documentação, então, pela leitura da PromptQuorum de 22 de dezembro de 2026, ele pode estar sem manutenção. O script original
+- O README do repositório principal indica MIT, e seu setup.py e os metadados do PyPI listam um classificador MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE nele em 22 de dezembro de 2026 e o GitHub não mostra licença para ele. O arquivo, o BabyAGI 2o e o BabyAGI 3 mostram licença MIT no
+- Só o script arquivado de 2023 documenta um caminho local: seu README diz que funciona com o Llama e suas variantes via llama.cpp. O README do repositório reconstruído só documenta uma chave de API da OpenAI e não menciona o Ollama. A PromptQuorum leu os dois README em 22 de dezembro de 2026 e não ex
+- Experimentos posteriores e separados de Yohei Nakajima. O BabyAGI 2o explora um agente autoconstrutor mínimo que escreve e registra suas próprias ferramentas (último push em 19 de outubro de 2024); o BabyAGI 3 (repositório criado em 28 de janeiro de 2026, último push em 7 de março de 2026) é descrit
+- O software pode ser baixado gratuitamente nos termos de licença descritos acima, e a PromptQuorum não encontrou plano pago, produto hospedado nem programa de afiliados nas páginas do projeto que leu. Executá-lo com uma chave de API da OpenAI gera custos de uso da OpenAI, e o README do arquivo alerta
+- A PromptQuorum leu ${st.pt('babyagi')} estrelas no GitHub no repositório principal em 22 de dezembro de 2026, o que reflete sua influência como um dos primeiros projetos virais de agentes autônomos. Consulte o repositório diretamente para o número atual, pois o total de estrelas muda continuamente.
+- O README do projeto diz que ele é mantido por uma única pessoa "à noite e nos fins de semana" e que "não é destinado a uso em produção"; o próprio CODE_READINESS_ANALYSIS.md do repositório conclui "NOT PRODUCTION READY".
+- Ambos surgiram em 2023 como projetos virais iniciais de agentes autônomos. A PromptQuorum leu que a última release do AutoGPT no GitHub tem data de 21 de dezembro de 2026; o design original do BabyAGI foi congelado em 2024 e seu repositório ativo passou a um framework de funções menor, mantido por u
+- O repositório atual baseado em functionz, seu README e o CODE_READINESS_ANALYSIS.md, lidos em 22 de dezembro de 2026.
+- O snapshot congelado de setembro de 2024 do script original de loop de tarefas, com seu arquivo LICENSE MIT; lido em 22 de dezembro de 2026.
+- O repositório do projeto paralelo BabyAGI 3 (criado em 28 de janeiro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o no GitHub
+- O repositório do projeto paralelo BabyAGI 2o; lido em 22 de dezembro de 2026.
+- https://pypi.org/project/babyagi/
+- Histórico de versões e metadados do pacote (0.1.4, enviada em 11 de outubro de 2024); lido em 22 de dezembro de 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explicação sobre o loop de tarefas, o Pinecone e a reconstrução "BabyAGI 2" (em inglês); lida em 22 de dezembro de 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Página de documentação do LiteLLM sobre o BabyAGI; lida em 22 de dezembro de 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT no GitHub
+- Arquivos de licença e última release (21 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI no GitHub
+- Licença MIT e última release (19 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph no GitHub
+- Licença MIT e última release (22 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow no GitHub
+- Licença MIT e última release (15 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT no GitHub
+- Repositório arquivado, GPL-3.0, último push em 29 de abril de 2025; lido em 22 de dezembro de 2026.
+- [Hermes Agent: agente de IA auto-hospedado](/pt/power-local-llm/hermes-agent-review) — a análise da PromptQuorum de um agente autônomo auto-hospedado com memória persistente e loop de habilidades, para leitores que buscam uma alternativa à arquitetura histórica do BabyAGI.
+- [Langflow: construtor visual de agentes de IA agora da IBM](/pt/power-local-llm/langflow-visual-ai-orchestration-review) — um construtor visual de agentes/RAG para comparação.
+- المطورون الذين يقيّمون BabyAGI كإطار عمل لوكيل مستقل، والقراء الذين يبحثون عن تاريخه قبل الاختيار بينه وبين AutoGPT وCrewAI وLangGraph وLangflow
+- ما هو BabyAGI؟ مراجعة والترخيص والنماذج المحلية
+- جعل BabyAGI عبارة "وكيل ذكاء اصطناعي مستقل" شائعة في 2023 — نص برمجي صغير بلغة Python كان ينشئ قائمة مهامه الخاصة، ينفذها، ثم يولّد مهامًا جديدة من النتائج. المشروع الذي يمكن تثبيته اليوم لم يعد ذلك النص. أعاد منشئه Yohei Nakajima بناءه بمعمارية مختلفة تمامًا، بينما بقي الكود الأصلي مجمّدًا في مستود
+- ما هو BabyAGI؟ قرأت PromptQuorum مستودعاته على GitHub: آخر تعديل للشيفرة في 11 أكتوبر 2024، وREADME يذكر MIT دون LICENSE، وllama.cpp في الأرشيف فقط.
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل من إنشاء Yohei Nakajima عام 2023. قرأت PromptQuorum مستودعه على GitHub في 22 ديسمبر 2026: آخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024، وREADME يذكر ترخيص MIT، ونص حلقة المهام من 2023 موجود في أرشيف منفصل.
+- قرأت PromptQuorum المستودع الرئيسي لـ BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) في 22 ديسمبر 2026. هو إعادة بناء من عام 2024 حول إطار عمل لإدارة الوظائف يُدعى functionz، يصونه شخص واحد هو Yohei Nakajima. آخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024؛ وآخر دفع ف
+- المستودع الرئيسي الحالي: ${st.ar('babyagi')} نجمة على GitHub؛ يذكر README ترخيص MIT، لكن PromptQuorum لم تجد ملف LICENSE في المستودع في 22 ديسمبر 2026 ولا يعرض GitHub ترخيصًا؛ أُعيد بناؤه عام 2024 حول إطار functionz
+- النص البرمجي المنتشر الأصلي: مجمّد منذ سبتمبر 2024 في مستودع babyagi_archive الذي يحتوي ملف LICENSE بترخيص MIT، ولا تطوير إضافي
+- النماذج المحلية: يوثّق README النص المؤرشف llama.cpp (Llama وAlpaca وVicuna وGPT4All)؛ أما README المستودع المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI
+- لم تجد PromptQuorum منتجًا مدفوعًا ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها
+- الإصدارات: يعرض PyPI الإصدار 0.1.4 (رُفع في 11 أكتوبر 2024)؛ ولا يحتوي المستودع على إصدار منشور في GitHub، وفيه وسم واحد هو v0.1.0 بتاريخ 23 أبريل 2023
+- الأمان: تستدعي الشيفرة المصدرية exec() على شيفرة الوظائف المخزّنة، ولم تجد PromptQuorum شيفرة تسجيل دخول للوحة التحكم، ويقيّم تحليل الجاهزية في المستودع نفسه الأمان بـ 2/10
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل أنشأه Yohei Nakajima عام 2023؛ يذكر README ترخيص MIT، ونص حلقة المهام الأصلي المنتشر مجمّد في مستودع أرشيف، والمستودع الرئيسي إعادة بناء من 2024 حول إطار عمل مختلف باسم functionz.
+- BabyAGI الذي يتذكره الجميع — نص برمجي ينشئ قائمة مهامه ويعمل عليها — ما زال موجودًا في أرشيف، لكنه ليس ما تثبّته اليوم. المستودع الحالي إطار عمل أصغر يصونه شخص واحد لوظائف يمكن للذكاء الاصطناعي تسجيلها واستدعاؤها؛ يوثّق README الخاص به مفتاح واجهة برمجة OpenAI، بينما يوثّق النص المؤرشف مسار llama.cp
+- MIT بحسب README المستودع الرئيسي الذي لا يحتوي ملف LICENSE؛ أما الأرشيف وBabyAGI 2o وBabyAGI 3 فيعرض GitHub لها ترخيص MIT (قُرئ في 22 ديسمبر 2026)
+- أنشأه Yohei Nakajima؛ نُشر لأول مرة في 2023، أحد أوائل النصوص البرمجية للوكلاء المستقلين التي انتشرت بسرعة
+- النماذج المحلية: يوثّق README النص المؤرشف وحده مسارًا (llama.cpp)؛ ولا يوثّق المستودع الرئيسي سوى مفتاح واجهة برمجة OpenAI
+- لم تجد PromptQuorum منتجًا تجاريًا ولا خطة مدفوعة ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها
+- الأمان: ينفّذ الإطار شيفرة الوظائف المخزّنة بـ exec()، ولم تجد PromptQuorum تسجيل دخول في شيفرة لوحة التحكم
+- لا تحديث منذ 31 يناير 2026 — أي قبل 325 يومًا من قراءة PromptQuorum للمستودع في 22 ديسمبر 2026 — وذلك التحديث أضاف ملف توثيق فقط؛ وآخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024. قد يكون المشروع غير مُصان، ولا يوجد إصدار منشور على GitHub، ويصفه README بأنه تجريبي. تحقق من المستودع قبل الاعتماد عليه.
+- إذا كنت تبحث عن الوكيل الكلاسيكي "قائمة المهام المستقلة"، فهذا الكود موجود في مستودع babyagi_archive، وليس في مستودع babyagi الحالي — فهما قاعدتا كود مختلفتان تحت نفس الاسم.
+- **أنشأ Yohei Nakajima مشروع BabyAGI ويصونه بمفرده؛ وكان آخر تغيير في الشيفرة في 11 أكتوبر 2024.** نشر المشروع لأول مرة في 2023 كنص برمجي صغير بلغة Python يوضّح حلقة مهام مستقلة: استدعاء لنموذج لغوي كبير ينشئ مهامًا جديدة، واستدعاء آخر يرتبها حسب الأولوية، وثالث ينفّذ المهمة الأعلى أولوية، ويُخزَّن ا
+- لم يعد ذلك النص البرمجي الأصلي هو قاعدة الكود النشطة. يوضح ملف README الخاص به بصراحة: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." يحتوي المستودع على [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) اليوم على مشروع مخت
+- مشاريع جانبية منفصلة من نفس المؤلف تستكشف وكلاء ذاتيي البناء ومساعدًا مستقلًا بسيطًا — [babyagi-2o](https://github.com/yoheinakajima/babyagi-2o) و[babyagi3](https://github.com/yoheinakajima/babyagi3)
+- التزام "upgraded default model to 4o-mini"؛ ويعرض PyPI الإصدار 0.1.4 في اليوم نفسه
+- يضيف [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)، توثيق فقط؛ ويقيّم الشيفرة بـ "NOT PRODUCTION READY"
+- قرأت PromptQuorum مستودعات GitHub وصفحة PyPI وملفات المشروع في 22 ديسمبر 2026. لم تثبّت PromptQuorum BabyAGI ولم تشغّله.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) إطار عمل مفتوح المصدر مبني بلغة Python لبناء وكلاء ذكاء اصطناعي مستقلين. يذكر README أنه يُنشر بترخيص MIT، لكن PromptQuorum لم تجد ملف LICENSE في المستودع في 22 ديسمبر 2026. شكله الحالي يتمحور حول functionz — نظام
+- قابل للتثبيت عبر `pip install babyagi` (يعرض PyPI الإصدار 0.1.4 المرفوع في 11 أكتوبر 2024؛ وتذكر بياناته الوصفية Python 3.6 أو أحدث، بينما يذكر pyproject.toml الإصدار 3.10 أو أحدث وأقل من 3.12)
+- التبعيات المدرجة في requirements.txt: ‏Flask وSQLAlchemy (أقل من 2.0) وcryptography وscikit-learn وlitellm وopenai
+- حلقة بهدف واحد: استدعاء لنموذج لغوي كبير يولّد قائمة مهام نحو هدف، واستدعاء آخر يعيد ترتيبها حسب الأولوية، وثالث ينفّذ المهمة الأعلى أولوية عبر واجهة برمجة OpenAI، ويُخزَّن الناتج في قاعدة بيانات متجهية بحيث يمكن لتوليد المهام اللاحقة الرجوع إلى النتائج السابقة. كانت تعمل كنص برمجي مستقل لا كحزمة. ي
+- بدلًا من حلقة مهام ثابتة، تتيح حزمة babyagi الحالية تسجيل وظائف Python عشوائية، وتتبّع تبعياتها، وتشغيلها من لوحة تحكم أو برمجيًا. يقدم وظائف تجريبية "self-build" تستخدم نموذجًا لغويًا كبيرًا لكتابة وظائف جديدة لمهمة موصوفة، لكن README يصنّفها كتجريبية ويحذّر من أن الكود المولَّد "قد يحتاج إلى تحسين
+- كيف يعمل نص BabyAGI الأصلي وكيف يُشغَّل؟
+- **يشغّل النص الأصلي حلقة لا تنتهي: يأخذ أول مهمة من قائمة، وينفّذها بنموذج لغوي، ويحفظ النتيجة، وينشئ منها مهام جديدة، ويعيد ترتيب القائمة.** قرأت PromptQuorum ملف README في [مستودع babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)، وهو لقطة من سبتمبر 2024، في 22 ديسمبر 2026؛ والنقا
+- الحلقة: أخذ أول مهمة وإرسالها إلى وكيل التنفيذ (واجهة برمجة OpenAI افتراضيًا)، ثم إثراء النتيجة وحفظها في قاعدة بيانات متجهية، ثم إنشاء مهام جديدة وإعادة ترتيب أولويات القائمة
+- النماذج: يذكر README أنه يعمل مع "all OpenAI models, as well as Llama and its variations through Llama.cpp" (جميع نماذج OpenAI، وكذلك Llama ومتغيراته عبر llama.cpp)؛ والنموذج الافتراضي gpt-3.5-turbo
+- التشغيل: استنسخ [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (أمر الاستنساخ في README الخاص به يشير إلى مستودع babyagi المُعاد بناؤه الذي يحتوي شيفرة مختلفة)، ثم ثبّت requirements.txt، وانسخ .env.example إلى .env، واضبط OPENAI_API_KEY وOPENAI_API_MODEL وTABLE_NAME، ثم شغّل `py
+- التكلفة: يحذّر README من أن تشغيل النص باستمرار قد يؤدي إلى استخدام مرتفع لواجهة البرمجة
+- قرأت PromptQuorum هذه الخطوات في README ولم تشغّل النص البرمجي.
+- **النص المؤرشف من 2023 وحده يوثّق مسارًا إلى النماذج المحلية؛ أما مستودع BabyAGI المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI.** قرأت PromptQuorum ملفَّي README في 22 ديسمبر 2026 ولم تشغّل أيًّا من النسختين.
+- يذكر README النص المؤرشف أنه يعمل مع Llama ومتغيراته عبر llama.cpp؛ ويتطلب إعداده حزمة llama-cpp وأوزان نموذجك الخاصة، مع `LLAMA_MODEL_PATH` و`LLM_MODEL=llama` (أو الخيار `-l`) في ملف الإعدادات
+- يخزّن المستودع المُعاد بناؤه المبني على functionz بيانات الاعتماد عبر `babyagi.add_key_wrapper(\'openai_api_key\', ...)`؛ ولا يذكر README الخاص به Ollama ولا LM Studio ولا أي خادم محلي آخر، وتمرّر حزم الوظائف المرفقة أسماء نماذج ثابتة (gpt-4o وgpt-4o-mini وgpt-3.5-turbo) إلى مكتبة litellm
+- [توثيق LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) يصف BabyAGI بأنه يعتمد على litellm لتشغيل حلقات الوكيل عبر مزوّدي نماذج لغوية مختلفين؛ ولم تجد PromptQuorum إعدادًا موثّقًا في BabyAGI لتوجيه الحزم إلى خادم محلي
+- يذكر README مشروع BabyAGI 2o، وهو مستودع منفصل، إعداد `LITELLM_MODEL` وعبارة "any other models supported by litellm that support tool calling" (أي نماذج أخرى يدعمها litellm وتدعم استدعاء الأدوات)؛ وآخر دفع فيه بتاريخ 19 أكتوبر 2024
+- هذه فجوة لقراء هذا الموقع: على عكس أدوات استدعاء الأدوات مثل [Cline أو Continue.dev التي جرى تقييمها لاستخدام الوكلاء المحليين](/ar/power-local-llm/autonomous-local-agents-actually-work)، لا يوثّق مسارًا إلى نموذج مستضاف ذاتيًا سوى نص BabyAGI المؤرشف، ولم تجرّبه PromptQuorum
+- إذا كان الهدف تشغيل حلقة وكيل مستقل بالكامل على عتاد محلي، فالنص المؤرشف هو النسخة الوحيدة من BabyAGI التي يوثّق README الخاص بها مسارًا محليًا (llama.cpp)، وهو لقطة من 2023؛ تعامل مع BabyAGI أساسًا كمرجع تاريخي وإطار وظائف صغير.
+- ثبّت الحزمة: `pip install babyagi`. يعرض PyPI الإصدار 0.1.4، المرفوع في 11 أكتوبر 2024.
+- أنشئ نصًا برمجيًا بسيطًا يشغّل لوحة التحكم: `import babyagi`، ثم `app = babyagi.create_app(\'/dashboard\')` و`app.run(host=\'0.0.0.0\', port=8080)`. ربط الخادم بالعنوان 0.0.0.0 يجعل لوحة التحكم متاحة لأجهزة أخرى على الشبكة؛ أما 127.0.0.1 فيبقيها على جهازك وحده.
+- يوثّق README مفتاح واجهة برمجة OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`)، وتمرّر حزم الوظائف التي قرأتها PromptQuorum أسماء نماذج OpenAI ثابتة إلى litellm (gpt-4o وgpt-4o-mini؛ وإضافة واحدة تستخدم gpt-3.5-turbo). لم تشغّل PromptQuorum BabyAGI، ولذلك لم تجرّب مزوّدين آخرين.
+- يحدد ملف pyproject.toml الخاص بالمشروع إصدار Python 3.10 أو أحدث وأقل من 3.12، إلى جانب Flask ومجموعة صغيرة من الحزم الداعمة؛ وتذكر البيانات الوصفية لـ PyPI للإصدار 0.1.4 الإصدار Python 3.6 أو أحدث، فالمصدران لا يتفقان (قُرئ في 22 ديسمبر 2026).
+- هل تشغيل BabyAGI آمن؟ ماذا تُظهر الشيفرة المصدرية
+- **ينفّذ BabyAGI شيفرة وظائف مخزّنة ولم تجد PromptQuorum تسجيل دخول في شيفرة لوحة التحكم الخاصة به، لذا شغّله فقط على جهاز أو حاوية يمكنك التخلص منها.** قرأت PromptQuorum الشيفرة المصدرية للمستودع وملف CODE_READINESS_ANALYSIS.md الخاص به في 22 ديسمبر 2026؛ ولم تشغّل البرنامج ولم تهاجمه.
+- تنفيذ الشيفرة: يستدعي `functionz/core/execution.py` الدالة `exec()` في Python على الشيفرة المخزّنة لكل وظيفة، ويشغّل `pip install` للتبعيات المعلنة عبر عملية فرعية
+- الأسرار: يحقن الملف نفسه كل مفتاح سري مخزّن في نطاق كل وظيفة، ويكتب `db/models.py` مفتاح التشفير في ملف `encryption_key.json` بنص صريح
+- الوصول: لم يعثر بحث عن auth وlogin وtoken وpassword في وحدتي لوحة التحكم وواجهة البرمجة على أي تطابق، ومثال README يربط الخادم بالعنوان 0.0.0.0
+- يخلص ملف [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) في المستودع نفسه، المضاف في 31 يناير 2026، إلى "NOT PRODUCTION READY" ويقيّم الأمان بـ 2/10 والاختبارات بـ 0/10 والإجمالي بـ 3/10
+- يذكر README مشروع BabyAGI 2o أنه يثبّت تبعيات وينفّذ شيفرة صادرة عن النموذج اللغوي، وينصح بتشغيله في بيئة آمنة
+- هذه ملاحظات من قراءة الشيفرة المصدرية، وليست تدقيقًا أمنيًا.
+- **يناسب BabyAGI المطورين الفضوليين حول نموذج تسجيل الوظائف أو الذين يدرسون تاريخ تصميم الوكلاء المستقلين — وهو خيار ضعيف لمن يحتاج اليوم وكيلًا جاهزًا للإنتاج أو داعمًا للنماذج المحلية.** هذا ما يقوله README الخاص بالمشروع نفسه.
+- أردت دراسة أحد تصاميم الوكلاء المستقلين الأصلية، بما في ذلك حلقة المهام المجمّدة من 2023 في babyagi_archive
+- احتجت إطار عمل وكلاء جاهزًا للإنتاج أو مدعومًا بنشاط — ينصح README صراحةً بعدم استخدامه في الإنتاج
+- احتجت مسارًا عبر Ollama أو LM Studio — لا يذكر أيٌّ من ملفَّي README مسارًا كهذا، ولا يوثّق llama.cpp سوى النص المؤرشف
+- يشترك BabyAGI مع AutoGPT في أصل الانتشار الفيروسي لعام 2023، ونهجه القائم على الوظائف والرسم البياني يدعو للمقارنة مع أطر تنسيق أحدث. نشاط الصيانة هو الفارق الأوضح. تعرض خلايا عمود الصيانة أحدث إصدار أو آخر تعديل للشيفرة قرأته PromptQuorum على GitHub في 22 ديسمبر 2026.
+- MIT (README؛ بلا ملف LICENSE)
+- آخر شيفرة: 11 أكتوبر 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- مؤرشف؛ آخر دفع 29 أبريل 2025
+- لتحليل كامل لملكية Langflow ومسار استضافته الذاتية، راجع [مراجعة Langflow](/ar/power-local-llm/langflow-visual-ai-orchestration-review). ولمعرفة مدى أداء حزم الوكلاء المحليين فعليًا في المهام الحقيقية، راجع [وكلاء الذكاء الاصطناعي المحليون في 2026: ما الذي يعمل فعليًا](/ar/power-local-llm/autonomous
+- لا توثّق قاعدة الكود المُعاد بناؤها سوى مفتاح واجهة برمجة OpenAI، وتمرّر حزم وظائفها أسماء نماذج OpenAI ثابتة إلى litellm. النص المؤرشف من 2023 وحده يوثّق مسارًا محليًا عبر llama.cpp، ولم تجرّبه PromptQuorum.
+- الخطأ 4: استنساخ المستودع الخطأ للنص البرمجي الأصلي
+- يطلب README مستودع babyagi_archive استنساخ [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)، وهو يحتوي الآن على إعادة بناء functionz. استنسخ [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) للحصول على حلقة 2023.
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل أنشأه Yohei Nakajima. كانت نسخة 2023 نصًا برمجيًا بلغة Python ينشئ المهام ويرتّبها وينفّذها بنموذج لغوي في حلقة متكررة؛ والمستودع الحالي على GitHub إعادة بناء من 2024 باسم functionz. قرأت PromptQuorum المستودعين في 22 ديسمبر 2026.
+- هل «Baby AGI» هو نفسه BabyAGI؟
+- نعم. «Baby AGI» كتابة شائعة لاسم BabyAGI، مشروع الوكيل المستقل مفتوح المصدر الذي نشره Yohei Nakajima عام 2023. يشير الاسم إلى AGI (الذكاء الاصطناعي العام)، لكن [شرح IBM](https://www.ibm.com/think/topics/babyagi) يذكر أن BabyAGI "is not an example of AGI".
+- يصف README المستودع الحالي بأنه إطار عمل تجريبي لوكيل مستقل ذاتي البناء. ويصف [شرح IBM](https://www.ibm.com/think/topics/babyagi) BabyAGI بأنه "educational sandbox" (أقرب إلى بيئة تعليمية منه إلى تطبيق بمستوى الإنتاج).
+- هل BabyAGI ذكاء اصطناعي عام؟
+- لا. يذكر [شرح IBM](https://www.ibm.com/think/topics/babyagi) أن BabyAGI "is not an example of AGI"؛ فهو حلقة لإدارة المهام مبنية على استدعاءات نموذج لغوي.
+- كيف أشغّل نص BabyAGI الأصلي؟
+- استنسخ مستودع babyagi_archive، وثبّت requirements.txt، وانسخ .env.example إلى .env، واضبط OPENAI_API_KEY وOPENAI_API_MODEL وTABLE_NAME، ثم شغّل `python babyagi.py` كما يصف README. قرأت PromptQuorum هذه الخطوات في 22 ديسمبر 2026 ولم تشغّل النص.
+- وجدت PromptQuorum عند قراءة الشيفرة المصدرية في 22 ديسمبر 2026 أن شيفرة الوظائف المخزّنة تُنفَّذ بـ exec() وأن شيفرة لوحة التحكم لا تحتوي تسجيل دخول؛ ويقيّم تحليل الجاهزية في المستودع نفسه الأمان بـ 2/10. شغّله فقط في بيئة يمكن التخلص منها. هذا ليس تدقيقًا أمنيًا.
+- أنشأ Yohei Nakajima مشروع BabyAGI ونشره أول مرة عام 2023؛ ويصفه README بأنه يعمل عليه وحده في المساء وعطلات نهاية الأسبوع.
+- لم تُجرَ على المستودع الرئيسي (المبني على functionz) أي تعديلات على الشيفرة منذ 11 أكتوبر 2024؛ وآخر التزام فيه، في 31 يناير 2026، أضاف ملف توثيق، فبحسب قراءة PromptQuorum في 22 ديسمبر 2026 قد يكون غير مُصان. نص حلقة المهام الأصلي من 2023 مجمّد ولم يتلقَّ أي تحديث منذ نقله إلى مستودع babyagi_archive
+- يذكر README المستودع الرئيسي ترخيص MIT، ويدرج setup.py والبيانات الوصفية في PyPI تصنيف MIT، لكن PromptQuorum لم تجد فيه ملف LICENSE في 22 ديسمبر 2026 ولا يعرض GitHub له ترخيصًا. أما الأرشيف وBabyAGI 2o وBabyAGI 3 فيعرض GitHub لها ترخيص MIT.
+- النص المؤرشف من 2023 وحده يوثّق مسارًا محليًا: يذكر README الخاص به أنه يعمل مع Llama ومتغيراته عبر llama.cpp. أما README المستودع المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI ولا يذكر Ollama. قرأت PromptQuorum ملفَّي README في 22 ديسمبر 2026 ولم تشغّل أيًّا من النسختين.
+- تجربتان لاحقتان ومنفصلتان من Yohei Nakajima. يستكشف BabyAGI 2o وكيلًا ذاتي البناء بسيطًا يكتب أدواته ويسجّلها (آخر دفع في 19 أكتوبر 2024)؛ ويوصف BabyAGI 3 (أُنشئ مستودعه في 28 يناير 2026 وآخر دفع فيه في 7 مارس 2026) بأنه مساعد مستقل بسيط مع جدولة وإدارة أسرار وذاكرة قائمة على الرسوم البيانية. كلاهما
+- يمكن تنزيل البرنامج مجانًا وفق شروط الترخيص الموضحة أعلاه، ولم تجد PromptQuorum خطة مدفوعة ولا منتجًا مستضافًا ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها. تشغيله بمفتاح واجهة برمجة OpenAI يترتب عليه رسوم استخدام OpenAI، كما يحذّر README الأرشيف من استخدام مرتفع لواجهة البرمجة.
+- قرأت PromptQuorum في 22 ديسمبر 2026 أن المستودع الرئيسي يحمل ${st.ar('babyagi')} نجمة على GitHub، وهو ما يعكس تأثيره بوصفه من أوائل مشاريع الوكلاء المستقلين انتشارًا. راجع المستودع مباشرة للاطلاع على الرقم الحالي لأن عدد النجوم يتغير باستمرار.
+- يذكر README المشروع أن شخصًا واحدًا يصونه "في المساء وعطلات نهاية الأسبوع" وأنه "غير مخصص للاستخدام في الإنتاج"؛ ويخلص ملف CODE_READINESS_ANALYSIS.md في المستودع نفسه إلى "NOT PRODUCTION READY".
+- ظهر كلاهما عام 2023 كمشروعين مبكرين منتشرين للوكلاء المستقلين. قرأت PromptQuorum أن أحدث إصدار لـ AutoGPT على GitHub مؤرخ في 21 ديسمبر 2026؛ أما التصميم الأصلي لـ BabyAGI فجُمّد عام 2024 وتحوّل مستودعه النشط إلى إطار وظائف أصغر يصونه شخص واحد، وآخر تعديل على شيفرته في 11 أكتوبر 2024.
+- المستودع الحالي المبني على functionz وREADME وCODE_READINESS_ANALYSIS.md، قُرئت في 22 ديسمبر 2026.
+- اللقطة المجمّدة من سبتمبر 2024 لنص حلقة المهام الأصلي مع ملف LICENSE بترخيص MIT؛ قُرئت في 22 ديسمبر 2026.
+- مستودع المشروع الجانبي BabyAGI 3 (أُنشئ في 28 يناير 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o على GitHub
+- مستودع المشروع الجانبي BabyAGI 2o؛ قُرئ في 22 ديسمبر 2026.
+- https://pypi.org/project/babyagi/
+- سجل الإصدارات والبيانات الوصفية للحزمة (0.1.4، رُفعت في 11 أكتوبر 2024)؛ قُرئ في 22 ديسمبر 2026.
+- https://www.ibm.com/think/topics/babyagi
+- شرح لحلقة المهام وPinecone وإعادة البناء "BabyAGI 2" (بالإنجليزية)؛ قُرئ في 22 ديسمبر 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- صفحة توثيق LiteLLM الخاصة بـ BabyAGI؛ قُرئت في 22 ديسمبر 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT على GitHub
+- ملفات الترخيص وأحدث إصدار (21 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI على GitHub
+- ترخيص MIT وأحدث إصدار (19 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph على GitHub
+- ترخيص MIT وأحدث إصدار (22 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow على GitHub
+- ترخيص MIT وأحدث إصدار (15 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT على GitHub
+- مستودع مؤرشف، ترخيص GPL-3.0، آخر دفع في 29 أبريل 2025؛ قُرئ في 22 ديسمبر 2026.
+- [مراجعة Hermes Agent: وكيل ذكاء اصطناعي ذاتي الاستضافة](/ar/power-local-llm/hermes-agent-review) — مراجعة PromptQuorum لوكيل مستقل ذاتي الاستضافة بذاكرة دائمة وحلقة مهارات، للقراء الذين يبحثون عن بديل لمعمارية BabyAGI التاريخية.
+- [وكلاء الذكاء الاصطناعي المحليون في 2026: ما يعمل فعلاً (وما يستمر في الفشل)](/ar/power-local-llm/autonomous-local-agents-actually-work) — مقارنة مُختبرة لحزم الوكلاء المحليين، للقراء الذين يحتاجون إعدادًا محليًا فعّالًا بدلًا من مرجع تاريخي مثل BabyAGI.
+- [Langflow: أداة بصرية مفتوحة المصدر أصبحت ملكًا لـ IBM](/ar/power-local-llm/langflow-visual-ai-orchestration-review) — أداة بناء مرئية للوكلاء/RAG للمقارنة.
+- BabyAGI란? 개요·라이선스·로컬 LLM 지원 리뷰
+- BabyAGI는 2023년 "자율 AI 에이전트"라는 표현을 대중화한 프로젝트다——스스로 할 일 목록을 만들고, 이를 처리하고, 결과로부터 새로운 작업을 생성하는 작은 Python 스크립트였다. 오늘날 설치할 수 있는 프로젝트는 더 이상 그 스크립트가 아니다. 개발자 Yohei Nakajima는 이를 전혀 다른 아키텍처로 재구축했고, 원본 코드는 별도의 아카이브 저장소에 동결된 채로 남아 있다. PromptQuorum은 2026년 12월 22일에 GitHub 저장소, PyPI 페이지, 프로젝트 파일을 읽었으며 BabyAGI를 실행하
+- BabyAGI란? PromptQuorum이 GitHub를 읽었다: 마지막 코드 변경 2024년 10월 11일, README는 MIT, LICENSE 파일 없음, llama.cpp는 아카이브에만.
+- BabyAGI는 Yohei Nakajima가 2023년에 만든 오픈소스 자율 에이전트 프로젝트다. PromptQuorum이 2026년 12월 22일에 GitHub 저장소를 읽은 결과, 마지막 코드 변경은 2024년 10월 11일이고 README는 MIT라고 밝히며, 2023년의 작업 루프 스크립트는 별도의 아카이브에 있다.
+- PromptQuorum은 2026년 12월 22일에 BabyAGI의 메인 저장소([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi))를 읽었다. functionz라는 함수 관리 프레임워크를 중심으로 2024년에 재구축된 버전이며, Yohei Nakajima 한 사람이 관리한다. 마지막 코드 변경은 2024년 10월 11일이고, 2026년 1월 31일의 마지막 푸시는 문서 파일만 추가했으므로 유지보수가 중단되었을 수 있다. BabyAGI를 유명하게 
+- 현재 메인 저장소: GitHub 스타 ${st.ko('babyagi')}개; README는 MIT라고 밝히지만 PromptQuorum은 2026년 12월 22일에 저장소에서 LICENSE 파일을 찾지 못했고 GitHub도 라이선스를 표시하지 않음; 2024년 functionz 프레임워크로 재구축
+- 원본 바이럴 스크립트: 2024년 9월부터 babyagi_archive 저장소에 동결되어 있으며 MIT LICENSE 파일이 있고 이후 개발 없음
+- 로컬 모델: 아카이브된 스크립트의 README에는 llama.cpp(Llama, Alpaca, Vicuna, GPT4All)가 문서화되어 있고, 재구축된 저장소의 README에는 OpenAI API 키만 문서화되어 있음
+- PromptQuorum이 읽은 프로젝트 페이지에서는 유료 제품이나 제휴 프로그램을 찾지 못했음
+- 릴리스: PyPI에는 0.1.4(2024년 10월 11일 업로드)가 올라 있고, 저장소에는 GitHub 릴리스가 없으며 태그는 2023년 4월 23일자 v0.1.0 하나뿐임
+- 보안: 소스 코드는 저장된 함수 코드에 exec()를 호출하고, PromptQuorum은 대시보드의 로그인 코드를 찾지 못했으며, 저장소 자체의 준비 상태 분석은 보안을 2/10으로 평가함
+- BabyAGI는 Yohei Nakajima가 2023년에 만든 오픈소스 자율 에이전트 프로젝트로 README는 MIT 라이선스라고 밝힌다. 바이럴이 된 원본 작업 루프 스크립트는 아카이브 저장소에 동결되어 있고, 메인 저장소는 functionz라는 다른 프레임워크를 중심으로 2024년에 재구축된 버전이다.
+- 모두가 기억하는 BabyAGI——스스로 할 일 목록을 만들고 처리하던 스크립트——는 아카이브에 남아 있지만 오늘 설치하는 것은 아니다. 현재 저장소는 AI가 등록하고 호출할 수 있는 함수를 위한, 더 작고 1인이 관리하는 프레임워크이며 README에는 OpenAI API 키만 문서화되어 있다. 반면 아카이브된 스크립트에는 로컬 모델용 llama.cpp 경로가 문서화되어 있다.
+- 메인 저장소의 README는 MIT라고 밝히지만 LICENSE 파일은 없다. 아카이브, BabyAGI 2o, BabyAGI 3는 GitHub에서 MIT 라이선스로 표시된다(2026년 12월 22일에 읽음)
+- 로컬 모델: 아카이브된 스크립트의 README만 경로(llama.cpp)를 문서화하며, 메인 저장소는 OpenAI API 키만 문서화한다
+- PromptQuorum이 읽은 프로젝트 페이지에서는 상용 제품, 유료 요금제, 제휴 프로그램을 찾지 못했음
+- 보안: 프레임워크는 저장된 함수 코드를 exec()로 실행하며, PromptQuorum은 대시보드 코드에서 로그인을 찾지 못했음
+- 2026년 1월 31일 이후 업데이트가 없습니다. PromptQuorum이 2026년 12월 22일에 저장소를 읽기 325일 전이며, 그 업데이트도 문서 파일 추가뿐이었습니다. 마지막 코드 변경은 2024년 10월 11일입니다. 유지보수가 중단되었을 수 있고, GitHub 공개 릴리스가 없으며, README도 실험적이라고 밝힙니다. 의존하기 전에 저장소를 확인하세요.
+- 그 원본 스크립트는 더 이상 활성 코드베이스가 아니다. 자체 README는 분명히 밝힌다: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." 오늘날 [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) 저장소에는 다른 프로젝트가 있다——README는 이를 "self-building autonomous agent를 위한 실험적 
+- 커밋 "upgraded default model to 4o-mini"; 같은 날 PyPI에 0.1.4가 올라옴
+- [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) 추가(문서만); 코드를 "NOT PRODUCTION READY"로 평가
+- PromptQuorum은 2026년 12월 22일에 GitHub 저장소, PyPI 페이지, 프로젝트 파일을 읽었다. PromptQuorum은 BabyAGI를 설치하거나 실행하지 않았다.
+- BabyAGI([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi))는 자율 AI 에이전트를 구축하기 위한 오픈소스 Python 프레임워크다. README는 MIT 라이선스로 공개되었다고 밝히지만, PromptQuorum은 2026년 12월 22일에 저장소에서 LICENSE 파일을 찾지 못했다. 현재 형태는 functionz를 중심으로 한다——메타데이터(의존성, 필요한 API 키, 설명)를 포함해 Python 함수를 등록하고, 실행하고, 로컬 웹 대
+- `pip install babyagi`로 설치 가능 (PyPI에는 2024년 10월 11일에 업로드된 0.1.4가 올라 있으며, 메타데이터는 Python 3.6 이상, pyproject.toml은 3.10 이상 3.12 미만으로 적혀 있다)
+- requirements.txt에 적힌 의존성: Flask, SQLAlchemy(2.0 미만), cryptography, scikit-learn, litellm, openai
+- 단일 목표 루프였다: 한 LLM 호출이 목표를 향한 작업 목록을 생성하고, 다른 호출이 우선순위에 따라 재정렬하고, 세 번째가 OpenAI API를 통해 최상위 작업을 실행하며, 결과는 벡터 데이터베이스에 저장되어 향후 작업 생성이 과거 결과를 참조할 수 있었다. 패키지가 아닌 독립 스크립트로 실행되었다. 아카이브의 README는 기본 모델을 gpt-3.5-turbo, 기본 벡터 데이터베이스를 로컬 Chroma로 적고 Weaviate와 Pinecone은 선택 사항으로 둔다. [IBM의 해설](https://www.ibm.com/th
+- 고정된 작업 루프 대신, 현재의 babyagi 패키지는 임의의 Python 함수를 등록하고, 그 의존성을 추적하며, 대시보드나 프로그래밍 방식으로 실행할 수 있게 한다. 설명된 작업에 맞춰 LLM으로 새 함수를 작성하는 "self-build" 초안 기능을 제공하지만, README는 이를 실험적이라고 표시하며 생성된 코드가 "개선이 필요할 수 있다"고 경고한다. IBM의 해설은 이 재구축을 "BabyAGI 2"라고 부른다.
+- 원본 BabyAGI 스크립트는 어떻게 작동하고, 어떻게 실행하는가?
+- **원본 스크립트는 끝없는 루프 하나를 돌린다: 목록의 첫 작업을 가져와 LLM으로 실행하고, 결과를 저장하고, 거기서 새 작업을 만들고, 목록을 재정렬한다.** PromptQuorum은 2026년 12월 22일에 2024년 9월 스냅샷인 [babyagi_archive 저장소](https://github.com/yoheinakajima/babyagi_archive)의 README를 읽었으며, 아래 내용은 그 README를 따른다.
+- 루프: 첫 작업을 꺼내 실행 에이전트(기본값은 OpenAI API)에 보내고, 결과를 보강해 벡터 데이터베이스에 저장한 뒤, 새 작업을 만들고 목록의 우선순위를 다시 정한다
+- 모델: README에 따르면 "all OpenAI models, as well as Llama and its variations through Llama.cpp"(모든 OpenAI 모델과 llama.cpp를 통한 Llama 및 그 변형)와 함께 작동하며 기본 모델은 gpt-3.5-turbo다
+- 실행: [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)를 클론하고(README의 클론 명령은 다른 코드를 담은 재구축된 babyagi 저장소를 가리킨다), requirements.txt를 설치하고, .env.example을 .env로 복사하고, OPENAI_API_KEY, OPENAI_API_MODEL, TABLE_NAME을 설정한 뒤 `python babyagi.py` 또는 `docker-compose up`으로 시작한다
+- 비용: README는 스크립트를 계속 실행하면 API 사용량이 많아질 수 있다고 경고한다
+- PromptQuorum은 README에서 이 단계들을 읽었을 뿐 스크립트를 실행하지는 않았다.
+- **로컬 모델로 가는 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며, 재구축된 BabyAGI 저장소에는 OpenAI API 키만 문서화되어 있다.** PromptQuorum은 2026년 12월 22일에 두 README를 읽었고 어느 버전도 실행하지 않았다.
+- 아카이브된 스크립트의 README는 llama.cpp를 통해 Llama와 그 변형으로 작동한다고 밝힌다. 설정에는 llama-cpp 패키지, 직접 준비한 모델 가중치, 설정 파일의 `LLAMA_MODEL_PATH`와 `LLM_MODEL=llama`(또는 `-l` 옵션)가 필요하다
+- 재구축된 functionz 저장소는 `babyagi.add_key_wrapper(\'openai_api_key\', ...)`로 자격 증명을 저장한다. README에는 Ollama, LM Studio 등 다른 로컬 서버에 대한 언급이 없고, 함께 제공되는 함수 팩은 고정된 모델 이름(gpt-4o, gpt-4o-mini, gpt-3.5-turbo)을 litellm 라이브러리에 넘긴다
+- [LiteLLM 문서](https://docs.litellm.ai/docs/projects/babyagi)는 BabyAGI가 여러 LLM 제공업체에 걸쳐 에이전트 루프를 실행하기 위해 litellm에 의존한다고 설명한다. PromptQuorum은 함수 팩을 로컬 서버로 향하게 하는 BabyAGI 설정이 문서화된 것을 찾지 못했다
+- 별도 저장소인 BabyAGI 2o는 README에 `LITELLM_MODEL` 설정과 "any other models supported by litellm that support tool calling"(도구 호출을 지원하는 litellm 지원 모델)을 적어 두었다. 마지막 푸시는 2024년 10월 19일이다
+- 이는 이 사이트 독자에게 공백이다: [로컬 에이전트 용도로 평가된 Cline이나 Continue.dev](/ko/power-local-llm/autonomous-local-agents-actually-work)와 같은 도구 호출 하네스와 달리, 자체 호스팅 모델로 가는 경로를 문서화한 것은 아카이브된 BabyAGI 스크립트뿐이며 PromptQuorum은 그 경로를 시도해 보지 않았다
+- 목표가 자율 에이전트 루프를 완전히 로컬 하드웨어에서 실행하는 것이라면, README가 로컬 경로(llama.cpp)를 문서화한 BabyAGI 버전은 아카이브된 스크립트뿐이며 그것도 2023년의 스냅샷이다. BabyAGI는 주로 역사적 참고자료이자 작은 함수 프레임워크로 취급하라.
+- 패키지를 설치한다: `pip install babyagi`. PyPI에는 2024년 10월 11일에 업로드된 0.1.4 버전이 올라 있다.
+- 대시보드를 시작하는 최소 스크립트를 작성한다: `import babyagi` 다음 `app = babyagi.create_app(\'/dashboard\')`와 `app.run(host=\'0.0.0.0\', port=8080)`. 0.0.0.0에 바인딩하면 네트워크의 다른 기기에서도 대시보드에 접속할 수 있으며, 127.0.0.1에 바인딩하면 내 컴퓨터에서만 접속된다.
+- README에는 OpenAI API 키(`add_key_wrapper(\'openai_api_key\', ...)`)가 문서화되어 있고, PromptQuorum이 읽은 함수 팩은 고정된 OpenAI 모델 이름(gpt-4o, gpt-4o-mini, 플러그인 하나는 gpt-3.5-turbo)을 litellm에 넘긴다. PromptQuorum은 BabyAGI를 실행하지 않았으므로 다른 제공업체는 시도하지 않았다.
+- 프로젝트의 pyproject.toml은 Python 3.10 이상 3.12 미만을 지정하며 Flask와 소수의 지원 패키지도 함께 필요하다. 0.1.4의 PyPI 메타데이터는 Python 3.6 이상이라고 적어 두 기재가 서로 어긋난다(2026년 12월 22일에 읽음).
+- BabyAGI를 안전하게 실행할 수 있나? 소스 코드가 보여 주는 것
+- **BabyAGI는 저장된 함수 코드를 실행하며 PromptQuorum은 대시보드 코드에서 로그인을 찾지 못했으므로, 버릴 수 있는 컴퓨터나 컨테이너에서만 실행하라.** PromptQuorum은 2026년 12월 22일에 저장소의 소스 코드와 저장소 자체의 CODE_READINESS_ANALYSIS.md를 읽었으며, 소프트웨어를 실행하거나 공격하지는 않았다.
+- 코드 실행: `functionz/core/execution.py`는 각 함수의 저장된 코드에 Python의 `exec()`를 호출하고, 선언된 의존성을 위해 하위 프로세스로 `pip install`을 실행한다
+- 비밀 값: 같은 파일이 저장된 모든 비밀 키를 각 함수의 스코프에 주입하며, `db/models.py`는 암호화 키를 평문 `encryption_key.json` 파일에 기록한다
+- 접근: 대시보드와 API 모듈에서 auth, login, token, password를 검색했으나 일치하는 항목이 없었고, README 예제는 서버를 0.0.0.0에 바인딩한다
+- 저장소 자체의 [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)(2026년 1월 31일 추가)는 "NOT PRODUCTION READY"로 결론짓고 보안 2/10, 테스트 0/10, 종합 3/10으로 평가한다
+- BabyAGI 2o의 README는 의존성을 설치하고 LLM 출력에서 나온 코드를 실행한다고 밝히며 안전한 환경에서 실행하라고 안내한다
+- 소스 코드를 읽고 얻은 관찰이며 보안 감사가 아니다.
+- Ollama나 LM Studio로 가는 경로가 필요한 경우——어느 README에도 언급이 없고 llama.cpp를 문서화한 것은 아카이브된 스크립트뿐임
+- BabyAGI는 AutoGPT와 2023년의 바이럴한 출발점을 공유하며, 그 함수-그래프 접근 방식은 더 최신 오케스트레이션 프레임워크와의 비교를 유도한다. 유지보수 활동이 가장 뚜렷한 차이점이다. 유지보수 열의 각 칸은 PromptQuorum이 2026년 12월 22일에 GitHub에서 읽은 최신 릴리스 또는 마지막 코드 변경을 보여 준다.
+- MIT (README 기재, LICENSE 파일 없음)
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- 아카이브됨, 마지막 푸시 2025년 4월 29일
+- BabyAGI를 유명하게 만든 작업 생성-우선순위 지정-실행 루프는 babyagi_archive 저장소에 동결된 스냅샷으로만 보존되어 있다. 활성 상태인 babyagi 저장소는 2024년부터 함수 등록에 기반한 다른 프로젝트다. PromptQuorum이 2026년 12월 22일에 읽은 한국어 해설(Kanaries 한국어 가이드, [velog 글](https://velog.io/@yeongsang2/babyagi-Agent-ai) 등)은 GPT-4와 Pinecone 또는 Chroma를 쓰는 2023년 스크립트를 설명하며, 2024년에
+- 재구축된 코드베이스에는 OpenAI API 키만 문서화되어 있고, 그 함수 팩은 고정된 OpenAI 모델 이름을 litellm에 넘긴다. llama.cpp를 통한 로컬 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며 PromptQuorum은 그 경로를 시도해 보지 않았다.
+- 실수 4: 원본 스크립트를 얻으려고 잘못된 저장소를 클론함
+- babyagi_archive의 README는 [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)를 클론하라고 안내하지만, 그곳에는 지금 functionz 재구축 버전이 있다. 2023년 루프를 얻으려면 [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)를 클론하라.
+- BabyAGI는 Yohei Nakajima가 만든 오픈소스 자율 에이전트 프로젝트다. 2023년 버전은 작업을 만들고 우선순위를 정해 LLM으로 반복 실행하는 Python 스크립트였고, 지금 GitHub의 저장소는 functionz라는 2024년 재구축 버전이다. PromptQuorum은 2026년 12월 22일에 두 저장소를 모두 읽었다.
+- Baby AGI는 BabyAGI와 같은 것인가?
+- 그렇다. "Baby AGI"는 BabyAGI의 흔한 표기로, Yohei Nakajima가 2023년에 공개한 오픈소스 자율 에이전트 프로젝트를 가리킨다. 이름은 AGI(범용 인공지능)를 연상시키지만, [IBM의 해설](https://www.ibm.com/think/topics/babyagi)은 BabyAGI가 "is not an example of AGI"라고 밝힌다.
+- README는 현재 저장소를 스스로 구축하는 자율 에이전트를 위한 실험적 프레임워크로 설명한다. [IBM의 해설](https://www.ibm.com/think/topics/babyagi)은 BabyAGI를 "educational sandbox"(프로덕션급 애플리케이션이라기보다 교육용 샌드박스에 가깝다)이라고 부른다.
+- 아니다. [IBM의 해설](https://www.ibm.com/think/topics/babyagi)은 BabyAGI가 "is not an example of AGI"라고 밝힌다. LLM 호출에 기반한 작업 관리 루프다.
+- 원본 BabyAGI 스크립트는 어떻게 실행하는가?
+- babyagi_archive 저장소를 클론하고, requirements.txt를 설치하고, .env.example을 .env로 복사하고, OPENAI_API_KEY, OPENAI_API_MODEL, TABLE_NAME을 설정한 뒤 README의 설명대로 `python babyagi.py`를 실행한다. PromptQuorum은 2026년 12월 22일에 이 단계들을 읽었을 뿐 스크립트를 실행하지는 않았다.
+- PromptQuorum이 2026년 12월 22일에 소스 코드를 읽은 결과, 저장된 함수 코드는 exec()로 실행되고 대시보드 코드에는 로그인이 없었다. 저장소 자체의 준비 상태 분석은 보안을 2/10으로 평가한다. 버릴 수 있는 환경에서만 실행하라. 이는 보안 감사가 아니다.
+- Yohei Nakajima가 BabyAGI를 만들어 2023년에 처음 공개했다. README는 그가 저녁과 주말에 혼자 작업한다고 밝힌다.
+- 메인 저장소(functionz 기반)는 2024년 10월 11일 이후 코드 변경이 없고, 2026년 1월 31일의 마지막 커밋은 문서 파일 추가였으므로 PromptQuorum이 2026년 12월 22일에 읽은 바로는 유지보수가 중단되었을 수 있다. 2023년의 원본 작업 루프 스크립트는 동결되어 있으며 2024년 9월 babyagi_archive 저장소로 옮겨진 뒤 업데이트가 없다.
+- 메인 저장소의 README는 MIT라고 밝히고 setup.py와 PyPI 메타데이터도 MIT 분류자를 적고 있지만, PromptQuorum은 2026년 12월 22일에 그 안에서 LICENSE 파일을 찾지 못했고 GitHub도 라이선스를 표시하지 않는다. 아카이브, BabyAGI 2o, BabyAGI 3는 GitHub에서 MIT 라이선스로 표시된다.
+- 로컬 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며, 그 README는 llama.cpp를 통해 Llama와 그 변형으로 작동한다고 밝힌다. 재구축된 저장소의 README에는 OpenAI API 키만 문서화되어 있고 Ollama는 언급되지 않는다. PromptQuorum은 2026년 12월 22일에 두 README를 읽었고 어느 버전도 실행하지 않았다.
+- Yohei Nakajima의 이후 별도 실험이다. BabyAGI 2o는 자기 도구를 직접 작성하고 등록하는 최소한의 자기 구축 에이전트를 탐구한다(마지막 푸시 2024년 10월 19일). BabyAGI 3(저장소 생성 2026년 1월 28일, 마지막 푸시 2026년 3월 7일)는 일정 관리, 비밀 값 관리, 그래프 기반 메모리를 갖춘 최소한의 자율 어시스턴트로 소개된다. 둘 다 메인 babyagi 프로젝트와는 별개의 저장소다.
+- 위에서 설명한 라이선스 조건에 따라 무료로 내려받을 수 있으며, PromptQuorum이 읽은 프로젝트 페이지에서는 유료 요금제, 호스팅 제품, 제휴 프로그램을 찾지 못했다. OpenAI API 키로 실행하면 OpenAI 사용 요금이 발생하고, 아카이브의 README도 API 사용량이 많아질 수 있다고 경고한다.
+- PromptQuorum은 2026년 12월 22일에 메인 저장소의 GitHub 스타 ${st.ko('babyagi')}개를 읽었으며, 이는 초기 바이럴 자율 에이전트 프로젝트 중 하나로서의 영향력을 보여 준다. 스타 수는 계속 변하므로 현재 숫자는 저장소에서 직접 확인하라.
+- 프로젝트 자체 README는 1인이 "저녁과 주말에" 유지보수하며 "본 프로덕션 사용을 의도하지 않았다"고 밝히고, 저장소 자체의 CODE_READINESS_ANALYSIS.md도 "NOT PRODUCTION READY"로 결론짓는다.
+- 둘 다 2023년에 초기 바이럴 자율 에이전트 프로젝트로 등장했다. PromptQuorum은 AutoGPT의 최신 GitHub 릴리스가 2026년 12월 21일자인 것을 읽었다. BabyAGI의 원래 설계는 2024년에 동결되었고 활성 저장소는 더 작고 1인이 관리하는 함수 프레임워크로 바뀌었으며 마지막 코드 변경은 2024년 10월 11일이다.
+- GitHub의 yoheinakajima/babyagi
+- 현재 functionz 기반 저장소, README, CODE_READINESS_ANALYSIS.md. 2026년 12월 22일에 읽음.
+- GitHub의 yoheinakajima/babyagi_archive
+- 원본 작업 루프 스크립트의 2024년 9월 동결 스냅샷으로 MIT LICENSE 파일이 있음. 2026년 12월 22일에 읽음.
+- GitHub의 yoheinakajima/babyagi3
+- 사이드 프로젝트 BabyAGI 3 저장소(2026년 1월 28일 생성). 2026년 12월 22일에 읽음.
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHub의 yoheinakajima/babyagi-2o
+- 사이드 프로젝트 BabyAGI 2o 저장소. 2026년 12월 22일에 읽음.
+- https://pypi.org/project/babyagi/
+- 릴리스 이력과 패키지 메타데이터(0.1.4, 2024년 10월 11일 업로드). 2026년 12월 22일에 읽음.
+- https://www.ibm.com/think/topics/babyagi
+- 작업 루프, Pinecone, "BabyAGI 2" 재구축에 대한 해설(영어). 2026년 12월 22일에 읽음.
+- https://docs.litellm.ai/docs/projects/babyagi
+- BabyAGI에 대한 LiteLLM 문서 페이지. 2026년 12월 22일에 읽음.
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHub의 Significant-Gravitas/AutoGPT
+- 라이선스 파일과 최신 릴리스(2026년 12월 21일). 2026년 12월 22일에 읽음.
+- https://github.com/crewAIInc/crewAI
+- MIT 라이선스와 최신 릴리스(2026년 12월 19일). 2026년 12월 22일에 읽음.
+- https://github.com/langchain-ai/langgraph
+- GitHub의 langchain-ai/langgraph
+- MIT 라이선스와 최신 릴리스(2026년 12월 22일). 2026년 12월 22일에 읽음.
+- https://github.com/langflow-ai/langflow
+- GitHub의 langflow-ai/langflow
+- MIT 라이선스와 최신 릴리스(2026년 12월 15일). 2026년 12월 22일에 읽음.
+- https://github.com/reworkd/AgentGPT
+- 아카이브된 저장소, GPL-3.0, 마지막 푸시 2025년 4월 29일. 2026년 12월 22일에 읽음.
+- [Hermes Agent 리뷰: 셀프 호스팅 AI 에이전트](/ko/power-local-llm/hermes-agent-review) — 지속적 메모리와 스킬 루프를 갖춘 셀프 호스팅 자율 에이전트에 대한 PromptQuorum의 리뷰로, BabyAGI의 역사적 아키텍처를 대체할 것을 찾는 독자를 위한 글.
+- [Langflow 리뷰: MIT 라이선스 오픈소스, 이제는 IBM 소유](/ko/power-local-llm/langflow-visual-ai-orchestration-review) — 비교를 위한 비주얼 에이전트/RAG 빌더.
+
+## 2026-12-22 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- What Is BabyAGI? Review, License and Local LLM Use
+- BabyAGI is the project that made "autonomous AI agent" a mainstream phrase in 2023 — a small Python script that created its own to-do list, worked through it, and generated new tasks from the results. The project you can install today is not that script. Creator Yohei Nakajima rebuilt it around a di
+- What is BabyAGI? PromptQuorum read its GitHub repositories: last code change 11 Oct 2024, MIT per README (no LICENSE file), llama.cpp only in the archive.
+- BabyAGI is Yohei Nakajima\'s open-source autonomous-agent project from 2023. Its last code change dates from 11 October 2024, the README says MIT, and the 2023 task-loop script sits in a separate archive.
+- The main BabyAGI repository ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) is a 2024 rebuild around a function-management framework called functionz, maintained by one person, Yohei Nakajima. Its last code change is dated 11 October 2024; the last push, on 31 January 
+- Current main repo: ${st.en('babyagi')} GitHub stars; the README says MIT, but PromptQuorum found no LICENSE file in the repository on 22 December 2026 and GitHub shows no licence; rebuilt in 2024 around the functionz framework
+- Original viral script: frozen since September 2024 in the babyagi_archive repository, which has an MIT LICENSE file and no further development
+- Local models: the archived script\'s README documents llama.cpp (its .env.example names Llama, Alpaca, Vicuna and GPT4All); the rebuilt repository\'s README documents only an OpenAI API key
+- PromptQuorum found no paid product or affiliate program on the project pages it read
+- Releases: PyPI lists 0.1.4 (uploaded 11 October 2024); the repository has no GitHub release and one tag, v0.1.0, dated 23 April 2023
+- Security: the source calls exec() on stored function code, PromptQuorum found no login code for the dashboard, and the repository\'s own readiness analysis rates security 2/10
+- BabyAGI is an open-source autonomous-agent project created by Yohei Nakajima in 2023; its README says MIT, the original viral task-loop script is frozen in an archive repository, and the main repository is a 2024 rebuild around a different framework called functionz.
+- The BabyAGI everyone remembers — a script that made its own to-do list and worked through it — still exists in an archive, but it is not what you install today. The current repository is a smaller, solo-maintained framework for functions an AI can register and call; its README documents an OpenAI AP
+- MIT according to the README of the main repository, which has no LICENSE file; the archive, BabyAGI 2o and BabyAGI 3 show an MIT licence on GitHub
+- Local models: only the archived script\'s README documents a route (llama.cpp); the main repository documents only an OpenAI API key
+- PromptQuorum found no commercial product, paid tier or affiliate program on the project pages it read
+- Security: the framework runs stored function code with exec(), and PromptQuorum found no login in the dashboard code
+- No update since 31 January 2026 — 325 days before PromptQuorum read the repository on 22 December 2026 — and that update added only a documentation file; the last code change is dated 11 October 2024. The project may be unmaintained, has no published GitHub release, and its README calls it experimen
+- That original script is no longer the active codebase. Its own README states plainly: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." The repository at [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) now contains a differ
+- Commit "upgraded default model to 4o-mini"; PyPI lists 0.1.4 from the same day
+- Adds [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), documentation only; it rates the code "NOT PRODUCTION READY"
+- PromptQuorum read the GitHub repositories, the PyPI page and the project files on 22 December 2026. PromptQuorum did not install or run BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) is an open-source, Python-based framework for building autonomous AI agents. Its README says it is released under the MIT License, but PromptQuorum found no LICENSE file in the repository on 22 December 2026. Its 
+- Installable via `pip install babyagi` (PyPI lists 0.1.4, uploaded 11 October 2024; its metadata says Python 3.6 or newer, while pyproject.toml says 3.10 or newer, below 3.12)
+- Dependencies listed in requirements.txt: Flask, SQLAlchemy (below 2.0), cryptography, scikit-learn, litellm and openai
+- A single-objective loop: one LLM call generated a list of tasks toward a goal, another call reordered that list by priority, a third executed the top task using the OpenAI API, and the result was stored in a vector database so future task generation could reference past results. It ran as a standalo
+- Instead of a fixed task loop, the current babyagi package lets you register arbitrary Python functions, track their dependencies, and run them from a dashboard or programmatically. It ships "self-build" draft features that use an LLM to write new functions for a described task, but the README marks 
+- How Does the Original BabyAGI Script Work, and How Do You Run It?
+- **The original script runs one endless loop: take the first task from a list, execute it with an LLM, store the result, create new tasks from it and reorder the list.** PromptQuorum read the README of the [babyagi_archive repository](https://github.com/yoheinakajima/babyagi_archive), a September 202
+- Loop: pull the first task, send it to an execution agent (OpenAI API by default), enrich and store the result in a vector database, then create new tasks and reprioritize the list
+- Models: the README says it works with "all OpenAI models, as well as Llama and its variations through Llama.cpp"; the default model is gpt-3.5-turbo
+- Run it: clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (the clone command in its README points to the rebuilt babyagi repository, which holds different code), install requirements.txt, copy .env.example to .env, set OPENAI_API_KEY, OPENAI_API_MODEL and TABLE_NAME, then sta
+- Cost: the README warns that running the script continuously can result in high API usage
+- PromptQuorum read these steps in the README and did not run the script.
+- **Only the archived 2023 script documents a route to local models; the rebuilt BabyAGI repository documents only an OpenAI API key.** PromptQuorum read both READMEs on 22 December 2026 and did not run either version.
+- The archived script\'s README says it works with Llama and its variations through llama.cpp; its setup needs the llama-cpp package, your own model weights, `LLAMA_MODEL_PATH` and `LLM_MODEL=llama` (or the `-l` flag) in the settings file
+- The rebuilt functionz repository stores credentials through `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; its README does not mention Ollama, LM Studio or another local server, and the shipped function packs pass fixed model names (for example gpt-4o, gpt-4o-mini) to the litellm library
+- [LiteLLM\'s documentation](https://docs.litellm.ai/docs/projects/babyagi) describes BabyAGI as depending on litellm to run agent loops across LLM providers; PromptQuorum found no documented BabyAGI setting for pointing the packs at a local server
+- BabyAGI 2o, a separate repository, lists a `LITELLM_MODEL` setting and "any other models supported by litellm that support tool calling" in its README; its last push was on 19 October 2024
+- This is a gap for readers of this site: unlike tool-calling harnesses such as [Cline or Continue.dev evaluated for local agent use](/power-local-llm/autonomous-local-agents-actually-work), only the archived BabyAGI script documents a path to a self-hosted model, and PromptQuorum did not test it
+- If running an autonomous-agent loop entirely on local hardware is the goal, the archived script is the only BabyAGI version whose README documents a local route (llama.cpp), and it is a 2023 snapshot; treat BabyAGI mainly as a historical reference and a small function framework.
+- Install the package: `pip install babyagi`. PyPI lists version 0.1.4, uploaded on 11 October 2024.
+- Create a minimal script that starts the dashboard: `import babyagi` then `app = babyagi.create_app(\'/dashboard\')` and `app.run(host=\'0.0.0.0\', port=8080)`. Binding to 0.0.0.0 makes the dashboard reachable from other devices on the network; 127.0.0.1 keeps it on your own machine.
+- The README documents an OpenAI API key (`add_key_wrapper(\'openai_api_key\', ...)`), and the function packs PromptQuorum read pass fixed OpenAI model names to litellm (for example gpt-4o, gpt-4o-mini; one plugin uses gpt-3.5-turbo). PromptQuorum did not run BabyAGI, so it did not test other provider
+- The project\'s pyproject.toml specifies Python 3.10 or newer, below 3.12, along with Flask and a small set of supporting packages; the PyPI metadata of 0.1.4 lists Python 3.6 or newer, so the two disagree (read on 22 December 2026).
+- Is BabyAGI Safe to Run? What the Source Code Shows
+- **BabyAGI executes stored function code and PromptQuorum found no login in its dashboard code, so run it only on a machine or container you can discard.** PromptQuorum read the source of the repository and its own CODE_READINESS_ANALYSIS.md on 22 December 2026; it did not run or attack the software.
+- Code execution: `functionz/core/execution.py` calls Python `exec()` on the stored code of each function and runs `pip install` for declared dependencies through a subprocess
+- Secrets: the same file injects every stored secret key into each function\'s scope, and `db/models.py` writes the encryption key to a plain `encryption_key.json` file
+- Access: a search of the dashboard and API modules for auth, login, token and password returned no match, and the README example binds the server to 0.0.0.0
+- The repository\'s own [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), added on 31 January 2026, concludes "NOT PRODUCTION READY" and scores security 2/10, testing 0/10 and overall 3/10
+- BabyAGI 2o\'s README says it installs dependencies and executes code from LLM output, and tells readers to run it in a safe environment
+- These are observations from reading source code, not a security audit.
+- You need an Ollama or LM Studio path — neither README mentions one, and only the archived script documents llama.cpp
+- BabyAGI shares its 2023 "viral autonomous agent" origin with AutoGPT, and its function-and-graph approach invites comparison with newer orchestration frameworks. Maintenance activity is the sharpest differentiator. Maintenance cells show the latest release or code change PromptQuorum read on GitHub 
+- MIT (README; no LICENSE file)
+- Last code change 11 Oct 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archived; last push 29 Apr 2025
+- The rebuilt codebase documents only an OpenAI API key, and its function packs pass fixed OpenAI model names to litellm. Only the archived 2023 script documents a local route, through llama.cpp, and PromptQuorum did not test it.
+- Mistake 4: Cloning the wrong repository for the original script
+- The README of babyagi_archive tells readers to clone [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), which now holds the functionz rebuild. Clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) to get the 2023 loop.
+- BabyAGI is an open-source autonomous-agent project created by Yohei Nakajima. The 2023 version was a Python script that created tasks, prioritized them and executed them with an LLM in a loop; the repository on GitHub today is a 2024 rebuild called functionz. PromptQuorum read both repositories on 2
+- Is "Baby AGI" the same as BabyAGI?
+- Yes. "Baby AGI" is a common way to spell BabyAGI, the open-source autonomous-agent project created by Yohei Nakajima in 2023. The name plays on AGI (artificial general intelligence), but [IBM\'s explainer](https://www.ibm.com/think/topics/babyagi) states that BabyAGI "is not an example of artificial
+- What is BabyAGI used for, and what are its applications?
+- The README describes the current repository as an experimental framework for a self-building autonomous agent. [IBM\'s explainer](https://www.ibm.com/think/topics/babyagi) describes BabyAGI as "more of an educational sandbox" than a production-grade application.
+- Is BabyAGI artificial general intelligence?
+- No. [IBM\'s explainer](https://www.ibm.com/think/topics/babyagi) states that BabyAGI "is not an example of artificial general intelligence (AGI)"; it is a task-management loop built on LLM calls.
+- How do I run the original BabyAGI script?
+- Clone the babyagi_archive repository, install requirements.txt, copy .env.example to .env, set OPENAI_API_KEY, OPENAI_API_MODEL and TABLE_NAME, then run `python babyagi.py`, as described in its README. PromptQuorum read these steps on 22 December 2026 and did not run the script.
+- PromptQuorum\'s reading of the source on 22 December 2026 found that stored function code is run with exec() and that the dashboard code contains no login; the repository\'s own readiness analysis scores security 2/10. Run it only in a disposable environment. This is not a security audit.
+- Yohei Nakajima created BabyAGI and first published it in 2023; the README describes him as working on it alone, on nights and weekends.
+- The main repository (functionz-based) has had no code change since 11 October 2024; its last commit, on 31 January 2026, added a documentation file, so by PromptQuorum\'s reading on 22 December 2026 it may be unmaintained. The original 2023 task-loop script is frozen and has received no updates sinc
+- The main repository\'s README says MIT, and its setup.py and PyPI metadata list an MIT classifier, but PromptQuorum found no LICENSE file in it on 22 December 2026 and GitHub shows no licence for it. The archive, BabyAGI 2o and BabyAGI 3 show an MIT licence on GitHub.
+- Only the archived 2023 script documents a local route: its README says it works with Llama and its variations through llama.cpp. The rebuilt repository\'s README documents only an OpenAI API key and does not mention Ollama. PromptQuorum read both READMEs on 22 December 2026 and did not run either ve
+- Later, separate experiments by Yohei Nakajima. BabyAGI 2o explores a minimal self-building agent that writes and registers its own tools (last push 19 October 2024); BabyAGI 3 (repository created 28 January 2026, last push 7 March 2026) is described as a minimal autonomous assistant with scheduling,
+- The software can be downloaded free of charge under the licence terms described above, and PromptQuorum found no paid tier, hosted product or affiliate program on the project pages it read. Running it with an OpenAI API key incurs OpenAI usage costs, and the archive README warns of high API usage.
+- PromptQuorum read ${st.en('babyagi')} GitHub stars on the main repository on 22 December 2026, reflecting its influence as one of the earliest viral autonomous-agent projects. Check the repository directly for the current count, since star totals change continuously.
+- The project\'s own README says it is maintained by one person "on nights and weekends" and is "not meant for production use"; the repository\'s own CODE_READINESS_ANALYSIS.md concludes "NOT PRODUCTION READY".
+- Both emerged in 2023 as early viral autonomous-agent projects. PromptQuorum read AutoGPT\'s latest GitHub release as dated 21 December 2026; BabyAGI\'s original design was frozen in 2024 and its active repository pivoted to a smaller, solo-maintained function framework whose last code change is date
+- The current, functionz-based repository, its README and CODE_READINESS_ANALYSIS.md, read on 22 December 2026.
+- The frozen September 2024 snapshot of the original task-loop script, with its MIT LICENSE file; read on 22 December 2026.
+- The BabyAGI 3 side-project repository (created 28 January 2026); read on 22 December 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o on GitHub
+- The BabyAGI 2o side-project repository; read on 22 December 2026.
+- https://pypi.org/project/babyagi/
+- Release history and package metadata (0.1.4, uploaded 11 October 2024); read on 22 December 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explainer on the task loop, Pinecone and the "BabyAGI 2" rebuild; read on 22 December 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- LiteLLM documentation page on BabyAGI; read on 22 December 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT on GitHub
+- Licence files and latest release (21 December 2026); read on 22 December 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI on GitHub
+- MIT licence and latest release (19 December 2026); read on 22 December 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph on GitHub
+- MIT licence and latest release (22 December 2026); read on 22 December 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow on GitHub
+- MIT licence and latest release (15 December 2026); read on 22 December 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT on GitHub
+- Archived repository, GPL-3.0, last push 29 April 2025; read on 22 December 2026.
+- [Hermes Agent Review: Self-Hosted AI Agent](/power-local-llm/hermes-agent-review) — PromptQuorum\'s review of a self-hosted autonomous agent with persistent memory and a skill loop, for readers who want an alternative to BabyAGI\'s historical architecture.
+- [Langflow Review: The IBM-Owned Alternative to Flowise](/power-local-llm/langflow-visual-ai-orchestration-review) — a visual agent/RAG builder for comparison.
+- Was ist BabyAGI? Rezension, Lizenz und lokale LLMs
+- BabyAGI machte den Begriff "autonomer KI-Agent" 2023 populär — ein kleines Python-Skript, das seine eigene To-do-Liste erstellte, abarbeitete und aus den Ergebnissen neue Aufgaben ableitete. Das Projekt, das sich heute installieren lässt, ist nicht mehr dieses Skript. Entwickler Yohei Nakajima hat e
+- Was ist BabyAGI? PromptQuorum las das GitHub: letzte Code-Änderung 11. Okt. 2024, MIT laut README (keine LICENSE-Datei), llama.cpp nur im Archiv.
+- BabyAGI ist das quelloffene Projekt für autonome Agenten von Yohei Nakajima aus dem Jahr 2023. Die letzte Code-Änderung stammt vom 11. Oktober 2024, die README nennt MIT, und das Aufgaben-Loop-Skript von 2023 liegt in einem separaten Archiv.
+- Das Haupt-Repository von BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) ist ein Umbau von 2024 rund um ein Framework zur Funktionsverwaltung namens functionz und wird von einer Person gepflegt, Yohei Nakajima. Die letzte Code-Änderung stammt vom 11. Oktober 20
+- Aktuelles Haupt-Repository: ${st.de('babyagi')} GitHub-Sterne; die README nennt MIT, doch PromptQuorum fand am 22. Dezember 2026 keine LICENSE-Datei im Repository, und GitHub zeigt keine Lizenz an; 2024 rund um das functionz-Framework neu gebaut
+- Ursprüngliches virales Skript: seit September 2024 im babyagi_archive-Repository eingefroren, das eine MIT-LICENSE-Datei hat; keine Weiterentwicklung
+- Lokale Modelle: Die README des archivierten Skripts dokumentiert llama.cpp (ihre .env.example nennt Llama, Alpaca, Vicuna und GPT4All); die README des umgebauten Repositories dokumentiert nur einen OpenAI-API-Key
+- PromptQuorum fand auf den gelesenen Projektseiten kein kostenpflichtiges Produkt und kein Affiliate-Programm
+- Releases: PyPI listet 0.1.4 (hochgeladen am 11. Oktober 2024); das Repository hat keinen GitHub-Release und ein Tag, v0.1.0, vom 23. April 2023
+- Sicherheit: Der Quellcode ruft exec() auf gespeicherten Funktionscode auf, PromptQuorum fand keinen Login-Code für das Dashboard, und die Bereitschaftsanalyse des Repositories bewertet die Sicherheit mit 2/10
+- BabyAGI ist ein quelloffenes Projekt für autonome Agenten, das Yohei Nakajima 2023 entwickelte; laut README steht es unter MIT, das ursprüngliche virale Aufgaben-Loop-Skript ist in einem Archiv-Repository eingefroren, und das Haupt-Repository ist ein Umbau von 2024 rund um ein anderes Framework name
+- Das BabyAGI, an das sich alle erinnern — ein Skript, das seine eigene To-do-Liste erstellte und abarbeitete —, existiert noch in einem Archiv, ist aber nicht das, was man heute installiert. Das aktuelle Repository ist ein kleineres, allein gepflegtes Framework für Funktionen, die eine KI registriere
+- MIT laut README des Haupt-Repositories, das keine LICENSE-Datei hat; das Archiv, BabyAGI 2o und BabyAGI 3 zeigen auf GitHub eine MIT-Lizenz
+- Lokale Modelle: Nur die README des archivierten Skripts dokumentiert einen Weg (llama.cpp); das Haupt-Repository dokumentiert nur einen OpenAI-API-Key
+- PromptQuorum fand auf den gelesenen Projektseiten kein kommerzielles Produkt, keine kostenpflichtige Stufe und kein Affiliate-Programm
+- Sicherheit: Das Framework führt gespeicherten Funktionscode mit exec() aus, und PromptQuorum fand im Dashboard-Code keinen Login
+- Kein Update seit dem 31. Januar 2026 – 325 Tage, bevor PromptQuorum das Repository am 22. Dezember 2026 las – und dieses Update fügte nur eine Dokumentationsdatei hinzu; die letzte Code-Änderung stammt vom 11. Oktober 2024. Das Projekt könnte nicht mehr gepflegt werden, hat keinen veröffentlichten G
+- Dieses ursprüngliche Skript ist nicht mehr die aktive Codebasis. Das eigene README stellt klar: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." Das Repository unter [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) enthält 
+- Commit "upgraded default model to 4o-mini"; PyPI listet 0.1.4 vom selben Tag
+- Fügt [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) hinzu, nur Dokumentation; sie bewertet den Code mit "NOT PRODUCTION READY"
+- PromptQuorum las die GitHub-Repositories, die PyPI-Seite und die Projektdateien am 22. Dezember 2026. PromptQuorum hat BabyAGI weder installiert noch ausgeführt.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) ist ein quelloffenes, Python-basiertes Framework zum Bau autonomer KI-Agenten. Laut README steht es unter der MIT-Lizenz, PromptQuorum fand am 22. Dezember 2026 jedoch keine LICENSE-Datei im Repository. Seine heut
+- Installierbar über `pip install babyagi` (PyPI listet 0.1.4, hochgeladen am 11. Oktober 2024; die Metadaten nennen Python 3.6 oder neuer, die pyproject.toml dagegen 3.10 oder neuer, unter 3.12)
+- Abhängigkeiten laut requirements.txt: Flask, SQLAlchemy (unter 2.0), cryptography, scikit-learn, litellm und openai
+- Ein Loop mit einem einzigen Ziel: Ein LLM-Aufruf erzeugte eine Aufgabenliste zu einem Ziel, ein weiterer ordnete sie nach Priorität neu, ein dritter führte die oberste Aufgabe über die OpenAI-API aus, und das Ergebnis wurde in einer Vektordatenbank gespeichert, damit spätere Aufgaben auf frühere Erg
+- Statt eines festen Aufgaben-Loops lässt das aktuelle babyagi-Paket beliebige Python-Funktionen registrieren, deren Abhängigkeiten verfolgen und sie über ein Dashboard oder programmatisch ausführen. Es liefert "Self-Build"-Entwurfsfunktionen, die ein LLM nutzen, um neue Funktionen für eine beschriebe
+- Wie funktioniert das ursprüngliche BabyAGI-Skript, und wie führt man es aus?
+- **Das ursprüngliche Skript läuft in einer endlosen Schleife: erste Aufgabe aus einer Liste nehmen, mit einem LLM ausführen, das Ergebnis speichern, daraus neue Aufgaben erzeugen und die Liste neu ordnen.** PromptQuorum las die README des [Repositories babyagi_archive](https://github.com/yoheinakajim
+- Loop: erste Aufgabe holen, an einen Ausführungs-Agenten senden (standardmäßig OpenAI-API), das Ergebnis anreichern und in einer Vektordatenbank speichern, dann neue Aufgaben erzeugen und die Liste neu priorisieren
+- Modelle: Laut README funktioniert es mit "all OpenAI models, as well as Llama and its variations through Llama.cpp" (allen OpenAI-Modellen sowie Llama und seinen Varianten über llama.cpp); Standardmodell ist gpt-3.5-turbo
+- Ausführen: [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) klonen (der Klon-Befehl in der README zeigt auf das umgebaute babyagi-Repository, das anderen Code enthält), requirements.txt installieren, .env.example nach .env kopieren, OPENAI_API_KEY, OPENAI_API_MODEL und TABLE_NAME 
+- Kosten: Die README warnt, dass dauerhaftes Ausführen des Skripts zu hoher API-Nutzung führen kann
+- PromptQuorum las diese Schritte in der README und führte das Skript nicht aus.
+- **Nur das archivierte Skript von 2023 dokumentiert einen Weg zu lokalen Modellen; das umgebaute BabyAGI-Repository dokumentiert nur einen OpenAI-API-Key.** PromptQuorum las beide READMEs am 22. Dezember 2026 und führte keine der beiden Versionen aus.
+- Die README des archivierten Skripts sagt, es funktioniere mit Llama und seinen Varianten über llama.cpp; die Einrichtung braucht das Paket llama-cpp, eigene Modellgewichte sowie `LLAMA_MODEL_PATH` und `LLM_MODEL=llama` (oder den Schalter `-l`) in der Einstellungsdatei
+- Das umgebaute functionz-Repository speichert Zugangsdaten über `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; seine README erwähnt weder Ollama noch LM Studio noch einen anderen lokalen Server, und die mitgelieferten Function-Packs übergeben feste Modellnamen (zum Beispiel gpt-4o, gpt-4o-mini) 
+- [Die Dokumentation von LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) beschreibt BabyAGI als abhängig von litellm, um Agenten-Loops über verschiedene LLM-Anbieter auszuführen; PromptQuorum fand keine dokumentierte BabyAGI-Einstellung, mit der sich die Packs auf einen lokalen Server richten 
+- BabyAGI 2o, ein separates Repository, nennt in seiner README eine Einstellung `LITELLM_MODEL` und "any other models supported by litellm that support tool calling" (weitere von litellm unterstützte Modelle mit Tool-Calling); der letzte Push stammt vom 19. Oktober 2024
+- Das ist eine Lücke für Leser dieser Seite: Anders als tool-aufrufende Harnesses wie [Cline oder Continue.dev, die für lokalen Agenteneinsatz evaluiert wurden](/de/power-local-llm/autonomous-local-agents-actually-work), dokumentiert nur das archivierte BabyAGI-Skript einen Weg zu einem selbst gehoste
+- Wenn das Ziel ein vollständig auf lokaler Hardware laufender Agenten-Loop ist, ist das archivierte Skript die einzige BabyAGI-Version, deren README einen lokalen Weg dokumentiert (llama.cpp), und es ist ein Snapshot von 2023; betrachten Sie BabyAGI vor allem als historische Referenz und kleines Func
+- Paket installieren: `pip install babyagi`. PyPI listet Version 0.1.4, hochgeladen am 11. Oktober 2024.
+- Ein minimales Skript erstellen, das das Dashboard startet: `import babyagi`, dann `app = babyagi.create_app(\'/dashboard\')` und `app.run(host=\'0.0.0.0\', port=8080)`. Die Bindung an 0.0.0.0 macht das Dashboard für andere Geräte im Netzwerk erreichbar; 127.0.0.1 hält es auf dem eigenen Rechner.
+- Die README dokumentiert einen OpenAI-API-Key (`add_key_wrapper(\'openai_api_key\', ...)`), und die von PromptQuorum gelesenen Function-Packs übergeben feste OpenAI-Modellnamen an litellm (zum Beispiel gpt-4o, gpt-4o-mini; ein Plugin nutzt gpt-3.5-turbo). PromptQuorum hat BabyAGI nicht ausgeführt und
+- Die pyproject.toml des Projekts verlangt Python 3.10 oder neuer, unter 3.12, dazu Flask und einige weitere Pakete; die PyPI-Metadaten von 0.1.4 nennen Python 3.6 oder neuer, beide Angaben widersprechen sich also (gelesen am 22. Dezember 2026).
+- Ist BabyAGI sicher ausführbar? Was der Quellcode zeigt
+- **BabyAGI führt gespeicherten Funktionscode aus, und PromptQuorum fand in seinem Dashboard-Code keinen Login; führen Sie es daher nur auf einem Rechner oder in einem Container aus, den Sie verwerfen können.** PromptQuorum las den Quellcode des Repositories und dessen eigene CODE_READINESS_ANALYSIS.m
+- Code-Ausführung: `functionz/core/execution.py` ruft Pythons `exec()` auf dem gespeicherten Code jeder Funktion auf und startet `pip install` für deklarierte Abhängigkeiten über einen Subprozess
+- Geheimnisse: Dieselbe Datei legt jeden gespeicherten geheimen Schlüssel in den Geltungsbereich jeder Funktion, und `db/models.py` schreibt den Verschlüsselungsschlüssel in eine unverschlüsselte Datei `encryption_key.json`
+- Zugriff: Eine Suche in den Dashboard- und API-Modulen nach auth, login, token und password ergab keinen Treffer, und das README-Beispiel bindet den Server an 0.0.0.0
+- Die eigene [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) des Repositories, am 31. Januar 2026 hinzugefügt, kommt zu "NOT PRODUCTION READY" und bewertet Sicherheit mit 2/10, Tests mit 0/10 und insgesamt mit 3/10
+- Die README von BabyAGI 2o sagt, es installiere Abhängigkeiten und führe Code aus LLM-Ausgaben aus, und rät, es in einer sicheren Umgebung zu betreiben
+- Das sind Beobachtungen aus dem Lesen von Quellcode, kein Sicherheitsaudit.
+- Sie ein produktionsreifes oder aktiv unterstütztes Agenten-Framework brauchen — das README rät ausdrücklich vom Produktionseinsatz ab
+- Sie einen Weg über Ollama oder LM Studio brauchen — keine der READMEs erwähnt einen, und nur das archivierte Skript dokumentiert llama.cpp
+- BabyAGI teilt mit AutoGPT den viralen Ursprung von 2023, und sein Function-und-Graph-Ansatz lädt zum Vergleich mit neueren Orchestrierungs-Frameworks ein. Die Pflegeaktivität ist der schärfste Unterschied. Die Zellen der Spalte Pflegestatus zeigen den neuesten Release oder die letzte Code-Änderung, 
+- MIT (README; keine LICENSE-Datei)
+- Letzte Code-Änderung 11. Okt. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archiviert; letzter Push 29. Apr. 2025
+- Die umgebaute Codebasis dokumentiert nur einen OpenAI-API-Key, und ihre Function-Packs übergeben feste OpenAI-Modellnamen an litellm. Nur das archivierte Skript von 2023 dokumentiert einen lokalen Weg über llama.cpp, und PromptQuorum hat ihn nicht ausprobiert.
+- Fehler 4: Das falsche Repository für das Originalskript klonen
+- Die README von babyagi_archive weist an, [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) zu klonen — dort liegt inzwischen der functionz-Umbau. Klonen Sie [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), um den Loop von 2023 zu erhalten.
+- BabyAGI ist ein quelloffenes Projekt für autonome Agenten von Yohei Nakajima. Die Version von 2023 war ein Python-Skript, das Aufgaben erzeugte, priorisierte und mit einem LLM in einer Schleife ausführte; das Repository auf GitHub ist heute ein Umbau von 2024 namens functionz. PromptQuorum las beide
+- Ist „Baby AGI“ dasselbe wie BabyAGI?
+- Ja. „Baby AGI“ ist eine gängige Schreibweise für BabyAGI, das 2023 von Yohei Nakajima veröffentlichte Open-Source-Projekt für autonome Agenten. Der Name spielt auf AGI (allgemeine künstliche Intelligenz) an, doch [die Erklärung von IBM](https://www.ibm.com/think/topics/babyagi) hält fest, BabyAGI "i
+- Wofür wird BabyAGI genutzt?
+- Die README beschreibt das aktuelle Repository als experimentelles Framework für einen sich selbst aufbauenden autonomen Agenten. [Die Erklärung von IBM](https://www.ibm.com/think/topics/babyagi) nennt BabyAGI "educational sandbox" (eher eine Lern-Sandbox als eine produktionsreife Anwendung).
+- Ist BabyAGI eine allgemeine künstliche Intelligenz?
+- Nein. [Die Erklärung von IBM](https://www.ibm.com/think/topics/babyagi) hält fest, BabyAGI "is not an example of artificial general intelligence (AGI)"; es ist eine Aufgabenverwaltungs-Schleife auf Basis von LLM-Aufrufen.
+- Wie führe ich das ursprüngliche BabyAGI-Skript aus?
+- Das Repository babyagi_archive klonen, requirements.txt installieren, .env.example nach .env kopieren, OPENAI_API_KEY, OPENAI_API_MODEL und TABLE_NAME setzen und dann `python babyagi.py` starten, wie es die README beschreibt. PromptQuorum las diese Schritte am 22. Dezember 2026 und führte das Skript
+- Ist BabyAGI sicher ausführbar?
+- PromptQuorum fand beim Lesen des Quellcodes am 22. Dezember 2026, dass gespeicherter Funktionscode mit exec() ausgeführt wird und der Dashboard-Code keinen Login enthält; die Bereitschaftsanalyse des Repositories bewertet die Sicherheit mit 2/10. Führen Sie es nur in einer Wegwerf-Umgebung aus. Das 
+- Yohei Nakajima hat BabyAGI entwickelt und 2023 erstmals veröffentlicht; die README beschreibt ihn als jemanden, der allein abends und am Wochenende daran arbeitet.
+- Das Haupt-Repository (functionz-basiert) hat seit dem 11. Oktober 2024 keine Code-Änderung erhalten; sein letzter Commit am 31. Januar 2026 fügte eine Dokumentationsdatei hinzu, nach PromptQuorums Lesung vom 22. Dezember 2026 könnte es also nicht mehr gepflegt werden. Das ursprüngliche Aufgaben-Loop
+- Die README des Haupt-Repositories nennt MIT, und setup.py und PyPI-Metadaten führen einen MIT-Classifier, doch PromptQuorum fand am 22. Dezember 2026 keine LICENSE-Datei darin, und GitHub zeigt dafür keine Lizenz an. Das Archiv, BabyAGI 2o und BabyAGI 3 zeigen auf GitHub eine MIT-Lizenz.
+- Nur das archivierte Skript von 2023 dokumentiert einen lokalen Weg: Seine README sagt, es funktioniere mit Llama und seinen Varianten über llama.cpp. Die README des umgebauten Repositories dokumentiert nur einen OpenAI-API-Key und erwähnt Ollama nicht. PromptQuorum las beide READMEs am 22. Dezember 
+- Spätere, separate Experimente von Yohei Nakajima. BabyAGI 2o erkundet einen minimalen sich selbst erweiternden Agenten, der eigene Tools schreibt und registriert (letzter Push 19. Oktober 2024); BabyAGI 3 (Repository am 28. Januar 2026 angelegt, letzter Push 7. März 2026) wird als minimaler autonome
+- Die Software lässt sich unter den oben beschriebenen Lizenzbedingungen kostenlos herunterladen, und PromptQuorum fand auf den gelesenen Projektseiten keine kostenpflichtige Stufe, kein gehostetes Produkt und kein Affiliate-Programm. Der Betrieb mit einem OpenAI-API-Key verursacht OpenAI-Nutzungskost
+- PromptQuorum las am 22. Dezember 2026 ${st.de('babyagi')} GitHub-Sterne am Haupt-Repository, was seinen Einfluss als eines der frühesten viralen Projekte für autonome Agenten widerspiegelt. Prüfen Sie das Repository direkt für die aktuelle Zahl, da sich Sternezahlen laufend ändern.
+- Die README des Projekts sagt, es werde von einer Person "abends und am Wochenende" gepflegt und sei "nicht für den Produktionseinsatz gedacht"; die eigene CODE_READINESS_ANALYSIS.md des Repositories kommt zu "NOT PRODUCTION READY".
+- Beide entstanden 2023 als frühe virale Projekte für autonome Agenten. PromptQuorum las den neuesten GitHub-Release von AutoGPT mit Datum 21. Dezember 2026; BabyAGIs ursprüngliches Design wurde 2024 eingefroren, und sein aktives Repository wechselte zu einem kleineren, allein gepflegten Function-Fram
+- Das aktuelle, functionz-basierte Repository mit README und CODE_READINESS_ANALYSIS.md, gelesen am 22. Dezember 2026.
+- Der eingefrorene Snapshot des ursprünglichen Aufgaben-Loop-Skripts von September 2024 mit MIT-LICENSE-Datei; gelesen am 22. Dezember 2026.
+- Das Nebenprojekt-Repository BabyAGI 3 (angelegt am 28. Januar 2026); gelesen am 22. Dezember 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o auf GitHub
+- Das Nebenprojekt-Repository BabyAGI 2o; gelesen am 22. Dezember 2026.
+- https://pypi.org/project/babyagi/
+- Versionsverlauf und Paket-Metadaten (0.1.4, hochgeladen am 11. Oktober 2024); gelesen am 22. Dezember 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Erklärung zu Aufgaben-Loop, Pinecone und dem Umbau "BabyAGI 2" (englischsprachig); gelesen am 22. Dezember 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Dokumentationsseite von LiteLLM zu BabyAGI; gelesen am 22. Dezember 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT auf GitHub
+- Lizenzdateien und neuester Release (21. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI auf GitHub
+- MIT-Lizenz und neuester Release (19. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph auf GitHub
+- MIT-Lizenz und neuester Release (22. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow auf GitHub
+- MIT-Lizenz und neuester Release (15. Dezember 2026); gelesen am 22. Dezember 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT auf GitHub
+- Archiviertes Repository, GPL-3.0, letzter Push 29. April 2025; gelesen am 22. Dezember 2026.
+- [Hermes Agent Review: Selbst gehosteter KI-Agent](/de/power-local-llm/hermes-agent-review) — PromptQuorums Rezension eines selbst gehosteten autonomen Agenten mit persistentem Gedächtnis und Skill-Loop, für Leser, die eine Alternative zu BabyAGIs historischer Architektur suchen.
+- [Langflow: Visueller LangChain-Builder unter IBM, MIT-Lizenz](/de/power-local-llm/langflow-visual-ai-orchestration-review) — ein visueller Agenten-/RAG-Builder zum Vergleich.
+- Qu\'est-ce que BabyAGI ? Avis, licence et LLM locaux
+- BabyAGI a rendu l\'expression « agent IA autonome » populaire en 2023 — un petit script Python qui créait sa propre liste de tâches, la traitait, puis générait de nouvelles tâches à partir des résultats. Le projet que vous installez aujourd\'hui n\'est plus ce script. Son créateur, Yohei Nakajima, l
+- Qu\'est-ce que BabyAGI ? PromptQuorum a lu son GitHub : dernier code le 11 oct. 2024, MIT selon le README (sans LICENSE), llama.cpp seul dans l\'archive.
+- BabyAGI est le projet open source d\'agent autonome de Yohei Nakajima (2023). Sa dernière modification de code date du 11 octobre 2024, le README indique MIT et le script de boucle de tâches de 2023 se trouve dans une archive séparée.
+- Le dépôt principal de BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) est une reconstruction de 2024 autour d\'un framework de gestion de fonctions nommé functionz, maintenue par une seule personne, Yohei Nakajima. Sa dernière modification de code date du 11 oc
+- Dépôt principal actuel : ${st.fr('babyagi')} étoiles GitHub ; le README indique MIT, mais PromptQuorum n'a trouvé aucun fichier LICENSE dans le dépôt le 22 décembre 2026 et GitHub n'affiche aucune licence ; reconstruit en 2024 autour du framework functionz
+- Script viral original : figé depuis septembre 2024 dans le dépôt babyagi_archive, qui contient un fichier LICENSE MIT ; aucun développement ultérieur
+- Modèles locaux : le README du script archivé documente llama.cpp (son fichier .env.example cite Llama, Alpaca, Vicuna et GPT4All) ; celui du dépôt reconstruit ne documente qu\'une clé API OpenAI
+- PromptQuorum n\'a trouvé ni produit payant ni programme d\'affiliation sur les pages du projet qu\'elle a lues
+- Versions : PyPI liste 0.1.4 (mise en ligne le 11 octobre 2024) ; le dépôt n\'a aucune release GitHub et un seul tag, v0.1.0, daté du 23 avril 2023
+- Sécurité : le code source appelle exec() sur le code de fonction stocké, PromptQuorum n\'a trouvé aucun code de connexion pour le tableau de bord, et l\'analyse de maturité du dépôt note la sécurité 2/10
+- BabyAGI est un projet open source d\'agent autonome créé par Yohei Nakajima en 2023 ; son README indique la licence MIT, le script viral original de boucle de tâches est figé dans un dépôt d\'archive, et le dépôt principal est une reconstruction de 2024 autour d\'un autre framework nommé functionz.
+- Le BabyAGI dont tout le monde se souvient — un script qui créait sa propre liste de tâches et la traitait — existe toujours dans une archive, mais ce n\'est pas ce que vous installez aujourd\'hui. Le dépôt actuel est un framework plus petit, maintenu par une seule personne, pour des fonctions qu\'un
+- MIT selon le README du dépôt principal, qui n\'a pas de fichier LICENSE ; l\'archive, BabyAGI 2o et BabyAGI 3 affichent une licence MIT sur GitHub
+- Modèles locaux : seul le README du script archivé documente une voie (llama.cpp) ; le dépôt principal ne documente qu\'une clé API OpenAI
+- PromptQuorum n\'a trouvé ni produit commercial, ni offre payante, ni programme d\'affiliation sur les pages du projet qu\'elle a lues
+- Sécurité : le framework exécute le code de fonction stocké avec exec(), et PromptQuorum n\'a trouvé aucune connexion dans le code du tableau de bord
+- Aucune mise à jour depuis le 31 janvier 2026 — 325 jours avant la lecture du dépôt par PromptQuorum le 22 décembre 2026 — et cette mise à jour n\'a ajouté qu\'un fichier de documentation ; la dernière modification de code date du 11 octobre 2024. Le projet peut ne plus être maintenu, n\'a aucune rel
+- Ce script original n\'est plus la base de code active. Son propre README l\'indique clairement : « This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot). » Le dépôt [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contient aujourd\
+- Dernière modification du code
+- Commit « upgraded default model to 4o-mini » ; PyPI liste 0.1.4 le même jour
+- Ajoute [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), documentation seule ; elle juge le code « NOT PRODUCTION READY »
+- PromptQuorum a lu les dépôts GitHub, la page PyPI et les fichiers du projet le 22 décembre 2026. PromptQuorum n\'a ni installé ni exécuté BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) est un framework open source en Python pour construire des agents IA autonomes. Son README indique la licence MIT, mais PromptQuorum n\'a trouvé aucun fichier LICENSE dans le dépôt le 22 décembre 2026. Sa forme ac
+- Installable via `pip install babyagi` (PyPI liste 0.1.4, mise en ligne le 11 octobre 2024 ; ses métadonnées indiquent Python 3.6 ou plus récent, alors que pyproject.toml indique 3.10 ou plus récent, en dessous de 3.12)
+- Dépendances listées dans requirements.txt : Flask, SQLAlchemy (en dessous de 2.0), cryptography, scikit-learn, litellm et openai
+- Une boucle à objectif unique : un appel LLM générait une liste de tâches vers un but, un autre les réordonnait par priorité, un troisième exécutait la tâche prioritaire via l\'API OpenAI, et le résultat était stocké dans une base vectorielle pour que la génération de tâches suivante puisse s\'y réfé
+- Au lieu d\'une boucle de tâches fixe, le package babyagi actuel permet d\'enregistrer des fonctions Python arbitraires, de suivre leurs dépendances et de les exécuter depuis un tableau de bord ou par programmation. Il fournit des fonctions expérimentales « self-build » qui utilisent un LLM pour écri
+- Comment fonctionne le script BabyAGI original, et comment l\'exécuter ?
+- **Le script original tourne en une boucle sans fin : prendre la première tâche d\'une liste, l\'exécuter avec un LLM, stocker le résultat, en tirer de nouvelles tâches et réordonner la liste.** PromptQuorum a lu le README du [dépôt babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), 
+- Boucle : prendre la première tâche, l\'envoyer à un agent d\'exécution (API OpenAI par défaut), enrichir et stocker le résultat dans une base vectorielle, puis créer de nouvelles tâches et réordonner la liste
+- Modèles : le README indique qu\'il fonctionne avec « all OpenAI models, as well as Llama and its variations through Llama.cpp » (tous les modèles OpenAI, ainsi que Llama et ses variantes via llama.cpp) ; le modèle par défaut est gpt-3.5-turbo
+- Exécution : cloner [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (la commande de clonage de son README pointe vers le dépôt babyagi reconstruit, qui contient un autre code), installer requirements.txt, copier .env.example vers .env, définir OPENAI_API_KEY, OPENAI_API_MODEL et T
+- Coût : le README avertit qu\'une exécution continue du script peut entraîner une forte consommation d\'API
+- PromptQuorum a lu ces étapes dans le README et n\'a pas exécuté le script.
+- **Seul le script archivé de 2023 documente une voie vers les modèles locaux ; le dépôt BabyAGI reconstruit ne documente qu\'une clé API OpenAI.** PromptQuorum a lu les deux README le 22 décembre 2026 et n\'a exécuté aucune des deux versions.
+- Le README du script archivé indique qu\'il fonctionne avec Llama et ses variantes via llama.cpp ; sa mise en place demande le package llama-cpp, vos propres poids de modèle, `LLAMA_MODEL_PATH` et `LLM_MODEL=llama` (ou l\'option `-l`) dans le fichier de paramètres
+- Le dépôt reconstruit basé sur functionz stocke les identifiants via `babyagi.add_key_wrapper(\'openai_api_key\', ...)` ; son README ne mentionne ni Ollama, ni LM Studio, ni un autre serveur local, et les packs de fonctions livrés transmettent des noms de modèle fixes (par exemple gpt-4o, gpt-4o-mini
+- [La documentation de LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) décrit BabyAGI comme dépendant de litellm pour exécuter des boucles d\'agent sur différents fournisseurs de LLM ; PromptQuorum n\'a trouvé aucun réglage BabyAGI documenté pour orienter les packs vers un serveur local
+- BabyAGI 2o, un dépôt séparé, indique dans son README un paramètre `LITELLM_MODEL` et « any other models supported by litellm that support tool calling » (d\'autres modèles pris en charge par litellm avec appel d\'outils) ; son dernier push date du 19 octobre 2024
+- C\'est une lacune pour les lecteurs de ce site : contrairement aux harnais d\'appel d\'outils comme [Cline ou Continue.dev évalués pour un usage d\'agent local](/fr/power-local-llm/autonomous-local-agents-actually-work), seul le script BabyAGI archivé documente une voie vers un modèle auto-hébergé, 
+- Si l\'objectif est de faire tourner une boucle d\'agent autonome entièrement sur du matériel local, le script archivé est la seule version de BabyAGI dont le README documente une voie locale (llama.cpp), et c\'est un instantané de 2023 ; considérez BabyAGI surtout comme une référence historique et u
+- Installer le package : `pip install babyagi`. PyPI liste la version 0.1.4, mise en ligne le 11 octobre 2024.
+- Créer un script minimal qui lance le tableau de bord : `import babyagi`, puis `app = babyagi.create_app(\'/dashboard\')` et `app.run(host=\'0.0.0.0\', port=8080)`. Lier le serveur à 0.0.0.0 rend le tableau de bord accessible depuis d\'autres appareils du réseau ; 127.0.0.1 le garde sur votre propre 
+- Le README documente une clé API OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), et les packs de fonctions lus par PromptQuorum transmettent des noms de modèle OpenAI fixes à litellm (par exemple gpt-4o, gpt-4o-mini ; un plugin utilise gpt-3.5-turbo). PromptQuorum n\'a pas exécuté BabyAGI et n\'
+- Le pyproject.toml du projet indique Python 3.10 ou plus récent, en dessous de 3.12, avec Flask et quelques packages de support ; les métadonnées PyPI de la 0.1.4 indiquent Python 3.6 ou plus récent, les deux indications divergent donc (lu le 22 décembre 2026).
+- BabyAGI est-il sûr à exécuter ? Ce que montre le code source
+- **BabyAGI exécute du code de fonction stocké et PromptQuorum n\'a trouvé aucune connexion dans le code de son tableau de bord ; ne l\'exécutez donc que sur une machine ou dans un conteneur que vous pouvez jeter.** PromptQuorum a lu le code source du dépôt et son propre CODE_READINESS_ANALYSIS.md le 
+- Exécution de code : `functionz/core/execution.py` appelle `exec()` de Python sur le code stocké de chaque fonction et lance `pip install` pour les dépendances déclarées via un sous-processus
+- Secrets : le même fichier injecte chaque clé secrète stockée dans la portée de chaque fonction, et `db/models.py` écrit la clé de chiffrement dans un fichier `encryption_key.json` en clair
+- Accès : une recherche de auth, login, token et password dans les modules du tableau de bord et de l\'API n\'a donné aucun résultat, et l\'exemple du README lie le serveur à 0.0.0.0
+- Le [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) du dépôt, ajouté le 31 janvier 2026, conclut « NOT PRODUCTION READY » et note la sécurité 2/10, les tests 0/10 et l\'ensemble 3/10
+- Le README de BabyAGI 2o indique qu\'il installe des dépendances et exécute du code issu de la sortie du LLM, et recommande de l\'exécuter dans un environnement sûr
+- Ce sont des observations issues de la lecture du code source, pas un audit de sécurité.
+- Vous avez besoin d\'une voie vers Ollama ou LM Studio — aucun des README n\'en mentionne, et seul le script archivé documente llama.cpp
+- BabyAGI partage avec AutoGPT son origine virale de 2023, et son approche fonction-et-graphe invite à la comparaison avec des frameworks d\'orchestration plus récents. L\'activité de maintenance est la différence la plus nette. Les cellules de la colonne Maintenance indiquent la dernière release ou l
+- MIT (README ; pas de fichier LICENSE)
+- Dernier code : 11 oct. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archivé ; dernier push 29 avr. 2025
+- La base de code reconstruite ne documente qu\'une clé API OpenAI, et ses packs de fonctions transmettent des noms de modèle OpenAI fixes à litellm. Seul le script archivé de 2023 documente une voie locale, via llama.cpp, et PromptQuorum ne l\'a pas essayée.
+- Erreur 4 : cloner le mauvais dépôt pour le script original
+- Le README de babyagi_archive indique de cloner [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), qui contient désormais la reconstruction functionz. Clonez [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) pour obtenir la boucle de 2023.
+- BabyAGI est un projet open source d\'agent autonome créé par Yohei Nakajima. La version de 2023 était un script Python qui créait des tâches, les priorisait et les exécutait avec un LLM en boucle ; le dépôt GitHub actuel est une reconstruction de 2024 nommée functionz. PromptQuorum a lu les deux dép
+- « Baby AGI » est-il la même chose que BabyAGI ?
+- Oui. « Baby AGI » est une graphie courante de BabyAGI, le projet open source d\'agent autonome publié par Yohei Nakajima en 2023. Le nom évoque l\'AGI (intelligence artificielle générale), mais [l\'explication d\'IBM](https://www.ibm.com/think/topics/babyagi) indique que BabyAGI « is not an example 
+- Le README décrit le dépôt actuel comme un framework expérimental pour un agent autonome qui se construit lui-même. [L\'explication d\'IBM](https://www.ibm.com/think/topics/babyagi) qualifie BabyAGI de « educational sandbox » (plutôt un bac à sable pédagogique qu\'une application de production).
+- BabyAGI est-il une intelligence artificielle générale ?
+- Non. [L\'explication d\'IBM](https://www.ibm.com/think/topics/babyagi) indique que BabyAGI « is not an example of artificial general intelligence (AGI) » ; c\'est une boucle de gestion de tâches fondée sur des appels à un LLM.
+- Comment exécuter le script BabyAGI original ?
+- Cloner le dépôt babyagi_archive, installer requirements.txt, copier .env.example vers .env, définir OPENAI_API_KEY, OPENAI_API_MODEL et TABLE_NAME, puis lancer `python babyagi.py`, comme le décrit son README. PromptQuorum a lu ces étapes le 22 décembre 2026 et n\'a pas exécuté le script.
+- BabyAGI est-il sûr à exécuter ?
+- En lisant le code source le 22 décembre 2026, PromptQuorum a constaté que le code de fonction stocké est exécuté avec exec() et que le code du tableau de bord ne contient aucune connexion ; l\'analyse de maturité du dépôt note la sécurité 2/10. Ne l\'exécutez que dans un environnement jetable. Ce n\
+- Yohei Nakajima a créé BabyAGI et l\'a publié pour la première fois en 2023 ; le README le décrit comme travaillant seul, le soir et le week-end.
+- Le dépôt principal (basé sur functionz) n\'a reçu aucune modification de code depuis le 11 octobre 2024 ; son dernier commit, du 31 janvier 2026, a ajouté un fichier de documentation, il peut donc ne plus être maintenu d\'après la lecture de PromptQuorum du 22 décembre 2026. Le script original de bo
+- Le README du dépôt principal indique MIT, et son setup.py et ses métadonnées PyPI listent un classifieur MIT, mais PromptQuorum n\'y a trouvé aucun fichier LICENSE le 22 décembre 2026 et GitHub n\'affiche aucune licence pour lui. L\'archive, BabyAGI 2o et BabyAGI 3 affichent une licence MIT sur GitH
+- Seul le script archivé de 2023 documente une voie locale : son README indique qu\'il fonctionne avec Llama et ses variantes via llama.cpp. Le README du dépôt reconstruit ne documente qu\'une clé API OpenAI et ne mentionne pas Ollama. PromptQuorum a lu les deux README le 22 décembre 2026 et n\'a exéc
+- Des expériences ultérieures et distinctes de Yohei Nakajima. BabyAGI 2o explore un agent auto-constructeur minimal qui écrit et enregistre ses propres outils (dernier push le 19 octobre 2024) ; BabyAGI 3 (dépôt créé le 28 janvier 2026, dernier push le 7 mars 2026) est décrit comme un assistant auton
+- Le logiciel peut être téléchargé gratuitement selon les conditions de licence décrites ci-dessus, et PromptQuorum n\'a trouvé ni offre payante, ni produit hébergé, ni programme d\'affiliation sur les pages du projet qu\'elle a lues. L\'exécuter avec une clé API OpenAI entraîne des frais d\'utilisati
+- PromptQuorum a lu ${st.fr('babyagi')} étoiles GitHub sur le dépôt principal le 22 décembre 2026, ce qui reflète son influence en tant que l'un des tout premiers projets viraux d'agent autonome. Consultez directement le dépôt pour le nombre actuel, car le total d'étoiles évolue en continu.
+- Le README du projet indique qu\'il est maintenu par une seule personne « le soir et le week-end » et qu\'il n\'est « pas destiné à un usage en production » ; le CODE_READINESS_ANALYSIS.md du dépôt conclut « NOT PRODUCTION READY ».
+- Les deux sont apparus en 2023 comme de premiers projets viraux d\'agent autonome. PromptQuorum a lu la dernière release GitHub d\'AutoGPT datée du 21 décembre 2026 ; la conception originale de BabyAGI a été figée en 2024 et son dépôt actif s\'est tourné vers un framework de fonctions plus petit, mai
+- Le dépôt actuel basé sur functionz, son README et CODE_READINESS_ANALYSIS.md, lus le 22 décembre 2026.
+- L\'instantané figé de septembre 2024 du script original de boucle de tâches, avec son fichier LICENSE MIT ; lu le 22 décembre 2026.
+- Le dépôt du projet annexe BabyAGI 3 (créé le 28 janvier 2026) ; lu le 22 décembre 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o sur GitHub
+- Le dépôt du projet annexe BabyAGI 2o ; lu le 22 décembre 2026.
+- https://pypi.org/project/babyagi/
+- Historique des versions et métadonnées du package (0.1.4, mise en ligne le 11 octobre 2024) ; lu le 22 décembre 2026.
+- https://www.ibm.com/think/topics/babyagi
+- IBM : qu\'est-ce que BabyAGI ?
+- Explication sur la boucle de tâches, Pinecone et la reconstruction « BabyAGI 2 » (en anglais) ; lu le 22 décembre 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Page de documentation de LiteLLM sur BabyAGI ; lue le 22 décembre 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT sur GitHub
+- Fichiers de licence et dernière release (21 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI sur GitHub
+- Licence MIT et dernière release (19 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph sur GitHub
+- Licence MIT et dernière release (22 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow sur GitHub
+- Licence MIT et dernière release (15 décembre 2026) ; lu le 22 décembre 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT sur GitHub
+- Dépôt archivé, GPL-3.0, dernier push le 29 avril 2025 ; lu le 22 décembre 2026.
+- [Hermes Agent : agent IA auto-hébergé](/fr/power-local-llm/hermes-agent-review) — l\'avis de PromptQuorum sur un agent autonome auto-hébergé avec mémoire persistante et boucle de compétences, pour les lecteurs qui cherchent une alternative à l\'architecture historique de BabyAGI.
+- [Langflow : guide du constructeur visuel LangChain racheté par IBM](/fr/power-local-llm/langflow-visual-ai-orchestration-review) — un constructeur visuel d\'agents/RAG pour comparaison.
+- BabyAGIとは？概要・ライセンス・ローカルLLM
+- BabyAGIは2023年に「自律型AIエージェント」という言葉を広めたプロジェクトだ——自分でタスクリストを作り、それをこなし、結果から新しいタスクを生成する小さなPythonスクリプトだった。今日インストールできるプロジェクトは、もうそのスクリプトではない。開発者のYohei Nakajima氏は異なるアーキテクチャに作り替え、元のコードは別のアーカイブリポジトリに凍結保存されている。PromptQuorumは2026年12月22日にGitHubリポジトリ、PyPIのページ、プロジェクトのファイルを読み取ったが、BabyAGIは実行していない。
+- BabyAGIとは？PromptQuorumがGitHubリポジトリを読み取り：最終コード変更は2024年10月11日、READMEはMIT表記でLICENSEファイルなし、llama.cppはアーカイブのみ。
+- BabyAGIはYohei Nakajima氏による2023年の自律エージェントのオープンソースプロジェクトだ。最後のコード変更は2024年10月11日、READMEはMITと記載し、2023年のタスクループスクリプトは別のアーカイブにある。
+- BabyAGIのメインリポジトリ（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）は、functionzという関数管理フレームワークを中心とした2024年の作り替え版で、Yohei Nakajima氏が単独でメンテナンスしている。最後のコード変更は2024年10月11日で、2026年1月31日の最新プッシュはドキュメントファイルの追加のみのため、メンテナンスが止まっている可能性がある。BabyAGIを有名にした2023年のタスクループスクリプトは、別のbabyagi_archiveリポジト
+- 現在のメインリポジトリ：GitHubスター${st.ja('babyagi')}。READMEはMITと記載するが、PromptQuorumは2026年12月22日にリポジトリ内でLICENSEファイルを見つけられず、GitHubもライセンスを表示していない。2024年にfunctionzフレームワークへ作り替え
+- 元のバイラルスクリプト：2024年9月以降babyagi_archiveリポジトリで凍結。MITのLICENSEファイルあり、以後の開発なし
+- ローカルモデル：アーカイブされたスクリプトのREADMEにはllama.cpp（.env.exampleにLlama、Alpaca、Vicuna、GPT4Allの記載がある）の記載があり、作り替え後のリポジトリのREADMEにあるのはOpenAI APIキーのみ
+- PromptQuorumが読み取ったプロジェクトのページには、有料製品もアフィリエイトプログラムも見当たらなかった
+- リリース：PyPIは0.1.4（2024年10月11日アップロード）を掲載。リポジトリにGitHubリリースはなく、タグはv0.1.0（2023年4月23日付）のみ
+- セキュリティ：ソースコードは保存された関数コードにexec()を使い、PromptQuorumはダッシュボードのログインコードを見つけられず、リポジトリ自身の準備状況分析はセキュリティを2/10と評価している
+- BabyAGIはYohei Nakajima氏が2023年に開発したオープンソースの自律エージェントプロジェクトで、READMEはMITライセンスと記載している。バイラルとなった元のタスクループスクリプトはアーカイブリポジトリに凍結され、メインリポジトリはfunctionzという別のフレームワークを中心とした2024年の作り替え版だ。
+- 誰もが覚えているBabyAGI——自分でToDoリストを作ってこなすスクリプト——はアーカイブに残っているが、今日インストールするものではない。現在のリポジトリは、AIが登録して呼び出せる関数のための、より小さく単独でメンテナンスされるフレームワークで、READMEに記載があるのはOpenAI APIキーのみ。一方、アーカイブされたスクリプトにはローカルモデル向けのllama.cppの手順がある。
+- メインリポジトリのREADMEはMITと記載しているが、LICENSEファイルはない。アーカイブ、BabyAGI 2o、BabyAGI 3はGitHub上でMITライセンスと表示される
+- ローカルモデル：アーカイブされたスクリプトのREADMEだけがllama.cppという手順を記載している。メインリポジトリに記載があるのはOpenAI APIキーのみ
+- PromptQuorumが読み取ったプロジェクトのページには、商用製品も有料プランもアフィリエイトプログラムも見当たらなかった
+- セキュリティ：フレームワークは保存された関数コードをexec()で実行し、PromptQuorumはダッシュボードのコードにログインを見つけられなかった
+- 2026年1月31日以降更新なし——PromptQuorumが2026年12月22日にリポジトリを読み取った時点で325日前——で、その更新もドキュメントファイルの追加だけだった。最後のコード変更は2024年10月11日。メンテナンスが止まっている可能性があり、公開されたGitHubリリースはなく、READMEも実験的と述べている。頼る前にリポジトリを確認してほしい。
+- コミット「upgraded default model to 4o-mini」。同日にPyPIが0.1.4を掲載
+- [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)を追加（ドキュメントのみ）。コードを「NOT PRODUCTION READY」と評価
+- PromptQuorumは2026年12月22日にGitHubリポジトリ、PyPIのページ、プロジェクトのファイルを読み取った。PromptQuorumはBabyAGIをインストールも実行もしていない。
+- BabyAGI（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）は、自律型AIエージェントを構築するためのオープンソースのPythonベースのフレームワークだ。READMEはMITライセンスで公開されていると記載しているが、PromptQuorumは2026年12月22日にリポジトリ内でLICENSEファイルを見つけられなかった。現在の形はfunctionzを中心としている——メタデータ（依存関係、必要なAPIキー、説明）付きでPython関数を登録し、実行し、結果をローカルのWebダッシ
+- `pip install babyagi`でインストール可能（PyPIは0.1.4を掲載、アップロードは2024年10月11日。メタデータはPython 3.6以上、pyproject.tomlは3.10以上3.12未満と記載）
+- requirements.txtに記載の依存パッケージ：Flask、SQLAlchemy（2.0未満）、cryptography、scikit-learn、litellm、openai
+- 単一目的のループ：1回目のLLM呼び出しが目標に向けたタスクリストを生成し、2回目が優先度で並べ替え、3回目がOpenAI APIで先頭のタスクを実行し、結果はベクトルデータベースに保存されて以降のタスク生成から参照できた。パッケージではなく単体のスクリプトとして動いた。アーカイブのREADMEはデフォルトモデルをgpt-3.5-turboとし、ベクトルデータベースとしてChromaとWeaviateを挙げる。.env.exampleはローカルのChromaをデフォルトとし、WeaviateとPineconeを選択肢として載せている。[IBMの解説](https://www.ibm.com/t
+- 固定されたタスクループの代わりに、現在のbabyagiパッケージでは任意のPython関数を登録し、依存関係を追跡し、ダッシュボードまたはプログラム経由で実行できる。記述されたタスクに応じてLLMで新しい関数を書く「self-build」下書き機能を備えるが、READMEはこれらを実験的とし、生成されたコードは「改善が必要な場合がある」と警告している。IBMの解説はこの作り替えを「BabyAGI 2」と呼んでいる。
+- 元のBabyAGIスクリプトはどう動き、どう実行するのか？
+- **元のスクリプトは1つの終わりのないループを回す：リストの先頭のタスクを取り、LLMで実行し、結果を保存し、そこから新しいタスクを作ってリストを並べ替える。** PromptQuorumは2026年12月22日に、2024年9月のスナップショットである[babyagi_archiveリポジトリ](https://github.com/yoheinakajima/babyagi_archive)のREADMEを読み取った。以下はそれに沿っている。
+- ループ：先頭のタスクを取り出し、実行エージェント（デフォルトはOpenAI API）に渡し、結果を補強してベクトルデータベースに保存し、新しいタスクを作ってリストの優先順位を付け直す
+- モデル：READMEによれば「all OpenAI models, as well as Llama and its variations through Llama.cpp」（すべてのOpenAIモデルと、llama.cpp経由のLlamaおよびその派生）で動く。デフォルトモデルはgpt-3.5-turbo
+- 実行：[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)をクローンする（そのREADMEのクローンコマンドは、別のコードを持つ作り替え後のbabyagiリポジトリを指している）。requirements.txtをインストールし、.env.exampleを.envにコピーし、OPENAI_API_KEY、OPENAI_API_MODEL、TABLE_NAMEを設定して、`python babyagi.py`または`docker-compose up`で起動する
+- コスト：READMEは、スクリプトを継続的に実行するとAPI使用量が高くなる可能性があると警告している
+- PromptQuorumはこれらの手順をREADMEで読み取っただけで、スクリプトは実行していない。
+- **ローカルモデルへの手順を記載しているのはアーカイブされた2023年のスクリプトだけで、作り替え後のBabyAGIリポジトリに記載があるのはOpenAI APIキーのみだ。** PromptQuorumは2026年12月22日に両方のREADMEを読み取り、どちらのバージョンも実行していない。
+- アーカイブされたスクリプトのREADMEは、llama.cpp経由でLlamaとその派生で動くと述べている。セットアップにはllama-cppパッケージ、自分のモデルの重み、設定ファイルの`LLAMA_MODEL_PATH`と`LLM_MODEL=llama`（または`-l`オプション）が必要
+- 作り替え後のfunctionzリポジトリは`babyagi.add_key_wrapper(\'openai_api_key\', ...)`で認証情報を保存する。READMEにはOllama、LM Studio、その他のローカルサーバーへの言及がなく、同梱の関数パックは固定のモデル名（例：gpt-4o、gpt-4o-mini）をlitellmライブラリに渡している
+- [LiteLLMのドキュメント](https://docs.litellm.ai/docs/projects/babyagi)は、BabyAGIが複数のLLMプロバイダーにまたがってエージェントループを実行するためにlitellmに依存していると説明している。PromptQuorumは、パックをローカルサーバーに向けるBabyAGIの設定の記載を見つけられなかった
+- 別リポジトリのBabyAGI 2oは、READMEに`LITELLM_MODEL`設定と「any other models supported by litellm that support tool calling」（ツール呼び出しに対応するlitellm対応の他のモデル）を記載している。最後のプッシュは2024年10月19日
+- これは本サイトの読者にとっての空白だ：[ローカルエージェント用に評価したClineやContinue.dev](/ja/power-local-llm/autonomous-local-agents-actually-work)のようなツール呼び出しハーネスと違い、セルフホストモデルへの手順を記載しているのはアーカイブされたBabyAGIスクリプトだけで、PromptQuorumはそれを試していない
+- ローカルハードウェア上で自律エージェントループを完結させたいなら、READMEがローカルの手順（llama.cpp）を記載しているBabyAGIはアーカイブされたスクリプトだけで、それも2023年のスナップショットだ。BabyAGIは主に歴史的な参考資料と小さな関数フレームワークとして扱ってほしい。
+- パッケージをインストールする：`pip install babyagi`。PyPIはバージョン0.1.4（2024年10月11日アップロード）を掲載している。
+- ダッシュボードを起動する最小限のスクリプトを作成する：`import babyagi`のあと、`app = babyagi.create_app(\'/dashboard\')`と`app.run(host=\'0.0.0.0\', port=8080)`。0.0.0.0にバインドするとダッシュボードはネットワーク上の他の端末から到達できる。自分のマシンだけにとどめるなら127.0.0.1を使う。
+- BabyAGIを使うにはOpenAI APIキーが必要か？
+- READMEはOpenAI APIキー（`add_key_wrapper(\'openai_api_key\', ...)`）を記載しており、PromptQuorumが読み取った関数パックは固定のOpenAIモデル名（例：gpt-4o、gpt-4o-mini。1つのプラグインはgpt-3.5-turbo）をlitellmに渡している。PromptQuorumはBabyAGIを実行していないため、他のプロバイダーは試していない。
+- BabyAGIに必要なPythonのバージョンは？
+- プロジェクトのpyproject.tomlはPython 3.10以上3.12未満を指定し、Flaskといくつかの補助パッケージを挙げている。0.1.4のPyPIメタデータはPython 3.6以上と記載しており、両者は食い違っている（2026年12月22日に読み取り）。
+- BabyAGIは安全に実行できるか？ソースコードから分かること
+- **BabyAGIは保存された関数コードを実行し、PromptQuorumはそのダッシュボードのコードにログインを見つけられなかったため、使い捨てにできるマシンかコンテナでのみ実行したい。** PromptQuorumは2026年12月22日にリポジトリのソースコードとその自身のCODE_READINESS_ANALYSIS.mdを読み取った。ソフトウェアの実行や攻撃は行っていない。
+- コード実行：`functionz/core/execution.py`は各関数の保存コードにPythonの`exec()`を使い、宣言された依存関係のために子プロセスで`pip install`を実行する
+- シークレット：同じファイルが保存されたすべてのシークレットキーを各関数のスコープに注入し、`db/models.py`は暗号化キーを平文の`encryption_key.json`に書き込む
+- アクセス：ダッシュボードとAPIのモジュールでauth、login、token、passwordを検索したが一致はなく、READMEの例はサーバーを0.0.0.0にバインドしている
+- リポジトリ自身の[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)（2026年1月31日追加）は「NOT PRODUCTION READY」と結論づけ、セキュリティ2/10、テスト0/10、総合3/10と評価している
+- BabyAGI 2oのREADMEは、依存関係をインストールしLLMの出力に含まれるコードを実行すると述べ、安全な環境での実行を勧めている
+- これはソースコードを読んだうえでの所見であり、セキュリティ監査ではない。
+- OllamaやLM Studio経由の手順が必要な場合——どちらのREADMEにも記載がなく、llama.cppを記載しているのはアーカイブされたスクリプトだけ
+- BabyAGIはAutoGPTと2023年のバイラルな出自を共有しており、その関数とグラフのアプローチはより新しいオーケストレーションフレームワークとの比較を招く。メンテナンス活動が最も明確な違いだ。メンテナンス列の各セルは、PromptQuorumが2026年12月22日にGitHubで読み取った最新リリースまたは最後のコード変更を示す。
+- MIT（README記載、LICENSEファイルなし）
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- アーカイブ済み、最終プッシュ 2025年4月29日
+- BabyAGIを有名にしたタスク作成・優先順位付け・実行ループは、babyagi_archiveリポジトリに凍結されたスナップショットとしてのみ保存されている。アクティブなbabyagiリポジトリは、2024年以降、関数登録に基づく別のプロジェクトになっている。PromptQuorumが2026年12月22日に読み取った日本語の解説（[WEEL](https://weel.co.jp/media/tech/babyagi-autogpt-comparison/)や[Kanaries](https://docs.kanaries.net/ja/articles/babyagi-chatgpt)な
+- 作り替え後のコードベースが記載しているのはOpenAI APIキーのみで、その関数パックは固定のOpenAIモデル名をlitellmに渡している。ローカルの手順をllama.cpp経由で記載しているのはアーカイブされた2023年のスクリプトだけで、PromptQuorumはそれを試していない。
+- 誤解4：元のスクリプトのために誤ったリポジトリをクローンする
+- babyagi_archiveのREADMEは[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)をクローンするよう案内しているが、そこには今はfunctionzの作り替え版がある。2023年のループが欲しい場合は[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)をクローンする。
+- BabyAGIはYohei Nakajima氏による自律エージェントのオープンソースプロジェクトだ。2023年版はタスクを作成し、優先順位を付け、LLMで実行するループを回すPythonスクリプトだった。現在GitHubにあるリポジトリはfunctionzという2024年の作り替え版だ。PromptQuorumは2026年12月22日に両方のリポジトリを読み取った。
+- はい。「Baby AGI」はBabyAGIの一般的な表記で、Yohei Nakajima氏が2023年に公開したオープンソースの自律エージェントプロジェクトを指す。名前はAGI（汎用人工知能）にちなむが、[IBMの解説](https://www.ibm.com/think/topics/babyagi)は、BabyAGIは「is not an example of artificial general intelligence (AGI)」と述べている。
+- READMEは現在のリポジトリを、自己構築型の自律エージェントのための実験的フレームワークと説明している。[IBMの解説](https://www.ibm.com/think/topics/babyagi)はBabyAGIを「educational sandbox」（本番向けアプリケーションというより学習用のサンドボックス）と呼んでいる。
+- いいえ。[IBMの解説](https://www.ibm.com/think/topics/babyagi)は、BabyAGIは「is not an example of artificial general intelligence (AGI)」と述べている。LLM呼び出しに基づくタスク管理のループだ。
+- babyagi_archiveリポジトリをクローンし、requirements.txtをインストールし、.env.exampleを.envにコピーし、OPENAI_API_KEY、OPENAI_API_MODEL、TABLE_NAMEを設定して、READMEのとおり`python babyagi.py`を実行する。PromptQuorumは2026年12月22日にこれらの手順を読み取っただけで、スクリプトは実行していない。
+- PromptQuorumが2026年12月22日にソースコードを読み取ったところ、保存された関数コードはexec()で実行され、ダッシュボードのコードにログインは見当たらなかった。リポジトリ自身の準備状況分析はセキュリティを2/10と評価している。使い捨ての環境でのみ実行してほしい。これはセキュリティ監査ではない。
+- Yohei Nakajima氏がBabyAGIを作り、2023年に初めて公開した。READMEは、同氏が夜間と週末に単独で取り組んでいると述べている。
+- メインリポジトリ（functionzベース）は2024年10月11日以降コードの変更がなく、2026年1月31日の最新コミットはドキュメントファイルの追加だった。PromptQuorumが2026年12月22日に読み取った限り、メンテナンスが止まっている可能性がある。2023年の元のタスクループスクリプトは凍結されており、2024年9月にbabyagi_archiveリポジトリへ移されて以降更新されていない。
+- メインリポジトリのREADMEはMITと記載し、setup.pyとPyPIのメタデータもMITのclassifierを挙げているが、PromptQuorumは2026年12月22日にLICENSEファイルを見つけられず、GitHubもライセンスを表示していない。アーカイブ、BabyAGI 2o、BabyAGI 3はGitHub上でMITライセンスと表示される。
+- ローカルの手順を記載しているのはアーカイブされた2023年のスクリプトだけで、そのREADMEはllama.cpp経由でLlamaとその派生で動くと述べている。作り替え後のリポジトリのREADMEに記載があるのはOpenAI APIキーのみで、Ollamaには触れていない。PromptQuorumは2026年12月22日に両方のREADMEを読み取り、どちらも実行していない。
+- Yohei Nakajima氏による後続の別個の実験。BabyAGI 2oは自分のツールを書いて登録する最小限の自己構築エージェントを探る（最後のプッシュは2024年10月19日）。BabyAGI 3（リポジトリ作成2026年1月28日、最後のプッシュ2026年3月7日）は、スケジューリング、シークレット管理、グラフベースのメモリを備えた最小限の自律アシスタントとされる。どちらもメインのbabyagiプロジェクトとは別のリポジトリだ。
+- 上記のライセンス条件の下で無料でダウンロードでき、PromptQuorumが読み取ったプロジェクトのページには有料プラン、ホスト型製品、アフィリエイトプログラムは見当たらなかった。OpenAI APIキーで動かせばOpenAIの利用料金が発生し、アーカイブのREADMEもAPI使用量が高くなる可能性を警告している。
+- PromptQuorumは2026年12月22日にメインリポジトリのGitHubスター${st.ja('babyagi')}を読み取った。これは最初期のバイラルな自律エージェントプロジェクトの一つとしての影響力を反映している。スター数は常に変動するため、最新の数はリポジトリで直接確認してほしい。
+- プロジェクト自身のREADMEは、1人が「夜間と週末に」メンテナンスしており「not meant for production use」（本番利用を想定していない）と述べている。リポジトリ自身のCODE_READINESS_ANALYSIS.mdも「NOT PRODUCTION READY」と結論づけている。
+- どちらも2023年に初期のバイラルな自律エージェントプロジェクトとして登場した。PromptQuorumはAutoGPTの最新のGitHubリリースが2026年12月21日付であることを読み取った。BabyAGIの元の設計は2024年に凍結され、現行リポジトリはより小さく単独でメンテナンスされる関数フレームワークに移り、最後のコード変更は2024年10月11日だ。
+- GitHubのyoheinakajima/babyagi
+- 現在のfunctionzベースのリポジトリ、そのREADMEとCODE_READINESS_ANALYSIS.md。2026年12月22日に読み取り。
+- GitHubのyoheinakajima/babyagi_archive
+- 2024年9月時点の元のタスクループスクリプトの凍結スナップショット。MITのLICENSEファイルあり。2026年12月22日に読み取り。
+- GitHubのyoheinakajima/babyagi3
+- 副プロジェクトBabyAGI 3のリポジトリ（2026年1月28日作成）。2026年12月22日に読み取り。
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHubのyoheinakajima/babyagi-2o
+- 副プロジェクトBabyAGI 2oのリポジトリ。2026年12月22日に読み取り。
+- https://pypi.org/project/babyagi/
+- リリース履歴とパッケージのメタデータ（0.1.4、2024年10月11日アップロード）。2026年12月22日に読み取り。
+- https://www.ibm.com/think/topics/babyagi
+- タスクループ、Pinecone、「BabyAGI 2」への作り替えの解説（英語）。2026年12月22日に読み取り。
+- https://docs.litellm.ai/docs/projects/babyagi
+- BabyAGIに関するLiteLLMのドキュメントページ。2026年12月22日に読み取り。
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHubのSignificant-Gravitas/AutoGPT
+- ライセンスファイルと最新リリース（2026年12月21日）。2026年12月22日に読み取り。
+- https://github.com/crewAIInc/crewAI
+- MITライセンスと最新リリース（2026年12月19日）。2026年12月22日に読み取り。
+- https://github.com/langchain-ai/langgraph
+- GitHubのlangchain-ai/langgraph
+- MITライセンスと最新リリース（2026年12月22日）。2026年12月22日に読み取り。
+- https://github.com/langflow-ai/langflow
+- GitHubのlangflow-ai/langflow
+- MITライセンスと最新リリース（2026年12月15日）。2026年12月22日に読み取り。
+- https://github.com/reworkd/AgentGPT
+- アーカイブ済みリポジトリ、GPL-3.0、最終プッシュ2025年4月29日。2026年12月22日に読み取り。
+- [Hermes Agentレビュー：セルフホスト型AIエージェント](/ja/power-local-llm/hermes-agent-review) — 永続メモリとスキルループを備えたセルフホスト型の自律エージェントについてのPromptQuorumのレビュー。BabyAGIの歴史的なアーキテクチャに代わるものを探す読者向け。
+- [Langflow：LangChain可視化ビルダー（MITライセンス・IBM傘下）](/ja/power-local-llm/langflow-visual-ai-orchestration-review) — 比較対象となるビジュアルエージェント/RAGビルダー。
+- BabyAGI是什么？评测、许可证与本地模型支持情况
+- BabyAGI在2023年让"自主AI智能体"成为主流词汇——一个能自己创建待办列表、逐项完成、并根据结果生成新任务的小型Python脚本。今天你能安装的项目已经不是当年那个脚本了。开发者Yohei Nakajima将其重构为完全不同的架构，原始代码则被冻结在一个独立的存档仓库中。PromptQuorum于2026年12月22日读取了GitHub仓库、PyPI页面和项目文件，并未运行BabyAGI。
+- BabyAGI是什么？PromptQuorum读取了其GitHub仓库：最后一次代码变更为2024年10月11日，README称MIT但无LICENSE文件，仅归档版提及llama.cpp。
+- BabyAGI是Yohei Nakajima于2023年发起的开源自主智能体项目。最后一次代码变更在2024年10月11日，README称采用MIT，2023年的任务循环脚本位于独立的存档仓库中。
+- BabyAGI的主仓库（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）是2024年围绕名为functionz的函数管理框架重建的版本，由Yohei Nakajima一人维护。最后一次代码变更在2024年10月11日；2026年1月31日的最近一次推送只新增了一份文档文件，因此项目可能已无人维护。2023年的原始任务循环脚本冻结在独立的babyagi_archive仓库中。存档版的README记载了通过llama.cpp使用本地模型的方法；重建后仓库的README只记载了OpenAI AP
+- 当前主仓库：GitHub星标${st.zh('babyagi')}；README称采用MIT，但PromptQuorum于2026年12月22日在仓库中未找到LICENSE文件，GitHub也未显示许可证；2024年围绕functionz框架重建
+- 原始爆红脚本：自2024年9月起冻结在babyagi_archive仓库中，该仓库带有MIT的LICENSE文件，不再开发
+- 本地模型：存档脚本的README记载了llama.cpp（其.env.example列出了Llama、Alpaca、Vicuna、GPT4All）；重建后仓库的README只记载OpenAI API密钥
+- PromptQuorum在读取的项目页面上未找到付费产品或联盟营销计划
+- 版本：PyPI列出0.1.4（2024年10月11日上传）；仓库没有GitHub正式版本，只有一个标签v0.1.0，日期为2023年4月23日
+- 安全：源代码对存储的函数代码调用exec()，PromptQuorum未找到仪表盘的登录代码，仓库自带的就绪度分析将安全性评为2/10
+- BabyAGI是Yohei Nakajima于2023年创建的开源自主智能体项目，其README称采用MIT许可证；爆红的原始任务循环脚本冻结在存档仓库中，主仓库是2024年围绕另一个名为functionz的框架重建的版本。
+- 大家记得的那个BabyAGI——自己列待办清单并逐项完成的脚本——仍保存在存档中，但并不是今天要安装的东西。当前仓库是一个规模更小、由个人维护的框架，用于AI可注册并调用的函数；其README只记载OpenAI API密钥，而存档脚本记载了通过llama.cpp使用本地模型的方法。
+- 主仓库的README称采用MIT，但仓库没有LICENSE文件；存档、BabyAGI 2o和BabyAGI 3在GitHub上显示MIT许可证
+- 本地模型：只有存档脚本的README记载了一条路径（llama.cpp）；主仓库只记载OpenAI API密钥
+- PromptQuorum在读取的项目页面上未找到商业产品、付费套餐或联盟营销计划
+- 安全：框架用exec()执行存储的函数代码，PromptQuorum在仪表盘代码中未找到登录功能
+- 自2026年1月31日以来没有更新——即PromptQuorum于2026年12月22日读取仓库的325天前——而且那次更新只新增了一份文档文件；最后一次代码变更在2024年10月11日。项目可能已无人维护，没有发布GitHub正式版本，README也称其为实验性项目。依赖前请先查看该仓库。
+- 提交“upgraded default model to 4o-mini”；PyPI同日列出0.1.4
+- 新增[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)，仅为文档；其将代码评为“NOT PRODUCTION READY”
+- PromptQuorum于2026年12月22日读取了GitHub仓库、PyPI页面和项目文件。PromptQuorum没有安装或运行BabyAGI。
+- BabyAGI（[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)）是一个用于构建自主AI智能体的开源Python框架。其README称以MIT许可证发布，但PromptQuorum于2026年12月22日在仓库中未找到LICENSE文件。其当前形态围绕functionz展开——一个用于注册带元数据（依赖关系、所需API密钥、描述）的Python函数、执行它们并通过本地Web仪表盘记录结果的系统。
+- 可通过`pip install babyagi`安装（PyPI列出0.1.4，2024年10月11日上传；其元数据写Python 3.6或更高，而pyproject.toml写3.10或更高、低于3.12）
+- requirements.txt列出的依赖：Flask、SQLAlchemy（低于2.0）、cryptography、scikit-learn、litellm和openai
+- 一个单一目标的循环：一次LLM调用围绕某个目标生成任务列表，另一次调用按优先级重新排序，第三次通过OpenAI API执行最优先任务，结果被存入向量数据库，以便未来生成任务时可以参考过往结果。它以独立脚本而非软件包的形式运行。存档版README将gpt-3.5-turbo列为默认模型，并提到Chroma和Weaviate两种向量数据库；其.env.example默认使用本地Chroma存储，并将Weaviate和Pinecone列为可选项。[IBM的解读](https://www.ibm.com/think/topics/babyagi)称Pinecone是标准实现常用的向量数据库。
+- 当前的babyagi软件包不再是固定的任务循环，而是允许注册任意Python函数、跟踪其依赖关系，并通过仪表盘或编程方式运行它们。它附带利用LLM为描述的任务编写新函数的"自构建"草案功能，但README将其标注为实验性，并警告生成的代码"可能需要改进"。IBM的解读将这次重建称为“BabyAGI 2”。
+- **原始脚本运行一个无限循环：从列表中取出第一个任务，用LLM执行，保存结果，据此创建新任务并重新排序列表。** PromptQuorum于2026年12月22日读取了[babyagi_archive仓库](https://github.com/yoheinakajima/babyagi_archive)（2024年9月的快照）的README；以下内容依据该README。
+- 循环：取出第一个任务，交给执行智能体（默认使用OpenAI API），丰富结果并存入向量数据库，然后创建新任务并重新排定优先级
+- 模型：README称它可用于“all OpenAI models, as well as Llama and its variations through Llama.cpp”（所有OpenAI模型，以及通过llama.cpp使用的Llama及其变体）；默认模型为gpt-3.5-turbo
+- 运行：克隆[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)（其README中的克隆命令指向代码不同的重建版babyagi仓库），安装requirements.txt，将.env.example复制为.env，设置OPENAI_API_KEY、OPENAI_API_MODEL和TABLE_NAME，然后运行`python babyagi.py`或`docker-compose up`
+- 成本：README警告，持续运行该脚本可能导致较高的API用量
+- PromptQuorum只是在README中读取了这些步骤，并未运行该脚本。
+- **只有已存档的2023年脚本记载了通往本地模型的路径；重建后的BabyAGI仓库只记载了OpenAI API密钥。** PromptQuorum于2026年12月22日读取了两份README，并未运行任一版本。
+- 存档脚本的README称它可通过llama.cpp配合Llama及其变体使用；设置需要llama-cpp软件包、你自己的模型权重，以及设置文件中的`LLAMA_MODEL_PATH`和`LLM_MODEL=llama`（或`-l`参数）
+- 重建后的functionz仓库通过`babyagi.add_key_wrapper(\'openai_api_key\', ...)`存储凭据；其README没有提到Ollama、LM Studio或其他本地服务器，随附的函数包把固定的模型名称（例如gpt-4o、gpt-4o-mini）传给litellm库
+- [LiteLLM的文档](https://docs.litellm.ai/docs/projects/babyagi)称BabyAGI依赖litellm在多个LLM提供商之间运行智能体循环；PromptQuorum未找到可将这些函数包指向本地服务器的BabyAGI设置说明
+- 独立仓库BabyAGI 2o的README列出了`LITELLM_MODEL`设置和“any other models supported by litellm that support tool calling”（litellm支持的其他支持工具调用的模型）；其最后一次推送在2024年10月19日
+- 对本站读者而言，这是一个空白：与[评测过用于本地智能体的Cline或Continue.dev](/zh/power-local-llm/autonomous-local-agents-actually-work)等工具调用框架不同，只有已存档的BabyAGI脚本记载了通往自托管模型的路径，而PromptQuorum没有试过它
+- 如果目标是让自主智能体循环完全运行在本地硬件上，已存档的脚本是README中唯一记载了本地路径（llama.cpp）的BabyAGI版本，而且它只是2023年的快照；应主要把BabyAGI当作历史参考和一个小型函数框架。
+- 安装软件包：`pip install babyagi`。PyPI列出的版本为0.1.4，2024年10月11日上传。
+- 编写一个启动仪表盘的最小脚本：先`import babyagi`，再`app = babyagi.create_app(\'/dashboard\')`，最后`app.run(host=\'0.0.0.0\', port=8080)`。绑定到0.0.0.0会让网络中的其他设备也能访问仪表盘；使用127.0.0.1则只在你自己的机器上可访问。
+- README记载了OpenAI API密钥（`add_key_wrapper(\'openai_api_key\', ...)`），PromptQuorum读取的函数包把固定的OpenAI模型名称传给litellm（例如gpt-4o、gpt-4o-mini；一个插件用gpt-3.5-turbo）。PromptQuorum没有运行BabyAGI，因此没有试过其他提供商。
+- 项目的pyproject.toml指定Python 3.10或更高版本、低于3.12，并配合Flask和一小组支持性软件包；0.1.4的PyPI元数据写的是Python 3.6或更高，二者并不一致（2026年12月22日读取）。
+- **BabyAGI会执行存储的函数代码，PromptQuorum在其仪表盘代码中未找到登录功能，因此只应在可随时丢弃的机器或容器中运行。** PromptQuorum于2026年12月22日读取了仓库的源代码及其自带的CODE_READINESS_ANALYSIS.md；没有运行或攻击该软件。
+- 代码执行：`functionz/core/execution.py`对每个函数存储的代码调用Python的`exec()`，并通过子进程为声明的依赖运行`pip install`
+- 密钥：同一文件把所有存储的密钥注入每个函数的作用域，`db/models.py`把加密密钥以明文写入`encryption_key.json`
+- 访问：在仪表盘和API模块中搜索auth、login、token和password没有任何匹配，README示例把服务器绑定到0.0.0.0
+- 仓库自带的[CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)（2026年1月31日新增）结论为“NOT PRODUCTION READY”，并将安全性评为2/10、测试0/10、总体3/10
+- BabyAGI 2o的README称它会安装依赖并执行LLM输出的代码，并建议在安全环境中运行
+- 你需要通往Ollama或LM Studio的路径——两份README都没有提及，只有已存档的脚本记载了llama.cpp
+- BabyAGI与AutoGPT共享2023年爆红的起源，其函数与图谱的思路也促使人们将它与更新的编排框架进行比较。维护活跃度是最鲜明的区别。维护状态列显示PromptQuorum于2026年12月22日在GitHub上读取到的最新版本发布或最后一次代码变更。
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- 重建后的代码库只记载了OpenAI API密钥，其函数包把固定的OpenAI模型名称传给litellm。只有已存档的2023年脚本通过llama.cpp记载了本地路径，而PromptQuorum没有试过它。
+- babyagi_archive的README让读者克隆[github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)，但那里现在是functionz重建版。要获得2023年的循环，请克隆[babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)。
+- BabyAGI是Yohei Nakajima创建的开源自主智能体项目。2023年版是一个Python脚本，用LLM循环地创建任务、排序并执行；如今GitHub上的仓库是2024年重建的functionz版本。PromptQuorum于2026年12月22日读取了这两个仓库。
+- 是的。“Baby AGI”是BabyAGI的常见写法，指Yohei Nakajima于2023年发布的开源自主智能体项目。名称借用了AGI（通用人工智能）一词，但[IBM的解读](https://www.ibm.com/think/topics/babyagi)指出BabyAGI“is not an example of artificial general intelligence (AGI)”。
+- README把当前仓库描述为用于自构建自主智能体的实验性框架。[IBM的解读](https://www.ibm.com/think/topics/babyagi)称BabyAGI“educational sandbox”（更像是教学沙盒，而非生产级应用）。
+- 不是。[IBM的解读](https://www.ibm.com/think/topics/babyagi)指出BabyAGI“is not an example of artificial general intelligence (AGI)”；它是建立在LLM调用之上的任务管理循环。
+- 克隆babyagi_archive仓库，安装requirements.txt，把.env.example复制为.env，设置OPENAI_API_KEY、OPENAI_API_MODEL和TABLE_NAME，然后按README所述运行`python babyagi.py`。PromptQuorum于2026年12月22日读取了这些步骤，并未运行该脚本。
+- PromptQuorum于2026年12月22日读取源代码后发现，存储的函数代码用exec()执行，仪表盘代码中没有登录功能；仓库自带的就绪度分析将安全性评为2/10。请只在可丢弃的环境中运行。这不是安全审计。
+- Yohei Nakajima创建了BabyAGI，并于2023年首次发布；README称他是在夜间和周末独自推进该项目。
+- 主仓库（基于functionz）自2024年10月11日起没有代码变更；其最近一次提交在2026年1月31日，只新增了一份文档文件，因此按PromptQuorum于2026年12月22日的读取，它可能已无人维护。2023年的原始任务循环脚本已冻结，自2024年9月移至babyagi_archive仓库后未再更新。
+- 主仓库的README称采用MIT，setup.py和PyPI元数据也列出MIT分类，但PromptQuorum于2026年12月22日在其中未找到LICENSE文件，GitHub也未显示其许可证。存档、BabyAGI 2o和BabyAGI 3在GitHub上显示MIT许可证。
+- 只有已存档的2023年脚本记载了本地路径：其README称它可通过llama.cpp配合Llama及其变体使用。重建后仓库的README只记载OpenAI API密钥，没有提到Ollama。PromptQuorum于2026年12月22日读取了两份README，并未运行任一版本。
+- Yohei Nakajima后续的独立实验。BabyAGI 2o探索一个会编写并注册自己工具的最小化自构建智能体（最后一次推送在2024年10月19日）；BabyAGI 3（仓库创建于2026年1月28日，最后一次推送在2026年3月7日）被描述为带有调度、密钥管理和图式记忆的最小化自主助手。二者都是独立于babyagi主项目的仓库。
+- 软件可按上述许可条款免费下载，PromptQuorum在读取的项目页面上未找到付费套餐、托管产品或联盟营销计划。使用OpenAI API密钥运行会产生OpenAI的使用费用，存档版README也警告API用量可能较高。
+- PromptQuorum于2026年12月22日读取到主仓库有${st.zh('babyagi')}个GitHub星标，这反映了它作为最早爆红的自主智能体项目之一的影响力。星标数持续变化，请直接查看仓库获取当前数字。
+- 项目自己的README称它由一个人“在夜间和周末”维护，“并非用于生产环境”；仓库自带的CODE_READINESS_ANALYSIS.md得出的结论是“NOT PRODUCTION READY”。
+- 两者都在2023年作为早期爆红的自主智能体项目出现。PromptQuorum读取到AutoGPT最新的GitHub版本发布日期为2026年12月21日；BabyAGI的原始设计在2024年被冻结，其活跃仓库转向规模更小、由个人维护的函数框架，最后一次代码变更在2024年10月11日。
+- GitHub上的yoheinakajima/babyagi
+- 当前基于functionz的仓库、其README和CODE_READINESS_ANALYSIS.md，2026年12月22日读取。
+- GitHub上的yoheinakajima/babyagi_archive
+- 原始任务循环脚本2024年9月的冻结快照，带MIT的LICENSE文件；2026年12月22日读取。
+- GitHub上的yoheinakajima/babyagi3
+- 子项目BabyAGI 3的仓库（创建于2026年1月28日）；2026年12月22日读取。
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHub上的yoheinakajima/babyagi-2o
+- 子项目BabyAGI 2o的仓库；2026年12月22日读取。
+- https://pypi.org/project/babyagi/
+- 版本历史和软件包元数据（0.1.4，2024年10月11日上传）；2026年12月22日读取。
+- https://www.ibm.com/think/topics/babyagi
+- 关于任务循环、Pinecone和“BabyAGI 2”重建的解读（英文）；2026年12月22日读取。
+- https://docs.litellm.ai/docs/projects/babyagi
+- LiteLLM关于BabyAGI的文档页面；2026年12月22日读取。
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHub上的Significant-Gravitas/AutoGPT
+- 许可证文件和最新版本发布（2026年12月21日）；2026年12月22日读取。
+- https://github.com/crewAIInc/crewAI
+- MIT许可证和最新版本发布（2026年12月19日）；2026年12月22日读取。
+- https://github.com/langchain-ai/langgraph
+- GitHub上的langchain-ai/langgraph
+- MIT许可证和最新版本发布（2026年12月22日）；2026年12月22日读取。
+- https://github.com/langflow-ai/langflow
+- GitHub上的langflow-ai/langflow
+- MIT许可证和最新版本发布（2026年12月15日）；2026年12月22日读取。
+- https://github.com/reworkd/AgentGPT
+- 已存档的仓库，GPL-3.0，最后一次推送在2025年4月29日；2026年12月22日读取。
+- [Hermes Agent评测：自托管AI代理](/zh/power-local-llm/hermes-agent-review) — PromptQuorum对一个带持久记忆和技能循环的自托管自主智能体的评测，适合想要替代BabyAGI历史架构的读者。
+- [Langflow：MIT许可开源可视化LangChain/RAG构建工具（IBM旗下）](/zh/power-local-llm/langflow-visual-ai-orchestration-review) — 供对比参考的可视化智能体/RAG构建工具。
+- ¿Qué es BabyAGI? Reseña, licencia y uso con LLM locales
+- BabyAGI popularizó la expresión "agente de IA autónomo" en 2023 — un pequeño script en Python que creaba su propia lista de tareas, la ejecutaba y generaba nuevas tareas a partir de los resultados. El proyecto que se instala hoy ya no es ese script. Su creador, Yohei Nakajima, lo reconstruyó con una
+- ¿Qué es BabyAGI? PromptQuorum leyó su GitHub: último código el 11 oct. 2024, MIT según el README (sin archivo LICENSE), llama.cpp solo en el archivo.
+- BabyAGI es el proyecto de agente autónomo de código abierto de Yohei Nakajima (2023). Su último cambio de código es del 11 de octubre de 2024, el README indica MIT y el script de bucle de tareas de 2023 está en un archivo aparte.
+- El repositorio principal de BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) es una reconstrucción de 2024 en torno a un framework de gestión de funciones llamado functionz, mantenida por una sola persona, Yohei Nakajima. Su último cambio de código es del 11 de 
+- Repositorio principal actual: ${st.es('babyagi')} estrellas en GitHub; el README indica MIT, pero PromptQuorum no encontró ningún archivo LICENSE en el repositorio el 22 de diciembre de 2026 y GitHub no muestra licencia; reconstruido en 2024 en torno al framework functionz
+- Script viral original: congelado desde septiembre de 2024 en el repositorio babyagi_archive, que tiene un archivo LICENSE MIT; sin más desarrollo
+- Modelos locales: el README del script archivado documenta llama.cpp (su .env.example menciona Llama, Alpaca, Vicuna y GPT4All); el del repositorio reconstruido solo documenta una clave de API de OpenAI
+- PromptQuorum no encontró ningún producto de pago ni programa de afiliados en las páginas del proyecto que leyó
+- Versiones: PyPI lista 0.1.4 (subida el 11 de octubre de 2024); el repositorio no tiene releases en GitHub y solo una etiqueta, v0.1.0, del 23 de abril de 2023
+- Seguridad: el código fuente llama a exec() sobre el código de función almacenado, PromptQuorum no encontró código de inicio de sesión para el panel, y el análisis de madurez del propio repositorio puntúa la seguridad con 2/10
+- BabyAGI es un proyecto de agente autónomo de código abierto creado por Yohei Nakajima en 2023; su README indica la licencia MIT, el script viral original de bucle de tareas está congelado en un repositorio de archivo y el repositorio principal es una reconstrucción de 2024 en torno a otro framework 
+- El BabyAGI que todos recuerdan — un script que hacía su propia lista de tareas y la completaba — sigue existiendo en un archivo, pero no es lo que se instala hoy. El repositorio actual es un framework más pequeño, mantenido por una sola persona, para funciones que una IA puede registrar y llamar; su
+- MIT según el README del repositorio principal, que no tiene archivo LICENSE; el archivo, BabyAGI 2o y BabyAGI 3 muestran licencia MIT en GitHub
+- Modelos locales: solo el README del script archivado documenta una ruta (llama.cpp); el repositorio principal solo documenta una clave de API de OpenAI
+- PromptQuorum no encontró ningún producto comercial, plan de pago ni programa de afiliados en las páginas del proyecto que leyó
+- Seguridad: el framework ejecuta el código de función almacenado con exec(), y PromptQuorum no encontró ningún inicio de sesión en el código del panel
+- Sin actualizaciones desde el 31 de enero de 2026 — 325 días antes de que PromptQuorum leyera el repositorio el 22 de diciembre de 2026 — y esa actualización solo añadió un archivo de documentación; el último cambio de código es del 11 de octubre de 2024. El proyecto podría estar sin mantenimiento, n
+- Ese script original ya no es la base de código activa. Su propio README lo indica sin rodeos: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." El repositorio en [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contiene hoy 
+- Commit "upgraded default model to 4o-mini"; PyPI lista 0.1.4 el mismo día
+- Añade [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), solo documentación; califica el código como "NOT PRODUCTION READY"
+- PromptQuorum leyó los repositorios de GitHub, la página de PyPI y los archivos del proyecto el 22 de diciembre de 2026. PromptQuorum no instaló ni ejecutó BabyAGI.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) es un framework de código abierto en Python para construir agentes de IA autónomos. Su README indica que se publica bajo la licencia MIT, pero PromptQuorum no encontró ningún archivo LICENSE en el repositorio el 2
+- Instalable mediante `pip install babyagi` (PyPI lista 0.1.4, subida el 11 de octubre de 2024; sus metadatos indican Python 3.6 o superior, mientras que pyproject.toml indica 3.10 o superior, por debajo de 3.12)
+- Dependencias listadas en requirements.txt: Flask, SQLAlchemy (por debajo de 2.0), cryptography, scikit-learn, litellm y openai
+- Un bucle de un solo objetivo: una llamada al LLM generaba una lista de tareas hacia una meta, otra las reordenaba por prioridad, una tercera ejecutaba la tarea principal mediante la API de OpenAI, y el resultado se guardaba en una base de datos vectorial para que la generación de tareas posterior pu
+- En lugar de un bucle de tareas fijo, el paquete babyagi actual permite registrar funciones de Python arbitrarias, rastrear sus dependencias y ejecutarlas desde un panel o de forma programática. Incluye funciones en borrador "self-build" que usan un LLM para escribir nuevas funciones para una tarea d
+- ¿Cómo funciona el script original de BabyAGI y cómo se ejecuta?
+- **El script original ejecuta un bucle sin fin: toma la primera tarea de una lista, la ejecuta con un LLM, guarda el resultado, crea tareas nuevas a partir de él y reordena la lista.** PromptQuorum leyó el README del [repositorio babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), una
+- Bucle: tomar la primera tarea, enviarla a un agente de ejecución (API de OpenAI por defecto), enriquecer y guardar el resultado en una base de datos vectorial, y luego crear tareas nuevas y repriorizar la lista
+- Modelos: el README indica que funciona con "all OpenAI models, as well as Llama and its variations through Llama.cpp" (todos los modelos de OpenAI, además de Llama y sus variantes mediante llama.cpp); el modelo predeterminado es gpt-3.5-turbo
+- Ejecución: clonar [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (el comando de clonación de su README apunta al repositorio babyagi reconstruido, que contiene otro código), instalar requirements.txt, copiar .env.example a .env, definir OPENAI_API_KEY, OPENAI_API_MODEL y TABLE_N
+- Coste: el README advierte de que ejecutar el script de forma continua puede generar un uso elevado de la API
+- PromptQuorum leyó estos pasos en el README y no ejecutó el script.
+- **Solo el script archivado de 2023 documenta una ruta hacia modelos locales; el repositorio reconstruido de BabyAGI solo documenta una clave de API de OpenAI.** PromptQuorum leyó ambos README el 22 de diciembre de 2026 y no ejecutó ninguna de las dos versiones.
+- El README del script archivado indica que funciona con Llama y sus variantes mediante llama.cpp; su configuración requiere el paquete llama-cpp, sus propios pesos de modelo, `LLAMA_MODEL_PATH` y `LLM_MODEL=llama` (o la opción `-l`) en el archivo de ajustes
+- El repositorio reconstruido basado en functionz almacena credenciales mediante `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; su README no menciona Ollama, LM Studio ni otro servidor local, y los paquetes de funciones incluidos pasan nombres de modelo fijos (por ejemplo gpt-4o, gpt-4o-mini) a l
+- [La documentación de LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) describe BabyAGI como dependiente de litellm para ejecutar bucles de agente con distintos proveedores de LLM; PromptQuorum no encontró ningún ajuste documentado de BabyAGI para apuntar los paquetes a un servidor local
+- BabyAGI 2o, un repositorio aparte, indica en su README un ajuste `LITELLM_MODEL` y "any other models supported by litellm that support tool calling" (otros modelos compatibles con litellm que admitan llamada a herramientas); su último push fue el 19 de octubre de 2024
+- Esto es una carencia para los lectores de este sitio: a diferencia de los harnesses de llamada a herramientas como [Cline o Continue.dev evaluados para uso de agentes locales](/es/power-local-llm/autonomous-local-agents-actually-work), solo el script archivado de BabyAGI documenta una ruta hacia un 
+- Si el objetivo es ejecutar un bucle de agente autónomo enteramente en hardware local, el script archivado es la única versión de BabyAGI cuyo README documenta una ruta local (llama.cpp), y es una instantánea de 2023; trate BabyAGI sobre todo como una referencia histórica y un pequeño framework de fu
+- Instale el paquete: `pip install babyagi`. PyPI lista la versión 0.1.4, subida el 11 de octubre de 2024.
+- Cree un script mínimo que inicie el panel: `import babyagi`, luego `app = babyagi.create_app(\'/dashboard\')` y `app.run(host=\'0.0.0.0\', port=8080)`. Enlazar a 0.0.0.0 hace que el panel sea accesible desde otros dispositivos de la red; 127.0.0.1 lo mantiene en su propio equipo.
+- El README documenta una clave de API de OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), y los paquetes de funciones que PromptQuorum leyó pasan nombres de modelo de OpenAI fijos a litellm (por ejemplo gpt-4o, gpt-4o-mini; un plugin usa gpt-3.5-turbo). PromptQuorum no ejecutó BabyAGI, por lo que
+- El pyproject.toml del proyecto especifica Python 3.10 o superior, por debajo de 3.12, junto con Flask y un pequeño conjunto de paquetes de soporte; los metadatos de PyPI de la 0.1.4 indican Python 3.6 o superior, por lo que ambas indicaciones no coinciden (leído el 22 de diciembre de 2026).
+- ¿Es seguro ejecutar BabyAGI? Qué muestra el código fuente
+- **BabyAGI ejecuta código de función almacenado y PromptQuorum no encontró ningún inicio de sesión en el código de su panel, así que ejecútelo solo en un equipo o contenedor que pueda descartar.** PromptQuorum leyó el código fuente del repositorio y su propio CODE_READINESS_ANALYSIS.md el 22 de dicie
+- Ejecución de código: `functionz/core/execution.py` llama a `exec()` de Python sobre el código almacenado de cada función y ejecuta `pip install` para las dependencias declaradas mediante un subproceso
+- Secretos: el mismo archivo inyecta todas las claves secretas almacenadas en el ámbito de cada función, y `db/models.py` escribe la clave de cifrado en un archivo `encryption_key.json` en texto plano
+- Acceso: una búsqueda de auth, login, token y password en los módulos del panel y de la API no dio ninguna coincidencia, y el ejemplo del README enlaza el servidor a 0.0.0.0
+- El propio [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) del repositorio, añadido el 31 de enero de 2026, concluye "NOT PRODUCTION READY" y puntúa la seguridad con 2/10, las pruebas con 0/10 y el conjunto con 3/10
+- El README de BabyAGI 2o indica que instala dependencias y ejecuta código procedente de la salida del LLM, y recomienda ejecutarlo en un entorno seguro
+- Son observaciones tras leer el código fuente, no una auditoría de seguridad.
+- Necesita una ruta con Ollama o LM Studio — ningún README menciona una, y solo el script archivado documenta llama.cpp
+- BabyAGI comparte con AutoGPT su origen viral de 2023, y su enfoque de funciones y grafo invita a compararlo con frameworks de orquestación más recientes. La actividad de mantenimiento es la diferencia más marcada. Las celdas de la columna Mantenimiento muestran la última release o el último cambio d
+- MIT (README; sin archivo LICENSE)
+- Último código: 11 oct. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Archivado; último push 29 abr. 2025
+- La base de código reconstruida solo documenta una clave de API de OpenAI, y sus paquetes de funciones pasan nombres de modelo de OpenAI fijos a litellm. Solo el script archivado de 2023 documenta una ruta local, mediante llama.cpp, y PromptQuorum no la probó.
+- Error 4: clonar el repositorio equivocado para el script original
+- El README de babyagi_archive indica clonar [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), que ahora contiene la reconstrucción functionz. Clone [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) para obtener el bucle de 2023.
+- BabyAGI es un proyecto de agente autónomo de código abierto creado por Yohei Nakajima. La versión de 2023 era un script de Python que creaba tareas, las priorizaba y las ejecutaba con un LLM en un bucle; el repositorio de GitHub actual es una reconstrucción de 2024 llamada functionz. PromptQuorum le
+- ¿«Baby AGI» es lo mismo que BabyAGI?
+- Sí. "Baby AGI" es una grafía habitual de BabyAGI, el proyecto de agente autónomo de código abierto publicado por Yohei Nakajima en 2023. El nombre alude a la AGI (inteligencia artificial general), pero [la explicación de IBM](https://www.ibm.com/think/topics/babyagi) afirma que BabyAGI "is not an ex
+- ¿Para qué se usa BabyAGI?
+- El README describe el repositorio actual como un framework experimental para un agente autónomo que se construye a sí mismo. [La explicación de IBM](https://www.ibm.com/think/topics/babyagi) llama a BabyAGI "educational sandbox" (más un entorno educativo que una aplicación de producción).
+- ¿Es BabyAGI una inteligencia artificial general?
+- No. [La explicación de IBM](https://www.ibm.com/think/topics/babyagi) afirma que BabyAGI "is not an example of artificial general intelligence (AGI)"; es un bucle de gestión de tareas basado en llamadas a un LLM.
+- ¿Cómo se ejecuta el script original de BabyAGI?
+- Clonar el repositorio babyagi_archive, instalar requirements.txt, copiar .env.example a .env, definir OPENAI_API_KEY, OPENAI_API_MODEL y TABLE_NAME, y luego ejecutar `python babyagi.py`, como describe su README. PromptQuorum leyó estos pasos el 22 de diciembre de 2026 y no ejecutó el script.
+- ¿Es seguro ejecutar BabyAGI?
+- Al leer el código fuente el 22 de diciembre de 2026, PromptQuorum vio que el código de función almacenado se ejecuta con exec() y que el código del panel no contiene inicio de sesión; el análisis de madurez del propio repositorio puntúa la seguridad con 2/10. Ejecútelo solo en un entorno desechable.
+- Yohei Nakajima creó BabyAGI y lo publicó por primera vez en 2023; el README lo describe trabajando solo, por las noches y los fines de semana.
+- El repositorio principal (basado en functionz) no ha tenido cambios de código desde el 11 de octubre de 2024; su último commit, del 31 de enero de 2026, añadió un archivo de documentación, así que según la lectura de PromptQuorum del 22 de diciembre de 2026 podría estar sin mantenimiento. El script 
+- El README del repositorio principal indica MIT, y su setup.py y los metadatos de PyPI listan un clasificador MIT, pero PromptQuorum no encontró ningún archivo LICENSE en él el 22 de diciembre de 2026 y GitHub no muestra licencia para él. El archivo, BabyAGI 2o y BabyAGI 3 muestran licencia MIT en Gi
+- Solo el script archivado de 2023 documenta una ruta local: su README indica que funciona con Llama y sus variantes mediante llama.cpp. El README del repositorio reconstruido solo documenta una clave de API de OpenAI y no menciona Ollama. PromptQuorum leyó ambos README el 22 de diciembre de 2026 y no
+- Experimentos posteriores y separados de Yohei Nakajima. BabyAGI 2o explora un agente autoconstructor mínimo que escribe y registra sus propias herramientas (último push el 19 de octubre de 2024); BabyAGI 3 (repositorio creado el 28 de enero de 2026, último push el 7 de marzo de 2026) se describe com
+- El software puede descargarse gratis según los términos de licencia descritos arriba, y PromptQuorum no encontró ningún plan de pago, producto alojado ni programa de afiliados en las páginas del proyecto que leyó. Ejecutarlo con una clave de API de OpenAI genera costes de uso de OpenAI, y el README 
+- PromptQuorum leyó ${st.es('babyagi')} estrellas en GitHub en el repositorio principal el 22 de diciembre de 2026, lo que refleja su influencia como uno de los primeros proyectos virales de agentes autónomos. Consulte el repositorio directamente para ver la cifra actual, ya que el total de estrellas 
+- El README del proyecto indica que lo mantiene una sola persona "por las noches y los fines de semana" y que "no está pensado para uso en producción"; el propio CODE_READINESS_ANALYSIS.md del repositorio concluye "NOT PRODUCTION READY".
+- Ambos surgieron en 2023 como proyectos virales tempranos de agentes autónomos. PromptQuorum leyó que la última release de AutoGPT en GitHub tiene fecha del 21 de diciembre de 2026; el diseño original de BabyAGI se congeló en 2024 y su repositorio activo pasó a un framework de funciones más pequeño, 
+- El repositorio actual basado en functionz, su README y CODE_READINESS_ANALYSIS.md, leídos el 22 de diciembre de 2026.
+- La instantánea congelada de septiembre de 2024 del script original de bucle de tareas, con su archivo LICENSE MIT; leído el 22 de diciembre de 2026.
+- El repositorio del proyecto paralelo BabyAGI 3 (creado el 28 de enero de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o en GitHub
+- El repositorio del proyecto paralelo BabyAGI 2o; leído el 22 de diciembre de 2026.
+- https://pypi.org/project/babyagi/
+- Historial de versiones y metadatos del paquete (0.1.4, subida el 11 de octubre de 2024); leído el 22 de diciembre de 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explicación del bucle de tareas, Pinecone y la reconstrucción "BabyAGI 2" (en inglés); leída el 22 de diciembre de 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Página de documentación de LiteLLM sobre BabyAGI; leída el 22 de diciembre de 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT en GitHub
+- Archivos de licencia y última release (21 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI en GitHub
+- Licencia MIT y última release (19 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph en GitHub
+- Licencia MIT y última release (22 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow en GitHub
+- Licencia MIT y última release (15 de diciembre de 2026); leído el 22 de diciembre de 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT en GitHub
+- Repositorio archivado, GPL-3.0, último push el 29 de abril de 2025; leído el 22 de diciembre de 2026.
+- [Hermes Agent: agente de IA autoalojado](/es/power-local-llm/hermes-agent-review) — la reseña de PromptQuorum de un agente autónomo autoalojado con memoria persistente y bucle de habilidades, para lectores que buscan una alternativa a la arquitectura histórica de BabyAGI.
+- [Langflow: constructor visual de LangChain con licencia MIT (ahora de IBM)](/es/power-local-llm/langflow-visual-ai-orchestration-review) — un constructor visual de agentes/RAG para comparar.
+- O que é o BabyAGI? Análise, licença e LLMs locais
+- O BabyAGI popularizou a expressão "agente de IA autônomo" em 2023 — um pequeno script em Python que criava sua própria lista de tarefas, a executava e gerava novas tarefas a partir dos resultados. O projeto que você instala hoje não é mais esse script. Seu criador, Yohei Nakajima, o reconstruiu com 
+- O que é o BabyAGI? PromptQuorum leu o GitHub: último código em 11 out. 2024, MIT segundo o README (sem arquivo LICENSE), llama.cpp só no arquivo.
+- O BabyAGI é o projeto de agente autônomo de código aberto de Yohei Nakajima (2023). Sua última alteração de código é de 11 de outubro de 2024, o README indica MIT e o script de 2023 está em um arquivo separado.
+- O repositório principal do BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) é uma reconstrução de 2024 em torno de um framework de gestão de funções chamado functionz, mantida por uma única pessoa, Yohei Nakajima. Sua última alteração de código é de 11 de outubr
+- Repositório principal atual: ${st.pt('babyagi')} estrelas no GitHub; o README indica MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE no repositório em 22 de dezembro de 2026 e o GitHub não mostra licença; reconstruído em 2024 em torno do framework functionz
+- Script viral original: congelado desde setembro de 2024 no repositório babyagi_archive, que tem um arquivo LICENSE MIT; sem desenvolvimento adicional
+- Modelos locais: o README do script arquivado documenta o llama.cpp (seu .env.example cita Llama, Alpaca, Vicuna e GPT4All); o do repositório reconstruído só documenta uma chave de API da OpenAI
+- A PromptQuorum não encontrou produto pago nem programa de afiliados nas páginas do projeto que leu
+- Versões: o PyPI lista a 0.1.4 (enviada em 11 de outubro de 2024); o repositório não tem releases no GitHub e só uma tag, v0.1.0, de 23 de abril de 2023
+- Segurança: o código-fonte chama exec() sobre o código de função armazenado, a PromptQuorum não encontrou código de login para o painel, e a análise de maturidade do próprio repositório dá nota 2/10 à segurança
+- O BabyAGI é um projeto de agente autônomo de código aberto criado por Yohei Nakajima em 2023; seu README indica a licença MIT, o script viral original de loop de tarefas está congelado em um repositório de arquivo e o repositório principal é uma reconstrução de 2024 em torno de outro framework chama
+- O BabyAGI de que todos se lembram — um script que fazia sua própria lista de tarefas e a cumpria — ainda existe em um arquivo, mas não é o que se instala hoje. O repositório atual é um framework menor, mantido por uma única pessoa, para funções que uma IA pode registrar e chamar; seu README document
+- MIT segundo o README do repositório principal, que não tem arquivo LICENSE; o arquivo, o BabyAGI 2o e o BabyAGI 3 mostram licença MIT no GitHub
+- Modelos locais: só o README do script arquivado documenta um caminho (llama.cpp); o repositório principal só documenta uma chave de API da OpenAI
+- A PromptQuorum não encontrou produto comercial, plano pago nem programa de afiliados nas páginas do projeto que leu
+- Segurança: o framework executa o código de função armazenado com exec(), e a PromptQuorum não encontrou login no código do painel
+- Sem atualização desde 31 de janeiro de 2026 — 325 dias antes de a PromptQuorum ler o repositório em 22 de dezembro de 2026 — e essa atualização só adicionou um arquivo de documentação; a última alteração de código é de 11 de outubro de 2024. O projeto pode estar sem manutenção, não tem releases publ
+- Esse script original não é mais a base de código ativa. O próprio README afirma claramente: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." O repositório em [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) contém hoje um p
+- Última alteração de código
+- Commit "upgraded default model to 4o-mini"; o PyPI lista a 0.1.4 no mesmo dia
+- Adiciona o [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md), só documentação; avalia o código como "NOT PRODUCTION READY"
+- A PromptQuorum leu os repositórios do GitHub, a página do PyPI e os arquivos do projeto em 22 de dezembro de 2026. A PromptQuorum não instalou nem executou o BabyAGI.
+- O BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) é um framework de código aberto em Python para construir agentes de IA autônomos. Seu README indica que ele é publicado sob a licença MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE no repositório e
+- Instalável via `pip install babyagi` (o PyPI lista a 0.1.4, enviada em 11 de outubro de 2024; seus metadados indicam Python 3.6 ou superior, enquanto o pyproject.toml indica 3.10 ou superior, abaixo de 3.12)
+- Dependências listadas no requirements.txt: Flask, SQLAlchemy (abaixo de 2.0), cryptography, scikit-learn, litellm e openai
+- Um loop de objetivo único: uma chamada ao LLM gerava uma lista de tarefas rumo a uma meta, outra as reordenava por prioridade, uma terceira executava a tarefa principal via API da OpenAI, e o resultado era armazenado em um banco de dados vetorial para que a geração de tarefas seguinte pudesse consul
+- Em vez de um loop de tarefas fixo, o pacote babyagi atual permite registrar funções Python arbitrárias, rastrear suas dependências e executá-las a partir de um painel ou por programação. Ele traz funções em rascunho "self-build" que usam um LLM para escrever novas funções para uma tarefa descrita, m
+- Como funciona o script original do BabyAGI e como executá-lo?
+- **O script original executa um loop sem fim: pega a primeira tarefa de uma lista, executa com um LLM, guarda o resultado, cria tarefas novas a partir dele e reordena a lista.** A PromptQuorum leu o README do [repositório babyagi_archive](https://github.com/yoheinakajima/babyagi_archive), um snapshot
+- Loop: pegar a primeira tarefa, enviá-la a um agente de execução (API da OpenAI por padrão), enriquecer e guardar o resultado em um banco de dados vetorial, depois criar tarefas novas e repriorizar a lista
+- Modelos: o README diz que funciona com "all OpenAI models, as well as Llama and its variations through Llama.cpp" (todos os modelos da OpenAI, além do Llama e suas variantes via llama.cpp); o modelo padrão é o gpt-3.5-turbo
+- Execução: clonar o [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (o comando de clonagem do seu README aponta para o repositório babyagi reconstruído, que contém outro código), instalar o requirements.txt, copiar .env.example para .env, definir OPENAI_API_KEY, OPENAI_API_MODEL e
+- Custo: o README alerta que executar o script continuamente pode gerar uso elevado da API
+- A PromptQuorum leu estes passos no README e não executou o script.
+- **Só o script arquivado de 2023 documenta um caminho para modelos locais; o repositório reconstruído do BabyAGI só documenta uma chave de API da OpenAI.** A PromptQuorum leu os dois README em 22 de dezembro de 2026 e não executou nenhuma das versões.
+- O README do script arquivado diz que ele funciona com o Llama e suas variantes via llama.cpp; a configuração exige o pacote llama-cpp, seus próprios pesos de modelo, `LLAMA_MODEL_PATH` e `LLM_MODEL=llama` (ou a opção `-l`) no arquivo de configurações
+- O repositório reconstruído baseado em functionz armazena credenciais via `babyagi.add_key_wrapper(\'openai_api_key\', ...)`; seu README não menciona Ollama, LM Studio nem outro servidor local, e os pacotes de funções incluídos passam nomes de modelo fixos (por exemplo gpt-4o, gpt-4o-mini) para a bib
+- [A documentação do LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) descreve o BabyAGI como dependente do litellm para executar loops de agente com diferentes provedores de LLM; a PromptQuorum não encontrou nenhuma configuração documentada do BabyAGI para apontar os pacotes a um servidor loca
+- O BabyAGI 2o, um repositório separado, indica em seu README uma configuração `LITELLM_MODEL` e "any other models supported by litellm that support tool calling" (outros modelos compatíveis com o litellm que suportem chamada de ferramentas); seu último push foi em 19 de outubro de 2024
+- Isso é uma lacuna para os leitores deste site: diferente de harnesses de chamada de ferramentas como [Cline ou Continue.dev avaliados para uso de agentes locais](/pt/power-local-llm/autonomous-local-agents-actually-work), só o script arquivado do BabyAGI documenta um caminho para um modelo auto-hosp
+- Se o objetivo é rodar um loop de agente autônomo inteiramente em hardware local, o script arquivado é a única versão do BabyAGI cujo README documenta um caminho local (llama.cpp), e é um snapshot de 2023; trate o BabyAGI principalmente como referência histórica e um pequeno framework de funções.
+- Instale o pacote: `pip install babyagi`. O PyPI lista a versão 0.1.4, enviada em 11 de outubro de 2024.
+- Crie um script mínimo que inicie o painel: `import babyagi`, depois `app = babyagi.create_app(\'/dashboard\')` e `app.run(host=\'0.0.0.0\', port=8080)`. Vincular a 0.0.0.0 torna o painel acessível a outros dispositivos da rede; 127.0.0.1 o mantém no seu próprio computador.
+- O README documenta uma chave de API da OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`), e os pacotes de funções que a PromptQuorum leu passam nomes de modelo da OpenAI fixos ao litellm (por exemplo gpt-4o, gpt-4o-mini; um plugin usa o gpt-3.5-turbo). A PromptQuorum não executou o BabyAGI e, por 
+- O pyproject.toml do projeto especifica Python 3.10 ou superior, abaixo de 3.12, junto com Flask e um pequeno conjunto de pacotes de suporte; os metadados do PyPI da 0.1.4 indicam Python 3.6 ou superior, então as duas indicações divergem (lido em 22 de dezembro de 2026).
+- É seguro executar o BabyAGI? O que o código-fonte mostra
+- **O BabyAGI executa código de função armazenado e a PromptQuorum não encontrou login no código do seu painel; execute-o apenas em uma máquina ou contêiner que você possa descartar.** A PromptQuorum leu o código-fonte do repositório e o próprio CODE_READINESS_ANALYSIS.md dele em 22 de dezembro de 202
+- Execução de código: `functionz/core/execution.py` chama o `exec()` do Python sobre o código armazenado de cada função e executa `pip install` para as dependências declaradas por meio de um subprocesso
+- Segredos: o mesmo arquivo injeta todas as chaves secretas armazenadas no escopo de cada função, e `db/models.py` grava a chave de criptografia em um arquivo `encryption_key.json` em texto simples
+- Acesso: uma busca por auth, login, token e password nos módulos do painel e da API não retornou nenhuma correspondência, e o exemplo do README vincula o servidor a 0.0.0.0
+- O próprio [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) do repositório, adicionado em 31 de janeiro de 2026, conclui "NOT PRODUCTION READY" e dá nota 2/10 à segurança, 0/10 aos testes e 3/10 ao conjunto
+- O README do BabyAGI 2o diz que ele instala dependências e executa código vindo da saída do LLM, e recomenda executá-lo em um ambiente seguro
+- São observações da leitura do código-fonte, não uma auditoria de segurança.
+- Você precisa de um caminho com Ollama ou LM Studio — nenhum README menciona um, e só o script arquivado documenta o llama.cpp
+- O BabyAGI compartilha com o AutoGPT a origem viral de 2023, e sua abordagem de funções e grafo convida à comparação com frameworks de orquestração mais recentes. A atividade de manutenção é a diferença mais nítida. As células da coluna Manutenção mostram a última release ou a última alteração de cód
+- MIT (README; sem arquivo LICENSE)
+- Último código: 11 out. 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- Arquivado; último push 29 abr. 2025
+- A base de código reconstruída só documenta uma chave de API da OpenAI, e seus pacotes de funções passam nomes de modelo da OpenAI fixos ao litellm. Só o script arquivado de 2023 documenta um caminho local, via llama.cpp, e a PromptQuorum não o experimentou.
+- Erro 4: clonar o repositório errado para o script original
+- O README do babyagi_archive manda clonar [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi), que agora contém a reconstrução functionz. Clone o [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) para obter o loop de 2023.
+- O BabyAGI é um projeto de agente autônomo de código aberto criado por Yohei Nakajima. A versão de 2023 era um script Python que criava tarefas, as priorizava e as executava com um LLM em loop; o repositório atual no GitHub é uma reconstrução de 2024 chamada functionz. A PromptQuorum leu os dois repo
+- Baby AGI é o mesmo que BabyAGI?
+- Sim. "Baby AGI" é uma grafia comum de BabyAGI, o projeto de agente autônomo de código aberto publicado por Yohei Nakajima em 2023. O nome faz alusão à AGI (inteligência artificial geral), mas [a explicação da IBM](https://www.ibm.com/think/topics/babyagi) afirma que o BabyAGI "is not an example of a
+- Para que o BabyAGI é usado?
+- O README descreve o repositório atual como um framework experimental para um agente autônomo que se constrói sozinho. [A explicação da IBM](https://www.ibm.com/think/topics/babyagi) chama o BabyAGI de "educational sandbox" (mais um ambiente educacional do que uma aplicação de produção).
+- O BabyAGI é uma inteligência artificial geral?
+- Não. [A explicação da IBM](https://www.ibm.com/think/topics/babyagi) afirma que o BabyAGI "is not an example of artificial general intelligence (AGI)"; é um loop de gestão de tarefas baseado em chamadas a um LLM.
+- Como executo o script original do BabyAGI?
+- Clonar o repositório babyagi_archive, instalar o requirements.txt, copiar .env.example para .env, definir OPENAI_API_KEY, OPENAI_API_MODEL e TABLE_NAME e então executar `python babyagi.py`, como o README descreve. A PromptQuorum leu esses passos em 22 de dezembro de 2026 e não executou o script.
+- É seguro executar o BabyAGI?
+- Ao ler o código-fonte em 22 de dezembro de 2026, a PromptQuorum viu que o código de função armazenado é executado com exec() e que o código do painel não contém login; a análise de maturidade do próprio repositório dá nota 2/10 à segurança. Execute-o apenas em um ambiente descartável. Não é uma audi
+- Yohei Nakajima criou o BabyAGI e o publicou pela primeira vez em 2023; o README o descreve trabalhando sozinho, à noite e nos fins de semana.
+- O repositório principal (baseado em functionz) não teve alterações de código desde 11 de outubro de 2024; seu último commit, de 31 de janeiro de 2026, adicionou um arquivo de documentação, então, pela leitura da PromptQuorum de 22 de dezembro de 2026, ele pode estar sem manutenção. O script original
+- O README do repositório principal indica MIT, e seu setup.py e os metadados do PyPI listam um classificador MIT, mas a PromptQuorum não encontrou nenhum arquivo LICENSE nele em 22 de dezembro de 2026 e o GitHub não mostra licença para ele. O arquivo, o BabyAGI 2o e o BabyAGI 3 mostram licença MIT no
+- Só o script arquivado de 2023 documenta um caminho local: seu README diz que funciona com o Llama e suas variantes via llama.cpp. O README do repositório reconstruído só documenta uma chave de API da OpenAI e não menciona o Ollama. A PromptQuorum leu os dois README em 22 de dezembro de 2026 e não ex
+- Experimentos posteriores e separados de Yohei Nakajima. O BabyAGI 2o explora um agente autoconstrutor mínimo que escreve e registra suas próprias ferramentas (último push em 19 de outubro de 2024); o BabyAGI 3 (repositório criado em 28 de janeiro de 2026, último push em 7 de março de 2026) é descrit
+- O software pode ser baixado gratuitamente nos termos de licença descritos acima, e a PromptQuorum não encontrou plano pago, produto hospedado nem programa de afiliados nas páginas do projeto que leu. Executá-lo com uma chave de API da OpenAI gera custos de uso da OpenAI, e o README do arquivo alerta
+- A PromptQuorum leu ${st.pt('babyagi')} estrelas no GitHub no repositório principal em 22 de dezembro de 2026, o que reflete sua influência como um dos primeiros projetos virais de agentes autônomos. Consulte o repositório diretamente para o número atual, pois o total de estrelas muda continuamente.
+- O README do projeto diz que ele é mantido por uma única pessoa "à noite e nos fins de semana" e que "não é destinado a uso em produção"; o próprio CODE_READINESS_ANALYSIS.md do repositório conclui "NOT PRODUCTION READY".
+- Ambos surgiram em 2023 como projetos virais iniciais de agentes autônomos. A PromptQuorum leu que a última release do AutoGPT no GitHub tem data de 21 de dezembro de 2026; o design original do BabyAGI foi congelado em 2024 e seu repositório ativo passou a um framework de funções menor, mantido por u
+- O repositório atual baseado em functionz, seu README e o CODE_READINESS_ANALYSIS.md, lidos em 22 de dezembro de 2026.
+- O snapshot congelado de setembro de 2024 do script original de loop de tarefas, com seu arquivo LICENSE MIT; lido em 22 de dezembro de 2026.
+- O repositório do projeto paralelo BabyAGI 3 (criado em 28 de janeiro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o no GitHub
+- O repositório do projeto paralelo BabyAGI 2o; lido em 22 de dezembro de 2026.
+- https://pypi.org/project/babyagi/
+- Histórico de versões e metadados do pacote (0.1.4, enviada em 11 de outubro de 2024); lido em 22 de dezembro de 2026.
+- https://www.ibm.com/think/topics/babyagi
+- Explicação sobre o loop de tarefas, o Pinecone e a reconstrução "BabyAGI 2" (em inglês); lida em 22 de dezembro de 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- Página de documentação do LiteLLM sobre o BabyAGI; lida em 22 de dezembro de 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT no GitHub
+- Arquivos de licença e última release (21 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI no GitHub
+- Licença MIT e última release (19 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph no GitHub
+- Licença MIT e última release (22 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow no GitHub
+- Licença MIT e última release (15 de dezembro de 2026); lido em 22 de dezembro de 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT no GitHub
+- Repositório arquivado, GPL-3.0, último push em 29 de abril de 2025; lido em 22 de dezembro de 2026.
+- [Hermes Agent: agente de IA auto-hospedado](/pt/power-local-llm/hermes-agent-review) — a análise da PromptQuorum de um agente autônomo auto-hospedado com memória persistente e loop de habilidades, para leitores que buscam uma alternativa à arquitetura histórica do BabyAGI.
+- [Langflow: construtor visual de agentes de IA agora da IBM](/pt/power-local-llm/langflow-visual-ai-orchestration-review) — um construtor visual de agentes/RAG para comparação.
+- المطورون الذين يقيّمون BabyAGI كإطار عمل لوكيل مستقل، والقراء الذين يبحثون عن تاريخه قبل الاختيار بينه وبين AutoGPT وCrewAI وLangGraph وLangflow
+- ما هو BabyAGI؟ مراجعة والترخيص والنماذج المحلية
+- جعل BabyAGI عبارة "وكيل ذكاء اصطناعي مستقل" شائعة في 2023 — نص برمجي صغير بلغة Python كان ينشئ قائمة مهامه الخاصة، ينفذها، ثم يولّد مهامًا جديدة من النتائج. المشروع الذي يمكن تثبيته اليوم لم يعد ذلك النص. أعاد منشئه Yohei Nakajima بناءه بمعمارية مختلفة تمامًا، بينما بقي الكود الأصلي مجمّدًا في مستود
+- ما هو BabyAGI؟ قرأت PromptQuorum مستودعاته على GitHub: آخر تعديل للشيفرة في 11 أكتوبر 2024، وREADME يذكر MIT دون LICENSE، وllama.cpp في الأرشيف فقط.
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل من إنشاء Yohei Nakajima عام 2023. آخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024، وREADME يذكر ترخيص MIT، ونص حلقة المهام من 2023 موجود في أرشيف منفصل.
+- المستودع الرئيسي لـ BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) هو إعادة بناء من عام 2024 حول إطار عمل لإدارة الوظائف يُدعى functionz، يصونه شخص واحد هو Yohei Nakajima. آخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024؛ وآخر دفع في 31 يناير 2026 أضاف ملف توثيق فقط، ل
+- المستودع الرئيسي الحالي: ${st.ar('babyagi')} نجمة على GitHub؛ يذكر README ترخيص MIT، لكن PromptQuorum لم تجد ملف LICENSE في المستودع في 22 ديسمبر 2026 ولا يعرض GitHub ترخيصًا؛ أُعيد بناؤه عام 2024 حول إطار functionz
+- النص البرمجي المنتشر الأصلي: مجمّد منذ سبتمبر 2024 في مستودع babyagi_archive الذي يحتوي ملف LICENSE بترخيص MIT، ولا تطوير إضافي
+- النماذج المحلية: يوثّق README النص المؤرشف llama.cpp (ويذكر ملف .env.example نماذج Llama وAlpaca وVicuna وGPT4All)؛ أما README المستودع المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI
+- لم تجد PromptQuorum منتجًا مدفوعًا ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها
+- الإصدارات: يعرض PyPI الإصدار 0.1.4 (رُفع في 11 أكتوبر 2024)؛ ولا يحتوي المستودع على إصدار منشور في GitHub، وفيه وسم واحد هو v0.1.0 بتاريخ 23 أبريل 2023
+- الأمان: تستدعي الشيفرة المصدرية exec() على شيفرة الوظائف المخزّنة، ولم تجد PromptQuorum شيفرة تسجيل دخول للوحة التحكم، ويقيّم تحليل الجاهزية في المستودع نفسه الأمان بـ 2/10
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل أنشأه Yohei Nakajima عام 2023؛ يذكر README ترخيص MIT، ونص حلقة المهام الأصلي المنتشر مجمّد في مستودع أرشيف، والمستودع الرئيسي إعادة بناء من 2024 حول إطار عمل مختلف باسم functionz.
+- BabyAGI الذي يتذكره الجميع — نص برمجي ينشئ قائمة مهامه ويعمل عليها — ما زال موجودًا في أرشيف، لكنه ليس ما تثبّته اليوم. المستودع الحالي إطار عمل أصغر يصونه شخص واحد لوظائف يمكن للذكاء الاصطناعي تسجيلها واستدعاؤها؛ يوثّق README الخاص به مفتاح واجهة برمجة OpenAI، بينما يوثّق النص المؤرشف مسار llama.cp
+- MIT بحسب README المستودع الرئيسي الذي لا يحتوي ملف LICENSE؛ أما الأرشيف وBabyAGI 2o وBabyAGI 3 فيعرض GitHub لها ترخيص MIT
+- أنشأه Yohei Nakajima؛ نُشر لأول مرة في 2023، أحد أوائل النصوص البرمجية للوكلاء المستقلين التي انتشرت بسرعة
+- النماذج المحلية: يوثّق README النص المؤرشف وحده مسارًا (llama.cpp)؛ ولا يوثّق المستودع الرئيسي سوى مفتاح واجهة برمجة OpenAI
+- لم تجد PromptQuorum منتجًا تجاريًا ولا خطة مدفوعة ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها
+- الأمان: ينفّذ الإطار شيفرة الوظائف المخزّنة بـ exec()، ولم تجد PromptQuorum تسجيل دخول في شيفرة لوحة التحكم
+- لا تحديث منذ 31 يناير 2026 — أي قبل 325 يومًا من قراءة PromptQuorum للمستودع في 22 ديسمبر 2026 — وذلك التحديث أضاف ملف توثيق فقط؛ وآخر تعديل للشيفرة بتاريخ 11 أكتوبر 2024. قد يكون المشروع غير مُصان، ولا يوجد إصدار منشور على GitHub، ويصفه README بأنه تجريبي. تحقق من المستودع قبل الاعتماد عليه.
+- إذا كنت تبحث عن الوكيل الكلاسيكي "قائمة المهام المستقلة"، فهذا الكود موجود في مستودع babyagi_archive، وليس في مستودع babyagi الحالي — فهما قاعدتا كود مختلفتان تحت نفس الاسم.
+- **أنشأ Yohei Nakajima مشروع BabyAGI ويصونه بمفرده؛ وكان آخر تغيير في الشيفرة في 11 أكتوبر 2024.** نشر المشروع لأول مرة في 2023 كنص برمجي صغير بلغة Python يوضّح حلقة مهام مستقلة: استدعاء لنموذج لغوي كبير ينشئ مهامًا جديدة، واستدعاء آخر يرتبها حسب الأولوية، وثالث ينفّذ المهمة الأعلى أولوية، ويُخزَّن ا
+- لم يعد ذلك النص البرمجي الأصلي هو قاعدة الكود النشطة. يوضح ملف README الخاص به بصراحة: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." يحتوي المستودع على [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) اليوم على مشروع مخت
+- مشاريع جانبية منفصلة من نفس المؤلف تستكشف وكلاء ذاتيي البناء ومساعدًا مستقلًا بسيطًا — [babyagi-2o](https://github.com/yoheinakajima/babyagi-2o) و[babyagi3](https://github.com/yoheinakajima/babyagi3)
+- التزام "upgraded default model to 4o-mini"؛ ويعرض PyPI الإصدار 0.1.4 في اليوم نفسه
+- يضيف [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)، توثيق فقط؛ ويقيّم الشيفرة بـ "NOT PRODUCTION READY"
+- قرأت PromptQuorum مستودعات GitHub وصفحة PyPI وملفات المشروع في 22 ديسمبر 2026. لم تثبّت PromptQuorum BabyAGI ولم تشغّله.
+- BabyAGI ([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)) إطار عمل مفتوح المصدر مبني بلغة Python لبناء وكلاء ذكاء اصطناعي مستقلين. يذكر README أنه يُنشر بترخيص MIT، لكن PromptQuorum لم تجد ملف LICENSE في المستودع في 22 ديسمبر 2026. شكله الحالي يتمحور حول functionz — نظام
+- قابل للتثبيت عبر `pip install babyagi` (يعرض PyPI الإصدار 0.1.4 المرفوع في 11 أكتوبر 2024؛ وتذكر بياناته الوصفية Python 3.6 أو أحدث، بينما يذكر pyproject.toml الإصدار 3.10 أو أحدث وأقل من 3.12)
+- التبعيات المدرجة في requirements.txt: ‏Flask وSQLAlchemy (أقل من 2.0) وcryptography وscikit-learn وlitellm وopenai
+- حلقة بهدف واحد: استدعاء لنموذج لغوي كبير يولّد قائمة مهام نحو هدف، واستدعاء آخر يعيد ترتيبها حسب الأولوية، وثالث ينفّذ المهمة الأعلى أولوية عبر واجهة برمجة OpenAI، ويُخزَّن الناتج في قاعدة بيانات متجهية بحيث يمكن لتوليد المهام اللاحقة الرجوع إلى النتائج السابقة. كانت تعمل كنص برمجي مستقل لا كحزمة. ي
+- بدلًا من حلقة مهام ثابتة، تتيح حزمة babyagi الحالية تسجيل وظائف Python عشوائية، وتتبّع تبعياتها، وتشغيلها من لوحة تحكم أو برمجيًا. يقدم وظائف تجريبية "self-build" تستخدم نموذجًا لغويًا كبيرًا لكتابة وظائف جديدة لمهمة موصوفة، لكن README يصنّفها كتجريبية ويحذّر من أن الكود المولَّد "قد يحتاج إلى تحسين
+- كيف يعمل نص BabyAGI الأصلي وكيف يُشغَّل؟
+- **يشغّل النص الأصلي حلقة لا تنتهي: يأخذ أول مهمة من قائمة، وينفّذها بنموذج لغوي، ويحفظ النتيجة، وينشئ منها مهام جديدة، ويعيد ترتيب القائمة.** قرأت PromptQuorum ملف README في [مستودع babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)، وهو لقطة من سبتمبر 2024، في 22 ديسمبر 2026؛ والنقا
+- الحلقة: أخذ أول مهمة وإرسالها إلى وكيل التنفيذ (واجهة برمجة OpenAI افتراضيًا)، ثم إثراء النتيجة وحفظها في قاعدة بيانات متجهية، ثم إنشاء مهام جديدة وإعادة ترتيب أولويات القائمة
+- النماذج: يذكر README أنه يعمل مع "all OpenAI models, as well as Llama and its variations through Llama.cpp" (جميع نماذج OpenAI، وكذلك Llama ومتغيراته عبر llama.cpp)؛ والنموذج الافتراضي gpt-3.5-turbo
+- التشغيل: استنسخ [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) (أمر الاستنساخ في README الخاص به يشير إلى مستودع babyagi المُعاد بناؤه الذي يحتوي شيفرة مختلفة)، ثم ثبّت requirements.txt، وانسخ .env.example إلى .env، واضبط OPENAI_API_KEY وOPENAI_API_MODEL وTABLE_NAME، ثم شغّل `py
+- التكلفة: يحذّر README من أن تشغيل النص باستمرار قد يؤدي إلى استخدام مرتفع لواجهة البرمجة
+- قرأت PromptQuorum هذه الخطوات في README ولم تشغّل النص البرمجي.
+- **النص المؤرشف من 2023 وحده يوثّق مسارًا إلى النماذج المحلية؛ أما مستودع BabyAGI المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI.** قرأت PromptQuorum ملفَّي README في 22 ديسمبر 2026 ولم تشغّل أيًّا من النسختين.
+- يذكر README النص المؤرشف أنه يعمل مع Llama ومتغيراته عبر llama.cpp؛ ويتطلب إعداده حزمة llama-cpp وأوزان نموذجك الخاصة، مع `LLAMA_MODEL_PATH` و`LLM_MODEL=llama` (أو الخيار `-l`) في ملف الإعدادات
+- يخزّن المستودع المُعاد بناؤه المبني على functionz بيانات الاعتماد عبر `babyagi.add_key_wrapper(\'openai_api_key\', ...)`؛ ولا يذكر README الخاص به Ollama ولا LM Studio ولا أي خادم محلي آخر، وتمرّر حزم الوظائف المرفقة أسماء نماذج ثابتة (مثل gpt-4o وgpt-4o-mini) إلى مكتبة litellm
+- [توثيق LiteLLM](https://docs.litellm.ai/docs/projects/babyagi) يصف BabyAGI بأنه يعتمد على litellm لتشغيل حلقات الوكيل عبر مزوّدي نماذج لغوية مختلفين؛ ولم تجد PromptQuorum إعدادًا موثّقًا في BabyAGI لتوجيه الحزم إلى خادم محلي
+- يذكر README مشروع BabyAGI 2o، وهو مستودع منفصل، إعداد `LITELLM_MODEL` وعبارة "any other models supported by litellm that support tool calling" (أي نماذج أخرى يدعمها litellm وتدعم استدعاء الأدوات)؛ وآخر دفع فيه بتاريخ 19 أكتوبر 2024
+- هذه فجوة لقراء هذا الموقع: على عكس أدوات استدعاء الأدوات مثل [Cline أو Continue.dev التي جرى تقييمها لاستخدام الوكلاء المحليين](/ar/power-local-llm/autonomous-local-agents-actually-work)، لا يوثّق مسارًا إلى نموذج مستضاف ذاتيًا سوى نص BabyAGI المؤرشف، ولم تجرّبه PromptQuorum
+- إذا كان الهدف تشغيل حلقة وكيل مستقل بالكامل على عتاد محلي، فالنص المؤرشف هو النسخة الوحيدة من BabyAGI التي يوثّق README الخاص بها مسارًا محليًا (llama.cpp)، وهو لقطة من 2023؛ تعامل مع BabyAGI أساسًا كمرجع تاريخي وإطار وظائف صغير.
+- ثبّت الحزمة: `pip install babyagi`. يعرض PyPI الإصدار 0.1.4، المرفوع في 11 أكتوبر 2024.
+- أنشئ نصًا برمجيًا بسيطًا يشغّل لوحة التحكم: `import babyagi`، ثم `app = babyagi.create_app(\'/dashboard\')` و`app.run(host=\'0.0.0.0\', port=8080)`. ربط الخادم بالعنوان 0.0.0.0 يجعل لوحة التحكم متاحة لأجهزة أخرى على الشبكة؛ أما 127.0.0.1 فيبقيها على جهازك وحده.
+- يوثّق README مفتاح واجهة برمجة OpenAI (`add_key_wrapper(\'openai_api_key\', ...)`)، وتمرّر حزم الوظائف التي قرأتها PromptQuorum أسماء نماذج OpenAI ثابتة إلى litellm (مثل gpt-4o وgpt-4o-mini؛ وإضافة واحدة تستخدم gpt-3.5-turbo). لم تشغّل PromptQuorum BabyAGI، ولذلك لم تجرّب مزوّدين آخرين.
+- يحدد ملف pyproject.toml الخاص بالمشروع إصدار Python 3.10 أو أحدث وأقل من 3.12، إلى جانب Flask ومجموعة صغيرة من الحزم الداعمة؛ وتذكر البيانات الوصفية لـ PyPI للإصدار 0.1.4 الإصدار Python 3.6 أو أحدث، فالمصدران لا يتفقان (قُرئ في 22 ديسمبر 2026).
+- هل تشغيل BabyAGI آمن؟ ماذا تُظهر الشيفرة المصدرية
+- **ينفّذ BabyAGI شيفرة وظائف مخزّنة ولم تجد PromptQuorum تسجيل دخول في شيفرة لوحة التحكم الخاصة به، لذا شغّله فقط على جهاز أو حاوية يمكنك التخلص منها.** قرأت PromptQuorum الشيفرة المصدرية للمستودع وملف CODE_READINESS_ANALYSIS.md الخاص به في 22 ديسمبر 2026؛ ولم تشغّل البرنامج ولم تهاجمه.
+- تنفيذ الشيفرة: يستدعي `functionz/core/execution.py` الدالة `exec()` في Python على الشيفرة المخزّنة لكل وظيفة، ويشغّل `pip install` للتبعيات المعلنة عبر عملية فرعية
+- الأسرار: يحقن الملف نفسه كل مفتاح سري مخزّن في نطاق كل وظيفة، ويكتب `db/models.py` مفتاح التشفير في ملف `encryption_key.json` بنص صريح
+- الوصول: لم يعثر بحث عن auth وlogin وtoken وpassword في وحدتي لوحة التحكم وواجهة البرمجة على أي تطابق، ومثال README يربط الخادم بالعنوان 0.0.0.0
+- يخلص ملف [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) في المستودع نفسه، المضاف في 31 يناير 2026، إلى "NOT PRODUCTION READY" ويقيّم الأمان بـ 2/10 والاختبارات بـ 0/10 والإجمالي بـ 3/10
+- يذكر README مشروع BabyAGI 2o أنه يثبّت تبعيات وينفّذ شيفرة صادرة عن النموذج اللغوي، وينصح بتشغيله في بيئة آمنة
+- هذه ملاحظات من قراءة الشيفرة المصدرية، وليست تدقيقًا أمنيًا.
+- **يناسب BabyAGI المطورين الفضوليين حول نموذج تسجيل الوظائف أو الذين يدرسون تاريخ تصميم الوكلاء المستقلين — وهو خيار ضعيف لمن يحتاج اليوم وكيلًا جاهزًا للإنتاج أو داعمًا للنماذج المحلية.** هذا ما يقوله README الخاص بالمشروع نفسه.
+- أردت دراسة أحد تصاميم الوكلاء المستقلين الأصلية، بما في ذلك حلقة المهام المجمّدة من 2023 في babyagi_archive
+- احتجت إطار عمل وكلاء جاهزًا للإنتاج أو مدعومًا بنشاط — ينصح README صراحةً بعدم استخدامه في الإنتاج
+- احتجت مسارًا عبر Ollama أو LM Studio — لا يذكر أيٌّ من ملفَّي README مسارًا كهذا، ولا يوثّق llama.cpp سوى النص المؤرشف
+- يشترك BabyAGI مع AutoGPT في أصل الانتشار الفيروسي لعام 2023، ونهجه القائم على الوظائف والرسم البياني يدعو للمقارنة مع أطر تنسيق أحدث. نشاط الصيانة هو الفارق الأوضح. تعرض خلايا عمود الصيانة أحدث إصدار أو آخر تعديل للشيفرة قرأته PromptQuorum على GitHub في 22 ديسمبر 2026.
+- MIT (README؛ بلا ملف LICENSE)
+- آخر شيفرة: 11 أكتوبر 2024
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- مؤرشف؛ آخر دفع 29 أبريل 2025
+- لتحليل كامل لملكية Langflow ومسار استضافته الذاتية، راجع [مراجعة Langflow](/ar/power-local-llm/langflow-visual-ai-orchestration-review). ولمعرفة مدى أداء حزم الوكلاء المحليين فعليًا في المهام الحقيقية، راجع [وكلاء الذكاء الاصطناعي المحليون في 2026: ما الذي يعمل فعليًا](/ar/power-local-llm/autonomous
+- لا توثّق قاعدة الكود المُعاد بناؤها سوى مفتاح واجهة برمجة OpenAI، وتمرّر حزم وظائفها أسماء نماذج OpenAI ثابتة إلى litellm. النص المؤرشف من 2023 وحده يوثّق مسارًا محليًا عبر llama.cpp، ولم تجرّبه PromptQuorum.
+- الخطأ 4: استنساخ المستودع الخطأ للنص البرمجي الأصلي
+- يطلب README مستودع babyagi_archive استنساخ [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)، وهو يحتوي الآن على إعادة بناء functionz. استنسخ [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive) للحصول على حلقة 2023.
+- BabyAGI مشروع مفتوح المصدر لوكيل مستقل أنشأه Yohei Nakajima. كانت نسخة 2023 نصًا برمجيًا بلغة Python ينشئ المهام ويرتّبها وينفّذها بنموذج لغوي في حلقة متكررة؛ والمستودع الحالي على GitHub إعادة بناء من 2024 باسم functionz. قرأت PromptQuorum المستودعين في 22 ديسمبر 2026.
+- هل «Baby AGI» هو نفسه BabyAGI؟
+- نعم. «Baby AGI» كتابة شائعة لاسم BabyAGI، مشروع الوكيل المستقل مفتوح المصدر الذي نشره Yohei Nakajima عام 2023. يشير الاسم إلى AGI (الذكاء الاصطناعي العام)، لكن [شرح IBM](https://www.ibm.com/think/topics/babyagi) يذكر أن BabyAGI "is not an example of artificial general intelligence (AGI)".
+- يصف README المستودع الحالي بأنه إطار عمل تجريبي لوكيل مستقل ذاتي البناء. ويصف [شرح IBM](https://www.ibm.com/think/topics/babyagi) BabyAGI بأنه "educational sandbox" (أقرب إلى بيئة تعليمية منه إلى تطبيق بمستوى الإنتاج).
+- هل BabyAGI ذكاء اصطناعي عام؟
+- لا. يذكر [شرح IBM](https://www.ibm.com/think/topics/babyagi) أن BabyAGI "is not an example of artificial general intelligence (AGI)"؛ فهو حلقة لإدارة المهام مبنية على استدعاءات نموذج لغوي.
+- كيف أشغّل نص BabyAGI الأصلي؟
+- استنسخ مستودع babyagi_archive، وثبّت requirements.txt، وانسخ .env.example إلى .env، واضبط OPENAI_API_KEY وOPENAI_API_MODEL وTABLE_NAME، ثم شغّل `python babyagi.py` كما يصف README. قرأت PromptQuorum هذه الخطوات في 22 ديسمبر 2026 ولم تشغّل النص.
+- وجدت PromptQuorum عند قراءة الشيفرة المصدرية في 22 ديسمبر 2026 أن شيفرة الوظائف المخزّنة تُنفَّذ بـ exec() وأن شيفرة لوحة التحكم لا تحتوي تسجيل دخول؛ ويقيّم تحليل الجاهزية في المستودع نفسه الأمان بـ 2/10. شغّله فقط في بيئة يمكن التخلص منها. هذا ليس تدقيقًا أمنيًا.
+- أنشأ Yohei Nakajima مشروع BabyAGI ونشره أول مرة عام 2023؛ ويصفه README بأنه يعمل عليه وحده في المساء وعطلات نهاية الأسبوع.
+- لم تُجرَ على المستودع الرئيسي (المبني على functionz) أي تعديلات على الشيفرة منذ 11 أكتوبر 2024؛ وآخر التزام فيه، في 31 يناير 2026، أضاف ملف توثيق، فبحسب قراءة PromptQuorum في 22 ديسمبر 2026 قد يكون غير مُصان. نص حلقة المهام الأصلي من 2023 مجمّد ولم يتلقَّ أي تحديث منذ نقله إلى مستودع babyagi_archive
+- يذكر README المستودع الرئيسي ترخيص MIT، ويدرج setup.py والبيانات الوصفية في PyPI تصنيف MIT، لكن PromptQuorum لم تجد فيه ملف LICENSE في 22 ديسمبر 2026 ولا يعرض GitHub له ترخيصًا. أما الأرشيف وBabyAGI 2o وBabyAGI 3 فيعرض GitHub لها ترخيص MIT.
+- النص المؤرشف من 2023 وحده يوثّق مسارًا محليًا: يذكر README الخاص به أنه يعمل مع Llama ومتغيراته عبر llama.cpp. أما README المستودع المُعاد بناؤه فلا يوثّق سوى مفتاح واجهة برمجة OpenAI ولا يذكر Ollama. قرأت PromptQuorum ملفَّي README في 22 ديسمبر 2026 ولم تشغّل أيًّا من النسختين.
+- تجربتان لاحقتان ومنفصلتان من Yohei Nakajima. يستكشف BabyAGI 2o وكيلًا ذاتي البناء بسيطًا يكتب أدواته ويسجّلها (آخر دفع في 19 أكتوبر 2024)؛ ويوصف BabyAGI 3 (أُنشئ مستودعه في 28 يناير 2026 وآخر دفع فيه في 7 مارس 2026) بأنه مساعد مستقل بسيط مع جدولة وإدارة أسرار وذاكرة قائمة على الرسوم البيانية. كلاهما
+- يمكن تنزيل البرنامج مجانًا وفق شروط الترخيص الموضحة أعلاه، ولم تجد PromptQuorum خطة مدفوعة ولا منتجًا مستضافًا ولا برنامج شراكة تسويقية في صفحات المشروع التي قرأتها. تشغيله بمفتاح واجهة برمجة OpenAI يترتب عليه رسوم استخدام OpenAI، كما يحذّر README الأرشيف من استخدام مرتفع لواجهة البرمجة.
+- قرأت PromptQuorum في 22 ديسمبر 2026 أن المستودع الرئيسي يحمل ${st.ar('babyagi')} نجمة على GitHub، وهو ما يعكس تأثيره بوصفه من أوائل مشاريع الوكلاء المستقلين انتشارًا. راجع المستودع مباشرة للاطلاع على الرقم الحالي لأن عدد النجوم يتغير باستمرار.
+- يذكر README المشروع أن شخصًا واحدًا يصونه "في المساء وعطلات نهاية الأسبوع" وأنه "غير مخصص للاستخدام في الإنتاج"؛ ويخلص ملف CODE_READINESS_ANALYSIS.md في المستودع نفسه إلى "NOT PRODUCTION READY".
+- ظهر كلاهما عام 2023 كمشروعين مبكرين منتشرين للوكلاء المستقلين. قرأت PromptQuorum أن أحدث إصدار لـ AutoGPT على GitHub مؤرخ في 21 ديسمبر 2026؛ أما التصميم الأصلي لـ BabyAGI فجُمّد عام 2024 وتحوّل مستودعه النشط إلى إطار وظائف أصغر يصونه شخص واحد، وآخر تعديل على شيفرته في 11 أكتوبر 2024.
+- المستودع الحالي المبني على functionz وREADME وCODE_READINESS_ANALYSIS.md، قُرئت في 22 ديسمبر 2026.
+- اللقطة المجمّدة من سبتمبر 2024 لنص حلقة المهام الأصلي مع ملف LICENSE بترخيص MIT؛ قُرئت في 22 ديسمبر 2026.
+- مستودع المشروع الجانبي BabyAGI 3 (أُنشئ في 28 يناير 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/yoheinakajima/babyagi-2o
+- yoheinakajima/babyagi-2o على GitHub
+- مستودع المشروع الجانبي BabyAGI 2o؛ قُرئ في 22 ديسمبر 2026.
+- https://pypi.org/project/babyagi/
+- سجل الإصدارات والبيانات الوصفية للحزمة (0.1.4، رُفعت في 11 أكتوبر 2024)؛ قُرئ في 22 ديسمبر 2026.
+- https://www.ibm.com/think/topics/babyagi
+- شرح لحلقة المهام وPinecone وإعادة البناء "BabyAGI 2" (بالإنجليزية)؛ قُرئ في 22 ديسمبر 2026.
+- https://docs.litellm.ai/docs/projects/babyagi
+- صفحة توثيق LiteLLM الخاصة بـ BabyAGI؛ قُرئت في 22 ديسمبر 2026.
+- https://github.com/Significant-Gravitas/AutoGPT
+- Significant-Gravitas/AutoGPT على GitHub
+- ملفات الترخيص وأحدث إصدار (21 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/crewAIInc/crewAI
+- crewAIInc/crewAI على GitHub
+- ترخيص MIT وأحدث إصدار (19 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/langchain-ai/langgraph
+- langchain-ai/langgraph على GitHub
+- ترخيص MIT وأحدث إصدار (22 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/langflow-ai/langflow
+- langflow-ai/langflow على GitHub
+- ترخيص MIT وأحدث إصدار (15 ديسمبر 2026)؛ قُرئ في 22 ديسمبر 2026.
+- https://github.com/reworkd/AgentGPT
+- reworkd/AgentGPT على GitHub
+- مستودع مؤرشف، ترخيص GPL-3.0، آخر دفع في 29 أبريل 2025؛ قُرئ في 22 ديسمبر 2026.
+- [مراجعة Hermes Agent: وكيل ذكاء اصطناعي ذاتي الاستضافة](/ar/power-local-llm/hermes-agent-review) — مراجعة PromptQuorum لوكيل مستقل ذاتي الاستضافة بذاكرة دائمة وحلقة مهارات، للقراء الذين يبحثون عن بديل لمعمارية BabyAGI التاريخية.
+- [وكلاء الذكاء الاصطناعي المحليون في 2026: ما يعمل فعلاً (وما يستمر في الفشل)](/ar/power-local-llm/autonomous-local-agents-actually-work) — مقارنة مُختبرة لحزم الوكلاء المحليين، للقراء الذين يحتاجون إعدادًا محليًا فعّالًا بدلًا من مرجع تاريخي مثل BabyAGI.
+- [Langflow: أداة بصرية مفتوحة المصدر أصبحت ملكًا لـ IBM](/ar/power-local-llm/langflow-visual-ai-orchestration-review) — أداة بناء مرئية للوكلاء/RAG للمقارنة.
+- BabyAGI란? 개요·라이선스·로컬 LLM 지원 리뷰
+- BabyAGI는 2023년 "자율 AI 에이전트"라는 표현을 대중화한 프로젝트다——스스로 할 일 목록을 만들고, 이를 처리하고, 결과로부터 새로운 작업을 생성하는 작은 Python 스크립트였다. 오늘날 설치할 수 있는 프로젝트는 더 이상 그 스크립트가 아니다. 개발자 Yohei Nakajima는 이를 전혀 다른 아키텍처로 재구축했고, 원본 코드는 별도의 아카이브 저장소에 동결된 채로 남아 있다. PromptQuorum은 2026년 12월 22일에 GitHub 저장소, PyPI 페이지, 프로젝트 파일을 읽었으며 BabyAGI를 실행하
+- BabyAGI란? PromptQuorum이 GitHub를 읽었다: 마지막 코드 변경 2024년 10월 11일, README는 MIT, LICENSE 파일 없음, llama.cpp는 아카이브에만.
+- BabyAGI는 Yohei Nakajima가 2023년에 만든 오픈소스 자율 에이전트 프로젝트다. 마지막 코드 변경은 2024년 10월 11일이고 README는 MIT라고 밝히며, 2023년의 작업 루프 스크립트는 별도의 아카이브에 있다.
+- BabyAGI의 메인 저장소([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi))는 functionz라는 함수 관리 프레임워크를 중심으로 2024년에 재구축된 버전이며, Yohei Nakajima 한 사람이 관리한다. 마지막 코드 변경은 2024년 10월 11일이고, 2026년 1월 31일의 마지막 푸시는 문서 파일만 추가했으므로 유지보수가 중단되었을 수 있다. BabyAGI를 유명하게 만든 2023년의 원본 작업 루프 스크립트는 별도의 babya
+- 현재 메인 저장소: GitHub 스타 ${st.ko('babyagi')}개; README는 MIT라고 밝히지만 PromptQuorum은 2026년 12월 22일에 저장소에서 LICENSE 파일을 찾지 못했고 GitHub도 라이선스를 표시하지 않음; 2024년 functionz 프레임워크로 재구축
+- 원본 바이럴 스크립트: 2024년 9월부터 babyagi_archive 저장소에 동결되어 있으며 MIT LICENSE 파일이 있고 이후 개발 없음
+- 로컬 모델: 아카이브된 스크립트의 README에는 llama.cpp가 문서화되어 있고(.env.example에는 Llama, Alpaca, Vicuna, GPT4All이 적혀 있다), 재구축된 저장소의 README에는 OpenAI API 키만 문서화되어 있음
+- PromptQuorum이 읽은 프로젝트 페이지에서는 유료 제품이나 제휴 프로그램을 찾지 못했음
+- 릴리스: PyPI에는 0.1.4(2024년 10월 11일 업로드)가 올라 있고, 저장소에는 GitHub 릴리스가 없으며 태그는 2023년 4월 23일자 v0.1.0 하나뿐임
+- 보안: 소스 코드는 저장된 함수 코드에 exec()를 호출하고, PromptQuorum은 대시보드의 로그인 코드를 찾지 못했으며, 저장소 자체의 준비 상태 분석은 보안을 2/10으로 평가함
+- BabyAGI는 Yohei Nakajima가 2023년에 만든 오픈소스 자율 에이전트 프로젝트로 README는 MIT 라이선스라고 밝힌다. 바이럴이 된 원본 작업 루프 스크립트는 아카이브 저장소에 동결되어 있고, 메인 저장소는 functionz라는 다른 프레임워크를 중심으로 2024년에 재구축된 버전이다.
+- 모두가 기억하는 BabyAGI——스스로 할 일 목록을 만들고 처리하던 스크립트——는 아카이브에 남아 있지만 오늘 설치하는 것은 아니다. 현재 저장소는 AI가 등록하고 호출할 수 있는 함수를 위한, 더 작고 1인이 관리하는 프레임워크이며 README에는 OpenAI API 키만 문서화되어 있다. 반면 아카이브된 스크립트에는 로컬 모델용 llama.cpp 경로가 문서화되어 있다.
+- 메인 저장소의 README는 MIT라고 밝히지만 LICENSE 파일은 없다. 아카이브, BabyAGI 2o, BabyAGI 3는 GitHub에서 MIT 라이선스로 표시된다
+- 로컬 모델: 아카이브된 스크립트의 README만 경로(llama.cpp)를 문서화하며, 메인 저장소는 OpenAI API 키만 문서화한다
+- PromptQuorum이 읽은 프로젝트 페이지에서는 상용 제품, 유료 요금제, 제휴 프로그램을 찾지 못했음
+- 보안: 프레임워크는 저장된 함수 코드를 exec()로 실행하며, PromptQuorum은 대시보드 코드에서 로그인을 찾지 못했음
+- 2026년 1월 31일 이후 업데이트가 없습니다. PromptQuorum이 2026년 12월 22일에 저장소를 읽기 325일 전이며, 그 업데이트도 문서 파일 추가뿐이었습니다. 마지막 코드 변경은 2024년 10월 11일입니다. 유지보수가 중단되었을 수 있고, GitHub 공개 릴리스가 없으며, README도 실험적이라고 밝힙니다. 의존하기 전에 저장소를 확인하세요.
+- 그 원본 스크립트는 더 이상 활성 코드베이스가 아니다. 자체 README는 분명히 밝힌다: "This project has been archived and moved to the babyagi_archive repo (September 2024 snapshot)." 오늘날 [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) 저장소에는 다른 프로젝트가 있다——README는 이를 "self-building autonomous agent를 위한 실험적 
+- 커밋 "upgraded default model to 4o-mini"; 같은 날 PyPI에 0.1.4가 올라옴
+- [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md) 추가(문서만); 코드를 "NOT PRODUCTION READY"로 평가
+- PromptQuorum은 2026년 12월 22일에 GitHub 저장소, PyPI 페이지, 프로젝트 파일을 읽었다. PromptQuorum은 BabyAGI를 설치하거나 실행하지 않았다.
+- BabyAGI([github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi))는 자율 AI 에이전트를 구축하기 위한 오픈소스 Python 프레임워크다. README는 MIT 라이선스로 공개되었다고 밝히지만, PromptQuorum은 2026년 12월 22일에 저장소에서 LICENSE 파일을 찾지 못했다. 현재 형태는 functionz를 중심으로 한다——메타데이터(의존성, 필요한 API 키, 설명)를 포함해 Python 함수를 등록하고, 실행하고, 로컬 웹 대
+- `pip install babyagi`로 설치 가능 (PyPI에는 2024년 10월 11일에 업로드된 0.1.4가 올라 있으며, 메타데이터는 Python 3.6 이상, pyproject.toml은 3.10 이상 3.12 미만으로 적혀 있다)
+- requirements.txt에 적힌 의존성: Flask, SQLAlchemy(2.0 미만), cryptography, scikit-learn, litellm, openai
+- 단일 목표 루프였다: 한 LLM 호출이 목표를 향한 작업 목록을 생성하고, 다른 호출이 우선순위에 따라 재정렬하고, 세 번째가 OpenAI API를 통해 최상위 작업을 실행하며, 결과는 벡터 데이터베이스에 저장되어 향후 작업 생성이 과거 결과를 참조할 수 있었다. 패키지가 아닌 독립 스크립트로 실행되었다. 아카이브의 README는 기본 모델을 gpt-3.5-turbo로, 벡터 데이터베이스로 Chroma와 Weaviate를 언급한다. .env.example은 로컬 Chroma를 기본값으로 하고 Weaviate와 Pinecone을 선택
+- 고정된 작업 루프 대신, 현재의 babyagi 패키지는 임의의 Python 함수를 등록하고, 그 의존성을 추적하며, 대시보드나 프로그래밍 방식으로 실행할 수 있게 한다. 설명된 작업에 맞춰 LLM으로 새 함수를 작성하는 "self-build" 초안 기능을 제공하지만, README는 이를 실험적이라고 표시하며 생성된 코드가 "개선이 필요할 수 있다"고 경고한다. IBM의 해설은 이 재구축을 "BabyAGI 2"라고 부른다.
+- 원본 BabyAGI 스크립트는 어떻게 작동하고, 어떻게 실행하는가?
+- **원본 스크립트는 끝없는 루프 하나를 돌린다: 목록의 첫 작업을 가져와 LLM으로 실행하고, 결과를 저장하고, 거기서 새 작업을 만들고, 목록을 재정렬한다.** PromptQuorum은 2026년 12월 22일에 2024년 9월 스냅샷인 [babyagi_archive 저장소](https://github.com/yoheinakajima/babyagi_archive)의 README를 읽었으며, 아래 내용은 그 README를 따른다.
+- 루프: 첫 작업을 꺼내 실행 에이전트(기본값은 OpenAI API)에 보내고, 결과를 보강해 벡터 데이터베이스에 저장한 뒤, 새 작업을 만들고 목록의 우선순위를 다시 정한다
+- 모델: README에 따르면 "all OpenAI models, as well as Llama and its variations through Llama.cpp"(모든 OpenAI 모델과 llama.cpp를 통한 Llama 및 그 변형)와 함께 작동하며 기본 모델은 gpt-3.5-turbo다
+- 실행: [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)를 클론하고(README의 클론 명령은 다른 코드를 담은 재구축된 babyagi 저장소를 가리킨다), requirements.txt를 설치하고, .env.example을 .env로 복사하고, OPENAI_API_KEY, OPENAI_API_MODEL, TABLE_NAME을 설정한 뒤 `python babyagi.py` 또는 `docker-compose up`으로 시작한다
+- 비용: README는 스크립트를 계속 실행하면 API 사용량이 많아질 수 있다고 경고한다
+- PromptQuorum은 README에서 이 단계들을 읽었을 뿐 스크립트를 실행하지는 않았다.
+- **로컬 모델로 가는 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며, 재구축된 BabyAGI 저장소에는 OpenAI API 키만 문서화되어 있다.** PromptQuorum은 2026년 12월 22일에 두 README를 읽었고 어느 버전도 실행하지 않았다.
+- 아카이브된 스크립트의 README는 llama.cpp를 통해 Llama와 그 변형으로 작동한다고 밝힌다. 설정에는 llama-cpp 패키지, 직접 준비한 모델 가중치, 설정 파일의 `LLAMA_MODEL_PATH`와 `LLM_MODEL=llama`(또는 `-l` 옵션)가 필요하다
+- 재구축된 functionz 저장소는 `babyagi.add_key_wrapper(\'openai_api_key\', ...)`로 자격 증명을 저장한다. README에는 Ollama, LM Studio 등 다른 로컬 서버에 대한 언급이 없고, 함께 제공되는 함수 팩은 고정된 모델 이름(예: gpt-4o, gpt-4o-mini)을 litellm 라이브러리에 넘긴다
+- [LiteLLM 문서](https://docs.litellm.ai/docs/projects/babyagi)는 BabyAGI가 여러 LLM 제공업체에 걸쳐 에이전트 루프를 실행하기 위해 litellm에 의존한다고 설명한다. PromptQuorum은 함수 팩을 로컬 서버로 향하게 하는 BabyAGI 설정이 문서화된 것을 찾지 못했다
+- 별도 저장소인 BabyAGI 2o는 README에 `LITELLM_MODEL` 설정과 "any other models supported by litellm that support tool calling"(도구 호출을 지원하는 litellm 지원 모델)을 적어 두었다. 마지막 푸시는 2024년 10월 19일이다
+- 이는 이 사이트 독자에게 공백이다: [로컬 에이전트 용도로 평가된 Cline이나 Continue.dev](/ko/power-local-llm/autonomous-local-agents-actually-work)와 같은 도구 호출 하네스와 달리, 자체 호스팅 모델로 가는 경로를 문서화한 것은 아카이브된 BabyAGI 스크립트뿐이며 PromptQuorum은 그 경로를 시도해 보지 않았다
+- 목표가 자율 에이전트 루프를 완전히 로컬 하드웨어에서 실행하는 것이라면, README가 로컬 경로(llama.cpp)를 문서화한 BabyAGI 버전은 아카이브된 스크립트뿐이며 그것도 2023년의 스냅샷이다. BabyAGI는 주로 역사적 참고자료이자 작은 함수 프레임워크로 취급하라.
+- 패키지를 설치한다: `pip install babyagi`. PyPI에는 2024년 10월 11일에 업로드된 0.1.4 버전이 올라 있다.
+- 대시보드를 시작하는 최소 스크립트를 작성한다: `import babyagi` 다음 `app = babyagi.create_app(\'/dashboard\')`와 `app.run(host=\'0.0.0.0\', port=8080)`. 0.0.0.0에 바인딩하면 네트워크의 다른 기기에서도 대시보드에 접속할 수 있으며, 127.0.0.1에 바인딩하면 내 컴퓨터에서만 접속된다.
+- README에는 OpenAI API 키(`add_key_wrapper(\'openai_api_key\', ...)`)가 문서화되어 있고, PromptQuorum이 읽은 함수 팩은 고정된 OpenAI 모델 이름(예: gpt-4o, gpt-4o-mini, 플러그인 하나는 gpt-3.5-turbo)을 litellm에 넘긴다. PromptQuorum은 BabyAGI를 실행하지 않았으므로 다른 제공업체는 시도하지 않았다.
+- 프로젝트의 pyproject.toml은 Python 3.10 이상 3.12 미만을 지정하며 Flask와 소수의 지원 패키지도 함께 필요하다. 0.1.4의 PyPI 메타데이터는 Python 3.6 이상이라고 적어 두 기재가 서로 어긋난다(2026년 12월 22일에 읽음).
+- BabyAGI를 안전하게 실행할 수 있나? 소스 코드가 보여 주는 것
+- **BabyAGI는 저장된 함수 코드를 실행하며 PromptQuorum은 대시보드 코드에서 로그인을 찾지 못했으므로, 버릴 수 있는 컴퓨터나 컨테이너에서만 실행하라.** PromptQuorum은 2026년 12월 22일에 저장소의 소스 코드와 저장소 자체의 CODE_READINESS_ANALYSIS.md를 읽었으며, 소프트웨어를 실행하거나 공격하지는 않았다.
+- 코드 실행: `functionz/core/execution.py`는 각 함수의 저장된 코드에 Python의 `exec()`를 호출하고, 선언된 의존성을 위해 하위 프로세스로 `pip install`을 실행한다
+- 비밀 값: 같은 파일이 저장된 모든 비밀 키를 각 함수의 스코프에 주입하며, `db/models.py`는 암호화 키를 평문 `encryption_key.json` 파일에 기록한다
+- 접근: 대시보드와 API 모듈에서 auth, login, token, password를 검색했으나 일치하는 항목이 없었고, README 예제는 서버를 0.0.0.0에 바인딩한다
+- 저장소 자체의 [CODE_READINESS_ANALYSIS.md](https://github.com/yoheinakajima/babyagi/blob/main/CODE_READINESS_ANALYSIS.md)(2026년 1월 31일 추가)는 "NOT PRODUCTION READY"로 결론짓고 보안 2/10, 테스트 0/10, 종합 3/10으로 평가한다
+- BabyAGI 2o의 README는 의존성을 설치하고 LLM 출력에서 나온 코드를 실행한다고 밝히며 안전한 환경에서 실행하라고 안내한다
+- 소스 코드를 읽고 얻은 관찰이며 보안 감사가 아니다.
+- Ollama나 LM Studio로 가는 경로가 필요한 경우——어느 README에도 언급이 없고 llama.cpp를 문서화한 것은 아카이브된 스크립트뿐임
+- BabyAGI는 AutoGPT와 2023년의 바이럴한 출발점을 공유하며, 그 함수-그래프 접근 방식은 더 최신 오케스트레이션 프레임워크와의 비교를 유도한다. 유지보수 활동이 가장 뚜렷한 차이점이다. 유지보수 열의 각 칸은 PromptQuorum이 2026년 12월 22일에 GitHub에서 읽은 최신 릴리스 또는 마지막 코드 변경을 보여 준다.
+- MIT (README 기재, LICENSE 파일 없음)
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- 아카이브됨, 마지막 푸시 2025년 4월 29일
+- BabyAGI를 유명하게 만든 작업 생성-우선순위 지정-실행 루프는 babyagi_archive 저장소에 동결된 스냅샷으로만 보존되어 있다. 활성 상태인 babyagi 저장소는 2024년부터 함수 등록에 기반한 다른 프로젝트다. PromptQuorum이 2026년 12월 22일에 읽은 한국어 해설([Kanaries 한국어 가이드](https://docs.kanaries.net/ko/articles/babyagi-chatgpt), [velog 글](https://velog.io/@yeongsang2/babyagi-Agent-ai) 등
+- 재구축된 코드베이스에는 OpenAI API 키만 문서화되어 있고, 그 함수 팩은 고정된 OpenAI 모델 이름을 litellm에 넘긴다. llama.cpp를 통한 로컬 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며 PromptQuorum은 그 경로를 시도해 보지 않았다.
+- 실수 4: 원본 스크립트를 얻으려고 잘못된 저장소를 클론함
+- babyagi_archive의 README는 [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi)를 클론하라고 안내하지만, 그곳에는 지금 functionz 재구축 버전이 있다. 2023년 루프를 얻으려면 [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)를 클론하라.
+- BabyAGI는 Yohei Nakajima가 만든 오픈소스 자율 에이전트 프로젝트다. 2023년 버전은 작업을 만들고 우선순위를 정해 LLM으로 반복 실행하는 Python 스크립트였고, 지금 GitHub의 저장소는 functionz라는 2024년 재구축 버전이다. PromptQuorum은 2026년 12월 22일에 두 저장소를 모두 읽었다.
+- Baby AGI는 BabyAGI와 같은 것인가?
+- 그렇다. "Baby AGI"는 BabyAGI의 흔한 표기로, Yohei Nakajima가 2023년에 공개한 오픈소스 자율 에이전트 프로젝트를 가리킨다. 이름은 AGI(범용 인공지능)를 연상시키지만, [IBM의 해설](https://www.ibm.com/think/topics/babyagi)은 BabyAGI가 "is not an example of artificial general intelligence (AGI)"라고 밝힌다.
+- README는 현재 저장소를 스스로 구축하는 자율 에이전트를 위한 실험적 프레임워크로 설명한다. [IBM의 해설](https://www.ibm.com/think/topics/babyagi)은 BabyAGI를 "educational sandbox"(프로덕션급 애플리케이션이라기보다 교육용 샌드박스에 가깝다)이라고 부른다.
+- 아니다. [IBM의 해설](https://www.ibm.com/think/topics/babyagi)은 BabyAGI가 "is not an example of artificial general intelligence (AGI)"라고 밝힌다. LLM 호출에 기반한 작업 관리 루프다.
+- 원본 BabyAGI 스크립트는 어떻게 실행하는가?
+- babyagi_archive 저장소를 클론하고, requirements.txt를 설치하고, .env.example을 .env로 복사하고, OPENAI_API_KEY, OPENAI_API_MODEL, TABLE_NAME을 설정한 뒤 README의 설명대로 `python babyagi.py`를 실행한다. PromptQuorum은 2026년 12월 22일에 이 단계들을 읽었을 뿐 스크립트를 실행하지는 않았다.
+- PromptQuorum이 2026년 12월 22일에 소스 코드를 읽은 결과, 저장된 함수 코드는 exec()로 실행되고 대시보드 코드에는 로그인이 없었다. 저장소 자체의 준비 상태 분석은 보안을 2/10으로 평가한다. 버릴 수 있는 환경에서만 실행하라. 이는 보안 감사가 아니다.
+- Yohei Nakajima가 BabyAGI를 만들어 2023년에 처음 공개했다. README는 그가 저녁과 주말에 혼자 작업한다고 밝힌다.
+- 메인 저장소(functionz 기반)는 2024년 10월 11일 이후 코드 변경이 없고, 2026년 1월 31일의 마지막 커밋은 문서 파일 추가였으므로 PromptQuorum이 2026년 12월 22일에 읽은 바로는 유지보수가 중단되었을 수 있다. 2023년의 원본 작업 루프 스크립트는 동결되어 있으며 2024년 9월 babyagi_archive 저장소로 옮겨진 뒤 업데이트가 없다.
+- 메인 저장소의 README는 MIT라고 밝히고 setup.py와 PyPI 메타데이터도 MIT 분류자를 적고 있지만, PromptQuorum은 2026년 12월 22일에 그 안에서 LICENSE 파일을 찾지 못했고 GitHub도 라이선스를 표시하지 않는다. 아카이브, BabyAGI 2o, BabyAGI 3는 GitHub에서 MIT 라이선스로 표시된다.
+- 로컬 경로를 문서화한 것은 아카이브된 2023년 스크립트뿐이며, 그 README는 llama.cpp를 통해 Llama와 그 변형으로 작동한다고 밝힌다. 재구축된 저장소의 README에는 OpenAI API 키만 문서화되어 있고 Ollama는 언급되지 않는다. PromptQuorum은 2026년 12월 22일에 두 README를 읽었고 어느 버전도 실행하지 않았다.
+- Yohei Nakajima의 이후 별도 실험이다. BabyAGI 2o는 자기 도구를 직접 작성하고 등록하는 최소한의 자기 구축 에이전트를 탐구한다(마지막 푸시 2024년 10월 19일). BabyAGI 3(저장소 생성 2026년 1월 28일, 마지막 푸시 2026년 3월 7일)는 일정 관리, 비밀 값 관리, 그래프 기반 메모리를 갖춘 최소한의 자율 어시스턴트로 소개된다. 둘 다 메인 babyagi 프로젝트와는 별개의 저장소다.
+- 위에서 설명한 라이선스 조건에 따라 무료로 내려받을 수 있으며, PromptQuorum이 읽은 프로젝트 페이지에서는 유료 요금제, 호스팅 제품, 제휴 프로그램을 찾지 못했다. OpenAI API 키로 실행하면 OpenAI 사용 요금이 발생하고, 아카이브의 README도 API 사용량이 많아질 수 있다고 경고한다.
+- PromptQuorum은 2026년 12월 22일에 메인 저장소의 GitHub 스타 ${st.ko('babyagi')}개를 읽었으며, 이는 초기 바이럴 자율 에이전트 프로젝트 중 하나로서의 영향력을 보여 준다. 스타 수는 계속 변하므로 현재 숫자는 저장소에서 직접 확인하라.
+- 프로젝트 자체 README는 1인이 "저녁과 주말에" 유지보수하며 "본 프로덕션 사용을 의도하지 않았다"고 밝히고, 저장소 자체의 CODE_READINESS_ANALYSIS.md도 "NOT PRODUCTION READY"로 결론짓는다.
+- 둘 다 2023년에 초기 바이럴 자율 에이전트 프로젝트로 등장했다. PromptQuorum은 AutoGPT의 최신 GitHub 릴리스가 2026년 12월 21일자인 것을 읽었다. BabyAGI의 원래 설계는 2024년에 동결되었고 활성 저장소는 더 작고 1인이 관리하는 함수 프레임워크로 바뀌었으며 마지막 코드 변경은 2024년 10월 11일이다.
+- GitHub의 yoheinakajima/babyagi
+- 현재 functionz 기반 저장소, README, CODE_READINESS_ANALYSIS.md. 2026년 12월 22일에 읽음.
+- GitHub의 yoheinakajima/babyagi_archive
+- 원본 작업 루프 스크립트의 2024년 9월 동결 스냅샷으로 MIT LICENSE 파일이 있음. 2026년 12월 22일에 읽음.
+- GitHub의 yoheinakajima/babyagi3
+- 사이드 프로젝트 BabyAGI 3 저장소(2026년 1월 28일 생성). 2026년 12월 22일에 읽음.
+- https://github.com/yoheinakajima/babyagi-2o
+- GitHub의 yoheinakajima/babyagi-2o
+- 사이드 프로젝트 BabyAGI 2o 저장소. 2026년 12월 22일에 읽음.
+- https://pypi.org/project/babyagi/
+- 릴리스 이력과 패키지 메타데이터(0.1.4, 2024년 10월 11일 업로드). 2026년 12월 22일에 읽음.
+- https://www.ibm.com/think/topics/babyagi
+- 작업 루프, Pinecone, "BabyAGI 2" 재구축에 대한 해설(영어). 2026년 12월 22일에 읽음.
+- https://docs.litellm.ai/docs/projects/babyagi
+- BabyAGI에 대한 LiteLLM 문서 페이지. 2026년 12월 22일에 읽음.
+- https://github.com/Significant-Gravitas/AutoGPT
+- GitHub의 Significant-Gravitas/AutoGPT
+- 라이선스 파일과 최신 릴리스(2026년 12월 21일). 2026년 12월 22일에 읽음.
+- https://github.com/crewAIInc/crewAI
+- MIT 라이선스와 최신 릴리스(2026년 12월 19일). 2026년 12월 22일에 읽음.
+- https://github.com/langchain-ai/langgraph
+- GitHub의 langchain-ai/langgraph
+- MIT 라이선스와 최신 릴리스(2026년 12월 22일). 2026년 12월 22일에 읽음.
+- https://github.com/langflow-ai/langflow
+- GitHub의 langflow-ai/langflow
+- MIT 라이선스와 최신 릴리스(2026년 12월 15일). 2026년 12월 22일에 읽음.
+- https://github.com/reworkd/AgentGPT
+- 아카이브된 저장소, GPL-3.0, 마지막 푸시 2025년 4월 29일. 2026년 12월 22일에 읽음.
+- [Hermes Agent 리뷰: 셀프 호스팅 AI 에이전트](/ko/power-local-llm/hermes-agent-review) — 지속적 메모리와 스킬 루프를 갖춘 셀프 호스팅 자율 에이전트에 대한 PromptQuorum의 리뷰로, BabyAGI의 역사적 아키텍처를 대체할 것을 찾는 독자를 위한 글.
+- [Langflow 리뷰: MIT 라이선스 오픈소스, 이제는 IBM 소유](/ko/power-local-llm/langflow-visual-ai-orchestration-review) — 비교를 위한 비주얼 에이전트/RAG 빌더.
