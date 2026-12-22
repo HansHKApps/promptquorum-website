@@ -1452,3 +1452,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,https://www.promptquorum.com/smart-home/private-smart-home-gdpr,1868,2814,1337,391,71.6,20.9,1,29105257c,34ac243d4
 2026-12-22,batch3,/smart-home/private-smart-home-gdpr,1868,2814,1337,391,71.6,20.9,1,29105257c,5fad79879
 2026-12-22,batch3,/prompt-bites/best-local-llm-customer-support-chatbot,1192,2860,1736,68,145.6,5.7,1,4bc0849d5,e646531ec
+2026-12-22,batch3,/power-local-llm/libredb-studio-review,2270,3588,1479,161,65.2,7.1,1,1c9b2bd3a,644f8ca60
