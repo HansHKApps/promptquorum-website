@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 448,
+    "totalCount": 449,
     "capped": true
   },
   "llama.cpp": {
@@ -5470,7 +5470,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 36,
+    "totalCount": 37,
     "capped": true
   },
   "faster-whisper": {
@@ -5525,6 +5525,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "smartsub-review",
+        "title": "SmartSub Review: Subtitles, Translation and Dubbing",
+        "url": "/power-local-llm/smartsub-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "transcriptionsuite-review",
         "title": "TranscriptionSuite Review: Free Local Speech-to-Text with Speaker Labels",
         "url": "/power-local-llm/transcriptionsuite-review",
@@ -5546,17 +5554,9 @@
         "url": "/power-local-llm/build-local-voice-assistant-2026",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "jarvis-mac-review",
-        "title": "Jarvis (Mac) Review: Offline Voice AI for macOS",
-        "url": "/power-local-llm/jarvis-mac-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 20,
+    "totalCount": 21,
     "capped": true
   },
   "Piper TTS": {
@@ -17939,6 +17939,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "SmartSub": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "smartsub-review",
+        "title": "SmartSub Review: Subtitles, Translation and Dubbing",
+        "url": "/power-local-llm/smartsub-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Note Companion": {

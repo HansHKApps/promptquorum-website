@@ -188,6 +188,7 @@ import { app as app_voiceink } from './apps/voiceink'
 import { app as app_macparakeet } from './apps/macparakeet'
 import { app as app_murmure } from './apps/murmure'
 import { app as app_voicetypr } from './apps/voicetypr'
+import { app as app_smartsub } from './apps/smartsub'
 import { app as app_note_companion } from './apps/note-companion'
 import { app as app_appflowy } from './apps/appflowy'
 import { app as app_orcah_studio } from './apps/orcah-studio'
@@ -919,6 +920,7 @@ export const localAiApps: ToolRecord[] = [
   app_macparakeet,
   app_murmure,
   app_voicetypr,
+  app_smartsub,
   app_note_companion,
   app_appflowy,
   app_orcah_studio,
