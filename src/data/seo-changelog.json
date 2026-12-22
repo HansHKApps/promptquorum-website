@@ -125672,9 +125672,9 @@
     "date": "2026-12-22T08:12:05.212Z",
     "fields": [
       {
-        "field": "seoTitle+metaDescription (en)",
+        "field": "seoTitle (9 locales) + intro GitHub link",
         "old": "Snug Protocol Explained: Portable AI-Built Personal Apps",
-        "new": "What Is Snug Protocol? Portable AI-Built Apps Explained"
+        "new": "What Is Snug? Open-Source Personal AI Apps in One File"
       }
     ],
     "queries": [

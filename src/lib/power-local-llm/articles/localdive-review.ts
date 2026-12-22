@@ -105,14 +105,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "You start it once from the command line and speak or type a request. A local model picks each action from the screen and the accessibility tree; risky actions need your confirmation, and Escape pressed twice stops a task."
+            "text": "You start it once from the command line and speak or type a request. A local model picks each action from the screen and the accessibility tree; according to the project, risky actions need your confirmation and Escape pressed twice stops a task."
           }
         ],
         "items": [
           "Free Apache-2.0 open-source agent from Eschatia Labs for macOS, Windows and Linux (X11 sessions; Wayland has limits), installed with npm, Homebrew, Scoop, uv or pipx.",
           "The default profiles use local models through Ollama (tiny for 8 GB of RAM, balanced for 16 GB, max for a 24 GB GPU or Apple silicon with 32 GB); voice is optional.",
           "According to the project it has no telemetry and no account, and with local endpoints screenshots, audio and prompts stay on your computer; a remote endpoint or a hosted MCP client changes that.",
-          "It controls your mouse, keyboard, screen and microphone: risky actions need confirmation, dry run previews actions, and the repository was created on 15 December 2026."
+          "It controls your mouse, keyboard, screen and microphone: according to the project, risky actions need confirmation and dry run previews actions; the repository was created on 15 December 2026."
         ]
       },
       "getIt": {
@@ -242,7 +242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "The microphone stays open while voice is on and unmuted; you can mute it from the tray, use push-to-talk or turn listening off, and the project says audio is processed by a local speech model.",
           "Screen text can carry prompt injection: the project says it marks screen text as untrusted and checks actions in a safety policy outside the model, but that hostile text can still mislead the model.",
-          "Risky actions such as sending, deleting, paying, installing, typing in a terminal or entering passwords need confirmation unless you use the yolo or allow-risky overrides; dry run previews actions and Escape pressed twice stops a task.",
+          "According to the project, risky actions such as sending, deleting, paying, installing, typing in a terminal or entering passwords need confirmation unless you use the yolo or allow-risky overrides; dry run previews actions and Escape pressed twice stops a task.",
           "Actions are logged as JSON lines on your machine; the project warns that the log can contain private text, so review it before sharing a bug report.",
           "Limits stated by the project: Linux works on X11 sessions (Wayland has input and capture limits), and controlling an elevated Windows app needs localdive to run elevated too.",
           "PromptQuorum did not inspect network traffic or test these safety controls."
@@ -423,14 +423,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Sie starten ihn einmal über die Kommandozeile und sprechen oder tippen eine Anfrage. Ein lokales Modell wählt jede Aktion anhand von Bildschirm und Bedienungshilfen-Baum; riskante Aktionen brauchen Ihre Bestätigung, und zweimal Escape stoppt eine Aufgabe."
+            "text": "Sie starten ihn einmal über die Kommandozeile und sprechen oder tippen eine Anfrage. Ein lokales Modell wählt jede Aktion anhand von Bildschirm und Bedienungshilfen-Baum; laut Projekt brauchen riskante Aktionen Ihre Bestätigung, und zweimal Escape stoppt eine Aufgabe."
           }
         ],
         "items": [
           "Kostenloser Open-Source-Agent von Eschatia Labs unter Apache-2.0 für macOS, Windows und Linux (X11-Sitzungen; Wayland hat Einschränkungen), installierbar mit npm, Homebrew, Scoop, uv oder pipx.",
           "Die Standardprofile nutzen lokale Modelle über Ollama (tiny für 8 GB RAM, balanced für 16 GB, max für eine 24-GB-GPU oder Apple Silicon mit 32 GB); Sprache ist optional.",
           "Laut Projekt gibt es keine Telemetrie und kein Konto, und mit lokalen Endpunkten bleiben Screenshots, Audio und Prompts auf Ihrem Rechner; ein entfernter Endpunkt oder ein gehosteter MCP-Client ändert das.",
-          "Er steuert Maus, Tastatur, Bildschirm und Mikrofon: Riskante Aktionen brauchen eine Bestätigung, ein Probelauf zeigt Aktionen vorab, und das Repository wurde am 15. Dezember 2026 angelegt."
+          "Er steuert Maus, Tastatur, Bildschirm und Mikrofon: Laut Projekt brauchen riskante Aktionen eine Bestätigung und ein Probelauf zeigt Aktionen vorab; das Repository wurde am 15. Dezember 2026 angelegt."
         ]
       },
       "getIt": {
@@ -560,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Das Mikrofon bleibt offen, solange Sprache an und nicht stummgeschaltet ist; Sie können es über das Tray stummschalten, Push-to-talk nutzen oder das Zuhören ausschalten, und laut Projekt verarbeitet ein lokales Sprachmodell das Audio.",
           "Bildschirmtext kann Prompt Injection enthalten: Laut Projekt wird er als nicht vertrauenswürdig markiert und eine Sicherheitsrichtlinie außerhalb des Modells prüft Aktionen, doch feindlicher Text kann das Modell weiterhin in die Irre führen.",
-          "Riskante Aktionen wie Senden, Löschen, Bezahlen, Installieren, Tippen in einem Terminal oder Passworteingaben brauchen eine Bestätigung, außer Sie nutzen die Overrides yolo oder allow-risky; ein Probelauf zeigt Aktionen vorab, und zweimal Escape stoppt eine Aufgabe.",
+          "Laut Projekt brauchen riskante Aktionen wie Senden, Löschen, Bezahlen, Installieren, Tippen in einem Terminal oder Passworteingaben eine Bestätigung, außer Sie nutzen die Overrides yolo oder allow-risky; ein Probelauf zeigt Aktionen vorab, und zweimal Escape stoppt eine Aufgabe.",
           "Aktionen werden als JSON-Zeilen auf Ihrem Rechner protokolliert; laut Projekt kann das Protokoll private Texte enthalten, prüfen Sie es also vor dem Teilen eines Fehlerberichts.",
           "Vom Projekt genannte Grenzen: Linux funktioniert in X11-Sitzungen (Wayland hat Einschränkungen bei Eingabe und Aufnahme), und für eine App mit erhöhten Rechten unter Windows muss localdive ebenfalls mit erhöhten Rechten laufen.",
           "PromptQuorum hat den Netzwerkverkehr nicht untersucht und diese Sicherheitsfunktionen nicht getestet."
@@ -741,14 +741,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Lo inicias una vez desde la línea de comandos y hablas o escribes una petición. Un modelo local elige cada acción a partir de la pantalla y el árbol de accesibilidad; las acciones de riesgo requieren tu confirmación y pulsar Escape dos veces detiene una tarea."
+            "text": "Lo inicias una vez desde la línea de comandos y hablas o escribes una petición. Un modelo local elige cada acción a partir de la pantalla y el árbol de accesibilidad; según el proyecto, las acciones de riesgo requieren tu confirmación y pulsar Escape dos veces detiene una tarea."
           }
         ],
         "items": [
           "Agente de código abierto gratuito con licencia Apache-2.0 de Eschatia Labs para macOS, Windows y Linux (sesiones X11; Wayland tiene limitaciones), que se instala con npm, Homebrew, Scoop, uv o pipx.",
           "Los perfiles por defecto usan modelos locales mediante Ollama (tiny para 8 GB de RAM, balanced para 16 GB, max para una GPU de 24 GB o Apple silicon con 32 GB); la voz es opcional.",
           "Según el proyecto no tiene telemetría ni cuenta, y con puntos de acceso locales las capturas, el audio y los prompts se quedan en tu equipo; un punto de acceso remoto o un cliente MCP alojado lo cambia.",
-          "Controla tu ratón, teclado, pantalla y micrófono: las acciones de riesgo requieren confirmación, la ejecución en seco muestra las acciones de antemano y el repositorio se creó el 15 de diciembre de 2026."
+          "Controla tu ratón, teclado, pantalla y micrófono: según el proyecto, las acciones de riesgo requieren confirmación y la ejecución en seco muestra las acciones de antemano; el repositorio se creó el 15 de diciembre de 2026."
         ]
       },
       "getIt": {
@@ -878,7 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "El micrófono permanece abierto mientras la voz está activada y sin silenciar; puedes silenciarlo desde la bandeja, usar pulsar para hablar o desactivar la escucha, y el proyecto dice que un modelo de voz local procesa el audio.",
           "El texto de la pantalla puede contener inyección de prompts: el proyecto dice que lo marca como no fiable y que una política de seguridad fuera del modelo comprueba las acciones, pero que un texto hostil aún puede engañar al modelo.",
-          "Las acciones de riesgo, como enviar, borrar, pagar, instalar, escribir en un terminal o introducir contraseñas, requieren confirmación salvo que uses las anulaciones yolo o allow-risky; la ejecución en seco muestra las acciones de antemano y pulsar Escape dos veces detiene una tarea.",
+          "Según el proyecto, las acciones de riesgo, como enviar, borrar, pagar, instalar, escribir en un terminal o introducir contraseñas, requieren confirmación salvo que uses las anulaciones yolo o allow-risky; la ejecución en seco muestra las acciones de antemano y pulsar Escape dos veces detiene una tarea.",
           "Las acciones se registran como líneas JSON en tu equipo; el proyecto advierte de que el registro puede contener texto privado, así que revísalo antes de compartir un informe de error.",
           "Límites indicados por el proyecto: Linux funciona en sesiones X11 (Wayland tiene límites de entrada y captura), y para controlar una app con privilegios elevados en Windows, localdive también debe ejecutarse con privilegios elevados.",
           "PromptQuorum no inspeccionó el tráfico de red ni probó estos controles de seguridad."
@@ -1059,14 +1059,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Vous le lancez une fois en ligne de commande et vous parlez ou tapez une demande. Un modèle local choisit chaque action à partir de l’écran et de l’arbre d’accessibilité ; les actions risquées demandent votre confirmation, et deux appuis sur Échap arrêtent une tâche."
+            "text": "Vous le lancez une fois en ligne de commande et vous parlez ou tapez une demande. Un modèle local choisit chaque action à partir de l’écran et de l’arbre d’accessibilité ; selon le projet, les actions risquées demandent votre confirmation, et deux appuis sur Échap arrêtent une tâche."
           }
         ],
         "items": [
           "Agent open source gratuit sous licence Apache-2.0 d’Eschatia Labs pour macOS, Windows et Linux (sessions X11 ; Wayland a des limites), installé avec npm, Homebrew, Scoop, uv ou pipx.",
           "Les profils par défaut utilisent des modèles locaux via Ollama (tiny pour 8 Go de RAM, balanced pour 16 Go, max pour un GPU de 24 Go ou Apple silicon avec 32 Go) ; la voix est optionnelle.",
           "Selon le projet, il n’y a ni télémétrie ni compte, et avec des points d’accès locaux, captures d’écran, audio et prompts restent sur votre ordinateur ; un point d’accès distant ou un client MCP hébergé change cela.",
-          "Il pilote votre souris, clavier, écran et micro : les actions risquées demandent confirmation, un essai à blanc prévisualise les actions et le dépôt a été créé le 15 décembre 2026."
+          "Il pilote votre souris, clavier, écran et micro : selon le projet, les actions risquées demandent confirmation et un essai à blanc prévisualise les actions ; le dépôt a été créé le 15 décembre 2026."
         ]
       },
       "getIt": {
@@ -1196,7 +1196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Le micro reste ouvert tant que la voix est activée et non coupée ; vous pouvez le couper depuis la barre d’état, utiliser l’appui pour parler ou désactiver l’écoute, et selon le projet un modèle vocal local traite l’audio.",
           "Le texte à l’écran peut contenir une injection de prompt : selon le projet, il est marqué comme non fiable et une politique de sécurité extérieure au modèle contrôle les actions, mais un texte hostile peut encore induire le modèle en erreur.",
-          "Les actions risquées, comme envoyer, supprimer, payer, installer, taper dans un terminal ou saisir des mots de passe, demandent confirmation sauf si vous utilisez les options yolo ou allow-risky ; l’essai à blanc prévisualise les actions et deux appuis sur Échap arrêtent une tâche.",
+          "Selon le projet, les actions risquées, comme envoyer, supprimer, payer, installer, taper dans un terminal ou saisir des mots de passe, demandent confirmation sauf si vous utilisez les options yolo ou allow-risky ; l’essai à blanc prévisualise les actions et deux appuis sur Échap arrêtent une tâche.",
           "Les actions sont journalisées en lignes JSON sur votre machine ; le projet avertit que le journal peut contenir du texte privé, relisez-le donc avant de partager un rapport de bogue.",
           "Limites indiquées par le projet : Linux fonctionne en session X11 (Wayland a des limites de saisie et de capture), et pour piloter une appli élevée sous Windows, localdive doit aussi s’exécuter avec des droits élevés.",
           "PromptQuorum n’a pas inspecté le trafic réseau ni testé ces contrôles de sécurité."
@@ -1377,14 +1377,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "コマンドラインから一度起動し、話すか入力して依頼します。ローカルモデルが画面とアクセシビリティツリーから各操作を選びます。リスクのある操作には確認が必要で、Escapeを2回押すとタスクを止められます。"
+            "text": "コマンドラインから一度起動し、話すか入力して依頼します。ローカルモデルが画面とアクセシビリティツリーから各操作を選びます。プロジェクトによると、リスクのある操作には確認が必要で、Escapeを2回押すとタスクを止められます。"
           }
         ],
         "items": [
           "Eschatia Labsの無料のApache-2.0のオープンソースエージェント。macOS、Windows、Linux（X11セッション、Waylandには制約あり）に対応し、npm、Homebrew、Scoop、uv、pipxでインストールします。",
           "既定のプロファイルはOllama経由のローカルモデルを使います（RAM 8 GB向けtiny、16 GB向けbalanced、24 GB GPUまたはメモリ32 GBのApple silicon向けmax）。音声は任意です。",
           "プロジェクトによると、テレメトリもアカウントもなく、ローカルのエンドポイントならスクリーンショット、音声、プロンプトは端末の外に出ません。リモートのエンドポイントやホスト型のMCPクライアントを使うと状況が変わります。",
-          "マウス、キーボード、画面、マイクを操作します。リスクのある操作には確認が必要で、ドライランで操作を事前に確認でき、リポジトリは2026年12月15日に作成されました。"
+          "マウス、キーボード、画面、マイクを操作します。プロジェクトによると、リスクのある操作には確認が必要で、ドライランで操作を事前に確認できます。リポジトリは2026年12月15日に作成されました。"
         ]
       },
       "getIt": {
@@ -1514,7 +1514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "音声がオンでミュートされていない間、マイクは開いたままです。トレイからミュートしたり、プッシュトゥトークにしたり、聞き取りをオフにでき、プロジェクトによると音声はローカルの音声モデルで処理されます。",
           "画面上のテキストにはプロンプトインジェクションが含まれる可能性があります。プロジェクトは、画面テキストを信頼できないものとして扱い、モデルの外側の安全ポリシーで操作を確認するとしていますが、悪意のあるテキストがモデルを惑わす可能性は残るとしています。",
-          "送信、削除、支払い、インストール、ターミナルへの入力、パスワード入力などのリスクのある操作には、yoloやallow-riskyのオーバーライドを使わない限り確認が必要です。ドライランで操作を事前に確認でき、Escapeを2回押すとタスクが止まります。",
+          "プロジェクトによると、送信、削除、支払い、インストール、ターミナルへの入力、パスワード入力などのリスクのある操作には、yoloやallow-riskyのオーバーライドを使わない限り確認が必要です。ドライランで操作を事前に確認でき、Escapeを2回押すとタスクが止まります。",
           "操作はJSON Lines形式でお使いのマシンに記録されます。プロジェクトは、ログに個人的なテキストが含まれる場合があるため、バグ報告で共有する前に確認するよう注意しています。",
           "プロジェクトが示す制約：LinuxはX11セッションで動作し（Waylandでは入力とキャプチャに制約があります）、Windowsで管理者権限のアプリを操作するには、localdiveも管理者権限で実行する必要があります。",
           "PromptQuorumはネットワーク通信を検査しておらず、これらの安全機能も試していません。"
@@ -1695,14 +1695,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "你只需在命令行启动一次，然后说话或键入请求。本地模型根据屏幕和无障碍树选择每个动作；有风险的动作需要你确认，连按两次 Esc 可停止任务。"
+            "text": "你只需在命令行启动一次，然后说话或键入请求。本地模型根据屏幕和无障碍树选择每个动作；根据项目说明，有风险的动作需要你确认，连按两次 Esc 可停止任务。"
           }
         ],
         "items": [
           "Eschatia Labs 推出的免费 Apache-2.0 开源智能体，支持 macOS、Windows 和 Linux（X11 会话，Wayland 有限制），可用 npm、Homebrew、Scoop、uv 或 pipx 安装。",
           "默认配置通过 Ollama 使用本地模型（tiny 对应 8 GB 内存，balanced 对应 16 GB，max 对应 24 GB 显卡或 32 GB 内存的 Apple silicon）；语音为可选。",
           "据项目介绍，它没有遥测也无需账号，使用本地端点时截图、音频和提示词都留在你的电脑上；使用远程端点或托管的 MCP 客户端则会改变这一点。",
-          "它会控制你的鼠标、键盘、屏幕和麦克风：有风险的动作需要确认，试运行可预览动作，仓库创建于 2026 年 12 月 15 日。"
+          "它会控制你的鼠标、键盘、屏幕和麦克风：据项目介绍，有风险的动作需要确认，试运行可预览动作；仓库创建于 2026 年 12 月 15 日。"
         ]
       },
       "getIt": {
@@ -1832,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "语音开启且未静音时麦克风保持打开；你可以从托盘静音、改用按键说话或关闭监听，据项目介绍音频由本地语音模型处理。",
           "屏幕文字可能带有提示词注入：项目称会把屏幕文字标记为不可信，并由模型之外的安全策略检查动作，但恶意文字仍可能误导模型。",
-          "发送、删除、付款、安装、在终端输入或输入密码等有风险的动作需要确认，除非你使用 yolo 或 allow-risky 覆盖选项；试运行可预览动作，连按两次 Esc 可停止任务。",
+          "据项目介绍，发送、删除、付款、安装、在终端输入或输入密码等有风险的动作需要确认，除非你使用 yolo 或 allow-risky 覆盖选项；试运行可预览动作，连按两次 Esc 可停止任务。",
           "动作以 JSON 行格式记录在你的电脑上；项目提醒日志可能含有私人文字，分享错误报告前请先检查。",
           "项目说明的限制：Linux 在 X11 会话中可用（Wayland 的输入和捕获有限制），要控制 Windows 上以管理员权限运行的应用，localdive 也必须以管理员权限运行。",
           "PromptQuorum 没有检查网络流量，也没有测试这些安全控制。"
@@ -2013,14 +2013,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Você o inicia uma vez pela linha de comando e fala ou digita um pedido. Um modelo local escolhe cada ação a partir da tela e da árvore de acessibilidade; ações de risco exigem sua confirmação, e pressionar Esc duas vezes interrompe uma tarefa."
+            "text": "Você o inicia uma vez pela linha de comando e fala ou digita um pedido. Um modelo local escolhe cada ação a partir da tela e da árvore de acessibilidade; segundo o projeto, ações de risco exigem sua confirmação, e pressionar Esc duas vezes interrompe uma tarefa."
           }
         ],
         "items": [
           "Agente open source gratuito, com licença Apache-2.0, da Eschatia Labs para macOS, Windows e Linux (sessões X11; o Wayland tem limitações), instalado com npm, Homebrew, Scoop, uv ou pipx.",
           "Os perfis padrão usam modelos locais pelo Ollama (tiny para 8 GB de RAM, balanced para 16 GB, max para uma GPU de 24 GB ou Apple silicon com 32 GB); a voz é opcional.",
           "Segundo o projeto, não há telemetria nem conta, e com endpoints locais capturas de tela, áudio e prompts ficam no seu computador; um endpoint remoto ou um cliente MCP hospedado muda isso.",
-          "Ele controla seu mouse, teclado, tela e microfone: ações de risco exigem confirmação, a execução simulada mostra as ações antes e o repositório foi criado em 15 de dezembro de 2026."
+          "Ele controla seu mouse, teclado, tela e microfone: segundo o projeto, ações de risco exigem confirmação e a execução simulada mostra as ações antes; o repositório foi criado em 15 de dezembro de 2026."
         ]
       },
       "getIt": {
@@ -2150,7 +2150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "O microfone fica aberto enquanto a voz está ativada e sem silenciar; você pode silenciá-lo pela bandeja, usar apertar para falar ou desativar a escuta, e o projeto diz que um modelo de voz local processa o áudio.",
           "O texto da tela pode conter injeção de prompt: o projeto diz que o marca como não confiável e que uma política de segurança fora do modelo verifica as ações, mas que um texto hostil ainda pode enganar o modelo.",
-          "Ações de risco, como enviar, apagar, pagar, instalar, digitar em um terminal ou inserir senhas, exigem confirmação, a menos que você use as opções yolo ou allow-risky; a execução simulada mostra as ações antes e pressionar Esc duas vezes interrompe uma tarefa.",
+          "Segundo o projeto, ações de risco, como enviar, apagar, pagar, instalar, digitar em um terminal ou inserir senhas, exigem confirmação, a menos que você use as opções yolo ou allow-risky; a execução simulada mostra as ações antes e pressionar Esc duas vezes interrompe uma tarefa.",
           "As ações são registradas como linhas JSON na sua máquina; o projeto alerta que o registro pode conter texto privado, então revise-o antes de compartilhar um relatório de erro.",
           "Limites informados pelo projeto: o Linux funciona em sessões X11 (o Wayland tem limites de entrada e captura), e para controlar um app com privilégios elevados no Windows o localdive também precisa rodar com privilégios elevados.",
           "A PromptQuorum não inspecionou o tráfego de rede nem testou esses controles de segurança."
@@ -2331,14 +2331,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "تشغّله مرة واحدة من سطر الأوامر ثم تتحدث أو تكتب طلبك. يختار نموذج محلي كل إجراء من الشاشة وشجرة إمكانية الوصول؛ والإجراءات الخطرة تحتاج إلى تأكيدك، وضغط Esc مرتين يوقف المهمة."
+            "text": "تشغّله مرة واحدة من سطر الأوامر ثم تتحدث أو تكتب طلبك. يختار نموذج محلي كل إجراء من الشاشة وشجرة إمكانية الوصول؛ ووفق المشروع، الإجراءات الخطرة تحتاج إلى تأكيدك، وضغط Esc مرتين يوقف المهمة."
           }
         ],
         "items": [
           "وكيل مفتوح المصدر ومجاني برخصة Apache-2.0 من Eschatia Labs لأنظمة macOS وWindows وLinux (جلسات X11؛ ولـWayland قيود)، يُثبَّت عبر npm أو Homebrew أو Scoop أو uv أو pipx.",
           "تستخدم الإعدادات الافتراضية نماذج محلية عبر Ollama (tiny لذاكرة 8 جيجابايت، وbalanced لـ16 جيجابايت، وmax لمعالج رسوميات 24 جيجابايت أو Apple silicon بذاكرة 32 جيجابايت)؛ والصوت اختياري.",
           "وبحسب المشروع لا يوجد قياس عن بُعد ولا حساب، ومع النقاط المحلية تبقى لقطات الشاشة والصوت والموجّهات على حاسوبك؛ ونقطة بعيدة أو عميل MCP مستضاف يغيّران ذلك.",
-          "يتحكم في الفأرة ولوحة المفاتيح والشاشة والميكروفون: الإجراءات الخطرة تحتاج إلى تأكيد، والتشغيل التجريبي يعرض الإجراءات مسبقًا، وأُنشئ المستودع في 15 ديسمبر 2026."
+          "يتحكم في الفأرة ولوحة المفاتيح والشاشة والميكروفون: وفق المشروع، الإجراءات الخطرة تحتاج إلى تأكيد والتشغيل التجريبي يعرض الإجراءات مسبقًا؛ وأُنشئ المستودع في 15 ديسمبر 2026."
         ]
       },
       "getIt": {
@@ -2468,7 +2468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "يبقى الميكروفون مفتوحًا ما دام الصوت مفعّلًا وغير مكتوم؛ يمكنك كتمه من شريط النظام أو استخدام الضغط للتحدث أو إيقاف الاستماع، وبحسب المشروع يعالج نموذج صوت محلي الصوت.",
           "قد يحمل نص الشاشة حقن موجّهات: يقول المشروع إنه يعلّم نص الشاشة بأنه غير موثوق وإن سياسة أمان خارج النموذج تتحقق من الإجراءات، لكن النص العدائي قد يضلّل النموذج مع ذلك.",
-          "الإجراءات الخطرة مثل الإرسال والحذف والدفع والتثبيت والكتابة في الطرفية وإدخال كلمات المرور تحتاج إلى تأكيد ما لم تستخدم خياري yolo أو allow-risky؛ والتشغيل التجريبي يعرض الإجراءات مسبقًا، وضغط Esc مرتين يوقف المهمة.",
+          "وفق المشروع، الإجراءات الخطرة مثل الإرسال والحذف والدفع والتثبيت والكتابة في الطرفية وإدخال كلمات المرور تحتاج إلى تأكيد ما لم تستخدم خياري yolo أو allow-risky؛ والتشغيل التجريبي يعرض الإجراءات مسبقًا، وضغط Esc مرتين يوقف المهمة.",
           "تُسجَّل الإجراءات بصيغة أسطر JSON على جهازك؛ ويحذّر المشروع من أن السجل قد يحتوي على نص خاص، فراجعه قبل مشاركة تقرير خطأ.",
           "قيود يذكرها المشروع: يعمل Linux في جلسات X11 (ولـWayland قيود في الإدخال والالتقاط)، ولكي يتحكم localdive في تطبيق مرفوع الصلاحيات على Windows يجب أن يعمل هو أيضًا بصلاحيات مرتفعة.",
           "لم تفحص PromptQuorum حركة الشبكة ولم تختبر ضوابط الأمان هذه."
@@ -2649,14 +2649,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "명령줄에서 한 번 실행한 뒤 말하거나 입력해 요청합니다. 로컬 모델이 화면과 접근성 트리를 보고 각 동작을 고르며, 위험한 동작은 확인을 거치고, Esc를 두 번 누르면 작업이 멈춥니다."
+            "text": "명령줄에서 한 번 실행한 뒤 말하거나 입력해 요청합니다. 로컬 모델이 화면과 접근성 트리를 보고 각 동작을 고르며, 프로젝트에 따르면 위험한 동작은 확인을 거치고, Esc를 두 번 누르면 작업이 멈춥니다."
           }
         ],
         "items": [
           "Eschatia Labs의 무료 Apache-2.0 오픈소스 에이전트로 macOS, Windows, Linux(X11 세션, Wayland는 제약 있음)에서 쓰며 npm, Homebrew, Scoop, uv, pipx로 설치합니다.",
           "기본 프로필은 Ollama를 통한 로컬 모델을 씁니다(RAM 8 GB용 tiny, 16 GB용 balanced, 24 GB GPU 또는 32 GB 메모리의 Apple silicon용 max). 음성은 선택 사항입니다.",
           "프로젝트에 따르면 텔레메트리와 계정이 없고 로컬 엔드포인트에서는 스크린샷, 오디오, 프롬프트가 내 컴퓨터 밖으로 나가지 않습니다. 원격 엔드포인트나 호스팅된 MCP 클라이언트를 쓰면 달라집니다.",
-          "마우스, 키보드, 화면, 마이크를 제어합니다. 위험한 동작은 확인이 필요하고, 드라이 런으로 동작을 미리 볼 수 있으며, 저장소는 2026년 12월 15일에 만들어졌습니다."
+          "마우스, 키보드, 화면, 마이크를 제어합니다. 프로젝트에 따르면 위험한 동작은 확인이 필요하고 드라이 런으로 동작을 미리 볼 수 있으며, 저장소는 2026년 12월 15일에 만들어졌습니다."
         ]
       },
       "getIt": {
@@ -2786,7 +2786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "음성이 켜져 있고 음소거되지 않은 동안 마이크가 열려 있습니다. 트레이에서 음소거하거나 푸시투토크를 쓰거나 듣기를 끌 수 있으며, 프로젝트에 따르면 오디오는 로컬 음성 모델이 처리합니다.",
           "화면의 텍스트에는 프롬프트 인젝션이 담길 수 있습니다. 프로젝트는 화면 텍스트를 신뢰할 수 없는 것으로 표시하고 모델 밖의 안전 정책이 동작을 검사한다고 하지만, 악의적인 텍스트가 모델을 오도할 수 있다고도 밝힙니다.",
-          "전송, 삭제, 결제, 설치, 터미널 입력, 비밀번호 입력 같은 위험한 동작은 yolo나 allow-risky 재정의를 쓰지 않는 한 확인이 필요합니다. 드라이 런으로 동작을 미리 볼 수 있고 Esc를 두 번 누르면 작업이 멈춥니다.",
+          "프로젝트에 따르면 전송, 삭제, 결제, 설치, 터미널 입력, 비밀번호 입력 같은 위험한 동작은 yolo나 allow-risky 재정의를 쓰지 않는 한 확인이 필요합니다. 드라이 런으로 동작을 미리 볼 수 있고 Esc를 두 번 누르면 작업이 멈춥니다.",
           "동작은 내 컴퓨터에 JSON Lines로 기록됩니다. 프로젝트는 로그에 개인 텍스트가 들어갈 수 있으니 버그 리포트로 공유하기 전에 확인하라고 경고합니다.",
           "프로젝트가 밝힌 제약: Linux는 X11 세션에서 동작하며(Wayland는 입력과 캡처에 제약이 있음), Windows에서 관리자 권한 앱을 제어하려면 localdive도 관리자 권한으로 실행해야 합니다.",
           "PromptQuorum은 네트워크 트래픽을 검사하지 않았고 이 안전 장치들을 테스트하지도 않았습니다."
