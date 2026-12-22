@@ -43,6 +43,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "docmost-review",
+        "title": "Docmost Review: Self-Hosted Team Wiki with Paid AI Features and an MCP Server",
+        "url": "/power-local-llm/docmost-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "everywhere-review",
         "title": "Everywhere Review: Desktop AI Agent That Reads Your Active Window",
         "url": "/power-local-llm/everywhere-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/orcah-studio-review",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "pygpt-review",
-        "title": "PyGPT Review: Open-Source Desktop AI Assistant for Windows, Linux and macOS",
-        "url": "/power-local-llm/pygpt-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
       }
     ],
-    "totalCount": 459,
+    "totalCount": 460,
     "capped": true
   },
   "llama.cpp": {
@@ -18341,6 +18341,20 @@
     "totalCount": 1,
     "capped": false
   },
+  "Docmost": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "docmost-review",
+        "title": "Docmost Review: Self-Hosted Team Wiki with Paid AI Features and an MCP Server",
+        "url": "/power-local-llm/docmost-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "PyGPT": {
     "articles": [
       {
@@ -18350,9 +18364,17 @@
         "url": "/power-local-llm/pygpt-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "QOwnNotes": {

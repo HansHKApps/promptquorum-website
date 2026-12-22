@@ -2159,6 +2159,11 @@
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
   },
+  "docmost": {
+    "cluster": "power-local-llm",
+    "urlSlug": "docmost-review",
+    "url": "/power-local-llm/docmost-review"
+  },
   "pygpt": {
     "cluster": "power-local-llm",
     "urlSlug": "pygpt-review",
