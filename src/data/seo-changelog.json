@@ -125448,6 +125448,33 @@
     "deployedAt": null
   },
   {
+    "id": "ea9bffb2-b2b6-4389-89bc-ffd8fdaea85d",
+    "slug": "power-local-llm/on-device-llm-review",
+    "date": "2026-12-22T06:35:26.701Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "On Device LLM review: free, closed-source Android chat app that says it runs open-weight models offline, with GGUF import and an optional local API.",
+        "new": "On Device LLM review: free Android app (com.ondevicellm), no public source code found, says it runs models offline. Licences, languages, how to check it."
+      }
+    ],
+    "queries": [
+      "on device llm android",
+      "ondevicellm",
+      "on-device llm",
+      "private llm android",
+      "on device llm apk"
+    ],
+    "baseline": {
+      "position": 16.39,
+      "impressions": 125,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-25..2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
     "id": "6552f680-b4f9-4a06-8c65-ae0f6e06f79c",
     "slug": "balcony-solar/balcony-solar-payback-worth-it",
     "date": "2026-12-22T06:23:35.984Z",

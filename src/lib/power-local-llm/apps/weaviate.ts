@@ -15,7 +15,7 @@ export const app: ToolRecord = {
   license: 'BSD-3-Clause (core), Weaviate License for gated features in the wl/ directory (requires a license key)', // GitHub reports license "Other" — repo LICENSE dual-licenses core code under BSD-3-Clause and select features under the proprietary Weaviate License, verified 2026-09-18
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true },
-  stars: 16934, // github.com/weaviate/weaviate, verified 2026-09-18
+  stars: 17005, // github.com/weaviate/weaviate, GitHub API 2026-12-22
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['build', 'docs'],
@@ -32,9 +32,9 @@ export const app: ToolRecord = {
     ko: '벡터 검색과 구조화된 필터링을 결합한 AI·RAG 애플리케이션용 오픈소스 벡터 데이터베이스',
   },
   reviewSlug: 'weaviate-review', // dedicated PromptQuorum review — added 2026-09-19
-  // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
+  // Comparison attributes: each value verified against the project's official README/site on 2026-09-20 and re-checked against weaviate.io edition and pricing pages on 2026-12-22 (no change); a missing key = not stated there, never false.
   compare: { dockerDeploy: true, hybridSearch: true, metadataFilter: true, clustered: true, managedCloud: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-11-02', // GitHub API (latest release or push, whichever is newer), read 2026-11-02
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-21', // GitHub API pushed_at 2026-12-21 (latest release v1.41.3 on 2026-12-10), read 2026-12-22
   lastUpstreamUpdateSource: 'https://github.com/weaviate/weaviate',
 }
