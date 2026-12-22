@@ -894,6 +894,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'macparakeet-review',
   'murmure-review',
   'voicetypr-review',
+  'openchatcut-review',
   'smartsub-review',
   'note-companion-review',
   'appflowy-review',

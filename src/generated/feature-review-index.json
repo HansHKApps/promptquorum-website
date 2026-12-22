@@ -2099,6 +2099,11 @@
     "urlSlug": "voicetypr-review",
     "url": "/power-local-llm/voicetypr-review"
   },
+  "openchatcut": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openchatcut-review",
+    "url": "/power-local-llm/openchatcut-review"
+  },
   "smartsub": {
     "cluster": "power-local-llm",
     "urlSlug": "smartsub-review",

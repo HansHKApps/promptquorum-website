@@ -17941,6 +17941,20 @@
     "totalCount": 2,
     "capped": false
   },
+  "OpenChatCut": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openchatcut-review",
+        "title": "OpenChatCut Review: AI Video Editor With a Chat Agent",
+        "url": "/power-local-llm/openchatcut-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "SmartSub": {
     "articles": [
       {
