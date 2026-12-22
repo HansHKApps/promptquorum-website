@@ -1,0 +1,407 @@
+
+## 2026-12-22 (vs origin/main)
+- Local AI Trends 2027, Part 6 of 10: Is Hybrid Routing Becoming a Product Category?
+- AI gateways have had a Gartner Market Guide since October 2025; LiteLLM, OpenRouter and Ollama already route requests. Is local-or-cloud routing next?
+- <strong>Hybrid local-cloud routing is partly packaged: Gartner published a Market Guide for AI Gateways on 13 October 2025, and LiteLLM, OpenRouter, Cloudflare and Ollama route requests today. A vendor-neutral product that chooses per request between your own hardware and the cloud is still early.</
+- Partly, and it is already under way for gateways. Gartner published a Market Guide for AI Gateways on 13 October 2025 and a Market Overview for AI Gateways dated 13 May 2026, and Palo Alto Networks completed its acquisition of the gateway vendor Portkey on 29 May 2026. LiteLLM, OpenRouter\'s Auto Ro
+- Category signals: Gartner Market Guide for AI Gateways (13 October 2025), Gartner Market Overview for AI Gateways (13 May 2026, as cited by Kong), Palo Alto Networks completing its Portkey acquisition (29 May 2026)
+- Working today: LiteLLM routing and fallbacks (supports local Ollama models), OpenRouter Auto Router, Cloudflare AI Gateway fallbacks and dynamic routing
+- Local plus cloud behind one interface: Ollama cloud models, in preview since 19 September 2025, with pay-as-you-go, Pro, Max, Team and Enterprise plans
+- Early routers: vLLM Semantic Router (Apache-2.0, version 0.5.0 released 2 December 2026) says it chooses among local, private and cloud backends; its version number is below 1.0
+- AI gateways have two Gartner documents (Market Guide, 13 October 2025; Market Overview, 13 May 2026, as cited by Kong), and Palo Alto Networks completed its Portkey acquisition on 29 May 2026
+- Operating hybrid setups is the hard part: InfoWorld\'s David Linthicum wrote on 6 November 2026 that running AI across device, edge and cloud "sounds elegant until someone has to operate it"
+- AI gateways are now a tracked vendor category (Gartner, 13 October 2025), and routing between models, and between local and cloud, is starting to move from custom glue code into packaged tools.
+- In plain terms: instead of every engineering team writing its own code to decide "run this locally or send it to the cloud," PromptQuorum expects a market of ready-made products for this job to emerge — similar to how load balancers became a product category instead of custom scripts.
+- **Any infrastructure problem solved independently by enough teams eventually attracts dedicated vendors, and AI gateways are the current example.** Gartner\'s Market Guide for AI Gateways (13 October 2025) says gateways enable more effective governance of AI applications and agents, reduce the risk 
+- Two further signals came in 2026. Palo Alto Networks completed its acquisition of Portkey, an AI gateway company, on 29 May 2026 and said it will build Portkey into its Prisma AIRS security platform as the core AI gateway; its press release calls an AI gateway "the central nervous system for all AI 
+- The underlying problem — deciding per-request whether to run inference locally or route to the cloud — is the same technical challenge regardless of which team solves it. When many teams build similar glue code independently, a vendor market often forms to sell a standardized version of it; that is 
+- Which Routers Already Choose Between Local and Cloud Models?
+- **A gateway controls access, budgets and logging; a router chooses the model for each request.** In this article, a gateway means the layer that handles keys, budgets, logging and fallbacks, and a router means the logic that picks the model; products often combine both roles. Runtimes such as Ollama
+- [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) is an Apache-2.0 project of the vLLM organization on GitHub; its README says the router "chooses among configured backends across local, private, and cloud compute," and its v0.5.0 release is dated 2 December 2026. Its version n
+- Single-vendor versions already exist. Apple says it has "long championed on-device processing as the cornerstone for the security and privacy of user data" and built Private Cloud Compute for "advanced features that need to reason over complex data with larger foundation models" in Apple Intelligenc
+- **Operating the result is the hard part.** InfoWorld columnist David Linthicum wrote on 6 November 2026 that running AI across device, edge and cloud "sounds elegant until someone has to operate it," that "this is where many projects will fail," and that enterprises "should design the operations mod
+- **What already ships (examples, not a ranking):** [LiteLLM](https://docs.litellm.ai/docs/routing) describes itself on GitHub as an open-source AI gateway for 100+ LLM providers. It is MIT-licensed except its enterprise directory, its routing documentation lists simple-shuffle (default), latency-base
+- For teams evaluating this shift, the open questions are ordinary procurement questions: does the vendor product support your specific local inference stack, does it meet the same data-residency requirements you\'d enforce in custom code, and does the subscription cost stay below what an in-house eng
+- No. This piece covers the market-level trend — whether packaged routing products emerge as a distinct vendor category by 2027, which is PromptQuorum\'s reading of the gateway market and not a quoted analyst forecast. For the technical how-to (request-size routing, queue-depth routing, local-first-wi
+- Examples include LiteLLM (MIT-licensed except its enterprise directory, supports Ollama models), OpenRouter\'s Auto Router (selects among models served by OpenRouter\'s providers), Cloudflare AI Gateway (fallbacks, caching and dynamic routing in front of hosted providers), Ollama cloud models (local
+- No. The gateway half is visible — Gartner published a Market Guide for AI Gateways in October 2025 and Palo Alto Networks completed its Portkey acquisition in May 2026 — but a vendor-neutral product that decides per request between local hardware and the cloud is still PromptQuorum\'s expectation. T
+- Not by default. A gateway that forwards to hosted providers sends the request to them, so privacy depends on provider terms, region filters and which requests you route to local models. Vendor statements such as Ollama\'s no-logging statement for its cloud are claims to verify yourself.
+- What is the difference between an AI gateway and a router?
+- In this article, a gateway handles access, budgets, logging and fallbacks, and a router picks the model for each request. Products such as LiteLLM and Cloudflare AI Gateway combine gateway functions with routing options; projects such as vLLM Semantic Router focus on the routing decision. Check each
+- [Gartner: Market Guide for AI Gateways (13 October 2025)](https://www.gartner.com/en/documents/7051698) — gateways as a vendor category; paywalled, public abstract read
+- [Kong: Gartner Market Overview for AI Gateways (13 May 2026)](https://www.konghq.com/resources/reports/gartner-complimentary-report) — vendor summary of the report, adoption survey
+- [Palo Alto Networks: completes acquisition of Portkey (29 May 2026)](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — press release
+- [LiteLLM docs: routing and fallbacks](https://docs.litellm.ai/docs/routing) — strategies, retries, fallbacks
+- [LiteLLM on GitHub: license file](https://github.com/BerriAI/litellm/blob/main/LICENSE) — MIT except the enterprise directory
+- [LiteLLM docs: Ollama provider](https://docs.litellm.ai/docs/providers/ollama) — local Ollama models
+- [OpenRouter docs: Auto Router](https://openrouter.ai/docs/guides/routing/routers/auto-router) — per-request model selection, no additional fee
+- [Cloudflare docs: AI Gateway](https://developers.cloudflare.com/ai-gateway/) — caching, rate limiting, retries, fallback, dynamic routing
+- [Ollama: pricing](https://ollama.com/pricing) — plans and privacy FAQ
+- [vLLM Semantic Router on GitHub](https://github.com/vllm-project/semantic-router) — open-source router, v0.5.0
+- [NVIDIA: AI Blueprint for an LLM Router (26 March 2025)](https://developer.nvidia.com/blog/deploying-the-nvidia-ai-blueprint-for-cost-efficient-llm-routing/) — classification-based routing
+- [RouteLLM on GitHub](https://github.com/lm-sys/RouteLLM) — research framework, author-reported cost figures
+- [Apple Security Research: Private Cloud Compute (10 June 2024)](https://security.apple.com/blog/private-cloud-compute/) — on-device and cloud split for Apple Intelligence
+- [InfoWorld: Why edge-cloud AI inference pipelines are key (6 November 2026)](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.html) — operating hybrid pipelines
+- Local AI Trends 2027, Teil 6 von 10: Wird hybrides Routing zur eigenen Produktkategorie?
+- KI-Gateways haben seit Oktober 2025 einen Gartner Market Guide; LiteLLM und Ollama routen schon. Wird Routing zwischen lokal und Cloud zum Produkt?
+- <strong>Hybrides Lokal-Cloud-Routing ist teilweise schon als Produkt verfügbar: Gartner veröffentlichte am 13. Oktober 2025 einen Market Guide for AI Gateways, und LiteLLM, OpenRouter, Cloudflare und Ollama leiten Anfragen heute weiter. Ein herstellerneutrales Produkt, das pro Anfrage zwischen eigen
+- Teilweise, und bei Gateways ist es bereits im Gange. Gartner hat am 13. Oktober 2025 einen Market Guide for AI Gateways und ein Market Overview for AI Gateways mit Datum 13. Mai 2026 veröffentlicht, und Palo Alto Networks hat die Übernahme des Gateway-Anbieters Portkey am 29. Mai 2026 abgeschlossen.
+- Kategoriesignale: Gartner Market Guide for AI Gateways (13. Oktober 2025), Gartner Market Overview for AI Gateways (13. Mai 2026, laut Kong), Abschluss der Portkey-Übernahme durch Palo Alto Networks (29. Mai 2026)
+- Heute im Einsatz: LiteLLM-Routing und Fallbacks (unterstützt lokale Ollama-Modelle), OpenRouter Auto Router, Fallbacks und Dynamic Routing im Cloudflare AI Gateway
+- Lokal und Cloud hinter einer Oberfläche: Ollama-Cloud-Modelle, seit dem 19. September 2025 in der Vorschau, mit Pay-as-you-go-, Pro-, Max-, Team- und Enterprise-Tarifen
+- Frühe Router: Der vLLM Semantic Router (Apache-2.0, Version 0.5.0 am 2. Dezember 2026 veröffentlicht) gibt an, zwischen lokalen, privaten und Cloud-Backends zu wählen; seine Versionsnummer liegt unter 1.0
+- Für KI-Gateways gibt es zwei Gartner-Dokumente (Market Guide, 13. Oktober 2025; Market Overview, 13. Mai 2026, laut Kong), und Palo Alto Networks hat die Übernahme von Portkey am 29. Mai 2026 abgeschlossen
+- Der Betrieb hybrider Setups ist der schwierige Teil: David Linthicum schrieb am 6. November 2026 in InfoWorld, KI über Gerät, Edge und Cloud zu betreiben, klinge elegant, bis jemand es betreiben müsse (sinngemäß übersetzt)
+- KI-Gateways sind inzwischen eine beobachtete Anbieterkategorie (Gartner, 13. Oktober 2025), und das Routing zwischen Modellen sowie zwischen lokal und Cloud beginnt, von individuellem Glue-Code in fertige Werkzeuge zu wandern.
+- Einfach gesagt: Statt dass jedes Entwicklerteam eigenen Code schreibt, um zu entscheiden „lokal ausführen oder in die Cloud schicken", erwartet PromptQuorum einen Markt fertiger Produkte für genau diese Aufgabe — ähnlich wie Load Balancer einst vom Eigenbau-Skript zur Produktkategorie wurden.
+- **Jedes Infrastrukturproblem, das genug Teams unabhängig voneinander lösen, zieht irgendwann dedizierte Anbieter an — KI-Gateways sind das aktuelle Beispiel.** Gartners Market Guide for AI Gateways (13. Oktober 2025) nennt Gateways als Mittel für eine wirksamere Steuerung von KI-Anwendungen und Agen
+- Im Jahr 2026 kamen zwei weitere Signale hinzu. Palo Alto Networks hat die Übernahme von Portkey, einem Anbieter von KI-Gateways, am 29. Mai 2026 abgeschlossen und angekündigt, Portkey als zentrales KI-Gateway in die Sicherheitsplattform Prisma AIRS einzubauen; in der Pressemitteilung heißt es sinnge
+- Das zugrunde liegende Problem — pro Anfrage zu entscheiden, ob lokal oder in der Cloud ausgeführt wird — ist dieselbe technische Herausforderung, unabhängig davon, welches Team sie löst. Wenn viele Teams unabhängig voneinander ähnlichen Glue-Code bauen, entsteht häufig ein Anbietermarkt, der eine st
+- Welche Router wählen heute schon zwischen lokalen und Cloud-Modellen?
+- **Ein Gateway steuert Zugriff, Budgets und Protokollierung; ein Router wählt das Modell für jede Anfrage.** In diesem Beitrag bezeichnet Gateway die Schicht für Schlüssel, Budgets, Protokollierung und Fallbacks, Router die Logik, die das Modell auswählt; Produkte vereinen oft beide Rollen. Laufzeitu
+- Der [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) ist ein Apache-2.0-Projekt der vLLM-Organisation auf GitHub; laut README wählt der Router zwischen konfigurierten Backends über lokale, private und Cloud-Rechenressourcen hinweg, und die Version 0.5.0 trägt das Datum 2. Deze
+- Lösungen einzelner Anbieter gibt es bereits. Apple schreibt, man habe Verarbeitung auf dem Gerät seit Langem als Grundpfeiler für Sicherheit und Datenschutz der Nutzerdaten verstanden und Private Cloud Compute für fortgeschrittene Funktionen von Apple Intelligence geschaffen, die komplexe Daten mit 
+- **Der Betrieb ist der schwierige Teil.** InfoWorld-Kolumnist David Linthicum schrieb am 6. November 2026, KI über Gerät, Edge und Cloud zu betreiben klinge elegant, bis jemand es betreiben müsse; daran würden viele Projekte scheitern, und Unternehmen sollten das Betriebsmodell entwerfen, bevor sie d
+- **Was es bereits gibt (Beispiele, kein Ranking):** [LiteLLM](https://docs.litellm.ai/docs/routing) beschreibt sich auf GitHub als quelloffenes KI-Gateway für mehr als 100 LLM-Anbieter. Es steht unter der MIT-Lizenz (außer dem Verzeichnis enterprise/), die Routing-Dokumentation nennt die Strategien S
+- Für Teams, die diesen Wandel bewerten, sind die offenen Fragen gewöhnliche Beschaffungsfragen: Unterstützt das Anbieterprodukt Ihren spezifischen lokalen Inferenz-Stack, erfüllt es dieselben Anforderungen an den Datenstandort, die Sie in Eigenbau-Code durchsetzen würden, und bleiben die Abo-Kosten u
+- Nein. Dieser Beitrag behandelt den Markttrend — ob fertige Routing-Produkte bis 2027 zu einer eigenen Anbieterkategorie werden, was PromptQuorums Lesart des Gateway-Marktes ist und keine zitierte Analystenprognose. Für die technische Anleitung (Anfragegröße-Routing, Warteschlangentiefe-Routing, Loka
+- Beispiele sind LiteLLM (MIT-Lizenz außer dem Verzeichnis enterprise/, unterstützt Ollama-Modelle), der Auto Router von OpenRouter (wählt unter Modellen, die OpenRouters Anbieter bereitstellen), Cloudflare AI Gateway (Fallbacks, Caching und Dynamic Routing vor gehosteten Anbietern), Ollama-Cloud-Mode
+- Nein. Die Gateway-Hälfte ist sichtbar — Gartner hat im Oktober 2025 einen Market Guide for AI Gateways veröffentlicht, und Palo Alto Networks hat im Mai 2026 die Übernahme von Portkey abgeschlossen —, ein herstellerneutrales Produkt, das pro Anfrage zwischen lokaler Hardware und Cloud entscheidet, i
+- Nicht automatisch. Ein Gateway, das an gehostete Anbieter weiterleitet, sendet die Anfrage dorthin; der Datenschutz hängt also von den Anbieterbedingungen, Regionsfiltern und davon ab, welche Anfragen Sie an lokale Modelle routen. Aussagen von Anbietern wie Ollamas Angabe, in der Cloud nichts zu pro
+- Was ist der Unterschied zwischen einem KI-Gateway und einem Router?
+- In diesem Beitrag steuert ein Gateway Zugriff, Budgets, Protokollierung und Fallbacks, und ein Router wählt das Modell für jede Anfrage. Produkte wie LiteLLM und Cloudflare AI Gateway verbinden Gateway-Funktionen mit Routing-Optionen; Projekte wie der vLLM Semantic Router konzentrieren sich auf die 
+- [Gartner: Market Guide for AI Gateways (13. Oktober 2025)](https://www.gartner.com/en/documents/7051698) — Gateways als Anbieterkategorie; kostenpflichtig, öffentliche Kurzfassung gelesen
+- [Kong: Gartner Market Overview for AI Gateways (13. Mai 2026)](https://www.konghq.com/resources/reports/gartner-complimentary-report) — Zusammenfassung des Berichts durch einen Anbieter, Umfrage zur Verbreitung
+- [Palo Alto Networks: completes acquisition of Portkey (29. Mai 2026)](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — Pressemitteilung
+- [LiteLLM docs: routing and fallbacks](https://docs.litellm.ai/docs/routing) — Strategien, Retries, Fallbacks
+- [LiteLLM on GitHub: license file](https://github.com/BerriAI/litellm/blob/main/LICENSE) — MIT-Lizenz außer dem Verzeichnis enterprise/
+- [LiteLLM docs: Ollama provider](https://docs.litellm.ai/docs/providers/ollama) — lokale Ollama-Modelle
+- [OpenRouter docs: Auto Router](https://openrouter.ai/docs/guides/routing/routers/auto-router) — Modellauswahl pro Anfrage, keine zusätzliche Gebühr
+- [Cloudflare docs: AI Gateway](https://developers.cloudflare.com/ai-gateway/) — Caching, Rate Limiting, Retries, Fallback, Dynamic Routing
+- [Ollama blog: cloud models (19. September 2025)](https://ollama.com/blog/cloud-models) — lokal und Cloud über eine Oberfläche
+- [Ollama: pricing](https://ollama.com/pricing) — Tarife und Datenschutz-FAQ
+- [vLLM Semantic Router on GitHub](https://github.com/vllm-project/semantic-router) — quelloffener Router, v0.5.0
+- [NVIDIA: AI Blueprint for an LLM Router (26. März 2025)](https://developer.nvidia.com/blog/deploying-the-nvidia-ai-blueprint-for-cost-efficient-llm-routing/) — Routing nach Klassifikation
+- [RouteLLM on GitHub](https://github.com/lm-sys/RouteLLM) — Forschungsframework, Kostenangaben der Autoren
+- [Apple Security Research: Private Cloud Compute (10. Juni 2024)](https://security.apple.com/blog/private-cloud-compute/) — Aufteilung zwischen Gerät und Cloud bei Apple Intelligence
+- [InfoWorld: Why edge-cloud AI inference pipelines are key (6. November 2026)](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.html) — Betrieb hybrider Pipelines
+- Tendances de l\'IA locale 2027, partie 6 sur 10 : le routage hybride devient-il une catégorie de produits ?
+- Les passerelles d\'IA ont un Market Guide Gartner depuis octobre 2025 ; LiteLLM et Ollama routent déjà. Le routage local ou cloud devient-il un produit ?
+- <strong>Le routage hybride local-cloud est en partie packagé : Gartner a publié un Market Guide for AI Gateways le 13 octobre 2025, et LiteLLM, OpenRouter et Ollama routent déjà. Un produit neutre qui choisit par requête entre votre matériel et le cloud reste émergent.</strong>
+- En partie, et c\'est déjà en cours pour les passerelles. Gartner a publié un Market Guide for AI Gateways le 13 octobre 2025 et un Market Overview for AI Gateways daté du 13 mai 2026, et Palo Alto Networks a finalisé le rachat de l\'éditeur de passerelles Portkey le 29 mai 2026. LiteLLM, l\'Auto Rou
+- Signaux de catégorie : Gartner Market Guide for AI Gateways (13 octobre 2025), Gartner Market Overview for AI Gateways (13 mai 2026, d\'après Kong), finalisation du rachat de Portkey par Palo Alto Networks (29 mai 2026)
+- Déjà disponible : routage et replis de LiteLLM (prend en charge les modèles Ollama locaux), Auto Router d\'OpenRouter, replis et routage dynamique de Cloudflare AI Gateway
+- Local et cloud derrière une seule interface : modèles cloud d\'Ollama, en préversion depuis le 19 septembre 2025, avec des offres à l\'usage, Pro, Max, Team et Enterprise
+- Premiers routeurs : vLLM Semantic Router (Apache-2.0, version 0.5.0 publiée le 2 décembre 2026) indique choisir entre des backends locaux, privés et cloud ; son numéro de version est inférieur à 1.0
+- Les passerelles d\'IA ont deux documents Gartner (Market Guide, 13 octobre 2025 ; Market Overview, 13 mai 2026, d\'après Kong), et Palo Alto Networks a finalisé le rachat de Portkey le 29 mai 2026
+- Exploiter des configurations hybrides est la partie difficile : David Linthicum a écrit dans InfoWorld le 6 novembre 2026 que faire tourner l\'IA sur appareil, edge et cloud semble élégant jusqu\'à ce qu\'il faille l\'exploiter (traduction libre)
+- Les passerelles d\'IA sont désormais une catégorie de fournisseurs suivie (Gartner, 13 octobre 2025), et le routage entre modèles, et entre local et cloud, commence à passer du code d\'assemblage sur mesure à des outils packagés.
+- En clair : au lieu que chaque équipe d\'ingénierie écrive son propre code pour décider « exécuter localement ou envoyer vers le cloud », PromptQuorum s\'attend à l\'apparition d\'un marché de produits prêts à l\'emploi pour cette tâche — comme les équilibreurs de charge sont passés de scripts sur me
+- **Tout problème d\'infrastructure résolu indépendamment par assez d\'équipes finit par attirer des fournisseurs dédiés, et les passerelles d\'IA en sont l\'exemple actuel.** Le Market Guide for AI Gateways de Gartner (13 octobre 2025) indique que les passerelles permettent une gouvernance plus effic
+- Deux autres signaux sont apparus en 2026. Palo Alto Networks a finalisé le 29 mai 2026 le rachat de Portkey, une société de passerelles d\'IA, et a annoncé l\'intégrer à sa plateforme de sécurité Prisma AIRS comme passerelle d\'IA centrale ; son communiqué présente, en substance, une passerelle d\'I
+- Le problème sous-jacent — décider par requête d\'exécuter l\'inférence en local ou de la router vers le cloud — est le même défi technique, quelle que soit l\'équipe qui le résout. Quand de nombreuses équipes construisent indépendamment un code d\'assemblage similaire, un marché de fournisseurs se f
+- Quels routeurs choisissent déjà entre modèles locaux et cloud ?
+- **Une passerelle contrôle l\'accès, les budgets et la journalisation ; un routeur choisit le modèle pour chaque requête.** Dans cet article, une passerelle désigne la couche qui gère clés, budgets, journalisation et replis, et un routeur la logique qui choisit le modèle ; les produits combinent souv
+- [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) est un projet Apache-2.0 de l\'organisation vLLM sur GitHub ; son README indique que le routeur choisit entre des backends configurés répartis sur des ressources locales, privées et cloud, et sa version 0.5.0 est datée du 2 déce
+- Des versions propres à un seul éditeur existent déjà. Apple écrit avoir longtemps considéré le traitement sur l\'appareil comme la pierre angulaire de la sécurité et de la confidentialité des données des utilisateurs, et avoir créé Private Cloud Compute pour les fonctions avancées d\'Apple Intellige
+- **L\'exploitation est la partie difficile.** David Linthicum, chroniqueur d\'InfoWorld, a écrit le 6 novembre 2026 que faire tourner l\'IA sur appareil, edge et cloud semble élégant jusqu\'à ce qu\'il faille l\'exploiter, que de nombreux projets y échoueront et que les entreprises devraient concevoi
+- **Ce qui existe déjà (exemples, pas un classement) :** [LiteLLM](https://docs.litellm.ai/docs/routing) se décrit sur GitHub comme une passerelle d\'IA open source pour plus de 100 fournisseurs de LLM. Il est sous licence MIT (hors répertoire enterprise/), sa documentation de routage cite les stratég
+- Pour les équipes qui évaluent ce changement, les questions ouvertes sont des questions d\'achat ordinaires : le produit du fournisseur prend-il en charge votre pile d\'inférence locale spécifique, respecte-t-il les mêmes exigences de résidence des données que vous appliqueriez dans du code sur mesur
+- Non. Cet article couvre la tendance au niveau du marché — la question de savoir si des produits de routage packagés émergent comme catégorie de fournisseurs distincte d\'ici 2027, ce qui est la lecture de PromptQuorum du marché des passerelles et non une prévision d\'analyste citée. Pour le guide te
+- Parmi les exemples : LiteLLM (licence MIT hors répertoire enterprise/, prend en charge les modèles Ollama), l\'Auto Router d\'OpenRouter (choix parmi les modèles servis par les fournisseurs d\'OpenRouter), Cloudflare AI Gateway (replis, cache et routage dynamique devant des fournisseurs hébergés), l
+- Non. La moitié « passerelles » est visible — Gartner a publié un Market Guide for AI Gateways en octobre 2025 et Palo Alto Networks a finalisé le rachat de Portkey en mai 2026 —, mais un produit indépendant des éditeurs qui décide à chaque requête entre matériel local et cloud reste l\'attente de Pr
+- Pas par défaut. Une passerelle qui transmet à des fournisseurs hébergés leur envoie la requête : la confidentialité dépend donc des conditions du fournisseur, des filtres de région et des requêtes que vous routez vers des modèles locaux. Les déclarations de fournisseurs, comme l\'indication d\'Ollam
+- Quelle est la différence entre une passerelle d\'IA et un routeur ?
+- Dans cet article, une passerelle gère l\'accès, les budgets, la journalisation et les replis, et un routeur choisit le modèle pour chaque requête. Des produits comme LiteLLM et Cloudflare AI Gateway combinent des fonctions de passerelle et des options de routage ; des projets comme vLLM Semantic Rou
+- [Gartner: Market Guide for AI Gateways (13 octobre 2025)](https://www.gartner.com/en/documents/7051698) — passerelles comme catégorie de fournisseurs ; payant, résumé public lu
+- [Kong: Gartner Market Overview for AI Gateways (13 mai 2026)](https://www.konghq.com/resources/reports/gartner-complimentary-report) — résumé du rapport par un fournisseur, enquête d\'adoption
+- [Palo Alto Networks: completes acquisition of Portkey (29 mai 2026)](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — communiqué de presse
+- [LiteLLM docs: routing and fallbacks](https://docs.litellm.ai/docs/routing) — stratégies, nouvelles tentatives, replis
+- [LiteLLM on GitHub: license file](https://github.com/BerriAI/litellm/blob/main/LICENSE) — licence MIT hors répertoire enterprise/
+- [LiteLLM docs: Ollama provider](https://docs.litellm.ai/docs/providers/ollama) — modèles Ollama locaux
+- [OpenRouter docs: Auto Router](https://openrouter.ai/docs/guides/routing/routers/auto-router) — choix du modèle par requête, aucun frais supplémentaire
+- [Cloudflare docs: AI Gateway](https://developers.cloudflare.com/ai-gateway/) — cache, limitation de débit, nouvelles tentatives, repli, routage dynamique
+- [Ollama blog: cloud models (19 septembre 2025)](https://ollama.com/blog/cloud-models) — local et cloud sous une seule interface
+- [Ollama: pricing](https://ollama.com/pricing) — offres et FAQ confidentialité
+- [vLLM Semantic Router on GitHub](https://github.com/vllm-project/semantic-router) — routeur open source, v0.5.0
+- [NVIDIA: AI Blueprint for an LLM Router (26 mars 2025)](https://developer.nvidia.com/blog/deploying-the-nvidia-ai-blueprint-for-cost-efficient-llm-routing/) — routage par classification
+- [RouteLLM on GitHub](https://github.com/lm-sys/RouteLLM) — cadre de recherche, chiffres de coût annoncés par les auteurs
+- [Apple Security Research: Private Cloud Compute (10 juin 2024)](https://security.apple.com/blog/private-cloud-compute/) — partage appareil et cloud pour Apple Intelligence
+- [InfoWorld: Why edge-cloud AI inference pipelines are key (6 novembre 2026)](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.html) — exploitation de pipelines hybrides
+- ローカルAIトレンド2027 第6回（全10回）：ハイブリッドルーティングは製品カテゴリになりつつあるのか
+- AIゲートウェイには2025年10月からGartnerのMarket Guideがあり、LiteLLM、OpenRouter、Ollamaが既にルーティングしています。ローカルかクラウドかの判断は製品になるのか。
+- <strong>ローカルとクラウドのハイブリッドルーティングは、一部がすでにパッケージ化されています。Gartnerは2025年10月13日にAIゲートウェイのMarket Guideを公開し、LiteLLM、OpenRouter、Ollamaは現在ルーティングしています。リクエストごとに自社ハードウェアとクラウドを選ぶ中立的な製品は、まだ初期段階です。</strong>
+- 一部はそうで、ゲートウェイについてはすでに進んでいます。Gartnerは2025年10月13日にAIゲートウェイのMarket Guideを、2026年5月13日付でMarket Overview for AI Gatewaysを公開し、Palo Alto Networksは2026年5月29日にゲートウェイ企業Portkeyの買収を完了しました。LiteLLM、OpenRouterのAuto Router、Cloudflare AI Gateway、Ollamaのクラウドモデルは、すでにルーティング、フォールバック、ローカルとクラウドのモデルへのアクセスを提供しており、vLLM Semant
+- カテゴリのシグナル：Gartner Market Guide for AI Gateways（2025年10月13日）、Gartner Market Overview for AI Gateways（2026年5月13日、Kong経由）、Palo Alto NetworksによるPortkey買収の完了（2026年5月29日）
+- 既に動作しているもの：LiteLLMのルーティングとフォールバック（ローカルのOllamaモデルに対応）、OpenRouter Auto Router、Cloudflare AI Gatewayのフォールバックとダイナミックルーティング
+- ローカルとクラウドを1つのインターフェースで：Ollamaクラウドモデル（2025年9月19日からプレビュー）。従量課金、Pro、Max、Team、Enterpriseのプランがあります
+- 初期のルーター：vLLM Semantic Router（Apache-2.0、2026年12月2日にバージョン0.5.0を公開）は、ローカル、プライベート、クラウドのバックエンドから選択するとしています。バージョン番号は1.0未満です
+- AIゲートウェイにはGartnerの文書が2つあり（Market Guide：2025年10月13日、Market Overview：2026年5月13日、Kong経由）、Palo Alto Networksは2026年5月29日にPortkeyの買収を完了しました
+- ルーティング、フォールバック、コスト制御は、LiteLLM、OpenRouterのAuto Router、Cloudflare AI Gatewayに既にあります。Ollamaクラウドモデルは、ローカルとクラウドのモデルを1つのインターフェースにまとめます
+- ハイブリッド構成は運用が難所です。David Linthicumは2026年11月6日のInfoWorldで、デバイス、エッジ、クラウドにまたがるAIは、誰かが運用するまでは洗練されて見える、と書いています（意訳）
+- AIゲートウェイは、Gartnerが追跡するベンダーカテゴリになり（2025年10月13日）、モデル間、そしてローカルとクラウド間のルーティングは、個別の接続コードからパッケージ製品へ移り始めています。
+- 平たく言えば、「ローカルで実行するか、クラウドに送るか」を決めるコードを各エンジニアリングチームが書く代わりに、この役割を担う既製品の市場が生まれると、PromptQuorumは見込んでいます。ロードバランサーが自作スクリプトから製品カテゴリになったのと似ています。
+- **十分な数のチームが独立して解決するインフラの課題は、やがて専門のベンダーを引き寄せます。AIゲートウェイは現在の例です。** GartnerのMarket Guide for AI Gateways（2025年10月13日）は、ゲートウェイによってAIアプリケーションとエージェントのガバナンスを高め、AIプロバイダーからの想定外のコストのリスクを下げ、API通信内の非公開データを守れると述べています。Gartnerはその後、2026年5月13日付のMarket Overview for AI Gatewaysを公開しました。Gartnerの全文レポートは有料のため、PromptQuorum
+- 2026年にはさらに2つのシグナルがありました。Palo Alto Networksは2026年5月29日にAIゲートウェイ企業Portkeyの買収を完了し、PortkeyをセキュリティプラットフォームPrisma AIRSの中核AIゲートウェイとして組み込む方針を示しました。同社のプレスリリースは、AIゲートウェイをすべてのAIトラフィックの中枢神経にあたるものと位置づけ、あらゆるリクエストがその仕事に最適なモデルへ送られるよう支援する、という趣旨で説明しています。AIゲートウェイを販売し、Gartnerの2026年5月のレポートにベンダーとして名前が挙がっているKongは、Gartnerの
+- 根本の課題は、リクエストごとに推論をローカルで実行するかクラウドへ送るかを決めることで、どのチームが解決しても同じ技術的課題です。多くのチームが似た接続コードを独立に作ると、標準化された版を販売するベンダー市場が形成されることがよくあります。これはインフラのカテゴリが形成されるときに見られるパターンであり、実測に基づく予測ではありません。出典に関する注記：Gartnerのゲートウェイ関連文書と下記のツールは出典にリンクしています。ローカルとクラウドの間のルーティングが2027年までにパッケージ化されたカテゴリになるという見方は、このパターンに対するPromptQuorumの解釈であり、アナリス
+- ローカルとクラウドのモデルを既に選べるルーターは何か
+- **ゲートウェイはアクセス、予算、ログを管理し、ルーターはリクエストごとにモデルを選びます。** 本記事では、キー、予算、ログ、フォールバックを扱う層をゲートウェイ、モデルを選ぶロジックをルーターと呼びます。製品は両方の役割を兼ねることが多くあります。Ollamaのような実行環境がモデルを動かし、ゲートウェイやルーターはその手前、およびホスト型プロバイダーの手前に置かれます。LiteLLMのOllamaのページもこの構成を説明しています。
+- [vLLM Semantic Router](https://github.com/vllm-project/semantic-router)は、GitHub上のvLLM組織のApache-2.0プロジェクトです。READMEによると、ルーターはローカル、プライベート、クラウドの計算資源にまたがる設定済みバックエンドから選択し、v0.5.0は2026年12月2日付です。バージョン番号は1.0未満です。NVIDIAの[AI Blueprint for an LLM Router](https://developer.nvidia.com/blog/deploying-the-nvidia-ai-
+- 単一ベンダーの形は既にあります。Appleは、デバイス上の処理をユーザーデータのセキュリティとプライバシーの基盤として長く重視してきたと述べ、複雑なデータをより大きな基盤モデルで推論する必要があるApple Intelligenceの高度な機能のためにPrivate Cloud Computeを作ったとしています（[Apple Security Research、2024年6月10日](https://security.apple.com/blog/private-cloud-compute/)、意訳）。PromptQuorumは、そのページに両者を選び分ける規則を見つけられませんでした（20
+- **構成した後の運用が難所です。** InfoWorldのコラムニストDavid Linthicumは2026年11月6日に、デバイス、エッジ、クラウドにまたがるAIは誰かが運用する段になるまでは洗練されて見えること、多くのプロジェクトがそこで失敗すること、そして企業は推論モデルを拡大する前に運用モデルを設計すべきことを書いています（[InfoWorld](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.html)、意訳）。パッケージ化されたルーターは作業の一部をチー
+- **既に提供されているもの（例であり、ランキングではありません）：** [LiteLLM](https://docs.litellm.ai/docs/routing)は、GitHubで100以上のLLMプロバイダーに対応するオープンソースのAIゲートウェイと自己紹介しています。enterprise/ディレクトリを除きMITライセンスで、ルーティングのドキュメントにはsimple-shuffle（既定）、レイテンシ、コスト、使用量、least-busyの各戦略と、リトライ、フォールバック、クールダウンが載っています。[Ollamaのページ](https://docs.litellm.ai/doc
+- この変化を評価するチームにとって、残る疑問は通常の調達上の疑問です。ベンダー製品は自社のローカル推論スタックに対応しているか、カスタムコードで適用するのと同じデータ所在地の要件を満たすか、サブスクリプション費用は同じロジックを社内エンジニアが構築・保守する時間の費用を下回るか、という点です。これらに一般的な答えはなく、チームの規模、ワークロードの変動、各組織のコンプライアンス要件によって異なります。ベンダーのプライバシーに関する説明は、自分で確認すべき主張として扱ってください。Ollamaの料金FAQ（2026年12月22日に読み取った）は、プロンプトと応答のデータはログに記録されず学習にも使
+- この記事はハイブリッドなローカル・クラウドルーティングの構築方法を説明していますか？
+- いいえ。本記事が扱うのは市場レベルの動向、つまり、パッケージ化されたルーティング製品が2027年までに独立したベンダーカテゴリとして現れるかどうかです。これはゲートウェイ市場に対するPromptQuorumの解釈であり、アナリスト予測の引用ではありません。技術的な手順（リクエストサイズ別、キュー深度別、ローカル優先とフォールバック）は、専用ガイドをご覧ください。本記事では意図的に繰り返していません。
+- 現在、モデル間、またはローカルとクラウド間でルーティングできるツールは何ですか？
+- 例として、LiteLLM（enterprise/ディレクトリを除きMITライセンス、Ollamaモデルに対応）、OpenRouterのAuto Router（OpenRouterのプロバイダーが提供するモデルから選択）、Cloudflare AI Gateway（ホスト型プロバイダーの手前でフォールバック、キャッシュ、ダイナミックルーティング）、Ollamaのクラウドモデル（ローカルとクラウドのモデルを1つのインターフェースで）、初期段階のvLLM Semantic Routerがあります。これらは2026年12月22日に各ベンダーのドキュメントで読み取った例であり、ランキングでも推奨でもあり
+- いいえ。ゲートウェイ側は目に見えています。Gartnerは2025年10月にMarket Guide for AI Gatewaysを公開し、Palo Alto Networksは2026年5月にPortkeyの買収を完了しました。ただし、自社ハードウェアとクラウドをリクエストごとに判断するベンダー中立の製品は、現時点ではPromptQuorumの見込みです。本記事は市場規模の数値を引用していません。
+- 既定では留まりません。ホスト型プロバイダーへ転送するゲートウェイは、リクエストをそのプロバイダーへ送ります。そのためプライバシーは、プロバイダーの規約、リージョンフィルター、ローカルモデルへルーティングするリクエストの選び方に左右されます。Ollamaがクラウドでログを記録しないとしている点のようなベンダーの説明は、自分で確認すべき主張です。
+- 本記事では、ゲートウェイはアクセス、予算、ログ、フォールバックを扱い、ルーターはリクエストごとにモデルを選びます。LiteLLMやCloudflare AI Gatewayのような製品はゲートウェイ機能とルーティングの選択肢を併せ持ち、vLLM Semantic Routerのようなプロジェクトはルーティングの判断に重点を置いています。どちらの役割を担うかは、各製品のドキュメントで確認してください。
+- [Gartner: Market Guide for AI Gateways（2025年10月13日）](https://www.gartner.com/en/documents/7051698) — ゲートウェイをベンダーカテゴリとして扱う文書。有料、公開要旨を読み取った
+- [Kong: Gartner Market Overview for AI Gateways（2026年5月13日）](https://www.konghq.com/resources/reports/gartner-complimentary-report) — ベンダーによるレポートの要約、導入状況の調査
+- [Palo Alto Networks: completes acquisition of Portkey（2026年5月29日）](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — プレスリリース
+- [LiteLLM docs: routing and fallbacks](https://docs.litellm.ai/docs/routing) — 戦略、リトライ、フォールバック
+- [LiteLLM on GitHub: license file](https://github.com/BerriAI/litellm/blob/main/LICENSE) — enterprise/ディレクトリを除きMITライセンス
+- [LiteLLM docs: Ollama provider](https://docs.litellm.ai/docs/providers/ollama) — ローカルのOllamaモデル
+- [OpenRouter docs: Auto Router](https://openrouter.ai/docs/guides/routing/routers/auto-router) — リクエストごとのモデル選択、追加料金なし
+- [Cloudflare docs: AI Gateway](https://developers.cloudflare.com/ai-gateway/) — キャッシュ、レート制限、リトライ、フォールバック、ダイナミックルーティング
+- [Ollama blog: cloud models（2025年9月19日）](https://ollama.com/blog/cloud-models) — ローカルとクラウドを1つのインターフェースで
+- [Ollama: pricing](https://ollama.com/pricing) — プランとプライバシーFAQ
+- [vLLM Semantic Router on GitHub](https://github.com/vllm-project/semantic-router) — オープンソースのルーター、v0.5.0
+- [NVIDIA: AI Blueprint for an LLM Router（2025年3月26日）](https://developer.nvidia.com/blog/deploying-the-nvidia-ai-blueprint-for-cost-efficient-llm-routing/) — 分類に基づくルーティング
+- [RouteLLM on GitHub](https://github.com/lm-sys/RouteLLM) — 研究用フレームワーク、著者報告のコスト数値
+- [Apple Security Research: Private Cloud Compute（2024年6月10日）](https://security.apple.com/blog/private-cloud-compute/) — Apple Intelligenceのデバイスとクラウドの分担
+- [InfoWorld: Why edge-cloud AI inference pipelines are key（2026年11月6日）](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.html) — ハイブリッドパイプラインの運用
+- 2027本地AI趋势 第6篇（共10篇）：混合路由正在成为独立产品类别吗？
+- 自2025年10月起，Gartner已有AI网关市场指南；LiteLLM、OpenRouter和Ollama已在路由请求。本地或云端路由会成为产品吗？
+- <strong>本地与云端的混合路由已部分产品化：Gartner于2025年10月13日发布了AI网关市场指南，LiteLLM、OpenRouter和Ollama如今都在路由请求。能按请求在自有硬件与云端之间选择的中立产品仍处于早期。</strong>
+- 部分如此，网关方面已在推进。Gartner于2025年10月13日发布了AI网关市场指南，并发布了日期为2026年5月13日的AI网关市场概览（Market Overview for AI Gateways），Palo Alto Networks于2026年5月29日完成了对网关厂商Portkey的收购。LiteLLM、OpenRouter的Auto Router、Cloudflare AI Gateway和Ollama的云端模型已经提供路由、回退，或本地加云端的模型访问；vLLM Semantic Router（0.5.0版）等路由项目称其可在本地、私有和云端后端之间选择。能针对每个请求在自
+- 类别信号：Gartner AI网关市场指南（2025年10月13日）、Gartner AI网关市场概览（2026年5月13日，据Kong引述）、Palo Alto Networks完成对Portkey的收购（2026年5月29日）
+- 目前可用：LiteLLM的路由与回退（支持本地Ollama模型）、OpenRouter Auto Router、Cloudflare AI Gateway的回退与动态路由
+- 本地与云端共用一个接口：Ollama云端模型，自2025年9月19日起为预览版，提供按量付费、Pro、Max、Team和Enterprise方案
+- 早期路由器：vLLM Semantic Router（Apache-2.0，0.5.0版于2026年12月2日发布）称可在本地、私有和云端后端之间选择；其版本号低于1.0
+- 如需自行构建路由逻辑的实操方法，请参阅专门的指南，而非本文
+- AI网关有两份Gartner文件（市场指南：2025年10月13日；市场概览：2026年5月13日，据Kong引述），Palo Alto Networks已于2026年5月29日完成对Portkey的收购
+- 路由、回退和成本控制已在LiteLLM、OpenRouter的Auto Router和Cloudflare AI Gateway中提供；Ollama云端模型把本地与云端模型放在同一个接口之后
+- 运营混合部署才是难点：David Linthicum于2026年11月6日在InfoWorld上写道，跨设备、边缘和云端运行AI听起来很优雅，直到有人必须去运营它（意译）
+- AI网关已成为被持续跟踪的厂商类别（Gartner，2025年10月13日），模型之间以及本地与云端之间的路由，正开始从定制的衔接代码转向打包工具。
+- 简单来说：不再由每个工程团队各自编写代码来决定“在本地运行还是发送到云端”，PromptQuorum预计会出现专门承担这项任务的现成产品市场，类似负载均衡器从自制脚本变成产品类别。
+- **只要有足够多的团队各自独立解决同一个基础设施问题，最终就会吸引专门的厂商，AI网关就是当下的例子。** Gartner的AI网关市场指南（2025年10月13日）称，网关能让AI应用和智能体的治理更有效，降低AI服务商意外费用的风险，并保护API流量中的私有数据；随后Gartner又发布了日期为2026年5月13日的AI网关市场概览。Gartner的完整报告需付费，因此PromptQuorum读取的是Gartner的公开摘要和Kong对2026年报告的概述，而非报告本身。API网关、服务网格和负载均衡器也走过同样的路：从各公司内部的定制代码，发展为有专门厂商、支持合同和管理面板的可购买产品
+- 2026年又出现了两个信号。Palo Alto Networks于2026年5月29日完成了对AI网关公司Portkey的收购，并表示将把Portkey作为核心AI网关纳入其安全平台Prisma AIRS；其新闻稿大意是，AI网关是所有AI流量的中枢神经系统，有助于确保每个请求都被路由到最适合该任务的模型。Kong销售AI网关，并在Gartner 2026年5月的报告中被列为厂商，它将一项Gartner调查概述为：超过三分之二的软件工程负责人已经以某种形式接触AI网关技术。这些都是厂商就网关这一类别所做的陈述，没有一条说明自有硬件与云端之间的路由已经是一个产品类别。
+- 其底层问题——针对每个请求决定在本地运行推理还是路由到云端——无论由哪个团队来解决，都是同一个技术挑战。当许多团队各自独立构建类似的衔接代码时，往往会形成销售标准化版本的厂商市场；这是基础设施类别形成时常见的模式，而不是经过测算的预测。来源说明：Gartner的网关文件和下文提到的工具均已链接到其来源；本地与云端之间的路由到2027年会成为打包产品类别，是PromptQuorum对这一模式的解读，而不是被引用的分析师预测。
+- **网关管理访问、预算和日志；路由器为每个请求选择模型。** 在本文中，网关指处理密钥、预算、日志和回退的层，路由器指选择模型的逻辑；许多产品同时承担这两种角色。Ollama这类运行环境负责运行模型，网关或路由器位于它们以及托管服务商之前，LiteLLM的Ollama页面也是这样描述的。
+- [vLLM Semantic Router](https://github.com/vllm-project/semantic-router)是GitHub上vLLM组织的Apache-2.0项目；其README称，该路由器在跨本地、私有和云端算力的已配置后端之间进行选择，0.5.0版的日期为2026年12月2日。其版本号低于1.0。NVIDIA的[AI Blueprint for an LLM Router](https://developer.nvidia.cn/blog/deploying-the-nvidia-ai-blueprint-for-cost-efficient-llm-ro
+- 单一厂商的方案已经存在。Apple表示，长期以来将设备端处理视为用户数据安全与隐私的基石，并为需要用更大基础模型对复杂数据进行推理的Apple Intelligence高级功能打造了Private Cloud Compute（[Apple Security Research，2024年6月10日](https://security.apple.com/blog/private-cloud-compute/)，意译）。PromptQuorum在该页面上没有找到两者之间如何选择的规则（2026年12月22日读取）。这是单一生态内“设备加厂商云”的设计，而不是不绑定厂商的产品。
+- **运营才是难点。** InfoWorld专栏作者David Linthicum于2026年11月6日写道，跨设备、边缘和云端运行AI听起来很优雅，直到有人必须去运营它，许多项目会在这一步失败，企业应当在扩展推理模型之前先设计好运营模型（[InfoWorld](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.html)，意译）。打包的路由器可能替团队分担一部分工作，但并不会免除运营这套配置的需要。
+- **目前已有的产品（示例，并非排名）：** [LiteLLM](https://docs.litellm.ai/docs/routing)在GitHub上自述为面向100多个LLM提供商的开源AI网关。它采用MIT许可（enterprise/目录除外），路由文档列出了simple-shuffle（默认）、基于延迟、基于成本、基于用量和least-busy等策略，以及重试、回退和冷却；其[Ollama页面](https://docs.litellm.ai/docs/providers/ollama)称支持Ollama模型。OpenRouter的[Auto Router](https://open
+- 对于评估这一转变的团队，悬而未决的问题是普通的采购问题：厂商产品是否支持你特定的本地推理栈，是否满足你在自定义代码中会执行的同样的数据驻留要求，订阅费用是否低于内部工程师构建并维护同样逻辑所需的时间成本。这些问题都没有通用答案——取决于团队规模、工作负载波动以及各组织自身的合规要求。请把厂商的隐私声明当作需要自行核实的说法：Ollama定价页面的FAQ（2026年12月22日读取）称，提示词和响应数据从不被记录或用于训练，模型和算力主要托管在美国，为获得额外容量可能路由到欧洲（意译）。这是厂商自己的陈述，而且任何被路由到托管模型的请求都会离开你的硬件。
+- 不是。本文讲的是市场层面的趋势——打包的路由产品到2027年是否会成为独立的厂商类别，这是PromptQuorum对网关市场的解读，而不是被引用的分析师预测。关于技术上的实操方法（按请求大小路由、按队列深度路由、本地优先加回退），请参阅专门的指南，本文有意不重复这些内容。
+- 目前有哪些工具可以在模型之间或本地与云端之间路由？
+- 例如LiteLLM（MIT许可，enterprise/目录除外，支持Ollama模型）、OpenRouter的Auto Router（在OpenRouter的服务商所提供的模型中选择）、Cloudflare AI Gateway（在托管服务商之前提供回退、缓存和动态路由）、Ollama云端模型（本地与云端模型共用一个接口）以及处于早期阶段的vLLM Semantic Router。以上是2026年12月22日在各厂商文档中读取的示例，并非排名或推荐。
+- 不一定。网关这一半已经可见——Gartner于2025年10月发布了AI网关市场指南，Palo Alto Networks于2026年5月完成了对Portkey的收购——但能针对每个请求在本地硬件与云端之间做决定、且不绑定厂商的产品，目前仍是PromptQuorum的预期。本文没有引用任何市场规模数字。
+- 默认不会。转发到托管服务商的网关会把请求发送给对方，因此隐私取决于服务商的条款、区域过滤，以及你把哪些请求路由到本地模型。厂商的说法，例如Ollama称其云端不记录日志，都是需要你自行核实的说法。
+- 在本文中，网关负责访问、预算、日志和回退，路由器为每个请求选择模型。LiteLLM和Cloudflare AI Gateway这类产品把网关功能与路由选项结合在一起；vLLM Semantic Router这类项目侧重于路由决策。产品具体承担哪种角色，请查看其文档。
+- [Gartner: Market Guide for AI Gateways（2025年10月13日）](https://www.gartner.com/en/documents/7051698) — 把网关作为厂商类别的文件；需付费，读取了公开摘要
+- [Kong: Gartner Market Overview for AI Gateways（2026年5月13日）](https://www.konghq.com/resources/reports/gartner-complimentary-report) — 厂商对报告的概述、采用情况调查
+- [Palo Alto Networks: completes acquisition of Portkey（2026年5月29日）](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — 新闻稿
+- [LiteLLM docs: routing and fallbacks](https://docs.litellm.ai/docs/routing) — 策略、重试、回退
+- [LiteLLM on GitHub: license file](https://github.com/BerriAI/litellm/blob/main/LICENSE) — MIT许可，enterprise/目录除外
+- [LiteLLM docs: Ollama provider](https://docs.litellm.ai/docs/providers/ollama) — 本地Ollama模型
+- [OpenRouter docs: Auto Router](https://openrouter.ai/docs/guides/routing/routers/auto-router) — 按请求选择模型，无额外费用
+- [Cloudflare docs: AI Gateway](https://developers.cloudflare.com/ai-gateway/) — 缓存、速率限制、重试、回退、动态路由
+- [Ollama blog: cloud models（2025年9月19日）](https://ollama.com/blog/cloud-models) — 本地与云端共用一个接口
+- [Ollama: pricing](https://ollama.com/pricing) — 方案与隐私FAQ
+- [vLLM Semantic Router on GitHub](https://github.com/vllm-project/semantic-router) — 开源路由器，v0.5.0
+- [NVIDIA: AI Blueprint for an LLM Router（2025年3月26日）](https://developer.nvidia.cn/blog/deploying-the-nvidia-ai-blueprint-for-cost-efficient-llm-routing/) — 基于分类的路由
+- [RouteLLM on GitHub](https://github.com/lm-sys/RouteLLM) — 研究框架，作者报告的成本数字
+- [Apple Security Research: Private Cloud Compute（2024年6月10日）](https://security.apple.com/blog/private-cloud-compute/) — Apple Intelligence的设备与云端分工
+- [InfoWorld: Why edge-cloud AI inference pipelines are key（2026年11月6日）](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.html) — 混合流水线的运营
+- Tendencias de IA local 2027, parte 6 de 10: ¿se está convirtiendo el enrutamiento híbrido en una categoría de producto?
+- IA local 2027 (6/10): enrutamiento híbrido | Prompt Bites
+- Las pasarelas de IA tienen una Market Guide de Gartner desde 2025; LiteLLM y Ollama ya enrutan. ¿Será el enrutamiento local o nube un producto?
+- <strong>El enrutamiento híbrido local-nube está en parte empaquetado: Gartner publicó una Market Guide for AI Gateways el 13 de octubre de 2025, y LiteLLM, OpenRouter y Ollama ya enrutan. Un producto neutral que elija por solicitud entre tu hardware y la nube sigue siendo incipiente.</strong>
+- En parte, y ya está en marcha para los gateways. Gartner publicó una Market Guide for AI Gateways el 13 de octubre de 2025 y un Market Overview for AI Gateways con fecha 13 de mayo de 2026, y Palo Alto Networks completó la adquisición del proveedor de gateways Portkey el 29 de mayo de 2026. LiteLLM,
+- Señales de categoría: Gartner Market Guide for AI Gateways (13 de octubre de 2025), Gartner Market Overview for AI Gateways (13 de mayo de 2026, según Kong), cierre de la adquisición de Portkey por Palo Alto Networks (29 de mayo de 2026)
+- Ya disponible: enrutamiento y respaldos de LiteLLM (admite modelos locales de Ollama), Auto Router de OpenRouter, respaldos y enrutamiento dinámico de Cloudflare AI Gateway
+- Local y nube tras una sola interfaz: modelos en la nube de Ollama, en vista previa desde el 19 de septiembre de 2025, con planes de pago por uso, Pro, Max, Team y Enterprise
+- Primeros enrutadores: vLLM Semantic Router (Apache-2.0, versión 0.5.0 publicada el 2 de diciembre de 2026) indica que elige entre backends locales, privados y en la nube; su número de versión es inferior a 1.0
+- Los gateways de IA tienen dos documentos de Gartner (Market Guide, 13 de octubre de 2025; Market Overview, 13 de mayo de 2026, según Kong), y Palo Alto Networks completó la adquisición de Portkey el 29 de mayo de 2026
+- Operar configuraciones híbridas es la parte difícil: David Linthicum escribió en InfoWorld el 6 de noviembre de 2026 que ejecutar IA entre dispositivo, edge y nube suena elegante hasta que alguien tiene que operarlo (traducción libre)
+- Los gateways de IA son ahora una categoría de proveedores en seguimiento (Gartner, 13 de octubre de 2025), y el enrutamiento entre modelos, y entre local y nube, empieza a pasar del código a medida a herramientas empaquetadas.
+- En palabras sencillas: en lugar de que cada equipo de ingeniería escriba su propio código para decidir «ejecutar en local o enviar a la nube», PromptQuorum espera que surja un mercado de productos listos para esa tarea, parecido a cómo los balanceadores de carga pasaron de scripts a medida a una cat
+- **Cualquier problema de infraestructura que resuelven por su cuenta suficientes equipos acaba atrayendo a proveedores especializados, y los gateways de IA son el ejemplo actual.** La Market Guide for AI Gateways de Gartner (13 de octubre de 2025) indica que los gateways permiten una gobernanza más e
+- En 2026 llegaron dos señales más. Palo Alto Networks completó el 29 de mayo de 2026 la adquisición de Portkey, una empresa de gateways de IA, y dijo que la integrará en su plataforma de seguridad Prisma AIRS como gateway de IA central; su comunicado describe, en esencia, un gateway de IA como el sis
+- El problema de fondo — decidir en cada solicitud si la inferencia se ejecuta en local o se envía a la nube — es el mismo reto técnico, sin importar qué equipo lo resuelva. Cuando muchos equipos construyen por separado código de enlace parecido, suele formarse un mercado de proveedores que vende una 
+- ¿Qué enrutadores eligen ya entre modelos locales y en la nube?
+- **Un gateway controla acceso, presupuestos y registros; un enrutador elige el modelo para cada solicitud.** En este artículo, gateway es la capa que gestiona claves, presupuestos, registros y respaldos, y enrutador es la lógica que elige el modelo; los productos suelen combinar ambos papeles. Entorn
+- [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) es un proyecto Apache-2.0 de la organización vLLM en GitHub; según su README, el enrutador elige entre backends configurados en recursos locales, privados y en la nube, y su versión 0.5.0 tiene fecha del 2 de diciembre de 2026. 
+- Ya existen versiones de un solo proveedor. Apple escribe que lleva tiempo considerando el procesamiento en el dispositivo como la piedra angular de la seguridad y la privacidad de los datos del usuario, y que creó Private Cloud Compute para las funciones avanzadas de Apple Intelligence que deben raz
+- **Operar el resultado es la parte difícil.** David Linthicum, columnista de InfoWorld, escribió el 6 de noviembre de 2026 que ejecutar IA entre dispositivo, edge y nube suena elegante hasta que alguien tiene que operarlo, que ahí fracasarán muchos proyectos y que las empresas deberían diseñar el mod
+- **Lo que ya existe (ejemplos, no un ranking):** [LiteLLM](https://docs.litellm.ai/docs/routing) se describe en GitHub como un gateway de IA de código abierto para más de 100 proveedores de LLM. Tiene licencia MIT (salvo su directorio enterprise/), su documentación de enrutamiento enumera las estrate
+- Para los equipos que evalúan este cambio, las preguntas abiertas son preguntas de compra habituales: si el producto del proveedor admite tu pila de inferencia local concreta, si cumple los mismos requisitos de residencia de datos que aplicarías en código propio y si el costo de la suscripción se man
+- ¿Este artículo explica cómo construir enrutamiento híbrido local-nube?
+- No. Este artículo trata la tendencia a nivel de mercado: si los productos de enrutamiento empaquetados surgen como una categoría de proveedores propia para 2027, lo cual es la lectura de PromptQuorum del mercado de gateways y no una previsión de analistas citada. Para la guía técnica práctica (enrut
+- Ejemplos: LiteLLM (licencia MIT salvo su directorio enterprise/, admite modelos de Ollama), el Auto Router de OpenRouter (elige entre modelos servidos por los proveedores de OpenRouter), Cloudflare AI Gateway (respaldos, caché y enrutamiento dinámico frente a proveedores alojados), los modelos en la
+- ¿Es seguro que esta previsión se cumpla para 2027?
+- No. La mitad de los gateways es visible — Gartner publicó una Market Guide for AI Gateways en octubre de 2025 y Palo Alto Networks completó la adquisición de Portkey en mayo de 2026 —, pero un producto independiente de proveedores que decida en cada solicitud entre hardware local y nube sigue siendo
+- No por defecto. Un gateway que reenvía a proveedores alojados les envía la solicitud, así que la privacidad depende de las condiciones del proveedor, de los filtros de región y de qué solicitudes enrutes a modelos locales. Las declaraciones de proveedores, como la de Ollama de no registrar nada en s
+- ¿Qué diferencia hay entre un gateway de IA y un enrutador?
+- En este artículo, un gateway gestiona acceso, presupuestos, registros y respaldos, y un enrutador elige el modelo para cada solicitud. Productos como LiteLLM y Cloudflare AI Gateway combinan funciones de gateway con opciones de enrutamiento; proyectos como vLLM Semantic Router se centran en la decis
+- [Gartner: Market Guide for AI Gateways (13 de octubre de 2025)](https://www.gartner.com/en/documents/7051698) — gateways como categoría de proveedores; de pago, resumen público leído
+- [Kong: Gartner Market Overview for AI Gateways (13 de mayo de 2026)](https://www.konghq.com/resources/reports/gartner-complimentary-report) — resumen del informe por un proveedor, encuesta de adopción
+- [Palo Alto Networks: completes acquisition of Portkey (29 de mayo de 2026)](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — comunicado de prensa
+- [LiteLLM docs: routing and fallbacks](https://docs.litellm.ai/docs/routing) — estrategias, reintentos, respaldos
+- [LiteLLM on GitHub: license file](https://github.com/BerriAI/litellm/blob/main/LICENSE) — licencia MIT salvo el directorio enterprise/
+- [LiteLLM docs: Ollama provider](https://docs.litellm.ai/docs/providers/ollama) — modelos locales de Ollama
+- [OpenRouter docs: Auto Router](https://openrouter.ai/docs/guides/routing/routers/auto-router) — elección de modelo por solicitud, sin tarifa adicional
+- [Cloudflare docs: AI Gateway](https://developers.cloudflare.com/ai-gateway/) — caché, límites de tasa, reintentos, respaldo, enrutamiento dinámico
+- [Ollama blog: cloud models (19 de septiembre de 2025)](https://ollama.com/blog/cloud-models) — local y nube bajo una sola interfaz
+- [Ollama: pricing](https://ollama.com/pricing) — planes y preguntas frecuentes de privacidad
+- [vLLM Semantic Router on GitHub](https://github.com/vllm-project/semantic-router) — enrutador de código abierto, v0.5.0
+- [NVIDIA: AI Blueprint for an LLM Router (26 de marzo de 2025)](https://developer.nvidia.com/blog/deploying-the-nvidia-ai-blueprint-for-cost-efficient-llm-routing/) — enrutamiento por clasificación
+- [RouteLLM on GitHub](https://github.com/lm-sys/RouteLLM) — marco de investigación, cifras de costo de los autores
+- [Apple Security Research: Private Cloud Compute (10 de junio de 2024)](https://security.apple.com/blog/private-cloud-compute/) — reparto entre dispositivo y nube en Apple Intelligence
+- [InfoWorld: Why edge-cloud AI inference pipelines are key (6 de noviembre de 2026)](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.html) — operación de pipelines híbridos
+- Tendências de IA local 2027, parte 6 de 10: o roteamento híbrido está virando uma categoria de produto?
+- Os gateways de IA têm um Market Guide da Gartner desde outubro de 2025; LiteLLM, OpenRouter e Ollama já roteiam. O roteamento local ou nuvem será produto?
+- <strong>O roteamento híbrido local-nuvem está em parte empacotado: a Gartner publicou um Market Guide for AI Gateways em 13 de outubro de 2025, e LiteLLM, OpenRouter e Ollama já roteiam. Um produto neutro que escolha por requisição entre seu hardware e a nuvem ainda é incipiente.</strong>
+- Em parte, e para gateways isso já está em andamento. A Gartner publicou um Market Guide for AI Gateways em 13 de outubro de 2025 e um Market Overview for AI Gateways datado de 13 de maio de 2026, e a Palo Alto Networks concluiu a aquisição do fornecedor de gateways Portkey em 29 de maio de 2026. Lit
+- Sinais de categoria: Gartner Market Guide for AI Gateways (13 de outubro de 2025), Gartner Market Overview for AI Gateways (13 de maio de 2026, segundo a Kong), conclusão da aquisição da Portkey pela Palo Alto Networks (29 de maio de 2026)
+- Já funciona hoje: roteamento e fallbacks do LiteLLM (suporta modelos locais do Ollama), Auto Router do OpenRouter, fallbacks e roteamento dinâmico do Cloudflare AI Gateway
+- Local e nuvem atrás de uma só interface: modelos em nuvem do Ollama, em prévia desde 19 de setembro de 2025, com planos pay-as-you-go, Pro, Max, Team e Enterprise
+- Primeiros roteadores: o vLLM Semantic Router (Apache-2.0, versão 0.5.0 publicada em 2 de dezembro de 2026) diz escolher entre backends locais, privados e em nuvem; seu número de versão é inferior a 1.0
+- Para o passo a passo de como montar você mesmo a lógica de roteamento hoje, veja o guia dedicado, não este artigo
+- Os gateways de IA têm dois documentos da Gartner (Market Guide, 13 de outubro de 2025; Market Overview, 13 de maio de 2026, segundo a Kong), e a Palo Alto Networks concluiu a aquisição da Portkey em 29 de maio de 2026
+- Roteamento, fallbacks e controle de custos já existem no LiteLLM, no Auto Router do OpenRouter e no Cloudflare AI Gateway; os modelos em nuvem do Ollama colocam modelos locais e em nuvem atrás de uma só interface
+- Operar setups híbridos é a parte difícil: David Linthicum escreveu na InfoWorld em 6 de novembro de 2026 que rodar IA entre dispositivo, edge e nuvem parece elegante até alguém precisar operar isso (tradução livre)
+- Os gateways de IA são agora uma categoria de fornecedores acompanhada (Gartner, 13 de outubro de 2025), e o roteamento entre modelos, e entre local e nuvem, começa a migrar de código sob medida para ferramentas empacotadas.
+- Em termos simples: em vez de cada equipe de engenharia escrever seu próprio código para decidir «rodar localmente ou enviar para a nuvem», a PromptQuorum espera que surja um mercado de produtos prontos para essa tarefa — parecido com o que aconteceu quando os balanceadores de carga deixaram de ser s
+- **Todo problema de infraestrutura resolvido de forma independente por equipes suficientes acaba atraindo fornecedores dedicados, e os gateways de IA são o exemplo atual.** O Market Guide for AI Gateways da Gartner (13 de outubro de 2025) diz que os gateways permitem uma governança mais eficaz de apl
+- Mais dois sinais surgiram em 2026. A Palo Alto Networks concluiu em 29 de maio de 2026 a aquisição da Portkey, uma empresa de gateways de IA, e disse que vai incorporá-la à sua plataforma de segurança Prisma AIRS como gateway de IA central; o comunicado descreve, em essência, um gateway de IA como o
+- O problema de fundo — decidir a cada requisição se a inferência roda localmente ou vai para a nuvem — é o mesmo desafio técnico, não importa qual equipe o resolva. Quando muitas equipes constroem de forma independente um código de ligação parecido, costuma se formar um mercado de fornecedores que ve
+- Quais roteadores já escolhem entre modelos locais e em nuvem?
+- **Um gateway controla acesso, orçamentos e registros; um roteador escolhe o modelo para cada requisição.** Neste artigo, gateway é a camada que cuida de chaves, orçamentos, registros e fallbacks, e roteador é a lógica que escolhe o modelo; os produtos costumam combinar os dois papéis. Ambientes de e
+- O [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) é um projeto Apache-2.0 da organização vLLM no GitHub; segundo o README, o roteador escolhe entre backends configurados em recursos locais, privados e em nuvem, e sua versão 0.5.0 tem data de 2 de dezembro de 2026. Seu número 
+- Já existem versões de um único fornecedor. A Apple escreve que há tempo considera o processamento no dispositivo a pedra angular da segurança e da privacidade dos dados do usuário e que criou o Private Cloud Compute para recursos avançados do Apple Intelligence que precisam raciocinar sobre dados co
+- **Operar o resultado é a parte difícil.** David Linthicum, colunista da InfoWorld, escreveu em 6 de novembro de 2026 que rodar IA entre dispositivo, edge e nuvem parece elegante até alguém precisar operar isso, que é aí que muitos projetos vão falhar e que as empresas deveriam projetar o modelo de o
+- **O que já existe (exemplos, não um ranking):** o [LiteLLM](https://docs.litellm.ai/docs/routing) se descreve no GitHub como um gateway de IA de código aberto para mais de 100 provedores de LLM. Tem licença MIT (exceto o diretório enterprise/), sua documentação de roteamento lista as estratégias sim
+- Para equipes que avaliam essa mudança, as perguntas em aberto são perguntas comuns de compra: o produto do fornecedor suporta a sua pilha de inferência local específica, atende aos mesmos requisitos de residência de dados que você aplicaria em código próprio, e o custo da assinatura fica abaixo do q
+- Este artigo explica como montar roteamento híbrido local-nuvem?
+- Não. Este artigo trata da tendência no nível de mercado: se produtos de roteamento empacotados surgem como uma categoria de fornecedores própria até 2027, o que é a leitura da PromptQuorum do mercado de gateways e não uma previsão de analistas citada. Para o guia técnico (roteamento por tamanho da r
+- Exemplos: LiteLLM (licença MIT exceto o diretório enterprise/, suporta modelos do Ollama), o Auto Router do OpenRouter (escolhe entre modelos servidos pelos provedores do OpenRouter), o Cloudflare AI Gateway (fallbacks, cache e roteamento dinâmico na frente de provedores hospedados), os modelos em n
+- Essa previsão é certa de acontecer até 2027?
+- Não. A metade dos gateways é visível — a Gartner publicou um Market Guide for AI Gateways em outubro de 2025 e a Palo Alto Networks concluiu a aquisição da Portkey em maio de 2026 —, mas um produto independente de fornecedores que decida a cada requisição entre hardware local e nuvem continua sendo 
+- Não por padrão. Um gateway que encaminha para provedores hospedados envia a requisição a eles, então a privacidade depende dos termos do provedor, dos filtros de região e de quais requisições você roteia para modelos locais. Declarações de fornecedores, como a do Ollama de não registrar nada em sua 
+- Qual é a diferença entre um gateway de IA e um roteador?
+- Neste artigo, um gateway cuida de acesso, orçamentos, registros e fallbacks, e um roteador escolhe o modelo para cada requisição. Produtos como LiteLLM e Cloudflare AI Gateway combinam funções de gateway com opções de roteamento; projetos como o vLLM Semantic Router focam na decisão de roteamento. A
+- [Gartner: Market Guide for AI Gateways (13 de outubro de 2025)](https://www.gartner.com/en/documents/7051698) — gateways como categoria de fornecedores; pago, resumo público lido
+- [Kong: Gartner Market Overview for AI Gateways (13 de maio de 2026)](https://www.konghq.com/resources/reports/gartner-complimentary-report) — resumo do relatório por um fornecedor, pesquisa de adoção
+- [Palo Alto Networks: completes acquisition of Portkey (29 de maio de 2026)](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — comunicado de imprensa
+- [LiteLLM docs: routing and fallbacks](https://docs.litellm.ai/docs/routing) — estratégias, novas tentativas, fallbacks
+- [LiteLLM on GitHub: license file](https://github.com/BerriAI/litellm/blob/main/LICENSE) — licença MIT exceto o diretório enterprise/
+- [LiteLLM docs: Ollama provider](https://docs.litellm.ai/docs/providers/ollama) — modelos locais do Ollama
+- [OpenRouter docs: Auto Router](https://openrouter.ai/docs/guides/routing/routers/auto-router) — escolha de modelo por requisição, sem taxa adicional
+- [Cloudflare docs: AI Gateway](https://developers.cloudflare.com/ai-gateway/) — cache, limite de taxa, novas tentativas, fallback, roteamento dinâmico
+- [Ollama blog: cloud models (19 de setembro de 2025)](https://ollama.com/blog/cloud-models) — local e nuvem sob uma só interface
+- [Ollama: pricing](https://ollama.com/pricing) — planos e FAQ de privacidade
+- [vLLM Semantic Router on GitHub](https://github.com/vllm-project/semantic-router) — roteador de código aberto, v0.5.0
+- [NVIDIA: AI Blueprint for an LLM Router (26 de março de 2025)](https://developer.nvidia.com/blog/deploying-the-nvidia-ai-blueprint-for-cost-efficient-llm-routing/) — roteamento por classificação
+- [RouteLLM on GitHub](https://github.com/lm-sys/RouteLLM) — framework de pesquisa, números de custo dos autores
+- [Apple Security Research: Private Cloud Compute (10 de junho de 2024)](https://security.apple.com/blog/private-cloud-compute/) — divisão entre dispositivo e nuvem no Apple Intelligence
+- [InfoWorld: Why edge-cloud AI inference pipelines are key (6 de novembro de 2026)](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.html) — operação de pipelines híbridos
+- اتجاهات الذكاء الاصطناعي المحلي 2027، الجزء 6 من 10: هل يصبح التوجيه الهجين فئة منتجات؟
+- لبوابات الذكاء الاصطناعي دليل سوق من Gartner منذ أكتوبر 2025، وتوجّه LiteLLM وOllama الطلبات فعلًا. فهل يصبح التوجيه المحلي والسحابي منتجًا؟
+- <strong>التوجيه الهجين بين المحلي والسحابة معبّأ جزئيًا بالفعل: نشرت Gartner دليل السوق لبوابات الذكاء الاصطناعي في 13 أكتوبر 2025، وتوجّه LiteLLM وOpenRouter وCloudflare وOllama الطلبات اليوم. أما منتج محايد تجاه الموردين يختار لكل طلب بين عتادك والسحابة فلا يزال في مرحلة مبكرة.</strong>
+- جزئيًا، وهو جارٍ بالفعل في البوابات. نشرت Gartner دليل السوق لبوابات الذكاء الاصطناعي في 13 أكتوبر 2025 ونظرة عامة على السوق (Market Overview for AI Gateways) مؤرخة في 13 مايو 2026، وأتمت Palo Alto Networks استحواذها على مورّد البوابات Portkey في 29 مايو 2026. وتتولى LiteLLM وAuto Router من OpenRout
+- إشارات الفئة: دليل السوق من Gartner لبوابات الذكاء الاصطناعي (13 أكتوبر 2025)، ونظرة Gartner العامة على السوق (13 مايو 2026، كما تنقلها Kong)، وإتمام Palo Alto Networks استحواذها على Portkey (29 مايو 2026)
+- يعمل اليوم: توجيه LiteLLM واحتياطاته (يدعم نماذج Ollama المحلية)، وAuto Router من OpenRouter، واحتياطات Cloudflare AI Gateway وتوجيهه الديناميكي
+- المحلي والسحابي خلف واجهة واحدة: نماذج Ollama السحابية في المعاينة منذ 19 سبتمبر 2025، بخطط الدفع حسب الاستخدام وPro وMax وTeam وEnterprise
+- موجّهات مبكرة: يذكر vLLM Semantic Router (ترخيص Apache-2.0، الإصدار 0.5.0 في 2 ديسمبر 2026) أنه يختار بين واجهات خلفية محلية وخاصة وسحابية، ورقم إصداره أقل من 1.0
+- لشرح بناء منطق التوجيه بنفسك اليوم، راجع الدليل المخصص وليس هذا المقال
+- لبوابات الذكاء الاصطناعي وثيقتان من Gartner (دليل السوق في 13 أكتوبر 2025، والنظرة العامة في 13 مايو 2026 كما تنقلها Kong)، وأتمت Palo Alto Networks استحواذها على Portkey في 29 مايو 2026
+- التوجيه والاحتياطات والتحكم في التكلفة موجودة بالفعل في LiteLLM وAuto Router من OpenRouter وCloudflare AI Gateway؛ وتضع نماذج Ollama السحابية النماذج المحلية والسحابية خلف واجهة واحدة
+- تشغيل الإعدادات الهجينة هو الجزء الصعب: كتب David Linthicum في InfoWorld بتاريخ 6 نوفمبر 2026 أن تشغيل الذكاء الاصطناعي عبر الجهاز والحافة والسحابة يبدو أنيقًا إلى أن يضطر أحد إلى تشغيله (بتصرف)
+- أصبحت بوابات الذكاء الاصطناعي فئة موردين تتم متابعتها (Gartner، 13 أكتوبر 2025)، ويبدأ التوجيه بين النماذج وبين المحلي والسحابي بالانتقال من كود ربط مخصص إلى أدوات جاهزة.
+- ببساطة: بدلًا من أن يكتب كل فريق هندسي كوده الخاص ليقرر «التشغيل محليًا أم الإرسال إلى السحابة»، تتوقع PromptQuorum ظهور سوق لمنتجات جاهزة لهذه المهمة، على غرار ما حدث حين تحولت موازنات الأحمال من نصوص مخصصة إلى فئة منتجات.
+- **كل مشكلة بنية تحتية يحلها عدد كافٍ من الفرق بشكل مستقل تجذب في النهاية موردين متخصصين، وبوابات الذكاء الاصطناعي هي المثال الحالي.** يذكر دليل السوق من Gartner لبوابات الذكاء الاصطناعي (13 أكتوبر 2025) أن البوابات تتيح حوكمة أكثر فاعلية لتطبيقات الذكاء الاصطناعي ووكلائه، وتقلل خطر التكاليف غير المت
+- ظهرت إشارتان إضافيتان في 2026. أتمت Palo Alto Networks في 29 مايو 2026 استحواذها على Portkey، وهي شركة بوابات ذكاء اصطناعي، وقالت إنها ستدمجها في منصتها الأمنية Prisma AIRS بوصفها بوابة الذكاء الاصطناعي الأساسية؛ ويصف بيانها الصحفي، في مجمله، بوابة الذكاء الاصطناعي بأنها الجهاز العصبي المركزي لكل حر
+- المشكلة الأساسية — أن تقرر لكل طلب هل يُشغَّل الاستدلال محليًا أم يُوجَّه إلى السحابة — هي التحدي التقني نفسه أيًا كان الفريق الذي يحلها. وحين تبني فرق كثيرة بشكل مستقل كود ربط متشابهًا، يتشكل غالبًا سوق موردين يبيع نسخة موحدة منه؛ وهذا نمط يُرى عند تشكل فئات البنية التحتية، وليس توقعًا مقيسًا. ملاح
+- أي موجّهات تختار اليوم بين النماذج المحلية والسحابية؟
+- **تتحكم البوابة في الوصول والميزانيات والسجلات؛ ويختار الموجّه النموذج لكل طلب.** في هذا المقال، البوابة هي الطبقة التي تتعامل مع المفاتيح والميزانيات والسجلات والاحتياطات، والموجّه هو المنطق الذي يختار النموذج؛ وغالبًا ما تجمع المنتجات الدورين معًا. تشغّل بيئات التشغيل مثل Ollama النماذج نفسها، وتو
+- [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) مشروع بترخيص Apache-2.0 تابع لمنظمة vLLM على GitHub؛ ويذكر ملف README أن الموجّه يختار بين واجهات خلفية مهيأة عبر موارد حوسبة محلية وخاصة وسحابية، وتاريخ الإصدار 0.5.0 هو 2 ديسمبر 2026. ورقم إصداره أقل من 1.0. ويصنّف [AI Bluepri
+- توجد بالفعل نسخ من مورد واحد. تقول Apple إنها ترى منذ زمن طويل أن المعالجة على الجهاز حجر الأساس لأمن بيانات المستخدم وخصوصيتها، وإنها أنشأت Private Cloud Compute للميزات المتقدمة في Apple Intelligence التي تحتاج إلى الاستدلال على بيانات معقدة بنماذج أساسية أكبر ([Apple Security Research، 10 يونيو 2
+- **تشغيل النتيجة هو الجزء الصعب.** كتب David Linthicum، كاتب العمود في InfoWorld، في 6 نوفمبر 2026 أن تشغيل الذكاء الاصطناعي عبر الجهاز والحافة والسحابة يبدو أنيقًا إلى أن يضطر أحد إلى تشغيله، وأن مشاريع كثيرة ستفشل عند هذه النقطة، وأن على المؤسسات تصميم نموذج التشغيل قبل توسيع نموذج الاستدلال ([Info
+- **ما هو متاح بالفعل (أمثلة وليست ترتيبًا):** تصف [LiteLLM](https://docs.litellm.ai/docs/routing) نفسها على GitHub بأنها بوابة ذكاء اصطناعي مفتوحة المصدر لأكثر من 100 مزوّد LLM. وهي بترخيص MIT (باستثناء مجلد enterprise/)، وتسرد وثائق التوجيه فيها استراتيجيات simple-shuffle (الافتراضية) والقائمة على ز
+- بالنسبة إلى الفرق التي تقيّم هذا التحول، فالأسئلة المفتوحة أسئلة شراء معتادة: هل يدعم منتج المورد حزمة الاستدلال المحلية لديك تحديدًا، وهل يلبي متطلبات إقامة البيانات نفسها التي كنت ستفرضها في كود مخصص، وهل تبقى تكلفة الاشتراك أقل مما سيكلفه وقت مهندس داخلي لبناء المنطق نفسه وصيانته. لا توجد إجابة ع
+- هل يشرح هذا المقال كيفية بناء توجيه هجين بين المحلي والسحابة؟
+- لا. يتناول هذا المقال الاتجاه على مستوى السوق، أي ما إذا كانت منتجات التوجيه الجاهزة ستظهر كفئة موردين مستقلة بحلول 2027، وهي قراءة PromptQuorum لسوق البوابات وليست توقعًا مقتبسًا لمحللين. وللاطلاع على الشرح التقني (التوجيه حسب حجم الطلب، وحسب عمق الطابور، والمحلي أولًا مع احتياط)، راجع الدليل المخص
+- من الأمثلة LiteLLM (ترخيص MIT باستثناء مجلد enterprise/، ويدعم نماذج Ollama)، وAuto Router من OpenRouter (يختار بين النماذج التي يقدمها مزوّدو OpenRouter)، وCloudflare AI Gateway (احتياطات وتخزين مؤقت وتوجيه ديناميكي أمام مزوّدين مستضافين)، ونماذج Ollama السحابية (النماذج المحلية والسحابية خلف واجهة
+- لا. نصف البوابات واضح للعيان — فقد نشرت Gartner دليل السوق لبوابات الذكاء الاصطناعي في أكتوبر 2025، وأتمت Palo Alto Networks استحواذها على Portkey في مايو 2026 — لكن المنتج المحايد تجاه الموردين الذي يقرر لكل طلب بين العتاد المحلي والسحابة لا يزال توقعًا من PromptQuorum. ولا يورد هذا المقال أي رقم ل
+- هل تُبقي بوابة الذكاء الاصطناعي بياناتي محلية؟
+- ليس افتراضيًا. البوابة التي تحوّل الطلبات إلى مزوّدين مستضافين ترسل الطلب إليهم، لذا تعتمد الخصوصية على شروط المزوّد ومرشحات المناطق وعلى الطلبات التي توجّهها إلى النماذج المحلية. وتصريحات الموردين، مثل قول Ollama إنها لا تسجّل شيئًا في سحابتها، ادعاءات عليك التحقق منها بنفسك.
+- ما الفرق بين بوابة الذكاء الاصطناعي والموجّه؟
+- في هذا المقال، تتعامل البوابة مع الوصول والميزانيات والسجلات والاحتياطات، ويختار الموجّه النموذج لكل طلب. وتجمع منتجات مثل LiteLLM وCloudflare AI Gateway بين وظائف البوابة وخيارات التوجيه؛ أما مشاريع مثل vLLM Semantic Router فتركز على قرار التوجيه. وتوضح وثائق كل منتج أي الدورين يغطي.
+- [Gartner: Market Guide for AI Gateways (13 أكتوبر 2025)](https://www.gartner.com/en/documents/7051698) — البوابات بوصفها فئة موردين؛ مدفوع، وقُرئ الملخص العام
+- [Kong: Gartner Market Overview for AI Gateways (13 مايو 2026)](https://www.konghq.com/resources/reports/gartner-complimentary-report) — ملخص مورد للتقرير واستطلاع الاعتماد
+- [Palo Alto Networks: completes acquisition of Portkey (29 مايو 2026)](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — بيان صحفي
+- [LiteLLM docs: routing and fallbacks](https://docs.litellm.ai/docs/routing) — الاستراتيجيات وإعادة المحاولة والاحتياطات
+- [LiteLLM on GitHub: license file](https://github.com/BerriAI/litellm/blob/main/LICENSE) — ترخيص MIT باستثناء مجلد enterprise/
+- [LiteLLM docs: Ollama provider](https://docs.litellm.ai/docs/providers/ollama) — نماذج Ollama المحلية
+- [OpenRouter docs: Auto Router](https://openrouter.ai/docs/guides/routing/routers/auto-router) — اختيار النموذج لكل طلب دون رسوم إضافية
+- [Cloudflare docs: AI Gateway](https://developers.cloudflare.com/ai-gateway/) — تخزين مؤقت وتحديد معدل وإعادة محاولة واحتياط وتوجيه ديناميكي
+- [Ollama blog: cloud models (19 سبتمبر 2025)](https://ollama.com/blog/cloud-models) — المحلي والسحابي تحت واجهة واحدة
+- [Ollama: pricing](https://ollama.com/pricing) — الخطط والأسئلة الشائعة عن الخصوصية
+- [vLLM Semantic Router on GitHub](https://github.com/vllm-project/semantic-router) — موجّه مفتوح المصدر، الإصدار 0.5.0
+- [NVIDIA: AI Blueprint for an LLM Router (26 مارس 2025)](https://developer.nvidia.com/blog/deploying-the-nvidia-ai-blueprint-for-cost-efficient-llm-routing/) — توجيه قائم على التصنيف
+- [RouteLLM on GitHub](https://github.com/lm-sys/RouteLLM) — إطار بحثي، أرقام التكلفة من المؤلفين
+- [Apple Security Research: Private Cloud Compute (10 يونيو 2024)](https://security.apple.com/blog/private-cloud-compute/) — التقسيم بين الجهاز والسحابة في Apple Intelligence
+- [InfoWorld: Why edge-cloud AI inference pipelines are key (6 نوفمبر 2026)](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.html) — تشغيل خطوط الاستدلال الهجينة
+- 2027 로컬 AI 트렌드, 10부작 중 6부: 하이브리드 라우팅은 제품 카테고리가 되고 있을까
+- 로컬 AI 2027 6부: 하이브리드 라우팅 제품화
+- AI 게이트웨이는 2025년 10월부터 Gartner 마켓 가이드가 있고, LiteLLM, OpenRouter, Ollama는 이미 라우팅합니다. 로컬·클라우드 라우팅도 제품이 될까요?
+- <strong>로컬-클라우드 하이브리드 라우팅은 일부가 이미 제품화되었습니다. Gartner는 2025년 10월 13일 AI 게이트웨이 마켓 가이드를 발표했고, LiteLLM, OpenRouter, Cloudflare, Ollama는 지금 요청을 라우팅합니다. 요청마다 자체 하드웨어와 클라우드 중 하나를 고르는 벤더 중립 제품은 아직 초기 단계입니다.</strong>
+- 일부는 그렇고, 게이트웨이 쪽은 이미 진행 중입니다. Gartner는 2025년 10월 13일 AI 게이트웨이 마켓 가이드와 2026년 5월 13일자 마켓 오버뷰(Market Overview for AI Gateways)를 발표했고, Palo Alto Networks는 2026년 5월 29일 게이트웨이 업체 Portkey 인수를 마무리했습니다. LiteLLM, OpenRouter의 Auto Router, Cloudflare AI Gateway, Ollama의 클라우드 모델은 이미 라우팅, 폴백, 로컬과 클라우드 모델 접근을 처리하며
+- 카테고리 신호: Gartner AI 게이트웨이 마켓 가이드(2025년 10월 13일), Gartner 마켓 오버뷰(2026년 5월 13일, Kong 인용), Palo Alto Networks의 Portkey 인수 완료(2026년 5월 29일)
+- 지금 작동하는 것: LiteLLM의 라우팅과 폴백(로컬 Ollama 모델 지원), OpenRouter Auto Router, Cloudflare AI Gateway의 폴백과 동적 라우팅
+- 로컬과 클라우드를 하나의 인터페이스로: Ollama 클라우드 모델, 2025년 9월 19일부터 프리뷰이며 종량제, Pro, Max, Team, Enterprise 요금제를 제공합니다
+- 초기 라우터: vLLM Semantic Router(Apache-2.0, 2026년 12월 2일 버전 0.5.0 공개)는 로컬, 프라이빗, 클라우드 백엔드 중에서 고른다고 밝히며, 버전 번호는 1.0 미만입니다
+- AI 게이트웨이에는 Gartner 문서가 두 건 있으며(마켓 가이드 2025년 10월 13일, 마켓 오버뷰 2026년 5월 13일, Kong 인용), Palo Alto Networks는 2026년 5월 29일 Portkey 인수를 마무리했습니다
+- 라우팅, 폴백, 비용 제어는 이미 LiteLLM, OpenRouter의 Auto Router, Cloudflare AI Gateway에 들어 있으며, Ollama 클라우드 모델은 로컬과 클라우드 모델을 하나의 인터페이스 뒤에 둡니다
+- 하이브리드 구성은 운영이 어려운 부분입니다. David Linthicum은 2026년 11월 6일 InfoWorld에서 디바이스, 엣지, 클라우드에 걸친 AI는 누군가 운영해야 하기 전까지는 우아해 보인다고 썼습니다(의역)
+- AI 게이트웨이는 이제 추적되는 벤더 카테고리이며(Gartner, 2025년 10월 13일), 모델 간 그리고 로컬과 클라우드 간 라우팅은 맞춤형 연결 코드에서 패키지 도구로 옮겨 가기 시작했습니다.
+- 쉽게 말해, 각 엔지니어링 팀이 "로컬에서 실행할지 클라우드로 보낼지"를 정하는 코드를 직접 쓰는 대신, 이 일을 맡는 기성 제품 시장이 생길 것으로 PromptQuorum은 예상합니다. 로드 밸런서가 자체 스크립트에서 제품 카테고리가 된 것과 비슷합니다.
+- **충분히 많은 팀이 독립적으로 해결하는 인프라 문제는 결국 전문 벤더를 끌어들이며, AI 게이트웨이가 현재의 사례입니다.** Gartner의 AI 게이트웨이 마켓 가이드(2025년 10월 13일)는 게이트웨이가 AI 애플리케이션과 에이전트의 거버넌스를 더 효과적으로 만들고, AI 제공업체에서 오는 예상치 못한 비용의 위험을 줄이며, API 트래픽의 비공개 데이터를 보호한다고 설명합니다. 이어서 Gartner는 2026년 5월 13일자 마켓 오버뷰를 발표했습니다. Gartner의 전체 보고서는 유료이므로, PromptQuorum은 
+- 2026년에는 두 가지 신호가 더 나왔습니다. Palo Alto Networks는 2026년 5월 29일 AI 게이트웨이 기업 Portkey 인수를 마무리했고, Portkey를 보안 플랫폼 Prisma AIRS의 핵심 AI 게이트웨이로 통합하겠다고 밝혔습니다. 보도자료는 AI 게이트웨이를 모든 AI 트래픽의 중추 신경계로 설명하며, 모든 요청이 해당 작업에 가장 적합한 모델로 전달되도록 돕는다는 취지로 서술합니다. AI 게이트웨이를 판매하고 Gartner 2026년 5월 보고서에 벤더로 이름이 오른 Kong은 Gartner 조사에서
+- 요청마다 추론을 로컬에서 실행할지 클라우드로 보낼지 결정하는 근본 문제는 어느 팀이 풀든 같은 기술적 과제입니다. 많은 팀이 비슷한 연결 코드를 독립적으로 만들면, 표준화된 버전을 파는 벤더 시장이 형성되는 경우가 많습니다. 이는 인프라 카테고리가 형성될 때 나타나는 패턴이며, 측정에 근거한 예측이 아닙니다. 출처 안내: Gartner의 게이트웨이 문서와 아래 도구는 출처에 링크되어 있습니다. 로컬과 클라우드 사이의 라우팅이 2027년까지 패키지 카테고리가 된다는 예상은 이 패턴에 대한 PromptQuorum의 해석이며, 인용된 애
+- 이미 로컬 모델과 클라우드 모델 중에서 고르는 라우터는 무엇일까요?
+- **게이트웨이는 접근, 예산, 로그를 관리하고, 라우터는 요청마다 모델을 고릅니다.** 이 글에서 게이트웨이는 키, 예산, 로그, 폴백을 다루는 계층을, 라우터는 모델을 고르는 로직을 뜻하며, 제품은 두 역할을 함께 갖는 경우가 많습니다. Ollama 같은 실행 환경이 모델을 실행하고, 게이트웨이나 라우터는 그 앞단과 호스팅 제공업체 앞단에 놓입니다. LiteLLM의 Ollama 페이지도 이 구성을 설명합니다.
+- [vLLM Semantic Router](https://github.com/vllm-project/semantic-router)는 GitHub의 vLLM 조직이 운영하는 Apache-2.0 프로젝트입니다. README에 따르면 라우터는 로컬, 프라이빗, 클라우드 컴퓨팅에 걸쳐 설정된 백엔드 중에서 고르며, v0.5.0은 2026년 12월 2일자입니다. 버전 번호는 1.0 미만입니다. NVIDIA의 [AI Blueprint for an LLM Router](https://developer.nvidia.com/ko-kr/blog/dep
+- 단일 벤더 방식은 이미 있습니다. Apple은 기기 내 처리를 사용자 데이터 보안과 프라이버시의 핵심으로 오래 중시해 왔다고 밝히며, 복잡한 데이터를 더 큰 파운데이션 모델로 추론해야 하는 Apple Intelligence의 고급 기능을 위해 Private Cloud Compute를 만들었다고 설명합니다([Apple Security Research, 2024년 6월 10일](https://security.apple.com/blog/private-cloud-compute/), 의역). PromptQuorum은 해당 페이지에서 둘 중 
+- **구성한 뒤의 운영이 어려운 부분입니다.** InfoWorld 칼럼니스트 David Linthicum은 2026년 11월 6일, AI를 디바이스, 엣지, 클라우드에 나눠 돌리는 구성은 누군가 직접 운영해야 하는 순간 전까지는 우아해 보이며, 많은 프로젝트가 여기서 실패할 것이고, 기업은 추론 모델을 확장하기 전에 운영 모델부터 설계해야 한다고 썼습니다([InfoWorld](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.h
+- **이미 제공되는 것(예시이며 순위가 아닙니다):** [LiteLLM](https://docs.litellm.ai/docs/routing)은 GitHub에서 스스로를 100개 이상의 LLM 제공업체를 위한 오픈소스 AI 게이트웨이로 소개합니다. enterprise/ 디렉터리를 제외하고 MIT 라이선스이며, 라우팅 문서에는 simple-shuffle(기본값), 지연 시간, 비용, 사용량, least-busy 전략과 재시도, 폴백, 쿨다운이 나옵니다. [Ollama 페이지](https://docs.litellm.ai/docs/provi
+- 이 변화를 평가하는 팀의 남은 질문은 일반적인 구매 질문입니다. 벤더 제품이 우리의 로컬 추론 스택을 지원하는지, 맞춤 코드에서 적용했을 데이터 거주 요건을 똑같이 충족하는지, 구독 비용이 같은 로직을 내부 엔지니어가 구축하고 유지하는 데 드는 시간 비용보다 낮은지입니다. 이 질문들에는 일반적인 답이 없으며, 팀 규모, 워크로드 변동, 조직별 규정 준수 요건에 따라 달라집니다. 벤더의 개인정보 관련 설명은 직접 확인해야 할 주장으로 다루세요. Ollama 요금 페이지의 FAQ(2026년 12월 22일에 읽은 내용)는 프롬프트와 응답
+- 이 글은 하이브리드 로컬-클라우드 라우팅을 구축하는 방법을 다루나요?
+- 아니요. 이 글은 시장 차원의 동향, 즉 패키지화된 라우팅 제품이 2027년까지 별도의 벤더 카테고리로 등장하는지를 다룹니다. 이는 게이트웨이 시장에 대한 PromptQuorum의 해석이며 인용된 애널리스트 전망이 아닙니다. 기술적인 방법(요청 크기별 라우팅, 큐 깊이별 라우팅, 로컬 우선 후 폴백)은 전용 가이드를 참고하세요. 이 글은 일부러 반복하지 않습니다.
+- 지금 모델 간 또는 로컬과 클라우드 간에 라우팅하는 도구는 무엇인가요?
+- 예로는 LiteLLM(enterprise/ 디렉터리를 제외하고 MIT 라이선스, Ollama 모델 지원), OpenRouter의 Auto Router(OpenRouter의 제공업체가 서비스하는 모델 중에서 선택), Cloudflare AI Gateway(호스팅 제공업체 앞단의 폴백, 캐시, 동적 라우팅), Ollama 클라우드 모델(로컬과 클라우드 모델을 하나의 인터페이스로), 초기 단계의 vLLM Semantic Router가 있습니다. 이들은 2026년 12월 22일에 각 벤더의 문서에서 읽은 예시이며, 순위나 추천이 아닙니다.
+- 아니요. 게이트웨이 쪽은 눈에 보입니다. Gartner는 2025년 10월 AI 게이트웨이 마켓 가이드를 발표했고 Palo Alto Networks는 2026년 5월 Portkey 인수를 마무리했습니다. 그러나 요청마다 로컬 하드웨어와 클라우드 중에서 결정하는 벤더 중립 제품은 아직 PromptQuorum의 예상입니다. 이 글은 시장 규모 수치를 인용하지 않습니다.
+- AI 게이트웨이를 쓰면 내 데이터가 로컬에 남나요?
+- 기본적으로는 그렇지 않습니다. 호스팅 제공업체로 전달하는 게이트웨이는 요청을 그쪽으로 보내므로, 개인정보 보호는 제공업체의 약관, 지역 필터, 로컬 모델로 라우팅하는 요청을 어떻게 고르느냐에 달려 있습니다. Ollama가 클라우드에서 로그를 기록하지 않는다고 밝힌 것 같은 벤더의 설명은 직접 확인해야 할 주장입니다.
+- 이 글에서 게이트웨이는 접근, 예산, 로그, 폴백을 다루고 라우터는 요청마다 모델을 고릅니다. LiteLLM과 Cloudflare AI Gateway 같은 제품은 게이트웨이 기능과 라우팅 옵션을 함께 제공하고, vLLM Semantic Router 같은 프로젝트는 라우팅 결정에 집중합니다. 제품이 어느 역할을 맡는지는 각 제품의 문서에서 확인하세요.
+- [Gartner: Market Guide for AI Gateways(2025년 10월 13일)](https://www.gartner.com/en/documents/7051698) — 게이트웨이를 벤더 카테고리로 다룬 문서. 유료이며 공개 요약을 읽음
+- [Kong: Gartner Market Overview for AI Gateways(2026년 5월 13일)](https://www.konghq.com/resources/reports/gartner-complimentary-report) — 벤더가 정리한 보고서 요약, 도입 현황 조사
+- [Palo Alto Networks: completes acquisition of Portkey(2026년 5월 29일)](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — 보도자료
+- [LiteLLM docs: routing and fallbacks](https://docs.litellm.ai/docs/routing) — 전략, 재시도, 폴백
+- [LiteLLM on GitHub: license file](https://github.com/BerriAI/litellm/blob/main/LICENSE) — enterprise/ 디렉터리를 제외하고 MIT 라이선스
+- [LiteLLM docs: Ollama provider](https://docs.litellm.ai/docs/providers/ollama) — 로컬 Ollama 모델
+- [OpenRouter docs: Auto Router](https://openrouter.ai/docs/guides/routing/routers/auto-router) — 요청별 모델 선택, 추가 요금 없음
+- [Cloudflare docs: AI Gateway](https://developers.cloudflare.com/ai-gateway/) — 캐시, 속도 제한, 재시도, 폴백, 동적 라우팅
+- [Ollama blog: cloud models(2025년 9월 19일)](https://ollama.com/blog/cloud-models) — 로컬과 클라우드를 하나의 인터페이스로
+- [Ollama: pricing](https://ollama.com/pricing) — 요금제와 개인정보 FAQ
+- [vLLM Semantic Router on GitHub](https://github.com/vllm-project/semantic-router) — 오픈소스 라우터, v0.5.0
+- [NVIDIA: AI Blueprint for an LLM Router(2025년 3월 26일)](https://developer.nvidia.com/ko-kr/blog/deploying-the-nvidia-ai-blueprint-for-cost-efficient-llm-routing/) — 분류 기반 라우팅
+- [RouteLLM on GitHub](https://github.com/lm-sys/RouteLLM) — 연구용 프레임워크, 저자가 보고한 비용 수치
+- [Apple Security Research: Private Cloud Compute(2024년 6월 10일)](https://security.apple.com/blog/private-cloud-compute/) — Apple Intelligence의 기기와 클라우드 분담
+- [InfoWorld: Why edge-cloud AI inference pipelines are key(2026년 11월 6일)](https://www.infoworld.com/article/4243693/why-edge-cloud-ai-inference-pipelines-are-key.html) — 하이브리드 파이프라인 운영
+- [ITWorld Korea: Linthicum 칼럼 한국어판(2026년 11월 13일)](https://www.itworld.co.kr/article/4248214/엣지와-클라우드로-나눠-처리하는-ai-추론-파이프라인.html) — 같은 칼럼의 한국어판
