@@ -4970,8 +4970,8 @@
       "images": []
     },
     "prompt-governance-production": {
-      "dateModified": "2026-11-02",
-      "lastFactChecked": "2026-11-02 — EU AI Act Digital Omnibus (Regulation (EU) 2026/1744), Promptfoo/OpenAI announcement, PromptHub, Braintrust and Langfuse pricing and features re-checked against vendor pages",
+      "dateModified": "2026-12-22",
+      "lastFactChecked": "2026-12-22 — EU AI Act timeline changes (Regulation (EU) 2026/1744) read in secondary legal summaries; Promptfoo/OpenAI announcement, PromptHub, Braintrust and Langfuse pricing and features, Langfuse caching documentation and OWASP LLM07 read on 22 December 2026",
       "publishDate": "2026-05-02",
       "hasSections": true,
       "langs": [

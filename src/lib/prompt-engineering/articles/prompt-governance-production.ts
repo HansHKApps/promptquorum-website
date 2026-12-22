@@ -9,16 +9,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
   en: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-05-02',
-    last_full_refresh: '2026-11-02',
-    dateModified: '2026-11-02',
-    lastFactChecked: '2026-11-02 — EU AI Act Digital Omnibus (Regulation (EU) 2026/1744), Promptfoo/OpenAI announcement, PromptHub, Braintrust and Langfuse pricing and features re-checked against vendor pages',
+    next_refresh_due: '2027-06-22',
+    last_full_refresh: '2026-12-22',
+    dateModified: '2026-12-22',
+    lastFactChecked: '2026-12-22 — EU AI Act timeline changes (Regulation (EU) 2026/1744) read in secondary legal summaries; Promptfoo/OpenAI announcement, PromptHub, Braintrust and Langfuse pricing and features, Langfuse caching documentation and OWASP LLM07 read on 22 December 2026',
     theme: 'Team Governance',
     heroImage: '/images/prompt-governance-production-overview-hero-en.webp',
     title: 'Prompt Governance in Production: Roles, Review Gates, and Deployment Rules',
     seoTitle: 'Prompt Governance in Production: Roles & Review Gates',
     intro: 'Prompt governance is the system of roles, review processes, and deployment rules that controls which prompts reach production and how they are monitored once live. Without it, prompt changes are untracked, untested, and unrollbackable.',
-    metaDescription: 'Prompt governance best practices for production: 3 roles, 3 review gates, rollback, audit trails and tool options. Mapped to NIST AI RMF and EU AI Act.',
+    metaDescription: 'Prompt governance for production: 3 roles, 3 review gates, rollback, audit trail and platform options, with pointers to NIST AI RMF and the EU AI Act.',
     ogDescription: 'Prompt governance for production: 3-role ownership, automated test gates, rollback in under 5 minutes, and full audit trail. Test across models with PromptQuorum.',
     twitterDescription: 'Prompts fail silently. Governance is what makes failures visible. 3 roles, 3 gates, rollback in 5 minutes, full audit trail.',
     publishDate: '2026-05-02',
@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'Rollback takes under 5 minutes with version control configured in advance',
       'Three mandatory gates: automated regression tests (≥90% pass rate), peer review, security scan',
       'Audit trail must record who, what, when, why, and gate outcomes',
-      'EU AI Act: high-risk obligations for Annex III systems now apply from 2 December 2027 (Regulation (EU) 2026/1744); documentation and traceability stay core requirements',
+      'EU AI Act: high-risk obligations for Annex III systems apply from 2 December 2027 (Regulation (EU) 2026/1744; previously 2 August 2026); documentation and traceability stay core requirements',
       'Minimum viable stack: Git + Braintrust, Langfuse or Promptfoo',
     ],
     toc: [
@@ -54,10 +54,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
       url: 'https://www.promptquorum.com/prompt-engineering/prompt-governance-in-production',
       inLanguage: 'en',
       headline: 'Prompt Governance in Production: Roles, Review Gates, and Deployment Rules',
-      description: 'Prompt governance best practices for production: 3 roles, 3 review gates, rollback, audit trails and tool options. Mapped to NIST AI RMF and EU AI Act.',
+      description: 'Prompt governance for production: 3 roles, 3 review gates, rollback, audit trail and platform options, with pointers to NIST AI RMF and the EU AI Act.',
       datePublished: '2026-05-02',
-      dateModified: '2026-11-02',
-      keywords: ['prompt governance', 'prompt governance best practices', 'enterprise prompt governance', 'system prompt governance', 'prompt management', 'production prompts', 'AI governance', 'prompt deployment'],
+      dateModified: '2026-12-22',
+      keywords: ['prompt governance', 'prompt governance best practices', 'prompt governance platform', 'prompt governance software', 'enterprise prompt governance', 'system prompt governance', 'prompt management', 'production prompts', 'AI governance', 'prompt deployment'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
         { '@type': 'Thing', name: 'Git' },
@@ -92,6 +92,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'At enterprise scale, enforce roles in tooling (protected production labels, branch protection) instead of relying on convention',
           'EU AI Act timeline: Annex III high-risk obligations moved from 2 August 2026 to 2 December 2027',
           'Minimum viable stack: Git + Braintrust, Langfuse or Promptfoo. Add a prompt-management platform as team size and traffic grow',
+          'Version the whole prompt bundle, not only the text: model identifier, decoding settings, tool descriptions and retrieval settings can change outputs on their own',
         ],
       },
       what_is_governance: {
@@ -105,6 +106,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Prompt governance is the system that controls which prompts reach production, who can change them, and what happens when they fail.** It covers three areas: access control (who can author, review, and approve prompts), deployment process (what tests must pass before a prompt goes live), and incident response (how to detect, diagnose, and roll back a failing prompt).',
           'Governance is not bureaucracy for its own sake. It exists because prompts fail silently. When a prompt change degrades output quality, there is no error log, no exception, and no alert — outputs simply become worse. Without governance, teams often spend days diagnosing quality regressions that a one-line prompt change caused.',
           'Use governance whenever prompts affect user-facing features, regulated outputs (legal, medical, financial), or high-volume automated workflows. Skip formal governance for internal, low-stakes, one-off prompts.',
+          'A governed prompt is more than its text. Store the model identifier, decoding settings such as temperature and top-p, tool descriptions and retrieval settings in the same version record, because a change to any of them can alter outputs while the prompt text stays identical.',
+          'Prompt governance is narrower than AI governance. It covers the instructions given to a deployed model; program-level AI governance (policies, risk committees, model inventories) sets the frame inside which prompt governance operates.',
         ],
         callouts: [
           { type: 'warning', label: 'Silent failures', text: 'A prompt change that degrades quality produces no error, no exception, and no alert. You only discover the problem through user complaints or monitoring — both after the damage is done.' },
@@ -140,13 +143,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           'Gate 1 — Automated tests: the prompt must pass your regression test suite (golden set + edge cases) with a pass rate ≥ 90%. Run with Braintrust or Promptfoo. Failures block deployment automatically.',
           'Gate 2 — Peer review: a Reviewer signs off on quality and compliance. The review checklist covers: task completeness, format compliance, safety constraints, and model-specific behavior (test on at least two model families you deploy on, for example OpenAI GPT and Anthropic Claude).',
-          'Gate 3 — Security scan: check for injection vectors, jailbreak susceptibility, and sensitive data leakage. For internal-only prompts with no user input, this gate can be simplified to a checklist review. For prompts that process user input, run automated injection tests.',
+          'Gate 3 — Security scan: check for injection vectors, jailbreak susceptibility, and sensitive data leakage. For internal-only prompts with no user input, this gate can be simplified to a checklist review. For prompts that process user input, run automated injection tests. Also scan the prompt text for credentials and personal data: the OWASP entry on system prompt leakage (LLM07:2025) advises against putting credentials or connection strings in system prompts.',
         ],
       },
       review_gates_part2: {
         content: [
           'For regulated domains, add a Gate 4 — Compliance review. A qualified domain expert confirms the prompt output meets applicable standards (HIPAA, GDPR, SOC 2, etc.). This gate cannot be automated.',
           'Document each gate outcome in the prompt\'s change log. If Gate 2 is blocked and then re-submitted, the reason for the original block and the resolution must be recorded. Auditors look for this trail.',
+          'Scale how deep each gate goes to the risk, not whether it is recorded. Give each prompt a risk tier when it is registered: user-facing, regulated or action-triggering prompts take all gates in full; low-risk internal prompts can take a lighter path (for example Gate 1 plus one peer check). Write the tier and who assigned it into the change log.',
         ],
         callouts: [
           { type: 'tip', label: 'Automate Gate 1', text: 'Gate 1 (automated tests) should run on every commit, not just before deployment. Catching regressions at commit time costs minutes to fix; catching them at deployment costs hours.' },
@@ -170,6 +174,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           'After rollback, treat the incident as a post-mortem. Document: what changed, what failed, how long until detection, how long until resolution, and what gate should have caught it. Update your review checklist to prevent recurrence.',
           'Without output monitoring, users are usually the first to notice a regression. Add output quality monitoring to your production stack: tools such as Braintrust and Langfuse can score production traffic with the same criteria you use in Gate 1, and you can set an alert threshold in your monitoring stack.',
+          'Check how fast a rollback reaches running instances. Registries are often read through a client-side cache: the Langfuse documentation gives a default cache TTL of 60 seconds and serves the stale copy while it refreshes in the background, so instances can keep the old prompt briefly after the label moves (documentation read on 22 December 2026). Confirm which version each instance actually serves before you close the incident.',
         ],
       },
       audit_trail: {
@@ -178,6 +183,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**An audit trail for prompts must capture: who changed the prompt, what changed, when, why (change rationale), and which review gates it passed.** This is the minimum record that supports the traceability and documentation the voluntary NIST AI RMF recommends and the EU AI Act expects for high-risk AI systems.',
           'Store the audit trail in the same version control system as the prompt. Git commit messages work for small teams. Prompt-management platforms such as Langfuse keep an immutable version history automatically; check whether the plan you use also records reviewer sign-off, and keep that sign-off in Git or your ticketing system if it does not.',
+          'Attach the prompt version identifier to every logged model call or trace, so a bad output can be traced to the exact version that produced it. Trace logs can contain personal data, so apply your data-protection and retention rules to the log store as well.',
           'Use a consistent commit format:',
         ],
         items: [
@@ -224,7 +230,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**The EU AI Act timeline changed in 2026.** Regulation (EU) 2026/1744 (the Digital Omnibus on AI) entered into force on 27 July 2026. It moves the high-risk obligations for Annex III systems (for example hiring, credit scoring, and education) from 2 August 2026 to 2 December 2027, and for AI embedded in regulated products to 2 August 2028.',
-          'The AI Act does not mention prompt governance by name. It requires risk management, documentation, record-keeping, and human oversight for high-risk systems, and the prompts that drive such a system are part of what you document and keep records of. The NIST AI RMF is voluntary guidance with the same direction: documented accountability, traceability, and incident response. This is general information, not legal advice.',
+          'The AI Act does not mention prompt governance by name. It requires risk management, documentation, record-keeping, and human oversight for high-risk systems, and the prompts that drive such a system can be part of what you document and keep records of. The NIST AI RMF is voluntary guidance with the same direction: documented accountability, traceability, and incident response. This is general information, not legal advice.',
         ],
       },
       best_practices: {
@@ -251,9 +257,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Git: version control for prompt files. Free. Works for any team size. Branch protection on GitHub or GitLab enforces required reviews. Requires discipline to use consistently.',
-          'PromptHub: prompt management with version control, branch-based deployment, and pipelines that run evaluators on every commit or merge. Free plan; paid plans start at $12/month (Pro) and $20/user/month (Team) on monthly billing. Its pricing page does not list approval workflows or an audit log, so pair it with Git review for sign-off.',
-          'Langfuse: open-source LLM engineering platform with prompt versioning and labels such as production. The free Hobby cloud plan includes prompt versioning; protected labels, which restrict who can move the production label, need the Pro plan with the Teams add-on or Enterprise.',
-          'Braintrust: evaluation platform with CI/CD integration. Runs automated quality tests on every PR. The Starter plan is free; Pro is $249/month and adds role-based access control and environments. Best for teams that already run automated prompt tests.',
+          'PromptHub: prompt management with version control, branch-based deployment, and pipelines that run evaluators on every commit or merge. Free plan; paid plans start at $12/month (Pro) and $20/user/month (Team) on monthly billing. Its pricing page does not list approval workflows or an audit log, so pair it with Git review for sign-off. The Team plan does list team and user permissions.',
+          'Langfuse: open-source LLM engineering platform with prompt versioning and labels such as production. The free Hobby cloud plan includes prompt versioning; protected labels, which restrict who can move the production label, need the Pro plan with the Teams add-on or Enterprise. Its pricing page lists audit logs as Enterprise-only.',
+          'Braintrust: evaluation platform with CI/CD integration. Runs automated quality tests on every PR. The Starter plan is free; Pro is $249/month and adds role-based access control and environments. Best for teams that already run automated prompt tests. Its documentation describes a GitHub Action for running evals in CI.',
           'Promptfoo: open-source test and red-teaming runner for Gate 1 and Gate 3. OpenAI announced on 9 March 2026 that it agreed to acquire Promptfoo; Promptfoo states the open-source project will remain open source. Check the repository license and roadmap before standardizing on it.',
           'Vellum: production prompt deployment with traffic management, A/B testing, and live evaluation. Best for high-traffic applications where partial rollouts reduce incident blast radius.',
           '[PromptQuorum](/features): multi-model testing to confirm a prompt works across the model families you deploy on (OpenAI GPT, Anthropic Claude, Google Gemini) before deployment. Use during Gate 2 peer review.',
@@ -262,6 +268,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tools_part2: {
         content: [
           'Choose by need. If you only need history and review, Git with branch protection is enough. If non-engineers edit prompts, pick a platform with roles and a UI. If you must enforce who can promote a prompt to production, confirm that protected labels or approval rules are in the plan you will actually buy. For ranked comparisons see [Best Prompt Management Platforms](/prompt-engineering/best-prompt-management-platforms) and [LangSmith vs Helicone vs Langfuse](/prompt-engineering/langsmith-vs-helicone-vs-langfuse). Prices are vendor list prices and change; check the vendor pages in Sources.',
+          'Plan details and prices above were read from the vendor pages listed in Sources on 22 December 2026. Vendors change them, so check the current page before you buy.',
         ],
       },
       faq: {
@@ -277,9 +284,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'How do you govern system prompts?', a: 'Version each system prompt separately with a named owner and tag, record the model version it was tested on, load it by tag from deployment config, and re-run the regression suite whenever the prompt or the model changes. For prompt chains, version and test the whole chain together.' },
           { q: 'How do I roll back a bad prompt in production?', a: 'Store every deployed prompt with a version tag in Git or a prompt-management tool. When a regression is detected, revert to the previous version in your deployment config and redeploy. This takes under 5 minutes if version control is set up in advance.' },
           { q: 'Does the NIST AI Risk Management Framework require prompt governance?', a: 'No. The NIST AI RMF 1.0 (2023) is voluntary guidance. It recommends governance controls including accountability, traceability, risk assessment before deployment, and incident response, and prompt version control and review gates support all of them.' },
-          { q: 'Does the EU AI Act require prompt governance?', a: 'The EU AI Act does not name prompt governance. It requires risk management, documentation, record-keeping, and human oversight for high-risk AI systems, and the prompts that drive such a system are part of what you document. Regulation (EU) 2026/1744 moved the Annex III high-risk obligations to 2 December 2027 (Annex I products: 2 August 2028). Version control, review gates, and audit trails help you trace prompt changes. This is general information, not legal advice.' },
+          { q: 'Does the EU AI Act require prompt governance?', a: 'The EU AI Act does not name prompt governance. It requires risk management, documentation, record-keeping, and human oversight for high-risk AI systems, and the prompts that drive such a system can be part of what you document. Regulation (EU) 2026/1744 moved the Annex III high-risk obligations to 2 December 2027 (Annex I products: 2 August 2028). Version control, review gates, and audit trails help you trace prompt changes. This is general information, not legal advice.' },
           { q: 'How is prompt governance different from model governance?', a: 'Model governance covers model selection, training, bias testing, and deployment policies. Prompt governance covers what instructions are given to a deployed model. Both are required in regulated environments; they are complementary but distinct.' },
           { q: 'What should an audit trail for prompts contain?', a: 'A prompt audit trail must record: prompt text at each version, who changed it, when, why, which tests it passed, who approved deployment, and any incidents attributed to it. The trail must be queryable — if an auditor asks what prompt was live at a specific time, you should be able to answer in under 5 minutes.' },
+          { q: 'What should be versioned together with a prompt?', a: 'Version the prompt text together with the model identifier, decoding settings such as temperature and top-p, tool descriptions and retrieval settings, because a change to any of them can alter outputs while the text stays the same. One version record per combination lets a rollback restore a consistent set.' },
+          { q: 'What should an enterprise prompt governance platform provide?', a: 'Check five controls against the plan you would buy: immutable version history, protected production labels or approval rules, role-based access with single sign-on, automated tests on every change, and an exportable audit log. Vendors differ: the Langfuse pricing page lists audit logs as Enterprise-only and protected labels on Pro with the Teams add-on or Enterprise, and the PromptHub pricing page does not list approval workflows or an audit log (read on 22 December 2026).' },
         ],
       },
       related_reading: {
@@ -305,6 +314,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'PromptHub — Pricing', url: 'https://www.prompthub.us/pricing' },
           { title: 'Braintrust — Pricing', url: 'https://www.braintrust.dev/pricing' },
           { title: 'Langfuse — Pricing', url: 'https://langfuse.com/pricing' },
+          { title: 'Langfuse — Documentation: Prompt Caching', url: 'https://langfuse.com/docs/prompt-management/features/caching' },
+          { title: 'Braintrust — Documentation: Run Evals in CI', url: 'https://www.braintrust.dev/docs/evaluate/run-in-ci' },
           { title: 'OWASP LLM Top 10', url: 'https://owasp.org/www-project-top-10-for-large-language-model-applications/' },
         ],
       },
@@ -314,29 +325,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
   de: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-05-02',
-    last_full_refresh: '2026-11-02',
-    dateModified: '2026-11-02',
-    lastFactChecked: '2026-11-02 — EU-KI-Verordnung/Digital Omnibus (Verordnung (EU) 2026/1744), Promptfoo/OpenAI-Ankündigung sowie Preise und Funktionen von PromptHub, Braintrust und Langfuse anhand der Anbieterseiten erneut geprüft',
+    next_refresh_due: '2027-06-22',
+    last_full_refresh: '2026-12-22',
+    dateModified: '2026-12-22',
+    lastFactChecked: '2026-12-22 — Änderungen im Zeitplan der EU-KI-Verordnung (Verordnung (EU) 2026/1744) in juristischen Zusammenfassungen gelesen; Promptfoo/OpenAI-Ankündigung, Preise und Funktionen von PromptHub, Braintrust und Langfuse, Langfuse-Caching-Dokumentation und OWASP LLM07 am 22. Dezember 2026 gelesen',
     theme: 'Team Governance',
     heroImage: '/images/prompt-governance-production-overview-hero-de.webp',
     title: 'Prompt-Governance in Produktion: Rollen, Review-Gates und Deployment-Regeln',
     seoTitle: 'Prompt-Governance in Produktion: Rollen & Review-Gates',
     intro: 'Prompt-Governance ist das System aus Rollen, Reviewprozessen und Deployment-Regeln, das kontrolliert, welche Prompts in die Produktion gelangen und wie sie nach dem Go-live überwacht werden. Ohne Governance werden Prompt-Änderungen nicht nachverfolgt, nicht getestet und lassen sich nicht zurückrollen.',
-    metaDescription: 'Prompt-Governance in Produktion: 3 Rollen, 3 Review-Gates, Rollback, Audit-Trail und Tools. Orientiert an NIST AI RMF und EU AI Act.',
+    metaDescription: 'Prompt-Governance in Produktion: 3 Rollen, 3 Review-Gates, Rollback, Audit-Trail und Plattformen, mit Hinweisen zu NIST AI RMF und EU AI Act.',
     ogDescription: 'Prompt-Governance in Produktion: 3-Rollen-Modell, automatisierte Test-Gates, Rollback in unter 5 Minuten und vollständiger Audit-Trail. Modellübergreifend testen mit PromptQuorum.',
     twitterDescription: 'Prompts scheitern lautlos. Governance macht Ausfälle sichtbar. 3 Rollen, 3 Gates, Rollback in 5 Minuten, vollständiger Audit-Trail.',
     publishDate: '2026-05-02',
     readTime: '14 Min. Lesezeit',
     educationalLevel: 'Advanced',
     primaryTerm: 'Prompt-Governance',
-    leadAnswerBlock: '**Prompt-Governance ist das System aus Rollen, Review-Gates und Deployment-Regeln, das kontrolliert, welche Prompts in der Produktion live sind.** Ohne Governance ändern sich Prompts lautlos — kein Genehmigungsprotokoll, kein Rollback-Pfad, keine Reaktion bei Qualitätsabfällen.',
+    leadAnswerBlock: '**Prompt-Governance ist das System aus Rollen, Review-Gates und Deployment-Regeln, das steuert, welche Prompts in Produktion live gehen.** Ohne sie ändern sich Prompts lautlos, ohne Genehmigungsspur und Rollback-Pfad.',
     quickFacts: [
       '3-Rollen-Eigentümermodell: Autor, Reviewer, Genehmiger',
       'Rollback dauert mit vorab konfigurierter Versionskontrolle unter 5 Minuten',
       'Drei Pflicht-Gates: automatisierte Regressionstests (≥90 % Bestehensquote), Peer-Review, Sicherheitsscan',
       'Der Audit-Trail muss Wer, Was, Wann, Warum und die Gate-Ergebnisse erfassen',
-      'EU-KI-Verordnung (AI Act): Die Pflichten für Hochrisiko-Systeme nach Anhang III (Annex III) gelten jetzt ab dem 2. Dezember 2027 (Verordnung (EU) 2026/1744); Dokumentation und Rückverfolgbarkeit bleiben zentrale Anforderungen',
+      'EU-KI-Verordnung (AI Act): Die Pflichten für Hochrisiko-Systeme nach Anhang III (Annex III) gelten ab dem 2. Dezember 2027 (Verordnung (EU) 2026/1744; zuvor 2. August 2026); Dokumentation und Rückverfolgbarkeit bleiben zentrale Anforderungen',
       'Minimaler Stack: Git + Braintrust, Langfuse oder Promptfoo',
     ],
     toc: [
@@ -359,9 +370,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       url: 'https://www.promptquorum.com/de/prompt-engineering/prompt-governance-in-production',
       inLanguage: 'de',
       headline: 'Prompt-Governance in Produktion: Rollen, Review-Gates und Deployment-Regeln',
-      description: 'Prompt-Governance in Produktion: 3 Rollen, 3 Review-Gates, Rollback, Audit-Trail und Tools. Orientiert an NIST AI RMF und EU AI Act.',
+      description: 'Prompt-Governance in Produktion: 3 Rollen, 3 Review-Gates, Rollback, Audit-Trail und Plattformen, mit Hinweisen zu NIST AI RMF und EU AI Act.',
       datePublished: '2026-05-02',
-      dateModified: '2026-11-02',
+      dateModified: '2026-12-22',
       keywords: ['Prompt-Governance', 'Prompt-Governance Best Practices', 'Prompt-Governance im Unternehmen', 'System-Prompt-Governance', 'Prompt-Management', 'Produktions-Prompts', 'KI-Governance', 'Prompt-Deployment'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -382,7 +393,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         content: [
-          'Prompt-Governance kontrolliert, welche Prompts die Produktion erreichen — durch 3 Rollen (Autor, Reviewer, Genehmiger), 3 Pflicht-Review-Gates und Rollback-Verfahren. Prompts scheitern lautlos; Governance schafft Sichtbarkeit. Richten Sie Versionskontrolle und Rollback ein, bevor Sie sie brauchen: Mit Vorbereitung dauert ein Rollback unter 5 Minuten, ohne Vorbereitung Stunden.',
+          'Prompt-Governance kontrolliert, welche Prompts die Produktion erreichen — durch 3 Rollen (Autor, Reviewer, Genehmiger), 3 Pflicht-Review-Gates und Rollback-Verfahren. Richten Sie Versionskontrolle und Rollback ein, bevor Sie sie brauchen: Mit Vorbereitung dauert ein Rollback unter 5 Minuten, ohne Vorbereitung Stunden.',
         ],
       },
       key_takeaways: {
@@ -397,6 +408,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Im Enterprise-Maßstab Rollen im Tooling durchsetzen (geschützte Produktions-Labels, Branch-Protection), statt sich auf Konventionen zu verlassen',
           'Zeitplan der EU-KI-Verordnung: Die Hochrisiko-Pflichten nach Anhang III (Annex III) wurden vom 2. August 2026 auf den 2. Dezember 2027 verschoben',
           'Minimaler Stack: Git + Braintrust, Langfuse oder Promptfoo. Eine Prompt-Management-Plattform kommt hinzu, wenn Team und Traffic wachsen',
+          'Versionieren Sie das gesamte Prompt-Paket, nicht nur den Text: Modellkennung, Decoding-Einstellungen, Tool-Beschreibungen und Retrieval-Einstellungen können die Ausgaben allein verändern',
         ],
       },
       what_is_governance: {
@@ -410,6 +422,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Prompt-Governance ist das System, das kontrolliert, welche Prompts in die Produktion gelangen, wer sie ändern darf und was bei einem Ausfall passiert.** Es umfasst drei Bereiche: Zugriffskontrolle (wer Prompts erstellen, reviewen und genehmigen darf), Deployment-Prozess (welche Tests vor dem Go-live bestanden werden müssen) und Incident Response (wie ein fehlerhafter Prompt erkannt, diagnostiziert und zurückgerollt wird).',
           'Governance ist keine Bürokratie um ihrer selbst willen. Sie existiert, weil Prompts lautlos scheitern. Wenn eine Prompt-Änderung die Ausgabequalität verschlechtert, gibt es kein Fehlerprotokoll, keine Ausnahme und keinen Alert — die Ausgaben werden einfach schlechter. Ohne Governance verbringen Teams oft Tage damit, Qualitätsregressionen zu diagnostizieren, die eine einzeilige Prompt-Änderung verursacht hat.',
           'Setzen Sie Governance ein, wenn Prompts nutzerorientierte Funktionen, regulierte Ausgaben (Recht, Medizin, Finanzen) oder hochvolumige automatisierte Workflows betreffen. Bei internen, unkritischen Einmal-Prompts können Sie auf formale Governance verzichten.',
+          'Ein Prompt unter Governance besteht aus mehr als seinem Text. Legen Sie Modellkennung, Decoding-Einstellungen wie Temperature und Top-p, Tool-Beschreibungen und Retrieval-Einstellungen im selben Versionseintrag ab, denn jede dieser Änderungen kann die Ausgaben verändern, während der Prompt-Text identisch bleibt.',
+          'Prompt-Governance ist enger gefasst als KI-Governance. Sie betrifft die Anweisungen an ein produktiv eingesetztes Modell; KI-Governance auf Programmebene (Richtlinien, Risikogremien, Modellinventare) setzt den Rahmen, in dem Prompt-Governance arbeitet.',
         ],
         callouts: [
           { type: 'warning', label: 'Lautlose Ausfälle', text: 'Eine Prompt-Änderung, die die Qualität verschlechtert, erzeugt keinen Fehler, keine Ausnahme und keinen Alert. Das Problem fällt erst durch Nutzerbeschwerden oder Monitoring auf — beides nach dem Schaden.' },
@@ -445,13 +459,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           'Gate 1 — Automatisierte Tests: Der Prompt muss Ihre Regressionstestsuite (Golden Set + Randfälle) mit einer Bestehensquote von ≥ 90 % bestehen. Ausführung mit Braintrust oder Promptfoo. Fehlschläge blockieren das Deployment automatisch.',
           'Gate 2 — Peer-Review: Ein Reviewer gibt Qualität und Compliance frei. Die Review-Checkliste umfasst: Vollständigkeit der Aufgabe, Formateinhaltung, Sicherheitsvorgaben und modellspezifisches Verhalten (mindestens auf zwei Modellfamilien testen, auf denen Sie deployen, zum Beispiel OpenAI GPT und Anthropic Claude).',
-          'Gate 3 — Sicherheitsscan: Auf Injection-Vektoren, Jailbreak-Anfälligkeit und Abfluss sensibler Daten prüfen. Für rein interne Prompts ohne Nutzereingabe genügt eine vereinfachte Checklisten-Prüfung. Für Prompts, die Nutzereingaben verarbeiten, führen Sie automatisierte Injection-Tests durch.',
+          'Gate 3 — Sicherheitsscan: Auf Injection-Vektoren, Jailbreak-Anfälligkeit und Abfluss sensibler Daten prüfen. Für rein interne Prompts ohne Nutzereingabe genügt eine vereinfachte Checklisten-Prüfung. Für Prompts, die Nutzereingaben verarbeiten, führen Sie automatisierte Injection-Tests durch. Prüfen Sie den Prompt-Text außerdem auf Zugangsdaten und personenbezogene Daten: Der OWASP-Eintrag zu System Prompt Leakage (LLM07:2025) rät davon ab, Zugangsdaten oder Verbindungszeichenfolgen in System-Prompts zu legen.',
         ],
       },
       review_gates_part2: {
         content: [
           'Ergänzen Sie in regulierten Bereichen ein Gate 4 — Compliance-Review. Ein qualifizierter Fachexperte bestätigt, dass die Ausgabe des Prompts die geltenden Standards erfüllt (HIPAA, DSGVO, SOC 2 usw.). Dieses Gate lässt sich nicht automatisieren.',
           'Dokumentieren Sie jedes Gate-Ergebnis im Änderungsprotokoll des Prompts. Wird Gate 2 blockiert und der Prompt danach erneut eingereicht, müssen der Grund der ursprünglichen Blockade und die Lösung festgehalten werden. Auditoren suchen genau nach dieser Spur.',
+          'Richten Sie die Tiefe jedes Gates am Risiko aus, nicht danach, ob es protokolliert wird. Weisen Sie jedem Prompt bei der Registrierung eine Risikostufe zu: nutzernahe, regulierte oder aktionsauslösende Prompts durchlaufen alle Gates vollständig; risikoarme interne Prompts können einen leichteren Weg nehmen (etwa Gate 1 plus eine Peer-Prüfung). Halten Sie Stufe und Zuweiser im Änderungsprotokoll fest.',
         ],
         callouts: [
           { type: 'tip', label: 'Gate 1 automatisieren', text: 'Gate 1 (automatisierte Tests) sollte bei jedem Commit laufen, nicht nur vor dem Deployment. Regressionen zum Commit-Zeitpunkt zu beheben kostet Minuten; sie erst beim Deployment zu finden kostet Stunden.' },
@@ -475,6 +490,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           'Behandeln Sie den Vorfall nach dem Rollback als Post-Mortem. Dokumentieren Sie: Was geändert wurde, was fehlschlug, wie lange bis zur Erkennung, wie lange bis zur Behebung und welches Gate das Problem hätte abfangen sollen. Passen Sie Ihre Review-Checkliste an, damit sich der Fehler nicht wiederholt.',
           'Ohne Output-Monitoring bemerken meist die Nutzer als Erste eine Regression. Ergänzen Sie Ihren Produktions-Stack um ein Monitoring der Ausgabequalität: Tools wie Braintrust und Langfuse können Produktions-Traffic nach denselben Kriterien bewerten wie Gate 1, und in Ihrem Monitoring-Stack lässt sich ein Schwellenwert für Alerts festlegen.',
+          'Prüfen Sie, wie schnell ein Rollback bei laufenden Instanzen ankommt. Registries werden oft über einen clientseitigen Cache gelesen: Die Langfuse-Dokumentation nennt eine Standard-TTL von 60 Sekunden und liefert die veraltete Kopie aus, während sie im Hintergrund aktualisiert wird; Instanzen können den alten Prompt also kurz nach dem Verschieben des Labels weiter nutzen (Dokumentation am 22. Dezember 2026 gelesen). Bestätigen Sie vor dem Abschluss des Vorfalls, welche Version jede Instanz tatsächlich ausliefert.',
         ],
       },
       audit_trail: {
@@ -483,6 +499,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Ein Audit-Trail für Prompts muss erfassen: wer den Prompt geändert hat, was geändert wurde, wann, warum (Änderungsbegründung) und welche Review-Gates bestanden wurden.** Das ist das Minimum, das die Rückverfolgbarkeit und Dokumentation stützt, die das freiwillige NIST AI RMF empfiehlt und die EU-KI-Verordnung für Hochrisiko-KI-Systeme erwartet.',
           'Speichern Sie den Audit-Trail im selben Versionskontrollsystem wie den Prompt. Git-Commit-Nachrichten funktionieren für kleine Teams. Prompt-Management-Plattformen wie Langfuse führen automatisch einen unveränderlichen Versionsverlauf; prüfen Sie, ob Ihr Tarif auch die Reviewer-Freigabe festhält, und dokumentieren Sie die Freigabe andernfalls in Git oder in Ihrem Ticketsystem.',
+          'Hängen Sie die Versionskennung des Prompts an jeden protokollierten Modellaufruf oder Trace, damit sich eine schlechte Ausgabe auf die exakte Version zurückführen lässt. Trace-Protokolle können personenbezogene Daten enthalten; wenden Sie Ihre Datenschutz- und Aufbewahrungsregeln deshalb auch auf den Log-Speicher an.',
           'Verwenden Sie ein einheitliches Commit-Format:',
         ],
         items: [
@@ -529,7 +546,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**Der Zeitplan der EU-KI-Verordnung hat sich 2026 geändert.** Die Verordnung (EU) 2026/1744 (der Digital Omnibus zur KI) ist am 27. Juli 2026 in Kraft getreten. Sie verschiebt die Hochrisiko-Pflichten für Systeme nach Anhang III (Annex III; zum Beispiel Personalauswahl, Kreditwürdigkeitsprüfung und Bildung) vom 2. August 2026 auf den 2. Dezember 2027 und für KI in regulierten Produkten auf den 2. August 2028.',
-          'Die KI-Verordnung nennt Prompt-Governance nicht ausdrücklich. Sie verlangt für Hochrisiko-Systeme Risikomanagement, Dokumentation, Aufzeichnung und menschliche Aufsicht, und die Prompts, die ein solches System steuern, gehören zu dem, was Sie dokumentieren und aufzeichnen. Das NIST AI RMF ist ein freiwilliger Leitfaden mit derselben Stoßrichtung: dokumentierte Verantwortlichkeit, Rückverfolgbarkeit und Incident Response. Dies sind allgemeine Informationen, keine Rechtsberatung.',
+          'Die KI-Verordnung nennt Prompt-Governance nicht ausdrücklich. Sie verlangt für Hochrisiko-Systeme Risikomanagement, Dokumentation, Aufzeichnung und menschliche Aufsicht, und die Prompts, die ein solches System steuern, können zu dem gehören, was Sie dokumentieren und aufzeichnen. Das NIST AI RMF ist ein freiwilliger Leitfaden mit derselben Stoßrichtung: dokumentierte Verantwortlichkeit, Rückverfolgbarkeit und Incident Response. Dies sind allgemeine Informationen, keine Rechtsberatung.',
         ],
       },
       best_practices: {
@@ -556,9 +573,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Git: Versionskontrolle für Prompt-Dateien. Kostenlos. Funktioniert für jede Teamgröße. Branch-Protection auf GitHub oder GitLab erzwingt Pflicht-Reviews. Erfordert konsequente Anwendung.',
-          'PromptHub: Prompt-Management mit Versionskontrolle, branchbasiertem Deployment und Pipelines, die bei jedem Commit oder Merge Evaluatoren ausführen. Kostenloser Tarif; kostenpflichtige Tarife ab 12 $/Monat (Pro) und 20 $/Nutzer/Monat (Team) bei monatlicher Abrechnung. Die Preisseite nennt weder Freigabe-Workflows noch ein Audit-Log; kombinieren Sie PromptHub daher für die Freigabe mit einem Git-Review.',
-          'Langfuse: Open-Source-Plattform für LLM-Engineering mit Prompt-Versionierung und Labels wie production. Der kostenlose Hobby-Cloud-Tarif enthält Prompt-Versionierung; geschützte Labels, die einschränken, wer das production-Label verschieben darf, erfordern den Pro-Tarif mit dem Teams-Add-on oder Enterprise.',
-          'Braintrust: Evaluierungsplattform mit CI/CD-Integration. Führt bei jedem PR automatisierte Qualitätstests durch. Der Starter-Tarif ist kostenlos; Pro kostet 249 $/Monat und ergänzt rollenbasierte Zugriffskontrolle und Umgebungen. Am besten für Teams, die bereits automatisierte Prompt-Tests betreiben.',
+          'PromptHub: Prompt-Management mit Versionskontrolle, branchbasiertem Deployment und Pipelines, die bei jedem Commit oder Merge Evaluatoren ausführen. Kostenloser Tarif; kostenpflichtige Tarife ab 12 $/Monat (Pro) und 20 $/Nutzer/Monat (Team) bei monatlicher Abrechnung. Die Preisseite nennt weder Freigabe-Workflows noch ein Audit-Log; kombinieren Sie PromptHub daher für die Freigabe mit einem Git-Review. Der Team-Tarif nennt Team- und Nutzerberechtigungen.',
+          'Langfuse: Open-Source-Plattform für LLM-Engineering mit Prompt-Versionierung und Labels wie production. Der kostenlose Hobby-Cloud-Tarif enthält Prompt-Versionierung; geschützte Labels, die einschränken, wer das production-Label verschieben darf, erfordern den Pro-Tarif mit dem Teams-Add-on oder Enterprise. Die Preisseite führt Audit-Logs nur für Enterprise auf.',
+          'Braintrust: Evaluierungsplattform mit CI/CD-Integration. Führt bei jedem PR automatisierte Qualitätstests durch. Der Starter-Tarif ist kostenlos; Pro kostet 249 $/Monat und ergänzt rollenbasierte Zugriffskontrolle und Umgebungen. Am besten für Teams, die bereits automatisierte Prompt-Tests betreiben. Die Dokumentation beschreibt eine GitHub Action, die Evals in der CI ausführt.',
           'Promptfoo: Open-Source-Test- und Red-Teaming-Runner für Gate 1 und Gate 3. OpenAI gab am 9. März 2026 bekannt, Promptfoo übernehmen zu wollen; Promptfoo erklärt, das Open-Source-Projekt bleibe Open Source. Prüfen Sie Repository-Lizenz und Roadmap, bevor Sie sich darauf festlegen.',
           'Vellum: Prompt-Deployment für die Produktion mit Traffic-Management, A/B-Tests und Live-Evaluierung. Am besten für Anwendungen mit hohem Traffic, bei denen schrittweise Rollouts die Auswirkung von Vorfällen begrenzen.',
           '[PromptQuorum](/de/features): Multi-Modell-Tests, um vor dem Deployment zu bestätigen, dass ein Prompt über die Modellfamilien funktioniert, auf denen Sie deployen (OpenAI GPT, Anthropic Claude, Google Gemini). Einsatz beim Peer-Review in Gate 2.',
@@ -567,6 +584,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tools_part2: {
         content: [
           'Wählen Sie nach Bedarf. Wenn Sie nur Verlauf und Review brauchen, genügt Git mit Branch-Protection. Wenn auch Nicht-Entwickler Prompts bearbeiten, wählen Sie eine Plattform mit Rollen und Oberfläche. Wenn Sie durchsetzen müssen, wer einen Prompt in die Produktion befördern darf, prüfen Sie, ob geschützte Labels oder Freigaberegeln im Tarif enthalten sind, den Sie tatsächlich kaufen. Für Vergleiche mit Ranking siehe [Beste Prompt-Management-Plattformen](/de/prompt-engineering/best-prompt-management-platforms) und [LangSmith vs. Helicone vs. Langfuse](/de/prompt-engineering/langsmith-vs-helicone-vs-langfuse). Die Preise sind Listenpreise der Anbieter und ändern sich; prüfen Sie die Anbieterseiten unter Quellen.',
+          'Tarifdetails und Preise oben wurden am 22. Dezember 2026 auf den in den Quellen genannten Anbieterseiten gelesen. Anbieter ändern sie; prüfen Sie die aktuelle Seite vor dem Kauf.',
         ],
       },
       faq: {
@@ -582,9 +600,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Wie steuert man System-Prompts?', a: 'Versionieren Sie jeden System-Prompt einzeln mit einem benannten Eigentümer und einem Tag, halten Sie die Modellversion fest, auf der er getestet wurde, laden Sie ihn per Tag aus der Deployment-Konfiguration und führen Sie die Regressionssuite erneut aus, sobald sich Prompt oder Modell ändern. Bei Prompt-Ketten versionieren und testen Sie die gesamte Kette gemeinsam.' },
           { q: 'Wie rolle ich einen fehlerhaften Prompt in der Produktion zurück?', a: 'Speichern Sie jeden deployten Prompt mit einem Versions-Tag in Git oder einem Prompt-Management-Tool. Wird eine Regression erkannt, setzen Sie in Ihrer Deployment-Konfiguration auf die vorherige Version zurück und deployen neu. Das dauert unter 5 Minuten, wenn die Versionskontrolle vorab eingerichtet ist.' },
           { q: 'Verlangt das NIST AI Risk Management Framework Prompt-Governance?', a: 'Nein. Das NIST AI RMF 1.0 (2023) ist ein freiwilliger Leitfaden. Er empfiehlt Governance-Kontrollen wie Verantwortlichkeit, Rückverfolgbarkeit, Risikobewertung vor dem Deployment und Incident Response, und Versionskontrolle sowie Review-Gates für Prompts unterstützen all diese Punkte.' },
-          { q: 'Verlangt die EU-KI-Verordnung Prompt-Governance?', a: 'Die EU-KI-Verordnung (EU AI Act) nennt Prompt-Governance nicht ausdrücklich. Sie verlangt für Hochrisiko-KI-Systeme Risikomanagement, Dokumentation, Aufzeichnung und menschliche Aufsicht, und die Prompts, die ein solches System steuern, gehören zu dem, was Sie dokumentieren. Die Verordnung (EU) 2026/1744 hat die Hochrisiko-Pflichten nach Anhang III (Annex III) auf den 2. Dezember 2027 verschoben (Produkte nach Anhang I (Annex I): 2. August 2028). Versionskontrolle, Review-Gates und Audit-Trails helfen, Prompt-Änderungen nachzuvollziehen. Dies sind allgemeine Informationen, keine Rechtsberatung.' },
+          { q: 'Verlangt die EU-KI-Verordnung Prompt-Governance?', a: 'Die EU-KI-Verordnung (EU AI Act) nennt Prompt-Governance nicht ausdrücklich. Sie verlangt für Hochrisiko-KI-Systeme Risikomanagement, Dokumentation, Aufzeichnung und menschliche Aufsicht, und die Prompts, die ein solches System steuern, können zu dem gehören, was Sie dokumentieren. Die Verordnung (EU) 2026/1744 hat die Hochrisiko-Pflichten nach Anhang III (Annex III) auf den 2. Dezember 2027 verschoben (Produkte nach Anhang I (Annex I): 2. August 2028). Versionskontrolle, Review-Gates und Audit-Trails helfen, Prompt-Änderungen nachzuvollziehen. Dies sind allgemeine Informationen, keine Rechtsberatung.' },
           { q: 'Wie unterscheidet sich Prompt-Governance von Modell-Governance?', a: 'Modell-Governance umfasst Modellauswahl, Training, Bias-Tests und Deployment-Richtlinien. Prompt-Governance umfasst, welche Anweisungen einem deployten Modell gegeben werden. In regulierten Umgebungen sind beide erforderlich; sie ergänzen sich, sind aber verschieden.' },
           { q: 'Was sollte ein Audit-Trail für Prompts enthalten?', a: 'Ein Prompt-Audit-Trail muss erfassen: den Prompt-Text jeder Version, wer ihn geändert hat, wann, warum, welche Tests er bestanden hat, wer das Deployment genehmigt hat und alle ihm zugeordneten Vorfälle. Der Trail muss abfragbar sein — fragt ein Auditor, welcher Prompt zu einem bestimmten Zeitpunkt live war, sollten Sie das in unter 5 Minuten beantworten können.' },
+          { q: 'Was sollte zusammen mit einem Prompt versioniert werden?', a: 'Versionieren Sie den Prompt-Text gemeinsam mit Modellkennung, Decoding-Einstellungen wie Temperature und Top-p, Tool-Beschreibungen und Retrieval-Einstellungen, denn jede dieser Änderungen kann die Ausgaben verändern, obwohl der Text gleich bleibt. Ein Versionseintrag pro Kombination stellt bei einem Rollback einen konsistenten Stand wieder her.' },
+          { q: 'Was sollte eine Enterprise-Plattform für Prompt-Governance bieten?', a: 'Prüfen Sie fünf Kontrollen gegen den Tarif, den Sie kaufen würden: unveränderlicher Versionsverlauf, geschützte Production-Labels oder Freigaberegeln, rollenbasierter Zugriff mit Single Sign-on, automatisierte Tests bei jeder Änderung und ein exportierbares Audit-Log. Die Anbieter unterscheiden sich: Die Langfuse-Preisseite führt Audit-Logs nur für Enterprise und geschützte Labels im Pro-Tarif mit Teams-Add-on oder in Enterprise auf, die PromptHub-Preisseite nennt weder Freigabe-Workflows noch ein Audit-Log (am 22. Dezember 2026 gelesen).' },
         ],
       },
       related_reading: {
@@ -610,6 +630,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'PromptHub — Preise', url: 'https://www.prompthub.us/pricing' },
           { title: 'Braintrust — Preise', url: 'https://www.braintrust.dev/pricing' },
           { title: 'Langfuse — Preise', url: 'https://langfuse.com/pricing' },
+          { title: 'Langfuse — Dokumentation: Prompt-Caching', url: 'https://langfuse.com/docs/prompt-management/features/caching' },
+          { title: 'Braintrust — Dokumentation: Evals in der CI', url: 'https://www.braintrust.dev/docs/evaluate/run-in-ci' },
           { title: 'OWASP LLM Top 10', url: 'https://owasp.org/www-project-top-10-for-large-language-model-applications/' },
         ],
       },
@@ -619,29 +641,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
   es: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-05-02',
-    last_full_refresh: '2026-11-02',
-    dateModified: '2026-11-02',
-    lastFactChecked: '2026-11-02 — EU AI Act Digital Omnibus (Regulation (EU) 2026/1744), anuncio de Promptfoo y OpenAI, y precios y funciones de PromptHub, Braintrust y Langfuse, comprobados de nuevo en las páginas de cada proveedor',
+    next_refresh_due: '2027-06-22',
+    last_full_refresh: '2026-12-22',
+    dateModified: '2026-12-22',
+    lastFactChecked: '2026-12-22 — Cambios del calendario de la Ley de IA de la UE (Reglamento (UE) 2026/1744) leídos en resúmenes jurídicos secundarios; anuncio de Promptfoo/OpenAI, precios y funciones de PromptHub, Braintrust y Langfuse, documentación de caché de Langfuse y OWASP LLM07 leídos el 22 de diciembre de 2026',
     theme: 'Team Governance',
     heroImage: '/images/prompt-governance-production-overview-hero-es.webp',
     title: 'Gobernanza de prompts en producción: roles, gates de revisión y reglas de despliegue',
     seoTitle: 'Gobernanza de prompts en producción: roles y revisión',
     intro: 'La gobernanza de prompts es el sistema de roles, procesos de revisión y reglas de despliegue que controla qué prompts llegan a producción y cómo se monitorizan una vez en vivo. Sin ella, los cambios de prompts no se rastrean, no se prueban y no pueden revertirse.',
-    metaDescription: 'Gobernanza de prompts en producción: 3 roles, 3 gates de revisión, rollback, auditoría y herramientas. Alineada con NIST AI RMF y EU AI Act.',
+    metaDescription: 'Gobernanza de prompts en producción: 3 roles, 3 gates de revisión, rollback, auditoría y plataformas, con referencias a NIST AI RMF y a la Ley de IA.',
     ogDescription: 'Gobernanza de prompts en producción: propiedad con 3 roles, gates de pruebas automatizadas, rollback en menos de 5 minutos y traza de auditoría completa. Pruebe en varios modelos con PromptQuorum.',
     twitterDescription: 'Los prompts fallan en silencio. La gobernanza hace visibles los fallos. 3 roles, 3 gates, rollback en 5 minutos, traza de auditoría completa.',
     publishDate: '2026-05-02',
     readTime: '14 min de lectura',
     educationalLevel: 'Advanced',
     primaryTerm: 'Prompt Governance',
-    leadAnswerBlock: '**La gobernanza de prompts es el conjunto de roles, gates de revisión y reglas de despliegue que controla qué prompts se ponen en vivo en producción.** Sin gobernanza, los prompts cambian en silencio: sin traza de aprobación, sin ruta de rollback y sin respuesta a incidentes cuando las salidas se degradan.',
+    leadAnswerBlock: '**La gobernanza de prompts es el conjunto de roles, gates de revisión y reglas de despliegue que controla qué prompts se ponen en vivo en producción.** Sin ella, los prompts cambian en silencio y sin ruta de rollback.',
     quickFacts: [
       'Modelo de propiedad con 3 roles: Autor, Revisor, Aprobador',
       'El rollback tarda menos de 5 minutos si el control de versiones está configurado de antemano',
       'Tres gates obligatorios: pruebas de regresión automatizadas (≥90% de tasa de éxito), revisión por pares, escaneo de seguridad',
       'La traza de auditoría debe registrar quién, qué, cuándo, por qué y los resultados de los gates',
-      'EU AI Act: las obligaciones de alto riesgo para los sistemas del Annex III se aplican ahora desde el 2 de diciembre de 2027 (Regulation (EU) 2026/1744); la documentación y la trazabilidad siguen siendo requisitos centrales',
+      'EU AI Act: las obligaciones de alto riesgo para los sistemas del Annex III se aplican desde el 2 de diciembre de 2027 (Regulation (EU) 2026/1744; antes, 2 de agosto de 2026); la documentación y la trazabilidad siguen siendo requisitos centrales',
       'Stack mínimo viable: Git + Braintrust, Langfuse o Promptfoo',
     ],
     toc: [
@@ -664,9 +686,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       url: 'https://www.promptquorum.com/es/prompt-engineering/prompt-governance-in-production',
       inLanguage: 'es',
       headline: 'Gobernanza de prompts en producción: roles, gates de revisión y reglas de despliegue',
-      description: 'Gobernanza de prompts en producción: 3 roles, 3 gates de revisión, rollback, auditoría y herramientas. Alineada con NIST AI RMF y EU AI Act.',
+      description: 'Gobernanza de prompts en producción: 3 roles, 3 gates de revisión, rollback, auditoría y plataformas, con referencias a NIST AI RMF y a la Ley de IA.',
       datePublished: '2026-05-02',
-      dateModified: '2026-11-02',
+      dateModified: '2026-12-22',
       keywords: ['gobernanza de prompts', 'buenas prácticas de gobernanza de prompts', 'gobernanza de prompts empresarial', 'gobernanza de prompts de sistema', 'gestión de prompts', 'prompts en producción', 'gobernanza de IA', 'despliegue de prompts'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -687,7 +709,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         content: [
-          'La gobernanza de prompts controla qué prompts llegan a producción mediante 3 roles (Autor, Revisor, Aprobador), 3 gates de revisión obligatorios y procedimientos de rollback. Los prompts fallan en silencio: la gobernanza es lo que añade visibilidad. Configure el control de versiones y el rollback antes de necesitarlos: con preparación, el rollback tarda menos de 5 minutos; sin ella, puede tardar horas.',
+          'La gobernanza de prompts controla qué prompts llegan a producción mediante 3 roles (Autor, Revisor, Aprobador), 3 gates de revisión obligatorios y procedimientos de rollback. Configure el control de versiones y el rollback antes de necesitarlos: con preparación, el rollback tarda menos de 5 minutos; sin ella, puede tardar horas.',
         ],
       },
       key_takeaways: {
@@ -702,6 +724,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'A escala empresarial, haga cumplir los roles en las propias herramientas (etiquetas de producción protegidas, protección de ramas) en lugar de confiar en la costumbre',
           'Calendario del EU AI Act: las obligaciones de alto riesgo del Annex III pasaron del 2 de agosto de 2026 al 2 de diciembre de 2027',
           'Stack mínimo viable: Git + Braintrust, Langfuse o Promptfoo. Añada una plataforma de gestión de prompts a medida que crezcan el equipo y el tráfico',
+          'Versione el paquete completo del prompt, no solo el texto: el identificador del modelo, los ajustes de decodificación, las descripciones de herramientas y los ajustes de recuperación pueden cambiar las salidas por sí solos',
         ],
       },
       what_is_governance: {
@@ -715,6 +738,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**La gobernanza de prompts es el sistema que controla qué prompts llegan a producción, quién puede cambiarlos y qué sucede cuando fallan.** Abarca tres áreas: control de acceso (quién puede crear, revisar y aprobar prompts), proceso de despliegue (qué pruebas deben superarse antes de que un prompt salga en vivo) y respuesta a incidentes (cómo detectar, diagnosticar y revertir un prompt fallido).',
           'La gobernanza no es burocracia por sí misma. Existe porque los prompts fallan en silencio. Cuando un cambio de prompt degrada la calidad de las salidas, no hay log de errores, ni excepción, ni alerta: las salidas simplemente empeoran. Sin gobernanza, los equipos suelen pasar días diagnosticando regresiones de calidad causadas por un cambio de una sola línea en el prompt.',
           'Aplique la gobernanza siempre que los prompts afecten a funciones orientadas al usuario, a salidas reguladas (legal, médico, financiero) o a flujos de trabajo automatizados de alto volumen. Omita la gobernanza formal en prompts internos, de bajo riesgo y de un solo uso.',
+          'Un prompt gobernado es más que su texto. Guarde en el mismo registro de versión el identificador del modelo, los ajustes de decodificación (como temperature y top-p), las descripciones de herramientas y los ajustes de recuperación, porque un cambio en cualquiera de ellos puede alterar las salidas aunque el texto del prompt siga idéntico.',
+          'La gobernanza de prompts es más acotada que la gobernanza de la IA. Abarca las instrucciones que recibe un modelo desplegado; la gobernanza de IA a nivel de programa (políticas, comités de riesgo, inventarios de modelos) fija el marco en el que opera.',
         ],
         callouts: [
           { type: 'warning', label: 'Fallos silenciosos', text: 'Un cambio de prompt que degrada la calidad no produce error, excepción ni alerta. El problema solo se descubre por quejas de usuarios o por la monitorización, y en ambos casos cuando el daño ya está hecho.' },
@@ -750,13 +775,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           'Gate 1 — Pruebas automatizadas: el prompt debe superar su suite de pruebas de regresión (golden set + casos límite) con una tasa de éxito ≥ 90%. Ejecútela con Braintrust o Promptfoo. Los fallos bloquean el despliegue automáticamente.',
           'Gate 2 — Revisión por pares: un Revisor da el visto bueno a la calidad y al cumplimiento. La lista de verificación cubre: completitud de la tarea, cumplimiento del formato, restricciones de seguridad y comportamiento específico de cada modelo (pruebe en al menos dos familias de modelos en las que se despliegue, por ejemplo OpenAI GPT y Anthropic Claude).',
-          'Gate 3 — Escaneo de seguridad: compruebe vectores de injection, susceptibilidad a jailbreak y filtración de datos sensibles. En prompts solo internos y sin entrada de usuario, este gate puede simplificarse a una revisión con lista de verificación. En prompts que procesan entrada de usuario, ejecute pruebas de injection automatizadas.',
+          'Gate 3 — Escaneo de seguridad: compruebe vectores de injection, susceptibilidad a jailbreak y filtración de datos sensibles. En prompts solo internos y sin entrada de usuario, este gate puede simplificarse a una revisión con lista de verificación. En prompts que procesan entrada de usuario, ejecute pruebas de injection automatizadas. Revise también el texto del prompt en busca de credenciales y datos personales: la entrada de OWASP sobre la filtración del prompt de sistema (LLM07:2025) desaconseja incluir credenciales o cadenas de conexión en los prompts de sistema.',
         ],
       },
       review_gates_part2: {
         content: [
           'En dominios regulados, añada un Gate 4 — Revisión de cumplimiento. Un experto cualificado del dominio confirma que la salida del prompt cumple las normas aplicables (HIPAA, GDPR, SOC 2, etc.). Este gate no puede automatizarse.',
           'Documente el resultado de cada gate en el registro de cambios del prompt. Si el Gate 2 se bloquea y luego se vuelve a enviar, deben registrarse el motivo del bloqueo original y la resolución. Los auditores buscan esta traza.',
+          'Ajuste la profundidad de cada gate al riesgo, no si se registra o no. Asigne un nivel de riesgo a cada prompt al registrarlo: los prompts de cara al usuario, regulados o que desencadenan acciones pasan todos los gates completos; los prompts internos de bajo riesgo pueden seguir una vía más ligera (por ejemplo, Gate 1 más una revisión entre pares). Anote el nivel y quién lo asignó en el registro de cambios.',
         ],
         callouts: [
           { type: 'tip', label: 'Automatice el Gate 1', text: 'El Gate 1 (pruebas automatizadas) debe ejecutarse en cada commit, no solo antes del despliegue. Detectar una regresión al hacer el commit cuesta minutos de corrección; detectarla en el despliegue cuesta horas.' },
@@ -780,6 +806,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           'Tras el rollback, trate el incidente como un post-mortem. Documente: qué cambió, qué falló, cuánto tiempo pasó hasta la detección, cuánto hasta la resolución y qué gate debería haberlo detectado. Actualice la lista de verificación de revisión para evitar que se repita.',
           'Sin monitorización de las salidas, los usuarios suelen ser los primeros en notar una regresión. Añada monitorización de la calidad de las salidas al stack de producción: herramientas como Braintrust y Langfuse pueden puntuar el tráfico de producción con los mismos criterios que se usan en el Gate 1, y es posible fijar un umbral de alerta en el stack de monitorización.',
+          'Compruebe con qué rapidez llega un rollback a las instancias en ejecución. Los registros suelen leerse a través de una caché del lado del cliente: la documentación de Langfuse indica un TTL predeterminado de 60 segundos y sirve la copia obsoleta mientras se actualiza en segundo plano, de modo que las instancias pueden conservar el prompt anterior unos instantes después de mover la etiqueta (documentación leída el 22 de diciembre de 2026). Confirme qué versión sirve realmente cada instancia antes de cerrar el incidente.',
         ],
       },
       audit_trail: {
@@ -788,6 +815,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Una traza de auditoría para prompts debe capturar: quién cambió el prompt, qué cambió, cuándo, por qué (justificación del cambio) y qué gates de revisión superó.** Es el registro mínimo que respalda la trazabilidad y la documentación que recomienda el NIST AI RMF, de carácter voluntario, y que espera el EU AI Act para los sistemas de IA de alto riesgo.',
           'Almacene la traza de auditoría en el mismo sistema de control de versiones que el prompt. Los mensajes de commit de Git funcionan en equipos pequeños. Las plataformas de gestión de prompts como Langfuse conservan automáticamente un historial de versiones inmutable; compruebe si el plan que utiliza registra también la aprobación del revisor y, si no lo hace, guarde esa aprobación en Git o en su sistema de tickets.',
+          'Adjunte el identificador de versión del prompt a cada llamada al modelo o traza registrada, para poder rastrear una mala salida hasta la versión exacta que la produjo. Los logs de trazas pueden contener datos personales, así que aplique también sus reglas de protección de datos y de conservación al almacén de logs.',
           'Use un formato de commit coherente:',
         ],
         items: [
@@ -834,7 +862,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**El calendario del EU AI Act cambió en 2026.** La Regulation (EU) 2026/1744 (el Digital Omnibus on AI) entró en vigor el 27 de julio de 2026. Aplaza las obligaciones de alto riesgo de los sistemas del Annex III (por ejemplo contratación, calificación crediticia y educación) del 2 de agosto de 2026 al 2 de diciembre de 2027, y las de la IA integrada en productos regulados al 2 de agosto de 2028.',
-          'La AI Act no menciona la gobernanza de prompts por su nombre. Exige gestión de riesgos, documentación, conservación de registros y supervisión humana para los sistemas de alto riesgo, y los prompts que impulsan un sistema así forman parte de lo que se documenta y de lo que se conservan registros. El NIST AI RMF es una guía voluntaria con la misma orientación: responsabilidad documentada, trazabilidad y respuesta a incidentes. Esta es información general, no asesoramiento jurídico.',
+          'La AI Act no menciona la gobernanza de prompts por su nombre. Exige gestión de riesgos, documentación, conservación de registros y supervisión humana para los sistemas de alto riesgo, y los prompts que impulsan un sistema así pueden formar parte de lo que se documenta y de lo que se conservan registros. El NIST AI RMF es una guía voluntaria con la misma orientación: responsabilidad documentada, trazabilidad y respuesta a incidentes. Esta es información general, no asesoramiento jurídico.',
         ],
       },
       best_practices: {
@@ -861,9 +889,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Git: control de versiones para archivos de prompts. Gratuito. Sirve para equipos de cualquier tamaño. La protección de ramas en GitHub o GitLab exige revisiones obligatorias. Requiere disciplina para usarse de forma coherente.',
-          'PromptHub: gestión de prompts con control de versiones, despliegue basado en ramas y pipelines que ejecutan evaluadores en cada commit o merge. Plan gratuito; los planes de pago empiezan en $12/mes (Pro) y $20/usuario/mes (Team) con facturación mensual. Su página de precios no menciona flujos de aprobación ni log de auditoría, así que conviene combinarlo con la revisión en Git para la aprobación.',
-          'Langfuse: plataforma de ingeniería de LLM de código abierto con versionado de prompts y etiquetas como production. El plan Hobby gratuito en la nube incluye el versionado de prompts; las etiquetas protegidas, que restringen quién puede mover la etiqueta production, requieren el plan Pro con el complemento Teams o Enterprise.',
-          'Braintrust: plataforma de evaluación con integración CI/CD. Ejecuta pruebas de calidad automatizadas en cada PR. El plan Starter es gratuito; Pro cuesta $249/mes y añade control de acceso basado en roles y entornos. Es la opción más adecuada para equipos que ya ejecutan pruebas automatizadas de prompts.',
+          'PromptHub: gestión de prompts con control de versiones, despliegue basado en ramas y pipelines que ejecutan evaluadores en cada commit o merge. Plan gratuito; los planes de pago empiezan en $12/mes (Pro) y $20/usuario/mes (Team) con facturación mensual. Su página de precios no menciona flujos de aprobación ni log de auditoría, así que conviene combinarlo con la revisión en Git para la aprobación. El plan Team sí incluye permisos de equipo y de usuario.',
+          'Langfuse: plataforma de ingeniería de LLM de código abierto con versionado de prompts y etiquetas como production. El plan Hobby gratuito en la nube incluye el versionado de prompts; las etiquetas protegidas, que restringen quién puede mover la etiqueta production, requieren el plan Pro con el complemento Teams o Enterprise. Su página de precios incluye los logs de auditoría solo en Enterprise.',
+          'Braintrust: plataforma de evaluación con integración CI/CD. Ejecuta pruebas de calidad automatizadas en cada PR. El plan Starter es gratuito; Pro cuesta $249/mes y añade control de acceso basado en roles y entornos. Es la opción más adecuada para equipos que ya ejecutan pruebas automatizadas de prompts. Su documentación describe una GitHub Action para ejecutar evals en CI.',
           'Promptfoo: ejecutor de pruebas y red teaming de código abierto para el Gate 1 y el Gate 3. OpenAI anunció el 9 de marzo de 2026 que había acordado adquirir Promptfoo; Promptfoo afirma que el proyecto de código abierto seguirá siendo de código abierto. Revise la licencia y la hoja de ruta del repositorio antes de estandarizar su uso.',
           'Vellum: despliegue de prompts en producción con gestión de tráfico, pruebas A/B y evaluación en vivo. Es la mejor opción para aplicaciones de alto tráfico en las que los lanzamientos parciales reducen el alcance de los incidentes.',
           '[PromptQuorum](/es/features): pruebas multimodelo para confirmar que un prompt funciona en las familias de modelos en las que se despliega (OpenAI GPT, Anthropic Claude, Google Gemini) antes del despliegue. Úselo durante la revisión por pares del Gate 2.',
@@ -872,6 +900,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tools_part2: {
         content: [
           'Elija según la necesidad. Si solo se necesitan historial y revisión, basta Git con protección de ramas. Si editan prompts personas sin perfil de ingeniería, elija una plataforma con roles e interfaz. Si debe controlar quién puede promover un prompt a producción, confirme que las etiquetas protegidas o las reglas de aprobación están incluidas en el plan que realmente va a contratar. Para comparativas ordenadas, consulte [Mejores plataformas de gestión de prompts](/es/prompt-engineering/best-prompt-management-platforms) y [LangSmith vs Helicone vs Langfuse](/es/prompt-engineering/langsmith-vs-helicone-vs-langfuse). Los precios son precios de lista de los proveedores y cambian; consulte las páginas de los proveedores en Fuentes.',
+          'Los detalles de planes y los precios anteriores se leyeron el 22 de diciembre de 2026 en las páginas de los proveedores indicadas en Fuentes. Los proveedores los cambian; consulte la página vigente antes de comprar.',
         ],
       },
       faq: {
@@ -887,9 +916,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '¿Cómo se gobiernan los prompts de sistema?', a: 'Versione cada prompt de sistema por separado, con un responsable con nombre y una etiqueta, registre la versión del modelo con la que se probó, cárguelo por etiqueta desde la configuración de despliegue y vuelva a ejecutar la suite de regresión cada vez que cambie el prompt o el modelo. En las cadenas de prompts, versione y pruebe la cadena completa en conjunto.' },
           { q: '¿Cómo se revierte un prompt defectuoso en producción?', a: 'Almacene cada prompt desplegado con una etiqueta de versión en Git o en una herramienta de gestión de prompts. Cuando se detecte una regresión, vuelva a la versión anterior en la configuración de despliegue y despliegue de nuevo. Esto tarda menos de 5 minutos si el control de versiones está configurado de antemano.' },
           { q: '¿Exige el NIST AI Risk Management Framework la gobernanza de prompts?', a: 'No. El NIST AI RMF 1.0 (2023) es una guía voluntaria. Recomienda controles de gobernanza como la responsabilidad, la trazabilidad, la evaluación de riesgos antes del despliegue y la respuesta a incidentes, y el control de versiones de prompts y los gates de revisión respaldan todos ellos.' },
-          { q: '¿Exige el EU AI Act la gobernanza de prompts?', a: 'El EU AI Act no menciona la gobernanza de prompts por su nombre. Exige gestión de riesgos, documentación, conservación de registros y supervisión humana para los sistemas de IA de alto riesgo, y los prompts que impulsan un sistema así forman parte de lo que se documenta. La Regulation (EU) 2026/1744 aplazó las obligaciones de alto riesgo del Annex III al 2 de diciembre de 2027 (productos del Annex I: 2 de agosto de 2028). El control de versiones, los gates de revisión y las trazas de auditoría ayudan a rastrear los cambios de prompts. Esta es información general, no asesoramiento jurídico.' },
+          { q: '¿Exige el EU AI Act la gobernanza de prompts?', a: 'El EU AI Act no menciona la gobernanza de prompts por su nombre. Exige gestión de riesgos, documentación, conservación de registros y supervisión humana para los sistemas de IA de alto riesgo, y los prompts que impulsan un sistema así pueden formar parte de lo que se documenta. La Regulation (EU) 2026/1744 aplazó las obligaciones de alto riesgo del Annex III al 2 de diciembre de 2027 (productos del Annex I: 2 de agosto de 2028). El control de versiones, los gates de revisión y las trazas de auditoría ayudan a rastrear los cambios de prompts. Esta es información general, no asesoramiento jurídico.' },
           { q: '¿En qué se diferencia la gobernanza de prompts de la gobernanza de modelos?', a: 'La gobernanza de modelos abarca la selección del modelo, el entrenamiento, las pruebas de sesgo y las políticas de despliegue. La gobernanza de prompts abarca qué instrucciones se dan a un modelo ya desplegado. Ambas son necesarias en entornos regulados; son complementarias, pero distintas.' },
           { q: '¿Qué debe contener una traza de auditoría para prompts?', a: 'Una traza de auditoría de prompts debe registrar: el texto del prompt en cada versión, quién lo cambió, cuándo, por qué, qué pruebas superó, quién aprobó el despliegue y cualquier incidente atribuido a él. La traza debe poder consultarse: si un auditor pregunta qué prompt estaba en vivo en un momento concreto, debería poder responderse en menos de 5 minutos.' },
+          { q: '¿Qué debe versionarse junto con un prompt?', a: 'Versione el texto del prompt junto con el identificador del modelo, los ajustes de decodificación como temperature y top-p, las descripciones de herramientas y los ajustes de recuperación, porque un cambio en cualquiera puede alterar las salidas aunque el texto no cambie. Un registro de versión por combinación permite que un rollback restaure un conjunto coherente.' },
+          { q: '¿Qué debe ofrecer una plataforma empresarial de gobernanza de prompts?', a: 'Compare cinco controles con el plan que compraría: historial de versiones inmutable, etiquetas de producción protegidas o reglas de aprobación, acceso basado en roles con inicio de sesión único, pruebas automáticas en cada cambio y un log de auditoría exportable. Los proveedores difieren: la página de precios de Langfuse incluye los logs de auditoría solo en Enterprise y las etiquetas protegidas en Pro con el complemento Teams o en Enterprise, y la de PromptHub no menciona flujos de aprobación ni log de auditoría (leído el 22 de diciembre de 2026).' },
         ],
       },
       related_reading: {
@@ -915,6 +946,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'PromptHub — Precios', url: 'https://www.prompthub.us/pricing' },
           { title: 'Braintrust — Precios', url: 'https://www.braintrust.dev/pricing' },
           { title: 'Langfuse — Precios', url: 'https://langfuse.com/pricing' },
+          { title: 'Langfuse — Documentación: caché de prompts', url: 'https://langfuse.com/docs/prompt-management/features/caching' },
+          { title: 'Braintrust — Documentación: evals en CI', url: 'https://www.braintrust.dev/docs/evaluate/run-in-ci' },
           { title: 'OWASP LLM Top 10', url: 'https://owasp.org/www-project-top-10-for-large-language-model-applications/' },
         ],
       },
@@ -924,29 +957,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
   pt: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-05-02',
-    last_full_refresh: '2026-11-02',
-    dateModified: '2026-11-02',
-    lastFactChecked: '2026-11-02 — Digital Omnibus da UE sobre IA (Regulamento (UE) 2026/1744), anúncio Promptfoo/OpenAI, preços e recursos de PromptHub, Braintrust e Langfuse conferidos de novo nas páginas dos fornecedores',
+    next_refresh_due: '2027-06-22',
+    last_full_refresh: '2026-12-22',
+    dateModified: '2026-12-22',
+    lastFactChecked: '2026-12-22 — Mudanças no cronograma da Lei de IA da UE (Regulamento (UE) 2026/1744) lidas em resumos jurídicos secundários; anúncio do Promptfoo/OpenAI, preços e recursos de PromptHub, Braintrust e Langfuse, documentação de cache do Langfuse e OWASP LLM07 lidos em 22 de dezembro de 2026',
     theme: 'Team Governance',
     heroImage: '/images/prompt-governance-production-overview-hero-pt.webp',
     title: 'Governança de prompts em produção: papéis, gates de revisão e regras de implantação',
     seoTitle: 'Governança de prompts em produção: papéis e gates',
     intro: 'A governança de prompts é o sistema de papéis, processos de revisão e regras de implantação que controla quais prompts chegam à produção e como são monitorados depois que entram no ar. Sem ela, as alterações de prompts não são rastreadas, não são testadas e não podem ser revertidas.',
-    metaDescription: 'Governança de prompts: 3 papéis, 3 gates de revisão, rollback, trilha de auditoria e ferramentas. Mapeado para NIST AI RMF e EU AI Act.',
+    metaDescription: 'Governança de prompts em produção: 3 papéis, 3 gates de revisão, rollback, auditoria e plataformas, com referências ao NIST AI RMF e à Lei de IA da UE.',
     ogDescription: 'Governança de prompts em produção: modelo de 3 papéis, gates de testes automatizados, rollback em menos de 5 minutos e trilha de auditoria completa. Teste em vários modelos com o PromptQuorum.',
     twitterDescription: 'Prompts falham em silêncio. A governança torna as falhas visíveis. 3 papéis, 3 gates, rollback em 5 minutos, trilha de auditoria completa.',
     publishDate: '2026-05-02',
     readTime: '14 min de leitura',
     educationalLevel: 'Advanced',
     primaryTerm: 'Prompt Governance',
-    leadAnswerBlock: '**A governança de prompts é o conjunto de papéis, gates de revisão e regras de implantação que controla quais prompts entram em produção.** Sem governança, os prompts mudam em silêncio — sem trilha de aprovação, sem caminho de rollback e sem resposta a incidentes quando as saídas pioram.',
+    leadAnswerBlock: '**A governança de prompts é o conjunto de papéis, gates de revisão e regras de implantação que controla quais prompts entram em produção.** Sem ela, os prompts mudam em silêncio e sem caminho de rollback.',
     quickFacts: [
       'Modelo de responsabilidade com 3 papéis: Autor, Revisor, Aprovador',
       'O rollback leva menos de 5 minutos com o controle de versões configurado com antecedência',
       'Três gates obrigatórios: testes de regressão automatizados (≥90% de aprovação), revisão por pares, varredura de segurança',
       'A trilha de auditoria deve registrar quem, o quê, quando, por quê e o resultado de cada gate',
-      'EU AI Act: as obrigações de alto risco para sistemas do Annex III passam a valer a partir de 2 de dezembro de 2027 (Regulamento (UE) 2026/1744); documentação e rastreabilidade continuam sendo requisitos centrais',
+      'EU AI Act: as obrigações de alto risco para sistemas do Annex III valem a partir de 2 de dezembro de 2027 (Regulamento (UE) 2026/1744; antes, 2 de agosto de 2026); documentação e rastreabilidade continuam sendo requisitos centrais',
       'Stack mínimo viável: Git + Braintrust, Langfuse ou Promptfoo',
     ],
     toc: [
@@ -969,9 +1002,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       url: 'https://www.promptquorum.com/pt/prompt-engineering/prompt-governance-in-production',
       inLanguage: 'pt-BR',
       headline: 'Governança de prompts em produção: papéis, gates de revisão e regras de implantação',
-      description: 'Governança de prompts: 3 papéis, 3 gates de revisão, rollback, trilha de auditoria e ferramentas. Mapeado para NIST AI RMF e EU AI Act.',
+      description: 'Governança de prompts em produção: 3 papéis, 3 gates de revisão, rollback, auditoria e plataformas, com referências ao NIST AI RMF e à Lei de IA da UE.',
       datePublished: '2026-05-02',
-      dateModified: '2026-11-02',
+      dateModified: '2026-12-22',
       keywords: ['governança de prompts', 'boas práticas de governança de prompts', 'governança de prompts corporativa', 'governança de system prompts', 'gerenciamento de prompts', 'prompts em produção', 'governança de IA', 'implantação de prompts'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -992,7 +1025,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         content: [
-          'A governança de prompts controla quais prompts chegam à produção por meio de 3 papéis (Autor, Revisor, Aprovador), 3 gates de revisão obrigatórios e procedimentos de rollback. Prompts falham em silêncio — a governança é o que traz visibilidade. Configure o controle de versões e o rollback antes de precisar deles: com preparo, o rollback leva menos de 5 minutos; sem preparo, leva horas.',
+          'A governança de prompts controla quais prompts chegam à produção por meio de 3 papéis (Autor, Revisor, Aprovador), 3 gates de revisão obrigatórios e procedimentos de rollback. Configure o controle de versões e o rollback antes de precisar deles: com preparo, o rollback leva menos de 5 minutos; sem preparo, leva horas.',
         ],
       },
       key_takeaways: {
@@ -1007,6 +1040,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Em escala corporativa, aplique os papéis nas próprias ferramentas (etiquetas de produção protegidas, proteção de branches) em vez de depender de convenção',
           'Cronograma do EU AI Act: as obrigações de alto risco do Annex III foram adiadas de 2 de agosto de 2026 para 2 de dezembro de 2027',
           'Stack mínimo viável: Git + Braintrust, Langfuse ou Promptfoo. Adicione uma plataforma de gerenciamento de prompts conforme a equipe e o tráfego crescem',
+          'Versione o pacote completo do prompt, não só o texto: identificador do modelo, parâmetros de decodificação, descrições de ferramentas e configurações de recuperação podem mudar as saídas por si só',
         ],
       },
       what_is_governance: {
@@ -1020,6 +1054,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**A governança de prompts é o sistema que controla quais prompts chegam à produção, quem pode alterá-los e o que acontece quando falham.** Ela cobre três áreas: controle de acesso (quem pode criar, revisar e aprovar prompts), processo de implantação (quais testes precisam passar antes de um prompt entrar no ar) e resposta a incidentes (como detectar, diagnosticar e reverter um prompt com falha).',
           'Governança não é burocracia por si só. Ela existe porque prompts falham em silêncio. Quando uma alteração degrada a qualidade da saída, não há log de erro, não há exceção e não há alerta — as saídas simplesmente pioram. Sem governança, as equipes costumam passar dias diagnosticando regressões de qualidade causadas por uma mudança de uma linha no prompt.',
           'Use governança sempre que os prompts afetarem funcionalidades voltadas ao usuário, saídas regulamentadas (jurídico, médico, financeiro) ou fluxos automatizados de alto volume. Dispense a governança formal para prompts internos, de baixo risco e de uso único.',
+          'Um prompt governado é mais do que o seu texto. Guarde no mesmo registro de versão o identificador do modelo, os parâmetros de decodificação (como temperature e top-p), as descrições de ferramentas e as configurações de recuperação, porque a mudança em qualquer um deles pode alterar as saídas mesmo com o texto do prompt idêntico.',
+          'A governança de prompts é mais restrita que a governança de IA. Ela cobre as instruções dadas a um modelo em produção; a governança de IA no nível do programa (políticas, comitês de risco, inventários de modelos) define o quadro em que a governança de prompts opera.',
         ],
         callouts: [
           { type: 'warning', label: 'Falhas silenciosas', text: 'Uma alteração de prompt que degrada a qualidade não gera erro, exceção nem alerta. O problema só aparece por reclamações de usuários ou pelo monitoramento — ambos depois que o dano já aconteceu.' },
@@ -1055,13 +1091,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           'Gate 1 — Testes automatizados: o prompt deve passar na sua suíte de testes de regressão (golden set + casos extremos) com taxa de aprovação ≥ 90%. Execute com Braintrust ou Promptfoo. Falhas bloqueiam a implantação automaticamente.',
           'Gate 2 — Revisão por pares: um Revisor valida qualidade e conformidade. A lista de verificação cobre: completude da tarefa, conformidade de formato, restrições de segurança e comportamento específico de cada modelo (teste em pelo menos duas famílias de modelo em que você implanta, por exemplo OpenAI GPT e Anthropic Claude).',
-          'Gate 3 — Varredura de segurança: verifique vetores de injection, suscetibilidade a jailbreak e vazamento de dados sensíveis. Para prompts apenas internos, sem entrada do usuário, este gate pode ser simplificado para uma revisão por lista de verificação. Para prompts que processam entrada do usuário, execute testes de injection automatizados.',
+          'Gate 3 — Varredura de segurança: verifique vetores de injection, suscetibilidade a jailbreak e vazamento de dados sensíveis. Para prompts apenas internos, sem entrada do usuário, este gate pode ser simplificado para uma revisão por lista de verificação. Para prompts que processam entrada do usuário, execute testes de injection automatizados. Verifique também o texto do prompt em busca de credenciais e dados pessoais: o item da OWASP sobre vazamento do prompt de sistema (LLM07:2025) desaconselha colocar credenciais ou strings de conexão em prompts de sistema.',
         ],
       },
       review_gates_part2: {
         content: [
           'Em domínios regulamentados, adicione um Gate 4 — Revisão de conformidade. Um especialista qualificado no domínio confirma que a saída do prompt atende às normas aplicáveis (HIPAA, GDPR, SOC 2 etc.). Este gate não pode ser automatizado.',
           'Documente o resultado de cada gate no histórico de alterações do prompt. Se o Gate 2 for bloqueado e depois reenviado, o motivo do bloqueio original e a solução devem ficar registrados. Os auditores procuram por esse rastro.',
+          'Ajuste a profundidade de cada gate ao risco, não o fato de ele ser registrado. Atribua um nível de risco a cada prompt ao registrá-lo: prompts voltados ao usuário, regulados ou que disparam ações passam por todos os gates por completo; prompts internos de baixo risco podem seguir um caminho mais leve (por exemplo, Gate 1 mais uma revisão por um colega). Registre o nível e quem o atribuiu no histórico de alterações.',
         ],
         callouts: [
           { type: 'tip', label: 'Automatize o Gate 1', text: 'O Gate 1 (testes automatizados) deve rodar a cada commit, não só antes da implantação. Pegar regressões no commit custa minutos para corrigir; pegá-las na implantação custa horas.' },
@@ -1085,6 +1122,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           'Depois do rollback, trate o incidente como um post-mortem. Documente: o que mudou, o que falhou, quanto tempo levou até a detecção, quanto tempo até a resolução e qual gate deveria ter pegado o problema. Atualize a lista de verificação de revisão para evitar que se repita.',
           'Sem monitoramento das saídas, os usuários costumam ser os primeiros a notar uma regressão. Adicione monitoramento da qualidade das saídas ao seu stack de produção: ferramentas como Braintrust e Langfuse podem pontuar o tráfego de produção com os mesmos critérios do Gate 1, e você pode definir um limite de alerta no seu stack de monitoramento.',
+          'Verifique com que rapidez um rollback chega às instâncias em execução. Os registros costumam ser lidos por um cache no lado do cliente: a documentação do Langfuse informa um TTL padrão de 60 segundos e entrega a cópia desatualizada enquanto atualiza em segundo plano, então as instâncias podem manter o prompt antigo por pouco tempo depois que o rótulo muda (documentação lida em 22 de dezembro de 2026). Confirme qual versão cada instância realmente serve antes de encerrar o incidente.',
         ],
       },
       audit_trail: {
@@ -1093,6 +1131,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Uma trilha de auditoria de prompts deve registrar: quem alterou o prompt, o que mudou, quando, por quê (justificativa da alteração) e por quais gates de revisão ele passou.** Este é o registro mínimo que sustenta a rastreabilidade e a documentação que o NIST AI RMF (voluntário) recomenda e que o EU AI Act espera para sistemas de IA de alto risco.',
           'Guarde a trilha de auditoria no mesmo sistema de controle de versões do prompt. Mensagens de commit do Git funcionam para equipes pequenas. Plataformas de gerenciamento de prompts como o Langfuse mantêm automaticamente um histórico imutável de versões; verifique se o plano que você usa também registra a aprovação do revisor e, se não registrar, mantenha essa aprovação no Git ou no seu sistema de tickets.',
+          'Anexe o identificador de versão do prompt a cada chamada ao modelo ou trace registrado, para rastrear uma saída ruim até a versão exata que a gerou. Os logs de trace podem conter dados pessoais; aplique também suas regras de proteção de dados e de retenção ao armazenamento de logs.',
           'Use um formato de commit consistente:',
         ],
         items: [
@@ -1139,7 +1178,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**O cronograma do EU AI Act mudou em 2026.** O Regulamento (UE) 2026/1744 (o Digital Omnibus on AI) entrou em vigor em 27 de julho de 2026. Ele adia as obrigações de alto risco para sistemas do Annex III (por exemplo contratação, pontuação de crédito e educação) de 2 de agosto de 2026 para 2 de dezembro de 2027 e, para IA embutida em produtos regulamentados, para 2 de agosto de 2028.',
-          'O AI Act não menciona governança de prompts pelo nome. Ele exige gestão de riscos, documentação, registro de eventos e supervisão humana para sistemas de alto risco, e os prompts que conduzem esse sistema fazem parte do que você documenta e registra. O NIST AI RMF é uma orientação voluntária na mesma direção: responsabilização documentada, rastreabilidade e resposta a incidentes. Estas são informações gerais, não aconselhamento jurídico.',
+          'O AI Act não menciona governança de prompts pelo nome. Ele exige gestão de riscos, documentação, registro de eventos e supervisão humana para sistemas de alto risco, e os prompts que conduzem esse sistema podem fazer parte do que você documenta e registra. O NIST AI RMF é uma orientação voluntária na mesma direção: responsabilização documentada, rastreabilidade e resposta a incidentes. Estas são informações gerais, não aconselhamento jurídico.',
         ],
       },
       best_practices: {
@@ -1166,9 +1205,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Git: controle de versões para arquivos de prompts. Gratuito. Funciona para equipes de qualquer tamanho. A proteção de branches no GitHub ou no GitLab exige revisões obrigatórias. Requer disciplina para ser usado de forma consistente.',
-          'PromptHub: gerenciamento de prompts com controle de versões, implantação baseada em branches e pipelines que executam avaliadores a cada commit ou merge. Plano gratuito; planos pagos a partir de $12/mês (Pro) e $20/usuário/mês (Team) na cobrança mensal. A página de preços não lista fluxos de aprovação nem log de auditoria, então combine com a revisão no Git para a aprovação formal.',
-          'Langfuse: plataforma open source de engenharia de LLMs com versionamento de prompts e rótulos como production. O plano gratuito Hobby na nuvem inclui versionamento de prompts; rótulos protegidos, que restringem quem pode mover o rótulo production, exigem o plano Pro com o complemento Teams ou o Enterprise.',
-          'Braintrust: plataforma de avaliação com integração CI/CD. Executa testes de qualidade automatizados em cada PR. O plano Starter é gratuito; o Pro custa $249/mês e acrescenta controle de acesso por papel e ambientes. Ideal para equipes que já executam testes automatizados de prompts.',
+          'PromptHub: gerenciamento de prompts com controle de versões, implantação baseada em branches e pipelines que executam avaliadores a cada commit ou merge. Plano gratuito; planos pagos a partir de $12/mês (Pro) e $20/usuário/mês (Team) na cobrança mensal. A página de preços não lista fluxos de aprovação nem log de auditoria, então combine com a revisão no Git para a aprovação formal. O plano Team lista permissões de equipe e de usuário.',
+          'Langfuse: plataforma open source de engenharia de LLMs com versionamento de prompts e rótulos como production. O plano gratuito Hobby na nuvem inclui versionamento de prompts; rótulos protegidos, que restringem quem pode mover o rótulo production, exigem o plano Pro com o complemento Teams ou o Enterprise. A página de preços lista logs de auditoria apenas no Enterprise.',
+          'Braintrust: plataforma de avaliação com integração CI/CD. Executa testes de qualidade automatizados em cada PR. O plano Starter é gratuito; o Pro custa $249/mês e acrescenta controle de acesso por papel e ambientes. Ideal para equipes que já executam testes automatizados de prompts. A documentação descreve uma GitHub Action para executar evals no CI.',
           'Promptfoo: runner open source de testes e red teaming para o Gate 1 e o Gate 3. A OpenAI anunciou em 9 de março de 2026 que acordou adquirir o Promptfoo; o Promptfoo afirma que o projeto open source continuará open source. Verifique a licença do repositório e o roadmap antes de padronizar o uso.',
           'Vellum: implantação de prompts em produção com gerenciamento de tráfego, testes A/B e avaliação em tempo real. Ideal para aplicações de alto tráfego em que lançamentos parciais reduzem o impacto de incidentes.',
           '[PromptQuorum](/pt/features): testes multimodelo para confirmar que um prompt funciona nas famílias de modelo em que você implanta (OpenAI GPT, Anthropic Claude, Google Gemini) antes da implantação. Use durante a revisão por pares do Gate 2.',
@@ -1177,6 +1216,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tools_part2: {
         content: [
           'Escolha conforme a necessidade. Se você só precisa de histórico e revisão, Git com proteção de branches basta. Se pessoas fora da engenharia editam prompts, escolha uma plataforma com papéis e interface visual. Se você precisa controlar quem pode promover um prompt para produção, confirme que rótulos protegidos ou regras de aprovação estão no plano que você realmente vai contratar. Para comparações ranqueadas, veja [Best Prompt Management Platforms](/pt/prompt-engineering/best-prompt-management-platforms) e [LangSmith vs Helicone vs Langfuse](/pt/prompt-engineering/langsmith-vs-helicone-vs-langfuse). Os preços são preços de tabela dos fornecedores e mudam; consulte as páginas dos fornecedores em Fontes.',
+          'Os detalhes de planos e os preços acima foram lidos em 22 de dezembro de 2026 nas páginas dos fornecedores indicadas em Fontes. Os fornecedores os alteram; confira a página atual antes de comprar.',
         ],
       },
       faq: {
@@ -1192,9 +1232,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Como governar system prompts?', a: 'Versione cada system prompt separadamente, com responsável nomeado e etiqueta, registre a versão do modelo em que foi testado, carregue-o pela etiqueta na configuração de implantação e execute a suíte de regressão de novo sempre que o prompt ou o modelo mudar. Em cadeias de prompts, versione e teste a cadeia inteira em conjunto.' },
           { q: 'Como reverter um prompt ruim em produção?', a: 'Guarde cada prompt implantado com uma etiqueta de versão no Git ou em uma ferramenta de gerenciamento de prompts. Quando uma regressão for detectada, volte para a versão anterior na configuração de implantação e implante de novo. Isso leva menos de 5 minutos se o controle de versões estiver configurado com antecedência.' },
           { q: 'O NIST AI Risk Management Framework exige governança de prompts?', a: 'Não. O NIST AI RMF 1.0 (2023) é uma orientação voluntária. Ele recomenda controles de governança como responsabilização, rastreabilidade, avaliação de riscos antes da implantação e resposta a incidentes, e o controle de versões de prompts e os gates de revisão apoiam todos eles.' },
-          { q: 'O EU AI Act exige governança de prompts?', a: 'O EU AI Act não menciona governança de prompts pelo nome. Ele exige gestão de riscos, documentação, registro de eventos e supervisão humana para sistemas de IA de alto risco, e os prompts que conduzem esse sistema fazem parte do que você documenta. O Regulamento (UE) 2026/1744 adiou as obrigações de alto risco do Annex III para 2 de dezembro de 2027 (produtos do Annex I: 2 de agosto de 2028). Controle de versões, gates de revisão e trilhas de auditoria ajudam a rastrear as alterações dos prompts. Estas são informações gerais, não aconselhamento jurídico.' },
+          { q: 'O EU AI Act exige governança de prompts?', a: 'O EU AI Act não menciona governança de prompts pelo nome. Ele exige gestão de riscos, documentação, registro de eventos e supervisão humana para sistemas de IA de alto risco, e os prompts que conduzem esse sistema podem fazer parte do que você documenta. O Regulamento (UE) 2026/1744 adiou as obrigações de alto risco do Annex III para 2 de dezembro de 2027 (produtos do Annex I: 2 de agosto de 2028). Controle de versões, gates de revisão e trilhas de auditoria ajudam a rastrear as alterações dos prompts. Estas são informações gerais, não aconselhamento jurídico.' },
           { q: 'Em que a governança de prompts difere da governança de modelos?', a: 'A governança de modelos cobre a escolha do modelo, o treinamento, os testes de viés e as políticas de implantação. A governança de prompts cobre quais instruções são dadas a um modelo já implantado. Ambas são necessárias em ambientes regulamentados; são complementares, mas distintas.' },
           { q: 'O que uma trilha de auditoria de prompts deve conter?', a: 'Uma trilha de auditoria de prompts deve registrar: o texto do prompt em cada versão, quem o alterou, quando, por quê, quais testes ele passou, quem aprovou a implantação e quaisquer incidentes atribuídos a ele. A trilha precisa ser consultável — se um auditor perguntar qual prompt estava no ar em determinado momento, você deve conseguir responder em menos de 5 minutos.' },
+          { q: 'O que deve ser versionado junto com um prompt?', a: 'Versione o texto do prompt junto com o identificador do modelo, os parâmetros de decodificação como temperature e top-p, as descrições de ferramentas e as configurações de recuperação, porque a mudança em qualquer um deles pode alterar as saídas mesmo que o texto não mude. Um registro de versão por combinação faz o rollback restaurar um conjunto consistente.' },
+          { q: 'O que uma plataforma corporativa de governança de prompts deve oferecer?', a: 'Compare cinco controles com o plano que você compraria: histórico de versões imutável, rótulos de produção protegidos ou regras de aprovação, acesso por papéis com login único, testes automáticos a cada alteração e um log de auditoria exportável. Os fornecedores diferem: a página de preços do Langfuse lista logs de auditoria apenas no Enterprise e rótulos protegidos no Pro com o complemento Teams ou no Enterprise, e a do PromptHub não lista fluxos de aprovação nem log de auditoria (lido em 22 de dezembro de 2026).' },
         ],
       },
       related_reading: {
@@ -1220,6 +1262,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'PromptHub — Preços', url: 'https://www.prompthub.us/pricing' },
           { title: 'Braintrust — Preços', url: 'https://www.braintrust.dev/pricing' },
           { title: 'Langfuse — Preços', url: 'https://langfuse.com/pricing' },
+          { title: 'Langfuse — Documentação: cache de prompts', url: 'https://langfuse.com/docs/prompt-management/features/caching' },
+          { title: 'Braintrust — Documentação: evals no CI', url: 'https://www.braintrust.dev/docs/evaluate/run-in-ci' },
           { title: 'OWASP LLM Top 10', url: 'https://owasp.org/www-project-top-10-for-large-language-model-applications/' },
         ],
       },
@@ -1229,29 +1273,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
   fr: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-05-02',
-    last_full_refresh: '2026-11-02',
-    dateModified: '2026-11-02',
-    lastFactChecked: '2026-11-02 — Omnibus numérique sur l\'IA de l\'EU AI Act (règlement (UE) 2026/1744), annonce Promptfoo/OpenAI, tarifs et fonctionnalités de PromptHub, Braintrust et Langfuse revérifiés sur les pages des éditeurs',
+    next_refresh_due: '2027-06-22',
+    last_full_refresh: '2026-12-22',
+    dateModified: '2026-12-22',
+    lastFactChecked: '2026-12-22 — Changements du calendrier de l\'AI Act de l\'UE (règlement (UE) 2026/1744) lus dans des synthèses juridiques secondaires ; annonce Promptfoo/OpenAI, tarifs et fonctions de PromptHub, Braintrust et Langfuse, documentation du cache Langfuse et OWASP LLM07 lus le 22 décembre 2026',
     theme: 'Team Governance',
     heroImage: '/images/prompt-governance-production-overview-hero-fr.webp',
     title: 'Gouvernance des prompts en production : rôles, gates de révision et règles de déploiement',
     seoTitle: 'Gouvernance des prompts en production : rôles et gates',
     intro: 'La gouvernance des prompts est le système de rôles, de processus de révision et de règles de déploiement qui contrôle quels prompts atteignent la production et comment ils sont surveillés une fois en ligne. Sans elle, les changements de prompts ne sont ni suivis, ni testés, ni réversibles.',
-    metaDescription: 'Gouvernance des prompts en production : 3 rôles, 3 gates de révision, rollback, piste d\'audit et outils. Reliée au NIST AI RMF et à l\'EU AI Act.',
+    metaDescription: 'Gouvernance des prompts en production : 3 rôles, 3 gates de revue, rollback, piste d\'audit et plateformes, avec des repères sur le NIST AI RMF et l\'AI Act.',
     ogDescription: 'Gouvernance des prompts en production : propriété à 3 rôles, gates de tests automatisés, rollback en moins de 5 minutes et piste d\'audit complète. Tests multi-modèles avec PromptQuorum.',
     twitterDescription: 'Les prompts échouent en silence. La gouvernance rend les défaillances visibles. 3 rôles, 3 gates, rollback en 5 minutes, piste d\'audit complète.',
     publishDate: '2026-05-02',
     readTime: '14 min de lecture',
     educationalLevel: 'Advanced',
     primaryTerm: 'Gouvernance des prompts',
-    leadAnswerBlock: '**La gouvernance des prompts est l\'ensemble des rôles, gates de révision et règles de déploiement qui contrôle quels prompts passent en production.** Sans gouvernance, les prompts changent en silence — pas de trace d\'approbation, pas de chemin de rollback, pas de réponse aux incidents quand la qualité des sorties se dégrade.',
+    leadAnswerBlock: '**La gouvernance des prompts regroupe les rôles, gates de révision et règles de déploiement qui contrôlent quels prompts passent en production.** Sans elle, les prompts changent en silence, sans trace ni rollback.',
     quickFacts: [
       'Modèle de propriété à 3 rôles : Auteur, Réviseur, Approbateur',
       'Le rollback prend moins de 5 minutes avec un contrôle de version configuré à l\'avance',
       'Trois gates obligatoires : tests de régression automatisés (taux de réussite ≥90%), revue par les pairs, scan de sécurité',
       'La piste d\'audit doit enregistrer qui, quoi, quand, pourquoi et les résultats des gates',
-      'EU AI Act : les obligations « haut risque » des systèmes de l\'Annex III s\'appliquent désormais à partir du 2 décembre 2027 (règlement (UE) 2026/1744) ; la documentation et la traçabilité restent des exigences centrales',
+      'EU AI Act : les obligations « haut risque » des systèmes de l\'Annex III s\'appliquent à partir du 2 décembre 2027 (règlement (UE) 2026/1744 ; auparavant 2 août 2026) ; la documentation et la traçabilité restent des exigences centrales',
       'Stack minimal viable : Git + Braintrust, Langfuse ou Promptfoo',
     ],
     toc: [
@@ -1274,9 +1318,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       url: 'https://www.promptquorum.com/fr/prompt-engineering/prompt-governance-in-production',
       inLanguage: 'fr',
       headline: 'Gouvernance des prompts en production : rôles, gates de révision et règles de déploiement',
-      description: 'Gouvernance des prompts en production : 3 rôles, 3 gates de révision, rollback, piste d\'audit et outils. Reliée au NIST AI RMF et à l\'EU AI Act.',
+      description: 'Gouvernance des prompts en production : 3 rôles, 3 gates de revue, rollback, piste d\'audit et plateformes, avec des repères sur le NIST AI RMF et l\'AI Act.',
       datePublished: '2026-05-02',
-      dateModified: '2026-11-02',
+      dateModified: '2026-12-22',
       keywords: ['gouvernance des prompts', 'bonnes pratiques gouvernance des prompts', 'gouvernance des prompts en entreprise', 'gouvernance des prompts système', 'gestion des prompts', 'prompts de production', 'gouvernance IA', 'déploiement de prompts'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -1297,7 +1341,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         content: [
-          'La gouvernance des prompts contrôle quels prompts atteignent la production via 3 rôles (Auteur, Réviseur, Approbateur), 3 gates de révision obligatoires et des procédures de rollback. Les prompts échouent en silence — la gouvernance est ce qui apporte de la visibilité. Configurez le contrôle de version et le rollback avant d\'en avoir besoin : un rollback prend moins de 5 minutes quand il est préparé, des heures quand il ne l\'est pas.',
+          'La gouvernance des prompts contrôle quels prompts atteignent la production via 3 rôles (Auteur, Réviseur, Approbateur), 3 gates de révision obligatoires et des procédures de rollback. Configurez le contrôle de version et le rollback avant d\'en avoir besoin : un rollback prend moins de 5 minutes quand il est préparé, des heures quand il ne l\'est pas.',
         ],
       },
       key_takeaways: {
@@ -1312,6 +1356,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'À l\'échelle de l\'entreprise, appliquez les rôles dans l\'outillage (labels de production protégés, protection de branches) au lieu de vous en remettre à la convention',
           'Calendrier de l\'EU AI Act : les obligations « haut risque » de l\'Annex III sont passées du 2 août 2026 au 2 décembre 2027',
           'Stack minimal viable : Git + Braintrust, Langfuse ou Promptfoo. Ajoutez une plateforme de gestion des prompts quand l\'équipe et le trafic grandissent',
+          'Versionnez l\'ensemble du prompt, pas seulement le texte : identifiant du modèle, paramètres de décodage, descriptions d\'outils et réglages de récupération peuvent à eux seuls changer les sorties',
         ],
       },
       what_is_governance: {
@@ -1325,6 +1370,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**La gouvernance des prompts est le système qui contrôle quels prompts atteignent la production, qui peut les modifier et ce qui se passe en cas d\'échec.** Elle couvre trois domaines : le contrôle d\'accès (qui peut rédiger, réviser et approuver les prompts), le processus de déploiement (quels tests doivent passer avant la mise en ligne) et la réponse aux incidents (comment détecter, diagnostiquer et annuler un prompt défaillant).',
           'La gouvernance n\'est pas de la bureaucratie gratuite. Elle existe parce que les prompts échouent en silence. Quand un changement de prompt dégrade la qualité des sorties, il n\'y a ni log d\'erreur, ni exception, ni alerte — les sorties deviennent simplement moins bonnes. Sans gouvernance, les équipes passent souvent des jours à diagnostiquer des régressions de qualité causées par une modification d\'une seule ligne.',
           'Utilisez la gouvernance dès que les prompts alimentent des fonctionnalités visibles par les utilisateurs, des sorties réglementées (juridique, médical, financier) ou des workflows automatisés à fort volume. Passez-vous d\'une gouvernance formelle pour les prompts internes, à faible enjeu et à usage unique.',
+          'Un prompt gouverné ne se résume pas à son texte. Conservez dans le même enregistrement de version l\'identifiant du modèle, les paramètres de décodage (comme la temperature et le top-p), les descriptions d\'outils et les réglages de récupération, car la modification de l\'un d\'eux peut changer les sorties alors que le texte du prompt reste identique.',
+          'La gouvernance des prompts est plus étroite que la gouvernance de l\'IA. Elle porte sur les instructions données à un modèle déployé ; la gouvernance de l\'IA au niveau du programme (politiques, comités de risques, inventaires de modèles) fixe le cadre dans lequel elle s\'exerce.',
         ],
         callouts: [
           { type: 'warning', label: 'Échecs silencieux', text: 'Un changement de prompt qui dégrade la qualité ne produit ni erreur, ni exception, ni alerte. Le problème n\'apparaît qu\'à travers les plaintes d\'utilisateurs ou le monitoring — dans les deux cas une fois le dommage fait.' },
@@ -1360,13 +1407,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           'Gate 1 — Tests automatisés : le prompt doit passer votre suite de tests de régression (jeu de référence + cas limites) avec un taux de réussite ≥ 90 %. À exécuter avec Braintrust ou Promptfoo. Les échecs bloquent automatiquement le déploiement.',
           'Gate 2 — Revue par les pairs : un Réviseur valide la qualité et la conformité. La checklist couvre : complétude de la tâche, respect du format, contraintes de sécurité et comportement propre à chaque modèle (testez sur au moins deux familles de modèles que vous déployez, par exemple OpenAI GPT et Anthropic Claude).',
-          'Gate 3 — Scan de sécurité : vérifiez les vecteurs d\'injection, la susceptibilité aux jailbreaks et les fuites de données sensibles. Pour les prompts internes sans saisie utilisateur, ce gate peut se réduire à une revue par checklist. Pour les prompts qui traitent des saisies utilisateur, lancez des tests d\'injection automatisés.',
+          'Gate 3 — Scan de sécurité : vérifiez les vecteurs d\'injection, la susceptibilité aux jailbreaks et les fuites de données sensibles. Pour les prompts internes sans saisie utilisateur, ce gate peut se réduire à une revue par checklist. Pour les prompts qui traitent des saisies utilisateur, lancez des tests d\'injection automatisés. Recherchez aussi dans le texte du prompt des identifiants d\'accès et des données personnelles : l\'entrée OWASP sur la fuite du prompt système (LLM07:2025) déconseille d\'y placer des identifiants ou des chaînes de connexion.',
         ],
       },
       review_gates_part2: {
         content: [
           'Pour les domaines réglementés, ajoutez un Gate 4 — Revue de conformité. Un expert du domaine qualifié confirme que la sortie du prompt respecte les normes applicables (HIPAA, RGPD, SOC 2, etc.). Ce gate ne peut pas être automatisé.',
           'Documentez le résultat de chaque gate dans le journal des modifications du prompt. Si le Gate 2 est bloqué puis resoumis, le motif du blocage initial et sa résolution doivent être consignés. Les auditeurs recherchent cette trace.',
+          'Adaptez la profondeur de chaque gate au risque, pas le fait de la consigner. Attribuez un niveau de risque à chaque prompt lors de son enregistrement : les prompts exposés aux utilisateurs, réglementés ou déclenchant des actions passent tous les gates en entier ; les prompts internes à faible risque peuvent suivre une voie plus légère (par exemple le Gate 1 plus une relecture par un pair). Consignez le niveau et la personne qui l\'a attribué dans le journal des modifications.',
         ],
         callouts: [
           { type: 'tip', label: 'Automatisez le Gate 1', text: 'Le Gate 1 (tests automatisés) doit s\'exécuter à chaque commit, pas seulement avant le déploiement. Détecter une régression au moment du commit se corrige en quelques minutes ; la détecter au déploiement coûte des heures.' },
@@ -1390,6 +1438,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           'Après le rollback, traitez l\'incident comme un post-mortem. Documentez : ce qui a changé, ce qui a échoué, le délai de détection, le délai de résolution et quel gate aurait dû l\'intercepter. Mettez à jour votre checklist de revue pour éviter la récurrence.',
           'Sans monitoring des sorties, ce sont généralement les utilisateurs qui remarquent une régression en premier. Ajoutez un suivi de la qualité des sorties à votre stack de production : des outils comme Braintrust et Langfuse peuvent noter le trafic de production selon les mêmes critères que ceux du Gate 1, et vous pouvez définir un seuil d\'alerte dans votre stack de monitoring.',
+          'Vérifiez à quelle vitesse un rollback atteint les instances en cours d\'exécution. Les registres sont souvent lus via un cache côté client : la documentation de Langfuse indique un TTL par défaut de 60 secondes et renvoie la copie périmée pendant l\'actualisation en arrière-plan ; les instances peuvent donc garder brièvement l\'ancien prompt après le déplacement du label (documentation lue le 22 décembre 2026). Confirmez quelle version chaque instance sert réellement avant de clore l\'incident.',
         ],
       },
       audit_trail: {
@@ -1398,6 +1447,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Une piste d\'audit pour les prompts doit capturer : qui a modifié le prompt, ce qui a changé, quand, pourquoi (justification du changement) et quels gates de révision ont été passés.** C\'est l\'enregistrement minimal qui soutient la traçabilité et la documentation que recommande le NIST AI RMF (volontaire) et qu\'attend l\'EU AI Act pour les systèmes d\'IA à haut risque.',
           'Stockez la piste d\'audit dans le même système de contrôle de version que le prompt. Les messages de commit Git suffisent pour les petites équipes. Les plateformes de gestion des prompts comme Langfuse conservent automatiquement un historique de versions immuable ; vérifiez si votre formule enregistre aussi la validation du réviseur, et conservez cette validation dans Git ou votre outil de tickets si ce n\'est pas le cas.',
+          'Joignez l\'identifiant de version du prompt à chaque appel au modèle ou trace journalisé, afin de remonter d\'une mauvaise sortie à la version exacte qui l\'a produite. Les journaux de traces peuvent contenir des données personnelles ; appliquez aussi vos règles de protection des données et de conservation au stockage des journaux.',
           'Utilisez un format de commit cohérent :',
         ],
         items: [
@@ -1444,7 +1494,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**Le calendrier de l\'EU AI Act a changé en 2026.** Le règlement (UE) 2026/1744 (l\'Omnibus numérique sur l\'IA) est entré en vigueur le 27 juillet 2026. Il reporte les obligations « haut risque » des systèmes de l\'Annex III (par exemple recrutement, scoring de crédit et éducation) du 2 août 2026 au 2 décembre 2027, et celles de l\'IA intégrée dans des produits réglementés au 2 août 2028.',
-          'L\'AI Act ne mentionne pas la gouvernance des prompts en tant que telle. Il exige gestion des risques, documentation, enregistrement et supervision humaine pour les systèmes à haut risque, et les prompts qui pilotent un tel système font partie de ce que vous documentez et enregistrez. Le NIST AI RMF est un cadre volontaire qui va dans le même sens : responsabilité documentée, traçabilité et réponse aux incidents. Ces informations sont d\'ordre général et ne constituent pas un avis juridique.',
+          'L\'AI Act ne mentionne pas la gouvernance des prompts en tant que telle. Il exige gestion des risques, documentation, enregistrement et supervision humaine pour les systèmes à haut risque, et les prompts qui pilotent un tel système peuvent faire partie de ce que vous documentez et enregistrez. Le NIST AI RMF est un cadre volontaire qui va dans le même sens : responsabilité documentée, traçabilité et réponse aux incidents. Ces informations sont d\'ordre général et ne constituent pas un avis juridique.',
         ],
       },
       best_practices: {
@@ -1471,9 +1521,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Git : contrôle de version pour les fichiers de prompts. Gratuit. Fonctionne pour toute taille d\'équipe. La protection de branches sur GitHub ou GitLab impose des revues obligatoires. Demande de la discipline pour un usage cohérent.',
-          'PromptHub : gestion des prompts avec contrôle de version, déploiement par branches et pipelines qui exécutent des évaluateurs à chaque commit ou merge. Formule gratuite ; formules payantes à partir de $12/mois (Pro) et $20/utilisateur/mois (Team) en facturation mensuelle. Sa page de tarifs ne mentionne ni workflows d\'approbation ni journal d\'audit : associez-le à une revue Git pour la validation.',
-          'Langfuse : plateforme open source d\'ingénierie LLM avec versioning des prompts et labels comme production. La formule cloud gratuite Hobby inclut le versioning des prompts ; les labels protégés, qui limitent qui peut déplacer le label production, nécessitent la formule Pro avec l\'option Teams ou Enterprise.',
-          'Braintrust : plateforme d\'évaluation avec intégration CI/CD. Exécute des tests qualité automatisés à chaque PR. La formule Starter est gratuite ; Pro coûte $249/mois et ajoute le contrôle d\'accès par rôle et les environnements. Idéal pour les équipes qui exécutent déjà des tests de prompts automatisés.',
+          'PromptHub : gestion des prompts avec contrôle de version, déploiement par branches et pipelines qui exécutent des évaluateurs à chaque commit ou merge. Formule gratuite ; formules payantes à partir de $12/mois (Pro) et $20/utilisateur/mois (Team) en facturation mensuelle. Sa page de tarifs ne mentionne ni workflows d\'approbation ni journal d\'audit : associez-le à une revue Git pour la validation. La formule Team indique des autorisations d\'équipe et d\'utilisateur.',
+          'Langfuse : plateforme open source d\'ingénierie LLM avec versioning des prompts et labels comme production. La formule cloud gratuite Hobby inclut le versioning des prompts ; les labels protégés, qui limitent qui peut déplacer le label production, nécessitent la formule Pro avec l\'option Teams ou Enterprise. Sa page de tarifs ne propose les journaux d\'audit qu\'en Enterprise.',
+          'Braintrust : plateforme d\'évaluation avec intégration CI/CD. Exécute des tests qualité automatisés à chaque PR. La formule Starter est gratuite ; Pro coûte $249/mois et ajoute le contrôle d\'accès par rôle et les environnements. Idéal pour les équipes qui exécutent déjà des tests de prompts automatisés. Sa documentation décrit une GitHub Action pour exécuter des evals en CI.',
           'Promptfoo : runner open source de tests et de red teaming pour les Gates 1 et 3. OpenAI a annoncé le 9 mars 2026 avoir conclu un accord pour acquérir Promptfoo ; Promptfoo indique que le projet open source le restera. Vérifiez la licence et la feuille de route du dépôt avant d\'en faire votre standard.',
           'Vellum : déploiement de prompts en production avec gestion du trafic, tests A/B et évaluation en direct. Idéal pour les applications à fort trafic où les déploiements partiels réduisent l\'impact d\'un incident.',
           '[PromptQuorum](/fr/features) : tests multi-modèles pour confirmer qu\'un prompt fonctionne sur les familles de modèles que vous déployez (OpenAI GPT, Anthropic Claude, Google Gemini) avant le déploiement. À utiliser pendant la revue par les pairs du Gate 2.',
@@ -1482,6 +1532,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tools_part2: {
         content: [
           'Choisissez selon le besoin. Si vous n\'avez besoin que d\'historique et de revue, Git avec protection de branches suffit. Si des non-ingénieurs modifient les prompts, choisissez une plateforme avec rôles et interface. Si vous devez contrôler qui peut promouvoir un prompt en production, vérifiez que les labels protégés ou les règles d\'approbation figurent dans la formule que vous achèterez réellement. Pour des comparatifs classés, voir [Meilleures plateformes de gestion des prompts](/fr/prompt-engineering/best-prompt-management-platforms) et [LangSmith vs Helicone vs Langfuse](/fr/prompt-engineering/langsmith-vs-helicone-vs-langfuse). Les prix sont les tarifs publics des éditeurs et évoluent ; consultez les pages des éditeurs dans les Sources.',
+          'Les détails des formules et les tarifs ci-dessus ont été lus le 22 décembre 2026 sur les pages des éditeurs listées dans Sources. Les éditeurs les modifient ; consultez la page actuelle avant d\'acheter.',
         ],
       },
       faq: {
@@ -1497,9 +1548,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Comment gouverner les prompts système ?', a: 'Versionnez chaque prompt système séparément avec un propriétaire nommé et un tag, consignez la version du modèle sur laquelle il a été testé, chargez-le par tag depuis la config de déploiement et relancez la suite de régression chaque fois que le prompt ou le modèle change. Pour les chaînes de prompts, versionnez et testez la chaîne entière ensemble.' },
           { q: 'Comment annuler un mauvais prompt en production ?', a: 'Stockez chaque prompt déployé avec un tag de version dans Git ou un outil de gestion des prompts. Quand une régression est détectée, revenez à la version précédente dans votre config de déploiement et redéployez. Cela prend moins de 5 minutes si le contrôle de version est configuré à l\'avance.' },
           { q: 'Le NIST AI Risk Management Framework exige-t-il une gouvernance des prompts ?', a: 'Non. Le NIST AI RMF 1.0 (2023) est un cadre volontaire. Il recommande des contrôles de gouvernance dont la responsabilité, la traçabilité, l\'évaluation des risques avant déploiement et la réponse aux incidents, et le contrôle de version des prompts ainsi que les gates de révision soutiennent chacun d\'eux.' },
-          { q: 'L\'EU AI Act exige-t-il une gouvernance des prompts ?', a: 'L\'EU AI Act ne nomme pas la gouvernance des prompts. Il exige gestion des risques, documentation, enregistrement et supervision humaine pour les systèmes d\'IA à haut risque, et les prompts qui pilotent un tel système font partie de ce que vous documentez. Le règlement (UE) 2026/1744 a reporté les obligations « haut risque » de l\'Annex III au 2 décembre 2027 (produits de l\'Annex I : 2 août 2028). Le contrôle de version, les gates de révision et les pistes d\'audit aident à tracer les changements de prompts. Ces informations sont d\'ordre général et ne constituent pas un avis juridique.' },
+          { q: 'L\'EU AI Act exige-t-il une gouvernance des prompts ?', a: 'L\'EU AI Act ne nomme pas la gouvernance des prompts. Il exige gestion des risques, documentation, enregistrement et supervision humaine pour les systèmes d\'IA à haut risque, et les prompts qui pilotent un tel système peuvent faire partie de ce que vous documentez. Le règlement (UE) 2026/1744 a reporté les obligations « haut risque » de l\'Annex III au 2 décembre 2027 (produits de l\'Annex I : 2 août 2028). Le contrôle de version, les gates de révision et les pistes d\'audit aident à tracer les changements de prompts. Ces informations sont d\'ordre général et ne constituent pas un avis juridique.' },
           { q: 'En quoi la gouvernance des prompts diffère-t-elle de la gouvernance des modèles ?', a: 'La gouvernance des modèles couvre la sélection, l\'entraînement, les tests de biais et les politiques de déploiement des modèles. La gouvernance des prompts couvre les instructions données à un modèle déployé. Les deux sont nécessaires dans les environnements réglementés ; elles sont complémentaires mais distinctes.' },
           { q: 'Que doit contenir une piste d\'audit pour les prompts ?', a: 'Une piste d\'audit de prompts doit enregistrer : le texte du prompt à chaque version, qui l\'a modifié, quand, pourquoi, quels tests il a passés, qui a approuvé le déploiement et les incidents qui lui sont attribués. La piste doit être interrogeable — si un auditeur demande quel prompt était en ligne à un moment précis, vous devez pouvoir répondre en moins de 5 minutes.' },
+          { q: 'Que faut-il versionner avec un prompt ?', a: 'Versionnez le texte du prompt avec l\'identifiant du modèle, les paramètres de décodage comme la temperature et le top-p, les descriptions d\'outils et les réglages de récupération, car la modification de l\'un d\'eux peut changer les sorties alors que le texte reste le même. Un enregistrement de version par combinaison permet à un rollback de restaurer un ensemble cohérent.' },
+          { q: 'Que doit offrir une plateforme d\'entreprise de gouvernance des prompts ?', a: 'Comparez cinq contrôles à la formule que vous achèteriez : historique de versions immuable, labels de production protégés ou règles d\'approbation, accès par rôles avec authentification unique, tests automatisés à chaque modification et journal d\'audit exportable. Les éditeurs diffèrent : la page de tarifs de Langfuse ne propose les journaux d\'audit qu\'en Enterprise et les labels protégés en Pro avec l\'option Teams ou en Enterprise, et celle de PromptHub ne mentionne ni workflows d\'approbation ni journal d\'audit (lu le 22 décembre 2026).' },
         ],
       },
       related_reading: {
@@ -1525,6 +1578,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'PromptHub — Tarifs', url: 'https://www.prompthub.us/pricing' },
           { title: 'Braintrust — Tarifs', url: 'https://www.braintrust.dev/pricing' },
           { title: 'Langfuse — Tarifs', url: 'https://langfuse.com/pricing' },
+          { title: 'Langfuse — Documentation : cache des prompts', url: 'https://langfuse.com/docs/prompt-management/features/caching' },
+          { title: 'Braintrust — Documentation : evals en CI', url: 'https://www.braintrust.dev/docs/evaluate/run-in-ci' },
           { title: 'OWASP LLM Top 10', url: 'https://owasp.org/www-project-top-10-for-large-language-model-applications/' },
         ],
       },
@@ -1534,16 +1589,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
   ja: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-05-02',
-    last_full_refresh: '2026-11-02',
-    dateModified: '2026-11-02',
-    lastFactChecked: '2026-11-02 — EU AI Act デジタルオムニバス（規則（EU）2026/1744）、Promptfoo／OpenAIの発表、PromptHub・Braintrust・Langfuseの料金と機能をベンダーのページで再確認',
+    next_refresh_due: '2027-06-22',
+    last_full_refresh: '2026-12-22',
+    dateModified: '2026-12-22',
+    lastFactChecked: '2026-12-22 — EU AI Actのスケジュール変更（規則（EU）2026/1744）は二次的な法務解説で読み取り、Promptfoo／OpenAIの発表、PromptHub・Braintrust・Langfuseの料金と機能、Langfuseのキャッシュ文書、OWASP LLM07は2026年12月22日に読み取った',
     theme: 'Team Governance',
     heroImage: '/images/prompt-governance-production-overview-hero-ja.webp',
     title: '本番環境のPromptガバナンス：役割、レビューゲート、デプロイルール',
     seoTitle: '本番Promptガバナンス：役割とレビューゲート',
     intro: 'Promptガバナンスは、どのPromptが本番環境に到達するか、稼働後にどう監視するかを制御する、役割・レビュープロセス・デプロイルールのシステムです。なければPromptの変更は追跡されず、テストされず、ロールバックもできません。',
-    metaDescription: '本番Promptガバナンスの実践：3つの役割、3つのレビューゲート、ロールバック、監査証跡、ツール選び。NIST AI RMFとEU AI Actに対応づけて解説。',
+    metaDescription: '本番Promptガバナンスの実践：3つの役割、3つのレビューゲート、ロールバック、監査証跡、プラットフォーム選び。NIST AI RMFとEU AI Actへの参照付き。',
     ogDescription: '本番Promptガバナンス：3役割の所有モデル、自動テストゲート、5分未満のロールバック、完全な監査証跡。PromptQuorumで複数モデルをテスト。',
     twitterDescription: 'Promptは静かに失敗します。ガバナンスが失敗を可視化します。3役割、3ゲート、5分でロールバック、完全な監査証跡。',
     publishDate: '2026-05-02',
@@ -1556,7 +1611,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'バージョン管理を事前に設定しておけば、ロールバックは5分未満',
       '必須ゲートは3つ：自動回帰テスト（合格率≥90%）、ピアレビュー、セキュリティスキャン',
       '監査証跡には、誰が・何を・いつ・なぜ変更したかとゲート結果を記録する',
-      'EU AI Act：附属書III（Annex III）のシステムに対する高リスク義務の適用は2027年12月2日から（規則（EU）2026/1744）。文書化とトレーサビリティは引き続き中核的な要件',
+      'EU AI Act：附属書III（Annex III）のシステムに対する高リスク義務の適用は2027年12月2日から（規則（EU）2026/1744、従来は2026年8月2日）。文書化とトレーサビリティは引き続き中核的な要件',
       '最小構成：Git + Braintrust、LangfuseまたはPromptfoo',
     ],
     toc: [
@@ -1579,9 +1634,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       url: 'https://www.promptquorum.com/ja/prompt-engineering/prompt-governance-in-production',
       inLanguage: 'ja',
       headline: '本番環境のPromptガバナンス：役割、レビューゲート、デプロイルール',
-      description: '本番Promptガバナンスの実践：3つの役割、3つのレビューゲート、ロールバック、監査証跡、ツール選び。NIST AI RMFとEU AI Actに対応づけて解説。',
+      description: '本番Promptガバナンスの実践：3つの役割、3つのレビューゲート、ロールバック、監査証跡、プラットフォーム選び。NIST AI RMFとEU AI Actへの参照付き。',
       datePublished: '2026-05-02',
-      dateModified: '2026-11-02',
+      dateModified: '2026-12-22',
       keywords: ['Promptガバナンス', 'Promptガバナンスのベストプラクティス', 'エンタープライズPromptガバナンス', 'システムプロンプトのガバナンス', 'Prompt管理', '本番Prompt', 'AIガバナンス', 'レビューゲート'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -1602,14 +1657,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         content: [
-          'Promptガバナンスは、3つの役割（作成者・レビュアー・承認者）、3つの必須レビューゲート、ロールバック手順によって、どのPromptが本番環境に到達するかを制御します。Promptは静かに失敗するため、可視性を加える手段はガバナンスだけです。必要になる前にバージョン管理とロールバックを整えてください。準備があればロールバックは5分未満、なければ数時間かかります。',
+          'Promptガバナンスは、3つの役割（作成者・レビュアー・承認者）、3つの必須レビューゲート、ロールバック手順によって、どのPromptが本番環境に到達するかを制御します。Promptは静かに失敗するため、ガバナンスが、その可視性を加えます。必要になる前にバージョン管理とロールバックを整えてください。準備があればロールバックは5分未満、なければ数時間かかります。',
         ],
       },
       key_takeaways: {
         title: '重要なポイント',
         items: [
           'Promptガバナンス = 役割（作成者・レビュアー・承認者）+ レビューゲート（自動テスト、ピアレビュー、セキュリティスキャン）+ ロールバック手順',
-          'Promptは静かに失敗する。デプロイ前後の可視性を提供する仕組みはガバナンスだけ',
+          'Promptは静かに失敗する。ガバナンスはデプロイ前後の可視性をもたらす',
           'ゲートは最低3つ：自動回帰テスト（合格率≥90%）、ピアレビュー、セキュリティスキャン',
           '必要になる前にロールバックを準備する：バージョンタグ、タグを参照するデプロイ設定、オンコール担当者のアクセス権',
           '監査証跡には、誰が・何を・いつ・なぜ変更したかとゲート結果を記録する。これはNIST AI RMFが推奨し、EU AI Actが高リスクシステムに求める記録保持ルールに沿ったトレーサビリティである',
@@ -1617,6 +1672,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'エンタープライズ規模では、役割を慣習に頼らず、ツール側で強制する（保護された本番ラベル、ブランチ保護）',
           'EU AI Actのスケジュール：附属書III（Annex III）の高リスク義務は、2026年8月2日から2027年12月2日に延期された',
           '最小構成：Git + Braintrust、LangfuseまたはPromptfoo。チームの規模とトラフィックが増えたらPrompt管理プラットフォームを追加する',
+          'Promptのテキストだけでなく一式をバージョン管理する：モデル識別子、デコード設定、ツール説明、検索設定の変更だけでも出力は変わりうる',
         ],
       },
       what_is_governance: {
@@ -1630,6 +1686,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Promptガバナンスとは、どのPromptが本番環境に到達し、誰が変更でき、失敗したときに何が起こるかを制御するシステムです。** 対象は3つの領域です。アクセス制御（誰がPromptを作成・レビュー・承認できるか）、デプロイプロセス（本番稼働前にどのテストに合格する必要があるか）、インシデント対応（失敗したPromptをどう検出・診断・ロールバックするか）です。',
           'ガバナンスは形式主義のためにあるのではありません。Promptが静かに失敗するから必要なのです。Promptの変更で出力品質が低下しても、エラーログも例外もアラートも出ず、出力がただ悪くなるだけです。ガバナンスがないと、1行のPrompt変更が原因の品質低下の診断に、何日も費やすことがよくあります。',
           'Promptがユーザー向け機能、規制対象の出力（法律・医療・金融）、または大量の自動化ワークフローに影響する場合は、ガバナンスを適用します。社内向けで影響が小さい単発のPromptには、正式なガバナンスは不要です。',
+          'ガバナンス対象のPromptは、テキストだけではありません。モデル識別子、デコード設定（temperatureやtop-pなど）、ツール説明、検索設定を同じバージョン記録に保存してください。これらのどれが変わってもPromptテキストが同じまま出力が変わることがあるためです。',
+          'Promptガバナンスは、AIガバナンスより範囲が狭い概念です。対象は本番のモデルに与える指示であり、方針・リスク委員会・モデル台帳などプログラム全体のAIガバナンスが、その枠組みを定めます。',
         ],
         callouts: [
           { type: 'warning', label: '静かな失敗', text: '品質を低下させるPromptの変更は、エラーも例外もアラートも発生させません。問題に気づくのはユーザーの苦情かモニタリングを通じてであり、どちらも被害が出た後です。' },
@@ -1665,13 +1723,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           'ゲート1 — 自動テスト：Promptは回帰テストスイート（ゴールデンセット + エッジケース）に合格率≥90%で合格する必要があります。BraintrustまたはPromptfooで実行します。不合格なら自動的にデプロイをブロックします。',
           'ゲート2 — ピアレビュー：レビュアーが品質とコンプライアンスを承認します。チェックリストの項目は、タスクの網羅性、形式への準拠、安全上の制約、モデル固有の挙動です（デプロイ先の少なくとも2つのモデルファミリー、例えばOpenAI GPTとAnthropic Claudeでテストします）。',
-          'ゲート3 — セキュリティスキャン：インジェクションの経路、ジェイルブレイクへの脆弱性、機密データの漏洩を確認します。ユーザー入力のない社内専用Promptでは、このゲートはチェックリストによるレビューに簡略化できます。ユーザー入力を処理するPromptでは、自動インジェクションテストを実行します。',
+          'ゲート3 — セキュリティスキャン：インジェクションの経路、ジェイルブレイクへの脆弱性、機密データの漏洩を確認します。ユーザー入力のない社内専用Promptでは、このゲートはチェックリストによるレビューに簡略化できます。ユーザー入力を処理するPromptでは、自動インジェクションテストを実行します。さらに、Promptのテキストに認証情報や個人データが含まれていないかも確認します。OWASPのシステムプロンプト漏えい（LLM07:2025）の項目は、認証情報や接続文字列をシステムプロンプトに入れないよう勧めています。',
         ],
       },
       review_gates_part2: {
         content: [
           '規制対象ドメインでは、ゲート4としてコンプライアンスレビューを追加します。資格のあるドメイン専門家が、Promptの出力が適用される基準（HIPAA、GDPR、SOC 2など）を満たしていることを確認します。このゲートは自動化できません。',
           '各ゲートの結果を、Promptの変更履歴に記録します。ゲート2でブロックされ再提出された場合は、最初のブロック理由と解決内容を記録しなければなりません。監査人はこの記録を確認します。',
+          'ゲートの深さはリスクに合わせ、記録の有無は変えません。Promptを登録するときにリスク階層を割り当てます。ユーザー向け、規制対象、または操作を引き起こすPromptはすべてのゲートを完全に通し、リスクの低い社内Promptは軽い経路（例：ゲート1とピアチェック1回）にできます。階層と割り当てた人を変更履歴に残します。国内の例として、[株式会社renueの実践ガイド](https://renue.co.jp/blog/prompt-management-versioning-evaluation-pipeline-team-guide-2026)（2026年9月16日公開、2026年12月22日に読み取った）は、プロンプト管理を個人管理・チーム共有・本番運用の3段階で整理し、本番運用の段階では変更ごとに自動評価を行うとしています。',
         ],
         callouts: [
           { type: 'tip', label: 'ゲート1を自動化する', text: 'ゲート1（自動テスト）は、デプロイ前だけでなく、すべてのコミットで実行してください。コミット時に回帰を見つければ修正は数分で済みますが、デプロイ時に見つけると数時間かかります。' },
@@ -1695,6 +1754,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           'ロールバック後は、インシデントをポストモーテムとして扱います。何が変更されたか、何が失敗したか、検出までの時間、解決までの時間、どのゲートで防ぐべきだったかを文書化し、再発防止のためにレビューチェックリストを更新します。',
           '出力のモニタリングがなければ、回帰に最初に気づくのはたいていユーザーです。本番環境のスタックに出力品質のモニタリングを加えてください。BraintrustやLangfuseなどのツールは、ゲート1と同じ基準で本番トラフィックを採点でき、アラートのしきい値はモニタリングスタック側で設定できます。',
+          'ロールバックが稼働中のインスタンスに届くまでの時間を確認してください。レジストリはクライアント側キャッシュ経由で読まれることが多く、Langfuseのドキュメントは既定のキャッシュTTLを60秒とし、バックグラウンドで更新する間は古いコピーを返すと説明しています。そのため、ラベルを動かした直後はインスタンスが古いPromptをしばらく使い続けることがあります（ドキュメントは2026年12月22日に読み取った）。インシデントを閉じる前に、各インスタンスが実際に配信しているバージョンを確認してください。',
         ],
       },
       audit_trail: {
@@ -1703,6 +1763,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Promptの監査証跡には、誰がPromptを変更したか、何が変わったか、いつ、なぜ（変更理由）、どのレビューゲートに合格したかを記録する必要があります。** これは、任意のガイダンスであるNIST AI RMFが推奨し、EU AI Actが高リスクAIシステムに求めるトレーサビリティと文書化を支える最低限の記録です。',
           '監査証跡は、Promptと同じバージョン管理システムに保存します。小規模チームならGitのコミットメッセージで足ります。LangfuseなどのPrompt管理プラットフォームは、変更不可のバージョン履歴を自動的に保持します。利用中のプランでレビュアーのサインオフも記録されるかを確認し、記録されない場合はGitまたはチケット管理システムにサインオフを残してください。',
+          'ログに記録するすべてのモデル呼び出しやトレースにPromptのバージョン識別子を付けると、不具合のある出力を、それを生成した正確なバージョンまでたどれます。トレースログには個人データが含まれることがあるため、データ保護と保存期間のルールをログの保管先にも適用してください。',
           '一貫したコミット形式を使います：',
         ],
         items: [
@@ -1749,7 +1810,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**EU AI Actのスケジュールは2026年に変わりました。** 規則（EU）2026/1744（AIに関するデジタルオムニバス）は2026年7月27日に発効しました。これにより、附属書III（Annex III）のシステム（例：採用、与信審査、教育）の高リスク義務は2026年8月2日から2027年12月2日に、規制対象製品に組み込まれたAIについては2028年8月2日に延期されます。',
-          'AI ActはPromptガバナンスという名称には触れていません。高リスクシステムに対してリスク管理、文書化、記録保持、人間による監督を求めており、そのシステムを動かすPromptも文書化と記録保持の対象に含まれます。NIST AI RMFは任意のガイダンスで、同じ方向性（責任の文書化、トレーサビリティ、インシデント対応）を示しています。これは一般的な情報であり、法的助言ではありません。',
+          'AI ActはPromptガバナンスという名称には触れていません。高リスクシステムに対してリスク管理、文書化、記録保持、人間による監督を求めており、そのシステムを動かすPromptも文書化と記録保持の対象に含まれる場合があります。NIST AI RMFは任意のガイダンスで、同じ方向性（責任の文書化、トレーサビリティ、インシデント対応）を示しています。これは一般的な情報であり、法的助言ではありません。',
         ],
       },
       best_practices: {
@@ -1776,9 +1837,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Git：Promptファイルのバージョン管理。無料。どの規模のチームでも使えます。GitHubやGitLabのブランチ保護で必須レビューを強制できます。一貫して運用する規律が必要です。',
-          'PromptHub：バージョン管理、ブランチ単位のデプロイ、コミットやマージのたびに評価器を実行するパイプラインを備えたPrompt管理。無料プランあり。有料プランは月額課金でPro月額$12、Team 1ユーザーあたり月額$20から。料金ページには承認ワークフローや監査ログの記載がないため、サインオフにはGitのレビューを併用してください。',
-          'Langfuse：Promptのバージョン管理とproductionなどのラベルを備えたオープンソースのLLMエンジニアリングプラットフォーム。無料のHobbyクラウドプランにPromptのバージョン管理が含まれます。productionラベルを動かせる人を制限する保護ラベルには、TeamsアドオンつきのProプランまたはEnterpriseが必要です。',
-          'Braintrust：CI/CD統合を備えた評価プラットフォーム。すべてのPRで自動品質テストを実行します。Starterプランは無料、Proは月額$249で、ロールベースのアクセス制御と環境が加わります。すでにPromptの自動テストを運用しているチームに向いています。',
+          'PromptHub：バージョン管理、ブランチ単位のデプロイ、コミットやマージのたびに評価器を実行するパイプラインを備えたPrompt管理。無料プランあり。有料プランは月額課金でPro月額$12、Team 1ユーザーあたり月額$20から。料金ページには承認ワークフローや監査ログの記載がないため、サインオフにはGitのレビューを併用してください。Teamプランにはチームとユーザーの権限が記載されています。',
+          'Langfuse：Promptのバージョン管理とproductionなどのラベルを備えたオープンソースのLLMエンジニアリングプラットフォーム。無料のHobbyクラウドプランにPromptのバージョン管理が含まれます。productionラベルを動かせる人を制限する保護ラベルには、TeamsアドオンつきのProプランまたはEnterpriseが必要です。料金ページでは、監査ログはEnterpriseのみとされています。',
+          'Braintrust：CI/CD統合を備えた評価プラットフォーム。すべてのPRで自動品質テストを実行します。Starterプランは無料、Proは月額$249で、ロールベースのアクセス制御と環境が加わります。すでにPromptの自動テストを運用しているチームに向いています。ドキュメントには、CIでevalを実行するGitHub Actionの説明があります。',
           'Promptfoo：ゲート1とゲート3のためのオープンソースのテスト／レッドチーミングランナー。OpenAIは2026年3月9日にPromptfooの買収に合意したと発表し、Promptfooはオープンソースプロジェクトはオープンソースのまま維持されるとしています。標準として採用する前に、リポジトリのライセンスとロードマップを確認してください。',
           'Vellum：トラフィック管理、A/Bテスト、ライブ評価を備えた本番Promptのデプロイ。段階的なロールアウトでインシデントの影響範囲を抑えられる、トラフィックの多いアプリケーションに向いています。',
           '[PromptQuorum](/ja/features)：デプロイ先のモデルファミリー（OpenAI GPT、Anthropic Claude、Google Gemini）でPromptが動作することを、デプロイ前に確認するマルチモデルテスト。ゲート2のピアレビューで使います。',
@@ -1787,6 +1848,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tools_part2: {
         content: [
           '必要に応じて選びます。履歴とレビューだけが必要なら、ブランチ保護つきのGitで十分です。エンジニア以外がPromptを編集するなら、役割とUIを備えたプラットフォームを選びます。本番へ昇格できる人を強制したい場合は、実際に購入するプランに保護ラベルや承認ルールが含まれているかを確認してください。ランキング形式の比較は[Prompt管理プラットフォームの比較](/ja/prompt-engineering/best-prompt-management-platforms)と[LangSmith vs Helicone vs Langfuse](/ja/prompt-engineering/langsmith-vs-helicone-vs-langfuse)をご覧ください。料金はベンダーの定価で、変更されます。情報源に挙げたベンダーのページで確認してください。',
+          '上記のプラン内容と料金は、出典に挙げたベンダーのページから2026年12月22日に読み取ったものです。ベンダーは変更することがあるため、購入前に最新のページを確認してください。',
         ],
       },
       faq: {
@@ -1802,9 +1864,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'システムプロンプトはどのようにガバナンスしますか？', a: 'システムプロンプトごとに、名前のある所有者とタグを付けて個別にバージョン管理し、テストしたモデルのバージョンを記録し、デプロイ設定からタグで読み込み、Promptまたはモデルが変わるたびに回帰スイートを再実行します。Promptチェーンでは、チェーン全体をまとめてバージョン管理しテストします。' },
           { q: '本番環境の問題あるPromptをロールバックするには？', a: 'デプロイしたすべてのPromptを、GitまたはPrompt管理ツールでバージョンタグ付きで保存しておきます。回帰を検出したら、デプロイ設定を前のバージョンに戻して再デプロイします。バージョン管理を事前に設定しておけば、5分未満で完了します。' },
           { q: 'NIST AI リスクマネジメントフレームワークはPromptガバナンスを要求していますか？', a: 'いいえ。NIST AI RMF 1.0（2023年）は任意のガイダンスです。説明責任、トレーサビリティ、デプロイ前のリスク評価、インシデント対応などのガバナンス統制を推奨しており、Promptのバージョン管理とレビューゲートはそのすべてを支えます。' },
-          { q: 'EU AI ActはPromptガバナンスを要求していますか？', a: 'EU AI ActはPromptガバナンスという名称には触れていません。高リスクAIシステムに対してリスク管理、文書化、記録保持、人間による監督を求めており、そのシステムを動かすPromptも文書化の対象に含まれます。規則（EU）2026/1744により、附属書III（Annex III）の高リスク義務は2027年12月2日に延期されました（附属書I（Annex I）の製品は2028年8月2日）。バージョン管理、レビューゲート、監査証跡は、Promptの変更を追跡する助けになります。これは一般的な情報であり、法的助言ではありません。' },
+          { q: 'EU AI ActはPromptガバナンスを要求していますか？', a: 'EU AI ActはPromptガバナンスという名称には触れていません。高リスクAIシステムに対してリスク管理、文書化、記録保持、人間による監督を求めており、そのシステムを動かすPromptも文書化の対象に含まれる場合があります。規則（EU）2026/1744により、附属書III（Annex III）の高リスク義務は2027年12月2日に延期されました（附属書I（Annex I）の製品は2028年8月2日）。バージョン管理、レビューゲート、監査証跡は、Promptの変更を追跡する助けになります。これは一般的な情報であり、法的助言ではありません。' },
           { q: 'Promptガバナンスとモデルガバナンスはどう違いますか？', a: 'モデルガバナンスは、モデルの選定、学習、バイアステスト、デプロイ方針を扱います。Promptガバナンスは、デプロイ済みのモデルに与える指示を扱います。規制のある環境ではどちらも必要で、補完的でありながら別のものです。' },
           { q: 'Promptの監査証跡には何を含めるべきですか？', a: 'Promptの監査証跡には、各バージョンのPromptテキスト、変更者、日時、理由、合格したテスト、デプロイの承認者、そのPromptに起因するインシデントを記録します。証跡は検索できなければなりません。特定の時点でどのPromptが稼働していたかを監査人に問われたら、5分未満で答えられる状態にしておきます。' },
+          { q: 'Promptと一緒に何をバージョン管理すべきですか？', a: 'Promptテキストと合わせて、モデル識別子、temperatureやtop-pなどのデコード設定、ツール説明、検索設定をバージョン管理します。どれが変わってもテキストが同じまま出力が変わることがあるためです。組み合わせごとに1つのバージョン記録を持つと、ロールバックで整合した状態に戻せます。' },
+          { q: 'エンタープライズ向けのPromptガバナンスプラットフォームには何が必要ですか？', a: '購入予定のプランで、次の5つの統制を確認してください：変更不可のバージョン履歴、保護されたproductionラベルまたは承認ルール、シングルサインオン付きのロールベースアクセス、変更ごとの自動テスト、エクスポート可能な監査ログ。ベンダーごとに異なり、Langfuseの料金ページでは監査ログはEnterpriseのみ、保護ラベルはTeamsアドオンつきProまたはEnterpriseとされ、PromptHubの料金ページには承認ワークフローも監査ログも記載がありません（2026年12月22日に読み取った）。' },
         ],
       },
       related_reading: {
@@ -1830,6 +1894,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'PromptHub — 料金', url: 'https://www.prompthub.us/pricing' },
           { title: 'Braintrust — 料金', url: 'https://www.braintrust.dev/pricing' },
           { title: 'Langfuse — 料金', url: 'https://langfuse.com/pricing' },
+          { title: 'Langfuse — ドキュメント：プロンプトキャッシュ', url: 'https://langfuse.com/docs/prompt-management/features/caching' },
+          { title: 'Braintrust — ドキュメント：CIでのeval実行', url: 'https://www.braintrust.dev/docs/evaluate/run-in-ci' },
           { title: 'OWASP LLM Top 10', url: 'https://owasp.org/www-project-top-10-for-large-language-model-applications/' },
         ],
       },
@@ -1839,16 +1905,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
   ar: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-05-02',
-    last_full_refresh: '2026-11-02',
-    dateModified: '2026-11-02',
-    lastFactChecked: '2026-11-02 — أُعيد التحقق من قانون الذكاء الاصطناعي الأوروبي بصيغة Digital Omnibus (اللائحة (EU) 2026/1744) وإعلان Promptfoo وOpenAI، ومن أسعار PromptHub وBraintrust وLangfuse وميزاتها في صفحات الموردين',
+    next_refresh_due: '2027-06-22',
+    last_full_refresh: '2026-12-22',
+    dateModified: '2026-12-22',
+    lastFactChecked: '2026-12-22 — تغييرات الجدول الزمني لقانون الذكاء الاصطناعي الأوروبي (اللائحة (EU) 2026/1744) قُرئت في ملخصات قانونية ثانوية؛ وإعلان Promptfoo/OpenAI وأسعار وميزات PromptHub وBraintrust وLangfuse ووثائق التخزين المؤقت في Langfuse وOWASP LLM07 قُرئت في 22 ديسمبر 2026',
     theme: 'Team Governance',
     heroImage: '/images/prompt-governance-production-overview-hero-ar.webp',
     title: 'حوكمة التعليمات في بيئة الإنتاج: الأدوار وبوابات المراجعة وقواعد النشر',
     seoTitle: 'حوكمة التعليمات في الإنتاج: الأدوار وبوابات المراجعة',
     intro: 'حوكمة التعليمات هي منظومة الأدوار وعمليات المراجعة وقواعد النشر التي تتحكم في أي التعليمات تصل إلى بيئة الإنتاج وكيفية مراقبتها بعد التشغيل المباشر. من دونها تظل التغييرات على التعليمات غير متتبَّعة وغير مختبَرة ولا يمكن التراجع عنها.',
-    metaDescription: 'أفضل ممارسات حوكمة التعليمات في الإنتاج: 3 أدوار و3 بوابات مراجعة وتراجع وسجلات تدقيق وأدوات. مواءمة مع NIST AI RMF وقانون الذكاء الاصطناعي الأوروبي.',
+    metaDescription: 'حوكمة التعليمات في الإنتاج: 3 أدوار و3 بوابات مراجعة والتراجع وسجل التدقيق والمنصات، مع إشارات إلى NIST AI RMF وقانون الذكاء الاصطناعي الأوروبي.',
     ogDescription: 'حوكمة التعليمات في الإنتاج: ملكية بثلاثة أدوار، وبوابات اختبار آلية، وتراجع في أقل من 5 دقائق، وسجل تدقيق كامل. اختبر عبر النماذج مع PromptQuorum.',
     twitterDescription: 'التعليمات تفشل بصمت. الحوكمة تجعل الإخفاقات مرئية. 3 أدوار، 3 بوابات، تراجع في 5 دقائق، سجل تدقيق كامل.',
     publishDate: '2026-05-02',
@@ -1861,7 +1927,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'التراجع يستغرق أقل من 5 دقائق مع إعداد التحكم في الإصدارات مسبقاً',
       'ثلاث بوابات إلزامية: اختبارات انحدار آلية (معدل نجاح ≥90%)، ومراجعة الأقران، وفحص الأمان',
       'يجب أن يسجل سجل التدقيق من غيّر ماذا ومتى ولماذا ونتائج البوابات',
-      'قانون الذكاء الاصطناعي الأوروبي: التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) تسري الآن اعتباراً من 2 ديسمبر 2027 (اللائحة (EU) 2026/1744)؛ ويبقى التوثيق وإمكانية التتبع من المتطلبات الأساسية',
+      'قانون الذكاء الاصطناعي الأوروبي: التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) تسري ابتداءً من 2 ديسمبر 2027 (اللائحة (EU) 2026/1744، وكان الموعد السابق 2 أغسطس 2026)؛ ويبقى التوثيق وإمكانية التتبع من المتطلبات الأساسية',
       'الحزمة الدنيا القابلة للتطبيق: Git + Braintrust أو Langfuse أو Promptfoo',
     ],
     toc: [
@@ -1884,9 +1950,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       url: 'https://www.promptquorum.com/ar/prompt-engineering/prompt-governance-in-production',
       inLanguage: 'ar',
       headline: 'حوكمة التعليمات في بيئة الإنتاج: الأدوار وبوابات المراجعة وقواعد النشر',
-      description: 'أفضل ممارسات حوكمة التعليمات في الإنتاج: 3 أدوار و3 بوابات مراجعة وتراجع وسجلات تدقيق وأدوات. مواءمة مع NIST AI RMF وقانون الذكاء الاصطناعي الأوروبي.',
+      description: 'حوكمة التعليمات في الإنتاج: 3 أدوار و3 بوابات مراجعة والتراجع وسجل التدقيق والمنصات، مع إشارات إلى NIST AI RMF وقانون الذكاء الاصطناعي الأوروبي.',
       datePublished: '2026-05-02',
-      dateModified: '2026-11-02',
+      dateModified: '2026-12-22',
       keywords: ['حوكمة التعليمات', 'أفضل ممارسات حوكمة التعليمات', 'حوكمة التعليمات في المؤسسات', 'حوكمة تعليمات النظام', 'إدارة التعليمات', 'تعليمات الإنتاج', 'حوكمة الذكاء الاصطناعي', 'نشر التعليمات'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -1922,6 +1988,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'على مستوى المؤسسات، فرض الأدوار داخل الأدوات (وسوم إنتاج محمية، وحماية الفروع) بدلاً من الاعتماد على العُرف',
           'الجدول الزمني لقانون الذكاء الاصطناعي الأوروبي: التزامات الملحق III (Annex III) عالية المخاطر انتقلت من 2 أغسطس 2026 إلى 2 ديسمبر 2027',
           'الحزمة الدنيا القابلة للتطبيق: Git + Braintrust أو Langfuse أو Promptfoo. أضف منصة لإدارة التعليمات مع نمو الفريق وحجم الحركة',
+          'أصدِر نسخاً لحزمة التعليمة كاملة لا للنص وحده: معرّف النموذج وإعدادات فك الترميز ووصف الأدوات وإعدادات الاسترجاع قد تغيّر المخرجات بمفردها',
         ],
       },
       what_is_governance: {
@@ -1935,6 +2002,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**حوكمة التعليمات هي المنظومة التي تتحكم في أي التعليمات تصل إلى الإنتاج، ومن يمكنه تغييرها، وما يحدث عند فشلها.** تغطي ثلاثة مجالات: التحكم في الوصول (من يمكنه كتابة التعليمات ومراجعتها واعتمادها)، وعملية النشر (ما الاختبارات التي يجب اجتيازها قبل تشغيل التعليمة)، والاستجابة للحوادث (كيفية اكتشاف التعليمة الفاشلة وتشخيصها والتراجع عنها).',
           'الحوكمة ليست بيروقراطية لذاتها. هي موجودة لأن التعليمات تفشل بصمت. حين يؤدي تغيير التعليمة إلى تراجع جودة المخرجات، لا يوجد سجل أخطاء ولا استثناء ولا تنبيه — المخرجات ببساطة تصبح أسوأ. ومن دون حوكمة يقضي الفريق في الغالب أياماً في تشخيص تراجعات في الجودة سببها تغيير سطر واحد في التعليمة.',
           'استخدم الحوكمة كلما أثّرت التعليمات على ميزات يراها المستخدم أو على مخرجات خاضعة للتنظيم (قانونية أو طبية أو مالية) أو على سير عمل آلي عالي الحجم. أغفل الحوكمة الرسمية للتعليمات الداخلية منخفضة المخاطر ذات الاستخدام الواحد.',
+          'التعليمة الخاضعة للحوكمة أكثر من نصها. احفظ معرّف النموذج وإعدادات فك الترميز (مثل temperature وtop-p) ووصف الأدوات وإعدادات الاسترجاع في سجل الإصدار نفسه، لأن تغيير أي منها قد يغيّر المخرجات بينما يبقى نص التعليمة كما هو.',
+          'حوكمة التعليمات أضيق من حوكمة الذكاء الاصطناعي. فهي تغطي التعليمات الموجّهة إلى نموذج منشور؛ أما حوكمة الذكاء الاصطناعي على مستوى البرنامج (السياسات ولجان المخاطر وجرد النماذج) فتضع الإطار الذي تعمل ضمنه.',
         ],
         callouts: [
           { type: 'warning', label: 'الإخفاقات الصامتة', text: 'تغيير التعليمة الذي يُدهور الجودة لا يولّد خطأً ولا استثناءً ولا تنبيهاً. لا تكتشف المشكلة إلا من خلال شكاوى المستخدمين أو المراقبة — وكلاهما يأتي بعد وقوع الضرر.' },
@@ -1970,13 +2039,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           'البوابة 1 — الاختبارات الآلية: يجب أن تجتاز التعليمة مجموعة اختبارات الانحدار (المجموعة الذهبية + الحالات الحدية) بمعدل نجاح ≥ 90%. شغِّلها باستخدام Braintrust أو Promptfoo. الإخفاقات تحجب النشر آلياً.',
           'البوابة 2 — مراجعة الأقران: يوقّع المراجع على الجودة والامتثال. تغطي قائمة المراجعة: اكتمال المهمة، والامتثال للصيغة، وقيود الأمان، والسلوك الخاص بكل نموذج (اختبر على عائلتي نماذج على الأقل ممن تنشر عليها، مثل OpenAI GPT وAnthropic Claude).',
-          'البوابة 3 — فحص الأمان: تحقق من متجهات الحقن، والقابلية للتحايل على القيود، وتسرب البيانات الحساسة. في التعليمات الداخلية فقط التي لا تتلقى إدخالاً من المستخدم يمكن تبسيط هذه البوابة إلى مراجعة بقائمة تحقق. وفي التعليمات التي تعالج إدخال المستخدم، شغِّل اختبارات حقن آلية.',
+          'البوابة 3 — فحص الأمان: تحقق من متجهات الحقن، والقابلية للتحايل على القيود، وتسرب البيانات الحساسة. في التعليمات الداخلية فقط التي لا تتلقى إدخالاً من المستخدم يمكن تبسيط هذه البوابة إلى مراجعة بقائمة تحقق. وفي التعليمات التي تعالج إدخال المستخدم، شغِّل اختبارات حقن آلية. افحص نص التعليمة أيضاً بحثاً عن بيانات اعتماد وبيانات شخصية: يوصي بند OWASP حول تسرب تعليمة النظام (LLM07:2025) بعدم وضع بيانات الاعتماد أو سلاسل الاتصال في تعليمات النظام.',
         ],
       },
       review_gates_part2: {
         content: [
           'في المجالات الخاضعة للتنظيم، أضف البوابة 4 — مراجعة الامتثال. يؤكد خبير مؤهل في المجال أن مخرجات التعليمة تلبي المعايير المعمول بها (HIPAA وGDPR وSOC 2 وغيرها). لا يمكن أتمتة هذه البوابة.',
           'وثّق نتيجة كل بوابة في سجل تغييرات التعليمة. إذا حُجبت البوابة 2 ثم أُعيد تقديمها، فيجب تسجيل سبب الحجب الأصلي والحل. المدققون يبحثون عن هذا السجل.',
+          'اجعل عمق كل بوابة متناسباً مع الخطر، لا قرار تسجيلها. عيّن مستوى خطر لكل تعليمة عند تسجيلها: التعليمات الموجهة للمستخدمين أو الخاضعة للتنظيم أو المحفِّزة لإجراءات تمر بكل البوابات كاملة؛ أما التعليمات الداخلية منخفضة الخطر فيمكن أن تسلك مساراً أخف (مثل البوابة 1 مع مراجعة نظير واحدة). دوّن المستوى ومن عيّنه في سجل التغييرات.',
         ],
         callouts: [
           { type: 'tip', label: 'أتمتة البوابة 1', text: 'يجب تشغيل البوابة 1 (الاختبارات الآلية) عند كل إيداع، لا قبل النشر فقط. اكتشاف الانحدارات عند الإيداع يكلف دقائق للإصلاح؛ واكتشافها عند النشر يكلف ساعات.' },
@@ -2000,6 +2070,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           'بعد التراجع، تعامل مع الحادثة كتحليل ما بعد الواقعة. وثّق: ما الذي تغيّر، وما الذي فشل، وكم استغرق الكشف، وكم استغرق الحل، وأي بوابة كان ينبغي أن تلتقط المشكلة. حدّث قائمة المراجعة لديك لمنع التكرار.',
           'من دون مراقبة المخرجات يكون المستخدمون في الغالب أول من يلاحظ الانحدار. أضف مراقبة جودة المخرجات إلى حزمة الإنتاج: يمكن لأدوات مثل Braintrust وLangfuse تقييم حركة الإنتاج بالمعايير نفسها التي تستخدمها في البوابة 1، ويمكنك ضبط عتبة تنبيه في حزمة المراقبة لديك.',
+          'تحقق من سرعة وصول التراجع إلى المثيلات العاملة. تُقرأ السجلات غالباً عبر ذاكرة تخزين مؤقت لدى العميل: تذكر وثائق Langfuse مدة صلاحية افتراضية قدرها 60 ثانية وتقدّم النسخة القديمة أثناء تحديثها في الخلفية، لذا قد تحتفظ المثيلات بالتعليمة القديمة لوقت قصير بعد نقل الوسم (الوثائق قُرئت في 22 ديسمبر 2026). تأكد من الإصدار الذي يقدّمه كل مثيل فعلاً قبل إغلاق الحادثة.',
         ],
       },
       audit_trail: {
@@ -2008,6 +2079,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**يجب أن يسجل سجل تدقيق التعليمات: من غيّر التعليمة، وماذا تغيّر، ومتى، ولماذا (مبرر التغيير)، وأي بوابات مراجعة اجتازها.** هذا هو الحد الأدنى من السجل الذي يدعم إمكانية التتبع والتوثيق اللذين يوصي بهما إطار NIST AI RMF الطوعي ويتوقعهما قانون الذكاء الاصطناعي الأوروبي للأنظمة عالية المخاطر.',
           'خزّن سجل التدقيق في نظام التحكم في الإصدارات نفسه الذي تُخزَّن فيه التعليمة. رسائل الإيداع في Git تكفي للفرق الصغيرة. تحتفظ منصات إدارة التعليمات مثل Langfuse بسجل إصدارات غير قابل للتعديل تلقائياً؛ تحقق مما إذا كانت الخطة التي تستخدمها تسجل أيضاً توقيع المراجع، واحتفظ بهذا التوقيع في Git أو في نظام التذاكر لديك إن لم تفعل.',
+          'أرفق معرّف إصدار التعليمة بكل استدعاء للنموذج أو تتبّع مسجَّل، ليمكن تتبّع المخرجات السيئة إلى الإصدار الدقيق الذي أنتجها. قد تحتوي سجلات التتبّع على بيانات شخصية، لذا طبّق قواعد حماية البيانات والاحتفاظ لديك على مخزن السجلات أيضاً.',
           'استخدم صيغة إيداع متسقة:',
         ],
         items: [
@@ -2054,7 +2126,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**تغيّر الجدول الزمني لقانون الذكاء الاصطناعي الأوروبي في 2026.** دخلت اللائحة (EU) 2026/1744 (حزمة Digital Omnibus الخاصة بالذكاء الاصطناعي) حيز التنفيذ في 27 يوليو 2026. وهي تؤجل التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) (مثل التوظيف والتصنيف الائتماني والتعليم) من 2 أغسطس 2026 إلى 2 ديسمبر 2027، وتؤجلها للذكاء الاصطناعي المدمج في المنتجات الخاضعة للتنظيم (Annex I) إلى 2 أغسطس 2028.',
-          'لا يذكر قانون الذكاء الاصطناعي حوكمة التعليمات بالاسم. هو يشترط إدارة المخاطر والتوثيق وحفظ السجلات والإشراف البشري للأنظمة عالية المخاطر، والتعليمات التي تشغّل مثل هذا النظام جزء مما توثّقه وتحتفظ بسجلاته. أما NIST AI RMF فهو إرشاد طوعي بالاتجاه نفسه: مساءلة موثقة، وإمكانية تتبع، واستجابة للحوادث. هذه معلومات عامة وليست مشورة قانونية.',
+          'لا يذكر قانون الذكاء الاصطناعي حوكمة التعليمات بالاسم. هو يشترط إدارة المخاطر والتوثيق وحفظ السجلات والإشراف البشري للأنظمة عالية المخاطر، والتعليمات التي تشغّل مثل هذا النظام قد تكون جزءاً مما توثّقه وتحتفظ بسجلاته. أما NIST AI RMF فهو إرشاد طوعي بالاتجاه نفسه: مساءلة موثقة، وإمكانية تتبع، واستجابة للحوادث. هذه معلومات عامة وليست مشورة قانونية.',
         ],
       },
       best_practices: {
@@ -2081,9 +2153,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Git: التحكم في إصدارات ملفات التعليمات. مجاني. يعمل مع أي حجم فريق. تفرض حماية الفروع على GitHub أو GitLab المراجعات المطلوبة. يتطلب انضباطاً للاستخدام المتسق.',
-          'PromptHub: إدارة التعليمات مع التحكم في الإصدارات والنشر القائم على الفروع وخطوط معالجة تشغّل المقيّمات عند كل إيداع أو دمج. خطة مجانية؛ تبدأ الخطط المدفوعة من $12 شهرياً (Pro) و$20 للمستخدم شهرياً (Team) عند الفوترة الشهرية. لا تذكر صفحة الأسعار لديهم سير عمل للموافقات ولا سجل تدقيق، لذا اقرنه بمراجعة Git للتوقيع.',
-          'Langfuse: منصة مفتوحة المصدر لهندسة LLM مع إصدارات للتعليمات ووسوم مثل production. تتضمن الخطة السحابية المجانية Hobby إصدارات التعليمات؛ أما الوسوم المحمية، التي تقيّد من يستطيع نقل وسم production، فتتطلب خطة Pro مع الإضافة Teams أو خطة Enterprise.',
-          'Braintrust: منصة تقييم مع تكامل CI/CD. تشغّل اختبارات جودة آلية عند كل طلب دمج. خطة Starter مجانية؛ وخطة Pro بسعر $249 شهرياً وتضيف التحكم في الوصول القائم على الأدوار والبيئات. الأفضل للفرق التي تشغّل اختبارات تعليمات آلية بالفعل.',
+          'PromptHub: إدارة التعليمات مع التحكم في الإصدارات والنشر القائم على الفروع وخطوط معالجة تشغّل المقيّمات عند كل إيداع أو دمج. خطة مجانية؛ تبدأ الخطط المدفوعة من $12 شهرياً (Pro) و$20 للمستخدم شهرياً (Team) عند الفوترة الشهرية. لا تذكر صفحة الأسعار لديهم سير عمل للموافقات ولا سجل تدقيق، لذا اقرنه بمراجعة Git للتوقيع. تذكر خطة Team أذونات الفريق والمستخدمين.',
+          'Langfuse: منصة مفتوحة المصدر لهندسة LLM مع إصدارات للتعليمات ووسوم مثل production. تتضمن الخطة السحابية المجانية Hobby إصدارات التعليمات؛ أما الوسوم المحمية، التي تقيّد من يستطيع نقل وسم production، فتتطلب خطة Pro مع الإضافة Teams أو خطة Enterprise. تدرج صفحة الأسعار لديهم سجلات التدقيق في Enterprise فقط.',
+          'Braintrust: منصة تقييم مع تكامل CI/CD. تشغّل اختبارات جودة آلية عند كل طلب دمج. خطة Starter مجانية؛ وخطة Pro بسعر $249 شهرياً وتضيف التحكم في الوصول القائم على الأدوار والبيئات. الأفضل للفرق التي تشغّل اختبارات تعليمات آلية بالفعل. تصف وثائقهم إجراء GitHub Action لتشغيل التقييمات في التكامل المستمر.',
           'Promptfoo: مشغّل اختبارات وفريق أحمر مفتوح المصدر للبوابة 1 والبوابة 3. أعلنت OpenAI في 9 مارس 2026 أنها اتفقت على الاستحواذ على Promptfoo؛ وتذكر Promptfoo أن المشروع المفتوح المصدر سيظل مفتوح المصدر. تحقق من رخصة المستودع وخارطة الطريق قبل اعتماده معياراً.',
           'Vellum: نشر تعليمات الإنتاج مع إدارة الحركة واختبار A/B والتقييم المباشر. الأفضل للتطبيقات عالية الحركة حيث تقلل الإصدارات الجزئية نطاق تأثير الحوادث.',
           '[PromptQuorum](/ar/features): اختبار متعدد النماذج للتأكد من عمل التعليمة عبر عائلات النماذج التي تنشر عليها (OpenAI GPT وAnthropic Claude وGoogle Gemini) قبل النشر. استخدمه أثناء مراجعة الأقران في البوابة 2.',
@@ -2092,6 +2164,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tools_part2: {
         content: [
           'اختر بحسب الحاجة. إذا كنت تحتاج فقط إلى السجل والمراجعة فـ Git مع حماية الفروع يكفي. وإذا كان غير المهندسين يحررون التعليمات فاختر منصة بأدوار وواجهة. وإذا كان عليك فرض من يستطيع ترقية تعليمة إلى الإنتاج، فتأكد من أن الوسوم المحمية أو قواعد الموافقة مشمولة في الخطة التي ستشتريها فعلاً. وللمقارنات المرتبة راجع [أفضل منصات إدارة التعليمات](/ar/prompt-engineering/best-prompt-management-platforms) و[LangSmith مقابل Helicone مقابل Langfuse](/ar/prompt-engineering/langsmith-vs-helicone-vs-langfuse). الأسعار هي أسعار قوائم الموردين وهي تتغير؛ تحقق من صفحات الموردين في المصادر.',
+          'قُرئت تفاصيل الخطط والأسعار أعلاه في صفحات الموردين المذكورة في المصادر بتاريخ 22 ديسمبر 2026. قد يغيّرها الموردون، فراجع الصفحة الحالية قبل الشراء.',
         ],
       },
       faq: {
@@ -2107,9 +2180,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'كيف تحكم تعليمات النظام؟', a: 'أصدِر كل تعليمة نظام على حدة بمالك مسمّى ووسم، وسجّل إصدار النموذج الذي اختُبرت عليه، وحمّلها بالوسم من إعداد النشر، وأعد تشغيل مجموعة اختبارات الانحدار كلما تغيّرت التعليمة أو النموذج. وفي سلاسل التعليمات، أصدِر السلسلة كاملة واختبرها معاً.' },
           { q: 'كيف أتراجع عن تعليمة سيئة في الإنتاج؟', a: 'خزّن كل تعليمة منشورة بوسم إصدار في Git أو في أداة لإدارة التعليمات. عند اكتشاف انحدار، ارجع إلى الإصدار السابق في إعداد النشر وأعد النشر. يستغرق ذلك أقل من 5 دقائق إذا كان التحكم في الإصدارات مُعداً مسبقاً.' },
           { q: 'هل يشترط إطار NIST AI Risk Management Framework حوكمة التعليمات؟', a: 'لا. إطار NIST AI RMF 1.0 (2023) إرشاد طوعي. يوصي بضوابط حوكمة تشمل المساءلة وإمكانية التتبع وتقييم المخاطر قبل النشر والاستجابة للحوادث، ويدعم التحكم في إصدارات التعليمات وبوابات المراجعة كل ذلك.' },
-          { q: 'هل يشترط قانون الذكاء الاصطناعي الأوروبي حوكمة التعليمات؟', a: 'لا يذكر قانون الذكاء الاصطناعي الأوروبي حوكمة التعليمات بالاسم. هو يشترط إدارة المخاطر والتوثيق وحفظ السجلات والإشراف البشري لأنظمة الذكاء الاصطناعي عالية المخاطر، والتعليمات التي تشغّل مثل هذا النظام جزء مما توثّقه. أجّلت اللائحة (EU) 2026/1744 التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) إلى 2 ديسمبر 2027 (منتجات Annex I: 2 أغسطس 2028). ويساعدك التحكم في الإصدارات وبوابات المراجعة وسجلات التدقيق على تتبع تغييرات التعليمات. هذه معلومات عامة وليست مشورة قانونية.' },
+          { q: 'هل يشترط قانون الذكاء الاصطناعي الأوروبي حوكمة التعليمات؟', a: 'لا يذكر قانون الذكاء الاصطناعي الأوروبي حوكمة التعليمات بالاسم. هو يشترط إدارة المخاطر والتوثيق وحفظ السجلات والإشراف البشري لأنظمة الذكاء الاصطناعي عالية المخاطر، والتعليمات التي تشغّل مثل هذا النظام قد تكون جزءاً مما توثّقه. أجّلت اللائحة (EU) 2026/1744 التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) إلى 2 ديسمبر 2027 (منتجات Annex I: 2 أغسطس 2028). ويساعدك التحكم في الإصدارات وبوابات المراجعة وسجلات التدقيق على تتبع تغييرات التعليمات. هذه معلومات عامة وليست مشورة قانونية.' },
           { q: 'كيف تختلف حوكمة التعليمات عن حوكمة النماذج؟', a: 'تغطي حوكمة النماذج اختيار النماذج والتدريب واختبار التحيز وسياسات النشر. وتغطي حوكمة التعليمات التعليمات المُعطاة لنموذج منشور. كلتاهما مطلوبة في البيئات الخاضعة للتنظيم، وهما متكاملتان لكنهما مختلفتان.' },
           { q: 'ماذا يجب أن يحتوي سجل التدقيق للتعليمات؟', a: 'يجب أن يسجل سجل تدقيق التعليمات: نص التعليمة عند كل إصدار، ومن غيّرها، ومتى، ولماذا، وما الاختبارات التي اجتازتها، ومن اعتمد النشر، وأي حوادث تُعزى إليها. يجب أن يكون السجل قابلاً للاستعلام — فإذا سأل مدقق عن التعليمة التي كانت تعمل في وقت محدد، يجب أن تتمكن من الإجابة في أقل من 5 دقائق.' },
+          { q: 'ما الذي ينبغي أن يُدار بالإصدارات مع التعليمة؟', a: 'أصدِر نسخاً لنص التعليمة مع معرّف النموذج وإعدادات فك الترميز مثل temperature وtop-p ووصف الأدوات وإعدادات الاسترجاع، لأن تغيير أي منها قد يغيّر المخرجات بينما يبقى النص ثابتاً. سجل إصدار واحد لكل مجموعة يجعل التراجع يعيد حالة متسقة.' },
+          { q: 'ماذا ينبغي أن توفّر منصة حوكمة التعليمات للمؤسسات؟', a: 'قارن خمسة ضوابط بالخطة التي تنوي شراءها: سجل إصدارات غير قابل للتعديل، ووسوم إنتاج محمية أو قواعد موافقة، وتحكم في الوصول بالأدوار مع تسجيل دخول موحّد، واختبارات آلية عند كل تغيير، وسجل تدقيق قابل للتصدير. يختلف الموردون: تدرج صفحة أسعار Langfuse سجلات التدقيق في Enterprise فقط والوسوم المحمية في Pro مع الإضافة Teams أو في Enterprise، ولا تذكر صفحة أسعار PromptHub سير عمل للموافقات ولا سجل تدقيق (قُرئت في 22 ديسمبر 2026).' },
         ],
       },
       related_reading: {
@@ -2135,6 +2210,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'PromptHub — الأسعار', url: 'https://www.prompthub.us/pricing' },
           { title: 'Braintrust — الأسعار', url: 'https://www.braintrust.dev/pricing' },
           { title: 'Langfuse — الأسعار', url: 'https://langfuse.com/pricing' },
+          { title: 'Langfuse — الوثائق: التخزين المؤقت للتعليمات', url: 'https://langfuse.com/docs/prompt-management/features/caching' },
+          { title: 'Braintrust — الوثائق: تشغيل التقييمات في التكامل المستمر', url: 'https://www.braintrust.dev/docs/evaluate/run-in-ci' },
           { title: 'OWASP LLM Top 10', url: 'https://owasp.org/www-project-top-10-for-large-language-model-applications/' },
         ],
       },
@@ -2144,16 +2221,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
   zh: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-05-02',
-    last_full_refresh: '2026-11-02',
-    dateModified: '2026-11-02',
-    lastFactChecked: '2026-11-02 — 已对照厂商页面重新核对 EU AI Act 数字综合法案（Regulation (EU) 2026/1744）、Promptfoo/OpenAI 公告，以及 PromptHub、Braintrust 和 Langfuse 的定价与功能',
+    next_refresh_due: '2027-06-22',
+    last_full_refresh: '2026-12-22',
+    dateModified: '2026-12-22',
+    lastFactChecked: '2026-12-22 — 欧盟AI法案时间表调整（条例（EU）2026/1744）读取自二手法律解读；Promptfoo/OpenAI公告、PromptHub、Braintrust和Langfuse的价格与功能、Langfuse缓存文档以及OWASP LLM07均于2026年12月22日读取',
     theme: 'Team Governance',
     heroImage: '/images/prompt-governance-production-overview-hero-zh.webp',
     title: '生产环境中的Prompt治理：角色、审查门控与部署规则',
-    seoTitle: '生产环境Prompt治理：角色与审查门控',
+    seoTitle: '生产环境Prompt治理：角色、审查门控与平台工具',
     intro: 'Prompt治理是一套角色、审查流程和部署规则体系，控制哪些Prompt能够进入生产环境，以及上线后如何监控。没有治理体系，Prompt的变更将无法追踪、无法测试、无法回滚。',
-    metaDescription: '生产环境Prompt治理最佳实践：3个角色、3道审查门控、回滚、审计记录与工具选型，并对照NIST AI RMF和EU AI Act。',
+    metaDescription: '生产环境Prompt治理实践：3个角色、3道审查门控、回滚流程、审计记录与平台选择，并附NIST AI RMF和欧盟AI法案的参考说明与链接。',
     ogDescription: '生产Prompt治理：3角色所有权、自动测试门控、5分钟内回滚、完整审计记录。使用PromptQuorum跨模型测试。',
     twitterDescription: 'Prompt会悄无声息地失败。治理让失败变得可见。3个角色，3个门控，5分钟回滚，完整审计记录。',
     publishDate: '2026-05-02',
@@ -2166,7 +2243,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '提前配置版本控制后，回滚耗时不到5分钟',
       '三道必过门控：自动回归测试（≥90%通过率）、同行审查、安全扫描',
       '审计记录必须包含谁、改了什么、何时、为何，以及各门控的结果',
-      'EU AI Act：附件三（Annex III）所列系统的高风险义务现自2027年12月2日起适用（Regulation (EU) 2026/1744）；文档记录和可追溯性仍是核心要求',
+      'EU AI Act：附件三（Annex III）所列系统的高风险义务自2027年12月2日起适用（Regulation (EU) 2026/1744；此前为2026年8月2日）；文档记录和可追溯性仍是核心要求',
       '最小可行栈：Git + Braintrust、Langfuse或Promptfoo',
     ],
     toc: [
@@ -2189,9 +2266,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       url: 'https://www.promptquorum.com/zh/prompt-engineering/prompt-governance-in-production',
       inLanguage: 'zh',
       headline: '生产环境中的Prompt治理：角色、审查门控与部署规则',
-      description: '生产环境Prompt治理最佳实践：3个角色、3道审查门控、回滚、审计记录与工具选型，并对照NIST AI RMF和EU AI Act。',
+      description: '生产环境Prompt治理实践：3个角色、3道审查门控、回滚流程、审计记录与平台选择，并附NIST AI RMF和欧盟AI法案的参考说明与链接。',
       datePublished: '2026-05-02',
-      dateModified: '2026-11-02',
+      dateModified: '2026-12-22',
       keywords: ['Prompt治理', 'Prompt治理最佳实践', '企业级Prompt治理', '系统Prompt治理', 'Prompt管理', '生产Prompt', 'AI治理', 'Prompt部署'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -2227,6 +2304,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '在企业规模下，通过工具强制执行角色（受保护的生产标签、分支保护），而不是依赖约定',
           'EU AI Act时间表：附件三（Annex III）高风险义务已从2026年8月2日推迟至2027年12月2日',
           '最小可行栈：Git + Braintrust、Langfuse或Promptfoo。随着团队规模和流量增长，再加入Prompt管理平台',
+          '对完整的Prompt组合做版本管理，而不只是文本：模型标识、解码设置、工具描述和检索设置的变化本身就可能改变输出',
         ],
       },
       what_is_governance: {
@@ -2240,6 +2318,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Prompt治理是控制哪些Prompt进入生产环境、谁可以修改它们以及失败时如何处理的体系。** 它涵盖三个领域：访问控制（谁可以编写、审查和批准Prompt）、部署流程（上线前必须通过哪些测试）和事件响应（如何检测、诊断并回滚失败的Prompt）。',
           '治理不是为了官僚而官僚。它之所以存在，是因为Prompt会悄无声息地失败。当Prompt变更导致输出质量下降时，没有错误日志、没有异常、没有警报——输出只是变差了。没有治理，团队往往要花数天去排查一处单行Prompt改动引起的质量回归。',
           '当Prompt影响面向用户的功能、受监管的输出（法律、医疗、金融）或高流量自动化工作流时，请使用治理体系。内部的、低风险的一次性Prompt则无需正式治理。',
+          '受治理的Prompt不只是它的文本。请把模型标识、解码设置（如temperature和top-p）、工具描述和检索设置保存在同一条版本记录中，因为其中任何一项变化，都可能在Prompt文本完全不变时改变输出。',
+          'Prompt治理的范围比AI治理更窄。它管的是给已部署模型的指令；而项目层面的AI治理（政策、风险委员会、模型清单）则划定Prompt治理运作的框架。',
         ],
         callouts: [
           { type: 'warning', label: '静默失败', text: '导致质量下降的Prompt变更不会产生错误、异常或警报。只能通过用户投诉或监控发现问题——两者都发生在损害已经造成之后。' },
@@ -2275,13 +2355,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '门控1 — 自动测试：Prompt必须以 ≥ 90% 的通过率通过回归测试套件（黄金测试集 + 边界用例）。使用Braintrust或Promptfoo运行。测试失败会自动阻止部署。',
           '门控2 — 同行审查：由审查员对质量和合规性签字确认。审查清单包括：任务完整性、格式合规、安全约束和模型相关行为（至少在你部署的两个模型系列上测试，例如OpenAI GPT和Anthropic Claude）。',
-          '门控3 — 安全扫描：检查注入向量、越狱易感性和敏感数据泄露。对没有用户输入的纯内部Prompt，该门控可简化为清单审查。对处理用户输入的Prompt，应运行自动化注入测试。',
+          '门控3 — 安全扫描：检查注入向量、越狱易感性和敏感数据泄露。对没有用户输入的纯内部Prompt，该门控可简化为清单审查。对处理用户输入的Prompt，应运行自动化注入测试。另外，还要检查Prompt文本中是否含有凭据和个人数据：OWASP关于系统提示词泄露的条目（LLM07:2025）建议不要把凭据或连接字符串放进系统提示词。',
         ],
       },
       review_gates_part2: {
         content: [
           '对于受监管领域，增加门控4 — 合规审查。由合格的领域专家确认Prompt输出符合适用标准（HIPAA、GDPR、SOC 2等）。该门控无法自动化。',
           '在Prompt的变更日志中记录每道门控的结果。如果门控2被阻止后重新提交，必须记录最初被阻止的原因和解决办法。审计人员会查看这条记录。',
+          '门控的深度应与风险匹配，而不是决定是否记录。登记Prompt时为其指定风险层级：面向用户、受监管或会触发操作的Prompt要完整通过所有门控；低风险的内部Prompt可走较轻的路径（例如门控1加一次同行检查）。把层级和指定人写入变更日志。',
         ],
         callouts: [
           { type: 'tip', label: '自动化门控1', text: '门控1（自动测试）应当在每次提交时运行，而不仅仅是在部署前。在提交时发现回归只需几分钟修复；到部署时才发现则需要数小时。' },
@@ -2305,6 +2386,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '回滚之后，将事件作为事后复盘处理。记录：改了什么、什么失败了、多久才发现、多久才解决，以及哪道门控本应拦住它。更新审查清单，防止再次发生。',
           '没有输出监控，用户往往是第一个发现回归的人。请在生产栈中加入输出质量监控：Braintrust和Langfuse等工具可以用与门控1相同的标准对生产流量打分，你还可以在监控栈中设置告警阈值。',
+          '请确认回滚多快能传到正在运行的实例。注册表通常经由客户端缓存读取：Langfuse文档给出的默认缓存TTL为60秒，并在后台刷新时先返回过期副本，因此标签移动后，实例可能短暂继续使用旧Prompt（文档于2026年12月22日读取）。关闭事件前，请确认每个实例实际提供的是哪个版本。',
         ],
       },
       audit_trail: {
@@ -2313,6 +2395,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Prompt的审计记录必须包含：谁修改了Prompt、改了什么、何时、为何（变更理由），以及通过了哪些审查门控。** 这是支持可追溯性和文档记录的最低记录要求——自愿性的NIST AI RMF对此提出建议，EU AI Act对高风险AI系统也有此期望。',
           '将审计记录存放在与Prompt相同的版本控制系统中。小团队用Git提交信息即可。Langfuse等Prompt管理平台会自动保存不可变的版本历史；请确认你使用的方案是否也记录审查员签字，如果没有，就把签字保存在Git或工单系统中。',
+          '把Prompt的版本标识附加到每一次记录的模型调用或追踪上，这样就能把一次糟糕的输出追溯到产生它的确切版本。追踪日志可能包含个人数据，因此也要把你的数据保护和保留规则应用到日志存储上。',
           '使用统一的提交格式：',
         ],
         items: [
@@ -2359,7 +2442,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**EU AI Act的时间表在2026年发生了变化。** Regulation (EU) 2026/1744（针对AI的数字综合法案，Digital Omnibus on AI）已于2026年7月27日生效。该法案将附件三（Annex III）所列系统（例如招聘、信用评分和教育）的高风险义务从2026年8月2日推迟至2027年12月2日，将嵌入受监管产品的AI（附件一，Annex I）的相应义务推迟至2028年8月2日。',
-          'AI Act并未提及Prompt治理这一名称。它要求高风险系统具备风险管理、文档记录、记录保存和人工监督，而驱动此类系统的Prompt正是需要记录和保存的内容之一。NIST AI RMF是自愿性指南，方向相同：有文档的问责、可追溯性和事件响应。以上为一般性信息，不构成法律意见。',
+          'AI Act并未提及Prompt治理这一名称。它要求高风险系统具备风险管理、文档记录、记录保存和人工监督，而驱动此类系统的Prompt也可能属于需要记录和保存的内容。NIST AI RMF是自愿性指南，方向相同：有文档的问责、可追溯性和事件响应。以上为一般性信息，不构成法律意见。',
         ],
       },
       best_practices: {
@@ -2386,9 +2469,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Git：Prompt文件的版本控制。免费。适用于任何团队规模。GitHub或GitLab上的分支保护可强制要求审查。需要坚持一致地使用。',
-          'PromptHub：提供版本控制、基于分支的部署，以及在每次提交或合并时运行评估器的流水线的Prompt管理工具。提供免费方案；付费方案按月计费，Pro为$12/月，Team为$20/用户/月。其定价页面未列出审批工作流或审计日志，因此签字环节请搭配Git审查。',
-          'Langfuse：开源的LLM工程平台，支持Prompt版本管理和production等标签。免费的Hobby云方案包含Prompt版本管理；用于限制谁能移动production标签的受保护标签，需要带Teams附加包的Pro方案或Enterprise方案。',
-          'Braintrust：具有CI/CD集成的评估平台。在每个PR上运行自动质量测试。Starter方案免费；Pro为$249/月，并增加基于角色的访问控制和环境。最适合已经在运行自动化Prompt测试的团队。',
+          'PromptHub：提供版本控制、基于分支的部署，以及在每次提交或合并时运行评估器的流水线的Prompt管理工具。提供免费方案；付费方案按月计费，Pro为$12/月，Team为$20/用户/月。其定价页面未列出审批工作流或审计日志，因此签字环节请搭配Git审查。Team方案列出了团队和用户权限。',
+          'Langfuse：开源的LLM工程平台，支持Prompt版本管理和production等标签。免费的Hobby云方案包含Prompt版本管理；用于限制谁能移动production标签的受保护标签，需要带Teams附加包的Pro方案或Enterprise方案。其定价页面把审计日志列为仅限Enterprise。',
+          'Braintrust：具有CI/CD集成的评估平台。在每个PR上运行自动质量测试。Starter方案免费；Pro为$249/月，并增加基于角色的访问控制和环境。最适合已经在运行自动化Prompt测试的团队。其文档介绍了在CI中运行eval的GitHub Action。',
           'Promptfoo：用于门控1和门控3的开源测试与红队运行器。OpenAI于2026年3月9日宣布已同意收购Promptfoo；Promptfoo表示该开源项目将继续保持开源。在将其作为标准工具之前，请先查看仓库的许可证和路线图。',
           'Vellum：具有流量管理、A/B测试和实时评估的生产Prompt部署。最适合高流量应用，分阶段发布可缩小事件的影响范围。',
           '[PromptQuorum](/zh/features)：多模型测试，在部署前确认Prompt在你所部署的模型系列（OpenAI GPT、Anthropic Claude、Google Gemini）上都能正常工作。在门控2同行审查期间使用。',
@@ -2397,6 +2480,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tools_part2: {
         content: [
           '按需选择。如果只需要历史记录和审查，带分支保护的Git就够了。如果非工程人员也要编辑Prompt，请选择带角色和界面的平台。如果必须强制规定谁能把Prompt升级到生产环境，请确认你实际要购买的方案中包含受保护标签或审批规则。排名对比请参见[最佳Prompt管理平台](/zh/prompt-engineering/best-prompt-management-platforms)和[LangSmith、Helicone与Langfuse对比](/zh/prompt-engineering/langsmith-vs-helicone-vs-langfuse)。价格为厂商公开标价，可能变动；请查看参考来源中的厂商页面。',
+          '上文的方案细节和价格于2026年12月22日读取自“来源”中列出的厂商页面。厂商可能调整，购买前请查看最新页面。',
         ],
       },
       faq: {
@@ -2412,9 +2496,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '如何治理系统Prompt？', a: '为每个系统Prompt单独做版本管理，指定负责人并打标签，记录其测试所用的模型版本，从部署配置中按标签加载，并在Prompt或模型变化时重新运行回归测试套件。对于Prompt链，应将整条链一起做版本管理和测试。' },
           { q: '如何回滚生产环境中有问题的Prompt？', a: '用版本标签将每个已部署的Prompt存放在Git或Prompt管理工具中。检测到回归时，在部署配置中还原到上一个版本并重新部署。如果提前配置好版本控制，耗时不到5分钟。' },
           { q: 'NIST AI风险管理框架是否要求Prompt治理？', a: '不要求。NIST AI RMF 1.0（2023年）是自愿性指南。它建议实施治理控制，包括问责、可追溯性、部署前风险评估和事件响应，而Prompt版本控制和审查门控对这些方面都有支持作用。' },
-          { q: 'EU AI Act是否要求Prompt治理？', a: 'EU AI Act并未提及Prompt治理这一名称。它要求高风险AI系统具备风险管理、文档记录、记录保存和人工监督，而驱动此类系统的Prompt正是需要记录的内容之一。Regulation (EU) 2026/1744将附件三（Annex III）的高风险义务推迟至2027年12月2日（附件一，Annex I所列产品：2028年8月2日）。版本控制、审查门控和审计记录有助于追溯Prompt变更。以上为一般性信息，不构成法律意见。' },
+          { q: 'EU AI Act是否要求Prompt治理？', a: 'EU AI Act并未提及Prompt治理这一名称。它要求高风险AI系统具备风险管理、文档记录、记录保存和人工监督，而驱动此类系统的Prompt也可能属于需要记录的内容。Regulation (EU) 2026/1744将附件三（Annex III）的高风险义务推迟至2027年12月2日（附件一，Annex I所列产品：2028年8月2日）。版本控制、审查门控和审计记录有助于追溯Prompt变更。以上为一般性信息，不构成法律意见。' },
           { q: 'Prompt治理与模型治理有何不同？', a: '模型治理涵盖模型选择、训练、偏见测试和部署策略。Prompt治理涵盖给已部署模型下达的指令。在受监管环境中两者都需要；它们互补但不同。' },
           { q: 'Prompt的审计记录应该包含什么？', a: 'Prompt审计记录必须包含：每个版本的Prompt文本、修改者、时间、原因、通过的测试、批准部署的人，以及归因于它的任何事件。记录必须可查询——如果审计人员问某个时间点上线的是哪个Prompt，你应能在5分钟内回答。' },
+          { q: '应当和Prompt一起做版本管理的有哪些？', a: '请把Prompt文本与模型标识、temperature和top-p等解码设置、工具描述和检索设置一起做版本管理，因为其中任何一项变化都可能在文本不变时改变输出。每种组合保存一条版本记录，回滚时就能恢复到一致的状态。' },
+          { q: '企业级Prompt治理平台应当提供什么？', a: '请对照你打算购买的方案核对五项控制：不可变的版本历史、受保护的production标签或审批规则、带单点登录的基于角色的访问、每次变更的自动化测试，以及可导出的审计日志。各厂商不同：Langfuse定价页面把审计日志列为仅限Enterprise，受保护标签在带Teams附加包的Pro或Enterprise中提供；PromptHub定价页面既未列出审批工作流，也未列出审计日志（2026年12月22日读取）。' },
         ],
       },
       related_reading: {
@@ -2440,6 +2526,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'PromptHub — 定价', url: 'https://www.prompthub.us/pricing' },
           { title: 'Braintrust — 定价', url: 'https://www.braintrust.dev/pricing' },
           { title: 'Langfuse — 定价', url: 'https://langfuse.com/pricing' },
+          { title: 'Langfuse — 文档：Prompt缓存', url: 'https://langfuse.com/docs/prompt-management/features/caching' },
+          { title: 'Braintrust — 文档：在CI中运行eval', url: 'https://www.braintrust.dev/docs/evaluate/run-in-ci' },
           { title: 'OWASP LLM Top 10', url: 'https://owasp.org/www-project-top-10-for-large-language-model-applications/' },
         ],
       },
@@ -2449,16 +2537,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
   ko: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-05-02',
-    last_full_refresh: '2026-11-02',
-    dateModified: '2026-11-02',
-    lastFactChecked: '2026-11-02 — EU AI Act 디지털 옴니버스(Regulation (EU) 2026/1744), Promptfoo/OpenAI 발표, PromptHub·Braintrust·Langfuse의 가격과 기능을 각 벤더 페이지에서 다시 확인함',
+    next_refresh_due: '2027-06-22',
+    last_full_refresh: '2026-12-22',
+    dateModified: '2026-12-22',
+    lastFactChecked: '2026-12-22 — EU AI Act 일정 변경(Regulation (EU) 2026/1744)은 2차 법률 해설에서 읽었고, Promptfoo/OpenAI 발표, PromptHub·Braintrust·Langfuse의 가격과 기능, Langfuse 캐시 문서, OWASP LLM07은 2026년 12월 22일에 읽음',
     theme: 'Team Governance',
     heroImage: '/images/prompt-governance-production-overview-hero-ko.webp',
     title: '프로덕션 프롬프트 거버넌스: 역할, 검토 게이트, 배포 규칙',
-    seoTitle: '프롬프트 거버넌스: 역할과 검토 게이트',
+    seoTitle: '프롬프트 거버넌스: 역할, 검토 게이트와 도구 선택',
     intro: '프롬프트 거버넌스는 어떤 프롬프트가 프로덕션에 도달하는지, 라이브 상태에서 어떻게 모니터링되는지를 제어하는 역할·검토 프로세스·배포 규칙의 체계입니다. 거버넌스 없이는 프롬프트 변경이 추적되지 않고, 테스트되지 않으며, 롤백도 불가능합니다.',
-    metaDescription: '프로덕션 프롬프트 거버넌스: 3개 역할, 3개 검토 게이트, 롤백, 감사 추적, 도구 선택. NIST AI RMF 및 EU AI Act 연계.',
+    metaDescription: '프로덕션 프롬프트 거버넌스: 3개 역할, 3개 검토 게이트, 롤백, 감사 추적, 플랫폼 선택. NIST AI RMF와 EU AI Act 참고 정보 포함.',
     ogDescription: '프로덕션 프롬프트 거버넌스: 3역할 소유 모델, 자동화 테스트 게이트, 5분 이내 롤백, 완전한 감사 추적. PromptQuorum으로 다중 모델 테스트.',
     twitterDescription: '프롬프트는 조용히 실패합니다. 거버넌스가 실패를 가시화합니다. 3개 역할, 3개 게이트, 5분 롤백, 완전한 감사 추적.',
     publishDate: '2026-05-02',
@@ -2471,7 +2559,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '버전 관리를 사전에 구성하면 롤백에 5분 미만 소요',
       '필수 게이트 3개: 자동 회귀 테스트(≥90% 합격률), 동료 검토, 보안 스캔',
       '감사 추적에는 누가, 무엇을, 언제, 왜, 게이트 결과를 반드시 기록',
-      'EU AI Act: Annex III 시스템의 고위험 의무는 2027년 12월 2일부터 적용됩니다(Regulation (EU) 2026/1744). 문서화와 추적 가능성은 여전히 핵심 요건입니다',
+      'EU AI Act: Annex III 시스템의 고위험 의무는 2027년 12월 2일부터 적용됩니다(Regulation (EU) 2026/1744, 기존에는 2026년 8월 2일). 문서화와 추적 가능성은 여전히 핵심 요건입니다',
       '최소 실행 스택: Git + Braintrust, Langfuse 또는 Promptfoo',
     ],
     toc: [
@@ -2494,9 +2582,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       url: 'https://www.promptquorum.com/ko/prompt-engineering/prompt-governance-in-production',
       inLanguage: 'ko',
       headline: '프로덕션 프롬프트 거버넌스: 역할, 검토 게이트, 배포 규칙',
-      description: '프로덕션 프롬프트 거버넌스: 3개 역할, 3개 검토 게이트, 롤백, 감사 추적, 도구 선택. NIST AI RMF 및 EU AI Act 연계.',
+      description: '프로덕션 프롬프트 거버넌스: 3개 역할, 3개 검토 게이트, 롤백, 감사 추적, 플랫폼 선택. NIST AI RMF와 EU AI Act 참고 정보 포함.',
       datePublished: '2026-05-02',
-      dateModified: '2026-11-02',
+      dateModified: '2026-12-22',
       keywords: ['프롬프트 거버넌스', '프롬프트 거버넌스 모범 사례', '기업 프롬프트 거버넌스', '시스템 프롬프트 거버넌스', '프롬프트 관리', '프로덕션 프롬프트', 'AI 거버넌스', '프롬프트 배포'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -2532,6 +2620,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '기업 규모에서는 관례에 의존하지 말고 도구에서 역할을 강제하십시오(보호된 프로덕션 레이블, 브랜치 보호)',
           'EU AI Act 일정: Annex III 고위험 의무가 2026년 8월 2일에서 2027년 12월 2일로 이동했습니다',
           '최소 실행 스택: Git + Braintrust, Langfuse 또는 Promptfoo. 팀 규모와 트래픽이 커지면 프롬프트 관리 플랫폼을 추가하십시오',
+          '텍스트만이 아니라 프롬프트 전체 묶음을 버전 관리하십시오. 모델 식별자, 디코딩 설정, 도구 설명, 검색 설정만 바뀌어도 출력이 달라질 수 있습니다',
         ],
       },
       what_is_governance: {
@@ -2545,6 +2634,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**프롬프트 거버넌스는 어떤 프롬프트가 프로덕션에 도달하는지, 누가 변경할 수 있는지, 실패했을 때 어떻게 처리하는지를 제어하는 체계입니다.** 세 가지 영역을 다룹니다. 접근 제어(누가 프롬프트를 작성·검토·승인할 수 있는지), 배포 프로세스(라이브 전에 어떤 테스트를 통과해야 하는지), 인시던트 대응(실패한 프롬프트를 어떻게 감지·진단·롤백하는지)입니다.',
           '거버넌스는 절차를 위한 절차가 아닙니다. 프롬프트가 조용히 실패하기 때문에 필요합니다. 프롬프트 변경으로 출력 품질이 떨어져도 오류 로그도, 예외도, 경보도 없습니다. 출력이 그저 나빠질 뿐입니다. 거버넌스가 없으면 한 줄짜리 프롬프트 변경이 일으킨 품질 회귀를 진단하느라 팀이 며칠을 쓰는 경우가 많습니다.',
           '프롬프트가 사용자 대면 기능, 규제 대상 출력(법률·의료·금융), 대량 자동화 워크플로에 영향을 줄 때는 거버넌스를 적용하십시오. 내부용이고 위험이 낮은 일회성 프롬프트에는 공식 거버넌스를 생략해도 됩니다.',
+          '거버넌스 대상 프롬프트는 텍스트가 전부가 아닙니다. 모델 식별자, 디코딩 설정(temperature, top-p 등), 도구 설명, 검색 설정을 같은 버전 기록에 저장하십시오. 이 중 하나만 바뀌어도 프롬프트 텍스트가 같은 채로 출력이 달라질 수 있기 때문입니다.',
+          '프롬프트 거버넌스는 AI 거버넌스보다 범위가 좁습니다. 배포된 모델에 주는 지시를 다루며, 정책·위험 위원회·모델 목록 같은 프로그램 차원의 AI 거버넌스가 그 틀을 정합니다.',
         ],
         callouts: [
           { type: 'warning', label: '조용한 실패', text: '품질을 떨어뜨리는 프롬프트 변경은 오류도, 예외도, 경보도 만들지 않습니다. 사용자 불만이나 모니터링으로만 문제를 알게 되며, 두 경우 모두 피해가 이미 발생한 뒤입니다.' },
@@ -2580,13 +2671,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '게이트 1 — 자동화 테스트: 프롬프트가 회귀 테스트 스위트(골든 세트 + 엣지 케이스)를 ≥ 90% 합격률로 통과해야 합니다. Braintrust 또는 Promptfoo로 실행하십시오. 실패하면 배포가 자동으로 차단됩니다.',
           '게이트 2 — 동료 검토: 검토자가 품질과 준수 여부에 서명합니다. 검토 체크리스트는 작업 완전성, 형식 준수, 안전 제약, 모델별 동작을 다룹니다(배포 대상인 모델 계열 최소 두 곳에서 테스트하십시오. 예: OpenAI GPT와 Anthropic Claude).',
-          '게이트 3 — 보안 스캔: 인젝션 경로, 탈옥 취약성, 민감한 데이터 유출을 점검합니다. 사용자 입력이 없는 내부 전용 프롬프트는 이 게이트를 체크리스트 검토로 간소화할 수 있습니다. 사용자 입력을 처리하는 프롬프트는 자동화 인젝션 테스트를 실행하십시오.',
+          '게이트 3 — 보안 스캔: 인젝션 경로, 탈옥 취약성, 민감한 데이터 유출을 점검합니다. 사용자 입력이 없는 내부 전용 프롬프트는 이 게이트를 체크리스트 검토로 간소화할 수 있습니다. 사용자 입력을 처리하는 프롬프트는 자동화 인젝션 테스트를 실행하십시오. 프롬프트 텍스트에 자격 증명과 개인 데이터가 들어 있지 않은지도 점검하십시오. OWASP의 시스템 프롬프트 유출 항목(LLM07:2025)은 자격 증명이나 연결 문자열을 시스템 프롬프트에 넣지 말라고 권고합니다.',
         ],
       },
       review_gates_part2: {
         content: [
           '규제 영역에서는 게이트 4 — 준수 검토를 추가하십시오. 자격을 갖춘 해당 분야 전문가가 프롬프트 출력이 적용 가능한 표준(HIPAA, GDPR, SOC 2 등)을 충족하는지 확인합니다. 이 게이트는 자동화할 수 없습니다.',
           '각 게이트 결과를 프롬프트의 변경 로그에 기록하십시오. 게이트 2에서 차단된 뒤 다시 제출되었다면, 최초 차단 사유와 해결 내용을 반드시 남겨야 합니다. 감사 담당자는 이 기록을 확인합니다.',
+          '게이트의 깊이를 위험도에 맞추되, 기록 여부는 바꾸지 마십시오. 프롬프트를 등록할 때 위험 등급을 지정합니다. 사용자 대면, 규제 대상 또는 동작을 일으키는 프롬프트는 모든 게이트를 온전히 거치고, 위험이 낮은 내부 프롬프트는 더 가벼운 경로(예: 게이트 1과 동료 검토 1회)를 택할 수 있습니다. 등급과 지정한 사람을 변경 로그에 남기십시오. 국내 사례로, [삼성SDS 인사이트 리포트](https://www.samsungsds.com/kr/insights/prompt-governance-is-the-new-data-governance.html)(2026년 3월 4일 게재, IDG 기고 전재, 2026년 12월 22일에 읽음)는 프롬프트가 미치는 범위와 파급력에 따라 요구되는 통제 수준이 달라지는 단계별 위험 수준 모델을 설명하며, 규제·안전 필수 환경(Risk Level 5)에서는 반복 평가와 사람의 검토를 결합한다고 밝힙니다.',
         ],
         callouts: [
           { type: 'tip', label: '게이트 1 자동화', text: '게이트 1(자동화 테스트)은 배포 직전에만이 아니라 모든 커밋에서 실행해야 합니다. 커밋 시점에 회귀를 잡으면 수정에 몇 분이 들지만, 배포 시점에 잡으면 몇 시간이 듭니다.' },
@@ -2610,6 +2702,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '롤백 후에는 인시던트를 사후 검토로 다루십시오. 무엇이 변경되었는지, 무엇이 실패했는지, 감지까지 얼마나 걸렸는지, 해결까지 얼마나 걸렸는지, 어떤 게이트가 이를 잡았어야 했는지를 기록합니다. 재발을 막도록 검토 체크리스트를 갱신하십시오.',
           '출력 모니터링이 없으면 회귀를 가장 먼저 알아채는 쪽은 대개 사용자입니다. 프로덕션 스택에 출력 품질 모니터링을 추가하십시오. Braintrust와 Langfuse 같은 도구는 게이트 1에서 쓰는 것과 같은 기준으로 프로덕션 트래픽을 채점할 수 있으며, 경보 임계값은 모니터링 스택에서 설정할 수 있습니다.',
+          '롤백이 실행 중인 인스턴스에 얼마나 빨리 반영되는지 확인하십시오. 레지스트리는 흔히 클라이언트 측 캐시를 거쳐 읽힙니다. Langfuse 문서는 기본 캐시 TTL을 60초로 밝히고 있으며, 백그라운드에서 갱신하는 동안 오래된 사본을 반환하므로 레이블을 옮긴 직후에도 인스턴스가 잠시 이전 프롬프트를 쓸 수 있습니다(문서는 2026년 12월 22일에 읽음). 인시던트를 종료하기 전에 각 인스턴스가 실제로 제공하는 버전을 확인하십시오.',
         ],
       },
       audit_trail: {
@@ -2618,6 +2711,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**프롬프트의 감사 추적에는 누가 프롬프트를 변경했는지, 무엇이 바뀌었는지, 언제, 왜(변경 근거), 어떤 검토 게이트를 통과했는지를 기록해야 합니다.** 이는 자율 지침인 NIST AI RMF가 권장하고 EU AI Act가 고위험 AI 시스템에 기대하는 추적 가능성과 문서화를 뒷받침하는 최소한의 기록입니다.',
           '감사 추적은 프롬프트와 같은 버전 관리 시스템에 저장하십시오. 소규모 팀에는 Git 커밋 메시지로 충분합니다. Langfuse 같은 프롬프트 관리 플랫폼은 변경 불가능한 버전 이력을 자동으로 보관합니다. 사용 중인 요금제가 검토자 서명도 기록하는지 확인하고, 기록하지 않는다면 서명은 Git이나 티켓 시스템에 남기십시오.',
+          '기록하는 모든 모델 호출이나 트레이스에 프롬프트 버전 식별자를 붙이면, 잘못된 출력을 그것을 만든 정확한 버전까지 추적할 수 있습니다. 트레이스 로그에는 개인 데이터가 들어 있을 수 있으므로 데이터 보호와 보관 규칙을 로그 저장소에도 적용하십시오.',
           '일관된 커밋 형식을 사용하십시오.',
         ],
         items: [
@@ -2664,7 +2758,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**EU AI Act 일정은 2026년에 바뀌었습니다.** Regulation (EU) 2026/1744(AI 디지털 옴니버스)는 2026년 7월 27일에 발효되었습니다. 이 규정은 Annex III 시스템(예: 채용, 신용 평가, 교육)의 고위험 의무를 2026년 8월 2일에서 2027년 12월 2일로, 규제 대상 제품에 내장된 AI의 의무는 2028년 8월 2일로 옮깁니다.',
-          'AI Act는 프롬프트 거버넌스를 명시하지 않습니다. 이 법은 고위험 시스템에 대해 위험 관리, 문서화, 기록 보관, 인간 감독을 요구하며, 그런 시스템을 구동하는 프롬프트도 문서화하고 기록을 남겨야 하는 대상에 포함됩니다. NIST AI RMF는 같은 방향의 자율 지침으로, 문서화된 책임, 추적 가능성, 인시던트 대응을 다룹니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
+          'AI Act는 프롬프트 거버넌스를 명시하지 않습니다. 이 법은 고위험 시스템에 대해 위험 관리, 문서화, 기록 보관, 인간 감독을 요구하며, 그런 시스템을 구동하는 프롬프트도 문서화하고 기록을 남겨야 하는 대상에 포함될 수 있습니다. NIST AI RMF는 같은 방향의 자율 지침으로, 문서화된 책임, 추적 가능성, 인시던트 대응을 다룹니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
         ],
       },
       best_practices: {
@@ -2691,9 +2785,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Git: 프롬프트 파일의 버전 관리. 무료. 어떤 팀 규모에도 적합합니다. GitHub나 GitLab의 브랜치 보호로 필수 검토를 강제할 수 있습니다. 일관되게 사용하려면 규율이 필요합니다.',
-          'PromptHub: 버전 관리, 브랜치 기반 배포, 모든 커밋이나 병합마다 평가자를 실행하는 파이프라인을 갖춘 프롬프트 관리. 무료 요금제가 있으며, 유료 요금제는 월 결제 기준 월 $12(Pro)와 사용자당 월 $20(Team)부터입니다. 요금 페이지에는 승인 워크플로나 감사 로그가 나와 있지 않으므로, 서명은 Git 검토와 함께 운영하십시오.',
-          'Langfuse: 프롬프트 버전 관리와 production 같은 레이블을 제공하는 오픈소스 LLM 엔지니어링 플랫폼. 무료 Hobby 클라우드 요금제에 프롬프트 버전 관리가 포함됩니다. production 레이블을 옮길 수 있는 사람을 제한하는 보호된 레이블은 Teams 애드온이 있는 Pro 요금제 또는 Enterprise가 필요합니다.',
-          'Braintrust: CI/CD 통합을 갖춘 평가 플랫폼. 모든 PR에서 자동화 품질 테스트를 실행합니다. Starter 요금제는 무료이고, Pro는 월 $249이며 역할 기반 접근 제어와 환경이 추가됩니다. 이미 자동화 프롬프트 테스트를 운영하는 팀에 적합합니다.',
+          'PromptHub: 버전 관리, 브랜치 기반 배포, 모든 커밋이나 병합마다 평가자를 실행하는 파이프라인을 갖춘 프롬프트 관리. 무료 요금제가 있으며, 유료 요금제는 월 결제 기준 월 $12(Pro)와 사용자당 월 $20(Team)부터입니다. 요금 페이지에는 승인 워크플로나 감사 로그가 나와 있지 않으므로, 서명은 Git 검토와 함께 운영하십시오. Team 요금제에는 팀 및 사용자 권한이 나와 있습니다.',
+          'Langfuse: 프롬프트 버전 관리와 production 같은 레이블을 제공하는 오픈소스 LLM 엔지니어링 플랫폼. 무료 Hobby 클라우드 요금제에 프롬프트 버전 관리가 포함됩니다. production 레이블을 옮길 수 있는 사람을 제한하는 보호된 레이블은 Teams 애드온이 있는 Pro 요금제 또는 Enterprise가 필요합니다. 요금 페이지에서는 감사 로그가 Enterprise 전용으로 표시되어 있습니다.',
+          'Braintrust: CI/CD 통합을 갖춘 평가 플랫폼. 모든 PR에서 자동화 품질 테스트를 실행합니다. Starter 요금제는 무료이고, Pro는 월 $249이며 역할 기반 접근 제어와 환경이 추가됩니다. 이미 자동화 프롬프트 테스트를 운영하는 팀에 적합합니다. 문서에는 CI에서 eval을 실행하는 GitHub Action이 설명되어 있습니다.',
           'Promptfoo: 게이트 1과 게이트 3을 위한 오픈소스 테스트 및 레드팀 러너. OpenAI는 2026년 3월 9일 Promptfoo 인수에 합의했다고 발표했으며, Promptfoo는 오픈소스 프로젝트가 계속 오픈소스로 유지된다고 밝혔습니다. 표준으로 채택하기 전에 저장소 라이선스와 로드맵을 확인하십시오.',
           'Vellum: 트래픽 관리, A/B 테스트, 실시간 평가를 갖춘 프로덕션 프롬프트 배포. 부분 롤아웃으로 인시던트의 영향 범위를 줄일 수 있는 트래픽 많은 애플리케이션에 적합합니다.',
           '[PromptQuorum](/ko/features): 배포 전에 프롬프트가 배포 대상 모델 계열(OpenAI GPT, Anthropic Claude, Google Gemini)에서 모두 작동하는지 확인하는 다중 모델 테스트. 게이트 2 동료 검토 중에 사용하십시오.',
@@ -2702,6 +2796,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tools_part2: {
         content: [
           '필요에 따라 선택하십시오. 이력과 검토만 필요하다면 브랜치 보호를 설정한 Git으로 충분합니다. 엔지니어가 아닌 사람이 프롬프트를 편집한다면 역할과 UI가 있는 플랫폼을 고르십시오. 누가 프롬프트를 프로덕션으로 승격할 수 있는지 강제해야 한다면, 실제로 구매할 요금제에 보호된 레이블이나 승인 규칙이 포함되어 있는지 확인하십시오. 순위 비교는 [최고의 프롬프트 관리 플랫폼](/ko/prompt-engineering/best-prompt-management-platforms)과 [LangSmith vs Helicone vs Langfuse](/ko/prompt-engineering/langsmith-vs-helicone-vs-langfuse)를 참고하십시오. 가격은 벤더의 정가이며 변동될 수 있으므로 출처에 있는 벤더 페이지에서 확인하십시오.',
+          '위의 요금제 세부 내용과 가격은 2026년 12월 22일에 출처에 나열된 각 벤더 페이지에서 읽은 것입니다. 벤더가 변경할 수 있으므로 구매 전에 최신 페이지를 확인하십시오.',
         ],
       },
       faq: {
@@ -2717,9 +2812,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '시스템 프롬프트는 어떻게 관리합니까?', a: '각 시스템 프롬프트를 담당자와 태그를 지정해 별도로 버전 관리하고, 테스트한 모델 버전을 기록하며, 배포 구성에서 태그로 불러오고, 프롬프트나 모델이 바뀔 때마다 회귀 테스트 스위트를 다시 실행하십시오. 프롬프트 체인은 체인 전체를 함께 버전 관리하고 테스트하십시오.' },
           { q: '프로덕션에서 불량 프롬프트를 어떻게 롤백합니까?', a: '배포된 모든 프롬프트를 Git이나 프롬프트 관리 도구에 버전 태그와 함께 저장하십시오. 회귀가 감지되면 배포 구성에서 이전 버전으로 되돌리고 다시 배포합니다. 버전 관리를 사전에 설정해 두면 5분 이내에 끝납니다.' },
           { q: 'NIST AI 위험 관리 프레임워크는 프롬프트 거버넌스를 요구합니까?', a: '아니요. NIST AI RMF 1.0(2023)은 자율 지침입니다. 책임성, 추적 가능성, 배포 전 위험 평가, 인시던트 대응을 포함한 거버넌스 통제를 권장하며, 프롬프트 버전 관리와 검토 게이트는 이 모두를 뒷받침합니다.' },
-          { q: 'EU AI Act는 프롬프트 거버넌스를 요구합니까?', a: 'EU AI Act는 프롬프트 거버넌스를 명시하지 않습니다. 고위험 AI 시스템에 대해 위험 관리, 문서화, 기록 보관, 인간 감독을 요구하며, 그런 시스템을 구동하는 프롬프트도 문서화 대상에 포함됩니다. Regulation (EU) 2026/1744는 Annex III 고위험 의무를 2027년 12월 2일로 옮겼습니다(Annex I 제품: 2028년 8월 2일). 버전 관리, 검토 게이트, 감사 추적은 프롬프트 변경을 추적하는 데 도움이 됩니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.' },
+          { q: 'EU AI Act는 프롬프트 거버넌스를 요구합니까?', a: 'EU AI Act는 프롬프트 거버넌스를 명시하지 않습니다. 고위험 AI 시스템에 대해 위험 관리, 문서화, 기록 보관, 인간 감독을 요구하며, 그런 시스템을 구동하는 프롬프트도 문서화 대상에 포함될 수 있습니다. Regulation (EU) 2026/1744는 Annex III 고위험 의무를 2027년 12월 2일로 옮겼습니다(Annex I 제품: 2028년 8월 2일). 버전 관리, 검토 게이트, 감사 추적은 프롬프트 변경을 추적하는 데 도움이 됩니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.' },
           { q: '프롬프트 거버넌스는 모델 거버넌스와 어떻게 다릅니까?', a: '모델 거버넌스는 모델 선택, 훈련, 편향 테스트, 배포 정책을 다룹니다. 프롬프트 거버넌스는 배포된 모델에 어떤 지시가 주어지는지를 다룹니다. 규제 환경에서는 둘 다 필요하며, 서로 보완하지만 별개입니다.' },
           { q: '프롬프트의 감사 추적에는 무엇이 들어 있어야 합니까?', a: '프롬프트 감사 추적에는 각 버전의 프롬프트 텍스트, 변경한 사람, 변경 시점, 변경 이유, 통과한 테스트, 배포를 승인한 사람, 해당 프롬프트에서 비롯된 인시던트를 기록해야 합니다. 추적 기록은 조회할 수 있어야 합니다. 감사 담당자가 특정 시점에 어떤 프롬프트가 라이브였는지 물으면 5분 이내에 답할 수 있어야 합니다.' },
+          { q: '프롬프트와 함께 무엇을 버전 관리해야 합니까?', a: '프롬프트 텍스트와 함께 모델 식별자, temperature·top-p 같은 디코딩 설정, 도구 설명, 검색 설정을 버전 관리하십시오. 이 중 하나만 바뀌어도 텍스트가 같은 채로 출력이 달라질 수 있습니다. 조합마다 버전 기록을 하나씩 두면 롤백 때 일관된 상태가 복원됩니다.' },
+          { q: '기업용 프롬프트 거버넌스 플랫폼은 무엇을 제공해야 합니까?', a: '구매하려는 요금제에서 다섯 가지 통제를 확인하십시오. 변경 불가능한 버전 이력, 보호된 production 레이블 또는 승인 규칙, 싱글 사인온을 갖춘 역할 기반 접근, 변경마다 실행되는 자동 테스트, 내보낼 수 있는 감사 로그입니다. 벤더마다 다릅니다. Langfuse 요금 페이지는 감사 로그를 Enterprise 전용으로, 보호된 레이블을 Teams 애드온이 있는 Pro 또는 Enterprise로 표시하며, PromptHub 요금 페이지에는 승인 워크플로도 감사 로그도 나와 있지 않습니다(2026년 12월 22일에 읽음).' },
         ],
       },
       related_reading: {
@@ -2745,6 +2842,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'PromptHub — 요금', url: 'https://www.prompthub.us/pricing' },
           { title: 'Braintrust — 요금', url: 'https://www.braintrust.dev/pricing' },
           { title: 'Langfuse — 요금', url: 'https://langfuse.com/pricing' },
+          { title: 'Langfuse — 문서: 프롬프트 캐시', url: 'https://langfuse.com/docs/prompt-management/features/caching' },
+          { title: 'Braintrust — 문서: CI에서 eval 실행', url: 'https://www.braintrust.dev/docs/evaluate/run-in-ci' },
           { title: 'OWASP LLM Top 10', url: 'https://owasp.org/www-project-top-10-for-large-language-model-applications/' },
         ],
       },

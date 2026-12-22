@@ -83,7 +83,7 @@ export const ASK_HANS_BANNER_GROUPS: Readonly<Record<string, AskHansBannerEntry>
   '/power-local-llm/enclave-ai-review': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'C', wave: 2 },
   '/prompt-bites/ollama-vs-lm-studio': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'D', wave: 2 },
   '/prompt-engineering/tree-of-thought-and-react': { top: true, variant: 'A', wave: 2 },
-  '/prompt-bites/local-ai-trend-2027-small-language-models': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'B', wave: 2 },
+  '/prompt-bites/local-ai-trend-small-language-models': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'B', wave: 2 },
   '/prompt-engineering/prompt-documentation-templates': { top: true, variant: 'C', wave: 2 },
   '/prompt-engineering/prompt-engineering-vs-fine-tuning': { top: true, variant: 'D', wave: 2 },
   '/power-local-llm/msty-go-review': { top: true, mid40: true, mid70: true, panel: 'right', variant: 'A', wave: 2 },
