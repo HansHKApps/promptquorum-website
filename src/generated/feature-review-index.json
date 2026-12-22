@@ -2159,6 +2159,46 @@
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
   },
+  "docmost": {
+    "cluster": "power-local-llm",
+    "urlSlug": "docmost-review",
+    "url": "/power-local-llm/docmost-review"
+  },
+  "pygpt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pygpt-review",
+    "url": "/power-local-llm/pygpt-review"
+  },
+  "qownnotes": {
+    "cluster": "power-local-llm",
+    "urlSlug": "qownnotes-review",
+    "url": "/power-local-llm/qownnotes-review"
+  },
+  "kelivo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kelivo-review",
+    "url": "/power-local-llm/kelivo-review"
+  },
+  "applio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "applio-review",
+    "url": "/power-local-llm/applio-review"
+  },
+  "chainner": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chainner-review",
+    "url": "/power-local-llm/chainner-review"
+  },
+  "5ire": {
+    "cluster": "power-local-llm",
+    "urlSlug": "5ire-review",
+    "url": "/power-local-llm/5ire-review"
+  },
+  "short-video-factory": {
+    "cluster": "power-local-llm",
+    "urlSlug": "short-video-factory-review",
+    "url": "/power-local-llm/short-video-factory-review"
+  },
   "kangaroo": {
     "cluster": "power-local-llm",
     "urlSlug": "kangaroo-review",

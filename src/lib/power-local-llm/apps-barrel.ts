@@ -200,6 +200,14 @@ import { app as app_airunner } from './apps/airunner'
 import { app as app_orcah_studio } from './apps/orcah-studio'
 import { app as app_affine } from './apps/affine'
 import { app as app_grist } from './apps/grist'
+import { app as app_docmost } from './apps/docmost'
+import { app as app_pygpt } from './apps/pygpt'
+import { app as app_qownnotes } from './apps/qownnotes'
+import { app as app_kelivo } from './apps/kelivo'
+import { app as app_applio } from './apps/applio'
+import { app as app_chainner } from './apps/chainner'
+import { app as app_5ire } from './apps/5ire'
+import { app as app_short_video_factory } from './apps/short-video-factory'
 import { app as app_kangaroo } from './apps/kangaroo'
 import { app as app_codepilot } from './apps/codepilot'
 import { app as app_row_bot } from './apps/row-bot'
@@ -940,6 +948,14 @@ export const localAiApps: ToolRecord[] = [
   app_orcah_studio,
   app_affine,
   app_grist,
+  app_docmost,
+  app_pygpt,
+  app_qownnotes,
+  app_kelivo,
+  app_applio,
+  app_chainner,
+  app_5ire,
+  app_short_video_factory,
   app_kangaroo,
   app_codepilot,
   app_row_bot,

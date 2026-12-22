@@ -10,10 +10,42 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
+        "url": "/power-local-llm/best-local-llm-apps-android-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "codepilot-review",
         "title": "CodePilot Review: Multi-Model AI Agent Desktop Client",
         "url": "/power-local-llm/codepilot-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "docmost-review",
+        "title": "Docmost Review: Self-Hosted Team Wiki with Paid AI Features and an MCP Server",
+        "url": "/power-local-llm/docmost-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       },
@@ -48,41 +80,9 @@
         "url": "/power-local-llm/orcah-studio-review",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "row-bot-review",
-        "title": "Row-Bot Review: Local-First AI Assistant",
-        "url": "/power-local-llm/row-bot-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "self-hosted-ai-starter-kit-review",
-        "title": "Self-Hosted AI Starter Kit Review: n8n + Ollama + Qdrant in One Compose File",
-        "url": "/power-local-llm/self-hosted-ai-starter-kit-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "snug-protocol-review",
-        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
-        "url": "/power-local-llm/snug-protocol-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "weaviate-review",
-        "title": "Weaviate Review: The Self-Hostable Vector Database for RAG",
-        "url": "/power-local-llm/weaviate-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
       }
     ],
-    "totalCount": 454,
+    "totalCount": 460,
     "capped": true
   },
   "llama.cpp": {
@@ -100,7 +100,23 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "ramen-review",
+        "title": "RAMen Review: Local llama.cpp Session Memory, Plans and Privacy",
+        "url": "/power-local-llm/ramen-review",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -116,14 +132,6 @@
         "slug": "soc2-iso27001-self-hosted-llm-compliance",
         "title": "SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments (2026)",
         "url": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
-        "dateModified": "2026-12-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
-        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
         "dateModified": "2026-12-20",
         "tier": "about"
       },
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/chaterminal-review",
         "dateModified": "2026-12-19",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-behind-firewall-offline-2026",
-        "title": "Local AI Behind a Firewall: Offline Setup Guide 2026",
-        "url": "/power-local-llm/local-ai-behind-firewall-offline-2026",
-        "dateModified": "2026-12-19",
-        "tier": "about"
       }
     ],
-    "totalCount": 227,
+    "totalCount": 228,
     "capped": true
   },
   "vLLM": {
@@ -182,18 +182,18 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "soc2-iso27001-self-hosted-llm-compliance",
-        "title": "SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments (2026)",
-        "url": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
-        "dateModified": "2026-12-20",
-        "tier": "about"
-      },
-      {
         "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "soc2-iso27001-self-hosted-llm-compliance",
+        "title": "SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments (2026)",
+        "url": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
         "dateModified": "2026-12-20",
         "tier": "about"
       },
@@ -340,7 +340,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 25,
+    "totalCount": 26,
     "capped": true
   },
   "TensorRT-LLM": {
@@ -444,7 +444,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -715,14 +715,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "skales-review",
-        "title": "Skales Review: AI Agent App With Your Own Key or Local Models",
-        "url": "/power-local-llm/skales-review",
-        "dateModified": "2026-12-19",
+        "slug": "ramen-review",
+        "title": "RAMen Review: Local llama.cpp Session Memory, Plans and Privacy",
+        "url": "/power-local-llm/ramen-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 20,
+    "totalCount": 21,
     "capped": true
   },
   "Llamafile": {
@@ -738,9 +738,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
@@ -876,11 +876,35 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "short-video-factory-review",
+        "title": "AI Short Video Factory Review: Open-Source Short Video Maker with Local or Cloud Script Models",
+        "url": "/power-local-llm/short-video-factory-review",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -909,25 +933,9 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
-        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
         "slug": "nextchat-review",
         "title": "NextChat Review 2026: Lightweight, One-Click-Deploy Chat UI",
         "url": "/local-llms/nextchat-review",
-        "dateModified": "2026-12-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
-        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
         "dateModified": "2026-12-20",
         "tier": "about"
       },
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "deepchat-review",
-        "title": "DeepChat Review: Desktop Client for Local and Cloud AI",
-        "url": "/power-local-llm/deepchat-review",
-        "dateModified": "2026-12-20",
-        "tier": "about"
       }
     ],
-    "totalCount": 221,
+    "totalCount": 222,
     "capped": true
   },
   "Atomic Chat": {
@@ -1376,6 +1376,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "kelivo-review",
+        "title": "Kelivo Review: Open-Source LLM Chat Client for iPhone, Android and Desktop",
+        "url": "/power-local-llm/kelivo-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "nextchat-review",
         "title": "NextChat Review 2026: Lightweight, One-Click-Deploy Chat UI",
@@ -1432,7 +1440,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "Backyard AI": {
@@ -2172,15 +2180,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "nextchat-review",
-        "title": "NextChat Review 2026: Lightweight, One-Click-Deploy Chat UI",
-        "url": "/local-llms/nextchat-review",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -2188,6 +2188,14 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "nextchat-review",
+        "title": "NextChat Review 2026: Lightweight, One-Click-Deploy Chat UI",
+        "url": "/local-llms/nextchat-review",
         "dateModified": "2026-12-20",
         "tier": "about"
       },
@@ -2314,7 +2322,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
@@ -2322,7 +2330,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
@@ -2514,9 +2522,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -2576,9 +2584,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -2630,9 +2638,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -2676,9 +2684,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -2758,9 +2766,9 @@
       {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -2789,6 +2797,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kelivo-review",
+        "title": "Kelivo Review: Open-Source LLM Chat Client for iPhone, Android and Desktop",
+        "url": "/power-local-llm/kelivo-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "msty-review",
         "title": "Msty Review: Local + Cloud Chat in One Desktop App",
         "url": "/power-local-llm/msty-review",
@@ -2812,7 +2828,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "Continue.dev": {
@@ -4132,7 +4148,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "Haystack": {
@@ -5470,7 +5486,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 39,
+    "totalCount": 40,
     "capped": true
   },
   "faster-whisper": {
@@ -5481,6 +5497,14 @@
         "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
         "url": "/power-local-llm/faster-whisper-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "sablate-review",
+        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
+        "url": "/power-local-llm/sablate-review",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -5513,14 +5537,6 @@
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "sablate-review",
-        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
-        "url": "/power-local-llm/sablate-review",
-        "dateModified": "2026-11-07",
         "tier": "about"
       },
       {
@@ -6148,7 +6164,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -6156,7 +6172,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -6234,7 +6250,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -6242,7 +6258,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -6366,7 +6382,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -6452,7 +6468,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -6538,7 +6554,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -6584,7 +6600,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -6646,7 +6662,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -7070,7 +7086,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -10830,7 +10846,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -10860,7 +10876,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -10962,10 +10978,34 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "appflowy-review",
         "title": "AppFlowy Review: Open-Source Notes and Projects Workspace with Optional Self-Hosting",
         "url": "/power-local-llm/appflowy-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
+        "url": "/power-local-llm/best-local-llm-apps-android-2026",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
@@ -10979,18 +11019,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "smart-second-brain-review",
-        "title": "Smart Second Brain Review: Free Obsidian Plugin With Search, Topic Graph and a Local or Cloud AI Agent",
-        "url": "/power-local-llm/smart-second-brain-review",
+        "slug": "kelivo-review",
+        "title": "Kelivo Review: Open-Source LLM Chat Client for iPhone, Android and Desktop",
+        "url": "/power-local-llm/kelivo-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
-        "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "slug": "smart-second-brain-review",
+        "title": "Smart Second Brain Review: Free Obsidian Plugin With Search, Topic Graph and a Local or Cloud AI Agent",
+        "url": "/power-local-llm/smart-second-brain-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
@@ -11000,33 +11040,9 @@
         "url": "/power-local-llm/notely-voice-review",
         "dateModified": "2026-12-21",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
-        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
-        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "deepchat-review",
-        "title": "DeepChat Review: Desktop Client for Local and Cloud AI",
-        "url": "/power-local-llm/deepchat-review",
-        "dateModified": "2026-12-20",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 41,
+    "totalCount": 42,
     "capped": true
   },
   "FluidVoice": {
@@ -11280,7 +11296,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -11318,7 +11334,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -11364,7 +11380,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -11372,7 +11388,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -11418,7 +11434,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -11558,9 +11574,9 @@
       {
         "cluster": "power-local-llm",
         "slug": "ramen-review",
-        "title": "RAMen Review: Local Session Memory for llama.cpp, With a Free Plan",
+        "title": "RAMen Review: Local llama.cpp Session Memory, Plans and Privacy",
         "url": "/power-local-llm/ramen-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -11980,7 +11996,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -11988,7 +12004,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -12316,7 +12332,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
@@ -12452,7 +12468,15 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "sablate-review",
+        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
+        "url": "/power-local-llm/sablate-review",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -12509,14 +12533,6 @@
         "title": "Local Coding LLM Without Internet: Fully Offline Dev Setup (2026)",
         "url": "/power-local-llm/local-coding-llm-without-internet",
         "dateModified": "2026-12-18",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-app-non-technical-users",
-        "title": "Best Local AI App for Non-Technical Users (2026)",
-        "url": "/power-local-llm/local-ai-app-non-technical-users",
-        "dateModified": "2026-12-16",
         "tier": "about"
       }
     ],
@@ -12661,6 +12677,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "sablate-review",
+        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
+        "url": "/power-local-llm/sablate-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "llm-radar-review",
         "title": "LLM Radar Review: See Which Local AI Apps Hold Your Mac’s Memory",
         "url": "/power-local-llm/llm-radar-review",
@@ -12673,14 +12697,6 @@
         "title": "Whispy Review: Private Audio Transcription for Mac and Windows",
         "url": "/power-local-llm/whispy-review",
         "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "sablate-review",
-        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
-        "url": "/power-local-llm/sablate-review",
-        "dateModified": "2026-11-07",
         "tier": "mentioned"
       }
     ],
@@ -12834,6 +12850,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "surfsense-review",
         "title": "SurfSense Review: Open-Source Desktop NotebookLM Alternative",
@@ -12875,6 +12899,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kelivo-review",
+        "title": "Kelivo Review: Open-Source LLM Chat Client for iPhone, Android and Desktop",
+        "url": "/power-local-llm/kelivo-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "zero1llm-review",
         "title": "Zero1LLM Review: Local Chat App with Web Search and Browser Control",
         "url": "/power-local-llm/zero1llm-review",
@@ -12888,25 +12920,9 @@
         "url": "/power-local-llm/gpt-researcher-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "localmind-review",
-        "title": "LocalMind Review: Free Chat App for On-Device and Self-Hosted Models",
-        "url": "/power-local-llm/localmind-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "msty-review",
-        "title": "Msty Review: Local + Cloud Chat in One Desktop App",
-        "url": "/power-local-llm/msty-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 17,
     "capped": true
   },
   "Linkwarden": {
@@ -12981,18 +12997,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-12-11",
+        "slug": "sablate-review",
+        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
+        "url": "/power-local-llm/sablate-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "sablate-review",
-        "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
-        "url": "/power-local-llm/sablate-review",
-        "dateModified": "2026-11-07",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -13742,7 +13758,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
@@ -15146,10 +15162,34 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
+        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "appflowy-review",
         "title": "AppFlowy Review: Open-Source Notes and Projects Workspace with Optional Self-Hosting",
         "url": "/power-local-llm/appflowy-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
+        "url": "/power-local-llm/best-local-llm-apps-android-2026",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
@@ -15192,33 +15232,9 @@
         "url": "/power-local-llm/note-companion-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "notegen-review",
-        "title": "NoteGen Review: Local-First Markdown Notes App with AI You Configure",
-        "url": "/power-local-llm/notegen-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "row-bot-review",
-        "title": "Row-Bot Review: Local-First AI Assistant",
-        "url": "/power-local-llm/row-bot-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "snug-protocol-review",
-        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
-        "url": "/power-local-llm/snug-protocol-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 322,
+    "totalCount": 324,
     "capped": true
   },
   "Qdrant": {
@@ -16890,7 +16906,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -16898,7 +16914,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -16944,7 +16960,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -17050,7 +17066,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -17238,7 +17254,7 @@
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -17580,7 +17596,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -17610,7 +17626,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -17716,18 +17732,18 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "soc2-iso27001-self-hosted-llm-compliance",
-        "title": "SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments (2026)",
-        "url": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
-        "dateModified": "2026-12-20",
-        "tier": "about"
-      },
-      {
         "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "soc2-iso27001-self-hosted-llm-compliance",
+        "title": "SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments (2026)",
+        "url": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
         "dateModified": "2026-12-20",
         "tier": "about"
       },
@@ -18318,6 +18334,182 @@
         "slug": "grist-review",
         "title": "Grist Review: Open-Source Relational Spreadsheet",
         "url": "/power-local-llm/grist-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Docmost": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "docmost-review",
+        "title": "Docmost Review: Self-Hosted Team Wiki with Paid AI Features and an MCP Server",
+        "url": "/power-local-llm/docmost-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "PyGPT": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pygpt-review",
+        "title": "PyGPT Review: Open-Source Desktop AI Assistant for Windows, Linux and macOS",
+        "url": "/power-local-llm/pygpt-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "QOwnNotes": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "qownnotes-review",
+        "title": "QOwnNotes Review: Free Markdown Notepad with Opt-In AI and a Built-In MCP Server",
+        "url": "/power-local-llm/qownnotes-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Kelivo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kelivo-review",
+        "title": "Kelivo Review: Open-Source LLM Chat Client for iPhone, Android and Desktop",
+        "url": "/power-local-llm/kelivo-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
+        "url": "/power-local-llm/best-local-llm-apps-android-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "aqbot-review",
+        "title": "AQBot Review: Desktop AI Client With Agents and a Local API Gateway",
+        "url": "/power-local-llm/aqbot-review",
+        "dateModified": "2026-11-18",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 5,
+    "capped": false
+  },
+  "Applio": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "applio-review",
+        "title": "Applio Review: Free Open-Source Voice Conversion Suite for Your Own Machine",
+        "url": "/power-local-llm/applio-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "chaiNNer": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "chainner-review",
+        "title": "chaiNNer Review: Free Node-Based Image Editor for Local AI Upscaling",
+        "url": "/power-local-llm/chainner-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "5ire": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "5ire-review",
+        "title": "5ire Review: Desktop AI Assistant and MCP Client With a Local Knowledge Base",
+        "url": "/power-local-llm/5ire-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "AI Short Video Factory": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "short-video-factory-review",
+        "title": "AI Short Video Factory Review: Open-Source Short Video Maker with Local or Cloud Script Models",
+        "url": "/power-local-llm/short-video-factory-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
@@ -18982,7 +19174,7 @@
         "slug": "sablate-review",
         "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
         "url": "/power-local-llm/sablate-review",
-        "dateModified": "2026-11-07",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
