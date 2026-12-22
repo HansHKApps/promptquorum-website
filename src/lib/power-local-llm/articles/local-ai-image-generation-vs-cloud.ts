@@ -307,7 +307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Can I generate AI images on 8GB of VRAM?',
-            a: 'Yes — comfortably. FLUX.1 schnell, SD 3.5, SDXL, and quantized Qwen-Image all run on 8GB. Images are far lighter than video; this is the biggest difference from our video comparison.',
+            a: 'Yes — comfortably. FLUX.1 schnell, SD 3.5, SDXL, and quantized Qwen-Image all run on 8GB. Images are far lighter than video; this is the biggest difference from PromptQuorum\'s video comparison.',
           },
           {
             q: 'Which local image model is truly free for commercial use?',
