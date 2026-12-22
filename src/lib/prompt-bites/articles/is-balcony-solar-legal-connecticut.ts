@@ -92,12 +92,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'Check EcoFlow STREAM Ultra price on Amazon',
+            label: 'Check EcoFlow STREAM Ultra on Amazon',
           },
         ],
         content: [
           '<strong>The Act requires UL or equivalent-lab certification and UL 1741 and does not name UL 3700; whether a kit built from separately certified parts meets that wording is disputed in press coverage.</strong> CT Mirror (October 22, 2026) quoted a nonprofit seller saying component-level certification covers most kits on sale, and a UL Solutions executive saying that a system assembled from certified components is not automatically certified. pv magazine USA reported on December 17, 2026 that Hoymiles says one of its plug-in kits earned the first UL 3700 listing at the system level, issued by CSA Group and limited to named models and components. PromptQuorum has not seen that certificate and has not verified any product certification.',
-          'EcoFlow\'s US product page (read on December 22, 2026) lists the STREAM Ultra at USD 1,499 (regular price USD 1,599) with several bundles shown as sold out, and says the product may currently be installed as plug-in solar in Utah, Maryland, Connecticut and Colorado. That is the vendor\'s own statement; PromptQuorum has not checked the product against the Act\'s conditions.',
+          'EcoFlow\'s US product page (read on December 22, 2026) lists the STREAM Ultra at USD 1,499 (regular price USD 1,599) with several bundles shown as sold out, and says the product may currently be installed as plug-in solar in Utah, Maryland, Connecticut and Colorado. That is the vendor\'s own statement; PromptQuorum has not checked the product against the Act\'s conditions. The same page also states in a footnote that, because of restrictions under Utah\'s H.B. 340, sales and plug-and-play installation of the product are limited to Utah, and that buyers are solely responsible for complying with applicable laws.',
           'Savings depend on how much output you use at home. The EIA Electric Power Monthly (Table 5.6.A) lists an average Connecticut residential price of 25.26 cents per kWh for October 2026 (preliminary), so each 100 kWh used at home displaces about $25 of purchases at that average price. Under the Act\'s consumer warning, excess output may be billed as usage rather than credited.',
           '<strong>Ready to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow vs. Anker vs. Zendure ecosystem comparison</a> — plain product links, not a claim that any kit is certified or compliant in Connecticut.',
         ],
@@ -105,8 +105,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'What Is Still Unsettled for Connecticut Plug-In Solar?',
         content: [
-          '<strong>When PromptQuorum searched on December 22, 2026, it found no updated Connecticut building or fire code for plug-in devices and no 2027-session bill to amend Section 9.</strong> CT Mirror reported on October 22, 2026 that the state Department of Administrative Services gave no timeline for code changes, that installing a new outlet or altering a circuit needs a permit and inspection, and that enforcement sits with building inspectors and fire marshals in each town. A fire marshals\' association representative told CT Mirror that local officials cannot check these devices without a specific code, and Senator Norm Needleman, an author of the bill, said he would consider tightening the wording of the law.',
-          'According to the same report, an Eversource spokeswoman said the utility wants only approved equipment, with safety protections built in, connected to its grid. No Eversource or United Illuminating page about plug-in devices turned up in PromptQuorum\'s search. Whether a given setup is lawful depends on the device, the outlet, the building and the town, so confirm with your utility and local building official before installing.',
+          '<strong>CT Mirror reported on October 22, 2026 that Connecticut\'s state building and fire code updates were stalled after lawmakers rejected proposed revisions in April, and that the state Department of Administrative Services (DAS) gave no timeline for code changes.</strong> The same report says installing a new outlet or altering a circuit needs a permit and inspection, and that enforcement sits with building inspectors and fire marshals in each town. A representative of the Connecticut Fire Marshals Association told CT Mirror that without new state codes local officials have no way to ensure these devices meet safety standards, and said: "Until a code is passed, it\'s not legal in Connecticut." Senator Norm Needleman, an author of the bill, said he is open to "refining" the law to add clarity. The Connecticut General Assembly\'s website (read on December 22, 2026) lists the 2027 regular session as convening on January 6, 2027.',
+          'The same report says an Eversource spokeswoman said that only approved devices with safety features built in should be connected to the electric grid, and that certification testing is under way. Whether a given setup is lawful depends on the device, the outlet, the building and the town, so confirm with your utility and local building official before installing. This page does not assess whether any device or installation is electrically safe; DAS told CT Mirror: "We can\'t give a blanket assurance that every device or installation is safe or code-compliant."',
         ],
       },
       faq: {
@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Do I have to tell my utility about a plug-in solar device in Connecticut?',
-            a: 'The Act says the utility may not require approval, fees or extra equipment for a qualifying device and sets no notification requirement. The device must still carry the consumer warning about excess generation. If in doubt, ask your utility.',
+            a: 'Section 9 says the utility may not require approval, fees or extra equipment for a qualifying device, and it contains no notification requirement. The device must still carry the consumer warning about excess generation. If in doubt, ask your utility.',
           },
           {
             q: 'Can my HOA or landlord in Connecticut ban balcony solar?',
@@ -135,7 +135,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Why is Connecticut\'s plug-in solar rule part of a bigger bill?',
-            a: 'Public Act 26-127, titled "An Act Concerning Renewable Power Generation", also directs the utility regulator to develop successor solar programs, orders a study of solar leasing and sales protections and sets up an agrivoltaics program; Section 9 is its plug-in section.',
+            a: 'Public Act 26-127, titled "An Act Concerning Renewable Power Generation", also directs the utility regulator to establish successor solar programs, sets up a Connecticut Green Bank pilot incentive program for home energy storage and orders a feasibility study of an incentive program for agrivoltaics; Section 9 is its plug-in section.',
           },
         ],
       },
@@ -222,7 +222,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { Feld: 'Abschnitt in Kraft', 'Connecticut PA 26-127': '1. Oktober 2026 (Abschnitt 9)' },
           { Feld: 'Leistungsgrenze', 'Connecticut PA 26-127': '1.200 W, normale 120-V-Steckdose' },
           { Feld: 'Geräte pro Zähler', 'Connecticut PA 26-127': 'Eines' },
-          { Feld: 'Genehmigung oder Gebühr', 'Connecticut PA 26-127': 'Versorger darf nichts verlangen' },
+          { Feld: 'Genehmigung oder Gebühr', 'Connecticut PA 26-127': 'Versorger darf beides nicht verlangen' },
           { Feld: 'Zertifizierung', 'Connecticut PA 26-127': 'UL oder gleichwertiges Labor; UL 1741' },
           { Feld: 'Vorschriften', 'Connecticut PA 26-127': 'Bau-, Brandschutz-, örtliche Regeln gelten' },
           { Feld: 'Überschüssiger Strom', 'Connecticut PA 26-127': 'Hinweis: kann als Verbrauch gelten' },
@@ -238,12 +238,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'EcoFlow STREAM Ultra Preis bei Amazon prüfen',
+            label: 'EcoFlow STREAM Ultra bei Amazon ansehen',
           },
         ],
         content: [
           '<strong>Das Gesetz verlangt eine Zertifizierung durch UL oder ein gleichwertiges Labor sowie UL 1741 und nennt UL 3700 nicht; ob ein Set aus einzeln zertifizierten Teilen diesen Wortlaut erfüllt, ist in der Presse umstritten.</strong> CT Mirror (22. Oktober 2026) zitierte einen gemeinnützigen Anbieter, nach dessen Darstellung die Zertifizierung einzelner Komponenten die meisten angebotenen Sets abdeckt, sowie einen Manager von UL Solutions, der sagte, ein aus zertifizierten Komponenten zusammengesetztes System sei nicht automatisch zertifiziert. pv magazine USA berichtete am 17. Dezember 2026, Hoymiles habe nach eigenen Angaben die erste Zertifizierung eines Steckersolar-Sets auf Systemebene nach UL 3700 erhalten, ausgestellt von CSA Group und beschränkt auf aufgeführte Modelle und Komponenten. PromptQuorum hat dieses Zertifikat nicht gesehen und keine Produktzertifizierung überprüft.',
-          'Die US-Produktseite von EcoFlow (gelesen am 22. Dezember 2026) führt das STREAM Ultra mit 1.499 US-Dollar (regulärer Preis 1.599 US-Dollar), mehrere Bundles sind als ausverkauft markiert, und nennt die Installation als Steckersolar-Gerät derzeit in Utah, Maryland, Connecticut und Colorado zulässig. Das ist die Aussage des Herstellers; PromptQuorum hat das Produkt nicht an den Bedingungen des Gesetzes geprüft. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
+          'Die US-Produktseite von EcoFlow (gelesen am 22. Dezember 2026) führt das STREAM Ultra mit 1.499 US-Dollar (regulärer Preis 1.599 US-Dollar), mehrere Bundles sind als ausverkauft markiert, und nennt die Installation als Steckersolar-Gerät derzeit in Utah, Maryland, Connecticut und Colorado zulässig. Das ist die Aussage des Herstellers; PromptQuorum hat das Produkt nicht an den Bedingungen des Gesetzes geprüft. Dieselbe Seite nennt in einer Fußnote außerdem, das Produkt sei wegen Beschränkungen aus Utahs H.B. 340 nur in Utah zum Verkauf und zur Plug-and-play-Installation verfügbar, und Käufer seien allein für die Einhaltung der geltenden Gesetze verantwortlich. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
           'Die Ersparnis hängt davon ab, wie viel Ertrag Sie zu Hause selbst nutzen. Der Electric Power Monthly der EIA (Tabelle 5.6.A) nennt für Oktober 2026 einen durchschnittlichen Haushaltspreis in Connecticut von 25,26 Cent pro kWh (vorläufig); je 100 kWh, die Sie zu Hause verbrauchen, ersetzen damit zu diesem Durchschnittspreis etwa 25 US-Dollar Strombezug. Nach dem Verbraucherhinweis des Gesetzes kann überschüssiger Ertrag als Verbrauch berechnet statt vergütet werden.',
           '<strong>Bereit, Hardware zu vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">Vergleich EcoFlow vs. Anker vs. Zendure</a> an – reine Produktlinks, keine Aussage, dass ein Set in Connecticut zertifiziert oder konform ist.',
         ],
@@ -251,8 +251,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Was ist bei Steckersolar in Connecticut noch ungeklärt?',
         content: [
-          '<strong>Bei der Suche von PromptQuorum am 22. Dezember 2026 fanden sich weder eine aktualisierte Bau- oder Brandschutzvorschrift in Connecticut für Steckersolar-Geräte noch ein Gesetzentwurf der Sitzung 2027 zur Änderung von Abschnitt 9.</strong> CT Mirror berichtete am 22. Oktober 2026, die Landesbehörde Department of Administrative Services habe keinen Zeitplan für Änderungen der Vorschriften genannt, für eine neue Steckdose oder die Änderung eines Stromkreises seien Genehmigung und Abnahme nötig, und örtliche Baubeamte und Brandschutzprüfer setzten die Vorschriften durch. Ein Vertreter des Verbands der Brandschutzprüfer sagte CT Mirror, ohne eine eigene Vorschrift könnten örtliche Behörden diese Geräte nicht prüfen, und Senator Norm Needleman, einer der Autoren des Gesetzes, sagte, er sei offen dafür, das Gesetz zu präzisieren.',
-          'Laut demselben Bericht sagte eine Sprecherin von Eversource, nur zugelassene Geräte mit eingebauten Sicherheitsfunktionen sollten an das Netz angeschlossen werden. Eine Seite von Eversource oder United Illuminating zu Steckersolar-Geräten fand PromptQuorum bei der Suche nicht. Ob ein bestimmter Aufbau rechtmäßig ist, hängt vom Gerät, der Steckdose, dem Gebäude und der Gemeinde ab; klären Sie das vor der Installation mit Ihrem Versorger und der örtlichen Baubehörde.',
+          '<strong>CT Mirror berichtete am 22. Oktober 2026, dass die Aktualisierung der Bau- und Brandschutzvorschriften Connecticuts stockt, nachdem die Abgeordneten im April vorgeschlagene Änderungen abgelehnt hatten, und dass das Department of Administrative Services (DAS) des Bundesstaats keinen Zeitplan für Änderungen der Vorschriften nannte.</strong> Laut demselben Bericht sind für eine neue Steckdose oder die Änderung eines Stromkreises Genehmigung und Abnahme nötig, und die Durchsetzung liegt bei den Bauaufsichtsbeamten und Brandschutzprüfern der jeweiligen Gemeinde. Ein Vertreter der Connecticut Fire Marshals Association sagte CT Mirror, ohne neue staatliche Vorschriften könnten örtliche Behörden nicht sicherstellen, dass diese Geräte Sicherheitsstandards erfüllen, und sagte: „Until a code is passed, it\'s not legal in Connecticut“ (sinngemäß: Solange keine Vorschrift verabschiedet ist, sei es in Connecticut nicht legal). Senator Norm Needleman, einer der Autoren des Gesetzes, sagte, er sei offen dafür, das Gesetz zu „präzisieren“. Die Website der Connecticut General Assembly (gelesen am 22. Dezember 2026) nennt als Beginn der ordentlichen Sitzung 2027 den 6. Januar 2027.',
+          'Laut demselben Bericht sagte eine Sprecherin von Eversource, nur zugelassene Geräte mit eingebauten Sicherheitsfunktionen sollten an das Stromnetz angeschlossen werden, und die Zertifizierungsprüfungen liefen. Ob ein bestimmter Aufbau rechtmäßig ist, hängt vom Gerät, der Steckdose, dem Gebäude und der Gemeinde ab; klären Sie das vor der Installation mit Ihrem Versorger und der örtlichen Baubehörde. Diese Seite beurteilt nicht, ob ein Gerät oder eine Installation elektrisch sicher ist; das DAS sagte CT Mirror, es könne nicht pauschal zusichern, dass jedes Gerät und jede Installation sicher oder vorschriftskonform sei.',
         ],
       },
       faq: {
@@ -269,7 +269,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Muss ich ein Steckersolar-Gerät in Connecticut meinem Versorger melden?',
-            a: 'Laut Gesetz darf der Versorger für ein qualifizierendes Gerät keine Genehmigung, Gebühren oder Zusatzgeräte verlangen, und eine Meldepflicht sieht der Text nicht vor. Das Gerät muss aber den Verbraucherhinweis zu überschüssigem Strom tragen. Fragen Sie im Zweifel Ihren Versorger.',
+            a: 'Nach Abschnitt 9 darf der Versorger für ein qualifizierendes Gerät keine Genehmigung, Gebühren oder Zusatzgeräte verlangen, und er enthält keine Meldepflicht. Das Gerät muss aber den Verbraucherhinweis zu überschüssigem Strom tragen. Fragen Sie im Zweifel Ihren Versorger.',
           },
           {
             q: 'Kann meine HOA oder mein Vermieter in Connecticut Balkonsolar verbieten?',
@@ -281,7 +281,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Warum ist Connecticuts Steckersolar-Regel Teil eines größeren Gesetzes?',
-            a: 'Der Public Act 26-127 mit dem Titel „An Act Concerning Renewable Power Generation“ weist außerdem die Regulierungsbehörde an, Nachfolgeprogramme für Solarförderung zu entwickeln, ordnet eine Studie zum Schutz bei Solar-Leasing und -Verkauf an und richtet ein Agrivoltaik-Programm ein; Abschnitt 9 ist der Steckersolar-Teil.',
+            a: 'Der Public Act 26-127 mit dem Titel „An Act Concerning Renewable Power Generation“ weist außerdem die Regulierungsbehörde an, Nachfolgeprogramme für Solarförderung zu entwickeln, richtet ein Pilotförderprogramm der Connecticut Green Bank für Heimspeicher ein und ordnet eine Machbarkeitsstudie zu einem Förderprogramm für Agrivoltaik an; Abschnitt 9 ist der Steckersolar-Teil.',
           },
         ],
       },
@@ -384,12 +384,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: "Vérifier le prix de l'EcoFlow STREAM Ultra sur Amazon",
+            label: 'Voir l\'EcoFlow STREAM Ultra sur Amazon',
           },
         ],
         content: [
           '<strong>La loi exige une certification par UL ou un laboratoire équivalent ainsi que UL 1741 et ne cite pas UL 3700 ; la presse est partagée sur la question de savoir si un kit composé de pièces certifiées séparément satisfait à ce texte.</strong> CT Mirror (22 octobre 2026) a cité un vendeur à but non lucratif selon lequel la certification au niveau des composants couvre la plupart des kits en vente, et un dirigeant d\'UL Solutions selon lequel un système assemblé à partir de composants certifiés n\'est pas automatiquement certifié. pv magazine USA a rapporté le 17 décembre 2026 que Hoymiles affirme avoir obtenu la première certification UL 3700 au niveau du système pour un kit enfichable, délivrée par CSA Group et limitée à des modèles et composants listés. PromptQuorum n\'a pas vu ce certificat et n\'a vérifié aucune certification de produit.',
-          'La page produit américaine d\'EcoFlow (lue le 22 décembre 2026) affiche le STREAM Ultra à 1 499 dollars US (prix normal 1 599 dollars US), plusieurs lots étant indiqués comme épuisés, et indique que l\'installation enfichable du produit est actuellement autorisée dans l\'Utah, le Maryland, le Connecticut et le Colorado. C\'est la déclaration du fabricant ; PromptQuorum n\'a pas vérifié le produit au regard des conditions de la loi. Prix en dollars US ; les prix en France peuvent varier.',
+          'La page produit américaine d\'EcoFlow (lue le 22 décembre 2026) affiche le STREAM Ultra à 1 499 dollars US (prix normal 1 599 dollars US), plusieurs lots étant indiqués comme épuisés, et indique que l\'installation enfichable du produit est actuellement autorisée dans l\'Utah, le Maryland, le Connecticut et le Colorado. C\'est la déclaration du fabricant ; PromptQuorum n\'a pas vérifié le produit au regard des conditions de la loi. La même page indique aussi, dans une note de bas de page, qu\'en raison des restrictions de la loi H.B. 340 de l\'Utah, le produit n\'est disponible à la vente et à l\'installation plug-and-play que dans l\'Utah, et que les acheteurs sont seuls responsables du respect des lois applicables. Prix en dollars US ; les prix en France peuvent varier.',
           'Les économies dépendent de la part de la production que vous consommez chez vous. L\'Electric Power Monthly de l\'EIA (tableau 5.6.A) indique un prix résidentiel moyen de 25,26 cents par kWh dans le Connecticut en octobre 2026 (provisoire) ; chaque tranche de 100 kWh consommée chez vous remplace donc environ 25 dollars US d\'achats d\'électricité à ce prix moyen. Selon l\'avertissement imposé par la loi, l\'excédent peut être facturé comme consommation plutôt que crédité.',
           '<strong>Prêt à comparer le matériel ?</strong> Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">meilleurs choix de batteries domestiques US pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparaison EcoFlow vs. Anker vs. Zendure</a> — de simples liens produits, sans affirmer qu\'un kit soit certifié ou conforme au Connecticut.',
         ],
@@ -397,8 +397,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Que reste-t-il d\'incertain pour le solaire enfichable au Connecticut ?',
         content: [
-          '<strong>Lors de sa recherche du 22 décembre 2026, PromptQuorum n\'a trouvé ni code du bâtiment ou de sécurité incendie mis à jour pour les appareils enfichables au Connecticut, ni projet de loi de la session 2027 modifiant la section 9.</strong> CT Mirror a rapporté le 22 octobre 2026 que le Department of Administrative Services de l\'État n\'avait donné aucun calendrier de modification des codes, que la pose d\'une nouvelle prise ou la modification d\'un circuit exige un permis et une inspection, et que les responsables locaux du bâtiment et les pompiers font appliquer les codes. Un représentant de l\'association des responsables de la sécurité incendie a déclaré à CT Mirror que, sans code spécifique, les autorités locales ne peuvent pas contrôler ces appareils, et le sénateur Norm Needleman, l\'un des auteurs du texte, s\'est dit ouvert à une clarification de la loi.',
-          'Selon le même article, une porte-parole d\'Eversource a déclaré que seuls des appareils approuvés dotés de dispositifs de sécurité intégrés devraient être raccordés au réseau. PromptQuorum n\'a trouvé lors de sa recherche aucune page d\'Eversource ou de United Illuminating sur les appareils enfichables. La licéité d\'une installation donnée dépend de l\'appareil, de la prise, du bâtiment et de la commune ; renseignez-vous auprès de votre fournisseur d\'électricité et du service local du bâtiment avant d\'installer.',
+          '<strong>CT Mirror a rapporté le 22 octobre 2026 que la mise à jour des codes du bâtiment et de sécurité incendie du Connecticut était bloquée depuis que les élus avaient rejeté en avril des révisions proposées, et que le Department of Administrative Services (DAS) de l\'État n\'avait donné aucun calendrier de modification des codes.</strong> Selon le même article, la pose d\'une nouvelle prise ou la modification d\'un circuit exige un permis et une inspection, et l\'application des codes relève des inspecteurs du bâtiment et des pompiers de chaque commune. Un représentant de la Connecticut Fire Marshals Association a déclaré à CT Mirror que, sans nouveaux codes de l\'État, les autorités locales n\'ont aucun moyen de s\'assurer que ces appareils respectent les normes de sécurité, et a dit : « Until a code is passed, it\'s not legal in Connecticut » (en substance : tant qu\'un code n\'est pas adopté, ce n\'est pas légal dans le Connecticut). Le sénateur Norm Needleman, l\'un des auteurs du texte, s\'est dit ouvert à « préciser » la loi pour la clarifier. Le site de la Connecticut General Assembly (lu le 22 décembre 2026) indique que la session ordinaire de 2027 s\'ouvre le 6 janvier 2027.',
+          'Selon le même article, une porte-parole d\'Eversource a déclaré que seuls des appareils approuvés dotés de dispositifs de sécurité intégrés devraient être raccordés au réseau électrique, et que des essais de certification sont en cours. La licéité d\'une installation donnée dépend de l\'appareil, de la prise, du bâtiment et de la commune ; renseignez-vous auprès de votre fournisseur d\'électricité et du service local du bâtiment avant d\'installer. Cette page n\'évalue pas si un appareil ou une installation est sûr sur le plan électrique ; le DAS a indiqué à CT Mirror qu\'il ne peut pas garantir de façon générale que chaque appareil ou installation est sûr ou conforme aux codes.',
         ],
       },
       faq: {
@@ -415,7 +415,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Dois-je informer mon fournisseur d\'électricité d\'un appareil solaire enfichable dans le Connecticut ?',
-            a: 'Selon la loi, le fournisseur ne peut exiger ni autorisation, ni frais, ni équipement supplémentaire pour un appareil qualifié, et le texte ne prévoit aucune obligation de déclaration. L\'appareil doit toutefois porter l\'avertissement au consommateur sur l\'énergie excédentaire. En cas de doute, interrogez votre fournisseur.',
+            a: 'Selon la section 9, le fournisseur ne peut exiger ni autorisation, ni frais, ni équipement supplémentaire pour un appareil qualifié, et elle ne contient aucune obligation de déclaration. L\'appareil doit toutefois porter l\'avertissement au consommateur sur l\'énergie excédentaire. En cas de doute, interrogez votre fournisseur.',
           },
           {
             q: 'Ma copropriété ou mon bailleur dans le Connecticut peut-il interdire le solaire de balcon ?',
@@ -427,7 +427,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Pourquoi la règle sur le solaire enfichable du Connecticut fait-elle partie d\'une loi plus large ?',
-            a: 'Le Public Act 26-127, intitulé « An Act Concerning Renewable Power Generation », charge aussi le régulateur de l\'électricité d\'élaborer des programmes solaires successeurs, ordonne une étude sur la protection des clients en matière de location et de vente de systèmes solaires et crée un programme d\'agrivoltaïsme ; la section 9 en est la partie sur le solaire enfichable.',
+            a: 'Le Public Act 26-127, intitulé « An Act Concerning Renewable Power Generation », charge aussi le régulateur de l\'électricité d\'élaborer des programmes solaires successeurs, crée un programme pilote d\'incitation de la Connecticut Green Bank pour le stockage d\'énergie résidentiel et ordonne une étude de faisabilité d\'un programme d\'incitation à l\'agrivoltaïsme ; la section 9 en est la partie sur le solaire enfichable.',
           },
         ],
       },
@@ -530,12 +530,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'AmazonでEcoFlow STREAM Ultraの価格を確認',
+            label: 'AmazonでEcoFlow STREAM Ultraを見る',
           },
         ],
         content: [
           '<strong>この法律が求めるのはULまたは同等の試験機関による認証とUL 1741で、UL 3700は挙げていません。個別に認証された部品で組んだキットがこの文言を満たすかどうかは、報道で意見が分かれています。</strong> CT Mirror（2026年10月22日）は、部品単位の認証で市販のほとんどのキットが対象になるという非営利の販売団体の見解と、認証済み部品を組み合わせたシステムが自動的に認証済みになるわけではないというUL Solutionsの幹部の発言を伝えました。pv magazine USAは2026年12月17日、Hoymilesがプラグイン式キットとして初のシステムレベルのUL 3700認証をCSA Groupから取得したと同社が述べていると報じました。認証は記載された型番と部品に限られます。PromptQuorumはこの証明書を確認しておらず、製品の認証を検証していません。',
-          'EcoFlowの米国向け製品ページ（2026年12月22日に読み取ったもの）はSTREAM Ultraを1,499米ドル（通常価格1,599米ドル）で掲載し、複数のセットを売り切れと表示しています。また、この製品のプラグイン式設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると記しています。これはメーカー自身の説明であり、PromptQuorumは法律の条件に照らして製品を確認していません。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
+          'EcoFlowの米国向け製品ページ（2026年12月22日に読み取ったもの）はSTREAM Ultraを1,499米ドル（通常価格1,599米ドル）で掲載し、複数のセットを売り切れと表示しています。また、この製品のプラグイン式設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると記しています。これはメーカー自身の説明であり、PromptQuorumは法律の条件に照らして製品を確認していません。同じページは脚注で、ユタ州のH.B. 340による制限のため、この製品の販売とプラグアンドプレイ設置はユタ州内に限られ、購入者が適用される法令を順守する全責任を負うとも記しています。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
           '節約額は、発電した電力のうち自宅で使う量によって決まります。米国エネルギー情報局（EIA）のElectric Power Monthly（表5.6.A）は、2026年10月のコネチカット州の住宅用平均価格を1kWhあたり25.26セント（暫定値）としており、この平均価格では、自宅で使う100kWhにつき約25米ドルの購入電力を置き換える計算になります。法律が義務付ける警告のとおり、余剰分はクレジットされず使用量として課金される可能性があります。',
           '<strong>ハードウェアを比較しますか？</strong> <a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国製ホームバッテリーの現行おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow対Anker対Zendureのエコシステム比較</a>をご覧ください。製品へのリンクにすぎず、どのキットもコネチカット州で認証済み・適合済みだと主張するものではありません。',
         ],
@@ -543,8 +543,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'コネチカット州のプラグイン式ソーラーで未解決のことは何ですか？',
         content: [
-          '<strong>2026年12月22日にPromptQuorumが検索した時点では、プラグイン式機器向けに更新されたコネチカット州の建築・消防規則も、第9条を改正する2027年会期の法案も見つかりませんでした。</strong> CT Mirrorは2026年10月22日に、州の行政サービス局が規則改正の時期を示さなかったこと、新しいコンセントの設置や回路の変更には許可と検査が必要であること、地元の建築担当官と消防署が規則を執行していることを報じました。消防長協会の代表はCT Mirrorに、専用の規則がなければ地元当局はこれらの機器を確認できないと述べ、法案の起草者の一人であるノーム・ニーダルマン上院議員は、法律をより明確にすることに前向きだと述べました。',
-          '同じ記事によると、Eversourceの広報担当者は、承認済みで安全機能を内蔵した機器だけを系統に接続すべきだと述べました。EversourceやUnited Illuminatingのプラグイン式機器に関するページは、PromptQuorumの検索では見つかりませんでした。個々の設置が適法かどうかは、機器、コンセント、建物、自治体によって異なります。設置前に電力会社と地元の建築担当部署に確認してください。',
+          '<strong>CT Mirrorは2026年10月22日に、4月に議員が改正案を否決して以降、コネチカット州の建築・消防規則の更新が止まっており、州の行政サービス局（DAS）は規則改正の時期を示していないと報じました。</strong> 同じ記事によると、新しいコンセントの設置や回路の変更には許可と検査が必要で、規則の執行は各自治体の建築担当官と消防署が担っています。消防長協会（Connecticut Fire Marshals Association）の代表はCT Mirrorに、州の新しい規則がなければ地元当局はこれらの機器が安全基準を満たしているか確認できないと述べ、「Until a code is passed, it\'s not legal in Connecticut」（趣旨：規則が成立するまでは、コネチカット州では合法ではない）と語りました。法案の起草者の一人であるノーム・ニーダルマン上院議員は、より明確にするために法律を「見直す」ことに前向きだと述べました。コネチカット州議会のウェブサイト（2026年12月22日に読み取った）は、2027年の通常会期が2027年1月6日に始まると記載しています。',
+          '同じ記事によると、Eversourceの広報担当者は、承認され安全機能を内蔵した機器だけを電力系統に接続すべきであり、認証機関との試験が進められていると述べました。個々の設置が適法かどうかは、機器、コンセント、建物、自治体によって異なります。設置前に電力会社と地元の建築担当部署に確認してください。このページは、機器や設置が電気的に安全かどうかを評価するものではありません。DASはCT Mirrorに、すべての機器や設置が安全で規則に適合していると一律に保証することはできないと述べています。',
         ],
       },
       faq: {
@@ -561,7 +561,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'コネチカット州でプラグイン式ソーラー機器を電力会社に届け出る必要がありますか？',
-            a: '法律によると、電力会社は条件を満たす機器について承認、手数料、追加機器を要求できず、条文に届出義務の定めはありません。ただし、機器には余剰電力に関する消費者向け警告が必要です。不明な場合は電力会社に確認してください。',
+            a: '第9条によると、電力会社は条件を満たす機器について承認、手数料、追加機器を要求できず、同条に届出義務の定めはありません。ただし、機器には余剰電力に関する消費者向け警告が必要です。不明な場合は電力会社に確認してください。',
           },
           {
             q: 'コネチカット州でHOAや家主はバルコニーソーラーを禁止できますか？',
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'なぜコネチカット州のプラグイン式ソーラー規定はより大きな法律の一部なのですか？',
-            a: '「An Act Concerning Renewable Power Generation」と題するPublic Act 26-127は、公益事業規制当局に後継のソーラープログラムの策定を指示し、ソーラーのリースと販売における保護に関する調査を命じ、アグリボルタイクスのプログラムも設けています。第9条がそのプラグイン式ソーラーに関する部分です。',
+            a: '「An Act Concerning Renewable Power Generation」と題するPublic Act 26-127は、公益事業規制当局に後継のソーラープログラムの策定を指示し、コネチカット・グリーンバンクによる家庭用蓄電のパイロット支援プログラムを設け、アグリボルタイクス向け支援プログラムの実現可能性調査を命じています。第9条がそのプラグイン式ソーラーに関する部分です。',
           },
         ],
       },
@@ -676,12 +676,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: '在 Amazon 查看 EcoFlow STREAM Ultra 价格',
+            label: '在 Amazon 查看 EcoFlow STREAM Ultra',
           },
         ],
         content: [
           '<strong>该法案要求UL或同等实验室认证以及UL 1741，并未点名UL 3700；由分别认证的部件组成的套件是否符合这一措辞，媒体报道中存在争议。</strong> CT Mirror（2026年10月22日）引述一家非营利销售机构的说法，称部件级认证涵盖市面上大多数套件，同时引述UL Solutions一位高管的话，称由已认证部件组装的系统并不自动获得认证。pv magazine USA于2026年12月17日报道，Hoymiles称其获得了插电式套件的首个系统级UL 3700认证，由CSA Group颁发，仅限所列型号和部件。PromptQuorum没有见到该证书，也没有核实任何产品的认证。',
-          'EcoFlow美国产品页面（2026年12月22日阅读）将STREAM Ultra标价为1,499美元（原价1,599美元），多个套装显示为售罄，并称该产品的插电式安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准。这是厂商自己的说法；PromptQuorum没有对照该法案的条件核查这款产品。',
+          'EcoFlow美国产品页面（2026年12月22日阅读）将STREAM Ultra标价为1,499美元（原价1,599美元），多个套装显示为售罄，并称该产品的插电式安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准。这是厂商自己的说法；PromptQuorum没有对照该法案的条件核查这款产品。 同一页面还在脚注中说明，由于犹他州H.B. 340的限制，该产品仅可在犹他州销售和即插即用安装，买家须自行负责遵守适用的法律法规。',
           '节省多少取决于你在家中实际使用多少发电量。美国能源信息署（EIA）的《电力月报》（表5.6.A）给出的2026年10月康涅狄格州居民平均电价为每千瓦时25.26美分（初步数据），按这一平均价格，家中每使用100千瓦时就相当于少购买约25美元的电力。按该法案要求的消费者警示，多余的发电量可能按用电量计费，而不是获得抵扣。',
           '<strong>想比较硬件？</strong> 可参考<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家庭电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow对比Anker对比Zendure生态系统比较</a>——这只是产品链接，并不表示任何套件在康涅狄格州已获认证或合规。',
         ],
@@ -689,8 +689,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: '康涅狄格州插电式太阳能还有哪些悬而未决的问题？',
         content: [
-          '<strong>2026年12月22日PromptQuorum检索时，没有发现针对插电式设备更新的康涅狄格州建筑或消防规范，也没有发现修改第9条的2027年会期法案。</strong> CT Mirror于2026年10月22日报道，州行政服务部没有给出修订规范的时间表，安装新插座或改动线路需要许可和检查，地方建筑官员和消防官员负责执行这些规范。消防官员协会的一位代表对CT Mirror表示，没有专门的规范，地方官员就无法检查这些设备；该法案的作者之一、参议员诺姆·尼德尔曼（Norm Needleman）表示，他愿意进一步完善该法律。',
-          '同一篇报道称，Eversource的一位发言人表示，只有经批准且内置安全功能的设备才应接入电网。PromptQuorum检索时，没有找到Eversource或United Illuminating关于插电式设备的页面。某一具体安装是否合法，取决于设备、插座、建筑和所在城镇；安装前请向你的电力公司和当地建筑主管部门确认。',
+          '<strong>CT Mirror于2026年10月22日报道，自4月议员否决了拟议的修订以来，康涅狄格州建筑和消防规范的更新陷入停滞，州行政服务部（DAS）没有给出修订规范的时间表。</strong> 同一篇报道称，安装新插座或改动线路需要许可和检查，规范由各城镇的建筑检查人员和消防官员执行。康涅狄格州消防官员协会（Connecticut Fire Marshals Association）的一位代表对CT Mirror表示，没有新的州规范，地方官员就无法确保这些设备符合安全标准，并说：“Until a code is passed, it\'s not legal in Connecticut”（大意：在规范通过之前，它在康涅狄格州并不合法）。该法案的作者之一、参议员诺姆·尼德尔曼（Norm Needleman）表示，他愿意“完善”该法律，使其更加清晰。康涅狄格州议会网站（2026年12月22日阅读）显示，2027年常规会期于2027年1月6日开始。',
+          '同一篇报道称，Eversource的一位发言人表示，只有经批准且内置安全功能的设备才应接入电网，认证机构的测试正在进行。某一具体安装是否合法，取决于设备、插座、建筑和所在城镇；安装前请向你的电力公司和当地建筑主管部门确认。本页不评估任何设备或安装在电气上是否安全；DAS对CT Mirror表示，无法一概保证每一台设备或每一处安装都安全或符合规范。',
         ],
       },
       faq: {
@@ -707,7 +707,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '在康涅狄格州，我需要向电力公司申报插电式太阳能设备吗？',
-            a: '根据该法案，电力公司不得对符合条件的设备要求批准、收费或额外设备，文本中也没有申报义务。但设备必须带有关于多余电量的消费者警示。如有疑问，请询问你的电力公司。',
+            a: '根据第9条，电力公司不得对符合条件的设备要求批准、收费或额外设备，该条也没有申报义务。但设备必须带有关于多余电量的消费者警示。如有疑问，请询问你的电力公司。',
           },
           {
             q: '康涅狄格州的HOA或房东可以禁止阳台太阳能吗？',
@@ -719,7 +719,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '为什么康涅狄格州的插电式太阳能规定属于一项更大的法案？',
-            a: '题为“An Act Concerning Renewable Power Generation”的第26-127号公共法案，还指示电力监管机构制定后续太阳能计划，要求研究太阳能租赁和销售方面的保护措施，并设立农业光伏计划；第9条是其中关于插电式太阳能的部分。',
+            a: '题为“An Act Concerning Renewable Power Generation”的第26-127号公共法案，还指示电力监管机构制定后续太阳能计划，设立由康涅狄格绿色银行（Connecticut Green Bank）负责的家用储能试点激励计划，并要求对农业光伏激励计划的可行性开展研究；第9条是其中关于插电式太阳能的部分。',
           },
         ],
       },
@@ -822,12 +822,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'Consulta el precio del EcoFlow STREAM Ultra en Amazon',
+            label: 'Ver el EcoFlow STREAM Ultra en Amazon',
           },
         ],
         content: [
           '<strong>La ley exige certificación por UL o un laboratorio equivalente y UL 1741, y no menciona UL 3700; si un kit formado por piezas certificadas por separado cumple ese texto es motivo de disputa en la prensa.</strong> CT Mirror (22 de octubre de 2026) citó a un vendedor sin fines de lucro que afirma que la certificación a nivel de componentes cubre la mayoría de los kits a la venta, y a un directivo de UL Solutions que dijo que un sistema ensamblado con componentes certificados no queda certificado automáticamente. pv magazine USA informó el 17 de diciembre de 2026 de que Hoymiles dice haber recibido la primera certificación UL 3700 a nivel de sistema para un kit enchufable, emitida por CSA Group y limitada a los modelos y componentes indicados. PromptQuorum no ha visto ese certificado y no ha verificado ninguna certificación de producto.',
-          'La página de producto de EcoFlow para EE. UU. (leída el 22 de diciembre de 2026) indica el STREAM Ultra a 1.499 dólares estadounidenses (precio habitual 1.599 dólares), con varios paquetes marcados como agotados, y afirma que la instalación enchufable del producto está permitida actualmente en Utah, Maryland, Connecticut y Colorado. Es una declaración del propio fabricante; PromptQuorum no ha comprobado el producto frente a las condiciones de la ley. Los precios en tu país pueden variar según impuestos locales.',
+          'La página de producto de EcoFlow para EE. UU. (leída el 22 de diciembre de 2026) indica el STREAM Ultra a 1.499 dólares estadounidenses (precio habitual 1.599 dólares), con varios paquetes marcados como agotados, y afirma que la instalación enchufable del producto está permitida actualmente en Utah, Maryland, Connecticut y Colorado. Es una declaración del propio fabricante; PromptQuorum no ha comprobado el producto frente a las condiciones de la ley. La misma página indica además, en una nota al pie, que por las restricciones de la H.B. 340 de Utah el producto solo está disponible para la venta y la instalación plug-and-play en Utah, y que los compradores son los únicos responsables de cumplir las leyes aplicables. Los precios en tu país pueden variar según impuestos locales.',
           'El ahorro depende de cuánta producción uses en casa. El Electric Power Monthly de la EIA (tabla 5.6.A) indica un precio residencial medio en Connecticut de 25,26 centavos de dólar por kWh en octubre de 2026 (provisional), de modo que cada 100 kWh que consumas en casa sustituyen unos 25 dólares de compras de electricidad a ese precio medio. Según la advertencia que exige la ley, el excedente puede facturarse como consumo en lugar de abonarse.',
           '<strong>¿Listo para comparar equipos?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparación de ecosistemas EcoFlow vs. Anker vs. Zendure</a> — enlaces de producto sin más, que no afirman que ningún kit esté certificado ni sea conforme en Connecticut.',
         ],
@@ -835,8 +835,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: '¿Qué sigue sin resolverse en la solar enchufable de Connecticut?',
         content: [
-          '<strong>En su búsqueda del 22 de diciembre de 2026, PromptQuorum no encontró ningún código de construcción o de incendios actualizado de Connecticut para dispositivos enchufables ni ningún proyecto de ley de la sesión de 2027 que modifique la sección 9.</strong> CT Mirror informó el 22 de octubre de 2026 de que el Department of Administrative Services del estado no dio plazos para cambiar los códigos, de que instalar un enchufe nuevo o modificar un circuito requiere permiso e inspección, y de que los inspectores locales de construcción y los jefes de bomberos hacen cumplir los códigos. Un representante de la asociación de jefes de bomberos dijo a CT Mirror que, sin un código específico, las autoridades locales no pueden comprobar estos dispositivos, y el senador Norm Needleman, uno de los autores del proyecto, dijo estar abierto a precisar la ley.',
-          'Según el mismo reportaje, una portavoz de Eversource dijo que solo deberían conectarse a la red dispositivos aprobados con funciones de seguridad integradas. En su búsqueda, PromptQuorum no encontró ninguna página de Eversource ni de United Illuminating sobre dispositivos enchufables. Que una instalación concreta sea lícita depende del dispositivo, del enchufe, del edificio y del municipio; confírmalo con tu compañía eléctrica y la oficina local de construcción antes de instalar.',
+          '<strong>CT Mirror informó el 22 de octubre de 2026 de que la actualización de los códigos de construcción y de incendios de Connecticut estaba estancada tras rechazar los legisladores en abril las revisiones propuestas, y de que el Department of Administrative Services (DAS) del estado no dio plazos para cambiar los códigos.</strong> Según el mismo reportaje, instalar un enchufe nuevo o modificar un circuito requiere permiso e inspección, y la aplicación de los códigos corresponde a los inspectores de construcción y a los jefes de bomberos de cada municipio. Un representante de la Connecticut Fire Marshals Association dijo a CT Mirror que, sin nuevos códigos estatales, las autoridades locales no tienen forma de asegurarse de que estos dispositivos cumplan las normas de seguridad, y afirmó: «Until a code is passed, it\'s not legal in Connecticut» (en esencia: mientras no se apruebe un código, no es legal en Connecticut). El senador Norm Needleman, uno de los autores del proyecto, dijo estar abierto a «perfeccionar» la ley para darle más claridad. El sitio web de la Connecticut General Assembly (leído el 22 de diciembre de 2026) indica que la sesión ordinaria de 2027 comienza el 6 de enero de 2027.',
+          'Según el mismo reportaje, una portavoz de Eversource dijo que solo deberían conectarse a la red eléctrica dispositivos aprobados con funciones de seguridad integradas, y que se están realizando pruebas de certificación. Que una instalación concreta sea lícita depende del dispositivo, del enchufe, del edificio y del municipio; confírmalo con tu compañía eléctrica y la oficina local de construcción antes de instalar. Esta página no evalúa si un dispositivo o una instalación es seguro desde el punto de vista eléctrico; el DAS dijo a CT Mirror que no puede dar una garantía general de que todos los dispositivos o instalaciones sean seguros o cumplan los códigos.',
         ],
       },
       faq: {
@@ -853,7 +853,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Tengo que avisar a mi compañía eléctrica de un dispositivo solar enchufable en Connecticut?',
-            a: 'Según la ley, la compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales para un dispositivo que cumpla los requisitos, y el texto no establece ninguna obligación de notificación. El dispositivo debe llevar, eso sí, la advertencia al consumidor sobre el excedente. Si tienes dudas, pregunta a tu compañía.',
+            a: 'Según la sección 9, la compañía eléctrica no puede exigir aprobación, cargos ni equipos adicionales para un dispositivo que cumpla los requisitos, y no contiene ninguna obligación de notificación. El dispositivo debe llevar, eso sí, la advertencia al consumidor sobre el excedente. Si tienes dudas, pregunta a tu compañía.',
           },
           {
             q: '¿Pueden mi HOA o mi arrendador en Connecticut prohibir la energía solar de balcón?',
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Por qué la norma de solar enchufable de Connecticut forma parte de una ley más grande?',
-            a: 'La Public Act 26-127, titulada «An Act Concerning Renewable Power Generation», también encarga al regulador eléctrico que desarrolle programas solares sucesores, ordena un estudio sobre la protección en el arrendamiento y la venta de sistemas solares y crea un programa de agrovoltaica; la sección 9 es su parte sobre solar enchufable.',
+            a: 'La Public Act 26-127, titulada «An Act Concerning Renewable Power Generation», también encarga al regulador eléctrico que desarrolle programas solares sucesores, crea un programa piloto de incentivos de la Connecticut Green Bank para almacenamiento de energía residencial y ordena un estudio de viabilidad de un programa de incentivos para la agrovoltaica; la sección 9 es su parte sobre solar enchufable.',
           },
         ],
       },
@@ -968,12 +968,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'Confira o preço do EcoFlow STREAM Ultra na Amazon',
+            label: 'Ver o EcoFlow STREAM Ultra na Amazon',
           },
         ],
         content: [
           '<strong>A lei exige certificação pela UL ou por um laboratório equivalente e a UL 1741, e não cita a UL 3700; se um kit montado com peças certificadas separadamente atende a esse texto é motivo de disputa na imprensa.</strong> A CT Mirror (22 de outubro de 2026) citou um vendedor sem fins lucrativos que diz que a certificação por componente cobre a maioria dos kits à venda, e um executivo da UL Solutions que disse que um sistema montado com componentes certificados não é automaticamente certificado. A pv magazine USA informou em 17 de dezembro de 2026 que a Hoymiles diz ter recebido a primeira certificação UL 3700 em nível de sistema para um kit plug-in, emitida pela CSA Group e limitada aos modelos e componentes listados. A PromptQuorum não viu esse certificado e não verificou nenhuma certificação de produto.',
-          'A página de produto da EcoFlow para os EUA (lida em 22 de dezembro de 2026) lista o STREAM Ultra por US$ 1.499 (preço regular US$ 1.599), com vários pacotes marcados como esgotados, e afirma que a instalação plug-in do produto é permitida atualmente em Utah, Maryland, Connecticut e Colorado. Essa é a declaração do próprio fabricante; a PromptQuorum não verificou o produto em relação às condições da lei. Os preços no Brasil podem variar bastante devido a impostos de importação.',
+          'A página de produto da EcoFlow para os EUA (lida em 22 de dezembro de 2026) lista o STREAM Ultra por US$ 1.499 (preço regular US$ 1.599), com vários pacotes marcados como esgotados, e afirma que a instalação plug-in do produto é permitida atualmente em Utah, Maryland, Connecticut e Colorado. Essa é a declaração do próprio fabricante; a PromptQuorum não verificou o produto em relação às condições da lei. A mesma página informa ainda, em uma nota de rodapé, que, devido às restrições da H.B. 340 de Utah, o produto só está disponível para venda e instalação plug-and-play em Utah, e que os compradores são os únicos responsáveis por cumprir as leis aplicáveis. Os preços no Brasil podem variar.',
           'A economia depende de quanto da produção você usa em casa. O Electric Power Monthly da EIA (tabela 5.6.A) indica um preço residencial médio em Connecticut de 25,26 centavos de dólar por kWh em outubro de 2026 (preliminar), de modo que cada 100 kWh usados em casa substituem cerca de US$ 25 em compras de eletricidade a esse preço médio. Segundo o aviso exigido pela lei, o excedente pode ser cobrado como consumo em vez de creditado.',
           '<strong>Pronto para comparar equipamentos?</strong> Confira as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">escolhas atuais de baterias domésticas dos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparação de ecossistemas EcoFlow vs. Anker vs. Zendure</a> — links de produto simples, sem afirmar que algum kit esteja certificado ou em conformidade em Connecticut.',
         ],
@@ -981,8 +981,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'O que ainda não está resolvido na energia solar plug-in de Connecticut?',
         content: [
-          '<strong>Na busca de 22 de dezembro de 2026, a PromptQuorum não encontrou nenhum código de obras ou de incêndio atualizado de Connecticut para dispositivos plug-in nem nenhum projeto de lei da sessão de 2027 que altere a seção 9.</strong> A CT Mirror informou em 22 de outubro de 2026 que o Department of Administrative Services do estado não deu prazo para mudar os códigos, que instalar uma tomada nova ou alterar um circuito exige licença e inspeção, e que fiscais de obras locais e bombeiros aplicam os códigos. Um representante da associação de chefes de bombeiros disse à CT Mirror que, sem um código específico, as autoridades locais não conseguem verificar esses dispositivos, e o senador Norm Needleman, um dos autores do projeto, disse estar aberto a aprimorar a lei.',
-          'Segundo a mesma reportagem, uma porta-voz da Eversource disse que apenas dispositivos aprovados, com recursos de segurança integrados, devem ser ligados à rede. Na busca, a PromptQuorum não encontrou nenhuma página da Eversource nem da United Illuminating sobre dispositivos plug-in. Se uma instalação específica é lícita depende do dispositivo, da tomada, do edifício e do município; confirme com sua concessionária e com o órgão local de obras antes de instalar.',
+          '<strong>A CT Mirror informou em 22 de outubro de 2026 que a atualização dos códigos de obras e de incêndio de Connecticut estava paralisada depois que os legisladores rejeitaram em abril as revisões propostas, e que o Department of Administrative Services (DAS) do estado não deu prazo para mudar os códigos.</strong> Segundo a mesma reportagem, instalar uma tomada nova ou alterar um circuito exige licença e inspeção, e a aplicação dos códigos cabe aos fiscais de obras e aos bombeiros de cada município. Um representante da Connecticut Fire Marshals Association disse à CT Mirror que, sem novos códigos estaduais, as autoridades locais não têm como garantir que esses dispositivos atendam aos padrões de segurança, e afirmou: «Until a code is passed, it\'s not legal in Connecticut» (em essência: enquanto um código não for aprovado, não é legal em Connecticut). O senador Norm Needleman, um dos autores do projeto, disse estar aberto a «aprimorar» a lei para dar mais clareza. O site da Connecticut General Assembly (lido em 22 de dezembro de 2026) informa que a sessão ordinária de 2027 começa em 6 de janeiro de 2027.',
+          'Segundo a mesma reportagem, uma porta-voz da Eversource disse que apenas dispositivos aprovados, com recursos de segurança integrados, devem ser ligados à rede elétrica, e que testes de certificação estão em andamento. Se uma instalação específica é lícita depende do dispositivo, da tomada, do edifício e do município; confirme com sua concessionária e com o órgão local de obras antes de instalar. Esta página não avalia se um dispositivo ou uma instalação é seguro do ponto de vista elétrico; o DAS disse à CT Mirror que não pode dar uma garantia geral de que todos os dispositivos ou instalações sejam seguros ou estejam em conformidade com os códigos.',
         ],
       },
       faq: {
@@ -999,7 +999,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Preciso avisar minha concessionária sobre um dispositivo solar plug-in em Connecticut?',
-            a: 'Segundo a lei, a concessionária não pode exigir aprovação, taxas nem equipamentos extras para um dispositivo que cumpra os requisitos, e o texto não prevê nenhuma obrigação de notificação. O dispositivo deve, porém, trazer o aviso ao consumidor sobre o excedente. Em caso de dúvida, pergunte à sua concessionária.',
+            a: 'Segundo a seção 9, a concessionária não pode exigir aprovação, taxas nem equipamentos extras para um dispositivo que cumpra os requisitos, e ela não contém nenhuma obrigação de notificação. O dispositivo deve, porém, trazer o aviso ao consumidor sobre o excedente. Em caso de dúvida, pergunte à sua concessionária.',
           },
           {
             q: 'Minha HOA ou meu locador em Connecticut pode proibir energia solar de varanda?',
@@ -1011,7 +1011,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Por que a regra de solar plug-in de Connecticut faz parte de uma lei maior?',
-            a: 'A Public Act 26-127, intitulada «An Act Concerning Renewable Power Generation», também determina que o regulador de energia desenvolva programas solares sucessores, ordena um estudo sobre proteções no arrendamento e na venda de sistemas solares e cria um programa de agrovoltaica; a seção 9 é a sua parte sobre solar plug-in.',
+            a: 'A Public Act 26-127, intitulada «An Act Concerning Renewable Power Generation», também determina que o regulador de energia desenvolva programas solares sucessores, cria um programa-piloto de incentivos do Connecticut Green Bank para armazenamento de energia residencial e ordena um estudo de viabilidade de um programa de incentivos para agrovoltaica; a seção 9 é a sua parte sobre solar plug-in.',
           },
         ],
       },
@@ -1114,12 +1114,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'تحقق من سعر EcoFlow STREAM Ultra على أمازون',
+            label: 'اطّلع على EcoFlow STREAM Ultra على أمازون',
           },
         ],
         content: [
           '<strong>يشترط القانون اعتماد UL أو مختبر معادل والمعيار UL 1741 ولا يذكر UL 3700؛ أما ما إذا كانت مجموعة مكوّنة من أجزاء معتمدة كل على حدة تستوفي هذه الصياغة فمحل خلاف في التغطية الصحفية.</strong> نقلت CT Mirror (22 أكتوبر 2026) عن بائع غير ربحي قوله إن اعتماد المكوّنات يغطي معظم المجموعات المعروضة للبيع، وعن مسؤول في UL Solutions قوله إن نظامًا مجمّعًا من مكوّنات معتمدة ليس معتمدًا تلقائيًا. وأفادت pv magazine USA في 17 ديسمبر 2026 بأن Hoymiles تقول إنها حصلت على أول اعتماد UL 3700 على مستوى النظام لمجموعة قابلة للتوصيل، صادر عن CSA Group ومقتصر على الطُرز والمكوّنات المدرجة. لم تطّلع PromptQuorum على تلك الشهادة ولم تتحقق من اعتماد أي منتج.',
-          'تدرج صفحة منتج EcoFlow الأمريكية (قُرئت في 22 ديسمبر 2026) جهاز STREAM Ultra بسعر 1,499 دولارًا أمريكيًا (السعر المعتاد 1,599 دولارًا) مع عرض عدة حزم على أنها نفدت، وتذكر أن التركيب القابل للتوصيل لهذا المنتج مسموح حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو. هذا تصريح من الشركة المصنّعة نفسها؛ ولم تفحص PromptQuorum المنتج وفق شروط القانون. الأسعار بالدولار الأمريكي وقد تختلف الأسعار المحلية حسب السوق والرسوم.',
+          'تدرج صفحة منتج EcoFlow الأمريكية (قُرئت في 22 ديسمبر 2026) جهاز STREAM Ultra بسعر 1,499 دولارًا أمريكيًا (السعر المعتاد 1,599 دولارًا) مع عرض عدة حزم على أنها نفدت، وتذكر أن التركيب القابل للتوصيل لهذا المنتج مسموح حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو. هذا تصريح من الشركة المصنّعة نفسها؛ ولم تفحص PromptQuorum المنتج وفق شروط القانون. وتذكر الصفحة نفسها في حاشية أيضًا أنه بسبب قيود القانون H.B. 340 في يوتا، لا يتوافر المنتج للبيع والتركيب الجاهز للتوصيل (plug-and-play) إلا في يوتا، وأن المشترين مسؤولون وحدهم عن الالتزام بالقوانين المعمول بها. الأسعار بالدولار الأمريكي وقد تختلف الأسعار المحلية حسب السوق والرسوم.',
           'يعتمد التوفير على مقدار الإنتاج الذي تستخدمه في منزلك. تذكر النشرة الشهرية للكهرباء (Electric Power Monthly) الصادرة عن EIA (الجدول 5.6.A) متوسط سعر سكني في كونيتيكت قدره 25.26 سنتًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي)، وبهذا المتوسط يعوّض كل 100 كيلوواط ساعة تستخدمها في المنزل نحو 25 دولارًا من مشتريات الكهرباء. ووفق تحذير المستهلك الذي يفرضه القانون، قد تُحتسب الكهرباء الفائضة استهلاكًا بدل أن تُقيَّد رصيدًا.',
           '<strong>هل تريد مقارنة الأجهزة؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل اختيارات بطاريات المنزل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">مقارنة نظام EcoFlow مقابل Anker مقابل Zendure</a> — روابط منتجات فقط، ولا تدّعي أن أي مجموعة معتمدة أو مطابقة في كونيتيكت.',
         ],
@@ -1127,8 +1127,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'ما الذي ما زال غير محسوم في الطاقة الشمسية القابلة للتوصيل في كونيتيكت؟',
         content: [
-          '<strong>عند بحث PromptQuorum في 22 ديسمبر 2026 لم تجد مدونة بناء أو حريق محدّثة في كونيتيكت للأجهزة القابلة للتوصيل، ولا مشروع قانون في دورة 2027 يعدّل المادة 9.</strong> أفادت CT Mirror في 22 أكتوبر 2026 بأن إدارة الخدمات الإدارية في الولاية لم تحدد جدولًا زمنيًا لتغيير المدونات، وبأن تركيب مقبس جديد أو تعديل دائرة كهربائية يتطلب ترخيصًا وفحصًا، وبأن مسؤولي البناء المحليين ومسؤولي الإطفاء يطبقون المدونات. وقال ممثل عن رابطة مسؤولي الإطفاء لـ CT Mirror إن السلطات المحلية لا تستطيع فحص هذه الأجهزة دون مدونة خاصة بها، وقال السيناتور نورم نيدلمان، أحد مؤلفي مشروع القانون، إنه منفتح على توضيح القانون.',
-          'وبحسب التقرير نفسه، قالت متحدثة باسم Eversource إنه ينبغي ألا يُوصل بالشبكة إلا الأجهزة المعتمدة المزوّدة بميزات أمان مدمجة. ولم تجد PromptQuorum في بحثها أي صفحة لدى Eversource أو United Illuminating عن الأجهزة القابلة للتوصيل. وتتوقف مشروعية أي تركيب بعينه على الجهاز والمقبس والمبنى والبلدة؛ فتأكد من شركة الكهرباء وجهة البناء المحلية قبل التركيب.',
+          '<strong>أفادت CT Mirror في 22 أكتوبر 2026 بأن تحديث مدونات البناء والحريق في كونيتيكت متوقف بعد أن رفض المشرّعون في أبريل التعديلات المقترحة، وبأن إدارة الخدمات الإدارية (DAS) في الولاية لم تحدد جدولًا زمنيًا لتغيير المدونات.</strong> وبحسب التقرير نفسه، يتطلب تركيب مقبس جديد أو تعديل دائرة كهربائية ترخيصًا وفحصًا، ويقع التطبيق على عاتق مفتشي البناء ومسؤولي الإطفاء في كل بلدة. قال ممثل عن Connecticut Fire Marshals Association لـ CT Mirror إنه من دون مدونات جديدة على مستوى الولاية لا تملك السلطات المحلية وسيلة للتأكد من أن هذه الأجهزة تستوفي معايير السلامة، وقال: "Until a code is passed, it\'s not legal in Connecticut" (بمعنى: ما لم تُقَرّ مدونة، فهي غير قانونية في كونيتيكت). وقال السيناتور نورم نيدلمان، أحد مؤلفي مشروع القانون، إنه منفتح على «تنقيح» القانون لزيادة وضوحه. ويذكر موقع الجمعية العامة في كونيتيكت (قُرئ في 22 ديسمبر 2026) أن الدورة العادية لعام 2027 تبدأ في 6 يناير 2027.',
+          'وبحسب التقرير نفسه، قالت متحدثة باسم Eversource إنه ينبغي ألا يُوصل بالشبكة الكهربائية إلا الأجهزة المعتمدة المزوّدة بميزات أمان مدمجة، وإن اختبارات الاعتماد جارية. وتتوقف مشروعية أي تركيب بعينه على الجهاز والمقبس والمبنى والبلدة؛ فتأكد من شركة الكهرباء وجهة البناء المحلية قبل التركيب. لا تقيّم هذه الصفحة ما إذا كان أي جهاز أو تركيب آمنًا كهربائيًا؛ وقالت DAS لـ CT Mirror إنها لا تستطيع تقديم ضمان شامل بأن كل جهاز أو تركيب آمن أو مطابق للمدونات.',
         ],
       },
       faq: {
@@ -1145,7 +1145,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يجب أن أبلغ شركة الكهرباء بجهاز شمسي قابل للتوصيل في كونيتيكت؟',
-            a: 'وفقًا للقانون، لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية للجهاز المؤهل، ولا ينص النص على التزام بالإخطار. لكن يجب أن يحمل الجهاز تحذير المستهلك بشأن الكهرباء الفائضة. وإذا كنت في شك فاسأل شركة الكهرباء.',
+            a: 'وفقًا للمادة 9، لا يجوز لشركة الكهرباء اشتراط موافقة أو رسوم أو معدات إضافية للجهاز المؤهل، ولا تتضمن المادة أي التزام بالإخطار. لكن يجب أن يحمل الجهاز تحذير المستهلك بشأن الكهرباء الفائضة. وإذا كنت في شك فاسأل شركة الكهرباء.',
           },
           {
             q: 'هل يمكن لجمعية الملاك أو المؤجّر في كونيتيكت حظر الطاقة الشمسية للشرفات؟',
@@ -1157,7 +1157,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'لماذا تُعدّ قاعدة الطاقة الشمسية القابلة للتوصيل في كونيتيكت جزءًا من قانون أكبر؟',
-            a: 'يوجّه قانون Public Act 26-127، المعنون «An Act Concerning Renewable Power Generation»، الجهة المنظِّمة للكهرباء أيضًا إلى وضع برامج شمسية لاحقة، ويأمر بدراسة حول الحماية في تأجير الأنظمة الشمسية وبيعها، وينشئ برنامجًا للطاقة الكهروضوئية الزراعية؛ والمادة 9 هي الجزء الخاص بالطاقة الشمسية القابلة للتوصيل.',
+            a: 'يوجّه قانون Public Act 26-127، المعنون «An Act Concerning Renewable Power Generation»، الجهة المنظِّمة للكهرباء أيضًا إلى وضع برامج شمسية لاحقة، وينشئ برنامجًا تجريبيًا للحوافز لدى Connecticut Green Bank لتخزين الطاقة المنزلي، ويأمر بدراسة جدوى برنامج حوافز للطاقة الكهروضوئية الزراعية؛ والمادة 9 هي الجزء الخاص بالطاقة الشمسية القابلة للتوصيل.',
           },
         ],
       },
@@ -1260,12 +1260,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             productName: 'EcoFlow STREAM Ultra',
             productCategory: 'balcony-solar-battery',
             priceRange: '1499-1599',
-            label: 'Amazon에서 EcoFlow STREAM Ultra 가격 확인하기',
+            label: 'Amazon에서 EcoFlow STREAM Ultra 보기',
           },
         ],
         content: [
           '<strong>이 법이 요구하는 것은 UL 또는 동등한 시험기관의 인증과 UL 1741이며 UL 3700은 명시하지 않습니다. 따로 인증된 부품으로 구성한 키트가 이 문구를 충족하는지는 보도에서 다툼이 있습니다.</strong> CT Mirror(2026년 10월 22일)는 부품 단위 인증이 시판 키트 대부분을 포괄한다는 비영리 판매 단체의 주장과, 인증된 부품으로 조립한 시스템이 자동으로 인증되는 것은 아니라는 UL Solutions 임원의 발언을 전했습니다. pv magazine USA는 2026년 12월 17일, Hoymiles가 플러그인 키트로는 처음으로 시스템 수준 UL 3700 인증을 CSA Group으로부터 받았다고 밝혔다고 보도했으며, 인증은 기재된 모델과 부품에 한정됩니다. PromptQuorum는 이 인증서를 확인하지 못했고 어떤 제품의 인증도 검증하지 않았습니다.',
-          'EcoFlow 미국 제품 페이지(2026년 12월 22일에 읽은 내용)는 STREAM Ultra를 1,499달러(정가 1,599달러)로 표시하며 여러 번들을 품절로 표시하고, 이 제품의 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 밝힙니다. 이는 제조사 자신의 설명이며, PromptQuorum는 법의 조건에 비추어 이 제품을 확인하지 않았습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
+          'EcoFlow 미국 제품 페이지(2026년 12월 22일에 읽은 내용)는 STREAM Ultra를 1,499달러(정가 1,599달러)로 표시하며 여러 번들을 품절로 표시하고, 이 제품의 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 밝힙니다. 이는 제조사 자신의 설명이며, PromptQuorum는 법의 조건에 비추어 이 제품을 확인하지 않았습니다. 같은 페이지는 각주에서 유타주 H.B. 340의 제한 때문에 이 제품의 판매와 플러그앤플레이 설치가 유타주에서만 가능하며, 구매자가 해당 법규를 준수할 책임을 전적으로 진다고도 밝힙니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
           '절감액은 생산한 전력 중 집에서 쓰는 양에 따라 달라집니다. 미국 에너지정보청(EIA)의 Electric Power Monthly(표 5.6.A)는 2026년 10월 코네티컷주 주거용 평균 가격을 kWh당 25.26센트(잠정치)로 제시하며, 이 평균 가격이라면 집에서 쓰는 100kWh마다 약 25달러어치의 전력 구매를 대체하는 셈입니다. 법이 요구하는 소비자 경고에 따라 잉여 전력은 크레디트로 적립되지 않고 사용량으로 청구될 수 있습니다.',
           '<strong>하드웨어를 비교해 보시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 현재 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow 대 Anker 대 Zendure 생태계 비교</a>를 참고하십시오. 단순한 제품 링크이며, 어떤 키트가 코네티컷주에서 인증되었거나 규정에 적합하다고 주장하는 것이 아닙니다.',
         ],
@@ -1273,8 +1273,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: '코네티컷주 플러그인 태양광에서 아직 정리되지 않은 것은 무엇입니까?',
         content: [
-          '<strong>2026년 12월 22일 PromptQuorum가 검색한 시점에는 플러그인 기기를 위해 개정된 코네티컷주 건축·소방 규정도, 제9조를 수정하는 2027년 회기 법안도 확인되지 않았습니다.</strong> CT Mirror는 2026년 10월 22일, 주 행정서비스국이 규정 개정 일정을 밝히지 않았고, 새 콘센트 설치나 회로 변경에는 허가와 검사가 필요하며, 지역 건축 담당관과 소방 책임자가 규정을 집행한다고 보도했습니다. 소방 책임자 협회의 한 대표는 CT Mirror에 전용 규정이 없으면 지역 당국이 이러한 기기를 점검할 수 없다고 말했고, 법안 작성자 중 한 명인 놈 니들먼(Norm Needleman) 상원의원은 법을 더 명확히 다듬는 데 열려 있다고 말했습니다.',
-          '같은 기사에 따르면 Eversource 대변인은 승인되고 안전 기능이 내장된 기기만 전력망에 연결되어야 한다고 말했습니다. Eversource나 United Illuminating의 플러그인 기기 관련 페이지는 PromptQuorum의 검색에서 확인되지 않았습니다. 특정 설치가 적법한지는 기기, 콘센트, 건물, 지자체에 따라 달라지므로 설치 전에 전력회사와 지역 건축 담당 부서에 확인하십시오.',
+          '<strong>CT Mirror는 2026년 10월 22일, 4월에 의원들이 제안된 개정안을 부결한 뒤 코네티컷주 건축·소방 규정 갱신이 멈춰 있으며, 주 행정서비스국(DAS)이 규정 개정 일정을 밝히지 않았다고 보도했습니다.</strong> 같은 기사에 따르면 새 콘센트 설치나 회로 변경에는 허가와 검사가 필요하며, 규정 집행은 각 지자체의 건축 담당관과 소방 책임자가 맡습니다. 코네티컷 소방 책임자 협회(Connecticut Fire Marshals Association)의 한 대표는 CT Mirror에 주 차원의 새 규정이 없으면 지역 당국이 이러한 기기가 안전 기준을 충족하는지 확인할 방법이 없다고 말하며 "Until a code is passed, it\'s not legal in Connecticut"(취지: 규정이 통과되기 전까지는 코네티컷에서 합법이 아니다)라고 했습니다. 법안 작성자 중 한 명인 놈 니들먼 상원의원은 더 명확하게 하도록 법을 "다듬는" 데 열려 있다고 말했습니다. 코네티컷 주의회 웹사이트(2026년 12월 22일에 읽음)는 2027년 정기 회기가 2027년 1월 6일에 시작된다고 안내합니다.',
+          '같은 기사에 따르면 Eversource 대변인은 승인되고 안전 기능이 내장된 기기만 전력망에 연결되어야 하며 인증 기관과의 시험이 진행 중이라고 말했습니다. 특정 설치가 적법한지는 기기, 콘센트, 건물, 지자체에 따라 달라지므로 설치 전에 전력회사와 지역 건축 담당 부서에 확인하십시오. 이 페이지는 어떤 기기나 설치가 전기적으로 안전한지를 평가하지 않습니다. DAS는 CT Mirror에 모든 기기와 설치가 안전하거나 규정에 적합하다고 일괄적으로 보증할 수는 없다고 말했습니다.',
         ],
       },
       faq: {
@@ -1291,7 +1291,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '코네티컷주에서 플러그인 태양광 기기를 전력회사에 신고해야 합니까?',
-            a: '법에 따르면 전력회사는 요건을 갖춘 기기에 대해 승인, 수수료, 추가 장비를 요구할 수 없으며, 조문에 신고 의무는 없습니다. 다만 기기에는 잉여 전력에 관한 소비자 경고가 있어야 합니다. 확실하지 않다면 전력회사에 문의하십시오.',
+            a: '제9조에 따르면 전력회사는 요건을 갖춘 기기에 대해 승인, 수수료, 추가 장비를 요구할 수 없으며, 이 조항에는 신고 의무가 없습니다. 다만 기기에는 잉여 전력에 관한 소비자 경고가 있어야 합니다. 확실하지 않다면 전력회사에 문의하십시오.',
           },
           {
             q: '코네티컷주의 HOA나 임대인이 발코니 태양광을 금지할 수 있습니까?',
@@ -1303,7 +1303,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '왜 코네티컷주의 플러그인 태양광 규정은 더 큰 법안의 일부입니까?',
-            a: '"An Act Concerning Renewable Power Generation"이라는 제목의 Public Act 26-127은 전력 규제 당국에 후속 태양광 프로그램 마련을 지시하고, 태양광 리스·판매 관련 보호에 대한 연구를 명하며, 영농형 태양광(agrivoltaics) 프로그램도 신설합니다. 제9조가 그중 플러그인 태양광 부분입니다.',
+            a: '"An Act Concerning Renewable Power Generation"이라는 제목의 Public Act 26-127은 전력 규제 당국에 후속 태양광 프로그램 마련을 지시하고, 코네티컷 그린뱅크(Connecticut Green Bank)의 가정용 에너지저장 시범 인센티브 프로그램을 설치하며, 영농형 태양광(agrivoltaics) 인센티브 프로그램의 타당성 연구를 명합니다. 제9조가 그중 플러그인 태양광 부분입니다.',
           },
         ],
       },
