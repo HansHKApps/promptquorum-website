@@ -1576,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Les modèles d’images ouverts tournent désormais confortablement sur des GPU grand public — FLUX, Stable Diffusion 3.5 et Qwen-Image génèrent des images en local, sans abonnement ni coût par image. Les services cloud offrent en échange un flux de travail dans le navigateur, des garanties de sécurité commerciale et aucune exigence matérielle. Ce guide compare les principales familles de modèles locaux sur les conditions de licence, les besoins en VRAM et les cas d’usage réels, puis examine deux services cloud qui valent leur prix — avec les clauses de licence et les tarifs que la plupart des comparatifs omettent.',
     metaDescription:
-      'FLUX, SD 3.5, Qwen-Image et Z-Image Turbo sur votre GPU, ou Adobe Firefly et getimg.ai dans le cloud : VRAM, licences et prix comparés.',
+      'FLUX, SD 3.5, Qwen-Image et Z-Image Turbo sur votre GPU, ou Adobe Firefly et getimg.ai dans le cloud : VRAM, licences, usage commercial et prix comparés.',
     twitterDescription:
       'Génération d’images IA locale 2026 : FLUX, SD 3.5, Qwen-Image comparés sur licence, VRAM et qualité — et quand un service cloud comme Adobe Firefly est le meilleur choix.',
     audience:
@@ -1957,7 +1957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/local-ai-image-generation-vs-cloud-hero-ja.webp',
     title: 'ローカルAI画像生成は無料。クラウドAI画像は即時。決め手はGPUです。',
-    seoTitle: 'ローカル画像生成AI比較2026:FLUX・SD 3.5・クラウド',
+    seoTitle: 'ローカル画像生成AI比較2026:FLUX・SD3.5・クラウド',
     intro:
       'オープンな画像モデルが、一般向けGPUで快適に動く時代になりました。FLUX、Stable Diffusion 3.5、Qwen-Imageは、サブスクリプションも1枚あたりのコストもかけずにローカルで画像を生成します。クラウドサービスは、その手間をブラウザベースのワークフローと商用利用の安全性保証、ハードウェア不要という形に置き換えます。本ガイドでは、主要なローカルモデルファミリーをライセンス条件・VRAM要件・実際のユースケースで比較し、他の比較記事が見落としがちなライセンスの細則と料金まで踏み込んで、有料に値するクラウドサービス2つを解説します。',
     metaDescription:
@@ -2731,7 +2731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Modelos de imagem abertos agora rodam com folga em GPUs de consumo — FLUX, Stable Diffusion 3.5 e Qwen-Image geram imagens localmente sem assinatura e sem custo por imagem. Serviços em nuvem trocam essa configuração por um fluxo de trabalho baseado em navegador com garantias de segurança comercial e nenhum requisito de hardware. Este guia compara as principais famílias de modelos locais em termos de licença, requisitos de VRAM e casos de uso reais, e depois passa por dois serviços de nuvem que valem o investimento — com as letras miúdas de licença e preços que a maioria das comparações ignora.',
     metaDescription:
-      'FLUX, SD 3.5, Qwen-Image e Z-Image Turbo na sua GPU, ou Adobe Firefly e getimg.ai na nuvem: comparação de VRAM, licenças e preços.',
+      'FLUX, SD 3.5, Qwen-Image e Z-Image Turbo na sua GPU, ou Adobe Firefly e getimg.ai na nuvem: comparação de VRAM, licenças, uso comercial e preços.',
     twitterDescription:
       'Geração local de imagens com IA em 2026: FLUX, SD 3.5 e Qwen-Image comparados em licença, VRAM e qualidade — e quando um serviço em nuvem como o Adobe Firefly é a melhor escolha.',
     audience:
