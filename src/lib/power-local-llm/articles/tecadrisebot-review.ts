@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'TecAdRiseBot review: free MIT Windows multi-agent desktop with an installer, Cursor SDK or bring-your-own-key models and a Bearer-secured local API.',
     twitterDescription:
-      'TecAdRiseBot review: a free open-source Windows desktop for named AI agents. Version 0.1.16 has an installer, but its documented model routes are hosted services. Privacy, sandbox and what we could not confirm.',
+      'TecAdRiseBot review: a free open-source Windows desktop for named AI agents. Version 0.1.16 has an installer, but its documented model routes are hosted services. Privacy, sandbox and what PromptQuorum could not confirm.',
     audience:
       'Windows users and developers who want to run several scheduled AI agents from one desktop app, and who need to know what stays on the PC, what goes to hosted model services and what setup involves.',
     readTime: '10 min read',
@@ -60,7 +60,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Is TecAdRiseBot a local LLM app?',
         answer:
-          'Not in the sense of running a model on your own hardware: the README names only hosted routes, the Cursor SDK and hosted bring-your-own-key presets, so prompts and context leave the PC on every turn. What stays local is the app, the agent settings, the memory notes, the workspaces, the chat database and the schedule.',
+          'Not in the sense of running a model on your own hardware: the README documents only hosted routes, the Cursor SDK and hosted bring-your-own-key presets, so on those routes prompts and context leave the PC on every turn; it documents no local model server. What stays local is the app, the agent settings, the memory notes, the workspaces, the chat database and the schedule.',
         bullets: [
           'Windows installer on the [product page](https://tecadrise.ai/products/tecadrisebot) or source on [GitHub](https://github.com/tecadrise-ai/TecAdRiseBot); version 0.1.16 was released on 17 December 2026.',
           'Windows 10 and 11, 64-bit only; the maker\'s comparison page lists Mac as "later" and mentions no Linux version.',
@@ -105,7 +105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Maker: TecAdRise, whose terms page gives a business address in Poland; the contact signs as Chris, with no surname or role given.',
-          'Last upstream update: version 0.1.16 on 17 December 2026 (GitHub tag v0.1.16 and the installer metadata, read on 22 December 2026), so no stale-project warning applies.',
+          'Last upstream update: version 0.1.16 on 17 December 2026 (GitHub tag v0.1.16 and the installer metadata), so no stale-project warning applies.',
           `Track record: version tags from v0.1.3 to v0.1.16 since the repository was created on 19 September 2026; GitHub stars on 22 December 2026: ${st.en('tecadrisebot')}, open issues: 0.`,
           'Licence: MIT, so the full source can be read, forked and rebuilt.',
           'Languages: the README and the product page are in English and the site has a Polish version; PromptQuorum found no mention of a Japanese, Korean or German interface on 22 December 2026.',
@@ -114,7 +114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the GitHub repository (README, changelog, package.json, release and tag data from the GitHub API), the installer metadata and the product, comparison and terms pages at tecadrise.ai, and the SDK documentation, all read on 22 December 2026, plus statements the maker sent on 28 October 2026. PromptQuorum has not run the app; it compared the SHA-256 of the installer download with the value in the installer metadata. The maker reviewed the 28 October 2026 version of this page and has not reviewed this updated text.',
+            text: 'This review is based on the GitHub repository (README, changelog, package.json, release and tag data from the GitHub API), the installer metadata and the product, comparison and terms pages at [tecadrise.ai](https://tecadrise.ai), and the SDK documentation, all read on 22 December 2026, plus statements the maker sent on 28 October 2026. PromptQuorum has not run the app; it compared the SHA-256 of the installer download with the value in the installer metadata. The maker reviewed the 28 October 2026 version of this page and has not reviewed this updated text.',
           },
         ],
       },
@@ -130,7 +130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Get It',
         content: [
-          '**TecAdRiseBot ships as a Windows 64-bit installer from the maker\'s website, and the source is on GitHub; building from source needs a terminal and Node.js.** GitHub Releases lists only two of the version tags as releases (v0.1.14 and v0.1.15), and the installer itself is hosted at tecadrise.ai.',
+          '**TecAdRiseBot ships as a Windows 64-bit installer from the maker\'s website, and the source is on GitHub; building from source needs a terminal and Node.js.** GitHub Releases lists only two of the version tags as releases (v0.1.14 and v0.1.15), and the installer itself is hosted at [tecadrise.ai](https://tecadrise.ai).',
         ],
         columns: ['Item', 'Where to get it'],
         rows: [
@@ -155,7 +155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'Bring-your-own-key runs', 'Cost': 'Billed by your provider' },
           { 'Item': 'In-app usage table', 'Cost': 'Local token log, not an invoice' },
         ],
-        note: 'PromptQuorum could not read current Cursor plan prices: on 22 December 2026 cursor.com/pricing redirected to grok.com/pricing, which did not mention Cursor. Read your own usage dashboard before running scheduled agents, because routines can send many requests unattended.',
+        note: 'PromptQuorum could not read current Cursor plan prices: on 22 December 2026 [cursor.com/pricing](https://cursor.com/pricing) redirected to [grok.com/pricing](https://grok.com/pricing), which did not mention Cursor. Read your own usage dashboard before running scheduled agents, because routines can send many requests unattended. grok.com announced on 30 November 2026 that Cursor is now Grok Build ([announcement](https://grok.com/news/cursor-is-now-grok-build)); the TecAdRiseBot README and changelog still use the Cursor name.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -166,7 +166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Download the installer',
-            whyItMatters: 'The README\'s install path is the Windows 64-bit installer from the product page, for Windows 10 or 11; the app checks tecadrise.ai for a newer installer at startup.',
+            whyItMatters: 'The README\'s install path is the Windows 64-bit installer from the product page, for Windows 10 or 11; the app checks [tecadrise.ai](https://tecadrise.ai) for a newer installer at startup.',
           },
           {
             title: 'Add a key',
@@ -207,11 +207,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'What Runs Locally and What Goes to Hosted Services',
         content: [
-          '**The SDK documentation says that all inference goes through hosted models in both its local and cloud modes, so the "runs locally" wording on the TecAdRiseBot site describes the app and its files, not the model.** The page now sits at docs.grok.com under the title "Grok Build TypeScript SDK" (cursor.com/docs/sdk/typescript redirected there on 22 December 2026) and reads "All inference goes through Grok Build\'s hosted models in both modes"; the package and variable names keep the Cursor names, for example CURSOR_API_KEY. With bring-your-own-key agents, prompts go to the provider whose key you saved: the README lists presets for Hugging Face, OpenRouter, OpenAI, Claude and NVIDIA NIM, and the changelog adds a custom provider preset in version 0.1.7 (3 December 2026). The README does not document a local model server, and PromptQuorum did not test whether a custom preset can point to one.',
-          'What stays on the PC, per the README: the chat database, agent configuration, memory, workspaces and the token table. API keys, sandbox tokens and the control-plane token sit in an encrypted secrets.bin using Electron safeStorage, and the changelog for 0.1.8 says the file is not written in plaintext if OS encryption is unavailable. The README says the app contacts tecadrise.ai at startup to read latest.json and look for a newer installer.',
+          '**The SDK documentation says that all inference goes through hosted models in both its local and cloud modes, so the "runs locally" wording on the TecAdRiseBot site describes the app and its files, not the model.** The page now sits at [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript) under the title "Grok Build TypeScript SDK" ([cursor.com/docs/sdk/typescript](https://cursor.com/docs/sdk/typescript) redirected there on 22 December 2026) and reads "All inference goes through Grok Build\'s hosted models in both modes"; the package and variable names keep the Cursor names, for example CURSOR_API_KEY. With bring-your-own-key agents, prompts go to the provider whose key you saved: the README lists presets for Hugging Face, OpenRouter, OpenAI, Claude and NVIDIA NIM, and the changelog adds a custom provider preset in version 0.1.7 (3 December 2026). The README does not document a local model server, and PromptQuorum did not test whether a custom preset can point to one.',
+          'What stays on the PC, per the README: the chat database, agent configuration, memory, workspaces and the token table. API keys, sandbox tokens and the control-plane token sit in an encrypted secrets.bin using Electron safeStorage, and the changelog for 0.1.8 says the file is not written in plaintext if OS encryption is unavailable. The README says the app contacts [tecadrise.ai](https://tecadrise.ai) at startup to read latest.json and look for a newer installer.',
           'The control API listens on 127.0.0.1 port 8787. Since 0.1.13 (12 December 2026) every call except the health probe needs a role-scoped Bearer token and passes Host and Origin checks, per docs/control-plane.md in the repository; the product page, read on 22 December 2026, still says "no auth", which differs from the repository. The 0.1.16 changelog lists further security fixes for tokens, image handling and redirects.',
           'Agents can act on the PC. The README and docs describe local shell and file tools for agents with Sandbox off; ARCHITECTURE.md tells agents to write only in their workspace, which is an instruction to the agent, not a technical limit PromptQuorum could confirm. The optional sandbox runs commands in a microVM through sandbox-mcp (MIT, repository created 6 December 2026); its README lists Linux with KVM as a requirement and the app connects by server address, TLS fingerprint and admin key, so the microVM is not part of the Windows installer. PromptQuorum did not check whether sandbox-mcp can run on the same Windows PC.',
-          'The only policy the site links is a company-wide "Terms of Service & Privacy Policy" at tecadrise.ai/terms, whose heading is dated "January 2025", with a separate section for a Chrome extension dated March 2026. PromptQuorum found no section on TecAdRiseBot there on 22 December 2026, so it does not describe the app\'s data flow. It names TecAdRise, Wysoka, Poland as service provider and data controller, states that the terms are governed by Polish law and refers complaints to the Polish data protection authority (UODO).',
+          'The only policy the site links is a company-wide "Terms of Service & Privacy Policy" at [tecadrise.ai/terms](https://tecadrise.ai/terms), whose heading is dated "January 2025", with a separate section for a Chrome extension dated March 2026. PromptQuorum found no section on TecAdRiseBot there on 22 December 2026, so it does not describe the app\'s data flow. It names TecAdRise, Wysoka, Poland as service provider and data controller, states that the terms are governed by Polish law and refers complaints to the Polish data protection authority (UODO).',
         ],
         callouts: [
           {
@@ -243,7 +243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[Atomic Bot](/power-local-llm/atomic-bot-review)', 'Best known for': 'Installer-based desktop and mobile app packaging the OpenClaw agent stack, with a local or paid cloud mode' },
           { 'Tool': '[Multica](/power-local-llm/multica-review)', 'Best known for': 'Self-hosted workspace for assigning and reviewing work done by coding agents such as Claude Code and Cursor' },
         ],
-        note: 'This list reflects tools in the same directory segment, not a PromptQuorum ranking. The main difference to the first three is the model source: they document local backends or an option for local models, while TecAdRiseBot documents only hosted routes. Third-party roundups of Grok Bot alternatives read on 22 December 2026 (ScriptByAI, OpenAlternative) list further open-source desktop agent apps, some of which describe Ollama or LM Studio connections; PromptQuorum did not verify those claims. See the [Local LLM Software Directory](/directory) for the full catalog.',
+        note: 'This list reflects tools in the same directory segment, not a PromptQuorum ranking. The main difference to the first three is the model source: they document local backends or an option for local models, while TecAdRiseBot documents only hosted routes. A third-party directory of Grok Bot alternatives, [OpenAlternative](https://openalternative.co/alternatives/grok-bot), read on 22 December 2026, lists further open-source desktop agent apps, some of which describe Ollama or LM Studio connections; PromptQuorum did not verify those claims. See the [Local LLM Software Directory](/directory) for the full catalog.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -295,7 +295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is it related to Cursor or xAI?',
-            a: 'The product page states that it is independent and not an official Grok, xAI or Cursor product. It does depend on the public Cursor SDK, whose documentation now sits at docs.grok.com, and on a key for a hosted model service.',
+            a: 'The product page states that it is independent and not an official Grok, xAI or Cursor product. It does depend on the public Cursor SDK, whose documentation now sits at [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript), and on a key for a hosted model service.',
           },
           {
             q: 'Will there be a Mac or Linux version?',
@@ -382,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'TecAdRiseBot-Rezension: kostenloser MIT-Windows-Agenten-Desktop mit Installer, Cursor SDK oder eigenem Schlüssel und lokaler API mit Bearer-Token.',
     twitterDescription:
-      'TecAdRiseBot-Rezension: ein kostenloser Open-Source-Windows-Desktop für benannte KI-Agenten. Version 0.1.16 hat einen Installer, die dokumentierten Modellwege sind aber gehostete Dienste. Datenschutz, Sandbox und was wir nicht bestätigen konnten.',
+      'TecAdRiseBot-Rezension: ein kostenloser Open-Source-Windows-Desktop für benannte KI-Agenten. Version 0.1.16 hat einen Installer, die dokumentierten Modellwege sind aber gehostete Dienste. Datenschutz, Sandbox und was PromptQuorum nicht bestätigen konnte.',
     audience:
       'Windows-Nutzer und Entwickler, die mehrere zeitgesteuerte KI-Agenten aus einer Desktop-App betreiben möchten und wissen müssen, was auf dem PC bleibt, was an gehostete Modelldienste geht und wie aufwendig die Einrichtung ist.',
     readTime: '10 Min. Lesezeit',
@@ -390,7 +390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: false,
     primaryTerm: 'TecAdRiseBot Rezension',
     targetKeywords: [
-      'tecadrisebot test',
+      'tecadrisebot rezension',
       'open source grok bot alternative',
       'tecadrisebot cursor sdk byok',
       'multi-agenten desktop windows',
@@ -404,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Ist TecAdRiseBot eine lokale LLM-App?',
         answer:
-          'Nicht in dem Sinn, dass ein Modell auf Ihrer eigenen Hardware läuft: Die README nennt nur gehostete Wege, das Cursor SDK und gehostete Presets für den eigenen Schlüssel, sodass Prompts und Kontext den PC bei jedem Zug verlassen. Lokal bleiben die App, die Agenteneinstellungen, die Gedächtnisnotizen, die Arbeitsbereiche, die Chat-Datenbank und der Zeitplan.',
+          'Nicht in dem Sinn, dass ein Modell auf Ihrer eigenen Hardware läuft: Die README dokumentiert nur gehostete Wege, das Cursor SDK und gehostete Presets für den eigenen Schlüssel, sodass auf diesen Wegen Prompts und Kontext den PC bei jedem Zug verlassen; einen lokalen Modellserver dokumentiert sie nicht. Lokal bleiben die App, die Agenteneinstellungen, die Gedächtnisnotizen, die Arbeitsbereiche, die Chat-Datenbank und der Zeitplan.',
         bullets: [
           'Windows-Installer auf der [Produktseite](https://tecadrise.ai/products/tecadrisebot) oder Quellcode auf [GitHub](https://github.com/tecadrise-ai/TecAdRiseBot); Version 0.1.16 erschien am 17. Dezember 2026.',
           'Nur Windows 10 und 11 in 64 Bit; die Vergleichsseite des Herstellers nennt Mac als „later“ und erwähnt keine Linux-Version.',
@@ -449,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Hersteller: TecAdRise, dessen Seite mit den Bedingungen eine Geschäftsadresse in Polen nennt; der Ansprechpartner zeichnet mit Chris, ohne Nachnamen oder Funktion.',
-          'Letztes Upstream-Update: Version 0.1.16 am 17. Dezember 2026 (GitHub-Tag v0.1.16 und Installer-Metadaten, gelesen am 22. Dezember 2026), daher gilt keine Warnung vor einem veralteten Projekt.',
+          'Letztes Upstream-Update: Version 0.1.16 am 17. Dezember 2026 (GitHub-Tag v0.1.16 und Installer-Metadaten), daher gilt keine Warnung vor einem veralteten Projekt.',
           `Bilanz: Versions-Tags von v0.1.3 bis v0.1.16 seit Anlage des Repositorys am 19. September 2026; GitHub-Sterne am 22. Dezember 2026: ${st.de('tecadrisebot')}, offene Issues: 0.`,
           'Lizenz: MIT, der gesamte Quellcode kann gelesen, geforkt und neu gebaut werden.',
           'Sprachen: README und Produktseite sind auf Englisch, die Website hat eine polnische Fassung; PromptQuorum fand am 22. Dezember 2026 keinen Hinweis auf eine japanische, koreanische oder deutsche Oberfläche.',
@@ -458,7 +458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension beruht auf dem GitHub-Repository (README, Changelog, package.json, Release- und Tag-Daten aus der GitHub-API), den Installer-Metadaten sowie der Produkt-, Vergleichs- und Bedingungsseite auf tecadrise.ai und der SDK-Dokumentation, jeweils gelesen am 22. Dezember 2026, ergänzt um Aussagen, die der Hersteller am 28. Oktober 2026 geschickt hat. PromptQuorum hat die App nicht ausgeführt; es hat die SHA-256-Prüfsumme des heruntergeladenen Installers mit dem Wert in den Installer-Metadaten verglichen. Der Hersteller hat die Fassung dieser Seite vom 28. Oktober 2026 geprüft, diesen aktualisierten Text aber nicht.',
+            text: 'Diese Rezension beruht auf dem GitHub-Repository (README, Changelog, package.json, Release- und Tag-Daten aus der GitHub-API), den Installer-Metadaten sowie der Produkt-, Vergleichs- und Bedingungsseite auf [tecadrise.ai](https://tecadrise.ai) und der SDK-Dokumentation, jeweils gelesen am 22. Dezember 2026, ergänzt um Aussagen, die der Hersteller am 28. Oktober 2026 geschickt hat. PromptQuorum hat die App nicht ausgeführt; es hat die SHA-256-Prüfsumme des heruntergeladenen Installers mit dem Wert in den Installer-Metadaten verglichen. Der Hersteller hat die Fassung dieser Seite vom 28. Oktober 2026 geprüft, diesen aktualisierten Text aber nicht.',
           },
         ],
       },
@@ -474,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Bezugsquelle',
         content: [
-          '**TecAdRiseBot wird als Windows-Installer (64 Bit) auf der Website des Herstellers angeboten, der Quellcode liegt auf GitHub; wer aus dem Quellcode baut, braucht ein Terminal und Node.js.** In GitHub Releases sind nur zwei der Versions-Tags als Release geführt (v0.1.14 und v0.1.15), der Installer selbst liegt auf tecadrise.ai.',
+          '**TecAdRiseBot wird als Windows-Installer (64 Bit) auf der Website des Herstellers angeboten, der Quellcode liegt auf GitHub; wer aus dem Quellcode baut, braucht ein Terminal und Node.js.** In GitHub Releases sind nur zwei der Versions-Tags als Release geführt (v0.1.14 und v0.1.15), der Installer selbst liegt auf [tecadrise.ai](https://tecadrise.ai).',
         ],
         columns: ['Posten', 'Bezugsquelle'],
         rows: [
@@ -499,7 +499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Posten': 'Läufe mit eigenem Schlüssel', 'Kosten': 'Vom Anbieter abgerechnet' },
           { 'Posten': 'Nutzungstabelle in der App', 'Kosten': 'Lokales Token-Protokoll, keine Rechnung' },
         ],
-        note: 'PromptQuorum konnte aktuelle Cursor-Tarifpreise nicht lesen: cursor.com/pricing leitete am 22. Dezember 2026 auf grok.com/pricing weiter, und diese Seite nannte Cursor nicht. Prüfen Sie Ihr eigenes Nutzungs-Dashboard, bevor Sie zeitgesteuerte Agenten laufen lassen, denn Routinen können unbeaufsichtigt viele Anfragen senden.',
+        note: 'PromptQuorum konnte aktuelle Cursor-Tarifpreise nicht lesen: [cursor.com/pricing](https://cursor.com/pricing) leitete am 22. Dezember 2026 auf [grok.com/pricing](https://grok.com/pricing) weiter, und diese Seite nannte Cursor nicht. Prüfen Sie Ihr eigenes Nutzungs-Dashboard, bevor Sie zeitgesteuerte Agenten laufen lassen, denn Routinen können unbeaufsichtigt viele Anfragen senden. grok.com gab am 30. November 2026 bekannt, dass Cursor jetzt Grok Build heißt ([Ankündigung](https://grok.com/news/cursor-is-now-grok-build)); README und Changelog von TecAdRiseBot verwenden weiterhin den Namen Cursor.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -510,7 +510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Installer herunterladen',
-            whyItMatters: 'Laut README ist der Installationsweg der Windows-Installer (64 Bit) von der Produktseite, für Windows 10 oder 11; beim Start prüft die App auf tecadrise.ai, ob ein neuerer Installer vorliegt.',
+            whyItMatters: 'Laut README ist der Installationsweg der Windows-Installer (64 Bit) von der Produktseite, für Windows 10 oder 11; beim Start prüft die App auf [tecadrise.ai](https://tecadrise.ai), ob ein neuerer Installer vorliegt.',
           },
           {
             title: 'Schlüssel hinterlegen',
@@ -551,11 +551,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Was lokal läuft und was an gehostete Dienste geht',
         content: [
-          '**Laut SDK-Dokumentation läuft die gesamte Inferenz in beiden Modi, lokal wie Cloud, über gehostete Modelle; die Formulierung „runs locally“ auf der TecAdRiseBot-Website beschreibt daher die App und ihre Dateien, nicht das Modell.** Die Seite liegt jetzt auf docs.grok.com unter dem Titel „Grok Build TypeScript SDK“ (cursor.com/docs/sdk/typescript leitete am 22. Dezember 2026 dorthin weiter) und lautet „All inference goes through Grok Build\'s hosted models in both modes“; Paket- und Variablennamen behalten die Cursor-Namen, etwa CURSOR_API_KEY. Bei Agenten mit eigenem Schlüssel gehen Prompts an den Anbieter, dessen Schlüssel Sie gespeichert haben: Die README nennt Presets für Hugging Face, OpenRouter, OpenAI, Claude und NVIDIA NIM, und der Changelog ergänzt in Version 0.1.7 (3. Dezember 2026) ein eigenes Anbieter-Preset. Die README dokumentiert keinen lokalen Modellserver, und PromptQuorum hat nicht getestet, ob ein eigenes Preset auf einen solchen zeigen kann.',
-          'Laut README bleiben auf dem PC: die Chat-Datenbank, die Agentenkonfiguration, das Gedächtnis, die Arbeitsbereiche und die Token-Tabelle. API-Schlüssel, Sandbox-Token und das Token der Control Plane liegen in einer verschlüsselten secrets.bin mit Electron safeStorage; laut Changelog zu 0.1.8 wird die Datei nicht im Klartext geschrieben, wenn die Verschlüsselung des Betriebssystems fehlt. Laut README kontaktiert die App beim Start tecadrise.ai, um latest.json zu lesen und nach einem neueren Installer zu suchen.',
+          '**Laut SDK-Dokumentation läuft die gesamte Inferenz in beiden Modi, lokal wie Cloud, über gehostete Modelle; die Formulierung „runs locally“ auf der TecAdRiseBot-Website beschreibt daher die App und ihre Dateien, nicht das Modell.** Die Seite liegt jetzt auf [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript) unter dem Titel „Grok Build TypeScript SDK“ ([cursor.com/docs/sdk/typescript](https://cursor.com/docs/sdk/typescript) leitete am 22. Dezember 2026 dorthin weiter) und lautet „All inference goes through Grok Build\'s hosted models in both modes“; Paket- und Variablennamen behalten die Cursor-Namen, etwa CURSOR_API_KEY. Bei Agenten mit eigenem Schlüssel gehen Prompts an den Anbieter, dessen Schlüssel Sie gespeichert haben: Die README nennt Presets für Hugging Face, OpenRouter, OpenAI, Claude und NVIDIA NIM, und der Changelog ergänzt in Version 0.1.7 (3. Dezember 2026) ein eigenes Anbieter-Preset. Die README dokumentiert keinen lokalen Modellserver, und PromptQuorum hat nicht getestet, ob ein eigenes Preset auf einen solchen zeigen kann.',
+          'Laut README bleiben auf dem PC: die Chat-Datenbank, die Agentenkonfiguration, das Gedächtnis, die Arbeitsbereiche und die Token-Tabelle. API-Schlüssel, Sandbox-Token und das Token der Control Plane liegen in einer verschlüsselten secrets.bin mit Electron safeStorage; laut Changelog zu 0.1.8 wird die Datei nicht im Klartext geschrieben, wenn die Verschlüsselung des Betriebssystems fehlt. Laut README kontaktiert die App beim Start [tecadrise.ai](https://tecadrise.ai), um latest.json zu lesen und nach einem neueren Installer zu suchen.',
           'Die Steuer-API lauscht auf 127.0.0.1, Port 8787. Seit 0.1.13 (12. Dezember 2026) verlangt jeder Aufruf außer der Health-Abfrage ein rollenbezogenes Bearer-Token und durchläuft Host- und Origin-Prüfungen, so docs/control-plane.md im Repository; die Produktseite, gelesen am 22. Dezember 2026, sagt weiterhin „no auth“, was vom Repository abweicht. Der Changelog zu 0.1.16 nennt weitere Sicherheitskorrekturen bei Token, Bildverarbeitung und Weiterleitungen.',
           'Agenten können auf dem PC handeln. README und Doku beschreiben lokale Shell- und Dateiwerkzeuge für Agenten ohne Sandbox; ARCHITECTURE.md weist Agenten an, nur in ihrem Arbeitsbereich zu schreiben, was eine Anweisung an den Agenten ist, keine technische Grenze, die PromptQuorum bestätigen konnte. Die optionale Sandbox führt Befehle über sandbox-mcp (MIT, Repository am 6. Dezember 2026 angelegt) in einer MicroVM aus; dessen README nennt Linux mit KVM als Voraussetzung, und die App verbindet sich per Serveradresse, TLS-Fingerabdruck und Admin-Schlüssel, die MicroVM ist also nicht Teil des Windows-Installers. PromptQuorum hat nicht geprüft, ob sandbox-mcp auf demselben Windows-PC laufen kann.',
-          'Die einzige Richtlinie, die die Website verlinkt, sind die unternehmensweiten „Terms of Service & Privacy Policy“ unter tecadrise.ai/terms mit der Datumsangabe „January 2025“ in der Kopfzeile und einem eigenen Abschnitt zu einer Chrome-Erweiterung vom März 2026. PromptQuorum fand dort am 22. Dezember 2026 keinen Abschnitt zu TecAdRiseBot; die Richtlinie beschreibt also den Datenfluss der App nicht. Sie nennt TecAdRise, Wysoka, Polen als Diensteanbieter und Verantwortlichen, bestimmt polnisches Recht für die Bedingungen und verweist Beschwerden an die polnische Datenschutzbehörde (UODO).',
+          'Die einzige Richtlinie, die die Website verlinkt, sind die unternehmensweiten „Terms of Service & Privacy Policy“ unter [tecadrise.ai/terms](https://tecadrise.ai/terms) mit der Datumsangabe „January 2025“ in der Kopfzeile und einem eigenen Abschnitt zu einer Chrome-Erweiterung vom März 2026. PromptQuorum fand dort am 22. Dezember 2026 keinen Abschnitt zu TecAdRiseBot; die Richtlinie beschreibt also den Datenfluss der App nicht. Sie nennt TecAdRise, Wysoka, Polen als Diensteanbieter und Verantwortlichen, bestimmt polnisches Recht für die Bedingungen und verweist Beschwerden an die polnische Datenschutzbehörde (UODO).',
         ],
         callouts: [
           {
@@ -587,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[Atomic Bot](/de/power-local-llm/atomic-bot-review)', 'Bekannt für': 'Installer-basierte Desktop- und Mobil-App, die den OpenClaw-Agenten-Stack verpackt, mit lokalem oder kostenpflichtigem Cloud-Modus' },
           { 'Tool': '[Multica](/de/power-local-llm/multica-review)', 'Bekannt für': 'Selbst gehosteter Arbeitsbereich, um Aufgaben für Coding-Agenten wie Claude Code und Cursor zu vergeben und zu prüfen' },
         ],
-        note: 'Diese Liste zeigt Tools aus demselben Verzeichnissegment, kein PromptQuorum-Ranking. Der wichtigste Unterschied zu den ersten drei ist die Modellquelle: Sie dokumentieren lokale Backends oder eine Option für lokale Modelle, während TecAdRiseBot nur gehostete Wege dokumentiert. Übersichten Dritter zu Grok-Bot-Alternativen, gelesen am 22. Dezember 2026 (ScriptByAI, OpenAlternative), führen weitere Open-Source-Desktop-Agenten auf, von denen einige Ollama- oder LM-Studio-Anbindungen beschreiben; PromptQuorum hat diese Angaben nicht überprüft. Den vollständigen Katalog finden Sie im [Verzeichnis lokaler LLM-Software](/de/directory).',
+        note: 'Diese Liste zeigt Tools aus demselben Verzeichnissegment, kein PromptQuorum-Ranking. Der wichtigste Unterschied zu den ersten drei ist die Modellquelle: Sie dokumentieren lokale Backends oder eine Option für lokale Modelle, während TecAdRiseBot nur gehostete Wege dokumentiert. Ein Drittanbieter-Verzeichnis von Grok-Bot-Alternativen, [OpenAlternative](https://openalternative.co/alternatives/grok-bot), gelesen am 22. Dezember 2026, führt weitere Open-Source-Desktop-Agenten auf, von denen einige Ollama- oder LM-Studio-Anbindungen beschreiben; PromptQuorum hat diese Angaben nicht überprüft. Den vollständigen Katalog finden Sie im [Verzeichnis lokaler LLM-Software](/de/directory).',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -639,7 +639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Hat sie etwas mit Cursor oder xAI zu tun?',
-            a: 'Die Produktseite gibt an, die App sei unabhängig und kein offizielles Grok-, xAI- oder Cursor-Produkt. Sie hängt aber vom öffentlichen Cursor SDK ab, dessen Dokumentation jetzt auf docs.grok.com liegt, und von einem Schlüssel für einen gehosteten Modelldienst.',
+            a: 'Die Produktseite gibt an, die App sei unabhängig und kein offizielles Grok-, xAI- oder Cursor-Produkt. Sie hängt aber vom öffentlichen Cursor SDK ab, dessen Dokumentation jetzt auf [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript) liegt, und von einem Schlüssel für einen gehosteten Modelldienst.',
           },
           {
             q: 'Wird es eine Mac- oder Linux-Version geben?',
@@ -694,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Reseña de TecAdRiseBot: escritorio multiagente gratuito con licencia MIT para Windows, con instalador, SDK de Cursor o tu clave y API local con Bearer.',
     twitterDescription:
-      'Reseña de TecAdRiseBot: un escritorio gratuito y de código abierto para Windows con agentes de IA con nombre. La versión 0.1.16 tiene instalador, pero sus vías de modelo documentadas son servicios alojados. Privacidad, sandbox y lo que no pudimos confirmar.',
+      'Reseña de TecAdRiseBot: un escritorio gratuito y de código abierto para Windows con agentes de IA con nombre. La versión 0.1.16 tiene instalador, pero sus vías de modelo documentadas son servicios alojados. Privacidad, sandbox y lo que PromptQuorum no pudo confirmar.',
     audience:
       'Usuarios de Windows y desarrolladores que quieren ejecutar varios agentes de IA programados desde una sola app de escritorio y necesitan saber qué se queda en el PC, qué va a servicios de modelos alojados y cuánto cuesta configurarla.',
     readTime: '10 min de lectura',
@@ -716,7 +716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Es TecAdRiseBot una app de LLM local?',
         answer:
-          'No en el sentido de ejecutar un modelo en tu propio hardware: el README nombra solo vías alojadas, el SDK de Cursor y ajustes preestablecidos alojados para tu propia clave, así que los prompts y el contexto salen del PC en cada turno. Lo que se queda en local es la app, los ajustes de los agentes, las notas de memoria, los espacios de trabajo, la base de datos del chat y la programación.',
+          'No en el sentido de ejecutar un modelo en tu propio hardware: el README documenta solo vías alojadas, el SDK de Cursor y ajustes preestablecidos alojados para tu propia clave, así que en esas vías los prompts y el contexto salen del PC en cada turno; no documenta ningún servidor de modelos local. Lo que se queda en local es la app, los ajustes de los agentes, las notas de memoria, los espacios de trabajo, la base de datos del chat y la programación.',
         bullets: [
           'Instalador de Windows en la [página del producto](https://tecadrise.ai/products/tecadrisebot) o código fuente en [GitHub](https://github.com/tecadrise-ai/TecAdRiseBot); la versión 0.1.16 se publicó el 17 de diciembre de 2026.',
           'Solo Windows 10 y 11 de 64 bits; la página comparativa del fabricante indica Mac como "later" y no menciona ninguna versión para Linux.',
@@ -761,7 +761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Fabricante: TecAdRise, cuya página de condiciones indica una dirección comercial en Polonia; el contacto firma como Chris, sin apellido ni cargo.',
-          'Última actualización upstream: versión 0.1.16 el 17 de diciembre de 2026 (etiqueta v0.1.16 de GitHub y metadatos del instalador, leídos el 22 de diciembre de 2026), por lo que no se aplica ninguna advertencia de proyecto abandonado.',
+          'Última actualización upstream: versión 0.1.16 el 17 de diciembre de 2026 (etiqueta v0.1.16 de GitHub y metadatos del instalador), por lo que no se aplica ninguna advertencia de proyecto abandonado.',
           `Trayectoria: etiquetas de versión de v0.1.3 a v0.1.16 desde que se creó el repositorio el 19 de septiembre de 2026; estrellas en GitHub el 22 de diciembre de 2026: ${st.es('tecadrisebot')}, incidencias abiertas: 0.`,
           'Licencia: MIT, así que el código fuente completo se puede leer, bifurcar y recompilar.',
           'Idiomas: el README y la página del producto están en inglés y el sitio tiene versión en polaco; PromptQuorum no encontró mención de una interfaz en japonés, coreano o alemán el 22 de diciembre de 2026.',
@@ -770,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el repositorio de GitHub (README, changelog, package.json, datos de releases y etiquetas de la API de GitHub), los metadatos del instalador y las páginas de producto, comparativa y condiciones de tecadrise.ai, y la documentación del SDK, todo leído el 22 de diciembre de 2026, más las declaraciones que el fabricante envió el 28 de octubre de 2026. PromptQuorum no ha ejecutado la app; comparó el SHA-256 del instalador descargado con el valor de los metadatos del instalador. El fabricante revisó la versión de esta página del 28 de octubre de 2026 y no ha revisado este texto actualizado.',
+            text: 'Esta reseña se basa en el repositorio de GitHub (README, changelog, package.json, datos de releases y etiquetas de la API de GitHub), los metadatos del instalador y las páginas de producto, comparativa y condiciones de [tecadrise.ai](https://tecadrise.ai), y la documentación del SDK, todo leído el 22 de diciembre de 2026, más las declaraciones que el fabricante envió el 28 de octubre de 2026. PromptQuorum no ha ejecutado la app; comparó el SHA-256 del instalador descargado con el valor de los metadatos del instalador. El fabricante revisó la versión de esta página del 28 de octubre de 2026 y no ha revisado este texto actualizado.',
           },
         ],
       },
@@ -786,7 +786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Dónde conseguirlo',
         content: [
-          '**TecAdRiseBot se ofrece como instalador de Windows de 64 bits en el sitio del fabricante y el código fuente está en GitHub; compilar desde el código fuente requiere un terminal y Node.js.** GitHub Releases solo lista dos de las etiquetas de versión como releases (v0.1.14 y v0.1.15), y el propio instalador está alojado en tecadrise.ai.',
+          '**TecAdRiseBot se ofrece como instalador de Windows de 64 bits en el sitio del fabricante y el código fuente está en GitHub; compilar desde el código fuente requiere un terminal y Node.js.** GitHub Releases solo lista dos de las etiquetas de versión como releases (v0.1.14 y v0.1.15), y el propio instalador está alojado en [tecadrise.ai](https://tecadrise.ai).',
         ],
         columns: ['Elemento', 'Dónde conseguirlo'],
         rows: [
@@ -811,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Elemento': 'Ejecuciones con clave propia', 'Coste': 'Las factura tu proveedor' },
           { 'Elemento': 'Tabla de uso de la app', 'Coste': 'Registro local de tokens, no una factura' },
         ],
-        note: 'PromptQuorum no pudo leer los precios actuales de los planes de Cursor: el 22 de diciembre de 2026 cursor.com/pricing redirigía a grok.com/pricing, que no mencionaba Cursor. Revisa tu propio panel de uso antes de ejecutar agentes programados, porque las rutinas pueden enviar muchas solicitudes sin supervisión.',
+        note: 'PromptQuorum no pudo leer los precios actuales de los planes de Cursor: el 22 de diciembre de 2026 [cursor.com/pricing](https://cursor.com/pricing) redirigía a [grok.com/pricing](https://grok.com/pricing), que no mencionaba Cursor. Revisa tu propio panel de uso antes de ejecutar agentes programados, porque las rutinas pueden enviar muchas solicitudes sin supervisión. grok.com anunció el 30 de noviembre de 2026 que Cursor ahora es Grok Build ([anuncio](https://grok.com/news/cursor-is-now-grok-build)); el README y el changelog de TecAdRiseBot siguen usando el nombre Cursor.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -822,7 +822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Descarga el instalador',
-            whyItMatters: 'La vía de instalación del README es el instalador de Windows de 64 bits de la página del producto, para Windows 10 u 11; al iniciarse, la app consulta en tecadrise.ai si hay un instalador más reciente.',
+            whyItMatters: 'La vía de instalación del README es el instalador de Windows de 64 bits de la página del producto, para Windows 10 u 11; al iniciarse, la app consulta en [tecadrise.ai](https://tecadrise.ai) si hay un instalador más reciente.',
           },
           {
             title: 'Añade una clave',
@@ -863,11 +863,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Qué se ejecuta en local y qué va a servicios alojados',
         content: [
-          '**La documentación del SDK dice que toda la inferencia pasa por modelos alojados tanto en su modo local como en el modo en la nube, así que la expresión "runs locally" del sitio de TecAdRiseBot describe la app y sus archivos, no el modelo.** La página está ahora en docs.grok.com con el título "Grok Build TypeScript SDK" (cursor.com/docs/sdk/typescript redirigía allí el 22 de diciembre de 2026) y dice "All inference goes through Grok Build\'s hosted models in both modes"; los nombres de paquete y variables conservan los de Cursor, por ejemplo CURSOR_API_KEY. Con agentes de clave propia, los prompts van al proveedor cuya clave guardaste: el README lista ajustes preestablecidos para Hugging Face, OpenRouter, OpenAI, Claude y NVIDIA NIM, y el changelog añade un preset de proveedor personalizado en la versión 0.1.7 (3 de diciembre de 2026). El README no documenta un servidor de modelos local, y PromptQuorum no probó si un preset personalizado puede apuntar a uno.',
-          'Según el README, en el PC se quedan la base de datos del chat, la configuración de los agentes, la memoria, los espacios de trabajo y la tabla de tokens. Las claves de API, los tokens del sandbox y el token del control plane se guardan en un secrets.bin cifrado con Electron safeStorage, y el changelog de 0.1.8 dice que el archivo no se escribe en texto plano si no hay cifrado del sistema operativo. Según el README, la app contacta con tecadrise.ai al iniciarse para leer latest.json y buscar un instalador más reciente.',
+          '**La documentación del SDK dice que toda la inferencia pasa por modelos alojados tanto en su modo local como en el modo en la nube, así que la expresión "runs locally" del sitio de TecAdRiseBot describe la app y sus archivos, no el modelo.** La página está ahora en [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript) con el título "Grok Build TypeScript SDK" ([cursor.com/docs/sdk/typescript](https://cursor.com/docs/sdk/typescript) redirigía allí el 22 de diciembre de 2026) y dice "All inference goes through Grok Build\'s hosted models in both modes"; los nombres de paquete y variables conservan los de Cursor, por ejemplo CURSOR_API_KEY. Con agentes de clave propia, los prompts van al proveedor cuya clave guardaste: el README lista ajustes preestablecidos para Hugging Face, OpenRouter, OpenAI, Claude y NVIDIA NIM, y el changelog añade un preset de proveedor personalizado en la versión 0.1.7 (3 de diciembre de 2026). El README no documenta un servidor de modelos local, y PromptQuorum no probó si un preset personalizado puede apuntar a uno.',
+          'Según el README, en el PC se quedan la base de datos del chat, la configuración de los agentes, la memoria, los espacios de trabajo y la tabla de tokens. Las claves de API, los tokens del sandbox y el token del control plane se guardan en un secrets.bin cifrado con Electron safeStorage, y el changelog de 0.1.8 dice que el archivo no se escribe en texto plano si no hay cifrado del sistema operativo. Según el README, la app contacta con [tecadrise.ai](https://tecadrise.ai) al iniciarse para leer latest.json y buscar un instalador más reciente.',
           'La API de control escucha en 127.0.0.1, puerto 8787. Desde la 0.1.13 (12 de diciembre de 2026) toda llamada, salvo la comprobación de salud, necesita un token Bearer por rol y pasa comprobaciones de Host y Origin, según docs/control-plane.md del repositorio; la página del producto, leída el 22 de diciembre de 2026, sigue diciendo "no auth", lo que difiere del repositorio. El changelog de 0.1.16 lista más correcciones de seguridad sobre tokens, manejo de imágenes y redirecciones.',
           'Los agentes pueden actuar en el PC. El README y la documentación describen herramientas locales de shell y archivos para agentes sin Sandbox; ARCHITECTURE.md indica a los agentes que escriban solo en su espacio de trabajo, lo cual es una instrucción al agente, no un límite técnico que PromptQuorum pudiera confirmar. El sandbox opcional ejecuta comandos en una microVM mediante sandbox-mcp (MIT, repositorio creado el 6 de diciembre de 2026); su README indica Linux con KVM como requisito y la app se conecta por dirección del servidor, huella TLS y clave de administrador, así que la microVM no forma parte del instalador de Windows. PromptQuorum no comprobó si sandbox-mcp puede ejecutarse en el mismo PC con Windows.',
-          'La única política que enlaza el sitio son los "Terms of Service & Privacy Policy" de la empresa en tecadrise.ai/terms, con la fecha "January 2025" en el encabezado y una sección aparte para una extensión de Chrome fechada en marzo de 2026. PromptQuorum no encontró allí ninguna sección sobre TecAdRiseBot el 22 de diciembre de 2026, así que no describe el flujo de datos de la app. Nombra a TecAdRise, Wysoka, Polonia, como proveedor del servicio y responsable del tratamiento, indica que las condiciones se rigen por la ley polaca y remite las reclamaciones a la autoridad polaca de protección de datos (UODO).',
+          'La única política que enlaza el sitio son los "Terms of Service & Privacy Policy" de la empresa en [tecadrise.ai/terms](https://tecadrise.ai/terms), con la fecha "January 2025" en el encabezado y una sección aparte para una extensión de Chrome fechada en marzo de 2026. PromptQuorum no encontró allí ninguna sección sobre TecAdRiseBot el 22 de diciembre de 2026, así que no describe el flujo de datos de la app. Nombra a TecAdRise, Wysoka, Polonia, como proveedor del servicio y responsable del tratamiento, indica que las condiciones se rigen por la ley polaca y remite las reclamaciones a la autoridad polaca de protección de datos (UODO).',
         ],
         callouts: [
           {
@@ -899,7 +899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Herramienta': '[Atomic Bot](/es/power-local-llm/atomic-bot-review)', 'Conocida por': 'App de escritorio y móvil con instalador que empaqueta la pila de agentes OpenClaw, con modo local o en la nube de pago' },
           { 'Herramienta': '[Multica](/es/power-local-llm/multica-review)', 'Conocida por': 'Espacio de trabajo autoalojado para asignar y revisar el trabajo de agentes de programación como Claude Code y Cursor' },
         ],
-        note: 'Esta lista refleja herramientas del mismo segmento del directorio, no una clasificación de PromptQuorum. La diferencia principal con las tres primeras es el origen del modelo: ellas documentan backends locales o una opción de modelos locales, mientras que TecAdRiseBot documenta solo vías alojadas. Recopilatorios de terceros sobre alternativas a Grok Bot, leídos el 22 de diciembre de 2026 (ScriptByAI, OpenAlternative), listan otras apps de agentes de escritorio de código abierto, algunas de las cuales describen conexiones con Ollama o LM Studio; PromptQuorum no comprobó esas afirmaciones. Consulta el [Directorio de software de LLM locales](/es/directory) para ver el catálogo completo.',
+        note: 'Esta lista refleja herramientas del mismo segmento del directorio, no una clasificación de PromptQuorum. La diferencia principal con las tres primeras es el origen del modelo: ellas documentan backends locales o una opción de modelos locales, mientras que TecAdRiseBot documenta solo vías alojadas. Un directorio de terceros de alternativas a Grok Bot, [OpenAlternative](https://openalternative.co/alternatives/grok-bot), leído el 22 de diciembre de 2026, lista otras apps de agentes de escritorio de código abierto, algunas de las cuales describen conexiones con Ollama o LM Studio; PromptQuorum no comprobó esas afirmaciones. Consulta el [Directorio de software de LLM locales](/es/directory) para ver el catálogo completo.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -951,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Está relacionada con Cursor o xAI?',
-            a: 'La página del producto afirma que es independiente y no un producto oficial de Grok, xAI ni Cursor. Sí depende del SDK público de Cursor, cuya documentación está ahora en docs.grok.com, y de una clave para un servicio de modelos alojado.',
+            a: 'La página del producto afirma que es independiente y no un producto oficial de Grok, xAI ni Cursor. Sí depende del SDK público de Cursor, cuya documentación está ahora en [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript), y de una clave para un servicio de modelos alojado.',
           },
           {
             q: '¿Habrá versión para Mac o Linux?',
@@ -1006,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Avis TecAdRiseBot : bureau multi-agents gratuit sous licence MIT pour Windows, avec installateur, SDK Cursor ou clé perso et API locale à jeton Bearer.',
     twitterDescription:
-      'Avis TecAdRiseBot : un bureau Windows gratuit et open source pour agents IA nommés. La version 0.1.16 a un installateur, mais ses voies de modèle documentées sont des services hébergés. Confidentialité, sandbox et ce que nous n\'avons pas pu confirmer.',
+      'Avis TecAdRiseBot : un bureau Windows gratuit et open source pour agents IA nommés. La version 0.1.16 a un installateur, mais ses voies de modèle documentées sont des services hébergés. Confidentialité, sandbox et ce que PromptQuorum n\'a pas pu confirmer.',
     audience:
       'Utilisateurs de Windows et développeurs qui veulent faire tourner plusieurs agents IA planifiés depuis une seule application de bureau et qui doivent savoir ce qui reste sur le PC, ce qui part vers des services de modèles hébergés et ce que demande la mise en place.',
     readTime: '10 min de lecture',
@@ -1028,7 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'TecAdRiseBot est-elle une application de LLM local ?',
         answer:
-          'Pas au sens où un modèle tournerait sur votre propre matériel : le README ne nomme que des voies hébergées, le SDK Cursor et des préréglages hébergés pour votre propre clé, si bien que les prompts et le contexte quittent le PC à chaque tour. Ce qui reste en local, c\'est l\'application, les réglages des agents, les notes de mémoire, les espaces de travail, la base de données du chat et la planification.',
+          'Pas au sens où un modèle tournerait sur votre propre matériel : le README ne documente que des voies hébergées, le SDK Cursor et des préréglages hébergés pour votre propre clé, si bien que, sur ces voies, les prompts et le contexte quittent le PC à chaque tour ; il ne documente aucun serveur de modèle local. Ce qui reste en local, c\'est l\'application, les réglages des agents, les notes de mémoire, les espaces de travail, la base de données du chat et la planification.',
         bullets: [
           'Installateur Windows sur la [page produit](https://tecadrise.ai/products/tecadrisebot) ou code source sur [GitHub](https://github.com/tecadrise-ai/TecAdRiseBot) ; la version 0.1.16 est sortie le 17 décembre 2026.',
           'Windows 10 et 11 en 64 bits uniquement ; la page comparative de l\'éditeur indique Mac comme « later » et ne mentionne aucune version Linux.',
@@ -1073,7 +1073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Éditeur : TecAdRise, dont la page de conditions indique une adresse commerciale en Pologne ; le contact signe Chris, sans nom de famille ni fonction.',
-          'Dernière mise à jour en amont : version 0.1.16 le 17 décembre 2026 (tag GitHub v0.1.16 et métadonnées de l\'installateur, lus le 22 décembre 2026), donc aucun avertissement de projet inactif ne s\'applique.',
+          'Dernière mise à jour en amont : version 0.1.16 le 17 décembre 2026 (tag GitHub v0.1.16 et métadonnées de l\'installateur), donc aucun avertissement de projet inactif ne s\'applique.',
           `Historique : tags de version de v0.1.3 à v0.1.16 depuis la création du dépôt le 19 septembre 2026 ; étoiles GitHub au 22 décembre 2026 : ${st.fr('tecadrisebot')}, tickets ouverts : 0.`,
           'Licence : MIT, le code source complet peut donc être lu, forké et recompilé.',
           'Langues : le README et la page produit sont en anglais et le site a une version polonaise ; PromptQuorum n\'a trouvé aucune mention d\'une interface en japonais, en coréen ou en allemand le 22 décembre 2026.',
@@ -1082,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Cet avis s\'appuie sur le dépôt GitHub (README, changelog, package.json, données de releases et de tags issues de l\'API GitHub), les métadonnées de l\'installateur, les pages produit, comparative et de conditions de tecadrise.ai et la documentation du SDK, le tout lu le 22 décembre 2026, ainsi que des déclarations envoyées par l\'éditeur le 28 octobre 2026. PromptQuorum n\'a pas exécuté l\'application ; il a comparé le SHA-256 de l\'installateur téléchargé à la valeur des métadonnées de l\'installateur. L\'éditeur a relu la version de cette page du 28 octobre 2026 et n\'a pas relu ce texte mis à jour.',
+            text: 'Cet avis s\'appuie sur le dépôt GitHub (README, changelog, package.json, données de releases et de tags issues de l\'API GitHub), les métadonnées de l\'installateur, les pages produit, comparative et de conditions de [tecadrise.ai](https://tecadrise.ai) et la documentation du SDK, le tout lu le 22 décembre 2026, ainsi que des déclarations envoyées par l\'éditeur le 28 octobre 2026. PromptQuorum n\'a pas exécuté l\'application ; il a comparé le SHA-256 de l\'installateur téléchargé à la valeur des métadonnées de l\'installateur. L\'éditeur a relu la version de cette page du 28 octobre 2026 et n\'a pas relu ce texte mis à jour.',
           },
         ],
       },
@@ -1098,7 +1098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Où l\'obtenir',
         content: [
-          '**TecAdRiseBot est proposé sous forme d\'installateur Windows 64 bits sur le site de l\'éditeur et le code source est sur GitHub ; compiler depuis les sources demande un terminal et Node.js.** GitHub Releases ne liste que deux des tags de version comme releases (v0.1.14 et v0.1.15), et l\'installateur lui-même est hébergé sur tecadrise.ai.',
+          '**TecAdRiseBot est proposé sous forme d\'installateur Windows 64 bits sur le site de l\'éditeur et le code source est sur GitHub ; compiler depuis les sources demande un terminal et Node.js.** GitHub Releases ne liste que deux des tags de version comme releases (v0.1.14 et v0.1.15), et l\'installateur lui-même est hébergé sur [tecadrise.ai](https://tecadrise.ai).',
         ],
         columns: ['Élément', 'Où l\'obtenir'],
         rows: [
@@ -1123,7 +1123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Élément': 'Exécutions à clé personnelle', 'Coût': 'Facturées par votre fournisseur' },
           { 'Élément': 'Tableau d\'usage de l\'app', 'Coût': 'Journal local de tokens, pas une facture' },
         ],
-        note: 'PromptQuorum n\'a pas pu lire les prix actuels des forfaits Cursor : le 22 décembre 2026, cursor.com/pricing redirigeait vers grok.com/pricing, qui ne mentionnait pas Cursor. Consultez votre propre tableau de bord d\'usage avant de lancer des agents planifiés, car les routines peuvent envoyer de nombreuses requêtes sans surveillance.',
+        note: 'PromptQuorum n\'a pas pu lire les prix actuels des forfaits Cursor : le 22 décembre 2026, [cursor.com/pricing](https://cursor.com/pricing) redirigeait vers [grok.com/pricing](https://grok.com/pricing), qui ne mentionnait pas Cursor. Consultez votre propre tableau de bord d\'usage avant de lancer des agents planifiés, car les routines peuvent envoyer de nombreuses requêtes sans surveillance. grok.com a annoncé le 30 novembre 2026 que Cursor devient Grok Build ([annonce](https://grok.com/news/cursor-is-now-grok-build)) ; le README et le changelog de TecAdRiseBot emploient toujours le nom Cursor.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1134,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Téléchargez l\'installateur',
-            whyItMatters: 'La voie d\'installation du README est l\'installateur Windows 64 bits de la page produit, pour Windows 10 ou 11 ; au démarrage, l\'application vérifie sur tecadrise.ai si un installateur plus récent existe.',
+            whyItMatters: 'La voie d\'installation du README est l\'installateur Windows 64 bits de la page produit, pour Windows 10 ou 11 ; au démarrage, l\'application vérifie sur [tecadrise.ai](https://tecadrise.ai) si un installateur plus récent existe.',
           },
           {
             title: 'Ajoutez une clé',
@@ -1175,11 +1175,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Ce qui tourne en local et ce qui part vers des services hébergés',
         content: [
-          '**La documentation du SDK indique que toute l\'inférence passe par des modèles hébergés, aussi bien en mode local qu\'en mode cloud ; la formule « runs locally » du site de TecAdRiseBot décrit donc l\'application et ses fichiers, pas le modèle.** La page se trouve désormais sur docs.grok.com sous le titre « Grok Build TypeScript SDK » (cursor.com/docs/sdk/typescript y redirigeait le 22 décembre 2026) et indique « All inference goes through Grok Build\'s hosted models in both modes » ; les noms de paquet et de variable gardent les noms Cursor, par exemple CURSOR_API_KEY. Avec les agents à clé personnelle, les prompts partent chez le fournisseur dont vous avez enregistré la clé : le README liste des préréglages pour Hugging Face, OpenRouter, OpenAI, Claude et NVIDIA NIM, et le changelog ajoute un préréglage de fournisseur personnalisé dans la version 0.1.7 (3 décembre 2026). Le README ne documente aucun serveur de modèle local, et PromptQuorum n\'a pas testé si un préréglage personnalisé peut en viser un.',
-          'Selon le README, restent sur le PC : la base de données du chat, la configuration des agents, la mémoire, les espaces de travail et le tableau de tokens. Les clés d\'API, les jetons de sandbox et le jeton du control plane sont stockés dans un secrets.bin chiffré avec Electron safeStorage, et le changelog de la 0.1.8 indique que le fichier n\'est pas écrit en clair si le chiffrement du système est indisponible. Selon le README, l\'application contacte tecadrise.ai au démarrage pour lire latest.json et chercher un installateur plus récent.',
+          '**La documentation du SDK indique que toute l\'inférence passe par des modèles hébergés, aussi bien en mode local qu\'en mode cloud ; la formule « runs locally » du site de TecAdRiseBot décrit donc l\'application et ses fichiers, pas le modèle.** La page se trouve désormais sur [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript) sous le titre « Grok Build TypeScript SDK » ([cursor.com/docs/sdk/typescript](https://cursor.com/docs/sdk/typescript) y redirigeait le 22 décembre 2026) et indique « All inference goes through Grok Build\'s hosted models in both modes » ; les noms de paquet et de variable gardent les noms Cursor, par exemple CURSOR_API_KEY. Avec les agents à clé personnelle, les prompts partent chez le fournisseur dont vous avez enregistré la clé : le README liste des préréglages pour Hugging Face, OpenRouter, OpenAI, Claude et NVIDIA NIM, et le changelog ajoute un préréglage de fournisseur personnalisé dans la version 0.1.7 (3 décembre 2026). Le README ne documente aucun serveur de modèle local, et PromptQuorum n\'a pas testé si un préréglage personnalisé peut en viser un.',
+          'Selon le README, restent sur le PC : la base de données du chat, la configuration des agents, la mémoire, les espaces de travail et le tableau de tokens. Les clés d\'API, les jetons de sandbox et le jeton du control plane sont stockés dans un secrets.bin chiffré avec Electron safeStorage, et le changelog de la 0.1.8 indique que le fichier n\'est pas écrit en clair si le chiffrement du système est indisponible. Selon le README, l\'application contacte [tecadrise.ai](https://tecadrise.ai) au démarrage pour lire latest.json et chercher un installateur plus récent.',
           'L\'API de contrôle écoute sur 127.0.0.1, port 8787. Depuis la 0.1.13 (12 décembre 2026), chaque appel, hors sonde de santé, exige un jeton Bearer par rôle et passe des contrôles Host et Origin, d\'après docs/control-plane.md du dépôt ; la page produit, lue le 22 décembre 2026, dit toujours « no auth », ce qui diffère du dépôt. Le changelog de la 0.1.16 liste d\'autres correctifs de sécurité sur les jetons, le traitement des images et les redirections.',
           'Les agents peuvent agir sur le PC. Le README et la documentation décrivent des outils locaux de shell et de fichiers pour les agents sans Sandbox ; ARCHITECTURE.md demande aux agents d\'écrire uniquement dans leur espace de travail, ce qui est une consigne donnée à l\'agent, pas une limite technique que PromptQuorum ait pu confirmer. Le sandbox optionnel exécute les commandes dans une microVM via sandbox-mcp (MIT, dépôt créé le 6 décembre 2026) ; son README indique Linux avec KVM comme prérequis et l\'application s\'y connecte par adresse de serveur, empreinte TLS et clé d\'administration, de sorte que la microVM ne fait pas partie de l\'installateur Windows. PromptQuorum n\'a pas vérifié si sandbox-mcp peut tourner sur le même PC Windows.',
-          'La seule politique que le site lie est les « Terms of Service & Privacy Policy » de la société sur tecadrise.ai/terms, dont l\'en-tête porte la date « January 2025 », avec une section distincte pour une extension Chrome datée de mars 2026. PromptQuorum n\'y a trouvé aucune section sur TecAdRiseBot le 22 décembre 2026 ; elle ne décrit donc pas le flux de données de l\'application. Elle nomme TecAdRise, Wysoka, Pologne, comme prestataire et responsable du traitement, soumet les conditions au droit polonais et renvoie les réclamations à l\'autorité polonaise de protection des données (UODO).',
+          'La seule politique que le site lie est les « Terms of Service & Privacy Policy » de la société sur [tecadrise.ai/terms](https://tecadrise.ai/terms), dont l\'en-tête porte la date « January 2025 », avec une section distincte pour une extension Chrome datée de mars 2026. PromptQuorum n\'y a trouvé aucune section sur TecAdRiseBot le 22 décembre 2026 ; elle ne décrit donc pas le flux de données de l\'application. Elle nomme TecAdRise, Wysoka, Pologne, comme prestataire et responsable du traitement, soumet les conditions au droit polonais et renvoie les réclamations à l\'autorité polonaise de protection des données (UODO).',
         ],
         callouts: [
           {
@@ -1211,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Outil': '[Atomic Bot](/fr/power-local-llm/atomic-bot-review)', 'Connu pour': 'Application de bureau et mobile à installateur qui empaquette la pile d\'agents OpenClaw, avec mode local ou cloud payant' },
           { 'Outil': '[Multica](/fr/power-local-llm/multica-review)', 'Connu pour': 'Espace de travail auto-hébergé pour confier et relire le travail d\'agents de code comme Claude Code et Cursor' },
         ],
-        note: 'Cette liste reflète des outils du même segment de l\'annuaire, pas un classement de PromptQuorum. La principale différence avec les trois premiers est l\'origine du modèle : ils documentent des backends locaux ou une option de modèles locaux, alors que TecAdRiseBot ne documente que des voies hébergées. Des panoramas tiers des alternatives à Grok Bot, lus le 22 décembre 2026 (ScriptByAI, OpenAlternative), listent d\'autres applications d\'agents de bureau open source, dont certaines décrivent des connexions à Ollama ou LM Studio ; PromptQuorum n\'a pas vérifié ces affirmations. Le catalogue complet se trouve dans l\'[Annuaire des logiciels de LLM locaux](/fr/directory).',
+        note: 'Cette liste reflète des outils du même segment de l\'annuaire, pas un classement de PromptQuorum. La principale différence avec les trois premiers est l\'origine du modèle : ils documentent des backends locaux ou une option de modèles locaux, alors que TecAdRiseBot ne documente que des voies hébergées. Un annuaire tiers d\'alternatives à Grok Bot, [OpenAlternative](https://openalternative.co/alternatives/grok-bot), lu le 22 décembre 2026, liste d\'autres applications d\'agents de bureau open source, dont certaines décrivent des connexions à Ollama ou LM Studio ; PromptQuorum n\'a pas vérifié ces affirmations. Le catalogue complet se trouve dans l\'[Annuaire des logiciels de LLM locaux](/fr/directory).',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -1263,7 +1263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Est-il lié à Cursor ou à xAI ?',
-            a: 'La page produit affirme qu\'il est indépendant et n\'est pas un produit officiel de Grok, de xAI ou de Cursor. Il dépend en revanche du SDK public de Cursor, dont la documentation se trouve désormais sur docs.grok.com, et d\'une clé pour un service de modèles hébergé.',
+            a: 'La page produit affirme qu\'il est indépendant et n\'est pas un produit officiel de Grok, de xAI ou de Cursor. Il dépend en revanche du SDK public de Cursor, dont la documentation se trouve désormais sur [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript), et d\'une clé pour un service de modèles hébergé.',
           },
           {
             q: 'Y aura-t-il une version Mac ou Linux ?',
@@ -1340,7 +1340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'TecAdRiseBotはローカルLLMアプリですか?',
         answer:
-          'モデルが自分のハードウェア上で動くという意味ではありません。READMEが挙げるのはホスト型の経路、Cursor SDK、自分のキー用のホスト型プリセットだけで、プロンプトとコンテキストは毎ターンPCの外へ出ます。ローカルに残るのは、アプリ本体、エージェント設定、メモリノート、ワークスペース、チャットデータベース、スケジュールです。',
+          'モデルが自分のハードウェア上で動くという意味ではありません。READMEが記載しているのはホスト型の経路、Cursor SDK、自分のキー用のホスト型プリセットだけで、これらの経路ではプロンプトとコンテキストが毎ターンPCの外へ出ます。ローカルモデルサーバーは記載されていません。ローカルに残るのは、アプリ本体、エージェント設定、メモリノート、ワークスペース、チャットデータベース、スケジュールです。',
         bullets: [
           'Windowsインストーラーは[製品ページ](https://tecadrise.ai/products/tecadrisebot)、ソースコードは[GitHub](https://github.com/tecadrise-ai/TecAdRiseBot)で入手できます。バージョン0.1.16は2026年12月17日に公開されました。',
           '対応はWindows 10/11の64ビットのみです。開発元の比較ページはMacを「later」としており、Linux版には触れていません。',
@@ -1385,7 +1385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '開発元：TecAdRise。利用規約ページには、ポーランドの事業所住所が記載されています。窓口の担当者はChrisと署名していますが、姓や役職は示されていません。',
-          '最後のアップストリーム更新：2026年12月17日のバージョン0.1.16（GitHubタグv0.1.16とインストーラーのメタデータ、2026年12月22日に読み取り）。そのため、更新停止の警告は当てはまりません。',
+          '最後のアップストリーム更新：2026年12月17日のバージョン0.1.16（GitHubタグv0.1.16とインストーラーのメタデータ）。そのため、更新停止の警告は当てはまりません。',
           `実績：2026年9月19日のリポジトリ作成からv0.1.3〜v0.1.16のバージョンタグがあります。2026年12月22日時点のGitHubスターは${st.ja('tecadrisebot')}、未解決のIssueは0件です。`,
           'ライセンス：MITのため、ソースコード全体を読み、フォークし、再ビルドできます。',
           '言語：READMEと製品ページは英語で、サイトにはポーランド語版もあります。2026年12月22日の時点で、PromptQuorumは日本語のインターフェースや日本語の説明を見つけられませんでした。',
@@ -1394,7 +1394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'このレビューは、GitHubリポジトリ（README、変更履歴、package.json、GitHub APIのリリースとタグのデータ）、インストーラーのメタデータ、tecadrise.aiの製品ページ・比較ページ・利用規約ページ、SDKドキュメント（いずれも2026年12月22日に読み取り）と、開発元が2026年10月28日に送った説明に基づきます。PromptQuorumはアプリを実行しておらず、ダウンロードしたインストーラーのSHA-256をインストーラーのメタデータの値と照合しただけです。開発元は2026年10月28日版の本ページを確認しましたが、今回更新した本文は確認していません。',
+            text: 'このレビューは、GitHubリポジトリ（README、変更履歴、package.json、GitHub APIのリリースとタグのデータ）、インストーラーのメタデータ、[tecadrise.ai](https://tecadrise.ai)の製品ページ・比較ページ・利用規約ページ、SDKドキュメント（いずれも2026年12月22日に読み取り）と、開発元が2026年10月28日に送った説明に基づきます。PromptQuorumはアプリを実行しておらず、ダウンロードしたインストーラーのSHA-256をインストーラーのメタデータの値と照合しただけです。開発元は2026年10月28日版の本ページを確認しましたが、今回更新した本文は確認していません。',
           },
         ],
       },
@@ -1435,7 +1435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': '自分のキーの実行', '費用': '利用プロバイダーが課金' },
           { '項目': 'アプリの使用量表', '費用': 'ローカルのトークン記録（請求書ではない）' },
         ],
-        note: 'PromptQuorumはCursorの現在のプラン料金を読み取れませんでした。2026年12月22日の時点で、cursor.com/pricingはgrok.com/pricingへリダイレクトされ、そのページにCursorの記載はありませんでした。スケジュール実行のルーティンは放置したまま多数のリクエストを送ることがあるため、開始前にご自身の使用量ダッシュボードを確認してください。',
+        note: 'PromptQuorumはCursorの現在のプラン料金を読み取れませんでした。2026年12月22日の時点で、[cursor.com/pricing](https://cursor.com/pricing)はgrok.com/pricingへリダイレクトされ、そのページにCursorの記載はありませんでした。スケジュール実行のルーティンは放置したまま多数のリクエストを送ることがあるため、開始前にご自身の使用量ダッシュボードを確認してください。grok.comは2026年11月30日に、CursorがGrok Buildになったと発表しました（[発表](https://grok.com/news/cursor-is-now-grok-build)）。TecAdRiseBotのREADMEと変更履歴は引き続きCursorの名称を使っています。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1491,7 +1491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'READMEによると、チャットデータベース、エージェント設定、メモリ、ワークスペース、トークン表はPC上に残ります。APIキー、サンドボックストークン、制御プレーンのトークンは、Electron safeStorageで暗号化されたsecrets.binに保存されます。バージョン0.1.8の変更履歴は、OSの暗号化が使えない場合にファイルを平文で書き込まないと述べています。READMEによると、アプリは起動時にtecadrise.aiへlatest.jsonを取りに行き、新しいインストーラーがないか確認します。',
           '制御APIは127.0.0.1のポート8787で待ち受けます。リポジトリのdocs/control-plane.mdによると、バージョン0.1.13（2026年12月12日）以降は、ヘルスプローブを除くすべての呼び出しにロール別のBearerトークンが必要で、HostとOriginのチェックも通ります。2026年12月22日に読み取った製品ページはいまも「no auth」と述べており、リポジトリとは食い違っています。0.1.16の変更履歴には、トークン、画像処理、リダイレクトに関するセキュリティ修正が追加で並んでいます。',
           'エージェントはPC上で操作を実行できます。READMEとドキュメントは、Sandboxを使わないエージェント向けにローカルのシェルとファイルのツールを説明しています。ARCHITECTURE.mdはエージェントに自分のワークスペースにだけ書き込むよう指示していますが、これはエージェントへの指示であり、PromptQuorumが確認できた技術的な制限ではありません。任意のサンドボックスは、sandbox-mcp（MIT、リポジトリは2026年12月6日に作成）を通じてmicroVM内でコマンドを実行します。そのREADMEは前提条件をKVM付きのLinuxとしており、アプリはサーバーアドレス、TLSフィンガープリント、管理キーで接続するため、microVMはWindowsインストーラーには含まれません。sandbox-mcpが同じWindows PCで動くかどうかは、PromptQuorumでは確認していません。',
-          'サイトがリンクする唯一のポリシーは、tecadrise.ai/termsにある会社の「Terms of Service & Privacy Policy」で、見出しの日付は「January 2025」で、2026年3月付のChrome拡張機能の節が別にあります。2026年12月22日の時点で、PromptQuorumはTecAdRiseBotの節を見つけられなかったため、このページはアプリのデータの流れを説明するものではありません。同ページはポーランドのWysokaにあるTecAdRiseを提供者・管理者とし、利用規約にポーランド法を適用し、苦情はポーランドのデータ保護当局（UODO）に申し立てるよう案内しています。',
+          'サイトがリンクする唯一のポリシーは、[tecadrise.ai/terms](https://tecadrise.ai/terms)にある会社の「Terms of Service & Privacy Policy」で、見出しの日付は「January 2025」で、2026年3月付のChrome拡張機能の節が別にあります。2026年12月22日の時点で、PromptQuorumはTecAdRiseBotの節を見つけられなかったため、このページはアプリのデータの流れを説明するものではありません。同ページはポーランドのWysokaにあるTecAdRiseを提供者・管理者とし、利用規約にポーランド法を適用し、苦情はポーランドのデータ保護当局（UODO）に申し立てるよう案内しています。',
         ],
         callouts: [
           {
@@ -1523,7 +1523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'ツール': '[Atomic Bot](/ja/power-local-llm/atomic-bot-review)', '特徴': 'OpenClawのエージェントスタックを同梱するインストーラー型のデスクトップ・モバイルアプリ。ローカルまたは有料クラウド' },
           { 'ツール': '[Multica](/ja/power-local-llm/multica-review)', '特徴': 'Claude CodeやCursorなどのコーディングエージェントの作業を割り当て、レビューするセルフホスト型ワークスペース' },
         ],
-        note: 'この一覧は、ディレクトリ内の同じセグメントのツールを並べたもので、PromptQuorumによるランキングではありません。最初の3つとの主な違いはモデルの出どころです。それらはローカルのバックエンドまたはローカルモデルの選択肢を文書化しているのに対し、TecAdRiseBotが文書化しているのはホスト型の経路だけです。2026年12月22日に読み取った第三者のGrok Bot代替まとめ（ScriptByAI、OpenAlternative）には、他のオープンソースのデスクトップエージェントアプリが並び、OllamaやLM Studioへの接続を説明するものもありますが、PromptQuorumはそれらの記述を検証していません。全体は[ローカルLLMソフトウェアディレクトリ](/ja/directory)で見られます。',
+        note: 'この一覧は、ディレクトリ内の同じセグメントのツールを並べたもので、PromptQuorumによるランキングではありません。最初の3つとの主な違いはモデルの出どころです。それらはローカルのバックエンドまたはローカルモデルの選択肢を文書化しているのに対し、TecAdRiseBotが文書化しているのはホスト型の経路だけです。2026年12月22日に読み取った第三者のGrok Bot代替ディレクトリ（[OpenAlternative](https://openalternative.co/alternatives/grok-bot)）には、他のオープンソースのデスクトップエージェントアプリが並び、OllamaやLM Studioへの接続を説明するものもありますが、PromptQuorumはそれらの記述を検証していません。全体は[ローカルLLMソフトウェアディレクトリ](/ja/directory)で見られます。',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -1652,7 +1652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'O TecAdRiseBot é um aplicativo de LLM local?',
         answer:
-          'Não no sentido de rodar um modelo no seu próprio hardware: o README cita apenas caminhos hospedados, o SDK do Cursor e predefinições hospedadas para a sua própria chave, então prompts e contexto saem do PC a cada turno. O que fica local é o aplicativo, as configurações dos agentes, as notas de memória, os espaços de trabalho, o banco de dados do chat e os agendamentos.',
+          'Não no sentido de rodar um modelo no seu próprio hardware: o README documenta apenas caminhos hospedados, o SDK do Cursor e predefinições hospedadas para a sua própria chave, então, nesses caminhos, prompts e contexto saem do PC a cada turno; ele não documenta nenhum servidor de modelo local. O que fica local é o aplicativo, as configurações dos agentes, as notas de memória, os espaços de trabalho, o banco de dados do chat e os agendamentos.',
         bullets: [
           'Instalador para Windows na [página do produto](https://tecadrise.ai/products/tecadrisebot) ou código-fonte no [GitHub](https://github.com/tecadrise-ai/TecAdRiseBot); a versão 0.1.16 saiu em 17 de dezembro de 2026.',
           'Apenas Windows 10 e 11 de 64 bits; a página comparativa da desenvolvedora indica o Mac como "later" e não menciona versão para Linux.',
@@ -1697,7 +1697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Desenvolvedora: TecAdRise, cuja página de termos informa um endereço comercial na Polônia; o contato assina como Chris, sem sobrenome nem cargo.',
-          'Última atualização de origem: versão 0.1.16 em 17 de dezembro de 2026 (tag v0.1.16 no GitHub e metadados do instalador, lidos em 22 de dezembro de 2026), portanto nenhum aviso de projeto parado se aplica.',
+          'Última atualização de origem: versão 0.1.16 em 17 de dezembro de 2026 (tag v0.1.16 no GitHub e metadados do instalador), portanto nenhum aviso de projeto parado se aplica.',
           `Histórico: tags de versão de v0.1.3 a v0.1.16 desde a criação do repositório em 19 de setembro de 2026; estrelas no GitHub em 22 de dezembro de 2026: ${st.pt('tecadrisebot')}, issues abertas: 0.`,
           'Licença: MIT, de modo que todo o código-fonte pode ser lido, bifurcado e recompilado.',
           'Idiomas: o README e a página do produto estão em inglês e o site tem uma versão em polonês; a PromptQuorum não encontrou menção a interface em português, japonês, coreano ou alemão em 22 de dezembro de 2026.',
@@ -1706,7 +1706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no repositório do GitHub (README, changelog, package.json, dados de releases e tags da API do GitHub), nos metadados do instalador, nas páginas de produto, comparativa e de termos do tecadrise.ai e na documentação do SDK, tudo lido em 22 de dezembro de 2026, além de declarações enviadas pela desenvolvedora em 28 de outubro de 2026. A PromptQuorum não executou o aplicativo; comparou o SHA-256 do instalador baixado com o valor dos metadados do instalador. A desenvolvedora revisou a versão desta página de 28 de outubro de 2026 e não revisou este texto atualizado.',
+            text: 'Esta análise se baseia no repositório do GitHub (README, changelog, package.json, dados de releases e tags da API do GitHub), nos metadados do instalador, nas páginas de produto, comparativa e de termos do [tecadrise.ai](https://tecadrise.ai) e na documentação do SDK, tudo lido em 22 de dezembro de 2026, além de declarações enviadas pela desenvolvedora em 28 de outubro de 2026. A PromptQuorum não executou o aplicativo; comparou o SHA-256 do instalador baixado com o valor dos metadados do instalador. A desenvolvedora revisou a versão desta página de 28 de outubro de 2026 e não revisou este texto atualizado.',
           },
         ],
       },
@@ -1722,7 +1722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Onde obter',
         content: [
-          '**O TecAdRiseBot é distribuído como instalador Windows de 64 bits no site da desenvolvedora e o código-fonte está no GitHub; compilar a partir do código exige terminal e Node.js.** O GitHub Releases lista como releases apenas duas das tags de versão (v0.1.14 e v0.1.15), e o instalador em si fica hospedado no tecadrise.ai.',
+          '**O TecAdRiseBot é distribuído como instalador Windows de 64 bits no site da desenvolvedora e o código-fonte está no GitHub; compilar a partir do código exige terminal e Node.js.** O GitHub Releases lista como releases apenas duas das tags de versão (v0.1.14 e v0.1.15), e o instalador em si fica hospedado no [tecadrise.ai](https://tecadrise.ai).',
         ],
         columns: ['Item', 'Onde obter'],
         rows: [
@@ -1747,7 +1747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'Execuções com chave própria', 'Custo': 'Cobradas pelo seu provedor' },
           { 'Item': 'Tabela de uso do app', 'Custo': 'Registro local de tokens, não fatura' },
         ],
-        note: 'A PromptQuorum não conseguiu ler os preços atuais dos planos do Cursor: em 22 de dezembro de 2026, cursor.com/pricing redirecionava para grok.com/pricing, que não mencionava o Cursor. Consulte o seu próprio painel de uso antes de iniciar agentes agendados, pois rotinas podem enviar muitas requisições sem supervisão.',
+        note: 'A PromptQuorum não conseguiu ler os preços atuais dos planos do Cursor: em 22 de dezembro de 2026, [cursor.com/pricing](https://cursor.com/pricing) redirecionava para [grok.com/pricing](https://grok.com/pricing), que não mencionava o Cursor. Consulte o seu próprio painel de uso antes de iniciar agentes agendados, pois rotinas podem enviar muitas requisições sem supervisão. A grok.com anunciou em 30 de novembro de 2026 que o Cursor agora é Grok Build ([anúncio](https://grok.com/news/cursor-is-now-grok-build)); o README e o changelog do TecAdRiseBot ainda usam o nome Cursor.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1758,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Baixe o instalador',
-            whyItMatters: 'O caminho de instalação do README é o instalador Windows de 64 bits da página do produto, para Windows 10 ou 11; ao iniciar, o aplicativo consulta o tecadrise.ai para ver se há um instalador mais novo.',
+            whyItMatters: 'O caminho de instalação do README é o instalador Windows de 64 bits da página do produto, para Windows 10 ou 11; ao iniciar, o aplicativo consulta o [tecadrise.ai](https://tecadrise.ai) para ver se há um instalador mais novo.',
           },
           {
             title: 'Adicione uma chave',
@@ -1799,11 +1799,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'O que roda localmente e o que vai para serviços hospedados',
         content: [
-          '**A documentação do SDK informa que toda a inferência passa por modelos hospedados, tanto no modo local quanto no modo nuvem; assim, o "runs locally" do site do TecAdRiseBot descreve o aplicativo e seus arquivos, não o modelo.** A página agora fica em docs.grok.com com o título "Grok Build TypeScript SDK" (cursor.com/docs/sdk/typescript redirecionava para lá em 22 de dezembro de 2026) e diz "All inference goes through Grok Build\'s hosted models in both modes"; os nomes de pacote e de variável mantêm o nome Cursor, por exemplo CURSOR_API_KEY. Com agentes de chave própria, os prompts vão para o provedor cuja chave você registrou: o README lista predefinições para Hugging Face, OpenRouter, OpenAI, Claude e NVIDIA NIM, e o changelog acrescenta uma predefinição de provedor personalizado na versão 0.1.7 (3 de dezembro de 2026). O README não documenta nenhum servidor de modelo local, e a PromptQuorum não testou se uma predefinição personalizada pode apontar para um.',
-          'Segundo o README, ficam no PC o banco de dados do chat, a configuração dos agentes, a memória, os espaços de trabalho e a tabela de tokens. As chaves de API, os tokens de sandbox e o token do control plane ficam em um secrets.bin criptografado com o Electron safeStorage, e o changelog da 0.1.8 afirma que o arquivo não é gravado em texto simples se a criptografia do sistema não estiver disponível. Segundo o README, o aplicativo consulta o tecadrise.ai ao iniciar para ler o latest.json e procurar um instalador mais novo.',
+          '**A documentação do SDK informa que toda a inferência passa por modelos hospedados, tanto no modo local quanto no modo nuvem; assim, o "runs locally" do site do TecAdRiseBot descreve o aplicativo e seus arquivos, não o modelo.** A página agora fica em [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript) com o título "Grok Build TypeScript SDK" ([cursor.com/docs/sdk/typescript](https://cursor.com/docs/sdk/typescript) redirecionava para lá em 22 de dezembro de 2026) e diz "All inference goes through Grok Build\'s hosted models in both modes"; os nomes de pacote e de variável mantêm o nome Cursor, por exemplo CURSOR_API_KEY. Com agentes de chave própria, os prompts vão para o provedor cuja chave você registrou: o README lista predefinições para Hugging Face, OpenRouter, OpenAI, Claude e NVIDIA NIM, e o changelog acrescenta uma predefinição de provedor personalizado na versão 0.1.7 (3 de dezembro de 2026). O README não documenta nenhum servidor de modelo local, e a PromptQuorum não testou se uma predefinição personalizada pode apontar para um.',
+          'Segundo o README, ficam no PC o banco de dados do chat, a configuração dos agentes, a memória, os espaços de trabalho e a tabela de tokens. As chaves de API, os tokens de sandbox e o token do control plane ficam em um secrets.bin criptografado com o Electron safeStorage, e o changelog da 0.1.8 afirma que o arquivo não é gravado em texto simples se a criptografia do sistema não estiver disponível. Segundo o README, o aplicativo consulta o [tecadrise.ai](https://tecadrise.ai) ao iniciar para ler o latest.json e procurar um instalador mais novo.',
           'A API de controle escuta em 127.0.0.1, porta 8787. Desde a 0.1.13 (12 de dezembro de 2026), toda chamada, exceto a sonda de saúde, exige um token Bearer por papel e passa por verificações de Host e Origin, conforme o docs/control-plane.md do repositório; a página do produto, lida em 22 de dezembro de 2026, ainda diz "no auth", o que difere do repositório. O changelog da 0.1.16 lista outras correções de segurança em tokens, tratamento de imagens e redirecionamentos.',
           'Os agentes podem agir no PC. O README e a documentação descrevem ferramentas locais de shell e arquivos para agentes sem Sandbox; o ARCHITECTURE.md orienta os agentes a gravar apenas no próprio espaço de trabalho, o que é uma instrução ao agente, não um limite técnico que a PromptQuorum tenha conseguido confirmar. O sandbox opcional executa comandos em uma microVM por meio do sandbox-mcp (MIT, repositório criado em 6 de dezembro de 2026); o README dele indica Linux com KVM como pré-requisito e o aplicativo se conecta por endereço de servidor, impressão digital TLS e chave de administrador, de modo que a microVM não faz parte do instalador Windows. A PromptQuorum não verificou se o sandbox-mcp pode rodar no mesmo PC com Windows.',
-          'A única política que o site vincula são os "Terms of Service & Privacy Policy" da empresa em tecadrise.ai/terms, com a data "January 2025" no título, com uma seção separada para uma extensão do Chrome datada de março de 2026. A PromptQuorum não encontrou ali nenhuma seção sobre o TecAdRiseBot em 22 de dezembro de 2026, portanto ela não descreve o fluxo de dados do aplicativo. Ela cita a TecAdRise, Wysoka, Polônia, como prestadora e controladora, submete os termos à lei polonesa e encaminha reclamações à autoridade polonesa de proteção de dados (UODO).',
+          'A única política que o site vincula são os "Terms of Service & Privacy Policy" da empresa em [tecadrise.ai/terms](https://tecadrise.ai/terms), com a data "January 2025" no título, com uma seção separada para uma extensão do Chrome datada de março de 2026. A PromptQuorum não encontrou ali nenhuma seção sobre o TecAdRiseBot em 22 de dezembro de 2026, portanto ela não descreve o fluxo de dados do aplicativo. Ela cita a TecAdRise, Wysoka, Polônia, como prestadora e controladora, submete os termos à lei polonesa e encaminha reclamações à autoridade polonesa de proteção de dados (UODO).',
         ],
         callouts: [
           {
@@ -1835,7 +1835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Ferramenta': '[Atomic Bot](/pt/power-local-llm/atomic-bot-review)', 'Conhecida por': 'App de desktop e celular com instalador que empacota a pilha de agentes OpenClaw, em modo local ou nuvem paga' },
           { 'Ferramenta': '[Multica](/pt/power-local-llm/multica-review)', 'Conhecida por': 'Espaço de trabalho auto-hospedado para atribuir e revisar o trabalho de agentes de código como Claude Code e Cursor' },
         ],
-        note: 'Esta lista reflete ferramentas do mesmo segmento do diretório, não um ranking da PromptQuorum. A principal diferença em relação às três primeiras é a origem do modelo: elas documentam backends locais ou uma opção de modelos locais, enquanto o TecAdRiseBot documenta apenas caminhos hospedados. Panoramas de terceiros de alternativas ao Grok Bot, lidos em 22 de dezembro de 2026 (ScriptByAI, OpenAlternative), listam outros aplicativos de agentes de desktop de código aberto, e alguns descrevem conexões com Ollama ou LM Studio; a PromptQuorum não verificou essas afirmações. O catálogo completo está no [Diretório de software de LLM local](/pt/directory).',
+        note: 'Esta lista reflete ferramentas do mesmo segmento do diretório, não um ranking da PromptQuorum. A principal diferença em relação às três primeiras é a origem do modelo: elas documentam backends locais ou uma opção de modelos locais, enquanto o TecAdRiseBot documenta apenas caminhos hospedados. Um diretório de terceiros de alternativas ao Grok Bot, o [OpenAlternative](https://openalternative.co/alternatives/grok-bot), lido em 22 de dezembro de 2026, lista outros aplicativos de agentes de desktop de código aberto, e alguns descrevem conexões com Ollama ou LM Studio; a PromptQuorum não verificou essas afirmações. O catálogo completo está no [Diretório de software de LLM local](/pt/directory).',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -1887,7 +1887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Tem vínculo com o Cursor ou a xAI?',
-            a: 'A página do produto afirma que é independente e não é um produto oficial do Grok, da xAI nem do Cursor. Ele depende, porém, do SDK público do Cursor, cuja documentação agora fica em docs.grok.com, e de uma chave para um serviço de modelo hospedado.',
+            a: 'A página do produto afirma que é independente e não é um produto oficial do Grok, da xAI nem do Cursor. Ele depende, porém, do SDK público do Cursor, cuja documentação agora fica em [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript), e de uma chave para um serviço de modelo hospedado.',
           },
           {
             q: 'Haverá versão para Mac ou Linux?',
@@ -1964,7 +1964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل TecAdRiseBot تطبيق LLM محلي؟',
         answer:
-          'ليس بمعنى تشغيل نموذج على جهازك: فملف README لا يذكر سوى مسارات مستضافة وSDK من Cursor وإعدادات جاهزة مستضافة لمفتاحك الخاص، ولذلك تغادر الطلبات والسياق الحاسوب في كل دورة. أما ما يبقى محليًا فهو التطبيق وإعدادات الوكلاء وملاحظات الذاكرة ومساحات العمل وقاعدة بيانات المحادثات والجداول الزمنية.',
+          'ليس بمعنى تشغيل نموذج على جهازك: فملف README لا يوثّق سوى مسارات مستضافة وSDK من Cursor وإعدادات جاهزة مستضافة لمفتاحك الخاص، ولذلك تغادر الطلبات والسياق الحاسوب في كل دورة على هذه المسارات؛ ولا يوثّق أي خادم نموذج محلي. أما ما يبقى محليًا فهو التطبيق وإعدادات الوكلاء وملاحظات الذاكرة ومساحات العمل وقاعدة بيانات المحادثات والجداول الزمنية.',
         bullets: [
           'مثبّت Windows في [صفحة المنتج](https://tecadrise.ai/products/tecadrisebot) أو الشيفرة المصدرية على [GitHub](https://github.com/tecadrise-ai/TecAdRiseBot)؛ صدر الإصدار 0.1.16 في 17 ديسمبر 2026.',
           'Windows 10 و11 بنسخة 64 بت فقط؛ وتذكر صفحة المقارنة لدى المطوّر أن Mac «later» ولا تذكر نسخة Linux.',
@@ -2009,7 +2009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'الجهة المطوّرة: TecAdRise، وتذكر صفحة شروطها عنوانًا تجاريًا في بولندا؛ وجهة الاتصال توقّع باسم Chris دون اسم عائلة أو منصب.',
-          'آخر تحديث من المصدر: الإصدار 0.1.16 في 17 ديسمبر 2026 (وسم v0.1.16 على GitHub وبيانات المثبّت، قُرئت في 22 ديسمبر 2026)، ولذلك لا ينطبق تحذير المشروع المتوقف.',
+          'آخر تحديث من المصدر: الإصدار 0.1.16 في 17 ديسمبر 2026 (وسم v0.1.16 على GitHub وبيانات المثبّت)، ولذلك لا ينطبق تحذير المشروع المتوقف.',
           `السجل: وسوم إصدارات من v0.1.3 إلى v0.1.16 منذ إنشاء المستودع في 19 سبتمبر 2026؛ نجوم GitHub في 22 ديسمبر 2026: ${st.ar('tecadrisebot')}، والمشكلات المفتوحة: 0.`,
           'الرخصة: MIT، ولذلك يمكن قراءة الشيفرة المصدرية كاملة ونسخها وإعادة بنائها.',
           'اللغات: ملف README وصفحة المنتج بالإنجليزية وللموقع نسخة بولندية؛ ولم تعثر PromptQuorum في 22 ديسمبر 2026 على ما يشير إلى واجهة بالعربية أو اليابانية أو الكورية أو الألمانية.',
@@ -2018,7 +2018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى مستودع GitHub (README وسجل التغييرات وpackage.json وبيانات الإصدارات والوسوم من GitHub API) وبيانات المثبّت وصفحات المنتج والمقارنة والشروط في tecadrise.ai ووثائق SDK، وكلها قُرئت في 22 ديسمبر 2026، إضافة إلى إفادات أرسلها المطوّر في 28 أكتوبر 2026. لم تشغّل PromptQuorum التطبيق؛ وقارنت فقط قيمة SHA-256 للمثبّت الذي نزّلته بالقيمة الواردة في بيانات المثبّت. وقد راجع المطوّر نسخة هذه الصفحة المؤرخة في 28 أكتوبر 2026 ولم يراجع هذا النص المحدّث.',
+            text: 'تستند هذه المراجعة إلى مستودع GitHub (README وسجل التغييرات وpackage.json وبيانات الإصدارات والوسوم من GitHub API) وبيانات المثبّت وصفحات المنتج والمقارنة والشروط في [tecadrise.ai](https://tecadrise.ai) ووثائق SDK، وكلها قُرئت في 22 ديسمبر 2026، إضافة إلى إفادات أرسلها المطوّر في 28 أكتوبر 2026. لم تشغّل PromptQuorum التطبيق؛ وقارنت فقط قيمة SHA-256 للمثبّت الذي نزّلته بالقيمة الواردة في بيانات المثبّت. وقد راجع المطوّر نسخة هذه الصفحة المؤرخة في 28 أكتوبر 2026 ولم يراجع هذا النص المحدّث.',
           },
         ],
       },
@@ -2034,7 +2034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'أين تجده',
         content: [
-          '**يتوفر TecAdRiseBot في صورة مثبّت Windows بنسخة 64 بت على موقع الجهة المطوّرة، والشيفرة المصدرية على GitHub؛ أما البناء من المصدر فيتطلب طرفية وNode.js.** لا يعرض GitHub Releases سوى وسمين من وسوم الإصدارات بوصفهما إصدارين (v0.1.14 وv0.1.15)، أما المثبّت نفسه فمستضاف على tecadrise.ai.',
+          '**يتوفر TecAdRiseBot في صورة مثبّت Windows بنسخة 64 بت على موقع الجهة المطوّرة، والشيفرة المصدرية على GitHub؛ أما البناء من المصدر فيتطلب طرفية وNode.js.** لا يعرض GitHub Releases سوى وسمين من وسوم الإصدارات بوصفهما إصدارين (v0.1.14 وv0.1.15)، أما المثبّت نفسه فمستضاف على [tecadrise.ai](https://tecadrise.ai).',
         ],
         columns: ['العنصر', 'أين تجده'],
         rows: [
@@ -2059,7 +2059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'العنصر': 'تشغيلات المفتاح الخاص', 'التكلفة': 'يحاسب عليها مزوّدك' },
           { 'العنصر': 'جدول الاستخدام في التطبيق', 'التكلفة': 'سجل محلي للرموز، لا فاتورة' },
         ],
-        note: 'لم تتمكن PromptQuorum من قراءة أسعار خطط Cursor الحالية: ففي 22 ديسمبر 2026 كان cursor.com/pricing يحوّل إلى grok.com/pricing الذي لم يذكر Cursor. راجع لوحة الاستخدام الخاصة بك قبل تشغيل وكلاء مجدولين، لأن الروتينات قد ترسل طلبات كثيرة دون إشراف.',
+        note: 'لم تتمكن PromptQuorum من قراءة أسعار خطط Cursor الحالية: ففي 22 ديسمبر 2026 كان [cursor.com/pricing](https://cursor.com/pricing) يحوّل إلى [grok.com/pricing](https://grok.com/pricing) الذي لم يذكر Cursor. راجع لوحة الاستخدام الخاصة بك قبل تشغيل وكلاء مجدولين، لأن الروتينات قد ترسل طلبات كثيرة دون إشراف. أعلن grok.com في 30 نوفمبر 2026 أن Cursor أصبح اسمه Grok Build ([الإعلان](https://grok.com/news/cursor-is-now-grok-build))؛ ولا يزال README وسجل تغييرات TecAdRiseBot يستخدمان اسم Cursor.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2070,7 +2070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'نزّل المثبّت',
-            whyItMatters: 'مسار التثبيت في README هو مثبّت Windows بنسخة 64 بت من صفحة المنتج لنظام Windows 10 أو 11؛ وعند التشغيل يتحقق التطبيق من tecadrise.ai بحثًا عن مثبّت أحدث.',
+            whyItMatters: 'مسار التثبيت في README هو مثبّت Windows بنسخة 64 بت من صفحة المنتج لنظام Windows 10 أو 11؛ وعند التشغيل يتحقق التطبيق من [tecadrise.ai](https://tecadrise.ai) بحثًا عن مثبّت أحدث.',
           },
           {
             title: 'أضف مفتاحًا',
@@ -2111,11 +2111,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'ما يعمل محليًا وما يذهب إلى خدمات مستضافة',
         content: [
-          '**تذكر وثائق SDK أن كل الاستدلال يمر عبر نماذج مستضافة في الوضعين المحلي والسحابي؛ فعبارة «runs locally» في موقع TecAdRiseBot تصف التطبيق وملفاته لا النموذج.** تقع الصفحة الآن على docs.grok.com بعنوان «Grok Build TypeScript SDK» (وكان cursor.com/docs/sdk/typescript يحوّل إليها في 22 ديسمبر 2026) وتقول «All inference goes through Grok Build\'s hosted models in both modes»؛ وتحتفظ أسماء الحزم والمتغيرات باسم Cursor، مثل CURSOR_API_KEY. ومع الوكلاء ذوي المفتاح الخاص تذهب الطلبات إلى المزوّد الذي سجّلت مفتاحه: يسرد README إعدادات جاهزة لـ Hugging Face وOpenRouter وOpenAI وClaude وNVIDIA NIM، ويضيف سجل التغييرات إعداد مزوّد مخصصًا في الإصدار 0.1.7 (3 ديسمبر 2026). لا يوثّق README أي خادم نموذج محلي، ولم تختبر PromptQuorum ما إذا كان الإعداد المخصص يمكنه الإشارة إلى خادم كهذا.',
-          'بحسب README تبقى على الحاسوب قاعدة بيانات المحادثات وإعدادات الوكلاء والذاكرة ومساحات العمل وجدول الرموز. وتُخزَّن مفاتيح API ورموز العزل ورمز لوحة التحكم في ملف secrets.bin مشفّر بـ Electron safeStorage، ويذكر سجل التغييرات للإصدار 0.1.8 أن الملف لا يُكتب كنص صريح إذا تعذّر تشفير النظام. وبحسب README يتصل التطبيق عند التشغيل بـ tecadrise.ai لقراءة latest.json والبحث عن مثبّت أحدث.',
+          '**تذكر وثائق SDK أن كل الاستدلال يمر عبر نماذج مستضافة في الوضعين المحلي والسحابي؛ فعبارة «runs locally» في موقع TecAdRiseBot تصف التطبيق وملفاته لا النموذج.** تقع الصفحة الآن على [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript) بعنوان «Grok Build TypeScript SDK» (وكان [cursor.com/docs/sdk/typescript](https://cursor.com/docs/sdk/typescript) يحوّل إليها في 22 ديسمبر 2026) وتقول «All inference goes through Grok Build\'s hosted models in both modes»؛ وتحتفظ أسماء الحزم والمتغيرات باسم Cursor، مثل CURSOR_API_KEY. ومع الوكلاء ذوي المفتاح الخاص تذهب الطلبات إلى المزوّد الذي سجّلت مفتاحه: يسرد README إعدادات جاهزة لـ Hugging Face وOpenRouter وOpenAI وClaude وNVIDIA NIM، ويضيف سجل التغييرات إعداد مزوّد مخصصًا في الإصدار 0.1.7 (3 ديسمبر 2026). لا يوثّق README أي خادم نموذج محلي، ولم تختبر PromptQuorum ما إذا كان الإعداد المخصص يمكنه الإشارة إلى خادم كهذا.',
+          'بحسب README تبقى على الحاسوب قاعدة بيانات المحادثات وإعدادات الوكلاء والذاكرة ومساحات العمل وجدول الرموز. وتُخزَّن مفاتيح API ورموز العزل ورمز لوحة التحكم في ملف secrets.bin مشفّر بـ Electron safeStorage، ويذكر سجل التغييرات للإصدار 0.1.8 أن الملف لا يُكتب كنص صريح إذا تعذّر تشفير النظام. وبحسب README يتصل التطبيق عند التشغيل بـ [tecadrise.ai](https://tecadrise.ai) لقراءة latest.json والبحث عن مثبّت أحدث.',
           'تستمع واجهة التحكم على 127.0.0.1 عند المنفذ 8787. ومنذ الإصدار 0.1.13 (12 ديسمبر 2026) يتطلب كل استدعاء، عدا فحص الصحة، رمز Bearer حسب الدور ويمر بفحوصات Host وOrigin، بحسب ملف docs/control-plane.md في المستودع؛ أما صفحة المنتج التي قُرئت في 22 ديسمبر 2026 فما زالت تقول «no auth»، وهذا يختلف عن المستودع. ويسرد سجل التغييرات للإصدار 0.1.16 إصلاحات أمنية إضافية في الرموز ومعالجة الصور وإعادة التوجيه.',
           'يمكن للوكلاء التصرف على الحاسوب. يصف README والوثائق أدوات صدفة وملفات محلية للوكلاء الذين لا يستخدمون Sandbox؛ ويوجّه ARCHITECTURE.md الوكلاء إلى الكتابة في مساحة عملهم فقط، وهذا تعليمات للوكيل لا حدًّا تقنيًا تمكنت PromptQuorum من تأكيده. وينفّذ العزل الاختياري الأوامر داخل آلة microVM عبر sandbox-mcp (MIT، أُنشئ مستودعه في 6 ديسمبر 2026)، ويذكر README الخاص به Linux مع KVM شرطًا مسبقًا، ويتصل التطبيق به بعنوان الخادم وبصمة TLS ومفتاح المسؤول، ولذلك لا تكون الآلة المعزولة جزءًا من مثبّت Windows. ولم تتحقق PromptQuorum من إمكانية تشغيل sandbox-mcp على حاسوب Windows نفسه.',
-          'السياسة الوحيدة التي يربطها الموقع هي «Terms of Service & Privacy Policy» الخاصة بالشركة على tecadrise.ai/terms وتاريخ عنوانها «January 2025»، وفيها قسم منفصل لإضافة Chrome مؤرخ في مارس 2026. ولم تعثر PromptQuorum فيها على أي قسم عن TecAdRiseBot في 22 ديسمبر 2026، فهي لا تصف تدفق بيانات التطبيق. وتسمّي TecAdRise في Wysoka ببولندا مزوّدًا ومتحكمًا، وتخضع الشروط للقانون البولندي، وتحيل الشكاوى إلى هيئة حماية البيانات البولندية (UODO).',
+          'السياسة الوحيدة التي يربطها الموقع هي «Terms of Service & Privacy Policy» الخاصة بالشركة على [tecadrise.ai/terms](https://tecadrise.ai/terms) وتاريخ عنوانها «January 2025»، وفيها قسم منفصل لإضافة Chrome مؤرخ في مارس 2026. ولم تعثر PromptQuorum فيها على أي قسم عن TecAdRiseBot في 22 ديسمبر 2026، فهي لا تصف تدفق بيانات التطبيق. وتسمّي TecAdRise في Wysoka ببولندا مزوّدًا ومتحكمًا، وتخضع الشروط للقانون البولندي، وتحيل الشكاوى إلى هيئة حماية البيانات البولندية (UODO).',
         ],
         callouts: [
           {
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الأداة': '[Atomic Bot](/ar/power-local-llm/atomic-bot-review)', 'معروفة بـ': 'تطبيق سطح مكتب وجوال بمثبّت يضم حزمة وكلاء OpenClaw، بوضع محلي أو سحابي مدفوع' },
           { 'الأداة': '[Multica](/ar/power-local-llm/multica-review)', 'معروفة بـ': 'مساحة عمل ذاتية الاستضافة لإسناد عمل وكلاء البرمجة مثل Claude Code وCursor ومراجعته' },
         ],
-        note: 'تعكس هذه القائمة أدوات من الشريحة نفسها في الدليل، وليست ترتيبًا من PromptQuorum. والفرق الرئيسي عن الأدوات الثلاث الأولى هو مصدر النموذج: فهي توثّق واجهات محلية أو خيار نماذج محلية، بينما لا يوثّق TecAdRiseBot سوى مسارات مستضافة. وتسرد مراجعات الطرف الثالث لبدائل Grok Bot، التي قُرئت في 22 ديسمبر 2026 (ScriptByAI وOpenAlternative)، تطبيقات وكلاء مفتوحة المصدر أخرى لسطح المكتب، ويصف بعضها اتصالات بـ Ollama أو LM Studio؛ ولم تتحقق PromptQuorum من هذه الادعاءات. والكتالوج الكامل في [دليل برمجيات LLM المحلية](/ar/directory).',
+        note: 'تعكس هذه القائمة أدوات من الشريحة نفسها في الدليل، وليست ترتيبًا من PromptQuorum. والفرق الرئيسي عن الأدوات الثلاث الأولى هو مصدر النموذج: فهي توثّق واجهات محلية أو خيار نماذج محلية، بينما لا يوثّق TecAdRiseBot سوى مسارات مستضافة. ويسرد دليل طرف ثالث لبدائل Grok Bot هو [OpenAlternative](https://openalternative.co/alternatives/grok-bot)، قُرئ في 22 ديسمبر 2026، تطبيقات وكلاء مفتوحة المصدر أخرى لسطح المكتب، ويصف بعضها اتصالات بـ Ollama أو LM Studio؛ ولم تتحقق PromptQuorum من هذه الادعاءات. والكتالوج الكامل في [دليل برمجيات LLM المحلية](/ar/directory).',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2199,7 +2199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل له صلة بـ Cursor أو xAI؟',
-            a: 'تذكر صفحة المنتج أنه مستقل وليس منتجًا رسميًا من Grok أو xAI أو Cursor. لكنه يعتمد على SDK العام من Cursor الذي تقع وثائقه الآن على docs.grok.com، وعلى مفتاح لخدمة نموذج مستضافة.',
+            a: 'تذكر صفحة المنتج أنه مستقل وليس منتجًا رسميًا من Grok أو xAI أو Cursor. لكنه يعتمد على SDK العام من Cursor الذي تقع وثائقه الآن على [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript)، وعلى مفتاح لخدمة نموذج مستضافة.',
           },
           {
             q: 'هل ستصدر نسخة لـ Mac أو Linux؟',
@@ -2276,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: 'TecAdRiseBot 是本地大模型应用吗?',
         answer:
-          '并不是在你自己的硬件上运行模型：README 只提到托管路径、Cursor SDK 和面向自带密钥的托管预设，因此提示词和上下文在每一轮都会离开电脑。留在本地的是应用本身、智能体设置、记忆笔记、工作区、聊天数据库和计划任务。',
+          '并不是在你自己的硬件上运行模型：README 只记载了托管路径、Cursor SDK 和面向自带密钥的托管预设，因此在这些路径上，提示词和上下文在每一轮都会离开电脑；README 没有记载本地模型服务器。留在本地的是应用本身、智能体设置、记忆笔记、工作区、聊天数据库和计划任务。',
         bullets: [
           '可从[产品页面](https://tecadrise.ai/products/tecadrisebot)获取 Windows 安装程序，或从 [GitHub](https://github.com/tecadrise-ai/TecAdRiseBot) 获取源代码；0.1.16 版于 2026 年 12 月 17 日发布。',
           '仅支持 64 位 Windows 10 和 11；开发方的对比页把 Mac 标为 "later"，未提及 Linux 版。',
@@ -2321,7 +2321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '开发方：TecAdRise，其条款页面列出了位于波兰的商务地址；联系人署名为 Chris，没有姓氏或职务。',
-          '上游最近一次更新：2026 年 12 月 17 日的 0.1.16 版（GitHub 标签 v0.1.16 和安装程序元数据，于 2026 年 12 月 22 日读取），因此不适用项目停更警告。',
+          '上游最近一次更新：2026 年 12 月 17 日的 0.1.16 版（GitHub 标签 v0.1.16 和安装程序元数据），因此不适用项目停更警告。',
           `历史：自 2026 年 9 月 19 日创建仓库以来，有 v0.1.3 到 v0.1.16 的版本标签；截至 2026 年 12 月 22 日，GitHub 星标 ${st.zh('tecadrisebot')} 个，未解决的 issue 为 0 个。`,
           '许可证：MIT，因此可以阅读、复刻并重新构建全部源代码。',
           '语言：README 和产品页面为英文，网站有波兰语版；2026 年 12 月 22 日，PromptQuorum 未找到关于中文、日语、韩语或德语界面的说明。',
@@ -2330,7 +2330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本评测依据 GitHub 仓库（README、更新日志、package.json、GitHub API 的发布和标签数据）、安装程序元数据、tecadrise.ai 的产品页、对比页和条款页，以及 SDK 文档（均于 2026 年 12 月 22 日读取），还有开发方于 2026 年 10 月 28 日发来的说明。PromptQuorum 没有运行该应用，只是把下载的安装程序的 SHA-256 与安装程序元数据中的值做了比对。开发方审阅了本页 2026 年 10 月 28 日的版本，没有审阅这份更新后的文本。',
+            text: '本评测依据 GitHub 仓库（README、更新日志、package.json、GitHub API 的发布和标签数据）、安装程序元数据、[tecadrise.ai](https://tecadrise.ai) 的产品页、对比页和条款页，以及 SDK 文档（均于 2026 年 12 月 22 日读取），还有开发方于 2026 年 10 月 28 日发来的说明。PromptQuorum 没有运行该应用，只是把下载的安装程序的 SHA-256 与安装程序元数据中的值做了比对。开发方审阅了本页 2026 年 10 月 28 日的版本，没有审阅这份更新后的文本。',
           },
         ],
       },
@@ -2346,7 +2346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: '在哪里获取',
         content: [
-          '**TecAdRiseBot 以 64 位 Windows 安装程序的形式在开发方网站提供，源代码在 GitHub 上；从源代码构建需要终端和 Node.js。** GitHub Releases 只把版本标签中的两个列为发布（v0.1.14 和 v0.1.15），安装程序本身托管在 tecadrise.ai。',
+          '**TecAdRiseBot 以 64 位 Windows 安装程序的形式在开发方网站提供，源代码在 GitHub 上；从源代码构建需要终端和 Node.js。** GitHub Releases 只把版本标签中的两个列为发布（v0.1.14 和 v0.1.15），安装程序本身托管在 [tecadrise.ai](https://tecadrise.ai)。',
         ],
         columns: ['项目', '获取位置'],
         rows: [
@@ -2371,7 +2371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '项目': '自带密钥运行', '费用': '由你的服务商计费' },
           { '项目': '应用内用量表', '费用': '本地令牌记录，不是账单' },
         ],
-        note: 'PromptQuorum 未能读取 Cursor 当前的套餐价格：2026 年 12 月 22 日，cursor.com/pricing 会重定向到 grok.com/pricing，而该页面没有提到 Cursor。启动定时智能体之前请先查看自己的用量面板，因为例行任务可能在无人看管时发出大量请求。',
+        note: 'PromptQuorum 未能读取 Cursor 当前的套餐价格：2026 年 12 月 22 日，[cursor.com/pricing](https://cursor.com/pricing) 会重定向到 [grok.com/pricing](https://grok.com/pricing)，而该页面没有提到 Cursor。启动定时智能体之前请先查看自己的用量面板，因为例行任务可能在无人看管时发出大量请求。grok.com 于 2026 年 11 月 30 日宣布 Cursor 现名 Grok Build（[公告](https://grok.com/news/cursor-is-now-grok-build)）；TecAdRiseBot 的 README 和更新日志仍沿用 Cursor 这一名称。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2382,7 +2382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '下载安装程序',
-            whyItMatters: 'README 的安装路径是产品页面上适用于 Windows 10 或 11 的 64 位安装程序；启动时，应用会到 tecadrise.ai 检查是否有更新的安装程序。',
+            whyItMatters: 'README 的安装路径是产品页面上适用于 Windows 10 或 11 的 64 位安装程序；启动时，应用会到 [tecadrise.ai](https://tecadrise.ai) 检查是否有更新的安装程序。',
           },
           {
             title: '添加密钥',
@@ -2423,11 +2423,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '哪些在本地运行，哪些发往托管服务',
         content: [
-          '**SDK 文档称，无论本地模式还是云端模式，所有推理都经过托管模型；因此 TecAdRiseBot 网站所说的 "runs locally" 指的是应用及其文件，而不是模型。** 该页面现在位于 docs.grok.com，标题为 "Grok Build TypeScript SDK"（2026 年 12 月 22 日 cursor.com/docs/sdk/typescript 会重定向到这里），其中写道 "All inference goes through Grok Build\'s hosted models in both modes"；包名和变量名仍保留 Cursor 的名称，例如 CURSOR_API_KEY。使用自带密钥的智能体时，提示词会发往你登记密钥的服务商：README 列出了 Hugging Face、OpenRouter、OpenAI、Claude 和 NVIDIA NIM 的预设，更新日志在 0.1.7 版（2026 年 12 月 3 日）新增了自定义服务商预设。README 没有记载任何本地模型服务器，PromptQuorum 也没有测试自定义预设能否指向本地服务器。',
-          '据 README，聊天数据库、智能体配置、记忆、工作区和令牌表留在电脑上。API 密钥、沙箱令牌和控制平面令牌保存在由 Electron safeStorage 加密的 secrets.bin 中，0.1.8 版更新日志称，若系统加密不可用，该文件不会以明文写入。据 README，应用启动时会联系 tecadrise.ai 读取 latest.json，查找更新的安装程序。',
+          '**SDK 文档称，无论本地模式还是云端模式，所有推理都经过托管模型；因此 TecAdRiseBot 网站所说的 "runs locally" 指的是应用及其文件，而不是模型。** 该页面现在位于 [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript)，标题为 "Grok Build TypeScript SDK"（2026 年 12 月 22 日 [cursor.com/docs/sdk/typescript](https://cursor.com/docs/sdk/typescript) 会重定向到这里），其中写道 "All inference goes through Grok Build\'s hosted models in both modes"；包名和变量名仍保留 Cursor 的名称，例如 CURSOR_API_KEY。使用自带密钥的智能体时，提示词会发往你登记密钥的服务商：README 列出了 Hugging Face、OpenRouter、OpenAI、Claude 和 NVIDIA NIM 的预设，更新日志在 0.1.7 版（2026 年 12 月 3 日）新增了自定义服务商预设。README 没有记载任何本地模型服务器，PromptQuorum 也没有测试自定义预设能否指向本地服务器。',
+          '据 README，聊天数据库、智能体配置、记忆、工作区和令牌表留在电脑上。API 密钥、沙箱令牌和控制平面令牌保存在由 Electron safeStorage 加密的 secrets.bin 中，0.1.8 版更新日志称，若系统加密不可用，该文件不会以明文写入。据 README，应用启动时会联系 [tecadrise.ai](https://tecadrise.ai) 读取 latest.json，查找更新的安装程序。',
           '控制 API 监听 127.0.0.1 的 8787 端口。据仓库的 docs/control-plane.md，自 0.1.13 版（2026 年 12 月 12 日）起，除健康探测外的每次调用都需要按角色划分的 Bearer 令牌，并通过 Host 和 Origin 检查；2026 年 12 月 22 日读取的产品页面仍写着 "no auth"，与仓库不一致。0.1.16 版更新日志还列出了涉及令牌、图像处理和重定向的其他安全修复。',
           '智能体可以在电脑上执行操作。README 和文档描述了未启用 Sandbox 的智能体可使用本地 shell 和文件工具；ARCHITECTURE.md 要求智能体只写入自己的工作区，这是对智能体的指示，而不是 PromptQuorum 能够确认的技术限制。可选沙箱通过 sandbox-mcp（MIT，仓库创建于 2026 年 12 月 6 日）在 microVM 中执行命令；其 README 的前提条件是带 KVM 的 Linux，应用通过服务器地址、TLS 指纹和管理密钥连接，所以 microVM 不包含在 Windows 安装程序中。PromptQuorum 没有核实 sandbox-mcp 能否在同一台 Windows 电脑上运行。',
-          '网站链接的唯一政策是 tecadrise.ai/terms 上的公司 "Terms of Service & Privacy Policy"，标题日期为 "January 2025"，另有一节专门针对日期为 2026 年 3 月的 Chrome 扩展。2026 年 12 月 22 日，PromptQuorum 没有在其中找到关于 TecAdRiseBot 的章节，所以它并未描述该应用的数据流向。它把位于波兰 Wysoka 的 TecAdRise 列为服务提供方和数据控制方，条款适用波兰法律，并把投诉指向波兰数据保护机构（UODO）。',
+          '网站链接的唯一政策是 [tecadrise.ai/terms](https://tecadrise.ai/terms) 上的公司 "Terms of Service & Privacy Policy"，标题日期为 "January 2025"，另有一节专门针对日期为 2026 年 3 月的 Chrome 扩展。2026 年 12 月 22 日，PromptQuorum 没有在其中找到关于 TecAdRiseBot 的章节，所以它并未描述该应用的数据流向。它把位于波兰 Wysoka 的 TecAdRise 列为服务提供方和数据控制方，条款适用波兰法律，并把投诉指向波兰数据保护机构（UODO）。',
         ],
         callouts: [
           {
@@ -2459,7 +2459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '工具': '[Atomic Bot](/zh/power-local-llm/atomic-bot-review)', '特点': '带安装程序的桌面和移动应用，打包 OpenClaw 智能体栈，本地或付费云端模式' },
           { '工具': '[Multica](/zh/power-local-llm/multica-review)', '特点': '自托管工作区，用于分配并审阅 Claude Code、Cursor 等编码智能体的工作' },
         ],
-        note: '此列表反映目录中同一细分领域的工具，不是 PromptQuorum 的排名。与前三者的主要区别在于模型来源：它们记载了本地后端或本地模型选项，而 TecAdRiseBot 记载的只有托管路径。于 2026 年 12 月 22 日读取的第三方 Grok Bot 替代品综述（ScriptByAI、OpenAlternative）列出了其他开源桌面智能体应用，其中一些描述了与 Ollama 或 LM Studio 的连接；PromptQuorum 没有核实这些说法。完整目录见[本地大模型软件目录](/zh/directory)。',
+        note: '此列表反映目录中同一细分领域的工具，不是 PromptQuorum 的排名。与前三者的主要区别在于模型来源：它们记载了本地后端或本地模型选项，而 TecAdRiseBot 记载的只有托管路径。于 2026 年 12 月 22 日读取的第三方 Grok Bot 替代品目录 [OpenAlternative](https://openalternative.co/alternatives/grok-bot) 列出了其他开源桌面智能体应用，其中一些描述了与 Ollama 或 LM Studio 的连接；PromptQuorum 没有核实这些说法。完整目录见[本地大模型软件目录](/zh/directory)。',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2511,7 +2511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '它与 Cursor 或 xAI 有关联吗?',
-            a: '产品页面称它是独立软件，不是 Grok、xAI 或 Cursor 的官方产品。但它依赖 Cursor 的公开 SDK（文档现位于 docs.grok.com）以及托管模型服务的密钥。',
+            a: '产品页面称它是独立软件，不是 Grok、xAI 或 Cursor 的官方产品。但它依赖 Cursor 的公开 SDK（文档现位于 [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript)）以及托管模型服务的密钥。',
           },
           {
             q: '会有 Mac 或 Linux 版吗?',
@@ -2536,7 +2536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub 上的 sandbox-mcp](https://github.com/tecadrise-ai/sandbox-mcp) — 开发方独立的沙箱服务器（MIT），于 2026 年 12 月 22 日读取。',
           '[Grok Build TypeScript SDK 文档](https://docs.grok.com/build/agents-window/sdk/typescript) — 推理、API 密钥和计费；2026 年 12 月 22 日旧的 Cursor 地址会重定向到这里。',
           '[TecAdRise 条款与隐私政策](https://tecadrise.ai/terms) — 标题日期为 "January 2025" 的公司政策，于 2026 年 12 月 22 日读取。',
-          '开发方（Chris,TecAdRise）于 2026 年 10 月 28 日发给 PromptQuorum 的说明和对页面的审阅 — "我们为什么做它" 和 "关于本地大模型与 Cursor" 两段引文、产品、GitHub 和演示视频的链接，以及开发方对本页 2026 年 10 月 28 日版本的认可；未经独立核实。',
+          '开发方（Chris，TecAdRise）于 2026 年 10 月 28 日发给 PromptQuorum 的说明和对页面的审阅 — "我们为什么做它" 和 "关于本地大模型与 Cursor" 两段引文、产品、GitHub 和演示视频的链接，以及开发方对本页 2026 年 10 月 28 日版本的认可；未经独立核实。',
         ],
       },
       relatedReading: {
@@ -2588,7 +2588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: 'TecAdRiseBot은 로컬 LLM 앱입니까?',
         answer:
-          '자신의 하드웨어에서 모델을 실행한다는 뜻은 아닙니다. README에는 호스팅 경로, Cursor SDK, 자체 키용 호스팅 프리셋만 나오므로 프롬프트와 컨텍스트는 매 턴 PC 밖으로 나갑니다. 로컬에 남는 것은 앱, 에이전트 설정, 메모리 노트, 작업 공간, 채팅 데이터베이스, 일정입니다.',
+          '자신의 하드웨어에서 모델을 실행한다는 뜻은 아닙니다. README에는 호스팅 경로, Cursor SDK, 자체 키용 호스팅 프리셋만 문서화되어 있으므로 이 경로에서는 프롬프트와 컨텍스트가 매 턴 PC 밖으로 나가며, 로컬 모델 서버는 문서화되어 있지 않습니다. 로컬에 남는 것은 앱, 에이전트 설정, 메모리 노트, 작업 공간, 채팅 데이터베이스, 일정입니다.',
         bullets: [
           'Windows 설치 프로그램은 [제품 페이지](https://tecadrise.ai/products/tecadrisebot)에서, 소스 코드는 [GitHub](https://github.com/tecadrise-ai/TecAdRiseBot)에서 받을 수 있으며 0.1.16 버전은 2026년 12월 17일에 공개되었습니다.',
           '64비트 Windows 10과 11만 지원합니다. 개발사의 비교 페이지는 Mac을 "later"로 표시하며 Linux 버전은 언급하지 않습니다.',
@@ -2633,7 +2633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '개발사: TecAdRise이며, 약관 페이지에 폴란드 사업장 주소가 적혀 있습니다. 연락 담당자는 Chris로만 서명하며 성과 직책은 밝히지 않습니다.',
-          '업스트림 마지막 업데이트: 2026년 12월 17일의 0.1.16 버전(GitHub 태그 v0.1.16과 설치 프로그램 메타데이터, 2026년 12월 22일 읽음)이므로 프로젝트 중단 경고는 해당하지 않습니다.',
+          '업스트림 마지막 업데이트: 2026년 12월 17일의 0.1.16 버전(GitHub 태그 v0.1.16과 설치 프로그램 메타데이터)이므로 프로젝트 중단 경고는 해당하지 않습니다.',
           `이력: 2026년 9월 19일 저장소 생성 이후 v0.1.3부터 v0.1.16까지 버전 태그가 있습니다. 2026년 12월 22일 기준 GitHub 스타는 ${st.ko('tecadrisebot')}개, 열린 이슈는 0건입니다.`,
           '라이선스: MIT이므로 소스 코드 전체를 읽고, 포크하고, 다시 빌드할 수 있습니다.',
           '언어: README와 제품 페이지는 영어이고 사이트에는 폴란드어 버전이 있습니다. 2026년 12월 22일에 PromptQuorum은 한국어, 일본어, 독일어 인터페이스에 대한 언급을 찾지 못했습니다.',
@@ -2642,7 +2642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 GitHub 저장소(README, 변경 내역, package.json, GitHub API의 릴리스와 태그 데이터), 설치 프로그램 메타데이터, tecadrise.ai의 제품 페이지·비교 페이지·약관 페이지, SDK 문서(모두 2026년 12월 22일 읽음)와 개발사가 2026년 10월 28일에 보낸 설명을 바탕으로 합니다. PromptQuorum은 앱을 실행하지 않았고, 내려받은 설치 프로그램의 SHA-256만 설치 프로그램 메타데이터의 값과 대조했습니다. 개발사는 이 페이지의 2026년 10월 28일 버전을 검토했으며, 이번에 갱신한 본문은 검토하지 않았습니다.',
+            text: '이 리뷰는 GitHub 저장소(README, 변경 내역, package.json, GitHub API의 릴리스와 태그 데이터), 설치 프로그램 메타데이터, [tecadrise.ai](https://tecadrise.ai)의 제품 페이지·비교 페이지·약관 페이지, SDK 문서(모두 2026년 12월 22일 읽음)와 개발사가 2026년 10월 28일에 보낸 설명을 바탕으로 합니다. PromptQuorum은 앱을 실행하지 않았고, 내려받은 설치 프로그램의 SHA-256만 설치 프로그램 메타데이터의 값과 대조했습니다. 개발사는 이 페이지의 2026년 10월 28일 버전을 검토했으며, 이번에 갱신한 본문은 검토하지 않았습니다.',
           },
         ],
       },
@@ -2658,7 +2658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: '구하는 방법',
         content: [
-          '**TecAdRiseBot은 개발사 사이트의 64비트 Windows 설치 프로그램으로 배포되고 소스 코드는 GitHub에 있습니다. 소스에서 빌드하려면 터미널과 Node.js가 필요합니다.** GitHub Releases에는 버전 태그 가운데 v0.1.14와 v0.1.15 두 개만 릴리스로 올라와 있고, 설치 프로그램 자체는 tecadrise.ai에서 호스팅됩니다.',
+          '**TecAdRiseBot은 개발사 사이트의 64비트 Windows 설치 프로그램으로 배포되고 소스 코드는 GitHub에 있습니다. 소스에서 빌드하려면 터미널과 Node.js가 필요합니다.** GitHub Releases에는 버전 태그 가운데 v0.1.14와 v0.1.15 두 개만 릴리스로 올라와 있고, 설치 프로그램 자체는 [tecadrise.ai](https://tecadrise.ai)에서 호스팅됩니다.',
         ],
         columns: ['항목', '구하는 곳'],
         rows: [
@@ -2683,7 +2683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '자체 키 실행', '비용': '사용하는 공급자가 청구' },
           { '항목': '앱 사용량 표', '비용': '로컬 토큰 기록, 청구서 아님' },
         ],
-        note: 'PromptQuorum은 Cursor의 현재 요금제 가격을 읽지 못했습니다. 2026년 12월 22일에 cursor.com/pricing은 grok.com/pricing으로 리디렉션되었고, 그 페이지에는 Cursor가 나오지 않았습니다. 예약 루틴은 사람이 보지 않는 동안 많은 요청을 보낼 수 있으므로, 에이전트를 시작하기 전에 자신의 사용량 대시보드를 확인하십시오.',
+        note: 'PromptQuorum은 Cursor의 현재 요금제 가격을 읽지 못했습니다. 2026년 12월 22일에 [cursor.com/pricing](https://cursor.com/pricing)은 [grok.com/pricing](https://grok.com/pricing)으로 리디렉션되었고, 그 페이지에는 Cursor가 나오지 않았습니다. 예약 루틴은 사람이 보지 않는 동안 많은 요청을 보낼 수 있으므로, 에이전트를 시작하기 전에 자신의 사용량 대시보드를 확인하십시오. grok.com은 2026년 11월 30일 Cursor가 이제 Grok Build라고 발표했습니다([공지](https://grok.com/news/cursor-is-now-grok-build)). TecAdRiseBot의 README와 변경 내역은 여전히 Cursor라는 이름을 씁니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2694,7 +2694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '설치 프로그램 내려받기',
-            whyItMatters: 'README의 설치 경로는 제품 페이지의 Windows 10 또는 11용 64비트 설치 프로그램이며, 시작할 때 앱이 tecadrise.ai에서 더 새로운 설치 프로그램이 있는지 확인합니다.',
+            whyItMatters: 'README의 설치 경로는 제품 페이지의 Windows 10 또는 11용 64비트 설치 프로그램이며, 시작할 때 앱이 [tecadrise.ai](https://tecadrise.ai)에서 더 새로운 설치 프로그램이 있는지 확인합니다.',
           },
           {
             title: '키 추가',
@@ -2735,11 +2735,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '로컬에서 실행되는 것과 호스팅으로 가는 것',
         content: [
-          '**SDK 문서에 따르면 추론은 로컬 모드와 클라우드 모드 모두 호스팅 모델을 거칩니다. 따라서 TecAdRiseBot 사이트의 "runs locally"는 모델이 아니라 앱과 그 파일을 가리킵니다.** 이 페이지는 현재 docs.grok.com에 있으며 제목은 "Grok Build TypeScript SDK"입니다(2026년 12월 22일에 cursor.com/docs/sdk/typescript가 이곳으로 리디렉션됨). "All inference goes through Grok Build\'s hosted models in both modes"라고 적혀 있고, 패키지와 변수 이름은 CURSOR_API_KEY처럼 Cursor 이름을 그대로 씁니다. 자체 키 에이전트에서는 키를 등록한 공급자에게 프롬프트가 전송됩니다. README는 Hugging Face, OpenRouter, OpenAI, Claude, NVIDIA NIM 프리셋을 나열하고, 변경 내역은 0.1.7 버전(2026년 12월 3일)에서 사용자 지정 공급자 프리셋이 추가되었다고 기록합니다. README에는 로컬 모델 서버가 문서화되어 있지 않으며, 사용자 지정 프리셋으로 로컬 서버를 가리킬 수 있는지는 PromptQuorum이 시험하지 않았습니다.',
-          'README에 따르면 채팅 데이터베이스, 에이전트 설정, 메모리, 작업 공간, 토큰 표는 PC에 남습니다. API 키, 샌드박스 토큰, 제어 플레인 토큰은 Electron safeStorage로 암호화된 secrets.bin에 저장되며, 0.1.8 버전 변경 내역은 OS 암호화를 쓸 수 없을 때 파일을 평문으로 쓰지 않는다고 밝힙니다. README에 따르면 앱은 시작할 때 tecadrise.ai에 접속해 latest.json을 읽고 더 새로운 설치 프로그램이 있는지 확인합니다.',
+          '**SDK 문서에 따르면 추론은 로컬 모드와 클라우드 모드 모두 호스팅 모델을 거칩니다. 따라서 TecAdRiseBot 사이트의 "runs locally"는 모델이 아니라 앱과 그 파일을 가리킵니다.** 이 페이지는 현재 [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript)에 있으며 제목은 "Grok Build TypeScript SDK"입니다(2026년 12월 22일에 [cursor.com/docs/sdk/typescript](https://cursor.com/docs/sdk/typescript)가 이곳으로 리디렉션됨). "All inference goes through Grok Build\'s hosted models in both modes"라고 적혀 있고, 패키지와 변수 이름은 CURSOR_API_KEY처럼 Cursor 이름을 그대로 씁니다. 자체 키 에이전트에서는 키를 등록한 공급자에게 프롬프트가 전송됩니다. README는 Hugging Face, OpenRouter, OpenAI, Claude, NVIDIA NIM 프리셋을 나열하고, 변경 내역은 0.1.7 버전(2026년 12월 3일)에서 사용자 지정 공급자 프리셋이 추가되었다고 기록합니다. README에는 로컬 모델 서버가 문서화되어 있지 않으며, 사용자 지정 프리셋으로 로컬 서버를 가리킬 수 있는지는 PromptQuorum이 시험하지 않았습니다.',
+          'README에 따르면 채팅 데이터베이스, 에이전트 설정, 메모리, 작업 공간, 토큰 표는 PC에 남습니다. API 키, 샌드박스 토큰, 제어 플레인 토큰은 Electron safeStorage로 암호화된 secrets.bin에 저장되며, 0.1.8 버전 변경 내역은 OS 암호화를 쓸 수 없을 때 파일을 평문으로 쓰지 않는다고 밝힙니다. README에 따르면 앱은 시작할 때 [tecadrise.ai](https://tecadrise.ai)에 접속해 latest.json을 읽고 더 새로운 설치 프로그램이 있는지 확인합니다.',
           '제어 API는 127.0.0.1의 8787 포트에서 수신합니다. 저장소의 docs/control-plane.md에 따르면 0.1.13 버전(2026년 12월 12일)부터는 상태 확인을 제외한 모든 호출에 역할별 Bearer 토큰이 필요하고 Host와 Origin 검사를 거칩니다. 2026년 12월 22일에 읽은 제품 페이지는 여전히 "no auth"라고 적고 있어 저장소와 다릅니다. 0.1.16 버전 변경 내역에는 토큰, 이미지 처리, 리디렉션에 관한 보안 수정이 추가로 나열되어 있습니다.',
           '에이전트는 PC에서 동작을 수행할 수 있습니다. README와 문서는 Sandbox를 쓰지 않는 에이전트용 로컬 셸과 파일 도구를 설명합니다. ARCHITECTURE.md는 에이전트에게 자신의 작업 공간에만 쓰도록 지시하는데, 이것은 에이전트에 대한 지침일 뿐 PromptQuorum이 확인한 기술적 제한이 아닙니다. 선택형 샌드박스는 sandbox-mcp(MIT, 저장소는 2026년 12월 6일 생성)를 통해 microVM 안에서 명령을 실행합니다. 이 README는 사전 조건을 KVM이 있는 Linux로 적고 있고 앱은 서버 주소, TLS 지문, 관리자 키로 연결하므로, microVM은 Windows 설치 프로그램에 포함되지 않습니다. sandbox-mcp가 같은 Windows PC에서 실행될 수 있는지는 PromptQuorum이 확인하지 않았습니다.',
-          '사이트가 링크하는 유일한 정책은 tecadrise.ai/terms의 회사 "Terms of Service & Privacy Policy"이며, 제목의 날짜는 "January 2025"이고 2026년 3월 날짜의 Chrome 확장 프로그램 섹션이 따로 있습니다. 2026년 12월 22일에 PromptQuorum은 여기서 TecAdRiseBot 관련 섹션을 찾지 못했으므로, 이 정책은 앱의 데이터 흐름을 설명하지 않습니다. 이 정책은 폴란드 Wysoka의 TecAdRise를 제공자이자 관리자로 명시하고, 약관에 폴란드 법을 적용하며, 불만은 폴란드 개인정보 보호 당국(UODO)에 제기하도록 안내합니다.',
+          '사이트가 링크하는 유일한 정책은 [tecadrise.ai/terms](https://tecadrise.ai/terms)의 회사 "Terms of Service & Privacy Policy"이며, 제목의 날짜는 "January 2025"이고 2026년 3월 날짜의 Chrome 확장 프로그램 섹션이 따로 있습니다. 2026년 12월 22일에 PromptQuorum은 여기서 TecAdRiseBot 관련 섹션을 찾지 못했으므로, 이 정책은 앱의 데이터 흐름을 설명하지 않습니다. 이 정책은 폴란드 Wysoka의 TecAdRise를 제공자이자 관리자로 명시하고, 약관에 폴란드 법을 적용하며, 불만은 폴란드 개인정보 보호 당국(UODO)에 제기하도록 안내합니다.',
         ],
         callouts: [
           {
@@ -2771,7 +2771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '도구': '[Atomic Bot](/ko/power-local-llm/atomic-bot-review)', '특징': 'OpenClaw 에이전트 스택을 담은 설치형 데스크톱·모바일 앱, 로컬 또는 유료 클라우드' },
           { '도구': '[Multica](/ko/power-local-llm/multica-review)', '특징': 'Claude Code, Cursor 같은 코딩 에이전트의 작업을 배정하고 검토하는 자체 호스팅 작업 공간' },
         ],
-        note: '이 목록은 디렉터리의 같은 분야 도구를 보여 줄 뿐 PromptQuorum의 순위가 아닙니다. 앞의 세 가지와 가장 큰 차이는 모델의 출처입니다. 그 도구들은 로컬 백엔드나 로컬 모델 선택지를 문서화하지만, TecAdRiseBot이 문서화한 것은 호스팅 경로뿐입니다. 2026년 12월 22일에 읽은 제3자 Grok Bot 대안 정리(ScriptByAI, OpenAlternative)에는 다른 오픈소스 데스크톱 에이전트 앱이 나열되어 있고 Ollama나 LM Studio 연결을 설명하는 것도 있지만, PromptQuorum은 이 설명을 검증하지 않았습니다. 전체 목록은 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에서 볼 수 있습니다.',
+        note: '이 목록은 디렉터리의 같은 분야 도구를 보여 줄 뿐 PromptQuorum의 순위가 아닙니다. 앞의 세 가지와 가장 큰 차이는 모델의 출처입니다. 그 도구들은 로컬 백엔드나 로컬 모델 선택지를 문서화하지만, TecAdRiseBot이 문서화한 것은 호스팅 경로뿐입니다. 2026년 12월 22일에 읽은 제3자 Grok Bot 대안 디렉터리 [OpenAlternative](https://openalternative.co/alternatives/grok-bot)에는 다른 오픈소스 데스크톱 에이전트 앱이 나열되어 있고 Ollama나 LM Studio 연결을 설명하는 것도 있지만, PromptQuorum은 이 설명을 검증하지 않았습니다. 전체 목록은 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에서 볼 수 있습니다.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2823,7 +2823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Cursor나 xAI와 관련이 있습니까?',
-            a: '제품 페이지는 이 앱이 Grok, xAI, Cursor의 공식 제품이 아닌 독립 소프트웨어라고 설명합니다. 다만 Cursor의 공개 SDK(문서는 현재 docs.grok.com에 있음)와 호스팅 모델 서비스의 키에 의존합니다.',
+            a: '제품 페이지는 이 앱이 Grok, xAI, Cursor의 공식 제품이 아닌 독립 소프트웨어라고 설명합니다. 다만 Cursor의 공개 SDK(문서는 현재 [docs.grok.com](https://docs.grok.com/build/agents-window/sdk/typescript)에 있음)와 호스팅 모델 서비스의 키에 의존합니다.',
           },
           {
             q: 'Mac이나 Linux 버전이 나옵니까?',
