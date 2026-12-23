@@ -16,7 +16,9 @@
 // - Version: pqReview.version 0.3.0 (GitHub release v0.3.0 published 2026-10-15; Chrome Web Store 0.3.0 updated 2026-10-16).
 // - Compare (autonomous-agents segment): localLlm + ollama true (docs/local-models), webBrowsing true (core purpose), memory true (README: persistent memory).
 //   codeExecution, sandbox not stated -> unset.
-// Last upstream update: 2026-11-17 (GitHub pushed_at 2026-11-17T13:58Z; latest release v0.3.0 on 2026-10-15) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-04 (GitHub pushed_at 2026-12-04; latest release v0.3.0 on 2026-10-15) -> NOT stale (3-month rule). Re-read 2026-12-23.
+// Refreshed 2026-12-23: stars 14648 (GitHub API 2026-12-23); privacy page updated 2026-11-23 re-read; Chrome Web Store page blocked by a consent screen on
+// 2026-12-23 (not read; 2026-11-20 reading kept). HQ flag still unset (privacy page, PRIVACY.md and website footer name no country).
 
 import type { ToolRecord } from './types'
 
@@ -32,7 +34,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free', // extension is free, no sign-up; model usage is billed by your own provider
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no requirement stated for the extension; a local model needs a loaded context of at least 16k tokens per the docs
-  stars: 14353, // github.com/nanobrowser/nanobrowser, GitHub API 2026-11-20
+  stars: 14648, // github.com/nanobrowser/nanobrowser, GitHub API 2026-12-23
   addedDate: '2026-11-20',
   status: 'listed',
   uses: ['agent'],
@@ -54,14 +56,14 @@ export const app: ToolRecord = {
     ar: 'وكيل متصفح مجاني ومفتوح المصدر لمتصفحي Chrome وEdge يعمل في لوحة جانبية ويمكنه استخدام نماذج سحابية أو نماذج Ollama وLM Studio المحلية؛ يسأل قبل الإرسال أو الحذف أو الرفع.',
     ko: 'Chrome과 Edge용 무료 오픈소스 브라우저 에이전트로, 사이드 패널에서 작동하며 클라우드 모델이나 로컬 Ollama·LM Studio 모델을 사용할 수 있습니다. 제출, 전송, 삭제, 업로드 전에 확인을 요청합니다.',
   },
-  compare: { localLlm: true, ollama: true, webBrowsing: true, memory: true }, // verified against nanobrowser.ai docs and the README on 2026-11-20; missing key = not stated, never false
+  compare: { localLlm: true, ollama: true, webBrowsing: true, memory: true }, // read from nanobrowser.ai docs and the README on 2026-11-20, re-read 2026-12-23; missing key = not stated, never false
   reviewSlug: 'nanobrowser-review',
   pqReview: {
-    date: '2026-11-20',
+    date: '2026-12-23',
     version: '0.3.0',
     versionSourceUrl: 'https://github.com/nanobrowser/nanobrowser/releases/tag/v0.3.0',
   },
-  lastVerifiedDate: '2026-11-20',
-  lastUpstreamUpdate: '2026-11-17', // GitHub pushed_at 2026-11-17T13:58Z (API, 2026-11-20); latest release v0.3.0 published 2026-10-15
-  lastUpstreamUpdateSource: 'https://github.com/nanobrowser/nanobrowser (last push 2026-11-17; latest release v0.3.0 on 2026-10-15)',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-04', // GitHub pushed_at 2026-12-04 (gh api, 2026-12-23); latest release v0.3.0 published 2026-10-15
+  lastUpstreamUpdateSource: 'https://github.com/nanobrowser/nanobrowser (last push 2026-12-04; latest release v0.3.0 on 2026-10-15)',
 }

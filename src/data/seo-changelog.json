@@ -132734,5 +132734,154 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "bfe539e4-2f54-49f1-9455-34485b2e7af6",
+    "slug": "power-local-llm/nanobrowser-review",
+    "date": "2026-12-23T11:58:51.373Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Nanobrowser Review: Free AI Browser Agent for Chrome",
+        "new": "Nanobrowser Review: Free AI Agent Extension for Chrome"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Nanobrowser is a free, open-source AI browser agent for Chrome and Edge that works with cloud models or local Ollama. Privacy, modes, limits; untested.",
+        "new": "Nanobrowser is a free, open-source AI extension for Chrome and Edge. Where page data goes, Ask and Auto modes, Ollama setup, Firefox status; untested."
+      },
+      {
+        "field": "de.title",
+        "old": "Nanobrowser im Test: Kostenloser Open-Source-KI-Browser-Agent für Chrome und Edge",
+        "new": "Nanobrowser Rezension: Kostenloser Open-Source-KI-Browser-Agent für Chrome und Edge"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Nanobrowser Test: Kostenloser KI-Browser-Agent für Chrome",
+        "new": "Nanobrowser Rezension: Gratis-KI-Erweiterung für Chrome"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Nanobrowser ist ein kostenloser, quelloffener KI-Browser-Agent für Chrome und Edge mit Cloud-Modellen oder lokalem Ollama. Datenschutz, Modi, Grenzen.",
+        "new": "Nanobrowser ist eine kostenlose, quelloffene KI-Erweiterung für Chrome und Edge. Wohin Seitendaten gehen, Ask- und Auto-Modus, Ollama, Firefox; ungetestet."
+      },
+      {
+        "field": "es.title",
+        "old": "Análisis de Nanobrowser: agente de navegador con IA gratuito y de código abierto para Chrome y Edge",
+        "new": "Reseña de Nanobrowser: agente de IA de código abierto y gratuito para Chrome y Edge"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Nanobrowser: análisis del agente de IA gratis para Chrome",
+        "new": "Reseña de Nanobrowser: extensión de IA gratis para Chrome"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Nanobrowser es un agente de IA gratuito y de código abierto para Chrome y Edge con modelos en la nube o Ollama local. Privacidad, modos y límites.",
+        "new": "Nanobrowser es una extensión de IA gratuita y de código abierto para Chrome y Edge. Adónde van los datos, modos Ask y Auto, Ollama, Firefox; sin probar."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Nanobrowser : agent de navigateur IA gratuit et open source pour Chrome et Edge",
+        "new": "Avis sur Nanobrowser : agent IA open source et gratuit pour Chrome et Edge"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Nanobrowser : agent IA gratuit pour Chrome",
+        "new": "Avis sur Nanobrowser : extension IA gratuite pour Chrome"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Nanobrowser est un agent de navigateur IA gratuit et open source pour Chrome et Edge, avec modèles cloud ou Ollama local. Confidentialité, modes, limites.",
+        "new": "Nanobrowser est une extension IA gratuite et open source pour Chrome et Edge. Où vont les données, modes Ask et Auto, Ollama, Firefox ; non testée."
+      },
+      {
+        "field": "ja.title",
+        "old": "Nanobrowser レビュー：Chrome・Edge向け無料オープンソースAIブラウザエージェント",
+        "new": "Nanobrowser レビュー：Chrome・Edge向けの無料オープンソースAIブラウザエージェント"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Nanobrowser レビュー：無料のAIブラウザエージェント",
+        "new": "Nanobrowser レビュー：Chrome用無料AI拡張機能"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Nanobrowserは、ChromeとEdge向けの無料オープンソースAIブラウザエージェント。クラウドモデルやローカルOllamaに対応。プライバシーと制約を解説。未検証。",
+        "new": "Nanobrowser は Chrome と Edge 向けの無料オープンソース AI 拡張機能です。データの送信先、Ask・Auto モード、Ollama、Firefox の状況を解説します（未テスト）。"
+      },
+      {
+        "field": "pt.title",
+        "old": "Análise do Nanobrowser: agente de navegador com IA gratuito e de código aberto para Chrome e Edge",
+        "new": "Resenha do Nanobrowser: agente de IA gratuito e de código aberto para Chrome e Edge"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do Nanobrowser: agente de IA grátis para Chrome",
+        "new": "Resenha do Nanobrowser: extensão de IA grátis para Chrome"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Nanobrowser é um agente de IA gratuito e de código aberto para Chrome e Edge, com modelos na nuvem ou Ollama local. Privacidade, modos e limites.",
+        "new": "O Nanobrowser é uma extensão de IA gratuita e de código aberto para Chrome e Edge. Para onde vão os dados, modos Ask e Auto, Ollama, Firefox; não testado."
+      },
+      {
+        "field": "zh.title",
+        "old": "Nanobrowser 评测：适用于 Chrome 和 Edge 的免费开源 AI 浏览器智能体",
+        "new": "Nanobrowser 点评：面向 Chrome 和 Edge 的免费开源 AI 浏览器智能体"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Nanobrowser 评测：免费开源 AI 浏览器智能体",
+        "new": "Nanobrowser 点评：Chrome免费AI智能体扩展"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Nanobrowser 是适用于 Chrome 和 Edge 的免费开源 AI 浏览器智能体，支持云端模型或本地 Ollama。隐私、模式与局限；未经测试。",
+        "new": "Nanobrowser 是适用于 Chrome 和 Edge 的免费开源 AI 浏览器扩展。页面数据去向、Ask 与 Auto 模式、Ollama 设置、Firefox 现状；未经测试。"
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Nanobrowser: وكيل متصفح مجاني ومفتوح المصدر بالذكاء الاصطناعي لمتصفحي Chrome وEdge",
+        "new": "مراجعة Nanobrowser: وكيل ذكاء اصطناعي مجاني ومفتوح المصدر لمتصفحي Chrome وEdge"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Nanobrowser: وكيل متصفح ذكي مجاني لـ Chrome",
+        "new": "مراجعة Nanobrowser: إضافة ذكاء اصطناعي مجانية لـ Chrome"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Nanobrowser وكيل متصفح مجاني ومفتوح المصدر لمتصفحي Chrome وEdge يعمل مع نماذج سحابية أو Ollama محلي. الخصوصية والأوضاع والحدود؛ لم يُختبر هنا.",
+        "new": "Nanobrowser إضافة ذكاء اصطناعي مجانية ومفتوحة المصدر لمتصفحي Chrome وEdge. وجهة بيانات الصفحات، وضعا Ask وAuto، إعداد Ollama، وضع Firefox؛ دون اختبار."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Nanobrowser 리뷰: 무료 AI 브라우저 에이전트",
+        "new": "Nanobrowser 리뷰: Chrome용 무료 AI 확장 프로그램"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Nanobrowser는 Chrome과 Edge용 무료 오픈소스 AI 브라우저 에이전트로, 클라우드 모델과 로컬 Ollama를 지원합니다. 개인정보, 모드, 한계. 미검증.",
+        "new": "Nanobrowser는 Chrome·Edge용 무료 오픈소스 AI 확장 프로그램입니다. 데이터 전송처, Ask·Auto 모드, Ollama, Firefox를 다룹니다(테스트하지 않음)."
+      }
+    ],
+    "reason": "Refresh: SEO title adds Extension, intro adds Nano Browser, new safe, Firefox, Ollama FAQs, non-tested labels in 9 locales",
+    "queries": [
+      "nanobrowser",
+      "nano browser",
+      "nanobrowser extension",
+      "nano browser chrome extension",
+      "nanobrowser firefox",
+      "is nanobrowser safe"
+    ],
+    "baseline": {
+      "position": 9.38,
+      "impressions": 2231,
+      "clicks": 2,
+      "ctr": 0.0008964589870013447,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
