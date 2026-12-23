@@ -126959,5 +126959,34 @@
       "period": "2026-11-26..2026-12-23 (28d)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "9b7d9c8c-53d2-4013-b646-337d215acd9c",
+    "slug": "/local-llms/best-local-llms-business-writing",
+    "date": "2026-12-23T01:12:08.555Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Best local LLMs for writing emails and business documents: Mistral Small 3.2 24B for concise drafts, Qwen3.8-27B for proposals, Gemma 4 12B for laptops.",
+        "new": "Editorial picks of local LLMs for emails and business documents: Mistral Small 3.2 24B for drafts, Qwen3.8-27B for proposals, Gemma 4 12B for laptops."
+      }
+    ],
+    "reason": "b4-p12 refresh 2026-12-23: model cards re-read, Qwen4-35B-A3B and Mistral Small 4 options, thinking-mode and test-your-own FAQs, EN FAQ questions aligned to GSC queries, VRAM-based context default, 9 locales; meta softened from Best to Editorial picks",
+    "queries": [
+      "best llm for email writing",
+      "best llm for writing emails",
+      "local llm for business",
+      "best local llm for writing",
+      "writing style analysis",
+      "best private or self-hosted ai for business communications"
+    ],
+    "baseline": {
+      "position": 9.28,
+      "impressions": 1454,
+      "clicks": 20,
+      "ctr": 0.013755158184319119,
+      "period": "28d 2026-11-26 to 2026-12-23 (EN)"
+    },
+    "deployedAt": null
   }
 ]
