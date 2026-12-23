@@ -128,6 +128,14 @@
     "src/lib/power-local-llm/articles/humla-review.ts": {
       "reason": "The only dollar amount is the vendor-set USD price of Humla Cloud ($5 per user per month, billed via Stripe, per humla.team and the README); the Personal plan is free; no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/libretranslate-review.ts": {
+      "reason": "All dollar amounts are the vendor-billed USD plan prices of the hosted LibreTranslate API (Starter 14, Pro 29, Business 58 USD per month, billed by the portal operator in USD); the software itself is free; no hardware, shop or retail prices.",
+      "date": "2026-12-23"
+    },
+    "src/lib/prompt-bites/articles/cloud-gpu-cost-per-hour.ts": {
+      "reason": "All dollar amounts are vendor-billed USD list prices (Runpod, Lambda and DigitalOcean GPU-hour, storage and cluster rates; the Vast.ai advertised floor), third-party marketplace listings priced in USD (aliteq snapshot, Clore.ai listings), arithmetic from those rates (monthly, per-job and break-even figures, including a hypothetical $1,000 purchase price used only as a worked example) and one \"$600\" in a link label to a sibling page; the euro, yen and won figures are billed in those currencies by Hetzner, Cherry Servers, Sakura Internet and NAVER Cloud; no retail or hardware shop prices.",
+      "date": "2026-12-23"
     }
   }
 }
