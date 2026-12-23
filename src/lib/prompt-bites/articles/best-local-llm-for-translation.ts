@@ -117,7 +117,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['Model', 'Licence', 'What the card says'],
         rows: [
           { 'Model': 'TranslateGemma', 'Licence': 'Gemma Terms of Use', 'What the card says': 'Licence tag "gemma"; accept Google\'s terms to download' },
-          { 'Model': 'Hunyuan-MT-7B', 'Licence': 'Tencent Hunyuan Community License', 'What the card says': 'Licence text: not valid in EU, UK, South Korea' },
+          { 'Model': 'Hunyuan-MT-7B', 'Licence': 'Tencent Hunyuan Community License', 'What the card says': 'Licence text: does not apply in EU, UK, South Korea' },
           { 'Model': 'Gemma 4', 'Licence': 'Apache 2.0', 'What the card says': 'Licence tag "apache-2.0"' },
           { 'Model': 'Qwen3 and Qwen3.5', 'Licence': 'Apache 2.0', 'What the card says': 'Licence tag "apache-2.0"' },
           { 'Model': 'Hy-MT2', 'Licence': 'Apache 2.0', 'What the card says': 'Licence tag "apache-2.0"' },
@@ -565,7 +565,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['Modèle', 'Licence', 'Ce que dit la fiche'],
         rows: [
           { 'Modèle': 'TranslateGemma', 'Licence': 'Conditions d\'utilisation de Gemma', 'Ce que dit la fiche': 'Étiquette « gemma » ; accepter les conditions de Google' },
-          { 'Modèle': 'Hunyuan-MT-7B', 'Licence': 'Tencent Hunyuan Community License', 'Ce que dit la fiche': 'Texte : non valable dans l\'UE, au R.-U., en Corée du Sud' },
+          { 'Modèle': 'Hunyuan-MT-7B', 'Licence': 'Tencent Hunyuan Community License', 'Ce que dit la fiche': 'Texte : ne s\'applique pas dans l\'UE, au R.-U., en Corée du Sud' },
           { 'Modèle': 'Gemma 4', 'Licence': 'Apache 2.0', 'Ce que dit la fiche': 'Étiquette de licence « apache-2.0 »' },
           { 'Modèle': 'Qwen3 et Qwen3.5', 'Licence': 'Apache 2.0', 'Ce que dit la fiche': 'Étiquette de licence « apache-2.0 »' },
           { 'Modèle': 'Hy-MT2', 'Licence': 'Apache 2.0', 'Ce que dit la fiche': 'Étiquette de licence « apache-2.0 »' },
@@ -1463,7 +1463,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['Modelo', 'Licença', 'O que diz o card'],
         rows: [
           { 'Modelo': 'TranslateGemma', 'Licença': 'Termos de Uso do Gemma', 'O que diz o card': 'Tag "gemma"; aceitar os termos do Google' },
-          { 'Modelo': 'Hunyuan-MT-7B', 'Licença': 'Tencent Hunyuan Community License', 'O que diz o card': 'Texto: não vale na UE, no Reino Unido, na Coreia do Sul' },
+          { 'Modelo': 'Hunyuan-MT-7B', 'Licença': 'Tencent Hunyuan Community License', 'O que diz o card': 'Texto: não se aplica na UE, no Reino Unido, na Coreia do Sul' },
           { 'Modelo': 'Gemma 4', 'Licença': 'Apache 2.0', 'O que diz o card': 'Tag de licença "apache-2.0"' },
           { 'Modelo': 'Qwen3 e Qwen3.5', 'Licença': 'Apache 2.0', 'O que diz o card': 'Tag de licença "apache-2.0"' },
           { 'Modelo': 'Hy-MT2', 'Licença': 'Apache 2.0', 'O que diz o card': 'Tag de licença "apache-2.0"' },
@@ -1687,7 +1687,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['النموذج', 'الترخيص', 'ما تذكره البطاقة'],
         rows: [
           { 'النموذج': 'TranslateGemma', 'الترخيص': 'شروط استخدام Gemma', 'ما تذكره البطاقة': 'الوسم "gemma"؛ يجب قبول شروط Google' },
-          { 'النموذج': 'Hunyuan-MT-7B', 'الترخيص': 'Tencent Hunyuan Community License', 'ما تذكره البطاقة': 'نص الترخيص: لا يسري في الاتحاد الأوروبي وبريطانيا وكوريا الجنوبية' },
+          { 'النموذج': 'Hunyuan-MT-7B', 'الترخيص': 'Tencent Hunyuan Community License', 'ما تذكره البطاقة': 'النص: لا يسري في الاتحاد الأوروبي وبريطانيا وكوريا الجنوبية' },
           { 'النموذج': 'Gemma 4', 'الترخيص': 'Apache 2.0', 'ما تذكره البطاقة': 'وسم الترخيص "apache-2.0"' },
           { 'النموذج': 'Qwen3 وQwen3.5', 'الترخيص': 'Apache 2.0', 'ما تذكره البطاقة': 'وسم الترخيص "apache-2.0"' },
           { 'النموذج': 'Hy-MT2', 'الترخيص': 'Apache 2.0', 'ما تذكره البطاقة': 'وسم الترخيص "apache-2.0"' },
