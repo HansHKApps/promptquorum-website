@@ -48,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'It searches by meaning across 76+ file formats, including PDF, Word, PowerPoint, Excel, EPUB, source code, emails and images.',
           'Free: 1 folder and 2,000 files, no account. Per the maker\'s pricing page, read on 23 December 2026, Pro is $12 a month ($8 a month billed yearly) and Lifetime is $249 once.',
-          'Windows 10 or later, Mac (macOS 13.4 or later, Apple Silicon or Intel; not yet notarized by Apple, and called a beta on the maker\'s press page) and Linux builds exist; the stated need is 4 GB of RAM and about 2 GB of disk.',
+          'Windows 10 or later, Mac (macOS 13.4+ on Apple Silicon or Intel chips; not yet notarized by Apple, and called a beta on the maker\'s press page) and Linux builds exist; the stated need is 4 GB RAM plus roughly 2 GB of free disk.',
           'The desktop app is closed source, so the privacy claims cannot be checked in code.',
           'According to the maker\'s GitHub release page, read on 23 December 2026, the latest release is version 0.8.11, published on 22 December 2026.',
         ],
@@ -204,7 +204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Models and Hardware',
         content: [
           '**PixaFind ships its own AI models, downloaded from Hugging Face on first launch, with the community mirror [hf-mirror.com](https://hf-mirror.com/) as a fallback.** The website does not name them. The maker\'s GitHub README, last changed in August 2026 when the app was Windows-only, names SigLIP2 for image search and DINOv3 for similar images, so which models the current version uses is unconfirmed.',
-          'The stated needs are 4 GB of RAM and about 2 GB of disk space, with the models running on the CPU or, optionally on Windows, the GPU. The maker\'s own comparison page reports a test it ran on 25 October 2026 with version 0.7.3 on a Windows Server machine with 4 vCPUs, 16 GB of RAM and no GPU: about 725 MB of memory when idle, 2.6 GB with the models loaded and about 0.8 seconds per default search. PromptQuorum did not reproduce these figures.',
+          'The stated needs are 4 GB RAM and roughly 2 GB of free disk, with the models running on the CPU or, optionally on Windows, the GPU. The maker\'s own comparison page reports a test it ran on 25 October 2026 with version 0.7.3 on a Windows Server machine with 4 vCPUs, 16 GB of RAM and no GPU: about 725 MB of memory when idle, 2.6 GB with the models loaded and about 0.8 seconds per default search. PromptQuorum did not reproduce these figures.',
           'The maker\'s examples are in English and its pages do not say which query languages work, so treat non-English queries as unconfirmed. The changelog lists an opt-in cross-language document search (version 0.7.19); try your own language on the free tier first.',
         ],
       },
@@ -212,10 +212,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacy, License and Cost',
         content: [
-          '**The privacy policy, dated 23 December 2026 and read that day, says PixaFind searches your files on your own computer and on its own never uploads your files, photos or what is inside them.** The index stays in the app data folder. The website adds that no API key is needed.',
+          '**The privacy policy, dated 23 December 2026 and read that day, says the app does its searching on your own computer and does not upload your files, photos or their contents by itself.** The index stays in the app data folder. The website adds that no API key is needed.',
           'The policy also lists connections the app can make: the model download from Hugging Face (with hf-mirror.com as a fallback), on-demand downloads of extra programs from GitHub, an update check on GitHub (GitHub sees your IP address), and licence activation or sign-in, which sends the licence key, a one-way hash of the machine ID and the operating system. Usage counts and masked session recordings (PostHog, US servers) and crash reports (Sentry) are on by default, can be switched off under Settings, Data and Privacy, and per the policy contain no search text or file contents. The policy adds that a crash report can name a file and that its log filter works by rules and cannot promise to catch every word; versions before 0.6.13 have no such switch.',
-          'Two opt-in features change the picture. Ask with a cloud model sends your question and matching file names or passages to a provider you choose with your own key (OpenRouter, Gemini, OpenAI, Anthropic or a custom server). AI agent access, a Pro feature that is off by default, lets tools such as Claude, ChatGPT, Cursor or Copilot search through PixaFind. The GitHub README and repository description say zero telemetry, while the policy and the maker\'s AI page describe the analytics above; this review follows the policy.',
-          'The desktop app is closed source, so none of this can be checked in code, and PromptQuorum did not inspect network traffic. Per the maker\'s pricing page, read on 23 December 2026: Free covers 1 folder and 2,000 files with no account; Pro costs $12 a month or $8 a month billed yearly ($96) for up to 3 PCs; Team is $12 per seat a month or $96 per seat billed yearly, with 3 seats minimum; Lifetime is $249 once for one person on up to 2 PCs. Prices are in US dollars plus local tax at checkout, and a time-limited sale was running, so check the pricing page before buying.',
+          'Two opt-in features change the picture. Choosing a cloud model for Ask passes your question, plus matching file names or passages, to a provider you pick and pay for with your own key (OpenRouter, Gemini, OpenAI, Anthropic or a custom server). AI agent access, a Pro feature that is off by default, lets AI tools like Claude, ChatGPT, Cursor or Copilot query PixaFind. The GitHub README and repository description say zero telemetry, while the policy and the maker\'s AI page describe the analytics above; this review follows the policy.',
+          'The desktop app is closed source, so none of this can be checked in code, and PromptQuorum did not inspect network traffic. Per the maker\'s pricing page, read on 23 December 2026: Free covers 1 folder and 2,000 files with no account; Pro costs $12 a month or $8 a month billed yearly ($96) for up to 3 PCs; Team costs $12 a month per seat, or $96 per seat per year on yearly billing, with 3 seats minimum; Lifetime is $249 once, for one user and up to two PCs. Prices are in US dollars plus local tax at checkout, and a time-limited sale was running, so check the pricing page before buying.',
         ],
       },
       tradeOffs: {
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does PixaFind send my files to the cloud?',
-            a: 'The privacy policy, dated 23 December 2026, says it never uploads your files, photos or what is inside them on its own. It lists default-on usage counts, masked session recordings and crash reports that can be switched off in Settings, and two opt-in features (Ask with a cloud model and AI agent access) that can send questions, file names or passages out once you switch them on. The app is closed source, so PromptQuorum could not verify this.',
+            a: 'The privacy policy, dated 23 December 2026, says that, on its own, it does not send your files, photos or their contents anywhere. It lists default-on usage counts, masked session recordings and crash reports that can be switched off in Settings, and two opt-in features (asking a cloud model, and AI agent access) that can send questions, file names or passages out once you switch them on. The app is closed source, so PromptQuorum could not verify this.',
           },
           {
             q: 'Does it run on Mac and Linux?',
