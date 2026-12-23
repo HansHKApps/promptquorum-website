@@ -13,9 +13,9 @@
  * marks the whole route dynamic, silently overriding `force-static`.
  *
  * This exact bug shipped twice on this site:
- *   - src/app/prompt-engineering/page.tsx never got the June 2026 fix
+ *   - src/app/(en)/prompt-engineering/page.tsx never got the June 2026 fix
  *     (commit 563ab4bf6) that was applied to its 4 sibling hub pages.
- *   - src/app/download/page.tsx got the fix in that same commit, then
+ *   - src/app/(en)/download/page.tsx got the fix in that same commit, then
  *     regressed it three weeks later (commit afdec183b) when the page was
  *     rebuilt around DownloadClient and `generateMetadata({ searchParams })`
  *     was reintroduced.
@@ -95,8 +95,8 @@ function checkFile(filePath) {
       `stubs searchParams to {} inside the page BODY under force-static, not ` +
       `inside generateMetadata). Fix: change the signature to a zero-argument ` +
       `"generateMetadata()" and hardcode "const selectedLang = 'en'" instead ` +
-      `of deriving it from searchParams — see src/app/privacy/page.tsx or ` +
-      `src/app/local-llms/page.tsx for the working pattern. Do not touch the ` +
+      `of deriving it from searchParams — see src/app/(en)/privacy/page.tsx or ` +
+      `src/app/(en)/local-llms/page.tsx for the working pattern. Do not touch the ` +
       `default-exported page component's own searchParams handling, which is ` +
       `already safe under force-static.`
     );
