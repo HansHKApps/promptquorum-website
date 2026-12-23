@@ -659,6 +659,9 @@ import { article as a_penecho_review } from './articles/penecho-review'
 import { article as a_meme_search_review } from './articles/meme-search-review'
 import { article as a_lingarr_review } from './articles/lingarr-review'
 import { article as a_weknora_review } from './articles/weknora-review'
+import { article as a_nocobase_review } from './articles/nocobase-review'
+import { article as a_budibase_review } from './articles/budibase-review'
+import { article as a_tooljet_review } from './articles/tooljet-review'
 import { article as a_kady_review } from './articles/kady-review'
 import { article as a_unstract_review } from './articles/unstract-review'
 import { article as a_pipeshub_review } from './articles/pipeshub-review'
@@ -1383,6 +1386,9 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'meme-search-review': a_meme_search_review,
   'lingarr-review': a_lingarr_review,
   'weknora-review': a_weknora_review,
+  'nocobase-review': a_nocobase_review,
+  'budibase-review': a_budibase_review,
+  'tooljet-review': a_tooljet_review,
   'kady-review': a_kady_review,
   'unstract-review': a_unstract_review,
   'pipeshub-review': a_pipeshub_review,
