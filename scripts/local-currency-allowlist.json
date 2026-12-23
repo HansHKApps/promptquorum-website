@@ -136,6 +136,38 @@
     "src/lib/prompt-bites/articles/cloud-gpu-cost-per-hour.ts": {
       "reason": "All dollar amounts are vendor-billed USD list prices (Runpod, Lambda and DigitalOcean GPU-hour, storage and cluster rates; the Vast.ai advertised floor), third-party marketplace listings priced in USD (aliteq snapshot, Clore.ai listings), arithmetic from those rates (monthly, per-job and break-even figures, including a hypothetical $1,000 purchase price used only as a worked example) and one \"$600\" in a link label to a sibling page; the euro, yen and won figures are billed in those currencies by Hetzner, Cherry Servers, Sakura Internet and NAVER Cloud; no retail or hardware shop prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/sglang-explained.ts": {
+      "reason": "The only dollar amount is the 100 million USD seed round that RadixArk raised, a company funding figure reported in USD and attributed in the text, not a consumer, hardware or retail price.",
+      "date": "2026-12-23"
+    },
+    "src/lib/local-llms/articles/cloud-gpu-rental-comparison-2026.ts": {
+      "reason": "All dollar amounts are vendor-billed USD hourly GPU rental rates: Runpod pods, Vast.ai marketplace offers and Lambda instances; no hardware or retail prices.",
+      "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/best-ai-hr-software-enterprise-2026.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices: per-seat HR software subscriptions and Runpod and Lambda cloud GPU hourly rates; no hardware or retail prices.",
+      "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/best-ai-marketing-software-enterprise-2026.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices: HubSpot, Salesforce and Jasper subscription and onboarding fees and Runpod and Lambda cloud GPU hourly rates; no hardware or retail prices.",
+      "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/digitalocean-vs-aws-cloud-for-ai-companies.ts": {
+      "reason": "All dollar amounts are vendor-billed USD hourly cloud GPU list prices (DigitalOcean, AWS, Google Cloud, Azure, Oracle, Runpod, Lambda) and totals computed from them; no hardware or retail prices.",
+      "date": "2026-12-23"
+    },
+    "src/lib/prompt-bites/articles/best-cloud-gpu-for-fine-tuning-under-1-per-hour.ts": {
+      "reason": "All dollar amounts are vendor-billed USD hourly cloud GPU rental rates (Runpod, Vast.ai, Lambda) and fine-tuning run costs computed from them; no hardware or retail prices.",
+      "date": "2026-12-23"
+    },
+    "src/lib/prompt-bites/articles/fine-tuning-7b-model-locally-hardware.ts": {
+      "reason": "All dollar amounts are vendor-billed USD cloud GPU hourly rates (Runpod, Vast.ai) and a budget figure; the only other dollar amount is the title of a related-article link; no hardware or retail prices are stated.",
+      "date": "2026-12-23"
+    },
+    "src/lib/prompt-engineering/articles/open-source-vs-proprietary-llms.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices: per-token API prices from OpenAI, Anthropic, Google and Mistral and the Runpod GPU rental rate; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }

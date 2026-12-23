@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -133746,6 +133746,1049 @@
       "impressions": 446,
       "clicks": 2,
       "ctr": 0.004484304932735426,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e82eccd1-a6a1-47a5-864b-2d7b3bb5ce2b",
+    "slug": "power-local-llm/anarlog-review",
+    "date": "2026-12-23T13:33:25.548Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test d’Anarlog : notes de réunion IA open source, ex-Hyprnote",
+        "new": "Avis sur Anarlog : notes de réunion IA open source, ex-Hyprnote"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test d’Anarlog : notes de réunion IA sans robot (Hyprnote)",
+        "new": "Avis sur Anarlog : notes de réunion IA (ex-Hyprnote)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test d’Anarlog : bloc-notes IA open source sans robot, ex-Hyprnote. Enregistre sur l’appareil, fonctionne en local sur Mac Apple Silicon ; non testé.",
+        "new": "Avis sur Anarlog : bloc-notes IA open source sans robot, ex-Hyprnote. Enregistre sur l’appareil, fonctionne en local sur Mac Apple Silicon ; non testé."
+      },
+      {
+        "field": "zh.title",
+        "old": "Anarlog 评测：开源 AI 会议笔记，前身为 Hyprnote",
+        "new": "Anarlog 点评：开源 AI 会议笔记，前身为 Hyprnote"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Anarlog 评测：无机器人会议笔记（原Hyprnote）",
+        "new": "Anarlog 点评：无机器人会议笔记（原Hyprnote）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Anarlog 评测：前身为 Hyprnote 的开源 AI 会议笔记，无需会议机器人。在本机录音，Apple Silicon Mac 上可本地处理；未经实测。",
+        "new": "Anarlog 点评：前身为 Hyprnote 的开源 AI 会议笔记，无需会议机器人。在本机录音，Apple Silicon Mac 上可本地处理；未经实测。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "anarlog review; anarlog; anarlog github"
+    ],
+    "baseline": {
+      "position": 7.28,
+      "impressions": 808,
+      "clicks": 5,
+      "ctr": 0.006188118811881188,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "961dc8cc-78c8-4256-9ad9-950510c348a4",
+    "slug": "power-local-llm/presenton-review",
+    "date": "2026-12-23T13:33:25.721Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de Presenton : générateur de présentations IA open source",
+        "new": "Avis sur Presenton : générateur de présentations IA open source"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Presenton : présentations IA open source",
+        "new": "Avis sur Presenton : présentations IA open source"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Presenton : générateur de présentations IA open source pour bureau et Docker. PPTX et PDF modifiables, modèles locaux ou cloud ; non testé.",
+        "new": "Avis sur Presenton : générateur de présentations IA open source pour bureau et Docker. PPTX et PDF modifiables, modèles locaux ou cloud ; non testé."
+      },
+      {
+        "field": "zh.title",
+        "old": "Presenton 评测：开源 AI 演示文稿生成器",
+        "new": "Presenton 点评：开源 AI 演示文稿生成器"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Presenton 评测：开源 AI 演示文稿生成器（PPTX）",
+        "new": "Presenton 点评：开源 AI 演示文稿生成器（PPTX）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Presenton 评测：适用于桌面和 Docker 的开源 AI 演示文稿生成器，可生成可编辑的 PPTX 和 PDF，支持本地或云端模型，采用 Apache 2.0 许可证；未经实测。",
+        "new": "Presenton 点评：适用于桌面和 Docker 的开源 AI 演示文稿生成器，可生成可编辑的 PPTX 和 PDF，支持本地或云端模型，采用 Apache 2.0 许可证；未经实测。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "presenton; open source ai presentation generator; cloud api key"
+    ],
+    "baseline": {
+      "position": 9.5,
+      "impressions": 2105,
+      "clicks": 9,
+      "ctr": 0.004275534441805225,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8e73860b-b90a-4d80-b931-739dec0951e1",
+    "slug": "power-local-llm/kition-review",
+    "date": "2026-12-23T13:33:25.892Z",
+    "fields": [
+      {
+        "field": "zh.title",
+        "old": "Kition 评测：面向 AI 智能体的开放专业套件",
+        "new": "Kition 点评：面向 AI 智能体的开放专业套件"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Kition 评测：面向智能体的开源 MCP 编辑器",
+        "new": "Kition 点评：面向智能体的开源 MCP 编辑器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Kition 评测：免费开源（Apache-2.0）工作区，通过 MCP 让 AI 智能体访问 16 款编辑套件。仍是测试版，尚无安装程序，需从源码构建。",
+        "new": "Kition 点评：免费开源（Apache-2.0）工作区，通过 MCP 让 AI 智能体访问 16 款编辑套件。仍是测试版，尚无安装程序，需从源码构建。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "kition ai; kition; kition github"
+    ],
+    "baseline": {
+      "position": 6.09,
+      "impressions": 162,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d49e76b7-4c11-47f3-9c31-f48ad6b62678",
+    "slug": "power-local-llm/screenpipe-review",
+    "date": "2026-12-23T13:33:26.062Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "Screenpipe-Test: Datenschutz, Preise, lokale Aufnahme, MCP",
+        "new": "Screenpipe-Rezension: Datenschutz, Preise, lokal, MCP"
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Screenpipe : mémoire locale de l'écran et de l'audio pour vous et vos agents IA",
+        "new": "Avis sur Screenpipe : mémoire locale de l'écran et de l'audio pour vous et vos agents IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Screenpipe : confidentialité, prix, local et MCP",
+        "new": "Avis sur Screenpipe : confidentialité, prix, local et MCP"
+      },
+      {
+        "field": "zh.title",
+        "old": "Screenpipe 评测：为你和 AI 智能体提供本地屏幕与音频记忆",
+        "new": "Screenpipe 点评：为你和 AI 智能体提供本地屏幕与音频记忆"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Screenpipe 评测：安全性、价格、本地录制与 MCP",
+        "new": "Screenpipe 点评：安全性、价格、本地录制与 MCP"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "screenpipe; is screenpipe safe"
+    ],
+    "baseline": {
+      "position": 9.77,
+      "impressions": 289,
+      "clicks": 2,
+      "ctr": 0.006920415224913495,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "bf7629d5-953f-4ded-b51c-c20be0602f2f",
+    "slug": "power-local-llm/ai-notebook-review",
+    "date": "2026-12-23T13:33:26.238Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test d’AI Notebook : alternative libre et gratuite à NotebookLM",
+        "new": "Avis sur AI Notebook : alternative libre et gratuite à NotebookLM"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test d’AI Notebook : alternative libre à NotebookLM",
+        "new": "Avis sur AI Notebook : alternative libre à NotebookLM"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test d’AI Notebook : alternative libre à NotebookLM pour Mac et Windows, réponses avec citations et IA locale via Ollama. Non testé en pratique.",
+        "new": "Avis sur AI Notebook : alternative libre à NotebookLM pour Mac et Windows, réponses avec citations et IA locale via Ollama. Non testé en pratique."
+      },
+      {
+        "field": "zh.title",
+        "old": "AI Notebook评测：免费开源的NotebookLM替代方案",
+        "new": "AI Notebook点评：免费开源的NotebookLM替代方案"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "AI Notebook评测：开源的NotebookLM替代",
+        "new": "AI Notebook点评：开源的NotebookLM替代"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "AI Notebook评测：面向Mac和Windows的免费开源NotebookLM替代品，回答附带引用，可借助Ollama运行本地AI。本站未做实际测试。",
+        "new": "AI Notebook点评：面向Mac和Windows的免费开源NotebookLM替代品，回答附带引用，可借助Ollama运行本地AI。本站未做实际测试。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "alike notebook review; ainotebook; ill notebook review"
+    ],
+    "baseline": {
+      "position": 14.54,
+      "impressions": 234,
+      "clicks": 1,
+      "ctr": 0.004273504273504274,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d5a6083d-578d-4bd0-9d22-0f52caf17276",
+    "slug": "power-local-llm/hillnote-review",
+    "date": "2026-12-23T13:33:26.414Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de Hillnote : notes Markdown locales avec IA sur l’appareil",
+        "new": "Avis sur Hillnote : notes Markdown locales avec IA sur l’appareil"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Hillnote : notes Markdown locales avec IA",
+        "new": "Avis sur Hillnote : notes Markdown locales avec IA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Hillnote : notes Markdown locales pour Mac, Windows, iPhone et Android, IA via Ollama, modèles cloud et synchro en option. Offre gratuite.",
+        "new": "Avis sur Hillnote : notes Markdown locales pour Mac, Windows, iPhone et Android, IA via Ollama, modèles cloud et synchro en option. Offre gratuite."
+      },
+      {
+        "field": "zh.title",
+        "old": "Hillnote 评测：带设备端 AI 的本地优先 Markdown 笔记",
+        "new": "Hillnote 点评：带设备端 AI 的本地优先 Markdown 笔记"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Hillnote 评测：本地 Markdown 笔记与 AI",
+        "new": "Hillnote 点评：本地 Markdown 笔记与 AI"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Hillnote 评测：适用于 Mac、Windows、iPhone 和 Android 的本地优先 Markdown 笔记，可通过 Ollama 使用本地 AI，云端模型与同步可选。有免费版，未实测。",
+        "new": "Hillnote 点评：适用于 Mac、Windows、iPhone 和 Android 的本地优先 Markdown 笔记，可通过 Ollama 使用本地 AI，云端模型与同步可选。有免费版，未实测。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "hillnote"
+    ],
+    "baseline": {
+      "position": 10.26,
+      "impressions": 218,
+      "clicks": 5,
+      "ctr": 0.022935779816513763,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "db144d3c-940f-4a04-b12f-5a4ec88f2bec",
+    "slug": "power-local-llm/trilium-notes-review",
+    "date": "2026-12-23T13:33:26.586Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de Trilium Notes : notes hiérarchiques gratuites avec IA facultative",
+        "new": "Avis sur Trilium Notes : notes hiérarchiques gratuites avec IA facultative"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Trilium Notes : notes auto-hébergées et IA",
+        "new": "Avis sur Trilium Notes : notes auto-hébergées et IA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Trilium Notes : notes hiérarchiques gratuites (AGPL-3.0) pour Mac, Windows, Linux et serveur, avec IA facultative via Ollama, LM Studio ou cloud.",
+        "new": "Avis sur Trilium Notes : notes hiérarchiques gratuites (AGPL-3.0) pour Mac, Windows, Linux et serveur, avec IA facultative via Ollama, LM Studio ou cloud."
+      },
+      {
+        "field": "zh.title",
+        "old": "Trilium Notes 评测：免费层级笔记与可选 AI",
+        "new": "Trilium Notes 点评：免费层级笔记与可选 AI"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Trilium Notes 评测：免费自托管笔记与 AI",
+        "new": "Trilium Notes 点评：免费自托管笔记与 AI"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Trilium Notes 评测：免费 AGPL-3.0 层级笔记，支持 Mac、Windows、Linux 和自托管服务器，可选通过 Ollama、LM Studio 或云端使用 AI，未实测。",
+        "new": "Trilium Notes 点评：免费 AGPL-3.0 层级笔记，支持 Mac、Windows、Linux 和自托管服务器，可选通过 Ollama、LM Studio 或云端使用 AI，未实测。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "trilium notes; trillium review"
+    ],
+    "baseline": {
+      "position": 8.62,
+      "impressions": 2259,
+      "clicks": 8,
+      "ctr": 0.0035413899955732625,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d46823f1-e80f-4454-befd-584cd1fa5d99",
+    "slug": "power-local-llm/meetily-review",
+    "date": "2026-12-23T13:33:26.761Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "Meetily Test: Linux, GitHub-Download und Pro-Preis",
+        "new": "Meetily Review: Linux, GitHub-Download und Pro-Preis"
+      },
+      {
+        "field": "zh.title",
+        "old": "Meetily评测：本地化、隐私优先的AI会议记录",
+        "new": "Meetily点评：本地化、隐私优先的AI会议记录"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Meetily评测：Linux支持、GitHub下载与Pro价格",
+        "new": "Meetily点评：Linux支持、GitHub下载与Pro价格"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "(no query data in GSC export)"
+    ],
+    "baseline": {
+      "position": 8.21,
+      "impressions": 58,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c62e3232-e50f-4238-bc0f-4bb049a6be10",
+    "slug": "power-local-llm/macwhisper-review",
+    "date": "2026-12-23T13:33:26.932Z",
+    "fields": [
+      {
+        "field": "zh.title",
+        "old": "MacWhisper评测:Mac本地语音转文字应用",
+        "new": "MacWhisper点评:Mac本地语音转文字应用"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "MacWhisper评测:Mac本地STT应用",
+        "new": "MacWhisper点评:Mac本地STT应用"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "MacWhisper评测2026:使用Whisper和Nvidia Parakeet模型的Mac本地语音转文字应用。免费版对比一次性64欧元的Pro版、App Store定价、下载链接,以及与whisper.cpp、faster-whisper的比较。",
+        "new": "MacWhisper点评2026:使用Whisper和Nvidia Parakeet模型的Mac本地语音转文字应用。免费版对比一次性64欧元的Pro版、App Store定价、下载链接,以及与whisper.cpp、faster-whisper的比较。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "macwhisper open source; goodsnooze gumroad com l macwhisper"
+    ],
+    "baseline": {
+      "position": 14.75,
+      "impressions": 781,
+      "clicks": 3,
+      "ctr": 0.0038412291933418692,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e55b82eb-fcb3-440b-a197-c79963623894",
+    "slug": "power-local-llm/myagents-review",
+    "date": "2026-12-23T13:33:27.098Z",
+    "fields": [
+      {
+        "field": "zh.title",
+        "old": "MyAgents 评测：桌面端 Agent 工作台与任务系统",
+        "new": "MyAgents 点评：桌面端 Agent 工作台与任务系统"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "MyAgents 评测：桌面 Agent 与任务系统",
+        "new": "MyAgents 点评：桌面 Agent 与任务系统"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "MyAgents 评测：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，并通过 AgentNet 连接多台电脑。",
+        "new": "MyAgents 点评：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，并通过 AgentNet 连接多台电脑。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "my agents; agents anywhere; my dev agents"
+    ],
+    "baseline": {
+      "position": 13.52,
+      "impressions": 116,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "5a34e957-c6fb-49c3-b95e-56f03069c358",
+    "slug": "power-local-llm/sglang-explained",
+    "date": "2026-12-23T13:29:03.217Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "SGLang Explained: RadixAttention and Structured LLM Serving (2026)",
+        "new": "SGLang Explained: RadixAttention, Structured Output (2026)"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "SGLang Explained: RadixAttention and Structured LLM Serving (2026)",
+        "new": "SGLang Explained: RadixAttention, Structured Output (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "SGLang is the free, Apache 2.0-licensed serving framework built around RadixAttention KV-cache reuse and engine-level structured output. What it is, how it compares to vLLM, and how to run it.",
+        "new": "SGLang is a free, Apache 2.0 serving framework built on RadixAttention KV-cache reuse and structured output. How it compares to vLLM and how to run it."
+      },
+      {
+        "field": "de.title",
+        "old": "SGLang erklärt: RadixAttention und strukturiertes LLM-Serving (2026)",
+        "new": "SGLang erklärt: RadixAttention & Structured Output (2026)"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "SGLang erklärt: RadixAttention und strukturiertes LLM-Serving (2026)",
+        "new": "SGLang erklärt: RadixAttention & Structured Output (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "SGLang ist das kostenlose, Apache-2.0-lizenzierte Serving-Framework rund um RadixAttention-KV-Cache-Wiederverwendung und Structured Output auf Engine-Ebene. Was es ist, Vergleich zu vLLM, und wie man es betreibt.",
+        "new": "SGLang ist ein kostenloses Serving-Framework (Apache 2.0) mit RadixAttention-KV-Cache-Wiederverwendung und Structured Output. Vergleich mit vLLM, Betrieb."
+      },
+      {
+        "field": "fr.title",
+        "old": "SGLang expliqué : RadixAttention et serving LLM structuré (2026)",
+        "new": "SGLang expliqué : RadixAttention et sortie structurée"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "SGLang expliqué : RadixAttention et serving LLM structuré (2026)",
+        "new": "SGLang expliqué : RadixAttention et sortie structurée"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "SGLang est le framework de serving gratuit, sous licence Apache 2.0, construit autour de la réutilisation du cache KV RadixAttention et de la sortie structurée au niveau moteur. Ce que c\\'est, comparaison avec vLLM, et comment l\\'exécuter.",
+        "new": "SGLang est un framework de serving gratuit (Apache 2.0) fondé sur RadixAttention et la sortie structurée. Comparaison avec vLLM et mise en route."
+      },
+      {
+        "field": "es.title",
+        "old": "SGLang explicado: RadixAttention y serving estructurado de LLM (2026)",
+        "new": "SGLang explicado: RadixAttention y serving estructurado"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "SGLang explicado: RadixAttention y serving estructurado de LLM (2026)",
+        "new": "SGLang explicado: RadixAttention y serving estructurado"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "SGLang es el framework de serving gratuito, con licencia Apache 2.0, construido alrededor de la reutilización de caché KV con RadixAttention y salida estructurada a nivel de motor. Qué es, comparación con vLLM y cómo ejecutarlo.",
+        "new": "SGLang es un framework de serving gratuito (Apache 2.0) basado en RadixAttention y salida estructurada. Qué es, comparación con vLLM y cómo ejecutarlo."
+      },
+      {
+        "field": "pt.title",
+        "old": "SGLang explicado: RadixAttention e serving estruturado de LLM (2026)",
+        "new": "SGLang explicado: RadixAttention e serving estruturado"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "SGLang explicado: RadixAttention e serving estruturado de LLM (2026)",
+        "new": "SGLang explicado: RadixAttention e serving estruturado"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "SGLang é o framework de serving gratuito, licenciado sob Apache 2.0, construído em torno da reutilização de cache KV com RadixAttention e saída estruturada no nível do engine. O que é, comparação com vLLM e como executá-lo.",
+        "new": "SGLang é um framework de serving gratuito (Apache 2.0) baseado em RadixAttention e saída estruturada. O que é, comparação com vLLM e como executá-lo."
+      },
+      {
+        "field": "ja.title",
+        "old": "SGLangとは:RadixAttentionと構造化LLMサービング解説(2026)",
+        "new": "SGLangとは:RadixAttentionと構造化出力"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "SGLangとは:RadixAttentionと構造化LLMサービング解説(2026)",
+        "new": "SGLangとは:RadixAttentionと構造化出力"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "SGLangは、RadixAttentionによるKVキャッシュ再利用とエンジンレベルの構造化出力を中核とする、無料・Apache 2.0ライセンスのサービングフレームワークです。概要、vLLMとの比較、実行方法を解説します。",
+        "new": "SGLangは、RadixAttentionのKVキャッシュ再利用と構造化出力を中核とする無料・Apache 2.0のサービングフレームワークです。概要、vLLMとの比較、実行方法を解説します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "SGLang 详解:RadixAttention 与结构化 LLM 服务(2026)",
+        "new": "SGLang 详解:RadixAttention 与结构化输出"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "SGLang 详解:RadixAttention 与结构化 LLM 服务(2026)",
+        "new": "SGLang 详解:RadixAttention 与结构化输出"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "SGLang 是围绕 RadixAttention KV 缓存复用和引擎层结构化输出构建的免费、Apache 2.0 许可服务框架。介绍其原理、与 vLLM 的对比以及运行方法。",
+        "new": "SGLang 是围绕 RadixAttention KV 缓存复用和结构化输出构建的免费 Apache 2.0 服务框架。介绍其原理、与 vLLM 的对比及运行方法。"
+      },
+      {
+        "field": "ar.title",
+        "old": "شرح SGLang: RadixAttention وخدمة النماذج اللغوية المُهيكلة (2026)",
+        "new": "شرح SGLang: RadixAttention والمخرجات المُهيكلة (2026)"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "شرح SGLang: RadixAttention وخدمة النماذج اللغوية المُهيكلة (2026)",
+        "new": "شرح SGLang: RadixAttention والمخرجات المُهيكلة (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "SGLang هو إطار عمل الخدمة المجاني، المرخّص بموجب Apache 2.0، المبني حول إعادة استخدام ذاكرة KV عبر RadixAttention والمخرجات المُهيكلة على مستوى المحرك. ما هو، ومقارنته بـ vLLM، وكيفية تشغيله.",
+        "new": "SGLang إطار عمل مجاني لخدمة النماذج (Apache 2.0) مبني على RadixAttention والمخرجات المُهيكلة. ما هو، ومقارنته بـ vLLM، وكيفية تشغيله."
+      },
+      {
+        "field": "ko.title",
+        "old": "SGLang 완벽 해설: RadixAttention과 구조화 LLM 서빙 (2026)",
+        "new": "SGLang 해설: RadixAttention과 구조화 출력"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "SGLang 완벽 해설: RadixAttention과 구조화 LLM 서빙 (2026)",
+        "new": "SGLang 해설: RadixAttention과 구조화 출력"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "SGLang은 RadixAttention 기반 KV 캐시 재사용과 엔진 수준 구조화된 출력을 중심으로 만들어진 무료, Apache 2.0 라이선스 서빙 프레임워크입니다. 무엇인지, vLLM과 어떻게 비교되는지, 실행 방법을 알아봅니다.",
+        "new": "SGLang은 RadixAttention 기반 KV 캐시 재사용과 구조화된 출력을 중심으로 한 무료 Apache 2.0 서빙 프레임워크입니다. 개념, vLLM 비교, 실행 방법을 알아봅니다."
+      }
+    ],
+    "reason": "Trim seoTitle/metaDescription to locale budgets (was over budget in all locales)",
+    "queries": [
+      "how does sglang work",
+      "radix attention",
+      "radixark sglang",
+      "efficiently programming large language models using sglang"
+    ],
+    "baseline": {
+      "position": 14.7,
+      "impressions": 1377,
+      "clicks": 1,
+      "ctr": 0.0007262164124909223,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "80aecc23-6c00-4d79-949a-11b114da8fe7",
+    "slug": "power-local-llm/myagents-review",
+    "date": "2026-12-23T13:29:03.403Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "MyAgents review: free, open-source (Apache-2.0) desktop Agent workbench for macOS and Windows. Runs Claude Agent SDK and Codex, schedules tasks, links computers via AgentNet.",
+        "new": "MyAgents review: free, open-source (Apache-2.0) desktop Agent workbench for macOS and Windows. Runs Claude Agent SDK and Codex, schedules tasks, links PCs."
+      },
+      {
+        "field": "de.title",
+        "old": "MyAgents Review: Desktop-Agenten-Arbeitsbereich und Aufgabensystem",
+        "new": "MyAgents Rezension: Desktop-Agenten-Arbeitsbereich und Aufgabensystem"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "MyAgents Review: Desktop-Agenten & Aufgaben",
+        "new": "MyAgents Rezension: Desktop-Agenten und Aufgabensystem"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "MyAgents Review: kostenloser, quelloffener (Apache-2.0) Desktop-Agenten-Arbeitsbereich für macOS und Windows. Führt Claude Agent SDK und Codex aus, plant Aufgaben, verbindet Computer über AgentNet.",
+        "new": "MyAgents Rezension: kostenloser, quelloffener (Apache-2.0) Desktop-Agenten-Workbench für macOS und Windows. Claude Agent SDK, Codex, Aufgaben, AgentNet."
+      },
+      {
+        "field": "fr.title",
+        "old": "MyAgents Review : espace de travail et système de tâches pour agents de bureau",
+        "new": "Avis sur MyAgents : espace de travail et système de tâches pour agents de bureau"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "MyAgents Review : agents de bureau & tâches",
+        "new": "Avis sur MyAgents : agents de bureau et système de tâches"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "MyAgents Review : espace de travail d\\'agents de bureau gratuit et open source (Apache-2.0) pour macOS et Windows. Exécute Claude Agent SDK et Codex, planifie des tâches, relie les ordinateurs via AgentNet.",
+        "new": "Avis sur MyAgents : espace de travail d\\'agents gratuit et open source (Apache-2.0) pour macOS et Windows. Claude Agent SDK, Codex, tâches, AgentNet."
+      },
+      {
+        "field": "es.title",
+        "old": "MyAgents Review: espacio de trabajo y sistema de tareas para agentes de escritorio",
+        "new": "Reseña de MyAgents: espacio de trabajo y sistema de tareas para agentes de escritorio"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "MyAgents Review: agentes de escritorio y tareas",
+        "new": "Reseña de MyAgents: agentes de escritorio y tareas"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "MyAgents review: espacio de trabajo de agentes de escritorio gratuito y de código abierto (Apache-2.0) para macOS y Windows. Ejecuta Claude Agent SDK y Codex, programa tareas, enlaza equipos vía AgentNet.",
+        "new": "Reseña de MyAgents: espacio de trabajo de agentes gratuito y open source (Apache-2.0) para macOS y Windows. Claude Agent SDK, Codex, tareas, AgentNet."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "MyAgentsレビュー：macOSとWindows向けの無料・オープンソース（Apache-2.0）デスクトップAgent作業台。Claude Agent SDKとCodexを実行し、タスクを予約し、AgentNet経由でコンピュータを接続。",
+        "new": "MyAgentsレビュー：macOSとWindows向けの無料OSS（Apache-2.0）デスクトップAgent作業台。Claude Agent SDKとCodexを実行し、タスク予約とAgentNet接続に対応。"
+      },
+      {
+        "field": "zh.title",
+        "old": "MyAgents 评测：桌面端 Agent 工作台与任务系统",
+        "new": "MyAgents 点评：桌面端 Agent 工作台与任务系统"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "MyAgents 评测：桌面 Agent 与任务系统",
+        "new": "MyAgents 点评：桌面 Agent 与任务系统"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "MyAgents 评测：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，并通过 AgentNet 连接多台电脑。",
+        "new": "MyAgents 点评：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，经 AgentNet 连接电脑。"
+      },
+      {
+        "field": "pt.title",
+        "old": "MyAgents Review: espaço de trabalho e sistema de tarefas para agentes de desktop",
+        "new": "Análise do MyAgents: espaço de trabalho e sistema de tarefas para agentes de desktop"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "MyAgents Review: agentes de desktop e tarefas",
+        "new": "Análise do MyAgents: agentes de desktop e tarefas"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "MyAgents review: espaço de trabalho de agentes de desktop gratuito e de código aberto (Apache-2.0) para macOS e Windows. Executa Claude Agent SDK e Codex, agenda tarefas, liga computadores via AgentNet.",
+        "new": "Análise do MyAgents: espaço de trabalho de agentes gratuito e open source (Apache-2.0) para macOS e Windows. Claude Agent SDK, Codex, tarefas, AgentNet."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة MyAgents: بيئة عمل وكلاء مجانية ومفتوحة المصدر (Apache-2.0) لسطح المكتب على macOS وWindows. تشغّل Claude Agent SDK وCodex، وتجدول المهام، وتربط الأجهزة عبر AgentNet.",
+        "new": "مراجعة MyAgents: بيئة عمل وكلاء مجانية ومفتوحة المصدر (Apache-2.0) لسطح المكتب على macOS وWindows. تشغّل Claude Agent SDK وCodex وتجدول المهام."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "MyAgents 리뷰: 데스크톱 에이전트와 태스크",
+        "new": "MyAgents 리뷰: 데스크톱 에이전트와 태스크 시스템"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "MyAgents 리뷰: macOS와 Windows용 무료 오픈소스(Apache-2.0) 데스크톱 에이전트 워크벤치. Claude Agent SDK와 Codex를 실행하고, 태스크를 예약하며, AgentNet으로 컴퓨터를 연결합니다.",
+        "new": "MyAgents 리뷰: macOS·Windows용 무료 오픈소스(Apache-2.0) 데스크톱 에이전트 워크벤치. Claude Agent SDK·Codex, 태스크 예약, AgentNet 연결."
+      }
+    ],
+    "reason": "Trim metaDescription to locale budgets; Review/评测 to Rezension/Avis sur/Reseña/Análise/点评 per untested-page convention",
+    "queries": [
+      "myagents",
+      "my agents",
+      "my dev agents",
+      "agents anywhere"
+    ],
+    "baseline": {
+      "position": 13.52,
+      "impressions": 116,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f39cf05d-de7d-4acf-8013-df827788200e",
+    "slug": "best-cloud-gpu-for-fine-tuning-under-1-per-hour",
+    "date": "2026-12-23T13:46:14.945Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Rent a GPU to fine-tune Llama 3.1 8B or Qwen3 14B for under $1/hour: RTX 4090 at $0.34/hr on Runpod, and how Vast.ai compares. Listed prices.",
+        "new": "Rent a GPU to fine-tune Llama 3.1 8B or Qwen3 14B at under $1/hour: Runpod RTX 4090 $0.89/hr and RTX A6000 48GB $0.69/hr, per its pricing page."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "GPU mieten und Llama 3.1 8B oder Qwen3 14B für unter 1 $/Std. fine-tunen: RTX 4090 ab 0,34 $/Std. bei Runpod, dazu der Vergleich mit Vast.ai.",
+        "new": "GPU mieten und Llama 3.1 8B oder Qwen3 14B für unter 1 $/Std. fine-tunen: Runpod RTX 4090 0,89 $/Std., RTX A6000 48GB 0,69 $/Std. laut Preisseite."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Louez un GPU pour fine-tuner Llama 3.1 8B ou Qwen3 14B à moins de 1 $/h : RTX 4090 à 0,34 $/h chez Runpod, et comparaison avec Vast.ai. Prix listés.",
+        "new": "Louez un GPU pour fine-tuner Llama 3.1 8B ou Qwen3 14B à moins de 1 $/h : Runpod RTX 4090 à 0,89 $/h, RTX A6000 48 Go à 0,69 $/h. Prix listés."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GPUを借りてLlama 3.1 8B/Qwen3 14Bを時間1ドル以下でファインチューニング。Runpod RTX 4090は0.34ドル/時、Vast.aiとの比較も。",
+        "new": "GPUを借りてLlama 3.1 8B/Qwen3 14Bを時間1ドル以下でファインチューニング。Runpod RTX 4090は0.89ドル/時、RTX A6000 48GBは0.69ドル/時（掲載料金）。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "租用GPU微调Llama 3.1 8B或Qwen3 14B，每小时不到1美元：Runpod RTX 4090 0.34美元/小时，并对比Vast.ai。含价格与租用步骤。",
+        "new": "租用GPU微调Llama 3.1 8B或Qwen3 14B，每小时不到1美元：Runpod RTX 4090 0.89美元/小时，RTX A6000 48GB 0.69美元/小时。含价格与租用步骤。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Alquila una GPU para fine-tuning de Llama 3.1 8B o Qwen3 14B por menos de $1/h: RTX 4090 a $0.34/hora en Runpod, y comparación con Vast.ai.",
+        "new": "Alquila una GPU para fine-tuning de Llama 3.1 8B o Qwen3 14B por menos de $1/h: RTX 4090 a $0.89/hora y RTX A6000 48GB a $0.69/hora en Runpod."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Alugue uma GPU para fine-tuning de Llama 3.1 8B ou Qwen3 14B por menos de $1/h: RTX 4090 a $0,34/hora no Runpod, e comparação com a Vast.ai.",
+        "new": "Alugue uma GPU para fine-tuning de Llama 3.1 8B ou Qwen3 14B por menos de $1/h: RTX 4090 a $0,89/hora e RTX A6000 48GB a $0,69/hora no Runpod."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "استأجر GPU لضبط Llama 3.1 8B أو Qwen3 14B بأقل من دولار/ساعة: RTX 4090 بـ 0.34 دولار/ساعة على Runpod ومقارنة مع Vast.ai.",
+        "new": "استأجر GPU لضبط Llama 3.1 8B أو Qwen3 14B بأقل من دولار/ساعة: RTX 4090 بـ 0.89 دولار/ساعة وRTX A6000 48GB بـ 0.69 دولار/ساعة على Runpod."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "GPU를 빌려 Llama 3.1 8B·Qwen3 14B를 시간당 $1 미만으로 파인튜닝: Runpod RTX 4090 $0.34/시간, Vast.ai와의 비교.",
+        "new": "GPU를 빌려 Llama 3.1 8B·Qwen3 14B를 시간당 $1 미만으로 파인튜닝: Runpod RTX 4090 $0.89/시간, RTX A6000 48GB $0.69/시간."
+      }
+    ],
+    "reason": "Meta description: Runpod RTX 4090 rate now Secure Cloud 0.89 USD/hr (Community rates no longer listed); wording now matches the body (no Vast.ai price promised), RTX A6000 48GB 0.69 USD/hr added",
+    "queries": [
+      "cloud gpu for fine tuning; cheapest gpu cloud for fine-tuning llama 3.3 70b with qlora"
+    ],
+    "baseline": {
+      "position": 11.68,
+      "impressions": 242,
+      "clicks": 1,
+      "ctr": 0.004132231404958678,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9c262e1c-04f8-41e3-a7e1-de199ab2a7a7",
+    "slug": "local-llms/cloud-gpu-rental-comparison-2026",
+    "date": "2026-12-23T14:01:39.065Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Runpod vs Vast.ai vs Lambda Labs for LLM inference: RTX 4090, RTX 5090, A100 and H100 hourly prices, billing and regions compared, read 22 November 2026.",
+        "new": "Runpod vs Vast.ai vs Lambda Labs for LLM inference: RTX 4090, RTX 5090, A100 and H100 hourly prices, billing and regions, each with its read date."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Runpod, Vast.ai und Lambda Labs für LLM-Inferenz: Stundenpreise für RTX 4090, 5090, A100 und H100, Abrechnung und Regionen, Stand 22. November 2026.",
+        "new": "Runpod, Vast.ai und Lambda Labs für LLM-Inferenz: Stundenpreise für RTX 4090, 5090, A100 und H100, Abrechnung und Regionen, jeweils mit Lesedatum."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Runpod, Vast.ai et Lambda Labs pour l'inférence LLM : prix horaires RTX 4090, 5090, A100 et H100, facturation et régions, relevés le 22 novembre 2026.",
+        "new": "Runpod, Vast.ai et Lambda Labs pour l'inférence LLM : prix horaires RTX 4090, 5090, A100 et H100, facturation et régions, avec la date de lecture."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Runpod, Vast.ai y Lambda Labs para inferencia LLM: precios por hora de RTX 4090, 5090, A100 y H100, facturación y regiones, al 22 de noviembre de 2026.",
+        "new": "Runpod, Vast.ai y Lambda Labs para inferencia LLM: precios por hora de RTX 4090, 5090, A100 y H100, facturación y regiones, con fecha de lectura."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Runpod, Vast.ai e Lambda Labs para inferência de LLM: preços por hora de RTX 4090, 5090, A100 e H100, cobrança e regiões, em 22 de novembro de 2026.",
+        "new": "Runpod, Vast.ai e Lambda Labs para inferência de LLM: preços por hora de RTX 4090, 5090, A100 e H100, cobrança e regiões, com a data de leitura."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Runpod・Vast.ai・Lambda LabsのGPUレンタル料金を比較。RTX 4090・5090・A100・H100の時間単価、課金方式、リージョンを2026年11月22日時点で確認しました。",
+        "new": "Runpod・Vast.ai・Lambda LabsのGPUレンタル料金を比較。RTX 4090・5090・A100・H100の時間単価、課金方式、リージョンを、料金ごとの読み取り日付きで掲載。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "对比Runpod、Vast.ai和Lambda Labs用于LLM推理的GPU租赁价格：RTX 4090、5090、A100、H100每小时价格、计费方式与区域，数据读取于2026年11月22日。",
+        "new": "对比Runpod、Vast.ai和Lambda Labs用于LLM推理的GPU租赁价格：RTX 4090、5090、A100、H100每小时价格、计费方式与区域，并注明各价格的读取日期。"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مقارنة ⁨Runpod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩: أسعار الساعة لبطاقات ⁨RTX 4090⁩ و⁨A100⁩ و⁨H100⁩ والفوترة والمناطق، 22 نوفمبر 2026.",
+        "new": "مقارنة ⁨Runpod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩: أسعار الساعة لبطاقات ⁨RTX 4090⁩ و⁨A100⁩ و⁨H100⁩ والفوترة والمناطق، مع تاريخ قراءة كل سعر."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Runpod, Vast.ai, Lambda Labs의 LLM 추론용 GPU 렌탈 가격 비교. RTX 4090·5090·A100·H100 시간당 요금과 과금, 리전(2026년 11월 22일 기준).",
+        "new": "Runpod, Vast.ai, Lambda Labs의 LLM 추론용 GPU 렌탈 가격 비교. RTX 4090·5090·A100·H100 시간당 요금과 과금, 리전, 요금별 읽은 날짜 포함."
+      }
+    ],
+    "reason": "Meta description: dated sources instead of single 'read 22 November 2026' stamp (Runpod re-read 23 Dec); Spanish/French/Portuguese length trimmed",
+    "queries": [
+      "lambda labs",
+      "vast.ai",
+      "2 dollar per hour"
+    ],
+    "baseline": {
+      "position": 7.42,
+      "impressions": 10429,
+      "clicks": 19,
+      "ctr": 0.0018218429379614537,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9409931e-af0d-495b-8655-5a622bf56bed",
+    "slug": "power-local-llm/best-ai-marketing-software-enterprise-2026",
+    "date": "2026-12-23T14:01:39.285Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Compare mainstream AI-marketing platforms (HubSpot, Salesforce, Adobe, Jasper, Persado) against a self-hosted local-LLM approach for segmentation, brand voice, and content at scale.",
+        "new": "Compare AI-marketing platforms (HubSpot, Salesforce, Adobe, Jasper, Persado) with a self-hosted local-LLM approach for segmentation and brand voice."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Vergleich von KI-Marketing-Plattformen (HubSpot, Salesforce, Adobe, Jasper, Persado) mit selbst gehostetem Local-LLM-Ansatz für Segmentierung, Markenstimme und Content in großem Umfang.",
+        "new": "Vergleich von KI-Marketing-Plattformen (HubSpot, Salesforce, Adobe, Jasper, Persado) mit selbst gehostetem Local-LLM für Segmentierung und Markenstimme."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Comparatif des plateformes marketing IA (HubSpot, Salesforce, Adobe, Jasper, Persado) face à une approche LLM local auto-hébergée pour la segmentation, le ton de marque et le contenu à grande échelle.",
+        "new": "Plateformes marketing IA (HubSpot, Salesforce, Adobe, Jasper, Persado) comparées à un LLM local auto-hébergé pour la segmentation et le ton de marque."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "主流AIマーケティングプラットフォーム(HubSpot、Salesforce、Adobe、Jasper、Persado)とセルフホスト型ローカルLLMアプローチを、セグメンテーション、ブランドボイス、大量コンテンツ生成の観点で比較。",
+        "new": "主流AIマーケティングプラットフォーム(HubSpot、Salesforce、Adobe、Jasper、Persado)とセルフホスト型ローカルLLMを、セグメンテーションとブランドボイスの観点で比較。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Comparativa de plataformas de marketing con IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a un enfoque autoalojado con LLM local para segmentación, voz de marca y contenido a gran escala.",
+        "new": "Plataformas de marketing con IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a un LLM local autoalojado para segmentación y voz de marca."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Comparação entre plataformas de marketing com IA (HubSpot, Salesforce, Adobe, Jasper, Persado) e uma abordagem autogerenciada com LLM local para segmentação, voz de marca e conteúdo em grande escala.",
+        "new": "Plataformas de marketing com IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a um LLM local autogerenciado para segmentação e voz de marca."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مقارنة بين منصات التسويق بالذكاء الاصطناعي الشائعة (HubSpot وSalesforce وAdobe وJasper وPersado) ونهج LLM محلي مستضاف ذاتيًا للتقسيم وصوت العلامة التجارية والمحتوى على نطاق واسع.",
+        "new": "مقارنة بين منصات التسويق بالذكاء الاصطناعي (HubSpot وSalesforce وAdobe وJasper وPersado) ونهج LLM محلي مستضاف ذاتيًا للتقسيم وصوت العلامة."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "주요 AI 마케팅 플랫폼(HubSpot, Salesforce, Adobe, Jasper, Persado)과 셀프 호스팅형 로컬 LLM 접근 방식을 세분화, 브랜드 보이스, 대규모 콘텐츠 생성 측면에서 비교합니다.",
+        "new": "주요 AI 마케팅 플랫폼(HubSpot, Salesforce, Adobe, Jasper, Persado)과 셀프 호스팅 로컬 LLM 방식을 세분화와 브랜드 보이스 측면에서 비교합니다."
+      }
+    ],
+    "reason": "Meta description trimmed to locale length budget (pure trim, no new claims)",
+    "queries": [
+      "none (no impressions)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4d56e73a-c6a4-4625-b03f-da126c14d3fd",
+    "slug": "power-local-llm/rtx-3090-local-llm-buy-or-rent",
+    "date": "2026-12-23T14:01:39.514Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "A used RTX 3090 costs $1,500–$1,725 in 2026; renting one runs from about $0.16/hour. Here is the buy-vs-rent break-even math on 24 GB of VRAM for local LLMs.",
+        "new": "A used RTX 3090 costs $1,500–$1,725 in 2026; renting one runs from about $0.16/hour. Here is the buy-vs-rent break-even math for 24 GB of VRAM."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "RTX 3090 für lokale LLMs 2026: Gebraucht kaufen oder mieten?",
+        "new": "RTX 3090 für lokale LLMs 2026: Kaufen oder mieten?"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Eine gebrauchte RTX 3090 kostet 2026 1.500–1.725 $, Mieten gibt es ab etwa 0,16 $/Stunde. Hier die Kauf-oder-Miete-Break-even-Rechnung für 24 GB VRAM bei lokalen LLMs.",
+        "new": "Eine gebrauchte RTX 3090 kostet 2026 1.500–1.725 $, Mieten gibt es ab etwa 0,16 $/Stunde. Hier die Break-even-Rechnung für 24 GB VRAM bei lokalen LLMs."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "RTX 3090 pour LLM local 2026 : acheter d\\'occasion ou louer ?",
+        "new": "RTX 3090 pour LLM local 2026 : acheter ou louer ?"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Une RTX 3090 d\\'occasion coûte 1 500–1 725 $ en 2026 ; la location démarre à environ 0,16 $/heure. Voici le calcul du seuil de rentabilité achat vs location pour 24 Go de VRAM en LLM local.",
+        "new": "Une RTX 3090 d\\'occasion coûte 1 500–1 725 $ en 2026 ; la location démarre à environ 0,16 $/h. Seuil de rentabilité achat vs location pour 24 Go de VRAM."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Una RTX 3090 usada cuesta 1.500–1.725 $ en 2026; alquilarla cuesta desde unos 0,16 $/hora. Aquí el cálculo de punto de equilibrio comprar vs alquilar para 24 GB de VRAM en LLM local.",
+        "new": "Una RTX 3090 usada cuesta 1.500–1.725 $ en 2026; alquilarla, desde unos 0,16 $/hora. Punto de equilibrio comprar vs alquilar para 24 GB de VRAM."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Uma RTX 3090 usada custa US$ 1.500–1.725 em 2026; alugar custa a partir de cerca de US$ 0,16/hora. Veja o cálculo de ponto de equilíbrio entre comprar e alugar 24 GB de VRAM para LLM local.",
+        "new": "Uma RTX 3090 usada custa US$ 1.500–1.725 em 2026; alugar, a partir de US$ 0,16/hora. Ponto de equilíbrio entre comprar e alugar 24 GB de VRAM."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "RTX 3090 لنماذج LLM المحلية 2026: شراء مستعملة أم استئجار؟",
+        "new": "RTX 3090 لنماذج LLM 2026: شراء مستعملة أم استئجار؟"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "تكلف بطاقة RTX 3090 المستعملة 1,500–1,725 $ في 2026؛ استئجارها يبدأ من نحو 0.16 $ في الساعة. إليك حساب نقطة التعادل بين الشراء والاستئجار لـ 24 GB من VRAM لنماذج LLM المحلية.",
+        "new": "تكلف RTX 3090 المستعملة 1,500–1,725 $ في 2026؛ والاستئجار من نحو 0.16 $ في الساعة. حساب نقطة التعادل بين الشراء والاستئجار لـ 24 GB من VRAM."
+      }
+    ],
+    "reason": "Title and meta description trimmed to locale length budget (pure trim, no new claims)",
+    "queries": [
+      "3090 rent",
+      "for llm",
+      "3090 48gb upgrade"
+    ],
+    "baseline": {
+      "position": 9.29,
+      "impressions": 827,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "5a7c5280-fa84-46be-8f1e-02634a060f8f",
+    "slug": "power-local-llm/best-workstation-build-local-ai-2026",
+    "date": "2026-12-23T14:01:39.707Z",
+    "fields": [
+      {
+        "field": "ja.seoTitle",
+        "old": "AIワークステーション構築2026：RTX 4090が最適、3段階",
+        "new": "AIワークステーション構築2026：RTX 4090が最適"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "2026년 로컬 AI 워크스테이션: RTX 4090 추천, 3단계 구성",
+        "new": "2026년 로컬 AI 워크스테이션: RTX 4090 추천, 3단계"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "محطة عمل الذكاء الاصطناعي 2026: RTX 4090 الأفضل، 3 مستويات",
+        "new": "محطة عمل الذكاء الاصطناعي 2026: RTX 4090 الأفضل"
+      }
+    ],
+    "reason": "Title trimmed to locale length budget (ar, ja, ko; pure trim)",
+    "queries": [
+      "best ai workstation 2026",
+      "best ai workstations 2026",
+      "dell ai pc ignite 2026"
+    ],
+    "baseline": {
+      "position": 8.34,
+      "impressions": 2462,
+      "clicks": 15,
+      "ctr": 0.006092607636068237,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "57cf2e53-e6eb-4b21-b1d8-16ee159fb8f7",
+    "slug": "power-local-llm/best-ai-hr-software-enterprise-2026",
+    "date": "2026-12-23T14:01:39.901Z",
+    "fields": [
+      {
+        "field": "ar.seoTitle",
+        "old": "برمجيات الموارد البشرية بالذكاء الاصطناعي: مقارنة (2026)",
+        "new": "برمجيات الموارد البشرية بالذكاء الاصطناعي: مقارنة 2026"
+      }
+    ],
+    "reason": "Arabic title trimmed to locale length budget (pure trim)",
+    "queries": [
+      "none (no impressions)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8b0d1a5c-82ae-42d6-83ac-429dbdb53b82",
+    "slug": "prompt-engineering/open-source-vs-proprietary-llms",
+    "date": "2026-12-23T14:01:40.104Z",
+    "fields": [
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨LLMs⁩ مفتوحة المصدر مقابل المملوكة ⁨2026⁩: أيهما تختار؟",
+        "new": "⁨LLMs⁩ مفتوحة المصدر مقابل المملوكة ⁨2026⁩: أيهما أفضل؟"
+      }
+    ],
+    "reason": "Arabic title trimmed to locale length budget (pure trim)",
+    "queries": [
+      "pros of using llm gateway vs individual open-source models"
+    ],
+    "baseline": {
+      "position": 7.3,
+      "impressions": 44,
+      "clicks": 1,
+      "ctr": 0.022727272727272728,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null

@@ -1362,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Test de Sentient OS](/fr/power-local-llm/sentient-os-review) — une IA Mac sur l’appareil avec le modèle de votre choix.',
           '[Test de Halo](/fr/power-local-llm/halo-review) — un poste de travail IA de bureau avec agents.',
-          '[Test de Screenpipe](/fr/power-local-llm/screenpipe-review) — un historique consultable de votre écran et de votre audio.',
+          '[Avis sur Screenpipe](/fr/power-local-llm/screenpipe-review) — un historique consultable de votre écran et de votre audio.',
           '[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale.',
         ],
       },
@@ -2042,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Sentient OS 评测](/zh/power-local-llm/sentient-os-review) — 可自选模型的 Mac 端侧 AI。',
           '[Halo 评测](/zh/power-local-llm/halo-review) — 带智能体的桌面 AI 工作站。',
-          '[Screenpipe 评测](/zh/power-local-llm/screenpipe-review) — 可搜索的屏幕与音频历史。',
+          '[Screenpipe 点评](/zh/power-local-llm/screenpipe-review) — 可搜索的屏幕与音频历史。',
           '[本地 AI 应用目录](/zh/directory) — 更多本地 AI 工具。',
         ],
       },

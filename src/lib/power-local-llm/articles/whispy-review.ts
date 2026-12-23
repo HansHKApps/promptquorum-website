@@ -1131,7 +1131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures associées',
         items: [
           '[Outils vocaux locaux comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — synthèse vocale, reconnaissance vocale et agents vocaux côte à côte.',
-          '[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — une application de transcription pour Mac.',
+          '[Avis sur MacWhisper](/fr/power-local-llm/macwhisper-review) — une application de transcription pour Mac.',
           '[Test de Buzz](/fr/power-local-llm/buzz-captions-review) — une application libre et gratuite de transcription et de sous-titres.',
           '[Test de Sablate](/fr/power-local-llm/sablate-review) — une application locale de sous-titrage pour Mac et Windows.',
           '[Test de Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — le moteur ouvert derrière de nombreuses applications Whisper locales.',
@@ -1901,7 +1901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[本地语音和音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 文字转语音、语音转文字和语音代理并排比较。',
-          '[MacWhisper评测](/zh/power-local-llm/macwhisper-review) — 一款Mac转录应用。',
+          '[MacWhisper点评](/zh/power-local-llm/macwhisper-review) — 一款Mac转录应用。',
           '[Buzz评测](/zh/power-local-llm/buzz-captions-review) — 一款免费开源的转录和字幕应用。',
           '[Sablate评测](/zh/power-local-llm/sablate-review) — 适用于Mac和Windows的本地字幕应用。',
           '[Whisper.cpp评测](/zh/power-local-llm/whisper-cpp-review) — 许多本地Whisper应用背后的开放引擎。',
