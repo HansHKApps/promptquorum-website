@@ -205,8 +205,28 @@
       "reason": "All dollar amounts are vendor-billed USD prices: Novita AI per-token model API rates, Agent Sandbox per-second rates, top-up thresholds and rate-limit tiers, plus Together AI and Fireworks per-token list rates; no hardware or retail prices.",
       "date": "2026-12-23"
     },
+    "src/lib/local-llms/articles/local-llms-vs-cloud-apis.ts": {
+      "reason": "All dollar amounts are vendor-billed USD per-token API list prices read from the OpenAI, Anthropic and Google pricing pages; hardware and electricity examples use unit-free illustrative numbers, no retail prices.",
+      "date": "2026-12-23"
+    },
     "src/lib/power-local-llm/articles/voice-ai-writers-cloud-vs-local.ts": {
       "reason": "All dollar amounts are vendor-billed USD SaaS prices read from the Jasper and Sudowrite pricing pages (Jasper states prices are in USD and converted at purchase); the Grammarly euro price is the vendor's own country price for Germany; no hardware or retail prices.",
+      "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/enterprise-llm-inference-servers-vllm-tgi-nim-2026.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices from NVIDIA: the NVIDIA AI Enterprise licence for NIM, from 4,500 USD per GPU per year or about 1 USD per GPU per hour in the cloud, per NVIDIA's NIM FAQ; no hardware or retail prices.",
+      "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts": {
+      "reason": "All dollar amounts are USD figures set by US vendors or agencies: OpenAI API list prices per million tokens (GPT-5.5 and realtime models) and the US Energy Information Administration average residential electricity price used for the example power costs; no hardware or retail prices remain on the page.",
+      "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/gpu-server-hosting-cudo-cherry-database-mart.ts": {
+      "reason": "All dollar amounts are GPU server rental prices billed by the hosts on their own pricing pages: Cherry Servers (EUR by default, USD on its currency toggle) and Database Mart (USD only), plus vendor-listed per-term plan prices; no hardware, shop or retail prices appear.",
+      "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/best-affiliate-tools-ai-developers-2026.ts": {
+      "reason": "Remaining dollar amounts are vendor-billed USD terms (Runpod 10 dollar minimum load, Cursor 250 dollar referral cap); the page quotes no retail prices.",
       "date": "2026-12-23"
     }
   }
