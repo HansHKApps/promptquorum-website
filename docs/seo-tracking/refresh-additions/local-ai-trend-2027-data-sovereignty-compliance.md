@@ -1,0 +1,460 @@
+
+## 2026-12-23 (vs origin/main)
+- Local AI Trends 2027, Part 9: Regulatory Calendar
+- Part 9 of 10: per the European Commission, EU AI Act high-risk rules apply from 2 December 2027 and 2 August 2028; plus Data Act, Japan and Korea.
+- <strong>Part 9 of 10 in the Local AI Trends 2027 series: according to the European Commission's AI Act Service Desk, read on 23 December 2026, EU high-risk AI rules apply from 2 December 2027 (Annex III) and 2 August 2028 (Annex I). General information, not legal advice.</strong>
+- Dated developments to track, as read on 23 December 2026. First, according to the European Commission's AI Act Service Desk, the EU AI Act's high-risk rules apply from 2 December 2027 for Annex III use cases and from 2 August 2028 for AI embedded in regulated products (Annex I), after the Digital Om
+- EU AI Act (European Commission, AI Act Service Desk): Annex III high-risk rules apply from 2 December 2027 and Annex I product-embedded AI from 2 August 2028, under Regulation (EU) 2026/1744, in force since 27 July 2026
+- 2 December 2026 (Commission): the ban on AI nudification apps applies, and so does the end of the grace period for Article 50(2) marking of synthetic content from systems already on sale by 2 August 2026
+- Finance and healthcare: the Reserve Bank of India's 2018 circular on payment data and the European Health Data Space dates (March 2027 and March 2029, per the Commission) follow their own calendars
+- Cloud and data: the Bundesnetzagentur states that Article 29(1) of the EU Data Act bars switching charges from 12 January 2027; a separate Digital Omnibus on data is not final; Japan (since 1 September 2025) and South Korea (since 22 January 2026) have AI laws in force
+- According to the European Commission's AI Act Service Desk (read on 23 December 2026), the AI Act's high-risk rules apply from 2 December 2027 (Annex III) and 2 August 2028 (Annex I) after the Digital Omnibus on AI, Regulation (EU) 2026/1744
+- The postponement is partial: the Commission lists general-purpose AI model duties from 2 August 2025, Article 50 transparency rules from 2 August 2026, and the nudification ban plus the Article 50(2) transition from 2 December 2026
+- Sector rules have their own calendars: the Commission's European Health Data Space page lists March 2027 for implementing acts and March 2029 for first application; the Reserve Bank of India's 2018 circular requires payment data to be stored only in India, with a foreign-leg exception
+- The Bundesnetzagentur states that Article 29(1) of the EU Data Act bars cloud switching charges from 12 January 2027, while early-termination compensation is treated separately; a separate Digital Omnibus on data would add small-business exemptions and is not final
+- Japan's Cabinet Office and South Korea's science ministry report AI laws already in force (since 1 September 2025 and 22 January 2026); dates and guidance keep changing, so confirm against official sources; this is general information, not legal advice
+- According to the European Commission, the EU AI Act's high-risk rules apply from 2 December 2027 (Annex III) and 2 August 2028 (Annex I), while the Data Act, sector rules and national AI laws follow their own dates.
+- In plain terms: the EU moved its biggest AI Act deadlines back by a year or more, other rules keep separate calendars, and the Commission pages PromptQuorum read on 23 December 2026 name no duty to process data locally.
+- Which Regulatory Dates Matter for Local AI Teams Through 2028?
+- **PromptQuorum read the European Commission's AI Act Service Desk, the Commission's European Health Data Space page and the Bundesnetzagentur's Data Act glossary on 23 December 2026; the table lists the dates each one states.** None replaces the official text, and the EUR-Lex page for Regulation (EU
+- For US state laws, the law firm MoFo published a calendar on 4 December 2026 of selected laws that, according to the firm, take effect in 2027 and cover AI transparency, chatbot safeguards, employment, healthcare and frontier models ([MoFo](https://www.mofo.com/resources/insights/261202-us-ai-laws-2
+- EU nudification-app ban; Art. 50(2) transition ends
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- Data Act: no cloud switching charges (Art. 29(1))
+- [Bundesnetzagentur](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html)
+- EHDS: Commission deadline for key implementing acts
+- [Commission](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en)
+- At least one AI regulatory sandbox per Member State
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- AI Act high-risk rules, Annex III use cases
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- AI Act high-risk rules, Annex I products
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- **According to the European Commission's [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act), read on 23 December 2026, the AI Act's high-risk rules for Annex III use cases apply from 2 December 2027, and the rules for AI embedded in p
+- The postponement is partial. The Commission's timeline lists duties for general-purpose AI models from 2 August 2025, Article 50 transparency rules from 2 August 2026, and, from 2 December 2026, both the prohibition on AI systems that generate non-consensual sexual deepfakes or child sexual abuse ma
+- The Omnibus also changed other rules. According to the Parliament's press release of 7 May 2026 and the Commission's AI Act page, it extends some SME simplifications to small mid-cap companies, narrows what counts as a safety component, removes overlapping requirements for machinery products and str
+- What this means for local AI teams: the Commission describes the high-risk obligations as including risk assessment and mitigation, activity logging, detailed documentation and human oversight. PromptQuorum found no duty to process data locally on the Commission pages it read on 23 December 2026, so
+- Do Finance and Healthcare Rules Follow Their Own Calendars?
+- **Sector rules can apply on dates that have nothing to do with the AI Act.** Finance example: a Reserve Bank of India circular of 6 April 2018 says system providers \"shall ensure that the entire data relating to payment systems operated by them are stored in a system only in India\", and allows the
+- Regulated-sector teams may be asked where model inference happens, not only where data is stored. On-device or on-premises inference gives a direct answer to \"where does processing happen\"; whether a cloud service can give an equally clear answer depends on the provider and the contract. PromptQuo
+- This is narrower than the general compliance-and-AI-Act story; see [Why Enterprises Use Local LLMs: Cost, Compliance, and Control](/local-llms/why-enterprises-use-local-llms) for the broader background.
+- Where Do Data-Localization and Cloud-Switching Rules Apply?
+- **Some jurisdictions require certain data to stay in the country, and each law defines its own scope.** Besides the Indian circular above, the law firm Allens wrote in 2022 ([Allens](https://www.allens.com.au/insights-news/insights/2022/08/Vietnam-issues-new-guidance-on-data-localisation-requirement
+- For teams in these markets, workloads that touch in-scope data may need in-country processing, which can favor local or regionally hosted inference over one central cloud deployment.
+- Within the EU, the Commission says the [Data Act](https://digital-strategy.ec.europa.eu/en/policies/data-act) has applied since 12 September 2025. Germany's Bundesnetzagentur states in its [Data Act glossary](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html
+- A separate Digital Omnibus proposal on data (COM(2025) 837, 19 November 2025) would, according to the Parliament's [legislative-train page](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package) dated 13 Decembe
+- What Do Japan's and South Korea's AI Laws Mean for Local AI Teams?
+- **Japan and South Korea each have an AI law in force, according to their governments; PromptQuorum read the announcements below, not the statutes.** Japan's Cabinet Office says the [AI Act](https://www.cao.go.jp/press/new_wave/20251003.html) (the Act on the Promotion of Research and Development and 
+- South Korea's Ministry of Science and ICT announced on 21 January 2026 ([Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148958380), in Korean) that the AI Basic Act takes effect on 22 January 2026. According to the announcement, providers of products or services that use h
+- The Korean announcement describes duties by type of service (notice, labeling, risk class); neither announcement PromptQuorum read mentions where a model must run. Details can change through later amendments and guidance, so confirm with official sources and counsel; this is general information, not
+- They are the dates the European Commission's AI Act Service Desk listed on 23 December 2026 after Regulation (EU) 2026/1744, which the Commission says entered into force on 27 July 2026: 2 December 2027 for Annex III and 2 August 2028 for Annex I. Further amendments are always possible, and sector, 
+- No. The dates in this article apply to specific categories: high-risk AI use cases, AI embedded in regulated products, sector-regulated data, data covered by localization rules and AI services covered by national AI laws. PromptQuorum found no duty on the Commission pages it read on 23 December 2026
+- The Parliament's legislative-train page (dated 13 December 2026) lists a trilogue agreement on 7 May 2026, plenary approval on 16 June, Council adoption on 29 June, signature on 8 July and publication in the Official Journal on 24 July; the Commission says the regulation entered into force on 27 Jul
+- Do Japan and South Korea have AI laws with dates in this period?
+- According to Japan's Cabinet Office, the AI Act has been fully in force since 1 September 2025. According to South Korea's Ministry of Science and ICT (announcement of 21 January 2026), the AI Basic Act applies from 22 January 2026, with enforcement deferred for at least one year. PromptQuorum read 
+- Lokale KI-Trends 2027, Teil 9: Regulatorischer Kalender
+- Teil 9 von 10: Laut EU-Kommission gelten die Hochrisiko-Regeln des EU AI Act ab 2. Dezember 2027 und 2. August 2028; plus Data Act, Japan und Korea.
+- <strong>Teil 9 von 10 der Serie Lokale KI-Trends 2027: Laut dem AI Act Service Desk der Europäischen Kommission (gelesen am 23. Dezember 2026) gelten die Hochrisiko-Regeln des EU AI Act ab dem 2. Dezember 2027 (Anhang III) und ab dem 2. August 2028 (Anhang I). Allgemeine Informationen, keine Rechtsb
+- Datierte Entwicklungen, gelesen am 23. Dezember 2026. Erstens: Laut dem AI Act Service Desk der Europäischen Kommission gelten die Hochrisiko-Regeln des EU AI Act ab dem 2. Dezember 2027 für Anwendungsfälle nach Anhang III und ab dem 2. August 2028 für KI in regulierten Produkten (Anhang I), nach de
+- EU AI Act (Europäische Kommission, AI Act Service Desk): Hochrisiko-Regeln nach Anhang III gelten ab dem 2. Dezember 2027, in Produkte eingebettete KI nach Anhang I ab dem 2. August 2028, gemäß Verordnung (EU) 2026/1744, seit dem 27. Juli 2026 in Kraft
+- 2. Dezember 2026 (Kommission): Das Verbot von „Nudifier“-Apps gilt, ebenso die Übergangsfrist für die Kennzeichnung synthetischer Inhalte nach Artikel 50 Absatz 2 bei Systemen, die vor dem 2. August 2026 in Verkehr gebracht wurden
+- Finanz- und Gesundheitswesen: Das Rundschreiben der Reserve Bank of India von 2018 zu Zahlungsdaten und die Termine des Europäischen Gesundheitsdatenraums (März 2027 und März 2029 laut Kommission) folgen eigenen Zeitplänen
+- Cloud und Daten: Die Bundesnetzagentur teilt mit, dass Artikel 29 Absatz 1 des EU Data Act Wechselentgelte ab dem 12. Januar 2027 untersagt; ein separater Digital Omnibus zu Daten ist nicht abgeschlossen; Japan (seit 1. September 2025) und Südkorea (seit 22. Januar 2026) haben KI-Gesetze in Kraft
+- Laut dem AI Act Service Desk der Europäischen Kommission (gelesen am 23. Dezember 2026) gelten die Hochrisiko-Regeln des AI Act ab dem 2. Dezember 2027 (Anhang III) und ab dem 2. August 2028 (Anhang I), nach dem Digital Omnibus on AI, Verordnung (EU) 2026/1744
+- Die Verschiebung ist nur teilweise: Die Kommission nennt Pflichten für KI-Modelle mit allgemeinem Verwendungszweck ab dem 2. August 2025, Transparenzregeln nach Artikel 50 ab dem 2. August 2026 sowie das „Nudifier“-Verbot und den Übergang bei Artikel 50 Absatz 2 ab dem 2. Dezember 2026
+- Branchenregeln haben eigene Kalender: Die Seite der Kommission zum Europäischen Gesundheitsdatenraum nennt März 2027 für Durchführungsrechtsakte und März 2029 für den ersten Anwendungsbeginn; das Rundschreiben der Reserve Bank of India von 2018 verlangt, Zahlungsdaten nur in Indien zu speichern, mit
+- Die Bundesnetzagentur teilt mit, dass Artikel 29 Absatz 1 des EU Data Act Wechselentgelte bei Cloud-Diensten ab dem 12. Januar 2027 untersagt; Entschädigungen bei vorzeitiger Kündigung werden gesondert behandelt; ein separater Digital Omnibus zu Daten würde Ausnahmen für kleine Unternehmen bringen u
+- Das Kabinettsamt Japans und das südkoreanische Wissenschaftsministerium nennen KI-Gesetze, die bereits gelten (seit 1. September 2025 und 22. Januar 2026); Termine und Leitlinien ändern sich weiter, bitte gegen offizielle Quellen prüfen; dies sind allgemeine Informationen, keine Rechtsberatung
+- Laut der Europäischen Kommission gelten die Hochrisiko-Regeln des EU AI Act ab dem 2. Dezember 2027 (Anhang III) und ab dem 2. August 2028 (Anhang I), während Data Act, Branchenregeln und nationale KI-Gesetze eigenen Terminen folgen.
+- Einfach gesagt: Die EU hat ihre größten AI-Act-Fristen um ein Jahr oder mehr verschoben, andere Regeln haben getrennte Kalender, und auf den Kommissionsseiten, die PromptQuorum am 23. Dezember 2026 gelesen hat, steht keine Pflicht zur lokalen Datenverarbeitung.
+- Welche regulatorischen Termine sind für lokale KI-Teams bis 2028 wichtig?
+- **PromptQuorum hat am 23. Dezember 2026 den AI Act Service Desk der Europäischen Kommission, die Seite der Kommission zum Europäischen Gesundheitsdatenraum und das Data-Act-Glossar der Bundesnetzagentur gelesen; die Tabelle nennt die Termine, die jede Quelle angibt.** Keine Quelle ersetzt den amtlic
+- Zu US-Bundesstaatengesetzen hat die Anwaltskanzlei MoFo am 4. Dezember 2026 einen Kalender veröffentlicht, der nach eigener Angabe ausgewählte Gesetze mit Inkrafttreten 2027 hervorhebt, etwa zu KI-Transparenz, Chatbot-Schutzmaßnahmen, Beschäftigung, Gesundheitswesen und Frontier-Modellen ([MoFo](htt
+- EU-Verbot von Nudifier-Apps; Übergang Art. 50(2) endet
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- Data Act: keine Cloud-Wechselentgelte (Art. 29 Abs. 1)
+- [Bundesnetzagentur](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct/W/Wechselentgelt.html)
+- EHDS: Frist der Kommission für Durchführungsrechtsakte
+- [Kommission](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_de)
+- Mindestens ein KI-Reallabor je Mitgliedstaat
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- AI-Act-Hochrisikoregeln, Anwendungsfälle nach Anhang III
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- AI-Act-Hochrisikoregeln, Produkte nach Anhang I
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- **Laut dem [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act) der Europäischen Kommission, gelesen am 23. Dezember 2026, gelten die Hochrisiko-Regeln des AI Act für Anwendungsfälle nach Anhang III ab dem 2. Dezember 2027, und die Rege
+- Die Verschiebung ist nur teilweise. Die Zeitleiste der Kommission nennt Pflichten für KI-Modelle mit allgemeinem Verwendungszweck ab dem 2. August 2025, Transparenzregeln nach Artikel 50 ab dem 2. August 2026 und ab dem 2. Dezember 2026 sowohl das Verbot von KI-Systemen, die nicht einvernehmliche se
+- Der Omnibus hat auch weitere Regeln geändert. Laut der Pressemitteilung des Parlaments vom 7. Mai 2026 und der AI-Act-Seite der Kommission erweitert er einige Erleichterungen für KMU auf kleine Mid-Cap-Unternehmen, schränkt ein, was als Sicherheitsbauteil gilt, beseitigt überschneidende Anforderunge
+- Was das für lokale KI-Teams bedeutet: Die Kommission beschreibt die Hochrisiko-Pflichten unter anderem als Risikobewertung und -minderung, Protokollierung von Aktivitäten, ausführliche Dokumentation und menschliche Aufsicht. PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Kommissionsseiten 
+- Folgen Regeln im Finanz- und Gesundheitswesen eigenen Kalendern?
+- **Branchenregeln können an Terminen gelten, die mit dem AI Act nichts zu tun haben.** Beispiel Finanzwesen: Ein Rundschreiben der Reserve Bank of India vom 6. April 2018 verlangt, dass Betreiber von Zahlungssystemen die gesamten Daten ihrer Zahlungssysteme ausschließlich in Indien speichern, und erl
+- Teams in regulierten Branchen werden möglicherweise gefragt, wo die Modellinferenz stattfindet, nicht nur, wo Daten gespeichert sind. On-Device- oder On-Premises-Inferenz liefert eine direkte Antwort auf die Frage, wo die Verarbeitung stattfindet; ob ein Cloud-Dienst eine ebenso klare Antwort geben 
+- Das ist enger gefasst als die allgemeine Erzählung von Compliance und AI Act; den breiteren Hintergrund finden Sie unter [Warum Unternehmen lokale LLMs einsetzen: Kosten, Compliance und Kontrolle](/de/local-llms/why-enterprises-use-local-llms).
+- Wo gelten Regeln zur Datenlokalisierung und zum Cloud-Wechsel?
+- **Manche Rechtsordnungen verlangen, dass bestimmte Daten im Land bleiben, und jedes Gesetz legt seinen eigenen Anwendungsbereich fest.** Neben dem indischen Rundschreiben oben schrieb die Kanzlei Allens 2022 ([Allens](https://www.allens.com.au/insights-news/insights/2022/08/Vietnam-issues-new-guidan
+- Für Teams in diesen Märkten können Workloads mit betroffenen Daten eine Verarbeitung im Land erfordern, was lokale oder regional gehostete Inferenz gegenüber einer zentralen Cloud-Bereitstellung begünstigen kann.
+- Innerhalb der EU gilt der [Data Act](https://digital-strategy.ec.europa.eu/de/policies/data-act) laut Kommission seit dem 12. September 2025. Die Bundesnetzagentur schreibt in ihrem [Data-Act-Glossar](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct/W/Wechselentgelt.html), dass Anbiet
+- Ein separater Vorschlag eines Digital Omnibus zu Daten (COM(2025) 837, 19. November 2025) würde laut der [Legislative-Train-Seite](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package) des Parlaments (Stand 13.
+- Was bedeuten die KI-Gesetze Japans und Südkoreas für lokale KI-Teams?
+- **Japan und Südkorea haben laut ihren Regierungen jeweils ein KI-Gesetz in Kraft; PromptQuorum hat die folgenden Mitteilungen gelesen, nicht die Gesetzestexte.** Laut dem Kabinettsamt Japans wurde das [KI-Gesetz](https://www.cao.go.jp/press/new_wave/20251003.html) (Gesetz zur Förderung von Forschung
+- Das südkoreanische Ministerium für Wissenschaft und IKT teilte am 21. Januar 2026 mit ([Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148958380), auf Koreanisch), dass das KI-Grundgesetz am 22. Januar 2026 in Kraft tritt. Laut der Mitteilung müssen Anbieter von Produkten 
+- Die koreanische Mitteilung beschreibt Pflichten nach Art des Dienstes (Hinweis, Kennzeichnung, Risikoklasse); keine der beiden von PromptQuorum gelesenen Mitteilungen erwähnt, wo ein Modell laufen muss. Details können sich durch spätere Änderungen und Leitlinien ändern; bitte mit offiziellen Quellen
+- Es sind die Termine, die der AI Act Service Desk der Europäischen Kommission am 23. Dezember 2026 nach der Verordnung (EU) 2026/1744 nannte, die laut Kommission am 27. Juli 2026 in Kraft trat: 2. Dezember 2027 für Anhang III und 2. August 2028 für Anhang I. Weitere Änderungen sind jederzeit möglich,
+- Nein. Die Termine in diesem Artikel gelten für bestimmte Kategorien: Hochrisiko-Anwendungsfälle, in regulierte Produkte eingebettete KI, branchenregulierte Daten, Daten unter Lokalisierungsregeln und KI-Dienste unter nationalen KI-Gesetzen. PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Ko
+- Die Legislative-Train-Seite des Parlaments (Stand 13. Dezember 2026) nennt eine Trilog-Einigung am 7. Mai 2026, die Zustimmung des Plenums am 16. Juni, die Annahme durch den Rat am 29. Juni, die Unterzeichnung am 8. Juli und die Veröffentlichung im Amtsblatt am 24. Juli; laut Kommission trat die Ver
+- Haben Japan und Südkorea KI-Gesetze mit Terminen in diesem Zeitraum?
+- Laut dem Kabinettsamt Japans gilt das KI-Gesetz seit dem 1. September 2025 vollständig. Laut dem südkoreanischen Ministerium für Wissenschaft und IKT (Mitteilung vom 21. Januar 2026) gilt das KI-Grundgesetz ab dem 22. Januar 2026, wobei die Durchsetzung mindestens ein Jahr aufgeschoben wird. PromptQ
+- IA locale 2027, partie 9 : le calendrier réglementaire
+- Partie 9/10 : selon la Commission européenne, l'AI Act applique ses règles à haut risque dès le 2 décembre 2027 et le 2 août 2028 ; Data Act, Japon, Corée.
+- <strong>Partie 9/10 : selon l'AI Act Service Desk de la Commission européenne (lu le 23 décembre 2026), les règles à haut risque de l'AI Act s'appliquent dès le 2 décembre 2027 (annexe III) et le 2 août 2028 (annexe I). Informations générales, pas de conseil juridique.</strong>
+- Évolutions datées à suivre, lues le 23 décembre 2026. D'abord, selon l'AI Act Service Desk de la Commission européenne, les règles à haut risque de l'AI Act s'appliquent dès le 2 décembre 2027 pour les cas d'usage de l'annexe III et dès le 2 août 2028 pour l'IA intégrée à des produits réglementés (a
+- AI Act européen (Commission européenne, AI Act Service Desk) : les règles à haut risque de l'annexe III s'appliquent dès le 2 décembre 2027 et l'IA intégrée à des produits (annexe I) dès le 2 août 2028, selon le règlement (UE) 2026/1744, en vigueur depuis le 27 juillet 2026
+- 2 décembre 2026 (Commission) : l'interdiction des applications de « déshabillage » par IA s'applique, ainsi que la date limite de transition du marquage des contenus synthétiques (article 50, paragraphe 2) pour les systèmes mis sur le marché avant le 2 août 2026
+- Finance et santé : la circulaire de la Reserve Bank of India de 2018 sur les données de paiement et les dates de l'espace européen des données de santé (mars 2027 et mars 2029, selon la Commission) suivent leurs propres calendriers
+- Cloud et données : la Bundesnetzagentur indique que l'article 29, paragraphe 1, du Data Act européen interdit les frais de changement de fournisseur à partir du 12 janvier 2027 ; un omnibus numérique distinct sur les données n'est pas finalisé ; le Japon (depuis le 1er septembre 2025) et la Corée du
+- Selon l'AI Act Service Desk de la Commission européenne (lu le 23 décembre 2026), les règles à haut risque de l'AI Act s'appliquent dès le 2 décembre 2027 (annexe III) et le 2 août 2028 (annexe I), après l'omnibus numérique sur l'IA, règlement (UE) 2026/1744
+- Le report n'est que partiel : la Commission indique les obligations des modèles d'IA à usage général dès le 2 août 2025, les règles de transparence de l'article 50 dès le 2 août 2026, ainsi que l'interdiction des applications de « déshabillage » et la transition de l'article 50, paragraphe 2, dès le
+- Les règles sectorielles ont leurs propres calendriers : la page de la Commission sur l'espace européen des données de santé indique mars 2027 pour les actes d'exécution et mars 2029 pour la première application ; la circulaire de la Reserve Bank of India de 2018 exige de stocker les données de paiem
+- La Bundesnetzagentur indique que l'article 29, paragraphe 1, du Data Act européen interdit les frais de changement de fournisseur cloud à partir du 12 janvier 2027, l'indemnité de résiliation anticipée étant traitée à part ; un omnibus numérique distinct sur les données ajouterait des exemptions pou
+- Le Cabinet Office du Japon et le ministère coréen des Sciences et des TIC font état de lois sur l'IA déjà en vigueur (depuis le 1er septembre 2025 et le 22 janvier 2026) ; les dates et les lignes directrices évoluent, à vérifier auprès de sources officielles ; il s'agit d'informations générales, pas
+- Selon la Commission européenne, les règles à haut risque de l'AI Act s'appliquent dès le 2 décembre 2027 (annexe III) et le 2 août 2028 (annexe I), tandis que le Data Act, les règles sectorielles et les lois nationales sur l'IA suivent leurs propres dates.
+- En clair : l'UE a repoussé ses principales échéances de l'AI Act d'un an ou plus, d'autres règles ont des calendriers distincts, et les pages de la Commission lues par PromptQuorum le 23 décembre 2026 ne mentionnent aucune obligation de traiter les données localement.
+- Quelles dates réglementaires comptent pour les équipes d'IA locale jusqu'en 2028 ?
+- **PromptQuorum a lu le 23 décembre 2026 l'AI Act Service Desk de la Commission européenne, la page de la Commission sur l'espace européen des données de santé et le glossaire Data Act de la Bundesnetzagentur ; le tableau reprend les dates que chacune indique.** Aucune ne remplace le texte officiel, 
+- Pour les lois des États américains, le cabinet d'avocats MoFo a publié le 4 décembre 2026 un calendrier qui, selon lui, met en avant des lois choisies entrant en vigueur en 2027, sur la transparence de l'IA, les garde-fous des chatbots, l'emploi, la santé et les modèles de pointe ([MoFo](https://www
+- Interdiction « déshabillage » ; fin transition art. 50(2)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- Data Act : pas de frais de changement cloud (art. 29(1))
+- [Bundesnetzagentur](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html)
+- EHDS : délai de la Commission pour les actes d'exécution
+- [Commission](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_fr)
+- Au moins un bac à sable d'IA par État membre
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- AI Act, haut risque : cas d'usage de l'annexe III
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- AI Act, haut risque : produits de l'annexe I
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- **Selon l'[AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act) de la Commission européenne, lu le 23 décembre 2026, les règles à haut risque de l'AI Act s'appliquent dès le 2 décembre 2027 aux cas d'usage de l'annexe III, et dès le 2 ao
+- Le report n'est que partiel. Le calendrier de la Commission indique les obligations des modèles d'IA à usage général dès le 2 août 2025, les règles de transparence de l'article 50 dès le 2 août 2026 et, dès le 2 décembre 2026, à la fois l'interdiction des systèmes d'IA générant des deepfakes sexuels
+- L'omnibus a aussi modifié d'autres règles. Selon le communiqué du Parlement du 7 mai 2026 et la page AI Act de la Commission, il étend certaines simplifications prévues pour les PME aux petites entreprises à moyenne capitalisation, restreint ce qui constitue un composant de sécurité, supprime des ex
+- Ce que cela signifie pour les équipes d'IA locale : la Commission décrit les obligations à haut risque comme comprenant notamment l'évaluation et l'atténuation des risques, la journalisation de l'activité, une documentation détaillée et une surveillance humaine. PromptQuorum n'a trouvé aucune obliga
+- Les règles de la finance et de la santé suivent-elles leurs propres calendriers ?
+- **Les règles sectorielles peuvent s'appliquer à des dates sans rapport avec l'AI Act.** Exemple en finance : une circulaire de la Reserve Bank of India du 6 avril 2018 exige que les opérateurs de systèmes de paiement stockent l'ensemble des données de leurs systèmes de paiement uniquement en Inde, e
+- Les équipes des secteurs réglementés peuvent se voir demander où l'inférence du modèle a lieu, et pas seulement où les données sont stockées. L'inférence embarquée ou sur site apporte une réponse directe à la question « où le traitement a-t-il lieu ? » ; un service cloud peut-il donner une réponse a
+- Cela est plus ciblé que le récit général sur la conformité et l'AI Act ; pour le contexte plus large, voir [Pourquoi les entreprises utilisent des LLM locaux : coût, conformité et contrôle](/fr/local-llms/why-enterprises-use-local-llms).
+- Où s'appliquent les règles de localisation des données et de changement de cloud ?
+- **Certaines juridictions exigent que certaines données restent dans le pays, et chaque loi définit son propre champ d'application.** Outre la circulaire indienne ci-dessus, le cabinet Allens a écrit en 2022 ([Allens](https://www.allens.com.au/insights-news/insights/2022/08/Vietnam-issues-new-guidanc
+- Pour les équipes présentes sur ces marchés, les charges de travail touchant des données concernées peuvent exiger un traitement dans le pays, ce qui peut favoriser une inférence locale ou hébergée régionalement plutôt qu'un déploiement cloud centralisé unique.
+- Dans l'UE, la Commission indique que le [Data Act](https://digital-strategy.ec.europa.eu/fr/policies/data-act) s'applique depuis le 12 septembre 2025. La Bundesnetzagentur précise dans son [glossaire Data Act](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.htm
+- Une proposition distincte d'omnibus numérique sur les données (COM(2025) 837, 19 novembre 2025) introduirait, selon la [page « legislative train »](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package) du Parle
+- Que signifient les lois sur l'IA du Japon et de la Corée du Sud pour les équipes d'IA locale ?
+- **Le Japon et la Corée du Sud ont chacun une loi sur l'IA en vigueur, selon leurs gouvernements ; PromptQuorum a lu les communiqués ci-dessous, pas les textes de loi.** Le Cabinet Office du Japon indique que la [loi sur l'IA](https://www.cao.go.jp/press/new_wave/20251003.html) (loi sur la promotion 
+- Le ministère coréen des Sciences et des TIC a annoncé le 21 janvier 2026 ([Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148958380), en coréen) que la loi-cadre sur l'IA entre en vigueur le 22 janvier 2026. Selon l'annonce, les fournisseurs de produits ou de services util
+- L'annonce coréenne décrit des obligations selon le type de service (information, marquage, classe de risque) ; aucune des deux annonces lues par PromptQuorum ne mentionne où un modèle doit s'exécuter. Les détails peuvent évoluer par des modifications et des lignes directrices ultérieures : vérifiez 
+- Ce sont les dates que l'AI Act Service Desk de la Commission européenne indiquait le 23 décembre 2026 après le règlement (UE) 2026/1744, entré en vigueur le 27 juillet 2026 selon la Commission : le 2 décembre 2027 pour l'annexe III et le 2 août 2028 pour l'annexe I. De nouvelles modifications resten
+- Non. Les dates de cet article s'appliquent à des catégories précises : cas d'usage à haut risque, IA intégrée à des produits réglementés, données soumises à des règles sectorielles, données couvertes par des règles de localisation et services d'IA relevant de lois nationales sur l'IA. PromptQuorum n
+- La page « legislative train » du Parlement (mise à jour au 13 décembre 2026) indique un accord en trilogue le 7 mai 2026, l'approbation en plénière le 16 juin, l'adoption par le Conseil le 29 juin, la signature le 8 juillet et la publication au Journal officiel le 24 juillet ; selon la Commission, l
+- Le Japon et la Corée du Sud ont-ils des lois sur l'IA avec des dates dans cette période ?
+- Selon le Cabinet Office du Japon, la loi sur l'IA est pleinement en vigueur depuis le 1er septembre 2025. Selon le ministère coréen des Sciences et des TIC (annonce du 21 janvier 2026), la loi-cadre sur l'IA s'applique depuis le 22 janvier 2026, avec une application reportée d'au moins un an. Prompt
+- ローカルAIトレンド2027 第9回:規制カレンダー
+- 全10回の第9回:欧州委員会によると、EU AI Actの高リスク規則は2027年12月2日と2028年8月2日から適用。データ法の乗り換え規則、日本・韓国のAI法も整理。
+- <strong>「ローカルAIトレンド2027」全10回の第9回です。欧州委員会のAI Act Service Desk(2026年12月23日に読み取った)によると、EU AI Actの高リスク規則は2027年12月2日(附属書III)と2028年8月2日(附属書I)から適用されます。一般的な情報であり、法的助言ではありません。</strong>
+- 日付のある注目点です(2026年12月23日に読み取った内容)。第一に、欧州委員会のAI Act Service Deskによると、EU AI Actの高リスク規則は、附属書IIIのユースケースには2027年12月2日から、規制対象製品に組み込まれるAI(附属書I)には2028年8月2日から適用されます。これはDigital Omnibus on AI(規則(EU)2026/1744、2026年7月27日施行)によるものです。第二に、委員会は、AIによる「ヌード化」アプリの禁止と第50条第2項の表示義務の移行期間について2026年12月2日を挙げています。第三に、ドイツ連邦ネットワーク庁は、E
+- EU AI Act(欧州委員会AI Act Service Desk):規則(EU)2026/1744(2026年7月27日施行)により、附属書IIIの高リスク規則は2027年12月2日から、製品に組み込まれるAI(附属書I)は2028年8月2日から適用
+- 2026年12月2日(欧州委員会):AIによる「ヌード化」アプリの禁止が適用され、2026年8月2日より前に市場投入された合成コンテンツ生成システムの表示義務(第50条第2項)の移行期間も終了
+- 金融と医療:インド準備銀行の2018年の決済データ通達と、欧州ヘルスデータスペースの日付(委員会によると2027年3月と2029年3月)は、それぞれ別のスケジュール
+- クラウドとデータ:連邦ネットワーク庁によると、EUデータ法第29条第1項は2027年1月12日から乗り換え料金を禁止。別のデータ版Digital Omnibusは未確定。日本(2025年9月1日から)と韓国(2026年1月22日から)はAI法が施行済み
+- 欧州委員会のAI Act Service Desk(2026年12月23日に読み取った)によると、EU AI Actの高リスク規則は2027年12月2日(附属書III)と2028年8月2日(附属書I)から適用されます。Digital Omnibus on AI、規則(EU)2026/1744による変更です
+- 延期は部分的です。委員会は、汎用AIモデルの義務を2025年8月2日から、第50条の透明性規則を2026年8月2日から、「ヌード化」アプリの禁止と第50条第2項の移行終了を2026年12月2日からと示しています
+- 分野別の規則には別のスケジュールがあります。欧州委員会のヘルスデータスペースのページは、実施法を2027年3月、最初の適用を2029年3月としています。インド準備銀行の2018年の通達は、決済データをインド国内のみに保存するよう求め、外国側の部分には例外を設けています
+- 連邦ネットワーク庁によると、EUデータ法第29条第1項は2027年1月12日からクラウドの乗り換え料金を禁止し、早期解約の補償は別扱いです。別のデータ版Digital Omnibusは小規模事業者向けの例外を加えるもので、未確定です
+- 日本の内閣府と韓国の科学技術情報通信部は、AI法がすでに施行されていると発表しています(2025年9月1日と2026年1月22日から)。日付やガイドラインは変わり続けるため、公式情報で確認してください。一般的な情報であり、法的助言ではありません
+- 欧州委員会によると、EU AI Actの高リスク規則は2027年12月2日(附属書III)と2028年8月2日(附属書I)から適用され、データ法、分野別規則、各国のAI法はそれぞれ別の日付に従います。
+- 平たく言えば、EUはAI Actの最重要期限を1年以上延ばし、ほかの規則は別スケジュールで、PromptQuorumが2026年12月23日に読み取った欧州委員会のページには、データをローカルで処理する義務は書かれていません。
+- 2028年までに、ローカルAIのチームが押さえるべき規制の日付は?
+- **PromptQuorumは2026年12月23日に、欧州委員会のAI Act Service Desk、欧州委員会のヘルスデータスペースのページ、連邦ネットワーク庁のデータ法用語集を読み取りました。表は各ページが示す日付をまとめたものです。** いずれも公式の条文の代わりにはならず、規則(EU)2026/1744のEUR-Lexのページは自動アクセスでは空のページが返ったため、PromptQuorumは規則自体の条文を読み取っていません。
+- 米国の州法については、法律事務所MoFoが2026年12月4日に、同事務所によれば2027年に施行される一部の法律(AIの透明性、チャットボットの保護措置、雇用、医療、フロンティアモデルなど)を取り上げたカレンダーを公開しています([MoFo](https://www.mofo.com/resources/insights/261202-us-ai-laws-2027-regulatory-calendar))。PromptQuorumは元の法律は読み取っていません。
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- データ法:クラウド乗り換え料金の禁止(第29条1項)
+- [連邦ネットワーク庁](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html)
+- [欧州委員会](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- **欧州委員会の[AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)(2026年12月23日に読み取った)によると、AI Actの高リスク規則は、附属書IIIのユースケースには2027年12月2日から、EUの分野別安全法規の対象製品に組み込まれるAI(附属書I)には2028年8月2日から適用されます。** 附属書IIIは生体認証、重要インフラ、教育、雇用などの分野を扱い、附属書Iの製品の例として委員会はエレベーターや
+- 延期は部分的です。委員会のタイムラインは、汎用AIモデルの義務を2025年8月2日から、第50条の透明性規則を2026年8月2日から示し、2026年12月2日からは、同意のない性的ディープフェイクや児童性的虐待コンテンツを生成するAIシステムの禁止と、2026年8月2日より前に市場投入された合成コンテンツ生成システムの一部の提供者が第50条第2項に対応するための移行期間の終了の両方を示しています。委員会の[AI Actのページ](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)は、透明性義務に関
+- Omnibusはほかの規則も変えました。2026年5月7日付の欧州議会のプレスリリースと欧州委員会のAI Actのページによると、中小企業向けの一部の簡素化を小規模ミッドキャップ企業に拡大し、安全コンポーネントとみなされる範囲を狭め、機械製品に関する重複要件を除き、一部の汎用AIシステムについてAIオフィスの役割を強化しています。
+- ローカルAIのチームにとっての意味:委員会は、高リスクの義務を、リスクの評価と低減、活動の記録、詳細な文書化、人による監督などと説明しています。PromptQuorumが2026年12月23日に読み取った欧州委員会のページには、データをローカルで処理する義務は見当たらなかったため、推論をどこで動かすかは設計上の判断です。端末上やEU域内で動かすと、その文書でデータの流れや処理場所を説明しやすくなる場合があり、クラウドAPIの場合は提供者の条件次第です。一般的な情報であり、法的助言ではありません。コンプライアンスの全体像は[エンタープライズコンプライアンス:GDPR、HIPAA、SOC2、AI規
+- 金融と医療の規則は別のスケジュールで動いていますか?
+- **分野別の規則は、AI Actとは無関係の日付で適用されることがあります。** 金融の例:インド準備銀行の2018年4月6日付の通達は、決済システム事業者に対し、決済システムのデータすべてをインド国内のシステムにのみ保存するよう求め、取引の外国側の部分は国外にも保存できるとしています([RBI](https://www.rbi.org.in/scripts/notificationUser.aspx?Id=11244)、2026年12月23日に読み取った)。医療の例:欧州委員会の[欧州ヘルスデータスペース](https://health.ec.europa.eu/ehealth-digita
+- 規制の厳しい業界のチームは、データの保存場所だけでなく、モデルの推論がどこで動くのかを尋ねられることがあります。端末上やオンプレミスの推論は「処理はどこで行われるか」に直接答えやすく、クラウドサービスが同じくらい明確に答えられるかは提供者と契約次第です。PromptQuorumはこれに関するアナリストの予測を読み取っていないため、予測ではなく計画上の仮説として扱ってください。
+- これは一般的なコンプライアンスとAI Actの話より具体的な内容です。より広い文脈は[企業が地域LLMを使う理由:コスト、コンプライアンス、コントロール](/ja/local-llms/why-enterprises-use-local-llms)を参照してください。
+- データローカライゼーションとクラウド乗り換えの規則はどこに適用されますか?
+- **一部の法域では、特定のデータを国内に置くよう求めており、範囲は法律ごとに異なります。** 上記のインドの通達に加え、法律事務所Allensは2022年に([Allens](https://www.allens.com.au/insights-news/insights/2022/08/Vietnam-issues-new-guidance-on-data-localisation-requirement/)、2026年12月23日に読み取った。PromptQuorumは政令53/2022/ND-CP自体は読み取っていない)、ベトナムの政令53/2022/ND-CPが2022年10月1日に施
+- これらの市場で事業を行うチームでは、対象データに触れる処理を国内で行う必要が生じる場合があり、単一の集中型クラウドよりローカルや地域内ホスティングの推論が有利になることがあります。
+- EU域内については、委員会は[データ法](https://digital-strategy.ec.europa.eu/en/policies/data-act)が2025年9月12日から適用されると示しています。連邦ネットワーク庁は[データ法の用語集](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html)で、2024年1月11日から2027年1月11日までは、提供者は乗り換えに直接結びつく費用のみ請求でき、2027年1月12日からは乗り換え料金を課すことができない
+- 別のデータ版Digital Omnibus提案(COM(2025)837、2025年11月19日)は、欧州議会の[「legislative train」ページ](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package)(2026年12月13日更新)によると、データ法のクラウド乗り換え規則の一部について小規模事業者向けの限定的な例外を導入するものです。同ページは、理事会
+- 日本と韓国のAI法は、ローカルAIのチームにとって何を意味しますか?
+- **日本と韓国には、各政府によればそれぞれAI法がすでに施行されています。PromptQuorumが読み取ったのは以下の発表であり、法律本文ではありません。** 日本の内閣府は、[AI法](https://www.cao.go.jp/press/new_wave/20251003.html)(人工知能関連技術の研究開発及び活用の推進に関する法律)が2025年6月4日に公布され一部施行、2025年9月1日に全面施行され、AI戦略本部を設ける規定を含むとしています。[AI基本計画のページ](https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html)には
+- 韓国の科学技術情報通信部は2026年1月21日に([Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148958380)、韓国語)、AI基本法が2026年1月22日に施行されると発表しました。発表によると、高影響AIや生成AIを使う製品・サービスの提供者は事前にユーザーへ通知する必要があり、生成AIの出力にはラベル表示が必要で、安全確保義務は累積学習計算量10^26 FLOPs以上など複数の条件を同時に満たす場合にのみ適用されます。同省は、少なくとも1年間は取り締まりを猶予し、事実調査と過料には
+- 韓国の発表はサービスの種類(通知、ラベル表示、リスク区分)に応じた義務を説明しており、PromptQuorumが読み取った二つの発表のどちらにも、モデルをどこで動かすべきかは書かれていません。詳細は後の改正やガイドラインで変わる可能性があるため、公式情報と自社の法律顧問で確認してください。一般的な情報であり、法的助言ではありません。
+- 2026年12月23日時点で、欧州委員会のAI Act Service Deskが、委員会によれば2026年7月27日に施行された規則(EU)2026/1744の後に示していた日付です。附属書IIIは2027年12月2日、附属書Iは2028年8月2日です。今後も改正の可能性は常にあり、分野別規則、ローカライゼーション規則、各国のAI法の日付は別に定められ、変わることがあります。PromptQuorumはEUR-Lexの規則本文を読み取れませんでした。官報と自社の法律顧問で確認してください。一般的な情報であり、法的助言ではありません。
+- 2027年にはすべてのAIシステムをローカルで動かす必要があるということですか?
+- いいえ。この記事の日付は特定の区分に適用されます。高リスクのユースケース、規制対象製品に組み込まれるAI、分野別に規制されるデータ、ローカライゼーション規則の対象データ、各国のAI法の対象サービスです。PromptQuorumが2026年12月23日に読み取った欧州委員会のページには、すべてのAIシステムをローカルで動かす義務は見当たりませんでした。ワークロードをどこで動かすべきかは、それを対象とする規則によって決まります。
+- 2026年にEU AI Actのスケジュールで何が変わりましたか?
+- 欧州議会の「legislative train」ページ(2026年12月13日更新)は、2026年5月7日の三者協議での合意、6月16日の本会議承認、6月29日の理事会採択、7月8日の署名、7月24日の官報掲載を示しており、委員会によれば規則は2026年7月27日に施行されました。附属書IIIは2027年12月2日、附属書Iは2028年8月2日とされ、2026年5月7日付の議会のプレスリリースは、変更前の高リスク規則の開始日を2026年8月2日としています。委員会の<a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/time
+- 日本と韓国には、この期間に日付のあるAI法がありますか?
+- 日本の内閣府によると、AI法は2025年9月1日から全面施行されています。韓国の科学技術情報通信部(2026年1月21日の発表)によると、AI基本法は2026年1月22日から適用され、取り締まりは少なくとも1年猶予されます。PromptQuorumが読み取ったのは発表であり、法律本文ではありません。現在の詳細は公式情報と自社の法律顧問で確認してください。
+- 本地AI趋势2027第9篇:欧盟及各国监管日历与期限
+- 第9篇(共10篇):据欧盟委员会,欧盟AI法案的高风险规则自2027年12月2日和2028年8月2日起适用;另含数据法转换规则及日本、韩国AI法。
+- <strong>本地AI趋势2027系列共10篇,这是第9篇。据欧盟委员会AI Act Service Desk(读取于2026年12月23日),欧盟AI法案的高风险规则自2027年12月2日(附件III)和2028年8月2日(附件I)起适用。以下为一般性信息,不构成法律意见。</strong>
+- 值得关注的带日期事项(读取于2026年12月23日)。第一,据欧盟委员会AI Act Service Desk,欧盟AI法案的高风险规则自2027年12月2日起适用于附件III的用例,自2028年8月2日起适用于嵌入受监管产品的AI(附件I);这一调整源自Digital Omnibus on AI(条例(EU)2026/1744,2026年7月27日生效)。第二,委员会列出2026年12月2日为AI“脱衣”应用禁令及第50条第2款标识义务过渡期的日期。第三,德国联邦网络局表示,欧盟数据法第29条第1款自2027年1月12日起禁止收取云服务转换费用。第四,据日本和韩国政府发布的信息,日本AI法和
+- 欧盟AI法案(欧盟委员会AI Act Service Desk):依据2026年7月27日生效的条例(EU)2026/1744,附件III高风险规则自2027年12月2日起适用,嵌入产品的AI(附件I)自2028年8月2日起适用
+- 2026年12月2日(欧盟委员会):AI“脱衣”应用禁令开始适用,2026年8月2日之前投放市场的合成内容生成系统的标识义务(第50条第2款)过渡期也于当日结束
+- 金融与医疗:印度储备银行2018年的支付数据通函,以及欧洲健康数据空间的日期(据委员会为2027年3月和2029年3月),各有自己的时间表
+- 云与数据:联邦网络局表示,欧盟数据法第29条第1款自2027年1月12日起禁止转换费用;另一项关于数据的Digital Omnibus尚未定稿;日本(自2025年9月1日)和韩国(自2026年1月22日)的AI法已施行
+- 据欧盟委员会AI Act Service Desk(读取于2026年12月23日),欧盟AI法案的高风险规则自2027年12月2日(附件III)和2028年8月2日(附件I)起适用,源自Digital Omnibus on AI,即条例(EU)2026/1744
+- 推迟只是部分的:委员会列出通用AI模型义务自2025年8月2日起、第50条透明度规则自2026年8月2日起,而“脱衣”应用禁令和第50条第2款过渡期自2026年12月2日起
+- 行业规则有各自的时间表:委员会的欧洲健康数据空间页面列出2027年3月为实施法案期限、2029年3月为首次适用;印度储备银行2018年通函要求支付数据只存储在印度,境外部分另有例外
+- 联邦网络局表示,欧盟数据法第29条第1款自2027年1月12日起禁止收取云服务转换费用,提前终止的补偿另行处理;另一项关于数据的Digital Omnibus将为小企业增加例外,尚未定稿
+- 日本内阁府和韩国科学技术信息通信部发布消息称AI法已施行(分别自2025年9月1日和2026年1月22日);日期和指南仍在变化,请以官方信息为准;以上为一般性信息,不构成法律意见
+- 据欧盟委员会,欧盟AI法案的高风险规则自2027年12月2日(附件III)和2028年8月2日(附件I)起适用,而数据法、行业规则和各国AI法各有自己的日期。
+- 简单来说:欧盟把AI法案最重要的期限推迟了一年或更久,其他规则的时间表各自独立,而PromptQuorum在2026年12月23日读取的委员会页面并未提到任何本地处理数据的义务。
+- **PromptQuorum于2026年12月23日读取了欧盟委员会的AI Act Service Desk、委员会的欧洲健康数据空间页面和联邦网络局的数据法术语表;下表汇总各页面列出的日期。** 它们都不能替代官方文本,而且条例(EU)2026/1744在EUR-Lex上的页面对自动访问返回空白,因此PromptQuorum没有读取条例本身的条文。
+- 关于美国各州法律,律所MoFo于2026年12月4日发布了一份日历,据该所称,它列出了2027年起生效的部分法律,涉及AI透明度、聊天机器人保障措施、雇佣、医疗和前沿模型等([MoFo](https://www.mofo.com/resources/insights/261202-us-ai-laws-2027-regulatory-calendar))。PromptQuorum未读取这些法律本身。
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- [联邦网络局](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html)
+- [欧盟委员会](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- **据欧盟委员会的[AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)(读取于2026年12月23日),AI法案的高风险规则自2027年12月2日起适用于附件III的用例,自2028年8月2日起适用于嵌入受欧盟行业安全立法约束的产品的AI(附件I)。** 附件III涵盖生物识别、关键基础设施、教育和就业等领域;对附件I的产品,委员会举了电梯和玩具为例。这一变化源自Digital Omnibus on AI,即2026
+- 推迟只是部分的。委员会的时间表列出:通用AI模型义务自2025年8月2日起,第50条透明度规则自2026年8月2日起,而自2026年12月2日起,既包括对生成非自愿性深度伪造或儿童性虐待内容的AI系统的禁令,也包括对2026年8月2日之前投放市场、生成合成内容的系统的部分提供者遵守第50条第2款的过渡期结束。委员会的[AI法案页面](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)还列出了关于透明度义务的指南(2026年7月20日)和支持AI法案的首个协调标准(2026年10月19日刊登于官方公
+- 该Omnibus还改变了其他规则。据欧洲议会2026年5月7日的新闻稿和委员会的AI法案页面,它把部分中小企业的简化措施扩大到小型中等市值企业,缩小了被视为安全组件的范围,取消了机械产品的重叠要求,并针对某些通用AI系统加强了AI办公室的作用。
+- 这对本地AI团队意味着什么:委员会把高风险义务描述为风险评估与缓解、活动记录、详细文档和人工监督等。PromptQuorum在2026年12月23日读取的委员会页面中没有找到要求在本地处理数据的义务,因此推理在哪里运行属于设计决策。在设备上或欧盟境内运行,可能更便于在这些文档中说明数据流和处理地点,而使用云API时,答案取决于提供商的条款。以上为一般性信息,不构成法律意见。关于合规的整体背景,请参阅[企业合规:GDPR、HIPAA、SOC2与AI法规](/zh/local-llms/enterprise-compliance-local-llms)和[解读AI地缘政治:欧盟AI法案对比美国与中
+- **行业规则的适用日期可能与AI法案毫无关系。** 金融示例:印度储备银行2018年4月6日的通函要求支付系统提供商把其支付系统的全部数据只存储在印度境内的系统中,并允许把交易的境外部分同时存储在境外([RBI](https://www.rbi.org.in/scripts/notificationUser.aspx?Id=11244),读取于2026年12月23日)。医疗示例:据委员会的[欧洲健康数据空间](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regula
+- 受监管行业的团队可能被问到模型推理在哪里运行,而不仅是数据存储在哪里。设备上或本地部署的推理能直接回答“处理在哪里进行”;云服务能否给出同样清晰的答案,取决于提供商和合同。PromptQuorum未读取任何分析师对此的预测,所以请把它当作规划假设,而不是预测。
+- 这比一般性的合规与AI法案叙述更具体;更广泛的背景,请参阅[企业为何使用本地LLM:成本、合规与控制](/zh/local-llms/why-enterprises-use-local-llms)。
+- **一些司法辖区要求特定数据留在境内,各项法律的范围各不相同。** 除上述印度通函外,律所Allens在2022年写道([Allens](https://www.allens.com.au/insights-news/insights/2022/08/Vietnam-issues-new-guidance-on-data-localisation-requirement/),读取于2026年12月23日;PromptQuorum未读取第53/2022/ND-CP号法令本身),越南第53/2022/ND-CP号法令于2022年10月1日生效:特定行业的越南企业须把某些用户数据存储在越南,而外国企
+- 对在这些市场运营的团队而言,涉及相关数据的工作负载可能需要在境内处理,这可能使本地或区域托管的推理比单一的集中式云部署更有利。
+- 在欧盟内部,委员会列出[数据法](https://digital-strategy.ec.europa.eu/en/policies/data-act)自2025年9月12日起适用。联邦网络局在其[数据法术语表](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html)中表示,2024年1月11日至2027年1月11日期间,提供商只能收取与转换直接相关的费用,自2027年1月12日起不得收取任何转换费用(数据法第29条第1款)。同一词条表示,提供商必须向未来客户说明标
+- 另一项关于数据的Digital Omnibus提案(COM(2025)837,2025年11月19日)据欧洲议会[“legislative train”页面](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package)(2026年12月13日更新),将为小企业引入对数据法部分云转换规则的有针对性的例外。该页面表示,理事会于2026年10月21日通过了谈判授权,议会共同报
+- **据日本和韩国政府称,两国各自已有AI法施行;PromptQuorum读取的是下列发布内容,而不是法律本身。** 日本内阁府表示,[AI法](https://www.cao.go.jp/press/new_wave/20251003.html)(关于促进人工智能相关技术研究开发和利用的法律)于2025年6月4日公布并部分施行,于2025年9月1日全面施行,包括设立AI战略本部的条款;其[AI基本计划页面](https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html)提到2025年12月23日和2026年7月14日的内阁决定。
+- 韩国科学技术信息通信部于2026年1月21日宣布([Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148958380),韩语),AI基本法于2026年1月22日施行。据该发布内容,使用高影响力或生成式AI的产品或服务的提供者必须事先告知用户,生成式AI的输出必须加标识,而安全义务只在同时满足多项条件时适用,其中包括累计训练算力至少10^26 FLOPs。该部称,将至少一年不予执法,在事实调查和罚款方面设置指导期,仅在致命事故或侵犯人权等例外情况下才进行事实调查。
+- 韩国的发布内容按服务类型(告知、标识、风险等级)描述义务;PromptQuorum读取的两份发布内容都没有提到模型应在哪里运行。细节可能随后续修订和指南而变化,请以官方信息和您自己的法律顾问为准。以上为一般性信息,不构成法律意见。
+- 这是欧盟委员会AI Act Service Desk在2026年12月23日、条例(EU)2026/1744(据委员会于2026年7月27日生效)之后列出的日期:附件III为2027年12月2日,附件I为2028年8月2日。今后始终可能再有修改,而行业规则、本地化规则和各国AI法的日期是分别确定的,也可能变化。PromptQuorum未能读取EUR-Lex上的条例文本。请查阅官方公报并咨询您自己的法律顾问;以上为一般性信息,不构成法律意见。
+- 这是否意味着2027年所有AI系统都必须在本地运行?
+- 不是。本文的日期适用于特定类别:高风险用例、嵌入受监管产品的AI、受行业监管的数据、受本地化规则约束的数据,以及受各国AI法约束的AI服务。在PromptQuorum于2026年12月23日读取的委员会页面中,没有找到要求所有AI系统在本地运行的义务;工作负载应在哪里运行,取决于适用于它的规则。
+- 这与\"合规推动本地AI\"这一一般性论点有何不同?
+- 欧洲议会的“legislative train”页面(2026年12月13日更新)列出:2026年5月7日三方会谈达成协议,6月16日全体会议通过,6月29日理事会通过,7月8日签署,7月24日刊登于官方公报;据委员会,该条例于2026年7月27日生效。它把附件III定为2027年12月2日,附件I定为2028年8月2日;议会2026年5月7日的新闻稿给出调整前高风险规则的起始日期为2026年8月2日。请参阅委员会的<a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementat
+- 据日本内阁府,AI法自2025年9月1日起全面施行。据韩国科学技术信息通信部(2026年1月21日的发布内容),AI基本法自2026年1月22日起适用,执法至少推迟一年。PromptQuorum读取的是发布内容,而不是法律本身;请以官方信息和您自己的法律顾问核实最新细节。
+- Tendencias IA local 2027, parte 9: calendario regulatorio
+- Parte 9/10: según la Comisión Europea, la Ley de IA de la UE aplica sus normas de alto riesgo desde el 2 de diciembre de 2027 y el 2 de agosto de 2028.
+- <strong>Según el AI Act Service Desk de la Comisión Europea (leído el 23 de diciembre de 2026), las normas de alto riesgo de la Ley de IA se aplican desde el 2 de diciembre de 2027 (Anexo III) y el 2 de agosto de 2028 (Anexo I).</strong>
+- Novedades con fecha que conviene seguir, leídas el 23 de diciembre de 2026. Primero, según el AI Act Service Desk de la Comisión Europea, las normas de alto riesgo de la Ley de IA de la UE se aplican desde el 2 de diciembre de 2027 a los casos de uso del Anexo III y desde el 2 de agosto de 2028 a la
+- Ley de IA de la UE (Comisión Europea, AI Act Service Desk): las normas de alto riesgo del Anexo III se aplican desde el 2 de diciembre de 2027 y la IA integrada en productos (Anexo I) desde el 2 de agosto de 2028, según el Reglamento (UE) 2026/1744, en vigor desde el 27 de julio de 2026
+- 2 de diciembre de 2026 (Comisión): se aplica la prohibición de las aplicaciones de «desnudar» con IA, y también el plazo de transición del marcado de contenido sintético (artículo 50, apartado 2) para sistemas comercializados antes del 2 de agosto de 2026
+- Finanzas y salud: la circular de 2018 del Reserve Bank of India sobre datos de pago y las fechas del Espacio Europeo de Datos de Salud (marzo de 2027 y marzo de 2029, según la Comisión) siguen sus propios calendarios
+- Nube y datos: la Bundesnetzagentur afirma que el artículo 29, apartado 1, de la Data Act de la UE prohíbe los cargos por cambio desde el 12 de enero de 2027; un Digital Omnibus aparte sobre datos no es definitivo; Japón (desde el 1 de septiembre de 2025) y Corea del Sur (desde el 22 de enero de 2026
+- Según el AI Act Service Desk de la Comisión Europea (leído el 23 de diciembre de 2026), las normas de alto riesgo de la Ley de IA se aplican desde el 2 de diciembre de 2027 (Anexo III) y el 2 de agosto de 2028 (Anexo I), tras el Digital Omnibus on AI, Reglamento (UE) 2026/1744
+- El aplazamiento es parcial: la Comisión indica las obligaciones de los modelos de IA de uso general desde el 2 de agosto de 2025, las normas de transparencia del artículo 50 desde el 2 de agosto de 2026, y la prohibición de las aplicaciones de «desnudar» y la transición del artículo 50, apartado 2, 
+- Las normas sectoriales tienen sus propios calendarios: la página de la Comisión sobre el Espacio Europeo de Datos de Salud indica marzo de 2027 para los actos de ejecución y marzo de 2029 para la primera aplicación; la circular de 2018 del Reserve Bank of India exige almacenar los datos de pago solo
+- La Bundesnetzagentur afirma que el artículo 29, apartado 1, de la Data Act de la UE prohíbe los cargos por cambio de proveedor de nube desde el 12 de enero de 2027, y que la compensación por rescisión anticipada se trata aparte; un Digital Omnibus aparte sobre datos añadiría exenciones para pequeñas
+- La Oficina del Gabinete de Japón y el ministerio de Ciencia y TIC de Corea del Sur informan de leyes de IA ya en vigor (desde el 1 de septiembre de 2025 y el 22 de enero de 2026); las fechas y las guías siguen cambiando, así que contrasta con fuentes oficiales; es información general, no asesoramien
+- Según la Comisión Europea, las normas de alto riesgo de la Ley de IA se aplican desde el 2 de diciembre de 2027 (Anexo III) y el 2 de agosto de 2028 (Anexo I), mientras que la Data Act, las normas sectoriales y las leyes nacionales de IA siguen sus propias fechas.
+- En términos sencillos: la UE aplazó un año o más sus plazos más importantes de la Ley de IA, otras normas tienen calendarios separados, y las páginas de la Comisión que PromptQuorum leyó el 23 de diciembre de 2026 no mencionan ninguna obligación de procesar datos localmente.
+- ¿Qué fechas regulatorias importan a los equipos de IA local hasta 2028?
+- **PromptQuorum leyó el 23 de diciembre de 2026 el AI Act Service Desk de la Comisión Europea, la página de la Comisión sobre el Espacio Europeo de Datos de Salud y el glosario de la Data Act de la Bundesnetzagentur; la tabla recoge las fechas que indica cada una.** Ninguna sustituye al texto oficial
+- Sobre las leyes de los estados de EE. UU., el bufete MoFo publicó el 4 de diciembre de 2026 un calendario que, según el propio bufete, destaca leyes seleccionadas que entran en vigor en 2027, sobre transparencia de la IA, salvaguardas de chatbots, empleo, salud y modelos de frontera ([MoFo](https://
+- Prohibición apps de «desnudar»; fin transición art. 50(2)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- Data Act: sin cargos por cambio de nube (art. 29.1)
+- [Bundesnetzagentur](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html)
+- EEDS: plazo de la Comisión para actos de ejecución
+- [Comisión](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_es)
+- Al menos un entorno de pruebas de IA por Estado miembro
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- Ley de IA, alto riesgo: casos del Anexo III
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- Ley de IA, alto riesgo: productos del Anexo I
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- **Según el [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act) de la Comisión Europea, leído el 23 de diciembre de 2026, las normas de alto riesgo de la Ley de IA se aplican desde el 2 de diciembre de 2027 a los casos de uso del Anexo 
+- El aplazamiento es parcial. El calendario de la Comisión indica las obligaciones de los modelos de IA de uso general desde el 2 de agosto de 2025, las normas de transparencia del artículo 50 desde el 2 de agosto de 2026 y, desde el 2 de diciembre de 2026, tanto la prohibición de los sistemas de IA q
+- El Omnibus también cambió otras normas. Según la nota de prensa del Parlamento del 7 de mayo de 2026 y la página de la Ley de IA de la Comisión, extiende algunas simplificaciones para pymes a las pequeñas empresas de capitalización media, reduce lo que se considera componente de seguridad, elimina r
+- Qué significa esto para los equipos de IA local: la Comisión describe las obligaciones de alto riesgo como la evaluación y mitigación de riesgos, el registro de la actividad, la documentación detallada y la supervisión humana, entre otras. PromptQuorum no encontró ninguna obligación de procesar dato
+- ¿Siguen las normas de finanzas y salud sus propios calendarios?
+- **Las normas sectoriales pueden aplicarse en fechas que nada tienen que ver con la Ley de IA.** Ejemplo en finanzas: una circular del Reserve Bank of India del 6 de abril de 2018 exige que los proveedores de sistemas de pago almacenen todos los datos de sus sistemas de pago solo en la India, y permi
+- A los equipos de sectores regulados pueden preguntarles dónde se ejecuta la inferencia del modelo, no solo dónde se almacenan los datos. La inferencia en el dispositivo o en local da una respuesta directa a «dónde se realiza el procesamiento»; si un servicio en la nube puede dar una respuesta igual 
+- Esto es más específico que el relato general sobre cumplimiento y Ley de IA; para el contexto más amplio, consulta [Por qué las empresas usan LLM locales: costo, cumplimiento y control](/es/local-llms/why-enterprises-use-local-llms).
+- ¿Dónde se aplican las normas de localización de datos y de cambio de nube?
+- **Algunas jurisdicciones exigen que ciertos datos permanezcan en el país, y cada ley define su propio alcance.** Además de la circular india anterior, el bufete Allens escribió en 2022 ([Allens](https://www.allens.com.au/insights-news/insights/2022/08/Vietnam-issues-new-guidance-on-data-localisation
+- Para los equipos que operan en estos mercados, las cargas de trabajo que tocan datos afectados pueden requerir procesamiento en el país, lo que puede favorecer la inferencia local o alojada regionalmente frente a un único despliegue centralizado en la nube.
+- Dentro de la UE, la Comisión indica que la [Data Act](https://digital-strategy.ec.europa.eu/es/policies/data-act) se aplica desde el 12 de septiembre de 2025. La Bundesnetzagentur afirma en su [glosario de la Data Act](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-c
+- Una propuesta aparte de Digital Omnibus sobre datos (COM(2025) 837, 19 de noviembre de 2025) introduciría, según la [página del «legislative train»](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package) del Par
+- ¿Qué significan las leyes de IA de Japón y Corea del Sur para los equipos de IA local?
+- **Japón y Corea del Sur tienen cada uno una ley de IA en vigor, según sus gobiernos; PromptQuorum leyó los anuncios siguientes, no las leyes.** La Oficina del Gabinete de Japón indica que la [ley de IA](https://www.cao.go.jp/press/new_wave/20251003.html) (ley de promoción de la investigación, el des
+- El Ministerio de Ciencia y TIC de Corea del Sur anunció el 21 de enero de 2026 ([Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148958380), en coreano) que la ley básica de IA entra en vigor el 22 de enero de 2026. Según el anuncio, los proveedores de productos o servicios
+- El anuncio coreano describe obligaciones según el tipo de servicio (aviso, etiquetado, clase de riesgo); ninguno de los dos anuncios que leyó PromptQuorum menciona dónde debe ejecutarse un modelo. Los detalles pueden cambiar con modificaciones y guías posteriores, así que contrasta con fuentes ofici
+- Son las fechas que el AI Act Service Desk de la Comisión Europea indicaba el 23 de diciembre de 2026 tras el Reglamento (UE) 2026/1744, que según la Comisión entró en vigor el 27 de julio de 2026: el 2 de diciembre de 2027 para el Anexo III y el 2 de agosto de 2028 para el Anexo I. Siempre son posib
+- ¿Significa esto que todos los sistemas de IA tendrán que funcionar en local en 2027?
+- No. Las fechas de este artículo se aplican a categorías concretas: casos de uso de alto riesgo, IA integrada en productos regulados, datos con regulación sectorial, datos cubiertos por normas de localización y servicios de IA sujetos a leyes nacionales de IA. En las páginas de la Comisión leídas el 
+- La página del «legislative train» del Parlamento (actualizada a 13 de diciembre de 2026) indica un acuerdo en trílogo el 7 de mayo de 2026, la aprobación en el pleno el 16 de junio, la adopción por el Consejo el 29 de junio, la firma el 8 de julio y la publicación en el Diario Oficial el 24 de julio
+- ¿Tienen Japón y Corea del Sur leyes de IA con fechas en este periodo?
+- Según la Oficina del Gabinete de Japón, la ley de IA está plenamente en vigor desde el 1 de septiembre de 2025. Según el Ministerio de Ciencia y TIC de Corea del Sur (anuncio del 21 de enero de 2026), la ley básica de IA se aplica desde el 22 de enero de 2026, con la aplicación aplazada al menos un 
+- Tendências IA local 2027, parte 9: calendário regulatório
+- Parte 9 de 10: segundo a Comissão Europeia, as regras de alto risco da Lei de IA da UE se aplicam a partir de 2 de dezembro de 2027 e 2 de agosto de 2028.
+- <strong>Segundo o AI Act Service Desk da Comissão Europeia (lido em 23 de dezembro de 2026), as regras de alto risco da Lei de IA da UE se aplicam a partir de 2 de dezembro de 2027 (Anexo III) e 2 de agosto de 2028 (Anexo I).</strong>
+- Novidades com data que vale acompanhar, lidas em 23 de dezembro de 2026. Primeiro, segundo o AI Act Service Desk da Comissão Europeia, as regras de alto risco da Lei de IA da UE se aplicam a partir de 2 de dezembro de 2027 aos casos de uso do Anexo III e a partir de 2 de agosto de 2028 à IA integrad
+- Lei de IA da UE (Comissão Europeia, AI Act Service Desk): as regras de alto risco do Anexo III se aplicam a partir de 2 de dezembro de 2027 e a IA integrada a produtos (Anexo I) a partir de 2 de agosto de 2028, conforme o Regulamento (UE) 2026/1744, em vigor desde 27 de julho de 2026
+- 2 de dezembro de 2026 (Comissão): passa a valer a proibição de aplicativos de «nudificação» com IA, e também o prazo de transição da marcação de conteúdo sintético (artigo 50, n.º 2) para sistemas colocados no mercado antes de 2 de agosto de 2026
+- Finanças e saúde: a circular de 2018 do Reserve Bank of India sobre dados de pagamento e as datas do Espaço Europeu de Dados de Saúde (março de 2027 e março de 2029, segundo a Comissão) seguem calendários próprios
+- Nuvem e dados: a Bundesnetzagentur afirma que o artigo 29, n.º 1, da Data Act da UE proíbe cobranças de troca a partir de 12 de janeiro de 2027; um Digital Omnibus separado sobre dados não é definitivo; Japão (desde 1.º de setembro de 2025) e Coreia do Sul (desde 22 de janeiro de 2026) têm leis de I
+- Segundo o AI Act Service Desk da Comissão Europeia (lido em 23 de dezembro de 2026), as regras de alto risco da Lei de IA da UE se aplicam a partir de 2 de dezembro de 2027 (Anexo III) e 2 de agosto de 2028 (Anexo I), após o Digital Omnibus on AI, Regulamento (UE) 2026/1744
+- O adiamento é parcial: a Comissão indica as obrigações dos modelos de IA de uso geral desde 2 de agosto de 2025, as regras de transparência do artigo 50 desde 2 de agosto de 2026, e a proibição dos aplicativos de «nudificação» e a transição do artigo 50, n.º 2, desde 2 de dezembro de 2026
+- As regras setoriais têm calendários próprios: a página da Comissão sobre o Espaço Europeu de Dados de Saúde indica março de 2027 para os atos de execução e março de 2029 para a primeira aplicação; a circular de 2018 do Reserve Bank of India exige armazenar dados de pagamento somente na Índia, com ex
+- A Bundesnetzagentur afirma que o artigo 29, n.º 1, da Data Act da UE proíbe cobranças pela troca de provedor de nuvem a partir de 12 de janeiro de 2027, e que a compensação por rescisão antecipada é tratada à parte; um Digital Omnibus separado sobre dados acrescentaria isenções para pequenas empresa
+- O Gabinete do Governo do Japão e o Ministério da Ciência e TIC da Coreia do Sul informam leis de IA já em vigor (desde 1.º de setembro de 2025 e 22 de janeiro de 2026); datas e orientações continuam mudando, então confira em fontes oficiais; é informação geral, não aconselhamento jurídico
+- Segundo a Comissão Europeia, as regras de alto risco da Lei de IA da UE se aplicam a partir de 2 de dezembro de 2027 (Anexo III) e 2 de agosto de 2028 (Anexo I), enquanto a Data Act, as regras setoriais e as leis nacionais de IA seguem datas próprias.
+- Em termos simples: a UE adiou em um ano ou mais seus prazos mais importantes da Lei de IA, outras regras têm calendários separados, e as páginas da Comissão que a PromptQuorum leu em 23 de dezembro de 2026 não mencionam nenhuma obrigação de processar dados localmente.
+- Quais datas regulatórias importam para equipes de IA local até 2028?
+- **A PromptQuorum leu em 23 de dezembro de 2026 o AI Act Service Desk da Comissão Europeia, a página da Comissão sobre o Espaço Europeu de Dados de Saúde e o glossário da Data Act da Bundesnetzagentur; a tabela reúne as datas que cada uma indica.** Nenhuma substitui o texto oficial, e a página do EUR
+- Sobre as leis de estados dos EUA, o escritório MoFo publicou em 4 de dezembro de 2026 um calendário que, segundo o próprio escritório, destaca leis selecionadas que entram em vigor em 2027, sobre transparência de IA, salvaguardas de chatbots, emprego, saúde e modelos de fronteira ([MoFo](https://www
+- Proibição apps de «nudificação»; fim transição art. 50(2)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- Data Act: sem cobrança por troca de nuvem (art. 29.1)
+- [Bundesnetzagentur](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html)
+- EHDS: prazo da Comissão para atos de execução
+- [Comissão](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_pt)
+- Ao menos um ambiente de testes de IA por Estado-Membro
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- Lei de IA, alto risco: casos do Anexo III
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- Lei de IA, alto risco: produtos do Anexo I
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- **Segundo o [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act) da Comissão Europeia, lido em 23 de dezembro de 2026, as regras de alto risco da Lei de IA se aplicam a partir de 2 de dezembro de 2027 aos casos de uso do Anexo III, e a 
+- O adiamento é parcial. O calendário da Comissão indica as obrigações dos modelos de IA de uso geral desde 2 de agosto de 2025, as regras de transparência do artigo 50 desde 2 de agosto de 2026 e, desde 2 de dezembro de 2026, tanto a proibição de sistemas de IA que geram deepfakes sexuais não consent
+- O Omnibus também mudou outras regras. Segundo o comunicado de imprensa do Parlamento de 7 de maio de 2026 e a página da Lei de IA da Comissão, ele estende algumas simplificações para PMEs às pequenas empresas de média capitalização, reduz o que conta como componente de segurança, elimina requisitos 
+- O que isso significa para equipes de IA local: a Comissão descreve as obrigações de alto risco como avaliação e mitigação de riscos, registro de atividade, documentação detalhada e supervisão humana, entre outras. A PromptQuorum não encontrou nenhuma obrigação de processar dados localmente nas págin
+- As regras de finanças e saúde seguem calendários próprios?
+- **Regras setoriais podem valer em datas que nada têm a ver com a Lei de IA.** Exemplo em finanças: uma circular do Reserve Bank of India de 6 de abril de 2018 exige que os provedores de sistemas de pagamento armazenem todos os dados de seus sistemas de pagamento somente na Índia, e permite ainda arm
+- Equipes de setores regulados podem ser questionadas sobre onde a inferência do modelo roda, não só onde os dados ficam armazenados. A inferência no dispositivo ou local dá uma resposta direta a «onde o processamento acontece»; se um serviço de nuvem consegue dar uma resposta igualmente clara depende
+- Isso é mais específico do que a narrativa geral sobre conformidade e Lei de IA; para o contexto mais amplo, veja [Por que empresas usam LLMs locais: custo, compliance e controle](/pt/local-llms/why-enterprises-use-local-llms).
+- Onde se aplicam as regras de localização de dados e de troca de nuvem?
+- **Algumas jurisdições exigem que certos dados permaneçam no país, e cada lei define seu próprio alcance.** Além da circular indiana acima, o escritório Allens escreveu em 2022 ([Allens](https://www.allens.com.au/insights-news/insights/2022/08/Vietnam-issues-new-guidance-on-data-localisation-requirem
+- Para equipes que atuam nesses mercados, cargas de trabalho que tocam dados afetados podem exigir processamento no país, o que pode favorecer a inferência local ou hospedada regionalmente em vez de uma única implantação centralizada na nuvem.
+- Dentro da UE, a Comissão indica que a [Data Act](https://digital-strategy.ec.europa.eu/pt/policies/data-act) se aplica desde 12 de setembro de 2025. A Bundesnetzagentur afirma em seu [glossário da Data Act](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html) 
+- Uma proposta separada de Digital Omnibus sobre dados (COM(2025) 837, 19 de novembro de 2025) introduziria, segundo a [página do «legislative train»](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package) do Parl
+- O que as leis de IA do Japão e da Coreia do Sul significam para equipes de IA local?
+- **Japão e Coreia do Sul têm cada um uma lei de IA em vigor, segundo seus governos; a PromptQuorum leu os comunicados a seguir, não as leis.** O Gabinete do Governo do Japão indica que a [lei de IA](https://www.cao.go.jp/press/new_wave/20251003.html) (lei de promoção da pesquisa, do desenvolvimento e
+- O Ministério da Ciência e TIC da Coreia do Sul anunciou em 21 de janeiro de 2026 ([Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148958380), em coreano) que a lei básica de IA entra em vigor em 22 de janeiro de 2026. Segundo o comunicado, provedores de produtos ou serviço
+- O comunicado coreano descreve obrigações conforme o tipo de serviço (aviso, rotulagem, classe de risco); nenhum dos dois comunicados que a PromptQuorum leu menciona onde um modelo deve rodar. Os detalhes podem mudar com alterações e orientações posteriores, então confira em fontes oficiais e com seu
+- São as datas que o AI Act Service Desk da Comissão Europeia indicava em 23 de dezembro de 2026 após o Regulamento (UE) 2026/1744, que segundo a Comissão entrou em vigor em 27 de julho de 2026: 2 de dezembro de 2027 para o Anexo III e 2 de agosto de 2028 para o Anexo I. Novas alterações sempre são po
+- Isso significa que todos os sistemas de IA terão de rodar localmente em 2027?
+- Não. As datas deste artigo se aplicam a categorias específicas: casos de uso de alto risco, IA integrada a produtos regulados, dados com regulação setorial, dados cobertos por regras de localização e serviços de IA sujeitos a leis nacionais de IA. Nas páginas da Comissão lidas em 23 de dezembro de 2
+- O que mudou no calendário da Lei de IA da UE durante 2026?
+- A página do «legislative train» do Parlamento (atualizada em 13 de dezembro de 2026) indica um acordo em trílogo em 7 de maio de 2026, aprovação em plenário em 16 de junho, adoção pelo Conselho em 29 de junho, assinatura em 8 de julho e publicação no Jornal Oficial em 24 de julho; segundo a Comissão
+- Japão e Coreia do Sul têm leis de IA com datas neste período?
+- Segundo o Gabinete do Governo do Japão, a lei de IA está plenamente em vigor desde 1.º de setembro de 2025. Segundo o Ministério da Ciência e TIC da Coreia do Sul (comunicado de 21 de janeiro de 2026), a lei básica de IA se aplica desde 22 de janeiro de 2026, com a aplicação adiada por pelo menos um
+- اتجاهات الذكاء الاصطناعي المحلي 2027: التقويم التنظيمي
+- الجزء 9 من 10: بحسب المفوضية الأوروبية، تسري قواعد الأنظمة عالية المخاطر في قانون الذكاء الاصطناعي الأوروبي من 2 ديسمبر 2027 و2 أغسطس 2028.
+- <strong>الجزء 9 من 10: بحسب AI Act Service Desk التابع للمفوضية الأوروبية (قُرئ في 23 ديسمبر 2026)، تسري قواعد الأنظمة عالية المخاطر في قانون الذكاء الاصطناعي الأوروبي من 2 ديسمبر 2027 (الملحق الثالث) و2 أغسطس 2028 (الملحق الأول). معلومات عامة وليست مشورة قانونية.</strong>
+- مستجدات مؤرخة تستحق المتابعة، قُرئت في 23 ديسمبر 2026. أولًا، بحسب AI Act Service Desk التابع للمفوضية الأوروبية، تسري قواعد الأنظمة عالية المخاطر في قانون الذكاء الاصطناعي الأوروبي من 2 ديسمبر 2027 على حالات الاستخدام الواردة في الملحق الثالث، ومن 2 أغسطس 2028 على الذكاء الاصطناعي المدمج في المنتجا
+- قانون الذكاء الاصطناعي الأوروبي (AI Act Service Desk التابع للمفوضية): قواعد الملحق الثالث عالية المخاطر تسري من 2 ديسمبر 2027، والذكاء الاصطناعي المدمج في المنتجات (الملحق الأول) من 2 أغسطس 2028، بحسب اللائحة (EU) 2026/1744 النافذة منذ 27 يوليو 2026
+- 2 ديسمبر 2026 (المفوضية): يسري حظر تطبيقات «التعرية» بالذكاء الاصطناعي، وتنتهي الفترة الانتقالية لوسم المحتوى الاصطناعي (المادة 50 الفقرة 2) للأنظمة المطروحة في السوق قبل 2 أغسطس 2026
+- المالية والصحة: تعميم البنك المركزي الهندي لعام 2018 بشأن بيانات الدفع، ومواعيد فضاء البيانات الصحية الأوروبي (مارس 2027 ومارس 2029 بحسب المفوضية)، لكلٍّ منها جدول زمني خاص
+- السحابة والبيانات: تفيد Bundesnetzagentur بأن المادة 29 الفقرة 1 من Data Act تحظر رسوم الانتقال من 12 يناير 2027؛ وDigital Omnibus منفصلة بشأن البيانات لم تُحسم بعد؛ واليابان (من 1 سبتمبر 2025) وكوريا الجنوبية (من 22 يناير 2026) لديهما قانونا ذكاء اصطناعي نافذان
+- بحسب AI Act Service Desk التابع للمفوضية الأوروبية (قُرئ في 23 ديسمبر 2026)، تسري قواعد الأنظمة عالية المخاطر في قانون الذكاء الاصطناعي الأوروبي من 2 ديسمبر 2027 (الملحق الثالث) و2 أغسطس 2028 (الملحق الأول)، بعد Digital Omnibus on AI، أي اللائحة (EU) 2026/1744
+- التأجيل جزئي: تذكر المفوضية التزامات نماذج الذكاء الاصطناعي العامة من 2 أغسطس 2025، وقواعد الشفافية في المادة 50 من 2 أغسطس 2026، وحظر تطبيقات «التعرية» وانتهاء الفترة الانتقالية للمادة 50 الفقرة 2 من 2 ديسمبر 2026
+- للقواعد القطاعية جداولها الزمنية: تذكر صفحة المفوضية عن فضاء البيانات الصحية الأوروبي مارس 2027 للأفعال التنفيذية ومارس 2029 للتطبيق الأول؛ ويشترط تعميم البنك المركزي الهندي لعام 2018 تخزين بيانات الدفع في الهند فقط، مع استثناء للجزء الأجنبي
+- تفيد Bundesnetzagentur بأن المادة 29 الفقرة 1 من Data Act تحظر رسوم الانتقال بين مزودي السحابة من 12 يناير 2027، وأن تعويض الإنهاء المبكر يُعالَج على حدة؛ وDigital Omnibus منفصلة بشأن البيانات ستضيف استثناءات للشركات الصغيرة ولم تُحسم بعد
+- تعلن وزارة مجلس الوزراء اليابانية ووزارة العلوم وتقنية المعلومات والاتصالات الكورية عن قانونَي ذكاء اصطناعي نافذين بالفعل (من 1 سبتمبر 2025 و22 يناير 2026)؛ والمواعيد والإرشادات ما زالت تتغير، فتحقق من المصادر الرسمية؛ هذه معلومات عامة وليست مشورة قانونية
+- بحسب المفوضية الأوروبية، تسري قواعد الأنظمة عالية المخاطر في قانون الذكاء الاصطناعي الأوروبي من 2 ديسمبر 2027 (الملحق الثالث) و2 أغسطس 2028 (الملحق الأول)، بينما تتبع Data Act والقواعد القطاعية وقوانين الذكاء الاصطناعي الوطنية مواعيدها الخاصة.
+- ببساطة: أجّل الاتحاد الأوروبي أهم مواعيد قانون الذكاء الاصطناعي بعام أو أكثر، وللقواعد الأخرى جداول منفصلة، ولا تذكر صفحات المفوضية التي قرأتها PromptQuorum في 23 ديسمبر 2026 أي التزام بمعالجة البيانات محليًا.
+- ما المواعيد التنظيمية المهمة لفرق الذكاء الاصطناعي المحلي حتى 2028؟
+- **قرأت PromptQuorum في 23 ديسمبر 2026 AI Act Service Desk التابع للمفوضية الأوروبية، وصفحة المفوضية عن فضاء البيانات الصحية الأوروبي، ومسرد Data Act لدى Bundesnetzagentur؛ ويجمع الجدول المواعيد التي تذكرها كل صفحة.** لا شيء منها يغني عن النص الرسمي، وقد أعادت صفحة EUR-Lex الخاصة باللائحة (EU) 2026/1
+- أما قوانين الولايات الأمريكية، فقد نشر مكتب المحاماة MoFo في 4 ديسمبر 2026 تقويمًا يبرز، بحسب المكتب نفسه، قوانين مختارة تدخل حيز النفاذ في 2027 وتتناول شفافية الذكاء الاصطناعي وضمانات روبوتات الدردشة والتوظيف والصحة والنماذج الرائدة ([MoFo](https://www.mofo.com/resources/insights/261202-us-ai-laws-
+- حظر تطبيقات «التعرية»؛ نهاية انتقال المادة 50(2)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- Data Act: حظر رسوم الانتقال السحابي (المادة 29(1))
+- [Bundesnetzagentur](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html)
+- EHDS: موعد المفوضية للأفعال التنفيذية
+- [المفوضية](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en)
+- بيئة اختبار واحدة على الأقل لكل دولة عضو
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- قانون الذكاء الاصطناعي: حالات الملحق الثالث
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- قانون الذكاء الاصطناعي: منتجات الملحق الأول
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- **بحسب [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act) التابع للمفوضية الأوروبية (قُرئ في 23 ديسمبر 2026)، تسري قواعد الأنظمة عالية المخاطر في قانون الذكاء الاصطناعي من 2 ديسمبر 2027 على حالات الاستخدام الواردة في الملحق الثالث، وم
+- التأجيل جزئي. يذكر جدول المفوضية الزمني التزامات نماذج الذكاء الاصطناعي العامة من 2 أغسطس 2025، وقواعد الشفافية في المادة 50 من 2 أغسطس 2026، ومن 2 ديسمبر 2026 كلًّا من حظر أنظمة الذكاء الاصطناعي التي تولّد مواد جنسية مزيفة دون موافقة أو مواد استغلال جنسي للأطفال، وانتهاء الفترة الانتقالية لبعض مزود
+- غيّرت Omnibus قواعد أخرى أيضًا. بحسب بيان البرلمان الصحفي المؤرخ 7 مايو 2026 وصفحة المفوضية عن قانون الذكاء الاصطناعي، فهي توسّع بعض تسهيلات الشركات الصغيرة والمتوسطة لتشمل الشركات المتوسطة الصغيرة، وتضيّق ما يُعدّ مكوّن سلامة، وتزيل المتطلبات المتداخلة لمنتجات الآلات، وتعزز دور مكتب الذكاء الاصطناع
+- ماذا يعني هذا لفرق الذكاء الاصطناعي المحلي: تصف المفوضية التزامات الأنظمة عالية المخاطر بأنها تقييم المخاطر وتخفيفها، وتسجيل النشاط، والتوثيق التفصيلي، والإشراف البشري، وغير ذلك. ولم تجد PromptQuorum في صفحات المفوضية التي قرأتها في 23 ديسمبر 2026 أي التزام بمعالجة البيانات محليًا، فمكان تشغيل الاست
+- هل للقواعد المالية والصحية جداول زمنية خاصة بها؟
+- **قد تسري القواعد القطاعية في مواعيد لا علاقة لها بقانون الذكاء الاصطناعي.** مثال مالي: يشترط تعميم للبنك المركزي الهندي بتاريخ 6 أبريل 2018 أن يخزّن مزودو أنظمة الدفع جميع بيانات أنظمة الدفع في نظام داخل الهند فقط، ويتيح تخزين الجزء الأجنبي من المعاملة في الخارج أيضًا ([RBI](https://www.rbi.org.in/
+- قد تُسأل فرق القطاعات المنظَّمة عن مكان تشغيل استدلال النموذج، لا عن مكان تخزين البيانات فحسب. والاستدلال على الجهاز أو محليًا يجيب مباشرة عن سؤال «أين تتم المعالجة»؛ أما قدرة الخدمة السحابية على تقديم جواب بالوضوح نفسه فتعتمد على المزوّد والعقد. ولم تقرأ PromptQuorum أي توقعات لمحللين بهذا الشأن، ل
+- هذا أكثر تحديدًا من الحديث العام عن الامتثال وقانون الذكاء الاصطناعي؛ وللسياق الأوسع، راجع [لماذا تستخدم الشركات نماذج اللغة الكبيرة المحلية: التكلفة والامتثال والتحكم](/ar/local-llms/why-enterprises-use-local-llms).
+- أين تسري قواعد توطين البيانات والانتقال بين مزودي السحابة؟
+- **تشترط بعض الولايات القضائية بقاء بيانات معينة داخل البلد، ولكل قانون نطاقه.** إضافة إلى التعميم الهندي أعلاه، كتب مكتب Allens في 2022 ([Allens](https://www.allens.com.au/insights-news/insights/2022/08/Vietnam-issues-new-guidance-on-data-localisation-requirement/)، قُرئ في 23 ديسمبر 2026؛ ولم تقرأ 
+- وبالنسبة للفرق العاملة في هذه الأسواق، قد تتطلب أعباء العمل التي تمس البيانات المعنية معالجةً داخل البلد، ما قد يرجّح الاستدلال المحلي أو المستضاف إقليميًا على نشر سحابي مركزي واحد.
+- داخل الاتحاد الأوروبي، تذكر المفوضية أن [Data Act](https://digital-strategy.ec.europa.eu/en/policies/data-act) تسري منذ 12 سبتمبر 2025. وتفيد Bundesnetzagentur في [مسرد Data Act](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html) بأنه بين 11 يناير 2024 و11 ي
+- واقتراح Digital Omnibus منفصل بشأن البيانات (COM(2025) 837 في 19 نوفمبر 2025) سيُدخل، بحسب [صفحة «legislative train»](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package) للبرلمان المحدَّثة في 13 ديسمبر 2026، 
+- ماذا تعني قوانين الذكاء الاصطناعي في اليابان وكوريا الجنوبية لفرق الذكاء الاصطناعي المحلي؟
+- **لدى اليابان وكوريا الجنوبية، بحسب حكومتيهما، قانون ذكاء اصطناعي نافذ؛ وقد قرأت PromptQuorum الإعلانات التالية لا القوانين نفسها.** تذكر وزارة مجلس الوزراء اليابانية أن [قانون الذكاء الاصطناعي](https://www.cao.go.jp/press/new_wave/20251003.html) (قانون تعزيز البحث والتطوير واستخدام التقنيات المتعلق
+- أعلنت وزارة العلوم وتقنية المعلومات والاتصالات الكورية الجنوبية في 21 يناير 2026 ([Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148958380)، بالكورية) أن قانون الذكاء الاصطناعي الأساسي يسري في 22 يناير 2026. وبحسب الإعلان، على مزودي المنتجات أو الخدمات التي تستخدم ذكاءً ا
+- يصف الإعلان الكوري التزامات بحسب نوع الخدمة (الإخطار والوسم وفئة المخاطر)؛ ولا يذكر أي من الإعلانين اللذين قرأتهما PromptQuorum مكان تشغيل النموذج. وقد تتغير التفاصيل بتعديلات وإرشادات لاحقة، فتحقق من المصادر الرسمية ومن مستشارك القانوني. هذه معلومات عامة وليست مشورة قانونية.
+- هي المواعيد التي كان AI Act Service Desk التابع للمفوضية الأوروبية يذكرها في 23 ديسمبر 2026 بعد اللائحة (EU) 2026/1744 التي دخلت حيز النفاذ بحسب المفوضية في 27 يوليو 2026: 2 ديسمبر 2027 للملحق الثالث و2 أغسطس 2028 للملحق الأول. وتظل تعديلات جديدة ممكنة دائمًا، وتُحدَّد مواعيد القواعد القطاعية وقواعد
+- هل يعني ذلك أن كل أنظمة الذكاء الاصطناعي يجب أن تعمل محليًا في 2027؟
+- لا. تسري مواعيد هذا المقال على فئات محددة: حالات الاستخدام عالية المخاطر، والذكاء الاصطناعي المدمج في منتجات منظَّمة، والبيانات الخاضعة لتنظيم قطاعي، والبيانات التي تشملها قواعد التوطين، وخدمات الذكاء الاصطناعي الخاضعة لقوانين وطنية. ولم تجد PromptQuorum في صفحات المفوضية التي قرأتها في 23 ديسمبر 20
+- ما الذي تغيّر في جدول قانون الذكاء الاصطناعي الأوروبي خلال 2026؟
+- تذكر صفحة «legislative train» للبرلمان (محدَّثة في 13 ديسمبر 2026) اتفاقًا ثلاثيًا في 7 مايو 2026، وموافقة الجلسة العامة في 16 يونيو، واعتماد المجلس في 29 يونيو، والتوقيع في 8 يوليو، والنشر في الجريدة الرسمية في 24 يوليو؛ وبحسب المفوضية دخلت اللائحة حيز النفاذ في 27 يوليو 2026. وحددت 2 ديسمبر 2027 ل
+- هل لدى اليابان وكوريا الجنوبية قوانين ذكاء اصطناعي بمواعيد في هذه الفترة؟
+- بحسب وزارة مجلس الوزراء اليابانية، قانون الذكاء الاصطناعي نافذ بالكامل منذ 1 سبتمبر 2025. وبحسب وزارة العلوم وتقنية المعلومات والاتصالات الكورية الجنوبية (إعلان 21 يناير 2026)، يسري قانون الذكاء الاصطناعي الأساسي من 22 يناير 2026 مع تأجيل الإنفاذ سنة على الأقل. وقد قرأت PromptQuorum الإعلانين لا الق
+- 로컬 AI 트렌드 2027, 9편: 규제 일정과 주요 날짜
+- 10편 중 9편: 유럽연합 집행위원회에 따르면 EU AI 법의 고위험 규칙은 2027년 12월 2일과 2028년 8월 2일부터 적용되며, 데이터법과 한일 AI법도 다룹니다.
+- <strong>로컬 AI 트렌드 2027 시리즈 10편 중 9편입니다. 유럽연합 집행위원회 AI Act Service Desk(2026년 12월 23일에 읽은 내용)에 따르면 EU AI 법의 고위험 규칙은 2027년 12월 2일(부속서 III)과 2028년 8월 2일(부속서 I)부터 적용됩니다. 일반 정보이며 법률 자문이 아닙니다.</strong>
+- 날짜가 있는 주요 사항입니다(2026년 12월 23일에 읽은 내용). 첫째, 집행위원회 AI Act Service Desk에 따르면 EU AI 법의 고위험 규칙은 부속서 III의 사용 사례에는 2027년 12월 2일부터, 규제 대상 제품에 내장된 AI(부속서 I)에는 2028년 8월 2일부터 적용되며, 이는 Digital Omnibus on AI(규정 (EU) 2026/1744, 2026년 7월 27일 발효)에 따른 것입니다. 둘째, 집행위원회는 AI '누드화' 앱 금지와 제50조 제2항 표시 의무의 유예 종료일을 2026년 12월
+- EU AI 법(집행위원회 AI Act Service Desk): 2026년 7월 27일 발효된 규정 (EU) 2026/1744에 따라 부속서 III 고위험 규칙은 2027년 12월 2일부터, 제품 내장 AI(부속서 I)는 2028년 8월 2일부터 적용
+- 2026년 12월 2일(집행위원회): AI '누드화' 앱 금지가 적용되고, 2026년 8월 2일 이전 출시된 합성 콘텐츠 생성 시스템의 표시 의무(제50조 제2항) 유예도 종료
+- 금융과 의료: 인도준비은행의 2018년 결제 데이터 통지와 유럽 보건 데이터 공간 일정(집행위원회 기준 2027년 3월과 2029년 3월)은 각자의 일정을 따름
+- 클라우드와 데이터: 연방네트워크청에 따르면 EU 데이터법 제29조 제1항은 2027년 1월 12일부터 전환 수수료를 금지; 별도의 데이터 Digital Omnibus는 미확정; 일본(2025년 9월 1일부터)과 한국(2026년 1월 22일부터)은 AI법 시행 중
+- 집행위원회 AI Act Service Desk(2026년 12월 23일에 읽은 내용)에 따르면 EU AI 법의 고위험 규칙은 2027년 12월 2일(부속서 III)과 2028년 8월 2일(부속서 I)부터 적용되며, 이는 Digital Omnibus on AI, 즉 규정 (EU) 2026/1744에 따른 것입니다
+- 연기는 부분적입니다. 집행위원회는 범용 AI 모델 의무를 2025년 8월 2일부터, 제50조 투명성 규칙을 2026년 8월 2일부터, '누드화' 앱 금지와 제50조 제2항 유예 종료를 2026년 12월 2일부터로 제시합니다
+- 분야별 규칙은 각자의 일정이 있습니다. 집행위원회의 유럽 보건 데이터 공간 페이지는 이행법 기한을 2027년 3월, 첫 적용을 2029년 3월로 제시하며, 인도준비은행의 2018년 통지는 결제 데이터를 인도 안에만 저장하도록 요구하고 해외 부분에는 예외를 둡니다
+- 연방네트워크청에 따르면 EU 데이터법 제29조 제1항은 2027년 1월 12일부터 클라우드 전환 수수료를 금지하며, 조기 해지 보상은 별도로 다룹니다. 별도의 데이터 Digital Omnibus는 소규모 기업에 예외를 추가하는 것으로 미확정입니다
+- 일본 내각부와 한국 과학기술정보통신부는 AI법이 이미 시행 중이라고 밝힙니다(각각 2025년 9월 1일, 2026년 1월 22일부터). 날짜와 지침은 계속 바뀌므로 공식 자료로 확인하세요. 일반 정보이며 법률 자문이 아닙니다
+- 집행위원회에 따르면 EU AI 법의 고위험 규칙은 2027년 12월 2일(부속서 III)과 2028년 8월 2일(부속서 I)부터 적용되며, 데이터법, 분야별 규칙, 각국 AI법은 각자의 날짜를 따릅니다.
+- 쉽게 말해, EU는 AI 법의 가장 중요한 기한을 1년 이상 미뤘고, 다른 규칙은 별도 일정이며, PromptQuorum이 2026년 12월 23일에 읽은 집행위원회 페이지에는 데이터를 로컬에서 처리해야 한다는 의무가 없습니다.
+- 2028년까지 로컬 AI 팀이 알아야 할 규제 날짜는 무엇인가요?
+- **PromptQuorum은 2026년 12월 23일에 집행위원회의 AI Act Service Desk, 집행위원회의 유럽 보건 데이터 공간 페이지, 연방네트워크청의 데이터법 용어집을 읽었으며, 표는 각 페이지가 제시하는 날짜를 정리한 것입니다.** 어느 것도 공식 조문을 대체하지 않으며, 규정 (EU) 2026/1744의 EUR-Lex 페이지는 자동 접근에 빈 페이지를 반환하여 PromptQuorum은 규정 자체의 조문을 읽지 못했습니다.
+- 미국 주법에 대해서는 로펌 MoFo가 2026년 12월 4일에, 해당 로펌에 따르면 2027년에 시행되는 일부 법률(AI 투명성, 챗봇 보호 장치, 고용, 의료, 프런티어 모델 등)을 다룬 캘린더를 공개했습니다([MoFo](https://www.mofo.com/resources/insights/261202-us-ai-laws-2027-regulatory-calendar)). PromptQuorum은 원 법률을 읽지 않았습니다.
+- '누드화' 앱 금지, 제50조(2) 유예 종료
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- 데이터법: 클라우드 전환 수수료 금지(제29조 제1항)
+- [연방네트워크청](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html)
+- [집행위원회](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- **집행위원회 [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)(2026년 12월 23일에 읽은 내용)에 따르면 AI 법의 고위험 규칙은 부속서 III의 사용 사례에는 2027년 12월 2일부터, EU 분야별 안전 법령이 적용되는 제품에 내장된 AI(부속서 I)에는 2028년 8월 2일부터 적용됩니다.** 부속서 III은 생체인식, 핵심 인프라, 교육, 고용 등의 분야를 다루
+- 연기는 부분적입니다. 집행위원회의 일정표는 범용 AI 모델 의무를 2025년 8월 2일부터, 제50조 투명성 규칙을 2026년 8월 2일부터 제시하고, 2026년 12월 2일부터는 동의 없는 성적 딥페이크나 아동 성착취물을 생성하는 AI 시스템의 금지와, 2026년 8월 2일 이전에 출시된 합성 콘텐츠 생성 시스템의 일부 제공자가 제50조 제2항을 준수하기 위한 유예 종료를 모두 제시합니다. 집행위원회의 [AI 법 페이지](https://digital-strategy.ec.europa.eu/en/policies/regulatory-
+- 이 Omnibus는 다른 규칙도 바꿨습니다. 2026년 5월 7일자 유럽의회 보도자료와 집행위원회의 AI 법 페이지에 따르면, 일부 중소기업 간소화를 소규모 미드캡 기업으로 확대하고, 안전 구성요소로 보는 범위를 좁히고, 기계류 제품의 중복 요건을 없애며, 일부 범용 AI 시스템에 대해 AI 오피스의 역할을 강화합니다.
+- 로컬 AI 팀에 주는 의미: 집행위원회는 고위험 의무를 위험 평가와 완화, 활동 기록, 상세한 문서화, 사람의 감독 등으로 설명합니다. PromptQuorum이 2026년 12월 23일에 읽은 집행위원회 페이지에서는 데이터를 로컬에서 처리해야 한다는 의무를 찾지 못했으므로, 추론을 어디서 실행할지는 설계상의 결정입니다. 기기 안이나 EU 안에서 실행하면 그 문서에서 데이터 흐름과 처리 위치를 설명하기 쉬워질 수 있으며, 클라우드 API의 경우 답은 제공자의 약관에 달려 있습니다. 일반 정보이며 법률 자문이 아닙니다. 컴플라이언스의 
+- **분야별 규칙은 AI 법과 무관한 날짜에 적용될 수 있습니다.** 금융 사례: 인도준비은행의 2018년 4월 6일자 통지는 결제 시스템 제공자가 결제 시스템의 모든 데이터를 인도 안의 시스템에만 저장하도록 요구하며, 거래의 해외 부분은 해외에도 저장할 수 있게 합니다([RBI](https://www.rbi.org.in/scripts/notificationUser.aspx?Id=11244), 2026년 12월 23일에 읽음). 의료 사례: 집행위원회의 [유럽 보건 데이터 공간](https://health.ec.europa.eu/eh
+- 규제 산업의 팀은 데이터가 어디에 저장되는지뿐 아니라 모델 추론이 어디서 실행되는지도 질문받을 수 있습니다. 기기 안이나 온프레미스 추론은 '처리가 어디서 이루어지는가'에 직접 답할 수 있고, 클라우드 서비스가 같은 수준으로 명확히 답할 수 있는지는 제공자와 계약에 달려 있습니다. PromptQuorum은 이에 대한 애널리스트 전망을 읽지 않았으므로, 예측이 아니라 계획용 가설로 보세요.
+- 이는 일반적인 컴플라이언스와 AI 법 이야기보다 구체적입니다. 더 넓은 맥락은 [기업이 로컬 LLM을 사용하는 이유: 비용, 컴플라이언스, 통제](/ko/local-llms/why-enterprises-use-local-llms)를 참고하세요.
+- 데이터 현지화와 클라우드 전환 규칙은 어디에 적용되나요?
+- **일부 관할권은 특정 데이터를 국내에 두도록 요구하며, 범위는 법마다 다릅니다.** 위의 인도 통지 외에, 로펌 Allens는 2022년에([Allens](https://www.allens.com.au/insights-news/insights/2022/08/Vietnam-issues-new-guidance-on-data-localisation-requirement/), 2026년 12월 23일에 읽음. PromptQuorum은 시행령 53/2022/ND-CP 자체는 읽지 않음) 베트남 시행령 53/2022/ND-CP가 2022년 
+- 이러한 시장에서 사업하는 팀은 해당 데이터를 다루는 워크로드를 국내에서 처리해야 할 수 있으며, 이는 단일 중앙 집중형 클라우드 배포보다 로컬 또는 지역 호스팅 추론에 유리할 수 있습니다.
+- EU 안에서 집행위원회는 [데이터법](https://digital-strategy.ec.europa.eu/en/policies/data-act)이 2025년 9월 12일부터 적용된다고 제시합니다. 연방네트워크청은 [데이터법 용어집](https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html)에서 2024년 1월 11일부터 2027년 1월 11일까지는 제공자가 전환에 직접 연결된 비용만 청구할 수 있고, 2027년 1월 12일부터
+- 별도의 데이터 Digital Omnibus 제안(COM(2025) 837, 2025년 11월 19일)은 유럽의회 [legislative train 페이지](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package)(2026년 12월 13일 갱신)에 따르면 데이터법의 일부 클라우드 전환 규칙에 대해 소규모 기업을 위한 한정적 예외를 도입하
+- 일본과 한국의 AI법은 로컬 AI 팀에게 무엇을 의미하나요?
+- **일본과 한국은 각국 정부에 따르면 각자 AI법이 시행 중입니다. PromptQuorum이 읽은 것은 아래 발표이며 법률 본문이 아닙니다.** 일본 내각부는 [AI법](https://www.cao.go.jp/press/new_wave/20251003.html)(인공지능 관련 기술의 연구개발 및 활용 촉진에 관한 법률)이 2025년 6월 4일에 공포되어 일부 시행되었고 2025년 9월 1일에 전면 시행되었으며 AI 전략본부를 설치하는 규정이 포함된다고 밝히고, [AI 기본계획 페이지](https://www8.cao.go.jp/cst
+- 한국 과학기술정보통신부는 2026년 1월 21일에([Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148958380), 한국어) AI 기본법이 2026년 1월 22일에 시행된다고 발표했습니다. 발표에 따르면 고영향 AI나 생성형 AI를 쓰는 제품·서비스 제공자는 이용자에게 사전 고지해야 하고, 생성형 AI 결과물에는 표시를 해야 하며, 안전 확보 의무는 누적 학습 연산량 10^26 FLOPs 이상 등 여러 조건을 동시에 충족할 때만 적용됩니다. 과
+- 한국의 발표는 서비스 유형(고지, 표시, 위험 등급)에 따른 의무를 설명하며, PromptQuorum이 읽은 두 발표 어디에도 모델을 어디서 실행해야 하는지는 나와 있지 않습니다. 세부 내용은 이후 개정과 지침으로 바뀔 수 있으므로 공식 자료와 자사 법률 자문으로 확인하세요. 일반 정보이며 법률 자문이 아닙니다.
+- 집행위원회 AI Act Service Desk가 2026년 12월 23일에, 집행위원회에 따르면 2026년 7월 27일 발효된 규정 (EU) 2026/1744 이후 제시하던 날짜입니다. 부속서 III은 2027년 12월 2일, 부속서 I은 2028년 8월 2일입니다. 추가 개정은 언제든 가능하며, 분야별 규칙, 현지화 규칙, 각국 AI법의 날짜는 별도로 정해지고 바뀔 수 있습니다. PromptQuorum은 EUR-Lex의 규정 본문을 읽지 못했습니다. 관보와 자사 법률 자문으로 확인하세요. 일반 정보이며 법률 자문이 아닙니다.
+- 2027년에는 모든 AI 시스템을 로컬에서 실행해야 한다는 뜻인가요?
+- 아닙니다. 이 글의 날짜는 특정 범주에 적용됩니다. 고위험 사용 사례, 규제 대상 제품에 내장된 AI, 분야별로 규제되는 데이터, 현지화 규칙이 다루는 데이터, 각국 AI법이 적용되는 AI 서비스입니다. PromptQuorum이 2026년 12월 23일에 읽은 집행위원회 페이지에서는 모든 AI 시스템을 로컬에서 실행하라는 의무를 찾지 못했으며, 워크로드를 어디서 실행해야 하는지는 해당 워크로드에 적용되는 규칙에 따라 달라집니다.
+- 2026년에 EU AI 법 일정은 어떻게 바뀌었나요?
+- 유럽의회 legislative train 페이지(2026년 12월 13일 갱신)는 2026년 5월 7일 3자 협상 합의, 6월 16일 본회의 승인, 6월 29일 이사회 채택, 7월 8일 서명, 7월 24일 관보 게재를 제시하며, 집행위원회에 따르면 규정은 2026년 7월 27일에 발효되었습니다. 부속서 III은 2027년 12월 2일, 부속서 I은 2028년 8월 2일로 정했고, 2026년 5월 7일자 의회 보도자료는 변경 이전 고위험 규칙의 시작일을 2026년 8월 2일로 제시합니다. 집행위원회의 <a href=\"https://
+- 일본과 한국에는 이 기간에 날짜가 있는 AI법이 있나요?
+- 일본 내각부에 따르면 AI법은 2025년 9월 1일부터 전면 시행 중입니다. 한국 과학기술정보통신부(2026년 1월 21일 발표)에 따르면 AI 기본법은 2026년 1월 22일부터 적용되며 단속은 최소 1년 유예됩니다. PromptQuorum이 읽은 것은 발표이며 법률 본문이 아닙니다. 현재의 세부 내용은 공식 자료와 자사 법률 자문으로 확인하세요.
