@@ -16,7 +16,7 @@ export const BANNER_IMAGE_TEST_ARMS: Readonly<Record<string, string>> = {
   '/power-local-llm/aquavoice-review': 'current',
   '/power-local-llm/asus-mini-pc-local-ai': 'v2',
   '/power-local-llm/best-ai-coding-tools-comparison-2026': 'current',
-  '/power-local-llm/best-rag-tools-for-business-documents-2026': 'v2',
+  '/power-local-llm/best-rag-tools-for-business-documents': 'v2',
   '/power-local-llm/best-vpn-ai-privacy-local-llm-2026': 'current',
   '/power-local-llm/chatterbox-vs-elevenlabs': 'v2',
   '/power-local-llm/cursor-vs-windsurf-vs-copilot-cline': 'current',

@@ -41,7 +41,7 @@ export const AFF_BANNER_PAGE_OFFERS: Readonly<Record<string, readonly OfferId[]>
   '/power-local-llm/deepseek-offline-china-self-hosted-2026': ['gpu-24gb', 'cloud-gpu'],
   '/prompt-bites/best-budget-ai-laptop-under-1000': ['laptop', 'mini-pc'],
   '/power-local-llm/aquavoice-review': ['software', 'laptop'],
-  '/power-local-llm/best-rag-tools-for-business-documents-2026': ['software', 'nas'],
+  '/power-local-llm/best-rag-tools-for-business-documents': ['software', 'nas'],
   '/prompt-bites/best-local-llm-obsidian-integration': ['software', 'mac'],
   '/local-llms/best-nas-storage-local-llm': ['nas', 'mini-pc'],
   // No VPN offer here (owner 2026-12-11): the page says unapproved VPN use breaks mainland China rules.

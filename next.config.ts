@@ -69,6 +69,17 @@ const nextConfig: NextConfig = {
       // anyone who guesses or links the prefixed form lands on the real page instead (2026-11-08).
       { source: '/en', destination: '/', permanent: true },
       { source: '/en/:path*', destination: '/:path*', permanent: true },
+      // Year dropped from the slug (2026-12-23): best-rag-tools-for-business-documents-2026 -> best-rag-tools-for-business-documents (all 9 locales).
+      {
+        source: '/power-local-llm/best-rag-tools-for-business-documents-2026',
+        destination: '/power-local-llm/best-rag-tools-for-business-documents',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/power-local-llm/best-rag-tools-for-business-documents-2026',
+        destination: '/:lang/power-local-llm/best-rag-tools-for-business-documents',
+        permanent: true,
+      },
       // Year dropped from the slug (2026-11-02): local-ai-agents-with-mcp-2026 -> local-ai-agents-with-mcp (all 9 locales).
       {
         source: '/power-local-llm/local-ai-agents-with-mcp-2026',

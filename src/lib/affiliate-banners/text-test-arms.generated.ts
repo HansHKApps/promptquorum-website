@@ -56,7 +56,7 @@ export const BANNER_TEXT_TEST_ARMS: Readonly<Record<string, string>> = {
   '/power-local-llm/best-mac-for-local-ai-2026': 'T4',
   '/power-local-llm/best-monitors-ai-development-2026': 'T1',
   '/power-local-llm/best-nas-storage-local-ai-models-2026': 'T3',
-  '/power-local-llm/best-rag-tools-for-business-documents-2026': 'P1',
+  '/power-local-llm/best-rag-tools-for-business-documents': 'P1',
   '/power-local-llm/best-vpn-ai-privacy-local-llm-2026': 'T2',
   '/power-local-llm/best-web-hosting': 'T1',
   '/power-local-llm/best-workstation-build-local-ai-2026': 'T2',
