@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -128686,6 +128686,58 @@
       "clicks": 3,
       "ctr": 0.010309278350515464,
       "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f180a61a-3b9d-4a33-b4e9-37c907cd9f95",
+    "slug": "/power-local-llm/clore-ai-review",
+    "date": "2026-12-23T08:38:36.242Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de Clore.ai (2026) : place de marché de GPU payée en crypto pour les LLM",
+        "new": "Avis sur Clore.ai (2026) : place de marché de GPU payée en crypto pour les LLM"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test Clore.ai 2026 : place de marché GPU payée en crypto",
+        "new": "Avis Clore.ai 2026 : place de marché GPU payée en crypto"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test Clore.ai 2026 : GPU communautaires payés en crypto. Frais On-Demand vs Spot (10 % / 2,5 %), Proof-of-Holding, dépôts et risques pour les LLM.",
+        "new": "Avis Clore.ai 2026 : GPU communautaires payés en crypto. Frais On-Demand vs Spot (10 % / 2,5 %), Proof-of-Holding, dépôts et risques pour les LLM."
+      },
+      {
+        "field": "zh.title",
+        "old": "Clore.ai 评测（2026）：用于 LLM 工作的加密货币支付 GPU 市场",
+        "new": "Clore.ai 点评（2026）：用于 LLM 工作的加密货币支付 GPU 市场"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Clore.ai评测2026：加密货币支付的GPU市场",
+        "new": "Clore.ai点评2026：加密货币支付的GPU市场"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Clore.ai 评测 2026：以加密货币支付的社区 GPU 市场。按需与 Spot 手续费（10% / 2.5%）、持币证明、充值与 LLM 工作的风险。",
+        "new": "Clore.ai 点评 2026：以加密货币支付的社区 GPU 市场。按需与 Spot 手续费（10% / 2.5%）、持币证明、充值与 LLM 工作的风险。"
+      }
+    ],
+    "reason": "FR Test->Avis sur and ZH 评测->点评 (page is documentation-based, not tested); data-free meta review, no locale met GSC threshold",
+    "queries": [
+      "clore ai",
+      "clore.ai",
+      "clore ai marketplace",
+      "clore ai rent gpu"
+    ],
+    "baseline": {
+      "position": 8.57,
+      "impressions": 1271,
+      "clicks": 7,
+      "ctr": 0.0055074744295830055,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   }
