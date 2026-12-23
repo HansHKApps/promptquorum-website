@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -133678,6 +133678,337 @@
       "impressions": 468,
       "clicks": 6,
       "ctr": 0.01282051282051282,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b0ae78b3-4c92-4ee3-81fc-83814218f335",
+    "slug": "balcony-solar/best-balcony-solar-home-battery-us-2026",
+    "date": "2026-12-23T13:51:46.443Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Best Home Battery US 2026: EcoFlow, Bluetti, Jackery, Anker",
+        "new": "Best Home Battery US 2026: EcoFlow, Bluetti, Jackery"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Best home batteries and portable power stations for US solar buyers in 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, local control, verified US availability.",
+        "new": "Best home batteries and portable power stations for US solar buyers 2026: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs NMC, local control."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Bester Heimspeicher USA 2026: EcoFlow, Bluetti, Jackery, Anker",
+        "new": "Bester Heimspeicher USA 2026: EcoFlow, Bluetti, Jackery"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Beste Heimspeicher und tragbare Powerstations für US-Solarkäufer 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs. NMC, lokale Steuerung, geprüfte US-Verfügbarkeit.",
+        "new": "Beste Heimspeicher und Powerstations für US-Solarkäufer 2026: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs. NMC, lokale Steuerung, US-Verfügbarkeit."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Meilleure batterie domestique US 2026 : EcoFlow, Bluetti, Jackery, Anker",
+        "new": "Meilleure batterie maison US 2026 : EcoFlow, Bluetti"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Meilleures batteries domestiques et stations électriques portables pour les acheteurs solaires aux États-Unis en 2026 : EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, contrôle local, disponibilité US vérifiée.",
+        "new": "Meilleures batteries domestiques et stations portables pour le solaire aux États-Unis 2026 : EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs NMC."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "米国ベスト家庭用バッテリー2026：EcoFlow・Bluetti・Jackery・Anker",
+        "new": "米国の家庭用バッテリー2026：EcoFlow他"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年の米国ソーラー購入者向けベスト家庭用バッテリー＆ポータブル電源：EcoFlow Delta Pro、Bluetti AC300、Jackery Explorer、Anker SOLIX。LFP対NMC、ローカル制御、米国での入手性を検証。",
+        "new": "米国ソーラー向け家庭用バッテリーとポータブル電源2026：EcoFlow、Bluetti、Jackery、Anker SOLIXを比較。LFPとNMC、ローカル制御、米国での入手性。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "2026 美国最佳家用电池：EcoFlow、Bluetti、Jackery、Anker",
+        "new": "2026美国家用电池：EcoFlow、Bluetti等"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "2026 年面向美国太阳能买家的最佳家用电池与便携式电源：EcoFlow Delta Pro、Bluetti AC300、Jackery Explorer、Anker SOLIX——LFP 与 NMC 对比、本地控制、经核实的美国可购性。",
+        "new": "2026年美国太阳能买家的家用电池与便携电源：EcoFlow、Bluetti、Jackery、Anker SOLIX对比。LFP与NMC、本地控制、美国可购性。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Mejor batería doméstica EE. UU. 2026: EcoFlow, Bluetti, Jackery",
+        "new": "Mejor batería doméstica EE. UU. 2026: EcoFlow, Bluetti"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Las mejores baterías domésticas y estaciones de energía portátiles para compradores de solar en EE. UU. en 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, control local, disponibilidad verificada en EE. UU.",
+        "new": "Mejores baterías domésticas y estaciones portátiles para solar en EE. UU. 2026: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs NMC, control local."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Melhor Bateria Doméstica EUA 2026: EcoFlow, Bluetti, Jackery, Anker",
+        "new": "Melhor bateria doméstica EUA 2026: EcoFlow, Bluetti"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Melhores baterias domésticas e estações portáteis de energia para compradores de solar nos EUA em 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, controle local, disponibilidade verificada nos EUA.",
+        "new": "Melhores baterias domésticas e estações portáteis para solar nos EUA em 2026: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs NMC, controle local."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "أفضل بطارية منزلية في الولايات المتحدة 2026: EcoFlow، Bluetti، Jackery، Anker",
+        "new": "أفضل بطارية منزلية بأمريكا 2026: EcoFlow وBluetti"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أفضل بطاريات المنازل ومحطات الطاقة المحمولة لمشتري الطاقة الشمسية في الولايات المتحدة 2026: EcoFlow Delta Pro، Bluetti AC300، Jackery Explorer، Anker SOLIX — مقارنة LFP مقابل NMC، التحكم المحلي، والتوافر المؤكد في الولايات المتحدة.",
+        "new": "أفضل بطاريات المنازل ومحطات الطاقة المحمولة لمشتري الطاقة الشمسية في أمريكا 2026: EcoFlow وBluetti وJackery وAnker SOLIX، LFP مقابل NMC."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "미국 홈 배터리 2026: EcoFlow, Bluetti, Jackery, Anker",
+        "new": "미국 홈 배터리 2026: EcoFlow, Bluetti"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 미국 태양광 구매자를 위한 최고의 홈 배터리 및 포터블 파워 스테이션: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP 대 NMC, 로컬 제어, 검증된 미국 판매 여부.",
+        "new": "2026년 미국 태양광 구매자를 위한 홈 배터리와 포터블 파워 스테이션: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP 대 NMC, 로컬 제어, 미국 판매 여부."
+      }
+    ],
+    "reason": "trim over-budget titles/metas in all 9 locales, drop verified wording",
+    "queries": [
+      "best home battery us, portable power station solar, 便携储能"
+    ],
+    "baseline": {
+      "position": 7,
+      "impressions": 391,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "363c2f12-9657-41ed-9ed2-4b41444e11d2",
+    "slug": "balcony-solar/how-to-register-balcony-solar",
+    "date": "2026-12-23T13:51:46.614Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar registration requirements by country, plus plug type and typical hardware cost per market — verified against primary regulatory sources.",
+        "new": "Balcony solar registration requirements by country, plus plug type and typical hardware cost per market, read from primary regulatory sources."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Requisitos de registro de energía solar de balcón por país (2026)",
+        "new": "Registro de energía solar de balcón por país (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Requisitos de registro de energía solar de balcón por país, además del tipo de enchufe y el costo típico del equipo por mercado, verificados con fuentes regulatorias primarias a julio de 2026.",
+        "new": "Requisitos de registro de solar de balcón por país, con tipo de enchufe y costo típico del equipo por mercado, leídos en fuentes regulatorias primarias."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Requisitos de registro de energia solar de varanda por país (2026)",
+        "new": "Registro de energia solar de varanda por país (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Requisitos de registro de energia solar de varanda por país, além do tipo de plugue e custo típico do equipamento por mercado — verificados com fontes regulatórias primárias em julho de 2026.",
+        "new": "Requisitos de registro de energia solar de varanda por país, com tipo de plugue e custo típico do equipamento, lidos em fontes regulatórias primárias."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "متطلبات تسجيل الطاقة الشمسية للشرفة حسب الدولة، إضافة إلى نوع القابس والتكلفة النموذجية للمعدات حسب السوق — تم التحقق منها مقابل مصادر تنظيمية أولية حتى يوليو 2026.",
+        "new": "متطلبات تسجيل الطاقة الشمسية للشرفة حسب الدولة، مع نوع القابس وتكلفة المعدات النموذجية لكل سوق، مقروءة من مصادر تنظيمية أولية."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "国別のバルコニーソーラー登録要件に加え、市場ごとのプラグの種類と一般的な機材価格を、一次規制情報源に基づいて検証。",
+        "new": "国別のバルコニーソーラー登録要件に加え、市場ごとのプラグの種類と一般的な機材価格を、一次規制情報源から読み取って整理した詳しい解説ガイドです。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "各国阳台光伏注册要求指南(2026年)",
+        "new": "各国阳台光伏注册要求指南:插头与价格(2026年)"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "各国阳台光伏注册要求,以及各市场的插头类型和典型硬件价格——已核对一手监管资料来源。",
+        "new": "各国阳台光伏注册要求,以及各市场的插头类型和典型硬件价格——内容读取自各国一手监管资料,并按国家逐项整理成表,便于逐一对照查看各国的注册流程和费用。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Exigences d\\'enregistrement du solaire de balcon par pays (2026)",
+        "new": "Enregistrement du solaire de balcon par pays (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Exigences d\\'enregistrement du solaire de balcon par pays, ainsi que le type de prise et le coût matériel habituel par marché — vérifiés auprès de sources réglementaires primaires en juillet 2026.",
+        "new": "Exigences d\\'enregistrement du solaire de balcon par pays, avec type de prise et coût matériel habituel par marché, lues dans des sources réglementaires."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "국가별 발코니 태양광 등록 요건과 시장별 플러그 유형 및 일반적인 하드웨어 비용을 2026년 7월 기준 1차 규제 자료를 근거로 검증했습니다.",
+        "new": "국가별 발코니 태양광 등록 요건과 시장별 플러그 유형, 일반적인 하드웨어 비용을 1차 규제 자료에서 읽고 정리한 가이드입니다."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Anmeldepflicht für Balkonkraftwerke nach Land: Steckertypen und typische Hardware-Preise je Markt — geprüft anhand primärer Regulierungsquellen.",
+        "new": "Anmeldepflicht für Balkonkraftwerke nach Land: Steckertypen und typische Hardware-Preise je Markt, gelesen in primären Regulierungsquellen und Gesetzen."
+      }
+    ],
+    "reason": "trim over-budget titles/metas in all 9 locales, drop verified/month stamp wording",
+    "queries": [
+      "balkonkraftwerk anmelden, anmeldung balkonkraftwerk, anmeldepflicht balkonkraftwerk"
+    ],
+    "baseline": {
+      "position": 28,
+      "impressions": 637,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7e48857e-f972-4d67-ae05-4dae4222c532",
+    "slug": "balcony-solar/is-balcony-solar-legal-country-guide",
+    "date": "2026-12-23T13:51:46.781Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "Ist Balkonkraftwerk legal? Globaler Status-Leitfaden (2026)",
+        "new": "Ist Balkonkraftwerk legal? Globaler Leitfaden (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Es legal la energía solar de balcón en tu país? Seguimiento global del estado legal en Estados Unidos, Alemania, España, Portugal, Brasil, México y la región del Golfo/MENA.",
+        "new": "¿Es legal la energía solar de balcón en tu país? Seguimiento del estado legal en EE. UU., Alemania, España, Portugal, Brasil, México y Golfo/MENA."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Energia solar de varanda é legal? Guia global de status (2026)",
+        "new": "Energia solar de varanda é legal? Guia global (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A energia solar de varanda é legal no seu país? Painel global de status cobrindo Estados Unidos, Alemanha, Espanha, Portugal, Brasil, México e a região do Golfo/MENA.",
+        "new": "A energia solar de varanda é legal no seu país? Painel de status: Estados Unidos, Alemanha, Espanha, Portugal, Brasil, México e região do Golfo/MENA."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "هل الطاقة الشمسية للشرفة قانونية؟ دليل الوضع العالمي (2026)",
+        "new": "هل الطاقة الشمسية للشرفة قانونية؟ دليل عالمي (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "هل الطاقة الشمسية للشرفة قانونية في بلدك؟ متتبّع عالمي للوضع القانوني يغطي الولايات المتحدة وألمانيا وإسبانيا والبرتغال والبرازيل والمكسيك ومنطقة الخليج وشمال أفريقيا (MENA)، تم.",
+        "new": "هل الطاقة الشمسية للشرفة قانونية في بلدك؟ متتبّع عالمي للوضع القانوني: الولايات المتحدة وألمانيا وإسبانيا والبرتغال والبرازيل والمكسيك والخليج."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラーは合法か? グローバルステータスガイド (2026年)",
+        "new": "バルコニーソーラーは合法か?国別ガイド(2026年)"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "あなたの国でバルコニーソーラーは合法ですか? アメリカ、ドイツ、スペイン、ポルトガル、ブラジル、メキシコ、湾岸・中東北アフリカ(MENA)地域の法的ステータスをカバーするグローバルトラッカー。",
+        "new": "あなたの国でバルコニーソーラーは合法ですか? アメリカ、ドイツ、スペイン、ポルトガル、ブラジル、メキシコ、湾岸・中東北アフリカ地域の法的ステータスを一覧。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏合法吗?全球状态指南(2026年)",
+        "new": "阳台光伏合法吗?全球各国法律状态指南(2026年)"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "你所在的国家阳台光伏合法吗?全球状态追踪,涵盖美国、德国、西班牙、葡萄牙、巴西、墨西哥以及海湾/中东北非(MENA)地区。",
+        "new": "你所在的国家阳台光伏合法吗?全球状态追踪,涵盖美国、德国、西班牙、葡萄牙、巴西、墨西哥以及海湾/中东北非(MENA)地区,按国家逐一说明现状。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "L'énergie solaire de balcon est-elle légale ? Guide mondial (2026)",
+        "new": "L\\'énergie solaire de balcon est-elle légale ? (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "L'énergie solaire de balcon est-elle légale dans votre pays ? Suivi mondial du statut couvrant les États-Unis, l'Allemagne, l'Espagne, le Portugal, le Brésil, le Mexique et la région du Golfe/MENA.",
+        "new": "Le solaire de balcon est-il légal dans votre pays ? Suivi mondial : États-Unis, Allemagne, Espagne, Portugal, Brésil, Mexique et Golfe/MENA."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "당신의 국가에서 베란다 태양광 발전은 합법인가요? 미국, 독일, 스페인, 포르투갈, 브라질, 멕시코, 걸프/MENA 지역을 다루는 글로벌 현황 추적, 2026년 7월 기준 검증됨.",
+        "new": "당신의 국가에서 베란다 태양광 발전은 합법인가요? 미국, 독일, 스페인, 포르투갈, 브라질, 멕시코, 걸프/MENA 지역의 글로벌 현황을 정리했습니다."
+      }
+    ],
+    "reason": "trim over-budget titles/metas in all 9 locales, drop verified wording (KO)",
+    "queries": [
+      "legal balcony, plug in solar mexico, is it legal in mexico"
+    ],
+    "baseline": {
+      "position": 8,
+      "impressions": 203,
+      "clicks": 2,
+      "ctr": 0.009852216748768473,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6e7b1777-98be-4632-bc17-29fcb78d52d2",
+    "slug": "balcony-solar/connect-balcony-solar-home-assistant-local",
+    "date": "2026-12-23T13:51:46.951Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Connect balcony solar to Home Assistant without cloud: verified Modbus TCP, MQTT and local API paths for Anker SOLIX, Hoymiles, Zendure, Victron and more.",
+        "new": "Connect balcony solar to Home Assistant without cloud: Modbus TCP, MQTT and local API paths for Anker SOLIX, Hoymiles, Zendure, Victron and more."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk ohne Cloud in Home Assistant: geprüfte Wege über Modbus TCP, MQTT und lokale API für Anker SOLIX, Hoymiles, Zendure, Victron und mehr.",
+        "new": "Balkonkraftwerk ohne Cloud in Home Assistant: Modbus TCP, MQTT und lokale API für Anker SOLIX, Hoymiles, Zendure, Victron und mehr im Überblick."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Reliez votre solaire de balcon à Home Assistant sans cloud : Modbus TCP, MQTT et API locale vérifiés pour Anker SOLIX, Hoymiles, Zendure, Victron et plus.",
+        "new": "Reliez votre solaire de balcon à Home Assistant sans cloud : Modbus TCP, MQTT et API locale pour Anker SOLIX, Hoymiles, Zendure, Victron et plus."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "无需云端把阳台光伏接入Home Assistant：逐一核对Anker SOLIX、Hoymiles、Zendure、Victron等品牌的Modbus TCP、MQTT和本地API接入路径。",
+        "new": "无需云端把阳台光伏接入Home Assistant：按品牌整理Anker SOLIX、Hoymiles、Zendure、Victron等的Modbus TCP、MQTT和本地API接入路径。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Conecta tu solar de balcón a Home Assistant sin nube: rutas Modbus TCP, MQTT y API local verificadas para Anker SOLIX, Hoymiles, Zendure, Victron y más.",
+        "new": "Conecta tu solar de balcón a Home Assistant sin nube: rutas Modbus TCP, MQTT y API local para Anker SOLIX, Hoymiles, Zendure, Victron y más."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Conecte a solar de varanda ao Home Assistant sem nuvem: rotas Modbus TCP, MQTT e API local verificadas para Anker SOLIX, Hoymiles, Zendure, Victron e mais.",
+        "new": "Conecte a solar de varanda ao Home Assistant sem nuvem: rotas Modbus TCP, MQTT e API local para Anker SOLIX, Hoymiles, Zendure, Victron e mais."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "اربط الطاقة الشمسية للشرفة بـ Home Assistant دون سحابة: مسارات Modbus TCP وMQTT وAPI محلي موثقة لـ Anker SOLIX وHoymiles وZendure وVictron وغيرها.",
+        "new": "اربط الطاقة الشمسية للشرفة بـ Home Assistant دون سحابة: مسارات Modbus TCP وMQTT وAPI محلي لـ Anker SOLIX وHoymiles وZendure وVictron وغيرها."
+      }
+    ],
+    "reason": "replace verified metaDescription wording with read-form in 7 locales",
+    "queries": [
+      "home assistant hacs, balkonkraftwerk home assistant, anker solix home assistant"
+    ],
+    "baseline": {
+      "position": 7,
+      "impressions": 1322,
+      "clicks": 25,
+      "ctr": 0.018910741301059002,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
