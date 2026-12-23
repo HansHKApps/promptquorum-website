@@ -650,12 +650,18 @@ import { article as a_remynd_review } from './articles/remynd-review'
 import { article as a_rowboat_review } from './articles/rowboat-review'
 import { article as a_pyvideotrans_review } from './articles/pyvideotrans-review'
 import { article as a_snapotter_review } from './articles/snapotter-review'
+import { article as a_wren_ai_review } from './articles/wren-ai-review'
+import { article as a_bambooai_review } from './articles/bambooai-review'
+import { article as a_aipoch_open_science_review } from './articles/aipoch-open-science-review'
 import { article as a_photonix_review } from './articles/photonix-review'
 import { article as a_subwave_review } from './articles/subwave-review'
 import { article as a_penecho_review } from './articles/penecho-review'
 import { article as a_meme_search_review } from './articles/meme-search-review'
 import { article as a_lingarr_review } from './articles/lingarr-review'
 import { article as a_weknora_review } from './articles/weknora-review'
+import { article as a_kady_review } from './articles/kady-review'
+import { article as a_unstract_review } from './articles/unstract-review'
+import { article as a_pipeshub_review } from './articles/pipeshub-review'
 import { article as a_pandawiki_review } from './articles/pandawiki-review'
 import { article as a_notediscovery_review } from './articles/notediscovery-review'
 import { article as a_brave_leo_review } from './articles/brave-leo-review'
@@ -667,6 +673,18 @@ import { article as a_morphic_review } from './articles/morphic-review'
 import { article as a_cindy_review } from './articles/cindy-review'
 import { article as a_openagent_review } from './articles/openagent-review'
 import { article as a_moltis_review } from './articles/moltis-review'
+import { article as a_deeix_chat_review } from './articles/deeix-chat-review'
+import { article as a_octop_review } from './articles/octop-review'
+import { article as a_bitterbot_review } from './articles/bitterbot-review'
+import { article as a_zeroclaw_review } from './articles/zeroclaw-review'
+import { article as a_olares_review } from './articles/olares-review'
+import { article as a_onlyoffice_docs_review } from './articles/onlyoffice-docs-review'
+import { article as a_agenvoy_review } from './articles/agenvoy-review'
+import { article as a_laya_review } from './articles/laya-review'
+import { article as a_super_agent_party_review } from './articles/super-agent-party-review'
+import { article as a_trailsnap_review } from './articles/trailsnap-review'
+import { article as a_nocodb_review } from './articles/nocodb-review'
+import { article as a_typebot_review } from './articles/typebot-review'
 
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
@@ -1356,12 +1374,18 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'rowboat-review':                                      a_rowboat_review,
   'pyvideotrans-review':                                 a_pyvideotrans_review,
   'snapotter-review': a_snapotter_review,
+  'wren-ai-review': a_wren_ai_review,
+  'bambooai-review': a_bambooai_review,
+  'aipoch-open-science-review': a_aipoch_open_science_review,
   'photonix-review': a_photonix_review,
   'subwave-review': a_subwave_review,
   'penecho-review': a_penecho_review,
   'meme-search-review': a_meme_search_review,
   'lingarr-review': a_lingarr_review,
   'weknora-review': a_weknora_review,
+  'kady-review': a_kady_review,
+  'unstract-review': a_unstract_review,
+  'pipeshub-review': a_pipeshub_review,
   'pandawiki-review': a_pandawiki_review,
   'notediscovery-review': a_notediscovery_review,
   'brave-leo-review': a_brave_leo_review,
@@ -1373,6 +1397,18 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'cindy-review': a_cindy_review,
   'openagent-review': a_openagent_review,
   'moltis-review': a_moltis_review,
+  'deeix-chat-review': a_deeix_chat_review,
+  'octop-review': a_octop_review,
+  'bitterbot-review': a_bitterbot_review,
+  'zeroclaw-review': a_zeroclaw_review,
+  'olares-review': a_olares_review,
+  'onlyoffice-docs-review': a_onlyoffice_docs_review,
+  'agenvoy-review': a_agenvoy_review,
+  'laya-review': a_laya_review,
+  'super-agent-party-review': a_super_agent_party_review,
+  'trailsnap-review': a_trailsnap_review,
+  'nocodb-review': a_nocodb_review,
+  'typebot-review': a_typebot_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

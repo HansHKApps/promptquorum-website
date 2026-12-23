@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -128490,6 +128490,535 @@
       "clicks": 660,
       "ctr": 0.026571117999919482,
       "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7ae094dc-0229-4637-84f9-11ab6b57c415",
+    "slug": "/local-llms/fastest-local-llms-low-end-pcs",
+    "date": "2026-12-23T07:34:46.584Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Fastest local AI model with no GPU: Qwen3 1.7B at an estimated 25-40 tok/s in Ollama. Picks for 4-16 GB RAM, CPU-only or Intel iGPU, plus RAG on 2 GB.",
+        "new": "Among the fastest local AI models with no GPU: Qwen3 1.7B, est. 25-40 tok/s in Ollama. Picks for 4-16 GB RAM, CPU-only or Intel iGPU, plus RAG on 2 GB."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "El LLM local más rápido sin GPU: Qwen3 1.7B a 25-40 tok/s estimados en Ollama. Modelos para 4-16 GB de RAM, solo CPU o iGPU Intel, y RAG con 2 GB.",
+        "new": "De los LLM locales más rápidos sin GPU: Qwen3 1.7B a 25-40 tok/s estimados en Ollama. Modelos para 4-16 GB de RAM, solo CPU o iGPU Intel, y RAG con 2 GB."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أسرع LLM محلي بدون GPU: Qwen3 1.7B بسرعة تقديرية 25–40 tok/s في Ollama. خيارات لذاكرة 4–16 جيجابايت (CPU فقط أو iGPU من Intel) وRAG على 2 جيجابايت.",
+        "new": "من أسرع LLM محلية بدون GPU: Qwen3 1.7B بسرعة تقديرية 25–40 tok/s في Ollama. خيارات لرام 4–16 جيجابايت (CPU فقط أو iGPU من Intel) وRAG على 2 جيجابايت."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Schnellstes lokales LLM ohne GPU: Qwen3 1.7B mit geschätzt 25–40 Tok/s in Ollama. Modelle für 4–16 GB RAM, nur CPU oder Intel-iGPU, plus RAG mit 2 GB.",
+        "new": "Eines der schnellsten lokalen LLMs ohne GPU: Qwen3 1.7B mit geschätzt 25–40 Tok/s in Ollama. Für 4–16 GB RAM, nur CPU oder Intel-iGPU, plus RAG mit 2 GB."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "LLM local le plus rapide sans GPU : Qwen3 1.7B à 25-40 tok/s estimés sous Ollama. Choix pour 4-16 Go de RAM, CPU seul ou iGPU Intel, et RAG sur 2 Go.",
+        "new": "Un des LLM locaux les plus rapides sans GPU : Qwen3 1.7B à 25-40 tok/s estimés sous Ollama. Pour 4-16 Go de RAM, CPU seul ou iGPU Intel, et RAG sur 2 Go."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "低スペックPC向け最速ローカルLLM（2026）：GPU不要",
+        "new": "軽量ローカルLLM（2026）：低スペックPC・GPU不要で最速"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GPUなしで最速のローカルLLMはQwen3 1.7B（推定25〜40トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。",
+        "new": "GPUなしで最速クラスの軽量ローカルLLM：Qwen3 1.7B（推定25〜40トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "低配电脑无GPU最快的本地LLM：Qwen3 1.7B在Ollama上估算25-40 tok/s。适合4-16GB内存、纯CPU或Intel核显，另含2GB内存本地RAG方案。",
+        "new": "低配电脑无GPU下速度最快的本地LLM之一：Qwen3 1.7B在Ollama上估算25-40 tok/s。适合4-16GB内存、纯CPU或Intel核显，另含2GB内存本地RAG方案。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "저사양 PC용 가장 빠른 로컬 LLM: CPU 전용, GPU 불필요. Qwen3 1.7B 추정 초당 25–40 토큰, RAM 4–16GB 추천 모델과 RAM 2GB 로컬 RAG.",
+        "new": "저사양 PC용 가장 빠른 선택지 중 하나: CPU 전용, GPU 불필요. 최소 사양 RAM 4–16GB별 추천 모델, Qwen3 1.7B 추정 초당 25–40 토큰, RAM 2GB 로컬 RAG."
+      }
+    ],
+    "reason": "Batch 5 refresh: JA 軽量/GPUなし title+meta, KO 最小 사양 meta, scoped 'fastest' meta claims in all locales, 5 new FAQs, independent benchmark items",
+    "queries": [
+      "fastest local llm",
+      "local llm for low end pc",
+      "fastest local ai",
+      "軽量llm",
+      "ローカルllm 軽量"
+    ],
+    "baseline": {
+      "position": 7.49,
+      "impressions": 33727,
+      "clicks": 381,
+      "ctr": 0.011296587303940463,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "11e4d1bf-0adc-4832-beb2-9dc8f5fc72fc",
+    "slug": "/power-local-llm/rin-chat-review",
+    "date": "2026-12-23T07:41:46.521Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Rin Chat review: free Windows and Linux roleplay app with encrypted cards, game-master dice and a card forge, using Ollama or any API. Limits inside.",
+        "new": "Rin Chat review: free Windows and Linux roleplay app that opens SillyTavern cards. Unsigned installer, mandatory usage stats, closed source. Limits inside."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Rin Chat : application de bureau gratuite pour le jeu de rôle IA",
+        "new": "Avis sur Rin Chat : application de bureau gratuite pour le jeu de rôle IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Rin Chat : application gratuite de jeu de rôle IA",
+        "new": "Avis sur Rin Chat : application gratuite de jeu de rôle IA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Rin Chat : application gratuite de jeu de rôle pour Windows et Linux, cartes chiffrées, dés de maître du jeu et forge de cartes, avec Ollama.",
+        "new": "Avis sur Rin Chat : app gratuite de jeu de rôle (Windows, Linux) ouvrant les cartes SillyTavern. Installateur non signé, statistiques imposées, limites."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Rin Chat レビュー：無料のAIロールプレイデスクトップアプリ",
+        "new": "Rin Chat レビュー：無料のAIロールプレイアプリ"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Rin Chat: تطبيق لعب أدوار مجاني بالذكاء الاصطناعي",
+        "new": "مراجعة Rin Chat: لعب أدوار مجاني بالذكاء الاصطناعي"
+      }
+    ],
+    "reason": "Batch 5 refresh: version 1.1.9, EN/FR meta for safety and SillyTavern queries, JA/AR seoTitle budgets, FR Test->Avis sur, two new FAQs",
+    "queries": [
+      "rin chat",
+      "rinchat",
+      "rin chat vs sillytavern",
+      "is rin chat safe"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 2166,
+      "clicks": 15,
+      "ctr": 0.006925207756232687,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0a9dd055-56a6-4957-a4ad-20051f7e72c1",
+    "slug": "/power-local-llm/vast-ai-review",
+    "date": "2026-12-23T07:26:47.264Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Vast.ai review 2026: how the GPU marketplace works, on-demand vs interruptible billing, Secure Cloud vs verified hosts, its SOC 2 claim, who should skip it.",
+        "new": "Vast.ai review 2026: is it legit and safe? A documentation-based look at prices, the $5 minimum deposit, host security, SOC 2 statement and refund rules."
+      }
+    ],
+    "reason": "EN legit/safe queries; meta now names legit, safe, deposit; FAQ question renamed to 'Is Vast.ai safe?' and new 'Is Vast.ai legit?' FAQ added",
+    "queries": [
+      "vast.ai reviews",
+      "is vast.ai legit",
+      "is vast ai safe"
+    ],
+    "baseline": {
+      "position": 6.83,
+      "impressions": 16113,
+      "clicks": 9,
+      "ctr": 0.0005585552038726494,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "105a17ad-0124-442c-b373-304068bb5ece",
+    "slug": "/ko/power-local-llm/vast-ai-review",
+    "date": "2026-12-23T07:26:47.466Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Vast.ai 리뷰 2026: GPU 마켓플레이스 구조, 온디맨드와 인터럽터블 과금, Secure Cloud와 검증 호스트, SOC 2 주장, 건너뛰어야 할 경우.",
+        "new": "Vast.ai 후기가 궁금하다면: 직접 사용기가 아닌 문서 기반 리뷰입니다. 초 단위 가격, 최소 충전 $5, 호스트 보안, 환불 규정을 정리했습니다."
+      }
+    ],
+    "reason": "KO query vast ai 후기 / 가격 matched only in lead; meta now opens with 후기 and names price and deposit",
+    "queries": [
+      "vast ai 후기",
+      "vast.ai 후기",
+      "vast ai 가격"
+    ],
+    "baseline": {
+      "position": 6.31,
+      "impressions": 871,
+      "clicks": 13,
+      "ctr": 0.014925373134328358,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a660ceb2-4263-4bd5-b252-561d4b1a4e66",
+    "slug": "/fr/power-local-llm/vast-ai-review",
+    "date": "2026-12-23T07:26:47.659Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Test Vast.ai 2026 : prix de la place de marché, fiabilité",
+        "new": "Avis Vast.ai 2026 : prix de la place de marché, fiabilité"
+      }
+    ],
+    "reason": "FR query vast ai avis: title/H1 said Test; reader intent is avis (review)",
+    "queries": [
+      "vast ai avis"
+    ],
+    "baseline": {
+      "position": 6.37,
+      "impressions": 291,
+      "clicks": 3,
+      "ctr": 0.010309278350515464,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "34bc2d4a-ec79-48ba-b015-0df54b2996a4",
+    "slug": "/power-local-llm/best-cloud-gpu-providers",
+    "date": "2026-12-23T07:44:26.799Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Cloud GPU Providers Compared 2026: Runpod, Vast.ai, Clore, Novita, Vultr and More",
+        "new": "Cloud GPU Providers 2026: PromptQuorum's Picks for Runpod, Vast.ai, Clore, Vultr and More"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Cloud GPU Providers Compared 2026: Runpod, Vast.ai, Clore",
+        "new": "Cloud GPU Providers 2026: PromptQuorum's Picks and Prices"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: attributed picks title/seoTitle (PromptQuorum's Picks, no unattributed superlative), meta description with read-date, prices re-read, new local-market section and cost FAQs (EN)",
+    "queries": [
+      "best cloud gpu services",
+      "best cloud gpu",
+      "best cloud gpu provider",
+      "best cloud gpu for llm",
+      "cloud gpu providers",
+      "cloud gpu server pricing"
+    ],
+    "baseline": {
+      "position": 13.25,
+      "impressions": 7708,
+      "clicks": 24,
+      "ctr": 0.0031136481577581734,
+      "period": "28d 2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "3f44a82c-3762-4ace-be79-2e9a610c12ab",
+    "slug": "/ko/power-local-llm/best-cloud-gpu-providers",
+    "date": "2026-12-23T07:44:31.003Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "클라우드 GPU 제공업체 비교 2026: Runpod·Vast.ai",
+        "new": "GPU 클라우드 비교 2026: Runpod·Vast.ai 가격"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: KO seoTitle and meta aligned to query 'GPU 클라우드 가격 비교'",
+    "queries": [
+      "gpu 클라우드 추천",
+      "gpu 클라우드 가격 비교",
+      "gpu server cloud"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 491,
+      "clicks": 8,
+      "ctr": 0.016293279022403257,
+      "period": "28d 2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e5d608ae-e984-43f3-9e92-27c0bd88b8f4",
+    "slug": "/power-local-llm/nativ-review",
+    "date": "2026-12-23T08:03:16.549Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Nativ is a free MIT Mac app that runs open AI models on Apple Silicon with MLX: chat, images, dictation and a local API for coding agents. Install, limits.",
+        "new": "Per the maker, Nativ is a free Mac app that runs open AI models on Apple Silicon with MLX: chat, images, dictation and a local API for coding agents."
+      }
+    ],
+    "reason": "Refresh 2026-12-23: meta + new FAQs (safe, Nativ Pro/Nativpro, memory, Nativ Connect) for query gaps",
+    "queries": [
+      "nativpro",
+      "nativ",
+      "nativ ai",
+      "nativ app",
+      "nativ mlx",
+      "what is nativ",
+      "is it safe"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 743,
+      "clicks": 7,
+      "ctr": 0.009421265141318977,
+      "period": "28d 2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "bdb7259f-5f40-4acc-8fb8-5c79ae65b68e",
+    "slug": "/power-local-llm/nativ-review",
+    "date": "2026-12-23T08:03:16.701Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "12 FAQs",
+        "new": "16 FAQs incl. Nativ Pro (Nativpro), safe to install, memory, Nativ Connect"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: FAQs 'Is there a Nativ Pro (Nativpro)?' and 'Is Nativ safe to install?' for nativpro / is it safe gaps",
+    "queries": [
+      "nativpro",
+      "is it safe",
+      "what is nativ"
+    ],
+    "baseline": {
+      "position": 5.28,
+      "impressions": 46,
+      "clicks": 2,
+      "ctr": 0.043478260869565216,
+      "period": "28d 2026-11-26..2026-12-23 (nativpro)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "82d07f13-433e-47d9-93cb-878bc1a24ac6",
+    "slug": "/power-local-llm/stratosort-review",
+    "date": "2026-12-23T08:23:04.542Z",
+    "fields": [
+      {
+        "field": "de.metaDescription",
+        "old": "StratoSort Rezension: KI-Dateiorganizer für Mac, Windows, Linux mit lokalen llama.cpp-Modellen, offline nach Installation. Lizenz, Grenzen. Praxistest verlinkt.",
+        "new": "StratoSort Rezension: KI-Dateiorganizer für Mac, Windows, Linux mit lokalen llama.cpp-Modellen, offline nach Installation. Lizenz, Grenzen, Praxistest."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de StratoSort : organiseur de fichiers IA pour Mac, Windows, Linux, modèles llama.cpp locaux, hors ligne après installation. Limites. Test pratique lié.",
+        "new": "Test de StratoSort : organiseur de fichiers IA pour Mac, Windows, Linux, modèles llama.cpp locaux, hors ligne après installation. Limites. Test pratique."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de StratoSort: organizador de archivos con IA para Mac, Windows y Linux con modelos llama.cpp locales, sin conexión tras instalar. Prueba práctica enlazada.",
+        "new": "Reseña de StratoSort: organizador de archivos con IA para Mac, Windows y Linux, modelos llama.cpp locales, offline tras instalar. Prueba práctica enlazada."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do StratoSort: organizador de arquivos com IA para Mac, Windows e Linux, com modelos llama.cpp locais que funcionam offline. Teste prático vinculado.",
+        "new": "Análise do StratoSort: organizador de arquivos com IA para Mac, Windows e Linux, com modelos llama.cpp locais, offline. Teste prático vinculado."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة StratoSort: منظّم ملفات بالذكاء الاصطناعي لـ Mac وWindows وLinux بنماذج llama.cpp محلية دون اتصال بعد التثبيت. الرخصة والخصوصية. مع رابط الاختبار العملي.",
+        "new": "مراجعة StratoSort: منظّم ملفات بالذكاء الاصطناعي لـ Mac وWindows وLinux بنماذج llama.cpp محلية دون اتصال بعد التثبيت. الرخصة والخصوصية واختبار عملي."
+      }
+    ],
+    "reason": "Licence update 5.5/5.6 (small-business permission), leads attributed to maker, meta length trims DE/FR/ES/PT/AR",
+    "queries": [
+      "ai file organizer",
+      "local ai file organizer",
+      "file organization software",
+      "stratosort",
+      "straight sort review"
+    ],
+    "baseline": {
+      "position": 11.35,
+      "impressions": 265,
+      "clicks": 7,
+      "ctr": 0.026415094339622643,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "3c404b1c-21e6-4dfe-830d-235a58db0418",
+    "slug": "/fr/local-llms",
+    "date": "2026-12-23T08:17:35.568Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Meilleure IA locale et LLM par VRAM 2026: 12, 24, 48 Go",
+        "new": "LLM local et IA locale 2026 : meilleurs modèles par VRAM"
+      }
+    ],
+    "reason": "Hub refresh 12-23: title/meta aligned to FR queries (llm local 359 impr pos 8.2 CTR 0.28%)",
+    "queries": [
+      "llm local",
+      "meilleur llm local",
+      "llm en local"
+    ],
+    "baseline": {
+      "position": 5.25,
+      "impressions": 4821,
+      "clicks": 114,
+      "ctr": 0.023646546359676415,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a1289608-290d-44d7-a2ea-195a533cbf2e",
+    "slug": "/ja/local-llms",
+    "date": "2026-12-23T08:17:35.622Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026年VRAM別 最高ローカルAI・LLM：12GB、24GB、48GB完全ガイド",
+        "new": "ローカルLLM性能ランキング2026：VRAM別最強モデル"
+      }
+    ],
+    "reason": "Hub refresh 12-23: title/meta aligned to JA ranking queries",
+    "queries": [
+      "ローカルllm 性能ランキング",
+      "ローカルllm 最強",
+      "ローカルllm ランキング"
+    ],
+    "baseline": {
+      "position": 7.8,
+      "impressions": 5849,
+      "clicks": 210,
+      "ctr": 0.035903573260386394,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b058df25-99ca-4059-b6f1-115663e3e837",
+    "slug": "/zh/local-llms",
+    "date": "2026-12-23T08:17:35.673Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026VRAM等级最佳本地AI与LLM：12GB、24GB、48GB完整指南",
+        "new": "本地大模型推荐2026：按VRAM选择本地部署模型"
+      }
+    ],
+    "reason": "Hub refresh 12-23: title/meta aligned to ZH queries",
+    "queries": [
+      "本地模型",
+      "本地部署大模型推荐",
+      "本地大模型"
+    ],
+    "baseline": {
+      "position": 5.79,
+      "impressions": 3263,
+      "clicks": 55,
+      "ctr": 0.01685565430585351,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "823100e3-04c9-4d5c-810c-dadfe66d5b7d",
+    "slug": "/es/local-llms",
+    "date": "2026-12-23T08:17:35.725Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Mejores IA local y LLMs por VRAM 2026: 12GB, 24GB, 48GB",
+        "new": "Mejores modelos de IA local y LLMs 2026 por VRAM"
+      }
+    ],
+    "reason": "Hub refresh 12-23: title/meta aligned to ES queries",
+    "queries": [
+      "mejores modelos de ia local",
+      "mejores ia locales",
+      "modelos locales de ia"
+    ],
+    "baseline": {
+      "position": 5.96,
+      "impressions": 5675,
+      "clicks": 114,
+      "ctr": 0.02008810572687225,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "92d97216-d128-4e5e-976c-1f420d341cf4",
+    "slug": "/pt/local-llms",
+    "date": "2026-12-23T08:17:35.778Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Melhores IA local e LLMs por VRAM 2026: 12GB, 24GB, 48GB",
+        "new": "Melhor IA local 2026: os melhores LLMs por nível de VRAM"
+      }
+    ],
+    "reason": "Hub refresh 12-23: PT title grammar fix + query melhor ia local",
+    "queries": [
+      "melhor ia local",
+      "ia local"
+    ],
+    "baseline": {
+      "position": 6.77,
+      "impressions": 3680,
+      "clicks": 41,
+      "ctr": 0.011141304347826087,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "cb8a070f-b864-4eb2-80cd-ca8cf70f3800",
+    "slug": "/power-local-llm/animatediff-video-generation-guide",
+    "date": "2026-12-23T08:07:01.440Z",
+    "fields": [
+      {
+        "field": "metaDescription (en)",
+        "old": "AnimateDiff turns SD 1.5/SDXL checkpoints into video, free, no retraining. ComfyUI/A1111 setup, motion modules, VRAM needs, vs. Stable Video Diffusion.",
+        "new": "AnimateDiff turns SD 1.5/SDXL checkpoints into video, free. ComfyUI setup, SDXL beta module, VRAM needs, licenses and when each repo was last updated."
+      },
+      {
+        "field": "faq (en)",
+        "old": "10 questions",
+        "new": "15 questions incl. Can AnimateDiff make animations with SDXL (mm_sdxl_v10_beta.ckpt)?, Is AnimateDiff still maintained?, official website"
+      },
+      {
+        "field": "setup title (ko)",
+        "old": "AnimateDiff는 어떻게 설정하나요?",
+        "new": "AnimateDiff 사용법: 어떻게 설치하고 설정하나요?"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: maintenance dates, A1111 non-commercial license, output-control section, 4 new FAQs, meta budgets, stale warning in lead",
+    "queries": [
+      "mm_sdxl_v10_beta.ckpt",
+      "how to make animations with sdxl",
+      "animatediff video generation official website",
+      "animatediff sd 1.5",
+      "animatediff 사용법",
+      "animatediff 動画生成",
+      "stable diffusion 動画生成 ローカル"
+    ],
+    "baseline": {
+      "position": 8.94,
+      "impressions": 4028,
+      "clicks": 36,
+      "ctr": 0.00893743793445879,
+      "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
   },

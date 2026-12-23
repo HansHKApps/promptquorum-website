@@ -1,8 +1,8 @@
 // StratoSort Review: desktop AI file organizer with local llama.cpp models, semantic search and document chat
 // Slug: stratosort-review
 // Companion to: ai-file-sorter-review, hyperlink-nexa-review, anythingllm-review
-// Facts verified 2026-11-10 against stratosort.com (home, privacy, docs, config, network transparency) and GitHub iLevyTate/StratoSortStack (API, LICENSE, Releases v5.1.2 of 2026-11-01).
-// One first-hand session (hands-on test, 2026-11-17); not a full evaluation. Stale-project warning is OFF (last push 2026-11-10).
+// Facts read 2026-12-23 against stratosort.com (home, privacy, docs, network transparency) and GitHub iLevyTate/StratoSortStack (API, LICENSE, SMALL-BUSINESS.md, COMMERCIAL.md, Releases v5.6.0 of 2026-12-23).
+// One first-hand session (hands-on test, 2026-11-17); not a full evaluation. Stale-project warning is OFF (last push 2026-12-23).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -12,13 +12,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-10',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-10',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/stratosort-review-hero-en.webp',
     title: 'StratoSort Review: Local AI File Organizer for Mac, Windows and Linux',
     seoTitle: 'StratoSort Review: Local AI File Organizer for Desktop',
-    intro: "StratoSort is a desktop app that sorts files by what is inside them and doubles as a private search, chat and knowledge-graph tool over your documents, using language models that run on your own computer through llama.cpp. Per its documentation, it moves files only after you approve. This review covers what the maker's website, documentation and GitHub repository say, where the local path ends, how the licence limits commercial use, and how StratoSort compares with similar tools in the directory.",
+    intro: "StratoSort is a desktop app that sorts files by what is inside them and doubles as a private search, chat and knowledge-graph tool over your documents, using language models that run on your own computer through llama.cpp. Per its documentation, it moves files only after you approve. This review covers what the maker's website, documentation and GitHub repository say, where the local path ends, what the licence allows for personal, small-business and larger-company use, and how StratoSort compares with similar tools in the directory.",
     metaDescription: 'StratoSort review: AI file organizer for Mac, Windows and Linux using local llama.cpp models, offline after install. Licence, limits. Hands-on test linked.',
     twitterDescription: 'StratoSort review: local AI that renames, sorts and searches your files on Mac, Windows and Linux. Free for personal use. Privacy, licence, limits and alternatives.',
     audience: 'People with cluttered document, scan, image and audio folders who want AI-suggested names and folders without uploading files to a cloud service — covers install, models, privacy, licence, limits and alternatives.',
@@ -41,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: "**StratoSort is a desktop AI file organizer for Mac, Windows and Linux whose language models run on your own computer through llama.cpp and, per its documentation, work without internet once installed.** It is free for personal and other noncommercial use under the PolyForm Noncommercial licence; commercial use needs a paid licence. The newest release is version 5.1.2 from 1 November 2026. This review rests on the maker's website, documentation and GitHub repository; the one first-hand session is in the linked hands-on test.",
+    leadAnswerBlock: "**StratoSort is a desktop app for Mac, Windows and Linux that sorts and searches files with language models which, per its documentation, run on your computer; per the maker, it is free for personal use and qualifying small businesses, while larger organizations need a paid licence.**",
     quickAnswerTop: {
       en: {
         question: 'Is StratoSort a local AI file organizer?',
@@ -49,10 +49,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'It reads documents, spreadsheets, images, scans, audio and video, suggests names and folders; per the website, every move can be reviewed and undone.',
           'The first launch downloads models of about 7 GB (Base profile) or about 10 GB (Better Quality profile) unless you skip them.',
-          'Installers exist for Windows, macOS and Linux; 8 GB of RAM is the stated minimum.',
+          'Installers exist for Windows, macOS and Linux; 8 GB of RAM is the stated minimum. Per the maker, use is free for personal use and for a company with fewer than 10 people and under USD 1,000,000 revenue in its prior tax year, affiliates counted; check the licence files (not legal advice).',
           'A check for new releases on GitHub is on by default and can be switched off in Settings.',
         ],
-        updatedDate: '2026-11-10',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -62,6 +62,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'What StratoSort Is', anchor: 'what-is-stratosort' },
       { label: 'How to Get Started', anchor: 'how-to-get-started' },
       { label: 'Features', anchor: 'features' },
+      { label: 'Naming and a Safe First Run', anchor: 'naming-first-run' },
       { label: 'Models and Hardware', anchor: 'models-hardware' },
       { label: 'Privacy, License and Cost', anchor: 'privacy' },
       { label: 'From the Maker', anchor: 'from-the-maker' },
@@ -92,7 +93,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Local claim: the models run on the device; model downloads, update checks and any cloud provider you add use the internet.',
           'Maker: Kennedy Applied Sciences, Inc., with the code public on GitHub under iLevyTate.',
-          'Maintenance: version 5.1.2, the version this review covers, was released on 1 November 2026; the latest release, 5.4.1 (19 November 2026), and the repository (21 November 2026) have been updated since, so the project is actively developed.',
+          'Licence, per the maker: free for personal and other noncommercial use and, under its small business permission, for a company with fewer than 10 people and under USD 1,000,000 in revenue in its prior tax year, affiliates counted, for its own internal work; other organizations need a paid licence by quote. Check the licence files; this is not legal advice.',
+          'Maintenance: version 5.6.0 is the newest release, dated 23 December 2026 on its GitHub release page, and the latest push to the repository is from the same day (read on 23 December 2026), which points to active development.',
           'Knowledge OS: the maker says the search, chat and graph side is about half of what the app does and is a built-in RAG system (Cmd+K); search matches exact terms such as invoice numbers as well as meaning.',
           'Gaps: one first-hand session so far (see the hands-on test), a young public project, and models that need a large first download.',
         ],
@@ -107,7 +109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Platform: 'Windows',
-            'Get It': '[Download for Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — .exe installer for x64 or arm64, or a .zip',
+            'Get It': '[Download for Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — .exe installer (x64, arm64) or .zip',
           },
           {
             Platform: 'Mac',
@@ -131,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Platform: 'Air-gapped install',
-            'Get It': '[Install Guide: offline and air-gapped install](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — for machines that never go online',
+            'Get It': '[Install Guide: air-gapped install](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — for offline machines',
           },
           {
             Platform: 'Privacy policy',
@@ -139,10 +141,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Platform: 'Source code',
-            'Get It': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm Noncommercial 1.0.0',
+            'Get It': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm NC 1.0.0',
           },
         ],
-        note: 'The installer files are large (the Linux .deb is about 534 MB), and each release lists SHA-256 checksum files. The maker says Windows installers are signed by Kennedy Applied Sciences, Inc., and that Mac builds have been notarized since version 4.0.0.',
+        note: 'The installer files are large (the Linux amd64 .deb of version 5.6.0 is about 590 MB), and each release lists SHA-256 checksum files. Per the README, Windows installers are Authenticode-signed and macOS builds are signed and notarized by Kennedy Applied Sciences, Inc. PromptQuorum did not check the signatures.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -150,12 +152,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Attribute', 'StratoSort'],
         rows: [
           { Attribute: 'Platform', StratoSort: 'Windows, macOS and Linux desktop' },
-          { Attribute: 'Price', StratoSort: 'Free for noncommercial use; paid for commercial' },
+          { Attribute: 'Price', StratoSort: 'Per maker: free for personal use, qualifying small firms' },
           { Attribute: 'License', StratoSort: 'Source-available, PolyForm Noncommercial 1.0.0' },
           { Attribute: 'Runs', StratoSort: 'On your computer with llama.cpp; cloud only with your key' },
           { Attribute: 'Memory', StratoSort: '8 GB RAM minimum; GPU optional' },
           { Attribute: 'Input types', StratoSort: 'Documents, spreadsheets, images, scans, audio, video' },
-          { Attribute: 'Undo', StratoSort: 'Per the maker: every suggested move can be reviewed and undone' },
+          { Attribute: 'Undo', StratoSort: 'Per the maker: moves can be reviewed and undone' },
+          { Attribute: 'Latest release', StratoSort: '5.6.0, dated 23 December 2026' },
           { Attribute: 'Maker', StratoSort: 'Kennedy Applied Sciences, Inc.' },
         ],
         note: 'A missing statement on the maker\'s site means unknown, not unsupported.',
@@ -166,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSort is a file organizer that reads content, not just file names.** It looks inside documents, spreadsheets, images, scans, audio and video, suggests a name and a folder, and moves files into "Smart Folders" that you describe in plain language.',
           'The repository is named StratoSortStack and describes itself as the successor of the original StratoSort; the website and this review use the name StratoSort. Beyond sorting, the app has a search, chat and graph side that the maker calls Knowledge OS and describes as about half of what it does, plus an opt-in local MCP server.',
-          'This review draws on the website, documentation, privacy policy and GitHub repository. PromptQuorum also ran one first-hand session on a 24 GB M4 Pro Mac (see Related Reading): a dry run, a per-file review and a file move worked, but matching was mixed. It was a first session, not a full evaluation, so naming and sorting accuracy and speed are still not rated here.',
+          'This review draws on the website, documentation, privacy policy and GitHub repository, read on 23 December 2026 (version 5.6.0). PromptQuorum also ran one first-hand session on a 24 GB M4 Pro Mac (see Related Reading): a dry run, a per-file review and a file move worked, but matching was mixed. It was a first session, not a full evaluation, so naming and sorting accuracy and speed are still not rated here.',
         ],
       },
       howToGetStarted: {
@@ -206,8 +209,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Review and undo.** Suggested moves wait for your approval and can be reversed.',
           '**Built-in search and chat (a local RAG system).** Per the maker, StratoSort indexes extracted file content locally, retrieves the relevant material for a question and gives it to the model, which answers from your documents and cites the source files. Press Cmd+K on the Mac or click Knowledge OS to open it. Search combines vector similarity with keyword search, so exact terms such as invoice numbers match as well as meaning. No other app or MCP is needed for this.',
           '**Audio and video.** Speech is transcribed with Whisper, and transcripts are indexed alongside your documents.',
+          '**File types.** The README lists over 100 supported file types. Legacy .xls and .ppt files and .psd files are organized by filename and date only, and .rar, .7z and .bz2 archives by name only.',
+          '**Smart Folder import and export.** Version 5.6.0 can import Smart Folder setups from a CSV or JSON file and export them, with a preview that flags conflicts before anything is added, per its release notes.',
           '**Knowledge graph.** Three views: Relate (clusters and similarity links), Atlas (a map of the vector embeddings where you can lasso files to move, tag or turn into a Smart Folder) and Timeline.',
           '**MCP server.** An opt-in local server, read-only and bound to 127.0.0.1, lets tools such as Claude Desktop, Cursor and Zed query your files; per the maker, connected clients get summaries and citations, never the raw files.',
+        ],
+      },
+      namingFirstRun: {
+        id: 'naming-first-run',
+        title: 'Naming Conventions and a Safe First Run',
+        content: [
+          '**You choose how renamed files look, and the app can try five files before a large batch.** The points below come from the User Guide, read on 23 December 2026; PromptQuorum did not test them.',
+        ],
+        items: [
+          '**Naming convention.** One default applies to suggested names, the folder watchers and re-analysis: subject-date, date-subject, project-subject-date, category-subject or keep-original, with a date format such as YYYY-MM-DD, a letter case and a separator.',
+          '**Five-file trial.** When you add 20 or more files and your Smart Folders have not been tried since they last changed, the app asks whether to analyze 5 files first; the sample takes files of each type in the batch and nothing is moved.',
+          '**Starter setup.** The User Guide suggests the Base model profile, Auto-organize on, a confidence setting of about 75 to 85 percent, the subject-date convention, YYYY-MM-DD dates and plain separators, then a small batch before scaling up.',
+          '**Undo.** The guide points to Undo and Redo in the Organize and Complete screens if a result looks wrong.',
         ],
       },
       modelsHardware: {
@@ -216,6 +234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSort ships two model profiles, both as GGUF files.** The Base profile uses Llama-3.2-3B-Instruct for text, llava-v1.6-mistral-7b for vision and all-MiniLM-L6-v2 for embeddings, about 7 GB in total. The Better Quality profile swaps in Qwen2.5-7B-Instruct and nomic-embed-text-v1.5, about 10 GB in total.',
           'The documentation states 8 GB of RAM as the minimum and suggests 16 GB of RAM and an 8 GB GPU for Better Quality. A GPU is optional: the app can use NVIDIA CUDA, Apple Metal or Vulkan and falls back to the CPU. The Whisper speech model (about 150 MB) is downloaded only when you install it. No speed or accuracy figures were reproduced here.',
+          '**Language support differs between the bundled models.** The Meta model card lists English, German, French, Italian, Portuguese, Hindi, Spanish and Thai as officially supported languages for Llama 3.2, the Base text model, and adds that the model was trained on a broader set of languages. The Qwen2.5-7B-Instruct model card, for Better Quality, names Japanese and Korean among more than 29 languages. The all-MiniLM-L6-v2 embedding model card lists English, and the architecture document says OCR uses bundled English data only. PromptQuorum did not test Japanese or Korean documents or scans, so try a small sample first if your files are in another language.',
         ],
       },
       privacy: {
@@ -223,8 +242,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy, License and Cost',
         content: [
           '**The privacy policy says the app runs on your machine and that document content, file paths, embeddings and search queries do not leave it in the standard configuration.** It also says the app includes no analytics, telemetry, crash reporters or feature-flag services that phone home, and the website has no account or sync service.',
-          'The network documentation lists the connections the app can make: model downloads from huggingface.co, a check for new releases on GitHub, and a one-off download of the speech model. The maker says the vision runtime and OCR language data ship with the installers and are downloaded only as a fallback if a bundled file is missing, so in normal use the speech model is the only one-off download of those extras, and only when you choose to install it. The release check is on by default in installed builds and can be switched off in Settings. Cloud AI stays off unless you add your own Anthropic or OpenAI-compatible key, and then the text you send goes to that provider under its own terms. The code is public and PromptQuorum did not examine network traffic, so these statements are the maker\'s own.',
-          'The licence is PolyForm Noncommercial 1.0.0, which is source-available rather than open source. Personal and other noncommercial use is free with every feature; commercial use needs a paid per-seat licence from Kennedy Applied Sciences, Inc., quoted by email with no published price.',
+          'The network documentation lists the connections the app can make: model downloads from huggingface.co, a check for new releases on GitHub, and a one-off download of the speech model. The maker says the vision runtime and OCR language data ship with the installers and are downloaded only as a fallback if a bundled file is missing, so in normal use the speech model is the only one-off download of those extras, and only when you choose to install it. The release check is on by default in installed builds and can be switched off in Settings. Cloud AI stays off unless you add your own Anthropic or OpenAI-compatible key; then document text, transcripts and chat passages can go to that provider under its own terms, and sending images and video frames is a separate switch that is off by default. The README mentions a monthly spend cap for cloud AI. The code is public and PromptQuorum did not examine network traffic, so these statements are the maker\'s own.',
+          'The licence is PolyForm Noncommercial 1.0.0, which is source-available rather than open source. Personal and other noncommercial use is free with every feature. The repository also carries a small business permission: a company with fewer than 10 people and under $1,000,000 in revenue in its prior tax year, counted together with its affiliates, may use StratoSort for its own internal work at no cost. The licence text treats six kinds of organization as noncommercial whatever their size (charitable, educational, public research, public safety or health, environmental protection and government), which the maker says it reads narrowly. Other organizations need a paid organization licence from Kennedy Applied Sciences, Inc., quoted per seat by email, paid once and including 12 months of updates, with no published price. An optional supporter licence for small businesses costs $99 per seat, paid once, for a signed key and an invoice. Prices are in US dollars before tax. These terms come from the repository files LICENSE, SMALL-BUSINESS.md and docs/COMMERCIAL.md, read on 23 December 2026; the agreement signed at purchase governs a licence, and this is not legal advice.',
         ],
       },
       fromTheMaker: {
@@ -248,9 +267,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limitation / caveat': 'The first download is about 7 GB or more; PromptQuorum did not inspect network traffic.',
           },
           {
-            Benefit: 'Free for personal use',
-            'What it means in real use': 'Every feature is included at no cost for noncommercial use.',
-            'Limitation / caveat': 'Commercial use needs a paid licence with no published price.',
+            Benefit: 'Free for personal use and small businesses',
+            'What it means in real use': 'Per the maker, every feature is included at no cost for noncommercial use and for qualifying businesses under 10 people and USD 1,000,000 revenue (not legal advice).',
+            'Limitation / caveat': 'Per the maker, larger organizations need a paid licence; no published price.',
           },
           {
             Benefit: 'Reads file content',
@@ -269,8 +288,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Benefit: 'Active development',
-            'What it means in real use': 'Version 5.1.2 shipped on 1 November 2026.',
-            'Limitation / caveat': 'The first public release is recent, so long-term track record is short.',
+            'What it means in real use': 'Version 5.6.0 shipped on 23 December 2026.',
+            'Limitation / caveat': 'The public track record is short: the changelog dates version 1.1.0 to 23 January 2026.',
           },
         ],
       },
@@ -286,7 +305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: 'StratoSort',
             Platforms: 'Windows, Mac, Linux',
-            'Price and license': 'Free noncommercial, PolyForm NC',
+            'Price and license': 'Per maker: free if eligible (see licence); PolyForm NC',
             Role: 'File sorting, search and chat',
             'Key difference': 'Sorts by content; local llama.cpp; review and undo',
           },
@@ -319,7 +338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Who Should Use StratoSort',
         items: [
           '**People with messy folders.** Downloads, scans and screenshots get names and folders you can review.',
-          '**Privacy-minded home users.** The models run on the computer, per the documentation, and the use is free.',
+          '**Privacy-minded home users and small businesses.** The models run on the computer, per the documentation, and, per the maker, use is free for personal use and for a business under 10 people and USD 1,000,000 revenue only if it meets the licence conditions (not legal advice).',
           '**Linux users.** Installers exist for Linux as well as Windows and Mac.',
           '**People who want search too.** Semantic search and document chat sit in the same app.',
         ],
@@ -328,7 +347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Who Should Not Use StratoSort',
         items: [
-          '**Businesses without a licence.** Commercial use needs a paid licence under PolyForm Noncommercial.',
+          '**Larger organizations without a licence.** Per the maker, organizations with 10 or more people or USD 1,000,000 or more in prior-year revenue need a paid licence for their own work, unless the licence text treats them as noncommercial; not legal advice.',
           '**Anyone who needs open-source code.** The licence is source-available, not OSI open source.',
           '**Computers with under 8 GB of RAM.** That is the stated minimum.',
         ],
@@ -343,7 +362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I use it at work?',
-            a: 'Only with a commercial licence. The PolyForm Noncommercial licence covers personal and other noncommercial use; the maker quotes commercial per-seat licences by email.',
+            a: 'It depends on the organization. Per the maker, use is free for personal and other noncommercial use, and for a company with fewer than 10 people and under $1,000,000 in revenue in its prior tax year, affiliates included. Other organizations need a paid organization licence, quoted per seat by email. Check the LICENSE, SMALL-BUSINESS.md and docs/COMMERCIAL.md files in the repository before using it for work; this is not legal advice.',
           },
           {
             q: 'Can I use a cloud model instead?',
@@ -358,6 +377,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'The website says every suggested move can be reviewed and undone. PromptQuorum did not test the undo, so keep a backup of important folders.',
           },
           {
+            q: 'Which file types can StratoSort read?',
+            a: 'The README lists over 100 file types across documents, text and code, images, audio, video, archives and 3D or design files. Per the README, legacy .xls and .ppt files and .psd files are organized by filename and date only, and .rar, .7z and .bz2 archives by name only; saving old Office files as .xlsx or .pptx lets the app read their contents. PromptQuorum did not test file-type coverage.',
+          },
+          {
+            q: 'How can I try StratoSort safely?',
+            a: 'The User Guide suggests starting with a small batch and reviewing the results before scaling up; when you add 20 or more files, the app offers to analyze 5 first and moves nothing. Work on a copy of one folder and keep a backup of important folders, because PromptQuorum did not test the undo.',
+          },
+          {
+            q: 'Does StratoSort work with documents in other languages?',
+            a: 'Not verified for every language. The Meta model card lists English, German, French, Italian, Portuguese, Hindi, Spanish and Thai as officially supported for Llama 3.2 (Base text model; the card adds that it was trained on a broader set of languages), the Qwen2.5-7B-Instruct model card (Better Quality) names Japanese and Korean among more than 29 languages, and the architecture document says OCR uses bundled English data only. PromptQuorum did not test Japanese or Korean files, so try a small sample first.',
+          },
+          {
+            q: 'How is StratoSort different from rule-based tools such as Hazel or File Juggler?',
+            a: 'Per their websites, Hazel (Mac) organizes files "according to the rules you create", and File Juggler (Windows) runs file automation rules, including rules that read file contents. Per its documentation, StratoSort has you describe each destination folder in plain language and proposes names and folders for you to approve. PromptQuorum did not compare the results.',
+          },
+          {
             q: 'Who makes StratoSort?',
             a: 'Kennedy Applied Sciences, Inc. publishes it, and the code sits in the GitHub account iLevyTate.',
           },
@@ -367,8 +402,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          'StratoSort is a good fit if you want AI to suggest names and folders for a messy pile of documents, scans and images on a Mac, Windows or Linux computer, with models that, per the documentation, run on the machine and ask for your approval first. It is free for personal use and shipped a release this month.',
-          'The caveats are the licence, the large first download, a project that went public recently and claims PromptQuorum could not check. Try it on a copy of one folder before pointing it at your archive.',
+          'StratoSort is a good fit if you want AI to suggest names and folders for a messy pile of documents, scans and images on a Mac, Windows or Linux computer, with models that, per the documentation, run on the machine and ask for your approval first. Per the maker, it is free for personal use and for small businesses that meet its licence conditions (not legal advice), and shipped version 5.6.0 on 23 December 2026.',
+          'The caveats are the licence for larger organizations, the large first download, a short public track record and claims PromptQuorum could not check. Try it on a copy of one folder before pointing it at your archive.',
         ],
       },
       sources: {
@@ -379,7 +414,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Documentation](https://stratosort.com/docs/) — configuration, model profiles and network transparency.',
           '[Privacy policy](https://stratosort.com/privacy.html) — data handling.',
           '[GitHub repository](https://github.com/iLevyTate/StratoSortStack) — README, licence and source code.',
-          '[GitHub Releases](https://github.com/iLevyTate/StratoSortStack/releases) — installer assets and release date of version 5.1.2.',
+          '[GitHub Releases](https://github.com/iLevyTate/StratoSortStack/releases) — installer assets, release notes and release date of version 5.6.0.',
+          '[Commercial licensing](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/COMMERCIAL.md) — who pays, organization and supporter licences.',
+          '[Small business permission](https://github.com/iLevyTate/StratoSortStack/blob/main/SMALL-BUSINESS.md) — free use for businesses under 10 people and $1,000,000 revenue.',
+          '[Network Transparency](https://stratosort.com/docs/NETWORK_TRANSPARENCY.html) — every connection the app can make.',
+          '[User Guide](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/USER_GUIDE.md) — naming conventions, five-file trial and starter setup.',
+          '[Architecture document](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/ARCHITECTURE.md) — document extractors and OCR data.',
+          '[Llama 3.2 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — officially supported languages.',
+          '[Qwen2.5-7B-Instruct model card](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) — multilingual support.',
+          '[all-MiniLM-L6-v2 model card](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) — embedding model language.',
+          '[Hazel](https://www.noodlesoft.com/) and [File Juggler](https://www.filejuggler.com/) — rule-based file automation on Mac and Windows.',
           '[Install Guide](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — installers and the offline and air-gapped install.',
         ],
       },
@@ -400,14 +444,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-10',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-10',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/stratosort-review-hero-de.webp',
     title: 'StratoSort Rezension: Lokaler KI-Dateiorganizer für Mac, Windows und Linux',
     seoTitle: 'StratoSort Rezension: Lokaler KI-Dateiorganizer-App',
-    intro: 'StratoSort ist eine Desktop-App, die Dateien nach ihrem Inhalt sortiert und zugleich als private Such-, Chat- und Wissensgraph-Anwendung für Ihre Dokumente dient. Dafür nutzt sie Sprachmodelle, die über llama.cpp auf Ihrem eigenen Computer laufen. Laut Dokumentation verschiebt sie Dateien erst nach Ihrer Freigabe. Diese Rezension fasst zusammen, was Website, Dokumentation und GitHub-Repository des Herstellers sagen, wo der lokale Weg endet, wie die Lizenz die kommerzielle Nutzung einschränkt und wie StratoSort im Vergleich zu ähnlichen Werkzeugen im Verzeichnis abschneidet.',
-    metaDescription: 'StratoSort Rezension: KI-Dateiorganizer für Mac, Windows, Linux mit lokalen llama.cpp-Modellen, offline nach Installation. Lizenz, Grenzen. Praxistest verlinkt.',
+    intro: 'StratoSort ist eine Desktop-App, die Dateien nach ihrem Inhalt sortiert und zugleich als private Such-, Chat- und Wissensgraph-Anwendung für Ihre Dokumente dient. Dafür nutzt sie Sprachmodelle, die über llama.cpp auf Ihrem eigenen Computer laufen. Laut Dokumentation verschiebt sie Dateien erst nach Ihrer Freigabe. Diese Rezension fasst zusammen, was Website, Dokumentation und GitHub-Repository des Herstellers sagen, wo der lokale Weg endet, was die Lizenz für private Nutzer, kleine Unternehmen und größere Organisationen erlaubt und wie StratoSort im Vergleich zu ähnlichen Werkzeugen im Verzeichnis abschneidet.',
+    metaDescription: 'StratoSort Rezension: KI-Dateiorganizer für Mac, Windows, Linux mit lokalen llama.cpp-Modellen, offline nach Installation. Lizenz, Grenzen, Praxistest.',
     twitterDescription: 'StratoSort Rezension: lokale KI, die Ihre Dateien auf Mac, Windows und Linux umbenennt, sortiert und durchsucht. Kostenlos für private Nutzung. Datenschutz, Lizenz, Grenzen und Alternativen.',
     audience: 'Menschen mit unaufgeräumten Ordnern voller Dokumente, Scans, Bilder und Audiodateien, die sich von KI Namen und Ordner vorschlagen lassen möchten, ohne Dateien an einen Cloud-Dienst hochzuladen — behandelt Installation, Modelle, Datenschutz, Lizenz, Grenzen und Alternativen.',
     readTime: '8 Min. Lesezeit',
@@ -429,7 +473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**StratoSort ist ein KI-Dateiorganizer für Mac, Windows und Linux, dessen Sprachmodelle über llama.cpp auf Ihrem eigenen Computer laufen und laut Dokumentation nach der Installation ohne Internet funktionieren.** Die App ist für private und andere nichtkommerzielle Nutzung unter der PolyForm-Noncommercial-Lizenz kostenlos; für kommerzielle Nutzung ist eine kostenpflichtige Lizenz nötig. Die neueste Version ist 5.1.2 vom 1. November 2026. Diese Rezension stützt sich auf Website, Dokumentation und GitHub-Repository des Herstellers; die einzige Sitzung aus erster Hand steht im verlinkten Praxistest.',
+    leadAnswerBlock: '**StratoSort ist eine Desktop-App für Mac, Windows und Linux, die Dateien mit Sprachmodellen sortiert und durchsucht, die laut Dokumentation auf Ihrem eigenen Computer laufen; laut Hersteller ist sie für private Nutzung und für Unternehmen, die seine Bedingungen erfüllen, kostenlos, größere Organisationen brauchen eine kostenpflichtige Lizenz.**',
     quickAnswerTop: {
       de: {
         question: 'Ist StratoSort ein lokaler KI-Dateiorganizer?',
@@ -437,10 +481,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Die App liest Dokumente, Tabellen, Bilder, Scans, Audio und Video, schlägt Namen und Ordner vor; laut Website lässt sich jede Verschiebung prüfen und rückgängig machen.',
           'Beim ersten Start werden Modelle von etwa 7 GB (Profil Base) oder etwa 10 GB (Profil Better Quality) heruntergeladen, sofern Sie das nicht überspringen.',
-          'Es gibt Installationsprogramme für Windows, macOS und Linux; 8 GB RAM sind das angegebene Minimum.',
+          'Es gibt Installationsprogramme für Windows, macOS und Linux; 8 GB RAM sind das angegebene Minimum. Laut Hersteller ist die Nutzung für private Zwecke kostenlos, ebenso für ein Unternehmen mit weniger als 10 Personen und unter 1.000.000 US-Dollar Umsatz im vorangegangenen Steuerjahr, verbundene Unternehmen eingerechnet; Lizenzdateien prüfen (keine Rechtsberatung).',
           'Die Prüfung auf neue Versionen bei GitHub ist standardmäßig aktiv und lässt sich in den Einstellungen ausschalten.',
         ],
-        updatedDate: '2026-11-10',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -450,6 +494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Was StratoSort ist', anchor: 'what-is-stratosort' },
       { label: 'Erste Schritte', anchor: 'how-to-get-started' },
       { label: 'Funktionen', anchor: 'features' },
+      { label: 'Namensgebung und sicherer Start', anchor: 'naming-first-run' },
       { label: 'Modelle und Hardware', anchor: 'models-hardware' },
       { label: 'Datenschutz, Lizenz und Kosten', anchor: 'privacy' },
       { label: 'Vom Hersteller', anchor: 'from-the-maker' },
@@ -480,7 +525,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Lokale Aussage: Die Modelle laufen auf dem Gerät; Modell-Downloads, Prüfungen auf neue Versionen und jeder von Ihnen hinzugefügte Cloud-Anbieter nutzen das Internet.',
           'Hersteller: Kennedy Applied Sciences, Inc., mit öffentlichem Code auf GitHub unter iLevyTate.',
-          'Pflege: Version 5.1.2, auf die sich diese Rezension bezieht, erschien am 1. November 2026; seitdem wurden die neueste Version 5.4.1 (19. November 2026) und das Repository (21. November 2026) aktualisiert, das Projekt wird also aktiv entwickelt.',
+          'Lizenz, laut Hersteller: kostenlos für private und andere nichtkommerzielle Nutzung und, nach seiner Erlaubnis für kleine Unternehmen, für ein Unternehmen mit weniger als 10 Personen und unter 1.000.000 US-Dollar Umsatz im vorangegangenen Steuerjahr, verbundene Unternehmen eingerechnet, für die eigene interne Arbeit; andere Organisationen brauchen eine kostenpflichtige Lizenz auf Anfrage. Lizenzdateien prüfen; keine Rechtsberatung.',
+          'Pflege: Version 5.6.0 ist die neueste Version und laut ihrer GitHub-Release-Seite auf den 23. Dezember 2026 datiert; das Repository wurde am selben Tag aktualisiert (gelesen am 23. Dezember 2026), was auf aktive Entwicklung hindeutet.',
           'Knowledge OS: Laut Hersteller macht die Seite aus Suche, Chat und Graph etwa die Hälfte dessen aus, was die App leistet, und ist ein eingebautes RAG-System (Cmd+K); die Suche findet sowohl exakte Begriffe wie Rechnungsnummern als auch inhaltlich passende Treffer.',
           'Lücken: bisher nur eine Sitzung aus erster Hand (siehe Praxistest), ein junges öffentliches Projekt und Modelle, die einen großen ersten Download erfordern.',
         ],
@@ -495,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Plattform: 'Windows',
-            Bezugsquelle: '[Download für Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — .exe-Installer für x64 oder arm64 oder eine .zip-Datei',
+            Bezugsquelle: '[Download für Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — .exe (x64, arm64) oder .zip',
           },
           {
             Plattform: 'Mac',
@@ -519,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plattform: 'Air-gapped-Installation',
-            Bezugsquelle: '[Installationsanleitung: Offline- und Air-gapped-Installation](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — für Rechner, die nie online gehen',
+            Bezugsquelle: '[Installationsanleitung: Air-gapped](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — Offline-Rechner',
           },
           {
             Plattform: 'Datenschutzerklärung',
@@ -527,10 +573,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plattform: 'Quellcode',
-            Bezugsquelle: '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm Noncommercial 1.0.0',
+            Bezugsquelle: '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm NC 1.0.0',
           },
         ],
-        note: 'Die Installationsdateien sind groß (das Linux-.deb hat etwa 534 MB), und jede Version listet SHA-256-Prüfsummendateien auf. Laut Hersteller sind die Windows-Installationsprogramme von Kennedy Applied Sciences, Inc. signiert, und Mac-Builds werden seit Version 4.0.0 notarisiert.',
+        note: 'Die Installationsdateien sind groß (das Linux-amd64-.deb von Version 5.6.0 hat etwa 590 MB), und jede Version listet SHA-256-Prüfsummendateien auf. Laut README sind Windows-Installationsprogramme per Authenticode signiert, und macOS-Builds werden von Kennedy Applied Sciences, Inc. signiert und notarisiert. PromptQuorum hat die Signaturen nicht geprüft.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -538,12 +584,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Merkmal', 'StratoSort'],
         rows: [
           { Merkmal: 'Plattform', StratoSort: 'Desktop für Windows, macOS und Linux' },
-          { Merkmal: 'Preis', StratoSort: 'Kostenlos für nichtkommerzielle Nutzung; kommerziell kostenpflichtig' },
+          { Merkmal: 'Preis', StratoSort: 'Laut Hersteller: privat und passende Kleinfirmen frei' },
           { Merkmal: 'Lizenz', StratoSort: 'Source-available, PolyForm Noncommercial 1.0.0' },
-          { Merkmal: 'Ausführung', StratoSort: 'Auf Ihrem Computer mit llama.cpp; Cloud nur mit Ihrem Schlüssel' },
+          { Merkmal: 'Ausführung', StratoSort: 'Auf Ihrem Computer mit llama.cpp; Cloud nur mit Schlüssel' },
           { Merkmal: 'Speicher', StratoSort: 'Mindestens 8 GB RAM; GPU optional' },
           { Merkmal: 'Eingabetypen', StratoSort: 'Dokumente, Tabellen, Bilder, Scans, Audio, Video' },
-          { Merkmal: 'Rückgängig', StratoSort: 'Laut Hersteller lässt sich jede vorgeschlagene Verschiebung prüfen und rückgängig machen' },
+          { Merkmal: 'Rückgängig', StratoSort: 'Laut Hersteller prüf- und rückgängig machbar' },
+          { Merkmal: 'Neueste Version', StratoSort: '5.6.0, datiert 23. Dezember 2026' },
           { Merkmal: 'Hersteller', StratoSort: 'Kennedy Applied Sciences, Inc.' },
         ],
         note: 'Eine fehlende Angabe auf der Website des Herstellers bedeutet unbekannt, nicht nicht unterstützt.',
@@ -554,7 +601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSort ist ein Dateiorganizer, der Inhalte liest, nicht nur Dateinamen.** Die App schaut in Dokumente, Tabellen, Bilder, Scans, Audio und Video, schlägt einen Namen und einen Ordner vor und verschiebt Dateien in „Smart Folders“, die Sie in einfacher Sprache beschreiben.',
           'Das Repository heißt StratoSortStack und bezeichnet sich als Nachfolger des ursprünglichen StratoSort; Website und diese Rezension verwenden den Namen StratoSort. Über das Sortieren hinaus hat die App eine Seite für Suche, Chat und Graph, die der Hersteller Knowledge OS nennt und als etwa die Hälfte dessen beschreibt, was sie leistet, sowie einen optionalen lokalen MCP-Server.',
-          'Diese Rezension stützt sich auf Website, Dokumentation, Datenschutzerklärung und GitHub-Repository. PromptQuorum hat außerdem eine Sitzung aus erster Hand auf einem M4-Pro-Mac mit 24 GB durchgeführt (siehe Weiterführende Artikel): Probelauf, Prüfung pro Datei und eine Verschiebung funktionierten, die Zuordnung war aber gemischt. Das war eine erste Sitzung, keine vollständige Bewertung; wie gut die App Dateien benennt und sortiert und wie schnell sie läuft, wird hier daher weiterhin nicht bewertet.',
+          'Diese Rezension stützt sich auf Website, Dokumentation, Datenschutzerklärung und GitHub-Repository, gelesen am 23. Dezember 2026 (Version 5.6.0). PromptQuorum hat außerdem eine Sitzung aus erster Hand auf einem M4-Pro-Mac mit 24 GB durchgeführt (siehe Weiterführende Artikel): Probelauf, Prüfung pro Datei und eine Verschiebung funktionierten, die Zuordnung war aber gemischt. Das war eine erste Sitzung, keine vollständige Bewertung; wie gut die App Dateien benennt und sortiert und wie schnell sie läuft, wird hier daher weiterhin nicht bewertet.',
         ],
       },
       howToGetStarted: {
@@ -595,7 +642,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Eingebaute Suche und eingebauter Chat (ein lokales RAG-System).** Laut Hersteller indexiert StratoSort den extrahierten Dateiinhalt lokal, ruft zu einer Frage das passende Material ab und gibt es an das Modell weiter, das aus Ihren Dokumenten antwortet und die Quelldateien nennt. Auf dem Mac öffnen Sie es mit Cmd+K oder per Klick auf Knowledge OS. Die Suche kombiniert Vektorähnlichkeit mit Stichwortsuche, sodass exakte Begriffe wie Rechnungsnummern ebenso gefunden werden wie inhaltlich passende Treffer. Dafür ist keine weitere App und kein MCP nötig.',
           '**Audio und Video.** Sprache wird mit Whisper transkribiert, und die Transkripte werden zusammen mit Ihren Dokumenten indexiert.',
           '**Wissensgraph.** Drei Ansichten: Relate (Cluster und Ähnlichkeitsverknüpfungen), Atlas (eine Karte der Vektor-Embeddings, in der Sie Dateien mit dem Lasso auswählen, verschieben, mit Tags versehen oder in einen Smart Folder verwandeln können) und Timeline.',
+          '**Dateitypen.** Das README listet über 100 unterstützte Dateitypen. Ältere .xls- und .ppt-Dateien sowie .psd-Dateien werden nur nach Dateiname und Datum organisiert, .rar-, .7z- und .bz2-Archive nur nach Namen.',
+          '**Import und Export von Smart Folders.** Version 5.6.0 kann Smart-Folder-Setups aus einer CSV- oder JSON-Datei importieren und exportieren, laut Versionshinweisen mit einer Vorschau, die Konflikte markiert, bevor etwas hinzugefügt wird.',
           '**MCP-Server.** Ein optionaler lokaler Server, nur lesend und an 127.0.0.1 gebunden, lässt Werkzeuge wie Claude Desktop, Cursor und Zed Ihre Dateien abfragen; laut Hersteller erhalten verbundene Clients Zusammenfassungen und Quellenangaben, nie die Rohdateien.',
+        ],
+      },
+      namingFirstRun: {
+        id: 'naming-first-run',
+        title: 'Namenskonventionen und ein sicherer erster Durchlauf',
+        content: [
+          '**Sie legen fest, wie umbenannte Dateien aussehen, und die App kann vor einem großen Stapel fünf Dateien ausprobieren.** Die folgenden Punkte stammen aus dem Benutzerhandbuch (User Guide), gelesen am 23. Dezember 2026; PromptQuorum hat sie nicht getestet.',
+        ],
+        items: [
+          '**Namenskonvention.** Eine Standardvorgabe gilt für vorgeschlagene Namen, die Ordnerüberwachung und die erneute Analyse: subject-date, date-subject, project-subject-date, category-subject oder keep-original, dazu ein Datumsformat wie YYYY-MM-DD, eine Schreibweise (Groß- und Kleinschreibung) und ein Trennzeichen.',
+          '**Test mit fünf Dateien.** Wenn Sie 20 oder mehr Dateien hinzufügen und Ihre Smart Folders seit der letzten Änderung noch nicht ausprobiert wurden, fragt die App, ob zuerst 5 Dateien analysiert werden sollen; die Stichprobe enthält Dateien jedes Typs aus dem Stapel, und es wird nichts verschoben.',
+          '**Empfohlener Start.** Das Benutzerhandbuch empfiehlt das Profil Base, eingeschaltetes Auto-organize, eine Konfidenzeinstellung von etwa 75 bis 85 Prozent, die Konvention subject-date, Datumsangaben im Format YYYY-MM-DD und einfache Trennzeichen, danach einen kleinen Stapel, bevor Sie hochskalieren.',
+          '**Rückgängig.** Das Handbuch verweist auf Undo und Redo in den Ansichten Organize und Complete, falls ein Ergebnis nicht stimmt.',
         ],
       },
       modelsHardware: {
@@ -604,6 +666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSort liefert zwei Modellprofile, beide als GGUF-Dateien.** Das Profil Base nutzt Llama-3.2-3B-Instruct für Text, llava-v1.6-mistral-7b für Bilder und all-MiniLM-L6-v2 für Embeddings, insgesamt etwa 7 GB. Das Profil Better Quality tauscht stattdessen Qwen2.5-7B-Instruct und nomic-embed-text-v1.5 ein, insgesamt etwa 10 GB.',
           'Die Dokumentation nennt 8 GB RAM als Minimum und empfiehlt für Better Quality 16 GB RAM und eine GPU mit 8 GB. Eine GPU ist optional: Die App kann NVIDIA CUDA, Apple Metal oder Vulkan nutzen und weicht auf die CPU aus. Das Whisper-Sprachmodell (etwa 150 MB) wird nur heruntergeladen, wenn Sie es installieren. Messwerte zu Geschwindigkeit oder Genauigkeit wurden hier nicht nachgestellt.',
+          '**Die Sprachunterstützung unterscheidet sich zwischen den mitgelieferten Modellen.** Die Modellkarte von Meta nennt Englisch, Deutsch, Französisch, Italienisch, Portugiesisch, Hindi, Spanisch und Thai als offiziell unterstützte Sprachen für Llama 3.2, das Text-Modell im Profil Base; die Karte fügt hinzu, dass Llama 3.2 auf einer breiteren Auswahl an Sprachen trainiert wurde. Die Modellkarte von Qwen2.5-7B-Instruct (Better Quality) führt Japanisch und Koreanisch unter mehr als 29 Sprachen auf. Die Modellkarte des Embedding-Modells all-MiniLM-L6-v2 nennt Englisch, und das Architekturdokument besagt, dass die OCR nur mitgelieferte englische Daten nutzt. PromptQuorum hat japanische oder koreanische Dokumente und Scans nicht getestet; probieren Sie daher zuerst eine kleine Stichprobe, wenn Ihre Dateien in einer anderen Sprache vorliegen.',
         ],
       },
       privacy: {
@@ -611,8 +674,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz, Lizenz und Kosten',
         content: [
           '**Laut Datenschutzerklärung läuft die App auf Ihrem Rechner, und Dokumentinhalte, Dateipfade, Embeddings und Suchanfragen verlassen ihn in der Standardkonfiguration nicht.** Außerdem heißt es dort, die App enthalte keine Analyse-, Telemetrie-, Absturzberichts- oder Feature-Flag-Dienste, die nach Hause melden, und die Website kenne weder Konto noch Synchronisierungsdienst.',
-          'Die Netzwerkdokumentation listet die Verbindungen auf, die die App aufbauen kann: Modell-Downloads von huggingface.co, eine Prüfung auf neue Versionen bei GitHub sowie ein einmaliger Download des Sprachmodells. Der Hersteller sagt, die Bild-Laufzeitumgebung und die OCR-Sprachdaten seien in den Installationsprogrammen enthalten und würden nur als Ausweichlösung heruntergeladen, falls eine mitgelieferte Datei fehlt; im normalen Gebrauch ist das Sprachmodell also der einzige einmalige Download dieser Extras, und nur, wenn Sie es installieren möchten. Die Versionsprüfung ist in installierten Builds standardmäßig aktiv und lässt sich in den Einstellungen ausschalten. Cloud-KI bleibt aus, solange Sie keinen eigenen Schlüssel von Anthropic oder einem OpenAI-kompatiblen Anbieter hinzufügen; danach geht der von Ihnen gesendete Text an diesen Anbieter, und dessen eigene Bedingungen gelten. Der Code ist öffentlich, und PromptQuorum hat den Netzwerkverkehr nicht untersucht, daher sind diese Aussagen die des Herstellers selbst.',
-          'Die Lizenz ist PolyForm Noncommercial 1.0.0, die quelloffen einsehbar (source-available), aber nicht Open Source ist. Private und andere nichtkommerzielle Nutzung ist mit allen Funktionen kostenlos; kommerzielle Nutzung erfordert eine kostenpflichtige Lizenz pro Arbeitsplatz von Kennedy Applied Sciences, Inc., die per E-Mail angefragt wird, ohne veröffentlichten Preis.',
+          'Die Netzwerkdokumentation listet die Verbindungen auf, die die App aufbauen kann: Modell-Downloads von huggingface.co, eine Prüfung auf neue Versionen bei GitHub sowie ein einmaliger Download des Sprachmodells. Der Hersteller sagt, die Bild-Laufzeitumgebung und die OCR-Sprachdaten seien in den Installationsprogrammen enthalten und würden nur als Ausweichlösung heruntergeladen, falls eine mitgelieferte Datei fehlt; im normalen Gebrauch ist das Sprachmodell also der einzige einmalige Download dieser Extras, und nur, wenn Sie es installieren möchten. Die Versionsprüfung ist in installierten Builds standardmäßig aktiv und lässt sich in den Einstellungen ausschalten. Cloud-KI bleibt aus, solange Sie keinen eigenen Schlüssel von Anthropic oder einem OpenAI-kompatiblen Anbieter hinzufügen; danach können Dokumenttext, Transkripte und Chat-Passagen an diesen Anbieter gehen, dessen eigene Bedingungen gelten, und das Senden von Bildern und Videoframes ist ein eigener Schalter, der standardmäßig aus ist. Das README erwähnt für Cloud-KI eine monatliche Ausgabenobergrenze. Der Code ist öffentlich, und PromptQuorum hat den Netzwerkverkehr nicht untersucht, daher sind diese Aussagen die des Herstellers selbst.',
+          'Die Lizenz ist PolyForm Noncommercial 1.0.0; sie ist quelloffen einsehbar (source-available), aber nicht Open Source. Private und andere nichtkommerzielle Nutzung ist mit allen Funktionen kostenlos. Das Repository enthält außerdem eine Erlaubnis für kleine Unternehmen: Ein Unternehmen mit weniger als 10 Personen und weniger als 1.000.000 US-Dollar Umsatz im vorangegangenen Steuerjahr, zusammen mit seinen verbundenen Unternehmen gezählt, darf StratoSort für die eigene interne Arbeit kostenlos nutzen. Der Lizenztext behandelt sechs Arten von Organisationen unabhängig von ihrer Größe als nichtkommerziell (gemeinnützige, Bildungs-, öffentliche Forschungs-, öffentliche Sicherheits- oder Gesundheits-, Umweltschutz- und staatliche Einrichtungen), was der Hersteller nach eigener Aussage eng auslegt. Andere Organisationen brauchen eine kostenpflichtige Organisationslizenz von Kennedy Applied Sciences, Inc., die pro Arbeitsplatz per E-Mail angefragt wird, einmalig bezahlt wird und 12 Monate Updates enthält, ohne veröffentlichten Preis. Eine optionale Unterstützerlizenz für kleine Unternehmen kostet 99 US-Dollar pro Arbeitsplatz, einmalig, und bringt einen signierten Schlüssel und eine Rechnung. Die Preise gelten in US-Dollar vor Steuern. Diese Bedingungen stammen aus den Repository-Dateien LICENSE, SMALL-BUSINESS.md und docs/COMMERCIAL.md, gelesen am 23. Dezember 2026; für eine Lizenz gilt die beim Kauf unterzeichnete Vereinbarung, und dies ist keine Rechtsberatung.',
         ],
       },
       fromTheMaker: {
@@ -636,9 +699,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Einschränkung / Hinweis': 'Der erste Download umfasst etwa 7 GB oder mehr; PromptQuorum hat den Netzwerkverkehr nicht untersucht.',
           },
           {
-            Vorteil: 'Kostenlos für private Nutzung',
-            'Was das im Alltag bedeutet': 'Alle Funktionen sind für nichtkommerzielle Nutzung ohne Kosten enthalten.',
-            'Einschränkung / Hinweis': 'Kommerzielle Nutzung erfordert eine kostenpflichtige Lizenz ohne veröffentlichten Preis.',
+            Vorteil: 'Kostenlos für private Nutzung und kleine Unternehmen',
+            'Was das im Alltag bedeutet': 'Laut Hersteller sind alle Funktionen für nichtkommerzielle Nutzung und für Unternehmen mit weniger als 10 Personen und unter 1.000.000 US-Dollar Umsatz ohne Kosten enthalten, wenn die Lizenzbedingungen erfüllt sind (keine Rechtsberatung).',
+            'Einschränkung / Hinweis': 'Laut Hersteller brauchen größere Organisationen eine kostenpflichtige Lizenz; kein veröffentlichter Preis.',
           },
           {
             Vorteil: 'Liest Dateiinhalte',
@@ -657,8 +720,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vorteil: 'Aktive Entwicklung',
-            'Was das im Alltag bedeutet': 'Version 5.1.2 erschien am 1. November 2026.',
-            'Einschränkung / Hinweis': 'Die erste öffentliche Version ist jung, die langfristige Erfolgsbilanz daher kurz.',
+            'Was das im Alltag bedeutet': 'Version 5.6.0 erschien am 23. Dezember 2026.',
+            'Einschränkung / Hinweis': 'Die öffentliche Erfolgsbilanz ist kurz: Das Changelog datiert Version 1.1.0 auf den 23. Januar 2026.',
           },
         ],
       },
@@ -674,7 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: 'StratoSort',
             Plattformen: 'Windows, Mac, Linux',
-            'Preis und Lizenz': 'Kostenlos nichtkommerziell, PolyForm NC',
+            'Preis und Lizenz': 'Laut Hersteller: frei, wenn berechtigt; PolyForm NC',
             Rolle: 'Dateien sortieren, suchen und chatten',
             'Wichtigster Unterschied': 'Sortiert nach Inhalt; lokales llama.cpp; Prüfen und Rückgängig',
           },
@@ -707,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Für wen StratoSort geeignet ist',
         items: [
           '**Menschen mit unordentlichen Ordnern.** Downloads, Scans und Screenshots bekommen Namen und Ordner, die Sie prüfen können.',
-          '**Datenschutzbewusste Privatnutzer.** Die Modelle laufen laut Dokumentation auf dem Computer, und die Nutzung ist kostenlos.',
+          '**Datenschutzbewusste Privatnutzer und kleine Unternehmen.** Die Modelle laufen laut Dokumentation auf dem Computer, und laut Hersteller ist die Nutzung für private Zwecke kostenlos, für ein Unternehmen mit weniger als 10 Personen und unter 1.000.000 US-Dollar Umsatz nur, wenn es die Lizenzbedingungen erfüllt (keine Rechtsberatung).',
           '**Linux-Nutzer.** Es gibt Installationsprogramme für Linux ebenso wie für Windows und Mac.',
           '**Menschen, die auch suchen möchten.** Semantische Suche und Dokument-Chat stecken in derselben App.',
         ],
@@ -716,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Für wen StratoSort nicht geeignet ist',
         items: [
-          '**Unternehmen ohne Lizenz.** Kommerzielle Nutzung erfordert eine kostenpflichtige Lizenz unter PolyForm Noncommercial.',
+          '**Größere Organisationen ohne Lizenz.** Laut Hersteller brauchen Organisationen mit 10 oder mehr Personen oder 1.000.000 US-Dollar oder mehr Umsatz im vorangegangenen Steuerjahr für die eigene Arbeit eine kostenpflichtige Lizenz, sofern der Lizenztext sie nicht als nichtkommerziell behandelt; keine Rechtsberatung.',
           '**Alle, die Open-Source-Code brauchen.** Die Lizenz ist source-available, nicht Open Source im Sinne der OSI.',
           '**Computer mit weniger als 8 GB RAM.** Das ist das angegebene Minimum.',
         ],
@@ -731,7 +794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich es bei der Arbeit nutzen?',
-            a: 'Nur mit einer kommerziellen Lizenz. Die Lizenz PolyForm Noncommercial deckt private und andere nichtkommerzielle Nutzung ab; der Hersteller nennt kommerzielle Lizenzen pro Arbeitsplatz per E-Mail.',
+            a: 'Das hängt von der Organisation ab. Laut Hersteller ist die Nutzung für private und andere nichtkommerzielle Zwecke kostenlos sowie für ein Unternehmen mit weniger als 10 Personen und unter 1.000.000 US-Dollar Umsatz im vorangegangenen Steuerjahr, verbundene Unternehmen eingerechnet. Andere Organisationen brauchen eine kostenpflichtige Organisationslizenz, die pro Arbeitsplatz per E-Mail angefragt wird. Prüfen Sie die Dateien LICENSE, SMALL-BUSINESS.md und docs/COMMERCIAL.md im Repository, bevor Sie die App beruflich nutzen; das ist keine Rechtsberatung.',
           },
           {
             q: 'Kann ich stattdessen ein Cloud-Modell nutzen?',
@@ -746,6 +809,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Laut Website lässt sich jede vorgeschlagene Verschiebung prüfen und rückgängig machen. PromptQuorum hat die Rückgängig-Funktion nicht getestet, legen Sie daher von wichtigen Ordnern eine Sicherung an.',
           },
           {
+            q: 'Welche Dateitypen kann StratoSort lesen?',
+            a: 'Das README listet über 100 Dateitypen aus den Bereichen Dokumente, Text und Code, Bilder, Audio, Video, Archive sowie 3D- und Designdateien. Laut README werden ältere .xls- und .ppt-Dateien sowie .psd-Dateien nur nach Dateiname und Datum organisiert und .rar-, .7z- und .bz2-Archive nur nach Namen; wenn Sie alte Office-Dateien als .xlsx oder .pptx speichern, kann die App ihren Inhalt lesen. PromptQuorum hat die Abdeckung der Dateitypen nicht getestet.',
+          },
+          {
+            q: 'Wie probiere ich StratoSort sicher aus?',
+            a: 'Das Benutzerhandbuch empfiehlt, mit einem kleinen Stapel zu beginnen und die Ergebnisse zu prüfen, bevor Sie hochskalieren; wenn Sie 20 oder mehr Dateien hinzufügen, bietet die App an, zuerst 5 zu analysieren, und verschiebt nichts. Arbeiten Sie an einer Kopie eines Ordners und legen Sie von wichtigen Ordnern eine Sicherung an, denn PromptQuorum hat die Rückgängig-Funktion nicht getestet.',
+          },
+          {
+            q: 'Funktioniert StratoSort mit Dokumenten in anderen Sprachen?',
+            a: 'Nicht für jede Sprache belegt. Die Modellkarte von Meta nennt Englisch, Deutsch, Französisch, Italienisch, Portugiesisch, Hindi, Spanisch und Thai als offiziell unterstützt für Llama 3.2 (Text-Modell im Profil Base; laut Karte auf einer breiteren Auswahl an Sprachen trainiert), die Modellkarte von Qwen2.5-7B-Instruct (Better Quality) führt Japanisch und Koreanisch unter mehr als 29 Sprachen auf, und das Architekturdokument besagt, dass die OCR nur mitgelieferte englische Daten nutzt. PromptQuorum hat japanische oder koreanische Dateien nicht getestet; probieren Sie daher zuerst eine kleine Stichprobe.',
+          },
+          {
+            q: 'Wie unterscheidet sich StratoSort von regelbasierten Werkzeugen wie Hazel oder File Juggler?',
+            a: 'Laut ihren Websites organisiert Hazel (Mac) Dateien „according to the rules you create“ (nach den Regeln, die Sie erstellen), und File Juggler (Windows) führt Regeln zur Dateiautomatisierung aus, darunter Regeln, die Dateiinhalte lesen. Laut Dokumentation lassen Sie bei StratoSort jeden Zielordner in einfacher Sprache beschreiben, und die App schlägt Namen und Ordner zur Freigabe vor. PromptQuorum hat die Ergebnisse nicht verglichen.',
+          },
+          {
             q: 'Wer entwickelt StratoSort?',
             a: 'Kennedy Applied Sciences, Inc. veröffentlicht es, und der Code liegt im GitHub-Konto iLevyTate.',
           },
@@ -755,8 +834,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content: [
-          'StratoSort passt gut, wenn Sie sich von KI Namen und Ordner für einen unordentlichen Haufen aus Dokumenten, Scans und Bildern auf einem Mac-, Windows- oder Linux-Computer vorschlagen lassen möchten, mit Modellen, die laut Dokumentation auf dem Rechner laufen und zuerst um Ihre Freigabe bitten. Die App ist für private Nutzung kostenlos und hat in diesem Monat eine Version veröffentlicht.',
-          'Die Vorbehalte sind die Lizenz, der große erste Download, ein Projekt, das erst vor Kurzem öffentlich wurde, und Aussagen, die PromptQuorum nicht prüfen konnte. Probieren Sie es an der Kopie eines Ordners aus, bevor Sie es auf Ihr Archiv loslassen.',
+          'StratoSort passt gut, wenn Sie sich von KI Namen und Ordner für einen unordentlichen Haufen aus Dokumenten, Scans und Bildern auf einem Mac-, Windows- oder Linux-Computer vorschlagen lassen möchten, mit Modellen, die laut Dokumentation auf dem Rechner laufen und zuerst um Ihre Freigabe bitten. Laut Hersteller ist die App für private Nutzung und für kleine Unternehmen, die die Lizenzbedingungen erfüllen, kostenlos (keine Rechtsberatung) und hat am 23. Dezember 2026 Version 5.6.0 veröffentlicht.',
+          'Die Vorbehalte sind die Lizenz für größere Organisationen, der große erste Download, eine kurze öffentliche Erfolgsbilanz und Aussagen, die PromptQuorum nicht prüfen konnte. Probieren Sie es an der Kopie eines Ordners aus, bevor Sie es auf Ihr Archiv loslassen.',
         ],
       },
       sources: {
@@ -767,7 +846,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Dokumentation](https://stratosort.com/docs/) — Konfiguration, Modellprofile und Netzwerktransparenz.',
           '[Datenschutzerklärung](https://stratosort.com/privacy.html) — Umgang mit Daten.',
           '[GitHub-Repository](https://github.com/iLevyTate/StratoSortStack) — README, Lizenz und Quellcode.',
-          '[GitHub Releases](https://github.com/iLevyTate/StratoSortStack/releases) — Installationsdateien und Veröffentlichungsdatum von Version 5.1.2.',
+          '[GitHub Releases](https://github.com/iLevyTate/StratoSortStack/releases) — Installationsdateien, Versionshinweise und Veröffentlichungsdatum von Version 5.6.0.',
+          '[Lizenzierung für Unternehmen](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/COMMERCIAL.md) — wer zahlt, Organisations- und Unterstützerlizenz.',
+          '[Erlaubnis für kleine Unternehmen](https://github.com/iLevyTate/StratoSortStack/blob/main/SMALL-BUSINESS.md) — kostenlose Nutzung für Unternehmen mit weniger als 10 Personen und unter 1.000.000 US-Dollar Umsatz.',
+          '[Netzwerktransparenz](https://stratosort.com/docs/NETWORK_TRANSPARENCY.html) — jede Verbindung, die die App aufbauen kann.',
+          '[Benutzerhandbuch](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/USER_GUIDE.md) — Namenskonventionen, Test mit fünf Dateien und empfohlener Start.',
+          '[Architekturdokument](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/ARCHITECTURE.md) — Dokumentextraktoren und OCR-Daten.',
+          '[Modellkarte Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — offiziell unterstützte Sprachen.',
+          '[Modellkarte Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) — mehrsprachige Unterstützung.',
+          '[Modellkarte all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) — Sprache des Embedding-Modells.',
+          '[Hazel](https://www.noodlesoft.com/) und [File Juggler](https://www.filejuggler.com/) — regelbasierte Dateiautomatisierung für Mac und Windows.',
           '[Installationsanleitung](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — Installationsprogramme sowie die Offline- und Air-gapped-Installation.',
         ],
       },
@@ -788,14 +876,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-10',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-10',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/stratosort-review-hero-fr.webp',
     title: 'Test de StratoSort : organiseur de fichiers IA local pour Mac, Windows et Linux',
     seoTitle: 'Test de StratoSort : organiseur de fichiers IA local',
-    intro: "StratoSort est une application de bureau qui trie les fichiers d'après leur contenu et sert aussi d'outil privé de recherche, de chat et de graphe de connaissances sur vos documents, grâce à des modèles de langage exécutés sur votre propre ordinateur via llama.cpp. Selon sa documentation, elle ne déplace les fichiers qu'après votre accord. Ce test résume ce que disent le site de l'éditeur, sa documentation et son dépôt GitHub, le point où s'arrête le traitement local, la façon dont la licence limite l'usage commercial, et comment StratoSort se compare aux outils similaires du répertoire.",
-    metaDescription: "Test de StratoSort : organiseur de fichiers IA pour Mac, Windows, Linux, modèles llama.cpp locaux, hors ligne après installation. Limites. Test pratique lié.",
+    intro: "StratoSort est une application de bureau qui trie les fichiers d'après leur contenu et sert aussi d'outil privé de recherche, de chat et de graphe de connaissances sur vos documents, grâce à des modèles de langage exécutés sur votre propre ordinateur via llama.cpp. Selon sa documentation, elle ne déplace les fichiers qu'après votre accord. Ce test résume ce que disent le site de l'éditeur, sa documentation et son dépôt GitHub, le point où s'arrête le traitement local, ce que la licence permet aux particuliers, aux petites entreprises et aux grandes organisations, et comment StratoSort se compare aux outils similaires du répertoire.",
+    metaDescription: "Test de StratoSort : organiseur de fichiers IA pour Mac, Windows, Linux, modèles llama.cpp locaux, hors ligne après installation. Limites. Test pratique.",
     twitterDescription: "Test de StratoSort : une IA locale qui renomme, trie et recherche vos fichiers sur Mac, Windows et Linux. Gratuite à usage personnel. Confidentialité, licence, limites et alternatives.",
     audience: "Personnes dont les dossiers de documents, de scans, d'images et d'audio sont en désordre et qui veulent des noms et des dossiers suggérés par l'IA sans envoyer leurs fichiers à un service cloud — couvre l'installation, les modèles, la confidentialité, la licence, les limites et les alternatives.",
     readTime: '8 min de lecture',
@@ -817,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: "**StratoSort est un organiseur de fichiers IA de bureau pour Mac, Windows et Linux dont les modèles de langage s'exécutent sur votre propre ordinateur via llama.cpp et, selon sa documentation, fonctionnent sans Internet une fois installés.** Il est gratuit pour un usage personnel et tout autre usage non commercial sous la licence PolyForm Noncommercial ; l'usage commercial exige une licence payante. La version la plus récente est la 5.1.2, du 1er novembre 2026. Ce test s'appuie sur le site de l'éditeur, sa documentation et son dépôt GitHub ; l'unique session de première main figure dans le test pratique lié.",
+    leadAnswerBlock: "**StratoSort est une application de bureau pour Mac, Windows et Linux qui trie et recherche vos fichiers avec des modèles s'exécutant, selon sa documentation, sur votre ordinateur ; selon l'éditeur, elle est gratuite à usage personnel et pour les petites entreprises éligibles, les grandes organisations devant acheter une licence.**",
     quickAnswerTop: {
       fr: {
         question: 'StratoSort est-il un organiseur de fichiers IA local ?',
@@ -825,10 +913,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Il lit les documents, tableurs, images, scans, fichiers audio et vidéo, propose des noms et des dossiers ; selon le site, chaque déplacement peut être examiné et annulé.",
           "Le premier lancement télécharge des modèles d'environ 7 GB (profil Base) ou d'environ 10 GB (profil Better Quality), sauf si vous passez cette étape.",
-          "Des installateurs existent pour Windows, macOS et Linux ; 8 GB de RAM est le minimum indiqué.",
+          "Des installateurs existent pour Windows, macOS et Linux ; 8 GB de RAM est le minimum indiqué. Selon l'éditeur, l'usage est gratuit à titre personnel et pour une entreprise de moins de 10 personnes et de moins de 1 000 000 de dollars US de chiffre d'affaires lors de l'exercice fiscal précédent, sociétés affiliées comprises ; consultez les fichiers de licence (pas un conseil juridique).",
           "Une vérification des nouvelles versions sur GitHub est activée par défaut et peut être désactivée dans les Paramètres.",
         ],
-        updatedDate: '2026-11-10',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -838,6 +926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: "Ce qu'est StratoSort", anchor: 'what-is-stratosort' },
       { label: 'Premiers pas', anchor: 'how-to-get-started' },
       { label: 'Fonctionnalités', anchor: 'features' },
+      { label: 'Nommage et premier essai prudent', anchor: 'naming-first-run' },
       { label: 'Modèles et matériel', anchor: 'models-hardware' },
       { label: 'Confidentialité, licence et coût', anchor: 'privacy' },
       { label: "Le mot de l'éditeur", anchor: 'from-the-maker' },
@@ -868,7 +957,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Affirmation locale : les modèles s'exécutent sur l'appareil ; les téléchargements de modèles, les vérifications de mises à jour et tout fournisseur cloud que vous ajoutez utilisent Internet.",
           "Éditeur : Kennedy Applied Sciences, Inc., avec le code public sur GitHub sous iLevyTate.",
-          "Maintenance : la version 5.1.2, que couvre ce test, est sortie le 1er novembre 2026 ; la dernière version, 5.4.1 (19 novembre 2026), et le dépôt (21 novembre 2026) ont été mis à jour depuis, le projet est donc développé activement.",
+          "Licence, selon l'éditeur : gratuite à usage personnel et pour tout autre usage non commercial et, selon son autorisation pour petites entreprises, pour une entreprise de moins de 10 personnes et de moins de 1 000 000 de dollars US de chiffre d'affaires lors de l'exercice fiscal précédent, sociétés affiliées comprises, pour son propre travail interne ; les autres organisations ont besoin d'une licence payante sur devis. Consultez les fichiers de licence ; ceci n'est pas un conseil juridique.",
+          "Maintenance : la version 5.6.0 est la plus récente, datée du 23 décembre 2026 sur sa page de version GitHub, et le dépôt a été mis à jour le même jour (lu le 23 décembre 2026), ce qui indique un développement actif.",
           "Knowledge OS : selon l'éditeur, la partie recherche, chat et graphe représente environ la moitié de ce que fait l'application et constitue un système RAG intégré (Cmd+K) ; la recherche retrouve les termes exacts, comme les numéros de facture, aussi bien que le sens.",
           "Lacunes : une seule session de première main pour l'instant (voir le test pratique), un projet public récent et des modèles qui exigent un gros premier téléchargement.",
         ],
@@ -883,7 +973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Plateforme: 'Windows',
-            'Où le trouver': '[Télécharger pour Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — installateur .exe pour x64 ou arm64, ou archive .zip',
+            'Où le trouver': '[Télécharger pour Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — .exe (x64, arm64) ou .zip',
           },
           {
             Plateforme: 'Mac',
@@ -903,11 +993,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plateforme: 'Vidéo de démonstration',
-            'Où le trouver': '[Vidéo de démonstration de StratoSort](https://stratosort.com/assets/strato-ad.mp4) — courte vidéo mp4 de l\'éditeur',
+            'Où le trouver': '[Vidéo de démonstration de StratoSort](https://stratosort.com/assets/strato-ad.mp4) — mp4 de l\'éditeur',
           },
           {
             Plateforme: 'Installation hors réseau',
-            'Où le trouver': '[Guide d\'installation hors ligne](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — pour les machines jamais connectées',
+            'Où le trouver': '[Guide d\'installation hors ligne](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — machines isolées',
           },
           {
             Plateforme: 'Politique de confidentialité',
@@ -915,10 +1005,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plateforme: 'Code source',
-            'Où le trouver': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm Noncommercial 1.0.0',
+            'Où le trouver': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm NC 1.0.0',
           },
         ],
-        note: "Les fichiers d'installation sont volumineux (le .deb pour Linux fait environ 534 MB), et chaque version fournit des fichiers de sommes de contrôle SHA-256. L'éditeur indique que les installateurs Windows sont signés par Kennedy Applied Sciences, Inc., et que les versions Mac sont notariées depuis la version 4.0.0.",
+        note: "Les fichiers d'installation sont volumineux (le .deb Linux amd64 de la version 5.6.0 fait environ 590 MB), et chaque version fournit des fichiers de sommes de contrôle SHA-256. Selon le README, les installateurs Windows sont signés par Authenticode et les versions macOS sont signées et notariées par Kennedy Applied Sciences, Inc. PromptQuorum n'a pas vérifié les signatures.",
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -926,12 +1016,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Attribut', 'StratoSort'],
         rows: [
           { Attribut: 'Plateforme', StratoSort: 'Bureau Windows, macOS et Linux' },
-          { Attribut: 'Prix', StratoSort: 'Gratuit non commercial ; payant en commercial' },
+          { Attribut: 'Prix', StratoSort: 'Éditeur : gratuit perso et petites entreprises éligibles' },
           { Attribut: 'Licence', StratoSort: 'Code accessible, PolyForm Noncommercial 1.0.0' },
           { Attribut: 'Exécution', StratoSort: 'Sur votre PC avec llama.cpp ; cloud avec votre clé seulement' },
           { Attribut: 'Mémoire', StratoSort: '8 GB de RAM minimum ; GPU optionnel' },
           { Attribut: 'Types de fichiers', StratoSort: 'Documents, tableurs, images, scans, audio, vidéo' },
-          { Attribut: 'Annulation', StratoSort: 'Selon le site, chaque déplacement proposé peut être examiné et annulé' },
+          { Attribut: 'Annulation', StratoSort: 'Selon le site, déplacements examinables et annulables' },
+          { Attribut: 'Dernière version', StratoSort: '5.6.0, datée du 23 décembre 2026' },
           { Attribut: 'Éditeur', StratoSort: 'Kennedy Applied Sciences, Inc.' },
         ],
         note: "Une absence de mention sur le site de l'éditeur signifie « inconnu », pas « non pris en charge ».",
@@ -942,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**StratoSort est un organiseur de fichiers qui lit le contenu, pas seulement les noms de fichiers.** Il examine les documents, tableurs, images, scans, fichiers audio et vidéo, propose un nom et un dossier, et range les fichiers dans des « Smart Folders » que vous décrivez en langage courant.",
           "Le dépôt s'appelle StratoSortStack et se présente comme le successeur du StratoSort d'origine ; le site et ce test utilisent le nom StratoSort. Au-delà du tri, l'application a une partie recherche, chat et graphe que l'éditeur appelle Knowledge OS et décrit comme environ la moitié de ce qu'elle fait, ainsi qu'un serveur MCP local optionnel.",
-          "Ce test s'appuie sur le site, la documentation, la politique de confidentialité et le dépôt GitHub. PromptQuorum a aussi mené une session de première main sur un Mac M4 Pro de 24 Go (voir Lectures associées) : un essai à blanc, une revue fichier par fichier et un déplacement ont fonctionné, mais le classement était inégal. Il s'agit d'une première session, pas d'une évaluation complète : la qualité des noms et du tri, ainsi que la vitesse, ne sont donc toujours pas évaluées ici.",
+          "Ce test s'appuie sur le site, la documentation, la politique de confidentialité et le dépôt GitHub, lus le 23 décembre 2026 (version 5.6.0). PromptQuorum a aussi mené une session de première main sur un Mac M4 Pro de 24 Go (voir Lectures associées) : un essai à blanc, une revue fichier par fichier et un déplacement ont fonctionné, mais le classement était inégal. Il s'agit d'une première session, pas d'une évaluation complète : la qualité des noms et du tri, ainsi que la vitesse, ne sont donc toujours pas évaluées ici.",
         ],
       },
       howToGetStarted: {
@@ -983,7 +1074,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Recherche et chat intégrés (un système RAG local).** Selon l'éditeur, StratoSort indexe localement le contenu extrait des fichiers, récupère les éléments pertinents pour une question et les transmet au modèle, qui répond à partir de vos documents et cite les fichiers sources. Sur le Mac, appuyez sur Cmd+K ou cliquez sur Knowledge OS pour l'ouvrir. La recherche combine la similarité vectorielle et la recherche par mots-clés, si bien que les termes exacts, comme les numéros de facture, sont retrouvés aussi bien que le sens. Aucune autre application ni MCP n'est nécessaire pour cela.",
           "**Audio et vidéo.** La parole est transcrite avec Whisper, et les transcriptions sont indexées avec vos documents.",
           "**Graphe de connaissances.** Trois vues : Relate (groupes et liens de similarité), Atlas (une carte des embeddings vectoriels où l'on peut sélectionner des fichiers au lasso pour les déplacer, les étiqueter ou en faire un Smart Folder) et Timeline.",
+          "**Types de fichiers.** Le README liste plus de 100 types de fichiers pris en charge. Les anciens fichiers .xls et .ppt ainsi que les fichiers .psd ne sont organisés que d'après leur nom et leur date, et les archives .rar, .7z et .bz2 que d'après leur nom.",
+          "**Import et export de Smart Folders.** La version 5.6.0 peut importer des configurations de Smart Folders depuis un fichier CSV ou JSON et les exporter, avec, selon ses notes de version, un aperçu qui signale les conflits avant tout ajout.",
           "**Serveur MCP.** Un serveur local optionnel, en lecture seule et lié à 127.0.0.1, permet à des outils comme Claude Desktop, Cursor et Zed d'interroger vos fichiers ; selon l'éditeur, les clients connectés reçoivent des résumés et des citations, jamais les fichiers bruts.",
+        ],
+      },
+      namingFirstRun: {
+        id: 'naming-first-run',
+        title: "Conventions de nommage et premier essai prudent",
+        content: [
+          "**Vous choisissez l'apparence des fichiers renommés, et l'application peut essayer cinq fichiers avant un gros lot.** Les points ci-dessous proviennent du guide de l'utilisateur (User Guide), lu le 23 décembre 2026 ; PromptQuorum ne les a pas testés.",
+        ],
+        items: [
+          "**Convention de nommage.** Une valeur par défaut s'applique aux noms suggérés, aux surveillances de dossiers et à la nouvelle analyse : subject-date, date-subject, project-subject-date, category-subject ou keep-original, avec un format de date comme YYYY-MM-DD, une casse et un séparateur.",
+          "**Essai sur cinq fichiers.** Quand vous ajoutez 20 fichiers ou plus et que vos Smart Folders n'ont pas été essayés depuis leur dernière modification, l'application demande s'il faut d'abord analyser 5 fichiers ; l'échantillon prend des fichiers de chaque type du lot et rien n'est déplacé.",
+          "**Configuration de départ.** Le guide de l'utilisateur suggère le profil Base, Auto-organize activé, un seuil de confiance d'environ 75 à 85 %, la convention subject-date, des dates au format YYYY-MM-DD et des séparateurs simples, puis un petit lot avant de passer à plus grand.",
+          "**Annulation.** Le guide renvoie à Undo et Redo dans les écrans Organize et Complete si un résultat paraît incorrect.",
         ],
       },
       modelsHardware: {
@@ -992,6 +1098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**StratoSort fournit deux profils de modèles, tous deux sous forme de fichiers GGUF.** Le profil Base utilise Llama-3.2-3B-Instruct pour le texte, llava-v1.6-mistral-7b pour la vision et all-MiniLM-L6-v2 pour les embeddings, soit environ 7 GB au total. Le profil Better Quality le remplace par Qwen2.5-7B-Instruct et nomic-embed-text-v1.5, soit environ 10 GB au total.",
           "La documentation indique 8 GB de RAM comme minimum et suggère 16 GB de RAM et un GPU de 8 GB pour Better Quality. Un GPU est optionnel : l'application peut utiliser NVIDIA CUDA, Apple Metal ou Vulkan, et se rabat sur le CPU. Le modèle vocal Whisper (environ 150 MB) n'est téléchargé que si vous l'installez. Aucune mesure de vitesse ou de précision n'a été reproduite ici.",
+          "**La prise en charge des langues diffère selon les modèles fournis.** La fiche du modèle publiée par Meta cite l'anglais, l'allemand, le français, l'italien, le portugais, l'hindi, l'espagnol et le thaï comme langues officiellement prises en charge pour Llama 3.2, le modèle de texte du profil Base ; la fiche ajoute que Llama 3.2 a été entraîné sur un ensemble de langues plus large. La fiche de Qwen2.5-7B-Instruct, pour Better Quality, cite le japonais et le coréen parmi plus de 29 langues. La fiche du modèle d'embeddings all-MiniLM-L6-v2 indique l'anglais, et le document d'architecture précise que l'OCR n'utilise que des données anglaises fournies. PromptQuorum n'a pas testé de documents ni de scans en japonais ou en coréen : essayez d'abord un petit échantillon si vos fichiers sont dans une autre langue.",
         ],
       },
       privacy: {
@@ -999,8 +1106,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité, licence et coût',
         content: [
           "**La politique de confidentialité indique que l'application s'exécute sur votre machine et que le contenu des documents, les chemins de fichiers, les embeddings et les requêtes de recherche ne la quittent pas dans la configuration standard.** Elle précise aussi que l'application n'inclut ni analytique, ni télémétrie, ni rapporteur de plantages, ni service de drapeaux de fonctionnalités qui communique avec l'extérieur, et que le site n'a ni compte ni service de synchronisation.",
-          "La documentation sur le réseau énumère les connexions que l'application peut établir : téléchargements de modèles depuis huggingface.co, vérification des nouvelles versions sur GitHub, et un téléchargement ponctuel du modèle vocal. L'éditeur indique que l'environnement d'exécution de vision et les données de langue pour l'OCR sont fournis avec les installateurs et ne sont téléchargés qu'en solution de secours si un fichier intégré manque ; en usage normal, le modèle vocal est donc le seul téléchargement ponctuel de ces extras, et seulement si vous choisissez de l'installer. La vérification des versions est activée par défaut dans les versions installées et peut être désactivée dans les Paramètres. L'IA cloud reste désactivée tant que vous n'ajoutez pas votre propre clé Anthropic ou compatible OpenAI ; le texte que vous envoyez va alors à ce fournisseur, selon ses propres conditions. Le code est public et PromptQuorum n'a pas examiné le trafic réseau : ces déclarations sont celles de l'éditeur.",
-          "La licence est PolyForm Noncommercial 1.0.0, c'est-à-dire à code accessible et non open source. L'usage personnel et tout autre usage non commercial sont gratuits avec toutes les fonctions ; l'usage commercial exige une licence payante par poste auprès de Kennedy Applied Sciences, Inc., communiquée par e-mail, sans prix publié.",
+          "La documentation sur le réseau énumère les connexions que l'application peut établir : téléchargements de modèles depuis huggingface.co, vérification des nouvelles versions sur GitHub, et un téléchargement ponctuel du modèle vocal. L'éditeur indique que l'environnement d'exécution de vision et les données de langue pour l'OCR sont fournis avec les installateurs et ne sont téléchargés qu'en solution de secours si un fichier intégré manque ; en usage normal, le modèle vocal est donc le seul téléchargement ponctuel de ces extras, et seulement si vous choisissez de l'installer. La vérification des versions est activée par défaut dans les versions installées et peut être désactivée dans les Paramètres. L'IA cloud reste désactivée tant que vous n'ajoutez pas votre propre clé Anthropic ou compatible OpenAI ; le texte des documents, les transcriptions et les extraits de chat peuvent alors aller à ce fournisseur, selon ses propres conditions, et l'envoi des images et des images de vidéo est un autre réglage, désactivé par défaut. Le README mentionne un plafond de dépenses mensuel pour l'IA cloud. Le code est public et PromptQuorum n'a pas examiné le trafic réseau : ces déclarations sont celles de l'éditeur.",
+          "La licence est PolyForm Noncommercial 1.0.0, c'est-à-dire à code accessible et non open source. L'usage personnel et tout autre usage non commercial sont gratuits avec toutes les fonctions. Le dépôt contient aussi une autorisation pour petites entreprises : une entreprise de moins de 10 personnes et de moins de 1 000 000 de dollars US de chiffre d'affaires lors de son dernier exercice fiscal, comptée avec ses sociétés affiliées, peut utiliser StratoSort gratuitement pour son propre travail interne. Le texte de la licence traite six types d'organisations comme non commerciales quelle que soit leur taille (organisations caritatives, établissements d'enseignement, organismes publics de recherche, organismes publics de sécurité ou de santé, organisations de protection de l'environnement et institutions publiques), ce que l'éditeur dit interpréter de façon restrictive. Les autres organisations ont besoin d'une licence d'organisation payante de Kennedy Applied Sciences, Inc., par poste de travail, sur devis par e-mail, payée une seule fois et incluant 12 mois de mises à jour, sans prix publié. Une licence de soutien facultative pour les petites entreprises coûte 99 dollars US par poste, une seule fois, pour une clé signée et une facture. Les prix sont en dollars US, avant taxes. Ces conditions proviennent des fichiers LICENSE, SMALL-BUSINESS.md et docs/COMMERCIAL.md du dépôt, lus le 23 décembre 2026 ; l'accord signé à l'achat fait foi pour une licence, et ceci n'est pas un conseil juridique.",
         ],
       },
       fromTheMaker: {
@@ -1024,9 +1131,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limite / réserve': "Le premier téléchargement fait environ 7 GB ou plus ; PromptQuorum n'a pas inspecté le trafic réseau.",
           },
           {
-            Avantage: 'Gratuit à usage personnel',
-            "Ce que cela donne à l'usage": 'Toutes les fonctions sont incluses sans frais pour un usage non commercial.',
-            'Limite / réserve': "L'usage commercial exige une licence payante sans prix publié.",
+            Avantage: 'Gratuit à usage personnel et pour les petites entreprises',
+            "Ce que cela donne à l'usage": "Selon l'éditeur, toutes les fonctions sont incluses sans frais pour un usage non commercial et pour les entreprises de moins de 10 personnes et de moins de 1 000 000 de dollars US de chiffre d'affaires, si elles remplissent les conditions de licence (pas un conseil juridique).",
+            'Limite / réserve': "Selon l'éditeur, les grandes organisations ont besoin d'une licence payante ; aucun prix publié.",
           },
           {
             Avantage: 'Lit le contenu des fichiers',
@@ -1045,8 +1152,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Avantage: 'Développement actif',
-            "Ce que cela donne à l'usage": 'La version 5.1.2 est sortie le 1er novembre 2026.',
-            'Limite / réserve': "La première version publique est récente : l'historique à long terme est court.",
+            "Ce que cela donne à l'usage": 'La version 5.6.0 est sortie le 23 décembre 2026.',
+            'Limite / réserve': "L'historique public est court : le journal des modifications date la version 1.1.0 du 23 janvier 2026.",
           },
         ],
       },
@@ -1062,7 +1169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Application: 'StratoSort',
             Plateformes: 'Windows, Mac, Linux',
-            'Prix et licence': 'Gratuit non commercial, PolyForm NC',
+            'Prix et licence': 'Éditeur : gratuit si éligible ; PolyForm NC',
             Rôle: 'Tri, recherche et chat sur les fichiers',
             'Différence clé': 'Trie selon le contenu ; llama.cpp local ; examen et annulation',
           },
@@ -1095,7 +1202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pour qui StratoSort est adapté',
         items: [
           "**Personnes aux dossiers en désordre.** Les téléchargements, scans et captures d'écran reçoivent des noms et des dossiers que vous pouvez examiner.",
-          "**Particuliers soucieux de confidentialité.** Les modèles s'exécutent sur l'ordinateur, selon la documentation, et l'usage est gratuit.",
+          "**Particuliers soucieux de confidentialité et petites entreprises.** Les modèles s'exécutent sur l'ordinateur, selon la documentation, et, selon l'éditeur, l'usage est gratuit à titre personnel, et pour une entreprise de moins de 10 personnes et de moins de 1 000 000 de dollars US de chiffre d'affaires seulement si elle remplit les conditions de licence (pas un conseil juridique).",
           "**Utilisateurs de Linux.** Des installateurs existent pour Linux comme pour Windows et Mac.",
           "**Personnes qui veulent aussi la recherche.** La recherche sémantique et le chat avec les documents sont dans la même application.",
         ],
@@ -1104,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: "Pour qui StratoSort n'est pas adapté",
         items: [
-          "**Entreprises sans licence.** L'usage commercial exige une licence payante sous PolyForm Noncommercial.",
+          "**Grandes organisations sans licence.** Selon l'éditeur, les organisations de 10 personnes ou plus, ou de 1 000 000 de dollars US de chiffre d'affaires ou plus lors de l'exercice fiscal précédent, ont besoin d'une licence payante pour leur propre travail, sauf si le texte de la licence les traite comme non commerciales ; pas un conseil juridique.",
           "**Quiconque a besoin d'un code open source.** La licence est à code accessible, pas open source au sens de l'OSI.",
           "**Ordinateurs de moins de 8 GB de RAM.** C'est le minimum indiqué.",
         ],
@@ -1119,7 +1226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je l\'utiliser au travail ?',
-            a: "Seulement avec une licence commerciale. La licence PolyForm Noncommercial couvre l'usage personnel et tout autre usage non commercial ; l'éditeur communique par e-mail les licences commerciales par poste.",
+            a: "Cela dépend de l'organisation. Selon l'éditeur, l'usage est gratuit à titre personnel et pour tout autre usage non commercial, ainsi que pour une entreprise de moins de 10 personnes et de moins de 1 000 000 de dollars US de chiffre d'affaires lors de son dernier exercice fiscal, sociétés affiliées comprises. Les autres organisations ont besoin d'une licence d'organisation payante, par poste de travail, sur devis par e-mail. Consultez les fichiers LICENSE, SMALL-BUSINESS.md et docs/COMMERCIAL.md du dépôt avant de l'utiliser au travail ; ceci n'est pas un conseil juridique.",
           },
           {
             q: 'Puis-je utiliser un modèle cloud à la place ?',
@@ -1134,6 +1241,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: "Le site indique que chaque déplacement proposé peut être examiné et annulé. PromptQuorum n'a pas testé l'annulation : conservez donc une sauvegarde des dossiers importants.",
           },
           {
+            q: "Quels types de fichiers StratoSort peut-il lire ?",
+            a: "Le README liste plus de 100 types de fichiers : documents, texte et code, images, audio, vidéo, archives et fichiers 3D ou de design. Selon le README, les anciens fichiers .xls et .ppt et les fichiers .psd ne sont organisés que d'après leur nom et leur date, et les archives .rar, .7z et .bz2 que d'après leur nom ; enregistrer les anciens fichiers Office en .xlsx ou .pptx permet à l'application d'en lire le contenu. PromptQuorum n'a pas testé la couverture des types de fichiers.",
+          },
+          {
+            q: "Comment essayer StratoSort sans risque ?",
+            a: "Le guide de l'utilisateur conseille de commencer par un petit lot et de vérifier les résultats avant de passer à plus grand ; quand vous ajoutez 20 fichiers ou plus, l'application propose d'en analyser 5 d'abord et ne déplace rien. Travaillez sur une copie d'un dossier et conservez une sauvegarde des dossiers importants, car PromptQuorum n'a pas testé l'annulation.",
+          },
+          {
+            q: "StratoSort fonctionne-t-il avec des documents dans d'autres langues ?",
+            a: "Ce n'est pas vérifié pour chaque langue. La fiche de modèle de Meta cite l'anglais, l'allemand, le français, l'italien, le portugais, l'hindi, l'espagnol et le thaï comme officiellement pris en charge pour Llama 3.2 (modèle de texte du profil Base ; la fiche ajoute qu'il a été entraîné sur un ensemble de langues plus large), la fiche de Qwen2.5-7B-Instruct (Better Quality) cite le japonais et le coréen parmi plus de 29 langues, et le document d'architecture précise que l'OCR n'utilise que des données anglaises fournies. PromptQuorum n'a pas testé de fichiers en japonais ou en coréen : essayez d'abord un petit échantillon.",
+          },
+          {
+            q: "En quoi StratoSort diffère-t-il d'outils à règles comme Hazel ou File Juggler ?",
+            a: "Selon leurs sites, Hazel (Mac) organise les fichiers « according to the rules you create » (selon les règles que vous créez), et File Juggler (Windows) exécute des règles d'automatisation de fichiers, y compris des règles qui lisent le contenu des fichiers. Selon sa documentation, StratoSort vous fait décrire chaque dossier de destination en langage courant et propose des noms et des dossiers que vous approuvez. PromptQuorum n'a pas comparé les résultats.",
+          },
+          {
             q: 'Qui édite StratoSort ?',
             a: "Kennedy Applied Sciences, Inc. le publie, et le code se trouve dans le compte GitHub iLevyTate.",
           },
@@ -1143,8 +1266,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          "StratoSort convient si vous voulez que l'IA propose des noms et des dossiers pour un tas désordonné de documents, de scans et d'images sur un ordinateur Mac, Windows ou Linux, avec des modèles qui, selon la documentation, s'exécutent sur la machine et demandent d'abord votre accord. Il est gratuit à usage personnel et a publié une version ce mois-ci.",
-          "Les réserves tiennent à la licence, au gros premier téléchargement, à un projet devenu public récemment et à des affirmations que PromptQuorum n'a pas pu vérifier. Essayez-le sur une copie d'un seul dossier avant de le lancer sur vos archives.",
+          "StratoSort convient si vous voulez que l'IA propose des noms et des dossiers pour un tas désordonné de documents, de scans et d'images sur un ordinateur Mac, Windows ou Linux, avec des modèles qui, selon la documentation, s'exécutent sur la machine et demandent d'abord votre accord. Selon l'éditeur, il est gratuit à usage personnel et pour les petites entreprises qui remplissent ses conditions de licence (pas un conseil juridique), et a publié la version 5.6.0 le 23 décembre 2026.",
+          "Les réserves tiennent à la licence pour les grandes organisations, au gros premier téléchargement, à un historique public court et à des affirmations que PromptQuorum n'a pas pu vérifier. Essayez-le sur une copie d'un seul dossier avant de le lancer sur vos archives.",
         ],
       },
       sources: {
@@ -1155,7 +1278,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Documentation](https://stratosort.com/docs/) — configuration, profils de modèles et transparence réseau.',
           '[Politique de confidentialité](https://stratosort.com/privacy.html) — traitement des données.',
           '[Dépôt GitHub](https://github.com/iLevyTate/StratoSortStack) — README, licence et code source.',
-          "[Versions GitHub](https://github.com/iLevyTate/StratoSortStack/releases) — fichiers d'installation et date de publication de la version 5.1.2.",
+          "[Versions GitHub](https://github.com/iLevyTate/StratoSortStack/releases) — fichiers d'installation, notes de version et date de publication de la version 5.6.0.",
+          "[Licences commerciales](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/COMMERCIAL.md) — qui paie, licences d'organisation et de soutien.",
+          "[Autorisation pour petites entreprises](https://github.com/iLevyTate/StratoSortStack/blob/main/SMALL-BUSINESS.md) — usage gratuit pour les entreprises de moins de 10 personnes et de moins de 1 000 000 de dollars US de chiffre d'affaires.",
+          "[Transparence réseau](https://stratosort.com/docs/NETWORK_TRANSPARENCY.html) — chaque connexion que l'application peut établir.",
+          "[Guide de l'utilisateur](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/USER_GUIDE.md) — conventions de nommage, essai sur cinq fichiers et configuration de départ.",
+          "[Document d'architecture](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/ARCHITECTURE.md) — extracteurs de documents et données OCR.",
+          "[Fiche du modèle Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — langues officiellement prises en charge.",
+          "[Fiche du modèle Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) — prise en charge multilingue.",
+          "[Fiche du modèle all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) — langue du modèle d'embeddings.",
+          "[Hazel](https://www.noodlesoft.com/) et [File Juggler](https://www.filejuggler.com/) — automatisation de fichiers par règles pour Mac et Windows.",
           '[Guide d\'installation](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — installateurs et installation hors ligne et en environnement isolé.',
         ],
       },
@@ -1176,13 +1308,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-10',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-10',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/stratosort-review-hero-ja.webp',
     title: 'StratoSort レビュー：Mac・Windows・Linux向けのローカルAIファイル整理アプリ',
     seoTitle: 'StratoSort レビュー：ローカルAIファイル整理アプリ',
-    intro: 'StratoSortは、ファイルの中身で整理するデスクトップアプリで、ドキュメントを対象にしたプライベートな検索、チャット、ナレッジグラフのツールとしても使えます。使う言語モデルは、llama.cppを通じてお使いのコンピューター上で動作します。ドキュメントによると、ファイルの移動は承認したあとにだけ行われます。このレビューでは、開発元の公式サイト、ドキュメント、GitHubリポジトリが示している点、ローカル処理が終わる境界、ライセンスによる商用利用の制限、ディレクトリ内の類似ツールとの比較をまとめます。',
+    intro: 'StratoSortは、ファイルの中身で整理するデスクトップアプリで、ドキュメントを対象にしたプライベートな検索、チャット、ナレッジグラフのツールとしても使えます。使う言語モデルは、llama.cppを通じてお使いのコンピューター上で動作します。ドキュメントによると、ファイルの移動は承認したあとにだけ行われます。このレビューでは、開発元の公式サイト、ドキュメント、GitHubリポジトリが示している点、ローカル処理が終わる境界、個人、小規模企業、大きな組織それぞれに対するライセンス上の扱い、ディレクトリ内の類似ツールとの比較をまとめます。',
     metaDescription: 'StratoSortのレビュー：Mac・Windows・Linux向けのAIファイル整理アプリ。PC上でllama.cppを実行し、導入後はオフライン対応。ライセンスと制限を解説。実機テストへのリンクあり。',
     twitterDescription: 'StratoSortのレビュー：Mac・Windows・Linuxでファイルの名前変更、整理、検索を行うローカルAI。個人利用は無料。プライバシー、ライセンス、制限、代替ツールを解説します。',
     audience: 'ドキュメント、スキャン、画像、音声のフォルダーが散らかっていて、ファイルをクラウドにアップロードせずにAIで名前とフォルダーを提案してほしい方向け。インストール、モデル、プライバシー、ライセンス、制限、代替ツールを扱います。',
@@ -1205,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**StratoSortは、Mac・Windows・Linux向けのデスクトップAIファイル整理アプリで、言語モデルはllama.cppを通じてお使いのコンピューター上で動作します。ドキュメントによると、インストール後はインターネットなしで動作します。** 個人利用などの非商用利用はPolyForm Noncommercialライセンスのもとで無料で、商用利用には有料ライセンスが必要です。最新リリースは2026年11月1日のバージョン5.1.2です。このレビューは、開発元の公式サイト、ドキュメント、GitHubリポジトリに基づいています。1回だけの実機セッションは、リンク先の実機テストにあります。',
+    leadAnswerBlock: '**StratoSortは、Mac・Windows・Linux向けのデスクトップアプリで、ドキュメントによるとお使いのコンピューター上で動作する言語モデルでファイルを整理・検索します。開発元によると、個人利用と条件を満たす小規模企業は無料で、大きな組織には有料ライセンスが必要です。** 最新リリースは2026年12月23日付のバージョン5.6.0です（2026年12月23日に読み取り）。このレビューは、開発元の公式サイト、ドキュメント、GitHubリポジトリに基づいています。1回だけの実機セッションは、リンク先の実機テストにあります。',
     quickAnswerTop: {
       ja: {
         question: 'StratoSortはローカルで動くAIファイル整理アプリですか？',
@@ -1213,10 +1345,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'ドキュメント、スプレッドシート、画像、スキャン、音声、動画を読み取って名前とフォルダーを提案します。公式サイトによると、すべての移動を確認して元に戻せます。',
           '初回起動時に、約7GB（Baseプロファイル）または約10GB（Better Qualityプロファイル）のモデルをダウンロードします。スキップもできます。',
-          'インストーラーはWindows、macOS、Linux向けにあり、最小RAMは8GBと記載されています。',
+          'インストーラーはWindows、macOS、Linux向けにあり、最小RAMは8GBと記載されています。開発元によると、個人利用のほか、前の課税年度の売上が100万米ドル未満かつ10人未満の企業（関連会社を合算）は無料で使えます。ライセンスファイルをご確認ください（法的助言ではありません）。',
           '新しいリリースをGitHubで確認する機能は既定でオンで、設定からオフにできます。',
         ],
-        updatedDate: '2026-11-10',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1226,6 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'StratoSortとは', anchor: 'what-is-stratosort' },
       { label: 'はじめ方', anchor: 'how-to-get-started' },
       { label: '機能', anchor: 'features' },
+      { label: '命名ルールと安全な初回の試用', anchor: 'naming-first-run' },
       { label: 'モデルとハードウェア', anchor: 'models-hardware' },
       { label: 'プライバシー・ライセンス・費用', anchor: 'privacy' },
       { label: '開発元より', anchor: 'from-the-maker' },
@@ -1256,7 +1389,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'ローカルの主張：モデルは端末内で動作します。モデルのダウンロード、更新の確認、追加したクラウドプロバイダーにはインターネットが使われます。',
           '開発元：Kennedy Applied Sciences, Inc.で、コードはGitHubのiLevyTateで公開されています。',
-          'メンテナンス：このレビューが対象とするバージョン5.1.2は2026年11月1日にリリースされ、その後、最新リリースの5.4.1（2026年11月19日）とリポジトリ（2026年11月21日）が更新されており、プロジェクトは活発に開発されています。',
+          'ライセンス（開発元によると）：個人利用などの非商用利用は無料です。小規模企業向けの許可により、前の課税年度の売上が100万米ドル未満かつ10人未満の企業（関連会社を合算）も、自社の社内業務に限り無料で、それ以外の組織には、見積もりによる有料ライセンスが必要です。ライセンスファイルをご確認ください。法的助言ではありません。',
+          'メンテナンス：最新リリースはバージョン5.6.0で、GitHubのリリースページでは2026年12月23日付です。リポジトリも同日に更新されており（2026年12月23日に読み取り）、活発な開発がうかがえます。',
           'Knowledge OS：開発元によると、検索、チャット、グラフの部分がアプリの機能のおよそ半分を占める内蔵のRAGシステム（Cmd+K）で、検索は意味だけでなく、請求書番号のような完全一致の語句にも対応します。',
           '不足点：第一手の検証はこれまで1回のセッションのみ（実機テスト参照）であること、公開されて日が浅いプロジェクトであること、初回に大容量のモデルのダウンロードが必要なことです。',
         ],
@@ -1306,10 +1440,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'プラットフォーム': 'ソースコード',
-            '入手先': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm Noncommercial 1.0.0',
+            '入手先': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm NC 1.0.0',
           },
         ],
-        note: 'インストーラーのファイルは大きく（Linuxの.debは約534MB）、各リリースにはSHA-256のチェックサムファイルが掲載されています。開発元によると、WindowsのインストーラーはKennedy Applied Sciences, Inc.の署名付きで、Mac版はバージョン4.0.0以降、公証（notarization）を受けています。',
+        note: 'インストーラーのファイルは大きく（バージョン5.6.0のLinux amd64の.debは約590MB）、各リリースにはSHA-256のチェックサムファイルが掲載されています。READMEによると、WindowsのインストーラーはAuthenticodeで署名され、Mac版はKennedy Applied Sciences, Inc.によって署名・公証（notarization）されています。PromptQuorumは署名を確認していません。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1320,12 +1454,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           { '項目': 'プラットフォーム', 'StratoSort': 'Windows、macOS、Linuxのデスクトップ' },
-          { '項目': '価格', 'StratoSort': '非商用は無料。商用は有料' },
+          { '項目': '価格', 'StratoSort': '開発元によると、個人と条件を満たす小規模企業は無料' },
           { '項目': 'ライセンス', 'StratoSort': 'ソース公開型、PolyForm Noncommercial 1.0.0' },
           { '項目': '実行場所', 'StratoSort': 'お使いのPC上でllama.cpp。クラウドは自分のキーを使う場合のみ' },
           { '項目': 'メモリ', 'StratoSort': '最小RAM 8GB。GPUは任意' },
           { '項目': '入力の種類', 'StratoSort': 'ドキュメント、スプレッドシート、画像、スキャン、音声、動画' },
           { '項目': '元に戻す', 'StratoSort': '開発元によると、提案されたすべての移動を確認して元に戻せる' },
+          { '項目': '最新バージョン', 'StratoSort': '5.6.0（2026年12月23日付）' },
           { '項目': '開発元', 'StratoSort': 'Kennedy Applied Sciences, Inc.' },
         ],
         note: '開発元のサイトに記載がない項目は、未対応ではなく不明という意味です。',
@@ -1336,7 +1471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSortは、ファイル名だけでなく中身を読み取るファイル整理アプリです。** ドキュメント、スプレッドシート、画像、スキャン、音声、動画の中を調べて名前とフォルダーを提案し、普通の言葉で説明した「Smart Folders」にファイルを移動します。',
           'リポジトリの名前はStratoSortStackで、元のStratoSortの後継と説明されています。公式サイトとこのレビューではStratoSortという名前を使います。整理のほかに、検索、チャット、グラフの部分があり、開発元はこれをKnowledge OSと呼んで、アプリの機能のおよそ半分を占めると説明しています。さらに、オプトインで有効にするローカルMCPサーバーも備えています。',
-          'このレビューは、公式サイト、ドキュメント、プライバシーポリシー、GitHubリポジトリに基づいています。PromptQuorumは24 GBのM4 Pro Macで1回だけ実機セッションも行いました（関連記事を参照）。ドライラン、ファイルごとの確認、ファイルの移動は動作しましたが、振り分けは一定ではありませんでした。これは最初の確認であり、完全な評価ではないため、名前の付け方や整理の精度、速度は引き続き評価していません。',
+          'このレビューは、公式サイト、ドキュメント、プライバシーポリシー、GitHubリポジトリ（2026年12月23日に読み取り、バージョン5.6.0）に基づいています。PromptQuorumは24 GBのM4 Pro Macで1回だけ実機セッションも行いました（関連記事を参照）。ドライラン、ファイルごとの確認、ファイルの移動は動作しましたが、振り分けは一定ではありませんでした。これは最初の確認であり、完全な評価ではないため、名前の付け方や整理の精度、速度は引き続き評価していません。',
         ],
       },
       howToGetStarted: {
@@ -1374,10 +1509,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**内容に基づく整理。** フォルダーは、ファイルの中身から選ばれます。スキャンや画像はビジョンモデルとOCRを通じて扱います。名前の変更は任意で、一貫した形式で付け直すことも、元の名前を保つ命名オプションで名前を変えずに移動することもできます。',
           '**フォルダーの監視。** 開発元によると、アプリはダウンロードフォルダーとSmart Foldersを監視し、新しいファイルの置き場所を提案できます。',
           '**確認と取り消し。** 提案された移動はあなたの承認を待ち、元に戻すことができます。',
-          '**内蔵の検索とチャット（ローカルのRAGシステム）。** 開発元によると、StratoSortは抽出したファイルの内容をローカルでインデックス化し、質問に関連する内容を取り出してモデルに渡します。モデルはあなたのドキュメントをもとに回答し、根拠となったファイルを引用します。Macでは Cmd+K を押すか、Knowledge OS をクリックして開きます。検索はベクトル類似度とキーワード検索を組み合わせるため、請求書番号のような完全一致の語句も、意味による一致も見つかります。このために別のアプリやMCPは必要ありません。',
+          '**内蔵の検索とチャット（ローカルのRAGシステム）。** 開発元によると、StratoSortは抽出したファイルの内容をローカルでインデックス化し、質問に関連する内容を取り出してモデルに渡します。モデルはあなたのドキュメントをもとに回答し、根拠となったファイルを引用します。MacではCmd+Kを押すか、Knowledge OSをクリックして開きます。検索はベクトル類似度とキーワード検索を組み合わせるため、請求書番号のような完全一致の語句も、意味による一致も見つかります。このために別のアプリやMCPは必要ありません。',
           '**音声と動画。** 音声はWhisperで文字起こしされ、文字起こし結果はドキュメントと一緒にインデックスされます。',
           '**ナレッジグラフ。** 3つのビューがあります。Relate（クラスターと類似性のリンク）、Atlas（ベクトル埋め込みのマップで、ファイルを囲んで選択し、移動、タグ付け、Smart Foldersへの変換ができます）、そしてTimelineです。',
+          '**ファイルの種類。** READMEには100種類を超える対応ファイル形式が挙げられています。古い.xls、.ppt、.psdはファイル名と日付のみで整理され、.rar、.7z、.bz2のアーカイブは名前のみで扱われます。',
+          '**Smart Foldersのインポートとエクスポート。** バージョン5.6.0では、CSVまたはJSONファイルからSmart Foldersの設定をインポート・エクスポートできます。リリースノートによると、何かが追加される前に競合を示すプレビューが表示されます。',
           '**MCPサーバー。** オプトインで有効にするローカルサーバーは読み取り専用で、127.0.0.1にバインドされており、Claude Desktop、Cursor、Zedなどのツールからファイルに問い合わせられます。開発元によると、接続したクライアントに渡されるのは要約と引用であり、元のファイルが渡されることはありません。'
+        ],
+      },
+      namingFirstRun: {
+        id: 'naming-first-run',
+        title: '命名ルールと安全な初回の試用',
+        content: [
+          '**名前の付け方を自分で決められ、大量のファイルを処理する前に5件だけ試すことができます。** 以下はユーザーガイド（User Guide）の記述で、2026年12月23日に読み取りました。PromptQuorumはこれらを試していません。',
+        ],
+        items: [
+          '**命名ルール。** 提案される名前、フォルダーの監視、再分析に適用される既定の設定があります。subject-date、date-subject、project-subject-date、category-subject、keep-originalのいずれかに、YYYY-MM-DDなどの日付形式、大文字小文字の表記、区切り文字を組み合わせます。',
+          '**5件での試用。** 20件以上のファイルを追加し、前回の変更以降にSmart Foldersをまだ試していない場合、アプリはまず5件を分析するかどうかを尋ねます。見本にはバッチ内の各種類のファイルが含まれ、何も移動されません。',
+          '**推奨される始め方。** ユーザーガイドでは、Baseプロファイル、Auto-organizeをオン、信頼度の設定を約75〜85％、subject-dateの命名ルール、YYYY-MM-DDの日付、単純な区切り文字を勧めており、そのあと小さなバッチで試してから規模を広げるとされています。',
+          '**元に戻す。** 結果が正しくない場合は、OrganizeとCompleteの画面にあるUndoとRedoを使うと説明されています。',
         ],
       },
       modelsHardware: {
@@ -1386,6 +1536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSortには2つのモデルプロファイルがあり、どちらもGGUFファイルです。** Baseプロファイルは、テキストにLlama-3.2-3B-Instruct、ビジョンにllava-v1.6-mistral-7b、埋め込みにall-MiniLM-L6-v2を使い、合計で約7GBです。Better Qualityプロファイルは、Qwen2.5-7B-Instructとnomic-embed-text-v1.5に入れ替わり、合計で約10GBです。',
           'ドキュメントには、最小RAMは8GBと記載されており、Better Qualityには16GBのRAMと8GBのGPUが推奨されています。GPUは任意で、アプリはNVIDIA CUDA、Apple Metal、Vulkanを使え、CPUにも切り替わります。Whisperの音声モデル（約150MB）は、インストールしたときだけダウンロードされます。速度や精度の数値は、ここでは再現していません。',
+          '**対応する言語は、同梱のモデルによって異なります。** Metaのモデルカードには、BaseプロファイルのテキストモデルであるLlama 3.2の公式サポート言語として、英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語が挙げられており、日本語は含まれていませんが、同カードはLlama 3.2がこれより幅広い言語で学習されたとも記しています。Qwen2.5-7B-Instruct（Better Quality）のモデルカードには、29以上の言語の中に日本語と韓国語が挙げられています。埋め込みモデルall-MiniLM-L6-v2のモデルカードには英語が記載され、アーキテクチャのドキュメントには、OCRは同梱の英語データのみを使うとあります。PromptQuorumは日本語や韓国語のドキュメントとスキャンを試していないため、まず小さな見本で試してください。',
         ],
       },
       privacy: {
@@ -1393,8 +1544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシー・ライセンス・費用',
         content: [
           '**プライバシーポリシーには、アプリはお使いのマシン上で動作し、標準設定ではドキュメントの内容、ファイルパス、埋め込み、検索クエリがマシンの外に出ないと記載されています。** また、外部に通信するアナリティクス、テレメトリー、クラッシュレポーター、フィーチャーフラグのサービスは含まれておらず、公式サイトにはアカウントも同期サービスもないとしています。',
-          'ネットワークに関するドキュメントには、アプリが行える接続が挙げられています。huggingface.coからのモデルのダウンロード、GitHubでの新しいリリースの確認、そして音声モデルの単発のダウンロードです。開発元によると、ビジョンのランタイムとOCRの言語データはインストーラーに同梱されており、同梱ファイルが見つからない場合の代替としてのみダウンロードされます。そのため通常の使用では、これらの追加機能のうち単発のダウンロードになるのは音声モデルだけで、それもあなたがインストールを選んだときだけです。リリースの確認はインストール版では既定でオンで、設定からオフにできます。クラウドAIは、自分のAnthropicまたはOpenAI互換のキーを追加しない限りオフのままで、追加した場合は送信したテキストがそのプロバイダーの規約のもとでプロバイダーに送られます。コードは公開されており、PromptQuorumはネットワーク通信を調べていないため、これらの記述は開発元自身によるものです。',
-          'ライセンスはPolyForm Noncommercial 1.0.0で、オープンソースではなくソース公開型です。個人利用などの非商用利用は全機能が無料です。商用利用には、Kennedy Applied Sciences, Inc.の有料の1席あたりのライセンスが必要で、価格は公開されておらずメールで見積もられます。',
+          'ネットワークに関するドキュメントには、アプリが行える接続が挙げられています。huggingface.coからのモデルのダウンロード、GitHubでの新しいリリースの確認、そして音声モデルの単発のダウンロードです。開発元によると、ビジョンのランタイムとOCRの言語データはインストーラーに同梱されており、同梱ファイルが見つからない場合の代替としてのみダウンロードされます。そのため通常の使用では、これらの追加機能のうち単発のダウンロードになるのは音声モデルだけで、それもあなたがインストールを選んだときだけです。リリースの確認はインストール版では既定でオンで、設定からオフにできます。クラウドAIは、自分のAnthropicまたはOpenAI互換のキーを追加しない限りオフのままで、追加した場合は、ドキュメントのテキスト、文字起こし、チャットの該当部分がそのプロバイダーの規約のもとでプロバイダーに送られることがあります。画像や動画フレームの送信は別のスイッチで、既定ではオフです。READMEには、クラウドAIの月ごとの支出上限についての記載もあります。コードは公開されており、PromptQuorumはネットワーク通信を調べていないため、これらの記述は開発元自身によるものです。',
+          'ライセンスはPolyForm Noncommercial 1.0.0で、オープンソースではなくソース公開型です。個人利用などの非商用利用は全機能が無料です。リポジトリには小規模企業向けの許可も含まれており、前の課税年度の売上が100万米ドル未満で、従業員などが10人未満の企業（関連会社を合算）は、自社の内部業務にStratoSortを無料で使えます。ライセンス本文では、6種類の組織（非営利、教育、公的研究、公共の安全または健康、環境保護、政府機関）は規模にかかわらず非商用として扱われ、開発元はこれを狭く解釈するとしています。それ以外の組織には、Kennedy Applied Sciences, Inc.の有料の組織向けライセンスが必要で、1席あたりでメールにて見積もられ、一度だけの支払いで12か月分のアップデートが含まれ、価格は公開されていません。小規模企業向けの任意のサポーターライセンスは1席あたり99米ドル（一度だけ）で、署名付きのキーと請求書が付きます。価格は税抜きの米ドルです。これらの条件は、リポジトリのLICENSE、SMALL-BUSINESS.md、docs/COMMERCIAL.mdを2026年12月23日に読み取った内容に基づきます。ライセンスについては購入時に署名する契約が優先され、これは法的助言ではありません。',
         ],
       },
       fromTheMaker: {
@@ -1422,9 +1573,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '制限・注意点': '最初のダウンロードは約7GB以上です。PromptQuorumはネットワーク通信を調べていません。',
           },
           {
-            'メリット': '個人利用は無料',
-            '実際の使い勝手': '非商用利用なら、すべての機能を無料で使えます。',
-            '制限・注意点': '商用利用には有料ライセンスが必要で、価格は公開されていません。',
+            'メリット': '個人と小規模企業は無料',
+            '実際の使い勝手': '開発元によると、非商用利用と、条件を満たす10人未満かつ売上100万米ドル未満の企業なら、すべての機能を無料で使えます（法的助言ではありません）。',
+            '制限・注意点': '開発元によると、大きな組織には有料ライセンスが必要で、価格は公開されていません。',
           },
           {
             'メリット': 'ファイルの中身を読む',
@@ -1443,8 +1594,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'メリット': '活発な開発',
-            '実際の使い勝手': 'バージョン5.1.2が2026年11月1日に公開されました。',
-            '制限・注意点': '最初の公開リリースは最近のため、長期的な実績はまだ短いです。',
+            '実際の使い勝手': 'バージョン5.6.0が2026年12月23日に公開されました。',
+            '制限・注意点': '公開実績は短く、変更履歴ではバージョン1.1.0が2026年1月23日付です。',
           },
         ],
       },
@@ -1466,7 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'アプリ': 'StratoSort',
             '対応': 'Windows、Mac、Linux',
-            '価格とライセンス': '非商用は無料、PolyForm NC',
+            '価格とライセンス': '開発元によると条件付きで無料、PolyForm NC',
             '役割': 'ファイル整理、検索、チャット',
             '主な違い': '内容で整理。ローカルのllama.cpp。確認と取り消し',
           },
@@ -1499,7 +1650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'StratoSortが向いている人',
         items: [
           '**フォルダーが散らかっている人。** ダウンロード、スキャン、スクリーンショットに、確認できる名前とフォルダーが付きます。',
-          '**プライバシーを重視する家庭のユーザー。** ドキュメントによると、モデルはコンピューター上で動作し、利用は無料です。',
+          '**プライバシーを重視する個人と小規模企業。** ドキュメントによると、モデルはコンピューター上で動作し、開発元によると、個人利用は無料で、10人未満かつ売上100万米ドル未満の企業はライセンス条件を満たす場合に限り無料です（法的助言ではありません）。',
           '**Linuxユーザー。** WindowsとMacに加えて、Linux向けのインストーラーもあります。',
           '**検索もしたい人。** セマンティック検索とドキュメントとのチャットが同じアプリにあります。',
         ],
@@ -1508,7 +1659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'StratoSortが向いていない人',
         items: [
-          '**ライセンスを持たない企業。** 商用利用には、PolyForm Noncommercialのもとで有料ライセンスが必要です。',
+          '**ライセンスを持たない大きな組織。** 開発元によると、10人以上、または前の課税年度の売上が100万米ドル以上の組織には、自らの業務について、ライセンス本文で非商用として扱われない限り、有料ライセンスが必要です。法的助言ではありません。',
           '**オープンソースのコードが必要な人。** ライセンスはソース公開型で、OSI認定のオープンソースではありません。',
           '**RAMが8GB未満のコンピューター。** それが記載されている最小要件です。',
         ],
@@ -1523,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '仕事で使えますか？',
-            a: '商用ライセンスがある場合のみです。PolyForm Noncommercialライセンスが対象とするのは個人利用などの非商用利用で、開発元は商用の1席あたりのライセンスをメールで見積もっています。',
+            a: '組織の種類によります。開発元によると、個人などの非商用利用は無料で、前の課税年度の売上が100万米ドル未満かつ10人未満の企業（関連会社を合算）も無料です。それ以外の組織は、1席あたりでメールにて見積もられる有料の組織向けライセンスが必要です。仕事で使う前に、リポジトリのLICENSE、SMALL-BUSINESS.md、docs/COMMERCIAL.mdを確認してください。これは法的助言ではありません。',
           },
           {
             q: 'クラウドモデルを代わりに使えますか？',
@@ -1538,6 +1689,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '公式サイトには、提案されたすべての移動を確認して元に戻せるとあります。PromptQuorumは取り消しを検証していないため、大切なフォルダーはバックアップを取っておいてください。',
           },
           {
+            q: 'StratoSortはどのファイル形式を読み取れますか？',
+            a: 'READMEには、ドキュメント、テキストとコード、画像、音声、動画、アーカイブ、3Dとデザインのファイルなど、100種類を超える形式が挙げられています。READMEによると、古い.xls、.ppt、.psdはファイル名と日付のみで整理され、.rar、.7z、.bz2のアーカイブは名前のみで扱われます。古いOfficeファイルを.xlsxや.pptxで保存し直せば、アプリは中身を読み取れます。PromptQuorumはファイル形式の対応範囲を試していません。',
+          },
+          {
+            q: 'StratoSortを安全に試すには？',
+            a: 'ユーザーガイドでは、小さなバッチから始めて、規模を広げる前に結果を確認することを勧めています。20件以上のファイルを追加すると、アプリはまず5件の分析を提案し、何も移動しません。フォルダーのコピーで作業し、大切なフォルダーはバックアップを取ってください。PromptQuorumは元に戻す機能を試していません。',
+          },
+          {
+            q: 'StratoSortは日本語など他の言語のドキュメントに使えますか？',
+            a: 'すべての言語で確認されているわけではありません。MetaのモデルカードにはLlama 3.2（Baseプロファイルのテキストモデル）の公式サポート言語として英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語が挙げられており、日本語は含まれていませんが、同カードはより幅広い言語で学習されたとも記しています。Qwen2.5-7B-Instruct（Better Quality）のモデルカードには、29以上の言語の中に日本語と韓国語が挙げられています。アーキテクチャのドキュメントには、OCRは同梱の英語データのみを使うとあります。PromptQuorumは日本語や韓国語のファイルを試していないため、まず小さな見本で試してください。',
+          },
+          {
+            q: 'HazelやFile Jugglerのようなルールベースのツールと何が違いますか？',
+            a: '各公式サイトによると、Hazel（Mac）は「according to the rules you create」（自分が作成したルールに従って）ファイルを整理し、File Juggler（Windows）はファイルの中身を読み取るルールを含むファイル自動化のルールを実行します。StratoSortでは、ドキュメントによると、各保存先を普通の言葉で説明すると、アプリが承認用の名前とフォルダーを提案します。PromptQuorumは両者の結果を比較していません。',
+          },
+          {
             q: 'StratoSortは誰が作っていますか？',
             a: 'Kennedy Applied Sciences, Inc.が公開しており、コードはGitHubのアカウントiLevyTateにあります。',
           },
@@ -1547,8 +1714,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content: [
-          'Mac、Windows、Linuxのコンピューターで、散らかったドキュメント、スキャン、画像の山にAIで名前とフォルダーを提案してほしい方に、StratoSortは向いています。ドキュメントによるとモデルはマシン上で動作し、まず承認を求めます。個人利用は無料で、今月リリースがありました。',
-          '注意点は、ライセンス、初回の大容量ダウンロード、公開されて日が浅いプロジェクトであること、そしてPromptQuorumでは確認できなかった主張です。アーカイブ全体に使う前に、1つのフォルダーのコピーで試してください。',
+          'Mac、Windows、Linuxのコンピューターで、散らかったドキュメント、スキャン、画像の山にAIで名前とフォルダーを提案してほしい方に、StratoSortは向いています。ドキュメントによるとモデルはマシン上で動作し、まず承認を求めます。開発元によると、個人利用と、ライセンス条件を満たす小規模企業は無料で（法的助言ではありません）、2026年12月23日にバージョン5.6.0がリリースされました。',
+          '注意点は、大きな組織向けのライセンス、初回の大容量ダウンロード、公開実績の短さ、そしてPromptQuorumでは確認できなかった主張です。アーカイブ全体に使う前に、1つのフォルダーのコピーで試してください。',
         ],
       },
       sources: {
@@ -1559,7 +1726,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ドキュメント](https://stratosort.com/docs/) — 設定、モデルプロファイル、ネットワークの透明性。',
           '[プライバシーポリシー](https://stratosort.com/privacy.html) — データの取り扱い。',
           '[GitHubリポジトリ](https://github.com/iLevyTate/StratoSortStack) — README、ライセンス、ソースコード。',
-          '[GitHubリリース](https://github.com/iLevyTate/StratoSortStack/releases) — インストーラーのアセットとバージョン5.1.2のリリース日。',
+          '[GitHubリリース](https://github.com/iLevyTate/StratoSortStack/releases) — インストーラーのアセット、リリースノート、バージョン5.6.0のリリース日。',
+          '[企業向けライセンス](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/COMMERCIAL.md) — 支払いが必要な組織、組織向けライセンスとサポーターライセンス。',
+          '[小規模企業向けの許可](https://github.com/iLevyTate/StratoSortStack/blob/main/SMALL-BUSINESS.md) — 10人未満かつ売上100万米ドル未満の企業の無料利用。',
+          '[ネットワークの透明性](https://stratosort.com/docs/NETWORK_TRANSPARENCY.html) — アプリが行える接続の一覧。',
+          '[ユーザーガイド](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/USER_GUIDE.md) — 命名ルール、5件での試用、推奨される始め方。',
+          '[アーキテクチャのドキュメント](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/ARCHITECTURE.md) — ドキュメント抽出器とOCRデータ。',
+          '[Llama 3.2のモデルカード](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — 公式にサポートされる言語。',
+          '[Qwen2.5-7B-Instructのモデルカード](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) — 多言語対応。',
+          '[all-MiniLM-L6-v2のモデルカード](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) — 埋め込みモデルの言語。',
+          '[Hazel](https://www.noodlesoft.com/)と[File Juggler](https://www.filejuggler.com/) — MacとWindows向けのルールベースのファイル自動化。',
           '[インストールガイド](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — インストーラーと、オフライン・エアギャップ環境へのインストール。',
         ],
       },
@@ -1580,13 +1756,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-10',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-10',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/stratosort-review-hero-zh.webp',
     title: 'StratoSort评测：适用于Mac、Windows和Linux的本地AI文件整理工具',
     seoTitle: 'StratoSort评测：跨平台本地AI文件整理应用',
-    intro: 'StratoSort是一款桌面应用，按文件内容整理文件，同时可作为针对你文档的私密搜索、问答和知识图谱工具，所用的语言模型通过llama.cpp在你自己的电脑上运行。据其文档称，只有在你批准后才会移动文件。本评测梳理其官网、文档和GitHub仓库记载的内容、本地运行的界线、许可证如何限制商业使用，以及它与目录中同类工具的对比。',
+    intro: 'StratoSort是一款桌面应用，按文件内容整理文件，同时可作为针对你文档的私密搜索、问答和知识图谱工具，所用的语言模型通过llama.cpp在你自己的电脑上运行。据其文档称，只有在你批准后才会移动文件。本评测梳理其官网、文档和GitHub仓库记载的内容、本地运行的界线、许可证对个人、小型企业和大型机构分别如何规定，以及它与目录中同类工具的对比。',
     metaDescription: 'StratoSort评测：适用于Mac、Windows和Linux的AI文件整理应用，本地运行llama.cpp模型，安装后可离线使用。许可、隐私与限制，已链接实测文章。',
     twitterDescription: 'StratoSort评测：在Mac、Windows和Linux上本地重命名、整理和搜索文件的AI工具。个人使用免费。隐私、许可、限制与替代方案。',
     audience: '文档、扫描件、图片和音频文件夹杂乱、希望由AI建议文件名和文件夹、又不想把文件上传到云服务的用户——涵盖安装、模型、隐私、许可、限制和替代方案。',
@@ -1609,7 +1785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**StratoSort是一款适用于Mac、Windows和Linux的桌面AI文件整理工具，其语言模型通过llama.cpp在你自己的电脑上运行，据其文档称，安装后无需联网即可使用。** 个人及其他非商业用途在PolyForm Noncommercial许可证下免费；商业使用需要付费许可。最新版本为2026年11月1日发布的5.1.2。本评测依据开发者公开的官网、文档和GitHub仓库；唯一的第一手测试见所链接的实测文章。',
+    leadAnswerBlock: '**StratoSort是一款适用于Mac、Windows和Linux的桌面应用，据其文档称，它用在你自己电脑上运行的语言模型来整理和搜索文件；据开发者称，个人使用和符合条件的小型企业免费，大型机构需要购买付费许可。** 最新版本为5.6.0，发布页标注日期为2026年12月23日（2026年12月23日读取）。本评测依据开发者公开的官网、文档和GitHub仓库；唯一的第一手测试见所链接的实测文章。',
     quickAnswerTop: {
       zh: {
         question: 'StratoSort是本地AI文件整理工具吗？',
@@ -1617,10 +1793,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '它读取文档、电子表格、图片、扫描件、音频和视频，建议文件名和文件夹；据官网称，每次移动都可以复核并撤销。',
           '首次启动会下载约7 GB（Base配置）或约10 GB（Better Quality配置）的模型，也可以跳过。',
-          '提供Windows、macOS和Linux安装包；官方标明的最低内存为8 GB。',
+          '提供Windows、macOS和Linux安装包；官方标明的最低内存为8 GB。据开发者称，个人使用免费，上一个纳税年度营业额低于100万美元且不足10人的企业（含关联公司）也可免费使用；请查看许可文件（不构成法律意见）。',
           '默认开启检查GitHub上新版本的功能，可在设置中关闭。',
         ],
-        updatedDate: '2026-11-10',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1630,6 +1806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'StratoSort是什么', anchor: 'what-is-stratosort' },
       { label: '入门步骤', anchor: 'how-to-get-started' },
       { label: '功能', anchor: 'features' },
+      { label: '命名规则与安全的首次试用', anchor: 'naming-first-run' },
       { label: '模型与硬件', anchor: 'models-hardware' },
       { label: '隐私、许可与费用', anchor: 'privacy' },
       { label: '来自开发者', anchor: 'from-the-maker' },
@@ -1660,7 +1837,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '本地说法：模型在设备上运行；模型下载、更新检查以及你添加的任何云端服务商会使用互联网。',
           '开发者：Kennedy Applied Sciences, Inc.，代码公开在GitHub的iLevyTate账号下。',
-          '维护状态：本评测所依据的版本5.1.2于2026年11月1日发布；此后最新版本5.4.1（2026年11月19日）和仓库（2026年11月21日）均有更新，说明项目仍在积极开发。',
+          '许可（据开发者称）：个人及其他非商业使用免费；根据其对小型企业的许可，上一个纳税年度营业额低于100万美元且不足10人的企业（含关联公司）在自身内部工作中也免费；其他机构需要按报价购买付费许可。请查看许可文件；这不构成法律意见。',
+          '维护状态：最新版本为5.6.0，GitHub发布页标注日期为2026年12月23日，仓库也在同一天更新（2026年12月23日读取），这表明项目似乎仍在积极开发。',
           'Knowledge OS：开发者称，搜索、问答和图谱部分约占应用功能的一半，是内置的RAG系统（Cmd+K）；搜索既能匹配发票号等确切字词，也能按含义匹配。',
           '不足：目前只有一次第一手测试（见实测文章），公开项目还很年轻，模型首次下载体积大。',
         ],
@@ -1707,10 +1885,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '平台': '源代码',
-            '获取方式': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm Noncommercial 1.0.0',
+            '获取方式': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm NC 1.0.0',
           },
         ],
-        note: '安装包体积较大（Linux的.deb约534 MB），每个版本都附有SHA-256校验文件。开发者称，Windows安装包由Kennedy Applied Sciences, Inc.签名，Mac版本自4.0.0版起已通过公证。',
+        note: '安装包体积较大（版本5.6.0的Linux amd64 .deb约590 MB），每个版本都附有SHA-256校验文件。README称，Windows安装包使用Authenticode签名，Mac版本由Kennedy Applied Sciences, Inc.签名并经过公证。PromptQuorum没有核查这些签名。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1718,12 +1896,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['属性', 'StratoSort'],
         rows: [
           { '属性': '平台', 'StratoSort': 'Windows、macOS和Linux桌面版' },
-          { '属性': '价格', 'StratoSort': '非商业使用免费；商业使用付费' },
+          { '属性': '价格', 'StratoSort': '据开发者称：个人和符合条件的小企业免费' },
           { '属性': '许可', 'StratoSort': '源代码可见，PolyForm Noncommercial 1.0.0' },
           { '属性': '运行方式', 'StratoSort': '在你的电脑上用llama.cpp运行；仅在你提供密钥时使用云端' },
           { '属性': '内存', 'StratoSort': '最低8 GB内存；GPU可选' },
           { '属性': '输入类型', 'StratoSort': '文档、电子表格、图片、扫描件、音频、视频' },
           { '属性': '撤销', 'StratoSort': '据开发者称，每次建议的移动都可以复核并撤销' },
+          { '属性': '最新版本', 'StratoSort': '5.6.0，标注日期2026年12月23日' },
           { '属性': '开发者', 'StratoSort': 'Kennedy Applied Sciences, Inc.' },
         ],
         note: '开发者网站未提及，表示未知，而不是不支持。',
@@ -1734,7 +1913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSort是一款读取内容、而不只是文件名的文件整理工具。** 它查看文档、电子表格、图片、扫描件、音频和视频的内部，建议名称和文件夹，并把文件移入你用日常语言描述的“Smart Folders”。',
           '仓库名为StratoSortStack，并自称是原版StratoSort的继任者；官网和本评测使用StratoSort这个名称。除整理之外，应用还有一个搜索、问答和图谱部分，开发者称之为Knowledge OS，并称其约占应用功能的一半，另外还有一个可选的本地MCP服务器。',
-          '本评测依据官网、文档、隐私政策和GitHub仓库，PromptQuorum 另在一台24 GB的M4 Pro Mac上进行了一次第一手测试（见相关阅读）：试运行、逐个文件审核和一次文件移动均可用，但匹配结果参差不齐。那只是初步试用，而非完整评估，因此这里仍不对应用命名和整理文件的效果以及运行速度做评级。',
+          '本评测依据官网、文档、隐私政策和GitHub仓库（2026年12月23日读取，版本5.6.0），PromptQuorum另在一台24 GB的M4 Pro Mac上进行了一次第一手测试（见相关阅读）：试运行、逐个文件审核和一次文件移动均可用，但匹配结果参差不齐。那只是初步试用，而非完整评估，因此这里仍不对应用命名和整理文件的效果以及运行速度做评级。',
         ],
       },
       howToGetStarted: {
@@ -1775,7 +1954,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**内置搜索与问答（本地RAG系统）。** 据开发者称，StratoSort会在本地为提取出的文件内容建立索引，针对问题检索相关内容并交给模型，由模型依据你的文档作答并注明来源文件。在Mac上按Cmd+K或点击Knowledge OS即可打开。搜索结合向量相似度与关键词搜索，因此发票号等确切字词和含义相近的内容都能匹配。为此不需要其他应用或MCP。',
           '**音频和视频。** 语音由Whisper转写，转写文字与你的文档一起建立索引。',
           '**知识图谱。** 三种视图：Relate（聚类和相似度链接）、Atlas（向量嵌入的地图，可框选文件进行移动、打标签或转为Smart Folder）和Timeline。',
+          '**文件类型。** README列出了100多种受支持的文件类型。旧版.xls、.ppt和.psd文件只按文件名和日期整理，.rar、.7z和.bz2压缩包只按名称处理。',
+          '**Smart Folders的导入与导出。** 版本5.6.0可以从CSV或JSON文件导入和导出Smart Folders设置；据发布说明，在添加任何内容之前会先显示标出冲突的预览。',
           '**MCP服务器。** 可选的本地服务器，只读且绑定到127.0.0.1，让Claude Desktop、Cursor和Zed等工具查询你的文件；据开发者称，连接的客户端只会得到摘要和引用，不会得到原始文件。',
+        ],
+      },
+      namingFirstRun: {
+        id: 'naming-first-run',
+        title: '命名规则与安全的首次试用',
+        content: [
+          '**你可以自己决定重命名后的样式，并在处理一大批文件之前先试5个。** 以下内容来自用户指南（User Guide），读取于2026年12月23日；PromptQuorum没有测试这些功能。',
+        ],
+        items: [
+          '**命名规则。** 有一个默认设置，适用于建议的名称、文件夹监视和重新分析：subject-date、date-subject、project-subject-date、category-subject或keep-original，再加上YYYY-MM-DD之类的日期格式、大小写方式和分隔符。',
+          '**5个文件的试用。** 当你添加20个或更多文件，且自上次更改以来还没有试用过你的Smart Folders时，应用会询问是否先分析5个文件；样本包含这一批中各种类型的文件，并且不会移动任何文件。',
+          '**推荐的起步方式。** 用户指南建议使用Base配置、开启Auto-organize、置信度设置约75%至85%、subject-date命名规则、YYYY-MM-DD日期和简单分隔符，然后先处理一小批，再扩大规模。',
+          '**撤销。** 指南指出，如果结果不对，可使用Organize和Complete视图中的Undo和Redo。',
         ],
       },
       modelsHardware: {
@@ -1784,6 +1978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSort提供两种模型配置，均为GGUF文件。** Base配置使用Llama-3.2-3B-Instruct处理文本、llava-v1.6-mistral-7b处理视觉、all-MiniLM-L6-v2生成嵌入向量，合计约7 GB。Better Quality配置换用Qwen2.5-7B-Instruct和nomic-embed-text-v1.5，合计约10 GB。',
           '文档标明最低内存为8 GB，并建议Better Quality使用16 GB内存和8 GB显存的GPU。GPU是可选的：应用可使用NVIDIA CUDA、Apple Metal或Vulkan，否则回退到CPU。Whisper语音模型（约150 MB）只在你安装时才下载。这里没有复现任何速度或准确度数据。',
+          '**不同的内置模型支持的语言不同。** Meta的模型卡列出英语、德语、法语、意大利语、葡萄牙语、印地语、西班牙语和泰语为Llama 3.2（Base配置的文本模型）正式支持的语言，其中没有中文，但该模型卡补充说Llama 3.2的训练涵盖更广泛的语言。Qwen2.5-7B-Instruct（Better Quality）的模型卡在29种以上的语言中列出了中文、日语和韩语。嵌入模型all-MiniLM-L6-v2的模型卡列出英语，架构文档则称OCR只使用随安装包提供的英文数据。PromptQuorum没有测试中文、日文或韩文的文档和扫描件，因此如果你的文件是这些语言，请先用少量样本试一试。',
         ],
       },
       privacy: {
@@ -1791,8 +1986,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私、许可与费用',
         content: [
           '**隐私政策称，应用在你的电脑上运行，在标准配置下文档内容、文件路径、嵌入向量和搜索查询不会离开电脑。** 它还称应用不包含会回传数据的分析、遥测、崩溃报告或功能开关服务，网站也没有账号或同步服务。',
-          '网络文档列出了应用可能发起的连接：从huggingface.co下载模型、在GitHub上检查新版本，以及一次性下载语音模型。开发者称，视觉运行组件和OCR语言数据随安装包一起提供，只有在内置文件缺失时才会作为备用方案下载，因此在正常使用中，这些附加组件里只有语音模型需要一次性下载，而且只在你选择安装时才下载。在已安装的版本中，版本检查默认开启，可在设置中关闭。除非你添加自己的Anthropic或兼容OpenAI的密钥，否则云端AI保持关闭；添加后，你发送的文本会按该服务商自己的条款交给它。代码是公开的，PromptQuorum没有检查网络流量，因此这些说法出自开发者自己。',
-          '许可证为PolyForm Noncommercial 1.0.0，属于源代码可见，而不是开源。个人及其他非商业使用免费，包含全部功能；商业使用需要向Kennedy Applied Sciences, Inc.购买按席位计费的付费许可，通过电子邮件报价，没有公布价格。',
+          '网络文档列出了应用可能发起的连接：从huggingface.co下载模型、在GitHub上检查新版本，以及一次性下载语音模型。开发者称，视觉运行组件和OCR语言数据随安装包一起提供，只有在内置文件缺失时才会作为备用方案下载，因此在正常使用中，这些附加组件里只有语音模型需要一次性下载，而且只在你选择安装时才下载。在已安装的版本中，版本检查默认开启，可在设置中关闭。除非你添加自己的Anthropic或兼容OpenAI的密钥，否则云端AI保持关闭；添加后，文档文本、转写内容和对话片段可能会按该服务商自己的条款发送给它；发送图片和视频帧是另一个开关，默认关闭。README还提到云端AI有每月支出上限。代码是公开的，PromptQuorum没有检查网络流量，因此这些说法出自开发者自己。',
+          '许可证为PolyForm Noncommercial 1.0.0，属于源代码可见，而不是开源。个人及其他非商业使用免费，包含全部功能。仓库中还有一份面向小型企业的许可：在上一个纳税年度营业额低于100万美元、人数不足10人（连同关联公司一起计算）的企业，可以免费将StratoSort用于自己的内部工作。许可证文本将六类组织（非营利、教育、公共研究、公共安全或健康、环境保护和政府机构）不论规模都视为非商业，开发者称对此从严解释。其他组织需要向Kennedy Applied Sciences, Inc.购买付费的组织许可，按席位通过电子邮件报价，一次性付费并包含12个月的更新，没有公布价格。面向小型企业的可选支持者许可每个席位99美元，一次性付费，附带签名密钥和发票。价格为税前美元。这些条款来自仓库中的LICENSE、SMALL-BUSINESS.md和docs/COMMERCIAL.md，读取于2026年12月23日；许可以购买时签署的协议为准，这不构成法律意见。',
         ],
       },
       fromTheMaker: {
@@ -1816,9 +2011,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '局限 / 注意事项': '首次下载约7 GB或更多；PromptQuorum没有检查网络流量。',
           },
           {
-            '优势': '个人使用免费',
-            '实际使用中的意义': '非商业使用包含全部功能，无需付费。',
-            '局限 / 注意事项': '商业使用需要付费许可，没有公布价格。',
+            '优势': '个人和小型企业免费',
+            '实际使用中的意义': '据开发者称，非商业使用，以及符合条件、不足10人且营业额低于100万美元的企业，包含全部功能，无需付费（不构成法律意见）。',
+            '局限 / 注意事项': '据开发者称，大型机构需要付费许可，没有公布价格。',
           },
           {
             '优势': '读取文件内容',
@@ -1837,8 +2032,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优势': '积极开发',
-            '实际使用中的意义': '版本5.1.2于2026年11月1日发布。',
-            '局限 / 注意事项': '首个公开版本发布不久，长期记录较短。',
+            '实际使用中的意义': '版本5.6.0于2026年12月23日发布。',
+            '局限 / 注意事项': '公开记录较短：更新日志将1.1.0版标注为2026年1月23日。',
           },
         ],
       },
@@ -1854,7 +2049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '应用': 'StratoSort',
             '平台': 'Windows、Mac、Linux',
-            '价格与许可': '非商业免费，PolyForm NC',
+            '价格与许可': '据开发者称：符合条件者免费，PolyForm NC',
             '定位': '文件整理、搜索和问答',
             '主要区别': '按内容整理；本地llama.cpp；可复核并撤销',
           },
@@ -1887,7 +2082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '适合使用StratoSort的人',
         items: [
           '**文件夹杂乱的人。** 下载内容、扫描件和截图会得到可供你复核的名称和文件夹。',
-          '**注重隐私的家庭用户。** 据文档称，模型在电脑上运行，而且使用免费。',
+          '**注重隐私的个人和小型企业。** 据文档称，模型在电脑上运行；据开发者称，个人使用免费；不足10人且营业额低于100万美元的企业，仅在符合许可条件时免费（不构成法律意见）。',
           '**Linux用户。** 除Windows和Mac外，也提供Linux安装包。',
           '**同时需要搜索的人。** 语义搜索和文档问答都在同一个应用里。',
         ],
@@ -1896,7 +2091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '不适合使用StratoSort的人',
         items: [
-          '**没有许可的企业。** 在PolyForm Noncommercial下，商业使用需要付费许可。',
+          '**没有许可的大型机构。** 据开发者称，10人及以上或上一个纳税年度营业额达到100万美元及以上的组织，在自身工作中需要付费许可，除非许可证文本将其视为非商业组织；不构成法律意见。',
           '**需要开源代码的人。** 该许可证是源代码可见，不属于OSI认可的开源。',
           '**内存不足8 GB的电脑。** 这是官方标明的最低要求。',
         ],
@@ -1911,7 +2106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '我可以在工作中使用吗？',
-            a: '只有获得商业许可才可以。PolyForm Noncommercial许可证涵盖个人及其他非商业使用；开发者通过电子邮件为商业用途按席位报价。',
+            a: '这取决于组织的类型。开发者称，个人及其他非商业使用免费，上一个纳税年度营业额低于100万美元且不足10人（连同关联公司一起计算）的企业也免费；其他组织需要购买付费的组织许可，按席位通过电子邮件报价。在工作中使用之前，请先查看仓库中的LICENSE、SMALL-BUSINESS.md和docs/COMMERCIAL.md；这不构成法律意见。',
           },
           {
             q: '我可以改用云端模型吗？',
@@ -1926,6 +2121,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '官网称，每次建议的移动都可以复核并撤销。PromptQuorum没有测试撤销功能，因此请为重要文件夹保留备份。',
           },
           {
+            q: 'StratoSort可以读取哪些文件类型？',
+            a: 'README列出了100多种文件类型，涵盖文档、文本和代码、图片、音频、视频、压缩包以及3D和设计文件。据README称，旧版.xls、.ppt和.psd文件只按文件名和日期整理，.rar、.7z和.bz2压缩包只按名称处理；把旧的Office文件另存为.xlsx或.pptx后，应用就能读取其内容。PromptQuorum没有测试对各种文件类型的支持范围。',
+          },
+          {
+            q: '如何安全地试用StratoSort？',
+            a: '用户指南建议先处理一小批文件，检查结果后再扩大规模；添加20个或更多文件时，应用会提议先分析5个，并且不会移动任何文件。请在文件夹的副本上操作，并为重要文件夹保留备份，因为PromptQuorum没有测试撤销功能。',
+          },
+          {
+            q: 'StratoSort能处理中文等其他语言的文档吗？',
+            a: '并非每种语言都有依据。Meta的模型卡列出英语、德语、法语、意大利语、葡萄牙语、印地语、西班牙语和泰语为Llama 3.2（Base配置的文本模型）正式支持的语言，其中没有中文，但模型卡补充说其训练涵盖更广泛的语言；Qwen2.5-7B-Instruct（Better Quality）的模型卡在29种以上的语言中列出了中文、日语和韩语；架构文档则称OCR只使用随安装包提供的英文数据。PromptQuorum没有测试中文文件，因此请先用少量样本试一试。',
+          },
+          {
+            q: 'StratoSort与Hazel或File Juggler这类基于规则的工具有什么不同？',
+            a: '据其官网称，Hazel（Mac）按“according to the rules you create”（你创建的规则）整理文件，File Juggler（Windows）运行文件自动化规则，其中包括读取文件内容的规则。据文档称，使用StratoSort时，你用日常语言描述每个目标文件夹，应用则建议名称和文件夹供你批准。PromptQuorum没有对比它们的结果。',
+          },
+          {
             q: '谁开发了StratoSort？',
             a: '由Kennedy Applied Sciences, Inc.发布，代码位于GitHub账号iLevyTate下。',
           },
@@ -1935,8 +2146,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content: [
-          '如果你想让AI为Mac、Windows或Linux电脑上一堆杂乱的文档、扫描件和图片建议名称和文件夹，并且据文档称模型在本机运行、先征得你的批准，StratoSort是个合适的选择。个人使用免费，本月刚有新版本发布。',
-          '需要注意的是许可证、首次下载体积大、项目公开不久，以及PromptQuorum无法核实的说法。在用它处理你的档案之前，请先在某个文件夹的副本上试用。',
+          '如果你想让AI为Mac、Windows或Linux电脑上一堆杂乱的文档、扫描件和图片建议名称和文件夹，并且据文档称模型在本机运行、先征得你的批准，StratoSort是个合适的选择。据开发者称，个人使用和符合许可条件的小型企业免费（不构成法律意见），并于2026年12月23日发布了版本5.6.0。',
+          '需要注意的是大型机构的许可、首次下载体积大、公开记录较短，以及PromptQuorum无法核实的说法。在用它处理你的档案之前，请先在某个文件夹的副本上试用。',
         ],
       },
       sources: {
@@ -1947,7 +2158,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[文档](https://stratosort.com/docs/) — 配置、模型配置和网络透明度。',
           '[隐私政策](https://stratosort.com/privacy.html) — 数据处理。',
           '[GitHub仓库](https://github.com/iLevyTate/StratoSortStack) — README、许可证和源代码。',
-          '[GitHub Releases](https://github.com/iLevyTate/StratoSortStack/releases) — 安装包文件和版本5.1.2的发布日期。',
+          '[GitHub Releases](https://github.com/iLevyTate/StratoSortStack/releases) — 安装包文件、发布说明和版本5.6.0的发布日期。',
+          '[企业许可](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/COMMERCIAL.md) — 谁需要付费、组织许可和支持者许可。',
+          '[小型企业许可](https://github.com/iLevyTate/StratoSortStack/blob/main/SMALL-BUSINESS.md) — 不足10人且营业额低于100万美元的企业可免费使用。',
+          '[网络透明度](https://stratosort.com/docs/NETWORK_TRANSPARENCY.html) — 应用可能发起的每一种连接。',
+          '[用户指南](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/USER_GUIDE.md) — 命名规则、5个文件的试用和推荐的起步方式。',
+          '[架构文档](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/ARCHITECTURE.md) — 文档提取器和OCR数据。',
+          '[Llama 3.2模型卡](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — 正式支持的语言。',
+          '[Qwen2.5-7B-Instruct模型卡](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) — 多语言支持。',
+          '[all-MiniLM-L6-v2模型卡](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) — 嵌入模型的语言。',
+          '[Hazel](https://www.noodlesoft.com/)和[File Juggler](https://www.filejuggler.com/) — 面向Mac和Windows的基于规则的文件自动化。',
           '[安装指南](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — 安装包以及离线与气隙安装。',
         ],
       },
@@ -1958,7 +2178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[AI File Sorter评测](/zh/power-local-llm/ai-file-sorter-review) — 一款提议文件夹和文件名的开源应用。',
           '[Hyperlink (Nexa AI)评测](/zh/power-local-llm/hyperlink-nexa-review) — 适用于Mac和Windows的本地文件搜索和问答。',
           '[AnythingLLM评测](/zh/power-local-llm/anythingllm-review) — 可搭配本地或云端模型的文档问答工作区。',
-          '[StratoSort 实测](/zh/power-local-llm/stratosort-hands-on-test) — 在24 GB的M4 Pro Mac上的第二次测试：移动任何文件之前的试运行、参差不齐的匹配结果，以及通过MCP连接另一款本地AI应用；每条陈述都标注了其依据类型。',
+          '[StratoSort实测](/zh/power-local-llm/stratosort-hands-on-test) — 在24 GB的M4 Pro Mac上的第二次测试：移动任何文件之前的试运行、参差不齐的匹配结果，以及通过MCP连接另一款本地AI应用；每条陈述都标注了其依据类型。',
           '[完整的Local LLM Software Directory](/zh/directory) — 涵盖多个平台的本地AI工具的更广泛目录。',
         ],
       },
@@ -1968,14 +2188,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-10',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-10',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/stratosort-review-hero-es.webp',
     title: 'Reseña de StratoSort: organizador de archivos con IA local para Mac, Windows y Linux',
     seoTitle: 'Reseña de StratoSort: organizador de archivos con IA local',
-    intro: 'StratoSort es una app de escritorio que ordena los archivos según lo que contienen y que sirve además como herramienta privada de búsqueda, chat y grafo de conocimiento sobre tus documentos, con modelos de lenguaje que se ejecutan en tu propio ordenador mediante llama.cpp. Según su documentación, solo mueve los archivos después de que lo apruebes. Esta reseña resume lo que dicen la web, la documentación y el repositorio de GitHub del fabricante, dónde termina la ruta local, cómo limita la licencia el uso comercial y cómo se compara StratoSort con herramientas similares del directorio.',
-    metaDescription: 'Reseña de StratoSort: organizador de archivos con IA para Mac, Windows y Linux con modelos llama.cpp locales, sin conexión tras instalar. Prueba práctica enlazada.',
+    intro: 'StratoSort es una app de escritorio que ordena los archivos según lo que contienen y que sirve además como herramienta privada de búsqueda, chat y grafo de conocimiento sobre tus documentos, con modelos de lenguaje que se ejecutan en tu propio ordenador mediante llama.cpp. Según su documentación, solo mueve los archivos después de que lo apruebes. Esta reseña resume lo que dicen la web, la documentación y el repositorio de GitHub del fabricante, dónde termina la ruta local, qué permite la licencia a particulares, pequeñas empresas y organizaciones más grandes y cómo se compara StratoSort con herramientas similares del directorio.',
+    metaDescription: 'Reseña de StratoSort: organizador de archivos con IA para Mac, Windows y Linux, modelos llama.cpp locales, offline tras instalar. Prueba práctica enlazada.',
     twitterDescription: 'Reseña de StratoSort: IA local que renombra, ordena y busca tus archivos en Mac, Windows y Linux. Gratis para uso personal. Privacidad, licencia, límites y alternativas.',
     audience: 'Personas con carpetas desordenadas de documentos, escaneos, imágenes y audio que quieren nombres y carpetas sugeridos por IA sin subir archivos a un servicio en la nube — cubre instalación, modelos, privacidad, licencia, límites y alternativas.',
     readTime: '8 min de lectura',
@@ -1997,7 +2217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**StratoSort es un organizador de archivos con IA para Mac, Windows y Linux cuyos modelos de lenguaje se ejecutan en tu propio ordenador mediante llama.cpp y que, según su documentación, funciona sin internet una vez instalado.** Es gratis para uso personal y otros usos no comerciales con la licencia PolyForm Noncommercial; el uso comercial requiere una licencia de pago. La versión más reciente es la 5.1.2, del 1 de noviembre de 2026. Esta reseña se basa en la web, la documentación y el repositorio de GitHub del fabricante; la única sesión de primera mano está en la prueba práctica enlazada.',
+    leadAnswerBlock: '**StratoSort es una app de escritorio para Mac, Windows y Linux que ordena y busca archivos con modelos que, según su documentación, se ejecutan en tu ordenador; según el fabricante, es gratis para uso personal y pequeñas empresas elegibles; las organizaciones más grandes necesitan una licencia de pago.**',
     quickAnswerTop: {
       es: {
         question: '¿Es StratoSort un organizador de archivos con IA local?',
@@ -2005,10 +2225,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Lee documentos, hojas de cálculo, imágenes, escaneos, audio y vídeo, sugiere nombres y carpetas; según la web, cada movimiento se puede revisar y deshacer.',
           'El primer inicio descarga modelos de unos 7 GB (perfil Base) o unos 10 GB (perfil Better Quality), salvo que los omitas.',
-          'Hay instaladores para Windows, macOS y Linux; 8 GB de RAM es el mínimo indicado.',
+          'Hay instaladores para Windows, macOS y Linux; 8 GB de RAM es el mínimo indicado. Según el fabricante, el uso es gratis para fines personales y para una empresa de menos de 10 personas y menos de 1.000.000 de dólares estadounidenses de ingresos en su ejercicio fiscal anterior, afiliadas incluidas; consulta los archivos de licencia (no es asesoramiento legal).',
           'La comprobación de nuevas versiones en GitHub está activada por defecto y se puede desactivar en Ajustes.',
         ],
-        updatedDate: '2026-11-10',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2018,6 +2238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qué es StratoSort', anchor: 'what-is-stratosort' },
       { label: 'Primeros pasos', anchor: 'how-to-get-started' },
       { label: 'Funciones', anchor: 'features' },
+      { label: 'Nombres y una primera prueba segura', anchor: 'naming-first-run' },
       { label: 'Modelos y hardware', anchor: 'models-hardware' },
       { label: 'Privacidad, licencia y coste', anchor: 'privacy' },
       { label: 'Del desarrollador', anchor: 'from-the-maker' },
@@ -2048,7 +2269,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Afirmación de uso local: los modelos se ejecutan en el dispositivo; las descargas de modelos, las comprobaciones de actualizaciones y cualquier proveedor en la nube que añadas usan internet.',
           'Fabricante: Kennedy Applied Sciences, Inc., con el código público en GitHub bajo iLevyTate.',
-          'Mantenimiento: la versión 5.1.2, que cubre esta reseña, salió el 1 de noviembre de 2026; desde entonces se han actualizado la última versión, 5.4.1 (19 de noviembre de 2026), y el repositorio (21 de noviembre de 2026), así que el proyecto se desarrolla de forma activa.',
+          'Licencia, según el fabricante: gratis para uso personal y otros usos no comerciales y, según su permiso para pequeñas empresas, para una empresa de menos de 10 personas y menos de 1.000.000 de dólares estadounidenses de ingresos en su ejercicio fiscal anterior, afiliadas incluidas, para su propio trabajo interno; las demás organizaciones necesitan una licencia de pago con presupuesto previo. Consulta los archivos de licencia; no es asesoramiento legal.',
+          'Mantenimiento: la versión 5.6.0 es la más reciente y su página de versiones de GitHub la fecha el 23 de diciembre de 2026; el repositorio se actualizó el mismo día (leído el 23 de diciembre de 2026), lo que apunta a un desarrollo activo.',
           'Knowledge OS: el desarrollador dice que la parte de búsqueda, chat y grafo supone cerca de la mitad de lo que hace la app y es un sistema RAG integrado (Cmd+K); la búsqueda encuentra términos exactos, como números de factura, además de coincidencias por significado.',
           'Carencias: hasta ahora solo una sesión de primera mano (ver la prueba práctica), es un proyecto público joven y los modelos requieren una primera descarga grande.',
         ],
@@ -2063,7 +2285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Plataforma: 'Windows',
-            'Dónde conseguirla': '[Descargar para Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — instalador .exe para x64 o arm64, o un .zip',
+            'Dónde conseguirla': '[Descargar para Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — .exe (x64, arm64) o .zip',
           },
           {
             Plataforma: 'Mac',
@@ -2083,11 +2305,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Vídeo de demostración',
-            'Dónde conseguirla': '[Vídeo de demostración de StratoSort](https://stratosort.com/assets/strato-ad.mp4) — mp4 breve del desarrollador',
+            'Dónde conseguirla': '[Vídeo de demostración de StratoSort](https://stratosort.com/assets/strato-ad.mp4) — mp4 del desarrollador',
           },
           {
             Plataforma: 'Instalación aislada de la red',
-            'Dónde conseguirla': '[Guía de instalación: instalación aislada de la red](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — para equipos que nunca se conectan a internet',
+            'Dónde conseguirla': '[Guía de instalación aislada](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — equipos sin internet',
           },
           {
             Plataforma: 'Política de privacidad',
@@ -2095,10 +2317,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Código fuente',
-            'Dónde conseguirla': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm Noncommercial 1.0.0',
+            'Dónde conseguirla': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm NC 1.0.0',
           },
         ],
-        note: 'Los archivos del instalador son grandes (el .deb de Linux ocupa unos 534 MB) y cada versión incluye archivos de suma de comprobación SHA-256. El desarrollador dice que los instaladores de Windows están firmados por Kennedy Applied Sciences, Inc. y que las compilaciones de Mac están notarizadas desde la versión 4.0.0.',
+        note: 'Los archivos del instalador son grandes (el .deb de Linux amd64 de la versión 5.6.0 ocupa unos 590 MB) y cada versión incluye archivos de suma de comprobación SHA-256. Según el README, los instaladores de Windows están firmados con Authenticode y las compilaciones de Mac están firmadas y notarizadas por Kennedy Applied Sciences, Inc. PromptQuorum no comprobó las firmas.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2106,12 +2328,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Atributo', 'StratoSort'],
         rows: [
           { Atributo: 'Plataforma', StratoSort: 'Escritorio Windows, macOS y Linux' },
-          { Atributo: 'Precio', StratoSort: 'Gratis para uso no comercial; de pago para comercial' },
+          { Atributo: 'Precio', StratoSort: 'Fabricante: gratis personal y pymes que cumplan' },
           { Atributo: 'Licencia', StratoSort: 'Código disponible, PolyForm Noncommercial 1.0.0' },
           { Atributo: 'Ejecución', StratoSort: 'En tu ordenador con llama.cpp; nube solo con tu clave' },
           { Atributo: 'Memoria', StratoSort: 'Mínimo 8 GB de RAM; GPU opcional' },
-          { Atributo: 'Tipos de entrada', StratoSort: 'Documentos, hojas de cálculo, imágenes, escaneos, audio, vídeo' },
-          { Atributo: 'Deshacer', StratoSort: 'Según el fabricante, cada movimiento sugerido se puede revisar y deshacer' },
+          { Atributo: 'Tipos de entrada', StratoSort: 'Documentos, hojas de cálculo, imágenes, escaneos, multimedia' },
+          { Atributo: 'Deshacer', StratoSort: 'Según el fabricante, se puede revisar y deshacer' },
+          { Atributo: 'Última versión', StratoSort: '5.6.0, fechada el 23 de diciembre de 2026' },
           { Atributo: 'Fabricante', StratoSort: 'Kennedy Applied Sciences, Inc.' },
         ],
         note: 'Que la web del fabricante no mencione algo significa desconocido, no no compatible.',
@@ -2122,7 +2345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSort es un organizador de archivos que lee el contenido, no solo los nombres.** Mira dentro de documentos, hojas de cálculo, imágenes, escaneos, audio y vídeo, sugiere un nombre y una carpeta, y mueve los archivos a «Smart Folders» que describes en lenguaje natural.',
           'El repositorio se llama StratoSortStack y se describe como el sucesor del StratoSort original; la web y esta reseña usan el nombre StratoSort. Además de ordenar, la app tiene una parte de búsqueda, chat y grafo que el desarrollador llama Knowledge OS y describe como cerca de la mitad de lo que hace, y un servidor MCP local opcional.',
-          'Esta reseña se basa en la web, la documentación, la política de privacidad y el repositorio de GitHub. PromptQuorum también hizo una sesión de primera mano en un Mac M4 Pro de 24 GB (ver Lecturas relacionadas): una simulación, la revisión archivo por archivo y un movimiento funcionaron, pero la clasificación fue irregular. Fue una primera sesión, no una evaluación completa, así que aquí siguen sin valorarse lo bien que la app nombra y ordena los archivos ni lo rápido que funciona.',
+          'Esta reseña se basa en la web, la documentación, la política de privacidad y el repositorio de GitHub, leídos el 23 de diciembre de 2026 (versión 5.6.0). PromptQuorum también hizo una sesión de primera mano en un Mac M4 Pro de 24 GB (ver Lecturas relacionadas): una simulación, la revisión archivo por archivo y un movimiento funcionaron, pero la clasificación fue irregular. Fue una primera sesión, no una evaluación completa, así que aquí siguen sin valorarse lo bien que la app nombra y ordena los archivos ni lo rápido que funciona.',
         ],
       },
       howToGetStarted: {
@@ -2163,7 +2386,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Búsqueda y chat integrados (un sistema RAG local).** Según el desarrollador, StratoSort indexa en local el contenido extraído de los archivos, recupera el material relevante para una pregunta y se lo entrega al modelo, que responde a partir de tus documentos y cita los archivos de origen. En el Mac, pulsa Cmd+K o haz clic en Knowledge OS para abrirlo. La búsqueda combina similitud vectorial con búsqueda por palabras clave, así que encuentra términos exactos, como números de factura, además de coincidencias por significado. Para esto no hace falta ninguna otra app ni MCP.',
           '**Audio y vídeo.** El habla se transcribe con Whisper y las transcripciones se indexan junto con tus documentos.',
           '**Grafo de conocimiento.** Tres vistas: Relate (agrupaciones y enlaces de similitud), Atlas (un mapa de los embeddings vectoriales donde puedes seleccionar archivos con el lazo para moverlos, etiquetarlos o convertirlos en una Smart Folder) y Timeline.',
+          '**Tipos de archivo.** El README enumera más de 100 tipos de archivo compatibles. Los archivos antiguos .xls, .ppt y .psd solo se organizan por nombre de archivo y fecha, y los archivos .rar, .7z y .bz2 solo por nombre.',
+          '**Importar y exportar Smart Folders.** La versión 5.6.0 puede importar y exportar configuraciones de Smart Folders desde un archivo CSV o JSON; según las notas de la versión, antes de añadir nada se muestra una vista previa que marca los conflictos.',
           '**Servidor MCP.** Un servidor local opcional, de solo lectura y limitado a 127.0.0.1, permite que herramientas como Claude Desktop, Cursor y Zed consulten tus archivos; según el desarrollador, los clientes conectados reciben resúmenes y citas, nunca los archivos originales.',
+        ],
+      },
+      namingFirstRun: {
+        id: 'naming-first-run',
+        title: 'Convenciones de nombres y una primera prueba segura',
+        content: [
+          '**Tú decides cómo se ven los archivos renombrados, y la app puede probar cinco archivos antes de un lote grande.** Los siguientes puntos proceden de la guía de usuario (User Guide), leída el 23 de diciembre de 2026; PromptQuorum no los probó.',
+        ],
+        items: [
+          '**Convención de nombres.** Hay un ajuste predeterminado para los nombres sugeridos, la vigilancia de carpetas y el reanálisis: subject-date, date-subject, project-subject-date, category-subject o keep-original, más un formato de fecha como YYYY-MM-DD, un uso de mayúsculas y un separador.',
+          '**Prueba con cinco archivos.** Cuando añades 20 archivos o más y aún no has probado tus Smart Folders desde el último cambio, la app pregunta si quieres analizar primero 5 archivos; la muestra incluye archivos de cada tipo del lote y no se mueve nada.',
+          '**Inicio recomendado.** La guía de usuario recomienda el perfil Base, Auto-organize activado, una confianza de entre el 75 y el 85 %, la convención subject-date, fechas en formato YYYY-MM-DD y separadores sencillos, y luego un lote pequeño antes de ampliar.',
+          '**Deshacer.** La guía indica Undo y Redo en las vistas Organize y Complete si un resultado no es correcto.',
         ],
       },
       modelsHardware: {
@@ -2172,6 +2410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSort incluye dos perfiles de modelos, ambos como archivos GGUF.** El perfil Base usa Llama-3.2-3B-Instruct para texto, llava-v1.6-mistral-7b para visión y all-MiniLM-L6-v2 para embeddings, unos 7 GB en total. El perfil Better Quality los sustituye por Qwen2.5-7B-Instruct y nomic-embed-text-v1.5, unos 10 GB en total.',
           'La documentación indica 8 GB de RAM como mínimo y sugiere 16 GB de RAM y una GPU de 8 GB para Better Quality. La GPU es opcional: la app puede usar NVIDIA CUDA, Apple Metal o Vulkan y recurre a la CPU si no hay GPU. El modelo de voz Whisper (unos 150 MB) solo se descarga cuando lo instalas. Aquí no se reprodujo ninguna cifra de velocidad ni de precisión.',
+          '**La compatibilidad de idiomas varía entre los modelos incluidos.** La ficha del modelo de Meta enumera inglés, alemán, francés, italiano, portugués, hindi, español y tailandés como idiomas admitidos oficialmente para Llama 3.2, el modelo de texto del perfil Base; la ficha añade que Llama 3.2 se entrenó con un conjunto de idiomas más amplio. La ficha de Qwen2.5-7B-Instruct (Better Quality) incluye el japonés y el coreano entre más de 29 idiomas. La ficha del modelo de embeddings all-MiniLM-L6-v2 indica el inglés, y el documento de arquitectura dice que el OCR usa solo datos en inglés incluidos en el instalador. PromptQuorum no probó documentos ni escaneos en japonés o coreano, así que, si tus archivos están en otro idioma, prueba primero con una muestra pequeña.',
         ],
       },
       privacy: {
@@ -2179,8 +2418,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad, licencia y coste',
         content: [
           '**La política de privacidad dice que la app se ejecuta en tu equipo y que el contenido de los documentos, las rutas de archivo, los embeddings y las consultas de búsqueda no salen de él en la configuración estándar.** También dice que la app no incluye analítica, telemetría, informes de fallos ni servicios de feature flags que se comuniquen con el exterior, y que la web no tiene cuentas ni servicio de sincronización.',
-          'La documentación de red enumera las conexiones que puede hacer la app: descargas de modelos desde huggingface.co, una comprobación de nuevas versiones en GitHub y una descarga puntual del modelo de voz. El desarrollador dice que el entorno de visión y los datos de idioma para OCR vienen incluidos en los instaladores y solo se descargan como alternativa si falta un archivo incluido, así que en el uso normal el modelo de voz es la única descarga puntual de esos extras, y solo cuando decides instalarlo. La comprobación de versiones está activada por defecto en las compilaciones instaladas y se puede desactivar en Ajustes. La IA en la nube permanece desactivada salvo que añadas tu propia clave de Anthropic o compatible con OpenAI; entonces el texto que envías va a ese proveedor bajo sus propias condiciones. El código es público y PromptQuorum no examinó el tráfico de red, así que estas afirmaciones son del propio fabricante.',
-          'La licencia es PolyForm Noncommercial 1.0.0, que es de código disponible y no de código abierto. El uso personal y otros usos no comerciales son gratuitos con todas las funciones; el uso comercial requiere una licencia de pago por puesto de Kennedy Applied Sciences, Inc., que se presupuesta por correo electrónico sin precio publicado.',
+          'La documentación de red enumera las conexiones que puede hacer la app: descargas de modelos desde huggingface.co, una comprobación de nuevas versiones en GitHub y una descarga puntual del modelo de voz. El desarrollador dice que el entorno de visión y los datos de idioma para OCR vienen incluidos en los instaladores y solo se descargan como alternativa si falta un archivo incluido, así que en el uso normal el modelo de voz es la única descarga puntual de esos extras, y solo cuando decides instalarlo. La comprobación de versiones está activada por defecto en las compilaciones instaladas y se puede desactivar en Ajustes. La IA en la nube permanece desactivada salvo que añadas tu propia clave de Anthropic o compatible con OpenAI; entonces el texto de los documentos, las transcripciones y los pasajes del chat pueden ir a ese proveedor bajo sus propias condiciones, y el envío de imágenes y fotogramas de vídeo es un interruptor aparte que está desactivado por defecto. El README menciona un límite de gasto mensual para la IA en la nube. El código es público y PromptQuorum no examinó el tráfico de red, así que estas afirmaciones son del propio fabricante.',
+          'La licencia es PolyForm Noncommercial 1.0.0, que es de código disponible y no de código abierto. El uso personal y otros usos no comerciales son gratuitos con todas las funciones. El repositorio incluye además un permiso para pequeñas empresas: una empresa de menos de 10 personas y con menos de 1.000.000 de dólares estadounidenses de ingresos en el ejercicio fiscal anterior, contando a sus empresas afiliadas, puede usar StratoSort gratis para su trabajo interno. El texto de la licencia trata como no comerciales a seis tipos de organizaciones sea cual sea su tamaño (organizaciones sin ánimo de lucro, educativas, de investigación pública, de seguridad o salud pública, de protección ambiental y gubernamentales), algo que el fabricante dice interpretar de forma estricta. Las demás organizaciones necesitan una licencia de organización de pago de Kennedy Applied Sciences, Inc., que se presupuesta por puesto por correo electrónico, se paga una sola vez e incluye 12 meses de actualizaciones, sin precio publicado. Una licencia de apoyo opcional para pequeñas empresas cuesta 99 dólares estadounidenses por puesto, una sola vez, e incluye una clave firmada y una factura. Los precios son en dólares estadounidenses antes de impuestos. Estas condiciones proceden de los archivos LICENSE, SMALL-BUSINESS.md y docs/COMMERCIAL.md del repositorio, leídos el 23 de diciembre de 2026; para una licencia prevalece el acuerdo firmado en la compra, y esto no es asesoramiento jurídico.',
         ],
       },
       fromTheMaker: {
@@ -2204,9 +2443,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limitación / advertencia': 'La primera descarga es de unos 7 GB o más; PromptQuorum no inspeccionó el tráfico de red.',
           },
           {
-            Ventaja: 'Gratis para uso personal',
-            'Qué significa en el uso real': 'Todas las funciones están incluidas sin coste para uso no comercial.',
-            'Limitación / advertencia': 'El uso comercial requiere una licencia de pago sin precio publicado.',
+            Ventaja: 'Gratis para uso personal y pequeñas empresas',
+            'Qué significa en el uso real': 'Según el fabricante, todas las funciones están incluidas sin coste para uso no comercial y para empresas de menos de 10 personas y menos de 1.000.000 de dólares estadounidenses de ingresos que cumplan las condiciones de la licencia (no es asesoramiento legal).',
+            'Limitación / advertencia': 'Según el fabricante, las organizaciones más grandes necesitan una licencia de pago; sin precio publicado.',
           },
           {
             Ventaja: 'Lee el contenido de los archivos',
@@ -2225,8 +2464,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Ventaja: 'Desarrollo activo',
-            'Qué significa en el uso real': 'La versión 5.1.2 salió el 1 de noviembre de 2026.',
-            'Limitación / advertencia': 'La primera versión pública es reciente, así que el historial a largo plazo es corto.',
+            'Qué significa en el uso real': 'La versión 5.6.0 salió el 23 de diciembre de 2026.',
+            'Limitación / advertencia': 'El historial público es corto: el registro de cambios fecha la versión 1.1.0 el 23 de enero de 2026.',
           },
         ],
       },
@@ -2242,7 +2481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: 'StratoSort',
             Plataformas: 'Windows, Mac, Linux',
-            'Precio y licencia': 'Gratis no comercial, PolyForm NC',
+            'Precio y licencia': 'Fabricante: gratis si cumple; PolyForm NC',
             Papel: 'Ordenar, buscar y chatear',
             'Diferencia clave': 'Ordena por contenido; llama.cpp local; revisar y deshacer',
           },
@@ -2275,7 +2514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quién debería usar StratoSort',
         items: [
           '**Personas con carpetas desordenadas.** Las descargas, los escaneos y las capturas reciben nombres y carpetas que puedes revisar.',
-          '**Usuarios domésticos que cuidan su privacidad.** Los modelos se ejecutan en el ordenador, según la documentación, y el uso es gratuito.',
+          '**Particulares y pequeñas empresas que cuidan su privacidad.** Los modelos se ejecutan en el ordenador, según la documentación, y, según el fabricante, el uso es gratuito para fines personales y, para una empresa de menos de 10 personas y menos de 1.000.000 de dólares estadounidenses de ingresos, solo si cumple las condiciones de la licencia (no es asesoramiento legal).',
           '**Usuarios de Linux.** Hay instaladores para Linux además de Windows y Mac.',
           '**Personas que también quieren búsqueda.** La búsqueda semántica y el chat con documentos están en la misma app.',
         ],
@@ -2284,7 +2523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Quién no debería usar StratoSort',
         items: [
-          '**Empresas sin licencia.** El uso comercial requiere una licencia de pago bajo PolyForm Noncommercial.',
+          '**Organizaciones grandes sin licencia.** Según el fabricante, las organizaciones de 10 personas o más, o con 1.000.000 de dólares estadounidenses o más de ingresos en el ejercicio fiscal anterior, necesitan una licencia de pago para su propio trabajo, salvo que el texto de la licencia las trate como no comerciales; no es asesoramiento legal.',
           '**Quien necesite código abierto.** La licencia es de código disponible, no de código abierto según la OSI.',
           '**Ordenadores con menos de 8 GB de RAM.** Ese es el mínimo indicado.',
         ],
@@ -2299,7 +2538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo usarlo en el trabajo?',
-            a: 'Solo con una licencia comercial. La licencia PolyForm Noncommercial cubre el uso personal y otros usos no comerciales; el fabricante presupuesta por correo electrónico licencias comerciales por puesto.',
+            a: 'Depende de la organización. Según el fabricante, el uso personal y otros usos no comerciales son gratuitos, igual que para una empresa de menos de 10 personas y con menos de 1.000.000 de dólares estadounidenses de ingresos en el ejercicio fiscal anterior, contando a sus afiliadas. Las demás organizaciones necesitan una licencia de organización de pago que se presupuesta por puesto por correo electrónico. Consulta los archivos LICENSE, SMALL-BUSINESS.md y docs/COMMERCIAL.md del repositorio antes de usarlo en el trabajo; esto no es asesoramiento jurídico.',
           },
           {
             q: '¿Puedo usar un modelo en la nube en su lugar?',
@@ -2314,6 +2553,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'La web dice que cada movimiento sugerido se puede revisar y deshacer. PromptQuorum no probó la función de deshacer, así que conserva una copia de seguridad de las carpetas importantes.',
           },
           {
+            q: '¿Qué tipos de archivo puede leer StratoSort?',
+            a: 'El README enumera más de 100 tipos de archivo de documentos, texto y código, imágenes, audio, vídeo, archivos comprimidos y archivos 3D y de diseño. Según el README, los archivos antiguos .xls, .ppt y .psd solo se organizan por nombre de archivo y fecha, y los archivos .rar, .7z y .bz2 solo por nombre; si guardas los archivos de Office antiguos como .xlsx o .pptx, la app puede leer su contenido. PromptQuorum no probó la cobertura de tipos de archivo.',
+          },
+          {
+            q: '¿Cómo pruebo StratoSort de forma segura?',
+            a: 'La guía de usuario recomienda empezar con un lote pequeño y comprobar los resultados antes de ampliar; si añades 20 archivos o más, la app ofrece analizar primero 5 y no mueve nada. Trabaja con una copia de una carpeta y haz una copia de seguridad de las carpetas importantes, porque PromptQuorum no probó la función de deshacer.',
+          },
+          {
+            q: '¿Funciona StratoSort con documentos en otros idiomas?',
+            a: 'No está respaldado para todos los idiomas. La ficha del modelo de Meta enumera inglés, alemán, francés, italiano, portugués, hindi, español y tailandés como idiomas admitidos oficialmente para Llama 3.2 (el modelo de texto del perfil Base; la ficha añade que se entrenó con un conjunto de idiomas más amplio), la ficha de Qwen2.5-7B-Instruct (Better Quality) incluye el japonés y el coreano entre más de 29 idiomas, y el documento de arquitectura dice que el OCR usa solo datos en inglés incluidos en el instalador. PromptQuorum no probó archivos en japonés o coreano, así que prueba primero con una muestra pequeña.',
+          },
+          {
+            q: '¿En qué se diferencia StratoSort de herramientas basadas en reglas como Hazel o File Juggler?',
+            a: 'Según sus webs, Hazel (Mac) organiza los archivos «according to the rules you create» (según las reglas que creas) y File Juggler (Windows) ejecuta reglas de automatización de archivos, incluidas reglas que leen el contenido de los archivos. Según la documentación, en StratoSort describes cada carpeta de destino con lenguaje cotidiano y la app sugiere nombres y carpetas para que los apruebes. PromptQuorum no comparó sus resultados.',
+          },
+          {
             q: '¿Quién hace StratoSort?',
             a: 'Lo publica Kennedy Applied Sciences, Inc., y el código está en la cuenta de GitHub iLevyTate.',
           },
@@ -2323,8 +2578,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content: [
-          'StratoSort encaja si quieres que la IA sugiera nombres y carpetas para un montón desordenado de documentos, escaneos e imágenes en un ordenador Mac, Windows o Linux, con modelos que, según la documentación, se ejecutan en el equipo y piden tu aprobación antes. Es gratis para uso personal y publicó una versión este mes.',
-          'Las advertencias son la licencia, la gran primera descarga, un proyecto que se hizo público hace poco y afirmaciones que PromptQuorum no pudo comprobar. Pruébalo con una copia de una carpeta antes de apuntarlo a tu archivo.',
+          'StratoSort encaja si quieres que la IA sugiera nombres y carpetas para un montón desordenado de documentos, escaneos e imágenes en un ordenador Mac, Windows o Linux, con modelos que, según la documentación, se ejecutan en el equipo y piden tu aprobación antes. Según el fabricante, es gratis para uso personal y para pequeñas empresas que cumplan las condiciones de su licencia (no es asesoramiento legal), y publicó la versión 5.6.0 el 23 de diciembre de 2026.',
+          'Las advertencias son la licencia para organizaciones más grandes, la gran primera descarga, un historial público corto y afirmaciones que PromptQuorum no pudo comprobar. Pruébalo con una copia de una carpeta antes de apuntarlo a tu archivo.',
         ],
       },
       sources: {
@@ -2335,7 +2590,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Documentación](https://stratosort.com/docs/) — configuración, perfiles de modelos y transparencia de red.',
           '[Política de privacidad](https://stratosort.com/privacy.html) — tratamiento de datos.',
           '[Repositorio de GitHub](https://github.com/iLevyTate/StratoSortStack) — README, licencia y código fuente.',
-          '[Versiones de GitHub](https://github.com/iLevyTate/StratoSortStack/releases) — archivos del instalador y fecha de lanzamiento de la versión 5.1.2.',
+          '[Versiones de GitHub](https://github.com/iLevyTate/StratoSortStack/releases) — archivos del instalador, notas de la versión y fecha de lanzamiento de la versión 5.6.0.',
+          '[Licencias para empresas](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/COMMERCIAL.md) — quién paga, licencia de organización y licencia de apoyo.',
+          '[Permiso para pequeñas empresas](https://github.com/iLevyTate/StratoSortStack/blob/main/SMALL-BUSINESS.md) — uso gratuito para empresas de menos de 10 personas y menos de 1.000.000 de dólares estadounidenses de ingresos.',
+          '[Transparencia de red](https://stratosort.com/docs/NETWORK_TRANSPARENCY.html) — cada conexión que puede hacer la app.',
+          '[Guía de usuario](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/USER_GUIDE.md) — convenciones de nombres, prueba con cinco archivos e inicio recomendado.',
+          '[Documento de arquitectura](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/ARCHITECTURE.md) — extractores de documentos y datos de OCR.',
+          '[Ficha del modelo Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — idiomas admitidos oficialmente.',
+          '[Ficha de Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) — compatibilidad multilingüe.',
+          '[Ficha de all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) — idioma del modelo de embeddings.',
+          '[Hazel](https://www.noodlesoft.com/) y [File Juggler](https://www.filejuggler.com/) — automatización de archivos basada en reglas para Mac y Windows.',
           '[Guía de instalación](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — instaladores e instalación sin conexión y aislada de la red.',
         ],
       },
@@ -2356,14 +2620,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-10',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-10',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/stratosort-review-hero-pt.webp',
     title: 'Análise do StratoSort: organizador de arquivos com IA local para Mac, Windows e Linux',
     seoTitle: 'Análise do StratoSort: organizador de arquivos com IA',
-    intro: 'O StratoSort é um app de desktop que organiza arquivos pelo que há dentro deles e funciona também como uma ferramenta privada de busca, chat e grafo de conhecimento sobre os seus documentos, usando modelos de linguagem que rodam no seu próprio computador por meio do llama.cpp. Segundo a documentação, ele só move arquivos depois que você aprova. Esta análise resume o que o site, a documentação e o repositório do GitHub do fabricante dizem, onde termina o caminho local, como a licença limita o uso comercial e como o StratoSort se compara a ferramentas semelhantes do diretório.',
-    metaDescription: 'Análise do StratoSort: organizador de arquivos com IA para Mac, Windows e Linux, com modelos llama.cpp locais que funcionam offline. Teste prático vinculado.',
+    intro: 'O StratoSort é um app de desktop que organiza arquivos pelo que há dentro deles e funciona também como uma ferramenta privada de busca, chat e grafo de conhecimento sobre os seus documentos, usando modelos de linguagem que rodam no seu próprio computador por meio do llama.cpp. Segundo a documentação, ele só move arquivos depois que você aprova. Esta análise resume o que o site, a documentação e o repositório do GitHub do fabricante dizem, onde termina o caminho local, o que a licença permite a pessoas físicas, pequenas empresas e organizações maiores e como o StratoSort se compara a ferramentas semelhantes do diretório.',
+    metaDescription: 'Análise do StratoSort: organizador de arquivos com IA para Mac, Windows e Linux, com modelos llama.cpp locais, offline. Teste prático vinculado.',
     twitterDescription: 'Análise do StratoSort: IA local que renomeia, organiza e pesquisa seus arquivos no Mac, Windows e Linux. Grátis para uso pessoal. Privacidade, licença, limites e alternativas.',
     audience: 'Pessoas com pastas bagunçadas de documentos, digitalizações, imagens e áudios que querem nomes e pastas sugeridos por IA sem enviar arquivos a um serviço na nuvem — cobre instalação, modelos, privacidade, licença, limites e alternativas.',
     readTime: '8 min de leitura',
@@ -2385,7 +2649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**O StratoSort é um organizador de arquivos com IA para Mac, Windows e Linux cujos modelos de linguagem rodam no seu próprio computador por meio do llama.cpp e, segundo a documentação, funcionam sem internet depois de instalados.** Ele é gratuito para uso pessoal e outros usos não comerciais sob a licença PolyForm Noncommercial; o uso comercial exige uma licença paga. A versão mais recente é a 5.1.2, de 1 de novembro de 2026. Esta análise se baseia no site, na documentação e no repositório do GitHub do fabricante; a única sessão em primeira mão está no teste prático vinculado.',
+    leadAnswerBlock: '**O StratoSort é um app de desktop para Mac, Windows e Linux que organiza e pesquisa arquivos com modelos de linguagem que, segundo a documentação, rodam no seu computador; segundo o fabricante, ele é gratuito para uso pessoal e pequenas empresas elegíveis; organizações maiores precisam de licença paga.**',
     quickAnswerTop: {
       pt: {
         question: 'O StratoSort é um organizador de arquivos com IA local?',
@@ -2393,10 +2657,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Ele lê documentos, planilhas, imagens, digitalizações, áudio e vídeo, sugere nomes e pastas; segundo o site, cada movimentação pode ser revisada e desfeita.',
           'A primeira abertura baixa modelos de cerca de 7 GB (perfil Base) ou cerca de 10 GB (perfil Better Quality), a menos que você pule o download.',
-          'Há instaladores para Windows, macOS e Linux; 8 GB de RAM é o mínimo informado.',
+          'Há instaladores para Windows, macOS e Linux; 8 GB de RAM é o mínimo informado. Segundo o fabricante, o uso é gratuito para fins pessoais e para uma empresa com menos de 10 pessoas e menos de 1.000.000 de dólares americanos de receita no ano fiscal anterior, afiliadas incluídas; consulte os arquivos de licença (não é aconselhamento jurídico).',
           'A verificação de novas versões no GitHub vem ativada por padrão e pode ser desativada em Configurações.',
         ],
-        updatedDate: '2026-11-10',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2406,6 +2670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'O que é o StratoSort', anchor: 'what-is-stratosort' },
       { label: 'Primeiros passos', anchor: 'how-to-get-started' },
       { label: 'Recursos', anchor: 'features' },
+      { label: 'Nomes e um primeiro teste seguro', anchor: 'naming-first-run' },
       { label: 'Modelos e hardware', anchor: 'models-hardware' },
       { label: 'Privacidade, licença e custo', anchor: 'privacy' },
       { label: 'Do desenvolvedor', anchor: 'from-the-maker' },
@@ -2436,7 +2701,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Afirmação de uso local: os modelos rodam no aparelho; downloads de modelos, verificações de atualização e qualquer provedor de nuvem que você adicionar usam a internet.',
           'Fabricante: Kennedy Applied Sciences, Inc., com o código público no GitHub sob iLevyTate.',
-          'Manutenção: a versão 5.1.2, que esta análise cobre, foi lançada em 1 de novembro de 2026; desde então, a versão mais recente, 5.4.1 (19 de novembro de 2026), e o repositório (21 de novembro de 2026) foram atualizados, então o projeto recebe desenvolvimento ativo.',
+          'Licença, segundo o fabricante: gratuita para uso pessoal e outros usos não comerciais e, pela permissão dele para pequenas empresas, para uma empresa com menos de 10 pessoas e menos de 1.000.000 de dólares americanos de receita no ano fiscal anterior, afiliadas incluídas, para o seu próprio trabalho interno; as demais organizações precisam de uma licença paga, cotada sob consulta. Consulte os arquivos de licença; isto não é aconselhamento jurídico.',
+          'Manutenção: a versão 5.6.0 é a mais recente e a página de versões do GitHub a data de 23 de dezembro de 2026; o repositório foi atualizado no mesmo dia (lido em 23 de dezembro de 2026), o que indica desenvolvimento ativo.',
           'Knowledge OS: o fabricante diz que o lado de busca, chat e grafo corresponde a cerca de metade do que o app faz e é um sistema RAG integrado (Cmd+K); a busca encontra termos exatos, como números de fatura, além do significado.',
           'Lacunas: até agora só uma sessão em primeira mão (veja o teste prático), um projeto público ainda jovem e modelos que exigem um primeiro download grande.',
         ],
@@ -2451,7 +2717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Plataforma: 'Windows',
-            'Onde obter': '[Baixar para Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — instalador .exe para x64 ou arm64, ou um .zip',
+            'Onde obter': '[Baixar para Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — .exe (x64, arm64) ou .zip',
           },
           {
             Plataforma: 'Mac',
@@ -2471,11 +2737,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Vídeo de demonstração',
-            'Onde obter': '[Vídeo de demonstração do StratoSort](https://stratosort.com/assets/strato-ad.mp4) — mp4 curto do fabricante',
+            'Onde obter': '[Vídeo de demonstração do StratoSort](https://stratosort.com/assets/strato-ad.mp4) — mp4 do fabricante',
           },
           {
             Plataforma: 'Instalação air-gapped',
-            'Onde obter': '[Install Guide: instalação offline e air-gapped](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — para máquinas que nunca ficam online',
+            'Onde obter': '[Install Guide: instalação air-gapped](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — máquinas offline',
           },
           {
             Plataforma: 'Política de privacidade',
@@ -2483,10 +2749,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Código-fonte',
-            'Onde obter': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm Noncommercial 1.0.0',
+            'Onde obter': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm NC 1.0.0',
           },
         ],
-        note: 'Os arquivos de instalação são grandes (o .deb para Linux tem cerca de 534 MB), e cada versão lista arquivos de checksum SHA-256. O fabricante diz que os instaladores do Windows são assinados pela Kennedy Applied Sciences, Inc. e que as versões para Mac são notarizadas desde a versão 4.0.0.',
+        note: 'Os arquivos de instalação são grandes (o .deb para Linux amd64 da versão 5.6.0 tem cerca de 590 MB), e cada versão lista arquivos de checksum SHA-256. Segundo o README, os instaladores do Windows são assinados com Authenticode e as versões para Mac são assinadas e notarizadas pela Kennedy Applied Sciences, Inc. O PromptQuorum não verificou as assinaturas.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2494,12 +2760,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Atributo', 'StratoSort'],
         rows: [
           { Atributo: 'Plataforma', StratoSort: 'Desktop Windows, macOS e Linux' },
-          { Atributo: 'Preço', StratoSort: 'Grátis para uso não comercial; pago para comercial' },
+          { Atributo: 'Preço', StratoSort: 'Fabricante: grátis pessoal e pequenas elegíveis' },
           { Atributo: 'Licença', StratoSort: 'Código disponível, PolyForm Noncommercial 1.0.0' },
           { Atributo: 'Execução', StratoSort: 'No seu computador com llama.cpp; nuvem só com a sua chave' },
           { Atributo: 'Memória', StratoSort: 'Mínimo de 8 GB de RAM; GPU opcional' },
           { Atributo: 'Tipos de entrada', StratoSort: 'Documentos, planilhas, imagens, digitalizações, áudio, vídeo' },
-          { Atributo: 'Desfazer', StratoSort: 'Segundo o fabricante, cada movimentação sugerida pode ser revisada e desfeita' },
+          { Atributo: 'Desfazer', StratoSort: 'Segundo o fabricante, revisável e reversível' },
+          { Atributo: 'Versão mais recente', StratoSort: '5.6.0, datada de 23 de dezembro de 2026' },
           { Atributo: 'Fabricante', StratoSort: 'Kennedy Applied Sciences, Inc.' },
         ],
         note: 'Uma informação ausente no site do fabricante significa desconhecido, não sem suporte.',
@@ -2510,7 +2777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O StratoSort é um organizador de arquivos que lê o conteúdo, não apenas os nomes.** Ele olha dentro de documentos, planilhas, imagens, digitalizações, áudio e vídeo, sugere um nome e uma pasta e move os arquivos para "Smart Folders" que você descreve em linguagem simples.',
           'O repositório se chama StratoSortStack e se descreve como o sucessor do StratoSort original; o site e esta análise usam o nome StratoSort. Além de organizar, o app tem um lado de busca, chat e grafo que o fabricante chama de Knowledge OS e descreve como cerca de metade do que ele faz, além de um servidor MCP local, opcional.',
-          'Esta análise se baseia no site, na documentação, na política de privacidade e no repositório do GitHub. A PromptQuorum também fez uma sessão em primeira mão em um Mac M4 Pro de 24 GB (veja Leitura relacionada): uma simulação, a revisão arquivo por arquivo e uma movimentação funcionaram, mas a classificação foi irregular. Foi uma primeira sessão, não uma avaliação completa, então a qualidade com que o app nomeia e organiza arquivos e a sua velocidade continuam sem ser avaliadas aqui.',
+          'Esta análise se baseia no site, na documentação, na política de privacidade e no repositório do GitHub, lidos em 23 de dezembro de 2026 (versão 5.6.0). O PromptQuorum também fez uma sessão em primeira mão em um Mac M4 Pro de 24 GB (veja Leitura relacionada): uma simulação, a revisão arquivo por arquivo e uma movimentação funcionaram, mas a classificação foi irregular. Foi uma primeira sessão, não uma avaliação completa, então a qualidade com que o app nomeia e organiza arquivos e a sua velocidade continuam sem ser avaliadas aqui.',
         ],
       },
       howToGetStarted: {
@@ -2551,7 +2818,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Busca e chat integrados (um sistema RAG local).** Segundo o fabricante, o StratoSort indexa localmente o conteúdo extraído dos arquivos, recupera o material relevante para uma pergunta e o entrega ao modelo, que responde a partir dos seus documentos e cita os arquivos de origem. No Mac, pressione Cmd+K ou clique em Knowledge OS para abri-lo. A busca combina similaridade vetorial com busca por palavras-chave, então encontra termos exatos, como números de fatura, além do significado. Para isso não é preciso nenhum outro app nem o MCP.',
           '**Áudio e vídeo.** A fala é transcrita com o Whisper, e as transcrições são indexadas junto com os seus documentos.',
           '**Grafo de conhecimento.** Três visualizações: Relate (clusters e links de similaridade), Atlas (um mapa dos embeddings vetoriais em que você pode selecionar arquivos com o laço para movê-los, marcá-los ou transformá-los em uma Smart Folder) e Timeline.',
+          '**Tipos de arquivo.** O README lista mais de 100 tipos de arquivo compatíveis. Arquivos antigos .xls, .ppt e .psd são organizados apenas pelo nome e pela data, e arquivos .rar, .7z e .bz2 apenas pelo nome.',
+          '**Importar e exportar Smart Folders.** A versão 5.6.0 pode importar e exportar configurações de Smart Folders a partir de um arquivo CSV ou JSON; segundo as notas da versão, uma prévia que marca conflitos é exibida antes de qualquer coisa ser adicionada.',
           '**Servidor MCP.** Um servidor local, opcional, somente leitura e vinculado a 127.0.0.1, permite que ferramentas como Claude Desktop, Cursor e Zed consultem os seus arquivos; segundo o fabricante, os clientes conectados recebem resumos e citações, nunca os arquivos originais.',
+        ],
+      },
+      namingFirstRun: {
+        id: 'naming-first-run',
+        title: 'Convenções de nomes e um primeiro teste seguro',
+        content: [
+          '**Você define como os arquivos renomeados ficam, e o app pode testar cinco arquivos antes de um lote grande.** Os pontos a seguir vêm do guia do usuário (User Guide), lido em 23 de dezembro de 2026; o PromptQuorum não os testou.',
+        ],
+        items: [
+          '**Convenção de nomes.** Há uma configuração padrão para os nomes sugeridos, o monitoramento de pastas e a reanálise: subject-date, date-subject, project-subject-date, category-subject ou keep-original, mais um formato de data como YYYY-MM-DD, um uso de maiúsculas e minúsculas e um separador.',
+          '**Teste com cinco arquivos.** Quando você adiciona 20 arquivos ou mais e ainda não testou as suas Smart Folders desde a última alteração, o app pergunta se deve analisar primeiro 5 arquivos; a amostra inclui arquivos de cada tipo do lote e nada é movido.',
+          '**Início recomendado.** O guia do usuário recomenda o perfil Base, Auto-organize ativado, uma confiança de cerca de 75 a 85%, a convenção subject-date, datas no formato YYYY-MM-DD e separadores simples, e depois um lote pequeno antes de ampliar.',
+          '**Desfazer.** O guia indica Undo e Redo nas telas Organize e Complete se um resultado não estiver certo.',
         ],
       },
       modelsHardware: {
@@ -2560,6 +2842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O StratoSort traz dois perfis de modelos, ambos em arquivos GGUF.** O perfil Base usa o Llama-3.2-3B-Instruct para texto, o llava-v1.6-mistral-7b para visão e o all-MiniLM-L6-v2 para embeddings, cerca de 7 GB no total. O perfil Better Quality troca por Qwen2.5-7B-Instruct e nomic-embed-text-v1.5, cerca de 10 GB no total.',
           'A documentação informa 8 GB de RAM como mínimo e sugere 16 GB de RAM e uma GPU de 8 GB para o Better Quality. A GPU é opcional: o app pode usar NVIDIA CUDA, Apple Metal ou Vulkan e recorre à CPU quando necessário. O modelo de fala Whisper (cerca de 150 MB) só é baixado quando você o instala. Nenhum número de velocidade ou precisão foi reproduzido aqui.',
+          '**O suporte a idiomas varia entre os modelos incluídos.** O cartão do modelo da Meta lista inglês, alemão, francês, italiano, português, hindi, espanhol e tailandês como idiomas oficialmente compatíveis com o Llama 3.2, o modelo de texto do perfil Base; o cartão acrescenta que o Llama 3.2 foi treinado com um conjunto mais amplo de idiomas. O cartão do Qwen2.5-7B-Instruct (Better Quality) inclui japonês e coreano entre mais de 29 idiomas. O cartão do modelo de embeddings all-MiniLM-L6-v2 indica o inglês, e o documento de arquitetura diz que o OCR usa apenas dados em inglês incluídos no instalador. O PromptQuorum não testou documentos nem digitalizações em japonês ou coreano; por isso, se os seus arquivos estiverem em outro idioma, teste primeiro com uma amostra pequena.',
         ],
       },
       privacy: {
@@ -2567,8 +2850,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade, licença e custo',
         content: [
           '**A política de privacidade diz que o app roda na sua máquina e que o conteúdo dos documentos, os caminhos dos arquivos, os embeddings e as consultas de busca não saem dela na configuração padrão.** Ela também diz que o app não inclui análises, telemetria, relatores de falhas nem serviços de feature flags que se comuniquem com servidores externos, e que o site não tem conta nem serviço de sincronização.',
-          'A documentação de rede lista as conexões que o app pode fazer: downloads de modelos em huggingface.co, uma verificação de novas versões no GitHub e um download pontual do modelo de fala. O fabricante diz que o ambiente de execução de visão e os dados de idioma do OCR vêm junto com os instaladores e só são baixados como alternativa se um arquivo incluído estiver faltando; assim, no uso normal, o modelo de fala é o único download pontual desses extras, e só quando você escolhe instalá-lo. A verificação de versões vem ativada por padrão nas versões instaladas e pode ser desativada em Configurações. A IA na nuvem permanece desativada, a menos que você adicione a sua própria chave da Anthropic ou compatível com a OpenAI, e então o texto que você envia vai para esse provedor, sob os termos dele. O código é público e o PromptQuorum não examinou o tráfego de rede, então essas afirmações são do próprio fabricante.',
-          'A licença é a PolyForm Noncommercial 1.0.0, que é de código disponível, e não de código aberto. O uso pessoal e outros usos não comerciais são gratuitos, com todos os recursos; o uso comercial exige uma licença paga por usuário da Kennedy Applied Sciences, Inc., cotada por e-mail, sem preço publicado.',
+          'A documentação de rede lista as conexões que o app pode fazer: downloads de modelos em huggingface.co, uma verificação de novas versões no GitHub e um download pontual do modelo de fala. O fabricante diz que o ambiente de execução de visão e os dados de idioma do OCR vêm junto com os instaladores e só são baixados como alternativa se um arquivo incluído estiver faltando; assim, no uso normal, o modelo de fala é o único download pontual desses extras, e só quando você escolhe instalá-lo. A verificação de versões vem ativada por padrão nas versões instaladas e pode ser desativada em Configurações. A IA na nuvem permanece desativada, a menos que você adicione a sua própria chave da Anthropic ou compatível com a OpenAI, e então o texto de documentos, as transcrições e os trechos do chat podem ir para esse provedor, sob os termos dele, e o envio de imagens e quadros de vídeo é uma chave separada, desativada por padrão. O README menciona um limite mensal de gastos para a IA na nuvem. O código é público e o PromptQuorum não examinou o tráfego de rede, então essas afirmações são do próprio fabricante.',
+          'A licença é a PolyForm Noncommercial 1.0.0, que é de código disponível, e não de código aberto. O uso pessoal e outros usos não comerciais são gratuitos, com todos os recursos. O repositório inclui ainda uma permissão para pequenas empresas: uma empresa com menos de 10 pessoas e menos de 1.000.000 de dólares americanos de receita no ano fiscal anterior, contando as afiliadas, pode usar o StratoSort gratuitamente no seu trabalho interno. O texto da licença trata seis tipos de organização como não comerciais, qualquer que seja o tamanho (sem fins lucrativos, educacionais, de pesquisa pública, de segurança ou saúde pública, de proteção ambiental e governamentais), o que o fabricante diz interpretar de forma restrita. As demais organizações precisam de uma licença de organização paga da Kennedy Applied Sciences, Inc., cotada por usuário por e-mail, paga uma única vez e com 12 meses de atualizações, sem preço publicado. Uma licença de apoio opcional para pequenas empresas custa 99 dólares americanos por usuário, uma única vez, e inclui uma chave assinada e uma nota fiscal. Os preços são em dólares americanos antes dos impostos. Essas condições vêm dos arquivos LICENSE, SMALL-BUSINESS.md e docs/COMMERCIAL.md do repositório, lidos em 23 de dezembro de 2026; para uma licença vale o acordo assinado na compra, e isto não é aconselhamento jurídico.',
         ],
       },
       fromTheMaker: {
@@ -2592,9 +2875,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limitação / ressalva': 'O primeiro download tem cerca de 7 GB ou mais; o PromptQuorum não inspecionou o tráfego de rede.',
           },
           {
-            Vantagem: 'Grátis para uso pessoal',
-            'O que significa na prática': 'Todos os recursos estão incluídos, sem custo, para uso não comercial.',
-            'Limitação / ressalva': 'O uso comercial exige uma licença paga, sem preço publicado.',
+            Vantagem: 'Grátis para uso pessoal e pequenas empresas',
+            'O que significa na prática': 'Segundo o fabricante, todos os recursos estão incluídos, sem custo, para uso não comercial e para empresas com menos de 10 pessoas e menos de 1.000.000 de dólares americanos de receita que atendam às condições da licença (não é aconselhamento jurídico).',
+            'Limitação / ressalva': 'Segundo o fabricante, organizações maiores precisam de licença paga; sem preço publicado.',
           },
           {
             Vantagem: 'Lê o conteúdo dos arquivos',
@@ -2613,8 +2896,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vantagem: 'Desenvolvimento ativo',
-            'O que significa na prática': 'A versão 5.1.2 foi lançada em 1 de novembro de 2026.',
-            'Limitação / ressalva': 'A primeira versão pública é recente, então o histórico de longo prazo é curto.',
+            'O que significa na prática': 'A versão 5.6.0 foi lançada em 23 de dezembro de 2026.',
+            'Limitação / ressalva': 'O histórico público é curto: o changelog data a versão 1.1.0 de 23 de janeiro de 2026.',
           },
         ],
       },
@@ -2630,7 +2913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: 'StratoSort',
             Plataformas: 'Windows, Mac, Linux',
-            'Preço e licença': 'Grátis não comercial, PolyForm NC',
+            'Preço e licença': 'Fabricante: grátis se elegível; PolyForm NC',
             Função: 'Organização, busca e chat de arquivos',
             'Diferença principal': 'Organiza pelo conteúdo; llama.cpp local; revisão e desfazer',
           },
@@ -2663,7 +2946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quem o StratoSort serve',
         items: [
           '**Pessoas com pastas bagunçadas.** Downloads, digitalizações e capturas de tela ganham nomes e pastas que você pode revisar.',
-          '**Usuários domésticos preocupados com privacidade.** Os modelos rodam no computador, segundo a documentação, e o uso é gratuito.',
+          '**Pessoas e pequenas empresas preocupadas com privacidade.** Os modelos rodam no computador, segundo a documentação, e, segundo o fabricante, o uso é gratuito para fins pessoais e, para uma empresa com menos de 10 pessoas e menos de 1.000.000 de dólares americanos de receita, só se ela atender às condições da licença (não é aconselhamento jurídico).',
           '**Usuários de Linux.** Há instaladores para Linux, além de Windows e Mac.',
           '**Quem também quer busca.** A busca semântica e o chat com documentos ficam no mesmo app.',
         ],
@@ -2672,7 +2955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Para quem o StratoSort não serve',
         items: [
-          '**Empresas sem licença.** O uso comercial exige uma licença paga sob a PolyForm Noncommercial.',
+          '**Organizações grandes sem licença.** Segundo o fabricante, organizações com 10 pessoas ou mais, ou com 1.000.000 de dólares americanos ou mais de receita no ano fiscal anterior, precisam de uma licença paga para o próprio trabalho, a menos que o texto da licença as trate como não comerciais; não é aconselhamento jurídico.',
           '**Quem precisa de código aberto.** A licença é de código disponível, não de código aberto segundo a OSI.',
           '**Computadores com menos de 8 GB de RAM.** Esse é o mínimo informado.',
         ],
@@ -2687,7 +2970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso usá-lo no trabalho?',
-            a: 'Somente com uma licença comercial. A licença PolyForm Noncommercial cobre o uso pessoal e outros usos não comerciais; o fabricante cota licenças comerciais por usuário por e-mail.',
+            a: 'Depende da organização. Segundo o fabricante, o uso pessoal e outros usos não comerciais são gratuitos, assim como para uma empresa com menos de 10 pessoas e menos de 1.000.000 de dólares americanos de receita no ano fiscal anterior, contando as afiliadas. As demais organizações precisam de uma licença de organização paga, cotada por usuário por e-mail. Confira os arquivos LICENSE, SMALL-BUSINESS.md e docs/COMMERCIAL.md do repositório antes de usar no trabalho; isto não é aconselhamento jurídico.',
           },
           {
             q: 'Posso usar um modelo na nuvem em vez disso?',
@@ -2702,6 +2985,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'O site diz que cada movimentação sugerida pode ser revisada e desfeita. O PromptQuorum não testou o recurso de desfazer, então mantenha um backup das pastas importantes.',
           },
           {
+            q: 'Que tipos de arquivo o StratoSort consegue ler?',
+            a: 'O README lista mais de 100 tipos de arquivo de documentos, texto e código, imagens, áudio, vídeo, arquivos compactados e arquivos 3D e de design. Segundo o README, arquivos antigos .xls, .ppt e .psd são organizados apenas pelo nome e pela data, e arquivos .rar, .7z e .bz2 apenas pelo nome; se você salvar arquivos antigos do Office como .xlsx ou .pptx, o app consegue ler o conteúdo. O PromptQuorum não testou a cobertura de tipos de arquivo.',
+          },
+          {
+            q: 'Como testo o StratoSort com segurança?',
+            a: 'O guia do usuário recomenda começar com um lote pequeno e conferir os resultados antes de ampliar; se você adicionar 20 arquivos ou mais, o app oferece analisar primeiro 5 e não move nada. Trabalhe com uma cópia de uma pasta e faça backup das pastas importantes, porque o PromptQuorum não testou a função de desfazer.',
+          },
+          {
+            q: 'O StratoSort funciona com documentos em outros idiomas?',
+            a: 'Não está comprovado para todos os idiomas. O cartão do modelo da Meta lista inglês, alemão, francês, italiano, português, hindi, espanhol e tailandês como idiomas oficialmente compatíveis com o Llama 3.2 (o modelo de texto do perfil Base; o cartão acrescenta que foi treinado com um conjunto mais amplo de idiomas), o cartão do Qwen2.5-7B-Instruct (Better Quality) inclui japonês e coreano entre mais de 29 idiomas, e o documento de arquitetura diz que o OCR usa apenas dados em inglês incluídos no instalador. O PromptQuorum não testou arquivos em japonês ou coreano; teste primeiro com uma amostra pequena.',
+          },
+          {
+            q: 'Em que o StratoSort difere de ferramentas baseadas em regras, como Hazel ou File Juggler?',
+            a: 'Segundo os sites deles, o Hazel (Mac) organiza arquivos «according to the rules you create» (de acordo com as regras que você cria) e o File Juggler (Windows) executa regras de automação de arquivos, incluindo regras que leem o conteúdo dos arquivos. Segundo a documentação, no StratoSort você descreve cada pasta de destino em linguagem simples e o app sugere nomes e pastas para você aprovar. O PromptQuorum não comparou os resultados.',
+          },
+          {
             q: 'Quem faz o StratoSort?',
             a: 'A Kennedy Applied Sciences, Inc. o publica, e o código fica na conta do GitHub iLevyTate.',
           },
@@ -2711,8 +3010,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content: [
-          'O StratoSort é uma boa opção se você quer que a IA sugira nomes e pastas para uma pilha bagunçada de documentos, digitalizações e imagens em um computador Mac, Windows ou Linux, com modelos que, segundo a documentação, rodam na máquina e pedem a sua aprovação antes. Ele é gratuito para uso pessoal e lançou uma versão neste mês.',
-          'As ressalvas são a licença, o primeiro download grande, um projeto que se tornou público há pouco tempo e afirmações que o PromptQuorum não pôde verificar. Teste em uma cópia de uma pasta antes de apontá-lo para o seu arquivo.',
+          'O StratoSort é uma boa opção se você quer que a IA sugira nomes e pastas para uma pilha bagunçada de documentos, digitalizações e imagens em um computador Mac, Windows ou Linux, com modelos que, segundo a documentação, rodam na máquina e pedem a sua aprovação antes. Segundo o fabricante, ele é gratuito para uso pessoal e para pequenas empresas que atendam às condições da licença (não é aconselhamento jurídico) e lançou a versão 5.6.0 em 23 de dezembro de 2026.',
+          'As ressalvas são a licença para organizações maiores, o primeiro download grande, um histórico público curto e afirmações que o PromptQuorum não pôde verificar. Teste em uma cópia de uma pasta antes de apontá-lo para o seu arquivo.',
         ],
       },
       sources: {
@@ -2723,7 +3022,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Documentação](https://stratosort.com/docs/) — configuração, perfis de modelos e transparência de rede.',
           '[Política de privacidade](https://stratosort.com/privacy.html) — tratamento de dados.',
           '[Repositório do GitHub](https://github.com/iLevyTate/StratoSortStack) — README, licença e código-fonte.',
-          '[Versões no GitHub](https://github.com/iLevyTate/StratoSortStack/releases) — arquivos de instalação e data de lançamento da versão 5.1.2.',
+          '[Versões no GitHub](https://github.com/iLevyTate/StratoSortStack/releases) — arquivos de instalação, notas da versão e data de lançamento da versão 5.6.0.',
+          '[Licenciamento para empresas](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/COMMERCIAL.md) — quem paga, licença de organização e licença de apoio.',
+          '[Permissão para pequenas empresas](https://github.com/iLevyTate/StratoSortStack/blob/main/SMALL-BUSINESS.md) — uso gratuito para empresas com menos de 10 pessoas e menos de 1.000.000 de dólares americanos de receita.',
+          '[Transparência de rede](https://stratosort.com/docs/NETWORK_TRANSPARENCY.html) — cada conexão que o app pode fazer.',
+          '[Guia do usuário](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/USER_GUIDE.md) — convenções de nomes, teste com cinco arquivos e início recomendado.',
+          '[Documento de arquitetura](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/ARCHITECTURE.md) — extratores de documentos e dados de OCR.',
+          '[Cartão do modelo Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — idiomas oficialmente compatíveis.',
+          '[Cartão do Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) — suporte multilíngue.',
+          '[Cartão do all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) — idioma do modelo de embeddings.',
+          '[Hazel](https://www.noodlesoft.com/) e [File Juggler](https://www.filejuggler.com/) — automação de arquivos baseada em regras para Mac e Windows.',
           '[Install Guide](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — instaladores e a instalação offline e air-gapped.',
         ],
       },
@@ -2744,14 +3052,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-10',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-10',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/stratosort-review-hero-ar.webp',
     title: 'مراجعة StratoSort: منظّم ملفات بالذكاء الاصطناعي المحلي لأجهزة Mac وWindows وLinux',
     seoTitle: 'مراجعة StratoSort: منظّم ملفات بالذكاء الاصطناعي المحلي',
-    intro: 'StratoSort تطبيق مكتبي يرتّب الملفات بحسب ما بداخلها، ويعمل أيضًا أداةً خاصة للبحث والمحادثة والرسم المعرفي فوق مستنداتك، مستخدمًا نماذج لغوية تعمل على حاسوبك عبر llama.cpp. ولا ينقل الملفات بحسب وثائقه إلا بعد موافقتك. تلخّص هذه المراجعة ما يذكره موقع المطوّر ووثائقه ومستودع GitHub، وأين ينتهي المسار المحلي، وكيف تقيّد الرخصة الاستخدام التجاري، وكيف يقارن StratoSort بالأدوات المشابهة في الدليل.',
-    metaDescription: 'مراجعة StratoSort: منظّم ملفات بالذكاء الاصطناعي لـ Mac وWindows وLinux بنماذج llama.cpp محلية دون اتصال بعد التثبيت. الرخصة والخصوصية. مع رابط الاختبار العملي.',
+    intro: 'StratoSort تطبيق مكتبي يرتّب الملفات بحسب ما بداخلها، ويعمل أيضًا أداةً خاصة للبحث والمحادثة والرسم المعرفي فوق مستنداتك، مستخدمًا نماذج لغوية تعمل على حاسوبك عبر llama.cpp. ولا ينقل الملفات بحسب وثائقه إلا بعد موافقتك. تلخّص هذه المراجعة ما يذكره موقع المطوّر ووثائقه ومستودع GitHub، وأين ينتهي المسار المحلي، وما تسمح به الرخصة للأفراد والشركات الصغيرة والمؤسسات الأكبر، وكيف يقارن StratoSort بالأدوات المشابهة في الدليل.',
+    metaDescription: 'مراجعة StratoSort: منظّم ملفات بالذكاء الاصطناعي لـ Mac وWindows وLinux بنماذج llama.cpp محلية دون اتصال بعد التثبيت. الرخصة والخصوصية واختبار عملي.',
     twitterDescription: 'مراجعة StratoSort: ذكاء اصطناعي محلي يعيد تسمية ملفاتك ويرتبها ويبحث فيها على Mac وWindows وLinux. مجاني للاستخدام الشخصي. الخصوصية والرخصة والحدود والبدائل.',
     audience: 'أصحاب مجلدات المستندات والمسوحات الضوئية والصور والتسجيلات الصوتية المبعثرة الذين يريدون أسماءً ومجلدات يقترحها الذكاء الاصطناعي دون رفع الملفات إلى خدمة سحابية — يغطي التثبيت والنماذج والخصوصية والرخصة والحدود والبدائل.',
     readTime: '8 دقائق للقراءة',
@@ -2773,7 +3081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**StratoSort منظّم ملفات بالذكاء الاصطناعي لأجهزة Mac وWindows وLinux تعمل نماذجه اللغوية على حاسوبك عبر llama.cpp، وتعمل بحسب وثائقه دون إنترنت بعد التثبيت.** وهو مجاني للاستخدام الشخصي وغير التجاري الآخر برخصة PolyForm Noncommercial؛ أما الاستخدام التجاري فيتطلب رخصة مدفوعة. وأحدث إصدار هو 5.1.2 الصادر في 1 نوفمبر 2026. تعتمد هذه المراجعة على موقع المطوّر ووثائقه ومستودع GitHub؛ والجلسة الوحيدة من الخبرة المباشرة موجودة في الاختبار العملي المرتبط.',
+    leadAnswerBlock: '**StratoSort تطبيق مكتبي لأجهزة Mac وWindows وLinux يرتّب الملفات ويبحث فيها بنماذج لغوية تعمل بحسب وثائقه على حاسوبك، وهو بحسب المطوّر مجاني للاستخدام الشخصي وللشركات الصغيرة المستوفية للشروط، بينما تحتاج المؤسسات الأكبر إلى رخصة مدفوعة.**',
     quickAnswerTop: {
       ar: {
         question: 'هل StratoSort منظّم ملفات بالذكاء الاصطناعي المحلي؟',
@@ -2781,10 +3089,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'يقرأ المستندات وجداول البيانات والصور والمسوحات الضوئية والصوت والفيديو، ويقترح أسماءً ومجلدات؛ وبحسب الموقع يمكن مراجعة كل نقل والتراجع عنه.',
           'يُنزّل أول تشغيل نماذج بحجم نحو 7 GB (ملف Base) أو نحو 10 GB (ملف Better Quality) ما لم تتخطَّ التنزيل.',
-          'تتوفر مثبّتات لأنظمة Windows وmacOS وLinux؛ و8 GB من الذاكرة RAM هي الحد الأدنى المعلن.',
+          'تتوفر مثبّتات لأنظمة Windows وmacOS وLinux؛ و8 GB من الذاكرة RAM هي الحد الأدنى المعلن. وبحسب المطوّر، الاستخدام مجاني للأغراض الشخصية وللشركة التي يقل عدد أفرادها عن 10 وإيراداتها عن مليون دولار أمريكي في سنتها الضريبية السابقة، مع احتساب الشركات التابعة؛ راجع ملفات الرخصة (ليست استشارة قانونية).',
           'فحص الإصدارات الجديدة على GitHub مفعّل افتراضيًا ويمكن إيقافه من الإعدادات.',
         ],
-        updatedDate: '2026-11-10',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2794,6 +3102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'ما هو StratoSort', anchor: 'what-is-stratosort' },
       { label: 'البدء', anchor: 'how-to-get-started' },
       { label: 'الميزات', anchor: 'features' },
+      { label: 'التسمية وتجربة أولى آمنة', anchor: 'naming-first-run' },
       { label: 'النماذج والعتاد', anchor: 'models-hardware' },
       { label: 'الخصوصية والترخيص والتكلفة', anchor: 'privacy' },
       { label: 'من المطوّر', anchor: 'from-the-maker' },
@@ -2824,7 +3133,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'الادعاء المحلي: تعمل النماذج على الجهاز؛ أما تنزيل النماذج وفحص التحديثات وأي مزوّد سحابي تضيفه فتستخدم الإنترنت.',
           'المطوّر: Kennedy Applied Sciences, Inc.، والشيفرة عامة على GitHub تحت الحساب iLevyTate.',
-          'الصيانة: صدر الإصدار 5.1.2 الذي تغطيه هذه المراجعة في 1 نوفمبر 2026؛ ومنذ ذلك الحين حُدّث أحدث إصدار 5.4.1 (19 نوفمبر 2026) والمستودع (21 نوفمبر 2026)، فالمشروع يُطوَّر بنشاط.',
+          'الرخصة بحسب المطوّر: مجاني للاستخدام الشخصي وغير التجاري الآخر، وبموجب إذنه للشركات الصغيرة فهو مجاني أيضًا للشركة التي يقل عدد أفرادها عن 10 وإيراداتها عن مليون دولار أمريكي في سنتها الضريبية السابقة، مع احتساب الشركات التابعة، لعملها الداخلي الخاص؛ وتحتاج المؤسسات الأخرى إلى رخصة مدفوعة بعرض سعر. راجع ملفات الرخصة؛ هذه ليست استشارة قانونية.',
+          'الصيانة: الإصدار 5.6.0 هو الأحدث وتؤرّخه صفحة إصدارات GitHub في 23 ديسمبر 2026؛ وحُدّث المستودع في اليوم نفسه (قُرئ في 23 ديسمبر 2026)، وهذا يشير إلى تطوير نشط.',
           'Knowledge OS: يقول المطوّر إن جانب البحث والمحادثة والرسم يمثّل نحو نصف ما يفعله التطبيق وإنه نظام RAG مدمج (Cmd+K)، وإن البحث يطابق المصطلحات الدقيقة مثل أرقام الفواتير كما يطابق المعنى.',
           'الثغرات: جلسة واحدة فقط من الخبرة المباشرة حتى الآن (انظر الاختبار العملي)، ومشروع عام حديث، ونماذج تتطلب تنزيلًا أول كبيرًا.',
         ],
@@ -2842,7 +3152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'المنصة': 'Windows',
-            'مصدر الحصول': '[التنزيل لـ Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — مثبّت .exe لمعالج x64 أو arm64، أو ملف .zip',
+            'مصدر الحصول': '[التنزيل لـ Windows](https://github.com/iLevyTate/StratoSortStack/releases/latest) — exe (x64 وarm64) أو zip',
           },
           {
             'المنصة': 'Mac',
@@ -2866,7 +3176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'المنصة': 'التثبيت المعزول عن الإنترنت',
-            'مصدر الحصول': '[Install Guide: offline and air-gapped install](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — للأجهزة التي لا تتصل بالإنترنت أبدًا',
+            'مصدر الحصول': '[Install Guide: air-gapped install](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — للأجهزة دون إنترنت',
           },
           {
             'المنصة': 'سياسة الخصوصية',
@@ -2874,10 +3184,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'المنصة': 'الشيفرة المصدرية',
-            'مصدر الحصول': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm Noncommercial 1.0.0',
+            'مصدر الحصول': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm NC 1.0.0',
           },
         ],
-        note: 'ملفات المثبّت كبيرة (حجم ملف .deb لنظام Linux نحو 534 MB)، وتسرد كل نسخة ملفات المجموع الاختباري SHA-256. ويقول المطوّر إن مثبّتات Windows موقّعة من Kennedy Applied Sciences, Inc.، وإن نسخ Mac موثَّقة (notarized) منذ الإصدار 4.0.0.',
+        note: 'ملفات المثبّت كبيرة (حجم ملف deb لنظام Linux amd64 للإصدار 5.6.0 نحو 590 MB)، وتسرد كل نسخة ملفات المجموع الاختباري SHA-256. ويذكر README أن مثبّتات Windows موقّعة بتقنية Authenticode، وأن نسخ Mac موقّعة وموثَّقة (notarized) من Kennedy Applied Sciences, Inc. ولم تتحقق PromptQuorum من التوقيعات.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2888,12 +3198,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           { 'الخاصية': 'المنصة', 'StratoSort': 'سطح مكتب Windows وmacOS وLinux' },
-          { 'الخاصية': 'السعر', 'StratoSort': 'مجاني للاستخدام غير التجاري؛ مدفوع للتجاري' },
+          { 'الخاصية': 'السعر', 'StratoSort': 'بحسب المطوّر: مجاني للأفراد والشركات الصغيرة المؤهلة' },
           { 'الخاصية': 'الرخصة', 'StratoSort': 'متاح المصدر، PolyForm Noncommercial 1.0.0' },
           { 'الخاصية': 'التشغيل', 'StratoSort': 'على حاسوبك عبر llama.cpp؛ السحابة بمفتاحك فقط' },
           { 'الخاصية': 'الذاكرة', 'StratoSort': '8 GB RAM كحد أدنى؛ وحدة GPU اختيارية' },
           { 'الخاصية': 'أنواع المدخلات', 'StratoSort': 'مستندات، جداول بيانات، صور، مسوحات، صوت، فيديو' },
           { 'الخاصية': 'التراجع', 'StratoSort': 'بحسب المطوّر يمكن مراجعة كل نقل مقترح والتراجع عنه' },
+          { 'الخاصية': 'أحدث إصدار', 'StratoSort': '5.6.0، مؤرَّخ في 23 ديسمبر 2026' },
           { 'الخاصية': 'المطوّر', 'StratoSort': 'Kennedy Applied Sciences, Inc.' },
         ],
         note: 'غياب الذكر في موقع المطوّر يعني غير معروف، لا غير مدعوم.',
@@ -2904,7 +3215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSort منظّم ملفات يقرأ المحتوى، لا أسماء الملفات فقط.** ينظر داخل المستندات وجداول البيانات والصور والمسوحات الضوئية والصوت والفيديو، ويقترح اسمًا ومجلدًا، وينقل الملفات إلى "مجلدات ذكية" (Smart Folders) تصفها بلغة عادية.',
           'اسم المستودع StratoSortStack ويصف نفسه بأنه خليفة StratoSort الأصلي؛ ويستخدم الموقع وهذه المراجعة الاسم StratoSort. وإلى جانب الترتيب، للتطبيق جانب للبحث والمحادثة والرسم يسمّيه المطوّر Knowledge OS ويصفه بأنه نحو نصف ما يفعله، إضافةً إلى خادم MCP محلي اختياري.',
-          'تعتمد هذه المراجعة على الموقع والوثائق وسياسة الخصوصية ومستودع GitHub. وأجرت PromptQuorum أيضًا جلسة واحدة من الخبرة المباشرة على جهاز Mac M4 Pro بذاكرة 24 GB (انظر قراءات ذات صلة): نجح التشغيل التجريبي والمراجعة لكل ملف ونقل الملفات، لكن المطابقة كانت متفاوتة. وكانت جلسة أولى لا تقييمًا كاملًا، لذلك ما زلنا لا نقيّم هنا جودة تسمية التطبيق للملفات وترتيبه لها ولا سرعة عمله.',
+          'تعتمد هذه المراجعة على الموقع والوثائق وسياسة الخصوصية ومستودع GitHub (قُرئ في 23 ديسمبر 2026، الإصدار 5.6.0). وأجرت PromptQuorum أيضًا جلسة واحدة من الخبرة المباشرة على جهاز Mac M4 Pro بذاكرة 24 GB (انظر قراءات ذات صلة): نجح التشغيل التجريبي والمراجعة لكل ملف ونقل الملفات، لكن المطابقة كانت متفاوتة. وكانت جلسة أولى لا تقييمًا كاملًا، لذلك ما زالت PromptQuorum لا تقيّم هنا جودة تسمية التطبيق للملفات وترتيبه لها ولا سرعة عمله.',
         ],
       },
       howToGetStarted: {
@@ -2945,7 +3256,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**بحث ومحادثة مدمجان (نظام RAG محلي).** بحسب المطوّر، يفهرس StratoSort محتوى الملفات المستخرج محليًا، ويسترجع المواد ذات الصلة بالسؤال ويمررها إلى النموذج، فيجيب من مستنداتك ويذكر الملفات المصدرية. على Mac اضغط Cmd+K أو انقر Knowledge OS لفتحه. يجمع البحث بين التشابه المتجهي والبحث بالكلمات المفتاحية، فيطابق المصطلحات الدقيقة مثل أرقام الفواتير كما يطابق المعنى. ولا حاجة لذلك إلى تطبيق آخر ولا إلى MCP.',
           '**الصوت والفيديو.** يُحوَّل الكلام إلى نص بنموذج Whisper، وتُفهرَس النصوص مع مستنداتك.',
           '**الرسم المعرفي.** ثلاث واجهات: Relate (تجمّعات وروابط تشابه) وAtlas (خريطة لتضمينات المتجهات يمكنك فيها تحديد ملفات بالحبل لنقلها أو وسمها أو تحويلها إلى مجلد ذكي) وTimeline.',
+          '**أنواع الملفات.** يسرد README أكثر من 100 نوع ملف مدعوم. وتُرتَّب ملفات xls وppt وpsd القديمة بحسب اسم الملف وتاريخه فقط، وتُعامَل أرشيفات rar و7z وbz2 بحسب الأسماء فقط.',
+          '**استيراد المجلدات الذكية وتصديرها.** يستطيع الإصدار 5.6.0 استيراد إعدادات Smart Folders وتصديرها من ملف CSV أو JSON؛ وبحسب ملاحظات الإصدار تظهر معاينة تشير إلى التعارضات قبل إضافة أي شيء.',
           '**خادم MCP.** خادم محلي اختياري، للقراءة فقط ومرتبط بالعنوان 127.0.0.1، يتيح لأدوات مثل Claude Desktop وCursor وZed الاستعلام عن ملفاتك؛ وبحسب المطوّر تتلقى التطبيقات العميلة المتصلة ملخصات واقتباسات، لا الملفات الخام.',
+        ],
+      },
+      namingFirstRun: {
+        id: 'naming-first-run',
+        title: 'قواعد التسمية وتجربة أولى آمنة',
+        content: [
+          '**أنت تحدّد شكل الملفات المعاد تسميتها، ويمكن للتطبيق تجربة خمسة ملفات قبل دفعة كبيرة.** النقاط التالية من دليل المستخدم (User Guide) الذي قُرئ في 23 ديسمبر 2026؛ ولم تختبرها PromptQuorum.',
+        ],
+        items: [
+          '**قاعدة التسمية.** يوجد إعداد افتراضي للأسماء المقترحة ومراقبة المجلدات وإعادة التحليل: subject-date أو date-subject أو project-subject-date أو category-subject أو keep-original، مع صيغة تاريخ مثل YYYY-MM-DD وحالة الأحرف وفاصل.',
+          '**تجربة بخمسة ملفات.** عندما تضيف 20 ملفًا أو أكثر ولم تجرّب مجلداتك الذكية منذ آخر تغيير، يسألك التطبيق إن كان يحلّل 5 ملفات أولًا؛ وتضم العيّنة ملفات من كل نوع في الدفعة، ولا يُنقل شيء.',
+          '**البداية الموصى بها.** يوصي دليل المستخدم بملف Base وتفعيل Auto-organize وثقة بنحو 75 إلى 85 بالمئة وقاعدة subject-date وتواريخ بصيغة YYYY-MM-DD وفواصل بسيطة، ثم دفعة صغيرة قبل التوسّع.',
+          '**التراجع.** يشير الدليل إلى Undo وRedo في شاشتي Organize وComplete إذا لم تكن النتيجة صحيحة.',
         ],
       },
       modelsHardware: {
@@ -2953,7 +3279,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'النماذج والعتاد',
         content: [
           '**يأتي StratoSort بملفَّي نماذج، وكلاهما بصيغة GGUF.** يستخدم ملف Base نموذج Llama-3.2-3B-Instruct للنصوص وllava-v1.6-mistral-7b للرؤية وall-MiniLM-L6-v2 للتضمينات، بنحو 7 GB إجمالًا. ويستبدل ملف Better Quality بها Qwen2.5-7B-Instruct وnomic-embed-text-v1.5، بنحو 10 GB إجمالًا.',
-          'تذكر الوثائق 8 GB من الذاكرة RAM كحد أدنى، وتقترح 16 GB من الذاكرة RAM ووحدة GPU بسعة 8 GB لملف Better Quality. وحدة GPU اختيارية: يمكن للتطبيق استخدام NVIDIA CUDA أو Apple Metal أو Vulkan، ويرجع إلى المعالج المركزي عند غيابها. ولا يُنزَّل نموذج الكلام Whisper (نحو 150 MB) إلا عند تثبيته. ولم نعِد إنتاج أي أرقام للسرعة أو الدقة هنا.',
+          'تذكر الوثائق 8 GB من الذاكرة RAM كحد أدنى، وتقترح 16 GB من الذاكرة RAM ووحدة GPU بسعة 8 GB لملف Better Quality. وحدة GPU اختيارية: يمكن للتطبيق استخدام NVIDIA CUDA أو Apple Metal أو Vulkan، ويرجع إلى المعالج المركزي عند غيابها. ولا يُنزَّل نموذج الكلام Whisper (نحو 150 MB) إلا عند تثبيته. ولم تعِد PromptQuorum إنتاج أي أرقام للسرعة أو الدقة هنا.',
+          '**يختلف دعم اللغات بين النماذج المضمّنة.** تسرد بطاقة النموذج من Meta الإنجليزية والألمانية والفرنسية والإيطالية والبرتغالية والهندية والإسبانية والتايلاندية لغات مدعومة رسميًا في Llama 3.2، نموذج النصوص في ملف Base، وليست العربية بينها، لكن البطاقة تضيف أن Llama 3.2 دُرّب على مجموعة أوسع من اللغات. وتذكر بطاقة Qwen2.5-7B-Instruct (Better Quality) العربية واليابانية والكورية ضمن أكثر من 29 لغة. وتذكر بطاقة نموذج التضمينات all-MiniLM-L6-v2 الإنجليزية، وتقول وثيقة البنية إن OCR يستخدم بيانات إنجليزية مضمّنة في المثبّت فقط. ولم تختبر PromptQuorum مستندات أو مسوحات بالعربية أو اليابانية أو الكورية، فجرّب عيّنة صغيرة أولًا إذا كانت ملفاتك بلغة أخرى.',
         ],
       },
       privacy: {
@@ -2961,8 +3288,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية والترخيص والتكلفة',
         content: [
           '**تقول سياسة الخصوصية إن التطبيق يعمل على جهازك وإن محتوى المستندات ومسارات الملفات والتضمينات واستعلامات البحث لا تغادره في الإعداد القياسي.** وتقول أيضًا إن التطبيق لا يتضمن أدوات تحليلات ولا قياسًا عن بُعد (telemetry) ولا مبلّغي أعطال ولا خدمات أعلام ميزات تتصل بالخارج، وإن الموقع لا يوفّر حسابًا ولا خدمة مزامنة.',
-          'تسرد وثائق الشبكة الاتصالات التي يمكن للتطبيق إجراؤها: تنزيل النماذج من huggingface.co، وفحص الإصدارات الجديدة على GitHub، وتنزيلًا لمرة واحدة لنموذج الكلام. ويقول المطوّر إن بيئة تشغيل الرؤية وبيانات لغات OCR تأتي مع المثبّتات وتُنزَّل فقط كحل احتياطي إذا فُقد ملف مضمَّن، وبذلك يكون نموذج الكلام في الاستخدام العادي هو التنزيل الوحيد لمرة واحدة من هذه الإضافات، ولا يُنزَّل إلا عندما تختار تثبيته. فحص الإصدارات مفعّل افتراضيًا في النسخ المثبّتة ويمكن إيقافه من الإعدادات. ويبقى الذكاء الاصطناعي السحابي متوقفًا ما لم تضف مفتاح Anthropic أو مفتاحًا متوافقًا مع OpenAI، وعندها يذهب النص الذي ترسله إلى ذلك المزوّد بموجب شروطه. الشيفرة عامة ولم تفحص PromptQuorum حركة الشبكة، لذا فهذه الأقوال من المطوّر نفسه.',
-          'الرخصة هي PolyForm Noncommercial 1.0.0، وهي متاحة المصدر لا مفتوحة المصدر. الاستخدام الشخصي وغير التجاري الآخر مجاني بكل الميزات؛ أما الاستخدام التجاري فيتطلب رخصة مدفوعة لكل مقعد من Kennedy Applied Sciences, Inc.، يُرسَل سعرها عبر البريد الإلكتروني دون سعر منشور.',
+          'تسرد وثائق الشبكة الاتصالات التي يمكن للتطبيق إجراؤها: تنزيل النماذج من huggingface.co، وفحص الإصدارات الجديدة على GitHub، وتنزيلًا لمرة واحدة لنموذج الكلام. ويقول المطوّر إن بيئة تشغيل الرؤية وبيانات لغات OCR تأتي مع المثبّتات وتُنزَّل فقط كحل احتياطي إذا فُقد ملف مضمَّن، وبذلك يكون نموذج الكلام في الاستخدام العادي هو التنزيل الوحيد لمرة واحدة من هذه الإضافات، ولا يُنزَّل إلا عندما تختار تثبيته. فحص الإصدارات مفعّل افتراضيًا في النسخ المثبّتة ويمكن إيقافه من الإعدادات. ويبقى الذكاء الاصطناعي السحابي متوقفًا ما لم تضف مفتاح Anthropic أو مفتاحًا متوافقًا مع OpenAI، وعندها قد يذهب نص المستندات والنصوص المفرّغة ومقاطع المحادثة إلى ذلك المزوّد بموجب شروطه، أما إرسال الصور وإطارات الفيديو فمفتاح منفصل متوقف افتراضيًا. ويذكر README حدًا شهريًا للإنفاق على الذكاء الاصطناعي السحابي. الشيفرة عامة ولم تفحص PromptQuorum حركة الشبكة، لذا فهذه الأقوال من المطوّر نفسه.',
+          'الرخصة هي PolyForm Noncommercial 1.0.0، وهي متاحة المصدر لا مفتوحة المصدر. الاستخدام الشخصي وغير التجاري الآخر مجاني بكل الميزات. ويتضمن المستودع أيضًا إذنًا للشركات الصغيرة: فالشركة التي يقل عدد أفرادها عن 10 وتقل إيراداتها في السنة الضريبية السابقة عن مليون دولار أمريكي، مع احتساب الشركات التابعة، يمكنها استخدام StratoSort مجانًا في عملها الداخلي. ويعامل نص الرخصة ستة أنواع من المؤسسات على أنها غير تجارية مهما كان حجمها (غير ربحية وتعليمية وبحثية عامة وللسلامة أو الصحة العامة وللحماية البيئية وحكومية)، وهو ما يقول المطوّر إنه يفسّره تفسيرًا ضيقًا. أما المؤسسات الأخرى فتحتاج إلى رخصة مؤسسة مدفوعة من Kennedy Applied Sciences, Inc. يُرسَل سعرها لكل مقعد عبر البريد الإلكتروني، وتُدفع مرة واحدة وتشمل 12 شهرًا من التحديثات، دون سعر منشور. وتبلغ رخصة الداعم الاختيارية للشركات الصغيرة 99 دولارًا أمريكيًا لكل مقعد، مرة واحدة، وتتضمن مفتاحًا موقّعًا وفاتورة. والأسعار بالدولار الأمريكي قبل الضرائب. وتأتي هذه الشروط من ملفات LICENSE وSMALL-BUSINESS.md وdocs/COMMERCIAL.md في المستودع، وقد قُرئت في 23 ديسمبر 2026؛ وفي الرخصة يسود الاتفاق الموقّع عند الشراء، وهذا ليس استشارة قانونية.',
         ],
       },
       fromTheMaker: {
@@ -2990,9 +3317,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'القيد / التنبيه': 'التنزيل الأول نحو 7 GB أو أكثر؛ ولم تفحص PromptQuorum حركة الشبكة.',
           },
           {
-            'الميزة': 'مجاني للاستخدام الشخصي',
-            'ما تعنيه في الاستخدام الفعلي': 'كل الميزات متضمنة دون تكلفة للاستخدام غير التجاري.',
-            'القيد / التنبيه': 'الاستخدام التجاري يتطلب رخصة مدفوعة دون سعر منشور.',
+            'الميزة': 'مجاني للاستخدام الشخصي وللشركات الصغيرة',
+            'ما تعنيه في الاستخدام الفعلي': 'بحسب المطوّر، كل الميزات متضمنة دون تكلفة للاستخدام غير التجاري وللشركات المستوفية للشروط التي يقل عدد أفرادها عن 10 وإيراداتها عن مليون دولار أمريكي (ليست استشارة قانونية).',
+            'القيد / التنبيه': 'بحسب المطوّر، المؤسسات الأكبر تحتاج إلى رخصة مدفوعة دون سعر منشور.',
           },
           {
             'الميزة': 'يقرأ محتوى الملفات',
@@ -3011,8 +3338,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'تطوير نشط',
-            'ما تعنيه في الاستخدام الفعلي': 'صدر الإصدار 5.1.2 في 1 نوفمبر 2026.',
-            'القيد / التنبيه': 'الإصدار العام الأول حديث، فسجله الطويل قصير.',
+            'ما تعنيه في الاستخدام الفعلي': 'صدر الإصدار 5.6.0 في 23 ديسمبر 2026.',
+            'القيد / التنبيه': 'السجل العام قصير: يؤرّخ سجل التغييرات الإصدار 1.1.0 في 23 يناير 2026.',
           },
         ],
       },
@@ -3034,7 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'التطبيق': 'StratoSort',
             'المنصات': 'Windows وMac وLinux',
-            'السعر والترخيص': 'مجاني غير تجاري، PolyForm NC',
+            'السعر والترخيص': 'بحسب المطوّر: مجاني للمستوفين للشروط، PolyForm NC',
             'الدور': 'ترتيب الملفات والبحث والمحادثة',
             'الفرق الرئيسي': 'يرتّب بحسب المحتوى؛ llama.cpp محلي؛ مراجعة وتراجع',
           },
@@ -3067,7 +3394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'لمن يناسب StratoSort',
         items: [
           '**أصحاب المجلدات الفوضوية.** تحصل التنزيلات والمسوحات ولقطات الشاشة على أسماء ومجلدات يمكنك مراجعتها.',
-          '**المستخدمون المنزليون المهتمون بالخصوصية.** تعمل النماذج على الحاسوب بحسب الوثائق، والاستخدام مجاني.',
+          '**الأفراد والشركات الصغيرة المهتمون بالخصوصية.** تعمل النماذج على الحاسوب بحسب الوثائق، وبحسب المطوّر الاستخدام مجاني للأغراض الشخصية، وللشركة التي يقل عدد أفرادها عن 10 وإيراداتها عن مليون دولار أمريكي فقط إذا استوفت شروط الرخصة (ليست استشارة قانونية).',
           '**مستخدمو Linux.** تتوفر مثبّتات لـ Linux إلى جانب Windows وMac.',
           '**من يريدون البحث أيضًا.** البحث الدلالي ومحادثة المستندات في التطبيق نفسه.',
         ],
@@ -3076,7 +3403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'لمن لا يناسب StratoSort',
         items: [
-          '**الشركات دون رخصة.** الاستخدام التجاري يتطلب رخصة مدفوعة بموجب PolyForm Noncommercial.',
+          '**المؤسسات الكبيرة دون رخصة.** بحسب المطوّر، المؤسسات التي يبلغ عدد أفرادها 10 أو أكثر أو إيراداتها مليون دولار أمريكي أو أكثر في السنة الضريبية السابقة تحتاج إلى رخصة مدفوعة لعملها الخاص، ما لم يعاملها نص الرخصة على أنها غير تجارية؛ ليست استشارة قانونية.',
           '**من يحتاجون إلى شيفرة مفتوحة المصدر.** الرخصة متاحة المصدر، وليست مفتوحة المصدر بحسب OSI.',
           '**الحواسيب ذات الذاكرة الأقل من 8 GB.** وهذا هو الحد الأدنى المعلن.',
         ],
@@ -3091,7 +3418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني استخدامه في العمل؟',
-            a: 'فقط برخصة تجارية. تغطي رخصة PolyForm Noncommercial الاستخدام الشخصي وغير التجاري الآخر؛ ويرسل المطوّر سعر الرخص التجارية لكل مقعد عبر البريد الإلكتروني.',
+            a: 'يعتمد ذلك على المؤسسة. بحسب المطوّر، الاستخدام الشخصي وغير التجاري الآخر مجاني، وكذلك لشركة يقل عدد أفرادها عن 10 وتقل إيراداتها في السنة الضريبية السابقة عن مليون دولار أمريكي، مع احتساب الشركات التابعة. أما المؤسسات الأخرى فتحتاج إلى رخصة مؤسسة مدفوعة يُرسَل سعرها لكل مقعد عبر البريد الإلكتروني. راجع ملفات LICENSE وSMALL-BUSINESS.md وdocs/COMMERCIAL.md في المستودع قبل استخدامه في العمل؛ وهذا ليس استشارة قانونية.',
           },
           {
             q: 'هل يمكنني استخدام نموذج سحابي بدلًا من ذلك؟',
@@ -3106,6 +3433,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'يقول الموقع إن كل نقل مقترح يمكن مراجعته والتراجع عنه. ولم تختبر PromptQuorum التراجع، فاحتفظ بنسخة احتياطية من المجلدات المهمة.',
           },
           {
+            q: 'ما أنواع الملفات التي يستطيع StratoSort قراءتها؟',
+            a: 'يسرد README أكثر من 100 نوع ملف تشمل المستندات والنصوص والشيفرة والصور والصوت والفيديو والأرشيفات وملفات ثلاثية الأبعاد وملفات التصميم. وبحسب README تُرتَّب ملفات xls وppt وpsd القديمة بحسب اسم الملف وتاريخه فقط، وتُعامَل أرشيفات rar و7z وbz2 بحسب الأسماء فقط؛ وإذا حفظت ملفات Office القديمة بصيغة xlsx أو pptx فيستطيع التطبيق قراءة محتواها. ولم تختبر PromptQuorum تغطية أنواع الملفات.',
+          },
+          {
+            q: 'كيف أجرّب StratoSort بأمان؟',
+            a: 'يوصي دليل المستخدم بالبدء بدفعة صغيرة ومراجعة النتائج قبل التوسّع؛ وإذا أضفت 20 ملفًا أو أكثر يعرض التطبيق تحليل 5 ملفات أولًا ولا ينقل شيئًا. اعمل على نسخة من مجلد، واحتفظ بنسخة احتياطية من المجلدات المهمة، لأن PromptQuorum لم تختبر التراجع.',
+          },
+          {
+            q: 'هل يعمل StratoSort مع مستندات بلغات أخرى؟',
+            a: 'ليس مثبتًا لكل لغة. تسرد بطاقة النموذج من Meta الإنجليزية والألمانية والفرنسية والإيطالية والبرتغالية والهندية والإسبانية والتايلاندية لغات مدعومة رسميًا في Llama 3.2 (نموذج النصوص في ملف Base)، وليست العربية بينها، لكن البطاقة تضيف أنه دُرّب على مجموعة أوسع من اللغات؛ وتذكر بطاقة Qwen2.5-7B-Instruct (Better Quality) العربية واليابانية والكورية ضمن أكثر من 29 لغة؛ وتقول وثيقة البنية إن OCR يستخدم بيانات إنجليزية مضمّنة في المثبّت فقط. ولم تختبر PromptQuorum ملفات بالعربية أو اليابانية أو الكورية، فجرّب عيّنة صغيرة أولًا.',
+          },
+          {
+            q: 'ما الفرق بين StratoSort وأدوات القواعد مثل Hazel أو File Juggler؟',
+            a: 'بحسب موقعيهما، ينظّم Hazel (على Mac) الملفات «according to the rules you create» (وفق القواعد التي تنشئها)، ويشغّل File Juggler (على Windows) قواعد أتمتة الملفات، ومنها قواعد تقرأ محتوى الملفات. وبحسب الوثائق، تصف في StratoSort كل مجلد وجهة بلغة بسيطة ويقترح التطبيق أسماءً ومجلدات لتوافق عليها. ولم تقارن PromptQuorum نتائجهما.',
+          },
+          {
             q: 'من يصنع StratoSort؟',
             a: 'تنشره Kennedy Applied Sciences, Inc.، وتوجد الشيفرة في حساب GitHub باسم iLevyTate.',
           },
@@ -3115,8 +3458,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content: [
-          'يناسبك StratoSort إذا أردت أن يقترح الذكاء الاصطناعي أسماءً ومجلدات لكومة فوضوية من المستندات والمسوحات والصور على حاسوب Mac أو Windows أو Linux، بنماذج تعمل على الجهاز بحسب الوثائق وتطلب موافقتك أولًا. وهو مجاني للاستخدام الشخصي وأصدر نسخة هذا الشهر.',
-          'أما التحفظات فهي الرخصة والتنزيل الأول الكبير ومشروع صار عامًا حديثًا وادعاءات لم تتمكن PromptQuorum من التحقق منها. جرّبه على نسخة من مجلد واحد قبل أن توجّهه إلى أرشيفك.',
+          'يناسبك StratoSort إذا أردت أن يقترح الذكاء الاصطناعي أسماءً ومجلدات لكومة فوضوية من المستندات والمسوحات والصور على حاسوب Mac أو Windows أو Linux، بنماذج تعمل على الجهاز بحسب الوثائق وتطلب موافقتك أولًا. وهو بحسب المطوّر مجاني للاستخدام الشخصي وللشركات الصغيرة المستوفية لشروط رخصته (ليست استشارة قانونية)، وأصدر الإصدار 5.6.0 في 23 ديسمبر 2026.',
+          'أما التحفظات فهي الرخصة للمؤسسات الأكبر والتنزيل الأول الكبير وسجل عام قصير وادعاءات لم تتمكن PromptQuorum من التحقق منها. جرّبه على نسخة من مجلد واحد قبل أن توجّهه إلى أرشيفك.',
         ],
       },
       sources: {
@@ -3127,7 +3470,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[الوثائق](https://stratosort.com/docs/) — الإعدادات وملفات النماذج وشفافية الشبكة.',
           '[سياسة الخصوصية](https://stratosort.com/privacy.html) — التعامل مع البيانات.',
           '[مستودع GitHub](https://github.com/iLevyTate/StratoSortStack) — ملف README والرخصة والشيفرة المصدرية.',
-          '[إصدارات GitHub](https://github.com/iLevyTate/StratoSortStack/releases) — ملفات المثبّت وتاريخ إصدار النسخة 5.1.2.',
+          '[إصدارات GitHub](https://github.com/iLevyTate/StratoSortStack/releases) — ملفات المثبّت وملاحظات الإصدار وتاريخ إصدار النسخة 5.6.0.',
+          '[الترخيص للشركات](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/COMMERCIAL.md) — من يدفع، ورخصة المؤسسة ورخصة الداعم.',
+          '[إذن الشركات الصغيرة](https://github.com/iLevyTate/StratoSortStack/blob/main/SMALL-BUSINESS.md) — استخدام مجاني للشركات التي يقل عدد أفرادها عن 10 وإيراداتها عن مليون دولار أمريكي.',
+          '[شفافية الشبكة](https://stratosort.com/docs/NETWORK_TRANSPARENCY.html) — كل اتصال يمكن للتطبيق إجراؤه.',
+          '[دليل المستخدم](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/USER_GUIDE.md) — قواعد التسمية وتجربة الخمسة ملفات والبداية الموصى بها.',
+          '[وثيقة البنية](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/ARCHITECTURE.md) — مستخرجات المستندات وبيانات OCR.',
+          '[بطاقة نموذج Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — اللغات المدعومة رسميًا.',
+          '[بطاقة Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) — الدعم متعدد اللغات.',
+          '[بطاقة all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) — لغة نموذج التضمينات.',
+          '[Hazel](https://www.noodlesoft.com/) و[File Juggler](https://www.filejuggler.com/) — أتمتة الملفات المعتمدة على القواعد لنظامي Mac وWindows.',
           '[Install Guide](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — المثبّتات والتثبيت دون اتصال والمعزول عن الإنترنت.',
         ],
       },
@@ -3148,13 +3500,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-10',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-10',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/stratosort-review-hero-ko.webp',
     title: 'StratoSort 리뷰: Mac·Windows·Linux용 로컬 AI 파일 정리 앱',
     seoTitle: 'StratoSort 리뷰: 로컬 AI 파일 정리 앱',
-    intro: 'StratoSort는 파일 안의 내용을 기준으로 파일을 정리하고, 문서에 대한 비공개 검색, 대화, 지식 그래프 도구로도 쓰이는 데스크톱 앱이며, 언어 모델은 llama.cpp를 통해 사용자의 컴퓨터에서 실행됩니다. 문서에 따르면 사용자가 승인한 뒤에만 파일을 옮깁니다. 이 리뷰는 개발사의 웹사이트, 문서, GitHub 저장소가 밝히는 내용, 로컬 방식이 끝나는 지점, 라이선스가 상업적 사용을 제한하는 방식, 그리고 디렉터리의 비슷한 도구와의 비교를 정리합니다.',
+    intro: 'StratoSort는 파일 안의 내용을 기준으로 파일을 정리하고, 문서에 대한 비공개 검색, 대화, 지식 그래프 도구로도 쓰이는 데스크톱 앱이며, 언어 모델은 llama.cpp를 통해 사용자의 컴퓨터에서 실행됩니다. 문서에 따르면 사용자가 승인한 뒤에만 파일을 옮깁니다. 이 리뷰는 개발사의 웹사이트, 문서, GitHub 저장소가 밝히는 내용, 로컬 방식이 끝나는 지점, 라이선스가 개인, 소규모 기업, 더 큰 조직에 각각 무엇을 허용하는지, 그리고 디렉터리의 비슷한 도구와의 비교를 정리합니다.',
     metaDescription: 'StratoSort 리뷰: llama.cpp 로컬 모델로 파일을 정리하는 Mac·Windows·Linux용 AI 앱. 설치 후 오프라인 작동. 라이선스, 한계. 직접 테스트 링크.',
     twitterDescription: 'StratoSort 리뷰: Mac·Windows·Linux에서 파일 이름 변경, 분류, 검색을 하는 로컬 AI. 개인용 무료. 개인정보 보호, 라이선스, 한계, 대안을 정리했습니다.',
     audience: '문서, 스캔, 이미지, 오디오 폴더가 어수선하여 파일을 클라우드 서비스에 올리지 않고 AI가 제안하는 이름과 폴더를 쓰려는 사용자를 위한 글입니다. 설치, 모델, 개인정보 보호, 라이선스, 한계, 대안을 다룹니다.',
@@ -3177,7 +3529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**StratoSort는 Mac, Windows, Linux용 데스크톱 AI 파일 정리 앱이며, 언어 모델이 llama.cpp를 통해 사용자의 컴퓨터에서 실행되고 문서에 따르면 설치 후에는 인터넷 없이 작동합니다.** 개인용 및 기타 비상업적 용도로는 PolyForm Noncommercial 라이선스에 따라 무료이고, 상업적 사용에는 유료 라이선스가 필요합니다. 최신 릴리스는 2026년 11월 1일의 버전 5.1.2입니다. 이 리뷰는 개발사의 웹사이트, 문서, GitHub 저장소에 근거하며, 직접 사용해 본 유일한 세션은 링크된 직접 테스트에 있습니다.',
+    leadAnswerBlock: '**StratoSort는 Mac, Windows, Linux용 데스크톱 앱으로, 문서에 따르면 사용자의 컴퓨터에서 실행되는 언어 모델로 파일을 정리하고 검색하며, 개발사에 따르면 개인과 조건을 충족하는 소규모 기업은 무료이고 더 큰 조직은 유료 라이선스가 필요합니다.** 최신 릴리스는 2026년 12월 23일자 버전 5.6.0입니다(2026년 12월 23일에 읽음). 이 리뷰는 개발사의 웹사이트, 문서, GitHub 저장소에 근거하며, 직접 사용해 본 유일한 세션은 링크된 직접 테스트에 있습니다.',
     quickAnswerTop: {
       ko: {
         question: 'StratoSort는 로컬 AI 파일 정리 앱입니까?',
@@ -3185,10 +3537,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '문서, 스프레드시트, 이미지, 스캔, 오디오, 동영상을 읽고 이름과 폴더를 제안하며, 웹사이트에 따르면 모든 이동은 검토하고 되돌릴 수 있습니다.',
           '모델을 건너뛰지 않으면 첫 실행 시 Base 프로필은 약 7 GB, Better Quality 프로필은 약 10 GB의 모델을 내려받습니다.',
-          'Windows, macOS, Linux용 설치 파일이 있으며, 명시된 최소 사양은 RAM 8 GB입니다.',
+          'Windows, macOS, Linux용 설치 파일이 있으며, 명시된 최소 사양은 RAM 8 GB입니다. 개발사에 따르면 개인용과, 직전 과세연도 매출이 100만 달러(미국 달러) 미만이고 10명 미만인 기업(계열사 포함)은 무료로 쓸 수 있습니다. 라이선스 파일을 확인하십시오(법률 자문이 아닙니다).',
           'GitHub에서 새 릴리스를 확인하는 기능은 기본적으로 켜져 있으며 설정에서 끌 수 있습니다.',
         ],
-        updatedDate: '2026-11-10',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -3198,6 +3550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'StratoSort란', anchor: 'what-is-stratosort' },
       { label: '시작하는 방법', anchor: 'how-to-get-started' },
       { label: '기능', anchor: 'features' },
+      { label: '이름 규칙과 안전한 첫 시도', anchor: 'naming-first-run' },
       { label: '모델과 하드웨어', anchor: 'models-hardware' },
       { label: '개인정보 보호, 라이선스, 비용', anchor: 'privacy' },
       { label: '개발사의 말', anchor: 'from-the-maker' },
@@ -3228,7 +3581,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '로컬 주장: 모델은 기기에서 실행되며, 모델 다운로드, 업데이트 확인, 사용자가 추가한 클라우드 제공자에는 인터넷이 사용됩니다.',
           '개발사: Kennedy Applied Sciences, Inc.이며, 코드는 iLevyTate 계정 아래 GitHub에 공개되어 있습니다.',
-          '유지보수: 이 리뷰가 다루는 버전 5.1.2는 2026년 11월 1일에 출시되었고, 이후 최신 릴리스 5.4.1(2026년 11월 19일)과 저장소(2026년 11월 21일)가 업데이트되어 프로젝트가 활발히 개발되고 있습니다.',
+          '라이선스(개발사에 따르면): 개인용 및 기타 비상업적 용도는 무료이고, 소규모 기업 허용에 따라 직전 과세연도 매출이 100만 달러(미국 달러) 미만이고 10명 미만인 기업(계열사 포함)도 자체 내부 업무에 한해 무료이며, 그 밖의 조직은 견적에 따른 유료 라이선스가 필요합니다. 라이선스 파일을 확인하십시오. 법률 자문이 아닙니다.',
+          '유지보수: 최신 릴리스는 버전 5.6.0이며 GitHub 릴리스 페이지에는 2026년 12월 23일자로 표시되어 있고, 저장소도 같은 날 업데이트되어(2026년 12월 23일에 읽음) 활발한 개발을 시사합니다.',
           'Knowledge OS: 개발사에 따르면 검색, 대화, 그래프 쪽이 앱이 하는 일의 약 절반이며 내장 RAG 시스템(Cmd+K)입니다. 검색은 의미뿐 아니라 청구서 번호 같은 정확한 용어도 찾아냅니다.',
           '공백: 지금까지 직접 해 본 세션은 한 번뿐이고(직접 테스트 참조), 공개된 지 얼마 되지 않은 프로젝트이며, 모델은 처음에 용량이 큰 다운로드가 필요합니다.',
         ],
@@ -3275,10 +3629,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '플랫폼': '소스 코드',
-            '받는 곳': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm Noncommercial 1.0.0',
+            '받는 곳': '[github.com/iLevyTate/StratoSortStack](https://github.com/iLevyTate/StratoSortStack) — PolyForm NC 1.0.0',
           },
         ],
-        note: '설치 파일의 용량이 크며(Linux .deb는 약 534 MB), 각 릴리스에는 SHA-256 체크섬 파일이 나열되어 있습니다. 개발사에 따르면 Windows 설치 파일은 Kennedy Applied Sciences, Inc.가 서명하며, Mac 빌드는 버전 4.0.0부터 공증(notarization)을 받았습니다.',
+        note: '설치 파일의 용량이 크며(버전 5.6.0의 Linux amd64 .deb는 약 590 MB), 각 릴리스에는 SHA-256 체크섬 파일이 나열되어 있습니다. README에 따르면 Windows 설치 파일은 Authenticode로 서명되며, Mac 빌드는 Kennedy Applied Sciences, Inc.가 서명하고 공증(notarization)했습니다. PromptQuorum은 서명을 확인하지 않았습니다.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -3286,12 +3640,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['항목', 'StratoSort'],
         rows: [
           { '항목': '플랫폼', 'StratoSort': 'Windows, macOS, Linux 데스크톱' },
-          { '항목': '가격', 'StratoSort': '비상업적 용도는 무료, 상업적 용도는 유료' },
+          { '항목': '가격', 'StratoSort': '개발사 기준: 개인·조건 충족 소규모 기업은 무료' },
           { '항목': '라이선스', 'StratoSort': '소스 공개, PolyForm Noncommercial 1.0.0' },
           { '항목': '실행 위치', 'StratoSort': '컴퓨터에서 llama.cpp로 실행, 클라우드는 자신의 키로만' },
           { '항목': '메모리', 'StratoSort': '최소 RAM 8 GB, GPU는 선택 사항' },
           { '항목': '입력 유형', 'StratoSort': '문서, 스프레드시트, 이미지, 스캔, 오디오, 동영상' },
           { '항목': '되돌리기', 'StratoSort': '개발사에 따르면 제안된 모든 이동을 검토하고 되돌릴 수 있음' },
+          { '항목': '최신 버전', 'StratoSort': '5.6.0, 2026년 12월 23일자' },
           { '항목': '개발사', 'StratoSort': 'Kennedy Applied Sciences, Inc.' },
         ],
         note: '개발사 사이트에 언급이 없는 항목은 지원하지 않는다는 뜻이 아니라 알 수 없다는 뜻입니다.',
@@ -3302,7 +3657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSort는 파일 이름만이 아니라 내용을 읽는 파일 정리 앱입니다.** 문서, 스프레드시트, 이미지, 스캔, 오디오, 동영상 안을 살펴 이름과 폴더를 제안하고, 사용자가 일상적인 말로 설명한 "Smart Folders"로 파일을 옮깁니다.',
           '저장소 이름은 StratoSortStack이며 원래 StratoSort의 후속 버전이라고 스스로 소개합니다. 웹사이트와 이 리뷰는 StratoSort라는 이름을 씁니다. 정리 외에도 개발사가 Knowledge OS라고 부르며 앱이 하는 일의 약 절반이라고 설명하는 검색, 대화, 그래프 쪽이 있고, 선택형 로컬 MCP 서버도 제공합니다.',
-          '이 리뷰는 웹사이트, 문서, 개인정보 처리방침, GitHub 저장소에 근거합니다. PromptQuorum은 24 GB M4 Pro Mac에서 직접 사용해 본 세션도 한 번 진행했습니다(관련 글 참조). 드라이런, 파일별 검토, 파일 이동은 작동했지만 분류 결과는 들쭉날쭉했습니다. 이는 첫 세션일 뿐 완전한 평가가 아니므로, 앱이 파일 이름을 짓고 분류하는 정확도와 실행 속도는 여전히 여기서 평가하지 않습니다.',
+          '이 리뷰는 웹사이트, 문서, 개인정보 처리방침, GitHub 저장소(2026년 12월 23일에 읽음, 버전 5.6.0)에 근거합니다. PromptQuorum은 24 GB M4 Pro Mac에서 직접 사용해 본 세션도 한 번 진행했습니다(관련 글 참조). 드라이런, 파일별 검토, 파일 이동은 작동했지만 분류 결과는 들쭉날쭉했습니다. 이는 첫 세션일 뿐 완전한 평가가 아니므로, 앱이 파일 이름을 짓고 분류하는 정확도와 실행 속도는 여전히 여기서 평가하지 않습니다.',
         ],
       },
       howToGetStarted: {
@@ -3343,7 +3698,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**내장 검색과 대화(로컬 RAG 시스템).** 개발사에 따르면 StratoSort는 추출된 파일 내용을 로컬에서 색인하고, 질문에 맞는 자료를 검색해 모델에 전달합니다. 모델은 사용자의 문서를 바탕으로 답하고 출처 파일을 표시합니다. Mac에서는 Cmd+K를 누르거나 Knowledge OS를 클릭해 엽니다. 검색은 벡터 유사도와 키워드 검색을 함께 사용하므로 청구서 번호 같은 정확한 용어도, 의미가 비슷한 내용도 찾아냅니다. 이를 위해 다른 앱이나 MCP는 필요하지 않습니다.',
           '**오디오와 동영상.** 음성은 Whisper로 전사되고, 전사본은 문서와 함께 색인됩니다.',
           '**지식 그래프.** 세 가지 보기가 있습니다. Relate(클러스터와 유사도 링크), Atlas(벡터 임베딩 지도로, 파일을 올가미로 선택해 이동하거나 태그를 달거나 Smart Folder로 만들 수 있음), Timeline입니다.',
+          '**파일 형식.** README에는 100가지가 넘는 지원 파일 형식이 나열되어 있습니다. 오래된 .xls, .ppt, .psd 파일은 파일 이름과 날짜만으로 정리되고, .rar, .7z, .bz2 압축 파일은 이름만으로 다뤄집니다.',
+          '**Smart Folders 가져오기와 내보내기.** 버전 5.6.0은 CSV 또는 JSON 파일에서 Smart Folders 설정을 가져오고 내보낼 수 있으며, 릴리스 노트에 따르면 무언가를 추가하기 전에 충돌을 표시하는 미리보기가 나타납니다.',
           '**MCP 서버.** 선택형 로컬 서버는 읽기 전용이며 127.0.0.1에만 바인딩되어, Claude Desktop, Cursor, Zed 같은 도구가 파일을 조회할 수 있습니다. 개발사에 따르면 연결된 클라이언트는 요약과 인용만 받고 원본 파일은 받지 않습니다.',
+        ],
+      },
+      namingFirstRun: {
+        id: 'naming-first-run',
+        title: '이름 규칙과 안전한 첫 시도',
+        content: [
+          '**이름을 바꾼 파일이 어떤 모습일지 직접 정할 수 있고, 큰 묶음을 처리하기 전에 앱이 5개 파일을 먼저 시험해 볼 수 있습니다.** 아래 내용은 사용자 가이드(User Guide)에서 가져왔으며 2026년 12월 23일에 읽었습니다. PromptQuorum은 이를 테스트하지 않았습니다.',
+        ],
+        items: [
+          '**이름 규칙.** 제안되는 이름, 폴더 감시, 재분석에 적용되는 기본 설정이 있습니다. subject-date, date-subject, project-subject-date, category-subject, keep-original 중 하나에 YYYY-MM-DD 같은 날짜 형식, 대소문자 표기, 구분 문자를 더합니다.',
+          '**5개 파일 시험.** 20개 이상의 파일을 추가하고 마지막 변경 이후 Smart Folders를 아직 시험해 보지 않았다면, 앱이 먼저 5개 파일을 분석할지 묻습니다. 표본에는 묶음 안의 각 형식 파일이 포함되며 아무것도 옮겨지지 않습니다.',
+          '**권장 시작 방법.** 사용자 가이드는 Base 프로필, Auto-organize 켜기, 약 75~85%의 신뢰도 설정, subject-date 이름 규칙, YYYY-MM-DD 날짜, 단순한 구분 문자를 권하고, 그다음 작은 묶음으로 시험한 뒤 규모를 늘리라고 합니다.',
+          '**되돌리기.** 결과가 맞지 않으면 Organize와 Complete 화면의 Undo와 Redo를 쓰라고 안내합니다.',
         ],
       },
       modelsHardware: {
@@ -3352,6 +3722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**StratoSort는 두 가지 모델 프로필을 제공하며, 둘 다 GGUF 파일입니다.** Base 프로필은 텍스트용 Llama-3.2-3B-Instruct, 비전용 llava-v1.6-mistral-7b, 임베딩용 all-MiniLM-L6-v2를 쓰며 합계 약 7 GB입니다. Better Quality 프로필은 Qwen2.5-7B-Instruct와 nomic-embed-text-v1.5로 바꿔 합계 약 10 GB입니다.',
           '문서에는 최소 사양으로 RAM 8 GB가 명시되어 있으며, Better Quality에는 RAM 16 GB와 GPU 8 GB를 권장합니다. GPU는 선택 사항이며, 앱은 NVIDIA CUDA, Apple Metal, Vulkan을 쓸 수 있고 CPU로도 대체 실행됩니다. Whisper 음성 모델(약 150 MB)은 설치할 때만 내려받습니다. 속도나 정확도 수치는 여기서 재현하지 않았습니다.',
+          '**지원하는 언어는 포함된 모델마다 다릅니다.** Meta의 모델 카드에는 Base 프로필의 텍스트 모델인 Llama 3.2의 공식 지원 언어로 영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어가 나열되어 있으며 한국어는 포함되어 있지 않지만, 카드는 Llama 3.2가 이보다 더 넓은 범위의 언어로 학습되었다고도 적고 있습니다. Qwen2.5-7B-Instruct(Better Quality)의 모델 카드에는 29개 이상의 언어 가운데 일본어와 한국어가 나열되어 있습니다. 임베딩 모델 all-MiniLM-L6-v2의 모델 카드에는 영어가 적혀 있고, 아키텍처 문서에는 OCR이 설치 파일에 포함된 영어 데이터만 쓴다고 되어 있습니다. PromptQuorum은 한국어나 일본어 문서와 스캔을 테스트하지 않았으므로, 먼저 작은 표본으로 시험해 보십시오.',
         ],
       },
       privacy: {
@@ -3359,8 +3730,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보 보호, 라이선스, 비용',
         content: [
           '**개인정보 처리방침에 따르면 앱은 사용자의 컴퓨터에서 실행되며, 표준 구성에서는 문서 내용, 파일 경로, 임베딩, 검색어가 컴퓨터 밖으로 나가지 않습니다.** 또한 외부로 신호를 보내는 분석, 원격 측정, 충돌 보고기, 기능 플래그 서비스가 앱에 포함되어 있지 않으며, 웹사이트에는 계정이나 동기화 서비스가 없다고 밝힙니다.',
-          '네트워크 문서에는 앱이 맺을 수 있는 연결이 나열되어 있습니다. huggingface.co에서의 모델 다운로드, GitHub에서의 새 릴리스 확인, 그리고 음성 모델의 일회성 다운로드입니다. 개발사에 따르면 비전 런타임과 OCR 언어 데이터는 설치 파일에 포함되어 있고 번들 파일이 없을 때의 대체 수단으로만 내려받으므로, 일반적인 사용에서 이런 추가 요소 중 일회성 다운로드는 음성 모델뿐이며 사용자가 설치를 선택할 때만 받습니다. 릴리스 확인은 설치된 빌드에서 기본적으로 켜져 있으며 설정에서 끌 수 있습니다. 클라우드 AI는 자신의 Anthropic 또는 OpenAI 호환 키를 추가하지 않는 한 꺼져 있으며, 키를 추가하면 보내는 텍스트가 해당 제공자의 약관에 따라 그 제공자에게 전달됩니다. 코드는 공개되어 있지만 PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로, 이런 진술은 개발사 자체의 설명입니다.',
-          '라이선스는 PolyForm Noncommercial 1.0.0이며, 오픈 소스가 아니라 소스 공개(source-available) 방식입니다. 개인용 및 기타 비상업적 용도로는 모든 기능이 무료이고, 상업적 사용에는 Kennedy Applied Sciences, Inc.의 유료 사용자당 라이선스가 필요하며 공개된 가격 없이 이메일로 견적을 받습니다.',
+          '네트워크 문서에는 앱이 맺을 수 있는 연결이 나열되어 있습니다. huggingface.co에서의 모델 다운로드, GitHub에서의 새 릴리스 확인, 그리고 음성 모델의 일회성 다운로드입니다. 개발사에 따르면 비전 런타임과 OCR 언어 데이터는 설치 파일에 포함되어 있고 번들 파일이 없을 때의 대체 수단으로만 내려받으므로, 일반적인 사용에서 이런 추가 요소 중 일회성 다운로드는 음성 모델뿐이며 사용자가 설치를 선택할 때만 받습니다. 릴리스 확인은 설치된 빌드에서 기본적으로 켜져 있으며 설정에서 끌 수 있습니다. 클라우드 AI는 자신의 Anthropic 또는 OpenAI 호환 키를 추가하지 않는 한 꺼져 있으며, 키를 추가하면 문서 텍스트, 음성 전사, 채팅의 관련 구절이 해당 제공자의 약관에 따라 그 제공자에게 전달될 수 있으며, 이미지와 동영상 프레임 전송은 기본적으로 꺼져 있는 별도 스위치입니다. README에는 클라우드 AI의 월별 지출 한도에 대한 언급도 있습니다. 코드는 공개되어 있지만 PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로, 이런 진술은 개발사 자체의 설명입니다.',
+          '라이선스는 PolyForm Noncommercial 1.0.0이며, 오픈 소스가 아니라 소스 공개(source-available) 방식입니다. 개인용 및 기타 비상업적 용도로는 모든 기능이 무료입니다. 저장소에는 소규모 기업을 위한 허용도 포함되어 있어, 직전 과세 연도 매출이 100만 달러(미국 달러) 미만이고 인원이 10명 미만인 기업(계열사 합산)은 내부 업무에 StratoSort를 무료로 쓸 수 있습니다. 라이선스 본문은 여섯 가지 유형의 조직(비영리, 교육, 공공 연구, 공공 안전·보건, 환경 보호, 정부 기관)을 규모와 관계없이 비상업적으로 다루며, 개발사는 이를 좁게 해석한다고 합니다. 그 밖의 조직에는 Kennedy Applied Sciences, Inc.의 유료 조직 라이선스가 필요하며, 사용자당 이메일로 견적을 받고, 한 번 결제하면 12개월 업데이트가 포함되며, 공개된 가격은 없습니다. 소규모 기업용 선택형 후원자 라이선스는 사용자당 99달러(미국 달러, 일회성)이며 서명된 키와 인보이스가 제공됩니다. 가격은 세전 미국 달러입니다. 이 조건은 저장소의 LICENSE, SMALL-BUSINESS.md, docs/COMMERCIAL.md를 2026년 12월 23일에 읽은 내용에 근거하며, 라이선스는 구매 시 서명하는 계약이 우선하고 법률 자문이 아닙니다.',
         ],
       },
       fromTheMaker: {
@@ -3384,9 +3755,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '한계 / 주의점': '첫 다운로드가 약 7 GB 이상이며, PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다.',
           },
           {
-            '장점': '개인용은 무료',
-            '실제 사용에서의 의미': '비상업적 용도로는 모든 기능이 무료로 포함됩니다.',
-            '한계 / 주의점': '상업적 사용에는 가격이 공개되지 않은 유료 라이선스가 필요합니다.',
+            '장점': '개인과 소규모 기업은 무료',
+            '실제 사용에서의 의미': '개발사에 따르면 비상업적 용도와, 조건을 충족하는 10명 미만이고 매출이 100만 달러(미국 달러) 미만인 기업은 모든 기능을 무료로 쓸 수 있습니다(법률 자문이 아닙니다).',
+            '한계 / 주의점': '개발사에 따르면 더 큰 조직에는 가격이 공개되지 않은 유료 라이선스가 필요합니다.',
           },
           {
             '장점': '파일 내용을 읽음',
@@ -3405,8 +3776,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '장점': '활발한 개발',
-            '실제 사용에서의 의미': '버전 5.1.2가 2026년 11월 1일에 출시되었습니다.',
-            '한계 / 주의점': '첫 공개 릴리스가 최근이라 장기적인 실적은 짧습니다.',
+            '실제 사용에서의 의미': '버전 5.6.0이 2026년 12월 23일에 출시되었습니다.',
+            '한계 / 주의점': '공개 실적이 짧습니다. 변경 기록은 버전 1.1.0을 2026년 1월 23일자로 표시합니다.',
           },
         ],
       },
@@ -3422,7 +3793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '앱': 'StratoSort',
             '플랫폼': 'Windows, Mac, Linux',
-            '가격과 라이선스': '비상업적 무료, PolyForm NC',
+            '가격과 라이선스': '개발사 기준: 조건 충족 시 무료, PolyForm NC',
             '역할': '파일 정리, 검색, 대화',
             '주요 차이': '내용으로 정리, 로컬 llama.cpp, 검토와 되돌리기',
           },
@@ -3455,7 +3826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'StratoSort를 쓰면 좋은 사용자',
         items: [
           '**폴더가 어수선한 사용자.** 다운로드, 스캔, 스크린샷에 검토할 수 있는 이름과 폴더가 붙습니다.',
-          '**개인정보 보호를 중시하는 가정 사용자.** 문서에 따르면 모델이 컴퓨터에서 실행되며 사용은 무료입니다.',
+          '**개인정보 보호를 중시하는 개인과 소규모 기업.** 문서에 따르면 모델이 컴퓨터에서 실행되며, 개발사에 따르면 개인용은 무료이고, 10명 미만이고 매출이 100만 달러(미국 달러) 미만인 기업은 라이선스 조건을 충족하는 경우에만 무료입니다(법률 자문이 아닙니다).',
           '**Linux 사용자.** Windows와 Mac뿐 아니라 Linux용 설치 파일도 있습니다.',
           '**검색도 원하는 사용자.** 의미 기반 검색과 문서 대화가 같은 앱 안에 있습니다.',
         ],
@@ -3464,7 +3835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'StratoSort를 쓰지 말아야 할 사용자',
         items: [
-          '**라이선스가 없는 기업.** 상업적 사용에는 PolyForm Noncommercial에 따른 유료 라이선스가 필요합니다.',
+          '**라이선스가 없는 큰 조직.** 개발사에 따르면 10명 이상이거나 직전 과세연도 매출이 100만 달러(미국 달러) 이상인 조직은 자체 업무에 대해 라이선스 본문이 비상업적으로 다루지 않는 한 유료 라이선스가 필요합니다. 법률 자문이 아닙니다.',
           '**오픈 소스 코드가 필요한 사용자.** 라이선스는 OSI 오픈 소스가 아니라 소스 공개 방식입니다.',
           '**RAM이 8 GB 미만인 컴퓨터.** 이것이 명시된 최소 사양입니다.',
         ],
@@ -3479,7 +3850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '직장에서 써도 됩니까?',
-            a: '상업용 라이선스가 있어야 합니다. PolyForm Noncommercial 라이선스는 개인용 및 기타 비상업적 용도를 다루며, 개발사는 상업용 사용자당 라이선스를 이메일로 견적합니다.',
+            a: '조직의 유형에 따라 다릅니다. 개발사에 따르면 개인용 및 기타 비상업적 용도는 무료이고, 직전 과세 연도 매출이 100만 달러(미국 달러) 미만이며 10명 미만인 기업(계열사 합산)도 무료입니다. 그 밖의 조직은 사용자당 이메일로 견적을 받는 유료 조직 라이선스가 필요합니다. 업무에 쓰기 전에 저장소의 LICENSE, SMALL-BUSINESS.md, docs/COMMERCIAL.md를 확인하십시오. 법률 자문이 아닙니다.',
           },
           {
             q: '대신 클라우드 모델을 쓸 수 있습니까?',
@@ -3494,6 +3865,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '웹사이트에는 제안된 모든 이동을 검토하고 되돌릴 수 있다고 적혀 있습니다. PromptQuorum은 되돌리기를 테스트하지 않았으므로, 중요한 폴더는 백업해 두십시오.',
           },
           {
+            q: 'StratoSort는 어떤 파일 형식을 읽을 수 있습니까?',
+            a: 'README에는 문서, 텍스트와 코드, 이미지, 오디오, 동영상, 압축 파일, 3D와 디자인 파일 등 100가지가 넘는 형식이 나열되어 있습니다. README에 따르면 오래된 .xls, .ppt, .psd 파일은 파일 이름과 날짜만으로 정리되고 .rar, .7z, .bz2 압축 파일은 이름만으로 다뤄지며, 오래된 Office 파일을 .xlsx나 .pptx로 다시 저장하면 앱이 내용을 읽을 수 있습니다. PromptQuorum은 지원하는 파일 형식의 범위를 테스트하지 않았습니다.',
+          },
+          {
+            q: 'StratoSort를 안전하게 시험하려면 어떻게 합니까?',
+            a: '사용자 가이드는 작은 묶음으로 시작해 결과를 확인한 뒤 규모를 늘리라고 권합니다. 20개 이상의 파일을 추가하면 앱이 먼저 5개를 분석하겠느냐고 묻고 아무것도 옮기지 않습니다. 폴더의 사본으로 작업하고 중요한 폴더는 백업해 두십시오. PromptQuorum은 되돌리기 기능을 테스트하지 않았습니다.',
+          },
+          {
+            q: 'StratoSort는 한국어 같은 다른 언어의 문서에도 쓸 수 있습니까?',
+            a: '모든 언어에서 확인된 것은 아닙니다. Meta의 모델 카드에는 Llama 3.2(Base 프로필의 텍스트 모델)의 공식 지원 언어로 영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어가 나열되어 있으며 한국어는 없지만, 카드는 더 넓은 범위의 언어로 학습되었다고도 적고 있습니다. Qwen2.5-7B-Instruct(Better Quality)의 모델 카드에는 29개 이상의 언어 가운데 일본어와 한국어가 나열되어 있고, 아키텍처 문서에는 OCR이 설치 파일에 포함된 영어 데이터만 쓴다고 되어 있습니다. PromptQuorum은 한국어 파일을 테스트하지 않았으므로 먼저 작은 표본으로 시험해 보십시오.',
+          },
+          {
+            q: 'StratoSort는 Hazel이나 File Juggler 같은 규칙 기반 도구와 어떻게 다릅니까?',
+            a: '각 공식 사이트에 따르면 Hazel(Mac)은 「according to the rules you create」(사용자가 만든 규칙에 따라) 파일을 정리하고, File Juggler(Windows)는 파일 내용을 읽는 규칙을 포함한 파일 자동화 규칙을 실행합니다. 문서에 따르면 StratoSort에서는 각 대상 폴더를 일상적인 말로 설명하면 앱이 승인용 이름과 폴더를 제안합니다. PromptQuorum은 두 도구의 결과를 비교하지 않았습니다.',
+          },
+          {
             q: 'StratoSort는 누가 만듭니까?',
             a: 'Kennedy Applied Sciences, Inc.가 배포하며, 코드는 GitHub 계정 iLevyTate에 있습니다.',
           },
@@ -3503,8 +3890,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content: [
-          'Mac, Windows, Linux 컴퓨터에서 어수선한 문서, 스캔, 이미지 더미에 AI가 이름과 폴더를 제안해 주기를 원하고, 문서에 따르면 모델이 기기에서 실행되며 먼저 승인을 요청한다는 점이 마음에 든다면 StratoSort가 잘 맞습니다. 개인용은 무료이며 이번 달에 릴리스가 나왔습니다.',
-          '주의할 점은 라이선스, 용량이 큰 첫 다운로드, 최근에 공개된 프로젝트라는 점, 그리고 PromptQuorum이 확인하지 못한 주장입니다. 보관 중인 파일 전체에 적용하기 전에 폴더 하나의 사본으로 먼저 시험해 보십시오.',
+          'Mac, Windows, Linux 컴퓨터에서 어수선한 문서, 스캔, 이미지 더미에 AI가 이름과 폴더를 제안해 주기를 원하고, 문서에 따르면 모델이 기기에서 실행되며 먼저 승인을 요청한다는 점이 마음에 든다면 StratoSort가 잘 맞습니다. 개발사에 따르면 개인용과 라이선스 조건을 충족하는 소규모 기업은 무료이며(법률 자문이 아닙니다) 2026년 12월 23일에 버전 5.6.0이 릴리스되었습니다.',
+          '주의할 점은 더 큰 조직을 위한 라이선스, 용량이 큰 첫 다운로드, 짧은 공개 실적, 그리고 PromptQuorum이 확인하지 못한 주장입니다. 보관 중인 파일 전체에 적용하기 전에 폴더 하나의 사본으로 먼저 시험해 보십시오.',
         ],
       },
       sources: {
@@ -3515,7 +3902,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[문서](https://stratosort.com/docs/) — 구성, 모델 프로필, 네트워크 투명성.',
           '[개인정보 처리방침](https://stratosort.com/privacy.html) — 데이터 처리.',
           '[GitHub 저장소](https://github.com/iLevyTate/StratoSortStack) — README, 라이선스, 소스 코드.',
-          '[GitHub Releases](https://github.com/iLevyTate/StratoSortStack/releases) — 설치 파일과 버전 5.1.2의 출시일.',
+          '[GitHub Releases](https://github.com/iLevyTate/StratoSortStack/releases) — 설치 파일, 릴리스 노트, 버전 5.6.0의 출시일.',
+          '[기업용 라이선스](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/COMMERCIAL.md) — 비용을 내야 하는 조직, 조직 라이선스와 후원자 라이선스.',
+          '[소규모 기업 허용](https://github.com/iLevyTate/StratoSortStack/blob/main/SMALL-BUSINESS.md) — 10명 미만이고 매출이 100만 달러(미국 달러) 미만인 기업의 무료 사용.',
+          '[네트워크 투명성](https://stratosort.com/docs/NETWORK_TRANSPARENCY.html) — 앱이 맺을 수 있는 모든 연결.',
+          '[사용자 가이드](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/USER_GUIDE.md) — 이름 규칙, 5개 파일 시험, 권장 시작 방법.',
+          '[아키텍처 문서](https://github.com/iLevyTate/StratoSortStack/blob/main/docs/ARCHITECTURE.md) — 문서 추출기와 OCR 데이터.',
+          '[Llama 3.2 모델 카드](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — 공식 지원 언어.',
+          '[Qwen2.5-7B-Instruct 모델 카드](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) — 다국어 지원.',
+          '[all-MiniLM-L6-v2 모델 카드](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) — 임베딩 모델의 언어.',
+          '[Hazel](https://www.noodlesoft.com/)과 [File Juggler](https://www.filejuggler.com/) — Mac과 Windows용 규칙 기반 파일 자동화.',
           '[설치 가이드](https://stratosort.com/docs/INSTALL_GUIDE.html#offline-and-air-gapped-install) — 설치 파일과 오프라인 및 에어갭 설치.',
         ],
       },
