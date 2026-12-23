@@ -1582,3 +1582,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/power-local-llm/browser-use-review,2516,3653,1489,352,59.2,14.0,5,b03b151ea,45d712b74
 2026-12-23,batch6,/power-local-llm/aqbot-review,3300,3619,576,257,17.5,7.8,2,b03b151ea,ad8fb6f9f
 2026-12-23,batch6,/prompt-bites/hybrid-local-cloud-llm-strategy,1391,2417,1082,56,77.8,4.0,1,aed2e1956,970415a04
+2026-12-23,batch6,/power-local-llm/local-multimodal-pipeline-voice-vision-text,4981,6559,2755,1177,55.3,23.6,2,a48e32b82,b37e50f67
