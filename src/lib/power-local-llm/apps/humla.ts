@@ -1,8 +1,9 @@
 // Local AI App Directory — Humla: free, open-source (MIT) bot-free AI meeting notepad for Apple Silicon Macs (layer: desktop meeting notetaker, speech-to-text)
-// Added 2026-11-19. Facts verified 2026-11-19 against humla.team (home, docs/privacy/your-data), the GitHub repo
+// Added 2026-11-19. Facts read 2026-11-19, refreshed 2026-12-23 against humla.team (home, docs/privacy/your-data), the GitHub repo
 // michaelwilhelmsen/humla (README, MIT licence; API: 353 stars, pushed 2026-11-19, homepage humla.team) and its Releases
 // (API: v0.81.0 published 2026-11-19, v0.80.0 and v0.79.0 on 2026-11-18) and localhosted.com/humla (third-party listing).
 // Release assets on v0.81.0: Humla_0.81.0_aarch64.dmg, Humla.app.tar.gz (+ .sig), latest.json. humla.team/download 307-redirects to the newest DMG.
+// 2026-12-23 refresh: latest release v0.88.0 (2026-12-11), repo pushed 2026-12-23 (380 stars), meeting detection (macOS 14+), on-device Parakeet, Anthropic as summary provider (GitHub API, humla.team docs).
 // Website: macOS 13+, Apple Silicon only; Windows, web and Intel "not available yet". Personal plan free (no account); Humla Cloud $5/user/month,
 // 14-day trial, syncs notes and team workspaces only (EU-hosted per docs); sync can also be self-hosted with PocketBase (README, Localhosted).
 // Transcription: local Whisper (whisper.cpp, Metal), OpenAI, Deepgram or Groq; recaps via OpenAI, any OpenAI-compatible local server (Ollama) or
@@ -25,7 +26,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'freemium', // Personal plan free; Humla Cloud $5/user/month (sync only), per humla.team 2026-11-19
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no RAM requirement stated; Apple Silicon required
-  stars: 353, // GitHub API read 2026-11-19
+  stars: 380, // GitHub API read 2026-12-23
   addedDate: '2026-11-19',
   status: 'listed',
   uses: ['audio', 'docs'],
@@ -35,7 +36,7 @@ export const app: ToolRecord = {
     web: 'https://humla.team',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases v0.81.0 (2026-11-19) checked 2026-11-19: Humla_0.81.0_aarch64.dmg (signed, notarised per README), Humla.app.tar.gz, latest.json; humla.team/download redirects to that DMG; drag to Applications and grant Microphone and Screen Recording permission',
+  installEvidence: 'GitHub Releases v0.88.0 (2026-12-11) read 2026-12-23: Humla_0.88.0_aarch64.dmg (signed, notarised per README), Humla.app.tar.gz, latest.json; humla.team/download redirects to that DMG; drag to Applications and grant Microphone and Screen Recording permission',
   hqCountry: 'NO',
   hqCountrySource: 'https://humla.team/docs/privacy/your-data', // "Made in Norway" (site footer/docs); owner decision pending - no imprint or privacy-policy page names a company or address
   tagline: {
@@ -51,12 +52,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'humla-review',
   pqReview: {
-    date: '2026-11-19',
-    version: '0.81.0',
-    versionSourceUrl: 'https://github.com/michaelwilhelmsen/humla/releases/tag/v0.81.0',
+    date: '2026-12-23',
+    version: '0.88.0',
+    versionSourceUrl: 'https://github.com/michaelwilhelmsen/humla/releases/tag/v0.88.0',
   },
-  verdict: 'Best for Apple Silicon Mac users who want a free, open-source, bot-free meeting notepad with a separate choice between on-device and cloud engines; limited by macOS-only Apple Silicon support, version numbers below 1.0 with near-daily releases, a paid Humla Cloud for sync, and transcription, recap and privacy claims PromptQuorum could not check.',
-  lastVerifiedDate: '2026-11-19',
-  lastUpstreamUpdate: '2026-11-19', // GitHub release v0.81.0 published 2026-11-19 and repo pushed_at 2026-11-19 (GitHub API, read 2026-11-19)
-  lastUpstreamUpdateSource: 'https://github.com/michaelwilhelmsen/humla/releases/tag/v0.81.0',
+  verdict: 'Best for Apple Silicon Mac users who want a free, open-source, bot-free meeting notepad with a separate choice between on-device and cloud engines; limited by macOS-only Apple Silicon support, version numbers below 1.0 with eight releases in 17 days, a paid Humla Cloud for sync, and transcription, recap and privacy claims PromptQuorum could not check.',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-23', // newer of latest release v0.88.0 (2026-12-11) and repo pushed_at 2026-12-23 (GitHub API, read 2026-12-23)
+  lastUpstreamUpdateSource: 'https://github.com/michaelwilhelmsen/humla',
 }
