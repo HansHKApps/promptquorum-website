@@ -8,7 +8,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -745,7 +745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Secret AI](/power-local-llm/secret-ai-review): offline chat with characters, Skills and MCP tools on GGUF, MNN and MLX models. Limit: per its privacy policy, MCP tool calls and optional remote servers can send data off the device, and the policy predates those features.',
           '[LocalMindAI](/power-local-llm/localmindai-review): iPhone and iPad chat, memory, speech recognition and document reading, using Apple\'s model or downloaded models; iOS 26. Limit: days old when reviewed, and our review rests on public sources.',
           '[Solair AI](/power-local-llm/solair-ai-review): local-first assistant with an optional bring-your-own-key cloud fallback; iOS 26. Limit: the fallback is cloud, so check which mode answers.',
-          '[Liquid Apollo](/power-local-llm/liquid-apollo-review): free, runs Liquid AI LFM2 models (350M to 2.6B) offline, with an optional OpenRouter mode and custom backends; iOS 18. Limit: not local-only; OpenRouter mode needs your own key and internet.',
+          '[Liquid Apollo](/power-local-llm/liquid-apollo-review): free, runs Liquid AI\'s on-device models offline (LFM3 per the app\'s 2.3.0 release notes, read on 23 December 2026), with an optional OpenRouter mode and custom backends; iOS 18. Limit: not local-only; OpenRouter mode needs your own key and internet.',
           '[Kai 9000](/power-local-llm/kai-9000-review): open-source assistant with persistent memory and tools. Limit: per its review, it sends messages to a cloud service by default; it runs locally only after you download an on-device model.',
           '[CompactifAI APP](/power-local-llm/compactifai-app-review): free app from Multiverse Computing that offers compressed models. Limit: the current store text describes only API models, so what runs on the phone is unverified.',
           '[Atomic Chat](/power-local-llm/atomic-chat-review): free, open source (Apache 2.0) app for macOS, Windows, Linux, iOS and Android with GGUF, MLX and ONNX models and a local OpenAI-compatible API. Limit: it is a multi-platform project, so read the review for what the iPhone build includes.',
@@ -1005,7 +1005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: '[Liquid Apollo](/power-local-llm/liquid-apollo-review)',
             'Connects to': 'LM Studio, Ollama, OpenRouter',
-            'Also runs models on phone': 'Yes, LFM2',
+            'Also runs models on phone': 'Yes, LFM3',
           },
           {
             App: '[Locally AI](/power-local-llm/locally-ai-review)',
@@ -1388,7 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -2125,7 +2125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Secret AI](/de/power-local-llm/secret-ai-review): Offline-Chat mit Charakteren, Skills und MCP-Werkzeugen auf GGUF-, MNN- und MLX-Modellen. Grenze: Laut Datenschutzerklärung können MCP-Werkzeugaufrufe und optionale Remote-Server Daten vom Gerät senden, und die Erklärung ist älter als diese Funktionen.',
           '[LocalMindAI](/de/power-local-llm/localmindai-review): Chat, Gedächtnis, Spracherkennung und Dokumentenlesen auf iPhone und iPad, mit Apples Modell oder heruntergeladenen Modellen; iOS 26. Grenze: beim Review erst wenige Tage alt, und unser Review beruht auf öffentlichen Quellen.',
           '[Solair AI](/de/power-local-llm/solair-ai-review): Local-first-Assistent mit optionalem Cloud-Fallback mit eigenem Schlüssel; iOS 26. Grenze: Der Fallback ist Cloud, prüfen Sie daher, welcher Modus antwortet.',
-          '[Liquid Apollo](/de/power-local-llm/liquid-apollo-review): kostenlos, führt Liquid-AI-LFM2-Modelle (350M bis 2,6B) offline aus, mit optionalem OpenRouter-Modus und eigenen Backends; iOS 18. Grenze: nicht ausschließlich lokal; der OpenRouter-Modus braucht Ihren eigenen Schlüssel und Internet.',
+          '[Liquid Apollo](/de/power-local-llm/liquid-apollo-review): kostenlos, führt die On-Device-Modelle von Liquid AI offline aus (laut Versionshinweisen zu 2.3.0 LFM3, gelesen am 23. Dezember 2026), mit optionalem OpenRouter-Modus und eigenen Backends; iOS 18. Grenze: nicht ausschließlich lokal; der OpenRouter-Modus braucht Ihren eigenen Schlüssel und Internet.',
           '[Kai 9000](/de/power-local-llm/kai-9000-review): Open-Source-Assistent mit persistentem Gedächtnis und Werkzeugen. Grenze: Laut Review sendet er Nachrichten standardmäßig an einen Cloud-Dienst; er läuft erst lokal, nachdem Sie ein On-Device-Modell heruntergeladen haben.',
           '[CompactifAI APP](/de/power-local-llm/compactifai-app-review): kostenlose App von Multiverse Computing, die komprimierte Modelle anbietet. Grenze: Der aktuelle Store-Text beschreibt nur API-Modelle, was auf dem Telefon läuft, ist daher nicht überprüft.',
           '[Atomic Chat](/de/power-local-llm/atomic-chat-review): kostenlose Open-Source-App (Apache 2.0) für macOS, Windows, Linux, iOS und Android mit GGUF-, MLX- und ONNX-Modellen und einer lokalen OpenAI-kompatiblen API. Grenze: Es ist ein plattformübergreifendes Projekt, lesen Sie das Review, was der iPhone-Build enthält.',
@@ -2385,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[Liquid Apollo](/de/power-local-llm/liquid-apollo-review)',
             'Verbindet mit': 'LM Studio, Ollama, OpenRouter',
-            'Lokale Modelle am Telefon': 'Ja, LFM2',
+            'Lokale Modelle am Telefon': 'Ja, LFM3',
           },
           {
             'App': '[Locally AI](/de/power-local-llm/locally-ai-review)',
@@ -2768,7 +2768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -3505,7 +3505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Secret AI](/fr/power-local-llm/secret-ai-review) : conversation hors ligne avec personnages, Skills et outils MCP sur des modèles GGUF, MNN et MLX. Limite : selon sa politique de confidentialité, les appels d\'outils MCP et les serveurs distants optionnels peuvent envoyer des données hors de l\'appareil, et la politique est antérieure à ces fonctions.',
           '[LocalMindAI](/fr/power-local-llm/localmindai-review) : conversation, mémoire, reconnaissance vocale et lecture de documents sur iPhone et iPad, avec le modèle d\'Apple ou des modèles téléchargés ; iOS 26. Limite : vieille de quelques jours lors de l\'analyse, et notre analyse repose sur des sources publiques.',
           '[Solair AI](/fr/power-local-llm/solair-ai-review) : assistant local d\'abord avec un repli cloud optionnel utilisant votre propre clé ; iOS 26. Limite : le repli est dans le cloud, vérifiez donc quel mode répond.',
-          '[Liquid Apollo](/fr/power-local-llm/liquid-apollo-review) : gratuit, exécute hors ligne les modèles Liquid AI LFM2 (350M à 2.6B), avec un mode OpenRouter optionnel et des backends personnalisés ; iOS 18. Limite : pas uniquement local ; le mode OpenRouter exige votre propre clé et Internet.',
+          '[Liquid Apollo](/fr/power-local-llm/liquid-apollo-review) : gratuit, exécute hors ligne les modèles sur appareil de Liquid AI (LFM3 selon les notes de version 2.3.0, lues le 23 décembre 2026), avec un mode OpenRouter optionnel et des backends personnalisés ; iOS 18. Limite : pas uniquement local ; le mode OpenRouter exige votre propre clé et Internet.',
           '[Kai 9000](/fr/power-local-llm/kai-9000-review) : assistant open source avec mémoire persistante et outils. Limite : d\'après son analyse, il envoie les messages à un service cloud par défaut ; il ne fonctionne en local qu\'après le téléchargement d\'un modèle sur l\'appareil.',
           '[CompactifAI APP](/fr/power-local-llm/compactifai-app-review) : application gratuite de Multiverse Computing qui propose des modèles compressés. Limite : le texte actuel du store ne décrit que des modèles accessibles par API, ce qui s\'exécute sur le téléphone n\'est donc pas vérifié.',
           '[Atomic Chat](/fr/power-local-llm/atomic-chat-review) : application gratuite et open source (Apache 2.0) pour macOS, Windows, Linux, iOS et Android avec des modèles GGUF, MLX et ONNX et une API locale compatible OpenAI. Limite : c\'est un projet multiplateforme, lisez donc l\'analyse pour savoir ce qu\'inclut la version iPhone.',
@@ -3765,7 +3765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Application': '[Liquid Apollo](/fr/power-local-llm/liquid-apollo-review)',
             'Se connecte à': 'LM Studio, Ollama, OpenRouter',
-            'Modèles aussi sur le téléphone': 'Oui, LFM2',
+            'Modèles aussi sur le téléphone': 'Oui, LFM3',
           },
           {
             'Application': '[Locally AI](/fr/power-local-llm/locally-ai-review)',
@@ -4148,7 +4148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -4885,7 +4885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Secret AI](/ja/power-local-llm/secret-ai-review)：GGUF、MNN、MLXのモデルで、キャラクター、スキル、MCPツールを使えるオフラインチャットです。制限：プライバシーポリシーによると、MCPツールの呼び出しと任意のリモートサーバーはデータをデバイスの外に送る可能性があり、そのポリシーはそれらの機能の追加より前のものです。',
           '[LocalMindAI](/ja/power-local-llm/localmindai-review)：iPhoneとiPadで、チャット、メモリ、音声認識、ドキュメント読み取りに対応し、Appleのモデルまたはダウンロードしたモデルを使います。iOS 26が必要です。制限：レビュー時点で公開から数日しか経っておらず、当サイトのレビューは公開情報に基づいています。',
           '[Solair AI](/ja/power-local-llm/solair-ai-review)：ローカル優先のアシスタントで、任意で自分のキーを使うクラウドへのフォールバックがあります。iOS 26が必要です。制限：フォールバックはクラウドなので、どのモードが回答しているかを確認してください。',
-          '[Liquid Apollo](/ja/power-local-llm/liquid-apollo-review)：無料で、Liquid AIのLFM2モデル（350Mから2.6B）をオフラインで動かし、任意のOpenRouterモードとカスタムバックエンドに対応します。iOS 18が必要です。制限：ローカル専用ではなく、OpenRouterモードには自分のキーとインターネットが必要です。',
+          '[Liquid Apollo](/ja/power-local-llm/liquid-apollo-review)：無料で、Liquid AIのオンデバイスモデル（バージョン2.3.0のリリースノートによればLFM3、2026年12月23日に読み取り）をオフラインで動かし、任意のOpenRouterモードとカスタムバックエンドに対応します。iOS 18が必要です。制限：ローカル専用ではなく、OpenRouterモードには自分のキーとインターネットが必要です。',
           '[Kai 9000](/ja/power-local-llm/kai-9000-review)：永続メモリとツールを備えたオープンソースのアシスタント。制限：レビューによると、デフォルトではメッセージをクラウドサービスに送信し、オンデバイスモデルをダウンロードして初めてローカルで動きます。',
           '[CompactifAI APP](/ja/power-local-llm/compactifai-app-review)：Multiverse Computingによる無料アプリで、圧縮モデルを提供します。制限：現在のストアの説明文にはAPIモデルしか記載されていないため、スマホ上で何が動くかは未確認です。',
           '[Atomic Chat](/ja/power-local-llm/atomic-chat-review)：macOS、Windows、Linux、iOS、Android向けの無料のオープンソース（Apache 2.0）アプリで、GGUF、MLX、ONNXのモデルとローカルのOpenAI互換APIを備えます。制限：マルチプラットフォームのプロジェクトなので、iPhone版に何が含まれるかはレビューで確認してください。',
@@ -5145,7 +5145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'アプリ': '[Liquid Apollo](/ja/power-local-llm/liquid-apollo-review)',
             '接続先': 'LM Studio、Ollama、OpenRouter',
-            'スマホ上でもモデルを動かせるか': 'はい、LFM2',
+            'スマホ上でもモデルを動かせるか': 'はい、LFM3',
           },
           {
             'アプリ': '[Locally AI](/ja/power-local-llm/locally-ai-review)',
@@ -5528,7 +5528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -5982,7 +5982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Secret AI](/zh/power-local-llm/secret-ai-review)：离线聊天，带角色、Skills和MCP工具，使用GGUF、MNN和MLX模型。局限：据其隐私政策，MCP工具调用和可选的远程服务器可能把数据发送到设备之外，而该政策早于这些功能。',
           '[LocalMindAI](/zh/power-local-llm/localmindai-review)：iPhone和iPad上的聊天、记忆、语音识别和文档阅读，使用Apple的模型或下载的模型；iOS 26。局限：评测时才发布几天，且我们的评测依据公开资料。',
           '[Solair AI](/zh/power-local-llm/solair-ai-review)：本地优先的助手，带可选的自带密钥云端备用；iOS 26。局限：备用方案是云端，因此请确认是哪种模式在作答。',
-          '[Liquid Apollo](/zh/power-local-llm/liquid-apollo-review)：免费，离线运行Liquid AI的LFM2模型（350M到2.6B），带可选的OpenRouter模式和自定义后端；iOS 18。局限：并非仅限本地；OpenRouter模式需要你自己的密钥和互联网。',
+          '[Liquid Apollo](/zh/power-local-llm/liquid-apollo-review)：免费，离线运行Liquid AI的设备端模型（据2.3.0版本说明为LFM3，2026年12月23日阅读），带可选的OpenRouter模式和自定义后端；iOS 18。局限：并非仅限本地；OpenRouter模式需要你自己的密钥和互联网。',
           '[Kai 9000](/zh/power-local-llm/kai-9000-review)：带持久记忆和工具的开源助手。局限：据其评测，它默认把消息发送到云服务；只有下载设备端模型后才在本地运行。',
           '[CompactifAI APP](/zh/power-local-llm/compactifai-app-review)：Multiverse Computing推出的免费应用，提供压缩模型。局限：当前商店文字只描述了API模型，因此手机上实际运行什么尚未核实。',
           '[Atomic Chat](/zh/power-local-llm/atomic-chat-review)：免费、开源（Apache 2.0）应用，支持macOS、Windows、Linux、iOS和Android，带GGUF、MLX和ONNX模型以及本地的OpenAI兼容API。局限：这是一个多平台项目，请阅读评测了解iPhone版本包含什么。',
@@ -6207,7 +6207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '应用': '[LM Mini](/zh/power-local-llm/lm-mini-review)', '连接到': 'LM Studio、Ollama、Jan AI、oMLX', '是否也能在手机上运行模型': '能' },
           { '应用': '[Arbiter](/zh/power-local-llm/arbiter-local-ai-chat-review)', '连接到': 'LM Studio、Ollama、Arbiter for Mac', '是否也能在手机上运行模型': '能' },
           { '应用': '[LocalMind](/zh/power-local-llm/localmind-review)', '连接到': 'Ollama、LM Studio、OpenRouter', '是否也能在手机上运行模型': '能' },
-          { '应用': '[Liquid Apollo](/zh/power-local-llm/liquid-apollo-review)', '连接到': 'LM Studio、Ollama、OpenRouter', '是否也能在手机上运行模型': '能，LFM2' },
+          { '应用': '[Liquid Apollo](/zh/power-local-llm/liquid-apollo-review)', '连接到': 'LM Studio、Ollama、OpenRouter', '是否也能在手机上运行模型': '能，LFM3' },
           { '应用': '[Locally AI](/zh/power-local-llm/locally-ai-review)', '连接到': 'Mac上的LM Studio（LM Link）', '是否也能在手机上运行模型': '能' },
           { '应用': '[MLXHub](/zh/power-local-llm/mlxhub-review)', '连接到': '在你的Wi-Fi上提供模型服务（Plus）', '是否也能在手机上运行模型': '能' },
           { '应用': '[Nekoni](/zh/power-local-llm/nekoni-review)', '连接到': '你自己电脑上的智能体', '是否也能在手机上运行模型': '不能' },
@@ -6466,7 +6466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -7203,7 +7203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Secret AI](/es/power-local-llm/secret-ai-review): chat sin conexión con personajes, Skills y herramientas MCP en modelos GGUF, MNN y MLX. Límite: según su política de privacidad, las llamadas a herramientas MCP y los servidores remotos opcionales pueden enviar datos fuera del dispositivo, y la política es anterior a esas funciones.',
           '[LocalMindAI](/es/power-local-llm/localmindai-review): chat para iPhone y iPad, memoria, reconocimiento de voz y lectura de documentos, con el modelo de Apple o modelos descargados; iOS 26. Límite: llevaba pocos días en la tienda cuando se reseñó, y nuestra reseña se basa en fuentes públicas.',
           '[Solair AI](/es/power-local-llm/solair-ai-review): asistente local primero con una alternativa opcional en la nube con tu propia clave; iOS 26. Límite: la alternativa es la nube, así que comprueba qué modo responde.',
-          '[Liquid Apollo](/es/power-local-llm/liquid-apollo-review): gratuita, ejecuta modelos Liquid AI LFM2 (de 350M a 2.6B) sin conexión, con un modo opcional de OpenRouter y backends personalizados; iOS 18. Límite: no es solo local; el modo OpenRouter necesita tu propia clave e internet.',
+          '[Liquid Apollo](/es/power-local-llm/liquid-apollo-review): gratuita, ejecuta sin conexión los modelos en el dispositivo de Liquid AI (LFM3 según las notas de la versión 2.3.0, leídas el 23 de diciembre de 2026), con un modo opcional de OpenRouter y backends personalizados; iOS 18. Límite: no es solo local; el modo OpenRouter necesita tu propia clave e internet.',
           '[Kai 9000](/es/power-local-llm/kai-9000-review): asistente de código abierto con memoria persistente y herramientas. Límite: según su reseña, envía los mensajes a un servicio en la nube por defecto; solo se ejecuta en local después de descargar un modelo en el dispositivo.',
           '[CompactifAI APP](/es/power-local-llm/compactifai-app-review): app gratuita de Multiverse Computing que ofrece modelos comprimidos. Límite: el texto actual de la tienda describe solo modelos por API, así que no está verificado qué se ejecuta en el teléfono.',
           '[Atomic Chat](/es/power-local-llm/atomic-chat-review): app gratuita y de código abierto (Apache 2.0) para macOS, Windows, Linux, iOS y Android con modelos GGUF, MLX y ONNX y una API local compatible con OpenAI. Límite: es un proyecto multiplataforma, así que lee la reseña para saber qué incluye la versión de iPhone.',
@@ -7463,7 +7463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[Liquid Apollo](/es/power-local-llm/liquid-apollo-review)',
             'Se conecta a': 'LM Studio, Ollama, OpenRouter',
-            'También ejecuta modelos en el teléfono': 'Sí, LFM2',
+            'También ejecuta modelos en el teléfono': 'Sí, LFM3',
           },
           {
             'App': '[Locally AI](/es/power-local-llm/locally-ai-review)',
@@ -7846,7 +7846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -8583,7 +8583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Secret AI](/pt/power-local-llm/secret-ai-review): chat offline com personagens, Skills e ferramentas MCP em modelos GGUF, MNN e MLX. Limite: segundo a política de privacidade, as chamadas de ferramentas MCP e os servidores remotos opcionais podem enviar dados para fora do dispositivo, e a política é anterior a esses recursos.',
           '[LocalMindAI](/pt/power-local-llm/localmindai-review): chat, memória, reconhecimento de fala e leitura de documentos no iPhone e no iPad, usando o modelo da Apple ou modelos baixados; iOS 26. Limite: tinha poucos dias quando foi analisado, e a nossa análise se baseia em fontes públicas.',
           '[Solair AI](/pt/power-local-llm/solair-ai-review): assistente local-first com um fallback opcional na nuvem usando a sua própria chave; iOS 26. Limite: o fallback é na nuvem, então confira qual modo responde.',
-          '[Liquid Apollo](/pt/power-local-llm/liquid-apollo-review): gratuito, executa modelos LFM2 da Liquid AI (350M a 2.6B) offline, com um modo opcional OpenRouter e backends personalizados; iOS 18. Limite: não é somente local; o modo OpenRouter exige a sua própria chave e internet.',
+          '[Liquid Apollo](/pt/power-local-llm/liquid-apollo-review): gratuito, executa offline os modelos no dispositivo da Liquid AI (LFM3 segundo as notas da versão 2.3.0, lidas em 23 de dezembro de 2026), com um modo opcional OpenRouter e backends personalizados; iOS 18. Limite: não é somente local; o modo OpenRouter exige a sua própria chave e internet.',
           '[Kai 9000](/pt/power-local-llm/kai-9000-review): assistente de código aberto com memória persistente e ferramentas. Limite: segundo a análise, ele envia mensagens a um serviço na nuvem por padrão; só roda localmente depois que você baixa um modelo no dispositivo.',
           '[CompactifAI APP](/pt/power-local-llm/compactifai-app-review): app gratuito da Multiverse Computing que oferece modelos comprimidos. Limite: o texto atual da loja descreve apenas modelos por API, então o que roda no celular não foi verificado.',
           '[Atomic Chat](/pt/power-local-llm/atomic-chat-review): app gratuito de código aberto (Apache 2.0) para macOS, Windows, Linux, iOS e Android com modelos GGUF, MLX e ONNX e uma API local compatível com a OpenAI. Limite: é um projeto multiplataforma, então leia a análise para saber o que a versão para iPhone inclui.',
@@ -8843,7 +8843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: '[Liquid Apollo](/pt/power-local-llm/liquid-apollo-review)',
             'Conecta-se a': 'LM Studio, Ollama, OpenRouter',
-            'Também roda modelos no celular': 'Sim, LFM2',
+            'Também roda modelos no celular': 'Sim, LFM3',
           },
           {
             App: '[Locally AI](/pt/power-local-llm/locally-ai-review)',
@@ -9226,7 +9226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -9963,7 +9963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Secret AI](/ar/power-local-llm/secret-ai-review): دردشة دون اتصال مع شخصيات وSkills وأدوات MCP على نماذج GGUF وMNN وMLX. القيد: بحسب سياسة الخصوصية، قد ترسل استدعاءات أدوات MCP والخوادم البعيدة الاختيارية بيانات خارج الجهاز، وتسبق السياسة هذه الميزات.',
           '[LocalMindAI](/ar/power-local-llm/localmindai-review): دردشة على iPhone وiPad مع الذاكرة والتعرف على الكلام وقراءة المستندات، باستخدام نموذج Apple أو نماذج منزَّلة؛ iOS 26. القيد: كان عمره أياماً عند المراجعة، ومراجعتنا تستند إلى مصادر عامة.',
           '[Solair AI](/ar/power-local-llm/solair-ai-review): مساعد يعطي الأولوية للمحلي مع بديل سحابي اختياري بمفتاحك الخاص؛ iOS 26. القيد: البديل سحابي، فتحقق من الوضع الذي يجيب.',
-          '[Liquid Apollo](/ar/power-local-llm/liquid-apollo-review): مجاني، يشغّل نماذج Liquid AI LFM2 (من 350M إلى 2.6B) دون اتصال، مع وضع OpenRouter اختياري وخلفيات مخصصة؛ iOS 18. القيد: ليس محلياً بالكامل؛ فوضع OpenRouter يحتاج إلى مفتاحك الخاص والإنترنت.',
+          '[Liquid Apollo](/ar/power-local-llm/liquid-apollo-review): مجاني، يشغّل نماذج Liquid AI على الجهاز دون اتصال (LFM3 بحسب ملاحظات الإصدار 2.3.0، قُرئت في 23 ديسمبر 2026)، مع وضع OpenRouter اختياري وخلفيات مخصصة؛ iOS 18. القيد: ليس محلياً بالكامل؛ فوضع OpenRouter يحتاج إلى مفتاحك الخاص والإنترنت.',
           '[Kai 9000](/ar/power-local-llm/kai-9000-review): مساعد مفتوح المصدر بذاكرة دائمة وأدوات. القيد: بحسب مراجعته، يرسل الرسائل إلى خدمة سحابية افتراضياً؛ ولا يعمل محلياً إلا بعد تنزيل نموذج على الجهاز.',
           '[CompactifAI APP](/ar/power-local-llm/compactifai-app-review): تطبيق مجاني من Multiverse Computing يقدّم نماذج مضغوطة. القيد: يصف نص المتجر الحالي نماذج API فقط، لذا فما يعمل على الهاتف غير متحقق منه.',
           '[Atomic Chat](/ar/power-local-llm/atomic-chat-review): تطبيق مجاني ومفتوح المصدر (Apache 2.0) لأنظمة macOS وWindows وLinux وiOS وAndroid بنماذج GGUF وMLX وONNX وواجهة API محلية متوافقة مع OpenAI. القيد: مشروع متعدد المنصات، فاقرأ المراجعة لمعرفة ما تتضمنه نسخة iPhone.',
@@ -10223,7 +10223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'التطبيق': '[Liquid Apollo](/ar/power-local-llm/liquid-apollo-review)',
             'يتصل بـ': 'LM Studio وOllama وOpenRouter',
-            'يشغّل نماذج على الهاتف أيضاً': 'نعم، LFM2',
+            'يشغّل نماذج على الهاتف أيضاً': 'نعم، LFM3',
           },
           {
             'التطبيق': '[Locally AI](/ar/power-local-llm/locally-ai-review)',
@@ -10606,7 +10606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -11343,7 +11343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Secret AI](/ko/power-local-llm/secret-ai-review): GGUF, MNN, MLX 모델로 캐릭터, 스킬, MCP 도구를 지원하는 오프라인 채팅. 한계: 개인정보 처리방침에 따르면 MCP 도구 호출과 선택적 원격 서버가 데이터를 기기 밖으로 보낼 수 있으며, 이 방침은 해당 기능보다 먼저 작성되었습니다.',
           '[LocalMindAI](/ko/power-local-llm/localmindai-review): Apple의 모델이나 내려받은 모델을 사용하는 iPhone·iPad 채팅, 메모리, 음성 인식, 문서 읽기. iOS 26. 한계: 리뷰 시점에 출시된 지 며칠밖에 안 되었으며, 우리 리뷰는 공개 자료에 근거합니다.',
           '[Solair AI](/ko/power-local-llm/solair-ai-review): 선택적으로 자신의 키를 쓰는 클라우드 대체 경로를 둔 로컬 우선 어시스턴트. iOS 26. 한계: 대체 경로는 클라우드이므로 어느 모드가 답하는지 확인하십시오.',
-          '[Liquid Apollo](/ko/power-local-llm/liquid-apollo-review): 무료, Liquid AI LFM2 모델(350M-2.6B)을 오프라인으로 실행하며 선택적 OpenRouter 모드와 커스텀 백엔드를 지원합니다. iOS 18. 한계: 로컬 전용이 아니며 OpenRouter 모드에는 자신의 키와 인터넷이 필요합니다.',
+          '[Liquid Apollo](/ko/power-local-llm/liquid-apollo-review): 무료, Liquid AI의 온디바이스 모델(2.3.0 릴리스 노트에 따르면 LFM3, 2026년 12월 23일에 읽음)을 오프라인으로 실행하며 선택적 OpenRouter 모드와 커스텀 백엔드를 지원합니다. iOS 18. 한계: 로컬 전용이 아니며 OpenRouter 모드에는 자신의 키와 인터넷이 필요합니다.',
           '[Kai 9000](/ko/power-local-llm/kai-9000-review): 영구 메모리와 도구를 갖춘 오픈소스 어시스턴트. 한계: 리뷰에 따르면 기본적으로 메시지를 클라우드 서비스로 보내며, 온디바이스 모델을 내려받은 뒤에만 로컬로 실행됩니다.',
           '[CompactifAI APP](/ko/power-local-llm/compactifai-app-review): 압축 모델을 제공하는 Multiverse Computing의 무료 앱. 한계: 현재 스토어 설명에는 API 모델만 나와 있어 휴대폰에서 무엇이 실행되는지는 확인되지 않았습니다.',
           '[Atomic Chat](/ko/power-local-llm/atomic-chat-review): macOS, Windows, Linux, iOS, Android용 무료 오픈소스(Apache 2.0) 앱으로 GGUF, MLX, ONNX 모델과 로컬 OpenAI 호환 API를 제공합니다. 한계: 멀티 플랫폼 프로젝트이므로 iPhone 빌드에 무엇이 포함되는지는 리뷰를 읽어 보십시오.',
@@ -11603,7 +11603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '앱': '[Liquid Apollo](/ko/power-local-llm/liquid-apollo-review)',
             '연결 대상': 'LM Studio, Ollama, OpenRouter',
-            '휴대폰에서도 모델 실행': '예, LFM2',
+            '휴대폰에서도 모델 실행': '예, LFM3',
           },
           {
             '앱': '[Locally AI](/ko/power-local-llm/locally-ai-review)',
