@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -133270,6 +133270,414 @@
       "impressions": 3324,
       "clicks": 3,
       "ctr": 0.0009025270758122744,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "aa1fac56-7e9b-4da2-9160-0dee2f7c3326",
+    "slug": "balcony-solar/balcony-solar-china-2027",
+    "date": "2026-12-23T12:39:55.573Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Balcony Solar in China: The Domestic Market Emerging Behind the Export Boom (2027)",
+        "new": "Balcony Solar in China: Standards, Policy and Domestic Market (2027)"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Balcony Solar in China: The Domestic Market Emerging Behind the Export Boom (2027)",
+        "new": "Balcony Solar in China: Standards, Policy, Market (2027)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "China published its first balcony-solar industry standard (T/GEA 001-2026) in May 2026, drafted with Hoymiles and Trina\\'s household brand. Policy driver: Document No. 136 (applying from June 1, 2025) pushed household solar toward self-consumption. Single-source estimates put 2024 domestic installs around 1,000 units, projecting toward 100,000+ by 2026. (per OFweek)",
+        "new": "China\\'s first balcony-solar standard, T/GEA 001-2026, was issued on 21 May 2026 (per OFweek). No national rule found; installation numbers: projection."
+      },
+      {
+        "field": "de.title",
+        "old": "Balkonkraftwerke in China: Der heimische Markt hinter dem Exportboom (2027)",
+        "new": "Balkonkraftwerke in China: Normen, Politik und Heimatmarkt (2027)"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerke in China: Der heimische Markt hinter dem Exportboom (2027)",
+        "new": "Balkonkraftwerke in China: Standard, Politik, Markt (2027)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "China veröffentlichte im Mai 2026 seinen ersten Branchenstandard für Balkonkraftwerke (T/GEA 001-2026), gemeinsam mit Hoymiles und der Haushaltsmarke von Trina erarbeitet. Politischer Treiber: Dokument Nr. 136 (gültig für Projekte ab dem 1. Juni 2025) lenkte Haushaltssolar in Richtung Eigenverbrauch. Schätzungen einer einzelnen Quelle beziffern die heimischen Installationen 2024 auf rund 1.000 Einheiten, mit einer Projektion auf über 100.000 bis 2026. (laut OFweek)",
+        "new": "Chinas erste Balkonkraftwerk-Norm T/GEA 001-2026 erschien am 21. Mai 2026 (laut OFweek). Keine nationale Regel gefunden; Installationszahlen sind Prognose."
+      },
+      {
+        "field": "es.title",
+        "old": "Energía solar de balcón en China: el mercado interno que emerge detrás del boom exportador (2027)",
+        "new": "Energía solar de balcón en China: normas, política y mercado interno (2027)"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Energía solar de balcón en China: el mercado interno que emerge detrás del boom exportador (2027)",
+        "new": "Energía solar de balcón en China: normas y mercado (2027)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "China publicó su primer estándar de la industria para energía solar de balcón (T/GEA 001-2026) en mayo de 2026, elaborado junto con la marca doméstica de Hoymiles y Trina. Motor de la política: el Documento N.º 136 (aplicable desde el 1 de junio de 2025) impulsó la energía solar doméstica hacia el autoconsumo. Estimaciones de una sola fuente sitúan las instalaciones internas de 2024 en torno a 1.000 unidades, con una proyección de más de 100.000 para 2026. (según OFweek)",
+        "new": "Primera norma china de solar de balcón, T/GEA 001-2026, salió el 21 de mayo de 2026 (según OFweek). Sin regla nacional hallada; instalaciones: proyección."
+      },
+      {
+        "field": "fr.title",
+        "old": "L'énergie solaire de balcon en Chine : le marché intérieur qui émerge derrière le boom des exportations (2027)",
+        "new": "Solaire de balcon en Chine : normes, politique et marché intérieur (2027)"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "L'énergie solaire de balcon en Chine : le marché intérieur qui émerge derrière le boom des exportations (2027)",
+        "new": "Solaire de balcon en Chine : normes et marché (2027)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "La Chine a publié en mai 2026 sa première norme sectorielle pour le solaire de balcon (T/GEA 001-2026), rédigée avec la marque résidentielle de Hoymiles et Trina. Moteur politique : le Document n° 136 (applicable à partir du 1er juin 2025) a orienté le solaire résidentiel vers l'autoconsommation. Des estimations d'une source unique situent les installations intérieures de 2024 autour de 1 000 unités, avec une projection à plus de 100 000 d'ici 2026. (selon OFweek)",
+        "new": "Première norme chinoise de solaire de balcon, T/GEA 001-2026, du 21 mai 2026 (selon OFweek). Aucune règle nationale trouvée ; installations : projection."
+      },
+      {
+        "field": "ar.title",
+        "old": "الطاقة الشمسية للشرفات في الصين: السوق المحلي الناشئ خلف طفرة التصدير (2027)",
+        "new": "الطاقة الشمسية للشرفات في الصين: المعايير والسياسة والسوق المحلية (2027)"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "الطاقة الشمسية للشرفات في الصين: السوق المحلي الناشئ خلف طفرة التصدير (2027)",
+        "new": "الطاقة الشمسية للشرفات في الصين: المعايير والسوق (2027)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "نشرت الصين أول معيار صناعي لها للطاقة الشمسية للشرفات (T/GEA 001-2026) في مايو 2026، تمت صياغته مع العلامة المنزلية لكل من Hoymiles وTrina. (وفق OFweek)",
+        "new": "صدر أول معيار صيني للطاقة الشمسية للشرفات، T/GEA 001-2026، في 21 مايو 2026 (وفق OFweek). لم يُعثر على قاعدة وطنية، وأرقام التركيبات توقع لشركة واحدة."
+      },
+      {
+        "field": "ja.title",
+        "old": "中国のバルコニー太陽光発電：輸出ブームの裏で台頭する国内市場（2027年）",
+        "new": "中国のバルコニー太陽光：規格・政策・国内市場（2027年）"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "中国のバルコニー太陽光発電：輸出ブームの裏で台頭する国内市場（2027年）",
+        "new": "中国のバルコニー太陽光：規格・政策・国内市場（2027年）"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "中国は2026年5月、初のバルコニー太陽光発電業界規格（T/GEA 001-2026）を発表しました。この規格はHoymilesとTrinaの家庭用ブランドとともに策定されました。政策的な原動力は、2025年6月1日以降に完成したプロジェクトに適用される(Carbon Briefによる)「136号文件」で、家庭用太陽光発電を自家消費へと転換させました。単一情報源の推計によれば、2024年の国内設置数は約1,000台で、2026年には10万台以上に達すると予測されています。(OFweek報道)",
+        "new": "中国初のバルコニー太陽光規格T/GEA 001-2026は2026年5月21日発行（OFweek報道）。全国規則は見つからず、設置数は1社の見通しにすぎません。"
+      },
+      {
+        "field": "ko.title",
+        "old": "중국 발코니 태양광: 수출 붐 이면에서 부상하는 내수 시장 (2027년)",
+        "new": "중국 베란다 태양광: 표준·정책·내수 시장(2027년)"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "중국 발코니 태양광: 수출 붐 이면에서 부상하는 내수 시장 (2027년)",
+        "new": "중국 베란다 태양광: 표준·정책·내수 시장(2027년)"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "중국은 2026년 5월 최초의 발코니 태양광 산업 표준(T/GEA 001-2026)을 발표했습니다. 이 표준은 Hoymiles와 Trina의 가정용 브랜드와 함께 작성되었습니다. (OFweek 보도)",
+        "new": "중국 최초의 베란다 태양광 표준 T/GEA 001-2026은 2026년 5월 21일 발행(OFweek 보도)됐습니다. 전국 규정은 찾지 못했고 설치량은 한 회사의 전망입니다."
+      },
+      {
+        "field": "pt.title",
+        "old": "Energia Solar de Varanda na China: O Mercado Doméstico Emergindo por Trás do Boom de Exportação (2027)",
+        "new": "Energia solar de varanda na China: normas, política e mercado interno (2027)"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Energia Solar de Varanda na China: O Mercado Doméstico Emergindo por Trás do Boom de Exportação (2027)",
+        "new": "Energia solar de varanda na China: normas e mercado (2027)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A China publicou seu primeiro padrão do setor para energia solar de varanda (T/GEA 001-2026) em maio de 2026, elaborado com a marca residencial da Hoymiles e da Trina. Motor da política: o Documento nº 136 (aplicável a partir de 1º de junho de 2025) empurrou a energia solar residencial em direção ao autoconsumo. Estimativas de uma única fonte apontam cerca de 1.000 instalações domésticas em 2024, com projeção de mais de 100.000 até 2026. (segundo a OFweek)",
+        "new": "Primeira norma chinesa de solar de varanda, T/GEA 001-2026, saiu em 21 de maio de 2026 (segundo OFweek). Sem regra nacional achada; instalações: projeção."
+      },
+      {
+        "field": "zh.title",
+        "old": "中国阳台光伏：出口热潮背后崛起的国内市场（2027年）",
+        "new": "中国阳台光伏：团体标准、政策与国内市场（2027年）"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "中国阳台光伏：出口热潮背后崛起的国内市场（2027年）",
+        "new": "中国阳台光伏：团体标准、政策与国内市场（2027年）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "中国于2026年5月发布首个阳台光伏行业标准（T/GEA 001-2026），由昱能科技与天合富家共同起草。政策推动力：136号文件（适用于2025年6月1日起建成的项目(据Carbon Brief)）促使家庭光伏转向自发自用。单一来源的估算显示，2024年国内装机量约为1,000台，预计到2026年将超过10万台。(据OFweek)",
+        "new": "中国首个阳台光伏团体标准T/GEA 001-2026于2026年5月21日发布（据OFweek报道）。未发现国家层面规定；装机量数据仅为一家企业的预测。"
+      }
+    ],
+    "reason": "Rewrote title, meta and lead to the sourced status: first group standard T/GEA 001-2026 per OFweek, no national balcony rule found, single-source sales projection; shortened metas to locale budgets",
+    "queries": [
+      "光伏 政策",
+      "china balcony photovoltaic storage system contact",
+      "solar panel in flat balcony china",
+      "balkonkraftwerk neue regelung 2027"
+    ],
+    "baseline": {
+      "position": 6.3,
+      "impressions": 140,
+      "clicks": 3,
+      "ctr": 0.02142857142857143,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e0c794b9-f481-444a-816a-0b93f07ce2a8",
+    "slug": "balcony-solar/best-balcony-solar-batteries-2026",
+    "date": "2026-12-23T12:57:17.483Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Best Balcony Solar Batteries (2026): Store Your Surplus Power",
+        "new": "Balcony Solar Batteries Compared (2026): US Stock, Prices, Local Control"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Best Balcony Solar Batteries 2026: Storage Kits Compared",
+        "new": "Balcony Solar Batteries 2026: US Stock and Local Control"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "The best balcony solar batteries for 2026 — capacity, local-control support, and current US state legality compared, including why most storage kits are state-restricted.",
+        "new": "Balcony solar batteries compared: EcoFlow STREAM Ultra, BigBlue POWAFREE H1, Zendure and Anker, with US stock, listed prices and documented local control."
+      },
+      {
+        "field": "es.title",
+        "old": "Las mejores baterías de energía solar para balcón (2026): almacena tu excedente de energía",
+        "new": "Baterías solares de balcón comparadas (2026): stock y precios"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Mejores baterías solares de balcón 2026: kits de almacenamiento comparados",
+        "new": "Baterías solares de balcón 2026: stock y control local"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Las mejores baterías de energía solar para balcón en 2026 — capacidad, soporte de control local y legalidad actual por estado de EE. UU. comparadas, incluyendo por qué la mayoría de los kits de almacenamiento tienen restricciones estatales.",
+        "new": "Baterías solares de balcón comparadas: EcoFlow, BigBlue, Zendure y Anker, con stock en EE. UU., precios publicados y control local documentado."
+      },
+      {
+        "field": "pt.title",
+        "old": "As melhores baterias solares de varanda (2026): armazene seu excedente de energia",
+        "new": "Baterias solares de varanda comparadas (2026): estoque e preços"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Melhores baterias solares de varanda 2026: kits de armazenamento comparados",
+        "new": "Baterias solares de varanda 2026: estoque e controle local"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "As melhores baterias solares de varanda para 2026 — capacidade, suporte a controle local e legalidade atual por estado dos EUA comparadas, incluindo por que a maioria dos kits de armazenamento tem restrições estaduais.",
+        "new": "Baterias solares de varanda comparadas: EcoFlow, BigBlue, Zendure e Anker, com estoque nos EUA, preços listados e controle local documentado."
+      },
+      {
+        "field": "ar.title",
+        "old": "أفضل بطاريات الطاقة الشمسية للشرفة (2026): خزّن فائض الطاقة لديك",
+        "new": "مقارنة بطاريات الطاقة الشمسية للشرفة (2026): المخزون في أمريكا والأسعار والتحكم المحلي"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "أفضل بطاريات الطاقة الشمسية للشرفة 2026: مقارنة أطقم التخزين",
+        "new": "بطاريات الشرفة الشمسية 2026: المخزون والتحكم المحلي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أفضل بطاريات الطاقة الشمسية للشرفة لعام 2026 — مقارنة السعة ودعم التحكم المحلي والوضع القانوني الحالي بحسب الولاية الأمريكية، وسبب خضوع معظم أطقم التخزين لقيود ولائية.",
+        "new": "مقارنة بطاريات الطاقة الشمسية للشرفة: EcoFlow وBigBlue وZendure وAnker، مع المخزون في الولايات المتحدة والأسعار المعروضة والتحكم المحلي الموثّق."
+      },
+      {
+        "field": "ja.title",
+        "old": "バルコニー太陽光発電用バッテリーおすすめ(2026年):余剰電力を蓄える",
+        "new": "バルコニーソーラー用バッテリー比較（2026）：米国の在庫・価格・ローカル制御"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニー太陽光バッテリー2026年比較:蓄電キットまとめ",
+        "new": "バルコニーソーラー蓄電池比較2026：在庫とローカル制御"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年におすすめのバルコニー太陽光発電用バッテリーを比較。容量、ローカル制御対応、米国州ごとの現行の合法性、そしてなぜ大半の蓄電キットが州単位で制限されているのかを解説する。",
+        "new": "バルコニーソーラー用バッテリーを比較。EcoFlow、BigBlue、Zendure、Ankerについて、米国での在庫、掲載価格、メーカーが記載するローカル制御を整理しました。"
+      },
+      {
+        "field": "zh.title",
+        "old": "2026年最佳阳台光伏电池推荐:储存你的多余电力",
+        "new": "阳台光伏电池对比（2026）：美国库存、价格与本地控制"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "2026年最佳阳台光伏电池对比:储能套件全面比较",
+        "new": "阳台光伏电池对比2026：美国库存、价格与本地控制"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "2026年最佳阳台光伏电池对比——容量、本地控制支持与美国各州现行合法性一览,并解释为何大多数储能套件受到州级限制。",
+        "new": "阳台光伏电池对比：EcoFlow、BigBlue、Zendure 和 Anker 的美国库存、标价，以及各厂商文档中说明的本地控制方式，并说明是否真的需要电池。"
+      },
+      {
+        "field": "fr.title",
+        "old": "Meilleures batteries solaires de balcon (2026) : stockez votre surplus d\\'énergie",
+        "new": "Batteries solaires de balcon comparées (2026) : stock US et prix"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Meilleures batteries solaires de balcon 2026 : kits de stockage comparés",
+        "new": "Batteries solaires de balcon 2026 : stock, contrôle local"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Les meilleures batteries solaires de balcon pour 2026 — capacité, prise en charge du contrôle local et légalité actuelle selon les États américains comparées, avec les raisons pour lesquelles la plupart des kits de stockage sont soumis à des restrictions étatiques.",
+        "new": "Batteries solaires de balcon comparées : EcoFlow, BigBlue, Zendure et Anker, avec stock aux États-Unis, prix affichés et contrôle local documenté."
+      },
+      {
+        "field": "ko.title",
+        "old": "2026년 최고의 발코니 태양광 배터리: 남는 전력을 저장하세요",
+        "new": "발코니 태양광 배터리 비교(2026): 재고와 로컬 제어"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "2026년 최고의 발코니 태양광 배터리 비교: 저장 키트 총정리",
+        "new": "발코니 태양광 배터리 비교 2026: 재고와 로컬 제어"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 최고의 발코니 태양광 배터리 비교 — 용량, 로컬 제어 지원, 미국 주별 현재 합법성을 비교하고, 대부분의 저장 키트가 주별로 제한되는 이유를 설명합니다.",
+        "new": "발코니 태양광 배터리 비교: EcoFlow, BigBlue, Zendure, Anker의 미국 재고, 표시 가격, 제조사가 문서로 밝힌 로컬 제어를 정리했습니다."
+      },
+      {
+        "field": "de.title",
+        "old": "Die besten Balkonkraftwerk Speicher (2026): Überschuss selbst nutzen statt einspeisen",
+        "new": "Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand und Preise"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk Speicher 2026: Batterien im Vergleich",
+        "new": "Balkonkraftwerk-Speicher 2026: Bestand, lokale Steuerung"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Die besten Balkonkraftwerk Speicher 2026 — Kapazität, lokale Steuerung und Marktverfügbarkeit verglichen, inklusive Anker SOLIX Solarbank E1600 Pro und Zendure SolarFlow.",
+        "new": "Balkonkraftwerk-Speicher im Vergleich: EcoFlow, BigBlue, Zendure und Anker mit US-Bestand, gelisteten Preisen und dokumentierter lokaler Steuerung."
+      }
+    ],
+    "reason": "Full refresh: vendor-page readings of 23 Dec 2026, neutral titles, new title and meta for US stock and local control, 9 locales",
+    "queries": [
+      "solar balcony battery",
+      "powafree balcony solar h1",
+      "balcony solar battery",
+      "top 10 balcony solar storage brands 2026",
+      "2026 balcony solar energy storage comparison"
+    ],
+    "baseline": {
+      "position": 6.88,
+      "impressions": 571,
+      "clicks": 11,
+      "ctr": 0.01926444833625219,
+      "period": "90d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ea604c95-0ab2-434a-9ba3-b272a6bb2055",
+    "slug": "balcony-solar/balcony-solar-spain-latam",
+    "date": "2026-12-23T12:41:11.917Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Is balcony solar legal in Spain? The honest answer is unresolved — conflicting sources on an 800W exemption, explained. Plus Mexico\\'s no-exemption interconnection rules.",
+        "new": "The BOE text of RD 244/2019 has no plug-in regime, but sets anti-spill, 800 VA and kit-paperwork rules. Mexico: no generation permit under 0.7 MW."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Es legal la energía solar de balcón en España? La respuesta honesta es: no resuelto — fuentes contradictorias sobre una exención de 800W, explicadas. Además, las reglas de interconexión sin exención de México.",
+        "new": "El texto BOE del RD 244/2019 no regula kits enchufables, pero fija antivertido, 800 VA y documentos. México: sin permiso de generación bajo 0,7 MW."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A energia solar de varanda é legal na Espanha? A resposta honesta é: não resolvido — fontes contraditórias sobre uma isenção de 800W, explicadas. Além das regras de interconexão sem isenção do México.",
+        "new": "O texto do BOE do RD 244/2019 não tem regime plug-in, mas fixa antivertido, 800 VA e documentos do kit. México: sem permissão de geração abaixo de 0,7 MW."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "الطاقة الشمسية للشرفة قانونية: إسبانيا وأمريكا اللاتينية",
+        "new": "الطاقة الشمسية للشرفة: إسبانيا وأمريكا اللاتينية"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "هل الطاقة الشمسية للشرفة قانونية في إسبانيا؟ الإجابة الصادقة هي: غير محسومة — مصادر متضاربة حول إعفاء 800 واط، مشروحة. بالإضافة إلى قواعد الربط بدون إعفاء في المكسيك.",
+        "new": "نص BOE لـRD 244/2019 بلا نظام توصيل مباشر، لكنه يحدد منع التدفق العكسي و800 VA ووثائق الطقم. المكسيك: لا ترخيص توليد دون 0.7 MW. ليست مشورة قانونية."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "スペインでバルコニーソーラーは合法？正直な答えは未解決 — 800Wの適用除外をめぐる矛盾する情報源を解説。加えてメキシコの適用除外なし系統連系ルールも。",
+        "new": "スペインの王令244/2019のBOE条文にプラグイン制度はなく、逆潮流防止・800 VA・キット書類を定める。メキシコは0.7 MW未満で発電許可不要。法的助言ではありません。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏法律状态：西班牙与拉丁美洲",
+        "new": "阳台光伏在西班牙合法吗？西班牙与拉丁美洲法律状态"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏在西班牙合法吗？诚实的答案是尚无定论——围绕800W豁免的相互矛盾的信息来源，已为你解析。另附墨西哥无豁免的并网规则。",
+        "new": "西班牙RD 244/2019的BOE文本没有即插即用制度，但规定了防逆流、800 VA和套件文件要求。墨西哥：低于0.7 MW无需发电许可。不构成法律意见。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Statut légal du solaire de balcon : Espagne et Amérique latine",
+        "new": "Solaire de balcon légal : Espagne et Amérique latine"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le solaire de balcon est-il légal en Espagne ? La réponse honnête est non résolue — sources contradictoires sur une exemption de 800 W, expliquées. Plus les règles d\\'interconnexion sans exemption du Mexique.",
+        "new": "Le texte BOE du RD 244/2019 n'a pas de régime plug-in, mais fixe antivertido, 800 VA et documents. Mexique : pas de permis de production sous 0,7 MW."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk Spanien rechtlich: Spanien und Lateinamerika",
+        "new": "Balkonkraftwerk in Spanien erlaubt? Rechtslage erklärt"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Ist ein Balkonkraftwerk in Spanien legal? Die ehrliche Antwort lautet: ungeklärt – widersprüchliche Quellen zu einer 800-W-Ausnahme, erklärt. Plus Mexikos Einspeiseregelungen ohne Ausnahme.",
+        "new": "Balkonkraftwerk in Spanien erlaubt? BOE-Text des RD 244/2019: kein Steckersolar-Regime, aber Antivertido. Mexiko: unter 0,7 MW ohne Erzeugungsgenehmigung."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "발코니 태양광 법적 상태: 스페인과 라틴아메리카",
+        "new": "발코니 태양광 법적 상태: 스페인과 라틴아메리카 규정"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "스페인에서 발코니 태양광은 합법인가요? 정직한 답은 미해결 — 800W 예외를 둘러싼 상충하는 출처를 설명합니다. 더불어 멕시코의 예외 없는 계통연계 규정도 다룹니다.",
+        "new": "스페인 RD 244/2019의 BOE 조문에는 플러그인 제도가 없으나 역조류 방지, 800 VA, 키트 서류를 정합니다. 멕시코는 0.7 MW 미만 발전 허가 불필요. 법률 자문 아님."
+      }
+    ],
+    "reason": "Rewrite from BOE/DOF primary texts; titles/metas aligned to the new body (DE seoTitle and meta back inside budget, adds erlaubt); no month, no stronger than EN",
+    "queries": [
+      "balkonkraftwerk spanien",
+      "balkonkraftwerk in spanien erlaubt",
+      "balkonkraftwerk in spanien",
+      "is plug in solar legal in spain",
+      "plug in solar mexico"
+    ],
+    "baseline": {
+      "position": 6.6,
+      "impressions": 468,
+      "clicks": 6,
+      "ctr": 0.01282051282051282,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null

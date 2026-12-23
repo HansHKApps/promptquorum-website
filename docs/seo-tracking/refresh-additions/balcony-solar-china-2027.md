@@ -1,0 +1,1122 @@
+
+## 2026-12-23 (vs origin/main)
+- Balcony Solar in China: Standards, Policy and Domestic Market (2027)
+- Balcony Solar in China: Standards, Policy, Market (2027)
+- Chinese manufacturers sell balcony solar hardware abroad, and that export story is covered elsewhere in this cluster. This page covers China\'s own domestic market: a group standard issued in May 2026, national grid-connection rules that do not mention balconies, and sales estimates that come from o
+- China\'s first balcony-solar standard, T/GEA 001-2026, was issued on 21 May 2026 (per OFweek). No national rule found; sales numbers are a projection.
+- **In the sources PromptQuorum read on 23 December 2026, China has no national balcony-solar rule. Its first balcony standard, T/GEA 001-2026, is a group standard issued on 21 May 2026, according to trade site OFweek; the sales figures are one company\'s projection.**
+- Does China have rules or a domestic market for balcony solar?
+- China has a first balcony-solar group standard, T/GEA 001-2026, issued on 21 May 2026 by a Shanghai district association, according to the trade site [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (read on 23 December 2026; the standard text was not read). PromptQuorum foun
+- T/GEA 001-2026, a balcony-PV group standard, issued 21 May 2026 by a Shanghai district association (per [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 25 May 2026).
+- National level: the National Energy Administration\'s January 2025 [distributed PV measures](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) do not mention balcony or plug-in systems (text read 23 December 2026; not legal advice).
+- Planned: two National Energy Administration standards on balcony PV; Chinese reports give 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) or 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) as the target year.
+- Sales: about 1,000 sets (2024), 10,000 (2025) and 100,000 or more (2026) is a projection by Trina\'s household brand reported by OFweek, not an official figure.
+- Barriers named by [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 September 2026): residential power prices of one-fifth to one-quarter of Europe\'s, high-rise housing and strict property-management rules.
+- What PromptQuorum Read and Could Not Read
+- National Rules and Planned Standards
+- Who Buys and What Holds Adoption Back
+- China\'s first balcony-solar standard, T/GEA 001-2026, was issued on 21 May 2026 by the Shanghai Minhang District Green Energy Industry Development Promotion Association, according to [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 May 2026). PromptQuorum did not read th
+- OFweek names the China Distributed Solar-Storage Brand Alliance, the Shandong Solar Energy Industry Association and the New Energy Committee of the Henan Province Industry Development Research Association as lead organisations, with Hoymiles (昱能科技) and Trina Solar\'s household brand (天合富家) as core d
+- The National Energy Administration\'s January 2025 [distributed PV measures](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) do not mention balcony or plug-in systems; household systems that connect to the public grid apply to the grid company and obtain its opinion before c
+- [NDRC Document No. 136](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) moves new wind and solar projects put into operation from 1 June 2025 to market-based pricing; OFweek and vendor blogs argue this weakens grid-export subsidy economics for household solar and favours self-con
+- The 1,000 / 10,000 / 100,000+ sets for 2024 to 2026 are a projection by Trina\'s household brand reported by OFweek; no official or independent figure was found.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 September 2026) says domestic demand centres on small commercial users and lists low residential power prices, high-rise housing, property rules and low awareness as obstacles.
+- What PromptQuorum Read and Could Not Read
+- **PromptQuorum read the sources below on 23 December 2026. It did not read the text of T/GEA 001-2026: the national group-standard platform (ttbz.org.cn) returned a gateway timeout, so the issuer, date and drafters come from the trade site OFweek, not from the standard itself.** [OFweek (25 May 2026
+- **On 21 May 2026 the Shanghai Minhang District Green Energy Industry Development Promotion Association issued T/GEA 001-2026 ("阳台光伏质量与安全评价技术规范", the Balcony PV Quality and Safety Evaluation Technical Specification), which OFweek describes as the first standard in China aimed specifically at balcony 
+- OFweek names the China Distributed Solar-Storage Brand Alliance, the Shandong Solar Energy Industry Association and the New Energy Committee of the Henan Province Industry Development Research Association as the lead organisations, and Hoymiles (昱能科技) and Trina Solar\'s household brand (天合富家, "Trina
+- The article describes the document as a group standard. No source PromptQuorum read describes T/GEA 001-2026 as mandatory, and these sources do not show whether it contains power limits or grid-connection requirements.
+- National Rules and Planned Standards
+- **The National Energy Administration\'s measures for distributed PV (国能发新能规〔2025〕7号, issued 17 January 2025) do not mention balcony or plug-in systems.** They cover household systems in general: an individual household system uses the owner\'s own home or courtyard and connects to the public grid at
+- Two NEA energy-industry standards on balcony PV are in preparation: "阳台光伏发电系统技术要求" (technical requirements) and "阳台光伏发电系统应用技术规范" (application specification). [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) reports that the China Academy of Building Research leads the dra
+- China\'s mandatory national PV standards are module-level rules, not balcony rules. [Xinhua (26 May 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) reports two mandatory standards on PV module safety and nameplate marking, approved by the State Administration for
+- **NDRC and NEA Document No. 136 (发改价格〔2025〕136号), published on 9 February 2025, says that grid-fed electricity from new wind and solar projects should in principle all enter the electricity market and be priced there; for projects put into operation from 1 June 2025, a bidding-based "mechanism price
+- OFweek argues that the reform undercut the "sell surplus power for a subsidy" model of household solar and favoured self-consumption systems, citing a Gansu bidding result of 0.1954 yuan per kWh; the vendor blog [CNCOB (4 November 2025)](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking
+- **The only domestic sales estimate PromptQuorum found comes from Trina Solar\'s household brand (天合富家): about 1,000 sets of balcony PV in China in 2024, about 10,000 in 2025 and, in its words, more likely above 100,000 in 2026.** [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.htm
+- The 2026 figure is a forecast, not a count; PromptQuorum found no 2026 sales data. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) quotes a Trina Household representative saying the balcony PV market is still at an early stage without clear installati
+- The figures for 2024 to 2026 come from Trina\'s household brand alone (reported by OFweek on 25 May 2026); no official or independent statistic was found, and the 2026 figure is a projection.
+- Who Buys and What Holds Adoption Back
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html), a People\'s Daily Online reprint of 21 September 2026, says domestic balcony PV currently targets small commercial and industrial users rather than households, and quotes industry insiders on four con
+- Vendor blogs describe the same pattern. [Sunrover (23 July 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) says the installed projects it knows are mainly shops and small restaurants, that China had issued no special su
+- Not everyone expects a household market. The module vendor Ooitech wrote on 10 July 2026 that it is "not that bullish" on balcony solar in China because the grid companies keep supply stable and power is relatively cheap ([Ooitech](https://www.ooitech.com/what-is-balcony-solar-a-plug-and-play-pv-sys
+- **This page covers China as a domestic market for balcony solar. Chinese manufacturers selling balcony solar hardware abroad are a separate story, covered in other pages of this cluster.** Those pages deal with export-side topics such as the removal of China\'s PV export VAT rebate ([payback page](/
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) names Chinese companies entering the home PV-and-storage market: Bull (which completed its acquisition of the inverter maker Aifu New Energy in early September 2026), DJI (a balcony PV-and-storage system
+- Yes, a group standard: T/GEA 001-2026, issued on 21 May 2026 by the Shanghai Minhang District Green Energy Industry Development Promotion Association, according to [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 May 2026). PromptQuorum did not read the standard text, and
+- OFweek names the China Distributed Solar-Storage Brand Alliance, the Shandong Solar Energy Industry Association and the New Energy Committee of the Henan Province Industry Development Research Association as lead organisations, with Hoymiles and Trina Solar\'s household brand (天合富家) as core drafting
+- Is balcony solar legal in China?
+- PromptQuorum found no national rule that names balcony or plug-in solar. The National Energy Administration\'s [distributed PV measures](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) of 17 January 2025 require grid-connected household systems to apply to the grid company a
+- Will China get a national balcony solar standard?
+- Two NEA energy-industry standards on balcony PV are being drafted. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7 April 2026) reports publication targeted within 2026; [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 May 2026) gives 2027 a
+- Why is balcony solar discussed in China now?
+- OFweek and vendor blogs link it to [NDRC Document No. 136](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html), which moves new wind and solar projects put into operation from 1 June 2025 to market-based pricing. That is their interpretation; the notice itself does not mention balcon
+- No official figure was found. Trina\'s household brand projects about 1,000 sets in 2024, 10,000 in 2025 and more than 100,000 in 2026 (reported by OFweek); vendor blogs repeat these numbers without independent sources.
+- Who buys balcony solar in China?
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 September 2026) says demand currently centres on small commercial users, with households held back by low power prices, high-rise housing with enclosed balconies, property-management rules and limite
+- No. This page covers domestic adoption; Chinese manufacturers selling balcony solar abroad are a separate topic covered elsewhere in this cluster.
+- [Is Balcony Solar Worth It in 2026?](/balcony-solar/balcony-solar-payback-worth-it) — covers China\'s PV export VAT rebate removal and hardware prices
+- [EcoFlow vs. Anker vs. Zendure: Balcony Solar Ecosystem Compared](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — brand comparison of three balcony battery ecosystems
+- [Is Balcony Solar Legal? Country-by-Country Status Guide](/balcony-solar/is-balcony-solar-legal-country-guide) — global legal tracker
+- [Balcony Solar Global Market Overview (2026)](/balcony-solar/balcony-solar-global-market-overview) — market status region by region
+- Balkonkraftwerke in China: Normen, Politik und Heimatmarkt (2027)
+- Balkonkraftwerke in China: Standard, Politik, Markt (2027)
+- Chinesische Hersteller verkaufen Balkonkraftwerk-Hardware ins Ausland; diese Exportgeschichte behandeln andere Seiten dieses Themenclusters. Diese Seite betrachtet Chinas eigenen Heimatmarkt: eine im Mai 2026 veröffentlichte Verbandsnorm, nationale Netzanschlussregeln, die Balkone nicht erwähnen, un
+- Chinas erste Balkonkraftwerk-Norm T/GEA 001-2026 erschien am 21. Mai 2026 (laut OFweek). Keine nationale Regel gefunden; Verkaufszahlen sind Prognose.
+- Balkonkraftwerk China Regelung
+- Balkonkraftwerk China Markt
+- **In den am 23. Dezember 2026 von PromptQuorum gelesenen Quellen gibt es in China keine nationale Regel für Balkonkraftwerke. Die erste Balkonnorm T/GEA 001-2026 ist laut Fachseite OFweek eine Verbandsnorm vom 21. Mai 2026; die Verkaufszahlen sind die Projektion eines einzelnen Unternehmens.**
+- Gibt es in China Regeln oder einen Heimatmarkt für Balkonkraftwerke?
+- China hat eine erste Verbandsnorm für Balkonkraftwerke, T/GEA 001-2026, die laut der Fachseite [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) am 21. Mai 2026 von einem Shanghaier Bezirksverband herausgegeben wurde (gelesen am 23. Dezember 2026; den Normtext hat PromptQuorum
+- T/GEA 001-2026, eine Verbandsnorm für Balkon-PV, am 21. Mai 2026 von einem Shanghaier Bezirksverband herausgegeben (laut [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 25. Mai 2026).
+- Nationale Ebene: Die [Maßnahmen zur verteilten PV](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) der Nationalen Energiebehörde vom Januar 2025 erwähnen keine Balkon- oder Stecker-Systeme (Text gelesen am 23. Dezember 2026; keine Rechtsberatung).
+- Geplant: zwei Normen der Nationalen Energiebehörde zu Balkon-PV; chinesische Berichte nennen 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) oder 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) als Zieljahr.
+- Absatz: rund 1.000 Sets (2024), 10.000 (2025) und 100.000 oder mehr (2026) sind eine von OFweek berichtete Projektion der Haushaltsmarke von Trina, keine amtliche Zahl.
+- Hemmnisse laut [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21. September 2026): Haushaltsstrompreise bei einem Fünftel bis einem Viertel des europäischen Niveaus, Hochhäuser und strenge Vorgaben der Hausverwaltungen.
+- Was PromptQuorum gelesen hat und was nicht
+- Chinas erste Balkonkraftwerk-Norm
+- Nationale Regeln und geplante Normen
+- Wer kauft und was die Verbreitung bremst
+- Fertigungsstandort vs. Heimatmarkt
+- Chinas erste Balkonkraftwerk-Norm, T/GEA 001-2026, wurde laut [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25. Mai 2026) am 21. Mai 2026 vom Förderverband für die Entwicklung der Grünen-Energie-Industrie des Shanghaier Bezirks Minhang herausgegeben. PromptQuorum hat den 
+- OFweek nennt die China Distributed Solar-Storage Brand Alliance, die Shandong Solar Energy Industry Association und den Ausschuss für neue Energien der Industrieentwicklungs-Forschungsvereinigung der Provinz Henan als federführende Organisationen, mit Hoymiles (昱能科技) und der Haushaltsmarke von Trina
+- Die [Maßnahmen zur verteilten PV](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) der Nationalen Energiebehörde vom Januar 2025 erwähnen keine Balkon- oder Stecker-Systeme; Haushaltsanlagen mit Anschluss an das öffentliche Netz stellen einen Antrag beim Netzbetreiber und hol
+- [NDRC-Dokument Nr. 136](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) stellt neue Wind- und Solarprojekte, die ab dem 1. Juni 2025 in Betrieb gehen, auf marktbasierte Preisbildung um; OFweek und Herstellerblogs argumentieren, das schwäche die Wirtschaftlichkeit der Netzeinspeis
+- Die 1.000 / 10.000 / 100.000+ Sets für 2024 bis 2026 sind eine von OFweek berichtete Projektion der Haushaltsmarke von Trina; eine amtliche oder unabhängige Zahl wurde nicht gefunden.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21. September 2026) schreibt, die heimische Nachfrage konzentriere sich auf kleine Gewerbekunden, und nennt niedrige Haushaltsstrompreise, Hochhäuser, Vorgaben der Hausverwaltungen und geringes Wissen a
+- Was PromptQuorum gelesen hat und was nicht
+- **PromptQuorum hat die unten genannten Quellen am 23. Dezember 2026 gelesen. Den Text von T/GEA 001-2026 hat PromptQuorum nicht gelesen: Die nationale Plattform für Verbandsnormen (ttbz.org.cn) lieferte einen Gateway-Timeout, sodass Herausgeber, Datum und Entwurfsverfasser von der Fachseite OFweek s
+- Chinas erste Balkonkraftwerk-Norm
+- **Am 21. Mai 2026 gab der Förderverband für die Entwicklung der Grünen-Energie-Industrie des Shanghaier Bezirks Minhang T/GEA 001-2026 heraus („阳台光伏质量与安全评价技术规范“, die Technische Spezifikation zur Qualitäts- und Sicherheitsbewertung von Balkon-PV), die OFweek als erste Norm in China beschreibt, die ge
+- OFweek nennt die China Distributed Solar-Storage Brand Alliance, die Shandong Solar Energy Industry Association und den Ausschuss für neue Energien der Industrieentwicklungs-Forschungsvereinigung der Provinz Henan als federführende Organisationen sowie Hoymiles (昱能科技) und die Haushaltsmarke von Trin
+- Der Artikel beschreibt das Dokument als Verbandsnorm. Keine von PromptQuorum gelesene Quelle beschreibt T/GEA 001-2026 als verbindlich, und diese Quellen zeigen nicht, ob sie Leistungsgrenzen oder Netzanschlussanforderungen enthält.
+- Nationale Regeln und geplante Normen
+- **Die Maßnahmen der Nationalen Energiebehörde zur verteilten PV (国能发新能规〔2025〕7号, herausgegeben am 17. Januar 2025) erwähnen keine Balkon- oder Stecker-Systeme.** Sie gelten für Haushaltsanlagen allgemein: Eine Haushaltsanlage einer Privatperson nutzt das eigene Wohnhaus oder den eigenen Hof und ist 
+- Zwei Energiebranchen-Normen der NEA zu Balkon-PV sind in Arbeit: „阳台光伏发电系统技术要求“ (technische Anforderungen) und „阳台光伏发电系统应用技术规范“ (Anwendungsspezifikation). [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) berichtet, die China Academy of Building Research leite die Ausarbei
+- Chinas verbindliche nationale PV-Normen sind Vorgaben auf Modulebene, keine Balkonregeln. [Xinhua (26. Mai 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) berichtet über zwei verbindliche Normen zu Modulsicherheit und Typenschild-Kennzeichnung, genehmigt von der 
+- **Das Dokument Nr. 136 von NDRC und NEA (发改价格〔2025〕136号), veröffentlicht am 9. Februar 2025, besagt, dass der ins Netz eingespeiste Strom neuer Wind- und Solarprojekte grundsätzlich vollständig in den Strommarkt gelangen und dort bepreist werden soll; für Projekte, die ab dem 1. Juni 2025 in Betrieb
+- OFweek argumentiert, die Reform habe das Modell „Überschussstrom gegen Förderung verkaufen“ bei Haushaltssolar untergraben und Eigenverbrauchssysteme begünstigt, und verweist auf ein Gebotsergebnis in Gansu von 0,1954 Yuan pro kWh; der Herstellerblog [CNCOB (4. November 2025)](https://cn-cob.com/blo
+- **Die einzige heimische Absatzschätzung, die PromptQuorum fand, stammt von der Haushaltsmarke von Trina Solar (天合富家): rund 1.000 Sets Balkon-PV in China 2024, rund 10.000 2025 und, in ihren Worten, eher über 100.000 im Jahr 2026.** [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.h
+- Die Zahl für 2026 ist eine Prognose, keine Zählung; PromptQuorum fand keine Absatzdaten für 2026. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) zitiert eine Vertreterin oder einen Vertreter von Trina Household mit der Aussage, der Markt für Balkon-P
+- Die Zahlen für 2024 bis 2026 stammen allein von der Haushaltsmarke von Trina (von OFweek am 25. Mai 2026 berichtet); eine amtliche oder unabhängige Statistik wurde nicht gefunden, und die Zahl für 2026 ist eine Projektion.
+- Wer kauft und was die Verbreitung bremst
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html), ein Nachdruck von People\'s Daily Online vom 21. September 2026, schreibt, Balkon-PV in China richte sich derzeit an kleine Gewerbe- und Industrienutzer statt an Haushalte, und zitiert Branchenkenner 
+- Herstellerblogs beschreiben dasselbe Muster. [Sunrover (23. Juli 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) schreibt, die ihm bekannten installierten Projekte seien überwiegend Läden und kleine Restaurants, China h
+- Nicht jeder erwartet einen Haushaltsmarkt. Der Modulhersteller Ooitech schrieb am 10. Juli 2026, er sei für Balkonkraftwerke in China „nicht so optimistisch“, weil die Netzbetreiber die Versorgung stabil hielten und Strom relativ günstig sei ([Ooitech](https://de.ooitech.com/what-is-balcony-solar-a-
+- Fertigungsstandort vs. Heimatmarkt
+- **Diese Seite behandelt China als Heimatmarkt für Balkonkraftwerke. Chinesische Hersteller, die Balkonkraftwerk-Hardware ins Ausland verkaufen, sind eine eigene Geschichte, die andere Seiten dieses Themenclusters behandeln.** Diese Seiten befassen sich mit Exportthemen wie dem Wegfall der chinesisch
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) nennt chinesische Unternehmen, die in den Markt für Heim-PV und Speicher einsteigen: Bull (das die Übernahme des Wechselrichterherstellers Aifu New Energy Anfang September 2026 abschloss), DJI (ein Balko
+- Gibt es in China eine Norm für Balkonkraftwerke?
+- Ja, eine Verbandsnorm: T/GEA 001-2026, laut [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25. Mai 2026) am 21. Mai 2026 vom Förderverband für die Entwicklung der Grünen-Energie-Industrie des Shanghaier Bezirks Minhang herausgegeben. PromptQuorum hat den Normtext nicht gel
+- Wer hat Chinas Balkonkraftwerk-Norm erarbeitet?
+- OFweek nennt die China Distributed Solar-Storage Brand Alliance, die Shandong Solar Energy Industry Association und den Ausschuss für neue Energien der Industrieentwicklungs-Forschungsvereinigung der Provinz Henan als federführende Organisationen, mit Hoymiles und der Haushaltsmarke von Trina Solar 
+- Sind Balkonkraftwerke in China legal?
+- PromptQuorum fand keine nationale Regel, die Balkon- oder Steckersolargeräte nennt. Die [Maßnahmen zur verteilten PV](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) der Nationalen Energiebehörde vom 17. Januar 2025 verlangen von netzgekoppelten Haushaltsanlagen einen Antrag
+- Wird China eine nationale Balkonkraftwerk-Norm bekommen?
+- Zwei Energiebranchen-Normen der NEA zu Balkon-PV werden erarbeitet. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7. April 2026) berichtet, die Veröffentlichung werde noch 2026 angestrebt; [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25. M
+- Warum wird in China jetzt über Balkonkraftwerke gesprochen?
+- OFweek und Herstellerblogs bringen es mit dem [NDRC-Dokument Nr. 136](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) in Verbindung, das neue Wind- und Solarprojekte, die ab dem 1. Juni 2025 in Betrieb gehen, auf marktbasierte Preisbildung umstellt. Das ist deren Deutung; die Mit
+- Eine amtliche Zahl wurde nicht gefunden. Die Haushaltsmarke von Trina projiziert rund 1.000 Sets 2024, 10.000 2025 und mehr als 100.000 2026 (von OFweek berichtet); Herstellerblogs wiederholen diese Zahlen ohne unabhängige Quellen.
+- Wer kauft Balkonkraftwerke in China?
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21. September 2026) schreibt, die Nachfrage konzentriere sich derzeit auf kleine Gewerbekunden; Haushalte würden durch niedrige Strompreise, Hochhäuser mit geschlossenen Balkonen, Vorgaben der Hausverwa
+- Ist das dasselbe wie Chinas Exportgeschäft mit Balkonkraftwerken?
+- Nein. Diese Seite behandelt die Verbreitung im Inland; chinesische Hersteller, die Balkonkraftwerke ins Ausland verkaufen, sind ein eigenes Thema, das andere Seiten dieses Themenclusters behandeln.
+- [Lohnt sich ein Balkonkraftwerk 2026 wirklich?](/de/balcony-solar/balcony-solar-payback-worth-it) — behandelt den Wegfall der chinesischen PV-Exportrückerstattung und Hardwarepreise
+- [EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Speicher im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — Markenvergleich dreier Balkonspeicher-Ökosysteme
+- [Ist Balkonkraftwerk legal? Rechtsstatus-Leitfaden nach Ländern](/de/balcony-solar/is-balcony-solar-legal-country-guide) — globale Rechtsübersicht
+- [Balkonsolar-Weltmarktüberblick (2026)](/de/balcony-solar/balcony-solar-global-market-overview) — Marktstatus Region für Region
+- Energía solar de balcón en China: normas, política y mercado interno (2027)
+- Energía solar de balcón en China: normas y mercado (2027)
+- Los fabricantes chinos venden hardware de energía solar de balcón en el extranjero, y esa historia de exportación se trata en otras páginas de este grupo temático. Esta página trata el mercado interno de China: una norma de asociación publicada en mayo de 2026, reglas nacionales de conexión a la red
+- La primera norma china de solar de balcón, T/GEA 001-2026, salió el 21 de mayo de 2026 (según OFweek). Sin regla nacional hallada; ventas: proyección.
+- Observadores del mercado de energía solar de balcón y compradores que evalúan la adopción interna de China, distinta del papel de China como centro de fabricación
+- energía solar de balcón china mercado interno
+- energía solar de balcón China
+- norma solar de balcón China
+- mercado solar de balcón China
+- **En las fuentes que PromptQuorum leyó el 23 de diciembre de 2026, China no tiene norma nacional de solar de balcón. Su primera norma, T/GEA 001-2026, es de asociación y se emitió el 21 de mayo de 2026, según OFweek; las ventas son proyección de una empresa.**
+- ¿Tiene China normas o un mercado interno de energía solar de balcón?
+- China tiene una primera norma de asociación para energía solar de balcón, T/GEA 001-2026, emitida el 21 de mayo de 2026 por una asociación de un distrito de Shanghái, según el sitio especializado [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (leído el 23 de diciembre de 20
+- T/GEA 001-2026, una norma de asociación sobre solar de balcón, emitida el 21 de mayo de 2026 por una asociación de un distrito de Shanghái (según [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 25 de mayo de 2026).
+- Nivel nacional: las [medidas sobre fotovoltaica distribuida](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de la Administración Nacional de Energía de enero de 2025 no mencionan sistemas de balcón ni enchufables (texto leído el 23 de diciembre de 2026; no es asesoramiento 
+- Previsto: dos normas de la Administración Nacional de Energía sobre solar de balcón; informes chinos dan 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) o 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) como año objetivo.
+- Ventas: unos 1.000 conjuntos (2024), 10.000 (2025) y 100.000 o más (2026) son una proyección de la marca doméstica de Trina, recogida por OFweek, no una cifra oficial.
+- Obstáculos citados por [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de septiembre de 2026): precios de la electricidad residencial de entre una quinta y una cuarta parte de los europeos, edificios de gran altura y normas estrictas de las admini
+- Qué leyó PromptQuorum y qué no pudo leer
+- La primera norma china de solar de balcón
+- Normas nacionales y estándares previstos
+- El impulsor político: Documento n.º 136
+- Tamaño del mercado: temprano y de una sola fuente
+- Quién compra y qué frena la adopción
+- Centro de fabricación vs. mercado interno
+- La primera norma china de solar de balcón, T/GEA 001-2026, la emitió el 21 de mayo de 2026 la Asociación para la Promoción del Desarrollo de la Industria de Energía Verde del Distrito de Minhang de Shanghái, según [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 de mayo d
+- OFweek nombra a la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association y el Comité de Nuevas Energías de la Asociación de Investigación para el Desarrollo Industrial de la Provincia de Henan como organizaciones principales, con Hoymiles (昱能科技) y la marca dom
+- Las [medidas sobre fotovoltaica distribuida](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de la Administración Nacional de Energía de enero de 2025 no mencionan sistemas de balcón ni enchufables; los sistemas domésticos conectados a la red pública solicitan la conexión a 
+- El [Documento n.º 136 de la NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) traslada los nuevos proyectos eólicos y solares puestos en operación desde el 1 de junio de 2025 a una fijación de precios de mercado; OFweek y blogs de fabricantes sostienen que esto debilita la re
+- Los 1.000 / 10.000 / 100.000+ conjuntos de 2024 a 2026 son una proyección de la marca doméstica de Trina recogida por OFweek; no se encontró ninguna cifra oficial ni independiente.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de septiembre de 2026) dice que la demanda interna se centra en pequeños usuarios comerciales y enumera como obstáculos los precios bajos de la electricidad residencial, los edificios de gran altura,
+- Qué leyó PromptQuorum y qué no pudo leer
+- **PromptQuorum leyó las fuentes citadas a continuación el 23 de diciembre de 2026. No leyó el texto de T/GEA 001-2026: la plataforma nacional de normas de asociación (ttbz.org.cn) devolvió un error de tiempo de espera de la pasarela, por lo que el emisor, la fecha y los redactores proceden del sitio
+- La primera norma china de solar de balcón
+- **El 21 de mayo de 2026, la Asociación para la Promoción del Desarrollo de la Industria de Energía Verde del Distrito de Minhang de Shanghái emitió T/GEA 001-2026 («阳台光伏质量与安全评价技术规范», la Especificación técnica de evaluación de calidad y seguridad de la fotovoltaica de balcón), que OFweek describe com
+- OFweek nombra a la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association y el Comité de Nuevas Energías de la Asociación de Investigación para el Desarrollo Industrial de la Provincia de Henan como organizaciones principales, y a Hoymiles (昱能科技) y la marca dom
+- El artículo describe el documento como una norma de asociación. Ninguna fuente que PromptQuorum leyó describe T/GEA 001-2026 como obligatoria, y esas fuentes no muestran si contiene límites de potencia o requisitos de conexión a la red.
+- Normas nacionales y estándares previstos
+- **Las medidas de la Administración Nacional de Energía para la fotovoltaica distribuida (国能发新能规〔2025〕7号, emitidas el 17 de enero de 2025) no mencionan sistemas de balcón ni enchufables.** Abarcan los sistemas domésticos en general: un sistema doméstico de una persona física usa su propia vivienda o 
+- Hay dos normas del sector energético de la NEA sobre solar de balcón en preparación: «阳台光伏发电系统技术要求» (requisitos técnicos) y «阳台光伏发电系统应用技术规范» (especificación de aplicación). [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) informa de que la China Academy of Building Resear
+- Las normas nacionales obligatorias chinas de fotovoltaica son reglas de módulo, no reglas de balcón. [Xinhua (26 de mayo de 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) informa de dos normas obligatorias sobre seguridad de módulos y marcado de placa de caracte
+- El impulsor político: Documento n.º 136
+- **El Documento n.º 136 de la NDRC y la NEA (发改价格〔2025〕136号), publicado el 9 de febrero de 2025, establece que la electricidad vertida a la red por los nuevos proyectos eólicos y solares debe, en principio, entrar toda en el mercado eléctrico y fijar allí su precio; para los proyectos puestos en oper
+- OFweek sostiene que la reforma socavó el modelo de «vender el excedente a cambio de un subsidio» de la solar doméstica y favoreció los sistemas de autoconsumo, y cita un resultado de subasta en Gansu de 0,1954 yuanes por kWh; el blog de fabricante [CNCOB (4 de noviembre de 2025)](https://cn-cob.com/
+- Tamaño del mercado: temprano y de una sola fuente
+- **La única estimación de ventas internas que PromptQuorum encontró procede de la marca doméstica de Trina Solar (天合富家): unos 1.000 conjuntos de solar de balcón en China en 2024, unos 10.000 en 2025 y, según sus palabras, más probablemente más de 100.000 en 2026.** [OFweek](https://solar.ofweek.com/2
+- La cifra de 2026 es una previsión, no un recuento; PromptQuorum no encontró datos de ventas de 2026. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cita a un representante de Trina Household que afirma que el mercado de solar de balcón sigue en una f
+- Las cifras de 2024 a 2026 proceden únicamente de la marca doméstica de Trina (recogidas por OFweek el 25 de mayo de 2026); no se encontró ninguna estadística oficial ni independiente, y la cifra de 2026 es una proyección.
+- Quién compra y qué frena la adopción
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html), una reproducción de People\'s Daily Online del 21 de septiembre de 2026, dice que la solar de balcón en China se dirige actualmente a pequeños usuarios comerciales e industriales y no a hogares, y cit
+- Los blogs de fabricantes describen el mismo patrón. [Sunrover (23 de julio de 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) dice que los proyectos instalados que conoce son sobre todo tiendas y pequeños restaurantes, 
+- No todos esperan un mercado doméstico. El fabricante de módulos Ooitech escribió el 10 de julio de 2026 que no es tan optimista sobre la solar de balcón en China porque las empresas de red mantienen un suministro estable y la electricidad es relativamente barata ([Ooitech](https://es.ooitech.com/wha
+- Centro de fabricación vs. mercado interno
+- **Esta página trata China como mercado interno de energía solar de balcón. Los fabricantes chinos que venden hardware de solar de balcón en el extranjero son otra historia, tratada en otras páginas de este grupo temático.** Esas páginas abordan temas de exportación, como la eliminación de la devoluc
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) nombra empresas chinas que entran en el mercado de fotovoltaica doméstica y almacenamiento: Bull (que completó a principios de septiembre de 2026 la adquisición del fabricante de inversores Aifu New Ener
+- ¿Tiene China una norma de energía solar de balcón?
+- Sí, una norma de asociación: T/GEA 001-2026, emitida el 21 de mayo de 2026 por la Asociación para la Promoción del Desarrollo de la Industria de Energía Verde del Distrito de Minhang de Shanghái, según [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 de mayo de 2026). Pro
+- ¿Quién redactó la norma china de solar de balcón?
+- OFweek nombra a la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association y el Comité de Nuevas Energías de la Asociación de Investigación para el Desarrollo Industrial de la Provincia de Henan como organizaciones principales, con Hoymiles y la marca doméstica 
+- ¿Es legal la energía solar de balcón en China?
+- PromptQuorum no encontró ninguna norma nacional que mencione la energía solar de balcón o enchufable. Las [medidas sobre fotovoltaica distribuida](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de la Administración Nacional de Energía del 17 de enero de 2025 exigen que los 
+- ¿Tendrá China una norma nacional de solar de balcón?
+- Hay dos normas del sector energético de la NEA sobre solar de balcón en redacción. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7 de abril de 2026) informa de que la publicación está prevista dentro de 2026; [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-3
+- ¿Por qué se habla ahora de energía solar de balcón en China?
+- OFweek y blogs de fabricantes la relacionan con el [Documento n.º 136 de la NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html), que traslada los nuevos proyectos eólicos y solares puestos en operación desde el 1 de junio de 2025 a una fijación de precios de mercado. Es su inte
+- ¿Qué tamaño tiene el mercado interno de solar de balcón en China?
+- No se encontró ninguna cifra oficial. La marca doméstica de Trina proyecta unos 1.000 conjuntos en 2024, 10.000 en 2025 y más de 100.000 en 2026 (recogido por OFweek); los blogs de fabricantes repiten esas cifras sin fuentes independientes.
+- ¿Quién compra energía solar de balcón en China?
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de septiembre de 2026) dice que la demanda se centra actualmente en pequeños usuarios comerciales, y que los hogares se ven frenados por los precios bajos de la electricidad, los edificios de gran al
+- ¿Es lo mismo que el negocio de exportación de solar de balcón de China?
+- No. Esta página trata la adopción interna; los fabricantes chinos que venden solar de balcón en el extranjero son un tema aparte, tratado en otras páginas de este grupo temático.
+- [¿Vale la Pena la Energía Solar de Balcón en 2026?](/es/balcony-solar/balcony-solar-payback-worth-it) — trata la eliminación de la devolución del IVA a la exportación fotovoltaica en China y los precios del hardware
+- [EcoFlow vs. Anker vs. Zendure: comparativa del ecosistema de energía solar de balcón](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — comparativa de tres ecosistemas de baterías de balcón
+- [¿Es legal la energía solar de balcón? Guía de estado país por país](/es/balcony-solar/is-balcony-solar-legal-country-guide) — seguimiento jurídico global
+- [Panorama del mercado global de energía solar de balcón (2026)](/es/balcony-solar/balcony-solar-global-market-overview) — estado del mercado región por región
+- Solaire de balcon en Chine : normes, politique et marché intérieur (2027)
+- Solaire de balcon en Chine : normes et marché (2027)
+- Les fabricants chinois vendent du matériel de solaire de balcon à l\'étranger, et cette histoire d\'exportation est traitée dans d\'autres pages de ce pôle thématique. Cette page porte sur le marché intérieur de la Chine : une norme de groupe publiée en mai 2026, des règles nationales de raccordemen
+- La première norme chinoise de solaire de balcon, T/GEA 001-2026, date du 21 mai 2026 (selon OFweek). Aucune règle nationale trouvée ; ventes : projection.
+- Observateurs du marché du solaire de balcon et acheteurs qui évaluent l\'adoption intérieure en Chine, distincte du rôle de la Chine comme pôle de fabrication
+- solaire de balcon chine marché intérieur
+- norme solaire de balcon Chine
+- marché solaire de balcon Chine
+- **Dans les sources que PromptQuorum a lues le 23 décembre 2026, la Chine n\'a aucune règle nationale de solaire de balcon. Sa première norme, T/GEA 001-2026, est une norme de groupe publiée le 21 mai 2026, selon OFweek ; les ventes sont la projection d\'une entreprise.**
+- La Chine a-t-elle des normes ou un marché intérieur pour le solaire de balcon ?
+- La Chine a une première norme de groupe sur le solaire de balcon, T/GEA 001-2026, publiée le 21 mai 2026 par une association d\'un arrondissement de Shanghai, selon le site spécialisé [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (lu le 23 décembre 2026 ; PromptQuorum n\'a
+- T/GEA 001-2026, une norme de groupe sur le solaire de balcon, publiée le 21 mai 2026 par une association d\'un arrondissement de Shanghai (selon [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 25 mai 2026).
+- Niveau national : les [mesures sur le photovoltaïque distribué](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de l\'Administration nationale de l\'énergie de janvier 2025 ne mentionnent ni systèmes de balcon ni systèmes enfichables (texte lu le 23 décembre 2026 ; pas un co
+- Prévu : deux normes de l\'Administration nationale de l\'énergie sur le solaire de balcon ; des médias chinois donnent 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) ou 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) comme année ci
+- Ventes : environ 1 000 ensembles (2024), 10 000 (2025) et 100 000 ou plus (2026) sont une projection de la marque domestique de Trina, rapportée par OFweek, pas un chiffre officiel.
+- Obstacles cités par [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 septembre 2026) : prix de l\'électricité résidentielle d\'un cinquième à un quart des prix européens, immeubles de grande hauteur et règles strictes des syndics.
+- Ce que PromptQuorum a lu et n\'a pas pu lire
+- La première norme chinoise de solaire de balcon
+- Règles nationales et normes prévues
+- Qui achète et ce qui freine l\'adoption
+- Pôle de fabrication ou marché intérieur
+- La première norme chinoise de solaire de balcon, T/GEA 001-2026, a été publiée le 21 mai 2026 par l\'Association pour la promotion du développement de l\'industrie de l\'énergie verte de l\'arrondissement de Minhang à Shanghai, selon [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411
+- OFweek cite la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association et le Comité des énergies nouvelles de l\'Association de recherche sur le développement industriel de la province du Henan comme organisations principales, avec Hoymiles (昱能科技) et la marque d
+- Les [mesures sur le photovoltaïque distribué](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de l\'Administration nationale de l\'énergie de janvier 2025 ne mentionnent ni systèmes de balcon ni systèmes enfichables ; les systèmes domestiques raccordés au réseau public dépos
+- Le [document n° 136 de la NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) fait passer les nouveaux projets éoliens et solaires mis en service à partir du 1er juin 2025 à une tarification de marché ; OFweek et des blogs de fabricants soutiennent que cela affaiblit la rentabi
+- Les 1 000 / 10 000 / 100 000+ ensembles de 2024 à 2026 sont une projection de la marque domestique de Trina rapportée par OFweek ; aucun chiffre officiel ou indépendant n\'a été trouvé.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 septembre 2026) indique que la demande intérieure se concentre sur les petits utilisateurs commerciaux et cite comme obstacles les prix bas de l\'électricité résidentielle, les immeubles de grande ha
+- Ce que PromptQuorum a lu et n\'a pas pu lire
+- **PromptQuorum a lu les sources citées ci-dessous le 23 décembre 2026. Il n\'a pas lu le texte de T/GEA 001-2026 : la plateforme nationale des normes de groupe (ttbz.org.cn) a renvoyé une erreur de délai de passerelle, si bien que l\'émetteur, la date et les rédacteurs viennent du site spécialisé OF
+- La première norme chinoise de solaire de balcon
+- **Le 21 mai 2026, l\'Association pour la promotion du développement de l\'industrie de l\'énergie verte de l\'arrondissement de Minhang à Shanghai a publié T/GEA 001-2026 (« 阳台光伏质量与安全评价技术规范 », spécification technique d\'évaluation de la qualité et de la sécurité du photovoltaïque de balcon), que OFw
+- OFweek cite la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association et le Comité des énergies nouvelles de l\'Association de recherche sur le développement industriel de la province du Henan comme organisations principales, et Hoymiles (昱能科技) et la marque dom
+- L\'article décrit le document comme une norme de groupe. Aucune source lue par PromptQuorum ne décrit T/GEA 001-2026 comme obligatoire, et ces sources ne montrent pas si elle contient des plafonds de puissance ou des exigences de raccordement au réseau.
+- Règles nationales et normes prévues
+- **Les mesures de l\'Administration nationale de l\'énergie sur le photovoltaïque distribué (国能发新能规〔2025〕7号, publiées le 17 janvier 2025) ne mentionnent ni systèmes de balcon ni systèmes enfichables.** Elles couvrent les systèmes domestiques en général : un système domestique d\'une personne physique
+- Deux normes sectorielles de la NEA sur le solaire de balcon sont en préparation : « 阳台光伏发电系统技术要求 » (exigences techniques) et « 阳台光伏发电系统应用技术规范 » (spécification d\'application). [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) rapporte que la China Academy of Building Resea
+- Les normes nationales obligatoires chinoises sur le photovoltaïque sont des règles de module, pas des règles de balcon. [Xinhua (26 mai 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) rapporte deux normes obligatoires sur la sécurité des modules et le marquage de
+- **Le document n° 136 de la NDRC et de la NEA (发改价格〔2025〕136号), publié le 9 février 2025, prévoit que l\'électricité injectée dans le réseau par les nouveaux projets éoliens et solaires doit en principe entrer entièrement sur le marché de l\'électricité et y fixer son prix ; pour les projets mis en s
+- OFweek soutient que la réforme a sapé le modèle « vendre le surplus contre une aide » du solaire domestique et a favorisé les systèmes d\'autoconsommation, et cite un résultat d\'enchère au Gansu de 0,1954 yuan par kWh ; le blog de fabricant [CNCOB (4 novembre 2025)](https://cn-cob.com/blog-detail/b
+- **La seule estimation de ventes intérieures que PromptQuorum a trouvée vient de la marque domestique de Trina Solar (天合富家) : environ 1 000 ensembles de solaire de balcon en Chine en 2024, environ 10 000 en 2025 et, selon elle, plus probablement plus de 100 000 en 2026.** [OFweek](https://solar.ofwee
+- Le chiffre de 2026 est une prévision, pas un décompte ; PromptQuorum n\'a pas trouvé de données de ventes pour 2026. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cite un représentant de Trina Household qui affirme que le marché du solaire de balcon
+- Les chiffres de 2024 à 2026 viennent uniquement de la marque domestique de Trina (rapportés par OFweek le 25 mai 2026) ; aucune statistique officielle ou indépendante n\'a été trouvée, et le chiffre de 2026 est une projection.
+- Qui achète et ce qui freine l\'adoption
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html), une reprise de People\'s Daily Online du 21 septembre 2026, indique que le solaire de balcon en Chine s\'adresse actuellement aux petits utilisateurs commerciaux et industriels plutôt qu\'aux ménages,
+- Les blogs de fabricants décrivent le même schéma. [Sunrover (23 juillet 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) indique que les projets installés qu\'il connaît sont surtout des boutiques et de petits restaurant
+- Tous n\'attendent pas un marché domestique. Le fabricant de modules Ooitech a écrit le 10 juillet 2026 qu\'il n\'est pas très optimiste sur le solaire de balcon en Chine, car les gestionnaires de réseau maintiennent un approvisionnement stable et l\'électricité y est relativement bon marché ([Ooitec
+- Pôle de fabrication ou marché intérieur
+- **Cette page traite la Chine comme marché intérieur du solaire de balcon. Les fabricants chinois qui vendent du matériel de solaire de balcon à l\'étranger sont une autre histoire, traitée dans d\'autres pages de ce pôle thématique.** Ces pages abordent des sujets d\'exportation, comme la suppressio
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cite des entreprises chinoises qui entrent sur le marché du photovoltaïque domestique et du stockage : Bull (qui a finalisé début septembre 2026 le rachat du fabricant d\'onduleurs Aifu New Energy), DJI 
+- La Chine a-t-elle une norme sur le solaire de balcon ?
+- Oui, une norme de groupe : T/GEA 001-2026, publiée le 21 mai 2026 par l\'Association pour la promotion du développement de l\'industrie de l\'énergie verte de l\'arrondissement de Minhang à Shanghai, selon [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 mai 2026). Prompt
+- Qui a rédigé la norme chinoise sur le solaire de balcon ?
+- OFweek cite la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association et le Comité des énergies nouvelles de l\'Association de recherche sur le développement industriel de la province du Henan comme organisations principales, avec Hoymiles et la marque domestiq
+- Le solaire de balcon est-il légal en Chine ?
+- PromptQuorum n\'a trouvé aucune règle nationale mentionnant le solaire de balcon ou enfichable. Les [mesures sur le photovoltaïque distribué](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de l\'Administration nationale de l\'énergie du 17 janvier 2025 exigent que les systè
+- La Chine aura-t-elle une norme nationale sur le solaire de balcon ?
+- Deux normes sectorielles de la NEA sur le solaire de balcon sont en cours de rédaction. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7 avril 2026) rapporte une publication prévue en 2026 ; [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 m
+- Pourquoi parle-t-on maintenant du solaire de balcon en Chine ?
+- OFweek et des blogs de fabricants le relient au [document n° 136 de la NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html), qui fait passer les nouveaux projets éoliens et solaires mis en service à partir du 1er juin 2025 à une tarification de marché. C\'est leur interprétation
+- Aucun chiffre officiel n\'a été trouvé. La marque domestique de Trina projette environ 1 000 ensembles en 2024, 10 000 en 2025 et plus de 100 000 en 2026 (rapporté par OFweek) ; des blogs de fabricants reprennent ces chiffres sans sources indépendantes.
+- Qui achète du solaire de balcon en Chine ?
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 septembre 2026) indique que la demande se concentre actuellement sur les petits utilisateurs commerciaux, et que les ménages sont freinés par les prix bas de l\'électricité, les immeubles de grande h
+- Est-ce la même chose que l\'activité d\'exportation de solaire de balcon de la Chine ?
+- Non. Cette page traite l\'adoption intérieure ; les fabricants chinois qui vendent du solaire de balcon à l\'étranger sont un autre sujet, traité dans d\'autres pages de ce pôle thématique.
+- [Le Solaire de Balcon en Vaut-il la Peine en 2026 ?](/fr/balcony-solar/balcony-solar-payback-worth-it) — aborde la suppression de la remise de TVA à l\'exportation du photovoltaïque chinois et les prix du matériel
+- [EcoFlow vs. Anker vs. Zendure : comparatif de l\'écosystème solaire de balcon](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — comparatif de trois écosystèmes de batteries de balcon
+- [L\'énergie solaire de balcon est-elle légale ? Guide du statut pays par pays](/fr/balcony-solar/is-balcony-solar-legal-country-guide) — suivi juridique mondial
+- [Aperçu du marché mondial du solaire de balcon (2026)](/fr/balcony-solar/balcony-solar-global-market-overview) — état du marché région par région
+- الطاقة الشمسية للشرفات في الصين: المعايير والسياسة والسوق المحلية (2027)
+- الطاقة الشمسية للشرفات في الصين: المعايير والسوق (2027)
+- تبيع الشركات الصينية معدات الطاقة الشمسية للشرفات في الخارج، وتُعالَج قصة التصدير هذه في صفحات أخرى ضمن هذه المجموعة. تتناول هذه الصفحة السوق المحلية في الصين: معيارًا جماعيًا صدر في مايو 2026، وقواعد وطنية للربط بالشبكة لا تذكر الشرفات، وتقديرات مبيعات مصدرها شركة واحدة. قرأت PromptQuorum كل مصدر م
+- صدر أول معيار صيني للطاقة الشمسية للشرفات، T/GEA 001-2026، في 21 مايو 2026 (وفق OFweek). لم نجد قاعدة وطنية، وأرقام المبيعات مجرد توقع لشركة واحدة.
+- المهتمون بسوق الطاقة الشمسية للشرفات والمشترون الذين يقيّمون الانتشار المحلي في الصين بمعزل عن دورها كمركز تصنيع
+- الطاقة الشمسية للشرفات الصين السوق المحلية
+- الطاقة الشمسية للشرفات الصين
+- معيار الطاقة الشمسية للشرفات الصين
+- سوق الطاقة الشمسية للشرفات الصين
+- **في المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026، لا توجد في الصين قاعدة وطنية للطاقة الشمسية للشرفات. أول معيار للشرفات، T/GEA 001-2026، معيار جماعي صدر في 21 مايو 2026 وفق موقع OFweek المتخصص، وأرقام المبيعات توقع لشركة واحدة.**
+- هل لدى الصين معايير أو سوق محلية للطاقة الشمسية للشرفات؟
+- لدى الصين أول معيار جماعي للطاقة الشمسية للشرفات، T/GEA 001-2026، أصدرته جمعية في إحدى مناطق شنغهاي في 21 مايو 2026، وفق موقع [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) المتخصص (قُرئ في 23 ديسمبر 2026؛ ولم تقرأ PromptQuorum نص المعيار). لم تعثر PromptQuorum على أي قاعدة
+- T/GEA 001-2026 معيار جماعي للطاقة الشمسية للشرفات أصدرته جمعية في إحدى مناطق شنغهاي في 21 مايو 2026 (وفق [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)، 25 مايو 2026).
+- على المستوى الوطني: لا تذكر [تدابير الطاقة الكهروضوئية الموزعة](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) الصادرة عن الإدارة الوطنية للطاقة في يناير 2025 أنظمة الشرفات أو الأنظمة القابلة للتوصيل المباشر (قُرئ النص في 23 ديسمبر 2026؛ ليس استشارة قانونية).
+- المتوقع: معياران من الإدارة الوطنية للطاقة للطاقة الشمسية للشرفات؛ وتذكر وسائل صينية 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) أو 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) سنةً مستهدفة.
+- المبيعات: نحو 1,000 مجموعة (2024) و10,000 (2025) و100,000 فأكثر (2026) توقع للعلامة المحلية لشركة Trina نقلته OFweek، وليست رقمًا رسميًا.
+- العقبات التي ذكرتها [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 سبتمبر 2026): أسعار كهرباء سكنية تتراوح بين خُمس وربع الأسعار الأوروبية، والمباني العالية، وقواعد صارمة من إدارات العقارات.
+- ما قرأته PromptQuorum وما لم تستطع قراءته
+- القواعد الوطنية والمعايير المنتظرة
+- المحرك السياسي: الوثيقة رقم 136
+- من يشتري وما الذي يعيق الانتشار
+- أصدرت جمعية تعزيز تطوير صناعة الطاقة الخضراء في منطقة مينهانغ بشنغهاي أول معيار صيني للطاقة الشمسية للشرفات، T/GEA 001-2026، في 21 مايو 2026، وفق [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 مايو 2026). لم تقرأ PromptQuorum نص المعيار.
+- تذكر OFweek أن الجهات الرئيسية هي تحالف العلامات الصينية للطاقة الشمسية الموزعة والتخزين، وجمعية صناعة الطاقة الشمسية في مقاطعة شاندونغ، ولجنة الطاقة الجديدة في جمعية أبحاث التنمية الصناعية في مقاطعة خنان، وأن الشركات الرئيسية الصائغة هي Hoymiles (昱能科技) والعلامة المحلية لشركة Trina Solar (天合富家).
+- لا تذكر [تدابير الطاقة الكهروضوئية الموزعة](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) الصادرة عن الإدارة الوطنية للطاقة في يناير 2025 أنظمة الشرفات أو الأنظمة القابلة للتوصيل المباشر؛ وتتقدم الأنظمة المنزلية المتصلة بالشبكة العامة بطلب إلى شركة الشبكة وتحصل على رأيها ق
+- تنقل [الوثيقة رقم 136 الصادرة عن لجنة التنمية والإصلاح](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) مشاريع الرياح والطاقة الشمسية الجديدة التي تبدأ التشغيل من 1 يونيو 2025 إلى تسعير السوق؛ وترى OFweek ومدونات المصنّعين أن ذلك يُضعف جدوى البيع للشبكة في الطاقة الشمسية المنزلية
+- أرقام 1,000 / 10,000 / 100,000+ مجموعة للفترة 2024-2026 توقع للعلامة المحلية لشركة Trina نقلته OFweek؛ ولم يُعثر على رقم رسمي أو مستقل.
+- تقول [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 سبتمبر 2026) إن الطلب المحلي يتركز لدى مستخدمين تجاريين صغار، وتعدّد من العقبات انخفاض أسعار الكهرباء السكنية والمباني العالية وقواعد إدارات العقارات وضعف الوعي.
+- ما قرأته PromptQuorum وما لم تستطع قراءته
+- **قرأت PromptQuorum المصادر المذكورة أدناه في 23 ديسمبر 2026. ولم تقرأ نص T/GEA 001-2026: فقد أعادت المنصة الوطنية للمعايير الجماعية (ttbz.org.cn) خطأ انتهاء مهلة البوابة، لذلك فإن الجهة المصدرة والتاريخ والصائغين مأخوذة من موقع OFweek المتخصص لا من المعيار نفسه.** تنقل [OFweek (25 مايو 2026)](https
+- **في 21 مايو 2026 أصدرت جمعية تعزيز تطوير صناعة الطاقة الخضراء في منطقة مينهانغ بشنغهاي المعيار T/GEA 001-2026 («阳台光伏质量与安全评价技术规范»، أي المواصفة الفنية لتقييم جودة وسلامة الطاقة الكهروضوئية للشرفات)، وتصفه OFweek بأنه أول معيار في الصين يستهدف أنظمة الطاقة الكهروضوئية للشرفات تحديدًا.** وتفيد OFweek ب
+- تذكر OFweek أن الجهات الرئيسية هي تحالف العلامات الصينية للطاقة الشمسية الموزعة والتخزين، وجمعية صناعة الطاقة الشمسية في مقاطعة شاندونغ، ولجنة الطاقة الجديدة في جمعية أبحاث التنمية الصناعية في مقاطعة خنان، وأن الشركات الرئيسية الصائغة هي Hoymiles (昱能科技) والعلامة المحلية لشركة Trina Solar (天合富家، «Tri
+- يصف المقال الوثيقة بأنها معيار جماعي. لا يصف أي مصدر قرأته PromptQuorum المعيار T/GEA 001-2026 بأنه إلزامي، ولا تبيّن تلك المصادر ما إذا كان يتضمن حدودًا للقدرة أو متطلبات للربط بالشبكة.
+- القواعد الوطنية والمعايير المنتظرة
+- **لا تذكر تدابير الإدارة الوطنية للطاقة بشأن الطاقة الكهروضوئية الموزعة (国能发新能规〔2025〕7号، الصادرة في 17 يناير 2025) أنظمة الشرفات أو الأنظمة القابلة للتوصيل المباشر.** وهي تشمل الأنظمة المنزلية عمومًا: يستخدم النظام المنزلي للشخص الطبيعي مسكنه أو فناءه ويتصل بالشبكة العامة بجهد 380 فولت أو أقل (الماد
+- يجري إعداد معياري قطاع طاقة من NEA للطاقة الشمسية للشرفات: «阳台光伏发电系统技术要求» (المتطلبات الفنية) و«阳台光伏发电系统应用技术规范» (مواصفة التطبيق). تنقل [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) أن الأكاديمية الصينية لأبحاث البناء تقود الصياغة، وأن GoodWe ([ملف GoodWe](/ar/balcony-so
+- المعايير الوطنية الإلزامية الصينية للطاقة الكهروضوئية هي قواعد على مستوى الألواح، لا قواعد للشرفات. تنقل [شينخوا (26 مايو 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) معيارين إلزاميين بشأن سلامة الألواح ووسم لوحة البيانات، اعتمدتهما الإدارة الوطنية لتنظيم السو
+- المحرك السياسي: الوثيقة رقم 136
+- **تنص الوثيقة رقم 136 الصادرة عن لجنة التنمية والإصلاح والإدارة الوطنية للطاقة (发改价格〔2025〕136号)، المنشورة في 9 فبراير 2025، على أن الكهرباء التي تضخها مشاريع الرياح والطاقة الشمسية الجديدة في الشبكة تدخل من حيث المبدأ كلها سوق الكهرباء وتتحدد أسعارها هناك؛ وتُطبَّق على المشاريع التي تبدأ التشغيل من 
+- ترى OFweek أن الإصلاح قوّض نموذج «بيع الفائض مقابل الدعم» في الطاقة الشمسية المنزلية وعزز أنظمة الاستهلاك الذاتي، وتورد نتيجة مزاد في قانسو بلغت 0.1954 يوان لكل kWh؛ وتطرح مدونة المصنّع [CNCOB (4 نوفمبر 2025)](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking-off) الحجة نفسها. وكلتاهما 
+- **التقدير الوحيد للمبيعات المحلية الذي وجدته PromptQuorum صادر عن العلامة المحلية لشركة Trina Solar (天合富家): نحو 1,000 مجموعة من الطاقة الشمسية للشرفات في الصين في 2024، ونحو 10,000 في 2025، وفي 2026 «من المرجح أن يتجاوز 100,000» بحسب تعبيرها.** تنقله [OFweek](https://solar.ofweek.com/2026-05/ART-260
+- رقم 2026 توقع وليس عدًّا؛ ولم تجد PromptQuorum بيانات مبيعات لعام 2026. وتنقل [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) عن ممثل لـ Trina Household أن سوق الطاقة الشمسية للشرفات ما زالت في مرحلة مبكرة ولا توجد معايير واضحة للتركيب والاستلام. وتور
+- أرقام 2024-2026 مصدرها الوحيد توقع العلامة المحلية لشركة Trina (نقلته OFweek في 25 مايو 2026)؛ ولم يُعثر على إحصاء رسمي أو مستقل، ورقم 2026 توقع.
+- من يشتري وما الذي يعيق الانتشار
+- **تقول [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)، وهي إعادة نشر من People\'s Daily Online بتاريخ 21 سبتمبر 2026، إن الطاقة الشمسية للشرفات في الصين تستهدف حاليًا المستخدمين التجاريين والصناعيين الصغار لا الأسر، وتنقل عن أشخاص في القطاع أربعة قيو
+- تصف مدونات المصنّعين النمط نفسه. تقول [Sunrover (23 يوليو 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) إن المشاريع المركبة التي تعرفها هي في الغالب محلات ومطاعم صغيرة، وإن الصين لم تُصدر سياسة دعم خاصة أو مواصفة ربط 
+- لا يتوقع الجميع سوقًا محلية. كتبت شركة الألواح Ooitech في 10 يوليو 2026 أنها غير متفائلة كثيرًا بالطاقة الشمسية للشرفات في الصين لأن شركات الشبكة تحافظ على إمداد مستقر والكهرباء رخيصة نسبيًا ([Ooitech](https://ar.ooitech.com/what-is-balcony-solar-a-plug-and-play-pv-system-explained.html)). وينقل مقا
+- **تتعامل هذه الصفحة مع الصين بوصفها سوقًا محلية للطاقة الشمسية للشرفات. أما الشركات الصينية التي تبيع معدات الطاقة الشمسية للشرفات في الخارج فقصة أخرى، تُعالَج في صفحات أخرى ضمن هذه المجموعة.** تتناول تلك الصفحات موضوعات التصدير، مثل إلغاء استرداد ضريبة القيمة المضافة على صادرات الطاقة الكهروضوئية ا
+- تذكر [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) شركات صينية تدخل سوق الطاقة الكهروضوئية المنزلية والتخزين: Bull (التي أتمت في مطلع سبتمبر 2026 الاستحواذ على مصنّع المحوّلات Aifu New Energy)، وDJI (نظام طاقة شمسية للشرفات مع تخزين عُرض في معرض الإ
+- نعم، معيار جماعي: T/GEA 001-2026، أصدرته جمعية تعزيز تطوير صناعة الطاقة الخضراء في منطقة مينهانغ بشنغهاي في 21 مايو 2026، وفق [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 مايو 2026). لم تقرأ PromptQuorum نص المعيار، ولا يصفه أي مصدر قرأته بأنه إلزامي.
+- من صاغ المعيار الصيني للطاقة الشمسية للشرفات؟
+- تذكر OFweek أن الجهات الرئيسية هي تحالف العلامات الصينية للطاقة الشمسية الموزعة والتخزين، وجمعية صناعة الطاقة الشمسية في مقاطعة شاندونغ، ولجنة الطاقة الجديدة في جمعية أبحاث التنمية الصناعية في مقاطعة خنان، وأن الشركات الرئيسية الصائغة هي Hoymiles والعلامة المحلية لشركة Trina Solar (天合富家). ولم يُقرأ 
+- هل الطاقة الشمسية للشرفات قانونية في الصين؟
+- لم تعثر PromptQuorum على أي قاعدة وطنية تذكر الطاقة الشمسية للشرفات أو الأنظمة القابلة للتوصيل المباشر. تشترط [تدابير الطاقة الكهروضوئية الموزعة](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) الصادرة عن الإدارة الوطنية للطاقة في 17 يناير 2025 أن تتقدم الأنظمة المنزلية المت
+- هل سيكون للصين معيار وطني للطاقة الشمسية للشرفات؟
+- يجري إعداد معياري قطاع طاقة من NEA للطاقة الشمسية للشرفات. تنقل [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7 أبريل 2026) أن النشر مقرر خلال 2026؛ وتذكر [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 مايو 2026) أن الإنجاز متوقع في 2027.
+- لماذا يُتحدث الآن عن الطاقة الشمسية للشرفات في الصين؟
+- تربط OFweek ومدونات المصنّعين الأمر بـ[الوثيقة رقم 136 الصادرة عن لجنة التنمية والإصلاح](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)، التي تنقل مشاريع الرياح والطاقة الشمسية الجديدة التي تبدأ التشغيل من 1 يونيو 2025 إلى تسعير السوق. هذا تفسيرهم؛ والإشعار نفسه لا يذكر الطاقة ا
+- ما حجم السوق المحلية للطاقة الشمسية للشرفات في الصين؟
+- لم يُعثر على رقم رسمي. تتوقع العلامة المحلية لشركة Trina نحو 1,000 مجموعة في 2024 و10,000 في 2025 و100,000 فأكثر في 2026 (نقلته OFweek)؛ وتكرر مدونات المصنّعين هذه الأرقام دون مصادر مستقلة.
+- من يشتري الطاقة الشمسية للشرفات في الصين؟
+- تقول [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 سبتمبر 2026) إن الطلب يتركز حاليًا لدى مستخدمين تجاريين صغار، وإن الأسر تعيقها أسعار الكهرباء المنخفضة والمباني العالية ذات الشرفات المغلقة وقواعد إدارات العقارات وضعف الوعي.
+- هل هذا هو نفسه نشاط تصدير الطاقة الشمسية للشرفات في الصين؟
+- لا. تتناول هذه الصفحة الانتشار المحلي؛ أما الشركات الصينية التي تبيع الطاقة الشمسية للشرفات في الخارج فموضوع آخر، تتناوله صفحات أخرى ضمن هذه المجموعة.
+- [هل تستحق الطاقة الشمسية للشرفة الاستثمار في 2026؟](/ar/balcony-solar/balcony-solar-payback-worth-it) — يتناول إلغاء استرداد ضريبة القيمة المضافة على الصادرات الكهروضوئية الصينية وأسعار المعدات
+- [EcoFlow مقابل Anker مقابل Zendure: مقارنة نظام الطاقة الشمسية للشرفة](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — مقارنة ثلاثة أنظمة بطاريات للشرفات
+- [هل الطاقة الشمسية للشرفة قانونية؟ دليل الوضع القانوني حسب الدولة](/ar/balcony-solar/is-balcony-solar-legal-country-guide) — تتبع قانوني عالمي
+- [نظرة عامة على السوق العالمية للطاقة الشمسية للشرفات (2026)](/ar/balcony-solar/balcony-solar-global-market-overview) — وضع السوق إقليمًا بعد إقليم
+- 中国のバルコニー太陽光：規格・政策・国内市場（2027年）
+- 中国のバルコニー太陽光：規格・政策・国内市場（2027年）
+- 中国メーカーはバルコニー太陽光の機器を海外に販売しており、その輸出の話は同じテーマ群の別ページで扱っています。このページが扱うのは中国国内の市場です。2026年5月に発行された団体規格、バルコニーに触れていない全国の系統連系ルール、1社に由来する販売見通しです。ここで挙げた情報源はすべて、PromptQuorumが2026年12月23日に読み取ったものです。法的助言ではありません。
+- 中国初のバルコニー太陽光規格T/GEA 001-2026は2026年5月21日発行（OFweek報道）。全国規則は見つからず、販売数は1社の見通しにすぎません。
+- 中国国内での普及を知りたいバルコニー太陽光の市場ウォッチャーや購入検討者（製造拠点としての中国とは別の話）
+- **PromptQuorumが2026年12月23日に読み取った情報源では、中国にバルコニー太陽光の全国規則は見つかりませんでした。初のバルコニー規格T/GEA 001-2026は、業界サイトOFweekによれば2026年5月21日に発行された団体規格です。販売数は1社の見通しにすぎません。**
+- 中国にバルコニー太陽光の規格や国内市場はありますか？
+- 中国には、バルコニー太陽光の最初の団体規格T/GEA 001-2026があります。業界サイト[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)によれば、上海市の区の協会が2026年5月21日に発行しました（2026年12月23日に閲覧。規格本文はPromptQuorumは読んでいません）。バルコニー型・プラグイン型の太陽光に触れる全国規則は、PromptQuorumは見つけられませんでした。販売数（2024年に約1,000セット、2025年に約10,000セット、2026年に100,000セット以上）
+- T/GEA 001-2026は、上海市の区の協会が2026年5月21日に発行したバルコニー太陽光の団体規格です（[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)、2026年5月25日による）。
+- 全国レベル：国家エネルギー局の2025年1月の[分散型太陽光発電の管理弁法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)には、バルコニー型・プラグイン型への言及がありません（2026年12月23日に本文を読み取り。法的助言ではありません）。
+- 予定：国家エネルギー局のバルコニー太陽光規格2件。目標年は2026年（[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)）または2027年（[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)）と、中国メディアで分かれています。
+- 販売数：約1,000セット（2024年）、約10,000セット（2025年）、100,000セット以上（2026年）は、OFweekが伝えた天合富家の見通しで、公式の数字ではありません。
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）が挙げる障壁：家庭用電気料金が欧州の5分の1〜4分の1、高層住宅、管理組合の厳しい規則。
+- PromptQuorumが読んだもの・読めなかったもの
+- 中国初のバルコニー太陽光規格T/GEA 001-2026は、[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日）によれば、上海市閔行区グリーンエネルギー産業発展促進協会が2026年5月21日に発行しました。規格本文はPromptQuorumは読んでいません。
+- OFweekは、主導組織として中国分散型太陽光・蓄電ブランド連盟、山東省太陽エネルギー産業協会、河南省産業発展研究協会の新エネルギー委員会を、主な起草企業としてHoymiles（昱能科技）とTrina Solarの国内向けブランド天合富家を挙げています。
+- 国家エネルギー局の2025年1月の[分散型太陽光発電の管理弁法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)には、バルコニー型・プラグイン型への言及がありません。公共系統に接続する家庭用システムは、建設前に送配電事業者へ申請して意見を得ます（2026年12月23日に本文を読み取り。法的助言ではありません）。
+- [国家発展改革委員会の第136号文書](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)は、2025年6月1日以降に稼働する新規の風力・太陽光プロジェクトを市場価格の仕組みに移行させます。OFweekやメーカーのブログは、これが家庭用太陽光の系統売電の採算を弱め、自家消費を後押しすると述べています。
+- 2024〜2026年の約1,000／約10,000／100,000セット以上という数字は、OFweekが伝えた天合富家の見通しです。公式または独立した数字は見つかりませんでした。
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）は、国内需要が小規模な商業ユーザーに集中していると述べ、障壁として家庭用電気料金の安さ、高層住宅、管理組合の規則、認知度の低さを挙げています。
+- PromptQuorumが読んだもの・読めなかったもの
+- **PromptQuorumは、以下の情報源を2026年12月23日に読み取りました。T/GEA 001-2026の本文は読んでいません。全国団体標準プラットフォーム（ttbz.org.cn）がゲートウェイのタイムアウトエラーを返したため、発行元・日付・起草者は規格そのものではなく業界サイトOFweekの記事に基づきます。** [OFweek（2026年5月25日）](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)は、協会が2026年5月21日に規格を発行したと伝え、販売数をセット（套）単位で示しています。数字は天
+- **2026年5月21日、上海市閔行区グリーンエネルギー産業発展促進協会がT/GEA 001-2026（「阳台光伏质量与安全评价技术规范」、バルコニー太陽光の品質・安全評価の技術規範）を発行しました。OFweekは、バルコニー型太陽光発電システムを特に対象とする中国初の規格だと伝えています。** OFweekによれば、設計、生産、設置、検収について、技術要件と安全評価のルールを定めています（出典：[OFweek、2026年5月25日](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)。規格本文はPromptQuoru
+- OFweekは、主導組織として中国分散型太陽光・蓄電ブランド連盟、山東省太陽エネルギー産業協会、河南省産業発展研究協会の新エネルギー委員会を、主な起草企業としてHoymiles（昱能科技）とTrina Solarの国内向けブランド天合富家（「Trina Household」）を挙げています。また、NEAが予定している業界規格は後から出る見込みで、この団体規格はその先行版にあたると位置づけています。
+- 記事はこの文書を団体規格として説明しています。PromptQuorumが読んだ情報源には、T/GEA 001-2026を強制規格とするものはなく、出力上限や系統連系の要件が含まれているかどうかも、それらの情報源からは分かりません。
+- **国家エネルギー局の分散型太陽光発電の管理弁法（国能发新能规〔2025〕7号、2025年1月17日発行）には、バルコニー型・プラグイン型への言及がありません。** 家庭用システム全般を対象としています。自然人の家庭用システムは自分の住宅または庭を使い、380 V以下で公共系統に接続します（第4条）。事業者は全量売電、全量自家消費、余剰売電型の自家消費から選びます（第5条）。そして、建設を始める前に系統接続の申請を出し、送配電事業者の意見を得ます（第17条）。出典：[NEAの管理弁法、国務院公報](https://www.gov.cn/gongbao/2025/issue_11946/2025
+- NEAのバルコニー太陽光に関するエネルギー業界規格2件が準備中です。「阳台光伏发电系统技术要求」（技術要件）と「阳台光伏发电系统应用技术规范」（応用技術規範）です。[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)は、中国建築科学研究院が起草を主導し、GoodWe（[GoodWeのプロフィール](/ja/balcony-solar/goodwe-balcony-solar)）が主要な参加起草企業として2026年4月1日の第2回作業会議を主催したこと、公表は2026年内の予定で、製品認証は202
+- 中国の太陽光の強制国家規格は、モジュール単位のルールであり、バルコニー向けのルールではありません。[新華社（2026年5月26日）](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html)は、国家市場監督管理総局が承認した、モジュールの安全性と銘板表示に関する強制規格2件を伝えています。[TaiyangNews（2026年9月10日）](https://taiyangnews.info/markets/china-clarifies-new-mandatory-solar-pv-standard
+- **2025年2月9日に公表された国家発展改革委員会・国家エネルギー局の第136号文書（发改价格〔2025〕136号）は、新規の風力・太陽光プロジェクトが系統に送る電力は原則としてすべて電力市場に入り、そこで価格が決まると定めています。2025年6月1日以降に稼働するプロジェクトには、入札に基づく「機制電価」が適用されます。** 出典：[国家発展改革委員会の通知](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)、2026年12月23日に閲覧。再生可能エネルギーの価格制度を広く改める改革であり、バルコニー太陽
+- OFweekは、この改革が家庭用太陽光の「余剰を売って補助を得る」モデルを弱め、自家消費型システムを後押ししたと述べ、甘粛省の入札結果として1 kWhあたり0.1954元を挙げています。メーカーのブログ[CNCOB（2025年11月4日）](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking-off)も同じ主張です。どちらも非公式な書き手の解釈であり、通知そのものにはバルコニー太陽光への言及がありません。改革の約1年後に規格が出たことはこの時系列と矛盾しませんが、PromptQuorumは裏付けのある原因ではなく、相関と
+- **PromptQuorumが見つけた国内販売の見積もりは、Trina Solarの国内向けブランド天合富家のものだけです。中国のバルコニー太陽光は2024年に約1,000セット、2025年に約10,000セット、2026年は同社の言葉で「100,000セット以上になる可能性が高い」とされています。** [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)はこれをブランドの予想（「天合富家预计」）として伝え、単位をセット（套）としています。メーカーのブログ[CNCOB](https://cn-cob.c
+- 2026年の数字は集計ではなく見通しです。PromptQuorumは2026年の販売データを見つけられませんでした。[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)は、Trina Householdの担当者が、バルコニー太陽光市場はまだ初期段階で、設置や検収の明確な規格がないと述べたと伝えています。OFweekは、ドイツで登録されたシステムが100万台を超えたこと（2025年半ば）を、中国市場の行き先の目安として挙げています。この比較は筆者の見立てであ
+- 2024〜2026年の数字は、天合富家（Trinaの国内向けブランド）の見通し（OFweek、2026年5月25日報道）のみに基づきます。公式または独立した統計は見つからず、2026年の数字は見通しです。
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（人民日報オンラインの転載、2026年9月21日）は、中国のバルコニー太陽光は現状、一般家庭よりも小規模な商業・工業ユーザーが対象だと述べ、業界関係者の話として4つの制約を挙げています。家庭用電気料金が欧州の5分の1〜4分の1であること、バルコニーが閉じた高層住宅が多いこと、管理組合が外観の変更を厳しく管理すること、採算や設置ルールに対する消費者の理解が乏しいことです。** PromptQuorumは
+- メーカーのブログも同じ傾向を述べています。[Sunrover（2025年7月23日）](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173)は、同社が把握している設置済みの案件は主に店舗や小さな飲食店で、中国にはバルコニー太陽光向けの支援策や系統接続の仕様がなく、そのため許可なく系統へ逆流しないよう逆流防止装置が使われていると述べています。[OFweek](https://solar.ofweek.com/
+- 国内市場を期待する声ばかりではありません。モジュールメーカーのOoitechは2026年7月10日、中国のバルコニー太陽光にはそれほど強気ではないと書いています。送配電事業者が安定供給を維持しており、電気が比較的安いためです（[Ooitech](https://ja.ooitech.com/what-is-balcony-solar-a-plug-and-play-pv-system-explained.html)）。China City Dailyの記事は、中国新エネルギー電力投融資同盟の彭澎事務局長の見方として、蓄電付き太陽光が価格面で同等になる2028年ごろに新たな成長の窓が開くと伝えて
+- **このページは、中国をバルコニー太陽光の国内市場として扱います。バルコニー太陽光の機器を海外に販売する中国メーカーの話は別で、同じテーマ群の他のページで扱っています。** それらのページは、中国の太陽光輸出増値税還付の廃止（[回収期間のページ](/ja/balcony-solar/balcony-solar-payback-worth-it)）など輸出面のテーマを扱っており、中国の家庭がバルコニー太陽光を設置している状況を述べるものではありません。
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)は、家庭用太陽光・蓄電市場に参入する中国企業として、Bull（2026年9月初めにインバーターメーカーのAifu New Energyの買収を完了）、DJI（ベルリンの家電展示会でバルコニー太陽光蓄電システムを披露）、Anker Innovations（5月にバルコニー太陽光蓄電製品を発表）、BYD、Trinaの国内向けブランド（バルコニー向けシリーズ「省电王」）を挙げています。記事は、この動きの多くを欧
+- はい、団体規格があります。T/GEA 001-2026で、[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日）によれば、上海市閔行区グリーンエネルギー産業発展促進協会が2026年5月21日に発行しました。規格本文はPromptQuorumは読んでおらず、読み取った情報源のいずれも強制規格とは述べていません。
+- OFweekは、主導組織として中国分散型太陽光・蓄電ブランド連盟、山東省太陽エネルギー産業協会、河南省産業発展研究協会の新エネルギー委員会を、主な起草企業としてHoymilesとTrina Solarの国内向けブランド天合富家を挙げています。規格本文は読んでいません。
+- バルコニー型・プラグイン型の太陽光に触れる全国規則は、PromptQuorumは見つけられませんでした。国家エネルギー局の2025年1月17日付[分散型太陽光発電の管理弁法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)は、系統に接続する家庭用システムに、建設前に送配電事業者へ申請して意見を得ることを求めており（第17条）、バルコニーには触れていません。プラグイン型キットが地域でどう扱われるかは、読み取った情報源からは分かりません。地域の送配電事業者に問い合わせてください。法的助言ではありません
+- NEAのバルコニー太陽光に関するエネルギー業界規格2件が起草中です。[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)（2026年4月7日）は2026年内の公表予定、[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日）は完成予定を2027年と伝えています。公表された本文は、PromptQuorumは見つけられませんでした。
+- なぜ今、中国でバルコニー太陽光が話題になっているのですか？
+- OFweekやメーカーのブログは、2025年6月1日以降に稼働する新規の風力・太陽光プロジェクトを市場価格の仕組みに移した[国家発展改革委員会の第136号文書](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)と結びつけています。これは彼らの解釈であり、通知そのものにはバルコニー太陽光への言及がありません。
+- 中国のバルコニー太陽光の国内市場はどのくらいの規模ですか？
+- 公式の数字は見つかりませんでした。天合富家（Trinaの国内向けブランド）は、2024年に約1,000セット、2025年に約10,000セット、2026年に100,000セット以上と見込んでいます（OFweek報道）。メーカーのブログは、独立した出典なしにこの数字を繰り返しています。
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）は、需要は現状、小規模な商業ユーザーに集中しており、家庭では電気料金の安さ、バルコニーが閉じた高層住宅、管理組合の規則、認知度の低さが障壁になっていると述べています。
+- これは中国のバルコニー太陽光の輸出ビジネスと同じ話ですか？
+- いいえ。このページは国内での普及を扱っています。バルコニー太陽光を海外に販売する中国メーカーは別のテーマで、同じテーマ群の他のページで扱っています。
+- [2026年、バルコニー太陽光発電は本当に元が取れるのか?](/ja/balcony-solar/balcony-solar-payback-worth-it) — 中国の太陽光輸出増値税還付の廃止と機器価格を扱っています
+- [EcoFlow vs. Anker vs. Zendure：バルコニーソーラーのエコシステム比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — バルコニー向け蓄電池3エコシステムの比較
+- [バルコニーソーラーは合法か? 国別法的ステータスガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide) — 世界の法規制の動向
+- [バルコニーソーラー世界市場概観（2026年）](/ja/balcony-solar/balcony-solar-global-market-overview) — 地域別の市場の状況
+- 중국 베란다 태양광: 표준·정책·내수 시장(2027년)
+- 중국 베란다 태양광: 표준·정책·내수 시장(2027년)
+- 중국 제조사는 베란다 태양광 장비를 해외에 판매하고 있으며, 이 수출 이야기는 같은 주제 묶음의 다른 페이지에서 다룹니다. 이 페이지는 중국 내수 시장을 다룹니다. 2026년 5월에 발행된 단체 표준, 베란다를 언급하지 않는 전국 계통 연계 규정, 한 회사에서 나온 판매 전망입니다. 여기에 인용한 모든 출처는 PromptQuorum이 2026년 12월 23일에 읽었으며, 법률 자문이 아닙니다.
+- 중국 최초의 베란다 태양광 표준 T/GEA 001-2026은 2026년 5월 21일 발행(OFweek 보도)됐습니다. 전국 규정은 찾지 못했고 판매량은 한 회사의 전망입니다.
+- 제조 거점으로서의 중국과 구분해 중국 내 보급 상황을 살피려는 베란다 태양광 시장 관찰자와 구매 검토자
+- **PromptQuorum이 2026년 12월 23일에 읽은 출처에서 중국의 베란다 태양광 전국 규정은 찾지 못했습니다. 최초의 베란다 표준 T/GEA 001-2026은 업계 매체 OFweek에 따르면 2026년 5월 21일 발행된 단체 표준이며, 판매량은 한 회사의 전망일 뿐입니다.**
+- 중국에 베란다 태양광 표준이나 내수 시장이 있습니까?
+- 중국에는 최초의 베란다 태양광 단체 표준 T/GEA 001-2026이 있습니다. 업계 매체 [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)에 따르면 상하이시 한 구의 협회가 2026년 5월 21일 발행했습니다(2026년 12월 23일에 읽음, 표준 본문은 PromptQuorum이 읽지 않았습니다). 베란다형 또는 플러그인 태양광을 언급하는 전국 규정은 PromptQuorum이 찾지 못했습니다. 유일한 판매 수치(2024년 약 1,000세트, 2025년
+- T/GEA 001-2026은 상하이시 한 구의 협회가 2026년 5월 21일 발행한 베란다 태양광 단체 표준입니다([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 2026년 5월 25일 기준).
+- 전국 수준: 국가에너지국의 2025년 1월 [분산형 태양광 발전 관리 방법](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)에는 베란다형·플러그인 시스템 언급이 없습니다(2026년 12월 23일에 본문을 읽음, 법률 자문 아님).
+- 예정: 국가에너지국의 베란다 태양광 표준 2건. 목표 연도는 2026년([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) 또는 2027년([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html))으로 중국 매체마다 다릅니다.
+- 판매량: 약 1,000세트(2024년), 약 10,000세트(2025년), 100,000세트 이상(2026년)은 OFweek이 전한 Trina 국내 브랜드의 전망이며 공식 수치가 아닙니다.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)(2026년 9월 21일)가 꼽은 장벽: 가정용 전기요금이 유럽의 5분의 1~4분의 1, 고층 주택, 관리 주체의 엄격한 규정.
+- PromptQuorum이 읽은 것과 읽지 못한 것
+- 중국 최초의 베란다 태양광 표준 T/GEA 001-2026은 [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)(2026년 5월 25일)에 따르면 상하이시 민항구 녹색에너지산업발전촉진협회가 2026년 5월 21일 발행했습니다. 표준 본문은 PromptQuorum이 읽지 않았습니다.
+- OFweek은 주도 기관으로 중국 분산형 태양광·저장 브랜드 연맹, 산둥성 태양에너지산업협회, 허난성 산업발전연구협회 신에너지위원회를, 주요 기초 기업으로 Hoymiles(昱能科技)와 Trina Solar의 국내 브랜드 天合富家를 꼽았습니다.
+- 국가에너지국의 2025년 1월 [분산형 태양광 발전 관리 방법](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)에는 베란다형·플러그인 시스템 언급이 없습니다. 공공 계통에 연결하는 가정용 시스템은 건설 전에 전력망 회사에 신청하고 그 의견을 받습니다(2026년 12월 23일에 본문을 읽음, 법률 자문 아님).
+- [국가발전개혁위원회 136호 문건](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)은 2025년 6월 1일 이후 가동하는 신규 풍력·태양광 프로젝트를 시장가격 체계로 옮깁니다. OFweek과 제조사 블로그는 이로 인해 가정용 태양광의 계통 판매 수익성이 약해지고 자가소비가 유리해졌다고 주장합니다.
+- 2024~2026년의 약 1,000 / 약 10,000 / 100,000세트 이상이라는 수치는 OFweek이 전한 Trina 국내 브랜드의 전망입니다. 공식 또는 독립된 수치는 찾지 못했습니다.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)(2026년 9월 21일)는 내수가 소규모 상업 사용자에게 집중되어 있다고 전하며, 장벽으로 낮은 가정용 전기요금, 고층 주택, 관리 주체의 규정, 낮은 인지도를 꼽았습니다.
+- PromptQuorum이 읽은 것과 읽지 못한 것
+- **PromptQuorum은 아래 출처를 2026년 12월 23일에 읽었습니다. T/GEA 001-2026의 본문은 읽지 못했습니다. 전국 단체 표준 플랫폼(ttbz.org.cn)이 게이트웨이 시간 초과 오류를 반환했기 때문에, 발행 기관·날짜·기초 기관은 표준 자체가 아니라 업계 매체 OFweek 기사에 근거합니다.** [OFweek(2026년 5월 25일)](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)은 협회가 2026년 5월 21일 표준을 발행했다고 전하며,
+- **2026년 5월 21일 상하이시 민항구 녹색에너지산업발전촉진협회가 T/GEA 001-2026(\'阳台光伏质量与安全评价技术规范\', 베란다 태양광 품질·안전 평가 기술 규범)을 발행했습니다. OFweek은 이를 베란다형 태양광 발전 시스템을 구체적으로 겨냥한 중국 최초의 표준이라고 설명합니다.** OFweek에 따르면 설계, 생산, 설치, 검수에 대한 기술 요건과 안전 평가 규칙을 정합니다(출처: [OFweek, 2026년 5월 25일](https://solar.ofweek.com/2026-05/ART-260008-8120-306
+- OFweek은 주도 기관으로 중국 분산형 태양광·저장 브랜드 연맹, 산둥성 태양에너지산업협회, 허난성 산업발전연구협회 신에너지위원회를, 주요 기초 기업으로 Hoymiles(昱能科技)와 Trina Solar의 국내 브랜드 天合富家(\'Trina Household\')를 꼽았습니다. 또한 NEA가 예정한 업종 표준은 이후에 나올 것으로 보이며, 이 단체 표준을 그 선행 표준으로 소개합니다.
+- 기사는 이 문서를 단체 표준으로 설명합니다. PromptQuorum이 읽은 출처 중 T/GEA 001-2026을 강제 표준이라고 한 곳은 없으며, 출력 상한이나 계통 연계 요건이 들어 있는지도 그 출처들로는 알 수 없습니다.
+- **국가에너지국의 분산형 태양광 발전 관리 방법(国能发新能规〔2025〕7号, 2025년 1월 17일 발행)에는 베란다형·플러그인 시스템 언급이 없습니다.** 가정용 시스템 전반을 다룹니다. 자연인의 가정용 시스템은 자기 주택이나 마당을 사용하며 380 V 이하로 공공 계통에 연결합니다(제4조). 사업자는 전량 판매, 전량 자가소비, 잉여 판매형 자가소비 중에서 고릅니다(제5조). 그리고 건설을 시작하기 전에 계통 연계를 신청하고 전력망 회사의 의견을 받습니다(제17조). 출처: [NEA 관리 방법, 국무원 공보](https://ww
+- NEA의 베란다 태양광 에너지 업종 표준 2건이 준비 중입니다. \'阳台光伏发电系统技术要求\'(기술 요건)와 \'阳台光伏发电系统应用技术规范\'(응용 기술 규범)입니다. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)은 중국건축과학연구원이 기초를 주도하고, GoodWe([GoodWe 프로필](/ko/balcony-solar/goodwe-balcony-solar))가 주요 참여 기초 기업으로서 2026년 4월 1일 두 번째 작업 회의를 개최했으며,
+- 중국의 태양광 강제 국가 표준은 모듈 단위 규칙이며 베란다 규칙이 아닙니다. [신화통신(2026년 5월 26일)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html)은 국가시장감독관리총국이 승인한 모듈 안전과 명판 표시에 관한 강제 표준 2건을 전합니다. [TaiyangNews(2026년 9월 10일)](https://taiyangnews.info/markets/china-clarifies-new-mandatory-solar-pv-standard
+- **2025년 2월 9일 공표된 국가발전개혁위원회·국가에너지국의 136호 문건(发改价格〔2025〕136号)은 신규 풍력·태양광 프로젝트가 계통에 내보내는 전력이 원칙적으로 모두 전력 시장에 들어가 그곳에서 가격이 정해진다고 규정합니다. 2025년 6월 1일 이후 가동하는 프로젝트에는 입찰에 기반한 \'기제 전가(机制电价)\'가 적용됩니다.** 출처: [국가발전개혁위원회 통지](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html), 2026년 12월 23일에 읽음. 
+- OFweek은 이 개편이 가정용 태양광의 \'잉여를 팔고 보조를 받는\' 모델을 약화시키고 자가소비형 시스템을 유리하게 했다고 주장하며, 간쑤성 입찰 결과로 kWh당 0.1954위안을 제시합니다. 제조사 블로그 [CNCOB(2025년 11월 4일)](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking-off)도 같은 주장을 폅니다. 둘 다 비공식 저자의 해석이며 통지 자체에는 베란다 태양광 언급이 없습니다. 개편 약 1년 뒤에 표준이 나온 것은 이 시간 순서와 모순되지 않
+- **PromptQuorum이 찾은 내수 판매 추정치는 Trina Solar의 국내 브랜드 天合富家의 것뿐입니다. 중국의 베란다 태양광은 2024년 약 1,000세트, 2025년 약 10,000세트이며, 2026년은 이 브랜드의 표현으로 \'100,000세트 이상일 가능성이 더 높다\'고 합니다.** [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)은 이를 브랜드의 예상(\'天合富家预计\')으로 전하며 단위를 세트(套)로 밝힙니다. 제조사 블로그 [CNC
+- 2026년 수치는 집계가 아니라 전망입니다. PromptQuorum은 2026년 판매 데이터를 찾지 못했습니다. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)는 Trina Household 담당자가 베란다 태양광 시장은 아직 초기이며 설치·검수의 명확한 표준이 없다고 말했다고 전합니다. OFweek은 독일에 등록된 시스템이 100만 대를 넘었다는 점(2025년 중반)을 중국 시장이 향할 수 있는 방향의 참고
+- 2024~2026년 수치는 Trina 국내 브랜드의 전망(OFweek, 2026년 5월 25일 보도)에서만 나옵니다. 공식 또는 독립된 통계는 찾지 못했으며 2026년 수치는 전망입니다.
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)(인민일보 온라인 전재, 2026년 9월 21일)는 중국의 베란다 태양광이 현재 가정보다 소규모 상업·산업 사용자를 겨냥한다고 전하며, 업계 관계자의 말로 네 가지 제약을 꼽습니다. 가정용 전기요금이 유럽의 5분의 1~4분의 1이라는 점, 베란다가 막힌 고층 주택이 많다는 점, 관리 주체가 외관 변경을 엄격히 통제한다는 점, 수익성과 설치 규칙에 대한 소비자 
+- 제조사 블로그도 같은 양상을 설명합니다. [Sunrover(2025년 7월 23일)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173)는 자사가 아는 설치 사례가 주로 상점과 작은 식당이고, 중국에는 베란다 태양광에 대한 별도의 지원 정책이나 계통 연계 규격이 없으며, 그래서 허가 없이 계통으로 역류하지 않도록 역류 방지 장치를 쓴다고 적었습니다. [OFweek](h
+- 모두가 내수 시장을 기대하는 것은 아닙니다. 모듈 제조사 Ooitech은 2026년 7월 10일, 전력망 회사가 안정적인 공급을 유지하고 전기가 상대적으로 싸기 때문에 중국의 베란다 태양광에 그리 낙관적이지 않다고 썼습니다([Ooitech](https://ko.ooitech.com/what-is-balcony-solar-a-plug-and-play-pv-system-explained.html)). China City Daily 기사는 중국신에너지전력투융자연맹의 펑펑 사무총장이 저장 장치를 결합한 태양광이 가격 동등성에 이르는 202
+- **이 페이지는 중국을 베란다 태양광의 내수 시장으로 다룹니다. 베란다 태양광 장비를 해외에 파는 중국 제조사의 이야기는 별개이며 같은 주제 묶음의 다른 페이지에서 다룹니다.** 해당 페이지들은 중국 태양광 수출 부가세 환급 폐지([투자 회수 페이지](/ko/balcony-solar/balcony-solar-payback-worth-it)) 같은 수출 주제를 다루며, 중국 가정이 베란다 태양광을 설치하는 상황을 설명하지 않습니다.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)는 가정용 태양광·저장 시장에 진입하는 중국 기업으로 Bull(2026년 9월 초 인버터 제조사 Aifu New Energy 인수 완료), DJI(베를린 가전 전시회에서 베란다 태양광 저장 시스템 선보임), Anker Innovations(5월 베란다 태양광 저장 제품 출시), BYD, Trina 국내 브랜드(베란다용 시리즈 \'省电王\')를 듭니다. 기사는 이 
+- 한국어 보도([g-enews, 2026년 11월 2일](https://www.g-enews.com/article/Global-Biz/2026/11/2026110116192519100c8c1c064d_1))는 사우스차이나모닝포스트(SCMP)를 인용해, 저장성 업체 Era Solar가 2026년 7월부터 양산 중인 약 2 kg, 1.5 m²의 초경량 도심 아파트 베란다용 태양광 패널을 캔톤페어에서 전면에 내세웠고 해외 바이어의 주문이 이어지고 있다고 전합니다. 이 보도는 수출용 제품에 관한 것이며 중국 내수 판매 데이터를 담고 있지 않
+- 네, 단체 표준이 있습니다. T/GEA 001-2026이며 [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)(2026년 5월 25일)에 따르면 상하이시 민항구 녹색에너지산업발전촉진협회가 2026년 5월 21일 발행했습니다. 표준 본문은 PromptQuorum이 읽지 않았고, 읽은 출처 중 강제 표준이라고 한 곳은 없습니다.
+- 중국의 베란다 태양광 표준은 누가 기초했습니까?
+- OFweek은 주도 기관으로 중국 분산형 태양광·저장 브랜드 연맹, 산둥성 태양에너지산업협회, 허난성 산업발전연구협회 신에너지위원회를, 주요 기초 기업으로 Hoymiles와 Trina Solar의 국내 브랜드 天合富家를 꼽았습니다. 표준 본문은 읽지 않았습니다.
+- 베란다형·플러그인 태양광을 언급하는 전국 규정은 PromptQuorum이 찾지 못했습니다. 국가에너지국의 2025년 1월 17일자 [분산형 태양광 발전 관리 방법](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)은 계통에 연결하는 가정용 시스템이 건설 전에 전력망 회사에 신청하고 그 의견을 받도록 요구하며(제17조), 베란다는 언급하지 않습니다. 플러그인 키트가 현지에서 어떻게 취급되는지는 읽은 출처로는 알 수 없습니다. 현지 전력망 회사에 문의하십시
+- NEA의 베란다 태양광 에너지 업종 표준 2건이 기초 중입니다. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)(2026년 4월 7일)은 2026년 안에 공표될 예정이라고, [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)(2026년 5월 25일)은 완성 예정을 2027년이라고 전합니다. 공표된 본문은 PromptQuorum이 찾지 못했습니다.
+- 왜 지금 중국에서 베란다 태양광이 거론됩니까?
+- OFweek과 제조사 블로그는 2025년 6월 1일 이후 가동하는 신규 풍력·태양광 프로젝트를 시장가격 체계로 옮긴 [국가발전개혁위원회 136호 문건](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)과 연결합니다. 이는 그들의 해석이며 통지 자체에는 베란다 태양광 언급이 없습니다.
+- 중국의 베란다 태양광 내수 시장은 얼마나 큽니까?
+- 공식 수치는 찾지 못했습니다. Trina의 국내 브랜드는 2024년 약 1,000세트, 2025년 약 10,000세트, 2026년 100,000세트 이상을 전망합니다(OFweek 보도). 제조사 블로그는 독립된 출처 없이 이 수치를 되풀이합니다.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)(2026년 9월 21일)는 수요가 현재 소규모 상업 사용자에게 집중되어 있고, 가정은 낮은 전기요금, 베란다가 막힌 고층 주택, 관리 주체의 규정, 낮은 인지도에 막혀 있다고 전합니다.
+- 이것은 중국의 베란다 태양광 수출 사업과 같은 이야기입니까?
+- 아닙니다. 이 페이지는 내수 보급을 다룹니다. 베란다 태양광을 해외에 파는 중국 제조사는 별개의 주제이며 같은 주제 묶음의 다른 페이지에서 다룹니다.
+- [2026년 베란다 태양광, 정말 본전을 뽑을까?](/ko/balcony-solar/balcony-solar-payback-worth-it) — 중국 태양광 수출 부가세 환급 폐지와 장비 가격을 다룹니다
+- [EcoFlow vs. Anker vs. Zendure: 발코니 태양광 생태계 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 발코니용 배터리 생태계 3종 비교
+- [베란다 태양광 발전은 합법인가? 국가별 법적 지위 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide) — 전 세계 법규 동향
+- [발코니 태양광 글로벌 시장 개요(2026년)](/ko/balcony-solar/balcony-solar-global-market-overview) — 지역별 시장 현황
+- Energia solar de varanda na China: normas, política e mercado interno (2027)
+- Energia solar de varanda na China: normas e mercado (2027)
+- Fabricantes chineses vendem equipamentos de energia solar de varanda no exterior, e essa história de exportação é tratada em outras páginas deste grupo temático. Esta página trata do mercado interno da China: uma norma de associação publicada em maio de 2026, regras nacionais de conexão à rede que n
+- A primeira norma chinesa de solar de varanda, T/GEA 001-2026, saiu em 21 de maio de 2026 (segundo a OFweek). Sem regra nacional achada; vendas: projeção.
+- Observadores do mercado de energia solar de varanda e compradores que avaliam a adoção interna na China, distinta do papel da China como polo de fabricação
+- energia solar de varanda china mercado interno
+- energia solar de varanda China
+- norma solar de varanda China
+- mercado solar de varanda China
+- **Nas fontes que a PromptQuorum leu em 23 de dezembro de 2026, a China não tem norma nacional de solar de varanda. Sua primeira norma, T/GEA 001-2026, é de associação, de 21 de maio de 2026, segundo a OFweek; as vendas são projeção de uma empresa.**
+- A China tem normas ou um mercado interno de energia solar de varanda?
+- A China tem uma primeira norma de associação para energia solar de varanda, T/GEA 001-2026, emitida em 21 de maio de 2026 por uma associação de um distrito de Xangai, segundo o site especializado [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (lido em 23 de dezembro de 2026
+- T/GEA 001-2026, uma norma de associação sobre solar de varanda, emitida em 21 de maio de 2026 por uma associação de um distrito de Xangai (segundo a [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 25 de maio de 2026).
+- Nível nacional: as [medidas sobre fotovoltaica distribuída](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) da Administração Nacional de Energia de janeiro de 2025 não mencionam sistemas de varanda nem plug-in (texto lido em 23 de dezembro de 2026; não é aconselhamento juríd
+- Previsto: duas normas da Administração Nacional de Energia sobre solar de varanda; veículos chineses indicam 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) ou 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) como ano-alvo.
+- Vendas: cerca de 1.000 conjuntos (2024), 10.000 (2025) e 100.000 ou mais (2026) são uma projeção da marca doméstica da Trina, relatada pela OFweek, não um número oficial.
+- Obstáculos citados pelo [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de setembro de 2026): preços de eletricidade residencial de um quinto a um quarto dos europeus, prédios altos e regras rígidas das administradoras de condomínio.
+- O que a PromptQuorum leu e o que não conseguiu ler
+- A primeira norma chinesa de solar de varanda
+- Regras nacionais e normas previstas
+- O impulsionador político: Documento nº 136
+- Quem compra e o que freia a adoção
+- Polo de fabricação x mercado interno
+- A primeira norma chinesa de solar de varanda, T/GEA 001-2026, foi emitida em 21 de maio de 2026 pela Associação de Promoção do Desenvolvimento da Indústria de Energia Verde do Distrito de Minhang, em Xangai, segundo a [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 de ma
+- A OFweek cita a China Distributed Solar-Storage Brand Alliance, a Shandong Solar Energy Industry Association e o Comitê de Novas Energias da Associação de Pesquisa para o Desenvolvimento Industrial da Província de Henan como organizações principais, com a Hoymiles (昱能科技) e a marca doméstica da Trina
+- As [medidas sobre fotovoltaica distribuída](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) da Administração Nacional de Energia de janeiro de 2025 não mencionam sistemas de varanda nem plug-in; sistemas domésticos conectados à rede pública pedem a conexão à concessionária e
+- O [Documento nº 136 da NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) leva os novos projetos eólicos e solares colocados em operação a partir de 1º de junho de 2025 a uma precificação de mercado; a OFweek e blogs de fabricantes sustentam que isso enfraquece a rentabilidade
+- Os 1.000 / 10.000 / 100.000+ conjuntos de 2024 a 2026 são uma projeção da marca doméstica da Trina relatada pela OFweek; não foi encontrado nenhum número oficial ou independente.
+- O [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de setembro de 2026) diz que a demanda interna se concentra em pequenos usuários comerciais e lista como obstáculos os preços baixos da eletricidade residencial, prédios altos, regras das administr
+- O que a PromptQuorum leu e o que não conseguiu ler
+- **A PromptQuorum leu as fontes citadas abaixo em 23 de dezembro de 2026. Não leu o texto da T/GEA 001-2026: a plataforma nacional de normas de associação (ttbz.org.cn) devolveu um erro de tempo limite do gateway, de modo que emissor, data e redatores vêm do site especializado OFweek, não da norma em
+- A primeira norma chinesa de solar de varanda
+- **Em 21 de maio de 2026, a Associação de Promoção do Desenvolvimento da Indústria de Energia Verde do Distrito de Minhang, em Xangai, emitiu a T/GEA 001-2026 («阳台光伏质量与安全评价技术规范», a Especificação técnica de avaliação de qualidade e segurança da fotovoltaica de varanda), que a OFweek descreve como a pr
+- A OFweek cita a China Distributed Solar-Storage Brand Alliance, a Shandong Solar Energy Industry Association e o Comitê de Novas Energias da Associação de Pesquisa para o Desenvolvimento Industrial da Província de Henan como organizações principais, e a Hoymiles (昱能科技) e a marca doméstica da Trina S
+- O artigo descreve o documento como uma norma de associação. Nenhuma fonte lida pela PromptQuorum descreve a T/GEA 001-2026 como obrigatória, e essas fontes não mostram se ela contém limites de potência ou requisitos de conexão à rede.
+- Regras nacionais e normas previstas
+- **As medidas da Administração Nacional de Energia sobre fotovoltaica distribuída (国能发新能规〔2025〕7号, emitidas em 17 de janeiro de 2025) não mencionam sistemas de varanda nem plug-in.** Elas cobrem sistemas domésticos em geral: um sistema doméstico de pessoa física usa a própria residência ou quintal e 
+- Duas normas do setor de energia da NEA sobre solar de varanda estão em preparação: «阳台光伏发电系统技术要求» (requisitos técnicos) e «阳台光伏发电系统应用技术规范» (especificação de aplicação). A [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) relata que a China Academy of Building Research lide
+- As normas nacionais obrigatórias chinesas de fotovoltaica são regras de módulo, não regras de varanda. A [Xinhua (26 de maio de 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) relata duas normas obrigatórias sobre segurança de módulos e marcação da placa de ident
+- O impulsionador político: Documento nº 136
+- **O Documento nº 136 da NDRC e da NEA (发改价格〔2025〕136号), publicado em 9 de fevereiro de 2025, estabelece que a eletricidade injetada na rede por novos projetos eólicos e solares deve, em princípio, entrar toda no mercado de eletricidade e formar preço ali; para projetos colocados em operação a partir
+- A OFweek sustenta que a reforma minou o modelo de «vender o excedente em troca de subsídio» do solar doméstico e favoreceu sistemas de autoconsumo, e cita um resultado de leilão em Gansu de 0,1954 yuan por kWh; o blog de fabricante [CNCOB (4 de novembro de 2025)](https://cn-cob.com/blog-detail/balco
+- **A única estimativa de vendas internas que a PromptQuorum encontrou vem da marca doméstica da Trina Solar (天合富家): cerca de 1.000 conjuntos de solar de varanda na China em 2024, cerca de 10.000 em 2025 e, nas palavras dela, mais provavelmente mais de 100.000 em 2026.** A [OFweek](https://solar.ofwee
+- O número de 2026 é uma previsão, não uma contagem; a PromptQuorum não encontrou dados de vendas de 2026. O [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cita um representante da Trina Household que afirma que o mercado de solar de varanda ainda está
+- Os números de 2024 a 2026 vêm apenas da marca doméstica da Trina (relatados pela OFweek em 25 de maio de 2026); nenhuma estatística oficial ou independente foi encontrada, e o número de 2026 é uma projeção.
+- Quem compra e o que freia a adoção
+- **O [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html), uma republicação do People\'s Daily Online de 21 de setembro de 2026, diz que o solar de varanda na China hoje atende pequenos usuários comerciais e industriais, e não famílias, e cita pessoas do se
+- Blogs de fabricantes descrevem o mesmo padrão. A [Sunrover (23 de julho de 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) diz que os projetos instalados que ela conhece são principalmente lojas e pequenos restaurantes,
+- Nem todos esperam um mercado doméstico. A fabricante de módulos Ooitech escreveu em 10 de julho de 2026 que não está tão otimista com o solar de varanda na China porque as concessionárias mantêm fornecimento estável e a eletricidade é relativamente barata ([Ooitech](https://pt.ooitech.com/what-is-ba
+- Polo de fabricação x mercado interno
+- **Esta página trata a China como mercado interno de energia solar de varanda. Fabricantes chineses que vendem equipamentos de solar de varanda no exterior são outra história, tratada em outras páginas deste grupo temático.** Essas páginas abordam temas de exportação, como o fim do reembolso do IVA n
+- O [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cita empresas chinesas entrando no mercado de fotovoltaica doméstica e armazenamento: Bull (que concluiu no início de setembro de 2026 a aquisição da fabricante de inversores Aifu New Energy), DJI (um 
+- A China tem uma norma de energia solar de varanda?
+- Sim, uma norma de associação: T/GEA 001-2026, emitida em 21 de maio de 2026 pela Associação de Promoção do Desenvolvimento da Indústria de Energia Verde do Distrito de Minhang, em Xangai, segundo a [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 de maio de 2026). A Promp
+- Quem redigiu a norma chinesa de solar de varanda?
+- A OFweek cita a China Distributed Solar-Storage Brand Alliance, a Shandong Solar Energy Industry Association e o Comitê de Novas Energias da Associação de Pesquisa para o Desenvolvimento Industrial da Província de Henan como organizações principais, com a Hoymiles e a marca doméstica da Trina Solar 
+- A energia solar de varanda é legal na China?
+- A PromptQuorum não encontrou nenhuma regra nacional que mencione energia solar de varanda ou plug-in. As [medidas sobre fotovoltaica distribuída](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) da Administração Nacional de Energia de 17 de janeiro de 2025 exigem que sistemas
+- A China terá uma norma nacional de solar de varanda?
+- Duas normas do setor de energia da NEA sobre solar de varanda estão em redação. A [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7 de abril de 2026) relata publicação prevista dentro de 2026; a [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (2
+- Por que se fala agora de energia solar de varanda na China?
+- A OFweek e blogs de fabricantes ligam o tema ao [Documento nº 136 da NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html), que leva os novos projetos eólicos e solares colocados em operação a partir de 1º de junho de 2025 a uma precificação de mercado. É a interpretação deles; o
+- Qual é o tamanho do mercado interno de solar de varanda na China?
+- Nenhum número oficial foi encontrado. A marca doméstica da Trina projeta cerca de 1.000 conjuntos em 2024, 10.000 em 2025 e mais de 100.000 em 2026 (relatado pela OFweek); blogs de fabricantes repetem esses números sem fontes independentes.
+- Quem compra energia solar de varanda na China?
+- O [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de setembro de 2026) diz que a demanda hoje se concentra em pequenos usuários comerciais, e que as famílias são freadas por preços baixos de eletricidade, prédios altos com varandas fechadas, regra
+- Isso é o mesmo que o negócio de exportação de solar de varanda da China?
+- Não. Esta página trata da adoção interna; fabricantes chineses que vendem solar de varanda no exterior são outro tema, tratado em outras páginas deste grupo temático.
+- [A Energia Solar de Varanda Vale a Pena em 2026?](/pt/balcony-solar/balcony-solar-payback-worth-it) — trata do fim do reembolso do IVA na exportação de fotovoltaica da China e dos preços dos equipamentos
+- [EcoFlow vs. Anker vs. Zendure: comparativo do ecossistema de energia solar de varanda](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — comparativo de três ecossistemas de baterias para varanda
+- [A energia solar de varanda é legal? Guia de status por país](/pt/balcony-solar/is-balcony-solar-legal-country-guide) — acompanhamento jurídico global
+- [Panorama do mercado global de energia solar de varanda (2026)](/pt/balcony-solar/balcony-solar-global-market-overview) — situação do mercado região por região
+- 中国阳台光伏：团体标准、政策与国内市场（2027年）
+- 中国阳台光伏：团体标准、政策与国内市场（2027年）
+- 中国厂商向海外销售阳台光伏设备，这部分出口情况在本专题的其他页面中介绍。本页只谈中国国内市场：2026年5月发布的一项团体标准、没有提到阳台的国家层面并网规定，以及仅出自一家企业的销量预测。文中引用的每一个来源，PromptQuorum均于2026年12月23日阅读；本文不构成法律意见。
+- 中国首个阳台光伏团体标准T/GEA 001-2026于2026年5月21日发布（据OFweek报道）。未发现国家层面规定；销量数据仅为一家企业的预测。
+- 关注中国国内阳台光伏普及情况（而非中国的制造角色）的市场观察者与采购者
+- **据PromptQuorum于2026年12月23日阅读的来源，中国没有国家层面的阳台光伏规定。首个阳台光伏标准T/GEA 001-2026是2026年5月21日发布的团体标准（据行业网站OFweek），销量数据只是一家企业的预测。**
+- 中国有首个阳台光伏团体标准T/GEA 001-2026。据行业网站[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)报道，该标准由上海市一个区的协会于2026年5月21日发布（2026年12月23日阅读；PromptQuorum未读到标准全文）。PromptQuorum没有找到提及阳台光伏或插电式光伏的国家层面规定。仅有的销量数据（2024年约1,000套、2025年约10,000套、2026年10万套以上）是天合富家（天合光能旗下国内品牌）的预测，并非官方数据。
+- T/GEA 001-2026是上海市一个区的协会于2026年5月21日发布的阳台光伏团体标准（据[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)，2026年5月25日）。
+- 国家层面：国家能源局2025年1月的[分布式光伏发电开发建设管理办法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)没有提到阳台或插电式系统（2026年12月23日阅读全文；不构成法律意见）。
+- 预期：国家能源局的两项阳台光伏标准；中国媒体给出的目标年份是2026年（[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)）或2027年（[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)）。
+- 销量：约1,000套（2024年）、约10,000套（2025年）、10万套以上（2026年）是OFweek转述的天合富家预测，并非官方数字。
+- [中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）提到的障碍：居民电价只有欧洲的五分之一至四分之一、高层住宅多、物业管理规定严格。
+- 据[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日），中国首个阳台光伏标准T/GEA 001-2026由上海市闵行区绿色能源产业发展促进会于2026年5月21日发布。PromptQuorum未读到标准全文。
+- OFweek称，牵头单位为中国分布式光储品牌联盟、山东省太阳能行业协会和河南省产业发展研究会新能源专业委员会，主要起草企业包括昱能科技（Hoymiles）和天合光能旗下国内品牌天合富家。
+- 国家能源局2025年1月的[分布式光伏发电开发建设管理办法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)没有提到阳台或插电式系统；接入公共电网的户用系统需在建设前向电网企业申请并取得其意见（2026年12月23日阅读全文；不构成法律意见）。
+- [国家发展改革委136号文](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)将2025年6月1日起投产的新增风电、光伏项目纳入市场化电价机制；OFweek和厂商博客认为，这削弱了户用光伏上网售电的收益，并推动了自发自用。
+- 2024至2026年约1,000／约10,000／10万套以上的数字，是OFweek转述的天合富家预测；未找到官方或独立数据。
+- [中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）称，国内需求集中在小型工商业用户，并列出居民电价低、高层住宅、物业规定和认知度低等障碍。
+- **PromptQuorum于2026年12月23日阅读了下列来源。T/GEA 001-2026的全文没有读到：全国团体标准信息平台（ttbz.org.cn）返回了网关超时错误，因此发布机构、日期和起草单位来自行业网站OFweek的报道，而非标准本身。** [OFweek（2026年5月25日）](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)报道称协会于2026年5月21日发布该标准，并以“套”为单位给出销量，数字归属于天合富家的预测。文章标题称其为行业标准，正文称其为团体标准。[China.com（2026年4
+- **2026年5月21日，上海市闵行区绿色能源产业发展促进会发布T/GEA 001-2026（《阳台光伏质量与安全评价技术规范》），OFweek称这是中国首个专门针对阳台光伏系统的标准。** 据OFweek，该标准对设计、生产、安装和验收规定了技术要求和安全评价规则（来源：[OFweek，2026年5月25日](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)；PromptQuorum未读到标准全文）。
+- OFweek称，牵头单位为中国分布式光储品牌联盟、山东省太阳能行业协会和河南省产业发展研究会新能源专业委员会，主要起草企业包括昱能科技（Hoymiles）和天合光能旗下国内品牌天合富家（“Trina Household”）。OFweek还提到，NEA计划中的行业标准预计稍后发布，并将这项团体标准描述为其先行标准。
+- 文章将该文件描述为团体标准。PromptQuorum读到的来源中，没有一个称T/GEA 001-2026为强制性标准，这些来源也没有显示其中是否含有功率上限或并网要求。
+- **国家能源局《分布式光伏发电开发建设管理办法》（国能发新能规〔2025〕7号，2025年1月17日印发）没有提到阳台或插电式系统。** 该办法适用于一般户用系统：自然人户用系统使用自有住宅或庭院，以380伏及以下接入公共电网（第四条）；业主可选择全额上网、全部自发自用或自发自用余电上网（第五条）；项目须在开工建设前提交并网申请并取得电网企业的意见（第十七条）。来源：[NEA管理办法，国务院公报](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)，2026年12月23日阅读。办法未说明插电式套装是否
+- NEA的两项阳台光伏能源行业标准正在编制：《阳台光伏发电系统技术要求》和《阳台光伏发电系统应用技术规范》。[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)报道称，中国建筑科学研究院牵头起草，固德威（GoodWe，[固德威简介](/zh/balcony-solar/goodwe-balcony-solar)）是主要参编企业并承办了2026年4月1日的第二次工作会议，计划2026年内发布，产品认证预计在2026年5至6月；[OFweek](https://solar.ofweek.com/202
+- 中国的强制性国家光伏标准是组件层面的规则，而非阳台规则。[新华社（2026年5月26日）](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html)报道了经国家市场监督管理总局批准的两项强制性标准，涉及组件安全和铭牌标识；[TaiyangNews（2026年9月10日）](https://taiyangnews.info/markets/china-clarifies-new-mandatory-solar-pv-standards)依据工业和信息化部2026年9月7日的问答报道，能效类标准自20
+- **国家发展改革委、国家能源局2025年2月9日发布的136号文（发改价格〔2025〕136号）规定，新增风电、光伏项目上网电量原则上全部进入电力市场、通过市场形成价格；2025年6月1日起投产的项目适用基于竞价的“机制电价”。** 来源：[国家发展改革委通知](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)，2026年12月23日阅读。这是一项覆盖面很广的可再生能源电价改革，并不是针对阳台光伏的措施。
+- OFweek认为，这项改革削弱了户用光伏“卖余电、领补贴”的模式，推动了自发自用型系统，并引用甘肃一次竞价结果为每千瓦时0.1954元；厂商博客[CNCOB（2025年11月4日）](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking-off)持相同观点。两者都是非官方作者的解读，通知本身没有提到阳台光伏。标准在改革约一年后出现，与这一时间线相符，但PromptQuorum将其视为相关性，而非有据可查的因果。
+- **PromptQuorum找到的唯一国内销量估计出自天合光能旗下国内品牌天合富家：中国阳台光伏2024年约1,000套，2025年约10,000套，2026年按其说法“更可能超过10万套”。** [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)将其作为品牌预期（“天合富家预计”）转述，单位为套。厂商博客[CNCOB](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking-off)和[Ooitech](https://www.o
+- 2026年的数字是预测，不是统计；PromptQuorum没有找到2026年的销售数据。[中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)引述天合富家相关负责人的话，称阳台光伏市场仍处早期，安装和验收尚无明确标准。OFweek把德国登记的系统超过100万套（2025年年中）作为中国市场可能走向的参照；这一比较是作者的角度，不是本页的结论。
+- 2024至2026年的数字仅出自天合富家（天合光能旗下国内品牌）的预测（OFweek，2026年5月25日报道）；未找到官方或独立统计，2026年的数字是预测。
+- **[中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（转载自人民网，2026年9月21日）称，中国的阳台光伏目前主要面向小型工商业用户而非家庭，并引述业内人士列出四项制约：居民电价只有欧洲的五分之一至四分之一；阳台封闭的高层住宅占比高；物业对外立面改动管控严格；消费者对收益和安装规则了解不足。** PromptQuorum于2026年12月23日阅读了该文。
+- 厂商博客描述了相同的情形。[Sunrover（2025年7月23日）](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173)称，其了解的已安装项目主要是商铺和小餐馆，中国尚未出台针对阳台光伏的专门扶持政策或并网规范，因此系统使用防逆流装置，避免未经许可向电网送电。[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)补
+- 并非所有人都看好国内市场。组件厂商Ooitech在2026年7月10日写道，其对中国阳台光伏并不十分乐观，因为电网企业供电稳定、电价相对较低（[Ooitech](https://www.ooitech.com/what-is-balcony-solar-a-plug-and-play-pv-system-explained.html)）。中国城市报的文章引述中国新能源电力投融资联盟秘书长彭澎的看法，预计在光储实现平价的2028年前后出现新的增长窗口。
+- **本页把中国当作阳台光伏的国内市场来讲。向海外销售阳台光伏设备的中国厂商是另一回事，本专题的其他页面另行介绍。** 那些页面谈的是出口相关话题，例如中国光伏出口增值税退税取消（[回本周期页面](/zh/balcony-solar/balcony-solar-payback-worth-it)），并不描述中国家庭安装阳台光伏的情况。
+- [中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)列出了进入户用光储市场的中国企业：公牛集团（2026年9月初完成对逆变器厂商爱孚新能源的收购）、大疆（在柏林消费电子展上展示阳台光储系统）、安克创新（5月推出阳台光储产品）、比亚迪，以及天合富家（阳台系列“省电王”）。文章把这些动作的很大一部分与欧洲需求联系起来；PromptQuorum没有找到这些产品在中国的销售数据。
+- 有，是团体标准：T/GEA 001-2026，据[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日），由上海市闵行区绿色能源产业发展促进会于2026年5月21日发布。PromptQuorum未读到标准全文，读到的来源也都没有称其为强制性标准。
+- OFweek称，牵头单位为中国分布式光储品牌联盟、山东省太阳能行业协会和河南省产业发展研究会新能源专业委员会，主要起草企业包括昱能科技（Hoymiles）和天合光能旗下国内品牌天合富家。标准全文未读到。
+- PromptQuorum没有找到提及阳台光伏或插电式光伏的国家层面规定。国家能源局2025年1月17日的[分布式光伏发电开发建设管理办法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)要求接入电网的户用系统在建设前向电网企业申请并取得其意见（第十七条），并未提到阳台。读到的来源没有说明插电式套装在当地如何对待；请向当地电网企业咨询。本文不构成法律意见。
+- NEA的两项阳台光伏能源行业标准正在起草。[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)（2026年4月7日）报道计划2026年内发布；[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日）给出预计2027年完成。PromptQuorum没有找到已发布的文本。
+- OFweek和厂商博客将其与[国家发展改革委136号文](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)联系起来，该文将2025年6月1日起投产的新增风电、光伏项目纳入市场化电价机制。这是它们的解读；通知本身没有提到阳台光伏。
+- 没有找到官方数字。天合富家（天合光能旗下国内品牌）预测2024年约1,000套、2025年约10,000套、2026年10万套以上（OFweek转述）；厂商博客在没有独立来源的情况下重复了这些数字。
+- [中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）称，目前需求集中在小型工商业用户，家庭则受限于电价低、阳台封闭的高层住宅、物业规定和认知度低。
+- 不是。本页谈的是国内普及；向海外销售阳台光伏的中国厂商是另一个话题，本专题的其他页面另行介绍。
+- [2026年阳台光伏真的划算吗?](/zh/balcony-solar/balcony-solar-payback-worth-it) — 介绍中国光伏出口增值税退税取消与设备价格
+- [EcoFlow vs. Anker vs. Zendure：阳台光伏储能生态系统对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 三个阳台储能生态系统的对比
+- [阳台光伏合法吗?各国法律状态指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide) — 全球法规追踪
+- [阳台光伏全球市场概览（2026年）](/zh/balcony-solar/balcony-solar-global-market-overview) — 按地区划分的市场现状
+
+## 2026-12-23 (vs origin/main)
+- Balcony Solar in China: Standards, Policy and Domestic Market (2027)
+- Balcony Solar in China: Standards, Policy, Market (2027)
+- Chinese manufacturers sell balcony solar hardware abroad, and that export story is covered elsewhere in this cluster. This page covers China\'s own domestic market: a group standard issued in May 2026, national grid-connection rules that do not mention balconies, and sales estimates that come from o
+- China\'s first balcony-solar standard, T/GEA 001-2026, was issued on 21 May 2026 (per OFweek). No national rule found; sales numbers are a projection.
+- **In the sources PromptQuorum read on 23 December 2026, China has no national balcony-solar rule. Its first balcony standard, T/GEA 001-2026, is a group standard issued on 21 May 2026, according to trade site OFweek; the sales figures are one company\'s projection.**
+- Does China have rules or a domestic market for balcony solar?
+- China has a first balcony-solar group standard, T/GEA 001-2026, issued on 21 May 2026 by a Shanghai district association, according to the trade site [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (read on 23 December 2026; the standard text was not read). PromptQuorum foun
+- T/GEA 001-2026, a balcony-PV group standard, issued 21 May 2026 by a Shanghai district association (per [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 25 May 2026).
+- National level: the National Energy Administration\'s January 2025 [distributed PV measures](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) do not mention balcony or plug-in systems (text read 23 December 2026; not legal advice).
+- Planned: two National Energy Administration standards on balcony PV; Chinese reports give 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) or 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) as the target year.
+- Sales: about 1,000 sets (2024), 10,000 (2025) and 100,000 or more (2026) is a projection by Trina\'s household brand reported by OFweek, not an official figure.
+- Barriers named by [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 September 2026): residential power prices of one-fifth to one-quarter of Europe\'s, high-rise housing and strict property-management rules.
+- What PromptQuorum Read and Could Not Read
+- National Rules and Planned Standards
+- Who Buys and What Holds Adoption Back
+- China\'s first balcony-solar standard, T/GEA 001-2026, was issued on 21 May 2026 by the Shanghai Minhang District Green Energy Industry Development Promotion Association, according to [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 May 2026). PromptQuorum did not read th
+- OFweek names the China Distributed Solar-Storage Brand Alliance, the Shandong Solar Energy Industry Association and the New Energy Committee of the Henan Province Industry Development Research Association as lead organisations, with Hoymiles (昱能科技) and Trina Solar\'s household brand (天合富家) as core d
+- The National Energy Administration\'s January 2025 [distributed PV measures](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) do not mention balcony or plug-in systems; household systems that connect to the public grid apply to the grid company and obtain its opinion before c
+- [NDRC Document No. 136](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) moves new wind and solar projects put into operation from 1 June 2025 to market-based pricing; OFweek and vendor blogs argue this weakens grid-export subsidy economics for household solar and favours self-con
+- The 1,000 / 10,000 / 100,000+ sets for 2024 to 2026 are a projection by Trina\'s household brand reported by OFweek; no official or independent figure was found.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 September 2026) says domestic demand centres on small commercial users and lists low residential power prices, high-rise housing, property rules and low awareness as obstacles.
+- What PromptQuorum Read and Could Not Read
+- **PromptQuorum read the sources below on 23 December 2026. It did not read the text of T/GEA 001-2026: the national group-standard platform (ttbz.org.cn) returned a gateway timeout, so the issuer, date and drafters come from the trade site OFweek, not from the standard itself.** [OFweek (25 May 2026
+- **On 21 May 2026 the Shanghai Minhang District Green Energy Industry Development Promotion Association issued T/GEA 001-2026 ("阳台光伏质量与安全评价技术规范", the Balcony PV Quality and Safety Evaluation Technical Specification), which OFweek describes as the first standard in China aimed specifically at balcony 
+- OFweek names the China Distributed Solar-Storage Brand Alliance, the Shandong Solar Energy Industry Association and the New Energy Committee of the Henan Province Industry Development Research Association as the lead organisations, and Hoymiles (昱能科技) and Trina Solar\'s household brand (天合富家, "Trina
+- The article describes the document as a group standard. No source PromptQuorum read describes T/GEA 001-2026 as mandatory, and these sources do not show whether it contains power limits or grid-connection requirements.
+- National Rules and Planned Standards
+- **The National Energy Administration\'s measures for distributed PV (国能发新能规〔2025〕7号, issued 17 January 2025) do not mention balcony or plug-in systems.** They cover household systems in general: an individual household system uses the owner\'s own home or courtyard and connects to the public grid at
+- Two NEA energy-industry standards on balcony PV are in preparation: "阳台光伏发电系统技术要求" (technical requirements) and "阳台光伏发电系统应用技术规范" (application specification). [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) reports that the China Academy of Building Research leads the dra
+- China\'s mandatory national PV standards are module-level rules, not balcony rules. [Xinhua (26 May 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) reports two mandatory standards on PV module safety and nameplate marking, approved by the State Administration for
+- **NDRC and NEA Document No. 136 (发改价格〔2025〕136号), published on 9 February 2025, says that grid-fed electricity from new wind and solar projects should in principle all enter the electricity market and be priced there; for projects put into operation from 1 June 2025, a bidding-based "mechanism price
+- OFweek argues that the reform undercut the "sell surplus power for a subsidy" model of household solar and favoured self-consumption systems, citing a Gansu bidding result of 0.1954 yuan per kWh; the vendor blog [CNCOB (4 November 2025)](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking
+- **The only domestic sales estimate PromptQuorum found comes from Trina Solar\'s household brand (天合富家): about 1,000 sets of balcony PV in China in 2024, about 10,000 in 2025 and, in its words, more likely above 100,000 in 2026.** [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.htm
+- The 2026 figure is a forecast, not a count; PromptQuorum found no 2026 sales data. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) quotes a Trina Household representative saying the balcony PV market is still at an early stage without clear installati
+- The figures for 2024 to 2026 come from Trina\'s household brand alone (reported by OFweek on 25 May 2026); no official or independent statistic was found, and the 2026 figure is a projection.
+- Who Buys and What Holds Adoption Back
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html), a People\'s Daily Online reprint of 21 September 2026, says domestic balcony PV currently targets small commercial and industrial users rather than households, and quotes industry insiders on four con
+- Vendor blogs describe the same pattern. [Sunrover (23 July 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) says the installed projects it knows are mainly shops and small restaurants, that China had issued no special su
+- Not everyone expects a household market. The module vendor Ooitech wrote on 10 July 2026 that it is "not that bullish" on balcony solar in China because the grid companies keep supply stable and power is relatively cheap ([Ooitech](https://www.ooitech.com/what-is-balcony-solar-a-plug-and-play-pv-sys
+- **This page covers China as a domestic market for balcony solar. Chinese manufacturers selling balcony solar hardware abroad are a separate story, covered in other pages of this cluster.** Those pages deal with export-side topics such as the removal of China\'s PV export VAT rebate ([payback page](/
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) names Chinese companies entering the home PV-and-storage market: Bull (which completed its acquisition of the inverter maker Aifu New Energy in early September 2026), DJI (a balcony PV-and-storage system
+- Yes, a group standard: T/GEA 001-2026, issued on 21 May 2026 by the Shanghai Minhang District Green Energy Industry Development Promotion Association, according to [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 May 2026). PromptQuorum did not read the standard text, and
+- OFweek names the China Distributed Solar-Storage Brand Alliance, the Shandong Solar Energy Industry Association and the New Energy Committee of the Henan Province Industry Development Research Association as lead organisations, with Hoymiles and Trina Solar\'s household brand (天合富家) as core drafting
+- Is balcony solar legal in China?
+- PromptQuorum found no national rule that names balcony or plug-in solar. The National Energy Administration\'s [distributed PV measures](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) of 17 January 2025 require grid-connected household systems to apply to the grid company a
+- Will China get a national balcony solar standard?
+- Two NEA energy-industry standards on balcony PV are being drafted. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7 April 2026) reports publication targeted within 2026; [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 May 2026) gives 2027 a
+- Why is balcony solar discussed in China now?
+- OFweek and vendor blogs link it to [NDRC Document No. 136](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html), which moves new wind and solar projects put into operation from 1 June 2025 to market-based pricing. That is their interpretation; the notice itself does not mention balcon
+- No official figure was found. Trina\'s household brand projects about 1,000 sets in 2024, 10,000 in 2025 and more than 100,000 in 2026 (reported by OFweek); vendor blogs repeat these numbers without independent sources.
+- Who buys balcony solar in China?
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 September 2026) says demand currently centres on small commercial users, with households held back by low power prices, high-rise housing with enclosed balconies, property-management rules and limite
+- No. This page covers domestic adoption; Chinese manufacturers selling balcony solar abroad are a separate topic covered elsewhere in this cluster.
+- [Is Balcony Solar Worth It in 2026?](/balcony-solar/balcony-solar-payback-worth-it) — covers China\'s PV export VAT rebate removal and hardware prices
+- [EcoFlow vs. Anker vs. Zendure: Balcony Solar Ecosystem Compared](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — brand comparison of three balcony battery ecosystems
+- [Is Balcony Solar Legal? Country-by-Country Status Guide](/balcony-solar/is-balcony-solar-legal-country-guide) — global legal tracker
+- [Balcony Solar Global Market Overview (2026)](/balcony-solar/balcony-solar-global-market-overview) — market status region by region
+- Balkonkraftwerke in China: Normen, Politik und Heimatmarkt (2027)
+- Balkonkraftwerke in China: Standard, Politik, Markt (2027)
+- Chinesische Hersteller verkaufen Balkonkraftwerk-Hardware ins Ausland; diese Exportgeschichte behandeln andere Seiten dieses Themenclusters. Diese Seite betrachtet Chinas eigenen Heimatmarkt: eine im Mai 2026 veröffentlichte Verbandsnorm, nationale Netzanschlussregeln, die Balkone nicht erwähnen, un
+- Chinas erste Balkonkraftwerk-Norm T/GEA 001-2026 erschien am 21. Mai 2026 (laut OFweek). Keine nationale Regel gefunden; Verkaufszahlen sind Prognose.
+- Balkonkraftwerk China Regelung
+- Balkonkraftwerk China Markt
+- **In den am 23. Dezember 2026 von PromptQuorum gelesenen Quellen gibt es in China keine nationale Regel für Balkonkraftwerke. Die erste Balkonnorm T/GEA 001-2026 ist laut Fachseite OFweek eine Verbandsnorm vom 21. Mai 2026; die Verkaufszahlen sind die Projektion eines einzelnen Unternehmens.**
+- Gibt es in China Regeln oder einen Heimatmarkt für Balkonkraftwerke?
+- China hat eine erste Verbandsnorm für Balkonkraftwerke, T/GEA 001-2026, die laut der Fachseite [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) am 21. Mai 2026 von einem Shanghaier Bezirksverband herausgegeben wurde (gelesen am 23. Dezember 2026; den Normtext hat PromptQuorum
+- T/GEA 001-2026, eine Verbandsnorm für Balkon-PV, am 21. Mai 2026 von einem Shanghaier Bezirksverband herausgegeben (laut [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 25. Mai 2026).
+- Nationale Ebene: Die [Maßnahmen zur verteilten PV](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) der Nationalen Energiebehörde vom Januar 2025 erwähnen keine Balkon- oder Stecker-Systeme (Text gelesen am 23. Dezember 2026; keine Rechtsberatung).
+- Geplant: zwei Normen der Nationalen Energiebehörde zu Balkon-PV; chinesische Berichte nennen 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) oder 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) als Zieljahr.
+- Absatz: rund 1.000 Sets (2024), 10.000 (2025) und 100.000 oder mehr (2026) sind eine von OFweek berichtete Projektion der Haushaltsmarke von Trina, keine amtliche Zahl.
+- Hemmnisse laut [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21. September 2026): Haushaltsstrompreise bei einem Fünftel bis einem Viertel des europäischen Niveaus, Hochhäuser und strenge Vorgaben der Hausverwaltungen.
+- Was PromptQuorum gelesen hat und was nicht
+- Chinas erste Balkonkraftwerk-Norm
+- Nationale Regeln und geplante Normen
+- Wer kauft und was die Verbreitung bremst
+- Fertigungsstandort vs. Heimatmarkt
+- Chinas erste Balkonkraftwerk-Norm, T/GEA 001-2026, wurde laut [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25. Mai 2026) am 21. Mai 2026 vom Förderverband für die Entwicklung der Grünen-Energie-Industrie des Shanghaier Bezirks Minhang herausgegeben. PromptQuorum hat den 
+- OFweek nennt die China Distributed Solar-Storage Brand Alliance, die Shandong Solar Energy Industry Association und den Ausschuss für neue Energien der Industrieentwicklungs-Forschungsvereinigung der Provinz Henan als federführende Organisationen, mit Hoymiles (昱能科技) und der Haushaltsmarke von Trina
+- Die [Maßnahmen zur verteilten PV](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) der Nationalen Energiebehörde vom Januar 2025 erwähnen keine Balkon- oder Stecker-Systeme; Haushaltsanlagen mit Anschluss an das öffentliche Netz stellen einen Antrag beim Netzbetreiber und hol
+- [NDRC-Dokument Nr. 136](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) stellt neue Wind- und Solarprojekte, die ab dem 1. Juni 2025 in Betrieb gehen, auf marktbasierte Preisbildung um; OFweek und Herstellerblogs argumentieren, das schwäche die Wirtschaftlichkeit der Netzeinspeis
+- Die 1.000 / 10.000 / 100.000+ Sets für 2024 bis 2026 sind eine von OFweek berichtete Projektion der Haushaltsmarke von Trina; eine amtliche oder unabhängige Zahl wurde nicht gefunden.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21. September 2026) schreibt, die heimische Nachfrage konzentriere sich auf kleine Gewerbekunden, und nennt niedrige Haushaltsstrompreise, Hochhäuser, Vorgaben der Hausverwaltungen und geringes Wissen a
+- Was PromptQuorum gelesen hat und was nicht
+- **PromptQuorum hat die unten genannten Quellen am 23. Dezember 2026 gelesen. Den Text von T/GEA 001-2026 hat PromptQuorum nicht gelesen: Die nationale Plattform für Verbandsnormen (ttbz.org.cn) lieferte einen Gateway-Timeout, sodass Herausgeber, Datum und Entwurfsverfasser von der Fachseite OFweek s
+- Chinas erste Balkonkraftwerk-Norm
+- **Am 21. Mai 2026 gab der Förderverband für die Entwicklung der Grünen-Energie-Industrie des Shanghaier Bezirks Minhang T/GEA 001-2026 heraus („阳台光伏质量与安全评价技术规范“, die Technische Spezifikation zur Qualitäts- und Sicherheitsbewertung von Balkon-PV), die OFweek als erste Norm in China beschreibt, die ge
+- OFweek nennt die China Distributed Solar-Storage Brand Alliance, die Shandong Solar Energy Industry Association und den Ausschuss für neue Energien der Industrieentwicklungs-Forschungsvereinigung der Provinz Henan als federführende Organisationen sowie Hoymiles (昱能科技) und die Haushaltsmarke von Trin
+- Der Artikel beschreibt das Dokument als Verbandsnorm. Keine von PromptQuorum gelesene Quelle beschreibt T/GEA 001-2026 als verbindlich, und diese Quellen zeigen nicht, ob sie Leistungsgrenzen oder Netzanschlussanforderungen enthält.
+- Nationale Regeln und geplante Normen
+- **Die Maßnahmen der Nationalen Energiebehörde zur verteilten PV (国能发新能规〔2025〕7号, herausgegeben am 17. Januar 2025) erwähnen keine Balkon- oder Stecker-Systeme.** Sie gelten für Haushaltsanlagen allgemein: Eine Haushaltsanlage einer Privatperson nutzt das eigene Wohnhaus oder den eigenen Hof und ist 
+- Zwei Energiebranchen-Normen der NEA zu Balkon-PV sind in Arbeit: „阳台光伏发电系统技术要求“ (technische Anforderungen) und „阳台光伏发电系统应用技术规范“ (Anwendungsspezifikation). [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) berichtet, die China Academy of Building Research leite die Ausarbei
+- Chinas verbindliche nationale PV-Normen sind Vorgaben auf Modulebene, keine Balkonregeln. [Xinhua (26. Mai 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) berichtet über zwei verbindliche Normen zu Modulsicherheit und Typenschild-Kennzeichnung, genehmigt von der 
+- **Das Dokument Nr. 136 von NDRC und NEA (发改价格〔2025〕136号), veröffentlicht am 9. Februar 2025, besagt, dass der ins Netz eingespeiste Strom neuer Wind- und Solarprojekte grundsätzlich vollständig in den Strommarkt gelangen und dort bepreist werden soll; für Projekte, die ab dem 1. Juni 2025 in Betrieb
+- OFweek argumentiert, die Reform habe das Modell „Überschussstrom gegen Förderung verkaufen“ bei Haushaltssolar untergraben und Eigenverbrauchssysteme begünstigt, und verweist auf ein Gebotsergebnis in Gansu von 0,1954 Yuan pro kWh; der Herstellerblog [CNCOB (4. November 2025)](https://cn-cob.com/blo
+- **Die einzige heimische Absatzschätzung, die PromptQuorum fand, stammt von der Haushaltsmarke von Trina Solar (天合富家): rund 1.000 Sets Balkon-PV in China 2024, rund 10.000 2025 und, in ihren Worten, eher über 100.000 im Jahr 2026.** [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.h
+- Die Zahl für 2026 ist eine Prognose, keine Zählung; PromptQuorum fand keine Absatzdaten für 2026. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) zitiert eine Vertreterin oder einen Vertreter von Trina Household mit der Aussage, der Markt für Balkon-P
+- Die Zahlen für 2024 bis 2026 stammen allein von der Haushaltsmarke von Trina (von OFweek am 25. Mai 2026 berichtet); eine amtliche oder unabhängige Statistik wurde nicht gefunden, und die Zahl für 2026 ist eine Projektion.
+- Wer kauft und was die Verbreitung bremst
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html), ein Nachdruck von People\'s Daily Online vom 21. September 2026, schreibt, Balkon-PV in China richte sich derzeit an kleine Gewerbe- und Industrienutzer statt an Haushalte, und zitiert Branchenkenner 
+- Herstellerblogs beschreiben dasselbe Muster. [Sunrover (23. Juli 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) schreibt, die ihm bekannten installierten Projekte seien überwiegend Läden und kleine Restaurants, China h
+- Nicht jeder erwartet einen Haushaltsmarkt. Der Modulhersteller Ooitech schrieb am 10. Juli 2026, er sei für Balkonkraftwerke in China „nicht so optimistisch“, weil die Netzbetreiber die Versorgung stabil hielten und Strom relativ günstig sei ([Ooitech](https://de.ooitech.com/what-is-balcony-solar-a-
+- Fertigungsstandort vs. Heimatmarkt
+- **Diese Seite behandelt China als Heimatmarkt für Balkonkraftwerke. Chinesische Hersteller, die Balkonkraftwerk-Hardware ins Ausland verkaufen, sind eine eigene Geschichte, die andere Seiten dieses Themenclusters behandeln.** Diese Seiten befassen sich mit Exportthemen wie dem Wegfall der chinesisch
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) nennt chinesische Unternehmen, die in den Markt für Heim-PV und Speicher einsteigen: Bull (das die Übernahme des Wechselrichterherstellers Aifu New Energy Anfang September 2026 abschloss), DJI (ein Balko
+- Gibt es in China eine Norm für Balkonkraftwerke?
+- Ja, eine Verbandsnorm: T/GEA 001-2026, laut [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25. Mai 2026) am 21. Mai 2026 vom Förderverband für die Entwicklung der Grünen-Energie-Industrie des Shanghaier Bezirks Minhang herausgegeben. PromptQuorum hat den Normtext nicht gel
+- Wer hat Chinas Balkonkraftwerk-Norm erarbeitet?
+- OFweek nennt die China Distributed Solar-Storage Brand Alliance, die Shandong Solar Energy Industry Association und den Ausschuss für neue Energien der Industrieentwicklungs-Forschungsvereinigung der Provinz Henan als federführende Organisationen, mit Hoymiles und der Haushaltsmarke von Trina Solar 
+- Sind Balkonkraftwerke in China legal?
+- PromptQuorum fand keine nationale Regel, die Balkon- oder Steckersolargeräte nennt. Die [Maßnahmen zur verteilten PV](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) der Nationalen Energiebehörde vom 17. Januar 2025 verlangen von netzgekoppelten Haushaltsanlagen einen Antrag
+- Wird China eine nationale Balkonkraftwerk-Norm bekommen?
+- Zwei Energiebranchen-Normen der NEA zu Balkon-PV werden erarbeitet. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7. April 2026) berichtet, die Veröffentlichung werde noch 2026 angestrebt; [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25. M
+- Warum wird in China jetzt über Balkonkraftwerke gesprochen?
+- OFweek und Herstellerblogs bringen es mit dem [NDRC-Dokument Nr. 136](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) in Verbindung, das neue Wind- und Solarprojekte, die ab dem 1. Juni 2025 in Betrieb gehen, auf marktbasierte Preisbildung umstellt. Das ist deren Deutung; die Mit
+- Eine amtliche Zahl wurde nicht gefunden. Die Haushaltsmarke von Trina projiziert rund 1.000 Sets 2024, 10.000 2025 und mehr als 100.000 2026 (von OFweek berichtet); Herstellerblogs wiederholen diese Zahlen ohne unabhängige Quellen.
+- Wer kauft Balkonkraftwerke in China?
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21. September 2026) schreibt, die Nachfrage konzentriere sich derzeit auf kleine Gewerbekunden; Haushalte würden durch niedrige Strompreise, Hochhäuser mit geschlossenen Balkonen, Vorgaben der Hausverwa
+- Ist das dasselbe wie Chinas Exportgeschäft mit Balkonkraftwerken?
+- Nein. Diese Seite behandelt die Verbreitung im Inland; chinesische Hersteller, die Balkonkraftwerke ins Ausland verkaufen, sind ein eigenes Thema, das andere Seiten dieses Themenclusters behandeln.
+- [Lohnt sich ein Balkonkraftwerk 2026 wirklich?](/de/balcony-solar/balcony-solar-payback-worth-it) — behandelt den Wegfall der chinesischen PV-Exportrückerstattung und Hardwarepreise
+- [EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Speicher im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — Markenvergleich dreier Balkonspeicher-Ökosysteme
+- [Ist Balkonkraftwerk legal? Rechtsstatus-Leitfaden nach Ländern](/de/balcony-solar/is-balcony-solar-legal-country-guide) — globale Rechtsübersicht
+- [Balkonsolar-Weltmarktüberblick (2026)](/de/balcony-solar/balcony-solar-global-market-overview) — Marktstatus Region für Region
+- Energía solar de balcón en China: normas, política y mercado interno (2027)
+- Energía solar de balcón en China: normas y mercado (2027)
+- Los fabricantes chinos venden hardware de energía solar de balcón en el extranjero, y esa historia de exportación se trata en otras páginas de este grupo temático. Esta página trata el mercado interno de China: una norma de asociación publicada en mayo de 2026, reglas nacionales de conexión a la red
+- La primera norma china de solar de balcón, T/GEA 001-2026, salió el 21 de mayo de 2026 (según OFweek). Sin regla nacional hallada; ventas: proyección.
+- Observadores del mercado de energía solar de balcón y compradores que evalúan la adopción interna de China, distinta del papel de China como centro de fabricación
+- energía solar de balcón china mercado interno
+- energía solar de balcón China
+- norma solar de balcón China
+- mercado solar de balcón China
+- **En las fuentes que PromptQuorum leyó el 23 de diciembre de 2026, China no tiene norma nacional de solar de balcón. Su primera norma, T/GEA 001-2026, es de asociación y se emitió el 21 de mayo de 2026, según OFweek; las ventas son proyección de una empresa.**
+- ¿Tiene China normas o un mercado interno de energía solar de balcón?
+- China tiene una primera norma de asociación para energía solar de balcón, T/GEA 001-2026, emitida el 21 de mayo de 2026 por una asociación de un distrito de Shanghái, según el sitio especializado [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (leído el 23 de diciembre de 20
+- T/GEA 001-2026, una norma de asociación sobre solar de balcón, emitida el 21 de mayo de 2026 por una asociación de un distrito de Shanghái (según [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 25 de mayo de 2026).
+- Nivel nacional: las [medidas sobre fotovoltaica distribuida](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de la Administración Nacional de Energía de enero de 2025 no mencionan sistemas de balcón ni enchufables (texto leído el 23 de diciembre de 2026; no es asesoramiento 
+- Previsto: dos normas de la Administración Nacional de Energía sobre solar de balcón; informes chinos dan 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) o 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) como año objetivo.
+- Ventas: unos 1.000 conjuntos (2024), 10.000 (2025) y 100.000 o más (2026) son una proyección de la marca doméstica de Trina, recogida por OFweek, no una cifra oficial.
+- Obstáculos citados por [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de septiembre de 2026): precios de la electricidad residencial de entre una quinta y una cuarta parte de los europeos, edificios de gran altura y normas estrictas de las admini
+- Qué leyó PromptQuorum y qué no pudo leer
+- La primera norma china de solar de balcón
+- Normas nacionales y estándares previstos
+- El impulsor político: Documento n.º 136
+- Tamaño del mercado: temprano y de una sola fuente
+- Quién compra y qué frena la adopción
+- Centro de fabricación vs. mercado interno
+- La primera norma china de solar de balcón, T/GEA 001-2026, la emitió el 21 de mayo de 2026 la Asociación para la Promoción del Desarrollo de la Industria de Energía Verde del Distrito de Minhang de Shanghái, según [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 de mayo d
+- OFweek nombra a la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association y el Comité de Nuevas Energías de la Asociación de Investigación para el Desarrollo Industrial de la Provincia de Henan como organizaciones principales, con Hoymiles (昱能科技) y la marca dom
+- Las [medidas sobre fotovoltaica distribuida](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de la Administración Nacional de Energía de enero de 2025 no mencionan sistemas de balcón ni enchufables; los sistemas domésticos conectados a la red pública solicitan la conexión a 
+- El [Documento n.º 136 de la NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) traslada los nuevos proyectos eólicos y solares puestos en operación desde el 1 de junio de 2025 a una fijación de precios de mercado; OFweek y blogs de fabricantes sostienen que esto debilita la re
+- Los 1.000 / 10.000 / 100.000+ conjuntos de 2024 a 2026 son una proyección de la marca doméstica de Trina recogida por OFweek; no se encontró ninguna cifra oficial ni independiente.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de septiembre de 2026) dice que la demanda interna se centra en pequeños usuarios comerciales y enumera como obstáculos los precios bajos de la electricidad residencial, los edificios de gran altura,
+- Qué leyó PromptQuorum y qué no pudo leer
+- **PromptQuorum leyó las fuentes citadas a continuación el 23 de diciembre de 2026. No leyó el texto de T/GEA 001-2026: la plataforma nacional de normas de asociación (ttbz.org.cn) devolvió un error de tiempo de espera de la pasarela, por lo que el emisor, la fecha y los redactores proceden del sitio
+- La primera norma china de solar de balcón
+- **El 21 de mayo de 2026, la Asociación para la Promoción del Desarrollo de la Industria de Energía Verde del Distrito de Minhang de Shanghái emitió T/GEA 001-2026 («阳台光伏质量与安全评价技术规范», la Especificación técnica de evaluación de calidad y seguridad de la fotovoltaica de balcón), que OFweek describe com
+- OFweek nombra a la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association y el Comité de Nuevas Energías de la Asociación de Investigación para el Desarrollo Industrial de la Provincia de Henan como organizaciones principales, y a Hoymiles (昱能科技) y la marca dom
+- El artículo describe el documento como una norma de asociación. Ninguna fuente que PromptQuorum leyó describe T/GEA 001-2026 como obligatoria, y esas fuentes no muestran si contiene límites de potencia o requisitos de conexión a la red.
+- Normas nacionales y estándares previstos
+- **Las medidas de la Administración Nacional de Energía para la fotovoltaica distribuida (国能发新能规〔2025〕7号, emitidas el 17 de enero de 2025) no mencionan sistemas de balcón ni enchufables.** Abarcan los sistemas domésticos en general: un sistema doméstico de una persona física usa su propia vivienda o 
+- Hay dos normas del sector energético de la NEA sobre solar de balcón en preparación: «阳台光伏发电系统技术要求» (requisitos técnicos) y «阳台光伏发电系统应用技术规范» (especificación de aplicación). [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) informa de que la China Academy of Building Resear
+- Las normas nacionales obligatorias chinas de fotovoltaica son reglas de módulo, no reglas de balcón. [Xinhua (26 de mayo de 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) informa de dos normas obligatorias sobre seguridad de módulos y marcado de placa de caracte
+- El impulsor político: Documento n.º 136
+- **El Documento n.º 136 de la NDRC y la NEA (发改价格〔2025〕136号), publicado el 9 de febrero de 2025, establece que la electricidad vertida a la red por los nuevos proyectos eólicos y solares debe, en principio, entrar toda en el mercado eléctrico y fijar allí su precio; para los proyectos puestos en oper
+- OFweek sostiene que la reforma socavó el modelo de «vender el excedente a cambio de un subsidio» de la solar doméstica y favoreció los sistemas de autoconsumo, y cita un resultado de subasta en Gansu de 0,1954 yuanes por kWh; el blog de fabricante [CNCOB (4 de noviembre de 2025)](https://cn-cob.com/
+- Tamaño del mercado: temprano y de una sola fuente
+- **La única estimación de ventas internas que PromptQuorum encontró procede de la marca doméstica de Trina Solar (天合富家): unos 1.000 conjuntos de solar de balcón en China en 2024, unos 10.000 en 2025 y, según sus palabras, más probablemente más de 100.000 en 2026.** [OFweek](https://solar.ofweek.com/2
+- La cifra de 2026 es una previsión, no un recuento; PromptQuorum no encontró datos de ventas de 2026. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cita a un representante de Trina Household que afirma que el mercado de solar de balcón sigue en una f
+- Las cifras de 2024 a 2026 proceden únicamente de la marca doméstica de Trina (recogidas por OFweek el 25 de mayo de 2026); no se encontró ninguna estadística oficial ni independiente, y la cifra de 2026 es una proyección.
+- Quién compra y qué frena la adopción
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html), una reproducción de People\'s Daily Online del 21 de septiembre de 2026, dice que la solar de balcón en China se dirige actualmente a pequeños usuarios comerciales e industriales y no a hogares, y cit
+- Los blogs de fabricantes describen el mismo patrón. [Sunrover (23 de julio de 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) dice que los proyectos instalados que conoce son sobre todo tiendas y pequeños restaurantes, 
+- No todos esperan un mercado doméstico. El fabricante de módulos Ooitech escribió el 10 de julio de 2026 que no es tan optimista sobre la solar de balcón en China porque las empresas de red mantienen un suministro estable y la electricidad es relativamente barata ([Ooitech](https://es.ooitech.com/wha
+- Centro de fabricación vs. mercado interno
+- **Esta página trata China como mercado interno de energía solar de balcón. Los fabricantes chinos que venden hardware de solar de balcón en el extranjero son otra historia, tratada en otras páginas de este grupo temático.** Esas páginas abordan temas de exportación, como la eliminación de la devoluc
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) nombra empresas chinas que entran en el mercado de fotovoltaica doméstica y almacenamiento: Bull (que completó a principios de septiembre de 2026 la adquisición del fabricante de inversores Aifu New Ener
+- ¿Tiene China una norma de energía solar de balcón?
+- Sí, una norma de asociación: T/GEA 001-2026, emitida el 21 de mayo de 2026 por la Asociación para la Promoción del Desarrollo de la Industria de Energía Verde del Distrito de Minhang de Shanghái, según [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 de mayo de 2026). Pro
+- ¿Quién redactó la norma china de solar de balcón?
+- OFweek nombra a la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association y el Comité de Nuevas Energías de la Asociación de Investigación para el Desarrollo Industrial de la Provincia de Henan como organizaciones principales, con Hoymiles y la marca doméstica 
+- ¿Es legal la energía solar de balcón en China?
+- PromptQuorum no encontró ninguna norma nacional que mencione la energía solar de balcón o enchufable. Las [medidas sobre fotovoltaica distribuida](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de la Administración Nacional de Energía del 17 de enero de 2025 exigen que los 
+- ¿Tendrá China una norma nacional de solar de balcón?
+- Hay dos normas del sector energético de la NEA sobre solar de balcón en redacción. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7 de abril de 2026) informa de que la publicación está prevista dentro de 2026; [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-3
+- ¿Por qué se habla ahora de energía solar de balcón en China?
+- OFweek y blogs de fabricantes la relacionan con el [Documento n.º 136 de la NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html), que traslada los nuevos proyectos eólicos y solares puestos en operación desde el 1 de junio de 2025 a una fijación de precios de mercado. Es su inte
+- ¿Qué tamaño tiene el mercado interno de solar de balcón en China?
+- No se encontró ninguna cifra oficial. La marca doméstica de Trina proyecta unos 1.000 conjuntos en 2024, 10.000 en 2025 y más de 100.000 en 2026 (recogido por OFweek); los blogs de fabricantes repiten esas cifras sin fuentes independientes.
+- ¿Quién compra energía solar de balcón en China?
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de septiembre de 2026) dice que la demanda se centra actualmente en pequeños usuarios comerciales, y que los hogares se ven frenados por los precios bajos de la electricidad, los edificios de gran al
+- ¿Es lo mismo que el negocio de exportación de solar de balcón de China?
+- No. Esta página trata la adopción interna; los fabricantes chinos que venden solar de balcón en el extranjero son un tema aparte, tratado en otras páginas de este grupo temático.
+- [¿Vale la Pena la Energía Solar de Balcón en 2026?](/es/balcony-solar/balcony-solar-payback-worth-it) — trata la eliminación de la devolución del IVA a la exportación fotovoltaica en China y los precios del hardware
+- [EcoFlow vs. Anker vs. Zendure: comparativa del ecosistema de energía solar de balcón](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — comparativa de tres ecosistemas de baterías de balcón
+- [¿Es legal la energía solar de balcón? Guía de estado país por país](/es/balcony-solar/is-balcony-solar-legal-country-guide) — seguimiento jurídico global
+- [Panorama del mercado global de energía solar de balcón (2026)](/es/balcony-solar/balcony-solar-global-market-overview) — estado del mercado región por región
+- Solaire de balcon en Chine : normes, politique et marché intérieur (2027)
+- Solaire de balcon en Chine : normes et marché (2027)
+- Les fabricants chinois vendent du matériel de solaire de balcon à l\'étranger, et cette histoire d\'exportation est traitée dans d\'autres pages de ce pôle thématique. Cette page porte sur le marché intérieur de la Chine : une norme de groupe publiée en mai 2026, des règles nationales de raccordemen
+- La première norme chinoise de solaire de balcon, T/GEA 001-2026, date du 21 mai 2026 (selon OFweek). Aucune règle nationale trouvée ; ventes : projection.
+- Observateurs du marché du solaire de balcon et acheteurs qui évaluent l\'adoption intérieure en Chine, distincte du rôle de la Chine comme pôle de fabrication
+- solaire de balcon chine marché intérieur
+- norme solaire de balcon Chine
+- marché solaire de balcon Chine
+- **Dans les sources que PromptQuorum a lues le 23 décembre 2026, la Chine n\'a aucune règle nationale de solaire de balcon. Sa première norme, T/GEA 001-2026, est une norme de groupe publiée le 21 mai 2026, selon OFweek ; les ventes sont la projection d\'une entreprise.**
+- La Chine a-t-elle des normes ou un marché intérieur pour le solaire de balcon ?
+- La Chine a une première norme de groupe sur le solaire de balcon, T/GEA 001-2026, publiée le 21 mai 2026 par une association d\'un arrondissement de Shanghai, selon le site spécialisé [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (lu le 23 décembre 2026 ; PromptQuorum n\'a
+- T/GEA 001-2026, une norme de groupe sur le solaire de balcon, publiée le 21 mai 2026 par une association d\'un arrondissement de Shanghai (selon [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 25 mai 2026).
+- Niveau national : les [mesures sur le photovoltaïque distribué](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de l\'Administration nationale de l\'énergie de janvier 2025 ne mentionnent ni systèmes de balcon ni systèmes enfichables (texte lu le 23 décembre 2026 ; pas un co
+- Prévu : deux normes de l\'Administration nationale de l\'énergie sur le solaire de balcon ; des médias chinois donnent 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) ou 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) comme année ci
+- Ventes : environ 1 000 ensembles (2024), 10 000 (2025) et 100 000 ou plus (2026) sont une projection de la marque domestique de Trina, rapportée par OFweek, pas un chiffre officiel.
+- Obstacles cités par [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 septembre 2026) : prix de l\'électricité résidentielle d\'un cinquième à un quart des prix européens, immeubles de grande hauteur et règles strictes des syndics.
+- Ce que PromptQuorum a lu et n\'a pas pu lire
+- La première norme chinoise de solaire de balcon
+- Règles nationales et normes prévues
+- Qui achète et ce qui freine l\'adoption
+- Pôle de fabrication ou marché intérieur
+- La première norme chinoise de solaire de balcon, T/GEA 001-2026, a été publiée le 21 mai 2026 par l\'Association pour la promotion du développement de l\'industrie de l\'énergie verte de l\'arrondissement de Minhang à Shanghai, selon [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411
+- OFweek cite la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association et le Comité des énergies nouvelles de l\'Association de recherche sur le développement industriel de la province du Henan comme organisations principales, avec Hoymiles (昱能科技) et la marque d
+- Les [mesures sur le photovoltaïque distribué](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de l\'Administration nationale de l\'énergie de janvier 2025 ne mentionnent ni systèmes de balcon ni systèmes enfichables ; les systèmes domestiques raccordés au réseau public dépos
+- Le [document n° 136 de la NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) fait passer les nouveaux projets éoliens et solaires mis en service à partir du 1er juin 2025 à une tarification de marché ; OFweek et des blogs de fabricants soutiennent que cela affaiblit la rentabi
+- Les 1 000 / 10 000 / 100 000+ ensembles de 2024 à 2026 sont une projection de la marque domestique de Trina rapportée par OFweek ; aucun chiffre officiel ou indépendant n\'a été trouvé.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 septembre 2026) indique que la demande intérieure se concentre sur les petits utilisateurs commerciaux et cite comme obstacles les prix bas de l\'électricité résidentielle, les immeubles de grande ha
+- Ce que PromptQuorum a lu et n\'a pas pu lire
+- **PromptQuorum a lu les sources citées ci-dessous le 23 décembre 2026. Il n\'a pas lu le texte de T/GEA 001-2026 : la plateforme nationale des normes de groupe (ttbz.org.cn) a renvoyé une erreur de délai de passerelle, si bien que l\'émetteur, la date et les rédacteurs viennent du site spécialisé OF
+- La première norme chinoise de solaire de balcon
+- **Le 21 mai 2026, l\'Association pour la promotion du développement de l\'industrie de l\'énergie verte de l\'arrondissement de Minhang à Shanghai a publié T/GEA 001-2026 (« 阳台光伏质量与安全评价技术规范 », spécification technique d\'évaluation de la qualité et de la sécurité du photovoltaïque de balcon), que OFw
+- OFweek cite la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association et le Comité des énergies nouvelles de l\'Association de recherche sur le développement industriel de la province du Henan comme organisations principales, et Hoymiles (昱能科技) et la marque dom
+- L\'article décrit le document comme une norme de groupe. Aucune source lue par PromptQuorum ne décrit T/GEA 001-2026 comme obligatoire, et ces sources ne montrent pas si elle contient des plafonds de puissance ou des exigences de raccordement au réseau.
+- Règles nationales et normes prévues
+- **Les mesures de l\'Administration nationale de l\'énergie sur le photovoltaïque distribué (国能发新能规〔2025〕7号, publiées le 17 janvier 2025) ne mentionnent ni systèmes de balcon ni systèmes enfichables.** Elles couvrent les systèmes domestiques en général : un système domestique d\'une personne physique
+- Deux normes sectorielles de la NEA sur le solaire de balcon sont en préparation : « 阳台光伏发电系统技术要求 » (exigences techniques) et « 阳台光伏发电系统应用技术规范 » (spécification d\'application). [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) rapporte que la China Academy of Building Resea
+- Les normes nationales obligatoires chinoises sur le photovoltaïque sont des règles de module, pas des règles de balcon. [Xinhua (26 mai 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) rapporte deux normes obligatoires sur la sécurité des modules et le marquage de
+- **Le document n° 136 de la NDRC et de la NEA (发改价格〔2025〕136号), publié le 9 février 2025, prévoit que l\'électricité injectée dans le réseau par les nouveaux projets éoliens et solaires doit en principe entrer entièrement sur le marché de l\'électricité et y fixer son prix ; pour les projets mis en s
+- OFweek soutient que la réforme a sapé le modèle « vendre le surplus contre une aide » du solaire domestique et a favorisé les systèmes d\'autoconsommation, et cite un résultat d\'enchère au Gansu de 0,1954 yuan par kWh ; le blog de fabricant [CNCOB (4 novembre 2025)](https://cn-cob.com/blog-detail/b
+- **La seule estimation de ventes intérieures que PromptQuorum a trouvée vient de la marque domestique de Trina Solar (天合富家) : environ 1 000 ensembles de solaire de balcon en Chine en 2024, environ 10 000 en 2025 et, selon elle, plus probablement plus de 100 000 en 2026.** [OFweek](https://solar.ofwee
+- Le chiffre de 2026 est une prévision, pas un décompte ; PromptQuorum n\'a pas trouvé de données de ventes pour 2026. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cite un représentant de Trina Household qui affirme que le marché du solaire de balcon
+- Les chiffres de 2024 à 2026 viennent uniquement de la marque domestique de Trina (rapportés par OFweek le 25 mai 2026) ; aucune statistique officielle ou indépendante n\'a été trouvée, et le chiffre de 2026 est une projection.
+- Qui achète et ce qui freine l\'adoption
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html), une reprise de People\'s Daily Online du 21 septembre 2026, indique que le solaire de balcon en Chine s\'adresse actuellement aux petits utilisateurs commerciaux et industriels plutôt qu\'aux ménages,
+- Les blogs de fabricants décrivent le même schéma. [Sunrover (23 juillet 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) indique que les projets installés qu\'il connaît sont surtout des boutiques et de petits restaurant
+- Tous n\'attendent pas un marché domestique. Le fabricant de modules Ooitech a écrit le 10 juillet 2026 qu\'il n\'est pas très optimiste sur le solaire de balcon en Chine, car les gestionnaires de réseau maintiennent un approvisionnement stable et l\'électricité y est relativement bon marché ([Ooitec
+- Pôle de fabrication ou marché intérieur
+- **Cette page traite la Chine comme marché intérieur du solaire de balcon. Les fabricants chinois qui vendent du matériel de solaire de balcon à l\'étranger sont une autre histoire, traitée dans d\'autres pages de ce pôle thématique.** Ces pages abordent des sujets d\'exportation, comme la suppressio
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cite des entreprises chinoises qui entrent sur le marché du photovoltaïque domestique et du stockage : Bull (qui a finalisé début septembre 2026 le rachat du fabricant d\'onduleurs Aifu New Energy), DJI 
+- La Chine a-t-elle une norme sur le solaire de balcon ?
+- Oui, une norme de groupe : T/GEA 001-2026, publiée le 21 mai 2026 par l\'Association pour la promotion du développement de l\'industrie de l\'énergie verte de l\'arrondissement de Minhang à Shanghai, selon [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 mai 2026). Prompt
+- Qui a rédigé la norme chinoise sur le solaire de balcon ?
+- OFweek cite la China Distributed Solar-Storage Brand Alliance, la Shandong Solar Energy Industry Association et le Comité des énergies nouvelles de l\'Association de recherche sur le développement industriel de la province du Henan comme organisations principales, avec Hoymiles et la marque domestiq
+- Le solaire de balcon est-il légal en Chine ?
+- PromptQuorum n\'a trouvé aucune règle nationale mentionnant le solaire de balcon ou enfichable. Les [mesures sur le photovoltaïque distribué](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) de l\'Administration nationale de l\'énergie du 17 janvier 2025 exigent que les systè
+- La Chine aura-t-elle une norme nationale sur le solaire de balcon ?
+- Deux normes sectorielles de la NEA sur le solaire de balcon sont en cours de rédaction. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7 avril 2026) rapporte une publication prévue en 2026 ; [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 m
+- Pourquoi parle-t-on maintenant du solaire de balcon en Chine ?
+- OFweek et des blogs de fabricants le relient au [document n° 136 de la NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html), qui fait passer les nouveaux projets éoliens et solaires mis en service à partir du 1er juin 2025 à une tarification de marché. C\'est leur interprétation
+- Aucun chiffre officiel n\'a été trouvé. La marque domestique de Trina projette environ 1 000 ensembles en 2024, 10 000 en 2025 et plus de 100 000 en 2026 (rapporté par OFweek) ; des blogs de fabricants reprennent ces chiffres sans sources indépendantes.
+- Qui achète du solaire de balcon en Chine ?
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 septembre 2026) indique que la demande se concentre actuellement sur les petits utilisateurs commerciaux, et que les ménages sont freinés par les prix bas de l\'électricité, les immeubles de grande h
+- Est-ce la même chose que l\'activité d\'exportation de solaire de balcon de la Chine ?
+- Non. Cette page traite l\'adoption intérieure ; les fabricants chinois qui vendent du solaire de balcon à l\'étranger sont un autre sujet, traité dans d\'autres pages de ce pôle thématique.
+- [Le Solaire de Balcon en Vaut-il la Peine en 2026 ?](/fr/balcony-solar/balcony-solar-payback-worth-it) — aborde la suppression de la remise de TVA à l\'exportation du photovoltaïque chinois et les prix du matériel
+- [EcoFlow vs. Anker vs. Zendure : comparatif de l\'écosystème solaire de balcon](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — comparatif de trois écosystèmes de batteries de balcon
+- [L\'énergie solaire de balcon est-elle légale ? Guide du statut pays par pays](/fr/balcony-solar/is-balcony-solar-legal-country-guide) — suivi juridique mondial
+- [Aperçu du marché mondial du solaire de balcon (2026)](/fr/balcony-solar/balcony-solar-global-market-overview) — état du marché région par région
+- الطاقة الشمسية للشرفات في الصين: المعايير والسياسة والسوق المحلية (2027)
+- الطاقة الشمسية للشرفات في الصين: المعايير والسوق (2027)
+- تبيع الشركات الصينية معدات الطاقة الشمسية للشرفات في الخارج، وتُعالَج قصة التصدير هذه في صفحات أخرى ضمن هذه المجموعة. تتناول هذه الصفحة السوق المحلية في الصين: معيارًا جماعيًا صدر في مايو 2026، وقواعد وطنية للربط بالشبكة لا تذكر الشرفات، وتقديرات مبيعات مصدرها شركة واحدة. قرأت PromptQuorum كل مصدر م
+- صدر أول معيار صيني للطاقة الشمسية للشرفات، T/GEA 001-2026، في 21 مايو 2026 (وفق OFweek). لم نجد قاعدة وطنية، وأرقام المبيعات مجرد توقع لشركة واحدة.
+- المهتمون بسوق الطاقة الشمسية للشرفات والمشترون الذين يقيّمون الانتشار المحلي في الصين بمعزل عن دورها كمركز تصنيع
+- الطاقة الشمسية للشرفات الصين السوق المحلية
+- الطاقة الشمسية للشرفات الصين
+- معيار الطاقة الشمسية للشرفات الصين
+- سوق الطاقة الشمسية للشرفات الصين
+- **في المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026، لا توجد في الصين قاعدة وطنية للطاقة الشمسية للشرفات. أول معيار للشرفات، T/GEA 001-2026، معيار جماعي صدر في 21 مايو 2026 وفق موقع OFweek المتخصص، وأرقام المبيعات توقع لشركة واحدة.**
+- هل لدى الصين معايير أو سوق محلية للطاقة الشمسية للشرفات؟
+- لدى الصين أول معيار جماعي للطاقة الشمسية للشرفات، T/GEA 001-2026، أصدرته جمعية في إحدى مناطق شنغهاي في 21 مايو 2026، وفق موقع [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) المتخصص (قُرئ في 23 ديسمبر 2026؛ ولم تقرأ PromptQuorum نص المعيار). لم تعثر PromptQuorum على أي قاعدة
+- T/GEA 001-2026 معيار جماعي للطاقة الشمسية للشرفات أصدرته جمعية في إحدى مناطق شنغهاي في 21 مايو 2026 (وفق [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)، 25 مايو 2026).
+- على المستوى الوطني: لا تذكر [تدابير الطاقة الكهروضوئية الموزعة](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) الصادرة عن الإدارة الوطنية للطاقة في يناير 2025 أنظمة الشرفات أو الأنظمة القابلة للتوصيل المباشر (قُرئ النص في 23 ديسمبر 2026؛ ليس استشارة قانونية).
+- المتوقع: معياران من الإدارة الوطنية للطاقة للطاقة الشمسية للشرفات؛ وتذكر وسائل صينية 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) أو 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) سنةً مستهدفة.
+- المبيعات: نحو 1,000 مجموعة (2024) و10,000 (2025) و100,000 فأكثر (2026) توقع للعلامة المحلية لشركة Trina نقلته OFweek، وليست رقمًا رسميًا.
+- العقبات التي ذكرتها [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 سبتمبر 2026): أسعار كهرباء سكنية تتراوح بين خُمس وربع الأسعار الأوروبية، والمباني العالية، وقواعد صارمة من إدارات العقارات.
+- ما قرأته PromptQuorum وما لم تستطع قراءته
+- القواعد الوطنية والمعايير المنتظرة
+- المحرك السياسي: الوثيقة رقم 136
+- من يشتري وما الذي يعيق الانتشار
+- أصدرت جمعية تعزيز تطوير صناعة الطاقة الخضراء في منطقة مينهانغ بشنغهاي أول معيار صيني للطاقة الشمسية للشرفات، T/GEA 001-2026، في 21 مايو 2026، وفق [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 مايو 2026). لم تقرأ PromptQuorum نص المعيار.
+- تذكر OFweek أن الجهات الرئيسية هي تحالف العلامات الصينية للطاقة الشمسية الموزعة والتخزين، وجمعية صناعة الطاقة الشمسية في مقاطعة شاندونغ، ولجنة الطاقة الجديدة في جمعية أبحاث التنمية الصناعية في مقاطعة خنان، وأن الشركات الرئيسية الصائغة هي Hoymiles (昱能科技) والعلامة المحلية لشركة Trina Solar (天合富家).
+- لا تذكر [تدابير الطاقة الكهروضوئية الموزعة](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) الصادرة عن الإدارة الوطنية للطاقة في يناير 2025 أنظمة الشرفات أو الأنظمة القابلة للتوصيل المباشر؛ وتتقدم الأنظمة المنزلية المتصلة بالشبكة العامة بطلب إلى شركة الشبكة وتحصل على رأيها ق
+- تنقل [الوثيقة رقم 136 الصادرة عن لجنة التنمية والإصلاح](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) مشاريع الرياح والطاقة الشمسية الجديدة التي تبدأ التشغيل من 1 يونيو 2025 إلى تسعير السوق؛ وترى OFweek ومدونات المصنّعين أن ذلك يُضعف جدوى البيع للشبكة في الطاقة الشمسية المنزلية
+- أرقام 1,000 / 10,000 / 100,000+ مجموعة للفترة 2024-2026 توقع للعلامة المحلية لشركة Trina نقلته OFweek؛ ولم يُعثر على رقم رسمي أو مستقل.
+- تقول [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 سبتمبر 2026) إن الطلب المحلي يتركز لدى مستخدمين تجاريين صغار، وتعدّد من العقبات انخفاض أسعار الكهرباء السكنية والمباني العالية وقواعد إدارات العقارات وضعف الوعي.
+- ما قرأته PromptQuorum وما لم تستطع قراءته
+- **قرأت PromptQuorum المصادر المذكورة أدناه في 23 ديسمبر 2026. ولم تقرأ نص T/GEA 001-2026: فقد أعادت المنصة الوطنية للمعايير الجماعية (ttbz.org.cn) خطأ انتهاء مهلة البوابة، لذلك فإن الجهة المصدرة والتاريخ والصائغين مأخوذة من موقع OFweek المتخصص لا من المعيار نفسه.** تنقل [OFweek (25 مايو 2026)](https
+- **في 21 مايو 2026 أصدرت جمعية تعزيز تطوير صناعة الطاقة الخضراء في منطقة مينهانغ بشنغهاي المعيار T/GEA 001-2026 («阳台光伏质量与安全评价技术规范»، أي المواصفة الفنية لتقييم جودة وسلامة الطاقة الكهروضوئية للشرفات)، وتصفه OFweek بأنه أول معيار في الصين يستهدف أنظمة الطاقة الكهروضوئية للشرفات تحديدًا.** وتفيد OFweek ب
+- تذكر OFweek أن الجهات الرئيسية هي تحالف العلامات الصينية للطاقة الشمسية الموزعة والتخزين، وجمعية صناعة الطاقة الشمسية في مقاطعة شاندونغ، ولجنة الطاقة الجديدة في جمعية أبحاث التنمية الصناعية في مقاطعة خنان، وأن الشركات الرئيسية الصائغة هي Hoymiles (昱能科技) والعلامة المحلية لشركة Trina Solar (天合富家، «Tri
+- يصف المقال الوثيقة بأنها معيار جماعي. لا يصف أي مصدر قرأته PromptQuorum المعيار T/GEA 001-2026 بأنه إلزامي، ولا تبيّن تلك المصادر ما إذا كان يتضمن حدودًا للقدرة أو متطلبات للربط بالشبكة.
+- القواعد الوطنية والمعايير المنتظرة
+- **لا تذكر تدابير الإدارة الوطنية للطاقة بشأن الطاقة الكهروضوئية الموزعة (国能发新能规〔2025〕7号، الصادرة في 17 يناير 2025) أنظمة الشرفات أو الأنظمة القابلة للتوصيل المباشر.** وهي تشمل الأنظمة المنزلية عمومًا: يستخدم النظام المنزلي للشخص الطبيعي مسكنه أو فناءه ويتصل بالشبكة العامة بجهد 380 فولت أو أقل (الماد
+- يجري إعداد معياري قطاع طاقة من NEA للطاقة الشمسية للشرفات: «阳台光伏发电系统技术要求» (المتطلبات الفنية) و«阳台光伏发电系统应用技术规范» (مواصفة التطبيق). تنقل [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) أن الأكاديمية الصينية لأبحاث البناء تقود الصياغة، وأن GoodWe ([ملف GoodWe](/ar/balcony-so
+- المعايير الوطنية الإلزامية الصينية للطاقة الكهروضوئية هي قواعد على مستوى الألواح، لا قواعد للشرفات. تنقل [شينخوا (26 مايو 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) معيارين إلزاميين بشأن سلامة الألواح ووسم لوحة البيانات، اعتمدتهما الإدارة الوطنية لتنظيم السو
+- المحرك السياسي: الوثيقة رقم 136
+- **تنص الوثيقة رقم 136 الصادرة عن لجنة التنمية والإصلاح والإدارة الوطنية للطاقة (发改价格〔2025〕136号)، المنشورة في 9 فبراير 2025، على أن الكهرباء التي تضخها مشاريع الرياح والطاقة الشمسية الجديدة في الشبكة تدخل من حيث المبدأ كلها سوق الكهرباء وتتحدد أسعارها هناك؛ وتُطبَّق على المشاريع التي تبدأ التشغيل من 
+- ترى OFweek أن الإصلاح قوّض نموذج «بيع الفائض مقابل الدعم» في الطاقة الشمسية المنزلية وعزز أنظمة الاستهلاك الذاتي، وتورد نتيجة مزاد في قانسو بلغت 0.1954 يوان لكل kWh؛ وتطرح مدونة المصنّع [CNCOB (4 نوفمبر 2025)](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking-off) الحجة نفسها. وكلتاهما 
+- **التقدير الوحيد للمبيعات المحلية الذي وجدته PromptQuorum صادر عن العلامة المحلية لشركة Trina Solar (天合富家): نحو 1,000 مجموعة من الطاقة الشمسية للشرفات في الصين في 2024، ونحو 10,000 في 2025، وفي 2026 «من المرجح أن يتجاوز 100,000» بحسب تعبيرها.** تنقله [OFweek](https://solar.ofweek.com/2026-05/ART-260
+- رقم 2026 توقع وليس عدًّا؛ ولم تجد PromptQuorum بيانات مبيعات لعام 2026. وتنقل [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) عن ممثل لـ Trina Household أن سوق الطاقة الشمسية للشرفات ما زالت في مرحلة مبكرة ولا توجد معايير واضحة للتركيب والاستلام. وتور
+- أرقام 2024-2026 مصدرها الوحيد توقع العلامة المحلية لشركة Trina (نقلته OFweek في 25 مايو 2026)؛ ولم يُعثر على إحصاء رسمي أو مستقل، ورقم 2026 توقع.
+- من يشتري وما الذي يعيق الانتشار
+- **تقول [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)، وهي إعادة نشر من People\'s Daily Online بتاريخ 21 سبتمبر 2026، إن الطاقة الشمسية للشرفات في الصين تستهدف حاليًا المستخدمين التجاريين والصناعيين الصغار لا الأسر، وتنقل عن أشخاص في القطاع أربعة قيو
+- تصف مدونات المصنّعين النمط نفسه. تقول [Sunrover (23 يوليو 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) إن المشاريع المركبة التي تعرفها هي في الغالب محلات ومطاعم صغيرة، وإن الصين لم تُصدر سياسة دعم خاصة أو مواصفة ربط 
+- لا يتوقع الجميع سوقًا محلية. كتبت شركة الألواح Ooitech في 10 يوليو 2026 أنها غير متفائلة كثيرًا بالطاقة الشمسية للشرفات في الصين لأن شركات الشبكة تحافظ على إمداد مستقر والكهرباء رخيصة نسبيًا ([Ooitech](https://ar.ooitech.com/what-is-balcony-solar-a-plug-and-play-pv-system-explained.html)). وينقل مقا
+- **تتعامل هذه الصفحة مع الصين بوصفها سوقًا محلية للطاقة الشمسية للشرفات. أما الشركات الصينية التي تبيع معدات الطاقة الشمسية للشرفات في الخارج فقصة أخرى، تُعالَج في صفحات أخرى ضمن هذه المجموعة.** تتناول تلك الصفحات موضوعات التصدير، مثل إلغاء استرداد ضريبة القيمة المضافة على صادرات الطاقة الكهروضوئية ا
+- تذكر [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) شركات صينية تدخل سوق الطاقة الكهروضوئية المنزلية والتخزين: Bull (التي أتمت في مطلع سبتمبر 2026 الاستحواذ على مصنّع المحوّلات Aifu New Energy)، وDJI (نظام طاقة شمسية للشرفات مع تخزين عُرض في معرض الإ
+- نعم، معيار جماعي: T/GEA 001-2026، أصدرته جمعية تعزيز تطوير صناعة الطاقة الخضراء في منطقة مينهانغ بشنغهاي في 21 مايو 2026، وفق [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 مايو 2026). لم تقرأ PromptQuorum نص المعيار، ولا يصفه أي مصدر قرأته بأنه إلزامي.
+- من صاغ المعيار الصيني للطاقة الشمسية للشرفات؟
+- تذكر OFweek أن الجهات الرئيسية هي تحالف العلامات الصينية للطاقة الشمسية الموزعة والتخزين، وجمعية صناعة الطاقة الشمسية في مقاطعة شاندونغ، ولجنة الطاقة الجديدة في جمعية أبحاث التنمية الصناعية في مقاطعة خنان، وأن الشركات الرئيسية الصائغة هي Hoymiles والعلامة المحلية لشركة Trina Solar (天合富家). ولم يُقرأ 
+- هل الطاقة الشمسية للشرفات قانونية في الصين؟
+- لم تعثر PromptQuorum على أي قاعدة وطنية تذكر الطاقة الشمسية للشرفات أو الأنظمة القابلة للتوصيل المباشر. تشترط [تدابير الطاقة الكهروضوئية الموزعة](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) الصادرة عن الإدارة الوطنية للطاقة في 17 يناير 2025 أن تتقدم الأنظمة المنزلية المت
+- هل سيكون للصين معيار وطني للطاقة الشمسية للشرفات؟
+- يجري إعداد معياري قطاع طاقة من NEA للطاقة الشمسية للشرفات. تنقل [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7 أبريل 2026) أن النشر مقرر خلال 2026؛ وتذكر [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 مايو 2026) أن الإنجاز متوقع في 2027.
+- لماذا يُتحدث الآن عن الطاقة الشمسية للشرفات في الصين؟
+- تربط OFweek ومدونات المصنّعين الأمر بـ[الوثيقة رقم 136 الصادرة عن لجنة التنمية والإصلاح](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)، التي تنقل مشاريع الرياح والطاقة الشمسية الجديدة التي تبدأ التشغيل من 1 يونيو 2025 إلى تسعير السوق. هذا تفسيرهم؛ والإشعار نفسه لا يذكر الطاقة ا
+- ما حجم السوق المحلية للطاقة الشمسية للشرفات في الصين؟
+- لم يُعثر على رقم رسمي. تتوقع العلامة المحلية لشركة Trina نحو 1,000 مجموعة في 2024 و10,000 في 2025 و100,000 فأكثر في 2026 (نقلته OFweek)؛ وتكرر مدونات المصنّعين هذه الأرقام دون مصادر مستقلة.
+- من يشتري الطاقة الشمسية للشرفات في الصين؟
+- تقول [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 سبتمبر 2026) إن الطلب يتركز حاليًا لدى مستخدمين تجاريين صغار، وإن الأسر تعيقها أسعار الكهرباء المنخفضة والمباني العالية ذات الشرفات المغلقة وقواعد إدارات العقارات وضعف الوعي.
+- هل هذا هو نفسه نشاط تصدير الطاقة الشمسية للشرفات في الصين؟
+- لا. تتناول هذه الصفحة الانتشار المحلي؛ أما الشركات الصينية التي تبيع الطاقة الشمسية للشرفات في الخارج فموضوع آخر، تتناوله صفحات أخرى ضمن هذه المجموعة.
+- [هل تستحق الطاقة الشمسية للشرفة الاستثمار في 2026؟](/ar/balcony-solar/balcony-solar-payback-worth-it) — يتناول إلغاء استرداد ضريبة القيمة المضافة على الصادرات الكهروضوئية الصينية وأسعار المعدات
+- [EcoFlow مقابل Anker مقابل Zendure: مقارنة نظام الطاقة الشمسية للشرفة](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — مقارنة ثلاثة أنظمة بطاريات للشرفات
+- [هل الطاقة الشمسية للشرفة قانونية؟ دليل الوضع القانوني حسب الدولة](/ar/balcony-solar/is-balcony-solar-legal-country-guide) — تتبع قانوني عالمي
+- [نظرة عامة على السوق العالمية للطاقة الشمسية للشرفات (2026)](/ar/balcony-solar/balcony-solar-global-market-overview) — وضع السوق إقليمًا بعد إقليم
+- 中国のバルコニー太陽光：規格・政策・国内市場（2027年）
+- 中国のバルコニー太陽光：規格・政策・国内市場（2027年）
+- 中国メーカーはバルコニー太陽光の機器を海外に販売しており、その輸出の話は同じテーマ群の別ページで扱っています。このページが扱うのは中国国内の市場です。2026年5月に発行された団体規格、バルコニーに触れていない全国の系統連系ルール、1社に由来する販売見通しです。ここで挙げた情報源はすべて、PromptQuorumが2026年12月23日に読み取ったものです。法的助言ではありません。
+- 中国初のバルコニー太陽光規格T/GEA 001-2026は2026年5月21日発行（OFweek報道）。全国規則は見つからず、販売数は1社の見通しにすぎません。
+- 中国国内での普及を知りたいバルコニー太陽光の市場ウォッチャーや購入検討者（製造拠点としての中国とは別の話）
+- **PromptQuorumが2026年12月23日に読み取った情報源では、中国にバルコニー太陽光の全国規則は見つかりませんでした。初のバルコニー規格T/GEA 001-2026は、業界サイトOFweekによれば2026年5月21日に発行された団体規格です。販売数は1社の見通しにすぎません。**
+- 中国にバルコニー太陽光の規格や国内市場はありますか？
+- 中国には、バルコニー太陽光の最初の団体規格T/GEA 001-2026があります。業界サイト[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)によれば、上海市の区の協会が2026年5月21日に発行しました（2026年12月23日に閲覧。規格本文はPromptQuorumは読んでいません）。バルコニー型・プラグイン型の太陽光に触れる全国規則は、PromptQuorumは見つけられませんでした。販売数（2024年に約1,000セット、2025年に約10,000セット、2026年に100,000セット以上）
+- T/GEA 001-2026は、上海市の区の協会が2026年5月21日に発行したバルコニー太陽光の団体規格です（[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)、2026年5月25日による）。
+- 全国レベル：国家エネルギー局の2025年1月の[分散型太陽光発電の管理弁法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)には、バルコニー型・プラグイン型への言及がありません（2026年12月23日に本文を読み取り。法的助言ではありません）。
+- 予定：国家エネルギー局のバルコニー太陽光規格2件。目標年は2026年（[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)）または2027年（[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)）と、中国メディアで分かれています。
+- 販売数：約1,000セット（2024年）、約10,000セット（2025年）、100,000セット以上（2026年）は、OFweekが伝えた天合富家の見通しで、公式の数字ではありません。
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）が挙げる障壁：家庭用電気料金が欧州の5分の1〜4分の1、高層住宅、管理組合の厳しい規則。
+- PromptQuorumが読んだもの・読めなかったもの
+- 中国初のバルコニー太陽光規格T/GEA 001-2026は、[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日）によれば、上海市閔行区グリーンエネルギー産業発展促進協会が2026年5月21日に発行しました。規格本文はPromptQuorumは読んでいません。
+- OFweekは、主導組織として中国分散型太陽光・蓄電ブランド連盟、山東省太陽エネルギー産業協会、河南省産業発展研究協会の新エネルギー委員会を、主な起草企業としてHoymiles（昱能科技）とTrina Solarの国内向けブランド天合富家を挙げています。
+- 国家エネルギー局の2025年1月の[分散型太陽光発電の管理弁法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)には、バルコニー型・プラグイン型への言及がありません。公共系統に接続する家庭用システムは、建設前に送配電事業者へ申請して意見を得ます（2026年12月23日に本文を読み取り。法的助言ではありません）。
+- [国家発展改革委員会の第136号文書](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)は、2025年6月1日以降に稼働する新規の風力・太陽光プロジェクトを市場価格の仕組みに移行させます。OFweekやメーカーのブログは、これが家庭用太陽光の系統売電の採算を弱め、自家消費を後押しすると述べています。
+- 2024〜2026年の約1,000／約10,000／100,000セット以上という数字は、OFweekが伝えた天合富家の見通しです。公式または独立した数字は見つかりませんでした。
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）は、国内需要が小規模な商業ユーザーに集中していると述べ、障壁として家庭用電気料金の安さ、高層住宅、管理組合の規則、認知度の低さを挙げています。
+- PromptQuorumが読んだもの・読めなかったもの
+- **PromptQuorumは、以下の情報源を2026年12月23日に読み取りました。T/GEA 001-2026の本文は読んでいません。全国団体標準プラットフォーム（ttbz.org.cn）がゲートウェイのタイムアウトエラーを返したため、発行元・日付・起草者は規格そのものではなく業界サイトOFweekの記事に基づきます。** [OFweek（2026年5月25日）](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)は、協会が2026年5月21日に規格を発行したと伝え、販売数をセット（套）単位で示しています。数字は天
+- **2026年5月21日、上海市閔行区グリーンエネルギー産業発展促進協会がT/GEA 001-2026（「阳台光伏质量与安全评价技术规范」、バルコニー太陽光の品質・安全評価の技術規範）を発行しました。OFweekは、バルコニー型太陽光発電システムを特に対象とする中国初の規格だと伝えています。** OFweekによれば、設計、生産、設置、検収について、技術要件と安全評価のルールを定めています（出典：[OFweek、2026年5月25日](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)。規格本文はPromptQuoru
+- OFweekは、主導組織として中国分散型太陽光・蓄電ブランド連盟、山東省太陽エネルギー産業協会、河南省産業発展研究協会の新エネルギー委員会を、主な起草企業としてHoymiles（昱能科技）とTrina Solarの国内向けブランド天合富家（「Trina Household」）を挙げています。また、NEAが予定している業界規格は後から出る見込みで、この団体規格はその先行版にあたると位置づけています。
+- 記事はこの文書を団体規格として説明しています。PromptQuorumが読んだ情報源には、T/GEA 001-2026を強制規格とするものはなく、出力上限や系統連系の要件が含まれているかどうかも、それらの情報源からは分かりません。
+- **国家エネルギー局の分散型太陽光発電の管理弁法（国能发新能规〔2025〕7号、2025年1月17日発行）には、バルコニー型・プラグイン型への言及がありません。** 家庭用システム全般を対象としています。自然人の家庭用システムは自分の住宅または庭を使い、380 V以下で公共系統に接続します（第4条）。事業者は全量売電、全量自家消費、余剰売電型の自家消費から選びます（第5条）。そして、建設を始める前に系統接続の申請を出し、送配電事業者の意見を得ます（第17条）。出典：[NEAの管理弁法、国務院公報](https://www.gov.cn/gongbao/2025/issue_11946/2025
+- NEAのバルコニー太陽光に関するエネルギー業界規格2件が準備中です。「阳台光伏发电系统技术要求」（技術要件）と「阳台光伏发电系统应用技术规范」（応用技術規範）です。[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)は、中国建築科学研究院が起草を主導し、GoodWe（[GoodWeのプロフィール](/ja/balcony-solar/goodwe-balcony-solar)）が主要な参加起草企業として2026年4月1日の第2回作業会議を主催したこと、公表は2026年内の予定で、製品認証は202
+- 中国の太陽光の強制国家規格は、モジュール単位のルールであり、バルコニー向けのルールではありません。[新華社（2026年5月26日）](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html)は、国家市場監督管理総局が承認した、モジュールの安全性と銘板表示に関する強制規格2件を伝えています。[TaiyangNews（2026年9月10日）](https://taiyangnews.info/markets/china-clarifies-new-mandatory-solar-pv-standard
+- **2025年2月9日に公表された国家発展改革委員会・国家エネルギー局の第136号文書（发改价格〔2025〕136号）は、新規の風力・太陽光プロジェクトが系統に送る電力は原則としてすべて電力市場に入り、そこで価格が決まると定めています。2025年6月1日以降に稼働するプロジェクトには、入札に基づく「機制電価」が適用されます。** 出典：[国家発展改革委員会の通知](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)、2026年12月23日に閲覧。再生可能エネルギーの価格制度を広く改める改革であり、バルコニー太陽
+- OFweekは、この改革が家庭用太陽光の「余剰を売って補助を得る」モデルを弱め、自家消費型システムを後押ししたと述べ、甘粛省の入札結果として1 kWhあたり0.1954元を挙げています。メーカーのブログ[CNCOB（2025年11月4日）](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking-off)も同じ主張です。どちらも非公式な書き手の解釈であり、通知そのものにはバルコニー太陽光への言及がありません。改革の約1年後に規格が出たことはこの時系列と矛盾しませんが、PromptQuorumは裏付けのある原因ではなく、相関と
+- **PromptQuorumが見つけた国内販売の見積もりは、Trina Solarの国内向けブランド天合富家のものだけです。中国のバルコニー太陽光は2024年に約1,000セット、2025年に約10,000セット、2026年は同社の言葉で「100,000セット以上になる可能性が高い」とされています。** [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)はこれをブランドの予想（「天合富家预计」）として伝え、単位をセット（套）としています。メーカーのブログ[CNCOB](https://cn-cob.c
+- 2026年の数字は集計ではなく見通しです。PromptQuorumは2026年の販売データを見つけられませんでした。[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)は、Trina Householdの担当者が、バルコニー太陽光市場はまだ初期段階で、設置や検収の明確な規格がないと述べたと伝えています。OFweekは、ドイツで登録されたシステムが100万台を超えたこと（2025年半ば）を、中国市場の行き先の目安として挙げています。この比較は筆者の見立てであ
+- 2024〜2026年の数字は、天合富家（Trinaの国内向けブランド）の見通し（OFweek、2026年5月25日報道）のみに基づきます。公式または独立した統計は見つからず、2026年の数字は見通しです。
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（人民日報オンラインの転載、2026年9月21日）は、中国のバルコニー太陽光は現状、一般家庭よりも小規模な商業・工業ユーザーが対象だと述べ、業界関係者の話として4つの制約を挙げています。家庭用電気料金が欧州の5分の1〜4分の1であること、バルコニーが閉じた高層住宅が多いこと、管理組合が外観の変更を厳しく管理すること、採算や設置ルールに対する消費者の理解が乏しいことです。** PromptQuorumは
+- メーカーのブログも同じ傾向を述べています。[Sunrover（2025年7月23日）](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173)は、同社が把握している設置済みの案件は主に店舗や小さな飲食店で、中国にはバルコニー太陽光向けの支援策や系統接続の仕様がなく、そのため許可なく系統へ逆流しないよう逆流防止装置が使われていると述べています。[OFweek](https://solar.ofweek.com/
+- 国内市場を期待する声ばかりではありません。モジュールメーカーのOoitechは2026年7月10日、中国のバルコニー太陽光にはそれほど強気ではないと書いています。送配電事業者が安定供給を維持しており、電気が比較的安いためです（[Ooitech](https://ja.ooitech.com/what-is-balcony-solar-a-plug-and-play-pv-system-explained.html)）。China City Dailyの記事は、中国新エネルギー電力投融資同盟の彭澎事務局長の見方として、蓄電付き太陽光が価格面で同等になる2028年ごろに新たな成長の窓が開くと伝えて
+- **このページは、中国をバルコニー太陽光の国内市場として扱います。バルコニー太陽光の機器を海外に販売する中国メーカーの話は別で、同じテーマ群の他のページで扱っています。** それらのページは、中国の太陽光輸出増値税還付の廃止（[回収期間のページ](/ja/balcony-solar/balcony-solar-payback-worth-it)）など輸出面のテーマを扱っており、中国の家庭がバルコニー太陽光を設置している状況を述べるものではありません。
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)は、家庭用太陽光・蓄電市場に参入する中国企業として、Bull（2026年9月初めにインバーターメーカーのAifu New Energyの買収を完了）、DJI（ベルリンの家電展示会でバルコニー太陽光蓄電システムを披露）、Anker Innovations（5月にバルコニー太陽光蓄電製品を発表）、BYD、Trinaの国内向けブランド（バルコニー向けシリーズ「省电王」）を挙げています。記事は、この動きの多くを欧
+- はい、団体規格があります。T/GEA 001-2026で、[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日）によれば、上海市閔行区グリーンエネルギー産業発展促進協会が2026年5月21日に発行しました。規格本文はPromptQuorumは読んでおらず、読み取った情報源のいずれも強制規格とは述べていません。
+- OFweekは、主導組織として中国分散型太陽光・蓄電ブランド連盟、山東省太陽エネルギー産業協会、河南省産業発展研究協会の新エネルギー委員会を、主な起草企業としてHoymilesとTrina Solarの国内向けブランド天合富家を挙げています。規格本文は読んでいません。
+- バルコニー型・プラグイン型の太陽光に触れる全国規則は、PromptQuorumは見つけられませんでした。国家エネルギー局の2025年1月17日付[分散型太陽光発電の管理弁法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)は、系統に接続する家庭用システムに、建設前に送配電事業者へ申請して意見を得ることを求めており（第17条）、バルコニーには触れていません。プラグイン型キットが地域でどう扱われるかは、読み取った情報源からは分かりません。地域の送配電事業者に問い合わせてください。法的助言ではありません
+- NEAのバルコニー太陽光に関するエネルギー業界規格2件が起草中です。[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)（2026年4月7日）は2026年内の公表予定、[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日）は完成予定を2027年と伝えています。公表された本文は、PromptQuorumは見つけられませんでした。
+- なぜ今、中国でバルコニー太陽光が話題になっているのですか？
+- OFweekやメーカーのブログは、2025年6月1日以降に稼働する新規の風力・太陽光プロジェクトを市場価格の仕組みに移した[国家発展改革委員会の第136号文書](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)と結びつけています。これは彼らの解釈であり、通知そのものにはバルコニー太陽光への言及がありません。
+- 中国のバルコニー太陽光の国内市場はどのくらいの規模ですか？
+- 公式の数字は見つかりませんでした。天合富家（Trinaの国内向けブランド）は、2024年に約1,000セット、2025年に約10,000セット、2026年に100,000セット以上と見込んでいます（OFweek報道）。メーカーのブログは、独立した出典なしにこの数字を繰り返しています。
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）は、需要は現状、小規模な商業ユーザーに集中しており、家庭では電気料金の安さ、バルコニーが閉じた高層住宅、管理組合の規則、認知度の低さが障壁になっていると述べています。
+- これは中国のバルコニー太陽光の輸出ビジネスと同じ話ですか？
+- いいえ。このページは国内での普及を扱っています。バルコニー太陽光を海外に販売する中国メーカーは別のテーマで、同じテーマ群の他のページで扱っています。
+- [2026年、バルコニー太陽光発電は本当に元が取れるのか?](/ja/balcony-solar/balcony-solar-payback-worth-it) — 中国の太陽光輸出増値税還付の廃止と機器価格を扱っています
+- [EcoFlow vs. Anker vs. Zendure：バルコニーソーラーのエコシステム比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — バルコニー向け蓄電池3エコシステムの比較
+- [バルコニーソーラーは合法か? 国別法的ステータスガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide) — 世界の法規制の動向
+- [バルコニーソーラー世界市場概観（2026年）](/ja/balcony-solar/balcony-solar-global-market-overview) — 地域別の市場の状況
+- 중국 베란다 태양광: 표준·정책·내수 시장(2027년)
+- 중국 베란다 태양광: 표준·정책·내수 시장(2027년)
+- 중국 제조사는 베란다 태양광 장비를 해외에 판매하고 있으며, 이 수출 이야기는 같은 주제 묶음의 다른 페이지에서 다룹니다. 이 페이지는 중국 내수 시장을 다룹니다. 2026년 5월에 발행된 단체 표준, 베란다를 언급하지 않는 전국 계통 연계 규정, 한 회사에서 나온 판매 전망입니다. 여기에 인용한 모든 출처는 PromptQuorum이 2026년 12월 23일에 읽었으며, 법률 자문이 아닙니다.
+- 중국 최초의 베란다 태양광 표준 T/GEA 001-2026은 2026년 5월 21일 발행(OFweek 보도)됐습니다. 전국 규정은 찾지 못했고 판매량은 한 회사의 전망입니다.
+- 제조 거점으로서의 중국과 구분해 중국 내 보급 상황을 살피려는 베란다 태양광 시장 관찰자와 구매 검토자
+- **PromptQuorum이 2026년 12월 23일에 읽은 출처에서 중국의 베란다 태양광 전국 규정은 찾지 못했습니다. 최초의 베란다 표준 T/GEA 001-2026은 업계 매체 OFweek에 따르면 2026년 5월 21일 발행된 단체 표준이며, 판매량은 한 회사의 전망일 뿐입니다.**
+- 중국에 베란다 태양광 표준이나 내수 시장이 있습니까?
+- 중국에는 최초의 베란다 태양광 단체 표준 T/GEA 001-2026이 있습니다. 업계 매체 [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)에 따르면 상하이시 한 구의 협회가 2026년 5월 21일 발행했습니다(2026년 12월 23일에 읽음, 표준 본문은 PromptQuorum이 읽지 않았습니다). 베란다형 또는 플러그인 태양광을 언급하는 전국 규정은 PromptQuorum이 찾지 못했습니다. 유일한 판매 수치(2024년 약 1,000세트, 2025년
+- T/GEA 001-2026은 상하이시 한 구의 협회가 2026년 5월 21일 발행한 베란다 태양광 단체 표준입니다([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 2026년 5월 25일 기준).
+- 전국 수준: 국가에너지국의 2025년 1월 [분산형 태양광 발전 관리 방법](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)에는 베란다형·플러그인 시스템 언급이 없습니다(2026년 12월 23일에 본문을 읽음, 법률 자문 아님).
+- 예정: 국가에너지국의 베란다 태양광 표준 2건. 목표 연도는 2026년([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) 또는 2027년([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html))으로 중국 매체마다 다릅니다.
+- 판매량: 약 1,000세트(2024년), 약 10,000세트(2025년), 100,000세트 이상(2026년)은 OFweek이 전한 Trina 국내 브랜드의 전망이며 공식 수치가 아닙니다.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)(2026년 9월 21일)가 꼽은 장벽: 가정용 전기요금이 유럽의 5분의 1~4분의 1, 고층 주택, 관리 주체의 엄격한 규정.
+- PromptQuorum이 읽은 것과 읽지 못한 것
+- 중국 최초의 베란다 태양광 표준 T/GEA 001-2026은 [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)(2026년 5월 25일)에 따르면 상하이시 민항구 녹색에너지산업발전촉진협회가 2026년 5월 21일 발행했습니다. 표준 본문은 PromptQuorum이 읽지 않았습니다.
+- OFweek은 주도 기관으로 중국 분산형 태양광·저장 브랜드 연맹, 산둥성 태양에너지산업협회, 허난성 산업발전연구협회 신에너지위원회를, 주요 기초 기업으로 Hoymiles(昱能科技)와 Trina Solar의 국내 브랜드 天合富家를 꼽았습니다.
+- 국가에너지국의 2025년 1월 [분산형 태양광 발전 관리 방법](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)에는 베란다형·플러그인 시스템 언급이 없습니다. 공공 계통에 연결하는 가정용 시스템은 건설 전에 전력망 회사에 신청하고 그 의견을 받습니다(2026년 12월 23일에 본문을 읽음, 법률 자문 아님).
+- [국가발전개혁위원회 136호 문건](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)은 2025년 6월 1일 이후 가동하는 신규 풍력·태양광 프로젝트를 시장가격 체계로 옮깁니다. OFweek과 제조사 블로그는 이로 인해 가정용 태양광의 계통 판매 수익성이 약해지고 자가소비가 유리해졌다고 주장합니다.
+- 2024~2026년의 약 1,000 / 약 10,000 / 100,000세트 이상이라는 수치는 OFweek이 전한 Trina 국내 브랜드의 전망입니다. 공식 또는 독립된 수치는 찾지 못했습니다.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)(2026년 9월 21일)는 내수가 소규모 상업 사용자에게 집중되어 있다고 전하며, 장벽으로 낮은 가정용 전기요금, 고층 주택, 관리 주체의 규정, 낮은 인지도를 꼽았습니다.
+- PromptQuorum이 읽은 것과 읽지 못한 것
+- **PromptQuorum은 아래 출처를 2026년 12월 23일에 읽었습니다. T/GEA 001-2026의 본문은 읽지 못했습니다. 전국 단체 표준 플랫폼(ttbz.org.cn)이 게이트웨이 시간 초과 오류를 반환했기 때문에, 발행 기관·날짜·기초 기관은 표준 자체가 아니라 업계 매체 OFweek 기사에 근거합니다.** [OFweek(2026년 5월 25일)](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)은 협회가 2026년 5월 21일 표준을 발행했다고 전하며,
+- **2026년 5월 21일 상하이시 민항구 녹색에너지산업발전촉진협회가 T/GEA 001-2026(\'阳台光伏质量与安全评价技术规范\', 베란다 태양광 품질·안전 평가 기술 규범)을 발행했습니다. OFweek은 이를 베란다형 태양광 발전 시스템을 구체적으로 겨냥한 중국 최초의 표준이라고 설명합니다.** OFweek에 따르면 설계, 생산, 설치, 검수에 대한 기술 요건과 안전 평가 규칙을 정합니다(출처: [OFweek, 2026년 5월 25일](https://solar.ofweek.com/2026-05/ART-260008-8120-306
+- OFweek은 주도 기관으로 중국 분산형 태양광·저장 브랜드 연맹, 산둥성 태양에너지산업협회, 허난성 산업발전연구협회 신에너지위원회를, 주요 기초 기업으로 Hoymiles(昱能科技)와 Trina Solar의 국내 브랜드 天合富家(\'Trina Household\')를 꼽았습니다. 또한 NEA가 예정한 업종 표준은 이후에 나올 것으로 보이며, 이 단체 표준을 그 선행 표준으로 소개합니다.
+- 기사는 이 문서를 단체 표준으로 설명합니다. PromptQuorum이 읽은 출처 중 T/GEA 001-2026을 강제 표준이라고 한 곳은 없으며, 출력 상한이나 계통 연계 요건이 들어 있는지도 그 출처들로는 알 수 없습니다.
+- **국가에너지국의 분산형 태양광 발전 관리 방법(国能发新能规〔2025〕7号, 2025년 1월 17일 발행)에는 베란다형·플러그인 시스템 언급이 없습니다.** 가정용 시스템 전반을 다룹니다. 자연인의 가정용 시스템은 자기 주택이나 마당을 사용하며 380 V 이하로 공공 계통에 연결합니다(제4조). 사업자는 전량 판매, 전량 자가소비, 잉여 판매형 자가소비 중에서 고릅니다(제5조). 그리고 건설을 시작하기 전에 계통 연계를 신청하고 전력망 회사의 의견을 받습니다(제17조). 출처: [NEA 관리 방법, 국무원 공보](https://ww
+- NEA의 베란다 태양광 에너지 업종 표준 2건이 준비 중입니다. \'阳台光伏发电系统技术要求\'(기술 요건)와 \'阳台光伏发电系统应用技术规范\'(응용 기술 규범)입니다. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)은 중국건축과학연구원이 기초를 주도하고, GoodWe([GoodWe 프로필](/ko/balcony-solar/goodwe-balcony-solar))가 주요 참여 기초 기업으로서 2026년 4월 1일 두 번째 작업 회의를 개최했으며,
+- 중국의 태양광 강제 국가 표준은 모듈 단위 규칙이며 베란다 규칙이 아닙니다. [신화통신(2026년 5월 26일)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html)은 국가시장감독관리총국이 승인한 모듈 안전과 명판 표시에 관한 강제 표준 2건을 전합니다. [TaiyangNews(2026년 9월 10일)](https://taiyangnews.info/markets/china-clarifies-new-mandatory-solar-pv-standard
+- **2025년 2월 9일 공표된 국가발전개혁위원회·국가에너지국의 136호 문건(发改价格〔2025〕136号)은 신규 풍력·태양광 프로젝트가 계통에 내보내는 전력이 원칙적으로 모두 전력 시장에 들어가 그곳에서 가격이 정해진다고 규정합니다. 2025년 6월 1일 이후 가동하는 프로젝트에는 입찰에 기반한 \'기제 전가(机制电价)\'가 적용됩니다.** 출처: [국가발전개혁위원회 통지](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html), 2026년 12월 23일에 읽음. 
+- OFweek은 이 개편이 가정용 태양광의 \'잉여를 팔고 보조를 받는\' 모델을 약화시키고 자가소비형 시스템을 유리하게 했다고 주장하며, 간쑤성 입찰 결과로 kWh당 0.1954위안을 제시합니다. 제조사 블로그 [CNCOB(2025년 11월 4일)](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking-off)도 같은 주장을 폅니다. 둘 다 비공식 저자의 해석이며 통지 자체에는 베란다 태양광 언급이 없습니다. 개편 약 1년 뒤에 표준이 나온 것은 이 시간 순서와 모순되지 않
+- **PromptQuorum이 찾은 내수 판매 추정치는 Trina Solar의 국내 브랜드 天合富家의 것뿐입니다. 중국의 베란다 태양광은 2024년 약 1,000세트, 2025년 약 10,000세트이며, 2026년은 이 브랜드의 표현으로 \'100,000세트 이상일 가능성이 더 높다\'고 합니다.** [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)은 이를 브랜드의 예상(\'天合富家预计\')으로 전하며 단위를 세트(套)로 밝힙니다. 제조사 블로그 [CNC
+- 2026년 수치는 집계가 아니라 전망입니다. PromptQuorum은 2026년 판매 데이터를 찾지 못했습니다. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)는 Trina Household 담당자가 베란다 태양광 시장은 아직 초기이며 설치·검수의 명확한 표준이 없다고 말했다고 전합니다. OFweek은 독일에 등록된 시스템이 100만 대를 넘었다는 점(2025년 중반)을 중국 시장이 향할 수 있는 방향의 참고
+- 2024~2026년 수치는 Trina 국내 브랜드의 전망(OFweek, 2026년 5월 25일 보도)에서만 나옵니다. 공식 또는 독립된 통계는 찾지 못했으며 2026년 수치는 전망입니다.
+- **[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)(인민일보 온라인 전재, 2026년 9월 21일)는 중국의 베란다 태양광이 현재 가정보다 소규모 상업·산업 사용자를 겨냥한다고 전하며, 업계 관계자의 말로 네 가지 제약을 꼽습니다. 가정용 전기요금이 유럽의 5분의 1~4분의 1이라는 점, 베란다가 막힌 고층 주택이 많다는 점, 관리 주체가 외관 변경을 엄격히 통제한다는 점, 수익성과 설치 규칙에 대한 소비자 
+- 제조사 블로그도 같은 양상을 설명합니다. [Sunrover(2025년 7월 23일)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173)는 자사가 아는 설치 사례가 주로 상점과 작은 식당이고, 중국에는 베란다 태양광에 대한 별도의 지원 정책이나 계통 연계 규격이 없으며, 그래서 허가 없이 계통으로 역류하지 않도록 역류 방지 장치를 쓴다고 적었습니다. [OFweek](h
+- 모두가 내수 시장을 기대하는 것은 아닙니다. 모듈 제조사 Ooitech은 2026년 7월 10일, 전력망 회사가 안정적인 공급을 유지하고 전기가 상대적으로 싸기 때문에 중국의 베란다 태양광에 그리 낙관적이지 않다고 썼습니다([Ooitech](https://ko.ooitech.com/what-is-balcony-solar-a-plug-and-play-pv-system-explained.html)). China City Daily 기사는 중국신에너지전력투융자연맹의 펑펑 사무총장이 저장 장치를 결합한 태양광이 가격 동등성에 이르는 202
+- **이 페이지는 중국을 베란다 태양광의 내수 시장으로 다룹니다. 베란다 태양광 장비를 해외에 파는 중국 제조사의 이야기는 별개이며 같은 주제 묶음의 다른 페이지에서 다룹니다.** 해당 페이지들은 중국 태양광 수출 부가세 환급 폐지([투자 회수 페이지](/ko/balcony-solar/balcony-solar-payback-worth-it)) 같은 수출 주제를 다루며, 중국 가정이 베란다 태양광을 설치하는 상황을 설명하지 않습니다.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)는 가정용 태양광·저장 시장에 진입하는 중국 기업으로 Bull(2026년 9월 초 인버터 제조사 Aifu New Energy 인수 완료), DJI(베를린 가전 전시회에서 베란다 태양광 저장 시스템 선보임), Anker Innovations(5월 베란다 태양광 저장 제품 출시), BYD, Trina 국내 브랜드(베란다용 시리즈 \'省电王\')를 듭니다. 기사는 이 
+- 한국어 보도([g-enews, 2026년 11월 2일](https://www.g-enews.com/article/Global-Biz/2026/11/2026110116192519100c8c1c064d_1))는 사우스차이나모닝포스트(SCMP)를 인용해, 저장성 업체 Era Solar가 2026년 7월부터 양산 중인 약 2 kg, 1.5 m²의 초경량 도심 아파트 베란다용 태양광 패널을 캔톤페어에서 전면에 내세웠고 해외 바이어의 주문이 이어지고 있다고 전합니다. 이 보도는 수출용 제품에 관한 것이며 중국 내수 판매 데이터를 담고 있지 않
+- 네, 단체 표준이 있습니다. T/GEA 001-2026이며 [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)(2026년 5월 25일)에 따르면 상하이시 민항구 녹색에너지산업발전촉진협회가 2026년 5월 21일 발행했습니다. 표준 본문은 PromptQuorum이 읽지 않았고, 읽은 출처 중 강제 표준이라고 한 곳은 없습니다.
+- 중국의 베란다 태양광 표준은 누가 기초했습니까?
+- OFweek은 주도 기관으로 중국 분산형 태양광·저장 브랜드 연맹, 산둥성 태양에너지산업협회, 허난성 산업발전연구협회 신에너지위원회를, 주요 기초 기업으로 Hoymiles와 Trina Solar의 국내 브랜드 天合富家를 꼽았습니다. 표준 본문은 읽지 않았습니다.
+- 베란다형·플러그인 태양광을 언급하는 전국 규정은 PromptQuorum이 찾지 못했습니다. 국가에너지국의 2025년 1월 17일자 [분산형 태양광 발전 관리 방법](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)은 계통에 연결하는 가정용 시스템이 건설 전에 전력망 회사에 신청하고 그 의견을 받도록 요구하며(제17조), 베란다는 언급하지 않습니다. 플러그인 키트가 현지에서 어떻게 취급되는지는 읽은 출처로는 알 수 없습니다. 현지 전력망 회사에 문의하십시
+- NEA의 베란다 태양광 에너지 업종 표준 2건이 기초 중입니다. [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)(2026년 4월 7일)은 2026년 안에 공표될 예정이라고, [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)(2026년 5월 25일)은 완성 예정을 2027년이라고 전합니다. 공표된 본문은 PromptQuorum이 찾지 못했습니다.
+- 왜 지금 중국에서 베란다 태양광이 거론됩니까?
+- OFweek과 제조사 블로그는 2025년 6월 1일 이후 가동하는 신규 풍력·태양광 프로젝트를 시장가격 체계로 옮긴 [국가발전개혁위원회 136호 문건](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)과 연결합니다. 이는 그들의 해석이며 통지 자체에는 베란다 태양광 언급이 없습니다.
+- 중국의 베란다 태양광 내수 시장은 얼마나 큽니까?
+- 공식 수치는 찾지 못했습니다. Trina의 국내 브랜드는 2024년 약 1,000세트, 2025년 약 10,000세트, 2026년 100,000세트 이상을 전망합니다(OFweek 보도). 제조사 블로그는 독립된 출처 없이 이 수치를 되풀이합니다.
+- [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)(2026년 9월 21일)는 수요가 현재 소규모 상업 사용자에게 집중되어 있고, 가정은 낮은 전기요금, 베란다가 막힌 고층 주택, 관리 주체의 규정, 낮은 인지도에 막혀 있다고 전합니다.
+- 이것은 중국의 베란다 태양광 수출 사업과 같은 이야기입니까?
+- 아닙니다. 이 페이지는 내수 보급을 다룹니다. 베란다 태양광을 해외에 파는 중국 제조사는 별개의 주제이며 같은 주제 묶음의 다른 페이지에서 다룹니다.
+- [2026년 베란다 태양광, 정말 본전을 뽑을까?](/ko/balcony-solar/balcony-solar-payback-worth-it) — 중국 태양광 수출 부가세 환급 폐지와 장비 가격을 다룹니다
+- [EcoFlow vs. Anker vs. Zendure: 발코니 태양광 생태계 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 발코니용 배터리 생태계 3종 비교
+- [베란다 태양광 발전은 합법인가? 국가별 법적 지위 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide) — 전 세계 법규 동향
+- [발코니 태양광 글로벌 시장 개요(2026년)](/ko/balcony-solar/balcony-solar-global-market-overview) — 지역별 시장 현황
+- Energia solar de varanda na China: normas, política e mercado interno (2027)
+- Energia solar de varanda na China: normas e mercado (2027)
+- Fabricantes chineses vendem equipamentos de energia solar de varanda no exterior, e essa história de exportação é tratada em outras páginas deste grupo temático. Esta página trata do mercado interno da China: uma norma de associação publicada em maio de 2026, regras nacionais de conexão à rede que n
+- A primeira norma chinesa de solar de varanda, T/GEA 001-2026, saiu em 21 de maio de 2026 (segundo a OFweek). Sem regra nacional achada; vendas: projeção.
+- Observadores do mercado de energia solar de varanda e compradores que avaliam a adoção interna na China, distinta do papel da China como polo de fabricação
+- energia solar de varanda china mercado interno
+- energia solar de varanda China
+- norma solar de varanda China
+- mercado solar de varanda China
+- **Nas fontes que a PromptQuorum leu em 23 de dezembro de 2026, a China não tem norma nacional de solar de varanda. Sua primeira norma, T/GEA 001-2026, é de associação, de 21 de maio de 2026, segundo a OFweek; as vendas são projeção de uma empresa.**
+- A China tem normas ou um mercado interno de energia solar de varanda?
+- A China tem uma primeira norma de associação para energia solar de varanda, T/GEA 001-2026, emitida em 21 de maio de 2026 por uma associação de um distrito de Xangai, segundo o site especializado [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (lido em 23 de dezembro de 2026
+- T/GEA 001-2026, uma norma de associação sobre solar de varanda, emitida em 21 de maio de 2026 por uma associação de um distrito de Xangai (segundo a [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html), 25 de maio de 2026).
+- Nível nacional: as [medidas sobre fotovoltaica distribuída](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) da Administração Nacional de Energia de janeiro de 2025 não mencionam sistemas de varanda nem plug-in (texto lido em 23 de dezembro de 2026; não é aconselhamento juríd
+- Previsto: duas normas da Administração Nacional de Energia sobre solar de varanda; veículos chineses indicam 2026 ([China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)) ou 2027 ([OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)) como ano-alvo.
+- Vendas: cerca de 1.000 conjuntos (2024), 10.000 (2025) e 100.000 ou mais (2026) são uma projeção da marca doméstica da Trina, relatada pela OFweek, não um número oficial.
+- Obstáculos citados pelo [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de setembro de 2026): preços de eletricidade residencial de um quinto a um quarto dos europeus, prédios altos e regras rígidas das administradoras de condomínio.
+- O que a PromptQuorum leu e o que não conseguiu ler
+- A primeira norma chinesa de solar de varanda
+- Regras nacionais e normas previstas
+- O impulsionador político: Documento nº 136
+- Quem compra e o que freia a adoção
+- Polo de fabricação x mercado interno
+- A primeira norma chinesa de solar de varanda, T/GEA 001-2026, foi emitida em 21 de maio de 2026 pela Associação de Promoção do Desenvolvimento da Indústria de Energia Verde do Distrito de Minhang, em Xangai, segundo a [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 de ma
+- A OFweek cita a China Distributed Solar-Storage Brand Alliance, a Shandong Solar Energy Industry Association e o Comitê de Novas Energias da Associação de Pesquisa para o Desenvolvimento Industrial da Província de Henan como organizações principais, com a Hoymiles (昱能科技) e a marca doméstica da Trina
+- As [medidas sobre fotovoltaica distribuída](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) da Administração Nacional de Energia de janeiro de 2025 não mencionam sistemas de varanda nem plug-in; sistemas domésticos conectados à rede pública pedem a conexão à concessionária e
+- O [Documento nº 136 da NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html) leva os novos projetos eólicos e solares colocados em operação a partir de 1º de junho de 2025 a uma precificação de mercado; a OFweek e blogs de fabricantes sustentam que isso enfraquece a rentabilidade
+- Os 1.000 / 10.000 / 100.000+ conjuntos de 2024 a 2026 são uma projeção da marca doméstica da Trina relatada pela OFweek; não foi encontrado nenhum número oficial ou independente.
+- O [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de setembro de 2026) diz que a demanda interna se concentra em pequenos usuários comerciais e lista como obstáculos os preços baixos da eletricidade residencial, prédios altos, regras das administr
+- O que a PromptQuorum leu e o que não conseguiu ler
+- **A PromptQuorum leu as fontes citadas abaixo em 23 de dezembro de 2026. Não leu o texto da T/GEA 001-2026: a plataforma nacional de normas de associação (ttbz.org.cn) devolveu um erro de tempo limite do gateway, de modo que emissor, data e redatores vêm do site especializado OFweek, não da norma em
+- A primeira norma chinesa de solar de varanda
+- **Em 21 de maio de 2026, a Associação de Promoção do Desenvolvimento da Indústria de Energia Verde do Distrito de Minhang, em Xangai, emitiu a T/GEA 001-2026 («阳台光伏质量与安全评价技术规范», a Especificação técnica de avaliação de qualidade e segurança da fotovoltaica de varanda), que a OFweek descreve como a pr
+- A OFweek cita a China Distributed Solar-Storage Brand Alliance, a Shandong Solar Energy Industry Association e o Comitê de Novas Energias da Associação de Pesquisa para o Desenvolvimento Industrial da Província de Henan como organizações principais, e a Hoymiles (昱能科技) e a marca doméstica da Trina S
+- O artigo descreve o documento como uma norma de associação. Nenhuma fonte lida pela PromptQuorum descreve a T/GEA 001-2026 como obrigatória, e essas fontes não mostram se ela contém limites de potência ou requisitos de conexão à rede.
+- Regras nacionais e normas previstas
+- **As medidas da Administração Nacional de Energia sobre fotovoltaica distribuída (国能发新能规〔2025〕7号, emitidas em 17 de janeiro de 2025) não mencionam sistemas de varanda nem plug-in.** Elas cobrem sistemas domésticos em geral: um sistema doméstico de pessoa física usa a própria residência ou quintal e 
+- Duas normas do setor de energia da NEA sobre solar de varanda estão em preparação: «阳台光伏发电系统技术要求» (requisitos técnicos) e «阳台光伏发电系统应用技术规范» (especificação de aplicação). A [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) relata que a China Academy of Building Research lide
+- As normas nacionais obrigatórias chinesas de fotovoltaica são regras de módulo, não regras de varanda. A [Xinhua (26 de maio de 2026)](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html) relata duas normas obrigatórias sobre segurança de módulos e marcação da placa de ident
+- O impulsionador político: Documento nº 136
+- **O Documento nº 136 da NDRC e da NEA (发改价格〔2025〕136号), publicado em 9 de fevereiro de 2025, estabelece que a eletricidade injetada na rede por novos projetos eólicos e solares deve, em princípio, entrar toda no mercado de eletricidade e formar preço ali; para projetos colocados em operação a partir
+- A OFweek sustenta que a reforma minou o modelo de «vender o excedente em troca de subsídio» do solar doméstico e favoreceu sistemas de autoconsumo, e cita um resultado de leilão em Gansu de 0,1954 yuan por kWh; o blog de fabricante [CNCOB (4 de novembro de 2025)](https://cn-cob.com/blog-detail/balco
+- **A única estimativa de vendas internas que a PromptQuorum encontrou vem da marca doméstica da Trina Solar (天合富家): cerca de 1.000 conjuntos de solar de varanda na China em 2024, cerca de 10.000 em 2025 e, nas palavras dela, mais provavelmente mais de 100.000 em 2026.** A [OFweek](https://solar.ofwee
+- O número de 2026 é uma previsão, não uma contagem; a PromptQuorum não encontrou dados de vendas de 2026. O [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cita um representante da Trina Household que afirma que o mercado de solar de varanda ainda está
+- Os números de 2024 a 2026 vêm apenas da marca doméstica da Trina (relatados pela OFweek em 25 de maio de 2026); nenhuma estatística oficial ou independente foi encontrada, e o número de 2026 é uma projeção.
+- Quem compra e o que freia a adoção
+- **O [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html), uma republicação do People\'s Daily Online de 21 de setembro de 2026, diz que o solar de varanda na China hoje atende pequenos usuários comerciais e industriais, e não famílias, e cita pessoas do se
+- Blogs de fabricantes descrevem o mesmo padrão. A [Sunrover (23 de julho de 2025)](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173) diz que os projetos instalados que ela conhece são principalmente lojas e pequenos restaurantes,
+- Nem todos esperam um mercado doméstico. A fabricante de módulos Ooitech escreveu em 10 de julho de 2026 que não está tão otimista com o solar de varanda na China porque as concessionárias mantêm fornecimento estável e a eletricidade é relativamente barata ([Ooitech](https://pt.ooitech.com/what-is-ba
+- Polo de fabricação x mercado interno
+- **Esta página trata a China como mercado interno de energia solar de varanda. Fabricantes chineses que vendem equipamentos de solar de varanda no exterior são outra história, tratada em outras páginas deste grupo temático.** Essas páginas abordam temas de exportação, como o fim do reembolso do IVA n
+- O [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cita empresas chinesas entrando no mercado de fotovoltaica doméstica e armazenamento: Bull (que concluiu no início de setembro de 2026 a aquisição da fabricante de inversores Aifu New Energy), DJI (um 
+- A China tem uma norma de energia solar de varanda?
+- Sim, uma norma de associação: T/GEA 001-2026, emitida em 21 de maio de 2026 pela Associação de Promoção do Desenvolvimento da Indústria de Energia Verde do Distrito de Minhang, em Xangai, segundo a [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (25 de maio de 2026). A Promp
+- Quem redigiu a norma chinesa de solar de varanda?
+- A OFweek cita a China Distributed Solar-Storage Brand Alliance, a Shandong Solar Energy Industry Association e o Comitê de Novas Energias da Associação de Pesquisa para o Desenvolvimento Industrial da Província de Henan como organizações principais, com a Hoymiles e a marca doméstica da Trina Solar 
+- A energia solar de varanda é legal na China?
+- A PromptQuorum não encontrou nenhuma regra nacional que mencione energia solar de varanda ou plug-in. As [medidas sobre fotovoltaica distribuída](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html) da Administração Nacional de Energia de 17 de janeiro de 2025 exigem que sistemas
+- A China terá uma norma nacional de solar de varanda?
+- Duas normas do setor de energia da NEA sobre solar de varanda estão em redação. A [China.com](https://m.tech.china.com/articles/20260407/202604071840648.html) (7 de abril de 2026) relata publicação prevista dentro de 2026; a [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html) (2
+- Por que se fala agora de energia solar de varanda na China?
+- A OFweek e blogs de fabricantes ligam o tema ao [Documento nº 136 da NDRC](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html), que leva os novos projetos eólicos e solares colocados em operação a partir de 1º de junho de 2025 a uma precificação de mercado. É a interpretação deles; o
+- Qual é o tamanho do mercado interno de solar de varanda na China?
+- Nenhum número oficial foi encontrado. A marca doméstica da Trina projeta cerca de 1.000 conjuntos em 2024, 10.000 em 2025 e mais de 100.000 em 2026 (relatado pela OFweek); blogs de fabricantes repetem esses números sem fontes independentes.
+- Quem compra energia solar de varanda na China?
+- O [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) (21 de setembro de 2026) diz que a demanda hoje se concentra em pequenos usuários comerciais, e que as famílias são freadas por preços baixos de eletricidade, prédios altos com varandas fechadas, regra
+- Isso é o mesmo que o negócio de exportação de solar de varanda da China?
+- Não. Esta página trata da adoção interna; fabricantes chineses que vendem solar de varanda no exterior são outro tema, tratado em outras páginas deste grupo temático.
+- [A Energia Solar de Varanda Vale a Pena em 2026?](/pt/balcony-solar/balcony-solar-payback-worth-it) — trata do fim do reembolso do IVA na exportação de fotovoltaica da China e dos preços dos equipamentos
+- [EcoFlow vs. Anker vs. Zendure: comparativo do ecossistema de energia solar de varanda](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — comparativo de três ecossistemas de baterias para varanda
+- [A energia solar de varanda é legal? Guia de status por país](/pt/balcony-solar/is-balcony-solar-legal-country-guide) — acompanhamento jurídico global
+- [Panorama do mercado global de energia solar de varanda (2026)](/pt/balcony-solar/balcony-solar-global-market-overview) — situação do mercado região por região
+- 中国阳台光伏：团体标准、政策与国内市场（2027年）
+- 中国阳台光伏：团体标准、政策与国内市场（2027年）
+- 中国厂商向海外销售阳台光伏设备，这部分出口情况在本专题的其他页面中介绍。本页只谈中国国内市场：2026年5月发布的一项团体标准、没有提到阳台的国家层面并网规定，以及仅出自一家企业的销量预测。文中引用的每一个来源，PromptQuorum均于2026年12月23日阅读；本文不构成法律意见。
+- 中国首个阳台光伏团体标准T/GEA 001-2026于2026年5月21日发布（据OFweek报道）。未发现国家层面规定；销量数据仅为一家企业的预测。
+- 关注中国国内阳台光伏普及情况（而非中国的制造角色）的市场观察者与采购者
+- **据PromptQuorum于2026年12月23日阅读的来源，中国没有国家层面的阳台光伏规定。首个阳台光伏标准T/GEA 001-2026是2026年5月21日发布的团体标准（据行业网站OFweek），销量数据只是一家企业的预测。**
+- 中国有首个阳台光伏团体标准T/GEA 001-2026。据行业网站[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)报道，该标准由上海市一个区的协会于2026年5月21日发布（2026年12月23日阅读；PromptQuorum未读到标准全文）。PromptQuorum没有找到提及阳台光伏或插电式光伏的国家层面规定。仅有的销量数据（2024年约1,000套、2025年约10,000套、2026年10万套以上）是天合富家（天合光能旗下国内品牌）的预测，并非官方数据。
+- T/GEA 001-2026是上海市一个区的协会于2026年5月21日发布的阳台光伏团体标准（据[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)，2026年5月25日）。
+- 国家层面：国家能源局2025年1月的[分布式光伏发电开发建设管理办法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)没有提到阳台或插电式系统（2026年12月23日阅读全文；不构成法律意见）。
+- 预期：国家能源局的两项阳台光伏标准；中国媒体给出的目标年份是2026年（[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)）或2027年（[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)）。
+- 销量：约1,000套（2024年）、约10,000套（2025年）、10万套以上（2026年）是OFweek转述的天合富家预测，并非官方数字。
+- [中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）提到的障碍：居民电价只有欧洲的五分之一至四分之一、高层住宅多、物业管理规定严格。
+- 据[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日），中国首个阳台光伏标准T/GEA 001-2026由上海市闵行区绿色能源产业发展促进会于2026年5月21日发布。PromptQuorum未读到标准全文。
+- OFweek称，牵头单位为中国分布式光储品牌联盟、山东省太阳能行业协会和河南省产业发展研究会新能源专业委员会，主要起草企业包括昱能科技（Hoymiles）和天合光能旗下国内品牌天合富家。
+- 国家能源局2025年1月的[分布式光伏发电开发建设管理办法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)没有提到阳台或插电式系统；接入公共电网的户用系统需在建设前向电网企业申请并取得其意见（2026年12月23日阅读全文；不构成法律意见）。
+- [国家发展改革委136号文](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)将2025年6月1日起投产的新增风电、光伏项目纳入市场化电价机制；OFweek和厂商博客认为，这削弱了户用光伏上网售电的收益，并推动了自发自用。
+- 2024至2026年约1,000／约10,000／10万套以上的数字，是OFweek转述的天合富家预测；未找到官方或独立数据。
+- [中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）称，国内需求集中在小型工商业用户，并列出居民电价低、高层住宅、物业规定和认知度低等障碍。
+- **PromptQuorum于2026年12月23日阅读了下列来源。T/GEA 001-2026的全文没有读到：全国团体标准信息平台（ttbz.org.cn）返回了网关超时错误，因此发布机构、日期和起草单位来自行业网站OFweek的报道，而非标准本身。** [OFweek（2026年5月25日）](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)报道称协会于2026年5月21日发布该标准，并以“套”为单位给出销量，数字归属于天合富家的预测。文章标题称其为行业标准，正文称其为团体标准。[China.com（2026年4
+- **2026年5月21日，上海市闵行区绿色能源产业发展促进会发布T/GEA 001-2026（《阳台光伏质量与安全评价技术规范》），OFweek称这是中国首个专门针对阳台光伏系统的标准。** 据OFweek，该标准对设计、生产、安装和验收规定了技术要求和安全评价规则（来源：[OFweek，2026年5月25日](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)；PromptQuorum未读到标准全文）。
+- OFweek称，牵头单位为中国分布式光储品牌联盟、山东省太阳能行业协会和河南省产业发展研究会新能源专业委员会，主要起草企业包括昱能科技（Hoymiles）和天合光能旗下国内品牌天合富家（“Trina Household”）。OFweek还提到，NEA计划中的行业标准预计稍后发布，并将这项团体标准描述为其先行标准。
+- 文章将该文件描述为团体标准。PromptQuorum读到的来源中，没有一个称T/GEA 001-2026为强制性标准，这些来源也没有显示其中是否含有功率上限或并网要求。
+- **国家能源局《分布式光伏发电开发建设管理办法》（国能发新能规〔2025〕7号，2025年1月17日印发）没有提到阳台或插电式系统。** 该办法适用于一般户用系统：自然人户用系统使用自有住宅或庭院，以380伏及以下接入公共电网（第四条）；业主可选择全额上网、全部自发自用或自发自用余电上网（第五条）；项目须在开工建设前提交并网申请并取得电网企业的意见（第十七条）。来源：[NEA管理办法，国务院公报](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)，2026年12月23日阅读。办法未说明插电式套装是否
+- NEA的两项阳台光伏能源行业标准正在编制：《阳台光伏发电系统技术要求》和《阳台光伏发电系统应用技术规范》。[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)报道称，中国建筑科学研究院牵头起草，固德威（GoodWe，[固德威简介](/zh/balcony-solar/goodwe-balcony-solar)）是主要参编企业并承办了2026年4月1日的第二次工作会议，计划2026年内发布，产品认证预计在2026年5至6月；[OFweek](https://solar.ofweek.com/202
+- 中国的强制性国家光伏标准是组件层面的规则，而非阳台规则。[新华社（2026年5月26日）](https://www.news.cn/fortune/20260526/e54831ba3ff84f5099ea78c2c23f6392/c.html)报道了经国家市场监督管理总局批准的两项强制性标准，涉及组件安全和铭牌标识；[TaiyangNews（2026年9月10日）](https://taiyangnews.info/markets/china-clarifies-new-mandatory-solar-pv-standards)依据工业和信息化部2026年9月7日的问答报道，能效类标准自20
+- **国家发展改革委、国家能源局2025年2月9日发布的136号文（发改价格〔2025〕136号）规定，新增风电、光伏项目上网电量原则上全部进入电力市场、通过市场形成价格；2025年6月1日起投产的项目适用基于竞价的“机制电价”。** 来源：[国家发展改革委通知](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)，2026年12月23日阅读。这是一项覆盖面很广的可再生能源电价改革，并不是针对阳台光伏的措施。
+- OFweek认为，这项改革削弱了户用光伏“卖余电、领补贴”的模式，推动了自发自用型系统，并引用甘肃一次竞价结果为每千瓦时0.1954元；厂商博客[CNCOB（2025年11月4日）](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking-off)持相同观点。两者都是非官方作者的解读，通知本身没有提到阳台光伏。标准在改革约一年后出现，与这一时间线相符，但PromptQuorum将其视为相关性，而非有据可查的因果。
+- **PromptQuorum找到的唯一国内销量估计出自天合光能旗下国内品牌天合富家：中国阳台光伏2024年约1,000套，2025年约10,000套，2026年按其说法“更可能超过10万套”。** [OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)将其作为品牌预期（“天合富家预计”）转述，单位为套。厂商博客[CNCOB](https://cn-cob.com/blog-detail/balcony-solar-is-quietly-taking-off)和[Ooitech](https://www.o
+- 2026年的数字是预测，不是统计；PromptQuorum没有找到2026年的销售数据。[中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)引述天合富家相关负责人的话，称阳台光伏市场仍处早期，安装和验收尚无明确标准。OFweek把德国登记的系统超过100万套（2025年年中）作为中国市场可能走向的参照；这一比较是作者的角度，不是本页的结论。
+- 2024至2026年的数字仅出自天合富家（天合光能旗下国内品牌）的预测（OFweek，2026年5月25日报道）；未找到官方或独立统计，2026年的数字是预测。
+- **[中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（转载自人民网，2026年9月21日）称，中国的阳台光伏目前主要面向小型工商业用户而非家庭，并引述业内人士列出四项制约：居民电价只有欧洲的五分之一至四分之一；阳台封闭的高层住宅占比高；物业对外立面改动管控严格；消费者对收益和安装规则了解不足。** PromptQuorum于2026年12月23日阅读了该文。
+- 厂商博客描述了相同的情形。[Sunrover（2025年7月23日）](https://www.sunroverpv.com/blog/balcony-photovoltaics-are-popular-where-are-the-opportunities-in-the-chinese-market_b173)称，其了解的已安装项目主要是商铺和小餐馆，中国尚未出台针对阳台光伏的专门扶持政策或并网规范，因此系统使用防逆流装置，避免未经许可向电网送电。[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)补
+- 并非所有人都看好国内市场。组件厂商Ooitech在2026年7月10日写道，其对中国阳台光伏并不十分乐观，因为电网企业供电稳定、电价相对较低（[Ooitech](https://www.ooitech.com/what-is-balcony-solar-a-plug-and-play-pv-system-explained.html)）。中国城市报的文章引述中国新能源电力投融资联盟秘书长彭澎的看法，预计在光储实现平价的2028年前后出现新的增长窗口。
+- **本页把中国当作阳台光伏的国内市场来讲。向海外销售阳台光伏设备的中国厂商是另一回事，本专题的其他页面另行介绍。** 那些页面谈的是出口相关话题，例如中国光伏出口增值税退税取消（[回本周期页面](/zh/balcony-solar/balcony-solar-payback-worth-it)），并不描述中国家庭安装阳台光伏的情况。
+- [中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)列出了进入户用光储市场的中国企业：公牛集团（2026年9月初完成对逆变器厂商爱孚新能源的收购）、大疆（在柏林消费电子展上展示阳台光储系统）、安克创新（5月推出阳台光储产品）、比亚迪，以及天合富家（阳台系列“省电王”）。文章把这些动作的很大一部分与欧洲需求联系起来；PromptQuorum没有找到这些产品在中国的销售数据。
+- 有，是团体标准：T/GEA 001-2026，据[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日），由上海市闵行区绿色能源产业发展促进会于2026年5月21日发布。PromptQuorum未读到标准全文，读到的来源也都没有称其为强制性标准。
+- OFweek称，牵头单位为中国分布式光储品牌联盟、山东省太阳能行业协会和河南省产业发展研究会新能源专业委员会，主要起草企业包括昱能科技（Hoymiles）和天合光能旗下国内品牌天合富家。标准全文未读到。
+- PromptQuorum没有找到提及阳台光伏或插电式光伏的国家层面规定。国家能源局2025年1月17日的[分布式光伏发电开发建设管理办法](https://www.gov.cn/gongbao/2025/issue_11946/202503/content_7015853.html)要求接入电网的户用系统在建设前向电网企业申请并取得其意见（第十七条），并未提到阳台。读到的来源没有说明插电式套装在当地如何对待；请向当地电网企业咨询。本文不构成法律意见。
+- NEA的两项阳台光伏能源行业标准正在起草。[China.com](https://m.tech.china.com/articles/20260407/202604071840648.html)（2026年4月7日）报道计划2026年内发布；[OFweek](https://solar.ofweek.com/2026-05/ART-260008-8120-30688411.html)（2026年5月25日）给出预计2027年完成。PromptQuorum没有找到已发布的文本。
+- OFweek和厂商博客将其与[国家发展改革委136号文](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html)联系起来，该文将2025年6月1日起投产的新增风电、光伏项目纳入市场化电价机制。这是它们的解读；通知本身没有提到阳台光伏。
+- 没有找到官方数字。天合富家（天合光能旗下国内品牌）预测2024年约1,000套、2025年约10,000套、2026年10万套以上（OFweek转述）；厂商博客在没有独立来源的情况下重复了这些数字。
+- [中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)（2026年9月21日）称，目前需求集中在小型工商业用户，家庭则受限于电价低、阳台封闭的高层住宅、物业规定和认知度低。
+- 不是。本页谈的是国内普及；向海外销售阳台光伏的中国厂商是另一个话题，本专题的其他页面另行介绍。
+- [2026年阳台光伏真的划算吗?](/zh/balcony-solar/balcony-solar-payback-worth-it) — 介绍中国光伏出口增值税退税取消与设备价格
+- [EcoFlow vs. Anker vs. Zendure：阳台光伏储能生态系统对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 三个阳台储能生态系统的对比
+- [阳台光伏合法吗?各国法律状态指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide) — 全球法规追踪
+- [阳台光伏全球市场概览（2026年）](/zh/balcony-solar/balcony-solar-global-market-overview) — 按地区划分的市场现状
