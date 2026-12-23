@@ -105,7 +105,7 @@ jobs:
             exit 1
           fi
 
-          if grep -q "alternates.*languages" src/app/layout.tsx; then
+          if grep -q "alternates.*languages" src/components/SiteRootLayout.tsx; then
             echo "  ✓ Language alternates in root layout"
           else
             echo "  ❌ ERROR: Language alternates not in layout!"

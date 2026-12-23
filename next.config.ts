@@ -89,6 +89,9 @@ const nextConfig: NextConfig = {
     '/api/search-index/*': ['./generated-corpus/search-*.json'],
   },
   experimental: {
+    // One root layout per language folder (src/app/(en), src/app/de, …) for a server-side
+    // <html lang>; unmatched URLs then need app/global-not-found.tsx.
+    globalNotFound: true,
     cpus: 1,
     workerThreads: false,
     webpackMemoryOptimizations: true,

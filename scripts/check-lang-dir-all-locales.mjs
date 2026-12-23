@@ -2,7 +2,7 @@
 // Read-only: verify <html lang> and dir are correct on every locale. No writes.
 // Node 18+ (global fetch).
 
-const SITE = 'https://www.promptquorum.com';
+const SITE = process.env.PQ_BASE_URL || 'https://www.promptquorum.com';
 
 // One representative article slug per locale path. EN has no prefix.
 // Pick a slug that exists in ALL locales (a Wave-shared local-llms article is safest).

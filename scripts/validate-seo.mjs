@@ -64,7 +64,7 @@ function warn(msg) {
 
 // Check 1: Verify <html lang> is dynamic, not hardcoded
 function checkHtmlLangAttribute() {
-  const layoutPath = path.join(srcDir, 'app', 'layout.tsx')
+  const layoutPath = path.join(srcDir, 'components', 'SiteRootLayout.tsx')
   const content = fs.readFileSync(layoutPath, 'utf-8')
 
   if (content.includes('lang="en"')) {
@@ -130,7 +130,7 @@ function checkClientComponentProps() {
 
 // Check 4: Verify server pages read searchParams and pass initialLang
 function checkServerPages() {
-  const appDir = path.join(srcDir, 'app')
+  const appDir = path.join(srcDir, 'app', '(en)')
 
   for (const pagePath of MULTILINGUAL_PAGES) {
     const fullPath = path.join(appDir, pagePath)
@@ -174,7 +174,7 @@ function checkServerPages() {
 
 // Check 5: Verify hreflang alternates
 function checkHrefLangAlternates() {
-  const appDir = path.join(srcDir, 'app')
+  const appDir = path.join(srcDir, 'app', '(en)')
   const hreflanFiles = [
     'page.tsx',
     'blog/page.tsx',
