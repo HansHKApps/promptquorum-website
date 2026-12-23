@@ -14,39 +14,39 @@ const IMAGES_DIR = path.join(process.cwd(), 'public', 'images')
 const SPECS = {
   en: {
     title: 'Yuma: Balcony Solar Company Profile',
-    highlights: ['Founded 2020, says Yuma', 'Ships to Germany, Austria, France', 'Sells other brands’ inverters, storage'],
+    highlights: ['Founded 2020, says Yuma', 'Yuma ships to DE, AT, FR', 'Shop lists other brands’ inverters'],
   },
   de: {
-    title: 'Yuma: Unternehmensprofil Balkonkraftwerke',
-    highlights: ['Gegründet 2020, laut Yuma', 'Versand: DE, AT und FR', 'Verkauft Technik anderer Marken'],
+    title: 'Yuma: Unternehmensprofil im Balkonsolar-Markt',
+    highlights: ['Gegründet 2020, laut Yuma', 'Versand laut Yuma: DE, AT, FR', 'Shop führt Technik anderer Marken'],
   },
   fr: {
     title: 'Yuma : profil de l’entreprise de solaire de balcon',
-    highlights: ['Fondée en 2020, selon Yuma', 'Livraison : DE, AT et FR', 'Vend des marques tierces'],
+    highlights: ['Fondée en 2020, selon Yuma', 'Livraison selon Yuma : DE, AT, FR', 'Boutique : marques tierces'],
   },
   es: {
-    title: 'Yuma: perfil de la empresa de energía solar de balcón',
-    highlights: ['Fundada en 2020, según Yuma', 'Envíos a DE, AT y FR', 'Vende marcas de terceros'],
+    title: 'Yuma: perfil de la empresa de solar de balcón',
+    highlights: ['Fundada en 2020, según Yuma', 'Envíos según Yuma: DE, AT, FR', 'Su tienda lista marcas de terceros'],
   },
   pt: {
     title: 'Yuma: perfil da empresa de energia solar de varanda',
-    highlights: ['Fundada em 2020, diz a Yuma', 'Envio: DE, AT e FR', 'Vende marcas de terceiros'],
+    highlights: ['Fundada em 2020, diz a Yuma', 'Envio, diz a Yuma: DE, AT, FR', 'A loja lista marcas de terceiros'],
   },
   ar: {
-    title: 'Yuma — ملف تعريفي لشركة الطاقة الشمسية للشرفات',
-    highlights: ['تأسست 2020 بحسب Yuma', 'شحن إلى ألمانيا، النمسا، فرنسا', 'تبيع منتجات علامات أخرى'],
+    title: 'Yuma: ملف تعريفي لشركة الطاقة الشمسية للشرفات',
+    highlights: ['تأسست 2020 بحسب Yuma', 'شحن بحسب Yuma: ألمانيا، النمسا، فرنسا', 'متجرها يعرض علامات أخرى'],
   },
   ja: {
-    title: 'Yuma:ベランダ太陽光\n企業の概要',
-    highlights: ['2020年設立、ケルン拠点', '独・墺・仏へ配送(Yuma記載)', '他社製インバーター等を販売'],
+    title: 'Yuma:ベランダ太陽光発電\n企業プロフィール',
+    highlights: ['Yuma記載:2020年設立', '独・墺・仏へ配送(Yuma記載)', 'Yumaの店は他社製機器を掲載'],
   },
   zh: {
     title: 'Yuma:阳台太阳能公司简介',
-    highlights: ['据Yuma:2020年成立于科隆', '发货至德国、奥地利、法国', '销售其他品牌逆变器储能'],
+    highlights: ['据Yuma:2020年成立', '据Yuma:发货德奥法', '其商店列出他牌逆变器'],
   },
   ko: {
     title: 'Yuma: 발코니 태양광\n기업 프로필',
-    highlights: ['2020년 설립, 쾰른 본사', '독일·오스트리아·프랑스 배송', '타사 인버터·저장 장치 판매'],
+    highlights: ['2020년 설립(Yuma 기재)', 'Yuma 배송: DE·AT·FR', '쇼핑몰이 타사 제품 게재'],
   },
 }
 

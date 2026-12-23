@@ -138658,7 +138658,7 @@
       {
         "field": "en.metaDescription",
         "old": "Company profile for Yuma: history, ownership, and product range in the balcony solar market.",
-        "new": "Yuma GmbH profile: founded in 2020 in Cologne, managing directors, store, shipping to Germany, Austria and France, and shop brands, per Yuma’s own pages."
+        "new": "Yuma GmbH profile: founded 2020, based in Cologne, managing directors, store, shipping to Germany, Austria and France, shop brands, per Yuma’s own pages."
       },
       {
         "field": "de.seoTitle",
@@ -138748,7 +138748,7 @@
       {
         "field": "ko.metaDescription",
         "old": "Yuma의 기업 프로필입니다. 연혁, 소유 구조, 발코니 태양광 시장에서의 제품 라인업을 다룹니다.",
-        "new": "Yuma GmbH 프로필: 2020년 쾰른에서 설립, 경영진, 매장, 독일·오스트리아·프랑스 배송, 쇼핑몰의 브랜드를 Yuma 자체 페이지 기준으로 정리했습니다."
+        "new": "Yuma GmbH 프로필: 2020년 설립, 쾰른 본사, 경영진, 매장, 독일·오스트리아·프랑스 배송, 쇼핑몰의 브랜드를 Yuma 자체 페이지 기준으로 정리했습니다."
       }
     ],
     "reason": "Full refresh: primary-source company profile (legal notice, press page, shipping, store), attributed claims, 11 FAQs, sources list, DE meta aligned to köln/solar/gmbh/store queries",
