@@ -111,7 +111,7 @@ const L = {
   "PromptQuorum Guide"
  ],
  "ja": [
-  "FableCutレビュー：動画編集",
+  "FableCutレビュー：AI編集",
   [
    "エージェントが編集",
    "MIT（公式サイト記載）",

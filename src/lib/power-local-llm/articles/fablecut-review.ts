@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Latest release v1.24.0, published on GitHub on 12 December 2026; the repository\'s latest commit is dated 20 December 2026',
           'Run it with `npx -y fablecut` (Node 22 or newer, per the same page) or open the hosted Studio in Chrome, Edge, Brave or Arc',
           'The whole edit is one project.json timeline file, editable by the UI, by hand, or by an agent over MCP or REST',
-          'Maintained by an individual GitHub account; PromptQuorum found no privacy policy, terms or company page on 23 December 2026',
+          'The GitHub repository is owned by an individual account; PromptQuorum found no privacy policy, terms or company page on 23 December 2026',
           `The GitHub repository ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) shows ${st.en('fablecut')} stars`,
         ],
         updatedDate: '2026-12',
@@ -145,7 +145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-fablecut',
         title: 'Who Should Use FableCut?',
-        content: 'Whether FableCut fits depends on whether you want an AI agent driving part of your video edit, and whether you are comfortable with a solo-maintained project for which PromptQuorum found no published privacy policy.',
+        content: 'Whether FableCut fits depends on whether you want an AI agent driving part of your video edit, and whether you are comfortable with a project whose GitHub repository is owned by an individual account and for which PromptQuorum found no published privacy policy.',
         subsections: [
           {
             title: 'Use FableCut if',
@@ -262,7 +262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Neueste Version v1.24.0, am 12. Dezember 2026 auf GitHub veröffentlicht; der jüngste Commit im Repository stammt vom 20. Dezember 2026',
           'Start mit `npx -y fablecut` (Node 22 oder neuer, laut derselben Seite) oder über das gehostete Studio in Chrome, Edge, Brave oder Arc',
           'Der gesamte Schnitt ist eine project.json-Timeline-Datei, bearbeitbar per UI, von Hand oder durch einen Agenten über MCP oder REST',
-          'Von einem einzelnen GitHub-Konto gepflegt; PromptQuorum fand am 23. Dezember 2026 weder Datenschutzerklärung noch Nutzungsbedingungen noch Firmenseite',
+          'Das GitHub-Repository gehört einem einzelnen Konto; PromptQuorum fand am 23. Dezember 2026 weder Datenschutzerklärung noch Nutzungsbedingungen noch Firmenseite',
           `Das GitHub-Repository ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) zeigt ${st.de('fablecut')} Sterne`,
         ],
         updatedDate: '2026-12',
@@ -365,7 +365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-fablecut',
         title: 'Für wen eignet sich FableCut?',
-        content: 'Ob FableCut passt, hängt davon ab, ob Sie einen KI-Agenten einen Teil Ihres Videoschnitts steuern lassen möchten und ob Sie mit einem von einer einzelnen Person gepflegten Projekt zurechtkommen, für das PromptQuorum keine Datenschutzerklärung fand.',
+        content: 'Ob FableCut passt, hängt davon ab, ob Sie einen KI-Agenten einen Teil Ihres Videoschnitts steuern lassen möchten und ob Sie mit einem Projekt zurechtkommen, dessen GitHub-Repository einem einzelnen Benutzerkonto gehört und für das PromptQuorum keine Datenschutzerklärung fand.',
         subsections: [
           {
             title: 'Nutzen Sie FableCut, wenn',
@@ -482,7 +482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Dernière version v1.24.0, publiée sur GitHub le 12 décembre 2026 ; le dernier commit du dépôt date du 20 décembre 2026',
           'Lancement avec `npx -y fablecut` (Node 22 ou plus récent, selon la même page) ou via le Studio hébergé dans Chrome, Edge, Brave ou Arc',
           'L\'intégralité du montage est un seul fichier de timeline project.json, modifiable par l\'interface, à la main ou par un agent via MCP ou REST',
-          'Maintenu par un compte GitHub individuel ; PromptQuorum n\'a trouvé ni politique de confidentialité, ni conditions d\'utilisation, ni page d\'entreprise le 23 décembre 2026',
+          'Le dépôt GitHub appartient à un compte individuel ; PromptQuorum n\'a trouvé ni politique de confidentialité, ni conditions d\'utilisation, ni page d\'entreprise le 23 décembre 2026',
           `Le dépôt GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) affiche ${st.fr('fablecut')} étoiles`,
         ],
         updatedDate: '2026-12',
@@ -585,7 +585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-fablecut',
         title: 'À qui s\'adresse FableCut ?',
-        content: 'FableCut convient ou non selon que vous voulez qu\'un agent IA pilote une partie de votre montage vidéo, et que vous soyez à l\'aise avec un projet maintenu par une seule personne et pour lequel PromptQuorum n\'a pas trouvé de politique de confidentialité.',
+        content: 'FableCut convient ou non selon que vous voulez qu\'un agent IA pilote une partie de votre montage vidéo, et que vous soyez à l\'aise avec un projet dont le dépôt GitHub appartient à un compte individuel et pour lequel PromptQuorum n\'a pas trouvé de politique de confidentialité.',
         subsections: [
           {
             title: 'Utilisez FableCut si',
@@ -702,7 +702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Última versión v1.24.0, publicada en GitHub el 12 de diciembre de 2026; la última confirmación del repositorio es del 20 de diciembre de 2026',
           'Se ejecuta con `npx -y fablecut` (Node 22 o posterior, según la misma página) o con el Studio alojado en Chrome, Edge, Brave o Arc',
           'Toda la edición es un único archivo de línea de tiempo project.json, que se puede modificar desde la interfaz, a mano o con un agente por MCP o REST',
-          'Lo mantiene una cuenta individual de GitHub; PromptQuorum no encontró política de privacidad, condiciones de uso ni página de empresa el 23 de diciembre de 2026',
+          'El repositorio de GitHub pertenece a una cuenta individual; PromptQuorum no encontró política de privacidad, condiciones de uso ni página de empresa el 23 de diciembre de 2026',
           `El repositorio de GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) muestra ${st.es('fablecut')} estrellas`,
         ],
         updatedDate: '2026-12',
@@ -796,7 +796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Instalación local: según la página de inicio, el servidor se ejecuta en tu propio equipo y solo escucha en 127.0.0.1, de modo que tus medios permanecen en una carpeta local; el archivo [SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md) indica que exponerlo en una red local es una opción explícita (`HOST=0.0.0.0`) y que la API REST no tiene autenticación',
           'Studio alojado: según la [documentación de Studio](https://fablecut.space/docs/studio/), los clips se leen desde la carpeta donde están y los archivos no se suben; en Firefox, Safari y teléfonos, Studio guarda una copia de cada clip en el almacenamiento del navegador, que este puede borrar',
           'Uso de red que documenta el sitio: según la página de inicio, dos funciones tocan la red, el botón «+ URL» (descarga un archivo que pegas) y la eliminación de fondo con IA, que descarga su modelo desde un CDN la primera vez que se usa; la documentación describe además una pestaña Music que busca música de licencia libre en Openverse',
-          'Corrección de seguridad: las notas de versión de [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1) (2 de diciembre de 2026) indican que un archivo de proyecto manipulado podía ejecutar script en el editor al abrirse, y piden actualizar antes de abrir proyectos que no hayas creado tú',
+          'Corrección de seguridad: las notas de versión de [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1) (2 de diciembre de 2026) indican que un archivo de proyecto preparado a propósito podía ejecutar script en el editor al abrirse, y piden actualizar antes de abrir proyectos que no hayas creado tú',
           'Política de privacidad, condiciones de uso, aviso legal, página de empresa: PromptQuorum no encontró ninguna en fablecut.space el 23 de diciembre de 2026. El pie enlaza a GitHub, Docs, Discord, correo, Releases, Status, Security y la licencia MIT; direcciones como /privacy, /terms e /imprint devolvieron «no encontrado»',
           'Ninguna de las páginas que PromptQuorum leyó menciona un nombre de empresa, una dirección registrada ni un país; el responsable es la cuenta individual de GitHub «ronak-create»',
         ],
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-fablecut',
         title: '¿Para quién es FableCut?',
-        content: 'FableCut encaja o no según si quieres que un agente de IA maneje parte de tu edición de vídeo y si te sirve un proyecto mantenido por una sola persona y sin política de privacidad que PromptQuorum haya encontrado.',
+        content: 'FableCut encaja o no según si quieres que un agente de IA maneje parte de tu edición de vídeo y si te sirve un proyecto cuyo repositorio de GitHub pertenece a una cuenta individual y para el que PromptQuorum no encontró política de privacidad.',
         subsections: [
           {
             title: 'Usa FableCut si',
@@ -922,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Versão mais recente v1.24.0, publicada no GitHub em 12 de dezembro de 2026; o último commit do repositório é de 20 de dezembro de 2026',
           'Roda com `npx -y fablecut` (Node 22 ou mais recente, segundo a mesma página) ou pelo Studio hospedado no Chrome, Edge, Brave ou Arc',
           'Toda a edição é um único arquivo de linha do tempo project.json, que pode ser alterado pela interface, à mão ou por um agente via MCP ou REST',
-          'Mantido por uma conta individual do GitHub; o PromptQuorum não encontrou política de privacidade, termos de uso nem página de empresa em 23 de dezembro de 2026',
+          'O repositório do GitHub pertence a uma conta individual; o PromptQuorum não encontrou política de privacidade, termos de uso nem página de empresa em 23 de dezembro de 2026',
           `O repositório do GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) mostra ${st.pt('fablecut')} estrelas`,
         ],
         updatedDate: '2026-12',
@@ -1016,7 +1016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Instalação local: segundo a página de início, o servidor roda na sua própria máquina e só escuta em 127.0.0.1, de modo que sua mídia fica em uma pasta local; o arquivo [SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md) indica que expor a uma rede local é uma opção explícita (`HOST=0.0.0.0`) e que a API REST não tem autenticação',
           'Studio hospedado: segundo a [documentação do Studio](https://fablecut.space/docs/studio/), os clipes são lidos da pasta onde estão e os arquivos não são enviados; no Firefox, Safari e celulares, o Studio guarda uma cópia de cada clipe no armazenamento do navegador, que ele pode limpar',
           'Uso de rede documentado pelo site: segundo a página de início, dois recursos usam a rede, o botão "+ URL" (baixa um arquivo que você cola) e a remoção de fundo com IA, que baixa seu modelo de um CDN no primeiro uso; a documentação descreve também uma aba Music que busca músicas de licença livre no Openverse',
-          'Correção de segurança: as notas de versão da [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1) (2 de dezembro de 2026) informam que um arquivo de projeto manipulado podia executar script no editor ao ser aberto, e pedem para atualizar antes de abrir projetos que você não criou',
+          'Correção de segurança: as notas de versão da [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1) (2 de dezembro de 2026) informam que um arquivo de projeto preparado para isso podia executar script no editor ao ser aberto, e pedem para atualizar antes de abrir projetos que você não criou',
           'Política de privacidade, termos de uso, aviso legal, página de empresa: o PromptQuorum não encontrou nenhum em fablecut.space em 23 de dezembro de 2026. O rodapé leva a GitHub, Docs, Discord, e-mail, Releases, Status, Security e à licença MIT; endereços como /privacy, /terms e /imprint retornaram "não encontrado"',
           'Nenhuma das páginas que o PromptQuorum leu menciona nome de empresa, endereço registrado ou país; o responsável é a conta individual do GitHub "ronak-create"',
         ],
@@ -1025,7 +1025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-fablecut',
         title: 'Para quem é o FableCut?',
-        content: 'O FableCut serve ou não conforme você queira que um agente de IA conduza parte da sua edição de vídeo e se aceite um projeto mantido por uma só pessoa e sem política de privacidade que o PromptQuorum tenha encontrado.',
+        content: 'O FableCut serve ou não conforme você queira que um agente de IA conduza parte da sua edição de vídeo e se aceite um projeto cujo repositório do GitHub pertence a uma conta individual e para o qual o PromptQuorum não encontrou política de privacidade.',
         subsections: [
           {
             title: 'Use o FableCut se',
@@ -1142,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '最新バージョンはv1.24.0で、GitHubでの公開日は2026年12月12日、リポジトリの最新コミットは2026年12月20日',
           '`npx -y fablecut`（同ページによるとNode 22以降）か、Chrome・Edge・Brave・Arcで使えるホスト版Studioで実行できます',
           '編集内容はすべて単一のタイムラインファイルproject.jsonで、UI、手作業、またはエージェントがMCPやRESTで変更できます',
-          '個人のGitHubアカウントが保守しており、PromptQuorumは2026年12月23日時点でプライバシーポリシー、利用規約、会社情報のページを見つけられませんでした',
+          'GitHubリポジトリは個人アカウントのもので、PromptQuorumは2026年12月23日に読み取った範囲ではプライバシーポリシー、利用規約、会社情報のページを見つけられませんでした',
           `GitHubリポジトリ（[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)）のスター数は${st.ja('fablecut')}です`,
         ],
         updatedDate: '2026-12',
@@ -1174,7 +1174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '最新バージョン：v1.24.0。[GitHub Releases](https://github.com/ronak-create/FableCut/releases)によると公開日は2026年12月12日で、リポジトリの最新コミットは2026年12月20日です',
           'コマンド1つでインストール（`npx -y fablecut`、Node 22以降）するか、インストール不要のホスト版Studio（[studio.fablecut.space](https://studio.fablecut.space)）を使えます',
           'サイトによると、クリップのファイルはオンラインにアップロードされません。ネットワークを使う2つの機能も記載されています。詳しくは[FableCutの料金・ライセンス・プライバシー](#fablecut-pricing-license)をご覧ください',
-          'PromptQuorumは2026年12月23日時点で、fablecut.spaceやリポジトリにプライバシーポリシー、利用規約、会社名を見つけられませんでした',
+          'PromptQuorumは2026年12月23日に読み取った範囲では、fablecut.spaceやリポジトリにプライバシーポリシー、利用規約、会社名を見つけられませんでした',
           `GitHubリポジトリ（[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)）のスター数は${st.ja('fablecut')}です`,
         ],
       },
@@ -1189,7 +1189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '保守者：GitHubリポジトリは組織ではなく個人アカウント「ronak-create」のもので、PromptQuorumが2026年12月23日に読み取ったどのページにも会社名や所在地の記載はありません',
           '前提条件：[fablecut.space/start](https://fablecut.space/start/)によると、ローカルインストールにはNode 22以降とChromium系ブラウザが必要です。PATHに[ffmpeg](https://ffmpeg.org)があるとエクスポートが速くなりますが、必須ではありません',
         ],
-        note: '公式MCPレジストリによると、FableCutは`io.github.ronak-create/fablecut`として登録されており（2026年12月23日時点でバージョン1.24.0が最新）、リポジトリにはClaude Codeプラグイン定義と、3つのスキル（edit-video、motion-graphics、remake-reel）を含むskillsフォルダがあります。',
+        note: '公式MCPレジストリによると、FableCutは`io.github.ronak-create/fablecut`として登録されており（2026年12月23日に読み取った内容ではバージョン1.24.0が最新と表示）、リポジトリにはClaude Codeプラグイン定義と、3つのスキル（edit-video、motion-graphics、remake-reel）を含むskillsフォルダがあります。',
       },
       features: {
         id: 'what-fablecut-does',
@@ -1224,7 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '入手経路': 'リリースノート（GitHub）', '入手方法': '[github.com/ronak-create/FableCut/releases](https://github.com/ronak-create/FableCut/releases)' },
           { '入手経路': 'ソースコード（GitHub）', '入手方法': '[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)' },
         ],
-        note: '2026年12月23日時点で、GitHubの最新リリース、npmの「fablecut」パッケージ、公式MCPレジストリはいずれもバージョン**1.24.0**を示していました。GitHubによると公開日は2026年12月12日、リポジトリの最新コミットは2026年12月20日です。GitHubにはv1.19.0（2026年11月19日）からv1.24.0までの10リリースが載っています。他のエージェントクライアント（Codex、Gemini CLI、Cursor、opencode、Amp）は、それぞれ1行コマンドまたはJSON設定が[fablecut.space/start](https://fablecut.space/start/)にあります。[Studioのドキュメント](https://fablecut.space/docs/studio/)によると、StudioはパスやURLからの取り込み、リファレンス解析、ノイズ除去を除く機能をカバーしており、それらはローカルインストールが必要です。リポジトリのREADMEには簡体字中国語、日本語、スペイン語、ブラジルポルトガル語の翻訳へのリンクがあり、日本語のREADME（docs/i18n/README.ja.md）も用意されています。ドイツ語、フランス語、韓国語、アラビア語の翻訳はPromptQuorumが2026年12月23日に見つけられませんでした。サイトがデータの扱いについて書いている内容は[FableCutの料金・ライセンス・プライバシー](#fablecut-pricing-license)にまとめています。',
+        note: '2026年12月23日に読み取った内容では、GitHubの最新リリース、npmの「fablecut」パッケージ、公式MCPレジストリはいずれもバージョン**1.24.0**を示していました。GitHubによると公開日は2026年12月12日、リポジトリの最新コミットは2026年12月20日です。GitHubにはv1.19.0（2026年11月19日）からv1.24.0までの10リリースが載っています。他のエージェントクライアント（Codex、Gemini CLI、Cursor、opencode、Amp）は、それぞれ1行コマンドまたはJSON設定が[fablecut.space/start](https://fablecut.space/start/)にあります。[Studioのドキュメント](https://fablecut.space/docs/studio/)によると、StudioはパスやURLからの取り込み、リファレンス解析、ノイズ除去を除く機能をカバーしており、それらはローカルインストールが必要です。リポジトリのREADMEには簡体字中国語、日本語、スペイン語、ブラジルポルトガル語の翻訳へのリンクがあり、日本語のREADME（docs/i18n/README.ja.md）も用意されています。ドイツ語、フランス語、韓国語、アラビア語の翻訳はPromptQuorumが2026年12月23日に見つけられませんでした。サイトがデータの扱いについて書いている内容は[FableCutの料金・ライセンス・プライバシー](#fablecut-pricing-license)にまとめています。',
       },
       pricingLicense: {
         id: 'fablecut-pricing-license',
@@ -1232,12 +1232,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**FableCut自身のスタートページによると、FableCutは無料です。** 2026年12月23日に読み取ったこのページには、MITライセンス、個人・商用とも無料、アカウント不要、テレメトリなし、後から有料プランが登場することもないと書かれています。ユーザーが負担するのは、編集を指示するために接続するAIエージェントやLLMプロバイダーの費用です（Anthropic、OpenAI、Googleなどが各自の利用分を請求します）。PromptQuorumはソフトウェアをテストしておらず、これらの記載を確認できません。',
         items: [
           'ライセンス：[MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE)。リポジトリのLICENSEファイルとGitHubのライセンス欄によると、寛容なオープンソースライセンスです',
-          'PromptQuorumは2026年12月23日時点で、fablecut.spaceやリポジトリに、サブスクリプション、買い切り、アプリ内課金を見つけられませんでした。ホームページのフッターには任意の寄付ページ「Buy me a coffee」へのリンクがあります',
+          'PromptQuorumは2026年12月23日に読み取った範囲では、fablecut.spaceやリポジトリに、サブスクリプション、買い切り、アプリ内課金を見つけられませんでした。ホームページのフッターには任意の寄付ページ「Buy me a coffee」へのリンクがあります',
           'ローカルインストール：スタートページによると、サーバーは自分のマシンで動作し127.0.0.1でのみ待ち受けるため、メディアはローカルフォルダにとどまります。[SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md)には、ローカルネットワークへの公開は明示的な設定（`HOST=0.0.0.0`）で、REST APIに認証はないと書かれています',
           'ホスト版Studio：[Studioのドキュメント](https://fablecut.space/docs/studio/)によると、クリップは置かれているフォルダから読み込まれ、ファイルはアップロードされません。Firefox、Safari、スマートフォンでは、Studioは各クリップのコピーをブラウザのストレージに保存し、ブラウザがそれを消去することがあります',
           'サイトが記載しているネットワーク利用：スタートページによると、ネットワークに触れる機能は2つあります。貼り付けたファイルをダウンロードする「+ URL」ボタンと、初回利用時にCDNからモデルを取得するAI背景除去です。ドキュメントには、Openverseからライセンスが自由な音楽を検索するMusicタブも記載されています',
           'セキュリティ修正：[v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1)（2026年12月2日）のリリースノートによると、細工されたプロジェクトファイルは開いたときにエディタ内でスクリプトを実行できる状態でした。自分で作成していないプロジェクトを開く前にアップデートするよう案内されています',
-          'プライバシーポリシー、利用規約、法的表示、会社ページ：PromptQuorumは2026年12月23日時点でfablecut.spaceにいずれも見つけられませんでした。フッターはGitHub、Docs、Discord、メール、Releases、Status、Security、MITライセンスへのリンクで、/privacy、/terms、/imprintなどのアドレスは「見つかりません」を返しました',
+          'プライバシーポリシー、利用規約、法的表示、会社ページ：PromptQuorumは2026年12月23日に読み取った範囲ではfablecut.spaceにいずれも見つけられませんでした。フッターはGitHub、Docs、Discord、メール、Releases、Status、Security、MITライセンスへのリンクで、/privacy、/terms、/imprintなどのアドレスは「見つかりません」を返しました',
           'PromptQuorumが読み取ったどのページにも、会社名、登録住所、国の記載はありません。保守者は個人のGitHubアカウント「ronak-create」です',
         ],
         note: 'FableCutの法的責任者が誰かによって法務、コンプライアンス、データ所在地の要件が左右される場合、PromptQuorumが2026年12月23日に読み取ったページからは会社も管轄も特定できませんでした。頼る前に、プロジェクトの[連絡先](mailto:hello@fablecut.space)または[GitHubのissue](https://github.com/ronak-create/FableCut/issues)で直接確認してください。',
@@ -1245,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-fablecut',
         title: 'FableCutはどんな人向け？',
-        content: 'FableCutが合うかどうかは、動画編集の一部をAIエージェントに任せたいか、そして1人が保守し、PromptQuorumがプライバシーポリシーを見つけられなかったプロジェクトで構わないかで決まります。',
+        content: 'FableCutが合うかどうかは、動画編集の一部をAIエージェントに任せたいか、そしてGitHubリポジトリが個人アカウントのもので、PromptQuorumがプライバシーポリシーを見つけられなかったプロジェクトで構わないかで決まります。',
         subsections: [
           {
             title: 'FableCutが向いている人',
@@ -1259,7 +1259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: '見送る、または他を探したほうがよい人',
             list: [
-              'ツールの背後にプライバシーポリシーや社名が必要な場合。PromptQuorumは2026年12月23日時点で、fablecut.spaceにもGitHubリポジトリにもどちらも見つけられませんでした',
+              'ツールの背後にプライバシーポリシーや社名が必要な場合。PromptQuorumは2026年12月23日に読み取った範囲では、fablecut.spaceにもGitHubリポジトリにもどちらも見つけられませんでした',
               'エージェント機能のない、従来のマウスとタイムラインの編集ソフトが欲しい場合。FableCutの設計は、エージェントが編集できる`project.json`ファイルが前提です',
               'MCP対応のAIエージェント（Claude、Codex、Gemini CLI、Cursor、opencode、Amp）をまだ使えない場合。なければFableCutは単なるブラウザ上のエディタで、本来想定されたエージェント主導のワークフローにはなりません',
               'エディタをネットワークに公開するつもりの場合。SECURITY.mdには、信頼できないネットワーク向けの強化はされておらず、REST APIに認証はないと書かれています',
@@ -1289,7 +1289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'FableCutは無料ですか？', a: '2026年12月23日に読み取ったスタートページによると、はい。MITライセンス、個人・商用とも無料、アカウント不要、テレメトリなし、後から有料プランが登場することもないと書かれています。ほかにかかる費用は、接続するAIエージェントやLLMプロバイダーの利用料で、各提供元が別に請求します。' },
           { q: 'FableCutで動くAIエージェントは？', a: '[fablecut.space/start](https://fablecut.space/start/)によると、Claude Code、Claude Desktop、Codex、Gemini CLI、Cursor、opencode、Ampの設定コマンドが記載されており、MCPクライアントなら接続できます。公式MCPレジストリにはio.github.ronak-create/fablecutとして登録されています。' },
           { q: 'FableCutは動画ファイルをオンラインにアップロードしますか？', a: 'スタートページによると、ローカルサーバーは127.0.0.1でのみ待ち受け、メディアはローカルフォルダにとどまります。Studioのドキュメントにはクリップのファイルはアップロードされないとあります。サイトが記載しているネットワーク利用は2つで、「+ URL」ダウンロードボタンと、任意のAI背景除去のためにCDNからモデルを取得する処理です。PromptQuorumは未テストです。' },
-          { q: 'FableCutにプライバシーポリシーはありますか？', a: 'PromptQuorumは2026年12月23日時点で、fablecut.spaceにもリポジトリにもプライバシーポリシー、利用規約、会社ページを見つけられませんでした。フッターのリンクはGitHub、Docs、Discord、メール、Releases、Status、Security、MITライセンスのみで、プロジェクトの背後にある会社も管轄も特定できませんでした。' },
+          { q: 'FableCutにプライバシーポリシーはありますか？', a: 'PromptQuorumは2026年12月23日に読み取った範囲では、fablecut.spaceにもリポジトリにもプライバシーポリシー、利用規約、会社ページを見つけられませんでした。フッターのリンクはGitHub、Docs、Discord、メール、Releases、Status、Security、MITライセンスのみで、プロジェクトの背後にある会社も管轄も特定できませんでした。' },
           { q: 'FableCutのライセンスは？', a: 'リポジトリの[LICENSEファイル](https://github.com/ronak-create/FableCut/blob/main/LICENSE)によると、MITです。' },
           { q: 'FableCutはどうやってインストールしますか？', a: '`npx -y fablecut`を実行するとlocalhost:7777でエディタが開きます（fablecut.space/startによるとNode 22以降とChromium系ブラウザが必要）。あるいは、Chrome・Edge・Brave・Arcで[studio.fablecut.space](https://studio.fablecut.space)のホスト版Studioを、インストールなしで開けます。' },
           { q: 'FableCutの最新バージョンは？まだ更新されていますか？', a: 'GitHubでは最新リリースがv1.24.0で、公開日は2026年12月12日、リポジトリの最新コミットは2026年12月20日です（2026年12月23日に読み取った内容）。それ以降の変更はこのレビューの対象外です。' },
@@ -1362,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '最新版本为 v1.24.0，GitHub 发布日期为 2026年12月12日；仓库最近一次提交为 2026年12月20日',
           '可用 `npx -y fablecut` 运行（同一页面称需要 Node 22 或更高版本），或在 Chrome、Edge、Brave、Arc 中使用托管的 Studio',
           '整个剪辑就是一个时间线文件 project.json，可通过界面、手动或由智能体经 MCP 或 REST 修改',
-          '由 GitHub 个人账号维护；PromptQuorum 在 2026年12月23日 没有找到隐私政策、使用条款或公司页面',
+          'GitHub 仓库属于个人账号；PromptQuorum 在 2026年12月23日 没有找到隐私政策、使用条款或公司页面',
           `GitHub 仓库（[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)）显示有 ${st.zh('fablecut')} 个星标`,
         ],
         updatedDate: '2026-12',
@@ -1465,7 +1465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-fablecut',
         title: 'FableCut 适合谁？',
-        content: 'FableCut 是否适合你，取决于你是否想让 AI 智能体来驱动部分视频剪辑，以及你能否接受由一个人维护、且 PromptQuorum 没有找到隐私政策的项目。',
+        content: 'FableCut 是否适合你，取决于你是否想让 AI 智能体来驱动部分视频剪辑，以及你能否接受GitHub 仓库属于个人账号、且 PromptQuorum 没有找到隐私政策的项目。',
         subsections: [
           {
             title: '适合使用 FableCut 的情况',
@@ -1582,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'أحدث إصدار v1.24.0 نُشر على GitHub في 12 ديسمبر 2026، وآخر إيداع في المستودع بتاريخ 20 ديسمبر 2026',
           'يُشغَّل بالأمر `npx -y fablecut` (Node 22 أو أحدث بحسب الصفحة نفسها) أو عبر Studio المستضاف في Chrome أو Edge أو Brave أو Arc',
           'التحرير كاملاً ملف خط زمني واحد هو project.json، يمكن تعديله من الواجهة أو يدوياً أو بوكيل عبر MCP أو REST',
-          'يديره حساب فردي على GitHub؛ ولم تجد PromptQuorum سياسة خصوصية أو شروط استخدام أو صفحة شركة في 23 ديسمبر 2026',
+          'مستودع GitHub يتبع حساباً فردياً؛ ولم تجد PromptQuorum سياسة خصوصية أو شروط استخدام أو صفحة شركة في 23 ديسمبر 2026',
           `يعرض مستودع GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) ${st.ar('fablecut')} نجمة`,
         ],
         updatedDate: '2026-12',
@@ -1685,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-fablecut',
         title: 'لمن يناسب FableCut؟',
-        content: 'يناسبك FableCut أو لا يناسبك بحسب رغبتك في أن يقود وكيل ذكاء اصطناعي جزءاً من تحرير الفيديو، وقدرتك على قبول مشروع يديره شخص واحد ولم تجد PromptQuorum له سياسة خصوصية.',
+        content: 'يناسبك FableCut أو لا يناسبك بحسب رغبتك في أن يقود وكيل ذكاء اصطناعي جزءاً من تحرير الفيديو، وقدرتك على قبول مشروع مستودعه على GitHub يتبع حساباً فردياً ولم تجد PromptQuorum له سياسة خصوصية.',
         subsections: [
           {
             title: 'استخدم FableCut إذا',
@@ -1802,7 +1802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '최신 버전은 v1.24.0이며 GitHub 공개일은 2026년 12월 12일, 저장소의 마지막 커밋은 2026년 12월 20일입니다',
           '`npx -y fablecut`(같은 페이지에 따르면 Node 22 이상)으로 실행하거나, Chrome·Edge·Brave·Arc에서 호스팅 Studio를 쓸 수 있습니다',
           '편집 내용 전체가 타임라인 파일 project.json 하나이며, UI, 수동 편집, 또는 에이전트가 MCP나 REST로 수정할 수 있습니다',
-          '개인 GitHub 계정이 관리하며, PromptQuorum은 2026년 12월 23일에 개인정보 처리방침, 이용약관, 회사 소개 페이지를 찾지 못했습니다',
+          'GitHub 저장소는 개인 계정 소유이며, PromptQuorum은 2026년 12월 23일에 개인정보 처리방침, 이용약관, 회사 소개 페이지를 찾지 못했습니다',
           `GitHub 저장소([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut))의 별은 ${st.ko('fablecut')}개입니다`,
         ],
         updatedDate: '2026-12',
@@ -1849,7 +1849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '관리자: GitHub 저장소는 조직이 아니라 개인 계정 "ronak-create"의 것이며, PromptQuorum이 2026년 12월 23일에 읽은 어느 페이지에도 회사 이름이나 소재지가 없습니다',
           '요구 사항: [fablecut.space/start](https://fablecut.space/start/)에 따르면 로컬 설치에는 Node 22 이상과 Chromium 계열 브라우저가 필요합니다. PATH에 [ffmpeg](https://ffmpeg.org)가 있으면 내보내기가 빨라지지만 필수는 아닙니다',
         ],
-        note: '공식 MCP 레지스트리에 따르면 FableCut은 `io.github.ronak-create/fablecut`로 등록되어 있으며(2026년 12월 23일 기준 버전 1.24.0이 최신으로 표시됨), 저장소에는 Claude Code 플러그인 정의와 세 가지 스킬(edit-video, motion-graphics, remake-reel)이 든 skills 폴더가 있습니다.',
+        note: '공식 MCP 레지스트리에 따르면 FableCut은 `io.github.ronak-create/fablecut`로 등록되어 있으며(2026년 12월 23일에 읽은 내용에서 버전 1.24.0이 최신으로 표시됨), 저장소에는 Claude Code 플러그인 정의와 세 가지 스킬(edit-video, motion-graphics, remake-reel)이 든 skills 폴더가 있습니다.',
       },
       features: {
         id: 'what-fablecut-does',
@@ -1884,7 +1884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '경로': '릴리스 노트(GitHub)', '받는 방법': '[github.com/ronak-create/FableCut/releases](https://github.com/ronak-create/FableCut/releases)' },
           { '경로': '소스 코드(GitHub)', '받는 방법': '[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)' },
         ],
-        note: '2026년 12월 23일 기준으로 GitHub 최신 릴리스, npm의 "fablecut" 패키지, 공식 MCP 레지스트리가 모두 버전 **1.24.0**을 표시했습니다. GitHub에 따르면 이 버전은 2026년 12월 12일에 공개되었고 저장소의 마지막 커밋은 2026년 12월 20일입니다. GitHub에는 v1.19.0(2026년 11월 19일)부터 v1.24.0까지 열 개의 릴리스가 있습니다. 다른 에이전트 클라이언트(Codex, Gemini CLI, Cursor, opencode, Amp)는 각각 한 줄 명령이나 JSON 설정이 [fablecut.space/start](https://fablecut.space/start/)에 있습니다. [Studio 문서](https://fablecut.space/docs/studio/)에 따르면 Studio는 경로나 URL에서 가져오기, 참조 분석, 노이즈 제거를 제외한 기능을 지원하며, 이 세 가지는 로컬 설치가 필요합니다. 저장소 README에는 간체 중국어, 일본어, 스페인어, 브라질 포르투갈어 번역 링크가 있으나, PromptQuorum은 2026년 12월 23일에 한국어 README를 찾지 못했으며 독일어, 프랑스어, 아랍어 번역도 찾지 못했습니다. 따라서 한국어 사용자는 영어 문서를 읽게 됩니다. 사이트가 데이터 처리에 대해 밝힌 내용은 [FableCut의 가격, 라이선스, 개인정보](#fablecut-pricing-license) 절에 정리했습니다.',
+        note: '2026년 12월 23일에 읽은 내용에서 GitHub 최신 릴리스, npm의 "fablecut" 패키지, 공식 MCP 레지스트리가 모두 버전 **1.24.0**을 표시했습니다. GitHub에 따르면 이 버전은 2026년 12월 12일에 공개되었고 저장소의 마지막 커밋은 2026년 12월 20일입니다. GitHub에는 v1.19.0(2026년 11월 19일)부터 v1.24.0까지 열 개의 릴리스가 있습니다. 다른 에이전트 클라이언트(Codex, Gemini CLI, Cursor, opencode, Amp)는 각각 한 줄 명령이나 JSON 설정이 [fablecut.space/start](https://fablecut.space/start/)에 있습니다. [Studio 문서](https://fablecut.space/docs/studio/)에 따르면 Studio는 경로나 URL에서 가져오기, 참조 분석, 노이즈 제거를 제외한 기능을 지원하며, 이 세 가지는 로컬 설치가 필요합니다. 저장소 README에는 간체 중국어, 일본어, 스페인어, 브라질 포르투갈어 번역 링크가 있으나, PromptQuorum은 2026년 12월 23일에 한국어 README를 찾지 못했으며 독일어, 프랑스어, 아랍어 번역도 찾지 못했습니다. 따라서 한국어 사용자는 영어 문서를 읽게 됩니다. 사이트가 데이터 처리에 대해 밝힌 내용은 [FableCut의 가격, 라이선스, 개인정보](#fablecut-pricing-license) 절에 정리했습니다.',
       },
       pricingLicense: {
         id: 'fablecut-pricing-license',
@@ -1896,7 +1896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '로컬 설치: 시작 페이지에 따르면 서버는 사용자의 컴퓨터에서 실행되며 127.0.0.1에서만 수신하므로 미디어는 로컬 폴더에 남습니다. [SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md)는 로컬 네트워크 공개가 명시적 설정(`HOST=0.0.0.0`)이며 REST API에는 인증이 없다고 밝힙니다',
           '호스팅 Studio: [Studio 문서](https://fablecut.space/docs/studio/)에 따르면 클립은 있는 폴더에서 읽히고 파일은 업로드되지 않습니다. Firefox, Safari, 휴대전화에서는 Studio가 각 클립의 사본을 브라우저 저장소에 보관하며 브라우저가 이를 지울 수 있습니다',
           '사이트가 밝힌 네트워크 사용: 시작 페이지에 따르면 네트워크를 쓰는 기능은 두 가지로, 붙여 넣은 파일을 내려받는 "+ URL" 버튼과 처음 쓸 때 CDN에서 모델을 가져오는 AI 배경 제거입니다. 문서에는 Openverse에서 자유 라이선스 음악을 검색하는 Music 탭도 나옵니다',
-          '보안 수정: [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1)(2026년 12월 2일) 릴리스 노트에 따르면 조작된 프로젝트 파일을 열 때 편집기에서 스크립트가 실행될 수 있었으며, 직접 만들지 않은 프로젝트를 열기 전에 업데이트하라고 안내합니다',
+          '보안 수정: [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1)(2026년 12월 2일) 릴리스 노트에 따르면 그 목적으로 만든 프로젝트 파일을 열 때 편집기에서 스크립트가 실행될 수 있었으며, 직접 만들지 않은 프로젝트를 열기 전에 업데이트하라고 안내합니다',
           '개인정보 처리방침, 이용약관, 법적 고지, 회사 페이지: PromptQuorum은 2026년 12월 23일에 fablecut.space에서 어느 것도 찾지 못했습니다. 하단은 GitHub, Docs, Discord, 이메일, Releases, Status, Security, MIT 라이선스로 연결되며, /privacy, /terms, /imprint 같은 주소는 "찾을 수 없음"을 반환했습니다',
           'PromptQuorum이 읽은 어느 페이지에도 회사 이름, 등록 주소, 국가가 없습니다. 관리자는 개인 GitHub 계정 "ronak-create"입니다',
         ],
@@ -1905,7 +1905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-fablecut',
         title: 'FableCut은 누구에게 맞나요?',
-        content: 'FableCut이 맞는지는 영상 편집 일부를 AI 에이전트에게 맡기고 싶은지, 그리고 한 사람이 관리하며 PromptQuorum이 개인정보 처리방침을 찾지 못한 프로젝트를 받아들일 수 있는지에 달려 있습니다.',
+        content: 'FableCut이 맞는지는 영상 편집 일부를 AI 에이전트에게 맡기고 싶은지, 그리고 GitHub 저장소가 개인 계정 소유이며 PromptQuorum이 개인정보 처리방침을 찾지 못한 프로젝트를 받아들일 수 있는지에 달려 있습니다.',
         subsections: [
           {
             title: 'FableCut을 쓰기 좋은 경우',
