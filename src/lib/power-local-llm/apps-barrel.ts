@@ -536,6 +536,7 @@ import { app as app_pyvideotrans } from './apps/pyvideotrans'
 import { app as app_videolingo } from './apps/videolingo'
 import { app as app_witsy } from './apps/witsy'
 import { app as app_aloe_scribe } from './apps/aloe-scribe'
+import { app as app_synfu } from './apps/synfu'
 import { app as app_voicely } from './apps/voicely'
 import { app as app_vow_ask_your_files } from './apps/vow-ask-your-files'
 import { app as app_indie_ingenuity_compass } from './apps/indie-ingenuity-compass'
@@ -545,9 +546,13 @@ import { app as app_openqodex } from './apps/openqodex'
 import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 import { app as app_snapotter } from './apps/snapotter'
+import { app as app_wake } from './apps/wake'
+import { app as app_holaos } from './apps/holaos'
+import { app as app_terax } from './apps/terax'
 import { app as app_wren_ai } from './apps/wren-ai'
 import { app as app_bambooai } from './apps/bambooai'
 import { app as app_aipoch_open_science } from './apps/aipoch-open-science'
+import { app as app_munder_difflin } from './apps/munder-difflin'
 import { app as app_photonix } from './apps/photonix'
 import { app as app_subwave } from './apps/subwave'
 import { app as app_penecho } from './apps/penecho'
@@ -581,6 +586,9 @@ import { app as app_trailsnap } from './apps/trailsnap'
 import { app as app_nocodb } from './apps/nocodb'
 import { app as app_typebot } from './apps/typebot'
 import { app as app_tabpilot } from './apps/tabpilot'
+import { app as app_chatwoot } from './apps/chatwoot'
+import { app as app_fastgpt } from './apps/fastgpt'
+import { app as app_langbot } from './apps/langbot'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1107,6 +1115,7 @@ export const localAiApps: ToolRecord[] = [
   app_videolingo,
   app_witsy,
   app_aloe_scribe,
+  app_synfu,
   app_voicely,
   app_vow_ask_your_files,
   app_indie_ingenuity_compass,
@@ -1116,9 +1125,13 @@ export const localAiApps: ToolRecord[] = [
   app_fabric,
   app_bolt_diy,
   app_snapotter,
+  app_wake,
+  app_holaos,
+  app_terax,
   app_wren_ai,
   app_bambooai,
   app_aipoch_open_science,
+  app_munder_difflin,
   app_photonix,
   app_subwave,
   app_penecho,
@@ -1152,6 +1165,9 @@ export const localAiApps: ToolRecord[] = [
   app_nocodb,
   app_typebot,
   app_tabpilot,
+  app_chatwoot,
+  app_fastgpt,
+  app_langbot,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

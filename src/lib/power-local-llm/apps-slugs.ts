@@ -451,6 +451,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'videolingo':                             'videolingo',
   'witsy':                                  'witsy',
   'aloe-scribe':                            'aloe-scribe',
+  'synfu':                                  'synfu',
   'voicely':                            'voicely',
   'vow-ask-your-files': 'vow-ask-your-files',
   'indie-ingenuity-compass':                'indie-ingenuity-compass',
@@ -463,9 +464,13 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'thunai-edge':                            'thunai-edge',
   'loyal-ai':                               'loyal-ai',
   'snapotter': 'snapotter',
+  'wake': 'wake',
+  'holaos': 'holaos',
+  'terax': 'terax',
   'wren-ai': 'wren-ai',
   'bambooai': 'bambooai',
   'aipoch-open-science': 'aipoch-open-science',
+  'munder-difflin': 'munder-difflin',
   'photonix': 'photonix',
   'subwave': 'subwave',
   'penecho': 'penecho',
@@ -502,6 +507,9 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'nocodb': 'nocodb',
   'typebot': 'typebot',
   'tabpilot': 'tabpilot',
+  'chatwoot': 'chatwoot',
+  'fastgpt': 'fastgpt',
+  'langbot': 'langbot',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

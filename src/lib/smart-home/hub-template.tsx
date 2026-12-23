@@ -77,7 +77,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'Alle Themen ansehen',
     summary: [
       { label: 'In einem Satz', text: 'Ein lokales Smart Home ist ein **Zuhause, das auf Ihrer eigenen Hardware läuft**, mit Automatisierungen, Sprachsteuerung und optional einem KI-Modell **ohne Hersteller-Cloud**.' },
-      { label: 'In einfachen Worten', text: 'Home Assistant auf einem kleinen PC einrichten, Geräte über Matter, Zigbee oder Thread verbinden, lokale Sprachsteuerung ergänzen. Die Anleitungen unten zeigen **jeden Schritt**.' },
+      { label: 'In einfachen Worten', text: 'Home Assistant auf einem kleinen PC einrichten, Geräte über Matter, Zigbee oder Thread verbinden, lokale Sprachsteuerung ergänzen.' },
     ],
     flow: {
       title: 'So hängt es zusammen',
@@ -146,7 +146,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'See all topics',
     summary: [
       { label: 'In one sentence', text: 'A local-first smart home is a **home that runs on your own hardware**, with automations, voice control and optionally an AI model working **without a manufacturer cloud**.' },
-      { label: 'In plain terms', text: 'Set up Home Assistant on a small PC, connect devices over Matter, Zigbee or Thread, add local voice. The guides below walk you through **every step**.' },
+      { label: 'In plain terms', text: 'Set up Home Assistant on a small PC, connect devices over Matter, Zigbee or Thread, add local voice.' },
     ],
     flow: {
       title: 'How it fits together',
@@ -210,7 +210,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'Voir tous les sujets',
     summary: [
       { label: 'En une phrase', text: 'Une maison connectée locale est une **maison qui fonctionne sur votre propre matériel**, avec automatisations, commande vocale et, en option, un modèle d\'IA **sans cloud du fabricant**.' },
-      { label: 'En termes simples', text: 'Installer Home Assistant sur un petit PC, relier les appareils via Matter, Zigbee ou Thread, ajouter la voix locale. Les guides ci-dessous détaillent **chaque étape**.' },
+      { label: 'En termes simples', text: 'Installer Home Assistant sur un petit PC, relier les appareils via Matter, Zigbee ou Thread, ajouter la voix locale.' },
     ],
     flow: {
       title: 'Comment tout s\'articule',
@@ -235,7 +235,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       guidesUnit: 'Guides',
       tileSummary: {
         foundations: 'Ce qu\'est une maison connectée, écosystèmes, protocoles et risques pour la vie privée.',
-        'local-first': 'Home Assistant, Matter en local, configurations conformes au RGPD, quitter le cloud.',
+        'local-first': 'Home Assistant, Matter en local, configurations pensées pour le RGPD, quitter le cloud.',
         'local-ai': 'Ollama avec Home Assistant, voix locale, automatisations IA, caméras.',
         'decision-comparison': 'Comparatifs, mini PC pour Home Assistant, maison connectée sans abonnement.',
         'energy-solar-integration': 'Relier solaire, batteries et pompes à chaleur via Matter et Home Assistant.',
@@ -279,7 +279,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'すべてのトピックを見る',
     summary: [
       { label: 'ひとことで', text: 'ローカルファーストのスマートホームとは、**自分のハードウェアで動く家**のこと。自動化や音声操作、必要ならAIモデルも**メーカーのクラウドなし**で動かせます。' },
-      { label: 'やさしく言うと', text: '小型PCにHome Assistantを入れ、Matter・Zigbee・Threadで機器をつなぎ、ローカル音声を追加します。以下のガイドが**すべての手順**を案内します。' },
+      { label: 'やさしく言うと', text: '小型PCにHome Assistantを入れ、Matter・Zigbee・Threadで機器をつなぎ、ローカル音声を追加します。' },
     ],
     flow: {
       title: '全体のつながり',
@@ -348,7 +348,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: '查看全部主题',
     summary: [
       { label: '一句话概括', text: '本地优先的智能家居是**运行在您自己硬件上的家**，自动化、语音控制，以及可选的 AI 模型都**无需厂商云端**。' },
-      { label: '通俗地说', text: '在小型电脑上装好 Home Assistant，用 Matter、Zigbee 或 Thread 连接设备，再加上本地语音。下面的指南会带您走完**每一步**。' },
+      { label: '通俗地说', text: '在小型电脑上装好 Home Assistant，用 Matter、Zigbee 或 Thread 连接设备，再加上本地语音。' },
     ],
     flow: {
       title: '整体如何连接',
@@ -373,7 +373,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       guidesUnit: '指南',
       tileSummary: {
         foundations: '什么是智能家居、生态系统、协议与隐私风险。',
-        'local-first': 'Home Assistant、Matter 本地控制、符合 GDPR 的方案、摆脱云端。',
+        'local-first': 'Home Assistant、Matter 本地控制、兼顾 GDPR 的方案、摆脱云端。',
         'local-ai': 'Ollama 搭配 Home Assistant、本地语音、AI 自动化、摄像头。',
         'decision-comparison': '对比评测、适合 Home Assistant 的迷你主机、无订阅智能家居。',
         'energy-solar-integration': '通过 Matter 和 Home Assistant 连接光伏、储能与热泵。',
@@ -417,7 +417,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'Ver todos los temas',
     summary: [
       { label: 'En una frase', text: 'Un hogar inteligente local es un **hogar que funciona en tu propio hardware**, con automatizaciones, control por voz y, opcionalmente, un modelo de IA **sin la nube del fabricante**.' },
-      { label: 'En palabras sencillas', text: 'Instalar Home Assistant en un PC pequeño, conectar dispositivos con Matter, Zigbee o Thread, añadir voz local. Las guías de abajo explican **cada paso**.' },
+      { label: 'En palabras sencillas', text: 'Instalar Home Assistant en un PC pequeño, conectar dispositivos con Matter, Zigbee o Thread, añadir voz local.' },
     ],
     flow: {
       title: 'Cómo encaja todo',
@@ -442,7 +442,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       guidesUnit: 'Guías',
       tileSummary: {
         foundations: 'Qué es un hogar inteligente, ecosistemas, protocolos y riesgos de privacidad.',
-        'local-first': 'Home Assistant, control local con Matter, configuraciones compatibles con el RGPD, salir de la nube.',
+        'local-first': 'Home Assistant, control local con Matter, configuraciones pensadas para el RGPD, salir de la nube.',
         'local-ai': 'Ollama con Home Assistant, voz local, automatizaciones con IA, cámaras.',
         'decision-comparison': 'Comparativas, mini PCs para Home Assistant, hogar inteligente sin suscripciones.',
         'energy-solar-integration': 'Conectar solar, baterías y bombas de calor con Matter y Home Assistant.',
@@ -486,7 +486,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'Ver todos os temas',
     summary: [
       { label: 'Em uma frase', text: 'Uma casa inteligente local é uma **casa que funciona no seu próprio hardware**, com automações, controle por voz e, opcionalmente, um modelo de IA **sem a nuvem do fabricante**.' },
-      { label: 'Em palavras simples', text: 'Instalar o Home Assistant em um PC pequeno, conectar dispositivos por Matter, Zigbee ou Thread, adicionar voz local. Os guias abaixo mostram **cada etapa**.' },
+      { label: 'Em palavras simples', text: 'Instalar o Home Assistant em um PC pequeno, conectar dispositivos por Matter, Zigbee ou Thread, adicionar voz local.' },
     ],
     flow: {
       title: 'Como tudo se encaixa',
@@ -511,7 +511,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       guidesUnit: 'Guias',
       tileSummary: {
         foundations: 'O que é uma casa inteligente, ecossistemas, protocolos e riscos de privacidade.',
-        'local-first': 'Home Assistant, controle local com Matter, configurações compatíveis com a LGPD, sair da nuvem.',
+        'local-first': 'Home Assistant, controle local com Matter, configurações pensadas para a LGPD, sair da nuvem.',
         'local-ai': 'Ollama com Home Assistant, voz local, automações com IA, câmeras.',
         'decision-comparison': 'Comparativos, mini PCs para Home Assistant, casa inteligente sem assinaturas.',
         'energy-solar-integration': 'Conectar solar, baterias e bombas de calor com Matter e Home Assistant.',
@@ -555,7 +555,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'عرض كل المواضيع',
     summary: [
       { label: 'في جملة واحدة', text: 'المنزل الذكي المحلي **منزل يعمل على أجهزتك الخاصة**، بأتمتة وتحكم صوتي ونموذج ذكاء اصطناعي اختياري **دون سحابة الشركة المصنّعة**.' },
-      { label: 'بعبارات بسيطة', text: 'ثبّت Home Assistant على حاسوب صغير، وصِل الأجهزة عبر Matter أو Zigbee أو Thread، وأضف الصوت المحلي. تشرح الأدلة أدناه **كل خطوة**.' },
+      { label: 'بعبارات بسيطة', text: 'ثبّت Home Assistant على حاسوب صغير، وصِل الأجهزة عبر Matter أو Zigbee أو Thread، وأضف الصوت المحلي.' },
     ],
     flow: {
       title: 'كيف تترابط الأجزاء',
@@ -580,7 +580,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       guidesUnit: 'أدلة',
       tileSummary: {
         foundations: 'ما هو المنزل الذكي، والمنظومات، والبروتوكولات، ومخاطر الخصوصية.',
-        'local-first': 'Home Assistant، والتحكم المحلي عبر Matter، وإعدادات متوافقة مع اللائحة العامة لحماية البيانات، والتخلي عن السحابة.',
+        'local-first': 'Home Assistant، والتحكم المحلي عبر Matter، وإعدادات تراعي اللائحة العامة لحماية البيانات، والتخلي عن السحابة.',
         'local-ai': 'Ollama مع Home Assistant، والصوت المحلي، وأتمتة بالذكاء الاصطناعي، والكاميرات.',
         'decision-comparison': 'مقارنات، وحواسيب مصغّرة لـ Home Assistant، ومنزل ذكي بلا اشتراكات.',
         'energy-solar-integration': 'ربط الطاقة الشمسية والبطاريات والمضخات الحرارية عبر Matter وHome Assistant.',
@@ -624,7 +624,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: '모든 주제 보기',
     summary: [
       { label: '한 문장으로', text: '로컬 퍼스트 스마트홈은 **내 하드웨어에서 돌아가는 집**으로, 자동화와 음성 제어, 필요하면 AI 모델까지 **제조사 클라우드 없이** 운영합니다.' },
-      { label: '쉽게 말하면', text: '작은 PC에 Home Assistant를 설치하고, Matter·Zigbee·Thread로 기기를 연결하고, 로컬 음성을 더하면 됩니다. 아래 가이드가 **모든 단계**를 안내합니다.' },
+      { label: '쉽게 말하면', text: '작은 PC에 Home Assistant를 설치하고, Matter·Zigbee·Thread로 기기를 연결하고, 로컬 음성을 더하면 됩니다.' },
     ],
     flow: {
       title: '전체 구성',

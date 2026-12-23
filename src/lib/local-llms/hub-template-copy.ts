@@ -101,7 +101,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     primaryCta: 'Run your first model',
     secondaryCta: 'See all topics',
     summary: [
-      { label: 'In one sentence', text: 'Local LLMs are **language models that run entirely on your own computer**: no internet connection, no API fees, and no data leaving your machine.' },
+      { label: 'In one sentence', text: 'Local LLMs are **language models that run entirely on your own computer**: no API fees, and your prompts are processed on your machine instead of a cloud server.' },
       { label: 'In plain terms', text: 'Install Ollama or LM Studio, download a model that fits your VRAM, and start chatting. The guides below cover **every step**, from the first install to hardware, privacy and cost.' },
     ],
     flow: {
@@ -164,7 +164,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     primaryCta: 'Erstes Modell starten',
     secondaryCta: 'Alle Themen ansehen',
     summary: [
-      { label: 'In einem Satz', text: 'Lokale LLMs sind **Sprachmodelle, die vollständig auf Ihrem eigenen Computer laufen**: ohne Internetverbindung, ohne API-Gebühren und ohne dass Daten Ihr Gerät verlassen.' },
+      { label: 'In einem Satz', text: 'Lokale LLMs sind **Sprachmodelle, die vollständig auf Ihrem eigenen Computer laufen**: ohne API-Gebühren, und Ihre Prompts werden auf Ihrem Gerät verarbeitet statt auf einem Cloud-Server.' },
       { label: 'In einfachen Worten', text: 'Ollama oder LM Studio installieren, ein Modell laden, das zu Ihrem VRAM passt, und losschreiben. Die Anleitungen unten führen durch **jeden Schritt**, von der Installation bis zu Hardware, Datenschutz und Kosten.' },
     ],
     flow: {
@@ -227,7 +227,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     primaryCta: 'Lancer votre premier modèle',
     secondaryCta: 'Voir tous les sujets',
     summary: [
-      { label: 'En une phrase', text: 'Les LLMs locaux sont des **modèles de langage qui s\'exécutent entièrement sur votre propre ordinateur** : sans connexion Internet, sans frais d\'API et sans qu\'aucune donnée ne quitte votre machine.' },
+      { label: 'En une phrase', text: 'Les LLMs locaux sont des **modèles de langage qui s\'exécutent entièrement sur votre propre ordinateur** : sans frais d\'API, et vos prompts sont traités sur votre machine plutôt que sur un serveur cloud.' },
       { label: 'En termes simples', text: 'Installez Ollama ou LM Studio, téléchargez un modèle adapté à votre VRAM et commencez à discuter. Les guides ci-dessous couvrent **chaque étape**, de l\'installation au matériel, à la confidentialité et au coût.' },
     ],
     flow: {
@@ -290,7 +290,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     primaryCta: '最初のモデルを動かす',
     secondaryCta: 'すべてのトピックを見る',
     summary: [
-      { label: 'ひとことで', text: 'ローカルLLMとは、**自分のパソコン上だけで動作する大規模言語モデル**のことです。インターネット接続もAPI料金も不要で、データが端末の外に出ることもありません。' },
+      { label: 'ひとことで', text: 'ローカルLLMとは、**自分のパソコン上だけで動作する大規模言語モデル**のことです。インターネット接続もAPI料金も不要で、プロンプトはクラウドのサーバーではなく手元の端末で処理されます。' },
       { label: 'やさしく言うと', text: 'OllamaまたはLM Studioをインストールし、VRAMに合うモデルをダウンロードして、すぐに使い始めます。以下のガイドが、導入からハードウェア、プライバシー、コストまで**すべての手順**を案内します。' },
     ],
     flow: {
@@ -353,7 +353,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     primaryCta: '运行第一个模型',
     secondaryCta: '查看全部主题',
     summary: [
-      { label: '一句话概括', text: '本地LLM是**完全在您自己电脑上运行的大语言模型**：无需联网，没有API费用，数据也不会离开您的设备。' },
+      { label: '一句话概括', text: '本地LLM是**完全在您自己电脑上运行的大语言模型**：没有API费用，提示词在您的设备上处理，而不是在云端服务器上。' },
       { label: '通俗地说', text: '安装 Ollama 或 LM Studio，下载与您显存匹配的模型，就可以开始对话。下面的指南涵盖**每一步**，从安装到硬件、隐私和成本。' },
     ],
     flow: {
@@ -416,7 +416,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     primaryCta: 'Ejecuta tu primer modelo',
     secondaryCta: 'Ver todos los temas',
     summary: [
-      { label: 'En una frase', text: 'Los LLMs locales son **modelos de lenguaje que se ejecutan por completo en tu propio ordenador**: sin conexión a Internet, sin tarifas de API y sin que ningún dato salga de tu equipo.' },
+      { label: 'En una frase', text: 'Los LLMs locales son **modelos de lenguaje que se ejecutan por completo en tu propio ordenador**: sin tarifas de API, y tus prompts se procesan en tu equipo en lugar de en un servidor en la nube.' },
       { label: 'En palabras sencillas', text: 'Instala Ollama o LM Studio, descarga un modelo que quepa en tu VRAM y empieza a conversar. Las guías de abajo cubren **cada paso**, desde la instalación hasta el hardware, la privacidad y el coste.' },
     ],
     flow: {
@@ -479,7 +479,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     primaryCta: 'Rode seu primeiro modelo',
     secondaryCta: 'Ver todos os temas',
     summary: [
-      { label: 'Em uma frase', text: 'Os LLMs locais são **modelos de linguagem que rodam inteiramente no seu próprio computador**: sem conexão com a Internet, sem taxas de API e sem que nenhum dado saia da sua máquina.' },
+      { label: 'Em uma frase', text: 'Os LLMs locais são **modelos de linguagem que rodam inteiramente no seu próprio computador**: sem taxas de API, e seus prompts são processados na sua máquina em vez de em um servidor na nuvem.' },
       { label: 'Em palavras simples', text: 'Instale o Ollama ou o LM Studio, baixe um modelo que caiba na sua VRAM e comece a conversar. Os guias abaixo cobrem **cada etapa**, da instalação ao hardware, à privacidade e ao custo.' },
     ],
     flow: {
@@ -542,7 +542,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     primaryCta: 'شغّل أول نموذج',
     secondaryCta: 'عرض كل المواضيع',
     summary: [
-      { label: 'في جملة واحدة', text: 'النماذج اللغوية المحلية (LLM) هي **نماذج لغوية تعمل بالكامل على جهازك الخاص**: بلا اتصال بالإنترنت، وبلا رسوم API، وبلا خروج أي بيانات من جهازك.' },
+      { label: 'في جملة واحدة', text: 'النماذج اللغوية المحلية (LLM) هي **نماذج لغوية تعمل بالكامل على جهازك الخاص**: بلا اتصال بالإنترنت، وبلا رسوم API، وتُعالَج مطالباتك على جهازك بدلًا من خادم سحابي.' },
       { label: 'بعبارات بسيطة', text: 'ثبّت Ollama أو LM Studio، ونزّل نموذجًا يناسب ذاكرة VRAM لديك، وابدأ المحادثة. تغطي الأدلة أدناه **كل خطوة**، من التثبيت إلى الأجهزة والخصوصية والتكلفة.' },
     ],
     flow: {
@@ -605,7 +605,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     primaryCta: '첫 모델 실행하기',
     secondaryCta: '모든 주제 보기',
     summary: [
-      { label: '한 문장으로', text: '로컬 LLM은 **전적으로 내 컴퓨터에서 실행되는 대규모 언어 모델**입니다. 인터넷 연결도 API 요금도 필요 없고, 데이터가 기기 밖으로 나가지 않습니다.' },
+      { label: '한 문장으로', text: '로컬 LLM은 **전적으로 내 컴퓨터에서 실행되는 대규모 언어 모델**입니다. API 요금이 없고, 프롬프트는 클라우드 서버가 아니라 내 기기에서 처리됩니다.' },
       { label: '쉽게 말하면', text: 'Ollama나 LM Studio를 설치하고, VRAM에 맞는 모델을 내려받아 바로 대화를 시작합니다. 아래 가이드가 설치부터 하드웨어, 개인정보 보호, 비용까지 **모든 단계**를 안내합니다.' },
     ],
     flow: {

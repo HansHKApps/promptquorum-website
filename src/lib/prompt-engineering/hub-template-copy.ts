@@ -210,7 +210,7 @@ export const PE_HUB_TEMPLATE_COPY: Partial<Record<Lang, PeHubTemplateCopy>> = {
   },
   zh: {
     pill: '提示词工程',
-    titleHighlight: 'Prompt工程',
+    titleHighlight: '提示词工程',
     primaryCta: '从基础开始',
     secondaryCta: '查看全部主题',
     flow: {

@@ -136,6 +136,7 @@ import { article as a_kotaemon_review } from './articles/kotaemon-review'
 import { article as a_videolingo_review } from './articles/videolingo-review'
 import { article as a_witsy_review } from './articles/witsy-review'
 import { article as a_aloe_scribe_review } from './articles/aloe-scribe-review'
+import { article as a_synfu_review } from './articles/synfu-review'
 import { article as a_voicely_review } from './articles/voicely-review'
 import { article as a_vow_ask_your_files_review } from './articles/vow-ask-your-files-review'
 import { article as a_indie_ingenuity_compass_review } from './articles/indie-ingenuity-compass-review'
@@ -650,9 +651,13 @@ import { article as a_remynd_review } from './articles/remynd-review'
 import { article as a_rowboat_review } from './articles/rowboat-review'
 import { article as a_pyvideotrans_review } from './articles/pyvideotrans-review'
 import { article as a_snapotter_review } from './articles/snapotter-review'
+import { article as a_wake_review } from './articles/wake-review'
+import { article as a_holaos_review } from './articles/holaos-review'
+import { article as a_terax_review } from './articles/terax-review'
 import { article as a_wren_ai_review } from './articles/wren-ai-review'
 import { article as a_bambooai_review } from './articles/bambooai-review'
 import { article as a_aipoch_open_science_review } from './articles/aipoch-open-science-review'
+import { article as a_munder_difflin_review } from './articles/munder-difflin-review'
 import { article as a_photonix_review } from './articles/photonix-review'
 import { article as a_subwave_review } from './articles/subwave-review'
 import { article as a_penecho_review } from './articles/penecho-review'
@@ -689,6 +694,9 @@ import { article as a_trailsnap_review } from './articles/trailsnap-review'
 import { article as a_nocodb_review } from './articles/nocodb-review'
 import { article as a_typebot_review } from './articles/typebot-review'
 import { article as a_tabpilot_review } from './articles/tabpilot-review'
+import { article as a_chatwoot_review } from './articles/chatwoot-review'
+import { article as a_fastgpt_review } from './articles/fastgpt-review'
+import { article as a_langbot_review } from './articles/langbot-review'
 
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
@@ -1079,6 +1087,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'videolingo-review': a_videolingo_review,
   'witsy-review': a_witsy_review,
   'aloe-scribe-review': a_aloe_scribe_review,
+  'synfu-review': a_synfu_review,
   'voicely-review': a_voicely_review,
   'vow-ask-your-files-review': a_vow_ask_your_files_review,
   'indie-ingenuity-compass-review': a_indie_ingenuity_compass_review,
@@ -1378,9 +1387,13 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'rowboat-review':                                      a_rowboat_review,
   'pyvideotrans-review':                                 a_pyvideotrans_review,
   'snapotter-review': a_snapotter_review,
+  'wake-review': a_wake_review,
+  'holaos-review': a_holaos_review,
+  'terax-review': a_terax_review,
   'wren-ai-review': a_wren_ai_review,
   'bambooai-review': a_bambooai_review,
   'aipoch-open-science-review': a_aipoch_open_science_review,
+  'munder-difflin-review': a_munder_difflin_review,
   'photonix-review': a_photonix_review,
   'subwave-review': a_subwave_review,
   'penecho-review': a_penecho_review,
@@ -1417,6 +1430,9 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'nocodb-review': a_nocodb_review,
   'typebot-review': a_typebot_review,
   'tabpilot-review': a_tabpilot_review,
+  'chatwoot-review': a_chatwoot_review,
+  'fastgpt-review': a_fastgpt_review,
+  'langbot-review': a_langbot_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
