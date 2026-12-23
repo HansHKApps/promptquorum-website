@@ -1514,3 +1514,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch4,/power-local-llm/paperclip-review,1940,3050,1234,124,63.6,6.4,34,f3ce25eca,ba272cec8
 2026-12-23,batch4,/power-local-llm/local-llm-chat-assistants-compared,1887,2267,536,156,28.4,8.3,47,9128941a2,8fc5f29a0
 2026-12-23,batch4,/power-local-llm/local-llm-images-video-compared,1700,2796,1344,248,79.1,14.6,29,0cebb6545,d55c2024b
+2026-12-23,batch4,/power-local-llm/cozyclay-review,3103,4307,1618,414,52.1,13.3,20,48032d5e5,2d10a0460
