@@ -1,0 +1,340 @@
+
+## 2026-12-23 (vs origin/main)
+- pyVideoTrans is a free GPL-3.0 video translator and AI dubber. Windows download, macOS and Linux setup, local or online engines, privacy, open questions.
+- **pyVideoTrans is a free, GPL-3.0 open-source tool for Windows, macOS and Linux that turns a spoken video into a translated, dubbed and subtitled video in one pipeline.** Engines can run locally or in the cloud; the default translation and dubbing channels are online services.
+- Version: 4.21, last upstream update 23 December 2026 (latest release 14 December 2026).
+- Hosted web version: PromptQuorum found none on the website or in the README on 23 December 2026; the WebUI runs on your own machine.
+- Maker: a personal project of the developer behind the GitHub account jianchang512, per the website; PromptQuorum found no company named on the pages it read on 23 December 2026.
+- What PromptQuorum Could Not Verify
+- The project lives on GitHub under the account jianchang512, and the website describes it as a personal open-source project created out of interest, with no business model and no company named. It has been maintained since October 2023, according to the website. The latest release is version 4.21, pu
+- According to the release notes, version 4.20 turned hardware acceleration on by default, in the order NVIDIA CUDA, AMD or Intel Vulkan, then CPU. Version 4.21 swapped whisper.cpp for crispasr.cpp, replaced the HYMT2 channel with llama.cpp and added Nemotron-3 speaker separation.
+- The latest GitHub release has no attached files. Its notes link the Windows archive on Baidu Netdisk and on Hugging Face, while the website download page listed only Hugging Face links when PromptQuorum read it on 23 December 2026. The guide says to extract the archive into a short folder path witho
+- [Windows patch](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21)
+- Vulkan acceleration from v4.19, per the guide
+- Metal/MPS on some channels, per the guide
+- Heavy use of the free online channels may hit rate limits, according to the guide. The guide\'s Vulkan note names only the faster-whisper and Audio.cpp channels, while its channel table lists more, so which channels use an AMD or Intel GPU is unclear.
+- Local text-to-speech and translation: the guide lists Audio.cpp voice models and the M2M100 and llama.cpp translation channels, which run on your own machine.
+- The README gives an API-only install (uv sync --only-group api) for online engines without torch or local models.
+- What PromptQuorum Could Not Verify
+- Unverified: the maker\'s legal entity. The directory flag for China comes from the Terms of Use, which name Chinese law as governing law; PromptQuorum found no company address on the pages it read on 23 December 2026.
+- [VideoLingo](/power-local-llm/videolingo-review)
+- Bilingual subtitles and optional dubbing with local recognition
+- [SmartSub](/power-local-llm/smartsub-review)
+- One desktop app for transcription, translation and dubbing
+- Only if every stage uses a local engine. The default translation and dubbing channels are online, and local models download on first use, so a first offline run needs the files in place already. Per the guide, a netoffline.txt file in the program folder forces offline model loading and causes an err
+- Is there an online version of pyVideoTrans?
+- PromptQuorum found no hosted web service on the website or in the README on 23 December 2026. The WebUI in the README runs on your own machine, and the website says paid copies on shopping platforms are not official.
+- Does pyVideoTrans do lip-sync?
+- PromptQuorum read no lip-sync feature in the README, website or guide on 23 December 2026. The guide describes timing options only: speeding up the dubbed audio, slowing the video and aligning subtitles. Dubbing quality was not tested here.
+- Which languages does it support?
+- The guide says the video translation dropdown lists about 80 languages. Per the guide, the first 20 to 30 common ones, such as Chinese, English, Japanese, Korean, French, German and Spanish, map to all major translation APIs, while rarer languages work only with AI translation channels. How well eac
+- On paper it covers the whole chain: GPL-3.0 code, many local and cloud engines, speaker-aware dubbing, voice cloning integrations and three ways to run it. The maker is actively working on it, with six releases between 13 October and 14 December 2026.
+- The trade-offs are clear. The Windows archive is unsigned per the project’s guide and hosted outside GitHub release files, macOS and Linux need a terminal, the defaults send text to online services, and PromptQuorum found no company or privacy policy for the app itself on the pages it read on 23 Dec
+- [pyVideoTrans website](https://pyvideotrans.com) — home page, feature and FAQ statements, donation and ad notes, read on 23 December 2026.
+- [Windows download page](https://en.pyvideotrans.com/downpackage) — Windows package, patch package and macOS/Linux pointers, read on 23 December 2026.
+- [User guide](https://en.pyvideotrans.com/getstart) — workflow, defaults, engine tables, security note and model download behavior, read on 23 December 2026.
+- [Software license and service agreement](https://en.pyvideotrans.com/law) — data handling, update check, error reporting and disclaimer, read on 23 December 2026.
+- [Terms of Use](https://en.pyvideotrans.com/xieyi) — governing-law clause, read on 23 December 2026.
+- [Privacy policy](https://en.pyvideotrans.com/yinsizhengce) — documentation-site data collection, read on 23 December 2026.
+- [GitHub repository](https://github.com/jianchang512/pyvideotrans) — license, README, install steps and last commit on 23 December 2026, read on 23 December 2026.
+- [Release 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — release date, download links and changes, read on 23 December 2026.
+- [Release 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — hardware acceleration notes, read on 23 December 2026.
+- pyVideoTrans Rezension: kostenlose Videoübersetzung und KI-Vertonung
+- pyVideoTrans Rezension: Videoübersetzer und Dubbing
+- pyVideoTrans: kostenloser GPL-3.0-Videoübersetzer mit KI-Vertonung. Windows-Download, Setup für macOS und Linux, lokale oder Online-Engines, Datenschutz.
+- **pyVideoTrans ist ein kostenloses Open-Source-Werkzeug unter GPL-3.0 für Windows, macOS und Linux, das ein gesprochenes Video in einer Pipeline in ein übersetztes, vertontes und untertiteltes Video verwandelt.** Die Engines laufen lokal oder in der Cloud; die Standardkanäle für Übersetzung und Vert
+- Version: 4.21, letztes Upstream-Update am 23. Dezember 2026 (neuestes Release am 14. Dezember 2026).
+- Gehostete Web-Version: PromptQuorum fand am 23. Dezember 2026 keine auf der Website oder in der README; die WebUI läuft auf Ihrem eigenen Rechner.
+- Hersteller: ein persönliches Projekt des Entwicklers hinter dem GitHub-Konto jianchang512, laut Website; auf den Seiten, die PromptQuorum am 23. Dezember 2026 gelesen hat, ist keine Firma genannt.
+- Was PromptQuorum nicht prüfen konnte
+- PromptQuorum hat die App nicht getestet, daher sagt hier keine Aussage etwas über die Übersetzungs-, Vertonungs- oder Timing-Qualität.
+- Das Projekt liegt auf GitHub unter dem Konto jianchang512, und die Website beschreibt es als persönliches Open-Source-Projekt aus Interesse, ohne Geschäftsmodell und ohne genannte Firma. Laut Website wird es seit Oktober 2023 gepflegt. Das neueste Release ist Version 4.21, veröffentlicht am 14. Deze
+- Laut den Release-Notizen schaltete Version 4.20 die Hardwarebeschleunigung standardmäßig ein, in der Reihenfolge NVIDIA CUDA, AMD- oder Intel-Vulkan, dann CPU. Version 4.21 tauschte whisper.cpp gegen crispasr.cpp, ersetzte den HYMT2-Kanal durch llama.cpp und ergänzte die Sprechertrennung mit Nemotro
+- Das neueste GitHub-Release hat keine angehängten Dateien. Seine Hinweise verlinken das Windows-Archiv auf Baidu Netdisk und auf Hugging Face, während die Download-Seite der Website nur Hugging-Face-Links listete, als PromptQuorum sie am 23. Dezember 2026 las. Das Handbuch empfiehlt, das Archiv in ei
+- [Windows-Patch](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21)
+- Vulkan-Beschleunigung ab v4.19, laut Handbuch
+- Metal/MPS bei einigen Kanälen, laut Handbuch
+- Intensive Nutzung der kostenlosen Online-Kanäle kann laut Handbuch auf Ratenbegrenzungen stoßen. Der Vulkan-Hinweis des Handbuchs nennt nur die Kanäle faster-whisper und Audio.cpp, während seine Kanaltabelle mehr aufführt; welche Kanäle eine AMD- oder Intel-GPU nutzen, bleibt daher unklar.
+- Lokale Sprachsynthese und Übersetzung: Das Handbuch nennt Audio.cpp-Stimmmodelle sowie die Übersetzungskanäle M2M100 und llama.cpp, die auf dem eigenen Rechner laufen.
+- Laut README gibt es eine reine API-Installation (uv sync --only-group api) für Online-Engines ohne torch und lokale Modelle.
+- Was PromptQuorum nicht prüfen konnte
+- Ungeprüft: die juristische Person hinter dem Projekt. Die Länderflagge für China im Verzeichnis stammt aus den Nutzungsbedingungen, die chinesisches Recht als anwendbares Recht nennen; PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Seiten keine Firmenadresse.
+- [VideoLingo](/de/power-local-llm/videolingo-review)
+- Zweisprachige Untertitel und optionale Vertonung mit lokaler Erkennung
+- [SmartSub](/de/power-local-llm/smartsub-review)
+- Eine Desktop-App für Transkription, Übersetzung und Vertonung
+- Nur wenn jede Stufe eine lokale Engine nutzt. Die Standardkanäle für Übersetzung und Vertonung sind online, und lokale Modelle werden beim ersten Einsatz heruntergeladen; ein erster Offline-Lauf setzt also voraus, dass die Dateien schon vorhanden sind. Laut Handbuch erzwingt eine Datei netoffline.tx
+- Gibt es eine Online-Version von pyVideoTrans?
+- PromptQuorum fand am 23. Dezember 2026 auf der Website und in der README keinen gehosteten Webdienst. Die WebUI in der README läuft auf Ihrem eigenen Rechner, und laut Website sind kostenpflichtige Kopien auf Shopping-Plattformen nicht offiziell.
+- Beherrscht pyVideoTrans Lippensynchronisation?
+- PromptQuorum las am 23. Dezember 2026 in README, Website und Handbuch keine Funktion zur Lippensynchronisation. Das Handbuch beschreibt nur Timing-Optionen: die vertonte Tonspur beschleunigen, das Video verlangsamen und Untertitel abgleichen. Die Vertonungsqualität wurde hier nicht getestet.
+- Welche Sprachen werden unterstützt?
+- Laut Handbuch listet das Auswahlmenü für die Videoübersetzung rund 80 Sprachen. Die ersten 20 bis 30 verbreiteten, etwa Chinesisch, Englisch, Japanisch, Koreanisch, Französisch, Deutsch und Spanisch, sind laut Handbuch allen großen Übersetzungs-APIs zugeordnet, seltenere Sprachen funktionieren nur m
+- Auf dem Papier deckt es die ganze Kette ab: GPL-3.0-Code, viele lokale und Cloud-Engines, sprecherbezogene Vertonung, Anbindungen für Stimmklonen und drei Betriebsarten. Der Hersteller arbeitet aktiv daran, mit sechs Releases zwischen dem 13. Oktober und dem 14. Dezember 2026.
+- Die Kompromisse sind klar. Das Windows-Archiv ist laut Anleitung des Projekts unsigniert und außerhalb der GitHub-Release-Dateien gehostet, macOS und Linux brauchen ein Terminal, die Standardeinstellungen senden Text an Online-Dienste, und PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Sei
+- [Website von pyVideoTrans](https://pyvideotrans.com) — Startseite, Funktions- und FAQ-Aussagen, Hinweise zu Spenden und Werbung, gelesen am 23. Dezember 2026.
+- [Windows-Download-Seite](https://en.pyvideotrans.com/downpackage) — Windows-Paket, Patch-Paket und Hinweise zu macOS/Linux, gelesen am 23. Dezember 2026.
+- [Benutzerhandbuch](https://en.pyvideotrans.com/getstart) — Ablauf, Standardeinstellungen, Engine-Tabellen, Sicherheitshinweis und Modell-Download, gelesen am 23. Dezember 2026.
+- [Softwarelizenz und Servicevereinbarung](https://en.pyvideotrans.com/law) — Datenverarbeitung, Update-Prüfung, Fehlermeldung und Haftungsausschluss, gelesen am 23. Dezember 2026.
+- [Nutzungsbedingungen](https://en.pyvideotrans.com/xieyi) — Klausel zum anwendbaren Recht, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://en.pyvideotrans.com/yinsizhengce) — Datenerhebung auf der Dokumentations-Website, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/jianchang512/pyvideotrans) — Lizenz, README, Installationsschritte und letzter Commit am 23. Dezember 2026, gelesen am 23. Dezember 2026.
+- [Release 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — Veröffentlichungsdatum, Download-Links und Änderungen, gelesen am 23. Dezember 2026.
+- [Release 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — Hinweise zur Hardwarebeschleunigung, gelesen am 23. Dezember 2026.
+- [Buzz Rezension](/de/power-local-llm/buzz-captions-review) — Whisper-Transkription offline mit Untertitelexport.
+- [Subtitle Edit Rezension](/de/power-local-llm/subtitle-edit-review) — ein Untertiteleditor mit optionalen lokalen Engines.
+- pyVideoTrans es un traductor de vídeo gratuito GPL-3.0 con doblaje IA. Descarga para Windows, macOS y Linux, motores locales o en línea y privacidad.
+- **pyVideoTrans es una herramienta gratuita de código abierto (GPL-3.0) para Windows, macOS y Linux que convierte un vídeo hablado en uno traducido, doblado y subtitulado en un solo flujo.** Los motores pueden ser locales o en la nube; los canales predeterminados de traducción y doblaje son servicios
+- Versión: 4.21, última actualización upstream el 23 de diciembre de 2026 (última versión publicada el 14 de diciembre de 2026).
+- Versión web alojada: PromptQuorum no encontró ninguna en el sitio web ni en el README el 23 de diciembre de 2026; la WebUI se ejecuta en tu propio equipo.
+- Responsable: un proyecto personal del desarrollador tras la cuenta de GitHub jianchang512, según el sitio web; PromptQuorum no encontró ninguna empresa nombrada en las páginas que leyó el 23 de diciembre de 2026.
+- Lo que PromptQuorum no pudo verificar
+- El proyecto está en GitHub bajo la cuenta jianchang512, y el sitio web lo describe como un proyecto personal de código abierto creado por interés, sin modelo de negocio y sin empresa nombrada. Según el sitio web, se mantiene desde octubre de 2023. La última versión es la 4.21, publicada el 14 de dic
+- Según las notas de la versión, la 4.20 activó por defecto la aceleración por hardware, en el orden NVIDIA CUDA, Vulkan de AMD o Intel y CPU. La 4.21 cambió whisper.cpp por crispasr.cpp, sustituyó el canal HYMT2 por llama.cpp y añadió la separación de hablantes con Nemotron-3.
+- La última versión de GitHub no tiene archivos adjuntos. Sus notas enlazan el archivo de Windows en Baidu Netdisk y en Hugging Face, mientras que la página de descarga del sitio web solo listaba enlaces de Hugging Face cuando PromptQuorum la leyó el 23 de diciembre de 2026. La guía indica extraer el 
+- [Parche para Windows](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21)
+- Aceleración Vulkan desde v4.19, según la guía
+- Metal/MPS en algunos canales, según la guía
+- El uso intensivo de los canales gratuitos en línea puede toparse con límites de frecuencia, según la guía. La nota de Vulkan de la guía nombra solo los canales faster-whisper y Audio.cpp, mientras que su tabla de canales lista más, así que no está claro qué canales usan una GPU AMD o Intel.
+- Voz y traducción locales: la guía lista modelos de voz de Audio.cpp y los canales de traducción M2M100 y llama.cpp, que se ejecutan en tu propio equipo.
+- El README ofrece una instalación solo con API (uv sync --only-group api) para motores en línea, sin torch ni modelos locales.
+- Lo que PromptQuorum no pudo verificar
+- Sin verificar: la entidad legal del responsable. La bandera de China del directorio procede de los Términos de uso, que nombran la ley china como ley aplicable; PromptQuorum no encontró ninguna dirección de empresa en las páginas que leyó el 23 de diciembre de 2026.
+- [VideoLingo](/es/power-local-llm/videolingo-review)
+- Subtítulos bilingües y doblaje opcional con reconocimiento local
+- [SmartSub](/es/power-local-llm/smartsub-review)
+- Una app de escritorio para transcripción, traducción y doblaje
+- Solo si cada etapa usa un motor local. Los canales predeterminados de traducción y doblaje son en línea, y los modelos locales se descargan la primera vez que se usan, así que un primer uso sin conexión exige tener ya los archivos. Según la guía, un archivo netoffline.txt en la carpeta del programa 
+- ¿Existe una versión en línea de pyVideoTrans?
+- PromptQuorum no encontró ningún servicio web alojado en el sitio web ni en el README el 23 de diciembre de 2026. La WebUI del README se ejecuta en tu propio equipo, y el sitio web dice que las copias de pago en plataformas de compra no son oficiales.
+- ¿Hace sincronización labial?
+- PromptQuorum no leyó ninguna función de sincronización labial en el README, el sitio web ni la guía el 23 de diciembre de 2026. La guía describe solo opciones de tiempo: acelerar el audio doblado, ralentizar el vídeo y alinear los subtítulos. La calidad del doblaje no se probó aquí.
+- Según la guía, el menú de traducción de vídeo lista unos 80 idiomas. Los primeros 20 a 30 idiomas comunes, como chino, inglés, japonés, coreano, francés, alemán y español, se asignan según la guía a todas las API de traducción principales, mientras que los idiomas menos habituales solo funcionan con
+- Sobre el papel cubre toda la cadena: código GPL-3.0, muchos motores locales y en la nube, doblaje por hablante, integraciones de clonación de voz y tres formas de ejecutarla. El responsable trabaja activamente en ella, con seis versiones entre el 13 de octubre y el 14 de diciembre de 2026.
+- Las contrapartidas son claras. El archivo de Windows no tiene firma, según la guía del proyecto, y se aloja fuera de los archivos de la versión en GitHub, macOS y Linux necesitan una terminal, los valores predeterminados envían texto a servicios en línea y PromptQuorum no encontró ni una empresa ni 
+- [Sitio web de pyVideoTrans](https://pyvideotrans.com) — página de inicio, declaraciones de funciones y preguntas frecuentes, notas sobre donaciones y anuncios, leído el 23 de diciembre de 2026.
+- [Página de descarga para Windows](https://en.pyvideotrans.com/downpackage) — paquete de Windows, paquete de parche e indicaciones para macOS/Linux, leído el 23 de diciembre de 2026.
+- [Guía de usuario](https://en.pyvideotrans.com/getstart) — flujo de trabajo, valores predeterminados, tablas de motores, aviso de seguridad y descarga de modelos, leído el 23 de diciembre de 2026.
+- [Acuerdo de licencia y servicio del software](https://en.pyvideotrans.com/law) — tratamiento de datos, comprobación de actualizaciones, informe de errores y descargo de responsabilidad, leído el 23 de diciembre de 2026.
+- [Términos de uso](https://en.pyvideotrans.com/xieyi) — cláusula de ley aplicable, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://en.pyvideotrans.com/yinsizhengce) — recopilación de datos en el sitio de documentación, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/jianchang512/pyvideotrans) — licencia, README, pasos de instalación y último commit del 23 de diciembre de 2026, leído el 23 de diciembre de 2026.
+- [Versión 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — fecha de publicación, enlaces de descarga y cambios, leído el 23 de diciembre de 2026.
+- [Versión 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — notas sobre la aceleración por hardware, leído el 23 de diciembre de 2026.
+- Avis sur pyVideoTrans : traduction vidéo et doublage IA gratuits
+- Avis sur pyVideoTrans : traducteur vidéo et doublage
+- pyVideoTrans est un outil libre et gratuit qui traduit une vidéo dans une autre langue en une seule chaîne : reconnaissance vocale, traduction des sous-titres, doublage par IA et remontage de la vidéo finale. Cet avis s'appuie sur le site web et le guide d'utilisation du projet, le dépôt GitHub avec
+- pyVideoTrans est un traducteur vidéo gratuit GPL-3.0 avec doublage IA. Téléchargement Windows, macOS et Linux, moteurs locaux ou en ligne, confidentialité.
+- **pyVideoTrans est un outil libre et gratuit (GPL-3.0) pour Windows, macOS et Linux qui transforme une vidéo parlée en vidéo traduite, doublée et sous-titrée.** Les moteurs peuvent tourner en local ou dans le cloud ; les canaux de traduction et de doublage par défaut sont en ligne.
+- Version : 4.21, dernière mise à jour en amont le 23 décembre 2026 (dernière version publiée le 14 décembre 2026).
+- Version web hébergée : PromptQuorum n'en a trouvé aucune sur le site web ni dans le README le 23 décembre 2026 ; la WebUI s'exécute sur votre propre machine.
+- Éditeur : un projet personnel du développeur derrière le compte GitHub jianchang512, selon le site web ; PromptQuorum n'a trouvé aucune entreprise nommée sur les pages lues le 23 décembre 2026.
+- Ce que PromptQuorum n'a pas pu vérifier
+- Le projet est hébergé sur GitHub sous le compte jianchang512, et le site web le décrit comme un projet personnel libre, créé par intérêt, sans modèle économique et sans entreprise nommée. D'après le site, il est maintenu depuis octobre 2023. La dernière version est la 4.21, publiée le 14 décembre 20
+- D'après les notes de version, la 4.20 a activé l'accélération matérielle par défaut, dans l'ordre NVIDIA CUDA, Vulkan AMD ou Intel, puis CPU. La 4.21 a remplacé whisper.cpp par crispasr.cpp et le canal HYMT2 par llama.cpp, et a ajouté la séparation des locuteurs avec Nemotron-3.
+- La dernière version GitHub n'a aucun fichier joint. Ses notes renvoient vers l'archive Windows sur Baidu Netdisk et sur Hugging Face, tandis que la page de téléchargement du site ne listait que des liens Hugging Face quand PromptQuorum l'a lue le 23 décembre 2026. Le guide recommande d'extraire l'ar
+- [Correctif Windows](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21)
+- Accélération Vulkan depuis la v4.19, selon le guide
+- Metal/MPS sur certains canaux, selon le guide
+- Une utilisation intensive des canaux en ligne gratuits peut se heurter à des limites de débit, selon le guide. La note Vulkan du guide ne cite que les canaux faster-whisper et Audio.cpp, alors que son tableau de canaux en liste davantage ; on ne sait donc pas quels canaux utilisent un GPU AMD ou Int
+- Voix et traduction locales : le guide cite des modèles vocaux Audio.cpp et les canaux de traduction M2M100 et llama.cpp, qui tournent sur votre propre machine.
+- Le README décrit une installation réservée aux API (uv sync --only-group api) pour les moteurs en ligne, sans torch ni modèles locaux.
+- Ce que PromptQuorum n'a pas pu vérifier
+- Non vérifié : l'entité juridique de l'éditeur. Le drapeau de la Chine dans l'annuaire provient des conditions d'utilisation, qui désignent le droit chinois comme droit applicable ; PromptQuorum n'a trouvé aucune adresse d'entreprise sur les pages lues le 23 décembre 2026.
+- **pyVideoTrans couvre toute la chaîne de traduction vidéo, alors que les alternatives ci-dessous se concentrent sur la transcription ou les sous-titres.** PromptQuorum ne les a pas comparées en pratique ; les notes viennent de l'avis sur chaque application.
+- [VideoLingo](/fr/power-local-llm/videolingo-review)
+- Sous-titres bilingues et doublage facultatif avec reconnaissance locale
+- [SmartSub](/fr/power-local-llm/smartsub-review)
+- Une appli de bureau pour transcription, traduction et doublage
+- Seulement si chaque étape utilise un moteur local. Les canaux de traduction et de doublage par défaut sont en ligne, et les modèles locaux se téléchargent à la première utilisation ; un premier lancement hors ligne suppose donc que les fichiers soient déjà en place. Selon le guide, un fichier netoff
+- Existe-t-il une version en ligne de pyVideoTrans ?
+- PromptQuorum n'a trouvé aucun service web hébergé sur le site web ni dans le README le 23 décembre 2026. La WebUI du README s'exécute sur votre propre machine, et le site web dit que les copies payantes sur des plateformes de vente ne sont pas officielles.
+- Gère-t-il la synchronisation labiale ?
+- PromptQuorum n'a lu aucune fonction de synchronisation labiale dans le README, le site web ou le guide le 23 décembre 2026. Le guide décrit seulement des options de timing : accélérer l'audio doublé, ralentir la vidéo et aligner les sous-titres. La qualité du doublage n'a pas été testée ici.
+- Quelles langues sont prises en charge ?
+- Selon le guide, la liste déroulante de traduction vidéo propose environ 80 langues. D'après le guide, les 20 à 30 premières langues courantes, comme le chinois, l'anglais, le japonais, le coréen, le français, l'allemand et l'espagnol, sont reliées à toutes les grandes API de traduction, tandis que l
+- Sur le papier, il couvre toute la chaîne : code GPL-3.0, nombreux moteurs locaux et cloud, doublage par locuteur, intégrations de clonage de voix et trois façons de l'exécuter. L'éditeur y travaille activement, avec six versions entre le 13 octobre et le 14 décembre 2026.
+- Les compromis sont clairs. L'archive Windows n'est, selon le guide du projet, pas signée et hébergée en dehors des fichiers de la version GitHub, macOS et Linux demandent un terminal, les réglages par défaut envoient du texte à des services en ligne, et PromptQuorum n'a trouvé ni entreprise ni polit
+- [Site web de pyVideoTrans](https://pyvideotrans.com) — page d'accueil, déclarations sur les fonctions et la FAQ, notes sur les dons et la publicité, lu le 23 décembre 2026.
+- [Page de téléchargement Windows](https://en.pyvideotrans.com/downpackage) — paquet Windows, paquet de correctif et indications pour macOS/Linux, lu le 23 décembre 2026.
+- [Guide d'utilisation](https://en.pyvideotrans.com/getstart) — flux de travail, réglages par défaut, tableaux de moteurs, avis de sécurité et téléchargement des modèles, lu le 23 décembre 2026.
+- [Contrat de licence et de service du logiciel](https://en.pyvideotrans.com/law) — traitement des données, vérification des mises à jour, rapport d'erreur et clause de non-responsabilité, lu le 23 décembre 2026.
+- [Conditions d'utilisation](https://en.pyvideotrans.com/xieyi) — clause de droit applicable, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://en.pyvideotrans.com/yinsizhengce) — collecte de données sur le site de documentation, lu le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/jianchang512/pyvideotrans) — licence, README, étapes d'installation et dernier commit du 23 décembre 2026, lu le 23 décembre 2026.
+- [Version 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — date de publication, liens de téléchargement et changements, lu le 23 décembre 2026.
+- [Version 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — notes sur l'accélération matérielle, lu le 23 décembre 2026.
+- [Avis sur Buzz](/fr/power-local-llm/buzz-captions-review) — transcription Whisper hors ligne et export de sous-titres.
+- [Avis sur Subtitle Edit](/fr/power-local-llm/subtitle-edit-review) — un éditeur de sous-titres avec moteurs locaux facultatifs.
+- pyVideoTransは無料のGPL-3.0動画翻訳・AI吹き替えツールです。Windows版のダウンロード、macOS・Linuxの導入、ローカル／クラウドのエンジン、プライバシーを整理しました。
+- バージョン：4.21、上流の最終更新は2026年12月23日（最新リリースは2026年12月14日）。
+- ホスト型のWeb版：PromptQuorumは2026年12月23日にWebサイトとREADMEで見つけられませんでした。WebUIは自分のPC上で動きます。
+- 開発元：Webサイトによると、GitHubアカウントjianchang512の開発者による個人プロジェクト。PromptQuorumが2026年12月23日に読み取ったページには企業名の記載がありませんでした。
+- プロジェクトはGitHubのjianchang512アカウントにあり、Webサイトは、興味から始めた個人のオープンソースプロジェクトで、事業モデルはなく、企業名も示されていないと説明しています。Webサイトによると、2023年10月から保守されています。最新リリースは2026年12月14日公開のバージョン4.21で、リポジトリの直近のコミットは2026年12月23日付です。2026年10月13日から12月14日の間に4.16から4.21まで6つのリリースが出ており、最近の動きは活発です。
+- リリースノートによると、バージョン4.20はハードウェアアクセラレーションを既定で有効にし、NVIDIA CUDA、AMD／IntelのVulkan、CPUの順に使います。バージョン4.21はwhisper.cppをcrispasr.cppに替え、HYMT2チャンネルをllama.cppに置き換え、Nemotron-3による話者分離を加えました。
+- 最新のGitHubリリースには添付ファイルがありません。リリースノートがBaidu NetdiskとHugging FaceのWindows用アーカイブを案内し。一方、Webサイトのダウンロードページは、PromptQuorumが2026年12月23日に読み取った時点ではHugging Faceのリンクだけを載せていました。ガイドは、スペースや中国語の文字を含まない短いフォルダーに展開すること、Program Filesのような保護フォルダーを避けること、アーカイブの中からsp.exeを実行しないことを求めています。
+- [Windows用パッチ](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21)
+- v4.19からVulkanで高速化（ガイドによる）
+- 一部のチャンネルでMetal/MPS（ガイドによる）
+- ガイドによると、無料のオンラインチャンネルを多用すると、回数制限がかかることがあります。ガイドのVulkanに関する注記はfaster-whisperとAudio.cppのチャンネルだけを挙げていますが、チャンネル表にはさらに多くが載っているため、どのチャンネルがAMDやIntelのGPUを使うかは不明です。
+- ローカルの音声合成と翻訳：ガイドは、Audio.cppの音声モデルと、自分のPC上で動くM2M100およびllama.cppの翻訳チャンネルを挙げています。
+- READMEには、torchやローカルモデルを入れずにオンラインのエンジンだけを使うAPI専用の導入（uv sync --only-group api）が記載されています。
+- 未確認：開発元の法人。ディレクトリの中国の旗は、準拠法として中国法を挙げる利用規約に基づくもので、PromptQuorumが2026年12月23日に読み取ったページでは、会社の住所は見つかりませんでした。
+- [VideoLingo](/ja/power-local-llm/videolingo-review)
+- バイリンガル字幕と任意の吹き替え。ローカル認識に対応
+- [SmartSub](/ja/power-local-llm/smartsub-review)
+- 1つのデスクトップアプリで文字起こし、翻訳、吹き替え
+- すべての工程でローカルのエンジンを使う場合に限ります。既定の翻訳と吹き替えのチャンネルはオンラインで、ローカルモデルは初回利用時にダウンロードされます。そのため、最初からオフラインで動かすには、ファイルを事前に用意しておく必要があります。ガイドによると、プログラムのフォルダーにあるnetoffline.txtはモデルをオフラインで読み込むよう強制し、モデルがないとエラーになります。
+- pyVideoTransにオンライン版はありますか？
+- PromptQuorumは2026年12月23日にWebサイトとREADMEで、ホスト型のWebサービスを見つけられませんでした。READMEのWebUIは自分のPC上で動き、Webサイトは、ショッピングプラットフォームの有料コピーは公式ではないと述べています。
+- PromptQuorumは2026年12月23日にREADME、Webサイト、ガイドを読みましたが、リップシンク機能の記載は見当たりませんでした。ガイドが説明しているのはタイミングの調整だけで、吹き替え音声の高速化、動画の低速化、字幕の位置合わせです。吹き替えの品質はここでは試していません。
+- ガイドによると、動画翻訳のドロップダウンには約80言語が並びます。最初の20〜30の主要言語（中国語、英語、日本語、韓国語、フランス語、ドイツ語、スペイン語など）は主要な翻訳APIすべてに対応づけられ、あまり使われない言語はAI翻訳チャンネルだけで使えます。日本語はこの主要言語に含まれ、ガイドはNemotron-3.5-asrとF5-TTSの対応言語にも日本語を挙げています。各言語の実際の精度はここでは試していません。
+- 紙の上では全工程をカバーしています。GPL-3.0のコード、多くのローカル／クラウドのエンジン、話者ごとの吹き替え、ボイスクローンの連携、3通りの実行方法です。開発元は活発に作業しており、2026年10月13日から12月14日の間に6回のリリースがありました。
+- 代償も明確です。Windows版アーカイブはプロジェクトのガイドによると署名がなく、GitHubのリリースファイルの外に置かれています。macOSとLinuxはターミナルが必要で、既定ではテキストがオンラインサービスへ送られ、PromptQuorumが2026年12月23日に読み取ったページでは、アプリ自体の企業情報やプライバシーポリシーは見つかりませんでした。PromptQuorumは出力品質をテストしていません。権利を持つ短いクリップで試し、新しいビルドを使う前に公式サイトを確認してください。
+- [pyVideoTransのWebサイト](https://pyvideotrans.com) — トップページ、機能とFAQの説明、寄付と広告に関する記載。2026年12月23日に読み取った。
+- [Windows用ダウンロードページ](https://en.pyvideotrans.com/downpackage) — Windows用パッケージ、パッチ、macOS／Linuxの案内。2026年12月23日に読み取った。
+- [ユーザーガイド](https://en.pyvideotrans.com/getstart) — 作業の流れ、既定値、エンジン一覧、セキュリティの注意、モデルのダウンロード。2026年12月23日に読み取った。
+- [ソフトウェアライセンスおよびサービス契約](https://en.pyvideotrans.com/law) — データの扱い、更新の確認、エラー報告、免責。2026年12月23日に読み取った。
+- [利用規約](https://en.pyvideotrans.com/xieyi) — 準拠法の条項。2026年12月23日に読み取った。
+- [プライバシーポリシー](https://en.pyvideotrans.com/yinsizhengce) — ドキュメントサイトでのデータ収集。2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/jianchang512/pyvideotrans) — ライセンス、README、導入手順、2026年12月23日の最後のコミット。2026年12月23日に読み取った。
+- [リリース4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — 公開日、ダウンロードリンク、変更点。2026年12月23日に読み取った。
+- [リリース4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — ハードウェアアクセラレーションに関する記載。2026年12月23日に読み取った。
+- O pyVideoTrans é um tradutor de vídeo gratuito GPL-3.0 com dublagem por IA. Download para Windows, macOS e Linux, mecanismos locais ou online, privacidade.
+- **O pyVideoTrans é uma ferramenta gratuita de código aberto (GPL-3.0) para Windows, macOS e Linux que transforma um vídeo falado em um vídeo traduzido, dublado e legendado em um só fluxo.** Os mecanismos podem rodar localmente ou na nuvem; os canais padrão de tradução e dublagem são serviços online.
+- Versão: 4.21, última atualização upstream em 23 de dezembro de 2026 (versão mais recente publicada em 14 de dezembro de 2026).
+- Versão web hospedada: a PromptQuorum não encontrou nenhuma no site nem no README em 23 de dezembro de 2026; a WebUI roda no seu próprio computador.
+- Responsável: um projeto pessoal do desenvolvedor por trás da conta do GitHub jianchang512, segundo o site; a PromptQuorum não encontrou nenhuma empresa citada nas páginas que leu em 23 de dezembro de 2026.
+- O que a PromptQuorum não conseguiu verificar
+- O projeto está no GitHub sob a conta jianchang512, e o site o descreve como um projeto pessoal de código aberto criado por interesse, sem modelo de negócio e sem empresa citada. Segundo o site, ele é mantido desde outubro de 2023. A versão mais recente é a 4.21, publicada em 14 de dezembro de 2026, 
+- Segundo as notas da versão, a 4.20 ativou a aceleração por hardware por padrão, na ordem NVIDIA CUDA, Vulkan da AMD ou Intel e CPU. A 4.21 trocou o whisper.cpp pelo crispasr.cpp, substituiu o canal HYMT2 pelo llama.cpp e acrescentou a separação de falantes com o Nemotron-3.
+- A versão mais recente do GitHub não tem arquivos anexados. As notas dela apontam para o arquivo do Windows no Baidu Netdisk e no Hugging Face, enquanto a página de download do site listava apenas links do Hugging Face quando a PromptQuorum a leu em 23 de dezembro de 2026. O guia manda extrair o arqu
+- [Patch do Windows](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21)
+- Aceleração Vulkan desde a v4.19, segundo o guia
+- Metal/MPS em alguns canais, segundo o guia
+- O uso intenso dos canais online gratuitos pode esbarrar em limites de taxa, segundo o guia. A nota do guia sobre Vulkan cita só os canais faster-whisper e Audio.cpp, enquanto a tabela de canais lista mais, então não está claro quais canais usam uma GPU AMD ou Intel.
+- Voz e tradução locais: o guia lista modelos de voz do Audio.cpp e os canais de tradução M2M100 e llama.cpp, que rodam no seu próprio computador.
+- O README traz uma instalação só com API (uv sync --only-group api) para mecanismos online, sem torch nem modelos locais.
+- O que a PromptQuorum não conseguiu verificar
+- Não verificado: a entidade legal do responsável. A bandeira da China no diretório vem dos Termos de Uso, que citam a lei chinesa como lei aplicável; a PromptQuorum não encontrou nenhum endereço de empresa nas páginas que leu em 23 de dezembro de 2026.
+- [VideoLingo](/pt/power-local-llm/videolingo-review)
+- Legendas bilíngues e dublagem opcional com reconhecimento local
+- [SmartSub](/pt/power-local-llm/smartsub-review)
+- Um app de desktop para transcrição, tradução e dublagem
+- Só se cada etapa usar um mecanismo local. Os canais padrão de tradução e dublagem são online, e os modelos locais são baixados no primeiro uso, então uma primeira execução offline exige que os arquivos já estejam no lugar. Segundo o guia, um arquivo netoffline.txt na pasta do programa força o carreg
+- Existe uma versão online do pyVideoTrans?
+- A PromptQuorum não encontrou nenhum serviço web hospedado no site nem no README em 23 de dezembro de 2026. A WebUI do README roda no seu próprio computador, e o site diz que cópias pagas em plataformas de compra não são oficiais.
+- Ele faz sincronização labial?
+- A PromptQuorum não leu nenhum recurso de sincronização labial no README, no site nem no guia em 23 de dezembro de 2026. O guia descreve apenas opções de tempo: acelerar o áudio dublado, desacelerar o vídeo e alinhar as legendas. A qualidade da dublagem não foi testada aqui.
+- Quais idiomas ele aceita?
+- Segundo o guia, o menu de tradução de vídeo lista cerca de 80 idiomas. Os primeiros 20 a 30 idiomas comuns, como chinês, inglês, japonês, coreano, francês, alemão e espanhol, são mapeados, segundo o guia, para todas as principais APIs de tradução, enquanto idiomas mais raros funcionam apenas com can
+- No papel, ele cobre toda a cadeia: código GPL-3.0, muitos mecanismos locais e na nuvem, dublagem por falante, integrações de clonagem de voz e três formas de executar. O responsável trabalha ativamente nele, com seis versões entre 13 de outubro e 14 de dezembro de 2026.
+- As trocas são claras. O arquivo do Windows não tem assinatura, segundo o guia do projeto, e fica hospedado fora dos arquivos da versão no GitHub, macOS e Linux exigem um terminal, os padrões enviam texto a serviços online e a PromptQuorum não encontrou nem uma empresa nem uma política de privacidade
+- [Site do pyVideoTrans](https://pyvideotrans.com) — página inicial, declarações de recursos e perguntas frequentes, notas sobre doações e anúncios, lido em 23 de dezembro de 2026.
+- [Página de download para Windows](https://en.pyvideotrans.com/downpackage) — pacote do Windows, pacote de patch e indicações para macOS/Linux, lido em 23 de dezembro de 2026.
+- [Guia do usuário](https://en.pyvideotrans.com/getstart) — fluxo de trabalho, padrões, tabelas de mecanismos, aviso de segurança e download de modelos, lido em 23 de dezembro de 2026.
+- [Contrato de licença e serviço do software](https://en.pyvideotrans.com/law) — tratamento de dados, verificação de atualizações, relatório de erros e isenção de responsabilidade, lido em 23 de dezembro de 2026.
+- [Termos de Uso](https://en.pyvideotrans.com/xieyi) — cláusula de lei aplicável, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://en.pyvideotrans.com/yinsizhengce) — coleta de dados no site de documentação, lido em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/jianchang512/pyvideotrans) — licença, README, passos de instalação e último commit de 23 de dezembro de 2026, lido em 23 de dezembro de 2026.
+- [Versão 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — data de publicação, links de download e mudanças, lido em 23 de dezembro de 2026.
+- [Versão 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — notas sobre a aceleração por hardware, lido em 23 de dezembro de 2026.
+- pyVideoTrans 是免费的 GPL-3.0 视频翻译与 AI 配音工具。涵盖 Windows 下载、macOS 和 Linux 安装、本地或云端引擎、隐私及未核实事项。
+- 版本：4.21，上游最近一次更新为 2026年12月23日（最新发布版本为 2026年12月14日）。
+- 托管的网页版：PromptQuorum 在 2026年12月23日读取的网站和 README 中没有找到；WebUI 在您自己的电脑上运行。
+- 开发方：据网站介绍，是 GitHub 账号 jianchang512 背后开发者的个人项目；PromptQuorum 在 2026年12月23日读取的页面中未发现任何公司名称。
+- 该项目托管在 GitHub 的 jianchang512 账号下，网站称其为出于兴趣创建的个人开源项目，没有商业模式，也未提及任何公司。据网站介绍，项目自 2023 年 10 月起持续维护。最新发布版本是 2026年12月14日 发布的 4.21，仓库最近一次提交的日期是 2026年12月23日。2026年10月13日至12月14日之间发布了 4.16 到 4.21 共六个版本，近期活跃度很高。
+- 据发布说明，4.20 版默认开启硬件加速，顺序为 NVIDIA CUDA、AMD 或 Intel 的 Vulkan、CPU。4.21 版用 crispasr.cpp 取代了 whisper.cpp，用 llama.cpp 取代了 HYMT2 渠道，并加入了基于 Nemotron-3 的说话人分离。
+- GitHub 最新发布版本没有附带文件。发布说明提供了百度网盘和 Hugging Face 上的 Windows 压缩包链接，而 PromptQuorum 在 2026年12月23日读取时，网站下载页只列出了 Hugging Face 链接。指南建议把压缩包解压到不含空格和中文的较短路径，避开 Program Files 等受保护文件夹，也不要在压缩包内直接运行 sp.exe。
+- [Windows 补丁](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21)
+- 据指南，大量使用免费在线渠道可能触发频率限制。指南中关于 Vulkan 的说明只提到 faster-whisper 和 Audio.cpp 渠道，而渠道表列出了更多，因此哪些渠道会使用 AMD 或 Intel GPU 并不明确。
+- 本地语音合成与翻译：指南列出了 Audio.cpp 语音模型，以及在您自己电脑上运行的 M2M100 和 llama.cpp 翻译渠道。
+- 据 README，有仅使用在线 API 的安装方式（uv sync --only-group api），不安装 torch 和本地模型。
+- 未核实：开发方的法律主体。目录中的中国旗帜来自使用条款，其中把中国法律列为适用法律；PromptQuorum 在 2026年12月23日读取的页面中未找到公司地址。
+- [VideoLingo](/zh/power-local-llm/videolingo-review)
+- [SmartSub](/zh/power-local-llm/smartsub-review)
+- 只有每个环节都使用本地引擎时才可以。默认的翻译和配音渠道是在线的，本地模型在首次使用时下载，所以第一次离线运行需要文件已经就位。据指南，程序文件夹中的 netoffline.txt 会强制离线加载模型，缺少模型时会报错。
+- PromptQuorum 在 2026年12月23日读取的网站和 README 中没有找到托管的网页服务。README 中的 WebUI 在您自己的电脑上运行，网站还称购物平台上的付费版本都不是官方渠道。
+- PromptQuorum 在 2026年12月23日读取的 README、网站和指南中没有看到口型同步功能。指南只介绍了时间对齐选项：给配音音频加速、让视频慢放，以及对齐字幕。配音质量没有在这里测试。
+- 据指南，视频翻译的下拉列表约有 80 种语言。据指南，前 20 到 30 种常用语言（如中文、英文、日文、韩文、法文、德文和西班牙文）对应所有主流翻译 API，较少见的语言只能使用 AI 翻译渠道。各语言的实际效果没有在这里测试。
+- 纸面上它覆盖整条链路：GPL-3.0 代码、众多本地和云端引擎、按说话人配音、声音克隆集成，以及三种运行方式。开发方在积极维护，2026年10月13日至12月14日之间发布了六个版本。
+- 取舍也很清楚。Windows 压缩包据项目指南没有签名，托管在 GitHub 发布文件之外；macOS 和 Linux 需要终端；默认设置会把文本发送到在线服务；PromptQuorum 在 2026年12月23日读取的页面中也没有找到公司信息或应用本身的隐私政策。PromptQuorum 没有测试输出质量。请先用您拥有权利的短片段试用，并在依赖更新的版本之前查看官方网站。
+- [pyVideoTrans 网站](https://pyvideotrans.com) — 首页、功能与常见问题说明、捐赠和广告说明，2026年12月23日读取。
+- [Windows 下载页](https://en.pyvideotrans.com/downpackage) — Windows 包、补丁包以及 macOS/Linux 指引，2026年12月23日读取。
+- [使用指南](https://en.pyvideotrans.com/getstart) — 工作流程、默认设置、引擎表、安全提示和模型下载方式，2026年12月23日读取。
+- [软件许可与服务协议](https://en.pyvideotrans.com/law) — 数据处理、更新检查、错误报告和免责声明，2026年12月23日读取。
+- [使用条款](https://en.pyvideotrans.com/xieyi) — 适用法律条款，2026年12月23日读取。
+- [隐私政策](https://en.pyvideotrans.com/yinsizhengce) — 文档网站的数据收集，2026年12月23日读取。
+- [GitHub 仓库](https://github.com/jianchang512/pyvideotrans) — 许可证、README、安装步骤以及 2026年12月23日 的最近一次提交，2026年12月23日读取。
+- [发布版本 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — 发布日期、下载链接和变更内容，2026年12月23日读取。
+- [发布版本 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — 硬件加速说明，2026年12月23日读取。
+- pyVideoTrans مترجم فيديو ومدبلج بالذكاء الاصطناعي مجاني بترخيص GPL-3.0. تنزيل Windows وتثبيت macOS وLinux ومحركات محلية أو سحابية والخصوصية.
+- الإصدار: 4.21، وآخر تحديث في المصدر الأصلي بتاريخ 23 ديسمبر 2026 (وأحدث إصدار منشور بتاريخ 14 ديسمبر 2026).
+- نسخة الويب المستضافة: لم تجد PromptQuorum أي نسخة منها في الموقع أو README في 23 ديسمبر 2026؛ وتعمل WebUI على جهازك أنت.
+- الجهة المطوّرة: مشروع شخصي للمطوّر صاحب حساب GitHub المسمى jianchang512 بحسب الموقع؛ ولم تجد PromptQuorum أي شركة مذكورة في الصفحات التي قرأتها في 23 ديسمبر 2026.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- يقع المشروع على GitHub تحت حساب jianchang512، ويصفه الموقع بأنه مشروع شخصي مفتوح المصدر أُنشئ بدافع الاهتمام، دون نموذج أعمال ودون ذكر شركة. وبحسب الموقع فهو قيد الصيانة منذ أكتوبر 2023. أحدث إصدار هو 4.21 المنشور بتاريخ 14 ديسمبر 2026، وأحدث commit في المستودع مؤرخ في 23 ديسمبر 2026. صدرت ستة إصدار
+- بحسب ملاحظات الإصدار، فعّل الإصدار 4.20 التسريع بالعتاد افتراضيًا بالترتيب: NVIDIA CUDA ثم Vulkan لدى AMD أو Intel ثم المعالج. واستبدل الإصدار 4.21 whisper.cpp بـ crispasr.cpp وقناة HYMT2 بـ llama.cpp، وأضاف فصل المتحدثين عبر Nemotron-3.
+- لا يحتوي أحدث إصدار على GitHub على ملفات مرفقة. وتربط ملاحظاته بأرشيف Windows على Baidu Netdisk وعلى Hugging Face، بينما كانت صفحة التنزيل في الموقع تسرد روابط Hugging Face فقط حين قرأتها PromptQuorum في 23 ديسمبر 2026. ويطلب الدليل فك ضغط الأرشيف في مسار قصير بلا مسافات ولا أحرف صينية، وتجنب المجلد
+- [تصحيح Windows](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21)
+- تسريع Vulkan منذ v4.19 بحسب الدليل
+- Metal/MPS في بعض القنوات بحسب الدليل
+- قد يؤدي الاستخدام المكثف للقنوات المجانية عبر الإنترنت إلى بلوغ حدود المعدل، بحسب الدليل. وتذكر ملاحظة Vulkan في الدليل قناتي faster-whisper وAudio.cpp فقط، بينما يسرد جدول القنوات فيه أكثر من ذلك، فلا يتضح أي القنوات تستخدم GPU من AMD أو Intel.
+- تحويل النص إلى كلام وترجمة محليان: يسرد الدليل نماذج صوت Audio.cpp وقناتي الترجمة M2M100 وllama.cpp اللتين تعملان على جهازك.
+- يقدّم README تثبيتًا لواجهات API فقط (uv sync --only-group api) للمحركات عبر الإنترنت دون torch ودون نماذج محلية.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- غير متحقق منه: الكيان القانوني للجهة المطوّرة. علم الصين في الدليل مأخوذ من شروط الاستخدام التي تنص على القانون الصيني قانونًا حاكمًا؛ ولم تجد PromptQuorum عنوان شركة في الصفحات التي قرأتها في 23 ديسمبر 2026.
+- [VideoLingo](/ar/power-local-llm/videolingo-review)
+- ترجمات ثنائية اللغة ودبلجة اختيارية مع تعرّف محلي
+- [SmartSub](/ar/power-local-llm/smartsub-review)
+- تطبيق سطح مكتب واحد للتفريغ والترجمة والدبلجة
+- فقط إذا استخدمت كل مرحلة محركًا محليًا. قنوات الترجمة والدبلجة الافتراضية تعمل عبر الإنترنت، والنماذج المحلية تُنزَّل عند أول استخدام، لذا يتطلب أول تشغيل دون اتصال أن تكون الملفات موجودة مسبقًا. بحسب الدليل، يفرض ملف netoffline.txt في مجلد البرنامج تحميل النماذج دون اتصال ويسبب خطأ إذا غاب نموذج.
+- هل توجد نسخة عبر الإنترنت من pyVideoTrans؟
+- لم تجد PromptQuorum أي خدمة ويب مستضافة في الموقع أو README في 23 ديسمبر 2026. تعمل واجهة WebUI في README على جهازك أنت، ويقول الموقع إن النسخ المدفوعة على منصات التسوق ليست رسمية.
+- لم تقرأ PromptQuorum أي ميزة لمزامنة الشفاه في README أو الموقع أو الدليل في 23 ديسمبر 2026. يصف الدليل خيارات التوقيت فقط: تسريع الصوت المدبلج وإبطاء الفيديو ومحاذاة الترجمات. ولم تُختبر جودة الدبلجة هنا.
+- بحسب الدليل، تضم القائمة المنسدلة لترجمة الفيديو نحو 80 لغة. وبحسب الدليل، ترتبط أول 20 إلى 30 لغة شائعة، مثل الصينية والإنجليزية واليابانية والكورية والفرنسية والألمانية والإسبانية، بجميع واجهات الترجمة الرئيسية، أما اللغات الأقل شيوعًا فتعمل مع قنوات الترجمة بالذكاء الاصطناعي فقط. ولم يُختبر هنا أ
+- على الورق يغطي السلسلة كاملة: شيفرة GPL-3.0، ومحركات محلية وسحابية كثيرة، ودبلجة تراعي المتحدثين، وتكاملات استنساخ الصوت، وثلاث طرق للتشغيل. والجهة المطوّرة تعمل عليه بنشاط، بستة إصدارات بين 13 أكتوبر و14 ديسمبر 2026.
+- المقايضات واضحة. أرشيف Windows بلا توقيع، بحسب دليل المشروع، ومستضاف خارج ملفات الإصدار على GitHub، ويحتاج macOS وLinux إلى طرفية، وتُرسل الإعدادات الافتراضية النص إلى خدمات عبر الإنترنت، ولم تجد PromptQuorum شركة ولا سياسة خصوصية للتطبيق نفسه في الصفحات التي قرأتها في 23 ديسمبر 2026. لم تختبر Promp
+- [موقع pyVideoTrans](https://pyvideotrans.com) — الصفحة الرئيسية وأقوال الميزات والأسئلة الشائعة وملاحظات التبرع والإعلانات، قُرئ في 23 ديسمبر 2026.
+- [صفحة تنزيل Windows](https://en.pyvideotrans.com/downpackage) — حزمة Windows وحزمة التصحيح وإرشادات macOS/Linux، قُرئ في 23 ديسمبر 2026.
+- [دليل المستخدم](https://en.pyvideotrans.com/getstart) — سير العمل والإعدادات الافتراضية وجداول المحركات وتنبيه الأمان وطريقة تنزيل النماذج، قُرئ في 23 ديسمبر 2026.
+- [اتفاقية ترخيص البرنامج والخدمة](https://en.pyvideotrans.com/law) — معالجة البيانات والتحقق من التحديثات والإبلاغ عن الأخطاء وإخلاء المسؤولية، قُرئ في 23 ديسمبر 2026.
+- [شروط الاستخدام](https://en.pyvideotrans.com/xieyi) — بند القانون الحاكم، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://en.pyvideotrans.com/yinsizhengce) — جمع البيانات في موقع التوثيق، قُرئ في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/jianchang512/pyvideotrans) — الترخيص وREADME وخطوات التثبيت وآخر commit بتاريخ 23 ديسمبر 2026، قُرئ في 23 ديسمبر 2026.
+- [الإصدار 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — تاريخ النشر وروابط التنزيل والتغييرات، قُرئ في 23 ديسمبر 2026.
+- [الإصدار 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — ملاحظات التسريع بالعتاد، قُرئ في 23 ديسمبر 2026.
+- pyVideoTrans는 무료 GPL-3.0 영상 번역·AI 더빙 도구입니다. Windows 다운로드, macOS·Linux 설치, 로컬·클라우드 엔진, 개인정보 보호를 정리했습니다.
+- 버전: 4.21, 업스트림 마지막 업데이트는 2026년 12월 23일(최신 릴리스는 2026년 12월 14일).
+- 호스팅되는 웹 버전: PromptQuorum은 2026년 12월 23일에 읽은 웹사이트와 README에서 찾지 못했습니다. WebUI는 내 컴퓨터에서 실행됩니다.
+- 개발 주체: 웹사이트에 따르면 GitHub 계정 jianchang512 뒤의 개발자가 운영하는 개인 프로젝트이며, PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 회사 이름을 찾지 못했습니다.
+- 프로젝트는 GitHub의 jianchang512 계정에 있으며, 웹사이트는 이를 관심에서 시작한 개인 오픈소스 프로젝트로, 사업 모델이 없고 회사 이름도 밝히지 않았다고 설명합니다. 웹사이트에 따르면 2023년 10월부터 유지보수되고 있습니다. 최신 릴리스는 2026년 12월 14일에 공개된 버전 4.21이며, 저장소의 가장 최근 커밋은 2026년 12월 23일자입니다. 2026년 10월 13일부터 12월 14일 사이에 4.16부터 4.21까지 여섯 개의 릴리스가 나와 최근 활동이 활발합니다.
+- 릴리스 노트에 따르면 버전 4.20은 하드웨어 가속을 기본으로 켜며, NVIDIA CUDA, AMD·Intel Vulkan, CPU 순서로 사용합니다. 버전 4.21은 whisper.cpp를 crispasr.cpp로 바꾸고 HYMT2 채널을 llama.cpp로 대체했으며, Nemotron-3 기반 화자 분리를 추가했습니다.
+- 최신 GitHub 릴리스에는 첨부 파일이 없습니다. 릴리스 노트가 Baidu Netdisk와 Hugging Face의 Windows 압축 파일을 안내합니다. 웹사이트 다운로드 페이지는 PromptQuorum이 2026년 12월 23일에 읽었을 때 Hugging Face 링크만 싣고 있었습니다. 가이드는 공백이나 중국어 문자가 없는 짧은 폴더 경로에 압축을 풀고, Program Files 같은 보호된 폴더를 피하며, 압축 파일 안에서 sp.exe를 직접 실행하지 말라고 안내합니다.
+- [Windows 패치](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21)
+- v4.19부터 Vulkan 가속(가이드에 따름)
+- 일부 채널에서 Metal/MPS(가이드에 따름)
+- 가이드에 따르면 무료 온라인 채널을 집중적으로 쓰면 요청 횟수 제한에 걸릴 수 있습니다. 가이드의 Vulkan 안내는 faster-whisper와 Audio.cpp 채널만 언급하지만 채널 표에는 더 많은 채널이 있어, 어떤 채널이 AMD나 Intel GPU를 쓰는지는 분명하지 않습니다.
+- 로컬 음성 합성과 번역: 가이드는 Audio.cpp 음성 모델과, 내 컴퓨터에서 실행되는 M2M100 및 llama.cpp 번역 채널을 나열합니다.
+- README는 torch와 로컬 모델 없이 온라인 엔진만 쓰는 API 전용 설치(uv sync --only-group api)를 안내합니다.
+- 미확인: 개발 주체의 법인. 디렉터리의 중국 국기는 준거법으로 중국 법을 명시한 이용 약관에 근거한 것이며, PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 회사 주소를 찾지 못했습니다.
+- [VideoLingo](/ko/power-local-llm/videolingo-review)
+- 이중 언어 자막과 선택형 더빙, 로컬 인식 지원
+- [SmartSub](/ko/power-local-llm/smartsub-review)
+- 하나의 데스크톱 앱으로 받아쓰기, 번역, 더빙
+- 모든 단계에서 로컬 엔진을 쓸 때만 가능합니다. 기본 번역·더빙 채널은 온라인이고 로컬 모델은 처음 사용할 때 내려받으므로, 처음부터 오프라인으로 실행하려면 파일이 미리 준비되어 있어야 합니다. 가이드에 따르면 프로그램 폴더의 netoffline.txt 파일은 모델을 오프라인으로 불러오도록 강제하며, 모델이 없으면 오류가 납니다.
+- pyVideoTrans에 온라인 버전이 있습니까?
+- PromptQuorum은 2026년 12월 23일에 읽은 웹사이트와 README에서 호스팅되는 웹 서비스를 찾지 못했습니다. README의 WebUI는 내 컴퓨터에서 실행되며, 웹사이트는 쇼핑 플랫폼의 유료 사본이 공식이 아니라고 밝힙니다.
+- PromptQuorum은 2026년 12월 23일에 읽은 README, 웹사이트, 가이드에서 립싱크 기능을 찾지 못했습니다. 가이드는 타이밍 옵션만 설명합니다. 더빙 오디오 빠르게 하기, 영상 느리게 하기, 자막 맞추기입니다. 더빙 품질은 여기서 테스트하지 않았습니다.
+- 가이드에 따르면 영상 번역 드롭다운에는 약 80개 언어가 있습니다. 처음 20~30개의 주요 언어(중국어, 영어, 일본어, 한국어, 프랑스어, 독일어, 스페인어 등)는 주요 번역 API 모두에 대응하고, 덜 쓰이는 언어는 AI 번역 채널에서만 쓸 수 있습니다. 한국어는 이 주요 언어에 포함되며, 가이드는 Nemotron-3.5-asr와 F5-TTS의 지원 언어에도 한국어를 나열합니다. 각 언어의 실제 정확도는 여기서 테스트하지 않았습니다.
+- 문서상으로는 전체 흐름을 다룹니다. GPL-3.0 코드, 다양한 로컬·클라우드 엔진, 화자별 더빙, 음성 복제 연동, 세 가지 실행 방식입니다. 개발 주체는 활발하게 작업하고 있으며 2026년 10월 13일부터 12월 14일 사이에 여섯 번 릴리스했습니다.
+- 절충점도 분명합니다. Windows 압축 파일은 프로젝트 가이드에 따르면 서명이 없고 GitHub 릴리스 파일 밖에 호스팅되며, macOS와 Linux는 터미널이 필요합니다. 기본값은 텍스트를 온라인 서비스로 보내고, PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 앱 자체의 회사 정보나 개인정보 처리방침을 찾지 못했습니다. PromptQuorum은 출력 품질을 테스트하지 않았습니다. 권리를 가진 짧은 영상으로 먼저 시험해 보고, 더 새로운 빌드를 믿기 전에 공식 사이트를 확인하십시오.
+- [pyVideoTrans 웹사이트](https://pyvideotrans.com) — 홈페이지, 기능 및 FAQ 설명, 후원과 광고 관련 안내. 2026년 12월 23일에 읽음.
+- [Windows 다운로드 페이지](https://en.pyvideotrans.com/downpackage) — Windows 패키지, 패치 패키지, macOS/Linux 안내. 2026년 12월 23일에 읽음.
+- [사용자 가이드](https://en.pyvideotrans.com/getstart) — 작업 흐름, 기본값, 엔진 표, 보안 안내, 모델 내려받기 방식. 2026년 12월 23일에 읽음.
+- [소프트웨어 라이선스 및 서비스 계약](https://en.pyvideotrans.com/law) — 데이터 처리, 업데이트 확인, 오류 보고, 면책. 2026년 12월 23일에 읽음.
+- [이용 약관](https://en.pyvideotrans.com/xieyi) — 준거법 조항. 2026년 12월 23일에 읽음.
+- [개인정보 처리방침](https://en.pyvideotrans.com/yinsizhengce) — 문서 사이트의 데이터 수집. 2026년 12월 23일에 읽음.
+- [GitHub 저장소](https://github.com/jianchang512/pyvideotrans) — 라이선스, README, 설치 단계, 2026년 12월 23일의 마지막 커밋. 2026년 12월 23일에 읽음.
+- [릴리스 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — 공개 날짜, 다운로드 링크, 변경 사항. 2026년 12월 23일에 읽음.
+- [릴리스 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — 하드웨어 가속 관련 안내. 2026년 12월 23일에 읽음.
