@@ -275,7 +275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PromptQuorum assessment:** the picks, the workload matrix and the risk guidance, applied to the provider-stated facts. VRAM sizes come from PromptQuorum\'s own cheatsheets.',
           '**Not verified:** live marketplace prices (Vast.ai, Clore.ai), Novita AI GPU hourly rates (shown in its console), any Vultr price on 2026-12-23 (its page returned an access error; the 2026-11-22 reading is kept), Cherry Servers data-center locations on 2026-12-23 and LumaDock hourly billing; those pages were blocked, render prices dynamically or do not state them.',
           '**Basis of the picks:** provider-stated facts read on 2026-12-23 and PromptQuorum\'s assessment, not hands-on tests. The disclosure shown on this page explains how its links are handled.',
-          'Criteria used: billing model, verified entry price, hardware source, documented regions and risk.',
+          'Criteria used: billing model, entry price as read, hardware source, documented regions and risk.',
         ],
       },
     },
