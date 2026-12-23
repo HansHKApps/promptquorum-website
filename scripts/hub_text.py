@@ -54,7 +54,10 @@ def strings(src, loc):
 def words(cluster, ref, loc='en'):
     out = []
     for path in files(cluster):
-        for s in strings(git('show', f'{ref}:{path}'), loc):
+        src = git('show', f'{ref}:{path}')
+        if not src and '/(en)/' in path:
+            src = git('show', f"{ref}:{path.replace('/(en)/', '/')}")  # before the (en) route group
+        for s in strings(src, loc):
             if not re.match(r'^(https?:|/)\S*$', s):
                 out += WORD.findall(s)
     return out

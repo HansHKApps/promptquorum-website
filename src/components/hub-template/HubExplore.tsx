@@ -3,7 +3,7 @@
 import { Fragment, useId, useRef, useState } from 'react'
 import type { CSSProperties, MouseEvent } from 'react'
 import { AppLink as Link } from '@/components/AppLink'
-import { renderEmphasis } from './emphasis'
+import { renderEmphasis, stripInlineMarkdown } from './emphasis'
 import { HUB_TONES, cycleTone } from './palette'
 import type { HubExploreLabels, HubItem, HubTile } from './types'
 
@@ -86,9 +86,9 @@ function ItemCard({ item, itemIndex, labels, collapsed }: ItemCardProps) {
           </span>
         )}
       </span>
-      <span className={`block text-[15px] font-bold leading-snug ${tone.ink}`}>{item.title}</span>
+      <span className={`block text-[15px] font-bold leading-snug ${tone.ink}`}>{stripInlineMarkdown(item.title)}</span>
       {item.summary && (
-        <span className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-text-secondary">{item.summary}</span>
+        <span className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-text-secondary">{stripInlineMarkdown(item.summary)}</span>
       )}
       {item.fact && (
         <span className={`mt-2 inline-block rounded-md bg-white/70 px-2 py-1 text-[12px] font-semibold ${tone.ink}`}>{item.fact}</span>
