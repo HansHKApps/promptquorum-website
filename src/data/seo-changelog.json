@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -127546,6 +127546,61 @@
       "clicks": 21,
       "ctr": 0.004874651810584958,
       "period": "28d 2026-11-26 to 2026-12-23 (EN)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "aefb70e0-77ac-4488-bbfc-1a217d7928f1",
+    "slug": "/power-local-llm/local-llm-chat-assistants-compared",
+    "date": "2026-12-23T01:45:23.101Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Local Chat Apps & AI Assistants Compared 2026",
+        "new": "Local AI Chat Apps & Assistants Compared (2026 Guide)"
+      }
+    ],
+    "reason": "b4-p13 refresh 2026-12-23: new localScope section and 3 FAQs (installed locally is not processed locally, app vs engine layer, language quality), shorter lead, 'we'/'Test' wording removed, JA meta adapted to GSC queries, 9 locales",
+    "queries": [
+      "local ai chat apps compared",
+      "chatgpt alternative lokal",
+      "ローカルaiチャット",
+      "チャット ai ローカル おすすめ",
+      "로컬 ai 채팅"
+    ],
+    "baseline": {
+      "position": 13.45,
+      "impressions": 2887,
+      "clicks": 22,
+      "ctr": 0.007620367163145133,
+      "period": "28d 2026-11-26 to 2026-12-23 (EN)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1a5f7ea8-2396-41eb-8a8f-5710d8e6cc51",
+    "slug": "/power-local-llm/loci-ai-review-offline-local-ai",
+    "date": "2026-12-23T01:10:55.714Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Loci AI review: a free private AI app for iPhone, Android, iPad, Mac and Windows. Offline use, App Store privacy label and comparison with Private LLM.",
+        "new": "Is Loci AI safe? Review of the free offline AI app for iPhone, Android, iPad, Mac and Windows: privacy policy, store labels and rivals compared."
+      }
+    ],
+    "reason": "Refresh: store versions and Play update read 2026-12-23, privacy policy details, new safe FAQ, Ollama/LM Studio and Locally AI rows, shorter lead; meta rewritten around the safety query",
+    "queries": [
+      "loci ai",
+      "loci ai app",
+      "is loci ai safe",
+      "askloci"
+    ],
+    "baseline": {
+      "position": 5.46,
+      "impressions": 4172,
+      "clicks": 31,
+      "ctr": 0.0074304889741131355,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   },
