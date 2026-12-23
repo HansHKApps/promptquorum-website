@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -127025,7 +127025,12 @@
       {
         "field": "leadAnswerBlock",
         "old": "The best local reasoning model for most people in 2026 is DeepSeek-R1-Distill-Qwen-14B ... (about 120-word lead with status paragraph)",
-        "new": "PromptQuorum ranks DeepSeek-R1 distills by the largest one that fits your VRAM at Q4_K_M with room for context ... (47 words)"
+        "new": "PromptQuorum ranks DeepSeek-R1 distills by the largest one that fits your VRAM at Q4_K_M with room for context: 7B/8B on 8 GB, 14B on 16 GB, 32B on 24 GB, 70B on 48 GB, the last two with a shortened context. Scores are DeepSeek's, not PromptQuorum tests."
+      },
+      {
+        "field": "seoTitle",
+        "old": "Best Local Reasoning Model 2026: DeepSeek-R1 Ranked",
+        "new": "Best Local Reasoning Model 2026: DeepSeek-R1 by VRAM Fit"
       }
     ],
     "reason": "Full refresh 2026-12-23: lead answer shortened to 47 words (criterion first), status paragraph removed",
