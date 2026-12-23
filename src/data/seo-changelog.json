@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -134965,6 +134965,85 @@
       "impressions": 248,
       "clicks": 1,
       "ctr": 0.004032258064516129,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fd10f708-63f0-4522-a205-5691d8a6821c",
+    "slug": "power-local-llm/papersgpt-review",
+    "date": "2026-12-23T15:31:25.653Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "PapersGPT is an AGPL-3.0 Zotero plugin for PDF chat, library-wide search and paper tracking with cloud or local models and MCP. Install, privacy, limits.",
+        "new": "PapersGPT is an AGPL-3.0 Zotero plugin for PDF chat, library search and Deep Research with cloud or local models and MCP. Plans, privacy, limits."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "PapersGPT: AGPL-3.0-Zotero-Plugin für PDF-Chat, Bibliothekssuche und Paper-Tracking mit Cloud- oder lokalen Modellen und MCP. Installation, Datenschutz.",
+        "new": "PapersGPT: AGPL-3.0-Zotero-KI-Plugin für PDF-Chat, Bibliothekssuche und Deep Research mit Cloud- oder lokalen Modellen und MCP. Tarife, Datenschutz."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Plugin AGPL-3.0 de Zotero para chatear con PDF, buscar en la biblioteca y seguir artículos con modelos locales o en la nube y MCP. Instalación, privacidad.",
+        "new": "PapersGPT, plugin de Zotero AGPL-3.0: chat con PDF, búsqueda en la biblioteca y Deep Research con modelos en la nube o locales y MCP. Planes y privacidad."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Plugin Zotero AGPL-3.0 : chat PDF, recherche dans la bibliothèque, suivi d\\'articles, modèles cloud ou locaux et MCP. Installation et confidentialité.",
+        "new": "PapersGPT, plugin Zotero AGPL-3.0 : chat PDF, recherche dans la bibliothèque et Deep Research avec modèles cloud ou locaux et MCP. Offres, confidentialité."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "PapersGPTはPDFチャット、ライブラリ全体検索、論文追跡ができるAGPL-3.0のZoteroプラグイン。クラウド／ローカルモデルとMCPに対応。導入方法とプライバシーを解説。",
+        "new": "PapersGPTはPDFチャット、ライブラリ検索、Deep Researchができる、AGPL-3.0のZotero用AIプラグイン。クラウド／ローカルモデルとMCPに対応。料金とプライバシーを解説。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Plugin AGPL-3.0 do Zotero para conversar com PDFs, buscar na biblioteca e acompanhar artigos com modelos na nuvem ou locais e MCP. Instalação, privacidade.",
+        "new": "Plugin AGPL-3.0 do Zotero: chat com PDFs, busca na biblioteca e Deep Research com modelos na nuvem ou locais e MCP. Planos, privacidade e pontos em aberto."
+      },
+      {
+        "field": "zh.title",
+        "old": "PapersGPT 解读：支持 PDF 对话、文献库搜索与 MCP 的 Zotero AI 插件",
+        "new": "PapersGPT 点评：支持 PDF 对话、文献库搜索与 MCP 的 Zotero AI 插件"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "PapersGPT 解读：Zotero AI 插件与 MCP",
+        "new": "PapersGPT 点评：Zotero AI 插件与 MCP"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "PapersGPT 是 AGPL-3.0 的 Zotero 插件，支持 PDF 对话、整库搜索和论文追踪，可用云端或本地模型并支持 MCP。安装、隐私与限制。",
+        "new": "PapersGPT 是 AGPL-3.0 的 Zotero 插件，支持 PDF 对话、整库搜索和 Deep Research，可用云端或本地模型并支持 MCP。含价格方案、隐私与未核实事项。"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "PapersGPT إضافة AGPL-3.0 لـ Zotero للدردشة مع PDF والبحث في المكتبة وتتبّع الأوراق بنماذج سحابية أو محلية، مع MCP. التثبيت والخصوصية والقيود.",
+        "new": "PapersGPT إضافة AGPL-3.0 لـ Zotero للدردشة مع PDF والبحث في المكتبة وDeep Research بنماذج سحابية أو محلية مع MCP. الأسعار والخصوصية وما لم يُتحقق منه."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "PapersGPT는 PDF 채팅, 라이브러리 전체 검색, 논문 추적을 제공하는 AGPL-3.0 Zotero 플러그인입니다. 클라우드·로컬 모델과 MCP 지원, 설치와 개인정보를 정리했습니다.",
+        "new": "PapersGPT는 PDF 채팅, 라이브러리 검색, Deep Research를 제공하는 AGPL-3.0 Zotero 플러그인입니다. 클라우드·로컬 모델과 MCP를 지원하고 요금을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh to v5.1.0 (read 23 Dec 2026): ZH title to dianping, new FR/ZH/AR heroes, Deep Research, v5 features, data-flow table, attributed read-form dates; meta reviewed data-free (brand queries only)",
+    "queries": [
+      "papersgpt",
+      "papers gpt",
+      "papersgpt for zotero",
+      "zotero ki",
+      "zotero claude 連携",
+      "zotero mcp"
+    ],
+    "baseline": {
+      "position": 7.3,
+      "impressions": 430,
+      "clicks": 6,
+      "ctr": 0.013953488372093023,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
