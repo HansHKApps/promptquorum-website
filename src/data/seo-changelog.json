@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -128378,6 +128378,54 @@
       "clicks": 10,
       "ctr": 0.003927729772191673,
       "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "82d07f13-433e-47d9-93cb-878bc1a24ac6",
+    "slug": "/power-local-llm/stratosort-review",
+    "date": "2026-12-23T08:23:04.542Z",
+    "fields": [
+      {
+        "field": "de.metaDescription",
+        "old": "StratoSort Rezension: KI-Dateiorganizer für Mac, Windows, Linux mit lokalen llama.cpp-Modellen, offline nach Installation. Lizenz, Grenzen. Praxistest verlinkt.",
+        "new": "StratoSort Rezension: KI-Dateiorganizer für Mac, Windows, Linux mit lokalen llama.cpp-Modellen, offline nach Installation. Lizenz, Grenzen, Praxistest."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de StratoSort : organiseur de fichiers IA pour Mac, Windows, Linux, modèles llama.cpp locaux, hors ligne après installation. Limites. Test pratique lié.",
+        "new": "Test de StratoSort : organiseur de fichiers IA pour Mac, Windows, Linux, modèles llama.cpp locaux, hors ligne après installation. Limites. Test pratique."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de StratoSort: organizador de archivos con IA para Mac, Windows y Linux con modelos llama.cpp locales, sin conexión tras instalar. Prueba práctica enlazada.",
+        "new": "Reseña de StratoSort: organizador de archivos con IA para Mac, Windows y Linux, modelos llama.cpp locales, offline tras instalar. Prueba práctica enlazada."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do StratoSort: organizador de arquivos com IA para Mac, Windows e Linux, com modelos llama.cpp locais que funcionam offline. Teste prático vinculado.",
+        "new": "Análise do StratoSort: organizador de arquivos com IA para Mac, Windows e Linux, com modelos llama.cpp locais, offline. Teste prático vinculado."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة StratoSort: منظّم ملفات بالذكاء الاصطناعي لـ Mac وWindows وLinux بنماذج llama.cpp محلية دون اتصال بعد التثبيت. الرخصة والخصوصية. مع رابط الاختبار العملي.",
+        "new": "مراجعة StratoSort: منظّم ملفات بالذكاء الاصطناعي لـ Mac وWindows وLinux بنماذج llama.cpp محلية دون اتصال بعد التثبيت. الرخصة والخصوصية واختبار عملي."
+      }
+    ],
+    "reason": "Licence update 5.5/5.6 (small-business permission), leads attributed to maker, meta length trims DE/FR/ES/PT/AR",
+    "queries": [
+      "ai file organizer",
+      "local ai file organizer",
+      "file organization software",
+      "stratosort",
+      "straight sort review"
+    ],
+    "baseline": {
+      "position": 11.35,
+      "impressions": 265,
+      "clicks": 7,
+      "ctr": 0.026415094339622643,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   }
