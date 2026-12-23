@@ -1518,3 +1518,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch4,/prompt-bites/best-frontend-for-ollama,926,1884,1081,123,116.7,13.3,28,25429d00f,c960d04ac
 2026-12-23,batch4,/power-local-llm/kokoro-vs-elevenlabs,5975,6422,2083,1636,34.9,27.4,29,cd4719288,021be7ae8
 2026-12-23,batch4,/power-local-llm/local-llm-images-video-compared,1700,2796,1344,248,79.1,14.6,29,0cebb6545,d55c2024b
+2026-12-23,batch4,/power-local-llm/pyvideotrans-review,2444,2949,599,94,24.5,3.8,18,d4c53d813,d1261e389
