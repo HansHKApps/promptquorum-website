@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 510,
+    "totalCount": 511,
     "capped": true
   },
   "llama.cpp": {
@@ -5712,7 +5712,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 275,
+    "totalCount": 276,
     "capped": true
   },
   "Piper TTS": {
@@ -18507,6 +18507,92 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Vibe": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "vibe-transcribe-review",
+        "title": "Vibe Review: Free Local Audio and Video Transcription",
+        "url": "/power-local-llm/vibe-transcribe-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "snug-protocol-review",
+        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
+        "url": "/power-local-llm/snug-protocol-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "transcriptionsuite-review",
+        "title": "TranscriptionSuite Review: Free Local Speech-to-Text with Speaker Labels",
+        "url": "/power-local-llm/transcriptionsuite-review",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "quivr-self-hosted-knowledge-assistant-review",
+        "title": "Quivr Review: The Former \"Second Brain\" Is Now a Search Engine",
+        "url": "/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "llm-hub-review",
+        "title": "LLM Hub Review: On-Device AI Suite for Android and iPhone",
+        "url": "/power-local-llm/llm-hub-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-models-tool-calling",
+        "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
+        "url": "/power-local-llm/best-local-models-tool-calling",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "hyperlink-nexa-review",
+        "title": "Hyperlink (Nexa AI) Review: On-Device File Search",
+        "url": "/power-local-llm/hyperlink-nexa-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-generative-ai-review",
+        "title": "Open Generative AI Review: Open-Source Image and Video Studio",
+        "url": "/power-local-llm/open-generative-ai-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "omlx-review",
+        "title": "oMLX Review: Apple Silicon Inference Server With SSD Caching",
+        "url": "/power-local-llm/omlx-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 10,
     "capped": false
   },
   "MacParakeet": {

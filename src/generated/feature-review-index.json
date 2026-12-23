@@ -2139,6 +2139,11 @@
     "urlSlug": "superwhisper-review",
     "url": "/power-local-llm/superwhisper-review"
   },
+  "vibe-transcribe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vibe-transcribe-review",
+    "url": "/power-local-llm/vibe-transcribe-review"
+  },
   "macparakeet": {
     "cluster": "power-local-llm",
     "urlSlug": "macparakeet-review",
