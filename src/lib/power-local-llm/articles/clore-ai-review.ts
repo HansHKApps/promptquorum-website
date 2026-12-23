@@ -2629,7 +2629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'marketplace descentralizado de gpu',
     ],
     leadAnswerBlock:
-      '**A Clore.ai é um marketplace de GPUs comunitário pago em cripto; a documentação cita taxa-base de 10% (On-Demand) e 2,5% (Spot). PromptQuorum dá 6,8/10, sem teste prático. Para lotes de LLM tolerantes a falhas, não para dados sensíveis.** → [Ver Clore.ai](https://clore.ai/)',
+      '**A Clore.ai é um marketplace de GPUs pago em cripto, com taxa-base de 10% (On-Demand) e 2,5% (Spot), segundo a documentação. PromptQuorum dá 6,8/10, sem teste prático. Não serve para dados sensíveis.** → [Ver Clore.ai](https://clore.ai/)',
     quickAnswerTop: {
       pt: {
         question: 'A Clore.ai é uma boa forma de alugar GPUs para trabalho com LLMs?',
