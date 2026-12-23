@@ -1441,7 +1441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ["Cycles par an (supposé)", "Économie par an", "Retour simple"],
         tableFormat: true,
-        note: "Un petit kit a rarement assez de surplus pour remplir une batterie chaque jour, encore moins en hiver ; le nombre de cycles est donc la première donnée à vérifier. Le cas de 100 cycles s'amortit vers la fin des 10 à 15 ans de durée de vie que donne l'ADAC ; la lecture de PromptQuorum des exemples de l'ADAC et de Vattenfall est d'environ 200 cycles par an.",
+        note: "Un petit kit a rarement assez de surplus pour remplir une batterie chaque jour, encore moins en hiver ; le nombre de cycles est donc la première donnée à vérifier. Le cas de 100 cycles s'amortit après environ 11 ans, dans les 10 à 15 ans de durée de vie que donne l'ADAC ; la lecture de PromptQuorum des exemples de l'ADAC et de Vattenfall est d'environ 200 cycles par an.",
       },
       costsCapacity: {
         id: 'costs-capacity',
