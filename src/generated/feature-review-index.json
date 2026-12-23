@@ -2679,6 +2679,11 @@
     "urlSlug": "weknora-review",
     "url": "/power-local-llm/weknora-review"
   },
+  "pipeshub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pipeshub-review",
+    "url": "/power-local-llm/pipeshub-review"
+  },
   "pandawiki": {
     "cluster": "power-local-llm",
     "urlSlug": "pandawiki-review",

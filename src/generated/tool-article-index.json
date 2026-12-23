@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 484,
+    "totalCount": 485,
     "capped": true
   },
   "llama.cpp": {
@@ -21367,6 +21367,28 @@
         "title": "WeKnora Review: Self-Hosted Document Q&A, Agents and Wiki from Tencent",
         "url": "/power-local-llm/weknora-review",
         "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "PipesHub": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pipeshub-review",
+        "title": "PipesHub Review: Self-Hosted Enterprise Search and Context Layer for Agents",
+        "url": "/power-local-llm/pipeshub-review",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {

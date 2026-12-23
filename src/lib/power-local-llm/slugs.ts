@@ -823,6 +823,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'meme-search-review': 'meme-search-review',
   'lingarr-review': 'lingarr-review',
   'weknora-review': 'weknora-review',
+  'pipeshub-review': 'pipeshub-review',
   'pandawiki-review': 'pandawiki-review',
   'notediscovery-review': 'notediscovery-review',
   'brave-leo-review': 'brave-leo-review',
