@@ -473,6 +473,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'notediscovery': 'notediscovery',
   'pipeshub': 'pipeshub',
   'unstract': 'unstract',
+  'kady': 'kady',
   'brave-leo':                            'brave-leo',
   'qwenpaw':                              'qwenpaw',
   'lobsterai':                            'lobsterai',
