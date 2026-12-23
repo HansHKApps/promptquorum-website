@@ -74,7 +74,7 @@ export const AFF_EXTRA_BANNERS: Readonly<Record<string, PageExtras>> = {
     late: { offer: 'mini-pc', query: 'Minisforum UM890 Pro', anchor: 'Minisforum UM890', ...mini3 },
   },
   // two banners (one topic on the page, or 8,000 to 9,999 words)
-  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026': { mid: { offer: 'gpu-24gb', query: 'RTX 4090 24GB', anchor: 'RTX 4090', ...gpu, v: '-b' } },
+  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai': { mid: { offer: 'gpu-24gb', query: 'RTX 4090 24GB', anchor: 'RTX 4090', ...gpu, v: '-b' } },
   '/local-llms/best-budget-gpus-local-llm': { mid: { offer: 'gpu-budget', query: 'RTX 5060 Ti 16GB', anchor: 'RTX 5060 Ti', ...gpus4 } },
   '/balcony-solar/plug-in-balcony-solar-uk-rules': { mid: { offer: 'solar-kit', query: 'EcoFlow STREAM balcony battery', anchor: 'EcoFlow STREAM', ...solar, v: '-b' } },
   '/power-local-llm/best-vpn-ai-privacy-local-llm-2026': { mid: { offer: 'vpn', query: '', anchor: 'Mullvad', src: S('vpn'), alt: 'Padlock inside a shield above a glossy floor with neon rings', v: '-c' } },
@@ -103,7 +103,7 @@ export const AFF_SIDE_PANEL_PAGES: Readonly<Record<string, 'left' | 'right'>> = 
   '/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar': 'right',
   '/balcony-solar/plug-in-balcony-solar-uk-rules': 'right',
   '/balcony-solar/renogy-balcony-solar': 'left',
-  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026': 'left',
+  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai': 'left',
   '/local-llms/best-amd-gpus-local-llm': 'right',
   '/local-llms/best-amd-mini-pc-local-llm-2026': 'right',
   '/local-llms/best-budget-gpus-local-llm': 'right',

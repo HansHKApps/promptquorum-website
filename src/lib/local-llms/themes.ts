@@ -151,7 +151,7 @@ export const llmThemes: LLMTheme[] = [
       'cloud-gpu-rental-comparison-2026',
       'renting-gpu-cloud-vs-buying-on-prem-enterprise-ai',
       'eu-cloud-gpu-gdpr-2026',
-      'alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+      'alibaba-cloud-vs-tencent-cloud-gpu-ai',
     ],
   },
   {

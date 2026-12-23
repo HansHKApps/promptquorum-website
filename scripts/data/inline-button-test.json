@@ -79,7 +79,7 @@
    "tier": "high",
    "arm": "S3"
   },
-  "/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026": {
+  "/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai": {
    "group": "P0",
    "cluster": "local-llms",
    "tier": "high",

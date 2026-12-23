@@ -977,7 +977,7 @@ export const HUB_TAKEAWAYS_BULLETS: Record<string, string[]> = {
     '[Qwen Local Deployment Guide 2026](/local-llms/qwen-local-deployment-guide-2026) — one-command Ollama setup for Qwen 3.6 27B and Qwen3 8B, plus Coder and VL tiers',
     '[Best GPU Under $500 for LLM Inference](/local-llms/best-gpu-for-llm-inference-under-500-2026) — used RTX 3060 12 GB is our editorial pick; Intel Arc B580 12 GB is second (price sources disagree), a used RX 7800 XT third',
     '[DeepSeek vs Qwen: Local Comparison 2026](/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — benchmark head-to-head',
-    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026) — GPU cloud for the Chinese market',
+    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai) — GPU cloud for the Chinese market',
     '[Local LLM Cost Calculator: Build vs Rent 2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 3-year ROI calculator',
   ],
   de: [
@@ -991,7 +991,7 @@ export const HUB_TAKEAWAYS_BULLETS: Record<string, string[]> = {
     '[Qwen lokaler Deployment-Leitfaden 2026](/local-llms/qwen-local-deployment-guide-2026) — Ollama-Setup mit einem Befehl für Qwen 3.6 27B und Qwen3 8B, dazu Coder- und VL-Stufen',
     '[Bestes GPU unter 500 $ für LLM-Inferenz](/local-llms/best-gpu-for-llm-inference-under-500-2026) — eine gebrauchte RTX 3060 12 GB ist unsere redaktionelle Wahl; die Intel Arc B580 12 GB folgt auf Platz 2 (Preisquellen widersprechen sich), eine gebrauchte RX 7800 XT auf Platz 3',
     '[DeepSeek vs Qwen: Lokaler Vergleich 2026](/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — Benchmark-Kopf-an-Kopf',
-    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026) — GPU-Cloud für den chinesischen Markt',
+    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai) — GPU-Cloud für den chinesischen Markt',
     '[Lokaler LLM-Kostenrechner: Bauen vs. Mieten 2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 3-Jahres-ROI-Rechner',
   ],
   fr: [
@@ -1005,7 +1005,7 @@ export const HUB_TAKEAWAYS_BULLETS: Record<string, string[]> = {
     '[Guide de déploiement local Qwen 2026](/local-llms/qwen-local-deployment-guide-2026) — configuration Ollama en une commande pour Qwen 3.6 27B et Qwen3 8B, avec les niveaux Coder et VL',
     '[Meilleur GPU à moins de 500 $ pour l\'inférence LLM](/local-llms/best-gpu-for-llm-inference-under-500-2026) — une RTX 3060 12 GB d\'occasion est notre choix éditorial ; l\'Intel Arc B580 12 GB est deuxième (les sources de prix se contredisent), une RX 7800 XT d\'occasion troisième',
     '[DeepSeek vs Qwen : comparaison locale 2026](/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — benchmark face à face',
-    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026) — GPU cloud pour le marché chinois',
+    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai) — GPU cloud pour le marché chinois',
     '[Calculateur de coût LLM local : Construire vs Louer 2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — calculateur ROI sur 3 ans',
   ],
   ja: [
@@ -1019,7 +1019,7 @@ export const HUB_TAKEAWAYS_BULLETS: Record<string, string[]> = {
     '[Qwenローカルデプロイガイド2026](/local-llms/qwen-local-deployment-guide-2026) — Qwen 3.6 27BとQwen3 8B向けの1コマンドOllamaセットアップ（Coder・VLの各ティアも）',
     '[LLM推論向け500ドル以下ベストGPU](/local-llms/best-gpu-for-llm-inference-under-500-2026) — 当サイトの編集部の選択は中古RTX 3060 12 GB。2位はIntel Arc B580 12 GB（価格は情報源で食い違い）、3位は中古RX 7800 XT',
     '[DeepSeek vs Qwen：ローカル比較2026](/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — ベンチマーク対決',
-    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026) — 中国市場向けGPUクラウド',
+    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai) — 中国市場向けGPUクラウド',
     '[ローカルLLMコスト計算機：自作 vs レンタル2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 3年間ROI計算機',
   ],
   zh: [
@@ -1033,7 +1033,7 @@ export const HUB_TAKEAWAYS_BULLETS: Record<string, string[]> = {
     '[Qwen本地部署指南2026](/local-llms/qwen-local-deployment-guide-2026) — Qwen 3.6 27B和Qwen3 8B的一键Ollama设置，另含Coder和VL档位',
     '[500美元以下最佳LLM推理GPU](/local-llms/best-gpu-for-llm-inference-under-500-2026) — 编辑首选为二手RTX 3060 12 GB；Intel Arc B580 12 GB排第二（各来源价格不一致），二手RX 7800 XT排第三',
     '[DeepSeek vs Qwen：本地对比2026](/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — 基准测试对决',
-    '[阿里云vs腾讯云GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026) — 中国市场GPU云服务',
+    '[阿里云vs腾讯云GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai) — 中国市场GPU云服务',
     '[本地LLM成本计算器：自建vs租用2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 3年ROI计算器',
   ],
   es: [
@@ -1047,7 +1047,7 @@ export const HUB_TAKEAWAYS_BULLETS: Record<string, string[]> = {
     '[Guía de despliegue local de Qwen 2026](/local-llms/qwen-local-deployment-guide-2026) — configuración Ollama en un comando para Qwen 3.6 27B y Qwen3 8B, con niveles Coder y VL',
     '[Mejor GPU por menos de 500 $ para inferencia LLM](/local-llms/best-gpu-for-llm-inference-under-500-2026) — una RTX 3060 de 12 GB de segunda mano es nuestra elección editorial; la Intel Arc B580 de 12 GB queda segunda (las fuentes de precios no coinciden) y una RX 7800 XT usada, tercera',
     '[DeepSeek vs Qwen: comparativa local 2026](/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — benchmark cara a cara',
-    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026) — GPU cloud para el mercado chino',
+    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai) — GPU cloud para el mercado chino',
     '[Calculadora de costes LLM local: construir vs alquilar 2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — calculadora ROI a 3 años',
   ],
   pt: [
@@ -1061,7 +1061,7 @@ export const HUB_TAKEAWAYS_BULLETS: Record<string, string[]> = {
     '[Guia de implantação local do Qwen 2026](/local-llms/qwen-local-deployment-guide-2026) — configuração Ollama em um comando para Qwen 3.6 27B e Qwen3 8B, com os níveis Coder e VL',
     '[Melhor GPU abaixo de $500 para inferência de LLM](/local-llms/best-gpu-for-llm-inference-under-500-2026) — uma RTX 3060 de 12 GB usada é a nossa escolha editorial; a Intel Arc B580 de 12 GB fica em segundo (as fontes de preço divergem) e uma RX 7800 XT usada, em terceiro',
     '[DeepSeek vs Qwen: comparativo local 2026](/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — benchmark frente a frente',
-    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026) — GPU na cloud para o mercado chinês',
+    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai) — GPU na cloud para o mercado chinês',
     '[Calculadora de custo de LLM local: construir vs alugar 2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — calculadora de ROI de 3 anos',
   ],
   ko: [
@@ -1075,7 +1075,7 @@ export const HUB_TAKEAWAYS_BULLETS: Record<string, string[]> = {
     '[Qwen 로컬 배포 가이드 2026](/local-llms/qwen-local-deployment-guide-2026) — Qwen 3.6 27B와 Qwen3 8B용 단일 명령 Ollama 설정(Coder·VL 등급 포함)',
     '[LLM 추론을 위한 $500 미만 최고의 GPU](/local-llms/best-gpu-for-llm-inference-under-500-2026) — 편집부 선택은 중고 RTX 3060 12 GB입니다. 2위는 Intel Arc B580 12 GB(가격이 출처마다 다름), 3위는 중고 RX 7800 XT',
     '[DeepSeek vs Qwen: 로컬 비교 2026](/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — 벤치마크 직접 비교',
-    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026) — 중국 시장을 위한 GPU 클라우드',
+    '[Alibaba Cloud vs Tencent Cloud GPU 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai) — 중국 시장을 위한 GPU 클라우드',
     '[로컬 LLM 비용 계산기: 구축 vs 임대 2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 3년 ROI 계산기',
   ],
   ar: [
@@ -1089,7 +1089,7 @@ export const HUB_TAKEAWAYS_BULLETS: Record<string, string[]> = {
     '[دليل نشر ⁨Qwen⁩ المحلي 2026](/local-llms/qwen-local-deployment-guide-2026) — إعداد ⁨Ollama⁩ بأمر واحد لـ⁨Qwen 3.6 27B⁩ و⁨Qwen3 8B⁩، مع مستويي ⁨Coder⁩ و⁨VL⁩',
     '[أفضل ⁨GPU⁩ بأقل من 500$ لاستدلال ⁨LLM⁩](/local-llms/best-gpu-for-llm-inference-under-500-2026) — اختيارنا التحريري هو ⁨RTX 3060 12 GB⁩ المستعملة، تليها ⁨Intel Arc B580 12 GB⁩ (مصادر الأسعار متضاربة)، ثم ⁨RX 7800 XT⁩ المستعملة ثالثةً',
     '[⁨DeepSeek⁩ مقابل ⁨Qwen⁩: مقارنة محلية 2026](/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — مقارنة مباشرة بمعايير الأداء',
-    '[⁨Alibaba Cloud GPU⁩ مقابل ⁨Tencent Cloud GPU⁩ للذكاء الاصطناعي 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026) — بطاقات سحابية للسوق الصيني',
+    '[⁨Alibaba Cloud GPU⁩ مقابل ⁨Tencent Cloud GPU⁩ للذكاء الاصطناعي 2026](/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai) — بطاقات سحابية للسوق الصيني',
     '[حاسبة تكلفة ⁨LLM⁩ المحلي: بناء أم إيجار 2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — حاسبة عائد استثمار لـ3 سنوات',
   ],
 }

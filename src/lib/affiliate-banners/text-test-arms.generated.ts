@@ -9,7 +9,7 @@ export const BANNER_TEXT_TEST_ARMS: Readonly<Record<string, string>> = {
   '/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives': 'P1',
   '/balcony-solar/plug-in-balcony-solar-uk-rules': 'C',
   '/balcony-solar/renogy-balcony-solar': 'T4',
-  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026': 'T4',
+  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai': 'T4',
   '/local-llms/best-ai-agent-framework': 'T3',
   '/local-llms/best-ai-code-review-tools': 'C',
   '/local-llms/best-amd-gpus-local-llm': 'T4',

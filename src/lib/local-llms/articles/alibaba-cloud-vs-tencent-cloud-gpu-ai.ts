@@ -1,5 +1,5 @@
 // Local LLMs — Alibaba Cloud vs Tencent Cloud GPU for AI 2026
-// Slug: alibaba-cloud-vs-tencent-cloud-gpu-ai-2026
+// Slug: alibaba-cloud-vs-tencent-cloud-gpu-ai
 // DOES NOT OVERLAP WITH: cloud-gpu-rental-comparison-2026 (covers Western providers only)
 // THIS PAGE COVERS: Chinese cloud GPU providers — pricing, Qwen optimization, AutoDL
 // Affiliate: Alibaba Cloud, Tencent Cloud, AutoDL
@@ -442,7 +442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         name: 'PromptQuorum',
         url: 'https://www.promptquorum.com',
       },
-      url: 'https://www.promptquorum.com/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+      url: 'https://www.promptquorum.com/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai',
       inLanguage: 'en',
       proficiencyLevel: 'Intermediate',
       about: [
@@ -890,7 +890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         name: 'PromptQuorum',
         url: 'https://www.promptquorum.com',
       },
-      url: 'https://www.promptquorum.com/es/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+      url: 'https://www.promptquorum.com/es/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai',
       inLanguage: 'es',
       proficiencyLevel: 'Intermediate',
       speakable: {
@@ -1334,7 +1334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         name: 'PromptQuorum',
         url: 'https://www.promptquorum.com',
       },
-      url: 'https://www.promptquorum.com/ar/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+      url: 'https://www.promptquorum.com/ar/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai',
       inLanguage: 'ar',
       proficiencyLevel: 'Intermediate',
       speakable: {
@@ -1781,7 +1781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         name: 'PromptQuorum',
         url: 'https://www.promptquorum.com',
       },
-      url: 'https://www.promptquorum.com/pt/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+      url: 'https://www.promptquorum.com/pt/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai',
       inLanguage: 'pt-BR',
       proficiencyLevel: 'Intermediate',
       speakable: {
@@ -2202,7 +2202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         name: 'PromptQuorum',
         url: 'https://www.promptquorum.com',
       },
-      url: 'https://www.promptquorum.com/de/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+      url: 'https://www.promptquorum.com/de/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai',
       proficiencyLevel: 'Intermediate',
       about: [
         { '@type': 'Thing', name: 'Alibaba Cloud PAI' },
@@ -2645,7 +2645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         name: 'PromptQuorum',
         url: 'https://www.promptquorum.com',
       },
-      url: 'https://www.promptquorum.com/fr/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+      url: 'https://www.promptquorum.com/fr/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai',
       proficiencyLevel: 'Intermediate',
       about: [
         { '@type': 'Thing', name: 'Alibaba Cloud PAI' },
@@ -3078,7 +3078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         name: 'PromptQuorum',
         url: 'https://www.promptquorum.com',
       },
-      url: 'https://www.promptquorum.com/ja/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+      url: 'https://www.promptquorum.com/ja/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai',
       proficiencyLevel: 'Intermediate',
       about: [
         { '@type': 'Thing', name: 'Alibaba Cloud PAI' },
@@ -3508,7 +3508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         name: 'PromptQuorum',
         url: 'https://www.promptquorum.com',
       },
-      url: 'https://www.promptquorum.com/zh/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+      url: 'https://www.promptquorum.com/zh/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai',
       proficiencyLevel: 'Intermediate',
       about: [
         { '@type': 'Thing', name: 'Alibaba Cloud PAI' },
@@ -3962,7 +3962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         name: 'PromptQuorum',
         url: 'https://www.promptquorum.com',
       },
-      url: 'https://www.promptquorum.com/ko/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+      url: 'https://www.promptquorum.com/ko/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai',
       inLanguage: 'ko',
       proficiencyLevel: 'Intermediate',
       about: [
